@@ -39,7 +39,7 @@ $R = \mathbb{Z}/6$ olsun. $\mathbb{Z}/2$ modülünün sonlu üreteçli bir proje
 :::
 
 ::: exercise exr:mrt-t3 {level=2}
-$\Lambda = T_3(k)$, bir $k$ cismi üzerindeki üst üçgensel $3 \times 3$ matrislerin halkası olsun. $e = E_{11}$, $E_{22}$, $E_{33}$ ve $E_{11} + E_{33}$ için $\Lambda e\Lambda$ ideallerini hesaplayın. $E_{ii}$ elemanlarının hangi toplamları tamdır? $\Lambda$ temel midir?
+$\Lambda = T_3(k)$, bir $k$ cismi üzerindeki üst üçgen $3 \times 3$ matrislerin halkası olsun. $e = E_{11}$, $E_{22}$, $E_{33}$ ve $E_{11} + E_{33}$ için $\Lambda e\Lambda$ ideallerini hesaplayın. $E_{ii}$ elemanlarının hangi toplamları tamdır? $\Lambda$ temel midir?
 :::
 
 ::: exercise exr:mrt-converse {level=3}
@@ -74,7 +74,7 @@ Morita'nın 1958 tarihli makalesi, bir denkliğin çift modülünün iki yanda d
 :::
 
 ::: exercise exr:mrt-bass1968 {level=4 source=bass1968}
-Bass'in 1968 tarihli kitabı bir denkliği bir çift modülle anlatır. $P$, $R\text{-Mod}$ kategorisinin bir proüreteci olsun, $S = \operatorname{End}_R(P)^{\mathrm{op}}$ ve $Q = \operatorname{Hom}_R(P, R)$ alın. $Q$, $(sf)(p) = f(p \cdot s)$ ve $(fr)(p) = f(p)r$ ile bir $(S, R)$-çift modülüdür.
+Bass'in 1968 tarihli kitabı bir denkliği iki çift modülden oluşan bir ikiliyle anlatır. $P$, $R\text{-Mod}$ kategorisinin bir proüreteci olsun, $S = \operatorname{End}_R(P)^{\mathrm{op}}$ ve $Q = \operatorname{Hom}_R(P, R)$ alın. $Q$, $(sf)(p) = f(p \cdot s)$ ve $(fr)(p) = f(p)r$ ile bir $(S, R)$-çift modülüdür.
 
 1. $p \otimes f \mapsto f(p)$ dönüşümünün, $(R, R)$-çift modülleri arasında bir $P \otimes_S Q \to R$ izomorfizması olduğunu gösterin.
 2. $f \otimes p \mapsto (x \mapsto f(x)p)$ dönüşümünün, $(S, S)$-çift modülleri arasında bir $Q \otimes_R P \to S$ izomorfizması olduğunu gösterin.

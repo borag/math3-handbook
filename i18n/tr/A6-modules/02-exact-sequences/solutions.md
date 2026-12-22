@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: solution exr:exsq-ker-coker
 1. $\det A = 16 - 24 = -8 \neq 0$, bu yüzden $A$, $\mathbb{Q}$ üzerinde birebirdir ve $\ker A = 0$.
 2. Elemanların en büyük ortak böleni $2$'dir ve iki değişmez çarpanın çarpımı $|\det A| = 8$'dir (@prop:snf-minors). Böylece Smith normal biçimi $\operatorname{diag}(2, 4)$ olur ve koçekirdek $\mathbb{Z}/2 \oplus \mathbb{Z}/4$ olur.
-3. Eş çekirdeğin $8 = |\det A|$ elemanı vardır.
+3. Koçekirdeğin $8 = |\det A|$ elemanı vardır.
 :::
 
 ::: solution exr:exsq-alternating
@@ -67,7 +67,7 @@ $K_j$, $V_{j-1} \to V_j$ dönüşümünün görüntüsü olsun ve $K_1 = K_{n+1}
 :::
 
 ::: solution exr:exsq-commute
-Sol kare $\beta \cdot 2x = 2 \cdot \alpha x$ ister, yani $\beta = \alpha$. Sağ kare $c(x \bmod 2) = \beta x \bmod 2$ ister, yani $c$, $2$ modülünde $\beta$ ile çarpmadır: $\beta$ tek ise birim dönüşüm, $\beta$ çift ise $0$. Diyagram ancak ve ancak $\alpha = \beta$ ve $c = \beta \bmod 2$ ise değişmelidir.
+Sol kare $\beta \cdot 2x = 2 \cdot \alpha x$ ister, yani $\beta = \alpha$. Sağ kare $c(x \bmod 2) = \beta x \bmod 2$ ister, yani $c$, $2$ modülünde $\beta$ ile çarpmadır: $\beta$ tek sayı ise birim dönüşüm, $\beta$ çift sayı ise $0$. Diyagram ancak ve ancak $\alpha = \beta$ ve $c = \beta \bmod 2$ ise değişmelidir.
 :::
 
 ::: solution exr:exsq-homology-small
@@ -83,7 +83,7 @@ $0 \to \mathbb{Z}/p \xrightarrow{f} E \xrightarrow{g} \mathbb{Z}/q \to 0$ tam ol
 :::
 
 ::: solution exr:exsq-snake-three
-Burada $m = 6$, $n = 3$ ve $d = 3$. $\mathbb{Z}$ üzerinde $3$ ile çarpmanın çekirdeği $0$, eş çekirdeği $\mathbb{Z}/3$'tür. $\mathbb{Z}/6$ üzerinde çekirdeği $\{0, 2, 4\}$, görüntüsü $\{0, 3\}$'tür, yani eş çekirdeği $\mathbb{Z}/3$ olur. Dizi $0 \to 0 \to 0 \to \{0, 2, 4\} \xrightarrow{\delta} \mathbb{Z}/3 \xrightarrow{6} \mathbb{Z}/3 \to \mathbb{Z}/3 \to 0$ olur ve $6$ dönüşümü $0$'dır, bu yüzden $\delta$ bir izomorfizmadır. $\delta(2)$ için: $2$'yi $y = 2 \in \mathbb{Z}$ elemanına kaldırın. O zaman $b(y) = 6 = f'(1)$, yani $x = 1$ ve $\delta(2) = 1 + 3\mathbb{Z}$ olur.
+Burada $m = 6$, $n = 3$ ve $d = 3$. $\mathbb{Z}$ üzerinde $3$ ile çarpmanın çekirdeği $0$, koçekirdeği $\mathbb{Z}/3$'tür. $\mathbb{Z}/6$ üzerinde çekirdeği $\{0, 2, 4\}$, görüntüsü $\{0, 3\}$'tür, yani koçekirdeği $\mathbb{Z}/3$ olur. Dizi $0 \to 0 \to 0 \to \{0, 2, 4\} \xrightarrow{\delta} \mathbb{Z}/3 \xrightarrow{6} \mathbb{Z}/3 \to \mathbb{Z}/3 \to 0$ olur ve $6$ dönüşümü $0$'dır, bu yüzden $\delta$ bir izomorfizmadır. $\delta(2)$ için: $2$'yi $y = 2 \in \mathbb{Z}$ elemanına kaldırın. O zaman $b(y) = 6 = f'(1)$, yani $x = 1$ ve $\delta(2) = 1 + 3\mathbb{Z}$ olur.
 :::
 
 ::: solution exr:exsq-index-matrix
@@ -143,7 +143,7 @@ $g(e) = 1$ olsun. O zaman $4e \in \ker g$ olur, yani $c \in \mathbb{Z}/2$ için 
 :::
 
 ::: solution exr:exsq-mod-two
-1. Her $C_k$ serbesttir, bu yüzden $2: C_k \to C_k$ birebirdir ve eş çekirdeği $C_k / 2C_k$'dir. $d(2x) = 2d(x)$ olduğundan bu bir zincir dönüşümüdür ve $d$, $C/2C$'nin sınır dönüşümlerini doğurur.
+1. Her $C_k$ serbesttir, bu yüzden $2: C_k \to C_k$ birebirdir ve koçekirdeği $C_k / 2C_k$'dir. $d(2x) = 2d(x)$ olduğundan bu bir zincir dönüşümüdür ve $d$, $C/2C$'nin sınır dönüşümlerini doğurur.
 2. $H_k(C) \xrightarrow{2} H_k(C) \to H_k(C/2C) \xrightarrow{\delta} H_{k-1}(C) \xrightarrow{2} H_{k-1}(C)$ uzun tam dizisinde $2$ dönüşümleri $2$ ile çarpmadan doğar. $H_k(C) \to H_k(C/2C)$ dönüşümünün çekirdeği $2H_k(C)$'dir ve $\delta$'nın görüntüsü, $2$'nin çekirdeği olan $H_{k-1}(C)[2]$'dir. Bu, kısa tam dizileri verir.
 3. $H_0 = \mathbb{Z}$, $H_1 = \mathbb{Z}/2$ ve $H_2 = 0$ ile: $0$ derecesinde $\mathbb{Z}/2$ ve $0$; $1$ derecesinde $\mathbb{Z}/2$ ve $\mathbb{Z}[2] = 0$; $2$ derecesinde $0$ ve $(\mathbb{Z}/2)[2] = \mathbb{Z}/2$. Yani her $H_k(C/2C)$'nin boyutu $1$'dir. $2$ modülünde $d_1 = \begin{pmatrix} 1 & 1 & 0 \\ 1 & 1 & 0 \end{pmatrix}$ ve $d_2 = \begin{pmatrix} 1 & 1 \\ 1 & 1 \\ 1 & 1 \end{pmatrix}$ ikisinin de rankı $1$'dir, bu yüzden boyutlar $2 - 1 = 1$, $3 - 1 - 1 = 1$ ve $2 - 1 = 1$ olur.
 :::

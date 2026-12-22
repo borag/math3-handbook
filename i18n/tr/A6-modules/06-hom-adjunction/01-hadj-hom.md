@@ -74,7 +74,7 @@ Girdi: $A$'nın $u_i$ üreteçleriyle $a_1 \mid \dots \mid a_s$ değişmez çarp
 
 1. her $(i, j)$ çifti için: $g_{ij} \gets \gcd(a_i, b_j)$
 2. $\varphi_{ij} \gets$ $u_i \mapsto (b_j/g_{ij})\, w_j$ ve $k \neq i$ için $u_k \mapsto 0$ olan dönüşüm
-3. $d_1 \mid \dots \mid d_u \gets$ $\bigoplus_{i, j} \mathbb{Z}/g_{ij}$ grubunun değişmez çarpanları (@alg:tnsm-groups algoritmasının 2. ile 7. adımları)
+3. $d_1 \mid \dots \mid d_u \gets$ $\bigoplus_{i, j} \mathbb{Z}/g_{ij}$ grubunun değişmez çarpanları (@alg:tnsm-groups algoritmasının 2'den 7'ye kadar olan adımları)
 4. $d_1, \dots, d_u$ değerlerini ve $\varphi_{ij}$ dönüşümlerini döndürün
 
 $\varphi_{ij}$ dönüşümünün mertebesi $g_{ij}$'dir ve $\operatorname{Hom}(A, B)$'nin mertebesi $\prod_{i, j} g_{ij}$'dir.
@@ -83,7 +83,7 @@ $\varphi_{ij}$ dönüşümünün mertebesi $g_{ij}$'dir ve $\operatorname{Hom}(A
 $A = B = \mathbb{Z}/2 \oplus \mathbb{Z}/4$ için en büyük ortak bölenler $2, 2, 2, 4$'tür. Böylece $\operatorname{End}(A)$ halkasının $32$ elemanı vardır ve bir grup olarak $(\mathbb{Z}/2)^3 \oplus \mathbb{Z}/4$'tür. `examples/A6/hom` içindeki `HomGroups` fonksiyonu bu algoritmayı izler ve `TestHomGroups` testi bu sayıları kontrol eder.
 
 ::: check chk:hadj-hom
-1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Z}/9)$ grubunu bulun ve dönüşümlerini sıralayın.
+1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Z}/9)$ grubunu bulun ve dönüşümlerini listeleyin.
 2. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/4 \oplus \mathbb{Z}, \mathbb{Q}/\mathbb{Z})$ grubunu bulun.
 3. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}/\mathbb{Z}, \mathbb{Z}) = 0$ olduğunu gösterin.
 4. $\operatorname{End}_{\mathbb{Z}}(\mathbb{Z}/3 \oplus \mathbb{Z}/9)$ halkasının mertebesini bulun.

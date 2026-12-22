@@ -57,7 +57,7 @@ $S = M_n(R)$ içinde $e = E_{11}$ alın. Her matris birimi $E_{ij} = E_{i1}E_{11
 :::
 
 ::: example ex:mrt-triangular-not-full (Tam olmayan idempotentleri olan bir üçgensel halka)
-$\Lambda = T_2(k)$, bir $k$ cismi üzerinde üst üçgensel $2 \times 2$ matrislerin halkası olsun; tabanı $E_{11}$, $E_{12}$, $E_{22}$'dir. Taban elemanlarının sıfırdan farklı $aE_{11}b$ çarpımları $E_{11}$ ve $E_{11}E_{11}E_{12} = E_{12}$'dir; bu yüzden $\Lambda E_{11}\Lambda = kE_{11} + kE_{12}$ olur. Sıfırdan farklı $aE_{22}b$ çarpımları $E_{22}$ ve $E_{12}E_{22}E_{22} = E_{12}$'dir; bu yüzden $\Lambda E_{22}\Lambda = kE_{12} + kE_{22}$ olur. İki ideal de $1$'i içermez. Dolayısıyla $\Lambda E_{11} = kE_{11}$ ve $\Lambda E_{22} = kE_{12} + kE_{22}$ projektif modülleri üreteç değildir.
+$\Lambda = T_2(k)$, bir $k$ cismi üzerinde üst üçgen $2 \times 2$ matrislerin halkası olsun; tabanı $E_{11}$, $E_{12}$, $E_{22}$'dir. Taban elemanlarının sıfırdan farklı $aE_{11}b$ çarpımları $E_{11}$ ve $E_{11}E_{11}E_{12} = E_{12}$'dir; bu yüzden $\Lambda E_{11}\Lambda = kE_{11} + kE_{12}$ olur. Sıfırdan farklı $aE_{22}b$ çarpımları $E_{22}$ ve $E_{12}E_{22}E_{22} = E_{12}$'dir; bu yüzden $\Lambda E_{22}\Lambda = kE_{12} + kE_{22}$ olur. İki ideal de $1$'i içermez. Dolayısıyla $\Lambda E_{11} = kE_{11}$ ve $\Lambda E_{22} = kE_{12} + kE_{22}$ projektif modülleri üreteç değildir.
 :::
 
 $R = M_2(k)$ ve $P = RE_{11}$ için @fig:mrt-progenerator, $R$'nin $P^n$'nin bir toplam terimi olduğunu gösterir; burada $n = 2$'dir.

@@ -67,7 +67,7 @@ $R[x]$ halkası üzerinde @prop:talg-adjugate önermesini $xI - A$ matrisine uyg
 $$ (xI - A)\, B(x) = \chi_A(x)\, I , \qquad B(x) = \operatorname{adj}(xI - A) . $$
 $B(x)$'in elemanlarının derecesi en çok $n - 1$'dir. $B(x) = \sum_{k=0}^{n-1} B_k x^k$ yazın ve $B_{-1} = B_n = 0$ ile $c_n = 1$ alın. $x^k$ katsayılarını karşılaştırın:
 $$ B_{k-1} - AB_k = c_k I \qquad (0 \leq k \leq n) . $$
-Soldan $A^k$ ile çarpıp toplayın. Toplam birbirini götürerek sadeleşir:
+Soldan $A^k$ ile çarpıp toplayın. Ardışık terimler birbirini götürür:
 $$ \chi_A(A) = \sum_{k=0}^{n} c_k A^k = \sum_{k=0}^{n} \left( A^k B_{k-1} - A^{k+1} B_k \right) = A^0 B_{-1} - A^{n+1} B_n = 0 . $$
 :::
 
@@ -80,7 +80,7 @@ $M$ sonlu üreteçli bir $R$-modül ve $f: M \to M$ örten bir $R$-doğrusal dö
 :::
 
 ::: proof
-$x \cdot m = f(m)$ ile $M$'yi bir $R[x]$-modülü yapın. $m_1, \dots, m_n$, $M$'yi üretsin. $f$ örten olduğu için bazı $b_{ij} \in R$ değerleri için $m_i = \sum_j b_{ij} x \cdot m_j$ olur. $P = (b_{ij}x)$ alırsak $(I - P)$, $m_j$ sütununu sıfırlar. $\operatorname{adj}(I - P)$ ile çarpın: @eq:talg-adjugate gereğince $\det(I - P)\, m_j = 0$ olur. Şimdi $\det(I - P) = 1 + x q(x)$ olduğundan her $m$ için $m + q(f)(f(m)) = 0$ olur. $f(m) = 0$ ise $m = 0$ olur.
+$x \cdot m = f(m)$ ile $M$'yi bir $R[x]$-modülü yapın. $m_1, \dots, m_n$, $M$'yi üretsin. $f$ örten olduğu için bazı $b_{ij} \in R$ değerleri için $m_i = \sum_j b_{ij} x \cdot m_j$ olur. $P = (b_{ij}x)$ alırsak $(I - P)$, $m_j$'lerin oluşturduğu sütunu sıfırlar. $\operatorname{adj}(I - P)$ ile çarpın: @eq:talg-adjugate gereğince $\det(I - P)\, m_j = 0$ olur. Şimdi $\det(I - P) = 1 + x q(x)$ olduğundan her $m$ için $m + q(f)(f(m)) = 0$ olur. $f(m) = 0$ ise $m = 0$ olur.
 :::
 
 @prop:injf-prufer içindeki Prüfer grubunda $p$ ile çarpma örtendir ve çekirdeği $p$ elemanlıdır: bu grup sonlu üreteçli değildir. $\mathbb{Z}$ üzerinde $2$ ile çarpma birebirdir ama örten değildir. Sonuç olarak, $R^n$'yi üreten $n$ eleman bir taban oluşturur.

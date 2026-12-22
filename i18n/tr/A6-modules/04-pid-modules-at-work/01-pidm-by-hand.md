@@ -30,14 +30,14 @@ Minörler uyuşur: $\Delta_1 = 2$, $2 \times 2$ minörler $8$, $12$ ve $24$'tür
 $C_2 + C_3$ işlemi $4$ ile $6$'yı tek bir sütuna getirir, böylece Öklid algoritması bunlar üzerinde çalışabilir.
 
 ::: example ex:pidm-unimodular-block (Bir elemanı tersinir olan matris)
-$A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$ olsun. Köşedeki $1$ elemanı kendi satırını ve sütununu temizler: $R_2 - 4R_1$, $R_3 - 7R_1$, $C_2 - 2C_1$, $C_3 - 3C_1$. Geriye $\begin{pmatrix} -3 & -6 \\ -6 & -11 \end{pmatrix}$ bloğu kalır ve $R_3 - 2R_2$ onun ikinci satırını $(0, 1)$ yapar. $R_2$ ile $R_3$'ü, $C_2$ ile $C_3$'ü yer değiştirin, $R_3 + 6R_2$ ile temizleyin ve $R_3$'ün işaretini değiştirin:
+$A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 10 \end{pmatrix}$ olsun. Köşedeki $1$ elemanı kendi satırını ve sütununu temizler: $R_2 - 4R_1$, $R_3 - 7R_1$, $C_2 - 2C_1$, $C_3 - 3C_1$. Geriye $\begin{pmatrix} -3 & -6 \\ -6 & -11 \end{pmatrix}$ bloğu kalır ve $R_3 - 2R_2$ onun ikinci satırını $(0, 1)$ yapar. $R_2$ ile $R_3$'ün, $C_2$ ile $C_3$'ün yerini değiştirin, $R_3 + 6R_2$ ile temizleyin ve $R_3$'ün işaretini değiştirin:
 $$ \begin{pmatrix} 1 & 0 & 0 \\ 0 & -3 & -6 \\ 0 & 0 & 1 \end{pmatrix} \to \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & -6 & -3 \end{pmatrix} \to \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 3 \end{pmatrix} , $$
 $$ P = \begin{pmatrix} 1 & 0 & 0 \\ 1 & -2 & 1 \\ -2 & 11 & -6 \end{pmatrix}, \qquad Q = \begin{pmatrix} 1 & -3 & -2 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} . $$
 Burada $\det A = -3$ ve $\Delta_2 = 1$'dir, çünkü $1 \cdot 5 - 2 \cdot 4 = -3$ ve $5 \cdot 10 - 6 \cdot 8 = 2$ minörleri aralarında asaldır. Böylece $\mathbb{Z}^3 / A\mathbb{Z}^3 \cong \mathbb{Z}/3$ olur, bu da devirli bir gruptur.
 :::
 
 ::: example ex:pidm-circulant (Bir dairesel matris)
-$A = \begin{pmatrix} 4 & 6 & 2 \\ 2 & 4 & 6 \\ 6 & 2 & 4 \end{pmatrix}$ olsun. Satırları tek bir satırın devirli kaydırmalarıdır. En küçük eleman $2$'dir. Köşeye bir $2$ getirmek için $C_1$ ile $C_3$'ü yer değiştirin, $R_2 - 3R_1$, $R_3 - 2R_1$, $C_2 - 3C_1$, $C_3 - 2C_1$ ile temizleyin ve geriye kalan blok üzerinde çalışın:
+$A = \begin{pmatrix} 4 & 6 & 2 \\ 2 & 4 & 6 \\ 6 & 2 & 4 \end{pmatrix}$ olsun. Satırları tek bir satırın devirli kaydırmalarıdır. En küçük eleman $2$'dir. Köşeye bir $2$ getirmek için $C_1$ ile $C_3$'ün yerini değiştirin, $R_2 - 3R_1$, $R_3 - 2R_1$, $C_2 - 3C_1$, $C_3 - 2C_1$ ile temizleyin ve geriye kalan blok üzerinde çalışın:
 $$ \begin{pmatrix} 2 & 0 & 0 \\ 0 & -14 & -10 \\ 0 & -10 & -2 \end{pmatrix} \xrightarrow{\text{yer değiştir } R_2, R_3;\ C_2, C_3} \begin{pmatrix} 2 & 0 & 0 \\ 0 & -2 & -10 \\ 0 & -10 & -14 \end{pmatrix} \xrightarrow{R_3 - 5R_2,\ C_3 - 5C_2,\ -R_2} \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 36 \end{pmatrix} , $$
 $$ P = \begin{pmatrix} 1 & 0 & 0 \\ 2 & 0 & -1 \\ 7 & 1 & -5 \end{pmatrix}, \qquad Q = \begin{pmatrix} 0 & 1 & -5 \\ 0 & 0 & 1 \\ 1 & -2 & 7 \end{pmatrix} . $$
 Her eleman çifttir, bu yüzden $\Delta_1 = 2$'dir. $2 \times 2$ minörler $\pm 4$, $\pm 20$ ve $\pm 28$ değerlerini alır, en büyük ortak bölenleri $4$'tür ve $\det A = 144$'tür. Böylece $d_1 = 2$, $d_2 = 4/2 = 2$, $d_3 = 144/4 = 36$ olur ve $\mathbb{Z}^3 / A\mathbb{Z}^3 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/36$ bulunur.
@@ -56,7 +56,7 @@ sonunda $R_2 - (x - 1)R_1$ ve $C_2 + (x - 1)C_1$ işlemleri uygulanır. Böylece
 :::
 
 ::: example ex:pidm-poly-two (Ortak bir çarpan)
-$\mathbb{Q}[x]$ üzerinde $A = \begin{pmatrix} x^2 & x \\ x & x^2 \end{pmatrix}$ olsun. Derecesi en küçük eleman $x$'tir. $C_1$ ile $C_2$'yi yer değiştirin, sonra $R_2 - xR_1$ ve $C_2 - xC_1$ ile temizleyin ve $R_2$'nin işaretini değiştirin:
+$\mathbb{Q}[x]$ üzerinde $A = \begin{pmatrix} x^2 & x \\ x & x^2 \end{pmatrix}$ olsun. Derecesi en küçük eleman $x$'tir. $C_1$ ile $C_2$'nin yerini değiştirin, sonra $R_2 - xR_1$ ve $C_2 - xC_1$ ile temizleyin ve $R_2$'nin işaretini değiştirin:
 $$ \begin{pmatrix} x & x^2 \\ x^2 & x \end{pmatrix} \to \begin{pmatrix} x & x^2 \\ 0 & x - x^3 \end{pmatrix} \to \begin{pmatrix} x & 0 \\ 0 & x^3 - x \end{pmatrix} . $$
 Kontrol: $\Delta_1 = x$ ve $\Delta_2 = \det A = x^4 - x^2$, bu yüzden $d_2 = x^3 - x = x(x - 1)(x + 1)$.
 :::

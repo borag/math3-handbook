@@ -24,7 +24,7 @@ $$ M = N \oplus \bigoplus_{j \in J} S_j . $$ {#eq:ssm-complement}
 :::
 
 ::: proof
-$N + \sum_{j \in J} S_j$ toplamının direkt olduğu $J \subseteq I$ alt kümelerinin kümesi $P$ olsun ve $P$'yi içerme ile sıralayalım. $P$, $\varnothing$ kümesini içerir. $\mathcal{C}$, $P$'de bir zincir ve $U$ onun birleşimi olsun. $j_1, \dots, j_r \in U$ olmak üzere $0 = n + s_{j_1} + \dots + s_{j_r}$ bağıntısı sonlu sayıda indis içerir. Bu indislerin hepsi zincirin tek bir üyesinde bulunur ve orada toplam direkt olduğundan bütün terimler $0$'dır. Demek ki $U \in P$ ve $U$, $\mathcal{C}$'nin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince $P$'nin bir maksimal elemanı $J$ vardır.
+$N + \sum_{j \in J} S_j$ toplamının direkt olduğu $J \subseteq I$ alt kümelerinin kümesi $P$ olsun ve $P$'yi içerme ile sıralayalım. $P$, $\varnothing$ kümesini içerir. $\mathcal{C}$, $P$'de bir zincir ve $U$ onun birleşimi olsun. $j_1, \dots, j_r \in U$ olmak üzere $0 = n + s_{j_1} + \dots + s_{j_r}$ bağıntısı sonlu sayıda indis içerir. Bu indislerin hepsi zincirin bir üyesinde birlikte bulunur ve orada toplam direkt olduğundan bütün terimler $0$'dır. Demek ki $U \in P$ ve $U$, $\mathcal{C}$'nin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince $P$'nin bir maksimal elemanı $J$ vardır.
 
 $Q = N \oplus \bigoplus_{j \in J} S_j$ olsun. $i \in I$ için $S_i \cap Q$, basit $S_i$ modülünün bir alt modülüdür, dolayısıyla $0$ ya da $S_i$'dir. $0$ ise $i \notin J$ olur ve $N$, $j \in J$ için $S_j$'ler ve $S_i$'nin toplamı direkttir. Gerçekten, $q \in Q$ için $0 = q + s_i$ eşitliğinden $s_i = -q \in Q \cap S_i = 0$ bulunur, yani $q = 0$ olur. Sonra $Q$ toplamı direkt olduğundan bütün terimler $0$'dır. O zaman $J \cup \{i\} \in P$ olur ve bu, $J$'nin seçimiyle çelişir. Demek ki her $i$ için $S_i \subseteq Q$ ve $Q = M$.
 :::
@@ -64,11 +64,11 @@ Bir bölme halkası $D$ üzerindeki bir $V$ vektör uzayı için $Dv$ doğrular�
 $\mathbb{Z}/6 = \mathbb{Z}/2 \oplus \mathbb{Z}/3$ grubu yarı basittir. $\mathbb{Z}/4$ grubu yarı basit değildir: tek basit alt modülü $2\mathbb{Z}/4$'tür (@fig:ssm-simple), dolayısıyla basit alt modüllerinin toplamı $\mathbb{Z}/4$'ün tamamı değildir. Üçüncü biçimde ise $2\mathbb{Z}/4$ alt modülünün tümleyeni yoktur. $\mathbb{Z}$ grubu yarı basit değildir, çünkü hiç basit alt modülü yoktur (@pit:ssm-no-simple-quotient).
 
 ::: example ex:ssm-infinite-sum (Bütün asallar üzerinde bir toplam ve bir çarpım)
-Bütün $p$ asalları üzerinden $M = \bigoplus_p \mathbb{Z}/p$ ve $P = \prod_p \mathbb{Z}/p$ olsun. $M$ toplamı tanım gereği yarı basittir ve sonlu üreteçli değildir. $P$ çarpımı, $M$'yi sonlu sayıda sıfırdan farklı terimi olan diziler olarak içerir. $P$'nin $u = (1, 1, 1, \dots)$ elemanının mertebesi sonsuzdur, çünkü $p > n$ olan bir asalın yerinde $nu$, $0$ değildir. Dolayısıyla $\mathbb{Z}u \cong \mathbb{Z}$, $P$ içinde yer alır. Yarı basit bir modülün alt modülü yarı basittir (aşağıda @prop:ssm-sub-quotient), $\mathbb{Z}$ ise değildir, bu yüzden $P$ yarı basit değildir. Burada $P$'nin basit alt modülleri, kendi yerlerindeki $\mathbb{Z}/p$'lerdir ve toplamları $P$ değil, $M$'dir.
+Bütün $p$ asalları üzerinden $M = \bigoplus_p \mathbb{Z}/p$ ve $P = \prod_p \mathbb{Z}/p$ olsun. $M$ toplamı tanım gereği yarı basittir ve sonlu üreteçli değildir. $P$ çarpımı, $M$'yi yalnızca sonlu sayıda terimi sıfırdan farklı olan diziler olarak içerir. $P$'nin $u = (1, 1, 1, \dots)$ elemanının mertebesi sonsuzdur, çünkü $p > n$ olan bir asalın yerinde $nu$, $0$ değildir. Dolayısıyla $\mathbb{Z}u \cong \mathbb{Z}$, $P$ içinde yer alır. Yarı basit bir modülün alt modülü yarı basittir (aşağıda @prop:ssm-sub-quotient), $\mathbb{Z}$ ise değildir, bu yüzden $P$ yarı basit değildir. Burada $P$'nin basit alt modülleri, kendi yerlerindeki $\mathbb{Z}/p$'lerdir ve toplamları $P$ değil, $M$'dir.
 :::
 
 ::: proposition prop:ssm-sub-quotient (Alt modüller, bölüm modülleri ve toplamlar)
-Yarı basit modüllerin alt modülleri, bölümleri ve direkt toplamları yarı basittir.
+Yarı basit modüllerin alt modülleri, bölüm modülleri ve direkt toplamları yarı basittir.
 :::
 
 ::: proof

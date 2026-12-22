@@ -47,7 +47,7 @@ $D$ bir bölme halkası olsun. $M_n(D)$ halkasının merkezinin, $c$ elemanı $D
 :::
 
 ::: exercise exr:artw-q-c3c3 {level=2}
-$\mathbb{Q}[C_3 \times C_3] \cong \mathbb{Q} \times \mathbb{Q}(\zeta_3)^4$ ve $\mathbb{Q}[C_9] \cong \mathbb{Q} \times \mathbb{Q}(\zeta_3) \times \mathbb{Q}(\zeta_9)$ olduğunu gösterin. İki halkanın, $\mathbb{C}$ üzerinde ikisi de $\mathbb{C}^9$ olsa bile, izomorf olmadığını gösterin.
+$\mathbb{Q}[C_3 \times C_3] \cong \mathbb{Q} \times \mathbb{Q}(\zeta_3)^4$ ve $\mathbb{Q}[C_9] \cong \mathbb{Q} \times \mathbb{Q}(\zeta_3) \times \mathbb{Q}(\zeta_9)$ olduğunu gösterin. İki halkanın, $\mathbb{C}$ üzerinde ikisi de $\mathbb{C}^9$ olduğu hâlde, izomorf olmadığını gösterin.
 :::
 
 ::: exercise exr:artw-brauer-fails {level=2}
@@ -62,11 +62,11 @@ $k$, $\operatorname{char} k = p > 0$ olan bir cisim olsun ve $A$, $k$ üzerinde 
 :::
 
 ::: exercise exr:artw-central-idempotents {level=3}
-$R \cong R_1 \times \dots \times R_r$ olsun ve her $R_i$ basit olsun. $R$'nin her iki yanlı idealinin, bir $S$ alt kümesi için $\prod_{i \in S} R_i$ biçiminde olduğunu gösterin; böylece $R$'nin tam olarak $2^r$ tane iki yanlı ideali vardır. $e_i$, $R_i$'nin birimini $R$'nin bir elemanı olarak göstersin. $e_1, \dots, e_r$ elemanlarının, $0$ dışında iki ortogonal merkezî idempotentin toplamı olmayan, $e \neq 0$ merkezî idempotentlerin tamamı olduğunu gösterin.
+$R \cong R_1 \times \dots \times R_r$ olsun ve her $R_i$ basit olsun. $R$'nin her iki yanlı idealinin, bir $S$ alt kümesi için $\prod_{i \in S} R_i$ biçiminde olduğunu gösterin; böylece $R$'nin tam olarak $2^r$ tane iki yanlı ideali vardır. $e_i$, $R_i$'nin birimini $R$'nin bir elemanı olarak göstersin. $e_1, \dots, e_r$ elemanlarının, $0$'dan farklı iki ortogonal merkezî idempotentin toplamı olmayan, $e \neq 0$ merkezî idempotentlerin tamamı olduğunu gösterin.
 :::
 
 ::: exercise exr:artw-dim8 {level=3}
-1. İzomorfizma farkıyla $8$ boyutlu yarı basit $\mathbb{C}$-cebirlerini sıralayın.
+1. İzomorfizma farkıyla $8$ boyutlu yarı basit $\mathbb{C}$-cebirlerini listeleyin.
 2. $M_2(\mathbb{C})^2$ halkasının hiçbir $G$ grubu için $\mathbb{C}[G]$ olmadığını gösterin. Diğer ikisinden hangisi, $G$ değişmeli bir grup olmak üzere, $\mathbb{C}[G]$ biçimindedir?
 :::
 
@@ -93,7 +93,7 @@ Artin, sol ideallerde her iki zincir koşulunu da varsaydı. Bu alıştırma, az
 ::: exercise exr:artw-compute {level=2 compute=true}
 `examples/A6/wedderburn` içindeki `CyclicQ`, `RealCyclic` ve `AbelianQ` fonksiyonlarını ya da @alg:artw-blocks algoritmasını izleyen kendi programınızı kullanın.
 
-1. $n \leq 24$ için $\mathbb{Q}[C_n]$ halkasındaki cisimlerin boyutlarını ve $\mathbb{R}[C_n] \cong \mathbb{R}^a \times \mathbb{C}^b$ olacak şekilde $(a, b)$ ikilisini sıralayın. $a + 2b = n$ olduğunu kontrol edin.
+1. $n \leq 24$ için $\mathbb{Q}[C_n]$ halkasındaki cisimlerin boyutlarını ve $\mathbb{R}[C_n] \cong \mathbb{R}^a \times \mathbb{C}^b$ olacak şekilde $(a, b)$ ikilisini listeleyin. $a + 2b = n$ olduğunu kontrol edin.
 2. $n \leq 24$ için hangi $n$ değerlerinde $\mathbb{Q}[C_n]$ ve $\mathbb{R}[C_n]$ halkalarının çarpan sayısı aynıdır?
 3. $16$ mertebeli beş değişmeli grubun beş farklı $\mathbb{Q}[G]$ halkası verdiğini gösterin.
 :::

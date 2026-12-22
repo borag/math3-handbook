@@ -8,10 +8,10 @@ reviewed_by: ""
 
 ## Tanım
 
-Bir halkanın tersinir elemanının iki yandan tersi vardır (@def:rng-unit). Paydası tek olan $a/b$ kesirlerinden oluşan $\mathbb{Z}_{(2)}$ halkasında tersinir elemanlar, payı da tek olan kesirlerdir. Tersinir olmayan elemanlar ise payı çift olan kesirlerdir (@prop:idom-local). Bu tür iki kesrin toplamının payı yine çifttir (@fig:flen-local). Krull-Schmidt teoreminin ispatı için gereken özellik budur.
+Bir halkanın tersinir elemanının iki yandan tersi vardır (@def:rng-unit). Paydası tek sayı olan $a/b$ kesirlerinden oluşan $\mathbb{Z}_{(2)}$ halkasında tersinir elemanlar, payı da tek sayı olan kesirlerdir. Tersinir olmayan elemanlar ise payı çift olan kesirlerdir (@prop:idom-local). Bu tür iki kesrin toplamının payı yine çifttir (@fig:flen-local). Krull-Schmidt teoreminin ispatı için gereken özellik budur.
 
 ::: definition def:flen-local-ring (Yerel halka)
-Bir $R \neq 0$ halkasında tersinir olmayan her iki elemanın toplamı da tersinir değilse bu halkaya **yerel halka** (local ring) denir.
+Bir $R \neq 0$ halkasında tersinir olmayan herhangi iki elemanın toplamı da tersinir değilse bu halkaya **yerel halka** (local ring) denir.
 :::
 
 ::: figure fig:flen-local {fig=a6-flen-local width=0.85}
@@ -29,7 +29,7 @@ $R$ bir yerel halka olsun ve $\mathfrak{m}$ onun tersinir olmayan elemanlarını
 ::: proof
 Önce $0$ ve $1$'in tek idempotent elemanlar olduğunu gösterelim. Gerçekten, $e^2 = e$ ve $e \neq 0, 1$ ise $e(1 - e) = 0$ olur ve $1 - e \neq 0$ olduğundan $e$ tersinir değildir. Aynı şekilde $1 - e$ de tersinir değildir. Ama toplamları olan $1$ tersinirdir.
 
-Madde 1 için $yx = 1$ olsun. O zaman $(xy)^2 = x(yx)y = xy$ olur, yani $xy = 0$ ya da $xy = 1$ olur. $xy = 0$ ise $x = x(yx) = (xy)x = 0$ olur ve $1 = yx = 0$ çıkar. $R \neq 0$ olduğundan bu yanlıştır. Demek ki $xy = 1$ ve $x$ tersinirdir. Bunun yerine $x$'in sağ tersi varsa rolleri değiştirin.
+Madde 1 için $yx = 1$ olsun. O zaman $(xy)^2 = x(yx)y = xy$ olur, yani $xy = 0$ ya da $xy = 1$ olur. $xy = 0$ ise $x = x(yx) = (xy)x = 0$ olur ve $1 = yx = 0$ çıkar. $R \neq 0$ olduğundan bu yanlıştır. Demek ki $xy = 1$ ve $x$ tersinirdir. Bunun yerine $x$'in sağ tersi varsa $x$ ile $y$'nin rollerini birbiriyle değiştirin.
 
 Madde 2 için $x \in \mathfrak{m}$ ve $r \in R$ olsun. $rx$ bir $u$ tersinir elemanı olsaydı $(u^{-1}r)x = 1$ olurdu ve 1. madde gereğince $x$ tersinir olurdu. Demek ki $rx \in \mathfrak{m}$ ve aynı şekilde $xr \in \mathfrak{m}$ olur. Ayrıca $0 \in \mathfrak{m}$ ve $-x = (-1)x \in \mathfrak{m}$ olur. Tanımla birlikte bunlar, $\mathfrak{m}$'nin bir iki yanlı ideal olduğunu gösterir ve $1 \notin \mathfrak{m}$ olduğundan $\mathfrak{m} \neq R$ olur. $L \neq R$ olan bir sol idealin tersinir elemanı yoktur, bu yüzden $L \subseteq \mathfrak{m}$ olur. Yani $\mathfrak{m}$ tek maksimal sol idealdir. 3. madde için $x \notin \mathfrak{m}$ ise $x$ tersinirdir, dolayısıyla $x + \mathfrak{m}$, $R/\mathfrak{m}$ halkasının tersinir elemanıdır.
 :::
@@ -54,7 +54,7 @@ $M$ sonlu uzunluklu olsun. O zaman $M$ ancak ve ancak $\operatorname{End}_R(M)$ 
 ::: proof
 $\operatorname{End}_R(M)$ yerel ise $0$ değildir, yani $M \neq 0$ olur ve tek idempotent elemanları $0$ ile $1$'dir. Dolayısıyla @thm:lmod-summands-idempotents gereğince $M$ ayrışmazdır.
 
-Şimdi $M$ ayrışmaz olsun. O zaman $\operatorname{End}_R(M) \neq 0$ olur ve @cor:flen-nilpotent-or-unit gereğince tersinir olmayan elemanları nilpotent endomorfizmalardır. $f$ ve $g$ tersinir olmayan elemanlar olsun ve $f + g = u$ tersinir olsun. O zaman $u^{-1}f + u^{-1}g = 1$ olur. $f = uh$ olduğundan $h = u^{-1}f$ tersinir değildir, dolayısıyla bir $m$ için $h^m = 0$ olur. O zaman $u^{-1}g = 1 - h$ tersinirdir ve tersi $1 + h + \dots + h^{m-1}$ olur. Yani $g = u(1 - h)$ tersinirdir, bu da yanlıştır.
+Şimdi $M$ ayrışmaz olsun. O zaman $\operatorname{End}_R(M) \neq 0$ olur ve @cor:flen-nilpotent-or-unit gereğince tersinir olmayan elemanları nilpotent endomorfizmalardır. $f$ ve $g$ tersinir olmayan elemanlar olsun ve $f + g = u$ elemanının tersinir olduğunu varsayalım. O zaman $u^{-1}f + u^{-1}g = 1$ olur. $f = uh$ olduğundan $h = u^{-1}f$ tersinir değildir, dolayısıyla bir $m$ için $h^m = 0$ olur. O zaman $u^{-1}g = 1 - h$ tersinirdir ve tersi $1 + h + \dots + h^{m-1}$ olur. Yani $g = u(1 - h)$ tersinirdir, bu da yanlıştır.
 :::
 
 Örneğin $\operatorname{End}(\mathbb{Z}/8) \cong \mathbb{Z}/8$ yereldir. $\mathbb{Z}$ ayrışmaz olduğu hâlde $\operatorname{End}(\mathbb{Z}) \cong \mathbb{Z}$ yerel değildir.

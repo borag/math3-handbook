@@ -33,7 +33,7 @@ $M = S_1 \oplus \dots \oplus S_r$ olsun; burada $S_i$ basittir. $S$ basit ve $D 
 :::
 
 ::: proof
-Sonlu bir direkt toplama giden bir dönüşüm, bileşenlerinin ailesidir. Bu yüzden sağ $D$-uzayları olarak $\operatorname{Hom}_R(S, M) \cong \bigoplus_i \operatorname{Hom}_R(S, S_i)$. @thm:ssm-schur gereğince $S_i \not\cong S$ ise $\operatorname{Hom}_R(S, S_i) = 0$. $\alpha : S \to S_i$ bir izomorfizma ise, her $S \to S_i$ dönüşümü bir $d \in D$ için $\alpha \circ d$ biçimindedir. Böylece bu toplam teriminin boyutu $1$'dir ve boyutların toplamı $n_S$ eder.
+Sonlu bir direkt toplama giden bir dönüşüm, bileşenlerinin ailesidir. Bu yüzden sağ $D$-uzayları olarak $\operatorname{Hom}_R(S, M) \cong \bigoplus_i \operatorname{Hom}_R(S, S_i)$. @thm:ssm-schur gereğince $S_i \not\cong S$ ise $\operatorname{Hom}_R(S, S_i) = 0$. $\alpha : S \to S_i$ bir izomorfizma ise, her $S \to S_i$ dönüşümü tek bir $d \in D$ için $\alpha \circ d$ biçimindedir. Böylece bu toplam teriminin boyutu $1$'dir ve boyutların toplamı $n_S$ eder.
 :::
 
 $V$ üzerinde bir $A$ operatörü ve $S = k[x]/(x - \lambda)$ için, bir $S \to V_A$ dönüşümü, $1$'in görüntüsü $v$ ile belirlenir ve $v$, $Av = \lambda v$ sağlayan herhangi bir vektör olabilir. Yani $\operatorname{Hom}(S, V_A)$, $\lambda$ özdeğerinin özuzayıdır ve köşegenleştirilebilir bir $A$ için katlılık onun boyutudur. $M = \mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/3$ ve $S = \mathbb{Z}/2$ için, $S \to M$ dönüşümleri $2v = 0$ olan $v$ elemanlarıyla verilir. Bunlar $(\mathbb{Z}/2)^2$ oluşturur, dolayısıyla $n_S = 2$.
@@ -59,7 +59,7 @@ yani bileşke, matris çarpımıdır. Böylece $f \mapsto (f_{ab})$, $\operatorn
 $S_1 \not\cong S_2$ olmak üzere $M = S_1^2 \oplus S_2$ modülü ve bir endomorfizmanın matrisi. $S_1$'in iki kopyası arasındaki elemanlar $D_1 = \operatorname{End}(S_1)$ içindedir, $S_2$'nin elemanı $D_2$ içindedir ve $S_1$ ile $S_2$ arasındaki elemanlar Schur lemması gereğince $0$'dır. Yani $\operatorname{End}(M) \cong M_2(D_1) \times D_2$.
 :::
 
-@fig:ssm-isotypic matrislerin biçimini gösteriyor. Örneğin $\mathbb{Q}$ üzerinde $A = \operatorname{diag}(2, 2, 3)$ olsun. O zaman $S_1 = \mathbb{Q}[x]/(x - 2)$ ve $S_2 = \mathbb{Q}[x]/(x - 3)$ için $V_A \cong S_1^2 \oplus S_2$ ve $D_1 = D_2 = \mathbb{Q}$ olur. Teorem, $A$ ile değişen matrislerin $5$ boyutlu $M_2(\mathbb{Q}) \times \mathbb{Q}$ halkasını oluşturduğunu söyler. Bunlar, keyfî bir $2 \times 2$ bloğu ve bir $1 \times 1$ bloğu olan blok köşegen matrislerdir ve doğrudan bir hesap bunu doğrular.
+@fig:ssm-isotypic matrislerin biçimini gösteriyor. Örneğin $\mathbb{Q}$ üzerinde $A = \operatorname{diag}(2, 2, 3)$ olsun. O zaman $S_1 = \mathbb{Q}[x]/(x - 2)$ ve $S_2 = \mathbb{Q}[x]/(x - 3)$ için $V_A \cong S_1^2 \oplus S_2$ ve $D_1 = D_2 = \mathbb{Q}$ olur. Teorem, $A$ ile değişmeli olan matrislerin $5$ boyutlu $M_2(\mathbb{Q}) \times \mathbb{Q}$ halkasını oluşturduğunu söyler. Bunlar, keyfî bir $2 \times 2$ bloğu ve bir $1 \times 1$ bloğu olan blok köşegen matrislerdir ve doğrudan bir hesap bunu doğrular.
 
 ## Kaide
 
@@ -76,7 +76,7 @@ $n \geq 2$ olsun ve $r$, $n$'yi bölen farklı asalların çarpımı olsun. O za
 :::
 
 ::: proof
-$\mathbb{Z}/n$ içindeki bir basit alt modül, $p \mid n$ olmak üzere mertebesi bir $p$ asalı olan alt gruptur. Devirli $\mathbb{Z}/n$ grubunun, $n$'yi bölen her mertebe için bir alt grubu vardır ve $p$ mertebeli olan $n/p$ ile üretilir. Böylece kaide, $p \mid n$ olan $n/p$ elemanlarıyla üretilen alt gruptur; bu da onların en büyük ortak böleni ile üretilir. $q^e$, $q$ asalının $n$ içindeki tam kuvveti ise, $n/p$ sayıları arasında $q$'nün en küçük kuvveti $q^{e-1}$'dir. Dolayısıyla en büyük ortak bölen $n/r$'dir ve onun ürettiği alt grubun mertebesi $r$'dir. Bu alt grup, ancak ve ancak $r = n$ ise $\mathbb{Z}/n$'nin tamamıdır. $k[x]/(f)$ için ispat aynıdır: alt modüller, $f$'nin monik bölenleri $g$ için $(g)/(f)$ olur ve mertebe yerine, monik indirgenemez bir $h$ için $\dim k[x]/(h) = \deg h$ kullanılır.
+$\mathbb{Z}/n$ içindeki bir basit alt modül, $p \mid n$ olmak üzere mertebesi bir $p$ asalı olan alt gruptur. Devirli $\mathbb{Z}/n$ grubunun, $n$'yi bölen her mertebe için tek bir alt grubu vardır ve $p$ mertebeli olan $n/p$ ile üretilir. Böylece kaide, $p \mid n$ olan $n/p$ elemanlarıyla üretilen alt gruptur; bu da onların en büyük ortak böleni ile üretilir. $q^e$, $q$ asalının $n$ içindeki tam kuvveti ise, $n/p$ sayıları arasında $q$'nün en küçük kuvveti $q^{e-1}$'dir. Dolayısıyla en büyük ortak bölen $n/r$'dir ve onun ürettiği alt grubun mertebesi $r$'dir. Bu alt grup, ancak ve ancak $r = n$ ise $\mathbb{Z}/n$'nin tamamıdır. $k[x]/(f)$ için ispat aynıdır: alt modüller, $f$'nin monik bölenleri $g$ için $(g)/(f)$ olur ve mertebe yerine, monik indirgenemez bir $h$ için $\dim k[x]/(h) = \deg h$ kullanılır.
 :::
 
 $n = 72 = 2^3 \cdot 3^2$ için $r = 6$ bulunur ve $\operatorname{soc}(\mathbb{Z}/72)$, $12$ ile üretilen, mertebesi $6$ olan alt gruptur (@fig:ssm-socle). Onun iki basit alt modülü $36$ ve $24$ ile üretilir ve mertebeleri $2$ ve $3$'tür. $f = x^n$ için $r = x$ bulunur ve $k[x]/(x^n)$ modülünün kaidesi, $x^{n-1}$ ile gerilen doğrudur. Operatör dilinde bu, nilpotent Jordan bloğunun çekirdeğidir; bir doğrudur, oysa modülün boyutu $n$'dir.
@@ -88,5 +88,5 @@ $\mathbb{Z}/72$ grubunun on iki alt grubu, içermeye göre sıralanmış; $(d)$,
 ::: check chk:ssm-isotypic
 1. $\mathbb{Z}/2 \oplus \mathbb{Z}/2 \oplus \mathbb{Z}/3$ modülünün izotipik bileşenlerini ve endomorfizma halkasını bulun.
 2. $\operatorname{soc}(\mathbb{Z}/100)$ ve $\operatorname{soc}(\mathbb{Z}/4 \oplus \mathbb{Z}/2)$ kaidelerini bulun.
-3. $\operatorname{diag}(1, 1, 1, 2)$ ile değişen matrislerin boyutu kaçtır?
+3. $\operatorname{diag}(1, 1, 1, 2)$ ile değişmeli olan matrislerin boyutu kaçtır?
 :::

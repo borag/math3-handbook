@@ -30,9 +30,9 @@ $$ (\mathrm{id}_S \otimes f)(1 \otimes e_j) = 1 \otimes \sum_i a_{ij} e_i = \sum
 Yani $f$'nin baz değişiminin matrisi $\varphi(A) = [\varphi(a_{ij})]$ olur: baz değişimi $\varphi$'yi her elemana uygular. $\varphi$ bir halka homomorfizması olduğundan $\varphi(AB) = \varphi(A)\varphi(B)$ ve $\det \varphi(A) = \varphi(\det A)$ olur.
 
 ::: example ex:tnsm-base-change-matrix ($p$ modülünde bir tam sayı matrisi)
-$\mathbb{Z}$ üzerinde $A = \begin{bmatrix} 2 & 1 \\ 1 & 3 \end{bmatrix}$ olsun. Smith normal biçimi $\operatorname{diag}(1, 5)$'tir, bu yüzden eş çekirdeği $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/5$ olur. $\det A = 5$ olduğundan, $A$'nın $\mathbb{Q}$'ya ya da $p \neq 5$ için $\mathbb{F}_p$'ye baz değişimi tersinirdir. $\mathbb{F}_5$ üzerinde çekirdek $(1, 3)$ ile gerilir, çünkü $2 + 3$ ve $1 + 9$ sayıları $5$ modülünde $0$'dır.
+$\mathbb{Z}$ üzerinde $A = \begin{bmatrix} 2 & 1 \\ 1 & 3 \end{bmatrix}$ olsun. Smith normal biçimi $\operatorname{diag}(1, 5)$'tir, bu yüzden koçekirdeği $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/5$ olur. $\det A = 5$ olduğundan, $A$'nın $\mathbb{Q}$'ya ya da $p \neq 5$ için $\mathbb{F}_p$'ye baz değişimi tersinirdir. $\mathbb{F}_5$ üzerinde çekirdek $(1, 3)$ ile gerilir, çünkü $2 + 3$ ve $1 + 9$ sayıları $5$ modülünde $0$'dır.
 
-Baz değişimi koçekirdekleri korur (@thm:tnsm-right-exact): @prop:tnsm-cyclic-groups ile $\varphi(A)$'nın eş çekirdeği $\mathbb{F}_p \otimes \mathbb{Z}/5 \cong \mathbb{Z}/\gcd(p, 5)$ olur. Bu, $p = 5$ için $\mathbb{F}_5$, diğer durumlarda $0$'dır. Baz değişimi çekirdekleri korumaz: $A$, $\mathbb{Z}$ üzerinde birebirdir ama $\mathbb{F}_5$ üzerinde değildir.
+Baz değişimi koçekirdekleri korur (@thm:tnsm-right-exact): @prop:tnsm-cyclic-groups ile $\varphi(A)$'nın koçekirdeği $\mathbb{F}_p \otimes \mathbb{Z}/5 \cong \mathbb{Z}/\gcd(p, 5)$ olur. Bu, $p = 5$ için $\mathbb{F}_5$, diğer durumlarda $0$'dır. Baz değişimi çekirdekleri korumaz: $A$, $\mathbb{Z}$ üzerinde birebirdir ama $\mathbb{F}_5$ üzerinde değildir.
 :::
 
 ## Karmaşıklaştırma
@@ -56,7 +56,7 @@ burada $i$, $-1$'in karekökleri olan $2$ ve $-2$'ye gider. $e = 3 + 4i$ ve $1 -
 :::
 
 ::: figure fig:tnsm-scalars {fig=a6-tnsm-scalars width=0.9}
-$p = 2, 3, 5$ için $\mathbb{Z}[i]/(p)$ içindeki $a + bi$ elemanları; $a$ yatay, $b$ dikey eksendedir. $0$ noktası içi boştur, tersinir elemanlar siyahtır. (a) Nilpotent $1 + i$. (b) Sıfırdan farklı sekiz elemanın hepsi tersinirdir, çünkü $\mathbb{Z}[i]/(3)$ bir cisimdir. (c) Tersinir olmayan sıfırdan farklı elemanlar $a + 2b = 0$ ve $a - 2b = 0$ doğruları üzerindedir; bunlar $1 - e$ ve $e$ elemanlarının katlarıdır. Diğer $16 = 4 \cdot 4$ nokta $\mathbb{F}_5 \times \mathbb{F}_5$ halkasının tersinir elemanlarıdır.
+$p = 2, 3, 5$ için $\mathbb{Z}[i]/(p)$ içindeki $a + bi$ elemanları; $a$ yatay, $b$ düşey eksendedir. $0$ noktası içi boştur, tersinir elemanlar siyahtır. (a) Nilpotent $1 + i$. (b) Sıfırdan farklı sekiz elemanın hepsi tersinirdir, çünkü $\mathbb{Z}[i]/(3)$ bir cisimdir. (c) Tersinir olmayan sıfırdan farklı elemanlar $a + 2b = 0$ ve $a - 2b = 0$ doğruları üzerindedir; bunlar $1 - e$ ve $e$ elemanlarının katlarıdır. Diğer $16 = 4 \cdot 4$ nokta $\mathbb{F}_5 \times \mathbb{F}_5$ halkasının tersinir elemanlarıdır.
 :::
 
 @sec:tnsm-algebras bu çarpımı açıklar ve @sec:tnsm-fields, $\mathbb{F}_p$ yerine bir $L$ cismini koyar.

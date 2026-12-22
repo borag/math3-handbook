@@ -17,7 +17,7 @@ $M$ modülü $m_1, \dots, m_n$ ile üretilsin ve bağıntıların modülü $K$ o
 $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operatorname{Fitt}_2(M) \subseteq \dots \subseteq R . $$
 :::
 
-Uygulamada, sütunları $K$'yı üreten bir $A$ sunum matrisi kullanırız (@def:modh-presentation).
+Uygulamada, sütunları $K$'yi üreten bir $A$ sunum matrisi kullanırız (@def:modh-presentation).
 
 ::: lemma lem:talg-fitting-matrix (Bir sunum matrisinin minörleri)
 $n \times k$ boyutlu bir $A$ matrisinin sütunları, $m_1, \dots, m_n$ için $K$ bağıntılarını üretsin. O zaman $0 \leq j < n$ için $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ olur. $B$ ve $C$ matrisleri için $I_r(BC) \subseteq I_r(B)$ olur ve her tersinir $P$ için $I_r(PB) = I_r(B)$ olur.
@@ -79,7 +79,7 @@ Girdi: $n \times k$ boyutlu bir tam sayı matrisi $A$. Çıktı: $\operatorname{
 1. $j = 0, 1, \dots, n$ için:
 2. $\quad r \gets n - j$; $r = 0$ ise $g_j \gets 1$ yapın ve sonraki $j$'ye geçin
 3. $\quad g_j \gets 0$
-4. $\quad$ her $r$ satır kümesi ve her $r$ sütun kümesi için: $g_j \gets \gcd(g_j, \text{minör})$
+4. $\quad$ $r$ satırdan oluşan her küme ve $r$ sütundan oluşan her küme için: $g_j \gets \gcd(g_j, \text{minör})$
 5. $g_0, \dots, g_n$ değerlerini döndürün
 :::
 

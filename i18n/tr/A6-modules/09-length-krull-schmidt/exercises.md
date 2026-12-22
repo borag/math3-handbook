@@ -19,7 +19,7 @@ $\mathbb{Z}(p^\infty)$ modülünün sonlu üreteçli olmadığını gösterin. H
 :::
 
 ::: exercise exr:flen-which-finite {level=1}
-$\mathbb{Z}/8 \oplus \mathbb{Z}/9$, $\mathbb{Q}$, $\mathbb{Z}(2^\infty) \oplus \mathbb{Z}/2$ ve $\mathbb{Q}/\mathbb{Z}$ modüllerinden hangilerinin uzunluğu sonludur? Uzunluk sonluysa değerini yazın.
+$\mathbb{Z}/8 \oplus \mathbb{Z}/9$, $\mathbb{Q}$, $\mathbb{Z}(2^\infty) \oplus \mathbb{Z}/2$ ve $\mathbb{Q}/\mathbb{Z}$ $\mathbb{Z}$-modüllerinden hangilerinin uzunluğu sonludur? Uzunluk sonluysa değerini yazın.
 :::
 
 ::: exercise exr:flen-matrix-length {level=2}

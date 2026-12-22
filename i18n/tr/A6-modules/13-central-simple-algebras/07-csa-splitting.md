@@ -27,7 +27,7 @@ $i \otimes 1 \mapsto I$, $j \otimes 1 \mapsto J$ ve $1 \otimes z \mapsto z \cdot
 :::
 
 ::: proof
-Burada $I^2 = J^2 = -1$ ve $JI = \begin{bmatrix} 0 & -\mathrm{i} \\ -\mathrm{i} & 0 \end{bmatrix} = -IJ$ olur. Dolayısıyla @lem:csa-quaternion-maps, $f(i) = I$ ve $f(j) = J$ olan bir $f : \mathbb{H} \to M_2(\mathbb{C})$ $\mathbb{R}$-cebir homomorfizması verir. $g(z) = z \cdot 1$ skaler matrisleri her $f(x)$ ile değişir. Bu yüzden @lem:csa-commuting, $h : \mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \to M_2(\mathbb{C})$ dönüşümünü verir ve $h$, $\mathbb{C}$-doğrusaldır. Tanım kümesi @thm:csa-tensor gereğince basittir, bu yüzden $h$ birebirdir. İki tarafın da $\mathbb{R}$ üzerinde boyutu $8$'dir.
+Burada $I^2 = J^2 = -1$ ve $JI = \begin{bmatrix} 0 & -\mathrm{i} \\ -\mathrm{i} & 0 \end{bmatrix} = -IJ$ olur. Dolayısıyla @lem:csa-quaternion-maps, $f(i) = I$ ve $f(j) = J$ olan bir $f : \mathbb{H} \to M_2(\mathbb{C})$ $\mathbb{R}$-cebir homomorfizması verir. $g(z) = z \cdot 1$ skaler matrisleri her $f(x)$ ile değişmelidir. Bu yüzden @lem:csa-commuting, $h : \mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \to M_2(\mathbb{C})$ dönüşümünü verir ve $h$, $\mathbb{C}$-doğrusaldır. Tanım kümesi @thm:csa-tensor gereğince basittir, bu yüzden $h$ birebirdir. İki tarafın da $\mathbb{R}$ üzerinde boyutu $8$'dir.
 :::
 
 Bunlar, @sec:rng-examples içindeki $\begin{bmatrix} z & w \\ -\bar w & \bar z \end{bmatrix}$ matrisleridir. @fig:csa-splitting tabanı gösterir.
@@ -45,7 +45,7 @@ $A$, $k$ üzerinde derecesi $n$ olan bir merkezî basit cebir olsun ve $K \subse
 :::
 
 ::: proof
-$K$, $A$ üzerine sağdan $x \cdot c = xc$ ile etki etsin. Bu, $A$'yı $K$ üzerinde boyutu $n^2/n = n$ olan bir vektör uzayı yapar, dolayısıyla $\operatorname{End}_K(A) \cong M_n(K)$ olur. $a \in A$ ve $c \in K$ için $x \mapsto ax$ ve $x \mapsto xc$ dönüşümleri $K$-doğrusaldır, çünkü $K$ değişmelidir, ve bu dönüşümler birbiriyle değişir. @lem:csa-commuting gereğince $h(a \otimes c)(x) = axc$ olan bir $h : A \otimes K \to \operatorname{End}_K(A)$ homomorfizması vardır ve $h$, $K$-doğrusaldır. Tanım kümesi @thm:csa-tensor gereğince basittir, bu yüzden $h$ birebirdir. İki tarafın da $k$ üzerinde boyutu $n^3$'tür. Son cümle @prop:csa-maximal-subfield önermesinden çıkar.
+$K$, $A$ üzerine sağdan $x \cdot c = xc$ ile etki etsin. Bu, $A$'yı $K$ üzerinde boyutu $n^2/n = n$ olan bir vektör uzayı yapar, dolayısıyla $\operatorname{End}_K(A) \cong M_n(K)$ olur. $a \in A$ ve $c \in K$ için $x \mapsto ax$ ve $x \mapsto xc$ dönüşümleri $K$-doğrusaldır, çünkü $K$ değişmelidir, ve bu dönüşümler birbiriyle değişmelidir. @lem:csa-commuting gereğince $h(a \otimes c)(x) = axc$ olan bir $h : A \otimes K \to \operatorname{End}_K(A)$ homomorfizması vardır ve $h$, $K$-doğrusaldır. Tanım kümesi @thm:csa-tensor gereğince basittir, bu yüzden $h$ birebirdir. İki tarafın da $k$ üzerinde boyutu $n^3$'tür. Son cümle @prop:csa-maximal-subfield önermesinden çıkar.
 :::
 
 Örneğin $a$ bir kare değilse, $k(\sqrt a) \cong k + ki$ cismi $(a, b)_k$'yi parçalar. $\operatorname{Br}(k)$ içindeki her sınıf, $k$ üzerinde sonlu dereceli bir cisim tarafından parçalanır: bu, sınıfın bölme cebirinin maksimal bir alt cismidir. $\mathbb{Q}$'nun sonlu bir genişlemesi üzerinde daha fazlası doğrudur. Albert, Brauer, Hasse ve Noether'in teoremi [@brauerhassenoether1932] gereğince her merkezî bölme cebiri devirlidir. Yani Galois grubu devirli olan bir Galois genişlemesi biçiminde bir maksimal alt cismi vardır.

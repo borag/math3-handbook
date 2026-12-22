@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Dönüşümlere giden dönüşümler olarak çift doğrusal dönüşümler
 
-$\beta: V \times W \to U$ vektör uzaylarının bir çift doğrusal dönüşümü olsun. Her $w$ için $\beta(-, w): V \to U$ dönüşümü doğrusaldır ve $w \mapsto \beta(-, w)$ bir doğrusal dönüşüm $W \to \operatorname{Hom}(V, U)$ olur. Tersine, bir doğrusal dönüşüm $g: W \to \operatorname{Hom}(V, U)$ çift doğrusal dönüşümü $(v, w) \mapsto g(w)(v)$ verir. @def:tp-tensor-product tanımındaki evrensel özellikle birlikte, $V \otimes W \to U$ doğrusal dönüşümleri ile $W \to \operatorname{Hom}(V, U)$ doğrusal dönüşümleri aynıdır. Boyutlar uyuşur: ikisi de $(\dim V \dim W) \dim U$ değerindedir.
+$\beta: V \times W \to U$ vektör uzaylarının bir çift doğrusal dönüşümü olsun. Her $w$ için $\beta(-, w): V \to U$ dönüşümü doğrusaldır ve $w \mapsto \beta(-, w)$, bir $W \to \operatorname{Hom}(V, U)$ doğrusal dönüşümüdür. Tersine, doğrusal bir $g: W \to \operatorname{Hom}(V, U)$ dönüşümü $(v, w) \mapsto g(w)(v)$ çift doğrusal dönüşümünü verir. @def:tp-tensor-product tanımındaki evrensel özellikle birlikte, $V \otimes W \to U$ doğrusal dönüşümleri ile $W \to \operatorname{Hom}(V, U)$ doğrusal dönüşümleri aynıdır. Boyutlar uyuşur: ikisi de $(\dim V \dim W) \dim U$ değerindedir.
 
 Örneğin $k^m \times k^n$ üzerindeki $\beta(x, y) = x^{\mathsf T} B y$ çift doğrusal formu, $k^n$'den $(k^m)^*$'a giden $y \mapsto (x \mapsto x^{\mathsf T} B y)$ dönüşümünü verir. Dual tabanda bu dönüşümün matrisi $B$'dir.
 
@@ -19,7 +19,7 @@ $$ \operatorname{Hom}(\mathbb{Z}/6, \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Q}/
 @fig:hadj-currying içindeki resim, sıfırdan farklı elemanların nasıl eşleştiğini gösterir.
 
 ::: figure fig:hadj-currying {fig=a6-hadj-currying width=0.9}
-Dönüşümlere giden bir dönüşüm olarak çift doğrusal dönüşüm. Tablo, satırlarda $a \in \mathbb{Z}/4$ ve sütunlarda $b \in \mathbb{Z}/6$ için $\mathbb{Q}/\mathbb{Z}$ içinde $\beta(a, b) = ab/2$ değerini verir. Her sütun bir $\mathbb{Z}/4 \to \mathbb{Q}/\mathbb{Z}$ homomorfizmasıdır. Çift sütunlar sıfır dönüşümdür, tek sütunlar ise $a \mapsto a/2$ dönüşümüdür. Böylece $b \mapsto \beta(-, b)$, sıfırdan farklı olan $\mathbb{Z}/6 \to \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Q}/\mathbb{Z})$ homomorfizmasıdır.
+Dönüşümlere giden bir dönüşüm olarak çift doğrusal dönüşüm. Tablo, satırlarda $a \in \mathbb{Z}/4$ ve sütunlarda $b \in \mathbb{Z}/6$ için $\mathbb{Q}/\mathbb{Z}$ içinde $\beta(a, b) = ab/2$ değerini verir. Her sütun bir $\mathbb{Z}/4 \to \mathbb{Q}/\mathbb{Z}$ homomorfizmasıdır. $b$'nin çift olduğu sütunlar sıfır dönüşümdür, $b$'nin tek sayı olduğu sütunlar ise $a \mapsto a/2$ dönüşümüdür. Böylece $b \mapsto \beta(-, b)$, sıfırdan farklı olan $\mathbb{Z}/6 \to \operatorname{Hom}(\mathbb{Z}/4, \mathbb{Q}/\mathbb{Z})$ homomorfizmasıdır.
 :::
 
 ## Eşleniklik
@@ -48,7 +48,7 @@ Böylece $\beta$ dengelidir (@def:tnsm-balanced-map) ve @thm:tnsm-universal, $\P
 3. İki taraf da $n' \in N'$ elemanını $m \mapsto v\bigl(f(m \otimes u(n'))\bigr)$ dönüşümüne gönderir.
 :::
 
-$\Phi$ izomorfizmasına **tensör-Hom eşlenikliği** (tensor-Hom adjunction) denir. 3. madde, $\Phi$'nin $N$ ve $P$ içindeki dönüşümlerle uyumlu olduğunu söyler. @sec:hadj-functors bunu tam dizileri karşılaştırmak için kullanır. $R$ değişmeli ve $S = R$ olduğunda, her $R$-modül $M$, $mr = rm$ ile bir $(R, R)$-çift modüldür. O zaman teorem şöyle olur:
+$\Phi$ izomorfizmasına **tensör-Hom eşlenikliği** (tensor-Hom adjunction) denir. 3. madde, $\Phi$'nin $N$ ve $P$ değişkenlerindeki dönüşümlerle uyumlu olduğunu söyler. @sec:hadj-functors bunu tam dizileri karşılaştırmak için kullanır. $R$ değişmeli ve $S = R$ olduğunda, her $R$-modül $M$, $mr = rm$ ile bir $(R, R)$-çift modüldür. O zaman teorem şöyle olur:
 $$ \operatorname{Hom}_R(M \otimes_R N, P) \cong \operatorname{Hom}_R(N, \operatorname{Hom}_R(M, P)) , $$
 ve iki taraf da $R$-çift doğrusal $M \times N \to P$ dönüşümleridir. Burada $\Phi$ bir $R$-modül izomorfizmasıdır.
 

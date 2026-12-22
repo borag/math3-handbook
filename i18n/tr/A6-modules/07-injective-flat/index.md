@@ -1,5 +1,5 @@
 ---
-title: Injektif ve düz modüller, ve yerelleştirme
+title: İnjektif ve düz modüller ve yerelleştirme
 source: content/A6-modules/07-injective-flat/index.md
 source_hash: "1c841dc8"
 translator: agent:tr-claude-sonnet-5-5-2026-12

@@ -67,19 +67,19 @@ $M = \mathbb{Z}/6 \oplus \mathbb{Z}/10 \oplus \mathbb{Z}/15$ olsun. $M$'yi basit
 $S_1 = \mathbb{R}[x]/(x^2 + 1)$ ve $S_2 = \mathbb{R}[x]/(x - 1)$ olsun, $M = S_1^2 \oplus S_2$ de gerçek boyutu $5$ olan modül olsun.
 
 1. $x$'in $M$ üzerindeki $A$ matrisini, direkt toplam terimlerinin $1, x$ tabanlarından oluşan bir tabanda yazın.
-2. @thm:ssm-end-isotypic teoremini kullanarak $\operatorname{End}_{\mathbb{R}[x]}(M) \cong M_2(\mathbb{C}) \times \mathbb{R}$ olduğunu gösterin. $A$ ile değişen gerçek matrisler uzayının gerçek boyutunu bulun.
+2. @thm:ssm-end-isotypic teoremini kullanarak $\operatorname{End}_{\mathbb{R}[x]}(M) \cong M_2(\mathbb{C}) \times \mathbb{R}$ olduğunu gösterin. $A$ ile değişmeli olan gerçek matrisler uzayının gerçek boyutunu bulun.
 3. Bu matrisleri blok matrisler olarak betimleyin.
 :::
 
 ::: exercise exr:ssm-c2xc2 {level=3}
 $G = C_2 \times C_2$ olsun ve üreteçleri $a$ ile $b$ olsun.
 
-1. $\mathbb{F}_3[G] \cong \mathbb{F}_3^4$ olduğunu halka olarak gösterin. $(1 \pm a)(1 \pm b)/4$ elemanlarını kullanın.
+1. Halkalar olarak $\mathbb{F}_3[G] \cong \mathbb{F}_3^4$ olduğunu gösterin. $(1 \pm a)(1 \pm b)/4$ elemanlarını kullanın.
 2. $\mathbb{F}_2[G]$ halkasının yarı basit olmadığını ve kaidesinin $(1 + a)(1 + b)$ elemanının gerdiği doğru olduğunu gösterin.
 :::
 
 ::: exercise exr:ssm-socle-essential {level=3}
-$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$ dışında bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması birebir ise $f$'nin birebir olduğunu sonuçlandırın. Kaidesi $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
+$M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülünün, $\operatorname{soc}(M)$ ile kesişiminin $0$'dan farklı bir alt modül olduğunu gösterin. Bir $f : M \to M'$ dönüşümünün $\operatorname{soc}(M)$ üzerine kısıtlaması birebir ise $f$'nin birebir olduğunu sonuçlandırın. Kaidesi $0$ olan $M \neq 0$ bir $\mathbb{Z}$-modülü bulun.
 :::
 
 ::: exercise exr:ssm-tensor-split {level=3}
@@ -89,24 +89,24 @@ $M$ sonlu uzunluklu bir modül olsun. $M$'nin $0$ olmayan her $N$ alt modülün�
 ::: exercise exr:ssm-schur1905 {level=4 source=schur1905}
 Schur, grup karakterleri teorisini kendi lemmasına dayandırdı [@schur1905]. $G$ sonlu bir grup, $k = \mathbb{C}$ olsun ve $\rho : G \to \operatorname{GL}_n(\mathbb{C})$, $\mathbb{C}^n$'yi basit bir $\mathbb{C}[G]$-modülü yapan bir homomorfizma olsun.
 
-1. $X$ herhangi bir $n \times n$ matris olsun. $\bar X = \sum_{g \in G} \rho(g) X \rho(g)^{-1}$ matrisinin her $\rho(h)$ ile değiştiğini gösterin.
+1. $X$ herhangi bir $n \times n$ matris olsun. $\bar X = \sum_{g \in G} \rho(g) X \rho(g)^{-1}$ matrisinin her $\rho(h)$ ile değişmeli olduğunu gösterin.
 2. @prop:ssm-schur-closed önermesini kullanarak $\bar X = (|G| \operatorname{tr} X / n) I$ olduğunu gösterin.
 3. İkinci maddeyi, $g \mapsto i$ ile $\mathbb{C}^1$ üzerinde etki eden $C_4$ grubu için kontrol edin.
 :::
 
 ::: exercise exr:ssm-maschke1899 {level=4 source=maschke1899}
-Maschke, karakteristiği $0$ olan sonlu bir grubun her temsilinin basit temsillerin toplamı olduğunu ispatladı [@maschke1899]. $G$ sonlu olsun, $k$, $k$ içinde $|G| \neq 0$ olan bir cisim olsun, $V$ bir $k[G]$-modülü ve $W$ bir alt modülü olsun.
+Maschke, sonlu bir grubun karakteristik $0$'daki her temsilinin basit temsillerin toplamı olduğunu ispatladı [@maschke1899]. $G$ sonlu olsun, $k$, $k$ içinde $|G| \neq 0$ olan bir cisim olsun, $V$ bir $k[G]$-modülü ve $W$ bir alt modülü olsun.
 
-1. $\pi : V \to W$, $W$ üzerine $k$-doğrusal bir izdüşüm olsun. $\bar\pi = \frac{1}{|G|} \sum_{g \in G} g \pi g^{-1}$ dönüşümünün $k[G]$-doğrusal ve $W$ üzerine olduğunu, $W$ üzerinde de $\pi$'ye eşit olduğunu gösterin.
+1. $\pi : V \to W$, $W$ üzerine $k$-doğrusal bir izdüşüm olsun. $\bar\pi = \frac{1}{|G|} \sum_{g \in G} g \pi g^{-1}$ dönüşümünün $k[G]$-doğrusal ve $W$ üzerine örten olduğunu, $W$ üzerinde de $\pi$'ye eşit olduğunu gösterin.
 2. $\ker \bar\pi$ çekirdeğinin $W$'nin bir tümleyeni olduğunu, dolayısıyla $V$'nin yarı basit olduğunu sonuçlandırın.
-3. $G = C_2$, $k = \mathbb{F}_2$, $V = k[G]$ ve $W$, $1 + g$ doğrusu olsun. @prop:ssm-f2-c2 önermesinin söylediği gibi ortalama almanın işe yaramadığını gösterin.
+3. $G = C_2$, $k = \mathbb{F}_2$, $V = k[G]$ ve $W$, $1 + g$ doğrusu olsun. @prop:ssm-f2-c2 önermesine göre olması gerektiği gibi ortalama almanın işe yaramadığını gösterin.
 :::
 
 ::: exercise exr:ssm-compute {level=2 compute=true}
 `examples/A6/semisimple` içindeki `Dims` ve `Test` fonksiyonlarını ya da @alg:ssm-cyclic ile @alg:ssm-test algoritmalarını izleyen kendi programınızı kullanın.
 
 1. $n \leq 30$ için $\mathbb{Q}[C_n]$ halkasının basit direkt toplam terimlerinin boyutlarını listeleyin. Sayılarının $n$'nin bölen sayısı olduğunu kontrol edin.
-2. $n \leq 21$ olan tek $n$ için $\mathbb{F}_2[C_n]$ halkasının basit direkt toplam terimi sayısını listeleyin. Hangi $n$ için bu sayı $2$'dir?
+2. $n \leq 21$ olan tek $n$ sayıları için $\mathbb{F}_2[C_n]$ halkasının basit direkt toplam terimi sayısını listeleyin. Hangi $n$ için bu sayı $2$'dir?
 3. Elemanları $\{0, 1\}$ içinde olan $2 \times 2$ matrislerden hangilerinin $\mathbb{Q}$ üzerinde yarı basit bir $V_A$ verdiğine karar verin.
 :::
 

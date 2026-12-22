@@ -21,14 +21,14 @@ $e_1, e_2$ üreteçleri ve $2e_1 + 4e_2 = 0$ ile $6e_1 + 2e_2 = 0$ bağıntılar
 :::
 
 ::: exercise exr:pidm-hermite-two {level=1}
-$\begin{pmatrix} 3 & 6 & 9 \\ 4 & 5 & 6 \end{pmatrix}$ matrisinin Hermite normal biçimini bulun. $(1, 2, 3)$, satırların gerdiği $\mathbb{Z}^3$ alt grubunda mıdır?
+$\begin{pmatrix} 3 & 6 & 9 \\ 4 & 5 & 6 \end{pmatrix}$ matrisinin Hermite normal biçimini bulun. $(1, 2, 3)$, $\mathbb{Z}^3$'ün satırların gerdiği alt grubunda mıdır?
 :::
 
 ::: exercise exr:pidm-cycle-four {level=1}
 Köşeleri sırayla $1, 2, 3, 4$ olan $C_4$ döngü çizgesini alın ve çukur olarak $4$ köşesini seçin.
 
 1. $1, 2, 3$ köşeleri üzerindeki sekiz kararlı konfigürasyonu yazın.
-2. @def:pidm-recurrent ile verilen sınamayı $(0, 1, 1)$, $(1, 0, 0)$ ve $(0, 1, 0)$ üzerinde uygulayın.
+2. @def:pidm-recurrent ile verilen testi $(0, 1, 1)$, $(1, 0, 0)$ ve $(0, 1, 0)$ üzerinde uygulayın.
 3. Dört kalıcı konfigürasyonu bulun.
 :::
 
@@ -72,7 +72,7 @@ $W_n$ tekerleği, $C_n$ döngüsüne, döngünün bütün $n$ köşesine bağlı
 :::
 
 ::: exercise exr:pidm-lean {level=2 lean=true}
-Mathlib'de `ZMod.chineseRemainder`, $m$ ve $n$'nin aralarında asal olduğunun ispatını alır ve `ZMod (m * n) ≃+* ZMod m × ZMod n` halka izomorfizmasını verir. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olduğunu halkalar olarak ispatlayın.
+Mathlib'de `ZMod.chineseRemainder`, $m$ ve $n$'nin aralarında asal olduğunun ispatını alır ve `ZMod (m * n) ≃+* ZMod m × ZMod n` halka izomorfizmasını verir. Halkalar olarak $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$ olduğunu ispatlayın.
 
 ```lean
 example : ZMod 6 ≃+* ZMod 2 × ZMod 3 :=

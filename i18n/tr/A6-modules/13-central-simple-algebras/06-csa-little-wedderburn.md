@@ -66,7 +66,7 @@ Girdi: tek sayı olan bir $p$ asalı ve $a, b \neq 0$ olan $a, b \in \mathbb{F}_
 
 Adım 1, sayma argümanı gereğince en çok $p^2$ denemeden sonra biter. Adım 2'de $J^2 = (x^2 - ay^2) \cdot 1 = b$ ve $IJ = \begin{bmatrix} ay & -ax \\ x & -ay \end{bmatrix} = -JI$ olur. Böylece @lem:csa-quaternion-maps dönüşümü verir ve dönüşüm @prop:csa-quaternion-simple gereğince birebirdir. $a = b = -1$ için matrisler @eq:csa-fp-matrices eşitliğindekilerdir. `examples/A6/quaternion` içindeki `Split` fonksiyonu algoritmayı izler.
 
-Testleri onu $p < 60$ olan her tek asal ve birçok $a, b$ ikilisi için çalıştırır; kontrolün her testinin başarısız olduğunu görmek için kontrole yanlış bir $I$, yanlış bir $J$ ve yanlış bir sıfır verir. @exr:csa-compute-split alıştırması $p < 50$ için sıfırlar tablosunu ister.
+Testleri onu $p < 60$ koşulunu sağlayan, tek sayı olan her asal ve birçok $a, b$ ikilisi için çalıştırır; kontrolün her testinin başarısız olduğunu görmek için kontrole yanlış bir $I$, yanlış bir $J$ ve yanlış bir sıfır verir. @exr:csa-compute-split alıştırması $p < 50$ için sıfırlar tablosunu ister.
 
 ::: check chk:csa-little-wedderburn
 1. $\Phi_4(t)$ ve $\Phi_4(3)$ değerlerini bulun.

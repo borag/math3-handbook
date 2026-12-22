@@ -21,7 +21,7 @@ Koşulun iki biçimi birbirine denktir, çünkü bir $R$-doğrusal $g: R \to E$ 
 ::: proof
 Koşul, tanımın $A = I$, $B = R$ durumudur, bu yüzden her injektif modül bu koşulu sağlar. Tersine, koşulun sağlandığını varsayın. $i: A \to B$ birebir ve $f: A \to E$ olsun. $A$ yerine $i(A)$ alırız; böylece $A \subseteq B$ olur ve $i$ içerme dönüşümüdür.
 
-Kısmi genişleme, $A \subseteq C \subseteq B$ olan bir $C$ alt modülü ile $A$ üzerinde $f$ ile uyuşan bir $h: C \to E$ doğrusal dönüşümünden oluşan $(C, h)$ ikilisidir. $C \subseteq C'$ ve $h'$, $C$ üzerinde $h$ ile uyuşuyorsa $(C, h) \leq (C', h')$ yazın. $(A, f)$ ikilisi bir kısmi genişlemedir. $(C_k, h_k)$ kısmi genişlemelerden oluşan bir zincir olsun. $C_k$'lerin birleşimi olan $C$ bir alt modüldür, çünkü $C$'nin herhangi iki elemanı tek bir $C_k$ içinde yer alır. $c \in C_k$ için $h(c) = h_k(c)$ alın. Bu, $k$'ye bağlı değildir, çünkü $h_k$'ler kesiştikleri yerde uyuşur. Böylece $(C, h)$ zincirin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince maksimal bir $(C, h)$ kısmi genişlemesi vardır.
+Kısmi genişleme, $A \subseteq C \subseteq B$ olan bir $C$ alt modülü ile $A$ üzerinde $f$ ile uyuşan bir $h: C \to E$ doğrusal dönüşümünden oluşan $(C, h)$ ikilisidir. $C \subseteq C'$ ve $h'$, $C$ üzerinde $h$ ile uyuşuyorsa $(C, h) \leq (C', h')$ yazın. $(A, f)$ ikilisi bir kısmi genişlemedir. $(C_k, h_k)$ kısmi genişlemelerden oluşan bir zincir olsun. $C_k$'lerin birleşimi olan $C$ bir alt modüldür, çünkü $C$'nin herhangi iki elemanı aynı $C_k$ içinde yer alır. $c \in C_k$ için $h(c) = h_k(c)$ alın. Bu, $k$'ye bağlı değildir, çünkü $h_k$'ler kesiştikleri yerde uyuşur. Böylece $(C, h)$ zincirin bir üst sınırıdır. Zorn lemması (@thm:fld-zorn) gereğince maksimal bir $(C, h)$ kısmi genişlemesi vardır.
 
 $C \neq B$ olduğunu varsayın ve $b \notin C$ olacak biçimde $b \in B$ seçin. $I = \{r \in R : rb \in C\}$ kümesi bir sol idealdir ve $\varphi(r) = h(rb)$, $I \to E$ doğrusal dönüşümüdür. Koşul gereğince her $r \in I$ için $h(rb) = re$ olan bir $e \in E$ vardır. $C' = C + Rb$ ve $h'(c + rb) = h(c) + re$ olsun. Bu iyi tanımlıdır: $c + rb = c' + r'b$ ise $(r - r')b = c' - c \in C$ olur, dolayısıyla $r - r' \in I$ ve $h(c') - h(c) = h((r - r')b) = (r - r')e$ bulunur. $h'$ doğrusaldır ve $C$ üzerinde $h$ ile uyuşur, bu yüzden $(C', h')$, $(C, h)$'den büyük bir kısmi genişlemedir. Bu mümkün değildir, dolayısıyla $C = B$ ve $g = h$, $f$'yi genişletir.
 :::
@@ -40,7 +40,7 @@ $\mathbb{Z}$ üzerinde Baer koşulunu okumak kolaydır. Sıfırdan farklı bir i
 $R$ bir tamlık bölgesi olsun. Her $d \in D$ ve sıfırdan farklı her $r \in R$ için $rx = d$ olan bir $x \in D$ varsa, yani her $r \neq 0$ için $rD = D$ ise $R$-modülü $D$'ye **bölünebilir modül** (divisible module) denir. Bölünebilir bir $\mathbb{Z}$-modüle bölünebilir grup denir.
 :::
 
-::: theorem thm:injf-pid-divisible (Injektif olmak bölünebilir olmaktır)
+::: theorem thm:injf-pid-divisible (İnjektif olmak bölünebilir olmaktır)
 $R$ bir tamlık bölgesi ve $E$ bir $R$-modül olsun.
 
 1. $E$ injektif ise $E$ bölünebilirdir.
@@ -56,7 +56,7 @@ $R$ bir tamlık bölgesi ve $E$ bir $R$-modül olsun.
 ::: example ex:injf-divisible-groups (Bölünebilir gruplar)
 1. $\mathbb{Q}$ bölünebilirdir, çünkü $d = n(d/n)$. $\mathbb{R}$, $\mathbb{C}$ ve $\mathbb{Q}$ üzerindeki her vektör uzayı da öyledir.
 2. $\mathbb{Q}/\mathbb{Z}$ bölünebilirdir: $a/b + \mathbb{Z} = n\bigl(a/(bn) + \mathbb{Z}\bigr)$. Yani $\mathbb{Q}$ ve $\mathbb{Q}/\mathbb{Z}$ injektif $\mathbb{Z}$-modüllerdir.
-3. $\mathbb{Z}$ bölünebilir değildir, çünkü $1 \notin 2\mathbb{Z}$. $A \neq 0$ sonlu bir grup bölünebilir değildir, çünkü $\lvert A \rvert$ ile çarpma $A$ üzerinde $0$'dır.
+3. $\mathbb{Z}$ bölünebilir değildir, çünkü $1 \notin 2\mathbb{Z}$. Sonlu bir $A \neq 0$ grubu bölünebilir değildir, çünkü $\lvert A \rvert$ ile çarpma $A$ üzerinde $0$'dır.
 4. Bir $k$ cismi için, rasyonel fonksiyonların $k(x)$ cismi bölünebilir bir $k[x]$-modülüdür, dolayısıyla injektiftir.
 :::
 

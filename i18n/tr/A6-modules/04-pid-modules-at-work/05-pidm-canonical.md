@@ -25,7 +25,7 @@ $xI - C$ matrisinin Smith normal biçiminden $C$ matrisinin Jordan biçimine ge�
 ::: example ex:pidm-canonical-three (Tek özdeğer, iki blok)
 Şu matrisleri alın:
 $$ B = \begin{pmatrix} 3 & 1 & -1 \\ 0 & 2 & 0 \\ 1 & 1 & 1 \end{pmatrix}, \qquad xI - B = \begin{pmatrix} x - 3 & -1 & 1 \\ 0 & x - 2 & 0 \\ -1 & -1 & x - 1 \end{pmatrix} . $$
-$(1, 2)$ konumundaki $-1$ elemanı tersinirdir. Onu köşeye getirmek için $C_1$ ile $C_2$'yi değiştirin, sonra sütununu $R_2 + (x - 2)R_1$ ve $R_3 - R_1$ ile, satırını da $C_2 + (x - 3)C_1$ ve $C_3 + C_1$ ile temizleyin:
+$(1, 2)$ konumundaki $-1$ elemanı tersinirdir. Onu köşeye getirmek için $C_1$ ile $C_2$'nin yerini değiştirin, sonra sütununu $R_2 + (x - 2)R_1$ ve $R_3 - R_1$ ile, satırını da $C_2 + (x - 3)C_1$ ve $C_3 + C_1$ ile temizleyin:
 $$ \begin{pmatrix} -1 & x - 3 & 1 \\ x - 2 & 0 & 0 \\ -1 & -1 & x - 1 \end{pmatrix} \to \begin{pmatrix} -1 & 0 & 0 \\ 0 & (x - 2)(x - 3) & x - 2 \\ 0 & -(x - 2) & x - 2 \end{pmatrix} . $$
 Geriye kalan blok, $M = \begin{pmatrix} x - 3 & 1 \\ -1 & 1 \end{pmatrix}$ olmak üzere $(x - 2)M$ biçimindedir. $M$ matrisinin $1$ elemanı tersinirdir ve $\det M = (x - 3) + 1 = x - 2$ olur. Bu yüzden Smith normal biçimi $\operatorname{diag}(1, x - 2)$'dir ve $M$ üzerindeki işlemler $(x - 2)M$ üzerindeki işlemlerdir. $R_1$'in işaretini değiştirince $xI - B$ matrisinin Smith normal biçimi şöyle olur:
 $$ \operatorname{diag}\bigl(1, \ x - 2, \ (x - 2)^2\bigr) . $$
@@ -39,7 +39,7 @@ Demek ki $B$ matrisinin değişmez çarpanları $x - 2$ ve $(x - 2)^2$'dir; $\ch
 $$ C = \begin{pmatrix} 0 & 1 & 0 & 0 \\ -1 & 2 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 3 & -1 & 2 & -1 \end{pmatrix}, \qquad D = \begin{pmatrix} 0 & 1 & 0 & 0 \\ 0 & 1 & 1 & 0 \\ 1 & -1 & 2 & 0 \\ 3 & -1 & 2 & -1 \end{pmatrix} . $$
 İkisi için de $\chi = (x - 1)^3(x + 1)$ olur. İkisinin de son sütunu $-e_4$'tür. Bu yüzden $\chi$, sol üstteki $3 \times 3$ bloğun karakteristik polinomunun $x + 1$ ile çarpımıdır ve iki bloğun karakteristik polinomu da $(x - 1)^3$'tür.
 
-$C$ için, $-1$ elemanını köşeye getirmek üzere $xI - C$ matrisinin $C_1$ ile $C_2$'sini değiştirin ve $R_2 + (x - 2)R_1$, $R_4 + R_1$ ve $C_2 + xC_1$ ile temizleyin. $1 + x(x - 2) = (x - 1)^2$ olduğundan satır 2, $(0, (x - 1)^2, 0, 0)$ olur. Geriye kalan $3 \times 3$ blok şudur:
+$C$ için, $-1$ elemanını köşeye getirmek üzere $xI - C$ matrisinde $C_1$ ile $C_2$'nin yerini değiştirin ve $R_2 + (x - 2)R_1$, $R_4 + R_1$ ve $C_2 + xC_1$ ile temizleyin. $1 + x(x - 2) = (x - 1)^2$ olduğundan satır 2, $(0, (x - 1)^2, 0, 0)$ olur. Geriye kalan $3 \times 3$ blok şudur:
 $$ \begin{pmatrix} (x - 1)^2 & 0 & 0 \\ 0 & x - 1 & 0 \\ x - 3 & -2 & x + 1 \end{pmatrix} . $$
 Bloğun $-2$ elemanı $\mathbb{Q}[x]$ içinde tersinir bir elemandır. Sütununu ve satırını $\tfrac{x - 1}{2}$, $\tfrac{x - 3}{2}$ ve $\tfrac{x + 1}{2}$ çarpanlarıyla temizlerseniz tersinir $-2$ elemanı ve şu $2 \times 2$ blok kalır:
 $$ (x - 1) \begin{pmatrix} x - 1 & 0 \\ \tfrac{x - 3}{2} & \tfrac{x + 1}{2} \end{pmatrix} . $$
@@ -49,12 +49,12 @@ Elemanter bölenler $x - 1$, $(x - 1)^2$ ve $x + 1$'dir. Bu yüzden @fig:pidm-jo
 
 $D$ için minörleri kullanırız. $xI - D$ matrisinin $1, 2, 3$ numaralı satırları ve $1, 2, 3$ numaralı sütunları üzerindeki $3 \times 3$ minörü $(x - 1)^3$'tür; $1, 2, 4$ numaralı satırları ve $2, 3, 4$ numaralı sütunları üzerindeki minörü ise $x + 1$'dir:
 $$ \det \begin{pmatrix} x & -1 & 0 \\ 0 & x - 1 & -1 \\ -1 & 1 & x - 2 \end{pmatrix} = (x - 1)^3, \qquad \det \begin{pmatrix} -1 & 0 & 0 \\ x - 1 & -1 & 0 \\ 1 & -2 & x + 1 \end{pmatrix} = x + 1 . $$
-Bunlar aralarında asaldır, bu yüzden $\Delta_3 = 1$ olur ve Smith normal biçimi $\operatorname{diag}(1, 1, 1, (x - 1)^3(x + 1))$'dir. Demek ki $D$ matrisinin tek bir değişmez çarpanı vardır, $V_D$ devirlidir ve $D$, $J_3(1) \oplus J_1(-1)$ matrisine benzerdir. Kontrol: $D - I$ matrisinin rankı $3$'tür, bu yüzden $1$ özdeğerinin bir bloğu vardır.
+Bunlar aralarında asaldır, bu yüzden $\Delta_3 = 1$ olur ve Smith normal biçimi $\operatorname{diag}(1, 1, 1, (x - 1)^3(x + 1))$'dir. Demek ki $D$ matrisinin tek bir değişmez çarpanı vardır, $V_D$ devirlidir ve $D$, $J_3(1) \oplus J_1(-1)$ matrisine benzerdir. Kontrol: $D - I$ matrisinin rankı $3$'tür, bu yüzden $1$ özdeğerinin tek bir bloğu vardır.
 
 @thm:canf-similarity gereğince $C$ ve $D$ benzer değildir, oysa karakteristik polinomları aynıdır. Minimal polinomları bile aynı değildir: $m_C = (x - 1)^2(x + 1)$ ve $m_D = (x - 1)^3(x + 1)$.
 :::
 
-İki örnek, çalışmanın iki yolunu gösterir. Satır ve sütun işlemleri $P$ ve $Q$ matrislerini verir, bunları burada kaydetmedik ama tersinir elemanlar konusunda dikkat ister. Minörler, bir minör tersinir olduğunda ya da iki minör aralarında asal olduğunda köşegeni hızla verir, ama $k$ boyutlu $\binom{n}{k}^2$ minör vardır.
+İki örnek, çalışmanın iki yolunu gösterir. Satır ve sütun işlemleri $P$ ve $Q$ matrislerini de verir (bunları burada kaydetmedik), ama bu yol tersinir elemanlar konusunda dikkat ister. Minörler, bir minör tersinir olduğunda ya da iki minör aralarında asal olduğunda köşegeni hızla verir, ama $k$ boyutlu $\binom{n}{k}^2$ minör vardır.
 
 ::: check chk:pidm-canonical
 1. $xI - J_2(5)$ ve $xI - 5I_2$ matrislerinin Smith normal biçimini bulun ve bu iki matrisin benzer olmadığı sonucuna varın.

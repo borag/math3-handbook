@@ -30,7 +30,7 @@ $\mathbb{Q}[x]$, $\mathbb{Z}[x]$, $k[[x]] \times k$ ve $M_2(\mathbb{F}_2)$ halka
 
 ::: exercise exr:jrad-product {level=2}
 1. $J(R \times S) = J(R) \times J(S)$ olduğunu gösterin.
-2. Madde 1'i ve $\mathbb{Z}/72 \cong \mathbb{Z}/8 \times \mathbb{Z}/9$ eşitliğini kullanarak $J(\mathbb{Z}/72)$'yi bir kez daha bulun.
+2. Madde 1'i ve $\mathbb{Z}/72 \cong \mathbb{Z}/8 \times \mathbb{Z}/9$ izomorfizmasını kullanarak $J(\mathbb{Z}/72)$'yi bir kez daha bulun.
 :::
 
 ::: exercise exr:jrad-matrix {level=2}

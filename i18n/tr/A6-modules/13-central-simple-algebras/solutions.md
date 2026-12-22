@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:csa-central-simple
-1. Hayır. Merkezi $k$'dir, ama kesin üst üçgensel matrisler bir ideal oluşturur, bu yüzden cebir basit değildir.
+1. Hayır. Merkezi $k$'dir, ama kesin üst üçgen matrisler bir ideal oluşturur, bu yüzden cebir basit değildir.
 2. Boyut $4 \cdot 4 = 16$'dır. @thm:csa-tensor gereğince merkezî basit bir cebirdir.
 3. $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H} \cong \mathbb{H} \otimes_{\mathbb{R}} \mathbb{C}$ ve @thm:csa-tensor, $A = \mathbb{H}$ ve basit cebir $B = \mathbb{C}$ için bunun basit olduğunu verir.
 :::
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:csa-centralizer
-1. $E_{11}$, $E_{22}$ ve $E_{33}$ ile değişen bir matris köşegendir, bu yüzden merkezleyen cebirin kendisidir. Bu $\mathbb{Q}^3$'tür ve basit değildir. Burada $3 \cdot 3 = 9$ sağlanır, ama teorem uygulanmaz.
+1. $E_{11}$, $E_{22}$ ve $E_{33}$ ile değişmeli olan bir matris köşegendir, bu yüzden merkezleyen cebirin kendisidir. Bu $\mathbb{Q}^3$'tür ve basit değildir. Burada $3 \cdot 3 = 9$ sağlanır, ama teorem uygulanmaz.
 2. @prop:csa-maximal-subfield gereğince derece $3$'tür.
 3. @prop:csa-quaternion-simple ispatına göre, $a = b = -1$ için $jx - xj = -2x_1\, ij + 2x_3\, i$. Yani $C_{\mathbb{H}}(j) = \mathbb{R} + \mathbb{R}j$.
 :::
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:csa-brauer
 1. $[\mathbb{H}]^3 = [\mathbb{H}]$. Cebir, boyutu $64$ olan $M_4(\mathbb{R}) \otimes \mathbb{H} \cong M_4(\mathbb{H})$'dır.
 2. $\mathbb{C}$'nin merkezi $\mathbb{C}$'dir, bu yüzden $\mathbb{C}$, $\mathbb{R}$ üzerinde merkezî basit değildir.
-3. Hayır. İkisinin de boyutu $16$'dır, ama $M_2(\mathbb{H})$'nin bölme cebiri $\mathbb{H}$, $M_4(\mathbb{R})$'nin bölme cebiri $\mathbb{R}$'dir ve bunlar @thm:artw-wedderburn gereğince tektir.
+3. Hayır. İkisinin de boyutu $16$'dır, ama $M_2(\mathbb{H})$'nin bölme cebiri $\mathbb{H}$, $M_4(\mathbb{R})$'nin bölme cebiri $\mathbb{R}$'dir ve bunlar @thm:artw-wedderburn gereğince tek türlü belirlidir.
 :::
 
 ::: answer chk:csa-little-wedderburn
@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:csa-square-minus-one
 1. $x = x_0 + v$ yazın, $v$ saf olsun. O zaman $x^2 = x_0^2 - N(v) + 2x_0v$. Yani $x^2 = -1$ eşitliği $x_0v = 0$ ve $x_0^2 - N(v) = -1$ koşullarını gerektirir. $v = 0$ ise $x_0^2 = -1$ olur ve bu imkânsızdır. Demek ki $x_0 = 0$ ve $N(v) = 1$: kökler uzunluğu $1$ olan saf kuaterniyonlardır, yani bütün bir küre.
-2. Köklerin sayısına ilişkin sınır $t^2 + 1 = (t - x)(t + x)$ eşitliğini kullanır ve bunun için $x$'in $t$ ile değişmesi gerekir. $\mathbb{H}$'de iki polinomun çarpımı, çarpım olarak değerlendirilmez.
+2. Köklerin sayısına ilişkin sınır $t^2 + 1 = (t - x)(t + x)$ eşitliğini kullanır ve bunun için $x$'in $t$ ile değişmeli olması gerekir. $\mathbb{H}$'de iki polinomun çarpımının bir elemandaki değeri, değerlerinin çarpımı olmak zorunda değildir.
 :::
 
 ::: solution exr:csa-which-division
@@ -90,7 +90,7 @@ Determinantı $x_0^2 + x_1^2 - (x_2x - x_3y)^2 - (x_2y + x_3x)^2 = x_0^2 + x_1^2
 :::
 
 ::: solution exr:csa-real-quaternions
-$a > 0$ ise $a = c^2$ ve @exr:csa-iso-rules ile @ex:csa-one-b gereğince $(a, b)_{\mathbb{R}} \cong (1, b)_{\mathbb{R}} \cong M_2(\mathbb{R})$. $b > 0$ ise önce $a$ ile $b$'yi değiştirin. $a, b < 0$ ise $u = i/\sqrt{-a}$ ve $w = j/\sqrt{-b}$ için $u^2 = w^2 = -1$ ve $wu = -uw$ olur. Yani $(-1, -1)_{\mathbb{R}} \cong (a, b)_{\mathbb{R}}$ ve bu cebir $\mathbb{H}$'dir.
+$a > 0$ ise $a = c^2$ ve @exr:csa-iso-rules ile @ex:csa-one-b gereğince $(a, b)_{\mathbb{R}} \cong (1, b)_{\mathbb{R}} \cong M_2(\mathbb{R})$. $b > 0$ ise önce $a$ ile $b$'nin yerini değiştirin. $a, b < 0$ ise $u = i/\sqrt{-a}$ ve $w = j/\sqrt{-b}$ için $u^2 = w^2 = -1$ ve $wu = -uw$ olur. Yani $(-1, -1)_{\mathbb{R}} \cong (a, b)_{\mathbb{R}}$ ve bu cebir $\mathbb{H}$'dir.
 :::
 
 ::: solution exr:csa-conjugate-fields
@@ -98,14 +98,14 @@ $U$ matrisi $e_1 \mapsto e_1$ ve $Ae_1 = e_2 \mapsto Be_1 = e_1 + e_2$ biçimind
 :::
 
 ::: solution exr:csa-no-embedding
-1. $\begin{bmatrix} P & Q \\ R & S \end{bmatrix}$ blok matrisi, her $X$ için $\operatorname{diag}(X, X)$ ile ancak ve ancak $P, Q, R, S$ her $X$ ile değişiyorsa, yani skaler ise değişir. Bu yüzden $C(B) = \{ \begin{bmatrix} pI & qI \\ rI & sI \end{bmatrix} \} \cong M_2(k)$ ve $4 \cdot 4 = 16$. Teoremin 3. maddesi gereğince $M_4(k) \cong M_2(k) \otimes M_2(k)$.
+1. $\begin{bmatrix} P & Q \\ R & S \end{bmatrix}$ blok matrisi, her $X$ için $\operatorname{diag}(X, X)$ ile ancak ve ancak $P, Q, R, S$ her $X$ ile değişmeliyse, yani skaler ise değişmelidir. Bu yüzden $C(B) = \{ \begin{bmatrix} pI & qI \\ rI & sI \end{bmatrix} \} \cong M_2(k)$ ve $4 \cdot 4 = 16$. Teoremin 3. maddesi gereğince $M_4(k) \cong M_2(k) \otimes M_2(k)$.
 2. $M_2(k)$ boyutu $4$ olan basit bir cebirdir. @thm:csa-double-centralizer gereğince $4$, $9$'u bölmek zorunda kalırdı.
 3. $M_2(\mathbb{R})$'de merkezleyenin boyutu $1$ olurdu, yani $\mathbb{R}$ olurdu ve 2. madde $\mathbb{H} = C(\mathbb{R}) = M_2(\mathbb{R})$ verirdi. Bu yanlıştır, çünkü $\mathbb{H}$ bir bölme halkasıdır. $M_4(\mathbb{R}) = \operatorname{End}_{\mathbb{R}}(\mathbb{H})$'de $x \mapsto px$ dönüşümleri $\mathbb{H}$'nin bir kopyasını oluşturur.
 :::
 
 ::: solution exr:csa-simple-needed
 1. İki dönüşüm de toplamları, çarpımları ve $1$'i korur. $g = ufu^{-1}$ ise $1 = g(1, 0) = uE_{11}u^{-1}$ olur, ama sağ tarafın ranki $1$'dir. $k \times k$ cebiri basit değildir.
-2. Bir matris, her $\operatorname{diag}(x, x, y)$ ile ancak ve ancak $E_{33}$ ile değişiyorsa, yani boyutları $2$ ve $1$ olan bloklardan oluşan bir blok köşegen matrisse değişir. Yani $C(B) \cong M_2(k) \times k$ ve boyutu $5$'tir, $2 \cdot 5 = 10 \neq 9$.
+2. Bir matris, her $\operatorname{diag}(x, x, y)$ ile ancak ve ancak $E_{33}$ ile değişmeliyse, yani boyutları $2$ ve $1$ olan bloklardan oluşan bir blok köşegen matrisse değişmelidir. Yani $C(B) \cong M_2(k) \times k$ ve boyutu $5$'tir, $2 \cdot 5 = 10 \neq 9$.
 :::
 
 ::: solution exr:csa-quadratic-subfields
@@ -122,12 +122,12 @@ $p \equiv 3 \pmod 4$ olsun. O zaman $-1$ bir kare değildir. @sec:csa-little-wed
 ::: solution exr:csa-degree-two
 $A$ bir bölme halkası değilse, @eq:csa-dim-mnd ve @ex:csa-one-b gereğince $A \cong M_2(k) \cong (1, 1)_k$. $A$ bir bölme halkası olsun ve $x \notin k$ alın. O zaman $k[x]$ bir cisimdir ve @prop:csa-maximal-subfield gereğince derecesi $2$'dir. Minimal polinomu $t^2 + \beta t + \gamma$ ise $i = x + \beta/2$ için $i^2 = a = \beta^2/4 - \gamma \in k$.
 
-$i \mapsto -i$ dönüşümü $K = k(i)$'nin bir otomorfizmasıdır. @thm:csa-skolem-noether gereğince $jij^{-1} = -i$ olan bir tersinir $j$ vardır. O zaman $j^2$, $i$ ile değişir, bu yüzden $j^2 \in C(K) = K$ olur; $j^2 = \alpha + \beta' i$ yazın. Ayrıca $j^2$, $j$ ile de değişir, oysa $j(\alpha + \beta' i)j^{-1} = \alpha - \beta' i$. Yani $\beta' = 0$ ve $b = j^2 \in k$ sıfırdan farklıdır. Şimdi @lem:csa-quaternion-maps, $(a, b)_k \to A$ dönüşümünü verir. $(a, b)_k$ basit olduğundan dönüşüm birebirdir ve iki tarafın boyutu da $4$'tür.
+$i \mapsto -i$ dönüşümü $K = k(i)$'nin bir otomorfizmasıdır. @thm:csa-skolem-noether gereğince $jij^{-1} = -i$ olan bir tersinir $j$ vardır. O zaman $j^2$, $i$ ile değişmelidir, bu yüzden $j^2 \in C(K) = K$ olur; $j^2 = \alpha + \beta' i$ yazın. Ayrıca $j^2$, $j$ ile de değişmelidir, oysa $j(\alpha + \beta' i)j^{-1} = \alpha - \beta' i$. Yani $\beta' = 0$ ve $b = j^2 \in k$ sıfırdan farklıdır. Şimdi @lem:csa-quaternion-maps, $(a, b)_k \to A$ dönüşümünü verir. $(a, b)_k$ basit olduğundan dönüşüm birebirdir ve iki tarafın boyutu da $4$'tür.
 :::
 
 ::: solution exr:csa-tensor-quaternions
 1. $(i \otimes 1)^2 = a$, $(j \otimes j')^2 = bb'$ ve $(j \otimes j')(i \otimes 1) = ji \otimes j' = -(i \otimes 1)(j \otimes j')$. Yani @lem:csa-quaternion-maps, $(a, bb')_k \to A \otimes A'$ dönüşümünü verir; tanım kümesi basit olduğundan dönüşüm birebirdir.
-2. $(1 \otimes j')^2 = b'$ ve $(i \otimes i')^2 = a^2$ ve bunlar ters değişir. Yani @exr:csa-iso-rules ve @ex:csa-one-b gereğince $B' \cong (b', a^2)_k \cong (b', 1)_k \cong M_2(k)$. İki üreteç de $i \otimes 1$ ile değişir. $j \otimes j'$ ile: $(1 \otimes j')(j \otimes j') = j \otimes b' = (j \otimes j')(1 \otimes j')$ ve $(i \otimes i')(j \otimes j') = ij \otimes i'j' = ji \otimes j'i' = (j \otimes j')(i \otimes i')$.
+2. $(1 \otimes j')^2 = b'$ ve $(i \otimes i')^2 = a^2$ ve bunlar ters değişmelidir. Yani @exr:csa-iso-rules ve @ex:csa-one-b gereğince $B' \cong (b', a^2)_k \cong (b', 1)_k \cong M_2(k)$. İki üreteç de $i \otimes 1$ ile değişmelidir. $j \otimes j'$ ile: $(1 \otimes j')(j \otimes j') = j \otimes b' = (j \otimes j')(1 \otimes j')$ ve $(i \otimes i')(j \otimes j') = ij \otimes i'j' = ji \otimes j'i' = (j \otimes j')(i \otimes i')$.
 3. $A \otimes A'$ boyutu $16$ olan merkezî basit bir cebirdir. @thm:csa-double-centralizer gereğince $C(B)$'nin boyutu $4$'tür. $C(B)$, boyutu $4$ olan $B'$'yi içerir, bu yüzden $C(B) = B'$. Teoremin 3. maddesi $A \otimes A' \cong B \otimes B'$ verir.
 :::
 
@@ -138,7 +138,7 @@ $i \mapsto -i$ dönüşümü $K = k(i)$'nin bir otomorfizmasıdır. @thm:csa-sko
 
 ::: solution exr:csa-cartan-brauer-hua
 1. $a_1$ ve $a_2$ elemanları $K$'dadır. $(1 + b)a = a_2(1 + b)$ ve $ba = a_1b$ eşitliklerinden $a + a_1b = a_2 + a_2b$ elde ederiz, yani $a - a_2 = (a_2 - a_1)b$. $a_2 \neq a_1$ ise $b = (a_2 - a_1)^{-1}(a - a_2) \in K$ olur ve bu yanlıştır. Yani $a_1 = a_2$ ve o zaman $a = a_2 = a_1 = bab^{-1}$.
-2. $K \neq D$ olsun, $c \notin K$ alın ve $a, b \in K$ olsun. O zaman $c \notin K$ ve $c + b \notin K$, bu yüzden 1. madde gereğince $a$ ikisiyle de değişir, dolayısıyla $b$ ile de değişir. $D$'nin her elemanı ya $K$'dadır ya da dışındadır, bu yüzden $a$ merkezîdir.
+2. $K \neq D$ olsun, $c \notin K$ alın ve $a, b \in K$ olsun. O zaman $c \notin K$ ve $c + b \notin K$, bu yüzden 1. madde gereğince $a$ ikisiyle de değişmelidir, dolayısıyla $b$ ile de değişmelidir. $D$'nin her elemanı ya $K$'dadır ya da dışındadır, bu yüzden $a$ merkezîdir.
 3. Madde 2 gereğince bunlar $\mathbb{H}$ ve merkez $\mathbb{R}$'nin $\mathbb{Q}$ ve $\mathbb{R}$ gibi alt cisimleridir. Örneğin $\mathbb{R} + \mathbb{R}w$ kararlı değildir, çünkü bir dönme $w$'yi doğrusunun dışına taşır.
 :::
 

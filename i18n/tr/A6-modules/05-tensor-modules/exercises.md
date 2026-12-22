@@ -18,7 +18,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:tnsm-reals {level=1}
-$\mathbb{R}$, $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R}$ üzerine sağ çarpan aracılığıyla etki etsin: $c(a \otimes b) = a \otimes cb$.
+$\mathbb{R}$, $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R}$ üzerinde sağ çarpan aracılığıyla etki etsin: $c(a \otimes b) = a \otimes cb$.
 
 1. $\mathbb{R} \otimes_{\mathbb{Q}} \mathbb{R}$ uzayının $\mathbb{R}$ üzerinde sonlu boyutlu olmadığını gösterin. $\mathbb{Q}$ sayılabilir, $\mathbb{R}$ sayılamaz olduğundan $\mathbb{R}$'nin $\mathbb{Q}$ üzerinde sonsuz boyutlu olduğunu kullanın.
 2. $2 \otimes 1 = 1 \otimes 2$ iken $\sqrt 2 \otimes 1 \neq 1 \otimes \sqrt 2$ olduğunu gösterin.
@@ -37,7 +37,7 @@ $M = \mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}^2$ olsun. $M$'nin $\math
 :::
 
 ::: exercise exr:tnsm-poly-mod-n {level=2}
-1. $\mathbb{Z}[x] \otimes_{\mathbb{Z}} \mathbb{Z}/n \cong (\mathbb{Z}/n)[x]$ olduğunu halka olarak gösterin.
+1. Halka olarak $\mathbb{Z}[x] \otimes_{\mathbb{Z}} \mathbb{Z}/n \cong (\mathbb{Z}/n)[x]$ olduğunu gösterin.
 2. $A = \mathbb{Z}[x]/(x^2 + x + 1)$ olsun. $A \otimes_{\mathbb{Z}} \mathbb{F}_p$ halkasını $p = 2$, $3$ ve $7$ için @ex:tnsm-gaussian-mod-p örneğindeki gibi betimleyin. $p = 7$ için iki idempotent elemanı verin.
 :::
 
@@ -59,7 +59,7 @@ $M = \mathbb{Z}/4 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}^2$ olsun. $M$'nin $\math
 1. $K = \mathbb{Q}(\sqrt[4]{2}) = \mathbb{Q}[x]/(x^4 - 2)$ için $K \otimes_{\mathbb{Q}} K$.
 2. $K = \mathbb{Q}[x]/(x^4 + 1)$ için $K \otimes_{\mathbb{Q}} K$.
 3. $\mathbb{Q}(\sqrt[3]{2}) \otimes_{\mathbb{Q}} \mathbb{Q}(\sqrt{-3})$ ve $\mathbb{Q}(i) \otimes_{\mathbb{Q}} \mathbb{Q}(\sqrt[4]{2})$.
-4. Dört durumun hangisinde tensör çarpımı bir cisimdir, hangisinde tek bir cismin kopyalarının çarpımıdır?
+4. Dört durumun hangilerinde tensör çarpımı bir cisimdir, hangilerinde aynı cismin kopyalarının çarpımıdır?
 :::
 
 ::: exercise exr:tnsm-lean {level=2 lean=true}
@@ -89,7 +89,7 @@ $$ \rho(1) = I_2, \quad \rho(i) = \begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},
 ::: exercise exr:tnsm-number-fields-reals {level=3}
 $f \in \mathbb{Q}[x]$, derecesi $n$ olan monik ve indirgenemez bir polinom olsun; $r$ tane gerçek kökü ve gerçek olmayan $2c$ kökü bulunsun. $K = \mathbb{Q}[x]/(f)$ olsun.
 
-1. $K \otimes_{\mathbb{Q}} \mathbb{R} \cong \mathbb{R}^r \times \mathbb{C}^c$ olduğunu halka olarak gösterin.
+1. Halka olarak $K \otimes_{\mathbb{Q}} \mathbb{R} \cong \mathbb{R}^r \times \mathbb{C}^c$ olduğunu gösterin.
 2. $x^3 - 2$, $x^4 - 2$ ve $x^4 + 1$ için $r$ ve $c$ değerlerini bulun.
 :::
 

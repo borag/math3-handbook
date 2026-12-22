@@ -40,12 +40,12 @@ $p$ bir asal olsun. $\mathbb{Z}$-modülü $\mathbb{Z}(p^\infty)$ Artin modülüd
 @fig:flen-chains iki zinciri gösteriyor. $\mathbb{Z}$ içinde sonsuza kadar inebiliriz, $\mathbb{Z}(2^\infty)$ içinde ise sonsuza kadar çıkabiliriz. Her $H_k$ devirlidir ama $\mathbb{Z}(p^\infty)$ sonlu üreteçli değildir (@exr:flen-prufer-fg).
 
 ::: figure fig:flen-chains {fig=a6-flen-chains width=0.9}
-Solda: $\mathbb{Z}$ içindeki, durmayan azalan zincir $\mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset \cdots$. Sağda: $\mathbb{Z}(2^\infty)$ içindeki artan zincir $H_0 \subset H_1 \subset H_2 \subset \cdots$. Burada $H_k$, modülo $1$ olarak $1/2^k$'nın katlarıdır ve $\mathbb{Q}/\mathbb{Z}$'yi temsil eden $k$-inci çember üzerinde $2^k$ nokta olarak çizilmiştir. $H_k$ içinde yeni olan noktalar vurgu renginde gösterilmiştir.
+Solda: $\mathbb{Z}$ içindeki, durmayan azalan zincir $\mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset \cdots$. Sağda: $\mathbb{Z}(2^\infty)$ içindeki artan zincir $H_0 \subset H_1 \subset H_2 \subset \cdots$. Burada $H_k$, $1/2^k$'nin $1$ modülündeki katlarıdır ve $\mathbb{Q}/\mathbb{Z}$'yi temsil eden $k$-inci çember üzerinde $2^k$ nokta olarak çizilmiştir. $H_k$ içinde yeni olan noktalar vurgu renginde gösterilmiştir.
 :::
 
-## Alt modüller, bölümler ve genişlemeler
+## Alt modüller, bölüm modülleri ve genişlemeler
 
-İki zincir koşulu da alt modüllere ve bölümlere geçer, bir genişlemenin iki ucundan da geri gelir. İspat, alt modüller hakkındaki bir lemmaya dayanır.
+İki zincir koşulu da alt modüllere ve bölüm modüllerine geçer, bir genişlemenin iki ucundan da geri gelir. İspat, alt modüller hakkındaki bir lemmaya dayanır.
 
 ::: lemma lem:flen-modular ($N$ üzerinde uyuşan iki alt modül)
 $N$, $A$ ve $B$, $M$'nin alt modülleri ve $A \subseteq B$ olsun. $A \cap N = B \cap N$ ve $A + N = B + N$ ise $A = B$ olur.
@@ -55,7 +55,7 @@ $N$, $A$ ve $B$, $M$'nin alt modülleri ve $A \subseteq B$ olsun. $A \cap N = B 
 $b \in B$ olsun. $b \in B + N = A + N$ olduğundan $a \in A$ ve $n \in N$ için $b = a + n$ yazılır. $A \subseteq B$ olduğundan $n = b - a$ elemanı $B$ içindedir, yani $n \in B \cap N = A \cap N$. Böylece $b = a + n \in A$ olur.
 :::
 
-::: proposition prop:flen-extension (Alt modüller, bölümler ve genişlemeler)
+::: proposition prop:flen-extension (Alt modüller, bölüm modülleri ve genişlemeler)
 $N$, $M$'nin bir alt modülü olsun. O zaman $M$ ancak ve ancak $N$ ve $M/N$ Artin modülleri ise Artin modülüdür. Aynısı Noether modülleri için de geçerlidir.
 :::
 
@@ -72,7 +72,7 @@ $R$, kendi üzerinde bir sol modül olarak Artin modülü olsun. O zaman her son
 :::
 
 ::: proof
-$M$, $m_1, \dots, m_n$ ile üretiliyorsa $(r_1, \dots, r_n) \mapsto \sum r_i m_i$ dönüşümü $R^n$'yi $M$ üzerine gönderir. Böylece $M$, $R^n$'nin bir bölümüdür ve $R^n$, @prop:flen-extension gereğince Artin modülüdür.
+$M$, $m_1, \dots, m_n$ ile üretiliyorsa $(r_1, \dots, r_n) \mapsto \sum r_i m_i$ dönüşümü $R^n$'yi $M$ üzerine gönderir. Böylece $M$, $R^n$'nin bir bölüm modülüdür ve $R^n$, @prop:flen-extension gereğince Artin modülüdür.
 :::
 
 Sonlu üreteçlilik gereklidir. Bir $k$ cismi Artin halkasıdır ama sonlu dizilerin $k$-modülü $k^{(\mathbb{N})}$ Artin modülü değildir. İlk $k$ yerinde $0$ olan dizilerin $W_k$ alt uzayları sonsuza kadar azalır.

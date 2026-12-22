@@ -17,7 +17,7 @@ $M$ sonlu uzunluklu olsun.
 2. Ayrıca her $N_j$ ayrışmaz olmak üzere $M = N_1 \oplus \dots \oplus N_n$ ise $m = n$ olur ve $N_j$'lerin sırası değiştirildikten sonra her $i$ için $M_i \cong N_i$ olur.
 :::
 
-İspat, her seferinde bir toplam terimi değiştirir (@fig:flen-exchange).
+İspat, her seferinde bir toplam terimini bir başkasıyla değiştirir (@fig:flen-exchange).
 
 ::: lemma lem:flen-exchange (Değiştirme lemması)
 $M = M_1 \oplus M' = N_1 \oplus \dots \oplus N_n$ olsun. Burada $\operatorname{End}_R(M_1)$ yerel olsun ve her $N_j$ ayrışmaz olsun. O zaman $M_1 \cong N_j$ olan ve $M = N_j \oplus M'$ eşitliğini sağlayan bir $j$ vardır.
@@ -58,7 +58,7 @@ $R$, cisim olmayan bir esas ideal bölgesi olsun. Sonlu uzunluklu bir $M$ modül
 :::
 
 ::: proof
-$p^e$ içeren idealler $(p^i)$ olduğundan, karşılık gereğince $R/(p^e)$ modülünün alt modülleri $0 \leq i \leq e$ için $(p^i)/(p^e)$ alt modülleridir. Bunlar bir zincir oluşturur. Bu yüzden sıfırdan farklı iki alt modül sıfırdan farklı bir alt modülde kesişir ve $R/(p^e)$ ayrışmazdır.
+$p^e$'yi içeren idealler $(p^i)$ olduğundan, karşılık gereğince $R/(p^e)$ modülünün alt modülleri $0 \leq i \leq e$ için $(p^i)/(p^e)$ alt modülleridir. Bunlar bir zincir oluşturur. Bu yüzden sıfırdan farklı iki alt modül sıfırdan farklı bir alt modülde kesişir ve $R/(p^e)$ ayrışmazdır.
 
 Tersine, $M$ Noether modülüdür, dolayısıyla @thm:noeth-equivalent gereğince sonlu üreteçlidir. Bir $p$ asalı için $R \supset (p) \supset (p^2) \supset \cdots$ zinciri durmaz. Bu yüzden $R$ sonsuz uzunluklu olur ve $M$'nin $R$ toplam terimi yoktur. @thm:snf-elementary gereğince $M \cong R/(q_1) \oplus \dots \oplus R/(q_l)$ olur ve her $q_i$ bir asalın kuvvetidir. $M$ ayrışmazsa $l = 1$ olur.
 :::
@@ -70,7 +70,7 @@ $A = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}$ olsun. O
 :::
 
 ::: figure fig:flen-jordan-blocks {fig=a6-flen-jordan-blocks width=0.85}
-@ex:flen-jordan-blocks içindeki $A$ matrisi, iki Jordan bloğu olarak. $J_2(0)$ bloğu, $k[x]/(x^2)$ toplam terimi olan $e_1$ ve $e_2$'nin gerdiği uzay üzerinde $e_2 \mapsto e_1 \mapsto 0$ olarak etki eder. $J_1(1)$ bloğu, $k[x]/(x - 1)$ toplam terimi olan $e_3$ doğrusu üzerinde $e_3 \mapsto e_3$ olarak etki eder.
+@ex:flen-jordan-blocks içindeki $A$ matrisi, iki Jordan bloğu olarak. $J_2(0)$ bloğu, $e_1$ ve $e_2$'nin gerdiği uzay, yani $k[x]/(x^2)$ toplam terimi üzerinde $e_2 \mapsto e_1 \mapsto 0$ olarak etki eder. $J_1(1)$ bloğu, $e_3$ doğrusu, yani $k[x]/(x - 1)$ toplam terimi üzerinde $e_3 \mapsto e_3$ olarak etki eder.
 :::
 
 ## Uzunluk sonlu olmadığında

@@ -18,14 +18,14 @@ $M$, sonlu üreteçli bir sol $R$-modülü ve $J = J(R)$ olsun.
 :::
 
 ::: proof
-1. $M \neq 0$ olsun ve $n \geq 1$ en küçük olacak biçimde $m_1, \dots, m_n$ üreteçlerini alalım. $m_1 \in JM$ olur ve $JM$'nin her elemanı, $a_k \in J$ ve $y_k$, $m_i$'lerin bir kombinasyonu olmak üzere $\sum a_k y_k$ biçiminde bir toplamdır. $J$ iki yanlı olduğundan (@thm:jrad-characterizations) bütün $r_i \in J$ olmak üzere $m_1 = r_1 m_1 + \dots + r_n m_n$ elde ederiz. Yani $(1 - r_1) m_1 = r_2 m_2 + \dots + r_n m_n$ olur. @thm:jrad-characterizations gereğince $1 - r_1$ bir tersinir elemandır. Bu durumda $m_1$, $m_2, \dots, m_n$'nin bir kombinasyonudur ve bu $n - 1$ eleman $M$'yi üretir. Bu, $n$'nin seçimiyle çelişir.
+1. $M \neq 0$ olsun ve $n \geq 1$ en küçük olacak biçimde $m_1, \dots, m_n$ üreteçlerini alalım. $m_1 \in JM$ olur ve $JM$'nin her elemanı, $a_k \in J$ ve $y_k$, $m_i$'lerin bir bileşimi olmak üzere $\sum a_k y_k$ biçiminde bir toplamdır. $J$ iki yanlı olduğundan (@thm:jrad-characterizations) bütün $r_i \in J$ olmak üzere $m_1 = r_1 m_1 + \dots + r_n m_n$ elde ederiz. Yani $(1 - r_1) m_1 = r_2 m_2 + \dots + r_n m_n$ olur. @thm:jrad-characterizations gereğince $1 - r_1$ bir tersinir elemandır. Bu durumda $m_1$, $m_2, \dots, m_n$'nin bir bileşimidur ve bu $n - 1$ eleman $M$'yi üretir. Bu, $n$'nin seçimiyle çelişir.
 
 2. $M/N$ sonlu üreteçlidir ve $J(M/N) = (JM + N)/N = M/N$ olur. Madde 1 gereğince $M/N = 0$ olur.
 :::
 
 Buna **Nakayama lemması** (Nakayama's lemma) denir. İspat, @exr:proj-kaplansky alıştırmasını yerel değişmeli halkalardan her halkaya genişletir.
 
-Lemma için sonlu üreteçlilik gerekir. $R = \mathbb{Z}_{(p)}$ olsun, yani paydası $p$'ye bölünmeyen $a/b$ kesirleri. $R$ yerel olduğundan radikali $p\mathbb{Z}_{(p)}$'dir. $M = \mathbb{Q}$ modülü için $x = p \cdot (x/p)$ olduğundan $pM = M$ olur. Böylece $J(R)M = M$ ve $M \neq 0$ olur. Burada $\mathbb{Q}$, $\mathbb{Z}_{(p)}$ üzerinde sonlu üreteçli değildir. Sonlu sayıda kesir için, her birinin $p^e$ katının paydasında $p$ bulunmayacak bir $e$ vardır. Aynısı bunların kombinasyonları için de geçerlidir, dolayısıyla $1/p^{e+1}$ bunlardan biri değildir.
+Lemma için sonlu üreteçlilik gerekir. $R = \mathbb{Z}_{(p)}$ olsun, yani paydası $p$'ye bölünmeyen $a/b$ kesirleri. $R$ yerel olduğundan radikali $p\mathbb{Z}_{(p)}$'dir. $M = \mathbb{Q}$ modülü için $x = p \cdot (x/p)$ olduğundan $pM = M$ olur. Böylece $J(R)M = M$ ve $M \neq 0$ olur. Burada $\mathbb{Q}$, $\mathbb{Z}_{(p)}$ üzerinde sonlu üreteçli değildir. Sonlu sayıda kesir için, her birinin $p^e$ katının paydasında $p$ bulunmayacak bir $e$ vardır. Aynısı bunların bileşimleri için de geçerlidir, dolayısıyla $1/p^{e+1}$ bunlardan biri değildir.
 
 ## Üreteçleri kaldırma
 
@@ -40,19 +40,19 @@ $N = Rm_1 + \dots + Rm_n$ olsun. Her $m \in M$, $J(R)M$ modülünde $\sum r_i m_
 $J(R) = (2)$ olan $R = \mathbb{Z}/4$ halkasını ve $M = R^2$ modülünü alalım (@fig:jrad-nakayama). O zaman $JM = 2M$'nin $4$ elemanı vardır ve $M/JM \cong (\mathbb{Z}/2)^2$ olur. $u = (1, 2)$ ve $v = (2, 3)$ elemanları, $(\mathbb{Z}/2)^2$'yi üreten $(1, 0)$ ve $(0, 1)$'e gider. Dolayısıyla $u$ ve $v$, $M$'yi üretir. Gerçekten de sütunları $u$ ve $v$ olan matrisin determinantı $3 - 4 = -1$'dir ve bu, $\mathbb{Z}/4$'ün tersinir bir elemanıdır. İdealin radikalin içinde olması gerekir. $M = \mathbb{Z}$ için $3$'ün görüntüsü $M/5M$'yi üretir, ama $3$, $\mathbb{Z}$'yi üretmez. Burada $5\mathbb{Z} \not\subseteq J(\mathbb{Z}) = 0$ olur.
 
 ::: figure fig:jrad-nakayama {fig=a6-jrad-nakayama width=0.85}
-Solda: $M = (\mathbb{Z}/4)^2$'nin $16$ elemanı; $JM = 2M$'nin $4$ elemanı vurgu renginde. Sağda: $M/JM \cong (\mathbb{Z}/2)^2$ bölümü. $u = (1, 2)$ ve $v = (2, 3)$ elemanları bölümün $(1, 0)$ ve $(0, 1)$ tabanına gider, dolayısıyla $M$'yi üretirler.
+Solda: $M = (\mathbb{Z}/4)^2$'nin $16$ elemanı; $JM = 2M$'nin $4$ elemanı vurgu renginde. Sağda: $M/JM \cong (\mathbb{Z}/2)^2$ bölüm modülü. $u = (1, 2)$ ve $v = (2, 3)$ elemanları bölüm modülünün $(1, 0)$ ve $(0, 1)$ tabanına gider, dolayısıyla $M$'yi üretirler.
 :::
 
 ## Yerel halka üzerinde minimal üreteç kümeleri
 
-$M$'nin bir üreteç kümesi, hiçbir öz alt kümesi $M$'yi üretmiyorsa minimaldir. $\mathbb{Z}$ üzerinde $\{1\}$ ve $\{2, 3\}$ kümelerinin ikisi de $\mathbb{Z}$'nin minimal üreteç kümeleridir ve eleman sayıları farklıdır. Yerel halka üzerinde bu olamaz.
+$M$'nin bir üreteç kümesi, hiçbir has alt kümesi $M$'yi üretmiyorsa minimaldir. $\mathbb{Z}$ üzerinde $\{1\}$ ve $\{2, 3\}$ kümelerinin ikisi de $\mathbb{Z}$'nin minimal üreteç kümeleridir ve eleman sayıları farklıdır. Yerel halka üzerinde bu olamaz.
 
 ::: proposition prop:jrad-minimal-generators (Minimal üreteç kümeleri)
-$R$, $\mathfrak{m} = J(R)$ ve $D = R/\mathfrak{m}$ olan yerel bir halka olsun ve $M$ sonlu üreteçli olsun. O zaman $M/\mathfrak{m}M$, $D$ bölme halkası üzerinde $d$ boyutlu bir vektör uzayıdır. Sonlu bir $m_1, \dots, m_n$ kümesi, ancak ve ancak görüntüleri $M/\mathfrak{m}M$'nin bir tabanını oluşturuyorsa $M$'nin minimal üreteç kümesidir. Dolayısıyla her minimal üreteç kümesinin $d$ elemanı vardır.
+$R$, $\mathfrak{m} = J(R)$ ve $D = R/\mathfrak{m}$ olan yerel bir halka olsun ve $M$ sonlu üreteçli olsun. O zaman $M/\mathfrak{m}M$, $D$ bölme halkası üzerinde sonlu $d$ boyutlu bir vektör uzayıdır. Sonlu bir $m_1, \dots, m_n$ kümesi, ancak ve ancak görüntüleri $M/\mathfrak{m}M$'nin bir tabanını oluşturuyorsa $M$'nin minimal üreteç kümesidir. Dolayısıyla her minimal üreteç kümesinin $d$ elemanı vardır.
 :::
 
 ::: proof
-$\mathfrak{m}$ ideali $M/\mathfrak{m}M$'yi sıfırlar, dolayısıyla $M/\mathfrak{m}M$ bir $D$-modülüdür ve $M$'nin herhangi üreteçlerinin görüntüleri onu gerer. $m_1, \dots, m_n$ bir minimal üreteç kümesi olsun. Görüntüler gerer. Bağımlı olsalardı, bir görüntü diğerlerinin gerdiği uzayda yer alırdı. O zaman diğerleri $M/\mathfrak{m}M$'yi gerer ve @cor:jrad-lift-generators gereğince $M$'yi üretirdi. Bu, minimalliğe aykırıdır. Demek ki görüntüler bir taban oluşturur. Tersine, görüntüler bir taban oluşturuyorsa, @cor:jrad-lift-generators gereğince $m_i$'ler $M$'yi üretir. Bir öz alt kümenin görüntüleri germez, dolayısıyla o alt küme $M$'yi üretmez. @thm:lmod-ibn-division gereğince bir $D$-vektör uzayının bütün tabanlarının eleman sayısı aynıdır.
+$\mathfrak{m}$ ideali $M/\mathfrak{m}M$'yi sıfırlar, dolayısıyla $M/\mathfrak{m}M$ bir $D$-modülüdür ve $M$'nin üreteçleri nasıl seçilirse seçilsin görüntüleri onu gerer. $m_1, \dots, m_n$ bir minimal üreteç kümesi olsun. Görüntüler bu uzayı gerer. Bağımlı olsalardı, bir görüntü diğerlerinin gerdiği uzayda yer alırdı. O zaman diğerleri $M/\mathfrak{m}M$'yi gerer ve @cor:jrad-lift-generators gereğince $M$'yi üretirdi. Bu, minimalliğe aykırıdır. Demek ki görüntüler bir taban oluşturur. Tersine, görüntüler bir taban oluşturuyorsa, @cor:jrad-lift-generators gereğince $m_i$'ler $M$'yi üretir. Bir has alt kümenin görüntüleri bu uzayı germez, dolayısıyla o alt küme $M$'yi üretmez. @thm:lmod-ibn-division gereğince bir $D$-vektör uzayının bütün tabanlarının eleman sayısı aynıdır.
 :::
 
 $R = k[[x, y]]$ halkasında tersinir elemanlar sabit terimi $\neq 0$ olan serilerdir, dolayısıyla $R$ yereldir ve $\mathfrak{m} = (x, y)$ olur. $I = (x^2, xy, y^2)$ olsun. O zaman $\mathfrak{m}I$, derecesi $3$'ten küçük terimi olmayan serilerin kümesidir ve $I/\mathfrak{m}I$'nin tabanı $x^2$, $xy$, $y^2$'dir. Dolayısıyla $I$'nın her minimal üreteç kümesinin $3$ elemanı vardır. $\{x^2, xy, y^2, x^2 + y^3\}$ kümesi $I$'yı üretir ama minimal değildir, çünkü $x^2 + y^3$ ve $x^2$ aynı görüntüye sahiptir.

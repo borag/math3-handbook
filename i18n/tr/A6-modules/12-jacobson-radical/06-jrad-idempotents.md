@@ -12,7 +12,7 @@ $N$, $R$'nin iki yanlı bir ideali olsun ve $a \in R$ elemanının $R/N$ içinde
 $$ a \mapsto b = 3a^2 - 2a^3 $$
 Newton yöntemi gibi çalışır: hatanın karesini alır. $n = a^2 - a$ ve $c = 1 - 2a$ yazalım. O zaman $b - a = nc$ olur ve $c^2 = 1 + 4n$ olduğundan
 $$ b^2 - b = n + 2anc + n^2c^2 - nc = n(1 - c^2) + n^2c^2 = n^2(4n - 3) . $$
-$a$, $n$, $b$ ve $c$ elemanları $a$'nın polinomlarıdır, bu yüzden değişmelidirler ve hesap her halkada geçerlidir.
+$a$, $n$, $b$ ve $c$ elemanları $a$'nın polinomlarıdır, bu yüzden birbiriyle değişmelidirler ve hesap her halkada geçerlidir.
 
 ::: theorem thm:jrad-lifting-idempotents (İdempotentleri kaldırma)
 $N$, $R$'nin nil iki yanlı bir ideali olsun ve $a \in R$ için $n = a^2 - a \in N$ olsun. $a_0 = a$ ve $a_{i+1} = 3a_i^2 - 2a_i^3$ tanımlayalım. $n^m = 0$ ve $2^k \geq m$ ise $e = a_k$ elemanı, $e - a \in N$ olan bir idempotenttir.

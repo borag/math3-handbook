@@ -31,7 +31,7 @@ Burada $F \cong \mathbb{Z}^4$ grubunun tabanı $a, b \in \{0, 1\}$ için $[a, b]
 :::
 
 ::: figure fig:tnsm-construction {fig=a6-tnsm-construction width=0.95}
-$\mathbb{Z}/2 \otimes \mathbb{Z}/2$ için yapı. Solda: $F = \mathbb{Z}^4$ serbest grubunun dört taban elemanı $[a, b]$. İçi boş olan üçü $K$ içindedir. Ortada: $[0, b]$, $[a, 0]$ ve $2[1, 1]$'i $K$ içine koyan üç bağıntı. Sağda: $F/K$ bölüm grubunun iki elemanı vardır: $0$ ve $1 \otimes 1$.
+$\mathbb{Z}/2 \otimes \mathbb{Z}/2$ için kurulum. Solda: $F = \mathbb{Z}^4$ serbest grubunun dört taban elemanı $[a, b]$. İçi boş olan üçü $K$ içindedir. Ortada: $[0, b]$, $[a, 0]$ ve $2[1, 1]$'i $K$ içine koyan üç bağıntı. Sağda: $F/K$ bölüm grubunun iki elemanı vardır: $0$ ve $1 \otimes 1$.
 :::
 
 Bir saf tensör, iki çarpanı da sıfırdan farklı olduğu hâlde $0$ olabilir: $\mathbb{Z}/2 \otimes \mathbb{Z}/3$ içinde $1 \otimes 1 = 3 \otimes 1 = 1 \otimes 3 = 1 \otimes 0 = 0$. Bir tensörün $0$ olmadığını ispatlamak için sıradaki teoreme ihtiyacımız var.

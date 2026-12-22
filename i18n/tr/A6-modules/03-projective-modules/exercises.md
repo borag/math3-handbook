@@ -11,7 +11,7 @@ $R = \mathbb{Z}/4$ olsun ve $p: R \to \mathbb{Z}/2$, $n \mapsto n \bmod 2$ indir
 
 1. $\ker p = 2R = \{0, 2\}$ olduğunu ve $R$-modülleri olarak $2R \cong \mathbb{Z}/2$ olduğunu gösterin.
 2. $p$'nin kesiti olmadığını gösterin: $ps = \mathrm{id}$ olacak biçimde bir $s: \mathbb{Z}/2 \to R$ homomorfizması yoktur. (İpucu: $s(1)$, $2s(1) = 0$ eşitliğini sağlamalıdır.)
-3. $\mathbb{Z}/2$, serbest $R$ modülünün bir alt modülü olduğu hâlde $\mathbb{Z}/4$ üzerinde projektif olmadığını çıkarın.
+3. $\mathbb{Z}/2$'nin, serbest $R$ modülünün bir alt modülü olduğu hâlde $\mathbb{Z}/4$ üzerinde projektif olmadığını çıkarın.
 :::
 
 ::: exercise exr:proj-z2-z6 {level=1}
@@ -47,12 +47,12 @@ $e = \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 3 \\ 0 & 0 & 0 \end{pmatrix}$ olsun ve
 $e = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in M_2(\mathbb{Q})$ olsun.
 
 1. $e$'nin ancak ve ancak $d = 1 - a$ ve $a(1 - a) = bc$ ise rankı $1$ olan bir idempotent olduğunu gösterin. (İpucu: @prop:proj-trace-rank önermesini ve $e^2 - (\operatorname{tr} e)e + (\det e)I = 0$ özdeşliğini kullanın.)
-2. $a = 0$ olan, rankı $1$ olan idempotentleri sıralayın.
-3. $M_2(\mathbb{Q})$ içinde rankı $1$ olan iki idempotentin eşlenik olduğunu gösterin ve $g^{-1}\begin{pmatrix} 0 & 1 \\ 0 & 1 \end{pmatrix}g = \operatorname{diag}(1, 0)$ olacak biçimde bir $g$ bulun.
+2. Rankı $1$ olan ve $a = 0$ koşulunu sağlayan idempotentleri listeleyin.
+3. $M_2(\mathbb{Q})$ içinde rankı $1$ olan herhangi iki idempotentin eşlenik olduğunu gösterin ve $g^{-1}\begin{pmatrix} 0 & 1 \\ 0 & 1 \end{pmatrix}g = \operatorname{diag}(1, 0)$ olacak biçimde bir $g$ bulun.
 :::
 
 ::: exercise exr:proj-q-not-projective {level=2}
-$\mathbb{Q}$'nun projektif bir $\mathbb{Z}$-modülü olmadığını gösterin. (İpucu: $\mathbb{Q}$, tabanı $(b_j)$ olan bir $F$ serbest modülünün direkt toplam terimi olsaydı, $x = 1$'in $F$ içindeki görüntüsünü $\sum c_j b_j$ olarak yazın. Her $t \geq 1$ için $x = 2^t y_t$ olacak biçimde bir $y_t \in \mathbb{Q}$ elemanı olduğunu kullanın.)
+$\mathbb{Q}$'nun projektif bir $\mathbb{Z}$-modülü olmadığını gösterin. (İpucu: $\mathbb{Q}$, tabanı $(b_j)$ olan bir $F$ serbest modülünün direkt toplam terimi ise, $x = 1$'in $F$ içindeki görüntüsünü $\sum c_j b_j$ olarak yazın. Her $t \geq 1$ için $x = 2^t y_t$ olacak biçimde bir $y_t \in \mathbb{Q}$ elemanı olduğunu kullanın.)
 :::
 
 ::: exercise exr:proj-triangular {level=2}
@@ -113,7 +113,7 @@ $k$ bir cisim, $R = k[x, y]$ olsun ve $\mathfrak{m} = (x, y)$ olsun. Bir $R$-mod
 
 1. $\dim_k R^n/\mathfrak{m}R^n = n$ ve $\dim_k \mathfrak{m}/\mathfrak{m}^2 = 2$ olduğunu gösterin.
 2. $(M \oplus N)/\mathfrak{m}(M \oplus N) \cong M/\mathfrak{m}M \oplus N/\mathfrak{m}N$ olduğunu gösterin.
-3. @thm:proj-koszul teoremini kullanarak, $\mathfrak{m}$ projektif olsaydı $R^2 \cong \mathfrak{m} \oplus R$ olacağını gösterin. $\mathfrak{m}$, $R$'nin bir alt modülü olduğu hâlde projektif olmadığını çıkarın.
+3. @thm:proj-koszul teoremini kullanarak, $\mathfrak{m}$ projektif olsaydı $R^2 \cong \mathfrak{m} \oplus R$ olacağını gösterin. $\mathfrak{m}$'nin, $R$'nin bir alt modülü olduğu hâlde projektif olmadığını çıkarın.
 :::
 
 ::: exercise exr:proj-conjugate {level=3}

@@ -25,7 +25,7 @@ olur. Böylece $A$ matrisinin her elemanı $I$ içindedir ve $J \subseteq M_n(I)
 Böylece $M_2(\mathbb{Z})$ halkasının iki yanlı idealleri $n \geq 0$ için $M_2(n\mathbb{Z})$ idealleridir ve $\mathbb{Z}$ halkasının idealleri gibi sıralanırlar (@fig:artw-two-sided). Sol idealler çok daha fazladır. Satırları $\mathbb{Z} \cdot (1, 2)$ içinde olan matrisler, @prop:artw-left-ideals içindeki argümanla bir sol ideal oluşturur ve bu ideal $M_2(I)$ biçiminde değildir.
 
 ::: figure fig:artw-two-sided {fig=a6-artw-two-sided width=0.9}
-$12\mathbb{Z}$ idealini içeren $\mathbb{Z}$ idealleri ve $M_2(12\mathbb{Z})$ idealini içeren $M_2(\mathbb{Z})$ iki yanlı idealleri. Bir çizgi, her ideali içindeki en büyük ideallere bağlar. @prop:artw-matrix-ideals içindeki $I \mapsto M_2(I)$ dönüşümü iki diyagramı eşleştirir.
+$\mathbb{Z}$'nin $12\mathbb{Z}$'yi içeren idealleri ve $M_2(\mathbb{Z})$'nin $M_2(12\mathbb{Z})$'yi içeren iki yanlı idealleri. Bir çizgi, her ideali içindeki en büyük ideallere bağlar. @prop:artw-matrix-ideals içindeki $I \mapsto M_2(I)$ dönüşümü iki diyagramı eşleştirir.
 :::
 
 ## Weyl cebiri
@@ -44,7 +44,7 @@ $k$, karakteristiği $0$ olan bir cisim olsun. O zaman $A_1(k)$ basit bir halkad
 :::
 
 ::: proof
-$J \neq 0$ bir iki yanlı ideal olsun ve $P = \sum_{i \leq m} f_i \partial^i \in J$, en küçük $m$ mertebeli sıfırdan farklı bir eleman olsun. $f_i$ polinomları $X$ ile değişir, dolayısıyla @eq:artw-weyl-commutator gereğince
+$J \neq 0$ bir iki yanlı ideal olsun ve $P = \sum_{i \leq m} f_i \partial^i \in J$, en küçük $m$ mertebeli sıfırdan farklı bir eleman olsun. $f_i$ polinomları $X$ ile değişmelidir, dolayısıyla @eq:artw-weyl-commutator gereğince
 $$ PX - XP = \sum_{i=1}^{m} i \, f_i \, \partial^{i-1} \in J . $$
 $m \geq 1$ ise bu elemanın mertebesi $m - 1$ olur, çünkü karakteristik $0$ iken $m f_m \neq 0$ olur. Bu, $m$ seçimiyle çelişir. Demek ki $m = 0$ ve $P = f(x)$ sıfırdan farklı bir polinomdur. Operatör olarak $\partial f - f \partial = f'$ olur, çünkü $(fg)' - fg' = f'g$. Bu komütatörü $\deg f$ kez alın. Sonuç $J$ içinde sıfırdan farklı bir sabittir, dolayısıyla $J = A_1$.
 
@@ -66,7 +66,7 @@ $r \in R$ için $L \to R$, $x \mapsto xr$ dönüşümü, görüntüsü $Lr$ olan
 :::
 
 ::: check chk:artw-simple-rings
-1. $\begin{bmatrix} 6 & 0 \\ 0 & 9 \end{bmatrix}$ matrisinin ürettiği $M_2(\mathbb{Z})$ iki yanlı idealini bulun.
+1. $\begin{bmatrix} 6 & 0 \\ 0 & 9 \end{bmatrix}$ matrisinin $M_2(\mathbb{Z})$ içinde ürettiği iki yanlı ideali bulun.
 2. $M_3(\mathbb{H})$ basit bir halka mıdır? $M_2(\mathbb{Z}/4)$ basit midir?
 3. $A_1(k)$ halkasının basit olduğunun ispatı $\operatorname{char} k = 0$ koşulunu nerede kullanır?
 :::

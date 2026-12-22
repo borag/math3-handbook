@@ -40,7 +40,7 @@ $k = \mathbb{Q}$ ve $V = \mathbb{Q}^2$ alın.
 
 ## k[x, y] üzerinde modüller
 
-İki değişkenli polinomların $k[x, y]$ halkası yeni bir modül türü verir. İki değişkeni birbiriyle değiştiği için etkileri de birbiriyle değişmelidir.
+İki değişkenli polinomların $k[x, y]$ halkası yeni bir modül türü verir. İki değişkeni birbiriyle değişmeli olduğu için etkileri de birbiriyle değişmeli olmak zorundadır.
 
 ::: proposition prop:lmod-commuting-pairs (k[x, y] üzerinde modüller)
 $k$ bir cisim ve $V$, $k$ üzerinde bir vektör uzayı olsun.
@@ -51,19 +51,19 @@ $k$ bir cisim ve $V$, $k$ üzerinde bir vektör uzayı olsun.
 :::
 
 ::: proof
-1. Bir modül verilsin ve $X$ ile $Y$, $x$ ile $y$'nin etkileri olsun. Sabitler skaler olarak etki ettiği için bunlar doğrusaldır. Halkada $xy = yx$ olduğundan değişirler: $XYv = x \cdot (y \cdot v) = (xy) \cdot v = (yx) \cdot v = YXv$. Tersine, birbiriyle değişen $X$ ve $Y$ için $f(X, Y)$ değeri, tek terimlilerin yazılış sırasına bağlı değildir ve $(fg)(X, Y) = f(X, Y)g(X, Y)$ ile $(f + g)(X, Y) = f(X, Y) + g(X, Y)$ olur. Bunlar bir modülün aksiyomlarıdır.
+1. Bir modül verilsin ve $X$ ile $Y$, $x$ ile $y$'nin etkileri olsun. Sabitler skaler olarak etki ettiği için bunlar doğrusaldır. Halkada $xy = yx$ olduğundan birbiriyle değişmelidirler: $XYv = x \cdot (y \cdot v) = (xy) \cdot v = (yx) \cdot v = YXv$. Tersine, birbiriyle değişmeli $X$ ve $Y$ için $f(X, Y)$ değeri, tek terimlilerin yazılış sırasına bağlı değildir ve $(fg)(X, Y) = f(X, Y)g(X, Y)$ ile $(f + g)(X, Y) = f(X, Y) + g(X, Y)$ olur. Bunlar bir modülün aksiyomlarıdır.
 2. $f(X, Y)$, $X$, $Y$ ve skalerlerin çarpımlarının bir toplamıdır.
 3. Bir homomorfizma, her $f$ için $P(f \cdot v) = f \cdot Pv$ olan bir doğrusal $P$ dönüşümüdür. Bu eşitlik ancak ve ancak $x$ ve $y$ için geçerliyse, yani $PA = A'P$ ve $PB = B'P$ ise her $f$ için geçerlidir. Bir izomorfizma, böyle tersinir bir $P$'dir.
 :::
 
-Demek ki $n$ boyutlu bir $k[x, y]$-modül, ikisi de aynı matrisle eşlenene kadar, birbiriyle değişen iki $n \times n$ matristir. Tek bir matris için rasyonel ve Jordan biçimleri bütün sınıfların bir listesini verir. İki matris için $n$ büyükken böyle bir liste bilinmiyor. 2 boyutta ise yine elle yapabiliriz.
+Demek ki $n$ boyutlu bir $k[x, y]$-modül, ikisinin de aynı matrisle eşlenmesi farkıyla, birbiriyle değişmeli iki $n \times n$ matristir. Tek bir matris için rasyonel ve Jordan biçimleri bütün sınıfların bir listesini verir. İki matris için $n$ büyükken böyle bir liste bilinmiyor. 2 boyutta ise yine elle yapabiliriz.
 
-::: example ex:lmod-pairs-plane (Düzlemde birbiriyle değişen çiftler)
+::: example ex:lmod-pairs-plane (Düzlemde birbiriyle değişmeli çiftler)
 $V = k^2$ olsun, $k = \mathbb{Q}$ alın ve $X = A$, @ex:lmod-three-planes içindeki matrislerden biri olsun.
 
-1. $A = \operatorname{diag}(1, 2)$ için bir $B$ matrisi, ancak ve ancak köşegen ise $A$ ile değişir. Yani $B = \operatorname{diag}(b_1, b_2)$ olur ve çiftin alt modülleri $V_A$'nın alt modülleridir: $0$, iki eksen ve $V$.
-2. $A = N$ için $N$ ile değişen matrisler $B = bI + cN$ biçimindedir. Her biri $\langle e_1 \rangle$'i kendi içine gönderir, bu yüzden alt modüller yine $0$, $\langle e_1 \rangle$ ve $V$'dir.
-3. $A = 0$ için her $B$, $A$ ile değişir ve $(0, B)$ çifti $V_B$ $k[y]$-modülüdür. Ayrıca $B = 0$ ise her alt uzay bir alt modüldür ve sonsuz çoklukta alt modül vardır.
+1. $A = \operatorname{diag}(1, 2)$ için bir $B$ matrisi, ancak ve ancak köşegen ise $A$ ile değişmelidir. Yani $B = \operatorname{diag}(b_1, b_2)$ olur ve çiftin alt modülleri $V_A$'nın alt modülleridir: $0$, iki eksen ve $V$.
+2. $A = N$ için $N$ ile değişmeli olan matrisler $B = bI + cN$ biçimindedir. Her biri $\langle e_1 \rangle$'i kendi içine gönderir, bu yüzden alt modüller yine $0$, $\langle e_1 \rangle$ ve $V$'dir.
+3. $A = 0$ için her $B$, $A$ ile değişmelidir ve $(0, B)$ çifti $V_B$ $k[y]$-modülüdür. Ayrıca $B = 0$ ise her alt uzay bir alt modüldür ve sonsuz çoklukta alt modül vardır.
 :::
 
 @fig:lmod-commuting-pair içindeki resim, $(N, 0)$ çiftinin ve $(\operatorname{diag}(1, 2), \operatorname{diag}(3, 3))$ çiftinin alt modüllerini kafesler olarak çiziyor. @exr:lmod-compute-pairs, $\mathbb{F}_2^2$ üzerindeki bütün $k[x, y]$-modülleri bir programla sayıyor.

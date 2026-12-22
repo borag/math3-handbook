@@ -60,5 +60,5 @@ Dış dönüşümlerle ilgili koşullar atlanamaz. $0 \to \mathbb{Z} \xrightarro
 ::: check chk:exsq-five
 1. Kısa beş lemmasında, $b$'nin örten olduğunun ispatı $a$ ve $c$ üzerindeki hangi koşulları kullanır?
 2. Kısa tam dizilerin bir dönüşümünde $a$ ve $b$ izomorfizmadır. $c$ mutlaka izomorfizma mıdır?
-3. Tuzak örneğinde $a$, $b$ ve $c$ dönüşümlerinin her birinin çekirdeğini ve eş çekirdeğini bulun.
+3. Tuzak örneğinde $a$, $b$ ve $c$ dönüşümlerinin her birinin çekirdeğini ve koçekirdeğini bulun.
 :::

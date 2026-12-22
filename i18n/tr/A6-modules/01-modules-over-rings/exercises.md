@@ -45,7 +45,7 @@ $R$ bir halka ve $n \geq 1$ olsun.
 ::: exercise exr:lmod-end-zn {level=2}
 $n \geq 2$ olsun.
 
-1. $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/n) \cong \mathbb{Z}/n$ olduğunu halka olarak gösterin.
+1. Halkalar olarak $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/n) \cong \mathbb{Z}/n$ olduğunu gösterin.
 2. $\mathbb{Z}/n$'nin idempotent elemanlarının, $\gcd(a, b) = 1$ olan $n = ab$ çarpanlarına ayırmalarına karşılık geldiğini ve $r$ farklı asal çarpanı olan $n$ için $2^r$ idempotent elde edildiğini gösterin.
 3. $\mathbb{Z}/60$'ın idempotent elemanlarını ve her birinin verdiği $\mathbb{Z}/60$ ayrışımını yazın.
 :::
@@ -54,7 +54,7 @@ $n \geq 2$ olsun.
 $C_2 = \{1, g\}$ olsun. $2$ boyutlu bir $\mathbb{Q}[C_2]$-modülü, $g$ için $T^2 = I$ olan bir $T$ matrisiyle birlikte $\mathbb{Q}^2$'dir.
 
 1. $T$'nin özdeğerleri $\{1, -1\}$ içinde olan köşegenleştirilebilir bir matris olduğunu gösterin. (İpucu: $v = \frac12(v + Tv) + \frac12(v - Tv)$.)
-2. İzomorfizma farkıyla böyle tam üç modül olduğunu çıkarın ve bunları verin.
+2. İzomorfizma farkıyla böyle tam olarak üç modül olduğunu çıkarın ve bunları verin.
 3. $\mathbb{F}_2$ üzerinde, $T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ matrisinin iki doğrunun direkt toplamı olmayan bir $\mathbb{F}_2[C_2]$-modülü verdiğini gösterin. Madde 1'in hangi adımı bozulur?
 :::
 
@@ -75,11 +75,11 @@ $C_3 = \langle g \rangle$, @fig:lmod-group-action içindeki gibi $\mathbb{R}^2$ 
 :::
 
 ::: exercise exr:lmod-compute-pairs {level=2 compute=true}
-$k^2$ üzerinde bir $k[x, y]$-modül yapısı, $AB = BA$ olan $2 \times 2$ matrislerin bir $(A, B)$ ikilisidir ve tersinir bir $P$ için $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ ise iki ikili izomorf modüller verir. $\mathbb{F}_2$ üzerinde, birbiriyle değişen ikilileri listeleyen ve sınıflara ayıran bir program yazın. Kaç ikili ve kaç sınıf vardır? İkili sayısını, komütantların boyutlarından elle kontrol edin.
+$k^2$ üzerinde bir $k[x, y]$-modül yapısı, $AB = BA$ olan $2 \times 2$ matrislerin bir $(A, B)$ ikilisidir ve tersinir bir $P$ için $(B_1, B_2) = (PA_1P^{-1}, PA_2P^{-1})$ ise iki ikili izomorf modüller verir. $\mathbb{F}_2$ üzerinde, birbiriyle değişmeli ikilileri listeleyen ve sınıflara ayıran bir program yazın. Kaç ikili ve kaç sınıf vardır? İkili sayısını, komütantların boyutlarından elle kontrol edin.
 :::
 
 ::: exercise exr:lmod-lean-units {level=2 lean=true}
-Mathlib'de elemanı $a$ olan $E_{ij}$ matris birimi `Matrix.single i j a` ile yazılır. $E_{12}$ ve $E_{21}$'in $M_2(\mathbb{Z})$ içinde değişmediğini gösterin. İndisler `Fin 2` içinde değer aldığı için $E_{12}$, `Matrix.single 0 1 1` olur.
+Mathlib'de elemanı $a$ olan $E_{ij}$ matris birimi `Matrix.single i j a` ile yazılır. $E_{12}$ ve $E_{21}$'in $M_2(\mathbb{Z})$ içinde birbiriyle değişmeli olmadığını gösterin. İndisler `Fin 2` içinde değer aldığı için $E_{12}$, `Matrix.single 0 1 1` olur.
 
 ```lean
 example : Matrix.single (0 : Fin 2) (1 : Fin 2) (1 : ℤ) * Matrix.single 1 0 1 ≠
@@ -105,21 +105,21 @@ $R = T_2(k)$, yani üst üçgen $2 \times 2$ matrisler olsun.
 ::: exercise exr:lmod-double-commutant {level=3}
 $J = J_3(0)$, $k$ üzerinde $3$ boyutlu nilpotent Jordan bloğu olsun.
 
-1. $\{J\}'$ komütantının, $3$ boyutlu $a + bJ + cJ^2$ polinomlarının kümesi olduğunu gösterin.
+1. $\{J\}'$ komütantının, $a + bJ + cJ^2$ polinomlarının $3$ boyutlu kümesi olduğunu gösterin.
 2. $\{J\}''$ çift komütantının $\{J\}'$ komütantına eşit olduğunu gösterin.
 3. @alg:lmod-commutant algoritmasını madde 1 için $9$ bilinmeyen üzerinde elle ya da paketle çalıştırın ve $3$ boyutunu kontrol edin.
 :::
 
 ::: exercise exr:lmod-weyl-charp {level=3}
-$k$, karakteristiği $p > 0$ olan bir cisim olsun ve $A_1$, @ex:lmod-path-algebras içindeki $k\langle X, \partial \rangle$ serbest cebirinin $\partial X - X\partial - 1$ ile üretilen iki yanlı ideale göre bölümü olsun; böylece $A_1$ içinde @eq:lmod-weyl geçerlidir. (Karakteristiği $p$ olan bir cisim üzerinde bu halka, @def:lmod-weyl-algebra içindeki operatörler halkasından büyüktür, çünkü $\partial^p$, $k[x]$ üzerinde $0$ olarak etki eder.)
+$k$, karakteristiği $p > 0$ olan bir cisim olsun ve $A_1$, @ex:lmod-path-algebras içindeki $k\langle X, \partial \rangle$ serbest cebirinin $\partial X - X\partial - 1$ ile üretilen iki yanlı ideale göre bölüm halkası olsun; böylece $A_1$ içinde @eq:lmod-weyl geçerlidir. (Karakteristiği $p$ olan bir cisim üzerinde bu halka, @def:lmod-weyl-algebra içindeki operatörler halkasından büyüktür, çünkü $\partial^p$, $k[x]$ üzerinde $0$ olarak etki eder.)
 
-1. $x$ ile çarpmanın ve $d/dx$ türevinin $k[x]/(x^p)$ bölümü üzerinde etki ettiğini ve @eq:lmod-weyl bağıntısını sağladığını gösterin. Böylece $A_1$'in, karakteristik $0$'ın aksine, $p$ boyutlu bir modülü vardır.
+1. $x$ ile çarpmanın ve $d/dx$ türevinin $k[x]/(x^p)$ bölüm uzayı üzerinde etki ettiğini ve @eq:lmod-weyl bağıntısını sağladığını gösterin. Böylece $A_1$'in, karakteristik $0$'ın aksine, $p$ boyutlu bir modülü vardır.
 2. $k$ üzerinde sonlu $n$ boyutlu her $A_1$-modülü için $p \mid n$ olduğunu gösterin. (İpucu: @prop:lmod-weyl-no-finite içindeki iz akıl yürütmesi.)
-3. $A_1$ içinde $X^p$ ve $\partial^p$'nin $X$ ve $\partial$ ile değiştiğini, dolayısıyla $A_1$'in merkezinde olduğunu gösterin.
+3. $A_1$ içinde $X^p$ ve $\partial^p$'nin $X$ ve $\partial$ ile değişmeli olduğunu, dolayısıyla $A_1$'in merkezinde olduğunu gösterin.
 :::
 
 ::: exercise exr:lmod-kronecker {level=4 source=gabriel1972}
-$(1, 1)$ boyut vektörlü Kronecker sadağının bir temsili, $k \to k$ olan iki dönüşüm olarak bir $(a, b)$ skaler ikilisidir.
+Kronecker sadağının, boyut vektörü $(1, 1)$ olan bir temsili, iki $k \to k$ dönüşümünü veren bir $(a, b)$ skaler ikilisidir.
 
 1. $(a, b)$ ve $(a', b')$ ikililerinin ancak ve ancak bir $c \neq 0$ için $(a', b') = c(a, b)$ ise izomorf olduğunu gösterin.
 2. $(0, 0)$'ın ayrışabilir, diğer her ikilinin ayrışmaz olduğunu gösterin. $(1, 1)$ boyutlu ayrışmaz temsillerin, $k$ üzerindeki projektif doğrunun noktalarına karşılık geldiğini çıkarın.

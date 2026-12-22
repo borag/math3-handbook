@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pidm-canonical
-1. $xI - J_2(5) = \begin{pmatrix} x - 5 & -1 \\ 0 & x - 5 \end{pmatrix}$ matrisinin $\Delta_1 = 1$ ve $\Delta_2 = (x - 5)^2$ değerleri vardır, bu yüzden biçimi $\operatorname{diag}(1, (x - 5)^2)$'dir. $xI - 5I = \operatorname{diag}(x - 5, x - 5)$ matrisi Smith biçimindedir. Biçimler farklıdır, bu yüzden matrisler benzer değildir.
+1. $xI - J_2(5) = \begin{pmatrix} x - 5 & -1 \\ 0 & x - 5 \end{pmatrix}$ matrisi için $\Delta_1 = 1$ ve $\Delta_2 = (x - 5)^2$ olur, bu yüzden biçimi $\operatorname{diag}(1, (x - 5)^2)$'dir. $xI - 5I = \operatorname{diag}(x - 5, x - 5)$ matrisi Smith biçimindedir. Biçimler farklıdır, bu yüzden matrisler benzer değildir.
 2. Rasyonel biçim $C(x) \oplus C(x^2) = (0) \oplus \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$'dir ve Jordan biçimi $J_1(0) \oplus J_2(0)$'dır.
 3. Hayır. Değişmez çarpanlar sırayla birbirini bölmelidir ve $x - 1$, $(x - 2)^2$'yi bölmez.
 :::
@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:pidm-recurrences
 1. $x^2 - 6x + 9 = (x - 3)^2$, bu yüzden $a_n = (c_0 + c_1n)3^n$. O zaman $c_0 = 1$ ve $3(1 + c_1) = 6$, yani $a_n = (1 + n)3^n$.
 2. Denklem $(D - 1)^3g = 0$'dır ve tabanı $e^t$, $te^t$, $t^2e^t$'dir.
-3. $e^t$ ile $te^t$'nin kombinasyonları.
+3. $e^t$ ile $te^t$'nin bileşimleri.
 :::
 
 ::: answer chk:pidm-beyond
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:pidm-smith-three
-Sütun $1$'in iki katını sütun $2$'den ve $3$'ten çıkarın, sonra satır $1$'in $3$ katını satır $2$'ye ekleyin ve satır $1$'in $5$ katını satır $3$'ten çıkarın. Bu, $(2) \oplus \begin{pmatrix} 18 & 24 \\ -24 & -36 \end{pmatrix}$ verir. Blokta sütun $1$'i sütun $2$'den çıkarın ve sütunları değiştirin: $\begin{pmatrix} 6 & 18 \\ -12 & -24 \end{pmatrix}$. Sütun $1$'in $3$ katını sütun $2$'den çıkarın ve satır $1$'in iki katını satır $2$'ye ekleyin: $\operatorname{diag}(6, 12)$. Yani biçim $\operatorname{diag}(2, 6, 12)$'dir. Minörler: bütün elemanlar çifttir ve $2$ bulunur, bu yüzden $\Delta_1 = 2$; $2 \times 2$ minörlerin en büyük ortak böleni $\Delta_2 = 12 = 2 \cdot 6$'dır; ve $|\det| = 144 = 2 \cdot 6 \cdot 12$. Grup $\mathbb{Z}/2 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}/12$'dir ve mertebesi $144$'tür.
+Sütun $1$'in iki katını sütun $2$'den ve $3$'ten çıkarın, sonra satır $1$'in $3$ katını satır $2$'ye ekleyin ve satır $1$'in $5$ katını satır $3$'ten çıkarın. Bu, $(2) \oplus \begin{pmatrix} 18 & 24 \\ -24 & -36 \end{pmatrix}$ verir. Blokta sütun $1$'i sütun $2$'den çıkarın ve sütunların yerini değiştirin: $\begin{pmatrix} 6 & 18 \\ -12 & -24 \end{pmatrix}$. Sütun $1$'in $3$ katını sütun $2$'den çıkarın ve satır $1$'in iki katını satır $2$'ye ekleyin: $\operatorname{diag}(6, 12)$. Yani biçim $\operatorname{diag}(2, 6, 12)$'dir. Minörler: bütün elemanlar çifttir ve $2$ bulunur, bu yüzden $\Delta_1 = 2$; $2 \times 2$ minörlerin en büyük ortak böleni $\Delta_2 = 12 = 2 \cdot 6$'dır; ve $|\det| = 144 = 2 \cdot 6 \cdot 12$. Grup $\mathbb{Z}/2 \oplus \mathbb{Z}/6 \oplus \mathbb{Z}/12$'dir ve mertebesi $144$'tür.
 :::
 
 ::: solution exr:pidm-order-72
@@ -63,7 +63,7 @@ Sütun $1$'in iki katını sütun $2$'den ve $3$'ten çıkarın, sonra satır $1
 :::
 
 ::: solution exr:pidm-relations-two
-Her bağıntı için bir sütun olan $\begin{pmatrix} 2 & 6 \\ 4 & 2 \end{pmatrix}$ bağıntı matrisinin $\Delta_1 = 2$ ve $|\det| = 20$ değerleri vardır, bu yüzden biçimi $\operatorname{diag}(2, 10)$'dur ve grup $\mathbb{Z}/2 \oplus \mathbb{Z}/10$'dur.
+Her bağıntı için bir sütun olan $\begin{pmatrix} 2 & 6 \\ 4 & 2 \end{pmatrix}$ bağıntı matrisi için $\Delta_1 = 2$ ve $|\det| = 20$ olur, bu yüzden biçimi $\operatorname{diag}(2, 10)$'dur ve grup $\mathbb{Z}/2 \oplus \mathbb{Z}/10$'dur.
 :::
 
 ::: solution exr:pidm-hermite-two
@@ -72,22 +72,22 @@ Satır $2$ eksi satır $1$, $(1, -1, -3)$'tür ve satır $1$ eksi bunun $3$ kat�
 
 ::: solution exr:pidm-cycle-four
 1. $1, 2, 3$ köşelerinin derecesi $2$'dir, bu yüzden kararlı konfigürasyonlar $\{0, 1\}^3$ içindeki sekiz vektördür.
-2. Test $\beta = (1, 0, 1)$ ekler. $(0, 1, 1)$'den: $(1, 1, 2)$; köşe $3$ ateşlenir, $(1, 2, 0)$; köşe $2$ ateşlenir, $(2, 0, 1)$; köşe $1$ ateşlenir, $(0, 1, 1)$. Her köşe bir kez ateşlendi, bu yüzden $(0, 1, 1)$ kalıcıdır. $(1, 0, 0)$'dan: $(2, 0, 1)$, sonra $(0, 1, 1)$ ve $2, 3$ köşeleri hiç ateşlenmez. $(0, 1, 0)$'dan: kararlı olan $(1, 1, 1)$. Hiçbiri kalıcı değildir.
+2. Test $\beta = (1, 0, 1)$ ekler. $(0, 1, 1)$'den: $(1, 1, 2)$; köşe $3$ ateşlenir, $(1, 2, 0)$; köşe $2$ ateşlenir, $(2, 0, 1)$; köşe $1$ ateşlenir, $(0, 1, 1)$. Her köşe bir kez ateşlendi, bu yüzden $(0, 1, 1)$ kalıcıdır. $(1, 0, 0)$'dan: $(2, 0, 1)$, sonra $(0, 1, 1)$ ve $2, 3$ köşeleri hiç ateşlenmez. $(0, 1, 0)$'dan: kararlı olan $(1, 1, 1)$. Bu son ikisi kalıcı değildir.
 3. Aynı biçimde $(1, 1, 1)$, $(0, 1, 1)$, $(1, 0, 1)$, $(1, 1, 0)$ kalıcıdır ve iki ya da üç boş köşesi olan konfigürasyonlar kalıcı değildir.
 :::
 
 ::: solution exr:pidm-integer-solutions
-$6 + 10 - 15 = 1$, bu yüzden $(7, 7, -7)$ bir çözümdür. $6a + 10b + 15c = 0$ ise $5 \mid 6a$, yani $a = 5s$. O zaman $6s + 2b + 3c = 0$, bu yüzden $c$ çifttir, $c = -2t$ ve $b = 3t - 3s$. Yani $(a, b, c) = s(5, -3, 0) + t(0, 3, -2)$ ve $s, t$ tektir, bu iki vektör bir tabandır. Çözümler $s, t \in \mathbb{Z}$ için $(7, 7, -7) + s(5, -3, 0) + t(0, 3, -2)$'dir.
+$6 + 10 - 15 = 1$, bu yüzden $(7, 7, -7)$ bir çözümdür. $6a + 10b + 15c = 0$ ise $5 \mid 6a$, yani $a = 5s$. O zaman $6s + 2b + 3c = 0$, bu yüzden $c$ çifttir, $c = -2t$ ve $b = 3t - 3s$. Yani $(a, b, c) = s(5, -3, 0) + t(0, 3, -2)$ ve buradaki $s, t$ tek türlü belirlidir, dolayısıyla bu iki vektör bir tabandır. Çözümler $s, t \in \mathbb{Z}$ için $(7, 7, -7) + s(5, -3, 0) + t(0, 3, -2)$'dir.
 :::
 
 ::: solution exr:pidm-square-diagonal
 1. Dereceler $3, 2, 3, 2$'dir ve $L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}$.
-2. Satır $1$ ile $2$'yi değiştirin, yeni satır $1$'in $3$ katını satır $2$'ye ekleyin ve satır $3$'ten çıkarın, sonra satır $1$'i sütunlarla temizleyin. Bu, $(-1) \oplus \begin{pmatrix} 5 & -4 \\ -3 & 4 \end{pmatrix}$ verir. Blokta satır $2$'yi satır $1$'e ekleyin: $\begin{pmatrix} 2 & 0 \\ -3 & 4 \end{pmatrix}$, sonra satır $1$'i satır $2$'ye ekleyin: $\begin{pmatrix} 2 & 0 \\ -1 & 4 \end{pmatrix}$. Satırları değiştirin, satır $1$'in iki katını satır $2$'ye ve sütun $1$'in $4$ katını sütun $2$'ye ekleyin: $\operatorname{diag}(-1, 8)$. İşaretler düzeltilince biçim $\operatorname{diag}(1, 1, 8)$'dir, yani $K(G) \cong \mathbb{Z}/8$.
+2. Satır $1$ ile satır $2$'nin yerini değiştirin, yeni satır $1$'in $3$ katını satır $2$'ye ekleyin, satır $3$'ten ise yeni satır $1$'in kendisini çıkarın, sonra satır $1$'i sütunlarla temizleyin. Bu, $(-1) \oplus \begin{pmatrix} 5 & -4 \\ -3 & 4 \end{pmatrix}$ verir. Blokta satır $2$'yi satır $1$'e ekleyin: $\begin{pmatrix} 2 & 0 \\ -3 & 4 \end{pmatrix}$, sonra satır $1$'i satır $2$'ye ekleyin: $\begin{pmatrix} 2 & 0 \\ -1 & 4 \end{pmatrix}$. Satırların yerini değiştirin, satır $1$'in iki katını satır $2$'ye ve sütun $1$'in $4$ katını sütun $2$'ye ekleyin: $\operatorname{diag}(-1, 8)$. İşaretler düzeltilince biçim $\operatorname{diag}(1, 1, 8)$'dir, yani $K(G) \cong \mathbb{Z}/8$.
 3. $3 \cdot 2 \cdot 3 = 18$ kararlı konfigürasyon vardır. Test $\beta = (1, 0, 1)$ ekler ve kalıcı olanlar $(0, 1, 2)$, $(1, 0, 2)$, $(1, 1, 2)$, $(2, 0, 1)$, $(2, 0, 2)$, $(2, 1, 0)$, $(2, 1, 1)$, $(2, 1, 2)$'dir. `examples/A6/pidwork` testleri bunları sayar.
 :::
 
 ::: solution exr:pidm-jordan-four
-1. Karakteristik polinom $(x - 2)^2(x - 3)^2$ çarpımıdır ve minimal polinom son faktör olan $(x - 2)(x - 3)^2$'dir.
+1. Karakteristik polinom $(x - 2)^2(x - 3)^2$ çarpımıdır ve minimal polinom son çarpan olan $(x - 2)(x - 3)^2$'dir.
 2. Rasyonel biçim $C(x - 2) \oplus C(x^3 - 8x^2 + 21x - 18)$'dir. Elemanter bölenler $x - 2$, $x - 2$, $(x - 3)^2$'dir, bu yüzden Jordan biçimi $J_1(2) \oplus J_1(2) \oplus J_2(3)$'tür.
 3. $A - 2I$, iki $J_1(2)$ bloğunda $0$'dır ve $J_2(3)$'te tersinirdir, bu yüzden rankı $2$'dir. $A - 3I$, $2$'ye ait bloklarda tersinirdir ve $J_2(3)$'te rankı $1$'dir, bu yüzden rankı $3$'tür.
 :::
@@ -98,7 +98,7 @@ $f = x^3 + x^2 - x - 1 = (x - 1)(x + 1)^2$. @thm:pidm-recurrence gereğince $a_n
 
 ::: solution exr:pidm-system-ode
 1. $\chi_A = x^2 - 4x + 4 = (x - 2)^2$ ve $A - 2I = \begin{pmatrix} -1 & 1 \\ -1 & 1 \end{pmatrix} \neq 0$, bu yüzden Jordan biçimi $J_2(2)$'dir.
-2. $m_A = (x - 2)^2$, bu yüzden koordinatlar $e^{2t}$ ile $te^{2t}$'nin kombinasyonlarıdır.
+2. $m_A = (x - 2)^2$, bu yüzden koordinatlar $e^{2t}$ ile $te^{2t}$'nin bileşimleridir.
 3. $(A - 2I)^2 = 0$ olduğu için $e^{tA} = e^{2t}(I + t(A - 2I))$. Yani $x(t) = e^{2t}(1 - t, -t)$. Kontrol: $x' = e^{2t}(1 - 2t, -1 - 2t)$ ve $Ax = e^{2t}\bigl((1 - t) - t, -(1 - t) - 3t\bigr)$, ikisi aynıdır.
 :::
 
@@ -116,7 +116,7 @@ example : ZMod 6 ≃+* ZMod 2 × ZMod 3 :=
 :::
 
 ::: solution exr:pidm-hermite-count
-1. İndeksi $N$ olan bir $\Lambda$ alt grubu $3$ rankında serbesttir (@thm:snf-submodule-free) ve bir tabanın matrisinin $|\det| = N$'dir (@prop:fab-index-det). @thm:pidm-hermite gereğince $\Lambda$'nın bütün bu matrislerinin tek bir Hermite biçimi $H$ vardır ve $\Lambda$ onun satırlarıyla üretilir. Burada $H$ üst üçgendir ve köşegeni $d_1, d_2, d_3$ pozitiftir, bu yüzden $\det H = d_1d_2d_3 = N$.
+1. İndeksi $N$ olan bir $\Lambda$ alt grubu rankı $3$ olan serbest bir modüldür (@thm:snf-submodule-free) ve bir tabanın matrisi için $|\det| = N$'dir (@prop:fab-index-det). @thm:pidm-hermite gereğince $\Lambda$'nın bütün bu matrislerinin tek bir Hermite biçimi $H$ vardır ve $\Lambda$ onun satırlarıyla üretilir. Burada $H$ üst üçgendir ve köşegeni $d_1, d_2, d_3$ pozitiftir, bu yüzden $\det H = d_1d_2d_3 = N$.
 2. $d_j$ pivotunun üstünde $j - 1$ eleman vardır ve her biri $[0, d_j)$ aralığındadır. $N = p$ için $(p, 1, 1)$, $(1, p, 1)$, $(1, 1, p)$ köşegenleri sırasıyla $1$, $p$ ve $p^2$ matris verir.
 3. Bunlar $\{x : x_1 \text{ çift}\}$ ve $\{x : x_3 \equiv ax_1 + bx_2 \pmod 2\}$ ile $\{x : x_2 \equiv ax_1 \pmod 2\}$ biçimindeki altı alt gruptur; her $(a, b)$ ve her $a$ için bir tane. Birlikte, $\mathbb{Z}^3 \to \mathbb{Z}/2$ biçimindeki sıfırdan farklı yedi dönüşümün çekirdekleridir.
 :::
@@ -137,7 +137,7 @@ Bir tam sayı çözümü her $N$ modülünde bir çözümdür. Tersine, $D = PAQ
 :::
 
 ::: solution exr:pidm-hermite1851
-1. @exr:pidm-hermite-count içindeki gibi, indeksi $N$ olan alt gruplar, köşegeni $d_1, \dots, d_n$ ve $d_1 \cdots d_n = N$ olan $n \times n$ Hermite biçimleriyle eşleşir. Sütun $j$'de pivotun üstünde $j - 1$ serbest eleman vardır ve her birinin $d_j$ değeri vardır. Yani $(d_1, \dots, d_n)$ köşegeni $d_2 d_3^2 \cdots d_n^{n-1}$ biçim verir.
+1. @exr:pidm-hermite-count içindeki gibi, indeksi $N$ olan alt gruplar, köşegeni $d_1, \dots, d_n$ ve $d_1 \cdots d_n = N$ olan $n \times n$ Hermite biçimleriyle eşleşir. Sütun $j$'de pivotun üstünde $j - 1$ serbest eleman vardır ve her biri $d_j$ farklı değer alabilir. Yani $(d_1, \dots, d_n)$ köşegeni $d_2 d_3^2 \cdots d_n^{n-1}$ biçim verir.
 2. $n = 2$ için toplam $\sum_{d_1d_2 = N} d_2 = \sigma(N)$'dir.
 3. Çarpımı $p^2$ olan köşegenler $(p^2, 1, 1)$, $(1, p^2, 1)$, $(1, 1, p^2)$, $(p, p, 1)$, $(p, 1, p)$, $(1, p, p)$'dir ve sayıları $1$, $p^2$, $p^4$, $p$, $p^2$, $p \cdot p^2$'dir. Toplam $1 + p + 2p^2 + p^3 + p^4$'tür ve $1 + 2 + 8 + 8 + 16 = 35$.
 :::

@@ -45,7 +45,7 @@ Böylece sol modüller hakkındaki her teoremin sağ modüller için bir ikizi v
 :::
 
 ::: figure fig:lmod-opposite {fig=a6-lmod-opposite width=0.9}
-$T_2(k)$ halkası ve karşıt halkası. Solda: $T_2(k)$'nin $e_{11}$, $e_{12}$, $e_{22}$ tabanı üzerindeki çarpımı, satır çarpanı önce gelecek biçimde bir tablo olarak. Sağda: $T_2(k)^{\mathrm{op}}$ tablosu, yani ilk tablonun devriği. Her matrisi ters köşegenine göre yansıtmak $e_{11}$ ile $e_{22}$'yi değiştirir, $e_{12}$'yi sabit bırakır ve ilk tabloyu ikinciye taşır.
+$T_2(k)$ halkası ve karşıt halkası. Solda: $T_2(k)$'nin $e_{11}$, $e_{12}$, $e_{22}$ tabanı üzerindeki çarpımı, satır çarpanı önce gelecek biçimde bir tablo olarak. Sağda: $T_2(k)^{\mathrm{op}}$ tablosu, yani ilk tablonun devriği. Her matrisi ters köşegenine göre yansıtmak $e_{11}$ ile $e_{22}$'nin yerini değiştirir, $e_{12}$'yi sabit bırakır ve ilk tabloyu ikinciye taşır.
 :::
 
 $q \mapsto \bar q$ eşlemesi kuaterniyonlar için aynı işi yapar (@exr:lmod-quaternion-op). Bazı halkalar karşıt halkalarına izomorf değildir ve böyle bir halka için sol modüller ile sağ modüller farklı davranabilir.
@@ -66,7 +66,7 @@ $R$ ve $S$ halkalar olsun. $R$ ve $S$ üzerinde bir **çift modül** (bimodule),
 
 Son örnek çift modüllerin bir kullanımını gösterir. $\mathbb{H}$ sol $\mathbb{H}$-modülü, sağ etki yoluyla $\mathbb{C}$ üzerinde $1$ ve $j$ tabanıyla bir vektör uzayıdır, çünkü her kuaterniyon $z, u \in \mathbb{C}$ için $z + ju$ biçimindedir. @sec:lmod-left içindeki $z + wj$ kuaterniyonu $z + j\bar w$'dır, çünkü $jz = \bar z j$ olduğundan $wj = j\bar w$ olur. Bir kuaterniyonla soldan çarpma, $(rm)s = r(ms)$ koşulu gereğince sağ etki için $\mathbb{C}$-doğrusaldır, dolayısıyla $2 \times 2$ karmaşık bir matrisi vardır. Bu, kuaterniyonları @sec:lmod-left içindekilere çok benzeyen $2 \times 2$ karmaşık matrisler olarak verir (@exr:lmod-hamilton) ve Bölüm 13 onlara geri döner.
 
-Bir halkanın merkezi, $Z(R) = \{z : zr = rz \text{ şu değerlerin her biri için: } r \in R\}$ (A4, @def:rng-center), değişmeli bir alt halkadır. Her sol $R$-modülü, $Z(R)$ üzerinde de bir modüldür. Merkezi elemanlar $R$'nin tamamıyla değiştiği için, her $z \in Z(R)$ için $m \mapsto zm$ dönüşümü sol $R$-modüllerinin bir homomorfizmasıdır. $M_n(k)$ için merkez skaler matrislerdir, $\mathbb{H}$ için ise $\mathbb{R}$'dir.
+Bir halkanın merkezi, $Z(R) = \{z : zr = rz \text{ şu değerlerin her biri için: } r \in R\}$ (A4, @def:rng-center), değişmeli bir alt halkadır. Her sol $R$-modülü, $Z(R)$ üzerinde de bir modüldür. Merkezin elemanları $R$'nin bütün elemanlarıyla değişmeli olduğu için, her $z \in Z(R)$ için $m \mapsto zm$ dönüşümü sol $R$-modüllerinin bir homomorfizmasıdır. $M_n(k)$ için merkez skaler matrislerdir, $\mathbb{H}$ için ise $\mathbb{R}$'dir.
 
 ::: check chk:lmod-right
 1. İkinci satırı $0$ olan $2 \times 2$ matrislerin kümesinin $M_2(k)$'nin bir sağ ideali olduğunu ve sol ideal olmadığını gösterin.

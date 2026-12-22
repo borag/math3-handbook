@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Prüfer grupları
 
-$\mathbb{Q}/\mathbb{Z}$ grubunu $\mathbb{R}/\mathbb{Z}$ çemberinin rasyonel noktaları olarak düşünün. Böylece $x \mapsto e^{2\pi i x}$ dönüşümü onu $\mathbb{C}$ içindeki birim kökler grubuna gönderir. $a/b$ en sade biçimdeyken $a/b + \mathbb{Z}$ elemanının mertebesi $b$'dir. Karışıklık olmayacaksa $a/b + \mathbb{Z}$ yerine $a/b$ yazarız. Mertebesi $1$, $2$, $4$ ve $8$ olan elemanlar $0$, $1/2$, $1/4$, $3/4$, $1/8$, $3/8$, $5/8$ ve $7/8$'dir. İki katını almak $3/8$'i $3/4$'e, sonra $1/2$'ye, sonra $0$'a gönderir (@fig:injf-prufer).
+$\mathbb{Q}/\mathbb{Z}$ grubunu $\mathbb{R}/\mathbb{Z}$ çemberinin rasyonel noktaları olarak düşünün. Böylece $x \mapsto e^{2\pi i x}$ dönüşümü onu $\mathbb{C}$ içindeki birim kökler grubunun üzerine gönderir. $a/b$ en sade biçimdeyken $a/b + \mathbb{Z}$ elemanının mertebesi $b$'dir. Karışıklık olmayacaksa $a/b + \mathbb{Z}$ yerine $a/b$ yazarız. Mertebesi $1$, $2$, $4$ ve $8$ olan elemanlar $0$, $1/2$, $1/4$, $3/4$, $1/8$, $3/8$, $5/8$ ve $7/8$'dir. İki katını almak $3/8$'i $3/4$'e, sonra $1/2$'ye, sonra $0$'a gönderir (@fig:injf-prufer).
 
 ::: definition def:injf-prufer-group (Prüfer grubu)
 $p$ bir asal sayı olsun. **Prüfer grubu** (Prüfer group) $\mathbb{Z}(p^\infty)$, $\mathbb{Q}/\mathbb{Z}$ grubunun, mertebesi $p$'nin bir kuvveti olan elemanlardan oluşan alt grubudur:
@@ -36,7 +36,7 @@ $p$ bir asal sayı olsun.
 $\mathbb{R}/\mathbb{Z}$ çemberi üzerinde $\mathbb{Z}(2^\infty)$ Prüfer grubu. Mertebeleri sırasıyla $2$'yi, $4$'ü ve $8$'i bölen $H_1$, $H_2$ ve $H_3$ noktaları üç çember üzerinde çizilmiştir; dış çember $H_3$ içindir. İki katını almak $H_{k+1}$'i $H_k$ üzerine, iki noktayı bir noktaya gönderir. Oklar $3/8 \mapsto 3/4 \mapsto 1/2 \mapsto 0$ yolunu izler.
 :::
 
-Demek ki $\mathbb{Z}(p^\infty)$, @fig:injf-prufer içindeki $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ devirli gruplar zincirinin birleşimidir. Sonlu üreteçli değildir, çünkü sonlu bir eleman kümesi tek bir $H_k$ içinde yer alır. 1. maddenin ispatı bir algoritmadır.
+Demek ki $\mathbb{Z}(p^\infty)$, @fig:injf-prufer içindeki $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ devirli gruplar zincirinin birleşimidir. Sonlu üreteçli değildir, çünkü sonlu bir eleman kümesi bir $H_k$'nin içinde yer alır. 1. maddenin ispatı bir algoritmadır.
 
 ::: algorithm alg:injf-prufer (Prüfer grubunda bölme)
 Girdi: bir $p$ asalı, $\mathbb{Z}(p^\infty)$ içinde bir $x = a/p^k$ elemanı ve $n \geq 1$. Çıktı: $ny = x$ olan bütün $y \in \mathbb{Z}(p^\infty)$ elemanları.
@@ -110,7 +110,7 @@ $R$ bir halka olsun.
 Birinci madde, $R$'nin bir $(\mathbb{Z}, R)$-çift modül olarak alındığı @thm:hadj-adjunction eşlenikliğidir: $A \to \operatorname{Hom}_{\mathbb{Z}}(R, D)$ dönüşümleri, $R \otimes_R A \cong A \to D$ dönüşümleriyle eşleşir ve ispat ikinci türü genişletir. $D = \mathbb{Q}/\mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(R, D)$ modülü, $R$'nin bir sağ $R$-modülü olarak karakter modülüdür. $R = \mathbb{Z}$ için $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}, D) \cong D$ olur ve ispat $M$'yi $\mathbb{Q}/\mathbb{Z}$ kopyalarının bir çarpımının içine yerleştirir. $M = \mathbb{Z}/n$ için bir karakter yeter: $1 \mapsto 1/n$ dönüşümü birebirdir.
 
 ::: check chk:injf-divisible
-1. $\mathbb{Z}(3^\infty)$ içinde $H_2$'nin elemanlarını sıralayın ve $\mathbb{Z}(3^\infty)$ içinde $3y = 1/3$ denklemini çözün.
+1. $\mathbb{Z}(3^\infty)$ içinde $H_2$'nin elemanlarını listeleyin ve $\mathbb{Z}(3^\infty)$ içinde $3y = 1/3$ denklemini çözün.
 2. $1/12$'yi, $\mathbb{Z}(2^\infty)$'nin bir elemanı ile $\mathbb{Z}(3^\infty)$'nin bir elemanının toplamı olarak yazın.
 3. $\mathbb{Z} \oplus \mathbb{Z}/6$ grubunun, $\varphi(0, 3) \neq 0$ olan bir $\varphi$ karakterini bulun.
 :::

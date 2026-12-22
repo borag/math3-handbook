@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:talg-tensor-algebra
-1. $(x + y)^2 = xx + xy + yx + yy$ ve $(x + y)^3$, uzunluğu $3$ olan $8$ kelimenin toplamıdır.
+1. $(x + y)^2 = xx + xy + yx + yy$ ve $(x + y)^3$, uzunluğu $3$ olan $8$ kelimenin hepsinin toplamıdır.
 2. $T^3(\mathbb{Z}^3)$'ün rankı $3^3 = 27$'dir. Toplamın rankı $1 + 3 + 9 + 27 = 40$'tır.
 3. $F(yxy) = E_{21}E_{12}E_{21} = E_{22}E_{21} = E_{21}$ ve $F((xy)^5) = E_{11}^5 = E_{11}$.
 :::
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:talg-clifford
 1. $e_{12} e_{23} = e_1 e_2 e_2 e_3 = -e_{13}$. $e_{123}^2$ için $N = 3$ ve $a_i$'lerin çarpımı $-1$'dir, bu yüzden $e_{123}^2 = 1$.
-2. $(1 + e_1)^2 = 1 + 2e_1 + e_1^2 = 2(1 + e_1)$. Bu tersinir değildir, çünkü $(1 + e_1)(1 - e_1) = 1 - e_1^2 = 0$.
+2. $(1 + e_1)^2 = 1 + 2e_1 + e_1^2 = 2(1 + e_1)$. $1 + e_1$ tersinir değildir, çünkü $(1 + e_1)(1 - e_1) = 1 - e_1^2 = 0$.
 3. $q(e_1) = q(e_2) = 0$ ve $B_q(e_1, e_2) = q(1, 1) = 1$. Yani $e_1^2 = e_2^2 = 0$ ve $e_1 e_2 + e_2 e_1 = 1$.
 :::
 
@@ -96,7 +96,7 @@ $\pi: R^n \to M$ dönüşümü $e_i$'yi $i$. üretece götürsün. @thm:talg-pol
 :::
 
 ::: solution exr:talg-even-clifford
-1. @eq:talg-blade eşitliğinden $e_S e_T$, $e_{S \triangle T}$'nin bir katıdır ve $|S \triangle T| = |S| + |T| - 2|S \cap T|$. $2^{n-1}$ tane çift alt küme vardır, çünkü $(1 + 1)^n + (1 - 1)^n$ bu sayının iki katıdır.
+1. @eq:talg-blade eşitliğinden $e_S e_T$, $e_{S \triangle T}$'nin bir katıdır ve $|S \triangle T| = |S| + |T| - 2|S \cap T|$. $2^{n-1}$ tane, eleman sayısı çift olan alt küme vardır, çünkü $(1 + 1)^n + (1 - 1)^n$ bu sayının iki katıdır.
 2. Taban $1, e_{12}$'dir ve $e_{12}^2 = -1$. Yani $a + b e_{12} \mapsto a + bi$, $\mathbb{C}$ üzerine bir izomorfizmadır.
 :::
 
@@ -142,9 +142,9 @@ Burada çarpım kuralı (@thm:det-product) uygulanır. Birinci çarpanın son s�
 :::
 
 ::: solution exr:talg-clifford1878
-1. Bir $e_i$ üreteci $e_{123}$'ün öteki iki çarpanından geçer, bu yüzden $e_i w = w e_i$ ve $w$ merkezîdir. @eq:talg-blade eşitliğinden $w^2 = (-1)^3(-1)^3 = 1$. Sonra $u_\pm^2 = (1 \pm 2w + 1)/4 = u_\pm$, $u_+ + u_- = 1$ ve $u_+ u_- = (1 - w^2)/4 = 0$.
+1. Bir $e_i$ üreteci $e_{123}$'ün öteki iki çarpanıyla yer değiştirir, bu yüzden $e_i w = w e_i$ ve $w$ merkezîdir. @eq:talg-blade eşitliğinden $w^2 = (-1)^3(-1)^3 = 1$. Sonra $u_\pm^2 = (1 \pm 2w + 1)/4 = u_\pm$, $u_+ + u_- = 1$ ve $u_+ u_- = (1 - w^2)/4 = 0$.
 2. $i^2 = e_{23}^2 = -1$, $j^2 = e_{13}^2 = -1$ ve $k^2 = -1$. Ayrıca $ij = e_2 e_3 e_3 e_1 = -e_2 e_1 = e_{12} = k$, bu yüzden $ijk = k^2 = -1$. Bu kurallar @eq:rng-hamilton-rules eşitliğini verir. Yani $a + bi + cj + dk \mapsto a + be_{23} + ce_3e_1 + de_{12}$ bir $\mathbb{H} \to C^0$ homomorfizmasıdır. $1, e_{23}, e_{13}, e_{12}$, $C^0$'ın tabanı olduğundan bu dönüşüm birebir ve örtendir.
-3. $u_\pm$, $u_+ + u_- = 1$ olan merkezî idempotentler olduğundan dönüşüm bir cebir izomorfizmasıdır. Tek bıçaklar, çift bıçakların $w$ ile çarpımının $\pm$ katlarıdır ve $wu_\pm = \pm u_\pm$, bu yüzden $x \mapsto xu_\pm$, $C^0$'ı $Cu_\pm$ üzerine götürür. Boyutlar en çok $4$'tür ve toplamları $8$'dir, bu yüzden $C^0 \cong Cu_\pm$ ve $C \cong \mathbb{H} \times \mathbb{H}$.
+3. $u_\pm$, $u_+ + u_- = 1$ olan merkezî idempotentler olduğundan dönüşüm bir cebir izomorfizmasıdır. $|S|$ tek sayı olan $e_S$ bıçakları, $|S|$ çift olan bıçakların $w$ ile çarpımının $\pm$ katlarıdır ve $wu_\pm = \pm u_\pm$, bu yüzden $x \mapsto xu_\pm$, $C^0$'ı $Cu_\pm$ üzerine götürür. Boyutlar en çok $4$'tür ve toplamları $8$'dir, bu yüzden $C^0 \cong Cu_\pm$ ve $C \cong \mathbb{H} \times \mathbb{H}$.
 :::
 
 ::: solution exr:talg-fitting1936

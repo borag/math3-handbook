@@ -19,7 +19,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - $M_n(R)$ üzerindeki her modülü bir $R$-modülü $M$ için $M^n$ olarak yazmak ve alt modüllerini eşleştirmek;
 - bir denkliğin modüllerin hangi özelliklerini koruduğuna karar vermek ve serbestliğin bunlardan biri olmadığını göstermek;
 - proüreteçleri, tam idempotentleri ve $eRe$ köşe halkalarını bulmak;
-- bir proüreteç için Morita teoremini ispatlamak ve bir yarı basit halkaya Morita denk olan halkaları sıralamak;
+- bir proüreteç için Morita teoremini ispatlamak ve bir yarı basit halkaya Morita denk olan halkaları listelemek;
 - merkezin ve ideallerin Morita değişmezi olduğunu göstermek ve sol Artin halkasının temel halkasını bulmak.
 
 ## Ön koşullar

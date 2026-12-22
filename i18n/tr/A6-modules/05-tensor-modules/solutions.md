@@ -59,7 +59,7 @@ reviewed_by: ""
 ::: solution exr:tnsm-cyclic-pairs
 1. @prop:tnsm-cyclic-groups gereğince: $\mathbb{Z}/4$, $0$ ve $\mathbb{Z}/5$.
 2. $\mathbb{Z}/4$ içinde $3 \otimes 5 \mapsto 15 \equiv 3$ olur; mertebesi $4$'tür.
-3. $a \otimes b$ tensörü, $4 \mid ab$ olduğunda $0$'dır. $a \in \{0, 4\}$ ise $b$'nin $12$ değerinin hepsi uyar; $a \in \{2, 6\}$ ise $6$ çift $b$ uyar; $a$ tekse $4$'ün $3$ katı uyar. Yani $2 \cdot 12 + 2 \cdot 6 + 4 \cdot 3 = 48$ tanesi $0$'dır.
+3. $a \otimes b$ tensörü, $4 \mid ab$ olduğunda $0$'dır. $a \in \{0, 4\}$ ise $b$'nin $12$ değerinin hepsi uyar; $a \in \{2, 6\}$ ise $6$ çift $b$ uyar; $a$ tek sayıysa $b$'nin $4$'ün katı olan $3$ değeri uyar. Yani $2 \cdot 12 + 2 \cdot 6 + 4 \cdot 3 = 48$ tanesi $0$'dır.
 :::
 
 ::: solution exr:tnsm-q-qz
@@ -83,8 +83,8 @@ $\mathbb{Q}$ üzerinde burulma gider, dolayısıyla boyut $2$'dir. $\mathbb{F}_p
 :::
 
 ::: solution exr:tnsm-poly-mod-n
-1. $R = \mathbb{Z}$ ve $I = n\mathbb{Z}$ ile @thm:tnsm-quotient gereğince $\mathbb{Z}/n \otimes \mathbb{Z}[x] \cong \mathbb{Z}[x]/n\mathbb{Z}[x]$ olur ve katsayıları indirgemek $\mathbb{Z}[x]/n\mathbb{Z}[x] \cong (\mathbb{Z}/n)[x]$ verir. $\bar r \otimes p \mapsto r\bar p$ bileşkesi saf tensörler üzerinde çarpımsaldır, dolayısıyla bir halka izomorfizmasıdır. Çarpanları $a \otimes b \mapsto b \otimes a$ ile değiştirin.
-2. @ex:tnsm-gaussian-mod-p içindeki gibi $A \otimes \mathbb{F}_p \cong \mathbb{F}_p[x]/(x^2 + x + 1)$ olur. $p = 2$ için polinomun kökü yoktur, dolayısıyla halka $4$ elemanlı bir cisimdir. $p = 3$ için $x^2 + x + 1 = (x - 1)^2$ olur ve $x - 1$ sınıfı sıfırdan farklı bir nilpotent elemandır. $p = 7$ için $x^2 + x + 1 = (x - 2)(x - 4)$ olur ve halka, $a + b\bar x \mapsto (a + 2b, a + 4b)$ ile $\mathbb{F}_7 \times \mathbb{F}_7$'dir. İdempotent elemanlar $e = 2 + 3\bar x \mapsto (1, 0)$ ve $1 - e = 6 + 4\bar x \mapsto (0, 1)$'dir.
+1. $R = \mathbb{Z}$ ve $I = n\mathbb{Z}$ ile @thm:tnsm-quotient gereğince $\mathbb{Z}/n \otimes \mathbb{Z}[x] \cong \mathbb{Z}[x]/n\mathbb{Z}[x]$ olur ve katsayıları indirgemek $\mathbb{Z}[x]/n\mathbb{Z}[x] \cong (\mathbb{Z}/n)[x]$ verir. $\bar r \otimes p \mapsto r\bar p$ bileşkesi saf tensörler üzerinde çarpımsaldır, dolayısıyla bir halka izomorfizmasıdır. Çarpanların yerini $a \otimes b \mapsto b \otimes a$ ile değiştirin.
+2. @ex:tnsm-gaussian-mod-p içindeki gibi $A \otimes \mathbb{F}_p \cong \mathbb{F}_p[x]/(x^2 + x + 1)$ olur. $p = 2$ için polinomun kökü yoktur, dolayısıyla halka $4$ elemanlı bir cisimdir. $p = 3$ için $x^2 + x + 1 = (x - 1)^2$ olur ve $x - 1$'in sınıfı sıfırdan farklı bir nilpotent elemandır. $p = 7$ için $x^2 + x + 1 = (x - 2)(x - 4)$ olur ve halka, $a + b\bar x \mapsto (a + 2b, a + 4b)$ ile $\mathbb{F}_7 \times \mathbb{F}_7$'dir. İdempotent elemanlar $e = 2 + 3\bar x \mapsto (1, 0)$ ve $1 - e = 6 + 4\bar x \mapsto (0, 1)$'dir.
 :::
 
 ::: solution exr:tnsm-groups-two
@@ -125,7 +125,7 @@ example (M : Type*) [AddCommGroup M] (m : M) :
 
 ::: solution exr:tnsm-quaternions
 1. $\rho$, $\mathbb{R}$-doğrusaldır ve $\rho(1) = I_2$'dir. $\rho(i)^2 = \rho(j)^2 = -I_2$, $\rho(k) = \rho(i)\rho(j) = \begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}$ ve $\rho(j)\rho(i) = \begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix} = -\rho(k)$ hesaplanır. $1, i, j, k$ çarpımları $i^2 = j^2 = -1$, $k = ij = -ji$ ve birleşme özelliğinden çıkar, görüntüler de aynı kurallara uyar. Yani taban elemanları üzerinde $\rho(qq') = \rho(q)\rho(q')$ olur ve çift doğrusallıkla her yerde geçerlidir.
-2. $(z, q) \mapsto z\rho(q)$ dönüşümü $\mathbb{R}$-çift doğrusaldır, dolayısıyla @thm:tnsm-universal, $\mathbb{R}$-doğrusal bir $h$ verir. Bir $z'I_2$ skaler matrisi her matrisle değişir, dolayısıyla
+2. $(z, q) \mapsto z\rho(q)$ dönüşümü $\mathbb{R}$-çift doğrusaldır, dolayısıyla @thm:tnsm-universal, $\mathbb{R}$-doğrusal bir $h$ verir. Bir $z'I_2$ skaler matrisi her matrisle değişmelidir, dolayısıyla
 $$ h\bigl((z \otimes q)(z' \otimes q')\bigr) = zz'\rho(q)\rho(q') = z\rho(q)\, z'\rho(q') = h(z \otimes q)\, h(z' \otimes q') . $$
 $h(ww') = h(w)h(w')$ eşitliğinin iki tarafı da çift doğrusaldır, dolayısıyla kural bütün $w, w'$ için geçerlidir. Ayrıca $h(1 \otimes 1) = I_2$.
 3. $a, b \in \mathbb{C}$ için $a\rho(1) + b\rho(i) = \operatorname{diag}(a + bi, a - bi)$ olur, yani herhangi bir köşegen matris; $c\rho(j) + d\rho(k) = \begin{pmatrix} 0 & -c - di \\ c - di & 0 \end{pmatrix}$ olur, yani köşegeni sıfır olan herhangi bir matris. Dolayısıyla $h$ örtendir. İki tarafın da $\mathbb{R}$ üzerinde boyutu $2 \cdot 4 = 8$'dir (@thm:tp-basis), dolayısıyla $h$ bir izomorfizmadır.

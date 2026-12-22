@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Jacobson, radikali 1945'te, $1$ içeren ya da içermeyen keyfî bir halka için, yarı düzenli elemanlar yoluyla tanımladı [@jacobson1945]. Tanım @exr:jrad-jacobson1945 alıştırmasındaki gibidir. $1$ içeren bir halka için bu radikal, maksimal sağ ideallerin kesişimidir ve makale sol ve sağ biçimlerin aynı olduğunu gösterir. Bu, @thm:jrad-characterizations teoreminin son kısmıdır. Daha önceki radikaller, @exr:artw-wedderburn1908 alıştırmasındaki gibi, cebirlerin ya da Artin halkalarının nilpotent idealleriydi.
 
-Hopkins 1939'da [@hopkins1939] ve Levitzki 1940'ta [@levitzki1940], birbirinden bağımsız olarak, halka $1$ içeriyorsa tek yanlı ideallerdeki minimum koşulun maksimum koşulu gerektirdiğini gösterdi. Bu, @thm:jrad-hopkins-levitzki teoremidir. @exr:jrad-hopkins1939, $1$'in neden gerekli olduğunu gösterir.
+Hopkins 1939'da [@hopkins1939] ve Levitzki 1940'ta [@levitzki1940], birbirinden bağımsız olarak, halka $1$ içeriyorsa tek yanlı ideallerdeki minimum koşulunun maksimum koşulunu gerektirdiğini gösterdi. Bu, @thm:jrad-hopkins-levitzki teoremidir. @exr:jrad-hopkins1939, $1$'in neden gerekli olduğunu gösterir.
 
 Nakayama'nın 1951 tarihli notu [@nakayama1951], @thm:jrad-nakayama teoremini değişmeli olması gerekmeyen halkalar için ifade eder. Not, daha önceki biçimleri Krull ve Azumaya'ya atfeder. Azumaya'nın aynı yıldaki makalesi [@azumaya1951] lemmayı bu genellikte kullanır. Bazı kitaplar sonuca Krull, Azumaya ve Nakayama lemması der.
 

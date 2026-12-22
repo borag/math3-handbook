@@ -19,7 +19,7 @@ Skolem bunu 1927'de ispatladı [@skolem1927], Noether ise 1933'te [@noether1933]
 ::: proof
 $R = B \otimes A^{\mathrm{op}}$ olsun. $b \otimes a \mapsto a \otimes b$ dönüşümü $R \cong A^{\mathrm{op}} \otimes B$ izomorfizmasıdır, dolayısıyla @thm:csa-tensor gereğince $R$ basittir. $R$ sonlu boyutludur.
 
-$M_f$, $A$ uzayı olsun ve etki $(b \otimes a) \cdot x = f(b)\, x\, a$ ile verilsin. Bu bir sol $R$-modüldür: $x \mapsto f(b)x$ ve $x \mapsto xa$ dönüşümleri değişir ve @lem:csa-commuting, @prop:csa-opposite ispatındaki gibi bir $R \to \operatorname{End}_k(A)$ homomorfizması verir. $M_g$ modülünü aynı biçimde $g$ ile tanımlayın. İki modülün de boyutu $\dim_k A$'dır. @eq:csa-dim-mnd sonrasındaki modül argümanı yalnızca $R$'nin sonlu boyutlu basit olmasını kullanır: Wedderburn gereğince $R \cong M_m(D')$ olur ve her $R$-modül, tek basit modülünün kopyalarının direkt toplamıdır. Bu yüzden bir $\varphi : M_f \to M_g$ $R$-modül izomorfizması vardır.
+$M_f$, $A$ uzayı olsun ve etki $(b \otimes a) \cdot x = f(b)\, x\, a$ ile verilsin. Bu bir sol $R$-modüldür: $x \mapsto f(b)x$ ve $x \mapsto xa$ dönüşümleri birbiriyle değişmelidir ve @lem:csa-commuting, @prop:csa-opposite ispatındaki gibi bir $R \to \operatorname{End}_k(A)$ homomorfizması verir. $M_g$ modülünü aynı biçimde $g$ ile tanımlayın. İki modülün de boyutu $\dim_k A$'dır. @eq:csa-dim-mnd sonrasındaki modül argümanı yalnızca $R$'nin sonlu boyutlu basit olmasını kullanır: Wedderburn gereğince $R \cong M_m(D')$ olur ve her $R$-modül, tek basit modülünün kopyalarının direkt toplamıdır. Bu yüzden bir $\varphi : M_f \to M_g$ $R$-modül izomorfizması vardır.
 
 $1 \otimes a$ etkisi $\varphi(xa) = \varphi(x)a$ verir, dolayısıyla $u = \varphi(1)$ için $\varphi(x) = \varphi(1)x = ux$ olur. $b \otimes 1$ etkisi $\varphi(f(b)x) = g(b)\varphi(x)$ verir ve $x = 1$ için bu $uf(b) = g(b)u$ demektir. $\varphi$ örten olduğundan bir $x \in A$ için $ux = 1$ olur. O zaman $x \mapsto ux$ dönüşümü $A$'nın bir birebir örten dönüşümüdür ve $u(xu) = u = u \cdot 1$ eşitliği $xu = 1$ verir. Yani $u$ tersinirdir ve $g(b) = uf(b)u^{-1}$ olur. $A$'nın bir $g$ otomorfizması için $B = A$ ve $f = \mathrm{id}$ alın.
 :::
@@ -28,7 +28,7 @@ Varsayımlar olmadan teorem geçersizdir. $k \times k$ (basit değil, merkezî d
 
 ## Bir matris halkasının otomorfizmaları
 
-@thm:csa-skolem-noether gereğince, $M_n(k)$'nin $k$ üzerindeki her otomorfizması, bir $U \in \mathrm{GL}_n(k)$ için $X \mapsto UXU^{-1}$ biçimindedir. $U$ ve $U'$ matrisleri, ancak ve ancak $U^{-1}U'$ her matrisle değişiyorsa, yani $c \in k^\times$ için $U' = cU$ ise aynı otomorfizmayı verir. Dolayısıyla şu izomorfizma vardır:
+@thm:csa-skolem-noether gereğince, $M_n(k)$'nin $k$ üzerindeki her otomorfizması, bir $U \in \mathrm{GL}_n(k)$ için $X \mapsto UXU^{-1}$ biçimindedir. $U$ ve $U'$ matrisleri, ancak ve ancak $U^{-1}U'$ her matrisle değişmeliyse, yani $c \in k^\times$ için $U' = cU$ ise aynı otomorfizmayı verir. Dolayısıyla şu izomorfizma vardır:
 $$ \operatorname{Aut}_k M_n(k) \cong \mathrm{GL}_n(k)/k^\times . $$
 
 ::: example ex:csa-swap ($M_2(k)$ içinde bir yer değiştirme)
@@ -52,11 +52,11 @@ $$ \operatorname{Aut}_{\mathbb{R}} \mathbb{H} \cong S^3/\{\pm 1\} \cong \mathrm{
 :::
 
 ::: proof
-**Formül.** $N(w') = 1$ ve $\langle w, w' \rangle = 0$ olan bir $w' \in P$ seçin. @eq:csa-pure-product gereğince $w^2 = -1$, $w'w = -ww'$ olur ve $w, w', ww' = w \times w'$, $P$'nin pozitif yönlü bir ortonormal tabanıdır. $c = \cos(\theta/2)$ ve $s = \sin(\theta/2)$ yazın. O zaman $u$, $w$ ile değişir, dolayısıyla $c_u(w) = wu\bar u = w$ olur. Sonra $w'\bar u = w'(c - sw) = (c + sw)w' = uw'$, yani
+**Formül.** $N(w') = 1$ ve $\langle w, w' \rangle = 0$ olan bir $w' \in P$ seçin. @eq:csa-pure-product gereğince $w^2 = -1$, $w'w = -ww'$ olur ve $w, w', ww' = w \times w'$, $P$'nin pozitif yönlü bir ortonormal tabanıdır. $c = \cos(\theta/2)$ ve $s = \sin(\theta/2)$ yazın. O zaman $u$, $w$ ile değişmelidir, dolayısıyla $c_u(w) = wu\bar u = w$ olur. Sonra $w'\bar u = w'(c - sw) = (c + sw)w' = uw'$, yani
 $$ c_u(w') = u^2 w' = (c^2 - s^2 + 2cs\, w)\, w' = \cos\theta\; w' + \sin\theta\; ww' . $$
 $c_u$, $\mathbb{H}$'nin bir otomorfizması olduğundan $c_u(ww') = c_u(w)c_u(w') = \cos\theta\; ww' - \sin\theta\; w'$ olur. $w, w', ww'$ tabanında $c_u$'nun matrisi, $w$ etrafında $\theta$ kadar dönmedir.
 
-**Homomorfizma.** Her $u \in S^3$ elemanı, $v \in P$ ve $u_0^2 + N(v) = 1$ olmak üzere $u_0 + v$ biçimindedir. $v = 0$ ise $u = \pm 1$ ve $c_u = \mathrm{id}$ olur. Değilse $w = v/\sqrt{N(v)}$ ve $\cos(\theta/2) = u_0$ olacak şekilde $\theta \in (0, 2\pi)$ alın. Böylece her $c_u$ bir dönmedir ve $c_{uu'} = c_u c_{u'}$ olur. $c_u$ birim dönüşümse $u$, $i$ ve $j$ ile değişir, dolayısıyla @prop:csa-quaternion-simple gereğince $u \in \mathbb{R}$ ve $u = \pm 1$ olur.
+**Homomorfizma.** Her $u \in S^3$ elemanı, $v \in P$ ve $u_0^2 + N(v) = 1$ olmak üzere $u_0 + v$ biçimindedir. $v = 0$ ise $u = \pm 1$ ve $c_u = \mathrm{id}$ olur. Değilse $w = v/\sqrt{N(v)}$ ve $\cos(\theta/2) = u_0$ olacak şekilde $\theta \in (0, 2\pi)$ alın. Böylece her $c_u$ bir dönmedir ve $c_{uu'} = c_u c_{u'}$ olur. $c_u$ birim dönüşümse $u$, $i$ ve $j$ ile değişmelidir, dolayısıyla @prop:csa-quaternion-simple gereğince $u \in \mathbb{R}$ ve $u = \pm 1$ olur.
 
 **Örtenlik.** $R \in \mathrm{SO}(3)$ olsun. O zaman $\det(R - I) = \det(R - RR^{\mathsf{T}}) = \det R \det(I - R^{\mathsf{T}}) = \det(I - R) = -\det(R - I)$ olur; son adım, $R$'nin boyutu tek sayı olan $3$ olduğu için geçerlidir. Demek ki $R$'nin $Rw = w$ olan bir $w$ birim vektörü vardır. $R$, $w^\perp$ düzlemini kendisine determinant $1$ ile götürür, yani $w^\perp$ düzlemini bir $\theta$ açısı kadar döndürür. O zaman $u = \cos(\theta/2) + \sin(\theta/2)w$ için $R = c_u$ olur.
 

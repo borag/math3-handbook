@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Değişen matrisler
+## Değişmeli matrisler
 
 $k$ bir cisim, $A$ bir $n \times n$ matris ve $B$ bir $m \times m$ matris olsun; ikisi de $k$ üzerindedir. Bunlar $k^n$ ve $k^m$ uzaylarını $V_A$ ve $V_B$ adlı $k[x]$-modüllerine dönüştürür (@def:canf-module-of-operator). $k$-doğrusal bir $X: k^n \to k^m$ dönüşümü bir $m \times n$ matristir. $X$, ancak ve ancak her $v$ için $X(Av) = B(Xv)$ ise $k[x]$-doğrusaldır, çünkü o zaman her $f$ polinomu için $X(f(A)v) = f(B)Xv$ olur. Yani şu eşitlik geçerlidir:
 $$ \operatorname{Hom}_{k[x]}(V_A, V_B) = \{ X \in k^{m \times n} : XA = BX \} . $$
-$B = A$ için bu, $A$ ile değişen matrislerin halkasıdır, yani $V_A$'nın endomorfizma halkasıdır (@def:lmod-endomorphism-ring). Bölüm 1 bunu doğrusal denklemleri çözerek bulmuştu (@alg:lmod-commutant). Yapı teoremi boyutunu çözmeden verir.
+$B = A$ için bu, $A$ ile değişmeli olan matrislerin halkasıdır, yani $V_A$'nın endomorfizma halkasıdır (@def:lmod-endomorphism-ring). Bölüm 1 bunu doğrusal denklemleri çözerek bulmuştu (@alg:lmod-commutant). Yapı teoremi bu halkanın boyutunu denklem çözmeden verir.
 
 ::: theorem thm:hadj-commuting-dimension ($XA = BX$ olan matrisler)
 $A$'nın değişmez çarpanları $d_1 \mid \dots \mid d_s$, $B$'nin değişmez çarpanları $e_1 \mid \dots \mid e_t$ olsun. O zaman şu eşitlik geçerlidir:
@@ -31,16 +31,16 @@ $A$'nın değişmez çarpanları $d_1 = x - 1$ ve $d_2 = (x - 1)^2(x - 2)$, $B$'
 @ex:hadj-gcd-table örneğindeki değişmez çarpanlar için $\deg \gcd(d_i, e_j)$ tablosu. Satırlar $d_1 = x - 1$ ve $d_2 = (x - 1)^2(x - 2)$, sütunlar $e_1 = x - 2$ ve $e_2 = (x - 1)(x - 2)^2$ çarpanlarıdır. Her hücre EBOB'u ve derecesini gösterir. Dereceler toplamı $4$ eder; bu, $XA = BX$ olan $X$'lerin uzayının boyutudur.
 :::
 
-## Bir matrisle değişen matrisler
+## Bir matrisle değişmeli olan matrisler
 
-$B = A$ için $\gcd(d_i, d_j) = d_{\min(i, j)}$ olur. $(i, i)$ çifti için ve diğer $2(s - i)$ çift için küçük olan indis $i$'dir. Yani $A$ ile değişen matrisler şu boyutta bir uzay oluşturur:
+$B = A$ için $\gcd(d_i, d_j) = d_{\min(i, j)}$ olur. $(i, i)$ çifti için ve diğer $2(s - i)$ çift için küçük olan indis $i$'dir. Yani $A$ ile değişmeli olan matrisler şu boyutta bir uzay oluşturur:
 $$ \sum_{i=1}^{s} \bigl(2(s - i) + 1\bigr) \deg d_i . $$ {#eq:hadj-commutant}
-Bu sayı en az $\sum_i \deg d_i = n$ kadardır. $A$'nın polinomları $A$ ile değişir. Bunlar $\deg d_s$ boyutunda bir uzay oluşturur; bu, minimal polinomun derecesidir (@cor:canf-char-min). $s = 1$ iken iki sayı da $n$'dir, dolayısıyla $A$ ile değişen her matris $A$'nın bir polinomudur.
+Bu sayı en az $\sum_i \deg d_i = n$ kadardır. $A$'nın polinomları $A$ ile değişmelidir. Bunlar $\deg d_s$ boyutunda bir uzay oluşturur; bu, minimal polinomun derecesidir (@cor:canf-char-min). $s = 1$ iken iki sayı da $n$'dir, dolayısıyla $A$ ile değişmeli olan her matris $A$'nın bir polinomudur.
 
-$n$ boyutlu bir $J = \lambda I + N$ Jordan bloğunun tek bir değişmez çarpanı vardır: $(x - \lambda)^n$. Yani $J$ ile değişen matrisler $c_0 I + c_1 N + \dots + c_{n-1} N^{n-1}$ polinomlarıdır: her köşegen boyunca sabit olan üst üçgen matrisler. @fig:hadj-commuting bunları gösteriyor.
+$n$ boyutlu bir $J = \lambda I + N$ Jordan bloğunun tek bir değişmez çarpanı vardır: $(x - \lambda)^n$. Yani $J$ ile değişmeli olan matrisler $c_0 I + c_1 N + \dots + c_{n-1} N^{n-1}$ polinomlarıdır: her köşegen boyunca sabit olan üst üçgen matrisler. @fig:hadj-commuting bunları gösteriyor.
 
 ::: figure fig:hadj-commuting {fig=a6-hadj-commuting width=0.95}
-Nilpotent Jordan matrisleriyle değişen matrisler. (a) $4$ boyutlu tek bir blok için: $XJ = JX$ olan bir $X$ matrisi her köşegen boyunca sabittir ve köşegenin altında $0$'dır; $4$ serbest elemanı vardır. (b) $2$ ve $1$ boyutlu bloklar için: değişen matrisler $\begin{bmatrix} a & b & c \\ 0 & a & 0 \\ 0 & d & e \end{bmatrix}$ biçimindedir ve $5$ serbest elemanı vardır; bu, $p = (2, 1)$ için $\sum_{i, j} \min(p_i, p_j)$ sayısıdır.
+Nilpotent Jordan matrisleriyle değişmeli olan matrisler. (a) $4$ boyutlu tek bir blok için: $XJ = JX$ olan bir $X$ matrisi her köşegen boyunca sabittir ve köşegenin altında $0$'dır; $4$ serbest elemanı vardır. (b) $2$ ve $1$ boyutlu bloklar için: değişmeli matrisler $\begin{bmatrix} a & b & c \\ 0 & a & 0 \\ 0 & d & e \end{bmatrix}$ biçimindedir ve $5$ serbest elemanı vardır; bu, $p = (2, 1)$ için $\sum_{i, j} \min(p_i, p_j)$ sayısıdır.
 :::
 
 Jordan blokları $p_1 \geq \dots \geq p_s$ boyutlarında olan nilpotent bir matris için değişmez çarpanlar $x^{p_s} \mid \dots \mid x^{p_1}$ olur. Boyut $\sum_{i, j} \min(p_i, p_j)$ kadardır. $(2, 1)$ blokları için bu $2 + 1 + 1 + 1 = 5$ eder; @fig:hadj-commuting içindeki gibi.
@@ -85,7 +85,7 @@ return len(modules.NullSpace[*big.Rat](field.Q{}, sys, m*n))
 ```
 
 ::: check chk:hadj-commuting
-1. $\operatorname{diag}(2, 2, 3, 3, 3)$ ile değişen matrislerin uzayının boyutunu @eq:hadj-commutant eşitliğinden ve doğrudan bulun.
-2. $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ile değişen bütün $2 \times 2$ matrisleri bulun.
+1. $\operatorname{diag}(2, 2, 3, 3, 3)$ ile değişmeli olan matrislerin uzayının boyutunu @eq:hadj-commutant eşitliğinden ve doğrudan bulun.
+2. $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ile değişmeli olan bütün $2 \times 2$ matrisleri bulun.
 3. $X \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix} - \lambda X = C$ denkleminin her $C$ için tek bir $X \in k^{1 \times 2}$ çözümü olması hangi $\lambda$ değerleri için geçerlidir?
 :::

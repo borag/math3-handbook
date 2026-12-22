@@ -54,10 +54,10 @@ $V$, $v_0, v_1, v_2, \dots$ gibi sayılabilir bir tabanı olan, bir $k$ cismi ü
 $$
 \begin{aligned} &s_1(v_i) = v_{2i}, && t_1(v_{2i}) = v_i, && t_1(v_{2i+1}) = 0, \\ &s_2(v_i) = v_{2i+1}, && t_2(v_{2i}) = 0, && t_2(v_{2i+1}) = v_i. \end{aligned}
 $$
-$s_1$ ve $s_2$ dönüşümleri $V$'yi çift ve tek taban vektörlerinin üzerine kopyalar, $t_1$ ve $t_2$ onları geri okur (@fig:lmod-no-ibn).
+$s_1$ ve $s_2$ dönüşümleri $V$'yi çift ve tek indisli taban vektörlerinin üzerine kopyalar, $t_1$ ve $t_2$ onları geri okur (@fig:lmod-no-ibn).
 
 ::: figure fig:lmod-no-ibn {fig=a6-lmod-no-ibn width=0.9}
-$v_0, v_1, \dots, v_7$ tabanı üzerinde dört kaydırma dönüşümü. Üstte: $s_1$, $v_i$'yi $v_{2i}$'ye ve $s_2$, $v_i$'yi $v_{2i+1}$'e gönderir, böylece birlikte $V$'nin iki kopyasını bire sığdırırlar. Altta: $t_1$ ve $t_2$ onları çift ve tek taban vektörleri üzerinde geri alır.
+$v_0, v_1, \dots, v_7$ tabanı üzerinde dört kaydırma dönüşümü. Üstte: $s_1$, $v_i$'yi $v_{2i}$'ye ve $s_2$, $v_i$'yi $v_{2i+1}$'e gönderir, böylece birlikte $V$'nin iki kopyasını bire sığdırırlar. Altta: $t_1$ ve $t_2$ onları çift ve tek indisli taban vektörleri üzerinde geri alır.
 :::
 
 Taban üzerinde şunu kontrol edin:

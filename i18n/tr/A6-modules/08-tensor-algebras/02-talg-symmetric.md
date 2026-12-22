@@ -13,7 +13,7 @@ $$ u \otimes (x \otimes y - y \otimes x) \otimes v , $$ {#eq:talg-ideal-span}
 Burada $u$ ve $v$ saftır. Bu çarpımlar, derecesi en az $2$ olan homojen elemanlardır. Bu yüzden $I$, $I_k = I \cap T^k(M)$ parçalarının toplamıdır ve $I_0 = I_1 = 0$ olur.
 
 ::: definition def:talg-symmetric-algebra (Simetrik cebir)
-Bir $M$ modülü için $S(M) = T(M)/I$ cebirine **simetrik cebir** (symmetric algebra) denir. $x_1 \otimes \dots \otimes x_k$ sınıfını $x_1 x_2 \cdots x_k$ ile yazarız. $k$. dereceden kısım $S^k(M) = T^k(M)/I_k$ olur. Dolayısıyla şu eşitlikler vardır:
+Bir $M$ modülü için $S(M) = T(M)/I$ cebirine **simetrik cebir** (symmetric algebra) denir. $x_1 \otimes \dots \otimes x_k$ elemanının sınıfını $x_1 x_2 \cdots x_k$ ile yazarız. $k$. dereceden kısım $S^k(M) = T^k(M)/I_k$ olur. Dolayısıyla şu eşitlikler vardır:
 $$ S(M) = \bigoplus_{k \geq 0} S^k(M) , \qquad S^0(M) = R , \qquad S^1(M) = M . $$
 :::
 

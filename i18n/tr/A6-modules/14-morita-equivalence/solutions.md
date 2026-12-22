@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:mrt-theorem
 1. $\operatorname{End}_R(R^2)^{\mathrm{op}} \cong M_2(R^{\mathrm{op}})^{\mathrm{op}} \cong M_2(R)$.
-2. Adım 1: $P$ sonlu üreteçli olduğundan $\operatorname{Hom}_R(P, -)$ sonsuz direkt toplamlarla değişir.
+2. Adım 1: $P$ sonlu üreteçli olduğundan $\operatorname{Hom}_R(P, -)$ sonsuz direkt toplamlarla değişmelidir.
 3. Hayır. Halka değişmeli olduğundan $ReR = Re = k \times 0$ olur ve bu küme $(0, 1)$'i içermez.
 :::
 
@@ -110,7 +110,7 @@ $F$, $G$; $R\text{-Mod}$ ile $S\text{-Mod}$ arasında bir denklik olsun ve $R$ s
 :::
 
 ::: solution exr:mrt-basic-unique
-@thm:jrad-hopkins-levitzki gereğince $R$ halkası sonlu uzunlukludur. @thm:flen-krull-schmidt gereğince, esas ayrışmaz modüllerin iki ayrışması $R = \bigoplus Re_i = \bigoplus Rf_j$ sınıfları ve katlılıkları aynıdır. Dolayısıyla $e$ ve $e'$ gibi iki seçim için $Re$ ve $Re'$ modüllerinin ikisi de her sınıftan birer modülün toplamıdır ve $Re \cong Re'$. @prop:mrt-full-idempotent gereğince $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_R(Re')^{\mathrm{op}} \cong e'Re'$.
+@thm:jrad-hopkins-levitzki gereğince $R$ halkası sonlu uzunlukludur. @thm:flen-krull-schmidt gereğince, esas ayrışmaz modüllere iki $R = \bigoplus Re_i = \bigoplus Rf_j$ ayrışımında sınıflar ve katlılıklar aynıdır. Dolayısıyla $e$ ve $e'$ gibi iki seçim için $Re$ ve $Re'$ modüllerinin ikisi de her sınıftan birer modülün toplamıdır ve $Re \cong Re'$. @prop:mrt-full-idempotent gereğince $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_R(Re')^{\mathrm{op}} \cong e'Re'$.
 
 $F \colon R\text{-Mod} \to S\text{-Mod}$, sol Artin halkaları arasında bir denklik olsun. @thm:jrad-hopkins-levitzki gereğince sonlu uzunluklu olan sol Artin bir halka üzerinde, $R^n$'nin toplam terimlerine uygulanan @thm:flen-krull-schmidt gereğince, ayrışmaz sonlu üreteçli projektif modüller izomorfizma farkıyla esas ayrışmaz modüllerdir. @thm:mrt-keeps gereğince $F$, $R$'nin bu modüllerini $S$'nin bu modüllerine götürür ve @exr:mrt-k-kk alıştırmasındaki gibi sınıflar üzerinde birebir örten eşleme verir. Dolayısıyla $F(Re) \cong Sf$ olur; burada $f$, @thm:mrt-basic içindeki gibi $S$ için seçilmiş bir idempotenttir. O zaman $eRe \cong \operatorname{End}_R(Re)^{\mathrm{op}} \cong \operatorname{End}_S(Sf)^{\mathrm{op}} \cong fSf$.
 :::

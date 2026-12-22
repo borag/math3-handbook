@@ -94,7 +94,7 @@ $F$, $(b_j)$ üzerinde serbest olsun ve $F = i(\mathbb{Q}) \oplus Q'$ ile $i$ bi
 :::
 
 ::: solution exr:proj-triangular
-1. $e_{11}$ ve $e_{22}$ idempotenttir ve $e_{11} + e_{22} = 1$, bu yüzden $e = e_{11}$ ile @eq:proj-ring-split, $R = Re_{11} \oplus Re_{22}$ verir. $ae_{jj}$ çarpımı $a$'nın $j$ numaralı sütununu korur. Üst üçgensel bir matrisin ilk sütununda yalnızca $(1, 1)$ elemanı vardır, bu yüzden $Re_{11}$, $\begin{pmatrix} x & 0 \\ 0 & 0 \end{pmatrix}$ matrislerinin kümesidir ve boyutu $1$'dir. $Re_{22}$ ise $\begin{pmatrix} 0 & y \\ 0 & z \end{pmatrix}$ matrislerinin kümesidir ve boyutu $2$'dir.
+1. $e_{11}$ ve $e_{22}$ idempotenttir ve $e_{11} + e_{22} = 1$, bu yüzden $e = e_{11}$ ile @eq:proj-ring-split, $R = Re_{11} \oplus Re_{22}$ verir. $ae_{jj}$ çarpımı $a$'nın $j$ numaralı sütununu korur. Üst üçgen bir matrisin ilk sütununda yalnızca $(1, 1)$ elemanı vardır, bu yüzden $Re_{11}$, $\begin{pmatrix} x & 0 \\ 0 & 0 \end{pmatrix}$ matrislerinin kümesidir ve boyutu $1$'dir. $Re_{22}$ ise $\begin{pmatrix} 0 & y \\ 0 & z \end{pmatrix}$ matrislerinin kümesidir ve boyutu $2$'dir.
 2. $R$'nin boyutu $3$'tür, bu yüzden serbest bir modülün boyutu $3$'ün katıdır. $1$ de $2$ de değildir. Toplam terimlerinin boyutları farklıdır, bu yüzden izomorf değillerdir.
 3. $q\begin{pmatrix} 0 & y \\ 0 & z \end{pmatrix} = z$ olsun. $\begin{pmatrix} a & b \\ 0 & d \end{pmatrix}\begin{pmatrix} 0 & y \\ 0 & z \end{pmatrix} = \begin{pmatrix} 0 & ay + bz \\ 0 & dz \end{pmatrix}$ olduğundan $q$, $R$-doğrusaldır ve örtendir. $s$ bir kesit olsun. Bu durumda $v = s(1)$ için $q(v) = 1$, yani bir $y$ için $v = \begin{pmatrix} 0 & y \\ 0 & 1 \end{pmatrix}$. $e_{12} = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ için $d = 0$'dır, yani $S_2$ üzerinde $0$ olarak etki eder ve $e_{12}v = s(e_{12} \cdot 1) = 0$. Ama $e_{12}v = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} \neq 0$. Dolayısıyla $q$'nun kesiti yoktur ve $S_2$ projektif değildir.
 :::
@@ -107,7 +107,7 @@ $F$, $(b_j)$ üzerinde serbest olsun ve $F = i(\mathbb{Q}) \oplus Q'$ ile $i$ bi
 
 ::: solution exr:proj-resolve-z4
 1. $\mathbb{Z}/4$ üzerinde $2$ ile çarpmanın çekirdeği $\{0, 2\}$, görüntüsü $\{0, 2\}$'dir ve $R \to \mathbb{Z}/2$ indirgemesinin çekirdeği de $\{0, 2\}$'dir. Yani dizi her yerde tamdır.
-2. $0 \to R^{n_t} \to \cdots \to R^{n_0} \to \mathbb{Z}/2 \to 0$ tam olsun. Mertebeler $4^{n_i}$ ve $2$'dir ve @lem:exsq-alternating-product bunların alterne çarpımının $1$ olduğunu söyler. Bu çarpım, $c \in \mathbb{Z}$ için $2^{\pm 1} \cdot 4^c = 2^{2c \pm 1}$ biçimindedir ve $2c \pm 1$ tek olduğundan asla $1$ olmaz.
+2. $0 \to R^{n_t} \to \cdots \to R^{n_0} \to \mathbb{Z}/2 \to 0$ tam olsun. Mertebeler $4^{n_i}$ ve $2$'dir ve @lem:exsq-alternating-product bunların dönüşümlü çarpımının $1$ olduğunu söyler. Bu çarpım, $c \in \mathbb{Z}$ için $2^{\pm 1} \cdot 4^c = 2^{2c \pm 1}$ biçimindedir ve $2c \pm 1$ tek sayı olduğundan asla $1$ olmaz.
 :::
 
 ::: solution exr:proj-compute-ideal
@@ -153,7 +153,7 @@ $I$ için @eq:proj-psi-phi, $x_1 = 2$, $x_2 = 1 + \sqrt{-5}$, $f_1(x) = -x$ ve $
 :::
 
 ::: solution exr:proj-kaplansky
-1. $M \neq 0$ olsun ve $n \geq 1$ en küçük olacak biçimde $m_1, \dots, m_n$ üreteçlerini alın. $m_1 \in \mathfrak{m}M$ olduğundan ve $M$'nin her elemanı $m_i$'lerin bir bileşimi olduğundan, tüm $r_i \in \mathfrak{m}$ için $m_1 = r_1m_1 + \cdots + r_nm_n$. $1 - r_1$ tersinir olmasaydı $\mathfrak{m}$ içinde olurdu ve $1 = r_1 + (1 - r_1)$ de öyle olurdu. Yani $1 - r_1$ tersinirdir ve $m_1 = (1 - r_1)^{-1}(r_2m_2 + \cdots + r_nm_n)$. O zaman $m_2, \dots, m_n$, $M$'yi üretir ve bu $n$'nin seçimine aykırıdır.
+1. $M \neq 0$ olsun ve $n \geq 1$ en küçük olacak biçimde $m_1, \dots, m_n$ üreteçlerini alın. $m_1 \in \mathfrak{m}M$ olduğundan ve $M$'nin her elemanı $m_i$'lerin bir bileşimi olduğundan, bütün $r_i$'ler $\mathfrak{m}$ içinde olmak üzere $m_1 = r_1m_1 + \cdots + r_nm_n$ yazılır. $1 - r_1$ tersinir olmasaydı $\mathfrak{m}$ içinde olurdu ve $1 = r_1 + (1 - r_1)$ de öyle olurdu. Yani $1 - r_1$ tersinirdir ve $m_1 = (1 - r_1)^{-1}(r_2m_2 + \cdots + r_nm_n)$. O zaman $m_2, \dots, m_n$, $M$'yi üretir ve bu $n$'nin seçimine aykırıdır.
 2. $N = Rx_1 + \cdots + Rx_n$ olsun. $x_i$'lerin görüntüleri $P/\mathfrak{m}P$'yi gerdiği için $P = N + \mathfrak{m}P$. Yani $M = P/N$ sonlu üreteçlidir ve $M = \mathfrak{m}M$, dolayısıyla madde 1 gereğince $M = 0$.
 3. Madde 2 gereğince $p$ örtendir, bu yüzden @thm:proj-equivalent içindeki biçim 2 gereğince parçalanır ve $K = \ker p$ için $R^n \cong P \oplus K$. $K$, $R^n$'nin bir bölüm modülü olarak sonlu üreteçlidir. $\mathfrak{m}$ modülünde indirgemek $k^n \cong P/\mathfrak{m}P \oplus K/\mathfrak{m}K$ verir, yani $n = n + \dim_k K/\mathfrak{m}K$. Böylece $K = \mathfrak{m}K$, madde 1 gereğince $K = 0$ ve $p$ bir izomorfizmadır.
 4. $\mathbb{Z}/4$ içinde tersinir olmayanlar $0$ ve $2$'dir ve $2\mathbb{Z}/4$ idealini oluşturur. $k[x]/(x^2)$ içinde $a \neq 0$ olan $a + bx$ elemanının tersi $a^{-1} - a^{-2}bx$'tir, yani tersinir olmayanlar $bx$ elemanlarıdır ve $kx$ idealini oluşturur. $\mathbb{Z}/2$ tek bir elemanla üretilir, bu yüzden $\mathbb{Z}/4$ üzerinde projektif olsaydı serbest olurdu ve $4^n$ elemanı olurdu. Oysa $2$ elemanı vardır.

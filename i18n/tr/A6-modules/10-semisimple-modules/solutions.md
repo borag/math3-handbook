@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:ssm-schur
 1. Bir $\mathbb{Z}/p \to \mathbb{Z}/q$ dönüşümünün görüntüsünün mertebesi $p$'yi ve $q$'yü böler, bu yüzden dönüşüm $0$'dır. $\operatorname{End}_{\mathbb{Z}}(\mathbb{Z}/p) \cong \mathbb{Z}/p$ bir cisimdir.
 2. Modül $\mathbb{Q}(\sqrt 2)$ cismidir ve $\mathbb{Q}[x]$-doğrusal bir dönüşüm, $x$'in etkisi olan $\sqrt 2$ ile değişmelidir. Dolayısıyla $\mathbb{Q}(\sqrt 2)$'nin bir elemanıyla çarpımdır ve halka $\mathbb{Q}(\sqrt 2)$'dir.
-3. $p$ indirgenemez olmak üzere $S \cong \mathbb{C}[x]/(p)$ olur, bu yüzden $p = x - \lambda$ olur. Sonra $x$, $S$ üzerinde $\lambda$ olarak etki eder.
+3. $p$ indirgenemez olmak üzere $S \cong \mathbb{C}[x]/(p)$ olur, bu yüzden $p = x - \lambda$ olur. O zaman $x$, $S$ üzerinde $\lambda$ olarak etki eder.
 :::
 
 ::: answer chk:ssm-semisimple
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ssm-cyclic
-1. $\omega$, $1$'in ilkel bir küp kökü olmak üzere $\mathbb{C}[C_3] \cong \mathbb{C}^3$ ve $\mathbb{Q}[C_3] \cong \mathbb{Q} \times \mathbb{Q}(\omega)$ olur.
+1. $\omega$, $1$'in ilkel bir küpkökü olmak üzere $\mathbb{C}[C_3] \cong \mathbb{C}^3$ ve $\mathbb{Q}[C_3] \cong \mathbb{Q} \times \mathbb{Q}(\omega)$ olur.
 2. $\mathbb{F}_3[C_3]$ yarı basit değildir, çünkü $3$, $3$'ü böler. $\mathbb{F}_2[C_3] \cong \mathbb{F}_2 \times \mathbb{F}_4$ yarı basittir.
 3. $8$'in bölenleri $1, 2, 4, 8$'dir, bu yüzden boyutlar $\varphi(d) = 1, 1, 2, 4$ olur.
 :::
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ssm-rings
-1. $\mathbb{Z}/30 \cong \mathbb{F}_2 \times \mathbb{F}_3 \times \mathbb{F}_5$ yarı basittir. $\mathbb{Z}/12$ değildir, çünkü ideallerinin hepsi alt gruplarıdır ve $\mathbb{Z}/12$, yarı basit bir $\mathbb{Z}$-modülü değildir.
+1. $\mathbb{Z}/30 \cong \mathbb{F}_2 \times \mathbb{F}_3 \times \mathbb{F}_5$ yarı basittir. $\mathbb{Z}/12$ değildir, çünkü idealleri alt gruplarıyla aynıdır ve $\mathbb{Z}/12$, yarı basit bir $\mathbb{Z}$-modülü değildir.
 2. İki tane: çarpan $\mathbb{C}$'nin $0$ olarak etki ettiği $\mathbb{C}^2$ ve $M_2(\mathbb{C})$'nin $0$ olarak etki ettiği $\mathbb{C}$.
 3. Bir $W \subseteq k^2$ doğrusu için, satırları $W$ içinde olan matrisler basit bir $L_W \cong k^2$ sol idealini oluşturur. Basit sol idealler bunlardır. Sonra $M_2(k) = L_{k(1,0)} \oplus L_{k(0,1)} = L_{k(1,0)} \oplus L_{k(1,1)}$ olur.
 :::
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:ssm-z12
 1. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$. $\mathbb{Z}/4$ grubunun tek bir minimal alt grubu vardır: $(2)$. $0$'dan farklı iki toplam terimi olsaydı ikisi de onu içerirdi, bu yüzden kesişimleri $0$ olmazdı.
 2. Yarı basit değildir, çünkü $\mathbb{Z}/4$ değildir. Kaide, @prop:ssm-socle-zn gereğince $(2)$'dir. $(6)$'nın bir tümleyeninin mertebesi $6$ olur ve mertebesi $6$ olan tek alt grup $(6)$'yı içeren $(2)$'dir.
-3. Bunlar, $\mathbb{Z}/12$'nin $(2)$ ve $(3)$ maksimal ideallerine göre bölüm halkalarıdır (@prop:ssm-simple-cyclic), yani $\mathbb{Z}/2$ ve $\mathbb{Z}/3$.
+3. Bunlar, $\mathbb{Z}/12$'nin $(2)$ ve $(3)$ maksimal ideallerine göre bölüm modülleridir (@prop:ssm-simple-cyclic), yani $\mathbb{Z}/2$ ve $\mathbb{Z}/3$.
 :::
 
 ::: solution exr:ssm-char2
@@ -109,7 +109,7 @@ $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$ ve benzeri olduğundan $M 
 
 ::: solution exr:ssm-real-blocks
 1. $J = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ olmak üzere $A = \operatorname{diag}(J, J, 1)$.
-2. $S_1$ ve $S_2$ basittir ve izomorf değildir, @sec:ssm-schur gereğince $\operatorname{End}(S_1) \cong \mathbb{C}$ ve $\operatorname{End}(S_2) = \mathbb{R}$'dir. Dolayısıyla @thm:ssm-end-isotypic, gerçek boyutu $8 + 1 = 9$ olan $M_2(\mathbb{C}) \times \mathbb{R}$ halkasını verir. $A$ ile değişen matrisler, $M$'nin $\mathbb{R}[x]$-doğrusal dönüşümleridir, bu yüzden boyutu $9$ olan bir uzay oluştururlar.
+2. $S_1$ ve $S_2$ basittir ve izomorf değildir, @sec:ssm-schur gereğince $\operatorname{End}(S_1) \cong \mathbb{C}$ ve $\operatorname{End}(S_2) = \mathbb{R}$'dir. Dolayısıyla @thm:ssm-end-isotypic, gerçek boyutu $8 + 1 = 9$ olan $M_2(\mathbb{C}) \times \mathbb{R}$ halkasını verir. $A$ ile değişmeli olan matrisler, $M$'nin $\mathbb{R}[x]$-doğrusal dönüşümleridir, bu yüzden boyutu $9$ olan bir uzay oluştururlar.
 3. Bunlar, $c \in \mathbb{R}$ olmak üzere $\operatorname{diag}(B, c)$ matrisleridir; $B$, $aI + bJ$ biçiminde dört $2 \times 2$ bloktan oluşan $4 \times 4$ bir matristir.
 :::
 

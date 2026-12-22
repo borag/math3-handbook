@@ -14,10 +14,10 @@ Genişlemeler daha eskidir. Baer 1934'te grupların genişlemelerini inceledi ve
 
 ## Buradan nereye
 
-Bölüm 3, projektif modülleri betimlemek için parçalanma lemmasını kullanır. Bölüm 5 ile Bölüm 6, hangi tam dizilerin bir tensör çarpımından sonra ya da $\operatorname{Hom}$ işleminden sonra tam kaldığını sorar. Bölüm 9, bir modülün uzunluğunu tanımlamak için kısa tam dizileri kullanır. Uzunluk bu dizilerde toplanır, mertebe ise @lem:exsq-alternating-product içinde bu dizilerde çarpılır. A10, @prop:exsq-zp-extensions içindeki sınıfları $\operatorname{Ext}^1$ grubuna dönüştürür. G5 ise @alg:exsq-homology ile uzayların homolojisini hesaplar.
+Bölüm 3, projektif modülleri betimlemek için parçalanma lemmasını kullanır. Bölüm 5 ve 6, hangi tam dizilerin bir tensör çarpımından sonra ya da $\operatorname{Hom}$ işleminden sonra tam kaldığını sorar. Bölüm 9, bir modülün uzunluğunu tanımlamak için kısa tam dizileri kullanır. Uzunluk bu dizilerde toplanır, mertebe ise @lem:exsq-alternating-product içinde bu dizilerde çarpılır. A10, @prop:exsq-zp-extensions içindeki sınıfları $\operatorname{Ext}^1$ grubuna dönüştürür. G5 ise @alg:exsq-homology ile uzayların homolojisini hesaplar.
 
 Mathlib'de [@mathlib2026], `Function.Exact f g`, `f` fonksiyonunun görüntü kümesinin `g` fonksiyonunun çekirdeği olduğunu söyler. `LinearMap.exact_iff` bunu doğrusal dönüşümler için `LinearMap.ker g = LinearMap.range f` biçimine çevirir. `LinearMap.exact_subtype_mkQ`, $0 \to N \to M \to M/N \to 0$ tam dizisidir. Yılan lemması, her değişmeli kategoride ifade edilmiş olarak `CategoryTheory.ShortComplex.SnakeInput` adını taşır ve bağlantı dönüşümü `SnakeInput.δ` ile verilir. Beş lemması `CategoryTheory.Abelian.isIso_of_epi_of_isIso_of_isIso_of_mono` adını taşır ve dört lemmasının ilk yarısı `CategoryTheory.Abelian.mono_of_epi_of_mono_of_mono` adını taşır. Mathlib'de @def:exsq-index anlamında bir dönüşümün indeksi yoktur.
 
 ## Başka kitaplar
 
-[@maclane1963, Bölüm I ile III arası], tam dizileri, genişlemeleri ve Baer toplamını tam ispatlarla ele alır. [@cartaneilenberg1956, Bölüm III ile V arası], her halka üzerindeki modüller için bağlantı homomorfizmasını ve uzun tam diziyi verir.
+[@maclane1963, Bölüm I-III], tam dizileri, genişlemeleri ve Baer toplamını tam ispatlarla ele alır. [@cartaneilenberg1956, Bölüm III-V], her halka üzerindeki modüller için bağlantı homomorfizmasını ve uzun tam diziyi verir.

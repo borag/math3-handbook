@@ -30,7 +30,7 @@ $M = \mathbb{Z}/2 \oplus \mathbb{Z}/2$, $\mathbb{Z}$ üzerinde ve üreteçleri $
 :::
 
 ::: exercise exr:talg-sym-sum {level=2}
-$M$ ve $N$ birer modül olsun. @thm:talg-polynomials içindeki evrensel özelliği ve @thm:tnsm-algebra teoreminin 3. maddesini kullanarak $S(M) \otimes S(N) \cong S(M \oplus N)$ olduğunu cebirler olarak gösterin. Bu, $M = N = R$ için ne verir?
+$M$ ve $N$ birer modül olsun. @thm:talg-polynomials içindeki evrensel özelliği ve @thm:tnsm-algebra teoreminin 3. maddesini kullanarak cebirler olarak $S(M) \otimes S(N) \cong S(M \oplus N)$ olduğunu gösterin. Bu, $M = N = R$ için ne verir?
 :::
 
 ::: exercise exr:talg-det-z6 {level=2}
@@ -47,7 +47,7 @@ $\mathbb{Z}/6$ üzerinde $A = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 
 :::
 
 ::: exercise exr:talg-presented-symmetric {level=2}
-$M$ modülünün sunum matrisi $n$ satırlı ve $k$ sütunlu $A = (a_{ij})$ olsun. $J$, $R[x_1, \dots, x_n]$ halkasının $\ell_j = \sum_i a_{ij} x_i$ biçimindeki $k$ doğrusal formla üretilen ideali olsun. $S(M) \cong R[x_1, \dots, x_n]/J$ olduğunu gösterin. Bunu kullanarak $S(\mathbb{Z}/2)$ modülünü yeniden bulun, sonra $S(\mathbb{Z} \oplus \mathbb{Z}/3)$ modülünü bulun.
+$M$ modülünün sunum matrisi $n$ satırlı ve $k$ sütunlu $A = (a_{ij})$ olsun. $J$, $R[x_1, \dots, x_n]$ halkasının $\ell_j = \sum_i a_{ij} x_i$ biçimindeki $k$ doğrusal formla üretilen ideali olsun. $S(M) \cong R[x_1, \dots, x_n]/J$ olduğunu gösterin. Bunu kullanarak $S(\mathbb{Z}/2)$ cebirini yeniden bulun, sonra $S(\mathbb{Z} \oplus \mathbb{Z}/3)$ cebirini bulun.
 :::
 
 ::: exercise exr:talg-fitting-generators {level=2}
@@ -74,7 +74,7 @@ $e_1, \dots, e_n$, $n \geq 1$ olmak üzere $(V, q)$ uzayının ortogonal bir tab
 `examples/A6/algebras` içindeki `Mul` ve `Fitting` fonksiyonlarını ya da @alg:talg-clifford ve @alg:talg-fitting algoritmalarını izleyen kendi programınızı kullanın.
 
 1. $\operatorname{Cl}(\mathbb{R}^3, -x^2 - y^2 - z^2)$ cebirinde $e_S e_T$ çarpımlarının $8 \times 8$ tablosunu yazdırın.
-2. $w = e_{123}$ olsun. $w$'nin her $e_S$ ile değiştiğini, $w^2 = 1$ olduğunu ve $u = (1 + w)/2$ için $u^2 = u$ olduğunu kontrol edin.
+2. $w = e_{123}$ olsun. $w$'nin her $e_S$ ile değişmeli olduğunu, $w^2 = 1$ olduğunu ve $u = (1 + w)/2$ için $u^2 = u$ olduğunu kontrol edin.
 3. Sunum matrisi $\begin{bmatrix} 6 & 4 & 0 \\ 2 & 0 & 8 \end{bmatrix}$ olan grubun Fitting ideallerini bulun ve grubu Smith biçiminde yazın.
 :::
 

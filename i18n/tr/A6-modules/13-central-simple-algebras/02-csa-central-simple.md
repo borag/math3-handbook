@@ -18,13 +18,13 @@ Böylece $M_n(k)$, @thm:artw-matrix-simple ve @exr:artw-center-mnd gereğince $k
 
 $A$, $k$ üzerinde merkezî basit olsun. Sol idealleri alt uzaylar olduğundan $A$ sol Artin halkasıdır. Bu yüzden @thm:artw-wedderburn gereğince bir $D$ bölme halkası için $A \cong M_n(D)$ olur. $M_n(D)$'nin merkezi, @exr:artw-center-mnd gereğince $D$'nin merkezidir. İzomorfizma $k$-doğrusal olduğundan $k \subseteq Z(D)$ ve $Z(D) \cong Z(A) = k$ olur. Yani $D$, $k$ üzerinde merkezî bir bölme cebiridir ve
 $$ \dim_k A = n^2 \dim_k D . $$ {#eq:csa-dim-mnd}
-Tersine, her merkezî $D$ bölme cebiri için $M_n(D)$ halkası $k$ üzerinde merkezî basittir. $n$ tam sayısı ve $D$'nin sınıfı @thm:artw-wedderburn gereğince tektir ve $D$'ye $A$'nın bölme cebiri deriz. Her sol $A$-modülü, $D^n$ sütun modülünün kopyalarının direkt toplamıdır (@thm:ssm-ring-modules). Bu yüzden $k$ üzerinde sonlu boyutlu iki sol $A$-modülü, ancak ve ancak boyutları aynı ise izomorftur.
+Tersine, her merkezî $D$ bölme cebiri için $M_n(D)$ halkası $k$ üzerinde merkezî basittir. $n$ tam sayısı ve $D$'nin sınıfı @thm:artw-wedderburn gereğince tek türlü belirlidir ve $D$'ye $A$'nın bölme cebiri deriz. Her sol $A$-modülü, $D^n$ sütun modülünün kopyalarının direkt toplamıdır (@thm:ssm-ring-modules). Bu yüzden $k$ üzerinde sonlu boyutlu iki sol $A$-modülü, ancak ve ancak boyutları aynı ise izomorftur.
 
 ## Tensör çarpımları
 
-İki cebirin tensör çarpımı, @thm:tnsm-algebra gereğince bir cebirdir. Bu bölümde $\otimes$, $\otimes_k$ anlamına gelir. @thm:tnsm-algebra teoreminin 3. maddesi, değişmeli cebirler için $A \otimes B$'den çıkan dönüşümler kurar. İspat, iki görüntü birbiriyle değiştiği her durumda işler.
+İki cebirin tensör çarpımı, @thm:tnsm-algebra gereğince bir cebirdir. Bu bölümde $\otimes$, $\otimes_k$ anlamına gelir. @thm:tnsm-algebra teoreminin 3. maddesi, değişmeli cebirler için $A \otimes B$'den çıkan dönüşümler kurar. İspat, iki görüntü birbiriyle değişmeli olduğu her durumda işler.
 
-::: lemma lem:csa-commuting (Değişen görüntüler)
+::: lemma lem:csa-commuting (Birbiriyle değişmeli görüntüler)
 $A$, $B$ ve $C$ cebir olsun ve $f : A \to C$ ile $g : B \to C$, her $a \in A$ ve $b \in B$ için $f(a)g(b) = g(b)f(a)$ olacak şekilde cebir homomorfizmaları olsun. $h(a \otimes b) = f(a)g(b)$ olacak şekilde tek bir $h : A \otimes B \to C$ cebir homomorfizması vardır.
 :::
 
@@ -52,7 +52,7 @@ Böylece $B$ basit ise $A \otimes B$ basittir ve $B$ merkezî basit ise $A \otim
 
 $w_t \in W$ olmak üzere $x = \sum_{t=1}^r a_t \otimes w_t$ biçiminde ve $r$ en küçük olacak şekilde böyle bir $x$ alın. O zaman $w_t$ elemanları doğrusal bağımsızdır ve $a_1 \neq 0$ olur. $A$ basit olduğundan $A a_1 A$ ideali $A$'dır, yani bazı $c_s, d_s \in A$ için $1 = \sum_s c_s a_1 d_s$ olur. $x' = \sum_s (c_s \otimes 1)\, x\, (d_s \otimes 1) = \sum_t a'_t \otimes w_t$ olsun. O zaman $x' \in J \cap (A \otimes W)$ ve $a'_1 = 1$ olur, dolayısıyla $x' \neq 0$.
 
-$c \in A$ için $(c \otimes 1)x' - x'(c \otimes 1) = \sum_{t \geq 2} (ca'_t - a'_t c) \otimes w_t$ elemanı $J \cap (A \otimes W)$ içindedir ve $r$'den az terimi vardır. Bu yüzden $0$'dır ve her $a'_t$, her $c$ ile değişir. $A$'nın merkezi $k$ olduğundan her $a'_t = \lambda_t \in k$ olur. O zaman $x' = 1 \otimes w$ ve $w = \sum_t \lambda_t w_t \neq 0$ olur. Yani $w \in I \cap W = 0$ çıkar, bu bir çelişkidir.
+$c \in A$ için $(c \otimes 1)x' - x'(c \otimes 1) = \sum_{t \geq 2} (ca'_t - a'_t c) \otimes w_t$ elemanı $J \cap (A \otimes W)$ içindedir ve $r$'den az terimi vardır. Bu yüzden $0$'dır ve her $a'_t$, her $c$ ile değişmelidir. $A$'nın merkezi $k$ olduğundan her $a'_t = \lambda_t \in k$ olur. O zaman $x' = 1 \otimes w$ ve $w = \sum_t \lambda_t w_t \neq 0$ olur. Yani $w \in I \cap W = 0$ çıkar, bu bir çelişkidir.
 
 **Madde 2.** $z$ merkezî olsun ve $b_t$ elemanları doğrusal bağımsız olacak şekilde $z = \sum_t a_t \otimes b_t$ yazın. $c \in A$ için $0 = (c \otimes 1)z - z(c \otimes 1) = \sum_t (ca_t - a_tc) \otimes b_t$ olur, dolayısıyla 1. maddedeki gibi her $a_t \in k$ olur. Yani bir $b \in B$ için $z = 1 \otimes b$ olur. $b' \in B$ için $1 \otimes (bb' - b'b) = 0$ olduğundan $bb' = b'b$ ve $b \in Z(B)$ olur. Tersine $1 \otimes Z(B)$ merkezîdir.
 
@@ -88,7 +88,7 @@ $A$, $k$ üzerinde merkezî basit olsun. O zaman bir $n \geq 1$ tam sayısı iç
 $n = \sqrt{\dim_k A}$ tam sayısı $A$'nın derecesidir. Bir kuaterniyon cebirinin derecesi $2$'dir. @eq:csa-dim-mnd gereğince merkezî bir $D$ bölme cebirinin de boyutu bir $d^2$ karesidir ve $A = M_n(D)$ cebirinin derecesi $nd$'dir.
 
 ::: check chk:csa-central-simple
-1. Üst üçgensel $2 \times 2$ matrislerin cebiri $k$ üzerinde merkezî basit midir?
+1. Üst üçgen $2 \times 2$ matrislerin cebiri $k$ üzerinde merkezî basit midir?
 2. $(a, b)_k \otimes (c, d)_k$ cebirinin boyutu nedir ve merkezî basit midir?
 3. $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{H}$ neden basittir?
 :::

@@ -49,7 +49,7 @@ $x, y \in (a, b)_k$ olsun.
 :::
 
 ::: proof
-1. $\overline{xy} = \bar y \bar x$ eşitliğinin iki tarafı da $x$ ve $y$ içinde çift doğrusaldır, bu yüzden taban vektörleri almak yeter. $x$ ya da $y$ elemanı $1$ ise iki taraf eşittir. $x, y \in \{i, j, ij\}$ olsun, yani $\bar x = -x$ ve $\bar y = -y$ olur. $x = y$ ise $x^2 \in k$ ve $\overline{x^2} = x^2 = \bar x \bar x$ olur. $x \neq y$ ise $xy = -yx$ çarpımı üçüncü taban vektörünün bir katıdır, dolayısıyla $\overline{xy} = -xy = yx = \bar y \bar x$ olur. Şimdi $N(xy) = xy\bar y \bar x = x N(y) \bar x = N(x)N(y)$ olur, çünkü $N(y) \in k$ elemanı $x$ ile değişir.
+1. $\overline{xy} = \bar y \bar x$ eşitliğinin iki tarafı da $x$ ve $y$ içinde çift doğrusaldır, bu yüzden taban vektörleri almak yeter. $x$ ya da $y$ elemanı $1$ ise iki taraf eşittir. $x, y \in \{i, j, ij\}$ olsun, yani $\bar x = -x$ ve $\bar y = -y$ olur. $x = y$ ise $x^2 \in k$ ve $\overline{x^2} = x^2 = \bar x \bar x$ olur. $x \neq y$ ise $xy = -yx$ çarpımı üçüncü taban vektörünün bir katıdır, dolayısıyla $\overline{xy} = -xy = yx = \bar y \bar x$ olur. Şimdi $N(xy) = xy\bar y \bar x = x N(y) \bar x = N(x)N(y)$ olur, çünkü $N(y) \in k$ elemanı $x$ ile değişmelidir.
 2. $N(x) \neq 0$ ise @eq:csa-norm eşitliğinden $x \cdot N(x)^{-1}\bar x = 1 = N(x)^{-1}\bar x \cdot x$ olur. $xy = 1$ ise 1. madde gereğince $N(x)N(y) = N(1) = 1$ olur, yani $N(x) \neq 0$ olur.
 3. Bu, 2. maddeden çıkar.
 :::
@@ -88,7 +88,7 @@ O zaman $I^2 = 1$ ve $J^2 = b$ olur, dolayısıyla @lem:csa-quaternion-maps, $\v
 
 ## Bir asal modülünde kuaterniyonlar
 
-$p$ bir tek asal olsun. @sec:artw-wedderburn, bir sıfır bölenden yola çıkarak $\mathbb{H}_p = (-1, -1)_{\mathbb{F}_p}$ cebirinin $M_2(\mathbb{F}_p)$ olduğunu gösterdi. $\mathbb{F}_p$ içinde $x^2 + y^2 + 1$ ifadesinin bir sıfırı açık matrisler verir ve @sec:csa-little-wedderburn sayım yoluyla her $p$ için böyle bir sıfırın var olduğunu gösterir. Böyle $x, y$ için $x + yi + j$ elemanının normu, @eq:csa-norm gereğince $0$ olur. Şu matrisleri alın:
+$p$, tek sayı olan bir asal olsun. @sec:artw-wedderburn, bir sıfır bölenden yola çıkarak $\mathbb{H}_p = (-1, -1)_{\mathbb{F}_p}$ cebirinin $M_2(\mathbb{F}_p)$ olduğunu gösterdi. $\mathbb{F}_p$ içinde $x^2 + y^2 + 1$ ifadesinin bir sıfırı açık matrisler verir ve @sec:csa-little-wedderburn sayım yoluyla her $p$ için böyle bir sıfırın var olduğunu gösterir. Böyle $x, y$ için $x + yi + j$ elemanının normu, @eq:csa-norm gereğince $0$ olur. Şu matrisleri alın:
 $$ I = \begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}, \qquad J = \begin{bmatrix} x & y \\ y & -x \end{bmatrix}, \qquad IJ = \begin{bmatrix} -y & x \\ x & y \end{bmatrix} = -JI . $$ {#eq:csa-fp-matrices}
 O zaman $I^2 = -1$ ve $J^2 = (x^2 + y^2) \cdot 1 = -1$ olur. Dolayısıyla @lem:csa-quaternion-maps bir $\varphi : (-1, -1)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ verir. Bu dönüşüm @prop:csa-quaternion-simple gereğince birebirdir ve iki tarafın boyutu $4$ olduğundan bir izomorfizmadır.
 

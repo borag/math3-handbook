@@ -42,7 +42,7 @@ Her biçimin bir kullanımı vardır. Birincisi tanımdır ve bir dönüşüm ve
 İkinci biçim, @sec:proj-free kısmının sonunu da açıklar. $0 \to 2\mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/2 \to 0$ dizisi parçalanmaz, dolayısıyla $\mathbb{Z}/2$, $\mathbb{Z}$ üzerinde projektif değildir. $S = M_2(k)$ üzerinde $0 \to Se_{22} \to S \to k^2 \to 0$ dizisi parçalanır ve @sec:proj-examples içinde $k^2$ sütun modülünün projektif olduğu görülür.
 
 ::: pitfall pit:proj-sub-quotient (Alt modüller ve bölüm modülleri)
-Projektif bir modülün bir alt modülü ya da bir bölümü projektif olmak zorunda değildir. $\mathbb{Z}/4$ halkası kendi üzerinde serbesttir ve alt modülü $2\mathbb{Z}/4\mathbb{Z} \cong \mathbb{Z}/2$, $\mathbb{Z}/4$ üzerinde projektif değildir (@exr:proj-z2-z4). Her modül bir serbest modülün bölüm modülüdür, dolayısıyla bölüm modülleri her şey olabilir. Biçim 3 gereğince yalnızca direkt toplam terimleri güvenlidir.
+Projektif bir modülün bir alt modülü ya da bir bölüm modülü projektif olmak zorunda değildir. $\mathbb{Z}/4$ halkası kendi üzerinde serbesttir ve alt modülü $2\mathbb{Z}/4\mathbb{Z} \cong \mathbb{Z}/2$, $\mathbb{Z}/4$ üzerinde projektif değildir (@exr:proj-z2-z4). Her modül bir serbest modülün bölüm modülüdür, dolayısıyla bölüm modülleri her şey olabilir. Biçim 3 gereğince yalnızca direkt toplam terimleri güvenlidir.
 :::
 
 ## Projektif modüllerin toplamları
@@ -57,7 +57,7 @@ Her $P_i$ projektif olsun. $p: M \to N$ örten ve $f: P \to N$ olsun. Her $i$ i�
 Tersine, $P$ projektif olsun ve $j$ sabit olsun. Biçim 3 gereğince $F$ serbest olmak üzere $P \oplus Q = F$ yazılır. O zaman $P_j \oplus \bigl(\bigoplus_{i \neq j} P_i \oplus Q\bigr) = F$ olur, dolayısıyla $P_j$, $F$ modülünün bir direkt toplam terimidir ve biçim 3 gereğince projektiftir.
 :::
 
-Özel olarak, projektif bir modülün direkt toplam terimi projektiftir ve $P$ ile $Q$ projektifse $P \oplus Q$ projektiftir. $I$ indeks kümesi sonsuz olabilir. Sonlu üreteçli olmayan bir projektif modül, sonsuz rankı olan bir serbest modülün toplam terimidir.
+Özel olarak, projektif bir modülün direkt toplam terimi projektiftir ve $P$ ile $Q$ projektifse $P \oplus Q$ projektiftir. $I$ indis kümesi sonsuz olabilir. Sonlu üreteçli olmayan bir projektif modül, sonsuz rankı olan bir serbest modülün toplam terimidir.
 
 ::: check chk:proj-lifting
 1. @thm:proj-equivalent içindeki biçim 2'yi kullanarak $\mathbb{Z}/3$ modülünün $\mathbb{Z}$ üzerinde projektif olmadığını gösterin.

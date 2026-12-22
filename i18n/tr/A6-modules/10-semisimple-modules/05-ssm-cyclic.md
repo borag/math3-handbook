@@ -18,7 +18,7 @@ $k$ bir cisim ve $n \geq 1$ olsun.
 3. $\mathbb{Q}$ üzerinde $\mathbb{Q}[C_n] \cong \prod_{d \mid n} \mathbb{Q}[x]/(\Phi_d)$ olur. Çarpanlar $\varphi(d)$ boyutlu cisimlerdir ve bunlar basit $\mathbb{Q}[C_n]$-modülleridir. Hiçbir ikisi izomorf değildir.
 :::
 
-Burada $\Phi_d$ siklotomik polinomdur. Mertebesi tam olarak $d$ olan karmaşık birim köklerin her biri $\zeta$ için $x - \zeta$ çarpanlarının çarpımıdır. İspat, bu polinom hakkında gereken bilgileri hatırlatır.
+Burada $\Phi_d$ siklotomik polinomdur. Mertebesi tam olarak $d$ olan bütün karmaşık $\zeta$ birim kökleri üzerinden $x - \zeta$ çarpanlarının çarpımıdır. İspat, bu polinom hakkında gereken bilgileri hatırlatır.
 
 ::: proof
 1. $f = x^n - 1$ olsun. $k[x]/(f)$ üzerinde $x$ ile çarpma, minimal polinomu $f$ olan bir operatördür, çünkü $(f)$, $k[x]/(f)$ modülünün sıfırlayanıdır (@prop:canf-annihilator-minpoly). Alt modülleri $k[x]$ üzerinde ve $k[C_n]$ üzerinde aynıdır. Bu yüzden @thm:ssm-operator gereğince $k[C_n]$, ancak ve ancak $f$ kare çarpana sahip değilse yarı basittir.
@@ -32,7 +32,7 @@ $\operatorname{char} k \nmid n$ ise $k$ içinde $n \neq 0$ olur ve $f' = n x^{n-
 
 Madde 1'in ispatı daha fazlasını söyler: $x^n - 1$'in indirgenemez $q$ çarpanları için $k[x]/(q)$ modülleri, $k[C_n]$'nin basit toplam terimleridir. @fig:ssm-cyclic bunları, açılıştaki durum olan $n = 6$ için gösterir:
 $$ x^6 - 1 = (x - 1)(x + 1)(x^2 + x + 1)(x^2 - x + 1) , $$ {#eq:ssm-x6}
-dolayısıyla $\omega = e^{2\pi i/3}$ olmak üzere $\mathbb{Q}[C_6] \cong \mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(\omega) \times \mathbb{Q}(\omega)$ olur. Son çarpan $\mathbb{Q}[x]/(\Phi_6)$'dır ve $\Phi_6$'nın kökü $-\omega$, yine $\mathbb{Q}(\omega)$'yı üretir. Cisimler eşittir ama modüller izomorf değildir: $g$, üçüncü çarpan üzerinde $g^3 = 1$ ile, dördüncü üzerinde $g^3 = -1$ ile etki eder.
+dolayısıyla $\omega = e^{2\pi i/3}$ olmak üzere $\mathbb{Q}[C_6] \cong \mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(\omega) \times \mathbb{Q}(\omega)$ olur. Son çarpan $\mathbb{Q}[x]/(\Phi_6)$'dır ve $\Phi_6$'nın bir kökü olan $-\omega$ da $\mathbb{Q}(\omega)$'yı üretir. Cisimler eşittir ama modüller izomorf değildir: $g$, üçüncü çarpan üzerinde $g^3 = 1$ ile, dördüncü üzerinde $g^3 = -1$ ile etki eder.
 
 ::: figure fig:ssm-cyclic {fig=a6-ssm-cyclic width=0.75}
 $x^6 - 1$'in altı kökü birim çember üzerinde, $d$ mertebelerine göre gruplanmış hâlde. $\Phi_1$'in $1$ kökü ve $\Phi_2$'nin $-1$ kökü, her biri $1$ boyutlu bir toplam terimi verir. $\Phi_3$'ün $\omega, \omega^2$ kökleri ve $\Phi_6$'nın $-\omega, -\omega^2$ kökleri, her biri $2$ boyutlu bir toplam terimi verir.
@@ -86,7 +86,7 @@ $1$ ya da $g$ içeren bir alt modül $g \cdot g = 1$ elemanını da içerir, dol
 Teoremin diliyle, $\mathbb{F}_2$ üzerinde $x^2 - 1 = (x + 1)^2$ ve $\mathbb{F}_2[C_2] \cong \mathbb{F}_2[x]/((x + 1)^2)$ olur. $g$'nin $1, g$ tabanındaki etkisi $\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ matrisidir ve tek değişmez doğru $1 + g$ ile gerilir (@fig:ssm-not-semisimple). Bu matris, $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ Jordan bloğuna benzerdir, çünkü $g$, $(g - 1)^2 = 0$ ve $g \neq 1$ olacak biçimde etki eder.
 
 ::: figure fig:ssm-not-semisimple {fig=a6-ssm-not-semisimple width=0.8}
-Solda: $\mathbb{F}_2[C_2]$'nin dört elemanı. $g$ ile çarpma $1$ ile $g$'yi değiştirir, $0$ ve $1 + g$'yi sabit bırakır. Sağda: üç alt modül, bir zincir. Ortadaki $L = \{0, 1 + g\}$ basittir ve tümleyeni yoktur.
+Solda: $\mathbb{F}_2[C_2]$'nin dört elemanı. $g$ ile çarpma $1$ ile $g$'nin yerini değiştirir, $0$ ve $1 + g$'yi sabit bırakır. Sağda: üç alt modül, bir zincir. Ortadaki $L = \{0, 1 + g\}$ basittir ve tümleyeni yoktur.
 :::
 
 Her sonlu $G$ grubu için Maschke teoremi, $\operatorname{char} k$ sayısı $|G|$'yi bölmediğinde $k[G]$'nin yarı basit olduğunu söyler [@maschke1899]. @thm:ssm-cyclic-group teoreminin 1. maddesi, bunun devirli grup için hâlidir ve karşıtını da içerir. A8 teoremi her sonlu grup için ispatlar ve @exr:ssm-maschke1899 ana adımı verir.

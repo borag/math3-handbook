@@ -17,16 +17,16 @@ Bir **sadak** (quiver) $Q$ yönlü bir çizgedir: sonlu bir köşe kümesi, sonl
 - Kronecker sadağı: iki köşe ve $1 \to 2$ yönünde iki ok.
 
 ::: definition def:lmod-quiver-representation (Sadak temsili)
-$Q$ bir sadak ve $k$ bir cisim olsun. $Q$ sadağının $k$ üzerinde bir **sadak temsili** (representation of a quiver), her $i$ köşesi için bir $V_i$ vektör uzayı ve her $a$ oku için bir $V_a : V_{s(a)} \to V_{t(a)}$ doğrusal dönüşümü seçmektir. Temsiller arasında bir $f : V \to W$ morfizması, her $a$ oku için $f_{t(a)} V_a = W_a f_{s(a)}$ olacak şekilde $f_i : V_i \to W_i$ doğrusal dönüşümlerinin seçilmesidir. $V$'nin boyut vektörü $\dim V_i$ sayılarını sıralar.
+$Q$ bir sadak ve $k$ bir cisim olsun. $Q$ sadağının $k$ üzerinde bir **sadak temsili** (representation of a quiver), her $i$ köşesi için bir $V_i$ vektör uzayı ve her $a$ oku için bir $V_a : V_{s(a)} \to V_{t(a)}$ doğrusal dönüşümü seçmektir. Temsiller arasında bir $f : V \to W$ morfizması, her $a$ oku için $f_{t(a)} V_a = W_a f_{s(a)}$ olacak şekilde $f_i : V_i \to W_i$ doğrusal dönüşümlerinin seçilmesidir. $V$'nin boyut vektörü $\dim V_i$ sayılarını listeler.
 :::
 
-Bütün $V_i$ uzayları sonlu boyutluysa temsil, her ok için uygun boyutlarda bir matris içeren bir listedir. Döngü sadağının bir temsili, tek bir $A : V \to V$ matrisi olan bir $V$ uzayıdır, yani bir $k[x]$-modülüdür. Bir morfizma, $fA = Bf$ koşulunu sağlayan bir $f$ matrisidir, yani $k[x]$-modüllerinin bir homomorfizmasıdır. Kronecker sadağının bir temsili, hiçbir koşul olmayan bir $A, B : V_1 \to V_2$ matris çiftidir.
+Bütün $V_i$ uzayları sonlu boyutluysa temsil, her ok için uygun boyutlarda bir matris içeren bir listedir. Döngü sadağının bir temsili, tek bir $A : V \to V$ matrisi olan bir $V$ uzayıdır, yani bir $k[x]$-modülüdür. Bir morfizma, $fA = Bf$ koşulunu sağlayan bir $f$ matrisidir, yani $k[x]$-modüllerinin bir homomorfizmasıdır. Kronecker sadağının bir temsili, hiçbir koşula bağlı olmayan bir $A, B : V_1 \to V_2$ matris çiftidir.
 
 Direkt toplamlar köşe köşe oluşturulur: $(V \oplus W)_i = V_i \oplus W_i$ ve oklar üzerinde blok köşegen matrisler alınır. Bir temsil sıfır değilse ve sıfırdan farklı iki temsilin direkt toplamı değilse ayrışmazdır.
 
 ## Tek oklu sadak
 
-$A_2$ sadağının temsilleri $A : V_1 \to V_2$ matrisleridir. Burada hepsini sıralayabiliriz (@fig:lmod-quiver).
+$A_2$ sadağının temsilleri $A : V_1 \to V_2$ matrisleridir. Burada hepsini listeleyebiliriz (@fig:lmod-quiver).
 
 ::: proposition prop:lmod-two-vertex (Tek okun temsilleri)
 $A_2$ sadağının sonlu boyutlu her $A : V_1 \to V_2$ temsili, üç ayrışmaz temsilin kopyalarının direkt toplamıdır:
@@ -57,9 +57,9 @@ $Q$ içinde bir yol, $t(a_j) = s(a_{j+1})$ koşulunu sağlayan $a_1, \dots, a_m$
 :::
 
 ::: example ex:lmod-path-algebras (Üç yol cebiri)
-1. $A_2$ için yollar $e_1$, $e_2$ ve $a$'dır. Çarpımlar $e_i^2 = e_i$, $e_1e_2 = e_2e_1 = 0$, $ae_1 = e_2a = a$ olur ve diğer bütün çarpımlar $0$'dır. $e_1 \mapsto E_{11}$, $e_2 \mapsto E_{22}$ ve $a \mapsto E_{21}$ dönüşümü, $kA_2$ ile $2 \times 2$ alt üçgen matrisler arasında, yani $T_2(k)$ halkasının bir kopyasıyla bir izomorfizma verir.
+1. $A_2$ için yollar $e_1$, $e_2$ ve $a$'dır. Çarpımlar $e_i^2 = e_i$, $e_1e_2 = e_2e_1 = 0$, $ae_1 = e_2a = a$ olur ve diğer bütün çarpımlar $0$'dır. $e_1 \mapsto E_{11}$, $e_2 \mapsto E_{22}$ ve $a \mapsto E_{21}$ dönüşümü, $kA_2$ ile, $T_2(k)$ halkasının bir kopyası olan $2 \times 2$ alt üçgen matrisler halkası arasında bir izomorfizma verir.
 2. Döngü sadağı için yollar $e, x, x^2, \dots$ olur ve $kQ = k[x]$'tir.
-3. Bir köşesi ve $x$, $y$ adlı iki döngüsü olan sadak için yollar $x$ ve $y$ harfleriyle yazılan kelimelerdir ve $kQ$, $k\langle x, y\rangle$ serbest cebiridir. Modülleri, birbiriyle değişmesi gerekmeyen iki matrisi olan vektör uzaylarıdır. @sec:lmod-concrete içindeki $k[x, y]$-modülleri, bu cebirin $xy - yx$ ile üretilen iki yanlı ideale göre bölüm halkası üzerindeki modüllerdir.
+3. Bir köşesi ve $x$, $y$ adlı iki döngüsü olan sadak için yollar $x$ ve $y$ harfleriyle yazılan kelimelerdir ve $kQ$, $k\langle x, y\rangle$ serbest cebiridir. Modülleri, birbiriyle değişmeli olmak zorunda olmayan iki matrisi olan vektör uzaylarıdır. @sec:lmod-concrete içindeki $k[x, y]$-modülleri, bu cebirin $xy - yx$ ile üretilen iki yanlı ideale göre bölüm halkası üzerindeki modüllerdir.
 :::
 
 ::: proposition prop:lmod-quiver-modules (Temsiller modüllerdir)
@@ -67,10 +67,10 @@ $Q$'nun temsilleri ile sol $kQ$-modülleri aynı veridir. Bir $V$ temsiline, $e_
 :::
 
 ::: proof
-$e_i$ elemanları, $i \neq j$ için $e_ie_j = 0$ koşulunu sağlayan ve toplamı $1$ olan idempotentlerdir. Bu yüzden her $M$ modülü için, @thm:lmod-summands-idempotents içindeki akıl yürütme $n$ kez uygulanarak $M = \bigoplus e_iM$ olur. $a = e_{t(a)}ae_{s(a)}$ olduğundan $a$ oku $e_{s(a)}M$ uzayını $e_{t(a)}M$ içine gönderir ve diğer $e_jM$ uzaylarını sıfırlar. Böylece bir modül bir temsil verir ve her yolun etkisi okların etkileriyle belirlendiğinden iki yapı birbirinin tersidir. Bir $f : M \to N$ doğrusal dönüşümü bütün $e_i$ ile ancak ve ancak $f_i : e_iM \to e_iN$ dönüşümlerinin bir listesi ise değişir ve bir $a$ oku ile ancak ve ancak $f_{t(a)}V_a = W_af_{s(a)}$ ise değişir.
+$e_i$ elemanları, $i \neq j$ için $e_ie_j = 0$ koşulunu sağlayan ve toplamı $1$ olan idempotentlerdir. Bu yüzden her $M$ modülü için, @thm:lmod-summands-idempotents içindeki akıl yürütme $n$ kez uygulanarak $M = \bigoplus e_iM$ olur. $a = e_{t(a)}ae_{s(a)}$ olduğundan $a$ oku $e_{s(a)}M$ uzayını $e_{t(a)}M$ içine gönderir ve diğer $e_jM$ uzaylarını sıfırlar. Böylece bir modül bir temsil verir ve her yolun etkisi okların etkileriyle belirlendiğinden iki kurulum birbirinin tersidir. Bir $f : M \to N$ doğrusal dönüşümü bütün $e_i$ ile ancak ve ancak $f_i : e_iM \to e_iN$ dönüşümlerinin bir listesi ise değişmelidir ve bir $a$ oku ile ancak ve ancak $f_{t(a)}V_a = W_af_{s(a)}$ ise değişmelidir.
 :::
 
-Demek ki üçgen $T_2(k)$ halkası üzerindeki modüllerin incelenmesi, iki uzay arasındaki tek bir matrisin incelenmesidir. @prop:lmod-two-vertex, onun sonlu boyutlu bütün modüllerini sıralar. Sadak temsilleri, modülleri çizilebilen birçok halka verir ve kitap boyunca örnek olarak kullanılacaktır: Bölüm 3'te projektif modüller, Bölüm 9'da uzunluk ve Bölüm 12'de radikal.
+Demek ki üçgen $T_2(k)$ halkası üzerindeki modüllerin incelenmesi, iki uzay arasındaki tek bir matrisin incelenmesidir. @prop:lmod-two-vertex, onun sonlu boyutlu bütün modüllerini listeler. Sadak temsilleri, modülleri çizilebilen birçok halka verir ve kitap boyunca örnek olarak kullanılacaktır: Bölüm 3'te projektif modüller, Bölüm 9'da uzunluk ve Bölüm 12'de radikal.
 
 ::: check chk:lmod-quivers
 1. $A_2$ sadağının $\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix} : k^2 \to k^2$ temsilini ayrışmazlara ayırın.

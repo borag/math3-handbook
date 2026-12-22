@@ -40,7 +40,7 @@ $i, j \leq 4$ için $x^iy^j$ tek terimlileri nokta olarak. $(x, y)$ ideali $1$ d
 
 $\mathbb{Z}$ üzerinde ikinci varsayım önemlidir. Rasyonel sayıların burulması yoktur ve serbest değildirler (@prop:modh-q-not-free). Yukarıdaki madde 2'nin akıl yürütmesi daha fazlasını gösterir: $\mathbb{Q} = N_1 \oplus N_2$ ve sıfırdan farklı $a = p/q \in N_1$, $b = r/s \in N_2$ ise $qr \cdot a = pr = ps \cdot b$, $N_1 \cap N_2$ içinde sıfırdan farklı bir elemandır. Yani $\mathbb{Q}$ ayrışmazdır ve devirli değildir, dolayısıyla devirli grupların direkt toplamı değildir.
 
-$\mathbb{Z}$'nin sayılabilir sonsuz kopyasının çarpımı olan $\mathbb{Z}^{\mathbb{N}}$, terim terim toplamla birlikte bütün tam sayı dizilerinin grubudur. Burulması yoktur ve sonlu sayıda terimi sıfırdan farklı olan dizilerin direkt toplamı $\mathbb{Z}^{(\mathbb{N})}$'yi içerir. Bu toplam $e_0, e_1, e_2, \dots$ tabanıyla serbesttir. Çarpımın kendisi serbest değildir. Bunu ispatsız veriyoruz.
+$\mathbb{Z}$'nin sayılabilir sonsuz kopyasının çarpımı olan $\mathbb{Z}^{\mathbb{N}}$, terim terim toplamla birlikte bütün tam sayı dizilerinin grubudur. Burulması yoktur ve yalnızca sonlu sayıda terimi sıfırdan farklı olan dizilerden oluşan $\mathbb{Z}^{(\mathbb{N})}$ direkt toplamını içerir. Bu toplam $e_0, e_1, e_2, \dots$ tabanıyla serbesttir. Çarpımın kendisi serbest değildir. Bunu ispatsız veriyoruz.
 
 ::: theorem thm:pidm-baer-specker (Baer ve Specker)
 1. $\mathbb{Z}^{\mathbb{N}}$ grubu serbest bir değişmeli grup değildir [@baer1937].

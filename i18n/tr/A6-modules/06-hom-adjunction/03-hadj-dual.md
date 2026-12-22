@@ -11,7 +11,7 @@ reviewed_by: ""
 Bu kısımda $R$ değişmeli bir halkadır. A2'de bir vektör uzayının dual uzayı $V^* = \operatorname{Hom}(V, F)$ incelendi (@def:dual-space). Aynı tanım her değişmeli halka üzerinde geçerlidir, ama dual, modülün büyük bir kısmını kaybedebilir.
 
 ::: definition def:hadj-dual-module (Dual modül)
-$M$, değişmeli bir $R$ halkası üzerinde bir modül olsun. $M$'nin $M^* = \operatorname{Hom}_R(M, R)$ modülüne **dual modül** (dual module) denir. Bir $f: M \to N$ homomorfizması için dual dönüşüm $f^*: N^* \to M^*$, $\varphi \mapsto \varphi f$ dönüşümüdür.
+$M$, değişmeli bir $R$ halkası üzerinde bir modül olsun. $M^* = \operatorname{Hom}_R(M, R)$ modülüne, $M$ için **dual modül** (dual module) denir. Bir $f: M \to N$ homomorfizması için dual dönüşüm $f^*: N^* \to M^*$, $\varphi \mapsto \varphi f$ dönüşümüdür.
 :::
 
 Bir cisim üzerinde $M^*$ dual uzaydır ve $f^*$, A2'deki dual dönüşümdür (@def:dual-map).

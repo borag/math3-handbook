@@ -70,7 +70,7 @@ olsun. İkisinin de karesi $2$'dir, bu yüzden $\sqrt 2 \mapsto A$ ve $\sqrt 2 \
 :::
 
 ::: exercise exr:csa-count-zeros {level=3}
-$p$ bir tek asal olsun. $x^2 + y^2 + 1 = 0$ denkleminin $\mathbb{F}_p^2$ içinde $p \equiv 1 \pmod 4$ ise $p - 1$, $p \equiv 3 \pmod 4$ ise $p + 1$ çözümü olduğunu gösterin. (İpucu: birinci durumda $-1 = s^2$ olur ve $x^2 + y^2 = (x + sy)(x - sy)$ yazılır. İkinci durumda bir çözüm alın ve ondan geçen doğruları çizin.)
+$p$, tek sayı olan bir asal olsun. $x^2 + y^2 + 1 = 0$ denkleminin $\mathbb{F}_p^2$ içinde $p \equiv 1 \pmod 4$ ise $p - 1$, $p \equiv 3 \pmod 4$ ise $p + 1$ çözümü olduğunu gösterin. (İpucu: birinci durumda $-1 = s^2$ olur ve $x^2 + y^2 = (x + sy)(x - sy)$ yazılır. İkinci durumda bir çözüm alın ve ondan geçen doğruları çizin.)
 :::
 
 ::: exercise exr:csa-degree-two {level=3}
@@ -81,7 +81,7 @@ $k$ içinde $1 + 1 \neq 0$ olsun ve $A$, $k$ üzerinde boyutu $4$ olan bir merke
 $A = (a, b)_k$ cebirinin tabanı $1, i, j, ij$ olsun; $A' = (a, b')_k$ cebirinin tabanı da $1, i', j', i'j'$ olsun.
 
 1. $i \otimes 1$ ve $j \otimes j'$ elemanlarının $A \otimes A'$ içinde $B \cong (a, bb')_k$ alt cebirini ürettiğini gösterin.
-2. $1 \otimes j'$ ve $i \otimes i'$ elemanlarının, $B$ ile değişen bir $B' \cong M_2(k)$ alt cebirini ürettiğini gösterin.
+2. $1 \otimes j'$ ve $i \otimes i'$ elemanlarının, $B$ ile değişmeli olan bir $B' \cong M_2(k)$ alt cebirini ürettiğini gösterin.
 3. $A \otimes A' \cong (a, bb')_k \otimes M_2(k)$ olduğunu, dolayısıyla $\operatorname{Br}(k)$ içinde $[(a, b)_k][(a, b')_k] = [(a, bb')_k]$ olduğunu sonuç olarak çıkarın.
 :::
 
@@ -101,11 +101,11 @@ $D$ bir bölme halkası olsun ve $K \subseteq D$, $D$'nin her $u$ tersinir elema
 :::
 
 ::: exercise exr:csa-compute-split {level=2 compute=true}
-$p < 50$ olan her tek asal için, $x^2 + y^2 + 1$ polinomunun $\mathbb{F}_p^2$ içindeki sıfırlarından en küçük $x$ değerine sahip olanı, bu $x$ için de en küçük $y$ değerine sahip olanı bulun. @eq:csa-fp-matrices içindeki $J$ matrisini yazın ve `examples/A6/quaternion` içindeki `Split` gibi bir programla $i \mapsto I$, $j \mapsto J$ dönüşümünün çarpımsal olduğunu kontrol edin. Hangi $p$ için $x = 0$ olur ve neden?
+$p < 50$ koşulunu sağlayan, tek sayı olan her asal için, $x^2 + y^2 + 1$ polinomunun $\mathbb{F}_p^2$ içindeki sıfırlarından en küçük $x$ değerine sahip olanı, bu $x$ için de en küçük $y$ değerine sahip olanı bulun. @eq:csa-fp-matrices içindeki $J$ matrisini yazın ve `examples/A6/quaternion` içindeki `Split` gibi bir programla $i \mapsto I$, $j \mapsto J$ dönüşümünün çarpımsal olduğunu kontrol edin. Hangi $p$ için $x = 0$ olur ve neden?
 :::
 
 ::: exercise exr:csa-lean {level=2 lean=true}
-Mathlib içinde `littleWedderburn` örneği, sonlu bir bölme halkasını bir cisim yapar. Sonlu bir bölme halkasının herhangi iki elemanının birbiriyle değiştiğini gösterin.
+Mathlib içinde `littleWedderburn` örneği, sonlu bir bölme halkasını bir cisim yapar. Sonlu bir bölme halkasının herhangi iki elemanının birbiriyle değişmeli olduğunu gösterin.
 
 ```lean
 example (D : Type*) [DivisionRing D] [Finite D] (a b : D) : a * b = b * a := by

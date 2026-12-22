@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:jrad-examples
 1. Maksimal idealler $(3)$ ve $(5)$'tir, bu yüzden $J = (15)$. O zaman $15^2 = 225 = 5 \cdot 45$, yani $J^2 = 0$ ve $m = 2$.
-2. $J$, kesin üst üçgensel matrislerdir ve boyutu $3$'tür. $J^2 = kE_{13}$ ise boyutu $1$'dir.
+2. $J$, kesin üst üçgen matrislerdir ve boyutu $3$'tür. $J^2 = kE_{13}$'ün boyutu ise $1$'dir.
 3. Burada $10 = 5 \cdot 2$, bu yüzden $q = 5$, $m = 2$ ve $J = (g^2 - 1)$. @prop:jrad-group-algebra gereğince her biri $2$ boyutlu beş katman $J^i/J^{i+1}$ vardır ve $\dim J = 8$.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 1. $x^2 = 3E_{13}$ ve $x^3 = 0$, bu yüzden
 $$ (1 - x)^{-1} = 1 + x + x^2 = \begin{bmatrix} 1 & 1 & 5 \\ 0 & 1 & 3 \\ 0 & 0 & 1 \end{bmatrix} . $$
 $(1 - x)(1 + x + x^2)$'nin ilk satırı $(1, 1 - 1, 5 - 3 - 2) = (1, 0, 0)$, ikincisi $(0, 1, 3 - 3) = (0, 1, 0)$, üçüncüsü $(0, 0, 1)$'dir.
-2. $u + x = u(1 + u^{-1}x)$. $u^{-1}$ ile $x$ değiştiği için büyük $m$ değerlerinde $(u^{-1}x)^m = u^{-m}x^m = 0$ olur. @prop:jrad-unit-criterion gereğince $1 + u^{-1}x$ tersinirdir, $u + x$ de öyle.
+2. $u + x = u(1 + u^{-1}x)$. $u^{-1}$ ile $x$ birbiriyle değişmeli olduğu için büyük $m$ değerlerinde $(u^{-1}x)^m = u^{-m}x^m = 0$ olur. @prop:jrad-unit-criterion gereğince $1 + u^{-1}x$ tersinirdir, $u + x$ de öyle.
 3. $u + x = \begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$'in determinantı $0$'dır. Burada $ux = -E_{22}$ ve $xu = -E_{11}$, bu yüzden $u$ ile $x$ değişmeli değildir.
 :::
 
@@ -78,14 +78,14 @@ $\mathbb{Q}[x]$ için: $f \in J$ ise, @thm:jrad-characterizations içindeki 4. k
 :::
 
 ::: solution exr:jrad-semilocal-fractions
-1. $a/b$ ancak ve ancak $\gcd(a, 6) = 1$ ise tersinirdir. Yani tersinir olmayanlar $2R \cup 3R$'dir. $I$, $a \in I \setminus 2R$ ve $a' \in I \setminus 3R$ olacak şekilde bir ideal olsun. $I$ öz ise $a \in 3R$ ve $a' \in 2R$ olur. Paydalar ortak bir tek sayı yapılınca $a + a'$'nın payı $6$ ile aralarında asal olur, bu yüzden $a + a' \in I$ tersinirdir. Demek ki öz bir ideal $2R$ ya da $3R$ içinde yer alır. $R/2R \cong \mathbb{Z}/2$ ve $R/3R \cong \mathbb{Z}/3$ olduğundan bunlar maksimaldir. Dolayısıyla $J(R) = 2R \cap 3R = 6R$. $b$, $6$ modülünde tersinir olduğundan $\mathbb{Z} \to R/6R$ dönüşümü örtendir ve çekirdeği $6\mathbb{Z}$'dir, bu yüzden $R/J(R) \cong \mathbb{Z}/6$.
+1. $a/b$ ancak ve ancak $\gcd(a, 6) = 1$ ise tersinirdir. Yani tersinir olmayanlar $2R \cup 3R$'dir. $I$, $a \in I \setminus 2R$ ve $a' \in I \setminus 3R$ olacak şekilde bir ideal olsun. $I$ has ise $a \in 3R$ ve $a' \in 2R$ olur. Kesirler, tek sayı olan ortak bir paydayla yazılınca $a + a'$'nın payı $6$ ile aralarında asal olur, bu yüzden $a + a' \in I$ tersinirdir. Demek ki has bir ideal $2R$ ya da $3R$ içinde yer alır. $R/2R \cong \mathbb{Z}/2$ ve $R/3R \cong \mathbb{Z}/3$ olduğundan bunlar maksimaldir. Dolayısıyla $J(R) = 2R \cap 3R = 6R$. $b$, $6$ modülünde tersinir olduğundan $\mathbb{Z} \to R/6R$ dönüşümü örtendir ve çekirdeği $6\mathbb{Z}$'dir, bu yüzden $R/J(R) \cong \mathbb{Z}/6$.
 2. $2$ ve $3$ tersinir değildir, ama $2 + 3 = 5$ tersinirdir. Yani tersinir olmayanlar bir ideal oluşturmaz. $J(\mathbb{Z}) = 0$, oysa $J(R) \cap \mathbb{Z} = 6\mathbb{Z}$; bu yüzden bir alt halkanın radikali $J(R) \cap \mathbb{Z}$ olmak zorunda değildir.
 :::
 
 ::: solution exr:jrad-kxy
-1. $\mathfrak{m}/\mathfrak{m}^2$'nin $k$ üzerinde $x$, $y$ tabanı vardır, bu yüzden @prop:jrad-minimal-generators gereğince her minimal üreteç kümesi $2$ elemanlıdır. Bir esas idealin tek üreteci olurdu.
+1. $\mathfrak{m}/\mathfrak{m}^2$'nin $k$ üzerinde $x$, $y$ tabanı vardır, bu yüzden @prop:jrad-minimal-generators gereğince her minimal üreteç kümesi $2$ elemanlıdır. Bir esas ideal tek bir elemanla üretilirdi.
 2. $\mathfrak{m}^2$ modülünde $x + y^2 \equiv x$ ve $y + x^3 \equiv y$, bu yüzden görüntüleri bir taban oluşturur. @cor:jrad-lift-generators gereğince $\mathfrak{m}$'yi üretirler.
-3. Minimal değildir, çünkü $x$ ve $y$ zaten üretir. $x$, $y$, $x + y$ içinden her ikisinin $\mathfrak{m}/\mathfrak{m}^2$ içindeki görüntüleri bağımsızdır, bu yüzden iki elemanlı üç alt kümenin hepsi $\mathfrak{m}$'yi üretir.
+3. Minimal değildir, çünkü $x$ ve $y$ zaten üretir. $x$, $y$, $x + y$ içinden herhangi ikisinin $\mathfrak{m}/\mathfrak{m}^2$ içindeki görüntüleri bağımsızdır, bu yüzden iki elemanlı üç alt kümenin hepsi $\mathfrak{m}$'yi üretir.
 :::
 
 ::: solution exr:jrad-nakayama-fails
@@ -115,7 +115,7 @@ $\mathbb{Q}[x]$ için: $f \in J$ ise, @thm:jrad-characterizations içindeki 4. k
 :::
 
 ::: solution exr:jrad-triangular-ring
-1. $I$ sözü edilen küme olsun ve $\pi : T_2(R) \to R \times R$ köşegene giden halka dönüşümü olsun. O zaman $I = \pi^{-1}(J(R) \times J(R))$ bir idealdir. $X \in I$ için $1 - X$, köşegeni tersinir $u$, $v$ olan bir üst üçgensel matristir, bu yüzden tersinirdir; tersi, $w$ matrisin köşe elemanı olmak üzere $\begin{bmatrix} u^{-1} & -u^{-1}wv^{-1} \\ 0 & v^{-1} \end{bmatrix}$'dir. $I$ bir ideal olduğundan her $Y$ için $YX \in I$, bu yüzden $1 - YX$ tersinirdir. Dolayısıyla @thm:jrad-characterizations içindeki 4. koşul gereğince $I \subseteq J(T_2(R))$. Tersine, $\pi$ örten olduğundan $J(T_2(R))$'yi @prop:jrad-quotient ve @exr:jrad-product gereğince $J(R \times R) = J(R) \times J(R)$ içine götürür.
+1. $I$ sözü edilen küme olsun ve $\pi : T_2(R) \to R \times R$ köşegene giden halka dönüşümü olsun. O zaman $I = \pi^{-1}(J(R) \times J(R))$ bir idealdir. $X \in I$ için $1 - X$, köşegeni tersinir $u$, $v$ olan bir üst üçgen matristir, bu yüzden tersinirdir; tersi, $w$ bu matrisin köşe elemanı olmak üzere $\begin{bmatrix} u^{-1} & -u^{-1}wv^{-1} \\ 0 & v^{-1} \end{bmatrix}$'dir. $I$ bir ideal olduğundan her $Y$ için $YX \in I$, bu yüzden $1 - YX$ tersinirdir. Dolayısıyla @thm:jrad-characterizations içindeki 4. koşul gereğince $I \subseteq J(T_2(R))$. Tersine, $\pi$ örten olduğundan $J(T_2(R))$'yi @prop:jrad-quotient ve @exr:jrad-product gereğince $J(R \times R) = J(R) \times J(R)$ içine götürür.
 2. $J(\mathbb{Z}) = 0$ olduğundan $J(T_2(\mathbb{Z})) = \mathbb{Z}E_{12}$. $J(T_2(\mathbb{Z}/4))$, köşegeni $2\mathbb{Z}/4$ içinde olan matrislerin kümesidir. $\begin{bmatrix} 2a & b \\ 0 & 2c \end{bmatrix}$ ile $\begin{bmatrix} 2a' & b' \\ 0 & 2c' \end{bmatrix}$'nün çarpımı $2(ab' + bc')E_{12}$'dir, bu yüzden $J^2 = (2\mathbb{Z}/4)E_{12} \neq 0$. O zaman $J^3 = J^2 J = 0$ ve $m = 3$.
 :::
 

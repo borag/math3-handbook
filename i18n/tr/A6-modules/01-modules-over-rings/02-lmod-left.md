@@ -21,7 +21,7 @@ $R$ bir halka olsun. $R$ üzerinde bir **sol modül** (left module), yani bir so
 
 Aksiyomlar, kelimesi kelimesine A4, @def:modh-module içindekilerdir. Yeni olan, $rs$ ile $sr$'nin farklı olabilmesidir ve 3. aksiyom sırayı belirler: $rs$ ile etki etmek için önce $s$ ile, sonra $r$ ile etki edin. İşaret kuralları aynı ispatla geçerlidir (A4, @prop:modh-signs). Halkanın bir ada ihtiyacı olduğunda ${}_R M$ yazarız. Aksini söylemedikçe bu kitapta “modül” sol modül demektir.
 
-[[submodule|Alt modüller]], [[quotient-module|bölüm modülleri]] ve [[module-homomorphism|homomorfizmalar]] A4'teki gibi tanımlanır ve @sec:lmod-carry-over nelerin aktarıldığını kontrol eder. Bir $R$ halkası, soldan çarpmayla kendi üzerinde bir sol modüldür ve alt modülleri sol idealleridir. Sol ideal, her $r \in R$ için $rI \subseteq I$ olan $I$ alt gruplarıdır.
+[[submodule|Alt modüller]], [[quotient-module|bölüm modülleri]] ve [[module-homomorphism|homomorfizmalar]] A4'teki gibi tanımlanır ve @sec:lmod-carry-over nelerin aktarıldığını kontrol eder. Bir $R$ halkası, soldan çarpmayla kendi üzerinde bir sol modüldür ve alt modülleri sol idealleridir. Sol idealler, her $r \in R$ için $rI \subseteq I$ olan $I$ alt gruplarıdır.
 
 ## Sütunlara etki eden matrisler
 
@@ -38,7 +38,7 @@ $M_n(k)$ halkası da kendi üzerinde bir sol modüldür. Sütunları tek tek dav
 Sonlu bir grup, düzgün bir çokgenin dönmelerinin düzlemde etki etmesi gibi, vektör uzaylarına matrislerle etki eder. Tek bir halka bütün bu etkileri tutar.
 
 ::: definition def:lmod-group-algebra (Grup cebiri)
-$G$ sonlu bir grup ve $k$ bir cisim olsun. **Grup cebiri** (group algebra) $k[G]$, tabanı $G$ olan $k$ üzerindeki vektör uzayıdır. Elemanları, $a_g \in k$ olmak üzere $\sum_{g \in G} a_g g$ biçimindeki formal toplamlardır. Çarpımı, $G$'nin çarpımını dağılma özellikleriyle genişletir:
+$G$ sonlu bir grup ve $k$ bir cisim olsun. **Grup cebiri** (group algebra) $k[G]$, $k$ üzerinde, tabanı $G$ olan vektör uzayıdır. Elemanları, $a_g \in k$ olmak üzere $\sum_{g \in G} a_g g$ biçimindeki formal toplamlardır. Çarpımı, $G$'nin çarpımını dağılma özellikleriyle genişletir:
 $$ \Bigl(\sum_{g} a_g g\Bigr)\Bigl(\sum_{h} b_h h\Bigr) = \sum_{g, h} a_g b_h \, gh . $$
 :::
 
@@ -63,7 +63,7 @@ Bir $\rho: G \to \mathrm{GL}(V)$ homomorfizması, $G$'nin bir temsilidir. Bu, A8
 :::
 
 ::: figure fig:lmod-group-action {fig=a6-lmod-group-action width=0.9}
-Solda: $C_3$ grubu $\mathbb{R}^2$ üzerinde etki ediyor ve $g$ üreteci $2\pi/3$ kadar bir dönme. Bir vektör ve onun iki görüntüsü bir eşkenar üçgen oluşturur. Sağda: $g$'nin eksenleri bir devirle permüte ettiği $\mathbb{R}[C_3] = \mathbb{R}^3$ modülü. Bu modül, $g$'nin sabit bıraktığı $(1, 1, 1)$ doğrusuna ve $g$'nin sol paneldeki dönme olarak etki ettiği $x + y + z = 0$ düzlemine ayrışır.
+Solda: $C_3$ grubu $\mathbb{R}^2$ üzerinde etki ediyor ve $g$ üreteci $2\pi/3$ kadar bir dönme. Bir vektör ve onun iki görüntüsü bir eşkenar üçgen oluşturur. Sağda: $g$'nin eksenleri bir devirle permüte ettiği $\mathbb{R}[C_3] = \mathbb{R}^3$ modülü. Bu modül, $g$'nin sabit bıraktığı, $(1, 1, 1)$'den geçen doğruya ve $g$'nin sol paneldeki dönme olarak etki ettiği $x + y + z = 0$ düzlemine ayrışır.
 :::
 
 Karakteristik 2 ve 3'teki başarısızlıklar tesadüf değildir. A8, Maschke teoremini ispatlar: $k$'nin karakteristiği $|G|$'yi bölmediğinde bir $k[G]$-modülün her alt modülünün tümleyeni vardır. Bölüm 10 bunu ifade eder.
@@ -76,7 +76,7 @@ Son örnek, polinomlar üzerindeki bir operatörler halkasıdır. $k$ bir cisim 
 $$ \partial X - X \partial = 1 . $$ {#eq:lmod-weyl}
 
 ::: definition def:lmod-weyl-algebra (Weyl cebiri)
-**Weyl cebiri** (Weyl algebra) $A_1(k)$, $k$, $X$ ve $\partial$ tarafından üretilen $\operatorname{End}_k(k[x])$ alt halkasıdır. Elemanları, polinom katsayılı $\sum_{i} f_i(x) \partial^i$ diferansiyel operatörleridir ve $k[x]$ bir sol $A_1(k)$-modüldür.
+**Weyl cebiri** (Weyl algebra) $A_1(k)$, $\operatorname{End}_k(k[x])$ halkasının $k$, $X$ ve $\partial$ tarafından üretilen alt halkasıdır. Elemanları, polinom katsayılı $\sum_{i} f_i(x) \partial^i$ diferansiyel operatörleridir ve $k[x]$ bir sol $A_1(k)$-modüldür.
 :::
 
 Her $\partial$, @eq:lmod-weyl ile sağa taşındığında $X$ ve $\partial$'nin her çarpımı bu biçimi alır.

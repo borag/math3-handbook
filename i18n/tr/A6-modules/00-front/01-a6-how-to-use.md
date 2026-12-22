@@ -9,7 +9,7 @@ reviewed_by: ""
 Modül, skalerleri bir halkadan gelen bir vektör uzayıdır. $\mathbb{Z}$ halkasıyla bir modül değişmeli bir gruptur, $k[x]$ halkasıyla ise bir vektör uzayı ile bir doğrusal dönüşümden oluşur. A4 bu iki durumu, sonlu değişmeli grupları sınıflandırmak ve bir matrisi rasyonel biçimine ve Jordan biçimine getirmek için kullandı. Bu kitap halkayı herhangi bir halka olarak alır. Özellikle $M_n(k)$ matrisleri, $\mathbb{H}$ kuaterniyonları ya da sonlu bir grubun $k[G]$ grup cebiri gibi değişmeli olmayan halkalar da buna girer. Kitabın ana teoremi olan Artin-Wedderburn teoremi şunu söyler: bütün modülleri basit parçalara ayrılan bir halka, bölme halkaları üzerindeki matris halkalarının çarpımıdır. Örneğin $\mathbb{Q}[S_3] \cong \mathbb{Q} \times \mathbb{Q} \times M_2(\mathbb{Q})$ olur ve her sonlu $G$ grubu için $\mathbb{C}[G]$, $M_{n_i}(\mathbb{C})$ halkalarının çarpımıdır. Kitap bu yolda, cebirin geri kalanının her gün kullandığı araçları kurar: tam diziler, projektif, injektif ve düz modüller, tensör çarpımı ve Hom, bir de uzunluk. Kitap merkezî basit cebirlerle, Brauer grubuyla ve Morita denkliğiyle biter. @fig:a6-chapter-graph kitabın beş kesimini ve bunların birbirine nasıl bağlı olduğunu gösterir.
 
 ::: figure fig:a6-chapter-graph {fig=a6-front-chapter-graph width=0.95}
-Bu kitabın on dört bölümü, kısa başlıklarla, beş kesimde. Her kesim Kesim I'i kullanır, bu yüzden Kesim I ötekilerin altında bir şerit olarak çizilmiştir. Bir kesimden başka bir kesime giden ok, ikinci kesimin bir bölümünün birinci kesimin bir bölümünü kullandığını söyler. Bir kesim, kendisine bir ok yoluyla ulaşılan her kesimi de kullanır; bu yüzden Kesim V, Kesim IV üzerinden Kesim III'ü kullanır.
+Bu kitabın on dört bölümü, kısa başlıklarla, beş kesimde. Her kesim Kesim I'i kullanır, bu yüzden Kesim I ötekilerin altında bir şerit olarak çizilmiştir. Bir kesimden başka bir kesime giden ok, ikinci kesimin bir bölümünün birinci kesimin bir bölümünü kullandığını söyler. Bir kesim, oklardan oluşan bir yolla kendisine varılan her kesimi de kullanır; bu yüzden Kesim V, Kesim IV üzerinden Kesim III'ü kullanır.
 :::
 
 ## Neden okumalı
@@ -70,16 +70,16 @@ $M_n(R)$, $R$ üzerinde $n \times n$ matrislerin halkasıdır ve $T_n(k)$, $k$ �
 
 ## Beş kesim
 
-Kesim I, Bölüm 1 ile 4 arası, dili verir: herhangi bir halka üzerinde modüller, çift modüller ve endomorfizma halkaları, beş lemması ve yılan lemmasıyla tam diziler, serbest ve projektif modüller. Son bölümü, A4'ün yapı teoremini tam sayı doğrusal sistemlerinde, çizgelerin kritik gruplarında ve matrislerin normal biçimlerinde kullanır. Kesim II, Bölüm 5 ile 8 arası, konunun iki funktörünü, tensör çarpımını ve Hom'u kurar ve aralarındaki eşlenikliği ispatlar. Bu eşlenikliği injektif ve düz modüller için, yerelleştirme için ve tensör, simetrik, dış ve Clifford cebirleri için kullanır. Kesim III, Bölüm 9, modülleri uzunluklarıyla ölçer ve Jordan-Hölder ile Krull-Schmidt teoremlerini ispatlar. Kesim IV, Bölüm 10 ile 12 arası, yarı basit modülleri ve halkaları inceler, Artin-Wedderburn teoremini ispatlar ve yarı basit olmayan halkaları incelemek için Jacobson radikalini kullanır. Kesim V, Bölüm 13 ve 14, merkezî basit cebirleri, kuaterniyon cebirlerini ve Brauer grubunu inceler ve iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyen Morita denkliğiyle biter.
+Kesim I, Bölüm 1-4, dili verir: herhangi bir halka üzerinde modüller, çift modüller ve endomorfizma halkaları, beş lemması ve yılan lemmasıyla tam diziler, serbest ve projektif modüller. Son bölümü, A4'ün yapı teoremini tam sayı katsayılı doğrusal sistemlerde, çizgelerin kritik gruplarında ve matrislerin normal biçimlerinde kullanır. Kesim II, Bölüm 5-8, konunun iki funktörünü, tensör çarpımını ve Hom'u kurar ve aralarındaki eşlenikliği ispatlar. Bu eşlenikliği injektif ve düz modüller için, yerelleştirme için ve tensör, simetrik, dış ve Clifford cebirleri için kullanır. Kesim III, Bölüm 9, modülleri uzunluklarıyla ölçer ve Jordan-Hölder ile Krull-Schmidt teoremlerini ispatlar. Kesim IV, Bölüm 10-12, yarı basit modülleri ve halkaları inceler, Artin-Wedderburn teoremini ispatlar ve yarı basit olmayan halkaları incelemek için Jacobson radikalini kullanır. Kesim V, Bölüm 13 ve 14, merkezî basit cebirleri, kuaterniyon cebirlerini ve Brauer grubunu inceler ve iki halkanın ne zaman aynı modüllere sahip olduğunu söyleyen Morita denkliğiyle biter.
 
 ## Okuma yolları
 
 Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri sonraki kitaplardan bir gruba götürür.
 
-- Her okuyucu için çekirdek: Bölüm 1 ile 3 arası, 5 ve 6.
-- Sonlu grupların temsillerine giden yol (A8): Bölüm 1 ile 3 arası, 5, 6 ve 9 ile 13 arası.
-- Değişmeli cebire giden yol (A7): Bölüm 1 ile 7 arası ve 9, bir de radikal ve Nakayama lemması üzerine Kısım 12.1 ile 12.3 arası.
-- Homolojik cebire giden yol (A10): Bölüm 1 ile 3 arası ve 5 ile 7 arası.
+- Her okuyucu için çekirdek: Bölüm 1-3, 5 ve 6.
+- Sonlu grupların temsillerine giden yol (A8): Bölüm 1-3, 5, 6 ve 9-13.
+- Değişmeli cebire giden yol (A7): Bölüm 1-7 ve 9, bir de radikal ve Nakayama lemması üzerine Kısım 12.1-12.3.
+- Homolojik cebire giden yol (A10): Bölüm 1-3 ve 5-7.
 - Lie cebirlerine ve değişmeli olmayan halkalara giden yol (A9 ve A18): Bölüm 1, 2, 5, 8, 9 ve 10.
-- Hesaplama ve uygulamalar için yol: Bölüm 1 ile 5 arası.
-- Bir dönemlik bir ders: Bölüm 1 ile 3 arası, 5, 6 ve 9 ile 11 arası.
+- Hesaplama ve uygulamalar için yol: Bölüm 1-5.
+- Bir dönemlik bir ders: Bölüm 1-3, 5, 6 ve 9-11.

@@ -14,7 +14,7 @@ Bir modülden kendisine giden homomorfizmalar toplanabilir ve bileşkesi alınab
 $M$ bir sol $R$-modül olsun. $(\varphi + \psi)(m) = \varphi(m) + \psi(m)$ toplamı ve $\varphi\psi = \varphi \circ \psi$ çarpımıyla birlikte $\operatorname{Hom}_R(M, M)$ kümesine $M$'nin **endomorfizma halkası** (endomorphism ring) denir ve $\operatorname{End}_R(M)$ ile gösterilir.
 :::
 
-İki homomorfizmanın bileşkesi bir homomorfizmadır. Bileşke işlemi birleşmelidir ve toplam üzerine dağılır, bu yüzden $\operatorname{End}_R(M)$, birimi $\mathrm{id}_M$ olan bir halkadır. $M$ modülü, $\varphi \cdot m = \varphi(m)$ ile $\operatorname{End}_R(M)$ üzerinde bir sol modüldür. $\varphi(rm) = r\varphi(m)$ koşulu da iki etkinin birbiriyle değiştiğini söyler.
+İki homomorfizmanın bileşkesi bir homomorfizmadır. Bileşke işlemi birleşmelidir ve toplam üzerine dağılır, bu yüzden $\operatorname{End}_R(M)$, birimi $\mathrm{id}_M$ olan bir halkadır. $M$ modülü, $\varphi \cdot m = \varphi(m)$ ile $\operatorname{End}_R(M)$ üzerinde bir sol modüldür. $\varphi(rm) = r\varphi(m)$ koşulu da iki etkinin birbiriyle değişmeli olduğunu söyler.
 
 $R = k$ ve $M = k^n$ için $\operatorname{End}_k(k^n)$ halkası $M_n(k)$'dir. $R = k[x]$ ve $M$, bir $A$ matrisinin modülü ise bir endomorfizma, $XA = AX$ koşulunu sağlayan bir $X$ matrisidir. Dolayısıyla $\operatorname{End}_{k[x]}(M)$, $A$'nın komütantıdır. @sec:lmod-concrete içinde küçük $A$ matrisleri için komütantın boyutunu saydık. @alg:lmod-commutant ise herhangi bir matris listesinin komütantı için bir taban bulur.
 
@@ -62,7 +62,7 @@ Yukarıdaki paragraf dönüşümün örten olduğunu gösterir. $\rho_a(1) = a$ 
 :::
 
 ::: figure fig:lmod-endomorphism {fig=a6-lmod-endomorphism width=0.9}
-$R = \mathbb{Z}/6$ için ${}_R R$'nin endomorfizmaları, 6 noktalı saat üzerinde çizilmiştir. Solda: $r = 5$'in sol etkisi, $1$ ile $5$'i ve $2$ ile $4$'ü yer değiştirir. Sağda: bir endomorfizma, $1$'in görüntüsü $a$ ile belirlenir ve $a$ ile sağ çarpmadır. Oklar $\rho_2$'yi gösterir. Önce $\rho_a$, sonra $\rho_b$ yapmak, sağdan okunan $ab$ ile sağ çarpmadır. Bu da karşıt halkanın $b * a$ çarpımıdır.
+$R = \mathbb{Z}/6$ için ${}_R R$'nin endomorfizmaları, 6 noktalı saat üzerinde çizilmiştir. Solda: $r = 5$'in sol etkisi, $1$ ile $5$'in ve $2$ ile $4$'ün yerini değiştirir. Sağda: bir endomorfizma, $1$'in görüntüsü $a$ ile belirlenir ve $a$ ile sağ çarpmadır. Oklar $\rho_2$'yi gösterir. Önce $\rho_a$, sonra $\rho_b$ yapmak, sağdan okunan $ab$ ile sağ çarpmadır. Bu da karşıt halkanın $b * a$ çarpımıdır.
 :::
 
 Değişmeli bir halka için $R^{\mathrm{op}} = R$ olur ve teorem $\operatorname{End}_R(R) = R$ olduğunu söyler. A4 bunu @prop:modh-hom-from-r biçiminde kullandı. Aynı akıl yürütme bir serbest modüle uygulanınca matrisler çıkar.
@@ -86,7 +86,7 @@ $M$ bir sol $R$-modülü olsun.
 
 1. $e \in \operatorname{End}_R(M)$ idempotent ise $M = eM \oplus (1 - e)M$ olur ve $(1 - e)M = \ker e$'dir.
 2. $M = N \oplus K$ ise $K$ boyunca $N$ üzerine izdüşüm olan $e$, $\operatorname{End}_R(M)$ içinde $eM = N$ ve $\ker e = K$ olan bir idempotenttir.
-3. Bu iki yapı birbirinin tersidir. Yani $M = N \oplus K$ ayrışımları, $\operatorname{End}_R(M)$'nin idempotentleriyle birebir karşılık gelir.
+3. Bu iki kurulum birbirinin tersidir. Yani $M = N \oplus K$ ayrışımları, $\operatorname{End}_R(M)$'nin idempotentleriyle birebir karşılık gelir.
 :::
 
 ::: proof
@@ -110,7 +110,7 @@ Sıfır olmayan ve $0$ ile kendisi dışında direkt toplam terimi bulunmayan bi
 
 ## Komütant
 
-Endomorfizma halkası, $M$ üzerinde etki eden ikinci bir halka verir ve iki etki birbiriyle değişir. $k$ üzerinde $n \times n$ matrislerden oluşan bir $S$ kümesi için $S' = \{X : XA = AX \text{ şu değerlerin her biri için: } A \in S\}$ komütantı, $S$'nin $M_n(k)$ içindeki [[centralizer|merkezleyenidir]]. Bu, $k^n$'nin $S$ tarafından üretilen cebir üzerinde bir modül olarak endomorfizma halkasıdır. Yapıyı iki kez uygulamak $S$'yi içeren çift komütant $S''$'yi verir. Bölüm 13, $S$ birimi içeren ve $M_n(k)$ içinde basit bir alt cebir olduğunda $S'' = S$ olduğunu gösterir. @exr:lmod-double-commutant ise $S$'nin basit olmadığı bir durumu hesaplar.
+Endomorfizma halkası, $M$ üzerinde etki eden ikinci bir halka verir ve iki etki birbiriyle değişmelidir. $k$ üzerinde $n \times n$ matrislerden oluşan bir $S$ kümesi için $S' = \{X : XA = AX \text{ şu değerlerin her biri için: } A \in S\}$ komütantı, $S$'nin $M_n(k)$ içindeki [[centralizer|merkezleyenidir]]. Bu, $k^n$'nin $S$ tarafından üretilen cebir üzerinde bir modül olarak endomorfizma halkasıdır. Kurulumu iki kez uygulamak $S$'yi içeren çift komütant $S''$'yi verir. Bölüm 13, $S$ birimi içeren ve $M_n(k)$ içinde basit bir alt cebir olduğunda $S'' = S$ olduğunu gösterir. @exr:lmod-double-commutant ise $S$'nin basit olmadığı bir durumu hesaplar.
 
 ::: check chk:lmod-endomorphisms
 1. $\operatorname{End}_\mathbb{Z}(\mathbb{Z}/12)$ halkasını ve idempotentlerini bulun.

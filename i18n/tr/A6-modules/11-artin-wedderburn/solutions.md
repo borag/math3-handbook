@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:artw-commutative
 1. $\mathbb{Q}$ üzerinde $x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ ifadesi $\mathbb{Q} \times \mathbb{Q} \times \mathbb{Q}(i)$ verir. $\mathbb{C}$ üzerinde dört doğrusal çarpana ayrılır, bu da $\mathbb{C}^4$ verir.
 2. $x^2 + 1$ polinomu $\mathbb{F}_3$ üzerinde indirgenemez polinomdur, çünkü $-1$ mod $3$ için bir kare değildir, bu yüzden halka $\mathbb{F}_9$ cismidir. $\mathbb{F}_2$ üzerinde $x^2 + 1 = (x + 1)^2$, bu yüzden $x + 1$ sıfırdan farklı bir nilpotent elemandır ve halka yarı basit değildir.
-3. Ancak ve ancak $n$ kare çarpansız ise. O zaman $\mathbb{Z}/n$, $\mathbb{F}_p$ cisimlerinin çarpımıdır. $p^2 \mid n$ ise $n/p$ sıfırdan farklı bir nilpotent elemandır.
+3. Ancak ve ancak $n$ kareden arınmış ise. O zaman $\mathbb{Z}/n$, $\mathbb{F}_p$ cisimlerinin çarpımıdır. $p^2 \mid n$ ise $n/p$ sıfırdan farklı bir nilpotent elemandır.
 :::
 
 ## Alıştırmalar
@@ -71,7 +71,7 @@ $M_3(\mathbb{F}_5)$ ve $\mathbb{H}$ basit ve yarı basittir (@thm:artw-matrix-si
 
 ::: solution exr:artw-m2z-ideals
 1. $4, 6, 10$ sayılarının en büyük ortak böleni $2$'dir, bu yüzden @prop:artw-matrix-ideals, $M_2(2\mathbb{Z})$ sonucunu verir.
-2. $BA$ matrisinin satırları $A$'nın satırlarının tam sayı katsayılı birleşimleridir, bu yüzden $L$ bir sol idealdir. $A = \begin{bmatrix} 1 & 2 \\ 0 & 0 \end{bmatrix} \in L$ için $A E_{21} = \begin{bmatrix} 2 & 0 \\ 0 & 0 \end{bmatrix}$ matrisinin $(2, 0)$ satırı $\mathbb{Z}(1, 2)$ içinde değildir.
+2. $BA$ matrisinin satırları $A$'nın satırlarının tam sayı katsayılı bileşimleridir, bu yüzden $L$ bir sol idealdir. $A = \begin{bmatrix} 1 & 2 \\ 0 & 0 \end{bmatrix} \in L$ için $A E_{21} = \begin{bmatrix} 2 & 0 \\ 0 & 0 \end{bmatrix}$ matrisinin $(2, 0)$ satırı $\mathbb{Z}(1, 2)$ içinde değildir.
 3. Her elemanın mod $n$ indirgenmesi, çekirdeği $M_2(n\mathbb{Z})$ olan örten bir halka dönüşümü $M_2(\mathbb{Z}) \to M_2(\mathbb{Z}/n)$ verir. İdealleri $m \mid n$ için $M_2(m\mathbb{Z})/M_2(n\mathbb{Z})$'dir, bu yüzden basit olması ancak ve ancak $n$ asal ise mümkündür.
 :::
 
@@ -85,7 +85,7 @@ $\mathbb{R}[C_3] \cong \mathbb{R}[x]/(x^3 - 1)$ ve $x^3 - 1 = (x - 1)(x^2 + x + 
 :::
 
 ::: solution exr:artw-center-mnd
-$A$ merkezde olsun. Tüm $i, j$ için $A E_{ij} = E_{ij} A$ olduğundan, $A$'nın köşegen dışındaki elemanları $0$ ve köşegen elemanları eşittir, yani $A = cI$. $A (dI) = (dI) A$ eşitliğinden $c$, her $d \in D$ ile değişir. Tersine, böyle bir $cI$ merkezdedir. Cisimler için, bir $M_n(D) \cong M_m(D')$ izomorfizması merkez $D$'yi merkez $D'$'ye taşır, yani $D \cong D'$. Merkez üzerinde boyutları karşılaştırmak $n^2 = m^2$ verir.
+$A$ merkezde olsun. Tüm $i, j$ için $A E_{ij} = E_{ij} A$ olduğundan, $A$'nın köşegen dışındaki elemanları $0$ ve köşegen elemanları eşittir, yani $A = cI$. $A (dI) = (dI) A$ eşitliğinden $c$, her $d \in D$ ile değişmelidir. Tersine, böyle bir $cI$ merkezdedir. Cisimler için, bir $M_n(D) \cong M_m(D')$ izomorfizması merkez $D$'yi merkez $D'$'ye taşır, yani $D \cong D'$. Merkez üzerinde boyutları karşılaştırmak $n^2 = m^2$ verir.
 :::
 
 ::: solution exr:artw-q-c3c3
@@ -98,7 +98,7 @@ $A$ merkezde olsun. Tüm $i, j$ için $A E_{ij} = E_{ij} A$ olduğundan, $A$'nı
 :::
 
 ::: solution exr:artw-weyl-char-p
-Tümevarımla $\partial X^m - X^m \partial = m X^{m-1}$. $m = p$ için bu $0$'dır, bu yüzden $X^p$ hem $\partial$ hem $X$ ile değişir ve merkezdedir. $k[x]$ üzerinde $X^p$, $x^p$ ile çarpmadır ve bu $0$ değildir, yani $A$ içinde $X^p \neq 0$. $k[x]/(x^p)$ üzerinde operatörler tanımlıdır, çünkü $\frac{d}{dx}(x^p g) = x^p g'$, ve $X^p$ orada $0$ olarak etki eder. Böylece iki yanlı $A X^p$ ideali orada $0$ olarak etki eder, $1$ ise etmez. Dolayısıyla $A X^p \neq A$.
+Tümevarımla $\partial X^m - X^m \partial = m X^{m-1}$. $m = p$ için bu $0$'dır, bu yüzden $X^p$ hem $\partial$ hem $X$ ile değişmelidir ve merkezdedir. $k[x]$ üzerinde $X^p$, $x^p$ ile çarpmadır ve bu $0$ değildir, yani $A$ içinde $X^p \neq 0$. $k[x]/(x^p)$ üzerinde operatörler tanımlıdır, çünkü $\frac{d}{dx}(x^p g) = x^p g'$, ve $X^p$ orada $0$ olarak etki eder. Böylece iki yanlı $A X^p$ ideali orada $0$ olarak etki eder, $1$ ise etmez. Dolayısıyla $A X^p \neq A$.
 :::
 
 ::: solution exr:artw-central-idempotents
@@ -117,7 +117,7 @@ $gf$ ve $fg$'nin rankı $f$'nin rankını, toplamın rankı da rankların toplam
 ::: solution exr:artw-wedderburn1908
 1. $I^a = 0$ ve $J^b = 0$ olsun. $I \cup J$ içinden alınan $a + b - 1$ elemanın çarpımında en az $a$ çarpan $I$ içindedir ya da en az $b$ çarpan $J$ içindedir. $I$ ve $J$ iki yanlı olduğundan çarpım $I^a$ ya da $J^b$ içindedir, yani $(I + J)^{a + b - 1} = 0$. Boyutu en büyük olan nilpotent bir $N$ ideali bu durumda her nilpotent ideali içerir.
 2. $(I/N)^m = 0$ ise $I^m \subseteq N$ ve $N^t = 0$ için $I^{mt} = 0$, yani $I \subseteq N$. @thm:artw-no-nilpotent sonrasındaki açıklama gereğince, $A/N$'nin $0$'dan farklı nilpotent sol ideali yoktur. $A/N$ sonlu boyutlu olduğundan Artin halkasıdır ve @thm:artw-no-nilpotent uygulanır.
-3. $N = k E_{12}$, $N^2 = 0$ olan iki yanlı bir idealdir. Nilpotent bir idealin her elemanı nilpotenttir ve nilpotent bir üst üçgen matrisin köşegeni $0$'dır, yani $k E_{12}$ içindedir. Dolayısıyla $N$ en büyük nilpotent idealdir ve $A/N \cong k \times k$, yani köşegendir.
+3. $N = k E_{12}$, $N^2 = 0$ olan iki yanlı bir idealdir. Nilpotent bir idealin her elemanı nilpotenttir ve nilpotent bir üst üçgen matrisin köşegeni $0$'dır, yani $k E_{12}$ içindedir. Dolayısıyla $N$ en büyük nilpotent idealdir ve $A/N \cong k \times k$, yani köşegen matrisler halkasıdır.
 :::
 
 ::: solution exr:artw-artin1927

@@ -27,7 +27,7 @@ $\mathbb{Q}$ üzerinde $D = \operatorname{diag}(2, 3)$ ve $J = \begin{bmatrix} 2
 :::
 
 ::: figure fig:ssm-operators {fig=a6-ssm-operators width=0.95}
-Solda: $D = \operatorname{diag}(2, 3)$ birim karenin her noktasını bir dikdörtgenin noktasına taşır ve iki değişmez doğru, yani eksenler, vurgu renginde gösterilmiştir. Her biri ötekinin tümleyenidir. Sağda: $J$ Jordan bloğu kareye kayma uygular. Tek değişmez doğrusu birinci eksendir. $0$'dan geçen öteki doğrular yer değiştirir, bu yüzden birinci eksenin değişmez bir tümleyeni yoktur.
+Solda: $D = \operatorname{diag}(2, 3)$ birim karenin her noktasını bir dikdörtgenin noktasına taşır ve iki değişmez doğru, yani eksenler, vurgu renginde gösterilmiştir. Her biri ötekinin tümleyenidir. Sağda: $J$ Jordan bloğu kareye kayma uygular. Tek değişmez doğrusu birinci eksendir. $0$'dan geçen öteki doğrular yerinde kalmaz, bu yüzden birinci eksenin değişmez bir tümleyeni yoktur.
 :::
 
 ## Kesin aritmetikle bir test

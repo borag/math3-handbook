@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:flen-rings
-1. $a = c = 0$ ve $b \in B$ olan matrisler bir sağ ideal oluşturur, çünkü sağdaki çarpan $b$'yi $c' \in \mathbb{Z}$ ile çarpar. Yani $R'$ sağ Noether değildir. $\begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \mapsto \begin{bmatrix} c & b \\ 0 & a \end{bmatrix}$ dönüşümü çarpımların sırasını değiştirir ve $R'$ halkasını @prop:flen-left-not-right içindeki $R$ halkasının üzerine götürür. Dolayısıyla $R'$ halkasının sol idealleri $R$ halkasının sağ idealleridir ve $R'$ sol Noether'dir.
+1. $a = c = 0$ ve $b \in B$ olan matrisler bir sağ ideal oluşturur, çünkü sağdaki çarpan $b$'yi $c' \in \mathbb{Z}$ ile çarpar. Yani $R'$ sağ Noether değildir. $\begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \mapsto \begin{bmatrix} c & b \\ 0 & a \end{bmatrix}$ dönüşümü çarpımların sırasını tersine çevirir ve $R'$ halkasını @prop:flen-left-not-right içindeki $R$ halkasının üzerine götürür. Dolayısıyla $R'$ halkasının sol idealleri $R$ halkasının sağ idealleridir ve $R'$ sol Noether'dir.
 2. Bir sol ideal $\mathbb{Z}^4$ grubunun bir alt grubudur, bu yüzden $M_2(\mathbb{Z})$ sol Noether'dir. $M_2(2^k\mathbb{Z})$ idealleri sonsuza kadar azalır, bu yüzden sol Artin değildir.
 3. Dört tanedir: $kE_{12}$, $kE_{11} + kE_{12}$ (ikinci satır $0$), $kE_{12} + kE_{22}$ (birinci sütun $0$) ve $T_2(k)$. $E_{12} \in L$ olan bir $L$ içinde $a, d \neq 0$ için $aE_{11} + dE_{22}$ elemanı varsa, $E_{11}$ ve $E_{22}$ de $L$ içindedir ve $L = T_2(k)$ olur.
 :::
@@ -74,7 +74,7 @@ $\mathbb{Z}/8 \oplus \mathbb{Z}/9$ grubunun uzunluğu $3 + 2 = 5$'tir. Diğerler
 :::
 
 ::: solution exr:flen-z8
-1. Endomorfizmalar $a \in \mathbb{Z}/8$ ile çarpmalardır. $a$ çiftse $a^3 = 0$, $a$ tekse $a$ tersinirdir. Nilpotent olanlar $0, 2, 4, 6$'dır.
+1. Endomorfizmalar $a \in \mathbb{Z}/8$ ile çarpmalardır. $a$ çiftse $a^3 = 0$, $a$ tek sayıysa $a$ tersinirdir. Nilpotent olanlar $0, 2, 4, 6$'dır.
 2. $\mathbb{Z}/12$ üzerinde $4$ ile çarpma için $4^2 = 4$ olur, yani ne nilpotenttir ne tersinir. @cor:flen-nilpotent-or-unit ayrışmaz bir modül ister ve $\mathbb{Z}/12 = (3) \oplus (4)$.
 :::
 
@@ -103,7 +103,7 @@ $\mathbb{Z}/27$, $\mathfrak{m} = (3)$ ile yereldir. $\mathbb{Z}/12$ yerel değil
 :::
 
 ::: solution exr:flen-cancel
-@thm:flen-krull-schmidt gereğince $M$, $N$ ve $N'$ modüllerini ayrışmaz modüllere ayırın. $M \oplus N \cong M \oplus N'$ modülünün iki ayrışımı, aynı katlılıklarla izomorfizma farkıyla aynı toplam terimlerine sahiptir. $M$'nin toplam terimlerini çıkarın; $N$ ile $N'$ modüllerinin toplam terimleri aynı kalır. Yani $N \cong N'$. Örnek için $(a, (x_1, x_2, \dots)) \mapsto (a, x_1, x_2, \dots)$ dönüşümü $\mathbb{Z} \oplus \mathbb{Z}^{(\mathbb{N})} \to \mathbb{Z}^{(\mathbb{N})}$ bir izomorfizmadır. Yani $M \oplus N \cong M \oplus N'$ ama $\mathbb{Z} \not\cong 0$.
+@thm:flen-krull-schmidt gereğince $M$, $N$ ve $N'$ modüllerini ayrışmaz modüllere ayırın. $M \oplus N \cong M \oplus N'$ modülünün iki ayrışımı, aynı katlılıklarla izomorfizma farkıyla aynı toplam terimlerine sahiptir. $M$'nin toplam terimlerini çıkarın; geriye $N$ ile $N'$ modüllerinin toplam terimleri kalır ve bunlar örtüşür. Yani $N \cong N'$. Örnek için $(a, (x_1, x_2, \dots)) \mapsto (a, x_1, x_2, \dots)$ dönüşümü $\mathbb{Z} \oplus \mathbb{Z}^{(\mathbb{N})} \to \mathbb{Z}^{(\mathbb{N})}$ bir izomorfizmadır. Yani $M \oplus N \cong M \oplus N'$ ama $\mathbb{Z} \not\cong 0$.
 :::
 
 ::: solution exr:flen-local-one-minus

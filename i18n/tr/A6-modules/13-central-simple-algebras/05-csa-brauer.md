@@ -48,7 +48,7 @@ $\mathbb{R}$ üzerindeki her bölme cebiri $\mathbb{R}$, $\mathbb{C}$ ya da $\ma
 Bölüm 11 bunu @sec:artw-artin-wedderburn kısmında ifade etti. Frobenius onu 1878'de ispatladı [@frobenius1878]. İspat, $D$ içindeki saf kuaterniyonları bulur.
 
 ::: proof
-**Her eleman gerçektir ya da derecesi $2$'dir.** $x \in D$ olsun. $\mathbb{R}[x]$ halkası değişmelidir, sıfır bölen içermez ve sonlu boyutludur. Bu yüzden @cor:artw-closed ispatındaki gibi bir cisimdir. Dolayısıyla $x$'in $\mathbb{R}$ üzerindeki minimal polinomu indirgenemezdir. [[fundamental-theorem-of-algebra|Cebirin temel teoremi]] gereğince derecesi $1$ ya da $2$'dir (@sec:irrt-eisenstein).
+**Her eleman bir gerçek sayıdır ya da derecesi $2$'dir.** $x \in D$ olsun. $\mathbb{R}[x]$ halkası değişmelidir, sıfır bölen içermez ve sonlu boyutludur. Bu yüzden @cor:artw-closed ispatındaki gibi bir cisimdir. Dolayısıyla $x$'in $\mathbb{R}$ üzerindeki minimal polinomu indirgenemezdir. [[fundamental-theorem-of-algebra|Cebirin temel teoremi]] gereğince derecesi $1$ ya da $2$'dir (@sec:irrt-eisenstein).
 
 **$V$ kümesi.** $V = \{ x \in D : x^2 \in \mathbb{R} \text{ ve } x^2 \leq 0 \}$ olsun. $x \notin \mathbb{R}$ ise minimal polinomu $\beta^2 < 4\gamma$ olmak üzere $t^2 + \beta t + \gamma$ biçimindedir. O zaman $y = x + \beta/2$ için $y^2 = \beta^2/4 - \gamma < 0$ olur, yani $y \in V$. Ayrıca $\mathbb{R} \cap V = 0$ olur. Böylece $D = \mathbb{R} + V$ olur ve $V$ bir alt uzay olduğunda toplam direkttir.
 
@@ -56,7 +56,7 @@ Bölüm 11 bunu @sec:artw-artin-wedderburn kısmında ifade etti. Frobenius onu 
 
 **Bir iç çarpım.** $x, y \in V$ için $xy + yx = (x + y)^2 - x^2 - y^2 \in \mathbb{R}$ olur. Bu yüzden $\langle x, y \rangle = -\frac{1}{2}(xy + yx)$, $V$ üzerinde simetrik bir çift doğrusal formdur ve $x \neq 0$ için $\langle x, x \rangle = -x^2 > 0$ olur. $V$'nin birbirine ortogonal iki elemanı ters değişmelidir.
 
-**Üç durum.** $V = 0$ ise $D = \mathbb{R}$ olur. $\dim V = 1$ ise $i^2 = -1$ olmak üzere $V = \mathbb{R}i$ olur ve $D \cong \mathbb{C}$ bulunur. $\dim V \geq 2$ olsun ve $V$ içinde ortonormal $i, j$ alın. O zaman $i^2 = j^2 = -1$ ve $ji = -ij$ olur, bu yüzden @lem:csa-quaternion-maps bir $\mathbb{H} = (-1, -1)_{\mathbb{R}} \to D$ homomorfizması verir. $\mathbb{H}$ basit olduğu için bu homomorfizma birebirdir. Görüntüsünün tabanı $1, i, j, ij$'dir. Burada $ij \in V$, $i$ ve $j$'ye ortogonaldir; çünkü $(ij)^2 = -1$ ve $i(ij) = -j = -(ij)i$, $j$ için de aynısı geçerlidir. $V$ içinde $e \neq 0$ olan ve $i$, $j$, $ij$'ye ortogonal bir $e$ olduğunu varsayalım. O zaman $e$, $i$ ve $j$ ile ters değişir, dolayısıyla $e(ij) = -iej = (ij)e$ olur. $e$ aynı zamanda $ij$ ile de ters değişir, bu yüzden $2e(ij) = 0$ ve $e = 0$ çıkar. Böylece $V$'nin tabanı $i, j, ij$'dir ve $D \cong \mathbb{H}$ olur.
+**Üç durum.** $V = 0$ ise $D = \mathbb{R}$ olur. $\dim V = 1$ ise $i^2 = -1$ olmak üzere $V = \mathbb{R}i$ olur ve $D \cong \mathbb{C}$ bulunur. $\dim V \geq 2$ olsun ve $V$ içinde ortonormal $i, j$ alın. O zaman $i^2 = j^2 = -1$ ve $ji = -ij$ olur, bu yüzden @lem:csa-quaternion-maps bir $\mathbb{H} = (-1, -1)_{\mathbb{R}} \to D$ homomorfizması verir. $\mathbb{H}$ basit olduğu için bu homomorfizma birebirdir. Görüntüsünün tabanı $1, i, j, ij$'dir. Burada $ij \in V$, $i$ ve $j$'ye ortogonaldir; çünkü $(ij)^2 = -1$ ve $i(ij) = -j = -(ij)i$, $j$ için de aynısı geçerlidir. $V$ içinde $e \neq 0$ olan ve $i$, $j$, $ij$'ye ortogonal bir $e$ olduğunu varsayalım. O zaman $e$, $i$ ve $j$ ile ters değişmelidir, dolayısıyla $e(ij) = -iej = (ij)e$ olur. $e$ aynı zamanda $ij$ ile de ters değişmelidir, bu yüzden $2e(ij) = 0$ ve $e = 0$ çıkar. Böylece $V$'nin tabanı $i, j, ij$'dir ve $D \cong \mathbb{H}$ olur.
 :::
 
 ## Gerçek sayıların Brauer grubu
@@ -69,7 +69,7 @@ $[\mathbb{H}]^2 = 1$ bağıntısı $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{H} \
 $\mathbb{R}$ üzerindeki merkezî basit cebirler, izomorfizma farkıyla, iki satırda. $[\mathbb{R}]$ sınıfı boyutu $n^2$ olan $M_n(\mathbb{R})$ cebirlerini, $[\mathbb{H}]$ sınıfı boyutu $4n^2$ olan $M_n(\mathbb{H})$ cebirlerini içerir. Tensör çarpımı sınıfları $\mathbb{Z}/2$ içinde toplar: $\mathbb{H} \otimes \mathbb{H} \cong M_4(\mathbb{R})$.
 :::
 
-Demek ki gerçek bir merkezî basit cebir $M_n(\mathbb{R})$ ya da $M_n(\mathbb{H})$'dir. Gerçek bir kuaterniyon cebiri $(a, b)_{\mathbb{R}}$, $a < 0$ ve $b < 0$ ise $\mathbb{H}$, aksi halde $M_2(\mathbb{R})$'dir (@exr:csa-real-quaternions).
+Demek ki gerçek sayılar üzerindeki bir merkezî basit cebir $M_n(\mathbb{R})$ ya da $M_n(\mathbb{H})$'dir. Gerçek sayılar üzerindeki bir kuaterniyon cebiri $(a, b)_{\mathbb{R}}$, $a < 0$ ve $b < 0$ ise $\mathbb{H}$, aksi halde $M_2(\mathbb{R})$'dir (@exr:csa-real-quaternions).
 
 ::: check chk:csa-brauer
 1. $\mathbb{H} \otimes \mathbb{H} \otimes \mathbb{H}$ cebiri $\operatorname{Br}(\mathbb{R})$ içinde hangi sınıftadır ve boyutu kaçtır?

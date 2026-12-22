@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:lmod-concrete
 1. Hayır: $\mathbb{Z}/6$ içinde $3 \cdot 1 = 3 \neq 0$, bu yüzden $3$, $\mathbb{Z}/6$'yı sıfırlamaz. Evet: $3$, $\mathbb{Z}/3 \oplus \mathbb{Z}/3$'ü sıfırlar, bu yüzden bu bir $\mathbb{Z}/3$-modülüdür, yani $\mathbb{F}_3$ üzerinde bir düzlemdir.
 2. Tek özdeğer $2$'dir ve özvektörleri $\langle e_1 \rangle$'i gerer. Bu yüzden alt modüller $0$, $\langle e_1 \rangle$ ve $\mathbb{Q}^2$'dir.
-3. Hayır. Çarpımlar $\begin{pmatrix} 1 & 2 \\ 0 & 2 \end{pmatrix}$ ve $\begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$'dir, yani matrisler değişmez.
+3. Hayır. Çarpımlar $\begin{pmatrix} 1 & 2 \\ 0 & 2 \end{pmatrix}$ ve $\begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$'dir, yani matrisler birbiriyle değişmeli değildir.
 :::
 
 ::: answer chk:lmod-left
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:lmod-carry-over
 1. $\operatorname{Ann}(e_1)$, $\begin{pmatrix} 0 & b \\ 0 & d \end{pmatrix}$ matrislerinin kümesidir ve $\operatorname{Ann}(e_2)$, $\begin{pmatrix} a & 0 \\ 0 & 0 \end{pmatrix}$ matrislerinin kümesidir.
 2. Hayır. $M = k^2$ üzerinde $\varphi = \mathrm{id}$ ve $r = E_{11}$ için $m \mapsto E_{11}m$ dönüşümü bir homomorfizma değildir, çünkü $E_{11}(E_{12}e_2) = e_1$ iken $E_{12}(E_{11}e_2) = 0$.
-3. Dönüşüm, ancak ve ancak $r$ bütün $\mathbb{H}$ ile değişiyorsa, yani $r$, $\mathbb{H}$'nin merkezi olan $\mathbb{R}$ içindeyse bir homomorfizmadır.
+3. Dönüşüm, ancak ve ancak $r$ $\mathbb{H}$'nin bütün elemanlarıyla değişmeliyse, yani $r$, $\mathbb{H}$'nin merkezi olan $\mathbb{R}$ içindeyse bir homomorfizmadır.
 :::
 
 ::: answer chk:lmod-endomorphisms
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:lmod-free
 1. $\mathbb{Z}^2 \cong \mathbb{Z}^3$ izomorfizması, $AB = I_2$ ve $BA = I_3$ olan matrisler verirdi. $2$ modülünde indirgemek aynısını $\mathbb{F}_2$ üzerinde verir, yani $\mathbb{F}_2^2 \cong \mathbb{F}_2^3$ olurdu, bu da yanlıştır.
-2. $v_5 = v_{2 \cdot 2 + 1}$ tektir. Bu yüzden $s_1t_1(v_5) = s_1(0) = 0$ ve $s_2t_2(v_5) = s_2(v_2) = v_5$.
+2. $v_5 = v_{2 \cdot 2 + 1}$ tek indislidir. Bu yüzden $s_1t_1(v_5) = s_1(0) = 0$ ve $s_2t_2(v_5) = s_2(v_2) = v_5$.
 3. $A = \begin{pmatrix} 1 & 0 & 0 \\ 0 & s_1 & s_2 \end{pmatrix}$ ve $B = \begin{pmatrix} 1 & 0 \\ 0 & t_1 \\ 0 & t_2 \end{pmatrix}$. O zaman @eq:lmod-cuntz gereğince $AB = I_2$ ve $BA = I_3$.
 :::
 
@@ -71,11 +71,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lmod-matrices-bimodule
-Aksiyomlar matris cebirinin kurallarıdır ve $(AX)B = A(XB)$ birleşme özelliğidir. Son sütunu $0$ olan küme bir sol alt modüldür, çünkü $AX$'in son sütunu $A$ çarpı $X$'in son sütunudur. $n \geq 2$ için bir alt çift modül değildir: $B$ birinci ve son sütunu değiştiriyorsa $XB$'nin son sütunu $X$'in birinci sütunudur.
+Aksiyomlar matris cebirinin kurallarıdır ve $(AX)B = A(XB)$ birleşme özelliğidir. Son sütunu $0$ olan küme bir sol alt modüldür, çünkü $AX$'in son sütunu $A$ çarpı $X$'in son sütunudur. $n \geq 2$ için bir alt çift modül değildir: $B$ birinci ve son sütunun yerini değiştiriyorsa $XB$'nin son sütunu $X$'in birinci sütunudur.
 :::
 
 ::: solution exr:lmod-transpose-op
-1. Devrik toplamsaldır, birebir örtendir ve $I$'yı korur. $(BA)^{\mathsf{T}}$'nin $(i, j)$ girdisi $\sum_k b_{jk}a_{ki}$'dir ve $A^{\mathsf{T}}$ ile $B^{\mathsf{T}}$'nin $M_n(R^{\mathrm{op}})$ içindeki çarpımının $(i, j)$ girdisi $\sum_k a_{ki} * b_{jk} = \sum_k b_{jk}a_{ki}$'dir. Yani $M_n(R^{\mathrm{op}})$ içinde $(A * B)^{\mathsf{T}} = A^{\mathsf{T}}B^{\mathsf{T}}$.
+1. Devrik toplamsaldır, birebir örtendir ve $I$'yı korur. $(BA)^{\mathsf{T}}$'nin $(i, j)$ elemanı $\sum_k b_{jk}a_{ki}$'dir ve $A^{\mathsf{T}}$ ile $B^{\mathsf{T}}$'nin $M_n(R^{\mathrm{op}})$ içindeki çarpımının $(i, j)$ elemanı $\sum_k a_{ki} * b_{jk} = \sum_k b_{jk}a_{ki}$'dir. Yani $M_n(R^{\mathrm{op}})$ içinde $(A * B)^{\mathsf{T}} = A^{\mathsf{T}}B^{\mathsf{T}}$.
 2. $k$ değişmeli olduğundan $k^{\mathrm{op}} = k$.
 3. $A \cdot u = uA^{\mathsf{T}}$ tanımlayın. O zaman $(AB) \cdot u = uB^{\mathsf{T}}A^{\mathsf{T}} = A \cdot (B \cdot u)$. $u \mapsto u^{\mathsf{T}}$ dönüşümü $uA^{\mathsf{T}}$'yi $Au^{\mathsf{T}}$'ye gönderir, yani sütunlara bir izomorfizmadır.
 :::
@@ -88,7 +88,7 @@ Aksiyomlar matris cebirinin kurallarıdır ve $(AX)B = A(XB)$ birleşme özelli�
 
 ::: solution exr:lmod-c2-modules
 1. $v_+ = \frac12(v + Tv)$ için $Tv_+ = v_+$ ve $v_- = \frac12(v - Tv)$ için $Tv_- = -v_-$, çünkü $T^2 = I$. Yani $V$, $1$ ve $-1$ özuzaylarının toplamıdır ve bu toplam direkt toplamdır.
-2. $T$, iki özuzayın boyutlarına göre $I$'ya, $-I$'ya ya da $\operatorname{diag}(1, -1)$'e benzerdir. Bunlar izomorf olmayan üç modüldür.
+2. $T$, iki özuzayın boyutlarına göre $I$'ya, $-I$'ya ya da $\operatorname{diag}(1, -1)$'e benzerdir. Bunlar hiçbir ikisi izomorf olmayan üç modüldür.
 3. $\mathbb{F}_2$ üzerinde $T^2 = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} = I$. Tek değişmez doğrusu $\langle e_1 \rangle$'dir, çünkü $Te_2 = e_1 + e_2$ ve $T(e_1 + e_2) = e_2$. Bu yüzden $V$ iki doğrunun toplamı değildir. Madde 1 bozulur, çünkü $\mathbb{F}_2$ içinde $\frac12$ yoktur.
 :::
 
@@ -103,11 +103,11 @@ Eşleme toplamsaldır, birebir örtendir, $1$'i korur ve $\overline{pq} = \bar q
 ::: solution exr:lmod-rotation-c3
 1. $0$ ve $\mathbb{R}^2$ dışındaki bir alt modül, $T$'nin kendi içine gönderdiği ve bir gerçek özvektörün gerdiği bir doğrudur. $T$'nin karakteristik polinomu $x^2 + x + 1$'dir ve gerçek kökü yoktur.
 2. Özdeğerler $\omega = e^{2\pi i/3}$ ve $\bar\omega$'dir; özvektörleri $(1, -i)$ ve $(1, i)$'dir. Alt modüller $0$, $\mathbb{C}(1, -i)$, $\mathbb{C}(1, i)$ ve $\mathbb{C}^2$'dir.
-3. Endomorfizmalar $T$ ile değişen matrislerdir. $T$ skaler olmadığından bunlar $aI + bT$ matrisleridir ve $\mathbb{R}[T] \cong \mathbb{R}[x]/(x^2 + x + 1) \cong \mathbb{C}$ bir cisimdir.
+3. Endomorfizmalar $T$ ile değişmeli olan matrislerdir. $T$ skaler olmadığından bunlar $aI + bT$ matrisleridir ve $\mathbb{R}[T] \cong \mathbb{R}[x]/(x^2 + x + 1) \cong \mathbb{C}$ bir cisimdir.
 :::
 
 ::: solution exr:lmod-compute-pairs
-Paketin `CommutingPairClasses(2)` fonksiyonu $88$ çift ve $28$ sınıf döndürür. Elle: iki skaler matris $16$ matrisin hepsiyle değişir ve diğer $14$ matrisin her birinin komütantı $2$ boyutludur, yani $4$ elemanlıdır. Böylece $2 \cdot 16 + 14 \cdot 4 = 88$ çift vardır. Sınıflar da elle sayılabilir. $A$'yı eşlemeye kadar sabitleyin: $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ ve $x^2 + x + 1$'in eşlik matrisi $C$ arasından. $A = 0$ ve $A = I$ için $B$, eşlemeye kadar herhangi bir matristir, bu da her biri için $6$ sınıf verir. Diğer dört için komütant $4$ elemanlıdır ve komütantın tersinir elemanları bunların her birini eşlemede sabit bırakır, bu da her biri için $4$ sınıf verir. Toplam $6 + 6 + 4 \cdot 4 = 28$'dir.
+Paketin `CommutingPairClasses(2)` fonksiyonu $88$ çift ve $28$ sınıf döndürür. Elle: iki skaler matris $16$ matrisin hepsiyle değişmelidir ve diğer $14$ matrisin her birinin komütantı $2$ boyutludur, yani $4$ elemanlıdır. Böylece $2 \cdot 16 + 14 \cdot 4 = 88$ çift vardır. Sınıflar da elle sayılabilir. $A$'yı eşlenme farkıyla sabitleyin: $0$, $I$, $N$, $I + N$, $\operatorname{diag}(1, 0)$ ve $x^2 + x + 1$'in eşlik matrisi $C$ arasından. $A = 0$ ve $A = I$ için $B$, eşlenme farkıyla herhangi bir matristir, bu da her biri için $6$ sınıf verir. Diğer dört için komütant $4$ elemanlıdır ve komütantın tersinir elemanları bunların her birini eşlemede sabit bırakır, bu da her biri için $4$ sınıf verir. Toplam $6 + 6 + 4 \cdot 4 = 28$'dir.
 :::
 
 ::: solution exr:lmod-lean-units
@@ -144,14 +144,14 @@ $\varphi$, $R_R$'nin bir endomorfizması olsun ve $a = \varphi(1)$ alın. O zama
 
 ::: solution exr:lmod-double-commutant
 1. $Je_1 = 0$, $Je_2 = e_1$ ve $Je_3 = e_2$ ile $e_3$ vektörü devirlidir. $XJ = JX$ ise $Xe_3 = ae_3 + be_2 + ce_1 = p(J)e_3$ yazın; burada $p = a + bx + cx^2$. O zaman $X$ ve $p(J)$, bir taban olan $e_3$, $Je_3$ ve $J^2e_3$ üzerinde aynıdır, yani $X = p(J)$. $I$, $J$, $J^2$ matrisleri bağımsızdır, bu yüzden boyut $3$'tür.
-2. Bir matris, ancak ve ancak $J$ ile değişiyorsa her $a + bJ + cJ^2$ ile değişir. Yani $\{J\}'' = \{J\}'$.
+2. Bir matris, ancak ve ancak $J$ ile değişmeliyse her $a + bJ + cJ^2$ ile değişmelidir. Yani $\{J\}'' = \{J\}'$.
 3. Paketin $J_3(0)$ için testi $3$ boyutunu verir.
 :::
 
 ::: solution exr:lmod-weyl-charp
-1. $x$ ile çarpma $(x^p)$'yi kendi içine gönderir. Türev de gönderir, çünkü $(x^pg)' = px^{p-1}g + x^pg' = x^pg'$. Yani ikisi de $k[x]/(x^p)$ üzerinde etki eder ve @eq:lmod-weyl, $k[x]$ üzerinde geçerli olduğu için orada da geçerlidir. Bölümün boyutu $p$'dir.
+1. $x$ ile çarpma $(x^p)$'yi kendi içine gönderir. Türev de gönderir, çünkü $(x^pg)' = px^{p-1}g + x^pg' = x^pg'$. Yani ikisi de $k[x]/(x^p)$ üzerinde etki eder ve @eq:lmod-weyl, $k[x]$ üzerinde geçerli olduğu için orada da geçerlidir. Bölüm uzayının boyutu $p$'dir.
 2. İzler $0 = \operatorname{tr}(PQ - QP) = \operatorname{tr}(I) = n \cdot 1$ eşitliğini $k$ içinde verir, yani $p \mid n$.
-3. Tümevarımla $\partial X^n - X^n\partial = nX^{n-1}$: $n$'den $n + 1$'e, $\partial X^{n+1} = (X^n\partial + nX^{n-1})X = X^n(X\partial + 1) + nX^n = X^{n+1}\partial + (n + 1)X^n$. $n = p$ için sağ taraf $0$'dır. Aynı biçimde $X\partial^n - \partial^nX = -n\partial^{n-1}$. Yani $X^p$ ve $\partial^p$ iki üreteçle, dolayısıyla bütün $A_1$ ile değişir.
+3. Tümevarımla $\partial X^n - X^n\partial = nX^{n-1}$: $n$'den $n + 1$'e, $\partial X^{n+1} = (X^n\partial + nX^{n-1})X = X^n(X\partial + 1) + nX^n = X^{n+1}\partial + (n + 1)X^n$. $n = p$ için sağ taraf $0$'dır. Aynı biçimde $X\partial^n - \partial^nX = -n\partial^{n-1}$. Yani $X^p$ ve $\partial^p$ iki üreteçle, dolayısıyla $A_1$'in bütün elemanlarıyla değişmelidir.
 :::
 
 ::: solution exr:lmod-kronecker

@@ -41,7 +41,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hadj-commuting
-1. Değişmez çarpanlar $x - 3$, $(x - 2)(x - 3)$ ve $(x - 2)(x - 3)$'tür, bu yüzden @eq:hadj-commutant eşitliği $5 \cdot 1 + 3 \cdot 2 + 1 \cdot 2 = 13$ verir. Doğrudan bakarsak, $X$ matrisi ancak ve ancak iki özuzayı koruyorsa bu matrisle değişir. Bu durumda $X$, boyutları $2$ ve $3$ olan bloklardan oluşan bir blok köşegen matristir: $4 + 9 = 13$.
+1. Değişmez çarpanlar $x - 3$, $(x - 2)(x - 3)$ ve $(x - 2)(x - 3)$'tür, bu yüzden @eq:hadj-commutant eşitliği $5 \cdot 1 + 3 \cdot 2 + 1 \cdot 2 = 13$ verir. Doğrudan bakarsak, $X$ matrisi ancak ve ancak iki özuzayı koruyorsa bu matrisle değişmelidir. Bu durumda $X$, boyutları $2$ ve $3$ olan bloklardan oluşan bir blok köşegen matristir: $4 + 9 = 13$.
 2. $\begin{bmatrix} a & b \\ 0 & a \end{bmatrix} = aI + bN$ matrisleri.
 3. Değişmez çarpanlar $x^2$ ve $x - \lambda$'dır. EBOB ancak ve ancak $\lambda \neq 0$ ise $1$ olur.
 :::
@@ -72,7 +72,7 @@ reviewed_by: ""
 
 ::: solution exr:hadj-end-zn
 1. @prop:hadj-sums-products önermesinin 3. maddesi gereğince bir endomorfizma, $\mathbb{Z}/n \to \mathbb{Z}/n$ dönüşümlerinden oluşan bir $2 \times 2$ matristir ve bileşke matris çarpımıdır. Böyle her dönüşüm bir $c \in \mathbb{Z}/n$ için $x \mapsto cx$ biçimindedir ve $x \mapsto cx$ ile $x \mapsto c'x$ dönüşümlerinin bileşkesi $x \mapsto cc'x$ olur.
-2. Otomorfizmalar $M_2(\mathbb{Z}/n)$'nin tersinir elemanlarıdır. $\mathbb{F}_2$ üzerinde $6$ tersinir matris vardır. $\mathbb{Z}/4$ üzerinde bir matris ancak ve ancak determinantı tek ise, yani $2$ modülündeki indirgemesi tersinir ise tersinirdir. $\mathbb{F}_2$ üzerindeki $6$ matrisin her birinin $2^4$ kaldırması vardır, bu yüzden $96$ otomorfizma vardır.
+2. Otomorfizmalar $M_2(\mathbb{Z}/n)$'nin tersinir elemanlarıdır. $\mathbb{F}_2$ üzerinde $6$ tersinir matris vardır. $\mathbb{Z}/4$ üzerinde bir matris ancak ve ancak determinantı tek sayı ise, yani $2$ modülündeki indirgemesi tersinir ise tersinirdir. $\mathbb{F}_2$ üzerindeki $6$ matrisin her birinin $2^4$ kaldırması vardır, bu yüzden $96$ otomorfizma vardır.
 :::
 
 ::: solution exr:hadj-diag-112
@@ -89,12 +89,12 @@ reviewed_by: ""
 
 ::: solution exr:hadj-compute
 1. Minimal polinomun kökleri arasında $\chi_A$'nın her kökü vardır (@cor:canf-char-min). $6$ farklı kökle derecesi $6$ olur, bu yüzden $s = 1$ ve @eq:hadj-commutant eşitliği $6$ verir. Rastgele tam sayı matrislerinde iki fonksiyon örtüşür; `TestExercises` testi, $\chi_A$ polinomunun katlı kökü olmayan her matris için $6$ bulur.
-2. Her $P$ için $10$ çıkar, çünkü $X \mapsto PXP^{-1}$, $J$ ile değişen matrislerin uzayını $A$ ile değişenlerinkinin üzerine gönderir. Her özdeğer için bloklar $(2, 1)$'dir ve @fig:hadj-commuting içindeki gibi $5$ çıkar.
+2. Her $P$ için $10$ çıkar, çünkü $X \mapsto PXP^{-1}$, $J$ ile değişmeli olan matrislerin uzayını $A$ ile değişmeli olanlarınkinin üzerine gönderir. Her özdeğer için bloklar $(2, 1)$'dir ve @fig:hadj-commuting içindeki gibi $5$ çıkar.
 3. $d_1 = (x - 1)(x - 2)$, $d_2 = (x - 1)^2(x - 2)^2$ ve $e_1 = e_2 = e_3 = (x - 1)(x - 2)$. $6$ EBOB'un her birinin derecesi $2$'dir, bu yüzden boyut $12$'dir.
 :::
 
 ::: solution exr:hadj-lean
-İlk önerme, $\sigma$ yerine $R$'nin birim dönüşümü alınmış `TensorProduct.lift.equiv`'dir. İkincisi `TensorProduct.lift.equiv_apply`'dir ve `rfl` ile de geçerlidir.
+İlk ifade, $\sigma$ yerine $R$'nin birim dönüşümü alınmış `TensorProduct.lift.equiv`'dir. İkincisi `TensorProduct.lift.equiv_apply`'dir ve `rfl` ile de geçerlidir.
 
 ```lean
 open scoped TensorProduct
@@ -113,7 +113,7 @@ example (R M N P : Type*) [CommRing R] [AddCommGroup M] [AddCommGroup N] [AddCom
 
 ::: solution exr:hadj-finite-rank
 1. $t \in V^* \otimes W$ elemanını $\sum_i \varphi_i \otimes w_i$ olarak yazın. Her $w_i$'yi $w_i$'lerin gerdiği uzayın bir tabanında ifade edin ve terimleri toplayın. O zaman $w_1, \dots, w_r$ doğrusal bağımsız olmak üzere $t = \sum_{i=1}^r \varphi_i \otimes w_i$ olur. $\theta(t) = 0$ ise her $v$ için $\sum_i \varphi_i(v) w_i = 0$ olur, bu yüzden her $\varphi_i = 0$ ve $t = 0$. $\theta(t)$'nin görüntüsü $w_i$'lerin gerdiği uzayda yer alır, bu yüzden $\theta(t)$'nin rankı sonludur. Tersine, $f$'nin görüntüsünün tabanı $w_1, \dots, w_r$ olsun. $f(v) = \sum_i \varphi_i(v) w_i$ yazın. $\varphi_i$ koordinatları doğrusaldır, bu yüzden $f = \theta\bigl(\sum_i \varphi_i \otimes w_i\bigr)$.
-2. $V$ ya da $W$ sonlu boyutluysa $V \to W$ her dönüşümün rankı sonludur. İkisi de sonsuz boyutluysa, $V$'nin bir tabanından sonsuz sayıda $v_1, v_2, \dots$ vektörü ve $W$'de doğrusal bağımsız $w_1, w_2, \dots$ vektörleri alın. $v_i \mapsto w_i$ olan ve öbür taban vektörlerinde $0$ olan dönüşümün rankı sonsuzdur.
+2. $V$ ya da $W$ sonlu boyutluysa her $V \to W$ dönüşümünün rankı sonludur. İkisi de sonsuz boyutluysa, $V$'nin bir tabanından sonsuz sayıda $v_1, v_2, \dots$ vektörü ve $W$'de doğrusal bağımsız $w_1, w_2, \dots$ vektörleri alın. $v_i \mapsto w_i$ olan ve öbür taban vektörlerinde $0$ olan dönüşümün rankı sonsuzdur.
 :::
 
 ::: solution exr:hadj-right-adjunction
@@ -130,8 +130,8 @@ example (R M N P : Type*) [CommRing R] [AddCommGroup M] [AddCommGroup N] [AddCom
 
 ::: solution exr:hadj-frobenius1910
 1. @eq:hadj-commutant gereğince boyut $n + \sum_i 2(s - i) \deg d_i$'dir. Her $d_i$'nin derecesi en az $1$'dir, bu yüzden toplam ancak ve ancak $s = 1$ ise $0$ olur.
-2. @thm:canf-jordan gereğince $A$, $J_{p_i(\lambda)}(\lambda)$ bloklarının direkt toplamına benzerdir ve benzer matrislerle değişen matrislerin uzaylarının boyutu aynıdır. $J_e(\lambda)$ bloğunun tek değişmez çarpanı $(x - \lambda)^e$'dir, bu yüzden $V_A \cong \bigoplus_{\lambda, i} k[x]/\bigl((x - \lambda)^{p_i(\lambda)}\bigr)$. @prop:hadj-sums-products ve @prop:hadj-cyclic-hom gereğince boyut, toplam terimi çiftleri üzerinden $\deg \gcd\bigl((x - \lambda)^a, (x - \mu)^b\bigr)$ değerlerinin toplamıdır. Bu değer $\lambda \neq \mu$ için $0$, $\lambda = \mu$ için $\min(a, b)$'dir.
-3. @thm:canf-rational gereğince $V_A = \bigoplus_i k[x]v_i$ ve $v_i$'nin sıfırlayanı $(d_i)$'dir. $A$ kendisiyle değiştiği için $Y$ de $A$ ile değişir, yani $Y$, $k[x]$-doğrusaldır. $k[x]v_i$ toplam terimi üzerine izdüşüm $A$ ile değişir, bu yüzden $Y$ her toplam terimini kendi içine gönderir. Böylece bir $p$ polinomu için $Yv_s = pv_s$. $d_i \mid d_s$ olduğundan, $\psi_i(qv_s) = qv_i$ olan ve öbür toplam terimlerinde $0$ olan $k[x]$-doğrusal bir $\psi_i$ dönüşümü vardır. Bu dönüşüm $A$ ile değişir, bu yüzden $Yv_i = Y\psi_i(v_s) = \psi_i(pv_s) = pv_i$. Yani $k[x]$-doğrusal $Y$ ve $p(A)$ dönüşümleri $v_i$ üreteçlerinde örtüşür ve $Y = p(A)$.
+2. @thm:canf-jordan gereğince $A$, $J_{p_i(\lambda)}(\lambda)$ bloklarının direkt toplamına benzerdir ve benzer matrislerle değişmeli olan matrislerin uzaylarının boyutu aynıdır. $J_e(\lambda)$ bloğunun tek değişmez çarpanı $(x - \lambda)^e$'dir, bu yüzden $V_A \cong \bigoplus_{\lambda, i} k[x]/\bigl((x - \lambda)^{p_i(\lambda)}\bigr)$. @prop:hadj-sums-products ve @prop:hadj-cyclic-hom gereğince boyut, toplam terimi çiftleri üzerinden $\deg \gcd\bigl((x - \lambda)^a, (x - \mu)^b\bigr)$ değerlerinin toplamıdır. Bu değer $\lambda \neq \mu$ için $0$, $\lambda = \mu$ için $\min(a, b)$'dir.
+3. @thm:canf-rational gereğince $V_A = \bigoplus_i k[x]v_i$ ve $v_i$'nin sıfırlayanı $(d_i)$'dir. $A$ kendisiyle değişmeli olduğu için $Y$ de $A$ ile değişmelidir, yani $Y$, $k[x]$-doğrusaldır. $k[x]v_i$ toplam terimi üzerine izdüşüm $A$ ile değişmelidir, bu yüzden $Y$ her toplam terimini kendi içine gönderir. Böylece bir $p$ polinomu için $Yv_s = pv_s$. $d_i \mid d_s$ olduğundan, $\psi_i(qv_s) = qv_i$ olan ve öbür toplam terimlerinde $0$ olan $k[x]$-doğrusal bir $\psi_i$ dönüşümü vardır. Bu dönüşüm $A$ ile değişmelidir, bu yüzden $Yv_i = Y\psi_i(v_s) = \psi_i(pv_s) = pv_i$. Yani $k[x]$-doğrusal $Y$ ve $p(A)$ dönüşümleri $v_i$ üreteçlerinde örtüşür ve $Y = p(A)$.
 :::
 
 ::: solution exr:hadj-kan1958

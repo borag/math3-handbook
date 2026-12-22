@@ -17,9 +17,9 @@ $$ C_A(B) = \{ x \in A : xb = bx \text{ şu elemanların her biri için: } b \in
 
 $C_A(B)$ kümesi $A$'nın bir alt cebiridir. Ayrıca $C_A(A)$, $A$'nın merkezidir, $C_A(k) = A$ olur ve $B \subseteq B'$ ise $C_A(B') \subseteq C_A(B)$ elde edilir. Her alt cebir, kendi merkezleyeninin merkezleyeni içinde yer alır: $B \subseteq C_A(C_A(B))$. $B$ değişmeli ise $B \subseteq C_A(B)$ olur.
 
-**Kuaterniyonlarda karmaşık sayılar.** $\mathbb{H}$ içinde $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ olsun. @prop:csa-quaternion-simple ispatı, $a = -1$ için $ix - xi = 2x_2\, ij - 2x_3\, j$ verir. Demek ki $x$, $i$ ile ancak ve ancak $x_2 = x_3 = 0$ ise değişir ve $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$ olur. Burada $\dim \mathbb{C} \cdot \dim C_{\mathbb{H}}(\mathbb{C}) = 2 \cdot 2 = \dim \mathbb{H}$ eşitliği geçerlidir.
+**Kuaterniyonlarda karmaşık sayılar.** $\mathbb{H}$ içinde $\mathbb{C} = \mathbb{R} + \mathbb{R}i$ olsun. @prop:csa-quaternion-simple ispatı, $a = -1$ için $ix - xi = 2x_2\, ij - 2x_3\, j$ verir. Demek ki $x$, $i$ ile ancak ve ancak $x_2 = x_3 = 0$ ise değişmelidir ve $C_{\mathbb{H}}(\mathbb{C}) = \mathbb{C}$ olur. Burada $\dim \mathbb{C} \cdot \dim C_{\mathbb{H}}(\mathbb{C}) = 2 \cdot 2 = \dim \mathbb{H}$ eşitliği geçerlidir.
 
-**$M_2(\mathbb{R})$ içinde karmaşık sayılar.** $\begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ matrisleri, $M_2(\mathbb{R})$ içinde $K \cong \mathbb{C}$ olan bir alt cisim oluşturur. $\begin{bmatrix} p & q \\ r & s \end{bmatrix}$ matrisi, $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ ile ancak ve ancak $s = p$ ve $q = -r$ ise değişir. Dolayısıyla $C(K) = K$ olur ve yine $2 \cdot 2 = 4$ elde edilir.
+**$M_2(\mathbb{R})$ içinde karmaşık sayılar.** $\begin{bmatrix} a & -b \\ b & a \end{bmatrix}$ matrisleri, $M_2(\mathbb{R})$ içinde $K \cong \mathbb{C}$ olan bir alt cisim oluşturur. $\begin{bmatrix} p & q \\ r & s \end{bmatrix}$ matrisi, $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ ile ancak ve ancak $s = p$ ve $q = -r$ ise değişmelidir. Dolayısıyla $C(K) = K$ olur ve yine $2 \cdot 2 = 4$ elde edilir.
 
 ## Teorem
 
@@ -29,7 +29,7 @@ $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 :::
 
 ::: proof
-Sağ taraf sol tarafın içinde yer alır. $z = \sum_t a_t \otimes e_t$ elemanı $B \otimes 1$ ile değişsin ve $e_t$ elemanları doğrusal bağımsız olsun. Her $b \in B$ için $0 = \sum_t (ba_t - a_tb) \otimes e_t$ olur. Böylece @thm:tnsm-free gereğince her $ba_t = a_tb$ eşitliği sağlanır. Dolayısıyla her $a_t \in C_A(B)$ olur.
+Sağ taraf sol tarafın içinde yer alır. $z = \sum_t a_t \otimes e_t$ elemanı $B \otimes 1$ ile değişmeli olsun ve $e_t$ elemanları doğrusal bağımsız olsun. Her $b \in B$ için $0 = \sum_t (ba_t - a_tb) \otimes e_t$ olur. Böylece @thm:tnsm-free gereğince her $ba_t = a_tb$ eşitliği sağlanır. Dolayısıyla her $a_t \in C_A(B)$ olur.
 :::
 
 ::: theorem thm:csa-double-centralizer (Çift merkezleyen teoremi)
@@ -45,7 +45,7 @@ Bu teoreme **çift merkezleyen teoremi** (double centralizer theorem) denir. @fi
 ::: proof
 $m = \dim B$ ve $E = \operatorname{End}_k(B) \cong M_m(k)$ olsun. @thm:csa-tensor gereğince $A \otimes E$ cebiri merkezî basittir. $b \in B$ için $\lambda_b \in E$, $x \mapsto bx$ dönüşümü olsun. $f(b) = b \otimes 1$ ve $g(b) = 1 \otimes \lambda_b$ dönüşümleri $B \to A \otimes E$ homomorfizmalarıdır. @thm:csa-skolem-noether gereğince, bir tersinir $u$ elemanı için $g(b) = uf(b)u^{-1}$ olur. O zaman $u$ ile eşleme, $f(B)$'nin merkezleyenini $g(B)$'nin merkezleyenine örten biçimde götürür.
 
-@lem:csa-centralizer-tensor gereğince $f(B)$'nin merkezleyeni $C \otimes E$'dir. $\varphi \in E$ dönüşümü her $\lambda_b$ ile ancak ve ancak $\varphi(bx) = b\varphi(x)$ ise, yani $\varphi(x) = x\varphi(1)$ ise değişir. Dolayısıyla $C_E(\lambda_B)$, $c \in B$ olmak üzere $x \mapsto xc$ dönüşümlerinin kümesidir ve $B^{\mathrm{op}}$ ile izomorf bir cebirdir. @lem:csa-centralizer-tensor çarpanlar yer değiştirmiş biçimde uygulanınca $g(B)$'nin merkezleyeni $A \otimes C_E(\lambda_B)$ olur. Böylece şu izomorfizma elde edilir:
+@lem:csa-centralizer-tensor gereğince $f(B)$'nin merkezleyeni $C \otimes E$'dir. $\varphi \in E$ dönüşümü her $\lambda_b$ ile ancak ve ancak $\varphi(bx) = b\varphi(x)$ ise, yani $\varphi(x) = x\varphi(1)$ ise değişmelidir. Dolayısıyla $C_E(\lambda_B)$, $c \in B$ olmak üzere $x \mapsto xc$ dönüşümlerinin kümesidir ve $B^{\mathrm{op}}$ ile izomorf bir cebirdir. @lem:csa-centralizer-tensor çarpanlar yer değiştirmiş biçimde uygulanınca $g(B)$'nin merkezleyeni $A \otimes C_E(\lambda_B)$ olur. Böylece şu izomorfizma elde edilir:
 $$ C \otimes E \cong A \otimes B^{\mathrm{op}} . $$
 Boyutları karşılaştırınca $\dim C \cdot m^2 = \dim A \cdot m$ elde edilir. Bu, 1. maddenin boyutlarla ilgili kısmıdır. @thm:csa-tensor gereğince sağ taraf basittir. $C$'nin bir $I$ ideali, $C \otimes E$'nin $I \otimes E$ idealini verir, dolayısıyla $C$ basittir.
 

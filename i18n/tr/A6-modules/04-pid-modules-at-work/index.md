@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-A4, esas ideal bölgesi üzerindeki her sonlu üreteçli modülün devirli modüllerin direkt toplamı olduğunu ve Smith normal biçiminin bu toplam terimlerini bulduğunu ispatladı. Bu bölüm teoremi kullanır. Tam sayı ve polinom matrisleriyle elle çalışır. Bağıntılarla verilen değişmeli gruplarla, $\mathbb{Z}^n$'nin alt grupları ve tam sayı sistemleriyle, bir çizgenin kritik grubuyla, rasyonel ve Jordan biçimleriyle ve doğrusal indirgeme bağıntılarıyla da çalışır. Son kısım teoremin nerede durduğunu gösterir. @fig:pidm-opening ilk hesabı gösteriyor: altı temel hareket $\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimine götürür.
+A4, bir esas ideal bölgesi üzerindeki her sonlu üreteçli modülün devirli modüllerin direkt toplamı olduğunu ve Smith normal biçiminin bu toplam terimlerini bulduğunu ispatladı. Bu bölüm teoremi kullanır. Tam sayı ve polinom matrisleriyle elle çalışır. Bağıntılarla verilen değişmeli gruplarla, $\mathbb{Z}^n$'nin alt grupları ve tam sayı sistemleriyle, bir çizgenin kritik grubuyla, rasyonel ve Jordan biçimleriyle ve doğrusal indirgeme bağıntılarıyla da çalışır. Son kısım teoremin nerede durduğunu gösterir. @fig:pidm-opening ilk hesabı gösteriyor: altı elemanter işlem $\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimine götürür.
 
 ::: figure fig:pidm-opening {fig=a6-pidm-opening width=0.95}
-$\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimi $\operatorname{diag}(2, 2, 12)$'ye götüren altı hareket. Her ok kendi hareketiyle etiketlenmiştir: satırlar üzerindeki hareket soldan, sütunlar üzerindeki hareket sağdan çarpar. $2 \times 2$ minörlerin en büyük ortak böleni önce ve sonra $4$'tür ve determinant yalnızca işaret değiştirir.
+$\operatorname{diag}(2, 4, 6)$ matrisini Smith normal biçimi $\operatorname{diag}(2, 2, 12)$'ye götüren altı işlem. Her ok kendi işlemiyle etiketlenmiştir: satırlar üzerindeki işlem soldan, sütunlar üzerindeki işlem sağdan çarpar. $2 \times 2$ minörlerin en büyük ortak böleni önce ve sonra $4$'tür ve determinant yalnızca işaret değiştirir.
 :::
 
 ## Hedefler
@@ -19,7 +19,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir tam sayı ya da polinom matrisini elle Smith normal biçimine getirmek, $P$ ve $Q$'yu kaydetmek ve sonucu minörlerle kontrol etmek;
 - üreteçler ve bağıntılarla verilen değişmeli grubu bulmak, verilen mertebedeki değişmeli grupları ve her mertebedeki elemanlarını saymak;
 - bir tam sayı matrisinin Hermite normal biçimini hesaplamak, iki matrisin $\mathbb{Z}^n$'nin aynı alt grubunu üretip üretmediğine karar vermek ve $Ax = b$ denkleminin bütün tam sayı çözümlerini bulmak;
-- bir çizgenin kritik grubunu hesaplamak, çip ateşleme oynamak ve bir konfigürasyonun kalıcı olup olmadığını sınamak;
+- bir çizgenin kritik grubunu hesaplamak, çip ateşleme oynamak ve bir konfigürasyonun kalıcı olup olmadığını test etmek;
 - bir matrisin rasyonel ve Jordan biçimini $xI - A$ matrisinin Smith normal biçiminden okumak ve iki matrisin benzer olup olmadığına karar vermek;
 - katlı köklü doğrusal indirgeme bağıntılarını ve doğrusal diferansiyel denklemleri çözmek;
 - devirli modüllerin direkt toplamı olmayan modüller vermek.

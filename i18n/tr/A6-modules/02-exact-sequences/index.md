@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Modüllerden oluşan, biri ötekinin üstünde duran iki kısa tam dizi alın. Birinciden ikinciye inen üç dönüşüm de olsun. Her dönüşümün bir çekirdeği ve bir eş çekirdeği vardır, yani toplam altı modül vardır. Yılan lemması bunları tek bir tam dizide birleştirir. Ortadaki bağlantı, sağdaki bir çekirdekten soldaki bir koçekirdeğe giden bir dönüşümdür. @fig:exsq-opening bu dönüşümün diyagramdaki yolunu çizer. Lemma adını bu yoldan alır.
+Modüllerden oluşan, biri ötekinin üstünde duran iki kısa tam dizi alın. Birinciden ikinciye inen üç dönüşüm de olsun. Her dönüşümün bir çekirdeği ve bir koçekirdeği vardır, yani toplam altı modül vardır. Yılan lemması bunları tek bir tam dizide birleştirir. Ortadaki bağlantı, sağdaki bir çekirdekten soldaki bir koçekirdeğe giden bir dönüşümdür. @fig:exsq-opening bu dönüşümün diyagramdaki yolunu çizer. Lemma adını bu yoldan alır.
 
 ::: figure fig:exsq-opening {fig=a6-exsq-opening width=0.95}
 Yılan lemması. $0 \to A \to B \to C \to 0$ ve $0 \to A' \to B' \to C' \to 0$ kısa tam satırları $a$, $b$ ve $c$ dönüşümleriyle bağlanır. Bu dönüşümlerin çekirdekleri üstte, koçekirdekleri altta yer alır. $\delta$ bağlantı dönüşümü, $\ker c$ modülünden diyagramın içinden geçerek $\operatorname{coker} a$ modülüne gider.
@@ -18,11 +18,11 @@ A2 ve A4, bir modülün bir alt modülden ve bir bölüm modülünden kurulduğu
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
-- modüllerin bir dizisinin tam olduğunu kontrol etmek, bir dönüşümün çekirdeğini ve eş çekirdeğini bulmak ve bir problem için değişmeli bir diyagram çizmek;
+- modüllerin bir dizisinin tam olduğunu kontrol etmek, bir dönüşümün çekirdeğini ve koçekirdeğini bulmak ve bir problem için değişmeli bir diyagram çizmek;
 - beş lemmasını ve yılan lemmasını diyagram kovalamayla ispatlamak ve örneklerde bağlantı homomorfizmasını hesaplamak;
 - bir kısa tam dizinin parçalanıp parçalanmadığına karar vermek ve bir bölme halkası üzerindeki her kısa tam dizinin parçalandığını ispatlamak;
-- $\mathbb{Z}/p$ modülünün $\mathbb{Z}/p$ ile genişlemelerini denkliğe kadar listelemek ve denk genişlemeleri, izomorf orta terimlerden ayırmak;
-- çekirdeği ve eş çekirdeği sonlu olan bir dönüşümün indeksini hesaplamak ve bir bileşkenin indeksinin indekslerin çarpımı olduğunu ispatlamak;
+- $\mathbb{Z}/p$ modülünün $\mathbb{Z}/p$ ile genişlemelerini denklik farkıyla listelemek ve denk genişlemeleri, izomorf orta terimlerden ayırmak;
+- çekirdeği ve koçekirdeği sonlu olan bir dönüşümün indeksini hesaplamak ve bir bileşkenin indeksinin indekslerin çarpımı olduğunu ispatlamak;
 - serbest $\mathbb{Z}$-modüllerinden oluşan küçük bir kompleksin homolojisini hesaplamak ve homolojinin uzun tam dizisini kullanmak.
 
 ## Ön koşullar

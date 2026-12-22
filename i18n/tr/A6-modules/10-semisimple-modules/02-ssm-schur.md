@@ -32,7 +32,7 @@ $D$ bir bölme halkası, $R = M_n(D)$ ve $S = D^n$ olsun. $d \in D$ için $\rho_
 
 ## Cebirsel kapalı cisim üzerinde endomorfizmalar
 
-$k$ bir cisim olsun. Bir $k$-cebiri $R$, $k$'den $R$'nin merkezine giden bir halka homomorfizması olan bir halkadır. O zaman bir $R$-modül bir $k$-vektör uzayıdır ve her $c \in k$, $R$ ile değiştiği için bu uzay üzerinde bir $R$-doğrusal dönüşümle etki eder. Böylece $k$, skaler dönüşümler olarak $\operatorname{End}_R(S)$ içinde yer alır.
+$k$ bir cisim olsun. Bir $k$-cebiri $R$, $k$'den $R$'nin merkezine giden bir halka homomorfizması olan bir halkadır. O zaman bir $R$-modül bir $k$-vektör uzayıdır ve her $c \in k$, $R$'nin her elemanıyla değişmeli olduğu için bu uzay üzerinde bir $R$-doğrusal dönüşümle etki eder. Böylece $k$, skaler dönüşümler olarak $\operatorname{End}_R(S)$ içinde yer alır.
 
 ::: proposition prop:ssm-schur-closed (Cebirsel kapalı cisim üzerinde Schur lemması)
 $k$ cebirsel kapalı bir cisim, $R$ bir $k$-cebiri ve $S$, $\dim_k S$ sonlu olan basit bir $R$-modül olsun. O zaman her $R$-doğrusal $f : S \to S$ dönüşümü bir $c \in k$ için $c \cdot \mathrm{id}$ biçimindedir. Yani $\operatorname{End}_R(S) = k$ olur.
@@ -42,14 +42,14 @@ $k$ cebirsel kapalı bir cisim, $R$ bir $k$-cebiri ve $S$, $\dim_k S$ sonlu olan
 $f$ dönüşümü, sonlu boyutlu ve $S \neq 0$ olan uzayda $k$-doğrusaldır. $k$ cebirsel kapalı olduğundan karakteristik polinomunun $k$ içinde bir kökü $c$ vardır. Yani $f - c \cdot \mathrm{id}$ birebir değildir. Bu dönüşüm $R$-doğrusaldır, bu yüzden @thm:ssm-schur gereğince $0$'dır.
 :::
 
-$k$ üzerindeki koşul gereklidir. $\mathbb{R}$ üzerinde, $x^2 + 1$ indirgenemez olduğundan $S = \mathbb{R}[x]/(x^2 + 1)$ modülü $A = \mathbb{R}[x]$ üzerinde basittir. Onun $A$-doğrusal dönüşümleri, değişmeli $S$ halkasından alınan $a$ için $s \mapsto as$ dönüşümleridir (@thm:lmod-end-of-r, $R = S$ ile, çünkü $A$ modüle $S$ üzerinden etki eder). Yani $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$ olur. Bu, $\mathbb{R}$'den büyük bir bölme halkasıdır. $1, x$ tabanında $x$'in sınıfı, dik açılı $J$ dönmesi olarak etki eder. $J$ ile değişen dönüşümler $a I + b J$ biçimindedir ve $M_2(\mathbb{R})$ içindeki $\mathbb{C}$ kopyasını oluşturur.
+$k$ üzerindeki koşul gereklidir. $\mathbb{R}$ üzerinde, $x^2 + 1$ indirgenemez olduğundan $S = \mathbb{R}[x]/(x^2 + 1)$ modülü $A = \mathbb{R}[x]$ üzerinde basittir. Onun $A$-doğrusal dönüşümleri, değişmeli $S$ halkasından alınan $a$ için $s \mapsto as$ dönüşümleridir (@thm:lmod-end-of-r, $R = S$ ile, çünkü $A$ modüle $S$ üzerinden etki eder). Yani $\operatorname{End}_A(S) \cong \mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$ olur. Bu, $\mathbb{R}$'den büyük bir bölme halkasıdır. $1, x$ tabanında $x$'in sınıfı, dik açılı $J$ dönmesi olarak etki eder. $J$ ile değişmeli olan dönüşümler $a I + b J$ biçimindedir ve $M_2(\mathbb{R})$ içindeki $\mathbb{C}$ kopyasını oluşturur.
 
 Aynısı bir grup cebirinde de olur. $C_3 = \langle g \rangle$ devirli grubu, $x$'in sınıfı $u$ olmak üzere $g s = u s$ ile $S = \mathbb{Q}[x]/(x^2 + x + 1)$ üzerinde etki eder. $S$'nin $u$ altında değişmez bir alt uzayı $0$, bir doğru ya da $S$'dir. Bir $\mathbb{Q}s$ doğrusu $s$'yi bir özvektör yapardı, oysa $u$'nun rasyonel özdeğeri yoktur. Yani $S$ basit bir $\mathbb{Q}[C_3]$-modüldür ve $\operatorname{End}(S) \cong S \cong \mathbb{Q}(\omega)$, $\mathbb{Q}$ üzerinde $2$ boyutludur. Burada $\omega = e^{2\pi i/3}$ alınır. $\mathbb{C}$ üzerinde $u$ operatörünün $\omega$ ve $\omega^2$ olmak üzere iki özdeğeri vardır ve $\mathbb{C} \otimes_{\mathbb{Q}} S$ iki doğruya ayrışır. Bunların her birinin endomorfizma halkası $\mathbb{C}$'dir.
 
 Sonlu boyut da gereklidir. Rasyonel fonksiyonların $k(t)$ cismi, her cisim gibi, kendi üzerinde basit bir modüldür. Onun $k(t)$ üzerindeki endomorfizmaları, $k(t)$'nin elemanlarıyla çarpımlardır ve bu, $k$'den büyüktür (@exr:ssm-which-simple).
 
 ::: pitfall pit:ssm-schur-converse (Karşıtı doğru değildir)
-Endomorfizma halkası bir bölme halkası olan bir modül basit olmak zorunda değildir. $R = T_2(k)$, bir $k$ cismi üzerindeki üst üçgen matrisler ve $M = k^2$ sütun modülü olsun. Bir $R$-doğrusal dönüşüm, $E_{11}$, $E_{12}$ ve $E_{22}$ ile değişen bir $B$ matrisidir. Birinci koşul $B$'yi köşegen yapar, $B = \operatorname{diag}(a, b)$, ikinci koşul ise $a = b$ verir. Yani $\operatorname{End}_R(M) = k$ olur ve bu bir cisimdir. Ama $k e_1$ bir alt modüldür, bu yüzden $M$ basit değildir.
+Endomorfizma halkası bir bölme halkası olan bir modül basit olmak zorunda değildir. $R = T_2(k)$, bir $k$ cismi üzerindeki üst üçgen matrisler ve $M = k^2$ sütun modülü olsun. Bir $R$-doğrusal dönüşüm, $E_{11}$, $E_{12}$ ve $E_{22}$ ile değişmeli olan bir $B$ matrisidir. Birinci koşul $B$'yi köşegen yapar, $B = \operatorname{diag}(a, b)$, ikinci koşul ise $a = b$ verir. Yani $\operatorname{End}_R(M) = k$ olur ve bu bir cisimdir. Ama $k e_1$ bir alt modüldür, bu yüzden $M$ basit değildir.
 :::
 
 ::: check chk:ssm-schur

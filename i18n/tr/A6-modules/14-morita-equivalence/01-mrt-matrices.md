@@ -31,7 +31,7 @@ $$ \varphi_N \colon (E_{11}N)^n \to N, \qquad (x_1, \dots, x_n) \mapsto E_{11}x_
 dönüşümü bir $S$-modül izomorfizmasıdır.
 3. $L \mapsto L^n$ ve $U \mapsto \{m : (m, 0, \dots, 0) \in U\}$ dönüşümleri, $M$'nin alt modülleri ile $M^n$'nin alt modülleri arasında birbirinin tersi olan birebir örten eşlemelerdir ve içermeleri korurlar.
 
-Bir $f \colon M \to M'$ homomorfizması, $f$'yi her bileşene uygulayan $f^n$ dönüşümünü verir; $S$-doğrusal bir $g \colon N \to N'$ dönüşümü ise $E_{11}N$'yi $E_{11}N'$ içine gönderir. 1. ve 2. maddedeki izomorfizmalar bu dönüşümlerle değişir.
+Bir $f \colon M \to M'$ homomorfizması, $f$'yi her bileşene uygulayan $f^n$ dönüşümünü verir; $S$-doğrusal bir $g \colon N \to N'$ dönüşümü ise $E_{11}N$'yi $E_{11}N'$ içine gönderir. 1. ve 2. maddedeki izomorfizmalar bu dönüşümlerle değişmelidir.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ olur; burada $Ax$, $S$-modülü $(E_{11}N)^n$ içindeki çarpımdır. Demek ki $
 
 3. $L^n$ bir alt modüldür ve $\{m : (m, 0, \dots, 0) \in L^n\} = L$ olur. $U$, $M^n$'nin bir alt modülü olsun ve $L$, $(m, 0, \dots, 0) \in U$ olan $m$ elemanlarının kümesi olsun. $(rE_{11})(m, 0, \dots, 0) = (rm, 0, \dots, 0)$ olduğundan $L$ bir alt modüldür. $u \in U$ için $E_{1i}u$ sütunu $(u_i, 0, \dots, 0)$ olur, bu yüzden $u_i \in L$ olur. Tersine, $E_{i1}$ matrisi $(m, 0, \dots, 0)$ sütununu, $i$. yerinde $m$ bulunan sütuna taşır. Böylece $U = L^n$ olur ve iki dönüşüm birbirinin tersidir. İkisi de içermeleri korur.
 
-$f$ $R$-doğrusal olduğundan $f^n$ matrislerle değişir; $g$ ise her matrisle değişir, bu yüzden $E_{11}N$'yi $E_{11}N'$ içine gönderir ve $g\varphi_N = \varphi_{N'}g^n$ olur.
+$f$ $R$-doğrusal olduğundan $f^n$ matrislerle değişmelidir; $g$ ise her matrisle değişmelidir, bu yüzden $E_{11}N$'yi $E_{11}N'$ içine gönderir ve $g\varphi_N = \varphi_{N'}g^n$ olur.
 :::
 
 Madde 3 gereğince $M$, ancak ve ancak $M^n$ basit ise basittir; projektif modüller için aynısını @thm:mrt-keeps teoreminin 4. maddesi gösterir. `examples/A6/morita` içindeki `Glue` fonksiyonu, matrislerle verilen modüller için $\varphi_N$ dönüşümünü hesaplar (@alg:mrt-columns).
@@ -59,7 +59,7 @@ $\mathbb{F}_2$ üzerinde eşleşen kafesler. Solda: $M_2(\mathbb{F}_2)$ üzerind
 ::: algorithm alg:mrt-columns (Matrislerle verilen modüller için iki geçiş)
 Girdi: bir $p$ asalı, $n \geq 1$ ve $E_{ij}$ ile $t_kI$ için matrislerle verilen, $M_n(R)$ üzerinde bir $N = \mathbb{F}_p^D$ modülü, $R = \mathbb{F}_p\langle t_1, \dots, t_s \rangle$. Çıktı: $E_{11}N$ modülü ve $\varphi_N$'nin matrisi.
 
-1. $E_{ij}E_{kl}$ çarpımının $j = k$ için $E_{il}$, aksi hâlde $0$ olduğunu, $\sum_i E_{ii} = 1$ olduğunu ve her $t_kI$ matrisinin her $E_{ij}$ ile değiştiğini kontrol edin
+1. $E_{ij}E_{kl}$ çarpımının $j = k$ için $E_{il}$, aksi hâlde $0$ olduğunu, $\sum_i E_{ii} = 1$ olduğunu ve her $t_kI$ matrisinin her $E_{ij}$ ile değişmeli olduğunu kontrol edin
 2. Sütunları $E_{11}$'in görüntüsünün bir tabanı olan bir $B$ matrisi alın; her $k$ için, $t_k$'nin $E_{11}N$ üzerindeki $T_k$ etkisini bulmak üzere $BT_k = t_kB$ denklemini çözün
 3. $E_{j1}B$ bloklarını, $j = 1, \dots, n$, yan yana koyarak $\Phi$ matrisini oluşturun
 4. $\Phi$'nin tersinir olduğunu ve $(E_{11}N)^n$ üzerindeki etkiyi $N$ üzerindeki etkiye taşıdığını kontrol edin; $T_1, \dots, T_s$ ve $\Phi$ matrislerini döndürün
@@ -88,7 +88,7 @@ func Glue(m MatModule) (Mat, error) {
 }
 ```
 
-Adım 2'deki denklemin bir çözümü vardır, çünkü $t_k$, $E_{11}$ ile değişir ve bu yüzden $E_{11}$'in görüntüsünü kendi içine gönderir.
+Adım 2'deki denklemin bir çözümü vardır, çünkü $t_k$, $E_{11}$ ile değişmelidir ve bu yüzden $E_{11}$'in görüntüsünü kendi içine gönderir.
 
 ::: check chk:mrt-matrices
 1. $M_3(R)$ üzerindeki $R^3$ sütun modülünü hangi $R$-modülü verir?

@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:injf-baer
 1. $R = \mathbb{Z}/9$ halkasının idealleri $0$, $3R = \{0, 3, 6\}$ ve $R$'dir. $I = 3R$ ve bir $f: I \to R$ doğrusal dönüşümü için $c = f(3)$ olsun. O zaman $3c = f(9) = 0$ olur, yani bir $d$ için $c = 3d$ ve $g(x) = dx$ dönüşümü $f$'yi genişletir. $I = 0$ ve $I = R$ için ispatlanacak bir şey yoktur.
 2. $\mathbb{Z} \oplus \mathbb{Q}$ bölünebilir değildir, çünkü $2y = (1, 0)$ denkleminin çözümü yoktur. $\mathbb{Q}/\mathbb{Z} \oplus \mathbb{Q}$ bölünebilirdir, bu yüzden injektiftir. $\mathbb{Z}[1/2]$ içinde $3y = 1$ denkleminin çözümü yoktur. Yani yalnızca ikincisi injektiftir.
-3. $n = 2$ ve $d = 1$: $\mathbb{Z}/6$ içindeki $2$'nin katları $0$, $2$ ve $4$'tür.
+3. $n = 2$ ve $d = 1$: $2$'nin $\mathbb{Z}/6$ içindeki katları $0$, $2$ ve $4$'tür.
 :::
 
 ::: answer chk:injf-divisible
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:injf-local
-1. $f_{(2)}$, $\mathbb{Z}/4$ üzerinde $2$ ile çarpmadır ve $2$'yi sıfırlar. $f_{(3)}$, $\mathbb{Z}/3$ üzerinde $2$ ile çarpmadır ve birebir ve örtendir. Diğer asallarda iki taraf da $0$'dır. Yani $p = 2$ tek asaldır.
+1. $f_{(2)}$, $\mathbb{Z}/4$ üzerinde $2$ ile çarpmadır ve $2$'yi sıfırlar. $f_{(3)}$, $\mathbb{Z}/3$ üzerinde $2$ ile çarpmadır ve birebir ve örtendir. Diğer asallarda iki taraf da $0$'dır. Yani istenen tek asal $p = 2$'dir.
 2. $p \neq q$ sayısı $S = \mathbb{Z} \setminus q\mathbb{Z}$ içindedir ve $\mathbb{Z}/p$'yi sıfırlar. Bu yüzden $M_{(q)} \cong (\mathbb{Z}/q)_{(q)} \cong \mathbb{Z}/q$.
 3. $p = 2$ ve $p = 3$ için $6$ sayısı $\mathbb{Z}_{(p)}$ içinde tersinir değildir, bu yüzden $1$ görüntüde değildir. Diğer asallarda $6$ tersinirdir ve $f_{(p)}$ örtendir. @thm:injf-local-global gereğince $f$ örten değildir.
 :::
@@ -59,20 +59,20 @@ reviewed_by: ""
 :::
 
 ::: solution exr:injf-zp-tensor
-1. @eq:injf-zp-zn gereğince $\mathbb{Z}/p^k$ ve $0$, çünkü $q^k$, $\mathbb{Z}_{(p)}$ içinde tersinirdir ve $\mathbb{Z}/q^k$'yı sıfırlar.
+1. @eq:injf-zp-zn gereğince $\mathbb{Z}/p^k$ ve $0$, çünkü $q^k$, $\mathbb{Z}_{(p)}$ içinde tersinirdir ve $\mathbb{Z}/q^k$'yi sıfırlar.
 2. @prop:tnsm-direct-sums ve @eq:injf-zp-zn gereğince sonuç $\mathbb{Z}/3 \oplus \mathbb{Z}_{(3)}$'tür.
 3. $4$ sayısı $\{0, 3, 6, 9\}$'u sıfırlar ve $n \neq 0$ olan hiçbir $(x, n)$ elemanı sıfırdan farklı bir tam sayıyla sıfırlanmaz. Çekirdek $\{(x, 0) : x \in \{0, 3, 6, 9\}\}$'dur.
 :::
 
 ::: solution exr:injf-quotient-divisible
 1. $\pi: D \to D/H$ olsun ve $\pi(x)$ verilsin. $ny = x$ olacak şekilde $y$ seçin; o zaman $n\pi(y) = \pi(x)$. Bir toplamda ya da çarpımda her koordinatta bölün.
-2. $\mathbb{R}$ bölünebilirdir, bu yüzden bölümü $\mathbb{R}/\mathbb{Z}$ de bölünebilirdir. $\mathbb{C}^\times$ içinde $z = re^{i\theta}$ yazın. O zaman $w = r^{1/n} e^{i\theta/n}$ için $w^n = z$.
+2. $\mathbb{R}$ bölünebilirdir, bu yüzden bölüm grubu $\mathbb{R}/\mathbb{Z}$ de bölünebilirdir. $\mathbb{C}^\times$ içinde $z = re^{i\theta}$ yazın. O zaman $w = r^{1/n} e^{i\theta/n}$ için $w^n = z$.
 3. $\mathbb{Z} \subseteq \mathbb{Q}$.
 :::
 
 ::: solution exr:injf-prufer-index
 1. $H$'nin indeksi $n$ olsun. O zaman her $x$ için $nx \in H$, yani $n\mathbb{Z}(p^\infty) \subseteq H$. Ama grup bölünebilir olduğundan $n\mathbb{Z}(p^\infty) = \mathbb{Z}(p^\infty)$.
-2. $x \mapsto p^k x$ dönüşümü, grup bölünebilir olduğundan örtendir. Çekirdeği, mertebesi $p^k$'yı bölen $x$'lerin kümesidir, yani $H_k$.
+2. $x \mapsto p^k x$ dönüşümü, grup bölünebilir olduğundan örtendir. Çekirdeği, mertebesi $p^k$'yi bölen $x$'lerin kümesidir, yani $H_k$.
 3. 1\. maddenin ispatı her bölünebilir grup için, dolayısıyla $\mathbb{Q}$ için de geçerlidir. $\mathbb{Z}$ alt grubunun indeksi sonsuzdur, çünkü $\mathbb{Q}/\mathbb{Z}$ sonsuzdur.
 :::
 
@@ -109,7 +109,7 @@ reviewed_by: ""
 ::: solution exr:injf-compute
 1. $360 = 2^3 \cdot 3^2 \cdot 5$, bu yüzden yerelleştirmeler $\mathbb{Z}/8$, $\mathbb{Z}/9$ ve $\mathbb{Z}/5$'tir ve $8 \cdot 9 \cdot 5 = 360$.
 2. Değişmez çarpanlar $12 \mid 360 \mid 2520$'dir. $2$'de: $\mathbb{Z}/4 \oplus \mathbb{Z}/8 \oplus \mathbb{Z}/8$. $3$'te: $\mathbb{Z}/3 \oplus \mathbb{Z}/9 \oplus \mathbb{Z}/9$. $5$'te: $\mathbb{Z}/5 \oplus \mathbb{Z}/5$. $7$'de: $\mathbb{Z}/7$. Mertebeler $256$, $243$, $25$ ve $7$'dir; çarpımları $10886400 = 12 \cdot 360 \cdot 2520$. `TestLocalize` bunu kontrol eder.
-3. $12y = 1/8$ için: $j = 2$, $m = 3$ ve modulo $32$ için $m' = 11$, yani $y_0 = 11/32$. Çözümler $3/32$, $11/32$, $19/32$ ve $27/32$'dir. $12y = 1/9$ için: $j = 1$, $m = 4$ ve modulo $27$ için $m' = 7$. Çözümler $7/27$, $16/27$ ve $25/27$'dir. `TestDivide` ikisini de kontrol eder.
+3. $12y = 1/8$ için: $j = 2$, $m = 3$ ve $32$ modülünde $m' = 11$, yani $y_0 = 11/32$. Çözümler $3/32$, $11/32$, $19/32$ ve $27/32$'dir. $12y = 1/9$ için: $j = 1$, $m = 4$ ve $27$ modülünde $m' = 7$. Çözümler $7/27$, $16/27$ ve $25/27$'dir. `TestDivide` ikisini de kontrol eder.
 :::
 
 ::: solution exr:injf-lean
@@ -146,7 +146,7 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 ::: solution exr:injf-eckmannschopf1953
 1. $\mathbb{Q}$'nun sıfırdan farklı bir alt grubu, $a/b \neq 0$ olan bir eleman içerir ve o zaman $a = b \cdot a/b$ onun içinde sıfırdan farklı bir tam sayıdır. $\mathbb{Z}(p^\infty)$'nin sıfırdan farklı bir alt grubu, @prop:injf-prufer önermesinin 2. maddesi gereğince $H_1$'i içerir ve $H_1 \subseteq H_n$ olur; $H_n$, $\mathbb{Z}/p^n$'nin görüntüsüdür.
 2. $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$, bölünebilir olan $\mathbb{Z}(2^\infty) \oplus \mathbb{Z}(3^\infty)$ içindedir. Sıfırdan farklı bir alt grup, mertebesi $2$ ya da $3$ olan bir eleman içerir ve bu tür elemanlar yalnızca $H_1 \oplus H_1 \cong \mathbb{Z}/6$ içindedir. $\mathbb{Q}/\mathbb{Z}$'nin $\mathbb{Z}(5^\infty)$ alt grubu, $\mathbb{Z}/6$'nın görüntüsüyle $0$'da kesişir.
-3. $M$'nin esaslı olduğu bir alt modül zincirinin birleşimi yine böyledir, bu yüzden Zorn lemması $K$'yı verir. Yine Zorn lemmasıyla $L \cap K = 0$ olan maksimal bir $L \subseteq E$ seçin. O zaman $K \to E/L$ birebirdir ve $L$'nin seçimi gereğince görüntüsü esaslıdır. $E$ injektif olduğundan $K \to E$ içerme dönüşümü bir $h: E/L \to E$ dönüşümüne genişler. $h$'nin çekirdeği $K$'nın görüntüsüyle $0$'da kesişir, bu yüzden $h$ birebirdir. $h(E/L)$ görüntüsü $K$'yı içerir ve $M$ onun içinde esaslıdır. $K$'nın seçimi gereğince $h(E/L) = K$. Bu yüzden $E \to E/L \to K$, $K$ üzerinde birim dönüşümdür ve $K$, $E$'nin bir toplam terimidir. @exr:injf-products gereğince $K$ injektiftir.
+3. $M$'nin içlerinde esaslı olduğu alt modüllerden oluşan bir zincirin birleşimi de bu özelliktedir, bu yüzden Zorn lemması $K$'yi verir. Yine Zorn lemmasıyla $L \cap K = 0$ olan maksimal bir $L \subseteq E$ seçin. O zaman $K \to E/L$ birebirdir ve $L$'nin seçimi gereğince görüntüsü esaslıdır. $E$ injektif olduğundan $K \to E$ içerme dönüşümü bir $h: E/L \to E$ dönüşümüne genişler. $h$'nin çekirdeği $K$'nin görüntüsüyle $0$'da kesişir, bu yüzden $h$ birebirdir. $h(E/L)$ görüntüsü $K$'yi içerir ve $M$ onun içinde esaslıdır. $K$'nin seçimi gereğince $h(E/L) = K$. Bu yüzden $E \to E/L \to K$, $K$ üzerinde birim dönüşümdür ve $K$, $E$'nin bir toplam terimidir. @exr:injf-products gereğince $K$ injektiftir.
 :::
 
 ::: solution exr:injf-baer1940
@@ -158,6 +158,6 @@ example : ∀ (q : ℚ) (n : ℕ), n ≠ 0 → ∃ r : ℚ, n • r = q := by
 
 ::: solution exr:injf-lambek1964
 1. @thm:hadj-adjunction gereğince $\operatorname{Hom}_R(-, \operatorname{Hom}_R(N, E)) \cong \operatorname{Hom}_R(- \otimes_R N, E)$. $N$ düz ise sağ taraf birebir dönüşümleri örten dönüşümlere götürür. Tersine, @thm:injf-enough-injectives gereğince injektif olan $E = \operatorname{Hom}_{\mathbb{Z}}(R, \mathbb{Q}/\mathbb{Z})$ alın. O zaman $\operatorname{Hom}_R(N, E) \cong \operatorname{Hom}_{\mathbb{Z}}(R \otimes_R N, \mathbb{Q}/\mathbb{Z}) \cong N^+$ ve @prop:injf-lambek uygulanır.
-2. Bir sağ $R$-modül $A$ için $\varphi \mapsto (a \mapsto (n \mapsto \varphi(a \otimes n)))$ dönüşümü bir $(A \otimes_R N)^+ \cong \operatorname{Hom}_R(A, N^+)$ izomorfizmasıdır. İspatı, tarafları değiştirilmiş @thm:hadj-adjunction ispatıdır. @prop:injf-character önermesinin 2. maddesiyle birlikte @prop:injf-lambek ispatı hiçbir değişiklik olmadan uygulanır.
+2. Bir sağ $R$-modül $A$ için $\varphi \mapsto (a \mapsto (n \mapsto \varphi(a \otimes n)))$ dönüşümü bir $(A \otimes_R N)^+ \cong \operatorname{Hom}_R(A, N^+)$ izomorfizmasıdır. İspatı, tarafları yer değiştirmiş @thm:hadj-adjunction ispatıdır. @prop:injf-character önermesinin 2. maddesiyle birlikte @prop:injf-lambek ispatı hiçbir değişiklik olmadan uygulanır.
 3. Bir $\mathbb{Z}/2 \to \mathbb{Q}/\mathbb{Z}$ homomorfizması $1$'i $0$'a ya da $1/2$'ye gönderir, bu yüzden $(\mathbb{Z}/2)^+ \cong \mathbb{Z}/2$. $\mathbb{Z}/4$ üzerinde injektif değildir, çünkü $\mathbb{Z}/4$ içine giden $1 \mapsto 2$ birebir dönüşümü ayrışmaz: mertebesi $2$ olan tek alt grup $\{0, 2\}$'dir. Bu yüzden $\mathbb{Z}/2$ düz değildir; @chk:injf-flat bunu bulmuştu.
 :::

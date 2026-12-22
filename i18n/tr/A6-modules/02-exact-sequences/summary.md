@@ -18,6 +18,6 @@ reviewed_by: ""
 
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
-| $\operatorname{coker} f$ | bir modül homomorfizmasının eş çekirdeği, yani hedefinin görüntüsüne bölümü | @sec:exsq-diagrams |
-| $i(f)$ | bir $f$ dönüşümünün indeksi, eş çekirdeğinin mertebesinin çekirdeğin mertebesine oranı | @sec:exsq-index |
+| $\operatorname{coker} f$ | bir modül homomorfizmasının koçekirdeği, yani hedefinin, görüntüsüne göre bölüm modülü | @sec:exsq-diagrams |
+| $i(f)$ | bir $f$ dönüşümünün indeksi, koçekirdeğinin mertebesinin çekirdeğin mertebesine oranı | @sec:exsq-index |
 | $H_k(C)$ | bir $C$ zincir kompleksinin $k$ derecesindeki homolojisi | @sec:exsq-homology |

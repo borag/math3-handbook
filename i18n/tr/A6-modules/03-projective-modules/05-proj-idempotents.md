@@ -19,7 +19,7 @@ $R$ bir halka olsun.
 :::
 
 ::: proof
-1. $P$, $n$ elemanla üretiliyorsa ve projektifse, @thm:proj-equivalent içindeki biçim 4, görüntüsü $P$ ile izomorf olan $R^n$ üzerinde idempotent bir endomorfizma verir. Bu endomorfizma, $e^2 = e$ olacak şekilde $u \mapsto ue$ dönüşümüdür. Tersine, $R^n e$ modülü $e$'nin satırlarıyla üretilir ve madde 2 gereğince $R^n$'nin direkt toplam terimidir, dolayısıyla projektiftir.
+1. $P$, $n$ elemanla üretiliyorsa ve projektifse, @thm:proj-equivalent içindeki biçim 4, $R^n$ üzerinde, görüntüsü $P$'ye izomorf olan idempotent bir endomorfizma verir. Bu endomorfizma, $e^2 = e$ olacak şekilde $u \mapsto ue$ dönüşümüdür. Tersine, $R^n e$ modülü $e$'nin satırlarıyla üretilir ve madde 2 gereğince $R^n$'nin direkt toplam terimidir, dolayısıyla projektiftir.
 
 2. Bu, $u \mapsto ue$ idempotenti için @thm:lmod-summands-idempotents teoremidir.
 
@@ -33,11 +33,11 @@ Madde 3'ün karşıtı geçerli değildir. $f = g^{-1}eg$ ise $x \mapsto xg$ dö
 ## Bir cisim üzerinde iz ve rank
 
 ::: proposition prop:proj-trace-rank (Bir idempotentin izi)
-$k$ bir cisim olsun ve $e \in M_n(k)$, rankı $r$ olan idempotent bir matris olsun. O zaman $e$, $r$ tane bir içeren $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ matrisine eşleniktir ve $k$ içinde $\operatorname{tr} e = r \cdot 1$ olur. $M_n(k)$ içindeki iki idempotent, ancak ve ancak aynı ranka sahipse eşleniktir.
+$k$ bir cisim olsun ve $e \in M_n(k)$, rankı $r$ olan idempotent bir matris olsun. O zaman $e$, köşegeninde $r$ tane $1$ bulunan $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ matrisine eşleniktir ve $k$ içinde $\operatorname{tr} e = r \cdot 1$ olur. $M_n(k)$ içindeki iki idempotent, ancak ve ancak aynı ranka sahipse eşleniktir.
 :::
 
 ::: proof
-Sütunlar üzerinde işlem yapın. Sütunlar için @thm:proj-idempotent içindeki madde 2 gereğince $k^n = ek^n \oplus (1 - e)k^n$ ve $(1 - e)k^n = \ker e$. $ek^n$ üzerinde $e$ dönüşümü birimdir, çünkü $e(ev) = ev$. $\ker e$ üzerinde ise $0$'dır. $ek^n$ için $r$ vektörden oluşan bir taban alın ve ardından $\ker e$ için bir taban ekleyin. Bu tabanda $e$ matrisi $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ olur. İz eşleme altında değişmez, bu yüzden $\operatorname{tr} e = r \cdot 1$. Rankı $r$ olan iki idempotent aynı köşegen matrise eşleniktir, dolayısıyla birbirlerine de eşleniktir. Eşlenik matrisler aynı ranka sahiptir.
+Sütunlar üzerinde işlem yapın. Sütunlar için @thm:proj-idempotent içindeki madde 2 gereğince $k^n = ek^n \oplus (1 - e)k^n$ ve $(1 - e)k^n = \ker e$. $ek^n$ üzerinde $e$ dönüşümü birimdir, çünkü $e(ev) = ev$. $\ker e$ üzerinde ise $0$'dır. $ek^n$ için $r$ vektörden oluşan bir taban alın ve ardından $\ker e$ için bir taban ekleyin. Bu tabanda $e$'nin matrisi $\operatorname{diag}(1, \dots, 1, 0, \dots, 0)$ olur. İz eşleme altında değişmez, bu yüzden $\operatorname{tr} e = r \cdot 1$. Rankı $r$ olan iki idempotent aynı köşegen matrise eşleniktir, dolayısıyla birbirlerine de eşleniktir. Eşlenik matrisler aynı ranka sahiptir.
 :::
 
 @fig:proj-idempotent içindeki resim, ispattaki ayrışımı $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ için gösterir. $(1, 0)$, $(1, -1)$ tabanında matrisi $\operatorname{diag}(1, 0)$ olur, izi $1$ ve rankı $1$'dir. Karakteristik $p$ olduğunda iz, rankı yalnızca $p$ modülünde verir: $\mathbb{F}_2$ üzerinde $M_2(\mathbb{F}_2)$ içindeki birim matrisin izi $0$, rankı $2$'dir.
@@ -46,11 +46,11 @@ Sütunlar üzerinde işlem yapın. Sütunlar için @thm:proj-idempotent içindek
 $e = \begin{pmatrix} 1 & 1 \\ 0 & 0 \end{pmatrix}$ idempotenti $k^2$ uzayını, çekirdeği olan $(1, -1)$ doğrusu boyunca, görüntüsü olan $(1, 0)$ doğrusu üzerine izdüşürür. Her $v$, $v = ev + (v - ev)$ biçiminde ayrışır, dolayısıyla $k^2 = \operatorname{im} e \oplus \ker e$.
 :::
 
-$K$ kesirler cismi olan bir $R$ bölgesi üzerinde, $e \in M_n(R)$ idempotenti aynı zamanda $M_n(K)$ içinde de bir idempotenttir ve oradaki rankı hesaplayabileceğimiz bir sayıdır. $K = \mathbb{Q}(\sqrt{-5})$ olmak üzere $R = \mathbb{Z}[\sqrt{-5}]$ üzerindeki @eq:proj-ideal-idempotent matrisi için iz $1$'dir. Bu yüzden $K$ üzerindeki rank $1$'dir: $I$ idealinin rankı, bir idealin olması gerektiği gibi, $1$'dir.
+Kesirler cismi $K$ olan bir $R$ bölgesi üzerinde, $e \in M_n(R)$ idempotenti aynı zamanda $M_n(K)$ içinde de bir idempotenttir ve oradaki rankı hesaplayabileceğimiz bir sayıdır. $K = \mathbb{Q}(\sqrt{-5})$ olmak üzere $R = \mathbb{Z}[\sqrt{-5}]$ üzerindeki @eq:proj-ideal-idempotent matrisi için iz $1$'dir. Bu yüzden $K$ üzerindeki rank $1$'dir: $I$ idealinin rankı, bir idealin olması gerektiği gibi, $1$'dir.
 
-## Bir idempotenti makineyle sınamak
+## Bir idempotenti makineyle test etmek
 
-::: algorithm alg:proj-idempotent (İdempotent matris sınaması)
+::: algorithm alg:proj-idempotent (İdempotent matris testi)
 Girdi: $\mathbb{Z}$, $\mathbb{Q}$ ya da $\mathbb{Z}[\sqrt{-5}]$ üzerinde bir kare matris $e$. Çıktı: $e^2 = e$ olup olmadığı ve öyleyse $e$'nin izi ile kesirler cismi üzerindeki rankı.
 
 1. $e^2$'yi hesaplayın ve $e$ ile eleman eleman karşılaştırın. Farklıysa durun.

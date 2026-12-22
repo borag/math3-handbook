@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Denk genişlemeler
 
-İki modül $A$ ve $C$ verilsin. $A$'nın bir kopyasını içeren ve bölümü $C$ olan bütün $E$ modüllerini soruyoruz. A3 aynı soruyu gruplar için sormuştu. Modüllerde cevap daha düzenlidir ve bu kısım cevabı $A = C = \mathbb{Z}/p$ için çalışır.
+İki modül $A$ ve $C$ verilsin. $A$'nın bir kopyasını içeren ve bölüm modülü $C$ olan bütün $E$ modüllerini soruyoruz. A3 aynı soruyu gruplar için sormuştu. Modüllerde cevap daha düzenlidir ve bu kısım cevabı $A = C = \mathbb{Z}/p$ için bulur.
 
 ::: definition def:exsq-module-extension (Modül genişlemesi)
 $A$ ve $C$ sol $R$-modüller olsun. Bir $0 \to A \xrightarrow{f} E \xrightarrow{g} C \to 0$ kısa tam dizisine $C$'nin $A$ ile bir **modül genişlemesi** (extension of modules) denir. $C$'nin $A$ ile iki $E$ ve $E'$ genişlemesi için $\varphi f = f'$ ve $g' \varphi = g$ olacak biçimde, yani şu diyagramı değişmeli yapan bir $\varphi: E \to E'$ homomorfizması varsa bu genişlemelere *denk* denir:
@@ -22,7 +22,7 @@ Denklik, $E \cong E'$ olmasından daha fazlasını ister. İzomorfizma, $A$ üze
 ## ℤ/p'nin ℤ/p ile genişlemeleri
 
 ::: proposition prop:exsq-zp-extensions (ℤ/p'nin ℤ/p ile genişlemeleri)
-$p$ bir asal sayı olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile $\mathbb{Z}$-modül olarak genişlemelerinin tam $p$ sınıfı vardır. Bir sınıf parçalanandır ve orta modülü $\mathbb{Z}/p \oplus \mathbb{Z}/p$'dir. Diğer $p - 1$ sınıfın hepsinin orta modülü $\mathbb{Z}/p^2$'dir.
+$p$ bir asal sayı olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile $\mathbb{Z}$-modül olarak genişlemelerinin tam olarak $p$ sınıfı vardır. Bir sınıf parçalanandır ve orta modülü $\mathbb{Z}/p \oplus \mathbb{Z}/p$'dir. Diğer $p - 1$ sınıfın hepsinin orta modülü $\mathbb{Z}/p^2$'dir.
 :::
 
 ::: proof

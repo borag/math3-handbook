@@ -11,13 +11,13 @@ reviewed_by: ""
 $M_n(D)$ matris halkaları basittir ve sol Artin halkasıdır. Wedderburn 1908'de sonlu boyutlu cebirler için başka halka olmadığını ispatladı [@wedderburn1908]. Artin bunu 1927'de sol ideallerde iki zincir koşulunu da sağlayan halkalara genişletti [@artin1927]. Hopkins sonradan azalan zincir koşulunun yeterli olduğunu gösterdi [@hopkins1939]. Bunu Bölüm 12 açıklar. Aşağıdaki ispat yalnızca bu koşulu kullanır.
 
 ::: theorem thm:artw-wedderburn (Wedderburn teoremi)
-$R$, sol Artin olan bir basit halka olsun. O zaman bir bölme halkası $D$ ve bir $n \geq 1$ tam sayısı için $R \cong M_n(D)$ olur. $n$ tam sayısı tektir ve $D$ izomorfizma farkıyla tektir.
+$R$, sol Artin olan bir basit halka olsun. O zaman bir bölme halkası $D$ ve bir $n \geq 1$ tam sayısı için $R \cong M_n(D)$ olur. $n$ tam sayısı tek türlü belirlidir ve $D$ izomorfizma farkıyla tektir.
 :::
 
 İspat dört adımdan oluşur (@fig:artw-wedderburn-plan). $R$ halkasının bir minimal sol ideali $L$ vardır. Sonra ${}_R R$, $L$'nin kopyalarının toplamıdır. ${}_R R$'nin endomorfizmaları $R^{\mathrm{op}}$ halkasıdır ve $L^n$'nin endomorfizmaları matrislerdir.
 
 ::: figure fig:artw-wedderburn-plan {fig=a6-artw-wedderburn-plan width=1.0}
-@thm:artw-wedderburn ispatının dört adımı, $E = \operatorname{End}_R(L)$ ile. Artin koşulu $L$'yi verir, @lem:artw-minimal-semisimple $R \cong L^n$ eşitliğini verir, @thm:lmod-end-of-r $\operatorname{End}_R({}_R R) \cong R^{\mathrm{op}}$ eşitliğini verir ve @thm:ssm-end-isotypic matrisleri verir.
+@thm:artw-wedderburn ispatının dört adımı, $E = \operatorname{End}_R(L)$ ile. Artin koşulu $L$'yi verir, @lem:artw-minimal-semisimple $R \cong L^n$ izomorfizmasını verir, @thm:lmod-end-of-r $\operatorname{End}_R({}_R R) \cong R^{\mathrm{op}}$ izomorfizmasını verir ve @thm:ssm-end-isotypic matrisleri verir.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ Adım 4. $E = \operatorname{End}_R(L)$ olsun. Schur lemması (@thm:ssm-schur) ge
 $$ R^{\mathrm{op}} \cong \operatorname{End}_R({}_R R) \cong \operatorname{End}_R(L^n) \cong M_n(E) . $$
 Her iki tarafın karşıt halkasını alın. $A \mapsto A^{\mathsf{T}}$ devriği bir $M_n(E)^{\mathrm{op}} \cong M_n(E^{\mathrm{op}})$ izomorfizmasıdır, çünkü $E$'de hesaplanan $(AB)^{\mathsf{T}}$, $E^{\mathrm{op}}$'de hesaplanan $B^{\mathsf{T}} A^{\mathsf{T}}$'dir. Böylece $D = E^{\mathrm{op}}$ bir bölme halkası olmak üzere $R \cong M_n(D)$ olur.
 
-Teklik. $R \cong M_n(D) \cong M_m(D')$ olsun. @thm:artw-matrix-simple gereğince $R$'nin izomorfizma farkıyla tek bir basit modülü $S$ vardır ve $S \cong D^n$ olur. Bu modülün endomorfizma halkası $D^{\mathrm{op}}$'dir ve aynı zamanda $D'^{\mathrm{op}}$'dir, yani $D \cong D'$ olur. Sütunlar ${}_R R \cong S^n$ ve ${}_R R \cong S^m$ eşitliklerini verir. Jordan-Hölder teoremi (@thm:flen-jordan-holder) gereğince ${}_R R$'nin uzunluğu tektir, yani $n = m$ olur.
+Teklik. $R \cong M_n(D) \cong M_m(D')$ olsun. @thm:artw-matrix-simple gereğince $R$'nin izomorfizma farkıyla tek bir basit modülü $S$ vardır ve $S \cong D^n$ olur. Bu modülün endomorfizma halkası $D^{\mathrm{op}}$'dir ve aynı zamanda $D'^{\mathrm{op}}$'dir, yani $D \cong D'$ olur. Sütunlar ${}_R R \cong S^n$ ve ${}_R R \cong S^m$ izomorfizmalarını verir. Jordan-Hölder teoremi (@thm:flen-jordan-holder) gereğince ${}_R R$'nin uzunluğu tek türlü belirlidir, yani $n = m$ olur.
 :::
 
 $R = M_2(\mathbb{Q})$ için ispat bildiğimiz şeyi geri verir. İlk sütun $L = C_1$ bir minimal sol idealdir, ${}_R R = C_1 \oplus C_2 \cong L^2$ olur ve $E = \operatorname{End}_R(L) \cong \mathbb{Q}$ olur. Böylece $n = 2$ ile $R \cong M_2(\mathbb{Q})$ bulunur.
@@ -39,7 +39,7 @@ $R = M_2(\mathbb{Q})$ için ispat bildiğimiz şeyi geri verir. İlk sütun $L =
 Bölüm 9, @def:flen-left-artinian tanımından sonra sol ve sağ zincir koşullarının farklı olabileceğini belirtti (@prop:flen-left-not-right). Basit halkalarda bu koşullar örtüşür: sol Artin olan bir basit halka aynı zamanda sağ Artin'dir, çünkü $M_n(D)$ öyledir. Weyl cebiri gibi Artin olmayan bir basit halka, bir bölme halkası üzerinde matris halkası değildir (@prop:artw-weyl-simple).
 
 ::: pitfall pit:artw-artinian-needed
-Artin koşulu atılamaz, basitlik de atılamaz. Weyl cebiri basittir ama Artin değildir. $\mathbb{Z}/4$ halkası Artin'dir ama basit değildir ve $M_n(D)$ biçiminde değildir. Bu halka değişmelidir, değişmeli bir $M_n(D)$ cisimdir ve $\mathbb{Z}/4$'ün sıfırdan farklı nilpotent elemanı $2$ vardır. Ayrıca $2\mathbb{Z}/4$ sıfırdan farklı nilpotent bir idealdir (@sec:artw-nilpotent). Teoremin iki yanlı ideallerdeki koşulu değil, sol Artin koşulunu kullandığına dikkat edin: bir basit halkanın yalnızca iki tane iki yanlı ideali vardır, bu yüzden bu koşul her basit halkada sağlanır.
+Artin koşulu atılamaz, basitlik de atılamaz. Weyl cebiri basittir ama Artin değildir. $\mathbb{Z}/4$ halkası Artin'dir ama basit değildir ve $M_n(D)$ biçiminde değildir. Bu halka değişmelidir, değişmeli bir $M_n(D)$ cisimdir ve $\mathbb{Z}/4$'ün sıfırdan farklı nilpotent elemanı $2$ vardır. Ayrıca $2\mathbb{Z}/4$ sıfırdan farklı nilpotent bir idealdir (@sec:artw-nilpotent). Teoremin iki yanlı ideallerdeki koşulu değil, sol Artin koşulunu kullandığına dikkat edin: bir basit halkanın yalnızca iki tane iki yanlı ideali vardır, bu yüzden iki yanlı ideallerdeki koşul her basit halkada sağlanır.
 :::
 
 ## Başka halkalar üzerinde kuaterniyonlar
@@ -54,7 +54,7 @@ Böylece $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$ olur. Aynısı $2$'den farklı h
 
 ## Rieffel'in ispatı
 
-Rieffel 1965'te yarı basit modülleri kullanmayan, tek sayfalık bir ispat verdi [@rieffel1965]. $L$, bir $R$ halkasının sıfırdan farklı bir sol ideali olsun ve $E = \operatorname{End}_R(L)$ olsun. O zaman $L$, $f \cdot x = f(x)$ ile bir sol $E$-modüldür. Her $r \in R$ elemanı $\lambda(r) : L \to L$, $x \mapsto rx$ dönüşümünü verir. Bu dönüşüm her $f \in E$ ile değişir, dolayısıyla $\lambda(r) \in \operatorname{End}_E(L)$ olur ve $\lambda : R \to \operatorname{End}_E(L)$ bir halka homomorfizmasıdır.
+Rieffel 1965'te yarı basit modülleri kullanmayan, tek sayfalık bir ispat verdi [@rieffel1965]. $L$, bir $R$ halkasının sıfırdan farklı bir sol ideali olsun ve $E = \operatorname{End}_R(L)$ olsun. O zaman $L$, $f \cdot x = f(x)$ ile bir sol $E$-modüldür. Her $r \in R$ elemanı $\lambda(r) : L \to L$, $x \mapsto rx$ dönüşümünü verir. Bu dönüşüm her $f \in E$ ile değişmelidir, dolayısıyla $\lambda(r) \in \operatorname{End}_E(L)$ olur ve $\lambda : R \to \operatorname{End}_E(L)$ bir halka homomorfizmasıdır.
 
 ::: proposition prop:artw-rieffel (Rieffel teoremi)
 $R$ bir basit halka, $L$ sıfırdan farklı bir sol ideal ve $E = \operatorname{End}_R(L)$ olsun. O zaman $\lambda : R \to \operatorname{End}_E(L)$ bir halka izomorfizmasıdır.
@@ -63,7 +63,7 @@ $R$ bir basit halka, $L$ sıfırdan farklı bir sol ideal ve $E = \operatorname{
 ::: proof
 $\lambda$'nın çekirdeği iki yanlı bir idealdir. $1$'i içermez, çünkü $\lambda(1)$, $L \neq 0$ üzerinde birim dönüşümdür. Dolayısıyla çekirdek $0$'dır ve $\lambda$ birebirdir.
 
-$x \in L$ için sağdan çarpma $\rho_x : L \to L$, $y \mapsto yx$, sol $R$-modüllerin bir dönüşümüdür, yani $\rho_x \in E$ olur. $\varphi \in \operatorname{End}_E(L)$ ve $l \in L$ olsun. $\varphi$, $\rho_x$ ile değiştiği için her $x \in L$ için $\varphi(lx) = \varphi(l)x$ olur, yani
+$x \in L$ için sağdan çarpma $\rho_x : L \to L$, $y \mapsto yx$, sol $R$-modüllerin bir dönüşümüdür, yani $\rho_x \in E$ olur. $\varphi \in \operatorname{End}_E(L)$ ve $l \in L$ olsun. $\varphi$, $\rho_x$ ile değişmeli olduğu için her $x \in L$ için $\varphi(lx) = \varphi(l)x$ olur, yani
 $$ \varphi \circ \lambda(l) = \lambda(\varphi(l)) . $$ {#eq:artw-rieffel}
 Böylece $\lambda(L)$, $\operatorname{End}_E(L)$'nin bir sol idealidir. Şimdi $LR$, $R$'nin sıfırdan farklı iki yanlı bir idealidir, dolayısıyla $LR = R$ olur ve $l_i \in L$, $r_i \in R$ için $1 = \sum_i l_i r_i$ yazılır. @eq:artw-rieffel eşitliğinden,
 $$ \varphi = \varphi \circ \lambda(1) = \sum_i \varphi \circ \lambda(l_i) \circ \lambda(r_i) = \lambda\Bigl( \sum_i \varphi(l_i) r_i \Bigr) . $$

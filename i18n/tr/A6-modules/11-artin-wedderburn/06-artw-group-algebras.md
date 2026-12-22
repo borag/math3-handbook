@@ -18,9 +18,9 @@ Bütün $n_i$ değerleri $1$'dir ve $D_i$'ler cisimdir. $n = 12$ için dereceler
 $\mathbb{Q}[C_{12}]$ halkası, $12$'nin her böleni $d$ için bir tane olmak üzere altı $\mathbb{Q}(\zeta_d)$ cisminin çarpımı olarak; $\zeta_1 = 1$, $\zeta_2 = -1$ ve $\zeta_4 = i$. Her kutunun genişliği $\varphi(d)$ derecesidir ve genişlikler toplamı $12$ eder.
 :::
 
-$\mathbb{R}$ üzerinde $x^n - 1$ polinomunun gerçek kökleri $1$'dir, $n$ çiftse bir de $-1$'dir. Öteki kökler $\zeta, \bar\zeta$ çiftleri oluşturur. Her çiftin indirgenemez çarpanı $x^2 - 2\cos(2\pi j/n) x + 1$'dir ve $\mathbb{R}[x]$'in böyle bir çarpana göre modülü $\mathbb{C}$'dir. Çin kalan teoremi (@thm:rcrt-crt) gereğince
+$\mathbb{R}$ üzerinde $x^n - 1$ polinomunun gerçek kökleri $1$'dir, $n$ çiftse bir de $-1$'dir. Öteki kökler $\zeta, \bar\zeta$ çiftleri oluşturur. Her çiftin indirgenemez çarpanı $x^2 - 2\cos(2\pi j/n) x + 1$'dir ve $\mathbb{R}[x]$'in böyle bir çarpana göre bölüm halkası $\mathbb{C}$'dir. Çin kalan teoremi (@thm:rcrt-crt) gereğince
 $$ \mathbb{R}[C_n] \cong \mathbb{R}^a \times \mathbb{C}^b , \qquad a + 2b = n , $$
-olur; tek $n$ için $a = 1$, çift $n$ için $a = 2$'dir. Örneğin $\mathbb{R}[C_{12}] \cong \mathbb{R}^2 \times \mathbb{C}^5$. @eq:artw-qcn içindeki $d \geq 3$ olan her $\mathbb{Q}(\zeta_d)$ çarpanı $\varphi(d)/2$ tane $\mathbb{C}$ çarpanı verir.
+olur; $n$ tek sayı ise $a = 1$, $n$ çift sayı ise $a = 2$'dir. Örneğin $\mathbb{R}[C_{12}] \cong \mathbb{R}^2 \times \mathbb{C}^5$. @eq:artw-qcn içindeki $d \geq 3$ olan her $\mathbb{Q}(\zeta_d)$ çarpanı $\varphi(d)/2$ tane $\mathbb{C}$ çarpanı verir.
 
 ## $S_3$ simetrik grubu
 
@@ -71,12 +71,12 @@ Her $C$ sınıfı için bir tane olan $z_C = \sum_{g \in C} g$ sınıf toplamlar
 :::
 
 ::: proof
-Maschke teoremi gereğince $\mathbb{C}[G]$ yarı basit bir $\mathbb{C}$-cebiridir. @cor:artw-closed gereğince bir $r$ için $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$'dir ve $|G| = \sum n_i^2$'dir. $M_n(\mathbb{C})$'nin merkezi $\mathbb{C} I$'dır (@prop:rng-matrix-center), dolayısıyla çarpımın merkezinin boyutu $r$'dir. $x = \sum_g a_g g$ olsun. $h \in G$ için $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. $G$, $\mathbb{C}[G]$'yi gerdiğinden $x$ ancak ve ancak her $h \in G$ ile değişiyorsa merkezîdir. $G$ bir taban olduğundan bu, ancak ve ancak her $g$ ve $h$ için $a_{hgh^{-1}} = a_g$ ise, yani $g \mapsto a_g$ her eşlenik sınıfı üzerinde sabit ise doğrudur (@def:act-conjugacy-class). Sınıf toplamları bu $x$'lerin bir tabanıdır, dolayısıyla $r$ sınıf sayısıdır.
+Maschke teoremi gereğince $\mathbb{C}[G]$ yarı basit bir $\mathbb{C}$-cebiridir. @cor:artw-closed gereğince bir $r$ için $\prod_{i=1}^{r} M_{n_i}(\mathbb{C})$'dir ve $|G| = \sum n_i^2$'dir. $M_n(\mathbb{C})$'nin merkezi $\mathbb{C} I$'dır (@prop:rng-matrix-center), dolayısıyla çarpımın merkezinin boyutu $r$'dir. $x = \sum_g a_g g$ olsun. $h \in G$ için $hxh^{-1} = \sum_g a_g \, hgh^{-1}$. $G$, $\mathbb{C}[G]$'yi gerdiğinden $x$ ancak ve ancak her $h \in G$ ile değişmeliyse merkezîdir. $G$ bir taban olduğundan bu, ancak ve ancak her $g$ ve $h$ için $a_{hgh^{-1}} = a_g$ ise, yani $g \mapsto a_g$ her eşlenik sınıfı üzerinde sabit ise doğrudur (@def:act-conjugacy-class). Sınıf toplamları bu $x$'lerin bir tabanıdır, dolayısıyla $r$ sınıf sayısıdır.
 :::
 
 Aşikâr modül bir tane $n_i = 1$ verir. 3 sınıfı olan $S_3$ için $6 = 1 + n_2^2 + n_3^2$ eşitliği $1 + 1 + 4$'ü zorunlu kılar. $D_4$ ve $Q_8$ gruplarının ikisinin de büyüklükleri $1, 1, 2, 2, 2$ olan $5$ sınıfı vardır. O zaman $8 = 1 + n_2^2 + \dots + n_5^2$ eşitliği $8 = 1 + 1 + 1 + 1 + 4$'ü zorunlu kılar, yani
 $$ \mathbb{C}[D_4] \cong \mathbb{C}[Q_8] \cong \mathbb{C}^4 \times M_2(\mathbb{C}) . $$
-Gruplar izomorf değildir, çünkü $D_4$'ün mertebesi $2$ olan $5$ elemanı, $Q_8$'in ise bir elemanı vardır (@fig:artw-dimensions). Demek ki karmaşık grup cebiri grubu belirlemez.
+Gruplar izomorf değildir, çünkü $D_4$'ün mertebesi $2$ olan $5$ elemanı, $Q_8$'in ise tek bir elemanı vardır (@fig:artw-dimensions). Demek ki karmaşık grup cebiri grubu belirlemez.
 
 ::: figure fig:artw-dimensions {fig=a6-artw-dimensions width=0.95}
 $D_4$ ve $Q_8$ grupları. Solda eşlenik sınıflarının büyüklükleri $1, 1, 2, 2, 2$. Sağda $\mathbb{C}[G]$'nin blokları: dört $1 \times 1$ blok ve bir $2 \times 2$ blok. $D_4$'ün mertebesi $2$ olan $5$ elemanı, $Q_8$'in $1$ elemanı olmasına rağmen iki satır aynıdır.
@@ -94,7 +94,7 @@ Girdi: sonlu bir $G$ grubunun çarpım tablosu. Çıktı: $\mathbb{Q}[G]$'nin me
 3. $z_1, \dots, z_r$ değerlerini döndürün
 :::
 
-`examples/A6/wedderburn` içindeki `Center` yöntemi algoritmayı izler. Ayrıca her sınıf toplamının her $h \in G$ ile değiştiğini ve $r$'nin, rank olarak hesaplanan merkez boyutuna eşit olduğunu kontrol eder:
+`examples/A6/wedderburn` içindeki `Center` yöntemi algoritmayı izler. Ayrıca her sınıf toplamının her $h \in G$ ile değişmeli olduğunu ve $r$'nin, rank olarak hesaplanan merkez boyutuna eşit olduğunu kontrol eder:
 
 ```go file=examples/A6/wedderburn/wedderburn.go region=center
 var sums []Elem

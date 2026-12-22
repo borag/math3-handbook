@@ -22,10 +22,10 @@ $$ d\,(1 \otimes 1) = u\,(m \otimes 1) + v\,(1 \otimes n) = u\,(0 \otimes 1) + v
 Böylece grubun en çok $d$ elemanı vardır ve örten $\tilde\mu$ dönüşümü birebir ve örtendir.
 :::
 
-$\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içinde $d = 2$ olur. Bu yüzden $ab$ tek olduğunda $a \otimes b$ saf tensörü $1 \otimes 1$'dir, aksi hâlde $0$'dır (@fig:tnsm-cyclic).
+$\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içinde $d = 2$ olur. Bu yüzden $ab$ tek sayı olduğunda $a \otimes b$ saf tensörü $1 \otimes 1$'dir, aksi hâlde $0$'dır (@fig:tnsm-cyclic).
 
 ::: figure fig:tnsm-cyclic {fig=a6-tnsm-cyclic width=0.95}
-$\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içindeki $24$ $(a, b)$ ikilisi için $a \otimes b$ saf tensörleri. $a$ satırlar boyunca, $b$ sütunlar boyunca gider. Her biri $ab\,(1 \otimes 1)$ ve $2\,(1 \otimes 1) = 0$ olduğundan, $a$ ve $b$ tek olan altı boyalı hücre $1 \otimes 1$'dir, diğer $18$ hücre $0$'dır.
+$\mathbb{Z}/4 \otimes \mathbb{Z}/6$ içindeki $24$ $(a, b)$ ikilisi için $a \otimes b$ saf tensörleri. $a$ satırlar boyunca, $b$ sütunlar boyunca gider. Her biri $ab\,(1 \otimes 1)$ ve $2\,(1 \otimes 1) = 0$ olduğundan, $a$'sı ve $b$'si tek sayı olan altı boyalı hücre $1 \otimes 1$'dir, diğer $18$ hücre $0$'dır.
 :::
 
 $\mathbb{Z}/4 \otimes \mathbb{Z}/9$ örneğindeki gibi mertebeler aralarında asal olduğunda sonuç $0$'dır. Ayrıca @prop:tnsm-unit gereğince $\mathbb{Z} \otimes \mathbb{Z}/n \cong \mathbb{Z}/n$ olur. Bu, $\mathbb{Z}$ yerine $\mathbb{Z}/0$ okunduğunda önermenin kendisidir.
@@ -63,7 +63,7 @@ $\mathbb{Z} \otimes \mathbb{Z}/2$ içinde $2 \otimes 1 = 1 \otimes 2 = 1 \otimes
 
 Böylece $\iota : 2\mathbb{Z} \to \mathbb{Z}$ içerme dönüşümü birebirdir, ama $\iota \otimes \mathrm{id}$ sıfırdan farklı $2 \otimes 1$ tensörünü $0$'a gönderir (@sec:tnsm-right-exact).
 
-## Bir ideal ile bölümler
+## Bir ideale göre bölümler
 
 @prop:tnsm-cyclic-groups, $\mathbb{Z}/m\mathbb{Z}$'den herhangi bir bölüm halkasına genişler. $R$ halkasının iki yanlı bir $I$ ideali ve bir $M$ sol $R$-modülü için $IM$, $a \in I$ ve $m \in M$ olmak üzere $am$ elemanlarının ürettiği alt grup olsun. $r(am) = (ra)m$ olduğundan bu bir alt modüldür.
 

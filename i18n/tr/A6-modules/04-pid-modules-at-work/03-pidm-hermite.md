@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Yalnızca satır hareketleri
+## Yalnızca satır işlemleri
 
-Smith normal biçimi satırlar ve sütunlar üzerinde hareketler kullanır. Satır hareketleri, satırların gerdiği alt grubu korur: $H = UA$ ise ve $U$, $\mathbb{Z}$ üzerinde tersinirse, $H$'nin her satırı $A$'nın satırlarının bir tam sayı kombinasyonudur ve $A = U^{-1}H$'nin her satırı da $H$'nin satırlarının bir tam sayı kombinasyonudur. Yalnızca satır hareketleriyle genel olarak köşegen bir matrise ulaşamayız ama bir basamak yapısına ulaşabiliriz ve bir kural daha eklenirse bu basamak yapısı tek olur.
+Smith normal biçimi satırlar ve sütunlar üzerinde işlemler kullanır. Satır işlemleri, satırların gerdiği alt grubu korur: $H = UA$ ise ve $U$, $\mathbb{Z}$ üzerinde tersinirse, $H$'nin her satırı $A$'nın satırlarının bir tam sayı bileşimidir ve $A = U^{-1}H$'nin her satırı da $H$'nin satırlarının bir tam sayı bileşimidir. Yalnızca satır işlemleriyle genel olarak köşegen bir matrise ulaşamayız ama bir basamak yapısına ulaşabiliriz ve bir kural daha eklenirse bu basamak yapısı tek olur.
 
 ::: definition def:pidm-hermite-form (Hermite normal biçimi)
 $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşullar sağlandığında **Hermite normal biçimi** (Hermite normal form) içindedir:
@@ -19,7 +19,7 @@ $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşull
 4. her pivotun üstündeki elemanlar indirgenmiştir: $k < i$ için $0 \leq h_{k j_i} < h_{i j_i}$.
 :::
 
-Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır hareketleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
+Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır işlemleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
 
 ::: theorem thm:pidm-hermite (Hermite normal biçimi)
 $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
@@ -29,19 +29,19 @@ $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
 :::
 
 ::: proof
-1. Sütunları soldan sağa gideriz ve bulunan pivotların sayısını $r$ ile sayarız. Başlangıçta $r = 0$ olur. $j$ sütununda $r + 1, \dots, m$ satırlarındaki elemanlara bakın. Hepsi $0$ ise sonraki sütuna geçin. Aksi hâlde bunlara satır hareketleriyle Öklid algoritmasını uygulayın. Sıfırdan farklı en küçük $|h_{ij}|$ değerine sahip bir satırı $r + 1$ numaralı satıra taşıyın ve alttaki her satırdan, kalanlı bölmenin verdiği katı kadar $r + 1$ numaralı satırı çıkarın. Her tur ya $r + 1$ numaralı satırın altında sıfırlarla biter ya da sıfırdan farklı en küçük mutlak değeri küçültür, dolayısıyla durur. $r + 1$ numaralı satırın elemanı negatifse satırın işaretini değiştirin. Sonra her $k \leq r$ için $k$ numaralı satırdan $\lfloor h_{kj} / h_{r+1, j} \rfloor$ çarpı $r + 1$ numaralı satırı çıkarın. Bu, $h_{kj}$'yi $[0, h_{r+1, j})$ içine koyar. Sonra $r$'ye $1$ ekleyin. Bu hareketler üstteki satırları yalnızca $j$ ve sonraki sütunlarda değiştirir, böylece önceki pivotlar üzerindeki iş bozulmaz. Her hareket, soldan tersinir bir matrisle çarpmadır ve $U$ bunların çarpımıdır.
+1. Sütunları soldan sağa gideriz ve bulunan pivotların sayısını $r$ ile sayarız. Başlangıçta $r = 0$ olur. $j$ sütununda $r + 1, \dots, m$ satırlarındaki elemanlara bakın. Hepsi $0$ ise sonraki sütuna geçin. Aksi hâlde bunlara satır işlemleriyle Öklid algoritmasını uygulayın. Sıfırdan farklı en küçük $|h_{ij}|$ değerine sahip bir satırı $r + 1$ numaralı satıra taşıyın ve alttaki her satırdan, $r + 1$ numaralı satırın kalanlı bölmeyle bulunan katını çıkarın. Her tur ya $r + 1$ numaralı satırın altında sıfırlarla biter ya da sıfırdan farklı en küçük mutlak değeri küçültür, dolayısıyla durur. $r + 1$ numaralı satırın elemanı negatifse satırın işaretini değiştirin. Sonra her $k \leq r$ için $k$ numaralı satırdan $\lfloor h_{kj} / h_{r+1, j} \rfloor$ çarpı $r + 1$ numaralı satırı çıkarın. Bu, $h_{kj}$'yi $[0, h_{r+1, j})$ içine koyar. Sonra $r$'ye $1$ ekleyin. Bu işlemler üstteki satırları yalnızca $j$ ve sonraki sütunlarda değiştirir, böylece önceki pivotlar üzerindeki iş bozulmaz. Her işlem, soldan tersinir bir matrisle çarpmadır ve $U$ bunların çarpımıdır.
 
 2. $H$, satırları $h_1, \dots, h_m$ ve pivotları $p_i = h_{i j_i}$ olan Hermite normal biçiminde bir matris olsun ve $\Lambda$ onun satırlarının gerdiği alt grup olsun. Bu alt grup aynı zamanda $A$'nın satırlarının da gerdiği alt gruptur. Her $v \in \Lambda$, $v = \sum_{i \leq r} c_i h_i$ biçimindedir ve $c_i$ tam sayıdır. $c_s$ sıfırdan farklı ilk katsayıysa, basamak yapısı $v$'nin sıfırdan farklı ilk elemanının $j_s$ sütunundaki $c_s p_s$ olduğunu gösterir. Yani $j_1, \dots, j_r$ pivot sütunları, $\Lambda$'nın bir vektörünün sıfırdan farklı ilk elemanını taşıdığı sütunlardır. $p_s$ pivotu, $j_s$ sütununda başlayan $\Lambda$ vektörlerinin en küçük pozitif ilk elemanıdır. İkisi de yalnızca $\Lambda$'ya bağlıdır.
 
-Şimdi $H'$, satırları $h'_i$ olan ve $\Lambda$'yı geren, Hermite normal biçiminde ikinci bir matris olsun. Pivot sütunları ve pivotları aynıdır. Bir $i \leq r$ için $h_i \neq h'_i$ olduğunu varsayalım. $d = h_i - h'_i$ farkı $\Lambda$ içindedir ve $j_i$'ye kadar olan sütunlarda $0$'dır, çünkü iki satır da orada $p_i$ ile başlar. $d = \sum c_k h_k$ yazın. Önceki paragraf gereğince sıfırdan farklı ilk katsayı, $s > i$ olan bir $c_s$'dir ve $d$'nin $j_s$ sütunundaki elemanı $c_s p_s \neq 0$'dır. Ama koşul 4 gereğince hem $h_{i j_s}$ hem de $h'_{i j_s}$, $[0, p_s)$ içindedir, bu yüzden farklarının mutlak değeri $p_s$'den küçüktür. Bu bir çelişkidir, dolayısıyla $H = H'$.
+Şimdi $H'$, satırları $h'_i$ olan ve $\Lambda$'yı geren, Hermite normal biçiminde ikinci bir matris olsun. Pivot sütunları ve pivotları aynıdır. Bir $i \leq r$ için $h_i \neq h'_i$ olduğunu varsayalım. $d = h_i - h'_i$ farkı $\Lambda$ içindedir ve $j_i$ dahil, $j_i$'ye kadar olan sütunlarda $0$'dır, çünkü iki satır da orada $p_i$ ile başlar. $d = \sum c_k h_k$ yazın. Önceki paragraf gereğince sıfırdan farklı ilk katsayı, $s > i$ olan bir $c_s$'dir ve $d$'nin $j_s$ sütunundaki elemanı $c_s p_s \neq 0$'dır. Ama koşul 4 gereğince hem $h_{i j_s}$ hem de $h'_{i j_s}$, $[0, p_s)$ içindedir, bu yüzden farklarının mutlak değeri $p_s$'den küçüktür. Bu bir çelişkidir, dolayısıyla $H = H'$.
 
 $B = VA$ ise $A$ ile $B$'nin satırları aynı $\Lambda$'yı gerer, bu yüzden aynı Hermite normal biçimine sahiptirler. Tersine, $UA = H = U'B$ ise $B = U'^{-1}UA$ olur.
 :::
 
-Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölümünü izomorfizma farkıyla betimler ve birçok farklı alt grubun bölümleri izomorftur.
+Teorem, $\mathbb{Z}^n$'nin alt grupları için bir normal biçim verir, çünkü her alt grup sonlu sayıda vektörle gerilir (@thm:fab-subgroup-free). Smith normal biçimi bunu yapamaz: o, $\mathbb{Z}^n / \Lambda$ bölüm grubunu izomorfizma farkıyla betimler ve birçok farklı alt grubun bölüm grupları izomorftur.
 
 ::: example ex:pidm-hermite-circulant (Dairesel matris)
-@ex:pidm-circulant içindeki dairesel matrisin satırlarını alın. Sütun 1'in en küçük elemanı $2$'dir ve satır 2'dedir. $R_1$ ile $R_2$'yi değiştirin, sonra $R_2 - 2R_1$ ve $R_3 - 3R_1$ işlemlerini yapın:
+@ex:pidm-circulant içindeki dairesel matrisin satırlarını alın. Sütun 1'in en küçük elemanı $2$'dir ve satır 2'dedir. $R_1$ ile $R_2$'nin yerini değiştirin, sonra $R_2 - 2R_1$ ve $R_3 - 3R_1$ işlemlerini yapın:
 $$ \begin{pmatrix} 4 & 6 & 2 \\ 2 & 4 & 6 \\ 6 & 2 & 4 \end{pmatrix} \to \begin{pmatrix} 2 & 4 & 6 \\ 0 & -2 & -10 \\ 0 & -10 & -14 \end{pmatrix} \to \begin{pmatrix} 2 & 4 & 6 \\ 0 & -2 & -10 \\ 0 & 0 & 36 \end{pmatrix} \to \begin{pmatrix} 2 & 0 & -14 \\ 0 & 2 & 10 \\ 0 & 0 & 36 \end{pmatrix} \to \begin{pmatrix} 2 & 0 & 22 \\ 0 & 2 & 10 \\ 0 & 0 & 36 \end{pmatrix} . $$
 İkinci adım $R_3 - 5R_2$'dir. Üçüncü adım $R_2$'nin işaretini değiştirir ve yeni pivot $2$'nin üstündeki $4$'ü $R_1 - 2R_2$ ile indirger. Sonuncusu $36$'nın üstündeki elemanları indirger: $-14 = (-1) \cdot 36 + 22$ olduğundan $R_1 + R_3$ yapılır ve $10$ zaten $[0, 36)$ içindedir. Pivotların çarpımı $2 \cdot 2 \cdot 36 = 144 = \det A$'dır.
 :::
@@ -60,7 +60,7 @@ Girdi: $m \times n$ boyutlu bir tam sayı matrisi $A$. Çıktı: Hermite normal 
 7. | $r \gets r + 1$
 8. $H$, $U$ ve $r$ değerlerini döndürün
 
-$H$ üzerindeki her hareket $U$ üzerinde de yapılır. Algoritmanın yazdığı her sayı, tersinir tam sayı matrislerinin çarpımının $A$ ile çarpımının bir elemanıdır ama büyük matrislerde bu elemanlar hızla büyüyebilir.
+$H$ üzerindeki her işlem $U$ üzerinde de yapılır. Algoritmanın yazdığı her sayı, tersinir tam sayı matrislerinin çarpımının $A$ ile çarpımının bir elemanıdır ama büyük matrislerde bu elemanlar hızla büyüyebilir.
 :::
 
 $U$'yu $H$'nin yanında tutan `examples/A6/pidwork` içindeki adım 5, 6 ve 7:
@@ -95,7 +95,7 @@ $(3, 1)$ ve $(1, 3)$ vektörlerinin gerdiği, indeksi $8$ olan $\Lambda \subsete
 :::
 
 ::: figure fig:pidm-sublattices {fig=a6-pidm-sublattices width=0.95}
-$\mathbb{Z}^2$ içindeki indeksi $4$ olan yedi alt grup; her birinin Hermite tabanı $(a, b)$, $(0, d)$ ve bölümü gösterilmiştir. Altı bölüm $\mathbb{Z}/4$'tür; ortadaki $2\mathbb{Z}^2$ alt grubunun bölümü $\mathbb{Z}/2 \oplus \mathbb{Z}/2$'dir.
+$\mathbb{Z}^2$ içindeki indeksi $4$ olan yedi alt grup; her birinin Hermite tabanı $(a, b)$, $(0, d)$ ve bölüm grubu gösterilmiştir. Altı bölüm grubu $\mathbb{Z}/4$'tür; ortadaki $2\mathbb{Z}^2$ alt grubunun bölüm grubu $\mathbb{Z}/2 \oplus \mathbb{Z}/2$'dir.
 :::
 
 $\mathbb{Z}^3$ içinde aynı sayım üst üçgen matrislerle işler. @exr:pidm-hermite-count indeksi $p$ olan alt grupları sayar.
@@ -115,13 +115,13 @@ yani çözümler $x_0 + Rq_{r+1} + \dots + Rq_n$ kümesini oluşturur; burada $x
 :::
 
 ::: proof
-$Q$, $R$ üzerinde tersinir olduğundan $y \mapsto Qy$ dönüşümü $R^n$'nin kendisi üzerine birebir örten bir dönüşümdür. $P$ tersinir olduğundan $Ax = b$ eşitliği ancak ve ancak $PAx = Pb$ ise geçerlidir. Yani $x = Qy$, ancak ve ancak $Dy = c$ ise $Ax = b$'yi çözer. $Dy = c$ sisteminin $i$ numaralı satırı, $i \leq r$ için $d_i y_i = c_i$ ve $i > r$ için $0 = c_i$ der. $R$ bir bölge olduğundan bu denklemlerin çözümü ancak ve ancak madde 1'in koşulları sağlanırsa vardır ve o zaman $i \leq r$ için $y_i = c_i / d_i$ olur, $y_{r+1}, \dots, y_n$ ise serbesttir. Bu, madde 2'dir. Madde 3 için $b = 0$ alın, yani $c = 0$: çözümler $y = (0, \dots, 0, t_{r+1}, \dots, t_n)$ olan $Qy$ vektörleridir, yani $\sum t_k q_k$ kombinasyonlarıdır. $q_k$'lar tersinir $Q$ matrisinin sütunları olduğundan doğrusal bağımsızdır.
+$Q$, $R$ üzerinde tersinir olduğundan $y \mapsto Qy$ dönüşümü $R^n$'nin kendisi üzerine birebir örten bir dönüşümdür. $P$ tersinir olduğundan $Ax = b$ eşitliği ancak ve ancak $PAx = Pb$ ise geçerlidir. Yani $x = Qy$, ancak ve ancak $Dy = c$ ise $Ax = b$'yi çözer. $Dy = c$ sisteminin $i$ numaralı satırı, $i \leq r$ için $d_i y_i = c_i$ ve $i > r$ için $0 = c_i$ der. $R$ bir bölge olduğundan bu denklemlerin çözümü ancak ve ancak madde 1'in koşulları sağlanırsa vardır ve o zaman $i \leq r$ için $y_i = c_i / d_i$ olur, $y_{r+1}, \dots, y_n$ ise serbesttir. Bu, madde 2'dir. Madde 3 için $b = 0$ alın, yani $c = 0$: çözümler $y = (0, \dots, 0, t_{r+1}, \dots, t_n)$ olan $Qy$ vektörleridir, yani $\sum t_k q_k$ bileşimleridir. $q_k$'lar tersinir $Q$ matrisinin sütunları olduğundan doğrusal bağımsızdır.
 :::
 
 $\det A \neq 0$ olan kare bir $A$ için teorem, A3'teki @exr:fab-smith-1861 testini verir.
 
 ::: example ex:pidm-system (Üç bilinmeyenli iki denklemlik bir sistem)
-$2x_1 + 4x_2 + 6x_3 = b_1$, $4x_1 + 6x_2 + 8x_3 = b_2$ sistemini tam sayılarda çözün. $C_2 - 2C_1$, $C_3 - 3C_1$, $R_2 - 2R_1$, $C_3 - 2C_2$ ve $-R_2$ hareketleri şunu verir:
+$2x_1 + 4x_2 + 6x_3 = b_1$, $4x_1 + 6x_2 + 8x_3 = b_2$ sistemini tam sayılarda çözün. $C_2 - 2C_1$, $C_3 - 3C_1$, $R_2 - 2R_1$, $C_3 - 2C_2$ ve $-R_2$ işlemleri şunu verir:
 $$ PAQ = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \end{pmatrix}, \qquad P = \begin{pmatrix} 1 & 0 \\ 2 & -1 \end{pmatrix}, \qquad Q = \begin{pmatrix} 1 & -2 & 1 \\ 0 & 1 & -2 \\ 0 & 0 & 1 \end{pmatrix} . $$
 Burada $c = Pb = (b_1, 2b_1 - b_2)$'dir. Madde 1 gereğince ancak ve ancak $b_1$ ve $2b_1 - b_2$ çiftse, yani $b_1$ ve $b_2$ ikisi de çiftse çözüm vardır. $b = (4, 2)$ için $c = (4, 6)$ ve $y = (2, 3, t)$ olur, dolayısıyla çözümler şunlardır:
 $$ x = Q y = (-4, 3, 0) + t\,(1, -2, 1), \qquad t \in \mathbb{Z} . $$

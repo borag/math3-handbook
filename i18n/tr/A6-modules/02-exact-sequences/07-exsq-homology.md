@@ -105,11 +105,11 @@ Adı verilmeyen dönüşümler $H(f)$ ve $H(g)$'dir.
 :::
 
 ::: proof
-Bir $X$ kompleksi için $\bar X_k = X_k / \operatorname{im} d_{k+1}$ ve $Z_{k-1} X = \ker d_{k-1}$ yazın. $d_k$ dönüşümü $\operatorname{im} d_{k+1}$ modülünü sıfırlar ve değerleri $\ker d_{k-1}$ içine düşer, bu yüzden bir $\bar d_k: \bar X_k \to Z_{k-1} X$ dönüşümü doğurur. Çekirdeği $\ker d_k / \operatorname{im} d_{k+1} = H_k(X)$'tir ve eş çekirdeği $\ker d_{k-1} / \operatorname{im} d_k = H_{k-1}(X)$'tir.
+Bir $X$ kompleksi için $\bar X_k = X_k / \operatorname{im} d_{k+1}$ ve $Z_{k-1} X = \ker d_{k-1}$ yazın. $d_k$ dönüşümü $\operatorname{im} d_{k+1}$ modülünü sıfırlar ve değerleri $\ker d_{k-1}$ içine düşer, bu yüzden bir $\bar d_k: \bar X_k \to Z_{k-1} X$ dönüşümü doğurur. Çekirdeği $\ker d_k / \operatorname{im} d_{k+1} = H_k(X)$'tir ve koçekirdeği $\ker d_{k-1} / \operatorname{im} d_k = H_{k-1}(X)$'tir.
 
 Şimdi yılan lemmasını, satırları
 $$ \bar A_k \to \bar B_k \to \bar C_k \to 0 \quad \text{ve} \quad 0 \to Z_{k-1} A \to Z_{k-1} B \to Z_{k-1} C $$
-olan ve dikey dönüşümleri $\bar d_k$ olan diyagrama uygulayın. $f$ ve $g$ zincir dönüşümleri olduğu için kareler değişmelidir. Üst satır tamdır. $g_k$ örten olduğundan $\bar C_k$'ye giden dönüşüm örtendir. $g(b) \in \operatorname{im} d_{k+1}$ ise, yani $g(b) = d(g(b'))$ ise, $g(b - d b') = 0$ olur. Bu yüzden $b - d b' = f(a)$ olur ve $b$'nin sınıfı, $a$'nın sınıfının görüntüsüdür. Alt satır tamdır. $f$ birebirdir ve $b \in Z_{k-1} B$ için $g(b) = 0$ ise $b = f(a)$ olur ve $f(da) = d f(a) = 0$ olduğundan $da = 0$ ve $a \in Z_{k-1} A$ olur.
+olan ve düşey dönüşümleri $\bar d_k$ olan diyagrama uygulayın. $f$ ve $g$ zincir dönüşümleri olduğu için kareler değişmelidir. Üst satır tamdır. $g_k$ örten olduğundan $\bar C_k$'ye giden dönüşüm örtendir. $g(b) \in \operatorname{im} d_{k+1}$ ise, yani $g(b) = d(g(b'))$ ise, $g(b - d b') = 0$ olur. Bu yüzden $b - d b' = f(a)$ olur ve $b$'nin sınıfı, $a$'nın sınıfının görüntüsüdür. Alt satır tamdır. $f$ birebirdir ve $b \in Z_{k-1} B$ için $g(b) = 0$ ise $b = f(a)$ olur ve $f(da) = d f(a) = 0$ olduğundan $da = 0$ ve $a \in Z_{k-1} A$ olur.
 
 @thm:exsq-snake gereğince şu dizi tamdır:
 $$ H_k(A) \to H_k(B) \to H_k(C) \xrightarrow{\delta} H_{k-1}(A) \to H_{k-1}(B) \to H_{k-1}(C) $$

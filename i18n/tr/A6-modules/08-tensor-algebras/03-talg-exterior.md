@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Karesi sıfır olan elemanlar
 
-@prop:wedge-construction ile verilen yapı her değişmeli halka üzerinde çalışır. A2, herhangi bir yerde iki eşit çarpanı olan tensörlere böler. Burada komşu çarpanların karelerini kullanırız. @eq:talg-anticommute gereğince bunlar aynı ideali verir. $J$, $T(M)$ içinde $x \in M$ için $x \otimes x$ karelerinin ürettiği ideal olsun. $I$ için olduğu gibi, $J$ de $k$ dereceli $J_k$ parçalarının toplamıdır ve $J_0 = J_1 = 0$ olur.
+@prop:wedge-construction ile verilen kurulum her değişmeli halka üzerinde çalışır. A2, herhangi bir yerde iki eşit çarpanı olan tensörlere böler. Burada komşu çarpanların karelerini kullanırız. @eq:talg-anticommute gereğince bunlar aynı ideali verir. $J$, $T(M)$ içinde $x \in M$ için $x \otimes x$ karelerinin ürettiği ideal olsun. $I$ için olduğu gibi, $J$ de $k$ dereceli $J_k$ parçalarının toplamıdır ve $J_0 = J_1 = 0$ olur.
 
 ::: definition def:talg-exterior-algebra (Halka üzerinde dış cebir)
 $M$ modülünün [[exterior-algebra|dış cebiri]] $\Lambda(M) = T(M)/J$ cebiridir. $x_1 \otimes \dots \otimes x_k$ elemanının sınıfını $x_1 \wedge \dots \wedge x_k$ ile yazarız. $k$ dereceli kısım, $\Lambda^k(M) = T^k(M)/J_k$ [[exterior-power|dış kuvvetidir]].
@@ -18,7 +18,7 @@ $\Lambda(M)$ içinde $x \wedge x = 0$ olur. $(x + y) \wedge (x + y) = 0$ ifadesi
 $$ x \wedge y = -\, y \wedge x \qquad (x, y \in M) . $$ {#eq:talg-anticommute}
 Yani komşu iki çarpanın yerini değiştirmek işareti değiştirir ve tekrarlanan bir çarpan $0$ verir.
 
-::: pitfall pit:talg-characteristic-two (Karakteristik 2'de ters değişme daha zayıftır)
+::: pitfall pit:talg-characteristic-two (Karakteristik 2'de ters değişmelilik daha zayıftır)
 $\Lambda(M)$'yi @eq:talg-anticommute ile tanımlamayın. $\mathbb{F}_2$ üzerinde $x \otimes y + y \otimes x$ bağıntısı $x \otimes y - y \otimes x$ ile aynıdır. Bu yüzden o bölüm cebiri $S(M)$ olur ve orada $x^2 \neq 0$ geçerlidir. Tuzak, $2$'nin tersinir olmamasıdır: $M = \mathbb{Z}$ için o bölüm cebiri $\mathbb{Z}[x]/(2x^2)$ olur ve orada $x^2 \neq 0$ geçerlidir, oysa $\Lambda(\mathbb{Z}) = \mathbb{Z} \oplus \mathbb{Z}$'dir.
 :::
 
@@ -26,7 +26,7 @@ Bir $k$-doğrusal $f$ dönüşümü, iki komşu değişken eşit olduğunda $f(x
 
 ## Halka üzerinde determinantlar
 
-@eq:det-formula formülü yalnızca toplama ve çarpma kullanır. Bu yüzden değişmeli bir halka üzerinde $\det A$'yı tanımlar. Formül sütunlarda $n$-doğrusal ve alternedir: $i$ ve $j$ sütunları eşitse her çift $\sigma$'yı $(i\ j) \circ \sigma$ ile eşleyin. Bir çiftin iki teriminin çarpımları eşit, işaretleri zıttır. Bu yüzden birbirini götürürler.
+@eq:det-formula formülü yalnızca toplama ve çarpma kullanır. Bu yüzden değişmeli bir halka üzerinde $\det A$'yı tanımlar. Formül sütunlarda $n$-doğrusal ve alternedir: $i$ ve $j$ sütunları eşitse her çift $\sigma$ permütasyonunu $(i\ j) \circ \sigma$ ile eşleyin. Her eşlemedeki iki terimin çarpımları eşit, işaretleri zıttır. Bu yüzden birbirini götürürler.
 
 ::: theorem thm:talg-exterior-basis (Dış kuvvetlerin tabanı)
 $M$, $e_1, \dots, e_n$ tabanıyla serbest olsun. $\{1, \dots, n\}$ kümesinin $S = \{s_1 < \dots < s_k\}$ alt kümesi için $e_S = e_{s_1} \wedge \dots \wedge e_{s_k}$ olsun ve $e_\varnothing = 1$ alınsın. O zaman $\Lambda^k(M)$ serbesttir ve tabanı, $|S| = k$ olan $e_S$ elemanlarıdır. Yani $\Lambda^k(M)$'nin rankı $\binom{n}{k}$'dir, $k > n$ için $\Lambda^k(M) = 0$ olur ve $\Lambda(M)$'nin rankı $2^n$'dir.

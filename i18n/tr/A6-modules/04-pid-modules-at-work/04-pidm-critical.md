@@ -41,14 +41,14 @@ $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 ::: proof
 1. $s: \mathbb{Z}^n \to \mathbb{Z}$ koordinatları toplasın ve $S_0 = \ker s$ olsun. $s$ örtendir ve $\mathbb{Z}^n = S_0 \oplus \mathbb{Z}e_q$ olur. $L$'nin her sütununun toplamı $0$'dır, dolayısıyla $L\mathbb{Z}^n \subseteq S_0$ ve $\mathbb{Z}^n / L\mathbb{Z}^n \cong S_0 / L\mathbb{Z}^n \oplus \mathbb{Z}$ elde edilir. $q$ koordinatını silen $\delta: S_0 \to \mathbb{Z}^{n-1}$ dönüşümü bir izomorfizmadır, çünkü bu koordinat diğerlerinin toplamının eksilisidir. $L$'nin satırlarının toplamı da $0$'dır, bu yüzden $L$'nin $q$ sütunu diğer sütunların toplamının eksilisidir ve $L\mathbb{Z}^n$, $v \neq q$ olan $Le_v$ sütunlarıyla gerilir. $\delta$, $Le_v$'yi $L_q$'nun $v$ sütununa götürür. Böylece $\delta$, $L\mathbb{Z}^n$'yi $L_q\mathbb{Z}^{n-1}$ üzerine eşler ve $S_0 / L\mathbb{Z}^n \cong \mathbb{Z}^{n-1}/L_q\mathbb{Z}^{n-1}$ olur.
 
-2. $x \in \mathbb{R}^{n-1}$ olsun ve $\hat{x} \in \mathbb{R}^n$, $x$'in $q$ yerine $0$ konmuş hâli olsun. O zaman @prop:laplacian-form gereğince $x^{\mathsf T}L_qx = \hat{x}^{\mathsf T}L\hat{x} = \sum_{\text{ayrıtlar } \{i, j\}} (\hat{x}_i - \hat{x}_j)^2 \geq 0$ olur. Toplam $0$ ise $\hat{x}$ her ayrıt boyunca sabittir, dolayısıyla bağlantılı $G$ çizgesi üzerinde sabittir ve $\hat{x}_q = 0$ olduğundan $\hat{x} = 0$ olur. Demek ki $L_q$ pozitif tanımlıdır. Özdeğerleri pozitiftir ve çarpımları $\det L_q$ da pozitiftir.
+2. $x \in \mathbb{R}^{n-1}$ olsun ve $\hat{x} \in \mathbb{R}^n$, $x$'e $q$ konumunda bir $0$ eklenmiş hâli olsun. O zaman @prop:laplacian-form gereğince $x^{\mathsf T}L_qx = \hat{x}^{\mathsf T}L\hat{x} = \sum_{\text{ayrıtlar } \{i, j\}} (\hat{x}_i - \hat{x}_j)^2 \geq 0$ olur. Toplam $0$ ise $\hat{x}$ her ayrıt boyunca sabittir, dolayısıyla bağlantılı $G$ çizgesi üzerinde sabittir ve $\hat{x}_q = 0$ olduğundan $\hat{x} = 0$ olur. Demek ki $L_q$ pozitif tanımlıdır. Özdeğerleri pozitiftir ve çarpımları $\det L_q$ da pozitiftir.
 
 3. $PL_qQ = \operatorname{diag}(d_1, \dots, d_{n-1})$ Smith normal biçimi olsun. O zaman $\det P \det Q = \pm 1$ olur, yani $d_1 \cdots d_{n-1} = \pm\det L_q \neq 0$ ve @eq:pidm-presented gereğince $K(G) \cong \bigoplus \mathbb{Z}/d_i$ olur; bu, mertebesi $|d_1 \cdots d_{n-1}| = \det L_q$ olan bir gruptur. $\mathbb{Z} \oplus K(G)$ içinde burulma alt modülü $0 \oplus K(G)$'dir. Bir modül izomorfizması burulma alt modülünü burulma alt modülü üzerine eşler, bu yüzden madde 1 gereğince her $q$ için her $K(G)$, $\mathbb{Z}^n / L\mathbb{Z}^n$'nin burulma alt modülüne izomorftur.
 :::
 
 @ex:lap-square içindeki köşegenli kare için, ayrıtlar $12$, $23$, $34$, $41$ ve $13$ olsun. $4$ köşesini silmek şunu verir:
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
-$2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur. Gerçekten de $1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir. Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu hamlelerle bulur.
+$2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur. Gerçekten de $1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir. Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu satır ve sütun işlemleriyle bulur.
 
 ::: algorithm alg:pidm-critical (Bir çizgenin kritik grubu)
 Girdi: $1, \dots, n$ köşeli bağlantılı bir $G$ çizgesi, ayrıt listesiyle verilir. Çıktı: $K(G)$'nin $1$'den büyük değişmez çarpanları $d_i$ ve mertebesi.
@@ -108,19 +108,19 @@ Bir dizinin sonsuza kadar sürdüğünü varsayın. $q$'ya ulaşan çipler orada
 Bir dizinin bittiği kararlı konfigürasyon ateşlemelerin sırasına bağlı değildir, her köşenin kaç kez ateşlendiği de bağlı değildir. Bu, Dhar'ın değişmeli özelliğidir [@dhar1990] ve burada ispatlamıyoruz.
 
 ::: definition def:pidm-recurrent (Kalıcı konfigürasyon)
-$v \neq q$ köşelerindeki kararlı bir $c$ konfigürasyonuna, şu sınama başarılı olduğunda *kalıcı* denir: her $c_v$'ye $v$'den $q$'ya giden ayrıt sayısını ekleyin ve kararlı hâle getirin. Sınama, her $v \neq q$ köşesi tam bir kez ateşlendiğinde başarılıdır.
+$v \neq q$ köşelerindeki kararlı bir $c$ konfigürasyonuna, şu test başarılı olduğunda *kalıcı* denir: her $c_v$'ye $v$'den $q$'ya giden ayrıt sayısını ekleyin ve kararlı hâle getirin. Test, her $v \neq q$ köşesi tam olarak bir kez ateşlendiğinde başarılıdır.
 :::
 
-Bu, Dhar'ın yanma sınamasıdır. Ad, $q$'dan başlayan bir yangından gelir. Bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar. Yangın her köşeye ulaşırsa $c$ konfigürasyonu kalıcıdır.
+Bu, Dhar'ın yanma testidir. Ad, $q$'dan başlayan bir yangından gelir. Bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar. Yangın her köşeye ulaşırsa $c$ konfigürasyonu kalıcıdır.
 
 ::: theorem thm:pidm-recurrent-group (Kalıcı konfigürasyonlar)
-$G$ bağlantılı olsun ve çukuru $q$ olsun. $\mathbb{Z}^{n-1}$ içinde $L_q\mathbb{Z}^{n-1}$'nin her yan kümesi tek bir kalıcı konfigürasyon içerir. Dolayısıyla kalıcı konfigürasyonların sayısı $|K(G)| = \det L_q$'dur.
+$G$ bağlantılı olsun ve çukuru $q$ olsun. $\mathbb{Z}^{n-1}$ içinde $L_q\mathbb{Z}^{n-1}$'nin her yan kümesi tam olarak bir kalıcı konfigürasyon içerir. Dolayısıyla kalıcı konfigürasyonların sayısı $|K(G)| = \det L_q$'dur.
 :::
 
-Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. $4$ çukurlu $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar. Kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. $0, \dots, 4$ köşeli ve $4$ çukurlu $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar.
+Teoremi ispatlamıyoruz; bkz. [@biggs1999] ve @exr:pidm-sandpile. Çukuru $4$ köşesi olan $C_4$ döngüsünde kararlı bir konfigürasyon $1, 2, 3$ köşelerinin her birine $0$ ya da $1$ çip koyar. Kalıcı olanlar en çok bir köşesi boş olan dört konfigürasyondur (@exr:pidm-cycle-four); bu, $K(C_4) \cong \mathbb{Z}/4$ ile uyuşur. Köşeleri $0, \dots, 4$, çukuru $4$ köşesi olan $C_5$ üzerinde, $0, 1, 2, 3$ köşelerindeki $(3, 0, 1, 0)$ konfigürasyonu kararlı değildir. $0$ köşesinin bir kez ateşlenmesi onu kararlı olan $(1, 1, 1, 0)$ yapar.
 
 ::: check chk:pidm-critical
 1. $q$ bir uç köşe olmak üzere, üç köşeli yolun indirgenmiş Laplace matrisini ve kritik grubunu bulun.
-2. $3$ çukurlu $K_3$ üzerinde kararlı konfigürasyonları ve kalıcı olanları sıralayın.
+2. Çukuru $3$ köşesi olan $K_3$ üzerinde kararlı konfigürasyonları ve kalıcı olanları listeleyin.
 3. $G$'nin her köşesini, $q$ dahil, birer kez ateşlemenin her konfigürasyonu olduğu gibi bıraktığını gösterin.
 :::

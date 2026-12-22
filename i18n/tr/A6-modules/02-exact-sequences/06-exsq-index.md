@@ -8,19 +8,19 @@ reviewed_by: ""
 
 ## Çekirdekleri ve koçekirdeklerini saymak
 
-Sonlu boyutlu uzayların $f: V \to W$ doğrusal dönüşümü için $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$ olur (A2, @cor:quo-alternating-sum). Değişmeli grupların bir homomorfizması için boyutların anlamı yoktur. Ama çekirdeğin ve eş çekirdeğinin mertebeleri, sonlu olduklarında anlamlıdır ve bunların oranı sol tarafın yerini alır.
+Sonlu boyutlu uzayların $f: V \to W$ doğrusal dönüşümü için $\dim \ker f - \dim \operatorname{coker} f = \dim V - \dim W$ olur (A2, @cor:quo-alternating-sum). Değişmeli grupların bir homomorfizması için boyutların anlamı yoktur. Ama çekirdeğin ve koçekirdeğin mertebeleri, sonlu olduklarında anlamlıdır ve bunların oranı sol tarafın yerini alır.
 
 ::: definition def:exsq-index (Dönüşümün indeksi)
-$f: M \to N$, çekirdeği ve eş çekirdeği sonlu olan bir modül homomorfizması olsun. $f$ için şu rasyonel sayıya **dönüşümün indeksi** (index of a map) denir:
+$f: M \to N$, çekirdeği ve koçekirdeği sonlu olan bir modül homomorfizması olsun. $f$ için şu rasyonel sayıya **dönüşümün indeksi** (index of a map) denir:
 $$ i(f) = \frac{|\operatorname{coker} f|}{|\ker f|}. $$ {#eq:exsq-index}
 :::
 
 ::: example ex:exsq-index-n (n ile çarpma)
-$n \neq 0$ olsun ve $f: \mathbb{Z} \to \mathbb{Z}$, $f(x) = nx$ olsun. O zaman $\ker f = 0$ ve $\operatorname{coker} f = \mathbb{Z}/n$ olur, bu yüzden $i(f) = |n|$ bulunur. $\mathbb{Z}/6$ üzerinde 2 ile çarpmanın çekirdeği $\{0, 3\}$, görüntüsü $\{0, 2, 4\}$'tür. Bu yüzden eş çekirdeği $\mathbb{Z}/2$ olur ve indeksi $2/2 = 1$ bulunur. @fig:exsq-index iki dönüşümü çiziyor.
+$n \neq 0$ olsun ve $f: \mathbb{Z} \to \mathbb{Z}$, $f(x) = nx$ olsun. O zaman $\ker f = 0$ ve $\operatorname{coker} f = \mathbb{Z}/n$ olur, bu yüzden $i(f) = |n|$ bulunur. $\mathbb{Z}/6$ üzerinde 2 ile çarpmanın çekirdeği $\{0, 3\}$, görüntüsü $\{0, 2, 4\}$'tür. Bu yüzden koçekirdeği $\mathbb{Z}/2$ olur ve indeksi $2/2 = 1$ bulunur. @fig:exsq-index iki dönüşümü çiziyor.
 :::
 
 ::: figure fig:exsq-index {fig=a6-exsq-index width=0.9}
-Solda: $\mathbb{Z}$ üzerinde $3$ ile çarpma. Çekirdeği $0$, eş çekirdeği $\mathbb{Z}/3$ olduğu için indeksi $3$'tür. Sağda: $\mathbb{Z}/6$ üzerinde $2$ ile çarpma. Çekirdeği $\{0, 3\}$, görüntüsü $\{0, 2, 4\}$ olduğu için eş çekirdeği $\mathbb{Z}/2$ ve indeksi $1$'dir.
+Solda: $\mathbb{Z}$ üzerinde $3$ ile çarpma. Çekirdeği $0$, koçekirdeği $\mathbb{Z}/3$ olduğu için indeksi $3$'tür. Sağda: $\mathbb{Z}/6$ üzerinde $2$ ile çarpma. Çekirdeği $\{0, 3\}$, görüntüsü $\{0, 2, 4\}$ olduğu için koçekirdeği $\mathbb{Z}/2$ ve indeksi $1$'dir.
 :::
 
 ## Bir tam dizi boyunca mertebeler
@@ -39,26 +39,26 @@ Aynı ispat, mertebelerin çarpımları yerine boyutların toplamlarıyla, A2'de
 ## Bir bileşkenin indeksi
 
 ::: theorem thm:exsq-index-product (İndeks çarpımsaldır)
-$f: L \to M$ ve $g: M \to N$, çekirdekleri ve koçekirdekleri sonlu olan modül homomorfizmaları olsun. O zaman $gf$ dönüşümünün çekirdeği ve eş çekirdeği sonludur ve $i(gf) = i(g) \, i(f)$ olur.
+$f: L \to M$ ve $g: M \to N$, çekirdekleri ve koçekirdekleri sonlu olan modül homomorfizmaları olsun. O zaman $gf$ dönüşümünün çekirdeği ve koçekirdeği sonludur ve $i(gf) = i(g) \, i(f)$ olur.
 :::
 
 ::: proof
 Yılan lemmasıyla şu tam diziyi kurarız:
 $$ 0 \to \ker f \to \ker gf \to \ker g \to \operatorname{coker} f \to \operatorname{coker} gf \to \operatorname{coker} g \to 0 $$ {#eq:exsq-six-term}
-$0 \to L \to L \oplus M \to M \to 0$ ve $0 \to M \to M \oplus N \to N \to 0$ satırlarını alın. İlk dönüşümler $x \mapsto (x, 0)$, ikinci dönüşümler $(x, y) \mapsto y$ olsun. Dikey dönüşümler solda $f$, sağda $g$, ortada ise şu dönüşümdür:
+$0 \to L \to L \oplus M \to M \to 0$ ve $0 \to M \to M \oplus N \to N \to 0$ satırlarını alın. İlk dönüşümler $x \mapsto (x, 0)$, ikinci dönüşümler $(x, y) \mapsto y$ olsun. Düşey dönüşümler solda $f$, sağda $g$, ortada ise şu dönüşümdür:
 $$ \beta: L \oplus M \to M \oplus N, \qquad \beta(x, y) = (f(x) + y, \; g(y)). $$
 İki kare de değişmelidir: $\beta(x, 0) = (f(x), 0)$ ve $\beta(x, y)$ değerinin ikinci koordinatı $g(y)$'dir. Satırlar tamdır, bu yüzden @thm:exsq-snake şu tam diziyi verir:
 $$ 0 \to \ker f \to \ker \beta \to \ker g \to \operatorname{coker} f \to \operatorname{coker} \beta \to \operatorname{coker} g \to 0. $$
 Soldaki $0$, $L \to L \oplus M$ birebir olduğu için, sağdaki $0$ ise $M \oplus N \to N$ örten olduğu için vardır.
 
-Şimdi ortadaki terimleri belirleyelim. $\beta(x, y) = 0$ ise $y = -f(x)$ ve $g(f(x)) = 0$ olur. Bu yüzden $x \mapsto (x, -f(x))$ bir $\ker gf \to \ker \beta$ izomorfizmasıdır. Eş çekirdeği için $\psi: M \oplus N \to N$, $\psi(y, z) = z - g(y)$ olsun. Bu dönüşüm örtendir ve $\psi(\beta(x, y)) = g(y) - gf(x) - g(y) = -gf(x)$ olur. Bu yüzden $\psi$, $\operatorname{im} \beta$ modülünü $\operatorname{im} gf$ içine gönderir ve örten bir $\operatorname{coker} \beta \to \operatorname{coker} gf$ dönüşümü doğurur. Bu dönüşüm birebirdir: $z - g(y) = gf(x)$ ise $(y, z) = \beta(-x, y + f(x))$ olur. Böylece $\operatorname{coker} \beta \cong \operatorname{coker} gf$ olur ve @eq:exsq-six-term tamdır.
+Şimdi ortadaki terimleri belirleyelim. $\beta(x, y) = 0$ ise $y = -f(x)$ ve $g(f(x)) = 0$ olur. Bu yüzden $x \mapsto (x, -f(x))$ bir $\ker gf \to \ker \beta$ izomorfizmasıdır. Koçekirdek için $\psi: M \oplus N \to N$, $\psi(y, z) = z - g(y)$ olsun. Bu dönüşüm örtendir ve $\psi(\beta(x, y)) = g(y) - gf(x) - g(y) = -gf(x)$ olur. Bu yüzden $\psi$, $\operatorname{im} \beta$ modülünü $\operatorname{im} gf$ içine gönderir ve örten bir $\operatorname{coker} \beta \to \operatorname{coker} gf$ dönüşümü doğurur. Bu dönüşüm birebirdir: $z - g(y) = gf(x)$ ise $(y, z) = \beta(-x, y + f(x))$ olur. Böylece $\operatorname{coker} \beta \cong \operatorname{coker} gf$ olur ve @eq:exsq-six-term tamdır.
 
 @eq:exsq-six-term içinde $\ker gf$ modülü, sonlu $\ker f$ ve $\ker g$ modüllerinin arasında yer alır, bu yüzden sonludur. $\operatorname{coker} gf$ de sonludur. @lem:exsq-alternating-product gereğince şu eşitlik geçerlidir:
 $$ |\ker f| \, |\ker g| \, |\operatorname{coker} gf| = |\ker gf| \, |\operatorname{coker} f| \, |\operatorname{coker} g|. $$
 İki tarafı $|\ker f| \, |\ker g| \, |\ker gf|$ ile bölün; $i(gf) = i(f) \, i(g)$ elde edilir.
 :::
 
-`examples/A6/exact` içindeki `TestIndex` testi teoremi tek bir bileşkede kontrol eder. İndeksi $2$ olan $h: \mathbb{Z}/2 \to \mathbb{Z}/4$, $h(x) = 2x$ dönüşümünü ve indeksi $1/2$ olan $g: \mathbb{Z}/4 \to \mathbb{Z}/2$ indirgemesini alın. O zaman $\mathbb{Z}/2$ üzerinde $gh = 0$ olur. Çekirdeğinin ve eş çekirdeğinin mertebesi $2$'dir ve $i(gh) = 1 = 2 \cdot \tfrac12$ bulunur.
+`examples/A6/exact` içindeki `TestIndex` testi teoremi bir bileşkede kontrol eder. İndeksi $2$ olan $h: \mathbb{Z}/2 \to \mathbb{Z}/4$, $h(x) = 2x$ dönüşümünü ve indeksi $1/2$ olan $g: \mathbb{Z}/4 \to \mathbb{Z}/2$ indirgemesini alın. O zaman $\mathbb{Z}/2$ üzerinde $gh = 0$ olur. Çekirdeğinin ve koçekirdeğinin mertebesi $2$'dir ve $i(gh) = 1 = 2 \cdot \tfrac12$ bulunur.
 
 ## Sonlu modüllerin dönüşümleri
 

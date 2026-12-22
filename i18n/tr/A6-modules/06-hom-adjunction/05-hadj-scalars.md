@@ -44,11 +44,11 @@ $$ \operatorname{Ind}_H^G V = \bigoplus_{i=1}^t g_i \otimes V , \qquad \dim \ope
 $g \in G$ için $gg_i = g_j h$ yazın, burada $h \in H$. O zaman $g(g_i \otimes v) = g_j \otimes hv$ olur. Yani $g$, $V$'nin $t$ kopyasını yan kümeleri permüte ettiği gibi permüte eder ve kopyaların içinde $H$'nin bir elemanıyla etki eder.
 
 ::: example ex:hadj-induced-s3 (İki elemandan $S_3$'e)
-$G = S_3$, $H = \{e, (1\,2)\}$ ve $V = k$ olsun; her $h \in H$ birim dönüşüm olarak etkisin. İki eleman $g$ ve $g'$, ancak ve ancak $g(3) = g'(3)$ ise $H$'nin aynı yan kümesindedir. Bu yüzden $e$, $(1\,3)$ ve $(2\,3)$ temsilcilerdir. $g(3) = i$ olan temsilci $g$ için $x_i = g \otimes 1$ olsun. Her $h$, $V$'yi sabit bıraktığından $g x_i = x_{g(i)}$ olur. Yani $\operatorname{Ind}_H^G k$, $S_3$'ün koordinatları permüte ettiği $k^3$'tür. @fig:hadj-induced, $V$'nin üç kopyasını gösteriyor.
+$G = S_3$, $H = \{e, (1\,2)\}$ ve $V = k$ olsun; her $h \in H$ birim dönüşüm olarak etki etsin. İki eleman $g$ ve $g'$, ancak ve ancak $g(3) = g'(3)$ ise $H$'nin aynı yan kümesindedir. Bu yüzden $e$, $(1\,3)$ ve $(2\,3)$ temsilcilerdir. $g(3) = i$ olan temsilci $g$ için $x_i = g \otimes 1$ olsun. Her $h$, $V$'yi sabit bıraktığından $g x_i = x_{g(i)}$ olur. Yani $\operatorname{Ind}_H^G k$, $S_3$'ün koordinatları permüte ettiği $k^3$'tür. @fig:hadj-induced, $V$'nin üç kopyasını gösteriyor.
 :::
 
 ::: figure fig:hadj-induced {fig=a6-hadj-induced width=0.85}
-$G = S_3$ ve $H = \{e, (1\,2)\}$ için $\operatorname{Ind}_H^G V$ indüklenmiş modülü. $H$, $(1\,3)H$ ve $(2\,3)H$ yan kümelerinin her biri $V$'nin bir kopyasını taşır. Oklar $(1\,3)$'ün etkisini gösterir: $H$ ve $(1\,3)H$ üzerindeki kopyaları değiştirir, $(2\,3)H$ üzerindeki kopyayı sabit bırakır. Orada $(1\,2) \in H$ olarak etki eder, çünkü $(1\,3)(2\,3) = (2\,3)(1\,2)$.
+$G = S_3$ ve $H = \{e, (1\,2)\}$ için $\operatorname{Ind}_H^G V$ indüklenmiş modülü. $H$, $(1\,3)H$ ve $(2\,3)H$ yan kümelerinin her biri $V$'nin bir kopyasını taşır. Oklar $(1\,3)$'ün etkisini gösterir: $H$ ve $(1\,3)H$ üzerindeki kopyaların yerini değiştirir, $(2\,3)H$ üzerindeki kopyayı sabit bırakır. Orada $(1\,2) \in H$ olarak etki eder, çünkü $(1\,3)(2\,3) = (2\,3)(1\,2)$.
 :::
 
 ::: proposition prop:hadj-frobenius-reciprocity (Frobenius karşılıklılığı)
@@ -60,10 +60,10 @@ $$ \operatorname{Hom}_{k[G]}(\operatorname{Ind}_H^G V, W) \cong \operatorname{Ho
 Bu, $k[H] \to k[G]$ içerme dönüşümü için @thm:hadj-scalars teoremidir.
 :::
 
-@ex:hadj-induced-s3 örneğinde, her $g$'nin birim dönüşüm olarak etkidiği $W = k$ alın. Sağ taraf $\operatorname{Hom}_{k[H]}(k, k) = k$'dir ve boyutu $1$'dir. Sol tarafta, $S_3$-doğrusal bir $f: k^3 \to k$ dönüşümü için her $g$ için $f(x_i) = f(x_{g(i)})$ olur, bu yüzden $f$, $x_i \mapsto 1$ dönüşümünün bir katıdır. Şimdi bunun yerine $g$'nin işaretiyle etkidiği $W = k$ alın ve $k$'nin karakteristiği $2$'den farklı olsun. Sağ taraf $0$'dır, çünkü $(1\,2)$, $V$ üzerinde $1$ ile, $W$ üzerinde $-1$ ile etki eder. Sol tarafta $f(x_3) = f((1\,2)x_3) = -f(x_3)$ olur, yani $f(x_3) = 0$ ve $x_1 = (1\,3)x_3$, $x_2 = (2\,3)x_3$ olduğundan $f = 0$ çıkar. A8, karakterleri hesaplamak için bu kuraldaki boyutları kullanır.
+@ex:hadj-induced-s3 örneğinde, her $g$'nin birim dönüşüm olarak etki ettiği $W = k$ alın. Sağ taraf $\operatorname{Hom}_{k[H]}(k, k) = k$'dir ve boyutu $1$'dir. Sol tarafta, $S_3$-doğrusal bir $f: k^3 \to k$ dönüşümü için her $g$ için $f(x_i) = f(x_{g(i)})$ olur, bu yüzden $f$, $x_i \mapsto 1$ dönüşümünün bir katıdır. Şimdi bunun yerine $g$'nin işaretiyle etki ettiği $W = k$ alın ve $k$'nin karakteristiği $2$'den farklı olsun. Sağ taraf $0$'dır, çünkü $(1\,2)$, $V$ üzerinde $1$ ile, $W$ üzerinde $-1$ ile etki eder. Sol tarafta $f(x_3) = f((1\,2)x_3) = -f(x_3)$ olur, yani $f(x_3) = 0$ ve $x_1 = (1\,3)x_3$, $x_2 = (2\,3)x_3$ olduğundan $f = 0$ çıkar. A8, karakterleri hesaplamak için bu kuraldaki boyutları kullanır.
 
 ::: check chk:hadj-scalars
 1. $\operatorname{Hom}_{\mathbb{Q}}(\mathbb{Q} \otimes (\mathbb{Z}^2 \oplus \mathbb{Z}/3), \mathbb{Q})$ uzayının boyutunu bulun.
-2. $G = \{e, g, g^2, g^3\}$ mertebesi $4$ olan devirli grup ve $H = \{e, g^2\}$ olsun. $H$, $k$ üzerinde birim dönüşüm olarak etki etsin. $\operatorname{Ind}_H^G k$ modülünü bir taban ve $g$'nin etkisiyle tanımlayın.
+2. $G = \{e, g, g^2, g^3\}$ mertebesi $4$ olan devirli grup ve $H = \{e, g^2\}$ olsun. $H$, $k$ üzerinde birim dönüşüm olarak etki etsin. $\operatorname{Ind}_H^G k$ modülünü bir taban ve $g$'nin etkisiyle betimleyin.
 3. @ex:hadj-induced-s3 örneğindeki $k^3$ modülü için @prop:hadj-frobenius-reciprocity önermesini kullanarak $\dim \operatorname{Hom}_{k[S_3]}(k^3, k^3)$ değerini bulun.
 :::

@@ -71,10 +71,10 @@ $\varepsilon$ örtendir ve çekirdeği, sabit terimi $0$ olan polinomların küm
 @fig:proj-koszul içindeki resim çözülümü tek terimliler üzerinde gösterir. $\ker \varepsilon = (x, y)$ ideali esas değildir, çünkü bir üreteç hem $x$'i hem $y$'yi bölerdi ve bu yüzden sıfırdan farklı bir sabit olurdu. Bu nedenle $P_1$'in rankı $2$ olmalıdır; $xR$ ile $yR$'nin kesişimi, $d_2$'nin kaydettiği şeydir.
 
 ::: figure fig:proj-koszul {fig=a6-proj-koszul width=0.95}
-$R = k[x, y]$ üzerinde $0 \to R \to R^2 \to R \to k \to 0$ Koszul kompleksi; dönüşümler $(-y, x)^{\mathsf{T}}$ ve $(x\ y)$'dir. $xR$ ve $yR$ görüntüleri, $1$ dışındaki her tek terimliyi kapsar; bu da eş çekirdeği $k$ verir. Bunlar $xyR$ içinde kesişir; $xyR$, $\ker (x\ y) = R(-y, x)$ ile izomorftur ve bu da ilk dönüşümün görüntüsüdür.
+$R = k[x, y]$ üzerinde $0 \to R \to R^2 \to R \to k \to 0$ Koszul kompleksi; dönüşümler $(-y, x)^{\mathsf{T}}$ ve $(x\ y)$'dir. $xR$ ve $yR$ görüntüleri, $1$ dışındaki her tek terimliyi kapsar; bu yüzden koçekirdek $k$'dir. Bunlar $xyR$ içinde kesişir; $xyR$, $\ker (x\ y) = R(-y, x)$ ile izomorftur ve bu da ilk dönüşümün görüntüsüdür.
 :::
 
-@eq:proj-koszul çözülümü, genel bir kurmanın $n = 2$ durumudur. Değişmeli bir $R$ halkasının $x_1, \dots, x_n$ elemanları için **Koszul kompleksi** (Koszul complex), $p$ derecesinde $\Lambda^p R^n$ dış kuvvetini taşır. Bu kuvvet, vektör uzayları için A2'de olduğu gibi tanımlanır. @thm:wedge-basis ispatı, $\Lambda^p R^n$'nin $e_S$ tabanını kelimesi kelimesine verir. Kompleksin diferansiyeli şöyledir:
+@eq:proj-koszul çözülümü, genel bir kurulumun $n = 2$ durumudur. Değişmeli bir $R$ halkasının $x_1, \dots, x_n$ elemanları için **Koszul kompleksi** (Koszul complex), $p$ derecesinde $\Lambda^p R^n$ dış kuvvetini taşır. Bu kuvvet, vektör uzayları için A2'de olduğu gibi tanımlanır. @thm:wedge-basis ispatı, $\Lambda^p R^n$'nin $e_S$ tabanını kelimesi kelimesine verir. Kompleksin diferansiyeli şöyledir:
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 burada şapka, dışarıda bırakılan çarpanı işaretler. $n = 2$ için $e_1 \wedge e_2$'yi $x_1e_2 - x_2e_1$'e, $e_i$'yi $x_i$'ye götürür; böylece @eq:proj-koszul elde edilir. $R = k[x_1, \dots, x_n]$ için $x_1, \dots, x_n$'nin Koszul kompleksi, $k$'nin uzunluğu $n$ olan bir serbest çözülümüdür. Hilbert, hiçbir modülün bundan fazlasına ihtiyaç duymadığını ispatladı [@hilbert1890].
 
@@ -94,13 +94,13 @@ $k$ bir cisim, $R = k[x]/(x^2)$ ve $\varepsilon: R \to k$, $a + bx \mapsto a$ ol
 :::
 
 ::: proof
-1. $x$ ile çarpma, $a + bx$'i $ax$'e götürür. Dolayısıyla çekirdeği ve görüntüsü, ikisi de $kx$ doğrusudur ve $kx$ aynı zamanda $\varepsilon$'un çekirdeğidir. Yani dizi her yerde tamdır.
+1. $x$ ile çarpma, $a + bx$'i $ax$'e götürür. Dolayısıyla hem çekirdeği hem görüntüsü $kx$ doğrusudur ve $kx$ aynı zamanda $\varepsilon$'un çekirdeğidir. Yani dizi her yerde tamdır.
 
 2. $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ dizisinin tam olduğunu varsayalım. Her terim $k$ üzerinde sonlu boyutlu bir vektör uzayıdır ve $\dim_k R^{n_i} = 2n_i$ olur. Tam bir dizide boyutların dönüşümlü toplamı $0$'dır (@exr:exsq-alternating); dolayısıyla $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$ olur. Sağ taraf çifttir, bu da imkânsızdır.
 :::
 
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
-$R = k[x]/(x^2)$ üzerinde $x$ ile çarpma $1 \mapsto x$ ve $x \mapsto 0$ yapar. Çekirdeği ve görüntüsü, ikisi de $kx$ doğrusudur; bu doğru aynı zamanda $\varepsilon: R \to k$ artırma dönüşümünün çekirdeğidir. Yani $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, $k$'nin hiç durmayan bir serbest çözülümüdür.
+$R = k[x]/(x^2)$ üzerinde $x$ ile çarpma $1 \mapsto x$ ve $x \mapsto 0$ yapar. Hem çekirdeği hem görüntüsü $kx$ doğrusudur; bu doğru aynı zamanda $\varepsilon: R \to k$ artırma dönüşümünün çekirdeğidir. Yani $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, $k$'nin hiç durmayan bir serbest çözülümüdür.
 :::
 
 @fig:proj-periodic içindeki resim çözülümü çizer. $k[x]/(x^2)$ halkası bir polinom halkası değildir ve Hilbert'in teoremi onun için geçerli değildir. $R$ yereldir (@exr:proj-kaplansky, madde 4), dolayısıyla sonlu üreteçli her projektif $R$-modülü @exr:proj-kaplansky gereğince serbesttir; bu yüzden madde 2, sonlu üreteçli modüllerle sonlu projektif çözülümleri de dışarıda bırakır. A10 bunu projektif boyutla ölçer: $k$'nin projektif boyutu $k[x]$ üzerinde $1$, $k[x, y]$ üzerinde $2$, $k[x]/(x^2)$ üzerinde ise sonsuzdur.

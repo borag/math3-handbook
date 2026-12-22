@@ -24,7 +24,7 @@ $A$ ve $B$, değişmeli bir $R$ halkası üzerinde cebirler olsun.
 1. $A \otimes_R B$ üzerinde şu koşulu sağlayan tek bir $R$-çift doğrusal çarpım vardır:
 $$ (a \otimes b)(a' \otimes b') = aa' \otimes bb' . $$ {#eq:tnsm-algebra-product}
 Bu çarpımla $A \otimes_R B$, birimi $1 \otimes 1$ olan bir $R$-cebiridir. $A$ ve $B$ için bu cebire **cebirlerin tensör çarpımı** (tensor product of algebras) denir.
-2. $a \mapsto a \otimes 1$ ile verilen $A \to A \otimes_R B$ dönüşümü ve $b \mapsto 1 \otimes b$ ile verilen $B \to A \otimes_R B$ dönüşümü $R$-cebiri homomorfizmalarıdır ve görüntüleri değişir. $A$ ve $B$ değişmeli ise $A \otimes_R B$ de değişmelidir.
+2. $a \mapsto a \otimes 1$ ile verilen $A \to A \otimes_R B$ dönüşümü ve $b \mapsto 1 \otimes b$ ile verilen $B \to A \otimes_R B$ dönüşümü $R$-cebiri homomorfizmalarıdır ve görüntüleri birbiriyle değişmelidir. $A$ ve $B$ değişmeli ise $A \otimes_R B$ de değişmelidir.
 3. $A$, $B$ ve $C$ değişmeli olsun ve $f : A \to C$ ile $g : B \to C$, $R$-cebirlerinin homomorfizmaları olsun. $h(a \otimes b) = f(a)g(b)$ olan tek bir $h : A \otimes_R B \to C$ $R$-cebiri homomorfizması vardır.
 :::
 
@@ -33,7 +33,7 @@ Bu çarpımla $A \otimes_R B$, birimi $1 \otimes 1$ olan bir $R$-cebiridir. $A$ 
 
 $(ww')w''$ ve $w(w'w'')$ her değişkende toplamsaldır ve saf tensörler üzerinde $aa'a'' \otimes bb'b''$'ye eşittir, bu yüzden çarpım birleşmelidir. Aynı biçimde $1 \otimes 1$ bir birimdir ve çift doğrusallık dağılma yasalarını verir.
 
-2. $a \mapsto a \otimes 1$ ve $b \mapsto 1 \otimes b$ dönüşümleri toplamsal ve çarpımsaldır ve $\iota(r)$'yi $r(1 \otimes 1)$'e götürür. Görüntüleri değişir, çünkü $(a \otimes 1)(1 \otimes b) = a \otimes b = (1 \otimes b)(a \otimes 1)$. $A$ ve $B$ değişmeli ise $ww'$ ve $w'w$ çift doğrusaldır ve saf tensörler üzerinde aynıdır, bu yüzden eşittir.
+2. $a \mapsto a \otimes 1$ ve $b \mapsto 1 \otimes b$ dönüşümleri toplamsal ve çarpımsaldır ve $\iota(r)$'yi $r(1 \otimes 1)$'e götürür. Görüntüleri birbiriyle değişmelidir, çünkü $(a \otimes 1)(1 \otimes b) = a \otimes b = (1 \otimes b)(a \otimes 1)$. $A$ ve $B$ değişmeli ise $ww'$ ve $w'w$ çift doğrusaldır ve saf tensörler üzerinde aynıdır, bu yüzden eşittir.
 
 3. $(a, b) \mapsto f(a)g(b)$ dönüşümü $R$-çift doğrusaldır, bu yüzden @thm:tnsm-universal, $h(a \otimes b) = f(a)g(b)$ olan bir $R$-doğrusal $h$ verir. $C$ değişmeli olduğu için
 $$ h\bigl((a \otimes b)(a' \otimes b')\bigr) = f(aa')g(bb') = f(a)g(b) \cdot f(a')g(b') = h(a \otimes b)\,h(a' \otimes b') . $$
@@ -91,7 +91,7 @@ Dört taban tensörü ve iki idempotent eleman için $\psi(z \otimes w) = (zw, z
 :::
 
 ::: check chk:tnsm-algebras
-1. $\mathbb{Q} \otimes_{\mathbb{Z}} \mathbb{Z}[x] \cong \mathbb{Q}[x]$ olduğunu halka olarak gösterin.
+1. Halka olarak $\mathbb{Q} \otimes_{\mathbb{Z}} \mathbb{Z}[x] \cong \mathbb{Q}[x]$ olduğunu gösterin.
 2. $\kappa(E_{21} \otimes E_{12})$, $M_4(k)$'nin hangi matris birimidir?
 3. $\psi(i \otimes 1 - 1 \otimes i)$ ve $\psi(i \otimes 1 + 1 \otimes i)$ değerlerini hesaplayın ve çarpımlarının $0$ olduğunu kontrol edin.
 :::

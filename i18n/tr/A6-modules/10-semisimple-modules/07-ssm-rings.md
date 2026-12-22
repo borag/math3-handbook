@@ -38,7 +38,7 @@ $R$ yarı basit bir halka olsun. O zaman sonlu sayıda basit sol $L_a$ ideali i�
 @thm:ssm-equivalent gereğince basit sol $L_a$ idealleriyle $R = \bigoplus_{a \in I} L_a$ yazılır. $1$ elemanının sıfırdan farklı bileşenleri sonlu sayıdadır, bu yüzden $1$ sonlu bir $\bigoplus_{a \in F} L_a$ toplamında yer alır. Bu toplam $1$'i içeren bir sol idealdir, dolayısıyla $R$'ye eşittir ve $I = F$ olur. $S$ basit olsun ve $S$ içinde $s \neq 0$ alalım. $R \to S$, $r \mapsto rs$ dönüşümü örtendir, bu yüzden bir $L_a$ üzerinde sıfırdan farklıdır. @thm:ssm-schur gereğince bu bir $L_a \cong S$ izomorfizmasıdır.
 :::
 
-Yani $R$, sol modül olarak sonlu uzunlukludur ve basit modüller $R$'nin toplam terimleridir. Bunları türlerine göre $R \cong S_1^{n_1} \oplus \dots \oplus S_r^{n_r}$ biçiminde gruplayın. O zaman @thm:lmod-end-of-r ve @thm:ssm-end-isotypic şunu verir:
+Yani $R$, sol modül olarak sonlu uzunlukludur ve basit modüller $R$'nin toplam terimleridir. Bunları tiplerine göre $R \cong S_1^{n_1} \oplus \dots \oplus S_r^{n_r}$ biçiminde gruplayın. O zaman @thm:lmod-end-of-r ve @thm:ssm-end-isotypic şunu verir:
 $$ R^{\mathrm{op}} \cong \operatorname{End}_R({}_R R) \cong M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r) , $$
 burada $D_i = \operatorname{End}_R(S_i)$ olur. Bölüm 11 bunu Artin-Wedderburn teoremine dönüştürür.
 
@@ -64,7 +64,7 @@ $\mathbb{Z}$ halkası yarı basit değildir: sıfırdan farklı $n\mathbb{Z}$ id
 ::: example ex:ssm-f2-c3 ($\mathbb{F}_2[C_3]$ halkası ve permütasyon modülü)
 $C_3 = \langle g \rangle$ olmak üzere $R = \mathbb{F}_2[C_3]$ olsun. @thm:ssm-cyclic-group gereğince bu halka yarı basittir; $\mathbb{F}_2$ üzerinde $x^3 - 1 = (x + 1)(x^2 + x + 1)$ olur. $e = 1 + g + g^2$ elemanı için $ge = e$ olur, dolayısıyla $e^2 = 3e = e$ olur. O zaman $f = 1 + e = g + g^2$ için de $f^2 = f$ ve $ef = 0$ olur. Böylece
 $$ R = Re \oplus Rf , \qquad Re = \{0, e\} \cong \mathbb{F}_2 , \qquad Rf = \{0, f, 1 + g, 1 + g^2\} \cong \mathbb{F}_4 . $$
-$Re$ üzerinde $g$ elemanı $1$ olarak etki eder. $Rf$ üzerinde ise birimi $f$ olan $\mathbb{F}_4$ cisminde mertebesi $3$ olan bir eleman olarak etki eder. @cor:ssm-ring-finite gereğince bunlar iki basit $R$-modülüdür.
+$Re$ üzerinde $g$ elemanı $1$ olarak etki eder. $Rf$ üzerinde ise birim elemanı $f$ olan $\mathbb{F}_4$ cisminde mertebesi $3$ olan bir eleman olarak etki eder. @cor:ssm-ring-finite gereğince bunlar iki basit $R$-modülüdür.
 
 Şimdi $C_3$, $V = \mathbb{F}_2^3$ uzayının koordinatlarını bir devir içinde permüte etsin. @thm:ssm-ring-modules gereğince $V$ yarı basittir. Gerçekten de $V = eV \oplus fV$ olur; burada $eV$, $(1, 1, 1)$ doğrusudur ve $fV$, koordinat toplamı $0$ olan vektörlerin düzlemidir. $\mathbb{F}_2$ içinde $1 + 1 + 1 = 1$ olduğundan bunlar yalnızca $0$'da kesişir. $\mathbb{F}_3$ üzerinde aynı modül yarı basit değildir: orada $1 + 1 + 1 = 0$ olur, bu yüzden $(1, 1, 1)$ doğrusu toplamı $0$ olan düzlemin içinde yer alır. Burada $\mathbb{F}_3$ üzerinde $x^3 - 1 = (x - 1)^3$ olduğundan $V \cong \mathbb{F}_3[x]/((x - 1)^3)$ olur. Alt modülleri, @thm:ssm-operator ispatındaki gibi bir zincir oluşturur, dolayısıyla doğrunun tümleyeni yoktur.
 :::

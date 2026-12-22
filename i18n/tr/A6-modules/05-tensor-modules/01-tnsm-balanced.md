@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Vektör uzaylarından modüllere
 
-A2, Bölüm 11, bir $F$ cismi üzerindeki iki vektör uzayının [[tensor-product|tensör çarpımı]] $V \otimes W$'yi kurdu. Her çift doğrusal $\beta : V \times W \to U$ dönüşümü, $\tilde\beta(v \otimes w) = \beta(v, w)$ olacak biçimde tek bir $\tilde\beta : V \otimes W \to U$ doğrusal dönüşümü üzerinden çarpanlanır (@def:tp-tensor-product). $V$ ve $W$'nin tabanları $e_1, \dots, e_m$ ve $f_1, \dots, f_n$ ise $mn$ tane $e_i \otimes f_j$ tensörü $V \otimes W$'nin bir tabanıdır (@thm:tp-basis).
+A2, Bölüm 11, bir $F$ cismi üzerindeki iki vektör uzayının [[tensor-product|tensör çarpımı]] $V \otimes W$'yi kurdu. Her çift doğrusal $\beta : V \times W \to U$ dönüşümü, $\tilde\beta(v \otimes w) = \beta(v, w)$ olacak biçimde tek bir $\tilde\beta : V \otimes W \to U$ doğrusal dönüşümüyle çarpanlarına ayrılır (@def:tp-tensor-product). $V$ ve $W$'nin tabanları $e_1, \dots, e_m$ ve $f_1, \dots, f_n$ ise $mn$ tane $e_i \otimes f_j$ tensörü $V \otimes W$'nin bir tabanıdır (@thm:tp-basis).
 
 Bir modülün genellikle tabanı yoktur ve tensör çarpımı çok daha küçük olabilir. $\mathbb{Z}$ üzerinde bir örnek için, $\beta : \mathbb{Z}/4 \times \mathbb{Z}/6 \to A$ dönüşümü bir $A$ değişmeli grubuna giden ve her değişkende toplamsal olan bir dönüşüm olsun ve $g = \beta(1, 1)$ alın. Toplamsallık $\beta(a, b) = ab\, g$ verir. Ayrıca $4g = \beta(4, 1) = \beta(0, 1) = 0$ ve $6g = \beta(1, 6) = \beta(1, 0) = 0$ olduğundan $2g = 6g - 4g = 0$ olur. Demek ki $\beta(a, b)$ yalnızca $ab \bmod 2$'ye bağlıdır.
 

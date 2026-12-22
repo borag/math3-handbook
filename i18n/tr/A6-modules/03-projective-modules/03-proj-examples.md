@@ -51,13 +51,13 @@ $R$ bir esas ideal bölgesi olsun. Sonlu üreteçli her projektif $R$-modülü s
 :::
 
 ::: proof
-$P$ sonlu üreteçli ve projektif olsun. @thm:proj-equivalent gereğince $P$, bir $R^n$'nin direkt toplam terimidir, dolayısıyla $R^n$'nin bir alt modülüdür. Bir esas ideal bölgesi üzerinde $R^n$'nin alt modülü serbesttir (@thm:snf-submodule-free).
+$P$ sonlu üreteçli ve projektif olsun. @thm:proj-equivalent gereğince $P$, bir $R^n$'nin direkt toplam terimidir, dolayısıyla $R^n$'nin bir alt modülüdür. Bir esas ideal bölgesi üzerinde $R^n$'nin her alt modülü serbesttir (@thm:snf-submodule-free).
 :::
 
 Yani $\mathbb{Z}$ üzerinde, $k[x]$ üzerinde ve bir cisim üzerinde sonlu üreteçli projektif modüller serbest olanlardır ve $n \geq 2$ için $\mathbb{Z}/n$ gibi bir modül projektif değildir. Teorem “sonlu üreteçli” koşulu olmadan da geçerlidir, çünkü bir esas ideal bölgesi üzerinde herhangi bir serbest modülün alt modülü serbesttir; ancak A4 yalnızca sonlu durumu ispatladı. Yukarıdaki örnekler, $R$'nin $0$ ve $1$ dışında idempotentleri olduğunda, örneğin bir halka çarpımında ya da bir matris halkasında teoremin geçersiz olabileceğini gösterir. Sonraki kısım, esas ideal bölgesi olmayan bir bölge için de geçersiz olduğunu gösterir.
 
 ::: check chk:proj-examples
-1. $\mathbb{Z}/10$'un idempotentlerini sıralayın ve $\mathbb{Z}/10$'u serbest olmayan iki projektif modülün toplamı olarak yazın.
+1. $\mathbb{Z}/10$'un idempotentlerini listeleyin ve $\mathbb{Z}/10$'u serbest olmayan iki projektif modülün toplamı olarak yazın.
 2. $S = M_3(k)$ üzerinde $Se_{11} \oplus Se_{22}$'nin $k$ üzerindeki boyutunu bulun. Serbest midir?
 3. $x$, $0$ olarak etki ettiğinde $\mathbb{Q}$ bir projektif $\mathbb{Q}[x]$-modülü müdür?
 :::

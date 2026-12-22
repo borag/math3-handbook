@@ -14,7 +14,7 @@ $f(n) = 3n$ ve $g(n) = n \bmod 3$ olmak üzere $0 \to \mathbb{Z} \xrightarrow{f}
 $A = \begin{pmatrix} 2 & 4 \\ 6 & 8 \end{pmatrix}$ matrisi $\mathbb{Z}^2$ üzerinde etki etsin.
 
 1. $\ker A$'yı bulun.
-2. $A$'nın Smith normal biçimini ve $\mathbb{Z}^2 / A\mathbb{Z}^2$ eşçekirdeğini bulun.
+2. $A$'nın Smith normal biçimini ve $\mathbb{Z}^2 / A\mathbb{Z}^2$ koçekirdeğini bulun.
 3. Eşçekirdeğin mertebesini $\det A$ ile karşılaştırın.
 :::
 
@@ -23,7 +23,7 @@ $0 \to V_1 \to V_2 \to \cdots \to V_n \to 0$, sonlu boyutlu vektör uzaylarını
 :::
 
 ::: exercise exr:exsq-commute {level=1}
-Bir diyagramın iki satırı da $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ olsun. Dikey dönüşümler $\mathbb{Z}$ üzerinde $a(x) = \alpha x$ ve $b(x) = \beta x$ olsun, bir de $c: \mathbb{Z}/2 \to \mathbb{Z}/2$ verilsin. Diyagram hangi $\alpha$, $\beta$ ve $c$ için değişmelidir?
+Bir diyagramın iki satırı da $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ olsun. Düşey dönüşümler $\mathbb{Z}$ üzerinde $a(x) = \alpha x$ ve $b(x) = \beta x$ olsun, bir de $c: \mathbb{Z}/2 \to \mathbb{Z}/2$ verilsin. Diyagram hangi $\alpha$, $\beta$ ve $c$ için değişmelidir?
 :::
 
 ::: exercise exr:exsq-homology-small {level=1}
@@ -43,7 +43,7 @@ Yılan lemmasını, $0 \to \mathbb{Z} \xrightarrow{6} \mathbb{Z} \to \mathbb{Z}/
 :::
 
 ::: exercise exr:exsq-index-matrix {level=2}
-$A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisinin $\mathbb{Z}^2$ üzerindeki çekirdeğini, eşçekirdeğini ve indeksini bulun.
+$A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ matrisinin $\mathbb{Z}^2$ üzerindeki çekirdeğini, koçekirdeğini ve indeksini bulun.
 :::
 
 ::: exercise exr:exsq-four-lemma {level=2}
@@ -80,7 +80,7 @@ example : Function.Exact (fun n : ℤ => 3 * n) (fun n : ℤ => (n : ZMod 3)) :=
 :::
 
 ::: exercise exr:exsq-extensions-z4 {level=3}
-$0 \to \mathbb{Z}/2 \to E \to \mathbb{Z}/4 \to 0$ genişlemelerini denkliğe kadar sınıflandırın. (İpucu: @prop:exsq-zp-extensions ispatındaki gibi $1$'in üstünde bir $e$ seçin ve $4e = f(c)$ yazın.) Kaç sınıf vardır ve hangi $E$ modülleri ortaya çıkar?
+$0 \to \mathbb{Z}/2 \to E \to \mathbb{Z}/4 \to 0$ genişlemelerini denklik farkıyla sınıflandırın. (İpucu: @prop:exsq-zp-extensions ispatındaki gibi $1$'in üstünde bir $e$ seçin ve $4e = f(c)$ yazın.) Kaç sınıf vardır ve hangi $E$ modülleri ortaya çıkar?
 :::
 
 ::: exercise exr:exsq-index-det {level=3}

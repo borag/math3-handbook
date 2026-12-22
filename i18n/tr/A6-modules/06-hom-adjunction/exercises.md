@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:hadj-z6-z4 {level=1}
-1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Z}/4)$ grubunu bulun ve dönüşümlerini sıralayın.
+1. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Z}/4)$ grubunu bulun ve dönüşümlerini listeleyin.
 2. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/12, \mathbb{Z}/18)$ grubunun mertebesini ve onu üreten bir dönüşümü bulun.
 3. $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}/6, \mathbb{Q}/\mathbb{Z})$ grubunun bir üretecini verin.
 :::
@@ -32,7 +32,7 @@ $A = \mathbb{Z}^2 \oplus \mathbb{Z}/3$ olsun.
 ::: exercise exr:hadj-diag-112 {level=2}
 $k$ cismi üzerinde $A = \operatorname{diag}(1, 1, 2)$ olsun.
 
-1. @eq:hadj-commutant eşitliğini kullanarak $A$'nın değişmez çarpanlarını ve $A$ ile değişen matrislerin uzayının boyutunu bulun.
+1. @eq:hadj-commutant eşitliğini kullanarak $A$'nın değişmez çarpanlarını ve $A$ ile değişmeli olan matrislerin uzayının boyutunu bulun.
 2. Bu matrisleri doğrudan betimleyin ve boyutu kontrol edin.
 3. Bunlardan hangileri $A$'nın polinomudur?
 :::
@@ -40,7 +40,7 @@ $k$ cismi üzerinde $A = \operatorname{diag}(1, 1, 2)$ olsun.
 ::: exercise exr:hadj-nilpotent {level=2}
 $A$, blok boyutları $p_1 \geq \dots \geq p_s$ olan Jordan bloklarına sahip nilpotent bir matris olsun.
 
-1. $A$ ile değişen matrislerin $\sum_{i, j} \min(p_i, p_j)$ boyutlu bir uzay oluşturduğunu ispatlayın.
+1. $A$ ile değişmeli olan matrislerin $\sum_{i, j} \min(p_i, p_j)$ boyutlu bir uzay oluşturduğunu ispatlayın.
 2. $q_l$, $p_i \geq l$ olan $i$ sayısı olsun. Bu boyutun $\sum_l q_l^2$ olduğunu gösterin.
 3. $(3, 2, 1)$ blokları için boyutu iki yoldan da bulun.
 :::
@@ -48,8 +48,8 @@ $A$, blok boyutları $p_1 \geq \dots \geq p_s$ olan Jordan bloklarına sahip nil
 ::: exercise exr:hadj-compute {level=2 compute=true}
 `examples/A6/hom` içindeki `EliminationDim` ve `GcdDim` fonksiyonlarını ya da @alg:hadj-commutant-dimension algoritmasını izleyen kendi programınızı kullanın.
 
-1. Karakteristik polinomunun $6$ farklı kökü olan $6 \times 6$ bir matrisle değişen matrislerin uzayının boyutunun $6$ olduğunu gösterin. Bunu rastgele tam sayı matrislerinde kontrol edin.
-2. $J = J_2(1) \oplus J_1(1) \oplus J_2(2) \oplus J_1(2)$ olsun ve seçeceğiniz determinantı $1$ olan bir tam sayı matrisi $P$ için $A = PJP^{-1}$ olsun. $A$ ile değişen matrislerin uzayının boyutunu iki yoldan da bulun.
+1. Karakteristik polinomunun $6$ farklı kökü olan $6 \times 6$ bir matrisle değişmeli olan matrislerin uzayının boyutunun $6$ olduğunu gösterin. Bunu rastgele tam sayı matrislerinde kontrol edin.
+2. $J = J_2(1) \oplus J_1(1) \oplus J_2(2) \oplus J_1(2)$ olsun ve seçeceğiniz determinantı $1$ olan bir tam sayı matrisi $P$ için $A = PJP^{-1}$ olsun. $A$ ile değişmeli olan matrislerin uzayının boyutunu iki yoldan da bulun.
 3. 2\. maddedeki $A$ ve $B = \operatorname{diag}(1, 1, 1, 2, 2, 2)$ için $\dim \{X : XA = BX\}$ değerini iki yoldan da bulun.
 :::
 
@@ -95,11 +95,11 @@ Sonlu bir değişmeli $A$ grubu için $\widehat{A} = \operatorname{Hom}_{\mathbb
 :::
 
 ::: exercise exr:hadj-frobenius1910 {level=4 source=frobenius1910}
-Frobenius, verilen bir matrisle değişen matrisleri saydı [@frobenius1910]. $A$, $k$ cismi üzerinde değişmez çarpanları $d_1 \mid \dots \mid d_s$ olan $n \times n$ bir matris olsun.
+Frobenius, verilen bir matrisle değişmeli olan matrisleri saydı [@frobenius1910]. $A$, $k$ cismi üzerinde değişmez çarpanları $d_1 \mid \dots \mid d_s$ olan $n \times n$ bir matris olsun.
 
-1. $A$ ile değişen matrislerin uzayının boyutunun ancak ve ancak $s = 1$ ise $n$ olduğunu gösterin.
+1. $A$ ile değişmeli olan matrislerin uzayının boyutunun ancak ve ancak $s = 1$ ise $n$ olduğunu gösterin.
 2. $k$ cebirsel kapalı olsun ve her $\lambda$ özdeğeri için $A$'nın blok boyutları $p_1(\lambda), p_2(\lambda), \dots$ olan Jordan blokları bulunsun. Bu uzayın boyutunun $\sum_{\lambda} \sum_{i, j} \min\bigl(p_i(\lambda), p_j(\lambda)\bigr)$ olduğunu gösterin.
-3. $Y$, $A$ ile değişen her matrisle değişsin. $Y$'nin $A$'nın bir polinomu olduğunu gösterin.
+3. $Y$, $A$ ile değişmeli olan her matrisle değişmeli olsun. $Y$'nin $A$'nın bir polinomu olduğunu gösterin.
 :::
 
 ::: exercise exr:hadj-kan1958 {level=4 source=kan1958}

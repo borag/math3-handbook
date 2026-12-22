@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Hom ile sınanan tamlık
+## Hom ile test edilen tamlık
 
-Bölüm 5, tensör çarpımının sağdan tam olduğunu ve direkt toplamları koruduğunu üreteçler ve bağıntılar yoluyla ispatladı. Bu kısım ikisini de @thm:hadj-adjunction teoreminden yeniden ispatlar. İspat yalnızca eşlenikliği, @thm:hadj-left-exact ve @prop:hadj-sums-products sonuçlarını kullanır. Bu yüzden aynı özelliğe sahip her yapı için geçerlidir. İlk adım, tamlığı ve izomorfizmaları bütün modüllere giden dönüşümlerle sınar.
+Bölüm 5, tensör çarpımının sağdan tam olduğunu ve direkt toplamları koruduğunu üreteçler ve bağıntılar yoluyla ispatladı. Bu kısım ikisini de @thm:hadj-adjunction teoreminden yeniden ispatlar. İspat yalnızca eşlenikliği, @thm:hadj-left-exact ve @prop:hadj-sums-products sonuçlarını kullanır. Bu yüzden aynı özelliğe sahip her yapı için geçerlidir. İlk adım, tamlığı ve izomorfizmaları bütün modüllere giden dönüşümlerle test eder.
 
 ::: proposition prop:hadj-left-adjoint (Eşlenikliğin verdikleri)
 $R$ ve $S$ halka, $M$ de bir $(S, R)$-çift modül olsun.
@@ -33,7 +33,7 @@ $$ \operatorname{Hom}_S\bigl(M \otimes \textstyle\bigoplus_i N_i, P\bigr) \cong 
 Bunlar @thm:hadj-adjunction ve @prop:hadj-sums-products sonuçlarından gelir. $f$ dönüşümünü bunların içinden izleyin. @thm:hadj-adjunction teoreminin 3. maddesi gereğince $f$ önce $(\Phi(f)\iota_i)_i = (\Phi(f(1 \otimes \iota_i)))_i$ elemanına, sonra $(f(1 \otimes \iota_i))_i$ elemanına, en sonunda $fu$ dönüşümüne gider. Demek ki bileşke $u^*$ dönüşümüdür ve 2. madde iddiayı verir.
 :::
 
-Üçüncü ve dördüncü maddeler, @thm:tnsm-right-exact ve @prop:tnsm-direct-sums sonuçlarının ikinci yarısıdır. İlk yarılar, sağ modüller için eşlenikliğin aynı biçimde uygulanmasından çıkar (@exr:hadj-right-adjunction). İspat $M \otimes_R N$ yapısını hiç kullanmadı. Bu yüzden aynı sonuçlar skalerlerin genişletilmesi ve indüklenmiş modüller için de geçerlidir: $S \otimes_R -$ ve $\operatorname{Ind}_H^G$ koçekirdekleri ve direkt toplamları korur.
+Üçüncü ve dördüncü maddeler, @thm:tnsm-right-exact ve @prop:tnsm-direct-sums sonuçlarının ikinci yarısıdır. İlk yarılar, sağ modüller için eşlenikliğin aynı biçimde uygulanmasından çıkar (@exr:hadj-right-adjunction). İspat $M \otimes_R N$'nin kurulumunu hiç kullanmadı. Bu yüzden aynı sonuçlar skalerlerin genişletilmesi ve indüklenmiş modüller için de geçerlidir: $S \otimes_R -$ ve $\operatorname{Ind}_H^G$ koçekirdekleri ve direkt toplamları korur.
 
 ## Öbür taraf
 

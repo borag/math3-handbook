@@ -13,7 +13,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:injf-z-not-divisible {level=1}
-1. $f(2) = 1$ olan $f: 2\mathbb{Z} \to \mathbb{Z}/2$ dönüşümü olsun. $f$'nin $\mathbb{Z}$'ye genişlemediğini gösterin.
+1. $f: 2\mathbb{Z} \to \mathbb{Z}/2$, $f(2) = 1$ olan dönüşüm olsun. $f$'nin $\mathbb{Z}$'ye genişlemediğini gösterin.
 2. $n \geq 2$ olsun. $\mathbb{Z}/n \oplus \mathbb{Q}$ grubunun bölünebilir olmadığını gösterin.
 3. $ny = x$ denkleminin $\mathbb{Z}[1/2]$ içinde çözümü olmayacak şekilde bir $n \geq 1$ ve $x \in \mathbb{Z}[1/2]$ bulun.
 :::
@@ -53,7 +53,7 @@ $R$ bir halka olsun.
 ::: exercise exr:injf-z6-ring {level=2}
 $R = \mathbb{Z}/6$ olsun.
 
-1. $R$'nin ideallerini sıralayın ve her $I$ ideali için $R = I \oplus J$ olacak şekilde bir $J$ ideali bulunduğunu gösterin.
+1. $R$'nin ideallerini listeleyin ve her $I$ ideali için $R = I \oplus J$ olacak şekilde bir $J$ ideali bulunduğunu gösterin.
 2. @thm:injf-baer teoremini kullanarak her $R$-modülün injektif olduğunu gösterin.
 3. $\mathbb{Z}/2$ injektif bir $\mathbb{Z}/6$-modül müdür? İnjektif bir $\mathbb{Z}$-modül müdür?
 :::

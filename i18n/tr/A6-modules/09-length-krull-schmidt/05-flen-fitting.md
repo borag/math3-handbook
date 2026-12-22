@@ -35,7 +35,7 @@ $\ker A^2$ düzleminde, $u = (0, 3, -2)$ ve $Au = (1, -2, 0)$ tabanıyla, $A$ ş
 @fig:flen-fitting içindeki resim iki zinciri gösteriyor. Bir cisim üzerinde zincirler ranklardan okunur: $\dim f^k(V)$, $A^k$ matrisinin $r_k$ rankıdır ve $\dim \ker f^k = d - r_k$ olur.
 
 ::: figure fig:flen-fitting {fig=a6-flen-fitting width=0.9}
-@ex:flen-fitting-matrix örneğindeki $A$ matrisi için zincirler. Solda: $\ker A^k$ çekirdeğinin $1, 2, 2, \dots$ boyutları artar ve $k = 2$'de durur. Sağda: $A^k(\mathbb{Q}^3)$'ün $2, 1, 1, \dots$ boyutları azalır ve $k = 2$'de durur. $k = 2$'den sonra çekirdek ile görüntü yalnızca $0$'da kesişir ve birlikte $\mathbb{Q}^3$'ü gererler.
+@ex:flen-fitting-matrix örneğindeki $A$ matrisi için zincirler. Solda: $\ker A^k$ çekirdeğinin $1, 2, 2, \dots$ boyutları artar ve $k = 2$'de durur. Sağda: $A^k(\mathbb{Q}^3)$'ün $2, 1, 1, \dots$ boyutları azalır ve $k = 2$'de durur. $k = 2$'den itibaren çekirdek ile görüntü yalnızca $0$'da kesişir ve birlikte $\mathbb{Q}^3$'ü gererler.
 :::
 
 ::: algorithm alg:flen-fitting (Ranklarla Fitting ayrışımı)

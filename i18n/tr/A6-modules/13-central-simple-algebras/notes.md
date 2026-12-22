@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Hamilton kuaterniyonları 1843'te buldu ve 1844'te tanımladı [@hamilton1844]. Frobenius 1878'de $\mathbb{R}$, $\mathbb{C}$ ve $\mathbb{H}$'nin tek gerçek bölme cebirleri olduğunu gösterdi [@frobenius1878]. Bu, @thm:csa-frobenius teoremidir. Wedderburn, @thm:csa-little-wedderburn sonucunu 1905'te ispatladı [@wedderburn1905]. Dickson aynı yıl bir ispat verdi. @sec:csa-little-wedderburn kısmındaki sınıf denklemiyle ispat, Witt'in 1931 tarihli ispatıdır [@witt1931].
+Hamilton kuaterniyonları 1843'te buldu ve 1844'te tanımladı [@hamilton1844]. Frobenius 1878'de $\mathbb{R}$, $\mathbb{C}$ ve $\mathbb{H}$ dışında gerçek sayılar üzerinde bölme cebiri olmadığını gösterdi [@frobenius1878]. Bu, @thm:csa-frobenius teoremidir. Wedderburn, @thm:csa-little-wedderburn sonucunu 1905'te ispatladı [@wedderburn1905]. Dickson aynı yıl bir ispat verdi. @sec:csa-little-wedderburn kısmındaki sınıf denklemiyle ispat, Witt'in 1931 tarihli ispatıdır [@witt1931].
 
 Skolem @thm:csa-skolem-noether sonucunu 1927'de ispatladı [@skolem1927]. Noether cebirlere modüller yoluyla yaklaştığı çalışmasında bu sonucu 1933'te yeniden buldu [@noether1933]. Brauer cebir sınıflarının grubunu 1929'da tanımladı [@brauer1929] ve @exr:csa-brauer1929 alıştırmasındaki gibi bunların parçalanma cisimlerini inceledi. Brauer, Hasse ve Noether 1932'de bir sayı cismi üzerindeki her merkezî bölme cebirinin devirli olduğunu ispatladı [@brauerhassenoether1932]. Albert aynı sonucu Hasse ile çalışmasında buldu.
 

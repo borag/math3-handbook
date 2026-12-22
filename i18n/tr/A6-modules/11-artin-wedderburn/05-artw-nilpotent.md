@@ -12,7 +12,7 @@ Wedderburn teoremini, Bölüm 10 anlamındaki yarı basit halkalar için ifade e
 
 Bir $I$ sol idealine, bir $m$ için $I^m = 0$ ise *nilpotent* denir. Burada $I^m$, tüm $x_i \in I$ olmak üzere $x_1 \cdots x_m$ çarpımlarının toplamlarından oluşan kümedir. Üst üçgen matrislerin $T_2(k)$ halkasında $I = k E_{12}$ nilpotent bir sol idealdir, çünkü $E_{12}^2 = 0$. Yarı basit bir halkanın $0$ dışında nilpotent sol ideali yoktur. Her $I$ sol idealinin bir $J$ tümleyeni vardır ve $e \in I$, $f \in J$ olmak üzere $1 = e + f$ yazılır. $x \in I$ için $x - xe = xf$ elemanı $I \cap J = 0$ içinde yer alır, yani $x = xe$ olur. $x = e$ alınırsa $e^2 = e$ çıkar ve $I = Re$ olur. Böylece her $m$ için $e = e^m \in I^m$ olur ve $I \neq 0$ iken $I^m \neq 0$ olur.
 
-Ters yön için her minimal sol idealin içinde bir idempotent eleman gerekir.
+Karşıtı için her minimal sol idealin içinde bir idempotent eleman gerekir.
 
 ::: lemma lem:artw-brauer (Brauer lemması)
 $L$, bir $R$ halkasının $L^2 \neq 0$ olan bir minimal sol ideali olsun. O zaman bir $e \in L$ idempotent elemanı için $L = Re$ olur.
@@ -43,7 +43,7 @@ olacak şekildeki $J$ sol ideallerinin kümesi olsun. $R$ bu kümededir, dolayı
 
 $J \neq 0$ olsun. O zaman $J$, kendi içindeki sıfırdan farklı sol ideallerin bir minimal elemanı olan bir $L$ minimal sol idealini içerir. @lem:artw-brauer gereğince $e^2 = e$ olmak üzere $L = Re$ olur. $J' = J \cap R(1 - e)$ olsun. Her $x \in J$ için $x = xe + x(1 - e)$ yazılır. Burada $xe \in L \subseteq J$ olduğundan $x(1 - e) \in J'$ olur. $y = re = s(1 - e)$ elemanı $L \cap J'$ içinde yer alırsa $y = ye = s(1 - e)e = 0$ olur. Böylece $J = L \oplus J'$ olur ve şu eşitlik elde edilir:
 $$ R = L_1 \oplus \dots \oplus L_m \oplus L \oplus J' . $$
-Dolayısıyla $J' \in \mathcal{J}$ olur ve $L \neq 0$ olduğundan $J' \subsetneq J$ olur. Bu, $J$'nin seçimiyle çelişir. Öyleyse $J = 0$ olur ve $R$, basit sol modüller olan minimal sol ideallerin direkt toplamıdır. Yani $R$ yarı basittir. İkinci ifade, yukarıda gösterilen ters yönü ekler.
+Dolayısıyla $J' \in \mathcal{J}$ olur ve $L \neq 0$ olduğundan $J' \subsetneq J$ olur. Bu, $J$'nin seçimiyle çelişir. Öyleyse $J = 0$ olur ve $R$, basit sol modüller olan minimal sol ideallerin direkt toplamıdır. Yani $R$ yarı basittir. İkinci ifade, yukarıda gösterilen karşıtı ekler.
 :::
 
 Her halkada sol ideal ve iki yanlı ideal sürümleri örtüşür. $L^m = 0$ olan nilpotent bir $L$ sol ideali için $LR$ iki yanlı bir idealdir ve $RL \subseteq L$ olduğundan $(LR)^m \subseteq L^m R = 0$ olur. Dolayısıyla sonlu boyutlu bir cebir için @thm:artw-no-nilpotent, Wedderburn'ün koşuludur. Artin koşulu olmadan teorem geçersizdir: $\mathbb{Z}$'nin $0$ dışında nilpotent ideali yoktur ve $\mathbb{Z}$ yarı basit değildir. Bölüm 12, bir Artin halkasının en büyük nilpotent idealini, yani Jacobson radikalini inceler.
