@@ -23,21 +23,21 @@ $\lambda > 0$ ve $t > 0$ olsun.
 :::
 
 ::: proof
-1. Sayım, her biri $\lambda / n$ olasılıklı $\lfloor nt \rfloor$ bağımsız denemedeki tura sayısıdır. $nt - 1 < \lfloor nt \rfloor \le nt$ olduğundan $\lfloor nt \rfloor \cdot \lambda / n$ çarpımı $\lambda t$'ye yaklaşır. Şimdi @thm:poisson-limit teoremini $m = \lfloor nt \rfloor$ sayıları boyunca uygulayın.
-2. İlk olayın dilimi, ilk turanın geldiği denemenin numarasıdır ve bu $\operatorname{Geom}(\lambda / n)$ dağılımına sahiptir. @eq:dl-geometric-tail denklemine göre $\mathbb{P}(T_n > t) = \mathbb{P}(n T_n > \lfloor nt \rfloor) = (1 - \lambda / n)^{\lfloor nt \rfloor}$ olur. @thm:poisson-limit teoreminin ispatındaki gibi $\lfloor nt \rfloor \log(1 - \lambda / n) \to -\lambda t$ olur, bu yüzden bu ifade $e^{-\lambda t}$'ye yaklaşır.
+1. Sayım, her biri $\lambda / n$ olasılıklı $\lfloor nt \rfloor$ bağımsız denemedeki tura sayısıdır. $nt - 1 < \lfloor nt \rfloor \le nt$ olduğundan $\lfloor nt \rfloor \cdot \lambda / n$ çarpımı $\lambda t$'ye yakınsar. Şimdi @thm:poisson-limit teoremini $m = \lfloor nt \rfloor$ sayıları boyunca uygulayın.
+2. İlk olayın dilimi, ilk turanın geldiği denemenin numarasıdır ve bu $\operatorname{Geom}(\lambda / n)$ dağılımına sahiptir. @eq:dl-geometric-tail denklemine göre $\mathbb{P}(T_n > t) = \mathbb{P}(n T_n > \lfloor nt \rfloor) = (1 - \lambda / n)^{\lfloor nt \rfloor}$ olur. @thm:poisson-limit teoreminin ispatındaki gibi $\lfloor nt \rfloor \log(1 - \lambda / n) \to -\lambda t$ olur, bu yüzden bu ifade $e^{-\lambda t}$'ye yakınsar.
 3. Ayrık zaman aralıkları, uç noktalarındaki dilimler farkıyla, ayrık dilim kümeleri içerir. @exr:cp-blocks alıştırması gereğince bağımsız denemelerin ayrık bloklarıyla tanımlanan olaylar bağımsızdır.
 :::
 
 ::: lean prop:dl-slots-limit
 :::
 
-Demek ki limitte $t$ uzunluğundaki bir aralıkta olay sayısı $\operatorname{Poisson}(\lambda t)$ dağılımına sahiptir, ayrık aralıklardaki sayımlar bağımsızdır ve ilk olayı bekleme süresinin kuyruğu $e^{-\lambda t}$'dir. Bu limit Poisson sürecidir. Bölüm 6, bekleme süresinin limitini alır ve geometrik dağılımın sürekli eşi olan üstel dağılımı bulur (@prop:exponential-geometric-limit). Geometrik dağılımın belleksiz özelliği limitte de korunur.
+Demek ki limitte $t$ uzunluğundaki bir aralıkta olay sayısı $\operatorname{Poisson}(\lambda t)$ dağılımına sahiptir, ayrık aralıklardaki sayımlar bağımsızdır ve ilk olayı bekleme süresinin kuyruğu $e^{-\lambda t}$'dir. Bu limit Poisson sürecidir. Bölüm 6, bekleme süresinin limitini alır ve geometrik dağılımın sürekli eşi olan üstel dağılımı bulur (@prop:exponential-geometric-limit). Geometrik dağılımın belleksizlik özelliği limitte de korunur.
 
 Yardım hattı için $\lambda = 3$ çağrı/dakikadır. İki dakikadaki çağrı sayısı, ortalaması 6 olan $\operatorname{Poisson}(6)$ dağılımına sahiptir. 20 saniye boyunca hiç çağrı gelmemesi şansı $e^{-3/3} = e^{-1} \approx 0.37$'dir. Dakikada $n = 10$ dilimli dilim modelinde bu şans $(1 - 0.3)^{3} \approx 0.343$, $n = 100$ için ise $0.97^{33} \approx 0.366$'dır.
 
 ## At tekmeleri
 
-Bölümün başındaki Bortkiewicz verilerine dönün [@bortkiewicz1898]. Bir ordu birliğinde binlerce asker vardı ve her birinin bir yılda ölümcül bir tekme yeme şansı küçüktü. Askerler yaklaşık bağımsız olsaydı, bir birlik-yılındaki ölüm sayısı Poisson dağılımına yakın olmalıydı. Tablo, 200 birlik-yılının sayımlarını veriyor.
+Bölümün başındaki Bortkiewicz verilerine dönün [@bortkiewicz1898]. Bir ordu birliğinde binlerce asker vardı ve her birinin bir yılda ölümcül bir tekme yeme şansı küçüktü. Askerler yaklaşık olarak bağımsız idiyse bir birlik-yılındaki ölüm sayısı Poisson dağılımına yakın olması beklenir. Tablo, 200 birlik-yılının sayımlarını veriyor.
 
 | ölüm sayısı $k$ | 0 | 1 | 2 | 3 | 4 | toplam |
 |---|---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Ortalaması 0.61 olan ve çok sayıda bağımsız küçük şansa dayanan birço
 :::
 
 ::: check chk:dl-rare-events
-1. Uzun bir metindeki yanlışlar, dilim modelindeki gibi sayfa başına 0.5 oranında gelir. 4 sayfada hiç yanlış olmama olasılığını ve bu sayfalardaki ortalama yanlış sayısını bulun.
+1. Uzun bir metindeki yanlışlar, dilim modelindeki gibi sayfa başına 0.5 hızıyla gelir. 4 sayfada hiç yanlış olmama olasılığını ve bu sayfalardaki ortalama yanlış sayısını bulun.
 2. Dilim modelinde $[0, 1]$ ve $[1, 2]$ aralıklarındaki sayımların neden bağımsız olduğunu, $[0, 2]$ ve $[1, 3]$ aralıklarındaki sayımların ise neden bağımsız olmadığını açıklayın.
 3. Uydurulan $\operatorname{Poisson}(0.61)$ dağılımını kullanarak en az 2 ölüm olan birlik-yılı sayısını öngörün. Verilerle karşılaştırın.
 :::

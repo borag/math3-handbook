@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yardım masası ne sıklıkla aşırı yüklenir? Bir program masayı birçok kez simüle edebilir. Bunun için bu bölümdeki dağılımlardan örneklere ihtiyaç duyar. Bir bilgisayar, $\operatorname{Unif}(0, 1)$ dağılımından bağımsız örnekler gibi davranan sayılar üretir ve Bölüm 13 bunu nasıl yaptığını inceler. Burada daha basit bir soru soruyoruz: düzgün sayıları verilen bir dağılımın örneklerine nasıl dönüştürürüz?
+Bir yardım hattı ne sıklıkla aşırı yüklenir? Bir program hattı birçok kez simüle edebilir. Bunun için bu bölümdeki dağılımlardan örneklere ihtiyaç duyar. Bir bilgisayar, $\operatorname{Unif}(0, 1)$ dağılımından bağımsız örnekler gibi davranan sayılar üretir ve Bölüm 13 bunu nasıl yaptığını inceler. Burada daha basit bir soru soruyoruz: düzgün sayıları verilen bir dağılımın örneklerine nasıl dönüştürürüz?
 
 ## Ters çevirme
 
@@ -62,7 +62,7 @@ Bazı dağılımlardan, başka dağılımlarla ilişkileri sayesinde kolayca ör
 
 Diğer dağılımlar için reddetme denen bir yöntem, istenen yoğunluğun üstündeki basit bir yoğunluğun altından noktalar çeker ve istenen yoğunluğun altında kalan noktaları tutar. Luc Devroye (1986) yüzlerce dağılım için bu tür yöntemleri bir araya getirir [@devroye1986] ve Bölüm 13 reddetme yönteminin doğru olduğunu ispatlar.
 
-Bir karşı örnek: yalnızca bir sabit çarpan farkıyla bilinen bir yoğunluktan bu yöntemlerle örnek çekmek zordur. Bölüm 13 bu tür dağılımları Markov zincirleriyle ele alır.
+Örnek olmayan bir durum: yalnızca bir sabit çarpan farkıyla bilinen bir yoğunluktan bu yöntemlerle örnek çekmek zordur. Bölüm 13 bu tür dağılımları Markov zincirleriyle ele alır.
 
 ::: pitfall pit:cl-log-zero (Sıfırın logaritması)
 Birçok üreteç $[0, 1)$ aralığında sayılar döndürür, bu yüzden küçük bir olasılıkla $U = 0$ olabilir. O zaman $-\ln(U)/\lambda$ değeri $+\infty$ olur ve program ya hata verir ya da yanlış bir değer döndürür. $[0, 1)$ üzerinde güvenli olan $-\ln(1 - U)/\lambda$ ifadesini kullanın ya da `Normal` fonksiyonunun yaptığı gibi $U = 0$ olduğunda yeniden çekin.

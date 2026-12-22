@@ -69,7 +69,7 @@ reviewed_by: ""
 
 ::: solution exr:lln-chernoff-binomial
 1. $t \ge 0$ için @thm:chernoff-bound, $g(t) = ta - \ln(1 - p + pe^t)$ olmak üzere $\mathbb{P}(S_n \ge an) \le e^{-tan} (1 - p + pe^t)^n = e^{-n g(t)}$ verir. O zaman $g'(t) = 0$ olması için $\frac{pe^t}{1 - p + pe^t} = a$ olmalıdır, yani $e^t = \frac{a(1 - p)}{p(1 - a)}$; $a > p$ olduğundan bu değer 1'den büyüktür. Bu değeri $g$'de yerine koyun: $1 - p + pe^t = \frac{1 - p}{1 - a}$ ve $g(t) = a \ln \frac{a(1 - p)}{p(1 - a)} - \ln\frac{1 - p}{1 - a} = D(a \| p)$.
-2. $D(p \| p) = 0$. $a$ fonksiyonu olarak $\frac{\partial D}{\partial a} = \ln\frac ap - \ln\frac{1 - a}{1 - p}$ değeri $a = p$'de 0'dır ve $\frac{\partial^2 D}{\partial a^2} = \frac{1}{a(1 - a)} \ge 4$. $a$ için $p$ çevresinde Taylor teoremiyle $D(a \| p) \ge \frac12 \cdot 4 (a - p)^2 = 2(a - p)^2 > 0$ bulunur. Yani Chernoff sınırı en az Hoeffding sınırı $e^{-2n(a - p)^2}$ kadar iyidir.
+2. $D(p \| p) = 0$. $a$'nın fonksiyonu olarak $\frac{\partial D}{\partial a} = \ln\frac ap - \ln\frac{1 - a}{1 - p}$ değeri $a = p$'de 0'dır ve $\frac{\partial^2 D}{\partial a^2} = \frac{1}{a(1 - a)} \ge 4$. $a$ için $p$ çevresinde Taylor teoremiyle $D(a \| p) \ge \frac12 \cdot 4 (a - p)^2 = 2(a - p)^2 > 0$ bulunur. Yani Chernoff sınırı en az Hoeffding sınırı $e^{-2n(a - p)^2}$ kadar iyidir.
 3. $D(0.2 \| 0.1) = 0.2 \ln 2 + 0.8 \ln\frac89 \approx 0.0444$ ve sınır $e^{-4.44} \approx 0.012$'dir. Chebyshev $\frac{100 \cdot 0.09}{10^2} = 0.09$ verir. Kesin değer $0.0020$'dir. Chernoff sınırı kesin değerin 6 katı, Chebyshev sınırı 45 katıdır.
 :::
 
@@ -102,25 +102,25 @@ $n \to \infty$ iken $F_n(c - \varepsilon) \to 0$ ve $F_n(c + \varepsilon) \to 1$
 
 ::: solution exr:lln-uncorrelated
 1. $\operatorname{Var}(S_n) = \sum_i \operatorname{Var}(X_i) + \sum_{i \ne j} \operatorname{Cov}(X_i, X_j) \le n\sigma^2$. Sonra Chebyshev eşitsizliği, @thm:weak-law ispatındaki gibi, $\mathbb{P}(|\overline{X}_n - \mu| \ge \varepsilon) \le \frac{\sigma^2}{n\varepsilon^2} \to 0$ verir.
-2. Her $X_n$, $\frac12$ olasılıkla $\pm 1$ değerini alır, bu yüzden $\mathbb{E}[X_n] = 0$ ve $\operatorname{Var}(X_n) = 1$'dir. İki farklı terimin çarpımı, bir $Y_i$'nin tam bir kez göründüğü $Y$ çarpımlarıdır: örneğin $Y_1 \cdot Y_1 Y_2 = Y_2$. Beklenen değeri 0'dır, bu yüzden terimler ikişerli korelasyonsuzdur. Bağımsız değildirler: her sonuçta $X_1 X_2 X_3 = Y_1^2 Y_2^2 = 1$ olur, oysa bağımsız terimlerde $\mathbb{E}[X_1 X_2 X_3] = \mathbb{E}[X_1] \, \mathbb{E}[X_2] \, \mathbb{E}[X_3] = 0$ olurdu. 1. madde gereğince $\overline{X}_n$ olasılıkta 0'a yakınsar.
+2. Her $X_n$, $\frac12$'şer olasılıkla $\pm 1$ değerini alır, bu yüzden $\mathbb{E}[X_n] = 0$ ve $\operatorname{Var}(X_n) = 1$'dir. İki farklı terimin çarpımı, bir $Y_i$'nin tam bir kez göründüğü $Y$ çarpımlarıdır: örneğin $Y_1 \cdot Y_1 Y_2 = Y_2$. Beklenen değeri 0'dır, bu yüzden terimler ikişerli korelasyonsuzdur. Bağımsız değildirler: her sonuçta $X_1 X_2 X_3 = Y_1^2 Y_2^2 = 1$ olur, oysa bağımsız terimlerde $\mathbb{E}[X_1 X_2 X_3] = \mathbb{E}[X_1] \, \mathbb{E}[X_2] \, \mathbb{E}[X_3] = 0$ olurdu. 1. madde gereğince $\overline{X}_n$ olasılıkta 0'a yakınsar.
 3. $\operatorname{Var}(S_n) \le n\sigma^2 + 2n \sum_{k \ge 1} c^k = n\left(\sigma^2 + \frac{2c}{1 - c}\right)$, bu yüzden 1. maddedeki sınır daha büyük bir sabitle geçerli kalır.
 :::
 
 ::: solution exr:lln-hoeffding-poll
 1. Chebyshev: $\frac{1/4}{n \cdot 0.0004} \le 0.01$ bize $n \ge 62500$ verir. Hoeffding: $2e^{-2n \cdot 0.0004} \le 0.01$ bize $n \ge \frac{\ln 200}{0.0008} \approx 6623$ verir.
 2. Yarı genişlik $\sqrt{\ln 40 / 5000} \approx 0.027$'dir, bu yüzden aralık $[0.493, 0.547]$ olur. Aralık $\frac12$'den küçük değerler içerir, bu yüzden anket bu riskle halkın çoğunun planı desteklediğini söyleyemez.
-3. Birleşim sınırı $20 \cdot 0.05 = 1$ verir ve bu hiçbir şey söylemez. Anketler bağımsızsa 20 aralığın hepsinin kendi $p$'sini içerme olasılığı en az $0.95^{20} \approx 0.36$'dır, bu yüzden bir aralığın $p$'yi kaçırma olasılığı $0.64$'e kadar çıkabilir. Yılı $0.05$ riskiyle güvenli kılmak için her anketin riski $0.0025$ olmalıdır.
+3. Birleşim sınırı $20 \cdot 0.05 = 1$ verir ve bu hiçbir şey söylemez. Anketler bağımsızsa 20 aralığın hepsinin kendi $p$'sini içerme olasılığı en az $0.95^{20} \approx 0.36$'dır, bu yüzden en az bir aralığın kendi $p$'sini kaçırma olasılığı $0.64$'e kadar çıkabilir. Yılı $0.05$ riskiyle güvenli kılmak için her anketin riski $0.0025$ olmalıdır.
 :::
 
 ::: solution exr:lln-hoeffding-sum
 1. Burada $\sum (b_i - a_i)^2 = 100$'dür ve iki kuyruk birlikte $\mathbb{P}(|S| \ge s) \le 2e^{-2s^2/100}$ verir. $s = 10$ için bu $2e^{-2} \approx 0.27$, $s = 20$ için $2e^{-8} \approx 0.00067$ olur.
 2. $\operatorname{Var}(S) = \frac{100}{12} \approx 8.33$. Chebyshev, $s = 10$ için $\frac{8.33}{100} \approx 0.083$, $s = 20$ için $\frac{8.33}{400} \approx 0.021$ verir.
-3. 10 avro için Chebyshev, 20 avro için Hoeffding daha iyidir. Hoeffding eşitsizliği yalnızca her hatanın aralığını kullanır ve uzunluğu 1 olan bir aralık $\frac14$'e kadar bir varyansa izin verir; bu, gerçek varyansın üç katıdır. Chebyshev eşitsizliği gerçek varyansı kullanır ama sınırı yalnızca $\frac{1}{s^2}$ gibi azalır. Kuyruğun uzağında üstel azalma kazanır.
+3. 10 avro için Chebyshev, 20 avro için Hoeffding daha iyidir. Hoeffding eşitsizliği yalnızca her hatanın aralığını kullanır ve uzunluğu 1 olan bir aralık $\frac14$'e kadar bir varyansa izin verir; bu, gerçek varyansın üç katıdır. Chebyshev eşitsizliği gerçek varyansı kullanır ama sınırı yalnızca $\frac{1}{s^2}$ gibi azalır. Kuyruğun uç kesiminde üstel azalma kazanır.
 :::
 
 ::: solution exr:lln-monte-carlo-ball
 1. Paketin `BallVolume` fonksiyonu bunu yapar ve `TestBallVolume` testi onu $(2026, 10)$ tohumuyla çalıştırır. $n = 10^4$ için $3.174 \pm 13.9$, $n = 10^5$ için $2.734 \pm 4.40$ ve $n = 10^6$ için $2.557 \pm 1.39$ verir. Gerçek hacim $2.550$'dir.
-2. Hoeffding sınırı yalnızca değerlerin $[0, 1024]$ aralığını kullanır. Değerlerin çoğu 0'dır ve $1024^2 \hat p(1 - \hat p)$ varyansı, aralığın karesinden yaklaşık 400 kat küçüktür. Bölüm 11'deki hata çubuğu varyansı kullanır ve test $1.12$, $0.33$ ve $0.10$ yazdırır. Hoeffding eşitsizliğinin hata çubuğu her $n$ için geçerlidir, Bölüm 11'inki ise yalnızca limitte geçerlidir.
+2. Hoeffding sınırı yalnızca değerlerin $[0, 1024]$ aralığını kullanır. Değerlerin çoğu 0'dır ve $1024^2 \hat p(1 - \hat p)$ varyansı, aralığın karesinin yaklaşık 400'de biridir. Bölüm 11'deki hata çubuğu varyansı kullanır ve test $1.12$, $0.33$ ve $0.10$ yazdırır. Hoeffding eşitsizliğinin hata çubuğu her $n$ için geçerlidir, Bölüm 11'inki ise yalnızca limitte geçerlidir.
 3. `TestPiCoverageSmall` testi bunu $(2026, 11)$ tohumuyla yapar: 1000 aralığın 998'i $\pi$'yi içerir. Garanti ortalama 900'dür ve sınır sıkı değildir.
 :::
 

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:gf-pgf
 1. $(1 + s)^3 / 8 = (\frac12 + \frac12 s)^3$, $\operatorname{Bin}(3, \frac12)$ dağılımının olasılık üreten fonksiyonudur. $s^2$'nin katsayısı $\mathbb{P}(X = 2) = \frac38$'dir ve $G'(1) = 3 \cdot 2^2 / 8 = \frac32$'dir.
 2. $G(s) = \frac{1}{n + 1} (1 + s + \cdots + s^n) = \dfrac{1 - s^{n+1}}{(n + 1)(1 - s)}$.
-3. (a) Evet: $X = 2$ olasılık 1 ile gerçekleşir. (b) Hayır: $s^2$'nin katsayısı $-\frac12 < 0$'dır ve @prop:gf-pgf-properties gereğince olasılık üreten fonksiyonun katsayıları olasılıklardır. (c) Evet: $s \, e^{s-1}$, $s$ ile $\operatorname{Poisson}(1)$ dağılımının olasılık üreten fonksiyonunun çarpımıdır. Bu yüzden $Y \sim \operatorname{Poisson}(1)$ olmak üzere $1 + Y$'nin olasılık üreten fonksiyonudur.
+3. (a) Evet: 1 olasılıkla $X = 2$ olur. (b) Hayır: $s^2$'nin katsayısı $-\frac12 < 0$'dır ve @prop:gf-pgf-properties gereğince olasılık üreten fonksiyonun katsayıları olasılıklardır. (c) Evet: $s \, e^{s-1}$, $s$ ile $\operatorname{Poisson}(1)$ dağılımının olasılık üreten fonksiyonunun çarpımıdır. Bu yüzden $Y \sim \operatorname{Poisson}(1)$ olmak üzere $1 + Y$'nin olasılık üreten fonksiyonudur.
 :::
 
 ::: answer chk:gf-sums
@@ -106,7 +106,7 @@ $v$ varyansı, $\ge 0$ gerçek sayıların tipi olan `NNReal` içindedir ve Lean
 
 ::: solution exr:gf-binary-branching
 1. $G(s) = q + ps^2$ ve $\mu = 2p$. $ps^2 - s + q = 0$ denkleminin kökleri $s = 1$ ve $s = q/p$'dir, çünkü toplamları $1/p$ ve çarpımları $q/p$'dir.
-2. @thm:extinction-probability gereğince $q_{\text{ext}}$, $[0, 1]$ içindeki en küçük sabit noktadır. $p \le \frac12$ ise $q/p \ge 1$'dir ve $[0, 1]$ içindeki en küçük sabit nokta 1'dir. $p > \frac12$ ise $q/p < 1$'dir. Her iki durumda da bu değer $\min(1, q/p)$'dir.
+2. @thm:extinction-probability gereğince $q_{\text{ext}}$, $[0, 1]$ içindeki en küçük sabit noktadır. $p \le \frac12$ ise $q/p \ge 1$'dir ve $[0, 1]$ içindeki en küçük sabit nokta 1'dir. $p > \frac12$ ise en küçük sabit nokta $q/p < 1$'dir. Her iki durumda da bu değer $\min(1, q/p)$'dir.
 3. $p = 0.6$ için tükenme olasılığı $0.4 / 0.6 = \frac23$'tür. İkinci kuşağa kadar tükenme olasılığı $q_2 = G(G(0)) = G(0.4) = 0.4 + 0.6 \cdot 0.16 = 0.496$'dır.
 :::
 

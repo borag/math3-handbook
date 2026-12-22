@@ -76,7 +76,7 @@ $c$ bir sayı olsun ve $X_n$ dağılımda $c$'ye yakınsasın. $X_n$'in olasıl�
 $X_1, X_2, \ldots$ aynı $\mu$ ortalamasına ve en çok $\sigma^2$ olan varyanslara sahip olsun ve $i \ne j$ için $\operatorname{Cov}(X_i, X_j) = 0$ olsun (@def:covariance).
 
 1. $\operatorname{Var}(S_n) \le n\sigma^2$ olduğunu ve $\overline{X}_n$'in olasılıkta $\mu$'ye yakınsadığını gösterin.
-2. $Y_1, Y_2, \ldots$ bağımsız ve aynı dağılımlı olsun, $\mathbb{P}(Y_i = 1) = \mathbb{P}(Y_i = -1) = \frac12$ olsun. $X_1, X_2, \ldots$ dizisi, üçerli bloklar hâlinde $Y_1, Y_2, Y_1 Y_2, Y_3, Y_4, Y_3 Y_4, \ldots$ olsun. $X_n$ değişkenlerinin ikişerli korelasyonsuz ama bağımsız olmadığını gösterin ve $\overline{X}_n$ dizisinin limitini bulun.
+2. $Y_1, Y_2, \ldots$ bağımsız ve aynı dağılımlı olsun, $\mathbb{P}(Y_i = 1) = \mathbb{P}(Y_i = -1) = \frac12$ olsun. $X_1, X_2, \ldots$ dizisi, üçerli bloklar hâlinde $Y_1, Y_2, Y_1 Y_2, Y_3, Y_4, Y_3 Y_4, \ldots$ olsun. $X_n$ değişkenlerinin ikişerli korelasyonsuz olduğunu ama bağımsız olmadığını gösterin ve $\overline{X}_n$ dizisinin limitini bulun.
 3. Şimdi yalnızca, $0 \le c < 1$ olan bir $c$ sabiti için $\operatorname{Cov}(X_i, X_j) \le c^{|i - j|}$ olsun. Zayıf yasanın yine geçerli olduğunu gösterin.
 :::
 
@@ -85,7 +85,7 @@ Bir anket, bağımsız seçilen $n$ kişiye bir planı destekleyip desteklemedik
 
 1. Anket oranının en az $0.99$ olasılıkla $p$'den en çok $0.02$ uzakta olması için gereken $n$ değerini Chebyshev ile ve @thm:hoeffding ile bulun.
 2. Anket $n = 2500$ kullanıyor ve $0.52$ oranını buluyor. $\delta = 0.05$ riskiyle Hoeffding aralığını verin. İnsanların çoğunun planı desteklediğini söyleyebilir misiniz?
-3. Bir gazete yılda her biri $0.05$ riskli 20 böyle anket yapıyor. Birleşim sınırını kullanarak yılın aralıklarından birinin kendi $p$ değerini kaçırma olasılığını sınırlayın.
+3. Bir gazete yılda her biri $0.05$ riskli 20 böyle anket yapıyor. Birleşim sınırını kullanarak yılın aralıklarından en az birinin kendi $p$ değerini kaçırma olasılığını sınırlayın.
 :::
 
 ::: exercise exr:lln-hoeffding-sum {level=2}
@@ -99,7 +99,7 @@ Bir dükkân 100 faturanın her birini en yakın avroya yuvarlıyor. Yuvarlama h
 ::: exercise exr:lln-monte-carlo-ball {level=2 compute=true}
 Bu alıştırma `examples/P1/montecarlo` paketini kullanır.
 
-1. $\mathbb{R}^{10}$ içindeki birim topun hacmi $\frac{\pi^5}{120} \approx 2.550$'dir. $[-1, 1]^{10}$ küpünde düzgün biçimde $n$ nokta çeken ve toptaki noktaları sayan bir program yazın. $n = 10^4, 10^5, 10^6$ için hacim kestirimini, yani oranın $1024$ katını, $\delta = 0.05$ ile bir Hoeffding hata çubuğuyla birlikte verin.
+1. $\mathbb{R}^{10}$ içindeki birim yuvarın hacmi $\frac{\pi^5}{120} \approx 2.550$'dir. $[-1, 1]^{10}$ küpünde düzgün biçimde $n$ nokta çeken ve yuvardaki noktaları sayan bir program yazın. $n = 10^4, 10^5, 10^6$ için hacim kestirimini, yani oranın $1024$ katını, $\delta = 0.05$ ile bir Hoeffding hata çubuğuyla birlikte verin.
 2. Oran yaklaşık $0.0025$'tir. Hata çubuğunun hacme göre neden büyük olduğunu açıklayın. Bunu Bölüm 11'deki $1.96 \cdot 1024 \cdot \sqrt{\hat p (1 - \hat p)/n}$ hata çubuğuyla karşılaştırın.
 3. Paketteki `Pi` fonksiyonunu $n = 1000$ ve $\delta = 0.1$ ile 1000 kez çalıştırın. $\pi$ değerini içeren aralıkları sayın ve garantiyle karşılaştırın.
 :::
@@ -128,7 +128,7 @@ Sonra `MeasureTheory.tendstoInMeasure_of_tendsto_ae` teoreminin bu sonucu zayıf
 $Y_1, Y_2, \ldots$ bağımsız ve aynı dağılımlı olsun; $\mathbb{E}[Y_i] = 0$, $\mathbb{E}[Y_i^2] = \sigma^2$ ve $\mathbb{E}[Y_i^4] = K < \infty$ olsun, ayrıca $T_n = Y_1 + \cdots + Y_n$ olsun.
 
 1. $\mathbb{E}[T_n^4] = nK + 3n(n - 1)\sigma^4$ eşitliğinin tam olarak sağlandığını gösterin.
-2. Formülü $n = 2$ için ve her biri $\frac12$ olasılıkla $Y_i = \pm 1$ iken dört sonucu sıralayarak kontrol edin.
+2. Formülü $n = 2$ için ve her biri $\frac12$ olasılıkla $Y_i = \pm 1$ iken dört sonucu listeleyerek kontrol edin.
 3. Yalnızca ikinci momentle, kareler boyunca bir güçlü yasa: $X_i$ değişkenleri bağımsız ve aynı dağılımlı ve sonlu varyanslı iken $\overline{X}_{k^2}$'nin hemen hemen kesin olarak $\mu$'ye yakınsadığını gösterin. Chebyshev eşitsizliğini ve @lem:lln-fast-convergence lemmasını kullanın.
 4. Şimdi ayrıca $0 \le X_i \le 1$ olsun. $k^2 \le n < (k + 1)^2$ için $\frac{k^2}{n} \overline{X}_{k^2} \le \overline{X}_n \le \frac{(k + 1)^2}{n} \overline{X}_{(k+1)^2}$ olduğunu gösterin. $\overline{X}_n$'in hemen hemen kesin olarak $\mu$'ye yakınsadığı sonucuna varın.
 :::

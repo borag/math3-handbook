@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ f_{X,Y}(x, y) = e^{-y} \quad \text{şu değerler için: } 0 < x < y , $$
 Birinci otobüsü $X = 1$ anında görüyorsunuz. Şimdi $Y$'nin dağılımı nedir?
 
-@def:conditional-pmf burada uygulanamaz. $\{X = 1\}$ olayının olasılığı 0'dır, bu yüzden $\mathbb{P}(Y \le y \mid X = 1)$ bir $\frac00$ bölümüdür. Ama bir saat hiçbir zaman tam bir anı ölçmez. Yalnızca $X$'in kısa bir $[x, x + h]$ aralığında olduğunu bildiğinizi varsayın. Bu olayın olasılığı pozitiftir ve $y > x + h$ için Bölüm 2'nin tanımı şunu verir:
+@def:conditional-pmf burada uygulanamaz. $\{X = 1\}$ olayının olasılığı 0'dır, bu yüzden $\mathbb{P}(Y \le y \mid X = 1)$ bir $\frac00$ bölümüdür. Ama bir saat hiçbir zaman kesin bir anı ölçmez. Yalnızca $X$'in kısa bir $[x, x + h]$ aralığında olduğunu bildiğinizi varsayın. Bu olayın olasılığı pozitiftir ve $y > x + h$ için Bölüm 2'nin tanımı şunu verir:
 $$ \mathbb{P}(Y \le y \mid x \le X \le x + h) = \frac{\int_x^{x+h} \int_s^y e^{-t} \, dt \, ds}{\int_x^{x+h} \int_s^\infty e^{-t} \, dt \, ds} = \frac{e^{-x}(1 - e^{-h}) - h e^{-y}}{e^{-x}(1 - e^{-h})} = 1 - \frac{h}{1 - e^{-h}} \, e^{-(y - x)} . $$
 $h \to 0$ iken $\frac{h}{1 - e^{-h}}$ çarpanı 1'e, olasılık ise $1 - e^{-(y - x)}$'e yakınsar. Bu limit, modelin vaat ettiği gibi, $x$ ile hızı 1 olan bir üstel sürenin toplamının dağılım fonksiyonudur. Yoğunluğu $y > x$ için $e^{-(y - x)}$'tir.
 
@@ -50,11 +50,11 @@ Bölerek de $f_Y(y) > 0$ için Bayes kuralını elde edersiniz: $f_{X \mid Y}(x 
 
 ::: example ex:ce-density-examples (Koşullu yoğunluklar)
 1. İki otobüs: $x > 0$ için $f_X(x) = e^{-x}$ ve $y > x$ için $f_{Y \mid X}(y \mid x) = e^{-(y - x)}$. Öbür yönde, $y > 0$ için $f_Y(y) = \int_0^y e^{-y} \, dx = y e^{-y}$, bu yüzden $0 < x < y$ için $f_{X \mid Y}(x \mid y) = \frac{e^{-y}}{y e^{-y}} = \frac1y$. İkinci otobüsün $y$ anında geldiği bilindiğinde, birincisi $(0, y)$ aralığında düzgün dağılmış bir anda gelmiştir.
-2. Birim daire içinde düzgün seçilen bir noktanın daire üzerindeki yoğunluğu $\frac1\pi$'dir. $X$ onun birinci koordinatı olsun. O zaman $(-1, 1)$ üzerinde $f_X(x) = \frac2\pi \sqrt{1 - x^2}$'dir ve $X = x$ verildiğinde ikinci koordinat $\big(-\sqrt{1 - x^2}, \sqrt{1 - x^2}\big)$ kirişi üzerinde düzgündür.
+2. Birim disk içinde düzgün seçilen bir noktanın disk üzerindeki yoğunluğu $\frac1\pi$'dir. $X$ onun birinci koordinatı olsun. O zaman $(-1, 1)$ üzerinde $f_X(x) = \frac2\pi \sqrt{1 - x^2}$'dir ve $X = x$ verildiğinde ikinci koordinat $\big(-\sqrt{1 - x^2}, \sqrt{1 - x^2}\big)$ kirişi üzerinde düzgündür.
 3. $X$ ve $Y$ yoğunlukları olan bağımsız değişkenlerse, $f_{X,Y}(x, y) = f_X(x) f_Y(y)$ (@thm:independence-product-density) ve $f_{Y \mid X}(y \mid x) = f_Y(y)$'dir.
 :::
 
-İşte bir karşı örnek. $X$, $(0, 1)$ üzerinde düzgün olsun ve $Y = X$ olsun. İkilinin bütün kütlesi karenin köşegeni üzerindedir, alanı 0 olan bir kümedir. Bu yüzden ikilinin ortak yoğunluğu yoktur ve @def:conditional-density uygulanamaz. Yine de cevap açıktır: $X = x$ verildiğinde $Y$ değişkeni $x$ sayısıdır. Kısım 6, bu durumu da kapsayan bir tanım verir.
+İşte örnek olmayan bir durum. $X$, $(0, 1)$ üzerinde düzgün olsun ve $Y = X$ olsun. İkilinin bütün kütlesi karenin köşegeni üzerindedir, alanı 0 olan bir kümedir. Bu yüzden ikilinin ortak yoğunluğu yoktur ve @def:conditional-density uygulanamaz. Yine de cevap açıktır: $X = x$ verildiğinde $Y$ değişkeni $x$ sayısıdır. Kısım 6, bu durumu da kapsayan bir tanım verir.
 
 ## Karma ikililer ve Bayes kuralı
 
@@ -76,13 +76,13 @@ $$ \mathbb{E}[Y \mid X = x] = \int_{-\infty}^{\infty} y \, f_{Y \mid X}(y \mid x
 
 Kısım 1'deki gibi sonuç, $x$'in bir $g(x) = \mathbb{E}[Y \mid X = x]$ fonksiyonudur: $Y$'nin $X$ üzerine regresyon fonksiyonu. İki otobüs için $\mathbb{E}[Y \mid X = x] = \int_x^\infty y e^{-(y - x)} \, dy = x + 1$: birinci otobüs ne zaman gelirse gelsin, ikinci otobüs ortalama bir birim sonra gelir. Ayrıca $\mathbb{E}[X \mid Y = y] = \frac{y}{2}$, yani $(0, y)$ aralığının orta noktasıdır.
 
-::: example ex:ce-disc-regression (Daire içinde eksenin üstündeki yükseklik)
-$(X, Z)$ noktası birim daire içinde düzgün olsun ve $Y = |Z|$ onun yatay eksene uzaklığı olsun. $X = x$ verildiğinde $Z$ kiriş üzerinde düzgündür, bu yüzden $Y$, $\big[0, \sqrt{1 - x^2}\big]$ üzerinde düzgündür. Dolayısıyla şu bulunur:
+::: example ex:ce-disc-regression (Disk içinde eksenin üstündeki yükseklik)
+$(X, Z)$ noktası birim disk içinde düzgün olsun ve $Y = |Z|$ onun yatay eksene uzaklığı olsun. $X = x$ verildiğinde $Z$ kiriş üzerinde düzgündür, bu yüzden $Y$, $\big[0, \sqrt{1 - x^2}\big]$ üzerinde düzgündür. Dolayısıyla şu bulunur:
 $$ \mathbb{E}[Y \mid X = x] = \frac{\sqrt{1 - x^2}}{2} \quad \text{şu değerler için: } -1 < x < 1 . $$
 Regresyon fonksiyonu, @fig:ce-regression içindeki resmin gösterdiği gibi, yüksekliği $\frac12$ olan yarım bir elipstir.
 :::
 
-Regresyon fonksiyonunu veride nasıl görürsünüz? Bir $(x_i, y_i)$ nokta bulutunda aynı $x$'e sahip iki nokta yoktur, bu yüzden bir $x$ noktasında $y_i$'lerin ortalamasını alamazsınız. Ama $x_i$'leri kısa bir aralığa, yani bir kutuya düşen noktaların $y_i$'lerinin ortalamasını alabilirsiniz. Çok nokta ve kısa kutularla, kutu ortalamaları eğriyi izler. `examples/P1/condmean` Go paketi bunu daire için yapar. $[-1, 1]$ aralığını $k$ kutuya böler ve her örnek için $y$'yi $x$'in kutusunun toplamına ekler:
+Regresyon fonksiyonunu veride nasıl görürsünüz? Bir $(x_i, y_i)$ nokta bulutunda aynı $x$'e sahip iki nokta yoktur, bu yüzden bir $x$ noktasında $y_i$'lerin ortalamasını alamazsınız. Ama $x_i$'leri kısa bir aralığa, yani bir kutuya düşen noktaların $y_i$'lerinin ortalamasını alabilirsiniz. Çok nokta ve kısa kutularla, kutu ortalamaları eğriyi izler. `examples/P1/condmean` Go paketi bunu disk için yapar. $[-1, 1]$ aralığını $k$ kutuya böler ve her örnek için $y$'yi $x$'in kutusunun toplamına ekler:
 
 ```go file=examples/P1/condmean/condmean.go region=binning
 sum := make([]float64, k)
@@ -98,9 +98,9 @@ for i := 0; i < n; i++ {
 }
 ```
 
-$Y$'nin bir $[a, b)$ kutusu üzerindeki tam ortalaması, @exr:ce-binning-sim gereğince $\mathbb{E}[Y \mid a \le X < b] = \int_a^b (1 - x^2) \, dx \big/ \big(2 \int_a^b \sqrt{1 - x^2} \, dx\big)$'dir. $10^5$ nokta, 10 kutu ve sabit bir tohumla program, dairenin sağ yarısı için şunu yazdırır; sol yarı da benzerdir.
+$Y$'nin bir $[a, b)$ kutusu üzerindeki kesin ortalaması, @exr:ce-binning-sim gereğince $\mathbb{E}[Y \mid a \le X < b] = \int_a^b (1 - x^2) \, dx \big/ \big(2 \int_a^b \sqrt{1 - x^2} \, dx\big)$'dir. $10^5$ nokta, 10 kutu ve sabit bir tohumla program, diskin sağ yarısı için şunu yazdırır; sol yarı da benzerdir.
 
-| kutu | nokta | kutu ortalaması | tam kutu ortalaması | merkezde $g$ |
+| kutu | nokta | kutu ortalaması | kesin kutu ortalaması | merkezde $g$ |
 | --- | --- | --- | --- | --- |
 | $[0, 0.2)$ | 12536 | 0.4957 | 0.4967 | 0.4975 |
 | $[0.2, 0.4)$ | 12189 | 0.4780 | 0.4762 | 0.4770 |
@@ -108,14 +108,14 @@ $Y$'nin bir $[a, b)$ kutusu üzerindeki tam ortalaması, @exr:ce-binning-sim ger
 | $[0.6, 0.8)$ | 8959 | 0.3577 | 0.3571 | 0.3571 |
 | $[0.8, 1)$ | 5185 | 0.2277 | 0.2283 | 0.2179 |
 
-Kutu ortalamaları tam kutu ortalamalarıyla yaklaşık $0.002$ kadar uyuşur. Bu, 10 000 noktanın ortalamasının rastgele hatasının büyüklüğüdür. Son kutuda tam kutu ortalaması, merkezdeki $g$ değerinden $0.01$ kadar farklıdır, çünkü $g$, $x = 1$ yakınında hızla bükülür. Bu yüzden kutular, $g$'nin hızlı değiştiği yerde kısa, ama çok nokta içerecek kadar uzun olmalıdır.
+Kutu ortalamaları kesin kutu ortalamalarıyla yaklaşık $0.002$ farkla uyuşur. Bu, 10 000 noktanın ortalamasının rastgele hatasının büyüklüğüdür. Son kutuda kesin kutu ortalaması, merkezdeki $g$ değerinden $0.01$ kadar farklıdır, çünkü $g$, $x = 1$ yakınında hızla bükülür. Bu yüzden kutular, $g$'nin hızlı değiştiği yerde kısa, ama çok nokta içerecek kadar uzun olmalıdır.
 
 ::: figure fig:ce-regression {fig=p1-regression-curve width=1}
-Bir nokta bulutundan geçen regresyon fonksiyonu. $(X, \pm Y)$ birim daire içinde düzgün olmak üzere 600 nokta $(X, Y)$. $\mathbb{E}[Y \mid X = x] = \frac12 \sqrt{1 - x^2}$ eğrisi (renkli) ve $Y$'nin $X$'in 10 kutusu üzerindeki ortalamaları (kareler). $X = x$ verildiğinde noktalar 0'dan çembere kadar eşit yayılır.
+Bir nokta bulutundan geçen regresyon fonksiyonu. $(X, \pm Y)$ birim disk içinde düzgün olmak üzere 600 nokta $(X, Y)$. $\mathbb{E}[Y \mid X = x] = \frac12 \sqrt{1 - x^2}$ eğrisi (renkli) ve $Y$'nin $X$'in 10 kutusu üzerindeki ortalamaları (kareler). $X = x$ verildiğinde noktalar 0'dan çembere kadar eşit yayılır.
 :::
 
 ::: pitfall pit:ce-density-not-probability (Koşullu yoğunluk bir olasılık değildir)
-$f_{Y \mid X}(y \mid x)$, $y$ cinsinden bir yoğunluktur, olasılığı 0 olan $\{Y = y\}$ olayının olasılığı değildir. 1'den büyük olabilir: dairede $X = 0.99$ verildiğinde, $\big[0, \sqrt{1 - 0.99^2}\big] \approx [0, 0.14]$ üzerindeki düzgün dağılımın yoğunluğu yaklaşık 7'dir. Desteğe de dikkat edin. Otobüs örneğinde $y < x$ için $f_{Y \mid X}(y \mid x) = 0$'dır ve $f_X(x)$, tüm $y > 0$ üzerinden değil, yalnızca $y > x$ üzerinden alınan integraldir.
+$f_{Y \mid X}(y \mid x)$, $y$ cinsinden bir yoğunluktur, olasılığı 0 olan $\{Y = y\}$ olayının olasılığı değildir. 1'den büyük olabilir: diskte $X = 0.99$ verildiğinde, $\big[0, \sqrt{1 - 0.99^2}\big] \approx [0, 0.14]$ üzerindeki düzgün dağılımın yoğunluğu yaklaşık 7'dir. Desteğe de dikkat edin. Otobüs örneğinde $y < x$ için $f_{Y \mid X}(y \mid x) = 0$'dır ve $f_X(x)$, tüm $y > 0$ üzerinden değil, yalnızca $y > x$ üzerinden alınan integraldir.
 :::
 
 ::: check chk:ce-densities

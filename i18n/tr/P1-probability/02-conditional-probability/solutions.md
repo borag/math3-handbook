@@ -33,8 +33,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cp-borel-cantelli
-1. Hayır. $\sum n^{-3/2}$ serisi yakınsaktır (N1'deki p-serisi, @prop:p-series), bu yüzden birinci lemma gereğince olaylardan 1 olasılıkla yalnızca sonlu çoğu gerçekleşir. Bunun için bağımsızlık gerekmez.
-2. Olaylar bağımsızsa evet: @prop:p-series gereğince $\sum 1/\sqrt{n} = \infty$, bu yüzden ikinci lemma uygulanır. Bağımsızlık yoksa cevap hayır olabilir. $U$, $[0, 1]$ üzerinde düzgün olsun ve $A_n = \{U < 1/\sqrt{n}\}$ alın. O zaman $\mathbb{P}(A_n) = 1/\sqrt{n}$ olur, ama $U > 0$ olan bir nokta $A_n$ içinde yalnızca $n < 1/U^2$ için bulunur, bu yüzden $A_n$ olaylarından yalnızca sonlu çoğu gerçekleşir.
+1. Hayır. $\sum n^{-3/2}$ serisi yakınsaktır (N1'deki p-serisi, @prop:p-series), bu yüzden birinci lemma gereğince olaylardan 1 olasılıkla yalnızca sonlu tanesi gerçekleşir. Bunun için bağımsızlık gerekmez.
+2. Olaylar bağımsızsa evet: @prop:p-series gereğince $\sum 1/\sqrt{n} = \infty$, bu yüzden ikinci lemma uygulanır. Bağımsızlık yoksa cevap hayır olabilir. $U$, $[0, 1]$ üzerinde düzgün olsun ve $A_n = \{U < 1/\sqrt{n}\}$ alın. O zaman $\mathbb{P}(A_n) = 1/\sqrt{n}$ olur, ama $U > 0$ olan bir nokta $A_n$ içinde yalnızca $n < 1/U^2$ için bulunur, bu yüzden $A_n$ olaylarından yalnızca sonlu tanesi gerçekleşir.
 3. $\bigcup_{m=1}^{\infty} \bigcap_{n=m}^{\infty} A_n$: bir $m$ indisinden itibaren her $A_n$ gerçekleşir.
 :::
 
@@ -89,13 +89,13 @@ $$\mathbb{P}(D \mid T_1 \cap T_2) = \frac{0.98^2 \cdot 0.005}{0.98^2 \cdot 0.005
 ::: solution exr:cp-gambler
 1. $H_n$, “$n$'inci atış tura gelir” olayı ve $C = H_1 \cap \dots \cap H_4$ olsun. @prop:cp-independent-complements gereğince $H_1, \dots, H_4, H_5^c$ olayları karşılıklı bağımsızdır, bu yüzden $\mathbb{P}(C \cap H_5^c) = \mathbb{P}(C) \, \mathbb{P}(H_5^c)$. $\mathbb{P}(C)$'ye bölün: cevap $\mathbb{P}(H_5^c) = 1/2$'dir.
 2. Tümleyen “beş tura”dır ve olasılığı $1/32$'dir, bu yüzden cevap $31/32$'dir.
-3. O, ilk atıştan önceki bakış açısıyla beş atışta bir yazı gelme olasılığını hesapladı. Oysa dört turadan sonraki beşinci atışı soruyordu. Dört tura çoktan geldi ve parayı değiştirmez.
+3. O, ilk atıştan önceki bakış açısıyla beş atışta en az bir yazı gelme olasılığını hesapladı. Oysa dört turadan sonraki beşinci atışı soruyordu. Dört tura çoktan geldi ve parayı değiştirmez.
 :::
 
 ::: solution exr:cp-alternate
 1. Her tur, Ana'nın ve sonra Ben'in atışından oluşur. Ana ilk turda $1/6$ olasılıkla kazanır ve oyun $\frac{5}{6} \cdot \frac{2}{3} = \frac{5}{9}$ olasılıkla sonraki tura geçer. Turlar bağımsızdır, bu yüzden şu eşitlik geçerlidir:
 $$\mathbb{P}(\text{Ana kazanır}) = \sum_{j=0}^{\infty} \left(\frac{5}{9}\right)^j \frac{1}{6} = \frac{1/6}{1 - 5/9} = \frac{3}{8}.$$
-2. Ben ilk atışını $2/3$ olasılıkla kaçırmalıdır, sonra oyun 1. maddedeki oyun olur. Bu yüzden Ana $\frac{2}{3} \cdot \frac{3}{8} = \frac{1}{4}$ olasılıkla kazanır.
+2. Ben'in ilk atışında kazanmaması gerekir; bunun olasılığı $2/3$'tür. Sonra oyun 1. maddedeki oyun olur. Bu yüzden Ana $\frac{2}{3} \cdot \frac{3}{8} = \frac{1}{4}$ olasılıkla kazanır.
 3. Oyun $j$ turdan fazla $(5/9)^j$ olasılıkla sürer. Oyunun hiç bitmemesi olayı bu olayların her birinin içindedir, bu yüzden olasılığı her $j$ için en çok $(5/9)^j$'dir, yani $0$'dır.
 :::
 
@@ -157,7 +157,7 @@ $n = 100$ ve her $r$ için $10^6$ sıra ile, $r = 10, 20, \dots, 90$ için kesti
 ::: hint exr:cp-blocks
 1. Sonlu sayıda $k_1 < \dots < k_m$ indisi alın. $F_{k_1} \cap \dots \cap F_{k_m}$ kesişimi, $I_{k_j}$ kümelerinin birleşimindeki $i$ indisleri için $E_i$ olaylarının kesişimidir. Birleşim ayrıktır, bu yüzden $E_i$ olayları için çarpım kuralı her $k_j$ için bir çarpıma ayrılır ve bunların her biri $\mathbb{P}(F_{k_j})$'dir.
 2. Farklı tuş vuruşları için $\{\text{vuruş } i = c\}$ olayları, modele göre karşılıklı bağımsızdır. Her $A_k$, $I_k = \{4k - 3, \dots, 4k\}$ bloğu için $F_k$'dir.
-3. İki adil madenî para atın, $E_i$ “$i$ numaralı para tura gelir” olayı olsun ve $I_1 = \{1\}$ ile $I_2 = \{1, 2\}$ alın. O zaman $F_2 \subseteq F_1$ olur ve $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
+3. İki hilesiz madenî para atın, $E_i$ “$i$ numaralı para tura gelir” olayı olsun ve $I_1 = \{1\}$ ile $I_2 = \{1, 2\}$ alın. O zaman $F_2 \subseteq F_1$ olur ve $\mathbb{P}(F_1 \cap F_2) = 1/4 \ne 1/8$.
 :::
 
 ::: hint exr:cp-runs

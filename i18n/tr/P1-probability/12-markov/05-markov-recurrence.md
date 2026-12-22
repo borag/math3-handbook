@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$i$ durumundan başlayan bir zincir kesinlikle $i$ durumuna geri dönebilir ya da sonsuza dek ayrılma olasılığı pozitif olabilir. Bu kısım iki durumu, $P^n(i, i)$ sayıları üzerinde bir testle ayırır. Sonra George Pólya'nın bir sorusunu yanıtlar: kafes üzerindeki rastgele yürüyüş başlangıç noktasına geri döner mi?
+$i$ durumundan başlayan bir zincirin $i$ durumuna geri dönmesi kesin olabilir ya da sonsuza dek ayrılma olasılığı pozitif olabilir. Bu kısım iki durumu, $P^n(i, i)$ sayıları üzerinde bir testle ayırır. Sonra George Pólya'nın bir sorusunu yanıtlar: kafes üzerindeki rastgele yürüyüş başlangıç noktasına geri döner mi?
 
 ## Bir duruma dönüşler
 
@@ -55,7 +55,7 @@ $f_i < 1$ ise her $N$ için $U_N \le \frac{1}{1 - f_i}$ çıkar. Yani seri yakı
 
 $f_i = 1$ olsun ve serinin toplamı $U$ olacak şekilde yakınsadığını varsayalım. $M$'yi sabitleyelim ve $N \ge M$ için @eq:markov-renewal-sum eşitliğinde yalnızca $m \le M$ terimlerini tutalım: $U_N - 1 \ge \sum_{m=1}^{M} g_m U_{N-M}$. $N \to \infty$ alalım: $U - 1 \ge \left(\sum_{m=1}^{M} g_m\right) U$. Sonra $M \to \infty$ alalım: $U - 1 \ge f_i U = U$. Bu yanlıştır, dolayısıyla seri ıraksar.
 
-Geçici durumda toplamın kesin değeri için @eq:markov-renewal-sum eşitliğinde $N \to \infty$ alalım. Sağ taraf $f_i U$'ya yaklaşır: en fazla $f_i U$'dur ve her sabit $M$ için en az $\sum_{m \le M} g_m U_{N - M}$'dir. Böylece $U - 1 = f_i U$ olur.
+Geçici durumda toplamın kesin değeri için @eq:markov-renewal-sum eşitliğinde $N \to \infty$ alalım. Sağ taraf $f_i U$'ya yakınsar: en fazla $f_i U$'dur ve her sabit $M$ için en az $\sum_{m \le M} g_m U_{N - M}$'dir. Böylece $U - 1 = f_i U$ olur.
 :::
 
 ::: lean thm:recurrence-criterion
@@ -126,7 +126,7 @@ $d = 3$ taslağı bir kestirimi, yani $Q_n$ sınırını eksik bırakır; @exr:m
 Shizuo Kakutani sonucu tek cümleyle söylemiştir: sarhoş bir adam evinin yolunu bulur, ama sarhoş bir kuş sonsuza dek kaybolabilir. @fig:random-walk-2d-3d içindeki resim düzlemde ve uzayda birer yürüyüşü gösteriyor.
 
 ::: figure fig:random-walk-2d-3d {fig=p1-random-walk-2d-3d width=1}
-Noktadan başlayan 5000 adımlık basit rastgele yürüyüş: (a) düzlemde, (b) uzayda. Düzlemdeki yürüyüş başlangıcına 5 kez döner. Uzaydaki yürüyüş hiç dönmez. Düzlemde dönüşlerin beklenen sayısı sınırsız olarak $\frac{1}{\pi} \ln n$ gibi büyür. Uzayda, $f \approx 0.3405$ dönüş olasılığıyla $\frac{f}{1 - f} \approx 0.516$ değerine yaklaşır.
+Noktadan başlayan 5000 adımlık basit rastgele yürüyüş: (a) düzlemde, (b) uzayda. Düzlemdeki yürüyüş başlangıcına 5 kez döner. Uzaydaki yürüyüş hiç dönmez. Düzlemde dönüşlerin beklenen sayısı sınırsız olarak $\frac{1}{\pi} \ln n$ gibi büyür. Uzayda, $f \approx 0.3405$ dönüş olasılığıyla $\frac{f}{1 - f} \approx 0.516$ değerine yakınsar.
 :::
 
 Uzaydaki dönüş olasılığı $f \approx 0.3405$'tir. George Watson bunu 1939'da kafes toplamları üzerindeki çalışmasında bir integral olarak hesapladı [@watson1939]. @prop:markov-returns-geometric gereğince dönüşlerin beklenen sayısı $\frac{f}{1 - f} \approx 0.516$'dır. Go paketinin `ReturnFraction` fonksiyonu, $d$ boyutunda her biri $10^4$ adımlık $10^4$ yürüyüş çalıştırır ve geri dönen yürüyüşleri sayar. $d = 1$ için $0.9919$, $d = 2$ için $0.7351$, $d = 3$ için $0.3388$ bulur.
@@ -149,7 +149,7 @@ $(X_n)$, $\mathbb{Z}$ üzerindeki basit rastgele yürüyüş olsun. 0'dan ilk ad
 Kısım 6, sonlu bir indirgenemez zincirde her durumun pozitif kalıcı olduğunu ve $\pi$ durağan dağılımı için $\mathbb{E}_i[T_i] = \frac{1}{\pi(i)}$ olduğunu gösterir.
 
 ::: pitfall pit:markov-recurrent-mean
-“Kalıcı”, zincirin 1 olasılıkla geri döndüğü anlamına gelir. Zincirin yakında geri döneceği, hatta sonlu bir beklenen sürede döneceği anlamına gelmez. $\mathbb{Z}$ üzerindeki yürüyüş 0'a kesinlikle döner, ama $\mathbb{E}_0[T_0] = \infty$ olur ve 1000 adımda bir yolun geri dönmeme olasılığı $0.0252$'dir. Sonlu uzunlukta bir simülasyon kalıcılığı asla ispatlayamaz: yalnızca durduğu zamana kadarki dönüşleri gösterebilir.
+“Kalıcı”, zincirin 1 olasılıkla geri döndüğü anlamına gelir. Zincirin yakında geri döneceği, hatta sonlu bir beklenen sürede döneceği anlamına gelmez. $\mathbb{Z}$ üzerindeki yürüyüş 0'a kesinlikle döner, ama $\mathbb{E}_0[T_0] = \infty$ olur ve bir yolun 1000 adım içinde geri dönmeme olasılığı $0.0252$'dir. Sonlu uzunlukta bir simülasyon kalıcılığı asla ispatlayamaz: yalnızca durduğu zamana kadarki dönüşleri gösterebilir.
 :::
 
 ::: check chk:markov-recurrence

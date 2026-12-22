@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:dl-binomial
-1. Altı sayısı $\operatorname{Bin}(6, \frac16)$ dağılımına sahiptir. Böylece $\mathbb{P}(X = 2) = \binom62 \frac{1}{36} \big(\frac56\big)^4 = \frac{9375}{46656} \approx 0.201$ olur ve beklenen değer $6 \cdot \frac16 = 1$'dir.
+1. Gelen altıların sayısı $\operatorname{Bin}(6, \frac16)$ dağılımına sahiptir. Böylece $\mathbb{P}(X = 2) = \binom62 \frac{1}{36} \big(\frac56\big)^4 = \frac{9375}{46656} \approx 0.201$ olur ve beklenen değer $6 \cdot \frac16 = 1$'dir.
 2. 4 atışta en az bir altı gelme olasılığı $1 - (\frac56)^4 \approx 0.518$'dir. İki zarın 24 atışında en az bir çift altı gelme olasılığı $1 - (\frac{35}{36})^{24} \approx 0.491$'dir. Birincisi daha olasıdır.
 3. $n - X$ başarısızlıkları sayar. Her deneme, birbirinden bağımsız olarak, $1 - p$ olasılığıyla başarısızdır. Bu yüzden $n - X \sim \operatorname{Bin}(n, 1 - p)$ olur. Formüllerle, $\mathbb{P}(n - X = k) = \binom{n}{n-k} p^{n-k} (1-p)^k$ ve $\binom{n}{n-k} = \binom{n}{k}$.
 :::
@@ -125,7 +125,7 @@ Mathlib'deki ifade $p_n \in [0, 1]$ ya da $r > 0$ koşulunu istemez. Limit, ger�
 ::: solution exr:dl-horsekick-compute
 1. Paketin `TestFit` ve `TestExpected` testleri $n = 200$, ortalama 0.61, varyans 0.6079 değerlerini ve öngörülen sayıları kontrol eder.
 2. Paketin `Merge`, `ChiSquare` ve `Statistic` fonksiyonları bunu yapar. Veri için `Statistic(Deaths, 4)` yaklaşık 0.32'dir.
-3. `Exceed` fonksiyonu tabloları simüle eder. Poisson değerlerini ters dönüşüm yöntemiyle üretir, her tabloyu yeniden uydurur ve 4 hücre üzerindeki toplamını hesaplar. $(2026, 5)$ tohumuyla ve 10 000 tabloyla, toplamı en az 0.32 olan tabloların oranı yaklaşık 0.85'tir. Yani gerçek bir Poisson dağılımından gelen tabloların %85'i veriden daha kötü uyum gösterir. Veri, Poisson modelinden kuşku duymak için bir neden vermez.
+3. `Exceed` fonksiyonu tabloları simüle eder. Poisson değerlerini ters dönüşüm yöntemiyle üretir, her tabloya yeniden bir Poisson dağılımı uydurur ve 4 hücre üzerindeki toplamını hesaplar. $(2026, 5)$ tohumuyla ve 10 000 tabloyla, toplamı en az 0.32 olan tabloların oranı yaklaşık 0.85'tir. Yani gerçek bir Poisson dağılımından gelen tabloların %85'i veriden daha kötü uyum gösterir. Veri, Poisson modelinden kuşku duymak için bir neden vermez.
 :::
 
 ::: hint exr:dl-poisson-sum
@@ -155,5 +155,5 @@ Mathlib'deki ifade $p_n \in [0, 1]$ ya da $r > 0$ koşulunu istemez. Limit, ger�
 ::: hint exr:dl-horse-kicks-corps
 1. Her $j$ için @thm:poisson-mean-variance formüllerine göre $\mathbb{E}[X] = \sum_j w_j \lambda_j$ ve $\mathbb{E}[X(X - 1)] = \sum_j w_j \lambda_j^2$. Bölüm 8, koşullu varyansla genel formülü verir.
 2. Madde 1, $\operatorname{Var}(X) \ge \mathbb{E}[X]$ verir. Örneklem varyansı ortalamanın biraz altındadır, bu yüzden veri risklerde bir yayılma olduğuna dair bir işaret göstermez. 200 birlik-yılla küçük bir yayılma dışarıda bırakılamaz.
-3. Her biri 20 yıllık 10 ortalamayı karşılaştırın. Ortak 0.61 oranı altında her ortalamanın varyansı, @thm:poisson-mean-variance ve bağımsız değerlerin ortalamasının varyansı (Bölüm 7) gereğince $0.61/20$'dir. 10 ortalamanın bundan daha çok yayılıp yayılmadığını sorun.
+3. Her biri 20 yıllık 10 ortalamayı karşılaştırın. Ortak 0.61 hızı altında her ortalamanın varyansı, @thm:poisson-mean-variance ve bağımsız değerlerin ortalamasının varyansı (Bölüm 7) gereğince $0.61/20$'dir. 10 ortalamanın bundan daha çok yayılıp yayılmadığını sorun.
 :::

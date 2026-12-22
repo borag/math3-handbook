@@ -86,7 +86,7 @@ reviewed_by: ""
 
 ::: solution exr:rv-linear-density
 1. $a < 0$ olduğundan $a$'ya bölmek eşitsizliği çevirir: $\{aX + b \le y\} = \{X \ge \frac{y - b}{a}\}$. Böylece @thm:cdf-properties teoreminin 4. maddesi gereğince $F_Y(y) = 1 - \mathbb{P}(X < \frac{y - b}{a}) = 1 - F_X\big(\frac{y - b}{a} -\big)$.
-2. $a > 0$ için bu @ex:rv-linear örneğidir. $a < 0$ için $F_X$ süreklidir, bu yüzden $F_Y(y) = 1 - F_X(\frac{y - b}{a})$. @prop:rv-density-facts önermesinin 3. maddesine ve zincir kuralına göre $F_Y$'nin her yerde sürekli türevi $-\frac1a f_X(\frac{y - b}{a}) = \frac{1}{\lvert a \rvert} f_X(\frac{y - b}{a})$ vardır ve @prop:rv-density-facts önermesinin ters yönü bunu bir yoğunluk yapar.
+2. $a > 0$ için bu @ex:rv-linear örneğidir. $a < 0$ için $F_X$ süreklidir, bu yüzden $F_Y(y) = 1 - F_X(\frac{y - b}{a})$. @prop:rv-density-facts önermesinin 3. maddesine ve zincir kuralına göre $F_Y$'nin her yerde sürekli türevi $-\frac1a f_X(\frac{y - b}{a}) = \frac{1}{\lvert a \rvert} f_X(\frac{y - b}{a})$ vardır ve @prop:rv-density-facts önermesindeki karşıt ifade bunu bir yoğunluk yapar.
 3. Madde 1'de $a = -1$ ve $b = 0$ alınırsa, $F$ sürekli olduğundan $F_{-X}(y) = 1 - F(-y) = \int_{-y}^{\infty} f(t) \, dt$ bulunur. $t = -s$ değişken değiştirmesi bunu $\int_{-\infty}^{y} f(-s) \, ds = \int_{-\infty}^{y} f(s) \, ds = F(y)$ biçimine getirir. Böylece $-X$'in dağılım fonksiyonu $F$'dir ve @thm:cdf-determines-distribution gereğince $X$ ile aynı dağılıma sahiptir.
 :::
 
@@ -94,7 +94,7 @@ reviewed_by: ""
 1. $y \ge 0$ için $\{X^2 \le y\} = \{-\sqrt y \le X \le \sqrt y\}$ ve $\mathbb{P}(X = -\sqrt y) = 0$ olduğundan $\mathbb{P}(-\sqrt y \le X \le \sqrt y) = F_X(\sqrt y) - F_X(-\sqrt y)$.
 2. $y > 0$ için zincir kuralı ve @prop:rv-density-facts önermesinin 3. maddesi şunu verir:
 $$ F_Y'(y) = f_X(\sqrt y) \cdot \frac{1}{2\sqrt y} - f_X(-\sqrt y) \cdot \Big( -\frac{1}{2\sqrt y} \Big) = \frac{f_X(\sqrt y) + f_X(-\sqrt y)}{2\sqrt y} , $$
-ve bu $(0, \infty)$ üzerinde süreklidir. $F_Y$ süreklidir ve $(-\infty, 0]$ üzerinde 0'dır. @prop:rv-density-facts önermesinin ters yönü gereğince, tek istisna noktası 0 olmak üzere formül bir yoğunluktur. $[-1, 1]$ üzerinde düzgün olan ve orada $f_X = \frac12$ olan $X$ için, @ex:rv-square örneğindeki gibi $0 < y < 1$ için $\frac{1}{2\sqrt y}$, $y > 1$ için 0 verir. $f_X$'in $\pm 1$'de sıçramaları olması yalnızca $y = 1$ istisna noktasını ekler.
+ve bu $(0, \infty)$ üzerinde süreklidir. $F_Y$ süreklidir ve $(-\infty, 0]$ üzerinde 0'dır. @prop:rv-density-facts önermesindeki karşıt ifade gereğince, tek istisna noktası 0 olmak üzere formül bir yoğunluktur. $[-1, 1]$ üzerinde düzgün olan ve orada $f_X = \frac12$ olan $X$ için, @ex:rv-square örneğindeki gibi $0 < y < 1$ için $\frac{1}{2\sqrt y}$, $y > 1$ için 0 verir. $f_X$'in $\pm 1$'de sıçramaları olması yalnızca $y = 1$ istisna noktasını ekler.
 3. $y > 0$ için $f_T(\sqrt y) = e^{-\sqrt y}$ ve $f_T(-\sqrt y) = 0$, bu yüzden $f_{T^2}(y) = \frac{e^{-\sqrt y}}{2\sqrt y}$. $F_Y$'nin $y > 0$ noktasındaki türevi $f_T$'yi yalnızca $\pm \sqrt y$ yakınında kullanır. Bu noktalar 0 değildir ve $f_T$ orada süreklidir.
 :::
 
@@ -120,7 +120,7 @@ $r < 0$ için $F_R = 0$ ve $r > 1$ için $F_R = 1$. Bir yoğunluk, $[0, 1]$ üze
 :::
 
 ::: solution exr:rv-lean-cdf-limits
-İlk ifade, iki Mathlib teoreminin çiftidir. `Mathlib/Probability/CDF.lean` dosyasında ölçü açık bir argümandır. İkincisi için, $\infty$'daki limit, yeterince büyük her $x$ için $\frac12 < F(x)$ olduğunu söyler, çünkü $(\frac12, \infty)$ kümesi 1'in bir komşuluğudur ve yeterince büyük her $x$ için doğru olan bir özellik bir $x$ için doğrudur.
+İlk ifade, iki Mathlib teoreminin çiftidir. `Mathlib/Probability/CDF.lean` dosyasında ölçü açık bir argümandır. İkincisi için, $\infty$'daki limit, yeterince büyük her $x$ için $\frac12 < F(x)$ olduğunu söyler, çünkü $(\frac12, \infty)$ kümesi 1'in bir komşuluğudur ve yeterince büyük her $x$ için doğru olan bir özellik en az bir $x$ için doğrudur.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter Topology
@@ -148,7 +148,7 @@ Burada `lt_mem_nhds`, $\frac12$'nin üstündeki noktaların 1'in bir komşuluğu
 ::: hint exr:rv-cdf-determines
 1. Her aralık olasılığı $F(b) - F(a)$, $F(b) - F(a-)$, $F(b-) - F(a)$ ya da $F(b-) - F(a-)$ biçimindedir ($a = -\infty$ ya da $b = \infty$ olabilir) ve bu sayıların hepsi yalnızca $F$'ye bağlıdır.
 2. Aralıkların sonlu bir birleşimi, aralıkların sonlu ve ayrık bir birleşimidir. Toplamsallığı kullanın.
-3. Bir açık küme, uçları rasyonel olan açık aralıkların sayılabilir bir birleşimidir. Bunları $I_1, I_2, \ldots$ diye sıralayın, $A_n = I_1 \cup \cdots \cup I_n$ alın ve aşağıdan sürekliliği kullanın.
+3. Bir açık küme, uçları rasyonel olan açık aralıkların sayılabilir bir birleşimidir. Bunları $I_1, I_2, \ldots$ diye listeleyin, $A_n = I_1 \cup \cdots \cup I_n$ alın ve aşağıdan sürekliliği kullanın.
 :::
 
 ::: hint exr:rv-probability-integral
@@ -160,7 +160,7 @@ Burada `lt_mem_nhds`, $\frac12$'nin üstündeki noktaların 1'in bir komşuluğu
 ::: hint exr:rv-jumps-countable
 1. $x_1 < \cdots < x_m$ büyüklüğü $\frac1n$'den fazla olan sıçrama noktalarıysa, sıçramaların toplamı en çok $F(x_m) - F(x_1 -) \le 1$ olur, bu yüzden $\frac{m}{n} < 1$.
 2. Bütün sıçramaların kümesi, 1. maddedeki sonlu kümelerin $n$ üzerinden birleşimidir.
-3. Rasyonelleri $q_1, q_2, \ldots$ diye sıralayın ve $F(x) = \sum_{n \,:\, q_n \le x} 2^{-n}$ alın. Bu, $\mathbb{P}(X = q_n) = 2^{-n}$ olan bir rastgele değişkenin dağılım fonksiyonudur.
+3. Rasyonelleri $q_1, q_2, \ldots$ diye listeleyin ve $F(x) = \sum_{n \,:\, q_n \le x} 2^{-n}$ alın. Bu, $\mathbb{P}(X = q_n) = 2^{-n}$ olan bir rastgele değişkenin dağılım fonksiyonudur.
 :::
 
 ::: hint exr:rv-halflines-other

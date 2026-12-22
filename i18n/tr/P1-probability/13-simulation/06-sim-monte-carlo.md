@@ -41,8 +41,8 @@ Uygulamada $\sigma$ bilinmez ve program onun yerine $s_n$ kullanır. O zaman $\h
 
 Teoremden üç sonuç çıkar ve bunlar simülasyon uygulamasını belirler.
 
-- Hata $1/\sqrt n$ gibi azalır. Doğru bir basamak daha için 100 kat örnek gerekir.
-- Sabit, tek bir örneğin $\sigma$ standart sapmasıdır. Hatayı yarıya indirmek için dört kat örnek alabilir ya da aynı ortalamaya ve yarı standart sapmaya sahip bir değişken bulabilirsiniz.
+- Hata $1/\sqrt n$ gibi azalır. Doğru bir basamak daha için örnek sayısı 100 katına çıkmalıdır.
+- Sabit, tek bir örneğin $\sigma$ standart sapmasıdır. Hatayı yarıya indirmek için örnek sayısını dört katına çıkarabilir ya da aynı ortalamaya ve yarı standart sapmaya sahip bir değişken bulabilirsiniz.
 - Hız boyuta bağlı değildir. $d$ boyutta $n$ noktalı bir ızgara üzerindeki Riemann toplamının hatası, pürüzsüz bir fonksiyon için $n^{-1/d}$ mertebesindedir; Monte Carlo ise $n^{-1/2}$ hızını korur.
 
 `examples/P1/sampling` içindeki `MonteCarlo` ve `estimate` fonksiyonları kestirimi ve standart hatasını hesaplar.
@@ -106,7 +106,7 @@ burada $h$ ve $c$, $h(X)$ ve $c(X)$ yerine yazılmıştır. $b$ cinsinden bu iki
 $$ b^* = \frac{\operatorname{Cov}(h, c)}{\operatorname{Var}(c)} , \qquad v(b^*) = \sigma^2 \big( 1 - \rho_{hc}^2 \big) , $$ {#eq:sim-control}
 burada $\rho_{hc}$, $h(X)$ ile $c(X)$'in korelasyonudur (@exr:sim-control-optimal). $h$ ile güçlü korelasyonlu bir kontrol değişkeni, hangi yönde olursa olsun, varyansın çoğunu giderir. Program $b^*$'ı bilmez ve onu örneklem kovaryansı ile örneklem varyansıyla kestirir. Paketin `Control` fonksiyonu böyle yapar.
 
-$h(u) = e^u$ için $c(u) = u$ alın; $\mu_c = \frac12$ ve $\operatorname{Var}(c) = \frac1{12}$ olur. O zaman $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, dolayısıyla $b^* \approx 1.690$ ve $\rho_{hc}^2 \approx 0.9837$ bulunur. Varyans $1 / (1 - 0.9837) \approx 61$ çarpanıyla düşer.
+$h(u) = e^u$ için $c(u) = u$ alın; $\mu_c = \frac12$ ve $\operatorname{Var}(c) = \frac1{12}$ olur. O zaman $\operatorname{Cov}(e^U, U) = \mathbb{E}[U e^U] - \frac{e - 1}{2} = 1 - \frac{e-1}{2} \approx 0.140859$, dolayısıyla $b^* \approx 1.690$ ve $\rho_{hc}^2 \approx 0.9837$ bulunur. Varyansın küçülme çarpanı $1 / (1 - 0.9837) \approx 61$ olur.
 
 ::: pitfall pit:sim-dependent-error (Bağımlı örneklerden standart hata)
 $s_n / \sqrt n$ standart hatası bağımsız örnekleri varsayar. Bir antitetik çiftin iki değeri bağımlıdır, bu yüzden program standart hatayı $n$ değerden değil, `Antithetic` fonksiyonunun yaptığı gibi $n/2$ çift ortalamasından hesaplamalıdır. Aynısı @sec:sim-metropolis kısmındaki bir Markov zincirinin durumları için de geçerlidir; orada hata $s_n / \sqrt n$ değerinin birçok katı olabilir.

@@ -15,7 +15,7 @@ Her $\{X = x\}$ grubunda problem, koşullu dağılım için bilinen eski problem
 ::: theorem thm:best-predictor (Koşullu beklenen değer en iyi kestiricidir)
 $\mathbb{E}[Y^2] < \infty$ olsun, $X$ kesikli olsun ya da $(X, Y)$ bir ortak yoğunluğa sahip olsun ve $g(X) = \mathbb{E}[Y \mid X]$ olsun. O zaman $\mathbb{E}[g(X)^2] < \infty$ olur ve $h(X)$ bir rastgele değişken, $\mathbb{E}[h(X)^2] < \infty$ olacak şekildeki her $h$ fonksiyonu için şu eşitlik geçerlidir:
 $$ \mathbb{E}\big[(Y - h(X))^2\big] = \mathbb{E}\big[(Y - g(X))^2\big] + \mathbb{E}\big[(g(X) - h(X))^2\big] . $$
-Yani $g(X)$ hata kareler ortalamasını en küçük yapar ve bir $h$ fonksiyonu ancak $h(X) = g(X)$ olasılık 1 ile gerçekleşiyorsa aynı kadar iyidir. En küçük hata $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ değeridir.
+Yani $g(X)$ hata kareler ortalamasını en küçük yapar ve bir $h$ fonksiyonu ancak 1 olasılıkla $h(X) = g(X)$ ise aynı kadar iyidir. En küçük hata $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ değeridir.
 :::
 
 ::: proof
@@ -23,7 +23,7 @@ Yani $g(X)$ hata kareler ortalamasını en küçük yapar ve bir $h$ fonksiyonu 
 $$ \mathbb{E}\big[(Y - h(X))^2\big] = \mathbb{E}\big[(Y - g(X))^2\big] + 2 \, \mathbb{E}\big[(Y - g(X)) \, k(X)\big] + \mathbb{E}\big[k(X)^2\big] . $$
 Ortadaki terimin 0 olduğunu göstermek kalıyor. Cauchy-Schwarz eşitsizliğine (@thm:cauchy-schwarz-expectation) göre $\mathbb{E}[|Y - g(X)| \, |k(X)|]$ sonludur. Bu yüzden kesikli durumda aşağıdaki çift seri mutlak yakınsar ve önce $y$ üzerinden toplayabiliriz:
 $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{X,Y}(x, y) = \sum_x k(x) \, p_X(x) \big(g(x) - g(x)\big) = 0 , $$
-Çünkü $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ ve $\sum_y p_{X,Y}(x, y) = p_X(x)$. Yoğunluklu durum, ardışık integrallerle aynıdır. İkinci terim $\mathbb{E}[k(X)^2]$ ancak $k(X) = 0$ olasılık 1 ile gerçekleşiyorsa 0'dır. Son olarak kule kuralı ve @def:conditional-variance ile $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}\big[\mathbb{E}[(Y - g(X))^2 \mid X]\big] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ olur.
+Çünkü $\sum_y y \, p_{X,Y}(x, y) = g(x) \, p_X(x)$ ve $\sum_y p_{X,Y}(x, y) = p_X(x)$. Yoğunluklu durum, ardışık integrallerle aynıdır. İkinci terim $\mathbb{E}[k(X)^2]$ ancak 1 olasılıkla $k(X) = 0$ ise 0'dır. Son olarak kule kuralı ve @def:conditional-variance ile $\mathbb{E}[(Y - g(X))^2] = \mathbb{E}\big[\mathbb{E}[(Y - g(X))^2 \mid X]\big] = \mathbb{E}[\operatorname{Var}(Y \mid X)]$ olur.
 :::
 
 ::: lean thm:best-predictor
@@ -32,7 +32,7 @@ $$ \mathbb{E}\big[(Y - g(X)) \, k(X)\big] = \sum_x k(x) \sum_y (y - g(x)) \, p_{
 ## İzdüşüm resmi
 
 ::: remark rem:ce-link-a1 (A1'e bağlantı: ortogonal izdüşüm olarak koşullu beklenen değer)
-Doğrusal cebir, @thm:best-predictor için bir resim verir. Aynı olasılık uzayında $\mathbb{E}[U^2] < \infty$ olan $U$ rastgele değişkenlerini alın ve olasılık 1 ile eşit olan ikisini tek vektör sayın. Bunlar gerçek bir $V$ vektör uzayı oluşturur ve şu ifade $V$ üzerinde bir iç çarpımdır:
+Doğrusal cebir, @thm:best-predictor için bir resim verir. Aynı olasılık uzayında $\mathbb{E}[U^2] < \infty$ olan $U$ rastgele değişkenlerini alın ve 1 olasılıkla eşit olan ikisini tek vektör sayın. Bunlar gerçek bir $V$ vektör uzayı oluşturur ve şu ifade $V$ üzerinde bir iç çarpımdır:
 $$ \langle U, W \rangle = \mathbb{E}[U W] $$
 Bu, @def:inner-product-space anlamında bir iç çarpımdır. Bu iç çarpıma göre uzunluk $\lVert U \rVert = \sqrt{\mathbb{E}[U^2]}$ ve $\lVert U - W \rVert^2$ ortalama kare uzaklıktır. $\mathbb{E}[h(X)^2] < \infty$ olan $h(X)$ değişkenleri, $V$'nin bir $W_X$ alt uzayını oluşturur. @thm:best-predictor ispatı, $Y - g(X)$'in $W_X$'in her vektörüne ortogonal olduğunu, $g(X)$'in ise $W_X$ içinde yattığını gösterdi. @def:orthogonal-projection gereğince $\mathbb{E}[Y \mid X]$, $Y$'nin $W_X$ üzerindeki ortogonal izdüşümüdür. Teoremin formülü Pisagor teoremidir (@prop:orth-pythagoras) ve sonuç, A1'in en iyi yaklaşım teoremidir (@thm:best-approximation).
 :::
@@ -48,7 +48,7 @@ Daha küçük alt uzaylar daha kötü ama daha basit kestiriciler verir. $a + bX
 
 ## İki değişkenli normal dağılım
 
-$(X, Y)$, $|\rho| < 1$ korelasyonlu standart iki değişkenli normal dağılıma sahip olsun (@def:bivariate-normal). Yoğunluğu şudur:
+$(X, Y)$, korelasyonu $\rho$ olan ($|\rho| < 1$) standart iki değişkenli normal dağılıma sahip olsun (@def:bivariate-normal). Yoğunluğu şudur:
 $$ f_{X,Y}(x, y) = \frac{1}{2\pi \sqrt{1 - \rho^2}} \exp\Big( - \frac{x^2 - 2\rho x y + y^2}{2(1 - \rho^2)} \Big) . $$
 $y$'de tam kareye tamamlayın: $x^2 - 2\rho x y + y^2 = (y - \rho x)^2 + (1 - \rho^2) x^2$. Böylece yoğunluk şöyle ayrışır:
 $$ f_{X,Y}(x, y) = \frac{1}{\sqrt{2\pi}} e^{-x^2/2} \cdot \frac{1}{\sqrt{2\pi (1 - \rho^2)}} \exp\Big( - \frac{(y - \rho x)^2}{2(1 - \rho^2)} \Big) . $$
@@ -77,5 +77,5 @@ $\mathbb{E}[Y \mid X = x]$ doğrusu ($x$'e karşı), aynı düzlemde çizilen $\
 ::: check chk:ce-best-predictor
 1. Kısım 1'deki dört atışta, $Y$'nin $X$'ten en iyi kestiricisini ve hata kareler ortalamasını bulun.
 2. $(X, Y)$ standart iki değişkenli normal ve $\rho = 0.5$ olsun. $X = 2$ iken $Y$'nin en iyi tahminini ve hata kareler ortalamasını, ayrıca $Y = 2$ iken $X$'in en iyi tahminini bulun.
-3. En iyi doğrusal kestirici neden en iyi kestiriciden daha kötü olabilir? Örnek olarak @ex:ce-disc-regression örneğindeki daireyi kullanın.
+3. En iyi doğrusal kestirici neden en iyi kestiriciden daha kötü olabilir? Örnek olarak @ex:ce-disc-regression örneğindeki diski kullanın.
 :::

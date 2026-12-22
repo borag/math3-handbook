@@ -34,7 +34,7 @@ $$ \mathbb{E}[X^2] = \sum_{i=1}^{k} \frac{n p_i (1 - p_i)}{n p_i} = \sum_{i=1}^{
 ::: lean prop:sim-chi-squared-mean
 :::
 
-Karl Pearson 1900'de, $n \to \infty$ iken $X^2$'nin dağılımının $k - 1$ serbestlik dereceli ki-kare dağılımına, yani @def:cl-chi-squared tanımındaki $\chi^2(k - 1)$ dağılımına yaklaştığını ispatladı [@pearson1900]. Bunu ispatsız veriyoruz. Her $E_i$ en az 5 olduğunda yaklaşım iyidir. Bu dağılımların $\%95$ noktaları, yani $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$ olan $c$ sayıları şunlardır:
+Karl Pearson 1900'de, $n \to \infty$ iken $X^2$'nin dağılımının $k - 1$ serbestlik dereceli ki-kare dağılımına, yani @def:cl-chi-squared tanımındaki $\chi^2(k - 1)$ dağılımına yakınsadığını ispatladı [@pearson1900]. Bunu ispatsız veriyoruz. Her $E_i$ en az 5 olduğunda yaklaşım iyidir. Bu dağılımların $\%95$ noktaları, yani $\mathbb{P}(\chi^2(k - 1) > c) = 0.05$ olan $c$ sayıları şunlardır:
 
 | $k - 1$ | 1 | 2 | 3 | 4 | 5 | 9 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -103,7 +103,7 @@ Girdi: $x_0 < 2^{31}$ olan tek sayı bir tohum. Çıktı: $(0, 1)$ içinde $u_1,
 $$ 65539^2 = 2^{32} + 6 \cdot 2^{16} + 9 \equiv 6 \cdot 2^{16} + 9 = 6 \cdot 65539 - 9 \pmod{2^{31}} , $$
 Yani $x_{k+2} = 65539^2 x_k \equiv 6 x_{k+1} - 9 x_k$ ve $9 x_k - 6 x_{k+1} + x_{k+2}$ sayısı $2^{31}$'in katıdır. $2^{31}$'e bölünce şu bulunur:
 $$ 9 u_k - 6 u_{k+1} + u_{k+2} \in \mathbb{Z} \quad \text{şu değerlerin hepsi için: } k . $$ {#eq:sim-randu-planes}
-Her $(u_k, u_{k+1}, u_{k+2})$ üçlüsü, $c$ bir tam sayı olmak üzere $9x - 6y + z = c$ düzlemi üzerindedir. @eq:sim-randu-planes denkleminin sol tarafı $-6$'dan büyük ve $10$'dan küçüktür, bu yüzden $c$, $-5$ ile $9$ arasındaki 15 tam sayıdan biridir. @exr:sim-randu-planes alıştırmasında bu 15 düzlemin hepsinin ortaya çıktığı gösteriliyor.
+Her $(u_k, u_{k+1}, u_{k+2})$ üçlüsü, $c$ bir tam sayı olmak üzere $9x - 6y + z = c$ düzlemi üzerindedir. @eq:sim-randu-planes denkleminin sol tarafı $-6$'dan büyük ve $10$'dan küçüktür, bu yüzden $c$, $-5$'ten $9$'a kadar olan 15 tam sayıdan biridir. @exr:sim-randu-planes alıştırmasında bu 15 düzlemin hepsinin ortaya çıktığı gösteriliyor.
 
 Paketin testi, 1 tohumundan başlayarak $10^6$ üçlü üretir. Her üçlü @eq:sim-randu-planes denklemini sağlar ve $c$'nin 15 değerinin hepsi ortaya çıkar. @fig:bad-generator içindeki resim üçlüleri gösteriyor.
 

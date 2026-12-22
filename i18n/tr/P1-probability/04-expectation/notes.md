@@ -18,7 +18,7 @@ St Petersburg oyunu bu bakış açısının sınırlarını gösterdi. Daniel Be
 
 ## Buradan nereye
 
-Bölüm 5 ve 6 klasik dağılımların ortalamalarını ve varyanslarını hesaplar. Bunu çoğunlukla gösterge değişkenleri, kuyruk formülü ve @thm:lotus ile yapar. Bölüm 7 kovaryansı ekler ve bağımsız değişkenlerin çarpımının beklenen değerinin, beklenen değerlerin çarpımı olduğunu ispatlar. Böylece bu değişkenlerin varyansları toplanır. Bölüm 8 koşullu beklenen değeri tanımlar. Bölüm 9 bütün momentleri üreten fonksiyonlarında toplar. Bölüm 10 Chebyshev eşitsizliğini çok sayıda denemenin ortalamasına uygular ve zayıf büyük sayılar yasasını ispatlar. Bölüm 11, standart sapmanın bir ortalamanın sapmalarının ölçeğini belirlediğini gösterir. N6 analiz dersi Lebesgue integralini kurar ve @thm:exp-general-agrees teoreminin 1. maddesini, genel doğrusallığı ve genel kuyruk formülünü ispatlar.
+Bölüm 5 ve 6 klasik dağılımların ortalamalarını ve varyanslarını hesaplar. Bunu çoğunlukla gösterge değişkenleri, kuyruk formülü ve @thm:lotus ile yapar. Bölüm 7 kovaryansı ekler ve bağımsız değişkenlerin çarpımının beklenen değerinin, beklenen değerlerin çarpımı olduğunu ispatlar. Böylece bu değişkenlerin varyansları toplanır. Bölüm 8 koşullu beklenen değeri tanımlar. Bölüm 9 bütün momentleri üreten fonksiyonlarda toplar. Bölüm 10 Chebyshev eşitsizliğini çok sayıda denemenin ortalamasına uygular ve zayıf büyük sayılar yasasını ispatlar. Bölüm 11, standart sapmanın bir ortalamanın sapmalarının ölçeğini belirlediğini gösterir. N6 analiz dersi Lebesgue integralini kurar ve @thm:exp-general-agrees teoreminin 1. maddesini, genel doğrusallığı ve genel kuyruk formülünü ispatlar.
 
 ## Başka kitaplar
 

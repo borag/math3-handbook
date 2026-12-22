@@ -62,7 +62,7 @@ $$ \operatorname{Var}(X) = \mathbb{E}[X(X - 1)] + \mathbb{E}[X] - \mathbb{E}[X]^
 ::: lean thm:binomial-mean-variance
 :::
 
-$\sqrt{np(1-p)}$ standart sapması $\sqrt{n}$ gibi büyür, ortalama ise $n$ gibi büyür. Bu yüzden başarıların $X/n$ oranının ortalaması $p$, standart sapması $\sqrt{p(1-p)/n}$'dir ve bu 0'a yaklaşır. Bu, Bölüm 10'daki büyük sayılar yasasının ilk işaretidir.
+$\sqrt{np(1-p)}$ standart sapması $\sqrt{n}$ gibi büyür, ortalama ise $n$ gibi büyür. Bu yüzden başarıların $X/n$ oranının ortalaması $p$, standart sapması $\sqrt{p(1-p)/n}$'dir ve bu 0'a yakınsar. Bu, Bölüm 10'daki büyük sayılar yasasının ilk işaretidir.
 
 ## Şekil
 
@@ -92,7 +92,7 @@ Bir sayım ancak denemeler bağımsızsa ve başarı olasılığı her denemede 
 :::
 
 ::: check chk:dl-binomial
-1. Hilesiz bir zar 6 kez atılıyor. Tam olarak iki kez altı gelme olasılığını ve altı sayısının ortalamasını bulun.
+1. Hilesiz bir zar 6 kez atılıyor. Tam olarak iki kez altı gelme olasılığını ve gelen altıların ortalama sayısını bulun.
 2. Hangisi daha olasıdır: bir zarın 4 atışında en az bir altı gelmesi mi, yoksa iki zarın 24 atışında en az bir çift altı gelmesi mi?
 3. $X \sim \operatorname{Bin}(n, p)$ olsun. $n - X \sim \operatorname{Bin}(n, 1 - p)$ olduğunu gösterin.
 :::

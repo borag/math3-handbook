@@ -50,7 +50,7 @@ $A \cap B_i$ kümeleri ikişerli ayrıktır, çünkü $B_i$ kümeleri ayrıktır
 Teoremdeki serinin terimleri negatif değildir, bu yüzden toplamı terimlerin sırasına bağlı değildir (N1, Bölüm 4). Bir bölüntü olasılığı $0$ olan olayları da içerebilir. Onları toplamdan çıkarırız, çünkü onlar için $\mathbb{P}(A \cap B_i) \le \mathbb{P}(B_i) = 0$ olur.
 
 ::: example ex:cp-random-number-of-rolls (Rastgele sayıda zar atışı)
-İlk tura gelene kadar adil bir madenî parayı atın ve atış sayısına $N$ deyin. Sonra hilesiz bir zarı $N$ kez atın. Hiç altı gelmeme olasılığı nedir?
+İlk tura gelene kadar hilesiz bir madenî parayı atın ve atış sayısına $N$ deyin. Sonra hilesiz bir zarı $N$ kez atın. Hiç altı gelmeme olasılığı nedir?
 
 $n = 1, 2, \dots$ için $B_n = \{N = n\}$ olsun. İlk tura, ilk $n - 1$ atış yazı ve $n$'inci atış tura geldiğinde $n$'inci atışta gelir, bu yüzden $\mathbb{P}(B_n) = 2^{-n}$ olur (@sec:cp-trials bunu kesin hâle getirir). Bu olaylar ayrıktır ve olasılıkları $\sum_{n \ge 1} 2^{-n} = 1$ olarak toplanır. Bu yüzden hiç tura gelmeme olayının olasılığı $0$'dır ve onu atabiliriz. $B_n$ verildiğinde zar $n$ kez atılır ve hiç altı gelmeme olasılığı $(5/6)^n$ olur. Toplam olasılık kuralı ve geometrik seri şunu verir:
 $$\mathbb{P}(\text{hiç altı gelmemesi}) = \sum_{n=1}^{\infty} \Big(\frac{5}{6}\Big)^n \Big(\frac{1}{2}\Big)^n = \sum_{n=1}^{\infty} \Big(\frac{5}{12}\Big)^n = \frac{5/12}{1 - 5/12} = \frac{5}{7}.$$
@@ -88,11 +88,11 @@ Tarama testi bir ağaç olarak. Her ayrıt bir koşullu olasılık taşır, her 
 :::
 
 ::: example ex:cp-three-coins (Hangi madenî paraydı?)
-Bir torbada üç madenî para var: adil bir para, iki yüzü de tura olan bir para ve tura gelme olasılığı $3/4$ olan bir para. Rastgele bir para alıp bir kez atıyorsunuz. Tura geliyor. Elinizdeki paranın iki yüzü de tura olan para olma olasılığı nedir?
+Bir torbada üç madenî para var: hilesiz bir para, iki yüzü de tura olan bir para ve tura gelme olasılığı $3/4$ olan bir para. Rastgele bir para alıp bir kez atıyorsunuz. Tura geliyor. Elinizdeki paranın iki yüzü de tura olan para olma olasılığı nedir?
 
 $C_1, C_2, C_3$ üç seçim olsun ve her birinin olasılığı $1/3$ olsun. $H$ da “atış tura gösterir” olayı olsun. O zaman $\mathbb{P}(H \mid C_1) = 1/2$, $\mathbb{P}(H \mid C_2) = 1$ ve $\mathbb{P}(H \mid C_3) = 3/4$ olur. Bayes kuralı şunu verir:
 $$\mathbb{P}(C_2 \mid H) = \frac{1 \cdot \frac{1}{3}}{\frac{1}{2} \cdot \frac{1}{3} + 1 \cdot \frac{1}{3} + \frac{3}{4} \cdot \frac{1}{3}} = \frac{1}{\frac{1}{2} + 1 + \frac{3}{4}} = \frac{4}{9}.$$
-Gelen tura, iki yüzü de tura olan paranın olasılığını $1/3$'ten $4/9$'a çıkardı, adil paranın olasılığını ise $1/3$'ten $2/9$'a indirdi.
+Gelen tura, iki yüzü de tura olan paranın olasılığını $1/3$'ten $4/9$'a çıkardı, hilesiz paranın olasılığını ise $1/3$'ten $2/9$'a indirdi.
 :::
 
 ::: pitfall
@@ -100,7 +100,7 @@ Gelen tura, iki yüzü de tura olan paranın olasılığını $1/3$'ten $4/9$'a 
 :::
 
 ::: check chk:cp-total-bayes
-1. Birinci torbada 2 kırmızı ve 3 mavi, ikinci torbada 4 kırmızı ve 1 mavi top var. Adil bir madenî parayla bir torba seçin, sonra bir top çekin. Topun kırmızı olma olasılığını bulun.
+1. Birinci torbada 2 kırmızı ve 3 mavi, ikinci torbada 4 kırmızı ve 1 mavi top var. Hilesiz bir madenî parayla bir torba seçin, sonra bir top çekin. Topun kırmızı olma olasılığını bulun.
 2. Birinci soruda top kırmızı çıkıyor. Topun ikinci torbadan gelmiş olma olasılığını bulun.
 3. Belirtileri olan bir hasta grubunda hastalık için $\mathbb{P}(D) = 0.5$ ve @ex:cp-screening içindeki test kullanılıyor. $\mathbb{P}(D \mid T)$ değerini bulun ve $0.279$ ile karşılaştırın.
 :::

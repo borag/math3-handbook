@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir dükkân her fiyatı en yakın sente yuvarlar. Bir otobüs rastgele bir anda gelir. Bir anket, kaç seçmenin yeni bir yasayı desteklediğini sorar. Her durumda sonuç bir gerçek sayıdır ve hiçbir tek değerin pozitif bir olasılığı yoktur. Bölüm 3 bu tür sonuçları yoğunluklarla anlattı (@def:density). Bu bölüm, bu tür durumları anlatan ve @fig:cl-laws içinde gösterilen altı yoğunluğu inceler.
+Bir dükkân her fiyatı en yakın sente yuvarlar. Bir otobüs rastgele bir anda gelir. Bir anket, kaç seçmenin yeni bir yasayı desteklediğini sorar. Her durumda sonuç bir gerçek sayıdır ve tek başına hiçbir değerin pozitif bir olasılığı yoktur. Bölüm 3 bu tür sonuçları yoğunluklarla anlattı (@def:density). Bu bölüm, bu tür durumları anlatan ve @fig:cl-laws içinde gösterilen altı yoğunluğu inceler.
 
 ::: figure fig:cl-laws {fig=p1-continuous-laws width=1}
 Altı klasik yoğunluk. (a) $[-\frac12, \frac12]$ üzerinde düzgün. (b) Hızı 1 olan üstel. (c) Standart normal. (d) $\operatorname{Gamma}(3, 1)$. (e) $\operatorname{Beta}(2, 5)$. (f) Cauchy (renkli) ve standart normal dağılım (kesikli çizgi).

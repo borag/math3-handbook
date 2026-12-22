@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yarıçapı 1 olan yuvarlak bir tahtaya bir ok atın. Noktanın disk içinde düzgün dağıldığını varsayın ve $R$, noktanın merkeze uzaklığı olsun. $R$'nin her tek değerinin olasılığı 0'dır, bu yüzden bir olasılık kütle fonksiyonu işe yaramaz. Ama kısa bir aralığın olasılığı vardır. Ok, yarıçapı $r$ olan diske düştüğünde merkeze en çok $r$ uzaklıkta düşmüş olur, bu yüzden $0 \le r \le 1$ için $F_R(r) = \frac{\pi r^2}{\pi} = r^2$ olur. $r$ ile $r + h$ yarıçapları arasındaki ince halkanın olasılığı şudur:
+Yarıçapı 1 olan yuvarlak bir tahtaya bir ok atın. Noktanın disk içinde düzgün dağıldığını varsayın ve $R$, noktanın merkeze uzaklığı olsun. $R$'nin her bir değerinin olasılığı 0'dır, bu yüzden bir olasılık kütle fonksiyonu işe yaramaz. Ama kısa bir aralığın olasılığı vardır. Ok, yarıçapı $r$ olan diske düştüğünde merkeze en çok $r$ uzaklıkta düşmüş olur, bu yüzden $0 \le r \le 1$ için $F_R(r) = \frac{\pi r^2}{\pi} = r^2$ olur. $r$ ile $r + h$ yarıçapları arasındaki ince halkanın olasılığı şudur:
 $$ F_R(r + h) - F_R(r) = 2rh + h^2 \approx 2r \cdot h . $$
 Yani $r$ yakınında olasılık, uzunluk birimi başına yaklaşık $2r$'dir. $f(r) = 2r$ fonksiyonu bir olasılık yoğunluğudur, tıpkı uzunluk başına kütlenin bir telin yoğunluğu olması gibi. O zaman bir olasılık, tıpkı bir kütle gibi, yoğunluğun integralidir.
 
@@ -36,7 +36,7 @@ Tersine, $F$, $X$'in dağılım fonksiyonu olsun. $F$ sürekliyse ve sonlu sayı
 ::: proof
 1. Tanıma göre $F_X(b) - F_X(a) = \int_{-\infty}^{b} f - \int_{-\infty}^{a} f = \int_a^b f$ olur.
 
-2. $h > 0$ için 1. madde $F_X(x + h) - F_X(x) = \int_x^{x + h} f$ verir ve bu, $h \to 0$ iken 0'a yaklaşır, çünkü integrallenebilir bir fonksiyonun daralan bir aralık üzerindeki integrali 0'a yaklaşır (N1, Bölüm 11). Aynısı soldan da geçerlidir. Yani $F_X$ süreklidir ve @thm:cdf-properties teoreminin 4. maddesi $\mathbb{P}(X = x) = 0$ verir. Bir uç noktayı eklemek ya da çıkarmak bu durumda hiçbir olasılığı değiştirmez.
+2. $h > 0$ için 1. madde $F_X(x + h) - F_X(x) = \int_x^{x + h} f$ verir ve bu, $h \to 0$ iken 0'a yakınsar, çünkü integrallenebilir bir fonksiyonun daralan bir aralık üzerindeki integrali 0'a yakınsar (N1, Bölüm 11). Aynısı soldan da geçerlidir. Yani $F_X$ süreklidir ve @thm:cdf-properties teoreminin 4. maddesi $\mathbb{P}(X = x) = 0$ verir. Bir uç noktayı eklemek ya da çıkarmak bu durumda hiçbir olasılığı değiştirmez.
 
 3. Bu, her $a < x$ için $x \mapsto \int_{a}^{x} f(t) \, dt$ fonksiyonuna uygulanan analizin temel teoremidir (N1, Bölüm 11).
 
@@ -64,7 +64,7 @@ Yoğunluk bir olasılık değildir. $[0, \frac12]$ üzerindeki düzgün dağıl�
 
 Yoğunluk tek de değildir. $f$'yi sonlu sayıda noktada değiştirirsek hiçbir integral değişmez, bu yüzden yeni fonksiyon da $X$'in bir yoğunluğudur. Bu nedenle “$X$'in yoğunluğu” değil “$X$'in bir yoğunluğu” deriz, ama çoğu zaman en basitini seçeriz.
 
-Her rastgele değişkenin yoğunluğu yoktur. Kesikli bir rastgele değişkenin yoğunluğu yoktur: @prop:rv-density-facts önermesinin 2. maddesine göre, yoğunluğu olan bir rastgele değişkende her $x$ için $\mathbb{P}(X = x) = 0$ olur. Trafik ışığındaki $W$ bekleme süresinin de yoğunluğu yoktur, çünkü $\mathbb{P}(W = 0) = \frac13$'tür. Daha şaşırtıcı olan, sürekli bir dağılım fonksiyonunun bir yoğunluktan gelmesinin şart olmamasıdır. @fig:rv-cantor, Georg Cantor'un 1884'te tanımladığı bir dağılım fonksiyonunu gösteriyor [@cantor1884]. Bu fonksiyon süreklidir ve 0'dan 1'e yükselir. Ama toplam uzunluğu 1 olan aralıklarda sabittir, bu yüzden türevi, uzunluğu 0 olan bir küme dışında 0'dır. Bir yoğunluğun bu türevle uyuşması gerekirdi ve o zaman integrali 1 değil 0 olurdu. @exr:rv-cantor, bu dağılım fonksiyonuna sahip bir rastgele değişken kurar ve onun yoğunluğunun olmadığını ispatlar.
+Her rastgele değişkenin bir yoğunluğu olduğu doğru değildir. Kesikli bir rastgele değişkenin yoğunluğu yoktur: @prop:rv-density-facts önermesinin 2. maddesine göre, yoğunluğu olan bir rastgele değişkende her $x$ için $\mathbb{P}(X = x) = 0$ olur. Trafik ışığındaki $W$ bekleme süresinin de yoğunluğu yoktur, çünkü $\mathbb{P}(W = 0) = \frac13$'tür. Daha şaşırtıcı olan, sürekli bir dağılım fonksiyonunun bir yoğunluktan gelmesinin şart olmamasıdır. @fig:rv-cantor, Georg Cantor'un 1884'te tanımladığı bir dağılım fonksiyonunu gösteriyor [@cantor1884]. Bu fonksiyon süreklidir ve 0'dan 1'e yükselir. Ama toplam uzunluğu 1 olan aralıklarda sabittir, bu yüzden türevi, uzunluğu 0 olan bir küme dışında 0'dır. Bir yoğunluğun bu türevle uyuşması gerekirdi ve o zaman integrali 1 değil 0 olurdu. @exr:rv-cantor, bu dağılım fonksiyonuna sahip bir rastgele değişken kurar ve onun yoğunluğunun olmadığını ispatlar.
 
 ::: figure fig:rv-cantor {fig=p1-cantor-function width=0.8}
 Cantor dağılım fonksiyonu. $[\frac13, \frac23]$ üzerinde $\frac12$'de, $[0, \frac13]$ ile $[\frac23, 1]$ aralıklarının orta üçte birlerinde $\frac14$ ve $\frac34$'te sabittir, böyle devam eder. Sıçraması yoktur ama yalnızca toplam uzunluğu 0 olan bir küme üzerinde yükselir.

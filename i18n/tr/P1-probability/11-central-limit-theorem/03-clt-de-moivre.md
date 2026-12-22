@@ -60,9 +60,9 @@ $p = 0.3$ için $\mathbb{P}(S = k)$ binom olasılıkları çubuklar olarak ve or
 :::
 
 ::: example ex:clt-tosses (On bin atış)
-Adil bir madenî parayı 10 000 kez atın. Tura sayısı $S$'nin ortalaması 5000, standart sapması $\sqrt{10000 \cdot \frac14} = 50$'dir. İntegral biçim şunu verir:
+Hilesiz bir madenî parayı 10 000 kez atın. Tura sayısı $S$'nin ortalaması 5000, standart sapması $\sqrt{10000 \cdot \frac14} = 50$'dir. İntegral biçim şunu verir:
 $$ \mathbb{P}(4950 \le S \le 5050) = \mathbb{P}(-1 \le Z \le 1) \approx \Phi(1) - \Phi(-1) \approx 0.6827 . $$
-Kesin değer $0.6875$'tir. Fark, 4950 ve 5050 uç değerlerinden gelir: her birinin olasılığı $\frac{1}{50}\varphi(1) \approx 0.0048$'dir ve integral bunların yalnızca yarısını sayar. @sec:clt-uses bunu süreklilik düzeltmesiyle giderir. @ex:lln-poll örneğinde zayıf yasa kaba bir sınır için binlerce atış gerektirmişti. Burada $\Phi$'nin tek bir değeri üç doğru basamak verir.
+Kesin değer $0.6875$'tir. Fark, 4950 ve 5050 uç değerlerinden gelir: her birinin olasılığı $\frac{1}{50}\varphi(1) \approx 0.0048$'dir ve integral her birinin yalnızca yarısını sayar. @sec:clt-uses bunu süreklilik düzeltmesiyle giderir. @ex:lln-poll örneğinde zayıf yasa kaba bir sınır için binlerce atış gerektirmişti. Burada $\Phi$'nin tek bir değeri üç doğru basamak verir.
 :::
 
 ## Galton tahtası
@@ -82,7 +82,7 @@ Girdi: $n$ sıra sayısı ve $m$ top sayısı. Çıktı: gözlerin $c_0, \ldots,
 ::: lean alg:galton-board
 :::
 
-`examples/P1/galton` içindeki Go fonksiyonu `Board` bu algoritmadır. `rng.IntN(2)` çağrısı adil bir paradır.
+`examples/P1/galton` içindeki Go fonksiyonu `Board` bu algoritmadır. `rng.IntN(2)` çağrısı hilesiz bir paradır.
 
 ```go file=examples/P1/galton/galton.go region=board
 counts := make([]int, rows+1)
@@ -105,11 +105,11 @@ Her $c_k$ sayısı, $m$ ve $\binom{n}{k}2^{-n}$ parametreli binom dağılımlıd
 :::
 
 ::: pitfall pit:clt-small-p (Küçük bir p büyük bir n ister)
-$np$ ya da $nq$ küçükse, $n$ büyük olsa bile yaklaşım zayıftır. $n = 1000$ ve $p = 0.002$ olsun; ortalama 2, standart sapma $1.413$'tür. Normal eğri 0'ın altına büyük bir kütle koyar, oysa binom dağılımın orada hiç kütlesi yoktur. Normal yaklaşım $\mathbb{P}(S \ge 8) \approx 4.95 \cdot 10^{-5}$ verir ama kesin değer $0.00108$'dir, yani yaklaşımın 22 katıdır. Ortalaması 2 olan Poisson dağılımı (@thm:poisson-limit) $0.00110$ verir. Yaygın bir kural, binom dağılım için normal eğriyi kullanmadan önce $npq \ge 10$ olmasını ister.
+$np$ ya da $nq$ küçükse, $n$ büyük olsa bile yaklaşım zayıftır. $n = 1000$ ve $p = 0.002$ olsun; ortalama 2, standart sapma $1.413$'tür. Normal eğri 0'ın altına büyük bir kütle koyar, oysa binom dağılımının orada hiç kütlesi yoktur. Normal yaklaşım $\mathbb{P}(S \ge 8) \approx 4.95 \cdot 10^{-5}$ verir ama kesin değer $0.00108$'dir, yani yaklaşımın 22 katıdır. Ortalaması 2 olan Poisson dağılımı (@thm:poisson-limit) $0.00110$ verir. Yaygın bir kural, binom dağılımı için normal eğriyi kullanmadan önce $npq \ge 10$ olmasını ister.
 :::
 
 ::: check chk:clt-de-moivre
-1. Adil bir parayla 100 atışta tam 50 tura gelme olasılığını yerel biçimle yaklaşık olarak hesaplayın.
+1. Hilesiz bir parayla 100 atışta tam 50 tura gelme olasılığını yerel biçimle yaklaşık olarak hesaplayın.
 2. İspatın 3. adımındaki kalan hangi $p$ için $\frac{1}{\sqrt n}$ mertebesinde sıfırlanır ve neden?
 3. Bir Galton tahtasında 20 sıra var. Topların yaklaşık $\%95$'i hangi iki göz arasına düşer?
 :::

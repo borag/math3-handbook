@@ -99,7 +99,7 @@ $T$, değerlerini $[0, \infty)$ aralığından alan bir rastgele değişken olsu
 
 1. Her $s, t \ge 0$ için $G(s + t) = G(s) \, G(t)$ olduğunu ve $G(0) = 1$ olduğunu gösterin.
 2. $q = G(1)$ olsun. Her $m \ge 0$ ve $n \ge 1$ tam sayısı için $G(m/n) = q^{m/n}$ olduğunu gösterin.
-3. $G$'nin azalmayan olduğunu kullanarak her gerçek $t \ge 0$ için $G(t) = q^t$ olduğunu gösterin.
+3. $G$'nin artmayan olduğunu kullanarak her gerçek $t \ge 0$ için $G(t) = q^t$ olduğunu gösterin.
 4. $0 < q < 1$ olduğunu gösterin ve $\lambda = -\ln q$ olmak üzere $T \sim \operatorname{Exp}(\lambda)$ olduğu sonucuna varın.
 :::
 

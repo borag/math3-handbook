@@ -35,7 +35,7 @@ $0 < p < 1$, $q = 1 - p$ ve $\lambda > 0$ olsun.
 5. $k \ge 1$ için $p_k = \frac{6}{\pi^2 k^2}$ olsun. $\sum 1/k^2 = \pi^2/6$ olduğundan bu sayıların toplamı 1'dir. $\frac{6}{\pi^2} \sum_{k \ge 1} s^k / k^2$ pgf'si $s = 1$ için yakınsar ama $s > 1$ için yakınsamaz, bu yüzden $R = 1$.
 :::
 
-Bir karşı örnek: $X$, $-1$, 0 ve 1 değerlerini $\frac13$ olasılıkla alsın. O zaman $s \ne 0$ için $\mathbb{E}[s^X] = \frac13 (s^{-1} + 1 + s)$ olur ve bu, $s$'de bir kuvvet serisi değildir. $\frac12$ ve 1 değerlerini alan bir değişken $\frac12 (\sqrt{s} + s)$ verir, bu da yine bir kuvvet serisi değildir. Pgf, sayma değişkenleri için bir araçtır. Diğer değişkenler için @sec:gf-mgf, onun yerine $\mathbb{E}[e^{tX}]$ ifadesini kullanır.
+Örnek olmayan bir durum: $X$, $-1$, 0 ve 1 değerlerinin her birini $\frac13$ olasılıkla alsın. O zaman $s \ne 0$ için $\mathbb{E}[s^X] = \frac13 (s^{-1} + 1 + s)$ olur ve bu, $s$'de bir kuvvet serisi değildir. $\frac12$ ve 1 değerlerini alan bir değişken $\frac12 (\sqrt{s} + s)$ verir, bu da yine bir kuvvet serisi değildir. Pgf, sayma değişkenleri için bir araçtır. Diğer değişkenler için @sec:gf-mgf, onun yerine $\mathbb{E}[e^{tX}]$ ifadesini kullanır.
 
 ## Pgf'den olasılıklar ve momentler
 

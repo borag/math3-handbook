@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## İlk turaya kadar atış
 
-Adil bir madenî parayı ilk tura gelene kadar atın. Sonuç, ilk turanın geldiği atışın $n$ numarasıdır, yani $\Omega = \{1, 2, 3, \ldots\}$. İlk tura, ilk $n - 1$ atış yazı ve $n$'inci atış tura geldiğinde $n$'inci atışta gelir. $n$ atışlık sonlu modelde bu sonuç, $n - 1$ tane $T$ harfi taşıyan $T \cdots T H$ kelimesidir ve olasılığı $2^{-n}$'dir. O hâlde şunu isteriz:
+Hilesiz bir madenî parayı ilk tura gelene kadar atın. Sonuç, ilk turanın geldiği atışın $n$ numarasıdır, yani $\Omega = \{1, 2, 3, \ldots\}$. İlk tura, ilk $n - 1$ atış yazı ve $n$'inci atış tura geldiğinde $n$'inci atışta gelir. $n$ atışlık sonlu modelde bu sonuç, $n - 1$ tane $T$ harfi taşıyan $T \cdots T H$ kelimesidir ve olasılığı $2^{-n}$'dir. O hâlde şunu isteriz:
 $$ \mathbb{P}(\{n\}) = 2^{-n} \quad \text{şu değerler için: } n = 1, 2, 3, \ldots $$
 Bu sayıların toplamı, analiz dersindeki geometrik seriden 1'dir: $\frac12 + \frac14 + \frac18 + \cdots = 1$.
 
@@ -20,7 +20,7 @@ $$ \mathbb{P}(E) = \frac14 + \frac{1}{16} + \frac{1}{64} + \cdots = \frac{1/4}{1
 
 ## Sonsuz sayıda atış
 
-Adil bir madenî parayı sonsuz kez atın. Bir sonuç, $HTTHHTH\ldots$ gibi harflerden oluşan sonsuz bir dizidir, yani $\Omega = \{H, T\}^{\mathbb{N}}$. @fig:ps-coin-tree, $\Omega$'yı sonsuz bir ikili ağaç olarak çiziyor: her atış her dalı ikiye ayırır ve bir sonuç, sonsuza kadar inen bir yoldur.
+Hilesiz bir madenî parayı sonsuz kez atın. Bir sonuç, $HTTHHTH\ldots$ gibi harflerden oluşan sonsuz bir dizidir, yani $\Omega = \{H, T\}^{\mathbb{N}}$. @fig:ps-coin-tree, $\Omega$'yı sonsuz bir ikili ağaç olarak çiziyor: her atış her dalı ikiye ayırır ve bir sonuç, sonsuza kadar inen bir yoldur.
 
 ::: figure fig:ps-coin-tree {fig=p1-coin-tree-infinite width=0.85}
 Sonsuz bir yazı tura dizisinin ilk dört atışı, ikili bir ağaç olarak. Her düzey bir atıştır ve her dal $H$ ile $T$ olarak ayrılır. $TTHT$ yolu vurgu renginde çizilmiştir. Uzunluğu 4 olan 16 yolun her birinin olasılığı $\frac{1}{16}$'dır ve sonsuz bir yol, her uzunluktaki yolların içinde yer alır.
@@ -32,13 +32,13 @@ Verilen tek bir $\omega$ sonucunun olasılığı nedir? $\omega$ sonucu, “ilk 
 
 ## Kare bir tahtaya dart
 
-Birim kare $\Omega = [0, 1] \times [0, 1]$ üzerine, hiçbir bölge tercih edilmeyecek biçimde bir dart atın. Adil bir model, bir $D$ bölgesinin olasılığının onun alanı olduğunu söyler. @fig:ps-dart içinde bölge yarıçapı $0.3$ olan bir dairedir ve alanı $\pi \cdot 0.09 \approx 0.28$'dir. Resimdeki, simülasyonla atılmış 400 dartın 105'i bu daireye düşer, yani oran yaklaşık $0.26$'dır.
+Birim kare $\Omega = [0, 1] \times [0, 1]$ üzerine, hiçbir bölge tercih edilmeyecek biçimde bir dart atın. Adil bir model, bir $D$ bölgesinin olasılığının onun alanı olduğunu söyler. @fig:ps-dart içinde bölge yarıçapı $0.3$ olan bir disktir ve alanı $\pi \cdot 0.09 \approx 0.28$'dir. Resimdeki, simülasyonla atılmış 400 dartın 105'i bu diske düşer, yani oran yaklaşık $0.26$'dır.
 
 ::: figure fig:ps-dart {fig=p1-dart-board width=0.9}
-Birim karede düzgün dağılmış bir nokta. (a) 400 rastgele dart; $D$ dairesinin olasılığı onun alanıdır, yaklaşık $0.28$, ve dartların yaklaşık o kadarı $D$ içine düşer. (b) Tek bir $\omega$ noktası, kenarı $\varepsilon$ olan küçük bir karenin içindedir, bu yüzden her $\varepsilon > 0$ için olasılığı en çok $\varepsilon^2$'dir ve bu olasılık 0'dır.
+Birim karede düzgün dağılmış bir nokta. (a) 400 rastgele dart; $D$ diskinin olasılığı onun alanıdır, yaklaşık $0.28$, ve dartların yaklaşık o kadarı $D$ içine düşer. (b) Tek bir $\omega$ noktası, kenarı $\varepsilon$ olan küçük bir karenin içindedir, bu yüzden her $\varepsilon > 0$ için olasılığı en çok $\varepsilon^2$'dir ve bu olasılık 0'dır.
 :::
 
-Yine her tek noktanın olasılığı 0'dır: bir $\omega$ noktası, alanı $\varepsilon^2$ olan ve $\varepsilon$ istediğimiz kadar küçük olabilen bir karenin içindedir. Ama bir dairenin alanı pozitiftir. Olasılık noktalar üzerinde değil, bölgeler üzerinde yaşar.
+Yine her bir noktanın olasılığı 0'dır: bir $\omega$ noktası, kenarı $\varepsilon$, alanı $\varepsilon^2$ olan bir karenin içindedir ve $\varepsilon$ istediğimiz kadar küçük olabilir. Ama bir diskin alanı pozitiftir. Olasılık noktalar üzerinde değil, bölgeler üzerinde yaşar.
 
 ## Örneklerin öğrettikleri
 
@@ -46,7 +46,7 @@ Yine her tek noktanın olasılığı 0'dır: bir $\omega$ noktası, alanı $\var
 
 1. Yalnızca iki olay için değil, sayılabilir çoklukta ayrık olay için toplamsallığa ihtiyacımız var.
 2. Sayılamaz bir $\Omega$ üzerinde bir olayın olasılığı, sonuçları üzerinden alınan bir toplam değildir. Doğrudan, kümeler üzerinde tanımlı bir fonksiyon olarak verilmelidir.
-3. “Alan” gibi bir fonksiyon, daireler, dikdörtgenler ve bunlardan kurduğumuz kümeler üzerinde iyi çalışır. @sec:ps-vitali, böyle bir fonksiyonun, $[0, 1)$ üzerindeki uzunluk için bile, bütün alt kümeler üzerinde çalışamayacağını gösterir.
+3. “Alan” gibi bir fonksiyon, diskler, dikdörtgenler ve bunlardan kurduğumuz kümeler üzerinde iyi çalışır. @sec:ps-vitali, böyle bir fonksiyonun, $[0, 1)$ üzerindeki uzunluk için bile, bütün alt kümeler üzerinde çalışamayacağını gösterir.
 
 Bu yüzden model, $\Omega$'nın alt kümelerinden oluşan bir aileye olasılık verir ve bu ailenin kullandığımız işlemler altında, yani tümleyen ve sayılabilir birleşim altında kapalı olması gerekir. Sonraki kısım bunu kesinleştirir.
 

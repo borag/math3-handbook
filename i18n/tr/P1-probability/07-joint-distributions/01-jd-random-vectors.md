@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir ok tahtaya saplanır. $X$ okun merkezden ölçülen yatay koordinatı, $Y$ de dikey koordinatı olsun. “Ok, yarıçapı $r$ olan tam ortadaki daireye isabet ediyor mu?” sorusu $\{X^2 + Y^2 \le r^2\}$ olayıdır. Bunu cevaplamak için $X$'in dağılımı ve $Y$'nin dağılımı yetmez. $(X, Y)$ ikilisi için düzlemin her bölgesinin ne kadar olası olduğunu bilmemiz gerekir.
+Bir ok tahtaya saplanır. $X$ okun merkezden ölçülen yatay koordinatı, $Y$ de dikey koordinatı olsun. “Ok, yarıçapı $r$ olan tam ortadaki diske isabet ediyor mu?” sorusu $\{X^2 + Y^2 \le r^2\}$ olayıdır. Bunu cevaplamak için $X$'in dağılımı ve $Y$'nin dağılımı yetmez. $(X, Y)$ ikilisi için düzlemin her bölgesinin ne kadar olası olduğunu bilmemiz gerekir.
 
 ## Rastgele vektörler
 
@@ -19,7 +19,7 @@ Onu $(X_1, \ldots, X_n)$ diye yazarız. $n = 2$ için $(X, Y)$ yazarız ve rastg
 ::: lean def:random-vector
 :::
 
-Bir rastgele değişkenle ilgili olaylar, doğrunun Borel kümeleri $B$ için $\{X \in B\}$ kümeleridir. Bir ikili için düzlemin Borel kümelerine ihtiyacımız vardır. $(a, b] \times (c, d]$ dikdörtgenleri aralıkların işini görür: düzlemin Borel kümelerinin $\mathcal{B}(\mathbb{R}^2)$ σ-cebiri, bütün dikdörtgenleri içeren ve $\mathbb{R}^2$'nin alt kümelerinden oluşan en küçük σ-cebirdir. Düzlemin her açık kümesi, köşeleri rasyonel olan dikdörtgenlerin sayılabilir birleşimidir. Bu yüzden açık kümeler, kapalı kümeler, daireler, üçgenler ve yarı düzlemler Borel kümeleridir. Aynı kuruluş kutularla yapılırsa $\mathcal{B}(\mathbb{R}^n)$ elde edilir.
+Bir rastgele değişkenle ilgili olaylar, doğrunun Borel kümeleri $B$ için $\{X \in B\}$ kümeleridir. Bir ikili için düzlemin Borel kümelerine ihtiyacımız vardır. $(a, b] \times (c, d]$ dikdörtgenleri aralıkların işini görür: düzlemin Borel kümelerinin $\mathcal{B}(\mathbb{R}^2)$ σ-cebiri, bütün dikdörtgenleri içeren ve $\mathbb{R}^2$'nin alt kümelerinden oluşan en küçük σ-cebirdir. Düzlemin her açık kümesi, köşeleri rasyonel olan dikdörtgenlerin sayılabilir birleşimidir. Bu yüzden açık kümeler, kapalı kümeler, diskler, üçgenler ve yarı düzlemler Borel kümeleridir. Aynı kuruluş kutularla yapılırsa $\mathcal{B}(\mathbb{R}^n)$ elde edilir.
 
 ::: proposition prop:jd-vector-events (Rastgele vektörün olayları)
 $(X, Y)$ bir rastgele vektör ve $B \subseteq \mathbb{R}^2$ bir Borel kümesi olsun. O zaman $\{(X, Y) \in B\}$ bir olaydır. Şu fonksiyon $(\mathbb{R}^2, \mathcal{B}(\mathbb{R}^2))$ üzerinde bir olasılık ölçüsüdür; bu ölçü $X$ ve $Y$'nin ortak dağılımıdır:
@@ -35,7 +35,7 @@ Bu, iki olayın kesişimidir, dolayısıyla $\mathcal{G}$ bütün dikdörtgenler
 ::: lean prop:jd-vector-events
 :::
 
-Bir sonuç: $g : \mathbb{R}^2 \to \mathbb{R}$ sürekliyse $g(X, Y)$ bir rastgele değişkendir. Gerçekten de $\{g(X, Y) \le t\} = \{(X, Y) \in g^{-1}((-\infty, t])\}$ ve $g^{-1}((-\infty, t])$ düzlemin kapalı bir kümesidir. Böylece $X + Y$, $XY$, $X^2 + Y^2$ ve $\max(X, Y)$ rastgele değişkendir ve ok sorusunun bir cevabı vardır: $\mathbb{P}(X^2 + Y^2 \le r^2) = \mu_{X,Y}(\text{yarıçapı } r \text{ olan daire})$.
+Bir sonuç: $g : \mathbb{R}^2 \to \mathbb{R}$ sürekliyse $g(X, Y)$ bir rastgele değişkendir. Gerçekten de $\{g(X, Y) \le t\} = \{(X, Y) \in g^{-1}((-\infty, t])\}$ ve $g^{-1}((-\infty, t])$ düzlemin kapalı bir kümesidir. Böylece $X + Y$, $XY$, $X^2 + Y^2$ ve $\max(X, Y)$ rastgele değişkendir ve ok sorusunun bir cevabı vardır: $\mathbb{P}(X^2 + Y^2 \le r^2) = \mu_{X,Y}(\text{yarıçapı } r \text{ olan disk})$.
 
 ## Ortak dağılım fonksiyonu
 
@@ -71,7 +71,7 @@ Bu, istenen formüldür ve bir olasılık en az 0'dır.
 
 2. $x \le x'$ ise $\{X \le x, Y \le y\} \subseteq \{X \le x', Y \le y\}$ olur, yani $F(x, y) \le F(x', y)$. Aynısı $y$ için de geçerlidir.
 
-Madde 3 ile 5 arası. Monotonluk nedeniyle $x = -n$, $y = n$ ya da $h = k = 1/n$ almak yeter. $\{X \le -n, Y \le y\}$ olayları boş kümeye azalır, $\{X \le x, Y \le n\}$ olayları $\{X \le x\}$ olayına artar ve $\{X \le x + 1/n, Y \le y + 1/n\}$ olayları $\{X \le x, Y \le y\}$ olayına azalır. Olasılığın sürekliliği (@thm:continuity-of-probability) limitleri verir.
+Madde 3-5. Monotonluk nedeniyle $x = -n$, $y = n$ ya da $h = k = 1/n$ almak yeter. $\{X \le -n, Y \le y\}$ olayları boş kümeye azalır, $\{X \le x, Y \le n\}$ olayları $\{X \le x\}$ olayına artar ve $\{X \le x + 1/n, Y \le y + 1/n\}$ olayları $\{X \le x, Y \le y\}$ olayına azalır. Olasılığın sürekliliği (@thm:continuity-of-probability) limitleri verir.
 :::
 
 ::: lean thm:jd-joint-cdf-properties
@@ -99,7 +99,7 @@ $x > y$ ise $X \le Y \le y < x$ olur, yani $F_{X,Y}(x, y) = \mathbb{P}(Y \le y) 
 :::
 
 ::: pitfall pit:jd-marginals-not-enough ($X$'in ve $Y$'nin dağılımları ikilinin dağılımını belirlemez)
-$X$, her biri $\frac12$ olasılıkla 0 ya da 1 olsun. Üç ikili alalım: $Y = X$; $Y = 1 - X$; ve $Y$ bağımsız bir adil madenî para atışı. Üçünde de $X$ ve $Y$ aynı dağılıma sahiptir. Ama $\mathbb{P}(X \le 0, Y \le 0)$ sırasıyla $\frac12$, $0$ ve $\frac14$'tür. Yani ortak dağılım, koordinatların iki dağılımından daha fazla bilgi taşır.
+$X$, her biri $\frac12$ olasılıkla 0 ya da 1 olsun. Üç ikili alalım: $Y = X$; $Y = 1 - X$; ve $Y$, ondan bağımsız, hilesiz bir madenî para atışı. Üçünde de $X$ ve $Y$ aynı dağılıma sahiptir. Ama $\mathbb{P}(X \le 0, Y \le 0)$ sırasıyla $\frac12$, $0$ ve $\frac14$'tür. Yani ortak dağılım, koordinatların iki dağılımından daha fazla bilgi taşır.
 :::
 
 ::: check chk:jd-random-vectors

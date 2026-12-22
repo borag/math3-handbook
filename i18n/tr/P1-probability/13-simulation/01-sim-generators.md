@@ -47,7 +47,7 @@ Go'nun 2024'te sunulan `math/rand/v2` paketi iki üreteç sunar. İkisi de @def:
 
 Bu kitabın örneklerinde `rand.New(rand.NewPCG(1, 2026))`, 1 ve 2026 tohum sözcükleriyle bir PCG üreteci yapar. İlk `Float64` değeri $0.864402$'dir ve her bilgisayarda ve her çalıştırmada aynıdır.
 
-Bitler adilse, `Float64` yöntemi $0 \le j < 2^{53}$ için $j / 2^{53}$ biçimindeki $2^{53}$ sayının her birini aynı olasılıkla döndürür. 0 değeri gelebilir, 1 değeri gelemez. @pit:cl-log-zero uyarısında belirtildiği gibi, 0 değeri $-\ln U$ gibi formüller için önemlidir.
+Her bit eşit olasılıkla 0 ya da 1 ise `Float64` yöntemi $0 \le j < 2^{53}$ için $j / 2^{53}$ biçimindeki $2^{53}$ sayının her birini aynı olasılıkla döndürür. 0 değeri gelebilir, 1 değeri gelemez. @pit:cl-log-zero uyarısında belirtildiği gibi, 0 değeri $-\ln U$ gibi formüller için önemlidir.
 
 ## Tohumlar ve yeniden üretilebilirlik
 

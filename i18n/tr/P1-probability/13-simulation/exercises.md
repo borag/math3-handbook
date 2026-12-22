@@ -50,7 +50,7 @@ $\int_0^1 u^2 \, du = \frac13$ integralini $2n$ düzgün sayıyla kestirin.
 :::
 
 ::: exercise exr:sim-metropolis-hand {level=2}
-$\{1, 2, 3, 4\}$ üzerinde $\pi(i) \propto i$ olsun. Öneri, $\frac12$ olasılıkla $i - 1$'e ya da $i + 1$'e gider ve $\{1, 2, 3, 4\}$ dışına çıkan öneri reddedilir. @alg:metropolis algoritmasının geçiş matrisini yazın. Ayrıntılı dengeyi kontrol edin ve zincirin neden $\pi$'ye yakınsadığını söyleyin.
+$\{1, 2, 3, 4\}$ üzerinde $\pi(i) \propto i$ olsun. Öneri, $\frac12$'şer olasılıkla $i - 1$'e ya da $i + 1$'e gider ve $\{1, 2, 3, 4\}$ dışına çıkan öneri reddedilir. @alg:metropolis algoritmasının geçiş matrisini yazın. Ayrıntılı dengeyi kontrol edin ve zincirin neden $\pi$'ye yakınsadığını söyleyin.
 :::
 
 ::: exercise exr:sim-ks-free {level=2}
@@ -78,7 +78,7 @@ example (F G : ℝ → ℝ) (hF : ∀ x, F x ≤ 1)
 :::
 
 ::: exercise exr:sim-metropolis-compute {level=2 compute=true}
-`examples/P1/sampling` içindeki Metropolis zincirini @ex:sim-two-humps örneğindeki iki tümsek üzerinde $w = 0.5$ ve $w = 2.5$ ile $2 \cdot 10^5$ adım boyunca çalıştırın. İlk 1000 adımı atın ve saf standart hatayı, 20 grup kullanan `BatchMeans` hatasıyla karşılaştırın. Korelasyonlu $n$ durumdan oluşan bir çalıştırma, $n_{\text{eff}} = n \, (\text{saf standart hata} / \text{grup standart hatası})^2$ bağımsız örneğe değerdir. Her iki adım boyutu için $n_{\text{eff}}$'i hesaplayın.
+`examples/P1/sampling` içindeki Metropolis zincirini @ex:sim-two-humps örneğindeki iki tümsek üzerinde $w = 0.5$ ve $w = 2.5$ ile $2 \cdot 10^5$ adım boyunca çalıştırın. İlk 1000 adımı atın ve saf standart hatayı, 20 grup kullanan `BatchMeans` hatasıyla karşılaştırın. Korelasyonlu $n$ durumdan oluşan bir çalıştırma, $n_{\text{eff}} = n \, (\text{saf standart hata} / \text{grup standart hatası})^2$ bağımsız örneğe değerdir. Her iki adım büyüklüğü için $n_{\text{eff}}$'i hesaplayın.
 :::
 
 ::: exercise exr:sim-rejection-general {level=3}
@@ -111,7 +111,7 @@ $h$ monoton ve $\mathbb{E}[h(U)^2] < \infty$ olsun. @prop:sim-antithetic önerme
 ::: exercise exr:sim-hastings {level=3}
 $\pi > 0$ sonlu bir küme üzerinde bir dağılım olsun ve $Q$, $Q(i, j) > 0$ olması ile $Q(j, i) > 0$ olması aynı anlama gelen bir geçiş matrisi olsun. $i$ durumundan $Q(i, j)$ olasılığıyla $j$'yi önerin ve şu olasılıkla kabul edin:
 $$ a(i, j) = \min\Big( 1, \frac{\pi(j) \, Q(j, i)}{\pi(i) \, Q(i, j)} \Big) . $$
-Zincirin $\pi$ ile ayrıntılı dengeyi sağladığını gösterin, böylece @prop:detailed-balance-stationary gereğince $\pi$ durağandır. Algoritmanın $\pi$'ye yalnızca bir sabit farkıyla ihtiyaç duyduğunu gösterin.
+Zincirin $\pi$ ile ayrıntılı dengeyi sağladığını gösterin, böylece @prop:detailed-balance-stationary gereğince $\pi$ durağandır. Algoritma için $\pi$'nin bir sabit çarpan dışında bilinmesinin yettiğini gösterin.
 :::
 
 ::: exercise exr:sim-importance {level=3}

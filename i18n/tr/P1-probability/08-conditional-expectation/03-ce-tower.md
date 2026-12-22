@@ -20,7 +20,7 @@ $$ \mathbb{E}[Y \mid X] = g(X) . $$
 ::: lean def:conditional-expectation
 :::
 
-$g(x) = 0$ koyduğumuz noktalar önem taşımaz. Kesikli bir $X$ için bunlar $p_X(x) = 0$ olan değerlerdir ve $X$ bu değerleri hiçbir zaman almaz. Yoğunluk olduğunda bu noktalar, $X$'in olasılık 0 ile vurduğu bir küme oluşturur. Bunu @thm:tower-rule ispatında göstereceğiz. Her iki durumda da bütün örneklerimizde $g$ bir Borel fonksiyonudur, bu yüzden @prop:rv-function-of-rv gereğince $g(X)$ bir rastgele değişkendir.
+$g(x) = 0$ koyduğumuz noktalar önem taşımaz. Kesikli bir $X$ için bunlar $p_X(x) = 0$ olan değerlerdir ve $X$ bu değerleri hiçbir zaman almaz. Yoğunluk olduğunda bu noktalar, $X$'in 0 olasılıkla vurduğu bir küme oluşturur. Bunu @thm:tower-rule ispatında göstereceğiz. Her iki durumda da bütün örneklerimizde $g$ bir Borel fonksiyonudur, bu yüzden @prop:rv-function-of-rv gereğince $g(X)$ bir rastgele değişkendir.
 
 ::: example ex:ce-rv-examples (Rastgele değişken olarak koşullu beklenen değerler)
 1. Zar ve madenî paralar: $\mathbb{E}[H \mid N] = \frac{N}{2}$. $\frac12, 1, \dots, 3$ değerlerini alır ve her birinin olasılığı $\frac16$'dır.
@@ -49,7 +49,7 @@ Burada son adım, $(X, Y)$ ikilisi için bilinçsiz istatistikçi kuralıdır (B
 
 Yoğunluklu durum. Aynı hesap, toplamların yerine integraller konularak yürür:
 $$ \int |h(x)| \, f_X(x) \int |y| \, f_{Y \mid X}(y \mid x) \, dy \, dx \le c \int \!\! \int |y| \, f_{X,Y}(x, y) \, dy \, dx = c \, \mathbb{E}[|Y|] < \infty . $$
-Burada $h = 1$ alın. Dıştaki integral sonlu olduğundan, $f_X(x) > 0$ olan bütün $x$ için içteki integral de sonludur; yalnızca üzerinde $f_X$'in integrali 0 olan bir $x$ kümesi dışta kalır. Bu küme, $g$'yi 0 yaptığımız kümedir ve $X$ bu kümede olasılık 0 ile bulunur. Şimdi, mutlak değerin integrali sonlu olduğunda Bölüm 7'deki ardışık integraller iki sırayla da alınabilir ve şu bulunur:
+Burada $h = 1$ alın. Dıştaki integral sonlu olduğundan, $f_X(x) > 0$ olan bütün $x$ için içteki integral de sonludur; yalnızca üzerinde $f_X$'in integrali 0 olan bir $x$ kümesi dışta kalır. Bu küme, $g$'yi 0 yaptığımız kümedir ve $X$ bu kümede 0 olasılıkla bulunur. Şimdi, mutlak değerin integrali sonlu olduğunda Bölüm 7'deki ardışık integraller iki sırayla da alınabilir ve şu bulunur:
 $$ \mathbb{E}[h(X) g(X)] = \int h(x) \, f_X(x) \int y \, \frac{f_{X,Y}(x, y)}{f_X(x)} \, dy \, dx = \int \!\! \int h(x) \, y \, f_{X,Y}(x, y) \, dy \, dx = \mathbb{E}[h(X) \, Y] . $$
 :::
 
@@ -78,7 +78,7 @@ $X$ ve $Y$ bağımsız olsun; $X$ kesikli olsun ya da $(X, Y)$'nin bir ortak yo�
 :::
 
 ::: proof
-@ex:ce-pmf-examples ya da @ex:ce-density-examples örneğinin 3. maddesi gereğince, $p_X(x) > 0$ ya da $f_X(x) > 0$ olan her $x$ için $Y$'nin $X = x$ verildiğindeki koşullu dağılımı, $Y$'nin dağılımıdır. Bu $x$ değerleri için $g(x) = \mathbb{E}[Y]$ olur ve olasılık 1 ile $\mathbb{E}[Y \mid X] = g(X) = \mathbb{E}[Y]$ bulunur.
+@ex:ce-pmf-examples ya da @ex:ce-density-examples örneğinin 3. maddesi gereğince, $p_X(x) > 0$ ya da $f_X(x) > 0$ olan her $x$ için $Y$'nin $X = x$ verildiğindeki koşullu dağılımı, $Y$'nin dağılımıdır. Bu $x$ değerleri için $g(x) = \mathbb{E}[Y]$ olur ve 1 olasılıkla $\mathbb{E}[Y \mid X] = g(X) = \mathbb{E}[Y]$ bulunur.
 :::
 
 ::: lean prop:independent-conditioning

@@ -36,10 +36,10 @@ Adım 4: sonuç. @prop:mgf-normal gereğince $e^{t^2/2}$, standart normal dağı
 
 ## Limiti izlemek
 
-@fig:clt-mgf-taylor, 3. adımı iki dağılım için gösteriyor. Adil bir işaret olan $Y = \pm 1$ için moment üreten fonksiyon $M_Y(s) = \cosh s$ ve $\ln M_{Z_n}(t) = n \ln\cosh\frac{t}{\sqrt n}$ olur. Ortalaması 1 olan üstel bir değişken için $Y = X - 1$ değişkeninin moment üreten fonksiyonu $s < 1$ iken $\frac{e^{-s}}{1 - s}$ olur ve $t < \sqrt n$ iken $\ln M_{Z_n}(t) = -t\sqrt n - n\ln\big(1 - \frac{t}{\sqrt n}\big)$ bulunur.
+@fig:clt-mgf-taylor, 3. adımı iki dağılım için gösteriyor. Eşit olasılıklı bir işaret olan $Y = \pm 1$ için moment üreten fonksiyon $M_Y(s) = \cosh s$ ve $\ln M_{Z_n}(t) = n \ln\cosh\frac{t}{\sqrt n}$ olur. Ortalaması 1 olan üstel bir değişken için $Y = X - 1$ değişkeninin moment üreten fonksiyonu $s < 1$ iken $\frac{e^{-s}}{1 - s}$ olur ve $t < \sqrt n$ iken $\ln M_{Z_n}(t) = -t\sqrt n - n\ln\big(1 - \frac{t}{\sqrt n}\big)$ bulunur.
 
 ::: figure fig:clt-mgf-taylor {fig=p1-mgf-taylor width=1}
-$Z_n$'nin moment üreten fonksiyonunun logaritması ve $\frac{t^2}{2}$ limiti (kesikli çizgi). (a) Adil işaretler, $n = 1, 4, 16$; $t = 2$ noktasında değerler $1.325$, $1.735$ ve $1.922$, limit ise 2. (b) Ortalaması 1 olan üstel değişkenler, $n = 4, 16, 64$; $t = 1.5$ noktasında değerler $2.545$, $1.520$ ve $1.289$, limit ise $1.125$. (b) eğrileri, moment üreten fonksiyonun sonsuz olduğu $t = \sqrt n$ noktasında biter.
+$Z_n$'nin moment üreten fonksiyonunun logaritması ve $\frac{t^2}{2}$ limiti (kesikli çizgi). (a) Eşit olasılıklı işaretler, $n = 1, 4, 16$; $t = 2$ noktasında değerler $1.325$, $1.735$ ve $1.922$, limit ise 2. (b) Ortalaması 1 olan üstel değişkenler, $n = 4, 16, 64$; $t = 1.5$ noktasında değerler $2.545$, $1.520$ ve $1.289$, limit ise $1.125$. (b) eğrileri, moment üreten fonksiyonun sonsuz olduğu $t = \sqrt n$ noktasında biter.
 :::
 
 (a) eğrileri limitin altındadır, (b) eğrileri ise üstündedir. Açılımın sonraki terimleri ikisini de açıklar. $M_Y$ fonksiyonunun logaritmasını bir mertebe daha açın. $\mathbb{E}[Y^3] = \gamma$ olmak üzere şu açılımlar vardır:

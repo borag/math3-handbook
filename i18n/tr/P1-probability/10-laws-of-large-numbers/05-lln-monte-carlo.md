@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\int_0^2 e^{-x^2} \, dx$ nasıl hesaplanır? Bu fonksiyonun temel fonksiyonlarla yazılabilen bir ters türevi yoktur. Analiz dersindeki sayısal kurallar (N1, Bölüm 13) fonksiyonu bir nokta ağında hesaplar ve tek boyutta iyi çalışır. Şimdi 10 boyutlu bir küp üzerinde bir integral düşünün. Her kenarında yalnızca 10 nokta olan bir ağda $10^{10}$ nokta vardır. Bu, hiçbir bilgisayarın başa çıkamayacağı kadar çoktur. Büyük sayılar yasaları, boyuta aldırmayan bir yöntem verir: fonksiyonu rastgele noktalarda hesaplayın ve aritmetik ortalamayı alın.
+$\int_0^2 e^{-x^2} \, dx$ nasıl hesaplanır? Bu fonksiyonun temel fonksiyonlarla yazılabilen bir ters türevi yoktur. Analiz dersindeki sayısal kurallar (N1, Bölüm 13) fonksiyonu bir nokta ızgarasında hesaplar ve tek boyutta iyi çalışır. Şimdi 10 boyutlu bir küp üzerinde bir integral düşünün. Her kenarında yalnızca 10 nokta olan bir ızgarada $10^{10}$ nokta vardır. Bu, hiçbir bilgisayarın başa çıkamayacağı kadar çoktur. Büyük sayılar yasaları, boyuta aldırmayan bir yöntem verir: fonksiyonu rastgele noktalarda hesaplayın ve aritmetik ortalamayı alın.
 
 ## Yöntem
 
@@ -56,7 +56,7 @@ $0 \le g \le 1$, $10^5$ nokta ve $\delta = 0.001$ ile $\int_0^2 e^{-x^2} \, dx$ 
 
 ## $\pi$'yi kestirmek
 
-Birim karede düzgün dağılan bir $(U, V)$ noktası, $x^2 + y^2 \le 1$ çeyrek dairesinin içine $\frac\pi4$ olasılıkla düşer. Bu, çeyrek dairenin alanıdır. Böylece $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ değişkeninin ortalaması $\pi$'dir ve değerleri $[0, 4]$ içinde kalır. Bu, iki boyutta bir Monte Carlo integralidir. @fig:lln-monte-carlo-pi noktaları ve kestirimleri gösteriyor.
+Birim karede düzgün dağılan bir $(U, V)$ noktası, $x^2 + y^2 \le 1$ çeyrek diskinin içine $\frac\pi4$ olasılıkla düşer. Bu, çeyrek diskin alanıdır. Böylece $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ değişkeninin ortalaması $\pi$'dir ve değerleri $[0, 4]$ içinde kalır. Bu, iki boyutta bir Monte Carlo integralidir. @fig:lln-monte-carlo-pi noktaları ve kestirimleri gösteriyor.
 
 ```go file=examples/P1/montecarlo/montecarlo.go region=pi
 draw := func(r *rand.Rand) float64 {
@@ -70,7 +70,7 @@ return Mean(rng, n, draw, 0, 4, delta)
 ```
 
 ::: figure fig:lln-monte-carlo-pi {fig=p1-monte-carlo-pi width=1}
-Monte Carlo ile $\pi$'nin kestirimi. (a) Birim karede 1000 düzgün nokta. Çeyrek dairenin içindeki noktalar vurgu renginde gösterilmiştir ve oranlarının 4 katı $\pi$'yi kestirir. (b) Nokta sayısı $n$'ye karşı kestirim, logaritmik ölçekte. $\delta = 0.05$ için Hoeffding aralığı renkli bir bant olarak çizilmiştir. Bant $\frac{1}{\sqrt n}$ gibi daralır ve bu çalıştırmada $\pi$'yi (yatay doğru) her zaman içerir.
+Monte Carlo ile $\pi$'nin kestirimi. (a) Birim karede 1000 düzgün nokta. Çeyrek diskin içindeki noktalar vurgu renginde gösterilmiştir ve oranlarının 4 katı $\pi$'yi kestirir. (b) Nokta sayısı $n$'ye karşı kestirim, logaritmik ölçekte. $\delta = 0.05$ için Hoeffding aralığı renkli bir bant olarak çizilmiştir. Bant $\frac{1}{\sqrt n}$ gibi daralır ve bu çalıştırmada $\pi$'yi (yatay doğru) her zaman içerir.
 :::
 
 Sabit bir tohum ve $\delta = 0.05$ ile program şu kestirimleri yazdırdı. Son sütun, örneklem standart sapmasının $\sqrt n$'ye bölümü olan standart hatadır. Bunu Bölüm 11 açıklar.
@@ -84,7 +84,7 @@ Sabit bir tohum ve $\delta = 0.05$ ile program şu kestirimleri yazdırdı. Son 
 | 1000000 | 3.14061 | $-0.00098$ | 0.00543 | 0.00164 |
 | 10000000 | 3.14126 | $-0.00033$ | 0.00172 | 0.00052 |
 
-$n$'deki her 100 katlık artış bir doğru basamak daha kazandırır, çünkü hata $\frac{1}{\sqrt n}$ gibi küçülür. Bu yavaştır. Tek değişkenli pürüzsüz bir fonksiyon için $n$ noktalı yamuk kuralının hatası $\frac{1}{n^2}$ mertebesindedir ve çok daha iyidir. Ama Monte Carlo'nun $\frac{1}{\sqrt n}$ hızı her boyutta aynıdır, çünkü Hoeffding eşitsizliği boyutu görmez. $d$ boyutta $n$ noktalı yamuk kuralının hatası $n^{-2/d}$ mertebesindedir ve bu, $d > 4$ için $\frac{1}{\sqrt n}$'den kötüdür. Monte Carlo'nun fizikte, finansta ve istatistikte çok boyutlu integraller için tercih edilen yöntem olmasının nedeni budur.
+$n$ her 100 katına çıktığında bir doğru basamak daha kazanılır, çünkü hata $\frac{1}{\sqrt n}$ gibi küçülür. Bu yavaştır. Tek değişkenli pürüzsüz bir fonksiyon için $n$ noktalı yamuk kuralının hatası $\frac{1}{n^2}$ mertebesindedir ve çok daha iyidir. Ama Monte Carlo'nun $\frac{1}{\sqrt n}$ hızı her boyutta aynıdır, çünkü Hoeffding eşitsizliği boyutu görmez. $d$ boyutta $n$ noktalı yamuk kuralının hatası $n^{-2/d}$ mertebesindedir ve bu, $d > 4$ için $\frac{1}{\sqrt n}$'den kötüdür. Monte Carlo'nun fizikte, finansta ve istatistikte çok boyutlu integraller için tercih edilen yöntem olmasının nedeni budur.
 
 Hata çubuklarını kontrol etmek için testler, her biri 1000 noktalı 2000 çalıştırma yaptı. $\delta = 0.05$ için Hoeffding aralığı $\pi$'yi 1998 çalıştırmada içerdi. Garanti “en az $\%95$”tir. Gerçek kapsama oranı daha yüksektir, çünkü Hoeffding eşitsizliği $[0, 4]$ üzerindeki bütün dağılımlar için geçerlidir ve bu dağılım için sıkı değildir. Bölüm 11, kapsama oranı anma değere yakın, daha kısa aralıklar verir. Bölüm 13 ise varyansın kendisini azaltır.
 
@@ -95,5 +95,5 @@ Hoeffding hata çubuğu $m \le g \le M$ sınırlarını ister. $(0, 1]$ üzerind
 ::: check chk:lln-monte-carlo
 1. $\int_0^1 \sqrt{1 - x^2} \, dx$ integralini bir ortalama olarak yazın ve $n = 10^4$ ile $\delta = 0.05$ için Hoeffding hata çubuğunu verin.
 2. Hoeffding eşitsizliğine göre, @alg:monte-carlo ile $\pi$'yi $0.05$ riskle $\pm 0.001$ doğrulukla kestirmek için kaç nokta gerekir?
-3. Monte Carlo'nun hata çubuğu neden boyuta bağlı değildir, ağ kuralının hatası ise bağlıdır?
+3. Monte Carlo'nun hata çubuğu neden boyuta bağlı değildir, ızgara kuralının hatası ise bağlıdır?
 :::

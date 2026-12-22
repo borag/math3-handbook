@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir olasılık üreten fonksiyon, $\{0, 1, 2, \ldots\}$ içindeki değerleri ister. Bir bekleme süresi ya da bir ölçüm herhangi bir gerçek değeri alabilir. $\mathbb{E}[s^X]$ ifadesinde $s = e^t$ koyun. Elde edilen $\mathbb{E}[e^{tX}]$ her rastgele değişken için anlamlıdır. $X \sim \operatorname{Exp}(\lambda)$ (@def:exponential-law) ve $t < \lambda$ için şu bulunur:
 $$ \mathbb{E}[e^{tX}] = \int_0^\infty e^{tx} \lambda e^{-\lambda x} \, dx = \lambda \int_0^\infty e^{-(\lambda - t) x} \, dx = \frac{\lambda}{\lambda - t} . $$
-Bunu geometrik seri olarak açın: $\frac{\lambda}{\lambda - t} = \sum_{n \ge 0} t^n / \lambda^n$. $t^n / n!$ katsayısının $\mathbb{E}[X^n]$ momenti olduğunu göreceğiz. Böylece kısmi integrasyon yapmadan $\mathbb{E}[X^n] = n! / \lambda^n$ bulunur. $t \ge \lambda$ için integral sonsuzdur.
+Bunu geometrik seri olarak açın: $\frac{\lambda}{\lambda - t} = \sum_{n \ge 0} t^n / \lambda^n$. $t^n / n!$ teriminin katsayısının $\mathbb{E}[X^n]$ momenti olduğunu göreceğiz. Böylece kısmi integrasyon yapmadan $\mathbb{E}[X^n] = n! / \lambda^n$ bulunur. $t \ge \lambda$ için integral sonsuzdur.
 
 ## Tanım
 
@@ -121,7 +121,7 @@ $X$ ve $Y$ bağımsız rastgele değişkenler olsun. O zaman $M_X(t)$ ve $M_Y(t)
 :::
 
 ::: pitfall pit:gf-mgf-infinite (Mgf sonsuz olabilir)
-Her dağılımın 0 yakınında bir mgf'si yoktur. Standart Cauchy dağılımı (@def:cauchy-law) ve $t > 0$ için $e^{tx} / (\pi (1 + x^2))$ integrandı $x \to \infty$ iken $\infty$'a gider, bu yüzden $M_X(t) = \infty$ olur. Aynısı $t < 0$ için de geçerlidir. Burada $D$ aralığı $\{0\}$'dır ve @thm:mgf-moments hiçbir şey söylemez. Bütün momentleri sonlu olan bir dağılımın her $t > 0$ için $M_X(t) = \infty$ olması da mümkündür; bunu @sec:gf-uniqueness gösterir.
+Her dağılımın 0 yakınında bir mgf'si olması gerekmez. Standart Cauchy dağılımı (@def:cauchy-law) ve $t > 0$ için $e^{tx} / (\pi (1 + x^2))$ integrandı $x \to \infty$ iken $\infty$'a gider, bu yüzden $M_X(t) = \infty$ olur. Aynısı $t < 0$ için de geçerlidir. Burada $D$ aralığı $\{0\}$'dır ve @thm:mgf-moments hiçbir şey söylemez. Bütün momentleri sonlu olan bir dağılımın her $t > 0$ için $M_X(t) = \infty$ olması da mümkündür; bunu @sec:gf-uniqueness gösterir.
 :::
 
 ::: check chk:gf-mgf

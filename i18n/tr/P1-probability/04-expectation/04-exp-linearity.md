@@ -77,7 +77,7 @@ ve mutlak değerler olmadan da aynısı geçerlidir.
 ::: example ex:exp-lotus-examples (Fonksiyonların beklenen değerleri)
 1. $[0, 1]$ üzerinde düzgün $X$ için: $\mathbb{E}[X^2] = \int_0^1 x^2 \, dx = \frac13$ olur ve $\mathbb{E}[X^2]$, $\mathbb{E}[X]^2 = \frac14$'e eşit değildir.
 2. Hızı $\lambda$ olan üstel $X$ ve $t < \lambda$ için: $\mathbb{E}[e^{tX}] = \int_0^\infty e^{tx} \lambda e^{-\lambda x} \, dx = \frac{\lambda}{\lambda - t}$. $t \ge \lambda$ için integral ıraksar ve $e^{tX}$ integrallenebilir değildir.
-3. Adil bir madenî parayla ilk turanın geldiği atış $N$ için: $\mathbb{E}[2^{-N}] = \sum_n 2^{-n} 2^{-n} = \frac13$.
+3. Hilesiz bir madenî parayla ilk turanın geldiği atış $N$ için: $\mathbb{E}[2^{-N}] = \sum_n 2^{-n} 2^{-n} = \frac13$.
 :::
 
 Örnek olmayan bir durum: beklenen değer çarpımsal değildir. $X$, her biri $\frac12$ olasılıkla $1$ ya da $-1$ olsun ve $Y = X$ olsun. O zaman $\mathbb{E}[X] \, \mathbb{E}[Y] = 0$ olur, ama $XY = X^2 = 1$ olduğu için $\mathbb{E}[XY] = 1$ bulunur. Bölüm 7, bağımsız değişkenler için $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ eşitliğinin geçerli olduğunu gösterir.
@@ -88,6 +88,6 @@ Genel olarak $\mathbb{E}[g(X)] \ne g(\mathbb{E}[X])$ olur. Düzgün dağılım $
 
 ::: check chk:exp-linearity
 1. İki hilesiz zarın toplamının ortalamasını iki yolla bulun: 36 sonuçtan ve doğrusallıkla.
-2. On hilesiz zar atılıyor. Beklenen altı sayısını bulun.
+2. On hilesiz zar atılıyor. Gelen altıların beklenen sayısını bulun.
 3. $X$, $\{1, 2, 3\}$ üzerinde düzgün olsun. $\mathbb{E}[1/X]$ değerini bulun ve $1/\mathbb{E}[X]$ ile karşılaştırın.
 :::

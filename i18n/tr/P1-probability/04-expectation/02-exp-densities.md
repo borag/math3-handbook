@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir otobüs her 10 dakikada bir geliyor ve siz rastgele bir anda varıyorsunuz. Bekleme süreniz $W$, $[0, 10]$ üzerinde düzgündür; yoğunluğu $[0, 10]$ üzerinde $f_W = \frac{1}{10}$, başka yerde 0'dır. “Ortalama 5 dakika” cevabı doğaldır ama @sec:exp-discrete kısmındaki tarif burada işe yaramaz: her tek değerin olasılığı 0'dır. $[0, 10]$ aralığını $h = 10/n$ uzunluğunda $n$ parçaya bölün ve $W$'yi kendi parçasının sol ucuna yuvarlayın. Yuvarlanmış süre $W_n$ kesiklidir, değerleri $kh$ ve olasılıkları $h/10$'dur, bu yüzden şu bulunur:
+Bir otobüs her 10 dakikada bir geliyor ve siz rastgele bir anda varıyorsunuz. Bekleme süreniz $W$, $[0, 10]$ üzerinde düzgündür; yoğunluğu $[0, 10]$ üzerinde $f_W = \frac{1}{10}$, başka yerde 0'dır. “Ortalama 5 dakika” cevabı doğaldır ama @sec:exp-discrete kısmındaki tarif burada işe yaramaz: her bir değerin olasılığı 0'dır. $[0, 10]$ aralığını $h = 10/n$ uzunluğunda $n$ parçaya bölün ve $W$'yi kendi parçasının sol ucuna yuvarlayın. Yuvarlanmış süre $W_n$ kesiklidir, değerleri $kh$ ve olasılıkları $h/10$'dur, bu yüzden şu bulunur:
 $$ \mathbb{E}[W_n] = \sum_{k=0}^{n-1} k h \cdot \frac{h}{10} \approx \int_0^{10} x \cdot \frac{1}{10} \, dx = 5 . $$
-Toplam bir Riemann toplamıdır (N1, Bölüm 10) ve $n \to \infty$ iken integrale yaklaşır. $p(x)$ ağırlıkları $f(x) \, dx$ olur ve toplam bir integrale dönüşür.
+Toplam bir Riemann toplamıdır (N1, Bölüm 10) ve $n \to \infty$ iken integrale yakınsar. $p(x)$ ağırlıkları $f(x) \, dx$ olur ve toplam bir integrale dönüşür.
 
 ## Tanım
 
@@ -53,13 +53,13 @@ $$ \int_0^b \frac{x}{\pi (1 + x^2)} \, dx = \frac{1}{2\pi} \ln(1 + b^2) \to \inf
 Yani $\int |x| f(x) \, dx = \infty$ ve Cauchy dağılımına sahip bir rastgele değişkenin beklenen değeri yoktur. Yoğunluk $\frac{1}{\pi x^2}$ gibi azalır, bu yüzden $x f(x)$ de $\frac{1}{\pi x}$ gibi azalır ve $\frac1x$ fonksiyonunun integrali ıraksar.
 :::
 
-Simetrik integraller $\int_{-b}^{b} x f(x) \, dx$ her $b$ için 0'dır, ama $\int_{-b}^{2b} x f(x) \, dx$ integralleri $\frac{\ln 2}{\pi}$ değerine yaklaşır (@exr:exp-cauchy-no-mean). Cevap iki ucun sonsuza nasıl gittiğine bağlıdır, bu yüzden hiçbir sayı ortalama adını hak etmez. @fig:exp-cauchy bunun veri için ne demek olduğunu gösteriyor. Cauchy yoğunluğunun kuyrukları ağırdır: 0'dan uzak değerler enderdir ama yeterince ender değildir. Normal örneklerin hareketli ortalaması, 0 ortalamasının yakınında yerleşir. Cauchy örneklerinin hareketli ortalaması ise zıplamayı sürdürür, çünkü tek bir çok büyük örnek onu tekrar tekrar oynatır.
+Simetrik integraller $\int_{-b}^{b} x f(x) \, dx$ her $b$ için 0'dır, ama $\int_{-b}^{2b} x f(x) \, dx$ integralleri $\frac{\ln 2}{\pi}$ değerine yakınsar (@exr:exp-cauchy-no-mean). Cevap iki ucun sonsuza nasıl gittiğine bağlıdır, bu yüzden hiçbir sayı ortalama adını hak etmez. @fig:exp-cauchy bunun veri için ne demek olduğunu gösteriyor. Cauchy yoğunluğunun kuyrukları ağırdır: 0'dan uzak değerler enderdir ama yeterince ender değildir. Normal örneklerin birikimli ortalaması, 0 ortalamasının yakınında yerleşir. Cauchy örneklerinin birikimli ortalaması ise zıplamayı sürdürür, çünkü çok büyük tek bir örnek onu tekrar tekrar oynatır.
 
 ::: figure fig:exp-cauchy {fig=p1-cauchy-no-mean width=1}
-(a) Standart Cauchy yoğunluğu (renkli) ve standart normal yoğunluk (gri). Uzaklarda Cauchy yoğunluğu çok daha büyüktür. (b) Her dağılımdan 10 000 örneğin $\frac1n (X_1 + \cdots + X_n)$ hareketli ortalamaları; $n$ için logaritmik ölçek kullanılmıştır. Normal hareketli ortalama 0'da yerleşir. Cauchy hareketli ortalaması her çok büyük örnekte zıplar.
+(a) Standart Cauchy yoğunluğu (renkli) ve standart normal yoğunluk (gri). Uzaklarda Cauchy yoğunluğu çok daha büyüktür. (b) Her dağılımdan 10 000 örneğin $\frac1n (X_1 + \cdots + X_n)$ birikimli ortalamaları; $n$ için logaritmik ölçek kullanılmıştır. Normal birikimli ortalama 0'da yerleşir. Cauchy birikimli ortalaması her çok büyük örnekte zıplar.
 :::
 
-Aşağıdaki Go fonksiyonu hareketli ortalamaları hesaplar. Bir Cauchy örneği, $[0, 1)$ üzerinde düzgün bir $U$ için $\tan(\pi(U - \frac12))$ ifadesidir; @exr:exp-running-means bunu kontrol etmenizi ister.
+Aşağıdaki Go fonksiyonu birikimli ortalamaları hesaplar. Bir Cauchy örneği, $[0, 1)$ üzerinde düzgün bir $U$ için $\tan(\pi(U - \frac12))$ ifadesidir; @exr:exp-running-means bunu kontrol etmenizi ister.
 
 ```go file=examples/P1/runningmean/runningmean.go region=means
 s := 0.0
@@ -69,7 +69,7 @@ for k := 1; k <= n; k++ {
 }
 ```
 
-Sabit bir tohumla, her dağılımdan bir çalıştırma şu hareketli ortalamaları verir.
+Sabit bir tohumla, her dağılımdan bir çalıştırma şu birikimli ortalamaları verir.
 
 | örnek sayısı $n$ | Cauchy | normal |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ Bunun yerine $F_X(x) = 1 - x^{-1}$ olsaydı yoğunluk $x^{-2}$ olurdu ve $\int_1
 :::
 
 ::: pitfall pit:exp-symmetric-mean (Simetrik olmak, ortalanmış olmak demek değildir)
-Bir yoğunluk $c$ etrafında simetrikse ve $X$'in bir beklenen değeri varsa $\mathbb{E}[X] = c$ olur. “Beklenen değeri var” koşulu önemlidir. Cauchy yoğunluğu 0 etrafında simetriktir ve ortalaması yoktur; örnekleri 0 yakınında ortalamaya dönüşmez. Önce her zaman $\int |x| f_X(x) \, dx < \infty$ koşulunu kontrol edin.
+Bir yoğunluk $c$ etrafında simetrikse ve $X$'in bir beklenen değeri varsa $\mathbb{E}[X] = c$ olur. “Beklenen değeri var” koşulu önemlidir. Cauchy yoğunluğu 0 etrafında simetriktir ve ortalaması yoktur; örneklerinin ortalaması 0 yakınında yerleşmez. Önce her zaman $\int |x| f_X(x) \, dx < \infty$ koşulunu kontrol edin.
 :::
 
 ::: check chk:exp-densities

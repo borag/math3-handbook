@@ -55,7 +55,7 @@ Birçok modelde önce koşullu dağılımı ve $X$'in dağılımını biliriz; o
 3. $X$ ve $Y$ bağımsız olsun (@def:independent-random-variables). O zaman $p_{X,Y}(x, y) = p_X(x) \, p_Y(y)$ olur, dolayısıyla $p_{Y \mid X}(y \mid x) = p_Y(y)$: $X$ hakkındaki haber $Y$'nin dağılımını değiştirmez.
 :::
 
-Bir karşı örnek, tanımın sınırını gösterir. $X$ hilesiz bir zarın sayısı olsun. O zaman $p_{Y \mid X}(\cdot \mid 7)$ anlamsızdır: $\{X = 7\}$ olayının olasılığı 0'dır ve 0'a bölüm tanımsızdır. Kesikli bir $X$ için bunun bir bedeli yoktur, çünkü bu tür değerler hiç oluşmaz. Kısım 2, $X$'in bir yoğunluğu olduğunda sorunun ciddi olduğunu gösterir.
+Örnek olmayan bir durum, tanımın sınırını gösterir. $X$ hilesiz bir zarın sayısı olsun. O zaman $p_{Y \mid X}(\cdot \mid 7)$ anlamsızdır: $\{X = 7\}$ olayının olasılığı 0'dır ve 0'a bölüm tanımsızdır. Kesikli bir $X$ için bunun bir bedeli yoktur, çünkü bu tür değerler hiç oluşmaz. Kısım 2, $X$'in bir yoğunluğu olduğunda sorunun ciddi olduğunu gösterir.
 
 ## Bir değer verildiğinde koşullu beklenen değer
 

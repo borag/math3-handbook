@@ -81,7 +81,7 @@ $p_1 = 1$ durumu basit olduğu için dışarıda bırakıldı: her adamın tek b
 
 ## Simülasyon
 
-Teorem simülasyonla sınanabilir. Süreci çok kez çalıştırır ve sönen çalıştırmaları sayarız. Bir çalıştırma sonsuza kadar sürmez, bu yüzden onu $n$ kuşak sonra ya da kuşak $M$ büyüklüğüne ulaşınca daha erken durdururuz. Büyük bir kuşağın sönmesi olası değildir: $M$ kolun her biri bağımsız olarak söner, yani olasılık $q^M$'dir.
+Teorem simülasyonla test edilebilir. Süreci çok kez çalıştırır ve sönen çalıştırmaları sayarız. Bir çalıştırma sonsuza kadar süremez, bu yüzden onu $n$ kuşak sonra ya da kuşak $M$ büyüklüğüne ulaşınca daha erken durdururuz. Büyük bir kuşağın sönmesi olası değildir: $M$ kolun her biri bağımsız olarak söner, yani olasılık $q^M$'dir.
 
 ::: algorithm alg:branching (Bir dallanma sürecinin tükenme sıklığı)
 1. girdi: $p_0, \ldots, p_m$ döl dağılımı, $n$ kuşak sayısı, $M$ üst sınırı ve $N$ çalıştırma sayısı

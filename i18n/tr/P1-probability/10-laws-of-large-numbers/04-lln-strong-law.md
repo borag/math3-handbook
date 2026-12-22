@@ -36,10 +36,10 @@ $\sum_n \frac{1}{n^2}$ serisi yakınsaktır, dolayısıyla her $\varepsilon > 0$
 ::: lean thm:strong-law-fourth-moment
 :::
 
-Chebyshev eşitsizliği $\frac{\sigma^2}{n\varepsilon^2}$ sınırını verirdi ve $\sum \frac1n$ ıraksar. Dördüncü moment, serinin yakınsamasını sağlayan $\frac1n$ çarpanını kazandırır. @fig:lln-borel-cantelli bir koşu için mekanizmayı gösterir: ortalamanın $\mu \pm \varepsilon$ bandının dışında kaldığı $n$ zamanları sonludur.
+Chebyshev eşitsizliği $\frac{\sigma^2}{n\varepsilon^2}$ sınırını verirdi ve $\sum \frac1n$ ıraksar. Dördüncü moment, serinin yakınsamasını sağlayan $\frac1n$ çarpanını kazandırır. @fig:lln-borel-cantelli bir koşu için mekanizmayı gösterir: ortalamanın $\mu \pm \varepsilon$ bandının dışında kaldığı $n$ zamanlarının sayısı sonludur.
 
 ::: figure fig:lln-borel-cantelli {fig=p1-borel-cantelli-strong width=1}
-Adil bir madenî paranın tek bir koşusu, $n$ logaritmik ölçekte 1'den 10 000'e kadar. (a) Tura oranı ve $\frac12 \pm 0.02$ bandı. Eksenin altındaki vurgulu çizgiler, oranın bandın dışında kaldığı $n$ zamanlarını işaretler. Bunlardan 931 tane vardır ve sonuncusu $n = N = 1511$ anında gelir. (b) Oranın $n$ anında bandın dışında olma olasılığı için iki sınır, logaritmik ölçekte. Chebyshev sınırı $\frac{625}{n}$ (gri) için toplam sonsuzdur. İspattaki $\frac{3K}{\varepsilon^4 n^2}$ sınırı, $K = \frac{1}{16}$ ile (vurgulu) için toplam sonludur. Bu sınır $n = 1083$'ten itibaren 1'in altındadır ve iki sınırın eşit olduğu $n = 1875$'ten sonra birinci sınırın altındadır.
+Hilesiz bir madenî paranın tek bir koşusu, $n$ logaritmik ölçekte 1'den 10 000'e kadar. (a) Tura oranı ve $\frac12 \pm 0.02$ bandı. Eksenin altındaki vurgulu çizgiler, oranın bandın dışında kaldığı $n$ zamanlarını işaretler. Bunlardan 931 tane vardır ve sonuncusu $n = N = 1511$ anında gelir. (b) Oranın $n$ anında bandın dışında olma olasılığı için iki sınır, logaritmik ölçekte. Chebyshev sınırı $\frac{625}{n}$ (gri) için toplam sonsuzdur. İspattaki $\frac{3K}{\varepsilon^4 n^2}$ sınırı için, $K = \frac{1}{16}$ ile (vurgulu), toplam sonludur. Bu sınır $n = 1083$'ten itibaren 1'in altındadır ve iki sınırın eşit olduğu $n = 1875$'ten sonra birinci sınırın altındadır.
 :::
 
 ## Sıklıklar
@@ -62,7 +62,7 @@ Bölüm 1'de olasılık aksiyomlarını, sıklık gibi davranan sayılar için k
 Aynı argüman her denemenin bir fonksiyonuna da uygulanır. $g$ sınırlı olsun ve $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun. O zaman hemen hemen kesin olarak $\frac1n \sum_{i \le n} g(X_i) \to \mathbb{E}[g(X_1)]$ olur. $g = \mathbf{1}_{(-\infty, x]}$ almak, Bölüm 3'teki ampirik dağılım fonksiyonunun her $x$ noktasında dağılım fonksiyonuna yakınsadığını gösterir.
 
 ::: example ex:lln-bits (Rastgele bir sayının basamakları)
-$U$, $[0, 1)$ üzerinde düzgün dağılsın ve $U = 0.B_1 B_2 B_3 \ldots$ biçiminde 2 tabanında yazılsın. $B_1, B_2, \ldots$ bitleri bağımsızdır ve her biri $\frac12$ olasılıkla 1'dir: bu, Bölüm 2'deki yazı tura atma modelidir (@thm:cp-coin-tossing). @cor:lln-frequency gereğince, olasılığı 0 olan bir olayın dışındaki her $U$ için ilk $n$ bit içindeki birlerin oranı $\frac12$'ye yakınsar. Yani $[0, 1)$ içindeki hemen her sayının 2 tabanındaki açılımında, limitte, birler sıfırlar kadar sıktır. Yine de $\frac13 = 0.010101\ldots$ bu özelliğe sahiptir, $\frac14 = 0.01000\ldots$ ise sahip değildir. Borel bu argümanı 1909'da bütün tabanlarda birden kullanarak hemen her sayının normal olduğunu gösterdi (@exr:lln-borel-normal).
+$U$, $[0, 1)$ üzerinde düzgün dağılsın ve $U = 0.B_1 B_2 B_3 \ldots$ biçiminde 2 tabanında yazılsın. $B_1, B_2, \ldots$ bitleri bağımsızdır ve her biri $\frac12$ olasılıkla 1'dir: bu, Bölüm 2'deki yazı tura atma modelidir (@thm:cp-coin-tossing). @cor:lln-frequency gereğince, olasılığı 0 olan bir olayın dışındaki her $U$ için ilk $n$ bit içindeki birlerin oranı $\frac12$'ye yakınsar. Yani $[0, 1)$ içindeki hemen hemen her sayının 2 tabanındaki açılımında, limitte, birler sıfırlar kadar sıktır. Yine de $\frac13 = 0.010101\ldots$ bu özelliğe sahiptir, $\frac14 = 0.01000\ldots$ ise sahip değildir. Borel bu argümanı 1909'da bütün tabanlarda birden kullanarak hemen hemen her sayının normal olduğunu gösterdi (@exr:lln-borel-normal).
 :::
 
 ::: pitfall pit:lln-almost-surely (Hemen hemen kesin, kesin demek değildir)

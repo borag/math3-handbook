@@ -45,7 +45,7 @@ Bir kırmızı ve bir mavi zar atın. @fig:ps-sample-space içindeki 36 sonuç e
 $\Omega = \{1, 2, 3, \ldots\}$ üzerinde $p(n) = c \cdot 4^{-n}$ olsun.
 
 1. $p$'yi bir ağırlık fonksiyonu yapan $c$ sabitini bulun.
-2. Sonucun tek olma olasılığını bulun.
+2. Sonucun tek sayı olma olasılığını bulun.
 3. Sonucun en az 3 olma olasılığını bulun.
 :::
 
@@ -62,7 +62,7 @@ $$ \mathbb{P}(A_1 \cap \cdots \cap A_n) \ge 1 - \sum_{k=1}^{n} \mathbb{P}(A_k^c)
 Bir madenî para her atışta $p \in (0, 1)$ olasılıkla tura gösteriyor ve atışlar bağımsız. Bu yüzden ilk tura $n$'inci atışta $(1 - p)^{n-1} p$ olasılıkla gelir.
 
 1. İlk turanın çift numaralı bir atışta gelme olasılığının $\frac{1 - p}{2 - p}$ olduğunu gösterin.
-2. Bunun adil bir madenî para için $\frac13$ verdiğini ve her $p$ için $\frac12$'den küçük olduğunu kontrol edin. İkinci olguyu sözle açıklayın.
+2. Bunun hilesiz bir madenî para için $\frac13$ verdiğini ve her $p$ için $\frac12$'den küçük olduğunu kontrol edin. İkinci olguyu sözle açıklayın.
 3. İlk turanın 3'e bölünen bir atışta gelme olasılığını bulun.
 :::
 
@@ -106,7 +106,7 @@ Burada `⋃ n, A n` dizinin birleşimidir ve `∑' n` bir serinin toplamıdır. 
 ::: exercise exr:ps-buffon-simulation {level=2 compute=true}
 @sec:ps-uniform-interval içindeki `examples/P1/buffon` Go paketini kullanın ya da @alg:buffon algoritmasıyla kendi programınızı yazın.
 
-1. @sec:ps-uniform-interval içindeki tablodan her $\pi$ kestiriminin hatasını hesaplayın. $n$ 10 kat büyüdüğünde hata 10 kat küçülüyor mu?
+1. @sec:ps-uniform-interval içindeki tablodan her $\pi$ kestiriminin hatasını hesaplayın. $n$ 10 katına çıktığında hata onda birine iniyor mu?
 2. Simülasyonu $\ell = d = 1$ ile $n = 10^6$ iğne ve birkaç tohum değeri için çalıştırın. Kesen iğnelerin oranını $\frac{2}{\pi}$ ile karşılaştırın.
 3. Programı, @pit:ps-uniform-which içindeki gibi $\sin\theta$ değeri $[0, 1]$ aralığında düzgün olacak biçimde değiştirin. Kesen iğnelerin oranının $\frac{\ell}{2d}$ değerine yaklaştığını kontrol edin.
 :::
@@ -142,7 +142,7 @@ $(\Omega, \mathcal{F}, \mathbb{P})$, her $\{\omega\}$ kümesinin bir olay olduğ
 ::: exercise exr:ps-buffon {level=4 source=buffon1777}
 Bu, 1777'den kalma Buffon problemidir. Paralel doğrular birbirinden $d$ uzaklıkta durur ve uzunluğu $\ell \le d$ olan bir iğne, @sec:ps-uniform-interval içindeki modelde rastgele düşer.
 
-1. İğnenin ancak ve ancak $x \le \frac{\ell}{2} \sin\theta$ ise bir doğruyu kestiğini açıklayın. Burada $x$, merkezin en yakın doğruya uzaklığı ve $\theta$, iğnenin doğrularla yaptığı dar açıdır. $\ell \le d$ koşulu, iğnenin olasılığı 0 olan durum dışında en çok bir doğruyu kesmesini neden sağlar?
+1. İğnenin ancak ve ancak $x \le \frac{\ell}{2} \sin\theta$ ise bir doğruyu neden kestiğini açıklayın. Burada $x$, merkezin en yakın doğruya uzaklığı ve $\theta$, iğnenin doğrularla yaptığı dar açıdır. $\ell \le d$ koşulu, iğnenin olasılığı 0 olan durum dışında en çok bir doğruyu kesmesini neden sağlar?
 2. Kesme olasılığının $\frac{2\ell}{\pi d}$ olduğunu ispatlayın.
 3. $n$ atışta $h$ kez kesme oluyor. $h$ değerinin $\pi$ için nasıl bir kestirim verdiğini ve $h = 0$ olduğunda neyin ters gittiğini açıklayın.
 4. Şimdi $\ell > d$ olsun. Kesme olasılığını bulun. Cevabınızın $\ell / d \to \infty$ iken 1'e yakınsadığını kontrol edin.

@@ -10,7 +10,7 @@ Varyans en az 0'dır, bu yüzden $\mathbb{E}[X^2] \ge \mathbb{E}[X]^2$ olur (@pr
 
 ## Destek doğruları
 
-Açık bir aralıkta dışbükey olan bir fonksiyonun, grafiğinin her noktasından geçen ve grafiğin altında kalan bir doğrusu vardır. Türevlenebilir bir fonksiyon için bunu teğet doğru sağlar (@prop:convex-second-derivative). $|x|$ fonksiyonunun 0'da teğeti yoktur, ama $-1 \le c \le 1$ olan her $cx$ doğrusu grafiğin altında kalır ve grafiğe 0'da değer. Kirişlerin eğimlerini, yani $s(x, y) = \frac{\varphi(y) - \varphi(x)}{y - x}$ ifadesini kullanırız, tıpkı @lem:mvt-three-chords lemmasındaki gibi.
+Bir fonksiyon açık bir aralıkta dışbükeyse, grafiğinin her noktası için o noktadan geçen ve grafiğin altında kalan bir doğru vardır. Türevlenebilir bir fonksiyon için bunu teğet doğru sağlar (@prop:convex-second-derivative). $|x|$ fonksiyonunun 0'da teğeti yoktur, ama $-1 \le c \le 1$ olan her $cx$ doğrusu grafiğin altında kalır ve grafiğe 0'da değer. Kirişlerin eğimlerini, yani $s(x, y) = \frac{\varphi(y) - \varphi(x)}{y - x}$ ifadesini kullanırız, tıpkı @lem:mvt-three-chords lemmasındaki gibi.
 
 ::: lemma lem:exp-supporting-line (Destek doğrusu)
 $\varphi$, açık bir $I$ aralığında dışbükey olsun (@def:convex-function) ve $m \in I$ olsun. Şu eşitsizliği sağlayan bir $c$ sayısı vardır:

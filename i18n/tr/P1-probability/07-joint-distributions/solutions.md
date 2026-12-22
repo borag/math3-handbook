@@ -110,10 +110,10 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
 
 ::: solution exr:jd-bertrand-sim
 1. $(2026, 7)$ tohumuyla paketin testi, @sec:jd-change-of-variables kısmındaki tabloyu yazdırır.
-2. Bir model fonksiyonu, orta nokta modelindeki gibi reddetme yöntemiyle dairede bir nokta ve $[0, \pi)$ üzerinde düzgün bir $\varphi$ açısı çeker. Kirişin merkeze uzaklığı $|x \sin \varphi - y \cos \varphi|$'dir. $10^6$ kiriş ve $(2026, 11)$ tohumuyla uzun kirişlerin sıklığı $0.6081$'dir.
+2. Bir model fonksiyonu, orta nokta modelindeki gibi reddetme yöntemiyle diskte bir nokta ve $[0, \pi)$ üzerinde düzgün bir $\varphi$ açısı çeker. Kirişin merkeze uzaklığı $|x \sin \varphi - y \cos \varphi|$'dir. $10^6$ kiriş ve $(2026, 11)$ tohumuyla uzun kirişlerin sıklığı $0.6081$'dir.
 3. Kiriş, $R |\sin \Phi| < \frac12$ olduğunda uzundur. $R \le \frac12$ için bu her zaman sağlanır. $R = r > \frac12$ için olasılığı $\frac{2}{\pi} \arcsin \frac{1}{2r}$'dir. $R$'nin yoğunluğu $2r$ ile ve kısmi integrasyonla şu bulunur:
 $$ \frac14 + \int_{1/2}^1 2r \cdot \frac{2}{\pi} \arcsin \frac{1}{2r} \, dr = \frac13 + \frac{\sqrt3}{2\pi} \approx 0.6090 . $$
-Simülasyon bu değerin her biri $0.0005$ olan 2 standart sapma içindedir. Her yeni model yeni bir cevap verir.
+Simülasyon bu değere en çok 2 standart sapma uzaklıktadır; bir standart sapma $0.0005$'tir. Her yeni model yeni bir cevap verir.
 :::
 
 ::: hint exr:jd-convolution-general

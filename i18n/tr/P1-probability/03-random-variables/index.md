@@ -14,9 +14,9 @@ Bir madenî paranın üç kez atılması ve tura sayısı $X$. Soldaki her sonu�
 
 Sonuçlardan sayılara giden bir fonksiyon rastgele değişkendir ve bu bölümden itibaren olasılığın ana nesnesidir. “$X$'in en az 2 olma şansı nedir?” sorusu, bir sonuçlar kümesi hakkında bir soruya dönüşür: $X(\omega) \ge 2$ olan $\omega$ kümesi. @fig:rv-map içinde bu küme boyalıdır. Bu küme $[2, \infty)$ kümesinin $X$ altındaki ters görüntüsüdür ve olasılığı $\frac48 = \frac12$'dir.
 
-Sonlu bir modelde sonuçların her kümesi bir olaydır, bu yüzden bu her zaman işler. Bölüm 1'deki sonsuz sonuçlu modellerde her küme bir olay değildir. Bu nedenle bir rastgele değişken, ters görüntüleri olay olan bir fonksiyon olmalıdır. Bu koşul ölçülebilirliktir ve @sec:rv-random-variables onu özenle açıklar. Bundan sonra sonuçlar arka plana geçer. $\mathbb{P}(X \in B)$ sayıları doğru üzerinde bir olasılık oluşturur. Bu olasılık $X$'in dağılımıdır ve tek değişkenli tek bir fonksiyon olan $F_X(x) = \mathbb{P}(X \le x)$ hepsini içinde tutar.
+Sonlu bir modelde sonuçların her kümesi bir olaydır, bu yüzden bu her zaman işler. Bölüm 1'deki sonsuz sonuçlu modellerde her kümenin bir olay olduğu doğru değildir. Bu nedenle bir rastgele değişken, ters görüntüleri olay olan bir fonksiyon olmalıdır. Bu koşul ölçülebilirliktir ve @sec:rv-random-variables onu özenle açıklar. Bundan sonra sonuçlar arka plana geçer. $\mathbb{P}(X \in B)$ sayıları doğru üzerinde bir olasılık oluşturur. Bu olasılık $X$'in dağılımıdır ve tek değişkenli tek bir fonksiyon olan $F_X(x) = \mathbb{P}(X \le x)$ hepsini içinde tutar.
 
-Bu dersin rastgele değişkenlerinin çoğu ya bir olasılıklar listesiyle anlatılan kesiklidir ya da bir integralle anlatılan bir yoğunluğa sahiptir. Sonda kantil fonksiyonu, düzgün dağılmış tek bir sayıyı istenen dağılıma sahip bir rastgele değişkene çevirir ve kısa bir Go programı bunu sınar.
+Bu dersin rastgele değişkenlerinin çoğu ya kesiklidir ve bir olasılık listesiyle anlatılır ya da bir yoğunluğa sahiptir ve bir integralle anlatılır. Sonda kantil fonksiyonu, düzgün dağılmış tek bir sayıyı istenen dağılıma sahip bir rastgele değişkene çevirir ve kısa bir Go programı bunu test eder.
 
 ## Hedefler
 

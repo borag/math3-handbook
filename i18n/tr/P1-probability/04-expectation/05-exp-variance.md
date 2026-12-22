@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Oynaması hiçbir şeye mal olmayan iki oyun düşünün. Birincisinde adil bir madenî para, 1 avro mu kazanacağınızı yoksa 1 avro mu kaybedeceğinizi belirler. İkincisinde para, 1000 avro mu kazanacağınızı yoksa 1000 avro mu kaybedeceğinizi belirler. İki oyunda da ortalama kazanç 0'dır ama az kişi bu iki oyunu eşit çekici bulur. Ortalama, değerlerin nerede dengelendiğini söyler. Değerlerin bu noktanın çevresinde ne kadar yayıldığı hakkında bir şey söylemez. Bu kısım yayılmayı ölçer.
+Oynaması hiçbir şeye mal olmayan iki oyun düşünün. Birincisinde hilesiz bir madenî para, 1 avro mu kazanacağınızı yoksa 1 avro mu kaybedeceğinizi belirler. İkincisinde para, 1000 avro mu kazanacağınızı yoksa 1000 avro mu kaybedeceğinizi belirler. İki oyunda da ortalama kazanç 0'dır ama az kişi bu iki oyunu eşit çekici bulur. Ortalama, değerlerin nerede dengelendiğini söyler. Değerlerin bu noktanın çevresinde ne kadar yayıldığı hakkında bir şey söylemez. Bu kısım yayılmayı ölçer.
 
 ## Tanım
 
@@ -21,7 +21,7 @@ $X$'in **standart sapma**sı (standard deviation) ise $\sigma = \sqrt{\operatorn
 ::: lean def:variance
 :::
 
-Tanım $\mu$'ya ihtiyaç duyar, bu yüzden $X$ integrallenebilir olmalıdır. Bu, her $x$ için $|x| \le \frac12 (1 + x^2)$ olduğundan $\mathbb{E}[X^2] < \infty$ koşulundan çıkar. O zaman $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$, doğrusallık nedeniyle integrallenebilirdir. Varyans bir karenin ortalaması olduğu için en az 0'dır. Birimi, $X$'in biriminin karesidir: metre cinsinden bir uzunluk için varyans metrekare cinsindendir. Standart sapmanın birimi $X$'in birimidir ve $X - \mu$ sapmasının tipik büyüklüğüdür.
+Tanım $\mu$'ya ihtiyaç duyar, bu yüzden $X$ integrallenebilir olmalıdır. Bu, her $x$ için $|x| \le \frac12 (1 + x^2)$ olduğundan $\mathbb{E}[X^2] < \infty$ koşulundan çıkar. O zaman $(X - \mu)^2 = X^2 - 2\mu X + \mu^2$, doğrusallık nedeniyle integrallenebilirdir. Varyans bir karenin ortalaması olduğu için en az 0'dır. Birimi, $X$'in biriminin karesidir: metre cinsinden bir uzunluk için varyans metrekare cinsindendir. Standart sapma, $X$ ile aynı birimdedir ve $X - \mu$ sapmasının tipik büyüklüğüdür.
 
 ::: proposition prop:variance-formula (Varyans için kurallar)
 $\mathbb{E}[X^2] < \infty$ olsun ve $a, b \in \mathbb{R}$ olsun. O zaman şu eşitlikler geçerlidir:
@@ -43,7 +43,7 @@ $b$ kadar bir kaydırma bütün değerleri taşır ve yayılmayı değiştirmez.
 ## Örnekler
 
 ::: example ex:exp-variance-examples (Varyanslar)
-1. $\mathbb{P}(A) = p$ olan bir gösterge $\mathbf{1}_A$: $\mathbf{1}_A^2 = \mathbf{1}_A$, bu yüzden $\operatorname{Var}(\mathbf{1}_A) = p - p^2 = p(1 - p)$. Adil bir madenî para $\frac14$ verir, bu en büyük değerdir.
+1. $\mathbb{P}(A) = p$ olan bir gösterge $\mathbf{1}_A$: $\mathbf{1}_A^2 = \mathbf{1}_A$, bu yüzden $\operatorname{Var}(\mathbf{1}_A) = p - p^2 = p(1 - p)$. Hilesiz bir madenî para $\frac14$ verir, bu en büyük değerdir.
 2. Hilesiz bir zar: $\mathbb{E}[X^2] = \frac{91}{6}$ ve $\mathbb{E}[X] = \frac72$, bu yüzden $\operatorname{Var}(X) = \frac{91}{6} - \frac{49}{4} = \frac{35}{12}$ ve $\sigma \approx 1.71$.
 3. $[a, b]$ üzerinde düzgün: önce $[0, 1]$ için $\operatorname{Var}(U) = \frac13 - \frac14 = \frac{1}{12}$. Sonra $X = a + (b - a) U$, $[a, b]$ üzerinde düzgündür ve $\operatorname{Var}(X) = \frac{(b - a)^2}{12}$.
 4. $\lambda$ hızıyla üstel: iki kez kısmi integrasyonla $\mathbb{E}[X^2] = \int_0^\infty x^2 \lambda e^{-\lambda x} \, dx = \frac{2}{\lambda^2}$ bulunur, bu yüzden $\operatorname{Var}(X) = \frac{2}{\lambda^2} - \frac{1}{\lambda^2} = \frac{1}{\lambda^2}$. Standart sapma, ortalama $\frac{1}{\lambda}$'ya eşittir.

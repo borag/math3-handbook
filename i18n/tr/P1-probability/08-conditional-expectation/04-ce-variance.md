@@ -57,7 +57,7 @@ $$ \operatorname{Var}(Y) = \mathbb{E}[v(X)] + \mathbb{E}[g(X)^2] - \mathbb{E}[g(
 
 İki terimin istatistikte adları vardır. $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ grupların içindeki varyanstır, $\operatorname{Var}(\mathbb{E}[Y \mid X])$ ise gruplar arasındaki varyanstır.
 
-İki terim de negatif değildir, bu yüzden teorem iki eşitsizlik verir. Birincisi, $\operatorname{Var}(\mathbb{E}[Y \mid X]) \le \operatorname{Var}(Y)$: koşullu ortalamalar $Y$'den daha az yayılır. Eşitlik, ancak ve ancak $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$ olduğunda, yani $Y$ olasılık 1 ile $X$'in bir fonksiyonu olduğunda geçerlidir (@exr:ce-variance-zero). İkincisi, $\mathbb{E}[\operatorname{Var}(Y \mid X)] \le \operatorname{Var}(Y)$: ortalamada $X$'i bilmek $Y$'yi daha az belirsiz yapar.
+İki terim de negatif değildir, bu yüzden teorem iki eşitsizlik verir. Birincisi, $\operatorname{Var}(\mathbb{E}[Y \mid X]) \le \operatorname{Var}(Y)$: koşullu ortalamalar $Y$'den daha az yayılır. Eşitlik, ancak ve ancak $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$ olduğunda, yani $Y$ 1 olasılıkla $X$'in bir fonksiyonu olduğunda geçerlidir (@exr:ce-variance-zero). İkincisi, $\mathbb{E}[\operatorname{Var}(Y \mid X)] \le \operatorname{Var}(Y)$: ortalamada $X$'i bilmek $Y$'yi daha az belirsiz yapar.
 
 ## Çözümlü bir örnek: zar ve madenî paralar
 
@@ -66,7 +66,7 @@ $$ \operatorname{Var}(H) = \mathbb{E}\Big[\frac{N}{4}\Big] + \operatorname{Var}\
 İçerideki parça $\frac78$ madenî paraların gürültüsüdür, aradaki parça $\frac{35}{48}$ ise zardan gelir.
 
 ::: pitfall pit:ce-variance-each-value (Ortalamada daha az yayılım, her değer için değil)
-Teorem, $\operatorname{Var}(Y \mid X = x)$ değerinin $x$ üzerinden ortalamada $\operatorname{Var}(Y)$'yi aşmadığını söyler, her $x$ için değil. $X = 1$ olasılık 0.9 ile olsun ve o zaman $Y = 0$ olsun. $X = 0$ olasılık 0.1 ile olsun ve o zaman $Y = \pm 10$ olsun, her biri $\frac12$ olasılıkla. O zaman $\operatorname{Var}(Y) = 10$ olur ama $\operatorname{Var}(Y \mid X = 0) = 100$'dür. Nadir bir olayın haberi sizi daha az emin yapabilir. Ayrıca formülde $\operatorname{Var}(\mathbb{E}[Y \mid X])$, yani koşullu ortalamanın varyansı vardır; formül iki kez $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ içermez.
+Teorem, $\operatorname{Var}(Y \mid X = x)$ değerinin $x$ üzerinden ortalamada $\operatorname{Var}(Y)$'yi aşmadığını söyler, her $x$ için değil. $X = 1$ olasılık 0.9 ile olsun ve o zaman $Y = 0$ olsun. $X = 0$ olasılık 0.1 ile olsun ve o zaman $Y = \pm 10$ olsun, her biri $\frac12$ olasılıkla. O zaman $\operatorname{Var}(Y) = 10$ olur ama $\operatorname{Var}(Y \mid X = 0) = 100$'dür. Seyrek bir olayın haberi sizi daha az emin yapabilir. Ayrıca formülde $\operatorname{Var}(\mathbb{E}[Y \mid X])$, yani koşullu ortalamanın varyansı vardır; formül iki kez $\mathbb{E}[\operatorname{Var}(Y \mid X)]$ içermez.
 :::
 
 ::: check chk:ce-variance

@@ -79,17 +79,17 @@ $\operatorname{Bin}(n, 2/n)$ binom dağılımları $\operatorname{Poisson}(2)$ d
 ::: example ex:dl-typos (Örnek: bir sayfadaki hatalar)
 2000 karakterlik sayfada hata sayısı $X$, $\operatorname{Bin}(2000, 0.001)$ dağılımına sahiptir ve $\operatorname{Poisson}(2)$ iyi bir yaklaşımdır. $k = 0, 1, 2, 3, 4, 5$ için Poisson olasılıkları şunlardır:
 $$ 0.1353, \quad 0.2707, \quad 0.2707, \quad 0.1804, \quad 0.0902, \quad 0.0361 . $$
-Yani bir sayfada hiç hata olmama olasılığı yaklaşık $e^{-2} \approx 0.135$'tir ve tam binom değeri $0.999^{2000} \approx 0.1352$'dir. Sayfada en çok 2 hata olma olasılığı $e^{-2}(1 + 2 + 2) \approx 0.677$, en az bir hata olma olasılığı ise $1 - e^{-2} \approx 0.865$'tir.
+Yani bir sayfada hiç hata olmama olasılığı yaklaşık $e^{-2} \approx 0.135$'tir ve kesin binom değeri $0.999^{2000} \approx 0.1352$'dir. Sayfada en çok 2 hata olma olasılığı $e^{-2}(1 + 2 + 2) \approx 0.677$, en az bir hata olma olasılığı ise $1 - e^{-2} \approx 0.865$'tir.
 :::
 
-Bu örnekte karakterlerin tam sayısına ya da bir hatanın tam şansına ihtiyacımız olmadı. Çok sayıda karakteri ve ortalama 2 hatası olan her sayfa neredeyse aynı dağılımı verir. Poisson dağılımının, yalnızca ortalamayı bildiğimizde de verilere uymasının nedeni budur.
+Bu örnekte karakter sayısının ya da hata şansının kesin değerine ihtiyacımız olmadı. Çok sayıda karakteri ve ortalama 2 hatası olan her sayfa neredeyse aynı dağılımı verir. Poisson dağılımının, yalnızca ortalamayı bildiğimizde de verilere uymasının nedeni budur.
 
 ::: pitfall pit:dl-poisson-clusters (Gruplar hâlinde gelen seyrek olaylar)
 Limit, her biri küçük bir şansa sahip bağımsız denemeler ister. Trafik kazalarındaki yaralanmalar bunu sağlamaz: tek bir kaza aynı anda birçok kişiyi yaralayabilir. Bir yolda bir ayda olan kaza sayısı Poisson'a yakın olabilir ama yaralı sayısı daha geniş yayılır. Örneklem varyansının örneklem ortalamasının çok üstünde olması, bu tür grupların işaretidir.
 :::
 
 ::: check chk:dl-poisson
-1. Bir yardım masası dakikada ortalama 3 çağrı alıyor ve bir dakikadaki çağrı sayısı $\operatorname{Poisson}(3)$ dağılımına sahip. Bir dakikada hiç çağrı olmama olasılığını ve en az 2 çağrı olma olasılığını bulun.
+1. Bir yardım hattı dakikada ortalama 3 çağrı alıyor ve bir dakikadaki çağrı sayısı $\operatorname{Poisson}(3)$ dağılımına sahip. Bir dakikada hiç çağrı olmama olasılığını ve en az 2 çağrı olma olasılığını bulun.
 2. $X \sim \operatorname{Poisson}(\lambda)$ ve $\mathbb{P}(X = 1) = \mathbb{P}(X = 2)$ olsun. $\lambda$ ve $\operatorname{Var}(X)$ değerlerini bulun.
 3. $X \sim \operatorname{Bin}(1000, 0.003)$ için $\mathbb{P}(X \le 1)$ değerini Poisson dağılımıyla yaklaşık olarak hesaplayın.
 :::

@@ -64,7 +64,7 @@ $X_n \to X$ hemen hemen kesin ise $X_n \xrightarrow{\mathbb{P}} X$ olur.
 :::
 
 ::: proof
-$\varepsilon > 0$ sabit olsun ve $A_N = \bigcup_{n \ge N} \{|X_n - X| > \varepsilon\}$ olsun. Bu, $N$ anından sonraki bir hatanın $\varepsilon$'dan büyük olduğu olaydır. $A_N$ olayları azalır. $\omega$ her $A_N$ içindeyse sonsuz çoklukta $n$ için $|X_n(\omega) - X(\omega)| > \varepsilon$ olur ve $X_n(\omega) \not\to X(\omega)$ olur. Yani $\bigcap_N A_N \subseteq \{X_n \not\to X\}$ olur; bu olayın olasılığı 0'dır. Olasılığın yukarıdan sürekliliğine göre (@thm:continuity-of-probability), $\mathbb{P}(A_N) \to \mathbb{P}(\bigcap_N A_N) = 0$ olur. $\{|X_N - X| > \varepsilon\} \subseteq A_N$ olduğundan $\mathbb{P}(|X_N - X| > \varepsilon) \to 0$ da olur.
+$\varepsilon > 0$ sabit olsun ve $A_N = \bigcup_{n \ge N} \{|X_n - X| > \varepsilon\}$ olsun. Bu, $N$ anından sonraki en az bir hatanın $\varepsilon$'dan büyük olduğu olaydır. $A_N$ olayları azalır. $\omega$ her $A_N$ içindeyse sonsuz çoklukta $n$ için $|X_n(\omega) - X(\omega)| > \varepsilon$ olur ve $X_n(\omega) \not\to X(\omega)$ olur. Yani $\bigcap_N A_N \subseteq \{X_n \not\to X\}$ olur; bu olayın olasılığı 0'dır. Olasılığın yukarıdan sürekliliğine göre (@thm:continuity-of-probability), $\mathbb{P}(A_N) \to \mathbb{P}(\bigcap_N A_N) = 0$ olur. $\{|X_N - X| > \varepsilon\} \subseteq A_N$ olduğundan $\mathbb{P}(|X_N - X| > \varepsilon) \to 0$ da olur.
 :::
 
 ::: lean prop:as-implies-probability
@@ -85,7 +85,7 @@ $$ F(x - \varepsilon) \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varep
 ::: lean prop:lln-probability-implies-distribution
 :::
 
-Karşıtlar yanlıştır. @fig:lln-modes gerektirmeleri ve geri dönüşü engelleyen örnekleri gösteriyor.
+Karşıtları doğru değildir. @fig:lln-modes gerektirmeleri ve geri dönüşü engelleyen örnekleri gösteriyor.
 
 ::: figure fig:lln-modes {fig=p1-modes-of-convergence width=0.9}
 Üç tür yakınsama. Düz ok bir gerektirmedir. Çarpı konmuş ok, geçerli olmayan bir gerektirmedir ve yanında bunu gösteren örnek vardır. Kesikli ok, etiketindeki ek koşul altında geçerlidir ve bunu @lem:lln-fast-convergence ispatlar.

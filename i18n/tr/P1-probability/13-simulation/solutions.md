@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:sim-inverse
 1. $[0, 1]$ üzerinde $F(x) = x^3$ olduğundan $F^{-1}(u) = u^{1/3}$ ve $0.125^{1/3} = 0.5$.
 2. $F^{-1}(u) = u^{1/n}$ olduğundan $X = U^{1/n}$, maksimumun dağılımına sahiptir.
-3. Zarın dağılım fonksiyonu $0 \le x \le 6$ için $F(x) = \lfloor x \rfloor / 6$'dır. Böylece $F^{-1}(u) = \min\{k : k/6 \ge u\} = \lceil 6u \rceil$. $\frac16$'nın katı olmayan $u$ için $\lceil 6u \rceil = \lfloor 6u \rfloor + 1$ olur. Bu katların olasılığı 0'dır, bu yüzden olasılık 1 ile $X = F^{-1}(U)$ olur. `Float64`'ün verebildiği $U = 0$ için program 1 verir, bu da zarın bir değeridir.
+3. Zarın dağılım fonksiyonu $0 \le x \le 6$ için $F(x) = \lfloor x \rfloor / 6$'dır. Böylece $F^{-1}(u) = \min\{k : k/6 \ge u\} = \lceil 6u \rceil$. $\frac16$'nın katı olmayan $u$ için $\lceil 6u \rceil = \lfloor 6u \rfloor + 1$ olur. Bu katların olasılığı 0'dır, bu yüzden 1 olasılıkla $X = F^{-1}(U)$ olur. `Float64`'ün verebildiği $U = 0$ için program 1 verir, bu da zarın bir değeridir.
 :::
 
 ::: answer chk:sim-discrete
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:sim-monte-carlo
 1. Standart hata $2 / \sqrt{10^4} = 0.02$'dir ve aralık $3.2 \pm 1.96 \cdot 0.02 = [3.161, 3.239]$'dur. $0.01$'lik bir yarı genişlik için $n = (1.96 \cdot 2 / 0.01)^2 = 392^2 = 153664$ örnek gerekir.
-2. Çift ortalaması $A = \frac12 (\sqrt U + \sqrt{1 - U})$'dur. $\sqrt u$ fonksiyonu artandır, bu yüzden @prop:sim-antithetic gereğince $\rho \le 0$ ve $\operatorname{Var}(A) \le \frac{\sigma^2}{2}$ olur. Bu, iki bağımsız örnekteki varyanstır. Sayılarla, $\sigma^2 = \frac12 - \frac49 = \frac1{18}$ ve $\operatorname{Cov}(\sqrt U, \sqrt{1 - U}) = \frac\pi8 - \frac49 \approx -0.0517$, yani $\rho \approx -0.93$. Antitetik çift, iki bağımsız örnekten yaklaşık 14 kat daha iyidir.
+2. Çift ortalaması $A = \frac12 (\sqrt U + \sqrt{1 - U})$'dur. $\sqrt u$ fonksiyonu artandır, bu yüzden @prop:sim-antithetic gereğince $\rho \le 0$ ve $\operatorname{Var}(A) \le \frac{\sigma^2}{2}$ olur. Bu üst sınır, iki bağımsız örnekteki varyanstır. Sayılarla, $\sigma^2 = \frac12 - \frac49 = \frac1{18}$ ve $\operatorname{Cov}(\sqrt U, \sqrt{1 - U}) = \frac\pi8 - \frac49 \approx -0.0517$, yani $\rho \approx -0.93$. Antitetik çiftin varyansı, iki bağımsız örneğinkinin yaklaşık 14'te biridir.
 3. Yine $\%98$. $1 - u$ kontrolü $u$'nun afin bir fonksiyonudur, bu yüzden $e^U$ ile korelasyonu aynı büyüklükte ve ters işaretlidir. @eq:sim-control içindeki $v(b^*) = \sigma^2 (1 - \rho^2)$ yalnızca $\rho^2$'ye bağlıdır. En iyi $b^*$ işaret değiştirir.
 :::
 
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:sim-testing
-1. $E_i = 100$ ve $X^2 = (100 + 100 + 0 + 25 + 25 + 0) / 100 = 2.5$. $k - 1 = 5$ serbestlik derecesinde $\%95$ noktası $11.07$'dir, bu yüzden test adil zarı reddetmez.
+1. $E_i = 100$ ve $X^2 = (100 + 100 + 0 + 25 + 25 + 0) / 100 = 2.5$. $k - 1 = 5$ serbestlik derecesinde $\%95$ noktası $11.07$'dir, bu yüzden test hilesiz zarı reddetmez.
 2. $D_{400} > 1.36 / \sqrt{400} = 0.068$.
 3. Noktalar $x_{(k)} \approx 3 + 2 z_k$ koşulunu sağlar, burada $z_k$ normal kantillerdir. Böylece örnek, ortalaması 3 ve standart sapması 2 olan $3 + 2Z$ değişkeninden, yani $\mathcal N(3, 4)$ dağılımından alınmış bir örneğe benzer.
 :::
@@ -74,7 +74,7 @@ $a = 3$ ile durumlar $1, 3, 2, 6, 4, 5, 1$'dir, yani periyot 6'dır. $a = 2$ ile
 :::
 
 ::: solution exr:sim-sample-size
-Yarı genişlik $1.96 \sqrt{p(1 - p)/n}$'dir. $p = 0.3$ ve $0.005$ yarı genişliği için $n = 1.96^2 \cdot 0.21 / 0.005^2 \approx 32270$. $p(1 - p) \le \frac14$ olduğundan $n = 1.96^2 \cdot 0.25 / 0.005^2 = 38416$ her $p$ için yeter. Genişliği yarıya indirmek dört kat fazla örnek ister.
+Yarı genişlik $1.96 \sqrt{p(1 - p)/n}$'dir. $p = 0.3$ ve $0.005$ yarı genişliği için $n = 1.96^2 \cdot 0.21 / 0.005^2 \approx 32270$. $p(1 - p) \le \frac14$ olduğundan $n = 1.96^2 \cdot 0.25 / 0.005^2 = 38416$ her $p$ için yeter. Genişliği yarıya indirmek örnek sayısının dört katına çıkmasını gerektirir.
 :::
 
 ::: solution exr:sim-chi-squared-hand
@@ -95,17 +95,17 @@ Tablo $\mathrm{Prob} = \left(1, \frac23, \frac13, \frac13\right)$ ve $\mathrm{Al
 :::
 
 ::: solution exr:sim-integral-transform
-Önce $0 < u < 1$ ve $y = F^{-1}(u)$ olsun. $F(y) = u$ olduğunu gösteririz. $x = y$ ile değiştirme kuralına göre $u \le F(y)$. Her $x < y$ için, yine değişme kuralına göre $F(x) < u$. $F$ sürekli olduğundan $F(y) = \lim_{x \uparrow y} F(x) \le u$. Yani $F(y) = u$.
+Önce $0 < u < 1$ ve $y = F^{-1}(u)$ olsun. $F(y) = u$ olduğunu gösteririz. $x = y$ ile değiştirme kuralına göre $u \le F(y)$. Her $x < y$ için, yine değiştirme kuralına göre $F(x) < u$. $F$ sürekli olduğundan $F(y) = \lim_{x \uparrow y} F(x) \le u$. Yani $F(y) = u$.
 
-Şimdi değişme kuralı $\{F(X) \ge u\} = \{X \ge y\}$ verir. Böylece şu eşitlik vardır:
+Şimdi değiştirme kuralı $\{F(X) \ge u\} = \{X \ge y\}$ verir. Böylece şu eşitlik vardır:
 $$ \mathbb{P}(F(X) \ge u) = 1 - \mathbb{P}(X < y) = 1 - F(y) = 1 - u , $$
 burada $F$'nin $y$'de sıçraması olmadığından $\mathbb{P}(X < y) = \mathbb{P}(X \le y) = F(y)$'dir. Yani her $u \in (0, 1)$ için $\mathbb{P}(F(X) < u) = u$. $\{F(X) < u + \frac1n\}$ olayları $\{F(X) \le u\}$'ya azalarak yaklaşır, bu yüzden olasılığın sürekliliğine (@thm:continuity-of-probability) göre $\mathbb{P}(F(X) \le u) = \lim_n (u + \frac1n) = u$. 1'e yakın $u$ için 1'in altındaki sayılardan limit alın; $F(X) \in [0, 1]$ ve aynı formülle $\mathbb{P}(F(X) = 0) = \mathbb{P}(F(X) = 1) = 0$. Bu, $(0, 1)$ üzerindeki düzgün dağılımın dağılım fonksiyonudur.
 :::
 
 ::: solution exr:sim-antithetic-square
 1. $\operatorname{Var}(U^2) = \frac15 - \frac19 = \frac4{45}$, bu yüzden $2n$ örneğin sade ortalamasının varyansı $\frac{4}{45 \cdot 2n} = \frac{2}{45 n}$'dir.
-2. Çift ortalaması $A = \frac12 \big(U^2 + (1 - U)^2\big) = U^2 - U + \frac12$'dir. Böylece $\operatorname{Var}(A) = \mathbb{E}[(U^2 - U)^2] - \left(\frac13 - \frac12\right)^2 = \frac1{30} - \frac1{36} = \frac1{180}$. $n$ çiftle varyans $\frac1{180 n}$'dir, yani $\frac{2}{45 n} = \frac{8}{180 n}$'den sekiz kat küçüktür.
-3. $h(u) = (u - \frac12)^2$ için $h(1 - U) = h(U)$'dur, bu yüzden $\rho = 1$ ve $\operatorname{Var}(A) = \sigma^2 = \frac1{80} - \frac1{144} = \frac1{180}$. İki bağımsız örnek $\frac{\sigma^2}{2} = \frac1{360}$ verir, yani antitetik çiftler iki kat daha kötüdür. Fonksiyon monoton değildir ve @prop:sim-antithetic uygulanmaz.
+2. Çift ortalaması $A = \frac12 \big(U^2 + (1 - U)^2\big) = U^2 - U + \frac12$'dir. Böylece $\operatorname{Var}(A) = \mathbb{E}[(U^2 - U)^2] - \left(\frac13 - \frac12\right)^2 = \frac1{30} - \frac1{36} = \frac1{180}$. $n$ çiftle varyans $\frac1{180 n}$'dir, yani $\frac{2}{45 n} = \frac{8}{180 n}$'nin sekizde biridir.
+3. $h(u) = (u - \frac12)^2$ için $h(1 - U) = h(U)$'dur, bu yüzden $\rho = 1$ ve $\operatorname{Var}(A) = \sigma^2 = \frac1{80} - \frac1{144} = \frac1{180}$. İki bağımsız örnek $\frac{\sigma^2}{2} = \frac1{360}$ verir, yani antitetik çiftlerin varyansı bunun iki katıdır. Fonksiyon monoton değildir ve @prop:sim-antithetic uygulanmaz.
 :::
 
 ::: solution exr:sim-metropolis-hand
@@ -115,13 +115,13 @@ $$ P = \begin{pmatrix} \frac12 & \frac12 & 0 & 0 \\ \frac14 & \frac14 & \frac12 
 :::
 
 ::: solution exr:sim-ks-free
-$D_n$'nin dağılımı yalnızca $X_1, \dots, X_n$'nin ortak dağılımına bağlıdır. @thm:inverse-transform gereğince, $U_1, \dots, U_n$ bağımsız ve düzgün olmak üzere $X_k = F^{-1}(U_k)$ alabiliriz. Değişme kuralına göre $X_k \le x$ olması ile $U_k \le F(x)$ olması aynı şeydir. Böylece her $x$ için $F_n(x) = G_n(F(x))$ ve
+$D_n$'nin dağılımı yalnızca $X_1, \dots, X_n$'nin ortak dağılımına bağlıdır. @thm:inverse-transform gereğince, $U_1, \dots, U_n$ bağımsız ve düzgün olmak üzere $X_k = F^{-1}(U_k)$ alabiliriz. Değiştirme kuralına göre $X_k \le x$ olması ile $U_k \le F(x)$ olması aynı şeydir. Böylece her $x$ için $F_n(x) = G_n(F(x))$ ve
 $$ D_n = \sup_{x} \big| G_n(F(x)) - F(x) \big| = \sup_{t \in F(\mathbb{R})} |G_n(t) - t| . $$
-$F$ sürekli olup limitleri 0 ve 1 olduğundan, ara değer teoremine göre $F(\mathbb{R})$ değer kümesi $(0, 1)$ aralığını içerir ve $[0, 1]$ içinde kalır. Olasılık 1 ile hiçbir $U_k$ 0 ya da 1 değildir, bu yüzden $G_n(t) - t$, $t = 0$ ve $t = 1$'de 0'dır ve oralarda içeriden süreklidir. Böylece $F(\mathbb{R})$ üzerindeki supremum, $[0, 1]$ üzerindeki supremumdur.
+$F$ sürekli olup limitleri 0 ve 1 olduğundan, ara değer teoremine göre $F(\mathbb{R})$ değer kümesi $(0, 1)$ aralığını içerir ve $[0, 1]$ içinde kalır. 1 olasılıkla hiçbir $U_k$ 0 ya da 1 değildir, bu yüzden $G_n(t) - t$, $t = 0$ ve $t = 1$'de 0'dır ve oralarda içeriden süreklidir. Böylece $F(\mathbb{R})$ üzerindeki supremum, $[0, 1]$ üzerindeki supremumdur.
 :::
 
 ::: solution exr:sim-lean
-Küme $(0, F(x)]$ aralığıdır. Değişme kuralı $G(u) \le x$ koşulunu $u \le F(x)$'e çevirir ve $F(x) \le 1$ olduğundan $u \le 1$ koşulu kendiliğinden sağlanır. Sonra `Real.volume_Ioc` uzunluğunu verir.
+Küme $(0, F(x)]$ aralığıdır. Değiştirme kuralı $G(u) \le x$ koşulunu $u \le F(x)$'e çevirir ve $F(x) \le 1$ olduğundan $u \le 1$ koşulu kendiliğinden sağlanır. Sonra `Real.volume_Ioc` uzunluğunu verir.
 
 ```lean
 open MeasureTheory Set
@@ -155,7 +155,7 @@ Doğru örnekleyici testi geçer, yanlış olan on kat farkla kalır. $M = 1.5$ 
 :::
 
 ::: solution exr:sim-metropolis-compute
-`TestMetropolisErrorBars` testi $n = 199000$ durumu tutar. Saf standart hata iki adım boyu için de $0.0050$'dir, çünkü yalnızca dağılımın yayılımına ve $n$'ye bağlıdır. Grup standart hataları $w = 0.5$ için $0.0957$, $w = 2.5$ için $0.0250$'dir. Böylece şu değerler bulunur:
+`TestMetropolisErrorBars` testi $n = 199000$ durumu tutar. Saf standart hata iki adım büyüklüğü için de $0.0050$'dir, çünkü yalnızca dağılımın yayılımına ve $n$'ye bağlıdır. Grup standart hataları $w = 0.5$ için $0.0957$, $w = 2.5$ için $0.0250$'dir. Böylece şu değerler bulunur:
 $$ n_{\text{eff}} \approx 199000 \cdot \Big(\frac{0.0050}{0.0957}\Big)^2 \approx 540 , \qquad n_{\text{eff}} \approx 199000 \cdot \Big(\frac{0.0050}{0.0250}\Big)^2 \approx 7960 . $$
 Yavaş zincir yaklaşık 540 bağımsız örneğe, daha iyi zincir yaklaşık 8000'e değerdir. İkisi de 199 000 durumdan çok daha azdır.
 :::
@@ -201,7 +201,7 @@ $$ \pi(i) P(i, j) = \min\big( \pi(i) Q(i, j), \ \pi(j) Q(j, i) \big) , $$
 1. $\mathbb{E}\big[h(Y) f(Y) / g(Y)\big] = \int h(y) \frac{f(y)}{g(y)} g(y) \, dy = \int h f = \theta$. @thm:variance-of-sum gereğince şu eşitlik vardır:
 $$ \operatorname{Var}(\hat\theta) = \frac1n \Big( \int \frac{h^2 f^2}{g} - \theta^2 \Big) . $$
 2. $g = h f / \theta$ ile her terim $h f / g = \theta$ sabitidir ve varyans 0'dır. Bir program bu $g$'yi kullanamaz, çünkü $g$ bilinmeyen $\theta$ sayısını içerir.
-3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Bir terimin ikinci momenti $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$'dir. $W \sim \mathcal N(0, 1)$ olmak üzere $Y = 4 + W$ yazın. Bu, $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$'dir, çünkü $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Yani bir terimin varyansı $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$ ve standart sapması $2.12 \, p$'dir. $\%10$'luk bir göreli yarı genişlik için $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ örnek gerekir. Sade kestirici $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$ ister, yani yedi bin kat fazla. `TestImportanceTail` testi bununla uyuşur. $10^4$ örnekle önem örneklemesi, göreli standart hatası $0.022$ olan $3.206 \cdot 10^{-5}$ verir. $10^6$ örnekle sade Monte Carlo, göreli standart hatası $0.18$ olan $3.4 \cdot 10^{-5}$ verir.
+3. $f(y) / g(y) = \exp\big(-\frac{y^2}{2} + \frac{(y - 4)^2}{2}\big) = e^{8 - 4y}$. Bir terimin ikinci momenti $\mathbb{E}[\mathbf{1}_{Y > 4} e^{16 - 8Y}]$'dir. $W \sim \mathcal N(0, 1)$ olmak üzere $Y = 4 + W$ yazın. Bu, $e^{-16} \mathbb{E}[e^{-8W} \mathbf{1}_{W > 0}] = e^{-16} e^{32} (1 - \Phi(8))$'dir, çünkü $e^{-8w} \varphi(w) = e^{32} \varphi(w + 8)$. Yani bir terimin varyansı $e^{16}(1 - \Phi(8)) - p^2 \approx 4.52 \cdot 10^{-9}$ ve standart sapması $2.12 \, p$'dir. $\%10$'luk bir göreli yarı genişlik için $n = (1.96 \cdot 2.12 / 0.1)^2 \approx 1730$ örnek gerekir. Sade kestirici $n \approx 3.84 / (p \cdot 0.01) \approx 1.2 \cdot 10^7$ ister, yani yedi bin katını. `TestImportanceTail` testi bununla uyuşur. $10^4$ örnekle önem örneklemesi, göreli standart hatası $0.022$ olan $3.206 \cdot 10^{-5}$ verir. $10^6$ örnekle sade Monte Carlo, göreli standart hatası $0.18$ olan $3.4 \cdot 10^{-5}$ verir.
 :::
 
 ::: solution exr:sim-alias-split

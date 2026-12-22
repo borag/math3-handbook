@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$N$, adil bir madenî paranın ilk turaya kadar atılış sayısı olsun. @sec:exp-discrete kısmında bir Cauchy çarpımıyla $\mathbb{E}[N] = 2$ bulmuştuk. İşte daha kısa bir yol. $N$'yi gösterge toplamı olarak yazın: $N = \sum_{n \ge 1} \mathbf{1}_{\{N \ge n\}}$, çünkü yalnızca $n = 1, \ldots, N$ olan göstergeler 1'dir. İlk $n - 1$ atış $2^{-(n-1)}$ olasılıkla yazıdır, dolayısıyla şu bulunur:
+$N$, hilesiz bir madenî paranın ilk turaya kadar atılış sayısı olsun. @sec:exp-discrete kısmında bir Cauchy çarpımıyla $\mathbb{E}[N] = 2$ bulmuştuk. İşte daha kısa bir yol. $N$'yi gösterge toplamı olarak yazın: $N = \sum_{n \ge 1} \mathbf{1}_{\{N \ge n\}}$, çünkü yalnızca $n = 1, \ldots, N$ olan göstergeler 1'dir. İlk $n - 1$ atış $2^{-(n-1)}$ olasılıkla yazıdır, dolayısıyla şu bulunur:
 $$ \mathbb{E}[N] = \sum_{n=1}^{\infty} \mathbb{P}(N \ge n) = 1 + \tfrac12 + \tfrac14 + \cdots = 2 . $$
 Gösterge toplamından olasılık toplamına geçen adım, sonsuz sayıda terim için doğrusallıktır ve bir ispat ister. Bu kısım bir ispat verir ve aynı formülü yoğunluğu olan değişkenler için de verir.
 
@@ -34,7 +34,7 @@ $\mathbb{E}[X] < \infty$ ise $M (1 - F(M)) = \int_M^\infty M f(x) \, dx \le \int
 Formül, $\mathbb{E}[X] = \int_0^\infty \mathbb{P}(X > x) \, dx$ olarak her $X \ge 0$ rastgele değişkeni için geçerlidir. Genel ispat N6'dadır. @fig:exp-tail-formula anlamı gösteriyor. $F$'nin grafiği ile $y = 1$ doğrusu arasında kalan alan, ortalamadır. Kesikli durumda bu alanı genişliği 1 olan sütunlara bölün: $[n - 1, n)$ üzerindeki sütunun yüksekliği $\mathbb{P}(N \ge n)$'dir. Bunun yerine satırlara bölün: $F$'nin $k$ noktasındaki sıçramasına ait satırın yüksekliği $p(k)$, uzunluğu $k$'dir. Alanı toplamanın bu iki yolu, madde 1'in ispatındaki eşitliğin iki tarafıdır.
 
 ::: figure fig:exp-tail-formula {fig=p1-tail-formula width=1}
-Ortalama, dağılım fonksiyonunun üstünde ve 1'in altında kalan alan olarak. (a) Adil bir madenî parayla ilk tura: boyalı alan $\sum_n \mathbb{P}(N \ge n) = 2$ olup sütunlara bölünmüştür. (b) Hız 1 olan üstel dağılım: $F(x) = 1 - e^{-x}$ ile 1 arasındaki alan $\int_0^\infty e^{-x} \, dx = 1$'dir.
+Ortalama, dağılım fonksiyonunun üstünde ve 1'in altında kalan alan olarak. (a) Hilesiz bir madenî parayla ilk tura: boyalı alan $\sum_n \mathbb{P}(N \ge n) = 2$ olup sütunlara bölünmüştür. (b) Hızı 1 olan üstel dağılım: $F(x) = 1 - e^{-x}$ ile 1 arasındaki alan $\int_0^\infty e^{-x} \, dx = 1$'dir.
 :::
 
 ## Örnekler
@@ -49,7 +49,7 @@ Her iki işaretten de değer alan bir değişken için formülü $X^+$ ve $X^-$'
 
 ## St Petersburg oyunu
 
-Bir kumarhane bir oyun sunuyor. Adil bir madenî para ilk turaya kadar atılıyor. Tura $N$'inci atışta gelirse $Y = 2^N$ avro kazanıyorsunuz. Hangi fiyat adildir (@fig:exp-st-petersburg)? Daniel Bernoulli problemi 1738'de St Petersburg akademisinin yayınlarında yayımladı [@bernoulli1738]. $2^n$ kazancının olasılığı $2^{-n}$'dir, bu yüzden her atış ortalamaya 1 avro ekler:
+Bir kumarhane bir oyun sunuyor. Hilesiz bir madenî para ilk turaya kadar atılıyor. Tura $N$'inci atışta gelirse $Y = 2^N$ avro kazanıyorsunuz. Hangi fiyat adildir (@fig:exp-st-petersburg)? Daniel Bernoulli problemi 1738'de St Petersburg akademisinin yayınlarında yayımladı [@bernoulli1738]. $2^n$ kazancının olasılığı $2^{-n}$'dir, bu yüzden her atış ortalamaya 1 avro ekler:
 $$ \mathbb{E}[Y] = \sum_{n=1}^{\infty} 2^n \cdot 2^{-n} = 1 + 1 + 1 + \cdots = \infty . $$
 Kuyruk diliyle: $2^{k-1} < y \le 2^k$ için $Y \ge y$ olayı, olasılığı $2^{1-k}$ olan $N \ge k$ olayıdır. Böylece $\frac1y < \mathbb{P}(Y \ge y) \le \frac2y$ olur ve kuyruğun altındaki alan $\frac1y$ integrali gibi ıraksar.
 
@@ -66,5 +66,5 @@ Madde 1'deki toplam $n = 1$'den, yani $\mathbb{P}(N \ge 1)$'den başlar. $n = 0$
 ::: check chk:exp-tail
 1. Hilesiz bir zarın ortalamasını bulmak için kuyruk formülünü kullanın.
 2. $X \ge 0$ için $x \ge 0$ olduğunda $\mathbb{P}(X > x) = (1 + x)^{-2}$ olsun. $\mathbb{E}[X]$'i bulun. Aynı formül 1 üssüyle sonlu bir ortalama verir mi?
-3. En çok $2^{20}$ avro ödeyebilen bir kumarhanenin St Petersburg oyununda ortalama kazancı bulun.
+3. En çok $2^{20}$ avro ödeyebilen bir kumarhanede oynanan St Petersburg oyununda oyuncunun ortalama kazancını bulun.
 :::

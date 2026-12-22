@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:clt-normal-binomial {level=1}
-Adil bir madenî parayı 100 kez atın ve $S$, tura sayısı olsun. $\mathbb{P}(S \ge 60)$ değerini normal dağılımla bir kez süreklilik düzeltmesi olmadan, bir kez de süreklilik düzeltmesiyle yaklaşık olarak hesaplayın. Kesin değer $0.02844$'tür. Hangi yaklaşım daha iyidir ve ne kadar?
+Hilesiz bir madenî parayı 100 kez atın ve $S$, tura sayısı olsun. $\mathbb{P}(S \ge 60)$ değerini normal dağılımla bir kez süreklilik düzeltmesi olmadan, bir kez de süreklilik düzeltmesiyle yaklaşık olarak hesaplayın. Kesin değer $0.02844$'tür. Hangi yaklaşım daha iyidir ve ne kadar?
 :::
 
 ::: exercise exr:clt-normal-poisson {level=1}
@@ -43,7 +43,7 @@ $\int_0^1 e^x \, dx = e - 1$ değerini $n$ düzgün nokta ile Monte Carlo yönte
 :::
 
 ::: exercise exr:clt-poll-small-p {level=2}
-Bir anket, solak insanların oranı $p$'yi kestiriyor. Oranın en çok $0.1$ olduğu biliniyor. Hatanın en çok 3 yüzde puan olması için anketin yaklaşık $\%95$ olasılıkla kaç kişiye sorulması gerekir? $p$ hakkında hiçbir şey varsaymayan @ex:clt-poll ile karşılaştırın.
+Bir anket, solak insanların oranı $p$'yi kestiriyor. Oranın en çok $0.1$ olduğu biliniyor. Hatanın yaklaşık $\%95$ olasılıkla en çok 3 yüzde puan olması için anketin kaç kişiye sorulması gerekir? $p$ hakkında hiçbir şey varsaymayan @ex:clt-poll ile karşılaştırın.
 :::
 
 ::: exercise exr:clt-sample-sd {level=2}
@@ -85,14 +85,14 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
   sorry
 ```
 
-Sonra ifadenin neden $\sigma\sqrt n$ ile değil $\sqrt n$ ile bölündüğünü ve @prop:clt-affine önermesinin bunu @thm:clt teoremiyle nasıl bağladığını açıklayın.
+Sonra ifadenin neden $\sigma\sqrt n$'ye değil $\sqrt n$'ye böldüğünü ve @prop:clt-affine önermesinin bunu @thm:clt teoremiyle nasıl bağladığını açıklayın.
 :::
 
 ::: lean exr:clt-lean
 :::
 
 ::: exercise exr:clt-berry-esseen-n {level=2}
-Hilesiz bir zar için ve $p = 0.1$ olan bir Bernoulli dağılımı için Berry-Esseen sınırının (@eq:clt-berry-esseen) $0.01$'in altına inmesi için $n$ ne kadar büyük olmalıdır? Adil madenî para için gerçek uzaklık yaklaşık $\frac{0.399}{\sqrt n}$'dir. Bunun $0.01$'in altına inmesi için $n$ ne kadar büyük olmalıdır?
+Hilesiz bir zar için ve $p = 0.1$ olan bir Bernoulli dağılımı için Berry-Esseen sınırının (@eq:clt-berry-esseen) $0.01$'in altına inmesi için $n$ ne kadar büyük olmalıdır? Hilesiz madenî para için gerçek uzaklık yaklaşık $\frac{0.399}{\sqrt n}$'dir. Bunun $0.01$'in altına inmesi için $n$ ne kadar büyük olmalıdır?
 :::
 
 ::: exercise exr:clt-fixed-point {level=3}
@@ -126,14 +126,14 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı standart Cauchy değişken
 $X_1, X_2, \ldots$ bağımsız olsun; ortalamaları $\mu_k$, varyansları $\sigma_k^2$ olsun ve $s_n^2 = \sigma_1^2 + \cdots + \sigma_n^2$ olsun.
 
 1. Lyapunov koşulunun Lindeberg koşulunu (@eq:clt-lindeberg) gerektirdiğini ispatlayın. $|X_k - \mu_k| > \varepsilon s_n$ olayında $(X_k - \mu_k)^2$ ile $\frac{|X_k - \mu_k|^{2+\delta}}{(\varepsilon s_n)^\delta}$ değerini karşılaştırın.
-2. Lindeberg koşulunun $\max_{k \le n} \frac{\sigma_k^2}{s_n^2} \to 0$ sonucunu verdiğini ispatlayın: hiçbir tek terim varyansın sabit bir kısmını taşımaz.
+2. Lindeberg koşulunun $\max_{k \le n} \frac{\sigma_k^2}{s_n^2} \to 0$ sonucunu verdiğini ispatlayın: tek başına hiçbir terim varyansın sabit bir kısmını taşımaz.
 3. $X_k$, $a \ge 0$ için $[-k^a, k^a]$ üzerinde düzgün olsun. Lindeberg koşulunu kontrol edin ve sonucu yazın.
 4. $X_k = \pm 2^k$ olsun ve olasılıkları $\frac12$ olsun. 2. maddedeki koşulun sağlanmadığını gösterin. $\frac{S_n}{s_n}$ yaklaşık olarak normal midir?
 :::
 
 ## Konuşalım
 
-- Yetişkinlerin boylarının neden normal dağılıma yakın olduğunu ama gelirlerinin olmadığını bir arkadaşınıza açıklayın. Teoremin hangi koşulları biri için sağlanır, öbürü için sağlanmaz?
+- Yetişkinlerin boylarının neden normal dağılıma yakın olduğunu ama gelirlerinin neden yakın olmadığını bir arkadaşınıza açıklayın. Teoremin hangi koşulları biri için sağlanır, öbürü için sağlanmaz?
 - Bir arkadaşınızla tartışın: bir haberde, 1000 kişilik bir anketin “3 puanlık bir hata payı” olduğu söyleniyor. Bu ne anlama gelir, ne anlama gelmez? $\%95$ olasılığını kim seçti?
 - Bir tahta, çivi ve küçük bilyelerle bir Galton tahtası yapın ya da bir tanesini simüle edin. Olasılık bilmeyen birine, formül kullanmadan, yığının neden çan biçiminde olduğunu açıklayın.
 - “Normal dağılım için 30 gözlem yeter” kuralı birçok derste geçer. Bu kuralın kötü biçimde bozulduğu bir dağılım bulun ve bozulmayı çarpıklıkla açıklayın.

@@ -58,7 +58,7 @@ Kutupsal biçimde iki bağımsız normal değişken. (a) Box ve Muller yöntemiy
 
 1. İki uç nokta. Uç noktaların açıları $A$ ve $B$ olsun, bağımsız ve $[0, 2\pi)$ üzerinde düzgün olsunlar. $A$'dan $B$'ye saat yönünün tersine $[0, 2\pi)$ içinde sayılan $\Delta$ açısı düzgündür: $A$'nın her sabit değeri için düzgündür ve $A$, $B$'den bağımsızdır. Kirişin uzunluğu $2 \sin(\Delta / 2)$'dir. Bu uzunluk ancak ve ancak $\Delta / 2 \in (\frac{\pi}{3}, \frac{2\pi}{3})$ ise $\sqrt3$'ten büyüktür. Bu, $\Delta$ için uzunluğu $\frac{2\pi}{3}$ olan bir aralıktır. Olasılık $\frac13$'tür.
 2. Bir yarıçap üzerinde uzaklık. Düzgün bir yön seçin ve bu yöndeki yarıçap üzerinde $[0, 1]$ üzerinde düzgün bir $d$ uzaklığı seçin. O noktada yarıçapa dik olan kirişi alın. O zaman $\mathbb{P}(d < \frac12) = \frac12$.
-3. Bir orta nokta. Daire içinde düzgün bir $M$ noktası seçin ve orta noktası $M$ olan kirişi alın. Kirişin merkeze uzaklığı $|M|$'dir ve $|M| < \frac12$, $M$'nin yarıçapı $\frac12$ olan dairenin içinde olması demektir. Olasılık alanların oranıdır: $\frac{\pi/4}{\pi} = \frac14$.
+3. Bir orta nokta. Disk içinde düzgün bir $M$ noktası seçin ve orta noktası $M$ olan kirişi alın. Kirişin merkeze uzaklığı $|M|$'dir ve $|M| < \frac12$, $M$'nin yarıçapı $\frac12$ olan diskin içinde olması demektir. Olasılık alanların oranıdır: $\frac{\pi/4}{\pi} = \frac14$.
 
 `examples/P1/bertrand` paketi kirişleri üç yöntemle çizer. İkincisi şöyledir:
 
@@ -69,22 +69,22 @@ return 2 * math.Sqrt(1-d*d)
 
 Her model için $10^6$ kirişle, uzun kirişlerin oranları ve ortalama uzunluklar şöyledir:
 
-| model | uzun kirişler | tam değer | ortalama uzunluk | tam değer |
+| model | uzun kirişler | kesin değer | ortalama uzunluk | kesin değer |
 |---|---|---|---|---|
 | iki uç nokta | 0.3336 | $\frac13$ | 1.2730 | $4/\pi \approx 1.2732$ |
 | yarıçap üzerinde uzaklık | 0.4991 | $\frac12$ | 1.5699 | $\pi/2 \approx 1.5708$ |
-| dairede orta nokta | 0.2500 | $\frac14$ | 1.3333 | $\frac43$ |
+| diskte orta nokta | 0.2500 | $\frac14$ | 1.3333 | $\frac43$ |
 
-Her oran, bağımsız göstergelerin ortalaması için @ex:jd-sample-mean örneğinin öngördüğü gibi, tam değerinin $\sqrt{p(1 - p)/10^6} \le 0.0005$ olan iki standart sapması içindedir. Tam ortalama uzunluklar @thm:lotus teoreminden gelir.
+Her oran, bağımsız göstergelerin ortalaması için @ex:jd-sample-mean örneğinin öngördüğü gibi, kesin değerine en çok iki standart sapma uzaklıktadır; burada standart sapma $\sqrt{p(1 - p)/10^6} \le 0.0005$'tir. Kesin ortalama uzunluklar @thm:lotus teoreminden gelir.
 
 Hangi model doğrudur? Bertrand için hiçbiri. 1973'te Edwin Jaynes, yerdeki bir çembere atılan uzun çubuklara baktı [@jaynes1973]. Çember biraz kaydırılsa ya da ölçeklense cevap değişmemelidir. Yalnızca ikinci model bu özelliğe sahiptir ve onun atışları yaklaşık $\frac12$ verdi.
 
 ::: pitfall pit:jd-uniform-depends-on-coordinates (Hangi koordinatlarda düzgün?)
-“Düzgün” sözcüğünün anlamı yalnızca verilmiş bir koordinat takımı için vardır. Kutupsal koordinatlarında $R$, $(0, 1)$ üzerinde düzgün ve $\Theta$, $(0, 2\pi)$ üzerinde düzgün olan bir nokta, daire içinde düzgün değildir. Bu tür noktaların yarısı, yarıçapı $\frac12$ olan ve alanın dörtte birini kaplayan dairenin içindedir. Bertrand'ın ikinci ve üçüncü modelleri bu bakımdan ayrılır: ikinci modelde kirişin uzaklığı düzgündür, üçüncü modelde alan düzgündür.
+“Düzgün” sözcüğünün anlamı yalnızca verilmiş bir koordinat takımı için vardır. Kutupsal koordinatlarında $R$, $(0, 1)$ üzerinde düzgün ve $\Theta$, $(0, 2\pi)$ üzerinde düzgün olan bir nokta, disk içinde düzgün değildir. Bu tür noktaların yarısı, yarıçapı $\frac12$ olan ve alanın dörtte birini kaplayan diskin içindedir. Bertrand'ın ikinci ve üçüncü modelleri bu bakımdan ayrılır: ikinci modelde kirişin uzaklığı düzgündür, üçüncü modelde alan düzgündür.
 :::
 
 ::: check chk:jd-change-of-variables
-1. $(X, Y)$ noktası birim dairede düzgündür. $R = \sqrt{X^2 + Y^2}$ için $\mathbb{P}(R \le r)$ değerini ve $R$'nin yoğunluğunu bulun.
+1. $(X, Y)$ noktası birim diskte düzgündür. $R = \sqrt{X^2 + Y^2}$ için $\mathbb{P}(R \le r)$ değerini ve $R$'nin yoğunluğunu bulun.
 2. $X$ ve $Y$ bağımsız ve standart normal olan ok için $\mathbb{P}(X^2 + Y^2 > 4)$ ve $\mathbb{P}(Y > 0, \ X^2 + Y^2 \le 1)$ değerlerini bulun.
 3. İki uç nokta modelinde kirişin yarıçaptan uzun olma olasılığını bulun.
 :::

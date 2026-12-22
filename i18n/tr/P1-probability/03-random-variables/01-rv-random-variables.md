@@ -80,7 +80,7 @@ $X(\omega) < q$ ve $Y(\omega) < x - q$ ise $X(\omega) + Y(\omega) < x$ olur. Ter
 ::: lean prop:rv-sums
 :::
 
-$XY$ ve $X^2$ gibi çarpımlar da rastgele değişkenlerdir (@exr:rv-products). Her sürekli ya da monoton $g$ fonksiyonu için $g(X)$ de öyledir (@sec:rv-transformations). Uygulamada, olağan işlemlerle yazabileceğiniz rastgele değişkenlerin her fonksiyonu bir rastgele değişkendir.
+$XY$ ve $X^2$ gibi çarpımlar da rastgele değişkenlerdir (@exr:rv-products). Her sürekli ya da monoton $g$ fonksiyonu için $g(X)$ de öyledir (@sec:rv-transformations). Uygulamada, rastgele değişkenlerin, olağan işlemlerle yazabileceğiniz her fonksiyonu bir rastgele değişkendir.
 
 ::: example ex:rv-dice-max (Çözümlü bir örnek: iki zarın büyüğü)
 İki zar atın ve $M$ büyük olan sayı olsun, yani $M = \max(X_1, X_2)$; burada $X_1$ ve $X_2$ iki sayıdır. $\{M \le k\}$ olayı $\{X_1 \le k\} \cap \{X_2 \le k\}$ olayıdır; yani iki sayının da en çok $k$ olduğu $k^2$ sonuçlu karedir. Böylece $k = 1, \ldots, 6$ için $\mathbb{P}(M \le k) = \frac{k^2}{36}$. Buradan şu bulunur:

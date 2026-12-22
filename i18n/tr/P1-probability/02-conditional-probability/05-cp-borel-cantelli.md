@@ -16,7 +16,7 @@ Her oyunun yirmi oynanışı, her satırda bir oynanış. İlk 200 atıştaki he
 
 ## Sonsuz kez {#sec:cp-infinitely-often}
 
-$A_1, A_2, \dots$ olaylar olsun. “$A_n$'lerden sonsuz çoğu gerçekleşir” olayını istiyoruz. Bir $\omega$ sonucu ancak ve ancak her $m$ için $n \ge m$ olan bir $A_n$ içinde bulunuyorsa sonsuz çoklukta $A_n$ içindedir: $\omega \in A_n$ olan son bir $n$ yoktur. Bu, sözleri birleşim ve kesişimlere çevirir.
+$A_1, A_2, \dots$ olaylar olsun. “$A_n$'lerden sonsuz tanesi gerçekleşir” olayını istiyoruz. Bir $\omega$ sonucu ancak ve ancak her $m$ için $n \ge m$ olan bir $A_n$ içinde bulunuyorsa sonsuz çoklukta $A_n$ içindedir: $\omega \in A_n$ olan son bir $n$ yoktur. Bu, sözleri birleşim ve kesişimlere çevirir.
 
 ::: definition def:limsup-events (Olayların üst limiti)
 $A_1, A_2, \dots$ olaylar olsun. $A_n$ olaylarından kurulan şu kümeye **olayların üst limiti** (limit superior of events) denir:
@@ -44,7 +44,7 @@ $\limsup A_n$ olayının tümleyeni, yalnızca sonlu çoklukta $A_n$ olayının 
 ## Birinci lemma {#sec:cp-first-lemma}
 
 ::: theorem thm:borel-cantelli-first (Borel ve Cantelli'nin birinci lemması)
-$A_1, A_2, \dots$ olaylar olsun ve $\sum_{n=1}^{\infty} \mathbb{P}(A_n) < \infty$ olsun. O zaman $\mathbb{P}(\limsup_n A_n) = 0$ olur: 1 olasılıkla $A_n$ olaylarından yalnızca sonlu çoğu gerçekleşir.
+$A_1, A_2, \dots$ olaylar olsun ve $\sum_{n=1}^{\infty} \mathbb{P}(A_n) < \infty$ olsun. O zaman $\mathbb{P}(\limsup_n A_n) = 0$ olur: 1 olasılıkla $A_n$ olaylarından yalnızca sonlu tanesi gerçekleşir.
 :::
 
 ::: proof
@@ -59,7 +59,7 @@ Sağ taraf yakınsak bir serinin kuyruğudur, bu yüzden $m \to \infty$ iken $0$
 Birinci lemma bağımsızlık gerektirmez. Birinci oyunda $\sum 1/n^2 = \pi^2/6$ sonludur, bu yüzden 1 olasılıkla yalnızca sonlu sayıda tura gelir.
 
 ::: example ex:cp-long-runs (Uzun tura serileri)
-Adil bir madenî parayı sonsuza kadar atın. $A_n$, “$n, n+1, \dots, 2n-1$ numaralı $n$ atışın hepsi turadır” olayı olsun. O zaman $\mathbb{P}(A_n) = 2^{-n}$ ve $\sum 2^{-n} = 1$ olur. Birinci lemmaya göre 1 olasılıkla $A_n$'lerden yalnızca sonlu çoğu gerçekleşir. Atış aralıkları üst üste biner, bu yüzden olaylar bağımsız değildir ve lemma bunların bağımsız olmasını gerektirmez.
+Hilesiz bir madenî parayı sonsuza kadar atın. $A_n$, “$n, n+1, \dots, 2n-1$ numaralı $n$ atışın hepsi turadır” olayı olsun. O zaman $\mathbb{P}(A_n) = 2^{-n}$ ve $\sum 2^{-n} = 1$ olur. Birinci lemmaya göre 1 olasılıkla $A_n$'lerden yalnızca sonlu tanesi gerçekleşir. Atış aralıkları üst üste biner, bu yüzden olaylar bağımsız değildir ve lemma bunların bağımsız olmasını gerektirmez.
 :::
 
 ## İkinci lemma {#sec:cp-second-lemma}
@@ -69,7 +69,7 @@ $$1 - x \le e^{-x} \quad \text{her gerçek sayı için: } x.$$
 Bunu ispatlamak için $g(x) = e^{-x} - 1 + x$ olsun. O zaman $g(0) = 0$ ve $g'(x) = 1 - e^{-x}$ olur. Bu türev $x < 0$ için negatif, $x > 0$ için pozitiftir. Böylece $g$, $x = 0$'daki $0$ değerine kadar düşer ve ondan sonra yükselir, dolayısıyla her $x$ için $g(x) \ge 0$ olur.
 
 ::: theorem thm:borel-cantelli-second (Borel ve Cantelli'nin ikinci lemması)
-$A_1, A_2, \dots$ karşılıklı bağımsız olaylar olsun ve $\sum_{n=1}^{\infty} \mathbb{P}(A_n) = \infty$ olsun. O zaman $\mathbb{P}(\limsup_n A_n) = 1$ olur: 1 olasılıkla $A_n$ olaylarından sonsuz çoğu gerçekleşir.
+$A_1, A_2, \dots$ karşılıklı bağımsız olaylar olsun ve $\sum_{n=1}^{\infty} \mathbb{P}(A_n) = \infty$ olsun. O zaman $\mathbb{P}(\limsup_n A_n) = 1$ olur: 1 olasılıkla $A_n$ olaylarından sonsuz tanesi gerçekleşir.
 :::
 
 ::: proof
@@ -83,7 +83,7 @@ Seri ıraksar, bu yüzden $m$'den $N$'ye kısmi toplamları $N \to \infty$ iken 
 ::: lean thm:borel-cantelli-second
 :::
 
-İkinci oyunda atışlar bağımsızdır ve $\sum 1/n = \infty$ olur, bu yüzden 1 olasılıkla sonsuz sayıda tura gelir. İki lemma birlikte bağımsız olaylar için keskin bir kural verir: $\sum \mathbb{P}(A_n)$ sonluysa sonsuz çoğunun gerçekleşme olasılığı $0$, sonsuzsa $1$'dir.
+İkinci oyunda atışlar bağımsızdır ve $\sum 1/n = \infty$ olur, bu yüzden 1 olasılıkla sonsuz sayıda tura gelir. İki lemma birlikte bağımsız olaylar için keskin bir kural verir: $\sum \mathbb{P}(A_n)$ sonluysa sonsuz tanesinun gerçekleşme olasılığı $0$, sonsuzsa $1$'dir.
 
 ::: example ex:cp-monkey (Klavyedeki maymun)
 Bir maymun 26 tuşlu bir klavyede sonsuza kadar yazı yazıyor. Her tuş vuruşu, diğer vuruşlardan bağımsız olarak her tuşa $1/26$ olasılıkla denk gelir. MATH kelimesi metinde görünür mü ve kaç kez?
@@ -102,7 +102,7 @@ Aynı yöntem, tuş vuruşları bağımsız olduğu ve her tuşun olasılığı 
 :::
 
 ::: check chk:cp-borel-cantelli
-1. Bağımsız olayların $\mathbb{P}(A_n) = 1/n^{3/2}$ olsun. Bunların sonsuz çoğu gerçekleşir mi?
-2. Bağımsız olayların $\mathbb{P}(A_n) = 1/\sqrt{n}$ olsun. Bunların sonsuz çoğu gerçekleşir mi? Olaylar bağımsız değilse ne olur?
-3. “$A_n$'lerin sonlu çoğu dışında hepsi gerçekleşir” olayını birleşim ve kesişimlerle yazın.
+1. Bağımsız olayların $\mathbb{P}(A_n) = 1/n^{3/2}$ olsun. Bunların sonsuz tanesi gerçekleşir mi?
+2. Bağımsız olayların $\mathbb{P}(A_n) = 1/\sqrt{n}$ olsun. Bunların sonsuz tanesi gerçekleşir mi? Olaylar bağımsız değilse ne olur?
+3. “$A_n$'lerin sonlu tanesi dışında hepsi gerçekleşir” olayını birleşim ve kesişimlerle yazın.
 :::

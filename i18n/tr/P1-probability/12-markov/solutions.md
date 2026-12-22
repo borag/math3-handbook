@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:markov-property
 1. $P(2, 3) P(3, 2) P(2, 1) = \frac12 \cdot \frac13 \cdot \frac12 = \frac{1}{12}$.
 2. İki güneşli gün daha ve ardından güneşli olmayan bir gün: $0.7 \cdot 0.7 \cdot 0.3 = 0.147$.
-3. Durumlar 0, 1, 2'dir. Satırlar $P(0, 1) = 1$; $P(1, 0) = P(1, 2) = \frac12$; $P(2, 1) = 1$ biçimindedir. Diğer bütün girdiler 0'dır.
+3. Durumlar 0, 1, 2'dir. Satırlar $P(0, 1) = 1$; $P(1, 0) = P(1, 2) = \frac12$; $P(2, 1) = 1$ biçimindedir. Diğer bütün elemanlar 0'dır.
 :::
 
 ::: answer chk:markov-n-step
@@ -87,7 +87,7 @@ $Y_0 = a$ ve $Y_1 = a$ verilmişse zincir $X_0 = 1$ ve $X_1 = 2$ durumlarındayd
 :::
 
 ::: solution exr:markov-patterns
-1. Durum 0 (ilerleme yok) ya da 1 (son atış turaydı) olsun. 0'dan gelen bir tura 1'e götürür. 1'den gelen bir tura durumu 1'de tutar, bir yazı ise beklemeyi bitirir. Böylece $k_0 = 1 + \frac12 k_1 + \frac12 k_0$ ve $k_1 = 1 + \frac12 k_1$ olur. Sonra $k_1 = 2$ ve $k_0 = 2 + k_1 = 4$ bulunur.
+1. Durum 0 (ilerleme yok) ya da 1 (son atış turaydı) olsun. 0'dayken gelen bir tura 1'e götürür. 1'deyken gelen bir tura durumu 1'de tutar, bir yazı ise beklemeyi bitirir. Böylece $k_0 = 1 + \frac12 k_1 + \frac12 k_0$ ve $k_1 = 1 + \frac12 k_1$ olur. Sonra $k_1 = 2$ ve $k_0 = 2 + k_1 = 4$ bulunur.
 2. @chk:markov-hitting içindeki denklemler $k_0 = 2 + k_1$, $k_1 = \frac32 + \frac34 k_0$ verir, yani $k_0 = \frac72 + \frac34 k_0$ ve $k_0 = 14$ olur.
 3. Her örüntü, verilen bir atış çiftinde $\frac14$ olasılıkla görülür, bu yüzden uzun vadede her biri ortalama olarak 4 çiftte bir görülür. TT görülmeleri üst üste binebilir: TTT atışları bunlardan ikisini içerir. Yani TT öbekler hâlinde gelir ve öbekler arasındaki boşluklar ortalama olarak 4'ten uzundur. TY görülmeleri üst üste binemez. Zincirde, 1 durumunda TY'nin başarısızlığı bir turadır ve bu yürüyüşü 1'de tutar. TT'nin 1 durumundaki başarısızlığı ise bir yazıdır ve onu 0'a geri gönderir.
 :::
@@ -150,7 +150,7 @@ $\mu$ ile $\nu$'nün rolleri değiştirilmiş aynı argüman, $B^*$'ın tümleye
 :::
 
 ::: solution exr:markov-lean
-`rowStochastic ℝ n` kümesi bir altmonoiddir, bu yüzden çarpımlar ve kuvvetler altında kapalıdır. Altmonoidler için genel `mul_mem` ve `pow_mem` lemmaları işi görür:
+`rowStochastic ℝ n` kümesi bir alt monoiddir, bu yüzden çarpımlar ve kuvvetler altında kapalıdır. Alt monoidler için genel `mul_mem` ve `pow_mem` lemmaları işi görür:
 
 ```lean
 open Matrix
@@ -172,7 +172,7 @@ example {n : Type*} [Fintype n] [DecidableEq n] (P : Matrix n n ℝ)
 ::: solution exr:markov-pagerank-compute
 Go paketinin `TestPageRankDamping` testi şu sonuçları verir.
 
-| $d$ | adım | 0 ile 5 arasındaki sayfaların PageRank değeri |
+| $d$ | adım | 0'dan 5'e kadar olan sayfaların PageRank değeri |
 | --- | --- | --- |
 | $0.5$ | 25 | $0.2389, 0.1532, 0.2502, 0.1220, 0.1138, 0.1220$ |
 | $0.85$ | 52 | $0.3347, 0.1747, 0.3381, 0.0526, 0.0473, 0.0526$ |
@@ -206,7 +206,7 @@ Bir $r$ kökü seçin ve $\pi(r) = 1$ alın. $v \ne r$ köşesi için $u$, $r$'d
 
 ::: solution exr:markov-polya-three
 1. $(i - 1, j + 1, k)$ terimi bölü $(i, j, k)$ terimi $\frac{i}{j + 1}$'dir ve bu, $i \ge j + 2$ ise 1'den büyüktür. Yani en büyük terimin üç sayısı birbirinden en fazla 1 farklıdır.
-2. Önce $n = 3m$ alın. Stirling formülü ile $\frac{(3m)!}{(m!)^3} 3^{-3m} \sim \frac{\sqrt{2\pi \cdot 3m}}{(2\pi m)^{3/2}} = \frac{\sqrt3}{2\pi m}$ olur, bu yüzden $n = 3m$ boyunca $n Q_n \to \frac{3\sqrt3}{2\pi}$. $n = 3m + 1$ için en büyük terim $(m + 1, m, m)$ noktasındadır ve $3m$ terimi çarpı $\frac{3m + 1}{3(m + 1)}$'dir. $n = 3m + 2$ için $(m + 1, m + 1, m)$ noktasındadır ve $3m$ terimi çarpı $\frac{(3m + 1)(3m + 2)}{9 (m + 1)^2}$'dir. İki çarpan da 1'e yaklaşır. Böylece $n Q_n$, $n$'nin 3'e göre her sınıfı boyunca yakınsar ve sınırlıdır: $Q_n \le \frac{c}{n}$.
+2. Önce $n = 3m$ alın. Stirling formülü ile $\frac{(3m)!}{(m!)^3} 3^{-3m} \sim \frac{\sqrt{2\pi \cdot 3m}}{(2\pi m)^{3/2}} = \frac{\sqrt3}{2\pi m}$ olur, bu yüzden $n = 3m$ boyunca $n Q_n \to \frac{3\sqrt3}{2\pi}$. $n = 3m + 1$ için en büyük terim $(m + 1, m, m)$ noktasındadır ve $3m$ terimi çarpı $\frac{3m + 1}{3(m + 1)}$'dir. $n = 3m + 2$ için $(m + 1, m + 1, m)$ noktasındadır ve $3m$ terimi çarpı $\frac{(3m + 1)(3m + 2)}{9 (m + 1)^2}$'dir. İki çarpan da 1'e yakınsar. Böylece $n Q_n$, $n$'nin 3'e göre her sınıfı boyunca yakınsar ve sınırlıdır: $Q_n \le \frac{c}{n}$.
 3. $P^{2n}(0, 0) \le a_n Q_n \le \frac{1}{\sqrt{2n + 1}} \cdot \frac{c}{n} \le \frac{c}{n^{3/2}}$ olur ve $\sum n^{-3/2}$ yakınsar (@prop:p-series).
 4. $\mathbb{Z}^4$ üzerinde $P^{2n}(0, 0) = \sum_{i+j+k+l=n} \frac{(2n)!}{(i! j! k! l!)^2} 8^{-2n} = a_n \sum \left(\frac{n!}{i! j! k! l!} 4^{-n}\right)^2$ olur. Dört kutu dağılımının en büyük terimi aynı argümanla $n^{-3/2}$ mertebesindedir, bu yüzden $P^{2n}(0, 0) \le c \, n^{-2}$ olur ve seri yakınsar.
 :::

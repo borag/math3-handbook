@@ -22,7 +22,7 @@ $\mathcal{F}$, bütün $[a_1 \dots a_n]$ kümelerini içeren, $\Omega = \{0, 1\}
 ::: lean thm:cp-coin-tossing
 :::
 
-$\mathbb{P}$'nin varlığı ve tekliği, Bölüm 1'deki $[0, 1]$ üzerindeki düzgün olasılığın varlığıyla aynı türden bir önermedir ve N6'da aynı yolla ispatlanır. İkinci kısmı birinciden ispatlayalım.
+$\mathbb{P}$'nin varlığı ve tekliği, Bölüm 1'deki $[0, 1]$ üzerindeki düzgün olasılığın varlığıyla aynı türden bir önermedir ve N6'da aynı yolla ispatlanır. Teoremin ikinci iddiasını birincisinden ispatlayalım.
 
 ::: proof
 $\mathbb{P}$'nin varlığını ve tekliğini N6'dan alırız. $H_n$ olayı, $2^{n-1}$ tane $[a_1 \dots a_{n-1} 1]$ kümesinin ayrık birleşimidir. $a_1, \dots, a_{n-1}$ arasında $k$ tura bulunan kümenin olasılığı $p^{k+1} (1-p)^{n-1-k}$'dir ve böyle $\binom{n-1}{k}$ kelime vardır. Bu yüzden binom teoremi şunu verir:
@@ -44,12 +44,12 @@ $$\mathbb{P}(\text{hiç tura gelmemesi}) = \lim_{n \to \infty} (1 - p)^n = 0.$$
 ::: example ex:cp-taking-turns (Sırayla atmak)
 Ana ve Ben, $\mathbb{P}(\text{tura}) = p$ olan bir madenî parayı sırayla atıyor. Önce Ana atıyor ve ilk tura atan kazanıyor. Ana, ilk tura tek numaralı bir atışta gelirse kazanır. Bu yüzden şu eşitlik geçerlidir:
 $$\mathbb{P}(\text{Ana kazanır}) = \sum_{j=0}^{\infty} \mathbb{P}(W_{2j+1}) = \sum_{j=0}^{\infty} (1-p)^{2j} p = \frac{p}{1 - (1 - p)^2} = \frac{1}{2 - p}.$$
-Adil bir madenî para için Ana $2/3$ olasılıkla kazanır. İlk atmak büyük bir avantajdır. $p$, $0$'a doğru azaldıkça oyun uzar, Ana'nın kazanma şansı $1/2$'ye doğru azalır ve ilk atmanın avantajı 0'a iner.
+Hilesiz bir madenî para için Ana $2/3$ olasılıkla kazanır. İlk atmak büyük bir avantajdır. $p$, $0$'a doğru azaldıkça oyun uzar, Ana'nın kazanma şansı $1/2$'ye doğru azalır ve ilk atmanın avantajı 0'a iner.
 :::
 
 ## Başka denemeler {#sec:cp-other-trials}
 
-Modelde iki sonuç olması gerekmez. Tekrar tekrar atılan bir zarı, rastgele yazılan harfleri ya da her birinin iyileşme şansı aynı olan bir deneydeki hastaları düşünün. Bunların her biri, sonuçların sonsuz dizilerinin kümesi üzerinde aynı biçimde kurulan bağımsız denemeler dizisidir. Bundan sonra böyle modelleri kullanırız ve varlığı N6'dan alırız.
+Modelde iki sonuç olması gerekmez. Tekrar tekrar atılan bir zarı, rastgele yazılan harfleri ya da bir deneyde yer alan ve her birinin iyileşme şansı aynı olan hastaları düşünün. Bunların her biri, sonuçların sonsuz dizilerinin kümesi üzerinde aynı biçimde kurulan bağımsız denemeler dizisidir. Bundan sonra böyle modelleri kullanırız ve varlığı N6'dan alırız.
 
 ::: example ex:cp-first-double-six (İlk çift altı)
 İki zarı tekrar tekrar atın. Çift altının olasılığı her atışta $1/36$'dır ve atışlar bağımsızdır. İlk $n$ atışta hiç çift altı gelmemesinin olasılığı $(35/36)^n$'dir. Bu olasılık ilk kez $n = 25$ için $1/2$'nin altına iner: $(35/36)^{24} \approx 0.509$ ve $(35/36)^{25} \approx 0.494$. Yani 25 atış, çift altı için yarıdan iyi bir şans verir. Pascal'ın çağındaki bir kumarbazın sorduğu bu soru, olasılık teorisinin doğmasına yardım etti.
@@ -60,7 +60,7 @@ Modelde iki sonuç olması gerekmez. Tekrar tekrar atılan bir zarı, rastgele y
 :::
 
 ::: check chk:cp-trials
-1. Adil bir madenî para atılıyor. İlk turanın 4'üncü atışta gelme olasılığını bulun.
+1. Hilesiz bir madenî para atılıyor. İlk turanın 4'üncü atışta gelme olasılığını bulun.
 2. Hilesiz bir zar, ilk altı gelene kadar atılıyor. 6'dan fazla atış gerekmesinin olasılığını bulun.
 3. @ex:cp-taking-turns içindeki oyunu para yerine hilesiz bir zarla oynayın (ilk altıyı atan kazanır). İlk oyuncunun kazanma olasılığını bulun.
 :::

@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birim kareye rastgele 1000 nokta atın ve $x^2 + y^2 < 1$ çeyrek dairesinin içine düşen noktaları sayın. Elde edilen oran, $\frac\pi4$ alanını kestirir. @fig:darts içindeki resimde 1000 noktanın 799'u içeri düşüyor ve $\pi$ için kestirim $3.196$ oluyor. Buna Monte Carlo yöntemi denir. Bu yöntem, teoremlerin hazır kabul ettiği bir şeye ihtiyaç duyar: bağımsız düzgün sayılardan oluşan uzun bir dizi ve bu sayılardan elde edilen, başka dağılımlara ait örnekler.
+Birim kareye rastgele 1000 nokta atın ve $x^2 + y^2 < 1$ çeyrek diskinin içine düşen noktaları sayın. Elde edilen oran, $\frac\pi4$ alanını kestirir. @fig:darts içindeki resimde 1000 noktanın 799'u içeri düşüyor ve $\pi$ için kestirim $3.196$ oluyor. Buna Monte Carlo yöntemi denir. Bu yöntem, teoremlerin hazır kabul ettiği bir şeye ihtiyaç duyar: bağımsız düzgün sayılardan oluşan uzun bir dizi ve bu sayılardan elde edilen, başka dağılımlara ait örnekler.
 
 ::: figure fig:darts {fig=p1-darts width=1}
-(a) Birim karede 1000 rastgele nokta; 799'u çeyrek dairenin içinde. (b) $n$ noktadan sonra $\pi$ için $4 k_n / n$ kestirimi; burada $k_n$, içeride kalan noktaların sayısıdır. Merkezî limit teoreminin $\pi \pm 1.96 \sqrt{\pi (4 - \pi) / n}$ bandı $1 / \sqrt n$ gibi daralır ve kesikli çizgi $\pi$'dir.
+(a) Birim karede 1000 rastgele nokta; 799'u çeyrek diskin içinde. (b) $n$ noktadan sonra $\pi$ için $4 k_n / n$ kestirimi; burada $k_n$, içeride kalan noktaların sayısıdır. Merkezî limit teoreminin $\pi \pm 1.96 \sqrt{\pi (4 - \pi) / n}$ bandı $1 / \sqrt n$ gibi daralır ve kesikli çizgi $\pi$'dir.
 :::
 
 Bu bölümde bir bilgisayarda rastgele sayılar üretecek, bunları başka dağılımlara ait örneklere dönüştürecek ve bu örneklerden elde edilen Monte Carlo kestirimlerine hata çubukları koyacaksınız. Her yöntemin `examples/P1/sampling` içinde bir testi olan bir Go gerçeklemesi vardır ve testler, metnin andığı sayıları bildirir.

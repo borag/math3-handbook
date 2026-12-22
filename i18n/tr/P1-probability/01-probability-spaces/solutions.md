@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ps-uniform-interval
-1. $\frac13 + \frac14 = \frac{7}{12}$. İlk basamak $[0.1, 0.2)$, $[0.3, 0.4)$, $[0.5, 0.6)$, $[0.7, 0.8)$ ve $[0.9, 1)$ aralıklarında tektir, bu yüzden olasılık $5 \cdot 0.1 = 0.5$'tir.
+1. $\frac13 + \frac14 = \frac{7}{12}$. İlk basamak $[0.1, 0.2)$, $[0.3, 0.4)$, $[0.5, 0.6)$, $[0.7, 0.8)$ ve $[0.9, 1)$ aralıklarında tek sayıdır, bu yüzden olasılık $5 \cdot 0.1 = 0.5$'tir.
 2. $[3, 3.5]$ aralığının olasılığı $\frac{0.5}{4} = \frac18$'dir ve 5 noktasının olasılığı 0'dır. Toplam $\frac18$'dir.
 3. $\frac{2\ell}{\pi d} = \frac{2}{\pi} \approx 0.637$, bu da $\frac12$'den büyüktür.
 :::
@@ -101,7 +101,7 @@ $$ \mathbb{P}(A_1 \cap \cdots \cap A_n) = 1 - \mathbb{P}(A_1^c \cup \cdots \cup 
 ::: solution exr:ps-first-head-even
 1. Olay, $\{2k\}$, $k \ge 1$ olaylarının ayrık birleşimidir. Sayılabilir toplamsallık ve geometrik seri ile:
 $$ \sum_{k=1}^{\infty} (1 - p)^{2k - 1} p = \frac{p(1 - p)}{1 - (1 - p)^2} = \frac{p(1 - p)}{p(2 - p)} = \frac{1 - p}{2 - p} . $$
-2. $p = \frac12$ için: $\frac{1/2}{3/2} = \frac13$. Ayrıca $\frac{1 - p}{2 - p} < \frac12$ eşitsizliği $2 - 2p < 2 - p$, yani $p > 0$ demektir ve bu doğrudur. Sözle: atışları $(1, 2)$, $(3, 4)$ gibi çiftlere ayırın. Her çiftte ilk turanın tek atışta gelmesi çift atışta gelmesinden daha olasıdır, çünkü $(1 - p)^{2k-2} p > (1 - p)^{2k-1} p$.
+2. $p = \frac12$ için: $\frac{1/2}{3/2} = \frac13$. Ayrıca $\frac{1 - p}{2 - p} < \frac12$ eşitsizliği $2 - 2p < 2 - p$, yani $p > 0$ demektir ve bu doğrudur. Sözle: atışları $(1, 2)$, $(3, 4)$ gibi çiftlere ayırın. Her çiftte ilk turanın tek numaralı atışta gelmesi çift numaralı atışta gelmesinden daha olasıdır, çünkü $(1 - p)^{2k-2} p > (1 - p)^{2k-1} p$.
 3. $\sum_{k=1}^{\infty} (1 - p)^{3k - 1} p = \frac{p (1 - p)^2}{1 - (1 - p)^3}$. $p = \frac12$ için bu $\frac{1/8}{7/8} = \frac17$ eder, @chk:ps-discrete içindeki gibi.
 :::
 
@@ -144,7 +144,7 @@ Lean ifadesi `A n` kümelerinin ölçülebilir, yani olay olmasını istemez. Ma
 :::
 
 ::: solution exr:ps-buffon-simulation
-1. $\pi \approx 3.14159$ alınırsa hatalar $0.510$, $0.157$, $0.017$, $0.008$ ve $0.004$'tür. Her adımda 10 kat küçülmezler. Dört adımda yaklaşık 120 kat küçülürler, bu da $\sqrt{10}^4 = 100$'e yakındır. Yani hata, rastgele iniş çıkışlarla birlikte $1/\sqrt{n}$ gibi davranır.
+1. $\pi \approx 3.14159$ alınırsa hatalar $0.510$, $0.157$, $0.017$, $0.008$ ve $0.004$'tür. Her adımda onda birine inmezler. Dört adımda yaklaşık 120'de birine inerler, bu da $\sqrt{10}^4 = 100$'e yakındır. Yani hata, rastgele iniş çıkışlarla birlikte $1/\sqrt{n}$ gibi davranır.
 2. Oranlar $\frac{2}{\pi} \approx 0.6366$ değerine yakındır ve $n = 10^6$ için tohumdan tohuma bu değerden yaklaşık $0.0005$ kadar sapar.
 3. `s := Direction(rng)` satırını `s := rng.Float64()` ile değiştirin. $\ell = d = 1$ için oran $\frac{2}{\pi}$'ye değil, $\frac{\ell}{2d} = 0.5$'e yaklaşır.
 :::
@@ -170,7 +170,7 @@ Her $n \ge 1$ için $\mathbb{P}(\{\omega\}) > \frac1n$ olan en çok $n$ sonuç v
 :::
 
 ::: hint exr:ps-buffon
-1. Hipotenüsü iğnenin yarısı, bir dik kenarı doğrulara dikme olan dik üçgeni çizin. $\ell \le d$ olan bir iğne iki doğruyu yalnızca $\theta = \frac{\pi}{2}$ ve $x = \frac{d}{2} = \frac{\ell}{2}$ ile doğruların üzerine uzandığında keser. Bu, alanı 0 olan bir kümedir.
+1. Hipotenüsü iğnenin yarısı, bir dik kenarı doğrulara dikme olan dik üçgeni çizin. $\ell \le d$ olan bir iğne iki doğruyu yalnızca $\theta = \frac{\pi}{2}$ ve $x = \frac{d}{2} = \frac{\ell}{2}$ ile, yani doğrulara dik durduğunda keser. Bu, alanı 0 olan bir kümedir.
 2. Dikdörtgen içindeki $x \le \frac{\ell}{2} \sin\theta$ bölgesinin alanını @sec:ps-uniform-interval içindeki gibi hesaplayın ve $\frac{\pi d}{4}$'e bölün.
 3. $\frac{h}{n} \approx \frac{2\ell}{\pi d}$ denklemini $\pi$ için çözün.
 4. İğne, $x \le \min(\frac{\ell}{2} \sin\theta, \frac{d}{2})$ olduğunda keser. İntegrali $\theta_0 = \arcsin(d/\ell)$ noktasında bölün. Cevap şudur:

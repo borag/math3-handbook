@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kısım 1-3 iki durumu kapsar: $X$ kesiklidir ya da $(X, Y)$ çiftinin bir ortak yoğunluğu vardır. Birçok çift bu iki durumun hiçbirine girmez. Kısım 2'deki karşı örnekte $X$, $(0, 1)$ üzerinde düzgündür ve $Y = X$ olur; bu çiftin ortak yoğunluğu yoktur. Ya da $U$, $(0, 1)$ üzerinde düzgün olsun ve bir bekleme süresi $W = \max(U, \frac12)$ olsun: $W$, $\frac12$ değerini $\frac12$ olasılıkla alır ve $\frac12$'nin üstünde bir yoğunluğa sahiptir, bu yüzden ne kesiklidir ne de sürekli. Böyle durumlarda da $\mathbb{E}[Y \mid X]$ istiyoruz ve bunun Kısım 3-5'in kurallarını korumasını istiyoruz.
+Kısım 1-3 iki durumu kapsar: $X$ kesiklidir ya da $(X, Y)$ çiftinin bir ortak yoğunluğu vardır. Birçok çift bu iki durumun hiçbirine girmez. Kısım 2'deki örnek olmayan durumda $X$, $(0, 1)$ üzerinde düzgündür ve $Y = X$ olur; bu çiftin ortak yoğunluğu yoktur. Ya da $U$, $(0, 1)$ üzerinde düzgün olsun ve bir bekleme süresi $W = \max(U, \frac12)$ olsun: $W$, $\frac12$ değerini $\frac12$ olasılıkla alır ve $\frac12$'nin üstünde bir yoğunluğa sahiptir, bu yüzden ne kesiklidir ne de sürekli. Böyle durumlarda da $\mathbb{E}[Y \mid X]$ istiyoruz ve bunun Kısım 3-5'in kurallarını korumasını istiyoruz.
 
 Yol gösteren, kule kuralıdır. @thm:tower-rule içinde $h = \mathbf{1}_B$ alın; bu, bir Borel kümesi $B$'nin gösterge fonksiyonudur. O zaman $h(X) = \mathbf{1}_{\{X \in B\}}$ olur ve teorem şunu söyler:
 $$ \mathbb{E}\big[Y \, \mathbf{1}_{\{X \in B\}}\big] = \mathbb{E}\big[g(X) \, \mathbf{1}_{\{X \in B\}}\big] \quad \text{her Borel kümesi için: } B . $$
@@ -27,7 +27,7 @@ Böyle bir $Z$'ye $\mathbb{E}[Y \mid X]$'in bir versiyonu da denir.
 :::
 
 ::: theorem thm:conditional-expectation-exists (Koşullu beklenen değerin varlığı ve tekliği)
-$X$ bir rastgele değişken ve $Y$ integrallenebilir olsun. O zaman $Y$'nin $X$'e göre bir koşullu beklenen değeri vardır. Bunlardan ikisi 1 olasılıkla birbirine eşittir. $X$ kesikli olduğunda ya da $(X, Y)$ çiftinin bir ortak yoğunluğu olduğunda, @def:conditional-expectation içindeki $\mathbb{E}[Y \mid X]$ değişkeni bunlardan biridir.
+$X$ bir rastgele değişken ve $Y$ integrallenebilir olsun. O zaman $Y$'nin $X$'e göre bir koşullu beklenen değeri vardır. Bunlardan herhangi ikisi 1 olasılıkla birbirine eşittir. $X$ kesikli olduğunda ya da $(X, Y)$ çiftinin bir ortak yoğunluğu olduğunda, @def:conditional-expectation içindeki $\mathbb{E}[Y \mid X]$ değişkeni bunlardan biridir.
 :::
 
 ::: proof
@@ -70,7 +70,7 @@ Borel ve Kolmogorov paradoksu. (a) Ekvator çevresindeki $|\Phi| < \varepsilon$ 
 :::
 
 ::: pitfall pit:ce-condition-on-variable (Değişkene göre koşullayın, sıfır olasılıklı bir olaya göre değil)
-$\mathbb{P}(X = x) = 0$ olduğunda “$X = x$ verildiğinde” sözleri $\{X = x\}$ olayına değil, $X$ değişkenine aittir. İki değişken $X$ ve $X'$ için $\{X = x\} = \{X' = x'\}$ olsa bile, $X = x$ verildiğindeki ve $X' = x'$ verildiğindeki dağılımlar yine de farklı olabilir. Sürekli bir niceliğin tam bir değerine göre koşullamadan önce hangi değişkeni ölçtüğünüzü söyleyin.
+$\mathbb{P}(X = x) = 0$ olduğunda “$X = x$ verildiğinde” sözleri $\{X = x\}$ olayına değil, $X$ değişkenine aittir. İki değişken $X$ ve $X'$ için $\{X = x\} = \{X' = x'\}$ olsa bile, $X = x$ verildiğindeki ve $X' = x'$ verildiğindeki dağılımlar yine de farklı olabilir. Sürekli bir niceliğin kesin bir değerine göre koşullamadan önce hangi değişkeni ölçtüğünüzü söyleyin.
 :::
 
 ::: check chk:ce-general

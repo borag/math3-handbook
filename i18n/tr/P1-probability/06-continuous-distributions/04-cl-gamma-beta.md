@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yardım masasına dakikada 3 çağrı geliyor. İlk çağrıyı bekleme süresi $\operatorname{Exp}(3)$ dağılımına sahiptir. Üçüncü çağrıyı ne kadar beklersiniz? Bölüm 5'te $r$'inci başarıyı bekleme süresi negatif binom dağılımına sahipti. Bunun dilim modelindeki limiti gama dağılımıdır. Beta dağılımı ise 0 ile 1 arasındaki bir oranı tanımlar.
+Yardım hattına dakikada 3 çağrı geliyor. İlk çağrıyı bekleme süresi $\operatorname{Exp}(3)$ dağılımına sahiptir. Üçüncü çağrıyı ne kadar beklersiniz? Bölüm 5'te $r$'inci başarıyı bekleme süresi negatif binom dağılımına sahipti. Bunun dilim modelindeki limiti gama dağılımıdır. Beta dağılımı ise 0 ile 1 arasındaki bir oranı tanımlar.
 
 ## r'inci olayı bekleme süresi
 
@@ -57,10 +57,10 @@ $r$'inci çağrıyı bekleme süresinin beklenen değeri ve varyansı, tek bir b
 
 Süre $T_3 \sim \operatorname{Gamma}(3, 3)$ dağılımına sahiptir. Yukarıdaki $Q$ kuyruğundan, $\lambda t = 3$ ile şu bulunur:
 $$ \mathbb{P}(T_3 > 1) = e^{-3} \Big( 1 + 3 + \frac{9}{2} \Big) = 8.5 \, e^{-3} \approx 0.423 . $$
-Yani dakikaların $\%42$'sinde masaya en çok iki çağrı gelir. @thm:gamma-mean-variance gereğince beklenen değer $\frac33 = 1$ dakikadır ve standart sapma $\sqrt 3 / 3 \approx 0.58$ dakikadır.
+Yani dakikaların $\%42$'sinde yardım hattına en çok iki çağrı gelir. @thm:gamma-mean-variance gereğince beklenen değer $\frac33 = 1$ dakikadır ve standart sapma $\sqrt 3 / 3 \approx 0.58$ dakikadır.
 :::
 
-Bir karşı örnek: bir ofise dakikada 3 e-posta geliyor ama bunlar öbekler hâlinde geliyor. Ayrık aralıklardaki sayılar bağımsız değildir, bu yüzden üçüncü e-postayı bekleme süresi gama dağılımına sahip değildir.
+Örnek olmayan bir durum: bir ofise dakikada 3 e-posta geliyor ama bunlar öbekler hâlinde geliyor. Ayrık aralıklardaki sayılar bağımsız değildir, bu yüzden üçüncü e-postayı bekleme süresi gama dağılımına sahip değildir.
 
 ## Beta fonksiyonu ve beta dağılımı
 

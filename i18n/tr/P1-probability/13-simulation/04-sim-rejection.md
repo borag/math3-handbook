@@ -44,7 +44,7 @@ burada $F$, $f$'nin dağılım fonksiyonudur. $x \to \infty$ iken bir turda kabu
 
 Turlar bağımsız çekimler kullanır, yani bağımsız denemelerdir ve her biri $\frac1M$ olasılıkla başarıdır. Maliyet $N$, ilk başarının sıra numarasıdır; $\frac1M$ parametreli geometrik bir değişkendir (@def:geometric) ve ortalaması $M$'dir (@prop:dl-geometric-mean-variance). Bu, 1. maddedir.
 
-Madde 2 ve 3 için: $\{N = k, X \le x\}$ olayı, 1 ile $k - 1$ arasındaki turların reddettiğini ve $k$'inci turun $Y_k \le x$ ile kabul ettiğini söyler. Bağımsızlık ve @eq:sim-accept-joint gereğince şu eşitlik vardır:
+Madde 2 ve 3 için: $\{N = k, X \le x\}$ olayı, 1'den $k - 1$'e kadar olan turların reddettiğini ve $k$'inci turun $Y_k \le x$ ile kabul ettiğini söyler. Bağımsızlık ve @eq:sim-accept-joint gereğince şu eşitlik vardır:
 $$ \mathbb{P}(N = k, \ X \le x) = \Big( 1 - \frac1M \Big)^{k-1} \frac{F(x)}{M} = \mathbb{P}(N = k) \, F(x) . $$
 $k \ge 1$ üzerinden toplayın: $\mathbb{P}(X \le x) = F(x)$. Bu, 2. maddedir. O zaman son eşitlik $\mathbb{P}(N = k, X \le x) = \mathbb{P}(N = k) \mathbb{P}(X \le x)$ olur ve bu, $N$ ile $X$'in bağımsızlığıdır (@thm:jd-independence-criterion).
 :::
@@ -75,13 +75,13 @@ $$ \frac{f(x)}{g(x)} = \sqrt{\frac2\pi} \, e^{x - x^2/2} = \sqrt{\frac2\pi} \, e
 Yani $M = \sqrt{2e/\pi} \approx 1.3155$. Test $V \le e^{-(Y - 1)^2/2}$'dir. Sonra her biri $\frac12$ olasılıklı rastgele bir işaret, $+$ ya da $-$, $|Z|$'yi $Z$ yapar. Kabul oranı $1/M \approx 0.760$'tır. Paketin testi $10^5$ örnekte $0.7590$ bulur ve örnekler @sec:sim-testing kısmındaki testi $\Phi$ karşısında geçer.
 :::
 
-Reddetme, $f$ yalnızca bir sabit farkıyla bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. @sec:sim-metropolis kısmında bu tür yoğunluklar Markov zincirleriyle ele alınıyor.
+Reddetme, $f$ yalnızca bir sabit çarpan dışında bilindiğinde de çalışır. Bilinmeyen bir $c > 0$ için $\tilde f = c f$ olsun ve $\tilde f \le \tilde M g$ olsun. $V \tilde M g(Y) \le \tilde f(Y)$ testi, @def:rejection-sampler tanımındaki testin $M = \tilde M / c$ ile yazılmış hâlidir, bu yüzden örnekleyici doğrudur. Yalnızca $\tilde M / c$ maliyeti bilinmez ve bir çalıştırma onu ölçer. @sec:sim-metropolis kısmında bu tür yoğunluklar Markov zincirleriyle ele alınıyor.
 
 ## Düzgün noktalar ve boyutun maliyeti
 
 Bir $B$ kutusunun içindeki $A$ bölgesinde düzgün bir nokta çekmek için, biri $A$ içine düşene kadar $B$ içinde düzgün noktalar çekin. Bu, $f$ ve $g$'nin $A$ ile $B$'nin düzgün yoğunlukları olduğu ve $M = \operatorname{vol}(B) / \operatorname{vol}(A)$ olduğu reddetmedir.
 
-Yüksek boyutta aynı fikir işe yaramaz. $[-1, 1]^{10}$ küpü içindeki birim top için kabul oranı yaklaşık $0.0025$'tir ve 20 boyutta yaklaşık $2.5 \cdot 10^{-8}$'dir, çünkü küpün hacminin çoğu köşelerindedir. @sec:sim-metropolis kısmındaki Metropolis algoritması olağan çıkış yoludur.
+Yüksek boyutta aynı fikir işe yaramaz. $[-1, 1]^{10}$ küpü içindeki birim yuvar için kabul oranı yaklaşık $0.0025$'tir ve 20 boyutta yaklaşık $2.5 \cdot 10^{-8}$'dir, çünkü küpün hacminin çoğu köşelerindedir. @sec:sim-metropolis kısmındaki Metropolis algoritması olağan çıkış yoludur.
 
 ::: pitfall pit:sim-wrong-envelope (Fazla alçak bir zarf)
 Bazı noktalarda $f(x) > M g(x)$ ise örnekleyici yine çalışır ve yine sayılar verir, ama bunların dağılımı yanlıştır. Bu noktalarda kabul olasılığı 1'de kesilir ve çıktı, $\min(f, M g)$ ile orantılı bir yoğunluğa sahip olur. Hiçbir hata iletisi bunu bildirmez. @eq:sim-envelope koşulunu bir ispatla, ya da en azından ince bir ızgarada $\sup f / g$ hesabıyla kontrol edin ve çıktıyı @sec:sim-testing kısmındaki gibi test edin.

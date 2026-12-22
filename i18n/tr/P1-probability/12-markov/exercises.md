@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:markov-weather-paths {level=1}
-@ex:markov-weather örneğindeki hava zincirinde bugün güneşli.
+@ex:markov-weather örneğindeki hava durumu zincirinde bugün güneşli.
 
 1. Sonraki üç günün bulutlu, bulutlu, yağmurlu olma olasılığını bulun.
 2. @ex:markov-weather-two örneğindeki $P^2$ satırından yararlanarak üç gün sonra yağmur yağma olasılığını, yani $P^3(0, 2)$ değerini bulun.
@@ -39,7 +39,7 @@ $(X_n)$, $\{1, 2, 3\}$ üzerinde $1 \to 2 \to 3 \to 1$ biçiminde 1 olasılıkla
 :::
 
 ::: exercise exr:markov-patterns {level=2}
-Adil bir madenî para atın.
+Hilesiz bir madenî para atın.
 
 1. Tura, yazı örüntüsü görünene kadar ortalama atış sayısının 4 olduğunu birinci adım analizi ile gösterin.
 2. Üst üste üç tura gelene kadar ortalama atış sayısını bulun.
@@ -47,7 +47,7 @@ Adil bir madenî para atın.
 :::
 
 ::: exercise exr:markov-reflecting-walk {level=2}
-$\{0, 1, \dots, N\}$ üzerindeki bir yürüyüş 0'dan 1'e 1 olasılıkla, $0 < i < N$ için $i$'den $i \pm 1$'e ise ikişer $\frac12$ olasılıkla gider. $k_i$, $i$'den $N$'ye ulaşmanın ortalama süresi olsun. Birinci adım denklemlerini yazın ve $k_i = N^2 - i^2$ olduğunu gösterin. Demek ki 0'dan başlayan bir yürüyüş $N$ uzaklığına ulaşmak için ortalamada $N^2$ adım ister.
+$\{0, 1, \dots, N\}$ üzerindeki bir yürüyüş 0'dan 1'e 1 olasılıkla, $0 < i < N$ için $i$'den $i \pm 1$'e ise $\frac12$'şer olasılıkla gider. $k_i$, $i$'den $N$'ye ulaşmanın ortalama süresi olsun. Birinci adım denklemlerini yazın ve $k_i = N^2 - i^2$ olduğunu gösterin. Demek ki 0'dan başlayan bir yürüyüş $N$ uzaklığına ulaşmak için ortalamada $N^2$ adım ister.
 :::
 
 ::: exercise exr:markov-period-gcd {level=2}
@@ -58,7 +58,7 @@ Bir $i$ durumu, geçiş çizgesinde uzunlukları 3 ve 5 olan iki döngü üzerin
 $(X_n)$, $\mathbb{Z}$ üzerinde $P(i, i + 1) = p$ ve $P(i, i - 1) = q = 1 - p$ olan yürüyüş olsun, $p \ne \frac12$.
 
 1. $P^{2n}(0, 0) = \binom{2n}{n} (pq)^n \le (4pq)^n$ olduğunu ve $4pq < 1$ olduğunu gösterin.
-2. @thm:recurrence-criterion ile yürüyüşün geçici olduğunu sonuçlandırın.
+2. @thm:recurrence-criterion ile yürüyüşün geçici olduğu sonucuna varın.
 3. Sonucu güçlü büyük sayılar yasası ile açıklayın.
 :::
 
@@ -91,7 +91,7 @@ Boş bir satranç tahtasında bir şah, her adımda yasal hamleleri arasından d
 :::
 
 ::: exercise exr:markov-lean {level=2 lean=true}
-Mathlib'de `Matrix.rowStochastic R n`, girdileri negatif olmayan ve satırları 1'e toplanan kare matrislerin kümesidir. Bunlar, sonlu bir küme üzerinde @def:transition-matrix tanımındaki geçiş matrisleridir. Bu küme, matris çarpımı altında matrislerin bir alt monoididir. İspatları tamamlayın.
+Mathlib'de `Matrix.rowStochastic R n`, elemanları negatif olmayan ve satırları 1'e toplanan kare matrislerin kümesidir. Bunlar, sonlu bir küme üzerinde @def:transition-matrix tanımındaki geçiş matrisleridir. Bu küme, matris çarpımı altında matrislerin bir alt monoididir. İspatları tamamlayın.
 
 ```lean
 open Matrix
@@ -114,7 +114,7 @@ Sonra ikinci örneğin bölümün hangi önermesini ifade ettiğini ve birinci �
 :::
 
 ::: exercise exr:markov-pagerank-compute {level=2 compute=true}
-`examples/P1/markov` içindeki `Google` ve `PowerIteration` fonksiyonlarını, @ex:markov-pagerank örneğindeki web üzerinde $d = 0.5$, $0.85$ ve $0.99$ sönümleme değerleriyle ve $10^{-12}$ toleransıyla kullanın. Her $d$ için PageRank'i ve adım sayısını yazın. $d$ büyüdükçe 3, 4 ve 5 numaralı sayfaların sıraları nasıl değişir ve neden?
+`examples/P1/markov` içindeki `Google` ve `PowerIteration` fonksiyonlarını, @ex:markov-pagerank örneğindeki web üzerinde $d = 0.5$, $0.85$ ve $0.99$ sönümleme değerleriyle ve $10^{-12}$ toleransıyla kullanın. Her $d$ için PageRank'i ve adım sayısını yazın. $d$ büyüdükçe 3, 4 ve 5 numaralı sayfaların PageRank değerleri nasıl değişir ve neden?
 :::
 
 ::: exercise exr:markov-return-compute {level=2 compute=true}
@@ -151,13 +151,13 @@ Bu alıştırma, @thm:polya-recurrence teoreminin ispatını $d = 3$ için tamam
 
 1. En büyük değerin $i$, $j$, $k$ en çok 1 farkla birbirinden ayrıldığında alındığını gösterin. İpucu: $i \ge j + 2$ ise $(i, j, k)$ ve $(i - 1, j + 1, k)$ için terimleri karşılaştırın.
 2. Stirling formülünü (@thm:stirling) kullanarak bir $c$ sabiti ve her $n \ge 1$ için $Q_n \le \frac{c}{n}$ olduğunu gösterin.
-3. $\mathbb{Z}^3$ üzerindeki yürüyüş için $\sum_n P^{2n}(0, 0) < \infty$ olduğunu sonuçlandırın.
+3. $\mathbb{Z}^3$ üzerindeki yürüyüş için $\sum_n P^{2n}(0, 0) < \infty$ sonucuna varın.
 4. Pólya ayrıca her $d \ge 3$ için $\mathbb{Z}^d$ üzerindeki yürüyüşün geçici olduğunu ispatladı. Argümanı $\mathbb{Z}^4$'e uyarlayın.
 :::
 
 ## Konuşalım
 
 1. Bir masa oyununda bir pul, zar atışıyla ilerliyor. Pulun konumu bir Markov zinciri midir? Oynanan kâğıtların geri konmadığı bir kâğıt oyunu için ne dersiniz?
-2. Hava zinciri tersinir değildir. Gerçek hava tersinir midir? Geriye doğru oynatılan bir gökyüzü filmi neye benzerdi?
+2. Hava durumu zinciri tersinir değildir. Gerçek hava tersinir midir? Geriye doğru oynatılan bir gökyüzü filmi neye benzerdi?
 3. PageRank, önemli sayfaların bağlantı verdiği bir sayfanın önemli olduğunu söyler. Bu tanım döngüsel midir? Durağan dağılım bunu nasıl çözer?
 4. Zengin bir kumarhaneye karşı adil bir oyun oynayan kumarbaz 1 olasılıkla iflas eder, ama servetinin ortalaması başlangıç değerinde kalır. İkisi birden nasıl doğru olabilir?

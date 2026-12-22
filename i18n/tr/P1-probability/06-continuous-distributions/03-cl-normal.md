@@ -48,7 +48,7 @@ Normal dağılıma yakın değişkenlere örnekler:
 - 100 zarın gösterdiği sayıların toplamı (Bölüm 11 nedenini açıklar);
 - sıvı içindeki küçük bir parçacığın bir süre sonra tek bir eksen boyunca konumu.
 
-Bir karşı örnek: rastgele seçilen bir kişinin geliri. Yoğunluğun sağda uzun bir kuyruğu vardır ve simetrik değildir. @sec:cl-normal-functions kısmındaki log-normal dağılım gelirlere daha iyi uyar.
+Örnek olmayan bir durum: rastgele seçilen bir kişinin geliri. Yoğunluğun sağda uzun bir kuyruğu vardır ve simetrik değildir. @sec:cl-normal-functions kısmındaki log-normal dağılım gelirlere daha iyi uyar.
 
 ## Ortalama, varyans ve afin dönüşümler
 

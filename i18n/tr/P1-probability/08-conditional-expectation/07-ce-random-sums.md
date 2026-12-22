@@ -56,14 +56,14 @@ Birçok kullanımda $N$ terimlerden bağımsız değildir. Bir kumarbaz, bir kur
 Hilesiz bir zarı ilk 6 gelene kadar atın ve $S$, 6 dahil bütün atışların toplamı olsun. Atış sayısı $N$, $\mathbb{E}[N] = 6$ olan bir durma zamanıdır, bu yüzden $\mathbb{E}[S] = 6 \cdot 3.5 = 21$ olur. Kontrol: 6'dan önceki $N - 1$ atış $\{1, \dots, 5\}$ üzerinde düzgündür ve ortalaması 3'tür, bu yüzden $\mathbb{E}[S] = 3 \cdot 5 + 6 = 21$.
 :::
 
-İşte bir karşı örnek. $X_1, X_2, \dots$, $\mathbb{P}(X_i = 1) = \mathbb{P}(X_i = 0) = \frac12$ olan bağımsız adil bitler olsun. $X_2 = 1$ ise $N = 2$, değilse $N = 1$ olsun. Bu $N$ ileriye bakar: ilk bitten sonra durup durmayacağına karar vermek için ikinci biti okur. O zaman her iki durumda da $S = X_1 + X_2$ olur, bu yüzden $\mathbb{E}[S] = 1$ çıkar. Ama $\mathbb{E}[N] \, \mu = \frac32 \cdot \frac12 = \frac34$. Özdeşlik tutmaz.
+İşte örnek olmayan bir durum. $X_1, X_2, \dots$, $\mathbb{P}(X_i = 1) = \mathbb{P}(X_i = 0) = \frac12$ olan bağımsız hilesiz bitler olsun. $X_2 = 1$ ise $N = 2$, değilse $N = 1$ olsun. Bu $N$ ileriye bakar: ilk bitten sonra durup durmayacağına karar vermek için ikinci biti okur. O zaman her iki durumda da $S = X_1 + X_2$ olur, bu yüzden $\mathbb{E}[S] = 1$ çıkar. Ama $\mathbb{E}[N] \, \mu = \frac32 \cdot \frac12 = \frac34$. Özdeşlik tutmaz.
 
 ::: pitfall pit:ce-wald-independence (N'nin terimlere nasıl bağlı olduğunu kontrol edin)
-Wald özdeşliği, $N$'nin terimlerden bağımsız olmasını ya da bir durma zamanı olmasını ve $\mathbb{E}[N] < \infty$ koşulunu ister. Karşı örnekteki gibi gelecekteki terimlere bakan bir sayı için $\mathbb{E}[S] = \mathbb{E}[N] \mu$ eşitliğini kullanmayın. Varyans formülü de $N$'nin terimlerden bağımsız olmasını ister: durma zamanı için tutmayabilir (@exr:ce-random-sum-variance).
+Wald özdeşliği, $N$'nin terimlerden bağımsız olmasını ya da bir durma zamanı olmasını ve $\mathbb{E}[N] < \infty$ koşulunu ister. Yukarıdaki örnek olmayan durumdaki gibi gelecekteki terimlere bakan bir sayı için $\mathbb{E}[S] = \mathbb{E}[N] \mu$ eşitliğini kullanmayın. Varyans formülü de $N$'nin terimlerden bağımsız olmasını ister: durma zamanı için tutmayabilir (@exr:ce-random-sum-variance).
 :::
 
 ::: check chk:ce-random-sums
 1. Bir otobüs $N$ yolcu taşıyor, $\mathbb{E}[N] = 30$ ve $\operatorname{Var}(N) = 25$, ve her yolcu 2 avro ödüyor. Hasılatın ortalamasını ve varyansını bulun. Her yolcu, diğerlerinden bağımsız olarak $\frac12$'şer olasılıkla 2 ya da 3 avro öderse ne olur?
-2. Adil bir madenî parayı ilk tura gelene kadar atın ve $S$, yazı sayısı olsun. $X_i$, $i$'inci atışta yazının göstergesi olmak üzere Wald özdeşliğini kullanın.
+2. Hilesiz bir madenî parayı ilk tura gelene kadar atın ve $S$, yazı sayısı olsun. $X_i$, $i$'inci atışta yazının göstergesi olmak üzere Wald özdeşliğini kullanın.
 3. $N$, ilk turadan önceki atış olsun. $N$ neden bir durma zamanı değildir?
 :::

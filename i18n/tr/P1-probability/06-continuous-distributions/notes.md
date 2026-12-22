@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Normal eğri önce bir yaklaşım olarak ortaya çıktı. 1733'te Abraham de Moivre, adil bir madenî paranın çok sayıda atışı için binom olasılıklarının $e^{-x^2/2}$ biçimindeki bir eğriye yakın durduğunu gösterdi. Sonucu, şans üzerine yazdığı kitabın sonraki baskılarında yayımladı [@demoivre1756]. Bölüm 11, onun sonucunu merkezî limit teoreminin bir özel durumu olarak ispatlar. 1809'da Carl Friedrich Gauss aynı eğriyi ölçüm hatalarının dağılımı olarak aldı ve bundan, gezegen yörüngeleri için en küçük kareler yöntemini türetti [@gauss1809]. Stephen Stigler (1986) bu tarihi ayrıntılı olarak anlatır [@stigler1986].
+Normal eğri önce bir yaklaşım olarak ortaya çıktı. 1733'te Abraham de Moivre, hilesiz bir madenî paranın çok sayıda atışı için binom olasılıklarının $e^{-x^2/2}$ biçimindeki bir eğriye yakın durduğunu gösterdi. Sonucu, şans üzerine yazdığı kitabın sonraki baskılarında yayımladı [@demoivre1756]. Bölüm 11, onun sonucunu merkezî limit teoreminin bir özel durumu olarak ispatlar. 1809'da Carl Friedrich Gauss aynı eğriyi ölçüm hatalarının dağılımı olarak aldı ve bundan, gezegen yörüngeleri için en küçük kareler yöntemini türetti [@gauss1809]. Stephen Stigler (1986) bu tarihi ayrıntılı olarak anlatır [@stigler1986].
 
 1860'ta James Clerk Maxwell bu dağılımı bir gazın moleküllerine uyguladı [@maxwell1860]. @exr:cl-maxwell onun akıl yürütmesini izler.
 

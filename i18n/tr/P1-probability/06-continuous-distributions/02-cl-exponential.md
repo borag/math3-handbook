@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:dl-rare-events kısmındaki yardım masasına dönün. Orada çağrılar rastgele anlarda, dakikada ortalama 3 kez geliyordu. Küçük zaman dilimleri modelinde ilk çağrıyı beklemenin kuyruğu $\mathbb{P}(T_n > t) = (1 - 3/n)^{\lfloor nt \rfloor}$ idi ve bu, $e^{-3t}$'ye yakınsar (@prop:dl-slots-limit). Bu limit, yoğunluğu olan bir dağılımın, yani üstel dağılımın kuyruğudur. Üstel dağılım, önceden haber vermeden gelen olayları beklemeyi anlatır.
+@sec:dl-rare-events kısmındaki yardım hattına dönün. Orada çağrılar rastgele anlarda, dakikada ortalama 3 kez geliyordu. Küçük zaman dilimleri modelinde ilk çağrıyı beklemenin kuyruğu $\mathbb{P}(T_n > t) = (1 - 3/n)^{\lfloor nt \rfloor}$ idi ve bu, $e^{-3t}$'ye yakınsar (@prop:dl-slots-limit). Bu limit, yoğunluğu olan bir dağılımın, yani üstel dağılımın kuyruğudur. Üstel dağılım, önceden haber vermeden gelen olayları beklemeyi anlatır.
 
 ## Tanım
 
@@ -29,7 +29,7 @@ ve $x < 0$ için $F(x) = 0$ olur. Bölüm 3 bu dağılımla, düzgün bir deği�
 
 İdeal durumda üstel değişken örnekleri şunlardır:
 
-- çağrılar sabit bir hızla rastgele anlarda geldiğinde, bir yardım masasında bir sonraki çağrıya kalan süre;
+- çağrılar sabit bir hızla rastgele anlarda geldiğinde, bir yardım hattında bir sonraki çağrıya kalan süre;
 - radyoaktif bir atomun ömrü;
 - bir Geiger sayacının iki tıklaması arasındaki süre;
 - aşınmadan değil, rastlantı sonucu bozulan bir elektronik parçanın ömrü.
@@ -105,7 +105,7 @@ Bellek yokluğu, hıza ikinci bir anlam verir. Küçük bir $h > 0$ için şu ge
 $$ \mathbb{P}(X \le s + h \mid X > s) = 1 - e^{-\lambda h} = \lambda h + O(h^2) . $$
 Yani uzunluğu $h$ olan her kısa aralıkta, hâlâ çalışan bir parça yaşı ne olursa olsun yaklaşık $\lambda h$ olasılıkla bozulur. $[0, \infty)$ üzerinde yoğunluğu olan dağılımlar arasında yalnızca üstel dağılımların belleği yoktur (@exr:cl-memoryless-characterization).
 
-Bir karşı örnek: sabit bir tarifeyle her 10 dakikada bir gelen otobüsü bekleme süresi, @sec:cl-uniform kısmında gördüğümüz gibi $\operatorname{Unif}(0, 10)$ dağılımına sahiptir. 9 dakika bekledikten sonra otobüs kesinlikle bir dakika içinde gelir. Geçmiş bekleme, gelecek bekleme hakkında çok şey söyler.
+Örnek olmayan bir durum: sabit bir tarifeyle her 10 dakikada bir gelen otobüsü bekleme süresi, @sec:cl-uniform kısmında gördüğümüz gibi $\operatorname{Unif}(0, 10)$ dağılımına sahiptir. 9 dakika bekledikten sonra otobüs kesinlikle bir dakika içinde gelir. Geçmiş bekleme, gelecek bekleme hakkında çok şey söyler.
 
 ## Birkaç olaydan ilki
 

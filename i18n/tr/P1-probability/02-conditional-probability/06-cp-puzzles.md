@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Olasılıktaki bazı bilmeceler uzun tartışmalar başlatır ve iki taraftaki insanlar da kendinden emindir. Çoğunda iki taraf, çoğu zaman bunu söylemeden, farklı modeller kullanır. Her model net bir cevap verir ve model yazıldığında tartışma biter. Bu kısım böyle üç bilmeceye bakıyor. Yöntem her seferinde aynıdır: sonuçları sıralayın, her birine hikâyeden olasılığını verin, öğrendiğimiz olayı adlandırın ve ona koşullayın.
+Olasılıktaki bazı bilmeceler uzun tartışmalar başlatır ve iki taraftaki insanlar da kendinden emindir. Çoğunda iki taraf, çoğu zaman bunu söylemeden, farklı modeller kullanır. Her model net bir cevap verir ve model yazıldığında tartışma biter. Bu kısım böyle üç bilmeceye bakıyor. Yöntem her seferinde aynıdır: sonuçları listeleyin, her birine hikâyeden olasılığını verin, öğrendiğimiz olayı adlandırın ve ona koşullayın.
 
 ## Üç kapı {#sec:cp-three-doors}
 
 Bir yarışma programında üç kapalı kapı var. Birinin arkasında bir araba, ötekilerin arkasında keçiler var. Siz 1. kapıyı seçersiniz. Arabanın yerini bilen sunucu, diğer kapılardan birini açar ve bir keçi gösterir, diyelim 3. kapıyı. Sonra sunucu sorar: 2. kapıya geçmek ister misiniz? Bilmece 1975'te bir istatistik dergisine yazılan bir mektupta ortaya atıldı [@selvin1975]. Popüler bir dergi 1990'da bunu yayımlayınca binlerce okuyucu, iki kapı kaldığı ve her birinin olasılığı $1/2$ olduğu için değiştirmenin işe yaramayacağını yazdı.
 
-Cevap sunucunun kurallarına bağlıdır, bu yüzden onları yazıyoruz. Araba her kapının arkasında $1/3$ olasılıkla bulunur. Sunucu her zaman sizin seçmediğiniz ve keçi saklayan bir kapıyı açar. Diğer iki kapının ikisinde de keçi varsa (araba 1. kapının arkasındaysa), sunucu adil bir madenî parayla birini seçer. Bir sonuç bir ikilidir: arabanın kapısı $C$ ve sunucunun açtığı kapı $O$. @fig:cp-monty-hall-tree ağacı çiziyor.
+Cevap sunucunun kurallarına bağlıdır, bu yüzden onları yazıyoruz. Araba her kapının arkasında $1/3$ olasılıkla bulunur. Sunucu her zaman sizin seçmediğiniz ve keçi saklayan bir kapıyı açar. Diğer iki kapının ikisinde de keçi varsa (araba 1. kapının arkasındaysa), sunucu hilesiz bir madenî parayla birini seçer. Bir sonuç bir ikilidir: arabanın kapısı $C$ ve sunucunun açtığı kapı $O$. @fig:cp-monty-hall-tree ağacı çiziyor.
 
 ::: figure fig:cp-monty-hall-tree {fig=p1-monty-hall-tree width=0.9}
 Üç kapı bir ağaç olarak, 1. kapıyı seçtiğinizde. İlk düzey arabanın kapısı, ikinci düzey sunucunun açtığı kapıdır. “Sunucu 3. kapıyı açar” yapraklarının (vurgu renginde) olasılıkları $1/6$ (araba 1. kapının arkasında) ve $1/3$'tür (araba 2. kapının arkasında). Sunucunun 3. kapıyı açtığı bilindiğinde araba $2/3$ olasılıkla 2. kapının arkasındadır.
@@ -33,7 +33,7 @@ Bir ailenin iki çocuğu var. Erkek (boy) için B, kız (girl) için G yazın. �
 ::: example ex:cp-two-children (Tek soruya üç cevap)
 1. En az bir çocuğun erkek olduğunu öğreniyorsunuz. Olay $\{\mathrm{BB}, \mathrm{BG}, \mathrm{GB}\}$'dir ve $\mathbb{P}(\mathrm{BB} \mid \text{en az bir erkek}) = (1/4)/(3/4) = 1/3$.
 2. Büyük çocuğun erkek olduğunu öğreniyorsunuz. Olay $\{\mathrm{BB}, \mathrm{BG}\}$'dir ve cevap $(1/4)/(1/2) = 1/2$'dir.
-3. İki çocuktan birini rastgele seçerek tanışıyorsunuz ve bu bir erkek. Şimdi bir sonuç, bir sıra ile tanıştığınız çocuğun birlikte alınmasıdır: her birinin olasılığı $1/8$ olan sekiz sonuç. Bunların dördünde bir erkekle tanışırsınız: $\mathrm{BB}$'nin iki sonucu ile $\mathrm{BG}$ ve $\mathrm{GB}$'nin birer sonucu. Dördünden ikisi $\mathrm{BB}$'dedir, bu yüzden cevap $(2/8)/(4/8) = 1/2$'dir.
+3. İki çocuktan rastgele seçilen biriyle tanışıyorsunuz ve bu bir erkek. Şimdi bir sonuç, bir sıra ile tanıştığınız çocuğun birlikte alınmasıdır: her birinin olasılığı $1/8$ olan sekiz sonuç. Bunların dördünde bir erkekle tanışırsınız: $\mathrm{BB}$'nin iki sonucu ile $\mathrm{BG}$ ve $\mathrm{GB}$'nin birer sonucu. Dördünden ikisi $\mathrm{BB}$'dedir, bu yüzden cevap $(2/8)/(4/8) = 1/2$'dir.
 :::
 
 Birinci ve üçüncü hikâyelerin ikisi de “ailede bir erkek var” diyor gibi görünür, ama bunlar farklı modellerde farklı olaylardır. Birincide biri iki çocuğa da baktı ve çiftle ilgili bir olguyu bildirdi. Üçüncüde siz bir çocuğu gördünüz. Bir olguyu öğrenme biçiminiz modelin parçasıdır.

@@ -52,8 +52,8 @@ $N$, tura gelme olasılığı $q \in (0, 1]$ olan bir madenî parayı ilk turaya
 $n$ topu $n$ kutuya atın. Her top, diğer toplardan bağımsız olarak, düzgün rastgele seçilen bir kutuya gitsin.
 
 1. Gösterge değişkenleri kullanarak boş kutuların beklenen sayısının $n (1 - \frac1n)^n$ olduğunu gösterin.
-2. Bu sayının $n$'ye bölümünün $\frac1e$'ye yaklaştığını gösterin.
-3. İçinde tam bir top bulunan kutuların beklenen sayısını bulun.
+2. Bu sayının $n$'ye bölümünün $\frac1e$'ye yakınsadığını gösterin.
+3. İçinde tam olarak bir top bulunan kutuların beklenen sayısını bulun.
 :::
 
 ::: exercise exr:exp-best-constant {level=2}
@@ -72,7 +72,7 @@ $X$, $\lambda > 0$ hızıyla üstel olsun. $k$ üzerinden tümevarımla ve kısm
 Bu alıştırma `examples/P1/runningmean` paketini kullanır.
 
 1. $U$, $(0, 1)$ aralığında düzgün olsun. $\tan(\pi(U - \frac12))$ değişkeninin dağılım fonksiyonunun $\frac12 + \frac1\pi \arctan x$ olduğunu, yani Cauchy dağılımına sahip olduğunu gösterin.
-2. $10^6$ Cauchy örneğinin ve $10^6$ standart normal örneğin hareketli ortalamalarını hesaplayan bir program yazın. Bunları $n = 10, 100, \ldots, 10^6$ için yazdırın ve @sec:exp-densities kısmındaki tabloyla karşılaştırın.
+2. $10^6$ Cauchy örneğinin ve $10^6$ standart normal örneğin birikimli ortalamalarını hesaplayan bir program yazın. Bunları $n = 10, 100, \ldots, 10^6$ için yazdırın ve @sec:exp-densities kısmındaki tabloyla karşılaştırın.
 3. Her biri 1000 örnekten oluşan 400 çalıştırma yapın ve iki dağılım için de son ortalaması $[-1, 1]$ dışında kalan çalıştırmaları sayın. Sayıları açıklayın.
 :::
 
@@ -105,7 +105,7 @@ $f(x) = \frac{1}{\pi(1 + x^2)}$ Cauchy yoğunluğu olsun.
 
 1. Her $b > 0$ için $\int_{-b}^{b} x f(x) \, dx = 0$ olduğunu gösterin.
 2. $b \to \infty$ iken $\int_{-b}^{2b} x f(x) \, dx \to \frac{\ln 2}{\pi}$ olduğunu gösterin.
-3. Her $L$ sayısı için, uçları sonsuza götürmenin integrallerin $L$'ye yaklaşacağı bir yolunu bulun. Bunun, Cauchy dağılımının ortalamasının olmadığını neden gösterdiğini açıklayın.
+3. Her $L$ sayısı için, uçları sonsuza götürmenin integrallerin $L$'ye yakınsayacağı bir yolunu bulun. Bunun, Cauchy dağılımının ortalamasının olmadığını neden gösterdiğini açıklayın.
 4. $0 < r < 1$ için $\mathbb{E}[|X|^r] < \infty$ olduğunu gösterin.
 :::
 
@@ -124,16 +124,16 @@ $\mathbb{P}(X = 0) > 0$ durumuna dikkat edin. @prop:exp-lower-moments ile karş�
 ::: exercise exr:exp-st-petersburg {level=4 source=feller1945}
 @sec:exp-tail kısmındaki St Petersburg oyununda bir oyunun ödemesi $Y = 2^N$'dir [@bernoulli1738]. $S_n$, $n$ bağımsız oyunun toplam ödemesi olsun. William Feller 1945'te $\frac{S_n}{n \log_2 n} \to 1$ olduğunu olasılıkta yakınsama anlamında gösterdi: her $\varepsilon > 0$ için $\mathbb{P}\big(\big|\frac{S_n}{n \log_2 n} - 1\big| > \varepsilon\big) \to 0$.
 
-1. $b_n = n \log_2 n$ olsun ve her ödemeyi $b_n$ noktasında kesin: $Y \le b_n$ ise $Y' = Y$, değilse $Y' = 0$. $n$ ödemeden bazılarının $b_n$'yi aşma olasılığının 0'a yaklaştığını gösterin.
+1. $b_n = n \log_2 n$ olsun ve her ödemeyi $b_n$ noktasında kesin: $Y \le b_n$ ise $Y' = Y$, değilse $Y' = 0$. $n$ ödemeden en az birinin $b_n$'yi aşma olasılığının 0'a yakınsadığını gösterin.
 2. $\mathbb{E}[Y'] = \log_2 b_n + O(1)$ ve $\operatorname{Var}(Y') \le \mathbb{E}[Y'^2] \le 2 b_n$ olduğunu gösterin.
 3. Kesilmiş ödemelerin toplamı $S_n'$ için Chebyshev eşitsizliğini ve bağımsız değişkenlerin varyanslarının toplandığı bilgisini (Bölüm 7) kullanarak ispatı bitirin.
-4. $n$ oyun oynarken sonuç, her oyun için adil bir fiyat hakkında ne söylüyor?
+4. Sonuç, $n$ oyun oynadığınızda oyun başına adil fiyat hakkında ne söylüyor?
 :::
 
 ## Konuşalım
 
-- Hiç 3.5 göstermeyen bir zar için 3.5 ortalamasının neden anlamlı olduğunu bir arkadaşınıza açıklayın. @fig:exp-balance içindeki terazi resmini kullanın.
+- Hiç 3.5 göstermeyen bir zar için 3.5 ortalamasının neden anlamlı olduğunu bir arkadaşınıza açıklayın. @fig:exp-balance içindeki denge resmini kullanın.
 - Bir arkadaşınızla tartışın: St Petersburg oyununu bir kez oynamak için 20 avro öder miydiniz? Peki bir milyon oyun için oyun başına 20 avro? Cevaplarınızı @sec:exp-tail kısmındaki üç cevapla karşılaştırın.
 - Olasılık bilmeyen birine “ortalama gelir” ile “tipik bir gelir” arasındaki farkı açıklayın. Bir kasabaya bir milyarder taşındığında bu ikisinden hangisi daha çok değişir?
 - Haberlerde yalnızca ortalama olarak verilen bir nicelik bulun. Yayılımı hakkında neyi bilmeniz gerekirdi? Başka veri olmadan ortalamanın size ne söylediğini söylemek için Chebyshev eşitsizliğini kullanın.
-- Küçük proje: 100 bekleme süresi toplayın (otobüs, asansör ya da bir web sayfası için). Hareketli ortalamayı ve standart sapmayı hesaplayın, hareketli ortalamayı $n$'ye karşı çizin ve bir değere oturup oturmadığını gösterin.
+- Küçük proje: 100 bekleme süresi toplayın (otobüs, asansör ya da bir web sayfası için). Birikimli ortalamayı ve standart sapmayı hesaplayın, birikimli ortalamayı $n$'ye karşı çizin ve bir değere oturup oturmadığını gösterin.

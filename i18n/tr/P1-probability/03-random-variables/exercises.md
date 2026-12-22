@@ -25,7 +25,7 @@ $0 \le x \le 2$ için $f(x) = c x^2$ ve başka her yerde $f(x) = 0$ olsun.
 ::: exercise exr:rv-events-preimage {level=1}
 Hilesiz bir zar atın. Yani $\Omega = \{1, 2, \ldots, 6\}$ olsun ve düzgün olasılık alın. $X(\omega) = (\omega - 3)^2$ olsun.
 
-1. $X$'in değerlerini sıralayın ve olasılık kütle fonksiyonunu bulun.
+1. $X$'in değerlerini listeleyin ve olasılık kütle fonksiyonunu bulun.
 2. $\{X \le 1\}$, $\{X = 4\}$ ve $\{X \in (0.5, 5)\}$ olaylarını $\Omega$'nın alt kümeleri olarak yazın ve olasılıklarını bulun.
 3. $\{X \in B\} = \{1, 5\}$ olacak şekilde bir Borel kümesi $B$ bulun. $\{X \in B\} = \{1\}$ olacak şekilde bir Borel kümesi $B$ var mıdır?
 :::
@@ -133,7 +133,7 @@ $X$'in sürekli bir dağılım fonksiyonu $F$ olsun.
 
 1. Her $u \in (0, 1)$ için $\mathbb{P}(F(X) \le u) = u$ olduğunu gösterin. İpucu: $F(x) = u$ olan en büyük nokta $x$ olsun.
 2. $F(X)$'in $[0, 1]$ üzerinde düzgün olduğu sonucunu çıkarın.
-3. $X$, adil bir madenî paranın bir atışındaki tura sayısı olsun. Yani tura için $X = 1$, yazı için $X = 0$ olsun. $F(X)$'in dağılımını bulun ve düzgün olmadığını gösterin.
+3. $X$, hilesiz bir madenî paranın bir atışındaki tura sayısı olsun. Yani tura için $X = 1$, yazı için $X = 0$ olsun. $F(X)$'in dağılımını bulun ve düzgün olmadığını gösterin.
 :::
 
 ::: exercise exr:rv-jumps-countable {level=3}
@@ -162,7 +162,7 @@ $F$ bir dağılım fonksiyonu ve $F^{-1}$ onun kantil fonksiyonu olsun.
 :::
 
 ::: exercise exr:rv-cantor {level=4 source=cantor1884}
-@thm:cp-coin-tossing teoremindeki gibi adil bir madenî parayı sonsuza kadar atın. $k$'inci atış tura ise $B_k = 1$, değilse $B_k = 0$ olsun ve $X$ şöyle tanımlansın:
+@thm:cp-coin-tossing teoremindeki gibi hilesiz bir madenî parayı sonsuza kadar atın. $k$'inci atış tura ise $B_k = 1$, değilse $B_k = 0$ olsun ve $X$ şöyle tanımlansın:
 $$ X = \sum_{k=1}^{\infty} \frac{2 B_k}{3^k} . $$
 $X$ noktasının 3 tabanındaki basamakları 0 ve 2'dir ve madenî para tarafından seçilir.
 

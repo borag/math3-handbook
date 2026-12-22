@@ -10,15 +10,15 @@ reviewed_by: ""
 Her maddede dağılımı adlandırın, sonra olasılığı hesaplayın.
 
 1. Hilesiz bir madenî paranın 6 atışında en az 2 tura.
-2. Hilesiz bir zarın 10 atışında tam 4 altı.
+2. Hilesiz bir zarın 10 atışında tam olarak 4 altı.
 3. Hilesiz bir zarın dördüncü atışında ilk altının gelmesi.
-4. $X \ge 3$; burada $X$, $\operatorname{Poisson}(1.5)$ ile modellenen bir futbol maçındaki gol sayısıdır.
+4. $X \ge 3$; burada $X$, bir futbol maçındaki gol sayısıdır ve $\operatorname{Poisson}(1.5)$ ile modellenir.
 :::
 
 ::: exercise exr:dl-lotto-prizes {level=1}
 @ex:dl-lotto örneğindeki piyangoda bir oyuncu en az 3 doğru sayıyla ödül kazanıyor.
 
-1. Tam 4 ve tam 5 doğru sayı olasılıklarını bulun.
+1. Tam olarak 4 ve tam olarak 5 doğru sayı olasılıklarını bulun.
 2. Ödül kazanma olasılığını bulun.
 3. @prop:dl-hypergeometric-mean-variance ile doğru sayıların ortalama sayısını bulun.
 :::
@@ -74,7 +74,7 @@ $N \sim \operatorname{Geom}(p)$ olsun.
 
 ::: exercise exr:dl-hypergeometric-symmetry {level=2}
 1. $\operatorname{Hyp}(N, K, n)$ ve $\operatorname{Hyp}(N, n, K)$ dağılımlarının, binom katsayılarıyla yapılan bir hesapla aynı dağılım olduğunu gösterin.
-2. Eşitliği hesap yapmadan açıklayın: $N$ topun $K$ tanesini kırmızıya boyayın ve bunların $n$ tanesini çekilmiş diye işaretleyin.
+2. Eşitliği hesap yapmadan açıklayın: $N$ topun $K$ tanesini kırmızıya boyayın ve $N$ topun $n$ tanesini çekilmiş diye işaretleyin.
 3. @prop:dl-hypergeometric-mean-variance önermesindeki varyans formülünün $K$ ve $n$ bakımından simetrik olduğunu kontrol edin.
 :::
 
@@ -100,7 +100,7 @@ Bu alıştırma `examples/P1/horsekick` paketini kullanır.
 
 1. `Deaths` tablosunda `Fit` ve `Expected` fonksiyonlarını çalıştırın ve @sec:dl-rare-events kısmındaki sayıları kontrol edin.
 2. $0$, $1$, $2$ ve “3 ya da daha çok” hücreleri üzerinde $(\text{gözlenen} - \text{öngörülen})^2 / \text{öngörülen}$ toplamını hesaplayan bir fonksiyon yazın.
-3. $\operatorname{Poisson}(0.61)$ dağılımından 200 birlik-yılından oluşan 10 000 tablo simüle edin, her birini yeniden uydurun ve toplamını hesaplayın. Toplamların hangi oranı gerçek verinin 0.32 değerine eşit ya da ondan büyüktür? Bu oran uyum hakkında ne söyler?
+3. $\operatorname{Poisson}(0.61)$ dağılımından 200 birlik-yılından oluşan 10 000 tablo simüle edin, her birine yeniden bir Poisson dağılımı uydurun ve toplamını hesaplayın. Toplamların hangi oranı gerçek verinin 0.32 değerine eşit ya da ondan büyüktür? Bu oran uyum hakkında ne söyler?
 :::
 
 ::: exercise exr:dl-poisson-sum {level=3}
@@ -136,17 +136,17 @@ $X \sim \operatorname{Bin}(n, p)$ olsun.
 :::
 
 ::: exercise exr:dl-horse-kicks-corps {level=4 source=bortkiewicz1898}
-Bortkiewicz 10 ordu birliğini 20 yıl boyunca birleştirdi [@bortkiewicz1898]. Birliklerin riskleri farklı olsaydı, bir birlik-yılının sayımı Poisson dağılımlarının bir karışımı olurdu.
+Bortkiewicz 10 ordu birliğinin 20 yıllık verilerini birleştirdi [@bortkiewicz1898]. Birliklerin riskleri farklı olsaydı, bir birlik-yılının sayımı Poisson dağılımlarının bir karışımı olurdu.
 
-1. $\Lambda$, $\lambda_1, \ldots, \lambda_m$ değerlerini $w_1, \ldots, w_m$ olasılıklarıyla alan rastgele bir oran olsun. $\Lambda = \lambda_j$ verildiğinde $X$, $\operatorname{Poisson}(\lambda_j)$ olsun. $\mathbb{E}[X] = \mathbb{E}[\Lambda]$ ve $\operatorname{Var}(X) = \mathbb{E}[\Lambda] + \operatorname{Var}(\Lambda)$ olduğunu gösterin.
+1. $\Lambda$, $\lambda_1, \ldots, \lambda_m$ değerlerini $w_1, \ldots, w_m$ olasılıklarıyla alan rastgele bir hız olsun. $\Lambda = \lambda_j$ verildiğinde $X$, $\operatorname{Poisson}(\lambda_j)$ olsun. $\mathbb{E}[X] = \mathbb{E}[\Lambda]$ ve $\operatorname{Var}(X) = \mathbb{E}[\Lambda] + \operatorname{Var}(\Lambda)$ olduğunu gösterin.
 2. Verinin örneklem ortalaması 0.61, örneklem varyansı 0.6079'dur. Madde 1, birlikler arasındaki risk yayılımı hakkında ne düşündürüyor?
 3. Bortkiewicz'in birliğe ve yıla göre tablosunu kitapta ya da sonraki bir çalışmada bulun. Her birliğe bir Poisson dağılımı uydurun ve birliklerin farklı olup olmadığını tartışın. Tam bir cevap için bir istatistik dersindeki bir test gerekir; bu yüzden gerekçenizi ve sınırlarını yazın.
 :::
 
 ## Konuşalım
 
-- Çok nedenli ve nadir bir olay olan at tekmesi ölümlerinin sayımının neden basit bir formülü izleyebildiğini bir arkadaşınıza açıklayın. Formülün bozulması için ne değişmeliydi?
+- Çok nedenli ve seyrek bir olay olan at tekmesi ölümlerinin sayımının neden basit bir formülü izleyebildiğini bir arkadaşınıza açıklayın. Formülün bozulması için ne değişmeliydi?
 - Bir arkadaşınızla tartışın: bir piyango 3 doğru sayıya yaklaşık 54'te 1 olasılıkla ödül veriyor. 2 avroya satılan ve 3 doğru sayı için 10 avro ödeyen bir bilet iyi bir bahis midir? Başka neyi bilmeniz gerekir?
-- Haberlerde nadir olayların sayımlarını bulun: kazalar, goller, depremler ya da sunucu arızaları. Sayımların ortalamasını ve varyansını karşılaştırın ve bir Poisson dağılımının uyup uymayacağına karar verin.
+- Haberlerde seyrek olayların sayımlarını bulun: kazalar, goller, depremler ya da sunucu arızaları. Sayımların ortalamasını ve varyansını karşılaştırın ve bir Poisson dağılımının uyup uymayacağına karar verin.
 - Olasılık bilmeyen birine, onuncu atışta ilk altının gelme şansının neden önceki dokuz başarısız atışa bağlı olmadığını ve birçok oyuncunun neden bağlı olduğuna inandığını açıklayın.
 - Küçük proje: bir kitabın 50 sayfasındaki baskı hatalarını ya da nadir bir sözcüğün kullanımlarını sayın. Bir Poisson dağılımı uydurun ve gözlenen sayımları bir tabloda tahmin edilen sayımlarla karşılaştırın.

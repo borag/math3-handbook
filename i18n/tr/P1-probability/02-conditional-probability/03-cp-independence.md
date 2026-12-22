@@ -52,7 +52,7 @@ $I$ içindeki her $i \ne j$ için $A_i$ ve $A_j$ bağımsız olduğunda aileye *
 :::
 
 ::: proof
-İki adil madenî para atın; böylece $\mathrm{HH}, \mathrm{HT}, \mathrm{TH}, \mathrm{TT}$ dört sonucunun her birinin olasılığı $1/4$ olur ($\mathrm{H}$ tura, $\mathrm{T}$ yazı). $A$ “ilk para tura gelir”, $B$ “ikinci para tura gelir”, $C$ ise “iki para aynı gelir” olayı olsun. O zaman $A = \{\mathrm{HH}, \mathrm{HT}\}$, $B = \{\mathrm{HH}, \mathrm{TH}\}$ ve $C = \{\mathrm{HH}, \mathrm{TT}\}$ olur ve her birinin olasılığı $1/2$'dir. Bunlardan herhangi ikisi tek bir sonuçta, $\mathrm{HH}$ sonucunda kesişir. Bu yüzden şu eşitlikler geçerlidir:
+İki hilesiz madenî para atın; böylece $\mathrm{HH}, \mathrm{HT}, \mathrm{TH}, \mathrm{TT}$ dört sonucunun her birinin olasılığı $1/4$ olur ($\mathrm{H}$ tura, $\mathrm{T}$ yazı). $A$ “ilk para tura gelir”, $B$ “ikinci para tura gelir”, $C$ ise “iki para aynı gelir” olayı olsun. O zaman $A = \{\mathrm{HH}, \mathrm{HT}\}$, $B = \{\mathrm{HH}, \mathrm{TH}\}$ ve $C = \{\mathrm{HH}, \mathrm{TT}\}$ olur ve her birinin olasılığı $1/2$'dir. Bunlardan herhangi ikisi tek bir sonuçta, $\mathrm{HH}$ sonucunda kesişir. Bu yüzden şu eşitlikler geçerlidir:
 $$\mathbb{P}(A \cap B) = \mathbb{P}(A \cap C) = \mathbb{P}(B \cap C) = \frac{1}{4} = \frac{1}{2} \cdot \frac{1}{2},$$
 yani üç ikili bağımsızdır. Ama $A \cap B \cap C = \{\mathrm{HH}\}$ de olur, dolayısıyla $\mathbb{P}(A \cap B \cap C) = 1/4$ iken $\mathbb{P}(A) \, \mathbb{P}(B) \, \mathbb{P}(C) = 1/8$ olur.
 :::

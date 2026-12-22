@@ -9,7 +9,7 @@ reviewed_by: ""
 1889'da Joseph Bertrand basit bir soru sordu [@bertrand1889]. Bir çemberde rastgele bir kiriş çizin. Kirişin, çembere içten çizilmiş eşkenar üçgenin kenarından uzun olma olasılığı nedir? Bertrand üç cevap verdi: $\frac13$, $\frac12$ ve $\frac14$. Her cevabın doğru bir ispatı var. @fig:jd-bertrand-chords içindeki resim kirişi çizmenin üç yolunu gösteriyor.
 
 ::: figure fig:jd-bertrand-chords {fig=p1-bertrand-chords width=1}
-Birim çemberin rastgele bir kirişini çizmenin üç yolu, her yolda 40 kiriş. Bir kiriş, içteki üçgenin $\sqrt3$ olan kenarından uzunsa koyu çizilir. (a) Her biri çember üzerinde düzgün olan iki uç nokta: uzun kirişlerin oranı $\frac13$'tür. (b) Düzgün bir yön ve $[0, 1]$ üzerinde düzgün olan merkeze uzaklık: oran $\frac12$'dir. (c) Daire içinde düzgün olan bir orta nokta: oran $\frac14$'tür.
+Birim çemberin rastgele bir kirişini çizmenin üç yolu, her yolda 40 kiriş. Bir kiriş, içteki üçgenin $\sqrt3$ olan kenarından uzunsa koyu çizilir. (a) Her biri çember üzerinde düzgün olan iki uç nokta: uzun kirişlerin oranı $\frac13$'tür. (b) Düzgün bir yön ve merkeze, $[0, 1]$ üzerinde düzgün olan bir uzaklık: oran $\frac12$'dir. (c) Disk içinde düzgün olan bir orta nokta: oran $\frac14$'tür.
 :::
 
 “Rastgele” sözü tek bir deneyi anlatmaz. Resimdeki her yöntem iki rastgele sayı alır: iki açı, ya da bir açı ve bir uzaklık, ya da bir noktanın iki koordinatı. Cevap, bu iki sayının birlikte nasıl dağıldığına bağlıdır. Üç yöntem üç farklı ortak dağılım kullanır. Rastgele bir kirişten söz etmek için hangi ortak dağılımı kastettiğimizi söylemeliyiz.

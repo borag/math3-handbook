@@ -23,11 +23,11 @@ reviewed_by: ""
 ::: answer chk:clt-de-moivre
 1. Burada $np = 50$ ve $\sqrt{npq} = 5$ olur, bu yüzden $\mathbb{P}(S = 50) \approx \frac15 \varphi(0) = \frac{1}{5\sqrt{2\pi}} \approx 0.0798$. Kesin değer $\binom{100}{50}2^{-100} \approx 0.0796$'dır.
 2. $p = \frac12$ için. Bu mertebede kalan terim $\frac{x^3(q - p)}{6\sqrt{npq}}$'dir ve $q - p = 0$'dır. $p = \frac12$ olan binom dağılımı, normal dağılım gibi ortalamasına göre simetriktir.
-3. Gözdeki top sayısı, ortalaması 10 ve standart sapması $\sqrt5 \approx 2.24$ olan binom dağılımına uyar. $10 \pm 1.96 \cdot 2.24 = 10 \pm 4.4$ aralığı 6 ile 14 arasındaki gözleri verir. Bu gözlerin kesin olasılığı $0.959$'dur.
+3. Gözdeki top sayısı, ortalaması 10 ve standart sapması $\sqrt5 \approx 2.24$ olan binom dağılımına uyar. $10 \pm 1.96 \cdot 2.24 = 10 \pm 4.4$ aralığı 6'dan 14'e kadar olan gözleri verir. Bu gözlerin kesin olasılığı $0.959$'dur.
 :::
 
 ::: answer chk:clt-mgf-continuity
-1. $t \ne 0$ için $M_{Z_n}(t) = \frac{n}{2}\int_{-1/n}^{1/n} e^{tx} \, dx = \frac{\sinh(t/n)}{t/n}$ olur ve bu, 0 sabitinin moment üreten fonksiyonu olan 1'e yaklaşır. Böylece $Z_n \xrightarrow{d} 0$.
+1. $t \ne 0$ için $M_{Z_n}(t) = \frac{n}{2}\int_{-1/n}^{1/n} e^{tx} \, dx = \frac{\sinh(t/n)}{t/n}$ olur ve bu, 0 sabitinin moment üreten fonksiyonu olan 1'e yakınsar. Böylece $Z_n \xrightarrow{d} 0$.
 2. Taban $c_n = -2 + \frac1n \to -2$ olmak üzere $1 + \frac{c_n}{n}$'dir, bu yüzden limit $e^{-2}$'dir.
 3. $\mathbb{E}[X^2] = \int_1^\infty 3x^{-2} \, dx = 3$ sonludur. Her $t > 0$ için $x \to \infty$ iken $e^{tx} x^{-4} \to \infty$ olur, bu yüzden $\mathbb{E}[e^{tX}] = \infty$'dur. Moment üreten fonksiyon yalnızca $t \le 0$ için sonludur, 0 çevresindeki bir aralıkta sonlu değildir.
 :::
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:clt-mgf-proof
 1. Bağımsızlık 2. adımda kullanılır: toplamın moment üreten fonksiyonu, moment üreten fonksiyonların çarpımıdır. Dağılımların aynı olması ise çarpımı tek bir $M_Y$ fonksiyonunun kuvveti olarak yazmak için kullanılır.
 2. $\cosh s = 1 + \frac{s^2}{2} + \frac{s^4}{24} + \cdots$. $s = \frac{t}{\sqrt n}$ ile $\cosh\frac{t}{\sqrt n} = 1 + \frac{c_n}{n}$ olur, burada $c_n = \frac{t^2}{2} + \frac{t^4}{24n} + \cdots \to \frac{t^2}{2}$'dir. @lem:clt-exp-limit lemması $e^{t^2/2}$ limitini verir.
-3. @lem:clt-exp-limit lemması için $c_n \to \frac{t^2}{2}$ gerekir. $\rho$ yalnızca sınırlıysa $c_n$ başka bir sayıya yaklaşabilir ya da limiti olmayabilir ve kuvvetin limiti $e^{t^2/2}$'den farklı olabilir.
+3. @lem:clt-exp-limit lemması için $c_n \to \frac{t^2}{2}$ gerekir. $\rho$ yalnızca sınırlıysa $c_n$ başka bir sayıya yakınsayabilir ya da limiti olmayabilir ve kuvvetin limiti $e^{t^2/2}$'den farklı olabilir.
 :::
 
 ::: answer chk:clt-general
@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:clt-normal-binomial
-Ortalama 50, standart sapma 5'tir. Düzeltme olmadan $\mathbb{P}(S \ge 60) \approx 1 - \Phi(2) = 0.02275$. Düzeltmeyle $1 - \Phi\big(\frac{59.5 - 50}{5}\big) = 1 - \Phi(1.9) = 0.02872$. Hatalar $0.0057$ ve $0.0003$'tür, yani düzeltme hatayı 20 kat küçültür.
+Ortalama 50, standart sapma 5'tir. Düzeltme olmadan $\mathbb{P}(S \ge 60) \approx 1 - \Phi(2) = 0.02275$. Düzeltmeyle $1 - \Phi\big(\frac{59.5 - 50}{5}\big) = 1 - \Phi(1.9) = 0.02872$. Hatalar $0.0057$ ve $0.0003$'tür, yani düzeltme hatayı yirmide birine indirir.
 :::
 
 ::: solution exr:clt-normal-poisson
@@ -85,7 +85,7 @@ Toplamın ortalaması 350, standart sapması $\sqrt{100 \cdot 35/12} \approx 17.
 ::: solution exr:clt-monte-carlo-samples
 1. $\mathbb{E}[e^U] = e - 1$ ve $\mathbb{E}[e^{2U}] = \frac{e^2 - 1}{2}$'dir, bu yüzden $\operatorname{Var}(e^U) = \frac{e^2 - 1}{2} - (e - 1)^2 \approx 0.2420$ ve $\sigma \approx 0.492$.
 2. $1.96 \cdot \frac{0.492}{\sqrt n} \le 0.001$ koşulu yaklaşık $n \ge 930\,000$ verir.
-3. Hoeffding, $2e^{-2n\varepsilon^2/(e - 1)^2} \le 0.05$ ister, yani $n \ge \frac{(e - 1)^2 \ln 40}{2 \cdot 10^{-6}} \approx 5.45$ milyon. Bu, neredeyse 6 kat fazladır.
+3. Hoeffding, $2e^{-2n\varepsilon^2/(e - 1)^2} \le 0.05$ ister, yani $n \ge \frac{(e - 1)^2 \ln 40}{2 \cdot 10^{-6}} \approx 5.45$ milyon. Bu, neredeyse 6 katıdır.
 :::
 
 ::: solution exr:clt-poll-small-p
@@ -101,15 +101,15 @@ $x \ge 0$ ve $n > x$ için $\mathbb{P}(n(1 - M_n) > x) = \mathbb{P}(M_n < 1 - \f
 :::
 
 ::: solution exr:clt-galton
-Paketin `TestBoardHundredRows` testi bunu $(2026, 2)$ çekirdeğiyle yapar.
+Paketin `TestBoardHundredRows` testi bunu $(2026, 2)$ tohumuyla yapar.
 
 1. 50 numaralı gözde 7975 top vardır. Bu sayının ortalaması $7958.9$'dur ve yerel biçim $100000 \cdot \frac{\varphi(0)}{5} = 7978.8$ verir. Top sayısının standart sapması yaklaşık $\sqrt{7958.9 \cdot 0.92} \approx 86$'dır, yani sayı gürültünün çok içindedir.
-2. Beklenen top sayısı en az 5 olan gözler 31 ile 69 arasındakilerdir, bunlar 39 tanedir. İstatistik $32.23$'tür. Doğru bir tahta için ortalaması yaklaşık 38'dir, yani değer olağandır.
+2. Beklenen top sayısı en az 5 olan gözler 31'den 69'a kadar olanlardır, bunlar 39 tanedir. İstatistik $32.23$'tür. Doğru bir tahta için ortalaması yaklaşık 38'dir, yani değer olağandır.
 3. $k \le 29$ ve $k \ge 71$ gözlerinin, yani toplam 60 gözün, beklenen top sayısı 1'in altındadır. 0 numaralı gözün olasılığı $2^{-100} \approx 7.9 \cdot 10^{-31}$'dir, bu yüzden ortalama $2^{100} \approx 1.3 \cdot 10^{30}$ top düşürmek gerekir.
 :::
 
 ::: solution exr:clt-sup-distance
-Paketin `TestBernoulliTenth` testi bunu $(2026, 300)$, $(2026, 301)$ ve $(2026, 302)$ çekirdekleriyle yapar. Test $D_n = 0.2353$, $0.0822$ ve $0.0284$ buldu, yani $\sqrt n \, D_n = 0.744$, $0.822$ ve $0.897$. Üçü de Berry-Esseen değeri olan $1.298$'in altındadır. $n = 1000$ için kesin uzaklık $\frac{0.841}{\sqrt{1000}} = 0.0266$'dır. 100 000 kopyanın ampirik dağılım fonksiyonu gerçek olandan yaklaşık $0.003$'e kadar sapar ve supremum bu gürültüyü en kötü noktada yakalar. Bu yüzden kestirim biraz fazla büyüktür.
+Paketin `TestBernoulliTenth` testi bunu $(2026, 300)$, $(2026, 301)$ ve $(2026, 302)$ tohumlarıyla yapar. Test $D_n = 0.2353$, $0.0822$ ve $0.0284$ buldu, yani $\sqrt n \, D_n = 0.744$, $0.822$ ve $0.897$. Üçü de Berry-Esseen değeri olan $1.298$'in altındadır. $n = 1000$ için kesin uzaklık $\frac{0.841}{\sqrt{1000}} = 0.0266$'dır. 100 000 kopyanın ampirik dağılım fonksiyonu gerçek olandan yaklaşık $0.003$'e kadar sapar ve supremum bu gürültüyü en kötü noktada yakalar. Bu yüzden kestirim biraz fazla büyüktür.
 :::
 
 ::: solution exr:clt-lean
@@ -133,7 +133,7 @@ example {Ω Ω' : Type*} [MeasurableSpace Ω] [MeasurableSpace Ω']
 :::
 
 ::: solution exr:clt-berry-esseen-n
-Bir zar için $\frac{\rho}{\sigma^3} = 1.280$'dir ve $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ koşulu $n \ge 3693$ verir. $p = 0.1$ olan Bernoulli dağılımı için oran $2.733$'tür ve $n \ge 16\,843$ olur. Adil madenî para için $\frac{0.399}{\sqrt n} < 0.01$ koşulu $n \ge 1592$ verir, oysa sınır $n \ge 2255$ ister. Para için sınır, $n$ bakımından yalnızca $1.4$ kat savurgandır.
+Bir zar için $\frac{\rho}{\sigma^3} = 1.280$'dir ve $\frac{0.4748 \cdot 1.280}{\sqrt n} < 0.01$ koşulu $n \ge 3693$ verir. $p = 0.1$ olan Bernoulli dağılımı için oran $2.733$'tür ve $n \ge 16\,843$ olur. Hilesiz madenî para için $\frac{0.399}{\sqrt n} < 0.01$ koşulu $n \ge 1592$ verir, oysa sınır $n \ge 2255$ ister. Para için sınır, $n$ bakımından yalnızca $1.4$ kat savurgandır.
 :::
 
 ::: hint exr:clt-fixed-point
@@ -142,8 +142,8 @@ Bir zar için $\frac{\rho}{\sigma^3} = 1.280$'dir ve $\frac{0.4748 \cdot 1.280}{
 :::
 
 ::: hint exr:clt-de-moivre-full
-1. $\binom{2m}{m + d} / \binom{2m}{m}$ ifadesini faktöriyellerin bir bölümü olarak yazın ve sadeleştirin.
-2. $\ln\frac{m - j + 1}{m + j} = \ln\big(1 - \frac{2j - 1}{m + j}\big)$ olur ve bu, $j \le d$ için $-\frac{2j - 1}{m} + O\big(\frac{d^2}{m^2}\big)$'dir. $j = 1, \ldots, d$ üzerinden $2j - 1$ toplamı $d^2$'dir ve $\frac{d^2}{m} = \frac{2d^2}{n}$'dir. Hatalar toplamda 0'a yaklaşan $O(\frac{d^3}{m^2})$ olur.
+1. $\binom{2m}{m + d} / \binom{2m}{m}$ ifadesini faktöriyellerin bir oranı olarak yazın ve sadeleştirin.
+2. $\ln\frac{m - j + 1}{m + j} = \ln\big(1 - \frac{2j - 1}{m + j}\big)$ olur ve bu, $j \le d$ için $-\frac{2j - 1}{m} + O\big(\frac{d^2}{m^2}\big)$'dir. $j = 1, \ldots, d$ üzerinden $2j - 1$ toplamı $d^2$'dir ve $\frac{d^2}{m} = \frac{2d^2}{n}$'dir. Hatalar toplamda 0'a yakınsayan $O(\frac{d^3}{m^2})$ olur.
 3. @thm:stirling gereğince $\binom{2m}{m} 4^{-m} \sim \frac{1}{\sqrt{\pi m}}$. İki parçayı birleştirin ve $\frac{2}{\sqrt n}\varphi\big(\frac{2d}{\sqrt n}\big)$ ile karşılaştırın.
 :::
 

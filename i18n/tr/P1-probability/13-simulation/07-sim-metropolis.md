@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Böyle bir dağılımın, bir program tarafından bir sabit farkıyla hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
+Şimdiye kadarki örnekleyiciler bağımsız örnekler üretir. Pek çok dağılım için bu çok zordur. Böyle bir dağılımın, bir program tarafından bir sabit çarpan dışında hesaplanabilen bir yoğunluğu vardır. Uzayın boyutu yüksektir ve reddetme için iyi bir zarfı kimse bilmez. 1953'te Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller ve Edward Teller, ilk bilgisayarlardan birinde bu engeli aşmanın bir yolunu buldu [@metropolis1953]. Bağımsızlıktan vazgeçin. Durağan dağılımı hedef dağılım olan bir Markov zinciri kurun ve onu çalıştırın. Gerisini Bölüm 12'nin ergodik teoremi yapar.
 
 ## Bir zinciri simüle etmek
 
@@ -40,7 +40,7 @@ $\pi$ dağılımı $P$ için ayrıntılı dengeyi sağlar, bu yüzden durağand�
 :::
 
 ::: proof
-Her adım yalnızca şimdiki durumu ve yeni bağımsız çekimleri kullanır, bu yüzden yol, @alg:markov-simulate algoritmasındaki gibi bir Markov zinciridir. $i$ durumundan bir sonraki durum, öneri $j$ olduğunda ve adım 3 kabul ettiğinde $j \ne i$ olur. Bu iki olayın olasılıkları $Q(i, j)$ ve $\min(1, \pi(j) / \pi(i))$'dir ve ikinci çekim birinciden bağımsızdır. Bu, $j \ne i$ için $P(i, j)$'yi verir. Diğer bütün durumlar zinciri $i$'de bırakır ve $P(i, i)$ satırın geri kalanıdır. Negatif değildir, çünkü $P(i, j) \le Q(i, j)$ ve $Q$'nun satırının toplamı 1'dir.
+Her adım yalnızca şimdiki durumu ve yeni bağımsız çekimleri kullanır, bu yüzden yol, @alg:markov-simulate algoritmasındaki gibi bir Markov zinciridir. $i$ durumundan bir sonraki durum, öneri $j$ olduğunda ve adım 3 kabul ettiğinde $j \ne i$ olur. Bu iki olayın olasılıkları $Q(i, j)$ ve $\min(1, \pi(j) / \pi(i))$'dir ve ikinci çekim birinciden bağımsızdır. Bu, $j \ne i$ için $P(i, j)$'yi verir. Diğer bütün hâllerde zincir $i$'de kalır ve $P(i, i)$ satırın geri kalanıdır. Negatif değildir, çünkü $P(i, j) \le Q(i, j)$ ve $Q$'nun satırının toplamı 1'dir.
 
 Ayrıntılı denge için $i \ne j$ alın. $Q$'nun ve minimumun simetrisi gereğince şu eşitlik vardır:
 $$ \pi(i) P(i, j) = Q(i, j) \min\big( \pi(i), \pi(j) \big) = Q(j, i) \min\big( \pi(j), \pi(i) \big) = \pi(j) P(j, i) , $$
@@ -82,14 +82,14 @@ Bir zincirin durumları bağımlıdır, bu yüzden @def:monte-carlo-estimator ta
 
 Basit bir çare, grup ortalamaları yöntemidir. $n$ uzunluğundaki yolu, uzunlukları $n / b$ olan $b$ gruba bölün; örneğin $b = 20$. Gruplar, zincirin durumunu unutması için gereken süreden çok daha uzunsa, ortalamaları neredeyse bağımsızdır. O zaman $b$ grup ortalamasının standart hatası, yani bu ortalamaların örneklem standart sapmasının $\sqrt b$'ye bölümü, dürüst bir hata çubuğudur. Paketin `BatchMeans` fonksiyonu bunu hesaplar.
 
-@ex:sim-two-humps örneğindeki çalıştırmalar için, $s_n / \sqrt n$ ile bulunan saf standart hata her iki adım büyüklüğünde $0.0050$'dir. 20 grupla hata çubuğu $w = 2.5$ için $0.0250$, yani beş kat büyüktür; $w = 0.5$ için $0.0957$, yani on dokuz kat büyüktür. Böylece yavaş zincirin $0.145$ ortalaması, gerçek ortalama 0'a, kendi dürüst standart hatasının iki katından daha yakındır; saf hata çubuğu ise bunu açık bir başarısızlık sayardı.
+@ex:sim-two-humps örneğindeki çalıştırmalar için, $s_n / \sqrt n$ ile bulunan saf standart hata her iki adım büyüklüğünde $0.0050$'dir. 20 grupla hata çubuğu $w = 2.5$ için $0.0250$, yani beş katıdır; $w = 0.5$ için $0.0957$, yani on dokuz katıdır. Böylece yavaş zincirin $0.145$ ortalaması, gerçek ortalama 0'a, kendi dürüst standart hatasının iki katından daha yakındır; saf hata çubuğu ise bunu açık bir başarısızlık sayardı.
 
 ::: pitfall pit:sim-mcmc-no-mixing (Karışmamış bir zincir)
 Bir zincir durulmuş gibi görünüp yine de yanlış olabilir. @ex:sim-two-humps örneğindeki tümsekleri $-4$ ve $4$'e taşıyın, $w = 0.5$ alın ve $x_0 = 4$'ten başlayın. Her biri $10^4$ adımlık 100 çalıştırmanın 88'i gerçek doğrunun sol yarısına hiç girmedi ve histogramları 4 civarında iyi bir normal dağılım gibi görünüyor. Böyle bir yolda diğer tümseği gösteren hiçbir şey yoktur. $w = 2.5$ ile 100 çalıştırmanın 99'u karşıya geçti. Farklı başlangıçlardan birkaç zincir çalıştırın, ortalamalarını karşılaştırın ve yüksek yoğunluklu bölgeler arasındaki boşlukları geçebilen öneriler seçin.
 :::
 
 ::: check chk:sim-metropolis
-1. $\pi(i) = 0.1$ ve $\pi(j) = 0.04$ olan @alg:metropolis algoritmasında, $i$'den $j$'ye önerilen bir hareketin kabul edilme olasılığı nedir? $j$'den $i$'ye yapılan hareketin olasılığı nedir?
+1. $\pi(i) = 0.1$ ve $\pi(j) = 0.04$ olan @alg:metropolis algoritmasında, $i$'den $j$'ye önerilen bir hareketin kabul edilme olasılığı nedir? $j$'den $i$'ye önerilen bir hareketin kabul edilme olasılığı nedir?
 2. Metropolis algoritması neden $\pi$'nin sabitine ihtiyaç duymaz?
 3. Bir zincir önerilerinin $\%99$'unu kabul ediyor. Bu iyi midir?
 :::

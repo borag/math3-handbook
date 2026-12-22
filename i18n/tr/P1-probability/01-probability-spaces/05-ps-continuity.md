@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir madenî parayı tekrar tekrar atın. $A_n$, “ilk $n$ atışta bir tura gelir” olayı olsun. Bunun tümleyeni olan “ilk $n$ atışın hepsi yazıdır” olayının olasılığı $2^{-n}$'dir, yani $\mathbb{P}(A_n) = 1 - 2^{-n}$. Olaylar büyür: $A_1 \subseteq A_2 \subseteq A_3 \subseteq \cdots$ ve birleşimleri, “bir atışta tura gelir” olayı olan $A$'dır. $\mathbb{P}(A)$, $\lim_{n \to \infty} (1 - 2^{-n}) = 1$ limitine eşit midir? Cevap evet ve nedeni sayılabilir toplamsallıktır.
+Hilesiz bir madenî parayı tekrar tekrar atın. $A_n$, “ilk $n$ atışta en az bir tura gelir” olayı olsun. Bunun tümleyeni olan “ilk $n$ atışın hepsi yazıdır” olayının olasılığı $2^{-n}$'dir, yani $\mathbb{P}(A_n) = 1 - 2^{-n}$. Olaylar büyür: $A_1 \subseteq A_2 \subseteq A_3 \subseteq \cdots$ ve birleşimleri, “en az bir atışta tura gelir” olayı olan $A$'dır. $\mathbb{P}(A)$, $\lim_{n \to \infty} (1 - 2^{-n}) = 1$ limitine eşit midir? Cevap evet ve nedeni sayılabilir toplamsallıktır.
 
 ## Teorem
 
-$A_1 \subseteq A_2 \subseteq A_3 \subseteq \cdots$ ise $A_1, A_2, \ldots$ olaylarının arttığını, $A_1 \supseteq A_2 \supseteq A_3 \supseteq \cdots$ ise azaldığını söyleriz. @fig:ps-cont-below ve @fig:ps-cont-above, $[0, 1]$ içinde düzgün seçilen bir nokta için iki durumu gösterir. Bu noktada bir aralığın olasılığı, aralığın uzunluğudur. @sec:ps-uniform-interval bu olasılığı kurar.
+$A_1 \subseteq A_2 \subseteq A_3 \subseteq \cdots$ ise $A_1, A_2, \ldots$ olaylarının arttığını, $A_1 \supseteq A_2 \supseteq A_3 \supseteq \cdots$ ise azaldığını söyleriz. @fig:ps-cont-below ve @fig:ps-cont-above, $[0, 1]$ içinde düzgün seçilen bir nokta için iki durumu gösterir. Bu modelde bir aralığın olasılığı, aralığın uzunluğudur. @sec:ps-uniform-interval bu olasılığı kurar.
 
 ::: figure fig:ps-cont-below {fig=p1-continuity-below width=0.9}
 Aşağıdan süreklilik. Artan $A_n = [0, \frac{n}{n+1}]$ aralıklarının olasılıkları $\frac12, \frac23, \frac34, \ldots$ olur. Birleşimleri $A = [0, 1)$'dir ve $\mathbb{P}(A_n)$, $\mathbb{P}(A) = 1$ değerine artarak yaklaşır. Boş uç, $1$'in $A$ içinde olmadığını gösterir.
@@ -42,7 +42,7 @@ Yukarıdan süreklilik. $A_n$ aralıklarının merkezi $\frac12$, uzunluğu $\fr
 ## Örnekler
 
 ::: example ex:ps-head-eventually (Tura gelir, hemen hemen kesinlikle)
-Girişteki madenî para için $A_n$, “bir atışta tura gelir” olayı olan $A$'ya artarak yaklaşır. Aşağıdan süreklilikle $\mathbb{P}(A) = \lim (1 - 2^{-n}) = 1$ olur. Böylece “hiç tura gelmez” olayı $N = A^c$'nin olasılığı 0'dır; @ex:ps-never-head bunu bir sınırla bulmuştu. Aynı ispat, her atışta $\mathbb{P}(\text{tura}) = p > 0$ olan bir madenî para için de işe yarar: o zaman $\mathbb{P}(A_n) = 1 - (1 - p)^n \to 1$.
+Girişteki madenî para için $A_n$, “en az bir atışta tura gelir” olayı olan $A$'ya artarak yaklaşır. Aşağıdan süreklilikle $\mathbb{P}(A) = \lim (1 - 2^{-n}) = 1$ olur. Böylece “hiç tura gelmez” olayı $N = A^c$'nin olasılığı 0'dır; @ex:ps-never-head bunu bir sınırla bulmuştu. Aynı ispat, her atışta $\mathbb{P}(\text{tura}) = p > 0$ olan bir madenî para için de işe yarar: o zaman $\mathbb{P}(A_n) = 1 - (1 - p)^n \to 1$.
 :::
 
 ::: example ex:ps-point-zero (Bir noktanın olasılığı 0'dır)
@@ -50,7 +50,7 @@ Girişteki madenî para için $A_n$, “bir atışta tura gelir” olayı olan $
 :::
 
 ::: example ex:ps-worked-limit (Olasılıkların bir limiti)
-Yöntemin çözülmüş bir örneği. Adil bir zar tekrar tekrar atılıyor. Hiç altı gelmeme olasılığını bulun.
+Yöntemin çözülmüş bir örneği. Hilesiz bir zar tekrar tekrar atılıyor. Hiç altı gelmeme olasılığını bulun.
 
 Adım 1: monoton olayları adlandırın. $C_n$, “ilk $n$ atışta altı yok” olayı olsun. $n + 1$ atışta altı olmaması, $n$ atışta altı olmamasını gerektirdiği için $C_1 \supseteq C_2 \supseteq \cdots$ olur.
 
@@ -67,6 +67,6 @@ Süreklilik, sonlu toplamsallık sağlandığında aslında sayılabilir toplams
 
 ::: check chk:ps-continuity
 1. $[0, 1]$ içinde düzgün seçilen bir nokta için $[\frac1n, 1]$ aralıkları artar. Birleşimleri nedir ve aşağıdan süreklilik ne verir?
-2. Adil bir paranın sonsuz sayıda atışında $D_n$, “ilk $n$ atış $H, T, H, T, \ldots$ biçiminde dönüşümlü gelir” olayı olsun. $\mathbb{P}(D_n)$ değerini ve bütün atışların $H$ ile başlayarak dönüşümlü gelme olasılığını bulun.
+2. Hilesiz bir paranın sonsuz sayıda atışında $D_n$, “ilk $n$ atış $H, T, H, T, \ldots$ biçiminde dönüşümlü gelir” olayı olsun. $\mathbb{P}(D_n)$ değerini ve bütün atışların $H$ ile başlayarak dönüşümlü gelme olasılığını bulun.
 3. $n$ tek iken $A_n = [0, \frac12]$ ve $n$ çift iken $A_n = [\frac12, 1]$ olaylarına sürekliliği neden uygulayamayız?
 :::

@@ -63,10 +63,10 @@ Binom teoremi $\sum_k p_X(k) = (p + (1 - p))^n = 1$ verir. Bu, binom dağılım�
 :::
 
 ::: figure fig:rv-pmf-bars {fig=p1-pmf-bars width=1.0}
-Çubuklar olarak iki olasılık kütle fonksiyonu. (a) Adil bir madenî paranın dört atışında gelen tura sayısı, $p(k) = \binom{4}{k} / 16$. (b) Adil bir madenî parayla ilk turanın geldiği atış, $p(n) = 2^{-n}$: sonsuz sayıda çubuk var, her biri öncekinin yarısı kadar ve toplam yükseklik 1.
+Çubuklar olarak iki olasılık kütle fonksiyonu. (a) Hilesiz bir madenî paranın dört atışında gelen tura sayısı, $p(k) = \binom{4}{k} / 16$. (b) Hilesiz bir madenî parayla ilk turanın geldiği atış, $p(n) = 2^{-n}$: sonsuz sayıda çubuk var, her biri öncekinin yarısı kadar ve toplam yükseklik 1.
 :::
 
-Kesikli bir rastgele değişkenin değer kümesi yoğun olabilir. $[0, 1]$ aralığındaki rasyonel sayıları $q_1, q_2, q_3, \ldots$ diye sıralayın ve $X$, $q_n$ değerini $2^{-n}$ olasılıkla alsın. O zaman $X$ kesiklidir ve dağılım fonksiyonu $[0, 1]$ içindeki her rasyonel sayıda sıçrar. Bu yüzden $F_X$, $[0, 1]$ aralığının ne kadar kısa olursa olsun hiçbir alt aralığında sabit değildir. Demek ki “kesikli”, birbirinden uzak değerler demek değil, sayılabilir bir değer kümesi demektir.
+Kesikli bir rastgele değişkenin değer kümesi yoğun olabilir. $[0, 1]$ aralığındaki rasyonel sayıları $q_1, q_2, q_3, \ldots$ diye listeleyin ve $X$, $q_n$ değerini $2^{-n}$ olasılıkla alsın. O zaman $X$ kesiklidir ve dağılım fonksiyonu $[0, 1]$ içindeki her rasyonel sayıda sıçrar. Bu yüzden $F_X$, $[0, 1]$ aralığının ne kadar kısa olursa olsun hiçbir alt aralığında sabit değildir. Demek ki “kesikli”, birbirinden uzak değerler demek değil, sayılabilir bir değer kümesi demektir.
 
 $[0, 1]$ aralığındaki düzgün seçilmiş nokta kesikli değildir. Her değerin olasılığı 0'dır, bu yüzden sayılabilir her $S$ kümesi için sayılabilir toplamsallık $\mathbb{P}(X \in S) = \sum_{x \in S} 0 = 0$ verir, 1 değil. @sec:rv-distribution-functions kısmındaki trafik ışığı bekleme süresi $W$ de kesikli değildir: 0 değerini $\frac13$ olasılıkla alır ve olasılığının geri kalanı başka sıçrama olmadan $(0, 2]$ üzerine yayılır.
 
@@ -84,6 +84,6 @@ $p_X(x) = \mathbb{P}(X = x)$ olan pmf ile $F_X(x) = \mathbb{P}(X \le x)$ olan da
 
 ::: check chk:rv-discrete
 1. $k = 0, 1, 2, \ldots$ için $p(k) = c \cdot 3^{-k}$ fonksiyonunun pmf olduğu $c$ sabitini bulun ve bu pmf'ye sahip bir rastgele değişken için $\mathbb{P}(X \ge 2)$ değerini bulun.
-2. Adil bir madenî paranın dört atışında gelen tura sayısı $X$ için $\mathbb{P}(X \text{ çift})$ değerini bulun.
+2. Hilesiz bir madenî paranın dört atışında gelen tura sayısı $X$ için $\mathbb{P}(X \text{ çift})$ değerini bulun.
 3. $X$, $[0, 1]$ aralığında düzgün ise $\max(X, \frac12)$ rastgele değişkeni kesikli midir? $\lfloor 10 X \rfloor$ kesikli midir?
 :::

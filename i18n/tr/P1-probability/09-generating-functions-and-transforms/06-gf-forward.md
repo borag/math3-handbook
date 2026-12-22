@@ -11,7 +11,7 @@ $$ \mathbb{P}(X \ge a) \le e^{-ta} M_X(t) , \qquad t > 0 . $$
 Sınır her $t > 0$ için geçerlidir, bu yüzden onu en küçük yapan $t$'yi seçebiliriz. Bu, Chernoff sınırıdır ve Bölüm 10 onu inceler.
 
 ::: example ex:gf-chernoff (Örnek: bir binom dağılımının kuyruğu)
-$X \sim \operatorname{Bin}(100, \frac12)$ olsun. Bu, adil bir madenî paranın 100 atışındaki tura sayısıdır. $a = 75$ alın. Burada $M_X(t) = \big( \frac{1 + e^t}{2} \big)^{100}$ olur. $\log\big( e^{-75 t} M_X(t) \big)$ ifadesinin türevi $e^t = 3$ olduğunda sıfırdır ve bu $t$, $2^{100} / 3^{75} \approx 2.08 \times 10^{-6}$ sınırını verir. Karşılaştırma için, @thm:chebyshev-inequality $\mathbb{P}(|X - 50| \ge 25) \le 25 / 25^2 = 0.04$ verir ve $\mathbb{P}(X \ge 75)$ değerinin kesin değeri yaklaşık $2.82 \times 10^{-7}$'dir.
+$X \sim \operatorname{Bin}(100, \frac12)$ olsun. Bu, hilesiz bir madenî paranın 100 atışındaki tura sayısıdır. $a = 75$ alın. Burada $M_X(t) = \big( \frac{1 + e^t}{2} \big)^{100}$ olur. $\log\big( e^{-75 t} M_X(t) \big)$ ifadesinin türevi $e^t = 3$ olduğunda sıfırdır ve bu $t$, $2^{100} / 3^{75} \approx 2.08 \times 10^{-6}$ sınırını verir. Karşılaştırma için, @thm:chebyshev-inequality $\mathbb{P}(|X - 50| \ge 25) \le 25 / 25^2 = 0.04$ verir ve $\mathbb{P}(X \ge 75)$ değerinin kesin değeri yaklaşık $2.82 \times 10^{-7}$'dir.
 :::
 
 Chebyshev sınırı yalnızca varyansı kullanır ve $1/a^2$ gibi azalır. Chernoff sınırı mgf aracılığıyla bütün momentleri kullanır ve binom dağılımı için $a$'ya göre üstel biçimde azalır.

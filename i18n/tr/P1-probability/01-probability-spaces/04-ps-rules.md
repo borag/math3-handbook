@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir makinenin 50 parçası var. Her parça bir yıl içinde $0.001$ olasılıkla bozuluyor ve bozulmaların birbirine nasıl bağlı olduğunu bilmiyoruz. Herhangi bir parçanın bozulma olasılığı hakkında bir şey söyleyebilir miyiz? Evet: bağımlılık ne olursa olsun bu olasılık en çok $50 \cdot 0.001 = 0.05$'tir. Bu kısım, bu sınırı ve zarlarla kullandığınız öbür kuralları aksiyomlardan başka hiçbir şeye dayanmadan ispatlar.
+Bir makinenin 50 parçası var. Her parça bir yıl içinde $0.001$ olasılıkla bozuluyor ve bozulmaların birbirine nasıl bağlı olduğunu bilmiyoruz. En az bir parçanın bozulma olasılığı hakkında bir şey söyleyebilir miyiz? Evet: bağımlılık ne olursa olsun bu olasılık en çok $50 \cdot 0.001 = 0.05$'tir. Bu kısım, bu sınırı ve zarlarla kullandığınız öbür kuralları aksiyomlardan başka hiçbir şeye dayanmadan ispatlar.
 
 ## Temel kurallar
 
@@ -38,7 +38,7 @@ Bir zarı dört kez atın. Uzunluğu 4 olan, eş olasılıklı 1296 kelime vard�
 
 Üç olay için 4. maddeyi iki kez uygulayın. $A \cup B \cup C = (A \cup B) \cup C$ ve $(A \cup B) \cap C = (A \cap C) \cup (B \cap C)$ yazın. O zaman şu eşitlik elde edilir:
 $$ \mathbb{P}(A \cup B \cup C) = \mathbb{P}(A) + \mathbb{P}(B) + \mathbb{P}(C) - \mathbb{P}(A \cap B) - \mathbb{P}(A \cap C) - \mathbb{P}(B \cap C) + \mathbb{P}(A \cap B \cap C) . $$
-Adımları doldurmayı @exr:ps-inclusion-exclusion-three ister. Örüntü, işaretleri değişerek $n$ olaya kadar sürer. Bu, saymadaki içerme ve dışlama ilkesindeki gibidir.
+Adımları doldurmayı @exr:ps-inclusion-exclusion-three ister. Örüntü, işaretleri dönüşümlü değişerek $n$ olay için de sürer. Bu, saymadaki içerme ve dışlama ilkesindeki gibidir.
 
 ## Birleşim sınırı
 
@@ -61,11 +61,11 @@ Böylece $B_n$, $A_n$'nin kendinden önceki hiçbir olayda bulunmayan kısmıdı
 
 $B_n$ kümeleri ikişerli ayrıktır. $m < n$ olsun. O zaman $B_m \subseteq A_m$ olur ve $B_n$'nin $A_m$'den hiçbir noktası yoktur, dolayısıyla $B_m \cap B_n = \varnothing$.
 
-$B_n$ kümelerinin birleşimi, $A_n$ kümelerinin birleşimiyle aynıdır. Her $B_n \subseteq A_n$ olduğundan $\bigcup_n B_n \subseteq \bigcup_n A_n$ olur. Tersine, $\omega \in \bigcup_n A_n$ olsun ve $n$, $\omega \in A_n$ olan en küçük indeks olsun. O zaman $\omega$ daha önceki hiçbir $A_m$ içinde değildir, dolayısıyla $\omega \in B_n$.
+$B_n$ kümelerinin birleşimi, $A_n$ kümelerinin birleşimiyle aynıdır. Her $B_n \subseteq A_n$ olduğundan $\bigcup_n B_n \subseteq \bigcup_n A_n$ olur. Tersine, $\omega \in \bigcup_n A_n$ olsun ve $n$, $\omega \in A_n$ olan en küçük indis olsun. O zaman $\omega$ daha önceki hiçbir $A_m$ içinde değildir, dolayısıyla $\omega \in B_n$.
 
 Şimdi sayılabilir toplamsallık ve monotonluk (@thm:probability-properties, 3. madde, $B_n \subseteq A_n$ ile) şunu verir:
 $$ \mathbb{P}\left(\bigcup_{n} A_n\right) = \mathbb{P}\left(\bigcup_{n} B_n\right) = \sum_{n} \mathbb{P}(B_n) \le \sum_{n} \mathbb{P}(A_n) . $$
-Sonlu sayıda olay için son olaydan sonraki indekslerde $A_k = \varnothing$ alın.
+Sonlu sayıda olay için son olaydan sonraki indislerde $A_k = \varnothing$ alın.
 :::
 
 ::: lean thm:union-bound
@@ -74,7 +74,7 @@ Sonlu sayıda olay için son olaydan sonraki indekslerde $A_k = \varnothing$ al�
 İspatın yöntemi, yani olayları aynı birleşime sahip ayrık parçalarla değiştirmek, bu bölümün ana aracıdır. Süreklilik için onu @sec:ps-continuity kısmında yeniden kullanırız.
 
 ::: example ex:ps-machine (50 parçalı makine)
-$A_k$, “$k$ numaralı parça bozulur” olayı olsun ve $k = 1, \ldots, 50$ için $\mathbb{P}(A_k) = 0.001$ olsun. “Bir parça bozulur” olayı $A_1 \cup \cdots \cup A_{50}$'dir. Birleşim sınırına göre bu olayın olasılığı en çok $50 \cdot 0.001 = 0.05$'tir, yani makine en az $0.95$ olasılıkla çalışır. Parçalar bağımsız bozuluyorsa kesin değer $1 - 0.999^{50} \approx 0.0488$'dir ve sınıra yakındır. 1. parça, ancak ve ancak bütün diğerleri bozulduğunda bozuluyorsa değer $0.001$'dir. Sınır her durumda geçerlidir.
+$A_k$, “$k$ numaralı parça bozulur” olayı olsun ve $k = 1, \ldots, 50$ için $\mathbb{P}(A_k) = 0.001$ olsun. “En az bir parça bozulur” olayı $A_1 \cup \cdots \cup A_{50}$'dir. Birleşim sınırına göre bu olayın olasılığı en çok $50 \cdot 0.001 = 0.05$'tir, yani makine en az $0.95$ olasılıkla çalışır. Parçalar bağımsız bozuluyorsa kesin değer $1 - 0.999^{50} \approx 0.0488$'dir ve sınıra yakındır. 1. parça, ancak ve ancak bütün diğerleri bozulduğunda bozuluyorsa değer $0.001$'dir. Sınır her durumda geçerlidir.
 :::
 
 ::: example ex:ps-birthday-bound (Aynı doğum günü)

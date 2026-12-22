@@ -64,7 +64,7 @@ Bu bir aralıktır, dolayısıyla bir olaydır ve @prop:rv-halflines gereğince 
 
 @thm:cdf-properties ile birlikte bu, @sec:rv-distribution-functions kısmındaki soruyu cevaplar. Bir $F : \mathbb{R} \to \mathbb{R}$ fonksiyonu, ancak ve ancak azalmayan ve sağdan sürekli ise ve 0'dan 1'e gidiyorsa bir rastgele değişkenin dağılım fonksiyonudur. Yani bir dağılım böyle herhangi bir fonksiyonla verilebilir ve her seferinde bir olasılık uzayı kurmak zorunda kalmayız. İspat, @thm:uniform-interval-exists teoremindeki düzgün dağılımdan bir olasılık uzayı kurdu.
 
-Ters yön de yararlıdır. $F$ sürekli ise ve $X$'in dağılım fonksiyonu $F$ ise, $F(X)$, $(0, 1)$ üzerinde düzgündür. @exr:rv-probability-integral bunun ispatını ve $F$'nin bir sıçraması olduğunda bir karşı örnek ister.
+Karşıt yön de yararlıdır. $F$ sürekli ise ve $X$'in dağılım fonksiyonu $F$ ise, $F(X)$, $(0, 1)$ üzerinde düzgündür. @exr:rv-probability-integral bunun ispatını ve $F$'nin bir sıçraması olduğunda bir karşı örnek ister.
 
 ::: example ex:rv-quantile-traffic (Çözümlü bir örnek: trafik ışığı)
 @ex:rv-traffic-light örneğindeki trafik ışığında bekleme süresi $W$ için $0 \le w < 2$ iken $F(w) = \frac{1 + w}{3}$, $w < 0$ iken $F = 0$ ve $w \ge 2$ iken $F = 1$ olsun. Kantil fonksiyonunu ve ortancaları bulun ve $W$'nin nasıl simüle edileceğini söyleyin.
@@ -92,7 +92,7 @@ Noktaların doğru dağılıma sahip olduğunu nereden biliriz? $F$'yi $x_1, \ld
 $$ F_n(x) = \frac{1}{n} \cdot \#\{ i : x_i \le x \} , $$
 yani $x$'e eşit ya da ondan küçük noktaların oranı. Bu, örneklemden düzgün seçilmiş bir noktanın dağılım fonksiyonudur ve her noktada $\frac1n$ sıçraması olan bir basamak fonksiyonudur. @fig:rv-ecdf bunu 20 nokta için gösteriyor. Şu uzaklık
 $$ D_n = \sup_{x} \lvert F_n(x) - F(x) \rvert $$
-örneklemin $F$'den ne kadar uzak olduğunu ölçer. [[supremum|Supremum]] bütün gerçek $x$ değerleri üzerinden alınır, ama sürekli bir $F$ için bir örnek noktasının hemen yanında erişilir. Sıralanmış $x_{(i)}$ noktasında $F_n$, $\frac{i - 1}{n}$ değerinden $\frac{i}{n}$ değerine sıçrar, $F$ ise yerinden oynamaz. Yani yalnızca bu $2n$ sayıyı kontrol etmek gerekir. İndeks Go'daki gibi 0'dan başlarsa kod şöyle olur:
+örneklemin $F$'den ne kadar uzak olduğunu ölçer. [[supremum|Supremum]] bütün gerçek $x$ değerleri üzerinden alınır, ama sürekli bir $F$ için bir örnek noktasının hemen yanında erişilir. Sıralanmış $x_{(i)}$ noktasında $F_n$, $\frac{i - 1}{n}$ değerinden $\frac{i}{n}$ değerine sıçrar, $F$ ise yerinden oynamaz. Yani yalnızca bu $2n$ sayıyı kontrol etmek gerekir. İndis Go'daki gibi 0'dan başlarsa kod şöyle olur:
 
 ```go file=examples/P1/ecdf/ecdf.go region=distance
 for i, x := range xs {

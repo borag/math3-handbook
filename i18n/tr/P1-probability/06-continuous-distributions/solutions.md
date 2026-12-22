@@ -85,7 +85,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cl-geometric-rounding
-1. $n \ge 0$ tam sayısı için $\lceil T \rceil > n$ ancak ve ancak $T > n$ ise gerçekleşir. Böylece $q = e^{-\lambda}$ ile $\mathbb{P}(N > n) = e^{-\lambda n} = q^n$. Ayrıca $\mathbb{P}(T = 0) = 0$ olduğundan $N \ge 1$ olasılık 1 ile geçerlidir. O zaman $n \ge 1$ için $\mathbb{P}(N = n) = q^{n-1} - q^n = q^{n-1}(1 - q)$, bu da $\operatorname{Geom}(1 - e^{-\lambda})$'dır.
+1. $n \ge 0$ tam sayısı için $\lceil T \rceil > n$ ancak ve ancak $T > n$ ise gerçekleşir. Böylece $q = e^{-\lambda}$ ile $\mathbb{P}(N > n) = e^{-\lambda n} = q^n$. Ayrıca $\mathbb{P}(T = 0) = 0$ olduğundan 1 olasılıkla $N \ge 1$ olur. O zaman $n \ge 1$ için $\mathbb{P}(N = n) = q^{n-1} - q^n = q^{n-1}(1 - q)$, bu da $\operatorname{Geom}(1 - e^{-\lambda})$'dır.
 2. $\mathbb{E}[N] = \frac{1}{1 - e^{-\lambda}}$. O zaman
 $$ \mathbb{E}[N] - \mathbb{E}[T] = \frac{\lambda - 1 + e^{-\lambda}}{\lambda (1 - e^{-\lambda})} = \frac{\lambda^2/2 - \lambda^3/6 + \cdots}{\lambda^2 - \lambda^3/2 + \cdots} \to \frac12 . $$
 Birim ortalamaya göre küçükse yukarı yuvarlamak ortalamada yaklaşık yarım birim ekler.
@@ -103,7 +103,7 @@ $$ sx - \frac{(x - \mu)^2}{2\sigma^2} = -\frac{(x - \mu - s\sigma^2)^2}{2\sigma^
 
 ::: solution exr:cl-normalcdf-compute
 1. Paketin `TestErrorTable` testi, `go test -v` ile @sec:cl-normal kısmındaki tabloyu yazdırır. Ayrıca $n = 8$'den itibaren $n$'nin her ikiye katlanmasının hatayı 12 ile 20 arasında bir çarpanla böldüğünü kontrol eder.
-2. Hatanın $10^{-10}$'un altında kaldığı en küçük çift $n$, 138'dir. Sınır ancak $n = 358$'den itibaren $10^{-10}$'un altındadır. $(358/138)^4 \approx 45$ oranı, sınırın hatayı ne kadar fazla tahmin ettiğini gösterir; $n = 64$ için $9.6 \cdot 10^{-8}$ ile $2.1 \cdot 10^{-9}$ karşılaştırması da bunu gösterir.
+2. Hatanın $10^{-10}$'un altında kaldığı en küçük çift $n$, 138'dir. Sınır ancak $n = 358$'den itibaren $10^{-10}$'un altındadır. $(358/138)^4 \approx 45$ oranı, sınırın hatayı kaç katı büyüklükte tahmin ettiğini gösterir; $n = 64$ için $9.6 \cdot 10^{-8}$ ile $2.1 \cdot 10^{-9}$ karşılaştırması da bunu gösterir.
 3. $x = 5$ için `1 - Phi(5, 64)` değeri $2.86685 \cdot 10^{-7}$, `PhiErf(-5)` değeri $2.86652 \cdot 10^{-7}$ verir. Simpson kuralının küçük hatası kuyruğa göre büyüktür. $x = 10$ için `1 - Phi(10, 64)` değeri $2.2 \cdot 10^{-16}$ verir, gerçek değer ise $7.62 \cdot 10^{-24}$'tür. 1'in yakınında bir `float64` yaklaşık $10^{-16}$ aralığına sahiptir, bu yüzden fark kuyruğun bütün basamaklarını kaybeder.
 :::
 

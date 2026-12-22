@@ -62,7 +62,7 @@ $\mathcal{C}$, $\Omega$'nın alt kümelerinden oluşan bir aile olsun. $\mathcal
 :::
 
 ::: proof
-$\mathcal{C}$'yi içeren en az bir σ-cebir vardır, yani $\mathcal{P}(\Omega)$. Dolayısıyla kesişim, boş olmayan bir ailenin üzerinden alınır. Kesişime $\mathcal{G}$ diyelim: bir küme, $\mathcal{C} \subseteq \mathcal{F}$ olan her $\sigma$-cebir $\mathcal{F}$ içindeyse $\mathcal{G}$ içindedir. Böyle her $\mathcal{F}$, $\Omega$'yı içerir, bu yüzden $\Omega \in \mathcal{G}$ olur. $A \in \mathcal{G}$ ise $A$, böyle her $\mathcal{F}$ içindedir, dolayısıyla $A^c$ de hepsinin içindedir ve $A^c \in \mathcal{G}$ olur. Sayılabilir birleşimler de aynı biçimde çalışır. Yani $\mathcal{G}$ bir σ-cebirdir. Böyle her $\mathcal{F}$, $\mathcal{C}$'yi içerir, bu yüzden $\mathcal{G}$ de $\mathcal{C}$'yi içerir. Kesişimin tanımına göre, böyle her $\mathcal{F}$ için $\mathcal{G} \subseteq \mathcal{F}$ olur.
+$\mathcal{C}$'yi içeren en az bir σ-cebir vardır, yani $\mathcal{P}(\Omega)$. Dolayısıyla kesişim, boş olmayan bir ailenin üzerinden alınır. Kesişime $\mathcal{G}$ diyelim: bir küme, $\mathcal{C} \subseteq \mathcal{F}$ olan her $\mathcal{F}$ σ-cebirinin içindeyse $\mathcal{G}$ içindedir. Böyle her $\mathcal{F}$, $\Omega$'yı içerir, bu yüzden $\Omega \in \mathcal{G}$ olur. $A \in \mathcal{G}$ ise $A$, böyle her $\mathcal{F}$ içindedir, dolayısıyla $A^c$ de hepsinin içindedir ve $A^c \in \mathcal{G}$ olur. Sayılabilir birleşimler de aynı biçimde çalışır. Yani $\mathcal{G}$ bir σ-cebirdir. Böyle her $\mathcal{F}$, $\mathcal{C}$'yi içerir, bu yüzden $\mathcal{G}$ de $\mathcal{C}$'yi içerir. Kesişimin tanımına göre, böyle her $\mathcal{F}$ için $\mathcal{G} \subseteq \mathcal{F}$ olur.
 :::
 
 ::: lean prop:ps-generated

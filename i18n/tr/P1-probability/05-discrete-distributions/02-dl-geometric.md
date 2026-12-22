@@ -73,7 +73,7 @@ Yani altı atışta hiç altı gelmediyse, sonraki altı atışta da altı gelme
 $p = 0.3$ ile geometrik dağılım. (a) $\mathbb{P}(T = n) = 0.7^{n-1} \cdot 0.3$ olasılıkları; $n > 3$ için çubuklar daha koyudur. (b) Koyu çubuklar 3 yer sola kaydırılıp $\mathbb{P}(T > 3) = 0.343$'e bölünmüştür: $T > 3$ verildiğinde $T - 3$'ün dağılımını verirler ve (a) panelindeki çubuklarla çakışırlar.
 :::
 
-Örnek olmayan bir durum: bir araba lastiğinin yıl cinsinden ömrü. Beş yıldır çalışan bir lastik yıpranmıştır ve gelecek yıl bozulma olasılığı yeni bir lastikten yüksektir. Ömrünün belleği vardır. Geometrik dağılım ve onun sürekli akrabası olan Bölüm 6'daki üstel dağılım, yaşlanmayan olayların bekleme sürelerine uyar. Örnekler: zarda bir altı, yıpranmayan bir makineden gelen kusur ve bir atomun bozunması.
+Örnek olmayan bir durum: bir araba lastiğinin yıl cinsinden ömrü. Beş yıldır kullanılan bir lastik yıpranmıştır ve gelecek yıl bozulma olasılığı yeni bir lastiğinkinden yüksektir. Ömrünün belleği vardır. Geometrik dağılım ve onun sürekli akrabası olan Bölüm 6'daki üstel dağılım, yaşlanmayan olayların bekleme sürelerine uyar. Örnekler: zarda bir altı, yıpranmayan bir makineden gelen kusur ve bir atomun bozunması.
 
 ## r'inci başarı
 

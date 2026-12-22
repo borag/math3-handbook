@@ -57,11 +57,11 @@ Babaların boyu $X$ ile yetişkin oğullarının boyu $Y$, ortalamaları 175 cm,
 ::: exercise exr:ce-binning-sim {level=2 compute=true}
 Bu alıştırma, @sec:ce-densities kısmındaki `examples/P1/condmean` paketini kullanır.
 
-1. $Y \ge 0$ olan $(X, Y)$ noktasının, birim dairenin üst yarısında $\frac2\pi$ yoğunluğu vardır. $-1 \le a < b \le 1$ için şunu gösterin:
+1. $Y \ge 0$ olan $(X, Y)$ noktasının, birim diskin üst yarısında $\frac2\pi$ yoğunluğu vardır. $-1 \le a < b \le 1$ için şunu gösterin:
 $$ \mathbb{E}[Y \mid a \le X < b] = \frac{\int_a^b (1 - x^2) \, dx}{2 \int_a^b \sqrt{1 - x^2} \, dx} . $$
 2. Kestirimi $10^3$ ve $10^5$ nokta ve 10 kutuyla çalıştırın. Kutular üzerindeki en büyük hata nasıl değişir ve neden?
 3. $10^5$ nokta ile 50 kutu kullanın. Hangi kutular daha kötüdür ve neden?
-4. Programı, $\mathbb{E}[\,|X| \mid Y = y]$ değerini $Y$'nin kutularıyla kestirecek biçimde değiştirin ve tam fonksiyonu bulun.
+4. Programı, $\mathbb{E}[\,|X| \mid Y = y]$ değerini $Y$'nin kutularıyla kestirecek biçimde değiştirin ve kesin fonksiyonu bulun.
 :::
 
 ::: exercise exr:ce-lean-tower {level=2 lean=true}

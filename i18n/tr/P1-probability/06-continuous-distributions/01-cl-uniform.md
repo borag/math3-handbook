@@ -36,7 +36,7 @@ Düzgün değişken örnekleri:
 - bir çarkın ibresinin açısı, $\operatorname{Unif}(0, 2\pi)$;
 - bir rastgele sayı üretecinin çıktısı, çok sayıdaki değerinin bir idealleştirmesi olarak $\operatorname{Unif}(0, 1)$.
 
-Bir karşı örnek: bütün $\mathbb{R}$ doğrusu üzerinde düzgün bir dağılım yoktur. $\mathbb{R}$ üzerinde sabit bir $c$ yoğunluğunun integrali $c > 0$ ise $\infty$, $c = 0$ ise $0$ olur, hiçbir zaman 1 olmaz. Aynı biçimde $[0, \infty)$ üzerinde de düzgün bir dağılım yoktur. Bütün değerlerin eşit olasılıklı olduğu bir “rastgele gerçek sayı” yoktur.
+Örnek olmayan bir durum: bütün $\mathbb{R}$ doğrusu üzerinde düzgün bir dağılım yoktur. $\mathbb{R}$ üzerinde sabit bir $c$ yoğunluğunun integrali $c > 0$ ise $\infty$, $c = 0$ ise $0$ olur, hiçbir zaman 1 olmaz. Aynı biçimde $[0, \infty)$ üzerinde de düzgün bir dağılım yoktur. Bütün değerlerin eşit olasılıklı olduğu bir “rastgele gerçek sayı” yoktur.
 
 ## Düzgün dağılımla ilgili olgular
 

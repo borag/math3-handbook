@@ -104,7 +104,7 @@ $$ \mathbb{E}[\min(N, m)] = \sum_{n=1}^{m} (1 - q)^{n - 1} = \frac{1 - (1 - q)^m
 ::: solution exr:exp-empty-boxes
 1. $I_k$, “$k$ numaralı kutu boştur” olayının gösterge değişkeni olsun. Her top $k$ numaralı kutuyu $1 - \frac1n$ olasılıkla ıskalar ve toplar bağımsızdır, bu yüzden $\mathbb{P}(I_k = 1) = (1 - \frac1n)^n$. Doğrusallıkla boş kutuların beklenen sayısı $n (1 - \frac1n)^n$ olur.
 2. $\ln\big((1 - \frac1n)^n\big) = n \ln(1 - \frac1n) = -\frac{\ln(1 - 1/n)}{-1/n} \to -1$, çünkü $\ln$'nin 1'deki türevi 1'dir. $\exp$'in sürekliliğiyle $(1 - \frac1n)^n \to e^{-1}$. Yani kutuların yaklaşık $\%37$'si boş kalır.
-3. $k$ numaralı kutuda ancak ve ancak $n$ toptan biri oraya gider ve diğer $n - 1$ top onu ıskalarsa tam bir top vardır. Olasılık $n \cdot \frac1n (1 - \frac1n)^{n-1} = (1 - \frac1n)^{n-1}$'dir. Beklenen sayı $n(1 - \frac1n)^{n-1}$'dir ve bu da yaklaşık $\frac{n}{e}$ eder.
+3. $k$ numaralı kutuda ancak ve ancak $n$ toptan biri oraya gider ve diğer $n - 1$ top onu ıskalarsa tam olarak bir top vardır. Olasılık $n \cdot \frac1n (1 - \frac1n)^{n-1} = (1 - \frac1n)^{n-1}$'dir. Beklenen sayı $n(1 - \frac1n)^{n-1}$'dir ve bu da yaklaşık $\frac{n}{e}$ eder.
 :::
 
 ::: solution exr:exp-best-constant
@@ -127,7 +127,7 @@ Bu pozitiftir: üstel dağılımın sağda uzun bir kuyruğu vardır.
 
 ::: solution exr:exp-running-means
 1. $\tan$, $(-\frac\pi2, \frac\pi2)$ üzerinde artan olduğundan her $x$ için $\tan(\pi(u - \frac12)) \le x$ eşitsizliği ancak ve ancak $u \le \frac12 + \frac1\pi \arctan x$ ise geçerlidir. Yani dağılım fonksiyonu $\frac12 + \frac1\pi \arctan x$'tir. Türevi $\frac{1}{\pi(1 + x^2)}$, yani Cauchy yoğunluğudur.
-2. Paketin `Means` fonksiyonu hareketli ortalamaları hesaplar. `TestTable` testi bunları $(2026, 4)$ tohumuyla yazdırır ve @sec:exp-densities kısmındaki tabloyu verir. Normal sütun 0'a gider. Cauchy sütunu durulmaz.
+2. Paketin `Means` fonksiyonu birikimli ortalamaları hesaplar. `TestTable` testi bunları $(2026, 4)$ tohumuyla yazdırır ve @sec:exp-densities kısmındaki tabloyu verir. Normal sütun 0'a gider. Cauchy sütunu durulmaz.
 3. `FarFraction` fonksiyonu çalıştırmaları yapar. $(2026, 4)$ tohumuyla 400 Cauchy çalıştırmasının 197'si, 400 normal çalıştırmanın hiçbiri $[-1, 1]$ dışında biter. 1000 standart Cauchy örneğinin ortalaması standart Cauchy dağılımına sahiptir, bu yüzden $1 - \frac2\pi \arctan 1 = \frac12$ olasılıkla $[-1, 1]$ dışındadır ve 197, 200'e yakındır. 1000 normal örneğin ortalamasının standart sapması $\frac{1}{\sqrt{1000}} \approx 0.03$'tür. Chebyshev eşitsizliğiyle bunun $[-1, 1]$ dışında olma olasılığı en çok $0.001$'dir, bu yüzden 400 çalıştırmada en çok $0.4$ böyle çalıştırma bekleriz.
 :::
 

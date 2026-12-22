@@ -29,13 +29,13 @@ reviewed_by: ""
 ::: answer chk:ce-variance
 1. 3, 6, 9 toprak ortalamalarından sapmaların kareleri 1, 0, 0, 1 ile 4, 1, 1, 4 ile 9, 1, 1, 9'dur, bu yüzden varyanslar $\frac12$, $\frac52$ ve 5'tir. Grup içi kısım $\frac13 (\frac12 + \frac52 + 5) = \frac83$'tür. Gruplar arası kısım $\frac13 (9 + 0 + 9) = 6$'dır. 6'dan on iki sapmanın kareleri toplamı 104 eder, bu yüzden toplam $\frac{104}{12} = \frac{26}{3} = \frac83 + 6$ olur.
 2. $\mathbb{E}[Y \mid X] = \frac X2$ ve $\operatorname{Var}(Y \mid X) = \frac{X^2}{12}$. Böylece $\operatorname{Var}(Y) = \mathbb{E}[\frac{X^2}{12}] + \operatorname{Var}(\frac X2) = \frac{1}{36} + \frac{1}{48} = \frac{7}{144}$.
-3. Bağımsız $X$ ve $Y$ için $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ sabittir, bu yüzden varyansı 0'dır. Eşitlik yalnızca $\operatorname{Var}(Y) = 0$ olduğunda, yani $Y$ olasılık 1 ile sabit olduğunda geçerlidir.
+3. Bağımsız $X$ ve $Y$ için $\mathbb{E}[Y \mid X] = \mathbb{E}[Y]$ sabittir, bu yüzden varyansı 0'dır. Eşitlik yalnızca $\operatorname{Var}(Y) = 0$ olduğunda, yani $Y$ 1 olasılıkla sabit olduğunda geçerlidir.
 :::
 
 ::: answer chk:ce-best-predictor
-1. En iyi kestirici $\mathbb{E}[Y \mid X] = X + 1$'dir. Ortalama kare hatası $\mathbb{E}[\operatorname{Var}(Y \mid X)] = \frac12$'dir, çünkü son iki atışın varyansı $X$ ne olursa olsun $\frac12$'dir.
-2. $\mathbb{E}[Y \mid X = 2] = 0.5 \cdot 2 = 1$ ve ortalama kare hatası $1 - 0.25 = 0.75$'tir. Simetri nedeniyle $\mathbb{E}[X \mid Y = 2] = 1$ de olur.
-3. En iyi doğrusal kestirici, $a + bX$ biçimindeki daha küçük fonksiyon ailesindeki en iyi kestiricidir. Dairede $\operatorname{Cov}(X, Y) = 0$'dır, bu yüzden en iyi doğrusal kestirici $\mathbb{E}[Y] = \frac{4}{3\pi}$ sabitidir ve hatası $\operatorname{Var}(Y) \approx 0.0699$'dur. $\frac12 \sqrt{1 - x^2}$ eğrisinin hatası $\frac{1}{16} = 0.0625$'tir.
+1. En iyi kestirici $\mathbb{E}[Y \mid X] = X + 1$'dir. Hata kareler ortalaması $\mathbb{E}[\operatorname{Var}(Y \mid X)] = \frac12$'dir, çünkü son iki atışın varyansı $X$ ne olursa olsun $\frac12$'dir.
+2. $\mathbb{E}[Y \mid X = 2] = 0.5 \cdot 2 = 1$ ve hata kareler ortalaması $1 - 0.25 = 0.75$'tir. Simetri nedeniyle $\mathbb{E}[X \mid Y = 2] = 1$ de olur.
+3. En iyi doğrusal kestirici, $a + bX$ biçimindeki daha küçük fonksiyon ailesindeki en iyi kestiricidir. Diskte $\operatorname{Cov}(X, Y) = 0$'dır, bu yüzden en iyi doğrusal kestirici $\mathbb{E}[Y] = \frac{4}{3\pi}$ sabitidir ve hatası $\operatorname{Var}(Y) \approx 0.0699$'dur. $\frac12 \sqrt{1 - x^2}$ eğrisinin hatası $\frac{1}{16} = 0.0625$'tir.
 :::
 
 ::: answer chk:ce-general
@@ -88,8 +88,8 @@ reviewed_by: ""
 ::: solution exr:ce-binning-sim
 1. $\{a \le X < b\}$ olayının olasılığı $\frac2\pi \int_a^b \sqrt{1 - x^2} \, dx$'tir. Ayrıca $\mathbb{E}[Y \mathbf{1}_{\{a \le X < b\}}] = \frac2\pi \int_a^b \int_0^{\sqrt{1 - x^2}} y \, dy \, dx = \frac2\pi \int_a^b \frac{1 - x^2}{2} \, dx$. İkinciyi birinciye bölün. Bu, paketteki `BinExact`'tır.
 2. Testlerin tohumuyla `BinExact`'a göre en büyük hata $10^3$ nokta için yaklaşık 0.05, $10^5$ nokta için yaklaşık 0.002'dir. Her kutu ortalaması bağımsız terimlerin ortalamasıdır, bu yüzden standart sapması @thm:variance-of-sum ile $\sigma / \sqrt{\text{sayı}}$'dır. Yüz kat daha fazla nokta, yaklaşık on kat daha küçük hata verir. Bu tohum biraz şanslıydı.
-3. Bir kutu noktaların yaklaşık beşte birini alır, bu yüzden hatalar yaklaşık $\sqrt 5$ kat büyüyerek yaklaşık 0.01 olur. `BinExact`'a göre en büyük hata, $Y$'nin en çok yayıldığı bir orta kutuya düşer. Kutunun merkezindeki eğriye göre en kötü kutular uçlardakilerdir, çünkü eğri orada diktir.
-4. `y`'ye göre kutulayın, $0 \le y < 1$ için `j := int(y * float64(k))` yazın ve `math.Abs(x)` değerini `sum[j]`'ye ekleyin. $Y = y$ verildiğinde $X$, $(-\sqrt{1 - y^2}, \sqrt{1 - y^2})$ üzerinde düzgündür, bu yüzden $|X|$, $(0, \sqrt{1 - y^2})$ üzerinde düzgündür ve $\mathbb{E}[\,|X| \mid Y = y] = \frac12 \sqrt{1 - y^2}$. Bu, öncekiyle aynı fonksiyondur, çünkü $(|X|, Y)$ noktalarının yarım dairesi eksenler değişince değişmez.
+3. Bir kutudaki nokta sayısı öncekinin yaklaşık beşte biridir, bu yüzden hatalar yaklaşık $\sqrt 5$ kat büyüyerek yaklaşık 0.01 olur. `BinExact`'a göre en büyük hata, $Y$'nin en çok yayıldığı bir orta kutuya düşer. Kutunun merkezindeki eğriye göre en kötü kutular uçlardakilerdir, çünkü eğri orada diktir.
+4. `y`'ye göre kutulayın, $0 \le y < 1$ için `j := int(y * float64(k))` yazın ve `math.Abs(x)` değerini `sum[j]`'ye ekleyin. $Y = y$ verildiğinde $X$, $(-\sqrt{1 - y^2}, \sqrt{1 - y^2})$ üzerinde düzgündür, bu yüzden $|X|$, $(0, \sqrt{1 - y^2})$ üzerinde düzgündür ve $\mathbb{E}[\,|X| \mid Y = y] = \frac12 \sqrt{1 - y^2}$. Bu, öncekiyle aynı fonksiyondur, çünkü $(|X|, Y)$ noktalarının yarım diski eksenler değişince değişmez.
 :::
 
 ::: solution exr:ce-lean-tower
@@ -122,13 +122,13 @@ Teorem `Y`'nin integrallenebilir olmasını gerektirmez: `Y` integrallenebilir d
 
 ::: solution exr:ce-general-check
 1. $B$ bir Borel kümesi olsun. $\{W \in B\}$ olayı, $\frac12 \in B$ ise $\{U \le \frac12\}$ ile $\{U > \frac12, U \in B\}$ olaylarının birleşimidir. İkinci olayda $g(W) = W = U$'dur, bu yüzden 2. özelliğin iki tarafı orada aynıdır. İlk olayda $\mathbb{E}[U \mathbf{1}_{\{U \le 1/2\}}] = \int_0^{1/2} u \, du = \frac18$ ve $\mathbb{E}[g(W) \mathbf{1}_{\{U \le 1/2\}}] = \frac14 \cdot \frac12 = \frac18$.
-2. Evet. $\mathbb{P}(W = 0.7) = \mathbb{P}(U = 0.7) = 0$, bu yüzden olasılık 1 ile $\tilde g(W) = g(W)$ olur ve 2. özellikteki ortalamalar değişmez.
+2. Evet. $\mathbb{P}(W = 0.7) = \mathbb{P}(U = 0.7) = 0$, bu yüzden 1 olasılıkla $\tilde g(W) = g(W)$ olur ve 2. özellikteki ortalamalar değişmez.
 3. Hayır. $B = \{\frac12\}$ kümesi $\frac18 = g(\frac12) \cdot \frac12$ verir, bu yüzden $g(\frac12) = \frac14$ zorunludur, çünkü $\mathbb{P}(W = \frac12) = \frac12 > 0$.
 :::
 
 ::: solution exr:ce-variance-zero
 1. $g(x) = \mathbb{E}[Y \mid X = x]$ olsun. Kesikli durumda $\mathbb{E}[\operatorname{Var}(Y \mid X)] = \sum_x p_X(x) \sum_y (y - g(x))^2 p_{Y \mid X}(y \mid x) = \sum_{x, y} (y - g(x))^2 p_{X,Y}(x, y) = \mathbb{E}[(Y - g(X))^2]$. Yoğunluk varsa toplamları integrallerle değiştirin. Bu, $h(X, Y) = (Y - g(X))^2$ için kule kuralıdır.
-2. @thm:total-variance gereğince eşitlik ancak ve ancak $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$ ise, yani madde 1 gereğince $\mathbb{E}[(Y - \mathbb{E}[Y \mid X])^2] = 0$ ise geçerlidir. Negatif olmayan bir değişkenin ortalaması, @thm:markov-inequality ile ancak olasılık 1 ile 0 olduğunda 0'dır.
+2. @thm:total-variance gereğince eşitlik ancak ve ancak $\mathbb{E}[\operatorname{Var}(Y \mid X)] = 0$ ise, yani madde 1 gereğince $\mathbb{E}[(Y - \mathbb{E}[Y \mid X])^2] = 0$ ise geçerlidir. Negatif olmayan bir değişkenin ortalaması, @thm:markov-inequality ile ancak 1 olasılıkla 0 olduğunda 0'dır.
 :::
 
 ::: hint exr:ce-slice-limit

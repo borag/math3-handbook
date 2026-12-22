@@ -39,7 +39,7 @@ $k \ge 1$ bir tam sayı olsun. $F$ sürekli olduğundan ve 0'dan 1'e arttığın
 Her gerçek $x$ bir $[x_j, x_{j+1}]$ aralığındadır. $F_n$ ve $F$ artan olduğundan
 $$ F_n(x) - F(x) \le F_n(x_{j+1}) - F(x_j) = F_n(x_{j+1}) - F(x_{j+1}) + \frac1k , $$
 $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}) = F_n(x_j) - F(x_j) - \frac1k . $$
-$m_n = \max_{0 \le j \le k} |F_n(x_j) - F(x_j)|$ olsun. Bu iki satır, her $x$ için $|F_n(x) - F(x)| \le m_n + \frac1k$ sonucunu verir. $m_n$ maksimumu sonlu bir nokta kümesi üzerindedir ve her terim 0'a gider, bu yüzden $m_n \to 0$ olur. Böylece yeterince büyük her $n$ için $\sup_x |F_n(x) - F(x)| \le \frac2k$ olur. $k$ keyfi olduğundan supremum 0'a gider.
+$m_n = \max_{0 \le j \le k} |F_n(x_j) - F(x_j)|$ olsun. Bu iki satır, her $x$ için $|F_n(x) - F(x)| \le m_n + \frac1k$ sonucunu verir. $m_n$ maksimumu sonlu bir nokta kümesi üzerindedir ve her terim 0'a gider, bu yüzden $m_n \to 0$ olur. Böylece yeterince büyük her $n$ için $\sup_x |F_n(x) - F(x)| \le \frac2k$ olur. $k$ keyfî olduğundan supremum 0'a gider.
 :::
 
 ::: lean prop:clt-polya
@@ -57,7 +57,7 @@ $S_n$, olasılıkları $\frac12$ olan $n$ bağımsız $\pm 1$ işaretinin toplam
 
 Çoğu zaman bir dizinin limitini biliriz ve yeniden ölçeklenmiş bir dizinin limitini isteriz. Örneğin $Z_n$ için teorem, büyük $n$ değerlerinde $\overline{X}_n$'in dağılımını verir ve @sec:clt-general kısmı $n$ ile değişen bir çarpanla yeniden ölçekleme kullanır. Kural beklediğimiz gibidir; ispatta dağılım fonksiyonlarına ilişkin bir gerçek kullanılır.
 
-Bir $F$ dağılım fonksiyonunun en çok sayılabilir çoklukta sıçraması vardır. Gerçekten de sıçramalar $[0, 1]$'in ayrık parçalarıdır, bu yüzden her $k$ için büyüklüğü $\frac1k$'den fazla olan sıçramaların sayısı en çok $k$'dir. Böylece $F$'nin süreklilik noktaları yoğundur: her aralık bir tane içerir.
+Bir $F$ dağılım fonksiyonunun en çok sayılabilir çoklukta sıçraması vardır. Gerçekten de sıçramalar $[0, 1]$'in ayrık parçalarıdır, bu yüzden her $k$ için büyüklüğü $\frac1k$'den fazla olan sıçramaların sayısı en çok $k$'dir. Böylece $F$'nin süreklilik noktaları yoğundur: her aralık en az bir tane içerir.
 
 ::: proposition prop:clt-affine (Afin değişimler dağılımda yakınsamayı korur)
 $Z_n \xrightarrow{d} Z$ olsun. $a_n > 0$ ve $a > 0$ olmak üzere $a_n \to a$ ve $b_n \to b$ gerçek sayılar olsun. O zaman $a_n Z_n + b_n \xrightarrow{d} aZ + b$.
@@ -74,10 +74,10 @@ Sol taraf $F(x') > F(x) - \varepsilon$ değerine, sağ taraf $F(x'') < F(x) + \v
 ::: lean prop:clt-affine
 :::
 
-$a_n = \frac{\sigma}{\sqrt n}$ için çarpan 0'a gider ve önerme uygulanmaz. Bu doğrudur: $\overline{X}_n = \mu + \frac{\sigma}{\sqrt n} Z_n$, $\mu$ sabitine yakınsar; bu, zayıf yasadır (@thm:weak-law). Merkezî limit teoremi aynı hataya $\sqrt n$ kuvvetinde bir büyüteçle bakar.
+$a_n = \frac{\sigma}{\sqrt n}$ için çarpan 0'a gider ve önerme uygulanmaz. Bu doğrudur: $\overline{X}_n = \mu + \frac{\sigma}{\sqrt n} Z_n$, $\mu$ sabitine yakınsar; bu, zayıf yasadır (@thm:weak-law). Merkezî limit teoremi aynı hataya büyütmesi $\sqrt n$ olan bir büyüteçle bakar.
 
 ::: pitfall pit:clt-no-density (Dağılım fonksiyonlarının yakınsaması, yoğunlukların yakınsaması değildir)
-Dağılımda yakınsama, yoğunluklar ya da tek nokta olasılıkları hakkında hiçbir şey söylemez. Yazı tura toplamının yoğunluğu yoktur ve $\mathbb{P}(Z_n = 0) \approx \sqrt{\frac{2}{\pi n}}$ iken normal limit için $\mathbb{P}(Z = 0) = 0$'dır. Tek değerlerin olasılıkları hakkında bir önerme için, @thm:de-moivre-laplace teoreminin yerel biçimi gibi bir yerel limit teoremi gerekir. Her $Z_n$'nin bir yoğunluğu olsa bile yoğunlukların $\varphi$'ye yakınsaması gerekmez.
+Dağılımda yakınsama, yoğunluklar ya da tek nokta olasılıkları hakkında hiçbir şey söylemez. Yazı tura toplamının yoğunluğu yoktur ve $\mathbb{P}(Z_n = 0) \approx \sqrt{\frac{2}{\pi n}}$ iken normal limit için $\mathbb{P}(Z = 0) = 0$'dır. Tek değerlerin olasılıkları hakkında bir önerme için, @thm:de-moivre-laplace teoreminin yerel biçimi gibi bir yerel limit teoremi gerekir. Her $Z_n$'nin bir yoğunluğu olsa bile yoğunluklar $\varphi$'ye yakınsamayabilir.
 :::
 
 ::: check chk:clt-distribution

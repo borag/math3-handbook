@@ -10,7 +10,7 @@ Bir fabrika 100 ampulden oluşan kutular gönderiyor. Alıcı her kutudan rastge
 
 ## Geri koymadan çekmek
 
-Bir torbada $N$ top var ve bunlardan $K$ tanesi kırmızı. Geri koymadan rastgele $n \le N$ top çekiyoruz; öyle ki $n$ toptan oluşan $\binom{N}{n}$ kümenin her birinin olasılığı aynı olsun. $X$, çekilen kırmızı topların sayısı olsun. Tam $k$ kırmızı top içeren bir küme, $K$ kırmızı topun $k$ tanesinden ve diğer $N - K$ topun $n - k$ tanesinden oluşur. Böyle $\binom{K}{k} \binom{N-K}{n-k}$ küme vardır.
+Bir torbada $N$ top var ve bunlardan $K$ tanesi kırmızı. Geri koymadan rastgele $n \le N$ top çekiyoruz; öyle ki $n$ toptan oluşan $\binom{N}{n}$ kümenin her birinin olasılığı aynı olsun. $X$, çekilen kırmızı topların sayısı olsun. Tam olarak $k$ kırmızı top içeren bir küme, $K$ kırmızı topun $k$ tanesinden ve diğer $N - K$ topun $n - k$ tanesinden oluşur. Böyle $\binom{K}{k} \binom{N-K}{n-k}$ küme vardır.
 
 ::: definition def:hypergeometric (Hipergeometrik dağılım)
 $N \ge 1$, $0 \le K \le N$ ve $1 \le n \le N$ tam sayılar olsun. Bir $X$ rastgele değişkeni şu eşitliği sağlasın:
@@ -28,7 +28,7 @@ Geri koymadan çekiliş. (a) $N = 20$ toplu bir torba; $K = 8$ tanesi kırmızı
 :::
 
 ::: example ex:dl-lotto (Örnekler: bir piyango ve bir ampul kutusu)
-1. Bir piyangoda 1 ile 49 arasındaki sayılardan 6'sı çekiliyor ve bir oyuncu 6 sayı seçmiş. Oyuncunun sayılarından çekilenler arasında bulunanların sayısı $\operatorname{Hyp}(49, 6, 6)$ dağılımına uyar: torbada 49 sayı vardır ve seçilen 6 sayı “kırmızı”dır. Tam 3 sayıyı doğru bilme şansı $\binom63 \binom{43}{3} / \binom{49}{6} \approx 0.0177$, 6 sayının hepsini bilme şansı $1 / 13\,983\,816$'dır.
+1. Bir piyangoda 1 ile 49 arasındaki sayılardan 6'sı çekiliyor ve bir oyuncu 6 sayı seçmiş. Oyuncunun sayılarından çekilenler arasında bulunanların sayısı $\operatorname{Hyp}(49, 6, 6)$ dağılımına uyar: torbada 49 sayı vardır ve seçilen 6 sayı “kırmızı”dır. Tam olarak 3 sayıyı doğru bilme şansı $\binom63 \binom{43}{3} / \binom{49}{6} \approx 0.0177$, 6 sayının hepsini bilme şansı $1 / 13\,983\,816$'dır.
 2. Ampul kutusunda, örneklemdeki bozuk ampul sayısı $\operatorname{Hyp}(100, 5, 10)$ dağılımına uyar. Alıcı kutuyu $\binom{95}{10} / \binom{100}{10} \approx 0.584$ olasılıkla kabul eder. Geri koyarak çekseydik sayı $\operatorname{Bin}(10, 0.05)$ dağılımına uyardı ve hiç bozuk ampul çıkmama şansı $0.95^{10} \approx 0.599$ olurdu.
 :::
 
@@ -53,13 +53,13 @@ $K = pN$ ile pay $nK - n - K + 1 + N - 1 - npN + np = N - n - K + np = (N - n)(1
 ::: lean prop:dl-hypergeometric-mean-variance
 :::
 
-Beklenen değer, geri koyarak yapılan çekilişlerdekiyle aynıdır. Varyans, sonlu anakütle düzeltmesi denen $\frac{N - n}{N - 1}$ çarpanı kadar daha küçüktür. Geri koymadan çekince, çekilen her kırmızı top bir sonraki kırmızı topu daha az olası yapar ve sayı daha az yayılır. $N$ topun hepsini çekersek çarpan 0 olur: o zaman kesinlikle $X = K$ olur.
+Beklenen değer, geri koyarak yapılan çekilişlerdekiyle aynıdır. Varyans ise daha küçüktür: sonlu anakütle düzeltmesi denen $\frac{N - n}{N - 1}$ çarpanıyla çarpılır. Geri koymadan çekince, çekilen her kırmızı top bir sonraki kırmızı topu daha az olası yapar ve sayı daha az yayılır. $N$ topun hepsini çekersek çarpan 0 olur: o zaman kesinlikle $X = K$ olur.
 
 ## Torba büyük olduğunda
 
 Torbada bir milyon top varsa ve on tane çekiyorsak, topları geri koyup koymamamız neredeyse fark etmez. Aşağıdaki önerme bunu kesinleştirir.
 
-::: proposition prop:hypergeometric-binomial-limit (Hipergeometrik dağılım binom dağılımına yaklaşır)
+::: proposition prop:hypergeometric-binomial-limit (Hipergeometrik dağılım binom dağılımına yakınsar)
 $n \ge 1$ ve $0 \le k \le n$ sabit olsun. Her $N$ için $X_N \sim \operatorname{Hyp}(N, K_N, n)$ olsun ve $N \to \infty$ iken $K_N / N \to p$ olduğunu varsayalım. O zaman şu eşitlik geçerlidir:
 $$ \lim_{N \to \infty} \mathbb{P}(X_N = k) = \binom{n}{k} p^k (1 - p)^{n - k} . $$
 :::
@@ -69,7 +69,7 @@ $j$ çarpanlı azalan çarpım için $(a)_j = a(a-1) \cdots (a - j + 1)$ yazalı
 $$ \mathbb{P}(X_N = k) = \frac{(K_N)_k}{k!} \cdot \frac{(N - K_N)_{n-k}}{(n-k)!} \cdot \frac{n!}{(N)_n} = \binom{n}{k} \frac{(K_N)_k \, (N - K_N)_{n-k}}{(N)_n} . $$
 $(N)_n$'yi ilk $k$ çarpanına ve son $n - k$ çarpanına ayırın. O zaman kesir, $n$ oranın çarpımıdır:
 $$ \prod_{i=0}^{k-1} \frac{K_N - i}{N - i} \cdot \prod_{j=0}^{n-k-1} \frac{N - K_N - j}{N - k - j} . $$
-Sabit $i$ ve $j$ için pay ve paydayı $N$'ye bölün: ilk oranlar $p$'ye, ikinci oranlar $1 - p$'ye yaklaşır. Sonlu sayıda yakınsak çarpanın çarpımı, limitlerin çarpımına yakınsar; bu da $p^k (1-p)^{n-k}$'dir.
+Sabit $i$ ve $j$ için pay ve paydayı $N$'ye bölün: ilk oranlar $p$'ye, ikinci oranlar $1 - p$'ye yakınsar. Sonlu sayıda yakınsak çarpanın çarpımı, limitlerin çarpımına yakınsar; bu da $p^k (1-p)^{n-k}$'dir.
 :::
 
 ::: lean prop:hypergeometric-binomial-limit
@@ -82,7 +82,7 @@ Bir kentte 1000 kişiye soran bir anket geri koymadan yapılan bir çekiliştir.
 :::
 
 ::: check chk:dl-hypergeometric
-1. 6 kadın ve 4 erkek arasından rastgele 4 kişilik bir komite seçiliyor. Komitede tam 2 kadın olma olasılığını ve kadın sayısının beklenen değerini bulun.
+1. 6 kadın ve 4 erkek arasından rastgele 4 kişilik bir komite seçiliyor. Komitede tam olarak 2 kadın olma olasılığını ve kadın sayısının beklenen değerini bulun.
 2. 52 kartlık bir desteden 13 kartlık bir el dağıtılıyor. As sayısının beklenen değerini ve varyansını bulun.
 3. $\operatorname{Hyp}(N, K, N)$ dağılımının neden bir sabitin dağılımı olduğunu hesap yapmadan açıklayın.
 :::

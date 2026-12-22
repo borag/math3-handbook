@@ -35,10 +35,10 @@ Ortalaması $\mu$ ve varyansı $\frac{\sigma^2}{n}$ olan $\overline{X}_n$ için 
 
 Bernoulli denemeleri için teorem, 1713 tarihli Bernoulli teoremidir. $i$ numaralı deneme başarılıysa $X_i$ 1, değilse 0 olsun ve $\mathbb{P}(X_i = 1) = p$ olsun. O zaman $\overline{X}_n$ başarı oranıdır, $\mu = p$ ve $\sigma^2 = p(1 - p) \le \frac14$ olur. Böylece
 $$ \mathbb{P}\big(|\overline{X}_n - p| \ge \varepsilon\big) \le \frac{p(1-p)}{n\varepsilon^2} \le \frac{1}{4n\varepsilon^2} . $$
-Başarı oranı yüksek bir olasılıkla $p$'ye yakındır. @fig:lln-many-paths, adil bir madenî paranın $n$ atışlık 40 koşusunu gösteriyor. Yolların çoğu, sınırın verdiği huninin içinde kalır ve huni $\frac{1}{\sqrt n}$ hızıyla daralır.
+Başarı oranı yüksek bir olasılıkla $p$'ye yakındır. @fig:lln-many-paths, hilesiz bir madenî paranın $n$ atışlık 40 koşusunu gösteriyor. Yolların çoğu, sınırın verdiği huninin içinde kalır ve huni $\frac{1}{\sqrt n}$ hızıyla daralır.
 
 ::: figure fig:lln-many-paths {fig=p1-many-paths width=1}
-Adil bir madenî paranın tura oranının, $n$ 2000'e kadar giden kırk koşusu. Gri eğriler $\frac12 \pm \frac{1}{2\sqrt{0.1\, n}}$ eğrileridir: zayıf yasaya göre her $n$ için oran bunların dışında en çok 0.1 olasılıkla kalır. $n$ büyüdükçe yollar $\frac{1}{\sqrt n}$ hızıyla daha az yayılır.
+Hilesiz bir madenî paranın tura oranının, $n$ 2000'e kadar giden kırk koşusu. Gri eğriler $\frac12 \pm \frac{1}{2\sqrt{0.1\, n}}$ eğrileridir: zayıf yasaya göre her $n$ için oran bunların dışında en çok 0.1 olasılıkla kalır. $n$ büyüdükçe yollar $\frac{1}{\sqrt n}$ hızıyla daha az yayılır.
 :::
 
 ## Örneklem büyüklükleri
@@ -70,7 +70,7 @@ Art arda on turadan sonra yazının “sırası gelmiş” olmaz. Atışlar bağ
 :::
 
 ::: check chk:lln-weak-law
-1. Torba ağırlıklarının standart sapması 4 gramdır. Müfettiş, ortalama ağırlığın en az 0.99 olasılıkla $\mu$'ye 1 gram kadar yakın olması için, @thm:weak-law ile kaç torba tartmalıdır?
+1. Torba ağırlıklarının standart sapması 4 gramdır. Müfettiş, ortalama ağırlığın en az 0.99 olasılıkla $\mu$'den en çok 1 gram uzakta olması için, @thm:weak-law ile kaç torba tartmalıdır?
 2. Zayıf yasa bağımsız ve aynı dağılımlı Poisson değişkenleri için geçerli midir? Bağımsız ve aynı dağılımlı Cauchy değişkenleri için?
-3. Bir rulet çarkı art arda 8 kez kırmızı geldi. Bir oyuncu şöyle diyor: “Büyük sayılar yasasına göre artık siyah daha olası.” Burada ne yanlış?
+3. Bir rulet çarkında art arda 8 kez kırmızı geldi. Bir oyuncu şöyle diyor: “Büyük sayılar yasasına göre artık siyah daha olası.” Burada ne yanlış?
 :::

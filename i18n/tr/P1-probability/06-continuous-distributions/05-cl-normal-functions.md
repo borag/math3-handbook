@@ -39,7 +39,7 @@ Bir okun $X$ ve $Y$ hataları bağımsızdır ve santimetre cinsinden $\mathcal{
 Uzaklığın karesi $R^2 = X^2 + Y^2 \sim \chi^2(2) = \operatorname{Exp}(\frac12)$ olur. Böylece $\mathbb{P}(R > 2) = \mathbb{P}(R^2 > 4) = e^{-4/2} = e^{-2} \approx 0.135$ bulunur. $R$'nin $m$ ortancası $\mathbb{P}(R^2 > m^2) = e^{-m^2/2} = \frac12$ eşitliğini sağlar, dolayısıyla $m = \sqrt{2 \ln 2} \approx 1.18$ cm olur.
 :::
 
-Bir karşı örnek: $X \sim \mathcal{N}(1, 1)$ ise $X^2$ ki-kare dağılımına sahip değildir. Beklenen değeri $\mathbb{E}[X^2] = 1 + 1 = 2$'dir, oysa $\chi^2(1)$ dağılımının beklenen değeri 1'dir. Ki-kare dağılımı, ortalaması 0 ve varyansı 1 olan standart normal değişkenler ister.
+Örnek olmayan bir durum: $X \sim \mathcal{N}(1, 1)$ ise $X^2$ ki-kare dağılımına sahip değildir. Beklenen değeri $\mathbb{E}[X^2] = 1 + 1 = 2$'dir, oysa $\chi^2(1)$ dağılımının beklenen değeri 1'dir. Ki-kare dağılımı, ortalaması 0 ve varyansı 1 olan standart normal değişkenler ister.
 
 ## Cauchy dağılımı
 

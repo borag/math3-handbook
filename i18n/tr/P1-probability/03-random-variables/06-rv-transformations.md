@@ -17,7 +17,7 @@ $X$ bir rastgele değişken ve $g : \mathbb{R} \to \mathbb{R}$ olsun. $g$ sürek
 :::
 
 ::: proof
-$g \circ X$ [[composition|bileşkesi]], $\Omega$ üzerinde bir fonksiyondur. @prop:rv-halflines gereğince, her $y$ için $\{g(X) \le y\}$ kümesinin bir olay olduğunu göstermek yeterlidir. $B = g^{-1}((-\infty, y])$ olsun; böylece $\{g(X) \le y\} = X^{-1}(B)$ olur. $X$ bir rastgele değişken olduğundan, $B$ bir Borel kümesi olduğu her durumda $X^{-1}(B)$ bir olaydır.
+$g \circ X$ [[composition|bileşkesi]], $\Omega$ üzerinde bir fonksiyondur. @prop:rv-halflines gereğince, her $y$ için $\{g(X) \le y\}$ kümesinin bir olay olduğunu göstermek yeterlidir. $B = g^{-1}((-\infty, y])$ olsun; böylece $\{g(X) \le y\} = X^{-1}(B)$ olur. $X$ bir rastgele değişken olduğundan, $B$'nin bir Borel kümesi olduğu her durumda $X^{-1}(B)$ bir olaydır.
 
 $g$ azalmayan bir fonksiyon ve $x \in B$ ise, her $x' < x$ için $g(x') \le g(x) \le y$ olur, yani $x' \in B$ olur. Dolayısıyla $B$, solda sınırsız bir aralık, ya da $\emptyset$, ya da $\mathbb{R}$'dir. Artmayan bir $g$ için aynı akıl yürütme sağda sınırsız bir aralık verir. Aralıklar Borel kümeleridir.
 
@@ -36,7 +36,7 @@ Güvenli yöntem, $F_Y$'yi tanımdan bulur: $\{Y \le y\}$ kümesini $X$ ile ilgi
 ::: example ex:rv-linear (Ölçeğin doğrusal değişimi)
 $a > 0$ olmak üzere $Y = aX + b$ olsun. O zaman $\{Y \le y\} = \{X \le \frac{y - b}{a}\}$ olur, dolayısıyla şu eşitlik geçerlidir:
 $$ F_Y(y) = F_X\left(\frac{y - b}{a}\right) . $$
-$X$'in sürekli bir $f_X$ yoğunluğu varsa, [[derivative|türev]] için zincir kuralından $f_Y(y) = \frac{1}{a} f_X\left(\frac{y - b}{a}\right)$ bulunur. Santimetre ile ölçülen parça için $Y = 10X$ değişkeninin yoğunluğu $\frac{1}{10} f_X(\frac{y}{10})$ olur: grafik on kat daha geniş ve on kat daha alçaktır, böylece alan 1 kalır.
+$X$'in sürekli bir $f_X$ yoğunluğu varsa, [[derivative|türev]] için zincir kuralından $f_Y(y) = \frac{1}{a} f_X\left(\frac{y - b}{a}\right)$ bulunur. Santimetre ile ölçülen parça için $Y = 10X$ değişkeninin yoğunluğu $\frac{1}{10} f_X(\frac{y}{10})$ olur: grafiğin genişliği on katına çıkar, yüksekliği onda birine iner, böylece alan 1 kalır.
 :::
 
 $a < 0$ için eşitsizlik yön değiştirir: $\{Y \le y\} = \{X \ge \frac{y - b}{a}\}$ olur. @exr:rv-linear-density bu durumda $F_Y$ ve $f_Y$'yi ister.
@@ -72,13 +72,13 @@ ve integrand $J$ üzerinde sürekli olduğundan analizin temel teoremi gereğinc
 
 $g$ azalan ise $\{Y \le y\} = \{X \ge h(y)\}$ olur ve aynı adımlar, $h' < 0$ olmak üzere, $-f_X(h(y)) h'(y)$ türevini verir. Her iki durumda da türev $f_X(h(y)) \lvert h'(y) \rvert$ olur.
 
-$F_Y$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir: $J$ içinde türevlenebilirdir, $J$'nin bir uç noktasında ise olasılığın sürekliliği gereğince 0'a ya da 1'e yaklaşır. $J$'nin en çok iki uç noktası dışında sürekli bir türevi vardır, bu yüzden @prop:rv-density-facts önermesinin ters yönü gereğince bu türev $Y$'nin bir yoğunluğudur.
+$F_Y$ fonksiyonu $\mathbb{R}$ üzerinde süreklidir: $J$ içinde türevlenebilirdir, $J$'nin bir uç noktasında ise olasılığın sürekliliği gereğince 0'a ya da 1'e yakınsar. $J$'nin en çok iki uç noktası dışında sürekli bir türevi vardır, bu yüzden @prop:rv-density-facts önermesindeki karşıt ifade gereğince bu türev $Y$'nin bir yoğunluğudur.
 :::
 
 ::: lean thm:density-transform
 :::
 
-$\lvert h'(y) \rvert$ çarpanı, dönüşümün gerilmesidir. $g$ uzun bir aralığı kısa bir aralığa sıkıştırdığı yerde aynı olasılık daha kısa bir uzunluğa oturur, bu yüzden yoğunluk artar. Bir sonucu kontrol etmenin iyi bir yolu, integralinin 1 olduğuna bakmaktır.
+$\lvert h'(y) \rvert$ çarpanı, dönüşümün uzatma çarpanıdır. $g$ uzun bir aralığı kısa bir aralığa sıkıştırdığı yerde aynı olasılık daha kısa bir uzunluğa oturur, bu yüzden yoğunluk artar. Bir sonucu kontrol etmenin iyi bir yolu, integralinin 1 olduğuna bakmaktır.
 
 ::: example ex:rv-exponential-from-uniform (Çözümlü bir örnek: düzgünden üstel)
 $U$, $(0, 1)$ üzerinde düzgün olsun, $\lambda > 0$ olsun ve $Y = -\frac{1}{\lambda} \ln U$ olsun. $Y$'nin dağılımını bulun.
@@ -94,7 +94,7 @@ Kesikli bir $X$ için hesaplanacak bir türev yoktur ve yöntem daha kısadır. 
 $$ p_Y(y) = \sum_{k \,:\, g(x_k) = y} p_X(x_k) . $$
 Örneğin $X$, $\{-2, -1, 0, 1, 2\}$ üzerinde düzgün ise $X^2$ için $p(0) = \frac15$, $p(1) = \frac25$ ve $p(4) = \frac25$ olur. $X$'in aynı görüntüye sahip değerleri olasılıklarını birleştirir.
 
-::: pitfall pit:rv-transform-branches (Gerilmeyi ya da ikinci kolu atlamak)
+::: pitfall pit:rv-transform-branches (Uzatmayı ya da ikinci kolu atlamak)
 Yukarıdaki $Y = X^2$ için sık görülen yanlış cevap $f_Y(y) = f_X(\sqrt y) = \frac12$ cevabıdır. Bu cevap iki şeyi dışarıda bırakır. $\lvert h'(y) \rvert = \frac{1}{2\sqrt{y}}$ çarpanı eksiktir ve $x = -\sqrt{y}$ kolu da eksiktir. @thm:density-transform yalnızca birebir olan bir $g$ için geçerlidir. Başka her $g$ için $F_Y$'ye dönün ya da tanım kümesini $g$'nin monoton olduğu parçalara bölün ve sonuçları toplayın.
 :::
 

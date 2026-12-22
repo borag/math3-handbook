@@ -54,7 +54,7 @@ $\mathbb{P}$, $[0, 1]$ üzerindeki düzgün olasılık olsun.
 ::: proof
 1. $\{x\} = [x, x]$, bu yüzden $\mathbb{P}(\{x\}) = x - x = 0$.
 2. Örneğin $c < d$ için $[c, d] = (c, d) \cup \{c\} \cup \{d\}$ ayrık bir birleşimdir. 1. madde ve sonlu toplamsallıkla $\mathbb{P}((c, d)) = \mathbb{P}([c, d]) = d - c$ olur. Yarı açık aralıklar da aynı biçimde çıkar.
-3. $C = \{x_1, x_2, \ldots\}$ kümesini tekrarsız sıralayın. O zaman $C$, $\{x_k\}$ kümelerinin ayrık birleşimidir ve sayılabilir toplamsallık $\mathbb{P}(C) = \sum_k 0 = 0$ verir. $[0, 1]$ içindeki rasyonel sayılar sayılabilir bir küme oluşturur.
+3. $C = \{x_1, x_2, \ldots\}$ kümesini tekrarsız listeleyin. O zaman $C$, $\{x_k\}$ kümelerinin ayrık birleşimidir ve sayılabilir toplamsallık $\mathbb{P}(C) = \sum_k 0 = 0$ verir. $[0, 1]$ içindeki rasyonel sayılar sayılabilir bir küme oluşturur.
 4. Bu, 2. maddenin değerleriyle sayılabilir toplamsallıktır.
 :::
 
@@ -64,7 +64,7 @@ $\mathbb{P}$, $[0, 1]$ üzerindeki düzgün olasılık olsun.
 Üçüncü madde ilk bakışta şaşırtıcıdır. Rasyonel sayılar $[0, 1]$ içinde her yerdedir: her aralık, ne kadar kısa olursa olsun, birini içerir. Yine de düzgün seçilen bir nokta $0$ olasılıkla rasyoneldir. İrrasyonel sayıların olasılığı $1$'dir.
 
 ::: example ex:ps-decimal-digits (Ondalık basamaklar)
-$[0, 1)$ aralığında düzgün seçilen bir $\omega$ noktasını ondalık olarak yazın: $\omega = 0.d_1 d_2 d_3 \ldots$. “$d_1 = 7$” olayı $[0.7, 0.8)$ aralığıdır ve olasılığı $0.1$'dir. “$d_1 = 7$ ve $d_2 = 3$” olayı $[0.73, 0.74)$ aralığıdır ve olasılığı $0.01$'dir. Genel olarak, verilen $n$ basamaklık her bloğun olasılığı $10^{-n}$'dir. Yani basamaklar, on yüzlü adil bir zarın atışları gibi davranır.
+$[0, 1)$ aralığında düzgün seçilen bir $\omega$ noktasını ondalık olarak yazın: $\omega = 0.d_1 d_2 d_3 \ldots$. “$d_1 = 7$” olayı $[0.7, 0.8)$ aralığıdır ve olasılığı $0.1$'dir. “$d_1 = 7$ ve $d_2 = 3$” olayı $[0.73, 0.74)$ aralığıdır ve olasılığı $0.01$'dir. Genel olarak, verilen $n$ basamaklık her bloğun olasılığı $10^{-n}$'dir. Yani basamaklar, on yüzlü hilesiz bir zarın atışları gibi davranır.
 
 Şimdi $F_n$, “ilk $n$ basamağın arasında 7 yok” olayı olsun. Bu olay, uzunlukları $10^{-n}$ olan $9^n$ ayrık aralığın birleşimidir, bu yüzden $\mathbb{P}(F_n) = (9/10)^n$. $F_n$ olayları, “bütün basamakların arasında 7 yok” olayına doğru azalır. Yukarıdan süreklilikle bu olayın olasılığı $\lim (9/10)^n = 0$'dır. Yani düzgün seçilen bir noktanın ondalık gösteriminde $1$ olasılıkla bir 7 vardır.
 :::
@@ -103,7 +103,7 @@ $$ \frac{\ell / 2}{\pi d / 4} = \frac{2 \ell}{\pi d} . $$
 ::: lean alg:buffon
 :::
 
-Aşağıdaki Go fonksiyonu @alg:buffon içindeki döngüyü çalıştırır. Açıyı çekmek için $\pi$'yi kullanmaz: birim karenin bir noktasını, nokta çeyrek daireye düşene kadar çeker ve bu noktanın açısı düzgündür. Böylece program, yalnızca iğneleri kullanan dürüst bir $\pi$ kestirimi verir.
+Aşağıdaki Go fonksiyonu @alg:buffon içindeki döngüyü çalıştırır. Açıyı çekmek için $\pi$'yi kullanmaz: nokta çeyrek diske düşene kadar birim kareden nokta çeker ve düşen noktanın açısı düzgündür. Böylece program, yalnızca iğneleri kullanan dürüst bir $\pi$ kestirimi verir.
 
 ```go file=examples/P1/buffon/buffon.go region=drop
 for i := 0; i < n; i++ {
@@ -132,7 +132,7 @@ Kestirimler $\pi = 3.14159\ldots$ değerine yaklaşır ama yavaş yaklaşır. Bi
 :::
 
 ::: check chk:ps-uniform-interval
-1. $[0, 1]$ aralığında düzgün seçilen bir nokta için $[0, \frac13] \cup (\frac12, \frac34)$ kümesinin olasılığını ve ilk ondalık basamağı tek olan noktalar kümesinin olasılığını bulun.
+1. $[0, 1]$ aralığında düzgün seçilen bir nokta için $[0, \frac13] \cup (\frac12, \frac34)$ kümesinin olasılığını ve ilk ondalık basamağı tek sayı olan noktalar kümesinin olasılığını bulun.
 2. Bir nokta $[2, 6]$ aralığında düzgün seçiliyor. Noktanın $[3, 3.5] \cup \{5\}$ kümesinde olma olasılığını bulun.
 3. $\ell = d$ olan Buffon modelinde kesme şansı nedir? $\frac12$'den büyük mü, küçük mü?
 :::

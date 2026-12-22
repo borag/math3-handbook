@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir madenî parayı üç kez atın. $X$ ilk iki atıştaki tura sayısı, $Y$ de üç atıştaki toplam tura sayısı olsun. 8 dizinin her birinin olasılığı $\frac18$'dir. $(X, Y)$ ikilisi yalnızca altı değer alır ve her birinin olasılığını bir tabloda sıralayabiliriz.
+Hilesiz bir madenî parayı üç kez atın. $X$ ilk iki atıştaki tura sayısı, $Y$ de üç atıştaki toplam tura sayısı olsun. 8 dizinin her birinin olasılığı $\frac18$'dir. $(X, Y)$ ikilisi yalnızca altı değer alır ve her birinin olasılığını bir tabloda listeleyebiliriz.
 
 ## Ortak olasılık kütle fonksiyonları
 
@@ -24,7 +24,7 @@ $$ \mathbb{P}\big((X, Y) \in B\big) = \sum_{(x, y) \in B \cap S} p_{X,Y}(x, y) .
 Para örneğinde üçüncü atış yazı olduğunda $X = Y$, tura olduğunda $Y = X + 1$ olur. Dolayısıyla $p_{X,Y}(x, x) = p_{X,Y}(x, x + 1) = \frac12 \, \mathbb{P}(X = x)$ ve bu değer $x = 0, 1, 2$ için $\frac18$, $\frac28$, $\frac18$'dir. @fig:jd-joint-pmf-table içindeki resim tabloyu gösteriyor.
 
 ::: figure fig:jd-joint-pmf-table {fig=p1-joint-pmf-table width=0.8}
-Üç atıştan ilk ikisindeki tura sayısı $X$ ile üç atıştaki tura sayısı $Y$'nin ortak pmf'si, $\frac18$ birimiyle. Her satır $X$'in olasılığına (sağ kenar), her sütun $Y$'nin olasılığına (alt kenar) toplanır. Boş hücrelerin olasılığı 0'dır.
+Üç atıştan ilk ikisindeki tura sayısı $X$ ile üç atıştaki tura sayısı $Y$'nin ortak pmf'si, $\frac18$ birimiyle. Her satırın toplamı $X$'in olasılığını (sağ kenar), her sütunun toplamı $Y$'nin olasılığını (alt kenar) verir. Boş hücrelerin olasılığı 0'dır.
 :::
 
 ## Marjinaller
@@ -42,7 +42,7 @@ $$ p_X(x) = \sum_{y \in S_2} p_{X,Y}(x, y) , \qquad p_Y(y) = \sum_{x \in S_1} p_
 :::
 
 ::: proof
-$\{X = x\}$ olayı, $y \in S_2$ için sayılabilir sonsuzlukta $\{X = x, Y = y\}$ olaylarının ayrık birleşimidir, çünkü $Y$, $S_2$'den bir değer alır. Sayılabilir toplamsallık birinci formülü verir. İkincisi, rollerin yer değiştirmesiyle aynı biçimde elde edilir.
+$\{X = x\}$ olayı, $y \in S_2$ için sayılabilir çoklukta $\{X = x, Y = y\}$ olaylarının ayrık birleşimidir, çünkü $Y$, $S_2$'den bir değer alır. Sayılabilir toplamsallık birinci formülü verir. İkincisi, rollerin yer değiştirmesiyle aynı biçimde elde edilir.
 :::
 
 ::: lean prop:jd-marginal-pmf
@@ -52,7 +52,7 @@ Para örneğinde $p_X = (\frac14, \frac12, \frac14)$ ($\{0, 1, 2\}$ üzerinde) v
 
 ## Ortak yoğunluklar
 
-@sec:jd-random-vectors kısmındaki ok gibi düzlemin bir bölgesindeki bir nokta için tablo işe yaramaz: her tek noktanın olasılığı 0'dır. Tek değişkende olduğu gibi bir yoğunluk kullanırız, bu kez iki değişkenli bir fonksiyon, ve olasılıkları grafiğinin altındaki hacimler olarak hesaplarız.
+@sec:jd-random-vectors kısmındaki ok gibi düzlemin bir bölgesindeki bir nokta için tablo işe yaramaz: her bir noktanın olasılığı 0'dır. Tek değişkende olduğu gibi bir yoğunluk kullanırız, bu kez iki değişkenli bir fonksiyon, ve olasılıkları grafiğinin altındaki hacimler olarak hesaplarız.
 
 Çift katlı integrallere ihtiyacımız var. Burada onların teorisini bilmeniz gerekmez. Yalnızca bir bölge üzerindeki integrali, art arda alınan iki tek katlı integral olarak hesaplamanız gerekir. İspatları N2'nin Bölüm 10'u verir. Düzlemdeki bir $f$ fonksiyonu, sonlu sayıda doğru ve sürekli fonksiyon grafikleri dışında sürekliyse parçalı süreklidir. Böyle bir $f \ge 0$ ve böyle eğrilerle sınırlanan bir $B$ bölgesi için $\iint_B f(x, y) \, dx \, dy$ çift katlı integrali, $B$ üzerinde $f$'nin grafiğinin altındaki hacimdir. Onu hesaplamak için $x$'i sabit tutup $y$ üzerinden integral alın, sonra sonucun $x$ üzerinden integralini alın. Öbür sıra da aynı değeri verir. Bu, sınırsız $B$ için de geçerlidir ve $\infty$ değerine izin verilir. Bunu yalnızca $f \ge 0$ için ya da mutlak yakınsayan integraller için kullanırız.
 
@@ -104,7 +104,7 @@ Yani küçük değer 0'a, büyük değer 1'e yakın olma eğilimindedir. @fig:jd
 İki bağımsız düzgün sayının küçük değeri $X$ ve büyük değeri $Y$. Ortak yoğunluk, taralı üçgen üzerinde 2'dir ve noktalar 300 simüle edilmiş çifttir. Üçgenin altında $f_X(x) = 2(1 - x)$ marjinal yoğunluğu, solda dik açıyla döndürülmüş olarak $f_Y(y) = 2y$ marjinal yoğunluğu vardır.
 :::
 
-Bir karşı örnek: $X$, $[0, 1]$ üzerinde düzgün olsun ve $Y = X$ olsun. $X$ ve $Y$'nin her birinin yoğunluğu vardır ama ikilinin ortak yoğunluğu yoktur. Bütün olasılık $\{y = x\}$ köşegeni üzerindedir, yani $D$ köşegeni için $\mathbb{P}((X, Y) \in D) = 1$. Bir ortak yoğunluk $f$ olsaydı, karenin içindeki ince bir $D_\varepsilon = \{|y - x| \le \varepsilon\}$ şeridinin olasılığı $\iint_{D_\varepsilon} f$ olurdu ve bu, $\varepsilon \to 0$ iken 0'a yakınsar. Oysa şerit $D$'yi içerir, dolayısıyla olasılığı 1'dir.
+Örnek olmayan bir durum: $X$, $[0, 1]$ üzerinde düzgün olsun ve $Y = X$ olsun. $X$ ve $Y$'nin her birinin yoğunluğu vardır ama ikilinin ortak yoğunluğu yoktur. Bütün olasılık $\{y = x\}$ köşegeni üzerindedir, yani $D$ köşegeni için $\mathbb{P}((X, Y) \in D) = 1$. Bir ortak yoğunluk $f$ olsaydı, karenin içindeki ince bir $D_\varepsilon = \{|y - x| \le \varepsilon\}$ şeridinin olasılığı $\iint_{D_\varepsilon} f$ olurdu ve bu, $\varepsilon \to 0$ iken 0'a yakınsar. Oysa şerit $D$'yi içerir, dolayısıyla olasılığı 1'dir.
 
 ## İki değişkenli fonksiyonların beklenen değerleri
 
@@ -128,7 +128,7 @@ Madde 1'in ispatı, @thm:lotus teoreminin 1. maddesinin ispatıyla kelimesi keli
 Örneğin @ex:jd-x-plus-y içindeki $x + y$ yoğunluğu için $\mathbb{E}[XY] = \int_0^1 \int_0^1 xy(x + y) \, dy \, dx = 2 \int_0^1 \int_0^1 x^2 y \, dy \, dx = \frac13$.
 
 ::: pitfall pit:jd-no-joint-density (İki yoğunluk bir ortak yoğunluk vermez)
-$X$ ve $Y$'nin her birinin yoğunluğu varsa da $(X, Y)$ ikilisinin ortak yoğunluğu olmayabilir; $Y = X$ karşı örneği bunu gösterir. Ayrıca bir ortak yoğunluğun integrali, bir doğru üzerinde değil, düzlem üzerinde 1 olmalıdır. İntegral almadan önce, kullandığınız formülün ikilinin ortak yoğunluğu olduğunu kontrol edin ve 0 olmadığı bölgeyi bulun.
+$X$ ve $Y$'nin her birinin yoğunluğu varsa da $(X, Y)$ ikilisinin ortak yoğunluğu olmayabilir; $Y = X$ örneği bunu gösterir. Ayrıca bir ortak yoğunluğun integrali, bir doğru üzerinde değil, düzlem üzerinde 1 olmalıdır. İntegral almadan önce, kullandığınız formülün ikilinin ortak yoğunluğu olduğunu kontrol edin ve 0 olmadığı bölgeyi bulun.
 :::
 
 ::: check chk:jd-joint-densities

@@ -12,7 +12,7 @@ reviewed_by: ""
 At tekmesi verileri. (a) 0, 1, 2, 3 ve 4 ölümlü birlik-yıllarının sayısı (çubuklar) ve ortalaması 0.61 olan Poisson dağılımının tahmin ettiği sayı (noktalar). (b) Aynı karşılaştırma, 200 birlik-yılının oranları olarak ve küçük hücrelerin görünmesini sağlayan bir ölçekte.
 :::
 
-Bu formül Poisson dağılımıdır ve bu bölüm onun neden uyduğunu açıklar. Her askerin bir yıl içinde ölme şansı küçüktür ve asker sayısı çoktur. Çok sayıda bağımsız şans arasında nadir olayların sayısı, şansların ayrıntısı ne olursa olsun, Poisson dağılımına yakındır. Aynı dağılım bir sayfadaki yazım hatalarını, bir yardım hattına bir dakikada gelen çağrıları ve bir saniyedeki atom bozunmalarını da sayar.
+Bu formül Poisson dağılımıdır ve bu bölüm onun neden uyduğunu açıklar. Her askerin bir yıl içinde ölme şansı küçüktür ve asker sayısı çoktur. Çok sayıda bağımsız şans arasında seyrek olayların sayısı, şansların ayrıntısı ne olursa olsun, Poisson dağılımına yakındır. Aynı dağılım bir sayfadaki yazım hatalarını, bir yardım hattına bir dakikada gelen çağrıları ve bir saniyedeki atom bozunmalarını da sayar.
 
 Poisson dağılımı, altı klasik kesikli dağılımdan biridir. Hepsi tek bir basit modelden doğar: her biri başarı ya da başarısızlık olan bir deneme dizisi. Bernoulli dağılımı tek bir denemeyi anlatır. Binom dağılımı $n$ bağımsız denemedeki başarıları sayar. Geometrik dağılım ve negatif binom dağılımı, ilk başarıya ya da $r$'inci başarıya kadar yapılan denemeleri sayar. Hipergeometrik dağılım, bir torbadan geri koymadan çektiğimizde başarıları sayar. Poisson dağılımı, denemeler çok ve başarılar nadir olduğunda binom dağılımının limitidir. Bölüm 3 bu dağılımlardan dördünü örnek olarak gördü (@ex:rv-pmf-examples). Burada her birinin beklenen değeri, varyansı, şekli ve anlattığı durumlar verilir. Sonunda bir tablo hepsini bir araya toplar.
 
@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - her biri için olasılıkları, beklenen değerleri ve varyansları hesaplamak ve beklenen değer ile varyans formüllerini ispatlamak;
 - geometrik dağılımın belleksiz olma özelliğini ispatlamak ve bunun bir bekleme süresi için ne anlama geldiğini açıklamak;
 - hipergeometrik dağılımın binom dağılımına ne zaman yakın olduğuna karar vermek ve limiti ispatlamak;
-- $np \to \lambda$ olan binom dağılımlarının, ortalaması $\lambda$ olan Poisson dağılımına yakınsadığını ispatlamak ve nadir olaylar için Poisson dağılımını kullanmak;
+- $np \to \lambda$ olan binom dağılımlarının, ortalaması $\lambda$ olan Poisson dağılımına yakınsadığını ispatlamak ve seyrek olaylar için Poisson dağılımını kullanmak;
 - at tekmesi verileri gibi sayımlara bir Poisson dağılımı uydurmak ve uyumu değerlendirmek.
 
 ## Ön koşullar

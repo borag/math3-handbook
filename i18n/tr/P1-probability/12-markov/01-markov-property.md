@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu bölümden önceki bölümler bağımsız değişkenlerin dizilerini inceledi. Birçok rastgele sistemin adımları bağımsız değildir. Yarınki hava bugünkü havaya bağlıdır ve bir tahta oyununda bir sonraki kare şimdiki kareye bağlıdır. Web'de bir okurun açacağı bir sonraki sayfa önünde duran sayfaya bağlıdır. Her durumda geçmiş önemlidir, ama yalnızca şimdiki durum aracılığıyla. Bu kısım bu fikri kesinleştirir.
+Bu bölümden önceki bölümler bağımsız değişkenlerin dizilerini inceledi. Birçok rastgele sistemin adımları bağımsız değildir. Yarınki hava bugünkü havaya bağlıdır ve bir masa oyununda bir sonraki kare şimdiki kareye bağlıdır. Web'de bir okurun açacağı bir sonraki sayfa önünde duran sayfaya bağlıdır. Her durumda geçmiş önemlidir, ama yalnızca şimdiki durum aracılığıyla. Bu kısım bu fikri kesinleştirir.
 
 $S$ sonlu ya da sayılabilir bir küme olsun, yani [durum uzayı]{.idx}. Elemanları durumlardır. Durumlar için $i, j, k$ yazarız. Değerleri $S$ içinde olan ve hepsi tek bir olasılık uzayında tanımlı bir rastgele değişken dizisi için $X_0, X_1, X_2, \dots$ yazarız. $n$'yi zaman, $X_n$'yi de $n$ anındaki durum olarak düşünürüz.
 
@@ -85,16 +85,16 @@ Aynı kurulum, her $(\mu, P)$ ikilisinin bir olasılık uzayı üzerinde bir Mar
 
 ## Bir zincirin çizgesi
 
-Bir geçiş matrisi ağırlıklı bir yönlü çizgedir. Her durum için bir nokta çizin, $P(i, j) > 0$ olan her ikili için $i$'den $j$'ye bir ok çizin ve oka $P(i, j)$ yazın. $i$'den $i$'ye giden ok bir ilmektir. Bu resim zincirin **geçiş çizgesi**dir (transition graph). Bir durumdan çıkan okların ağırlıkları toplamı 1'dir. Zincir, bir tahta oyunundaki pul gibi oklar boyunca hareket eder: her adımda, ağırlıklarla seçilen bir ok boyunca durumundan ayrılır.
+Bir geçiş matrisi ağırlıklı bir yönlü çizgedir. Her durum için bir nokta çizin, $P(i, j) > 0$ olan her ikili için $i$'den $j$'ye bir ok çizin ve oka $P(i, j)$ yazın. $i$'den $i$'ye giden ok bir ilmektir. Bu resim zincirin **geçiş çizgesi**dir (transition graph). Bir durumdan çıkan okların ağırlıkları toplamı 1'dir. Zincir, bir masa oyunundaki pul gibi oklar boyunca hareket eder: her adımda, ağırlıklarla seçilen bir ok boyunca durumundan ayrılır.
 
 ::: example ex:markov-three (Üç durumlu bir zincir)
-$S = \{1, 2, 3\}$ üzerinde zincir 1'den kesinlikle 2'ye, 2'den 1'e ya da 3'e ikişer $\frac12$ olasılıkla, 3'ten ise her duruma $\frac13$ olasılıkla gitsin. @fig:markov-chain-diagram içindeki resim bu zincirin çizgesini gösteriyor. 0 olan girdilerin oku yoktur, bu yüzden çizgede 9 girdi için 6 ok vardır. 1'de başlayan $1, 2, 3, 3, 1$ yolunun olasılığı şudur:
+$S = \{1, 2, 3\}$ üzerinde zincir 1'den kesinlikle 2'ye, 2'den 1'e ya da 3'e $\frac12$'şer olasılıkla, 3'ten ise her duruma $\frac13$ olasılıkla gitsin. @fig:markov-chain-diagram içindeki resim bu zincirin çizgesini gösteriyor. 0 olan elemanların oku yoktur, bu yüzden çizgede 9 eleman için 6 ok vardır. 1'de başlayan $1, 2, 3, 3, 1$ yolunun olasılığı şudur:
 $$ P(1, 2) \, P(2, 3) \, P(3, 3) \, P(3, 1) = 1 \cdot \tfrac12 \cdot \tfrac13 \cdot \tfrac13 = \tfrac{1}{18} . $$
 $1, 3$ yolunun olasılığı $P(1, 3) = 0$'dır: 1'den 3'e giden ok yoktur.
 :::
 
 ::: figure fig:markov-chain-diagram {fig=p1-chain-diagram width=0.85}
-@ex:markov-three örneğindeki zincir, geçiş matrisinin yanında ağırlıklı bir yönlü çizge olarak. Matrisin $i$ satırı, $i$'den çıkan okların ağırlıklarını sıralar. $P(1, 3)$ gibi 0 olan bir girdi, orada olmayan bir oktur.
+@ex:markov-three örneğindeki zincir, geçiş matrisinin yanında ağırlıklı bir yönlü çizge olarak. Matrisin $i$ satırı, $i$'den çıkan okların ağırlıklarını listeler. $P(1, 3)$ gibi 0 olan bir eleman, orada olmayan bir oktur.
 :::
 
 Zincirin bir yolu, çizgenin okları boyunca bir [[walk|yürüyüş]]tür; bu, D1'deki (@def:walk) anlamıyla, ayrıtlara yön verilmiş hâldedir. Yolun @eq:markov-path ile verilen olasılığı, yürüyüş boyunca ağırlıkların çarpımı ile başlangıç durumundaki $\mu$ değerinin çarpımıdır.
@@ -109,12 +109,12 @@ Güneşli bir günü 0.7 olasılıkla güneşli bir gün izler, bu yüzden güne
 
 Bu bölümde dört zincir tekrar tekrar karşımıza çıkar.
 
-1. Tam sayılar üzerinde basit rastgele yürüyüş. Durumlar $\mathbb{Z}$ tam sayılarıdır ve $P(i, i + 1) = p$, $P(i, i - 1) = 1 - p$'dir. $X_0 = 0$ ve $p$ olasılıkla $+1$, $1 - p$ olasılıkla $-1$ olan bağımsız $\xi_1, \xi_2, \dots$ adımlarıyla yürüyüş $X_n = \xi_1 + \dots + \xi_n$ olur. $p = \frac12$ için bu **basit rastgele yürüyüş**tür (simple random walk). 5. Kısım ayrıca $\mathbb{Z}^d$ kafesi üzerindeki yürüyüşü de ele alır; bu yürüyüş $2d$ komşusundan her birine $\frac{1}{2d}$ olasılıkla gider.
+1. Tam sayılar üzerinde basit rastgele yürüyüş. Durumlar $\mathbb{Z}$ tam sayılarıdır ve $P(i, i + 1) = p$, $P(i, i - 1) = 1 - p$'dir. $X_0 = 0$ ve $p$ olasılıkla $+1$, $1 - p$ olasılıkla $-1$ olan bağımsız $\xi_1, \xi_2, \dots$ adımlarıyla yürüyüş $X_n = \xi_1 + \dots + \xi_n$ olur. $p = \frac12$ için bu **basit rastgele yürüyüş**tür (simple random walk). Kısım 5 ayrıca $\mathbb{Z}^d$ kafesi üzerindeki yürüyüşü de ele alır; bu yürüyüş $2d$ komşusundan her birine $\frac{1}{2d}$ olasılıkla gider.
 2. Kumarbazın iflası. Bir kumarbazın $i$ birimi vardır ve bir birimlik oyunlar oynar. Bir oyunu $p$ olasılıkla kazanır, $q = 1 - p$ olasılıkla kaybeder. $N$ birime ulaşınca ya da hiçbir şeyi kalmayınca durur. Durumlar $0, 1, \dots, N$'dir. $0 < i < N$ için satırlar yürüyüşün satırlarıdır ve $0$ ile $N$ durumlarında $P(0, 0) = P(N, N) = 1$'dir.
 3. Ehrenfest torbaları. Paul ve Tatiana Ehrenfest, iki kutu arasındaki gaz akışının bu modelini 1907'de önerdi [@ehrenfest1907]. İki torbada $M$ top vardır. Her adımda bir top eşit olasılıkla rastgele seçilir ve öbür torbaya taşınır. Durum, sol torbadaki top sayısı $k$'dir ve $P(k, k - 1) = \frac{k}{M}$, $P(k, k + 1) = \frac{M - k}{M}$'dir.
 4. Bir çizge üzerinde rastgele yürüyüş. $G$, yalıtılmış köşesi olmayan sonlu bir [[simple-graph|çizge]] olsun. $u$ köşesinden yürüyüş, $u$'nun komşularından eşit olasılıkla seçilen birine gider: $v$, $u$'ya komşu ise $P(u, v) = \frac{1}{\deg u}$, değilse 0'dır. [[vertex-degree|Derece]] $\deg u$, komşuların sayısıdır (@def:degree).
 
-Bunların her birinde satırların toplamının 1 olduğunu kontrol edin. Ehrenfest torbaları için $\frac{k}{M} + \frac{M - k}{M} = 1$'dir. Çizge için $u$'nun satırında $\frac{1}{\deg u}$'ya eşit $\deg u$ girdi vardır.
+Bunların her birinde satırların toplamının 1 olduğunu kontrol edin. Ehrenfest torbaları için $\frac{k}{M} + \frac{M - k}{M} = 1$'dir. Çizge için $u$'nun satırında $\frac{1}{\deg u}$'ya eşit $\deg u$ eleman vardır.
 
 ## Yeniden başlamak
 
@@ -141,6 +141,6 @@ Markov özelliği, $X_{n+1}$'in $X_{n-1}$'den bağımsız olduğunu söylemez. H
 
 ::: check chk:markov-property
 1. @ex:markov-three örneğindeki zincirde, 2'de başlayan $2, 3, 2, 1$ yolunun olasılığını bulun.
-2. Hava zincirinde, güneşli bir günü tam iki güneşli günün daha ve sonra güneşli olmayan bir günün izleme olasılığı kaçtır?
+2. Hava zincirinde, güneşli bir günü tam olarak iki güneşli günün daha ve ardından güneşli olmayan bir günün izleme olasılığı kaçtır?
 3. $M = 2$ toplu Ehrenfest zincirinin satırlarını yazın.
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 İki zarın toplamı $S$'nin dağılımı. (a) Her biri $\frac{1}{36}$ olasılıklı 36 sonuç; toplamı 7 olan altı sonuç vurgulu renktedir. (b) Toplam, her sonucun kütlesini $S(\omega)$ noktasına taşır, böylece $k$ noktası $\frac{6 - \lvert k - 7 \rvert}{36}$ kütle alır.
 :::
 
-Bu taşımadan sonra sonuçlara artık ihtiyaç yoktur. $\mathbb{P}(4.5 < S \le 7)$ değerini bulmak için 5, 6 ve 7 noktalarının kütlelerini toplarız ve $\frac{4 + 5 + 6}{36} = \frac{15}{36}$ buluruz. Tabloya bir daha bakmayız. Doğru üzerindeki bu yeni olasılık, $S$'nin dağılımıdır.
+Bu taşımadan sonra sonuçlara artık ihtiyaç yoktur. $\mathbb{P}(4.5 < S \le 7)$ değerini bulmak için 5, 6 ve 7 noktalarının kütlelerini toplarız ve $\frac{4 + 5 + 6}{36} = \frac{15}{36}$ buluruz. Izgaraya bir daha bakmayız. Doğru üzerindeki bu yeni olasılık, $S$'nin dağılımıdır.
 
 ## Bir rastgele değişkenin dağılımı
 
@@ -40,10 +40,10 @@ Bunlar @def:probability-space tanımındaki iki aksiyomdur.
 ::: lean prop:rv-distribution-is-probability
 :::
 
-Demek ki bir rastgele değişken, $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzayını yeni bir $(\mathbb{R}, \mathcal{B}(\mathbb{R}), \mu_X)$ olasılık uzayına taşır. $X$ hakkındaki her soru, tek başına, $\mu_X$ hakkında bir sorudur. “$X < Y$ mi?” gibi iki rastgele değişken hakkında aynı anda sorulan sorular daha fazlasını ister: Bölüm 7 bunları inceler.
+Demek ki bir rastgele değişken, $(\Omega, \mathcal{F}, \mathbb{P})$ olasılık uzayını yeni bir $(\mathbb{R}, \mathcal{B}(\mathbb{R}), \mu_X)$ olasılık uzayına taşır. Yalnızca $X$ hakkında olan her soru, $\mu_X$ hakkında bir sorudur. “$X < Y$ mi?” gibi iki rastgele değişken hakkında aynı anda sorulan sorular daha fazlasını ister: Bölüm 7 bunları inceler.
 
 ::: example ex:rv-distributions (Dağılımlar)
-1. $X$, adil bir madenî paranın üç atışındaki tura sayısı olsun. Dağılımı 0, 1, 2 ve 3 noktalarına $\frac18$, $\frac38$, $\frac38$ ve $\frac18$ kütle koyar ve $\mu_X(B)$, $B$'nin noktalarının kütlelerinin toplamıdır. Örneğin $\mu_X([1.5, 10]) = \frac38 + \frac18 = \frac12$.
+1. $X$, hilesiz bir madenî paranın üç atışındaki tura sayısı olsun. Dağılımı 0, 1, 2 ve 3 noktalarına $\frac18$, $\frac38$, $\frac38$ ve $\frac18$ kütle koyar ve $\mu_X(B)$, $B$'nin noktalarının kütlelerinin toplamıdır. Örneğin $\mu_X([1.5, 10]) = \frac38 + \frac18 = \frac12$.
 2. $\omega$, $[0, 1]$ üzerinde düzgün olsun ve $X(\omega) = \omega$ olsun. O zaman $0 \le c \le d \le 1$ için $\mu_X([c, d]) = d - c$ olur. Yani $\mu_X$, $[0, 1]$ üzerindeki düzgün olasılıktır; şimdi $\mathbb{R}$ üzerinde bir olasılık olarak görülür ve $\mathbb{R} \setminus [0, 1]$ kümesine 0 olasılığı verir.
 3. Aynı $\omega$ ile $Y(\omega) = 1 - \omega$ olsun. $0 \le c \le d \le 1$ için $\{c \le Y \le d\}$ olayı, uzunluğu $d - c$ olan $\{1 - d \le \omega \le 1 - c\}$ olayıdır. Böylece, $\omega \ne \frac12$ olan her $\omega$ için $Y(\omega) \ne X(\omega)$ olsa da $Y$, $X$ ile aynı dağılıma sahiptir.
 :::
@@ -70,7 +70,7 @@ Bu yüzden bir olasılık kitabı, bir olasılık uzayı adı vermeden “$\mu$ 
 ::: example ex:rv-first-head (Çözümlü bir örnek: ilk tura)
 Bir para her atışta $p \in (0, 1)$ olasılığıyla tura gelir ve atışlar, @thm:cp-coin-tossing teoremindeki sonsuz para atışı modelinde olduğu gibi, bağımsızdır. $T$, ilk turanın geldiği atışın numarası olsun. İlk tura ancak ve ancak ilk $n - 1$ atış yazı ve $n$'inci atış tura ise $n$'inci atışta gelir. Bu yüzden $n = 1, 2, \ldots$ için $\mathbb{P}(T = n) = (1 - p)^{n-1} p$ olur. “Hiç tura gelmemesi” olayının olasılığı, Bölüm 1'deki gibi, 0'dır. Bu olay üzerinde $T = 0$ alırız, böylece $T$ her yerde gerçek bir değere sahip olur. Her $\{T = n\}$ kümesi bir olaydır ve $\{T \le x\}$ bu tür kümelerin sayılabilir bir birleşimidir, bu yüzden $T$ bir rastgele değişkendir. Her Borel kümesi $B$ için sayılabilir toplamsallık şunu verir:
 $$ \mu_T(B) = \sum_{n \in B, \, n \ge 1} (1 - p)^{n-1} p . $$
-Örneğin $B = [5, \infty)$ ile $\mu_T(B) = \sum_{n \ge 5} (1 - p)^{n-1} p = (1 - p)^4$ buluruz; bu, ilk dört atışın yazı gelme olasılığıdır. Adil bir para için bu değer $\frac{1}{16}$'dır.
+Örneğin $B = [5, \infty)$ ile $\mu_T(B) = \sum_{n \ge 5} (1 - p)^{n-1} p = (1 - p)^4$ buluruz; bu, ilk dört atışın yazı gelme olasılığıdır. Hilesiz bir para için bu değer $\frac{1}{16}$'dır.
 :::
 
 $\mu_X$ ve $\mu_Y$ dağılımları, $X$ ile $Y$'nin birbirine nasıl bağlı olduğunu bize söylemez. En basit durum hiç bağımlılık olmamasıdır. Aynı olasılık uzayındaki $X_1, \ldots, X_n$ rastgele değişkenlerine, $\{X_1 \le x_1\}, \ldots, \{X_n \le x_n\}$ olayları bütün $x_1, \ldots, x_n$ gerçek sayıları için karşılıklı bağımsız olduğunda bağımsız deriz. $n$ zarın gösterdiği sayılar ya da @thm:cp-coin-tossing modelindeki $n$ atışın sonuçları bu anlamda bağımsızdır. Bölüm 7 tanımı inceler ve $B_i$ Borel kümeleri için $\{X_i \in B_i\}$ olaylarının da o zaman karşılıklı bağımsız olduğunu gösterir. Bu bölümde yalnızca tanımı, bazı örneklerde ve alıştırmalarda kullanırız.

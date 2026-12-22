@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki zar atın ve sayıları toplayın. Toplam, $6 \times 6$ boyutundaki sonuç tablosunun bir köşegeni üzerinde yer alan $(1, 6), (2, 5), \ldots, (6, 1)$ sonuçlarının altısı için 7 olur. Yani $\mathbb{P}(S = 7) = \frac{6}{36}$. Genel olarak, bir $s$ toplamının olasılığını bulmak için $x + y = s$ köşegeni boyunca yürür ve hücrelerin olasılıklarını toplarız. Zarlar bağımsız olduğunda her hücre iki olasılığın çarpımıdır. İki dağılım üzerindeki bu “köşegenler boyunca çarp ve topla” işleminin bir adı vardır.
+İki zar atın ve sayıları toplayın. Toplam, $6 \times 6$ boyutundaki sonuç tablosunun bir köşegeni üzerinde yer alan altı sonuç, yani $(1, 6), (2, 5), \ldots, (6, 1)$ için 7 olur. Yani $\mathbb{P}(S = 7) = \frac{6}{36}$. Genel olarak, bir $s$ toplamının olasılığını bulmak için $x + y = s$ köşegeni boyunca yürür ve hücrelerin olasılıklarını toplarız. Zarlar bağımsız olduğunda her hücre iki olasılığın çarpımıdır. İki dağılım üzerindeki bu “köşegenler boyunca çarp ve topla” işleminin bir adı vardır.
 
 ## Evrişim
 

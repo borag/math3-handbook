@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir parayı ilk turaya kadar atın ve $N$ atış sayısı olsun. O zaman $n = 1, 2, 3, \ldots$ için $\mathbb{P}(N = n) = 2^{-n}$ olur. Ortalama kaç atışa ihtiyacınız var? Açılıştaki zarın altı değeri vardı ve biz $\sum x \, p(x)$ ağırlıklı ortalamasını aldık. Burada aynı tarif bir seri verir,
+Hilesiz bir parayı ilk turaya kadar atın ve $N$ atış sayısı olsun. O zaman $n = 1, 2, 3, \ldots$ için $\mathbb{P}(N = n) = 2^{-n}$ olur. Ortalama kaç atışa ihtiyacınız var? Açılıştaki zarın altı değeri vardı ve biz $\sum x \, p(x)$ ağırlıklı ortalamasını aldık. Burada aynı tarif bir seri verir,
 $$ 1 \cdot \tfrac12 + 2 \cdot \tfrac14 + 3 \cdot \tfrac18 + 4 \cdot \tfrac{1}{16} + \cdots , $$
 ve şunu sormamız gerekir: bu seri yakınsar mı ve toplamı terimlerin sırasına bağlı mıdır?
 
@@ -25,7 +25,7 @@ $|x| \, p_X(x)$ toplamı sonsuzsa $X$'in beklenen değeri yoktur.
 ::: lean def:expectation-discrete
 :::
 
-$S$ sonluysa koşul sağlanır ve $\mathbb{E}[X]$, zarda olduğu gibi sonlu bir ağırlıklı ortalamadır. $S$ sonsuzsa onu $x_1, x_2, \ldots$ diye sıralayın. Koşul, $\sum_k x_k \, p_X(x_k)$ serisinin mutlak yakınsak olduğunu söyler. O zaman her sıralama, @prop:ser-rearrange-absolute gereğince aynı toplamı verir ve $\mathbb{E}[X]$ iyi tanımlıdır.
+$S$ sonluysa koşul sağlanır ve $\mathbb{E}[X]$, zarda olduğu gibi sonlu bir ağırlıklı ortalamadır. $S$ sonsuzsa onu $x_1, x_2, \ldots$ diye listeleyin. Koşul, $\sum_k x_k \, p_X(x_k)$ serisinin mutlak yakınsak olduğunu söyler. O zaman her listeleme, @prop:ser-rearrange-absolute gereğince aynı toplamı verir ve $\mathbb{E}[X]$ iyi tanımlıdır.
 
 $X \ge 0$ olan bir rastgele değişkende terimler negatif değildir ve $\sum_x x \, p_X(x)$ toplamının $[0, \infty]$ içinde her zaman bir değeri vardır. Toplam ıraksıyorsa $\mathbb{E}[X] = \infty$ yazarız. Bu kullanışlı bir konuşma biçimidir ama böyle bir $X$'in, @def:expectation-discrete anlamında bir beklenen değeri yoktur.
 
@@ -40,7 +40,7 @@ $X \ge 0$ olan bir rastgele değişkende terimler negatif değildir ve $\sum_x x
 
 İlk tura serisini toplamak için tura olasılığı $q \in (0, 1]$ olan bir para alın; böylece $\mathbb{P}(N = n) = (1 - q)^{n - 1} q$ olur. $r = 1 - q$ koyun. $0 \le r < 1$ için $\sum_{n \ge 0} r^n = \frac{1}{1 - r}$ geometrik serisi mutlak yakınsaktır, bu yüzden kendisiyle Cauchy çarpımı $\frac{1}{(1 - r)^2}$ değerine yakınsar (@thm:cauchy-product). Çarpımın $n$'inci terimi $\sum_{k=0}^{n} r^k r^{n-k} = (n + 1) r^n$ olur. Böylece şu eşitlikler bulunur:
 $$ \sum_{n=1}^{\infty} n r^{n-1} = \sum_{n=0}^{\infty} (n + 1) r^n = \frac{1}{(1 - r)^2} , \qquad \mathbb{E}[N] = q \sum_{n=1}^{\infty} n (1 - q)^{n-1} = \frac{q}{q^2} = \frac{1}{q} . $$
-Adil bir para ortalama 2 atış ister, bir zar da ilk altı için ortalama 6 atış ister. @sec:exp-tail, Cauchy çarpımı olmadan ikinci bir ispat verir.
+Hilesiz bir para ortalama 2 atış ister, bir zar da ilk altı için ortalama 6 atış ister. @sec:exp-tail, Cauchy çarpımı olmadan ikinci bir ispat verir.
 
 ## Örnek olmayan durumlar
 
@@ -80,7 +80,7 @@ $$ \mathbb{E}[M] = \frac{1}{36} \sum_{m=1}^{6} m (2m - 1) = \frac{1 + 6 + 15 + 2
 :::
 
 ::: pitfall pit:exp-not-a-value (Ortalama bir değer olmak zorunda değildir)
-Bir zarın ortalaması 3.5'tir ve hiçbir zar 3.5 göstermez. Ortalama en olası değer de değildir: iki zardan büyük olanın ortalaması 4.47'dir ve en olası değeri 6'dır. Ortalama, @fig:exp-balance içindeki gibi bir denge noktasıdır. Küçük olasılıkla uzakta bir değer onu çok uzağa kaydırabilir.
+Bir zarın ortalaması 3.5'tir ve hiçbir zar 3.5 göstermez. Ortalama en olası değer de değildir: iki zardan büyük olanın ortalaması 4.47'dir ve en olası değeri 6'dır. Ortalama, @fig:exp-balance içindeki gibi bir denge noktasıdır. Uzakta olan ve olasılığı küçük olan bir değer onu çok uzağa kaydırabilir.
 :::
 
 ::: check chk:exp-discrete

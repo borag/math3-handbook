@@ -26,7 +26,7 @@ Sınır her $n$ için, başka koşul olmadan geçerlidir. $\frac{\rho}{\sigma^3}
 
 | dağılım | $\frac{\rho}{\sigma^3}$ | $n = 100$ için sınır $\frac{0.4748 \rho}{\sigma^3 \sqrt n}$ |
 |:---|---:|---:|
-| adil madenî para, Bernoulli $\frac12$ | 1 | 0.047 |
+| hilesiz madenî para, Bernoulli $\frac12$ | 1 | 0.047 |
 | hilesiz zar | 1.280 | 0.061 |
 | üstel | 2.415 | 0.115 |
 | Bernoulli $0.1$ | 2.733 | 0.130 |
@@ -38,10 +38,10 @@ $p$ parametreli bir Bernoulli dağılımı için $\frac{\rho}{\sigma^3} = \frac{
 @fig:clt-berry-esseen gerçek $D_n$ uzaklığını üç dağılım için sınırla karşılaştırır. Üç uzaklık da $\frac{1}{\sqrt n}$ gibi azalır, bu yüzden @eq:clt-berry-esseen eşitsizliğindeki $\frac12$ kuvveti doğrudur.
 
 ::: figure fig:clt-berry-esseen {fig=p1-berry-esseen width=1}
-$p = 0.1$ olan Bernoulli dağılımı, adil madenî para ve üstel dağılım için $D_n = \sup_x |\mathbb{P}(Z_n \le x) - \Phi(x)|$ uzaklığının $n$'ye göre logaritmik ölçeklerde grafiği. Kesikli çizgiler $\frac{0.4748 \rho}{\sigma^3\sqrt n}$ Berry-Esseen sınırlarıdır. Bütün çizgilerin eğimi $-\frac12$'dir. $n = 1000$ için $\sqrt n \, D_n$ değerleri $0.841$, $0.399$ ve $0.133$'tür; sınırlar $1.298$, $0.475$ ve $1.146$ verir.
+$p = 0.1$ olan Bernoulli dağılımı, hilesiz madenî para ve üstel dağılım için $D_n = \sup_x |\mathbb{P}(Z_n \le x) - \Phi(x)|$ uzaklığının $n$'ye göre logaritmik ölçeklerde grafiği. Kesikli çizgiler $\frac{0.4748 \rho}{\sigma^3\sqrt n}$ Berry-Esseen sınırlarıdır. Bütün çizgilerin eğimi $-\frac12$'dir. $n = 1000$ için $\sqrt n \, D_n$ değerleri $0.841$, $0.399$ ve $0.133$'tür; sınırlar $1.298$, $0.475$ ve $1.146$ verir.
 :::
 
-Adil madenî para için sınıra neredeyse ulaşılır. En büyük hata, ortalamadaki sıçramadadır: çift bir $n$ için $D_n$, $\mathbb{P}(S_n = \frac n2)$'nin yaklaşık yarısıdır ve bu değer @thm:de-moivre-laplace teoreminin yerel biçimine göre $\frac12\sqrt{\frac{2}{\pi n}} = \frac{0.399}{\sqrt n}$ eder. Sınır $\frac{0.4748}{\sqrt n}$'dir. Yani bir kafes üzerindeki dağılımlar için sıçramalar tek başına $\frac{1}{\sqrt n}$ mertebesinde bir hatayı zorunlu kılar ve daha iyi bir sınır mümkün değildir.
+Hilesiz madenî para için sınıra neredeyse ulaşılır. En büyük hata, ortalamadaki sıçramadadır: çift bir $n$ için $D_n$, $\mathbb{P}(S_n = \frac n2)$'nin yaklaşık yarısıdır ve bu değer @thm:de-moivre-laplace teoreminin yerel biçimine göre $\frac12\sqrt{\frac{2}{\pi n}} = \frac{0.399}{\sqrt n}$ eder. Sınır $\frac{0.4748}{\sqrt n}$'dir. Yani bir kafes üzerindeki dağılımlar için sıçramalar tek başına $\frac{1}{\sqrt n}$ mertebesinde bir hatayı zorunlu kılar ve daha iyi bir sınır mümkün değildir.
 
 Üstel dağılım için gerçek hata sınırdan çok daha küçüktür. Bu dağılımın bir yoğunluğu vardır, bu yüzden sıçrama yoktur ve hata çarpıklıktan gelir. Daha ince bir analiz olan Edgeworth açılımı şunu verir:
 $$ \mathbb{P}(Z_n \le x) = \Phi(x) - \frac{\gamma}{6\sqrt n}(x^2 - 1)\varphi(x) + o\Big(\frac{1}{\sqrt n}\Big) $$
@@ -87,7 +87,7 @@ $m = 100000$ kopya ile paketin testi aşağıdaki uzaklıkları buldu. Simülasy
 | 20 | 0.0277 | 0.1359 | 0.0307 | 0.2563 |
 | 100 | 0.0129 | 0.0608 | 0.0144 | 0.1146 |
 
-Her uzaklık kendi sınırının altındadır, 4 ile 9 arasında bir çarpanla. $n = 5$'ten $n = 100$'e $n$ 20 kat artar ve uzaklıklar $4.1$ kat azalır, bu da $\sqrt{20} = 4.5$'e yakındır.
+Her uzaklık kendi sınırının altındadır, 4 ile 9 arasında bir çarpanla. $n = 5$'ten $n = 100$'e $n$, 20 katına çıkar ve uzaklıkların küçülme çarpanı $4.1$ olur, bu da $\sqrt{20} = 4.5$'e yakındır.
 
 ::: pitfall pit:clt-rule-of-thirty (Otuz kuralı)
 Yaygın bir kural, normal yaklaşımın $n \ge 30$ için iyi olduğunu söyler. Dağılımın merkezi için bu çoğu zaman doğrudur. Çarpık dağılımlarda kuyruklar için yanlıştır. 30 üstel değişkenin ortalaması için normal yaklaşım $\mathbb{P}(Z_{30} > 2.326) \approx 0.0100$ verir. Gerçek değer $0.0170$'tir ve alt kuyruk $\mathbb{P}(Z_{30} < -2.326)$ $0.0034$'tür. Bu büyüklükteki hatalar $\%1$ düzeyindeki bir testte önemlidir. $n = 30$ için Berry-Esseen sınırı $0.21$'dir ve $0.01$ büyüklüğündeki olasılıklar hakkında hiçbir şey söylemez. Sınır mutlak hatayı denetler ve küçük bir olasılığın göreli hatası büyük olabilir.
@@ -95,6 +95,6 @@ Yaygın bir kural, normal yaklaşımın $n \ge 30$ için iyi olduğunu söyler. 
 
 ::: check chk:clt-berry-esseen
 1. $[0, 1]$ üzerindeki düzgün dağılım için $\frac{\rho}{\sigma^3}$ değerini hesaplayın.
-2. Adil madenî para için Berry-Esseen sınırının $0.01$'in altında olması için $n$ ne kadar büyük olmalıdır?
+2. Hilesiz madenî para için Berry-Esseen sınırının $0.01$'in altında olması için $n$ ne kadar büyük olmalıdır?
 3. Tam sayılar üzerindeki bir dağılım için $D_n$ uzaklığı, $Z_n$'nin dağılım fonksiyonunun en büyük sıçramasının yaklaşık yarısından neden küçük olamaz?
 :::

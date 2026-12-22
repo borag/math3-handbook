@@ -132,6 +132,6 @@ Bir zarın yüzleri 1, 2, 2, 3, 3, 4, bir başka zarın yüzleri 1, 3, 4, 5, 6, 
 ## Konuşalım
 
 - Bir polinomun bir olasılık dağılımını nasıl taşıyabildiğini ve iki polinomu çarpmanın neden iki bağımsız sayımı topladığını bir arkadaşınıza açıklayın.
-- Bir arkadaşınızla tartışın: üye başına ortalama tam 1 çocuğu olan bir nüfus, her kuşakta ortalama büyüklüğünü 1 olarak korur ama 1 olasılıkla tükenir. İkisi birden nasıl doğru olabilir?
+- Bir arkadaşınızla tartışın: üye başına ortalama tam olarak 1 çocuğu olan bir nüfus, her kuşakta ortalama büyüklüğünü 1 olarak korur ama 1 olasılıkla tükenir. İkisi birden nasıl doğru olabilir?
 - Bir grupta, ülkenizde hangi soyadlarının yaygın, hangilerinin nadir olduğunu tartışın. @thm:extinction-probability, birkaç soyadının neden yaygın hâle geldiğini açıklıyor mu?
 - Küçük proje: seçtiğiniz bir döl dağılımı için dallanma simülasyonunu çalıştırın, $G$ eğrisini ve @fig:gf-extinction-fixed-point içindeki örümcek ağını elle çizin ve ikisini de başkalarına gösterin.

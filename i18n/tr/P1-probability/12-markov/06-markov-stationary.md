@@ -70,7 +70,7 @@ Teklik. $\pi$ herhangi bir durağan dağılım olsun ve zinciri $X_0 \sim \pi$ i
 $$ \mathbb{P}_\pi(X_0 = k, X_1 \ne k, \dots, X_{n-1} \ne k) = \mathbb{P}_\pi(X_1 \ne k, \dots, X_{n-1} \ne k) - b_{n-1} = b_{n-2} - b_{n-1} , $$
 burada son adımda $X_1, X_2, \dots$ dizisinin $X_0, X_1, \dots$ ile aynı dağılıma sahip olduğu kullanılır. Sol taraf $\pi(k) \mathbb{P}_k(T_k \ge n)$'dir. $n = 1, \dots, N$ üzerinden toplayın; sağ taraf teleskopik olarak sadeleşir:
 $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
-$N \to \infty$ iken sol taraf, kuyruk formülüyle $\pi(k) \mathbb{E}_k[T_k]$'ya yaklaşır. Sağ tarafta $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$'dir ve bu, @lem:markov-geometric-tail gereğince 0'a yaklaşır. Böylece her $k$ için $\pi(k) \mathbb{E}_k[T_k] = 1$ olur. Bu, $\pi$'yi belirler; yani durağan dağılım tektir ve varlık kısmındaki dağılımdır.
+$N \to \infty$ iken sol taraf, kuyruk formülüyle $\pi(k) \mathbb{E}_k[T_k]$'ya yakınsar. Sağ tarafta $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$'dir ve bu, @lem:markov-geometric-tail gereğince 0'a yakınsar. Böylece her $k$ için $\pi(k) \mathbb{E}_k[T_k] = 1$ olur. Bu, $\pi$'yi belirler; yani durağan dağılım tektir ve varlık kısmındaki dağılımdır.
 :::
 
 ::: lean thm:stationary-exists-unique

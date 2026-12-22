@@ -16,7 +16,7 @@ Augustin-Louis Cauchy eşitsizliğini toplamlar için 1821'de ispatladı. Herman
 
 ## Buradan nereye
 
-Bölüm 8, bir değişkeni diğerine koşullar. $X = x$ verildiğinde $Y$'nin koşullu yoğunluğu $f_{X,Y}(x, y) / f_X(x)$ ifadesidir ve iki değişkenli normal dağılım için ortalaması $\rho x$ olan bir normal dağılımdır. Bu, Galton'un regresyon doğrusudur. Bölüm 9, @sec:jd-sums kısmındaki toplamların ikinci bir ispatını verir: bağımsız değişkenlerin toplamının üreten fonksiyonu, üreten fonksiyonlarının çarpımıdır. Bölüm 10, büyük sayılar zayıf yasası için @thm:variance-of-sum teoremini kullanır. Bölüm 11 ise çok sayıda bağımsız değişkenin toplamlarının yaklaşık normal olduğunu gösterir. N2'nin Bölüm 11'i, @sec:jd-change-of-variables kısmında kullanılan düzlemdeki değişken değiştirmeyi ispatlar.
+Bölüm 8, bir değişkeni diğerine koşullar. $X = x$ verildiğinde $Y$'nin koşullu yoğunluğu $f_{X,Y}(x, y) / f_X(x)$ ifadesidir ve iki değişkenli normal dağılım için ortalaması $\rho x$ olan bir normal dağılımdır. Bu, Galton'un regresyon doğrusudur. Bölüm 9, @sec:jd-sums kısmındaki toplamların ikinci bir ispatını verir: bağımsız değişkenlerin toplamının üreten fonksiyonu, üreten fonksiyonlarının çarpımıdır. Bölüm 10, zayıf büyük sayılar yasası için @thm:variance-of-sum teoremini kullanır. Bölüm 11 ise çok sayıda bağımsız değişkenin toplamlarının yaklaşık normal olduğunu gösterir. N2'nin Bölüm 11'i, @sec:jd-change-of-variables kısmında kullanılan düzlemdeki değişken değiştirmeyi ispatlar.
 
 ## Başka kitaplar
 

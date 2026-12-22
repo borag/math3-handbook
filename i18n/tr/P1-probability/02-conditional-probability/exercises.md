@@ -42,11 +42,11 @@ Nadir görülen bir hastalık 1000 kişiden 5'ini etkiliyor. Bir test, hastalı�
 
 1. Testi pozitif çıkan bir kişinin hastalığa sahip olma olasılığını bulun. Bu sayılar için @fig:cp-bayes-tree içindeki ağacı çizin.
 2. Kişi aynı türden ikinci bir test yaptırıyor ve o da pozitif çıkıyor. Kişinin sağlık durumu verildiğinde iki sonucun bağımsız olduğunu varsayın. Kişinin şimdi hastalığa sahip olma olasılığını bulun.
-3. İkinci cevabın, birinci cevabın yeni önsel olarak kullanıldığı 1. maddenin cevabı olduğunu açıklayın.
+3. İkinci cevabın, birinci cevabın yeni önsel olarak kullanıldığı 1. maddenin cevabı olmasının nedenini açıklayın.
 :::
 
 ::: exercise exr:cp-gambler {level=2}
-Bir kumarbaz adil bir madenî paraya bakıyor. Para art arda dört kez tura geliyor ve kumarbaz şöyle diyor: “Art arda beş turanın olasılığı $1/32$'dir, bu yüzden bir sonraki atış $31/32$ olasılıkla yazı gelir.”
+Bir kumarbaz hilesiz bir madenî paraya bakıyor. Para art arda dört kez tura geliyor ve kumarbaz şöyle diyor: “Art arda beş turanın olasılığı $1/32$'dir, bu yüzden bir sonraki atış $31/32$ olasılıkla yazı gelir.”
 
 1. @sec:cp-coin-model içindeki modelde, ilk dört atış tura iken beşinci atışın yazı olma olasılığını bulun.
 2. İlk beş atıştan en az birinin yazı olma olasılığını bulun.
@@ -70,7 +70,7 @@ Bir odada $n$ kişi var. Doğum günleri bağımsızdır ve her doğum günü 36
 
 1. @prop:cp-multiplication-rule önermesini kullanarak $n$ doğum gününün hepsinin farklı olma olasılığının şu çarpım olduğunu gösterin:
 $$\prod_{k=1}^{n-1} \left(1 - \frac{k}{365}\right).$$
-2. İki kişinin $1/2$'den büyük olasılıkla aynı doğum gününü paylaştığı en küçük $n$ değerini bulun.
+2. Aynı doğum gününe sahip iki kişinin bulunma olasılığının $1/2$'den büyük olduğu en küçük $n$ değerini bulun.
 3. $1 - x \le e^{-x}$ eşitsizliğini kullanarak 1. maddedeki çarpımın en çok $e^{-n(n-1)/730}$ olduğunu gösterin.
 :::
 
@@ -93,7 +93,7 @@ example {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsFiniteMeasure μ]
 :::
 
 ::: exercise exr:cp-secretary-sim {level=2 compute=true}
-Bir yönetici, bir iş için $n$ adayla rastgele bir sırayla görüşüyor ve $n!$ sıranın hepsi eşit olasılıklı. Her görüşmeden sonra adayı hemen kabul etmeli ya da reddetmeli ve yalnızca adayın o ana kadar görülenler arasındaki sırasını görüyor. Şu kuralı uyguluyor: ilk $r$ adayı reddet, sonra kendinden önceki her adaydan daha iyi olan ilk adayı kabul et.
+Bir yönetici, bir iş için $n$ adayla rastgele bir sırayla görüşüyor ve $n!$ sıranın hepsi eşit olasılıklı. Her görüşmeden sonra adayı hemen kabul etmeli ya da reddetmeli ve yalnızca adayın o ana kadar görülenler arasındaki sırasını görüyor. Şu kuralı uyguluyor: ilk $r$ adayı reddetmek, sonra kendinden önceki her adaydan daha iyi olan ilk adayı kabul etmek.
 
 1. $n = 100$ ve verilen bir $r$ için kuralı simüle eden ve yöneticinin en iyi adayı kabul etme olasılığını kestiren bir program yazın. En az $10^5$ rastgele sıra kullanın.
 2. Programı $r = 10, 20, \dots, 90$ için çalıştırın. Hangi $r$ en yüksek kestirimi veriyor?
@@ -101,7 +101,7 @@ Bir yönetici, bir iş için $n$ adayla rastgele bir sırayla görüşüyor ve $
 :::
 
 ::: exercise exr:cp-blocks {level=3}
-$E_1, E_2, \dots$ karşılıklı bağımsız olaylar olsun. $I_1, I_2, \dots$ ikişerli ayrık, sonlu indeks kümeleri olsun ve $F_k = \bigcap_{i \in I_k} E_i$ alın.
+$E_1, E_2, \dots$ karşılıklı bağımsız olaylar olsun. $I_1, I_2, \dots$ ikişerli ayrık, sonlu indis kümeleri olsun ve $F_k = \bigcap_{i \in I_k} E_i$ alın.
 
 1. $F_1, F_2, \dots$ olaylarının karşılıklı bağımsız olduğunu ispatlayın.
 2. Madde 1'i kullanarak @ex:cp-monkey içindeki akıl yürütmeyi tamamlayın. $E_i$ olarak “$i$ numaralı tuş vuruşu, MATH sözcüğünün kendi bloğundaki yerinde gereken harftir” olayını alın. $i$ numaralı tuş vuruşu, $k$ numaralı bloğun $i - 4(k - 1)$ numaralı yerindedir.
@@ -109,7 +109,7 @@ $E_1, E_2, \dots$ karşılıklı bağımsız olaylar olsun. $I_1, I_2, \dots$ ik
 :::
 
 ::: exercise exr:cp-runs {level=3}
-@sec:cp-coin-model içindeki gibi, adil bir madenî parayı sonsuza kadar atın.
+@sec:cp-coin-model içindeki gibi, hilesiz bir madenî parayı sonsuza kadar atın.
 
 1. 1 olasılıkla art arda 10 turalık bir serinin sonsuz kez ortaya çıktığını ispatlayın. @exr:cp-blocks alıştırmasını ve Borel ile Cantelli'nin ikinci lemmasını kullanın.
 2. $B_n$, $2^n + 1$ ile $2^n + n$ arasındaki atışların hepsinin tura olması olayı olsun. 1 olasılıkla $B_n$ olaylarından yalnızca sonlu sayıda olayın gerçekleştiğini ispatlayın.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Adil bir madenî parayı 100 kez atın. 60 ya da daha fazla tura gelme olasılığı nedir? Chebyshev eşitsizliği $|S_{100} - 50| \ge 10$ ve $\operatorname{Var}(S_{100}) = 25$ olduğundan $\frac{25}{100} = 0.25$ sınırını verir. Kesin değer $0.028$'dir. 1000 atışta 600 ya da daha fazla tura için Chebyshev $0.025$ verir, kesin değer ise yaklaşık $1.4 \cdot 10^{-10}$'dur. Sınır zayıftır ve $n$ büyüdükçe daha da kötüleşir: $\frac1n$ gibi azalır, gerçek olasılık ise üstel olarak azalır. Bu kısım, doğru üstel türden sınırlar verir.
+Hilesiz bir madenî parayı 100 kez atın. 60 ya da daha fazla tura gelme olasılığı nedir? Chebyshev eşitsizliği $|S_{100} - 50| \ge 10$ ve $\operatorname{Var}(S_{100}) = 25$ olduğundan $\frac{25}{100} = 0.25$ sınırını verir. Kesin değer $0.028$'dir. 1000 atışta 600 ya da daha fazla tura için Chebyshev $0.025$ verir, kesin değer ise yaklaşık $1.4 \cdot 10^{-10}$'dur. Sınır zayıftır ve $n$ büyüdükçe daha da kötüleşir: $\frac1n$ gibi azalır, gerçek olasılık ise üstel olarak azalır. Bu kısım, doğru üstel türden sınırlar verir.
 
 ## Chernoff yöntemi
 
@@ -35,13 +35,13 @@ $X$, $\mathbb{P}(X = 1) = p$ olan bir Bernoulli değişkeni olsun; yani $M(t) = 
 $$ g'(t) = -a + \frac{pe^t}{1 - p + pe^t} $$
 $pe^t (1 - a) = a(1 - p)$ olduğunda, yani $e^t = \frac{a(1-p)}{p(1-a)}$ noktasında 0'dır. $a > p$ olduğundan bu değer 1'den büyüktür. Orada $1 - p + pe^t = \frac{1-p}{1-a}$ olur ve
 $$ e^{-ta} M(t) = \Big(\frac{p}{a}\Big)^{a} \Big(\frac{1-p}{1-a}\Big)^{1-a} = e^{-D(a \,\|\, p)}, \qquad D(a \,\|\, p) = a \ln \frac{a}{p} + (1 - a) \ln \frac{1-a}{1-p} . $$
-Böylece $n$ denemedeki başarı sayısı $S_n$ için $\mathbb{P}(S_n \ge na) \le e^{-n D(a \,\|\, p)}$ olur. Adil bir para ve $a = 0.6$ için $D(0.6 \,\|\, 0.5) = 0.6 \ln 1.2 + 0.4 \ln 0.8 \approx 0.0201$. Dolayısıyla $\mathbb{P}(S_{100} \ge 60) \le e^{-2.01} \approx 0.13$ ve $\mathbb{P}(S_{1000} \ge 600) \le e^{-20.1} \approx 1.8 \cdot 10^{-9}$.
+Böylece $n$ denemedeki başarı sayısı $S_n$ için $\mathbb{P}(S_n \ge na) \le e^{-n D(a \,\|\, p)}$ olur. Hilesiz bir para ve $a = 0.6$ için $D(0.6 \,\|\, 0.5) = 0.6 \ln 1.2 + 0.4 \ln 0.8 \approx 0.0201$. Dolayısıyla $\mathbb{P}(S_{100} \ge 60) \le e^{-2.01} \approx 0.13$ ve $\mathbb{P}(S_{1000} \ge 600) \le e^{-20.1} \approx 1.8 \cdot 10^{-9}$.
 :::
 
 $D(a \,\|\, p)$ sayısı, tura olasılığı $a$ olan paranın, tura olasılığı $p$ olan paraya göre göreli entropisidir. İstatistikte ve bilgi teorisinde yeniden karşımıza çıkar. @fig:lln-chernoff sınırları kesin kuyruk olasılığıyla karşılaştırır. Logaritmik ölçekte kesin kuyruk ve Chernoff sınırı neredeyse paralel doğrulardır: aynı üstel hızla azalırlar ve sınır yalnızca $\sqrt n$ gibi büyüyen bir çarpanla farklıdır.
 
 ::: figure fig:lln-chernoff {fig=p1-chebyshev-vs-chernoff width=1}
-Adil bir paranın $n$ atışı için $\mathbb{P}(S_n \ge 0.6\,n)$ olasılığı, logaritmik ölçekte, $n$ 10'dan 1000'e giderken. Kesin değer (vurgulu noktalar), Chernoff sınırı $e^{-n D(0.6 \| 0.5)}$ (düz çizgi), Hoeffding sınırı $e^{-0.02\,n}$ (kesikli çizgi) ve Chebyshev sınırı $\frac{25}{n}$ (gri). İlk üçü neredeyse aynı üstel hızla düşer ve iki sınır neredeyse çakışır. Chebyshev sınırı $\frac1n$ gibi düşer.
+Hilesiz bir paranın $n$ atışı için $\mathbb{P}(S_n \ge 0.6\,n)$ olasılığı, logaritmik ölçekte, $n$ 10'dan 1000'e giderken. Kesin değer (vurgulu noktalar), Chernoff sınırı $e^{-n D(0.6 \| 0.5)}$ (düz çizgi), Hoeffding sınırı $e^{-0.02\,n}$ (kesikli çizgi) ve Chebyshev sınırı $\frac{25}{n}$ (gri). İlk üçü neredeyse aynı üstel hızla düşer ve iki sınır neredeyse çakışır. Chebyshev sınırı $\frac1n$ gibi düşer.
 :::
 
 ## Hoeffding eşitsizliği
@@ -84,7 +84,7 @@ $-ts + \frac{t^2 c}{8}$ üssü $t = \frac{4s}{c}$ noktasında en küçüktür ve
 ::: lean thm:hoeffding
 :::
 
-Adil bir para için $a = 0$, $b = 1$ ve $\varepsilon = 0.1$ ile $\mathbb{P}(S_n \ge 0.6\,n) \le e^{-0.02\,n}$ bulunur. Bu, @fig:lln-chernoff içindeki kesikli çizgidir; Chernoff sınırının biraz üstündedir ve aynı türden bir azalma gösterir.
+Hilesiz bir para için $a = 0$, $b = 1$ ve $\varepsilon = 0.1$ ile $\mathbb{P}(S_n \ge 0.6\,n) \le e^{-0.02\,n}$ bulunur. Bu, @fig:lln-chernoff içindeki kesikli çizgidir; Chernoff sınırının biraz üstündedir ve aynı türden bir azalma gösterir.
 
 ## Bir ortalama için hata çubukları
 
@@ -105,11 +105,11 @@ yani 2050 kişi yeter; Chebyshev'de bu sayı 5556'ydı. Bölüm 11'deki merkezî
 :::
 
 ::: pitfall pit:lln-fixed-n (Bir aralık, bir n)
-“Aralık $\mu$'yü en az $1 - \delta$ olasılıkla içerir” güvencesi, önceden sabitlenmiş tek bir $n$ için geçerlidir. Aralığı her $n$ için izler ve sonucu beğendiğiniz ilk $n$'de durursanız güvence kaybolur. Birçok $n$ üzerinden bakıldığında aralık, bir anda $\mu$'yü $\delta$'dan çok daha büyük bir olasılıkla kaçırır. Koşulları da kontrol edin: Hoeffding eşitsizliği sınırları bilinen sınırlı değişkenler ister, Chernoff sınırı ise sonlu bir moment üreten fonksiyon ister.
+“Aralık $\mu$'yü en az $1 - \delta$ olasılıkla içerir” garantisi, önceden sabitlenmiş tek bir $n$ için geçerlidir. Aralığı her $n$ için izler ve sonucu beğendiğiniz ilk $n$'de durursanız garanti kaybolur. Birçok $n$ üzerinden bakıldığında aralığın $\mu$'yü en az bir anda kaçırma olasılığı $\delta$'dan çok daha büyüktür. Koşulları da kontrol edin: Hoeffding eşitsizliği sınırları bilinen sınırlı değişkenler ister, Chernoff sınırı ise sonlu bir moment üreten fonksiyon ister.
 :::
 
 ::: check chk:lln-exponential-bounds
-1. Adil bir paranın 1000 atışında en çok 450 tura gelme olasılığını Hoeffding eşitsizliğiyle sınırlayın.
+1. Hilesiz bir paranın 1000 atışında en çok 450 tura gelme olasılığını Hoeffding eşitsizliğiyle sınırlayın.
 2. @thm:chernoff-bound ispatı neden $t \ge 0$ ister? Aynı yöntem $t < 0$ ile ne verir?
 3. Bir Monte Carlo programı $[0, 1]$ aralığındaki $n$ değerin ortalamasını alıyor. Hoeffding eşitsizliğine göre $10^{-6}$ riskiyle $\pm 0.001$ hata çubuğu için $n$ ne kadar büyük olmalıdır?
 :::

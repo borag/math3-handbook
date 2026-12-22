@@ -19,7 +19,7 @@ Düzgün olasılık, Borel kümelerinde bu testi geçer. $[c, d) \subseteq [0, 1
 $[0, 1)$ içindeki $x$ ve $y$ için $x - y$ rasyonel ise bunlara denk deyin. Bu bir [[equivalence-relation|denklik bağıntısıdır]]: $x - x = 0$ rasyoneldir, $y - x = -(x - y)$ ve iki rasyonelin toplamı rasyoneldir. $x$'in [[equivalence-class|denklik sınıfı]], $q$ rasyonel olmak üzere $[0, 1)$ içindeki $x + q$ noktalarının kümesidir. $\mathbb{Q}$ sayılabilir olduğu için her sınıf sayılabilirdir. $[0, 1)$ sayılamaz olduğundan ve sayılabilir kümelerin sayılabilir birleşimi sayılabilir olduğundan, sınıfların sayısı sayılamazdır. Sınıflar $[0, 1)$'in bir [[partition|bölüntüsünü]] oluşturur. @fig:ps-vitali üç sınıfın bazı kısımlarını gösterir: $\mathbb{Q} \cap [0, 1)$ olan $0$ sınıfı, $\sqrt2 - 1$ sınıfı ve $\pi - 3$ sınıfı.
 
 ::: figure fig:ps-vitali {fig=p1-vitali width=1.0}
-$[0, 1)$ aralığının rasyonellere göre sınıfları. İlk üç satır, paydası 6'ya kadar olan rasyoneller için üç sınıfın bazı noktalarını gösterir: $0$, $\sqrt2 - 1$ ve $\pi - 3$ sınıfları. Her sınıf $[0, 1)$ içinde yoğundur. Son satır, bu üç sınıftaki bir Vitali kümesi $V$'nin noktalarını gösterir: her sınıftan bir nokta, yukarıdaki satırlarda daha büyük çizilmiştir.
+$[0, 1)$ aralığının rasyonellere göre sınıfları. İlk üç satır, paydası 6'ya kadar olan rasyoneller için üç sınıfın bazı noktalarını gösterir: $0$, $\sqrt2 - 1$ ve $\pi - 3$ sınıfları. Her sınıf $[0, 1)$ içinde yoğundur. Son satır, bir $V$ Vitali kümesinin bu üç sınıftaki noktalarını gösterir: her sınıftan bir nokta, yukarıdaki satırlarda daha büyük çizilmiştir.
 :::
 
 ::: definition def:ps-vitali-set (Vitali kümesi)
@@ -65,7 +65,7 @@ Düzgün olasılık, Borel kümelerinde 1'den 3'e kadar olan özellikleri sağla
 Örnek olmayan bir durum: $\mathbb{Q} \cap [0, 1)$ kümesi bir Vitali kümesi değildir. O, tek bir sınıfın tamamıdır, yani o sınıfta sonsuz çoklukta noktası vardır ve diğer sınıflarda hiç noktası yoktur. @fig:ps-vitali içinde o ilk satırdır, bir Vitali kümesinin ise her satırda bir noktası vardır.
 
 ::: pitfall pit:ps-vitali-meaning (Ölçülebilir olmamak, olasılığın 0 olması demek değildir)
-Bir Vitali kümesinin olasılığı 0 değildir ve başka bir olasılığı da yoktur: o bir olay değildir. Uygulamada böyle kümelerle hiç karşılaşılmaz, çünkü aralıklar, limitler ve sayılabilir işlemlerle tarif edebildiğimiz her küme bir Borel kümesidir. Dersin konusu hesap değil, çerçevedir: bir model hangi kümelerin olay olduğunu söylemelidir.
+Bir Vitali kümesinin olasılığı 0 değildir ve başka bir olasılığı da yoktur: o bir olay değildir. Uygulamada böyle kümelerle hiç karşılaşılmaz, çünkü aralıklar, limitler ve sayılabilir işlemlerle tarif edebildiğimiz her küme bir Borel kümesidir. Buradan çıkan ders hesapla değil, çerçeveyle ilgilidir: bir model hangi kümelerin olay olduğunu söylemelidir.
 :::
 
 ::: check chk:ps-vitali

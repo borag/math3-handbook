@@ -89,7 +89,7 @@ $p = (0.30, 0.25, 0.20, 0.15, 0.10)$ için takma ad yöntemi. (a) Yükseklikleri
 Bir kez kullanılan bir dağılımda hazırlık baskındır ve en basit yöntem doğrusal aramadır. Bir dil modelinin kelimeleri gibi çok değerli tek bir dağılımdan çok sayıda örnek çekerken takma ad yöntemi en hızlıdır. Dağılım her örnekten sonra değişiyorsa, her satır birkaç kez kullanılan bir Markov zincirinin satırlarında olduğu gibi, olağan seçim tablo yöntemidir.
 
 ::: pitfall pit:sim-modulo-bias (Mod yanlılığı)
-Bir programın $\{0, \dots, 5\}$ içinde düzgün bir değere ihtiyacı var ve 32 bitlik rastgele bir $x$ tam sayısından $x \bmod 6$ hesaplıyor. $x$'in $2^{32}$ değeri eşit büyüklükte altı sınıfa bölünmez, çünkü $2^{32} = 6 \cdot 715827882 + 4$. 0 ile 3 arasındaki değerlerin olasılığı $715827883 / 2^{32}$, 4 ve 5 değerlerinin olasılığı $715827882 / 2^{32}$'dir. Yanlılık burada küçüktür ama $2^{31}$'e yakın bir aralıkta yaklaşık 2 kat olur. Go'nun `IntN` yöntemi yanlılığı reddetmeyle önler. Bu, @sec:sim-rejection kısmındaki yöntemdir.
+Bir programın $\{0, \dots, 5\}$ içinde düzgün bir değere ihtiyacı var ve 32 bitlik rastgele bir $x$ tam sayısından $x \bmod 6$ hesaplıyor. $x$'in $2^{32}$ değeri eşit büyüklükte altı sınıfa bölünmez, çünkü $2^{32} = 6 \cdot 715827882 + 4$. 0'dan 3'e kadar olan değerlerin olasılığı $715827883 / 2^{32}$, 4 ve 5 değerlerinin olasılığı $715827882 / 2^{32}$'dir. Yanlılık burada küçüktür ama $2^{31}$'e yakın bir aralıkta olasılıkların oranı 2'ye yaklaşır. Go'nun `IntN` yöntemi yanlılığı reddetmeyle önler. Bu, @sec:sim-rejection kısmındaki yöntemdir.
 :::
 
 ::: check chk:sim-discrete

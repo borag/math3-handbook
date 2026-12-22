@@ -28,14 +28,14 @@ Ortalamalar ve varyanslar @thm:binomial-mean-variance, @prop:dl-geometric-mean-v
 @fig:dl-law-table altı dağılımı ve aralarındaki bağları çizer.
 
 ::: figure fig:dl-law-table {fig=p1-law-table width=1}
-Altı klasik kesikli dağılım. Bir dağılımdan ötekine giden düz ok, “birincinin bağımsız kopyalarının toplamı ikinciye uyar” anlamına gelir. Kesik çizgili ok, “birinci dağılım bir limitte ikinciye yaklaşır” anlamına gelir. Eşit işareti özel bir durumu gösterir.
+Altı klasik kesikli dağılım. Bir dağılımdan ötekine giden düz ok, “birincinin bağımsız kopyalarının toplamı ikinciye uyar” anlamına gelir. Kesik çizgili ok, “birinci dağılım bir limitte ikinciye yakınsar” anlamına gelir. Eşit işareti özel bir durumu gösterir.
 :::
 
 1. Bernoulli değişkeni, binom dağılımının $n = 1$ durumudur: $\operatorname{Ber}(p) = \operatorname{Bin}(1, p)$. $n$ tane bağımsız $\operatorname{Ber}(p)$ değişkeninin toplamı $\operatorname{Bin}(n, p)$ olur.
 2. Geometrik dağılım, negatif binom dağılımının $r = 1$ durumudur: $\operatorname{Geom}(p) = \operatorname{NegBin}(1, p)$. Başarılar arasındaki aralıklar bağımsızdır ve geometriktir. Bu yüzden $r$'inci başarının zamanı, $r$ tane bağımsız $\operatorname{Geom}(p)$ değişkeninin toplamıdır.
 3. Binom ve negatif binom dağılımları aynı denemeleri iki yönden anlatır. $X_n$, $n$ denemedeki başarı sayısı ve $T_r$, $r$'inci başarının zamanı olsun. O zaman $\{X_n \ge r\}$ ve $\{T_r \le n\}$ olayları eşittir.
-4. Torba büyüdüğünde ve $K/N \to p$ olduğunda hipergeometrik dağılım binom dağılımına yaklaşır (@prop:hypergeometric-binomial-limit).
-5. $n \to \infty$ ve $np \to \lambda$ olduğunda binom dağılımı Poisson dağılımına yaklaşır (@thm:poisson-limit).
+4. Torba büyüdüğünde ve $K/N \to p$ olduğunda hipergeometrik dağılım binom dağılımına yakınsar (@prop:hypergeometric-binomial-limit).
+5. $n \to \infty$ ve $np \to \lambda$ olduğunda binom dağılımı Poisson dağılımına yakınsar (@thm:poisson-limit).
 6. Bağımsız Poisson değişkenlerinin toplamı yine Poisson'dur ve ortalaması, ortalamaların toplamıdır. @exr:dl-poisson-sum bunu ispatlar.
 
 Madde 3, beklemeyle ilgili bir soruyu saymayla ilgili bir soruya çevirir. Örneğin bir zarın üçüncü altısı ancak ve ancak on atışta en az üç altı geldiyse onuncu atışa kadar gelir. Yani $X_{10} \sim \operatorname{Bin}(10, 1/6)$ için $\mathbb{P}(T_3 \le 10) = \mathbb{P}(X_{10} \ge 3)$ olur ve bu yaklaşık 0.225'tir.
@@ -45,7 +45,7 @@ Madde 3, beklemeyle ilgili bir soruyu saymayla ilgili bir soruya çevirir. Örne
 Bir problemde deney hakkında üç soru sorun.
 
 1. Deneme sayısı sabit mi, yoksa bir başarıyı mı bekliyoruz? Sabit sayıda deneme binom dağılımını düşündürür. Bekleme ise geometrik ya da negatif binom dağılımını düşündürür.
-2. Denemeler aynı şansla bağımsız mı? Küçük bir topluluktan geri koymadan çekmeler bağımsız değildir ve hipergeometrik dağılımı verir.
+2. Denemeler aynı şansla bağımsız mı? Küçük bir anakütleden geri koymadan çekmeler bağımsız değildir ve hipergeometrik dağılımı verir.
 3. Denemeler çok, başarılar seyrek mi ve yalnızca ortalama biliniyor mu? O zaman Poisson dağılımını kullanın.
 
 ::: pitfall pit:dl-wrong-law (Bir dağılımı modelinin dışında kullanmak)
@@ -54,6 +54,6 @@ Tablodaki her dağılım bir model hakkında bir teoremdir, verinin bir tarifi d
 
 ::: check chk:dl-table
 1. Her sayımı hangi dağılım anlatır? (a) Bir zarın ilk altıya kadar atılış sayısı. (b) 5 kartlık bir elde kupa sayısı. (c) 300 sayfalık bir kitaptaki baskı hatası sayısı. (d) Bir madenî paranın 20 atışındaki tura sayısı.
-2. Yukarıdaki listenin 3. maddesini kullanarak, adil bir madenî paranın ikinci turasının zamanı $T_2$ için $\mathbb{P}(T_2 > 5)$ değerini bir binom olasılığı olarak yazın ve hesaplayın.
+2. Yukarıdaki listenin 3. maddesini kullanarak, hilesiz bir madenî paranın ikinci turasının zamanı $T_2$ için $\mathbb{P}(T_2 > 5)$ değerini bir binom olasılığı olarak yazın ve hesaplayın.
 3. Bir değişkenin ortalaması 4, varyansı 4'tür. Tablodaki hangi dağılımlara sahip olabilir?
 :::

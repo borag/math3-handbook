@@ -87,8 +87,8 @@ example {Ω : Type*} [MeasurableSpace Ω] {μ : Measure Ω} {X Y : Ω → ℝ}
 Bu alıştırma `examples/P1/bertrand` paketini kullanır.
 
 1. Üç model için $10^6$ kirişle `Simulate` çalıştırın ve sonuçları @sec:jd-change-of-variables kısmındaki tabloyla karşılaştırın.
-2. Dördüncü bir model ekleyin: daire içinde düzgün bir nokta ve $[0, \pi)$ içinde düzgün bir doğrultu, birbirinden bağımsız olarak seçin ve noktadan bu doğrultuda geçen kirişi alın. Uzun bir kiriş olasılığını kestirin.
-3. Dördüncü modelde kirişin merkeze uzaklığının $R \lvert \sin \Phi \rvert$ olduğunu gösterin. Burada $R$ noktanın merkeze uzaklığı, $\Phi$ ise doğrultu ile yarıçap arasındaki açıdır. Uzun bir kiriş olasılığını tam olarak hesaplayın ve 2. maddeyle karşılaştırın.
+2. Dördüncü bir model ekleyin: disk içinde düzgün bir nokta ve $[0, \pi)$ içinde düzgün bir doğrultu, birbirinden bağımsız olarak seçin ve noktadan bu doğrultuda geçen kirişi alın. Uzun bir kiriş olasılığını kestirin.
+3. Dördüncü modelde kirişin merkeze uzaklığının $R \lvert \sin \Phi \rvert$ olduğunu gösterin. Burada $R$ noktanın merkeze uzaklığı, $\Phi$ ise doğrultu ile yarıçap arasındaki açıdır. Uzun bir kiriş olasılığının kesin değerini hesaplayın ve 2. maddeyle karşılaştırın.
 :::
 
 ::: exercise exr:jd-convolution-general {level=3}

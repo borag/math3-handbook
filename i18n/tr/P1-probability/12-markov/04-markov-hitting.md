@@ -67,7 +67,7 @@ $$ r_i = \begin{cases} \dfrac{\rho^i - \rho^N}{1 - \rho^N} , & p \ne \frac12 , \
 ::: proof
 @thm:first-step-analysis gereğince $r_0 = 1$, $r_N = 0$ ve $0 < i < N$ için $r_i = p \, r_{i+1} + q \, r_{i-1}$ olur. Bu, 2. mertebeden $p \, r_{i+1} - r_i + q \, r_{i-1} = 0$ [[linear-recurrence|doğrusal indirgeme bağıntısı]]dır (@def:linear-recurrence). Karakteristik polinomu $p x^2 - x + q = (x - 1)(p x - q)$ olup kökleri 1 ve $\rho$'dur. $p \ne \frac12$ için kökler farklıdır ve @thm:distinct-roots-solution gereğince $r_i = a + b \rho^i$ olur. $a + b = 1$ ve $a + b \rho^N = 0$ koşulları $b = \frac{1}{1 - \rho^N}$ ve $a = -\frac{\rho^N}{1 - \rho^N}$ verir. $p = \frac12$ için 1 kökü iki katlıdır ve @thm:repeated-roots-solution gereğince $r_i = a + b i$ olur, dolayısıyla $a = 1$ ve $b = -\frac1N$ bulunur. Her iki durumda da iki sınır değeri $a$ ve $b$'yi belirler, bu yüzden $r_0 = 1$ ve $r_N = 0$ değerlerini taşıyan bağıntının tek bir çözümü vardır. Ulaşma olasılıkları bir çözümdür, o hâlde bu çözümdür.
 
-$k_i$ için, $A = \{0, N\}$ ile @eq:markov-time-eq denklemi $k_0 = k_N = 0$ ve $0 < i < N$ için $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ verir. Bu bağıntı homojen değildir (@thm:inhomogeneous-solution). $p \ne \frac12$ için $\frac{i}{q - p}$ dizisi bir çözümdür: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. $p = \frac12$ için $-i^2$ dizisi bir çözümdür: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. Birinci kısımdaki homojen bağıntının genel çözümünü ekleyin ve 0 ile $N$ değerlerine uydurun; bu, formülleri verir. Formüller sonlu ve negatif değildir. Gerçek ortalamalar $k_i$ en küçük çözümdür, dolayısıyla sonludur ve aynı sınır değerlerini taşıyan bağıntının sonlu bir çözümüdür. Bu çözüm tek olduğundan $k_i$ formüllerle verilir.
+$k_i$ için, $A = \{0, N\}$ ile @eq:markov-time-eq denklemi $k_0 = k_N = 0$ ve $0 < i < N$ için $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ verir. Bu bağıntı homojen değildir (@thm:inhomogeneous-solution). $p \ne \frac12$ için $\frac{i}{q - p}$ dizisi bir çözümdür: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. $p = \frac12$ için $-i^2$ dizisi bir çözümdür: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. İspatın ilk yarısındaki homojen bağıntının genel çözümünü ekleyin ve 0 ile $N$ değerlerine uydurun; bu, formülleri verir. Formüllerin değerleri sonludur ve negatif değildir. Gerçek ortalamalar $k_i$ en küçük çözümdür, dolayısıyla sonludur ve aynı sınır değerlerini taşıyan bağıntının sonlu bir çözümüdür. Bu çözüm tek olduğundan $k_i$ formüllerle verilir.
 :::
 
 ::: lean prop:gamblers-ruin
@@ -91,6 +91,6 @@ Birinci adım denklemleri tek başına ulaşma olasılıklarını belirlemez. @e
 
 ::: check chk:markov-hitting
 1. $p = \frac12$ ve $N = 4$ olan kumarbazın iflasında, formül kullanmadan birinci adım denklemlerinden $r_1$ ve $k_2$ değerlerini bulun.
-2. Üst üste üç tura gelene kadar adil bir para atın. Ortalama atış sayısı için birinci adım denklemlerini yazın.
+2. Üst üste üç tura gelene kadar hilesiz bir para atın. Ortalama atış sayısı için birinci adım denklemlerini yazın.
 3. Hava durumu zincirinde, bulutlu bir günden ilk güneşli güne kadar geçen ortalama gün sayısını bulun.
 :::

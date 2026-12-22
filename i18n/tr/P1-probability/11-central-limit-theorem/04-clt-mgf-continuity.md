@@ -61,7 +61,7 @@ $$ M_{S_n}(t) = \Big(1 + \frac{\lambda(e^t - 1)}{n}\Big)^n \to \exp\big(\lambda(
 bu, @lem:clt-exp-limit lemmasının $c_n = \lambda(e^t - 1)$ sabitiyle uygulanmasından gelir. Limit, ortalaması $\lambda$ olan Poisson dağılımının moment üreten fonksiyonudur, bu yüzden $S_n$ bu dağılıma dağılımda yakınsar. Burada limit kesiklidir. Yeniden ölçekleme merkezî limit teoremindekinden farklıdır: $p$, $n$ ile değişir ve $S_n$ standartlaştırılmaz.
 :::
 
-::: pitfall pit:clt-mgf-exists (Her dağılımın moment üreten fonksiyonu yoktur)
+::: pitfall pit:clt-mgf-exists (Bazı dağılımların moment üreten fonksiyonu yoktur)
 Süreklilik teoremi, $0$ civarında sonlu olan moment üreten fonksiyonlara ihtiyaç duyar. Birçok dağılımın böyle bir fonksiyonu yoktur. Cauchy dağılımında (@def:cauchy-law) her $t \ne 0$ için $\mathbb{E}[e^{tX}] = \infty$ olur. $x \ge 1$ için yoğunluğu $3x^{-4}$ olan Pareto dağılımında da öyledir, oysa bu ikinci dağılımın varyansı sonludur. Böyle dağılımlar için bir sonraki kısmın ispatı uygulanamaz. Karakteristik fonksiyonlar her zaman vardır, çünkü $|e^{itX}| = 1$ olur ve sorunu ortadan kaldırırlar.
 :::
 

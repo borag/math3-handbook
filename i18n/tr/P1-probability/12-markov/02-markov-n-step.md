@@ -42,7 +42,7 @@ Sydney Chapman 1928'de parçacıkların hareketi için bu biçimde denklemler ya
 ::: example ex:markov-weather-two (İki gün sonrası)
 Hava zincirinde durumları güneşli 0, bulutlu 1, yağmurlu 2 diye numaralandırın. $P^2$'nin güneşli satırı şudur:
 $$ P^2(0, j) = \sum_k P(0, k) P(k, j) = 0.7 \, P(0, j) + 0.2 \, P(1, j) + 0.1 \, P(2, j) . $$
-$j = 0, 1, 2$ için bu satırın girdileri şunlardır:
+$j = 0, 1, 2$ için bu satırın elemanları şunlardır:
 $$ 0.49 + 0.06 + 0.02 = 0.57 , \qquad 0.14 + 0.08 + 0.03 = 0.25 , \qquad 0.07 + 0.06 + 0.05 = 0.18 . $$
 Güneşli bir günden iki gün sonra yağmur olasılığı 0.18'dir. Ertesi gün için bu olasılık 0.1'dir. Bir adım daha atınca $P^3$'ün $(0.510, 0.268, 0.222)$ satırı bulunur ve 5 adım sonra satır $(0.46848, 0.2794, 0.25212)$ olur. @fig:n-step içindeki resim bu dağılımları gösteriyor. Dağılımlar $\left(\frac{21}{46}, \frac{13}{46}, \frac{12}{46}\right) \approx (0.4565, 0.2826, 0.2609)$ dağılımına yaklaşır ve 20 adım sonra onunla 6 ondalık basamağa kadar aynıdır. Bu limiti Kısım 6 ve 7 açıklar.
 :::
@@ -54,7 +54,7 @@ Güneşli bir 0. günden başlayarak $n$ gün sonra havanın dağılımı, $n = 
 Teoremin 2. maddesi, $X_n$'nin dağılımını bilgisayarda hesaplamanın yoludur. $P^n$'yi oluşturmayın. Dağılımı her seferinde bir adım ilerletin: $\mu P^{n+1} = (\mu P^n) P$. Her adım matris üzerinde tek bir geçişe mal olur. Go paketinin `Forward` yöntemi bir adım atar.
 
 ::: pitfall pit:markov-power-entry
-$P^n(i, j)$ girdisi, $P(i, j)^n$ kuvveti değildir. Hava zincirinde $P(0, 2)^2 = 0.01$ ama $P^2(0, 2) = 0.18$'dir. $P(i, j)^n$ kuvveti tek bir yolun, yani $i \to j$ okunda kalan yolun olasılığıdır. Bu yalnızca $i = j$ için, $P(i, i)^n$ olarak, yani $n$ adım boyunca $i$'de kalma olasılığı olarak anlamlıdır. $P^n(i, j)$ girdisi bütün yolları toplar.
+$P^n(i, j)$ elemanı, $P(i, j)^n$ kuvveti değildir. Hava zincirinde $P(0, 2)^2 = 0.01$ ama $P^2(0, 2) = 0.18$'dir. $P(i, j)^n$ kuvveti tek bir yolun, yani $i \to j$ okunda kalan yolun olasılığıdır. Bu yalnızca $i = j$ için, $P(i, i)^n$ olarak, yani $n$ adım boyunca $i$'de kalma olasılığı olarak anlamlıdır. $P^n(i, j)$ elemanı bütün yolları toplar.
 :::
 
 ## Matris olarak geçiş matrisi {#sec:markov-matrix-link link=A1}
@@ -63,9 +63,9 @@ Bu kısım A1'deki matrisleri kullanır ve bölümün geri kalanı ona bağlı d
 
 A1 bir Markov zincirini sütunlarla yazar: onun [[stochastic-matrix|stokastik matrisinin]] (@def:stochastic-matrix) sütunlarının toplamı 1'dir ve durum vektörü bir sütundur: $\mathbf{x}_{n+1} = A \mathbf{x}_n$. İki biçim birbirinin devriğidir: $A = P^{\mathsf T}$. Olasılık kitapları burada olduğu gibi satır kullanır, çünkü bir yol soldan sağa okunur.
 
-A1'in iki olgusu @fig:n-step içindeki resimde görülen limiti açıklar. Birincisi, her stokastik matrisin bir özdeğeri 1'dir (@thm:stochastic-eigenvalue). Satır biçiminde, bütün girdileri 1 olan $\mathbf{1}$ vektörü $P \mathbf{1} = \mathbf{1}$ eşitliğini sağlar, çünkü $P \mathbf{1}$'in $i$ numaralı girdisi $\sum_j P(i, j) = 1$ satır toplamıdır. İkincisi, $P$'nin özvektörlerden oluşan bir tabanı varsa $P^n$ kuvvetleri, sabit matrislerle $\lambda^n$ çarpımlarının toplamıdır. Hava matrisinin özdeğerleri şunlardır:
+A1'in iki olgusu @fig:n-step içindeki resimde görülen limiti açıklar. Birincisi, her stokastik matrisin bir özdeğeri 1'dir (@thm:stochastic-eigenvalue). Satır biçiminde, bütün elemanları 1 olan $\mathbf{1}$ vektörü $P \mathbf{1} = \mathbf{1}$ eşitliğini sağlar, çünkü $P \mathbf{1}$'in $i$ numaralı elemanı $\sum_j P(i, j) = 1$ satır toplamıdır. İkincisi, $P$'nin özvektörlerden oluşan bir tabanı varsa $P^n$ kuvvetleri, sabit matrislerle $\lambda^n$ çarpımlarının toplamıdır. Hava matrisinin özdeğerleri şunlardır:
 $$ 1 , \qquad \lambda_2 = \frac{3 + \sqrt 3}{10} \approx 0.4732 , \qquad \lambda_3 = \frac{3 - \sqrt 3}{10} \approx 0.1268 . $$
-Böylece $P^n$, özdeğeri 1 olan kısmın matrisine yaklaşır ve hata $0.4732^n$ gibi azalır. Limitin her satırı, $\pi P = \pi$ eşitliğini sağlayan ve girdilerinin toplamı 1 olan sol özvektör $\pi$'dir. Kısım 6 bu vektörü matris kullanmadan bulur ve Kısım 7 limiti özdeğer kullanmadan ispatlar. Matrisle ispat $P$'nin özdeğerlerine ihtiyaç duyar. Bağlaşım ile ispat ise sonlu, indirgenemez ve aperiyodik her zincir için işler.
+Böylece $P^n$, özdeğeri 1 olan kısmın matrisine yakınsar ve hata $0.4732^n$ gibi azalır. Limitin her satırı, $\pi P = \pi$ eşitliğini sağlayan ve elemanlarının toplamı 1 olan sol özvektör $\pi$'dir. Kısım 6 bu vektörü matris kullanmadan bulur ve Kısım 7 limiti özdeğer kullanmadan ispatlar. Matrisle ispat $P$'nin özdeğerlerine ihtiyaç duyar. Bağlaşım ile ispat ise sonlu, indirgenemez ve aperiyodik her zincir için işler.
 
 ::: check chk:markov-n-step
 1. @ex:markov-three örneğindeki zincirde $j = 1, 2, 3$ için $P^2(1, j)$ değerlerini hesaplayın.

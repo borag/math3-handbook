@@ -40,7 +40,7 @@ Bir havayolu, 300 koltuklu bir uçuş için 320 bilet satıyor. Her yolcu, diğe
 
 Yolcu sayısı $S$, ortalaması 288 ve standart sapması $\sqrt{320 \cdot 0.9 \cdot 0.1} = 5.367$ olan binom dağılımlıdır. Süreklilik düzeltmesiyle şu yaklaşım bulunur:
 $$ \mathbb{P}(S \ge 301) \approx 1 - \Phi\Big(\frac{300.5 - 288}{5.367}\Big) = 1 - \Phi(2.329) \approx 0.0099 . $$
-Kesin değer $0.0068$'dir. Mutlak hata küçüktür, $0.003$, ama bağıl hata $\%45$'tir. $p = 0.9$ olan binom dağılımı sola çarpıktır, bu yüzden sağ kuyruğu normalinkinden incedir. Bir kuyruğun uzağında normal yaklaşım doğru büyüklük mertebesini verir, ama doğru basamakları vermez. Fazla bilet satışının riskiyle ilgili bir karar için kesin binom toplamını hesaplayın.
+Kesin değer $0.0068$'dir. Mutlak hata küçüktür, $0.003$, ama göreli hata $\%45$'tir. $p = 0.9$ olan binom dağılımı sola çarpıktır, bu yüzden sağ kuyruğu normalinkinden incedir. Bir kuyruğun uç kesiminde normal yaklaşım doğru büyüklük mertebesini verir, ama doğru basamakları vermez. Fazla bilet satışının riskiyle ilgili bir karar için kesin binom toplamını hesaplayın.
 :::
 
 ## Güven aralıkları
@@ -65,7 +65,7 @@ $s_n$ yerine $\sigma$ yazılırsa bu, yukarıdaki hesaptır. $\sigma$'dan $s_n$'
 Olasılık, tek bir aralıkla ilgili değil, yöntemle ilgilidir. Veriler gelmeden önce aralık rastgeledir ve $\mu$'yü $0.95$ olasılıkla içerir. Veriler geldikten sonra aralık sabittir ve $\mu$'yü ya içerir ya da içermez. @fig:clt-confidence-interval yöntemin 50 tekrarını gösteriyor.
 
 ::: figure fig:clt-confidence-interval {fig=p1-confidence-interval width=1}
-Adil bir zarın ortalaması için elli adet $\%95$ güven aralığı. Her biri @eq:clt-interval ile 50 atıştan elde edilir. Dikey çizgi gerçek ortalama olan $3.5$'tir. Üç aralık (vurgu renginde 21, 28 ve 29. çalıştırmalar) onu kaçırır; beklenen sayı $2.5$'tir.
+Hilesiz bir zarın ortalaması için elli adet $\%95$ güven aralığı. Her biri @eq:clt-interval ile 50 atıştan elde edilir. Dikey çizgi gerçek ortalama olan $3.5$'tir. Üç aralık (vurgu renginde 21, 28 ve 29. çalıştırmalar) onu kaçırır; beklenen sayı $2.5$'tir.
 :::
 
 `examples/P1/galton` içindeki Go fonksiyonu `Coverage`, yöntemi çok kez tekrarlar ve $\mu$'yü içeren aralıkları sayar.
@@ -93,19 +93,19 @@ Test, güçlü biçimde çarpık bir dağılım olan, ortalaması 1 olan üstel 
 ::: example ex:clt-poll (Anket, üçüncü kez)
 @ex:lln-poll örneğindeki anket için örneklem oranı $\hat p$'nin standart sapması $\sqrt{p(1 - p)/n} \le \frac{1}{2\sqrt n}$'dir. $1.96 \cdot \frac{1}{2\sqrt n} \le 0.03$ olduğunda hata yaklaşık $\%95$ olasılıkla en çok 3 yüzde puan olur; bu koşul şu demektir:
 $$ n \ge \Big(\frac{1.96}{0.06}\Big)^2 = 1067.1 . $$
-Demek ki 1068 kişi yeter. Hoeffding eşitsizliğinden (@ex:lln-poll-hoeffding) 2050, Chebyshev eşitsizliğinden 5556 çıkıyordu. Gerçek anketlerin büyüklüğü budur. Bunun bedeli, güvencenin artık yaklaşık olmasıdır: bu bir eşitsizlik değil, bir limittir.
+Demek ki 1068 kişi yeter. Hoeffding eşitsizliğinden (@ex:lln-poll-hoeffding) 2050, Chebyshev eşitsizliğinden 5556 çıkıyordu. Gerçek anketlerin büyüklüğü budur. Bunun bedeli, garantinin artık yaklaşık olmasıdır: bu bir eşitsizlik değil, bir limittir.
 :::
 
 ::: example ex:clt-monte-carlo (Monte Carlo için hata çubukları)
-$\pi$ için @alg:monte-carlo algoritmasında her $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ örneğinin standart sapması $\sigma = 4\sqrt{\frac\pi4(1 - \frac\pi4)} \approx 1.642$'dir. Hatanın yaklaşık $\%95$ olasılıkla en çok $0.01$ olması için $1.96 \cdot \frac{1.642}{\sqrt n} \le 0.01$ gerekir, yani $n \approx 103\,600$. $Y$'nin yalnızca $[0, 4]$ içinde olduğunu bilen Hoeffding eşitsizliği $295\,111$ nokta ister. Uygulamada $\sigma$ bilinmez ve program kestirimi ve $\pm 1.96$ standart hatayı bildirir. @sec:lln-monte-carlo kısmındaki tablonun son sütunu bu standart hatadır.
+$\pi$ için @alg:monte-carlo algoritmasında her $Y = 4 \cdot \mathbf{1}\{U^2 + V^2 \le 1\}$ örneğinin standart sapması $\sigma = 4\sqrt{\frac\pi4(1 - \frac\pi4)} \approx 1.642$'dir. Hatanın yaklaşık $\%95$ olasılıkla en çok $0.01$ olması için $1.96 \cdot \frac{1.642}{\sqrt n} \le 0.01$ gerekir, yani $n \approx 103\,600$. $Y$ hakkında yalnızca $[0, 4]$ içinde kaldığını bilen Hoeffding eşitsizliği $295\,111$ nokta ister. Uygulamada $\sigma$ bilinmez ve program kestirimi ve $\pm 1.96$ standart hatayı bildirir. @sec:lln-monte-carlo kısmındaki tablonun son sütunu bu standart hatadır.
 :::
 
 ::: pitfall pit:clt-approximate-coverage (Düzey yalnızca yaklaşıktır)
-@eq:clt-interval aralığı, sabit bir $n$ için $\mu$'yü $0.95$ olasılıkla içermez. Çarpık bir dağılımdan alınan küçük örneklemlerde, `Coverage` testinin gösterdiği gibi, çok daha sık kaçırır. Ağır kuyruklu bir dağılımda örneklem hiç büyük değer içermeyebilir ve o zaman $s_n$, $\sigma$'dan çok daha küçük olur. Varyans sonsuzsa aralığın anlamı yoktur. Ayrıca teorem bağımsız gözlemler ister: veriler pozitif korelasyonluysa gerçek hata $\frac{s_n}{\sqrt n}$'den büyüktür ve aralık fazla kısa kalır.
+@eq:clt-interval aralığının, sabit bir $n$ için $\mu$'yü içerme olasılığı tam olarak $0.95$ değildir. Çarpık bir dağılımdan alınan küçük örneklemlerde, `Coverage` testinin gösterdiği gibi, çok daha sık kaçırır. Ağır kuyruklu bir dağılımda örneklem hiç büyük değer içermeyebilir ve o zaman $s_n$, $\sigma$'dan çok daha küçük olur. Varyans sonsuzsa aralığın anlamı yoktur. Ayrıca teorem bağımsız gözlemler ister: veriler pozitif korelasyonluysa gerçek hata $\frac{s_n}{\sqrt n}$'den büyüktür ve aralık fazla kısa kalır.
 :::
 
 ::: check chk:clt-uses
-1. Adil bir paranın 100 atışında en çok 40 tura gelme olasılığını süreklilik düzeltmesiyle ve düzeltmesiz yaklaşık olarak hesaplayın.
+1. Hilesiz bir paranın 100 atışında en çok 40 tura gelme olasılığını süreklilik düzeltmesiyle ve düzeltmesiz yaklaşık olarak hesaplayın.
 2. 400 ölçümlük bir örneklemin ortalaması $12.3$ ve standart sapması $2.0$'dır. Gerçek ortalama için $\%95$ güven aralığı verin.
 3. Hatanın yaklaşık $\%95$ olasılıkla en çok 1 yüzde puan olması için bir anket kaç kişiye sormalıdır?
 :::

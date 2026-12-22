@@ -8,7 +8,7 @@ reviewed_by: ""
 
 N1'in Bölüm 14'ünde, $[0, 1]$ üzerinde tanımlı bir $f$ fonksiyonunun şu Bernstein polinomuyla tanıştık (@def:bernstein-polynomial):
 $$ B_n f(x) = \sum_{k=0}^n f\!\left(\frac kn\right) \binom nk x^k (1 - x)^{n-k} , $$
-ve her sürekli $f$ için $B_n f \to f$ yakınsamasının düzgün olduğunu ispatladık (@thm:weierstrass-approximation). Sergei Bernstein bu polinomları 1912'de buldu ve onları olasılıkla buldu [@bernstein1912]. İspatı, bütün madenî paralar için aynı anda kullanılan zayıf büyük sayılar yasasıdır. Bu kısımda N1'deki ispatı bu dille yeniden okuyoruz.
+ve her sürekli $f$ için $B_n f \to f$ yakınsamasının düzgün olduğunu ispatladık (@thm:weierstrass-approximation). Sergei Bernstein bu polinomları 1912'de buldu ve onları olasılık kullanarak buldu [@bernstein1912]. İspatı, bütün madenî paralar için aynı anda kullanılan zayıf büyük sayılar yasasıdır. Bu kısımda N1'deki ispatı bu dille yeniden okuyoruz.
 
 $x \in [0, 1]$ seçin ve tura gelme olasılığı $x$ olan bir madenî parayı $n$ kez atın. $S_n$, tura sayısı olsun. O zaman $S_n$, $n$ ve $x$ parametreleriyle binom dağılımlıdır (@def:binomial), yani $\mathbb{P}(S_n = k) = \binom nk x^k (1 - x)^{n-k}$. @thm:lotus gereğince şu eşitlik vardır:
 $$ B_n f(x) = \mathbb{E}\Big[ f\Big( \frac{S_n}{n} \Big) \Big] . $$ {#eq:lln-bernstein-mean}

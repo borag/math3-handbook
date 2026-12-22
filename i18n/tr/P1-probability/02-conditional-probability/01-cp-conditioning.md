@@ -74,5 +74,5 @@ $\mathbb{P}(A \mid B)$ ve $\mathbb{P}(B \mid A)$ farklı sayılardır. @ex:cp-ca
 ::: check chk:cp-conditioning
 1. İki hilesiz zar atılıyor. Toplamın 8 olduğu verilmişken iki zarın aynı sayıyı göstermesinin olasılığını bulun.
 2. Bir ailenin iki çocuğu var. Erkek (boy) için B, kız (girl) için G yazın; büyük çocuk önce gelsin. $\mathrm{BB}, \mathrm{BG}, \mathrm{GB}, \mathrm{GG}$ sıralarının her birinin olasılığı $1/4$'tür. İlk çocuğun kız olduğu verilmişken ikisinin de kız olma olasılığını bulun.
-3. Her $A$ olayı için $\mathbb{P}(A \mid B) \le 1$ olduğunu @thm:conditional-is-probability ile açıklayın.
+3. Her $A$ olayı için $\mathbb{P}(A \mid B) \le 1$ eşitsizliğinin neden geçerli olduğunu @thm:conditional-is-probability ile açıklayın.
 :::

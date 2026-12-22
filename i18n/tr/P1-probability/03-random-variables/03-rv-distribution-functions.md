@@ -19,7 +19,7 @@ Birçok kitap buna birikimli dağılım fonksiyonu ya da cdf der. Yalnızca bir 
 ::: lean def:distribution-function
 :::
 
-$X$, adil bir madenî paranın üç kez atılışında gelen tura sayısı olsun. $x < 0$ için $\{X \le x\}$ olayı boştur, bu yüzden $F(x) = 0$. $0 \le x < 1$ için bu olay $\{X = 0\}$'dır, bu yüzden $F(x) = \frac18$. $1 \le x < 2$ için bu olay $\{X \le 1\}$'dir ve olasılığı $\frac18 + \frac38 = \frac48$'dir. Sonra $[2, 3)$ üzerinde $F(x) = \frac78$ ve $x \ge 3$ için $F(x) = 1$ olur. @fig:rv-cdf-discrete grafiği gösteriyor: $X$'in değerlerinde sıçrayan bir merdiven. Her sıçramanın büyüklüğü, o değerin olasılığıdır.
+$X$, hilesiz bir madenî paranın üç kez atılışında gelen tura sayısı olsun. $x < 0$ için $\{X \le x\}$ olayı boştur, bu yüzden $F(x) = 0$. $0 \le x < 1$ için bu olay $\{X = 0\}$'dır, bu yüzden $F(x) = \frac18$. $1 \le x < 2$ için bu olay $\{X \le 1\}$'dir ve olasılığı $\frac18 + \frac38 = \frac48$'dir. Sonra $[2, 3)$ üzerinde $F(x) = \frac78$ ve $x \ge 3$ için $F(x) = 1$ olur. @fig:rv-cdf-discrete grafiği gösteriyor: $X$'in değerlerinde sıçrayan bir merdiven. Her sıçramanın büyüklüğü, o değerin olasılığıdır.
 
 ::: figure fig:rv-cdf-discrete {fig=p1-cdf-discrete width=0.8}
 Üç atışta gelen tura sayısının dağılım fonksiyonu. 0, 1, 2 ve 3'te sırasıyla $\frac18$, $\frac38$, $\frac38$ ve $\frac18$ kadar sıçrar. Her sıçramada $F$'nin değeri alttaki (içi boş nokta) değil, üstteki (içi dolu nokta) değerdir.
@@ -27,7 +27,7 @@ $X$, adil bir madenî paranın üç kez atılışında gelen tura sayısı olsun
 
 $[0, 1]$ aralığında düzgün seçilmiş bir $\omega$ noktası ve $X(\omega) = \omega$ için, $0 \le x \le 1$ olduğunda $F(x) = \mathbb{P}([0, x]) = x$ bulunur; solda $F = 0$, sağda $F = 1$'dir. Bir bekleme süresi için aynı $\omega$'yı $[0, 1)$ içinde alın ve $T(\omega) = -\ln(1 - \omega)$ olsun. $t \ge 0$ için $\{T \le t\}$ olayı $\{1 - \omega \ge e^{-t}\} = [0, 1 - e^{-t}]$'dir, bu yüzden şu eşitlikler geçerlidir:
 $$ F_T(t) = 1 - e^{-t} \quad (t \ge 0), \qquad F_T(t) = 0 \quad (t < 0) . $$
-@fig:rv-cdf-continuous iki grafiği gösteriyor. Hiçbir tek değerin olasılığı pozitif olmadığı için grafiklerde sıçrama yoktur. $T$'ye hızı 1 olan bir bekleme süresi diyoruz. Bölüm 6, bunun neden bir Geiger sayacının tıkırtısını beklemek gibi belleksiz bir bekleme süresini modellediğini açıklar.
+@fig:rv-cdf-continuous iki grafiği gösteriyor. Tek başına hiçbir değerin olasılığı pozitif olmadığı için grafiklerde sıçrama yoktur. $T$'ye hızı 1 olan bir bekleme süresi diyoruz. Bölüm 6, bunun neden bir Geiger sayacının tıkırtısını beklemek gibi belleksiz bir bekleme süresini modellediğini açıklar.
 
 ::: figure fig:rv-cdf-continuous {fig=p1-cdf-continuous width=1.0}
 Sıçraması olmayan iki dağılım fonksiyonu. (a) $[0, 1]$ içinde düzgün seçilmiş bir nokta: $[0, 1]$ üzerinde $F(x) = x$. (b) $t \ge 0$ için $F(t) = 1 - e^{-t}$ olan $T$ bekleme süresi; 1'e yaklaşır ama 1'e hiç ulaşmaz.
@@ -67,7 +67,7 @@ $F$, bir $X$ rastgele değişkeninin dağılım fonksiyonu olsun. O zaman:
 ::: lean thm:cdf-properties
 :::
 
-Madde 4, $F$'nin ancak ve ancak $\mathbb{P}(X = x) = 0$ ise $x$'te sürekli olduğunu söyler. $T$ bekleme süresinin $F$'si süreklidir, bu yüzden her tek değerin olasılığı 0'dır; Bölüm 1'deki düzgün nokta gibi.
+Madde 4, $F$'nin ancak ve ancak $\mathbb{P}(X = x) = 0$ ise $x$'te sürekli olduğunu söyler. $T$ bekleme süresinin $F$'si süreklidir, bu yüzden her bir değerin olasılığı 0'dır; Bölüm 1'deki düzgün nokta gibi.
 
 ## Aralıkların olasılıkları
 
@@ -109,7 +109,7 @@ $X$ ve $Y$, belki farklı olasılık uzaylarında tanımlı, rastgele değişken
 
 Teklik teoremi olmadan da epey yol alabiliriz: yukarıdaki aralık formülleri, $\mu_X$ ve $\mu_Y$'nin bütün aralıklarda ve ayrık aralıkların bütün sonlu birleşimlerinde uyuştuğunu elle gösterir. @exr:rv-cdf-determines sizden bunu yapmanızı ister. Teorem, bütün öbür Borel kümelerini de ekler.
 
-Bunun bir karşıtı da vardır: @thm:cdf-properties teoremindeki 1, 2 ve 3 özelliklerine sahip her fonksiyon, bir rastgele değişkenin dağılım fonksiyonudur. Bunu @sec:rv-quantiles kısmında kantil fonksiyonuyla ispatlıyoruz. Yani doğru üzerinde bir dağılım, dağılımı farkıyla bir rastgele değişken ve 0'dan 1'e giden azalmayan, sağdan sürekli bir fonksiyon, aynı nesnenin üç görünümüdür.
+Bunun bir karşıtı da vardır: @thm:cdf-properties teoremindeki 1, 2 ve 3 özelliklerine sahip her fonksiyon, bir rastgele değişkenin dağılım fonksiyonudur. Bunu @sec:rv-quantiles kısmında kantil fonksiyonuyla ispatlıyoruz. Yani doğru üzerinde bir dağılım, (aynı dağılımlı olanlar bir sayılmak üzere) bir rastgele değişken ve 0'dan 1'e giden azalmayan, sağdan sürekli bir fonksiyon, aynı nesnenin üç görünümüdür.
 
 ::: pitfall pit:rv-less-or-equal (Küçük mü, küçük ya da eşit mi?)
 $x$'te bir sıçrama varsa $\mathbb{P}(X \le x)$ ve $\mathbb{P}(X < x)$ sayıları birbirinden farklıdır. Üç atışta gelen tura sayısı için $\mathbb{P}(X \le 1) = \frac12$ ama $\mathbb{P}(X < 1) = \frac18$'dir. Bu yüzden her formülü dikkatle okuyun ve sıçrama noktalarında kontrol edin. Bazı kitaplar, çoğunlukla eski olanlar, $F(x) = \mathbb{P}(X < x)$ diye tanımlar. Onların $F$'si soldan süreklidir ve aralıklar için formülleri uçlarda değişir.

@@ -13,7 +13,7 @@ reviewed_by: ""
 - $\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$ olduğunda $A$ ve $B$ olayları bağımsızdır (@def:independent-events-general). Çarpım kuralı her sonlu alt aile için geçerliyse aile karşılıklı bağımsızdır (@def:mutually-independent). İkişerli bağımsızlık daha zayıftır (@prop:pairwise-not-mutual).
 - Karşılıklı bağımsız olayların tümleyenleri de karşılıklı bağımsızdır (@prop:cp-independent-complements).
 - Bir madenî paranın sonsuz sayıda bağımsız atışı için bir model vardır (@thm:cp-coin-tossing). Bu modelde ilk tura, 1 olasılıkla sonlu sayıda atıştan sonra gelir.
-- Olayların üst limiti, $\limsup A_n = \bigcap_m \bigcup_{n \ge m} A_n$, $A_n$ olaylarından sonsuz çoğunun gerçekleştiği olaydır (@def:limsup-events).
+- Olayların üst limiti, $\limsup A_n = \bigcap_m \bigcup_{n \ge m} A_n$, $A_n$ olaylarından sonsuz tanesinun gerçekleştiği olaydır (@def:limsup-events).
 - Borel ve Cantelli'nin birinci lemması: $\sum \mathbb{P}(A_n) < \infty$ ise $\mathbb{P}(\limsup A_n) = 0$ olur (@thm:borel-cantelli-first). İkinci lemma: $A_n$ olayları karşılıklı bağımsızsa ve $\sum \mathbb{P}(A_n) = \infty$ ise $\mathbb{P}(\limsup A_n) = 1$ olur (@thm:borel-cantelli-second).
 - Üç kapı, iki çocuk ve savcı bilmeceleri ancak modeli yazdıktan sonra yanıt bulur. Bir olguyu öğrenme biçimimiz modelin parçasıdır.
 
@@ -22,4 +22,4 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\mathbb{P}(A \mid B)$ | $B$ verildiğinde $A$'nın koşullu olasılığı | @sec:cp-conditioning |
-| $\limsup_{n \to \infty} A_n$ | $A_n$ olaylarının üst limiti, bunlardan sonsuz çoğunun gerçekleştiği olay | @sec:cp-borel-cantelli |
+| $\limsup_{n \to \infty} A_n$ | $A_n$ olaylarının üst limiti, bunlardan sonsuz tanesinun gerçekleştiği olay | @sec:cp-borel-cantelli |

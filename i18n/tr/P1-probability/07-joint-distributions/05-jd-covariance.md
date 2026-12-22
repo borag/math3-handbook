@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-İki zar atın. $X$ kırmızı zarın sayısı, $S$ de iki sayının toplamı olsun. $X$ büyük olduğunda $S$ de büyük olma eğilimindedir, ama $S$ sabit değildir: $X = 6$ iken 7'den 12'ye kadar her toplam mümkündür. İki değişken bağımlıdır ve aynı yönde hareket eder. Bu kısımda bunu tek bir sayıyla ölçeceğiz. Önce bir çarpımın beklenen değerine ihtiyacımız var.
+İki zar atın. $X$ kırmızı zarın sayısı, $S$ de iki sayının toplamı olsun. $X$ büyük olduğunda $S$ de büyük olma eğilimindedir, ama $S$ tam belirlenmiş olmaz: $X = 6$ iken 7'den 12'ye kadar her toplam mümkündür. İki değişken bağımlıdır ve aynı yönde hareket eder. Bu kısımda bunu tek bir sayıyla ölçeceğiz. Önce bir çarpımın beklenen değerine ihtiyacımız var.
 
 ## Bir çarpımın beklenen değeri
 
@@ -94,7 +94,7 @@ Aynı biçimde, bir binom değişkeni, her birinin varyansı $p(1 - p)$ olan $n$
 ::: example ex:jd-sample-mean (Çözümlü bir örnek: birçok ölçümün ortalaması)
 $X_1, \ldots, X_n$ bağımsız olsun ve aynı $\mu$ ortalamasına ve aynı $\sigma^2$ varyansına sahip olsun; örneğin bir uzunluğun $n$ ölçümü. Ortalamaları $\bar X = (X_1 + \cdots + X_n)/n$ için $\mathbb{E}[\bar X] = \mu$ olur ve varyans şudur:
 $$ \operatorname{Var}(\bar X) = \frac{1}{n^2} \operatorname{Var}(X_1 + \cdots + X_n) = \frac{1}{n^2} \cdot n \sigma^2 = \frac{\sigma^2}{n} . $$
-Demek ki ortalamanın standart sapması $\sigma / \sqrt n$'dir: ölçüm sayısı dört katına çıkınca hata yarıya iner. Chebyshev eşitsizliği (@thm:chebyshev-inequality) $\mathbb{P}(|\bar X - \mu| \ge \varepsilon) \le \sigma^2 / (n \varepsilon^2)$ verir ve bu, $n \to \infty$ iken 0'a yakınsar. Bu, Bölüm 10'un konusu olan büyük sayılar zayıf yasasıdır.
+Demek ki ortalamanın standart sapması $\sigma / \sqrt n$'dir: ölçüm sayısı dört katına çıkınca hata yarıya iner. Chebyshev eşitsizliği (@thm:chebyshev-inequality) $\mathbb{P}(|\bar X - \mu| \ge \varepsilon) \le \sigma^2 / (n \varepsilon^2)$ verir ve bu, $n \to \infty$ iken 0'a yakınsar. Bu, Bölüm 10'un konusu olan zayıf büyük sayılar yasasıdır.
 :::
 
 ## Korelasyon
@@ -118,20 +118,20 @@ Eşitlik, ancak ve ancak ikisi birden 0 olmayan bazı $a$ ve $b$ sayıları içi
 :::
 
 ::: proof
-$\mathbb{E}[X^2] = 0$ ise, Markov eşitsizliği $X^2$'ye ve her $1/k$ düzeyine uygulandığında $X = 0$ olasılık 1 ile bulunur. O zaman $XY = 0$ olasılık 1 ile geçerlidir, iki taraf da 0'dır ve $a = 1$, $b = 0$ işe yarar. Şimdi $\mathbb{E}[X^2] > 0$ olsun. Her gerçek $t$ için şu geçerlidir:
+$\mathbb{E}[X^2] = 0$ ise, Markov eşitsizliği $X^2$'ye ve her $1/k$ düzeyine uygulandığında 1 olasılıkla $X = 0$ bulunur. O zaman 1 olasılıkla $XY = 0$ olur, iki taraf da 0'dır ve $a = 1$, $b = 0$ işe yarar. Şimdi $\mathbb{E}[X^2] > 0$ olsun. Her gerçek $t$ için şu geçerlidir:
 $$ 0 \le \mathbb{E}\big[(tX - Y)^2\big] = t^2 \, \mathbb{E}[X^2] - 2t \, \mathbb{E}[XY] + \mathbb{E}[Y^2] . $$
-Baş katsayısı pozitif olan ve hiç negatif olmayan $t$ cinsinden ikinci dereceden bir polinomun en çok bir gerçek kökü vardır, dolayısıyla diskriminantı en çok 0'dır: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Eşitlik, çift katlı bir $t_0$ köküne denk gelir; orada $\mathbb{E}[(t_0 X - Y)^2] = 0$ olur, yani $t_0 X = Y$ olasılık 1 ile geçerlidir. Tersine, $aX = bY$ olasılık 1 ile geçerliyse $X = 0$ ($b = 0$ iken) ya da $t = a/b$ ile $Y = tX$ olur ve iki durumda da iki taraf eşittir.
+$t$ cinsinden, baş katsayısı pozitif olan ve hiç negatif değer almayan ikinci dereceden bir polinomun en çok bir gerçek kökü vardır, dolayısıyla diskriminantı en çok 0'dır: $4 \mathbb{E}[XY]^2 - 4 \mathbb{E}[X^2] \mathbb{E}[Y^2] \le 0$. Eşitlik, çift katlı bir $t_0$ köküne denk gelir; orada $\mathbb{E}[(t_0 X - Y)^2] = 0$ olur, yani 1 olasılıkla $t_0 X = Y$ olur. Tersine, 1 olasılıkla $aX = bY$ ise $X = 0$ ($b = 0$ iken) ya da $t = a/b$ ile $Y = tX$ olur ve iki durumda da iki taraf eşittir.
 :::
 
 ::: lean thm:cauchy-schwarz-expectation
 :::
 
 ::: proposition prop:correlation-bounds (Korelasyon için sınırlar)
-$X$ ve $Y$'nin ikinci momentleri sonlu ve varyansları pozitif olsun. O zaman $-1 \le \rho(X, Y) \le 1$. Üstelik $\rho(X, Y) = 1$ eşitliği ancak ve ancak bazı $a > 0$ ve $b$ için olasılık 1 ile $Y = aX + b$ ise geçerlidir; $\rho(X, Y) = -1$ eşitliği de ancak ve ancak bu bazı $a < 0$ için geçerliyse sağlanır.
+$X$ ve $Y$'nin ikinci momentleri sonlu ve varyansları pozitif olsun. O zaman $-1 \le \rho(X, Y) \le 1$. Üstelik $\rho(X, Y) = 1$ eşitliği ancak ve ancak bazı $a > 0$ ve $b$ için 1 olasılıkla $Y = aX + b$ ise geçerlidir; $\rho(X, Y) = -1$ eşitliği de ancak ve ancak bu bazı $a < 0$ için geçerliyse sağlanır.
 :::
 
 ::: proof
-@thm:cauchy-schwarz-expectation teoremini $X' = X - \mathbb{E}[X]$ ve $Y' = Y - \mathbb{E}[Y]$ değişkenlerine uygulayın. Bu, $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$ verir, yani $\rho^2 \le 1$. $|\rho| = 1$ ise eşitlik vardır, dolayısıyla bir $t$ için olasılık 1 ile $Y' = t X'$ olur (burada teoremdeki $b \ne 0$'dır, çünkü $\operatorname{Var}(Y) > 0$). O zaman $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$ olur ve $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$, $t$'nin işaretini taşır. Tersine, $Y = aX + b$ ise $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ ve $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$ olur, dolayısıyla $\rho = a / |a|$.
+@thm:cauchy-schwarz-expectation teoremini $X' = X - \mathbb{E}[X]$ ve $Y' = Y - \mathbb{E}[Y]$ değişkenlerine uygulayın. Bu, $\operatorname{Cov}(X, Y)^2 \le \operatorname{Var}(X) \operatorname{Var}(Y)$ verir, yani $\rho^2 \le 1$. $|\rho| = 1$ ise eşitlik vardır, dolayısıyla bir $t$ için 1 olasılıkla $Y' = t X'$ olur (burada teoremdeki $b \ne 0$'dır, çünkü $\operatorname{Var}(Y) > 0$). O zaman $Y = tX + (\mathbb{E}[Y] - t\,\mathbb{E}[X])$ olur ve $\operatorname{Cov}(X, Y) = t \operatorname{Var}(X)$, $t$'nin işaretini taşır. Tersine, $Y = aX + b$ ise $\operatorname{Cov}(X, Y) = a \operatorname{Var}(X)$ ve $\operatorname{Var}(Y) = a^2 \operatorname{Var}(X)$ olur, dolayısıyla $\rho = a / |a|$.
 :::
 
 ::: lean prop:correlation-bounds
@@ -158,5 +158,5 @@ Korelasyonsuz ama bağımlı. (a) $X$, $\{-1, 0, 1\}$ üzerinde düzgün ve $Y =
 ::: check chk:jd-covariance
 1. $X$ ve $Y$ bağımsız olsun ve $\operatorname{Var}(X) = 4$, $\operatorname{Var}(Y) = 9$ olsun. $\operatorname{Var}(2X - Y)$ ve $\operatorname{Cov}(X + Y, X - Y)$ değerlerini bulun.
 2. Varyansı pozitif bir $X$ değişkeni için $\rho(X, -3X + 5)$ değerini bulun.
-3. Adil bir madenî para 10 kez atılıyor; $H$ tura sayısı, $T$ yazı sayısı olsun. $\operatorname{Cov}(H, T)$ ve $\rho(H, T)$ değerlerini bulun.
+3. Hilesiz bir madenî para 10 kez atılıyor; $H$ tura sayısı, $T$ yazı sayısı olsun. $\operatorname{Cov}(H, T)$ ve $\rho(H, T)$ değerlerini bulun.
 :::
