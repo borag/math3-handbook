@@ -27,9 +27,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:wconv-helly
-1. $|x| \le n$ için $F_n(x) = (x + n)/(2n)$'dir, dolayısıyla her $x$ için $F_n(x) \to \frac12$ ve $G = \frac12$'dir. O zaman $G(\infty) - G(-\infty) = 0$: bütün kütle kaçar, yarısı her bir yana.
+1. $|x| \le n$ için $F_n(x) = (x + n)/(2n)$'dir, dolayısıyla her $x$ için $F_n(x) \to \frac12$ ve $G = \frac12$'dir. O zaman $G(\infty) - G(-\infty) = 0$: bütün kütle kaçar, yarısı bir yana, yarısı öbür yana.
 2. Çift $n$'ler boyunca $\mu_n = \delta_n$ ve her $x$ için $F_n(x) \to 0$. Tek $n$'ler boyunca $\mu_n = \delta_{-n}$ ve $F_n(x) \to 1$. İki limit de eksiktir; kütlenin tamamı birinde sağa, öbüründe sola kaybolur.
-3. Adım 3'te alt sınır için: $G(y) > G(x) - \varepsilon$ olan bir $y < x$ noktası, $G$ $x$'te soldan sürekli olduğu için vardır. Üst sınır yalnızca her yerde geçerli olan sağdan sürekliliği kullanır.
+3. Adım 3'te alt sınır için: $G(y) > G(x) - \varepsilon$ olan bir $y < x$ noktası, $G$ fonksiyonu $x$'te soldan sürekli olduğu için vardır. Üst sınır yalnızca her yerde geçerli olan sağdan sürekliliği kullanır.
 :::
 
 ::: answer chk:wconv-prokhorov
@@ -87,7 +87,7 @@ $\mathbb{P}(|Z| > 2.5758) = 0.01$ olduğundan $a = M + 2.5758 \, s_0$ ile $[-a, 
 ::: solution exr:wconv-wald
 1. Zayıf yasa (@thm:weak-law) gereğince $\hat p_n$ olasılıkta $p$'ye yakınsar. $g(t) = \sqrt{t(1-t)}$ fonksiyonu $p$'de süreklidir: $\varepsilon > 0$ verildiğinde, $|t - p| < \delta$ iken $|g(t) - g(p)| < \varepsilon$ olan bir $\delta > 0$ seçin. O zaman $\mathbb{P}(|g(\hat p_n) - g(p)| \ge \varepsilon) \le \mathbb{P}(|\hat p_n - p| \ge \delta) \to 0$.
 2. @thm:de-moivre-laplace gereğince $X_n = \sqrt{n} \, (\hat p_n - p) \Rightarrow \sqrt{p(1-p)} \, Z$. $Y_n = \sqrt{\hat p_n (1 - \hat p_n)}$ olasılıkta $c = \sqrt{p(1-p)} \ne 0$'a yakınsadığından @thm:wconv-slutsky teoremi $X_n / Y_n \Rightarrow \sqrt{p(1-p)} \, Z / c = Z$ verir. Oranın $\{Y_n = 0\}$ üzerindeki değeri önemli değildir, çünkü $\{y = 0\}$ doğrusunun $(X, c)$'nin dağılımına göre kütlesi $0$'dır.
-3. Merkezî limit teoremi gereğince $Y_n \Rightarrow N(0, \frac14)$. $Y_n' = -Y_n$ olsun. $N(0, \frac14)$ simetrik olduğundan $Y_n' \Rightarrow N(0, \frac14)$ de olur. Ama $Y_n \ne 0$ olan her yerde $Y_n / Y_n' = -1$'dir ve $\mathbb{P}(Y_n = 0) \to 0$, dolayısıyla $Y_n / Y_n' \Rightarrow \delta_{-1}$. @thm:wconv-slutsky, paydanın olasılıkta bir sabite yakınsamasını ister. Burada payda dağılımda nokta kütlesi olmayan bir dağılıma yakınsar ve ikilinin birleşik dağılımı iki limit tarafından belirlenmez.
+3. Merkezî limit teoremi gereğince $Y_n \Rightarrow N(0, \frac14)$. $Y_n' = -Y_n$ olsun. $N(0, \frac14)$ simetrik olduğundan $Y_n' \Rightarrow N(0, \frac14)$ de olur. Ama $Y_n \ne 0$ olan her yerde $Y_n / Y_n' = -1$'dir ve $\mathbb{P}(Y_n = 0) \to 0$, dolayısıyla $Y_n / Y_n' \Rightarrow \delta_{-1}$. @thm:wconv-slutsky, paydanın olasılıkta bir sabite yakınsamasını ister. Burada payda dağılımda nokta kütlesi olmayan bir dağılıma yakınsar ve ikilinin ortak dağılımı iki limit tarafından belirlenmez.
 :::
 
 ::: solution exr:wconv-delta-method

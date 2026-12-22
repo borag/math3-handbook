@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$[0, 1]$ üzerinde Lévy inşasıyla $16$ düzeyinde üretilen bir yol alın (Go, tohum $5$). $2^{-j}$ incelikli ikili bölüntü boyunca artımların karelerini ve mutlak değerlerini toplayın.
+$[0, 1]$ üzerinde Lévy inşasıyla $16$ düzeyinde üretilen bir yol alın (Go, tohum $5$). $2^{-j}$ incelikli dyadik bölüntü boyunca artımların karelerini ve mutlak değerlerini toplayın.
 
 | incelik | $2^{-4}$ | $2^{-8}$ | $2^{-12}$ | $2^{-16}$ |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ $[0, 1]$ üzerinde Lévy inşasıyla $16$ düzeyinde üretilen bir yol alın (Go
 Karelerin toplamları aralığın uzunluğu olan $1$ değerinde dengelenir. Mutlak değerlerin toplamları, incelik her $4$ kat azaldığında iki katına çıkar ve $\sqrt{2/\pi} \, 2^{j/2}$ değerini izler. Pürüzsüz bir fonksiyon bunun tersi gibi davranır. @fig:brown-quadratic-variation üç yol gösterir.
 
 ::: figure fig:brown-quadratic-variation {fig=p3-brown-quadratic-variation width=1.0 panels=2}
-Lévy inşasıyla $16$ düzeyinde, numpy tohumu $5$ ile üretilen üç yol. (a) $j = 0, \ldots, 16$ için $2^{-j}$ incelikli ikili bölüntü boyunca artımların karelerinin toplamı. Toplamlar $1$ değerinde dengelenir. (b) Mutlak artımların toplamının $2$ tabanında logaritması ve kesikli çizgi $\log_2\big(\sqrt{2/\pi} \, 2^{j/2}\big)$.
+Lévy inşasıyla $16$ düzeyinde, numpy tohumu $5$ ile üretilen üç yol. (a) $j = 0, \ldots, 16$ için $2^{-j}$ incelikli dyadik bölüntü boyunca artımların karelerinin toplamı. Toplamlar $1$ değerinde dengelenir. (b) Mutlak artımların toplamının $2$ tabanında logaritması ve kesikli çizgi $\log_2\big(\sqrt{2/\pi} \, 2^{j/2}\big)$.
 :::
 
 ::: definition def:brown-quadratic-variation (Karesel değişim)
@@ -31,7 +31,7 @@ Sürekli türevi olan bir fonksiyonun karesel değişimi $0$'dır: ortalama değ
 ::: theorem thm:brown-quadratic-variation (Brown hareketinin karesel değişimi)
 $B$ bir Brown hareketi, $t > 0$ ve $(\pi_n)$, $\lvert \pi_n \rvert \to 0$ olan $[0, t]$ bölüntüleri olsun. Bu durumda
 $$ \mathbb{E}\big[(Q(B, \pi_n) - t)^2\big] = 2 \sum_k (t_k - t_{k-1})^2 \le 2 \lvert \pi_n \rvert \, t \to 0 . $$
-$\sum_n \lvert \pi_n \rvert < \infty$ ise, örneğin ikili bölüntüler için, hemen hemen kesin olarak $Q(B, \pi_n) \to t$ olur.
+$\sum_n \lvert \pi_n \rvert < \infty$ ise, örneğin dyadik bölüntüler için, hemen hemen kesin olarak $Q(B, \pi_n) \to t$ olur.
 :::
 
 ::: proof
@@ -40,7 +40,7 @@ $\Delta_k = B_{t_k} - B_{t_{k-1}}$ ve $h_k = t_k - t_{k-1}$ yazalım. O zaman $Q
 
 Go testi varyansı kontrol eder. $[0, 1]$ aralığının $64$ parçalı düzgün bölüntüsü için varyans $2 \cdot 64 \cdot 64^{-2} = 0.03125$ olur. $6$ tohumuyla üretilen $20\,000$ yol üzerinde $Q$'nun ortalaması $0.9984$, örneklem varyansı $0.03171$'dir.
 
-::: algorithm alg:brown-quadratic-variation (İkili bölüntüler boyunca karesel değişim)
+::: algorithm alg:brown-quadratic-variation (Dyadik bölüntüler boyunca karesel değişim)
 ```go file=examples/P3/brownian/brownian.go region=qv
 // QuadVar returns the sums of squared increments of a path given at the
 // times k 2^-L, k = 0, ..., 2^L, along the dyadic partitions of mesh 2^-j
@@ -67,7 +67,7 @@ Hemen hemen kesin olarak, $s < t$ olan her $[s, t]$ aralığında $B$'nin toplam
 :::
 
 ::: proof
-Rasyonel $s < t$ seçin ve $\pi_n$, $[s, t]$ aralığının ikili bölüntüleri olsun. $V(B, \pi) = \sum_k \lvert \Delta_k \rvert$ olsun. O zaman
+Rasyonel $s < t$ seçin ve $\pi_n$, $[s, t]$ aralığının dyadik bölüntüleri olsun. $V(B, \pi) = \sum_k \lvert \Delta_k \rvert$ olsun. O zaman
 $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 @thm:brown-quadratic-variation teoreminin, @thm:brown-invariance ile kaydırılmış harekete uygulanmasıyla, hemen hemen kesin olarak $Q(B, \pi_n) \to t - s > 0$ olur. Yol $[s, t]$ üzerinde düzgün süreklidir, bu yüzden $\max_k \lvert \Delta_k \rvert \to 0$ olur. Dolayısıyla $V(B, \pi_n) \to \infty$ olur. Rasyonel $s < t$ çiftleri sayılabilirdir ve her aralık böyle bir $[s, t]$ aralığı içerir.
 :::

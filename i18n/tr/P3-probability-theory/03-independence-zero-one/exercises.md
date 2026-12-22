@@ -38,7 +38,7 @@ $k = 10$ alın ve ikişerli bağımsız ailenin $n = 1023$ bitinin toplamına $Z
 
 1. $\mathbb{E}[Z]$ ve $\operatorname{Var}(Z)$ değerlerini @prop:indep-variance-pairwise ile hesaplayın.
 2. $\mathbb{P}(|Z/n - \frac12| \ge 0.1)$ olasılığını Chebyshev eşitsizliği ile sınırlayın.
-3. $Z$'nin kesin dağılımını ve madde 2'deki olasılığın kesin değerini bulun. Bunu sınırla ve $1023$ karşılıklı bağımsız adil bit için olan, $10^{-9}$'un altındaki değerle karşılaştırın.
+3. $Z$'nin kesin dağılımını ve madde 2'deki olasılığın kesin değerini bulun. Bunu sınırla ve $1023$ karşılıklı bağımsız hilesiz bit için olan, $10^{-9}$'un altındaki değerle karşılaştırın.
 :::
 
 ::: exercise exr:indep-positive-io {level=2}
@@ -46,7 +46,7 @@ $X_n = \pm 1$ adımları için $S_n = X_1 + \cdots + X_n$ olsun.
 
 1. $\{S_n > 0 \text{ olacak biçimde sonsuz çoklukta } n\}$ kümesinin değiştirilebilir bir olay olduğunu gösterin.
 2. Bunun bir kuyruk olayı olmadığını gösterin. İpucu: yalnızca ilk adımda farklı olan öyle iki adım dizisi bulun ki biri olayın içinde, öbürü dışında olsun.
-3. Adil ve bağımsız adımlar için, olasılığını bulmak üzere @prop:indep-walk-return-01 sonucunu kullanın.
+3. Hilesiz ve bağımsız adımlar için, olasılığını bulmak üzere @prop:indep-walk-return-01 sonucunu kullanın.
 :::
 
 ::: exercise exr:indep-limsup-tail {level=2}
@@ -60,11 +60,11 @@ $X_1, X_2, \ldots$ gerçek rastgele değişkenler ve $S_n = X_1 + \cdots + X_n$ 
 
 ::: exercise exr:indep-max-cut {level=2}
 1. $G$, $m$ ayrıtlı ve $v$ köşeli bir çizge olsun ve $v < 2^k$ olsun. $k$ bitlik ikişerli ailenin $s = j + 1$ maskesine ait $Y_S$ bitiyle $j$ köşesini boyayın. $2^k$ tohum üzerinde kesimin ortalamasının tam olarak $m / 2$ olduğunu gösterin.
-2. Bunu $5$ köşeli döngü çizgesi ve $k = 3$ için yapın. $8$ tohumun kesimlerini, ortalamalarını ve en iyisini bulun. En iyi kesim, döngü çizgesinin en büyük kesimi midir?
+2. Bunu $5$ köşeli döngü çizgesi ve $k = 3$ için yapın. $8$ tohumun kesimlerini, ortalamalarını ve en iyisini bulun. En iyi kesim, döngü çizgesinin en büyük kesimlerinden biri midir?
 :::
 
 ::: exercise exr:indep-radius-laws {level=2}
-Bağımsız katsayıların aşağıdaki dağılımlarının her biri için $\sum_n X_n z^n$ serisinin yakınsaklık yarıçapını hemen hemen kesin olarak bulun.
+Bağımsız katsayıların aşağıdaki dağılımlarının her biri için $\sum_n X_n z^n$ serisinin hemen hemen kesin olarak geçerli olan yakınsaklık yarıçapını bulun.
 
 1. $\frac{1}{\pi (1 + x^2)}$ yoğunluklu Cauchy dağılımı.
 2. $t \ge e$ için $\mathbb{P}(|X_1| > t) = 1 / \log t$ olan dağılım.
@@ -76,7 +76,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve $\mathbb{E}|X_1| 
 
 1. Her $K > 0$ için $\sum_n \mathbb{P}(|X_n| > Kn) = \infty$ olduğunu gösterin.
 2. Buradan, hemen hemen kesin olarak $\limsup_n |X_n| / n = \infty$ olduğunu çıkarın.
-3. Buradan, $S_n / n$ değerinin $1$ olasılıkla sonlu bir limite yakınsamadığını çıkarın. İpucu: $X_n / n = S_n / n - \frac{n - 1}{n} \cdot S_{n-1}/(n - 1)$.
+3. Buradan şunu çıkarın: $1$ olasılıkla, $S_n / n$ sonlu bir limite yakınsamaz. İpucu: $X_n / n = S_n / n - \frac{n - 1}{n} \cdot S_{n-1}/(n - 1)$.
 :::
 
 ::: exercise exr:indep-grouping-proof {level=3}
@@ -94,7 +94,7 @@ $A_1, A_2, \ldots$ olaylar olsun, $N_n = \sum_{k \le n} \mathbf{1}_{A_k}$ ve $m_
 :::
 
 ::: exercise exr:indep-hewitt-savage-iid {level=3}
-1. $X_1$ adil bir bit olsun ve $n \ge 2$ için $X_n = 0$ olsun. $X_n$ değişkenlerinin bağımsız olduğunu, $\{X_n = 1 \text{ olacak biçimde bir } n\}$ olayının değiştirilebilir olduğunu ve olasılığının $\frac12$ olduğunu gösterin. @thm:indep-hewitt-savage teoreminin hangi varsayımı sağlanmaz?
+1. $X_1$ hilesiz bir bit olsun ve $n \ge 2$ için $X_n = 0$ olsun. $X_n$ değişkenlerinin bağımsız olduğunu, $\{X_n = 1 \text{ olacak biçimde bir } n\}$ olayının değiştirilebilir olduğunu ve olasılığının $\frac12$ olduğunu gösterin. @thm:indep-hewitt-savage teoreminin hangi varsayımı sağlanmaz?
 2. @thm:indep-hewitt-savage teoreminin ispatında bu varsayımı kullanan adımı bulun.
 3. Bağımsız ve aynı dağılımlı gerçek adımlar için $\{|S_n| \le 1 \text{ olacak biçimde sonsuz çoklukta } n\}$ olayının olasılığının $0$ ya da $1$ olduğunu gösterin.
 :::
@@ -108,15 +108,15 @@ Kolmogorov, 0-1 yasasını 1933 tarihli Grundbegriffe der Wahrscheinlichkeitsrec
 :::
 
 ::: exercise exr:indep-hewitt-savage-1955 {level=4 source=hewittsavage1955}
-Edwin Hewitt ve Leonard Savage 1955'te “Symmetric measures on Cartesian products” makalesini yayımladı. Makalenin 0-1 yasasıyla ilgili bölümünü okuyun ve ispatını @thm:indep-hewitt-savage teoreminin yaklaştırma yoluyla yapılan ispatıyla karşılaştırın. Makalenin ana teoremi de Finetti teoremini genişletir: değiştirilebilir bir dizi, bağımsız ve aynı dağılımlı dizilerin bir karışımıdır. Bunu bit dizileri için ifade edin. Pólya torbasıyla ya da tek bir adil $B$ biti için $X_n = B$ ile, değiştirilebilir bir dizinin değiştirilebilir σ-cebirinin aşikâr olması gerekmediğini gösterin.
+Edwin Hewitt ve Leonard Savage 1955'te “Symmetric measures on Cartesian products” makalesini yayımladı. Makalenin 0-1 yasasıyla ilgili bölümünü okuyun ve ispatını @thm:indep-hewitt-savage teoreminin yaklaştırma yoluyla yapılan ispatıyla karşılaştırın. Makalenin ana teoremi de Finetti teoremini genişletir: değiştirilebilir bir dizi, bağımsız ve aynı dağılımlı dizilerin bir karışımıdır. Bunu bit dizileri için ifade edin. Pólya torbasıyla ya da tek bir hilesiz $B$ biti için $X_n = B$ ile, değiştirilebilir bir dizinin değiştirilebilir σ-cebirinin aşikâr olması gerekmediğini gösterin.
 :::
 
 ::: exercise exr:indep-longest-run-compute {level=2 compute=true}
-$n = 10^3, 10^4, \ldots, 10^7$ için $L_n$ değerini ve $L_n - \log_2 n$ farkını, $2, \ldots, 11$ tohumlarının on tanesinde hesaplamak için `examples/P3/zeroone` içindeki `LongestRunPrefixes` fonksiyonunu kullanın. Test dosyasındaki `newRNG` tohumlarını kullanın. $n = 10^3, 10^4, 10^5$ için `MeanLongestRun` ile $\mathbb{E}[L_n]$ beklenen değerini kesin olarak hesaplayın ve $\log_2 n - \frac23$ ile karşılaştırın. $L_n - \log_2 n$ değerinin tohumlar arasındaki yayılımı ne kadardır ve $n$ ile büyür mü? Bu, $L_n / \log_2 n \to 1$ yakınsamasının hızı hakkında ne söyler?
+$n = 10^3, 10^4, \ldots, 10^7$ için $L_n$ değerini ve $L_n - \log_2 n$ farkını, $2, \ldots, 11$ olan on tohumda hesaplamak için `examples/P3/zeroone` içindeki `LongestRunPrefixes` fonksiyonunu kullanın. Test dosyasındaki `newRNG` tohumlarını kullanın. $n = 10^3, 10^4, 10^5$ için `MeanLongestRun` ile $\mathbb{E}[L_n]$ beklenen değerini kesin olarak hesaplayın ve $\log_2 n - \frac23$ ile karşılaştırın. $L_n - \log_2 n$ değerinin tohumlar arasındaki yayılımı ne kadardır ve $n$ ile büyür mü? Bu, $L_n / \log_2 n \to 1$ yakınsamasının hızı hakkında ne söyler?
 :::
 
 ::: exercise exr:indep-lean {level=2 lean=true}
-Mathlib'de `iIndep m μ`, `m n` σ-cebirlerinin `μ` altında bağımsız olduğunu söyler ve `limsup m atTop` onların kuyruk σ-cebiridir. `iIndepSet s μ`, `s n` olaylarının bağımsız olduğunu söyler. Kolmogorov 0-1 yasasını, kuyruk σ-cebirinin kendisinden bağımsız olduğu bilgisinden ispatlayın. Sonra bağımsız olaylardan sonsuz çoğunun gerçekleşmesi olayı için 0-1 yasasını ispatlayın.
+Mathlib'de `iIndep m μ`, `m n` σ-cebirlerinin `μ` altında bağımsız olduğunu söyler ve `limsup m atTop` onların kuyruk σ-cebiridir. `iIndepSet s μ`, `s n` olaylarının bağımsız olduğunu söyler. Kolmogorov 0-1 yasasını, kuyruk σ-cebirinin kendisinden bağımsız olduğu bilgisinden ispatlayın. Sonra bağımsız olaylardan sonsuz çoklukta olayın gerçekleşmesi olayı için 0-1 yasasını ispatlayın.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter

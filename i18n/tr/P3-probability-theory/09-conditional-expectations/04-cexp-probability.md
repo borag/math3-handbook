@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir olay, $0$ ve $1$ değerlerini alan bir değişkendir. Bu yüzden olaylara göre koşullama, değişkenlere göre koşullamanın özel bir durumudur. Yeni nokta, bütün olaylar hakkında aynı anda sorulan bir sorudur: sabit bir $\omega$ için $A \mapsto \mathbb{P}(A \mid \mathcal{G})(\omega)$ bir olasılık mıdır?
+Bir olay, $0$ ve $1$ değerlerini alan bir değişkendir. Bu yüzden olayların koşullu olasılığı, değişkenlerin koşullu beklenen değerinin özel bir durumudur. Yeni nokta, bütün olaylar hakkında aynı anda sorulan bir sorudur: sabit bir $\omega$ için $A \mapsto \mathbb{P}(A \mid \mathcal{G})(\omega)$ bir olasılık mıdır?
 
 ::: definition def:cexp-conditional-probability (Bir σ-cebire göre koşullu olasılık)
 $A \in \mathcal{F}$ ve bir $\mathcal{G}$ σ-cebiri için $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$ değişkenine **bir σ-cebire göre koşullu olasılık** (conditional probability given a σ-algebra) denir. Bir $Z$ rastgele elemanı için $\mathbb{P}(A \mid Z) = \mathbb{P}(A \mid \sigma(Z))$ yazarız.
@@ -29,7 +29,7 @@ Yukarıdaki her ifade sıfır ölçülü bir kümenin dışında geçerlidir ve 
 $\Omega = [0, 1)$ olsun; Borel kümeleri ve düzgün olasılık alınsın, $\mathcal{G} = \mathcal{F}$ olsun. O zaman her $A$ için $\mathbf{1}_A$, $\mathbb{P}(A \mid \mathcal{G})$'nin bir sürümüdür. Hemen hemen kesin olarak $\mathbf{1}_A$'ya eşit olan her değişken başka bir sürümdür. Her tek noktalı $A = \{x\}$ kümesi için $0$ sürümünü, her diğer $A$ için $\mathbf{1}_A$ sürümünü seçin. $\omega$'yı sabitleyin ve $\{\omega\}$ ile $(\omega, 1)$ ayrık kümelerine bakın. Birleşimleri olan $[\omega, 1)$ kümesinin $\omega$'daki sürümü $1$'dir, iki parçanın $\omega$'daki sürümleri ise $0$ ve $0$'dır. Demek ki hiçbir $\omega$ için $A \mapsto \mathbb{P}(A \mid \mathcal{G})(\omega)$ toplamsal değildir.
 :::
 
-Örnekteki her sürüm doğrudur, yalnızca ortak seçim kötüdür. İyi bir ortak seçim, bütün $A$ için $\mathbb{P}(A \mid \mathcal{G})(\omega) = \mathbf{1}_A(\omega)$ seçimidir ve bu, $\omega$'daki nokta kütlesidir. @sec:cexp-regular kısmı, gerçek rastgele değişkenler için iyi bir ortak seçimin her zaman var olduğunu gösterir. Büyük uzaylarda hiçbirinin var olmadığı σ-cebirler vardır, ama bunlar bu kitapta ortaya çıkmaz.
+Örnekteki her sürüm doğrudur, yalnızca ortak seçim kötüdür. İyi bir ortak seçim, bütün $A$ için $\mathbb{P}(A \mid \mathcal{G})(\omega) = \mathbf{1}_A(\omega)$ seçimidir ve bu, $\omega$'daki nokta kütlesidir. @sec:cexp-regular kısmı, gerçek rastgele değişkenler için iyi bir ortak seçimin her zaman var olduğunu gösterir. Büyük uzaylarda, böyle bir seçimin hiç bulunmadığı σ-cebirler vardır, ama bunlar bu kitapta ortaya çıkmaz.
 
 ## Olasılığı sıfır olan bir olaya göre koşullama
 

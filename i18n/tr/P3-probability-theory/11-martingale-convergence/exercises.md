@@ -19,7 +19,7 @@ $1, -1, 3, 0, 2, -2, 1, 4$ dizisinin $[0, 2]$ ve $[-1, 3]$ aralıklarını kaç 
 :::
 
 ::: exercise exr:mconv-bounded {level=1}
-1. $(X_n)$, her $n$ için $\lvert X_n \rvert \le K$ olan bir martingal olsun. hemen hemen kesin olarak ve $L^1$ içinde $X_n \to X_\infty$ olduğunu ve $X_n = \mathbb{E}[X_\infty \mid \mathcal{F}_n]$ olduğunu gösterin.
+1. $(X_n)$, her $n$ için $\lvert X_n \rvert \le K$ olan bir martingal olsun. Hemen hemen kesin olarak ve $L^1$ içinde $X_n \to X_\infty$ olduğunu ve $X_n = \mathbb{E}[X_\infty \mid \mathcal{F}_n]$ olduğunu gösterin.
 2. $(X_n)$, değerleri tam sayı olan ve $\sup_n \mathbb{E}\lvert X_n \rvert < \infty$ koşulunu sağlayan bir martingal olsun. Hemen hemen kesin olarak her yolun belli bir zamandan sonra sabit olduğunu gösterin.
 :::
 
@@ -58,7 +58,7 @@ $U$, $[0, 1)$ üzerinde düzgün dağılımlı olsun ve $\mathcal{D}_n$, @sec:mc
 $(X_n)$, $\sup_n \mathbb{E}[X_n^2] < \infty$ olan bir martingal olsun.
 
 1. @eq:mconv-orthogonal eşitliğini kullanarak $m, n \to \infty$ iken $\mathbb{E}[(X_n - X_m)^2] \to 0$ olduğunu gösterin.
-2. $\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun. $\sum_k \varepsilon_k / k$ serisinin hemen hemen kesin yakınsadığını gösterin ve toplamının ortalamasını ile varyansını bulun.
+2. $\varepsilon_1, \varepsilon_2, \ldots$ bağımsız hilesiz işaretler olsun. $\sum_k \varepsilon_k / k$ serisinin hemen hemen kesin yakınsadığını gösterin ve toplamının ortalamasını ve varyansını bulun.
 :::
 
 ::: exercise exr:mconv-polya-general {level=3}
@@ -82,7 +82,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, $\mathbb{P}(X_1 = 1
 :::
 
 ::: exercise exr:mconv-doob1953 {level=4 source=doob1953}
-Doob'un 1953 tarihli kitabı, yakınsaklık teoremlerini bütün tam sayılarla indekslenen martingaller için ifade eder.
+Doob'un 1953 tarihli kitabı, yakınsaklık teoremlerini bütün tam sayılarla indislenen martingaller için ifade eder.
 
 1. $n \to \infty$ iken yakınsaklık için koşulunu bulun ve @thm:mconv-doob ile karşılaştırın.
 2. $n \to -\infty$ iken neyi ispatladığını bulun ve @thm:mconv-backward ile eşleştirin.
@@ -100,7 +100,7 @@ Kakutani'nin 1948 tarihli makalesi, iki dağılımın $\rho(\mu, \nu) = \int \sq
 ::: exercise exr:mconv-ks-compute {level=2 compute=true}
 `examples/P3/mconv` içindeki `PolyaLimits` ve `KSBeta` fonksiyonlarını kullanın.
 
-1. $(1, 1)$ ile başlayan $10^5$ torbada $M_{1000}$ değerinin dağılımı ile düzgün dağılım arasındaki Kolmogorov uzaklığını $1$ ile $5$ arasındaki tohumlar için bulun.
+1. $(1, 1)$ ile başlayan $10^5$ torbada $M_{1000}$ değerinin dağılımı ile düzgün dağılım arasındaki Kolmogorov uzaklığını $1$'den $5$'e kadar olan tohumlar için bulun.
 2. $(1, 2)$ ile başlayan torba için $\beta_{1,2}$ dağılımına olan uzaklığı düzgün dağılıma olan uzaklıkla karşılaştırın. İkincisini kesin olarak bulun.
 3. Torba $1000$ yerine $10$ çekilişten sonra durduğunda $\beta_{1,1}$ dağılımına olan uzaklık nasıl değişir?
 :::

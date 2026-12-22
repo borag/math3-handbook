@@ -57,7 +57,7 @@ $\Omega$ üzerinde: $e^{X/2} = (1 - \omega)^{-1/2}$ ve $\int_0^1 (1 - \omega)^{-
 :::
 
 ::: solution exr:pexp-markov-poisson
-Markov: $\mathbb{P}(X \ge 6) \le \frac{2}{6} = \frac13$. Chebyshev: $\mathbb{P}(X \ge 6) \le \mathbb{P}(|X - 2| \ge 4) \le \frac{2}{16} = 0.125$. Chernoff: $\mathbb{E}[e^{\theta X}] = e^{2(e^\theta - 1)}$ ve $-6\theta + 2(e^\theta - 1)$ ifadesi $e^\theta = 3$ iken en küçüktür, bu da $e^{4} / 3^6 \approx 0.0749$ verir. kesin değer $1 - e^{-2} \sum_{k=0}^{5} 2^k / k! \approx 0.0166$'dır. Her sınır bir öncekinden daha fazla bilgi kullanır ve her biri daha iyidir.
+Markov: $\mathbb{P}(X \ge 6) \le \frac{2}{6} = \frac13$. Chebyshev: $\mathbb{P}(X \ge 6) \le \mathbb{P}(|X - 2| \ge 4) \le \frac{2}{16} = 0.125$. Chernoff: $\mathbb{E}[e^{\theta X}] = e^{2(e^\theta - 1)}$ ve $-6\theta + 2(e^\theta - 1)$ ifadesi $e^\theta = 3$ iken en küçüktür, bu da $e^{4} / 3^6 \approx 0.0749$ verir. Kesin değer $1 - e^{-2} \sum_{k=0}^{5} 2^k / k! \approx 0.0166$'dır. Her sınır bir öncekinden daha fazla bilgi kullanır ve her biri daha iyidir.
 :::
 
 ::: solution exr:pexp-geometric-tail
@@ -117,7 +117,7 @@ $g = \mathbf{1}_B$ için: varsayım gereğince $\mathbb{E}[\mathbf{1}_B(X)] = \m
 ::: solution exr:pexp-metric-probability
 1. Sabit $X = 1$ için: $d(2X, 0) = \min(2, 1) = 1$ ama $2 \, d(X, 0) = 2$.
 2. $m \ge n_k$ için $d(X_m, X_{n_k}) < 4^{-k}$ olacak şekilde $n_k$ seçin. @prop:pexp-metric-probability ispatındaki sol eşitsizlikle ve $\varepsilon = 2^{-k}$ için $\mathbb{P}(|X_{n_{k+1}} - X_{n_k}| > 2^{-k}) < 2^{-k}$ olur. Borel ve Cantelli lemmasına göre hemen hemen kesin olarak yeterince büyük her $k$ için $|X_{n_{k+1}} - X_{n_k}| \le 2^{-k}$ olur, bu yüzden $\sum_k |X_{n_{k+1}} - X_{n_k}| < \infty$ ve $X_{n_k}$ hemen hemen kesin olarak bir $X$ limitine yakınsar. O zaman baskın yakınsaklıkla $d(X_{n_k}, X) \to 0$ olur ve $d(X_m, X) \le d(X_m, X_{n_k}) + d(X_{n_k}, X)$ büyük $m$ için küçüktür.
-3. $\rho$'nun var olduğunu varsayın. Daktilo dizisi $X_n$ olasılıkta $0$'a yakınsar, bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince her alt dizinin, hemen hemen kesin olarak, yani $\rho$ anlamında $0$'a yakınsayan bir alt dizisi vardır. Bir metrik uzayda bu, $\rho(X_n, 0) \to 0$ demektir. Aksi hâlde bir alt dizi $0$'dan $\eta > 0$ uzaklığında kalır ve hiçbir alt dizisi $0$'a yakınsayamaz. O zaman daktilo dizisi hemen hemen kesin yakınsardı, ama yakınsamaz.
+3. $\rho$'nun var olduğunu varsayın. Daktilo dizisi $X_n$ olasılıkta $0$'a yakınsar, bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince her alt dizinin, hemen hemen kesin olarak, yani $\rho$ anlamında $0$'a yakınsayan bir alt dizisi vardır. Bir metrik uzayda bu, $\rho(X_n, 0) \to 0$ demektir. Aksi hâlde bir alt dizi $0$'dan hep $\ge \eta > 0$ uzaklıkta kalır ve hiçbir alt dizisi $0$'a yakınsayamaz. O zaman daktilo dizisi hemen hemen kesin yakınsardı, ama yakınsamaz.
 :::
 
 ::: solution exr:pexp-escape-ui
@@ -141,7 +141,7 @@ $200\,000$ çekilişle program @ex:pexp-ui-three-families örneğindeki değerle
 :::
 
 ::: solution exr:pexp-lean
-İlk örnek `MeasureTheory.integral_map` teoremidir. Görüntü ölçüsü için $X$'in hemen hemen hemen her yerde ölçülebilir ve $g$'nin hemen hemen hemen her yerde güçlü ölçülebilir olmasını ister. İkinci örnek `MeasureTheory.mul_meas_ge_le_integral_of_nonneg` teoremidir, yani Bochner integrali için Markov eşitsizliği.
+İlk örnek `MeasureTheory.integral_map` teoremidir. $X$'in hemen hemen her yerde ölçülebilir, $g$'nin ise görüntü ölçüsüne göre hemen hemen her yerde güçlü ölçülebilir olmasını ister. İkinci örnek `MeasureTheory.mul_meas_ge_le_integral_of_nonneg` teoremidir, yani Bochner integrali için Markov eşitsizliği.
 
 ```lean
 open MeasureTheory

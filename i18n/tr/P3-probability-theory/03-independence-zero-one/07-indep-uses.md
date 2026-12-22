@@ -11,7 +11,7 @@ Bu kısım 0-1 yasalarının üç kullanımını gösterir: rastgele bir seri, p
 ## Rastgele bir seri
 
 ::: example ex:indep-sign-series (Rastgele işaretli harmonik seri)
-$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun, yani her biri $\frac12$ olasılıkla $\pm 1$ olsun ve $\sum_n \varepsilon_n / n^a$ serisini ele alalım. $11$ ile $14$ arasındaki tohumlarla üretilen dört işaret dizisi için program, $N = 10^2, 10^3, 10^4, 10^5, 10^6$ değerlerinde kısmi toplamları yazdırır.
+$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız hilesiz işaretler olsun, yani her biri $\frac12$ olasılıkla $\pm 1$ olsun ve $\sum_n \varepsilon_n / n^a$ serisini ele alalım. $11$ ile $14$ arasındaki tohumlarla üretilen dört işaret dizisi için program, $N = 10^2, 10^3, 10^4, 10^5, 10^6$ değerlerinde kısmi toplamları yazdırır.
 
 | tohum | $a = 1$ | $a = \frac12$ |
 | --- | --- | --- |
@@ -23,11 +23,11 @@ $\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun, yani h
 $a = 1$ için her kısmi toplam dizisi, her tohumda farklı bir değerde oturuyor gibi görünür. $a = \frac12$ için kısmi toplamlar yaklaşık $1$ ya da daha fazla oynamaya devam eder.
 :::
 
-$\{\sum_n \varepsilon_n / n^a \text{ yakınsar}\}$ olayı işaretlerin bir kuyruk olayıdır, bu yüzden olasılığı @thm:indep-kolmogorov-01 gereğince $0$ ya da $1$'dir. Tablo, $a = 1$ için $1$'i, $a = \frac12$ için $0$'ı düşündürür. Bölüm 4 bunu ispatlar: ortalanmış bağımsız terimler için $\sum_n \operatorname{Var}(X_n) < \infty$ ise seri hemen hemen kesin yakınsar. Dolayısıyla $\sum_n \varepsilon_n / n^a$ serisi $a > \frac12$ için hemen hemen kesin yakınsar. $a \le \frac12$ için Bölüm 4'teki üç seri teoremi gereğince hemen hemen kesin ıraksar. Toplamın dağılımı Bölüm 4'ün konusudur.
+$\{\sum_n \varepsilon_n / n^a \text{ yakınsar}\}$ olayı işaretlerin bir kuyruk olayıdır, bu yüzden olasılığı @thm:indep-kolmogorov-01 gereğince $0$ ya da $1$'dir. Tablo, $a = 1$ için $1$'i, $a = \frac12$ için $0$'ı düşündürür. Bölüm 4 bunu ispatlar: merkezlenmiş bağımsız terimler için $\sum_n \operatorname{Var}(X_n) < \infty$ ise seri hemen hemen kesin yakınsar. Dolayısıyla $\sum_n \varepsilon_n / n^a$ serisi $a > \frac12$ için hemen hemen kesin yakınsar. $a \le \frac12$ için Bölüm 4'teki üç seri teoremi gereğince hemen hemen kesin ıraksar. Toplamın dağılımı Bölüm 4'ün konusudur.
 
 ## Perkolasyon
 
-$\mathbb{Z}^2$ kare kafesi üzerindeki ayrıt perkolasyonunda, komşu iki nokta arasındaki her ayrıt $p$ olasılıkla açık, aksi hâlde kapalıdır ve bu durumlar bağımsızdır. Açık bir küme, açık ayrıtlarla birbirine bağlı noktalar kümesidir.
+$\mathbb{Z}^2$ kare kafesi üzerindeki ayrıt perkolasyonunda, komşu iki nokta arasındaki her ayrıt $p$ olasılıkla açık, aksi hâlde kapalıdır ve bu durumlar bağımsızdır. Açık bir öbek, açık ayrıtlarla birbirine bağlı noktalar kümesidir.
 
 ::: example ex:indep-percolation (Bir kutuyu geçmek)
 Program, $L \times L$ noktalık bir ızgaranın her ayrıtını $p$ olasılıkla açar ve açık bir yolun sol kenarı sağ kenara bağlayıp bağlamadığını sorar. Noktalar üzerinde bir ayrık küme yapısı (birleştir-bul) kullanır. Tohum $8$ ve her $(p, L)$ ikilisi için $400$ örnekle şu geçiş oranlarını bulur:
@@ -66,21 +66,21 @@ return find(parent, n) == find(parent, n+1)
 @fig:indep-percolation içindeki resim, $p$'nin üç değerinin her biri için bir örnek gösterir.
 
 ::: figure fig:indep-percolation {fig=p3-indep-percolation width=1.0 panels=3}
-$60 \times 60$ ızgara üzerinde $p = 0.4$, $p = 0.5$ ve $p = 0.6$ için ayrıt perkolasyonu, her biri tohum $7$ ile. Açık ayrıtlar çizilmiştir ve en büyük açık kümenin ayrıtları vurgu renginde gösterilmiştir. $p = 0.4$ için kümeler küçüktür. $p = 0.6$ için tek bir küme kutuyu geçer ve noktaların çoğunu içerir.
+$60 \times 60$ ızgara üzerinde $p = 0.4$, $p = 0.5$ ve $p = 0.6$ için ayrıt perkolasyonu, her biri tohum $7$ ile. Açık ayrıtlar çizilmiştir ve en büyük açık öbeğin ayrıtları vurgu renginde gösterilmiştir. $p = 0.4$ için öbekler küçüktür. $p = 0.6$ için tek bir öbek kutuyu geçer ve noktaların çoğunu içerir.
 :::
 
-$\mathbb{Z}^2$'nin ayrıtları $e_1, e_2, \ldots$ dizisi olarak sıralanabilir ve durumları bağımsız bitlerdir. “Sonsuz bir açık küme vardır” olayı, sonlu sayıda ayrıt değiştiğinde değişmez. Gerçekten de sonlu sayıda ayrıtı kapatmak sonsuz bir kümeyi sonlu sayıda parçaya böler ve bunlardan biri sonsuzdur. Sonlu sayıda ayrıtı açmak ise sonlu sayıda kümeyi birleştirir. Demek ki olay bitlerin bir kuyruk olayıdır ve olasılığı $0$ ya da $1$'dir. Sabit bir noktanın sonsuz bir kümede bulunma olasılığı $\theta(p)$, kesin olarak $0$ ile $1$ arasında olabilir, çünkü bu olay noktanın yakınındaki ayrıtlara bağlıdır.
+$\mathbb{Z}^2$'nin ayrıtları $e_1, e_2, \ldots$ dizisi olarak sıralanabilir ve durumları bağımsız bitlerdir. “Sonsuz bir açık öbek vardır” olayı, sonlu sayıda ayrıt değiştiğinde değişmez. Gerçekten de sonlu sayıda ayrıtı kapatmak sonsuz bir öbeği sonlu sayıda parçaya böler ve bunlardan biri sonsuzdur. Sonlu sayıda ayrıtı açmak ise sonlu sayıda öbeği birleştirir. Demek ki olay bitlerin bir kuyruk olayıdır ve olasılığı $0$ ya da $1$'dir. Sabit bir noktanın sonsuz bir öbekte bulunma olasılığı $\theta(p)$, $0$'dan büyük ve $1$'den küçük olabilir, çünkü bu olay noktanın yakınındaki ayrıtlara bağlıdır.
 
-Sonsuz bir kümenin olasılığı $p$'nin azalmayan bir fonksiyonudur, bu yüzden altında olasılığın $0$, üstünde $1$ olduğu bir kritik değer $p_c$ vardır. Theodore Harris 1960'ta $p = \frac12$ için sonsuz küme olmadığını gösterdi, dolayısıyla $p_c \ge \frac12$ [@harris1960]. Harry Kesten 1980'de $\mathbb{Z}^2$ üzerindeki ayrıtlar için $p_c = \frac12$ olduğunu ispatladı [@kesten1980]. @ex:indep-percolation örneğindeki gibi sabit bir kutunun geçilmesi bir kuyruk olayı değildir ve olasılığı kesin olarak $0$ ile $1$ arasındadır.
+Sonsuz bir öbeğin var olma olasılığı $p$'nin azalmayan bir fonksiyonudur, bu yüzden altında olasılığın $0$, üstünde $1$ olduğu bir kritik değer $p_c$ vardır. Theodore Harris 1960'ta $p = \frac12$ için sonsuz öbek olmadığını gösterdi, dolayısıyla $p_c \ge \frac12$ [@harris1960]. Harry Kesten 1980'de $\mathbb{Z}^2$ üzerindeki ayrıtlar için $p_c = \frac12$ olduğunu ispatladı [@kesten1980]. @ex:indep-percolation örneğindeki gibi sabit bir kutunun geçilmesi bir kuyruk olayı değildir ve olasılığı $0$'dan büyük ve $1$'den küçüktür.
 
 ## Normal sayılar
 
-$U$, $[0, 1)$ üzerinde düzgün olsun ve ikili basamakları $D_1, D_2, \ldots$ olsun. Bunlar @prop:pspace-three-models gereğince bağımsız adil bitlerdir. $U$ sayısına, her $k$ için $k$ basamaklı her blok $U$'nun basamaklarında $2^{-k}$ sıklığıyla göründüğünde $2$ tabanında normal denir. $U$'nun $2$ tabanında normal olması olayı basamakların bir kuyruk olayıdır. Sonlu sayıda basamağı değiştirmek her blok sayısını sınırlı bir miktarda değiştirir ve bu sıklıkları değiştirmez. Dolayısıyla normallik olasılığı $0$ ya da $1$'dir.
+$U$, $[0, 1)$ üzerinde düzgün olsun ve ikili basamakları $D_1, D_2, \ldots$ olsun. Bunlar @prop:pspace-three-models gereğince bağımsız hilesiz bitlerdir. $U$ sayısına, her $k$ için $k$ basamaklı her blok $U$'nun basamaklarında $2^{-k}$ sıklığıyla göründüğünde $2$ tabanında normal denir. $U$'nun $2$ tabanında normal olması olayı basamakların bir kuyruk olayıdır. Sonlu sayıda basamağı değiştirmek her blok sayısını sınırlı bir miktarda değiştirir ve bu sıklıkları değiştirmez. Dolayısıyla normallik olasılığı $0$ ya da $1$'dir.
 
 0-1 yasası hangisi olduğunu belirlemez. Güçlü yasa belirler: Borel 1909'da hemen hemen her sayının normal olduğunu gösterdi [@borel1909]. Argüman P1'deki @cor:lln-frequency sonucunda ve @exr:lln-borel-normal alıştırmasındadır. Yani olasılık $1$'dir, yine de $\sqrt 2$ ya da $\pi$ sayısının $2$ tabanında normal olup olmadığını kimse bilmiyor.
 
 ::: check chk:indep-uses
-1. $\{\sum_n \varepsilon_n / n \le 1\}$ olayı işaretlerin bir kuyruk olayı mıdır? Olasılığı neden kesin olarak $0$ ile $1$ arasındadır?
-2. “$0$ noktası sonsuz bir açık kümededir” olayı neden ayrıtların bir kuyruk olayı değildir?
+1. $\{\sum_n \varepsilon_n / n \le 1\}$ olayı işaretlerin bir kuyruk olayı mıdır? Olasılığı neden $0$'dan büyük ve $1$'den küçüktür?
+2. “$0$ noktası sonsuz bir açık öbektedir” olayı neden ayrıtların bir kuyruk olayı değildir?
 3. “$U$, $2$ tabanında normaldir” olayını hangi σ-cebir bir kuyruk olayı yapar: basamakların kuyruk σ-cebiri mi, yoksa tek bir rastgele değişken olarak $U$'nun kuyruk σ-cebiri mi?
 :::

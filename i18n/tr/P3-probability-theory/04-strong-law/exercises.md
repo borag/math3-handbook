@@ -7,14 +7,14 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:slaw-two-variances {level=1}
-$\varepsilon_k$ adil işaretler olsun. $S_n = \sum_{k \le n} \varepsilon_k / k$ ve $T_n = \sum_{k \le n} \varepsilon_k / \sqrt{k}$ olsun.
+$\varepsilon_k$ hilesiz işaretler olsun. $S_n = \sum_{k \le n} \varepsilon_k / k$ ve $T_n = \sum_{k \le n} \varepsilon_k / \sqrt{k}$ olsun.
 
 1. $\operatorname{Var}(S_n)$ ve $\operatorname{Var}(T_n)$ değerlerini ve bunların $n = 100$ için değerlerini hesaplayın.
 2. $n \to \infty$ iken iki varyansın limitleri nedir? Cevabı @fig:slaw-opening içindeki iki panelle ilişkilendirin.
 :::
 
 ::: exercise exr:slaw-maximal-five {level=1}
-$n = 5$ adil işaret ve onların $S_1, \ldots, S_5$ kısmi toplamlarını alın.
+$n = 5$ hilesiz işaret ve onların $S_1, \ldots, S_5$ kısmi toplamlarını alın.
 
 1. Yolları adım adım izleyerek $\mathbb{P}(\max_{k \le 5} |S_k| \ge 2)$ ve $\mathbb{P}(\max_{k \le 5} |S_k| \ge 3)$ değerlerini tam olarak bulun.
 2. Bunları @thm:slaw-maximal ile verilen sınırla karşılaştırın. İkisinden hangisi için sınır işe yarar?
@@ -46,7 +46,7 @@ $a > 0$ ve $b > 0$ olsun. $X_n$ bağımsız olsun. $X_n$, $\frac12 (1 + n^{-b})$
 @prop:slaw-renewal içindeki $T_k$ ömürleri, ortalaması $1$ olan üstel dağılımlı olsun.
 
 1. $\mathbb{P}(N_t \ge n) = \mathbb{P}(T_1 + \cdots + T_n \le t)$ olduğunu ve $N_t$'nin dağılımının ortalaması $t$ olan Poisson dağılımı olduğunu gösterin.
-2. $\mathbb{E}[N_t / t]$ ve $\operatorname{Var}(N_t / t)$ değerlerini hesaplayın ve yayılımı, @ex:slaw-renewal-gamma örneğinde $t = 10^2, \ldots, 10^5$ için verilen $0.8000$, $0.9460$, $0.9812$ ve $0.9979$ oranlarıyla karşılaştırın.
+2. $\mathbb{E}[N_t / t]$ ve $\operatorname{Var}(N_t / t)$ değerlerini hesaplayın ve yayılımı, @ex:slaw-renewal-gamma örneğinde $t = 10^2, \ldots, 10^5$ için verilen $0.8000$, $0.9460$, $0.9812$ ve $0.9979$ hızlarıyla karşılaştırın.
 3. Ömürler bağımsız ve aynı dağılımlı, pozitif ve ortalamaları sonsuz olduğunda hemen hemen kesin olarak $N_t / t \to 0$ olduğunu gösterin.
 :::
 
@@ -61,14 +61,14 @@ $X_n$ bağımsız olsun. $X_n = n^2$ ve $X_n = -n^2$ değerlerinin her birinin o
 $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı standart Cauchy değişkenleri olsun. $M_n$, $X_1, \ldots, X_n$ değerlerinin bir ortancası olsun. Yani değerlerin en az yarısı $M_n$'den küçük ya da eşittir, en az yarısı da $M_n$'den büyük ya da eşittir.
 
 1. $\varepsilon > 0$ olsun. $\mathbf{1}\{X_k \le \varepsilon\}$ göstergeleri için güçlü yasayı kullanarak, hemen hemen kesin olarak, yeterince büyük her $n$ için $M_n \le \varepsilon$ olduğunu gösterin.
-2. Hemen hemen kesin olarak $M_n \to 0$ olduğunu sonuçlandırın. Cauchy dağılımının $0$ yakınındaki hangi özelliğini kullandınız?
+2. Hemen hemen kesin olarak $M_n \to 0$ olduğu sonucuna varın. Cauchy dağılımının $0$ yakınındaki hangi özelliğini kullandınız?
 :::
 
 ::: exercise exr:slaw-st-petersburg {level=2}
 St. Petersburg oyununda $X$, $k = 1, 2, \ldots$ için $2^k$ değerini $2^{-k}$ olasılıkla alır.
 
 1. $\mathbb{E}[\min(X, 2^m)] = m + 1$ olduğunu gösterin.
-2. @prop:slaw-infinite-mean ispatından, her $m$ için hemen hemen kesin olarak $\liminf_n S_n / n \ge m + 1$ olduğunu sonuçlandırın.
+2. @prop:slaw-infinite-mean ispatından, her $m$ için hemen hemen kesin olarak $\liminf_n S_n / n \ge m + 1$ olduğu sonucuna varın.
 3. Bir oyuncu her oyun için sabit bir $f$ ücreti öder. Ücret ne olursa olsun, oyuncunun net kazancının hemen hemen kesin olarak sonsuza ıraksadığını gösterin.
 :::
 
@@ -87,7 +87,7 @@ $X_1, X_2, \ldots$ bağımsız ve simetrik olsun. $S_n$'nin olasılıkta yakıns
 
 1. Her $\varepsilon > 0$ için, tüm $n > m$ değerlerinde $\mathbb{P}(|S_n - S_m| \ge \varepsilon) \le \varepsilon$ olacak şekilde bir $m$ bulunduğunu gösterin.
 2. $X_{m+1}, \ldots, X_n$ terimleri için @prop:slaw-levy-inequality sonucunu kullanarak $\mathbb{P}(\max_{m < k \le n} |S_k - S_m| \ge \varepsilon) \le 2 \varepsilon$ olduğunu gösterin.
-3. $S_n$'nin hemen hemen kesin yakınsadığını sonuçlandırın. Bu, simetri olmadan da geçerli olan Lévy teoremidir.
+3. $S_n$'nin hemen hemen kesin yakınsadığı sonucuna varın. Bu, simetri olmadan da geçerli olan Lévy teoremidir.
 :::
 
 ::: exercise exr:slaw-marcinkiewicz {level=3}
@@ -107,7 +107,7 @@ Kolmogorov'un 1928 tarihli “Über die Summen durch den Zufall bestimmter unabh
 :::
 
 ::: exercise exr:slaw-khinchin-1924 {level=4 source=khinchin1924}
-Khinchin'in 1924 tarihli “Über einen Satz der Wahrscheinlichkeitsrechnung” makalesi, Bernoulli denemeleri için yinelenmiş logaritma yasasını ispatlar. Makaleyi okuyun ve sonucunu adil işaretler için @prop:slaw-lil içindeki gibi ifade edin. Makalenin, $\theta > 1$ için $n_k = \lfloor \theta^k \rfloor$ zamanları boyunca binom kuyruklarını nasıl kullandığını izleyin ve adil işaretler için üst yarıyı ispatlayın: her $\varepsilon > 0$ için, hemen hemen kesin olarak, yeterince büyük her $n$ için $S_n \le (1 + \varepsilon) \sqrt{2 n \log \log n}$ olur. $n_k$ ile $n_{k+1}$ arasındaki zamanlar için @thm:slaw-maximal ya da @prop:slaw-levy-inequality sonucunu ve $\mathbb{P}(S_n \ge x) \le e^{-x^2 / (2n)}$ sınırını kullanın.
+Khinchin'in 1924 tarihli “Über einen Satz der Wahrscheinlichkeitsrechnung” makalesi, Bernoulli denemeleri için yinelenmiş logaritma yasasını ispatlar. Makaleyi okuyun ve sonucunu hilesiz işaretler için @prop:slaw-lil içindeki gibi ifade edin. Makalenin, $\theta > 1$ için $n_k = \lfloor \theta^k \rfloor$ zamanları boyunca binom kuyruklarını nasıl kullandığını izleyin ve hilesiz işaretler için üst yarıyı ispatlayın: her $\varepsilon > 0$ için, hemen hemen kesin olarak, yeterince büyük her $n$ için $S_n \le (1 + \varepsilon) \sqrt{2 n \log \log n}$ olur. $n_k$ ile $n_{k+1}$ arasındaki zamanlar için @thm:slaw-maximal ya da @prop:slaw-levy-inequality sonucunu ve $\mathbb{P}(S_n \ge x) \le e^{-x^2 / (2n)}$ sınırını kullanın.
 :::
 
 ::: exercise exr:slaw-table-compute {level=2 compute=true}
@@ -119,7 +119,7 @@ $X_n$ bağımsız olsun. $X_n = n$ olasılığı $q_n = 1/(2n^2)$ olsun. Aksi du
 :::
 
 ::: exercise exr:slaw-lean {level=2 lean=true}
-Mathlib'de `strong_law_ae`, ikişerli bağımsız, aynı dağılımlı ve integrallenebilir değişkenler için güçlü yasadır. İkinci momenti sonlu, bağımsız ve aynı dağılımlı bir dizinin $X_n^2$ kareleri için güçlü yasayı ispatlayın. Karelerin ikişerli bağımsızlığını elde etmek için `iIndepFun.comp` ve `iIndepFun.indepFun`, ortak dağılımlarını elde etmek için `IdentDistrib.comp` kullanın.
+Mathlib'de `strong_law_ae`, ikişerli bağımsız, aynı dağılımlı ve integrallenebilir değişkenler için güçlü yasadır. İkinci momenti sonlu, bağımsız ve aynı dağılımlı bir dizinin $X_n^2$ kareleri için güçlü yasayı ispatlayın. Karelerin ikişerli bağımsızlığını elde etmek için `iIndepFun.comp` ve `iIndepFun.indepFun`, aynı dağılımlı olduklarını elde etmek için `IdentDistrib.comp` kullanın.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter Topology Finset

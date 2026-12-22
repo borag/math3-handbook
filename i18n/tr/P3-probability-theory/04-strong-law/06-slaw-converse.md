@@ -29,12 +29,12 @@ $9$ tohumlu yolun davranışı bir rastlantı değil, kuraldır. Bölüm 6, kara
 ## Güçlü yasanın karşıtı
 
 ::: theorem thm:slaw-converse (Güçlü yasanın karşıtı)
-$X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve $\mathbb{E}[|X_1|] = \infty$ olsun. O zaman şudur:
+$X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve $\mathbb{E}[|X_1|] = \infty$ olsun. O zaman şu geçerlidir:
 $$ \limsup_{n \to \infty} \frac{|S_n|}{n} = \infty \quad \text{hemen hemen kesin olarak.} $$
 :::
 
 ::: proof
-$C > 0$ sabitleyin ve $Y = |X_1| / C$ alın, böylece $\mathbb{E}[Y] = \infty$ olur. @prop:fub-tail-formula gereğince şudur:
+$C > 0$ sabitleyin ve $Y = |X_1| / C$ alın, böylece $\mathbb{E}[Y] = \infty$ olur. @prop:fub-tail-formula gereğince şu geçerlidir:
 $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \ge 0} \mathbb{P}(Y > n) , $$
 çünkü $n \le t < n + 1$ için $\mathbb{P}(Y > t) \le \mathbb{P}(Y > n)$ olur. $A_n = \{|X_n| > C n\}$ olaylarında $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$ olduğundan ve yukarıdaki toplamın $n = 0$ terimi en çok $1$ olduğundan $\sum_{n \ge 1} \mathbb{P}(A_n) = \infty$ bulunur. Bu olaylar bağımsızdır, bu yüzden @thm:borel-cantelli-second gereğince, hemen hemen kesin olarak sonsuz sayıda tanesi gerçekleşir.
 
@@ -56,9 +56,9 @@ $X_1, X_2, \ldots$ bağımsız, aynı dağılımlı ve negatif olmayan olsun ve 
 :::
 
 ::: proof
-$M > 0$ sabitleyin. $\min(X_k, M)$ değişkenleri bağımsız, aynı dağılımlı ve sınırlıdır, bu yüzden @prop:slaw-iid-truncation gereğince şudur:
+$M > 0$ sabitleyin. $\min(X_k, M)$ değişkenleri bağımsız, aynı dağılımlı ve sınırlıdır, bu yüzden @prop:slaw-iid-truncation gereğince şu geçerlidir:
 $$ \liminf_{n \to \infty} \frac{S_n}{n} \ge \lim_{n \to \infty} \frac1n \sum_{k \le n} \min(X_k, M) = \mathbb{E}[\min(X_1, M)] \quad \text{hemen hemen kesin olarak.} $$
-$M = 1, 2, 3, \ldots$ büyüdükçe $\min(X_1, M)$ artarak $X_1$'e yakınsar, bu yüzden @thm:mct-monotone gereğince $\mathbb{E}[\min(X_1, M)] \to \infty$ olur. Sayılabilir sonlukta olayın kesişimini alın.
+$M = 1, 2, 3, \ldots$ büyüdükçe $\min(X_1, M)$ artarak $X_1$'e yakınsar, bu yüzden @thm:mct-monotone gereğince $\mathbb{E}[\min(X_1, M)] \to \infty$ olur. Sayılabilir çoklukta olayın kesişimini alın.
 :::
 
 ::: example ex:slaw-pareto-infinite (Ortalaması sonsuz bir Pareto dağılımı)
@@ -70,7 +70,7 @@ $x \ge 1$ için $\mathbb{P}(X > x) = x^{-0.8}$ olsun. O zaman $\mathbb{E}[X] = \
 | $18$ | $58.744$ | $36.377$ | $17.397$ | $66.976$ | $46.179$ | $392.754$ |
 | $19$ | $20.680$ | $11.569$ | $29.513$ | $47.366$ | $39.307$ | $125.254$ |
 
-Ortalamalar artar, ama düzenli artmaz: büyük bir değer gelmediği sürece ortalama düşer, geldiğinde sıçrar. Böyle $n$ değerin en büyüğü yaklaşık $n^{1/0.8} = n^{1.25}$ kadardır, bu yüzden ortalama $n^{0.25}$ gibi büyür. $n = 10^2$'den $n = 10^6$'ya $n^{0.25}$ çarpanı $10$ kat artar ve üç ortalama $35.5$, $10.8$ ve $10.8$ çarpanlarıyla artar.
+Ortalamalar artar, ama düzenli artmaz: büyük bir değer gelmediği sürece ortalama düşer, geldiğinde sıçrar. Böyle $n$ değerin en büyüğü yaklaşık $n^{1/0.8} = n^{1.25}$ kadardır, bu yüzden ortalama $n^{0.25}$ gibi büyür. $n = 10^2$'den $n = 10^6$'ya $n^{0.25}$ çarpanı $10$ katına çıkar ve üç ortalama sırasıyla $35.5$, $10.8$ ve $10.8$ katına çıkar.
 :::
 
 ::: check chk:slaw-converse

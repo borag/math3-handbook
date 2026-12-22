@@ -9,7 +9,7 @@ reviewed_by: ""
 @sec:slaw-random-series güçlü yasayı bir rastgele seriye indirgedi: $\sum_k (X_k - \mu)/k$ yakınsarsa ortalamalar $\mu$'ye yakınsar. Bu adım gerçek sayılar hakkında bir olgudur ve içinde rastgelelik yoktur. Önce onu işaretli harmonik serinin tek bir yolunda görelim.
 
 ::: example ex:slaw-kronecker-signs (Bir seriden bir ortalamaya)
-$\varepsilon_k$ adil işaretler olsun, $u_n = \sum_{k \le n} \varepsilon_k / k$ ve $u_0 = 0$ olsun. Her işaret $\varepsilon_k = k (u_k - u_{k-1})$ biçimindedir, bu yüzden kısmi toplama şunu verir:
+$\varepsilon_k$ hilesiz işaretler olsun, $u_n = \sum_{k \le n} \varepsilon_k / k$ ve $u_0 = 0$ olsun. Her işaret $\varepsilon_k = k (u_k - u_{k-1})$ biçimindedir, bu yüzden kısmi toplama şunu verir:
 $$ \varepsilon_1 + \cdots + \varepsilon_n = \sum_{k \le n} k (u_k - u_{k-1}) = n u_n - \sum_{k=0}^{n-1} u_k . $$
 $n$'ye bölün:
 $$ \frac{\varepsilon_1 + \cdots + \varepsilon_n}{n} = u_n - \frac1n \sum_{k=0}^{n-1} u_k . $$
@@ -17,7 +17,7 @@ Seri, @thm:slaw-variance-series gereğince hemen hemen kesin yakınsar. Böyle b
 :::
 
 ::: figure fig:slaw-kronecker {fig=p3-slaw-kronecker width=1.0 panels=2}
-Adil işaretlerin tek bir yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $u_n = \sum_{k \le n} \varepsilon_k / k$ kısmi toplamları (düz çizgi) ve bunların $\frac1n \sum_{k < n} u_k$ birikimli ortalaması (kesikli çizgi): ikisi de aynı değere yerleşir. (b) Ortalamanın $u_0, \ldots, u_{n-1}$ değerlerine verdiği $1/n$ ağırlıkları, $n = 10$ ve $n = 40$ için: sabit tutulan her $u_k$ değeri, $0$'a yakınsayan bir ağırlık alır.
+Hilesiz işaretlerin tek bir yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $u_n = \sum_{k \le n} \varepsilon_k / k$ kısmi toplamları (düz çizgi) ve bunların $\frac1n \sum_{k < n} u_k$ birikimli ortalaması (kesikli çizgi): ikisi de aynı değere yerleşir. (b) Ortalamanın $u_0, \ldots, u_{n-1}$ değerlerine verdiği $1/n$ ağırlıkları, $n = 10$ ve $n = 40$ için: sabit tutulan her $u_k$ değeri, $0$'a yakınsayan bir ağırlık alır.
 :::
 
 ## Kronecker lemması
@@ -30,9 +30,9 @@ $$ \frac{1}{b_n} \sum_{k \le n} x_k \to 0 . $$
 ::: proof
 $u_n = \sum_{k \le n} x_k / b_k$ olsun, $u_0 = 0$ ve $b_0 = 0$ alın ve $u = \lim_n u_n$ olsun. O zaman $x_k = b_k (u_k - u_{k-1})$ olur ve kısmi toplama şunu verir:
 $$ \sum_{k \le n} x_k = b_n u_n - \sum_{k \le n} (b_k - b_{k-1}) u_{k-1} . $$
-$k \le n$ için $w_k = (b_k - b_{k-1}) / b_n$ olsun. Bu ağırlıklar en az $0$'dır ve toplamları $1$'dir. Bu yüzden şudur:
+$k \le n$ için $w_k = (b_k - b_{k-1}) / b_n$ olsun. Bu ağırlıklar en az $0$'dır ve toplamları $1$'dir. Bu yüzden şu geçerlidir:
 $$ \frac{1}{b_n} \sum_{k \le n} x_k = u_n - \sum_{k \le n} w_k u_{k-1} = (u_n - u) - \sum_{k \le n} w_k (u_{k-1} - u) . $$
-İlk terim $0$'a yakınsar. İkinci terim için $\varepsilon > 0$ sabitleyin ve $k > K$ için $|u_{k-1} - u| < \varepsilon$ olacak biçimde bir $K$ seçin. $B = \max_k |u_k - u|$ olsun. $(u_k)$ yakınsak olduğu için $B$ sonludur. O zaman şudur:
+İlk terim $0$'a yakınsar. İkinci terim için $\varepsilon > 0$ sabitleyin ve $k > K$ için $|u_{k-1} - u| < \varepsilon$ olacak biçimde bir $K$ seçin. $B = \max_k |u_k - u|$ olsun. $(u_k)$ yakınsak olduğu için $B$ sonludur. O zaman şu geçerlidir:
 $$ \Big| \sum_{k \le n} w_k (u_{k-1} - u) \Big| \le \frac{b_K}{b_n} B + \varepsilon , $$
 ve $b_n \to \infty$ olduğundan sağ taraf yeterince büyük $n$ için $2\varepsilon$'dan küçüktür.
 :::
@@ -51,10 +51,10 @@ O zaman hemen hemen kesin olarak $\frac1n \sum_{k \le n} (X_k - \mathbb{E}[X_k])
 $(X_k - \mathbb{E}[X_k])/k$ değişkenleri bağımsızdır, ortalamaları $0$'dır ve varyansları $\operatorname{Var}(X_k)/k^2$'dir. Bu varyansların toplamı sonludur, bu yüzden $\sum_k (X_k - \mathbb{E}[X_k])/k$ serisi @thm:slaw-variance-series gereğince hemen hemen kesin yakınsar. Bu olay üzerinde, $b_k = k$ ve $x_k = X_k - \mathbb{E}[X_k]$ ile @lem:slaw-kronecker istenen sonucu verir.
 :::
 
-Bu teoreme **Kolmogorov güçlü yasası** (Kolmogorov's strong law) denir. Ortak bir dağılım gerektirmez ve varyanslar büyüyebilir.
+Bu teoreme **Kolmogorov güçlü yasası** (Kolmogorov's strong law) denir. Değişkenlerin aynı dağılımlı olmasını gerektirmez ve varyanslar büyüyebilir.
 
 ::: example ex:slaw-growing-terms (Büyüyen terimler)
-$X_n = \varepsilon_n n^{0.4}$ olsun, işaretler adil olsun. $n^{0.8}$ varyansları büyür ama $\sum_n n^{0.8}/n^2 = \sum_n n^{-1.2} < \infty$ olur. Böylece hemen hemen kesin olarak $S_n / n \to 0$ olur. $X_n = \varepsilon_n n^{a}$ için koşul $a < \frac12$ olduğunda sağlanır. $a = \frac12$ için koşul sağlanmaz ve sonuç da bozulur: $\operatorname{Var}(S_n / n) = (n+1)/(2n) \to \frac12$ olur ve Bölüm 7, $S_n / n$ değişkeninin varyansı $\frac12$ olan bir normal dağılıma yakın olduğunu gösterir. Yine de koşul gerekli değildir: @exr:slaw-not-necessary alıştırmasında koşulun sağlanmadığı ama $S_n / n \to 0$ olduğu bir dizi vardır.
+$X_n = \varepsilon_n n^{0.4}$ olsun, işaretler hilesiz olsun. $n^{0.8}$ varyansları büyür ama $\sum_n n^{0.8}/n^2 = \sum_n n^{-1.2} < \infty$ olur. Böylece hemen hemen kesin olarak $S_n / n \to 0$ olur. $X_n = \varepsilon_n n^{a}$ için koşul $a < \frac12$ olduğunda sağlanır. $a = \frac12$ için koşul sağlanmaz ve sonuç da bozulur: $\operatorname{Var}(S_n / n) = (n+1)/(2n) \to \frac12$ olur ve Bölüm 7, $S_n / n$ değişkeninin varyansı $\frac12$ olan bir normal dağılıma yakın olduğunu gösterir. Yine de koşul gerekli değildir: @exr:slaw-not-necessary alıştırmasında koşulun sağlanmadığı ama $S_n / n \to 0$ olduğu bir dizi vardır.
 :::
 
 ::: example ex:slaw-varying-coins (Yanlılığı değişen madenî paralar)
@@ -65,7 +65,7 @@ Yanlılıkların limiti olmasa bile tura gelme sıklığı ortalama yanlılığ�
 
 ## Kesme yoluyla bağımsız ve aynı dağılımlı durum
 
-Sonlu ortalaması olup varyansı olmayan, bağımsız ve aynı dağılımlı bir dizi için @thm:slaw-kolmogorov doğrudan uygulanmaz. $n$'inci terimi $n$ düzeyinde kesmek bunu onarır. Sonuç, N6'nın güçlü yasasının (@thm:fub-strong-law) karşılıklı bağımsız değişkenler için ikinci bir ispatıdır.
+Sonlu ortalaması olup varyansı olmayan, bağımsız ve aynı dağılımlı bir dizi için @thm:slaw-kolmogorov doğrudan uygulanamaz. $n$'inci terimi $n$ düzeyinde kesmek bunu onarır. Sonuç, N6'nın güçlü yasasının (@thm:fub-strong-law) karşılıklı bağımsız değişkenler için ikinci bir ispatıdır.
 
 ::: proposition prop:slaw-iid-truncation (Kesme yoluyla güçlü yasa)
 $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, $\mathbb{E}[|X_1|] < \infty$ olsun ve ortalaması $\mu$ olsun. O zaman hemen hemen kesin olarak $S_n / n \to \mu$ olur.
@@ -74,11 +74,11 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, $\mathbb{E}[|X_1|] 
 ::: proof
 $Y_n = X_n \mathbf{1}\{|X_n| \le n\}$ olsun; bu, $n$ düzeyinde kesmedir (@def:slaw-truncation).
 
-Adım 1. N6'nın kuyruk formülüne (@prop:fub-tail-formula) göre şudur:
+Adım 1. N6'nın kuyruk formülüne (@prop:fub-tail-formula) göre şu geçerlidir:
 $$ \sum_{n \ge 1} \mathbb{P}(|X_n| > n) = \sum_{n \ge 1} \mathbb{P}(|X_1| > n) \le \int_0^\infty \mathbb{P}(|X_1| > t) \, dt = \mathbb{E}[|X_1|] < \infty . $$
 @thm:borel-cantelli-first gereğince, hemen hemen kesin olarak yeterince büyük her $n$ için $X_n = Y_n$ olur. Böylece hemen hemen kesin olarak $\frac1n \sum_{k \le n} (X_k - Y_k) \to 0$ olur.
 
-Adım 2. $y > 0$ için $\sum_{n \ge \max(y, 1)} 1/n^2 \le 2 / \max(y, 1)$ olur. Gerçekten, $m \ge 1$ için $\sum_{n \ge m} 1/n^2 \le 1/m^2 + 1/m \le 2/m$ olur ve $m \ge \max(y, 1)$ koşulunu sağlayan en küçük $m$ doğal sayısı $2/m \le 2/\max(y, 1)$ eşitsizliğini sağlar. Böylece, toplamla beklenen değerin yerini değiştiren @prop:mct-series gereğince şudur:
+Adım 2. $y > 0$ için $\sum_{n \ge \max(y, 1)} 1/n^2 \le 2 / \max(y, 1)$ olur. Gerçekten, $m \ge 1$ için $\sum_{n \ge m} 1/n^2 \le 1/m^2 + 1/m \le 2/m$ olur ve $m \ge \max(y, 1)$ koşulunu sağlayan en küçük $m$ doğal sayısı $2/m \le 2/\max(y, 1)$ eşitsizliğini sağlar. Böylece, toplamla beklenen değerin yerini değiştiren @prop:mct-series gereğince şu geçerlidir:
 $$ \sum_n \frac{\operatorname{Var}(Y_n)}{n^2} \le \sum_n \frac{\mathbb{E}[X_1^2 \mathbf{1}\{|X_1| \le n\}]}{n^2} = \mathbb{E}\Big[ X_1^2 \sum_{n \ge \max(|X_1|, 1)} \frac{1}{n^2} \Big] \le \mathbb{E}\Big[ \frac{2 X_1^2}{\max(|X_1|, 1)} \Big] \le 2 \, \mathbb{E}[|X_1|] . $$
 @thm:slaw-kolmogorov gereğince hemen hemen kesin olarak $\frac1n \sum_{k \le n} (Y_k - \mathbb{E}[Y_k]) \to 0$ olur.
 
@@ -94,7 +94,7 @@ $X$, $x \ge 1$ için $\mathbb{P}(X > x) = x^{-1.5}$ olan Pareto dağılımlı ol
 | $18$ | $3.628$ | $2.838$ | $2.996$ |
 | $19$ | $2.626$ | $2.933$ | $2.952$ |
 
-Ortalamalar $3$'e yakınsar ama yavaş yakınsar. $n = 10^6$ için üçü de $3$'ün biraz altındadır: ortalamayı yukarı çeken nadir büyük değerlerin hepsi henüz ortaya çıkmamıştır.
+Ortalamalar $3$'e yakınsar ama yavaş yakınsar. $n = 10^6$ için üçü de $3$'ün biraz altındadır: ortalamayı yukarı çeken nadir büyük değerlerin bir kısmı henüz ortaya çıkmamıştır.
 :::
 
 N6'daki Etemadi ispatı yalnızca ikişerli bağımsızlık ister, bu ispat ise maksimal eşitsizlik için karşılıklı bağımsızlık ister. Buna karşılık seri yöntemi, Etemadi yönteminin kapsamadığı, farklı dağılımlı değişkenler için @thm:slaw-kolmogorov sonucunu verir.

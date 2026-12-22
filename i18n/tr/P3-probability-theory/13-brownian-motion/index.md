@@ -31,7 +31,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - ölçeklenmiş rastgele yürüyüşlerin sonlu boyutlu dağılımlarının limitlerini bulmak ve bir Gauss sürecini ortalaması ve kovaryansıyla tanımlamak;
 - Brown hareketini kovaryansıyla ya da artımlarıyla tanımlamak ve Schauder fonksiyonlarıyla Lévy inşasıyla kurmak;
 - Brown hareketinin ölçeklemesini, kaydırmasını ve zaman terslemesini kovaryanslar üzerinde kontrol etmek ve $B_t / t \to 0$ olduğunu ispatlamak;
-- yolların $t$ kadar karesel değişime, sınırsız değişime ve hiçbir noktada türeve sahip olmadığını ispatlamak;
+- yolların karesel değişiminin $t$, değişiminin sınırsız olduğunu ve hiçbir noktada türevinin olmadığını ispatlamak;
 - çıkış olasılıklarını ve ortalama çıkış zamanlarını bulmak için $B_t$, $B_t^2 - t$ ve $e^{\theta B_t - \theta^2 t / 2}$ martingallerini kullanmak;
 - bir yürüyüşün maksimumunun dağılımını yansıma ilkesiyle bulmak ve Brown yollarını bilinen bir yanlılıkla simüle etmek.
 

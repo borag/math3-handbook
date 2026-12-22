@@ -14,7 +14,7 @@ $n$ elemanlı düzgün rastgele bir permütasyonun devir sayısı $K_n$. (a) $K_
 
 Bölüm 6'daki merkezî limit teoremi, terimlerin aynı dağılıma sahip olmasını ister. Bu bölüm o koşulu kaldırır. Lindeberg koşulu, hiçbir terimin tek başına varyansın sabit bir payını taşımadığını söyler ve bu koşul altında standartlaştırılmış toplam normal dağılıma yakındır. Feller, her terim küçükken koşulun aynı zamanda gerekli olduğunu ispatladı. İki ispat veriyoruz: biri karakteristik fonksiyonlarla, diğeri Lindeberg'in kendi ispatı; bu ispat terimleri birer birer normal terimlerle değiştirir.
 
-Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örnekleri Go örneklerinden farklıdır.
+Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örneklemleri Go örneklerininkilerden farklıdır.
 
 ## Hedefler
 

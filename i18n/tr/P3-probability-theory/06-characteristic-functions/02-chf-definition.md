@@ -27,7 +27,7 @@ $\varphi$, $X$'in karakteristik fonksiyonu olsun. O zaman:
 
 ::: proof
 1. $e^{i0X} = 1$ ve @lem:chf-modulus gereğince $\lvert \varphi(t) \rvert \le \mathbb{E}\lvert e^{itX} \rvert = 1$.
-2. @lem:chf-complex-exp gereğince $\overline{e^{itX}} = e^{-itX} = e^{it(-X)}$ ve beklenen değer, eşlenik almayla yer değiştirir.
+2. @lem:chf-complex-exp gereğince $\overline{e^{itX}} = e^{-itX} = e^{it(-X)}$ ve beklenen değer, eşlenik alma ile değişmelidir.
 3. Gerçek $t$ ve $h$ için
 $$ \lvert \varphi(t + h) - \varphi(t) \rvert = \big\lvert \mathbb{E}\big[e^{itX} (e^{ihX} - 1)\big] \big\rvert \le \mathbb{E}\lvert e^{ihX} - 1 \rvert . $$
 Sağ taraf $t$'ye bağlı değildir. $h \to 0$ iken her noktada $e^{ihX} - 1 \to 0$ olur ve $\lvert e^{ihX} - 1 \rvert \le 2$ sağlanır. Herhangi bir $h_n \to 0$ dizisi boyunca $\lvert e^{ihX} - 1 \rvert$ için uygulanan sınırlı yakınsaklık teoremi (@cor:mct-bounded) gereğince sağ taraf $0$'a yakınsar.
@@ -47,7 +47,7 @@ Yedi dağılımın karakteristik fonksiyonları şunlardır:
 | binom($n$, $p$) | $(1 - p + p e^{it})^n$ |
 | Poisson($\lambda$) | $\exp\big(\lambda (e^{it} - 1)\big)$ |
 | $[-1, 1]$ üzerinde düzgün | $\sin t / t$, $t = 0$ noktasında değeri $1$ |
-| oranı $\lambda$ olan üstel | $\lambda / (\lambda - it)$ |
+| hızı $\lambda$ olan üstel | $\lambda / (\lambda - it)$ |
 | standart normal | $e^{-t^2/2}$ |
 | standart Cauchy | $e^{-\lvert t \rvert}$ |
 :::
@@ -108,7 +108,7 @@ return complex(c/n, s/n)
 Büyük sayıların güçlü yasası gerçek ve sanal kısımlara uygulandığında, ampirik karakteristik fonksiyon her $t$ için hemen hemen kesin olarak $\varphi(t)$'ye yakınsar. Hatasının standart sapması en çok $1/\sqrt{n}$'dir, çünkü $\operatorname{Var}(\cos tX) + \operatorname{Var}(\sin tX) \le \mathbb{E}\lvert e^{itX} \rvert^2 = 1$.
 
 ::: example ex:chf-table-check (Tablonun örneklemlerle karşılaştırılması)
-@prop:chf-table içindeki her dağılım için Go programı, $10$ ile $16$ arasındaki tohumlarla $10^5$ değer çeker ve $[-5, 5]$ aralığındaki $501$ noktada ampirik ve kesin karakteristik fonksiyon arasındaki en büyük farkı bulur. Tablo ayrıca $\varphi(1)$ değerini de verir.
+@prop:chf-table içindeki her dağılım için Go programı, $10$'dan $16$'ya kadar olan tohumlarla $10^5$ değer çeker ve $[-5, 5]$ aralığındaki $501$ noktada ampirik ve kesin karakteristik fonksiyon arasındaki en büyük farkı bulur. Tablo ayrıca $\varphi(1)$ değerini de verir.
 
 | dağılım | en büyük fark | $\varphi(1)$ |
 | --- | --- | --- |

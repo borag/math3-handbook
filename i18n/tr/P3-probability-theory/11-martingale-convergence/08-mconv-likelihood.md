@@ -10,10 +10,10 @@ $X_1, X_2, \ldots$, bir $\mathbb{P}$ dağılımı altında bağımsız standart 
 $$ L_n = \prod_{k=1}^n \frac{\varphi(X_k - a_k)}{\varphi(X_k)} = \exp\Big( \sum_{k=1}^n \big(a_k X_k - \tfrac12 a_k^2\big) \Big) $$ {#eq:mconv-gauss-ratio}
 ortalaması $1$ olan bir $\mathbb{P}$-martingaldir, bunu @exr:mart-likelihood alıştırmasında gördük. Burada $\varphi$ standart normal yoğunluktur. $\mathbb{P}$ altında $\log L_n$, ortalaması $-\frac12 s_n$ ve varyansı $s_n = \sum_{k \le n} a_k^2$ olan normal dağılır. Go fonksiyonu `Likelihood`, $(a_k)$ için iki seçimle $\mathbb{P}$ altında $100\,000$ yol üretir.
 
-1. $a_k = 1/k$, tohum $7$, $n = 1000$. Burada $s_n = 1.6439$. Çalıştırma, $\log L_n$ için $-0.8291$ ortalamasını ve $1.6323$ varyansını verir. Beklenen değerler $-0.8220$ ve $1.6439$'dur. $L_n$'nin örneklem ortalaması $0.9885$'tir ve $1$'e yakındır.
-2. $a_k = \frac12$, tohum $8$, $n = 100$. Burada $s_n = 25$. Çalıştırma, $\log L_n$ için $-12.4934$ ortalamasını ve $24.91$ varyansını verir. Beklenen değerler $-12.5$ ve $25$'tir. $L_n$'nin örneklem ortalaması $0.2814$'tür. $n = 1000$ için bu değer $3.6 \cdot 10^{-30}$ olur.
+1. $a_k = 1/k$, tohum $7$, $n = 1000$. Burada $s_n = 1.6439$. Çalıştırma, $\log L_n$ için $-0.8291$ ortalamasını ve $1.6323$ varyansını verir. Kesin değerler $-0.8220$ ve $1.6439$'dur. $L_n$'nin örneklem ortalaması $0.9885$'tir ve $1$'e yakındır.
+2. $a_k = \frac12$, tohum $8$, $n = 100$. Burada $s_n = 25$. Çalıştırma, $\log L_n$ için $-12.4934$ ortalamasını ve $24.91$ varyansını verir. Kesin değerler $-12.5$ ve $25$'tir. $L_n$'nin örneklem ortalaması $0.2814$'tür. $n = 1000$ için bu değer $3.6 \cdot 10^{-30}$ olur.
 
-İlk durumda $L_n$, ortalaması $1$ olan pozitif bir rastgele limite yerleşir. İkinci durumda $L_n \to 0$ olur ve $1$ ortalaması, çizilemeyecek kadar seyrek yollarda durur. @fig:mconv-kakutani her ikisini gösterir. Hangi durumun gerçekleştiğini karekök belirler: $\mathbb{E}\sqrt{L_n} = e^{-s_n/8}$ ve bu değer ilk durumda $0.8142$, ikinci durumda $0.04394$'tür. Örneklem ortalamaları ise $0.8103$ ve $0.04143$'tür.
+İlk durumda $L_n$, ortalaması $1$ olan pozitif bir rastgele limite yerleşir. İkinci durumda $L_n \to 0$ olur ve $1$ ortalaması, örneklemde çıkmayacak kadar seyrek yollarda toplanır. @fig:mconv-kakutani her ikisini gösterir. Hangi durumun gerçekleştiğini karekök belirler: $\mathbb{E}\sqrt{L_n} = e^{-s_n/8}$ ve bu değer ilk durumda $0.8142$, ikinci durumda $0.04394$'tür. Örneklem ortalamaları ise $0.8103$ ve $0.04143$'tür.
 
 ::: figure fig:mconv-kakutani {fig=p3-mconv-kakutani width=1.0 panels=2}
 $\mathbb{P}$ altında $\log L_n$ için yirmi yol, numpy tohumu $9$. (a) $a_k = 1/k$: her yol sonlu bir düzeye yerleşir. (b) $a_k = \frac12$: yollar $-n/8$ doğrusunu izleyerek aşağı iner, bu yüzden $L_n \to 0$.
@@ -55,7 +55,7 @@ Bu, **Kakutani dikotomisi**dir (Kakutani's dichotomy) [@kakutani1948]: çarpanla
 
 ## Martingallerle Radon-Nikodym teoremi
 
-Birinci durumdaki $L_\infty$ yoğunluğu, sonlu σ-cebirler üzerindeki yoğunlukların limitidir. Aynı fikir, σ-cebir bir sonlu bölüntüler dizisiyle üretildiğinde Radon-Nikodym teoremini de ispatlar (N6, @thm:radn-radon-nikodym). $[0, 1)$ üzerindeki Borel σ-cebirinin dyadik aralıklarla üretilmesi buna örnektir.
+Birinci durumdaki $L_\infty$ yoğunluğu, sonlu σ-cebirler üzerindeki yoğunlukların limitidir. Aynı fikir, σ-cebir sonlu bölüntülerden oluşan bir diziyle üretildiğinde Radon-Nikodym teoremini de ispatlar (N6, @thm:radn-radon-nikodym). $[0, 1)$ üzerindeki Borel σ-cebirinin dyadik aralıklarla üretilmesi buna örnektir.
 
 ::: proposition prop:mconv-radon-nikodym (Martingallerle Radon-Nikodym)
 $\mathbb{P}$ ve $\mathbb{Q}$, $(\Omega, \mathcal{F})$ üzerinde $\mathbb{Q} \ll \mathbb{P}$ olan olasılık ölçüleri olsun. $\mathcal{F} = \sigma\big(\bigcup_n \mathcal{F}_n\big)$ olsun, burada $\mathcal{F}_n$ bir sonlu $\pi_n$ bölüntüsüyle üretilir ve $\pi_{n+1}$, $\pi_n$'yi inceltir. $\mathbb{P}(A) > 0$ olan her $A \in \pi_n$ bloğunda $X_n = \mathbb{Q}(A)/\mathbb{P}(A)$, diğer bloklarda $X_n = 0$ olsun. Bu durumda $X_n$, bir $X_\infty$ limitine $\mathbb{P}$-hemen hemen kesin olarak ve $L^1(\mathbb{P})$ içinde yakınsar ve her $A \in \mathcal{F}$ için $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[X_\infty ; A]$ olur.
@@ -67,7 +67,7 @@ Bir $A \in \pi_n$ bloğu için $\mathbb{E}_{\mathbb{P}}[X_n ; A] = \mathbb{Q}(A)
 $\varepsilon > 0$ olsun ve $\delta$ sayısını N6, @thm:radn-epsilon-delta teoreminden alalım, öyle ki $\mathbb{P}(A) < \delta$ iken $\mathbb{Q}(A) < \varepsilon$ olsun. Markov eşitsizliğine göre $\mathbb{P}(X_n > K) \le \mathbb{E}[X_n] / K = 1/K$ olur. $K > 1/\delta$ için $\{X_n > K\}$ olayı $\mathcal{F}_n$ içindedir, dolayısıyla her $n$ için $\mathbb{E}[X_n ; X_n > K] = \mathbb{Q}(X_n > K) < \varepsilon$ olur. Böylece $(X_n)$ düzgün integrallenebilirdir. @thm:mconv-ui gereğince hemen hemen kesin olarak ve $L^1$'de yakınsar ve $X_n = \mathbb{E}[X_\infty \mid \mathcal{F}_n]$ olur. Böylece $\bigcup_n \mathcal{F}_n$ π-sisteminde $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[X_\infty ; A]$ olur ve π-λ teoremi (N6, @thm:salg-pi-lambda) bunu $\mathcal{F}$'ye genişletir.
 :::
 
-İspat yoğunluğu hesaplar: $X_n$ iki sayının oranıdır ve teorem bu oranların yakınsadığını söyler. $\mathbb{P}$, $[0, 1)$ üzerindeki Lebesgue ölçüsü ve bölüntüler ikili olduğunda $X_n$, $\mathbb{Q}$'nun dağılım fonksiyonunun bir dyadik aralık üzerindeki eğimidir.
+İspat yoğunluğu hesaplar: $X_n$ iki sayının oranıdır ve teorem bu oranların yakınsadığını söyler. $\mathbb{P}$, $[0, 1)$ üzerindeki Lebesgue ölçüsü ve bölüntüler dyadik olduğunda $X_n$, $\mathbb{Q}$'nun dağılım fonksiyonunun bir dyadik aralık üzerindeki eğimidir.
 
 ::: check chk:mconv-likelihood
 1. $\mu_k$, $\{0, 1\}$ üzerinde hilesiz bir madenî para, $\nu_k$ ise $\nu_k(\{1\}) = \frac12 + \varepsilon_k$ olan bir madenî para olsun. $\rho_k$ değerini bulun.

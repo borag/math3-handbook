@@ -18,7 +18,7 @@ Bölüm 3, bağımsız değişkenlerin çarpımının ortalamasının ortalamala
 
 ## Başka kitaplar
 
-Rick Durrett (2019) ilk bölümünde integrali, eşitsizlikleri ve yakınsaklık teoremlerini ele alır. Düzgün integrallenebilirlik ise martingaller üzerine olan Kısım 4.6'dadır [@durrett2019, Bölüm 1 ve Kısım 4.6]. David Williams (1991) düzgün integrallenebilirlik üzerine kısa ve açık bir bölüm yazmıştır. Bu bölümde Vitali teoremi sınırlı durumdan ispatlanır [@williams1991, Bölüm 13]. Patrick Billingsley (1995) integrali, yakınsaklık türlerini ve Scheffé lemmasını çok sayıda örnekle işler [@billingsley1995, Kısım 15 ile 21 arası].
+Rick Durrett (2019) ilk bölümünde integrali, eşitsizlikleri ve yakınsaklık teoremlerini ele alır. Düzgün integrallenebilirlik ise martingaller üzerine olan Kısım 4.6'dadır [@durrett2019, Bölüm 1 ve Kısım 4.6]. David Williams (1991) düzgün integrallenebilirlik üzerine kısa ve açık bir bölüm yazmıştır. Bu bölümde Vitali teoremi sınırlı durumdan ispatlanır [@williams1991, Bölüm 13]. Patrick Billingsley (1995) integrali, yakınsaklık türlerini ve Scheffé lemmasını çok sayıda örnekle işler [@billingsley1995, Kısım 15-21].
 
 ## Lean
 

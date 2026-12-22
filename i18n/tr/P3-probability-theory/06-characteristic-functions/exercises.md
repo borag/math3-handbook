@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:chf-die {level=1}
-$X$, $\{1, \ldots, 6\}$ üzerinde düzgün dağılan, hilesiz bir zarın gelen sayısı olsun.
+$X$, hilesiz bir zar atışında gelen sayı olsun; yani $X$, $\{1, \ldots, 6\}$ üzerinde düzgün dağılsın.
 
 1. $\varphi_X(t)$ ifadesini bir toplam olarak ve $e^{it} \ne 1$ için bir kesir olarak yazın.
 2. $\varphi_X(\pi)$ ve $\varphi_X(2\pi)$ değerlerini hesaplayın ve ikinci değeri açıklayın.
@@ -41,7 +41,7 @@ $Z$ standart normal olsun.
 :::
 
 ::: exercise exr:chf-gamma {level=2}
-$r \ge 1$ bir tam sayı ve $\lambda > 0$ olsun. $X$, oranı $\lambda$ olan $r$ tane bağımsız üstel değişkenin toplamı olsun.
+$r \ge 1$ bir tam sayı ve $\lambda > 0$ olsun. $X$, hızı $\lambda$ olan $r$ tane bağımsız üstel değişkenin toplamı olsun.
 
 1. $\varphi_X(t) = \big(\lambda / (\lambda - it)\big)^r$ olduğunu gösterin.
 2. @thm:chf-moments teoremini kullanarak $\mathbb{E} X = r/\lambda$ ve $\mathbb{E} X^2 = r(r + 1)/\lambda^2$ olduğunu gösterin.

@@ -74,7 +74,7 @@ $$ f(x) = \frac{1}{2\pi} \int_{\mathbb{R}} e^{-itx} \varphi(t) \, dt . $$
 :::
 
 ::: proof
-$C = \int \lvert \varphi \rvert$ olsun. $x \mapsto e^{-itx} \varphi(t)$ fonksiyonu $x$'te süreklidir ve zarfı $\lvert \varphi(t) \rvert$'dir. Gerçek ve sanal kısımlara uygulanan @thm:mct-parameter-continuity gereğince $f$ süreklidir ve $\lvert f \rvert \le C / (2\pi)$ olur.
+$C = \int \lvert \varphi \rvert$ olsun. $x \mapsto e^{-itx} \varphi(t)$ fonksiyonu $x$ değişkenine göre süreklidir ve zarfı $\lvert \varphi(t) \rvert$'dir. Gerçek ve sanal kısımlara uygulanan @thm:mct-parameter-continuity gereğince $f$ süreklidir ve $\lvert f \rvert \le C / (2\pi)$ olur.
 
 @thm:chf-inversion içinde integrand en çok $(b - a) \lvert \varphi(t) \rvert$'dir ve bu integrallenebilir bir fonksiyondur. Baskın yakınsaklık teoremi (@thm:mct-dominated) gereğince limit, $\mathbb{R}$ üzerindeki integraldir:
 $$ \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) = \frac{1}{2\pi} \int_{\mathbb{R}} \Big( \int_a^b e^{-itu} \, du \Big) \varphi(t) \, dt . $$ {#eq:chf-inversion-integrable}
@@ -86,11 +86,11 @@ Sol taraf, her $a < b$ için gerçektir ve en az $0$'dır. $f$ sürekli olduğun
 $[-1, 1]$ üzerindeki düzgün dağılımın bir yoğunluğu vardır, ama $\int \lvert \sin t / t \rvert \, dt = \infty$ olur (@prop:lint-sinc). Yani koşul yeterlidir, gerekli değildir. Sıçraması olan bir yoğunluğun integrallenebilir bir $\varphi$'si olamaz, çünkü @prop:chf-density içindeki yoğunluk süreklidir.
 
 ::: example ex:chf-laplace-cauchy (Cauchy karakteristik fonksiyonu)
-Laplace dağılımının yoğunluğu $\frac12 e^{-\lvert x \rvert}$'dir. Bu, ortalaması $1$ olan üstel $E$ ve bağımsız adil bir işaret $\varepsilon = \pm 1$ için $\varepsilon E$'nin dağılımıdır. Bu yüzden karakteristik fonksiyonu, $E$ ve $-E$'ninkilerin ortalamasıdır:
+Laplace dağılımının yoğunluğu $\frac12 e^{-\lvert x \rvert}$'dir. Bu, ortalaması $1$ olan üstel $E$ ve bağımsız hilesiz bir işaret $\varepsilon = \pm 1$ için $\varepsilon E$'nin dağılımıdır. Bu yüzden karakteristik fonksiyonu, $E$ ve $-E$'ninkilerin ortalamasıdır:
 $$ \varphi(t) = \frac12 \Big( \frac{1}{1 - it} + \frac{1}{1 + it} \Big) = \frac{1}{1 + t^2} . $$
 Bu integrallenebilirdir ve $\int \frac{dt}{1 + t^2} = \pi$'dir. @prop:chf-density gereğince her $x$ için
 $$ \frac12 e^{-\lvert x \rvert} = \frac{1}{2\pi} \int_{\mathbb{R}} \frac{e^{-itx}}{1 + t^2} \, dt , \qquad \text{yani} \qquad e^{-\lvert s \rvert} = \int_{\mathbb{R}} e^{its} \, \frac{1}{\pi (1 + t^2)} \, dt $$
-olur, burada $s = -x$'tir. Sağ taraf, standart Cauchy dağılımının $s$'deki karakteristik fonksiyonudur. Bu, @prop:chf-table içindeki tablonun son satırını ispatlar. İki dağılımın rolleri yer değiştirir: her yoğunluk, bir sabit farkıyla, ötekinin karakteristik fonksiyonudur.
+olur, burada $s = -x$'tir. Sağ taraf, standart Cauchy dağılımının $s$'deki karakteristik fonksiyonudur. Bu, @prop:chf-table içindeki tablonun son satırını ispatlar. İki dağılımın rolleri yer değiştirir: her yoğunluk, sabit bir çarpan dışında, ötekinin karakteristik fonksiyonudur.
 :::
 
 ## Atomlar
@@ -132,6 +132,6 @@ Sonuçta iki hata vardır: en çok $\frac{1}{2\pi} \int_{\lvert t \rvert > T} \l
 
 ::: check chk:chf-inversion
 1. Karakteristik fonksiyonu $\cos t$ olan dağılım hangisidir? @thm:chf-uniqueness teoremini kullanın.
-2. Poisson dağılımının karakteristik fonksiyonu $\mathbb{R}$ üzerinde integrallenebilir mi? @prop:chf-atoms, $a = 0$ için ne verir?
+2. Poisson dağılımının karakteristik fonksiyonu $\mathbb{R}$ üzerinde integrallenebilir mi? @prop:chf-atoms, bu dağılım için $a = 0$ noktasında ne verir?
 3. $[-1, 1]$ üzerindeki düzgün dağılımın bir yoğunluğu vardır, ama $\sin t / t$ integrallenebilir değildir. Bu, @prop:chf-density ile çelişir mi?
 :::

@@ -37,7 +37,7 @@ Tablo, @alg:lind-cycles ile hesaplanan dağılımdan kesin ortalamayı ve standa
 İkisi sırasıyla $\log n$ ve $\sqrt{\log n}$ gibi büyür, çünkü $H_n = \log n + 0.5772 + O(1/n)$ ve $\sum 1/k^2 \to \pi^2/6$. Varyans sınırsız büyür ve bu, normal bir limiti mümkün kılar, ama büyüme yavaştır.
 
 ::: algorithm alg:lind-cycles (Gösterge değişkenlerinin toplamının kesin dağılımı)
-Girdi: $n$. Boş toplamın dağılımı $p = (1)$ ile başlayın. $k = 1, \ldots, n$ için, en üst indeksten aşağıya doğru, $p_j$ yerine $(1 - q) p_j + q p_{j-1}$ yazın; burada $q = 1/k$. $I_1 + \cdots + I_n$ dağılımı olan $p_0, \ldots, p_n$ değerlerini döndürün.
+Girdi: $n$. Boş toplamın dağılımı $p = (1)$ ile başlayın. $k = 1, \ldots, n$ için, en üst indisten aşağıya doğru, $p_j$ yerine $(1 - q) p_j + q p_{j-1}$ yazın; burada $q = 1/k$. $I_1 + \cdots + I_n$ dağılımı olan $p_0, \ldots, p_n$ değerlerini döndürün.
 
 ```go file=examples/P3/clt/clt.go region=cycles
 p := make([]float64, n+1)
@@ -70,8 +70,8 @@ $$ X_{n,k} = \frac{Y_k - \mu_k}{s_n} , \qquad s_n^2 = \sum_{k=1}^{n} v_k , \qqua
 Bu bölümün dizileri şunlardır.
 
 1. Devirler: $Y_k = I_k$, $\mu_k = 1/k$ ve $v_k = (1/k)(1 - 1/k)$.
-2. Ağırlıklı işaretler: $Y_k = a_k \varepsilon_k$; burada $\varepsilon_k = \pm 1$ adil işaretlerdir ve $a_k$ gerçek ağırlıklardır, yani $\mu_k = 0$ ve $v_k = a_k^2$.
-3. Tek bir ağır terim: $n$. satırda $1/(2\sqrt{n})$ ile çarpılmış $n$ adil işaret vardır; bunların toplam varyansı $\frac14$'tür. Buna ek olarak $\sqrt{3}/2$ ile çarpılmış bir adil işaret daha vardır ve varyansı $\frac34$'tür.
+2. Ağırlıklı işaretler: $Y_k = a_k \varepsilon_k$; burada $\varepsilon_k = \pm 1$ hilesiz işaretlerdir ve $a_k$ gerçek ağırlıklardır, yani $\mu_k = 0$ ve $v_k = a_k^2$.
+3. Tek bir ağır terim: $n$. satırda $1/(2\sqrt{n})$ ile çarpılmış $n$ hilesiz işaret vardır; bunların toplam varyansı $\frac14$'tür. Buna ek olarak $\sqrt{3}/2$ ile çarpılmış bir hilesiz işaret daha vardır ve varyansı $\frac34$'tür.
 4. Seyrek büyük değerler: $Y_k$, $+k$ ve $-k$ değerlerinin her birini $1/(2k^2)$ olasılıkla alır, aksi hâlde $Y_k = 0$'dır. Her $Y_k$'nin ortalaması $0$, varyansı $1$'dir, yani $s_n = \sqrt{n}$.
 
 Üçüncü dizi @eq:lind-sequence-array biçiminde değildir: $n$. satırında $n + 1$ terim vardır ve küçük terimler $n$ büyüdükçe küçülür. @fig:lind-array içindeki resim dizileri karşılaştırır.

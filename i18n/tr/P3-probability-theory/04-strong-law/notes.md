@@ -20,7 +20,7 @@ Bölüm 7, Lindeberg ve Feller'in merkezî limit teoremini ispatlar. Bu teorem, 
 
 ## Başka kitaplar
 
-Rick Durrett (2019) güçlü yasayı, üç seri teoremini, Kronecker lemmasını ve sayımlar için yenileme teoremini ispatlar [@durrett2019, Bölüm 2.4 ve 2.5]. Bölüm 2.5'te ayrıca @exr:slaw-marcinkiewicz alıştırmasındaki Marcinkiewicz ve Zygmund yasası da vardır. David Williams (1991) seri teoremlerini martingaller yoluyla verir [@williams1991, Bölüm 12]. Patrick Billingsley (1995) Kolmogorov eşitsizliklerini, üç seriyi ve yinelenmiş logaritma yasasını ele alır [@billingsley1995, Bölüm 9 ve 22] ve Bölüm 20'de Glivenko-Cantelli teoremini ispatlar.
+Rick Durrett (2019) güçlü yasayı, üç seri teoremini, Kronecker lemmasını ve sayımlar için yenileme teoremini ispatlar [@durrett2019, Kısım 2.4 ve 2.5]. Kısım 2.5'te ayrıca @exr:slaw-marcinkiewicz alıştırmasındaki Marcinkiewicz ve Zygmund yasası da vardır. David Williams (1991) seri teoremlerini martingaller yoluyla verir [@williams1991, Bölüm 12]. Patrick Billingsley (1995) Kolmogorov eşitsizliklerini, üç seriyi ve yinelenmiş logaritma yasasını ele alır [@billingsley1995, Kısım 9 ve 22] ve Kısım 20'de Glivenko-Cantelli teoremini ispatlar.
 
 ## Lean
 

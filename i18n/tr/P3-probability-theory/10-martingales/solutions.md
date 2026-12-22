@@ -32,7 +32,7 @@ reviewed_by: ""
 
 ::: answer chk:mart-optional-stopping
 1. Durdurulmuş yürüyüş sınırlıdır, bu yüzden $0 = b \, \mathbb{P}(S_\tau = b) - a \, \mathbb{P}(S_\tau = -a)$ olur ve $\mathbb{P}(S_\tau = b) = \frac{a}{a + b}$ bulunur. @prop:mart-gambler-ruin önermesindeki gibi $\mathbb{E}[\tau] = \mathbb{E}[S_\tau^2] = \frac{a b^2 + b a^2}{a + b} = ab$ olur.
-2. HTTH için örtüşmeler $1$ ve $4$'tür, bu yüzden ortalama $2 + 16 = 18$'dir. HHTT için yalnızca $4$ örtüşmesi vardır, bu yüzden ortalama $16$'dır.
+2. HTTH için örtüşmeler $1$ ve $4$'tür, bu yüzden ortalama $2 + 16 = 18$'dir. HHTT için tek örtüşme $4$'tür, bu yüzden ortalama $16$'dır.
 3. 1\. madde geçerli değildir, çünkü $\tau$ sınırlı değildir. (a) koşulu sağlanmaz: $\mathbb{E}[\tau] = 2$ olsa da $2^{k-1}$ artımları sınırlı değildir. (b) koşulu da sağlanmaz, çünkü $\{\tau > n\}$ üzerinde $X_{\tau \wedge n} = 1 - 2^n$ olur.
 :::
 
@@ -65,7 +65,7 @@ reviewed_by: ""
 
 ::: solution exr:mart-hit-time
 1. $\{\tau + \sigma = n\} = \bigcup_{k \le n} \{\tau = k\} \cap \{\sigma = n - k\}$ ve her küme $\mathcal{F}_n$ içindedir.
-2. $\{\lambda = 0\}$, yürüyüşün $10$ zamanına kadar $0$'a dönmemesi olayıdır. Olasılığı $2^{-10}$ olan on yukarı adımlık yolu içerir ve olasılığı $\frac12$ olan $\{S_2 = 0\}$ olayını içermez. Bu yüzden olasılığı ne $0$ ne $1$'dir ve $\mathcal{F}_0 = \{\emptyset, \Omega\}$ içinde değildir.
+2. $\{\lambda = 0\}$, yürüyüşün $10$ zamanına kadar $0$'a dönmemesi olayıdır. Olasılığı $2^{-10}$ olan on yukarı adımlık yolu içerir ve olasılığı $\frac12$ olan $\{S_2 = 0\}$ olayıyla kesişmez. Bu yüzden olasılığı ne $0$ ne $1$'dir ve $\mathcal{F}_0 = \{\emptyset, \Omega\}$ içinde değildir.
 :::
 
 ::: solution exr:mart-ruin-numbers
@@ -123,7 +123,7 @@ $L_n$, $2n$ bağımsız harfin fonksiyonudur. Bir harf değişirse, $L$ uzunluğ
 ::: solution exr:mart-ville1939
 1. Ville'in martingali, bir sonraki atışa adil oranla bahis oynayan, bahsi geçmiş atışlara bağlı olan ve hiç borca girmeyen bir kumarbazın sermayesidir. $n$ atıştan sonraki sermaye, bir sonraki atıştan sonraki iki değerinin ortalamasıdır. Bu, hilesiz atışların doğal filtrasyonu için negatif olmayan bir martingaldir.
 2. $\tau = \min\{n : M_n \ge \lambda\}$ olsun. Üst martingaller için @thm:mart-optional-stopping içindeki 1. madde ve $M \ge 0$ koşulu $\mathbb{E}[M_0] \ge \mathbb{E}[M_{\tau \wedge n}] \ge \lambda \, \mathbb{P}(\tau \le n)$ verir. $n \to \infty$ alın.
-3. Ville, herhangi bir sayılabilir seçim kuralı ailesini aldı. Seçilen her alt dizide $1$'in sıklığı $\frac12$'e yaklaşan, ama her başlangıç diliminde en az $\frac12$ kalan bir $0$ ve $1$ dizisi kurdu. Bu tür diziler olasılığı $0$ olan bir olay oluşturur ve $1$'e bahis oynayan bir martingal bu olay üzerinde sınırsız büyür. Yani bahsi değişen bahis sistemleri, rastgeleliği seçim kurallarından daha iyi sınar.
+3. Ville, herhangi bir sayılabilir seçim kuralı ailesini aldı. Seçilen her alt dizide $1$'in sıklığı $\frac12$'ye yakınsayan, ama her başlangıç diliminde en az $\frac12$ kalan bir $0$ ve $1$ dizisi kurdu. Bu tür diziler olasılığı $0$ olan bir olay oluşturur ve $1$'e bahis oynayan bir martingal bu olay üzerinde sınırsız büyür. Yani bahsi değişen bahis sistemleri, rastgeleliği seçim kurallarından daha iyi sınar.
 :::
 
 ::: solution exr:mart-doob1953
@@ -134,8 +134,8 @@ $L_n$, $2n$ bağımsız harfin fonksiyonudur. Bir harf değişirse, $L$ uzunluğ
 
 ::: solution exr:mart-waiting-compute
 1. HHH ve TTT: $14$. HTH ve THT: $10$. HHT, HTT, THH ve TTH: $8$.
-2. GATTACA için yalnızca $7$ örtüşmesi vardır, bu yüzden ortalama $4^7 = 16\,384$'tür.
-3. HHHHH ve TTTTT için örtüşmeler $1, \ldots, 5$'tir ve ortalama $62$'dir. HHHHT ve HHTHT dahil on iki kelimenin yalnızca $5$ örtüşmesi vardır ve en küçük ortalama $32$'dir.
+2. GATTACA için tek örtüşme $7$'dir, bu yüzden ortalama $4^7 = 16\,384$'tür.
+3. HHHHH ve TTTTT için örtüşmeler $1, \ldots, 5$'tir ve ortalama $62$'dir. HHHHT ve HHTHT dahil on iki kelimede tek örtüşme $5$'tir ve en küçük ortalama $32$'dir.
 :::
 
 ::: solution exr:mart-lean-optional

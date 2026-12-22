@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$X_1, X_2, \ldots$ bağımsız olsun ve her birinin yoğunluğu $[1, \infty)$ üzerinde $2 x^{-3}$ olsun. O zaman $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$ olur, ama $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$ olur. Ardışık ortalamalar $(X_1 + \cdots + X_n)/n$, $2$'ye yakınsar mı? P1'deki güçlü yasa (@thm:strong-law-fourth-moment) sonlu bir dördüncü moment ister, P1'deki zayıf yasa ise sonlu bir varyans ister. Bu yüzden her $X_k$'nin ortalaması sonlu olduğu hâlde P1 bir cevap vermez. Bölüm 4, cevabın evet olduğunu, olasılık $1$ ile ispatlar. İspatı bu bölümün araçlarını gerektirir: tek bir olasılık uzayında bağımsız değişkenlerden oluşan sonsuz bir dizi ve bütün dizinin belirlediği olaylar.
+$X_1, X_2, \ldots$ bağımsız olsun ve her birinin yoğunluğu $[1, \infty)$ üzerinde $2 x^{-3}$ olsun. O zaman $\mathbb{E}[X_1] = \int_1^\infty 2 x^{-2} \, dx = 2$ olur, ama $\mathbb{E}[X_1^2] = \int_1^\infty 2 x^{-1} \, dx = \infty$ olur. Birikimli ortalamalar $(X_1 + \cdots + X_n)/n$, $2$'ye yakınsar mı? P1'deki güçlü yasa (@thm:strong-law-fourth-moment) sonlu bir dördüncü moment ister, P1'deki zayıf yasa ise sonlu bir varyans ister. Bu yüzden her $X_k$'nin ortalaması sonlu olduğu hâlde P1 bir cevap vermez. Bölüm 4, cevabın $1$ olasılıkla evet olduğunu ispatlar. İspatı bu bölümün araçlarını gerektirir: tek bir olasılık uzayında bağımsız değişkenlerden oluşan sonsuz bir dizi ve bütün dizinin belirlediği olaylar.
 
 Cildin düzeni budur. P1, birçok limit teoremini ek koşullar altında ispatladı, örneğin sonlu bir dördüncü moment ya da bir moment üreten fonksiyon varsayarak. Ya da bu teoremleri ispatsız verip ispatlarını sonraya bıraktı. P3 ek koşulları kaldırır ve eksik ispatları verir. P1'deki hesaplar aynı kalır. Değişen, bunların altındaki zemindir: olaylar bir σ-cebirin kümeleridir, beklenen değerler N6'daki integrallerdir ve rastgele değişkenlerin limitleri de rastgele değişkenlerdir.
 
@@ -42,11 +42,11 @@ Bu bölüm, P1'deki dört olguyu cildin geri kalanının ayrıca söz etmeden ku
 4. $\mathbb{R}$ üzerindeki her dağılım; kesikli, mutlak sürekli ve tekil sürekli kısımların toplamıdır (@thm:pspace-lebesgue-decomposition-law). Her dağılım ve bağımsız dağılımlardan oluşan her dizi, tek bir düzgün değişkenden elde edilebilir (@prop:pspace-quantile-sample).
 
 ::: pitfall pit:pspace-which-space (Uzaya bağlı kalmayın)
-Uzayın seçimine bağlı olan bir önerme genellikle bir olasılık önermesi değildir. “$X$ değişkeni $[0, 1)$ üzerinde özdeşlik fonksiyonudur” uzaya bağlıdır. “$X$ değişkeni $[0, 1)$ üzerinde düzgündür” uzaya bağlı değildir. Farklı uzaylarda aynı dağılıma sahip iki değişkenin beklenen değerleri, kantilleri ve kuyruk olasılıkları aynıdır. Bir ispat, @prop:pspace-quantile-sample ispatında olduğu gibi uygun bir uzay kuruyorsa, sonuç dağılımlar cinsinden yazılmalıdır.
+Uzayın seçimine bağlı olan bir önerme genellikle bir olasılık önermesi değildir. “$X$ değişkeni $[0, 1)$ üzerinde birim dönüşümdür” uzaya bağlıdır. “$X$ değişkeni $[0, 1)$ üzerinde düzgündür” uzaya bağlı değildir. Farklı uzaylarda aynı dağılıma sahip iki değişkenin beklenen değerleri, kantilleri ve kuyruk olasılıkları aynıdır. Bir ispat, @prop:pspace-quantile-sample ispatında olduğu gibi uygun bir uzay kuruyorsa, sonuç dağılımlar cinsinden yazılmalıdır.
 :::
 
 ::: check chk:pspace-plan
 1. Açılıştaki örneğin değişkenleri için P1'in zayıf yasası uygulanabilir mi? Neden uygulanabilir ya da neden uygulanamaz?
 2. Farklı dağılımlara sahip bağımsız değişkenlerin toplamı için merkezî limit teoremini P3'ün hangi bölümü ispatlar?
-3. $X$, $[0, 1)$ üzerinde özdeşlik fonksiyonu olsun ve aynı uzayda $Y(\omega) = 1 - \omega$ olsun. $X$ ve $Y$ eşit mi? Dağılımca eşitler mi?
+3. $X$, $[0, 1)$ üzerinde birim dönüşüm olsun ve aynı uzayda $Y(\omega) = 1 - \omega$ olsun. $X$ ve $Y$ eşit mi? Dağılımca eşitler mi?
 :::

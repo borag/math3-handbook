@@ -22,7 +22,7 @@ Bir oyuncu hilesiz bir madenî paranın her atışına $1$ bahis oynuyor. (a) Yi
 
 Martingal, adil bir oyundaki servettir: geçmiş verildiğinde bir sonraki servetin ortalaması şimdiki servettir. Bahis miktarları ya da durma zamanı için hiçbir sınırlı kural ortalamayı değiştirmez. İsteğe bağlı durdurma teoremi olarak bilinen bu sonuç aynı zamanda iflas olasılıklarını, bekleme sürelerini ve çıkış zamanlarını hesaplamak için bir yöntemdir. Doob eşitsizlikleri bir martingalin maksimumunu sınırlar, Azuma-Hoeffding eşitsizliği ise sapmalarını sınırlar.
 
-Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örnekleri Go örneklerinin örneklerinden farklıdır.
+Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örneklemleri Go örneklerininkilerden farklıdır.
 
 ## Hedefler
 
@@ -37,4 +37,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-P1'den iflas oyununu (Bölüm 12), Wald özdeşliğini (Bölüm 8) ve Hoeffding eşitsizliğini (Bölüm 10) bilmeniz gerekir. N6'dan yakınsaklık teoremlerini (Bölüm 6), Fubini teoremini (Bölüm 7) ve Hölder eşitsizliğini (Bölüm 8) bilmeniz gerekir. Bu ciltten düzgün integrallenebilirliği (Bölüm 2), bağımsızlığı (Bölüm 3), Kolmogorov maksimal eşitsizliğini (Bölüm 4) ve koşullu beklenen değerleri (Bölüm 9) bilmeniz gerekir.
+P1'den kumarbazın iflasını (Bölüm 12), Wald özdeşliğini (Bölüm 8) ve Hoeffding eşitsizliğini (Bölüm 10) bilmeniz gerekir. N6'dan yakınsaklık teoremlerini (Bölüm 6), Fubini teoremini (Bölüm 7) ve Hölder eşitsizliğini (Bölüm 8) bilmeniz gerekir. Bu ciltten düzgün integrallenebilirliği (Bölüm 2), bağımsızlığı (Bölüm 3), Kolmogorov maksimal eşitsizliğini (Bölüm 4) ve koşullu beklenen değerleri (Bölüm 9) bilmeniz gerekir.

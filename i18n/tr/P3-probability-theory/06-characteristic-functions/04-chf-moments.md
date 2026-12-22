@@ -65,7 +65,7 @@ Madde 1. $k$ üzerinden tümevarım kullanın. $k < n$ için $\varphi^{(k)}(t) =
 
 Madde 3. @prop:chf-taylor-bound içinde $x = tX$ koyun ve beklenen değeri alın. @lem:chf-modulus gereğince sol taraf en çok $\mathbb{E} \lvert R_n(tX) \rvert$ olur ve @prop:chf-taylor-bound sınırı sağ tarafı verir.
 
-Madde 2. $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$ olsun. O zaman $M_t \le 2 \lvert X \rvert^n / n!$ olur ve bu integrallenebilirdir; ayrıca $t \to 0$ iken $M_t \to 0$ her noktada geçerlidir. Baskın yakınsaklık teoremi (@thm:mct-dominated) gereğince $\mathbb{E} M_t \to 0$ olur. Dolayısıyla 3. maddedeki sınır $o(\lvert t \rvert^n)$ değerindedir.
+Madde 2. $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$ olsun. O zaman $M_t \le 2 \lvert X \rvert^n / n!$ olur ve bu integrallenebilirdir; ayrıca $t \to 0$ iken $M_t \to 0$ her noktada geçerlidir. Baskın yakınsaklık teoremi (@thm:mct-dominated) gereğince $\mathbb{E} M_t \to 0$ olur. Dolayısıyla 3. maddedeki sınır $o(\lvert t \rvert^n)$ olur.
 :::
 
 3\. maddedeki iki sınırın amaçları farklıdır. Birincisi $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ koşulunu ister ve $\lvert t \rvert^{n+1}$ mertebesinde bir hata verir. İkincisi yalnızca $n$'inci momenti ister ve bir sonraki bölümde Lindeberg teoreminin ispatında bu ikisinin minimumu kullanılır.

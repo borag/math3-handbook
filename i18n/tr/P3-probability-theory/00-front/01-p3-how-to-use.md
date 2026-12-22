@@ -78,6 +78,6 @@ Kitabı sırayla okuyabilirsiniz. Kesim I ve Kesim III çekirdektir ve her yol o
 - P7 Matematiksel İstatistik'e: çekirdek, sonra “Bağlantı” kısımlarıyla birlikte Kesim II.
 - P8 Yüksek Boyutlu Olasılık'a: çekirdek, sonra Bölüm 5, 6 ve 8.
 - N16 Ergodik Teori'ye: çekirdek, sonra Bölüm 12.
-- Bir dönemlik ders: Bölüm 1-7 ve Bölüm 9-11; Kısım 3.6, 5.6, 7.7, 9.6 ve 11.8 dışarıda bırakılır. Sonraki iki ispat, bu yolun dışarıda bıraktığı bir kısmın sonucunu kullanır. Kısım 6.6, Kısım 5.6'daki @prop:wconv-ui-means önermesini, @prop:cexp-gaussian önermesinin madde 2'si de Kısım 9.6'daki düzenli koşullu dağılımları kullanır. Bu ifadelere geldiğinizde onları okuyun.
+- Bir dönemlik ders: Bölüm 1-7 ve Bölüm 9-11; Kısım 3.6, 5.6, 7.7, 9.6 ve 11.8 dışarıda bırakılır. Daha ileride gelen iki ispat, bu yolun dışarıda bıraktığı bir kısmın sonucunu kullanır. Kısım 6.6, Kısım 5.6'daki @prop:wconv-ui-means önermesini, @prop:cexp-gaussian önermesinin madde 2'si de Kısım 9.6'daki düzenli koşullu dağılımları kullanır. Bu ifadelere geldiğinizde onları okuyun.
 
 Bazı kısımlar bir bölümü bitirir ve başlıklarında “Bağlantı” sözcüğü vardır. Bunlar bölümü, bu kitabın ön koşulu olmayan P2 İstatistik kitabına bağlar. Kitap orada, bölümün bir teoreminin istatistikte nasıl kullanıldığını gösterir; örneğin Slutsky'nin ve Glivenko ile Cantelli'nin teoremleri. Bu kısımları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

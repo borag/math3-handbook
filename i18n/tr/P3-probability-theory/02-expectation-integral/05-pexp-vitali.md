@@ -82,7 +82,7 @@ $f_n$, $[0, 1 + \frac1n]$ üzerindeki düzgün yoğunluk, $f$ ise $[0, 1]$ üzer
 :::
 
 ::: check chk:pexp-vitali
-1. $\bar X_n$, $n$ adil atışta turaların oranı olsun ve $X_n = \bar X_n^2$ olsun. $\mathbb{E}[X_n]$ yakınsar mı, hangi değere?
+1. $\bar X_n$, $n$ hilesiz atışta turaların oranı olsun ve $X_n = \bar X_n^2$ olsun. $\mathbb{E}[X_n]$ yakınsar mı, hangi değere?
 2. $X_n \ge 0$ düzgün integrallenebilir olsun ve olasılıkta $X_n \to 0$ olsun. $\mathbb{E}[X_n] \to 0$ olduğunu gösterin.
 3. @ex:pexp-scheffe-uniform örneğinde $n = 9$ için toplam varyasyon uzaklığını bulun.
 :::

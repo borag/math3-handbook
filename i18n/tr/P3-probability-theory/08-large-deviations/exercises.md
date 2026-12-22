@@ -10,13 +10,13 @@ reviewed_by: ""
 $S_{100}$, başarı olasılığı $p = 0.1$ olan $100$ denemedeki başarı sayısı olsun.
 
 1. $p = 0.1$ olan Bernoulli dağılımı için $I(0.05)$ değerini hesaplayın.
-2. $\mathbb{P}(S_{100} \le 5)$ olasılığını sınırlamak için @thm:ldev-upper teoreminin 2. maddesini kullanın ve sınırı $0.057577$ olan kesin değerle karşılaştırın.
+2. $\mathbb{P}(S_{100} \le 5)$ olasılığını sınırlamak için @thm:ldev-upper teoreminin 2. maddesini kullanın ve sınırı, kesin değer olan $0.057577$ ile karşılaştırın.
 :::
 
 ::: exercise exr:ldev-chernoff-100 {level=1}
 $S_{100}$, hilesiz bir madenî paranın $100$ atışındaki tura sayısı olsun.
 
-1. $\mathbb{P}(S_{100} \ge 60)$ olasılığını Chebyshev eşitsizliğiyle (@thm:chebyshev-inequality), Chernoff sınırıyla ve Hoeffding eşitsizliğiyle sınırlayın. Üç sınırı $0.028444$ olan kesin değerle karşılaştırın.
+1. $\mathbb{P}(S_{100} \ge 60)$ olasılığını Chebyshev eşitsizliğiyle (@thm:chebyshev-inequality), Chernoff sınırıyla ve Hoeffding eşitsizliğiyle sınırlayın. Üç sınırı, kesin değer olan $0.028444$ ile karşılaştırın.
 2. Hilesiz bir madenî para için Chernoff sınırının Hoeffding sınırından hiçbir zaman büyük olmadığını gösterin.
 :::
 
@@ -24,7 +24,7 @@ $S_{100}$, hilesiz bir madenî paranın $100$ atışındaki tura sayısı olsun.
 Ortalaması $1$ olan $n$ bağımsız Poisson değişkeninin toplamı, ortalaması $n$ olan bir Poisson değişkenidir.
 
 1. Ortalaması $20$ olan Poisson dağılımlı $N$ için $\mathbb{P}(N \le 10)$ olasılığını sınırlamak üzere, ortalaması $1$ olan Poisson dağılımının oran fonksiyonunu kullanın.
-2. Sınırı $0.010812$ olan kesin değerle karşılaştırın. Sınır kaç kat büyüktür?
+2. Sınırı, kesin değer olan $0.010812$ ile karşılaştırın. Sınır, kesin değerin kaç katıdır?
 :::
 
 ::: exercise exr:ldev-exponential-rate {level=2}
@@ -32,7 +32,7 @@ $X_1, X_2, \ldots$, $\operatorname{Exp}(1)$ dağılımlı bağımsız ve aynı d
 
 1. $\Lambda$ fonksiyonunu ve tanım kümesini hesaplayın. Her $x > 0$ için $I(x) = x - 1 - \log x$ olduğunu gösterin.
 2. $\mathbb{P}(S_n \ge 2n) \le e^{-n(1 - \log 2)}$ olduğunu gösterin.
-3. $S_n$, oranı $1$ olan bir Poisson sürecinin $n$. varış zamanıdır. Bunu kullanarak $\mathbb{P}(S_n \ge 2n)$ olasılığını bir Poisson olasılığı olarak yazın ve $n = 10$ ile $n = 100$ için sınırla karşılaştırın. $n = 10$ için sınırı @exr:ldev-poisson-cgf alıştırmasındaki sınırla karşılaştırın ve iki sınırın neden aynı olduğunu açıklayın.
+3. $S_n$, hızı $1$ olan bir Poisson sürecinin $n$. varış zamanıdır. Bunu kullanarak $\mathbb{P}(S_n \ge 2n)$ olasılığını bir Poisson olasılığı olarak yazın ve $n = 10$ ile $n = 100$ için sınırla karşılaştırın. $n = 10$ için sınırı @exr:ldev-poisson-cgf alıştırmasındaki sınırla karşılaştırın ve iki sınırın neden aynı olduğunu açıklayın.
 :::
 
 ::: exercise exr:ldev-poisson-tilt {level=2}
@@ -52,7 +52,7 @@ $k = 1, 2, \ldots$ için $\mathbb{P}(X = k) = c/k^3$ olsun; burada $c = 1/\sum_k
 ::: exercise exr:ldev-type-count {level=2}
 1. $6$ harfli bir alfabede uzunluğu $10$ olan $3003$ tip bulunduğunu kontrol edin.
 2. Hilesiz madenî para ve $n = 10$ için $\nu = (0.4, 0.6)$ olmak üzere $\mathbb{P}(L_{10} = \nu)$ değerini hesaplayın ve @eq:ldev-types içindeki sınırları kontrol edin.
-3. $k$ harfli bir alfabede uzunluğu $n$ olan en çok $(n + 1)^{k - 1}$ tip bulunduğunu gösterin ve @eq:ldev-types içindeki alt sınırı $(n + 1)^{-(k - 1)} e^{-nH(\nu \mid \mu)}$ biçimine getirin.
+3. $k$ harfli bir alfabede uzunluğu $n$ olan en çok $(n + 1)^{k - 1}$ tip bulunduğunu gösterin ve @eq:ldev-types içindeki alt sınırı $(n + 1)^{-(k - 1)} e^{-nH(\nu \mid \mu)}$ biçiminde iyileştirin.
 :::
 
 ::: exercise exr:ldev-sixes {level=2}
@@ -67,7 +67,7 @@ Hilesiz bir zarı $n$ kez atın ve $\Gamma = \{\nu \in \Delta : \nu_6 \ge \frac1
 $p = 0.1$ ve $x = 0.2$ olsun.
 
 1. Bernoulli oran fonksiyonu $I(x)$ değerini ve @eq:ldev-hoeffding-rate içindeki Hoeffding oranı $2(x - p)^2$ değerini hesaplayın.
-2. $\mathbb{P}(S_{100} \ge 20)$ üzerindeki iki sınırı $0.0019786$ olan kesin değerle karşılaştırın.
+2. $\mathbb{P}(S_{100} \ge 20)$ üzerindeki iki sınırı, kesin değer olan $0.0019786$ ile karşılaştırın.
 3. $x \to p$ iken $I(x)/(2(x - p)^2) \to 1/(4p(1 - p))$ olduğunu gösterin. Hoeffding oranı neden yalnızca $p$, $\frac12$'e yakınken gerçek orana yakındır?
 :::
 

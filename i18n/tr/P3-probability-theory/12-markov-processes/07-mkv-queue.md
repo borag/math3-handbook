@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Müşteriler tek bir sunucuya dakikada $\lambda = 2$ oranlı bir Poisson süreci olarak gelir. Hizmet süreleri bağımsızdır ve $\operatorname{Exp}(\mu)$, $\mu = 3$ dağılımına sahiptir. Müşteriler bir sırada bekler ve varış sırasına göre hizmet alır. Go dilindeki `MM1` fonksiyonu bu kuyruğu boş başlangıçtan, $9$ tohumuyla çalıştırır.
+Müşteriler tek bir sunucuya hızı dakikada $\lambda = 2$ olan bir Poisson süreci olarak gelir. Hizmet süreleri bağımsızdır ve $\operatorname{Exp}(\mu)$, $\mu = 3$ dağılımına sahiptir. Müşteriler bir sırada bekler ve varış sırasına göre hizmet alır. Go dilindeki `MM1` fonksiyonu bu kuyruğu boş başlangıçtan, $9$ tohumuyla çalıştırır.
 
 | çalıştırma süresi | ortalama sayı $L$ | ortalama süre $W$ | dakikadaki varış | sistemde $0, 1, 2, 3, 4$ kişi olan zaman oranı |
 | --- | --- | --- | --- | --- |
 | $10^3$ | $1.7278$ | $0.8762$ | $1.9720$ | $0.3682$, $0.2225$, $0.1473$, $0.0927$, $0.0626$ |
 | $10^6$ | $1.9958$ | $0.9986$ | $1.9986$ | $0.3339$, $0.2222$, $0.1479$, $0.0986$, $0.0658$ |
 
-Oranlar $\frac13 (\frac23)^k$ değerine yaklaşır, ortalama sayı $2$'ye yaklaşır ve ortalama süre $1$'e yaklaşır. İki çalıştırmada da varış oranı ile $W$'nin çarpımı $L$'ye $0.0002$'den daha yakındır. Bu kısım üç olguyu açıklar.
+Oranlar $\frac13 (\frac23)^k$ değerine yaklaşır, ortalama sayı $2$'ye yaklaşır ve ortalama süre $1$'e yaklaşır. İki çalıştırmada da varış hızı ile $W$'nin çarpımı $L$'ye $0.0002$'den daha yakındır. Bu kısım üç olguyu açıklar.
 
 ::: algorithm alg:mkv-mm1 (Olay güdümlü bir M/M/1 kuyruğu)
 ```go file=examples/P3/markov/markov.go region=mm1
@@ -70,7 +70,7 @@ func MM1(rng *rand.Rand, lambda, mu, T float64) (meanQ, meanW, rate float64, fra
 ```
 :::
 
-$Q_t$, $t$ anında sistemdeki müşteri sayısı olsun; hizmet alan müşteri de buna dâhildir. Bu, **M/M/1 kuyruğu** (M/M/1 queue) olarak adlandırılır: ilk M varışlerin belleksiz olduğunu, ikinci M hizmetlerin belleksiz olduğunu, $1$ ise sunucu sayısını söyler. $k \ge 1$ durumunda bir sonraki varış $\operatorname{Exp}(\lambda)$ dağılımlı bir süre sonra olur. Süren hizmet de bağımsız ve $\operatorname{Exp}(\mu)$ dağılımlı bir süre sonra biter. Bu, belleksiz özellikten çıkar (P1, @thm:exponential-memoryless). İkisinden ilki $\operatorname{Exp}(\lambda + \mu)$ dağılımlı bir süre sonra gelir ve $\lambda / (\lambda + \mu)$ olasılıkla bir varıştır (@prop:mkv-superposition). Demek ki $(Q_t)$, $\lambda_k = \lambda$ ve $\mu_k = \mu$ olan bir doğum-ölüm zinciridir. Oranları $\lambda + \mu$ ile sınırlıdır, bu yüzden @def:mkv-continuous-chain içindeki kurulum $\{0, 1, 2, \ldots\}$ sonsuz kümesinde de çalışır.
+$Q_t$, $t$ anında sistemdeki müşteri sayısı olsun; hizmet alan müşteri de buna dâhildir. Bu, **M/M/1 kuyruğu** (M/M/1 queue) olarak adlandırılır: ilk M varışların belleksiz olduğunu, ikinci M hizmetlerin belleksiz olduğunu, $1$ ise sunucu sayısını söyler. $k \ge 1$ durumunda bir sonraki varış $\operatorname{Exp}(\lambda)$ dağılımlı bir süre sonra olur. Süren hizmet de bağımsız ve $\operatorname{Exp}(\mu)$ dağılımlı bir süre sonra biter. Bu, belleksiz özellikten çıkar (P1, @thm:exponential-memoryless). İkisinden ilki $\operatorname{Exp}(\lambda + \mu)$ dağılımlı bir süre sonra gelir ve $\lambda / (\lambda + \mu)$ olasılıkla bir varıştır (@prop:mkv-superposition). Demek ki $(Q_t)$, $\lambda_k = \lambda$ ve $\mu_k = \mu$ olan bir doğum-ölüm zinciridir. Hızları $\lambda + \mu$ ile sınırlıdır, bu yüzden @def:mkv-continuous-chain içindeki kurulum $\{0, 1, 2, \ldots\}$ sonsuz kümesinde de çalışır.
 
 ::: theorem thm:mkv-mm1 (M/M/1 kuyruğu)
 $\rho = \lambda / \mu$ olsun. $\rho < 1$ ise $\pi Q = 0$ koşulunu sağlayan tek bir $\pi$ dağılımı vardır; bu, geometrik dağılımdır:
@@ -101,9 +101,9 @@ $$ \sum_{i \le D(T)} W_i \le \int_0^T Q_t \, dt \le \sum_{i \le A(T)} W_i . $$
 $a_n / n \to 1 / \lambda$ olduğundan $A(T) / T \to \lambda$ olur, bu yüzden sağ tarafın $T$'ye oranı $\lambda W$'ye yakınsar. $\frac1n \sum_{i \le n} W_i$ yakınsadığı için $W_n / n \to 0$ olur, dolayısıyla ayrılış zamanları $a_n + W_n$ için de $(a_n + W_n) / n \to 1 / \lambda$ sağlanır. Böylece $D(T) / T \to \lambda$ olur ve sol tarafın $T$'ye oranı da $\lambda W$'ye yakınsar.
 :::
 
-$\rho < 1$ olan M/M/1 kuyruğu için $L = \rho / (1 - \rho)$'dır ve varış oranı $\lambda$'dır. P4'ün ergodik teorisi, sistemdeki sürelerin $W$ ortalamasının var olduğunu da gösterir. Bunu kabul edersek önerme şunu verir:
+$\rho < 1$ olan M/M/1 kuyruğu için $L = \rho / (1 - \rho)$'dır ve varış hızı $\lambda$'dır. P4'ün ergodik teorisi, sistemdeki sürelerin $W$ ortalamasının var olduğunu da gösterir. Bunu kabul edersek önerme şunu verir:
 $$ W = \frac{L}{\lambda} = \frac{1}{\mu - \lambda} . $$
-$\lambda = 2$ ve $\mu = 3$ için bu değer $1$'dir; uzun çalıştırmada $0.9986$ bulunmuştu. İspattaki eşitsizlikler her $T$ için geçerlidir, bu yüzden $L$ ile varış oranı ve $W$'nin çarpımı yalnızca $T$ anında hâlâ sistemde olan müşteriler kadar farklıdır. Tabloda bu kadar yakın çıkmalarının nedeni budur.
+$\lambda = 2$ ve $\mu = 3$ için bu değer $1$'dir; uzun çalıştırmada $0.9986$ bulunmuştu. İspattaki eşitsizlikler her $T$ için geçerlidir, bu yüzden $L$ ile varış hızı ve $W$'nin çarpımı yalnızca $T$ anında hâlâ sistemde olan müşteriler kadar farklıdır. Tabloda bu kadar yakın çıkmalarının nedeni budur.
 
 P4 daha da ileri gider. Bir sunucudan ayrılan müşterilerin başka bir sunucuya katıldığı kuyruk ağlarını ve genel varış ve hizmet dağılımlı kuyrukları ele alır. Bunlar Markov zinciri değildir ve Q-matrisinin yerini yenileme teorisi alır.
 

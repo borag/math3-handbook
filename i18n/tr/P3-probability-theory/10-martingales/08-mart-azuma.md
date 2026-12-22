@@ -47,7 +47,7 @@ Go fonksiyonu `EmptyBins`, tohum $6$ ile $100$ topu $100$ kutuya $100\,000$ kez 
 Sınır Gauss biçimindedir ama ölçeği yanlıştır: topların çoğu taşındığında $Z$'yi değiştirmez ve standart sapma $10$ değil $3.1$'dir. @fig:mart-azuma içindeki resim, sınırı üstel ölçekte keskin olduğu adil yürüyüşle ve boş kutularla karşılaştırır.
 
 ::: figure fig:mart-azuma {fig=p3-mart-azuma width=1.0 panels=2}
-Her biri $1$ ile sınırlı $n = 100$ artım için Azuma-Hoeffding sınırı $e^{-s^2/200}$, logaritmik ölçekte. (a) Adil yürüyüşün kesin kuyruğu $\mathbb{P}(S_{100} \ge s)$ (noktalar): sınırın hızıyla düşer. (b) $100$ topun $100$ kutuya atılmasında boş kutu sayısı $Z$'nin kuyruğu; numpy tohumu $12$ ile $20\,000$ atıştan (noktalar). Sınır geçerlidir ama gerçekten çok uzaktır, çünkü $Z$'nin standart sapması $3.1$'dir.
+Her biri $1$ ile sınırlı $n = 100$ artım için Azuma-Hoeffding sınırı $e^{-s^2/200}$, logaritmik ölçekte. (a) Adil yürüyüşün kesin kuyruğu $\mathbb{P}(S_{100} \ge s)$ (noktalar): sınırın hızıyla düşer. (b) $100$ topun $100$ kutuya atılmasında boş kutu sayısı $Z$'nin kuyruğu; numpy tohumu $12$ ile $20\,000$ atıştan (noktalar). Sınır geçerlidir ama gerçek değerlerden çok uzaktır, çünkü $Z$'nin standart sapması $3.1$'dir.
 :::
 
 ## Kombinatoryal kullanımlar

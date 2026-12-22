@@ -102,7 +102,7 @@ $(a, a + 1]$ aralıkları da yeter. $H = F_\mu - F_\nu$ olsun. Varsayım her $a$
 :::
 
 ::: solution exr:pspace-completion
-$N$, dışında $X = Y$ olan bir sıfır olasılıklı olay olsun. O zaman $\{ Y \in B \} = (\{ X \in B \} \setminus N) \cup (\{ Y \in B \} \cap N)$. İlk küme bir olaydır. İkincisi sıfır ölçülü $N$ olayının bir alt kümesidir, uzay tam olduğu için bir olaydır. Örnekte $\{2, 3\}$ sıfır ölçülü bir olaydır. $Y = \mathbf{1}_{\{2\}}$ dönüşümü bunun dışında $X = 0$'a eşittir ama $\{ Y = 1 \} = \{2\}$ kümesi $\mathcal{F}$ içinde değildir.
+$N$, dışında $X = Y$ olan bir sıfır olasılıklı olay olsun. O zaman $\{ Y \in B \} = (\{ X \in B \} \setminus N) \cup (\{ Y \in B \} \cap N)$. İlk küme bir olaydır. İkincisi sıfır olasılıklı $N$ olayının bir alt kümesidir, uzay tam olduğu için o da bir olaydır. Örnekte $\{2, 3\}$ sıfır olasılıklı bir olaydır. $Y = \mathbf{1}_{\{2\}}$ dönüşümü bunun dışında $X = 0$'a eşittir ama $\{ Y = 1 \} = \{2\}$ kümesi $\mathcal{F}$ içinde değildir.
 :::
 
 ::: solution exr:pspace-doob-dynkin-vector
@@ -119,7 +119,7 @@ $\sigma(Y) = \sigma(X)$ ise lemma, Borel $g$ ve $h$ ile $Y = g(X)$ ve $X = h(Y)$
 ::: solution exr:pspace-cylinder-sigma
 1. $n \le m$ ise $C(a_1, \ldots, a_n)$ ve $C(b_1, \ldots, b_m)$ silindir kümeleri, $i \le n$ için $a_i = b_i$ olduğunda $C(b_1, \ldots, b_m)$ içinde, aksi hâlde $\emptyset$ içinde kesişir.
 2. Boş kümeyle birlikte silindir kümeleri, $\mathcal{C}$'yi üreten bir π-sistemi oluşturur, bu yüzden @thm:pspace-law-unique gereğince $\mathbb{P} = \mathbb{Q}$.
-3. $\mathcal{D}$, $D^{-1}(A)$ Borel olan $A$'ların ailesi olsun. Bu bir σ-cebirdir ve ters görüntüleri dyadik aralıklar olan silindir kümelerini içerir. Yani $\mathcal{C} \subseteq \mathcal{D}$. Karşıt yön için, $\Omega$'nın her tek noktası onu içeren silindir kümelerinin kesişimidir, yani $\mathcal{C}$ içindedir. Böylece sayılabilir $\Omega \setminus \Omega'$ kümesinin her alt kümesi $\mathcal{C}$ içindedir ve $\Omega'$ da öyledir. $\mathcal{G}$, $D(B) \in \mathcal{C}$ olan Borel $B \subseteq [0, 1)$ ailesi olsun. $D$, $\Omega'$ üzerine birebir örten bir dönüşüm olduğundan $D(B^c) = \Omega' \setminus D(B)$ ve $D(\bigcup B_n) = \bigcup D(B_n)$. Yani $\mathcal{G}$ bir σ-cebirdir. Diyadik aralıkları içerir ve bunların görüntüleri $\Omega'$ ile kesiştirilmiş silindir kümeleridir. Böylece $\mathcal{G}$ bütün Borel kümelerini içerir. Son olarak $A \in \mathcal{D}$ için $A = D(D^{-1}(A)) \cup (A \setminus \Omega')$ kümesi $\mathcal{C}$ içindedir.
+3. $\mathcal{D}$, $D^{-1}(A)$ Borel olan $A$'ların ailesi olsun. Bu bir σ-cebirdir ve ters görüntüleri dyadik aralıklar olan silindir kümelerini içerir. Yani $\mathcal{C} \subseteq \mathcal{D}$. Karşıt yön için, $\Omega$'nın her tek noktası onu içeren silindir kümelerinin kesişimidir, yani $\mathcal{C}$ içindedir. Böylece sayılabilir $\Omega \setminus \Omega'$ kümesinin her alt kümesi $\mathcal{C}$ içindedir ve $\Omega'$ da öyledir. $\mathcal{G}$, $D(B) \in \mathcal{C}$ olan Borel $B \subseteq [0, 1)$ ailesi olsun. $D$, $\Omega'$ üzerine birebir örten bir dönüşüm olduğundan $D(B^c) = \Omega' \setminus D(B)$ ve $D(\bigcup B_n) = \bigcup D(B_n)$. Yani $\mathcal{G}$ bir σ-cebirdir. Dyadik aralıkları içerir ve bunların görüntüleri $\Omega'$ ile kesiştirilmiş silindir kümeleridir. Böylece $\mathcal{G}$ bütün Borel kümelerini içerir. Son olarak $A \in \mathcal{D}$ için $A = D(D^{-1}(A)) \cup (A \setminus \Omega')$ kümesi $\mathcal{C}$ içindedir.
 :::
 
 ::: solution exr:pspace-flip-vitali
@@ -152,7 +152,7 @@ $k$ atışla örnekleyici, $k$-ıncı aşamadaki $2^k$ aralığın her birinin $
 :::
 
 ::: solution exr:pspace-lean
-İlk yön, Mathlib'in Doob-Dynkin lemması olan `Measurable.exists_eq_measurable_comp` ile gelir ve hedefin, $\mathbb{R}$ gibi, standart bir Borel uzayı olmasını ister. İkinci yön, ölçülebilir bir $g$ ile $X$'in bileşkesini alır ve bu bileşke `comap_measurable` ile $\sigma(X)$ için ölçülebilirdir.
+İlk yön, Mathlib'in Doob-Dynkin lemması olan `Measurable.exists_eq_measurable_comp` ile gelir ve hedefin, $\mathbb{R}$ gibi, standart bir Borel uzayı olmasını ister. İkinci yön, ölçülebilir bir $g$ ile $X$'in bileşkesini alır; $X$, `comap_measurable` gereğince $\sigma(X)$'e göre ölçülebilirdir.
 
 ```lean
 open MeasureTheory

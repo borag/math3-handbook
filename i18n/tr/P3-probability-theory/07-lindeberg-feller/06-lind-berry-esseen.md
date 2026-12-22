@@ -84,7 +84,7 @@ $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \
 $\rho \ge 1$ ve $n \ge 10$ olduğundan $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. Üç sabit $0.3761$, $0.2013$ ve $2.2858$'dir ve toplamları $2.8632 < 3$'tür.
 :::
 
-$3$ sabiti en iyisi değildir. Esseen'in ilk ispatı $7.59$ verdi [@esseen1942]. Çok daha fazla emekle Shevtsova sabiti $0.4748$'e indirdi [@shevtsova2011] ve P1 onun sonucunu aktarır. Bütün dağılımlar için $0.4097$'nin altında hiçbir sabit geçerli değildir.
+$3$ sabiti en iyisi değildir. Esseen'in ilk ispatı $7.59$ verdi [@esseen1942]. Çok daha fazla emekle Shevtsova sabiti $0.4748$'e indirdi [@shevtsova2011] ve P1 onun sonucunu aktarır. $0.4097$'nin altındaki hiçbir sabit bütün dağılımlar için birden geçerli değildir.
 
 Aynı yöntem, dağılımları farklı bağımsız terimler için de işler. O zaman $\rho/(\sigma^3 \sqrt{n})$ yerine, @def:lind-lyapunov tanımındaki Lyapunov oranı $\rho_n = \sum_k \mathbb{E} \lvert X_{n,k} \rvert^3$ ($\delta = 1$ ile) gelir. Feller bu biçimde $6 \rho_n$ sınırını ispatlar [@feller1971]. @ex:lind-cycles-clt örneğindeki devirler için $d_n/\rho_n$ oranı, $n = 10, 10^2, \ldots, 10^5$ için $0.3254$, $0.3007$, $0.2873$, $0.2773$ ve $0.2756$'dır. Yani devir sayısına normal yaklaşımın hatası yaklaşık $0.28 \rho_n$'dir ve $n = 10^5$ için $\rho_n$ değeri $0.29$'dur. @fig:lind-opening içindeki resim ikisini de gösterir.
 

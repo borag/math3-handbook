@@ -49,7 +49,7 @@ $S_n = X_1 + \cdots + X_n$ olsun.
 
 2. Bu, 1. maddenin $n = k = 2$ için hâlidir. $\mathbb{P}(X_1 = 1) = \frac12$ olduğundan çarpım kuralı $\frac14$ verirdi.
 
-3. $(X_1, \ldots, X_n)$ değişkeni ayrıktır. 1. madde gereğince, $k$ tane 1 içeren $\{X_1 = x_1, \ldots, X_n = x_n\}$ olayında koşullu olasılık şudur:
+3. $(X_1, \ldots, X_n)$ değişkeni kesiklidir. 1. madde gereğince, $k$ tane 1 içeren $\{X_1 = x_1, \ldots, X_n = x_n\}$ olayında koşullu olasılık şudur:
 $$ \frac{(k + 1)! \, (n - k)!/(n + 2)!}{k! \, (n - k)!/(n + 1)!} = \frac{k + 1}{n + 2} . $$
 
 4. $t \in (0, 1)$ için, $G = \{U \le t\}$ ile @eq:cexp-defining ve @eq:cexp-bias-model eşitlikleri $\mathbb{P}(U \le t, X_1 = x_1, \ldots, X_n = x_n) = \int_0^t u^k (1 - u)^{n - k} \, du$ verir. 1. maddeye bölün.

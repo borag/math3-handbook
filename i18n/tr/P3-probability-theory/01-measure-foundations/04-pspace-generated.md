@@ -69,7 +69,7 @@ $X_1$ ve $X_2$ iki zarda gelen sayılar, $S = X_1 + X_2$ ve $M = \max(X_1, X_2)$
 :::
 
 ::: pitfall pit:pspace-sigma-values (σ-cebir değerleri değil, hücreleri görür)
-$\sigma(X)$ σ-cebiri yalnızca $\{ X = x \}$ hücrelerine ve bunların nasıl gruplandığına bağlıdır, değerlere bağlı değildir. $\varphi$, tersi de Borel olan $\mathbb{R}$'nin bir Borel birebir örten dönüşümüyse $\sigma(\varphi(X)) = \sigma(X)$ olur. Yani $\sigma(X) = \sigma(X^3) = \sigma(e^X)$. Ama $\sigma(X^2)$ daha küçük olabilir, çünkü $X^2$, @fig:pspace-partition içindeki resimde $|X|$'in yaptığı gibi $x$ ile $-x$ hücrelerini birleştirir. “$\sigma(Y) \subseteq \sigma(X)$” ifadesini “$Y$, $X$'ten küçüktür” diye okumayın. Bu ifade, $Y$'nin $X$'in bir fonksiyonu olduğunu söyler.
+$\sigma(X)$ σ-cebiri yalnızca $\{ X = x \}$ hücrelerine ve bunların nasıl gruplandığına bağlıdır, değerlere bağlı değildir. $\varphi$, $\mathbb{R}$'nin tersi de Borel olan birebir örten bir Borel dönüşümüyse $\sigma(\varphi(X)) = \sigma(X)$ olur. Yani $\sigma(X) = \sigma(X^3) = \sigma(e^X)$. Ama $\sigma(X^2)$ daha küçük olabilir, çünkü $X^2$, @fig:pspace-partition içindeki resimde $|X|$'in yaptığı gibi $x$ ile $-x$ hücrelerini birleştirir. “$\sigma(Y) \subseteq \sigma(X)$” ifadesini “$Y$, $X$'ten küçüktür” diye okumayın. Bu ifade, $Y$'nin $X$'in bir fonksiyonu olduğunu söyler.
 :::
 
 ::: check chk:pspace-generated

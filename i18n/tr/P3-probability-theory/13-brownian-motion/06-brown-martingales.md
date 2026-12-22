@@ -43,7 +43,7 @@ $n \to \infty$ iken $\sigma_n \downarrow \tau$ olur, bu yüzden süreklilik gere
 Şimdi $N \to \infty$ olsun. $\lvert B_{\tau \wedge N} \rvert \le \max(a, b)$ ve $\tau < \infty$ olduğundan, solda baskın yakınsaklık teoremi, sağda monoton yakınsaklık teoremi $\mathbb{E}[B_\tau] = 0$ ve $\mathbb{E}[B_\tau^2] = \mathbb{E}[\tau]$ sonuçlarını verir. $q = \mathbb{P}(B_\tau = -a)$ olsun. O zaman $-aq + b(1 - q) = 0$, yani $q = b/(a + b)$ olur ve $\mathbb{E}[\tau] = a^2 q + b^2 (1 - q) = ab$ bulunur.
 :::
 
-İspat bir örüntü gösterir: bir ızgarada durdurun, Bölüm 10'daki ayrık teoremi kullanın ve süreklilikten yararlanarak ızgara inceliğini $0$'a götürün. Adımları $c$ ile sınırlı bir yürüyüş için @prop:mart-exit-time yalnızca ortalama çıkış zamanı için sınırlar verir, çünkü yürüyüş uçları aşabilir. Sürekli bir yol uçları aşmaz, bu yüzden sınırlar bir eşitliğe dönüşür.
+İspat bir örüntü gösterir: bir ızgarada durdurun, Bölüm 10'daki ayrık teoremi kullanın ve süreklilikten yararlanarak ızgara inceliğini $0$'a götürün. Adımları $c$ ile sınırlı bir yürüyüş için @prop:mart-exit-time ortalama çıkış zamanı için yalnızca sınırlar verir, çünkü yürüyüş uçları aşabilir. Sürekli bir yol uçları aşmaz, bu yüzden sınırlar bir eşitliğe dönüşür.
 
 ## Bir yürüyüşün maksimumu
 
@@ -107,6 +107,6 @@ Bunu ispatsız veriyoruz. Bir ispat, Brown yolunu $a$'ya ilk uğradığı anda y
 
 ::: check chk:brown-martingales
 1. $(-1, 3)$ aralığından çıkış için $\mathbb{P}(B_\tau = 3)$ ve $\mathbb{E}[\tau]$ değerlerini bulun.
-2. @thm:brown-walk-reflection teoreminin üçüncü formülünü kullanarak $\mathbb{P}(M_4 = 1)$ değerini bulun ve $16$ yolu sıralayarak kontrol edin.
+2. @thm:brown-walk-reflection teoreminin üçüncü formülünü kullanarak $\mathbb{P}(M_4 = 1)$ değerini bulun ve $16$ yolu listeleyerek kontrol edin.
 3. @prop:brown-maximum önermesini kullanarak $\mathbb{P}(\max_{s \le 4} B_s \ge 2)$ değerini $\Phi$ cinsinden bulun.
 :::

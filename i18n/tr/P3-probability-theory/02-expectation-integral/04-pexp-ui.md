@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Son kısım, bir $K$ düzeyinin üstündeki kütleyi ölçtü. Tek bir integrallenebilir değişken için bu kütle, $K$ büyüdükçe $0$'a yakınsar. Bir aile için ise bu kütlenin bütün üyelerde aynı hızla $0$'a yakınsamasını isteriz.
+Önceki kısım, bir $K$ düzeyinin üstündeki kütleyi ölçtü. Tek bir integrallenebilir değişken için bu kütle, $K$ büyüdükçe $0$'a yakınsar. Bir aile için ise bu kütlenin bütün üyelerde aynı hızla $0$'a yakınsamasını isteriz.
 
 ::: example ex:pexp-ui-three-families (Üç ailenin kuyruk ortalamaları)
-$n \ge 1$ ile indekslenen üç aile alın: $n \, \mathbf{1}\{U < 1/n\}$ sivri uçları, $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ daha küçük sivri uçları ve $x \ge 1$ için $\mathbb{P}(X_n > x) = x^{-a}$ olan, $a = 1 + 1/n$ ile verilen Pareto değişkenleri. $n = 1, 2, 4, \ldots, 1024$ için program $10$, $11$ ve $12$ tohumlarıyla $X_n$'nin $200\,000$ değerini çeker ve $n$ üzerinden en büyük kuyruk ortalamasını $\mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ alır. Kesin değerler parantez içindedir.
+$n \ge 1$ ile indislenen üç aile alın: $n \, \mathbf{1}\{U < 1/n\}$ sivri uçları, $\sqrt{n} \, \mathbf{1}\{U < 1/n\}$ daha küçük sivri uçları ve $x \ge 1$ için $\mathbb{P}(X_n > x) = x^{-a}$ olan, $a = 1 + 1/n$ ile verilen Pareto değişkenleri. $n = 1, 2, 4, \ldots, 1024$ için program $10$, $11$ ve $12$ tohumlarıyla $X_n$'nin $200\,000$ değerini çeker ve $n$ üzerinden en büyük kuyruk ortalamasını $\mathbb{E}[|X_n| \mathbf{1}\{|X_n| > K\}]$ alır. Kesin değerler parantez içindedir.
 
 | $K$ | sivri uçlar | daha küçük sivri uçlar | Pareto |
 | --- | --- | --- | --- |

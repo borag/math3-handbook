@@ -12,7 +12,7 @@ Martingal sözcüğü ilk olarak @sec:mart-fair-games içindeki iki katına çı
 
 Joseph Doob ilk yakınsaklık teoremlerini 1940'ta ispatladı [@doob1940]. 1953 tarihli kitabı [@doob1953] teoriye biçimini verdi: isteğe bağlı durdurma, ayrışım, maksimal ve $L^p$ eşitsizlikleri ile Bölüm 11'deki yakınsaklık teoremleri bu kitapta yer alır. Abraham Wald, verilerin yeterince açık olduğu anda duran ardışık testler için özdeşliğini 1944'te buldu [@wald1944].
 
-Wassily Hoeffding, bağımsız toplamlar için sınırlarını 1963'te ispatladı ve ispatın martingaller için de geçerli olduğunu belirtti [@hoeffding1963]. Kazuoki Azuma martingal biçimini 1967'de yayımladı [@azuma1967]. Eli Shamir ve Joel Spencer bunu 1987'de rastgele bir çizgenin kromatik sayısı için kullandı [@shamirspencer1987]. Bob Li, bir kelimenin bekleme süresi için kumarbazlar kumarhanesini 1980'de buldu [@li1980]. Leo Guibas ve Andrew Odlyzko aynı problemin üreten fonksiyonlarını 1981'de buldu [@guibasodlyzko1981].
+Wassily Hoeffding, bağımsız toplamlar için sınırlarını 1963'te ispatladı ve ispatın martingaller için de geçerli olduğunu belirtti [@hoeffding1963]. Kazuoki Azuma martingal biçimini 1967'de yayımladı [@azuma1967]. Eli Shamir ve Joel Spencer bunu 1987'de rastgele bir çizgenin kromatik sayısı için kullandı [@shamirspencer1987]. Bob Li, bir kelimenin bekleme süresi için kumarbazlar kumarhanesini 1980'de buldu [@li1980]. Leo Guibas ve Andrew Odlyzko aynı problemin üreteç fonksiyonlarını 1981'de buldu [@guibasodlyzko1981].
 
 ## Buradan nereye
 
@@ -20,7 +20,7 @@ Bölüm 11, $L^1$ içinde sınırlı martingallerin hemen hemen kesin yakınsad�
 
 ## Başka kitaplar
 
-David Williams (1991), teoriyi bahis yorumundan başlayarak ve çok sayıda alıştırmayla kurar [@williams1991, Bölüm 10 ile 14 arası]. Rick Durrett (2019), teoriyi çok sayıda uygulamayla verir [@durrett2019, Bölüm 4]. Noga Alon ve Joel Spencer (2016), kombinatorikte sınırlı farkları kullanır [@alon2016, Bölüm 7].
+David Williams (1991), teoriyi bahis yorumundan başlayarak ve çok sayıda alıştırmayla kurar [@williams1991, Bölüm 10-14]. Rick Durrett (2019), teoriyi çok sayıda uygulamayla verir [@durrett2019, Bölüm 4]. Noga Alon ve Joel Spencer (2016), kombinatorikte sınırlı farkları kullanır [@alon2016, Bölüm 7].
 
 ## Lean
 

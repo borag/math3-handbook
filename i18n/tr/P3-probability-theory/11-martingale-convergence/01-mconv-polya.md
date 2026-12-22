@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir torbada $r$ kırmızı ve $b$ mavi top olsun; $r, b \ge 1$ tam sayılardır. Her adımda düzgün olarak bir top çekeriz ve onu, kendi renginden bir top daha ekleyerek geri koyarız. $n$ çekilişten sonra torbada $n + r + b$ top vardır, bunların $R_n$ tanesi kırmızıdır ve $M_n = R_n / (n + r + b)$ olur. Buna **Pólya torbası** (Pólya's urn) denir. @ex:mart-polya içindeki gibi, geçmiş verildiğinde sonraki çekiliş $M_n$ olasılıkla kırmızıdır, dolayısıyla
+Bir torbada $r$ kırmızı ve $b$ mavi top olsun; $r, b \ge 1$ tam sayılardır. Her adımda eşit olasılıkla bir top çekeriz ve onu, kendi renginden bir top daha ekleyerek geri koyarız. $n$ çekilişten sonra torbada $n + r + b$ top vardır, bunların $R_n$ tanesi kırmızıdır ve $M_n = R_n / (n + r + b)$ olur. Buna **Pólya torbası** (Pólya's urn) denir. @ex:mart-polya içindeki gibi, geçmiş verildiğinde sonraki çekiliş $M_n$ olasılıkla kırmızıdır, dolayısıyla
 $$ \mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = \frac{R_n + M_n}{n + r + b + 1} = M_n , $$
 ve $(M_n)$, değerleri $[0, 1]$ aralığında olan bir martingaldir.
 
-## Çekişlerin dağılımı
+## Çekilişlerin dağılımı
 
-$k$ tanesi kırmızı olan $n$ çekilişlik bir dizi alalım. $i$-inci kırmızı çekiliş, torbada $r + i - 1$ kırmızı top varken gelir; $j$-inci mavi çekiliş de torbada $b + j - 1$ mavi top varken gelir. Çekişlerin sırası ne olursa olsun, top sayıları $r + b, \ldots, r + b + n - 1$ değerlerinden geçer. Bu yüzden dizinin olasılığı
+$k$ tanesi kırmızı olan $n$ çekilişlik bir dizi alalım. $i$-inci kırmızı çekiliş, torbada $r + i - 1$ kırmızı top varken gelir; $j$-inci mavi çekiliş de torbada $b + j - 1$ mavi top varken gelir. Çekilişlerin sırası ne olursa olsun, top sayıları $r + b, \ldots, r + b + n - 1$ değerlerinden geçer. Bu yüzden dizinin olasılığı
 $$ \frac{r (r + 1) \cdots (r + k - 1) \cdot b (b + 1) \cdots (b + n - k - 1)}{(r + b)(r + b + 1) \cdots (r + b + n - 1)} = \frac{B(r + k, \, b + n - k)}{B(r, b)} , $$
 olur; burada $B(x, y) = \Gamma(x) \Gamma(y) / \Gamma(x + y)$ beta fonksiyonudur. Bu olasılık yalnızca $k$'ye bağlıdır, yani çekilişler değiştirilebilirdir ve
 $$ \mathbb{P}(R_n = r + k) = \binom{n}{k} \frac{B(r + k, \, b + n - k)}{B(r, b)} , \qquad k = 0, \ldots, n . $$ {#eq:mconv-beta-binomial}
@@ -20,7 +20,7 @@ Bu, beta-binom dağılımıdır. $B(x, y) = \int_0^1 \theta^{x - 1} (1 - \theta)
 $$ \int_0^1 \theta^k (1 - \theta)^{n - k} \, \beta_{r,b}(\theta) \, d\theta , \qquad \beta_{r,b}(\theta) = \frac{\theta^{r-1} (1 - \theta)^{b-1}}{B(r, b)} . $$ {#eq:mconv-mixture}
 Yani çekilişler, yanlılığı $\Theta$ önce $\beta_{r,b}$ beta yoğunluğundan seçilen bir madenî paranın atışlarının dağılımına sahiptir. $r = b = 1$ için bu, @prop:cexp-random-bias içindeki düzgün yanlılıklı madenî paradır ve $\mathbb{P}(R_n = k + 1) = \frac{1}{n + 1}$ olur.
 
-::: algorithm alg:mconv-polya (Pólya torbası ve tam dağılımı)
+::: algorithm alg:mconv-polya (Pólya torbası ve kesin dağılımı)
 ```go file=examples/P3/mconv/mconv.go region=polya
 // PolyaPath runs Pólya's urn from r red and b blue balls for n draws. Each
 // draw picks a ball uniformly and returns it with one more ball of its

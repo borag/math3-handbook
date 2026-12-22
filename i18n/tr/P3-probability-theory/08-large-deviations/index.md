@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hilesiz bir madenî parayı $1000$ kez atın. Tura sayısı $500$ civarındadır ve merkezî limit teoremi ne kadar yakın olduğunu söyler: yaklaşık $0.95$ olasılıkla $500$'e en çok $\pm 31$ uzaklıktadır. $800$ ya da daha fazla tura gelme olasılığı nedir? Kesin cevap $8.2 \times 10^{-86}$'dır. Normal yaklaşım $1.4 \times 10^{-80}$ verir; bu $170\,000$ kat fazladır. $600$ ya da daha fazla tura için iki sayı iyi uyuşur, ama $800$ için merkezî limit teoremi beş büyüklük mertebesi kadar yanılır. @fig:ldev-opening, $n = 25, 50, \ldots, 1000$ için iki kuyruğu gösteriyor.
+Hilesiz bir madenî parayı $1000$ kez atın. Tura sayısı $500$ civarındadır ve merkezî limit teoremi ne kadar yakın olduğunu söyler: yaklaşık $0.95$ olasılıkla $500$'e en çok $\pm 31$ uzaklıktadır. $800$ ya da daha fazla tura gelme olasılığı nedir? Kesin cevap $8.2 \times 10^{-86}$'dır. Normal yaklaşım $1.4 \times 10^{-80}$ verir; bu, kesin cevabın $170\,000$ katıdır. $600$ ya da daha fazla tura için iki sayı iyi uyuşur, ama $800$ için merkezî limit teoremi beş büyüklük mertebesi kadar yanılır. @fig:ldev-opening, $n = 25, 50, \ldots, 1000$ için iki kuyruğu gösteriyor.
 
 ::: figure fig:ldev-opening {fig=p3-ldev-opening width=1.0 panels=2}
 Hilesiz bir madenî para için $x = 0.6$ ve $x = 0.8$ değerlerinde $p_n = \mathbb{P}(S_n \ge xn)$ kuyruğu. (a) $\log_{10} p_n$ değerinin $n$'ye göre grafiği: kesin kuyruk (noktalar), normal yaklaşım (kesikli çizgi) ve $e^{-n I(x)}$ Chernoff sınırı (düz çizgi). Burada $I$, @eq:ldev-coin-rate ile verilir. (b) $-\frac1n \log p_n$ üssü (noktalar), $I(x)$ değerine (düz çizgi) yaklaşır. Normal yaklaşımın limitteki üssü $2(x - \frac12)^2$'dir (kesikli çizgi) ve bu değer $x = 0.8$ için fazla küçüktür.

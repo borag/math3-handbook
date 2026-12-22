@@ -44,7 +44,7 @@ Devir dizisi için $\rho_n = \sum_{k \le n} \mathbb{E} \lvert I_k - 1/k \rvert^3
 :::
 
 ::: exercise exr:lind-binary-signs {level=2}
-$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun, $a_k = 2^k$ olsun ve $S_n = \sum_{k \le n} a_k \varepsilon_k$ ile $s_n^2 = \sum_{k \le n} 4^k$ olsun.
+$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız hilesiz işaretler olsun, $a_k = 2^k$ olsun ve $S_n = \sum_{k \le n} a_k \varepsilon_k$ ile $s_n^2 = \sum_{k \le n} 4^k$ olsun.
 
 1. Son terimin varyanstaki payının $\frac34$'e yakınsadığını gösterin; böylece Feller koşulu sağlanmaz.
 2. $S_n / 2^n$ değişkeninin dağılımının $\sum_{j=0}^{n-1} 2^{-j} \varepsilon_{j+1}$ ile aynı olduğunu ve bunun dağılımda $[-2, 2]$ üzerindeki düzgün dağılıma yakınsadığını gösterin. $\prod_j \cos(t/2^j)$ karakteristik fonksiyonunu ve $\sin 2u = 2 \sin u \cos u$ özdeşliğini kullanın.
@@ -132,7 +132,7 @@ Feller'in merkezî limit teoremi üzerine makalesini okuyun. Her terimin küçü
 :::
 
 ::: exercise exr:lind-lean {level=2 lean=true}
-Mathlib, aynı dağılıma sahip bağımsız gerçek değişkenler için merkezî limit teoremini `ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum` olarak ispatlar. Varsayımları şunlardır: limit için `HasLaw Y (gaussianReal 0 1)` dağılımı, ortalama $0$, ikinci moment $1$, bağımsızlık `iIndepFun X P` ve aynı dağılım `IdentDistrib (X i) (X 0) P P`. Bunu adil işaretlerden oluşan bir dizi için kullanın. İkinci momentin $1$ olduğunu ispatlamanız gerekir.
+Mathlib, aynı dağılıma sahip bağımsız gerçek değişkenler için merkezî limit teoremini `ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum` olarak ispatlar. Varsayımları şunlardır: limit için `HasLaw Y (gaussianReal 0 1)` dağılımı, ortalama $0$, ikinci moment $1$, bağımsızlık `iIndepFun X P` ve aynı dağılım `IdentDistrib (X i) (X 0) P P`. Bunu hilesiz işaretlerden oluşan bir dizi için kullanın. İkinci momentin $1$ olduğunu ispatlamanız gerekir.
 
 ```lean
 open MeasureTheory ProbabilityTheory Filter

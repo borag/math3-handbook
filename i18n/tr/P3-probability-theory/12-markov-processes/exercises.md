@@ -14,7 +14,7 @@ $P$, @ex:mkv-ar1 içindeki AR(1) zincirinin çekirdeği olsun ve $f(y) = y^2$, $
 :::
 
 ::: exercise exr:mkv-no-arrival {level=1}
-$(N_t)$, oranı $\lambda$ olan bir Poisson süreci olsun ve $s, t > 0$ sabit olsun.
+$(N_t)$, hızı $\lambda$ olan bir Poisson süreci olsun ve $s, t > 0$ sabit olsun.
 
 1. $[s, s + t]$ aralığında hiç varış olmaması olasılığını bulun.
 2. $t \to 0$ iken $\mathbb{P}(N_t \ge 2) / t \to 0$ olduğunu gösterin.
@@ -37,7 +37,7 @@ Bir makine $\operatorname{Exp}(\alpha)$ dağılımlı bir süre çalışır, son
 :::
 
 ::: exercise exr:mkv-superposition-race {level=2}
-$N^1$ ve $N^2$, oranları $\lambda_1$ ve $\lambda_2$ olan bağımsız Poisson süreçleri olsun. $N^2$'nin ilk varışından önce $N^1$'in varış sayısı $K$ için $r = \lambda_1 / (\lambda_1 + \lambda_2)$ olmak üzere $\mathbb{P}(K = k) = r^k (1 - r)$, $k \ge 0$ olduğunu gösterin.
+$N^1$ ve $N^2$, hızları $\lambda_1$ ve $\lambda_2$ olan bağımsız Poisson süreçleri olsun. $N^2$'nin ilk varışından önce $N^1$'in varış sayısı $K$ için $r = \lambda_1 / (\lambda_1 + \lambda_2)$ olmak üzere $\mathbb{P}(K = k) = r^k (1 - r)$, $k \ge 0$ olduğunu gösterin.
 :::
 
 ::: exercise exr:mkv-two-state-exp {level=2}
@@ -75,7 +75,7 @@ Bu alıştırma @thm:mkv-poisson-increments teoremini, P1, Bölüm 5'teki Bernou
 :::
 
 ::: exercise exr:mkv-colouring {level=3}
-Boyama teoremini ispatlayın. Oranı $\lambda$ olan bir Poisson sürecinin her noktası, $p_1, \ldots, p_m$ olasılıklarıyla ve bağımsız olarak $m$ renkten birini alır. $m$ rengin noktalarının, oranları $p_1 \lambda, \ldots, p_m \lambda$ olan bağımsız Poisson süreçleri oluşturduğunu gösterin.
+Boyama teoremini ispatlayın. Hızı $\lambda$ olan bir Poisson sürecinin her noktası, $p_1, \ldots, p_m$ olasılıklarıyla ve bağımsız olarak $m$ renkten birini alır. $m$ rengin noktalarının, hızları $p_1 \lambda, \ldots, p_m \lambda$ olan bağımsız Poisson süreçleri oluşturduğunu gösterin.
 :::
 
 ::: exercise exr:mkv-finite-queue {level=3}
@@ -94,13 +94,13 @@ Kolmogorov'un 1931 tarihli makalesi sürekli zamanlı süreçleri geçiş fonksi
 ::: exercise exr:mkv-gillespie-compute {level=2 compute=true}
 `examples/P3/markov` içindeki `Gillespie`, `TimeFractions` ve `Stationary` fonksiyonlarını @eq:mkv-q3 Q-matrisiyle kullanın.
 
-1. Zinciri $1$ durumundan (Go'da indeks $0$) $T = 10^4$ anına kadar $1$ ile $5$ arasındaki tohumlarla çalıştırın ve zaman oranlarını $\pi$ ile karşılaştırın.
+1. Zinciri $1$ durumundan (Go'da indis $0$) $T = 10^4$ anına kadar $1$'den $5$'e kadar olan tohumlarla çalıştırın ve zaman oranlarını $\pi$ ile karşılaştırın.
 2. Birim zamandaki sıçrama sayısını sayın ve $\sum_x \pi(x) q(x)$ ile karşılaştırın.
 3. Birinci maddeyi $T = 10^2$, $10^3$ ve $10^5$ ile tekrarlayın. En büyük hata $T$ ile nasıl değişiyor?
 :::
 
 ::: exercise exr:mkv-lean-poisson-sum {level=2 lean=true}
-Mathlib, iki bağımsız Poisson değişkeninin toplamının Poisson olduğunu `ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure` ile ispatlar. @prop:mkv-superposition gereğince bu, birleştirilmiş iki sürecin $1$ anındaki sayımıdır. Oranları $2$ ve $3$ olan durumu ispatlayın.
+Mathlib, iki bağımsız Poisson değişkeninin toplamının Poisson olduğunu `ProbabilityTheory.IndepFun.hasLaw_add_poissonMeasure` ile ispatlar. @prop:mkv-superposition gereğince bu, birleştirilmiş iki sürecin $1$ anındaki sayımıdır. Hızları $2$ ve $3$ olan durumu ispatlayın.
 
 ```lean
 open MeasureTheory ProbabilityTheory Real

@@ -25,7 +25,7 @@ reviewed_by: ""
 | $N(0, t)$ | ortalaması $0$ ve varyansı $t$ olan normal dağılım | @sec:brown-scaling-walks |
 | $\mu(t)$ | bir sürecin ortalama fonksiyonu | @sec:brown-definition |
 | $c(s, t)$ | bir sürecin kovaryans fonksiyonu | @sec:brown-definition |
-| $D_n$ | $[0, 1]$ içindeki $n$ düzeyindeki $k 2^{-n}$ ikili noktaları | @sec:brown-levy |
+| $D_n$ | $[0, 1]$ içindeki $n$ düzeyindeki $k 2^{-n}$ dyadik noktaları | @sec:brown-levy |
 | $s_0$, $s_{n,k}$ | Schauder fonksiyonları | @sec:brown-levy |
 | $Z_0$, $Z_{n,k}$ | Lévy serisinin normal katsayıları | @sec:brown-levy |
 | $F_n$ | Lévy serisinin $n$ düzeyindeki kısmı | @sec:brown-levy |

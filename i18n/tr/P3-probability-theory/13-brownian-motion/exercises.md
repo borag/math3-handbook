@@ -42,7 +42,7 @@ $X_0 = 0$ ve $t > 0$ için $X_t = t B_{1/t}$ olsun. $X$'in kovaryansını önce 
 $\pi$, $[0, t]$ aralığının uzunlukları $h_1, \ldots, h_n$ olan $n$ parçaya bir bölüntüsü olsun.
 
 1. $\mathbb{E}\, Q(B, \pi) = t$ ve $\operatorname{Var} Q(B, \pi) = 2 \sum_k h_k^2$ olduğunu gösterin.
-2. $n$ parçalı bölüntüler arasında en küçük varyansın düzgün bölüntüde, yani $2t^2/n$ değerinde olduğunu gösterin.
+2. $n$ parçalı bölüntüler arasında en küçük varyansın düzgün bölüntünün varyansı, yani $2t^2/n$ olduğunu gösterin.
 3. Bunu, $t = 1$ ve $n = 64$ için @sec:brown-paths kısmındaki $0.03171$ örneklem varyansıyla karşılaştırın.
 :::
 
@@ -109,7 +109,7 @@ $[0, 1]$ üzerinde $n$ adımlı $100\,000$ ızgara yolundan $\mathbb{P}(\max_{k 
 :::
 
 ::: exercise exr:brown-lean-increment {level=2 lean=true}
-Mathlib'de `ProbabilityTheory.IsPreBrownianReal B P`, $B$'nin ortalaması $0$ ve kovaryansı $\min(s, t)$ olan, `ℝ≥0` içindeki $t \ge 0$ ile indekslenmiş bir Gauss süreci olduğunu söyler. `variance_id_gaussianReal` lemması $N(0, v)$ dağılımının varyansının $v$ olduğunu söyler ve `IsPreBrownianReal.hasLaw_sub` bir artımın dağılımını verir. Bağımsız artımların ifadesini `#check` ile okuyun, sonra $\operatorname{Var}(B_t - B_s) = t - s$ olduğunu ispatlayın.
+Mathlib'de `ProbabilityTheory.IsPreBrownianReal B P`, $B$'nin ortalaması $0$ ve kovaryansı $\min(s, t)$ olan, `ℝ≥0` içindeki $t \ge 0$ ile indislenmiş bir Gauss süreci olduğunu söyler. `variance_id_gaussianReal` lemması $N(0, v)$ dağılımının varyansının $v$ olduğunu söyler ve `IsPreBrownianReal.hasLaw_sub` bir artımın dağılımını verir. Bağımsız artımların ifadesini `#check` ile okuyun, sonra $\operatorname{Var}(B_t - B_s) = t - s$ olduğunu ispatlayın.
 
 ```lean
 open MeasureTheory ProbabilityTheory

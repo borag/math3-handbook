@@ -28,7 +28,7 @@ $\Omega_B = [0, 1)$ kümesini Borel kümeleri ve Lebesgue ölçüsü $\lambda$ i
 
 İlk $n$ basamağın $a_1, \ldots, a_n$ olması olayı bir aralıktır:
 $$ \{ x : d_1(x) = a_1, \ldots, d_n(x) = a_n \} = \big[ k 2^{-n}, (k + 1) 2^{-n} \big), \qquad k = \sum_{i=1}^n a_i 2^{n-i} . $$ {#eq:pspace-dyadic}
-Uzunluğu $2^{-n}$'dir; @eq:pspace-fair koşulunun istediği değer budur. Bu, N6'daki ikili basamaklar teoreminin içeriğidir (@thm:fub-binary-digits): düzgün seçilen bir noktanın basamakları bağımsız adil atışlardır. @fig:pspace-cylinders içindeki resimde ağacın her yaprağı kendi aralığının üzerinde durur.
+Uzunluğu $2^{-n}$'dir; @eq:pspace-fair koşulunun istediği değer budur. Bu, N6'daki ikili basamaklar teoreminin içeriğidir (@thm:fub-binary-digits): düzgün seçilen bir noktanın basamakları bağımsız hilesiz atışlardır. @fig:pspace-cylinders içindeki resimde ağacın her yaprağı kendi aralığının üzerinde durur.
 
 ## Programın modeli
 
@@ -39,7 +39,7 @@ Uzunluğu $2^{-n}$'dir; @eq:pspace-fair koşulunun istediği değer budur. Bu, N
 ::: example ex:pspace-first-head-even (İlk tura çift sırada)
 $E$ olayı “ilk tura çift sırada gelir” olsun. Çarpım modelinde ilk tura, $k - 1$ sıfırlı $C(0, \ldots, 0, 1)$ silindirinde $k$-ıncı sıradadır ve bu silindirin olasılığı $2^{-k}$'dir. Bu silindirler ayrıktır ve $E$, çift $k$'lar üzerinden bunların birleşimidir. Böylece $E \in \mathcal{F}_A$ olur ve
 $$ \mathbb{P}_A(E) = \sum_{j \ge 1} 2^{-2j} = \frac{1/4}{1 - 1/4} = \frac13 . $$
-İkili basamaklar modelinde, $x$'in ilk $1$ basamağı $2^{-k} \le x < 2^{-k+1}$ olduğunda $k$-ıncı sıradadır. Bu yüzden $E$, çift $k$'lar üzerinden $[2^{-k}, 2^{-k+1})$ aralıklarının birleşimidir; @fig:pspace-opening içindeki (b) resminde olduğu gibi; toplam uzunluğu $\frac14 + \frac1{16} + \cdots = \frac13$'tür. $x = 0$ noktasında $1$ basamağı yoktur ve hiçbir aralıkta değildir; çarpım modelinde de bütün terimleri sıfır olan dizi, birleşimdeki hiçbir silindirde değildir. Her iki kümenin de olasılığı $0$'dır.
+İkili basamaklar modelinde, $x$'in ilk $1$ basamağı $2^{-k} \le x < 2^{-k+1}$ olduğunda $k$-ıncı sıradadır. Bu yüzden $E$, @fig:pspace-opening içindeki (b) resminde olduğu gibi, çift $k$'lar üzerinden $[2^{-k}, 2^{-k+1})$ aralıklarının birleşimidir; toplam uzunluğu $\frac14 + \frac1{16} + \cdots = \frac13$'tür. $x = 0$ noktasında $1$ basamağı yoktur ve hiçbir aralıkta değildir; çarpım modelinde de bütün terimleri sıfır olan dizi, birleşimdeki hiçbir silindirde değildir. Her iki kümenin de olasılığı $0$'dır.
 
 Paketin `TestThreeModels` testi, $1$ tohumuyla $64$ atışlık $n = 100\,000$ dizi çalıştırır. İlk tura bunların $0.33109$ oranında çift sırada geldi; beklenen $\frac13 = 0.33333$'tür. @fig:pspace-cylinders içindeki küme bunların $0.25128$ oranında ortaya çıktı; beklenen $0.25$'tir. $\frac13$ civarındaki bir sıklığın standart hatası $\sqrt{(1/3)(2/3)/n} = 0.0015$'tir ve ölçülen sıklık $\frac13$'ten $1.5$ standart hata uzaktadır.
 :::
@@ -60,12 +60,12 @@ Demek ki çarpım modeli vardır ve ikili basamaklar modeli, $D$ dönüşümü �
 
 Sonlu bir başlangıç parçası, “ilk atış tura ve üçüncü atış yazı” gibi olayları belirler. İlgi çeken birçok olayı hiçbir başlangıç parçası belirlemez. $S_n = \xi_1 + \cdots + \xi_n$, ilk $n$ atıştaki tura sayısı olsun. Turaların sıklığının $\frac12$'ye yakınsaması olayı şudur:
 $$ \Big\{ \frac{S_n}{n} \to \frac12 \Big\} = \bigcap_{k \ge 1} \bigcup_{N \ge 1} \bigcap_{n \ge N} \Big\{ \Big| \frac{S_n}{n} - \frac12 \Big| < \frac1k \Big\} . $$ {#eq:pspace-frequency-event}
-İçten okuyun: her $k$ için, bir $N$'den itibaren sıklık $\frac12$'ye $\frac1k$ kadar yakın kalır. Her $\{ |S_n/n - \frac12| < \frac1k \}$ kümesi ilk $n$ atışa bağlıdır, yani silindirlerin sonlu bir birleşimidir. Sayılabilir birleşimler ve kesişimler bizi $\mathcal{F}_A$ içinde tutar. Böylece olay $\mathcal{F}_A$ içindedir ve bir olasılığı vardır. Borel 1909'da bu olasılığın $1$ olduğunu gösterdi [@borel1909] ve P1, Kısım 10.4 bunu dördüncü bir momentle ispatladı.
+İçten okuyun: her $k$ için, bir $N$'den itibaren sıklığın $\frac12$'ye uzaklığı $\frac1k$'den küçük kalır. Her $\{ |S_n/n - \frac12| < \frac1k \}$ kümesi ilk $n$ atışa bağlıdır, yani silindirlerin sonlu bir birleşimidir. Sayılabilir birleşimler ve kesişimler bizi $\mathcal{F}_A$ içinde tutar. Böylece olay $\mathcal{F}_A$ içindedir ve bir olasılığı vardır. Borel 1909'da bu olasılığın $1$ olduğunu gösterdi [@borel1909] ve P1, Kısım 10.4 bunu dördüncü bir momentle ispatladı.
 
 Program bu olayı belirleyemez, çünkü herhangi bir uzunluktaki başlangıç parçasında görülen sıklık, limit hakkında kesin bir şey söylemez. Program yalnızca teoremlerin ne söylediğini, @fig:pspace-opening içindeki (c) resminde olduğu gibi gösterir. Cildin iş bölümü budur: teoremler bir olasılık uzayında yaşar, programlar onları başlangıç parçaları üzerinde dener.
 
 ::: pitfall pit:pspace-two-expansions (Bir sayının iki açılımı)
-$\frac12$ gibi bir dyadik rasyonel sayının iki ikili açılımı vardır: $0.1000\ldots$ ve $0.0111\ldots$. $D$ dönüşümü birincisini kullanır, bu yüzden tümü birlerle biten diziler $D$'nin değeri değildir. Bunun zararı yoktur. Böyle diziler sayılabilir sayıdadır; her biri, olasılıkları $2^{-n} \to 0$ olan azalan bir silindir dizisinin kesişimidir, bu yüzden hepsinin kümesinin $\mathbb{P}_A$ olasılığı $0$'dır. Açılım seçimini unutmak ise $d_n$'yi iyi tanımlı olmayan bir fonksiyon yapar.
+$\frac12$ gibi bir dyadik rasyonel sayının iki ikili açılımı vardır: $0.1000\ldots$ ve $0.0111\ldots$. $D$ dönüşümü birincisini kullanır, bu yüzden sonu hep birlerden oluşan diziler $D$'nin değeri değildir. Bunun zararı yoktur. Böyle diziler sayılabilir sayıdadır; her biri, olasılıkları $2^{-n} \to 0$ olan azalan bir silindir dizisinin kesişimidir, bu yüzden hepsinin kümesinin $\mathbb{P}_A$ olasılığı $0$'dır. Açılım seçimini unutmak ise $d_n$'yi iyi tanımlı olmayan bir fonksiyon yapar.
 :::
 
 ::: check chk:pspace-three-models

@@ -71,6 +71,6 @@ $p_n = 2/n$ alın; böylece $\lambda = 2$ olur. Go programı, iki karakteristik 
 
 ::: check chk:chf-clt
 1. @thm:chf-clt ispatında $\sigma^2 > 0$ koşulu nerede kullanılır?
-2. Adımlar adil $\pm 1$ işaretleri olsun. $Z_n = S_n / \sqrt{n}$ için $\varphi_n(t)$'yi yazın ve $\cos s = 1 - s^2/2 + O(s^4)$ açılımını kullanarak limitini doğrudan bulun.
+2. Adımlar hilesiz $\pm 1$ işaretleri olsun. $Z_n = S_n / \sqrt{n}$ için $\varphi_n(t)$'yi yazın ve $\cos s = 1 - s^2/2 + O(s^4)$ açılımını kullanarak limitini doğrudan bulun.
 3. Açılış örneğindeki $\log \varphi_n(t) \approx -t^2/2 - t^4/(20n)$ açılımını kullanarak $e^{-1/2} - \varphi_{100}(1)$ değerini tahmin edin ve tabloyla karşılaştırın.
 :::

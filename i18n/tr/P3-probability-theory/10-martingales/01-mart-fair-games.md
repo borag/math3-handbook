@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$X_1, X_2, \ldots$ bağımsız adil işaretler olsun: $\mathbb{P}(X_k = 1) = \mathbb{P}(X_k = -1) = \frac12$. Ayrıca $S_n = X_1 + \cdots + X_n$ ve $S_0 = 0$ olsun. Her atışa $1$ yatıran bir oyuncunun $n$ atıştan sonraki serveti $S_n$'dir. Açılış tablosundaki her kural, o ana kadar görülen atışlara bakarak karar verir.
+$X_1, X_2, \ldots$ bağımsız hilesiz işaretler olsun: $\mathbb{P}(X_k = 1) = \mathbb{P}(X_k = -1) = \frac12$. Ayrıca $S_n = X_1 + \cdots + X_n$ ve $S_0 = 0$ olsun. Her atışa $1$ yatıran bir oyuncunun $n$ atıştan sonraki serveti $S_n$'dir. Açılış tablosundaki her kural, o ana kadar görülen atışlara bakarak karar verir.
 
 ## İki katına çıkarma stratejisi
 

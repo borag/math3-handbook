@@ -12,7 +12,7 @@ P1, üç yakınsama türünü karşılaştırdı: [[almost-sure-convergence]], [
 Program, dört dizinin her biri için $20\,000$ yol simüle eder. Tohumlar $20$ ile $23$ arasındadır:
 
 - $X_n = n \, \mathbf{1}\{U < 1/n\}$ sivri uçları, limiti $0$;
-- P1'in daktilosu (@ex:lln-typewriter), $n = 1$'den başlayarak indekslenmiş: $0 \le j < 2^k$ olmak üzere $n = 2^k + j$ için $X_n$, $[j 2^{-k}, (j + 1) 2^{-k})$ aralığının gösterge fonksiyonudur, limiti $0$;
+- P1'in daktilosu (@ex:lln-typewriter), $n = 1$'den başlayarak indislenmiş: $0 \le j < 2^k$ olmak üzere $n = 2^k + j$ için $X_n$, $[j 2^{-k}, (j + 1) 2^{-k})$ aralığının gösterge fonksiyonudur, limiti $0$;
 - $\mathbb{P}(X_n = 1) = 1/n$ olan bağımsız göstergeler, limiti $0$;
 - P1'in ters çevirme örneği (@ex:lln-flip): $\{0, 1\}$ değerli hilesiz bir madenî para $X$ için $X_n = 1 - X$, limiti $X$.
 
@@ -77,16 +77,16 @@ Karşı örnekler: sivri uçlarda $\mathbb{E}|X_n| = 1$ olur ve bunlar hemen hem
 @fig:pexp-typewriter içindeki resim daktiloyu, örnek uzayın $n$'ye karşı bir resmi olarak gösterir.
 
 ::: figure fig:pexp-typewriter {fig=p3-pexp-typewriter width=1.0}
-$n = 1, \ldots, 63$ için daktilo dizisi. Sütun $n$, $X_n = 1$ olan $\omega$ aralığıdır ve $2^k \le n < 2^{k + 1}$ için uzunluğu $2^{-k}$'dir. Aralıklar her blokta $[0, 1)$ aralığını bir kez tarar. $\omega = 0.3$ noktası (kesikli) altı bloğun her birinde bir kez, noktalarda vurulur. Bu yüzden sonsuz çok $n$ için $X_n(0.3) = 1$ olur.
+$n = 1, \ldots, 63$ için daktilo dizisi. Sütun $n$, $X_n = 1$ olan $\omega$ aralığıdır ve $2^k \le n < 2^{k + 1}$ için uzunluğu $2^{-k}$'dir. Aralıklar her blokta $[0, 1)$ aralığını bir kez tarar. $\omega = 0.3$ noktası (kesikli) altı bloğun her birinde bir kez, noktalarla işaretli yerlerde vurulur. Bu yüzden sonsuz çok $n$ için $X_n(0.3) = 1$ olur.
 :::
 
 @ex:pexp-four-sequences örneğindeki simülasyon aşağıdaki algoritmayı izler. Bu algoritma bütün yolları gerektirir, çünkü hemen hemen kesin yakınsama yolların bir özelliğidir.
 
 ::: algorithm alg:pexp-modes (Yakınsama türlerini simüle edin)
-Girdi: bir $n \mapsto X_n(\omega)$ yolunu ve limiti $X(\omega)$'yı çekmenin bir yolu, bir $n$ indeksi, $m$ yol sayısı ve bir $\varepsilon$ toleransı.
+Girdi: bir $n \mapsto X_n(\omega)$ yolunu ve limiti $X(\omega)$'yı çekmenin bir yolu, bir $n$ indisi, $m$ yol sayısı ve bir $\varepsilon$ toleransı.
 
 1. Üç sayacı $0$ yapın: uzak, ortalama ve oturmuş.
-2. $m$ kez yineleyin: bir yol çekin. $d = |X_n(\omega) - X(\omega)|$ olsun. $d$'yi ortalamaya ekleyin ve $d > \varepsilon$ ise uzak sayacına $1$ ekleyin. $n$'den $4n$'ye kadar her $k$ için $|X_k(\omega) - X(\omega)| \le \varepsilon$ ise oturmuş sayacına $1$ ekleyin.
+2. $m$ kez yineleyin: bir yol çekin. $d = |X_n(\omega) - X(\omega)|$ olsun. $d$'yi ortalama sayacına ekleyin ve $d > \varepsilon$ ise uzak sayacına $1$ ekleyin. $n$'den $4n$'ye kadar her $k$ için $|X_k(\omega) - X(\omega)| \le \varepsilon$ ise oturmuş sayacına $1$ ekleyin.
 3. uzak$/m$, ortalama$/m$ ve oturmuş$/m$ değerlerini döndürün. Bunlar sırasıyla $\mathbb{P}(|X_n - X| > \varepsilon)$, $\mathbb{E}|X_n - X|$ ve yolun $[n, 4n]$ üzerinde yakın kalma olasılığının kestirimleridir.
 :::
 
@@ -117,19 +117,19 @@ return ModeStats{st.Far / fm, st.Mean / fm, st.Settled / fm}
 
 Oturmuş sütunu dikkat ister. $[n, 4n]$ penceresi sonludur, hemen hemen kesin yakınsama ise bütün $k \ge n$ ile ilgilidir. Bağımsız göstergeler için, $n \le k \le 4n$ olan hiçbir $X_k$'nin $1$ olmama olasılığı şudur:
 $$ \prod_{k = n}^{4n} \Big(1 - \frac1k\Big) = \frac{n - 1}{4n} , $$
-bu, teleskopik bir çarpımdır; değeri $n = 16$ için $0.2344$, $n = 256$ için $0.2490$'dır ve simülasyon değerlerine yakındır. $[n, N]$ penceresinde çarpım $(n - 1)/N$ olur ve $N \to \infty$ iken $0$'a yakınsar. Yani hemen hemen her yolda her indeksten sonra bir $1$ vardır ve dizi hemen hemen kesin yakınsamaz. Bölüm 3 bunu Borel ve Cantelli'nin ikinci lemmasıyla ispatlar.
+bu, teleskopik bir çarpımdır; değeri $n = 16$ için $0.2344$, $n = 256$ için $0.2490$'dır ve simülasyon değerlerine yakındır. $[n, N]$ penceresinde çarpım $(n - 1)/N$ olur ve $N \to \infty$ iken $0$'a yakınsar. Yani hemen hemen her yolda her indisten sonra bir $1$ vardır ve dizi hemen hemen kesin yakınsamaz. Bölüm 3 bunu Borel ve Cantelli'nin ikinci lemmasıyla ispatlar.
 
 ## Alt diziler
 
 Olasılıkta yakınsama hemen hemen kesin yakınsamayı vermez, ama bir alt dizi boyunca verir. İspat, alt diziyi Borel ve Cantelli'nin birinci lemması uygulanacak kadar hızlı seçer (N6, @prop:mct-borel-cantelli).
 
 ::: proposition prop:pexp-subsequence (Bir alt dizi hemen hemen kesin yakınsar)
-1. $X_n$ olasılıkta $X$'e yakınsıyorsa, $X_{n_k}$ hemen hemen kesin olarak $X$'e yakınsayacak şekilde $n_1 < n_2 < \cdots$ indeksleri vardır.
+1. $X_n$ olasılıkta $X$'e yakınsıyorsa, $X_{n_k}$ hemen hemen kesin olarak $X$'e yakınsayacak şekilde $n_1 < n_2 < \cdots$ indisleri vardır.
 2. $X_n$, ancak ve ancak $(X_n)$ dizisinin her alt dizisinin hemen hemen kesin olarak $X$'e yakınsayan bir alt dizisi varsa olasılıkta $X$'e yakınsar.
 :::
 
 ::: proof
-1. $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$ olacak şekilde $n_k > n_{k - 1}$ seçin. Bu olasılıkların toplamı sonludur, bu yüzden Borel ve Cantelli lemmasına göre olaylardan yalnızca sonlu çoğu hemen hemen kesin olarak gerçekleşir. Olasılığı $1$ olan bu olay üzerinde yeterince büyük her $k$ için $|X_{n_k} - X| \le 2^{-k}$ olur, dolayısıyla $X_{n_k} \to X$.
+1. $\mathbb{P}(|X_{n_k} - X| > 2^{-k}) < 2^{-k}$ olacak şekilde $n_k > n_{k - 1}$ seçin. Bu olasılıkların toplamı sonludur, bu yüzden Borel ve Cantelli lemmasına göre hemen hemen kesin olarak bu olaylardan yalnızca sonlu çoğu gerçekleşir. Olasılığı $1$ olan bu olay üzerinde yeterince büyük her $k$ için $|X_{n_k} - X| \le 2^{-k}$ olur, dolayısıyla $X_{n_k} \to X$.
 
 2. $X_n$ olasılıkta $X$'e yakınsıyorsa her alt dizi de öyledir ve ona madde 1 uygulanır. Tersine, $X_n$ olasılıkta $X$'e yakınsamasın. O zaman bir $\varepsilon > 0$, bir $\eta > 0$ ve her $j$ için $\mathbb{P}(|X_{n_j} - X| > \varepsilon) \ge \eta$ olan bir alt dizi vardır. Bunun bir alt dizisi hemen hemen kesin yakınsar, dolayısıyla @thm:pexp-modes teoreminin madde 1'i gereğince olasılıkta da yakınsar. Bu, $\eta$ sınırıyla çelişir.
 :::
@@ -148,7 +148,7 @@ $$ \varepsilon \, \mathbb{P}(|X - Y| > \varepsilon) \le d(X, Y) \le \varepsilon 
 Soldaki eşitsizlik $\min(|X - Y|, 1)$ için Markov eşitsizliğidir. Sağdaki eşitsizlik ortalamayı $\{|X - Y| > \varepsilon\}$ olayı üzerinde böler. Denkliğin her iki yönü de buradan çıkar.
 :::
 
-Hemen hemen kesin yakınsama için böyle bir uzaklık yoktur. Bir metrik uzayda, her alt dizinin aynı limitli bir alt dizisi daha varsa dizi yakınsar. Bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince, böyle bir uzaklık daktiloyu hemen hemen kesin olarak $0$'a yakınsatırdı. Ayrıntılar için @exr:pexp-metric-probability alıştırmasına bakın.
+Hemen hemen kesin yakınsama için böyle bir uzaklık yoktur. Bir metrik uzayda, her alt dizinin, hep aynı limite yakınsayan bir alt dizisi varsa dizi yakınsar. Bu yüzden @prop:pexp-subsequence önermesinin madde 2'si gereğince, böyle bir uzaklık daktiloyu hemen hemen kesin olarak $0$'a yakınsatırdı. Ayrıntılar için @exr:pexp-metric-probability alıştırmasına bakın.
 
 ::: pitfall pit:pexp-flip (Dağılımda yakınsama değerlerle ilgili değildir)
 $X_n = 1 - X$ ters çevirme dizisinin dağılımı her $n$ için $X$'in dağılımıdır, bu yüzden dağılımda $X$'e, $1 - X$'e ve herhangi bir uzaydaki her diğer hilesiz madenî paraya yakınsar. Dağılımdaki limit bir dağılımdır, bir rastgele değişken değildir. Yalnızca @thm:pexp-modes teoreminin madde 6'sı geri döner, o da yalnızca bir sabite.

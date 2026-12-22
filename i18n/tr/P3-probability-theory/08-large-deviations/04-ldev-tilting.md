@@ -60,7 +60,7 @@ Normal dağılım için $e^{\theta y - m\theta - \sigma^2\theta^2/2} e^{-(y - m)
 Zarın böyle bir ailesi yoktur. Eğilmiş dağılımının kütleleri $e^{\theta k}/\sum_{j=1}^6 e^{\theta j}$ olur ve $4$ ortalaması için Go fonksiyonu `Gibbs`'e göre $\theta = 0.174629$ gerekir. Kütleler o zaman $0.1031$, $0.1227$, $0.1461$, $0.1740$, $0.2072$ ve $0.2468$ olur; bunlar @fig:ldev-tilting içindeki (a) panelindedir.
 
 ::: figure fig:ldev-tilting {fig=p3-ldev-tilting width=1.0 panels=2}
-Üstel eğme. (a) Hilesiz zar (içi boş sütunlar) ve $4$ ortalamalı eğilmiş dağılımı (taralı sütunlar). Kütleler $\theta = 0.1746$ için $e^{\theta k}/\sum_j e^{\theta j}$'dir. (b) Hilesiz madenî para için (noktalar) ve tura olasılığı $0.6$ olan eğmesi için (daireler) tura sayısı $S_{100}$'ün dağılımı. Kesikli çizgide ve sağında kalan $S_{100} \ge 60$ olayının olasılığı birinci dağılım altında $0.028$, ikinci dağılım altında $0.543$'tür.
+Üstel eğme. (a) Hilesiz zar (içi boş sütunlar) ve $4$ ortalamalı eğilmiş dağılımı (gölgeli sütunlar). Kütleler $\theta = 0.1746$ için $e^{\theta k}/\sum_j e^{\theta j}$'dir. (b) Hilesiz madenî para için (noktalar) ve tura olasılığı $0.6$ olan eğmesi için (daireler) tura sayısı $S_{100}$'ün dağılımı. Kesikli çizgide ve sağında kalan $S_{100} \ge 60$ olayının olasılığı birinci dağılım altında $0.028$, ikinci dağılım altında $0.543$'tür.
 :::
 
 ## Eğilmiş bir simülasyon
@@ -106,7 +106,7 @@ Her yöntem için $10^4$ çalıştırma ve $n$ tohumuyla Go programı şunları 
 Göreli hata, ortalamanın kestirilen standart sapmasının ortalamaya bölünmesidir. Sade yöntem bir isabet için yaklaşık $1/p$ çalıştırma ister; bu, $n = 1000$ için $7 \times 10^9$ çalıştırmadır. Eğilmiş yöntem her $n$ için $10^4$ çalıştırmayla yüzde birkaçlık bir hata verir. $n$ büyürken hatanın neden küçük kaldığını @sec:ldev-uses kısmı açıklar.
 
 ::: check chk:ldev-tilting
-1. Oranı $1$ olan üstel dağılımın, ortalaması $2$ olan eğilmiş dağılımını ve ilgili $\theta$ değerini bulun.
+1. Hızı $1$ olan üstel dağılımın, ortalaması $2$ olan eğilmiş dağılımını ve ilgili $\theta$ değerini bulun.
 2. $\mu_\theta$ dağılımının $t$ parametreli eğilmiş dağılımının $\mu_{\theta + t}$ olduğunu gösterin.
 3. @eq:ldev-coin-tilt eşitliğinde $S_n = 0.6n$ tam eşitken $W$ kaçtır? $n = 100$ için hesaplayın.
 :::

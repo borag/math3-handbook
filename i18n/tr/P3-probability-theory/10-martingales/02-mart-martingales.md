@@ -9,7 +9,7 @@ reviewed_by: ""
 Adil bir oyun için iki şey gerekir: oyuncunun her zamanda bildiklerinin bir kaydı ve bir sonraki servetin koşullu ortalamasının şimdiki servet olduğunu söyleyen bir kural. Bu bölümde $(\Omega, \mathcal{F}, \mathbb{P})$ bir olasılık uzayıdır ve zamanlar $n = 0, 1, 2, \ldots$ değerleridir.
 
 ::: definition def:mart-filtration (Filtrasyon)
-$\mathcal{F}_0 \subseteq \mathcal{F}_1 \subseteq \cdots \subseteq \mathcal{F}$ olacak biçimde $(\mathcal{F}_n)_{n \ge 0}$ σ-cebir dizisine ve $\mathcal{F}_\infty = \sigma\big(\bigcup_n \mathcal{F}_n\big)$ olmak üzere, bu diziye **filtrasyon** (filtration) denir. Her $n$ için $X_n$ $\mathcal{F}_n$-ölçülebilir ise $(X_n)_{n \ge 0}$ sürecine **uyarlanmış** (adapted) denir. $(X_n)$ sürecinin doğal filtrasyonu $\mathcal{F}_n^X = \sigma(X_0, \ldots, X_n)$ ile verilir.
+$\mathcal{F}_0 \subseteq \mathcal{F}_1 \subseteq \cdots \subseteq \mathcal{F}$ olan bir $(\mathcal{F}_n)_{n \ge 0}$ σ-cebirler dizisine **filtrasyon** (filtration) denir; ayrıca $\mathcal{F}_\infty = \sigma\big(\bigcup_n \mathcal{F}_n\big)$ yazılır. Her $n$ için $X_n$ $\mathcal{F}_n$-ölçülebilir ise $(X_n)_{n \ge 0}$ sürecine **uyarlanmış** (adapted) denir. $(X_n)$ sürecinin doğal filtrasyonu $\mathcal{F}_n^X = \sigma(X_0, \ldots, X_n)$ ile verilir.
 :::
 
 $\mathcal{F}_n$, $n$ zamanında bilinen olayları içerir ve hiçbir şey unutulmaz. @fig:mart-filtration içindeki resim, bir madenî paranın üç kez atılmasının doğal filtrasyonunu gösteriyor.
@@ -51,10 +51,10 @@ Süreçler uyarlanmıştır. $\xi_{n+1}$, $\mathcal{F}_n$'den bağımsız olduğ
 4. @thm:cexp-properties gereğince $\mathbb{E}\lvert M_n \rvert \le \mathbb{E}\lvert Y \rvert$ olur ve kule kuralı $\mathbb{E}[M_{n+1} \mid \mathcal{G}_n] = \mathbb{E}[Y \mid \mathcal{G}_n] = M_n$ sonucunu verir.
 :::
 
-Adil yürüyüş için $S_n$ ve $S_n^2 - n$ martingaldir. $\xi_k$ bağımsız ve aynı dağılımlıysa ve $\varphi(\theta) = \mathbb{E}[e^{\theta \xi_1}] < \infty$ ise, 3. maddeyi $e^{\theta \xi_k} / \varphi(\theta)$ çarpanlarıyla uygulamak, $e^{\theta S_n} / \varphi(\theta)^n$ ifadesinin bir martingal olduğunu gösterir. Bölüm 9'un açılış örneğindeki ikili ortalamalar, 4. maddedeki bir martingaldir.
+Adil yürüyüş için $S_n$ ve $S_n^2 - n$ martingaldir. $\xi_k$ bağımsız ve aynı dağılımlıysa ve $\varphi(\theta) = \mathbb{E}[e^{\theta \xi_1}] < \infty$ ise, 3. maddeyi $e^{\theta \xi_k} / \varphi(\theta)$ çarpanlarıyla uygulamak, $e^{\theta S_n} / \varphi(\theta)^n$ ifadesinin bir martingal olduğunu gösterir. Bölüm 9'un açılış örneğindeki dyadik ortalamalar, 4. maddedeki bir martingaldir.
 
 ::: example ex:mart-polya (Pólya torbası)
-Bir torbada bir kırmızı ve bir mavi top var. Her adımda torbadan düzgün olarak bir top çekiyoruz ve onu, kendi renginden bir top daha ekleyerek geri koyuyoruz. $n$ adımdan sonra torbada $n + 2$ top vardır, bunların $R_n$ tanesi kırmızıdır ve $M_n = R_n / (n + 2)$ olur. İlk $n$ çekilişe göre bir sonraki top $M_n$ olasılığıyla kırmızıdır, dolayısıyla
+Bir torbada bir kırmızı ve bir mavi top var. Her adımda torbadan eşit olasılıkla bir top çekiyoruz ve onu, kendi renginden bir top daha ekleyerek geri koyuyoruz. $n$ adımdan sonra torbada $n + 2$ top vardır, bunların $R_n$ tanesi kırmızıdır ve $M_n = R_n / (n + 2)$ olur. İlk $n$ çekiliş verildiğinde bir sonraki top $M_n$ olasılığıyla kırmızıdır, dolayısıyla
 $$ \mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = \frac{R_n + M_n}{n + 3} = \frac{R_n}{n + 2} = M_n . $$
 Artımlar bağımlıdır. Go fonksiyonu `Polya`, $7$ tohumuyla $10^5$ torbayı $1000$ adım boyunca çalıştırır. $M_{1000}$ oranlarının ortalaması $0.50021$, varyansı $0.08296$ olur; bu, $[0, 1]$ üzerindeki düzgün dağılımın $\frac{1}{12}$ varyansına yakındır (@exr:mart-polya).
 :::

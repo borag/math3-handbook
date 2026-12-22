@@ -33,7 +33,7 @@ Bütün eşitlikler ve eşitsizlikler hemen hemen kesin olarak geçerlidir.
 $$ \mathbb{E}[ZX \mathbf{1}_G] = \mathbb{E}[X \mathbf{1}_{G_0 \cap G}] = \mathbb{E}[Y \mathbf{1}_{G_0 \cap G}] = \mathbb{E}[ZY \mathbf{1}_G] , $$
 olur, çünkü $G_0 \cap G \in \mathcal{G}$. Doğrusallık gereğince aynı eşitlik basit $\mathcal{G}$-ölçülebilir $Z$ için de geçerlidir. Şimdi $X \ge 0$ ve $Z \ge 0$ olsun. $Z$'ye artarak yaklaşan basit $\mathcal{G}$-ölçülebilir $Z_n \ge 0$ alın (N6, @thm:mfn-simple-approx). O zaman $Y \ge 0$ olur ve iki yanda monoton yakınsaklık teoremi $\mathbb{E}[ZX \mathbf{1}_G] = \mathbb{E}[ZY \mathbf{1}_G]$ eşitliğini verir. $G = \Omega$ ile bu, $ZY$'nin integrallenebilir olduğunu gösterir. Böylece $ZY$, $\mathbb{E}[ZX \mid \mathcal{G}]$'nin bir sürümüdür. Genel durumda $Z = Z^+ - Z^-$ ve $X = X^+ - X^-$ yazın ve dört çarpımı toplayın. $\lvert Z^\pm X^\pm \rvert \le \lvert ZX \rvert$ olduğundan her biri integrallenebilirdir.
 
-5. İlk eşitlik N6, @prop:radn-tower sonucudur. İkincisi için $\mathbb{E}[X \mid \mathcal{H}]$, $\mathcal{H}$-ölçülebilirdir, dolayısıyla $\mathcal{G}$-ölçülebilirdir. 4. maddeyi $1$ değişkenine ve $Z = \mathbb{E}[X \mid \mathcal{H}]$ ile uygularsak iddia çıkar.
+5. İlk eşitlik N6, @prop:radn-tower sonucudur. İkincisi için $\mathbb{E}[X \mid \mathcal{H}]$, $\mathcal{H}$-ölçülebilirdir, dolayısıyla $\mathcal{G}$-ölçülebilirdir. 4. maddeyi $Z = \mathbb{E}[X \mid \mathcal{H}]$ ile $1$ değişkenine uygularsak iddia çıkar.
 :::
 
 Zarda 4. madde $\mathbb{E}[X \mathbf{1}_{\text{çift}} \mid \mathcal{G}] = \mathbf{1}_{\text{çift}} \, \mathbb{E}[X \mid \mathcal{G}]$ der. Bu değer çift sonuçlarda $4$, tek sonuçlarda $0$'dır. 3. madde $\frac12 \cdot 3 + \frac12 \cdot 4 = 3.5$ der. Tahmin diliyle kule kuralı şunu söyler: daha az bilgiye dayanan bir tahmini, daha çok bilgiye dayanan bir tahminden yaparsanız, ortaya daha az bilgiye dayanan tahmin çıkar. Her zaman küçük σ-cebir kazanır.
@@ -73,7 +73,7 @@ $$ \varphi\big(\mathbb{E}[X \mid \mathcal{G}]\big) \le \mathbb{E}[\varphi(X) \mi
 ::: proof
 Her rasyonel $q$ için $\ell_q(x) = \varphi(q) + \varphi'_+(q)(x - q)$ olsun. Burada $\varphi'_+$ sağ türevdir. Dışbükeylik gereğince $\ell_q \le \varphi$ olur. Ayrıca her $x$ için $\varphi(x) = \sup_q \ell_q(x)$ geçerlidir: sınırlı bir aralıkta $x$'e yakınsayan rasyonel $q_n$ alın. $\varphi'_+$ azalmayan olduğundan eğimler $\varphi'_+(q_n)$ orada sınırlıdır ve $\varphi$ sürekli olduğundan $\ell_{q_n}(x) \to \varphi(x)$ olur.
 
-@thm:cexp-properties içindeki 1. ve 2. maddeler gereğince sıfır ölçülü bir $N_q$ kümesinin dışında $\ell_q(\mathbb{E}[X \mid \mathcal{G}]) = \mathbb{E}[\ell_q(X) \mid \mathcal{G}] \le \mathbb{E}[\varphi(X) \mid \mathcal{G}]$ olur. sıfır ölçülü $\bigcup_q N_q$ kümesinin dışında bu eşitsizlik bütün rasyonel $q$ için aynı anda geçerlidir ve $q$ üzerinden supremum alınca iddia çıkar.
+@thm:cexp-properties içindeki 1. ve 2. maddeler gereğince sıfır ölçülü bir $N_q$ kümesinin dışında $\ell_q(\mathbb{E}[X \mid \mathcal{G}]) = \mathbb{E}[\ell_q(X) \mid \mathcal{G}] \le \mathbb{E}[\varphi(X) \mid \mathcal{G}]$ olur. Sıfır ölçülü $\bigcup_q N_q$ kümesinin dışında bu eşitsizlik bütün rasyonel $q$ için aynı anda geçerlidir ve $q$ üzerinden supremum alınca iddia çıkar.
 :::
 
 İspatın püf noktası doğruların sayılabilir bir aile olmasıdır. Koşullu beklenen değerler arasındaki her eşitsizlik yalnızca kendine ait sıfır ölçülü kümenin dışında geçerlidir ve sayılamaz çoklukta sıfır ölçülü kümenin birleşiminin ölçüsü sıfır olmak zorunda değildir.
@@ -83,7 +83,7 @@ $1 \le p < \infty$ ve $X \in L^p$ olsun. O zaman $\mathbb{E}\big[\lvert \mathbb{
 :::
 
 ::: proof
-@thm:cexp-conditional-jensen eşitsizliğini $\lvert x \rvert^p$ dışbükey fonksiyonuyla uygulayın ve @thm:cexp-properties içindeki 3. maddeyle beklenen değer alın. İkinci iddia için birinciyi $X_n - X$'e ve doğrusallığa uygulayın.
+@thm:cexp-conditional-jensen eşitsizliğini $\lvert x \rvert^p$ dışbükey fonksiyonuyla uygulayın ve @thm:cexp-properties içindeki 3. maddeyle beklenen değer alın. İkinci iddia için, doğrusallığı kullanarak birinciyi $X_n - X$'e uygulayın.
 :::
 
 ::: proposition prop:cexp-convergence (Koşullu yakınsaklık teoremleri)

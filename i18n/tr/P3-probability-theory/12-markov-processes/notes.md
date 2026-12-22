@@ -16,7 +16,7 @@ Bölüm 13, sürekli yollara sahip sürekli zamanlı bir Markov süreci olan Bro
 
 ## Başka kitaplar
 
-James Norris (1997), bu bölümdeki sıçrama zinciri kurulumuyla ve birçok uygulamayla, kesikli ve sürekli zamanlı zincirleri ele alır [@norris1997, Bölüm 1 ile 3 arası]. John Kingman (1993), genel uzaylarda Poisson süreçleri üzerine kısa bir kitaptır ve boyama teoremini içerir [@kingman1993]. David Levin, Yuval Peres ve Elizabeth Wilmer (2017), sonlu zincirlerin ne kadar hızlı yakınsadığını inceler [@levin2017]. Rick Durrett (2019), genel Markov zincirlerini ve onların güçlü Markov özelliğini verir [@durrett2019, Bölüm 5].
+James Norris (1997), bu bölümdeki sıçrama zinciri kurulumuyla ve birçok uygulamayla, kesikli ve sürekli zamanlı zincirleri ele alır [@norris1997, Bölüm 1-3]. John Kingman (1993), genel uzaylarda Poisson süreçleri üzerine kısa bir kitaptır ve boyama teoremini içerir [@kingman1993]. David Levin, Yuval Peres ve Elizabeth Wilmer (2017), sonlu zincirlerin ne kadar hızlı yakınsadığını inceler [@levin2017]. Rick Durrett (2019), genel Markov zincirlerini ve onların güçlü Markov özelliğini verir [@durrett2019, Bölüm 5].
 
 ## Lean
 

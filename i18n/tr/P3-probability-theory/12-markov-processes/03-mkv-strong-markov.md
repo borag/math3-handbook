@@ -40,10 +40,10 @@ $(\mathcal{F}_n)$ için bir martingaldir.
 :::
 
 ::: proof
-$M_n$, $(2n + 2) \sup \lvert f \rvert$ ile sınırlıdır ve uyarlanmıştır. Artışı $M_{n+1} - M_n = f(X_{n+1}) - Pf(X_n)$'dir ve @prop:mkv-kernel-compose önermesinin 3. maddesi $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$ verir.
+$M_n$, $(2n + 2) \sup \lvert f \rvert$ ile sınırlıdır ve uyarlanmıştır. Artımı $M_{n+1} - M_n = f(X_{n+1}) - Pf(X_n)$'dir ve @prop:mkv-kernel-compose önermesinin 3. maddesi $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$ verir.
 :::
 
-$P - I$ operatörü türevin yerini tutar: $f(X_n)$, $(Pf - f)(X_n)$ oranıyla sürüklenir. Bir $D$ kümesi üzerinde $Pf = f$ olan fonksiyona $D$ üzerinde harmonik denir. Zincir $D$ içindeyken $f(X_n)$'nin sürüklenmesi yoktur.
+$P - I$ operatörü türevin yerini tutar: $f(X_n)$, $(Pf - f)(X_n)$ hızıyla sürüklenir. Bir $D$ kümesi üzerinde $Pf = f$ olan fonksiyona $D$ üzerinde harmonik denir. Zincir $D$ içindeyken $f(X_n)$'nin sürüklenmesi yoktur.
 
 ::: proposition prop:mkv-harmonic-hitting (Harmonik fonksiyonlar ve ulaşma)
 $A \in \mathcal{E}$ olsun, $H_A = \min\{n \ge 0 : X_n \in A\}$ olsun ve $f$ sınırlı, ölçülebilir olsun ve $E \setminus A$ üzerinde $Pf = f$ sağlasın. O zaman $f(X_{n \wedge H_A})$ her $\mathbb{P}_x$ altında bir martingaldir. $\mathbb{P}_x(H_A < \infty) = 1$ ise
@@ -51,7 +51,7 @@ $$ f(x) = \mathbb{E}_x\big[f(X_{H_A})\big] . $$
 :::
 
 ::: proof
-$f(X_{(n+1) \wedge H_A}) - f(X_{n \wedge H_A})$ artışı, @prop:mkv-chain-martingale önermesindeki $M$ ile $\mathbf{1}_{\{H_A > n\}} (M_{n+1} - M_n)$'dir, çünkü $\{H_A > n\}$ üzerinde $Pf(X_n) = f(X_n)$'dir. $\{H_A > n\}$ olayı $\mathcal{F}_n$ içindedir, dolayısıyla bu bir martingal dönüşümüdür (@thm:mart-transform). Böylece $\mathbb{E}_x[f(X_{n \wedge H_A})] = f(x)$ olur. $n \to \infty$ iken $\{H_A < \infty\}$ üzerinde $f(X_{n \wedge H_A}) \to f(X_{H_A})$ olur ve sınırlı yakınsaklık formülü verir.
+$f(X_{(n+1) \wedge H_A}) - f(X_{n \wedge H_A})$ artımı, @prop:mkv-chain-martingale önermesindeki $M$ ile $\mathbf{1}_{\{H_A > n\}} (M_{n+1} - M_n)$'dir, çünkü $\{H_A > n\}$ üzerinde $Pf(X_n) = f(X_n)$'dir. $\{H_A > n\}$ olayı $\mathcal{F}_n$ içindedir, dolayısıyla bu bir martingal dönüşümüdür (@thm:mart-transform). Böylece $\mathbb{E}_x[f(X_{n \wedge H_A})] = f(x)$ olur. $n \to \infty$ iken $\{H_A < \infty\}$ üzerinde $f(X_{n \wedge H_A}) \to f(X_{H_A})$ olur ve sınırlı yakınsaklık formülü verir.
 :::
 
 $\{0, \ldots, 6\}$ üzerinde yukarı adım olasılığı $p$ olan bir yürüyüş ve $A = \{0, 6\}$ için $f(0) = 0$ ve $f(6) = 1$ olsun. $r = (1 - p)/p \ne 1$ ile $f(i) = (r^i - 1)/(r^6 - 1)$ fonksiyonu $\{1, \ldots, 5\}$ üzerinde harmoniktir ve yürüyüş hemen hemen kesin olarak $A$'ya ulaşır. Böylece $f(i) = \mathbb{P}_i(6\text{'ya } 0\text{'dan önce ulaşma})$ olur; bu, P1'deki kumarbazın iflasıdır (@prop:gamblers-ruin). Go fonksiyonu `HitBefore`, $p = 0.4$ ve tohum $2$ ile $10^5$ yürüyüş çalıştırır. $1$, $3$ ve $5$'ten başlayarak $0.0490$, $0.2285$ ve $0.6355$ bulur. `HitExact` ile bulunan kesin değerler ise $0.04812$, $0.22857$ ve $0.63459$'dur.

@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$X$ ve $Y$, her biri $\frac12$ olasılıkla $\pm 1$ değerini alan bağımsız adil işaretler olsun ve $(X, XY)$ ikilisine bakalım. Dört değerinin $(\pm 1, \pm 1)$ her birinin olasılığı $\frac14$'tür. $e^{i(sX + tXY)}$ ifadesinin bu dört değer üzerindeki ortalaması şudur:
+$X$ ve $Y$, her biri $\frac12$ olasılıkla $\pm 1$ değerini alan bağımsız hilesiz işaretler olsun ve $(X, XY)$ ikilisine bakalım. Dört değerinin $(\pm 1, \pm 1)$ her birinin olasılığı $\frac14$'tür. $e^{i(sX + tXY)}$ ifadesinin bu dört değer üzerindeki ortalaması şudur:
 $$ \frac14 \big( e^{i(s + t)} + e^{i(s - t)} + e^{i(-s - t)} + e^{i(-s + t)} \big) = \cos s \cos t , $$
-bu da iki adil işaretin karakteristik fonksiyonlarının çarpımıdır. Bu kısım, böyle iki değişkenli bir fonksiyonun ortak dağılımı belirlediğini ve bir çarpımın bağımsızlık anlamına geldiğini gösterir. Böylece $XY$, $X$'ten hesaplandığı hâlde $X$ ile $XY$ bağımsızdır.
+bu da iki hilesiz işaretin karakteristik fonksiyonlarının çarpımıdır. Bu kısım, böyle iki değişkenli bir fonksiyonun ortak dağılımı belirlediğini ve bir çarpımın bağımsızlık anlamına geldiğini gösterir. Böylece $XY$, $X$'ten hesaplandığı hâlde $X$ ile $XY$ bağımsızdır.
 
 ## Bir vektörün karakteristik fonksiyonu
 
@@ -29,7 +29,7 @@ $d = 1$ durumunda olduğu gibi, $\varphi_X(0) = 1$, $\lvert \varphi_X \rvert \le
 $$ I_T = \frac{1}{(2\pi)^d} \int_{[-T, T]^d} k_1(t_1) \cdots k_d(t_d) \, \varphi(t) \, dt . $$
 İntegrand, $X$'in dağılımına göre $x$ üzerinden bir integral olarak yazıldığında $\prod_j (b_j - a_j)$ ile sınırlıdır. O ispattaki gibi, Fubini teoremi (@thm:fub-fubini) $I_T = \mathbb{E}\big[ \prod_j \frac{1}{2\pi} J_{j,T}(X_j) \big]$ eşitliğini verir. Burada $J_{j,T}$, o ispattaki $J_T$ fonksiyonunun $(a_j, b_j)$ aralığı için olanıdır. Her çarpan $8/\pi$ ile sınırlıdır ve $h_j(x) = \frac12 \big( \operatorname{sgn}(x - a_j) - \operatorname{sgn}(x - b_j) \big)$ fonksiyonuna yakınsar. Sınırlı yakınsaklık teoremi gereğince $I_T \to \mathbb{E}\big[ \prod_j h_j(X_j) \big]$ olur ve aynısı $Y$ için de geçerlidir.
 
-@thm:chf-uniqueness teoremindeki gibi, bir $j$ için $\mathbb{P}(X_j = c) > 0$ ya da $\mathbb{P}(Y_j = c) > 0$ olan $c$ noktalarının kümesi sayılabilirdir. Tümleyeni sayılabilir yoğun bir $D$ kümesi içerir: her $r < r'$ rasyonel sayı çifti için $(r, r')$ içinden tümleyenin bir noktasını seçin. Bütün $a_j$ ve $b_j$ değerleri $D$ içindeyse, $B = (a_1, b_1] \times \cdots \times (a_d, b_d]$ olmak üzere hemen hemen kesin olarak $\prod_j h_j(X_j) = \mathbf{1}\{X \in B\}$ olur. Böylece bu tür bütün kutular için $\mathbb{P}(X \in B) = \mathbb{P}(Y \in B)$ olur. Bu kutular bir π-sistemi oluşturur, çünkü ikisinin kesişimi boştur ya da bir başka kutudur. Bu kutular sayılabilirdir ve $D$ yoğun olduğundan $\mathbb{R}^d$'nin her açık kümesi bunların birleşimidir; dolayısıyla Borel kümelerini üretirler. @thm:pspace-law-unique gereğince $X$ ve $Y$ aynı dağılıma sahiptir.
+@thm:chf-uniqueness teoremindeki gibi, bir $j$ için $\mathbb{P}(X_j = c) > 0$ ya da $\mathbb{P}(Y_j = c) > 0$ olan $c$ noktalarının kümesi sayılabilirdir. Tümleyeni sayılabilir yoğun bir $D$ kümesi içerir: her $r < r'$ rasyonel sayı çifti için $(r, r')$ içinden tümleyenin bir noktasını seçin. Bütün $a_j$ ve $b_j$ değerleri $D$ içindeyse, $B = (a_1, b_1] \times \cdots \times (a_d, b_d]$ olmak üzere hemen hemen kesin olarak $\prod_j h_j(X_j) = \mathbf{1}\{X \in B\}$ olur. Böylece bu tür bütün kutular için $\mathbb{P}(X \in B) = \mathbb{P}(Y \in B)$ olur. Bu kutular bir π-sistemi oluşturur, çünkü herhangi ikisinin kesişimi boştur ya da bir başka kutudur. Bu kutular sayılabilir çokluktadır ve $D$ yoğun olduğundan $\mathbb{R}^d$'nin her açık kümesi bunların birleşimidir; dolayısıyla Borel kümelerini üretirler. @thm:pspace-law-unique gereğince $X$ ve $Y$ aynı dağılıma sahiptir.
 
 2. Koordinatlar bağımsız olsun. $e^{it_j X_j}$ değişkenleri, bağımsız koordinatların sınırlı karmaşık fonksiyonlarıdır. @prop:chf-sum önermesinin ispatındaki akıl yürütme, $d$ üzerinden tümevarımla, çarpımlarının beklenen değerinin beklenen değerlerinin çarpımı olduğunu gösterir. Tersine, $\mu_1, \ldots, \mu_d$ koordinatların dağılımları olsun ve $Y$, $\mu_1 \otimes \cdots \otimes \mu_d$ çarpım dağılımına sahip olsun. Fubini teoremiyle $\varphi_Y(t) = \prod_j \varphi_{X_j}(t_j) = \varphi_X(t)$ olur. 1. madde gereğince $X$ çarpım dağılımına sahiptir ve @prop:indep-product-law gereğince koordinatları bağımsızdır.
 :::
@@ -88,7 +88,7 @@ Pozitif tanımlılığı elle kontrol etmek zordur. Pólya, pek çok çift fonks
 ::: proof
 1. $U_1$ ve $U_2$ bağımsız ve $[-\frac12, \frac12]$ üzerinde düzgün olsun. Toplamlarının yoğunluğu $(1 - \lvert x \rvert)_+$ üçgen yoğunluğudur ve @prop:chf-table, @prop:chf-basic ve @prop:chf-sum gereğince karakteristik fonksiyonu şudur:
 $$ \Big( \frac{\sin(t/2)}{t/2} \Big)^2 = \frac{2(1 - \cos t)}{t^2} . $$
-Bu, en çok $\min(1, 4/t^2)$ kadardır, dolayısıyla integrallenebilirdir. @prop:chf-density gereğince $(1 - \lvert x \rvert)_+ = \frac{1}{2\pi} \int e^{-itx} \frac{2(1 - \cos t)}{t^2} \, dt$ olur. $t$ yerine $-t$ yazın; bu, çift olan kesri değiştirmez. Sonra $x$ ve $t$ adlarını değiştirin:
+Bu, en çok $\min(1, 4/t^2)$ kadardır, dolayısıyla integrallenebilirdir. @prop:chf-density gereğince $(1 - \lvert x \rvert)_+ = \frac{1}{2\pi} \int e^{-itx} \frac{2(1 - \cos t)}{t^2} \, dt$ olur. $t$ yerine $-t$ yazın; bu, çift olan kesri değiştirmez. Sonra $x$ ve $t$ adlarının yerini değiştirin:
 $$ (1 - \lvert t \rvert)_+ = \int_{\mathbb{R}} e^{itx} \, \frac{1 - \cos x}{\pi x^2} \, dx . $$
 $t = 0$ için bu, $0$'dan küçük olmayan $\frac{1 - \cos x}{\pi x^2}$ fonksiyonunun integralinin $1$ olduğunu gösterir. Yani bu bir yoğunluktur ve yukarıdaki formül onun karakteristik fonksiyonunu verir.
 2. $X$, 1. maddedeki dağılıma sahipse, @prop:chf-basic gereğince $X/s$ değişkeninin karakteristik fonksiyonu $(1 - \lvert t \rvert / s)_+$ olur.

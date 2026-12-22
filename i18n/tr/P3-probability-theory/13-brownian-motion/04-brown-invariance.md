@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir Brown yolunun yalnızca $[0, \frac1{16}]$ penceresindeki parçasını alın, zamanı $16$ kat, uzayı $\sqrt{16} = 4$ kat uzatın. @fig:brown-scaling bunu numpy tohumu $4$ ile yapar. Uzatılan parça, $[0, 1]$ üzerinde yeni bir Brown yolu gibi görünür: hangi panelin yakınlaştırma olduğunu söyleyen hiçbir özellik yoktur.
 
 ::: figure fig:brown-scaling {fig=p3-brown-scaling width=1.0 panels=2}
-Brown ölçeklemesi, numpy tohumu $4$ ile. (a) $[0, 1]$ üzerinde, Lévy inşasıyla $16$ düzeyinde üretilen ve $2^{-10}$ inceliğinde çizilen bir $B$ yolu; $[0, \frac1{16}]$ penceresi boyalıdır. (b) $[0, 1]$ üzerinde yeniden ölçeklenmiş $4 B_{t/16}$ kopyası. Çizilen iki yolun da artımlarının kareleri toplamı $1$'den $0.15$'ten az farklıdır; @sec:brown-paths kısmı bunu $[0, 1]$ üzerindeki her Brown yolu için öngörür.
+Brown ölçeklemesi, numpy tohumu $4$ ile. (a) $[0, 1]$ üzerinde, Lévy inşasıyla $16$ düzeyinde üretilen ve $2^{-10}$ inceliğinde çizilen bir $B$ yolu; $[0, \frac1{16}]$ penceresi gölgelidir. (b) $[0, 1]$ üzerinde yeniden ölçeklenmiş $4 B_{t/16}$ kopyası. Çizilen iki yolun da artımlarının kareleri toplamı $1$'den $0.15$'ten az farklıdır; @sec:brown-paths kısmı bunu $[0, 1]$ üzerindeki her Brown yolu için öngörür.
 :::
 
 İlk araç, $B_t$ için bir büyük sayılar yasasıdır. Yolun maksimumu için bir sınır da verir ve bu sınırı sonra yeniden kullanırız.

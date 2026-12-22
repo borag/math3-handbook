@@ -16,12 +16,12 @@ reviewed_by: ""
 
 ::: answer chk:chf-definition
 1. @prop:chf-basic önermesinin 4. maddesi gereğince $X + 1$ için $e^{it} e^{2(e^{it} - 1)}$, $3X$ için $e^{2(e^{3it} - 1)}$ bulunur.
-2. İkisi için de evet. $\cos t = \frac12 e^{it} + \frac12 e^{-it}$, $\pm 1$ değerlerini alan adil bir işaretin karakteristik fonksiyonudur. $\cos^2 t = \frac14 e^{-2it} + \frac12 + \frac14 e^{2it}$ ise $-2$, $0$, $2$ noktalarında $\frac14$, $\frac12$, $\frac14$ kütleleri olan dağılımın karakteristik fonksiyonudur. Bu, iki bağımsız adil işaretin toplamının dağılımıdır.
+2. İkisi için de evet. $\cos t = \frac12 e^{it} + \frac12 e^{-it}$, $\pm 1$ değerlerini alan hilesiz bir işaretin karakteristik fonksiyonudur. $\cos^2 t = \frac14 e^{-2it} + \frac12 + \frac14 e^{2it}$ ise $-2$, $0$, $2$ noktalarında $\frac14$, $\frac12$, $\frac14$ kütleleri olan dağılımın karakteristik fonksiyonudur. Bu, iki bağımsız hilesiz işaretin toplamının dağılımıdır.
 3. @prop:chf-basic önermesinin 4. maddesi gereğince $\varphi_{2X - 1}(t) = e^{-it} e^{-2t^2}$. $t = \pi$ için değer $-e^{-2\pi^2}$ olur.
 :::
 
 ::: answer chk:chf-inversion
-1. $-1$ ve $1$ noktalarında $\frac12$ kütleleri olan adil işaret: karakteristik fonksiyonu $\cos t$'dir ve @thm:chf-uniqueness gereğince başka hiçbir dağılımın karakteristik fonksiyonu bu değildir.
+1. $-1$ ve $1$ noktalarında $\frac12$ kütleleri olan hilesiz işaret: karakteristik fonksiyonu $\cos t$'dir ve @thm:chf-uniqueness gereğince başka hiçbir dağılımın karakteristik fonksiyonu bu değildir.
 2. Hayır. $\lvert \varphi(t) \rvert = e^{\lambda(\cos t - 1)}$ fonksiyonunun periyodu $2\pi$'dir ve $2\pi$'nin her katında değeri $1$'dir, bu yüzden $\mathbb{R}$ üzerindeki integrali sonsuzdur. $a = 0$ için @prop:chf-atoms, $\lim \frac{1}{2T} \int_{-T}^{T} \varphi = e^{-\lambda}$ değerini verir. Bu, $0$ noktasındaki kütledir: $k \ne 0$ için her $e^{itk}$ teriminin $[-T, T]$ üzerindeki ortalaması $0$'a yakınsar.
 3. Hayır. @prop:chf-density, bir yoğunluk için yeter bir koşul verir, gerekli bir koşul vermez.
 :::
@@ -45,15 +45,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:chf-clt
-1. Tanımda $Y_k = (X_k - m)/\sigma$ vardır. $\sigma = 0$ ise hemen hemen kesin olarak $X_k = m$ ve $S_n - nm = 0$ olur, bu yüzden oran tanımlı değildir.
+1. $Y_k = (X_k - m)/\sigma$ tanımında. $\sigma = 0$ ise hemen hemen kesin olarak $X_k = m$ ve $S_n - nm = 0$ olur, bu yüzden oran tanımlı değildir.
 2. $\varphi(t) = \cos t$, yani $\varphi_n(t) = \cos(t/\sqrt{n})^n$. $n > t^2$ için $\cos(t/\sqrt{n}) = 1 + c_n/n$ yazın; burada $c_n = n(\cos(t/\sqrt{n}) - 1) = -t^2/2 + O(1/n)$. @lem:clt-exp-limit gereğince $\varphi_n(t) \to e^{-t^2/2}$.
 3. Öngörü $e^{-1/2} \big(1 - e^{-1/2000}\big) \approx e^{-1/2}/2000 = 0.00030$'dur. Tablo $0.60653 - 0.60623 = 0.00030$ verir.
 :::
 
 ::: answer chk:chf-vectors
-1. Hayır. $\varphi_{(X, X)}(s, t) = \mathbb{E} e^{i(s + t)X} = e^{-(s + t)^2/2}$, oysa $\varphi_X(s) \varphi_X(t) = e^{-(s^2 + t^2)/2}$. $st \ne 0$ iken bunlar farklıdır. Bu, @prop:chf-vector-uniqueness önermesinin 2. maddesiyla uyuşur, çünkü $X$ ile $X$ bağımsız değildir.
+1. Hayır. $\varphi_{(X, X)}(s, t) = \mathbb{E} e^{i(s + t)X} = e^{-(s + t)^2/2}$, oysa $\varphi_X(s) \varphi_X(t) = e^{-(s^2 + t^2)/2}$. $st \ne 0$ iken bunlar farklıdır. Bu, @prop:chf-vector-uniqueness önermesinin 2. maddesiyle uyuşur, çünkü $X$ ile $X$ bağımsız değildir.
 2. $t = (1, 1)$ için izdüşüm $(1 + (-1)^n) Z$ olur; bu çift $n$ için $2Z$, tek $n$ için $0$'dır. $N(0, 4)$ dağılımı ile $0$ noktasındaki nokta kütlesi farklıdır, bu yüzden izdüşümler dağılımda yakınsamaz ve @thm:chf-cramer-wold gereğince vektörler de yakınsamaz.
-3. Bu, @prop:chf-polya içindeki $\nu = \frac12 \delta_1 + \frac12 \delta_3$ ile elde edilen karışımdır, dolayısıyla bir karakteristik fonksiyondur. $t = 2$ için değeri $\frac12 \cdot 0 + \frac12 \cdot \frac13 = \frac16$'dır. $\cos t$ fonksiyonu adil bir işaretin karakteristik fonksiyonudur, bu yüzden @prop:chf-bochner ispatı gereğince pozitif tanımlıdır.
+3. Bu, @prop:chf-polya içindeki $\nu = \frac12 \delta_1 + \frac12 \delta_3$ ile elde edilen karışımdır, dolayısıyla bir karakteristik fonksiyondur. $t = 2$ için değeri $\frac12 \cdot 0 + \frac12 \cdot \frac13 = \frac16$'dır. $\cos t$ fonksiyonu hilesiz bir işaretin karakteristik fonksiyonudur, bu yüzden @prop:chf-bochner ispatı gereğince pozitif tanımlıdır.
 :::
 
 ## Alıştırmalar
@@ -71,7 +71,7 @@ reviewed_by: ""
 
 ::: solution exr:chf-conjugate
 1. $X$ ile $-X'$ bağımsızdır, bu yüzden @prop:chf-sum ve @prop:chf-basic önermesinin 2. maddesi gereğince $\varphi_{X - X'}(t) = \varphi(t) \overline{\varphi(t)} = \lvert \varphi(t) \rvert^2$.
-2. $\lvert 1 - p + p e^{it} \rvert^2 = (1 - p)^2 + p^2 + 2p(1 - p) \cos t = 1 - 2p(1 - p)(1 - \cos t)$. Doğrudan bakınca, $X - X'$ değişkeni $1$ ve $-1$ değerlerini $p(1 - p)$ olasılıkla, $0$ değerini $p^2 + (1 - p)^2$ olasılıkla alır. Bunun karakteristik fonksiyonu $p^2 + (1 - p)^2 + 2p(1 - p) \cos t$ olur, yani aynıdır.
+2. $\lvert 1 - p + p e^{it} \rvert^2 = (1 - p)^2 + p^2 + 2p(1 - p) \cos t = 1 - 2p(1 - p)(1 - \cos t)$. Doğrudan bakınca, $X - X'$ değişkeni $1$ ve $-1$ değerlerinin her birini $p(1 - p)$ olasılıkla, $0$ değerini $p^2 + (1 - p)^2$ olasılıkla alır. Bunun karakteristik fonksiyonu $p^2 + (1 - p)^2 + 2p(1 - p) \cos t$ olur, yani aynıdır.
 :::
 
 ::: solution exr:chf-normal-series
@@ -113,7 +113,7 @@ $$ \mathbb{P}(X = X') = \int \mu(\{x\}) \, d\mu(x) = \sum_a \mu(\{a\})^2 , $$
 
 ::: solution exr:chf-levy-uniform
 1. $\lvert \varphi_n(t) - \varphi_n(s) \rvert \le \mathbb{E} \lvert e^{i(t - s)X_n} - 1 \rvert$; burada $X_n$ değişkeninin dağılımı $\mu_n$'dir. $\{ \lvert X_n \rvert \le a \}$ üzerinde $\lvert e^{iy} - 1 \rvert \le \lvert y \rvert$ ($n = 0$ ile @prop:chf-taylor-bound) en çok $a \lvert t - s \rvert$ verir. Başka yerlerde fark en çok $2$'dir.
-2. $\varepsilon > 0$ olsun. $\mu_n$ dizisi göreli kompakttır, bu yüzden @thm:wconv-prokhorov teoreminin 2. maddesi gereğince sıkıdır. Bütün $n$ için $\mu_n(\{ \lvert x \rvert > a \}) \le \varepsilon$ ve $\mu(\{ \lvert x \rvert > a \}) \le \varepsilon$ olacak biçimde $a$ seçin. $[-K, K]$ aralığında aralığı $\varepsilon / a$ olan sonlu bir $s_1, \ldots, s_N$ ızgarası seçin. $t \in [-K, K]$ ve ona en yakın ızgara noktası $s$ için 1. maddeyi $\varphi_n$ ve $\varphi$ için uygulayınca şu bulunur:
+2. $\varepsilon > 0$ olsun. $\mu_n$ dizisi göreli kompakttır, bu yüzden @thm:wconv-prokhorov teoreminin 2. maddesi gereğince sıkıdır. Bütün $n$ için $\mu_n(\{ \lvert x \rvert > a \}) \le \varepsilon$ ve $\mu(\{ \lvert x \rvert > a \}) \le \varepsilon$ olacak biçimde $a$ seçin. $[-K, K]$ aralığında adımı $\varepsilon / a$ olan sonlu bir $s_1, \ldots, s_N$ ızgarası seçin. $t \in [-K, K]$ ve ona en yakın ızgara noktası $s$ için 1. maddeyi $\varphi_n$ ve $\varphi$ için uygulayınca şu bulunur:
 $$ \lvert \varphi_n(t) - \varphi(t) \rvert \le 3\varepsilon + \lvert \varphi_n(s) - \varphi(s) \rvert + 3\varepsilon \le 6\varepsilon + \max_j \lvert \varphi_n(s_j) - \varphi(s_j) \rvert . $$
 Sonlu ızgara üzerindeki maksimum, @thm:chf-levy-continuity teoreminin 1. maddesi gereğince $0$'a yakınsar. Yani büyük $n$ için $\sup_{[-K, K]} \lvert \varphi_n - \varphi \rvert \le 7\varepsilon$ olur.
 :::

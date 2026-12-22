@@ -62,12 +62,12 @@ $X$ ve $X'$ bağımsız, aynı dağılımlı ve integrallenebilir olsun.
 $X$ ve $Z$, değerleri $0$ ve $1$ olan bağımsız, hilesiz madenî para atışları olsun.
 
 1. $X$ ve $Z$'nin $X + Z$ verilince koşullu bağımsız olmadığını gösterin.
-2. $U$, $(0, 1)$ üzerinde düzgün dağılsın ve $U$ verilince $X_1, X_2$, yanlılığı $U$ olan madenî paranın atışları olsun. $X_1$ ve $X_2$'nin $U$ verilince koşullu bağımsız olduğunu ama bağımsız olmadığını açıklayın.
+2. $U$, $(0, 1)$ üzerinde düzgün dağılsın ve $U$ verilince $X_1, X_2$, yanlılığı $U$ olan madenî paranın atışları olsun. $X_1$ ve $X_2$'nin neden $U$ verilince koşullu bağımsız olduğunu ama bağımsız olmadığını açıklayın.
 3. Bağımsızlığın koşullu bağımsızlığı, koşullu bağımsızlığın da bağımsızlığı gerektirmediği sonucuna varın.
 :::
 
 ::: exercise exr:cexp-poisson-mixture {level=2}
-$Y$, oranı $1$ olan üstel dağılımlı olsun ve $Y = y$ verilince $N$, ortalaması $y$ olan Poisson dağılımlı olsun.
+$Y$, hızı $1$ olan üstel dağılımlı olsun ve $Y = y$ verilince $N$, ortalaması $y$ olan Poisson dağılımlı olsun.
 
 1. Çekirdeği yazın ve @thm:cexp-disintegration teoremini kullanarak $\mathbb{P}(N = k)$ değerini bulun.
 2. $\mathbb{E}[N \mid Y]$, $\mathbb{E}[N]$ ve $\operatorname{Var} N$ değerlerini bulun.

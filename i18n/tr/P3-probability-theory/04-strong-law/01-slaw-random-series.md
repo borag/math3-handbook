@@ -10,7 +10,7 @@ $X_1, X_2, \ldots$ bağımsız rastgele değişkenler olsun ve $S_n = X_1 + \cdo
 
 ## Kısmi toplamların ortalamaları ve varyansları
 
-Adil işaretli seri için $X_k = \varepsilon_k a_k$ olsun. Burada $a_k$ sayılardır ve $\varepsilon_k = \pm 1$ bağımsız işaretlerdir. Her kısmi toplamın beklenen değeri $0$'dır. Varyanslar @prop:indep-variance-pairwise gereğince toplanır, bu yüzden varyans şudur:
+Hilesiz işaretli seri için $X_k = \varepsilon_k a_k$ olsun. Burada $a_k$ sayılardır ve $\varepsilon_k = \pm 1$ bağımsız işaretlerdir. Her kısmi toplamın beklenen değeri $0$'dır. Varyanslar @prop:indep-variance-pairwise gereğince toplanır, bu yüzden varyans şudur:
 $$ \operatorname{Var}(S_n) = \sum_{k \le n} a_k^2 . $$
 
 ::: example ex:slaw-sign-variances (İşaretli iki seri)
@@ -32,7 +32,7 @@ Program, $12$ tohumuyla $S_{1000} = \sum_{k \le 1000} \varepsilon_k / k$ için $
 :::
 
 ::: figure fig:slaw-harmonic {fig=p3-slaw-harmonic width=0.8}
-Adil işaretli $\sum_{k \le 1000} \varepsilon_k / k$ toplamının $10^5$ örneğinin histogramı ve aynı $\pi^2/6$ varyanslı normal yoğunluk (kesikli çizgi). Histogram $0$ civarında düzdür ve kuyruklarda daha hızlı düşer.
+Hilesiz işaretli $\sum_{k \le 1000} \varepsilon_k / k$ toplamının $10^5$ örneğinin histogramı ve aynı $\pi^2/6$ varyanslı normal yoğunluk (kesikli çizgi). Histogram $0$ civarında düzdür ve kuyruklarda daha hızlı düşer.
 :::
 
 ## Bir seri neden güçlü yasayı belirler

@@ -27,5 +27,5 @@ reviewed_by: ""
 | $\rho$ | kumarbazın iflasındaki $q/p$ oranı | @sec:mart-optional-stopping |
 | $r_i$, $k_i$ | $i$'den başlayan iflas olasılığı ve ortalama süre | @sec:mart-optional-stopping |
 | $A_n$ | Doob ayrışımındaki dengeleyici | @sec:mart-doob |
-| $\langle M \rangle_n$ | öngörülebilir ikinci değişim | @sec:mart-doob |
+| $\langle M \rangle_n$ | öngörülebilir karesel değişim | @sec:mart-doob |
 | $\bar X_n$ | o ana kadarki maksimum $\max_{k \le n} X_k$ | @sec:mart-doob |

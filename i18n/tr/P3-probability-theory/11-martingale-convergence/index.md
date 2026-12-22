@@ -16,13 +16,13 @@ Bir torbada bir kırmızı ve bir mavi top var. Bir top çekiyoruz ve onu, kendi
 | $4$ | $0.9167$ | $0.6471$ | $0.6886$ | $0.6743$ | $0.6746$ |
 | $5$ | $0.5000$ | $0.5000$ | $0.4970$ | $0.4971$ | $0.4954$ |
 
-Her çalıştırma bir değere oturur, ama bu değer çalıştırmadan çalıştırmaya farklıdır. İlk çekilişler limiti belirler, sonraki çekilişler onu giderek daha az değiştirir. @fig:mconv-opening yirmi koşuyu ve limitin dağılımını gösteriyor.
+Her çalıştırma bir değere oturur, ama bu değer çalıştırmadan çalıştırmaya farklıdır. İlk çekilişler limiti belirler, sonraki çekilişler onu giderek daha az değiştirir. @fig:mconv-opening yirmi çalıştırmayı ve limitin dağılımını gösteriyor.
 
 ::: figure fig:mconv-opening {fig=p3-mconv-opening width=1.0 panels=2}
 Bir kırmızı ve bir mavi topla başlayan Pólya torbası, numpy tohumu $1$. (a) Yirmi torbada kırmızı topların oranı $M_n$, $n \le 2000$ için. (b) $10\,000$ torbada $M_{2000}$ değerlerinin histogramı ve düzgün yoğunluk.
 :::
 
-Her çalıştırma yakınsar mı ve neden? Bu bölüm, $L^1$ içinde sınırlı bir martingalin hemen hemen kesin yakınsadığını ispatlar. İspat, bir yolun bir aralığı kaç kez geçtiğini sayar. Sonra limitin ortalamada da geçerli olup olmadığını sorarız. Büyüyen bilgi üzerine Lévy teoremlerini, yeniden 0-1 yasalarını, güçlü büyük sayılar yasasının üçüncü bir ispatını ve çarpım ölçüleri üzerine Kakutani teoremini elde ederiz.
+Her çalıştırma yakınsar mı ve neden? Bu bölüm, $L^1$ içinde sınırlı bir martingalin hemen hemen kesin yakınsadığını ispatlar. İspat, bir yolun bir aralığı kaç kez geçtiğini sayar. Sonra limitin ne zaman ortalamada da geçerli olduğunu sorarız. Büyüyen bilgi üzerine Lévy teoremlerini, yeniden 0-1 yasalarını, güçlü büyük sayılar yasasının üçüncü bir ispatını ve çarpım ölçüleri üzerine Kakutani teoremini elde ederiz.
 
 Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu verir. Şekil programları numpy üretecini kullanır, bu yüzden örneklemleri Go örneklerininkinden farklıdır.
 

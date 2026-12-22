@@ -14,7 +14,7 @@ $$ X_n = \mathbb{E}[X \mid \mathcal{F}_n] \qquad \text{şu değerlerin her biri 
 Bu durumda $X$'in $(X_n)$'yi kapattığını söyleriz. Düzgün integrallenebilir bir aile olan martingale **düzgün integrallenebilir martingal** (uniformly integrable martingale) denir.
 :::
 
-Kule özelliği (@prop:radn-tower) gereğince, her integrallenebilir $X$ ve her filtrasyon $\mathbb{E}[X \mid \mathcal{F}_n]$ kapalı martingalini verir. Bölüm 9'un açılışındaki ikili ortalamalar bunlardan biridir. Bir sonraki sonuç, kapalı bir martingalin düzgün integrallenebilir olduğunu söyler.
+Kule özelliği (@prop:radn-tower) gereğince, her integrallenebilir $X$ ve her filtrasyon $\mathbb{E}[X \mid \mathcal{F}_n]$ kapalı martingalini verir. Bölüm 9'un açılışındaki dyadik ortalamalar bunlardan biridir. Bir sonraki sonuç, kapalı bir martingalin düzgün integrallenebilir olduğunu söyler.
 
 ::: proposition prop:mconv-cexp-ui (Koşullu beklenen değerler düzgün integrallenebilirdir)
 $X$ integrallenebilir olsun. O zaman $\mathcal{G}$, $\mathcal{F}$'nin bütün alt σ-cebirleri üzerinde gezinirken, bütün $\mathbb{E}[X \mid \mathcal{G}]$'lerin ailesi düzgün integrallenebilirdir.
@@ -61,7 +61,7 @@ Hölder eşitsizliği gereğince martingal $L^1$ içinde sınırlıdır, dolayı
 
 $p = 2$ için koşul bir seridir. Karesi integrallenebilir bir martingalin $D_k = X_k - X_{k-1}$ artımları ortogonaldir: $j < k$ için $\mathbb{E}[D_j D_k] = \mathbb{E}\big[D_j \, \mathbb{E}[D_k \mid \mathcal{F}_{k-1}]\big] = 0$. Böylece
 $$ \mathbb{E}[X_n^2] = \mathbb{E}[X_0^2] + \sum_{k=1}^n \mathbb{E}[D_k^2] , $$ {#eq:mconv-orthogonal}
-ve $(X_n)$, ancak ve ancak $\sum_k \mathbb{E}[D_k^2] < \infty$ ise $L^2$ içinde sınırlıdır. Ortalaması $0$ olan bağımsız $D_k$'ler için bu, Bölüm 4'teki @thm:slaw-variance-series teoremidir, ama şimdi bağımsızlık gerekmez. $X \in L^2$ için ikili ortalamalar $X_k$, koşullu Jensen eşitsizliğiyle (@thm:cexp-conditional-jensen) $\mathbb{E}[X_k^2] \le \mathbb{E}[X^2]$ sağlar, dolayısıyla $L^2$ içinde yakınsarlar.
+ve $(X_n)$, ancak ve ancak $\sum_k \mathbb{E}[D_k^2] < \infty$ ise $L^2$ içinde sınırlıdır. Ortalaması $0$ olan bağımsız $D_k$'ler için bu, Bölüm 4'teki @thm:slaw-variance-series teoremidir, ama şimdi bağımsızlık gerekmez. $X \in L^2$ için dyadik ortalamalar $X_k$, koşullu Jensen eşitsizliğiyle (@thm:cexp-conditional-jensen) $\mathbb{E}[X_k^2] \le \mathbb{E}[X^2]$ sağlar, dolayısıyla $L^2$ içinde yakınsarlar.
 
 ## İsteğe bağlı durdurma bir kez daha
 

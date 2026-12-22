@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hilesiz bir madenî parayı üç kez atın. Tura için $X_k = 1$ olsun ve yalnızca $S_3 = 2$ olduğunu öğrendiğinizi varsayın. $110$, $101$ ve $011$ dizilerinin her birinin olasılığı $\frac18$'dir ve bunlardan ikisinde $X_1 = 1$ olur. Böylece $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$ bulunur. Aynı simetri her $n$ için $\mathbb{E}[X_1 \mid S_n] = S_n / n$ eşitliğini verir. $n$ büyüdükçe $S_n$ koşulu $X_1$ hakkında daha çok şey unutur ve $S_n / n$ kestirimi ortalamaya yakınsamalıdır. Burada σ-cebirler küçülür ve martingal zamanda geriye doğru koşar. @fig:mconv-backward bunu dört madenî para için ve uzun çalıştırmalar için çiziyor.
+Hilesiz bir madenî parayı üç kez atın. Tura için $X_k = 1$ olsun ve yalnızca $S_3 = 2$ olduğunu öğrendiğinizi varsayın. $110$, $101$ ve $011$ dizilerinin her birinin olasılığı $\frac18$'dir ve bunlardan ikisinde $X_1 = 1$ olur. Böylece $\mathbb{E}[X_1 \mid S_3 = 2] = \frac23 = S_3 / 3$ bulunur. Aynı simetri her $n$ için $\mathbb{E}[X_1 \mid S_n] = S_n / n$ eşitliğini verir. $n$ büyüdükçe $S_n$ koşulu $X_1$ hakkında daha çok şey unutur ve $S_n / n$ kestiriminin ortalamaya yakınsaması beklenir. Burada σ-cebirler küçülür ve martingal zamanda geriye doğru koşar. @fig:mconv-backward bunu dört madenî para için ve uzun çalıştırmalar için çiziyor.
 
 ::: figure fig:mconv-backward {fig=p3-mconv-backward width=1.0 panels=2}
 Hilesiz madenî paraların geriye doğru filtrasyonu $\mathcal{G}_n = \sigma(S_n, X_{n+1}, X_{n+2}, \ldots)$. (a) Dört madenî paranın $16$ sonucu. $n$ sütununda, iki sonucun $S_n$ değeri ve sonraki atışları aynıysa bu iki sonuç aynı hücreyi paylaşır ve her hücre $\mathbb{E}[X_1 \mid \mathcal{G}_n] = S_n / n$ değerini gösterir. Hücreler $n$ ile birlikte büyür. (b) numpy tohumu $12$'den alınan beş çalıştırma için $n \le 10^4$ aralığında $S_n / n$; ortalama $\frac12$ kesikli çizgiyle gösterilmiştir.
@@ -33,7 +33,7 @@ Fatou lemması gereğince $\mathbb{E}\lvert X_\infty \rvert \le \liminf_n \mathb
 
 ## Güçlü yasanın üçüncü bir ispatı
 
-Bölüm 4, güçlü yasayı kırpma yöntemiyle ispatladı (@thm:slaw-kolmogorov) ve N6 Fubini teoremiyle ispatladı (N6, @thm:fub-strong-law). Geriye doğru martingal üçüncü bir ispat verir ve bu ispat $L^1$ içinde yakınsamayı da verir.
+Bölüm 4, güçlü yasayı kesme yöntemiyle ispatladı (@thm:slaw-kolmogorov) ve N6 Fubini teoremiyle ispatladı (N6, @thm:fub-strong-law). Geriye doğru martingal üçüncü bir ispat verir ve bu ispat $L^1$ içinde yakınsamayı da verir.
 
 ::: proposition prop:mconv-slln (Geriye doğru martingallerle güçlü yasa)
 $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı, integrallenebilir değişkenler olsun, ortalamaları $\mu$ olsun ve $S_n = X_1 + \cdots + X_n$ olsun. O zaman hemen hemen kesin olarak ve $L^1$ içinde $S_n / n \to \mu$ olur.
@@ -42,7 +42,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı, integrallenebilir değiş
 ::: proof
 $\mathcal{G}_n = \sigma(S_n, X_{n+1}, X_{n+2}, \ldots)$ olsun. $S_{n+1} = S_n + X_{n+1}$ olduğundan bu σ-cebirler küçülür. $\sigma(X_{n+1}, X_{n+2}, \ldots)$ σ-cebiri, gruplama lemması (@thm:indep-grouping) gereğince $\sigma(X_1, S_n)$ ile bağımsızdır. Bu yüzden @prop:cexp-independent önermesinin 2. maddesi $\mathbb{E}[X_1 \mid \mathcal{G}_n] = \mathbb{E}[X_1 \mid S_n]$ eşitliğini verir.
 
-$k \le n$ için $(X_k, S_n)$ ve $(X_1, S_n)$ ikilileri aynı dağılıma sahiptir, çünkü $X_1$ ile $X_k$'nin yer değiştirmesi dizinin ve toplamın dağılımını değiştirmez. Dolayısıyla her $k \le n$ için tek bir $g$ fonksiyonuyla $\mathbb{E}[X_k \mid S_n] = g(S_n)$ olur. Bunların $k \le n$ üzerinden toplamı $\mathbb{E}[S_n \mid S_n] = S_n$ eder, bu yüzden $\mathbb{E}[X_1 \mid \mathcal{G}_n] = S_n / n$ bulunur.
+$k \le n$ için $(X_k, S_n)$ ve $(X_1, S_n)$ ikilileri aynı dağılıma sahiptir, çünkü $X_1$ ile $X_k$'nin yer değiştirmesi dizinin ve toplamın dağılımını değiştirmez. Dolayısıyla bütün $k \le n$ değerleri için aynı $g$ fonksiyonuyla $\mathbb{E}[X_k \mid S_n] = g(S_n)$ olur. Bunların $k \le n$ üzerinden toplamı $\mathbb{E}[S_n \mid S_n] = S_n$ eder, bu yüzden $\mathbb{E}[X_1 \mid \mathcal{G}_n] = S_n / n$ bulunur.
 
 @thm:mconv-backward gereğince hemen hemen kesin olarak ve $L^1$ içinde $S_n / n \to L$ olur. Her $k$ için $L = \lim_n (X_{k+1} + \cdots + X_n)/n$ olur, dolayısıyla $L$ dizinin bir kuyruk değişkenidir. @prop:indep-tail-constant gereğince $L$ bir $c$ sabitidir ve $L^1$ içindeki yakınsama nedeniyle $c = \mathbb{E}[L] = \lim_n \mathbb{E}[S_n / n] = \mu$ olur.
 :::
@@ -58,7 +58,7 @@ $X_1, X_2, \ldots$, ortak dağılımı terimlerin sonlu permütasyonları altın
 İspatın yalnızca taslağını veriyoruz. $\mathcal{E}_n$, $X_1, \ldots, X_n$'nin permütasyonları altında değişmeyen olayların σ-cebiri olsun. $\mathcal{E}_n$'ler küçülür ve simetri $\mathbb{E}[X_1 \mid \mathcal{E}_n] = S_n / n$ eşitliğini verir. İspat @thm:mconv-backward teoremini bunlara uygular ve $\Theta = \lim_n S_n / n$ olur. Bölüm 9'daki yanlılığı rastgele olan madenî para (@prop:cexp-random-bias), $\Theta$'nın düzgün olduğu durumdur ve bir kırmızı ile bir mavi toptan başlayan torbayla aynı dağılıma sahiptir.
 
 ::: check chk:mconv-backward
-1. Üç hilesiz madenî para için sonuçları sıralayarak $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$ eşitliğini kontrol edin.
+1. Üç hilesiz madenî para için sonuçları listeleyerek $\mathbb{E}[X_1 \mid S_3 = 1] = \frac13$ eşitliğini kontrol edin.
 2. Geriye doğru bir martingal neden her zaman düzgün integrallenebilirdir, ileriye doğru bir martingalin ise olması gerekmez?
 3. @prop:mconv-slln ispatında $X_k$'lerin aynı dağılımlı olması nerede kullanılıyor?
 :::

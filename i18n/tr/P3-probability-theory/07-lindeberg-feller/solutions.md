@@ -71,7 +71,7 @@ reviewed_by: ""
 ::: solution exr:lind-records
 1. @ex:clt-records örneğine göre $R_n$, $\mathbb{P}(I_k = 1) = 1/k$ olan bağımsız gösterge değişkenlerinin toplamıdır, yani $\mathbb{E} R_n = H_n$ ve $\operatorname{Var} R_n = s_n^2 \le H_n$. $\varepsilon > 0$ için Chebyshev eşitsizliği (@thm:chebyshev-inequality) $\mathbb{P}(\lvert R_n - H_n \rvert > \varepsilon \log n) \le H_n / (\varepsilon^2 (\log n)^2) \to 0$ verir, çünkü $H_n \le 1 + \log n$. Böylece $(R_n - H_n)/\log n$ olasılıkta $0$'a yakınsar ve $H_n / \log n \to 1$ olur.
 2. $H_{1000} = 7.4855$ ve $s_{1000} = 2.4169$ ile: $1 - \Phi((11.5 - H_n)/s_n) = 0.0484$ ve $1 - \Phi((12 - H_n)/s_n) = 0.0309$. $\log 1000 = 6.9078$ ile: $1 - \Phi((12 - 6.9078)/2.6283) = 0.0263$.
-3. Birincisi en iyisidir ve yine de $\%14$ daha küçüktür. $R_n$'nin dağılımı bir Poisson dağılımına yakındır ve normal dağılımdan daha uzun bir sağ kuyruğu vardır. Kesin değer, @alg:lind-cycles algoritmasının $1000$ Bernoulli dağılımının evrişimiyle kurduğu dağılımdan gelen $\sum_{k \ge 12} \mathbb{P}(K_{1000} = k)$ değeridir.
+3. Birincisi en iyisidir ve yine de kesin değerden $\%14$ küçüktür. $R_n$'nin dağılımı bir Poisson dağılımına yakındır ve normal dağılımdan daha uzun bir sağ kuyruğu vardır. Kesin değer, @alg:lind-cycles algoritmasının $1000$ Bernoulli dağılımının evrişimiyle kurduğu dağılımdan gelen $\sum_{k \ge 12} \mathbb{P}(K_{1000} = k)$ değeridir.
 :::
 
 ::: solution exr:lind-cycles-lyapunov
@@ -81,7 +81,7 @@ reviewed_by: ""
 
 ::: solution exr:lind-binary-signs
 1. $s_n^2 = (4^{n+1} - 4)/3$, yani son pay $4^n / s_n^2 = 3 \cdot 4^n / (4^{n+1} - 4) \to \frac34$.
-2. $j = n - k$ ile $S_n / 2^n = \sum_{j=0}^{n-1} 2^{-j} \varepsilon_{n-j}$ olur ve $\varepsilon_{n-j}$ işaretleri bağımsız adil işaretlerdir. Karakteristik fonksiyon $\prod_{j=0}^{n-1} \cos(t/2^j)$'dir. $\sin 2u = 2 \sin u \cos u$ eşitliğini $n$ kez uygulamak $\sin 2t = 2^n \sin(t/2^{n-1}) \prod_{j=0}^{n-1} \cos(t/2^j)$ verir. $n \to \infty$ iken $2^n \sin(t/2^{n-1}) \to 2t$, bu yüzden çarpım $\sin(2t)/(2t)$'ye, yani $[-2, 2]$ üzerindeki düzgün dağılımın karakteristik fonksiyonuna yakınsar (@prop:chf-table ve @prop:chf-basic). @thm:chf-levy-continuity gereğince $S_n / 2^n$ bu dağılıma dağılımda yakınsar.
+2. $j = n - k$ ile $S_n / 2^n = \sum_{j=0}^{n-1} 2^{-j} \varepsilon_{n-j}$ olur ve $\varepsilon_{n-j}$ işaretleri bağımsız hilesiz işaretlerdir. Karakteristik fonksiyon $\prod_{j=0}^{n-1} \cos(t/2^j)$'dir. $\sin 2u = 2 \sin u \cos u$ eşitliğini $n$ kez uygulamak $\sin 2t = 2^n \sin(t/2^{n-1}) \prod_{j=0}^{n-1} \cos(t/2^j)$ verir. $n \to \infty$ iken $2^n \sin(t/2^{n-1}) \to 2t$, bu yüzden çarpım $\sin(2t)/(2t)$'ye, yani $[-2, 2]$ üzerindeki düzgün dağılımın karakteristik fonksiyonuna yakınsar (@prop:chf-table ve @prop:chf-basic). @thm:chf-levy-continuity gereğince $S_n / 2^n$ bu dağılıma dağılımda yakınsar.
 3. $s_n / 2^n \to \sqrt{4/3} = 2/\sqrt{3}$. $U$, $[-2, 2]$ üzerinde düzgün dağılımlı olmak üzere @prop:clt-affine gereğince $S_n / s_n$, $(\sqrt{3}/2) U$ değişkeninin dağılımına yakınsar; bu dağılım $[-\sqrt{3}, \sqrt{3}]$ üzerinde düzgündür. Varyansı olması gerektiği gibi $1$'dir.
 :::
 

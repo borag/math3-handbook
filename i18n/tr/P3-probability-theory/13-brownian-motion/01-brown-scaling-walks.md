@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $\xi_1, \xi_2, \ldots$ bağımsız olsun ve $\mathbb{P}(\xi_k = 1) = \mathbb{P}(\xi_k = -1) = \frac12$ olsun. $S_0 = 0$ ve $S_k = \xi_1 + \cdots + \xi_k$ alalım. $n \ge 1$ için ölçeklenmiş yürüyüş şudur:
 $$ W_n(t) = \frac{S_{\lfloor nt \rfloor}}{\sqrt{n}} \qquad (t \ge 0) . $$ {#eq:brown-rescaled}
-Zaman $n$ kat daha hızlı akar ve uzay $\sqrt{n}$ kadar küçülür. $\operatorname{Var} W_n(1) = 1$ varyansını yalnızca $\sqrt{n}$ çarpanı sabit tutar. $a > \frac12$ için $n^{-a}$ çarpanı $W_n(1)$'i $0$'a götürür, $a < \frac12$ için ise varyansı sınırsız büyütür.
+Zaman $n$ kat daha hızlı akar ve uzay $\sqrt{n}$ kat küçülür. $\operatorname{Var} W_n(1) = 1$ varyansını yalnızca $\sqrt{n}$ çarpanı sabit tutar. $a > \frac12$ için $n^{-a}$ çarpanı $W_n(1)$'i $0$'a götürür, $a < \frac12$ için ise varyansı sınırsız büyütür.
 
 Go dilindeki `RescaledWalk` fonksiyonu, $n = 100$ ile $1$ tohumuyla $100\,000$ yürüyüş çalıştırır. $W_n(0.3)$ ve $W_n(0.7)$'nin örneklem varyansları $0.3004$ ve $0.6998$'dir, örneklem kovaryansları ise $0.3016$'dır. Kesin olarak, $j \le k$ için
 $$ \operatorname{Cov}(S_j, S_k) = \operatorname{Var}(S_j) + \operatorname{Cov}(S_j, S_k - S_j) = j , $$

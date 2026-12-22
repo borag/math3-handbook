@@ -81,7 +81,7 @@ $\tau$, $0$'dan başlayan adil yürüyüşün $1$'e ilk varış zamanı olsun.
 ::: exercise exr:mart-ville1939 {level=4 source=ville1939}
 Jean Ville, 1939 tarihli tezinde martingale adını verdi ve onu von Mises'in kolektiflerine karşı kullandı.
 
-1. Ville'in martingal tanımını bir bahis sistemi olarak bulun ve @def:mart-martingale diliyle yazın.
+1. Ville'in, martingali bir bahis sistemi olarak veren tanımını bulun ve @def:mart-martingale diliyle yazın.
 2. Ville, negatif olmayan bir $(M_n)$ üst martingalinin $\mathbb{P}(\sup_n M_n \ge \lambda) \le \mathbb{E}[M_0] / \lambda$ eşitsizliğini sağladığını ispatladı. Bunu @thm:mart-optional-stopping ile ispatlayın.
 3. Sayılabilir her seçim kuralları ailesini geçen ama bir kumarbazın yine de yenebildiği Ville dizisini anlatın.
 :::

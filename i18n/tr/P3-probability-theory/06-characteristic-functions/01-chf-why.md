@@ -11,7 +11,7 @@ P1'deki $M_X(t) = \mathbb{E}[e^{tX}]$ moment üreten fonksiyonu, bağımsız de�
 ## Çember üzerindeki noktalar
 
 ::: example ex:chf-circle (Çember üzerindeki noktaların ortalaması)
-Ortalaması $1$ olan üstel dağılımdan, tohum $2$ ile, $200$ değer $x_1, \ldots, x_{200}$ çekin. Sabit bir $t$ için her değer, karmaşık düzlemdeki birim çemberin $e^{itx_j} = \cos t x_j + i \sin t x_j$ noktasını verir. Bu noktaların ortalaması $\frac{1}{200} \sum_j e^{itx_j}$, kapalı birim dairenin bir noktasıdır, çünkü daire dışbükeydir. Go programı şunu verir:
+Ortalaması $1$ olan üstel dağılımdan, tohum $2$ ile, $200$ değer $x_1, \ldots, x_{200}$ çekin. Sabit bir $t$ için her değer, karmaşık düzlemdeki birim çemberin $e^{itx_j} = \cos t x_j + i \sin t x_j$ noktasını verir. Bu noktaların ortalaması $\frac{1}{200} \sum_j e^{itx_j}$, kapalı birim diskin bir noktasıdır, çünkü disk dışbükeydir. Go programı şunu verir:
 
 | $t$ | $e^{itx_j}$ ortalaması | modülü | $1/(1 - it)$ |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ $$ \mathbb{E}[Z] = \mathbb{E}[U] + i \, \mathbb{E}[V] . $$
 
 $\max(\lvert U \rvert, \lvert V \rvert) \le \lvert Z \rvert \le \lvert U \rvert + \lvert V \rvert$ olduğundan, $Z$ ancak ve ancak $U$ ve $V$ integrallenebilir ise integrallenebilirdir. Beklenen değer karmaşık katsayılar için doğrusaldır: $\mathbb{E}[cZ + W] = c \, \mathbb{E}[Z] + \mathbb{E}[W]$. Bunu $cZ$'nin gerçek ve sanal kısımlarını yazarak kontrol edebilirsiniz. Ayrıca $\mathbb{E}[\overline{Z}] = \overline{\mathbb{E}[Z]}$ olur. $X$ dağılımı $\mu$ olan bir rastgele değişken, $g : \mathbb{R} \to \mathbb{C}$ bir Borel fonksiyonu ve $Z = g(X)$ ise, değişken değiştirme formülü (@thm:pexp-change-variables) gerçek ve sanal kısımlara uygulanınca $\mathbb{E}[g(X)] = \int g \, d\mu$ eşitliğini verir.
 
-Karmaşık sayılar için üçgen eşitsizliği beklenen değerlere geçer. Her karakteristik fonksiyonu birim dairede tutan sınır budur.
+Karmaşık sayılar için üçgen eşitsizliği beklenen değerlere geçer. Her karakteristik fonksiyonu birim diskte tutan sınır budur.
 
 ::: lemma lem:chf-modulus (Bir beklenen değerin modülü)
 $Z$ integrallenebilir bir karmaşık rastgele değişken ise $\lvert \mathbb{E}[Z] \rvert \le \mathbb{E}\lvert Z \rvert$ olur.

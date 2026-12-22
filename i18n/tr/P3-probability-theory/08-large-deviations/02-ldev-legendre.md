@@ -88,7 +88,7 @@ Aşağıdaki dağılımların kümülant üreten fonksiyonu $\Lambda$ ve oran fo
 | $\mathbb{P}(X = 1) = p$ olan Bernoulli | $\log(1 - p + p e^\theta)$ | $x \log \frac{x}{p} + (1 - x) \log \frac{1 - x}{1 - p}$ | $0 \le x \le 1$ |
 | Poisson, ortalama $\lambda$ | $\lambda (e^\theta - 1)$ | $x \log \frac{x}{\lambda} - x + \lambda$ | $x \ge 0$ |
 | normal, ortalama $m$, varyans $\sigma^2$ | $m\theta + \sigma^2 \theta^2 / 2$ | $(x - m)^2 / (2\sigma^2)$ | $x \in \mathbb{R}$ |
-| üstel, oran $\lambda$ | $\theta < \lambda$ için $-\log(1 - \theta/\lambda)$ | $\lambda x - 1 - \log(\lambda x)$ | $x > 0$ |
+| üstel, hız $\lambda$ | $\theta < \lambda$ için $-\log(1 - \theta/\lambda)$ | $\lambda x - 1 - \log(\lambda x)$ | $x > 0$ |
 
 Burada $0 \log 0 = 0$ olur ve üstel dağılımda $\theta \ge \lambda$ için $\Lambda(\theta) = \infty$ olur.
 :::
@@ -104,10 +104,10 @@ Moment üreten fonksiyonlar $1 - p + pe^\theta$, $e^{\lambda(e^\theta - 1)}$, $e
 Aralıkların uçlarında supremumu bir limit olarak hesaplayın. Bernoulli dağılımı ve $x = 1$ için $\theta - \log(1 - p + pe^\theta)$ ifadesi $\theta \to \infty$ iken $-\log p$ değerine artarak yaklaşır. Bu, formülün $x = 1$ noktasındaki değeridir. $x = 0$ durumu $\theta \to -\infty$ ile aynıdır ve Poisson dağılımı $x = 0$ noktasında limitte $\lambda$ verir. Aralıkların dışında değişken, $x$'in bir yanında kalır. $X \le c < x$ hemen hemen kesin olarak sağlanıyorsa $\theta \to \infty$ iken $\theta x - \Lambda(\theta) \ge \theta (x - c) \to \infty$ olur. $X \ge c > x$ durumu da aynıdır. Üstel dağılım ve $x = 0$ için böyle bir $c$ yoktur, ama $\theta \to -\infty$ iken $-\Lambda(\theta) = \log(1 - \theta/\lambda) \to \infty$ olur. Bu yüzden yine $I(0) = \infty$ olur.
 :::
 
-@fig:ldev-rates, ortalaması $1$ ve varyansı $1$ olan dağılımların dört oran fonksiyonunu çizer. Bernoulli dağılımı $0$ ve $2$ değerlerine kaydırılmıştır. Böylece oranı $p = \frac12$ ile $I(x/2)$ olur. Dört eğrinin hepsi $x = 1$ yakınında $(x - 1)^2/2$ biçimindedir. @prop:ldev-rate-properties önermesinin 4. maddesi gereğince $I(\Lambda'(\theta)) = \theta \Lambda'(\theta) - \Lambda(\theta)$ olur. $\theta$'ya göre türev alın: $I'(\Lambda'(\theta)) = \theta$ olur, dolayısıyla $I''(\Lambda'(\theta)) = 1/\Lambda''(\theta)$ olur ve hepsi için $I''(m) = 1/\sigma^2 = 1$ bulunur. Ortalamadan uzakta farklılaşırlar: sınırlı dağılımda aralığın ötesinde $I = \infty$ olur ve üstel dağılımın sağ kuyruğu $x^2$ mertebesinde değil, $x$ mertebesinde yavaş büyür.
+@fig:ldev-rates, ortalaması $1$ ve varyansı $1$ olan dağılımların dört oran fonksiyonunu çizer. Bernoulli dağılımı $0$ ve $2$ değerlerine kaydırılmıştır. Böylece oran fonksiyonu $p = \frac12$ ile $I(x/2)$ olur. Dört eğrinin hepsi $x = 1$ yakınında $(x - 1)^2/2$ biçimindedir. @prop:ldev-rate-properties önermesinin 4. maddesi gereğince $I(\Lambda'(\theta)) = \theta \Lambda'(\theta) - \Lambda(\theta)$ olur. $\theta$'ya göre türev alın: $I'(\Lambda'(\theta)) = \theta$ olur, dolayısıyla $I''(\Lambda'(\theta)) = 1/\Lambda''(\theta)$ olur ve hepsi için $I''(m) = 1/\sigma^2 = 1$ bulunur. Ortalamadan uzakta farklılaşırlar: sınırlı dağılımda aralığın ötesinde $I = \infty$ olur ve üstel dağılımın sağ kuyruğu $x^2$ mertebesinde değil, $x$ mertebesinde yavaş büyür.
 
 ::: figure fig:ldev-rates {fig=p3-ldev-rates width=1.0}
-Ortalaması $1$ ve varyansı $1$ olan dört dağılımın oran fonksiyonları. Bunlar normal dağılım, ortalaması $1$ olan Poisson dağılımı, oranı $1$ olan üstel dağılım ve $0$ ile $2$ değerlerini her biri $\frac12$ olasılıkla alan dağılımdır. Hepsi $x = 1$ noktasında ikinci mertebeye kadar çakışır.
+Ortalaması $1$ ve varyansı $1$ olan dört dağılımın oran fonksiyonları. Bunlar normal dağılım, ortalaması $1$ olan Poisson dağılımı, hızı $1$ olan üstel dağılım ve $0$ ile $2$ değerlerini her biri $\frac12$ olasılıkla alan dağılımdır. Hepsi $x = 1$ noktasında ikinci mertebeye kadar çakışır.
 :::
 
 Go fonksiyonu `Rate`, bir programın hesaplayabildiği her $\Lambda$ için $I(x)$ değerini hesaplar. $\theta \mapsto \theta x - \Lambda(\theta)$ fonksiyonu içbükeydir. Bu yüzden $[\theta_{\min}, \theta_{\max}]$ aralığında yapılan bir altın oran araması onun en büyük değerini bulur. Arama $a < c < d < b$ olan dört nokta tutar ve iki iç değerden küçük olanın yanındaki ucu atar.

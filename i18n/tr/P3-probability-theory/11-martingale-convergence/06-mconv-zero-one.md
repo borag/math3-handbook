@@ -15,7 +15,7 @@ Go fonksiyonu `UrnAbove` bu integrali bir binom kuyruğu olarak hesaplar. Olası
 | torba $(R_n, B_n)$ | $(1, 1)$ | $(2, 1)$ | $(5, 3)$ | $(30, 22)$ | $(300, 250)$ |
 | $\mathbb{P}(A \mid \mathcal{F}_n)$ | $0.5$ | $0.75$ | $0.77344$ | $0.86878$ | $0.98362$ |
 
-Sonda kırmızı topların oranı $0.545$'tir ve $\frac12$'e yakındır. Ama $A$'nın koşullu olasılığı $1$'e yakındır. @fig:mconv-zero-one yirmi yolu gösteriyor. Her biri $0$'a ya da $1$'e yakınsar, oysa $\mathbb{P}(A) = \frac12$'dir.
+Sonda kırmızı topların oranı $0.545$'tir ve $\frac12$'ye yakındır. Ama $A$'nın koşullu olasılığı $1$'e yakındır. @fig:mconv-zero-one yirmi yolu gösteriyor. Her biri $0$'a ya da $1$'e yakınsar, oysa $\mathbb{P}(A) = \frac12$'dir.
 
 ::: figure fig:mconv-zero-one {fig=p3-mconv-zero-one width=1.0 panels=2}
 Pólya torbasında kırmızının kazanma koşullu olasılığı, $\mathbb{P}(M_\infty > \frac12 \mid \mathcal{F}_n)$, numpy tohumu $8$ ile. (a) Logaritmik zaman ekseninde $n = 2000$'e kadar yirmi yol. (b) $10\,000$ torba için bu olasılığın $0.01$ ile $0.99$ arasında olduğu torbaların oranı, $n$'ye karşı.

@@ -75,7 +75,7 @@ Bu, madde 1'i ispatlar. Madde 2 için madde 1'i $|g|$'ye uygulayın: $\mathbb{E}
 İki sonuç çıkar. Birincisi, bir beklenen değer yalnızca dağılıma bağlıdır: $X$ ve $Y$ aynı dağılıma sahipse, farklı uzaylarda bile her $g \ge 0$ için $\mathbb{E}[g(X)] = \mathbb{E}[g(Y)]$ olur. İkincisi, P1'deki formüller geri gelir. $\mu_X$ dağılımının bir [[density|yoğunluğu]] $f$ ise, aynı makineyi $f \, dx$ ölçüsüne uygulayarak $\int g \, d\mu_X = \int g f \, dx$ elde ederiz (@exr:pexp-density-machine). $\mu_X$ kesikli ise integral, atomlar üzerinden bir toplamdır.
 
 ::: pitfall pit:pexp-symmetric-not-integrable (Simetrik bir dağılımın beklenen değeri olmayabilir)
-Cauchy dağılımının yoğunluğu $\frac{1}{\pi (1 + x^2)}$ olup $0$ etrafında simetriktir ve her $n$ için $\int_{-n}^{n} x \, \frac{dx}{\pi (1 + x^2)} = 0$ olur. Ama $\mathbb{E}|X| = \int \frac{|x| \, dx}{\pi (1 + x^2)} = \infty$ olduğundan $X$ integrallenebilir değildir ve $\mathbb{E}[X]$ tanımsızdır: N6'daki integral simetrik limitler almaz. P1, Bölüm 10'un gösterdiği gibi, bir Cauchy örnekleminin ardışık ortalaması bir değere oturmaz.
+Cauchy dağılımının yoğunluğu $\frac{1}{\pi (1 + x^2)}$ olup $0$ etrafında simetriktir ve her $n$ için $\int_{-n}^{n} x \, \frac{dx}{\pi (1 + x^2)} = 0$ olur. Ama $\mathbb{E}|X| = \int \frac{|x| \, dx}{\pi (1 + x^2)} = \infty$ olduğundan $X$ integrallenebilir değildir ve $\mathbb{E}[X]$ tanımsızdır: N6'daki integral simetrik limitler almaz. P1, Bölüm 10'un gösterdiği gibi, bir Cauchy örnekleminin birikimli ortalaması bir değere oturmaz.
 :::
 
 ::: check chk:pexp-two-ways

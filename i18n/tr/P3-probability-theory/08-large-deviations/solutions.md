@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ldev-chernoff-100
-1. $\operatorname{Var} S_{100} = 25$, bu yüzden Chebyshev eşitsizliği $\mathbb{P}(S_{100} \ge 60) \le \mathbb{P}(\lvert S_{100} - 50 \rvert \ge 10) \le 25/100 = 0.25$ verir. Chernoff sınırı $e^{-100 I(0.6)} = e^{-2.0136} = 0.13351$'dir. Hoeffding eşitsizliği $e^{-2 \cdot 100 \cdot 0.1^2} = e^{-2} = 0.13534$ verir. Kesin değer $0.028444$'tür, yani Chernoff sınırından yaklaşık $4.7$ kat küçüktür.
+1. $\operatorname{Var} S_{100} = 25$, bu yüzden Chebyshev eşitsizliği $\mathbb{P}(S_{100} \ge 60) \le \mathbb{P}(\lvert S_{100} - 50 \rvert \ge 10) \le 25/100 = 0.25$ verir. Chernoff sınırı $e^{-100 I(0.6)} = e^{-2.0136} = 0.13351$'dir. Hoeffding eşitsizliği $e^{-2 \cdot 100 \cdot 0.1^2} = e^{-2} = 0.13534$ verir. Kesin değer $0.028444$'tür, yani yaklaşık olarak Chernoff sınırının $4.7$'de biridir.
 2. $a = 0$ ve $b = 1$ ile @eq:ldev-hoeffding-rate gereğince $I(x) \ge 2(x - \frac12)^2$. Dolayısıyla $e^{-nI(x)} \le e^{-2n(x - 1/2)^2}$.
 :::
 
@@ -88,7 +88,7 @@ reviewed_by: ""
 ::: solution exr:ldev-type-count
 1. $\binom{10 + 5}{5} = \binom{15}{5} = 3003$.
 2. $\mathbb{P}(L_{10} = \nu) = \binom{10}{6} 2^{-10} = 0.20508$. $H(\nu \mid \mu) = I(0.6) = 0.020136$ ile sınırlar $e^{-0.20136}/121 = 0.006757$ ve $e^{-0.20136} = 0.81762$'dir.
-3. Bir tip ilk $k - 1$ sayısıyla belirlenir ve her biri $\{0, \ldots, n\}$ içindedir, bu yüzden en çok $(n + 1)^{k - 1}$ tip vardır. @prop:ldev-types-count önermesinin 3. maddesinin ispatında $\mathbb{P}^\nu(L_n = \nu)$, toplamı $1$ olan en çok $(n + 1)^{k - 1}$ sayının en büyüğüdür. Dolayısıyla en az $(n + 1)^{-(k - 1)}$'dir ve alt sınır aynı kuvvete iyileşir.
+3. Bir tip ilk $k - 1$ sayımıyla belirlenir ve bunların her biri $\{0, \ldots, n\}$ içindedir, bu yüzden en çok $(n + 1)^{k - 1}$ tip vardır. @prop:ldev-types-count önermesinin 3. maddesinin ispatında $\mathbb{P}^\nu(L_n = \nu)$, toplamı $1$ olan en çok $(n + 1)^{k - 1}$ sayının en büyüğüdür. Dolayısıyla en az $(n + 1)^{-(k - 1)}$'dir ve alt sınır aynı kuvvete iyileşir.
 :::
 
 ::: solution exr:ldev-sixes
@@ -96,19 +96,19 @@ reviewed_by: ""
 $$ \sum_{a \le 5} \nu_a \log\frac{\nu_a}{1/6} = (1 - s) \sum_{a \le 5} \nu'_a \Big( \log\frac{\nu'_a}{1/5} + \log\frac{6(1 - s)}{5} \Big) , $$
 bu da iddiadır.
 2. @prop:ldev-gibbs önermesinin 1. maddesine göre son terim en az $0$'dır ve eşitlik $\nu' = \mu'$ iken sağlanır. Yani $J(s) = s\log(6s) + (1 - s)\log\frac{6(1 - s)}{5}$ olmak üzere $\inf_\Gamma H = \inf_{s \ge 1/3} J(s)$. $J$, $p = \frac16$ olan Bernoulli oranıdır ve $[\frac16, 1]$ üzerinde artar, bu yüzden infimum $J(\frac13) = \frac13 \log 2 + \frac23 \log 0.8 = 0.082287$'dir. $\{\nu_6 > \frac13\}$ iç kümesinde infimum aynıdır, çünkü $J$ süreklidir. Dolayısıyla @thm:ldev-sanov teoreminin iki sınırı uyuşur.
-3. Altı sayısı, $p = \frac16$ olan $n$ Bernoulli değişkeninin toplamıdır, bu yüzden Cramér teoremi aynı $-J(\frac13)$ limitini verir. Bu, $a$ yerine $f(a) = \mathbf{1}\{a = 6\}$ alınmış @thm:ldev-contraction teoremidir.
+3. Gelen altıların sayısı, $p = \frac16$ olan $n$ Bernoulli değişkeninin toplamıdır, bu yüzden Cramér teoremi aynı $-J(\frac13)$ limitini verir. Bu, $a$ yerine $f(a) = \mathbf{1}\{a = 6\}$ alınmış @thm:ldev-contraction teoremidir.
 :::
 
 ::: solution exr:ldev-hoeffding-weak
 1. $I(0.2) = 0.2 \log 2 + 0.8 \log\frac89 = 0.044403$ ve $2(0.1)^2 = 0.02$.
-2. Cramér sınırı $e^{-4.4403} = 0.011792$, Hoeffding sınırı $e^{-2} = 0.13534$'tür. Kesin değer $0.0019786$'dır. Cramér sınırı Hoeffding sınırından $11.5$ kat küçüktür.
+2. Cramér sınırı $e^{-4.4403} = 0.011792$, Hoeffding sınırı $e^{-2} = 0.13534$'tür. Kesin değer $0.0019786$'dır. Cramér sınırı, Hoeffding sınırının $11.5$'te biridir.
 3. @sec:ldev-legendre kısmındaki eğrilik formülüne göre $I(p) = I'(p) = 0$ ve $I''(p) = 1/\Lambda''(\theta_p) = 1/(p(1 - p))$. Yani $I(x) = (x - p)^2 / (2p(1 - p)) + O((x - p)^3)$ ve oran $1/(4p(1 - p))$ değerine yakınsar. Bu, $p = 0.1$ için $2.78$'dir ve $1$ yalnızca $p = \frac12$ için olur. Hoeffding sınırı yalnızca $[0, 1]$ aralığını kullanır, bu yüzden bu aralıktaki en büyük varyans olan $\frac14$ için de geçerli olmalıdır.
 :::
 
 ::: solution exr:ldev-geometric
 1. $e^\theta < 2$ için $\mathbb{E}[e^{\theta X}] = \sum_k (e^\theta/2)^k = \frac{e^\theta/2}{1 - e^\theta/2}$, aksi hâlde $\infty$'dur. Yani $D_\Lambda = (-\infty, \log 2)$ üzerinde $\Lambda(\theta) = \theta - \log(2 - e^\theta)$.
 2. Eğilmiş dağılım geometriktir: $\mathbb{P}_\theta(X = k) = (1 - q)^{k-1} q$, burada $1 - q = e^\theta/2$ ve ortalaması $1/q$'dur. $4$ ortalaması için $q = \frac14$ gerekir, yani $e^\theta = \frac32$. O zaman $\Lambda(\theta) = \log\frac32 - \log\frac12 = \log 3$ ve $I(4) = 4 \log\frac32 - \log 3 = \log\frac{27}{16} = 0.523248$.
-3. $T_n > 4n$, ilk $4n$ atışta $n$'den az tura olduğu anlamına gelir. Para oranı $4 I_{\mathrm{coin}}(\frac14) = 4\big(\frac14 \log\frac12 + \frac34 \log\frac32\big) = \log\frac{27}{16}$ verir, aynı sayı. Para için @thm:ldev-cramer gereğince $\frac1n \log \mathbb{P}(T_n > 4n) \to -4 I_{\mathrm{coin}}(\frac14)$. Geometrik dağılımda $D_\Lambda \ne \mathbb{R}$'dir, ama @thm:ldev-upper yine de $\mathbb{P}(T_n > 4n) \le e^{-nI(4)}$ verir. Dolayısıyla $I(4) \le 4 I_{\mathrm{coin}}(\frac14)$. Ters eşitsizlik @thm:ldev-cramer teoreminin alt sınırından gelir. Onun 4. adımı yalnızca $D_\Lambda$'nın içinde kalan $\theta = \log\frac32$ noktasındaki eğilmiş dağılımı kullanır, bu yüzden geometrik dağılım için $x = 4$ civarında çalışır. Teoremin 2. maddesinde olduğu gibi, $4$'ün üstündeki küçük pencerelere uygulanınca $\liminf_n \frac1n \log \mathbb{P}(T_n > 4n) \ge -I(4)$ verir. $n$ yerine $n - 1$ eşiği hiçbir şeyi değiştirmez: $\mathbb{P}(S_{4n} = n) = \frac{3n + 1}{n} \mathbb{P}(S_{4n} = n - 1)$, yani iki kuyruk en çok $5$ çarpanı kadar farklıdır. İki sayı da aynı olasılıkların üssüdür, bu yüzden uyuşmalıdırlar ve $T_n$ için Chernoff sınırının üssü kesindir. $n = 10$ için kesin değer $3.3977 \times 10^{-4}$'tür, $e^{-10 I(4)}$ sınırı ise $0.0053403$'tür.
+3. $T_n > 4n$, ilk $4n$ atışta $n$'den az tura olduğu anlamına gelir. Para oranı $4 I_{\mathrm{coin}}(\frac14) = 4\big(\frac14 \log\frac12 + \frac34 \log\frac32\big) = \log\frac{27}{16}$ verir, aynı sayı. Para için @thm:ldev-cramer gereğince $\frac1n \log \mathbb{P}(T_n > 4n) \to -4 I_{\mathrm{coin}}(\frac14)$. Geometrik dağılımda $D_\Lambda \ne \mathbb{R}$'dir, ama @thm:ldev-upper yine de $\mathbb{P}(T_n > 4n) \le e^{-nI(4)}$ verir. Dolayısıyla $I(4) \le 4 I_{\mathrm{coin}}(\frac14)$. Ters eşitsizlik @thm:ldev-cramer teoreminin alt sınırından gelir. Onun 4. adımı yalnızca $D_\Lambda$'nın içinde kalan $\theta = \log\frac32$ noktasındaki eğilmiş dağılımı kullanır, bu yüzden geometrik dağılım için $x = 4$ civarında çalışır. Teoremin 2. maddesinde olduğu gibi, $4$'ün üstündeki küçük pencerelere uygulanınca $\liminf_n \frac1n \log \mathbb{P}(T_n > 4n) \ge -I(4)$ verir. $n$ yerine $n - 1$ eşiği hiçbir şeyi değiştirmez: $\mathbb{P}(S_{4n} = n) = \frac{3n + 1}{n} \mathbb{P}(S_{4n} = n - 1)$, yani iki kuyruğun oranı en çok $5$'tir. İki sayı da aynı olasılıkların üssüdür, bu yüzden uyuşmalıdırlar ve $T_n$ için Chernoff sınırının üssü kesindir. $n = 10$ için kesin değer $3.3977 \times 10^{-4}$'tür, $e^{-10 I(4)}$ sınırı ise $0.0053403$'tür.
 :::
 
 ::: solution exr:ldev-cycles

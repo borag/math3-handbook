@@ -11,7 +11,7 @@ P1'de iki rastgele değişken, birincisi hakkındaki her olay ikincisi hakkında
 ::: example ex:indep-two-dice (İki zar, bütün olay ikilileri)
 İki hilesiz zar atın. Değerleri $X$ ve $Y$ olsun ve $36$ eş olasılıklı $(x, y)$ sonucunu alın. $X$ hakkındaki bir olay, $\{1, \ldots, 6\}$ kümesinin bir $a$ alt kümesi için $\{X \in a\}$ biçimindedir, yani bunlardan $2^6 = 64$ tane vardır. Aynı şekilde $Y$ hakkında da $64$ olay vardır. Program, $X$ hakkındaki bir olayla $Y$ hakkındaki bir olaydan oluşan ve $\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$ eşitliğini sağlayan $(A, B)$ ikililerini sayar. $4096$ ikilinin hepsinin bu eşitliği sağladığını bulur.
 
-$X + Y$ toplamı $2$ ile $12$ arasındaki değerleri alır, yani onun hakkında $2^{11} = 2048$ olay vardır. $X$ hakkındaki bir olayla $X + Y$ hakkındaki bir olaydan oluşan $64 \cdot 2048 = 131072$ ikiliden yalnızca 26320 tanesi eşitliği sağlar. Bunların arasında olaylardan birinin $\varnothing$ ya da $\Omega$ olduğu ikililer de vardır, çünkü onlar her zaman eşitliği sağlar. İki aile bağımsız değildir: $\mathbb{P}(X = 6, X + Y = 2) = 0$ iken $\mathbb{P}(X = 6) \, \mathbb{P}(X + Y = 2) = \frac16 \cdot \frac1{36}$.
+$X + Y$ toplamı $2$ ile $12$ arasındaki değerleri alır, yani onun hakkında $2^{11} = 2048$ olay vardır. $X$ hakkındaki bir olayla $X + Y$ hakkındaki bir olaydan oluşan $64 \cdot 2048 = 131\,072$ ikiliden yalnızca 26 320 tanesi eşitliği sağlar. Bunların arasında olaylardan birinin $\varnothing$ ya da $\Omega$ olduğu ikililer de vardır, çünkü onlar her zaman eşitliği sağlar. İki aile bağımsız değildir: $\mathbb{P}(X = 6, X + Y = 2) = 0$ iken $\mathbb{P}(X = 6) \, \mathbb{P}(X + Y = 2) = \frac16 \cdot \frac1{36}$.
 
 Şimdi yalnızca $i = 1, \ldots, 6$ için $6$ tane $\{X \le i\}$ olayını ve $6$ tane $\{Y \le j\}$ olayını alın. Bu $36$ ikili için kontrol tek satırdır: $\mathbb{P}(X \le i, Y \le j) = \frac{ij}{36} = \frac{i}{6} \cdot \frac{j}{6}$. Bu kısmın teoremi, bu $36$ ikilinin $4096$ ikilinin hepsini zaten verdiğini söyler.
 :::
@@ -58,7 +58,7 @@ $$ \mathbb{P}\Big( \bigcap_{j \in J} A_j \Big) = \prod_{j \in J} \mathbb{P}(A_j)
 $\sigma(X_i)$ σ-cebirleri bağımsız olduğunda $(X_i)_{i \in I}$ rastgele elemanları bağımsızdır. Her biri $\mathcal{F}$'nin bir alt kümesi olan $(\mathcal{C}_i)_{i \in I}$ olay sınıfları, her sonlu $J$ ve her $A_j \in \mathcal{C}_j$ seçimi için @eq:indep-product-rule sağlandığında bağımsızdır.
 :::
 
-Rastgele değişkenler için bu, P1'deki @def:independent-random-variables tanımında verilen [[independent-random-variables|bağımsız rastgele değişkenler]] tanımıdır, çünkü $\sigma(X)$, Borel kümeleri $B$ için $\{X \in B\}$ olaylarının ailesidir. Olaylar için, @prop:cp-independent-complements gereğince $A_1, A_2, \ldots$ olayları, ancak ve ancak $\{\varnothing, A_i, A_i^c, \Omega\}$ σ-cebirleri bağımsız olduğunda @def:mutually-independent anlamında karşılıklı bağımsızdır. $I$ indeks kümesi sonsuz olabilir, ama her koşul yalnızca sonlu sayıda olayı içerir.
+Rastgele değişkenler için bu, P1'deki @def:independent-random-variables tanımında verilen [[independent-random-variables|bağımsız rastgele değişkenler]] tanımıdır, çünkü $\sigma(X)$, Borel kümeleri $B$ için $\{X \in B\}$ olaylarının ailesidir. Olaylar için, @prop:cp-independent-complements gereğince $A_1, A_2, \ldots$ olayları, ancak ve ancak $\{\varnothing, A_i, A_i^c, \Omega\}$ σ-cebirleri bağımsız olduğunda @def:mutually-independent anlamında karşılıklı bağımsızdır. $I$ indis kümesi sonsuz olabilir, ama her koşul yalnızca sonlu sayıda olayı içerir.
 
 ## Bir π-sistemi yeterlidir
 
@@ -79,7 +79,7 @@ $j_0 \in J$ ve $j \in J \setminus \{j_0\}$ için $A_j \in \mathcal{P}_j$ olaylar
 
 Demek ki $\mathcal{D}$ bir Dynkin sistemi, yani λ-sistemidir (@def:salg-dynkin). Varsayım gereğince $\mathcal{P}_{j_0}$ π-sistemini içerir. π-λ teoremi gereğince $\mathcal{D}$, $\sigma(\mathcal{P}_{j_0})$'ı içerir.
 
-Böylece $\sigma(\mathcal{P}_{j_0})$ ve $j \ne j_0$ için $\mathcal{P}_j$ sınıfları bağımsızdır. Her sınıf hâlâ bir π-sistemidir, bu yüzden aynı adım $J$'nin bir sonraki indeksine uygulanır. $|J|$ adım sonra her $\mathcal{P}_j$, $\sigma(\mathcal{P}_j)$ ile değiştirilmiş olur.
+Böylece $\sigma(\mathcal{P}_{j_0})$ ve $j \ne j_0$ için $\mathcal{P}_j$ sınıfları bağımsızdır. Her sınıf hâlâ bir π-sistemidir, bu yüzden aynı adım $J$'nin bir sonraki indisine uygulanır. $|J|$ adım sonra her $\mathcal{P}_j$, $\sigma(\mathcal{P}_j)$ ile değiştirilmiş olur.
 :::
 
 Varsayım her sonlu alt aile için gereklidir, çünkü ispatın Adım 1'i daha küçük aileyi kullanır. $\Omega$ her $\mathcal{P}_i$ içinde yer alıyorsa, dikdörtgenlerde olduğu gibi, tüm aile için koşul daha küçük ailelerin koşullarını içerir.
@@ -103,7 +103,7 @@ $(\mathcal{F}_i)_{i \in I}$ bağımsız σ-cebirler olsun ve $(I_k)_{k \in K}$, 
 :::
 
 ::: proof
-$\mathcal{P}_k$, $I_k$ içindeki farklı $i_1, \ldots, i_m$ indeksleri ve $A_{i_l} \in \mathcal{F}_{i_l}$ için $A_{i_1} \cap \cdots \cap A_{i_m}$ sonlu kesişimlerinin sınıfı olsun. Böyle iki kümenin kesişimi, aynı indeksli kümeler birleştirildikten sonra yine böyle bir kümedir, çünkü her $\mathcal{F}_i$ kesişim altında kapalıdır. Demek ki $\mathcal{P}_k$ bir π-sistemidir ve $i \in I_k$ olan her $\mathcal{F}_i$'yi içerdiği için $\mathcal{G}_k$'yı üretir.
+$\mathcal{P}_k$, $I_k$ içindeki farklı $i_1, \ldots, i_m$ indisleri ve $A_{i_l} \in \mathcal{F}_{i_l}$ için $A_{i_1} \cap \cdots \cap A_{i_m}$ sonlu kesişimlerinin sınıfı olsun. Böyle iki kümenin kesişimi, aynı indisli kümeler birleştirildikten sonra yine böyle bir kümedir, çünkü her $\mathcal{F}_i$ kesişim altında kapalıdır. Demek ki $\mathcal{P}_k$ bir π-sistemidir ve $i \in I_k$ olan her $\mathcal{F}_i$'yi içerdiği için $\mathcal{G}_k$'yı üretir.
 
 Sonlu bir $L \subseteq K$ kümesi ve her $k \in L$ için bir $B_k \in \mathcal{P}_k$ kümesi alın. Her $B_k$, $i \in I_k$ olan farklı $\mathcal{F}_i$'lerden gelen olayların bir kesişimidir ve $I_k$ blokları ayrıktır. Böylece bu olayların hepsi farklı σ-cebirlerden gelir ve $\mathcal{F}_i$'ler için @eq:indep-product-rule şunu verir:
 $$ \mathbb{P}\Big( \bigcap_{k \in L} B_k \Big) = \prod_{k \in L} \prod_{l} \mathbb{P}(A_{i_l}) = \prod_{k \in L} \mathbb{P}(B_k) . $$
@@ -113,7 +113,7 @@ Demek ki $\mathcal{P}_k$ sınıfları bağımsızdır ve @thm:indep-pi-system is
 Bir bloğun fonksiyonu, bloğun σ-cebiri için ölçülebilirdir. Bu yüzden bağımsız bir $X_1, X_2, \ldots$ dizisi için $X_1 + X_2 + X_3$, $\max(X_4, X_5)$ ve $\limsup_n X_n$ değişkenleri bağımsızdır, çünkü $\{1, 2, 3\}$, $\{4, 5\}$ ve $\{6, 7, \ldots\}$ ayrık bloklarını kullanırlar. Son değişken sonsuz bloğa ihtiyaç duyar: $\limsup_n X_n$, $X_1, \ldots, X_5$'e bağlı değildir ve $\sigma(X_6, X_7, \ldots)$ için ölçülebilirdir.
 
 ::: pitfall pit:indep-overlap (Bloklar ayrık olmalıdır)
-$\{1, 2\}$ ve $\{2, 3\}$ blokları $2$ yerini paylaşır ve gruplama lemması onlar hakkında bir şey söylemez. $B_1, B_2, B_3$ adil bitleri için $B_1 + B_2$ ve $B_2 + B_3$ toplamları bağımsız değildir: $\mathbb{P}(B_1 + B_2 = 2, B_2 + B_3 = 0) = 0$ iken her çarpan $\frac14$'tür. @sec:indep-borel-cantelli kısmındaki seri olayları bu biçimde örtüşür ve ispatları örtüşmeleri ele almalıdır.
+$\{1, 2\}$ ve $\{2, 3\}$ blokları $2$ yerini paylaşır ve gruplama lemması onlar hakkında bir şey söylemez. $B_1, B_2, B_3$ hilesiz bitleri için $B_1 + B_2$ ve $B_2 + B_3$ toplamları bağımsız değildir: $\mathbb{P}(B_1 + B_2 = 2, B_2 + B_3 = 0) = 0$ iken her çarpan $\frac14$'tür. @sec:indep-borel-cantelli kısmındaki seri olayları bu biçimde örtüşür ve ispatları örtüşmeleri ele almalıdır.
 :::
 
 ::: check chk:indep-generators

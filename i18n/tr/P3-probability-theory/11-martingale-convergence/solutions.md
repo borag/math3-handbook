@@ -69,7 +69,7 @@ Terimleri $0$'dan başlayarak numaralandırın. $[0, 2]$ için yukarı geçişle
 :::
 
 ::: solution exr:mconv-bounded
-1. Aile $K$ sabitiyle baskındır, bu yüzden düzgün integrallenebilirdir (@prop:pexp-bounded-lp-ui). @thm:mconv-ui iki iddiayı da verir.
+1. Aile $K$ sabitiyle baskılanır, bu yüzden düzgün integrallenebilirdir (@prop:pexp-bounded-lp-ui). @thm:mconv-ui iki iddiayı da verir.
 2. @thm:mconv-doob gereğince $X_n$, hemen hemen kesin olarak sonlu bir limite yakınsar. Tam sayılardan oluşan yakınsak bir dizi, belli bir indisten sonra sabittir.
 :::
 

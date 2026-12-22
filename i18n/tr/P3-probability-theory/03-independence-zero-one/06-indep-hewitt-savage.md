@@ -9,11 +9,11 @@ reviewed_by: ""
 Kuyruk olayı olmayan bazı olayların da olasılığı $0$ ya da $1$'dir. $S_n = X_1 + \cdots + X_n$ rastgele yürüyüşünün sonsuz kez $0$'a dönüp dönmediği her adıma bağlıdır, ama ilk adımların sırasına bağlı değildir.
 
 ::: example ex:indep-walk-returns (Bir rastgele yürüyüşün dönüşleri)
-Adımlar $X_n$ bağımsız olsun ve olasılığı $p$ ile $+1$, olasılığı $1 - p$ ile $-1$ olsun. Program her biri $10^4$ adımlı $10000$ yürüyüş çalıştırır. Her yürüyüşün bir zamanda $0$'a dönüp dönmediğini ve $1000$ numaralı adımda ya da sonrasında bir zamanda dönüp dönmediğini kaydeder.
+Adımlar $X_n$ bağımsız olsun ve olasılığı $p$ ile $+1$, olasılığı $1 - p$ ile $-1$ olsun. Program her biri $10^4$ adımlı $10\,000$ yürüyüş çalıştırır. Her yürüyüşün bir zamanda $0$'a dönüp dönmediğini ve $1000$ numaralı adımda ya da sonrasında bir zamanda dönüp dönmediğini kaydeder.
 
 $p = 0.6$ ve tohum $6$ için, en az bir kez $0$'a dönen yürüyüşlerin oranı $0.7955$'tir. Bu oran, sonsuz yürüyüş için kesin değer olan $1 - |2p - 1| = 0.8$'e yakındır. $1000$ numaralı adımda ya da sonrasında dönenlerin oranı $0$'dır ve ortalama dönüş sayısı $3.91$'dir. Bu da kesin değer olan $1/|2p - 1| - 1 = 4$'e yakındır. $p = \frac12$ ve tohum $7$ için, en az bir kez dönenlerin oranı $0.9918$, $1000$ numaralı adımda ya da sonrasında dönenlerin oranı $0.7978$ ve ortalama dönüş sayısı $77.96$'dır. $10^4$ adım için kesin ortalama $\sum_{k \le 5000} \mathbb{P}(S_{2k} = 0) = 78.79$'dur ve $\sqrt{n}$ gibi büyür.
 
-“Yürüyüş sonsuz kez $0$'a döner” olayı, $p = 0.6$ için olasılığı $0$, $p = \frac12$ için olasılığı $1$ olan bir olay gibi görünür. Bu olay, adımların bir kuyruk olayı değildir: $X_1$'i $+1$'den $-1$'e değiştirin, sonraki bütün toplamlar $2$ kayar. Yürüyüş sonsuz kez $0$'ı ziyaret ediyorsa, yeni yürüyüş sonsuz kez $-2$'yi ziyaret eder ve $0$'ı hiç ziyaret etmeyebilir. Bu yüzden Kolmogorov'un yasası uygulanmaz.
+“Yürüyüş sonsuz kez $0$'a döner” olayı, $p = 0.6$ için olasılığı $0$, $p = \frac12$ için olasılığı $1$ olan bir olay gibi görünür. Bu olay, adımların bir kuyruk olayı değildir: $X_1$'i $+1$'den $-1$'e değiştirin, sonraki bütün toplamlar $2$ kayar. Yürüyüş sonsuz kez $0$'ı ziyaret ediyorsa, yeni yürüyüş sonsuz kez $-2$'yi ziyaret eder ve $0$'ı hiç ziyaret etmeyebilir. Bu yüzden Kolmogorov'un yasası uygulanamaz.
 :::
 
 ```go file=examples/P3/zeroone/zeroone.go region=walk
@@ -94,12 +94,12 @@ $B$ simetrik bir küme olmak üzere $A = \{X \in B\}$ olsun. $A$'nın, $0$'a gid
 1. $\mathcal{F}_n = \sigma(X_1, \ldots, X_n)$ ile @lem:indep-approximation gereğince, $A_n = \{(X_1, \ldots, X_n) \in C_n\}$ olayları $\varepsilon_n = \mathbb{P}(A \mathbin{\triangle} A_n) \to 0$ koşulunu sağlayacak biçimde $C_n \subseteq \mathbb{R}^n$ Borel kümeleri vardır.
 2. $\pi_n$, $1, \ldots, n$ yerlerini $n + 1, \ldots, 2n$ yerleriyle değiştiren sonlu permütasyon olsun: $i \le n$ için $\pi_n(i) = i + n$ ve $\pi_n(i + n) = i$. $A'_n = \{(X_{n+1}, \ldots, X_{2n}) \in C_n\}$ koyun. $X$ ve $X \circ \pi_n$ dizilerinin dağılımı aynıdır, çünkü ikisi de her terimin dağılımı aynı olan bağımsız ve aynı dağılımlı dizilerdir (@thm:pspace-law-unique). $B$ kümesi simetriktir, bu yüzden $\{X \circ \pi_n \in B\} = A$. Böylece şu eşitlik geçerlidir:
 $$ \mathbb{P}(A \mathbin{\triangle} A'_n) = \mathbb{P}\big( \{X \circ \pi_n \in B\} \mathbin{\triangle} \{(X \circ \pi_n)_{1..n} \in C_n\} \big) = \mathbb{P}\big( \{X \in B\} \mathbin{\triangle} \{X_{1..n} \in C_n\} \big) = \varepsilon_n , $$
-Burada ortadaki adım, soldaki olayın $X \circ \pi_n$'nin, sağdaki olayın $X$'in fonksiyonu olduğu biçimle aynı fonksiyonu olduğunu kullanır.
+Burada ortadaki adım şunu kullanır: soldaki olay $X \circ \pi_n$'ye hangi fonksiyonla bağlıysa, sağdaki olay da $X$'e aynı fonksiyonla bağlıdır.
 3. $A_n$ ve $A'_n$ olayları $\{1, \ldots, n\}$ ve $\{n + 1, \ldots, 2n\}$ ayrık bloklarını kullanır, bu yüzden @thm:indep-grouping gereğince bağımsızdırlar ve olasılıkları aynıdır. Dolayısıyla $\mathbb{P}(A_n \cap A'_n) = \mathbb{P}(A_n)^2$.
 4. Şimdi $|\mathbb{P}(A) - \mathbb{P}(A_n)| \le \varepsilon_n$ ve $|\mathbb{P}(A) - \mathbb{P}(A_n \cap A'_n)| \le \mathbb{P}(A \mathbin{\triangle} A_n) + \mathbb{P}(A \mathbin{\triangle} A'_n) = 2 \varepsilon_n$ olur. Adım 3'te $n \to \infty$ alın: $\mathbb{P}(A) = \mathbb{P}(A)^2$.
 :::
 
-Yasa, bütün terimler için tek bir dağılıma ihtiyaç duyar. Adım 2'de permütasyon, dizinin dağılımını değiştirmemelidir. @exr:indep-hewitt-savage-iid, dağılımları farklı bağımsız terimler ve olasılığı $\frac12$ olan değiştirilebilir bir olay verir.
+Yasa, bütün terimlerin aynı dağılımlı olmasına ihtiyaç duyar. Adım 2'de permütasyon, dizinin dağılımını değiştirmemelidir. @exr:indep-hewitt-savage-iid, dağılımları farklı bağımsız terimler ve olasılığı $\frac12$ olan değiştirilebilir bir olay verir.
 
 ## Rastgele yürüyüş
 
@@ -107,8 +107,8 @@ Yasa, bütün terimler için tek bir dağılıma ihtiyaç duyar. Adım 2'de perm
 $X_n$ bağımsız ve aynı dağılımlı gerçek adımlar olmak üzere $S_n = X_1 + \cdots + X_n$ olsun.
 
 1. $\mathbb{P}(S_n = 0 \text{ olacak biçimde sonsuz çoklukta } n)$, $0$ ya da $1$'dir.
-2. $\limsup_n S_n$ hemen hemen kesin olarak bir $c \in [-\infty, \infty]$ sabitidir. $X_1$ hemen hemen kesin olarak $0$ değilse, $c = +\infty$ ya da $c = -\infty$ olur.
-3. $X_1$'in dağılımı simetrikse, yani $X_1$ ve $-X_1$ aynı dağılımlıysa, ve $X_1$ hemen hemen kesin olarak $0$ değilse, hemen hemen kesin olarak $\limsup_n S_n = +\infty$ ve $\liminf_n S_n = -\infty$ olur.
+2. $\limsup_n S_n$ hemen hemen kesin olarak bir $c \in [-\infty, \infty]$ sabitidir. $X_1$'in $0$ olması hemen hemen kesin değilse, $c = +\infty$ ya da $c = -\infty$ olur.
+3. $X_1$'in dağılımı simetrikse, yani $X_1$ ve $-X_1$ aynı dağılımlıysa, ve $X_1$'in $0$ olması hemen hemen kesin değilse, hemen hemen kesin olarak $\limsup_n S_n = +\infty$ ve $\liminf_n S_n = -\infty$ olur.
 :::
 
 ::: proof
@@ -119,10 +119,10 @@ Madde 2'nin ikinci iddiası için $S_n = X_1 + S'_n$ yazın, burada $S'_n = X_2 
 Madde 3 için, $-S_n$ yürüyüşünün adımları aynı dağılıma sahiptir, bu yüzden $\limsup_n (-S_n) = -\liminf_n S_n$ aynı $c$ sabit değerine sahiptir. $c = -\infty$ ise $\liminf_n S_n = +\infty$ olur ve bu $\limsup_n S_n = -\infty$'dan büyüktür. Bu imkânsızdır, dolayısıyla $c = +\infty$ ve $\liminf_n S_n = -c = -\infty$ olur.
 :::
 
-$\pm 1$ adımlı [[simple-random-walk|basit rastgele yürüyüş]] için madde 3, yürüyüşün her düzeyin üstüne ve altına sonsuz kez çıktığını söyler. $\pm 1$ adımlı bir yürüyüş $0$'ın üzerinden atlayamaz, bu yüzden olasılık $1$ ile $0$'ı sonsuz kez ziyaret eder. Bu, P1, Bölüm 12'deki yürüyüşün yinelenmesidir ve ispatı yolları saymaz. $p = 0.6$ için güçlü yasa $S_n / n \to 0.2$ verir, bu yüzden $S_n \to \infty$ olur ve yürüyüş $0$'ı yalnızca sonlu çoklukta ziyaret eder.
+$\pm 1$ adımlı [[simple-random-walk|basit rastgele yürüyüş]] için madde 3, yürüyüşün her düzeyin üstüne sonsuz kez çıktığını ve altına sonsuz kez indiğini söyler. $\pm 1$ adımlı bir yürüyüş $0$'ın üzerinden atlayamaz, bu yüzden olasılık $1$ ile $0$'ı sonsuz kez ziyaret eder. Bu, P1, Bölüm 12'deki yürüyüşün yinelenmesidir ve ispatı yolları saymaz. $p = 0.6$ için güçlü yasa $S_n / n \to 0.2$ verir, bu yüzden $S_n \to \infty$ olur ve yürüyüş $0$'ı yalnızca sonlu çoklukta ziyaret eder.
 
-::: pitfall pit:indep-ever-returns (Bir yürüyüş hakkındaki her sorunun cevabı 0 ya da 1 değildir)
-“Yürüyüş en az bir kez $0$'a döner” olayının olasılığı, @ex:indep-walk-returns örneğinde olduğu gibi, $p = 0.6$ için $0.8$'dir. Bu olay değiştirilebilir değildir. $3$ numaralı yerden itibaren $+1$ olan $+1, -1, +1, +1, +1, \ldots$ adımları, $2$ anında $0$'a dönmüş bir yürüyüş verir. $2$ ve $3$ numaralı yerleri değiştirin: $+1, +1, -1, +1, +1, \ldots$ adımları $1, 2, 1, 2, 3, \ldots$ toplamlarını verir ve yürüyüş hiç geri dönmez. 0-1 yasaları bu olay hakkında bir şey söylemez.
+::: pitfall pit:indep-ever-returns (Bir yürüyüş hakkında cevabı 0 ya da 1 olmayan sorular da vardır)
+“Yürüyüş en az bir kez $0$'a döner” olayının olasılığı, @ex:indep-walk-returns örneğinde olduğu gibi, $p = 0.6$ için $0.8$'dir. Bu olay değiştirilebilir değildir. $3$ numaralı yerden itibaren $+1$ olan $+1, -1, +1, +1, +1, \ldots$ adımları, $2$ anında $0$'a dönmüş bir yürüyüş verir. $2$ ve $3$ numaralı yerleri birbiriyle değiştirin: $+1, +1, -1, +1, +1, \ldots$ adımları $1, 2, 1, 2, 3, \ldots$ toplamlarını verir ve yürüyüş hiç geri dönmez. 0-1 yasaları bu olay hakkında bir şey söylemez.
 :::
 
 ::: check chk:indep-hewitt-savage

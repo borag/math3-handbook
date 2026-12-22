@@ -17,7 +17,7 @@ Tohum $20$ ile $U$'nun $20\,000$ değerini çekin ve her yol üzerinde $X_n = n 
 | $64$ | $0.0151$ | $0.9664$ | $0.9849$ |
 | $256$ | $0.0037$ | $0.9600$ | $0.9962$ |
 
-İlk sütun $1/n$ gibi azalır, son sütun $1$'e doğru artar. Yani hemen hemen her yol bir indeksten itibaren $0$'dır. Örneklem ortalaması $1$ civarında kalır. $X_n \neq 0$ olan az sayıdaki yol, $n$ gibi büyük bir değerle bütün ortalamayı taşır.
+İlk sütun $1/n$ gibi azalır, son sütun $1$'e doğru artar. Yani hemen hemen her yol bir indisten itibaren $0$'dır. Örneklem ortalaması $1$ civarında kalır. $X_n \neq 0$ olan az sayıdaki yol, $n$ gibi büyük bir değerle bütün ortalamayı taşır.
 :::
 
 ## Üç yakınsaklık teoremi
@@ -26,7 +26,7 @@ N6, bir limitle bir integralin yerini değiştiren üç teoremi ispatlar. $X_1, 
 
 - Monoton yakınsaklık (@thm:mct-monotone). $0 \le X_1 \le X_2 \le \cdots$ ise ve $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa, $[0, \infty]$ içinde $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 - Fatou lemması (@thm:mct-fatou). $X_n \ge 0$ ise $\mathbb{E}[\liminf_n X_n] \le \liminf_n \mathbb{E}[X_n]$ olur.
-- Baskın yakınsaklık (@thm:mct-dominated). $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa ve her $n$ için $|X_n| \le Y$ ile $\mathbb{E}[Y] < \infty$ ise $\mathbb{E}|X_n - X| \to 0$ olur, dolayısıyla $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
+- Baskın yakınsaklık (@thm:mct-dominated). $X_n$ hemen hemen kesin olarak $X$'e yakınsıyorsa ve her $n$ için $|X_n| \le Y$ olan, $\mathbb{E}[Y] < \infty$ koşulunu sağlayan ortak bir $Y$ varsa $\mathbb{E}|X_n - X| \to 0$ olur, dolayısıyla $\mathbb{E}[X_n] \to \mathbb{E}[X]$ olur.
 
 Fatou lemması, @ex:pexp-spike-paths örneğindeki üçüncü olguyu açıklar: kütle limitte kaçabilir, ama ortaya çıkamaz. Sivri uçlar için sonlu ortalamalı bir baskın $Y$ yoktur: en küçük aday $\sup_n X_n$'dir, bu da yaklaşık $1/U$'dur ve $\mathbb{E}[1/U] = \infty$'dur.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birçok model iki adımda kurulur: önce $Y$ çekilir, sonra $X$, değeri $Y$'ye bağlı olan bir dağılımdan çekilir. $Y$'nin $(0, \infty)$ üzerindeki yoğunluğu $y e^{-y}$ olsun ve $Y = y$ verildiğinde $X$, $y$ oranlı üstel dağılıma sahip olsun. Go fonksiyonu `KernelPair`, $4$ tohumuyla $400\,000$ böyle çift çeker. $X > 1$ çiftlerin $0.24984$ kesrinde, $X > 3$ ise $0.06264$ kesrinde çıkar. Bu kısım $\mathbb{P}(X > x) = (1 + x)^{-2}$ olduğunu gösterir. Bu da $0.25$ ve $0.0625$ verir. $Y = y$ verildiğinde $X$'in dağılımı, her $y$ için bir tane olmak üzere bir dağılım ailesidir ve bunun için doğru nesne bir çekirdektir.
+Birçok model iki adımda kurulur: önce $Y$ çekilir, sonra $X$, $Y$'nin değerine bağlı olan bir dağılımdan çekilir. $Y$'nin $(0, \infty)$ üzerindeki yoğunluğu $y e^{-y}$ olsun ve $Y = y$ verildiğinde $X$, hızı $y$ olan üstel dağılıma sahip olsun. Go fonksiyonu `KernelPair`, $4$ tohumuyla $400\,000$ böyle çift çeker. $X > 1$ çiftlerin $0.24984$ kesrinde, $X > 3$ ise $0.06264$ kesrinde çıkar. Bu kısım $\mathbb{P}(X > x) = (1 + x)^{-2}$ olduğunu gösterir. Bu da $0.25$ ve $0.0625$ verir. $Y = y$ verildiğinde $X$'in dağılımı, her $y$ için bir tane olmak üzere bir dağılım ailesidir ve bunun için doğru nesne bir çekirdektir.
 
 ::: definition def:cexp-kernel (Olasılık çekirdeği)
 $(E, \mathcal{E})$ ve $(D, \mathcal{D})$ ölçülebilir uzaylar olsun. $E$'den $D$'ye bir **olasılık çekirdeği** (probability kernel), şu koşulları sağlayan bir $\kappa \colon E \times \mathcal{D} \to [0, 1]$ fonksiyonudur:
@@ -20,7 +20,7 @@ $\kappa(y, \cdot)$ dağılımını $\kappa(y, dx)$ diye yazarız.
 $S$ üzerindeki bir Markov zincirinin geçiş matrisi $P$, $\kappa(i, B) = \sum_{j \in B} P(i, j)$ ile $S$'den $S$'ye bir çekirdektir. Yukarıdaki örnekte $\kappa(y, dx) = y e^{-yx} \, dx$ ifadesi $(0, \infty)$ üzerindedir ve $y \mapsto \kappa(y, (x, \infty)) = e^{-yx}$ süreklidir. @fig:cexp-kernel bu çekirdeği bir yoğunluk ailesi olarak çizer.
 
 ::: figure fig:cexp-kernel {fig=p3-cexp-kernel width=1.0 panels=2}
-İki adımlı bir model: $Y$'nin yoğunluğu $y e^{-y}$'dir ve $Y = y$ verildiğinde $X$, $y$ oranlı üsteldir. (a) $y = \frac12, 1, 2, 4$ için çekirdeğin $y e^{-yx}$ yoğunlukları. (b) $X$'in $20\,000$ değerinin histogramı ve ayrıştırma formülünün verdiği $2(1 + x)^{-3}$ yoğunluğu.
+İki adımlı bir model: $Y$'nin yoğunluğu $y e^{-y}$'dir ve $Y = y$ verildiğinde $X$, hızı $y$ olan üstel dağılıma sahiptir. (a) $y = \frac12, 1, 2, 4$ için çekirdeğin $y e^{-yx}$ yoğunlukları. (b) $X$'in $20\,000$ değerinin histogramı ve ayrıştırma formülünün verdiği $2(1 + x)^{-3}$ yoğunluğu.
 :::
 
 ::: definition def:cexp-regular (Düzenli koşullu dağılım)
@@ -36,7 +36,7 @@ burada $\mathbb{P}_Y$, $Y$'nin dağılımıdır. $Y$ kesikli ise $\mathbb{P}(Y =
 ## Gerçek değişkenler için varlık
 
 ::: theorem thm:cexp-regular-exists (Düzenli koşullu dağılımların varlığı)
-$X$ bir gerçek rastgele değişken, $Y$ ise $(E, \mathcal{E})$ içinde bir rastgele eleman olsun. O zaman $X$'in $Y$ verildiğinde bir düzenli koşullu dağılımı vardır. Bunlardan ikisi, $\kappa$ ve $\kappa'$, $\mathbb{P}_Y$ için hemen her $y$ değerinde aynıdır: $\kappa(y, \cdot) = \kappa'(y, \cdot)$ eşitliği $\mathbb{P}_Y$ için sıfır ölçülü bir kümenin dışında geçerlidir.
+$X$ bir gerçek rastgele değişken, $Y$ ise $(E, \mathcal{E})$ içinde bir rastgele eleman olsun. O zaman $X$'in $Y$ verildiğinde bir düzenli koşullu dağılımı vardır. Bunlardan herhangi ikisi, $\kappa$ ve $\kappa'$, $\mathbb{P}_Y$ için hemen her $y$ değerinde aynıdır: $\kappa(y, \cdot) = \kappa'(y, \cdot)$ eşitliği $\mathbb{P}_Y$ için sıfır ölçülü bir kümenin dışında geçerlidir.
 :::
 
 ::: proof
@@ -55,7 +55,7 @@ $B = (-\infty, x]$ için $y \mapsto \kappa(y, B)$ fonksiyonu, $N$ dışında, $q
 Teklik için her rasyonel $q$ ile hemen hemen kesin olarak $\kappa(Y, (-\infty, q]) = \kappa'(Y, (-\infty, q])$ olur. Dolayısıyla $\kappa(y, \cdot)$ ve $\kappa'(y, \cdot)$ dağılımlarının dağılım fonksiyonları, $\mathbb{P}_Y$ için sıfır ölçülü bir kümenin dışında bütün rasyonellerde eşittir. Sağdan sürekli oldukları için her yerde eşittirler ve dağılımlar aynıdır.
 :::
 
-Aynı ispat, küçük değişikliklerle $\mathbb{R}^d$ değerli $X$ için de çalışır. Ayrıca, $\mathbb{R}$'nin bir Borel alt kümesiyle, ölçülebilir ve tersi ölçülebilir bir birebir örten eşlemesi olan her uzayda, örneğin tam ayrılabilir bir metrik uzayda da çalışır. $Y$ yerine $\mathcal{G}$ üzerine koşullamak, $Y(\omega) = \omega$ olmak üzere $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ durumudur.
+Aynı ispat, küçük değişikliklerle $\mathbb{R}^d$ değerli $X$ için de çalışır. Ayrıca, $\mathbb{R}$'nin bir Borel alt kümesiyle, ölçülebilir ve tersi ölçülebilir bir birebir örten eşlemesi olan her uzayda, örneğin tam ve ayrılabilir bir metrik uzayda da çalışır. $Y$ yerine $\mathcal{G}$ üzerine koşullamak, $Y(\omega) = \omega$ olmak üzere $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ durumudur.
 
 ## Ayrıştırma
 

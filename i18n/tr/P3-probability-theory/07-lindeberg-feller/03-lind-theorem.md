@@ -22,13 +22,13 @@ Madde 1. $n = 2$ ile @prop:chf-taylor-bound gereğince $\lvert e^{iy} - 1 - iy +
 $$ \Big\lvert \varphi_{n,k}(t) - \Big(1 - \frac{t^2 \sigma_{n,k}^2}{2}\Big) \Big\rvert \le \mathbb{E} \min\Big( \frac{\lvert t \rvert^3 \lvert X_{n,k} \rvert^3}{6}, \ t^2 X_{n,k}^2 \Big) . $$
 $\varepsilon > 0$ seçin ve sabitleyin. $\lvert X_{n,k} \rvert \le \varepsilon$ olayında, yani $\lvert X_{n,k} \rvert^3 \le \varepsilon X_{n,k}^2$ olduğu yerde, birinci sınırı; bu olayın tümleyeninde ikinci sınırı kullanın. $k$ üzerinden toplam en çok şudur:
 $$ \frac{\lvert t \rvert^3 \varepsilon}{6} \sum_k \sigma_{n,k}^2 + t^2 L_n(\varepsilon) = \frac{\lvert t \rvert^3 \varepsilon}{6} + t^2 L_n(\varepsilon) . $$ {#eq:lind-sum-bound}
-@prop:lind-lyapunov-implies önermesinin 2. maddesi gereğince $m_n = \max_k \sigma_{n,k}^2 \to 0$ olur. $x_k = t^2 \sigma_{n,k}^2 / 2$ olsun. Büyük $n$ için her $x_k$, $[0, 1]$ aralığındadır. Bu yüzden $1 - x_k$ ve $\varphi_{n,k}(t)$ sayıları birim dairenin içindedir. @lem:chf-power-gap ve @eq:lind-sum-bound ile
+@prop:lind-lyapunov-implies önermesinin 2. maddesi gereğince $m_n = \max_k \sigma_{n,k}^2 \to 0$ olur. $x_k = t^2 \sigma_{n,k}^2 / 2$ olsun. Büyük $n$ için her $x_k$, $[0, 1]$ aralığındadır. Bu yüzden $1 - x_k$ ve $\varphi_{n,k}(t)$ sayıları birim diskin içindedir. @lem:chf-power-gap ve @eq:lind-sum-bound ile
 $$ \Big\lvert \prod_k \varphi_{n,k}(t) - \prod_k (1 - x_k) \Big\rvert \le \frac{\lvert t \rvert^3 \varepsilon}{6} + t^2 L_n(\varepsilon) . $$
 Sonra $1 - x_k$ ile $e^{-x_k}$ sayılarını karşılaştırın. $x \ge 0$ için $0 \le e^{-x} - 1 + x \le x^2/2$ olur. @lem:chf-power-gap yeniden uygulanırsa
 $$ \Big\lvert \prod_k (1 - x_k) - \prod_k e^{-x_k} \Big\rvert \le \sum_k \frac{x_k^2}{2} \le \frac{\max_k x_k}{2} \sum_k x_k = \frac{t^2 m_n}{4} \cdot \frac{t^2}{2} \to 0 . $$
 Son çarpım $e^{-\sum_k x_k} = e^{-t^2/2}$'dir. Hepsini birleştirince her $\varepsilon > 0$ için $\limsup_n \lvert \varphi_{S_n}(t) - e^{-t^2/2} \rvert \le \lvert t \rvert^3 \varepsilon / 6$ olur. Dolayısıyla $\varphi_{S_n}(t) \to e^{-t^2/2}$ olur. @thm:chf-levy-continuity gereğince $S_n \Rightarrow Z$.
 
-Madde 2. $z_k = \varphi_{n,k}(t) - 1$ olsun. $n = 1$ ile @prop:chf-taylor-bound ve $\mathbb{E} X_{n,k} = 0$ gereğince $\lvert z_k \rvert \le t^2 \sigma_{n,k}^2 / 2$ olur. Böylece $\max_k \lvert z_k \rvert \le t^2 m_n / 2 \to 0$ ve $\sum_k \lvert z_k \rvert \le t^2/2$ olur. $\operatorname{Re} z_k \le 0$ olduğundan $e^{z_k}$ sayıları birim dairenin içindedir. $\lvert z \rvert \le 1$ için $\lvert e^z - 1 - z \rvert \le \lvert z \rvert^2 \sum_{j \ge 2} 1/j! \le \lvert z \rvert^2$ olur. @lem:chf-power-gap gereğince büyük $n$ için
+Madde 2. $z_k = \varphi_{n,k}(t) - 1$ olsun. $n = 1$ ile @prop:chf-taylor-bound ve $\mathbb{E} X_{n,k} = 0$ gereğince $\lvert z_k \rvert \le t^2 \sigma_{n,k}^2 / 2$ olur. Böylece $\max_k \lvert z_k \rvert \le t^2 m_n / 2 \to 0$ ve $\sum_k \lvert z_k \rvert \le t^2/2$ olur. $\operatorname{Re} z_k \le 0$ olduğundan $e^{z_k}$ sayıları birim diskin içindedir. $\lvert z \rvert \le 1$ için $\lvert e^z - 1 - z \rvert \le \lvert z \rvert^2 \sum_{j \ge 2} 1/j! \le \lvert z \rvert^2$ olur. @lem:chf-power-gap gereğince büyük $n$ için
 $$ \Big\lvert \prod_k \varphi_{n,k}(t) - e^{\sum_k z_k} \Big\rvert \le \sum_k \lvert z_k \rvert^2 \le \max_k \lvert z_k \rvert \cdot \frac{t^2}{2} \to 0 . $$
 $S_n \Rightarrow Z$ olduğundan ve $\cos$ ile $\sin$ sınırlı ve sürekli olduğundan $\prod_k \varphi_{n,k}(t) \to e^{-t^2/2}$ olur. Dolayısıyla $e^{\sum_k z_k} \to e^{-t^2/2}$ olur ve mutlak değerlerden $\sum_k \operatorname{Re} z_k \to -t^2/2$ çıkar; yani
 $$ \sum_k \mathbb{E}\big[ 1 - \cos(t X_{n,k}) \big] \to \frac{t^2}{2} . $$
@@ -44,7 +44,7 @@ Teoremin 2. maddesi Feller koşuluna ihtiyaç duyar. Bu koşul olmadan büyük b
 Lindeberg karakteristik fonksiyonları kullanmadı. Terimleri, aynı varyanslara sahip normal değişkenlerle birer birer değiştirdi ve her adımdaki değişimi sınırladı. Çözümlü bir örnek adımları gösterir.
 
 ::: example ex:lind-replacement-steps (Birer birer değiştirilen yirmi işaret)
-$X_1, \ldots, X_{20}$, $1/\sqrt{20}$ ile çarpılmış adil işaretler olsun. $Z_1, \ldots, Z_{20}$ bağımsız $N(0, 1/20)$ değişkenleri olsun. $H_j = Z_1 + \cdots + Z_j + X_{j+1} + \cdots + X_{20}$ olsun. Böylece $H_0 = S_{20}$ olur ve $H_{20}$ standart normaldir. $f(x) = \cos(tx)$ için bağımsızlık şunu verir:
+$X_1, \ldots, X_{20}$, $1/\sqrt{20}$ ile çarpılmış hilesiz işaretler olsun. $Z_1, \ldots, Z_{20}$ bağımsız $N(0, 1/20)$ değişkenleri olsun. $H_j = Z_1 + \cdots + Z_j + X_{j+1} + \cdots + X_{20}$ olsun. Böylece $H_0 = S_{20}$ olur ve $H_{20}$ standart normaldir. $f(x) = \cos(tx)$ için bağımsızlık şunu verir:
 $$ \mathbb{E} f(H_j) = e^{-t^2 j/40} \cos\Big(\frac{t}{\sqrt{20}}\Big)^{20 - j} . $$
 $t = 2$ için bu değer $j = 0$'da $0.12613$'ten $j = 20$'de $e^{-2} = 0.13534$'e yükselir ve her adım onu en çok $0.00048$ değiştirir. @fig:lind-replacement içindeki resim, $t = 1, 2, 3$ için adımları gösterir.
 :::
@@ -75,7 +75,7 @@ $$ \mathbb{E} \lvert R(U_j, Z_j) \rvert \le \frac{\lVert f''' \rVert}{6} \cdot \
 $j$ üzerinden toplayın ve $\sum_j \sigma_j^2 = 1$ eşitliğini kullanın.
 :::
 
-@ex:lind-replacement-steps örneğinde $t = 2$ için tek adımın sınırı $\lVert f''' \rVert (\mathbb{E} \lvert X_j \rvert^3 + \mathbb{E} \lvert Z_j \rvert^3)/6 = 8 \cdot (1 + 1.596) \cdot 20^{-3/2} / 6 = 0.0387$'dir. Gerçek adımlar $80$ kat daha küçüktür. Nedeni şudur: adil bir işaretin ve normal bir değişkenin üçüncü momentleri de aynıdır ($0$), bu yüzden her adımdaki değişim dördüncü mertebedendir.
+@ex:lind-replacement-steps örneğinde $t = 2$ için tek adımın sınırı $\lVert f''' \rVert (\mathbb{E} \lvert X_j \rvert^3 + \mathbb{E} \lvert Z_j \rvert^3)/6 = 8 \cdot (1 + 1.596) \cdot 20^{-3/2} / 6 = 0.0387$'dir. Gerçek adımlar bunun $80$'de biridir. Nedeni şudur: hilesiz bir işaretin ve normal bir değişkenin üçüncü momentleri de aynıdır ($0$), bu yüzden her adımdaki değişim dördüncü mertebedendir.
 
 ::: corollary cor:lind-replacement-clt (1. maddenin değiştirme ispatı)
 Bir üçgensel dizi Lindeberg koşulunu sağlıyorsa her $x$ için $\mathbb{P}(S_n \le x) \to \Phi(x)$ olur; dolayısıyla $S_n \Rightarrow Z$ olur.

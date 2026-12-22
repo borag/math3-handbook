@@ -20,7 +20,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 - sonsuz bir atış dizisi için üç model vermek ve bunların diziye aynı dağılımı verdiğini göstermek;
 - σ-cebirin bir üretecini test ederek bir dönüşümün rastgele eleman olduğunu kontrol etmek ve π-λ teoremiyle iki dağılımın eşit olduğunu ispatlamak;
-- bir rastgele değişkenin ürettiği σ-cebiri anlatmak ve onun belirlediği bir değişkeni, değişkenin bir fonksiyonu olarak yazmak;
+- bir rastgele değişkenin ürettiği σ-cebiri anlatmak ve bu rastgele değişkenin belirlediği başka bir değişkeni, onun bir fonksiyonu olarak yazmak;
 - doğru üzerindeki bir dağılımı kesikli, mutlak sürekli ve tekil kısımlarına ayırmak ve Cantor dağılımıyla çalışmak;
 - doğru üzerindeki herhangi bir dağılımdan tek bir düzgün sayıyla örnek almak ve tek bir düzgün sayıdan bağımsız değişkenler dizisi kurmak;
 - P1'in hangi sonuçlarını bu cildin genel olarak ispatladığını ve nerede ispatladığını söylemek.

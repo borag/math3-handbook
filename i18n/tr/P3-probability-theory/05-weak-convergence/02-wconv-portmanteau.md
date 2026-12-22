@@ -70,7 +70,7 @@ $$ \int f \, d\mu_n = \int_0^1 \mu_n(f > t) \, dt \to \int_0^1 \mu(f > t) \, dt 
 burada $[0, 1]$ üzerinde baskın yakınsaklık kullanılır: integrandlar $1$ ile sınırlıdır ve uzunluğu $0$ olan sayılabilir bir $t$ kümesinin dışında yakınsar.
 :::
 
-@ex:wconv-shrinking-normal örneğinde $F = [0, 1]$ ve $G = (0, 1)$ için (3) ve (4) eşitsizlikleri kesindir. @ex:wconv-point-masses örneğinde $A = (0, 1]$, $\delta_0$'ın bir süreklilik kümesi değildir ve (5) bu küme için bozulur. (2) biçimi ispatlarda yararlıdır, çünkü Lipschitz fonksiyonları tahmin etmek kolaydır. Doğru üzerinde $A = (-\infty, x]$ ile (5) biçimi, @prop:wconv-cdf önermesinin önce ispatladığımız yarısıdır.
+@ex:wconv-shrinking-normal örneğinde $F = [0, 1]$ ve $G = (0, 1)$ için (3) ve (4) eşitsizlikleri kesindir. @ex:wconv-point-masses örneğinde $A = (0, 1]$, $\delta_0$'ın bir süreklilik kümesi değildir ve (5) bu küme için bozulur. (2) biçimi ispatlarda yararlıdır, çünkü Lipschitz fonksiyonlar için sınır bulmak kolaydır. Doğru üzerinde $A = (-\infty, x]$ ile (5) biçimi, @prop:wconv-cdf önermesinin önce ispatladığımız yarısıdır.
 
 ## Çok sayıda süreklilik kümesi
 
@@ -84,6 +84,6 @@ $X_n$, @sec:wconv-histograms kısmındaki $p = 0.3$ için standartlaştırılmı
 
 ::: check chk:wconv-portmanteau
 1. @ex:wconv-shrinking-normal örneğindeki $\mu_s = N(0, s^2)$ dağılımları için $\lim_s \mu_s(F) = 0$ ve $\delta_0(F) = 1$ olan kapalı bir $F$ kümesi bulun.
-2. Ortalaması $2$ olan Poisson dağılımının süreklilik kümeleri hangi $(a, b]$ aralıklarıdır?
+2. Hangi $(a, b]$ aralıkları, ortalaması $2$ olan Poisson dağılımının süreklilik kümesidir?
 3. İspatın (2) ⇒ (3) adımında $F$ neden kapalı olmalıdır?
 :::

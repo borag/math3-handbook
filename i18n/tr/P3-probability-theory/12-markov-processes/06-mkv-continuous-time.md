@@ -6,16 +6,16 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir molekül $1$, $2$ ve $3$ olmak üzere üç biçim arasında geçiş yapıyor. $1$ biçiminde iken $2$ biçimine $2$ oranıyla, $3$ biçimine $1$ oranıyla dönüşüyor. Bu yüzden @prop:mkv-superposition gereğince $3$ oranlı üstel bir süre bekler, sonra $\frac23$ olasılıkla $2$'ye, $\frac13$ olasılıkla $3$'e gider. Öbür biçimler de aynı şekilde işler; oranlar şu matrisin satırlarındadır:
+Bir molekül $1$, $2$ ve $3$ olmak üzere üç biçim arasında geçiş yapıyor. $1$ biçiminde iken $2$ biçimine $2$ hızıyla, $3$ biçimine $1$ hızıyla dönüşüyor. Bu yüzden @prop:mkv-superposition gereğince hızı $3$ olan üstel bir süre bekler, sonra $\frac23$ olasılıkla $2$'ye, $\frac13$ olasılıkla $3$'e gider. Öbür biçimler de aynı şekilde işler; hızlar şu matrisin satırlarındadır:
 $$ Q = \begin{pmatrix} -3 & 2 & 1 \\ 1 & -2 & 1 \\ 1 & 2 & -3 \end{pmatrix} . $$ {#eq:mkv-q3}
 Go dilindeki `Gillespie` fonksiyonu bu kuralı $10^4$ zamanına kadar $7$ tohumuyla çalıştırır. Molekül $24\,902$ sıçrama yapar ve zamanın $0.2513$, $0.5007$ ve $0.2480$ kadarını üç biçimde geçirir. Bu değerler $\frac14$, $\frac12$ ve $\frac14$'e yakındır.
 
 ::: definition def:mkv-q-matrix (Q-matrisi)
-$S$ sayılabilir bir küme olsun. $S$ üzerinde bir **Q-matrisi** (Q-matrix), $x \ne y$ için $q(x, y) \ge 0$ ve her $x$ için $\sum_y q(x, y) = 0$ olan $Q = (q(x, y))_{x, y \in S}$ matrisidir. $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ sayısı $x$'ten ayrılma oranıdır ve sonludur.
+$S$ sayılabilir bir küme olsun. $S$ üzerinde bir **Q-matrisi** (Q-matrix), $x \ne y$ için $q(x, y) \ge 0$ ve her $x$ için $\sum_y q(x, y) = 0$ olan $Q = (q(x, y))_{x, y \in S}$ matrisidir. $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ sayısı $x$'ten ayrılma hızıdır ve sonludur.
 :::
 
 ::: definition def:mkv-jump-chain (Sıçrama zinciri ve kalma süreleri)
-$Q$'nun sıçrama matrisinin elemanları, $q(x) > 0$ iken $y \ne x$ için $\Pi(x, y) = q(x, y) / q(x)$ ve $\Pi(x, x) = 0$'dır; $q(x) = 0$ iken $\Pi(x, x) = 1$'dir. $\Pi$ matrisli bir Markov zinciri $(Y_n)$, $Q$'nun bir **sıçrama zinciri**dir (jump chain). $E_1, E_2, \ldots$, $\operatorname{Exp}(1)$ dağılımlı ve $(Y_n)$'den bağımsız olsun. $Y_{n-1}$ durumundaki **kalma süresi** (holding time) $S_n = E_n / q(Y_{n-1})$'dir; $q(Y_{n-1}) = 0$ ise $S_n = \infty$'dur.
+$Q$'nun sıçrama matrisinin elemanları, $q(x) > 0$ iken $y \ne x$ için $\Pi(x, y) = q(x, y) / q(x)$ ve $\Pi(x, x) = 0$'dır; $q(x) = 0$ iken $\Pi(x, x) = 1$'dir. $\Pi$ matrisli bir Markov zinciri $(Y_n)$, $Q$'nun bir **sıçrama zinciri**dir (jump chain). $E_1, E_2, \ldots$ kendi aralarında bağımsız, $\operatorname{Exp}(1)$ dağılımlı ve $(Y_n)$'den bağımsız olsun. $Y_{n-1}$ durumundaki **kalma süresi** (holding time) $S_n = E_n / q(Y_{n-1})$'dir; $q(Y_{n-1}) = 0$ ise $S_n = \infty$'dur.
 :::
 
 Yani $Y_{n-1} = x$ verildiğinde $S_n$'nin dağılımı $\operatorname{Exp}(q(x))$'tir. Sıçrama zamanları $J_0 = 0$ ve $J_n = S_1 + \cdots + S_n$'dir.
@@ -70,7 +70,7 @@ func Gillespie(rng *rand.Rand, q [][]float64, x0 int, T float64) (times []float6
 @fig:mkv-q-matrix, @eq:mkv-q3 zincirini bir çizge olarak çizer ve onu çalıştırır.
 
 ::: figure fig:mkv-q-matrix {fig=p3-mkv-q-matrix width=1.0 panels=2}
-Q-matrisi @eq:mkv-q3 olan zincir. (a) Her $q(x, y) > 0$ oranı için $x$'ten $y$'ye bir okla gösterilen üç durum. (b) numpy tohumu $7$ ile $1$ durumundan $5$ zamanına kadar bir yol. Kalma süreleri üsteldir ve sıçramalar sıçrama matrisini izler.
+Q-matrisi @eq:mkv-q3 olan zincir. (a) Her $q(x, y) > 0$ hızı için $x$'ten $y$'ye bir okla gösterilen üç durum. (b) numpy tohumu $7$ ile $1$ durumundan $5$ zamanına kadar bir yol. Kalma süreleri üsteldir ve sıçramalar sıçrama matrisini izler.
 :::
 
 ## Matris üsteli
@@ -92,7 +92,7 @@ Yani $P(0) = I$ iken $P'(t) = Q P(t)$'dir. O zaman $\frac{d}{dt}\big(e^{-tQ} P(t
 :::
 
 ::: proposition prop:mkv-forward-backward (İleri ve geri denklemler)
-Sonlu bir kümede $P(t) = e^{tQ}$, $P(0) = I$ ile geri denklemi $P'(t) = Q P(t)$'yi ve ileri denklemi $P'(t) = P(t) Q$'yu sağlar. Bir $\pi$ dağılımı, ancak ve ancak $\pi Q = 0$ ise her $t \ge 0$ için $\pi P(t) = \pi$ koşulunu sağlar.
+Sonlu bir kümede $P(t) = e^{tQ}$, $P(0) = I$ ile $P'(t) = Q P(t)$ geri denklemini ve $P'(t) = P(t) Q$ ileri denklemini sağlar. Bir $\pi$ dağılımı, ancak ve ancak $\pi Q = 0$ ise her $t \ge 0$ için $\pi P(t) = \pi$ koşulunu sağlar.
 :::
 
 ::: proof
@@ -106,14 +106,14 @@ $$ e^{tQ} = e^{-4t} e^{4t \Pi_\infty} = e^{-4t}\big(I + (e^{4t} - 1) \Pi_\infty\
 Örneğin $\mathbb{P}_1(X_t = 1) = \frac14 + \frac34 e^{-4t}$'dür. Go dilindeki `ExpQ` fonksiyonu $e^{tQ}$'yu ölçekleme ve kare alma ile hesaplar. İlk satırı $t = 0.5$ için $(0.3515, 0.4323, 0.2162)$, $t = 2$ için $(0.2503, 0.4998, 0.2499)$'dur. `TransitionAt` fonksiyonu $1$ durumundan başlayan $10^5$ zinciri $8$ tohumuyla $0.5$ zamanına kadar çalıştırır ve $0.3511$, $0.4335$ ve $0.2155$ oranlarını bulur. @fig:mkv-matrix-exponential ilk satırı $t$'ye karşı çizer.
 
 ::: figure fig:mkv-matrix-exponential {fig=p3-mkv-matrix-exponential width=0.62}
-@eq:mkv-q3 için $e^{tQ}$'nun ilk satırı: $y = 1, 2, 3$ ve $t \le 1.5$ için $\mathbb{P}_1(X_t = y)$ eğrileri. Eğriler $e^{-4t}$ oranıyla $\frac14$, $\frac12$ ve $\frac14$'e yakınsar. Noktalar, $1$ durumundan başlayan zincirin numpy tohumu $8$ ile yapılan $4000$ çalıştırmasının oranlarıdır.
+@eq:mkv-q3 için $e^{tQ}$'nun ilk satırı: $y = 1, 2, 3$ ve $t \le 1.5$ için $\mathbb{P}_1(X_t = y)$ eğrileri. Eğriler $e^{-4t}$ hızıyla $\frac14$, $\frac12$ ve $\frac14$'e yakınsar. Noktalar, $1$ durumundan başlayan zincirin numpy tohumu $8$ ile yapılan $4000$ çalıştırmasının oranlarıdır.
 :::
 
 Yakınsama, her durumdan her duruma gidebilen her sonlu zincir için geçerlidir. $Q$ böyle bir Q-matrisi olsun ve $c = \max_x q(x)$ olsun. $Q + cI$ matrisinin negatif elemanı yoktur ve $e^{hQ} = e^{-ch} \sum_n h^n (Q + cI)^n / n!$'dir. Dolayısıyla her $h > 0$ için $P(h)$'nin bütün elemanları pozitiftir. P1, @thm:stationary-exists-unique ve @thm:markov-convergence gereğince, $P(h)$ matrisli $X_0, X_h, X_{2h}, \ldots$ zincirinin tek bir durağan dağılımı $\pi$ vardır ve $P(nh) \to \Pi_\infty$'dir; burada $\Pi_\infty$ satırları $\pi$'ye eşit olan matristir. $0 \le s < h$ olmak üzere $t = nh + s$ için $P(s) \Pi_\infty = \Pi_\infty$ olduğundan $P(t) - \Pi_\infty = P(s)\big(P(nh) - \Pi_\infty\big)$'dir. Böylece $t \to \infty$ iken $P(t)(x, y) \to \pi(y)$'dir. $P(t)$ ve $P(h)$ değişmeli olduğundan $\pi P(t)$, $P(h)$ için durağandır, dolayısıyla $\pi P(t) = \pi$ ve @prop:mkv-forward-backward gereğince $\pi Q = 0$'dır. $\pi' Q = 0$ olan her dağılım için $\pi' P(h) = \pi'$'dir, yani $\pi' = \pi$.
 
 ## Doğum-ölüm zincirleri
 
-$S = \{0, 1, 2, \ldots\}$ ya da $\{0, \ldots, N\}$ üzerinde bir **doğum-ölüm zinciri** (birth and death chain) yalnızca bir komşuya geçer. Oranları $q(k, k + 1) = \lambda_k$ ve $q(k, k - 1) = \mu_k$'dır; $\mu_0 = 0$'dır ve $\{0, \ldots, N\}$ üzerinde $\lambda_N = 0$'dır. Köşegen dışındaki bütün öbür oranlar $0$'dır. Sonsuz bir $S$ üzerinde, her biri en çok üç terimli olan $\sum_x \pi(x) q(x, y) = 0$ denklemleri için $\pi Q = 0$ yazarız.
+$S = \{0, 1, 2, \ldots\}$ ya da $\{0, \ldots, N\}$ üzerinde bir **doğum-ölüm zinciri** (birth and death chain) yalnızca bir komşuya geçer. Hızları $q(k, k + 1) = \lambda_k$ ve $q(k, k - 1) = \mu_k$'dır; $\mu_0 = 0$'dır ve $\{0, \ldots, N\}$ üzerinde $\lambda_N = 0$'dır. Köşegen dışındaki bütün öbür hızlar $0$'dır. Sonsuz bir $S$ üzerinde, her biri en çok üç terimli olan $\sum_x \pi(x) q(x, y) = 0$ denklemleri için $\pi Q = 0$ yazarız.
 
 ::: proposition prop:mkv-birth-death-stationary (Doğum-ölüm zincirlerinin durağan dağılımları)
 $S$ içindeki her $k \ge 1$ için $\mu_k > 0$ olsun. $S$ üzerindeki bir $\pi$ dağılımı, ancak ve ancak

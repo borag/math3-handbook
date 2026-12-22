@@ -21,7 +21,7 @@ $X_0 = 0$ iken $X_{n+1} = a X_n + \varepsilon_{n+1}$ AR(1) zincirinin beş yolu,
 
 P1, Bölüm 12'deki zincir sayılabilir bir küme üzerinde yaşar ve adımlarını bir matris verir. Burada durum uzayı gerçek sayı doğrusudur ve her $x$ durumunun bir sonraki durum için bir $\mathcal{N}(ax, 1)$ dağılımı vardır. Matrisin yerini ne alır, zincir hangi dağılıma yerleşir ve zincir tek bir rastgele dizi olarak var olur mu? Bu bölüm bu soruları çekirdeklerle yanıtlar. Sonra zamanın bir süreklilik içinde akmasına izin verir: Poisson süreci rastgele zamanlardaki varışları sayar, zincirler üstel kalma süreleri sonrasında sıçrar ve bir kuyruk büyüyüp küçülür.
 
-Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu belirtir. Şekil programları numpy üretecini kullanır, bu yüzden örnekleri Go örneklerinin örneklerinden farklıdır.
+Go örnekleri, Go'nun `rand.New(rand.NewPCG(s, 2026))` üreteci için bir $s$ tohumu belirtir. Şekil programları numpy üretecini kullanır, bu yüzden örneklemleri Go örneklerininkilerden farklıdır.
 
 ## Hedefler
 

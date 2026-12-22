@@ -6,10 +6,10 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her $k$ için hilesiz bir madenî para atın. Tura gelirse $+1/k$, yazı gelirse $-1/k$ ekleyin. @fig:slaw-opening böyle yirmi yol çizer. Her yol kendi değerine yerleşiyor gibi görünür ve değerler, genişliği yaklaşık $5$ olan bir aralığa yayılır. Şimdi $\pm 1/k$ yerine $\pm 1/\sqrt{k}$ ekleyin. Bu yollar yerleşmez: $n$'nin her onluk basamağında yaklaşık bir birim ya da daha fazla hareket etmeyi sürdürürler. Bu bölümün Go programı her tohum için aynı resmi verir. $1$ tohumuyla birinci serinin değeri $n = 10^6$ için $2.7683$'tür. İkinci seri ise $n = 10^4$ için $5.50$ iken $n = 10^6$ için $10.83$ olmuştur.
+Her $k$ için hilesiz bir madenî para atın. Tura gelirse $+1/k$, yazı gelirse $-1/k$ ekleyin. @fig:slaw-opening böyle yirmi yol çizer. Her yol kendi değerine yerleşiyor gibi görünür ve değerler, genişliği yaklaşık $5$ olan bir aralığa yayılır. Şimdi $\pm 1/k$ yerine $\pm 1/\sqrt{k}$ ekleyin. Bu yollar yerleşmez: $n$'nin her on katına çıkışında yaklaşık bir birim ya da daha fazla hareket etmeyi sürdürürler. Bu bölümün Go programı her tohum için aynı resmi verir. $1$ tohumuyla birinci serinin değeri $n = 10^6$ için $2.7683$'tür. İkinci seri ise $n = 10^4$ için $5.50$ iken $n = 10^6$ için $10.83$ olmuştur.
 
 ::: figure fig:slaw-opening {fig=p3-slaw-opening width=1.0 panels=2}
-Adil rastgele işaretli bir serinin kısmi toplamlarının yirmi yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $\pm 1/k$ terimleri: her yol yerleşir. (b) $\pm 1/\sqrt{k}$ terimleri: yollar hareket etmeyi sürdürür ve yayılımları $\sqrt{\log n}$ gibi büyür. İşaretler, $1$ ile $20$ arasındaki tohumlarla Python üretecinden gelir.
+Hilesiz rastgele işaretli bir serinin kısmi toplamlarının yirmi yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $\pm 1/k$ terimleri: her yol yerleşir. (b) $\pm 1/\sqrt{k}$ terimleri: yollar hareket etmeyi sürdürür ve yayılımları $\sqrt{\log n}$ gibi büyür. İşaretler, $1$ ile $20$ arasındaki tohumlarla Python üretecinden gelir.
 :::
 
 Bölüm 3, “seri yakınsar” olayının olasılığının $0$ ya da $1$ olduğunu gösterdi. Bu bölüm, bağımsız terimli her seri için hangi değerin doğru olduğuna karar verir. Cevap Kolmogorov'un üç seri teoremidir. Araç, kısmi toplamların en büyüğünü sonuncusunun varyansıyla sınırlayan Kolmogorov maksimal eşitsizliğidir.

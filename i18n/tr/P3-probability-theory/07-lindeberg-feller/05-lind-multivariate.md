@@ -75,7 +75,7 @@ Lindeberg koşulu da aynı biçimde genişler. Vektörlerden oluşan bir üçgen
 Hilesiz bir zarı $n = 600$ kez atın ve $O_1, \ldots, O_6$ yüzlerin gelme sayıları olsun. @def:sim-chi-squared içindeki Pearson istatistiği $X^2 = \sum_i (O_i - 100)^2 / 100$ olur. Tohum $2$ ile Go programı deneyi $20\,000$ kez tekrarlar. $X^2$'nin ortalaması $5.0134$ çıkar ve $X^2 > 11.0705$ olayı çalıştırmaların $0.0505$ oranında gerçekleşir. $\chi^2(5)$ ki-kare dağılımı için ortalama $5$ ve olasılık $0.05$'tir. @fig:lind-multinomial içindeki resim dağılımın tamamını gösterir. P1 bu limiti ispatsız ifade etmişti. İspat şudur.
 
 ::: figure fig:lind-multinomial {fig=p3-lind-multinomial width=0.8}
-Hilesiz bir zarın $600$ atışından oluşan $20\,000$ deney için Pearson istatistiğinin histogramı ve $\chi^2(5)$ yoğunluğu. Taralı $X^2 > 11.07$ kuyruğunun $\chi^2(5)$ altındaki olasılığı $0.05$'tir.
+Hilesiz bir zarın $600$ atışından oluşan $20\,000$ deney için Pearson istatistiğinin histogramı ve $\chi^2(5)$ yoğunluğu. Gölgeli $X^2 > 11.07$ kuyruğunun $\chi^2(5)$ altındaki olasılığı $0.05$'tir.
 :::
 
 ::: proposition prop:lind-pearson (Pearson istatistiğinin limit dağılımı)

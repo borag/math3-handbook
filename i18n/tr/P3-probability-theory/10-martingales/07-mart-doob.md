@@ -24,7 +24,7 @@ $$ \mathbb{E}[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] = \mathbb{E}[X_k - X_{k-1} \
 
 Bu, $X$'in **Doob ayrışımı** (Doob decomposition) olarak adlandırılır ve $A$ onun dengeleyicisidir. Her $M_n \in L^2$ olan bir $M$ martingali için $M_n^2$ alt martingalinin dengeleyicisi şudur:
 $$ \langle M \rangle_n = \sum_{k=1}^n \mathbb{E}\big[(M_k - M_{k-1})^2 \bigm| \mathcal{F}_{k-1}\big] , $$
-Bunun nedeni, $M_k^2 = \big(M_{k-1} + (M_k - M_{k-1})\big)^2$ açıldığında $\mathbb{E}[M_k^2 - M_{k-1}^2 \mid \mathcal{F}_{k-1}] = \mathbb{E}[(M_k - M_{k-1})^2 \mid \mathcal{F}_{k-1}]$ çıkmasıdır. Bu, öngörülebilir ikinci değişimdir ve $\mathbb{E}[M_n^2] = \mathbb{E}[M_0^2] + \mathbb{E}[\langle M \rangle_n]$ olur. Adil yürüyüş için $\langle S \rangle_n = n$'dir.
+Bunun nedeni, $M_k^2 = \big(M_{k-1} + (M_k - M_{k-1})\big)^2$ açıldığında $\mathbb{E}[M_k^2 - M_{k-1}^2 \mid \mathcal{F}_{k-1}] = \mathbb{E}[(M_k - M_{k-1})^2 \mid \mathcal{F}_{k-1}]$ çıkmasıdır. Bu, öngörülebilir karesel değişimdir ve $\mathbb{E}[M_n^2] = \mathbb{E}[M_0^2] + \mathbb{E}[\langle M \rangle_n]$ olur. Adil yürüyüş için $\langle S \rangle_n = n$'dir.
 
 Adil yürüyüşün $\lvert S_n \rvert$ alt martingalinde, $\lvert S_{k-1} \rvert$'den atılan adımın koşullu ortalaması $S_{k-1} \ne 0$ iken $0$, $S_{k-1} = 0$ iken $+1$'dir. Dolayısıyla
 $$ A_n = \#\{k < n : S_k = 0\} , \qquad \mathbb{E}\lvert S_n \rvert = \sum_{k=0}^{n-1} \mathbb{P}(S_k = 0) . $$
@@ -86,5 +86,5 @@ $p = 2$ için sabit $4$'tür: $\mathbb{E}[\max_{k \le n} M_k^2] \le 4 \, \mathbb
 ::: check chk:mart-doob
 1. Adımları bağımsız, ortalaması $\mu$ ve varyansı $\sigma^2$ olan bir yürüyüş için $S_n^2$'nin Doob ayrışımını bulun.
 2. $(M_n)$, her $n$ için $\mathbb{E}[M_n^2] \le 1$ olan bir martingal olsun. $\mathbb{P}(\max_{k \le n} \lvert M_k \rvert \ge 10)$ ve $\mathbb{E}[\max_{k \le n} M_k^2]$ için birer sınır bulun.
-3. $\mathbb{E}\lvert S_n \rvert$ formülünü $n = 1, 2, 3$ için yolları sıralayarak kontrol edin.
+3. $\mathbb{E}\lvert S_n \rvert$ formülünü $n = 1, 2, 3$ için yolları listeleyerek kontrol edin.
 :::

@@ -41,7 +41,7 @@ $\mathcal{F}$, $n \ge 1$ için $N(0, 1/n)$ dağılımlarının ailesi olsun.
 
 1. $\mathcal{F}$'nin sıkı olduğunu gösterin.
 2. $\mathcal{F}$'nin dağılımlarından oluşan dizilerin bütün zayıf limitlerini bulun. $\delta_0$'ın bunlardan biri olduğunu ve $\mathcal{F}$'de bulunmadığını gösterin.
-3. $\mathcal{F}$'nin göreli kompakt olduğunu ama zayıf yakınsaklık için kapalı olmadığı sonucunu çıkarın.
+3. $\mathcal{F}$'nin göreli kompakt olduğu, ama zayıf yakınsaklık için kapalı olmadığı sonucunu çıkarın.
 :::
 
 ::: exercise exr:wconv-wald {level=2}

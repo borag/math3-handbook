@@ -80,7 +80,7 @@ Dağılım simetrikten çok uzaktır: ortanca negatiftir ve sağ kuyruk uzundur.
 :::
 
 ::: figure fig:lind-pareto {fig=p3-lind-pareto width=1.0 panels=2}
-$\mathbb{P}(X > x) = x^{-3/2}$ olan Pareto dağılımı. (a) $n = 1000$ ve $20\,000$ örnek için $(S_n - 3n)/n^{2/3}$ histogramı ve kararlı limitin yoğunluğu (çizgi). (b) İlk $m$ değerin örneklem ortalaması (noktalar) ve örneklem varyansının $\log_{10}$ değeri (daireler), $\log_{10} m$ karşısında. Ortalama $3$'te yerleşir, varyans büyümeye devam eder.
+$\mathbb{P}(X > x) = x^{-3/2}$ olan Pareto dağılımı. (a) $n = 1000$ ve $20\,000$ örneklem için $(S_n - 3n)/n^{2/3}$ histogramı ve kararlı limitin yoğunluğu (çizgi). (b) İlk $m$ değerin örneklem ortalaması (noktalar) ve örneklem varyansının $\log_{10}$ değeri (daireler), $\log_{10} m$ karşısında. Ortalama $3$'te yerleşir, varyans büyümeye devam eder.
 :::
 
 ## Çekim bölgeleri ve sonsuz bölünebilir dağılımlar

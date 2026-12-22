@@ -18,7 +18,7 @@ Bölüm 12, yakınsaklık teoremini Markov zincirleri için kullanır: indirgene
 
 ## Başka kitaplar
 
-David Williams (1991) bölümü Pólya torbası, dallanma süreçleri ve Kakutani teoremi etrafında kurar ve çok sayıda alıştırma verir [@williams1991, Bölüm 11 ile 14 arası]. Rick Durrett (2019) yakınsaklık teoremlerini daha fazla uygulamayla verir. Bunların arasında Lévy'nin Borel-Cantelli lemması ve değiştirilebilir diziler vardır [@durrett2019, Bölüm 4].
+David Williams (1991) bölümü Pólya torbası, dallanma süreçleri ve Kakutani teoremi etrafında kurar ve çok sayıda alıştırma verir [@williams1991, Bölüm 11-14]. Rick Durrett (2019) yakınsaklık teoremlerini daha fazla uygulamayla verir. Bunların arasında Lévy'nin Borel-Cantelli lemması ve değiştirilebilir diziler vardır [@durrett2019, Bölüm 4].
 
 ## Lean
 

@@ -25,12 +25,12 @@ Hız $1/\mu = 0.5$ değerine yakınsar. Ortalaması $1$ olan üstel ömürlerle 
 :::
 
 ::: proposition prop:slaw-renewal (Yenileme sayıları)
-$T_1, T_2, \ldots$ bağımsız, aynı dağılımlı ve pozitif olsun ve ortalamaları sonlu bir $\mu$ olsun. $S_n = T_1 + \cdots + T_n$ ve $N_t = \max\{n \ge 0 : S_n \le t\}$ olsun; burada $S_0 = 0$'dır. O zaman şudur:
-$$ \frac{N_t}{t} \to \frac{1}{\mu} \quad \text{hemen hemen kesin olarak, limit: } t \to \infty . $$
+$T_1, T_2, \ldots$ bağımsız, aynı dağılımlı ve pozitif olsun ve ortalamaları sonlu bir $\mu$ olsun. $S_n = T_1 + \cdots + T_n$ ve $N_t = \max\{n \ge 0 : S_n \le t\}$ olsun; burada $S_0 = 0$'dır. O zaman şu geçerlidir:
+$$ \frac{N_t}{t} \to \frac{1}{\mu} \quad \text{hemen hemen kesin olarak, şu limitte: } t \to \infty . $$
 :::
 
 ::: proof
-@prop:slaw-iid-truncation gereğince, olasılığı $1$ olan bir $E$ olayı üzerinde $S_n / n \to \mu$ olur. $E$'nin bir noktasını sabitleyin. $\mu > 0$ olduğundan $S_n \to \infty$ olur, bu yüzden $N_t$ sonludur. Her $S_n$ sonludur, bu yüzden $t \ge S_n$ olunca $N_t \ge n$ olur ve $N_t \to \infty$ olur. $N_t$'nin tanımına göre şudur:
+@prop:slaw-iid-truncation gereğince, olasılığı $1$ olan bir $E$ olayı üzerinde $S_n / n \to \mu$ olur. $E$'nin bir noktasını sabitleyin. $\mu > 0$ olduğundan $S_n \to \infty$ olur, bu yüzden $N_t$ sonludur. Her $S_n$ sonludur, bu yüzden $t \ge S_n$ olunca $N_t \ge n$ olur ve $N_t \to \infty$ olur. $N_t$'nin tanımına göre şu geçerlidir:
 $$ S_{N_t} \le t < S_{N_t + 1} , \quad \text{yani} \quad \frac{S_{N_t}}{N_t} \le \frac{t}{N_t} < \frac{S_{N_t + 1}}{N_t + 1} \cdot \frac{N_t + 1}{N_t} $$
 Bu eşitsizlikler $N_t \ge 1$ için geçerlidir. $N_t$ doğal sayılar üzerinden sonsuza ıraksadığı için iki uç da $\mu$'ye yakınsar. Böylece $t / N_t \to \mu$ olur.
 :::
@@ -59,14 +59,14 @@ Düzgün örneklemlerin ampirik dağılım fonksiyonları $F_n$ (basamaklar), $F
 :::
 
 ::: proposition prop:slaw-glivenko-cantelli (Glivenko-Cantelli)
-$X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve dağılım fonksiyonu $F$ olsun. O zaman şudur:
+$X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve dağılım fonksiyonu $F$ olsun. O zaman şu geçerlidir:
 $$ D_n = \sup_{x \in \mathbb{R}} |F_n(x) - F(x)| \to 0 \quad \text{hemen hemen kesin olarak.} $$
 :::
 
 ::: proof
 $F(x-) = \mathbb{P}(X_1 < x)$ yazın ve $F_n(x-)$, $X_k < x$ olan $X_k$ değerlerinin oranı olsun. Her sabit $x$ için, $\mathbf{1}\{X_k \le x\}$ ve $\mathbf{1}\{X_k < x\}$ göstergelerine uygulanan güçlü yasa (@prop:slaw-iid-truncation), hemen hemen kesin olarak $F_n(x) \to F(x)$ ve $F_n(x-) \to F(x-)$ sonucunu verir.
 
-$m \ge 2$ doğal sayısını sabitleyin. $j = 1, \ldots, m - 1$ için $x_j = \inf\{x : F(x) \ge j/m\}$ olsun ve $x_0 = -\infty$, $x_m = \infty$ koyun. $-\infty$'da $F_n$ ve $F$ değeri $0$'dır ve $F_n(\infty-) = F(\infty-) = 1$'dir. $F$ uçlarda $0$'a ve $1$'e yakınsadığı için $1 \le j \le m - 1$ olan her $x_j$ bir gerçek sayıdır. $F$ sağdan sürekli olduğu için $F(x_j) \ge j/m$ olur. $x < x_{j+1}$ için $F(x) < (j+1)/m$ olur, bu yüzden $F(x_{j+1}-) \le (j+1)/m$ olur. Dolayısıyla şudur:
+$m \ge 2$ doğal sayısını sabitleyin. $j = 1, \ldots, m - 1$ için $x_j = \inf\{x : F(x) \ge j/m\}$ olsun ve $x_0 = -\infty$, $x_m = \infty$ koyun. $-\infty$'da $F_n$ ve $F$ değeri $0$'dır ve $F_n(\infty-) = F(\infty-) = 1$'dir. $F$ uçlarda $0$'a ve $1$'e yakınsadığı için $1 \le j \le m - 1$ olan her $x_j$ bir gerçek sayıdır. $F$ sağdan sürekli olduğu için $F(x_j) \ge j/m$ olur. $x < x_{j+1}$ için $F(x) < (j+1)/m$ olur, bu yüzden $F(x_{j+1}-) \le (j+1)/m$ olur. Dolayısıyla şu geçerlidir:
 $$ F(x_{j+1}-) - F(x_j) \le \frac1m \quad \text{şu değerler için: } j = 0, \ldots, m - 1 . $$
 $x_j \le x < x_{j+1}$ olsun. $F_n$ ve $F$ artandır, bu yüzden şunlar geçerlidir:
 $$ F_n(x) - F(x) \le F_n(x_{j+1}-) - F(x_j) \le F_n(x_{j+1}-) - F(x_{j+1}-) + \frac1m , $$
@@ -74,7 +74,7 @@ $$ F_n(x) - F(x) \ge F_n(x_j) - F(x_{j+1}-) \ge F_n(x_j) - F(x_j) - \frac1m . $$
 Böylece $D_n \le R_{n,m} + 1/m$ olur. Burada $R_{n,m}$, $1 \le j \le m - 1$ için $|F_n(x_j) - F(x_j)|$ ve $|F_n(x_j-) - F(x_j-)|$ sayılarının en büyüğüdür. $j = 0$ ve $j = m$ uçları bir şey eklemez, çünkü orada $F_n$ ve $F$ aynıdır. Bunlar sonlu sayıda noktadır, bu yüzden hemen hemen kesin olarak $R_{n,m} \to 0$ olur ve hemen hemen kesin olarak $\limsup_n D_n \le 1/m$ olur. $m = 2, 3, \ldots$ için olayların kesişimini alın.
 :::
 
-$D_n$ içindeki supremum bütün gerçek $x$ değerleri üzerindendir, ama hesaplaması kolaydır. Sürekli bir $F$ ve sıralanmış $X_{(1)} \le \cdots \le X_{(n)}$ değerleri için fark, $F_n$'nin bir sıçramasında ya da hemen öncesinde en büyüktür. Böylece şudur:
+$D_n$ içindeki supremum bütün gerçek $x$ değerleri üzerindendir, ama hesaplaması kolaydır. Sürekli bir $F$ ve sıralanmış $X_{(1)} \le \cdots \le X_{(n)}$ değerleri için fark, $F_n$'nin bir sıçramasında ya da hemen öncesinde en büyüktür. Böylece şu geçerlidir:
 $$ D_n = \max_{1 \le i \le n} \max\Big( \frac{i}{n} - F(X_{(i)}), \; F(X_{(i)}) - \frac{i-1}{n} \Big) . $$
 @alg:slaw-glivenko bunu hesaplar.
 
@@ -108,10 +108,10 @@ $H$ sayısı kaynağın entropisidir. Örneğin iletiler için bir sonucu vardı
 
 ## Güçlü yasanın hızı
 
-Adil işaretler için güçlü yasa $S_n / n \to 0$ der. $S_n$'nin kendisi ne kadar büyüktür? Her sabit $n$ için Chebyshev eşitsizliği, yüksek bir olasılıkla $|S_n|$'i $\sqrt{n}$ mertebesinde yapar. Bütün $n$ değerlerine birden bakıldığında yol daha büyük değerlere dönmeye devam eder ve bu salınımların büyüklüğü $\sqrt{n}$'den biraz daha büyüktür.
+Hilesiz işaretler için güçlü yasa $S_n / n \to 0$ der. $S_n$'nin kendisi ne kadar büyüktür? Her sabit $n$ için Chebyshev eşitsizliği, yüksek bir olasılıkla $|S_n|$'i $\sqrt{n}$ mertebesinde yapar. Bütün $n$ değerlerine birden bakıldığında yol daha büyük değerlere dönmeye devam eder ve bu salınımların büyüklüğü $\sqrt{n}$'den biraz daha büyüktür.
 
 ::: example ex:slaw-lil-ratios (Bir rastgele yürüyüşün salınımları)
-Adil işaretler için program, $n = 10^2, 10^3, \ldots, 10^7$ noktalarında $S_n / \sqrt{2 n \log \log n}$ değerlerini yazdırır:
+Hilesiz işaretler için program, $n = 10^2, 10^3, \ldots, 10^7$ noktalarında $S_n / \sqrt{2 n \log \log n}$ değerlerini yazdırır:
 
 | tohum | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ | $10^7$ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ Oranlar yaklaşık $-1$ ile $1$ arasında kalır. Bir değer, $-1.047$, biraz d�
 :::
 
 ::: figure fig:slaw-lil {fig=p3-slaw-lil width=1.0}
-Adil işaretlerin on tohumlu yolu için $S_n / \sqrt{2 n \log \log n}$ oranı, $n$ $10^2$'den $10^6$'ya kadar olmak üzere $\log_{10} n$'ye karşı, $\pm 1$ doğrularıyla (kesikli). Yollar çoğu zaman bandın içinde kalır. Birkaçı bir süre $\pm 1$'i aşar ve teorem sonlu $n$ için buna izin verir.
+Hilesiz işaretlerin on tohumlu yolu için $S_n / \sqrt{2 n \log \log n}$ oranı, $n$ $10^2$'den $10^6$'ya kadar olmak üzere $\log_{10} n$'ye karşı, $\pm 1$ doğrularıyla (kesikli). Yollar çoğu zaman bandın içinde kalır. Birkaçı bir süre $\pm 1$'i aşar ve teorem sonlu $n$ için buna izin verir.
 :::
 
 ::: proposition prop:slaw-lil (Yinelenmiş logaritma yasası)
@@ -131,7 +131,7 @@ $X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun, ortalaması $0$ ve 
 $$ \limsup_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = 1 , \qquad \liminf_{n \to \infty} \frac{S_n}{\sqrt{2 \sigma^2 n \log \log n}} = -1 . $$
 :::
 
-Bu sonuca **yinelenmiş logaritma yasası** (law of the iterated logarithm) denir. Khinchin bunu 1924'te adil işaretler için, Hartman ve Wintner 1941'de sonlu varyanslı bütün bağımsız ve aynı dağılımlı diziler için ispatladı. Biz bunu ispatsız veriyoruz. İspat, @sec:slaw-maximal kısmındaki maksimal eşitsizliği $S_n$'nin kuyrukları için keskin sınırlarla birleştirir ve P4 bunu Brown hareketi yoluyla verir. Güçlü yasanın diliyle bu yasa, $S_n / n$ değerinin en iyi zamanlar boyunca $\sqrt{2 \sigma^2 \log \log n / n}$ büyüklüğünde olduğunu ve daha büyük olmadığını söyler.
+Bu sonuca **yinelenmiş logaritma yasası** (law of the iterated logarithm) denir. Khinchin bunu 1924'te hilesiz işaretler için, Hartman ve Wintner 1941'de sonlu varyanslı bütün bağımsız ve aynı dağılımlı diziler için ispatladı. Biz bunu ispatsız veriyoruz. İspat, @sec:slaw-maximal kısmındaki maksimal eşitsizliği $S_n$'nin kuyrukları için keskin sınırlarla birleştirir ve P4 bunu Brown hareketi yoluyla verir. Güçlü yasanın diliyle bu yasa, $S_n / n$ değerinin en iyi zamanlar boyunca $\sqrt{2 \sigma^2 \log \log n / n}$ büyüklüğünde olduğunu ve daha büyük olmadığını söyler.
 
 $\log \log n$ çarpanı o kadar yavaş büyür ki bir simülasyon onu göremez: $n = 10^7$ için $\log \log n = 2.78$ olur. @ex:slaw-lil-ratios örneğindeki oranlar teoremle uyumludur ama onu doğrulayamaz. Teorem bütün ölçeklerle birden ilgilidir ve bir bilgisayar yalnızca birkaçını görür.
 

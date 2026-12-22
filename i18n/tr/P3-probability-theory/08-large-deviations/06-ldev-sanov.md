@@ -95,7 +95,7 @@ $$ \frac1n \log \mathbb{P}(L_n \in \Gamma) \ge \frac1n \log \mathbb{P}(L_n = \nu
 bulunur. $\nu \in \Gamma^\circ$ üzerinden supremum alın. Büyük sapmalar ilkesi için, $H(\cdot \mid \mu)$ sürekli olduğundan özel olarak alttan yarı sürekli olduğuna dikkat edin ve iki sınırı kapalı bir $F$ kümesi için $\Gamma = F$'ye, açık bir $G$ kümesi için $\Gamma = G$'ye uygulayın. O zaman birinci durumda $\bar\Gamma = F$, ikinci durumda $\Gamma^\circ = G$ olur.
 :::
 
-Sanov teoremi $\mathbb{R}$ üzerindeki dağılımlar için, topoloji olarak dağılımların zayıf yakınsamasıyla ispatladı [@sanov1957]. Sonlu durum ana fikri zaten içerir: bir profil kümesinin olasılığını en olası profili belirler ve üstel ölçekte profillerin sayısı önemli değildir.
+Sanov, teoremi $\mathbb{R}$ üzerindeki dağılımlar için, topoloji olarak dağılımların zayıf yakınsamasıyla ispatladı [@sanov1957]. Sonlu durum ana fikri zaten içerir: bir profil kümesinin olasılığını en olası profili belirler ve üstel ölçekte profillerin sayısı önemli değildir.
 
 ## Cramér oranı, en küçük göreli entropi olarak
 

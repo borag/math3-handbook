@@ -24,14 +24,14 @@ $d_n s_n$ çarpımı $0.26$ civarında yerleşir, bu yüzden $d_n$, $1/\sqrt{\lo
 :::
 
 ::: example ex:lind-weighted-signs (Ağırlıklı işaretler)
-Adil işaretlerle $S_n = \sum_{k \le n} a_k \varepsilon_k$ ve $s_n^2 = \sum_{k \le n} a_k^2 > 0$ olsun. Her $a_k \varepsilon_k / s_n$ teriminin büyüklüğü sabit $\lvert a_k \rvert / s_n$ değeridir, bu yüzden
+Hilesiz işaretlerle $S_n = \sum_{k \le n} a_k \varepsilon_k$ ve $s_n^2 = \sum_{k \le n} a_k^2 > 0$ olsun. Her $a_k \varepsilon_k / s_n$ teriminin büyüklüğü sabit $\lvert a_k \rvert / s_n$ değeridir, bu yüzden
 $$ L_n(\varepsilon) = \frac{1}{s_n^2} \sum_{k \le n, \ \lvert a_k \rvert > \varepsilon s_n} a_k^2 . $$
 $\max_{k \le n} \lvert a_k \rvert / s_n \to 0$ ise büyük $n$ için $L_n(\varepsilon) = 0$ olur ve $S_n / s_n \Rightarrow Z$ elde edilir. Bu, her $b \ge -\frac12$ için $a_k = k^b$ durumunu kapsar: bu durumda $s_n^2 \to \infty$ olur ve $\max_k a_k^2$ değeri $b \le 0$ için $1$, $b > 0$ için $n^{2b}$ olur. Bu değer $s_n^2$ yanında küçüktür. Oran $0$'a yakınsamıyorsa Feller koşulu sağlanmaz ve teorem bir şey söylemez. $a_k = 2^k$ için @exr:lind-binary-signs alıştırması, $S_n / s_n$ değişkeninin $[-\sqrt{3}, \sqrt{3}]$ üzerindeki düzgün dağılıma yakınsadığını gösterir.
 :::
 
 ## Tek bir ağır terim
 
-Ağır dizide $n$. satır, $1/(2\sqrt{n})$ ile çarpılmış $n$ adil işaret ve $\sqrt{3}/2$ ile çarpılmış bir adil işaret $\eta$ daha içerir. Toplamın ilk parçası olan $T_n = \sum_{k \le n} \varepsilon_k / (2\sqrt{n})$, @thm:chf-clt gereğince $N(0, \frac14)$ dağılımına yakınsar. Bu parça $\eta$'dan bağımsızdır. Böylece $S_n = T_n + (\sqrt{3}/2) \eta$ şu karışıma yakınsar:
+Ağır dizide $n$. satır, $1/(2\sqrt{n})$ ile çarpılmış $n$ hilesiz işaret ve $\sqrt{3}/2$ ile çarpılmış bir hilesiz işaret $\eta$ daha içerir. Toplamın ilk parçası olan $T_n = \sum_{k \le n} \varepsilon_k / (2\sqrt{n})$, @thm:chf-clt gereğince $N(0, \frac14)$ dağılımına yakınsar. Bu parça $\eta$'dan bağımsızdır. Böylece $S_n = T_n + (\sqrt{3}/2) \eta$ şu karışıma yakınsar:
 $$ \frac12 N\Big(-\frac{\sqrt3}{2}, \frac14\Big) + \frac12 N\Big(\frac{\sqrt3}{2}, \frac14\Big) , $$
 bu karışımın beklenen değeri $0$, varyansı $\frac14 + \frac34 = 1$ olur, ama normal değildir. Go programı, $0.01$ adımlı bir ızgarada kesin uzaklıkları hesaplar:
 
@@ -43,7 +43,7 @@ bu karışımın beklenen değeri $0$, varyansı $\frac14 + \frac34 = 1$ olur, a
 Daha ince bir ızgarada karışım ile $\Phi$ arasındaki uzaklık $0.0782$ olur. Dağılım fonksiyonları farkı iyi saklar, ama yoğunluklar saklamaz: karışımın $0$'daki yoğunluğu $0.1780$, normal dağılımın yoğunluğu ise $0.3989$'dur. @fig:lind-failure içindeki resim ikisini de gösterir.
 
 ::: figure fig:lind-failure {fig=p3-lind-failure width=1.0 panels=2}
-Tek ağır terimli dizi. (a) $S_{1000}$ değişkeninin dağılım fonksiyonu (ince çizgi), karışım limiti (kalın çizgi) ve $\Phi$ (kesikli çizgi). İlk ikisi neredeyse çakışır. (b) $\pm\sqrt{3}/2$ yakınında iki tepesi olan karışımın yoğunluğu, standart normal yoğunluk (kesikli çizgi) ve $S_{1000}$ değişkeninin $10^5$ simüle edilmiş değerinin histogramı.
+Tek ağır terimli dizi. (a) $S_{1000}$ değişkeninin dağılım fonksiyonu (ince çizgi), karışım limiti (kalın çizgi) ve $\Phi$ (kesikli çizgi). İlk ikisi neredeyse çakışır. (b) Karışımın, $\pm\sqrt{3}/2$ yakınında iki tepesi olan yoğunluğu, standart normal yoğunluk (kesikli çizgi) ve $S_{1000}$ değişkeninin $10^5$ simüle edilmiş değerinin histogramı.
 :::
 
 Bu dizi için her $\varepsilon < \sqrt{3}/2$ değerinde $L_n(\varepsilon) \ge \frac34$ olur, çünkü ağır terim her zaman $\varepsilon$'u aşar. Feller koşulu da sağlanmaz. Şimdi $\eta \sqrt{3}/2$ yerine bağımsız bir $N(0, \frac34)$ değişkeni $W$ koyun. Lindeberg toplamı yine küçük $\varepsilon$ için $L_n(\varepsilon) \ge \frac34 \mathbb{P}(\lvert W \rvert > \varepsilon)$ eşitsizliğini sağlar ve bu değer $0$'a yakınsamaz. Ama $S_n = T_n + W$, $N(0, \frac14) * N(0, \frac34) = N(0, 1)$ dağılımına yakınsar. Demek ki merkezî limit teoremi Lindeberg koşulu olmadan da geçerli olabilir ve @thm:lind-lindeberg-feller teoreminin 2. maddesi Feller koşuluna ihtiyaç duyar.

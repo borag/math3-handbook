@@ -13,7 +13,7 @@ Bir martingal, her sabit zamanda ortalamasını korur. Hiçbir şey sınırsız 
 ::: theorem thm:mart-optional-stopping (İsteğe bağlı durdurma teoremi)
 $(X_n)$ bir alt martingal ve $\tau$ bir durma zamanı olsun.
 
-1. Sınırlı zamanlar: bir $N$ sabiti için $\tau \le \sigma \le N$ olan bir $\sigma$ durma zamanı varsa $\mathbb{E}[X_\sigma \mid \mathcal{F}_\tau] \ge X_\tau$ olur, dolayısıyla $\mathbb{E}[X_\sigma] \ge \mathbb{E}[X_\tau] \ge \mathbb{E}[X_0]$ olur.
+1. Sınırlı zamanlar: $\sigma$, bir $N$ sabiti için $\tau \le \sigma \le N$ koşulunu sağlayan bir durma zamanıysa $\mathbb{E}[X_\sigma \mid \mathcal{F}_\tau] \ge X_\tau$ olur, dolayısıyla $\mathbb{E}[X_\sigma] \ge \mathbb{E}[X_\tau] \ge \mathbb{E}[X_0]$ olur.
 2. Sınırsız zamanlar: şu durumların her birinde $X_\tau$ integrallenebilirdir ve $\mathbb{E}[X_\tau] \ge \mathbb{E}[X_0]$ olur.
    - (a) $\mathbb{E}[\tau] < \infty$ ve her $n \ge 1$ için, bir $c$ sabitiyle, $\lvert X_n - X_{n-1} \rvert \le c$.
    - (b) $\tau < \infty$ hemen hemen kesin olarak ve her $n$ için, bir $K$ sabitiyle, $\lvert X_{\tau \wedge n} \rvert \le K$.
@@ -37,7 +37,7 @@ $1$'e ilk uğradığı anda durdurulan yürüyüşte (a) sağlanmaz, çünkü $\
 
 ## Kumarbazın iflası
 
-Bir yürüyüş $i \in \{0, \ldots, N\}$ noktasından başlar. Adımları $\xi_k$ bağımsızdır, olasılığı $p$ ile $+1$, olasılığı $q = 1 - p$ ile $-1$'dir. $\tau$, $S_n = i + \xi_1 + \cdots + \xi_n$ yürüyüşünün $0$ ya da $N$ olduğu ilk zaman olsun. $r_i = \mathbb{P}(S_\tau = 0)$ ve $k_i = \mathbb{E}[\tau]$ olsun. P1, @prop:gamblers-ruin ikisini de birinci adım analiziyle bulmuştu. Dört martingal bunları özyineleme kullanmadan verir.
+Bir yürüyüş $i \in \{0, \ldots, N\}$ noktasından başlar. Adımları $\xi_k$ bağımsızdır, olasılığı $p$ ile $+1$, olasılığı $q = 1 - p$ ile $-1$'dir. $\tau$, $S_n = i + \xi_1 + \cdots + \xi_n$ yürüyüşünün $0$ ya da $N$ olduğu ilk zaman olsun. $r_i = \mathbb{P}(S_\tau = 0)$ ve $k_i = \mathbb{E}[\tau]$ olsun. P1, @prop:gamblers-ruin ikisini de birinci adım analiziyle bulmuştu. Dört martingal bunları indirgeme bağıntısı kullanmadan verir.
 
 ::: proposition prop:mart-gambler-ruin (Martingallerle iflas)
 $0 < p < 1$ olan kumarbazın iflasında $\mathbb{E}[\tau] < \infty$ olur ve $\rho = q/p$ için:
@@ -73,7 +73,7 @@ $p = 0.5$, $0.49$ ve $0.45$ için $N = 20$ olan kumarbazın iflası. (a) Başlan
 Maymunlar, her biri $m$ harflik bir alfabe üzerinde düzgün dağılmış bağımsız harfler yazıyor. $\tau$, son $L$ harfin verilen bir $w = w_1 \cdots w_L$ kelimesini oluşturduğu ilk zaman olsun. Bir kumarbazlar kumarhanesi $\mathbb{E}[\tau]$ değerini bulur. Bir $j \in \{1, \ldots, L\}$ sayısı için $w$'nin ilk $j$ harfi son $j$ harfiyse, yani $w_1 \cdots w_j = w_{L-j+1} \cdots w_L$ ise $j$'ye $w$'nin bir örtüşmesi denir. $L$ uzunluğu her zaman bir örtüşmedir.
 
 ::: proposition prop:mart-abracadabra (Bir kelimenin bekleme süresi)
-$\mathbb{E}[\tau] = \sum_j m^j$ olur. Toplam, $w$'nin örtüşmelerı $j$ üzerinden alınır.
+$\mathbb{E}[\tau] = \sum_j m^j$ olur. Toplam, $w$'nin örtüşmeleri $j$ üzerinden alınır.
 :::
 
 ::: proof

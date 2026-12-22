@@ -23,7 +23,7 @@ Küçük $n$ için $s_n$ kestirimi bazen $1$'den çok daha küçüktür ve $T_n$
 :::
 
 ::: figure fig:wconv-slutsky {fig=p3-wconv-slutsky width=1.0 panels=3}
-$n$ standart normal değerin @eq:wconv-t t istatistiğinin $20000$ değerinin histogramları (tohum $3$), standart normal yoğunluğa (kesikli) karşı. (a) $n = 5$. (b) $n = 30$. (c) $n = 200$. Panel başlıkları $\lvert T_n \rvert > 1.96$ olanların oranını verir.
+$n$ standart normal değerin @eq:wconv-t t istatistiğinin $20\,000$ değerinin histogramları (tohum $3$), standart normal yoğunluğa (kesikli) karşı. (a) $n = 5$. (b) $n = 30$. (c) $n = 200$. Panel başlıkları $\lvert T_n \rvert > 1.96$ olanların oranını verir.
 :::
 
 ## Slutsky lemması
@@ -41,7 +41,7 @@ Son terim $0$'a yakınsar. $x \mapsto f(x, c)$ fonksiyonu $\mathbb{R}$ üzerinde
 @eq:wconv-slutsky içindeki üç limit, @ex:wconv-quotient örneğindeki gibi @thm:wconv-mapping teoreminden çıkar. Oran için: $c \ne 0$ iken $\{y = 0\}$ doğrusunun $(X, c)$'nin dağılımına göre kütlesi $0$'dır.
 :::
 
-Lemma sabit bir limit ister. Rastgele bir $Y$ için $Y_n \Rightarrow Y$ ise, @pit:wconv-marginals içinde görüldüğü gibi ikilinin yakınsaması gerekmez.
+Lemma sabit bir limit ister. Rastgele bir $Y$ için $Y_n \Rightarrow Y$ ise, @pit:wconv-marginals içinde görüldüğü gibi ikili yakınsamayabilir.
 
 ::: example ex:wconv-t-general (Varyansı olan her dağılım için t istatistiği)
 $X_1, X_2, \ldots$, ortalaması $\mu$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bağımsız ve aynı dağılımlı değişkenler olsun; dağılım üzerinde başka hiçbir koşul yoktur. O zaman @thm:clt gereğince $\sqrt{n}(\bar X_n - \mu)/\sigma \Rightarrow Z$ olur. Örneklem varyansı şudur:
@@ -112,7 +112,7 @@ Parametresi $p$ olan standartlaştırılmış binom sayısının normal dağıl�
 | $K_n$, $p = 0.3$ | $0.14961$ | $0.04912$ | $0.01559$ | $0.00493$ |
 | $L_n$, $p = 0.3$ | $0.10700$ | $0.03512$ | $0.01115$ | $0.00353$ |
 
-İkisi de $1/\sqrt{n}$ gibi azalır. $p = 0.5$ için $\sqrt{n} \, K_n \to 0.3989 = 1/\sqrt{2\pi}$: en büyük hata, yüksekliği yaklaşık $0.7979/\sqrt{n}$ olan merkezdeki sıçramanın yarısıdır. @prop:berry-esseen önermesindeki Berry-Esseen sınırı $p = 0.5$ için $0.4748/\sqrt{n}$'dir, çünkü bu durumda $\rho = \sigma^3$'tür; $p = 0.3$ için ise $0.601/\sqrt{n}$'dir. Gerçek değerler olan $0.3989/\sqrt{n}$ ve $0.4933/\sqrt{n}$ bunların çok altında değildir. Lévy uzaklığı yaklaşık $0.71$ çarpanı kadar küçüktür, çünkü şeridi $x$ yönünde de kaymaya izin verir ve $G$'nin dik bir sıçraması dar bir şeride sığar.
+İkisi de $1/\sqrt{n}$ gibi azalır. $p = 0.5$ için $\sqrt{n} \, K_n \to 0.3989 = 1/\sqrt{2\pi}$: en büyük hata, yüksekliği yaklaşık $0.7979/\sqrt{n}$ olan merkezdeki sıçramanın yarısıdır. @prop:berry-esseen önermesindeki Berry-Esseen sınırı $p = 0.5$ için $0.4748/\sqrt{n}$'dir, çünkü bu durumda $\rho = \sigma^3$'tür; $p = 0.3$ için ise $0.601/\sqrt{n}$'dir. Gerçek değerler olan $0.3989/\sqrt{n}$ ve $0.4933/\sqrt{n}$ bunların çok altında değildir. Lévy uzaklığı daha küçüktür, Kolmogorov uzaklığının yaklaşık $0.71$ katıdır, çünkü şeridi $x$ yönünde de kaymaya izin verir ve $G$'nin dik bir sıçraması dar bir şeride sığar.
 
 İki normal dağılım $N(0, 1)$ ve $N(a, 1)$ için Lévy uzaklığı $a = 0.5$ için $0.1420$, $a = 1$ için $0.2808$'dir. Kolmogorov uzaklıkları $0.1974$ ve $0.3829$'dur.
 :::

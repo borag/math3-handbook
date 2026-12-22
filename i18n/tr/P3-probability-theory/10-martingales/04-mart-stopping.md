@@ -20,7 +20,7 @@ yani $\tau_B$ bir durma zamanıdır. Sabit bir sayı da öyledir. Bir yürüyü�
 
 ## Bir durma zamanındaki geçmiş
 
-$\{\tau = n\}$ üzerinde $n$ anında bilinen bir $A$ olayı, $\tau$ anında bilinir.
+Bir $A$ olayı, $\{\tau = n\}$ üzerinde $n$ anında biliniyorsa, $\tau$ anında bilinir.
 
 ::: definition def:mart-past-at-stopping (Bir durma zamanının σ-cebiri)
 Bir $\tau$ durma zamanı için, $\tau$ anındaki **geçmişin σ-cebiri** (σ-algebra of the past) şudur:
@@ -40,7 +40,7 @@ $\tau$ ve $\sigma$ durma zamanları olsun ve $(X_n)$ uyarlanmış olsun.
 ::: proof
 1. $\{\tau \wedge \sigma \le n\} = \{\tau \le n\} \cup \{\sigma \le n\}$ ve $\{\tau \vee \sigma \le n\} = \{\tau \le n\} \cap \{\sigma \le n\}$ kümeleri $\mathcal{F}_n$ içindedir.
 
-2. $\{\tau = n\} \in \mathcal{F}_n$ olduğundan $\Omega \in \mathcal{F}_\tau$ olur. $A \in \mathcal{F}_\tau$ ise $A^c \cap \{\tau = n\} = \{\tau = n\} \setminus (A \cap \{\tau = n\}) \in \mathcal{F}_n$ olur. Sayılabilir birleşimler, $\{\tau = n\}$ ile kesişimden geçer. Her $m$ için $\{\tau = m\} \cap \{\tau = n\}$ kümesi $\emptyset$ ya da $\{\tau = n\}$ olur, yani $\{\tau = m\} \in \mathcal{F}_\tau$ olur. $\tau = m$ ise $A \cap \{\tau = n\}$ kümesi $n = m$ için $A$, diğer durumlarda $\emptyset$ olur.
+2. $\{\tau = n\} \in \mathcal{F}_n$ olduğundan $\Omega \in \mathcal{F}_\tau$ olur. $A \in \mathcal{F}_\tau$ ise $A^c \cap \{\tau = n\} = \{\tau = n\} \setminus (A \cap \{\tau = n\}) \in \mathcal{F}_n$ olur. $\{\tau = n\}$ ile kesişim, sayılabilir birleşimlere dağılır. Her $m$ için $\{\tau = m\} \cap \{\tau = n\}$ kümesi $\emptyset$ ya da $\{\tau = n\}$ olur, yani $\{\tau = m\} \in \mathcal{F}_\tau$ olur. $\tau = m$ ise $A \cap \{\tau = n\}$ kümesi $n = m$ için $A$, diğer durumlarda $\emptyset$ olur.
 
 3. $A \in \mathcal{F}_\tau$ olsun. $\tau \le \sigma$ olduğundan şu eşitlik geçerlidir:
 $$ A \cap \{\sigma = n\} = \bigcup_{k \le n} \big(A \cap \{\tau = k\}\big) \cap \{\sigma = n\} , $$

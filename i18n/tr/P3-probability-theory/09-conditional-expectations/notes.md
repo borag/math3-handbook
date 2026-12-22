@@ -16,7 +16,7 @@ Joseph Doob, bir σ-cebire göre koşullu beklenen değeri 1953 tarihli kitabın
 
 ## Buradan nereye
 
-Bölüm 10, bir martingali $\mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = M_n$ koşulunu sağlayan bir $(M_n)$ dizisi olarak tanımlar ve açılış örneğindeki ikili ortalamalar onun ilk örneğidir. Bölüm 11'deki yakınsaklık teoremi, açılıştaki tabloda yer alan hatanın yalnızca bu örnek için değil, her $X \in L^2$ için $0$'a yakınsadığını gösterir. Bölüm 12, @def:cexp-kernel içindeki çekirdekleri geçiş dağılımları olarak, @sec:cexp-conditional-independence içindeki koşullu bağımsızlığı da bütün gelecek için Markov özelliği olarak kullanır. Bayesçi istatistik, @prop:cexp-random-bias içindeki 4. maddede olduğu gibi, verilere göre bir parametrenin düzenli koşullu dağılımlarının incelenmesidir. Kalman filtresi, doğrusallaştırma ve parçacık yöntemleriyle doğrusal olmayan modellere genişler.
+Bölüm 10, bir martingali $\mathbb{E}[M_{n+1} \mid \mathcal{F}_n] = M_n$ koşulunu sağlayan bir $(M_n)$ dizisi olarak tanımlar ve açılış örneğindeki dyadik ortalamalar onun ilk örneğidir. Bölüm 11'deki yakınsaklık teoremi, açılıştaki tabloda yer alan hatanın yalnızca bu örnek için değil, her $X \in L^2$ için $0$'a yakınsadığını gösterir. Bölüm 12, @def:cexp-kernel içindeki çekirdekleri geçiş dağılımları olarak, @sec:cexp-conditional-independence içindeki koşullu bağımsızlığı da bütün gelecek için Markov özelliği olarak kullanır. Bayesçi istatistik, @prop:cexp-random-bias içindeki 4. maddede olduğu gibi, verilere göre bir parametrenin düzenli koşullu dağılımlarının incelenmesidir. Kalman filtresi, doğrusallaştırma ve parçacık yöntemleriyle doğrusal olmayan modellere genişler.
 
 ## Başka kitaplar
 

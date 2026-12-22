@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Sıkı aileler
 
 ::: definition def:wconv-tight (Sıkı aile)
-Bir $S$ metrik uzayı üzerindeki dağılımların bir $\Pi$ ailesi için, her $\varepsilon > 0$ için her $\mu \in \Pi$ için $\mu(K) > 1 - \varepsilon$ olan bir $K \subseteq S$ kompakt kümesi varsa bu aileye **sıkı** (tight) denir.
+$\Pi$, bir $S$ metrik uzayı üzerindeki dağılımların bir ailesi olsun. Her $\varepsilon > 0$ için, bütün $\mu \in \Pi$ dağılımları için birden $\mu(K) > 1 - \varepsilon$ koşulunu sağlayan bir $K \subseteq S$ kompakt kümesi varsa bu aileye **sıkı** (tight) denir.
 :::
 
 $\mathbb{R}$ üzerinde kompakt kümeler $[-a, a]$ aralıklarının içinde kalır, dolayısıyla bir aile ancak ve ancak $a \to \infty$ iken $\sup_{\mu \in \Pi} \mu(\mathbb{R} \setminus [-a, a]) \to 0$ ise sıkıdır.
@@ -72,7 +72,7 @@ Bu, $S$ üzerinde bir dağılımdır. $F \subseteq S$ kapalı olsun. O zaman $F 
 $$ \limsup_k \mu_{n_k}(F) \le \frac1m + \limsup_k \mu_{n_k}(F \cap K_m) \le \frac1m + \hat\mu\big(\iota(F \cap K_m)\big) \le \frac1m + \mu(F) . $$
 $m \to \infty$ alın. Portmanteau teoremi gereğince $\mu_{n_k} \Rightarrow \mu$ olur.
 
-İkinci madde. $S$ için tam bir metrik seçin; zayıf yakınsaklık ve kompaktlık yalnızca topolojiye bağlıdır, dolayısıyla bu metriği kullanabiliriz. $x_1, x_2, \ldots$, $S$ içinde yoğun olsun ve $m, k \ge 1$ için $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$ açık kümesini alın. Sabit $m$ için $k \to \infty$ iken $G_{m,k}$ artarak $S$'ye yaklaşır. İddiamız şu: her $m$ ve $\delta > 0$ için, her $\mu \in \Pi$ için $\mu(G_{m,k}) > 1 - \delta$ olan bir $k$ vardır. Öyle değilse, her $k$ için $\mu_k(G_{m,k}) \le 1 - \delta$ olan $\mu_k \in \Pi$ vardır. Bir $\mu_{k_j}$ alt dizisi bir $\mu$ dağılımına zayıf yakınsar. Sabit $k$ ve $k_j \ge k$ için $G_{m,k} \subseteq G_{m,k_j}$'dir, dolayısıyla portmanteau teoreminin açık küme biçimi gereğince
+İkinci madde. $S$ için tam bir metrik seçin; zayıf yakınsaklık ve kompaktlık yalnızca topolojiye bağlıdır, dolayısıyla bu metriği kullanabiliriz. $x_1, x_2, \ldots$, $S$ içinde yoğun olsun ve $m, k \ge 1$ için $G_{m,k} = \bigcup_{i \le k} B(x_i, 1/m)$ açık kümesini alın. Sabit $m$ için $k \to \infty$ iken $G_{m,k}$ artarak $S$'ye yaklaşır. İddiamız şu: her $m$ ve $\delta > 0$ için öyle bir $k$ vardır ki her $\mu \in \Pi$ için $\mu(G_{m,k}) > 1 - \delta$ olur. Öyle değilse, her $k$ için $\mu_k(G_{m,k}) \le 1 - \delta$ olan $\mu_k \in \Pi$ vardır. Bir $\mu_{k_j}$ alt dizisi bir $\mu$ dağılımına zayıf yakınsar. Sabit $k$ ve $k_j \ge k$ için $G_{m,k} \subseteq G_{m,k_j}$'dir, dolayısıyla portmanteau teoreminin açık küme biçimi gereğince
 $$ \mu(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k}) \le \liminf_j \mu_{k_j}(G_{m,k_j}) \le 1 - \delta . $$
 Bu, $k \to \infty$ iken $\mu(G_{m,k}) \to 1$ olmasıyla çelişir.
 

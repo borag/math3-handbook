@@ -23,7 +23,7 @@ $p = 0.3$ alın. Go programı, kesin ortalamaları bulmak için $X_n$'nin $n + 1
 Birinci satırın limiti $\mathbb{E}[\cos Z] = e^{-1/2}$, ikinci satırın limiti $\Phi(1)$'dir. İkinci satır limitine düzenli biçimde yaklaşmaz. $(-\infty, 1]$ aralığının gösterge fonksiyonu sürekli değildir ve $\mathbb{P}(X_n \le 1)$ değeri, kafes noktalarının $1$'in yakınında nereye düştüğüne bağlıdır. $n = 20$ için kütlesi $0.1144$ olan bir atom, $1$'in biraz solunda, $0.976$ noktasındadır ve tamamen sayılır.
 :::
 
-Birinci satır düzgün bir biçimde yakınsar, çünkü $\cos$ süreklidir ve birbirine yakın atomlar arasında az değişir. Kümelerin olasılıkları çok daha kötü davranabilir.
+Birinci satır düzenli bir biçimde yakınsar, çünkü $\cos$ süreklidir ve birbirine yakın atomlar arasında az değişir. Kümelerin olasılıkları çok daha kötü davranabilir.
 
 ::: proposition prop:wconv-lattice (Küme küme yakınsama bozulur)
 $A$, $n \ge 1$ ve $0 \le k \le n$ için bütün $(k - np)/\sqrt{np(1-p)}$ değerlerinin kümesi olsun. O zaman her $n$ için $\mathbb{P}(X_n \in A) = 1$, ama $\mathbb{P}(Z \in A) = 0$'dır.
@@ -54,7 +54,7 @@ Limit tektir. $\mu_n \Rightarrow \mu$ ve $\mu_n \Rightarrow \nu$ ise her $f \in 
 P1, $X_n \xrightarrow{d} X$ yakınsamasını dağılım fonksiyonlarıyla tanımladı (@def:convergence-in-distribution): $F$'nin sürekli olduğu her $x$ noktasında $F_n(x) \to F(x)$. İki tanım örtüşür.
 
 ::: proposition prop:wconv-cdf (Doğru üzerinde zayıf yakınsaklık)
-$\mu_n$ ve $\mu$, dağılım fonksiyonları $F_n$ ve $F$ olan $\mathbb{R}$ üzerindeki dağılımlar olsun. O zaman $\mu_n \Rightarrow \mu$ olur ancak ve ancak $F$'nin sürekli olduğu her $x$ noktasında $F_n(x) \to F(x)$ ise.
+$\mu_n$ ve $\mu$, $\mathbb{R}$ üzerinde, dağılım fonksiyonları $F_n$ ve $F$ olan dağılımlar olsun. O zaman $\mu_n \Rightarrow \mu$, ancak ve ancak $F$'nin sürekli olduğu her $x$ noktasında $F_n(x) \to F(x)$ ise geçerlidir.
 :::
 
 ::: proof
@@ -72,7 +72,7 @@ ve aynısı $\mu$ için de geçerlidir. $n \to \infty$ iken sağ taraf $\varepsi
 Böylece P1'in dağılımda yakınsaklık üzerine bütün sonuçları doğru üzerinde zayıf yakınsaklık için de geçerlidir, tersi de doğrudur. Merkezî limit teoremi (@thm:clt) zayıf yakınsaklık üzerine bir önermedir. P1'de @prop:clt-polya, $F$ sürekli olduğunda $F_n$'lerin yakınsamasının düzgün olduğunu gösterdi. Bu düzgün farkın büyüklüğü, yani Kolmogorov uzaklığı, @sec:wconv-slutsky kısmında yeniden karşımıza çıkar.
 
 ::: pitfall pit:wconv-densities (Zayıf yakınsaklık sıfır ölçülü kümeler hakkında hiçbir şey söylemez)
-@prop:wconv-lattice önermesinin gösterdiği gibi, zayıf yakınsaklık $\mu_n$ dağılımlarının $\mu$'nün hiç kütle vermediği kümelere kütle vermesine izin verir. $\mu$'nün bir yoğunluğu varken her $\mu_n$ ayrık olabilir: $\{1/n, 2/n, \ldots, 1\}$ üzerindeki düzgün dağılımlar, $[0, 1]$ üzerindeki düzgün dağılıma zayıf yakınsar. Tersi de olur: $[0, 1/n]$ üzerindeki düzgün dağılımlar $\delta_0$'a zayıf yakınsar. P1'in @pit:clt-no-density içinde belirttiği gibi, yoğunlukların da yakınsaması gerekmez.
+@prop:wconv-lattice önermesinin gösterdiği gibi, zayıf yakınsaklık $\mu_n$ dağılımlarının $\mu$'nün hiç kütle vermediği kümelere kütle vermesine izin verir. $\mu$'nün bir yoğunluğu varken her $\mu_n$ kesikli olabilir: $\{1/n, 2/n, \ldots, 1\}$ üzerindeki düzgün dağılımlar, $[0, 1]$ üzerindeki düzgün dağılıma zayıf yakınsar. Tersi de olur: $[0, 1/n]$ üzerindeki düzgün dağılımlar $\delta_0$'a zayıf yakınsar. P1'in @pit:clt-no-density içinde belirttiği gibi, yoğunluklar yakınsamayabilir.
 :::
 
 ::: check chk:wconv-histograms

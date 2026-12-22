@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-P1, @thm:wald-identity, terim sayısı rastgele olan ve terimlerden bağımsız bir toplamın beklenen değerini bulmuştu. Bir oyunda tur sayısı sonuçlara bağlıdır. İsteğe bağlı durdurma, bu tür zamanlar için Wald özdeşliklerini verir.
+P1, @thm:wald-identity, terim sayısı rastgele ve terimlerden bağımsız olan bir toplamın beklenen değerini bulmuştu. Bir oyunda tur sayısı sonuçlara bağlıdır. İsteğe bağlı durdurma, bu tür zamanlar için Wald özdeşliklerini verir.
 
 Bu kısımda $\xi_1, \xi_2, \ldots$ bağımsız ve aynı dağılımlıdır, integrallenebilirdir, $S_n = \xi_1 + \cdots + \xi_n$ olur ve her $\xi_n$, $\mathcal{F}_n$-ölçülebilirdir ve $\mathcal{F}_{n-1}$'den bağımsızdır.
 
@@ -55,7 +55,7 @@ Adımlar $\pm 1$ ve $a$, $b$ tam sayı olduğunda birinci çarpım $0$ olur ve $
 Ortalama, $63$ alt sınırı artı aşma için bir terimdir. @fig:mart-exit-time iki durumu da gösterir.
 
 ::: figure fig:mart-exit-time {fig=p3-mart-exit-time width=1.0 panels=2}
-Ortalama çıkış zamanları, numpy tohumu $9$. (a) Adımları $\pm 1$ olan adil bir yürüyüş, $i$'den başlayıp $0$'a ya da $20$'ye ulaşana kadar: $i(20 - i)$ parabolü ve her çift başlangıçtan $2000$ yürüyüşün ortalamaları (noktalar). (b) Adımları $[-1, 1]$ üzerinde düzgün olan bir yürüyüş, $0$'dan $(-a, 10 - a)$ aralığından çıkana kadar: @prop:mart-exit-time sınırları arasındaki bant ve $a = 1, \ldots, 9$ için $2000$ yürüyüşün ortalamaları (noktalar).
+Ortalama çıkış zamanları, numpy tohumu $9$. (a) Adımları $\pm 1$ olan adil bir yürüyüş, $i$'den başlayıp $0$'a ya da $20$'ye ulaşana kadar: $i(20 - i)$ parabolü ve her çift başlangıçtan $2000$ yürüyüşün ortalamaları (noktalar). (b) Adımları $[-1, 1]$ üzerinde düzgün olan bir yürüyüş, $0$'dan başlayıp $(-a, 10 - a)$ aralığından çıkana kadar: @prop:mart-exit-time sınırları arasındaki bant ve $a = 1, \ldots, 9$ için $2000$ yürüyüşün ortalamaları (noktalar).
 :::
 
 ::: check chk:mart-wald

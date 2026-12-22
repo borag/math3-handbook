@@ -19,7 +19,7 @@ $m$'yi ve $\varepsilon > 0$'ı sabitleyin ve $M_m = \sup_{k > m} |S_k - S_m|$ ol
 $$ \mathbb{P}\Big( \max_{m < k \le n} |S_k - S_m| > \varepsilon \Big) \le \frac{1}{\varepsilon^2} \sum_{m < k \le n} \operatorname{Var}(X_k) \le \frac{1}{\varepsilon^2} \sum_{k > m} \operatorname{Var}(X_k) . $$
 Soldaki olaylar $n$ ile büyür ve birleşimleri $\{M_m > \varepsilon\}$'dir. Aşağıdan süreklilikle, $\mathbb{P}(M_m > \varepsilon) \le \varepsilon^{-2} \sum_{k > m} \operatorname{Var}(X_k)$ olur.
 
-$W_m = \sup_{j, k > m} |S_j - S_k|$ olsun. O zaman $W_m \le 2 M_m$ olur ve $W_m$, $m$ arttıkça azalarak bir $W$ limitine yakınsar. Her $m$ için şudur:
+$W_m = \sup_{j, k > m} |S_j - S_k|$ olsun. O zaman $W_m \le 2 M_m$ olur ve $W_m$, $m$ arttıkça azalarak bir $W$ limitine yakınsar. Her $m$ için şu geçerlidir:
 $$ \mathbb{P}(W > 2 \varepsilon) \le \mathbb{P}(W_m > 2 \varepsilon) \le \mathbb{P}(M_m > \varepsilon) \le \frac{1}{\varepsilon^2} \sum_{k > m} \operatorname{Var}(X_k) , $$
 ve varyanslar serisi yakınsadığı için sağ taraf $m \to \infty$ iken $0$'a yakınsar. Yani her $\varepsilon$ için $\mathbb{P}(W > 2\varepsilon) = 0$ olur. $\varepsilon = 1/j$ üzerinden alınan sayılabilir bir birleşimin gösterdiği gibi, hemen hemen kesin olarak $W = 0$ olur. $\{W = 0\}$ üzerinde $(S_n)$ dizisi gerçek sayıların bir Cauchy dizisidir, dolayısıyla yakınsar.
 
@@ -29,7 +29,7 @@ ve varyanslar serisi yakınsadığı için sağ taraf $m \to \infty$ iken $0$'a 
 Teorem, bölümün ilk sorusunu cevaplar: $\sum_k 1/k^2 < \infty$ olduğundan, işaretli harmonik seri hemen hemen kesin yakınsar. Toplamının varyansı, @ex:slaw-harmonic-law örneğinde olduğu gibi $\pi^2/6$'dır. Terimlerin ortalaması $0$ değilse, teorem $X_n - \mathbb{E}[X_n]$ için uygulanır. Böylece $\sum_n \mathbb{E}[X_n]$ yakınsıyorsa ve $\sum_n \operatorname{Var}(X_n) < \infty$ ise, $\sum_n X_n$ hemen hemen kesin yakınsar.
 
 ::: example ex:slaw-uniform-terms (Düzgün terimler)
-$X_n$, $[-1/n, 1/n]$ üzerinde düzgün olsun ve bunlar bağımsız olsun. O zaman $\mathbb{E}[X_n] = 0$ ve $\operatorname{Var}(X_n) = 1/(3n^2)$ olur, toplamları $\pi^2/18 = 0.548$'dir. Yani $\sum_n X_n$ hemen hemen kesin yakınsar ve toplamının standart sapması $0.740$'tır. $X_n$, $[-n^{-0.51}, n^{-0.51}]$ üzerinde düzgün olduğunda da aynısı geçerlidir. Bu durumda varyanslar $n^{-1.02}/3$'tür, ama terimler çok daha büyüktür.
+$X_n$, $[-1/n, 1/n]$ üzerinde düzgün olsun ve bunlar bağımsız olsun. O zaman $\mathbb{E}[X_n] = 0$ ve $\operatorname{Var}(X_n) = 1/(3n^2)$ olur, toplamları $\pi^2/18 = 0.548$'dir. Yani $\sum_n X_n$ hemen hemen kesin yakınsar ve toplamının standart sapması $0.740$'tır. $X_n$, $[-n^{-0.51}, n^{-0.51}]$ üzerinde düzgün olduğunda da, terimler çok daha büyük olduğu hâlde, aynısı geçerlidir. Bu durumda varyanslar $n^{-1.02}/3$'tür.
 :::
 
 ## İşaretli seriler
@@ -37,7 +37,7 @@ $X_n$, $[-1/n, 1/n]$ üzerinde düzgün olsun ve bunlar bağımsız olsun. O zam
 $\varepsilon_n a_n$ terimleri için varyans koşulu aynı zamanda gereklidir. İspat, @lem:slaw-lower-maximal içindeki alt sınırı kullanır.
 
 ::: proposition prop:slaw-rademacher (Rastgele işaretli seriler)
-$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız adil işaretler olsun ve $a_1, a_2, \ldots$ gerçek sayılar olsun. $\sum_n a_n^2 < \infty$ ise $\sum_n \varepsilon_n a_n$ hemen hemen kesin yakınsar. $\sum_n a_n^2 = \infty$ ise hemen hemen kesin ıraksar.
+$\varepsilon_1, \varepsilon_2, \ldots$ bağımsız hilesiz işaretler olsun ve $a_1, a_2, \ldots$ gerçek sayılar olsun. $\sum_n a_n^2 < \infty$ ise $\sum_n \varepsilon_n a_n$ hemen hemen kesin yakınsar. $\sum_n a_n^2 = \infty$ ise hemen hemen kesin ıraksar.
 :::
 
 ::: proof

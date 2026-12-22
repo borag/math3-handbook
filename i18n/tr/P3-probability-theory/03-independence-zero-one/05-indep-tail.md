@@ -9,7 +9,7 @@ reviewed_by: ""
 Önceki kısımda her sorunun cevabı $0$ ya da $1$ idi: sonsuz sayıda serinin ortaya çıkması olasılık $1$ ile ya da olasılık $0$ ile gerçekleşir ve $L_n / \log_2 n$ olasılık $1$ ile $1$'e yakınsar. Bu olaylardan hiçbiri ilk birkaç atış değişince değişmez. Bu kısım, böyle olayların olasılığının her zaman $0$ ya da $1$ olduğunu gösterir.
 
 ::: example ex:indep-change-start (İlk atışları değiştirin)
-Tohum $3$ ile adil atışlardan oluşan bir dizi alın. İlk $8$ atışının her birini değiştirerek, yani yazıyı tura, turayı yazı yaparak ondan ikinci bir dizi yapın. $8$ numaralı yerden sonra iki dizi aynıdır. İlk $n$ atıştaki tura sayıları en çok $8$ kadar farklıdır, bu yüzden tura sıklıkları en çok $8/n$ kadar farklıdır. Dolayısıyla birinci dizinin sıklığı, ancak ve ancak ikincinin sıklığı $\frac12$'ye yakınsıyorsa $\frac12$'ye yakınsar.
+Tohum $3$ ile hilesiz atışlardan oluşan bir dizi alın. İlk $8$ atışının her birini değiştirerek, yani yazıyı tura, turayı yazı yaparak ondan ikinci bir dizi yapın. $8$ numaralı yerden sonra iki dizi aynıdır. İlk $n$ atıştaki tura sayıları en çok $8$ kadar farklıdır, bu yüzden tura sıklıkları en çok $8/n$ kadar farklıdır. Dolayısıyla birinci dizinin sıklığı, ancak ve ancak ikincinin sıklığı $\frac12$'ye yakınsıyorsa $\frac12$'ye yakınsar.
 
 Dizinin uzak ucu hakkındaki her soru için aynısı geçerlidir. Sonsuz sayıda $10$ turalık seri var mı? Atışlara göre $X_n = \pm 1$ olmak üzere $\sum_n X_n / n$ yakınsıyor mu? En uzun seri $L_n$ için $L_n / \log_2 n \to 1$ oluyor mu? İki dizi için her cevap aynıdır. “İlk atış tura mı?” ya da “ilk $100$ atıştaki tura sayısı çift mi?” gibi bir sorunun cevabı farklı olabilir.
 :::
@@ -93,7 +93,7 @@ Bağımsız standart normal katsayılı $\sum_n X_n z^n$ serisinin yakınsaklık
 :::
 
 ::: proposition prop:indep-radius (Rastgele bir kuvvet serisinin yarıçapı)
-$X_1, X_2, \ldots$ ortak bir dağılıma sahip bağımsız değişkenler olsun ve hemen hemen kesin olarak $0$ olmasınlar. $R$, $\sum_n X_n z^n$ serisinin yakınsaklık yarıçapı olsun.
+$X_1, X_2, \ldots$ bağımsız ve aynı dağılımlı olsun ve $0$ olmaları hemen hemen kesin olmasın. $R$, $\sum_n X_n z^n$ serisinin yakınsaklık yarıçapı olsun.
 
 1. $\mathbb{E}[\log^+ |X_1|] < \infty$ ise hemen hemen kesin olarak $R = 1$.
 2. $\mathbb{E}[\log^+ |X_1|] = \infty$ ise hemen hemen kesin olarak $R = 0$.
@@ -104,7 +104,7 @@ Burada $\log^+ t = \max(\log t, 0)$.
 ::: proof
 Madde 1 için hemen hemen kesin olarak $\limsup_n |X_n|^{1/n} = 1$ olduğunu gösteririz. $\varepsilon > 0$ sabitleyin ve $Z = \log^+ |X_1| / \varepsilon$ alın. $t \le n$ için $\mathbb{P}(Z > n) \le \mathbb{P}(Z > t)$ olur, bu yüzden beklenen değer için kuyruk formülü (@prop:fub-tail-formula, Bölüm 2'de kullanıldı) şunu verir:
 $$ \sum_{n \ge 1} \mathbb{P}\big( |X_n| > e^{\varepsilon n} \big) = \sum_{n \ge 1} \mathbb{P}(Z > n) \le \int_0^\infty \mathbb{P}(Z > t) \, dt = \mathbb{E}[Z] < \infty . $$
-Birinci lemma gereğince hemen hemen kesin olarak yeterince büyük bütün $n$ için $|X_n| \le e^{\varepsilon n}$ olur, yani $\limsup_n |X_n|^{1/n} \le e^{\varepsilon}$. Her $k$ için $\varepsilon = 1/k$ alın: limsup en çok $1$'dir. Öbür sınır için, $X_1$ hemen hemen kesin olarak $0$ olmadığından $p = \mathbb{P}(|X_1| > \delta) > 0$ olacak şekilde bir $\delta > 0$ vardır. $\{|X_n| > \delta\}$ olayları bağımsızdır ve olasılıklarının toplamı $\infty$'dur. İkinci lemma gereğince sonsuz sayıda $n$ için $|X_n| > \delta$ olur ve bu $n$ değerleri için $|X_n|^{1/n} > \delta^{1/n} \to 1$. Yani limsup en az $1$'dir.
+Birinci lemma gereğince hemen hemen kesin olarak yeterince büyük bütün $n$ için $|X_n| \le e^{\varepsilon n}$ olur, yani $\limsup_n |X_n|^{1/n} \le e^{\varepsilon}$. Her $k$ için $\varepsilon = 1/k$ alın: limsup en çok $1$'dir. Öbür sınır için, $X_1$'in $0$ olması hemen hemen kesin olmadığından $p = \mathbb{P}(|X_1| > \delta) > 0$ olacak şekilde bir $\delta > 0$ vardır. $\{|X_n| > \delta\}$ olayları bağımsızdır ve olasılıklarının toplamı $\infty$'dur. İkinci lemma gereğince sonsuz sayıda $n$ için $|X_n| > \delta$ olur ve bu $n$ değerleri için $|X_n|^{1/n} > \delta^{1/n} \to 1$. Yani limsup en az $1$'dir.
 
 Madde 2 için $K > 0$ sabitleyin ve $Z = \log^+ |X_1| / K$ alın. O zaman $\mathbb{E}[Z] = \infty$. Şimdi $t \ge n$ için $\mathbb{P}(Z > n) \ge \mathbb{P}(Z > t)$ olur, bu yüzden $\sum_{n \ge 0} \mathbb{P}(Z > n) \ge \int_0^\infty \mathbb{P}(Z > t) \, dt = \infty$. İkinci lemma gereğince hemen hemen kesin olarak sonsuz sayıda $n$ için $|X_n| > e^{K n}$ olur. Yani her $K$ için $\limsup_n |X_n|^{1/n} \ge e^K$ ve $R = 0$.
 :::
@@ -112,7 +112,7 @@ Madde 2 için $K > 0$ sabitleyin ve $Z = \log^+ |X_1| / K$ alın. O zaman $\math
 Standart normal dağılım için $\mathbb{E}[\log^+ |X_1|] \le \mathbb{E}|X_1| < \infty$ olur, bu yüzden simülasyonun gösterdiği gibi $R = 1$. Cauchy dağılımı da beklenen değeri olmadığı hâlde $R = 1$ verir. $t \ge e$ için $\mathbb{P}(|X_1| > t) = 1 / \log t$ kuyruğuna sahip bir dağılım $R = 0$ verir (@exr:indep-radius-laws).
 
 ::: check chk:indep-tail
-1. Bunlardan hangileri bir $X_1, X_2, \ldots$ dizisinin kuyruk olayıdır: $\{X_n > 0 \text{ şu değerlerin hepsi için: } n\}$; $\{X_n > 0 \text{ yeterince büyük şu değerlerin hepsi için: } n\}$; $\{\sup_n X_n < 1\}$; $\{\sum_n X_n^2 < \infty\}$?
+1. Bunlardan hangileri bir $X_1, X_2, \ldots$ dizisinin kuyruk olayıdır: $\{X_n > 0 \text{ her } n \text{ için}\}$; $\{X_n > 0 \text{ yeterince büyük her } n \text{ için}\}$; $\{\sup_n X_n < 1\}$; $\{\sum_n X_n^2 < \infty\}$?
 2. Tek bir $X$ rastgele değişkeni için her $n$'de $X_n = X$ olsun. Kuyruk σ-cebiri nedir? Bu neden 0-1 yasasıyla çelişmez?
 3. $A_n$ bağımsız olaylar olsun. 0-1 yasasıyla ve lemmaları kullanmadan, $\mathbb{P}(A_n \text{ sonsuz kez})$ sayısının $0$ ya da $1$ olduğunu gösterin.
 :::

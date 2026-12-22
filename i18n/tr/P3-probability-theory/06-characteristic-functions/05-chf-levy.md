@@ -49,7 +49,7 @@ Sınır kabadır ama yalnızca $\varphi$ fonksiyonunun $[-u, u]$ üzerindeki de�
 Küçük $u$ için sınır, Cauchy kuyruğunun yaklaşık üç katıdır. Normal dağılımın kuyrukları sınırın gösterdiğinden çok daha hızlı düşer. Ancak sınır yine de $u \to 0$ iken $0$'a yakınsar ve bir sonraki ispat için gereken tek şey budur.
 
 ::: figure fig:chf-tail-bound {fig=p3-chf-tail-bound width=1.0 panels=2}
-(a) Standart Cauchy dağılımı için $1 - e^{-\lvert t \rvert}$ fonksiyonu. $[-1, 1]$ üzerindeki alan taralıdır. $u = 1$ ile bölününce alan $2/e = 0.7358$ olur. (b) $0 < u \le 2$ için Cauchy kuyruğu $\mathbb{P}(\lvert X \rvert > 2/u)$ (düz çizgi) ve sınırı (kesikli çizgi).
+(a) Standart Cauchy dağılımı için $1 - e^{-\lvert t \rvert}$ fonksiyonu. $[-1, 1]$ üzerindeki alan gölgelidir. $u = 1$ ile bölününce alan $2/e = 0.7358$ olur. (b) $0 < u \le 2$ için Cauchy kuyruğu $\mathbb{P}(\lvert X \rvert > 2/u)$ (düz çizgi) ve sınırı (kesikli çizgi).
 :::
 
 ## Süreklilik teoremi
@@ -81,7 +81,7 @@ $g$ için $0$ noktasındaki koşul atılamaz. Baştaki örnekte her noktada $\va
 
 Bu bölümdeki ispatlar, modülü en çok $1$ olan karmaşık sayıların çarpımlarını karşılaştırır. İşi tek bir eşitsizlik yapar.
 
-::: lemma lem:chf-power-gap (Birim dairedeki sayıların çarpımları)
+::: lemma lem:chf-power-gap (Birim diskteki sayıların çarpımları)
 $a_1, \ldots, a_n$ ve $b_1, \ldots, b_n$ modülü en çok $1$ olan karmaşık sayılar olsun. Bu durumda şu eşitsizlik geçerlidir:
 $$ \Big\lvert \prod_{k=1}^{n} a_k - \prod_{k=1}^{n} b_k \Big\rvert \le \sum_{k=1}^{n} \lvert a_k - b_k \rvert . $$
 Özel olarak $\lvert a \rvert, \lvert b \rvert \le 1$ iken $\lvert a^n - b^n \rvert \le n \lvert a - b \rvert$ olur.

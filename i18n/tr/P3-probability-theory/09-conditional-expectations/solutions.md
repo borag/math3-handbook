@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cexp-tower-partitions
-$C$, $\mathcal{Q}$ bölüntüsünün bir hücresi olsun; bu hücre, içinde yer alan $\mathcal{P}$ hücrelerinin $B_i$ birleşimidir. $C$ üzerinde
+$C$, $\mathcal{Q}$ bölüntüsünün bir hücresi olsun; $C$, $\mathcal{P}$'nin $C$ içinde yer alan $B_i$ hücrelerinin birleşimidir. $C$ üzerinde
 $$ \mathbb{E}\big[\mathbb{E}[X \mid \sigma(\mathcal{P})] \bigm| \sigma(\mathcal{Q})\big] = \frac{1}{\mathbb{P}(C)} \sum_{B_i \subseteq C} \frac{\mathbb{E}[X \mathbf{1}_{B_i}]}{\mathbb{P}(B_i)} \, \mathbb{P}(B_i) = \frac{\mathbb{E}[X \mathbf{1}_C]}{\mathbb{P}(C)} , $$
 olur ve bu, $C$ üzerinde $\mathbb{E}[X \mid \sigma(\mathcal{Q})]$ değeridir. Ortalamaların kütlelerle ağırlıklandırılmış ortalaması, ortalamanın kendisidir.
 :::
@@ -96,7 +96,7 @@ olur ve bu, $C$ üzerinde $\mathbb{E}[X \mid \sigma(\mathcal{Q})]$ değeridir. O
 
 ::: solution exr:cexp-ci-examples
 1. $\{X + Z = 1\}$ hücresinin olasılığı $\frac12$'dir. Bu hücrede $\mathbb{P}(X = 1 \mid X + Z) = \mathbb{P}(Z = 1 \mid X + Z) = \frac12$ olur, ama $\mathbb{P}(X = 1, Z = 1 \mid X + Z) = 0 \ne \frac14$.
-2. $U$ verildiğinde @eq:cexp-bias-model, iki koşullu dağılımın çarpımı olan $U^{x_1 + x_2}(1 - U)^{2 - x_1 - x_2}$ ifadesini verir. @prop:cexp-random-bias içindeki 2. madde bunların bağımsız olmadığını gösterir.
+2. $U$ verildiğinde @eq:cexp-bias-model, iki koşullu dağılımın çarpımı olan $U^{x_1 + x_2}(1 - U)^{2 - x_1 - x_2}$ ifadesini verir. @prop:cexp-random-bias içindeki 2. madde $X_1$ ve $X_2$'nin bağımsız olmadığını gösterir.
 3. 1\. madde, koşullu bağımsız olmayan bağımsız değişkenler verir; 2. madde ise tersini verir.
 :::
 
@@ -105,11 +105,11 @@ olur ve bu, $C$ üzerinde $\mathbb{E}[X \mid \sigma(\mathcal{Q})]$ değeridir. O
 $$ \mathbb{P}(N = k) = \int_0^\infty e^{-y} \frac{y^k}{k!} \, e^{-y} \, dy = \frac{1}{k!} \int_0^\infty y^k e^{-2y} \, dy = \frac{1}{2^{k + 1}} , $$
 yani $\{0, 1, 2, \ldots\}$ üzerinde geometrik bir dağılım.
 2. $\mathbb{E}[N \mid Y] = Y$, yani $\mathbb{E}[N] = 1$. @exr:cexp-total-variance gereğince $\operatorname{Var} N = \mathbb{E}[Y] + \operatorname{Var} Y = 2$.
-3. $\mathbb{P}(Y \in A, N = k) = \int_A e^{-2y} y^k/k! \, dy$. $2^{-k - 1}$'e bölün: $N = k$ verildiğinde $Y$'nin yoğunluğu $2^{k + 1} y^k e^{-2y}/k!$ olur; bu, şekil parametresi $k + 1$ ve oranı $2$ olan gama dağılımıdır.
+3. $\mathbb{P}(Y \in A, N = k) = \int_A e^{-2y} y^k/k! \, dy$. $2^{-k - 1}$'e bölün: $N = k$ verildiğinde $Y$'nin yoğunluğu $2^{k + 1} y^k e^{-2y}/k!$ olur; bu, şekil parametresi $k + 1$ ve hızı $2$ olan gama dağılımıdır.
 :::
 
 ::: solution exr:cexp-self-adjoint
-1. $Z - PZ$, $L^2(\mathcal{G})$ uzayına ortogonaldir ve bu uzay $PX$'i içerir. Yani $\mathbb{E}[Z \, PX] = \mathbb{E}[PZ \, PX]$. $X$ ile $Z$'nin rollerini değiştirin.
+1. $Z - PZ$, $L^2(\mathcal{G})$ uzayına ortogonaldir ve bu uzay $PX$'i içerir. Yani $\mathbb{E}[Z \, PX] = \mathbb{E}[PZ \, PX]$. $X$ ile $Z$'nin rollerini birbiriyle değiştirin.
 2. Doğrusallık, @thm:cexp-properties içindeki 1. maddedir. $PX$, $\mathcal{G}$-ölçülebilirdir, bu yüzden $P(PX) = PX$. Sınır, @prop:cexp-best-predictor ve $Z = 0$ ile çıkar.
 3. $RX$, $\mathcal{H}$-ölçülebilirdir, dolayısıyla $\mathcal{G}$-ölçülebilirdir ve $P R X = R X$. Kule kuralı $R P X = R X$ verir. $L^2$ içinde $L^2(\mathcal{H}) \subseteq L^2(\mathcal{G})$. Küçük alt uzaya izdüşüm, büyük alt uzaya izdüşümün ardından küçük alt uzaya izdüşümle aynıdır.
 :::

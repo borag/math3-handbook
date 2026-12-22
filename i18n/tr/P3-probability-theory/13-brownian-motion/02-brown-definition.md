@@ -21,7 +21,7 @@ $$ \sum_{i, j} a_i a_j \min(t_i, t_j) = \int_0^\infty \Big( \sum_i a_i \mathbf{1
 @fig:brown-covariance, $\min(s, t)$ fonksiyonunu çizer ve onu yürüyüşlerle karşılaştırır.
 
 ::: figure fig:brown-covariance {fig=p3-brown-covariance width=1.0 panels=2}
-$\min(s, t)$ kovaryansı, numpy tohumu $2$ ile. (a) $[0, 1]^2$ karesi $\min(s, t)$ değerine göre boyanmıştır, büyük değerler daha koyudur. $\frac14$, $\frac12$ ve $\frac34$ düzey eğrileri de çizilmiştir. Her düzey eğrisinin köşegen üzerinde bir köşesi vardır. (b) $s = \frac14, \frac12, \frac34$ için $t \mapsto \min(s, t)$ kesitleri. Noktalar, $t = k/8$ anlarında $20\,000$ yürüyüş üzerinden $W_{64}(s)$ ve $W_{64}(t)$ değerlerinin örneklem kovaryanslarıdır.
+$\min(s, t)$ kovaryansı, numpy tohumu $2$ ile. (a) $[0, 1]^2$ karesi $\min(s, t)$ değerine göre gölgelendirilmiştir, büyük değerler daha koyudur. $\frac14$, $\frac12$ ve $\frac34$ düzey eğrileri de çizilmiştir. Her düzey eğrisinin köşegen üzerinde bir köşesi vardır. (b) $s = \frac14, \frac12, \frac34$ için $t \mapsto \min(s, t)$ kesitleri. Noktalar, $t = k/8$ anlarında $20\,000$ yürüyüş üzerinden $W_{64}(s)$ ve $W_{64}(t)$ değerlerinin örneklem kovaryanslarıdır.
 :::
 
 ## Brown hareketi

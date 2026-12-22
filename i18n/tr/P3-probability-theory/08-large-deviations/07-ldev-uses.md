@@ -10,7 +10,7 @@ Büyük sapmalar pratik sorulara cevap verir. Seyrek bir olayın simülasyonu ka
 
 ## Önem örneklemesi
 
-@sec:ldev-tilting kısmının sonundaki tabloya yeniden bakın. Eğilmiş kestirimin göreli hatası, $10^4$ çalıştırmayla, $n = 100$ için de $n = 1000$ için de yüzde birkaç civarındaydı. Oysa $p$ değeri $10^8$ kat düştü. Sıradaki önerme bunu açıklar. Bir kaydın varyansını oran fonksiyonuyla sınırlar. @prop:ldev-tilted-mean önermesinin 3. maddesindeki gibi $W = e^{-\theta S_n + n\Lambda(\theta)}$ yazalım. Böylece $X_1, \ldots, X_n$ ile verilen her $A$ olayı için $\mathbb{E}_\theta[W \mathbf{1}_A] = \mathbb{P}(A)$ olur.
+@sec:ldev-tilting kısmının sonundaki tabloya yeniden bakın. Eğilmiş kestirimin göreli hatası, $10^4$ çalıştırmayla, $n = 100$ için de $n = 1000$ için de yüzde birkaç civarındaydı. Oysa $p$ değeri $10^8$'de birine düştü. Sıradaki önerme bunu açıklar. Bir kaydın varyansını oran fonksiyonuyla sınırlar. @prop:ldev-tilted-mean önermesinin 3. maddesindeki gibi $W = e^{-\theta S_n + n\Lambda(\theta)}$ yazalım. Böylece $X_1, \ldots, X_n$ ile verilen her $A$ olayı için $\mathbb{E}_\theta[W \mathbf{1}_A] = \mathbb{P}(A)$ olur.
 
 ::: proposition prop:ldev-importance (Eğilmiş kestirimin hatası)
 $\Lambda$, $\theta \ge 0$ yakınında sonlu olsun, $x = \Lambda'(\theta)$ olsun, $A = \{S_n \ge nx\}$ olsun ve $p = \mathbb{P}(A) > 0$ olsun. $\mathbb{P}_\theta$ altında $R = W \mathbf{1}_A$ kaydının ortalaması $p$'dir ve
@@ -36,7 +36,7 @@ Sade hata $\sqrt{(1 - p)/(Np)}$'dir. Gözlenen hatalar Go programının kestirim
 Hilesiz madenî para için $\mathbb{P}(S_n \ge 0.6n)$ olasılığının, $N = 10^4$ çalıştırmayla önem örneklemesi. (a) Logaritmik ölçekte göreli hata: sade Monte Carlo (kesikli, $\sqrt{(1-p)/(Np)}$ formülünden), @eq:ldev-importance sınırı (düz çizgi) ve eğilmiş çalıştırmaların kestirilen hataları (noktalar, numpy tohumu $3$). (b) Eğilmiş kestirimlerin kesin $p$'ye bölünmüş hâli (noktalar) ve $1 \pm 2b$ bandı (gölgeli). Burada $b$, göreli hata için sınırdır.
 :::
 
-$\Lambda'(\theta) = x$ olan eğim, üstel ölçekte en iyi eğimdir. Başka bir $\eta$ eğimiyle ikinci moment $\mathbb{E}[W_\eta \mathbf{1}_A]$ olur ve $W_\eta = e^{-\eta S_n + n\Lambda(\eta)}$'dir. @sec:ldev-cramer kısmındaki $nx \le S_n < n(x + \delta)$ penceresinde $W_\eta$ yaklaşık $e^{-n(\eta x - \Lambda(\eta))}$ olur. Bu yüzden ikinci moment en çok $e^{-n(I(x) + \eta x - \Lambda(\eta))}$ gibi azalır. $\theta$, $\eta x - \Lambda(\eta)$ ifadesinin tek maksimum noktası olduğundan bu üs $2I(x)$'ten küçüktür ve göreli varyans üstel olarak büyür. @exr:ldev-tilted-sim bunu simülasyonla kontrol eder. Aynı fikir @exr:sim-importance alıştırmasında da görülür. Orada bir normal dağılımın eğimi bir kaydırmadır.
+$\Lambda'(\theta) = x$ olan eğme, üstel ölçekte en iyi eğmedir. Başka bir $\eta$ eğmesiyle ikinci moment $\mathbb{E}[W_\eta \mathbf{1}_A]$ olur ve $W_\eta = e^{-\eta S_n + n\Lambda(\eta)}$'dir. @sec:ldev-cramer kısmındaki $nx \le S_n < n(x + \delta)$ penceresinde $W_\eta$ yaklaşık $e^{-n(\eta x - \Lambda(\eta))}$ olur. Bu yüzden ikinci moment en çok $e^{-n(I(x) + \eta x - \Lambda(\eta))}$ gibi azalır. $\theta$, $\eta x - \Lambda(\eta)$ ifadesinin tek maksimum noktası olduğundan bu üs $2I(x)$'ten küçüktür ve göreli varyans üstel olarak büyür. @exr:ldev-tilted-sim bunu simülasyonla kontrol eder. Aynı fikir @exr:sim-importance alıştırmasında da görülür. Orada bir normal dağılımın eğmesi bir kaydırmadır.
 
 ## Bir sigorta şirketinin iflası
 
@@ -66,7 +66,7 @@ $$ \psi_{k+1}(u) = \mathbb{P}(Z_1 > u) + \mathbb{E}\big[ \psi_k(u - Z_1) \mathbf
 $\{Z_1 > u\}$ üzerinde $1 \le e^{-R(u - Z_1)}$'dir. $\{Z_1 \le u\}$ üzerinde tümevarım hipotezi gereğince $\psi_k(u - Z_1) \le e^{-R(u - Z_1)}$'dir. Dolayısıyla $\psi_{k+1}(u) \le \mathbb{E}[e^{-R(u - Z_1)}] = e^{-Ru}$ elde edilir. Olaylar $k$ ile artar, bu yüzden $\mathbb{P}$'nin sürekliliği gereğince $\psi(u) = \lim_k \psi_k(u) \le e^{-Ru}$ olur.
 :::
 
-@eq:ldev-lundberg denklemi $\Lambda_Z(R) = 0$ demektir. Burada $\Lambda_Z$, bir adımın kümülant üreten fonksiyonudur. Bu fonksiyon dışbükeydir, $\Lambda_Z(0) = 0$ ve $\Lambda_Z'(0) = \mathbb{E}[Z_1] < 0$ olduğundan en çok bir pozitif kökü vardır. $\operatorname{Exp}(1)$ hasarları için $\mathbb{E}[e^{RY_1}] = 1/(1 - R)$ olur ve denklem $\lambda/(1 - R) = c$ hâline gelir, yani $R = 1 - \lambda/c$. $c = 1.2$ için bu $R = \frac16$ eder. Üstel hasarlarda kesin değer $\psi(u) = \frac{\lambda}{c} e^{-Ru}$'dur [@feller1971]. Bu yüzden sınır gerçek değerden yalnızca $\frac{\lambda}{c}$ sabit çarpanı kadar farklıdır. Go fonksiyonu `Ruined`, yürüyüşü $7$ tohumuyla simüle eder:
+@eq:ldev-lundberg denklemi $\Lambda_Z(R) = 0$ demektir. Burada $\Lambda_Z$, bir adımın kümülant üreten fonksiyonudur. Bu fonksiyon dışbükeydir, $\Lambda_Z(0) = 0$ ve $\Lambda_Z'(0) = \mathbb{E}[Z_1] < 0$ olduğundan en çok bir pozitif kökü vardır. $\operatorname{Exp}(1)$ hasarları için $\mathbb{E}[e^{RY_1}] = 1/(1 - R)$ olur ve denklem $\lambda/(1 - R) = c$ hâline gelir, yani $R = 1 - \lambda/c$. $c = 1.2$ için bu $R = \frac16$ eder. Üstel hasarlarda kesin değer $\psi(u) = \frac{\lambda}{c} e^{-Ru}$'dur [@feller1971]. Bu yüzden sınır ile gerçek değer arasındaki fark yalnızca $\frac{\lambda}{c}$ sabit çarpanıdır. Go fonksiyonu `Ruined`, yürüyüşü $7$ tohumuyla simüle eder:
 
 | $u$ | simülasyon | kesin | Lundberg sınırı |
 | --- | --- | --- | --- |

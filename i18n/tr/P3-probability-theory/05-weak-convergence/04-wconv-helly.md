@@ -55,7 +55,7 @@ $\varepsilon$ keyfî olduğundan $F_{n_k}(x) \to G(x)$ olur.
 Adım 1'deki $n_k$ seçimi köşegen yöntemidir. Bu, N3'teki Arzelà ve Ascoli teoreminin (@thm:asc-arzela-ascoli) ispatındaki yöntemin aynısıdır. Burada her $F_n$'nin monotonluğu eş sürekliliğin yerini tutar ve yakınsamayı rasyonel sayılardan bütün süreklilik noktalarına taşır.
 
 ::: example ex:wconv-helly-sine (Gezinen merkezler)
-$m_n = 2 \sin n$ olmak üzere $\mu_n = N(m_n, 1)$ olsun. $m_n$ merkezleri $[-2, 2]$ aralığını yoğun biçimde doldurur, dolayısıyla $F_n(x) = \Phi(x - m_n)$'nin limiti yoktur. Şekil programı önce $n_1 = 1$'i seçer, sonra her adımda $2$'ye uzaklığı $2 - m_n$, bir önceki seçilenin uzaklığının yarısından küçük olan sonraki $n$'yi seçer. İlk beşi için $n_k = 1, 8, 33, 366, 15609$ bulur; $m_8 = 1.97872$ ve $m_{33} = 1.99982$'dir. Böyle seçilen alt dizinin tamamı boyunca her $x$ için $F_{n_k}(x) \to \Phi(x - 2)$ olur. Burada merkezler sınırlı kaldığından limit bir dağılım fonksiyonudur.
+$m_n = 2 \sin n$ olmak üzere $\mu_n = N(m_n, 1)$ olsun. $m_n$ merkezleri $[-2, 2]$ aralığını yoğun biçimde doldurur, dolayısıyla $F_n(x) = \Phi(x - m_n)$'nin limiti yoktur. Şekil programı önce $n_1 = 1$'i seçer, sonra her adımda $2$'ye uzaklığı $2 - m_n$, bir önceki seçilenin uzaklığının yarısından küçük olan sonraki $n$'yi seçer. İlk beşi için $n_k = 1, 8, 33, 366, 15\,609$ bulur; $m_8 = 1.97872$ ve $m_{33} = 1.99982$'dir. Böyle seçilen alt dizinin tamamı boyunca her $x$ için $F_{n_k}(x) \to \Phi(x - 2)$ olur. Burada merkezler sınırlı kaldığından limit bir dağılım fonksiyonudur.
 :::
 
 ::: figure fig:wconv-helly {fig=p3-wconv-helly width=1.0 panels=2}

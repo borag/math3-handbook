@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:indep-products
 1. @prop:indep-product-law ve Tonelli teoremi gereğince $\mathbb{P}(X \le Y) = \int_0^\infty \int_x^\infty e^{-x} e^{-y} \, dy \, dx = \int_0^\infty e^{-2x} \, dx = \frac12$. Bu sonuç, $(X, Y)$ ikilisinin simetrisinden ve $\mathbb{P}(X = Y) = 0$ olmasından da çıkar.
 2. $XY = X^3 = X$ olduğundan $\mathbb{E}[XY] = \mathbb{E}[X] = 0 = \mathbb{E}[X] \, \mathbb{E}[Y]$ olur. Ama $\mathbb{P}(X = 0, Y = 1) = 0$ iken $\mathbb{P}(X = 0) \, \mathbb{P}(Y = 1) = \frac13 \cdot \frac23$ olur.
-3. Evet. Köşegen üzerindeki bir noktanın ilk koordinatı $\nu_2$ altında $[0, 1]$ üzerinde düzgündür, dolayısıyla $\nu_2$ dönüşümü $\nu_1$'e gider. Dizi, $[0, 1]$ üzerinde düzgün $X_1$ ile ve $X_2 = X_1$ ile başlar.
+3. Evet. Köşegen üzerindeki bir noktanın ilk koordinatı $\nu_2$ altında $[0, 1]$ üzerinde düzgündür, dolayısıyla $\nu_2$'nin bu koordinat altındaki görüntüsü $\nu_1$'dir. Dizi, $[0, 1]$ üzerinde düzgün $X_1$ ile ve $X_2 = X_1$ ile başlar.
 :::
 
 ::: answer chk:indep-pairwise
@@ -33,21 +33,21 @@ reviewed_by: ""
 :::
 
 ::: answer chk:indep-tail
-1. $\{X_n > 0 \text{ şu değerlerin hepsi için: } n\}$ bir kuyruk olayı değildir, çünkü $X_1$'e bağlıdır. $\{X_n > 0 \text{ yeterince büyük şu değerlerin hepsi için: } n\}$ bir kuyruk olayıdır. $\{\sup_n X_n < 1\}$ bir kuyruk olayı değildir, çünkü $X_1 = 2$ olduğunda olay gerçekleşmez. $\{\sum_n X_n^2 < \infty\}$ bir kuyruk olayıdır, çünkü sonlu sayıda terim yakınsaklığı değiştirmez.
+1. $\{X_n > 0 \text{ her } n \text{ için}\}$ bir kuyruk olayı değildir, çünkü $X_1$'e bağlıdır. $\{X_n > 0 \text{ yeterince büyük her } n \text{ için}\}$ bir kuyruk olayıdır. $\{\sup_n X_n < 1\}$ bir kuyruk olayı değildir, çünkü $X_1 = 2$ olduğunda olay gerçekleşmez. $\{\sum_n X_n^2 < \infty\}$ bir kuyruk olayıdır, çünkü sonlu sayıda terim yakınsaklığı değiştirmez.
 2. Her $\{X \in B\}$ olayı $\{X_{n+1} \in B\}$ olayıdır, dolayısıyla her $n$ için $\sigma(X_{n+1}, X_{n+2}, \ldots) = \sigma(X)$ içindedir. Böylece $\mathcal{T} = \sigma(X)$ olur. $X$ hemen hemen kesin sabit değilse $X_n$ değişkenleri bağımsız değildir, bu yüzden bir çelişki yoktur.
 3. Her $k$ için $\limsup_n A_n = \bigcap_{m \ge k} \bigcup_{n \ge m} A_n$ olur, çünkü birleşimler $m$ arttıkça küçülür. Bu olay $\sigma(\mathbf{1}_{A_k}, \mathbf{1}_{A_{k+1}}, \ldots)$ içindedir, dolayısıyla bağımsız göstergelerin bir kuyruk olayıdır. @thm:indep-kolmogorov-01 gereğince olasılığı $0$ ya da $1$'dir.
 :::
 
 ::: answer chk:indep-hewitt-savage
-1. İlk olay için hayır. $100 \le n \le 149$ için $S_n > 0$, $S_{149} = 1$, $x_{150} = -1$, $x_{151} = +1$ olan ve ondan sonra adımları $+1$ olan adımları alın. $100$ numaralı yerden sonraki tek sıfır $n = 150$'dedir. $150$. ve $151$ numaralı yerlerin değiştirilmesi $S_{150} = 2$ verir ve olay gerçekleşmez. İkinci olay için evet: sonlu bir permütasyon, oynattığı en büyük yerin ötesindeki her $n$ için $S_n$ değerini değiştirmez.
+1. İlk olay için hayır. $100 \le n \le 149$ için $S_n > 0$, $S_{149} = 1$, $x_{150} = -1$, $x_{151} = +1$ olan ve ondan sonra adımları $+1$ olan adımları alın. $100$ numaralı yerden sonraki tek sıfır $n = 150$'dedir. $150$ ve $151$ numaralı yerlerin değiştirilmesi $S_{150} = 2$ verir ve olay gerçekleşmez. İkinci olay için evet: sonlu bir permütasyon, oynattığı en büyük yerin ötesindeki her $n$ için $S_n$ değerini değiştirmez.
 2. Dağılım simetriktir ve $0$'da toplanmamıştır, dolayısıyla madde 3 gereğince hemen hemen kesin olarak $\limsup_n S_n = +\infty$ ve $\liminf_n S_n = -\infty$ olur.
 3. $A_n$ olayı $1, \ldots, n$ yerlerine bağlıdır. İspat, bu yerlerden ayrık bir bloğa bağlı bir $A'_n$ olayı ister. Böylece $A_n$ ve $A'_n$ bağımsız olur. $1, \ldots, n$ bloğunun $n + 1, \ldots, 2n$ bloğuyla tümüyle değiştirilmesi bunu sağlar. Yalnızca $1$ numaralı yeri taşıyan bir permütasyon $A'_n$ olayını $2, \ldots, n$ yerlerine bağımlı bırakır.
 :::
 
 ::: answer chk:indep-uses
 1. Bu bir kuyruk olayı değildir: $\varepsilon_1$'in değişmesi toplamı $2$ kadar değiştirir. $Z = \sum_n \varepsilon_n / n$ olsun. Dağılımı simetriktir, dolayısıyla $\mathbb{P}(Z \le 1) \ge \mathbb{P}(Z \le 0) \ge \frac12$ olur. $\sum_{n \le k} 1/n > 2$ olacak şekilde $k$ seçin. İlk $k$ işaretin hepsinin $+$ olma olasılığı $2^{-k}$'dır. Geri kalan $R_k = \sum_{n > k} \varepsilon_n / n$ bunlardan bağımsız ve simetriktir, dolayısıyla $\mathbb{P}(R_k \ge 0) \ge \frac12$ olur. İki olayın birlikte gerçekleştiği durumda $Z > 2$ olur, dolayısıyla $\mathbb{P}(Z > 1) \ge 2^{-k-1} > 0$ olur.
-2. $0$'daki dört ayrıt kapalıysa, diğer ayrıtlar ne olursa olsun olay gerçekleşmez. Şimdi, $k \ge 1$ için $(k, 0)$ ile $(k + 1, 0)$ arasındaki ayrıtların açık, diğer bütün ayrıtların kapalı olduğu konfigürasyonu alın. Olay gerçekleşmez, ama $0$ ile $(1, 0)$ arasındaki tek ayrıt açılırsa gerçekleşir. Demek ki tek bir ayrıtın değişmesi olayı değiştirir ve bu bir kuyruk olayı değildir. Ayrıca $p_c < p < 1$ için olasılığı $\theta(p)$, $0$ ile $1$ arasında kesin olarak yer alır ve bir kuyruk olayı bunu yapamaz. “Sonsuz bir açık küme vardır” olayı bir kuyruk olayıdır.
-3. $U$ sayısının $D_1, D_2, \ldots$ ikili basamaklarının kuyruk σ-cebiri. Normallik sonlu sayıda basamağa bağlı değildir ve basamaklar bağımsız adil bitlerdir, dolayısıyla olasılığı $0$ ya da $1$'dir. Borel teoremi bunun $1$ olduğunu söyler.
+2. $0$'daki dört ayrıt kapalıysa, diğer ayrıtlar ne olursa olsun olay gerçekleşmez. Şimdi, $k \ge 1$ için $(k, 0)$ ile $(k + 1, 0)$ arasındaki ayrıtların açık, diğer bütün ayrıtların kapalı olduğu konfigürasyonu alın. Olay gerçekleşmez, ama $0$ ile $(1, 0)$ arasındaki tek ayrıt açılırsa gerçekleşir. Demek ki tek bir ayrıtın değişmesi olayı değiştirir ve bu bir kuyruk olayı değildir. Ayrıca $p_c < p < 1$ için olasılığı $\theta(p)$, $0$'dan büyük ve $1$'den küçüktür ve bir kuyruk olayı bunu yapamaz. “Sonsuz bir açık öbek vardır” olayı bir kuyruk olayıdır.
+3. $U$ sayısının $D_1, D_2, \ldots$ ikili basamaklarının kuyruk σ-cebiri. Normallik sonlu sayıda basamağa bağlı değildir ve basamaklar bağımsız hilesiz bitlerdir, dolayısıyla olasılığı $0$ ya da $1$'dir. Borel teoremi bunun $1$ olduğunu söyler.
 :::
 
 ## Alıştırmalar
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: solution exr:indep-xor-family
 1. $(B_1, B_2) = (0, 0), (1, 0), (0, 1), (1, 1)$ tohumları $(Y_{\{1\}}, Y_{\{2\}}, Y_{\{1,2\}}) = (0, 0, 0), (1, 0, 1), (0, 1, 1), (1, 1, 0)$ verir. Herhangi iki sütunda, dört değer ikilisinin her biri bir kez görünür.
 2. Kümeleri $1$'den $7$'ye maske olarak kodlayın. Kümeler $\{S, T, S \mathbin{\triangle} T\}$ biçimindedir ve üçüncünün maskesi $s \oplus t$'dir. $7 \cdot 6$ sıralı $(S, T)$ ikilisi vardır ve her üçlü bunlardan $6$ tanesinden gelir, dolayısıyla $7$ küme vardır. Bunlar $\{1, 2, 3\}$, $\{1, 4, 5\}$, $\{1, 6, 7\}$, $\{2, 4, 6\}$, $\{2, 5, 7\}$, $\{3, 4, 7\}$ ve $\{3, 5, 6\}$ maskeleridir, yani Fano düzleminin yedi doğrusu.
-3. Maskeleri, toplamı mod $2$ olan $\{0, 1\}^k$ vektörleri olarak görün. $u \ne s \oplus t$ olan üç farklı sıfırdan farklı maske doğrusal bağımsızdır. $x \mapsto (Y_S, Y_T, Y_U)$ dönüşümü doğrusaldır ve rankı $3$'tür, dolayısıyla $\{0, 1\}^3$ üzerine örtendir ve her değerin $2^{k-3}$ tohumu vardır. Böylece üç bit $\{0, 1\}^3$ üzerinde düzgündür ve karşılıklı bağımsızdır.
+3. Maskeleri, toplaması mod $2$ yapılan $\{0, 1\}^k$ vektörleri olarak görün. $u \ne s \oplus t$ olan üç farklı sıfırdan farklı maske doğrusal bağımsızdır. $x \mapsto (Y_S, Y_T, Y_U)$ dönüşümü doğrusaldır ve rankı $3$'tür, dolayısıyla $\{0, 1\}^3$ üzerine örtendir ve her değerin $2^{k-3}$ tohumu vardır. Böylece üç bit $\{0, 1\}^3$ üzerinde düzgündür ve karşılıklı bağımsızdır.
 :::
 
 ::: solution exr:indep-tail-examples
@@ -84,7 +84,7 @@ Madde 3'te $\sigma(X_{n+1}, \ldots)$ içindeki bir olay, $B$ kümesi $(0, n + 1]
 ::: solution exr:indep-pairwise-variance
 1. $\mathbb{E}[Z] = 1023 / 2 = 511.5$ ve $\operatorname{Var}(Z) = 1023 / 4 = 255.75$ olur, ikincisi varyansların toplamıdır.
 2. Olay $\lvert Z - 511.5 \rvert \ge 102.3$ olayıdır, dolayısıyla Chebyshev en çok $255.75 / 102.3^2 \approx 0.0244$ verir.
-3. @ex:indep-sum-pairwise örneğindeki gibi, $x = 0$ tohumu için $Z = 0$ olur ve diğer $1023$ tohumun her biri için $Z = 2^{k-1} = 512$ olur. Böylece $\mathbb{P}(Z = 0) = 2^{-10}$ ve $\mathbb{P}(Z = 512) = 1 - 2^{-10}$ olur. $512 / 1023 \approx 0.5005$ olduğundan olayın içinde yalnızca $Z = 0$ vardır ve kesin olasılığı $2^{-10} \approx 0.000977$ olur. Sınır $25$ kat daha büyüktür. $1023$ karşılıklı bağımsız adil bit için binom dağılımı yaklaşık $1.6 \cdot 10^{-10}$ verir.
+3. @ex:indep-sum-pairwise örneğindeki gibi, $x = 0$ tohumu için $Z = 0$ olur ve diğer $1023$ tohumun her biri için $Z = 2^{k-1} = 512$ olur. Böylece $\mathbb{P}(Z = 0) = 2^{-10}$ ve $\mathbb{P}(Z = 512) = 1 - 2^{-10}$ olur. $512 / 1023 \approx 0.5005$ olduğundan olayın içinde yalnızca $Z = 0$ vardır ve kesin olasılığı $2^{-10} \approx 0.000977$ olur. Sınır bunun $25$ katıdır. $1023$ karşılıklı bağımsız hilesiz bit için binom dağılımı yaklaşık $1.6 \cdot 10^{-10}$ verir.
 :::
 
 ::: solution exr:indep-positive-io
@@ -96,19 +96,19 @@ Madde 3'te $\sigma(X_{n+1}, \ldots)$ içindeki bir olay, $B$ kümesi $(0, n + 1]
 ::: solution exr:indep-limsup-tail
 1. Her $m$ için $\limsup_n X_n = \limsup_{n \ge m} X_n$ ifadesi $\sigma(X_m, X_{m+1}, \ldots)$ için ölçülebilirdir. Ortalamalar için $S_n / n = S_{m-1} / n + (S_n - S_{m-1}) / n$ olur ve $S_{m-1}$ sonlu olduğundan ilk terim $0$'a yakınsar. Böylece $\limsup_n S_n / n = \limsup_n (S_n - S_{m-1}) / n$ olur ve bu, $\sigma(X_m, X_{m+1}, \ldots)$ için ölçülebilirdir.
 2. $S_{m-1} / \sqrt{n} \to 0$ olduğundan aynı ispat çalışır.
-3. $X_1$ adil bir bit olsun ve $n \ge 2$ için $X_n = 0$ olsun. Bu durumda $\limsup_n S_n = X_1$ olur, oysa kuyruk σ-cebiri aşikârdır, dolayısıyla $X_1$ bir kuyruk değişkeni değildir. Genel olarak, sonlu bir permütasyon büyük $n$ için $S_n$ değerini değiştirmez. Bu yüzden her $\{\limsup_n S_n > a\}$ olayı, simetrik bir $B$ kümesiyle $\{X \in B\}$ biçimindedir ve değiştirilebilirdir.
+3. $X_1$ hilesiz bir bit olsun ve $n \ge 2$ için $X_n = 0$ olsun. Bu durumda $\limsup_n S_n = X_1$ olur, oysa kuyruk σ-cebiri aşikârdır, dolayısıyla $X_1$ bir kuyruk değişkeni değildir. Genel olarak, sonlu bir permütasyon büyük $n$ için $S_n$ değerini değiştirmez. Bu yüzden her $\{\limsup_n S_n > a\}$ olayı, simetrik bir $B$ kümesiyle $\{X \in B\}$ biçimindedir ve değiştirilebilirdir.
 4. Bağımsız ve aynı dağılımlı adımlar için @prop:indep-tail-constant, madde 1 ve 2'deki değişkenleri hemen hemen kesin olarak sabit yapar. @thm:indep-hewitt-savage, @prop:indep-walk-return-01 önermesindeki gibi $\limsup_n S_n$ değişkenini hemen hemen kesin olarak sabit yapar.
 :::
 
 ::: solution exr:indep-max-cut
-1. $\{a, b\}$ bir ayrıt olsun. $a + 1$ ve $b + 1$ maskeleri farklıdır ve $1$ ile $2^k - 1$ arasındadır, dolayısıyla @prop:indep-xor gereğince iki bit bağımsız adil bitlerdir ve $\frac12$ olasılıkla farklı olurlar. Kesim, $m$ ayrıtın göstergelerinin toplamıdır, dolayısıyla düzgün tohum üzerindeki beklenen değeri $m / 2$ olur. Tohum $2^k$ tohum üzerinde düzgündür, dolayısıyla bu, tohumlar üzerindeki kesin ortalamadır.
-2. Köşeler $0, \ldots, 4$ ve ayrıtlar $\{j, j + 1 \bmod 5\}$ olsun. $0, \ldots, 7$ tohumları $0, 4, 2, 2, 2, 4, 2, 4$ kesimlerini verir. Ortalamaları $20 / 8 = 2.5 = 5/2$ olur. En iyisi $4$'tür. Tek uzunluklu bir döngünün $5$ ayrıtın hepsini kesen bir kesimi yoktur, çünkü renkler döngü boyunca dönüşümlü olurdu. Demek ki $4$ en büyük kesimdir.
+1. $\{a, b\}$ bir ayrıt olsun. $a + 1$ ve $b + 1$ maskeleri farklıdır ve $1$ ile $2^k - 1$ arasındadır, dolayısıyla @prop:indep-xor gereğince iki bit bağımsız hilesiz bitlerdir ve $\frac12$ olasılıkla farklı olurlar. Kesim, $m$ ayrıtın göstergelerinin toplamıdır, dolayısıyla düzgün tohum üzerindeki beklenen değeri $m / 2$ olur. Tohum $2^k$ tohum üzerinde düzgündür, dolayısıyla bu, tohumlar üzerindeki kesin ortalamadır.
+2. Köşeler $0, \ldots, 4$ ve ayrıtlar $\{j, j + 1 \bmod 5\}$ olsun. $0, \ldots, 7$ tohumları $0, 4, 2, 2, 2, 4, 2, 4$ kesimlerini verir. Ortalamaları $20 / 8 = 2.5 = 5/2$ olur. En iyisi $4$'tür. Uzunluğu tek sayı olan bir döngünün $5$ ayrıtın hepsini kesen bir kesimi yoktur, çünkü renkler döngü boyunca dönüşümlü olurdu. Demek ki $4$ en büyük kesimdir.
 :::
 
 ::: solution exr:indep-radius-laws
 1. Kuyruk formülü (@prop:fub-tail-formula) gereğince $\mathbb{E}[\log^+ \lvert X_1 \rvert] = \int_0^\infty \mathbb{P}(\lvert X_1 \rvert > e^u) \, du$ olur. Cauchy dağılımı için $\mathbb{P}(\lvert X_1 \rvert > t) \le 2 / (\pi t)$ olduğundan integral sonludur ve hemen hemen kesin olarak $R = 1$ olur.
 2. $\mathbb{E}[\log^+ \lvert X_1 \rvert] \ge \int_1^\infty \mathbb{P}(\lvert X_1 \rvert > e^u) \, du = \int_1^\infty \frac{du}{u} = \infty$ olur, dolayısıyla hemen hemen kesin olarak $R = 0$ olur.
-3. $\log^+ \lvert X_1 \rvert = 0$ olur ve $X_1$ hemen hemen kesin olarak $0$ değildir, dolayısıyla hemen hemen kesin olarak $R = 1$ olur. Katsayıların çoğu $0$'dır ama sonsuz sayıda katsayı $1$'dir.
+3. $\log^+ \lvert X_1 \rvert = 0$ olur ve $X_1$'in $0$ olması hemen hemen kesin değildir, dolayısıyla hemen hemen kesin olarak $R = 1$ olur. Katsayıların çoğu $0$'dır ama sonsuz sayıda katsayı $1$'dir.
 :::
 
 ::: solution exr:indep-infinite-mean
@@ -127,7 +127,7 @@ Madde 3'te $\sigma(X_{n+1}, \ldots)$ içindeki bir olay, $B$ kümesi $(0, n + 1]
 1. Cauchy-Schwarz eşitsizliği gereğince $\mathbb{E}[Z]^2 = \mathbb{E}[Z \mathbf{1}\{Z > 0\}]^2 \le \mathbb{E}[Z^2] \, \mathbb{P}(Z > 0)$ olur.
 2. $k$ sabit olsun ve $Z = N_n - N_{k-1}$ alın, yani $k \le j \le n$ için gerçekleşen $A_j$ olaylarının sayısı. Bu durumda $\{Z > 0\} = \bigcup_{j=k}^n A_j$ olur, $\mathbb{E}[Z] = m_n - m_{k-1}$ olur ve $0 \le Z \le N_n$ olduğundan $\mathbb{E}[Z^2] \le \mathbb{E}[N_n^2]$ olur. Böylece her $n \ge k$ için şu eşitsizlik geçerlidir:
 $$ \mathbb{P}\Big( \bigcup_{j \ge k} A_j \Big) \ge \frac{(m_n - m_{k-1})^2}{\mathbb{E}[N_n^2]} = \Big(1 - \frac{m_{k-1}}{m_n}\Big)^2 \frac{m_n^2}{\mathbb{E}[N_n^2]} $$
-$m_n \to \infty$ olduğundan ilk çarpan $1$'e yakınsar, dolayısıyla sol taraf en az $\limsup_n m_n^2 / \mathbb{E}[N_n^2]$ kadardır. $k \to \infty$ olsun: birleşimler $\limsup_n A_n$ kümesine azalır.
+$m_n \to \infty$ olduğundan ilk çarpan $1$'e yakınsar, dolayısıyla sol taraf en az $\limsup_n m_n^2 / \mathbb{E}[N_n^2]$ kadardır. $k \to \infty$ olsun: birleşimler azalarak $\limsup_n A_n$ kümesine yakınsar.
 3. $\mathbb{E}[N_n^2] = \operatorname{Var}(N_n) + m_n^2$ olduğundan $m_n^2 / \mathbb{E}[N_n^2] = 1 / (1 + \operatorname{Var}(N_n) / m_n^2) \to 1$ olur. Madde 2, $\mathbb{P}(\limsup_n A_n) = 1$ verir.
 :::
 
@@ -148,19 +148,19 @@ $m$ değeri $\log n$ gibi büyüdüğünden bu sınırların toplamı sonludur. 
 :::
 
 ::: solution exr:indep-grundbegriffe
-Ek, bağımsız değişkenlerin bir $f(x_1, x_2, \ldots)$ fonksiyonu için yasayı şöyle ifade eder: $f$ hakkındaki bir olayın, $x_1, \ldots, x_n$ verildiğinde koşullu olasılığı, her $n$ için kendi olasılığına eşittir. Bu bölümün diliyle olay, her $n$ için $\sigma(X_1, \ldots, X_n)$ σ-cebirinden bağımsızdır ve sonuç, olasılığının $0$ ya da $1$ olmasıdır. Bir kuyruk olayı bu özelliğe @thm:indep-grouping gereğince sahiptir, dolayısıyla @thm:indep-kolmogorov-01 bunun bir özel hâlidir. İki akıl yürütme de aynı biçimde biter: olay, sonlu sayıda değişkene bağlı her olaydan bağımsızdır. Bu yüzden, yaklaşıklama ya da @thm:indep-pi-system ile kendisinden bağımsızdır ve $\mathbb{P}(A) = \mathbb{P}(A)^2$ olur.
+Ek, yasayı bağımsız değişkenlerin şu koşulu sağlayan bir $f(x_1, x_2, \ldots)$ fonksiyonu için ifade eder: $f$ hakkındaki bir olayın, $x_1, \ldots, x_n$ verildiğinde koşullu olasılığı, her $n$ için kendi olasılığına eşittir. Bu bölümün diliyle olay, her $n$ için $\sigma(X_1, \ldots, X_n)$ σ-cebirinden bağımsızdır ve sonuç, olasılığının $0$ ya da $1$ olmasıdır. Bir kuyruk olayı bu özelliğe @thm:indep-grouping gereğince sahiptir, dolayısıyla @thm:indep-kolmogorov-01 bunun bir özel hâlidir. İki akıl yürütme de aynı biçimde biter: olay, sonlu sayıda değişkene bağlı her olaydan bağımsızdır. Bu yüzden, yaklaşıklama ya da @thm:indep-pi-system ile kendisinden bağımsızdır ve $\mathbb{P}(A) = \mathbb{P}(A)^2$ olur.
 
 $\sum_n X_n$ toplamının yakınsak olduğu olay, sonlu sayıda terim değiştiğinde değişmez, dolayısıyla her $m$ için $\sigma(X_{m+1}, X_{m+2}, \ldots)$ içindedir. Bu bir kuyruk olayıdır ve olasılığı $0$ ya da $1$'dir.
 :::
 
 ::: solution exr:indep-hewitt-savage-1955
-@thm:indep-hewitt-savage ispatı, olayı sonlu sayıda yerin bir olayıyla yaklaşıklar ve iki bloğu değiştirir. Bu kısa ispat, sonraki ders kitaplarındaki ispattır, örneğin [@durrett2019, Kısım 4.1]. Hewitt ve Savage başka bir yoldan, ölçülerin dışbükey kümeleri üzerinden ilerler. Çarpım uzayı üzerindeki simetrik dağılımlar dışbükey bir küme oluşturur ve uç noktaları tam olarak $\nu^{\mathbb{N}}$ çarpım dağılımlarıdır. $A$, $0 < \nu^{\mathbb{N}}(A) < 1$ olan simetrik bir küme olsun. Bu durumda $X$ değişkeninin $A$ ve $A^c$ verildiğindeki dağılımları simetriktir ve $\nu^{\mathbb{N}}$, bunların $\nu^{\mathbb{N}}(A)$ ve $\nu^{\mathbb{N}}(A^c)$ ağırlıklı bir karışımıdır. Bu iki dağılım farklıdır, dolayısıyla $\nu^{\mathbb{N}}$ uç nokta değildir ve bu yanlıştır. Böylece 0-1 yasası yapı teoreminden çıkar, yaklaşıklama ispatı ise yalnızca bağımsızlığı ve bütün terimler için tek bir dağılımı kullanır.
+@thm:indep-hewitt-savage ispatı, olayı sonlu sayıda yerin bir olayıyla yaklaşıklar ve iki bloğu değiştirir. Bu kısa ispat, sonraki ders kitaplarındaki ispattır, örneğin [@durrett2019, Kısım 4.1]. Hewitt ve Savage başka bir yoldan, ölçülerin dışbükey kümeleri üzerinden ilerler. Çarpım uzayı üzerindeki simetrik dağılımlar dışbükey bir küme oluşturur ve uç noktaları tam olarak $\nu^{\mathbb{N}}$ çarpım dağılımlarıdır. $A$, $0 < \nu^{\mathbb{N}}(A) < 1$ olan simetrik bir küme olsun. Bu durumda $X$ değişkeninin $A$ ve $A^c$ verildiğindeki dağılımları simetriktir ve $\nu^{\mathbb{N}}$, bunların $\nu^{\mathbb{N}}(A)$ ve $\nu^{\mathbb{N}}(A^c)$ ağırlıklı bir karışımıdır. Bu iki dağılım farklıdır, dolayısıyla $\nu^{\mathbb{N}}$ uç nokta değildir ve bu yanlıştır. Böylece 0-1 yasası yapı teoreminden çıkar, yaklaşıklama ispatı ise yalnızca bağımsızlığı ve bütün terimlerin aynı dağılımlı olmasını kullanır.
 
-Bitler için, Hewitt ve Savage'in genişlettiği de Finetti teoremi şöyledir. $X_1, X_2, \ldots$ değiştirilebilir bir bit dizisi ise $[0, 1]$ üzerinde, her $n$ ve her $x \in \{0, 1\}^n$ için şu eşitliği sağlayan bir $\mu$ dağılımı vardır:
+Bitler için, Hewitt ve Savage'ın genişlettiği de Finetti teoremi şöyledir. $X_1, X_2, \ldots$ değiştirilebilir bir bit dizisi ise $[0, 1]$ üzerinde, her $n$ ve her $x \in \{0, 1\}^n$ için şu eşitliği sağlayan bir $\mu$ dağılımı vardır:
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \int_0^1 \theta^{s} (1 - \theta)^{n - s} \, \mu(d\theta), \quad s = x_1 + \cdots + x_n , $$
 Yani dizi, $\mu$ dağılımlı rastgele bir $\Theta$ parametresi verildiğinde bağımsız ve aynı dağılımlıdır.
 
-$X_n = B$ için, tek bir adil bit $B$ ile dizi değiştirilebilirdir ve $\mu$, $0$'a $\frac12$, $1$'e $\frac12$ koyar. $\{x : x_n = 1 \text{ şu değerlerin hepsi için: } n\}$ kümesi simetriktir ve $\{B = 1\}$ olayının olasılığı $\frac12$'dir. Bir kırmızı ve bir siyah topla başlayan ve çekilen renkten bir top ekleyen Pólya torbası için $\mu$ düzgün dağılımdır. Kırmızı çekilişlerin oranının limitinin en çok $\frac12$ olduğu olay değiştirilebilirdir ve olasılığı $\frac12$'dir. Demek ki bağımsız ve aynı dağılımlı olmayan değiştirilebilir bir dizinin, olasılığı $0$ ile $1$ arasında kesin olarak yer alan değiştirilebilir olayları olabilir.
+$X_n = B$ için, tek bir hilesiz bit $B$ ile dizi değiştirilebilirdir ve $\mu$, $0$'a $\frac12$, $1$'e $\frac12$ koyar. $\{x : x_n = 1 \text{ her } n \text{ için}\}$ kümesi simetriktir ve $\{B = 1\}$ olayının olasılığı $\frac12$'dir. Bir kırmızı ve bir siyah topla başlayan ve çekilen renkten bir top ekleyen Pólya torbası için $\mu$ düzgün dağılımdır. Kırmızı çekilişlerin oranının limitinin en çok $\frac12$ olduğu olay değiştirilebilirdir ve olasılığı $\frac12$'dir. Demek ki bağımsız ve aynı dağılımlı olmayan değiştirilebilir bir dizinin, olasılığı $0$'dan büyük ve $1$'den küçük olan değiştirilebilir olayları olabilir.
 :::
 
 ::: solution exr:indep-longest-run-compute
@@ -174,7 +174,7 @@ $X_n = B$ için, tek bir adil bit $B$ ile dizi değiştirilebilirdir ve $\mu$, $
 | $10^6$ | $-2.93$ | $5.07$ |
 | $10^7$ | $-3.25$ | $8.75$ |
 
-$10^7$ için en büyük değer, @ex:indep-longest-run-numbers örneğindeki $2$ tohumunun $32$ uzunluğundaki serisidir. Onsuz en büyük değer $1.75$ olur. Kesin beklenen değerler $\mathbb{E}[L_{1000}] = 9.3001$, $\mathbb{E}[L_{10^4}] = 12.6206$ ve $\mathbb{E}[L_{10^5}] = 15.9424$ olur ve $\log_2 n - \frac23$ değerinin $0.001$ içindedir.
+$10^7$ için en büyük değer, @ex:indep-longest-run-numbers örneğindeki $2$ tohumunun $32$ uzunluğundaki serisidir. Onsuz en büyük değer $1.75$ olur. Kesin beklenen değerler $\mathbb{E}[L_{1000}] = 9.3001$, $\mathbb{E}[L_{10^4}] = 12.6206$ ve $\mathbb{E}[L_{10^5}] = 15.9424$ olur ve $\log_2 n - \frac23$ değerinden en çok $0.001$ kadar farklıdır.
 
 Yayılım $n$ ile büyümez: $L_n - \log_2 n$ dağılımı, seyrek uzun seriler dışında, birkaç birimlik aynı genişlikte kalır. Bu yüzden $L_n / \log_2 n - 1$ ifadesi $1 / \log_2 n$ mertebesindedir ve yakınsama yavaştır. $n = 10^7$ için $2$ farkı, oranda hâlâ $0.09$ eder.
 :::

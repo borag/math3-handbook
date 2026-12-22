@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:slaw-converse
 1. $\mathbb{E}[X] = \sum_k 2^k \cdot 2^{-k} = \infty$ ve $X \ge 0$ olduğundan hemen hemen kesin olarak $S_n / n \to \infty$ olur.
 2. $\mathbb{E}[|X|] = \int_0^\infty \mathbb{P}(|X| > x) \, dx = 1 + \int_1^\infty dx / x = \infty$. @thm:slaw-converse gereğince $\limsup_n |S_n| / n = \infty$ olur, yani $S_n / n$'nin sonlu bir limiti yoktur. Sonsuza ya da eksi sonsuza da ıraksamaz. $\{S_n / n \to \infty\}$ olayı sonlu sayıda terimin permütasyonuyla değişmez, bu yüzden olasılığı @thm:indep-hewitt-savage gereğince $0$ ya da $1$'dir. Simetri nedeniyle olasılığı $\{S_n / n \to -\infty\}$ olayınınkiyle aynıdır ve bu iki olay ayrıktır. Demek ki ikisinin de olasılığı $0$'dır.
-3. @thm:borel-cantelli-second için $A_n = \{|X_n| > C n\}$ olaylarının bağımsız olması gerekir. Ortak dağılım $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$ verir.
+3. @thm:borel-cantelli-second için $A_n = \{|X_n| > C n\}$ olaylarının bağımsız olması gerekir. Değişkenlerin aynı dağılımlı olması $\mathbb{P}(A_n) = \mathbb{P}(Y > n)$ verir.
 :::
 
 ::: answer chk:slaw-uses
@@ -101,7 +101,7 @@ Böylece $\mathbb{P}(N_t = n) = \mathbb{P}(N_t \ge n) - \mathbb{P}(N_t \ge n + 1
 :::
 
 ::: solution exr:slaw-st-petersburg
-1. $X \le 2^m$ iken $\min(X, 2^m) = X$, aksi hâlde $2^m$'dir. Bu yüzden şudur:
+1. $X \le 2^m$ iken $\min(X, 2^m) = X$, aksi hâlde $2^m$'dir. Bu yüzden şu geçerlidir:
 $$ \mathbb{E}[\min(X, 2^m)] = \sum_{k \le m} 2^k \cdot 2^{-k} + 2^m \, \mathbb{P}(X > 2^m) = m + 2^m \cdot 2^{-m} = m + 1 . $$
 2. @prop:slaw-infinite-mean ispatı $M = 2^m$ ile hemen hemen kesin olarak $\liminf_n S_n / n \ge \mathbb{E}[\min(X_1, 2^m)] = m + 1$ verir.
 3. $n$ oyundan sonraki net kazanç $S_n - n f = n (S_n / n - f)$ olur. $m + 1 > f + 1$ olacak biçimde $m$ seçin. O zaman büyük $n$ için $S_n / n - f > 1$ olur, yani net kazanç büyük $n$ için en az $n$'dir.
@@ -110,7 +110,7 @@ $$ \mathbb{E}[\min(X, 2^m)] = \sum_{k \le m} 2^k \cdot 2^{-k} + 2^m \, \mathbb{P
 ::: solution exr:slaw-hajek-renyi
 1. $\sigma_k^2 = \operatorname{Var}(X_k)$ olsun, böylece $\mathbb{E}[S_k^2] = \sum_{i \le k} \sigma_i^2$ olur. Şunu tanımlayın:
 $$ Z = \sum_{k=m}^{n-1} (c_k^2 - c_{k+1}^2) S_k^2 + c_n^2 S_n^2 \ge 0 . $$
-$\mathbb{E}[Z]$ içinde $\sigma_i^2$'nin katsayısı, toplamlar teleskopik olduğundan, $i \le m$ için $c_m^2$ ve $m < i \le n$ için $c_i^2$'dir. Dolayısıyla $\mathbb{E}[Z]$, sağ tarafın $\lambda^2$ katıdır. $\tau$, $c_j |S_j| \ge \lambda$ olan ilk $j \in \{m, \ldots, n\}$ olsun ve $A_j = \{\tau = j\}$ alın. @thm:slaw-maximal ispatındaki gibi, $k \ge j$ için $\mathbb{E}[S_k^2 \mathbf{1}_{A_j}] \ge \mathbb{E}[S_j^2 \mathbf{1}_{A_j}]$ olur. $c_k^2 - c_{k+1}^2 \ge 0$ olduğundan şudur:
+$\mathbb{E}[Z]$ içinde $\sigma_i^2$'nin katsayısı, toplamlar teleskopik olduğundan, $i \le m$ için $c_m^2$ ve $m < i \le n$ için $c_i^2$'dir. Dolayısıyla $\mathbb{E}[Z]$, sağ tarafın $\lambda^2$ katıdır. $\tau$, $c_j |S_j| \ge \lambda$ olan ilk $j \in \{m, \ldots, n\}$ olsun ve $A_j = \{\tau = j\}$ alın. @thm:slaw-maximal ispatındaki gibi, $k \ge j$ için $\mathbb{E}[S_k^2 \mathbf{1}_{A_j}] \ge \mathbb{E}[S_j^2 \mathbf{1}_{A_j}]$ olur. $c_k^2 - c_{k+1}^2 \ge 0$ olduğundan şu geçerlidir:
 $$ \mathbb{E}[Z \mathbf{1}_{A_j}] \ge \Big( \sum_{k=j}^{n-1} (c_k^2 - c_{k+1}^2) + c_n^2 \Big) \mathbb{E}[S_j^2 \mathbf{1}_{A_j}] = c_j^2 \, \mathbb{E}[S_j^2 \mathbf{1}_{A_j}] \ge \lambda^2 \, \mathbb{P}(A_j) . $$
 $j$ üzerinden toplayın: $\mathbb{E}[Z] \ge \lambda^2 \, \mathbb{P}(\max_{m \le k \le n} c_k |S_k| \ge \lambda)$.
 2. $c_k = 1$ ve $m = 1$ ile sağ taraf $\sum_{k \le n} \sigma_k^2 / \lambda^2 = \operatorname{Var}(S_n) / \lambda^2$ olur.
@@ -130,11 +130,11 @@ $b_n = n^{1/p}$ ve $Y_n = X_n \mathbf{1}\{|X_n| \le b_n\}$ olsun.
 
 Adım 1. @prop:fub-tail-formula gereğince $\sum_n \mathbb{P}(|X_n| > b_n) = \sum_n \mathbb{P}(|X_1|^p > n) \le \mathbb{E}[|X_1|^p] < \infty$. Böylece büyük $n$ için $X_n = Y_n$ olur ve hemen hemen kesin olarak $\frac{1}{b_n} \sum_{k \le n} (X_k - Y_k) \to 0$ olur.
 
-Adım 2. $y \ge 1$ için, $2/p > 1$ olduğundan, bir $C$ sabitiyle $\sum_{n \ge y} n^{-2/p} \le C y^{1 - 2/p}$ olur. Bu, $p < 2$ olmasını kullanır. Böylece $y = \max(|X_1|^p, 1)$ ile şudur:
+Adım 2. $y \ge 1$ için, $2/p > 1$ olduğundan, bir $C$ sabitiyle $\sum_{n \ge y} n^{-2/p} \le C y^{1 - 2/p}$ olur. Bu, $p < 2$ olmasını kullanır. Böylece $y = \max(|X_1|^p, 1)$ ile şu geçerlidir:
 $$ \sum_n \frac{\operatorname{Var}(Y_n)}{b_n^2} \le \mathbb{E}\Big[ X_1^2 \sum_{n \ge y} n^{-2/p} \Big] \le C \, \mathbb{E}\big[ X_1^2 \, y^{1 - 2/p} \big] \le C \, \mathbb{E}[|X_1|^p] + C . $$
 @thm:slaw-variance-series gereğince $\sum_n (Y_n - \mathbb{E}[Y_n]) / b_n$ hemen hemen kesin yakınsar.
 
-Adım 3. $\mathbb{E}[X_1] = 0$ olduğundan $|\mathbb{E}[Y_n]| = |\mathbb{E}[X_1 \mathbf{1}\{|X_1| > b_n\}]| \le \mathbb{E}[|X_1| \mathbf{1}\{|X_1|^p > n\}]$ olur. $y > 0$ için, $1/p < 1$ olduğundan, $\sum_{n < y} n^{-1/p} \le y^{1 - 1/p} / (1 - 1/p)$ olur. Bu, $p > 1$ olmasını kullanır. Böylece şudur:
+Adım 3. $\mathbb{E}[X_1] = 0$ olduğundan $|\mathbb{E}[Y_n]| = |\mathbb{E}[X_1 \mathbf{1}\{|X_1| > b_n\}]| \le \mathbb{E}[|X_1| \mathbf{1}\{|X_1|^p > n\}]$ olur. $y > 0$ için, $1/p < 1$ olduğundan, $\sum_{n < y} n^{-1/p} \le y^{1 - 1/p} / (1 - 1/p)$ olur. Bu, $p > 1$ olmasını kullanır. Böylece şu geçerlidir:
 $$ \sum_n \frac{|\mathbb{E}[Y_n]|}{b_n} \le \mathbb{E}\Big[ |X_1| \sum_{n < |X_1|^p} n^{-1/p} \Big] \le \frac{\mathbb{E}[|X_1|^p]}{1 - 1/p} < \infty . $$
 Demek ki $\sum_n Y_n / b_n$ hemen hemen kesin yakınsar ve @lem:slaw-kronecker, $\frac{1}{b_n} \sum_{k \le n} Y_k \to 0$ verir. Adım 1 ile birlikte hemen hemen kesin olarak $S_n / n^{1/p} \to 0$ olur.
 :::
@@ -142,7 +142,7 @@ Demek ki $\sum_n Y_n / b_n$ hemen hemen kesin yakınsar ve @lem:slaw-kronecker, 
 ::: solution exr:slaw-glivenko-free
 1. $F^{-1}(u) = \inf\{x : F(x) \ge u\}$ olsun. $F$ artan ve sağdan sürekli olduğundan, $F^{-1}(u) \le x$ ancak ve ancak $u \le F(x)$ ise olur. Böylece $\mathbb{P}(X_k \le x) = \mathbb{P}(U_k \le F(x)) = F(x)$.
 2. $G_n$, $U_1, \ldots, U_n$ için ampirik dağılım fonksiyonu olsun. 1. madde gereğince $F_n(x) = G_n(F(x))$, bu yüzden $D_n = \sup_x |G_n(F(x)) - F(x)|$ olur. $F$ sürekli olduğundan $F(\mathbb{R})$, $(0, 1)$'i içerir. Hemen hemen kesin olarak hiçbir $U_k$, $0$ ya da $1$ değildir ve o zaman $|G_n(u) - u|$'nun $(0, 1)$ üzerindeki supremumu $[0, 1]$ üzerindeki supremuma eşittir. Demek ki $D_n$, hemen hemen kesin olarak düzgün örneklem için olan uzaklığa eşittir ve dağılımı $F$'ye bağlı değildir.
-3. Düzgün dağılım için $x \in [j/m, (j+1)/m]$ olsun. $G_n$ ve $x$ arttığından şudur:
+3. Düzgün dağılım için $x \in [j/m, (j+1)/m]$ olsun. $G_n$ ve $x$ arttığından şu geçerlidir:
 $$ G_n(j/m) - j/m - 1/m \le G_n(x) - x \le G_n((j+1)/m) - (j+1)/m + 1/m . $$
 Böylece $D_n \le \max_{j \le m} |G_n(j/m) - j/m| + 1/m$ olur ve $m + 1$ sabit noktadaki maksimum, güçlü yasa gereğince hemen hemen kesin olarak $0$'a yakınsar. Demek ki her $m$ için $\limsup_n D_n \le 1/m$. 2. madde gereğince bu, her sürekli $F$ için sonucu ispatlar.
 :::
@@ -156,11 +156,11 @@ Bu bölüm seri teoremini @thm:slaw-three-series olarak ispatlar. Gereklilik iç
 :::
 
 ::: solution exr:slaw-khinchin-1924
-Makale, başarı olasılığı $p$ olan Bernoulli denemeleri ve $n$ denemedeki başarı sayısı $m_n$ için hemen hemen kesin olarak $\limsup_n (m_n - np) / \sqrt{2 p (1 - p) n \log \log n} = 1$ olduğunu ispatlar. Adil işaretler için $S_n = 2 m_n - n$ ve $p = \frac12$ olur, bu da $\sigma^2 = 1$ için @prop:slaw-lil ile verilen sonuçtur.
+Makale, başarı olasılığı $p$ olan Bernoulli denemeleri ve $n$ denemedeki başarı sayısı $m_n$ için hemen hemen kesin olarak $\limsup_n (m_n - np) / \sqrt{2 p (1 - p) n \log \log n} = 1$ olduğunu ispatlar. Hilesiz işaretler için $S_n = 2 m_n - n$ ve $p = \frac12$ olur, bu da $\sigma^2 = 1$ için @prop:slaw-lil ile verilen sonuçtur.
 
 Üst yarı için $h(n) = \sqrt{2 n \log \log n}$ olsun, bu $n \ge 3$ için artar. Önce kuyruk sınırı: $\cosh t = \sum_j t^{2j}/(2j)! \le \sum_j t^{2j} / (2^j j!)$ olduğundan $\mathbb{E}[e^{t S_n}] = \cosh(t)^n \le e^{n t^2 / 2}$ olur. $t = x/n$ ile Markov eşitsizliği $\mathbb{P}(S_n \ge x) \le e^{-x^2/(2n)}$ verir.
 
-$\varepsilon > 0$ ve $1 < \theta < (1 + \varepsilon)^2$ sabitleyin ve $n_k = \lfloor \theta^k \rfloor$ alın. @prop:slaw-levy-inequality gereğince şudur:
+$\varepsilon > 0$ ve $1 < \theta < (1 + \varepsilon)^2$ sabitleyin ve $n_k = \lfloor \theta^k \rfloor$ alın. @prop:slaw-levy-inequality gereğince şu geçerlidir:
 $$ \mathbb{P}\Big( \max_{n \le n_{k+1}} S_n \ge (1 + \varepsilon) h(n_k) \Big) \le 2 \exp\Big( -\frac{(1 + \varepsilon)^2 n_k \log \log n_k}{n_{k+1}} \Big) . $$
 $n_k / n_{k+1} \to 1/\theta$ olduğundan, $(1+\varepsilon)^2 > \theta'$ olan bir $\theta' > \theta$ için $\gamma = (1 + \varepsilon)^2 / \theta' > 1$ olmak üzere üs, büyük $k$ için en az $\gamma \log \log n_k$'dir. Böylece sınır en çok $2 (\log n_k)^{-\gamma}$ olur, bu da $k^{-\gamma}$ mertebesindedir ve toplanabilir. @thm:borel-cantelli-first gereğince büyük $k$ için $\max_{n \le n_{k+1}} S_n < (1 + \varepsilon) h(n_k)$ olur. $n_k \le n \le n_{k+1}$ için bu, $S_n < (1 + \varepsilon) h(n_k) \le (1 + \varepsilon) h(n)$ verir.
 :::

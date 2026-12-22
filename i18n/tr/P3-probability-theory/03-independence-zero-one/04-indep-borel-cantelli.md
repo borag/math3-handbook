@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-P1'deki Borel ve Cantelli'nin iki lemması, bir olay dizisinden sonsuz çoklukta olayın gerçekleşip gerçekleşmediğine karar verir. Birinci lemma için bağımsızlık gerekmez. İkinci lemma P1'de karşılıklı bağımsızlık ister. Bu kısım ise ikişerli bağımsızlığın yeterli olduğunu, hatta daha azının da yettiğini gösterir. Örnek, açılıştaki örnektir: uzun tura serileri.
+Borel ve Cantelli'nin P1'deki iki lemması, bir olay dizisinden sonsuz çoklukta olayın gerçekleşip gerçekleşmediğine karar verir. Birinci lemma için bağımsızlık gerekmez. İkinci lemma P1'de karşılıklı bağımsızlık ister. Bu kısım ise ikişerli bağımsızlığın yeterli olduğunu, hatta daha azının da yettiğini gösterir. Örnek, açılıştaki örnektir: uzun tura serileri.
 
 ::: example ex:indep-run-events ($n$'de başlayan seriler)
 Hilesiz bir madenî parayı sonsuza kadar atın. $c > 0$ ve $n \ge 2$ için $r_n = \lceil c \log_2 n \rceil$ alın ve $A_n$ olayını, $n, n + 1, \ldots, n + r_n - 1$ numaralı atışların hepsinin tura gelmesi olarak tanımlayın: $n$'de en az $r_n$ turalık bir seri başlar. $A_1 = \varnothing$ alın. O zaman $\mathbb{P}(A_n) = 2^{-r_n}$ olur ve şu eşitsizlikler geçerlidir:
@@ -35,7 +35,7 @@ $n$'de $r_n = \lceil c \log_2 n \rceil$ turalık bir serinin başladığı $n \l
 
 $c > 1$ için birinci lemma tabloyu açıklar. P1 bunu ispatladı (@thm:borel-cantelli-first), N6'da da her ölçü için vardır (@prop:mct-borel-cantelli): $\sum_n \mathbb{P}(A_n) < \infty$ ise $\mathbb{P}(\limsup_n A_n) = 0$ olur. İspat tek satırdır. Gerçekleşen olayların sayısı $N_\infty = \sum_n \mathbf{1}_{A_n}$'dir ve monoton yakınsaklıkla $\mathbb{E}[N_\infty] = \sum_n \mathbb{P}(A_n) < \infty$ olur, yani hemen hemen kesin olarak $N_\infty < \infty$ olur.
 
-$c \le 1$ için seri ıraksar ama P1'in ikinci lemması uygulanmaz: $A_n$ ve $A_{n+1}$ olayları çakışan atışları kullanır ve bağımsız değildir. @pit:indep-overlap kutusundaki iki olay da aynı biçimde çakışır.
+$c \le 1$ için seri ıraksar ama P1'in ikinci lemması uygulanamaz: $A_n$ ve $A_{n+1}$ olayları çakışan atışları kullanır ve bağımsız değildir. @pit:indep-overlap kutusundaki iki olay da aynı biçimde çakışır.
 
 ## Daha az bağımsızlıkla ikinci lemma
 
@@ -67,7 +67,7 @@ $A_n$, @ex:indep-run-events örneğindeki olaylar olsun. Olasılık $1$ ile, $c 
 ::: proof
 $c > 1$ için $\sum_n \mathbb{P}(A_n) \le \sum_n n^{-c} < \infty$ olur ve @thm:borel-cantelli-first uygulanır.
 
-$c < 1$ olsun. $A_k$ olayı $[k, k + r_k - 1]$ penceresindeki atışlara bağlıdır. $j, k \le n$ için uzunluklar en çok $r_n$'dir, bu yüzden $|j - k| \ge r_n$ olan iki pencere ayrıktır. O zaman $A_j$ ve $A_k$, @thm:indep-grouping gereğince bağımsızdır ve $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) = 0$ olur. Öbür ikililer için $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le \mathbb{P}(A_j \cap A_k) \le \mathbb{P}(A_k)$ olur. Her $k$ için $|j - k| < r_n$ olan en çok $2 r_n - 1$ indeks $j$ vardır, bu yüzden şu eşitsizlik geçerlidir:
+$c < 1$ olsun. $A_k$ olayı $[k, k + r_k - 1]$ penceresindeki atışlara bağlıdır. $j, k \le n$ için uzunluklar en çok $r_n$'dir, bu yüzden $|j - k| \ge r_n$ olan iki pencere ayrıktır. O zaman $A_j$ ve $A_k$, @thm:indep-grouping gereğince bağımsızdır ve $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) = 0$ olur. Öbür ikililer için $\operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le \mathbb{P}(A_j \cap A_k) \le \mathbb{P}(A_k)$ olur. Her $k$ için $|j - k| < r_n$ olan en çok $2 r_n - 1$ indis $j$ vardır, bu yüzden şu eşitsizlik geçerlidir:
 $$ \operatorname{Var}(N_n) = \sum_{j, k \le n} \operatorname{Cov}(\mathbf{1}_{A_j}, \mathbf{1}_{A_k}) \le (2 r_n - 1) \, m_n . $$
 Ortalama $n$'nin bir kuvveti gibi büyür: $m_n \ge \frac12 \sum_{k=2}^{n} k^{-c} \ge \frac12 \int_2^{n} t^{-c} \, dt$ ve bu, büyük $n$ için en az $n^{1-c}$'nin bir sabitle çarpımı kadardır. Ayrıca $r_n \le c \log_2 n + 1$'dir. Böylece $\operatorname{Var}(N_n) / m_n^2 \le (2 r_n - 1) / m_n \to 0$ olur ve @thm:indep-borel-cantelli-pairwise teoreminin madde 1'i uygulanır.
 :::
@@ -77,7 +77,7 @@ Ortalama $n$'nin bir kuvveti gibi büyür: $m_n \ge \frac12 \sum_{k=2}^{n} k^{-c
 $L_n$, ilk $n$ atıştaki en uzun tura serisinin uzunluğu olsun. Açılıştaki resim, $L_n$'nin $\log_2 n$'ye yakın olduğunu düşündürür. İki lemma bunu ispatlar.
 
 ::: proposition prop:indep-longest-run (En uzun tura serisi)
-Adil atışlar için hemen hemen kesin olarak $L_n / \log_2 n \to 1$ olur.
+Hilesiz atışlar için hemen hemen kesin olarak $L_n / \log_2 n \to 1$ olur.
 :::
 
 ::: proof
@@ -154,5 +154,5 @@ Tohumu $2$ olan dizide $4\,506\,908$ numaralı atışta biten $32$ turalık bir 
 ::: check chk:indep-borel-cantelli
 1. $A_n$ olayları bağımsız olsun ve $n \ge 2$ için $\mathbb{P}(A_n) = 1/(n \log n)$ olsun. Sonsuz çoklukta olay gerçekleşir mi?
 2. @thm:indep-borel-cantelli-pairwise teoreminin madde 1'inde, her $n$ için $A_n = A$ alın ve $\mathbb{P}(A) = \frac12$ olsun. $m_n$ ve $\operatorname{Var}(N_n) / m_n^2$ değerlerini hesaplayın. Hangi varsayım sağlanmaz?
-3. $10^9$ adil atışta en uzun tura serisi yaklaşık ne kadar uzundur?
+3. $10^9$ hilesiz atışta en uzun tura serisi yaklaşık ne kadar uzundur?
 :::

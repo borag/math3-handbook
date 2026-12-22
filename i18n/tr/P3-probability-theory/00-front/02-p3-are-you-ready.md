@@ -27,7 +27,7 @@ Bu test, bu kitabın P1 Olasılık ve N6 Ölçü kitaplarından kullandığı be
 
 ## Ölçü ve integral
 
-10. $\mathbb{R}$'nin Borel kümeleri üzerindeki iki olasılık ölçüsü $\mu$ ve $\nu$, her $(-\infty, x]$ yarım doğrusuna aynı değeri veriyor. Bütün Borel kümelerinde neden $\mu = \nu$ olduğunu açıklayın. İspat yarım doğruların hangi özelliğini kullanır?
+10. $\mathbb{R}$'nin Borel kümeleri üzerindeki iki olasılık ölçüsü $\mu$ ve $\nu$, her $(-\infty, x]$ yarı doğrusuna aynı değeri veriyor. Bütün Borel kümelerinde neden $\mu = \nu$ olduğunu açıklayın. İspat yarı doğruların hangi özelliğini kullanır?
 11. $\lim_{n \to \infty} \int_0^\infty e^{-x} \cos(x / n) \, dx$ değerini bulun ve limiti integralin içine almanızı sağlayan teoremin adını söyleyin. Sonra $[0, 1]$ üzerinde $f_n = n \cdot 1_{(0, 1/n)}$ olsun. Her noktada $\lim f_n(x)$ değerini ve $\lim \int_0^1 f_n \, dx$ değerini bulun. Aynı teorem neden uygulanamaz?
 12. $X$ ve $Y$ bağımsız olsun ve $[0, 1]$ üzerinde düzgün olsun. $\mathbb{E}[\max(X, Y)]$ değerini birim kare üzerinde bir integral olarak hesaplayın ve ardışık integrali gerekçelendirin.
 13. $f(x) = x^{-1/3}$ hangi $p \ge 1$ için $L^p(0, 1)$ içindedir? Her $X$ rastgele değişkeni için $\mathbb{E}|X| \le (\mathbb{E}[X^2])^{1/2}$ olduğunu göstermek için Hölder eşitsizliğini kullanın.

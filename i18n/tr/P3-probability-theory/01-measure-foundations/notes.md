@@ -22,7 +22,7 @@ Bölüm 2, P1'deki beklenen değeri N6'daki integrale çevirir ve rastgele deği
 
 ## Başka kitaplar
 
-Rick Durrett (2019), ilk bölümünde aynı ölçü teorisi zemini üzerinde olasılık uzaylarını ve rastgele değişkenleri kurar [@durrett2019, Bölüm 1]. David Williams (1991), ikili basamaklar modelini ve Doob-Dynkin lemmasını kısa ve canlı bir üslupla verir [@williams1991, Bölüm 1 ile 3 arası]. Patrick Billingsley (1995), Borel'in normal sayılarını, Cantor fonksiyonunu ve Lebesgue ayrışımını tam ispatlarla ele alır [@billingsley1995, Kısım 1, 14 ve 31].
+Rick Durrett (2019), ilk bölümünde aynı ölçü teorisi zemini üzerinde olasılık uzaylarını ve rastgele değişkenleri kurar [@durrett2019, Bölüm 1]. David Williams (1991), ikili basamaklar modelini ve Doob-Dynkin lemmasını kısa ve canlı bir üslupla verir [@williams1991, Bölüm 1-3]. Patrick Billingsley (1995), Borel'in normal sayılarını, Cantor fonksiyonunu ve Lebesgue ayrışımını tam ispatlarla ele alır [@billingsley1995, Kısım 1, 14 ve 31].
 
 ## Lean
 
