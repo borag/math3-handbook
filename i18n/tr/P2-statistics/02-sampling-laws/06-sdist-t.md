@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Normal bir örneklem için $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ standart normaldir. $\sigma$ bilinmediğinde doğal adım, yerine $S$ koymaktır. Yeni oran normal değildir: $S$ rastgeledir ve bazen $\sigma$'dan çok küçük çıkar, bu da oranı büyütür. Gosset bu problemle Dublin'deki Guinness bira fabrikasında, dört ile on sayılık örneklemlerde karşılaştı ve onu 1908'de çözdü [@student1908]. Bu kısım onun dağılımını türetir.
+Normal bir örneklem için $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ standart normaldir. $\sigma$ bilinmediğinde doğal adım, yerine $S$ koymaktır. Yeni oran normal değildir: $S$ rastgeledir ve bazen $\sigma$'dan çok küçük çıkar, bu da oranı büyütür. Gosset bu problemle Dublin'deki Guinness bira fabrikasında, dört ile on arasında sayıdan oluşan örneklemlerde karşılaştı ve onu 1908'de çözdü [@student1908]. Bu kısım onun dağılımını türetir.
 
 ## Tanım ve yoğunluk
 
@@ -61,14 +61,14 @@ $Z = \frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ ve $V = \frac{(n - 1)S^2}{\sigm
 $$ \frac{Z}{\sqrt{V/(n - 1)}} = \frac{\sqrt n(\overline{X} - \mu)/\sigma}{S/\sigma} = \frac{\sqrt n(\overline{X} - \mu)}{S} . $$
 :::
 
-@eq:sdist-studentized içindeki niceliğe, yani ortalamanın hatasının kestirilen standart hatası $\frac{S}{\sqrt n}$'ye oranına **studentlaştırılmış ortalama** (studentized mean) denir. Dağılımı $\mu$'ye ve $\sigma$'ya bağlı değildir, bu yüzden Bölüm 5 ve 6'nın pivotudur. $T \sim t(k)$ için $\mathbb{P}(T > t_{k,\alpha}) = \alpha$ ile tanımlanan üst nokta $t_{k,\alpha}$ ve dağılımın simetrisiyle şu elde edilir:
+@eq:sdist-studentized içindeki niceliğe, yani ortalamanın hatasının, ortalamanın kestirilen standart hatası olan $\frac{S}{\sqrt n}$'ye oranına **studentlaştırılmış ortalama** (studentized mean) denir. Dağılımı $\mu$'ye ve $\sigma$'ya bağlı değildir, bu yüzden Bölüm 5 ve 6'nın pivotudur. $T \sim t(k)$ için $\mathbb{P}(T > t_{k,\alpha}) = \alpha$ ile tanımlanan üst nokta $t_{k,\alpha}$ ve dağılımın simetrisiyle şu elde edilir:
 $$ \mathbb{P}\Big(\Big|\frac{\sqrt n(\overline{X} - \mu)}{S}\Big| \le t_{n-1,\alpha/2}\Big) = 1 - \alpha . $$
 $t_{k,0.025}$ noktaları $k = 1, 2, 5, 30, 100$ için 12.706, 4.303, 2.571, 2.042 ve 1.984'tür ve @cor:sdist-t-limit sonucunun söylediği gibi $z_{0.025} = 1.960$'a doğru azalır.
 
 ::: example ex:sdist-sleep (Student'in uyku verileri)
 Kitabın girişi, Gosset'in 1908'de kullandığı verilerin hikâyesini anlatmıştı. On hasta bir ilaçla ötekine göre ortalama 1.58 saat fazla uyudu ve on farkın standart sapması $s = 1.23$ saatti. İlaçlar aynı etkiyi yapıyorsa farklar $\mathcal{N}(0, \sigma^2)$ dağılımından bir örneklemdir ve @cor:sdist-t-normal-sample gereğince studentlaştırılmış ortalama
 $$ t = \frac{\sqrt{10} \cdot 1.58}{1.23} = 4.06 $$
-bir $t(9)$ değeridir. $T \sim t(9)$ için $|T| \ge 4.06$ olasılığı 0.0028'dir, bu yüzden farkı rastlantıyla açıklamak zordur. Normal dağılım $\mathbb{P}(|Z| \ge 4.06) \approx 0.00005$ verirdi, yani elli kat daha küçük: on sayıyla normal dağılım kanıtı olduğundan güçlü gösterir.
+bir $t(9)$ değeridir. $T \sim t(9)$ için $|T| \ge 4.06$ olasılığı 0.0028'dir, bu yüzden farkı rastlantıyla açıklamak zordur. Normal dağılım $\mathbb{P}(|Z| \ge 4.06) \approx 0.00005$ verirdi, yani bunun yaklaşık ellide biri: on sayıyla normal dağılım kanıtı olduğundan güçlü gösterir.
 :::
 
 ::: check chk:sdist-t

@@ -44,7 +44,7 @@ Beklenen değer doğrusaldır, bu yüzden $\mathbb{E}[\overline{X}] = \frac1n \s
 $$ \operatorname{Var}(\overline{X}) = \frac{1}{n^2} \sum_{i=1}^n \operatorname{Var}(X_i) = \frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n} . $$
 :::
 
-P1 bu sonuçla @ex:jd-sample-mean olarak karşılaşmıştı. $\overline{X}$'in standart sapması $\frac{\sigma}{\sqrt n}$'dir, yani ortalamanın standart hatasıdır. Standart hatayı yarıya indirmek için Lan'ın dört kat daha fazla torba tartması gerekir.
+P1 bu sonuçla @ex:jd-sample-mean olarak karşılaşmıştı. $\overline{X}$'in standart sapması $\frac{\sigma}{\sqrt n}$'dir, yani ortalamanın standart hatasıdır. Standart hatayı yarıya indirmek için Lan'ın torba sayısını dört katına çıkarması gerekir.
 
 ::: proposition prop:sdist-unbiased-s2 (Örneklem varyansı yansızdır)
 $X_1, \ldots, X_n$ b.a.d. olsun, varyansları $\sigma^2 < \infty$ olsun ve $n \ge 2$ olsun. O zaman $\mathbb{E}[S^2] = \sigma^2$.
@@ -59,7 +59,7 @@ Beklenen değerleri alın. Her $\mathbb{E}[(X_i - \mu)^2]$ değeri $\sigma^2$'di
 İspat, $n - 1$ bölenini açıklar. Verinin ortasında duran $\overline{X}$'ten sapmalar, ortalama olarak $\mu$'dan sapmalardan daha küçüktür. Kayıp, $n$ terimin her biri için $\overline{X}$'in bir varyansı kadardır, yani toplam $\sigma^2$. Bölüm 3, ortalaması doğru olan bir kestiriciye yansız der.
 
 ::: example ex:sdist-two-dice (İki zarın ortalamasının kesin dağılımı)
-Minh hileli olmayan bir zarı iki kez atıyor. $\overline{X} = \frac{X_1 + X_2}{2}$ ortalaması $1, 1.5, \ldots, 6$ değerlerini alır. 36 sonucun hepsi eşit olasılıklıdır ve toplamı $s$ olan sonuçların sayısı $6 - |s - 7|$'dir, bu yüzden
+Minh hilesiz bir zarı iki kez atıyor. $\overline{X} = \frac{X_1 + X_2}{2}$ ortalaması $1, 1.5, \ldots, 6$ değerlerini alır. 36 sonucun hepsi eşit olasılıklıdır ve toplamı $s$ olan sonuçların sayısı $6 - |s - 7|$'dir, bu yüzden
 $$ \mathbb{P}\Big(\overline{X} = \frac{s}{2}\Big) = \frac{6 - |s - 7|}{36} , \qquad s = 2, \ldots, 12 . $$
 Bütün örnekleme dağılımı budur: tepesi 3.5'te olan bir çadır. Tek bir zar için $\mu = 3.5$ ve $\sigma^2 = \frac{35}{12}$'dir, bu yüzden @prop:sdist-mean-of-mean gereğince $\mathbb{E}[\overline{X}] = 3.5$ ve $\operatorname{Var}(\overline{X}) = \frac{35}{24} \approx 1.46$ olur. İki sayının örneklem varyansı $S^2 = \frac{(X_1 - X_2)^2}{2}$'dir. @prop:sdist-unbiased-s2 önermesinin söylediği gibi, ortalaması $\frac{35}{12}$'dir.
 :::
@@ -71,7 +71,7 @@ Bütün örnekleme dağılımı budur: tepesi 3.5'te olan bir çadır. Tek bir z
 @fig:sdist-mean-histograms içindeki resim, üstel örneklemlerin ortalaması için sonucu gösterir. Tek bir çekilişin dağılımı çarpıktır ve sağ kuyruğu uzundur. 4 çekilişin ortalaması daha az çarpıktır ve 16 çekilişin ortalaması bir normal eğriye yakındır. @prop:sdist-mean-of-mean önermesinin öngördüğü gibi, yayılım $\frac{1}{\sqrt n}$ gibi küçülür.
 
 ::: figure fig:sdist-mean-histograms {fig=p2-sdist-mean-histograms width=1}
-Ortalaması 1 olan üstel dağılımdan, $n = 1, 4, 16$ büyüklüğünde 20000 örneklem için $\overline{X}$ histogramları. Her panelde eğri, ortalaması 1 ve varyansı $\frac1n$ olan normal yoğunluktur. 20000 ortalamanın standart sapmaları 1.00, 0.50 ve 0.25'tir. Histogramların çarpıklığı 2.0, 1.0 ve 0.5'tir; bu da $\frac{2}{\sqrt n}$'dir.
+Ortalaması 1 olan üstel dağılımdan, $n = 1, 4, 16$ büyüklüğünde 20 000 örneklem için $\overline{X}$ histogramları. Her panelde eğri, ortalaması 1 ve varyansı $\frac1n$ olan normal yoğunluktur. 20 000 ortalamanın standart sapmaları 1.00, 0.50 ve 0.25'tir. Histogramların çarpıklığı 2.0, 1.0 ve 0.5'tir; bu da $\frac{2}{\sqrt n}$'dir.
 :::
 
 Bu olgulardan ikisi her dağılım için geçerlidir: $\overline{X}$'in ortalaması $\mu$'da kalır ve standart sapması $\frac{\sigma}{\sqrt n}$'dir. Biçim ise farklıdır. Merkezî limit teoremi (@thm:clt) gereğince normal biçime yaklaşır, ama her sabit $n$ için örneklemin dağılımına bağlıdır. Bir dağılım ailesi için biçim her $n$ için kesin olarak bilinir: $X_i$ değişkenleri normalse $\overline{X}$ de normaldir. Bölümün geri kalanı normal örneklemler için kesin dağılımları bulur, sonra @sec:sdist-large-samples kısmında herhangi bir dağılımdan gelen büyük örneklemlere döner.

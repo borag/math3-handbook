@@ -82,7 +82,7 @@ Student'in uyku verisi. Solda: iki ilaç altındaki ek uyku saatleri iki grup ol
 
 ## Fisher'ın üç ilkesi
 
-Fisher, Rothamsted'deki tarla denemelerini üç ilke etrafında tasarladı [@fisher1935; @krishnan1997]. Tekrarlama, $\sigma^2$ kestirilebilsin diye her işlemi birkaç birime uygular. Rastgeleleştirme, hiçbir gizli neden bir işlemi izlemesin ve bağımsız hataların modeli dürüst bir betimleme olsun diye işlemleri birimlere rastlantıyla atar. Yerel kontrol ya da bloklama, benzer birimleri gruplar; böylece bu birimlerin farkları hatadan çıkar. Rastgele blok tasarımı üçünü de kullanır.
+Fisher, Rothamsted'deki tarla denemelerini üç ilke etrafında tasarladı [@fisher1935; @krishnan1997]. Tekrarlama, $\sigma^2$ kestirilebilsin diye her işlemi birkaç birime uygular. Rastgeleleştirme, hiçbir gizli neden bir işlemi izlemesin ve bağımsız hataların modeli uygun bir betimleme olsun diye işlemleri birimlere rastlantıyla atar. Yerel kontrol ya da bloklama, benzer birimleri gruplar; böylece bu birimlerin farkları hatadan çıkar. Rastgele blok tasarımı üçünü de kullanır.
 
 ## İki değişim kaynağı
 

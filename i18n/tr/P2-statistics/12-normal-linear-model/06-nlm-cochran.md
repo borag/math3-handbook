@@ -55,7 +55,7 @@ Bu formlar bağımsızdır. Bir parça ancak ve ancak $A_i\boldsymbol{\mu} = \ma
 
 Sütun uzayları $L_0 \subset L$ olan ve boyutları $p_0 < p$ olan iki iç içe doğrusal model için $P_0$ ve $H$ şapka matrisleri olsun. O zaman şu eşitlik geçerlidir:
 $$ I_n = P_0 + (H - P_0) + (I_n - H) , $$ {#eq:nlm-three-pieces}
-Ranklar $p_0$, $p - p_0$ ve $n - p$'dir ve toplamları $n$ eder. Ortadaki matris, $L$'nin $L_0$'a ortogonal kısmı üzerine izdüşüm yapar. $\mathbf{Y}^{\mathsf T}(H - P_0)\mathbf{Y} = \lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ de @fig:nlm-opening içindeki üçgenin bir kenarıdır. @sec:nlm-f-test, $F$ testini bu ayrışımdan kurar.
+Ranklar $p_0$, $p - p_0$ ve $n - p$'dir ve toplamları $n$ eder. Ortadaki matris, $L$'nin $L_0$'a ortogonal kısmı üzerine izdüşüm yapar. $\mathbf{Y}^{\mathsf T}(H - P_0)\mathbf{Y} = \lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ de @fig:nlm-opening içindeki üçgenin bir dik kenarıdır. @sec:nlm-f-test, $F$ testini bu ayrışımdan kurar.
 
 ::: example ex:nlm-one-way-cochran (Tek yönlü düzen)
 Her birinde $n_i$ gözlem olan $k$ grup alın. $n = \sum_i n_i$ olsun ve $Y_{ij} = \mu_i + \varepsilon_{ij}$ olsun. Hatalar bağımsız $\mathcal{N}(0, \sigma^2)$ olsun. $L_0$, $\mathbf{1}$ doğrusu; $L$ ise $k$ grup gösterge vektörünün gerdiği uzay olsun. O zaman @eq:nlm-three-pieces şu ayrışımdır:

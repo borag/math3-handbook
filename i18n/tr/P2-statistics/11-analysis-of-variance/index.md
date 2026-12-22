@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan, 20 parselik bir tarlada dört gübreyi deniyor. Her gübre, rastgele seçilen 5 parsele veriliyor ve her parselin hasadı kilogram cinsinden tartılıyor. @fig:anova-opening Lan'ın verilerini gösteriyor. Dört grubun ortalaması birbirinden farklı: 21, 25, 22 ve 26 kg. Ama bir grubun içindeki parseller de birbirinden birkaç kilogram farklı. Ortalamalar arasındaki farklar, grupların içindeki dağılımın rastlantıyla yaratacağı farklardan daha büyük mü?
+Lan, 20 parselik bir tarlada dört gübreyi deniyor. Her gübre, rastgele seçilen 5 parsele veriliyor ve her parselin hasadı kilogram cinsinden tartılıyor. @fig:anova-opening Lan'ın verilerini gösteriyor. Dört grubun ortalaması birbirinden farklı: 21, 25, 22 ve 26 kg. Ama bir grubun içindeki parseller de birbirinden birkaç kilogram farklı. Ortalamalar arasındaki farklar, grupların içindeki saçılımın rastlantıyla yaratacağı farklardan daha büyük mü?
 
 ::: figure fig:anova-opening {fig=p2-anova-opening width=1}
 Lan'ın A'dan D'ye gübreler için hasatları, kg cinsinden, her gübrede 5 parsel. Kısa çubuklar grup ortalamalarını, kesikli doğru ise genel ortalama olan 23.5'i gösterir. D grubunda işaretli parsel için $29 - 23.5 = 5.5$ sapması, gruplar arasındaki $26 - 23.5 = 2.5$ parçasına ve grubun içindeki $29 - 26 = 3$ parçasına ayrılır.

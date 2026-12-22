@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Tasarım matrisinin sütunları doğrusal bağımlıya yakın olduğunda matriste **çoklu doğrusal bağlantı** (multicollinearity) vardır. @def:ols-linear-model içindeki rank koşulu yine sağlanır ama $X^{\mathsf T}X$ tekile yakındır. Bu matrisin tersi, $\sigma^2$ çarpanı farkıyla $\hat{\boldsymbol{\beta}}$'nın kovaryans matrisidir ve büyük elemanlara sahiptir. A1'in diliyle $X$'in en küçük tekil değeri küçüktür ve en büyük tekil değerin en küçüğe oranı, yani @def:condition-number ile verilen koşul sayısı, büyüktür.
 
-@fig:ols-collinear etkiyi gösteriyor. Her iki panelde model $Y = 1 + x_1 + x_2 + \varepsilon$, $n = 20$ ve $\sigma = 1$'dir. Her nokta, simüle edilen bir veri kümesinin $(\hat\beta_1, \hat\beta_2)$ ikilisidir. İki sütunun korelasyonu $0.97$ olduğunda bulut, $\hat\beta_1 + \hat\beta_2 = 2$ doğrusu boyunca uzanan uzun ve ince bir elips olur. İki katsayının toplamı iyi belirlenir ama her biri tek başına belirlenemez. $\hat\beta_1$'in varyansı, korelasyonu $0.32$ olan sütunlara göre yaklaşık on bir kat büyüktür.
+@fig:ols-collinear etkiyi gösteriyor. Her iki panelde model $Y = 1 + x_1 + x_2 + \varepsilon$, $n = 20$ ve $\sigma = 1$'dir. Her nokta, simüle edilen bir veri kümesinin $(\hat\beta_1, \hat\beta_2)$ ikilisidir. İki sütunun korelasyonu $0.97$ olduğunda bulut, $\hat\beta_1 + \hat\beta_2 = 2$ doğrusu boyunca uzanan uzun ve ince bir elips olur. İki katsayının toplamı iyi belirlenir ama her biri tek başına belirlenemez. $\hat\beta_1$'in varyansı, korelasyonu $0.32$ olan sütunlardakinin yaklaşık on bir katıdır.
 
 ::: figure fig:ols-collinear {fig=p2-ols-collinear width=0.8}
 İki tasarım için 200 simüle edilmiş veri kümesinden $(\hat\beta_1, \hat\beta_2)$ kestirimleri ve normal dağılımlarının $\%95$'lik elipsi. (a) Sütunların korelasyonu $0.32$'dir. (b) Sütunların korelasyonu $0.97$'dir ve elips $\hat\beta_1 + \hat\beta_2 = 2$ doğrusu boyunca uzanır.
@@ -81,11 +81,11 @@ Teorem, her $\boldsymbol{\beta}$ ve $\sigma^2$ için en küçük kareleri geçen
 :::
 
 ::: pitfall pit:ols-ridge-scale (Ridge regresyonu birimlere bağlıdır)
-En küçük kareler, santimetrede ve metrede aynı uyum değerlerini verir. Ridge regresyonu vermez: metreyle ölçülen bir sütunun katsayısı santimetreyle ölçülene göre 100 kat büyüktür ve ceza onu farklı ele alır. Uyumdan önce sütunları merkezleyin ve ölçekleyin, sonra katsayıları özgün birimlerde bildirin.
+En küçük kareler, santimetrede ve metrede aynı uyum değerlerini verir. Ridge regresyonu vermez: metreyle ölçülen bir sütunun katsayısı santimetreyle ölçülenin katsayısının 100 katıdır ve ceza onu farklı ele alır. Uyumdan önce sütunları merkezleyin ve ölçekleyin, sonra katsayıları özgün birimlerde bildirin.
 :::
 
 ::: check chk:ols-ridge
-1. Bir regresörün $R_j^2 = 0.9$'dur. Varyans şişirme faktörü kaçtır?
+1. Bir regresör için $R_j^2 = 0.9$'dur. Varyans şişirme faktörü kaçtır?
 2. $\lambda \to \infty$ olduğunda $\hat{\boldsymbol{\beta}}_\lambda$ nedir? $\lambda \to 0$ olduğunda nedir?
 3. Tekil koordinatlarda bir yönde $d_j = 0.1$ ve $\lambda = 1$'dir. Ridge regresyonu $\hat{\boldsymbol{\beta}}$'nın o bileşenini hangi çarpanla çarpar?
 :::

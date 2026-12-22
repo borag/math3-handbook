@@ -75,7 +75,7 @@ olayı için $P_{\theta_0}(A_n) \to 1$ olur. $A_n$ üzerinde $\theta > \theta_0 
 İçbükeylik olmadığında, tutarlılık için $\ell_n$'nin bütün parametre uzayı üzerinde aynı anda denetlenmesi gerekir. Abraham Wald, 1949'da en çok olabilirlik kestiricisinin tutarlılığını bu türden genel koşullar altında ispatladı [@wald1949]. Van der Vaart'ın kitabı genel sürümleri tam ispatlarıyla verir [@vandervaart1998].
 
 ::: pitfall pit:mle-consistency-model (Neye tutarlı?)
-Bütün bu sonuçlar, verinin modelden geldiğini varsayar. Gelmiyorsa en çok olabilirlik kestiricisi çoğu durumda yine yakınsar, ama $D(f_{\text{gerçek}} \,\|\, f_\theta)$'yı minimize eden $\theta^*$ parametresine yakınsar. Bu, ıraksama anlamında modelin gerçeğe en yakın üyesidir. Ortalaması 2 olan bir gama dağılımından gelen veriye üstel bir dağılım uydurursanız $\hat\lambda = \frac1{\bar X}$ değeri $\frac12$'ye yakınsar. Uydurulan dağılımın ortalaması doğru, biçimi yanlıştır ve ondan hesaplanan olasılıklar kuyruklarda gerçek değerlerden çok uzak olabilir.
+Bütün bu sonuçlar, verinin modelden geldiğini varsayar. Gelmiyorsa en çok olabilirlik kestiricisi birçok durumda yine yakınsar, ama $D(f_{\text{gerçek}} \,\|\, f_\theta)$'yı minimize eden $\theta^*$ parametresine yakınsar. Bu, ıraksama anlamında modelin gerçeğe en yakın üyesidir. Ortalaması 2 olan bir gama dağılımından gelen veriye üstel bir dağılım uydurursanız $\hat\lambda = \frac1{\bar X}$ değeri $\frac12$'ye yakınsar. Uydurulan dağılımın ortalaması doğru, biçimi yanlıştır ve ondan hesaplanan olasılıklar kuyruklarda gerçek değerlerden çok uzak olabilir.
 :::
 
 ::: check chk:mle-consistency

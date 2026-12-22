@@ -99,7 +99,7 @@ O zaman @lem:clt-exp-limit ile $P(nD > y) = (1 - \frac yn)^n \to e^{-y}$ olur, y
 Böylece $\frac{n v_J}{1/4}$, 1'e değil, ortalaması 2 ve varyansı 20 olan $E^2$ rastgele değişkenine dağılımda yakınsar. Efron bu limiti verir ve onu ortancanın varyansını doğru kestiren bootstrap ile karşılaştırır [@efron1979, Kısım 3]. Ortanca komşu sıra istatistikleri arasında sıçrar ve jackknife'ın $n$ küçük değişikliği sıçramanın büyüklüğünü görmez.
 
 ::: pitfall pit:boot-jackknife-unsmooth (Jackknife pürüzsüz bir istatistik ister)
-Jackknife standart hatasını yalnızca veriyle düzgün biçimde değişen istatistikler için kullanın: ortalamalar, ortalamaların oranları, korelasyonlar, momentlerin pürüzsüz fonksiyonları. Ortancalar, kantiller ve maksimumlar için bootstrap kullanın. Efron ve Hastie, pürüzsüz olmayan istatistikler için bootstrap'i jackknife'tan daha güvenilir bulur [@efron2016, Kısım 10.2].
+Jackknife standart hatasını yalnızca veriyle pürüzsüz biçimde değişen istatistikler için kullanın: ortalamalar, ortalamaların oranları, korelasyonlar, momentlerin pürüzsüz fonksiyonları. Ortancalar, kantiller ve maksimumlar için bootstrap kullanın. Efron ve Hastie, pürüzsüz olmayan istatistikler için bootstrap'i jackknife'tan daha güvenilir bulur [@efron2016, Kısım 10.2].
 :::
 
 ::: check chk:boot-jackknife

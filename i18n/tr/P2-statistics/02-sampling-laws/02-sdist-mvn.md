@@ -70,7 +70,7 @@ $$ f(\mathbf{x}) = (2\pi)^{-p/2} \exp\Big(-\frac12 \lVert A^{-1}(\mathbf{x} - \b
 $p = 2$ için @eq:sdist-mvn-density, P1'deki iki değişkenli normal yoğunluktur (@def:bivariate-normal). Yoğunluk, $(\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})$ kuadratik formunun sabit olduğu kümelerde sabittir. $\Sigma = Q\Lambda Q^{\mathsf T}$ ile bu kümeler, merkezi $\boldsymbol{\mu}$ olan ve eksenleri $\Sigma$'nın özvektörleri boyunca uzanan elipsoitlerdir. Yarı uzunlukları $\sqrt{\lambda_i}$ ile orantılıdır. @fig:sdist-mvn-contours içindeki resim bunları düzlemde çizer.
 
 ::: figure fig:sdist-mvn-contours {fig=p2-sdist-mvn-contours width=1}
-Düzlemde üç normal yoğunluğun eş düzey eğrileri. Her biri $(\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu}) = 1, 4, 9$ düzeylerinde çizilmiştir. Doğru parçaları elipslerin eksenleridir: $\Sigma$'nın $\sqrt{\lambda_i}$ ile ölçeklenmiş özvektörleri. Solda: $\Sigma = I$, daireler. Ortada: köşegen elemanları 2 ve 0.5 olan köşegen $\Sigma$. Sağda: varyansları 1 ve korelasyonu 0.8 olan $\Sigma$. Özdeğerleri 1.8 ve 0.2'dir, eksenler köşegenler boyuncadır.
+Düzlemde üç normal yoğunluğun eş düzey eğrileri. Her biri $(\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu}) = 1, 4, 9$ düzeylerinde çizilmiştir. Doğru parçaları elipslerin eksenleridir: $\Sigma$'nın $\sqrt{\lambda_i}$ ile ölçeklenmiş özvektörleri. Solda: $\Sigma = I$, çemberler. Ortada: köşegen elemanları 2 ve 0.5 olan köşegen $\Sigma$. Sağda: varyansları 1 ve korelasyonu 0.8 olan $\Sigma$. Özdeğerleri 1.8 ve 0.2'dir, eksenler köşegenler boyuncadır.
 :::
 
 ## Korelasyonsuz bileşenler bağımsızdır

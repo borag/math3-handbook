@@ -40,12 +40,12 @@ reviewed_by: ""
 
 ::: answer chk:cint-likelihood
 1. $\ell(p) = 7 \ln p + 13 \ln(1 - p)$ ve $\hat p = 0.35$ iken aralık, $2\bigl(\ell(0.35) - \ell(p)\bigr) \le 3.841$ koşulunu sağlayan $p$ değerlerinin kümesidir.
-2. $\mu = \frac1\lambda$ fonksiyonu olarak log-olabilirlik $-n\ln\mu - \frac{s}{\mu}$ olur. Bu, $\mu$'de $\ell$'nin $\lambda = \frac1\mu$'de aldığı değerle aynı değeri alır. En büyük değer aynıdır, bu yüzden tanımdaki iki küme $x \mapsto \frac1x$ altında birbirine karşılık gelir.
+2. Log-olabilirlik, $\mu = \frac1\lambda$ değişkeninin fonksiyonu olarak $-n\ln\mu - \frac{s}{\mu}$ olur. Bu, $\mu$'de $\ell$'nin $\lambda = \frac1\mu$'de aldığı değerle aynı değeri alır. En büyük değer aynıdır, bu yüzden tanımdaki iki küme $x \mapsto \frac1x$ altında birbirine karşılık gelir.
 3. Toplam sayı $t$ pozitifse $\lambda \to 0$ iken $\ell(\lambda) = t \ln\lambda - n\lambda \to -\infty$ olur, bu yüzden eşitsizlik 0 yakınında sağlanmaz.
 :::
 
 ::: answer chk:cint-prediction
-1. Güven aralığı $50 \pm 2.064 \cdot 0.8 = [48.35, 51.65]$ olur. Öngörü aralığı $50 \pm 2.064 \cdot 4\sqrt{1.04} = 50 \pm 8.42 = [41.58, 58.42]$ olur ve yaklaşık beş kat daha geniştir.
+1. Güven aralığı $50 \pm 2.064 \cdot 0.8 = [48.35, 51.65]$ olur. Öngörü aralığı $50 \pm 2.064 \cdot 4\sqrt{1.04} = 50 \pm 8.42 = [41.58, 58.42]$ olur ve genişliği güven aralığınınkinin yaklaşık beş katıdır.
 2. $n \ge \frac{1.96^2}{4 \cdot 0.01^2} = 9604$.
 3. $n$ yalnızca $\frac{\sigma}{E}$'ye bağlıdır, bu yüzden değişmez.
 :::
@@ -91,7 +91,7 @@ bu yüzden $\nu \le m + n - 2$ olur ve eşitlik $\frac{a}{m-1} = \frac{b}{n-1}$ 
 :::
 
 ::: solution exr:cint-zero
-$\hat p = 0$, bu yüzden Wald aralığı tek noktalı $\{0\}$ kümesidir. Wilson aralığı $[0, 0.278]$ ve Clopper-Pearson aralığı $[0, 1 - 0.025^{1/10}] = [0, 0.3085]$ olur. Wilson'ı ya da Clopper-Pearson'ı bildirin. Wald aralığı, on parçanın veremeyeceği bir kesinlik iddia eder.
+$\hat p = 0$, bu yüzden Wald aralığı tek noktalı $\{0\}$ kümesidir. Wilson aralığı $[0, 0.278]$ ve Clopper-Pearson aralığı $[0, 1 - 0.025^{1/10}] = [0, 0.3085]$ olur. Wilson ya da Clopper-Pearson aralığını bildirin. Wald aralığı, on parçanın veremeyeceği bir kesinlik iddia eder.
 :::
 
 ::: solution exr:cint-exponential-mean

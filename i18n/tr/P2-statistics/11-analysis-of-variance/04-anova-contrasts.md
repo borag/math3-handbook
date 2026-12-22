@@ -84,10 +84,10 @@ $$ \max_c \frac{(\hat\psi_c - \psi_c)^2}{s^2\sum_i c_i^2/n_i} = \frac{\sum_i n_i
 Burada $F^*$, $Y_{ij} - \mu_i$ verisinin $F$ istatistiğidir. Bu veri, bütün etkilerin 0 olduğu modele uyar ve aynı $\operatorname{SSW}$'ye sahiptir. @thm:anova-f-null gereğince $F^* \sim F(k - 1, N - k)$ olur. Bütün aralıklar ancak ve ancak $F^* \le F_{k-1,N-k,\alpha}$ ise geçerlidir.
 :::
 
-@fig:anova-scheffe ispatı üç grup için çiziyor. İspat ayrıca şunu da gösterir: $F$ testi $H_0$'ı ancak ve ancak bir kontrastın Scheffé aralığı 0'ı içermiyorsa reddeder.
+@fig:anova-scheffe ispatı üç grup için çiziyor. İspat ayrıca şunu da gösterir: $F$ testi $H_0$'ı ancak ve ancak en az bir kontrastın Scheffé aralığı 0'ı içermiyorsa reddeder.
 
 ::: figure fig:anova-scheffe {fig=p2-anova-scheffe width=0.6}
-$k = 3$ grup için Scheffé sınırı. Kontrastlar bir düzlem oluşturur ve her $\frac{\hat\psi_c - \psi_c}{\sigma\sqrt{\sum_i c_i^2/n_i}}$ istatistiği, tek bir $\mathbf{w}$ vektörünün $c$ yönü üzerindeki izdüşümüdür. Bütün izdüşümler en çok $\lVert\mathbf{w}\rVert$ kadardır ve $\lVert\mathbf{w}\rVert^2$, $\chi^2(2)$ dağılımına sahiptir. Yarıçapı $\sqrt{\chi^2_{2,0.05}} = 2.45$ olan daire bütün yönleri aynı anda sınırlar.
+$k = 3$ grup için Scheffé sınırı. Kontrastlar bir düzlem oluşturur ve her $\frac{\hat\psi_c - \psi_c}{\sigma\sqrt{\sum_i c_i^2/n_i}}$ istatistiği, tek bir $\mathbf{w}$ vektörünün $c$ yönü üzerindeki izdüşümüdür. Bütün izdüşümler en çok $\lVert\mathbf{w}\rVert$ kadardır ve $\lVert\mathbf{w}\rVert^2$, $\chi^2(2)$ dağılımına sahiptir. Yarıçapı $\sqrt{\chi^2_{2,0.05}} = 2.45$ olan çember bütün yönleri aynı anda sınırlar.
 :::
 
 ::: example ex:anova-lan-pairs (Lan'ın altı farkı)
@@ -98,10 +98,10 @@ Bir farkın standart hatası $s\sqrt{2/5} = 1.095$ kg'dır. $\%95$'lik aralıkla
 Lan'ın ortalamalarının altı farkı ve $\%95$'lik aralıkları: düzeltmesiz $t$, Bonferroni, Tukey ve Scheffé, her grupta soldan sağa. Dikey çizgi 0'dır. Ortalama çiftleri için Tukey aralıkları, eşzamanlı üç yöntem arasında en kısa olanlardır.
 :::
 
-Ortalama çiftleri için Tukey yöntemi üçünün en iyisidir. Önceden belirlenmiş birkaç kontrast için Bonferroni kazanır. Scheffé genelliğinin bedelini öder, ama veriye bakıldıktan sonra seçilen kontrastlara izin veren üçlüdeki tek yöntem odur.
+Ortalama çiftleri için Tukey yöntemi üçünün en iyisidir. Önceden belirlenmiş birkaç kontrast için Bonferroni kazanır. Scheffé genelliğinin bedelini öder, ama üçü arasında, veriye bakıldıktan sonra seçilen kontrastlara izin veren tek yöntem odur.
 
 ::: example ex:anova-lan-holm (Altı çift üzerinde Holm yöntemi)
-Lan aralık değil test istiyorsa, @alg:hyt-holm içindeki [[holm-procedure|Holm yöntemi]] Bonferroni'den daha çok hipotez reddeder ve aile bazında hata düzeyini korur. 16 serbestlik derecesindeki altı $t$ istatistiğinin iki yönlü p-değerleri şöyledir: $D - A$ için 0.0003, $B - A$ ve $D - C$ için 0.0022, $B - C$ için 0.015, $C - A$ ve $D - B$ için 0.37. Holm bunları sırayla $\frac{0.05}{6}$, $\frac{0.05}{5}$, $\frac{0.05}{4}$, $\frac{0.05}{3}$ ve $\frac{0.05}{2}$ ile karşılaştırır. İlk dördü sınırlarının altındadır ve $0.37 > 0.025$ yöntemi durdurur. Böylece Holm, @ex:anova-lan-pairs aralıklarının kaçırdığı $B - C$ farkını da bulur. Bedeli, Holm'ün her fark için bir aralık vermemesidir.
+Lan aralık değil test istiyorsa, @alg:hyt-holm içindeki [[holm-procedure|Holm yöntemi]] Bonferroni'den daha çok hipotez reddeder ve aile bazında hata düzeyini korur. 16 serbestlik derecesindeki altı $t$ istatistiğinin iki yönlü p-değerleri şöyledir: $D - A$ için 0.0003, $B - A$ ve $D - C$ için 0.0022, $B - C$ için 0.015, $C - A$ ve $D - B$ için 0.37. Holm bunları sırayla $\frac{0.05}{6}$, $\frac{0.05}{5}$, $\frac{0.05}{4}$, $\frac{0.05}{3}$ ve $\frac{0.05}{2}$ ile karşılaştırır. İlk dördü sınırlarının altındadır ve $0.37 > 0.025$ yöntemi durdurur. Böylece Holm, @ex:anova-lan-pairs aralıklarının kaçırdığı $B - C$ farkını da bulur. Bedeli, Holm'un her fark için bir aralık vermemesidir.
 :::
 
 ::: pitfall pit:anova-data-snooping (Veriye bakıldıktan sonra seçilen kontrastlar)

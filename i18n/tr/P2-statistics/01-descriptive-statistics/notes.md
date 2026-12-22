@@ -14,7 +14,7 @@ Ampirik dağılım fonksiyonunun teoremleri, tek bir derginin tek bir cildinden 
 
 ## Buradan nereye
 
-Bölüm 2, normal bir örneklem için örneklem ortalamasının ve $S_n^2$'nin kesin dağılımını buluyor. Bölüm 3, hangi özetlerin bir parametrenin iyi kestirimleri olduğunu ve $S_n^2$'de neden $n - 1$'e bölündüğünü soruyor. Bölüm 8, değerleri atılmış sıra istatistikleri olan sıralardan testler kuruyor. Bölüm 9, her formülde $F$ yerine $F_n$ koyuyor (@prop:desc-ecdf-quantile ile gelen yerine koyma kuralı) ve $F_n$'den yeniden örnekleme yapıyor. Bölüm 10, bir serpilme grafiğine bir doğru uyduruyor.
+Bölüm 2, normal bir örneklem için örneklem ortalamasının ve $S_n^2$'nin kesin dağılımını buluyor. Bölüm 3, hangi özetlerin bir parametrenin iyi kestirimleri olduğunu ve $S_n^2$'de neden $n - 1$'e bölündüğünü soruyor. Bölüm 8, değerleri atılmış sıra istatistikleri olan ranklardan testler kuruyor. Bölüm 9, her formülde $F$ yerine $F_n$ koyuyor (@prop:desc-ecdf-quantile ile gelen yerine koyma kuralı) ve $F_n$'den yeniden örnekleme yapıyor. Bölüm 10, bir serpilme grafiğine bir doğru uyduruyor.
 
 P7 Matematiksel İstatistik dersi, $\sqrt{n}(F_n - F)$ ampirik sürecini ve onun limitini ele alır; bu cildin teoremlerinin genel biçimlerinin de yeri orasıdır. P17 Bayesçi Parametrik Olmayan Yöntemler dersi, $F$'nin kendisine bir önsel dağılım koyar. Dirençli kestirimler teorisi, kırılma noktasını ve tek bir değerin etkisini genel olarak inceler; @exr:desc-breakdown alıştırması bu teorinin ilk alıştırmasıdır [@huber1981].
 

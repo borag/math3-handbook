@@ -151,12 +151,12 @@ Model 2'de @pit:ols-dummy-trap içindeki kukla değişken tuzağı vardır ve ke
 
 ::: solution exr:ols-legendre
 1. $\sum_i(y_i - \mu)^2$ ifadesinin türevi $-2\sum_i(y_i - \mu)$'dür ve $\bar y$ noktasında 0'dır.
-2. $\mathbf{c}$ yönündeki gradyan $-2\sum_i(\mathbf{p}_i - \mathbf{c})$'dir ve noktaların ortalamasında $\mathbf{0}$'dır.
+2. $\mathbf{c}$'ye göre gradyan $-2\sum_i(\mathbf{p}_i - \mathbf{c})$'dir ve noktaların ortalamasında $\mathbf{0}$'dır.
 3. $\ell(\boldsymbol{\beta}, \sigma^2) = -\frac n2\ln(2\pi\sigma^2) - \frac{\lVert\mathbf{y} - X\boldsymbol{\beta}\rVert^2}{2\sigma^2}$. Her $\sigma^2$ için $\hat{\boldsymbol{\beta}}$'da en büyüktür. Sonra $\hat\sigma^2 = \frac{\operatorname{RSS}}{n} = \frac{n - p}{n}s^2$ olur ve bu aşağı yönde yanlıdır.
 :::
 
 ::: solution exr:ols-galton
-1. $P$ ebeveyn ortalaması, $C$ çocuk olsun. $\operatorname{Var} P = \frac{\sigma^2}{2}$ ve $\operatorname{Cov}(C, P) = \rho\sigma^2$, bu yüzden eğim $2\rho$'dur ve $\rho = \frac13$ için $\frac23$ bulunur.
+1. $P$ orta ebeveyn, $C$ çocuk olsun. $\operatorname{Var} P = \frac{\sigma^2}{2}$ ve $\operatorname{Cov}(C, P) = \rho\sigma^2$, bu yüzden eğim $2\rho$'dur ve $\rho = \frac13$ için $\frac23$ bulunur.
 2. $\frac{\operatorname{Cov}(C, P)}{\operatorname{Var} C} = \rho = \frac13$.
 3. $\frac{\rho\sigma^2}{\sigma \cdot \sigma/\sqrt2} = \sqrt2\rho \approx 0.47$ ve bu $\rho$'dan büyüktür: iki ebeveynin ortalaması, tek ebeveynden daha iyi öngörür.
 :::

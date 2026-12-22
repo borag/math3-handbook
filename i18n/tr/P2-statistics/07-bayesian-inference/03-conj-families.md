@@ -57,7 +57,7 @@ $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{
 Üs, $\mu$'de baş katsayısı $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ ve doğrusal katsayısı $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$ olan bir ikinci dereceden ifadenin $-\frac12$ katıdır. Tam kareye tamamlamak $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ artı bir sabit verir. Bu, $\operatorname{N}(\mu_n, \tau_n^2)$ yoğunluğunun üssüdür.
 :::
 
-Bir varyansın tersi bir kesinliktir. Teorem kesinliklerin toplandığını söyler: sonsal kesinlik, önsel kesinlik ile $\bar x$'in $\frac{n}{\sigma^2}$ kesinliğinin toplamıdır. Sonsal ortalama, $\mu_0$ ile $\bar x$'in kesinlikleriyle ağırlıklandırılmış ortalamasıdır.
+Bir varyansın çarpmaya göre tersine kesinlik denir. Teorem kesinliklerin toplandığını söyler: sonsal kesinlik, önsel kesinlik ile $\bar x$'in $\frac{n}{\sigma^2}$ kesinliğinin toplamıdır. Sonsal ortalama, $\mu_0$ ile $\bar x$'in kesinlikleriyle ağırlıklandırılmış ortalamasıdır.
 
 ::: example ex:conj-rice (Pirinç torbaları)
 Bir makine pirinç torbalarını doldurur ve bir torbanın ağırlığı, standart sapması $\sigma = 4$ g olarak bilinen normal bir dağılıma sahiptir. Ana'nın $\mu$ ortalaması için önseli $\operatorname{N}(1000, 3^2)$ g'dir. Dokuz torbanın ortalama ağırlığı $\bar x = 1004.2$ g'dir. Kesinlikler $\frac19 = 0.111$ ve $\frac{9}{16} = 0.5625$'tir; toplamları $0.674$'tür. Böylece $\tau_n^2 = 1.485$, $\tau_n = 1.22$ g ve $\mu_n = 0.165 \cdot 1000 + 0.835 \cdot 1004.2 = 1003.51$ g olur (@fig:conj-normal-normal).
@@ -88,6 +88,6 @@ Parametreyi değiştirdiğimizde bir önsel yoğunluk değişir. Teorem, $\eta =
 :::
 
 ::: check chk:conj-families
-1. Bir Poisson sürecinde saat başına $\lambda$ oranıyla 5 saatte 15 çağrı geliyor. $\operatorname{Gamma}(3, 1)$ önselinden sonsal dağılımı ve ortalamasını verin.
+1. Bir Poisson sürecinde saat başına $\lambda$ hızıyla 5 saatte 15 çağrı geliyor. $\operatorname{Gamma}(3, 1)$ önselinden sonsal dağılımı ve ortalamasını verin.
 2. @thm:conj-normal-normal teoreminde $\tau_0 \to \infty$ iken sonsal dağılım nedir?
 :::

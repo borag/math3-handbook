@@ -41,7 +41,7 @@ Fark $0.025\,\sigma^2 \begin{pmatrix} 9 & -3 \\ -3 & 1 \end{pmatrix}$'dir ve bu,
 @fig:nlm-gauss-markov matris biçimini bir simülasyonda gösteriyor. İki bulutun merkezi aynıdır, çünkü iki kestirici de yansızdır. En küçük kareler bulutu, bir yön dışında her yönde daha dardır.
 
 ::: figure fig:nlm-gauss-markov {fig=p2-nlm-gauss-markov width=1}
-$\boldsymbol{\beta} = (1.3, 0.9)$, $\sigma = 0.8$ ve normal hatalarla (tohum 12) benzetimle üretilen 300 beşli yay ölçümü kümesi için, uç nokta doğrusunun $(\tilde\beta_0, \tilde\beta_1)$ ve en küçük kareler kestiricisinin $(\hat\beta_0, \hat\beta_1)$ kestirimleri. Eğriler, her normal dağılımın $\%95$'ini içeren elipslerdir. En küçük kareler elipsi diğerinin içinde kalır ve ona iki noktada değer; orada @ex:nlm-endpoint örneğindeki $(1, 3)$ yönü eşit varyanslar verir.
+$\boldsymbol{\beta} = (1.3, 0.9)$, $\sigma = 0.8$ ve normal hatalarla (tohum 12) simülasyonla üretilen 300 beşli yay ölçümü kümesi için, uç nokta doğrusunun $(\tilde\beta_0, \tilde\beta_1)$ ve en küçük kareler kestiricisinin $(\hat\beta_0, \hat\beta_1)$ kestirimleri. Eğriler, her normal dağılımın $\%95$'ini içeren elipslerdir. En küçük kareler elipsi diğerinin içinde kalır ve ona iki noktada değer; orada @ex:nlm-endpoint örneğindeki $(1, 3)$ yönü eşit varyanslar verir.
 :::
 
 ## Teoremin söylemedikleri

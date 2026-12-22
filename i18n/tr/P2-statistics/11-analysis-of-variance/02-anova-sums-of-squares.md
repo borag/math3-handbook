@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yanıtın genel ortalamadan sapmasının iki parçası vardır: grup ortalamasının genel ortalamadan sapması ve yanıtın kendi grup ortalamasından sapması. @fig:anova-opening bu iki parçayı bir parsel için gösteriyor. Bütün birimler üzerinde kare alıp toplamak üç kareler toplamı verir ve bunlar birbirine eklenir.
+Bir yanıtın genel ortalamadan sapmasının iki parçası vardır: grup ortalamasının genel ortalamadan sapması ve yanıtın kendi grup ortalamasından sapması. @fig:anova-opening bu iki parçayı bir parsel için gösteriyor. Bütün birimler üzerinde kare alıp toplamak üç kareler toplamı verir ve ikisinin toplamı üçüncüyü verir.
 
 ## Ayrışım
 
@@ -45,7 +45,7 @@ Merkezlenmiş $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{1}$ veri vektörü,
 $\operatorname{MSB} = \frac{\operatorname{SSB}}{k - 1}$ niceliğine gruplar arası **kareler ortalaması** (mean square), $\operatorname{MSW} = \frac{\operatorname{SSW}}{N - k}$ niceliğine de gruplar içi kareler ortalaması denir. $F = \frac{\operatorname{MSB}}{\operatorname{MSW}}$ oranına $F$ istatistiği denir.
 :::
 
-Her kareler ortalaması, bir kareler toplamının kendi serbestlik derecesine bölünmesidir. $k$ grup ortalaması vardır ve bunlar genel ortalamaya tek bir doğrusal bağıntıyla bağlıdır, bu yüzden $\operatorname{SSB}$'nin $k - 1$ serbestlik derecesi vardır. $n_i$ sapmadan oluşan her grup 0'a toplanır, bu yüzden $\operatorname{SSW}$'nin $\sum_i (n_i - 1) = N - k$ serbestlik derecesi vardır. Serbestlik dereceleri de toplamlar gibi birbirine eklenir: $(k - 1) + (N - k) = N - 1$. Her değişim kaynağı için kareler toplamını, serbestlik derecesini, kareler ortalamasını ve $F$ istatistiğini listeleyen tabloya **ANOVA tablosu** (ANOVA table) denir.
+Her kareler ortalaması, bir kareler toplamının kendi serbestlik derecesine bölünmesidir. $k$ grup ortalaması vardır ve bunlar genel ortalamaya tek bir doğrusal bağıntıyla bağlıdır, bu yüzden $\operatorname{SSB}$'nin $k - 1$ serbestlik derecesi vardır. Her gruptaki $n_i$ sapmanın toplamı 0'dır, bu yüzden $\operatorname{SSW}$'nin $\sum_i (n_i - 1) = N - k$ serbestlik derecesi vardır. Serbestlik dereceleri de toplamlar gibi birbirine eklenir: $(k - 1) + (N - k) = N - 1$. Her değişim kaynağı için kareler toplamını, serbestlik derecesini, kareler ortalamasını ve $F$ istatistiğini listeleyen tabloya **ANOVA tablosu** (ANOVA table) denir.
 
 ::: theorem thm:anova-f-null (F istatistiğinin dağılımı)
 @def:anova-one-way-model modelini varsayın ve $1 < k < N$ olsun. O zaman şunlar doğrudur:
@@ -57,7 +57,7 @@ Her kareler ortalaması, bir kareler toplamının kendi serbestlik derecesine b�
 ::: proof
 $\mathbf{Y}$ yanıtların vektörü, $\boldsymbol{\mu}$ onun ortalaması ve $\mathbf{Z} = \frac{1}{\sigma}(\mathbf{Y} - \boldsymbol{\mu})$, $\mathbb{R}^N$ içinde standart bir normal vektör olsun. $V_T$, $k$ grubun gösterge vektörlerinin gerdiği, boyutu $k$ olan işlem uzayı olsun. $V_0$, $V_T$ içinde yer alan $\mathbf{1}$ doğrusu olsun. $P_T$ ve $P_0$, $V_T$ ve $V_0$ üzerine izdüşüm matrisleri olsun.
 
-$\mathbf{y}$'nin $V_T$ üzerine izdüşümü grup ortalamalarının $\mathbf{m}$ vektörüdür, çünkü $\mathbf{y} - \mathbf{m}$ her göstergeye ortogonaldir: elemanları her grup içinde 0'a toplanır. Aynı biçimde $P_0\mathbf{y} = \overline{y}_{\cdot\cdot}\mathbf{1}$ olur. Böylece $\operatorname{SSW} = \lVert (I - P_T)\mathbf{Y} \rVert^2$ ve $\operatorname{SSB} = \lVert (P_T - P_0)\mathbf{Y} \rVert^2$ olur. $P_T - P_0$ matrisi, boyutu $k - 1$ olan $L = V_T \cap V_0^\perp$ üzerine izdüşümdür.
+$\mathbf{y}$'nin $V_T$ üzerine izdüşümü grup ortalamalarının $\mathbf{m}$ vektörüdür, çünkü $\mathbf{y} - \mathbf{m}$ her göstergeye ortogonaldir: elemanlarının her grup içindeki toplamı 0'dır. Aynı biçimde $P_0\mathbf{y} = \overline{y}_{\cdot\cdot}\mathbf{1}$ olur. Böylece $\operatorname{SSW} = \lVert (I - P_T)\mathbf{Y} \rVert^2$ ve $\operatorname{SSB} = \lVert (P_T - P_0)\mathbf{Y} \rVert^2$ olur. $P_T - P_0$ matrisi, boyutu $k - 1$ olan $L = V_T \cap V_0^\perp$ üzerine izdüşümdür.
 
 1. $\boldsymbol{\mu}$ ortalaması $V_T$ içinde yer alır, bu yüzden $(I - P_T)\mathbf{Y} = \sigma(I - P_T)\mathbf{Z}$ olur. $P = P_T$ ile @thm:sdist-projection-chi-squared gereğince $\frac{\operatorname{SSW}}{\sigma^2} = \lVert (I - P_T)\mathbf{Z} \rVert^2 \sim \chi^2(N - k)$ olur ve bu, $P_T\mathbf{Z}$'den bağımsızdır. Grup ortalamaları, $P_T\mathbf{Y} = \boldsymbol{\mu} + \sigma P_T\mathbf{Z}$ vektörünün elemanlarıdır.
 2. $H_0$ altında $\boldsymbol{\mu} = \mu\mathbf{1}$ vektörü $V_0$ içinde yer alır, bu yüzden $(P_T - P_0)\mathbf{Y} = \sigma(P_T - P_0)\mathbf{Z}$ olur. Aynı teorem, $L$ üzerine izdüşümle birlikte $\frac{\operatorname{SSB}}{\sigma^2} \sim \chi^2(k - 1)$ verir. Bu, grup ortalamalarının bir fonksiyonudur, bu yüzden madde 1 gereğince $\operatorname{SSW}$'den bağımsızdır. O zaman $F = \frac{(\operatorname{SSB}/\sigma^2)/(k - 1)}{(\operatorname{SSW}/\sigma^2)/(N - k)}$, @def:sdist-f içindeki orandır ve $\sigma$ sadeleşir.
@@ -66,7 +66,7 @@ $\mathbf{y}$'nin $V_T$ üzerine izdüşümü grup ortalamalarının $\mathbf{m}$
 $F > F_{k-1,N-k,\alpha}$ olduğunda $H_0$'ı $\alpha$ düzeyinde reddeden teste **F testi** (F test) denir. Bu testin p-değeri, $F' \sim F(k - 1, N - k)$ için $\mathbb{P}(F' \ge F)$'dir. Test tek yönlüdür: ortalamalar arasındaki farklar $\operatorname{SSB}$'yi büyütür, onu küçülten bir şey yoktur. @fig:anova-f-null, $F$'nin simüle edilmiş değerlerini yoğunlukla karşılaştırıyor.
 
 ::: figure fig:anova-f-null {fig=p2-anova-f-null width=0.8}
-Ortalamaları eşit olan, her biri 5 normal değerden oluşan dört grup için, sabit bir tohumla simüle edilmiş 20 000 $F$ değerinin histogramı ve $F(3, 16)$ yoğunluğu. $F_{3,16,0.05} = 3.239$ değerinin ötesindeki taralı kuyruk, simüle edilen değerlerin $\%5.0$'ını içerir.
+Ortalamaları eşit olan, her biri 5 normal değerden oluşan dört grup için, sabit bir tohumla simüle edilmiş 20 000 $F$ değerinin histogramı ve $F(3, 16)$ yoğunluğu. $F_{3,16,0.05} = 3.239$ değerinin ötesindeki gölgeli kuyruk, simüle edilen değerlerin $\%5.0$'ını içerir.
 :::
 
 ::: example ex:anova-lan-table (Lan'ın ANOVA tablosu)

@@ -34,7 +34,7 @@ Uyku farkları için, $t_{9, 0.005} = 3.250$ alarak ortalama kazanç için $\%99
 :::
 
 ::: exercise exr:cint-plan {level=2}
-1. Bir anket, yarı genişliği 2 puan olan bir oran için $\%95$'lik bir aralık verecek. Kaç kişiye ihtiyaç var? $\%99$ için kaç kişi gerekir?
+1. Bir anket, bir oran için yarı genişliği 2 puan olan $\%95$'lik bir aralık verecek. Kaç kişiye ihtiyaç var? $\%99$ için kaç kişi gerekir?
 2. Bir fabrika, torbaların ortalama kütlesini $\%95$ düzeyinde 2 g hata payıyla bilmek istiyor ve geçmiş veriler $\sigma \approx 15$ g veriyor. Kaç torba tartmalıdır?
 :::
 
@@ -49,7 +49,7 @@ Lan'ın toplamı 6.5 dakika olan beş bekleme süresi için (@ex:cint-exponentia
 ::: exercise exr:cint-coverage-curves {level=2 compute=true}
 `examples/P2/interval` paketini kullanın.
 
-1. $n = 30$ için, $p = 0.01, 0.02, \ldots, 0.99$ değerlerinde Wald, Wilson ve Clopper-Pearson $\%95$'lik aralıklarının kesin kapsamasını `Coverage` ile hesaplayın ve üç eğriyi çizin.
+1. $n = 30$ için, $p = 0.01, 0.02, \ldots, 0.99$ değerlerinde $\%95$'lik Wald, Wilson ve Clopper-Pearson aralıklarının kesin kapsamasını `Coverage` ile hesaplayın ve üç eğriyi çizin.
 2. $n = 100$ ve $n = 1000$ için tekrarlayın. Wald eğrisi her yerde 0.95'e yaklaşıyor mu?
 3. Agresti ve Coull aralığını yeni bir `Method` olarak ekleyin ve eğrisini Wilson eğrisiyle karşılaştırın.
 :::
@@ -87,7 +87,7 @@ Brown, Cai ve DasGupta, bir oran için Wald aralığının kapsamasını düzens
 :::
 
 ::: exercise exr:cint-wilson-1927 {level=4 source=wilson1927}
-Wilson'ın 1927 tarihli notu, $\hat p$ değerini standart hatanın içine koymak yerine $p$ cinsinden bir eşitsizliği çözer. Onun akıl yürütmesini izleyin, @prop:cint-wilson-solves sonucunu onun gösterimiyle türetin ve aralığının merkezinin başlığında adı geçen ardışıklık yasasıyla nasıl ilişkili olduğunu açıklayın.
+Wilson'ın 1927 tarihli notu, $\hat p$ değerini standart hatanın içine koymak yerine $p$ cinsinden bir eşitsizliği çözer. Onun akıl yürütmesini izleyin, @prop:cint-wilson-solves sonucunu onun gösterimiyle türetin ve aralığının merkezinin, notun başlığında adı geçen ardışıklık yasasıyla nasıl ilişkili olduğunu açıklayın.
 :::
 
 ## Konuşalım

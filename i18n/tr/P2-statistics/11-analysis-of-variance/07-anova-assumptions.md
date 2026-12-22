@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$F$ testi, hataların bağımsız, normal ve tek bir $\sigma^2$ varyansına sahip olduğunu varsayar. Veri, bu varsayımlardan son ikisini test edebilir, ilkini edemez. Bu kısım ikisine nasıl bakılacağını, hangi bozulmaların önem taşıdığını ve daha az varsayım isteyen iki testi gösterir.
+$F$ testi, hataların bağımsız, normal ve tek bir $\sigma^2$ varyansına sahip olduğunu varsayar. Veri, bu varsayımlardan son ikisini test edebilir, ilkini edemez. Bu kısım varsayımlara nasıl bakılacağını, hangi bozulmaların önem taşıdığını ve daha az varsayım isteyen iki testi gösterir.
 
 ## Artıklar
 
@@ -25,7 +25,7 @@ Bir grafiği bir testle desteklemek mümkündür. Levene testi, $|e_{ij}|$ mutla
 @fig:anova-residuals içindeki sağ panelde olduğu gibi bir huni, çoğunlukla yayılımı düzeyle birlikte büyüyen pozitif verilerle birlikte görülür. Verinin logaritması ya da karekökü yayılımları eşitleyebilir. Bir grubun $\mu_i$ ortalaması yakınında $\ln y \approx \ln\mu_i + \frac{y - \mu_i}{\mu_i}$ olur. Bu yüzden $\ln Y$ yaklaşık $\frac{\sigma_i}{\mu_i}$ standart sapmasına sahiptir. Bu, @prop:sdist-delta-method içindeki delta yöntemindeki sonuçtur. $\sigma_i$, $\mu_i$ ile orantılıysa logaritma yayılımları hemen hemen eşitler.
 
 ::: example ex:anova-log (Logaritma huniyi ortadan kaldırır)
-@fig:anova-residuals içindeki sağ panelde grup standart sapmaları 0.49, 0.74, 1.32 ve 2.25'tir. En büyüğü en küçüğün 4.6 katıdır. Logaritmadan sonra bunlar 0.243, 0.221, 0.258 ve 0.293 olur ve 1.3 çarpanı içinde kalır. $\ln Y$ için varyans analizi, grup ortalamalarının farklarını değil oranlarını karşılaştırır.
+@fig:anova-residuals içindeki sağ panelde grup standart sapmaları 0.49, 0.74, 1.32 ve 2.25'tir. En büyüğü en küçüğün 4.6 katıdır. Logaritmadan sonra bunlar 0.243, 0.221, 0.258 ve 0.293 olur; en büyüğü en küçüğün yalnızca yaklaşık 1.3 katıdır. $\ln Y$ için varyans analizi, grup ortalamalarının farklarını değil oranlarını karşılaştırır.
 :::
 
 ## Hangi bozulmalar önemlidir
@@ -38,7 +38,7 @@ Bir grafiği bir testle desteklemek mümkündür. Levene testi, $|e_{ij}|$ mutla
 |---|---|---|---|
 | büyüklük | 0.071 | 0.256 | 0.010 |
 
-Büyüklükler eşit olduğunda test büyüklüğü 0.05'e yakındır. Küçük grubun varyansı büyük olduğunda $\operatorname{MSW}$ fazla küçük kalır ve test beş kat fazla reddeder. Büyük grubun varyansı büyük olduğunda test fazla temkinlidir. İki grup için @prop:cint-welch içindeki Welch aralığı eşit varyans varsaymaz ve bunun $k$ grup için sürümleri vardır.
+Büyüklükler eşit olduğunda test büyüklüğü 0.05'e yakındır. Küçük grubun varyansı büyük olduğunda $\operatorname{MSW}$ fazla küçük kalır ve test, olması gerekenin beş katı sıklıkta reddeder. Büyük grubun varyansı büyük olduğunda test fazla temkinlidir. İki grup için @prop:cint-welch içindeki Welch aralığı eşit varyans varsaymaz ve bunun $k$ grup için sürümleri vardır.
 
 *Bağımsızlık.* Artık grafiklerinin hiçbiri, bir grubun birimlerini birlikte hareket ettiren ortak bir nedeni gösteremez. Koruma, @sec:anova-blocks içindeki gibi rastgeleleştirmedir.
 
@@ -47,11 +47,11 @@ Büyüklükler eşit olduğunda test büyüklüğü 0.05'e yakındır. Küçük 
 @def:perm-kruskal-wallis içindeki [[kruskal-wallis-test|Kruskal-Wallis testi]], veriyi birleştirilmiş örneklemdeki ranklarıyla değiştirir. Sıfır dağılımı her sürekli dağılım için aynıdır. [[permutation-test|Permütasyon testi]] $F$ istatistiğini korur ve onun sıfır dağılımını veriden bulur: $H_0$ altında birimler [[exchangeable|değiştirilebilir]] olduğundan grup etiketleri karıştırılabilir. @thm:perm-exact-level gereğince test, bu hipotez altında kesin $\alpha$ düzeyine sahiptir.
 
 ::: example ex:anova-lan-ranks (Lan'ın verisi ranklarla)
-Yirmi hasadın ortalama rankları 1'den 20'ye kadar uzanır. Dört grubun ortalama rankları 4.7, 14.3, 7.0 ve 16.0'dır (@fig:anova-ranks). Kruskal-Wallis istatistiği $H = 12.94$'tür ve $\chi^2(3)$ dağılımı $p = 0.005$ verir. $F$ için $10\,000$ rastgele karıştırmalı permütasyon testi (tohum 1) $p = 0.0014$ verir. Bu, $F$ testinin $0.0008$ değerine yakındır. Üç test de bir fark bulur.
+Yirmi hasadın rankları (eşit değerlerde ortalama rank) 1'den 20'ye kadar uzanır. Dört grubun rank ortalamaları 4.7, 14.3, 7.0 ve 16.0'dır (@fig:anova-ranks). Kruskal-Wallis istatistiği $H = 12.94$'tür ve $\chi^2(3)$ dağılımı $p = 0.005$ verir. $F$ için $10\,000$ rastgele karıştırmalı permütasyon testi (tohum 1) $p = 0.0014$ verir. Bu, $F$ testinin $0.0008$ değerine yakındır. Üç test de bir fark bulur.
 :::
 
 ::: figure fig:anova-ranks {fig=p2-anova-ranks width=1}
-Lan'ın hasatları (solda) ve birleştirilmiş örneklemdeki ortalama rankları (sağda), gübreye göre. Çubuklar grup ortalamalarını ve ortalama rankları gösterir. Kesikli çizgiler genel ortalama 23.5 ve ortalama rank 10.5'tir.
+Lan'ın hasatları (solda) ve birleştirilmiş örneklemdeki ortalama rankları (sağda), gübreye göre. Çubuklar grup ortalamalarını ve grupların rank ortalamalarını gösterir. Kesikli çizgiler genel ortalama 23.5 ve bütün rankların ortalaması 10.5'tir.
 :::
 
 Normal veride rank testi, $F$ testine göre çok az güç kaybeder. Ağır kuyruklarda üstün gelebilir. Permütasyon testi $F$ istatistiğini koruduğu için normal veride $F$ testinin gücüne, değiştirilebilir her veri için de kesin düzeye sahiptir.

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:boot-consistency
 1. $1 - 0.95^{20} = 0.6415$.
 2. Veri verildiğinde yeniden örneklem, ortalaması $\mu$ değil $\bar X_n$ olan $F_n$'den çekilir.
-3. Hayır. Birinci madde için verinin farklı değerlerden oluşması yeter. Düzgün dağılım yalnızca $n(\theta - X_{(n)})$'nin gerçek dağılımında devreye girer.
+3. Hayır. İlk iddia için verinin farklı değerlerden oluşması yeter. Düzgün dağılım yalnızca $n(\theta - X_{(n)})$'nin gerçek dağılımında devreye girer.
 :::
 
 ::: answer chk:boot-parametric
@@ -112,7 +112,7 @@ reviewed_by: ""
 Her örneklem için `Percentile(rng, x, bootstrap.Mean, 999, 0.05)` ve `BootstrapT(rng, x, bootstrap.Mean, bootstrap.MeanSE, 999, 0.05)` çağrılarını yapın. Temel aralık $[2\hat\theta - \mathrm{hi}, \; 2\hat\theta - \mathrm{lo}]$'dur. Gerçek değeri içeren aralıkları sayın. 0.9 civarındaki bir kapsamanın Monte Carlo standart sapması $\sqrt{0.9 \cdot 0.1 / 1000} \approx 0.01$'dir. Aynı simülasyonun başka bir üreteçle yapılan bir koşusu aşağıdaki değerleri verdi. Sizinkiler yaklaşık 0.03 içinde uyuşmalıdır.
 
 1. Yüzdelik 0.86, temel 0.83 ve bootstrap-t 0.95. Bunlar @fig:boot-coverage içinde $n = 10$ için gösterilen noktalara yakındır.
-2. Yüzdelik 0.94 ve temel 0.76. Ortancanın bootstrap dağılımı kesikli ve çarpıktır. Onu $\hat\theta$ etrafında yansıtmak temel aralığı yanlış tarafa yerleştirir.
+2. Yüzdelik 0.94 ve temel 0.76. Ortancanın bootstrap dağılımı öbek öbek ve çarpıktır. Onu $\hat\theta$ etrafında yansıtmak temel aralığı yanlış tarafa yerleştirir.
 :::
 
 ::: hint exr:boot-max-general

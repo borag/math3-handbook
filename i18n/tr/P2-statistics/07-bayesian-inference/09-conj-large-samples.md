@@ -25,17 +25,17 @@ Aynı sonuç, önsel dağılım gerçek değerin her komşuluğuna pozitif kütl
 
 ## Normal biçim
 
-Sonsal dağılım yalnızca yoğunlaşmaz, aynı zamanda normal hâle gelir. Düzgün önsel için $\operatorname{Beta}(K_n + 1, n - K_n + 1)$ sonsal dağılımının ortalaması $\frac{K_n + 1}{n + 2}$, varyansı ise $\frac{\hat p(1 - \hat p)}{n}$ değerine yakındır. Burada $\hat p = \frac{K_n}{n}$ olur. Bu değer, $I(p) = \frac{1}{p(1-p)}$ Fisher bilgisiyle $\frac{1}{n I(\hat p)}$ eder. Yani sonsal dağılım $\operatorname{N}(\hat p, \frac{1}{n I(\hat p)})$ dağılımına yakındır (@fig:conj-bvm). Bu, en çok olabilirlik kestiricisinin büyük örneklemlerde sahip olduğu dağılımdır (@thm:mle-asymptotic-normal); yalnızca $\hat p$ ile $p$ rolleri yer değiştirmiştir.
+Sonsal dağılım yalnızca yoğunlaşmaz, aynı zamanda normal hâle gelir. Düzgün önsel için $\operatorname{Beta}(K_n + 1, n - K_n + 1)$ sonsal dağılımının ortalaması $\frac{K_n + 1}{n + 2}$, varyansı ise $\frac{\hat p(1 - \hat p)}{n}$ değerine yakındır. Burada $\hat p = \frac{K_n}{n}$ olur. Bu değer, $I(p) = \frac{1}{p(1-p)}$ Fisher bilgisiyle $\frac{1}{n I(\hat p)}$ eder. Yani sonsal dağılım $\operatorname{N}(\hat p, \frac{1}{n I(\hat p)})$ dağılımına yakındır (@fig:conj-bvm). Bu, en çok olabilirlik kestiricisinin büyük örneklemlerde sahip olduğu dağılımdır (@thm:mle-asymptotic-normal); yalnızca $\hat p$ ile $p$'nin rolleri yer değiştirmiştir.
 
 ::: figure fig:conj-bvm {fig=p2-conj-bvm width=0.8}
-Düzgün önsel dağılımdan elde edilen $p$ sonsal dağılımı (düz çizgi) ve $\operatorname{N}(\hat p, \frac{\hat p(1-\hat p)}{n})$ normal dağılımı (kesikli çizgi). (a) 20 denemede 6 başarı: $\operatorname{Beta}(7, 15)$ sonsal dağılımı sağa çarpıktır. (b) 200 denemede 60 başarı: iki eğri neredeyse çakışır.
+Düzgün önsel dağılımdan elde edilen, $p$'nin sonsal dağılımı (düz çizgi) ve $\operatorname{N}(\hat p, \frac{\hat p(1-\hat p)}{n})$ normal dağılımı (kesikli çizgi). (a) 20 denemede 6 başarı: $\operatorname{Beta}(7, 15)$ sonsal dağılımı sağa çarpıktır. (b) 200 denemede 60 başarı: iki eğri neredeyse çakışır.
 :::
 
 Bernstein-von Mises teoremi bunu kesinleştirir. Sonlu boyutlu parametreli pürüzsüz bir model ve gerçek değerde sürekli pozitif yoğunluğa sahip bir önsel dağılım için, sonsal dağılım ile $\operatorname{N}(\hat\theta_n, \frac{1}{n I(\theta_0)})$ toplam varyasyon uzaklığında yakındır ve bunun olasılığı 1'e yakınsar. P7 bunu ispatlar. Bunun bir sonucu olarak büyük örneklemlerde bir inanılır aralık, Bölüm 5'teki Wald aralığına yakındır ve bu yüzden belirtilen kapsamaya yakın bir kapsama sahiptir.
 
 ## Bayes faktörleri
 
-Aynı veri için, her biri kendi önsel dağılımına sahip iki modeli $M_0$ ve $M_1$ karşılaştırmak için, verinin her modeldeki marjinal yoğunluğunu @eq:conj-marginal ile hesaplayın.
+Aynı veri için, her biri kendi önsel dağılımına sahip $M_0$ ve $M_1$ modellerini karşılaştırmak için, verinin her modeldeki marjinal yoğunluğunu @eq:conj-marginal ile hesaplayın.
 
 ::: definition def:conj-bayes-factor (Bayes faktörü)
 $m_0(x)$ ve $m_1(x)$, verinin $M_0$ ve $M_1$ modellerindeki marjinal yoğunlukları olsun. $M_0$'ın $M_1$'e karşı **Bayes faktörü** (Bayes factor) $B_{01}(x) = \frac{m_0(x)}{m_1(x)}$ değeridir.
@@ -46,7 +46,7 @@ $$ \frac{P(M_0 \mid x)}{P(M_1 \mid x)} = B_{01}(x) \cdot \frac{P(M_0)}{P(M_1)} :
 sonsal bahis oranı, önsel bahis oranı ile Bayes faktörünün çarpımıdır. Yani $B_{01}$, önsel bahis oranı ne olursa olsun, verinin bahis oranını ne kadar kaydırdığını ölçer. $\theta = \theta_0$ biçimindeki bir nokta hipotezi, bütün önsel kütlesi $\theta_0$ noktasında olan $M_0$ modelidir; bu yüzden $m_0(x) = f(x \mid \theta_0)$ olur. @sec:hyt-logic dilinde $M_0$ bir [[null-hypothesis|sıfır hipotezi]]dir ve $B_{01}$ onun lehindeki kanıtı ölçer; bir test ise yalnızca onun aleyhindeki kanıtı ölçer.
 
 ::: example ex:conj-bayes-factor-seeds (Oran yarıya eşit mi?)
-Minh'in 20 tohumdan 14'ünün çimlenmesi için $M_0: p = \frac12$ ile $M_1: p \sim \operatorname{Unif}(0, 1)$ modellerini karşılaştırın. O zaman $m_0 = \binom{20}{14} 2^{-20}$ ve $m_1 = \int_0^1 \binom{20}{14} p^{14}(1-p)^6 \, dp = \frac{1}{21}$ olur. Böylece $B_{01} = 21 \binom{20}{14} 2^{-20} = 0.78$ bulunur. Önsel bahis oranı eşitse $P(M_0 \mid x) = \frac{0.78}{1.78} = 0.44$ olur. Veri $M_1$'i destekler ama yalnızca az bir farkla.
+Minh'in 20 tohumdan 14'ünün çimlenmesi için $M_0: p = \frac12$ ile $M_1: p \sim \operatorname{Unif}(0, 1)$ modellerini karşılaştırın. O zaman $m_0 = \binom{20}{14} 2^{-20}$ ve $m_1 = \int_0^1 \binom{20}{14} p^{14}(1-p)^6 \, dp = \frac{1}{21}$ olur. Böylece $B_{01} = 21 \binom{20}{14} 2^{-20} = 0.78$ bulunur. Önsel bahis oranı 1 ise $P(M_0 \mid x) = \frac{0.78}{1.78} = 0.44$ olur. Veri $M_1$'i destekler ama yalnızca az bir farkla.
 :::
 
 ## Lindley paradoksu

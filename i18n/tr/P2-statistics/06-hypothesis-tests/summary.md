@@ -8,7 +8,7 @@ reviewed_by: ""
 
 - $H_0 : \theta \in \Theta_0$ sıfır hipotezinin $H_1 : \theta \in \Theta_1$ alternatif hipotezine karşı testi, bir test istatistiği önceden belirlenmiş bir ret bölgesine düştüğünde $H_0$'ı reddeder (@def:hyt-hypotheses, @def:hyt-test). $H_0$'ı reddetmemek onu ispatlamaz (@pit:hyt-accept).
 - Büyüklük, doğru bir sıfır hipotezini reddetme olasılığının en büyük değeridir. Güç fonksiyonu $\beta(\theta)$ ise her $\theta$ için reddetme olasılığını verir (@def:hyt-size, @def:hyt-power-function). z testi için $\beta(\mu) = \Phi(\sqrt n\, d - z_\alpha)$ olur (@prop:hyt-power-normal).
-- p-değeri, verinin reddettiği en küçük düzeydir (@def:hyt-p-value). Sıfır hipotezi altında düzgün dağılır, kesikli veride ise daha büyüktür (@thm:hyt-p-uniform). Sıfır hipotezinin doğru olma olasılığı değildir (@pit:hyt-p-not-probability).
+- p-değeri, verinin sıfır hipotezini reddettiği en küçük düzeydir (@def:hyt-p-value). Sıfır hipotezi altında düzgün dağılır, kesikli veride ise daha büyüktür (@thm:hyt-p-uniform). Sıfır hipotezinin doğru olma olasılığı değildir (@pit:hyt-p-not-probability).
 - Basit bir sıfır hipotezinin basit bir alternatife karşı testinde, $\frac{f_1}{f_0}$ büyük olduğunda reddeden test en iyisidir (@def:hyt-randomized, @thm:hyt-neyman-pearson).
 - Monoton olabilirlik oranlı bir ailede, büyük bir istatistik için reddeden tek yönlü test bir düzgün en güçlü testtir (@def:hyt-ump, @def:hyt-mlr, @thm:hyt-karlin-rubin). İki yönlü bir alternatif için düzgün en güçlü test yoktur (@prop:hyt-no-two-sided-ump).
 - t testleri, Welch testi ve F testi normal veriye hizmet eder (@prop:hyt-t-test, @prop:hyt-two-sample). Bir testin tarafını veriyi görmeden önce seçin (@pit:hyt-one-sided-after).

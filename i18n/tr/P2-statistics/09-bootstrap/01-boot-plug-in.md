@@ -48,7 +48,7 @@ Bir yerine koyma kestirimi çoğu zaman yanlıdır. En basit örnek varyanstır.
 ::: proposition prop:boot-plug-in-variance (Yerine koyma varyansı)
 $X_1, \dots, X_n$, varyansı $\sigma^2$ olan b.a.d. değişkenler olsun ve $\hat\sigma_n^2 = T(F_n)$ yerine koyma varyansı olsun. O zaman
 $$ E\, \hat\sigma_n^2 = \frac{n-1}{n} \sigma^2 , \qquad b(\sigma^2) = -\frac{\sigma^2}{n} . $$
-$\bar X_n$'nin varyansı $\frac{\sigma^2}{n}$'nin yerine koyma kestirimi $\frac{\hat\sigma_n^2}{n}$'dir.
+$\bar X_n$'nin $\frac{\sigma^2}{n}$ varyansının yerine koyma kestirimi $\frac{\hat\sigma_n^2}{n}$'dir.
 :::
 
 ::: proof

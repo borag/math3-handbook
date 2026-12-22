@@ -105,7 +105,7 @@ Veri verildiğinde, $\hat\theta_1^*, \dots, \hat\theta_B^*$ kopyaları varyansı
 :::
 
 ::: exercise exr:boot-efron-median {level=4 source=efron1979}
-Efron'un bootstrap için ilk örneği ortancaydı [@efron1979, Kısım 3]. $n = 2m - 1$ tek olsun, $x_{(1)} < \dots < x_{(n)}$ verisi farklı değerlerden oluşsun ve $X_{(m)}^*$ bir yeniden örneklemin ortancası olsun.
+Efron'un bootstrap için ilk örneği ortancaydı [@efron1979, Kısım 3]. $n = 2m - 1$ tek sayı olsun, $x_{(1)} < \dots < x_{(n)}$ verisi farklı değerlerden oluşsun ve $X_{(m)}^*$ bir yeniden örneklemin ortancası olsun.
 
 1. $l = 1, \dots, n$ için $P^*(X_{(m)}^* > x_{(l)}) = P\big( \operatorname{Bin}(n, \frac ln) \le m - 1 \big)$ olduğunu gösterin.
 2. Yeniden örnekleme yapmadan, $P^*(X_{(m)}^* = x_{(l)})$ için ve ortancanın ideal bootstrap standart hatası için bir formül çıkarın.

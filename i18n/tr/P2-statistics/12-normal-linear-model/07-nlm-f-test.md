@@ -40,7 +40,7 @@ Böylece en küçük değer $\mathbf{b} = \tilde{\boldsymbol{\beta}}$ noktasınd
 3. $H_0$ altında $C\boldsymbol{\beta} = \mathbf{0}$ olduğundan $\lambda = 0$ olur. Gerisi madde 2'den çıkar.
 :::
 
-Madde 1 testi tek bir uyumdan hesaplar: pay, $C\hat{\boldsymbol{\beta}}$'nın $\mathbf{0}$'dan ne kadar uzak olduğunu kendi kovaryansı $\sigma^2 M$'nin metriğinde ölçer. Bu form Wald istatistiğidir. Madde 2 aynı sayıyı iki uyumun farkı olarak verir. @fig:nlm-opening resminde pay, kenarın karesi $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$'dir ve payda, artığın karesi $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$'den gelir.
+Madde 1 testi tek bir uyumdan hesaplar: pay, $C\hat{\boldsymbol{\beta}}$'nın $\mathbf{0}$'dan ne kadar uzak olduğunu kendi kovaryansı $\sigma^2 M$'nin metriğinde ölçer. Bu form Wald istatistiğidir. Madde 2 aynı sayıyı iki uyumun farkı olarak verir. @fig:nlm-opening resminde pay, dik kenarın karesi $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$'dir ve payda, artığın karesi $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$'den gelir.
 
 ## Üç özel durum
 
@@ -104,7 +104,7 @@ Bölüm 6, olabilirlik oranı testine yaklaşık bir ki-kare dağılımı vermek
 
 `linmodel` paketindeki `FTest` fonksiyonu, iki modeli de @alg:ols-qr ile uydurur ve @eq:nlm-f değerini hesaplar; $p$-değerini eksik beta fonksiyonundan alır.
 
-`WaldF` fonksiyonu aynı istatistiği, teoremin madde 1'ine göre tek bir uyumdan hesaplar; $M^{-1}$ yerine $M$'nin bir Cholesky çarpanını kullanır. Testler şunları kontrol eder: ikisi uyuşur, yay için $F = T_0^2$ olur ve $H_0$ altında benzetimle üretilen 4000 $F$ değeri, Kolmogorov-Smirnov sınırı içinde $F(2, 12)$ dağılımını izler.
+`WaldF` fonksiyonu aynı istatistiği, teoremin madde 1'ine göre tek bir uyumdan hesaplar; $M^{-1}$ yerine $M$'nin bir Cholesky çarpanını kullanır. Testler şunları kontrol eder: ikisi uyuşur, yay için $F = T_0^2$ olur ve $H_0$ altında simülasyonla üretilen 4000 $F$ değeri, Kolmogorov-Smirnov sınırı içinde $F(2, 12)$ dağılımını izler.
 
 ::: check chk:nlm-f-test
 1. $n = 30$ ve $p = 5$ olan bir modelde $\operatorname{RSS} = 50$'dir. Son iki sütunu olmayan modelde $\operatorname{RSS}_0 = 62$'dir. $F$'yi ve serbestlik derecelerini bulun.

@@ -10,7 +10,7 @@ Rank toplamı testi iki grubu karşılaştırır. Aynı fikir $k$ grubu karşıl
 
 ## Kruskal-Wallis testi
 
-$i = 1, \dots, k$ için $i$. grupta $n_i$ değer, toplamda $N = n_1 + \dots + n_k$ değer olsun ve bütün grupların tek bir sürekli dağılımdan geldiği hipotezini test edin. Birleştirilmiş $N$ değeri sıralayın ve $i$. gruptaki ortalama rank $\bar R_i$ olsun. $H_0$ altında her $\bar R_i$, genel ortalama rank olan $\frac{N+1}{2}$'ye yakındır.
+$i = 1, \dots, k$ için $i$. grupta $n_i$ değer, toplamda $N = n_1 + \dots + n_k$ değer olsun ve bütün grupların tek bir sürekli dağılımdan geldiği hipotezini test edin. Birleştirilmiş $N$ değeri sıralayın ve $i$. gruptaki rank ortalaması $\bar R_i$ olsun. $H_0$ altında her $\bar R_i$, genel ortalama rank olan $\frac{N+1}{2}$'ye yakındır.
 
 ::: definition def:perm-kruskal-wallis (Kruskal-Wallis istatistiği)
 Kruskal-Wallis istatistiği şudur:
@@ -37,11 +37,11 @@ Tom, Ana ve Kenji domates tarhlarında birer gübre deniyor ve her tarhın ürü
 - Ana: 24.7, 24.3, 21.5, 23.3, 23.2;
 - Kenji: 26.2, 24.1, 19.9, 24.3, 24.9, 23.9.
 
-İki 24.3 değeri 13.5 ortalama rankını paylaşır. Rank toplamları 28, 53.5 ve 71.5'tir; bu yüzden ortalama ranklar, genel ortalama olan 9'a karşı 4.67, 10.70 ve 11.92'dir (@fig:perm-kruskal). Buradan $H = 6.99$ bulunur ve $\chi^2(2)$ dağılımı $e^{-H/2} = 0.030$ p-değerini verir. Rankların $B = 9999$ ile bir Monte Carlo permütasyon testi (tohum 82) 0.021 verir.
+İki 24.3 değeri 13.5 ortalama rankını paylaşır. Rank toplamları 28, 53.5 ve 71.5'tir; bu yüzden rank ortalamaları, genel ortalama olan 9'a karşı 4.67, 10.70 ve 11.92'dir (@fig:perm-kruskal). Buradan $H = 6.99$ bulunur ve $\chi^2(2)$ dağılımı $e^{-H/2} = 0.030$ p-değerini verir. Rankların $B = 9999$ ile bir Monte Carlo permütasyon testi (tohum 82) 0.021 verir.
 :::
 
 ::: figure fig:perm-kruskal {fig=p2-perm-kruskal width=0.82}
-@ex:perm-three-groups örneğindeki üç grubun ürünleri (solda) ve 17 değerlik birleştirilmiş örneklemdeki rankları (sağda). Kısa çubuklar 4.67, 10.70 ve 11.92 ortalama ranklarıdır, kesikli çizgi ise genel ortalama rank olan 9'dur.
+@ex:perm-three-groups örneğindeki üç grubun ürünleri (solda) ve 17 değerlik birleştirilmiş örneklemdeki rankları (sağda). Kısa çubuklar 4.67, 10.70 ve 11.92 rank ortalamalarıdır, kesikli çizgi ise genel ortalama rank olan 9'dur.
 :::
 
 Bölüm 11 grupların ortalamalarını varyans analizinin $F$ testiyle karşılaştırır. Kruskal-Wallis testi onun rank sürümüdür; aynı işe yarar ve normal model gerektirmez.

@@ -13,7 +13,7 @@ Bir [[statistical-model|istatistiksel model]], veri için parametrenin her $\the
 ::: definition def:mle-likelihood (Olabilirlik)
 $\{f(\cdot\,; \theta) : \theta \in \Theta\}$, kütle fonksiyonlarıyla ya da yoğunluklarla verilen bir model olsun ve $x$ gözlenen veri olsun. $\theta$'nın şu fonksiyonuna **olabilirlik fonksiyonu** (likelihood) denir:
 $$ L(\theta) = L(\theta; x) = f(x; \theta) , \qquad \theta \in \Theta . $$
-Ortak kütle ya da yoğunluk fonksiyonu $f(\cdot\,; \theta)$ olan, [[iid-sample|bağımsız gözlemlerden]] oluşan bir $x = (x_1, \dots, x_n)$ örneklemi için olabilirlik şu çarpımdır:
+Her birinin kütle ya da yoğunluk fonksiyonu aynı $f(\cdot\,; \theta)$ olan [[iid-sample|bağımsız gözlemlerden]] oluşan bir $x = (x_1, \dots, x_n)$ örneklemi için olabilirlik şu çarpımdır:
 $$ L_n(\theta) = \prod_{i=1}^n f(x_i; \theta) . $$
 $L_n(\theta) > 0$ olduğu yerlerde **log-olabilirlik** (log-likelihood) $\ell_n(\theta) = \ln L_n(\theta) = \sum_{i=1}^n \ln f(x_i; \theta)$ olarak tanımlanır ve $L_n(\theta) = 0$ olan yerlerde $\ell_n(\theta) = -\infty$ alırız.
 :::
@@ -26,7 +26,7 @@ $$ \ell(p) = \ln \binom{20}{7} + 7 \ln p + 13 \ln(1 - p) . $$
 Minh sayıyı değil her tohumu kaydetmiş olsun: $\sum x_i = 7$ olan, 20 Bernoulli gözlemi $x_i \in \{0, 1\}$. O zaman $L_{20}(p) = \prod_i p^{x_i} (1-p)^{1-x_i} = p^7 (1-p)^{13}$ olur. İki olabilirlik, $p$'ye bağlı olmayan $\binom{20}{7}$ çarpanı kadar farklıdır.
 :::
 
-Son örnek genel bir kuralı gösterir. $\theta$'ya bağlı olmayan bir çarpan, $\theta$ hakkında bilgi taşımaz. Yalnızca böyle bir çarpanla ayrılan iki olabilirlik aynı sonuçlara götürür. Bu yüzden sabiti çoğu zaman atar ve $L(p) \propto p^7 (1-p)^{13}$ yazarız. Anlamı olan şey $\frac{L(\theta_1)}{L(\theta_2)}$ oranıdır. Bu oran, gözlenen verinin $\theta_1$ altında $\theta_2$ altındakinden kaç kat daha olası olduğunu söyler. Tohum örneğinde $\frac{L(0.35)}{L(0.5)} = 0.7^7 \cdot 1.3^{13} \approx 2.5$'tir.
+Son örnek genel bir kuralı gösterir. $\theta$'ya bağlı olmayan bir çarpan, $\theta$ hakkında bilgi taşımaz. Yalnızca böyle bir çarpanla ayrılan iki olabilirlik aynı sonuçlara götürür. Bu yüzden sabiti çoğu zaman atar ve $L(p) \propto p^7 (1-p)^{13}$ yazarız. Anlamı olan şey $\frac{L(\theta_1)}{L(\theta_2)}$ oranıdır. Bu oran, gözlenen verinin $\theta_1$ altındaki olasılığının $\theta_2$ altındaki olasılığının kaç katı olduğunu söyler. Tohum örneğinde $\frac{L(0.35)}{L(0.5)} = 0.7^7 \cdot 1.3^{13} \approx 2.5$'tir.
 
 ## Sürekli veri
 
@@ -55,5 +55,5 @@ Olabilirlik $\theta$'nın bir fonksiyonudur ama $\Theta$ üzerinde bir olasılı
 ::: check chk:mle-likelihood
 1. Kenji dört dakikada 2, 0, 3 ve 1 araba sayar ve ortalaması $\lambda$ olan bir Poisson modeli kullanır. $L_4(\lambda)$'yı yazın ve $\lambda$'ya bağlı olmayan çarpanları atın.
 2. $(0, \theta)$ üzerinde düzgün dağılım ve 2 ile 5 verileri için $L_2(3)$ ve $L_2(6)$ değerlerini bulun.
-3. Tohum örneğinde $p = 0.2$ mi yoksa $p = 0.5$ mi daha olasıdır? Olabilirliklerin oranını hesaplayın.
+3. Tohum örneğinde hangisinin olabilirliği daha büyüktür: $p = 0.2$ mi yoksa $p = 0.5$ mi? Olabilirliklerin oranını hesaplayın.
 :::

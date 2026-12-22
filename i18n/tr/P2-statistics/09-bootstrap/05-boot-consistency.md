@@ -76,5 +76,5 @@ Başarısızlığın sade bir nedeni vardır. $T(F)$ fonksiyoneli, yani $F$'nin 
 ::: check chk:boot-consistency
 1. $n = 20$ için bir yeniden örneklemin en büyük veri değerini içerme olasılığı nedir?
 2. @thm:boot-mean-consistent ispatında $\hat\rho_n$ neden $\frac1n \sum_i |X_i - \mu|^3$ değerine eşit değildir?
-3. @thm:boot-max-fails dağılımın düzgün olmasına bağlı mıdır? Birinci maddesi neye ihtiyaç duyar?
+3. @thm:boot-max-fails dağılımın düzgün olmasına bağlı mıdır? İlk iddiası neye ihtiyaç duyar?
 :::

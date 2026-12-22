@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:perm-signed-rank
 1. 1 ve 2 ranklarının işaretleri, her biri $\frac14$ olasılıklı $W^+ = 0, 1, 2, 3$ değerlerini verir.
 2. 0.4, 1.5, 2.2, 3.1 mutlak değerlerinin rankları 1'den 4'e kadardır, bu yüzden $W^+ = 1 + 3 + 4 = 8$ olur. $-1.5$'i içeren Walsh ortalamaları $-1.5$, $-0.55$, $0.35$ ve $0.8$'dir.
-3. $W^+$'nın sıfır dağılımı, işaretlerin $|D_i|$ büyüklüklerinden bağımsız adil yazı turalar olmasını gerektirir; bu, $D$'nin dağılımı $m_0$ etrafında simetrik olduğunda geçerlidir. İşaret testi yalnızca işaretleri kullanır ve $P(D > m_0) = \frac12$, ortancası $m_0$ olan her dağılım için geçerlidir.
+3. $W^+$'nın sıfır dağılımı, işaretlerin $|D_i|$ büyüklüklerinden bağımsız hilesiz para atışları olmasını gerektirir; bu, $D$'nin dağılımı $m_0$ etrafında simetrik olduğunda geçerlidir. İşaret testi yalnızca işaretleri kullanır ve $P(D > m_0) = \frac12$, ortancası $m_0$ olan her dağılım için geçerlidir.
 :::
 
 ::: answer chk:perm-rank-sum

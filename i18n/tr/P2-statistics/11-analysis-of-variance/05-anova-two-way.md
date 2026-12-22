@@ -19,7 +19,7 @@ Burada $\varepsilon_{ijl}$ bağımsız ve $\mathcal{N}(0, \sigma^2)$ dağılıml
 $\alpha_i$ ve $\beta_j$ ana etkilerdir. Hücre ortalaması $\mu_{ij} = \mu + \alpha_i + \beta_j + \gamma_{ij}$ olur.
 
 ::: definition def:anova-interaction (Etkileşim)
-$\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$ sayısına $(i, j)$ hücresinin **etkileşim etkisi** (interaction) denir. Burada nokta, o indis üzerinden alınan ortalamayı gösterir. Bazı $\gamma_{ij} \ne 0$ ise faktörler etkileşir.
+$\gamma_{ij} = \mu_{ij} - \overline{\mu}_{i\cdot} - \overline{\mu}_{\cdot j} + \overline{\mu}_{\cdot\cdot}$ sayısına $(i, j)$ hücresinin **etkileşim etkisi** (interaction) denir. Burada nokta, o indis üzerinden alınan ortalamayı gösterir. En az bir $\gamma_{ij} \ne 0$ ise faktörler etkileşir.
 :::
 
 Etkileşim yoksa çeşit değişikliğinin etkisi her planda aynıdır ve hücre ortalamalarının $j$'ye göre çizgileri paraleldir (@fig:anova-interaction).
@@ -39,9 +39,9 @@ Dengeli bir tasarımda $\operatorname{SST} = \operatorname{SSA} + \operatorname{
 :::
 
 ::: proof
-$Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ yazın. Burada $r_i = \overline{Y}_{i\cdot\cdot} - \overline{Y}$, $c_j = \overline{Y}_{\cdot j\cdot} - \overline{Y}$, $g_{ij} = \overline{Y}_{ij\cdot} - \overline{Y}_{i\cdot\cdot} - \overline{Y}_{\cdot j\cdot} + \overline{Y}$ ve $e_{ijl} = Y_{ijl} - \overline{Y}_{ij\cdot}$ olur. $\mathbb{R}^{abn}$ içindeki vektörler olarak bu dört parça ortogonaldir. Örneğin $\sum_{i,j,l} r_ic_j = n(\sum_i r_i)(\sum_j c_j) = 0$ olur, çünkü tasarım dengelidir ve $\sum_i r_i = 0$'dır. Ayrıca $\sum_{i,j,l} r_ig_{ij} = n\sum_i r_i\sum_j g_{ij} = 0$ olur, çünkü $g$'nin her satırı 0'a toplanır. $e$ parçası her hücrede 0'a toplanır, diğer üçü ise hücreler üzerinde sabittir. Uzunlukların kareleri dört kareler toplamıdır ve Pisagor teoremi toplamı verir.
+$Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ yazın. Burada $r_i = \overline{Y}_{i\cdot\cdot} - \overline{Y}$, $c_j = \overline{Y}_{\cdot j\cdot} - \overline{Y}$, $g_{ij} = \overline{Y}_{ij\cdot} - \overline{Y}_{i\cdot\cdot} - \overline{Y}_{\cdot j\cdot} + \overline{Y}$ ve $e_{ijl} = Y_{ijl} - \overline{Y}_{ij\cdot}$ olur. $\mathbb{R}^{abn}$ içindeki vektörler olarak bu dört parça ortogonaldir. Örneğin $\sum_{i,j,l} r_ic_j = n(\sum_i r_i)(\sum_j c_j) = 0$ olur, çünkü tasarım dengelidir ve $\sum_i r_i = 0$'dır. Ayrıca $\sum_{i,j,l} r_ig_{ij} = n\sum_i r_i\sum_j g_{ij} = 0$ olur, çünkü $g$'nin her satırının toplamı 0'dır. $e$ parçasının her hücredeki toplamı 0'dır, diğer üçü ise hücreler üzerinde sabittir. Uzunlukların kareleri dört kareler toplamıdır ve Pisagor teoremi toplamı verir.
 
-Dört parça, $\mathbf{Y}$'nin dört ortogonal alt uzaya izdüşümleridir. Boyutları, toplam koşulları altındaki serbest değerlerin sayısından $a - 1$, $b - 1$, $(a - 1)(b - 1)$ ve $ab(n - 1)$ çıkar. Bütün $\alpha_i = 0$ ise ortalama vektörünün satır uzayına izdüşümü sıfırdır. O zaman @thm:sdist-projection-chi-squared, $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$ için uygulanınca $\frac{\operatorname{SSA}}{\sigma^2}$ ve $\frac{\operatorname{SSE}}{\sigma^2}$ değerlerini bağımsız $\chi^2(a - 1)$ ve $\chi^2(ab(n - 1))$ yapar. Oran, @def:sdist-f içindeki dağılıma sahiptir. $B$ ve etkileşim durumları aynıdır.
+Dört parça, $\mathbf{Y}$'nin dört ortogonal alt uzaya izdüşümleridir. Boyutları, toplam koşulları altında serbest kalan değerlerin sayısıdır: $a - 1$, $b - 1$, $(a - 1)(b - 1)$ ve $ab(n - 1)$. Bütün $\alpha_i = 0$ ise ortalama vektörünün satır uzayına izdüşümü sıfırdır. O zaman @thm:sdist-projection-chi-squared, $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$ için uygulanınca $\frac{\operatorname{SSA}}{\sigma^2}$ ve $\frac{\operatorname{SSE}}{\sigma^2}$ değerlerini bağımsız $\chi^2(a - 1)$ ve $\chi^2(ab(n - 1))$ yapar. Oran, @def:sdist-f içindeki dağılıma sahiptir. $B$ ve etkileşim durumları aynıdır.
 :::
 
 ::: algorithm alg:anova-two-way (İki yönlü tablo)
@@ -86,7 +86,7 @@ Plan 2, 5 ton daha iyidir. Etkileşim kestirimleri $\pm 0.5$, $\pm 1$ ve $\mp 1.
 @fig:anova-two-way-table daha büyük bir tabloyu gösteriyor. Orada etkileşim, her hücre ortalamasının satır ve sütunun açıklayamadığı kısmıdır.
 
 ::: figure fig:anova-two-way-table {fig=p2-anova-two-way-table width=0.8}
-Hücre ortalamalarından oluşan $3 \times 4$ bir tablo; genel ortalama, satır etkileri, sütun etkileri ve etkileşimlere ayrılmıştır. Her hücre ortalaması, kendi yerindeki dört parçanın toplamıdır. Etkileşimler her satır boyunca ve her sütun boyunca 0'a toplanır.
+Hücre ortalamalarından oluşan $3 \times 4$ bir tablo; genel ortalama, satır etkileri, sütun etkileri ve etkileşimlere ayrılmıştır. Her hücre ortalaması, kendi yerindeki dört parçanın toplamıdır. Etkileşimlerin her satırdaki ve her sütundaki toplamı 0'dır.
 :::
 
 Etkileşim varsa bir ana etki, öbür faktörün düzeyleri üzerinden alınmış bir ortalamadır ve zıt etkileri gizleyebilir. O zaman hücre ortalamalarını ya da bir faktörün düzeylerini öbür faktörün her düzeyinde karşılaştırın.
@@ -96,12 +96,12 @@ Minh için iki planı her çeşit içinde karşılaştırın. İki hücre ortala
 :::
 
 ::: pitfall pit:anova-unbalanced (Dengesiz tasarımlar)
-İspat eşit hücre büyüklükleri ister. Büyüklükler eşit değilse $r$ ve $c$ parçaları ortogonal olmaz ve $\operatorname{SSA}$, $B$'nin önce uydurulup uydurulmadığına bağlı olur. Yazılımlar o zaman $\operatorname{SST}$'ye toplanmayan ardışık ya da düzeltilmiş kareler toplamları yazdırır. @sec:anova-regression içindeki iç içe modellerin karşılaştırmasını kullanın.
+İspat eşit hücre büyüklükleri ister. Büyüklükler eşit değilse $r$ ve $c$ parçaları ortogonal olmaz ve $\operatorname{SSA}$, $B$'nin önce uydurulup uydurulmadığına bağlı olur. Yazılımlar o zaman toplamı $\operatorname{SST}$'yi vermeyen ardışık ya da düzeltilmiş kareler toplamları yazdırır. @sec:anova-regression içindeki iç içe modellerin karşılaştırmasını kullanın.
 :::
 
 ## Daha çok faktör
 
-Aynı plan, dengeli bir tasarımda üç ya da daha çok faktör için de işler. $A$, $B$ ve $C$ faktörlerini $a$, $b$ ve $c$ düzeyinde alın ve hücre başına $n$ birim olsun. Toplam kareler toplamı yedi parçaya ve hataya ayrılır: üç ana etki, iki faktörlü üç etkileşim ve üç faktörün tek etkileşimi. Her parçanın serbestlik derecesi, faktörlerinin $(\text{düzey sayısı} - 1)$ değerlerinin çarpımıdır; örneğin $ABC$ için $(a - 1)(b - 1)(c - 1)$. Her parça, @thm:anova-two-way-decomposition içindeki gibi kendi alt uzayına bir izdüşümün uzunluğunun karesidir ve her $F$, kareler ortalamasını $\operatorname{MSE}$'ye böler. Örneğin $n = 2$ ile iki düzeyli üç faktör 16 birim verir: her biri bir serbestlik derecesindeki yedi parça ve hata için 8. Üç ya da daha çok faktörün etkileşimlerini açıklamak çoğu zaman zordur ve büyük bir etkileşim, hücre ortalamalarına bakmayı önerir.
+Aynı plan, dengeli bir tasarımda üç ya da daha çok faktör için de işler. $A$, $B$ ve $C$ faktörlerini $a$, $b$ ve $c$ düzeyinde alın ve hücre başına $n$ birim olsun. Toplam kareler toplamı yedi parçaya ve hataya ayrılır: üç ana etki, iki faktörlü üç etkileşim ve üç faktörün tek etkileşimi. Her parçanın serbestlik derecesi, faktörlerinin $(\text{düzey sayısı} - 1)$ değerlerinin çarpımıdır; örneğin $ABC$ için $(a - 1)(b - 1)(c - 1)$. Her parça, @thm:anova-two-way-decomposition içindeki gibi kendi alt uzayına bir izdüşümün uzunluğunun karesidir ve her $F$, kareler ortalamasını $\operatorname{MSE}$'ye böler. Örneğin $n = 2$ ile iki düzeyli üç faktör 16 birim verir: her biri bir serbestlik derecesindeki yedi parça ve hata için 8. Üç ya da daha çok faktörün etkileşimlerini açıklamak çoğu zaman zordur ve büyük bir etkileşim, hücre ortalamalarına bakmak gerektiğini düşündürür.
 
 ::: check chk:anova-two-way
 1. $3 \times 4$ bir tasarımda hücre başına $n = 2$ birim vardır. Dört kareler toplamının serbestlik derecelerini verin.

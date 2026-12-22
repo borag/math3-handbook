@@ -49,7 +49,7 @@ Beş eşli fark $1.1, -0.4, 2.3, 0.7, 1.5$ olsun.
 :::
 
 ::: exercise exr:perm-median-interval {level=2}
-1. $n = 15$ için $[X_{(4)}, X_{(12)}]$ aralığının ortanca için $0.965$ güvenli bir güven aralığı olduğunu ve $[X_{(5)}, X_{(11)}]$ aralığının güveninin $0.882$ olduğunu gösterin.
+1. $n = 15$ için $[X_{(4)}, X_{(12)}]$ aralığının ortanca için güveni $0.965$ olan bir güven aralığı olduğunu ve $[X_{(5)}, X_{(11)}]$ aralığının güveninin $0.882$ olduğunu gösterin.
 2. @ex:perm-darwin örneğindeki Darwin farkları için birinci aralığı bulun ve işaretli rank testinin aralığıyla karşılaştırın.
 :::
 

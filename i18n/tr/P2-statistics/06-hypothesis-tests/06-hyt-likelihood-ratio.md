@@ -61,7 +61,7 @@ $\chi^2(1)$'den bulunan p-değeri $P(\chi^2(1) > 1.731) = 0.188$ olur. @ex:hyt-k
 
 $n$ ne kadar büyük olmalıdır? @fig:hyt-wilks, bir üstel örneklemin hızını test eder. $H_0 : \lambda = 1$ için $n \ln \lambda - \lambda n \bar x$ log-olabilirliğinin maksimumu $\hat\lambda = \frac{1}{\bar x}$ noktasındadır ve şu olur:
 $$ -2 \ln \Lambda_n = 2n\,(\bar x - 1 - \ln \bar x) . $$
-$n = 10$ ile simülasyonla elde edilen dağılım $\chi^2(1)$'e şimdiden yakındır.
+Simülasyonla elde edilen dağılım, daha $n = 10$ iken $\chi^2(1)$'e yakındır.
 
 ::: figure fig:hyt-wilks {fig=p2-hyt-wilks width=1}
 Hızı 1 olan, $n = 10$ büyüklüğünde, 20 000 simüle edilmiş üstel örneklemden elde edilen $-2 \ln \Lambda_n = 2n(\bar x - 1 - \ln \bar x)$ değerlerinin histogramı (sabit tohum) ve $\chi^2(1)$ yoğunluğu. $\chi^2_{1, 0.05} = 3.841$ değerinin üstünde kalan oran 0.053'tür, yani 0.05'e yakındır.

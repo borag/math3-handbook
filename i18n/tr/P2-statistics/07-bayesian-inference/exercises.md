@@ -19,7 +19,7 @@ Tom beş saat içinde gelen e-postaları sayıyor: 3, 5, 2, 4 ve 6. Sayıları s
 :::
 
 ::: exercise exr:conj-bus-more {level=1}
-@ex:conj-bus örneğindeki Lan 5 aralığı daha ölçüyor ve toplam 30 dakika buluyor. Sonsalını $\operatorname{Gamma}(12, 105)$ üzerinden güncelleyin ve $\lambda$ için yeni sonsal ortalamayı ve standart sapmayı verin. Sonucun, $\operatorname{Gamma}(2, 20)$ önselinden 15 aralığın tamamıyla yapılan tek bir güncellemeyle aynı olduğunu kontrol edin.
+@ex:conj-bus örneğindeki Lan 5 aralığı daha ölçüyor ve toplam 30 dakika buluyor. Onun $\operatorname{Gamma}(12, 105)$ sonsalını güncelleyin ve $\lambda$ için yeni sonsal ortalamayı ve standart sapmayı verin. Sonucun, $\operatorname{Gamma}(2, 20)$ önselinden 15 aralığın tamamıyla yapılan tek bir güncellemeyle aynı olduğunu kontrol edin.
 :::
 
 ::: exercise exr:conj-normal-posterior {level=2}

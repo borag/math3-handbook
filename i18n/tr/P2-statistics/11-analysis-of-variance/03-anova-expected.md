@@ -8,7 +8,7 @@ reviewed_by: ""
 
 $H_0$ altında iki kareler ortalaması aynı $\sigma^2$ değerini kestirir ve $F$ değeri 1'e yakındır. Ortalamalar farklı olduğunda $\operatorname{MSB}$ büyür. Bu kısım bunun ne kadar büyüdüğünü hesaplar ve sonucu testin gücüne çevirir.
 
-## Kareler ortalamalarının ortalamaları
+## Kareler ortalamalarının beklenen değerleri
 
 ::: theorem thm:anova-expected-mean-squares (Beklenen kareler ortalamaları)
 $Y_{ij} = \mu + \alpha_i + \varepsilon_{ij}$ olsun. Burada $\sum_i n_i\alpha_i = 0$ ve hatalar ortalaması 0, varyansı $\sigma^2$ olan korelasyonsuz değişkenlerdir. O zaman şunlar geçerlidir:
@@ -33,7 +33,7 @@ Kenji, her biri 10 fideden oluşan dört grup planlıyor. Etkilerin $(-1.5, -0.5
 
 Rastgele etkiler modeli $Y_{ij} = \mu + A_i + \varepsilon_{ij}$ alır. Burada $A_1, \dots, A_k$ bağımsız $\mathcal{N}(0, \sigma_A^2)$ değişkenleridir ve hatalardan bağımsızdır. Büyüklüğü $n$ olan eşit gruplarda, $\overline{Y}_{i\cdot} = \mu + A_i + \overline{\varepsilon}_{i\cdot}$ grup ortalamasının varyansı $\sigma_A^2 + \frac{\sigma^2}{n}$'dir ve $k$ grup ortalaması bağımsızdır. Grup ortalamalarının örneklem varyansı bu beklenen değere sahiptir ve $\operatorname{MSB}$ bu örneklem varyansının $n$ katıdır. Böylece şu eşitlikler geçerlidir:
 $$ \mathbb{E}[\operatorname{MSB}] = \sigma^2 + n\sigma_A^2 , \qquad \mathbb{E}[\operatorname{MSW}] = \sigma^2 . $$
-Sıfır hipotezi artık $\sigma_A^2 = 0$'dır ve bu hipotez altında $F$ oranı öncekiyle aynı $F_{k-1,N-k}$ dağılımına sahiptir. Test değişmez, anlamı değişir. $\operatorname{MSB} - \operatorname{MSW}$ farkının $n$'ye bölünmesi, $\sigma_A^2$ için yansız bir kestiricidir. Bu değer negatif olabilir ve bu, $\sigma_A^2$ değerinin küçük olduğunun kanıtıdır.
+Sıfır hipotezi artık $\sigma_A^2 = 0$'dır ve bu hipotez altında $F$ oranı öncekiyle aynı $F_{k-1,N-k}$ dağılımına sahiptir. Test değişmez, anlamı değişir. $\operatorname{MSB} - \operatorname{MSW}$ farkının $n$'ye bölünmesi, $\sigma_A^2$ için yansız bir kestiricidir. Bu değer negatif olabilir ve bu, $\sigma_A^2$ değerinin küçük olduğu yönünde bir kanıttır.
 
 ::: example ex:anova-seed-lots (Partiler arası varyans)
 Lan'ın dört grubunun, rastgele çekilmiş dört tohum partisinden geldiğini varsayın. @ex:anova-lan-table içindeki gibi $\operatorname{MSB} = 28.33$ ve $\operatorname{MSW} = 3$ olsun. Partiler arası varyansın kestirimi $\frac{28.33 - 3}{5} = 5.07$'dir. Bir parselin varyansında partiden gelen pay $\frac{5.07}{5.07 + 3} = 0.63$'tür. Fisher bu paya sınıf içi korelasyon adını verdi, çünkü bu, aynı partiden iki parselin korelasyonudur.
@@ -41,7 +41,7 @@ Lan'ın dört grubunun, rastgele çekilmiş dört tohum partisinden geldiğini v
 
 ## Güç
 
-Alternatif altında $\frac{\operatorname{SSB}}{\sigma^2}$ artık ki-kare dağılımına sahip değildir. Merkezî olmayan bir ki-kare dağılımı izler ve $F$ de merkezî olmayan bir $F$ dağılımı izler. Merkezî olmama parametresi $\lambda = \frac{1}{\sigma^2}\sum_i n_i\alpha_i^2$'dir. Bölüm 12 bu dağılımları geliştirir. Testin [[power-function|gücü]] etkilere yalnızca $\lambda$ üzerinden bağlıdır. Büyüklüğü $n$ olan eşit gruplar için $\lambda = nkf^2$ yazmak kolaydır. Burada etki büyüklüğü şudur:
+Alternatif altında $\frac{\operatorname{SSB}}{\sigma^2}$ artık ki-kare dağılımına sahip değildir. Merkezî olmayan bir ki-kare dağılımı izler ve $F$ de merkezî olmayan bir $F$ dağılımı izler. Merkezî olmama parametresi $\lambda = \frac{1}{\sigma^2}\sum_i n_i\alpha_i^2$'dir. Bölüm 12 bu dağılımları geliştirir. Testin [[power-function|gücü]] etkilere yalnızca $\lambda$ üzerinden bağlıdır. Büyüklüğü $n$ olan eşit gruplar için $\lambda = nkf^2$ yazmak kullanışlıdır. Burada etki büyüklüğü şudur:
 $$ f = \frac{1}{\sigma}\sqrt{\frac1k\sum_i \alpha_i^2} . $$
 Gücü simülasyonla kestirmek kolaydır: alternatiften çok sayıda veri kümesi üretin ve kaç kez $F > F_{k-1,N-k,\alpha}$ olduğunu sayın. `examples/P2/anova` içindeki `PowerSim` fonksiyonu bunu yapar ve @fig:anova-power sonucu gösterir.
 
@@ -49,14 +49,14 @@ Gücü simülasyonla kestirmek kolaydır: alternatiften çok sayıda veri kümes
 $k = 4$ grup için, $n = 5$, 10 ve 20 olduğunda, 0.05 düzeyindeki $F$ testinin gücü, $f$ etki büyüklüğüne karşı gösterilmiştir. Her nokta, etkileri $(-3, -1, 1, 3)$ ile orantılı olan 4000 simüle edilmiş veri kümesinden gelir. $f = 0$ iken güç, düzeye eşittir. $f = 0.4$ iken güç yaklaşık 0.22, 0.50 ve 0.84'tür.
 :::
 
-Kenji'nin etkileri için $f = \frac{\sqrt{1.25}}{2.8} = 0.40$ olur. Grup başına 10 fide ile gücü yalnızca yaklaşık yarıdır. 20 fide ile yaklaşık 0.84'e çıkar. Bu türden bir güç çalışması, grupların büyüklüğü hâlâ değiştirilebilirken, deneyden önce yapılmalıdır.
+Kenji'nin etkileri için $f = \frac{\sqrt{1.25}}{2.8} = 0.40$ olur. Grup başına 10 fide ile testin gücü yalnızca yaklaşık yarımdır. 20 fide ile yaklaşık 0.84'e çıkar. Bu türden bir güç çalışması, grupların büyüklüğü hâlâ değiştirilebilirken, deneyden önce yapılmalıdır.
 
 ::: pitfall pit:anova-no-difference (Büyük bir p-değeri ortalamaların eşit olduğunu göstermez)
-Reddetmeyen bir $F$ testi, verinin eşit ortalamalarla uyumlu olduğunu söyler. Ortalamaların eşit olduğunu söylemez. Grup başına 5 parsel ve $f = 0.4$ ile test dört seferde üçünde etkiyi kaçırır. Farklar için bir aralık bildirin (@sec:anova-contrasts). Bu aralık farkların ne kadar büyük olabileceğini gösterir.
+Reddetmeyen bir $F$ testi, verinin eşit ortalamalarla uyumlu olduğunu söyler. Ortalamaların eşit olduğunu söylemez. Grup başına 5 parsel ve $f = 0.4$ ile test dört seferin üçünde etkiyi kaçırır. Farklar için bir aralık bildirin (@sec:anova-contrasts). Bu aralık farkların ne kadar büyük olabileceğini gösterir.
 :::
 
 ::: check chk:anova-expected
 1. Her biri 6 gözlemli üç grubun etkileri $(-2, 0, 2)$ ve $\sigma = 3$ olsun. $\mathbb{E}[\operatorname{MSB}]$ ve $\mathbb{E}[\operatorname{MSW}]$ değerlerini bulun.
-2. Madde 1'deki etki büyüklüğü $f$ değerini bulun.
+2. Soru 1'deki etki büyüklüğü $f$ değerini bulun.
 3. @thm:anova-expected-mean-squares normal hatalar gerektirir mi? @thm:anova-f-null gerektirir mi?
 :::

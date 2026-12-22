@@ -25,7 +25,7 @@ $t_1, \dots, t_M$ gerçek sayılar, $q_k = \frac1M \#\{j : t_j \ge t_k\}$ ve $\a
 :::
 
 ::: proof
-Hiçbir $q_k$ en çok $\alpha$ değilse ispatlanacak bir şey yoktur. Öyle değilse, $q_k \le \alpha$ olan $k$'ler arasından $t_k$'si en küçük olan bir $k^*$ seçin. Böyle her $k$ için $t_k \ge t_{k^*}$ olur; bu yüzden $k$, $M q_{k^*} \le \alpha M$ elemanlı $\{j : t_j \ge t_{k^*}\}$ kümesindedir.
+$q_k \le \alpha$ olan hiçbir $k$ yoksa ispatlanacak bir şey yoktur. Öyle değilse, $q_k \le \alpha$ olan $k$'ler arasından $t_k$'si en küçük olan bir $k^*$ seçin. Böyle her $k$ için $t_k \ge t_{k^*}$ olur; bu yüzden $k$, $M q_{k^*} \le \alpha M$ elemanlı $\{j : t_j \ge t_{k^*}\}$ kümesindedir.
 :::
 
 ::: theorem thm:perm-exact-level (Permütasyon testleri düzeylerini tutar)
@@ -73,7 +73,7 @@ return float64(1+count) / float64(1+B)
 $\hat p$ p-değeri, $p(z)$'nin bir [[monte-carlo-estimator|Monte Carlo kestirimidir]]; standart sapması $p$ civarında $\sqrt{p(1-p)/B}$'dir (@thm:monte-carlo-error). Paydaki ve paydadaki 1, $\hat p = 0$ olmasını önlemekten fazlasını yapar: düzeyi kesin tutar.
 
 ::: proposition prop:perm-monte-carlo-valid (Monte Carlo p-değeri geçerlidir)
-$Z$, $H_0$ altında değiştirilebilirse ve $\Pi_1, \dots, \Pi_B$, $Z$'den bağımsız, bağımsız düzgün permütasyonlarsa her $\alpha \in (0, 1)$ ve her $B$ için $P_{H_0}(\hat p \le \alpha) \le \alpha$ olur.
+$Z$, $H_0$ altında değiştirilebilirse ve $\Pi_1, \dots, \Pi_B$, $Z$'den ve birbirinden bağımsız düzgün permütasyonlarsa her $\alpha \in (0, 1)$ ve her $B$ için $P_{H_0}(\hat p \le \alpha) \le \alpha$ olur.
 :::
 
 ::: proof
@@ -91,7 +91,7 @@ Otobüs verisinin Monte Carlo p-değeri, rastgele bölünüşlerin $B$ sayısın
 :::
 
 ::: pitfall pit:perm-unequal-spread (Eşit ortalamalar değiştirilebilirlik demek değildir)
-$|\bar X - \bar Y|$ için permütasyon testi, $H_0$ altında iki dağılım eşit olduğunda kesindir. Soru ortalamaların eşit olup olmadığıysa ve yayılımlar farklı olabiliyorsa değerler $H_0$ altında değiştirilebilir değildir. O zaman düzey $\alpha$'dan çok uzak olabilir; küçük grubun yayılımı büyük olduğunda $\alpha$'nın üstündedir. Bu soru için eşit olmayan yayılımlar için kurulmuş bir test kullanın. Bölüm 6'daki [[welch-test|Welch testi]] bunlardan biridir, Bölüm 9'daki bootstrap testi bir diğeri.
+$|\bar X - \bar Y|$ için permütasyon testi, $H_0$ altında iki dağılım eşit olduğunda kesindir. Soru ortalamaların eşit olup olmadığıysa ve yayılımlar farklı olabiliyorsa değerler $H_0$ altında değiştirilebilir değildir. O zaman düzey $\alpha$'dan çok uzak olabilir; küçük grubun yayılımı daha büyük olduğunda $\alpha$'nın üstündedir. Bu soru için eşit olmayan yayılımlar için kurulmuş bir test kullanın. Bölüm 6'daki [[welch-test|Welch testi]] bunlardan biridir, Bölüm 9'daki bootstrap testi bir diğeri.
 :::
 
 ::: check chk:perm-permutation

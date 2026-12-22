@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-0.05 düzeyindeki bir test yalnızca bir bit verir: reddet ya da reddetme. İki çalışmanın ikisi de reddedebilir; birinde istatistik kritik değeri ancak aşmıştır, ötekinde çok aşmıştır. p-değeri bu bilgiyi korur. Verinin reddettiği en küçük düzeydir.
+0.05 düzeyindeki bir test yalnızca bir bit verir: reddet ya da reddetme. İki çalışmanın ikisi de reddedebilir; birinde istatistik kritik değeri ancak aşmıştır, ötekinde çok aşmıştır. p-değeri bu bilgiyi korur. Verinin sıfır hipotezini reddettiği en küçük düzeydir.
 
 Bu kısım boyunca $T$ test istatistiğinin büyük değerleri $H_0$ aleyhinedir ve testlerin bölgeleri $R_c = \{T \ge c\}$ biçimindedir.
 
@@ -18,10 +18,10 @@ Basit bir $\Theta_0 = \{\theta_0\}$ sıfır hipotezi için bu, $H_0$ altında $T
 
 S22, p-değeriyle sıfır hipotezi doğruysa gözlenen kadar uç bir sonucun olasılığı olarak tanışmıştı. Buradaki tanım, bileşik bir sıfır hipotezini ele alan supremumu ekler.
 
-p-değeri, verinin reddettiği en küçük düzeydir. $R_c$ bölgeli testin büyüklüğü $\alpha(c) = \sup_{\Theta_0} P_\theta(T \ge c)$ olur ve bu, $c$'nin artmayan bir fonksiyonudur. Veri, $\alpha(c) \le \alpha$ olan bir $c$ için $t \ge c$ ise $\alpha$ düzeyinde reddeder. $c = t$ seçimi hâlâ reddeden en büyük seçimdir ve büyüklüğü $\alpha(t) = p(t)$'dir. Demek ki veri, ancak ve ancak $p(t) \le \alpha$ ise $\alpha$ düzeyinde reddeder.
+p-değeri, verinin sıfır hipotezini reddettiği en küçük düzeydir. $R_c$ bölgeli testin büyüklüğü $\alpha(c) = \sup_{\Theta_0} P_\theta(T \ge c)$ olur ve bu, $c$'nin artmayan bir fonksiyonudur. Veri, $\alpha(c) \le \alpha$ olan bir $c$ için $t \ge c$ ise $\alpha$ düzeyinde reddeder. $c = t$ seçimi hâlâ reddeden en büyük seçimdir ve büyüklüğü $\alpha(t) = p(t)$'dir. Demek ki veri, ancak ve ancak $p(t) \le \alpha$ ise $\alpha$ düzeyinde reddeder.
 
 ::: example ex:hyt-coin (Bir madenî para)
-Bir madenî para 20 atışta 15 kez tura geliyor. Para turaya doğru yanlı mı? $X$ tura sayısı olsun; $X$, parametreleri 20 ve $p$ olan binom dağılımına sahiptir. $H_0 : p \le \frac12$ hipotezini $H_1 : p > \frac12$ karşısında test edin. Her $c$ için $P_p(X \ge c)$, $p$'de artar. Bu yüzden $p \le \frac12$ üzerindeki supremum $p = \frac12$'de alınır:
+Bir madenî para 20 atışta 15 kez tura geliyor. Para turaya doğru yanlı mı? $X$ tura sayısı olsun; $X$, parametreleri 20 ve $p$ olan binom dağılımına sahiptir. $H_0 : p \le \frac12$ hipotezini $H_1 : p > \frac12$ karşısında test edin. Her $c$ için $P_p(X \ge c)$, $p$ arttıkça artar. Bu yüzden $p \le \frac12$ üzerindeki supremum $p = \frac12$'de alınır:
 $$ p(15) = \sum_{k=15}^{20} \binom{20}{k} 2^{-20} = \frac{21700}{1048576} = 0.0207 . $$
 Veri $\%5$ düzeyinde reddeder, $\%1$ düzeyinde reddetmez. Soru “para hilesiz mi?” olsaydı 10'un çok altındaki değerler de $H_0$ aleyhine sayılırdı. Dağılım $p = \frac12$ altında simetrik olduğundan iki yönlü p-değeri kuyruğu ikiye katlar: $0.0414$.
 :::
@@ -58,7 +58,7 @@ Kesikli bir istatistik için eşitsizlik çoğu $u$ değerinde kesindir. $X$, pa
 
 ## p-değerinin söylemedikleri
 
-2016'da Amerikan İstatistik Derneği, p-değerleri hakkında altı ilkeden oluşan bir bildiri yayımladı [@wasserstein2016]. İkinci ilke, p-değerinin incelenen hipotezin doğru olma olasılığını ölçmediğini söyler. Verinin rastlantıdan doğmuş olma olasılığını da ölçmez. Üçüncü ilke, kararların kendi sözleriyle “yalnızca bir p-değerinin belirli bir eşiği geçip geçmemesine dayanmaması gerektiğini” söyler. Beşinci ilke, p-değerinin bir etkinin büyüklüğünü ya da bir sonucun önemini ölçmediğini söyler. Altıncı ilke şöyledir: “p-değeri tek başına bir model ya da hipotez hakkında iyi bir kanıt ölçüsü sunmaz.”
+2016'da Amerikan İstatistik Derneği, p-değerleri hakkında altı ilkeden oluşan bir bildiri yayımladı [@wasserstein2016]. İkinci ilke, p-değerinin incelenen hipotezin doğru olma olasılığını ölçmediğini söyler. Verinin rastlantıdan doğmuş olma olasılığını da ölçmez. Üçüncü ilke, kendi sözleriyle, kararların “yalnızca bir p-değerinin belirli bir eşiği geçip geçmemesine dayanmaması gerektiğini” söyler. Beşinci ilke, p-değerinin bir etkinin büyüklüğünü ya da bir sonucun önemini ölçmediğini söyler. Altıncı ilke şöyledir: “p-değeri tek başına bir model ya da hipotez hakkında iyi bir kanıt ölçüsü sunmaz.”
 
 Bu ilkeler tanımdan çıkar. p-değeri, $H_0$ altında hesaplanan, veri hakkında bir olasılıktır; $H_0$ hakkında bir olasılık değildir. Aynı etki, daha çok veriyle daha küçük bir p-değeri verir.
 
@@ -69,5 +69,5 @@ Bir alanın 1000 hipotezi test ettiğini, bunların 900'ünün doğru sıfır hi
 ::: check chk:hyt-p-values
 1. Bir zar 30 atışın 9'unda 6 geliyor. $H_0 : p = \frac16$ hipotezinin $p > \frac16$ karşısındaki p-değerini bir toplam olarak yazın ve hangi kuyruğu kullandığını söyleyin.
 2. $H_0$ altında $T$ istatistiği $\mathcal N(0, 1)$ dağılımına sahip ve test büyük $T$ için reddediyor. $t = 2.1$ için p-değerini verin. $T \sim \mathcal N(1, 1)$ iken $p(T)$'nin dağılımını bir dağılım fonksiyonu olarak verin.
-3. On bağımsız çalışmanın her biri doğru bir sıfır hipotezini 0.05 düzeyinde sınıyor. En az birinin $p \le 0.05$ bildirme olasılığı nedir?
+3. On bağımsız çalışmanın her biri doğru bir sıfır hipotezini 0.05 düzeyinde test ediyor. En az birinin $p \le 0.05$ bildirme olasılığı nedir?
 :::

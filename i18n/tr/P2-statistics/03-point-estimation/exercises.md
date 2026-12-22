@@ -85,7 +85,7 @@ $L$, $\mathbb{R}$ üzerinde dışbükey bir fonksiyon olsun ve $R_\delta(\theta)
 :::
 
 ::: exercise exr:pest-order-sufficient {level=3}
-$X_1, \dots, X_n$, sayılabilir bir küme üzerinde ortak $f(x; \theta)$ kütle fonksiyonuna sahip bağımsız değişkenler olsun ve $X_{(1)} \le \dots \le X_{(n)}$ sıralanmış örneklem, yani @def:desc-order-statistics tanımındaki [[sample-order-statistic|sıra istatistikleri]] olsun.
+$X_1, \dots, X_n$, sayılabilir bir küme üzerinde her biri aynı $f(x; \theta)$ kütle fonksiyonuna sahip bağımsız değişkenler olsun ve $X_{(1)} \le \dots \le X_{(n)}$ sıralanmış örneklem, yani @def:desc-order-statistics tanımındaki [[sample-order-statistic|sıra istatistikleri]] olsun.
 
 1. @thm:pest-factorization teoremini kullanarak, model ne olursa olsun, sıralanmış örneklemin $\theta$ için yeterli olduğunu gösterin.
 2. $n$ değer birbirinden farklı olduğunda, sıralanmış örneklem verilmişken $(X_1, \dots, X_n)$'nin koşullu dağılımını doğrudan hesaplayın. Bazı değerler tekrar ederse ne değişir?
@@ -108,7 +108,7 @@ $X_1, \dots, X_n$, $n \ge 2$ olan bir Poisson örneklemi ve $T = \sum_i X_i$ ols
 ::: exercise exr:pest-pearson-crabs {level=4 source=pearson1894}
 1894'te Karl Pearson, yengeç ölçümlerine iki normal dağılımın karışımını beş momenti eşleyerek uydurdu ve problemi 9. dereceden bir denkleme indirdi. İşte daha küçük bir sürüm. @ex:pest-mixture-labels örneğindeki gibi, bir gözlemin yoğunluğu $\lambda \varphi(x - \mu) + (1 - \lambda) \varphi(x - \nu)$ olsun; varyanslar bilinen ve 1'e eşittir ve $\mu < \nu$'dür.
 
-1. $X = Y + Z$ yazın. Burada $Y$, $\lambda$ olasılıkla $\mu$ değerini, $1 - \lambda$ olasılıkla $\nu$ değerini alır ve $Z \sim \mathcal{N}(0, 1)$, $Y$'den bağımsızdır. $X$'in ortalamasını $m$, varyansını $v$ ve üçüncü merkezî momentini $k_3$'ü $\lambda$, $\mu$ ve $d = \nu - \mu$ cinsinden bulun.
+1. $X = Y + Z$ yazın. Burada $Y$, $\lambda$ olasılıkla $\mu$ değerini, $1 - \lambda$ olasılıkla $\nu$ değerini alır ve $Z \sim \mathcal{N}(0, 1)$, $Y$'den bağımsızdır. $X$'in $m$ ortalamasını, $v$ varyansını ve $k_3$ üçüncü merkezî momentini $\lambda$, $\mu$ ve $d = \nu - \mu$ cinsinden bulun.
 2. $v - 1 = \lambda(1 - \lambda) d^2$ ve $k_3 = \lambda(1 - \lambda)(2\lambda - 1) d^3$ olduğunu gösterin. $v > 1$ ve $k_3 \ne 0$ iken $\lambda$, $d$ ve $\mu$ için çözün. Kaç çözüm vardır?
 3. Örneklem $\hat v \le 1$ verdiğinde ne ters gider? Bunu @pit:pest-moments-outside ile ilişkilendirin.
 4. Varyanslar bilinmiyorsa Pearson'un beş momente ve 9. dereceden denkleme ihtiyacı vardı. Bu denklemin birden fazla kabul edilebilir kökü olabilir [@amendola2016]. Altıncı momentin iki kök arasında neden seçim yapabildiğini ve bu seçimin neden kendisinin de rastgele olduğunu açıklayın.

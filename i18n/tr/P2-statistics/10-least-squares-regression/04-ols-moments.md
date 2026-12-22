@@ -44,7 +44,7 @@ $$ E\operatorname{RSS} = \sigma^2 \sum_i (I - H)_{ii} = \sigma^2 \operatorname{t
 Son adımda @prop:ols-hat-properties kullanılmıştır.
 :::
 
-$n - p$ böleni, uydurma $p$ boyutu kullandıktan sonra artıklara kalan boyutları sayar. $p = 1$ ve $X = \mathbf{1}$ için uyum değerlerinin hepsi $\bar Y$'dir ve $s^2$, böleni $n - 1$ olan örneklem varyansıdır. $s$ karekökü $\sigma$'yı kestirir ve ona artık standart hata diyoruz. $\hat\beta_j$'nin standart hatası $\operatorname{se}_j = s\sqrt{c_{jj}}$'dir. Burada $c_{jj}$, $(X^{\mathsf T}X)^{-1}$'in $(j, j)$ elemanıdır.
+$n - p$ böleni, uydurma $p$ boyutu kullandıktan sonra artıklara kalan boyutları sayar. $p = 1$ ve $X = \mathbf{1}$ için uyum değerlerinin hepsi $\bar Y$'dir ve $s^2$, böleni $n - 1$ olan örneklem varyansıdır. $s$ karekökü $\sigma$'yı kestirir ve ona artıkların standart hatası diyoruz. $\hat\beta_j$'nin standart hatası $\operatorname{se}_j = s\sqrt{c_{jj}}$'dir. Burada $c_{jj}$, $(X^{\mathsf T}X)^{-1}$'in $(j, j)$ elemanıdır.
 
 ## Basit regresyon
 

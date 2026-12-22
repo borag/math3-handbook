@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir fabrika makinelerini yaptığı sırayla $1, 2, \dots, N$ diye numaralandırıyor. Sara numaraları 14, 61, 33, 87 ve 52 olan beş makine görüyor. Fabrika kaç makine yapmıştır? Akla iki cevap geliyor. Numaralar $1, \dots, N$ üzerine eşit biçimde yayılmıştır, bu yüzden ortalamaları ortadaki $\frac{N+1}{2}$ değerine yakın olmalıdır. Ortalama 49.4'tür ve bu, $2 \cdot 49.4 - 1 = 97.8$ sonucunu verir. Ya da en büyük numaradan, 87'den başlayabiliriz. Beş sayı $1, \dots, N$ dizisini parçalara böler ve 87'nin üstündeki boşluk, sayılar arasındaki ortalama boşluk kadar olmalıdır. Bu da $87 + \frac{87}{5} - 1 = 103.4$ sonucunu verir. Sara hangi kurala güvenmelidir? Bunu yanıtlamak için her kurala bir rastgele değişken gibi bakarız ve olabilecek bütün örneklemler üzerinde nasıl davrandığını sorarız.
+Bir fabrika makinelerini yaptığı sırayla $1, 2, \dots, N$ diye numaralandırıyor. Sara numaraları 14, 61, 33, 87 ve 52 olan beş makine görüyor. Fabrika kaç makine yapmıştır? Akla iki cevap geliyor. Numaralar $1, \dots, N$ üzerine eşit biçimde yayılmıştır, bu yüzden ortalamaları ortadaki $\frac{N+1}{2}$ değerine yakın olmalıdır. Ortalama 49.4'tür ve bu, $2 \cdot 49.4 - 1 = 97.8$ sonucunu verir. Ya da en büyük numaradan, 87'den başlayabiliriz. Beş sayı $1, \dots, N$ dizisini parçalara böler ve 87'nin üstündeki boşluk, yaklaşık olarak sayılar arasındaki ortalama boşluk kadar olmalıdır. Bu da $87 + \frac{87}{5} - 1 = 103.4$ sonucunu verir. Sara hangi kurala güvenmelidir? Bunu yanıtlamak için her kurala bir rastgele değişken gibi bakarız ve olabilecek bütün örneklemler üzerinde nasıl davrandığını sorarız.
 
 ## Kestiriciler ve yanlılık
 
@@ -84,7 +84,7 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 bu, $u$ cinsinden ikinci dereceden bir ifadedir ve minimumu $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$ noktasındadır. Oradaki değeri $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$'dir. Son olarak $\frac{2n-1}{n^2} < \frac{2}{n-1}$ olur, çünkü $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
-$n = 5$ ve $\sigma^2 = 4$ ile örneklem varyansının hata kareler ortalaması $\frac{2 \cdot 16}{4} = 8$, $\hat\sigma_5^2$'nin ise $\frac{9 \cdot 16}{25} = 5.76$'dır. Yanlı kestirici yaklaşık $\%28$ daha iyidir. Biraz yanlılıktan vazgeçer ve karşılığında varyansı $\big(\frac{n-1}{n}\big)^2$ çarpanıyla düşer. @fig:pest-s2-mse içindeki resim, $n = 2$'den 20'ye kadar üç hatayı gösterir.
+$n = 5$ ve $\sigma^2 = 4$ ile örneklem varyansının hata kareler ortalaması $\frac{2 \cdot 16}{4} = 8$, $\hat\sigma_5^2$'nin ise $\frac{9 \cdot 16}{25} = 5.76$'dır. Yanlı kestirici yaklaşık $\%28$ daha iyidir. Biraz yanlılığı kabul eder ve karşılığında varyansı $\big(\frac{n-1}{n}\big)^2$ çarpanıyla düşer. @fig:pest-s2-mse içindeki resim, $n = 2$'den 20'ye kadar üç hatayı gösterir.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
 Büyüklüğü $n = 2, \dots, 20$ olan normal örneklemlerde $\sigma^2 = 1$ için $W/(n-1)$, $W/n$ ve $W/(n+1)$ kestiricilerinin hata kareler ortalamaları. Her $n$ için üçünün en iyisi $n + 1$ bölenidir, yansız bölen $n - 1$ ise en kötüsüdür.

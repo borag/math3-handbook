@@ -47,7 +47,7 @@ Kenji'nin makinesinin doldurduğu şişelerdeki hacimler, $\sigma = 2$ ml olmak 
 ::: pitfall pit:sdist-variance-not-robust ($S^2$'nin ki-kare dağılımı normal veri ister)
 Dördüncü momenti sonlu olan ve fazla basıklığı $\kappa = \frac{\mathbb{E}[(X - \mu)^4]}{\sigma^4} - 3$ olan bir dağılım için, @prop:sdist-unbiased-s2 içindekine benzer daha uzun bir hesap şunu verir:
 $$ \operatorname{Var}(S^2) = \sigma^4 \Big(\frac{2}{n - 1} + \frac{\kappa}{n}\Big) . $$
-Normal veri için $\kappa = 0$'dır ve bu, @eq:sdist-var-s2 eşitliğidir. Üstel veri için $\kappa = 6$'dır ve $n = 10$ iken varyans $0.22\sigma^4$ yerine $0.82\sigma^4$ olur, yani neredeyse dört kat büyüktür. İki terimin oranı $n$ büyürken 0'a yakınsamaz. Bu yüzden madde 2'yi kullanan $\sigma^2$ aralıkları ve testleri, kuyruğu ağır dağılımlar için büyük örneklemlerde bile yanlıştır. $\mu$ için $t$ yöntemleri çok daha iyi davranır (@sec:sdist-large-samples).
+Normal veri için $\kappa = 0$'dır ve bu, @eq:sdist-var-s2 eşitliğidir. Üstel veri için $\kappa = 6$'dır ve $n = 10$ iken varyans $0.22\sigma^4$ yerine $0.82\sigma^4$ olur, yani neredeyse dört katıdır. İki terimin oranı $n$ büyürken 0'a yakınsamaz. Bu yüzden madde 2'yi kullanan $\sigma^2$ aralıkları ve testleri, kuyruğu ağır dağılımlar için büyük örneklemlerde bile yanlıştır. $\mu$ için $t$ yöntemleri çok daha iyi davranır (@sec:sdist-large-samples).
 :::
 
 ::: check chk:sdist-normal-sample

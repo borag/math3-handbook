@@ -30,7 +30,7 @@ $g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$ olsun. $n$ tekse $g$ en küçük de�
 Her $\lvert x_i - c \rvert$ terimi, $c < x_i$ için eğimi $-1$, $c > x_i$ için eğimi $+1$ olan, $c$'nin sürekli bir fonksiyonudur. Bu yüzden $g$ sürekli ve parça parça doğrusaldır. Bir veri değeri olmayan $c$ noktasında eğimi $L(c) - R(c)$ olur; burada $L(c)$, $c$'nin altındaki değerlerin sayısı, $R(c) = n - L(c)$ ise üstündekilerin sayısıdır. $c$'nin altında $\frac{n}{2}$'den az değer varken eğim negatiftir, $\frac{n}{2}$'den fazla değer olunca pozitiftir. $n$ tekse eğim $x_{((n+1)/2)}$ noktasında işaret değiştirir, bu yüzden $g$ bu noktaya kadar azalır ve ondan sonra artar. $n$ çiftse eğim $x_{(n/2)}$ ile $x_{(n/2+1)}$ arasında 0'dır, bu yüzden $g$ orada sabittir. Bu aralıktan önce azalır, sonra artar.
 :::
 
-@fig:desc-mean-median içindeki resim, uyku verileri için iki fonksiyonu gösteriyor. Kare toplamı, tepe noktası $\bar{x} = 1.58$ olan bir paraboldür. Mutlak değerler toplamı, en küçük değerini $[1.3, 1.3]$ üzerinde, yani tek bir 1.3 noktasında alan kırık bir çizgidir, çünkü ortadaki iki değer eşittir.
+@fig:desc-mean-median içindeki resim, uyku verileri için iki fonksiyonu gösteriyor. Kareler toplamı, tepe noktası $\bar{x} = 1.58$ olan bir paraboldür. Mutlak değerler toplamı, en küçük değerini $[1.3, 1.3]$ üzerinde, yani tek bir 1.3 noktasında alan kırık bir çizgidir, çünkü ortadaki iki değer eşittir.
 
 ::: figure fig:desc-mean-median {fig=p2-desc-mean-median width=1}
 Uyku verileri. (a) Kare sapmaların toplamı $\sum_i (x_i - c)^2$, en küçük değerini $1.58$ ortalamasında alan bir parabol. (b) Mutlak sapmaların toplamı $\sum_i \lvert x_i - c \rvert$, her veri değerinde bir köşesi olan ve en küçük değerini $1.3$ ortancasında alan kırık bir çizgi.
@@ -121,7 +121,7 @@ w.mean += d / float64(w.n) // the new mean
 w.m2 += d * (x - w.mean)   // old distance times new distance
 ```
 
-Yöntem hiçbir zaman büyük bir kare oluşturmaz. Güncel ortalamaya olan $d$ uzaklıklarıyla çalışır; bunlar yayılım büyüklüğündedir. $10^9$ civarındaki dört değerde 30 verir. Paketin testleri ayrıca $Z$ standart normal olmak üzere $10^5$ tane $10^9 + Z$ değeri çeker. Orada Welford yöntemi gerçek varyansla 6 basamağa kadar uyuşur, tek geçişli formül ise $10^4$'ten büyük bir çarpan kadar yanlıştır.
+Yöntem hiçbir zaman büyük bir kare oluşturmaz. Güncel ortalamaya olan $d$ uzaklıklarıyla çalışır; bunlar yayılım büyüklüğündedir. $10^9$ civarındaki dört değerde 30 verir. Paketin testleri ayrıca $Z$ standart normal olmak üzere $10^5$ tane $10^9 + Z$ değeri çeker. Orada Welford yöntemi gerçek varyansla 6 basamağa kadar uyuşur, tek geçişli formül ise gerçek değerden $10^4$'ten büyük bir çarpanla sapar.
 
 ## Ortanca mutlak sapma
 

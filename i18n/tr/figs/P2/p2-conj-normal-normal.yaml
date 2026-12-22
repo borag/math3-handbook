@@ -2,3 +2,4 @@
 'prior': 'önsel'
 'likelihood': 'olabilirlik'
 'posterior': 'sonsal'
+'$density$': '$\text{yoğunluk}$'

@@ -38,7 +38,7 @@ Yayın beş noktası ve iki doğru. Her dikey doğru parçası doğrunun o nokta
 
 $s_x$ ve $s_y$, $x$ ve $y$ değerlerinin standart sapmaları, $r$ de aralarındaki korelasyon olsun. O zaman $S_{xy} = r\sqrt{S_{xx}S_{yy}}$ olur, bu yüzden @eq:ols-line içindeki eğim şudur:
 $$ \hat b = r \, \frac{s_y}{s_x} . $$
-Doğruyu standart birimlerle yazın: $u = \frac{x - \bar x}{s_x}$ ve $v = \frac{y - \bar y}{s_y}$. Doğru $v = ru$ biçimine gelir. $x$'te ortalamanın bir standart sapma üstünde olan bir noktanın öngörülen $y$ değeri, $y$'de ortalamanın yalnızca $r$ standart sapma üstündedir. $|r| \le 1$ olduğundan öngörü, standart birimlerle, başladığımız değerden her zaman ortalamaya daha yakındır. Bu, regresyon etkisidir ve yönteme adını veren şeydir.
+Doğruyu standart birimlerle yazın: $u = \frac{x - \bar x}{s_x}$ ve $v = \frac{y - \bar y}{s_y}$. Doğru $v = ru$ biçimine gelir. $x$'te ortalamanın bir standart sapma üstünde olan bir noktanın öngörülen $y$ değeri, $y$'de ortalamanın yalnızca $r$ standart sapma üstündedir. $|r| \le 1$ olduğundan öngörü, standart birimlerle, ortalamaya her zaman, başladığımız değerden daha yakındır. Bu, regresyon etkisidir ve yönteme adını veren şeydir.
 
 Eğimi $\frac{s_y}{s_x}$ olan standart sapma doğrusu (SS doğrusu) $v = u$, iki standart sapma eşit olduğunda bulutun uzun eksenini izler. @fig:ols-opening içindeki kesikli çizgi budur. Resmin sağındaki uzun boylu babalar için oğulların çoğu SS doğrusunun altında kalır, çünkü onların ortalama boyu daha kısadır. En küçük kareler doğrusu bu ortalamalardan geçer. Galton'un verilerinde çocukların ortalamadan sapması, ortalama olarak, anne babalarının sapmasının üçte ikisiydi [@galton1886].
 

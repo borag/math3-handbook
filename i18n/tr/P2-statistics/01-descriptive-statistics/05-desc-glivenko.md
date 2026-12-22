@@ -32,7 +32,7 @@ Adım 1: ızgara. $1 \le j \le k$ için $F(t_{j-1}) \ge \frac{j-1}{k}$ ve $F(t_j
 
 Adım 2: sandviç. Şunu tanımlayalım:
 $$ \varepsilon_n = \max_{0 \le j \le k} \max \Bigl( \lvert F_n(t_j) - F(t_j) \rvert , \; \lvert F_n(t_j^-) - F(t_j^-) \rvert \Bigr) . $$
-Herhangi bir gerçek $x$ alın ve $j$, $t_{j-1} \le x < t_j$ olan indeks olsun. $F$ de $F_n$ de azalmadığı için
+Herhangi bir gerçek $x$ alın ve $j$, $t_{j-1} \le x < t_j$ olan indis olsun. $F$ de $F_n$ de azalmadığı için
 $$ F_n(x) \le F_n(t_j^-) \le F(t_j^-) + \varepsilon_n \le F(t_{j-1}) + \tfrac1k + \varepsilon_n \le F(x) + \tfrac1k + \varepsilon_n , $$
 $$ F_n(x) \ge F_n(t_{j-1}) \ge F(t_{j-1}) - \varepsilon_n \ge F(t_j^-) - \tfrac1k - \varepsilon_n \ge F(x) - \tfrac1k - \varepsilon_n . $$
 Böylece her $n$ ve her sonuç için $D_n \le \frac1k + \varepsilon_n$ olur.

@@ -35,7 +35,7 @@ $0 < p \le 1$ ve $k = \lceil np \rceil$ için $\inf \{ x : F_n(x) \ge p \} = X_{
 En çok $x$ olan örneklem değerlerinin sayısı $n F_n(x)$ bir tam sayıdır. Bu yüzden $F_n(x) \ge p$ eşitsizliği ancak ve ancak $n F_n(x) \ge \lceil np \rceil = k$ ise sağlanır, bu da ancak ve ancak $X_{(k)} \le x$ ise sağlanır. Böylece $\{ x : F_n(x) \ge p \}$ kümesi $[X_{(k)}, \infty)$ olur ve en küçük noktası $X_{(k)}$'dir.
 :::
 
-Bu, kestirici kurmak için genel bir kural verir. Bir $T(F)$ sayısı dağılımı betimliyorsa, örneğin ortalamasını, bir kantilini ya da $\mathbb{P}(X > 3)$'ü, o zaman $T(F_n)$ onu kestirir. Bu kurala yerine koyma denir. Bölüm 9 bu kuralı ikinci kez, bir kestiricinin dağılımına uygular ve sonuca bootstrap der.
+Bu, kestirici kurmak için genel bir kural verir. Ortalama, bir kantil ya da $\mathbb{P}(X > 3)$ gibi bir $T(F)$ sayısı dağılımı betimliyorsa, $T(F_n)$ onu kestirir. Bu kurala yerine koyma denir. Bölüm 9 bu kuralı ikinci kez, bir kestiricinin dağılımına uygular ve sonuca bootstrap der.
 
 ## Her seferinde bir nokta
 

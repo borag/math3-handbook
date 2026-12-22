@@ -28,12 +28,12 @@ Doğrusal sözcüğü regresörlere değil, parametrelere işaret eder. $X$'in s
 
 ## Polinom terimleri
 
-Bir kez bükülen bir eğri çoğu zaman bir parabolle uydurulabilir. Tasarım matrisi üçüncü bir sütun kazanır: satırlar $(1, x_i, x_i^2)$ olur ve model $Y_i = \beta_0 + \beta_1 x_i + \beta_2 x_i^2 + \varepsilon_i$ biçimindedir.
+Bir kez bükülen bir eğriye çoğu zaman bir parabol uydurulabilir. Tasarım matrisi üçüncü bir sütun kazanır: satırlar $(1, x_i, x_i^2)$ olur ve model $Y_i = \beta_0 + \beta_1 x_i + \beta_2 x_i^2 + \varepsilon_i$ biçimindedir.
 
 ::: example ex:ols-anscombe-two (Doğrunun kaçırdığı bir eğri)
-Anscombe'un [@anscombe1973] dört veri kümesinden ikincisinde $x = 4, 5, \dots, 14$ değerleri bir sırayla verilir ve $y$ değerleri düzgün bir kemer üzerindedir. En küçük kareler doğrusu $y = 3.00 + 0.500x$ olur. Bu doğrunun hataları ortada pozitif, iki uçta negatiftir. En küçük kareler parabolü şudur:
+Anscombe'un [@anscombe1973] dört veri kümesinden ikincisinde $x = 4, 5, \dots, 14$ değerleri belli bir sırayla verilir ve $y$ değerleri pürüzsüz bir kemer üzerindedir. En küçük kareler doğrusu $y = 3.00 + 0.500x$ olur. Bu doğrunun hataları ortada pozitif, iki uçta negatiftir. En küçük kareler parabolü şudur:
 $$ y = -5.9957 + 2.7808x - 0.12671x^2 , $$
-Bu parabolün hatalarının hepsi büyüklük olarak $0.003$'ten küçüktür. Veri, iki ondalığa yuvarlanmış bir parabol üzerinde durur.
+Bu parabolün hatalarının hepsi büyüklük olarak $0.003$'ten küçüktür. Veri, iki ondalığa yuvarlanmış olarak bir parabolün üzerindedir.
 :::
 
 @fig:ols-residual-plot böyle bir eğrinin nasıl bulunacağını gösteriyor. Uyumun hatalarını $x$'e karşı çizin; bu bir artık grafiğidir. Model doğruysa hatalar 0 çevresinde bir örüntü olmadan dağılır. Grafikteki bir kemer, ortalamanın bir doğru olmadığını söyler ve kare terimi bu kemeri ortadan kaldırır.

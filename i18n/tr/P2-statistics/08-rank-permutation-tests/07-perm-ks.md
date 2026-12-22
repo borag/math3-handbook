@@ -55,7 +55,7 @@ Lan'ın 12 otobüs beklemesinin (@ex:perm-bus-rank-sum) dağılımı ortalaması
 :::
 
 ::: figure fig:perm-ks {fig=p2-perm-ks width=0.68}
-Lan'ın 12 beklemesinin ampirik dağılım fonksiyonu (basamaklar) ve ortalaması 1 olan üstel dağılım fonksiyonu (eğri). $x = 0.60$ noktasındaki düşey doğru parçası en büyük aralığı, $D_{12} = 0.299$ değerini gösterir.
+Lan'ın 12 beklemesinin ampirik dağılım fonksiyonu (basamaklar) ve ortalaması 1 olan üstel dağılım fonksiyonu (eğri). $x = 0.60$ noktasındaki düşey doğru parçası en büyük farkı, $D_{12} = 0.299$ değerini gösterir.
 :::
 
 ::: pitfall pit:perm-ks-estimated (Aynı veriye uydurulan parametreler)

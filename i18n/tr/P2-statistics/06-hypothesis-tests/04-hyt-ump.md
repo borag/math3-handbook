@@ -81,7 +81,7 @@ Bu yüzden hemen her yerde $D = 0$'dır. $\{f_1 = k f_0\}$ kümesi, ölçüsü 0
 Olağan iki yönlü z testi $\sqrt n |\bar X_n| > z_{\alpha/2}$ olduğunda reddeder. @fig:hyt-two-sided onu iki tek yönlü testle karşılaştırır. $\delta = \sqrt n \mu = 2.5$ noktasında üst testin gücü $\Phi(2.5 - 1.645) = 0.804$, iki yönlü testin gücü $\Phi(2.5 - 1.960) + \Phi(-2.5 - 1.960) = 0.705$'tir. İki yönlü test, öbür taraftaki korumanın bedelini her alternatifte öder.
 
 ::: figure fig:hyt-two-sided {fig=p2-hyt-two-sided width=1}
-$\mu = 0$ hipotezinin büyüklüğü 0.05 olan üç z testinin $\delta = \sqrt n \mu$ karşısındaki gücü: üst test, alt test ve iki yönlü test. Her tarafta tek yönlü testlerden biri iki yönlü testi geçer, öbürünün gücü ise 0.05'in altındadır. İki yönlü test hiçbir zaman en iyi değildir, hiçbir zaman da kötü değildir.
+$\mu = 0$ hipotezinin büyüklüğü 0.05 olan üç z testinin gücü, $\delta = \sqrt n \mu$ değerine karşı: üst test, alt test ve iki yönlü test. Her tarafta tek yönlü testlerden biri iki yönlü testi geçer, öbürünün gücü ise 0.05'in altındadır. İki yönlü test hiçbir zaman en iyi değildir, hiçbir zaman da kötü değildir.
 :::
 
 İki yönlü test yansızdır: gücü her alternatifte en az $\alpha$'dır. P7, onun yansız testler arasında en iyi olduğunu ispatlar.

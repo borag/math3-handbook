@@ -34,7 +34,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 Kitap, P1 Olasılık, N2 Çok Değişkenli Analiz ve A2 İleri Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve istatistik yöntemlerinin neden işe yaradığını bilmek isteyen yetişkinler için de yazılmıştır. S22 İstatistik'in ilk fikirlerini bilen okurlar bu fikirlerle burada ispatlarıyla yeniden karşılaşacak. P7 Matematiksel İstatistik bu kitaptan başlar, istatistik ve veriden öğrenme üzerine sonraki kitaplar da öyle.
 
-P1'in Bölüm 3 ile 11 arası gerekir: rastgele değişkenler, beklenen değer ve varyans, klasik dağılımlar, ortak dağılımlar, koşullu beklenen değer, üreten fonksiyonlar, büyük sayılar yasaları ve merkezî limit teoremi. A1'in Bölüm 10 ile 12 arası gerekir: izdüşümler, en küçük kareler, spektral teorem ve pozitif tanımlı matrisler. A2'den Bölüm 9'daki pozitif operatörler ve onların karekökleri gerekir. N2'den Hesse matrisi, Bölüm 7'deki kritik noktalar ve Bölüm 11'deki katlı integralde değişken değiştirme gerekir. Önce @sec:p2-are-you-ready kısmındaki testi çözün. Yaklaşık 45 dakika sürer. Her yanıt, o beceriyi öğreten P1, A1, A2, N1 ya da N2 kısmının adını verir; böylece yanlış bir yanıt, başlamadan önce ne okumanız gerektiğini söyler.
+P1'den Bölüm 3-11 gerekir: rastgele değişkenler, beklenen değer ve varyans, klasik dağılımlar, ortak dağılımlar, koşullu beklenen değer, üreten fonksiyonlar, büyük sayılar yasaları ve merkezî limit teoremi. A1'den Bölüm 10-12 gerekir: izdüşümler, en küçük kareler, spektral teorem ve pozitif tanımlı matrisler. A2'den Bölüm 9'daki pozitif operatörler ve onların karekökleri gerekir. N2'den Hesse matrisi, Bölüm 7'deki kritik noktalar ve Bölüm 11'deki katlı integralde değişken değiştirme gerekir. Önce @sec:p2-are-you-ready kısmındaki testi çözün. Yaklaşık 45 dakika sürer. Her yanıt, o beceriyi öğreten P1, A1, A2, N1 ya da N2 kısmının adını verir; böylece yanlış bir yanıt, başlamadan önce ne okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 
@@ -43,7 +43,7 @@ Her bölüm aynı parçalardan oluşur.
 1. Bir resim ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
 3. Ön koşullar: bölümün kullandığı bu kitaptaki ve önceki kitaplardaki bölümler.
-4. Kısımlar. Her kısım bir veri kümesi ya da bir resimle başlar, sonra tanımlar, tam ispatlı teoremler ve sayılı örnekler verir. “Tuzak” adlı bir kutu, yapılması kolay bir hatayı adlandırır ve bu hataların birçoğu yayımlanmış çalışmalarda da yapılmıştır.
+4. Kısımlar. Her kısım bir veri kümesi ya da bir resimle başlar, sonra tanımlar, tam ispatlı teoremler ve sayılı örnekler verir. “Dikkat” adlı bir kutu, yapılması kolay bir hatayı adlandırır ve bu hataların birçoğu yayımlanmış çalışmalarda da yapılmıştır.
 5. Algoritmalar. Birçok kısım, Go dilinde yazılmış bir programla birlikte bir algoritma verir. Programlar, kitabın kaynağındaki `examples/P2` klasöründedir ve onları kontrol eden testlerle birlikte gelir. Programlar $t$, ki-kare ve $F$ dağılımlarını hesaplar, modelleri en çok olabilirlik ve en küçük kareler ile uydurur, rank testlerini, permütasyon testlerini ve bootstrap'ı çalıştırır.
 6. Her kısmın sonunda “Kendinizi sınayın”: kısa sorular, yanıtları bölümün sonundadır.
 7. Notlar: fikirlerin tarihçesi, sonraki matematikte nereye vardıkları ve başka kitaplar.
@@ -58,11 +58,11 @@ Bu kitapta Lean kodu içeren kutular yoktur. Kitaptaki teoremlerin birçoğu, se
 
 Her yöntemi küçük veri kümelerinde elle deneyin. Üç ya da dört sayılık bir örneklem fikirlerin çoğunu gösterir: bütün yeniden örneklemlerini, bütün permütasyonlarını ve bütün ranklarını listeleyebilirsiniz. Sonra yöntemi büyük bir örneklemde bir programla çalıştırın ve yanıtı teoremle karşılaştırın. Bir simülasyon teoremi ispatlamaz, ama yanlış bir teoremi çabuk bulur.
 
-Kitabın veri kümeleri iki türlüdür. Gosset'in uyku verileri ve at tekmesiyle ölen askerlerin sayıları gibi gerçek veriler, adı verilen kaynaktan kopyalanmıştır. Simülasyon verileri sabit bir tohumla bir programdan gelir, böylece onları yeniden üretebilirsiniz. Metin, her veri kümesinin hangi türden olduğunu söyler.
+Kitabın veri kümeleri iki türlüdür. Gosset'in uyku verileri ve at tepmesiyle ölen askerlerin sayıları gibi gerçek veriler, adı verilen kaynaktan kopyalanmıştır. Simülasyon verileri sabit bir tohumla bir programdan gelir, böylece onları yeniden üretebilirsiniz. Metin, her veri kümesinin hangi türden olduğunu söyler.
 
 ## Gösterim
 
-$X_1, \dots, X_n$ bir örneklemdir: ortak bir dağılımı olan bağımsız rastgele değişkenler. Küçük harfli $x_1, \dots, x_n$ gözlenen değerlerdir. Büyük harfler rastgeledir, küçük harfler verilerdir ve kitap bu kurala uyar. $\bar X_n$ örneklem ortalaması, $S_n^2 = \frac{1}{n-1} \sum_i (X_i - \bar X_n)^2$ örneklem varyansıdır. $X_{(1)} \le \dots \le X_{(n)}$ sıra istatistikleridir ve $F_n$ ampirik dağılım fonksiyonudur.
+$X_1, \dots, X_n$ bir örneklemdir: hepsinin dağılımı aynı olan bağımsız rastgele değişkenler. Küçük harfli $x_1, \dots, x_n$ gözlenen değerlerdir. Büyük harfler rastgeledir, küçük harfler verilerdir ve kitap bu kurala uyar. $\bar X_n$ örneklem ortalaması, $S_n^2 = \frac{1}{n-1} \sum_i (X_i - \bar X_n)^2$ örneklem varyansıdır. $X_{(1)} \le \dots \le X_{(n)}$ sıra istatistikleridir ve $F_n$ ampirik dağılım fonksiyonudur.
 
 İstatistiksel model, $\{P_\theta : \theta \in \Theta\}$ biçiminde bir dağılımlar ailesidir. $E_\theta$ ve $\operatorname{Var}_\theta$, $P_\theta$ altındaki ortalama ve varyanstır. $\theta$ için bir kestirici $\hat\theta$ ya da $\hat\theta_n$ ile yazılır. $L_n(\theta)$ olabilirlik fonksiyonu, $\ell_n(\theta) = \ln L_n(\theta)$ ve $I(\theta)$ tek bir gözlemin Fisher bilgisidir. $z_\alpha$ standart normal dağılımın üst $\alpha$ noktasıdır, yani $\Phi(z_\alpha) = 1 - \alpha$. Aynı biçimde $t_{k,\alpha}$, $\chi^2_{k,\alpha}$ ve $F_{m,n,\alpha}$ sırasıyla $t$, ki-kare ve $F$ dağılımlarının üst $\alpha$ noktalarıdır. $N_p(\mu, \Sigma)$, $\mathbb{R}^p$ üzerinde ortalaması $\mu$ ve kovaryans matrisi $\Sigma$ olan normal dağılımdır.
 
@@ -79,6 +79,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Bir dönemlik çekirdek yol: Bölüm 1 ile 6 arası ve Bölüm 10.
 - Veri analizi yolu: Bölüm 1, 2, 3, 5, 6, 9 ve 10. Kısım 5.5 ve 5.6 Bölüm 4'ü kullanır, bu yüzden bu yolda onları atlayın.
 - Bayesçi yol: Bölüm 1 ile 4 arası ve Bölüm 7.
-- Dağılımdan bağımsız yol: Bölüm 1, Kısım 6.1 ve 6.2 ve Bölüm 8 ile 9.
+- Dağılımdan bağımsız yol: Bölüm 1, Kısım 6.1 ve 6.2 ve Bölüm 8 ve 9.
 - Doğrusal modeller yolu: Bölüm 2 ve Bölüm 10 ile 12 arası.
 - P7 Matematiksel İstatistik'e giden yol: Bölüm 2 ile 7 arası ve Bölüm 12.

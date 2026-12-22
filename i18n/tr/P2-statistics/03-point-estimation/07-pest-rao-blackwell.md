@@ -37,7 +37,7 @@ Poisson modelinde $T = X_1 + \dots + X_n$ yeterlidir (@ex:pest-poisson-sufficien
 $$ \delta^*(t) = P(X_1 = 0 \mid T = t) = \Big( 1 - \frac1n \Big)^t . $$
 İyileştirilmiş kestirici $(1 - \frac1n)^T$'dir. $s = 1 - \frac1n$ ve $T \sim \operatorname{Poisson}(n\lambda)$ için $E s^T = e^{n\lambda(s - 1)}$ formülü, teoremin vaat ettiği gibi $E_\lambda \delta^* = e^{-\lambda}$ verir ve
 $$ E_\lambda (\delta^*)^2 = E_\lambda \big( s^2 \big)^T = e^{n\lambda(s^2 - 1)} = e^{-2\lambda + \lambda/n} , \qquad \operatorname{Var}_\lambda \delta^* = e^{-2\lambda} \big( e^{\lambda/n} - 1 \big) . $$
-$n = 10$ ve $\lambda = 1$ için kaba kestiricinin varyansı $e^{-1}(1 - e^{-1}) \approx 0.2325$, iyileştirilmişin varyansı $e^{-2}(e^{0.1} - 1) \approx 0.01423$'tür. Bu, yaklaşık 16 kat daha küçüktür. @fig:pest-rao-blackwell içindeki resim iki örnekleme dağılımını gösterir. $n \to \infty$ iken $n \operatorname{Var}_\lambda \delta^* \to \lambda e^{-2\lambda}$ olur, yani hata $\frac{1}{\sqrt n}$ gibi azalır.
+$n = 10$ ve $\lambda = 1$ için kaba kestiricinin varyansı $e^{-1}(1 - e^{-1}) \approx 0.2325$, iyileştirilmişin varyansı $e^{-2}(e^{0.1} - 1) \approx 0.01423$'tür. Bu, öncekinin yaklaşık 16'da biridir. @fig:pest-rao-blackwell içindeki resim iki örnekleme dağılımını gösterir. $n \to \infty$ iken $n \operatorname{Var}_\lambda \delta^* \to \lambda e^{-2\lambda}$ olur, yani hata $\frac{1}{\sqrt n}$ gibi azalır.
 :::
 
 ::: figure fig:pest-rao-blackwell {fig=p2-pest-rao-blackwell width=1}
@@ -53,7 +53,7 @@ Her $\theta$ için $E_\theta |\phi(T)| < \infty$ koşulunu sağlayan her $\phi$ 
 $$ E_\theta \phi(T) = 0 \ \text{ şu değerlerin her biri için: } \theta \in \Theta \quad \text{ise} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ şu değerlerin her biri için: } \theta \in \Theta . $$
 :::
 
-Yani $T$'nin 0'dan başka hiçbir fonksiyonu 0 için yansız bir kestirici değildir. Aynı şekilde, aynı $g(\theta)$ için yansız olan $T$'nin iki fonksiyonu 1 olasılıkla eşittir, çünkü farkları 0 için yansızdır.
+Yani $T$'nin 0'dan başka hiçbir fonksiyonu 0 için yansız bir kestirici değildir. Buna denk olarak, aynı $g(\theta)$ için yansız olan $T$'nin iki fonksiyonu 1 olasılıkla eşittir, çünkü farkları 0 için yansızdır.
 
 ::: example ex:pest-complete-cases
 1. Poisson. $T = \sum_i X_i$'nin dağılımı $\operatorname{Poisson}(n\lambda)$'dır. Her $\lambda > 0$ için $E_\lambda \phi(T) = e^{-n\lambda} \sum_t \phi(t) \frac{(n\lambda)^t}{t!} = 0$ ise $\sum_t \phi(t) \frac{n^t}{t!} \lambda^t$ kuvvet serisi $(0, \infty)$ üzerinde 0'dır. Böylece bütün katsayıları 0'dır ve her $t$ için $\phi(t) = 0$ olur. $T$ istatistiği tamdır.

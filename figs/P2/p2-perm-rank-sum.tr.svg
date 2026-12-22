@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.83pt" height="112.92pt" viewBox="0 0 375.83 112.92">
 <!-- figure p2-perm-rank-sum from figs/P2/p2-perm-rank-sum.py, function ranks; fig:perm-rank-sum -->
-<metadata id="m3-figure">{"name": "p2-perm-rank-sum", "source": "figs/P2/p2-perm-rank-sum.py", "function": "ranks", "labels": ["fig:perm-rank-sum"], "sha256": "54c27ee5fc1fa9bbe117f0d03f1a5c30716f26202c703e6e0379f86ca21b26d2", "alt": "Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, hollow for Lan and filled for Minh; most dots crowd below 1.5, and the far right holds only filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's hollow 2.66 among them. The bottom row places the ranks 1 to 27 at equal steps, joined to the values by thin lines. The hollow dots fill most of the low ranks and the filled dots most of the high ranks."}</metadata>
+<metadata id="m3-figure">{"name": "p2-perm-rank-sum", "source": "figs/P2/p2-perm-rank-sum.py", "function": "ranks", "labels": ["fig:perm-rank-sum"], "sha256": "3db802b14aaa6e627e2f83717af3eee43fdcfb307f7ffea573e082bdcfc3f120", "alt": "Two rows. The top row is a scale of waits from 0 to 6.5 with 27 dots, hollow for Lan and filled for Minh; most dots crowd below 1.5, and the far right holds only filled dots at 2.16, 3.20, 3.66 and 6.39, with Lan's hollow 2.66 among them. The bottom row places the ranks 1 to 27 at equal steps, joined to the values by thin lines. The hollow dots fill most of the low ranks and the filled dots most of the high ranks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -149,24 +149,31 @@
 <path fill="#2c2c96" d="M 336.69 100.09 C 336.69 99.1 335.89 98.3 334.9 98.3 C 333.91 98.3 333.11 99.1 333.11 100.09 C 333.11 101.08 333.91 101.89 334.9 101.89 C 335.89 101.89 336.69 101.08 336.69 100.09 Z M 336.69 100.09 "/>
 <path fill="#2c2c96" d="M 349.44 6.02 C 349.44 5.03 348.64 4.23 347.65 4.23 C 346.66 4.23 345.86 5.03 345.86 6.02 C 345.86 7.01 346.66 7.81 347.65 7.81 C 348.64 7.81 349.44 7.01 349.44 6.02 Z M 349.44 6.02 "/>
 <path fill="#2c2c96" d="M 348.93 100.09 C 348.93 99.1 348.13 98.3 347.14 98.3 C 346.15 98.3 345.35 99.1 345.35 100.09 C 345.35 101.08 346.15 101.89 347.14 101.89 C 348.13 101.89 348.93 101.08 348.93 100.09 Z M 348.93 100.09 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 25 9.22 L 20.3 9.22 C 19.76 9.22 19.31 9.67 19.31 10.22 L 19.31 16.15 C 19.31 16.7 19.76 17.14 20.3 17.14 L 25 17.14 C 25.55 17.14 26 16.7 26 16.15 L 26 10.22 C 26 9.67 25.55 9.22 25 9.22 Z M 25 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="20.804" y="15.573"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 75.85 9.22 L 71.15 9.22 C 70.6 9.22 70.16 9.67 70.16 10.22 L 70.16 16.07 C 70.16 16.62 70.6 17.07 71.15 17.07 L 75.85 17.07 C 76.4 17.07 76.85 16.62 76.85 16.07 L 76.85 10.22 C 76.85 9.67 76.4 9.22 75.85 9.22 Z M 75.85 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="71.65" y="15.557"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 126.73 9.22 L 122.03 9.22 C 121.48 9.22 121.03 9.67 121.03 10.22 L 121.03 16.09 C 121.03 16.64 121.48 17.08 122.03 17.08 L 126.73 17.08 C 127.28 17.08 127.72 16.64 127.72 16.09 L 127.72 10.22 C 127.72 9.67 127.28 9.22 126.73 9.22 Z M 126.73 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="122.525" y="15.573"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 177.57 9.22 L 172.88 9.22 C 172.32 9.22 171.88 9.67 171.88 10.22 L 171.88 16.15 C 171.88 16.7 172.32 17.14 172.88 17.14 L 177.57 17.14 C 178.12 17.14 178.57 16.7 178.57 16.15 L 178.57 10.22 C 178.57 9.67 178.12 9.22 177.57 9.22 Z M 177.57 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="173.371" y="15.573"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 228.45 9.22 L 223.75 9.22 C 223.2 9.22 222.75 9.67 222.75 10.22 L 222.75 16.09 C 222.75 16.64 223.2 17.08 223.75 17.08 L 228.45 17.08 C 229 17.08 229.44 16.64 229.44 16.09 L 229.44 10.22 C 229.44 9.67 229 9.22 228.45 9.22 Z M 228.45 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="224.246" y="15.573"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 279.32 9.22 L 274.62 9.22 C 274.07 9.22 273.63 9.67 273.63 10.22 L 273.63 16.17 C 273.63 16.71 274.07 17.16 274.62 17.16 L 279.32 17.16 C 279.87 17.16 280.32 16.71 280.32 16.17 L 280.32 10.22 C 280.32 9.67 279.87 9.22 279.32 9.22 Z M 279.32 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="275.121" y="15.581"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 330.17 9.22 L 325.47 9.22 C 324.92 9.22 324.47 9.67 324.47 10.22 L 324.47 16.17 C 324.47 16.71 324.92 17.16 325.47 17.16 L 330.17 17.16 C 330.72 17.16 331.16 16.71 331.16 16.17 L 331.16 10.22 C 331.16 9.67 330.72 9.22 330.17 9.22 Z M 330.17 9.22 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="325.967" y="15.581"/>
 </g>

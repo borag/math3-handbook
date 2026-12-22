@@ -89,8 +89,8 @@ Madde 3 bir hesaplama yolu verir. $\chi^2(r, \lambda)$'nın dağılım fonksiyon
 $\lambda = 0, 2, 5, 10$ için $\chi^2(3, \lambda)$ yoğunlukları ve eksende işaretli $3 + \lambda$ ortalamaları. Kesikli çizgi, $\chi^2(3)$'ün $\%5$'lik üst noktası olan $7.815$'tir. Bunun sağındaki alan sırasıyla $0.05$, $0.192$, $0.441$ ve $0.761$'dir.
 :::
 
-::: pitfall pit:nlm-noncentrality (Merkezî olmama parametresi için üç gösterim)
-Bu kitap, ortalama $r + \lambda$ olsun diye $\lambda = \lVert\boldsymbol{\mu}\rVert^2$ kullanır. Bazı kitaplar ve programlar madde 3'teki Poisson değişkeni $J$'nin ortalaması olan $\frac{\lambda}{2}$'ye, bazıları da $\sqrt\lambda = \lVert\boldsymbol{\mu}\rVert$'ye bu adı verir. Yanlış gösterimle hesaplanan bir güç gerçeğin çok uzağında kalır. Bir tabloyu ya da kütüphane fonksiyonunu kullanmadan önce onu $r + \lambda$ ortalamasıyla kontrol edin.
+::: pitfall pit:nlm-noncentrality (Merkezî olmama parametresi için üç uzlaşım)
+Bu kitap, ortalama $r + \lambda$ olsun diye $\lambda = \lVert\boldsymbol{\mu}\rVert^2$ kullanır. Bazı kitaplar ve programlar madde 3'teki Poisson değişkeni $J$'nin ortalaması olan $\frac{\lambda}{2}$'ye, bazıları da $\sqrt\lambda = \lVert\boldsymbol{\mu}\rVert$'ye bu adı verir. Yanlış uzlaşımla hesaplanan bir güç gerçeğin çok uzağında kalır. Bir tabloyu ya da kütüphane fonksiyonunu kullanmadan önce onu $r + \lambda$ ortalamasıyla kontrol edin.
 :::
 
 ::: check chk:nlm-quadratic-forms

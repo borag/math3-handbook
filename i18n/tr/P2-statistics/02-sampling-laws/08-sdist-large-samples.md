@@ -49,10 +49,10 @@ $$ S_n^2 = \frac{n}{n - 1} \Big(\frac1n \sum_{i=1}^n X_i^2 - \overline{X}_n^2\Bi
 $X_i^2$ değişkenleri b.a.d.'dir ve ortalamaları sonlu olup $\sigma^2 + \mu^2$'dir. Güçlü büyük sayılar yasası (@thm:strong-law) gereğince hemen hemen kesin olarak $\frac1n\sum_i X_i^2 \to \sigma^2 + \mu^2$ ve $\overline{X}_n \to \mu$ olur. Bu yüzden hemen hemen kesin olarak, dolayısıyla olasılıkta da $S_n^2 \to \sigma^2$ olur (@prop:as-implies-probability). $u \ge 0$ için $|\sqrt u - 1| \le |u - 1|$ olduğundan $\frac{S_n}{\sigma} \xrightarrow{\mathbb{P}} 1$ de olur. @thm:sdist-slutsky teoremindeki madde 3, $\frac{Z_n}{S_n/\sigma} \xrightarrow{d} Z$ verir ve bu oran studentlaştırılmış ortalamadır.
 :::
 
-Bu sonuç, $t$ aralıklarının ve $t$ testlerinin normal dağılımdan başka birçok dağılım için de işlemesinin nedenidir. Büyük bir $n$ için $t(n - 1)$ ve $\mathcal{N}(0, 1)$ noktaları birbirine yakındır (@cor:sdist-t-limit) ve ikisi de studentlaştırılmış ortalamayı iyi tanımlar. Sonuç hız hakkında hiçbir şey söylemez. @fig:sdist-slutsky içindeki resim, çarpık veride hızın düşük olabileceğini gösterir.
+Bu sonuç, $t$ aralıklarının ve $t$ testlerinin normal dağılımdan başka birçok dağılım için de işlemesinin nedenidir. Büyük bir $n$ için $t(n - 1)$ ve $\mathcal{N}(0, 1)$ noktaları birbirine yakındır (@cor:sdist-t-limit) ve ikisi de studentlaştırılmış ortalamayı iyi betimler. Sonuç hız hakkında hiçbir şey söylemez. @fig:sdist-slutsky içindeki resim, çarpık veride hızın düşük olabileceğini gösterir.
 
 ::: figure fig:sdist-slutsky {fig=p2-sdist-slutsky width=1}
-$n = 5, 20, 80$ büyüklüğündeki üstel örneklemler için studentlaştırılmış ortalama $\frac{\sqrt n(\overline{X} - \mu)}{S}$'nin dağılım fonksiyonu; her biri 40000 simüle edilmiş örneklemden elde edildi. Kesikli eğri standart normal $\Phi$'dir. Dağılım sola çarpıktır, çünkü ortalaması küçük olan bir örneklemin $S$ değeri de genellikle küçüktür. $\Phi$'ye olan en büyük uzaklık 0.16, 0.07 ve 0.03'tür.
+$n = 5, 20, 80$ büyüklüğündeki üstel örneklemler için studentlaştırılmış ortalama $\frac{\sqrt n(\overline{X} - \mu)}{S}$'nin dağılım fonksiyonu; her biri 40 000 simüle edilmiş örneklemden elde edildi. Kesikli eğri standart normal $\Phi$'dir. Dağılım sola çarpıktır, çünkü ortalaması küçük olan bir örneklemin $S$ değeri de genellikle küçüktür. $\Phi$'ye olan en büyük uzaklık 0.16, 0.07 ve 0.03'tür.
 :::
 
 Üstel dağılım için, $n = 20$ iken $\mathbb{P}(T \le -1.96)$ yaklaşık 0.09'dur; normal dağılımda bu değer 0.025'tir. Sol kuyruk fazla ağırdır; nedeni @fig:sdist-opening içinde gösterilmiştir: $\overline{X}$ ve $S$ birlikte hareket eder, bu yüzden küçük bir $\overline{X}$ küçük bir $S$'ye bölünür. Hata $\frac{1}{\sqrt n}$ gibi azalır.
@@ -94,7 +94,7 @@ $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}
 
 Önermeyi ispatsız veriyoruz [@vandervaart1998, Sonuç 21.5].
 
-Normal bir örneklemin ortancası için $f(\mu) = \frac{1}{\sigma\sqrt{2\pi}}$ olur ve limitin varyansı $\frac{\pi}{2}\sigma^2$'dir; ortalama için bu değer $\sigma^2$'dir. Aynı duyarlık için ortanca yaklaşık 1.57 kat fazla gözlem ister. Kuyrukları ağır olan verilerde bu sıra tersine dönebilir (@exr:sdist-median).
+Normal bir örneklemin ortancası için $f(\mu) = \frac{1}{\sigma\sqrt{2\pi}}$ olur ve limitin varyansı $\frac{\pi}{2}\sigma^2$'dir; ortalama için bu değer $\sigma^2$'dir. Aynı duyarlık için ortanca, ortalamanın yaklaşık 1.57 katı kadar gözlem ister. Kuyrukları ağır olan verilerde bu sıra tersine dönebilir (@exr:sdist-median).
 
 ::: check chk:sdist-large-samples
 1. $X_n \xrightarrow{d} \mathcal{N}(0, 1)$ ve $Y_n \xrightarrow{\mathbb{P}} 3$ olsun. $X_n + Y_n$ ve $Y_nX_n$ için limit dağılımlarını bulun.

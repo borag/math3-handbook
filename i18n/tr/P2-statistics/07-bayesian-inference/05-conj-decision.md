@@ -48,7 +48,7 @@ Kenji'nin $\operatorname{Beta}(3, 11)$ sonsal dağılımı için beklenen kare k
 :::
 
 ::: figure fig:conj-loss {fig=p2-conj-loss width=0.8}
-$\operatorname{Beta}(3, 11)$ için sonsal beklenen kayıplar, $a$ tahmininin fonksiyonları olarak. (a) Kare kayıp, en küçük değerini sonsal ortalama 0.214 noktasında alan bir paraboldür. (b) Mutlak kayıp, en küçük değerini sonsal ortanca 0.200 noktasında alan düzgün bir dışbükey eğridir. Öbür özet, her eğri üzerinde bir noktayla işaretlenmiştir.
+$\operatorname{Beta}(3, 11)$ için sonsal beklenen kayıplar, $a$ tahmininin fonksiyonları olarak. (a) Kare kayıp, en küçük değerini sonsal ortalama 0.214 noktasında alan bir paraboldür. (b) Mutlak kayıp, en küçük değerini sonsal ortanca 0.200 noktasında alan pürüzsüz bir dışbükey eğridir. Öbür özet, her eğri üzerinde bir noktayla işaretlenmiştir.
 :::
 
 ## Bayes kestiricileri yanlıdır

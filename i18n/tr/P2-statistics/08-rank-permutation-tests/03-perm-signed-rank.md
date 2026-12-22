@@ -25,9 +25,9 @@ ve dağılımı $\frac{n(n+1)}{4}$ etrafında simetriktir.
 :::
 
 ::: proof
-$X$, 0 etrafında simetrik sürekli bir dağılıma sahip olsun ve $t \ge 0$ olsun. Simetri $P(0 < X \le t) = P(-t \le X < 0)$ verir ve $P(X = 0) = 0$ olduğundan $P(X > 0, |X| \le t) = \frac12 P(|X| \le t)$ olur. Böylece $X$'in işareti $|X|$'ten bağımsızdır ve $\frac12$ olasılıkla pozitiftir. Örneklem için de işaretler, büyüklükler vektöründen bağımsız olan bağımsız adil yazı turalardır.
+$X$, 0 etrafında simetrik sürekli bir dağılıma sahip olsun ve $t \ge 0$ olsun. Simetri $P(0 < X \le t) = P(-t \le X < 0)$ verir ve $P(X = 0) = 0$ olduğundan $P(X > 0, |X| \le t) = \frac12 P(|X| \le t)$ olur. Böylece $X$'in işareti $|X|$'ten bağımsızdır ve $\frac12$ olasılıkla pozitiftir. Örneklem için de işaretler, birbirinden ve büyüklükler vektöründen bağımsız hilesiz para atışlarıdır.
 
-Büyüklüğünün rankı $k$ olan değerin indisi $D_k$ olsun ve $X_{D_k} > 0$ olduğunda $B_k = 1$ olsun. $D_k$ indisleri yalnızca büyüklüklere bağlıdır, bu yüzden büyüklükler verildiğinde $B_1, \dots, B_n$ bağımsız adil yazı turalardır. Bu dağılım büyüklüklere bağlı olmadığından, koşulsuz olarak da bağımsız adil yazı turalardır. Şimdi $W^+ = \sum_k k B_k$ olur. $k B_k$'nin üreten fonksiyonu $\frac{1 + z^k}{2}$'dir ve bağımsız terimlerin toplamının üreten fonksiyonu çarpımdır (@thm:pgf-sum-independent). Her $B_k$ yerine $1 - B_k$ koymak dağılımı korur ve $W^+$'yı $\frac{n(n+1)}{2} - W^+$'ya götürür; bu da simetriyi verir.
+Büyüklüğünün rankı $k$ olan değerin indisi $D_k$ olsun ve $X_{D_k} > 0$ olduğunda $B_k = 1$ olsun. $D_k$ indisleri yalnızca büyüklüklere bağlıdır, bu yüzden büyüklükler verildiğinde $B_1, \dots, B_n$ bağımsız hilesiz para atışlarıdır. Bu dağılım büyüklüklere bağlı olmadığından, koşulsuz olarak da bağımsız hilesiz para atışlarıdır. Şimdi $W^+ = \sum_k k B_k$ olur. $k B_k$'nin üreten fonksiyonu $\frac{1 + z^k}{2}$'dir ve bağımsız terimlerin toplamının üreten fonksiyonu çarpımdır (@thm:pgf-sum-independent). Her $B_k$ yerine $1 - B_k$ koymak dağılımı korur ve $W^+$'yı $\frac{n(n+1)}{2} - W^+$'ya götürür; bu da simetriyi verir.
 :::
 
 Dağılım, verinin simetrik dağılımından bağımsızdır. Çarpımı açmak onu verir: $z^w$'nin katsayısı $\{1, \dots, n\}$ kümesinin toplamı $w$ olan alt kümelerini sayar. $n = 3$ için $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$ olur, dolayısıyla $P(W^+ = 3) = \frac{2}{8}$.
@@ -89,7 +89,7 @@ Büyüklükler arasında eşitlik yoksa $W^+$, pozitif Walsh ortalamalarının s
 Bir $\frac{X_i + X_j}{2}$ Walsh ortalaması, büyüklüğü daha büyük olan değer pozitif olduğunda pozitiftir. Büyüklüğünün rankı $r$ olan pozitif bir $X_j$, $i = j$ çiftini de sayarak, tam olarak $r$ tane $\{i, j\}$ çiftinde büyüklükçe daha büyük olandır. Pozitif değerler üzerinden toplamak $W^+$'yı verir.
 :::
 
-Böylece $H_0 : \theta = \theta_0$ testi, $\theta_0$'ın üstündeki Walsh ortalamalarının sayısını kullanır. Hipotez altında bu sayının merkezi ortalamaların sayısının yarısındadır. Walsh ortalamalarının yarısını her iki yana bırakan $\theta_0$ değeri onların ortancasıdır.
+Böylece $H_0 : \theta = \theta_0$ testi, $\theta_0$'ın üstündeki Walsh ortalamalarının sayısını kullanır. Hipotez altında bu sayının merkezi ortalamaların sayısının yarısındadır. Walsh ortalamalarının yarısını bir yanda, yarısını öteki yanda bırakan $\theta_0$ değeri onların ortancasıdır.
 
 ::: definition def:perm-hodges-lehmann (Hodges-Lehmann kestiricisi)
 Simetrik bir dağılımın $\theta$ merkezinin **Hodges-Lehmann kestiricisi** (Hodges-Lehmann estimator), $1 \le i \le j \le n$ için $\frac{X_i + X_j}{2}$ Walsh ortalamalarının ortancasıdır.

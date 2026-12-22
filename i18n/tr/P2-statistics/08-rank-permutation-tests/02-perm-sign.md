@@ -28,7 +28,7 @@ $$ p = 2 \, P(K \ge 9) = 2 \cdot 2^{-9} = 0.0039 . $$
 Bölüm 6'daki [[t-test|$t$ testi]] (@prop:hyt-t-test) $\bar x = 1.58$ ve $s/\sqrt{n} = 0.389$ kullanır; böylece 9 serbestlik derecesiyle $t = 4.06$ ve $p = 0.0028$ olur. İşaret testi verinin daha azını, yalnızca işaretleri kullanır ve yine de 0.01 düzeyinde reddeder.
 :::
 
-Bu türden basılı en eski savlardan biri bir işaret testidir. 1629'dan 1710'a kadar 82 yılın her birinde Londra kayıtları kızlardan daha çok erkek doğduğunu gösterir. Her yıl adil bir yazı tura atışı olsaydı bunun olasılığı $2^{-82} \approx 2 \times 10^{-25}$ olurdu ve Arbuthnot bunun rastlantıyla açıklanamayacağı sonucuna vardı [@arbuthnot1710].
+Bu türden basılı en eski savlardan biri bir işaret testidir. 1629'dan 1710'a kadar 82 yılın her birinde Londra kayıtları kızlardan daha çok erkek doğduğunu gösterir. Her yıl hilesiz bir paranın atılışı olsaydı bunun olasılığı $2^{-82} \approx 2 \times 10^{-25}$ olurdu ve Arbuthnot bunun rastlantıyla açıklanamayacağı sonucuna vardı [@arbuthnot1710].
 
 Büyük $n$ için binom dağılımı normale yakındır ve @prop:normal-approximation-binomial içindeki süreklilik düzeltmesiyle $P(K \le s) \approx \Phi\bigl((s + \frac12 - \frac n2)/\frac{\sqrt n}{2}\bigr)$ olur.
 
@@ -58,7 +58,7 @@ Aralık $m$'yi solda $X_{(k)} > m$ olduğunda ıskalar; bu da en çok $m$ olan d
 [[coverage-probability|Kapsama olasılığı]] (@def:cint-coverage) her sürekli dağılım için aynıdır ve onu her $n$ için kesin olarak hesaplayabiliriz.
 
 ::: example ex:perm-sleep-median (Uykudaki ortanca artış)
-Sıralanmış uyku farkları 0.0, 0.8, 1.0, 1.2, 1.3, 1.3, 1.4, 1.8, 2.4, 4.6'dır. $n = 10$ ve $k = 2$ ile $P(K \le 1) = \frac{11}{1024}$ olur; bu yüzden $[x_{(2)}, x_{(9)}] = [0.8, 2.4]$, ortanca için $1 - \frac{22}{1024} = 0.979$ güvenli bir aralıktır. $k = 3$ ile $P(K \le 2) = \frac{56}{1024}$ olur ve $[1.0, 1.8]$ aralığının güveni 0.891'dir. Hiçbir sıra istatistiği çifti tam olarak 0.95 vermez.
+Sıralanmış uyku farkları 0.0, 0.8, 1.0, 1.2, 1.3, 1.3, 1.4, 1.8, 2.4, 4.6'dır. $n = 10$ ve $k = 2$ ile $P(K \le 1) = \frac{11}{1024}$ olur; bu yüzden $[x_{(2)}, x_{(9)}] = [0.8, 2.4]$, ortanca için güveni $1 - \frac{22}{1024} = 0.979$ olan bir aralıktır. $k = 3$ ile $P(K \le 2) = \frac{56}{1024}$ olur ve $[1.0, 1.8]$ aralığının güveni 0.891'dir. Hiçbir sıra istatistiği çifti tam olarak 0.95 vermez.
 :::
 
 ::: check chk:perm-sign

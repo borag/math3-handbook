@@ -62,7 +62,7 @@ olduğunda reddeden testin güç fonksiyonu $\beta(\mu) = \Phi\bigl(\sqrt n\, d 
 :::
 
 ::: proof
-$P_\mu$ altında $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$ olduğundan $Z = \sqrt n\, d + W$ ve $W \sim \mathcal N(0, 1)$ olur. O zaman, $\Phi$'nin simetrisinden dolayı, şudur:
+$P_\mu$ altında $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$ olduğundan $Z = \sqrt n\, d + W$ ve $W \sim \mathcal N(0, 1)$ olur. O zaman, $\Phi$'nin simetrisinden dolayı şu olur:
 $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d) = \Phi(\sqrt n\, d - z_\alpha) , $$
 $\Phi$ artan olduğundan $\beta$ da $\mu$'ye göre artandır. $\beta$'nın $\mu \le \mu_0$ üzerindeki supremumu $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$'dır.
 :::
@@ -70,7 +70,7 @@ $\Phi$ artan olduğundan $\beta$ da $\mu$'ye göre artandır. $\beta$'nın $\mu 
 $d$ sayısı, etkinin $\sigma$ birimi cinsinden değeridir. Güç, $\mu$, $\mu_0$, $\sigma$ ve $n$'ye yalnızca $\sqrt n\, d$ aracılığıyla bağlıdır. @fig:hyt-power, $\beta$'yı üç örneklem büyüklüğü için çiziyor.
 
 ::: figure fig:hyt-power {fig=p2-hyt-power width=1}
-Büyüklüğü 0.05 olan tek yönlü z testinin $n = 10$, 40 ve 160 için $\Phi(\sqrt n\, d - 1.645)$ güç fonksiyonları, $d$ etkisine karşı. Üçü de $d = 0$'da 0.05'ten geçer. $n$ her dört kat arttığında, testin verilen güçle saptadığı etki yarıya iner.
+Büyüklüğü 0.05 olan tek yönlü z testinin $n = 10$, 40 ve 160 için $\Phi(\sqrt n\, d - 1.645)$ güç fonksiyonları, $d$ etkisine karşı. Üçü de $d = 0$'da 0.05'ten geçer. $n$ her dört katına çıktığında, testin verilen güçle saptadığı etki yarıya iner.
 :::
 
 Daha küçük bir $\alpha$ her eğriyi sağa kaydırır: daha seyrek yanlış yere reddeden bir test, aynı zamanda daha seyrek saptar. $n$ sabitken iki hata birbiriyle ödünleşir. İkisini birden yalnızca daha fazla veri düşürür.

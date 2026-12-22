@@ -29,7 +29,7 @@ $$ \frac{Z}{\sqrt{V / (2a_n)}} = \frac{\sqrt{\kappa_n \tau}(\mu - \mu_n)}{\sqrt{
 değişkeni $t(2a_n)$ dağılımına sahiptir. Burada $2a_n$ herhangi bir pozitif gerçek sayı olabilir ve @def:sdist-t, $\chi^2(k) = \operatorname{Gamma}(\frac k2, \frac12)$ alınarak buna genişletilir.
 :::
 
-Güncelleme daha önceki örüntüyle aynıdır. Kesinlik ağırlığı $\kappa$ gözlemleri sayar, sonsal ortalama $\mu_n$, $\mu_0$ ile $\bar x$'in ağırlıklı ortalamasıdır ve $b_n$, örneklem içindeki kare sapmaları ile $\bar x$ ile $\mu_0$ arasındaki farkı toplar. $\sigma$ belirsiz olduğu için $t$ dağılımının kuyrukları normal dağılımınkinden ağırdır.
+Güncelleme daha önceki örüntüyle aynıdır. Kesinlik ağırlığı $\kappa$ gözlemleri sayar, sonsal ortalama $\mu_n$, $\mu_0$ ile $\bar x$'in ağırlıklı ortalamasıdır ve $b_n$, örneklem içindeki kare sapmaları ve $\bar x$ ile $\mu_0$ arasındaki farkı bir araya getirir. $\sigma$ belirsiz olduğu için $t$ dağılımının kuyrukları normal dağılımınkinden ağırdır.
 
 `examples/P2/bayes` paketi güncellemeyi birkaç satırda yapar. `Update`, teoremin 1. maddesini izler. `CredibleMu` ise 2. maddeyi ve `examples/P2/dist` paketindeki $t$ kantilini kullanır.
 
@@ -76,7 +76,7 @@ Böylece $\mu$ için $1 - \alpha$ düzeyindeki eşit kuyruklu inanılır aralık
 :::
 
 ::: proof
-Sonsal dağılım, $\tau^{-1} \cdot \tau^{n/2} \exp\big(-\frac\tau2(q + n(\mu - \bar x)^2)\big)$ ile orantılıdır. Bu, $\kappa_n = n$, $\mu_n = \bar x$, $a_n = \frac{n-1}{2}$ ve $b_n = \frac q2$ olan normal-gama biçimidir, çünkü $\tau^{n/2 - 1} = \tau^{a_n - 1} \cdot \tau^{1/2}$. Bu dağılım $a_n > 0$ ve $b_n > 0$ iken, yani $n \ge 2$ ve verilerin hepsi eşit değilken uygundur. O zaman $2a_n = n - 1$ ve $\frac{b_n}{a_n \kappa_n} = \frac{q}{(n-1) n} = \frac{s^2}{n}$ olur ve @thm:conj-normal-gamma teoreminin 2. maddesi iddiayı verir.
+Sonsal dağılım, $\tau^{-1} \cdot \tau^{n/2} \exp\big(-\frac\tau2(q + n(\mu - \bar x)^2)\big)$ ile orantılıdır. Bu, $\kappa_n = n$, $\mu_n = \bar x$, $a_n = \frac{n-1}{2}$ ve $b_n = \frac q2$ olan normal-gama biçimidir, çünkü $\tau^{n/2 - 1} = \tau^{a_n - 1} \cdot \tau^{1/2}$. Bu dağılım $a_n > 0$ ve $b_n > 0$ iken, yani $n \ge 2$ ise ve verilerin en az ikisi birbirinden farklıysa uygundur. O zaman $2a_n = n - 1$ ve $\frac{b_n}{a_n \kappa_n} = \frac{q}{(n-1) n} = \frac{s^2}{n}$ olur ve @thm:conj-normal-gamma teoreminin 2. maddesi iddiayı verir.
 :::
 
 ::: example ex:conj-sleep (Student'in uyku verisi)

@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:nlm-gls
 1. Ağırlıklar $1, \frac14, \frac14$ ile orantılıdır, yani $\frac23, \frac16, \frac16$ olur.
 2. $\operatorname{Cov}V^{-1/2}\boldsymbol{\varepsilon} = V^{-1/2}(\sigma^2V)V^{-1/2} = \sigma^2 I_n$.
-3. Ağırlıklı eğim: $0.247\sigma^2$, sıradan eğimin varyansı ise $0.3\sigma^2$. Sıradan eğimin varyansı $1.22$ kat büyüktür.
+3. Ağırlıklı eğim: $0.247\sigma^2$, sıradan eğimin varyansı ise $0.3\sigma^2$. Sıradan eğimin varyansı bunun $1.22$ katıdır.
 :::
 
 ::: answer chk:nlm-quadratic-forms
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:nlm-cochran
 1. $\chi^2(1)$, $\chi^2(4)$ ve $\chi^2(15)$, bağımsız.
-2. Toplamları $I_5$ olabilir; örneğin $\operatorname{diag}(1, 1, 0, 0, 0)$, $\operatorname{diag}(0, 0, 1, \frac12, 0)$ ve $\operatorname{diag}(0, 0, 0, \frac12, 1)$. Hepsi izdüşüm olamaz, çünkü karşıt teorem gereğince rankların toplamı o zaman 6 değil 5 olurdu.
+2. Toplamları $I_5$ olabilir; örneğin $\operatorname{diag}(1, 1, 0, 0, 0)$, $\operatorname{diag}(0, 0, 1, \frac12, 0)$ ve $\operatorname{diag}(0, 0, 0, \frac12, 1)$. Hepsi izdüşüm olamaz, çünkü teoremin karşıtı gereğince rankların toplamı o zaman 6 değil 5 olurdu.
 3. $1$, $3$ ve $20$.
 :::
 
@@ -141,7 +141,7 @@ $M$ simetriktir ve $\mathbf{u}^{\mathsf T}M\mathbf{u} = (C^{\mathsf T}\mathbf{u}
 :::
 
 ::: hint exr:nlm-cochran-1934
-Toplam kareler toplamına eklenen formların ranklarına ilişkin koşulu arayın ve onu @thm:nlm-cochran içindeki $\sum_i r_i = n$ koşuluyla karşılaştırın. Kovaryans analizi için hangi formları topladığını ve her birinin kaç serbestlik derecesi olduğunu bulun.
+Toplamları toplam kareler toplamını veren formların ranklarına ilişkin koşulu arayın ve onu @thm:nlm-cochran içindeki $\sum_i r_i = n$ koşuluyla karşılaştırın. Kovaryans analizi için hangi formları topladığını ve her birinin kaç serbestlik derecesi olduğunu bulun.
 :::
 
 ::: hint exr:nlm-aitken-1936
@@ -154,6 +154,6 @@ Madde 1 için sağ tarafı $A + \mathbf{x}\mathbf{x}^{\mathsf T}$ ile çarpın v
 
 ::: solution exr:nlm-compute
 1. Sınır $\frac{1.36}{\sqrt{4000}} = 0.0215$'tir ve uzaklığın tohumların yaklaşık $\%95$'inde bunun altında kalması gerekir. `TestSimulatedFUnderNull` testi aynı kontrolü $\sigma = 2$ ve 12 tohumuyla çalıştırır.
-2. Burada $\lambda = 5.625$'tir ve $F_{2, 12, 0.05} = 3.885$ değerinin üstündeki pay, $0.449$'a yaklaşık $0.02$ kadar yakın olmalıdır.
+2. Burada $\lambda = 5.625$'tir ve $F_{2, 12, 0.05} = 3.885$ değerinin üstündeki payın $0.449$'dan farkı yaklaşık $0.02$'yi aşmamalıdır.
 3. Grup başına $n$ ile $\lambda = 1.125n$ ve serbestlik dereceleri 2 ile $3n - 3$'tür. Güç $n = 12$ için $0.891$, $n = 13$ için $0.917$'dir, yani grup başına 13 gerekir.
 :::

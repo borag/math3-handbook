@@ -81,7 +81,7 @@ burada son adımda, $t \mapsto 1 - t$ değişken değiştirmesinden çıkan $1 -
 
 $I_x(a, b)$ değerini hesaplamak için bir sürekli kesir kullanırız [@olver2026, §8.17(v)]:
 $$ I_x(a, b) = \frac{x^a(1 - x)^b}{a \, \mathrm{B}(a, b)} \cdot \cfrac{1}{1 + \cfrac{d_1}{1 + \cfrac{d_2}{1 + \cdots}}} , $$ {#eq:sdist-beta-fraction}
-burada $d_{2m+1} = -\frac{(a + m)(a + b + m)x}{(a + 2m)(a + 2m + 1)}$ ve $d_{2m} = \frac{m(b - m)x}{(a + 2m - 1)(a + 2m)}$ olur. Kesir, beta dağılımının ortalamasına yakın bir nokta olan $x < \frac{a + 1}{a + b + 2}$ için hızlı yakınsar. Daha büyük $x$ için bunun yerine $I_{1-x}(b, a)$ hesaplanır; bu, argümanı iyi tarafa getirir.
+burada $d_{2m+1} = -\frac{(a + m)(a + b + m)x}{(a + 2m)(a + 2m + 1)}$ ve $d_{2m} = \frac{m(b - m)x}{(a + 2m - 1)(a + 2m)}$ olur. Kesir, $x < \frac{a + 1}{a + b + 2}$ için hızlı yakınsar; bu sınır, beta dağılımının ortalamasına yakın bir noktadır. Daha büyük $x$ için bunun yerine $I_{1-x}(b, a)$ hesaplanır; bu, argümanı iyi tarafa getirir.
 
 ::: algorithm alg:sdist-incomplete-beta (Düzenlileştirilmiş eksik beta fonksiyonu)
 Girdi: $a > 0$, $b > 0$ ve $0 \le x \le 1$. Çıktı: $I_x(a, b)$.

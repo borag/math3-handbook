@@ -24,7 +24,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - beta, gama ve normal eşlenik önsellerini güncellemek ve sonsal ortalamayı ağırlıklı bir ortalama olarak açıklamak;
 - bir üstel ailenin eşlenik önselini bulmak;
 - eşit kuyruklu ve en yüksek sonsal yoğunluk aralıklarını hesaplamak ve güven aralıklarından nasıl ayrıldıklarını açıklamak;
-- kare kaybı ve mutlak kayıp için Bayes kestiricilerini türetmek;
+- kare kayıp ve mutlak kayıp için Bayes kestiricilerini türetmek;
 - sonsal öngörü olasılıklarını hesaplamak;
 - düz, bilgi veren ve Jeffreys önselleri arasında seçim yapmak ve uygun olmayan bir önselin uygun bir sonsal verip vermediğini kontrol etmek;
 - sonsal dağılımın gerçek değerde yoğunlaştığını göstermek ve bir Bayes faktörü hesaplamak.

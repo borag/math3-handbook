@@ -23,7 +23,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - bir güven aralığının düzeyinin ne anlama geldiğini ve ne anlama gelmediğini söylemek;
 - bir pivottan aralık kurmak; $t$ aralığını, bir varyans için aralığı ve üstel bir hız için aralığı türetmek;
 - iki ortalamayı birleştirilmiş, Welch ve eşleştirilmiş aralıklarla, iki varyansı da $F$ dağılımıyla karşılaştırmak;
-- bir oran için Wald, Wilson ve Clopper-Pearson aralıklarını vermek ve gerçek kapsamalarını Go ile hesaplamak;
+- bir oran için Wald, Wilson ve Clopper-Pearson aralıklarını vermek ve kesin kapsamalarını Go ile hesaplamak;
 - en çok olabilirlik kestiricisinden Wald aralıkları ve olabilirlik aralıkları kurmak ve varyansı dengeleyen bir dönüşüm kullanmak;
 - bir öngörü aralığı vermek, seçilen bir genişlik için örneklem büyüklüğünü bulmak ve birkaç aralığın aynı anda geçerli olmasını sağlamak.
 

@@ -109,7 +109,7 @@ reviewed_by: ""
 $2\bar X_n$ kestiricisi `func(x []float64) float64 { return 2 * estimate.Mean(x) }` fonksiyonudur; $M_n$'nin katları da aynı biçimde `estimate.Max` kullanır. Her kestirici `MonteCarlo` fonksiyonuna `Uniform(1)`, $n = 10$ ve $\theta = 1$ ile verilir.
 
 1. $n = 10$ için kesin değerler: $2\bar X_n$'nin yanlılığı 0, hatası $\frac{1}{30} \approx 0.0333$'tür. $M_n$'nin yanlılığı $-\frac{1}{11} \approx -0.091$, varyansı $\frac{10}{121 \cdot 12} \approx 0.0069$ ve hatası $\frac{2}{132} \approx 0.0152$'dir. $\frac{11}{10}M_n$'nin yanlılığı 0, hatası $\frac{1}{120} \approx 0.00833$'tür. $\frac{12}{11}M_n$'nin yanlılığı $-\frac{1}{121}$, hatası $\frac{1}{121} \approx 0.00826$'dır. 4 standart hatadan büyük bir fark, kodda bir hata olduğunu gösterir.
-2. $n = 100$ için $2\bar X_n$'nin hatası $\frac{1}{300}$'dir, yani yaklaşık 10 kat daha küçüktür. $M_n$'nin katlarının hataları yaklaşık $\frac{1}{n^2}$'dir, yani yaklaşık 100 kat daha küçüktür.
+2. $n = 100$ için $2\bar X_n$'nin hatası $\frac{1}{300}$'dir, yani öncekinin yaklaşık onda biridir. $M_n$'nin katlarının hataları yaklaşık $\frac{1}{n^2}$'dir, yani öncekilerin yaklaşık yüzde biridir.
 3. $\bar X_{11}$ ile ortancanın varyans oranı, kesin değer olan $0.66$'ya yakın, yani $0.64$ limitinin biraz üstünde çıkmalıdır.
 :::
 

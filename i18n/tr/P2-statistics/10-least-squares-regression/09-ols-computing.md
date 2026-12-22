@@ -62,7 +62,7 @@ for j := k; j < p; j++ { // apply H = I - 2 v v^T / (v^T v)
 }
 ```
 
-`scale` değişkeni $X$'in en büyük sütun uzunluğudur. 2. adımdaki test, @pit:ols-dummy-trap içindeki kukla tuzağı gibi rank eksiği olan bir tasarımı `ErrRank` hatasıyla yakalar. Ayrışımın maliyeti yaklaşık $2np^2 - \frac23p^3$ işlemdir ve bu, $X^{\mathsf T}X$'i kurmanın maliyetinin en çok iki katıdır.
+`scale` değişkeni $X$'in en büyük sütun uzunluğudur. 2. adımdaki test, @pit:ols-dummy-trap içindeki kukla değişken tuzağı gibi rank eksiği olan bir tasarımı `ErrRank` hatasıyla yakalar. Ayrışımın maliyeti yaklaşık $2np^2 - \frac23p^3$ işlemdir ve bu, $X^{\mathsf T}X$'i kurmanın maliyetinin en çok iki katıdır.
 
 ## Ayrışımdan elde edilen tanılar
 

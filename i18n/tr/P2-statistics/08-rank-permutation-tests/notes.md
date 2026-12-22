@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Simetriden kanıtlar, istatistik sözcüğünden daha eskidir. John Arbuthnot 1710'da, Londra kayıtlarının art arda 82 yılın her birinde vaftiz edilen erkek çocukların kız çocuklardan daha çok olduğunu gösterdiğine dikkat çekti. Her yıl adil bir yazı tura atışı olsaydı bunun olasılığı $2^{-82}$ olurdu; Arbuthnot bunu bir tasarımın kanıtı saydı [@arbuthnot1710]. Bugünkü terimlerle bir işaret testi yapmıştı.
+Simetriye dayanan savlar, istatistik sözcüğünden daha eskidir. John Arbuthnot 1710'da, Londra kayıtlarının art arda 82 yılın her birinde vaftiz edilen erkek çocukların kız çocuklardan daha çok olduğunu gösterdiğine dikkat çekti. Her yıl hilesiz bir paranın atılışı olsaydı bunun olasılığı $2^{-82}$ olurdu; Arbuthnot bunu bir tasarımın kanıtı saydı [@arbuthnot1710]. Bugünkü terimlerle bir işaret testi yapmıştı.
 
 Spearman 1904'te iki şeyin ilişkisini ranklarının korelasyonuyla ölçmeyi önerdi [@spearman1904]. Kendall uyumlu ve uyumsuz çiftlerden kurulan $\tau$ katsayısını 1938'de verdi ve onun sıfır dağılımını inceledi [@kendall1938].
 

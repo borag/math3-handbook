@@ -40,7 +40,7 @@ Bölüm 6 testleri ve p-değerlerini ayrıntılı işler. Burada tek bir fikre i
 Üstel dağılımda standart sapma ortalamaya eşittir, bu yüzden değişim katsayısı $T = \frac{S}{\bar X}$ 1'e yakın olmalıdır. @ex:boot-parametric-median içindeki 20 bekleme süresi için bu değer $t = 0.921$'dir. Ortalaması 1.018 olan üstel dağılımdan büyüklüğü 20 olan $B = 999$ örneklem çekiyoruz (tohum 41) ve her biri için $T^*$ hesaplıyoruz. Bunların 517'sinde $T^* \ge 0.921$ olur; bu yüzden bootstrap p-değeri $\frac{1 + 517}{1 + 999} = 0.518$'dir. Veri, üstel modelin aleyhine hiçbir kanıt vermiyor.
 :::
 
-$\frac{S}{\bar X}$ oranı, bütün değerler aynı sayıyla çarpıldığında değişmez. Bu yüzden üstel model altındaki dağılımı her ortalama için aynıdır ve uydurulan ortalamanın önemi yoktur. Bu durumda bootstrap testi tam düzeye sahiptir; Kısım 8 bunu gösterir.
+$\frac{S}{\bar X}$ oranı, bütün değerler aynı sayıyla çarpıldığında değişmez. Bu yüzden üstel model altındaki dağılımı her ortalama için aynıdır ve uydurulan ortalamanın önemi yoktur. Bu durumda bootstrap testi kesin düzeye sahiptir; Kısım 8 bunu gösterir.
 
 ::: pitfall pit:boot-parametric-model (Parametrik bootstrap modele güvenir)
 Parametrik bootstrap, modelin her varsayımını devralır. Veri üstel değilse, üstel örneklemlerden hesaplanan bir standart hata gerçeğe çok uzak olabilir ve kopyaların içinde bizi uyaran hiçbir şey yoktur. Önce modeli bir grafikle ya da @ex:boot-exponential-test gibi bir testle kontrol edin, ya da yanında parametrik olmayan bootstrap'i de bildirin.

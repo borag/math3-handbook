@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lan'ın sorusu, benzerleri arasında yalnızca biridir. Bir doktor üç tedaviyi, bir mühendis dört alaşımı, bir öğretmen kesirleri öğretmenin beş yolunu karşılaştırır. Her durumda $k$ birim grubu $k$ işlem görür ve biz işlemlerin ortalama yanıtı değiştirip değiştirmediğini bilmek isteriz. S22 bu türden deneylerle ve işlemleri rastgele vermenin nedeniyle tanıştı.
+Lan'ın sorusu, benzerleri arasında yalnızca biridir. Bir doktor üç tedaviyi, bir mühendis dört alaşımı, bir öğretmen kesirleri öğretmenin beş yolunu karşılaştırır. Her durumda $k$ birim grubu $k$ işlem görür ve biz işlemlerin ortalama yanıtı değiştirip değiştirmediğini bilmek isteriz. S22'de bu türden deneylerle ve işlemleri rastgele vermenin nedeniyle karşılaştık.
 
 ## Model
 

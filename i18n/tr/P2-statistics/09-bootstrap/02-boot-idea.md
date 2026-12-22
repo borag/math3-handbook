@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$X_1, \dots, X_n$, $F$'den gelen b.a.d. bir örneklem olsun ve $\hat\theta = s(X_1, \dots, X_n)$ bir istatistik olsun. Örnekleme dağılımı, bilmediğimiz $F$'ye bağlıdır. Standart hatası, yanlılığı ve $\hat\theta - \theta$ farkının kantilleri, hep $F$'nin birer fonksiyoneldir. Bootstrap bunların her birini yerine koyma değeriyle kestirir: aynı nicelik, veriler $F_n$'den geliyormuş gibi hesaplanır (@fig:boot-two-worlds).
+$X_1, \dots, X_n$, $F$'den gelen b.a.d. bir örneklem olsun ve $\hat\theta = s(X_1, \dots, X_n)$ bir istatistik olsun. Örnekleme dağılımı, bilmediğimiz $F$'ye bağlıdır. Standart hatası, yanlılığı ve $\hat\theta - \theta$ farkının kantilleri, hep $F$'nin birer fonksiyonelidir. Bootstrap bunların her birini yerine koyma değeriyle kestirir: aynı nicelik, veriler $F_n$'den geliyormuş gibi hesaplanır (@fig:boot-two-worlds).
 
 ::: figure fig:boot-two-worlds {fig=p2-boot-two-worlds width=0.68}
 Gerçek dünya (üstte) ve bootstrap dünyası (altta). Gerçek dünyada bilinmeyen bir $F$ dağılımı örneklemi ve $\hat\theta$ kestirimini verir. Bootstrap dünyasında verinin ampirik dağılımı $F_n$, $F$'nin yerini alır. Bootstrap örneklemlerini ve $\hat\theta^*$ kopyalarını verir ve bunlardan istediğimiz kadar çekebiliriz.
@@ -43,7 +43,7 @@ Varyansı ise $\frac{14}{9} = \frac{\hat\sigma^2}{3}$'tür. Bu bir rastlantı de
 1, 2, 6 verisinin ortalamasının tam bootstrap dağılımı. Her çubuk, 10 ayrı yeniden örneklemden biridir; değerleriyle etiketlenmiştir, ortalamasındadır ve yüksekliği $27 P^*$'dır.
 :::
 
-Demek ki ortalama için bootstrap standart hatası, $\frac{\sigma}{\sqrt n}$'nin yerine koyma değeri olan $\frac{\hat\sigma}{\sqrt n}$'dir (@prop:boot-plug-in-variance). Ortanca gibi bir istatistik için formül yoktur ve $n$ yaklaşık 15'i aştığında yeniden örneklemlerin sayısı hepsini sıralamak için çok büyüktür.
+Demek ki ortalama için bootstrap standart hatası, $\frac{\sigma}{\sqrt n}$'nin yerine koyma değeri olan $\frac{\hat\sigma}{\sqrt n}$'dir (@prop:boot-plug-in-variance). Ortanca gibi bir istatistik için formül yoktur ve $n$ yaklaşık 15'i aştığında yeniden örneklemlerin sayısı hepsini listelemek için çok büyüktür.
 
 ## Monte Carlo yaklaşımı
 

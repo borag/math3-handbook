@@ -31,7 +31,7 @@ $$ S(\mathbf{b}) = S(\hat{\boldsymbol{\beta}}) + \lVert X(\hat{\boldsymbol{\beta
 Eşitlik ancak ve ancak $X(\hat{\boldsymbol{\beta}} - \mathbf{b}) = \mathbf{0}$ olduğunda geçerlidir. $X$'in sütunları bağımsız olduğundan bu, $\mathbf{b} = \hat{\boldsymbol{\beta}}$ demektir. $\mathbf{Y} - X\hat{\boldsymbol{\beta}}$ vektörü $X$'in her sütununa ortogonaldir, bu yüzden $X\hat{\boldsymbol{\beta}}$, $\mathbf{Y}$'nin $C(X)$ üzerindeki ortogonal izdüşümüdür (@prop:lsq-projection).
 :::
 
-Gözlenen $\mathbf{y}$ verisinde $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ kestirimi, A1'deki anlamda $X\mathbf{b} = \mathbf{y}$ sisteminin en küçük kareler çözümüdür (@thm:least-squares-unique). Burada yeni olan bakış açısıdır. Veriler görülmeden önce $\hat{\boldsymbol{\beta}}$ rastgele bir vektördür, $\boldsymbol{\beta}$'nın bir [[estimator|kestiricisidir]] ve onun dağılımını sorabiliriz. Tanım olasılık kullanmaz: en küçük kareler kestiricisi her veri için tanımlıdır. Model, kestiriciye özelliklerini veren @sec:ols-moments içinde devreye girer.
+Gözlenen $\mathbf{y}$ verisinde $\hat{\boldsymbol{\beta}} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}\mathbf{y}$ kestirimi, A1'deki anlamda $X\mathbf{b} = \mathbf{y}$ sisteminin en küçük kareler çözümüdür (@thm:least-squares-unique). Burada yeni olan bakış açısıdır. Veriler görülmeden önce $\hat{\boldsymbol{\beta}}$ rastgele bir vektördür, $\boldsymbol{\beta}$'nın bir [[estimator|kestiricisidir]] ve onun dağılımını sorabiliriz. Tanım olasılık kullanmaz: en küçük kareler kestiricisi her veri için tanımlıdır. Model @sec:ols-moments içinde devreye girer ve kestiriciye özelliklerini orada verir.
 
 Basit model için @eq:ols-estimator, @eq:ols-line sonucunu geri verir. Bölüm 12, normal hatalarda en küçük kareler kestiricisinin aynı zamanda $\boldsymbol{\beta}$'nın en çok olabilirlik kestiricisi olduğunu gösterir (@def:mle-mle).
 
@@ -78,7 +78,7 @@ Dolayısıyla $\hat{\boldsymbol{\beta}} = \frac16 (84 - 78, \, -36 + 39) = (1, 0
 @fig:ols-geometry bu örneği $\mathbb{R}^3$ içinde çiziyor. $X$'in sütunları bir düzlem gerer. Uyum vektörü, $\mathbf{y}$'den düzleme inen dikmenin ayağıdır ve artık dikmenin kendisidir.
 
 ::: figure fig:ols-geometry {fig=p2-ols-geometry width=0.8}
-@ex:ols-three-points için $\mathbb{R}^3$ içinde en küçük kareler. Düzlem, $\mathbf{1}$ ve $\mathbf{x}$ tarafından gerilen $X$'in sütun uzayıdır. $\hat{\mathbf{y}} = H\mathbf{y}$ uyum vektörü düzlemin içindedir ve $\mathbf{e}$ artığı ona diktir.
+@ex:ols-three-points için $\mathbb{R}^3$ içinde en küçük kareler. Düzlem, $X$'in $\mathbf{1}$ ve $\mathbf{x}$ tarafından gerilen sütun uzayıdır. $\hat{\mathbf{y}} = H\mathbf{y}$ uyum vektörü düzlemin içindedir ve $\mathbf{e}$ artığı ona diktir.
 :::
 
 ::: pitfall pit:ols-inverse (Tersi hesaplamayın)

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:sdist-die-sample {level=1}
-Ana hileli olmayan bir zarı $n = 4$ kez atıyor. Dört sonucun ortalaması $\overline{X}$, örneklem varyansı $S^2$ olsun.
+Ana hilesiz bir zarı $n = 4$ kez atıyor. Dört sonucun ortalaması $\overline{X}$, örneklem varyansı $S^2$ olsun.
 
 1. $\mathbb{E}[\overline{X}]$, $\operatorname{Var}(\overline{X})$ ve $\mathbb{E}[S^2]$ değerlerini verin.
 2. $S^2$'nin alabileceği en büyük değer nedir ve bu değer hangi sonuçlar için elde edilir?
@@ -100,7 +100,7 @@ Fisher'ın $t$ dağılımı ispatı, örneklem uzayının geometrisini kullandı
 
 1. $\theta$, $\mathbf{D}$ ile $\mathbf{1}$ arasındaki açı olsun. Studentlaştırılmış ortalamanın $\sqrt{n - 1}\cot\theta$ olduğunu gösterin.
 2. $\mathbf{D}$'nin dağılımı yalnızca $\lVert \mathbf{D} \rVert$'ye bağlı olduğundan, $\frac{\mathbf{D}}{\lVert \mathbf{D} \rVert}$ vektörünün dağılımı $\mathbb{R}^n$'nin birim küresi üzerinde düzgündür. $\mathbf{1}$ ile yapılan açının $[\theta, \theta + d\theta]$ aralığında kaldığı küre parçasının alanının $\sin^{n-2}\theta \, d\theta$ ile orantılı olduğunu kabul edin. $\theta$'nın $(0, \pi)$ üzerindeki yoğunluğunu bulun.
-3. Değişkeni $t = \sqrt{n - 1}\cot\theta$ olarak değiştirin ve $t(n - 1)$ yoğunluğunu bir sabit farkıyla elde edin.
+3. Değişkeni $t = \sqrt{n - 1}\cot\theta$ olarak değiştirin ve $t(n - 1)$ yoğunluğunu sabit çarpan dışında elde edin.
 :::
 
 ::: exercise exr:sdist-tables-compute {level=2 compute=true}

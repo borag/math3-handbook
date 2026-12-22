@@ -12,7 +12,7 @@ Student'in uyku çalışmasında on hasta ikinci ilaçla birinci ilaca göre ort
 Bir $Z$ test istatistiğinin sıfır hipotezi altındaki dağılımı $\mathcal N(0, 1)$ ve bir alternatif altındaki dağılımı $\mathcal N(2.5, 1)$. Test, $Z > 1.645$ olduğunda sıfır hipotezini reddeder. Koyu alan 0.05, doğru bir sıfır hipotezini reddetme şansıdır; açık alan 0.196, alternatifi gözden kaçırma şansıdır.
 :::
 
-Bir test, veriler sıfır hipotezi altında olası olmayan bir bölgeye düştüğünde sıfır hipotezini reddeder. Test iki şekilde yanılabilir ve @fig:hyt-opening ikisini de alan olarak gösterir. Bu bölüm bir alanı küçük tutar ve diğerini olabildiğince küçültür.
+Bir test, veriler sıfır hipotezi altında olasılığı düşük bir bölgeye düştüğünde sıfır hipotezini reddeder. Test iki şekilde yanılabilir ve @fig:hyt-opening ikisini de alan olarak gösterir. Bu bölüm bir alanı küçük tutar ve diğerini olabildiğince küçültür.
 
 S22 testlerle bir okul yöntemi olarak tanışmıştı. Bu bölüm, yöntemin kullandığı olguları ispatlar. Sıfır hipotezi doğru olduğunda p-değeri neden düzgündür? $t$ testi, normal bir ortalama için neden doğru testtir? Ki-kare testinin serbestlik derecesi nereden gelir?
 

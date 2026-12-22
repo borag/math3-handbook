@@ -44,10 +44,10 @@ Böylece payda olasılıkta $I(\theta_0) > 0$'a yakınsar. [[slutsky-theorem|Slu
 Üstel dağılımın hız parametresi için $\ln f = \ln\lambda - \lambda x$ ve $\frac{\partial^2}{\partial\lambda^2} \ln f = -\frac{1}{\lambda^2}$ olur, yani $I(\lambda) = \frac{1}{\lambda^2}$. Üçüncü türev $\frac{2}{\lambda^3}$'tür ve her $\lambda_0 > 0$ civarında sınırlıdır. Bu yüzden en çok olabilirlik kestiricisi $\hat\lambda_n = \frac{1}{\bar X_n}$ için $\sqrt n(\hat\lambda_n - \lambda) \to \mathcal N(0, \lambda^2)$ olur. $n = 50$ ve $\lambda = 1$ için $\hat\lambda$'nın standart sapması yaklaşık $\frac{1}{\sqrt{50}} \approx 0.141$'dir.
 :::
 
-Burada tam dağılım bilinir ve bu, yaklaşımı kontrol etmemizi sağlar. $G = \sum_i X_i$ toplamının dağılımı $\operatorname{Gamma}(n, \lambda)$'dır ve $\hat\lambda = \frac nG$. $n = 50$ ve $\lambda = 1$ için $\hat\lambda$'nın tam beklenen değeri $\frac{n}{n-1} \approx 1.020$, tam standart sapması $0.147$'dir. @fig:mle-asymptotic içindeki resim, $Z = \sqrt{50}(\hat\lambda - 1)$ değişkeninin tam dağılımını normal limitle karşılaştırır.
+Burada kesin dağılım bilinir ve bu, yaklaşımı kontrol etmemizi sağlar. $G = \sum_i X_i$ toplamının dağılımı $\operatorname{Gamma}(n, \lambda)$'dır ve $\hat\lambda = \frac nG$. $n = 50$ ve $\lambda = 1$ için $\hat\lambda$'nın tam beklenen değeri $\frac{n}{n-1} \approx 1.020$, tam standart sapması $0.147$'dir. @fig:mle-asymptotic içindeki resim, $Z = \sqrt{50}(\hat\lambda - 1)$ değişkeninin kesin dağılımını normal limitle karşılaştırır.
 
 ::: figure fig:mle-asymptotic {fig=p2-mle-asymptotic width=1}
-$\lambda = 1$ ve $n = 50$ iken üstel dağılımın hız parametresinin en çok olabilirlik kestiricisi için $Z = \sqrt{50}\,(\hat\lambda - 1)$ değişkeninin tam dağılımı. Genişliği 0.5 olan kutularla, gama dağılımından hesaplanmıştır. Eğri, $\mathcal N(0, 1)$ normal limitidir. Tam dağılım sağa yatıktır.
+$\lambda = 1$ ve $n = 50$ iken üstel dağılımın hız parametresinin en çok olabilirlik kestiricisi için $Z = \sqrt{50}\,(\hat\lambda - 1)$ değişkeninin kesin dağılımı. Genişliği 0.5 olan kutularla, gama dağılımından hesaplanmıştır. Eğri, $\mathcal N(0, 1)$ normal limitidir. Tam dağılım sağa yatıktır.
 :::
 
 ::: pitfall pit:mle-asymptotic-tails (Normal limit en kötü kuyruklarda uyar)

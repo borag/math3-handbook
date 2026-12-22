@@ -21,7 +21,7 @@ Bir $z = (z_1, \dots, z_N)$ vektörü ve bir $\pi$ permütasyonu için $z \circ 
 ## Ranklar
 
 ::: definition def:perm-rank (Ranklar)
-$z_i$ değerinin $z_1, \dots, z_N$ arasındaki rankı $r_i = \#\{j : z_j \le z_i\}$ sayısıdır. $z_i$ değerleri birbirinden farklı olduğunda $r = (r_1, \dots, r_N)$ vektörü $\{1, \dots, N\}$ kümesinin bir permütasyonudur ve $z_i$, $r_i$'inci en küçük değerdir. Veriye yalnızca onların rankları aracılığıyla bağlı olan bir [[test-statistic|test istatistiğine]] **rank istatistiği** (rank statistic) denir.
+$z_i$ değerinin $z_1, \dots, z_N$ arasındaki rankı $r_i = \#\{j : z_j \le z_i\}$ sayısıdır. $z_i$ değerleri birbirinden farklı olduğunda $r = (r_1, \dots, r_N)$ vektörü $\{1, \dots, N\}$ kümesinin bir permütasyonudur ve $z_i$, $r_i$'inci en küçük değerdir. Veriye yalnızca rankları aracılığıyla bağlı olan bir [[test-statistic|test istatistiğine]] **rank istatistiği** (rank statistic) denir.
 :::
 
 4.1, 0.5, 2.7 değerlerinin rankları 3, 1, 2'dir. Değerler eşit olduğunda her birine kapladıkları rankların ortalamasını, yani ortalama rankını veririz: 3, 1, 4, 1, 5 değerlerinin rankları 3, 1.5, 4, 1.5, 5'tir. Her değere logaritma ya da birim değişikliği gibi artan bir dönüşüm uyguladığımızda bir rank istatistiği değişmez.
@@ -54,7 +54,7 @@ Permütasyon dağılımı, veriden bir sayımla hesaplayabileceğimiz bir dağı
 Bir hanım, bir fincana önce sütün mü çayın mı konduğunu ayırt edebildiğini iddia ediyor. Fisher'ın testi ona rastgele bir sırayla, her türden 4 tane olmak üzere 8 fincan verir ve hanım önce süt konan 4 fincanı seçmelidir [@fisher1935, Bölüm II]; @ex:hyt-tea örneğindeki gibi. Ayırt edemiyorsa seçimi 4 fincanlık $\binom{8}{4} = 70$ kümeden biridir ve rastgele sıra her kümenin doğru küme olma olasılığını eşit yapar. Doğru bildiği fincan sayısı hipergeometrik dağılıma sahiptir: $P(4) = \frac{1}{70} = 0.014$ ve $P(3) = \frac{16}{70}$. 0.05 düzeyinde yalnızca tam puan kanıt sayılır.
 :::
 
-Rastgele atama S22'nin ilk bölümünde, bir deneyin neden bir nedeni gösterebildiğinin gerekçesi olarak karşımıza çıkmıştı. Burada onun ikinci kullanımı görülüyor: rastgele atama, evren için hiçbir model olmadan teste dağılımını verir. Bölümün geri kalanı simetriyi üç biçimde kullanır. Kısım 2 ve 3 işaretleri değiştirir, Kısım 4 ve 6 rankları permüte eder, Kısım 5 ise değerlerin kendilerini permüte eder.
+Rastgele atama S22'nin ilk bölümünde, bir deneyin niçin bir nedeni gösterebildiğinin gerekçesi olarak karşımıza çıkmıştı. Burada onun ikinci kullanımı görülüyor: rastgele atama, evren için hiçbir model olmadan teste dağılımını verir. Bölümün geri kalanı simetriyi üç biçimde kullanır. Kısım 2 ve 3 işaretleri değiştirir, Kısım 4 ve 6 rankları permüte eder, Kısım 5 ise değerlerin kendilerini permüte eder.
 
 ::: check chk:perm-symmetry
 1. 2.5, 7.1, 0.3, 7.1, 4.0 değerlerinin ranklarını bulun.

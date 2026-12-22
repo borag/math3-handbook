@@ -13,7 +13,7 @@ Son iki kısmın formülleri model doğru olduğunda geçerlidir. Veri, modelin 
 Anscombe, her biri on bir noktadan oluşan dört veri kümesi oluşturdu [@anscombe1973]. Dördünde de $x$'in ortalaması 9, $y$'nin ortalaması $7.50$, korelasyon $0.816$, en küçük kareler doğrusu $y = 3.00 + 0.500x$ ve iki ondalığa kadar $R^2 = 0.67$'dir. @fig:ols-anscombe, dört kümenin başka hiçbir ortak yanı olmadığını gösteriyor.
 
 ::: figure fig:ols-anscombe {fig=p2-ols-anscombe width=1}
-Anscombe'un dört veri kümesi ve ortak en küçük kareler doğrusu $y = 3.00 + 0.500x$. (a) Bir doğru çevresinde bir bulut. (b) Düzgün bir eğri. (c) Doğrudan uzakta tek bir noktası olan bir doğru; nokta daire içine alınmıştır. (d) $x$'in tek bir değerinde on nokta ve çok sağda bir nokta; nokta daire içine alınmıştır.
+Anscombe'un dört veri kümesi ve ortak en küçük kareler doğrusu $y = 3.00 + 0.500x$. (a) Bir doğru çevresinde bir bulut. (b) Pürüzsüz bir eğri. (c) Doğrudan uzakta tek bir noktası olan bir doğru; nokta daire içine alınmıştır. (d) $x$'in tek bir değerinde on nokta ve çok sağda bir nokta; nokta daire içine alınmıştır.
 :::
 
 Küme 1 modele uyar. Küme 2, @ex:ols-anscombe-two ile gösterildiği gibi, bir kare terime ihtiyaç duyar. Küme 3'te on nokta tam olarak daha küçük eğimli bir doğru üzerindedir ve bir nokta uyumu yukarı çeker. Küme 4'te eğimi tek bir nokta belirler: o olmadan on $x$ değeri eşittir ve hiçbir eğim kestirilemez. Herhangi bir aralıktan önce veriyi ve artıkları uyum değerlerine karşı çizin.
@@ -42,7 +42,7 @@ Toplam, @prop:ols-hat-properties gereğince $\operatorname{tr} H = p$'dir. $H$ s
 Büyük bir şapka değeri bir uyarıdır, bir kusur değildir. @fig:ols-hat-value, Anscombe'un ilk kümesine iki farklı yükseklikte $h = 0.68$ olan bir nokta ekler. Doğrunun üzerinde nokta uyumu doğrular ve eğimi daha kesin yapar. Doğrunun dışında nokta uyumu kendine doğru çevirir.
 
 ::: figure fig:ols-hat-value {fig=p2-ols-hat-value width=0.8}
-Anscombe'un ilk veri kümesi ve $x = 24$ noktasında, şapka değeri $0.68$ olan on ikinci bir nokta. Kesikli doğru noktasız uyum, düz doğru noktalı uyumdur. (a) Nokta kesikli doğru üzerindedir ve iki uyum örtüşür. (b) Nokta onun altındadır ve uyum $y = 6.26 + 0.109x$ doğrusuna döner.
+Anscombe'un ilk veri kümesi ve $x = 24$ noktasında, şapka değeri $0.68$ olan on ikinci bir nokta. Kesikli çizgi bu nokta olmadan yapılan uyum, düz çizgi bu noktayla yapılan uyumdur. (a) Nokta kesikli doğru üzerindedir ve iki uyum örtüşür. (b) Nokta onun altındadır ve uyum $y = 6.26 + 0.109x$ doğrusuna döner.
 :::
 
 ## Standartlaştırılmış artıklar
@@ -104,7 +104,7 @@ $\mathbf{Y} - \bar Y\mathbf{1} = (\hat{\mathbf{Y}} - \bar Y\mathbf{1}) + \mathbf
 Yay için $\operatorname{TSS} = 10$ ve $\operatorname{RSS} = 1.9$'dur, dolayısıyla $R^2 = 0.81 = 0.9^2$'dir: uyum, uzama miktarlarının değişiminin $\%81$'ini açıklar.
 
 ::: pitfall pit:ols-r-squared (Yüksek bir R kare model hakkında hiçbir şey ispatlamaz)
-Anscombe'un dört kümesinin hepsinde $R^2 = 0.67$'dir ve yalnızca biri modele uyar. Bir doğruyla uydurulan bir eğrinin $R^2 = 0.99$ değeri ve belirgin bir kemer çizen artıkları olabilir. Ayrıca bir sütun eklenince $R^2$ asla düşmez (@exr:ols-add-column), bu yüzden daha büyük bir model bu ölçüye göre her zaman daha iyi görünür. @sec:ols-model-choice modelleri karşılaştırmak için daha iyi yollar verir.
+Anscombe'un dört kümesinin hepsinde $R^2 = 0.67$'dir ve yalnızca biri modele uyar. Bir doğru uydurulan bir eğride $R^2 = 0.99$ olabilir ve artıklar yine de belirgin bir kemer çizebilir. Ayrıca bir sütun eklenince $R^2$ asla düşmez (@exr:ols-add-column), bu yüzden daha büyük bir model bu ölçüye göre her zaman daha iyi görünür. @sec:ols-model-choice modelleri karşılaştırmak için daha iyi yollar verir.
 :::
 
 ::: check chk:ols-diagnostics

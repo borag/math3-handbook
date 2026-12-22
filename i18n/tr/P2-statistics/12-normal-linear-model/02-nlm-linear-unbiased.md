@@ -62,7 +62,7 @@ $X$, herhangi bir ranka sahip $n \times p$ boyutlu bir matris olsun.
 İki gözlem grubu $i = 1, 2$ için $Y_{ij} = \mu + \alpha_i + \varepsilon_{ij}$ biçiminde yazılır. $X$'in satırları grup 1 için $(1, 1, 0)$, grup 2 için $(1, 0, 1)$'dir; yani $p = 3$ ve $r = 2$'dir. $\mu + \alpha_1$ ve $\mu + \alpha_2$ grup ortalamaları kestirilebilir; farkları $\alpha_1 - \alpha_2$ de öyledir ve $\mathbf{a} = (0, 1, -1) = (1, 1, 0) - (1, 0, 1)$'dir. $\mu$ fonksiyonu ise kestirilebilir değildir: $s(1, 1, 0) + t(1, 0, 1) = (1, 0, 0)$ eşitliği $s = t = 0$ olmasını gerektirir, o zaman da $s + t = 1$ olur ve bu bir çelişkidir. Veri, $\mu$ hakkında, $\alpha_1$ ve $\alpha_2$ hakkında da söylemediği hiçbir şey söylemez.
 :::
 
-::: pitfall pit:nlm-not-estimable (Tahmin edilemeyen katsayılar için yazılım çıktısı)
+::: pitfall pit:nlm-not-estimable (Kestirilebilir olmayan katsayılar için yazılım çıktısı)
 Rankı $r < p$ olan bir tasarımla karşılaşan bir program, onu kendi yöntemiyle tam ranklı hâle getirir. Bir program son gösterge sütununu atar, bir başkası $\sum_i \alpha_i = 0$ kısıtını ekler. Bildirilen “$\alpha_1$ kestirimi” de programdan programa değişir. Yalnızca grup ortalamalarının farkları gibi kestirilebilir fonksiyonların kestirimi her seçimde aynıdır. Bir katsayıyı, programın hangi kısıtı kullandığını öğrendikten sonra yorumlayın.
 :::
 

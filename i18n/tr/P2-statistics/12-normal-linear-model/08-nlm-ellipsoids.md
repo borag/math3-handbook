@@ -92,7 +92,7 @@ Bandın içinde kalan bütün doğruların kümesi, $(\beta_0, \beta_1)$ elipsin
 Yay verisi, en küçük kareler doğrusu, ortalama yanıt için noktasal $\%95$ aralıkları (iç bant) ve $\%95$ Working-Hotelling bandı (dış bant). İki bant da $\bar x = 3$ noktasında en dardır. İnce doğrular güven elipsinin sınırındaki noktalardan çizilmiştir ve her biri dış bandın içinde kalır.
 :::
 
-$x = 3$ noktasında $q = 0.2$ olur ve yarı genişlikler noktasal aralık için $3.182 \cdot 0.796 \cdot \sqrt{0.2} = 1.133$, bant için $4.371 \cdot 0.796 \cdot \sqrt{0.2} = 1.556$ olur. $x = 0$ ve $x = 6$ noktalarında $q = 1.1$ olur ve yarı genişlikler $2.656$ ve $3.648$ olur. Bant her $x$ için $\frac{4.371}{3.182} = 1.37$ kat daha geniştir.
+$x = 3$ noktasında $q = 0.2$ olur ve yarı genişlikler noktasal aralık için $3.182 \cdot 0.796 \cdot \sqrt{0.2} = 1.133$, bant için $4.371 \cdot 0.796 \cdot \sqrt{0.2} = 1.556$ olur. $x = 0$ ve $x = 6$ noktalarında $q = 1.1$ olur ve yarı genişlikler $2.656$ ve $3.648$ olur. Bandın genişliği her $x$ için noktasal aralığın $\frac{4.371}{3.182} = 1.37$ katıdır.
 
 ## Hesaplama
 

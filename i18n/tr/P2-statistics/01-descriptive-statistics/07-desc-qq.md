@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kitaptaki yöntemlerin çoğu verinin normal bir dağılımdan geldiğini varsayar. S22 bunu normal yüzdelik grafiğiyle kontrol etti. Bu kısım o grafiğin neden işe yaradığını açıklıyor ve aynı fikri veriyi herhangi bir dağılımla, iki örneklemi de birbiriyle karşılaştırmak için kullanıyor.
+Bu kitaptaki birçok yöntem verinin normal bir dağılımdan geldiğini varsayar. S22 bunu normal yüzdelik grafiğiyle kontrol etti. Bu kısım o grafiğin neden işe yaradığını açıklıyor ve aynı fikri veriyi herhangi bir dağılımla, iki örneklemi de birbiriyle karşılaştırmak için kullanıyor.
 
 ## Fikir
 

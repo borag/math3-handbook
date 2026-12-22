@@ -116,7 +116,7 @@ $X_1$ bir tasarım matrisi ve $X_2 = [X_1 \ \mathbf{z}]$ bir sütun fazla olan b
 :::
 
 ::: exercise exr:ols-legendre {level=4 source=legendre1805}
-Adrien-Marie Legendre en küçük kareler yöntemini 1805'te, kuyruklu yıldızların yörüngeleri üzerine bir kitabın ekinde yayımladı [@legendre1805]. Aritmetik ortalamanın ve ağırlık merkezinin özel haller olduğunu belirtti. 1809'da Carl Friedrich Gauss yönteme olasılıksal bir gerekçe verdi ve onu 1795'ten beri kullandığını söyledi [@gauss1809; @stigler1981].
+Adrien-Marie Legendre en küçük kareler yöntemini 1805'te, kuyruklu yıldızların yörüngeleri üzerine bir kitabın ekinde yayımladı [@legendre1805]. Aritmetik ortalamanın ve ağırlık merkezinin özel hâller olduğunu belirtti. 1809'da Carl Friedrich Gauss yönteme olasılıksal bir gerekçe verdi ve onu 1795'ten beri kullandığını söyledi [@gauss1809; @stigler1981].
 
 1. $y_i = \mu + \varepsilon_i$ modelinde $\mu$'nün en küçük kareler kestiriminin $\bar y$ olduğunu gösterin.
 2. $\mathbb{R}^3$ içindeki $\mathbf{p}_1, \dots, \mathbf{p}_n$ noktaları için $\sum_i \lVert\mathbf{p}_i - \mathbf{c}\rVert^2$ ifadesini en küçük yapan $\mathbf{c}$ noktasının bu noktaların ağırlık merkezi olduğunu gösterin.

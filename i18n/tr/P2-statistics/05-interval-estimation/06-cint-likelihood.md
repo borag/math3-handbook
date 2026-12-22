@@ -14,7 +14,7 @@ $$ \bigl\{ \theta \in \Theta : 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta)\bigr
 $\alpha = 0.05$ için $\chi^2_{1, 0.05} = 3.841 = 1.96^2$ olur, bu yüzden küme $\ell_n(\theta) \ge \ell_n(\hat\theta_n) - 1.92$ koşulunu sağlayan $\theta$ değerlerini tutar.
 :::
 
-$\ell_n$ içbükey ise, üstel ailede olduğu gibi (Bölüm 3), küme bir aralıktır. Genel durumda aralıkların birleşimi olabilir ve ad bir alışkanlıktır.
+$\ell_n$ içbükey ise, üstel ailede olduğu gibi (Bölüm 3), küme bir aralıktır. Genel durumda aralıkların birleşimi olabilir ve “aralık” adı yalnızca alışkanlıktan kullanılır.
 
 ::: proposition prop:cint-likelihood-asymptotic (Olabilirlik aralığı asimptotik düzeye sahiptir)
 @thm:mle-asymptotic-normal koşulları altında, $\theta_0$ gerçek değer olmak üzere,
@@ -47,7 +47,7 @@ $g$ kesin monoton olmak üzere $\psi = g(\theta)$ olsun. $\psi$'nin $g(\theta)$ 
 On dakikada 2 araba için $\hat\lambda = 0.2$ olur ve Wald aralığı $0.2 \pm 0.277$ biçimindedir, yani negatif hızlar içerir. Aralığı 0'da kesmek sorunu gizler ama kapsamayı düzeltmez. Aynı veri için olabilirlik aralığı $[0.033, 0.618]$'dir. $\lambda \to 0$ iken $\ell(\lambda) \to -\infty$ olduğundan, bu aralık yapısı gereği $(0, \infty)$ içindedir.
 :::
 
-Birkaç parametre olduğunda $\ell_n$ yerine ilgilenilen parametrenin profil log-olabilirliğini kullanın. Bölüm 4'teki Sara'nın on ağırlığı için $\sigma$'nın profil aralığı $[0.85, 2.08]$'dir. Aynı veri için @prop:cint-variance-interval ile verilen kesin aralık $[0.904, 2.399]$'dur. Profil aralığı çok kısadır ve sola kaymıştır: profil, $\mu$ yerine $\bar x$ kestirimini gerçek ortalamaymış gibi koyar ve böylece bir serbestlik derecesini yok sayar. On değerde fark görülür, yüz değerde küçüktür.
+Birkaç parametre olduğunda $\ell_n$ yerine ilgilenilen parametrenin profil log-olabilirliğini kullanın. Bölüm 4'teki Sara'nın on ağırlığı için $\sigma$'nın profil aralığı $[0.85, 2.08]$'dir. Aynı veri için @prop:cint-variance-interval ile verilen kesin aralık $[0.904, 2.399]$'dur. Profil aralığı gereğinden kısadır ve sola kaymıştır: profil, $\mu$ yerine $\bar x$ kestirimini gerçek ortalamaymış gibi koyar ve böylece bir serbestlik derecesini yok sayar. On değerde fark görülür, yüz değerde küçüktür.
 
 ::: check chk:cint-likelihood
 1. 20 denemede 7 başarı için, $p$'nin $\%95$'lik olabilirlik aralığını tanımlayan eşitsizliği yazın.

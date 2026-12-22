@@ -25,7 +25,7 @@ $n = 24$ gözlem ve $p = 4$ katsayılı bir regresyon, standart hatası $0.6$ ol
 ::: exercise exr:nlm-cochran-df {level=1}
 Tek yönlü bir düzende 4, 4, 6, 6 ve 10 gözlemli beş grup vardır.
 
-1. @ex:nlm-one-way-cochran içindeki üç parçanın $n$ değerini ve ranklarını verin.
+1. $n$ değerini ve @ex:nlm-one-way-cochran içindeki üç parçanın ranklarını verin.
 2. Grup ortalamalarının eşitliği için kurulan $F$ testinin serbestlik derecelerini verin.
 3. İlkinden sonraki iki parçanın ranklarının toplamının $n - 1$ olduğunu gösterin ve nedenini söyleyin.
 :::

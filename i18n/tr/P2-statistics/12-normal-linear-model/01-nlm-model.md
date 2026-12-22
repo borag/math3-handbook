@@ -50,7 +50,7 @@ Yanlılık $-\frac{p}{n}\sigma^2$'dir. Uyum, veriyi izlemek için $\mathbb{R}^n$
 
 ## Yeterlilik
 
-Yoğunluğun üstündeki ifadeyi @eq:nlm-split ile $\mathbf{b} = \boldsymbol{\beta}$ için açın:
+Yoğunluğun üssündeki ifadeyi @eq:nlm-split ile $\mathbf{b} = \boldsymbol{\beta}$ için açın:
 $$ f(\mathbf{y}; \boldsymbol{\beta}, \sigma^2) = (2\pi\sigma^2)^{-n/2} \exp\Big( -\frac{\operatorname{RSS} + (\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}X^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})}{2\sigma^2} \Big) . $$
 Veri yalnızca $\hat{\boldsymbol{\beta}}$ ve $\operatorname{RSS}$ üzerinden girer. Çarpanlara ayırma teoremi (@thm:pest-factorization) gereğince $(\hat{\boldsymbol{\beta}}, \operatorname{RSS})$ ikilisi $(\boldsymbol{\beta}, \sigma^2)$ için yeterlidir. Yoğunluk aynı zamanda $X^{\mathsf T}\mathbf{y}$ ve $\lVert \mathbf{y} \rVert^2$ istatistiklerinde tam ranklı bir üstel ailedir (@def:pest-exponential-family), bu yüzden ikili tamdır. @sec:nlm-gauss-markov bunu, en küçük kareleri yalnızca doğrusal olanlarla değil, bütün yansız kestiricilerle karşılaştırmak için kullanır.
 
@@ -63,5 +63,5 @@ $\frac{n - p}{n}$ yanlılık çarpanı, yalnızca $p$ değeri $n$'e göre küç�
 ::: check chk:nlm-model
 1. Bir normal doğrusal modelde $n = 12$, $p = 4$ ve $\operatorname{RSS} = 24$ olsun. $\hat{\sigma}^2$ ve $s^2$ değerlerini bulun.
 2. $\boldsymbol{\beta}$'nın en çok olabilirlik kestirimi neden $\sigma^2$'ye bağlı değildir?
-3. @eq:nlm-split içinde $2(\mathbf{y} - X\hat{\boldsymbol{\beta}})^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \mathbf{b})$ çarpım terimi neden sıfırdır?
+3. @eq:nlm-split içinde $2(\mathbf{y} - X\hat{\boldsymbol{\beta}})^{\mathsf T}X(\hat{\boldsymbol{\beta}} - \mathbf{b})$ çapraz terimi neden sıfırdır?
 :::

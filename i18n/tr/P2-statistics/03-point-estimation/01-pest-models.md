@@ -13,7 +13,7 @@ $$ P_N(K = k) = \frac{\binom{M}{k} \binom{N - M}{n - k}}{\binom{N}{n}} , \qquad 
 Bu, @prop:dl-hypergeometric-mean-variance gereğince böyledir. Dağılım bilinmeyen $N$'ye bağlıdır. Veri $N$ hakkında bir şey söyler, çünkü $N$'nin farklı değerleri $k = 8$ değerini az ya da çok olası yapar. $\hat N = \frac{nM}{k}$ kestirimi, $E_N K = k$ denklemini çözer. @fig:pest-capture içindeki resim sorunun iki yüzünü gösterir: bir $N$ değeri için $K$'nin dağılımını ve her $N$ için gözlenen $k = 8$ değerinin olasılığını.
 
 ::: figure fig:pest-capture {fig=p2-pest-capture width=1}
-$M = 50$ etiketli balık ve $n = 40$ balıklık ikinci yakalamayla yakalama modeli. (a) $N = 250$ olduğunda yakalamadaki etiketli balık sayısı $K$'nin hipergeometrik dağılımı, ortalaması 8. (b) Gözlenen sayının $P_N(K = 8)$ olasılığı, $N$'nin fonksiyonu olarak. En büyük değerini eşit olan $N = 249$ ve $N = 250$ değerlerinde alır ve büyük $N$ için yavaşça azalır.
+$M = 50$ etiketli balık ve $n = 40$ balıklık ikinci yakalamayla yakalama modeli. (a) $N = 250$ olduğunda yakalamadaki etiketli balık sayısı $K$'nin hipergeometrik dağılımı, ortalaması 8. (b) Gözlenen sayının $P_N(K = 8)$ olasılığı, $N$'nin fonksiyonu olarak. En büyük değerini, birbirine eşit çıktığı $N = 249$ ve $N = 250$ noktalarında alır ve büyük $N$ için yavaşça azalır.
 :::
 
 ## Modeller ve parametreler
@@ -37,7 +37,7 @@ Bu modeller bölümde birçok kez geri gelir.
 6. Yakalama modeli. Veri, yukarıdaki hipergeometrik dağılıma sahip $K$ sayısıdır. $M$ ve $n$ bilinir, parametre $N \ge \max(M, n)$'dir.
 :::
 
-İlk dört modelde veri bir [[iid-sample|b.a.d. örneklem]]dir (@def:desc-iid-sample): ortak bir dağılıma sahip bağımsız rastgele değişkenler $X_1, \dots, X_n$. Bölümün çoğu bu tür örneklemlerle çalışır. Bir gözlemin ortak dağılımının bir yoğunluğu ya da kütle fonksiyonu $f(x; \theta)$ olduğunda, $X = (X_1, \dots, X_n)$ örnekleminin ortak yoğunluğu ya da kütle fonksiyonu şudur:
+İlk dört modelde veri bir [[iid-sample|b.a.d. örneklem]]dir (@def:desc-iid-sample): hepsi aynı dağılıma sahip bağımsız rastgele değişkenler $X_1, \dots, X_n$. Bölümün çoğu bu tür örneklemlerle çalışır. Gözlemlerin bu aynı dağılımının bir yoğunluğu ya da kütle fonksiyonu $f(x; \theta)$ olduğunda, $X = (X_1, \dots, X_n)$ örnekleminin ortak yoğunluğu ya da kütle fonksiyonu şudur:
 $$ f(x_1, \dots, x_n; \theta) = \prod_{i=1}^n f(x_i; \theta) , $$
 Bunun nedeni gözlemlerin bağımsız olmasıdır. Seri numarası ve yakalama modellerinde gözlemler bağımsız değildir, çünkü her balık ya da makine yalnızca bir kez görülebilir.
 
@@ -56,7 +56,7 @@ $\{P_\theta : \theta \in \Theta\}$ modeli, $\theta \mapsto P_\theta$ dönüşüm
 ::: example ex:pest-mixture-labels
 Tom iki türden balıkların uzunluklarını ölçüyor. Balıkların $\lambda$ oranındaki kısmı birinci türdendir ve uzunlukları $\mathcal{N}(\mu, 1)$ dağılımına uyar. Geri kalanların uzunlukları $\mathcal{N}(\nu, 1)$ dağılımına uyar. Bir uzunluğun yoğunluğu şudur:
 $$ f(x; \lambda, \mu, \nu) = \lambda \varphi(x - \mu) + (1 - \lambda) \varphi(x - \nu) , $$
-Burada $\varphi$, standart normal yoğunluktur. $(\lambda, \mu, \nu)$ parametresi ile $(1 - \lambda, \nu, \mu)$ parametresi aynı yoğunluğu verir: yalnızca iki türün adlarını değiştirmiş oluruz. Bu yüzden $\Theta = (0, 1) \times \mathbb{R}^2$ olan model tanımlanabilir değildir. Bunu daha küçük bir parametre uzayıyla, örneğin $\mu < \nu$ koşuluyla onarabiliriz. Bu koşulla model tanımlanabilirdir ama ispat için ortalama ve varyanstan fazlası gerekir. @sec:pest-moments kısmında bu modelin erken bir uydurmasıyla karşılaşacağız.
+Burada $\varphi$, standart normal yoğunluktur. $(\lambda, \mu, \nu)$ parametresi ile $(1 - \lambda, \nu, \mu)$ parametresi aynı yoğunluğu verir: yalnızca iki türün adlarının yerini değiştirmiş oluruz. Bu yüzden $\Theta = (0, 1) \times \mathbb{R}^2$ olan model tanımlanabilir değildir. Bunu daha küçük bir parametre uzayıyla, örneğin $\mu < \nu$ koşuluyla onarabiliriz. Bu koşulla model tanımlanabilirdir ama ispat için ortalama ve varyanstan fazlası gerekir. @sec:pest-moments kısmında bu modelin erken bir uydurmasıyla karşılaşacağız.
 :::
 
 $P_\theta = P_{\theta'}$ ise her istatistik $\theta$ altında ve $\theta'$ altında aynı dağılıma sahiptir. Bu yüzden hiçbir kestirici bu ikisini ayıramaz (@sec:pest-consistency).

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:mle-likelihood
 1. $L_4(\lambda) = \prod_i e^{-\lambda} \frac{\lambda^{x_i}}{x_i!} \propto \lambda^6 e^{-4\lambda}$, çünkü sayımların toplamı 6'dır.
 2. $L_2(3) = 0$, çünkü $\theta = 3$ iken 5 değeri imkânsızdır. $L_2(6) = \frac{1}{6^2} = \frac{1}{36}$.
-3. $\frac{L(0.2)}{L(0.5)} = 0.4^7 \cdot 1.6^{13} \approx 0.74$, bu yüzden $p = 0.5$ değerinin olabilirliği yaklaşık 1.36 kat daha büyüktür.
+3. $\frac{L(0.2)}{L(0.5)} = 0.4^7 \cdot 1.6^{13} \approx 0.74$, bu yüzden $p = 0.5$ değerinin olabilirliği daha büyüktür: $p = 0.2$ değerininkinin yaklaşık 1.36 katıdır.
 :::
 
 ::: answer chk:mle-estimators

@@ -30,18 +30,18 @@ Uyku verisinin ortancasının, 92 378 ayrı yeniden örneklemin hepsinden elde e
 @fig:boot-median ile gösterilen bootstrap dağılımının ortalaması 1.3288, standart sapması 0.2286'dır. Yani ortancanın ideal bootstrap standart hatası $\operatorname{se}_{\mathrm{boot}} = 0.229$ ve yanlılık kestirimi $1.329 - 1.3 = 0.029$'dur. $B = 200$ yeniden örneklemle, sabit bir tohumla yapılan bir çalıştırma $\widehat{\operatorname{se}}_{\mathrm{boot}} = 0.220$ verir. $B = 2000$ ile 0.239 verir. İkisi de tam değere yakındır ve aralarındaki fark Monte Carlo hatasıdır.
 :::
 
-0.229'luk bir standart hatanın yanında 0.029'luk bir yanlılık kestirimi, yanlılığın burada önemli olmadığını söyler. Yanlılığı düzeltilmiş kestirim $\hat\theta - (\bar\theta^* - \hat\theta) = 2\hat\theta - \bar\theta^*$ olup $1.271$ olurdu. Bunun kendi kestirimi olan $\bar\theta^*$ Monte Carlo hatası taşır ve düzeltme varyansı artırır. @thm:pest-bias-variance gereğince bir düzeltme, hata kareler ortalamasını yalnızca yanlılık standart hataya göre büyükse düşürür.
+0.229'luk bir standart hatanın yanında 0.029'luk bir yanlılık kestirimi, yanlılığın burada önemli olmadığını söyler. Yanlılığı düzeltilmiş kestirim $\hat\theta - (\bar\theta^* - \hat\theta) = 2\hat\theta - \bar\theta^*$, burada $1.271$ olurdu. Bunun kendi kestirimi olan $\bar\theta^*$ Monte Carlo hatası taşır ve düzeltme varyansı artırır. @thm:pest-bias-variance gereğince bir düzeltme, hata kareler ortalamasını yalnızca yanlılık standart hataya göre büyükse düşürür.
 
 ## 15 çiftin korelasyonu
 
-Çiftlerden oluşan bir istatistiğin bootstrap'i çiftleri yeniden örnekler, böylece her $x_i$ kendi $y_i$'si ile kalır. $x$ ve $y$ değerlerini ayrı ayrı yeniden örneklemek, korelasyonun ölçtüğü bağımlılığı yok eder.
+Çiftlerden hesaplanan bir istatistiğin bootstrap'i çiftleri yeniden örnekler, böylece her $x_i$ kendi $y_i$'si ile kalır. $x$ ve $y$ değerlerini ayrı ayrı yeniden örneklemek, korelasyonun ölçtüğü bağımlılığı yok eder.
 
 ::: example ex:boot-correlation (Bir korelasyonun standart hatası)
 Korelasyonu 0.6 olan, $\mathbb{R}^2$ üzerinde bir normal dağılımdan on beş çift simüle edilir (tohum 15). Örneklem korelasyonu $r = 0.569$'dur. Çiftlerden çekilen $B = 2000$ yeniden örneklemle $\widehat{\operatorname{se}}_{\mathrm{boot}} = 0.202$ bulunur. Normal çiftler için Bölüm 2'nin delta yöntemi (@prop:sdist-delta-method) $\frac{1 - \rho^2}{\sqrt n}$ yaklaşımını verir ve onun yerine koyma değeri $\frac{1 - 0.569^2}{\sqrt{15}} = 0.175$'tir. Bootstrap, çiftlerin normal olduğunu varsaymaz. @fig:boot-correlation çiftleri ve kopyaları gösterir.
 :::
 
 ::: figure fig:boot-correlation {fig=p2-boot-correlation width=0.82}
-(a) Örneklem korelasyonu $r = 0.569$ olan on beş simüle çift. (b) 2000 bootstrap çift örneklemi için $r^*$ histogramı. Dağılım sola çarpıktır: $r^*$ 1'i geçemez ve birkaç yeniden örneklem 0'ın altında değerler verir.
+(a) Örneklem korelasyonu $r = 0.569$ olan on beş simüle çift. (b) Çiftlerden çekilen 2000 bootstrap örneklemi için $r^*$ histogramı. Dağılım sola çarpıktır: $r^*$ 1'i geçemez ve birkaç yeniden örneklem 0'ın altında değerler verir.
 :::
 
 @fig:boot-correlation içindeki histogram normalden çok uzaktır. Tek bir standart sapma bu şekli anlatmaz. Kısım 4, aralıkları oluşturmak için bootstrap dağılımının tamamını kullanır.

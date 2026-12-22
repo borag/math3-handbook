@@ -49,7 +49,7 @@ $$ \hat V = \begin{pmatrix} 0.0826 & -0.0302 \\ -0.0302 & 0.0114 \end{pmatrix} .
 Sandviç standart hataları $0.287$ ve $0.107$'dir. Klasik olanlar ise $0.835$ ve $0.252$'dir. Burada çok daha küçüktürler, çünkü iki büyük artık ortaya yakın olan $x = 3$ ve $x = 4$ noktalarındadır ve orada eğimi az değiştirirler. İki uç noktanın şapka değeri $0.6$'dır ve artıkları ortalama $1 - h_{ii} = 0.4$ çarpanıyla küçültülür.
 :::
 
-@fig:nlm-sandwich hikâyenin iki yarısını da gösteriyor. Eşit olmayan varyanslar klasik aralığı her örneklem büyüklüğünde yanlış yapar ve daha fazla veri yardımcı olmaz. Sandviç aralığı büyük örneklemlerde doğrudur ama küçük örneklemlerde, örneğin gösterdiği gibi, fazla kısadır.
+@fig:nlm-sandwich hikâyenin iki yarısını da gösteriyor. Eşit olmayan varyanslar klasik aralığı her örneklem büyüklüğünde yanlış yapar ve daha fazla veri yardımcı olmaz. Sandviç aralığı büyük örneklemlerde doğrudur ama küçük örneklemlerde, yukarıdaki örnekte görüldüğü gibi, fazla kısadır.
 
 ::: figure fig:nlm-sandwich {fig=p2-nlm-sandwich width=1}
 Eşit olmayan varyanslar altında eğim için nominal $\%95$'lik $t$ aralığının kapsaması, örneklem büyüklüğüne göre; her $n$ için 4000 simülasyondan (tohum 3). Tasarım $(0, 1)$ üzerinde $x_i = \frac{i - 0.5}{n}$, ortalama $1 + 2x$ ve sağ uçta en büyük olan hata standart sapması $0.1 + 2x^2$ ile kurulmuştur. Klasik aralık her $n$ için $\%89$ civarında kalır. Sandviç aralığı $n = 10$ için daha kötüdür ve $n$ büyüdükçe $\%95$'e yaklaşır.

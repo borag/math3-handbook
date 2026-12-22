@@ -21,7 +21,7 @@ Olasılıkta $\frac{J_n(\hat\theta_n)}{n} \to I(\theta)$ ise, $n I(\hat\theta_n)
 Bilgiden elde edilen bir standart hata ile kurulan $\hat\theta_n \pm z_{\alpha/2} \operatorname{se}$ aralığı, genel bir modelin Wald aralığıdır. Binom modelinde $I(p) = \frac{1}{p(1-p)}$ olur ve bu, @sec:cint-proportion içindeki aralıktır. Teorem düzeyi yalnızca limitte vaat eder ve o kısım, limitin ne kadar yavaş olabileceğini gösterdi.
 
 ::: example ex:cint-horse-kicks (At tekmeleri)
-Bortkiewicz'in 200 birlik yılının ortalaması $\bar x = 0.61$ ölümdür (@ex:desc-horse-kicks). Poisson modelinde $\hat\lambda = \bar x$ ve $I(\lambda) = \frac1\lambda$ olur, dolayısıyla standart hata $\sqrt{\frac{0.61}{200}} = 0.0552$'dir. $\%95$'lik Wald aralığı $0.61 \pm 0.108 = [0.502, 0.718]$ ölüm/birlik yılıdır.
+Bortkiewicz'in 200 kolordu-yılın ortalaması $\bar x = 0.61$ ölümdür (@ex:desc-horse-kicks). Poisson modelinde $\hat\lambda = \bar x$ ve $I(\lambda) = \frac1\lambda$ olur, dolayısıyla standart hata $\sqrt{\frac{0.61}{200}} = 0.0552$'dir. $\%95$'lik Wald aralığı, kolordu-yıl başına $0.61 \pm 0.108 = [0.502, 0.718]$ ölümdür.
 :::
 
 ## Parametrenin fonksiyonları
@@ -30,8 +30,8 @@ $g'(\theta) \ne 0$ olan türevlenebilir bir $g$ için $g(\theta)$'yı kestirmek 
 $$ g(\hat\theta_n) \pm z_{\alpha/2} \lvert g'(\hat\theta_n) \rvert \operatorname{se} $$
 @thm:cint-wald-asymptotic içindeki argüman gereğince bu aralığın asimptotik düzeyi $1 - \alpha$'dır.
 
-::: example ex:cint-no-death (Ölümsüz bir yıl)
-At tekmeleri için, ölümün olmadığı bir birlik yılının olasılığı $g(\lambda) = e^{-\lambda}$'dır. Kestirimi $e^{-0.61} = 0.543$ ve standart hatası $e^{-0.61} \cdot 0.0552 = 0.0300$'dür. $\%95$'lik aralık $[0.485, 0.602]$'dir. Gözlenen oran, 200 içinde 109, yani 0.545'tir ve modelin değerine yakındır.
+::: example ex:cint-no-death (Ölüm olmayan bir yıl)
+At tekmeleri için, ölümün olmadığı bir kolordu-yılın olasılığı $g(\lambda) = e^{-\lambda}$'dır. Kestirimi $e^{-0.61} = 0.543$ ve standart hatası $e^{-0.61} \cdot 0.0552 = 0.0300$'dür. $\%95$'lik aralık $[0.485, 0.602]$'dir. Gözlenen oran, 200 içinde 109, yani 0.545'tir ve modelin değerine yakındır.
 :::
 
 ## Varyans dengeleyici dönüşümler
@@ -44,7 +44,7 @@ $$ \Bigl\{ \theta : \lvert g(\hat\theta_n) - g(\theta) \rvert \le \frac{z_{\alph
 :::
 
 ::: proof
-Delta yöntemine göre limit dağılım $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$'dir. O zaman $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ değişkeni yaklaşık bir pivottur ve olayın olasılığı, @thm:cint-wald-asymptotic içindeki gibi $1 - \alpha$'ya yakınsar. $g$ kesin artan olduğundan, küme uçları $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$ olan ve $g$'nin görüntü kümesine kırpılmış aralıktır.
+Delta yöntemine göre limit dağılım $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$'dir. O zaman $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ değişkeni yaklaşık bir pivottur ve olayın olasılığı, @thm:cint-wald-asymptotic içindeki gibi $1 - \alpha$'ya yakınsar. $g$ kesin artan olduğundan, küme, uçları $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$ olan ve $g$'nin görüntü kümesine kırpılmış aralıktır.
 :::
 
 Bu özelliğe sahip bir $g$ dönüşümüne **varyans dengeleyici dönüşüm** (variance-stabilizing transformation) denir. İki durum klasiktir.

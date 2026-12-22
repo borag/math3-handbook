@@ -23,7 +23,7 @@ Bütün $p_i^0 > 0$ olsun. $H_0$ altında, olasılıkta $G - X^2 \to 0$ olur ve 
 ::: proof
 $O_i = E_i + \Delta_i$ yazın. O zaman $\sum_i \Delta_i = 0$'dır ve $\frac{\Delta_i}{\sqrt n}$ merkezî limit teoremine (@thm:clt) göre dağılımda yakınsar, dolayısıyla olasılıkta $\frac{\Delta_i}{E_i} \to 0$ olur. $|u| \le \frac12$ için Taylor teoremi, $|\rho(u)| \le |u|^3$ olmak üzere $(1 + u) \ln(1 + u) = u + \frac{u^2}{2} + \rho(u)$ verir. $u_i = \frac{\Delta_i}{E_i}$ alınırsa, bütün $|u_i| \le \frac12$ olan olayda şu olur:
 $$ G = 2 \sum_i E_i (1 + u_i) \ln(1 + u_i) = 2 \sum_i \Delta_i + \sum_i \frac{\Delta_i^2}{E_i} + 2 \sum_i E_i \rho(u_i) = X^2 + 2 \sum_i E_i \rho(u_i) . $$
-Son terimin mutlak değeri en çok $2 \sum_i \frac{|\Delta_i|^3}{E_i^2}$'dir. Bu, $\frac{n^{3/2}}{n^2}$ mertebesindedir ve olasılıkta 0'a gider. Bu olayın olasılığı 1'e gider, dolayısıyla olasılıkta $G - X^2 \to 0$ olur.
+Son terimin mutlak değeri en çok $2 \sum_i \frac{|\Delta_i|^3}{E_i^2}$'dir. Bu, $\frac{n^{3/2}}{n^2}$ mertebesindedir ve olasılıkta 0'a yakınsar. Bu olayın olasılığı 1'e yakınsar, dolayısıyla olasılıkta $G - X^2 \to 0$ olur.
 
 Model, elemanları pozitif ve toplamı 1 olan $p$ vektörlerinin açık simpleksidir. Boyutu $k - 1$'dir ve $H_0$ serbest olan bütün $k - 1$ koordinatı sabitler. @thm:hyt-wilks teoreminin 2. maddesi dağılımda $G \to \chi^2(k-1)$ verir. Slutsky teoremi de $X^2 = G - (G - X^2)$ için aynı limiti verir.
 :::
@@ -45,7 +45,7 @@ $H_0$ için olabilirlik oranı istatistiği, önermedeki $E_i$ ile $G = 2 \sum_i
 Kestirilen her parametre bir serbestlik derecesini azaltır: uyum, $E_i$ değerlerini $O_i$ değerlerine doğru çeker ve $X^2$ küçülür. Fisher, serbestlik derecelerini 1922'de, çapraz tabloların ki-kare testi üzerine bir makalede istatistiğe getirdi [@fisher1922b; @miller2026d].
 
 ::: example ex:hyt-horse-fit (At tekmeleri)
-Bortkiewicz'in 200 birlik-yılı (@ex:desc-horse-kicks) için 0, 1, 2, 3 ve 4 ölümün sayımları 109, 65, 22, 3 ve 1'dir. Hiçbir beklenen sayım çok küçük kalmasın diye 3 ve 4'ü sayımı 4 olan “3 ya da daha fazla” hücresinde birleştirin. Veriden kestirilen Poisson ortalaması $\hat\lambda = 0.61$'dir (@ex:cint-horse-kicks). $200\,e^{-0.61} \frac{0.61^j}{j!}$ beklenen sayımları ve son hücre için kalan şöyledir:
+Bortkiewicz'in 200 kolordu-yılı (@ex:desc-horse-kicks) için 0, 1, 2, 3 ve 4 ölümün sayımları 109, 65, 22, 3 ve 1'dir. Hiçbir beklenen sayım çok küçük kalmasın diye 3 ve 4'ü sayımı 4 olan “3 ya da daha fazla” hücresinde birleştirin. Veriden kestirilen Poisson ortalaması $\hat\lambda = 0.61$'dir (@ex:cint-horse-kicks). $200\,e^{-0.61} \frac{0.61^j}{j!}$ beklenen sayımları ve son hücre için kalan şöyledir:
 
 | ölüm | 0 | 1 | 2 | 3 ya da daha fazla |
 |---|---|---|---|---|

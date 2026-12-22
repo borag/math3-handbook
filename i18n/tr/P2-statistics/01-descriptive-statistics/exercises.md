@@ -38,7 +38,7 @@ $X_1, \ldots, X_n$, $F$'den alınmış b.a.d. bir örneklem olsun ve $x \le y$ o
 
 1. $\operatorname{Cov}(F_n(x), F_n(y)) = \frac{F(x) (1 - F(y))}{n}$ olduğunu gösterin.
 2. $F(x) = 0.2$ ve $F(y) = 0.8$ iken $F_n(x)$ ile $F_n(y)$'nin korelasyonunu bulun.
-3. $F_n$'nin birbirine yakın iki noktadaki hatalarının neden güçlü biçimde ilişkili olduğunu sözle açıklayın.
+3. $F_n$'nin birbirine yakın iki noktadaki hataları arasında neden güçlü bir korelasyon olduğunu sözle açıklayın.
 :::
 
 ::: exercise exr:desc-variance-of-s2 {level=2}
@@ -88,7 +88,7 @@ Glivenko, @thm:desc-glivenko-cantelli teoremini 1933'te sürekli bir $F$ için i
 
 1. $u_j = \frac{j}{k}$ ızgarasını ve $G_n$'nin monotonluğunu kullanarak $\sup_u \lvert G_n(u) - u \rvert \le \max_j \lvert G_n(u_j) - u_j \rvert + \frac1k$ olduğunu gösterin.
 2. Hemen hemen kesin olarak $\sup_u \lvert G_n(u) - u \rvert \to 0$ olduğunu çıkarın.
-3. $F$ sürekli olsun ve $U_i = F(X_i)$ olsun. $U_i$'lerin b.a.d. düzgün olduğunu ve olasılığı 0 olan bir olayın dışındaki her $x$ için $F_n(x) = G_n(F(x))$ olduğunu gösterin; burada $G_n$ artık $U_i$'lere aittir. Hemen hemen kesin olarak $D_n \to 0$ olduğu sonucuna varın.
+3. $F$ sürekli olsun ve $U_i = F(X_i)$ olsun. $U_i$'lerin b.a.d. düzgün olduğunu ve olasılığı 0 olan bir olayın dışında, her $x$ için $F_n(x) = G_n(F(x))$ olduğunu gösterin; burada $G_n$ artık $U_i$'lere aittir. Hemen hemen kesin olarak $D_n \to 0$ olduğu sonucuna varın.
 :::
 
 ::: exercise exr:desc-cantelli-any {level=4 source=cantelli1933}

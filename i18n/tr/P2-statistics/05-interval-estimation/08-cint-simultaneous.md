@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bir çalışma nadiren tek bir aralık bildirir. Ana üç pil markasını ikişer ikişer karşılaştırabilir, bir anket yirmi bölgenin her biri için bir oran verebilir, bir modelin de birkaç parametresi olabilir. @ex:cint-hundred, birçok $\%95$'lik aralık arasında bazılarının ıskaladığını gösterdi. Bu kısım birlikte doğru olan aralıklar verir.
 
-$\theta_1, \ldots, \theta_k$ parametreler olsun ve $C_1, \ldots, C_k$ aynı veriden hesaplanan kümeler olsun. Her kümenin kendi parametresini kapsama olasılığına ailenin **eşzamanlı kapsama** (simultaneous coverage) olasılığı denir:
+$\theta_1, \ldots, \theta_k$ parametreler olsun ve $C_1, \ldots, C_k$ aynı veriden hesaplanan kümeler olsun. Bütün kümelerin aynı anda kendi parametrelerini kapsama olasılığına ailenin **eşzamanlı kapsama** (simultaneous coverage) olasılığı denir:
 $$ P_\theta(\theta_1 \in C_1, \ldots, \theta_k \in C_k) , $$
 Bu olasılık her $\theta$ için en az $1 - \alpha$ ise ailenin eşzamanlı düzeyi $1 - \alpha$'dır. Her kümenin düzeyi 0.95 ise ve kümeler bağımsızsa eşzamanlı kapsama $0.95^k$ olur: $k = 3$ için 0.86, $k = 20$ için 0.36.
 
@@ -36,7 +36,7 @@ Normal bir örneklemde $\mu$ ve $\sigma$ için aralıklar aynı veriyi kullanır
 ::: example ex:cint-region (Uyku verisi için bir bölge)
 $c = \sqrt{0.95} = 0.9747$ ve $a = 1 - c = 0.0253$ olsun. Şu koşulları sağlayan $(\mu, \sigma)$ çiftlerinin $R$ kümesini ele alın:
 $$ \frac{(n-1) S_n^2}{\chi^2_{n-1, a/2}} \le \sigma^2 \le \frac{(n-1) S_n^2}{\chi^2_{n-1, 1-a/2}} \quad \text{ve} \quad \lvert \bar X_n - \mu \rvert \le z_{a/2} \frac{\sigma}{\sqrt n} . $$
-İlk koşul, olasılığı $c$ olan $S_n^2$ ile ilgili bir olaydır. İkinci koşul, olasılığı $c$ olan $\bar X_n$ ile ilgili bir olaydır, çünkü orada $\sigma$ gerçek değerdir. İkisi bağımsızdır, bu yüzden kesin olarak $P(R \ni (\mu, \sigma)) = c^2 = 0.95$'tir.
+İlk koşul, $S_n^2$ ile ilgili ve olasılığı $c$ olan bir olaydır. İkinci koşul, $\bar X_n$ ile ilgili ve olasılığı $c$ olan bir olaydır, çünkü orada $\sigma$ gerçek değerdir. İkisi bağımsızdır, bu yüzden kesin olarak $P(R \ni (\mu, \sigma)) = c^2 = 0.95$'tir.
 
 Uyku farkları için $z_{a/2} = 2.236$ olur ve ilk koşul $0.805 \le \sigma \le 2.472$ verir. Her $\sigma$ için ikinci koşul $\mu \in 1.58 \pm 0.707\sigma$ verir. Böylece $R$ bir yamuktur: $\sigma = 0.805$ iken $\mu$, 1.01 ile 2.15 arasında; $\sigma = 2.472$ iken $-0.17$ ile 3.33 arasında değişir (@fig:cint-region).
 
@@ -54,7 +54,7 @@ Bir çalışma yirmi aralık hesaplayıp yalnızca sıfırdan en uzak olanı bil
 :::
 
 ::: check chk:cint-simultaneous
-1. Bir rapor 12 bağımsız parametre için $\%95$'lik aralıklar veriyor. Hepsinin parametreyi kapsama olasılığı kaçtır?
+1. Bir rapor 12 bağımsız parametre için $\%95$'lik aralıklar veriyor. Hepsinin kendi parametresini kapsama olasılığı kaçtır?
 2. Bonferroni kuralıyla 0.95 eşzamanlı düzey için 12 aralığın her birinin düzeyi kaç olmalıdır ve her biri hangi normal noktayı kullanır?
 3. $n = 400$ için $\%90$'lık DKW bandının $2\varepsilon$ genişliğini verin.
 :::

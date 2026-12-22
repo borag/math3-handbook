@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\alpha$ düzeyindeki bütün testler arasında hangisinin gücü en büyüktür? Bu kısım soruyu iki hipotez de basit olduğunda yanıtlar: $H_0 : \theta = \theta_0$ hipotezine karşı $H_1 : \theta = \theta_1$. $X$ verisinin iki dağılım altındaki yoğunluğunu ya da kütle fonksiyonunu $f_0$ ve $f_1$ ile, beklenen değerleri de $E_0$ ve $E_1$ ile gösterin.
+$\alpha$ düzeyindeki bütün testler arasında hangisinin gücü en büyüktür? Bu kısım soruyu iki hipotez de basit olduğunda yanıtlar: $H_1 : \theta = \theta_1$ karşısında $H_0 : \theta = \theta_0$ hipotezi. $X$ verisinin iki dağılım altındaki yoğunluğunu ya da kütle fonksiyonunu $f_0$ ve $f_1$ ile, beklenen değerleri de $E_0$ ve $E_1$ ile gösterin.
 
 Kesikli veriler için @def:hyt-test tanımındaki testler her büyüklüğe ulaşamaz; @sec:hyt-p-values kısmındaki binom örneği bunu göstermişti. Bir yazı tura atışı bu boşluğu doldurur.
 
@@ -38,7 +38,7 @@ Madde 1. $f_0$ altında $\{L = \infty\}$ olayının olasılığı 0'dır, bu yü
 
 Neyman ve Pearson sonucu 1933 tarihli makalelerinde, basit bir hipotezin testi için en iyi bölgeyi bulma yolu olarak ispatladı [@neyman1933]. Makale ona bir ad vermedi. Neyman ona 1938'de lemma demeye başladı ve **Neyman-Pearson lemması** (Neyman-Pearson lemma) adı 1945'e gelindiğinde basılı yayınlarda yer alıyordu [@miller2026n].
 
-$\phi^*$ testi bir olabilirlik oranı testidir: alternatifin veriyi sıfır hipotezinden $k$'den büyük bir çarpan kadar daha iyi açıkladığı yerde reddeder. $\alpha$ büyüklüğünde olan ve $\alpha$ düzeyindeki testler arasında gücü en büyük olan teste, $\alpha$ düzeyinde en iyi test denir. Lemma, olabilirlik oranı testinin böyle bir test olduğunu söyler. @prop:hyt-no-two-sided-ump önermesinin ispatı daha fazlasını gösterir: her en iyi test, $\{L = k\}$ kümesinin dışında, olasılığı 0 olan bir küme farkıyla, $\phi^*$ ile aynıdır.
+$\phi^*$ testi bir olabilirlik oranı testidir: alternatifin veriyi sıfır hipotezinden $k$'den büyük bir çarpanla daha iyi açıkladığı yerde reddeder. $\alpha$ büyüklüğünde olan ve $\alpha$ düzeyindeki testler arasında gücü en büyük olan teste, $\alpha$ düzeyinde en iyi test denir. Lemma, olabilirlik oranı testinin böyle bir test olduğunu söyler. @prop:hyt-no-two-sided-ump önermesinin ispatı daha fazlasını gösterir: her en iyi test, $\{L = k\}$ kümesinin dışında, olasılığı 0 olan bir küme farkıyla, $\phi^*$ ile aynıdır.
 
 ## Üç örnek
 
@@ -51,11 +51,11 @@ Bu, $\bar x$'in artan bir fonksiyonudur. Böylece bir $c$ için, ancak ve ancak 
 ::: example ex:hyt-np-scale (Düzlemde iki normal dağılım)
 $X = (X_1, X_2)$'nin koordinatları bağımsız ve $\mathcal N(0, \sigma^2)$ dağılımlı olsun; $\sigma = 1$ hipotezini $\sigma = 2$ karşısında test edin. $r^2 = x_1^2 + x_2^2$ ile şu bulunur:
 $$ L(x) = \frac{\frac{1}{8\pi} e^{-r^2/8}}{\frac{1}{2\pi} e^{-r^2/2}} = \frac14 e^{3 r^2 / 8} , $$
-Bu oran $r^2$ ile artar. $L$'nin düzey kümeleri orijin merkezli çemberlerdir ve en iyi test bir dairenin dışında reddeder. $H_0$ altında $r^2$'nin dağılımı $\chi^2(2)$'dir ve $P(r^2 > c) = e^{-c/2}$ olur. 0.05 büyüklüğü $c = \chi^2_{2, 0.05} = 5.991$ verir, bu da yarıçapı 2.448 olan bir dairedir. $H_1$ altında $\frac{r^2}{4}$'ün dağılımı $\chi^2(2)$'dir, bu yüzden güç $e^{-5.991/8} = 0.473$ olur. @fig:hyt-np-region bölgeyi çiziyor.
+Bu oran $r^2$ ile artar. $L$'nin düzey kümeleri orijin merkezli çemberlerdir ve en iyi test bir diskin dışında reddeder. $H_0$ altında $r^2$'nin dağılımı $\chi^2(2)$'dir ve $P(r^2 > c) = e^{-c/2}$ olur. 0.05 büyüklüğü $c = \chi^2_{2, 0.05} = 5.991$ verir, bu da yarıçapı 2.448 olan bir disktir. $H_1$ altında $\frac{r^2}{4}$'ün dağılımı $\chi^2(2)$'dir, bu yüzden güç $e^{-5.991/8} = 0.473$ olur. @fig:hyt-np-region bölgeyi çiziyor.
 :::
 
 ::: figure fig:hyt-np-region {fig=p2-hyt-np-region width=0.6}
-$(x_1, x_2)$ düzleminde @ex:hyt-np-scale. Kesikli çizgili çemberler $L$ olabilirlik oranının düzey kümeleridir. 0.05 büyüklüğündeki en iyi test, yarıçapı 2.45 olan gölgeli dairenin içinde $\sigma = 1$'i kabul eder, dışında reddeder.
+$(x_1, x_2)$ düzleminde @ex:hyt-np-scale. Kesikli çizgili çemberler $L$ olabilirlik oranının düzey kümeleridir. 0.05 büyüklüğündeki en iyi test, yarıçapı 2.45 olan gölgeli diskin içinde $\sigma = 1$'i kabul eder, dışında reddeder.
 :::
 
 ::: example ex:hyt-np-binomial (Binom bir oran)

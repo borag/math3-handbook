@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:conj-priors
-1. Uygun olmayandır, çünkü $\int_{\mathbb{R}} 1 \, d\mu = \infty$. Sonsal dağılımı $\operatorname{N}(\bar x, \frac{\sigma^2}{n})$, $n \ge 1$ için uygundur.
+1. Uygun değildir, çünkü $\int_{\mathbb{R}} 1 \, d\mu = \infty$. Sonsal dağılımı $\operatorname{N}(\bar x, \frac{\sigma^2}{n})$, $n \ge 1$ için uygundur.
 2. $\pi_J(\lambda) \propto \frac1\lambda$.
 :::
 

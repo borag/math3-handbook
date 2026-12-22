@@ -75,7 +75,7 @@ $p = P_{1/2}(X \le 8) = \sum_{k=0}^{8} \binom{20}{k} 2^{-20} = 0.252$. İki yön
 ::: solution exr:hyt-exponential-np
 1. $s = \sum_i x_i$ olsun. $L = \frac{2^5 e^{-2s}}{e^{-s}} = 32 e^{-s}$ olur ve $s$'de azalandır. En iyi test $s < c$ olduğunda reddeder. $\lambda = 1$ altında $2S \sim \chi^2(10)$ olduğundan $P(2S < 3.940) = 0.05$ ve $c = 1.970$'tir.
 2. $\lambda = 2$ altında $4S \sim \chi^2(10)$ olduğundan güç $P(\chi^2(10) < 7.880) = 0.359$'dur.
-3. Test $\lambda = 2$ alternatifine bağlı değildir ve aile $-S$ için monoton olabilirlik oranına sahiptir. @thm:hyt-karlin-rubin uygulanır.
+3. Test $\lambda = 2$ alternatifine bağlı değildir ve aile $-S$'ye göre monoton olabilirlik oranına sahiptir. @thm:hyt-karlin-rubin uygulanır.
 :::
 
 ::: solution exr:hyt-z-power
@@ -89,7 +89,7 @@ Her $E_i = 10$, bu yüzden $X^2 = \frac{25 + 4 + 1 + 4 + 0 + 100}{10} = 13.4 > 1
 :::
 
 ::: solution exr:hyt-two-by-two
-1. $E_{11} = \frac{(a + b)(a + c)}{n}$ ile $a - E_{11} = \frac{a(a + b + c + d) - (a + b)(a + c)}{n} = \frac{ad - bc}{n}$ olur. @chk:hyt-chi-squared sonucuna göre dört farkın mutlak değeri de $\frac{|ad - bc|}{n}$'dir. Böylece $X^2 = \frac{(ad - bc)^2}{n^2} \sum_{ij} \frac{1}{E_{ij}}$ olur. $\sum_i \frac{1}{R_i} = \frac{n}{R_1 R_2}$ ve sütunlar için de aynısı geçerli olduğundan, dört terim $\frac{n}{R_i C_j}$ toplamı $\frac{n \cdot n \cdot n}{(a + b)(c + d)(a + c)(b + d)}$ eder.
+1. $E_{11} = \frac{(a + b)(a + c)}{n}$ ile $a - E_{11} = \frac{a(a + b + c + d) - (a + b)(a + c)}{n} = \frac{ad - bc}{n}$ olur. @chk:hyt-chi-squared sonucuna göre dört farkın mutlak değeri de $\frac{|ad - bc|}{n}$'dir. Böylece $X^2 = \frac{(ad - bc)^2}{n^2} \sum_{ij} \frac{1}{E_{ij}}$ olur. $\sum_i \frac{1}{R_i} = \frac{n}{R_1 R_2}$ ve sütunlar için de aynısı geçerli olduğundan, dört $\frac{n}{R_i C_j}$ teriminin toplamı $\frac{n \cdot n \cdot n}{(a + b)(c + d)(a + c)(b + d)}$ eder.
 2. $a = 30$, $b = 20$, $c = 15$, $d = 35$: $ad - bc = 750$ ve $X^2 = \frac{100 \cdot 750^2}{50 \cdot 50 \cdot 45 \cdot 55} = 9.09 > 6.635$. Test bağımsızlığı $\%1$ düzeyinde reddeder, $p = 0.0026$.
 :::
 

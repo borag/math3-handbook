@@ -35,13 +35,13 @@ Bölüm 5'teki aralıklar testlerden bu yolla çıkar. $t$ aralığı, iki yönl
 
 ## Çok sayıda test
 
-Her biri $\alpha$ düzeyinde $m$ hipotezi test eden bir çalışmada, herhangi bir yanlış ret olasılığı daha büyüktür. Doğru sıfır hipotezlerine ait 20 bağımsız testte, 0.05 düzeyinde en az bir ret olasılığı $1 - 0.95^{20} = 0.64$ olur.
+Her biri $\alpha$ düzeyinde $m$ hipotezi test eden bir çalışmada, en az bir yanlış ret olasılığı daha büyüktür. Doğru sıfır hipotezlerine ait 20 bağımsız testte, 0.05 düzeyinde en az bir ret olasılığı $1 - 0.95^{20} = 0.64$ olur.
 
 ::: definition def:hyt-fwer (Aile bazında hata oranı)
 $H_1, \ldots, H_m$ gibi $m$ sıfır hipotezinin testlerinde, **aile bazında hata oranı** (family-wise error rate), doğru olan en az bir sıfır hipotezinin reddedilme olasılığıdır. Doğru sıfır hipotezlerinin kümesi ne olursa olsun bu olasılık en çok $\alpha$ ise, bir yöntem aile bazında hata oranını $\alpha$ düzeyinde denetler.
 :::
 
-S22, Bonferroni düzeltmesiyle tanışmıştı: her hipotezi $\frac{\alpha}{m}$ düzeyinde test edin. Birleşim sınırıyla (@thm:union-bound), aile bazında hata oranı en çok $m_0 \cdot \frac\alpha m \le \alpha$ olur; burada $m_0$ doğru sıfır hipotezlerinin sayısıdır. Bu, @prop:cint-bonferroni önermesinin test biçimidir ve ona dayanan eşitsizlikleri Carlo Emilio Bonferroni 1936'da ispatladı [@bonferroni1936]. Düzeltme her testi çok daha katı yapar. Sture Holm 1979'da aynı güvenceyi veren ve daha çok reddeden bir yöntem buldu [@holm1979].
+S22, Bonferroni düzeltmesiyle tanışmıştı: her hipotezi $\frac{\alpha}{m}$ düzeyinde test edin. Birleşim sınırıyla (@thm:union-bound), aile bazında hata oranı en çok $m_0 \cdot \frac\alpha m \le \alpha$ olur; burada $m_0$ doğru sıfır hipotezlerinin sayısıdır. Bu, @prop:cint-bonferroni önermesinin test biçimidir; bunun dayandığı eşitsizlikleri Carlo Emilio Bonferroni 1936'da ispatladı [@bonferroni1936]. Düzeltme her testi çok daha katı yapar. Sture Holm 1979'da aynı güvenceyi veren ve daha çok reddeden bir yöntem buldu [@holm1979].
 
 ::: algorithm alg:hyt-holm (Holm yöntemi)
 Girdi: $p_1, \ldots, p_m$ p-değerleri ve bir $\alpha$ düzeyi. Çıktı: reddedilen hipotezlerin kümesi.

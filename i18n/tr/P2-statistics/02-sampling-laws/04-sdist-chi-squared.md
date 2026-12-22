@@ -94,7 +94,7 @@ Girdi: $a > 0$ ve $x \ge 0$. Çıktı: $P(a, x)$ ve $Q(a, x)$; her biri küçük
 7. | $Q = hw$ ve $P = 1 - Q$ döndürün.
 :::
 
-Tolerans $\varepsilon = 10^{-15}$'tir. Go ile seri aşağıdadır; kesir de aynı biçimde, 5 ile 7 arasındaki adımlar olarak kodlanır:
+Tolerans $\varepsilon = 10^{-15}$'tir. Go ile seri aşağıdadır; kesir de aynı biçimde, 5., 6. ve 7. adımlar olarak kodlanır:
 
 ```go file=examples/P2/dist/incgamma.go region=incgamma-series
 term := 1 / a // the term n = 0, divided by a for Gamma(a + 1) = a Gamma(a)

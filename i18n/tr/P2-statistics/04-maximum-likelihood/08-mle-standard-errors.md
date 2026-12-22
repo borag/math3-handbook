@@ -34,7 +34,7 @@ Tom 15 parçayı test ediyor ve hepsi testi geçiyor. Bozulma oranının en çok
 
 $\theta \in \mathbb R^k$ parametresi için asimptotik kovaryans matrisi $\frac1n I(\theta_0)^{-1}$'dir ve $\hat\theta_j$ koordinatının standart hatası, $(I_n(\hat\theta)^{-1})_{jj}$ ya da $(J_n(\hat\theta)^{-1})_{jj}$ köşegen elemanının karekökündür. Çoğu zaman yalnızca bir koordinat ilgimizi çeker ve diğerleri bozucu parametrelerdir. @ex:mle-gamma-shape örneğindeki gama modelinde, bir gözlemin $(a, b)$ cinsinden bilgisi şudur:
 $$ I(a, b) = \begin{pmatrix} \psi'(a) & -1/b \\ -1/b & a/b^2 \end{pmatrix} , \qquad (I^{-1})_{11} = \frac{a}{a\psi'(a) - 1} . $$
-$n = 500$ ve $\hat a = 2.623$ olan, simülasyonla üretilmiş örneklem için bu, `GammaFit`'in döndürdüğü değer olan $\operatorname{se}(\hat a) = 0.157$ verir. Hız bilinseydi standart hata $\frac{1}{\sqrt{n\psi'(\hat a)}} = 0.066$ olurdu. $b$'yi bilmemek $a$ için hatayı iki katından fazla artırır, çünkü iki parametre birbiriyle ödünleşir: daha büyük bir şekil parametresi ile daha büyük bir hız, $\frac ab$ ortalamasını sabit tutar.
+$n = 500$ ve $\hat a = 2.623$ olan, simülasyonla üretilmiş örneklem için bu, `GammaFit`'in döndürdüğü değer olan $\operatorname{se}(\hat a) = 0.157$ verir. Hız bilinseydi standart hata $\frac{1}{\sqrt{n\psi'(\hat a)}} = 0.066$ olurdu. $b$'yi bilmemek $a$ için hatayı iki katından fazlasına çıkarır, çünkü iki parametre birbiriyle ödünleşir: daha büyük bir şekil parametresi ile daha büyük bir hız, $\frac ab$ ortalamasını sabit tutar.
 
 ## Profil olabilirlik
 
@@ -57,7 +57,7 @@ Sara'nın on ağırlığı için $\psi = \sigma$ alın ve bozucu parametre $\mu$
 Sara'nın on ağırlığı için $\sigma$'nın profil log-olabilirliği; maksimumu 0 olacak biçimde kaydırılmıştır. Tepe değerinin en çok 1.92 altında kalan $\sigma$ değerleri, 0.85 ile 2.08 arasında, $\hat\sigma = 1.25$ etrafında simetrik olmayan bir aralık oluşturur.
 :::
 
-Tohumlar için aynı kural $\ell(p) = 7\ln p + 13 \ln(1 - p)$ üzerinde $0.168$ ile $0.568$ arasında bir aralık verir. Bu, standart hatadan gelen $0.14$ ile $0.56$ aralığına yakındır ama 0'dan uzağa kaymıştır. İki yöntem örneklem büyük olduğunda uyuşur. Örneklem küçükse ya da parametre bir sınıra yakınsa profil daha iyidir.
+Tohumlar için aynı kural $\ell(p) = 7\ln p + 13 \ln(1 - p)$ üzerinde $0.168$ ile $0.568$ arasında bir aralık verir. Bu, standart hatadan gelen, $0.14$ ile $0.56$ arasındaki aralığa yakındır ama 0'dan uzağa kaymıştır. İki yöntem örneklem büyük olduğunda uyuşur. Örneklem küçükse ya da parametre bir sınıra yakınsa profil daha iyidir.
 
 ::: check chk:mle-standard-errors
 1. Kenji'nin 2, 0, 3, 1 sayımlarında $\hat\lambda = 1.5$'tir. $\operatorname{se}_I$ ve $\operatorname{se}_J$ değerlerini bulun.

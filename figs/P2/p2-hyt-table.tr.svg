@@ -102,13 +102,13 @@
 <path clip-rule="nonzero" d="M 359 97 L 372.44 97 L 372.44 114 L 359 114 Z M 359 97 "/>
 </clipPath>
 </defs>
+<path fill="#b5b5da" d="M 17.7 105.35 L 69.16 105.35 L 69.16 56.25 L 17.7 56.25 Z M 17.7 105.35 "/>
+<path fill="#b5b5da" d="M 72.04 105.35 L 122.79 105.35 L 122.79 56.25 L 72.04 56.25 Z M 72.04 105.35 "/>
+<path fill="#b5b5da" d="M 125.66 105.35 L 166.43 105.35 L 166.43 56.25 L 125.66 56.25 Z M 125.66 105.35 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 22.34 -104.57 L 176.71 -104.57 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.993, 0, 0, -0.993, 169.473, 105.351)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 22.34 -104.57 L 22.34 -3.32 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 17.702, 6.337)"/>
-<path fill="#b5b5da" d="M 17.7 105.35 L 69.16 105.35 L 69.16 56.25 L 17.7 56.25 Z M 17.7 105.35 "/>
-<path fill="#b5b5da" d="M 72.04 105.35 L 122.79 105.35 L 122.79 56.25 L 72.04 56.25 Z M 72.04 105.35 "/>
-<path fill="#b5b5da" d="M 125.66 105.35 L 166.43 105.35 L 166.43 56.25 L 125.66 56.25 Z M 125.66 105.35 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -55.13 L 23.84 -55.13 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 20.84 -5.7 L 23.84 -5.7 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="none" stroke-width="0.399" stroke="#2c2c96" stroke-miterlimit="10" d="M 22.34 -104.57 L 74.16 -104.57 L 74.16 -55.13 L 22.34 -55.13 Z M 22.34 -104.57 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
@@ -177,6 +177,9 @@
 <use xlink:href="#glyph-2-13" x="118.157" y="131.673"/>
 <use xlink:href="#glyph-2-1" x="122.663" y="131.673"/>
 </g>
+<path fill="#b5b5da" d="M 214.34 105.35 L 265.8 105.35 L 265.8 45.33 L 214.34 45.33 Z M 214.34 105.35 "/>
+<path fill="#b5b5da" d="M 268.68 105.35 L 319.43 105.35 L 319.43 56.93 L 268.68 56.93 Z M 268.68 105.35 "/>
+<path fill="#b5b5da" d="M 322.3 105.35 L 363.07 105.35 L 363.07 69.18 L 322.3 69.18 Z M 322.3 105.35 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -104.57 L 374.72 -104.57 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="#1f2328" d="M 369.49 105.35 L 366.93 104.42 L 367.78 105.35 L 366.93 106.28 Z M 369.49 105.35 "/>
 <g clip-path="url(#clip-0)">
@@ -184,9 +187,6 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 220.34 -104.57 L 220.34 -3.32 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.993, -0.993, 0, 214.343, 6.337)"/>
-<path fill="#b5b5da" d="M 214.34 105.35 L 265.8 105.35 L 265.8 45.33 L 214.34 45.33 Z M 214.34 105.35 "/>
-<path fill="#b5b5da" d="M 268.68 105.35 L 319.43 105.35 L 319.43 56.93 L 268.68 56.93 Z M 268.68 105.35 "/>
-<path fill="#b5b5da" d="M 322.3 105.35 L 363.07 105.35 L 363.07 69.18 L 322.3 69.18 Z M 322.3 105.35 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -55.13 L 221.84 -55.13 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.84 -5.7 L 221.84 -5.7 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>
 <path fill="none" stroke-width="0.399" stroke="#2c2c96" stroke-miterlimit="10" d="M 220.34 -104.57 L 272.16 -104.57 L 272.16 -44.14 L 220.34 -44.14 Z M 220.34 -104.57 " transform="matrix(0.993, 0, 0, -0.993, -4.481, 1.499)"/>

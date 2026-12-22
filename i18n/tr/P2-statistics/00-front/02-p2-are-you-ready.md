@@ -12,13 +12,13 @@ Bu test, kitabın P1 Olasılık, A1 Doğrusal Cebir, A2 İleri Doğrusal Cebir, 
 
 ## Olasılık
 
-1. Hileli olmayan bir madenî para 10 kez atılıyor. Tam 7 tura gelme olasılığını ve en az 9 tura gelme olasılığını bulun.
+1. Hilesiz bir madenî para 10 kez atılıyor. Tam 7 tura gelme olasılığını ve en az 9 tura gelme olasılığını bulun.
 2. $X$ ve $Y$ rastgele değişkenlerinin varyansları 4 ve 9, kovaryansları $-1$'dir. $\operatorname{Var}(X + Y)$ ve $\operatorname{Var}(2X - Y)$ değerlerini bulun.
-3. Hileli olmayan bir zar atılıyor ve $N$ geliyor. Sonra $N$ tane hileli olmayan madenî para atılıyor ve $H$ tura sayısı olsun. Kule kuralını ve koşullu varyans formülünü kullanarak $E H$ ve $\operatorname{Var} H$ değerlerini bulun.
+3. Hilesiz bir zar atılıyor ve $N$ geliyor. Sonra $N$ tane hilesiz madenî para atılıyor ve $H$ tura sayısı olsun. Kule kuralını ve koşullu varyans formülünü kullanarak $E H$ ve $\operatorname{Var} H$ değerlerini bulun.
 4. $X$ rastgele değişkeni ortalaması 10 ve varyansı 4 olan normal dağılıma sahiptir. $\Phi(1.5) = 0.9332$ değerini kullanarak $P(X > 13)$ olasılığını bulun. Sonra $\Phi(1.96) = 0.975$ değerini kullanarak $P(X \le c) = 0.975$ olacak şekilde $c$ sayısını bulun.
 5. $X$ rastgele değişkeninin yoğunluğu $x > 0$ için $f(x) = 4x^2 e^{-2x}$'dir. Dağılımının adını söyleyin ve $E X$ ile $\operatorname{Var} X$ değerlerini bulun.
 6. Ortalaması $\lambda$ olan Poisson dağılımının moment üreten fonksiyonu $\exp(\lambda(e^t - 1))$'dir. Bunu kullanarak, ortalamaları $\lambda$ ve $\mu$ olan iki bağımsız Poisson değişkeninin toplamının ortalaması $\lambda + \mu$ olan Poisson dağılımına sahip olduğunu gösterin.
-7. Hileli olmayan bir zar 600 kez atılıyor. Süreklilik düzeltmesiyle birlikte merkezî limit teoremini kullanarak en az 115 kez altı gelme olasılığını yaklaşık olarak hesaplayın.
+7. Hilesiz bir zar 600 kez atılıyor. Süreklilik düzeltmesiyle birlikte merkezî limit teoremini kullanarak en az 115 kez altı gelme olasılığını yaklaşık olarak hesaplayın.
 8. $U$, $(0, 1)$ aralığında düzgün dağılıma sahiptir ve $X = -2 \ln U$ olsun. $x > 0$ için $P(X > x)$ olasılığını bulun ve $X$'in dağılımının adını söyleyin.
 
 ## Doğrusal cebir

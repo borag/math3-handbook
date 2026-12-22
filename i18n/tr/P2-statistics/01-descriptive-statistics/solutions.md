@@ -71,7 +71,7 @@ Uyku farklarının beş sayısı 0.0, 1.0, 1.3, 1.8, 4.6'dır. Çeyrekler açık
 
 Birinci sütun sıralanınca $-1.6, -1.2, -0.2, -0.1, 0.0, 0.7, 0.8, 2.0, 3.4, 3.7$ olur. Beş sayısı $-1.6$, $-0.2$, 0.35, 2.0, 3.7'dir. Çeyrekler açıklığı 2.2'dir, bu yüzden sınırlar $-3.5$ ve 5.3'tür ve dışarıda değer yoktur. Bıyıklar $-1.6$ ve 3.7'de biter.
 
-Sütunun kutusu, farkların kutusundan neredeyse üç kat geniştir. Hastalar birbirinden çok farklıdır ve fark almak yayılımın bu kısmını ortadan kaldırır.
+Sütunun kutusunun genişliği, farkların kutusunun genişliğinin neredeyse üç katıdır. Hastalar birbirinden çok farklıdır ve fark almak yayılımın bu kısmını ortadan kaldırır.
 :::
 
 ::: solution exr:desc-horse-ecdf

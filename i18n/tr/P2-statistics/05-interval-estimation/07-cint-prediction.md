@@ -56,12 +56,12 @@ Bir çalışmadan önce $n$'yi, aralığın yarı genişliği seçilen bir $E$ o
 :::
 
 ::: example ex:cint-poll (Bir anket ve bir pil testi)
-Bir anket, $\%95$ düzeyinde 3 yüzde puanlık bir hata payı istiyor. 2. madde $n \ge \bigl(\frac{1.96}{0.06}\bigr)^2 = 1067.1$ verir, yani 1068 kişi. Pek çok anketin yaklaşık bin kişiye sormasının nedeni budur. Hata payını yarıya, 1.5 puana indirmek dört kat fazla kişi, yani 4269 kişi gerektirir.
+Bir anket, $\%95$ düzeyinde 3 yüzde puanlık bir hata payı istiyor. 2. madde $n \ge \bigl(\frac{1.96}{0.06}\bigr)^2 = 1067.1$ verir, yani 1068 kişi. Pek çok anketin yaklaşık bin kişiye sormasının nedeni budur. Hata payını yarıya, 1.5 puana indirmek dört katı kadar kişi, yani 4269 kişi gerektirir.
 
 Ana, B markasının ortalama ömrünü yarım saatlik bir hata payıyla bilmek istiyor. İlk örneklemi $\sigma \approx 1.3$ saat olduğunu düşündürüyor, ama küçük bir örneklemden yapılan bir tahmin düşük kalabilir; bu yüzden $\sigma = 2$ ile plan yapıyor. 1. madde $n \ge \bigl(\frac{1.96 \cdot 2}{0.5}\bigr)^2 = 61.5$ verir, yani 62 pil. $\sigma$ bilinmediği için $t$ aralığını kullanacak. $n$ 64'e yakınken $t_{n-1, 0.025}$ noktası yaklaşık 2.00'dır ve $\bigl(\frac{2.00 \cdot 2}{0.5}\bigr)^2 = 64$ olduğundan 64 pil alır.
 :::
 
-$n \propto \frac{1}{E^2}$ kuralı, örneklem büyüklükleriyle ilgili temel olgudur: duyarlıkta her ek basamak yüz kat veriye mal olur. Bir anketin hata payı yalnızca örneklemenin rastgele hatasını kapsar. Yanıt vermeyi reddeden kişiler ya da evrenin bir bölümünü kaçıran bir ad listesi, hiçbir örneklem büyüklüğünün gideremeyeceği hatalara yol açar.
+$n \propto \frac{1}{E^2}$ kuralı, örneklem büyüklükleriyle ilgili temel olgudur: duyarlıkta her ek basamak, verinin yüz katına çıkmasını gerektirir. Bir anketin hata payı yalnızca örneklemenin rastgele hatasını kapsar. Yanıt vermeyi reddeden kişiler ya da evrenin bir bölümünü kaçıran bir ad listesi, hiçbir örneklem büyüklüğünün gideremeyeceği hatalara yol açar.
 
 ::: check chk:cint-prediction
 1. Büyüklüğü 25 olan normal bir örneklemde $\bar x = 50$ ve $s = 4$'tür. $t_{24, 0.025} = 2.064$ ile $\mu$ için $\%95$'lik güven aralığını ve yeni bir değer için $\%95$'lik öngörü aralığını verin.

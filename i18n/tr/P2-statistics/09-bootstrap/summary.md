@@ -14,7 +14,7 @@ reviewed_by: ""
 - Ortalamanın bootstrap'i tutarlıdır: dağılımı gerçek örnekleme dağılımına düzgün biçimde yaklaşır (@thm:boot-mean-consistent). Düzgün bir örneklemin maksimumu için her $n$'de başarısız olur, çünkü yeniden örneklem en büyük değeri yaklaşık 0.632 olasılıkla korur (@thm:boot-max-fails).
 - Parametrik bootstrap, uydurulmuş bir modelden çekiliş yapar (@def:boot-parametric). Modelin bütün varsayımlarını devralır (@pit:boot-parametric-model).
 - Jackknife, birer gözlemi dışarıda bırakan $n$ kestirimi kullanır (@def:boot-jackknife, @alg:boot-jackknife). $\frac1n$ mertebesindeki bir yanlılığı giderir (@thm:boot-jackknife-bias), ortalama için $\frac{s^2}{n}$ verir (@prop:boot-jackknife-mean) ve ortanca için başarısız olur (@prop:boot-jackknife-median).
-- Bir bootstrap testi, hipotezi sağlayan bir dağılımdan yeniden örnekleme yapar (@pit:boot-null-resampling). Kopyalar değiştirilebilir olduğunda Monte Carlo p-değeri $\frac{1 + \#\{b : T_b^* \ge t\}}{B + 1}$, tam düzeyli bir test verir (@prop:boot-test-level).
+- Bir bootstrap testi, hipotezi sağlayan bir dağılımdan yeniden örnekleme yapar (@pit:boot-null-resampling). Kopyalar değiştirilebilir olduğunda Monte Carlo p-değeri $\frac{1 + \#\{b : T_b^* \ge t\}}{B + 1}$, kesin düzeyli bir test verir (@prop:boot-test-level).
 
 ## Semboller
 

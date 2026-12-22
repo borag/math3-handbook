@@ -10,7 +10,7 @@ $X$, $n$ denemeli ve başarı olasılığı $p$ olan binom dağılımına sahip 
 
 ## Wald aralığı
 
-$\hat p$ kestiriminin varyansı $\frac{p(1-p)}{n}$'dir. [[standard-error|standart hata]] ifadesinde $p$ yerine $\hat p$ koyun ve @thm:clt içindeki normal yaklaşımı kullanın:
+$\hat p$ kestiriminin varyansı $\frac{p(1-p)}{n}$'dir. [[standard-error|Standart hata]] ifadesinde $p$ yerine $\hat p$ koyun ve @thm:clt içindeki normal yaklaşımı kullanın:
 $$ \hat p \pm z_{\alpha/2} \sqrt{\frac{\hat p (1 - \hat p)}{n}} . $$
 Buna $p$ için **Wald aralığı** (Wald interval) denir. P1 ve S22'deki aralık budur ve @sec:cint-wald aynı biçimi her model için verir.
 
@@ -53,13 +53,13 @@ Agresti ve Coull, basit bir kuralın $\%95$'lik Wilson aralığına çok benzer 
 
 ## Clopper-Pearson aralığı
 
-Üçüncü aralık, kapsama olasılığı her $p$ için en az $1 - \alpha$ olduğu anlamında kesindir. Normal yaklaşım yerine binom dağılımının kendisini kullanır.
+Üçüncü aralık, kapsama olasılığı her $p$ için en az $1 - \alpha$ olması anlamında kesindir. Normal yaklaşım yerine binom dağılımının kendisini kullanır.
 
 ::: definition def:cint-clopper-pearson (Clopper-Pearson aralığı)
 $x$ gözlenen sayı olsun. $p_L(x)$ alt sınırı, $x = 0$ ise 0'dır; değilse $P_p(X \ge x) = \frac\alpha2$ denkleminin $p$ çözümüdür. $p_U(x)$ üst sınırı, $x = n$ ise 1'dir; değilse $P_p(X \le x) = \frac\alpha2$ denkleminin çözümüdür. $[p_L(x), p_U(x)]$ aralığına **Clopper-Pearson aralığı** (Clopper-Pearson interval) denir.
 :::
 
-Yani $p_L$, $x$ kadar büyük bir sayının hâlâ çok nadir olmadığı en küçük $p$'dir; $p_U$ da öbür yanda aynı şeydir (@fig:cint-clopper). Aşağıdaki ispatın 1. maddesi gereğince çözümler vardır ve tektir. Hesap için, düzgün değişkenlerle @prop:desc-order-statistic-cdf, $P_p(X \ge k) = P(U_{(k)} \le p)$ verir. Burada $U_{(k)}$, parametreleri $k$ ve $n - k + 1$ olan beta dağılımına sahiptir. Bu yüzden $p_L(x)$, o beta dağılımının $\frac\alpha2$ kantilidir ve Bölüm 2'deki tamamlanmamış beta fonksiyonu onu hesaplar.
+Yani $p_L$, $x$ kadar büyük bir sayının hâlâ çok nadir olmadığı en küçük $p$'dir; $p_U$ da öbür yanda aynı şeydir (@fig:cint-clopper). Aşağıdaki ispatın 1. maddesi gereğince çözümler vardır ve tektir. Hesap için, düzgün değişkenlerle @prop:desc-order-statistic-cdf, $P_p(X \ge k) = P(U_{(k)} \le p)$ verir. Burada $U_{(k)}$, parametreleri $k$ ve $n - k + 1$ olan beta dağılımına sahiptir. Bu yüzden $p_L(x)$, o beta dağılımının $\frac\alpha2$ kantilidir ve Bölüm 2'deki eksik beta fonksiyonu onu hesaplar.
 
 ::: theorem thm:cint-clopper-pearson-coverage (Clopper-Pearson kapsaması)
 Her $p \in [0, 1]$ için $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alpha$.
@@ -105,7 +105,7 @@ for k := 0; k <= n; k++ {
 ```
 
 ::: figure fig:cint-coverage {fig=p2-cint-coverage width=1}
-$n = 30$ için $p$'nin $\%95$'lik üç aralığının kesin kapsaması; @alg:cint-coverage ile 981 $p$ değerinde hesaplanmıştır. Wald aralığı (vurgu rengi) uçlara yakın yerlerde 0.95'in çok altına düşer ve eksenin tabanı olan 0.7'nin altına iner. Wilson aralığı (koyu) 0.95'e yakın kalır. Clopper-Pearson aralığı (soluk) her zaman 0.95'in üstündedir ve en küçük değeri 0.954'tür.
+$n = 30$ iken $p$ için $\%95$'lik üç aralığın kesin kapsaması; @alg:cint-coverage ile 981 $p$ değerinde hesaplanmıştır. Wald aralığı (vurgu rengi) uçlara yakın yerlerde 0.95'in çok altına düşer ve eksenin tabanı olan 0.7'nin altına iner. Wilson aralığı (koyu) 0.95'e yakın kalır. Clopper-Pearson aralığı (soluk) her zaman 0.95'in üstündedir ve en küçük değeri 0.954'tür.
 :::
 
 Kapsama eğrileri sıçrar, çünkü $p$ bir sınırı geçtiğinde bazı $k$ için $p \in C(k)$ durumu değişir. $p \in [0.01, 0.99]$ üzerinde ortalama kapsama, Wald aralığı için 0.889, Wilson aralığı için 0.953 ve Clopper-Pearson aralığı için 0.973'tür. Kesin aralık, güvencesinin bedelini ek genişlikle öder.
