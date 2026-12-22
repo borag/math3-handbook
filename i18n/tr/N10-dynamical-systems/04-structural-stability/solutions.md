@@ -146,7 +146,7 @@ $$ 2u_1(x) - u_1(2x) = \sum_{k \ge 0} 2^{-k} \sin(2^{k+1}\pi x) - \sum_{k \ge 0}
 :::
 
 ::: solution exr:sst-lean
-`!![a, b; c, d]` biçiminde yazılmış bir matris için `Matrix.det_fin_two_of` lemması determinantı hesaplar. `Matrix.mul_fin_two` lemması bu tür iki matrisi çarpar ve `Matrix.one_fin_two` birim matrisi aynı biçimde yazar. `norm_num` aritmetiği bitirir ve iki açık matrisin farkı eleman eleman hesaplanır. Aşağıdaki dosya, gösterilen dar içe aktarmalarla Mathlib'e karşı derlenir.
+`!![a, b; c, d]` biçiminde yazılmış bir matris için `Matrix.det_fin_two_of` lemması determinantı hesaplar. `Matrix.mul_fin_two` lemması bu tür iki matrisi çarpar ve `Matrix.one_fin_two` birim matrisi aynı biçimde yazar. `norm_num` aritmetiği bitirir ve iki açık matrisin farkı eleman eleman hesaplanır. Aşağıdaki dosya, gösterilen dar içe aktarmalarla Mathlib ile derlenir.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic

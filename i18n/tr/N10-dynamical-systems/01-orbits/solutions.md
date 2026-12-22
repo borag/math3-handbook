@@ -126,7 +126,7 @@ $n \le 6$ için iki ızgara da $2^n$ verir.
 :::
 
 ::: solution exr:orb-lean
-Dönüşüm $0$'ı $-1$'e, $-1$'i $0$'a gönderir ve `norm_num`, hedef `f^[2] 0 = 0` biçimine açıldıktan sonra $f^{[2]}(0)$ değerini hesaplar. $f(0) = -1$ olduğundan $0$ noktası sabit değildir. Mathlib'in `Function.minimalPeriod_eq_prime` teoremi şunu söyler: $p$ bir asal sayıysa ve $x$, periyodu $p$ olan sabit olmayan bir periyodik nokta ise $x$'in en küçük periyodu $p$'dir. Dosya Mathlib'e karşı kontrol edildi.
+Dönüşüm $0$'ı $-1$'e, $-1$'i $0$'a gönderir ve `norm_num`, hedef `f^[2] 0 = 0` biçimine açıldıktan sonra $f^{[2]}(0)$ değerini hesaplar. $f(0) = -1$ olduğundan $0$ noktası sabit değildir. Mathlib'in `Function.minimalPeriod_eq_prime` teoremi şunu söyler: $p$ bir asal sayıysa ve $x$, periyodu $p$ olan sabit olmayan bir periyodik nokta ise $x$'in en küçük periyodu $p$'dir. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib

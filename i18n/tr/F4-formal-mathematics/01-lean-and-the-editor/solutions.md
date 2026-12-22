@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kontrollerin cevapları
 
 ::: answer chk:ide-install
-1. `elan` en alttaki katmanın kendisidir. `lake build`, araç zincirindeki Lake'i çalıştırır ve projenizi Mathlib'e karşı denetler, yani dört katmanın hepsini kullanır. `lean --version`, elan'ın seçtiği araç zincirini çalıştırır ve sürümünü yazdırır.
+1. `elan` en alttaki katmanın kendisidir. `lake build`, araç zincirindeki Lake'i çalıştırır ve projenizi Mathlib ile denetler, yani dört katmanın hepsini kullanır. `lean --version`, elan'ın seçtiği araç zincirini çalıştırır ve sürümünü yazdırır.
 2. Dosyayı kapatın ve “Open Folder” ile projenin klasörünü (`lakefile.toml` dosyasının bulunduğu klasörü) açın. Sonra klasördeki dosyalar listesinden `Basic.lean` dosyasını açın.
 3. Örneğin: Lean ve Mathlib sürümünü seçmek, birbirini içe aktaran birçok dosyadan oluşan bir projeyi tutmak ve onu `lake build` ile derlemek, internet bağlantısı olmadan çalışmak.
 :::

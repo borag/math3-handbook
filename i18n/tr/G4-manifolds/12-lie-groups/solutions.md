@@ -160,5 +160,5 @@ example : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => z⁻¹) :=
 example (w : Circle) : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => w * z) :=
   contMDiff_const.mul contMDiff_id
 ```
-Örnek, bunu ispatlayan küreler dosyasından `inferInstance` ile bulunur. Ters almanın analitik olması, her Lie grubunda geçerli olan `contMDiff_inv` ile elde edilir. Bir sol öteleme, sabit bir dönüşümün ve birim dönüşümün çarpımıdır, bu yüzden `ContMDiff.mul` uygulanır. Dosya Mathlib'e karşı kontrol edildi.
+Örnek, bunu ispatlayan küreler dosyasından `inferInstance` ile bulunur. Ters almanın analitik olması, her Lie grubunda geçerli olan `contMDiff_inv` ile elde edilir. Bir sol öteleme, sabit bir dönüşümün ve birim dönüşümün çarpımıdır, bu yüzden `ContMDiff.mul` uygulanır. Dosya Mathlib ile kontrol edildi.
 :::

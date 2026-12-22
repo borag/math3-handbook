@@ -134,5 +134,5 @@ example {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {U V W : E → E}
       lieBracket ℝ (lieBracket ℝ U V) W x + lieBracket ℝ V (lieBracket ℝ U W) x := by
   exact leibniz_identity_lieBracket (by rw [minSmoothness_of_isRCLikeNormedField]) hU hV hW
 ```
-Lemma, alanların $n$ pürüzsüzlüğünün en az `minSmoothness ℝ 2` olmasını ister. $\mathbb{R}$ gibi bir cisim üzerinde bu, `minSmoothness_of_isRCLikeNormedField` gereğince $2$'dir ve $2 \le 2$ hedefi kapanır. Lemma, @eq:vff-bracket-coordinates eşitliğindeki $[V, W] = DW \, V - DV \, W$ kuralını kullanır. Dosya Mathlib'e karşı kontrol edildi.
+Lemma, alanların $n$ pürüzsüzlüğünün en az `minSmoothness ℝ 2` olmasını ister. $\mathbb{R}$ gibi bir cisim üzerinde bu, `minSmoothness_of_isRCLikeNormedField` gereğince $2$'dir ve $2 \le 2$ hedefi kapanır. Lemma, @eq:vff-bracket-coordinates eşitliğindeki $[V, W] = DW \, V - DV \, W$ kuralını kullanır. Dosya Mathlib ile kontrol edildi.
 :::

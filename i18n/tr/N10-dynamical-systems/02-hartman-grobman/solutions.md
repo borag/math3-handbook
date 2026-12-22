@@ -133,7 +133,7 @@ $f'(0) \ne 0$ olduğundan ters fonksiyon teoremi, $0$ yakınında $g(0) = 0$ ve 
 :::
 
 ::: solution exr:hgr-lean
-`!![a, b; c, d]` ile verilen bir $2 \times 2$ matrisin determinantı $ad - bc$'dir (`Matrix.det_fin_two_of`), izi $a + d$'dir (`Matrix.trace_fin_two_of`). $A$ için bunlar $2 \cdot \frac12 - 0 = 1$ ve $2 + \frac12 = \frac52$'dir ve `norm_num` iki hedefi de kapatır. Karakteristik polinom $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$'dir. Tanım `noncomputable`'dır, çünkü gerçek sayılarda bölme öyledir. Dosya Mathlib'e karşı kontrol edildi.
+`!![a, b; c, d]` ile verilen bir $2 \times 2$ matrisin determinantı $ad - bc$'dir (`Matrix.det_fin_two_of`), izi $a + d$'dir (`Matrix.trace_fin_two_of`). $A$ için bunlar $2 \cdot \frac12 - 0 = 1$ ve $2 + \frac12 = \frac52$'dir ve `norm_num` iki hedefi de kapatır. Karakteristik polinom $\mu^2 - \frac52 \mu + 1 = (\mu - 2)(\mu - \frac12)$'dir. Tanım `noncomputable`'dır, çünkü gerçek sayılarda bölme öyledir. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib

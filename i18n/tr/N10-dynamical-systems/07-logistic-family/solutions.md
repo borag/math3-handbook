@@ -159,7 +159,7 @@ theorem logi_minimalPeriod : Function.minimalPeriod logi (3 / 7) = 2 :=
   Function.minimalPeriod_eq_prime logi_isPeriodicPt logi_not_fixed
 ```
 
-Dosya Mathlib'e karşı kontrol edildi.
+Dosya Mathlib ile kontrol edildi.
 :::
 
 ::: solution exr:logi-two-cycle-global

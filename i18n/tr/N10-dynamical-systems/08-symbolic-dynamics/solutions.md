@@ -133,7 +133,7 @@ theorem goldenMean_trace_pow_five : Matrix.trace (goldenMean ^ 5) = 11 := by
   simp [goldenMean, Matrix.trace_fin_two]
 ```
 
-İlk iki satır beşinci kuvveti matrisin beş kopyasının çarpımı olarak yazar. Sonra `simp`, `!![...]` gösterimindeki $2 \times 2$ matrisleri eleman eleman çarpar ve köşegeni `Matrix.trace_fin_two` ile toplar. Dosya Mathlib'e karşı kontrol edildi.
+İlk iki satır beşinci kuvveti matrisin beş kopyasının çarpımı olarak yazar. Sonra `simp`, `!![...]` gösterimindeki $2 \times 2$ matrisleri eleman eleman çarpar ve köşegeni `Matrix.trace_fin_two` ile toplar. Dosya Mathlib ile kontrol edildi.
 :::
 
 ::: solution exr:symb-shift-proof

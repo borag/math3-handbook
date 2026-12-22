@@ -119,7 +119,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rotn-lean
-Mathlib, $\alpha$ kadar ötelemenin öteleme sayısının $\alpha$ olduğunu (`translationNumber_translate`), bir kuvvetin öteleme sayısının katı olduğunu (`translationNumber_pow`) ve tersinir bir elemanla eşlemenin öteleme sayısını değiştirmediğini (`translationNumber_conj_eq`) ispatlar. Sonuncusu, yükseltmeler için @prop:rotn-conjugacy önermesidir. Üç teorem yeniden yazmayla çıkar. Dosya Mathlib'e karşı kontrol edildi.
+Mathlib, $\alpha$ kadar ötelemenin öteleme sayısının $\alpha$ olduğunu (`translationNumber_translate`), bir kuvvetin öteleme sayısının katı olduğunu (`translationNumber_pow`) ve tersinir bir elemanla eşlemenin öteleme sayısını değiştirmediğini (`translationNumber_conj_eq`) ispatlar. Sonuncusu, yükseltmeler için @prop:rotn-conjugacy önermesidir. Üç teorem yeniden yazmayla çıkar. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib
