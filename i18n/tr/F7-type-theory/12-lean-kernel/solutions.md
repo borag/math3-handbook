@@ -68,7 +68,7 @@ Birincisi β-adımıdır, yani @def:lkern-whnf içindeki adım 1. İkincisi ζ-a
 ::: solution exr:lkern-heights
 Lean 4.36.0'da `a`'nın yüksekliği 2'dir: değeri `OfNat.ofNat Nat 1 (instOfNatNat 1)`, yüksekliği 1 olan `instOfNatNat`'ı ve sayılmayan bir `abbrev` olan `OfNat.ofNat`'ı adlandırır. `b`'nin yüksekliği 3'tür, ikisi de yüksekliği 2 olan `a`'dan ve `instAddNat`'tan gelir. `c`'nin yüksekliği 4'tür. Yani en büyük yüksekliğe `c` sahiptir.
 
-`c ≡ b` denetiminde 1'den 4'e kadar olan adımlar cevap vermez: sabitler farklıdır ve `Nat` bir önerme değildir. Adım 5'te iki baş da düzenli tanımlardır ve `c`'nin yüksekliği daha büyüktür, bu yüzden çekirdek `c`'yi `b`'ye açar. Hızlı test sonra `b` ile `b`'yi eşit bulur. Çekirdek `b`'yi hiç açmaz, dolayısıyla `a`'yı da hiç açmaz. Lean `example : c = b := rfl` ifadesini kabul eder.
+`c ≡ b` denetiminde 1'den 4'e kadar olan adımlar cevap vermez: sabitler farklıdır ve `Nat` bir önerme değildir. Adım 5'te iki baş da `regular` ipucu olan tanımlardır ve `c`'nin yüksekliği daha büyüktür, bu yüzden çekirdek `c`'yi `b`'ye açar. Hızlı test sonra `b` ile `b`'yi eşit bulur. Çekirdek `b`'yi hiç açmaz, dolayısıyla `a`'yı da hiç açmaz. Lean `example : c = b := rfl` ifadesini kabul eder.
 :::
 
 ::: solution exr:lkern-eta-pair
@@ -113,7 +113,7 @@ $F\,(\mathrm{Quot.mk}\,r\,7)$, $\mathrm{Quot.lift}\,(\lambda n.\,n \% 2)\,h\,(\m
 :::
 
 ::: solution exr:lkern-native-decide
-`theorem nd : (12345 : Nat) * 6789 = 83810205 := by native_decide` için Lean 4.36.0 `'nd' depends on axioms: [nd._native.native_decide.ax_1_1]` yazdırır. Aksiyomun tipi `decide (12345 * 6789 = 83810205) = true`'dur ve `nd`'nin değeri, `instDecidableEqNat` örneğine ve aksiyoma uygulanmış `of_decide_eq_true`'dur. `checkaxioms`, aksiyom üçünden biri olmadığı için `nd`'yi reddeder (@prop:m3l-axioms-check). İfade doğrudur ama ispatı, çekirdeğin denetlemediği bir derleyici çalıştırmasına dayanır. Yanlış bir ifade: `def liar (n : Nat) : Bool := true` ve `@[implemented_by liar] def g (n : Nat) : Bool := false` ile `native_decide`, `g 0 = true`'yu ispatlar, `rfl` ise `g 0 = false`'u ispatlar ve ikisi `False`'u verir. Bunu `implemented_by` özniteliği mümkün kılar.
+`theorem nd : (12345 : Nat) * 6789 = 83810205 := by native_decide` için Lean 4.36.0 `'nd' depends on axioms: [nd._native.native_decide.ax_1_1]` yazdırır. Aksiyomun tipi `decide (12345 * 6789 = 83810205) = true`'dur ve `nd`'nin değeri, `instDecidableEqNat` örneğine ve aksiyoma uygulanmış `of_decide_eq_true`'dur. `checkaxioms`, bu aksiyom üç standart aksiyomdan biri olmadığı için `nd`'yi reddeder (@prop:m3l-axioms-check). İfade doğrudur ama ispatı, çekirdeğin denetlemediği bir derleyici çalıştırmasına dayanır. Yanlış bir ifade: `def liar (n : Nat) : Bool := true` ve `@[implemented_by liar] def g (n : Nat) : Bool := false` ile `native_decide`, `g 0 = true`'yu ispatlar, `rfl` ise `g 0 = false`'u ispatlar ve ikisi `False`'u verir. Bunu `implemented_by` özniteliği mümkün kılar.
 :::
 
 ::: solution exr:lkern-compute-axioms
@@ -184,9 +184,9 @@ Her $f$ için $f = \lambda x.\,f\,x$ eşitliğinin ispatlanabilir olduğunu vars
 :::
 
 ::: solution exr:lkern-axiom-closure-go
-$G$, kenarları @def:lkern-axiom-dependency tanımındaki kullanımlar olan çizge olsun; bunları `Deps` listeler. O zaman $D(d)$, $G$ içinde $d$'den erişilebilen aksiyomların kümesidir. Tarjan'ın yöntemi güçlü bağlantılı bileşenleri, her bileşen kenarının gittiği her bileşenden sonra gelecek biçimde çıkarır. Bir $C$ bileşeni için program, $S(C)$'yi, $C$ içindeki aksiyomlar ve $C$'den kenarı olan her $C'$ bileşeninin $S(C')$ kümesiyle birlikte kurar.
+$G$, ayrıtları @def:lkern-axiom-dependency tanımındaki kullanımlar olan çizge olsun; bunları `Deps` listeler. O zaman $D(d)$, $G$ içinde $d$'den erişilebilen aksiyomların kümesidir. Tarjan'ın yöntemi güçlü bağlantılı bileşenleri, her bileşen, ayrıtının gittiği her bileşenden sonra gelecek biçimde çıkarır. Bir $C$ bileşeni için program, $S(C)$'yi, $C$ içindeki aksiyomlar ve $C$'den kendisine bir ayrıt gelen her $C'$ bileşeninin $S(C')$ kümesiyle birlikte kurar.
 
-Her $C$ içindeki $d$ için $S(C) = D(d)$ olduğunu, çıktı sırası üzerinde tümevarımla gösteririz. $C$'den kenarı olan her $C'$, $C$'den önce gelir, bu yüzden üyeleri $d'$ için $S(C') = D(d')$'dir. $d$'den çıkan bir yol ya $C$ içinde kalır ya da bir $C'$'ye giden bir kenarla ondan ayrılır. Yani $d$'den erişilebilen bir aksiyom ya $C$ içindedir ya da bir $D(d')$ içindedir ve $S(C)$ içindedir. Tersine, $C$'nin üyeleri birbirine erişir ve kenar aracılığıyla her $C'$'ye erişir, bu yüzden $S(C)$'nin her elemanına $d$'den erişilebilir. Bir aksiyom kendi bileşenindedir ve kendisine erişir. Program her kümeyi `Cmp` ile sıralar, bu `Name.lt`'dir (@prop:lkern-print-axioms) ve aynı biçimde yazdırır.
+Her $C$ içindeki $d$ için $S(C) = D(d)$ olduğunu, çıktı sırası üzerinde tümevarımla gösteririz. $C$'den kendisine bir ayrıt gelen her $C'$, $C$'den önce gelir, bu yüzden üyeleri $d'$ için $S(C') = D(d')$'dir. $d$'den çıkan bir yol ya $C$ içinde kalır ya da bir $C'$'ye giden bir ayrıtla ondan ayrılır. Yani $d$'den erişilebilen bir aksiyom ya $C$ içindedir ya da bir $D(d')$ içindedir ve $S(C)$ içindedir. Tersine, $C$'nin üyeleri birbirine erişir ve bu ayrıt aracılığıyla her $C'$'ye erişir, bu yüzden $S(C)$'nin her elemanına $d$'den erişilebilir. Bir aksiyom kendi bileşenindedir ve kendisine erişir. Program her kümeyi `Cmp` ile sıralar, bu `Name.lt`'dir (@prop:lkern-print-axioms) ve aynı biçimde yazdırır.
 :::
 
 ::: solution exr:lkern-eta-structure-proof

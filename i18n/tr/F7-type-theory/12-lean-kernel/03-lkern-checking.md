@@ -26,7 +26,7 @@ Tanımsal eşitlik testinin içinde çekirdeğin yalnızca bir tipe ihtiyacı va
 5. aritmetik: literallere uygulanmış `Nat.succ`, `Nat.add` ve @prop:lkern-nat-literals içindeki diğer işlemler, sonucun literaliyle değiştirilir;
 6. δ: başta bulunan ve $c := t$ diye tanımlanmış, değeri olan bir $c$ sabiti, düzey parametreleri örneklenmiş $t$ ile değiştirilir.
 
-Üstveri her adımda atılır. Çekirdeğin `whnf_core` fonksiyonu yalnızca 1 ile 4 arasındaki adımları atar. `whnf` fonksiyonu altısını da atar.
+Üstveri her adımda atılır. Çekirdeğin `whnf_core` fonksiyonu yalnızca 1, 2, 3 ve 4 numaralı adımları uygular. `whnf` fonksiyonu altısını da uygular.
 :::
 
 Adım 6'ya **δ-indirgeme** (δ-reduction), adım 2'ye ise **ζ-indirgeme** (ζ-reduction) denir. Bölüm 9'da β, δ ve ι vardı (@def:cic-judgement). Lean'de yeni olan ζ-adımı, $(\lambda x{:}A.\,b)\,v$ ifadesinin β-adımıdır, ama tiplemede bir fark vardır. Bir `let` gövdesinde $x$ değişkeni tanım gereği $v$'ye eşittir. Bu yüzden gövdenin iyi tiplenmiş olması için $x$'in değeri gerekebilir. Örneğin `let n := 2; (rfl : n = 2)` iyi tiplenmiştir ama `(fun n => (rfl : n = 2)) 2` değildir, çünkü λ-teriminde `n` değeri olmayan bir değişkendir.
@@ -51,7 +51,7 @@ Adım 3'te bir özyineleyicinin ana öncülü önce zayıf baş normal biçime g
 11. $t$'nin tipi alanı olmayan bir yapıysa, tipler eşit olduğunda evet cevabını verin.
 :::
 
-Bunlar, Lean 4.36.0'ın `type_checker.cpp` dosyasındaki `is_def_eq_core` fonksiyonunun adımlarıdır ve sırası da aynıdır. Adım 2, `decide` yoludur: ispat terimi `Eq.refl true` ifadesine `decide p = true` tipini verir ve adım 2, `decide p` ifadesini sonuna kadar hesaplar. Adım 1, 3 ve 5 ile 8 arası @alg:cic-defeq işini daha hızlı yapar. Adım 4, 9 ve 11 yenidir: bunlar hiçbir indirgemenin vermediği eşitliklerdir. Lean'de bunların hepsi `rfl` ile gösterilir:
+Bunlar, Lean 4.36.0'ın `type_checker.cpp` dosyasındaki `is_def_eq_core` fonksiyonunun adımlarıdır ve sırası da aynıdır. Adım 2, `decide` yoludur: ispat terimi `Eq.refl true` ifadesine `decide p = true` tipini verir ve adım 2, `decide p` ifadesini sonuna kadar hesaplar. Adım 1, 3 ve 5-8, @alg:cic-defeq algoritmasının işini daha hızlı yapar. Adım 4, 9 ve 11 yenidir: bunlar hiçbir indirgemenin vermediği eşitliklerdir. Lean'de bunların hepsi `rfl` ile gösterilir:
 
 ```lean
 example : (fun x : Nat => x) 3 = 3 := rfl                -- β
@@ -94,7 +94,7 @@ Madde 1, çekirdekten bakıldığında @prop:univ-irrelevance önermesidir. `Acc
 
 ## Yüksekliğe göre tembel açma
 
-Adım 5'te iki tarafın da başında bir tanım olduğunda çekirdek hangisini açacağını seçmelidir. @def:lkern-environment içindeki ipuçlarını okur. İkisi de düzenliyse yüksekliği büyük olanı önce açar. Yükseklikler eşitse ve iki tarafın başı aynıysa önce argümanları karşılaştırır ve ikisini yalnızca bu başarısız olursa açar. `abbrev` ipucuna sahip bir tanım düzenli olandan önce açılır. Her teoremi de kapsayan `opaque` ipucuna sahip tanım ise ondan sonra açılır. Bu, @alg:cic-defeq içindeki adım 3'ün kuralıdır.
+Adım 5'te iki tarafın da başında bir tanım olduğunda çekirdek hangisini açacağını seçmelidir. @def:lkern-environment içindeki ipuçlarını okur. İkisi de düzenliyse yüksekliği büyük olanı önce açar. Yükseklikler eşitse ve iki tarafın başı aynıysa önce argümanları karşılaştırır ve ikisini birden ancak bu başarısız olursa açar. `abbrev` ipucuna sahip bir tanım düzenli olandan önce açılır. Her teoremi de kapsayan `opaque` ipucuna sahip tanım ise ondan sonra açılır. Bu, @alg:cic-defeq içindeki adım 3'ün kuralıdır.
 
 Kural sezgisel bir yöntemdir: yüksekliği büyük bir tanım daha küçük yükseklikli tanımlardan kurulmuştur. Bu yüzden onu önce açmak iki tarafı birbirine daha çok benzetir (@fig:lkern-lazy). δ-adımları tanımsal eşitliği koruduğundan başka bir sıra da aynı cevabı verirdi ama çok daha fazla adım atabilirdi.
 

@@ -36,14 +36,14 @@ Hangi tümevarımsal önermeler `Type` içine elenir. Her satır bir önermeyi, 
 :::
 
 ::: theorem thm:univ-subsingleton (Alt tekil eleme güvenlidir)
-Bir $T$ tümevarımsal önermesi alt tekil eleme yapsın ve tek kurucusu $c$ olsun. $c\,\vec{a}$ ile $c\,\vec{b}$ aynı $T\,\vec{p}\,\vec{\imath}$ tipine sahipse her $k$ için $a_k \equiv b_k$ olur. Böylece $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ ile $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ ifadelerinin ι-indirgemeleri tanımsal olarak eşittir.
+Bir $T$ tümevarımsal önermesi alt tekil eleme yapsın ve tek kurucusu $c$ olsun. $c\,\vec{a}$ ile $c\,\vec{b}$ aynı $T\,\vec{p}\,\vec{\imath}$ tipine sahipse her $k$ için $a_k \equiv b_k$ olur. Böylece $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{a})$ ile $T.\mathrm{rec}\,\vec{f}\,(c\,\vec{b})$ ifadelerinin ι-indirgenmiş hâlleri tanımsal olarak eşittir.
 :::
 
 ::: proof
-$a_k \equiv b_k$ eşitliğini $k$ üzerinde tümevarımla gösteririz. $a_k$ bir ispatsa, tipi $k$. argümanın tipinde $a_1, \dots, a_{k-1}$ yerine konarak elde edilir. $b_k$'nin tipi de aynıdır ama $b_1, \dots, b_{k-1}$ yerine konur. Bu tipler tümevarım hipoteziyle eşittir, dolayısıyla ilgisizlik gereğince $a_k \equiv b_k$ olur. Aksi hâlde $a_k$ sonucun $j$. indisidir. O zaman $c\,\vec{a}$ tipinin $j$. indisi $a_k$, $c\,\vec{b}$ tipinin $j$. indisi $b_k$ olur. İki tip de $T\,\vec{p}\,\vec{\imath}$ olduğundan $a_k \equiv \imath_j \equiv b_k$ elde edilir. Burada, $T$ sabitinin argümanlarının, uygulamalar eşitse eşit olduğunu kullanırız. Bu, normal biçimler için Church-Rosser teoremi gereğince geçerlidir. ι-indirgeme, $f\,\vec{a}$ ifadesinin ardından her özyinelemeli argüman için bir özyinelemeli çağrıdan oluşur (@def:indt-recursor). $\vec{a}$ için her parça, $\vec{b}$ için olan parçaya eşittir, dolayısıyla indirgemeler eşittir.
+$a_k \equiv b_k$ eşitliğini $k$ üzerinde tümevarımla gösteririz. $a_k$ bir ispatsa, tipi $k$. argümanın tipinde $a_1, \dots, a_{k-1}$ yerine konarak elde edilir. $b_k$'nin tipi de aynıdır ama $b_1, \dots, b_{k-1}$ yerine konur. Bu tipler tümevarım hipoteziyle eşittir, dolayısıyla ilgisizlik gereğince $a_k \equiv b_k$ olur. Aksi hâlde $a_k$ sonucun $j$. indisidir. O zaman $c\,\vec{a}$ tipinin $j$. indisi $a_k$, $c\,\vec{b}$ tipinin $j$. indisi $b_k$ olur. İki tip de $T\,\vec{p}\,\vec{\imath}$ olduğundan $a_k \equiv \imath_j \equiv b_k$ elde edilir. Burada, $T$ sabitinin argümanlarının, uygulamalar eşitse eşit olduğunu kullanırız. Bu, normal biçimler için Church-Rosser teoremi gereğince geçerlidir. ι-indirgenmiş hâl, $f\,\vec{a}$ ifadesinin ardından her özyinelemeli argüman için bir özyinelemeli çağrıdan oluşur (@def:indt-recursor). $\vec{a}$ için her parça, $\vec{b}$ için olan parçaya eşittir, dolayısıyla indirgenmiş hâller eşittir.
 :::
 
-İlgisizlik $c\,\vec{a} \equiv c\,\vec{b}$ eşitliğini sağlar ve teorem özyineleyicinin bununla uyumlu olduğunu söyler. `Or` için @thm:univ-no-large-or içindeki iki indirgeme `true` ve `false` olur ve bu uyum bozulur. Koşul sözdizimsel bir testtir, bu yüzden bazı güvenli bildirimleri reddeder. `Ev n` her `n` için en çok bir ispata sahiptir ama iki kurucusu vardır ve Lean ona büyük eleme vermez. `Acc` için büyük elemenin bir bedeli de vardır: tanımsal ispat ilgisizliğiyle birlikte Lean'in çevrimini karar verilemez yapar [@carneiro2019].
+İlgisizlik $c\,\vec{a} \equiv c\,\vec{b}$ eşitliğini sağlar ve teorem özyineleyicinin bununla uyumlu olduğunu söyler. `Or` için @thm:univ-no-large-or içindeki iki indirgenmiş hâl `true` ve `false` olur ve bu uyum bozulur. Koşul sözdizimsel bir testtir, bu yüzden bazı güvenli bildirimleri reddeder. `Ev n` her `n` için en çok bir ispata sahiptir ama iki kurucusu vardır ve Lean ona büyük eleme vermez. `Acc` için büyük elemenin bir bedeli de vardır: tanımsal ispat ilgisizliğiyle birlikte Lean'in çevrimini karar verilemez yapar [@carneiro2019].
 
 Test, `examples/F7/univ` içindeki `LargeElim` fonksiyonudur ve `examples/F7/indt` içindeki bildirimler üzerinde çalışır:
 
@@ -95,7 +95,7 @@ Lean her satırda aynı fikirdedir: `True.rec`, `False.rec`, `Eq.rec`, `And.rec`
 :::
 
 ::: proof
-`∃ x, p x` tipi bir önermedir, bu yüzden ilgisizlik gereğince `h₁ ≡ h₂` olur ve uyum gereğince `f h₁ ≡ f h₂` olur. `w` olsaydı, `a = w ⟨a, h_a⟩`, `w ⟨a, h_a⟩ ≡ w ⟨b, h_b⟩` ve `w ⟨b, h_b⟩ = b` olurdu, dolayısıyla `a = b` çıkardı.
+`∃ x, p x` tipi bir önermedir, bu yüzden ilgisizlik gereğince `h₁ ≡ h₂` olur ve kongrüans gereğince `f h₁ ≡ f h₂` olur. `w` olsaydı, `a = w ⟨a, h_a⟩`, `w ⟨a, h_a⟩ ≡ w ⟨b, h_b⟩` ve `w ⟨b, h_b⟩ = b` olurdu, dolayısıyla `a = b` çıkardı.
 :::
 
 Yani `∃ x, p x` bir tanığın var olduğunu kaydeder ve Lean'in hiçbir terimi tanığı geri okuyamaz. Bu, `{x // p x}` alt tipinin bir önermeye budanmış hâlidir ve `Nonempty α`, `α` tipinin budanmış hâlidir. Bölüm 12'deki `Classical.choice : Nonempty α → α` aksiyomu, geri dönmenin tek yoludur.

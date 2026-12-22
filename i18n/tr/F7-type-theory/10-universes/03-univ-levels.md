@@ -104,14 +104,14 @@ Düzey kısıtlarının bir çizgesi ve @alg:univ-levels algoritmasının kararl
 
 ## Evren çok biçimliliği
 
-Düzey değişkenleri olan bir bildirim, düzeylerin her seçimi için bir tane olmak üzere bir bildirimler ailesidir. Buna **evren çok biçimliliği** (universe polymorphism) denir. Lean bir bildirimin değişkenlerini adından sonra sıralar: `List.{u}`, `ULift.{r, s}`. Sabitin bir kullanımı düzeyleri seçer. Kullanıcı hiçbir şey yazmadıysa Lean onları birleştirmeyle bulur.
+Düzey değişkenleri olan bir bildirim, düzeylerin her seçimi için bir tane olmak üzere bir bildirimler ailesidir. Buna **evren çok biçimliliği** (universe polymorphism) denir. Lean bir bildirimin değişkenlerini adından sonra listeler: `List.{u}`, `ULift.{r, s}`. Sabitin bir kullanımı düzeyleri seçer. Kullanıcı hiçbir şey yazmadıysa Lean onları birleştirmeyle bulur.
 
 ::: proposition prop:univ-polymorphism (Çok biçimli bir bildirimin örnekleri)
 Çekirdek, $u_1, \dots, u_n$ düzey değişkenlerine sahip `c : A := t` bildirimini kabul etsin. Herhangi $l_1, \dots, l_n$ düzey ifadeleri için, $A$ ve $t$ içinde $u_i := l_i$ konularak elde edilen örnek de kabul edilir.
 :::
 
 ::: proof
-$\theta$, $u_i := l_i$ yerine koymasını göstersin. Bir $\rho$ değerlemesi için $\rho'$, $u_i$'yi $[\![l_i]\!]_\rho$ değerine, her öteki değişkeni $\rho$ altındaki değerine göndersin. Düzey ifadeleri üzerinde tümevarımla $[\![k\theta]\!]_\rho = [\![k]\!]_{\rho'}$ olur. Tipleme kuralları düzeylerden dört yerde söz eder: `Sort k : Sort (k + 1)`, @def:univ-imax içindeki Π-kuralı, bir sabitin $d.\{\vec{k}\}$ örneği ve $k \equiv k'$ ile $k \le k'$ denetimleri. İlk ikisi $\theta$ ile sıra değiştirir. $d.\{\vec{k}\}$ örneğinin tipi, $d$'nin tipinde değişkenlerin yerine $\vec{k}$ konarak elde edilir. $\theta$ bunu $d.\{\vec{k}\theta\}$ örneğinin tipine gönderir, çünkü iki yerine koyma birleştirilebilir. Bütün değerlemeler için geçerli olan bir denetim $\rho'$ için de geçerlidir. Dolayısıyla onun örneği $\rho$'da geçerlidir; bu, her $\rho$ için doğrudur. Böylece $\theta$, $t$ için türetimin her adımını aynı kuralın bir adımına gönderir.
+$\theta$, $u_i := l_i$ yerine koymasını göstersin. Bir $\rho$ değerlemesi için $\rho'$, $u_i$'yi $[\![l_i]\!]_\rho$ değerine, her öteki değişkeni $\rho$ altındaki değerine göndersin. Düzey ifadeleri üzerinde tümevarımla $[\![k\theta]\!]_\rho = [\![k]\!]_{\rho'}$ olur. Tipleme kuralları düzeylerden dört yerde söz eder: `Sort k : Sort (k + 1)`, @def:univ-imax içindeki Π-kuralı, bir sabitin $d.\{\vec{k}\}$ örneği ve $k \equiv k'$ ile $k \le k'$ denetimleri. İlk ikisi $\theta$ ile değişmelidir. $d.\{\vec{k}\}$ örneğinin tipi, $d$'nin tipinde değişkenlerin yerine $\vec{k}$ konarak elde edilir. $\theta$ bunu $d.\{\vec{k}\theta\}$ örneğinin tipine gönderir, çünkü iki yerine koymanın bileşkesi alınır. Bütün değerlemeler için geçerli olan bir denetim $\rho'$ için de geçerlidir. Dolayısıyla onun örneği $\rho$'da geçerlidir; bu, her $\rho$ için doğrudur. Böylece $\theta$, $t$ için türetimin her adımını aynı kuralın bir adımına gönderir.
 :::
 
 Bir bildirimin değişkenleri onun parametreleridir, terim değildir. Lean'in hiçbir tipi düzeyler üzerinde niceleme yapmaz ve `∀ u, Sort u` bir tip değildir. Harper ve Pollack, bir denetleyicinin bu tür parametreleri nasıl çıkarsayabileceğini ve aralarındaki kısıtları nasıl çözebileceğini gösterdi [@harper1991].

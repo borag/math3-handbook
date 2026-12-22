@@ -22,7 +22,7 @@ Bölüm 12 Lean'in çekirdeğini ve bir teoremin kullandığı aksiyomları okud
 
 ## F3 Kümeler Teorisi
 
-Bölüm 10 ve 13'ün Bağlantı kısımları ZFC'yi, kümülatif hiyerarşiyi ve erişilemez kardinalleri andı; Bölüm 13 de bu kitabın tip teorilerini küme teorileri arasına yerleştirdi. F3 bunları aksiyomlardan geliştirir: ordinaller ve kardinaller, seçim aksiyomu ve kümülatif hiyerarşi; bu hiyerarşide erişilemez bir kardinaldeki basamak ZFC'nin bir modelidir. Son bölümü kümeleri Lean'de okur.
+Bölüm 10 ve 13'ün Bağlantı kısımları ZFC'yi, kümülatif hiyerarşiyi ve erişilemez kardinalleri andı; Bölüm 13 de bu kitabın tip teorilerini küme teorileri arasına yerleştirdi. F3 bunları aksiyomlardan geliştirir: ordinaller ve kardinaller, seçim aksiyomu ve kümülatif hiyerarşi; bu hiyerarşide erişilemez bir kardinaldeki aşama ZFC'nin bir modelidir. Son bölümü kümeleri Lean'de okur.
 
 ## F6 Kategori Teorisi
 

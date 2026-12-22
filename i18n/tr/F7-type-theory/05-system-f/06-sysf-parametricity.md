@@ -21,10 +21,10 @@ Bir $\rho$ ortamı, sonlu bir $\operatorname{dom}(\rho)$ kümesindeki her $X$ ti
 Burada $\rho[X \mapsto R]$, $X$'in $B$, $C$ ve $R$'ye gönderildiği $\rho$'dur. Kapalı bir $A$ tipi için, herhangi bir $\rho$ ile $[\![A]\!]\rho$ yerine $[\![A]\!]$ yazarız.
 :::
 
-Tanımdaki 3. madde, ilişkili çok biçimli terimlerin, aralarındaki her bağıntı için, herhangi iki tipte ilişkili örnekler verdiğini söyler. @fig:sysf-relation, 2. maddeyi $X \to X$ tipi için çizer.
+Tanımdaki 3. madde, ilişkili çok biçimli terimlerin, herhangi iki tipte, bu iki tip arasındaki her bağıntı için, ilişkili örnekler verdiğini söyler. @fig:sysf-relation, 2. maddeyi $X \to X$ tipi için çizer.
 
 ::: figure fig:sysf-relation {fig=f7-sysf-relation width=1.0}
-$X \to X$ bağıntısı. Solda, $\overline{4}$'e kadar olan sayı terimleri için çizgilerle gösterilen bir $R : \mathrm{Nat} \leftrightarrow \mathrm{Bool}$ bağıntısı: $\overline{n}$, $n$ çiftse $\mathrm{true}$ ile, $n$ tekse $\mathrm{false}$ ile ilişkilidir. Sağda, $(\mathrm{succ}, \mathrm{not})$ ikilisi $\rho X = R$ iken $[\![X \to X]\!]\rho$ içindedir. İki kesikli çizgi, $(\overline{1}, \mathrm{false})$ ve $(\overline{2}, \mathrm{true})$ ilişkili ikililerinin sonuçlarıdır.
+$X \to X$ bağıntısı. Solda, $\overline{4}$'e kadar olan sayı terimleri için çizgilerle gösterilen bir $R : \mathrm{Nat} \leftrightarrow \mathrm{Bool}$ bağıntısı: $\overline{n}$, $n$ çift sayıysa $\mathrm{true}$ ile, $n$ tek sayıysa $\mathrm{false}$ ile ilişkilidir. Sağda, $(\mathrm{succ}, \mathrm{not})$ ikilisi $\rho X = R$ iken $[\![X \to X]\!]\rho$ içindedir. İki kesikli çizgi, $(\overline{1}, \mathrm{false})$ ve $(\overline{2}, \mathrm{true})$ ilişkili ikililerinin sonuçlarıdır.
 :::
 
 Tanımdaki 3. madde bütün bağıntılar üzerinden niceleme yapar ve bunların arasında $[\![\forall X.A]\!]\rho$ da vardır. Bu impredikatiftir ama döngüsel değildir: tanım tip üzerinde özyinelemeyle yapılır ve $R$ bağıntıları yalnızca daha küçük olan $A$ tipinde kullanılır.
@@ -37,9 +37,9 @@ Tanımdaki 3. madde bütün bağıntılar üzerinden niceleme yapar ve bunların
 
 ::: proof
 Her madde $A$ üzerinde tümevarımla yapılır.
-1. $X$ için bu, $\rho X$ bir bağıntı olduğundan doğrudur. $(f, g) \in [\![A \to B]\!]\rho$ ve $f =_\beta f'$, $g =_\beta g'$ ise $f'\,a =_\beta f\,a$ ve $g'\,b =_\beta g\,b$ olur; böylece $B$ için tümevarım hipotezi $(f'\,a, g'\,b) \in [\![B]\!]\rho$ verir. $\forall$ durumu, $f'\,[B] =_\beta f\,[B]$ ile aynıdır.
+1. $X$ için bu, $\rho X$ bir bağıntı olduğundan doğrudur. $(f, g) \in [\![A \to B]\!]\rho$ ve $f =_\beta f'$, $g =_\beta g'$ ise $f'\,a =_\beta f\,a$ ve $g'\,b =_\beta g\,b$ olur; böylece $B$ için tümevarım hipotezi $(f'\,a, g'\,b) \in [\![B]\!]\rho$ verir. $\forall$ durumu da aynıdır; burada $f'\,[B] =_\beta f\,[B]$ kullanılır.
 2. Bir tipin bağıntısı yalnızca $\rho$'nun o tipin serbest değişkenlerindeki değerlerine bağlıdır.
-3. $A = X$ için iki taraf da $[\![B]\!]\rho$'dur; başka bir değişken için ikisi de o değişkenin değeridir. $\to$ durumu tümevarım hipotezinden çıkar. $A = \forall Y.D$ için $Y$'yi, $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ ve $Y \notin \operatorname{FTV}(B)$ olacak biçimde yeniden adlandırın. O zaman $A[X := B] = \forall Y.D[X := B]$ olur ve her $R$ için tümevarım hipotezi $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$ verir. 2. madde gereğince $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$ olur ve $X \ne Y$ olduğundan iki güncelleme sıra değiştirir.
+3. $A = X$ için iki taraf da $[\![B]\!]\rho$'dur; başka bir değişken için ikisi de o değişkenin değeridir. $\to$ durumu tümevarım hipotezinden çıkar. $A = \forall Y.D$ için $Y$'yi, $Y \ne X$, $Y \notin \operatorname{dom}(\rho)$ ve $Y \notin \operatorname{FTV}(B)$ olacak biçimde yeniden adlandırın. O zaman $A[X := B] = \forall Y.D[X := B]$ olur ve her $R$ için tümevarım hipotezi $[\![D[X := B]]\!]\rho[Y \mapsto R] = [\![D]\!]\rho[Y \mapsto R][X \mapsto [\![B]\!]\rho[Y \mapsto R]]$ verir. 2. madde gereğince $[\![B]\!]\rho[Y \mapsto R] = [\![B]\!]\rho$ olur ve $X \ne Y$ olduğundan iki güncelleme değişmelidir.
 :::
 
 ## Soyutlama teoremi
@@ -78,7 +78,7 @@ $\vdash M : \forall X.X \to X$ ise, her $B$ kapalı tipi ve $B$ tipinin her kapa
 
 Bölüm 6'daki normalleşme ile, @prop:sysf-booleans önermesindeki gibi, normal biçimlerden ikinci bir ispat da vardır.
 
-$\forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ tipindeki bir $r$ terimi, listeleri elemanlarına bakmadan yeniden düzenler: elemanları atabilir, kopyalayabilir ya da sırasını değiştirebilir, ama bunu her tipte aynı biçimde yapar. Bu yüzden $\mathrm{map}$ ile sıra değiştirir. $B$ tipinin kapalı $b_1, \dots, b_n$ terimleri için standart liste $[b_1, \dots, b_n]_B$, $\mathrm{cons}\,[B]\,b_1\,(\cdots (\mathrm{cons}\,[B]\,b_n\,(\mathrm{nil}\,[B])) \cdots)$ terimidir.
+$\forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ tipindeki bir $r$ terimi, listeleri elemanlarına bakmadan yeniden düzenler: elemanları atabilir, kopyalayabilir ya da sırasını değiştirebilir, ama bunu her tipte aynı biçimde yapar. Bu yüzden $\mathrm{map}$ ile değişmelidir. $B$ tipinin kapalı $b_1, \dots, b_n$ terimleri için standart liste $[b_1, \dots, b_n]_B$, $\mathrm{cons}\,[B]\,b_1\,(\cdots (\mathrm{cons}\,[B]\,b_n\,(\mathrm{nil}\,[B])) \cdots)$ terimidir.
 
 ::: proposition prop:sysf-map (Listelerin bedava teoremi)
 $\vdash r : \forall X.\mathrm{List}\,X \to \mathrm{List}\,X$ olsun, $f$, $B \to C$ tipinin kapalı bir terimi olsun ve $l = [b_1, \dots, b_n]_B$, $l' = [f\,b_1, \dots, f\,b_n]_C$ olsun. O zaman

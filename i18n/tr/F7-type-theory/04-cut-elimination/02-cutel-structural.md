@@ -52,7 +52,7 @@ Madde 1'i $h$ üzerinde tümevarımla ispatlarız. Diğer maddelerin ispatları 
 Son kural $A \wedge B$ üzerinde işleyen $\mathrm{L}{\wedge}$ ise öncülü $\Gamma, A, B \Rightarrow C$ olur ve bunun yüksekliği $h - 1$ olan bir türetimi vardır. Son kural $\mathrm{Ax}$ ise $C$, sol tarafın bir atomudur. Bu atom $A \wedge B$ olmadığından $C$, $\Gamma$ içindedir ve $\Gamma, A, B \Rightarrow C$ de bir aksiyomdur. Son kural $\mathrm{L}{\bot}$ ise $\bot$, $\Gamma$ içindedir ve aynı sonuç geçerlidir. Diğer her durumda kural sağ tarafta ya da $\Gamma$'nın bir formülü üzerinde işler ve öncüllerinin her birinin solunda $A \wedge B$ bulunur. Bunun nedeni, bir sol kuralın yalnızca esas formülünü kaldırması ve $\mathrm{L}{\to}$ kuralının sol öncülünün hiçbir şey kaldırmamasıdır. Öncüllerin yükseklikleri $h$'den küçüktür. Bu yüzden tümevarım hipotezi, her birinde $A \wedge B$ yerine $A, B$ koyar ve yükseklik artmaz. Aynı kural da yüksekliği en çok $h$ olan $\Gamma, A, B \Rightarrow C$ sekuentini verir.
 :::
 
-Madde 2 ve 3 için `InvOr` ve `InvImpL` fonksiyonları, madde 1 için `InvAnd` ile aynı biçimdedir. Aşağıda `InvAnd` ile, zayıflatma yapması gereken madde 4 için `InvImpR` fonksiyonu verilmiştir:
+Madde 2 ve 3 için `InvOr` ve `InvImpL` fonksiyonları, madde 1 için `InvAnd` ile aynı biçimdedir. Aşağıda `InvAnd` ile, madde 4 için olan ve zayıflatma yapması gereken `InvImpR` fonksiyonu verilmiştir:
 
 ```go file=examples/F7/seq/admissible.go region=cutel-invert
 // InvAnd turns a derivation of Γ, A ∧ B ⇒ C into one of Γ, A, B ⇒ C, no higher (prop:cutel-inversion).
@@ -106,7 +106,7 @@ $A = B \vee D$ ise öncüller $\Gamma, A, B \Rightarrow C$ ve $\Gamma, A, D \Rig
 
 $A = B \to D$ ise öncüller $\Gamma, A, A \Rightarrow B$ ve $\Gamma, A, D \Rightarrow C$ sekuentleridir. Birincisi böyledir, çünkü $\mathrm{L}{\to}$ kuralının sol öncülü iki kopyayı da korur. Tümevarım hipotezi birinciyi $\Gamma, A \Rightarrow B$ sekuentine çevirir. Terslenme (madde 3) ikinciyi $\Gamma, D, D \Rightarrow C$ sekuentine, tümevarım hipotezi de $\Gamma, D \Rightarrow C$ sekuentine çevirir. Sonra $\mathrm{L}{\to}$ kuralı $\Gamma, A \Rightarrow C$ sekuentini verir.
 
-$A$ bir atom ya da $\bot$ ise durum burada ortaya çıkamaz, çünkü hiçbir kural solda bir atom ya da $\bot$ üzerinde işlemez. Her durumda yeni türetimin yüksekliği en çok $h$'dir.
+$A$'nın bir atom ya da $\bot$ olduğu durum burada ortaya çıkamaz, çünkü hiçbir kural solda bir atom ya da $\bot$ üzerinde işlemez. Her durumda yeni türetimin yüksekliği en çok $h$'dir.
 :::
 
 İspat bir programdır. `Contract` fonksiyonu onu durum durum izler.

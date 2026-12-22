@@ -16,7 +16,7 @@ Lean'in evrenleri, @sec:univ-sizes kısmında söylendiği gibi erişilemez kard
 
 Werner'in teoremlerine, onun öngördüğü Teorem 20'ye ve @sec:tstr-strength kısmındaki Carneiro'nun iddiasına göre iki temel iç içe geçer: her $\mathsf{ZFC}_n$ bir $\mathrm{CIC}_m$'nin altındadır ve her $\mathrm{CIC}_m$ bir $\mathsf{ZFC}_n$'nin altındadır. Bu yüzden hiçbir hiyerarşi, bütün olarak alındığında öbüründen güçlü değildir ve seçim çoğunlukla işin biçimiyle ilgilidir.
 
-Küme teorisi, kümeler evreninin incelenmesine uygundur: büyük kardinaller, zorlama yöntemi ve F3'ün bağımsızlık sonuçları. Tip teorisi, bir makinenin denetlediği ispatlara uygundur. Mathlib ikisini de kullanır: tip teorisinde yazılmıştır ve `ZFSet`, içinde küme teorisinin bir modelini verir.
+Küme teorisi, kümeler evreninin incelenmesine uygundur: büyük kardinaller, zorlama yöntemi ve F3'ün bağımsızlık sonuçları. Tip teorisi, bir makinenin denetlediği ispatlara uygundur. Mathlib ikisini de kullanır: tip teorisinde yazılmıştır ve `ZFSet`, tip teorisinin içinde küme teorisinin bir modelini verir.
 
 ::: check chk:tstr-link-f3
 1. Lean evrenlerinin hiyerarşisi neden F3'teki anlamda kümülatif değildir?

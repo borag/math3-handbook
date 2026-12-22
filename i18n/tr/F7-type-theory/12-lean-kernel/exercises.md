@@ -23,7 +23,7 @@ Lean kullanmadan, `theorem t1 (p q : Prop) (hp : p) : p ∨ q := Or.inl hp` ve `
 :::
 
 ::: exercise exr:lkern-eta-pair {level=2}
-`p : Nat × Nat` için `p ≡ (p.1, p.2)` eşitliğini ispatlayan @def:lkern-defeq adımlarını ve `(fun q : Nat × Nat => q) ≡ (fun q => (q.1, q.2))` eşitliğini ispatlayan adımları sıralayın. Hangi adım fonksiyonlar için η, hangisi yapılar için η ister?
+`p : Nat × Nat` için `p ≡ (p.1, p.2)` eşitliğini ispatlayan @def:lkern-defeq adımlarını ve `(fun q : Nat × Nat => q) ≡ (fun q => (q.1, q.2))` eşitliğini ispatlayan adımları listeleyin. Hangi adım fonksiyonlar için η, hangisi yapılar için η ister?
 :::
 
 ::: exercise exr:lkern-axioms-std {level=2}
@@ -31,7 +31,7 @@ Lean kullanmadan, `theorem t1 (p q : Prop) (hp : p) : p ∨ q := Or.inl hp` ve `
 :::
 
 ::: exercise exr:lkern-funext-steps {level=2}
-`f := fun n : Nat => 0 + n` ve `g := fun n : Nat => n` olsun, `h : ∀ n, f n = g n` de `Nat.zero_add` ispatı olsun. `f` ve `g` tanımsal olarak eşit midir? `funext h` terimini @thm:lkern-funext içindeki gibi yazın ve çekirdeğin tipinin `f = g` olduğunu denetlerken izlediği adımları sıralayın.
+`f := fun n : Nat => 0 + n` ve `g := fun n : Nat => n` olsun, `h : ∀ n, f n = g n` de `Nat.zero_add` ispatı olsun. `f` ve `g` tanımsal olarak eşit midir? `funext h` terimini @thm:lkern-funext içindeki gibi yazın ve çekirdeğin, bu terimin tipinin `f = g` olduğunu denetlerken izlediği adımları listeleyin.
 :::
 
 ::: exercise exr:lkern-quot-iota {level=2}
@@ -73,11 +73,11 @@ Aşağıdaki satırlar `Tiny.lean` dosyasının dışa aktarımının bir parça
 :::
 
 ::: exercise exr:lkern-axiom-closure-go {level=3}
-@alg:lkern-axioms algoritmasının bir dışa aktarımın her $d$ bildirimine @def:lkern-axiom-dependency içindeki $D(d)$ kümesini verdiğini ispatlayın. Tarjan yönteminin her güçlü bağlantılı bileşeni, kenarlarının gittiği bileşenlerden sonra bitirdiği olgusunu kullanın.
+@alg:lkern-axioms algoritmasının bir dışa aktarımın her $d$ bildirimine @def:lkern-axiom-dependency içindeki $D(d)$ kümesini verdiğini ispatlayın. Tarjan yönteminin her güçlü bağlantılı bileşeni, ayrıtlarının gittiği bileşenlerden sonra bitirdiği olgusunu kullanın.
 :::
 
 ::: exercise exr:lkern-eta-structure-proof {level=3}
-@prop:lkern-eta-structure ispatı, denetimin adım 9'a $t$ ile, olduğu gibi ulaştığını varsayar. Önermeyi, başı bir tanım olan bir $t$ terimi için, denetimin $t$ üzerinde attığı δ-adımlarının sayısı üzerinden tümevarımla ispatlayın. Zayıf baş normal biçimi bir kurucu uygulaması $S.\mathrm{mk}\,\vec{p}\,\vec{a}$ olan bir $t$ için de ispatlayın.
+@prop:lkern-eta-structure ispatı, denetimin adım 9'a $t$ hiç değişmeden ulaştığını varsayar. Önermeyi, başı bir tanım olan bir $t$ terimi için, denetimin $t$ üzerinde attığı δ-adımlarının sayısı üzerinden tümevarımla ispatlayın. Zayıf baş normal biçimi bir kurucu uygulaması $S.\mathrm{mk}\,\vec{p}\,\vec{a}$ olan bir $t$ için de ispatlayın.
 :::
 
 ::: exercise exr:lkern-diaconescu1975 {level=4 source=diaconescu1975}

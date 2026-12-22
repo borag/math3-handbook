@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F1, bir fonksiyonu bir çift kümesi, yani grafiği olarak tanımladı (@def:function). Günlük çalışmada bir fonksiyon çoğu zaman bir kuraldır: “karesini alın ve bir ekleyin”.
+F1, bir fonksiyonu bir ikililer kümesi, yani grafiği olarak tanımladı (@def:function). Günlük çalışmada bir fonksiyon çoğu zaman bir kuraldır: “karesini alın ve bir ekleyin”.
 
 ## Fonksiyon ve değeri
 

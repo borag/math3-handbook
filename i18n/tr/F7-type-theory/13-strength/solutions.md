@@ -35,13 +35,13 @@ reviewed_by: ""
 
 ::: answer chk:tstr-link-f3
 1. F3'te $\alpha < \beta$ için $V_\alpha \subseteq V_\beta$ olur, bu yüzden düşük bir aşamadaki bir küme her üst aşamanın elemanıdır. Lean'de her terimin tek bir tipi vardır, bu yüzden `A : Type 0` tipi `Type 1`'in bir terimi değildir. `ULift` dönüşümü onun `Type 1` içinde bir kopyasını yapar.
-2. Evet. Belirtilmiş olan @prop:tstr-lean-zfc gereğince, üç evrenli Lean, $\mathsf{ZFC}_1$'in bir kodlaması ile $\mathrm{Con}_{\mathsf{ZFC}_1}$'i ispatlar ve kodlama, Lean'in üç aksiyomundan başka aksiyom gerektirmez. Lean'in evrenleri erişilemez kardinalin yerini alır.
+2. Evet. İspatsız verilen @prop:tstr-lean-zfc gereğince, üç evrenli Lean, $\mathsf{ZFC}_1$'in bir kodlaması ile $\mathrm{Con}_{\mathsf{ZFC}_1}$'i ispatlar ve kodlama, Lean'in üç aksiyomundan başka aksiyom gerektirmez. Lean'in evrenleri erişilemez kardinalin yerini alır.
 :::
 
 ## Çözümler
 
 ::: solution exr:tstr-two-sets
-$X$ üzerindeki bir $f$ fonksiyonunu $f(0)\,f(1)$ listesi olarak yazın. O zaman $[\![o \to o]\!]$ kümesinin dört elemanı vardır: $00$, $10$, $01$ ve $11$. Bunlar sırasıyla sabit $0$, yer değiştirme, birim ve sabit $1$ fonksiyonlarıdır. $[\![o \times o]\!]$ kümesinin dört çifti vardır: $(0, 0)$, $(0, 1)$, $(1, 0)$ ve $(1, 1)$. Buradan $|[\![(o \to o) \times o]\!]| = 4 \cdot 2 = 8$ olur. $[\![o + o]\!]$ kümesinin dört elemanı vardır: $\mathrm{inl}\,0$, $\mathrm{inl}\,1$, $\mathrm{inr}\,0$ ve $\mathrm{inr}\,1$. Bu yüzden $|[\![o \to o + o]\!]| = 4^2 = 16$ olur.
+$X$ üzerindeki bir $f$ fonksiyonunu $f(0)\,f(1)$ listesi olarak yazın. O zaman $[\![o \to o]\!]$ kümesinin dört elemanı vardır: $00$, $10$, $01$ ve $11$. Bunlar sırasıyla sabit $0$, yer değiştirme, birim ve sabit $1$ fonksiyonlarıdır. $[\![o \times o]\!]$ kümesinin dört ikilisi vardır: $(0, 0)$, $(0, 1)$, $(1, 0)$ ve $(1, 1)$. Buradan $|[\![(o \to o) \times o]\!]| = 4 \cdot 2 = 8$ olur. $[\![o + o]\!]$ kümesinin dört elemanı vardır: $\mathrm{inl}\,0$, $\mathrm{inl}\,1$, $\mathrm{inr}\,0$ ve $\mathrm{inr}\,1$. Bu yüzden $|[\![o \to o + o]\!]| = 4^2 = 16$ olur.
 :::
 
 ::: solution exr:tstr-stuck-double
@@ -56,11 +56,11 @@ Tur 1 durur ve hiçbir `Nat.succ` saymaz. `double n` terimi `Nat.add n n` biçim
 :::
 
 ::: solution exr:tstr-stronger
-$\mathsf{PA}_2$, Peano aritmetiğinden daha güçlüdür. Bölüm 6'daki @fig:girsn-strength gösterdiği gibi, Peano aritmetiği T sistemindeki bütün terimlerin normalleşmesinin $\mathrm{Con}_{\mathsf{PA}}$'yı gerektirdiğini ispatlar. Tait'in bu normalleşme ispatı (@exr:stlc-tait1967), bütün $A$ tipleri için $\mathrm{Red}_A$ kümelerini aynı anda kullanır. Bunları $\mathsf{PA}_2$ içinde kavrama tek bir çiftler kümesi olarak verir. Bu yüzden $\mathsf{PA}_2$, $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlar.
+$\mathsf{PA}_2$, Peano aritmetiğinden daha güçlüdür. Bölüm 6'daki @fig:girsn-strength gösterdiği gibi, Peano aritmetiği T sistemindeki bütün terimlerin normalleşmesinin $\mathrm{Con}_{\mathsf{PA}}$'yı gerektirdiğini ispatlar. Tait'in bu normalleşme ispatı (@exr:stlc-tait1967), bütün $A$ tipleri için $\mathrm{Red}_A$ kümelerini aynı anda kullanır. Bunları $\mathsf{PA}_2$ içinde kavrama tek bir ikililer kümesi olarak verir. Bu yüzden $\mathsf{PA}_2$, $\mathrm{Con}_{\mathsf{PA}}$'yı ispatlar.
 
 $\mathsf{ZFC}_1$, ZFC'den daha güçlüdür. @thm:cum-inaccessible-model gereğince erişilemez bir $\kappa$ için $V_\kappa$, ZFC'nin bir modelidir, bu yüzden $\mathsf{ZFC}_1$, $\mathrm{Con}_{\mathsf{ZFC}}$'yi ispatlar.
 
-Lean, ZFC'den daha güçlüdür; bu, belirtilmiş olan @prop:tstr-lean-zfc ile görülür.
+Lean, ZFC'den daha güçlüdür; bu, ispatsız verilen @prop:tstr-lean-zfc ile görülür.
 
 Üçüncü hâlin olmazlığı ve TTDA ile $\mathrm{CIC}_3$, Werner'in Teorem 20'sine göre $n = 1$ ile $\mathsf{ZFC}_1$'i kodlar. Werner bunu öngörür, bu yüzden $\mathrm{CIC}_3$ en az $\mathsf{ZFC}_1$ kadar güçlü olurdu. Carneiro kodlamayı, $\mathrm{CIC}_3$ içinde $\mathrm{Con}_{\mathsf{ZFC}_1}$'in bir ispatı olarak okur ve bu iddia $\mathrm{CIC}_3$'ü daha güçlü yapar [@carneiro2019]. Madde 1, $n = 3$ ile onu yukarıdan sınırlar: $\mathsf{ZFC}_2$ tutarlıysa $\mathrm{CIC}_3$ de tutarlıdır.
 :::
@@ -92,7 +92,7 @@ $k = 3$ için koşullar $m \ge 2$ ve $1$, $2$, $3$'ün $n - m$'yi bölmesidir, y
 ::: solution exr:tstr-existence
 @thm:cic-sn gereğince $p$, aynı tipte kapalı bir normal terime indirgenir. @thm:tstr-canonicity ispatındaki şekil lemması gereğince bu terim, $m : \mathrm{Nat}$ ve $q : \mathrm{Nat.add}\,m\,m = \underline{6}$ olmak üzere $\mathrm{Exists.intro}\,m\,q$ biçimindedir. $m$ terimi kapalı ve normaldir, bu yüzden bir $\underline{j}$ sayı terimidir. $q$ ispatı `Eq` tipinden kapalı bir normal terimdir, dolayısıyla $\mathrm{Eq.refl}$'dir ve tipi $\mathrm{Nat.add}\,\underline{j}\,\underline{j} \equiv \underline{6}$ olmasını zorunlu kılar. Kanoniklik gereğince bu yalnızca $j = 3$ için doğrudur. Yani program $p$'yi normalleştirir ve `Exists.intro`'nun ilk argümanını okur; bu argüman $\underline{3}$'tür.
 
-Program hesabın dışında çalışır: `Exists` özyineleyicisi yalnızca `Prop` içine eler, bu yüzden hesabın hiçbir terimi $m$'yi çıkaramaz. `Classical.choice` ile $p$'nin normal biçimi, @prop:tstr-choice-breaks-canonicity içindeki gibi bir aksiyomda takılabilir: ana öncülünün başında aksiyom bulunan bir özyineleyici. O zaman terim $\mathrm{Exists.intro}\,m\,q$ biçiminde değildir ve programın okuyacağı bir tanık yoktur.
+Program hesabın dışında çalışır: `Exists` özyineleyicisi yalnızca `Prop` içine eleme yapar, bu yüzden hesabın hiçbir terimi $m$'yi çıkaramaz. `Classical.choice` ile $p$'nin normal biçimi, @prop:tstr-choice-breaks-canonicity içindeki gibi bir aksiyomda takılabilir: ana öncülünün başında aksiyom bulunan bir özyineleyici. O zaman terim $\mathrm{Exists.intro}\,m\,q$ biçiminde değildir ve programın okuyacağı bir tanık yoktur.
 :::
 
 ::: solution exr:tstr-sound-compute
@@ -131,13 +131,13 @@ $u$, $\mathbb{N}$ tipinden kapalı bir normal terim olsun ve $h$ bir uygulama ol
 
 T sisteminin her tipli terimi @exr:stlc-tait1967 gereğince güçlü normalleşendir ve indirgeme tipleri ile kapalılığı korur. Bu yüzden $\mathbb{N}$ tipinden her kapalı terim bir sayı terimine indirgenir. T sisteminin konfluentliği sayı terimini tek yapar.
 
-Tek bir kapalı $t$ terimi için Peano aritmetiği, $t$'nin her alt teriminin indirgenebilirliğini ispatlar, çünkü $t$'nin sonlu sayıda tipi vardır ve bu tipler için $\mathrm{Red}_A$ kümeleri sabit formüllerle verilir. Yani $t$'nin bir sayı terimine indirgendiğini ispatlar. Bunu bütün kapalı terimler için aynı anda ispatladığını varsayın. O zaman $i$'yi, $t_i\,\underline{i}$'nin sayı teriminden bir fazlasına gönderen $d$ fonksiyonu, ispatlanabilir biçimde toplam olurdu. Burada $t_i$, kodu $i$ olan $\mathbb{N} \to \mathbb{N}$ tipli kapalı terimdir. @thm:indt-system-t-pa gereğince bir $t_j$, $d$'yi tanımlar ve o zaman $d(j)$ hem $t_j\,\underline{j}$'nin sayı terimi hem de ondan bir fazlası olur.
+Tek bir kapalı $t$ terimi için Peano aritmetiği, $t$'nin her alt teriminin indirgenebilirliğini ispatlar, çünkü $t$'nin sonlu sayıda tipi vardır ve bu tipler için $\mathrm{Red}_A$ kümeleri sabit formüllerle verilir. Yani $t$'nin bir sayı terimine indirgendiğini ispatlar. Bunu bütün kapalı terimler için aynı anda ispatladığını varsayın. O zaman $i$'yi, $t_i\,\underline{i}$'nin sayı teriminden bir fazlasına gönderen $d$ fonksiyonunun tam olduğu ispatlanabilirdi. Burada $t_i$, kodu $i$ olan $\mathbb{N} \to \mathbb{N}$ tipli kapalı terimdir. @thm:indt-system-t-pa gereğince bir $t_j$, $d$'yi tanımlar ve o zaman $d(j)$ hem $t_j\,\underline{j}$'nin sayı terimi hem de ondan bir fazlası olur.
 :::
 
 ::: solution exr:tstr-set-model-sums
 $[\![A \times B]\!] = [\![A]\!] \times [\![B]\!]$ ve $[\![A + B]\!] = (\{0\} \times [\![A]\!]) \cup (\{1\} \times [\![B]\!])$ olarak okuyun. Değerler $[\![\langle M, N \rangle]\!]\rho = ([\![M]\!]\rho, [\![N]\!]\rho)$ biçimindedir. $[\![\mathrm{fst}\,M]\!]\rho$ ve $[\![\mathrm{snd}\,M]\!]\rho$, $[\![M]\!]\rho$'nun birinci ve ikinci bileşenidir; $[\![\mathrm{inl}\,M]\!]\rho = (0, [\![M]\!]\rho)$ ve $[\![\mathrm{inr}\,M]\!]\rho = (1, [\![M]\!]\rho)$'dur. $\mathrm{case}\,M\,\mathrm{of}\,\mathrm{inl}\,x \Rightarrow N_1 \mid \mathrm{inr}\,y \Rightarrow N_2$ için değer, $[\![M]\!]\rho = (0, a)$ ise $[\![N_1]\!]\rho[x \mapsto a]$, $[\![M]\!]\rho = (1, b)$ ise $[\![N_2]\!]\rho[y \mapsto b]$'dir.
 
-Madde 1 aynı tümevarımla genişler: her yeni terimin değeri tipinin kümesindedir. Yerine koyma lemması da tümevarımla genişler. Yeni biçimlerde iki taraf da parçaların değerlerine aynı işlemi uygular ve bir case içinde $x$ ile $y$ bağlı değişkenleri λ'daki gibi ele alınır. O zaman β-kuralları sağlanır: $[\![\mathrm{fst}\,\langle M, N \rangle]\!]\rho$, $([\![M]\!]\rho, [\![N]\!]\rho)$ çiftinin ilk bileşenidir, yani $[\![M]\!]\rho$'dur; $\mathrm{snd}$ için de aynıdır. $\mathrm{inl}\,M$ üzerinde bir case için değer $[\![N_1]\!]\rho[x \mapsto [\![M]\!]\rho]$'dur ve yerine koyma lemması gereğince bu, $[\![N_1[x := M]]\!]\rho$'dur. $\mathrm{inr}\,M$ üzerindeki case de aynıdır. Bir terimin içindeki bir adım, teoremin ispatındaki gibi değeri korur.
+Madde 1 aynı tümevarımla genişler: her yeni terimin değeri tipinin kümesindedir. Yerine koyma lemması da tümevarımla genişler. Yeni biçimlerde iki taraf da parçaların değerlerine aynı işlemi uygular ve bir case içinde $x$ ile $y$ bağlı değişkenleri λ'daki gibi ele alınır. O zaman β-kuralları sağlanır: $[\![\mathrm{fst}\,\langle M, N \rangle]\!]\rho$, $([\![M]\!]\rho, [\![N]\!]\rho)$ ikilisinin ilk bileşenidir, yani $[\![M]\!]\rho$'dur; $\mathrm{snd}$ için de aynıdır. $\mathrm{inl}\,M$ üzerinde bir case için değer $[\![N_1]\!]\rho[x \mapsto [\![M]\!]\rho]$'dur ve yerine koyma lemması gereğince bu, $[\![N_1[x := M]]\!]\rho$'dur. $\mathrm{inr}\,M$ üzerindeki case de aynıdır. Bir terimin içindeki bir adım, teoremin ispatındaki gibi değeri korur.
 :::
 
 ::: solution exr:tstr-em-model
@@ -147,7 +147,7 @@ Bu, Diaconescu teoremi ile uyumludur. @thm:lkern-diaconescu gereğince `propext`
 :::
 
 ::: solution exr:tstr-quot-stuck
-Terimin tipi `Nat`'tır, çünkü `fun _ _ => Nat` motifi sabittir, ve terim kapalıdır. `Eq.rec` üzerinde bir ι-adımı, ana öncül `h`'nin `Eq.refl`'e indirgenmesini ister. `h`'nin başı, indirgeme kuralı olmayan bir aksiyom olan `Quot.sound`'dur, bu yüzden `h`, `Eq.refl`'e indirgenmez. Lean, iki indeks tanımsal olarak eşitse de, yani `Quot.mk r true ≡ Quot.mk r false` ise de ι-adımını kabul eder. `Quot.mk`'nin indirgeme kuralı yoktur, bu yüzden bu iki terim ancak `true ≡ false` ise eşittir. Bunlar `Bool`'un farklı kurucularıdır, dolayısıyla @thm:cic-confluence teoreminin 1. maddesi gereğince eşit değildir. Yani terim, başında `Eq.rec` olacak biçimde takılır ve @prop:tstr-choice-breaks-canonicity ispatındaki gibi bir sayı terimiyle ortak indirgenmişi yoktur.
+Terimin tipi `Nat`'tır, çünkü `fun _ _ => Nat` motifi sabittir, ve terim kapalıdır. `Eq.rec` üzerinde bir ι-adımı, ana öncül `h`'nin `Eq.refl`'e indirgenmesini ister. `h`'nin başı, indirgeme kuralı olmayan bir aksiyom olan `Quot.sound`'dur, bu yüzden `h`, `Eq.refl`'e indirgenmez. Lean, iki indis tanımsal olarak eşitse de, yani `Quot.mk r true ≡ Quot.mk r false` ise de ι-adımını kabul eder. `Quot.mk`'nin indirgeme kuralı yoktur, bu yüzden bu iki terim ancak `true ≡ false` ise eşittir. Bunlar `Bool`'un farklı kurucularıdır, dolayısıyla @thm:cic-confluence teoreminin 1. maddesi gereğince eşit değildir. Yani terim, başında `Eq.rec` olacak biçimde takılır ve @prop:tstr-choice-breaks-canonicity ispatındaki gibi bir sayı terimiyle ortak indirgenmiş hâli yoktur.
 
 Lean 4.36.0'da, terime `q` adı verildiğinde, `#reduce q` `h ▸ 5` yazdırır ve `#print axioms q` `[Quot.sound]` listeler. `q = 5` için `rfl` ispatı tip uyuşmazlığıyla başarısız olur ve `decide`, `q.beq 5` içinde takılır. @sec:tstr-canonicity içindeki gibi önerme yine de doğrudur:
 
@@ -165,7 +165,7 @@ example : q = 5 := by simp [q]
 ::: solution exr:tstr-infinite-faithful
 $x_0, x_1, x_2, \ldots$, $X$'in farklı elemanları olsun; $X$ sonsuz olduğu için bunlar vardır. Her $i$ için $f(x_i) = x_{i+1}$ ve diğer elemanlar için $f(x) = x$ olsun. O zaman $f^m(x_0) = x_m$ ve $f^n(x_0) = x_n$ olur ve $m \ne n$ için $x_m \ne x_n$'dir. Yani $f \mapsto f^m$ ve $f \mapsto f^n$ değerleri $f$'de farklıdır.
 
-$N$ tipinden iki kapalı terim βη-eşitse, @thm:tstr-set-model gereğince her $X$ üzerinde aynı değere sahiptir. Karşıtı için, @lem:stlc-closed-normal gereğince $N$ tipinden her kapalı terim bir $\overline{n}$ sayı terimine ya da $\lambda f{:}o \to o.f$ terimine β-eşittir ve sonuncusu $\overline{1}$ teriminin η-indirgenmişidir. Yani her terim bir sayı terimine βη-eşittir. İki terim, $m < n$ olmak üzere $\overline{m}$ ve $\overline{n}$'ye βη-eşit olsun. $k = m + 2$ elemanlı bir küme üzerinde $m < k - 1$ olur, dolayısıyla @prop:tstr-finite-model gereğince iki değer farklıdır. Yani her sonlu $X$ üzerinde aynı değere sahip terimler βη-eşittir.
+$N$ tipinden iki kapalı terim βη-eşitse, @thm:tstr-set-model gereğince her $X$ üzerinde aynı değere sahiptir. Karşıtı için, @lem:stlc-closed-normal gereğince $N$ tipinden her kapalı terim bir $\overline{n}$ sayı terimine ya da $\lambda f{:}o \to o.f$ terimine β-eşittir ve sonuncusu $\overline{1}$ teriminin η-indirgenmiş hâlidir. Yani her terim bir sayı terimine βη-eşittir. İki terim, $m < n$ olmak üzere $\overline{m}$ ve $\overline{n}$'ye βη-eşit olsun. $k = m + 2$ elemanlı bir küme üzerinde $m < k - 1$ olur, dolayısıyla @prop:tstr-finite-model gereğince iki değer farklıdır. Yani her sonlu $X$ üzerinde aynı değere sahip terimler βη-eşittir.
 :::
 
 ::: solution exr:tstr-werner1997

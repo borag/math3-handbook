@@ -3,7 +3,7 @@
 'the motive': 'motif'
 'a case for nil': 'nil durumu'
 'a case for cons': 'cons durumu'
-'the major premise': 'büyük öncül'
+'the major premise': 'ana öncül'
 'arguments of cons': 'cons argümanları'
 'hypothesis for tail': 'tail hipotezi'
 'motive at cons': 'cons''ta motif'

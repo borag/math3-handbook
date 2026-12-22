@@ -36,10 +36,10 @@ Bir düzey `zero`, `succ u`, `max u v`, `imax u v`, bir parametre `param p` ya d
 `fun (f : N → N) (x : N) => f (f x)`, küçük bir dosyadaki `twice` tanımının değeridir ve @sec:lkern-print-axioms kısmı bu dosyayı dışa aktarır. Bu değerde her `f`, `bvar 1` ve `x`, `bvar 0` olur, çünkü bir de Bruijn indisi, bir değişkenle kendi bağlayıcısı arasındaki bağlayıcıları sayar. @fig:lkern-expr ile gösterilen ağaç, `lkern -tree twice` komutunun yazdırdığı ağaçtır. `N → N` oku, gövdesi kendi değişkenini kullanmayan bir Π-tipidir ve bağlayıcı adını ayrıntılandırıcı uydurmuştur.
 
 ::: figure fig:lkern-expr {fig=f7-lkern-expr width=1.0}
-`fun (f : N → N) (x : N) => f (f x)` ifadesinin çekirdek ifadesi olarak ağaç. Her düğüm `Lean.Expr`'in bir kurucusudur. `f`'nin `N → N` tipi bir `forallE` düğümüdür. Her bağlı değişken, altında adı yazılı olan bağlayıcısının renginde çizilir.
+`fun (f : N → N) (x : N) => f (f x)` ifadesinin çekirdek ifadesi, bir ağaç olarak. Her düğüm `Lean.Expr`'in bir kurucusudur. `f`'nin `N → N` tipi bir `forallE` düğümüdür. Her bağlı değişken, altında adı yazılı olan bağlayıcısının renginde çizilir.
 :::
 
-Ayrıntılandırıcı, her sabitin gösterimini, tip sınıflarını ve düzeylerini açıkça yazar. Kaynaktaki her sayı terimi, `OfNat.ofNat` ifadesinin bir literale uygulanması olur (@exr:lkern-expr-succ).
+Ayrıntılandırıcı, gösterimi, tip sınıflarını ve her sabitin düzeylerini açıkça yazar. Kaynaktaki her sayı terimi, `OfNat.ofNat` ifadesinin bir literale uygulanması olur (@exr:lkern-expr-succ).
 
 ## Ortam
 

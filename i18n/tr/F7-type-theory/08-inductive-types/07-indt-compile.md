@@ -38,7 +38,7 @@ $$ g\,l \equiv F\,l\,b_l. $$
 $\mathit{go}\,(x :: t)$'nin ikinci bileşeninin tipi $\mathrm{motive}\,t \times \mathrm{List.below}\,t$ olur. Bu tip bir ι-adımıyla $\mathrm{List.below}\,(x :: t)$ olur, yani tanımın bir tipi vardır. $\mathit{go}\,l \equiv \langle g\,l, b_l \rangle$ eşitliğini $l$'nin uzunluğu üzerinde tümevarımla ispatlayın. $[\,]$ için ι-kuralı $\mathit{go}\,[\,] \equiv \langle F\,[\,]\,(), () \rangle$ verir. Bunun ilk bileşeni $g\,[\,]$'dir ve $b_{[\,]} = ()$'dir. $x :: t$ için ι-kuralı $\mathit{go}\,(x :: t) \equiv \langle F\,(x :: t)\,(\mathit{go}\,t), \mathit{go}\,t \rangle$ verir ve hipoteze göre $\mathit{go}\,t \equiv \langle g\,t, b_t \rangle = b_{x :: t}$'dir. Böylece ilk bileşen $g\,(x :: t) \equiv F\,(x :: t)\,b_{x :: t}$, ikinci bileşen $b_{x :: t}$ olur.
 :::
 
-Dolayısıyla özyinelemeli çağrıları argümanın kuyruklarına düşen bir tanım, uygun bir $F$ için $g$ olur. $k$-inci kuyruğa yapılan bir çağrı, ikinci bileşene $k - 1$ adım indikten sonra $b$'nin ilk bileşeninı okur. Lean `List.brecOn`'u bu yolla kurar. Şu tanım için
+Dolayısıyla özyinelemeli çağrıları argümanın kuyruklarına düşen bir tanım, uygun bir $F$ için $g$ olur. $k$-inci kuyruğa yapılan bir çağrı, ikinci bileşene $k - 1$ adım indikten sonra $b$'nin ilk bileşenini okur. Lean `List.brecOn`'u bu yolla kurar. Şu tanım için
 
 ```lean
 def alt : List Int → Int
@@ -78,7 +78,7 @@ Altındaki bütün elemanlar erişilebilirse bir eleman erişilebilirdir ve `Wel
 ::: proposition prop:indt-acc (Erişilebilirlik üzerinde özyineleme)
 `r : α → α → Prop` ve `C : α → Sort v` olsun.
 1. `Acc r x` ise her $i$ için $r\,x_{i+1}\,x_i$ sağlayan bir $x = x_0, x_1, x_2, \dots$ dizisi yoktur.
-2. $\mathit{wf} : \mathrm{WellFounded}\,r$ ve $F : (x : \alpha) \to ((y : \alpha) \to r\,y\,x \to C\,y) \to C\,x$ olsun. $\mathit{fix}$ fonksiyonu, `Acc.rec` ile $\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih}$ durumunun $\mathit{wf}\,x$ ispatına uygulanmasıyla verilsin. O zaman her $x$ için, önermesel bir eşitlik olarak,
+2. $\mathit{wf} : \mathrm{WellFounded}\,r$ ve $F : (x : \alpha) \to ((y : \alpha) \to r\,y\,x \to C\,y) \to C\,x$ olsun. $\mathit{fix}$ fonksiyonu, durumu $\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih}$ olan `Acc.rec` özyineleyicisinin $\mathit{wf}\,x$ ispatına uygulanmasıyla verilsin. O zaman her $x$ için, önermesel bir eşitlik olarak,
 $$ \mathit{fix}\,x = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y) $$
 sağlanır.
 :::
@@ -88,7 +88,7 @@ sağlanır.
 2. $a : \mathrm{Acc}\,r\,x$ için $\phi\,x\,a = \mathrm{Acc.rec}\,(\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih})\,a$ yazın; böylece $\mathit{fix}\,x = \phi\,x\,(\mathit{wf}\,x)$ olur. `Acc`'in ι-kuralı $\phi\,x\,(\mathrm{intro}\,x\,h) \equiv F\,x\,(\lambda y\,p.\,\phi\,y\,(h\,y\,p))$ verir. Her $a : \mathrm{Acc}\,r\,x$ için $\phi\,x\,a = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y)$ eşitliğini, $a$ üzerinde `Prop` içine durum ayrımıyla ispatlayın, sonra $a = \mathit{wf}\,x$ alın. $a = \mathrm{intro}\,x\,h$ için `Acc r y` ispatları $h\,y\,p$ ve $\mathit{wf}\,y$ tanım gereği eşittir, çünkü ispat ilgisizliği Lean'in tanımsal eşitliğinin bir kuralıdır. Böylece $\lambda y\,p.\,\phi\,y\,(h\,y\,p) \equiv \lambda y\,\_.\,\mathit{fix}\,y$ olur ve ι-kuralı istenen sonucu verir.
 :::
 
-Madde 2'deki denklem bir teoremdir, bir adım değildir: `Acc`'in ι-kuralı yalnızca bir `intro x h` ispatında çalışır ve $\mathit{wf}\,x$, `intro`'ya indirgenmeyen lemmalar ve aksiyomlar kullanabilir. Lean'de `WellFounded.fix` ve `WellFounded.fix_eq` denklemi vardır ve yukarıdaki `bits`, ℕ için bir türevini kullanır. Elle şöyle yazılır:
+Madde 2'deki denklem bir teoremdir, bir adım değildir: `Acc`'in ι-kuralı yalnızca bir `intro x h` ispatında çalışır ve $\mathit{wf}\,x$, `intro`'ya indirgenmeyen lemmalar ve aksiyomlar kullanabilir. Lean'de `WellFounded.fix` ve `WellFounded.fix_eq` denklemi vardır ve yukarıdaki `bits`, ℕ için bir çeşidini kullanır. Elle şöyle yazılır:
 
 ```lean
 noncomputable def bits' : Nat → Nat :=

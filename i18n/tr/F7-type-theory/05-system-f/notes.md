@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Girard, F sistemini 1972 tarihli tezinde tanımladı [@girard1972]. Amacı, Gödel'in birinci mertebeden aritmetiği T sisteminin terimleriyle yorumlamasından sonra, ikinci mertebeden aritmetik için fonksiyonel bir yorum bulmaktı. Her terimin normalleştiğini, Bölüm 6'daki indirgenebilirlik adaylarıyla ispatladı. Terimlerin tanımladığı, sayı terimleri üzerindeki fonksiyonların ise ikinci mertebeden aritmetiğin tam olduğunu ispatladığı fonksiyonlar olduğunu gösterdi. Aynı tez, tüm tiplerin tipine sahip bir sistemin tutarsız olduğunu da gösterdi. Bu, Bölüm 10'daki paradokstur.
+Girard, F sistemini 1972 tarihli tezinde tanımladı [@girard1972]. Amacı, Gödel'in birinci mertebeden aritmetiği T sisteminin terimleriyle yorumlamasını örnek alarak, ikinci mertebeden aritmetik için fonksiyonel bir yorum bulmaktı. Her terimin normalleştiğini, Bölüm 6'daki indirgenebilirlik adaylarıyla ispatladı. Terimlerin tanımladığı, sayı terimleri üzerindeki fonksiyonların ise ikinci mertebeden aritmetiğin tam olduğunu ispatladığı fonksiyonlarla aynı olduğunu gösterdi. Aynı tez, tüm tiplerin tipine sahip bir sistemin tutarsız olduğunu da gösterdi. Bu, Bölüm 10'daki paradokstur.
 
 Reynolds aynı hesabı aynı sıralarda, programlama tarafından buldu [@reynolds1974]. Her çok biçimli fonksiyon için tek bir program istiyordu, @sec:sysf-why içindeki gibi. Ayrıca soyut bir tip kullanan bir programın, tipin nasıl temsil edildiğine bağlı olmamasının kesin bir anlamını arıyordu. Cevabı 1983'te, bağıntısal yorum ve soyutlama teoremiyle geldi [@reynolds1983]. Bu cevap, @sec:sysf-parametricity içindeki biçimindedir. Ertesi yıl F sisteminin, tiplerin küme olduğu ve okun tam fonksiyon uzayı olduğu bir modeli olmadığını gösterdi [@reynolds1984]. Bu, @sec:sysf-impredicative ve @exr:sysf-reynolds1984 içindeki teoremdir. Wadler, soyutlama teoremini tiplerden denklemler elde etmenin bir kaynağı olarak okudu ve bunu “Theorems for free!” başlığıyla yayımladı [@wadler1989b].
 
@@ -16,7 +16,7 @@ Curry biçimi için tip çıkarımı, 1970'lerden beri açık bir problemdi. Wel
 
 ## Buradan nereye
 
-Bölüm 6, F sistemi için güçlü normalleşmeyi Girard'ın indirgenebilirlik adaylarıyla ispatlar ve bununla birlikte @sec:sysf-logic kısmında duyurulan tutarlılığı da ispatlar. Bölüm 7, terimlere bağlı tipler ekler. F sistemi orada λ-küpünün köşelerinden biridir. Bölüm 10, impredikatiflik konusuna, Lean'in `Prop` evreninde ve tüm tiplerin tipi paradoksunda geri döner. Bölüm 8'deki tümevarımsal tipler, @sec:sysf-encodings içindeki kodlamaların yerine kurucuları ve özyineleyicileri olan tipleri koyar.
+Bölüm 6, F sistemi için güçlü normalleşmeyi Girard'ın indirgenebilirlik adaylarıyla ispatlar ve bununla birlikte @sec:sysf-logic kısmında duyurulan tutarlılığı da ispatlar. Bölüm 7, terimlere bağlı tipler ekler. F sistemi orada λ-küpünün köşelerinden biridir. Bölüm 10, Lean'in `Prop` evrenindeki impredikatifliğe ve tüm tiplerin tipi paradoksuna geri döner. Bölüm 8'deki tümevarımsal tipler, @sec:sysf-encodings içindeki kodlamaların yerine kurucuları ve özyineleyicileri olan tipleri koyar.
 
 ## Başka kitaplar
 

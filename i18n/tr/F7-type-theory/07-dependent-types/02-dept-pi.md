@@ -9,7 +9,7 @@ reviewed_by: ""
 Bağımlı tiplerde bir tip değişkenler içerebilir. Bu yüzden $\Gamma \vdash t : A$ yargısının (@def:stlc-typing) yanında, $\Gamma \vdash A : \mathrm{Type}$ yargısı $A$'nın $\Gamma$ bağlamında bir tip olduğunu söyler. $x_1 : A_1, \dots, x_n : A_n$ bağlamı her değişkeni bir kez bildirir ve her $A_i$, kendisinden önceki bağlamda bir tiptir. Dolayısıyla $A_i$, $x_1, \dots, x_{i-1}$ değişkenlerini içerebilir.
 
 ::: definition def:dept-pi (Π-tipi)
-$\Gamma \vdash A : \mathrm{Type}$ olsun ve $B$, $\Gamma, x : A$ bağlamında bir tip olsun. **Π-tipi** (Π-type) $\Pi x{:}A.B$, her $a : A$ için $B[x := a]$ tipinden bir terime giden fonksiyonların tipidir. Oluşum, giriş ve eleme kuralları şunlardır:
+$\Gamma \vdash A : \mathrm{Type}$ olsun ve $B$, $\Gamma, x : A$ bağlamında bir tip olsun. **Π-tipi** (Π-type) $\Pi x{:}A.B$, her $a : A$ elemanını $B[x := a]$ tipinden bir terime gönderen fonksiyonların tipidir. Oluşum, giriş ve eleme kuralları şunlardır:
 $$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
 Hesaplama kuralı ise β-kuralı $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ olur. $x$ değişkeni $B$ içinde ve $b$ içinde bağlıdır.
 :::

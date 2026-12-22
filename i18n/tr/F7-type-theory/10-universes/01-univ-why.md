@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir tip teorisinin tiplerin tiplerine ihtiyacı vardır. Her tip üzerindeki özdeşlik fonksiyonunun tipi olan $\Pi A{:}*.\,A \to A$, tipler üzerinde niceleme yaptığı için tiplerin topluluğuna bir $*$ adı gerektirir. `List` bir tip alır ve bir tip verir, bu yüzden $* \to *$ tipinin bir terimidir. Bu kısım $*$ sırasının kendisinin nerede yaşadığını ve ilk cevabın neden bozulduğunu soruyor.
+Bir tip teorisinin tiplerin tiplerine ihtiyacı vardır. Her tip üzerindeki birim fonksiyonun tipi olan $\Pi A{:}*.\,A \to A$, tipler üzerinde niceleme yaptığı için tiplerin topluluğuna bir $*$ adı gerektirir. `List` bir tip alır ve bir tip verir, bu yüzden $* \to *$ tipinin bir terimidir. Bu kısım $*$ sırasının kendisinin nerede yaşadığını ve ilk cevabın neden bozulduğunu soruyor.
 
 ## Her tip için bir tip
 

@@ -87,7 +87,7 @@ theorem impEx_iff {α : Type} (P : α → Prop) : ImpEx P ↔ ∃ a, P a :=
 ::: solution exr:sysf-erasure
 1. $M$ üzerinde tümevarımla. Silme tipleri atar ve bir tipin yerine konması yalnızca tipleri değiştirir.
 2. Kökte, 1. madde gereğince $|(\lambda x{:}A.M)\,N| = (\lambda x.|M|)\,|N| \to_\beta |M|[x := |N|] = |M[x := N]|$ ve $|(\Lambda X.M)\,[B]| = |M| = |M[X := B]|$. Bir terimin içindeki bir adım, silinmiş biçimin aynı yerinde bir adım verir. Adım bir $\beta\forall$-adımıysa hiç adım vermez.
-3. Bir $\beta\forall$-adımı bir $\Lambda$ kaldırır ve hiçbirini eklemez, çünkü $M[X := B]$ yalnızca tipleri değiştirir. Bu yüzden terimdeki $\Lambda$ sayısı azalır.
+3. Bir $\beta\forall$-adımı bir $\Lambda$ kaldırır ve yeni bir $\Lambda$ eklemez, çünkü $M[X := B]$ yalnızca tipleri değiştirir. Bu yüzden terimdeki $\Lambda$ sayısı azalır.
 4. 3\. madde gereğince $M$ teriminin sonsuz bir indirgemesinde sonsuz sayıda $\beta$-adımı vardır. 2. madde gereğince silinmiş biçimi $|M|$ teriminin sonsuz bir indirgemesidir.
 :::
 

@@ -31,11 +31,11 @@ $\mathrm{trans}$ işlemi @prop:idty-trans içindeki gibi olmak üzere, $\mathrm{
 :::
 
 ::: exercise exr:idty-k-uip {level=2}
-$A$ için K aksiyomunun, her $p : \mathrm{Id}_A(x, x)$ döngüsü için $\mathrm{Id}(p, \mathrm{refl}_x)$ önermesini gerektirdiğini gösterin. Sonra bu olgudan, K kullanmadan, $A$ için UIP'yi türetin.
+$A$ için K aksiyomunun, her $p : \mathrm{Id}_A(x, x)$ ilmeği için $\mathrm{Id}(p, \mathrm{refl}_x)$ önermesini gerektirdiğini gösterin. Sonra bu olgudan, K kullanmadan, $A$ için UIP'yi türetin.
 :::
 
 ::: exercise exr:idty-contr-prop {level=2}
-Büzülebilir bir tipin bir önerme olduğunu gösterin: $\mathrm{isContr}(A)$ teriminden bir $\mathrm{isProp}(A)$ terimi kurun.
+Büzülebilir bir tipin bir önerme olduğunu gösterin: $\mathrm{isContr}(A)$'nın bir teriminden bir $\mathrm{isProp}(A)$ terimi kurun.
 :::
 
 ::: exercise exr:idty-groupoid-left {level=3}
@@ -43,7 +43,7 @@ $\mathrm{trans}'$, @exr:idty-assoc içindeki geçişkenlik olsun, yani ilk yol �
 :::
 
 ::: exercise exr:idty-loops {level=3}
-@thm:idty-k-uip teoremini tek bir noktadaki biçimiyle ispatlayın: $x : A$ için, K aksiyomu ancak ve ancak $x$ noktasındaki her döngü $\mathrm{refl}_x$'e eşit ise $x$ noktasında bütün aileler için geçerlidir. Bu, her noktada geçerliyse $A$ için UIP'nin çıktığını da gösterin.
+@thm:idty-k-uip teoremini tek bir noktadaki biçimiyle ispatlayın: $x : A$ için, K aksiyomu ancak ve ancak $x$ noktasındaki her ilmek $\mathrm{refl}_x$'e eşit ise $x$ noktasında bütün aileler için geçerlidir. Bu, her noktada geçerliyse $A$ için UIP'nin çıktığını da gösterin.
 :::
 
 ::: exercise exr:idty-bool-equivs-tt {level=3}
@@ -75,5 +75,5 @@ Lean'de `transport P h u` işlemini, `fun x _ => P x` motifiyle `Eq.rec` kullana
 :::
 
 ::: exercise exr:idty-lean-bool {level=2 lean=true}
-Lean'de `Equiv.ext` ve Kısım 11.7'deki `bool_equivs` teoremini kullanarak her `e : Bool ≃ Bool` için `e.trans e = Equiv.refl Bool` eşitliğini ispatlayın. Bu, @fig:idty-bool içindeki iki döngü hakkında ne söyler?
+Lean'de `Equiv.ext` ve Kısım 11.7'deki `bool_equivs` teoremini kullanarak her `e : Bool ≃ Bool` için `e.trans e = Equiv.refl Bool` eşitliğini ispatlayın. Bu, @fig:idty-bool içindeki iki ilmek hakkında ne söyler?
 :::

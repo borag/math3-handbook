@@ -89,7 +89,7 @@ Lean, `Box.rec` ve `Sq.rec`'e `Prop` içine giden motifler, `Wrap.rec` ve `Pt.re
 :::
 
 ::: solution exr:univ-compute-hurkens
-Terim başlangıçta 2553 düğüme sahiptir. Her 1000 adımda boyutlar 19175, 26083, 31383, 36695, 40151, 43847, 47311, 50503, 52583, 58331, 57883, 61883, 66203, 67035, 68507, 71415, 73371, 76763, 75715 ve 79239'dur ve çalıştırma `no normal form within 20000 steps` ile biter. Boyut her raporda artmaz: 58331'den 57883'e ve 76763'ten 75715'e düşer. λC'de program, `Π(X : *). (((X → *) → *) → X) → (X → *) → *` tipinin `*` içine sığmadığını bildirir. Bu $U$'dur, λC'nin bir türüdür ve $\sigma = \lambda s{:}U.\,s\,U\,\tau$ içinde $s$ ilk argüman olarak `*` içinden bir tip alır, bu yüzden $U$'yu alamaz.
+Terim başlangıçta 2553 düğüme sahiptir. Her 1000 adımda boyutlar 19175, 26083, 31383, 36695, 40151, 43847, 47311, 50503, 52583, 58331, 57883, 61883, 66203, 67035, 68507, 71415, 73371, 76763, 75715 ve 79239'dur ve çalıştırma `no normal form within 20000 steps` ile biter. Boyut her raporda artmaz: 58331'den 57883'e ve 76763'ten 75715'e düşer. λC'de program, `Π(X : *). (((X → *) → *) → X) → (X → *) → *` tipinin `*`'a uymadığını bildirir. Bu $U$'dur, λC'nin bir türüdür ve $\sigma = \lambda s{:}U.\,s\,U\,\tau$ içinde $s$ ilk argüman olarak `*` içinden bir tip alır, bu yüzden $U$'yu alamaz.
 :::
 
 ::: solution exr:univ-lean-prop
@@ -111,7 +111,7 @@ Adım 3 bir durumda başarılı olursa, $F(l)$'nin her parçası, durumun her $\
 :::
 
 ::: solution exr:univ-subsingleton-proof
-İspat @thm:univ-subsingleton ispatıdır. $c : \Pi \vec{x}.\,T\,\vec{p}\,\vec{\imath}(\vec{x})$ yazın ve $c\,\vec{a}$ ile $c\,\vec{b}$ aynı tipte olsun. $k$ üzerinde tümevarımla, $j < k$ için $a_j \equiv b_j$'dir, bu yüzden $k$-inci argümanların tipi aynıdır. Tip bir önermeyse ilgisizlik gereğince $a_k \equiv b_k$'dir. Değilse $k$-inci argüman sonucun bir $\imath_j$ indisidir ve $T\,\vec{p}\,\vec{\imath}(\vec{a})$ ile $T\,\vec{p}\,\vec{\imath}(\vec{b})$ tipleri eşittir, bu yüzden $a_k \equiv b_k$'dir. ι-indirgemeleri aynı parçalardan kurulur, bu yüzden eşittirler. Taşıma için `h ▸ x`, motifi `fun b _ => C b`, değeri `x` ve ispatı `h` olan `Eq.rec`'tir. `h : a = a` ve `Eq.refl a : a = a` olduğundan ilgisizlik `h ≡ Eq.refl a` verir. `Eq`'in ι-kuralı `Eq.rec x (Eq.refl a)`'yı `x`'e indirger. İki kural, tanımsal ispat ilgisizliği ve ι-kuralıdır. Lean `(h ▸ x : C a) = x := rfl`'ı kabul eder.
+İspat @thm:univ-subsingleton ispatıdır. $c : \Pi \vec{x}.\,T\,\vec{p}\,\vec{\imath}(\vec{x})$ yazın ve $c\,\vec{a}$ ile $c\,\vec{b}$ aynı tipte olsun. $k$ üzerinde tümevarımla, $j < k$ için $a_j \equiv b_j$'dir, bu yüzden $k$-inci argümanların tipi aynıdır. Tip bir önermeyse ilgisizlik gereğince $a_k \equiv b_k$'dir. Değilse $k$-inci argüman sonucun bir $\imath_j$ indisidir ve $T\,\vec{p}\,\vec{\imath}(\vec{a})$ ile $T\,\vec{p}\,\vec{\imath}(\vec{b})$ tipleri eşittir, bu yüzden $a_k \equiv b_k$'dir. ι-indirgenmiş hâlleri aynı parçalardan kurulur, bu yüzden eşittirler. Taşıma için `h ▸ x`, motifi `fun b _ => C b`, değeri `x` ve ispatı `h` olan `Eq.rec`'tir. `h : a = a` ve `Eq.refl a : a = a` olduğundan ilgisizlik `h ≡ Eq.refl a` verir. `Eq`'in ι-kuralı `Eq.rec x (Eq.refl a)`'yı `x`'e indirger. İki kural, tanımsal ispat ilgisizliği ve ι-kuralıdır. Lean `(h ▸ x : C a) = x := rfl`'ı kabul eder.
 :::
 
 ::: solution exr:univ-hurkens-steps

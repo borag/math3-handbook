@@ -12,7 +12,7 @@ Bölüm 7, yapılar hesabıyla bitti ve Bölüm 8, Lean'e tümevarımsal tipleri
 Tümevarımsal yapılar hesabının kuralları. Değişkenler, λ ve uygulama kuralları Bölüm 2'deki basit tipli hesaptan, Π kuralı ve çevrim kuralı Bölüm 7'den gelir. Düzeyleriyle birlikte sıralar F4'ten, tümevarımsal tiplerin ve özyineleyicilerinin kuralları Bölüm 8'den gelir. Sabitler ve δ-adımları bu bölümde yenidir.
 :::
 
-Bu bölüm kuralları verir, çekirdeğin bir bildirim üzerinde denetlediği koşulları sıralar, özyineleyicileri Coq'un korumalı sabit noktalarıyla karşılaştırır ve metateoriyi ifade eder. Go paketi `examples/F7/cic`, terimleri denetleyen ve her yargıyı ve çevrimin her adımını yazdıran küçük bir çekirdektir. Lean 4.36.0 da aynı örnekleri denetler. Son kısım, kuralların Lean'de neyi açık bıraktığını gösterir.
+Bu bölüm kuralları verir, çekirdeğin bir bildirim üzerinde denetlediği koşulları listeler, özyineleyicileri Coq'un korumalı sabit noktalarıyla karşılaştırır ve metateoriyi ifade eder. Go paketi `examples/F7/cic`, terimleri denetleyen ve her yargıyı ve çevrimin her adımını yazdıran küçük bir çekirdektir. Lean 4.36.0 da aynı örnekleri denetler. Son kısım, kuralların Lean'de neyi açık bıraktığını gösterir.
 
 ## Hedefler
 

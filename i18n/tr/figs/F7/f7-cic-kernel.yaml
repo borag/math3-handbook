@@ -2,7 +2,7 @@
 'environment E': 'ortam E'
 'declaration': 'bildirim'
 'parse (indt)': 'oku (indt)'
-'conditions 1 to 5': 'koşul 1 ile 5'
+'conditions 1 to 5': '1-5. koşullar'
 'add T, T.c, T.rec': '+ T, T.c, T.rec'
 'definition': 'tanım'
 'check d : A': 'd : A testi'

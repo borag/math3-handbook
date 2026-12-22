@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Bağımlı tipler ispat denetimine, de Bruijn'in 1967'de Eindhoven'da başlattığı Automath diliyle girdi [@debruijn1970]. Martin-Löf, bu bölümdeki Π-tiplerini ve Σ-tiplerini yapıcı matematik teorisinin çekirdeği yaptı [@martinlof1975; @martinlof1984]. Onun ilk teorisinde bütün tiplerin tipi vardı ve Girard bunun tutarsız olduğunu gösterdi [@girard1972]. 1975 teorisinde onun yerine bir evren dizisi bulunur. Lean de bu planı izler.
+Bağımlı tipler ispat denetimine, de Bruijn'in 1967'de Eindhoven'da başlattığı Automath diliyle girdi [@debruijn1970]. Martin-Löf, bu bölümdeki Π-tiplerini ve Σ-tiplerini bir yapıcı matematik teorisinin çekirdeği yaptı [@martinlof1975; @martinlof1984]. Onun ilk teorisinde bütün tiplerin tipi vardı ve Girard bunun tutarsız olduğunu gösterdi [@girard1972]. 1975 teorisinde onun yerine bir evren dizisi bulunur. Lean de bu planı izler.
 
 Coquand ve Huet, Automath'ın bağımlı tiplerini F sisteminin impredikatif niceleyicisiyle yapılar hesabında birleştirdi [@coquand1988]. Barendregt, sekiz sistemi λ-küpünün köşelerine yerleştirdi [@barendregt1991]. Berardi ve Terlouw, sıraları, aksiyomları ve kuralları içeren genel biçimi verdi. Barendregt bunu derlemesinde aktarır; bu derleme @lem:dept-pts-basic içindeki özellikleri her saf tip sistemi için de ispatlar [@barendregt1992].
 

@@ -103,7 +103,7 @@ $\mathcal{E}$, kurucularıyla birlikte `Nat` tipini içersin ve hiç tanım içe
 :::
 
 ::: exercise exr:cic-coquand1990 {level=4 source=coquand1990}
-Coquand ve Paulin, yapılar hesabına tümevarımsal tipler ekledi. Sayılara sahip olmanın iki yolunu karşılaştırın. Yapılar hesabında $N = \Pi X{:}*.\,X \to (X \to X) \to X$ olsun; sıfır, ardıl ve yineleme verilsin. (1) $N$ üzerinde öncülü çiftlerle tanımlayın ve $n$ sayı terimi üzerinde kaç adım attığını sayın. Aynısını `Nat.rec` ile tanımlayın ve adımları sayın. (2) `Nat` tümevarımsal ve $\mathrm{Nat.rec}.\{1\}$ varken $\mathrm{Eq}\,\mathrm{Nat}\,0\,1 \to \mathrm{False}$ önermesini ispatlayın. (3) Yapılar hesabının, Leibniz eşitliğiyle, $\neg(\mathrm{Eq}\,N\,0\,1)$ önermesini ispatlamadığını, $*$ sırasındaki her tipin en çok bir elemanı olduğu bir modelle gösterin.
+Coquand ve Paulin, yapılar hesabına tümevarımsal tipler ekledi. Sayılara sahip olmanın iki yolunu karşılaştırın. Yapılar hesabında $N = \Pi X{:}*.\,X \to (X \to X) \to X$ olsun; sıfır, ardıl ve yineleme verilsin. (1) $N$ üzerinde önceli ikililerle tanımlayın ve $n$ sayı terimi üzerinde kaç adım attığını sayın. Aynısını `Nat.rec` ile tanımlayın ve adımları sayın. (2) `Nat` tümevarımsal ve $\mathrm{Nat.rec}.\{1\}$ varken $\mathrm{Eq}\,\mathrm{Nat}\,0\,1 \to \mathrm{False}$ önermesini ispatlayın. (3) Yapılar hesabının, Leibniz eşitliğiyle, $\neg(\mathrm{Eq}\,N\,0\,1)$ önermesini ispatlamadığını, $*$ sırasındaki her tipin en çok bir elemanı olduğu bir modelle gösterin.
 :::
 
 ::: exercise exr:cic-werner1994 {level=4 source=werner1994}

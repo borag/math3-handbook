@@ -138,7 +138,7 @@ Ayrıca dört indirgeme adımı daha vardır; her biri, giriş kuralının kurdu
 $$ \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \qquad \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], $$
 ve aynısı $\operatorname{inr}_A M$ ile $N_2[y := M]$ için geçerlidir. $\operatorname{inl}_B M$ üzerindeki $B$ tipi, toplamın $M$ teriminin göstermediği öbür yarısıdır. Bununla her Church biçimindeki terimin yine en çok bir tipi olur. Çarpım toplamdan daha sıkı bağlanır, ikisi de oktan daha sıkı bağlanır; bu yüzden $o \times o \to o + o$, $(o \times o) \to (o + o)$ demektir.
 
-Paketin ayrıştırıcısı bu biçimleri okur; $\operatorname{inl}_B M$ için `inl[B] M` yazılır. `Check` fonksiyonunda her kural için bir durum vardır. `ExampleParse`, bir ikilinin iki yarısını değiştiren fonksiyonu ve bir toplamın iki yanını değiştiren fonksiyonu denetler:
+Paketin ayrıştırıcısı bu biçimleri okur; $\operatorname{inl}_B M$ için `inl[B] M` yazılır. `Check` fonksiyonunda her kural için bir durum vardır. `ExampleParse`, bir ikilinin iki yarısının yerini değiştiren fonksiyonu ve bir toplamın iki yanının yerini değiştiren fonksiyonu denetler:
 
 ```text
 λp:o × o.⟨snd p, fst p⟩ : o × o → o × o <nil>

@@ -65,7 +65,7 @@ a (λx.xx)w
  ww
 ```
 
-Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve aralarındaki adımlar da çizgeye dahildir. $M$'nin çizgesinde $10$ terim vardır. @fig:ulc-opening, $6$ terimli $(\lambda x.x x)((\lambda y.y)z)$ teriminin çizgesidir. η ile `Reducts` daha fazla adım bulur. `ExampleReducts_eta`, her terimin tek bir β-adımı ya da η-adımıyla ulaştığı terimleri yazdırır:
+Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve aralarındaki adımlar da çizgeye dahildir. $M$'nin çizgesinde $10$ terim vardır. @fig:ulc-opening, $(\lambda x.x x)((\lambda y.y)z)$ teriminin $6$ terimli çizgesidir. η ile `Reducts` daha fazla adım bulur. `ExampleReducts_eta`, her terimin tek bir β-adımı ya da η-adımıyla ulaştığı terimleri yazdırır:
 
 ```text
 λx.(λy.fy)x -> λy.fy
@@ -74,7 +74,7 @@ Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve ar
 λx.xx ->
 ```
 
-İlk terimin üç adımı vardır: kökte η, içeride β ve içteki $\lambda y.f y$ üzerinde η. Üçü de α farkıyla aynı terimi verir ve paket bu terimi bir kez yazdırır. Aynısı ikinci terim için de geçerlidir, orada iki adım da $\lambda y.y$ verir. Üçüncü terimin dıştaki $\lambda$'nın içinde bir η-adımı vardır. Son terimin hiç adımı yoktur, çünkü $\lambda x.x x$ bir η-redeksi değildir.
+İlk terimin üç adımı vardır: kökte η, içeride β ve içteki $\lambda y.f y$ üzerinde η. Üçü de α-denklik farkıyla aynı terimi verir ve paket bu terimi bir kez yazdırır. Aynısı ikinci terim için de geçerlidir, orada iki adım da $\lambda y.y$ verir. Üçüncü terimin dıştaki $\lambda$'nın içinde bir η-adımı vardır. Son terimin hiç adımı yoktur, çünkü $\lambda x.x x$ bir η-redeksi değildir.
 
 ## Normal biçimler ve normalleşme
 
@@ -91,7 +91,7 @@ S K K                          9 terms   ν = 5
 (λx.xx)(λy.(λz.z)y)            8 terms   ν = 4
 ```
 
-Her terimin normal biçimi yoktur. $\omega = \lambda x.x x$ terimi argümanını kendisine uygular, $\Omega = \omega\,\omega$ ise $\omega$'yı kendisine uygular.
+Normal biçimi olmayan terimler de vardır. $\omega = \lambda x.x x$ terimi argümanını kendisine uygular, $\Omega = \omega\,\omega$ ise $\omega$'yı kendisine uygular.
 
 ::: proposition prop:ulc-omega (Normal biçimi olmayan terimler)
 1. $\Omega = (\lambda x.x x)(\lambda x.x x)$ teriminin tek bir β-adımı vardır, $\Omega \to_\beta \Omega$. Bu yüzden zayıf normalleşen değildir.

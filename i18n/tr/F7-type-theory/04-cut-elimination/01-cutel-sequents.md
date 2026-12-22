@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğal çıkarımda bir eleme bir formülü yukarıdan parçalar: ${\wedge}\mathrm{E}$ kuralı, büyük olabilen bir $A \wedge B$ türetiminden $A$'yı türetir. Gentzen, her kuralın bir formül kurduğu bir hesap istedi. Girişleri tuttu ve elemeleri, bir varsayımda bir bağlaç getiren kurallara dönüştürdü. Bu yüzden bir türetim satırının varsayımlarını sıralaması gerekir ve böyle bir satır bir sekuenttir.
+Doğal çıkarımda bir eleme bir formülü yukarıdan parçalar: ${\wedge}\mathrm{E}$ kuralı, büyük olabilen bir $A \wedge B$ türetiminden $A$'yı türetir. Gentzen, her kuralın bir formül kurduğu bir hesap istedi. Girişleri tuttu ve elemeleri, bir varsayımda bir bağlaç getiren kurallara dönüştürdü. Bu yüzden bir türetim satırının varsayımlarını listelemesi gerekir ve böyle bir satır bir sekuenttir.
 
 ## Sekuentler ve LJ kuralları
 
@@ -48,7 +48,7 @@ Her $\Gamma$ çoklu kümesi ve $A$ formülü için $\Gamma, A \Rightarrow A$ sek
 :::
 
 ::: proof
-$A$ üzerinde tümevarımla. $A$ bir atomsa $\mathrm{Ax}$, $A = \bot$ ise $\mathrm{L}{\bot}$ kullanılır. $A = B \wedge C$ ise tümevarım hipotezi $\Gamma, C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. $\mathrm{R}{\wedge}$, $\Gamma, B, C \Rightarrow B \wedge C$ verir ve $\mathrm{L}{\wedge}$, $\Gamma, B \wedge C \Rightarrow B \wedge C$ verir. $A = B \vee C$ ise varsayım $\Gamma, B \Rightarrow B$ ve $\Gamma, C \Rightarrow C$ verir. $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve sonra $\mathrm{L}{\vee}$, $\Gamma, B \vee C \Rightarrow B \vee C$ verir. $A = B \to C$ ise varsayım $\Gamma, B \to C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. Bunlar, sonucu $\Gamma, B \to C, B \Rightarrow C$ olan $\mathrm{L}{\to}$ kuralının öncülleridir. $\mathrm{R}{\to}$ ise $\Gamma, B \to C \Rightarrow B \to C$ verir.
+$A$ üzerinde tümevarımla. $A$ bir atomsa $\mathrm{Ax}$, $A = \bot$ ise $\mathrm{L}{\bot}$ kullanılır. $A = B \wedge C$ ise tümevarım hipotezi $\Gamma, C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. $\mathrm{R}{\wedge}$, $\Gamma, B, C \Rightarrow B \wedge C$ verir ve $\mathrm{L}{\wedge}$, $\Gamma, B \wedge C \Rightarrow B \wedge C$ verir. $A = B \vee C$ ise tümevarım hipotezi $\Gamma, B \Rightarrow B$ ve $\Gamma, C \Rightarrow C$ verir. $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve sonra $\mathrm{L}{\vee}$, $\Gamma, B \vee C \Rightarrow B \vee C$ verir. $A = B \to C$ ise tümevarım hipotezi $\Gamma, B \to C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. Bunlar, sonucu $\Gamma, B \to C, B \Rightarrow C$ olan $\mathrm{L}{\to}$ kuralının öncülleridir. $\mathrm{R}{\to}$ ise $\Gamma, B \to C \Rightarrow B \to C$ verir.
 :::
 
 Paketin `Id` fonksiyonu bu türetimi kurar.

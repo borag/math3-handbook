@@ -120,7 +120,7 @@ func (l *Longest) Nu(m *ulc.Term) (int, error) {
 | 3 | 1 | 1 | 6 | 6 | 13 |
 | 3 | 2 | 8 | 14 | 14 | 412 |
 
-Tabloda $n \ge 1$ için normal sıra bir en uzun indirgemeyi bulur. $n = 0$ ve $m \ge 2$ için bulamaz: $\overline{0}$ ilk argümanını atar ve normal sıra, içindeki redeksleri indirgemeden önce atar. Terim sayısı $\nu$'den daha hızlı büyür (@fig:girsn-longest). `girsn -nu` komutu $\overline{3}\,\overline{3}$ terimi ve $300\,000$ sınırıyla $175\,646$ terimi arayıp $\nu = 26$ sonucunu verir. Bu birkaç dakika sürer.
+Tabloda $n \ge 1$ için normal sıra en uzun indirgemelerden birini bulur. $n = 0$ ve $m \ge 2$ için bulamaz: $\overline{0}$ ilk argümanını atar ve normal sıra, içindeki redeksleri indirgemeden önce atar. Terim sayısı $\nu$'den daha hızlı büyür (@fig:girsn-longest). `girsn -nu` komutu $\overline{3}\,\overline{3}$ terimi ve $300\,000$ sınırıyla $175\,646$ terimi arayıp $\nu = 26$ sonucunu verir. Bu birkaç dakika sürer.
 
 ::: figure fig:girsn-longest {fig=f7-girsn-longest width=1.0}
 $\overline{3}\,\overline{3}$ satırı eklenmiş tablonun grafiği. Solda, $m = 1, 2, 3$ için $n$'ye göre $\nu(\overline{m}\,\overline{n})$. Sağda, indirgeme çizgesindeki terim sayısı, logaritmik ölçekte. $m = 3$ için $n = 2$'den $n = 3$'e geçerken sayı $412$'den $175\,646$'ya çıkar, $\nu$ ise $14$'ten $26$'ya çıkar.

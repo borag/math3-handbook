@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aday, Tait'in ispatının kullandığı üç özelliğe sahip bir terimler kümesidir. Bu kısım adayları tanımlar, tiplerin ihtiyaç duyduğu iki kurma işleminde adayların kapalı olduğunu ispatlar ve en küçük adayı bulur.
+Aday, Tait'in ispatının kullandığı üç özelliğe sahip bir terimler kümesidir. Bu kısım adayları tanımlar, tiplerin ihtiyaç duyduğu iki kurma işlemi altında adayların kapalı olduğunu ispatlar ve en küçük adayı bulur.
 
 ## Nötr terimler ve adaylar
 
@@ -26,16 +26,16 @@ Nötr bir $M$ terimi bir argümanın önüne konduğunda yeni bir redeks oluştu
 Bütün adayların kümesini $\mathcal{C}$ ile yazarız.
 :::
 
-Normal biçimdeki nötr bir terimin indirgenmiş terimi yoktur, bu yüzden CR3 onu her adayın içine koyar. Özellikle her aday her değişkeni içerir, dolayısıyla boş değildir.
+Normal biçimdeki nötr bir terimin indirgenmiş terimi yoktur, bu yüzden CR3 onu her adayın içine koyar. Özel olarak her aday her değişkeni içerir, dolayısıyla boş değildir.
 
 CR3 bir adayı aşağıdan da doldurur. Nötr bir terim SN içinde olsun ve ulaştığı her terim nötr olsun. O zaman CR3 önce normal olanları, sonra indirgenmiş terimleri zaten içeride olan her terimi $\nu$ sırasıyla içeri koyar (@fig:girsn-conditions). Bir soyutlama bunu durdurur, çünkü CR3 soyutlama hakkında bir şey söylemez.
 
 ::: figure fig:girsn-conditions {fig=f7-girsn-conditions width=1.0}
-İki indirgeme çizgesinde CR3. Solda, $(\lambda x.x\,y)\,((\lambda z.z)\,w)$ teriminin ulaştığı dört terimin hepsi nötrdür. Sayılar, CR3'ün bunları her adayın içine koyma sırasını verir: önce indirgenmiş terimi olmayan $w\,y$, sonra $\nu = 1$ olan iki terim (herhangi bir sırada), sonra $\nu = 2$ olan üst terim. Sağda, $(\lambda x.x)\,(\lambda y.y)$ teriminin tek indirgenmiş terimi $\lambda y.y$ soyutlamasıdır, bu yüzden CR3 iki terimi de her adayın içine zorlamaz.
+İki indirgeme çizgesinde CR3. Solda, $(\lambda x.x\,y)\,((\lambda z.z)\,w)$ teriminin ulaştığı dört terimin hepsi nötrdür. Sayılar, CR3'ün bunları her adayın içine koyma sırasını verir: önce indirgenmiş terimi olmayan $w\,y$, sonra $\nu = 1$ olan iki terim (herhangi bir sırada), sonra $\nu = 2$ olan üst terim. Sağda, $(\lambda x.x)\,(\lambda y.y)$ teriminin tek indirgenmiş terimi $\lambda y.y$ soyutlamasıdır, bu yüzden CR3 bu iki terimden hiçbirini her adayın içine girmeye zorlamaz.
 :::
 
 ::: proposition prop:girsn-sn-candidate (SN bir adaydır)
-SN kümesi bir adaydır ve her adayı içerir.
+SN kümesi bir adaydır ve her adayı kapsar.
 :::
 
 ::: proof
@@ -53,12 +53,12 @@ $R$ ve $S$ aday ise $R \to S$ de adaydır.
 :::
 
 ::: proof
-@prop:stlc-reducible-sn ispatının $A \to B$ tipi için olan kısmı, $\mathrm{Red}_A$ ve $\mathrm{Red}_B$ için yalnızca CR1 ile CR3'ü kullanır. Onu $R$ ve $S$ ile yineleriz. CR1 için $M \in R \to S$ olsun. Bir $x$ değişkeni $R$ içindedir, dolayısıyla $M x \in S \subseteq \mathrm{SN}$ olur ve $M$ için sonsuz bir indirgeme $M x$ için de bir tane verirdi. CR2 için $M \in R \to S$ ve $M \to_\beta M'$ ise, $N \in R$ için $M N \in S$ ve $M N \to_\beta M' N$ olur; $S$ için CR2 gereğince $M' N \in S$ bulunur. CR3 için $M$ nötr olsun, tek adımlık bütün indirgenmiş terimleri $R \to S$ içinde olsun ve $N \in R$ olsun. $M N \in S$ olduğunu $\nu(N)$ üzerinde tümevarımla ispatlarız; $\nu(N)$, $R$ için CR1 gereğince vardır. $M N$ terimi nötrdür, bu yüzden $S$ için CR3 gereğince $M N$ teriminin tek adımlık her indirgenmiş teriminin $S$ içinde olması yeter. $M$ bir soyutlama olmadığından $M N$ bir redeks değildir, bu yüzden $M N$ teriminin bir adımı $M$'nin ya da $N$'nin bir adımıdır. $M' N$ terimine giden bir adımda $M' \in R \to S$ olur, dolayısıyla $M' N \in S$ bulunur. $M N'$ terimine giden bir adımda $R$ için CR2 gereğince $N' \in R$ ve $\nu(N') < \nu(N)$ olur, bu yüzden tümevarım hipotezi gereğince $M N' \in S$ bulunur.
+@prop:stlc-reducible-sn ispatının $A \to B$ tipi için olan kısmı, $\mathrm{Red}_A$ ve $\mathrm{Red}_B$ için yalnızca CR1, CR2 ve CR3'ü kullanır. Onu $R$ ve $S$ ile yineleriz. CR1 için $M \in R \to S$ olsun. Bir $x$ değişkeni $R$ içindedir, dolayısıyla $M x \in S \subseteq \mathrm{SN}$ olur ve $M$ için sonsuz bir indirgeme $M x$ için de bir tane verirdi. CR2 için $M \in R \to S$ ve $M \to_\beta M'$ ise, $N \in R$ için $M N \in S$ ve $M N \to_\beta M' N$ olur; $S$ için CR2 gereğince $M' N \in S$ bulunur. CR3 için $M$ nötr olsun, tek adımlık bütün indirgenmiş terimleri $R \to S$ içinde olsun ve $N \in R$ olsun. $M N \in S$ olduğunu $\nu(N)$ üzerinde tümevarımla ispatlarız; $\nu(N)$, $R$ için CR1 gereğince vardır. $M N$ terimi nötrdür, bu yüzden $S$ için CR3 gereğince $M N$ teriminin tek adımlık her indirgenmiş teriminin $S$ içinde olması yeter. $M$ bir soyutlama olmadığından $M N$ bir redeks değildir, bu yüzden $M N$ teriminin bir adımı $M$'nin ya da $N$'nin bir adımıdır. $M' N$ terimine giden bir adımda $M' \in R \to S$ olur, dolayısıyla $M' N \in S$ bulunur. $M N'$ terimine giden bir adımda $R$ için CR2 gereğince $N' \in R$ ve $\nu(N') < \nu(N)$ olur, bu yüzden tümevarım hipotezi gereğince $M N' \in S$ bulunur.
 :::
 
 ::: proposition prop:girsn-forall (Adayların kesişimleri)
 1. Boş olmayan bir aday ailesinin kesişimi bir adaydır.
-2. $\mathrm{N}_0$, hiçbir indirgemesi bir soyutlamayla bitmeyen $M \in \mathrm{SN}$ terimlerinin kümesi olsun. O zaman $\mathrm{N}_0$ bir adaydır ve her adayın içinde yer alır. Yani $\mathrm{N}_0$, bütün adayların kesişimidir.
+2. $\mathrm{N}_0$, hiçbir indirgemesi bir soyutlamayla bitmeyen $M \in \mathrm{SN}$ terimlerinin kümesi olsun. O zaman $\mathrm{N}_0$ bir adaydır ve her adayın alt kümesidir. Yani $\mathrm{N}_0$, bütün adayların kesişimidir.
 :::
 
 ::: proof
@@ -66,7 +66,7 @@ $R$ ve $S$ aday ise $R \to S$ de adaydır.
 2. CR1 tanımdan gelir. CR2 için, $M$'nin bir $M'$ indirgenmiş teriminin indirgemeleri, $M$'nin indirgemelerinin parçalarıdır. CR3 için $M$ nötr olsun ve tek adımlık bütün indirgenmiş terimleri $\mathrm{N}_0$ içinde olsun. O zaman @prop:girsn-sn-candidate içindeki gibi $M \in \mathrm{SN}$ olur. $M$'nin bir indirgemesi ya boştur ve nötr $M$ ile biter, ya da bir indirgenmiş terime giden bir adımla başlar ve o zaman bir soyutlamayla bitmez. Dolayısıyla $M \in \mathrm{N}_0$ olur. Şimdi $R$ bir aday olsun. Her $M \in \mathrm{N}_0$ teriminin $R$ içinde olduğunu $\nu(M)$ üzerinde tümevarımla gösteririz. Boş indirgeme $M$ ile bittiği için $M$ nötrdür. Tek adımlık indirgenmiş terimleri CR2 gereğince $\mathrm{N}_0$ içindedir ve daha küçük bir $\nu$ değerine sahiptir, bu yüzden tümevarım hipotezi gereğince $R$ içindedir; $R$ için CR3 gereğince $M \in R$ olur.
 :::
 
-Böylece adaylar, içerme ile sıralandığında, en küçük aday $\mathrm{N}_0$ ile en büyük aday SN arasında yer alır (@fig:girsn-lattice). Her aday ailesinin bir en büyük alt sınırı vardır: kesişimi, boş aile için ise SN. Her ailenin ayrıca bir en küçük üst sınırı vardır: bütün üyelerini içeren adayların kesişimi. Dolayısıyla $\mathcal{C}$ tam bir kafestir. @exr:girsn-reach iki uç arasında birçok aday verir.
+Böylece adaylar, içerme ile sıralandığında, en küçük aday $\mathrm{N}_0$ ile en büyük aday SN arasında yer alır (@fig:girsn-lattice). Her aday ailesinin bir en büyük alt sınırı vardır: kesişimi, boş aile için ise SN. Her ailenin ayrıca bir en küçük üst sınırı vardır: bütün üyelerini kapsayan adayların kesişimi. Dolayısıyla $\mathcal{C}$ tam bir kafestir. @exr:girsn-reach iki uç arasında birçok aday verir.
 
 ::: figure fig:girsn-lattice {fig=f7-girsn-lattice width=1.0}
 $\mathrm{N}_0$ ile SN arasındaki adaylar. İçteki $\mathrm{N}_0$ kümesi değişkenleri, $x\,(\lambda y.y)$ ve $(\lambda y.y)\,x$ terimlerini içerir; bunlar SN içindedir ve hiçbir zaman bir soyutlamaya ulaşmaz. @prop:girsn-arrow içindeki $\mathrm{N}_0 \to \mathrm{N}_0$ adayı, $\mathrm{N}_0$'ın her terimini $\mathrm{N}_0$'ın bir terimine götüren $\lambda y.y$ ve $\lambda x.x\,x$ terimlerini ekler. SN adayı güçlü normalleşen bütün terimleri içerir; bunların arasında $x$'i $\lambda y.y$'ye götüren $\lambda x.\lambda y.y$ de vardır. $\Omega$ terimi hiçbir adayın içinde değildir.
@@ -74,7 +74,7 @@ $\mathrm{N}_0$ ile SN arasındaki adaylar. İçteki $\mathrm{N}_0$ kümesi deği
 
 ## Koşulları test etmek
 
-Bir aday sonsuz bir kümedir, bu yüzden bir program onu test edemez. Ancak bir program, tek adımlık indirgemeye göre kapalı olan ve SN içindeki terimlerden oluşan sonlu bir $U$ kümesi üzerinde koşulları test edebilir. $R$ bir aday ise $R \cap U$ kümesi, $U$ içinde CR2 ve CR3 testlerinden geçer, çünkü $U$'nun bir teriminin indirgenmiş terimleri $U$ içindedir. `Close` fonksiyonu, bir terim listesinden ve her terimin $\nu$ değerinden böyle bir $U$ kurar. `Check` bir alt kümeyi test eder, `Least` ise $\mathrm{N}_0 \cap U$ kümesini $\nu$ sırasıyla CR3 ile hesaplar:
+Bir aday sonsuz bir kümedir, bu yüzden bir program onu test edemez. Ancak bir program, tek adımlık indirgemeye göre kapalı olan ve SN içindeki terimlerden oluşan sonlu bir $U$ kümesi üzerinde koşulları test edebilir. $R$ bir aday ise $R \cap U$ kümesi, $U$ içinde CR2 ve CR3 testlerinden geçer, çünkü $U$'nun bir teriminin indirgenmiş terimleri $U$ içindedir. `Close` fonksiyonu, bir terim listesinden böyle bir $U$ kurar ve her terimin $\nu$ değerini de verir. `Check` bir alt kümeyi test eder, `Least` ise $\mathrm{N}_0 \cap U$ kümesini $\nu$ sırasıyla CR3 ile hesaplar:
 
 ```go file=examples/F7/girsn/cand.go region=girsn-neutral
 // Neutral tells whether m is neutral: a variable or an application, and not

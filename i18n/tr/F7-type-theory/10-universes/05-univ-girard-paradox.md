@@ -20,9 +20,9 @@ Burada $(\triangle, \square)$ kuralı gereğince $U : \square$ olur; ayrıca $\t
 
 ## Terimleri okumak
 
-$U$'nun bir elemanını bir nokta, $p : \mathcal{P}U$ yüklemini bir nokta sınıfı, $\sigma\,x$'i de bir sınıflar sınıfı olarak okuyun. $y$, $\sigma\,x$'in her sınıfında bulunuyorsa $y$'ye $x$'in öncülü deyin. Her $x$ için $\sigma\,x\,p$, $p\,x$'i gerektiriyorsa $p$ sınıfına tümevarımsal deyin. $\Omega$ noktası, $\tau$'nun tümevarımsal sınıfların sınıfındaki değeridir. $\Delta$ ise $\tau\,(\sigma\,y)$'nin öncülü olmadığı $y$ noktalarını tutar.
+$U$'nun bir elemanını bir nokta, $p : \mathcal{P}U$ yüklemini bir nokta sınıfı, $\sigma\,x$'i de bir sınıflar sınıfı olarak okuyun. $y$, $\sigma\,x$'in her sınıfında bulunuyorsa $y$'ye $x$'in öncülü deyin. Her $x$ için $\sigma\,x\,p$, $p\,x$'i gerektiriyorsa $p$ sınıfına tümevarımsal deyin. $\Omega$ noktası, $\tau$'nun tümevarımsal sınıfların sınıfındaki değeridir. $\Delta$ ise, $\tau\,(\sigma\,y)$ noktası $y$'nin öncülü olmayan $y$ noktalarını tutar.
 
-$\sigma$ dönüşümü, $U$'dan $\mathcal{P}\mathcal{P}U$'ya neredeyse bir retraksiyondur ve $\tau$ onun kesitidir. Bir β-adımı $\sigma\,(\tau\,t) \to \tau\,t\,U\,\tau$ verir, üç adım daha $\lambda p{:}\mathcal{P}U.\,t\,(\lambda x{:}U.\,p\,(\tau\,(x\,U\,\tau)))$ verir ve $x\,U\,\tau$, $\sigma\,x$'in indirgenmişidir. Böylece $t : \mathcal{P}\mathcal{P}U$ ve $p : \mathcal{P}U$ için şu geçerlidir:
+$\sigma$ dönüşümü, $U$'dan $\mathcal{P}\mathcal{P}U$ üzerine neredeyse bir retraksiyondur ve $\tau$ onun kesitidir. Bir β-adımı $\sigma\,(\tau\,t) \to \tau\,t\,U\,\tau$ verir, üç adım daha $\lambda p{:}\mathcal{P}U.\,t\,(\lambda x{:}U.\,p\,(\tau\,(x\,U\,\tau)))$ verir ve $x\,U\,\tau$, $\sigma\,x$'in indirgenmişidir. Böylece $t : \mathcal{P}\mathcal{P}U$ ve $p : \mathcal{P}U$ için şu geçerlidir:
 $$ \sigma\,(\tau\,t)\,p =_\beta t\,(\lambda y{:}U.\,p\,(\tau\,(\sigma\,y))). $$ {#eq:univ-sigma-tau}
 
 Yani bir sınıfın $\tau \circ \sigma$ altındaki ters görüntüsü $t$'de bulunuyorsa, o sınıf $\sigma\,(\tau\,t)$'de bulunur. Kümelerde hiçbir $U$ böyle dönüşümler taşımaz. λU⁻'de ise $\mathcal{P}\mathcal{P}U$ bir alt kümeler kümesi değil, bir yüklemler tipidir ve bu dönüşümler vardır.
@@ -44,7 +44,7 @@ Birinci tip, $\Omega$'nın her tümevarımsal sınıfta bulunduğunu söyler. $p
 $\ell_2$ için $h_0$, $\Omega$'nın her tümevarımsal sınıfta bulunduğunun ispatı olsun. Önce $\Delta$'nın tümevarımsal olduğunu gösterelim. $x : U$ ve $h_2 : \sigma\,x\,\Delta$ olsun, ayrıca $h_3 : \Pi p{:}\mathcal{P}U.\,\sigma\,x\,p \to p\,(\tau\,(\sigma\,x))$ olsun. $\bot$ önermesini türetiriz ve bu, $\Delta\,x$'i ispatlar. $h_3\,\Delta\,h_2$ terimi, bir değilleme olan $\Delta\,(\tau\,(\sigma\,x))$'i ispatlar. Bu yüzden her $p$ için $\sigma\,(\tau\,(\sigma\,x))\,p$'nin $p\,(\tau\,(\sigma\,(\tau\,(\sigma\,x))))$'i gerektirdiğinin bir ispatına ihtiyaç duyar. @eq:univ-sigma-tau gereğince hipotez $\sigma\,x\,p'$'dür ve $h_3\,p'$ onu sonuç olan $p'\,(\tau\,(\sigma\,x))$'e götürür. Böylece $h_0\,\Delta\,(\dots)$, $\Delta\,\Omega$'yı, yani $\neg\,\Pi p.\,\sigma\,\Omega\,p \to p\,(\tau\,(\sigma\,\Omega))$'yı ispatlar. Son olarak, her $p$ için $\sigma\,\Omega\,p$'nin bir ispatı, @eq:univ-sigma-tau gereğince $p'$'nün tümevarımsal olduğunu söyler ve $h_0\,p'$ bunu $p'\,\Omega = p\,(\tau\,(\sigma\,\Omega))$'ya çevirir. $\Delta\,\Omega$'nın çürüttüğü argüman budur ve $\ell_2$ tiplenmiş olur. Her adım yalnızca λU⁻'nin kurallarını ve β ile çevrimi kullanır.
 :::
 
-Yukarıdaki okumada $\Omega$, her tümevarımsal sınıfta bulunduğu için iyi temellidir. $\ell_2$'nin ispatı $\tau\,(\sigma\,\Omega)$'nin $\Omega$'nın bir öncülü olduğunu gösterir, $\Delta\,\Omega$ ise öncül olmadığını söyler. Bu, bütün iyi temelli sıralamaların sıralamasıdır. Burali-Forti paradoksundaki gibi (@thm:wo-burali-forti), iyi temellidir ve kendisinden küçüktür. @fig:univ-hurkens terimler zincirini çiziyor.
+Yukarıdaki okumada $\Omega$, her tümevarımsal sınıfta bulunduğu için iyi temellidir. $\ell_2$'nin ispatı $\tau\,(\sigma\,\Omega)$'nin $\Omega$'nın bir öncülü olduğunu gösterir, $\Delta\,\Omega$ ise öncül olmadığını söyler. $\Omega$, bütün iyi temelli sıralamaların sıralamasıdır. Burali-Forti paradoksundaki gibi (@thm:wo-burali-forti), iyi temellidir ve kendisinden küçüktür. @fig:univ-hurkens terimler zincirini çiziyor.
 
 ::: figure fig:univ-hurkens {fig=f7-univ-hurkens width=1.0}
 Hurkens paradoksunun adımları, bir terimler zinciri olarak. Soldan: $U$ evreni ile $\tau$ ve $\sigma$ dönüşümleri, $\sigma\,(\tau\,t)\,p = t\,(\lambda y.\,p\,(\tau\,(\sigma\,y)))$ eşitliği, sonra $\Omega$ noktası ve $\Delta$ sınıfı. Aşağıdaki iki kutu $\ell_1$'i, “$\Omega$ her tümevarımsal sınıfta bulunur”, ve $\ell_2$'yi, “bu yanlıştır”, verir. İkisi de eşitliği kullanır ve eşitlik kesikli oklarla çizilmiştir. Zincir $\ell_2\,\ell_1 : \bot$ ile biter.
@@ -107,7 +107,7 @@ ve `step 20000: size 79239` ile `no normal form within 20000 steps` satırlarıy
 
 ## Lean içinde bir biçim
 
-Lean'de tüm tiplerin tipi yoktur ama à la Tarski bir evren (@sec:univ-hierarchy) onun yerini tutabilir. `V : Type` tipinin, `Type`'ın her tipinin bir kodunu, bir `El` çözümlemesini ve bir yönde birbirini geri alan `enc` ve `dec` fonksiyonlarını tuttuğunu varsayın. O zaman @thm:univ-hurkens ispatı `A` yerine `El (code A)` ile yürür ve şu önermeyi ispatlar:
+Lean'de tüm tiplerin tipi yoktur ama à la Tarski bir evren (@sec:univ-hierarchy) onun yerini tutabilir. `V : Type` tipinin, `Type`'ın her tipinin bir kodunu tuttuğunu, ayrıca bir `El` kod çözümü ile bir yönde birbirini geri alan `enc` ve `dec` fonksiyonlarının bulunduğunu varsayın. O zaman @thm:univ-hurkens ispatı `A` yerine `El (code A)` ile yürür ve şu önermeyi ispatlar:
 
 ```lean
 def HurkensStatement : Prop :=

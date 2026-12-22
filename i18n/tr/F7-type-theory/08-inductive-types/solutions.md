@@ -188,7 +188,7 @@ Sol tarafın bir tipi varsa $c_j\,\vec{a} : T\,\vec{p}\,\vec{e}$ olur, yani ört
 ::: solution exr:indt-negative-bool
 $d = \lambda e.\,\mathrm{not}\,(\mathrm{unmk}\,e\,e) : E \to \mathrm{Bool}$ ve $b = d\,(\mathrm{mk}\,d)$ olsun. O zaman
 $$ b \to_\beta \mathrm{not}\,(\mathrm{unmk}\,(\mathrm{mk}\,d)\,(\mathrm{mk}\,d)) \to \mathrm{not}\,(d\,(\mathrm{mk}\,d)) = \mathrm{not}\,b, $$
-olur, yani $b = \mathrm{not}\,b$ yansıma ile geçerlidir. Bir $x$ Boolean değeri üzerinde durum analiziyle $x \ne \mathrm{not}\,x$ elde edilir: durumlar $\mathrm{true} \ne \mathrm{false}$ ve $\mathrm{false} \ne \mathrm{true}$'dur ve kurucular farklı olduğu için geçerlidir. $x = b$ alınca `False` çıkar. Bu, Cantor'un yöntemidir: $\mathrm{mk}$, $E \to \mathrm{Bool}$ tipinden $E$'ye sol tersi olan bir dönüşüm olurdu. Yalnızca birbirinden farklı iki değeri olan bir tip gerekir, impredikatif bir sıra gerekmez ve $b$ teriminin, @thm:indt-negative teoreminin 1. maddesindeki gibi, normal biçimi yoktur. Program bildirimi `E occurs to the left of an arrow, in E` iletisiyle reddeder.
+olur, yani $b = \mathrm{not}\,b$ yansıma ile geçerlidir. Bir $x$ Boolean değeri üzerinde durum analiziyle $x \ne \mathrm{not}\,x$ elde edilir: durumlar $\mathrm{true} \ne \mathrm{false}$ ve $\mathrm{false} \ne \mathrm{true}$'dur ve kurucular farklı olduğu için geçerlidir. $x = b$ alınca `False` çıkar. Bu, Cantor'un yöntemidir: $\mathrm{mk}$, $E \to \mathrm{Bool}$ tipinden $E$'ye giden ve sol tersi olan bir dönüşüm olurdu. Yalnızca birbirinden farklı iki değeri olan bir tip gerekir, impredikatif bir sıra gerekmez ve $b$ teriminin, @thm:indt-negative teoreminin 1. maddesindeki gibi, normal biçimi yoktur. Program bildirimi `E occurs to the left of an arrow, in E` iletisiyle reddeder.
 :::
 
 ::: solution exr:indt-w-initial-list
@@ -210,7 +210,7 @@ burada $T$ hiçbir $\vec{A}$, $\vec{B}_l$ ya da $e_l$ içinde geçmez. Özyinele
 $$ (\vec{a} : \vec{A}) \to (\vec{u}) \to \big((\vec{y} : \vec{B}_1) \to C\,(e_1(\vec{a}, \vec{y}))\,(u_1\,\vec{y})\big) \to \cdots \to C\,(e_0(\vec{a}))\,(c\,\vec{a}\,\vec{u}), $$
 ve $\mathrm{rec} : (i : I) \to (t : T\,i) \to C\,i\,t$ verir. Eşitlik kuralı $\mathrm{rec}\,(e_0(\vec{a}))\,(c\,\vec{a}\,\vec{u}) = f_c\,\vec{a}\,\vec{u}\,(\lambda \vec{y}.\,\mathrm{rec}\,(e_l(\vec{a}, \vec{y}))\,(u_l\,\vec{y}))_l$ biçimindedir ve @exr:indt-family-rec-type içindeki yöntemle tipi korur. Burada özyinelemeli olmayan argümanlar, Dybjer'in şemasındaki gibi önce gelir.
 
-`Vec α` için $I = \mathbb{N}$'dir: `nil` için argüman yoktur ve $e_0 = 0$'dır. `cons` için $\vec{a} = (a, n)$, bir $u : T\,n$ ve $e_0 = n + 1$'dir. `Fin` için `zero`'nun $\vec{a} = (n)$ ve $e_0 = n + 1$'dir. `succ`'ın $\vec{a} = (n)$, $u : T\,n$ ve $e_0 = n + 1$'dir. `Ev` için `zero`'nun $e_0 = 0$'dır. `add_two`'nun $\vec{a} = (n)$, $u : T\,n$ ve $e_0 = n + 2$'dir.
+`Vec α` için $I = \mathbb{N}$'dir: `nil` için argüman yoktur ve $e_0 = 0$'dır. `cons` için $\vec{a} = (a, n)$, bir $u : T\,n$ ve $e_0 = n + 1$'dir. `Fin` tipinde, `zero` için $\vec{a} = (n)$ ve $e_0 = n + 1$'dir. `succ` için $\vec{a} = (n)$, $u : T\,n$ ve $e_0 = n + 1$'dir. `Ev` tipinde, `zero` için $e_0 = 0$'dır. `add_two` için $\vec{a} = (n)$, $u : T\,n$ ve $e_0 = n + 2$'dir.
 
 $e_l$ indisi yalnızca $\vec{a}$ ve $\vec{y}$'yi kullanabilir. İkinci indisi özyinelemeli $u$ argümanını kullanan $c : (u : T\,0) \to T\,(\mathit{size}\,u) \to T\,1$ gibi bir kurucu, $T$ ile birlikte tanımlanan bir $\mathit{size}$ fonksiyonunu gerektirir ve bu, şemanın dışındadır.
 :::

@@ -220,14 +220,14 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 ::: theorem thm:ulc-de-bruijn (Adlar ve indisler)
 1. Adlı $M$ ve $N$ terimleri için $M =_\alpha N$ eşitliği ancak ve ancak $\ulcorner M \urcorner = \ulcorner N \urcorner$ ise sağlanır.
-2. Yerine koyma ile çeviri yer değiştirir: adlı $M$, $N$ terimleri ve bir $x$ değişkeni için
+2. Yerine koyma, çeviriyle değişmelidir: adlı $M$, $N$ terimleri ve bir $x$ değişkeni için
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$
 :::
 
 2. madde, adlar üzerindeki $(\lambda x.M) N \to M[x := N]$ adımının ve indisler üzerindeki @eq:ulc-beta-indices adımının aynı terimi verdiğini söyler. Bu yüzden sonraki kısımların teorisi iki biçimden herhangi birinde yapılabilir.
 
 ::: proof
-1. maddeyi ispatlarız, 2. maddeyi @exr:ulc-de-bruijn-proof için bırakırız. $M$'nin boyutu üzerinde tümevarımla, bütün $\Gamma$ listeleri için aynı anda, $M =_\alpha N$ eşitliğinin ancak ve ancak $\ulcorner M \urcorner_\Gamma = \ulcorner N \urcorner_\Gamma$ ise sağlandığını ispatlarız. Değişkenler ve uygulamalar @def:ulc-alpha ile @def:ulc-de-bruijn içindeki 1. ve 2. maddelerden çıkar. $\lambda x.P$ ve $\lambda y.Q$ için, $z$ iki terimde de $\Gamma$ içinde de geçmeyen bir değişken olsun. Bağlı bir değişkeni ve bulunuşlarını hiçbir yerde geçmeyen bir değişkene yeniden adlandırmak indisleri değiştirmez, bu yüzden
+1. maddeyi ispatlarız, 2. maddeyi @exr:ulc-de-bruijn-proof için bırakırız. $M$'nin boyutu üzerinde tümevarımla, bütün $\Gamma$ listeleri için aynı anda, $M =_\alpha N$ eşitliğinin ancak ve ancak $\ulcorner M \urcorner_\Gamma = \ulcorner N \urcorner_\Gamma$ ise sağlandığını ispatlarız. Değişkenler ve uygulamalar @def:ulc-alpha ile @def:ulc-de-bruijn içindeki 1. ve 2. maddelerden çıkar. $\lambda x.P$ ve $\lambda y.Q$ için, $z$, iki terimin hiçbirinde ve $\Gamma$ içinde geçmeyen bir değişken olsun. Bağlı bir değişkeni ve bulunuşlarını hiçbir yerde geçmeyen bir değişkene yeniden adlandırmak indisleri değiştirmez, bu yüzden
 $$ \ulcorner \lambda x.P \urcorner_\Gamma = \lambda.\ulcorner P \urcorner_{\Gamma, x} = \lambda.\ulcorner P\{z/x\} \urcorner_{\Gamma, z}, $$
 ve $\lambda y.Q$ için de aynısı geçerlidir. Demek ki çeviriler ancak ve ancak $\ulcorner P\{z/x\} \urcorner_{\Gamma, z} = \ulcorner Q\{z/y\} \urcorner_{\Gamma, z}$ ise eşittir. Tümevarım hipotezine göre bu ancak ve ancak $P\{z/x\} =_\alpha Q\{z/y\}$ ise doğrudur, yani @def:ulc-alpha içindeki 3. maddeye göre ancak ve ancak $\lambda x.P =_\alpha \lambda y.Q$ ise doğrudur.
 :::

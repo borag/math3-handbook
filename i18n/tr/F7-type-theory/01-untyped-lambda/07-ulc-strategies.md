@@ -16,7 +16,7 @@ Bir terimin redeksleri, ilk sembollerinin yerine göre soldan sağa sıralanır,
 Girdi: bir $M$ terimi, bir strateji ve adım sayısı için bir $n$ sınırı. Çıktı: indirgemenin terimleri ve sonuncusunun normal biçimde olup olmadığı.
 
 1. $M$'nin redeksi yoksa durun: $M$ normal biçimdedir.
-2. Normal sırada en soldaki redeksi seçin. Bu redeks en dıştadır, çünkü başka bir redeksi içeren redeks onun solunda başlar. Uygulamalı sırada en soldaki en iç redeksi seçin.
+2. Normal sırada en soldaki redeksi seçin. Bu redeks en dıştadır, çünkü başka bir redeksi içeren redeks onun solunda başlar. Uygulamalı sırada en soldaki en içteki redeksi seçin.
 3. Seçilen redeksi indirgeyin ve $n$ adım tamamlanmadıysa yeni terimle 1. adıma gidin.
 :::
 
@@ -52,7 +52,7 @@ normal: true
 normal: true
 ```
 
-Ama normal sıranın durduğu yerde uygulamalı sıra sonsuza kadar da çalışabilir. $(\lambda x.y)\,\Omega$ teriminde en soldaki redeks terimin tamamıdır, en soldaki en iç redeks ise $\Omega$'dır. Bu yüzden `ExampleReduce_strategies`, en çok üç adımla şunu verir:
+Ama normal sıranın durduğu yerde uygulamalı sıra sonsuza kadar da çalışabilir. $(\lambda x.y)\,\Omega$ teriminde en soldaki redeks terimin tamamıdır, en soldaki en içteki redeks ise $\Omega$'dır. Bu yüzden `ExampleReduce_strategies`, en çok üç adımla şunu verir:
 
 ```text
 0  (λx.y)((λx.xx)(λx.xx))

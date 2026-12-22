@@ -39,11 +39,11 @@ $X = \{0, 1\}$ üzerinde $[\![(o \to o) \to o]\!]$ ve $[\![(o \to o) \to o \to o
 :::
 
 ::: exercise exr:tstr-existence {level=2}
-@thm:cic-sn hesabında `Exists` ve `Eq` ile, $p$ bir $\exists n : \mathrm{Nat},\ \mathrm{Nat.add}\,n\,n = \underline{6}$ ifadesinin kapalı ispatı olsun. Bir programın tanığı nasıl bulduğunu ve tanığın ne olduğunu açıklayın. Bu, `Classical.choice` kullanan bir ispat için neden başarısız olur?
+@thm:cic-sn hesabında `Exists` ve `Eq` ile, $p$, $\exists n : \mathrm{Nat},\ \mathrm{Nat.add}\,n\,n = \underline{6}$ ifadesinin kapalı bir ispatı olsun. Bir programın tanığı nasıl bulduğunu ve tanığın ne olduğunu açıklayın. Bu, `Classical.choice` kullanan bir ispat için neden başarısız olur?
 :::
 
 ::: exercise exr:tstr-sound-compute {level=2 compute=true}
-Sonlu küme modelini, `tstr.Terms` içindeki Bölüm 2 terimlerinin her tipli terimi üzerinde $k = 1, 2, 3$ ile çalıştırın ve her terimin ve normal biçiminin eşit değerler aldığını kontrol edin. Sonra normal biçimleri farklı olan ama $k = 2$ için aynı değeri alan iki terim bulun ve bunu @prop:tstr-finite-model önermesinin öngördüğünü kontrol edin.
+Sonlu küme modelini, Bölüm 2'nin `tstr.Terms` içindeki her tipli terimi üzerinde $k = 1, 2, 3$ ile çalıştırın ve her terimin ve normal biçiminin eşit değerler aldığını kontrol edin. Sonra normal biçimleri farklı olan ama $k = 2$ için aynı değeri alan iki terim bulun ve bunu @prop:tstr-finite-model önermesinin öngördüğünü kontrol edin.
 :::
 
 ::: exercise exr:tstr-lean-zfset {level=2 lean=true}

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:cic-rules
-1. $\mathrm{Prop}$ tipi $\mathrm{Sort}\,1$'dir ve $A : \mathrm{Prop}$ için sıra $\mathrm{Sort}\,0$'dır. Bu yüzden $\Pi A{:}\mathrm{Prop}.\,A$ ifadesinin sırası $\mathrm{Sort}\,(\mathrm{imax}(1, 0)) = \mathrm{Prop}$'tur. $\mathrm{Type}$ tipi $\mathrm{Sort}\,2$'dir ve $A : \mathrm{Type}$ için sıra $\mathrm{Sort}\,1$'dir. Bu yüzden $\Pi A{:}\mathrm{Type}.\,A$ ifadesinin sırası $\mathrm{Sort}\,(\mathrm{imax}(2, 1)) = \mathrm{Type}\,1$'dir.
+1. $\mathrm{Prop}$'un tipi $\mathrm{Sort}\,1$'dir ve $A : \mathrm{Prop}$ için sıra $\mathrm{Sort}\,0$'dır. Bu yüzden $\Pi A{:}\mathrm{Prop}.\,A$ ifadesinin sırası $\mathrm{Sort}\,(\mathrm{imax}(1, 0)) = \mathrm{Prop}$'tur. $\mathrm{Type}$'ın tipi $\mathrm{Sort}\,2$'dir ve $A : \mathrm{Type}$ için sıra $\mathrm{Sort}\,1$'dir. Bu yüzden $\Pi A{:}\mathrm{Type}.\,A$ ifadesinin sırası $\mathrm{Sort}\,(\mathrm{imax}(2, 1)) = \mathrm{Type}\,1$'dir.
 2. Bir δ-adımı $\mathrm{add}$'i açar, iki β-adımı $\mathrm{Nat.rec}\,(\lambda \_.\,\mathrm{Nat})\,2\,(\lambda (k\,\mathit{ih} : \mathrm{Nat}).\,\mathrm{Nat.succ}\,\mathit{ih})\,0$ ifadesini verir ve bir ι-adımı $2$'yi verir.
 :::
 
@@ -76,7 +76,7 @@ example : Ev 2 := EO.esucc 1 (EO.osucc 0 EO.zero)
         ∀ {a : Bool} {a_1 : Nat} (t : EO a a_1), motive a a_1 t
 ```
 
-Tek motif, önce Boolean indisini alır. `true` için değeri `Even.rec`'in `motive_1`'i, `false` için değeri `motive_2`'dir. @prop:cic-mutual ispatında olduğu gibi, karşılıklı özyineleyicinin motifi, ikisinden birinci indis üzerinde `Bool.rec` ile tanımlanır.
+Tek motif, önce Boolean indisini alır. `true` için değeri `Even.rec`'in `motive_1`'i, `false` için değeri `motive_2`'dir. @prop:cic-mutual ispatında olduğu gibi, karşılıklı özyineleyicinin motifi, bu iki motiften, birinci indis üzerinde `Bool.rec` kullanılarak tanımlanır.
 :::
 
 ::: solution exr:cic-rose-rec
@@ -159,13 +159,13 @@ Motife $M$ diyelim; tipi $\Pi (a : \mathrm{Nat}).\,\mathrm{Vec}\,\alpha\,a \to \
 $$ s : \Pi (a : \alpha).\,\Pi (n : \mathrm{Nat}).\,\Pi (v : \mathrm{Vec}\,\alpha\,n).\,M\,n\,v \to M\,(\mathrm{Nat.succ}\,n)\,(\mathrm{Vec.cons}\,\alpha\,a\,n\,v). $$
 $i : \mathrm{Nat}$ indis argümanı olsun ve $\mathrm{Vec.cons}\,\alpha\,a\,n\,v : \mathrm{Vec}\,\alpha\,i$ olsun. Üretim $\mathrm{Vec}\,\alpha\,(\mathrm{Nat.succ}\,n) \equiv \mathrm{Vec}\,\alpha\,i$ verir, dolayısıyla @thm:cic-confluence teoreminin 1. maddesi gereğince $i \equiv \mathrm{Nat.succ}\,n$ olur. Sol taraf $\mathrm{Vec.rec}\,\alpha\,M\,z\,s\,i\,(\mathrm{Vec.cons}\,\alpha\,a\,n\,v)$ ifadesinin tipi $M\,i\,(\mathrm{Vec.cons}\,\alpha\,a\,n\,v)$'dir. ι-adımı şunu verir:
 $$ s\,a\,n\,v\,(\mathrm{Vec.rec}\,\alpha\,M\,z\,s\,n\,v). $$
-Burada $\mathrm{Vec.rec}\,\alpha\,M\,z\,s\,n\,v : M\,n\,v$ olur ve bu, $s$'nin dördüncü argümanının tipidir, dolayısıyla sağ tarafın tipi $M\,(\mathrm{Nat.succ}\,n)\,(\mathrm{Vec.cons}\,\alpha\,a\,n\,v)$'dir. $i \equiv \mathrm{Nat.succ}\,n$ olduğundan, uyum onu sol tarafın tipiyle çevrilebilir yapar.
+Burada $\mathrm{Vec.rec}\,\alpha\,M\,z\,s\,n\,v : M\,n\,v$ olur ve bu, $s$'nin dördüncü argümanının tipidir, dolayısıyla sağ tarafın tipi $M\,(\mathrm{Nat.succ}\,n)\,(\mathrm{Vec.cons}\,\alpha\,a\,n\,v)$'dir. $i \equiv \mathrm{Nat.succ}\,n$ olduğundan, kongrüans onu sol tarafın tipiyle çevrilebilir yapar.
 :::
 
 ::: solution exr:cic-defeq-ends
-$\succ^+$, $\succ$'nin geçişken kapanışı olsun. İkilileri şöyle sıralayalım: $a \succ^+ a'$ ya da $a = a'$ ise, $b \succ^+ b'$ ya da $b = b'$ ise ve ikililer farklıysa $(a, b) > (a', b')$ olsun. $a$ ve $b$ güçlü normalleşen olduğundan onların indirgemeleri ve parçaları da öyledir. $(a, b)$'den inen bir zincir, $a$'dan ya da $b$'den inen bir zincir verir, dolayısıyla sonludur. @alg:cic-defeq algoritmasının $(a, b)$ üzerindeki her çağrısının sonlu sayıda çağrı ve döngü yaptığını, her birinin daha küçük bir ikili üzerinde olduğunu gösteririz. Bu da çağrının bu sıra üzerinde tümevarımla bittiğini ispatlar.
+$\succ^+$, $\succ$'nin geçişken kapanışı olsun. İkilileri şöyle sıralayalım: $a \succ^+ a'$ ya da $a = a'$ ise, $b \succ^+ b'$ ya da $b = b'$ ise ve ikililer farklıysa $(a, b) > (a', b')$ olsun. $a$ ve $b$ güçlü normalleşen olduğundan onların indirgenmiş terimleri ve parçaları da öyledir. $(a, b)$'den inen bir zincir, $a$'dan ya da $b$'den inen bir zincir verir, dolayısıyla sonludur. @alg:cic-defeq algoritmasının $(a, b)$ üzerindeki her çağrısının sonlu sayıda çağrı ve döngü yaptığını, her birinin daha küçük bir ikili üzerinde olduğunu gösteririz. Bu da çağrının bu sıra üzerinde tümevarımla bittiğini ispatlar.
 
-Adım 2 biter, çünkü güçlü normalleşen bir terimden $\to$ adımları atar. Açan 3. adımın her turu $a$'yı, ya da $b$'yi, ya da ikisini birden $\to$ bağıntısının bir ya da daha çok adımıyla ulaşılan, daha küçük bir terimle değiştirir. Başlar aynı tanım olduğunda argüman testi, algoritmayı $a$ ve $b$'nin, daha küçük olan öz parçaları ikilileri üzerinde çağırır ve bunlar sonlu sayıdadır. 4. adım, $a \twoheadrightarrow a^*$ ve $b \twoheadrightarrow b^*$ olmak üzere $a^*$ ve $b^*$ zayıf baş normal biçimlerinin parçalarını karşılaştırır. $a^*$'ın bir parçası $a$'dan küçüktür, çünkü $a \twoheadrightarrow a^*$ olur ve sonra bir öz parça gelir. λ-terimlerinin ve Π-tiplerinin gövdeleri, bağlı değişken yeniden adlandırıldıktan sonra karşılaştırılır. Bu, güçlü normalleşmeyi ve sırayı korur. η olmadığı için başka çağrı doğmaz.
+Adım 2 biter, çünkü güçlü normalleşen bir terimden $\to$ adımları atar. 3. adımın, bir tanımı açan her turu $a$'yı, ya da $b$'yi, ya da ikisini birden $\to$ bağıntısının bir ya da daha çok adımıyla ulaşılan, daha küçük bir terimle değiştirir. Başlar aynı tanım olduğunda argüman testi, algoritmayı $a$ ve $b$'nin, daha küçük olan öz parçaları ikilileri üzerinde çağırır ve bunlar sonlu sayıdadır. 4. adım, $a \twoheadrightarrow a^*$ ve $b \twoheadrightarrow b^*$ olmak üzere $a^*$ ve $b^*$ zayıf baş normal biçimlerinin parçalarını karşılaştırır. $a^*$'ın bir parçası $a$'dan küçüktür, çünkü $a \twoheadrightarrow a^*$ olur ve sonra bir öz parça gelir. λ-terimlerinin ve Π-tiplerinin gövdeleri, bağlı değişken yeniden adlandırıldıktan sonra karşılaştırılır. Bu, güçlü normalleşmeyi ve sırayı korur. η olmadığı için başka çağrı doğmaz.
 :::
 
 ::: solution exr:cic-nested-twice
@@ -178,7 +178,7 @@ L2  | nil2 : L2 | cons2 : L1 → L2 → L2
 ve üç tip birbirinin içinde geçer, dolayısıyla tek bir karşılıklı blok oluşturur. $\varphi_1$ ve $\varphi_2$'yi karşılıklı özyineleyiciyle, tersleri de `List.rec` ile tanımlayın:
 $$ \varphi_1\,\mathrm{nil1} = [\,], \quad \varphi_1\,(\mathrm{cons1}\,t\,l) = t :: \varphi_1\,l, \qquad \varphi_2\,\mathrm{nil2} = [\,], \quad \varphi_2\,(\mathrm{cons2}\,l\,r) = \varphi_1\,l :: \varphi_2\,r, $$
 $$ \psi_1\,[\,] = \mathrm{nil1}, \quad \psi_1\,(t :: l) = \mathrm{cons1}\,t\,(\psi_1\,l), \qquad \psi_2\,[\,] = \mathrm{nil2}, \quad \psi_2\,(l :: r) = \mathrm{cons2}\,(\psi_1\,l)\,(\psi_2\,r). $$
-$\psi_2\,(\varphi_2\,x) = x$ için, `Prop` içine giden karşılıklı özyineleyiciyi kullanın. Motifler `L1`'de $\lambda l.\,\psi_1\,(\varphi_1\,l) = l$, `L2`'de $\lambda r.\,\psi_2\,(\varphi_2\,r) = r$ ve `T'`'de doğru önermedir. `nil1` ve `nil2` durumları çevrimle geçerlidir. `cons1 t l` durumunda ι-adımları $\psi_1\,(\varphi_1\,(\mathrm{cons1}\,t\,l)) \equiv \mathrm{cons1}\,t\,(\psi_1\,(\varphi_1\,l))$ verir ve $l$ üzerindeki hipotez $\mathrm{cons1}\,t\,l$ verir. `cons2 l r` durumunda $\psi_2\,(\varphi_2\,(\mathrm{cons2}\,l\,r)) \equiv \mathrm{cons2}\,(\psi_1\,(\varphi_1\,l))\,(\psi_2\,(\varphi_2\,r))$ olur ve $l$ ile $r$ üzerindeki hipotezler $\mathrm{cons2}\,l\,r$ verir. `L2` üzerindeki eşitlik, `L1` üzerindekine ihtiyaç duyar. İç içeliğin iki düzeyinin birlikte ispatlanmasının nedeni budur. Sonra `node : List (List T') → T'`, $\psi_2$'den sonra `node'` olur.
+$\psi_2\,(\varphi_2\,x) = x$ için, `Prop` içine giden karşılıklı özyineleyiciyi kullanın. Motifler `L1`'de $\lambda l.\,\psi_1\,(\varphi_1\,l) = l$, `L2`'de $\lambda r.\,\psi_2\,(\varphi_2\,r) = r$ ve `T'`'de doğru önermedir. `nil1` ve `nil2` durumları çevrimle geçerlidir. `cons1 t l` durumunda ι-adımları $\psi_1\,(\varphi_1\,(\mathrm{cons1}\,t\,l)) \equiv \mathrm{cons1}\,t\,(\psi_1\,(\varphi_1\,l))$ verir ve $l$ üzerindeki hipotez $\mathrm{cons1}\,t\,l$ verir. `cons2 l r` durumunda $\psi_2\,(\varphi_2\,(\mathrm{cons2}\,l\,r)) \equiv \mathrm{cons2}\,(\psi_1\,(\varphi_1\,l))\,(\psi_2\,(\varphi_2\,r))$ olur ve $l$ ile $r$ üzerindeki hipotezler $\mathrm{cons2}\,l\,r$ verir. `L2` üzerindeki eşitlik, `L1` üzerindekine ihtiyaç duyar. İç içeliğin iki düzeyinin birlikte ispatlanmasının nedeni budur. Sonra `node : List (List T') → T'`, önce $\psi_2$'nin, ardından `node'` kurucusunun uygulanmasıdır.
 :::
 
 ::: solution exr:cic-kernel-complete
@@ -186,7 +186,7 @@ $\psi_2\,(\varphi_2\,x) = x$ için, `Prop` içine giden karşılıklı özyinele
 
 $t$ üzerinde tümevarımla gösteririz: $t$'nin $\Gamma$ içinde bir tipi varsa çekirdek, $\mathcal{E}; \Gamma \vdash t : A'$ olacak şekilde basit bir $A'$ tipi döndürür. Bir değişken tipini $\Gamma$'dan alır, `Nat.zero` `Nat` tipini alır ve `Nat.succ`, $\mathrm{Nat} \to \mathrm{Nat}$ alır. $\lambda x{:}A_0.b$ için çekirdek $A_0$'ın sırasını const ve Π ile, $b$'nin basit bir $B$ tipini tümevarım hipoteziyle bulur ve $\Pi x{:}A_0.B$ döndürür. $B$'de değişken olmadığı için bu, $A_0 \to B$'dir. $f\,a$ için tümevarım hipotezi, $f$'nin basit $T_f$ tipini ve $a$'nın basit $A_2$ tipini verir. Üretim, $f$'nin $a : A_1$ olan bir $\Pi x{:}A_1.B_1$ tipini verir. @prop:cic-unique-type gereğince $T_f \equiv \Pi x{:}A_1.B_1$ olur, dolayısıyla $T_f$ bir $A_3 \to B_3$ okudur ve Π-birebirliğiyle $A_3 \equiv A_1$ olur. O zaman $A_2 \equiv A_1 \equiv A_3$, yani $A_2 = A_3$ olur ve 5. adımdaki test, @alg:cic-defeq algoritmasının 1. adımında evet cevabı verir. Çekirdek $B_3$ döndürür. Her çağrı bir öz parça üzerindedir, bu yüzden çekirdek biter. Son olarak $A$ basit olmak üzere $\mathcal{E}; \Gamma \vdash t : A$ ise @prop:cic-unique-type gereğince $A \equiv A'$, yani $A = A'$ olur ve son test 1. adımda evet cevabı verir.
 
-$\mathrm{Nat.rec}.\{1\}$ ile ortaya çıkan tipler, terimlere uygulanmış motifi içerir, örneğin $(\lambda \_.\,\mathrm{Nat})\,n$. Bu yüzden artık normal değildirler ve çevrim testi hesaplamak zorundadır. O zaman ispat, @alg:cic-whnf ve @alg:cic-defeq algoritmasının bu tiplerde bittiğini gerektirir. Motif sabit olduğunda bu, T sisteminin normalleşmesinden (@thm:indt-system-t-sn) çıkar.
+$\mathrm{Nat.rec}.\{1\}$ ile ortaya çıkan tipler, terimlere uygulanmış motifi içerir, örneğin $(\lambda \_.\,\mathrm{Nat})\,n$. Bu yüzden artık normal değildirler ve çevrim testi hesaplamak zorundadır. O zaman ispat, @alg:cic-whnf ve @alg:cic-defeq algoritmalarının bu tiplerde bittiğini gerektirir. Motif sabit olduğunda bu, T sisteminin normalleşmesinden (@thm:indt-system-t-sn) çıkar.
 :::
 
 ::: solution exr:cic-coquand1990
@@ -207,7 +207,7 @@ $P$'nin $\lambda \_.\,\mathrm{Prop}$ motifi `Type` içine iner. Büyük eleme bu
 ::: solution exr:cic-werner1994
 (1) $\mathrm{El} = \mathrm{U.rec}\,(\lambda \_.\,\mathrm{Prop})\,(\lambda A.\,A)$ olsun. $\lambda \_.\,\mathrm{Prop}$ motifinin tipi $U \to \mathrm{Type}$'tır ve ι-kuralı $\mathrm{El}\,(\mathrm{mk}\,A) \to_\iota (\lambda A.\,A)\,A \to_\beta A$ verir.
 
-(2) $\mathrm{mk}\,\mathrm{True}$ ve $\mathrm{mk}\,\mathrm{False}$ terimleri `U` önermesinin ispatlarıdır, dolayısıyla tanım gereği eşittirler ve uyum gereğince şu geçerlidir:
+(2) $\mathrm{mk}\,\mathrm{True}$ ve $\mathrm{mk}\,\mathrm{False}$ terimleri `U` önermesinin ispatlarıdır, dolayısıyla tanım gereği eşittirler ve kongrüans gereğince şu geçerlidir:
 $$ \mathrm{True} \equiv \mathrm{El}\,(\mathrm{mk}\,\mathrm{True}) \equiv \mathrm{El}\,(\mathrm{mk}\,\mathrm{False}) \equiv \mathrm{False}. $$
 O zaman çevrim kuralı $\mathrm{True.intro} : \mathrm{False}$ verir.
 

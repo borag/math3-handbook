@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3, basit tipleri formüller, terimleri ise ispatlar olarak okudu. F sistemi aynı biçimde okunduğunda bir mantık ortaya çıkar. Bu mantıkta bir $X$ tip değişkeni önermelerin değişkenidir ve $\forall X.A$, $A$'nın her $X$ önermesi için geçerli olduğunu söyler.
+Bölüm 3, basit tipleri formüller, terimleri ise ispatlar olarak okudu. F sistemi aynı biçimde okunduğunda bir mantık ortaya çıkar. Bu mantıkta bir $X$ tip değişkeni önermeler için bir değişkendir ve $\forall X.A$, $A$'nın her $X$ önermesi için geçerli olduğunu söyler.
 
 ## Mantık
 
@@ -36,13 +36,13 @@ Bağlı $X$'i $\Gamma$, $A$, $B$, $C$, $M$ ve $N$'de serbest olmayacak biçimde 
 $\wedge$ ve $\vee$ indirgemeleri için @sec:sysf-encodings kısmına bakın. $\exists$ için $(\Lambda X.\lambda k.k\,[B]\,M)\,[C]\,(\Lambda Y.\lambda y{:}A.N)$ terimi, bir $\beta\forall$ adımı ve bir $\beta$ adımıyla $(\Lambda Y.\lambda y{:}A.N)\,[B]\,M$ terimine, sonra bir $\beta\forall$ adımı ve bir $\beta$ adımıyla $N[Y := B][y := M]$ terimine gider.
 :::
 
-Tanımlar, kuralları ve onların dolambaç indirgemelerini verir, ama bir çarpım tipinin sahip olabileceği her eşitliği vermez. $A \wedge B$ tipinde bir $p$ değişkeni için, $\mathrm{fst}\,p$ ile $\mathrm{snd}\,p$ ikilisinin normal biçimi $\Lambda X.\lambda k.k\,(p\,[A]\,(\lambda a.\lambda b.a))\,(p\,[B]\,(\lambda a.\lambda b.b))$ olur. Burada $k$, $a$ ve $b$ değişkenlerinin tipleri yazılmamıştır. Bu terim $p$ değildir, bu yüzden @thm:sysf-church-rosser gereğince $p$'ye $\beta$-denk değildir.
+Tanımlar, kuralları ve onların dolambaç indirgemelerini verir, ama bir çarpım tipinin sahip olabileceği eşitliklerin hepsini vermez. $A \wedge B$ tipinde bir $p$ değişkeni için, $\mathrm{fst}\,p$ ile $\mathrm{snd}\,p$ ikilisinin normal biçimi $\Lambda X.\lambda k.k\,(p\,[A]\,(\lambda a.\lambda b.a))\,(p\,[B]\,(\lambda a.\lambda b.b))$ olur. Burada $k$, $a$ ve $b$ değişkenlerinin tipleri yazılmamıştır. Bu terim $p$ değildir, bu yüzden @thm:sysf-church-rosser gereğince $p$'ye $\beta$-eşit değildir.
 
 $\bot = \forall X.X$ formülü her önermenin geçerli olduğunu söyler. Bu formülün kapalı bir normal terimi $\vdash N : X$ olan, kapalı ve normal bir $N$ ile $\Lambda X.N$ olurdu. O zaman $N$ bir $\lambda$ ya da bir $\Lambda$ olurdu ve ikisinin de tipi $X$ değildir. Demek ki $\bot$'un kapalı bir normal terimi yoktur. Bölüm 6 her terimin bir normal biçimi olduğunu gösterdiğinde bu, ikinci mertebeden önerme mantığının tutarlılığını verir; @prop:cuho-consistency önermesi de Bölüm 3'ün mantığı için aynısını yapmıştı.
 
 ## Aynı tanımlar Lean'de
 
-Lean'de bir önerme bütün önermeler üzerinden nicelenebilir (@sec:sysf-impredicative). Bu yüzden tanımları Lean'de yazabilir ve aksiyom kullanmadan Lean'in bağlaçlarına denk olduklarını ispatlayabiliriz:
+Lean'de bir önerme bütün önermeler üzerinden niceleme yapabilir (@sec:sysf-impredicative). Bu yüzden tanımları Lean'de yazabilir ve aksiyom kullanmadan Lean'in bağlaçlarına denk olduklarını ispatlayabiliriz:
 
 ```lean
 def ImpAnd (A B : Prop) : Prop := ∀ C : Prop, (A → B → C) → C

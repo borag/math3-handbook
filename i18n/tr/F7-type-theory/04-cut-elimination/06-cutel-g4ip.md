@@ -12,7 +12,7 @@ LJ içindeki bir arama sonsuza kadar sürebilir ve @prop:cutel-decidable ispatı
 
 $(p \to q) \to p \Rightarrow p$ sekuentini alın. Bu, Peirce yasasının özüdür. Bir aksiyom değildir ve uygulanabilen tek kural, $(p \to q) \to p$ üzerindeki $\mathrm{L}{\to}$ kuralıdır. Sağ öncül $p \Rightarrow p$ bir aksiyomdur, sol öncül ise şudur:
 $$ (p \to q) \to p \Rightarrow p \to q. $$
-Buna iki kural uygulanır. $\mathrm{R}{\to}$ kuralı $(p \to q) \to p, p \Rightarrow q$ sekuentini verir. Bunda $\mathrm{L}{\to}$ sol öncül olarak $(p \to q) \to p, p \Rightarrow p \to q$ sekuentini verir ve $\mathrm{R}{\to}$ yeniden uygulanınca aynı sekuent, bir $p$ kopyası daha ile elde edilir. $\mathrm{L}{\to}$ kuralı ise sol öncül olarak sekuentin kendisini verir. @fig:cutel-loop ikisini de çizer. Önce $\mathrm{L}{\to}$ deneyen bir arama hiç geri dönmez, önce $\mathrm{R}{\to}$ deneyen bir arama ise gitgide uzayan sekuentler üretir. İki durumda da neden, esas formülünü koruyan $\mathrm{L}{\to}$ kuralının sol öncülüdür.
+Buna iki kural uygulanır. $\mathrm{R}{\to}$ kuralı $(p \to q) \to p, p \Rightarrow q$ sekuentini verir. Bunda $\mathrm{L}{\to}$ sol öncül olarak $(p \to q) \to p, p \Rightarrow p \to q$ sekuentini verir ve $\mathrm{R}{\to}$ yeniden uygulanınca aynı sekuent, bir $p$ kopyası daha ile elde edilir. $\mathrm{L}{\to}$ kuralı ise sol öncül olarak sekuentin kendisini verir. @fig:cutel-loop ikisini de çizer. Önce $\mathrm{L}{\to}$ deneyen bir arama hiç geri dönmez, önce $\mathrm{R}{\to}$ deneyen bir arama ise gitgide uzayan sekuentler üretir. İki durumda da neden, $\mathrm{L}{\to}$ kuralının, esas formülünü koruyan sol öncülüdür.
 
 ::: figure fig:cutel-loop {fig=f7-cutel-loop width=1.0}
 Solda, $(p \to q) \to p \Rightarrow p$ için LJ içindeki arama, aşağıdan yukarıya. $(p \to q) \to p \Rightarrow p \to q$ üzerindeki $\mathrm{L}{\to}$ kuralının sol öncülü aynı sekuenttir ve ok bunu işaretler. $\mathrm{R}{\to}$ ise sonu gelmeden $p$ kopyaları ekler. Sağda, aynı sekuent için G4ip içindeki arama. $\mathrm{L}{\to}{\to}$ kuralı $(p \to q) \to p$ formülünün yerine $q \to p$ koyar ve üç sekuentten sonra $q \to p, p \Rightarrow q$ sekuentine hiçbir kural uygulanmaz, arama türetim bulmadan durur.
@@ -57,7 +57,7 @@ Bir sekuent ancak ve ancak LJ içinde türetilebilirse G4ip içinde türetilebil
 ::: proof
 Bir sekuent G4ip içinde türetilebiliyorsa, LJ kuralı olmayan her G4ip kuralını LJ + Cut içinde bir türetim parçasıyla değiştirin. $\mathrm{L}0{\to}$ kuralı, sol öncülü $\Gamma, p, p \to E \Rightarrow p$ aksiyomu olan $\mathrm{L}{\to}$ kuralıdır. Öteki üçünün her biri için LJ, yeni formülleri esas formülden türetir ve her yeni formül üzerindeki bir kesme, esas formülle zayıflatılmış G4ip öncülünü getirir. Örneğin $\mathrm{L}{\to}{\to}$ için LJ, $\Gamma, (A \to B) \to E \Rightarrow B \to E$ sekuentini türetir, çünkü $B$'den $A \to B$ çıkar. Sol öncülle $B \to E$ üzerindeki bir kesme $\Gamma, (A \to B) \to E \Rightarrow A \to B$ sekuentini verir ve sağ öncülle $\mathrm{L}{\to}$ sonucu verir. Sonra @thm:cutel-hauptsatz kesmeleri kaldırır.
 
-Karşıt yön, [@dyckhoff1992] içindeki ana teoremdir ve burada ispatlamıyoruz. @exr:cutel-dyckhoff1992 alıştırması, sol öncülünden $A \to B$'yi atan basit bir $\mathrm{L}{\to}$ kuralı çaresinin neden türetilebilir sekuentleri kaybettiğini ve G4ip'in bunları nasıl koruduğunu gösterir.
+Karşıt yön, [@dyckhoff1992] içindeki ana teoremdir ve burada ispatlamıyoruz. @exr:cutel-dyckhoff1992 alıştırması, daha basit çarenin, yani sol öncülünden $A \to B$'yi atan bir $\mathrm{L}{\to}$ kuralının neden türetilebilir sekuentleri kaybettiğini ve G4ip'in bunları nasıl koruduğunu gösterir.
 :::
 
 `ToLJ` fonksiyonu ispatın ilk yarısıdır ve `Eliminate` sonra LJ içinde bir türetim yapar. İkinci yarı için bir ispat değil, yalnızca deneysel destek veriyoruz. `TestG4ip` testi, $p$, $q$ ve $r$ atomlarında $3000$ rastgele formül alır. G4ip'in ispatlayıcısı bunların $674$ tanesini türetir. Öteki $2326$ formülün her biri için Bölüm 3'teki program en çok beş dünyalı bir Kripke karşı modeli bulur, bu yüzden sağlamlık gereğince (@prop:cuho-kripke-sound) LJ de onu türetmez. Test ayrıca $674$ türetimin her birini denetler, LJ'ye çevirir, kesmeleri kaldırır ve terimin tipinin o formül olduğunu kontrol eder.
@@ -77,7 +77,7 @@ Girdi: bir $\Gamma \Rightarrow C$ sekuenti. Çıktı: G4ip içinde bir türetim 
 6. İlk başarısız dalla birlikte başarısızlık döndürün.
 :::
 
-@thm:cutel-g4ip-terminates gereğince özyineleme durur. Program, denediği sekuentleri sayar. İşte `Prove` fonksiyonunda 2 ile 5 arasındaki adımlar; burada `step` bir kuralın öncüllerini sırayla arar, `try` ise ilk başarısız dalı tutar:
+@thm:cutel-g4ip-terminates gereğince özyineleme durur. Program, denediği sekuentleri sayar. İşte `Prove` fonksiyonunda 2'den 5'e kadar olan adımlar; burada `step` bir kuralın öncüllerini sırayla arar, `try` ise ilk başarısız dalı tutar:
 
 ```go file=examples/F7/seq/g4ip.go region=cutel-g4ip
 for _, m := range g {

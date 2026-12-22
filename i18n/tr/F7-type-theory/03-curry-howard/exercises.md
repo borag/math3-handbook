@@ -24,8 +24,8 @@ Bu kapalı terimlerin türetimlerini çizin. Her varsayımın ve onu kapatan kur
 :::
 
 ::: exercise exr:cuho-three-p {level=1}
-1. $p \to p \to p$ tipindeki kapalı normal terimleri sıralayın. Etiketlerin adları farkıyla, bu formülün kaç normal türetimi vardır?
-2. $(p \to p) \to p \to p$ tipinin sonsuz sayıda kapalı normal terimi olduğunu gösterin. Bunları Bölüm 2'nin hangi lemması sıralar?
+1. $p \to p \to p$ tipindeki kapalı normal terimleri listeleyin. Etiketlerin adları farkıyla, bu formülün kaç normal türetimi vardır?
+2. $(p \to p) \to p \to p$ tipinin sonsuz sayıda kapalı normal terimi olduğunu gösterin. Bunları Bölüm 2'nin hangi lemması listeler?
 :::
 
 ::: exercise exr:cuho-de-morgan {level=2}

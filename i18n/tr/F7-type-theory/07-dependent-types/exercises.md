@@ -62,11 +62,11 @@ Leibniz eşitliğinin simetrisini ispatlayın: $\mathrm{Eq}$, @eq:dept-leibniz i
 :::
 
 ::: exercise exr:dept-sr-sigma {level=3}
-Özne indirgemesini (@thm:dept-subject-reduction), denetleyicinin sistemindeki güçlü toplamın izdüşüm kurallarına genişletin. Kullandığınız üretim ve Σ için birebirlik durumlarını belirtin.
+Özne indirgemesini (@thm:dept-subject-reduction), denetleyicinin sistemindeki güçlü toplamın izdüşüm kurallarına genişletin. Σ için kullandığınız üretim ve birebirlik durumlarını belirtin.
 :::
 
 ::: exercise exr:dept-decidable-go {level=3}
-`conv` fonksiyonunun, tipli iki $A$ ve $B$ tipinin değerleri üzerinde ancak ve ancak $A \equiv B$ ise evet cevabı verdiğini ispatlayın. Sonra normal biçimi olan ve `Normalize` fonksiyonunun durmadığı tipsiz bir terim verin ve ispatın başarısız olan adımını söyleyin.
+`conv` fonksiyonunun, tipli iki $A$ ve $B$ tipinin değerleri üzerinde ancak ve ancak $A \equiv B$ ise evet cevabı verdiğini ispatlayın. Sonra normal biçimi olan ama üzerinde `Normalize` fonksiyonunun durmadığı tipsiz bir terim verin ve ispatın başarısız olan adımını söyleyin.
 :::
 
 ::: exercise exr:dept-bidir-annotate {level=3}
@@ -89,7 +89,7 @@ Barendregt'ten uyarlanmıştır. $\lambda P$ sisteminden $\lambda{\to}$ sistemin
 
 1. İki tip $A$ ve $B$ için $A \equiv B$ olmasının $|A| = |B|$ verdiğini gösterin.
 2. $A$ bir tip olmak üzere $\Gamma \vdash t : A$ olmasının $|\Gamma| \vdash |t| : |A|$ verdiğini gösterin. Burada $|\Gamma|$, terim değişkenlerini silinmiş tiplerle tutar.
-3. Terimlerin bir redeksi üzerindeki bir β-adımının bir β-adımına dönüştüğünü gösterin ve hiçbir adıma dönüşmeyen bir β-adımı verin.
+3. Terimlerin bir redeksi üzerindeki bir β-adımının tek bir β-adımına dönüştüğünü gösterin ve hiçbir adıma dönüşmeyen bir β-adımı verin.
 :::
 
 ::: exercise exr:dept-lean-sigma {level=2 lean=true}

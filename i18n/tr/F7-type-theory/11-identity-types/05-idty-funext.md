@@ -19,6 +19,6 @@ Lean, fonksiyon genişlemesini aksiyom olarak almaz. `funext` teoremini F4'teki 
 'funext' depends on axioms: [Quot.sound]
 ```
 
-İspat `Eq` kurallarından gelmez: fonksiyonları bir bölüm tipine taşır ve orada `Quot.sound`, noktasal olarak eşit fonksiyonları eşit yapar. Böylece `Quot.sound` aksiyomu, kuralların dışarıda bıraktığı eşitliğin genişleme yönünü Lean'e ekler.
+İspat `Eq` kurallarından gelmez: fonksiyonları bir bölüm tipine taşır ve orada `Quot.sound`, noktasal olarak eşit fonksiyonları eşit yapar. Böylece `Quot.sound` aksiyomu, eşitliğin, kuralların dışarıda bıraktığı genişleme yönünü Lean'e ekler.
 
 Bölüm 8 bu ilkeye bir yerde ihtiyaç duydu. @def:indt-w-type içindeki W-tiplerinin her düğümde bir dal fonksiyonu vardır ve dalları noktasal olarak eşit iki ağaç, yalnızca fonksiyon genişlemesiyle eşittir. Bu yüzden ℕ'nin bir W-tipi olarak kodlanması yalnızca onunla bir denkliktir (@prop:indt-nat-w); @thm:indt-w-initial teoreminin teklik yarısı da öyledir. Kısım 11.6, univalence aksiyomunun fonksiyon genişlemesini gerektirdiğini belirtir (@thm:idty-ua-funext).

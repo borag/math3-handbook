@@ -48,7 +48,7 @@ $E$ bir soyutlama kümesi olsun ve $R_E$, hiçbir indirgemesi $E$ içindeki bir 
 
 1. $R_E$ kümesinin bir aday olduğunu gösterin.
 2. $E$ bütün soyutlamaların kümesiyken $R_E = \mathrm{N}_0$ olduğunu, $E$ boşken $R_E = \mathrm{SN}$ olduğunu gösterin.
-3. $R_E$ ile $R_{E'}$ kümelerinin biri ötekini kapsamayacak şekilde iki soyutlama kümesi $E$ ve $E'$ bulun.
+3. $R_E$ ile $R_{E'}$ kümelerinin hiçbiri ötekini kapsamayacak şekilde iki soyutlama kümesi $E$ ve $E'$ bulun.
 :::
 
 ::: exercise exr:girsn-nu {level=2}

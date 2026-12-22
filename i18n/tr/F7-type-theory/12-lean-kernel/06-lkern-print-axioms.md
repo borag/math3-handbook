@@ -10,7 +10,7 @@ F4, `#print axioms` çıktısını bir ispat hakkında bir olgu olarak okudu (@f
 
 ## Bir bildirimin aksiyomları
 
-`#print axioms` komutu, `Lean/Util/CollectAxioms.lean` dosyasındaki `CollectAxioms.collect` fonksiyonudur. Bir bildirimin adını andığı sabitleri, aşağıdaki kenarlarla dolaşır.
+`#print axioms` komutu, `Lean/Util/CollectAxioms.lean` dosyasındaki `CollectAxioms.collect` fonksiyonudur. Bir bildirimin adını andığı sabitleri, aşağıdaki ayrıtlarla dolaşır.
 
 ::: definition def:lkern-axiom-dependency (Bir bildirimin aksiyomları)
 Bir ortamda, $c$ sabiti $d$ bildiriminin tipinde geçiyorsa $d$ bildirimi $c$ sabitini *kullanır*. $d$ bir tanım, bir teorem ya da bir opak sabit ise ve $c$ onun değerinde geçiyorsa, ya da $d$ bir tümevarımsal tip ise ve $c$ onun kurucularından biriyse de $d$, $c$'yi kullanır. Bir özyineleyici yalnızca tipinin sabitlerini kullanır ve bölüm tiplerinin dört sabiti hiçbir şey kullanmaz. Bir $d$ bildirimi için, $d$'den sıfır ya da daha fazla kullanımdan oluşan bir zincirle erişilen aksiyomlara **bildirimin aksiyomları** (axioms of a declaration) denir ve bunlar $D(d)$ ile yazılır.
@@ -31,7 +31,7 @@ $E$, çekirdeğin kabul ettiği bir ortam ve $d$, $E$'nin bir bildirimi olsun. $
 :::
 
 ::: proof
-$D(d) \subseteq D(d)$ olduğundan $d$ bildirimi $E'$ içindedir. $e$, $c$'yi kullanıyorsa $D(c) \subseteq D(e)$ olur, çünkü $c$'den başlayan bir zincir $e$'den başlayan bir zincirdir. Bu yüzden $e$, $E'$ içindeyse $c$ de $E'$ içindedir. Bir $I$ tümevarımsal tipinin $R$ özyineleyicisi, $I$ içindeyse $E'$ içindedir. Tipi $I$'yı ve küçük öncüllerinde $I$'nın kurucularını ve onların tiplerinin sabitlerini anar; bunların hepsi $I$ ya da kurucuları tarafından kullanılır. $K$, çekirdeğin kendi kodu ile getirdiği sabitler olsun: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` ve `Eq`. Lean 4.36.0'da `#print axioms` bunların her biri için hiçbir aksiyom vermez. Dolayısıyla $D(k) = \emptyset$ olur ve $K$, $E'$ içindedir. @prop:lkern-nat-literals içindeki işlemler $K$ içinde değildir, çünkü çekirdek bir işlemle yalnızca terim onu andığı yerde hesap yapar: `Nat.land`, `Nat.lor` ve `Nat.xor`, `propext`'e bağlıdır.
+$D(d) \subseteq D(d)$ olduğundan $d$ bildirimi $E'$ içindedir. $e$, $c$'yi kullanıyorsa $D(c) \subseteq D(e)$ olur, çünkü $c$'den başlayan bir zincir $e$'den başlayan bir zincirdir. Bu yüzden $e$, $E'$ içindeyse $c$ de $E'$ içindedir. Bir $I$ tümevarımsal tipi $E'$ içindeyse onun $R$ özyineleyicisi de $E'$ içindedir. $R$'nin tipi $I$'yı ve küçük öncüllerinde $I$'nın kurucularını ve onların tiplerinin sabitlerini anar; bunların hepsi $I$ ya da kurucuları tarafından kullanılır. $K$, çekirdeğin kendi kodu ile getirdiği sabitler olsun: `Nat`, `Nat.zero`, `Nat.succ`, `String`, `String.ofList`, `Char`, `Char.ofNat`, `List`, `List.nil`, `List.cons`, `Bool`, `Bool.true`, `Bool.false` ve `Eq`. Lean 4.36.0'da `#print axioms` bunların her biri için hiçbir aksiyom vermez. Dolayısıyla $D(k) = \emptyset$ olur ve $K$, $E'$ içindedir. @prop:lkern-nat-literals içindeki işlemler $K$ içinde değildir, çünkü çekirdek bir işlemle yalnızca terim onu andığı yerde hesap yapar: `Nat.land`, `Nat.lor` ve `Nat.xor`, `propext`'e bağlıdır.
 
 Şimdi $E'$ ortamını sırayla denetleyin ve $e$, onun sıradaki bildirimi olsun. $e$'nin $E$ içindeki denetimi yalnızca $e$'den önceki bildirimlere bakmıştır ve onun yalnızca $E'$ bildirimlerine baktığını gösteriyoruz. Denetim, $e$'nin tipinden ve değerinden başlayarak tipleri çıkarır, terimleri zayıf baş normal biçime getirir ve karşılaştırır (@def:lkern-defeq). Her adım yalnızca üç türden sabit getirir. Birincisi, zaten var olan bir sabitin tipinin ya da değerinin sabitleridir (çıkarım ya da bir δ-adımıyla). İkincisi, zaten var olan bir özyineleyicinin kuralının sabitleri ve karşılaştığı kurucudur (bir ι-adımıyla). Üçüncüsü $K$'nin sabitleridir (bir literalle, @prop:lkern-nat-literals içindeki aritmetikle, @def:lkern-defeq içindeki adım 2 ile ya da bölüm kuralıyla). Adımlar üzerinden tümevarımla her sabit $E'$ içindedir. $E'$ ortamının bir bildiriminin tipi ve değeri $E$'dekiyle aynıdır, bu yüzden her adım aynı cevabı verir ve $e$'nin denetimi, $E$'de olduğu gibi $E'$'de de başarılı olur.
 :::
@@ -46,10 +46,10 @@ El kitabı bunu her Lean bağı için sınar: math3-lean'in `checkaxioms` adım�
 
 ## Dışa aktarma biçimi
 
-`lean4export` aracı, bir Lean dosyasının ortamını, her satırda bir JSON nesnesi olacak şekilde bir metin dosyasına yazar. Her ad, evren düzeyi ve ifade bir numara alır ve sonraki bir satır ona bu numarayla başvurur. Böylece birçok kez geçen bir terim bir kez yazılır. `"in"` satırı bir ad, `"il"` bir düzey, `"ie"` bir ifade ekler. Bunlar, @def:lkern-expression içindeki kurucuların parçalarının yerine numaralar konmuş hâlidir. Diğer satırlar bildirim ekler: `axiom`, `def`, `thm`, `opaque`, `quot` ya da kurucuları ve özyineleyicileriyle `inductive`. @fig:lkern-export, satırları kodladıkları terimin yanına koyar.
+`lean4export` aracı, bir Lean dosyasının ortamını, her satırda bir JSON nesnesi olacak şekilde bir metin dosyasına yazar. Her ad, evren düzeyi ve ifade bir numara alır ve sonraki bir satır ona bu numarayla başvurur. Böylece birçok kez geçen bir terim bir kez yazılır. `"in"` satırı bir ad, `"il"` bir düzey, `"ie"` bir ifade ekler. Bu ifade, @def:lkern-expression içindeki kuruculardan biridir ve parçalarının yerinde numaralar vardır. Diğer satırlar bildirim ekler: `axiom`, `def`, `thm`, `opaque`, `quot` ya da kurucuları ve özyineleyicileriyle `inductive`. @fig:lkern-export, satırları kodladıkları terimin yanına koyar.
 
 ::: figure fig:lkern-export {fig=f7-lkern-export width=1.0}
-`twice` tanımının dışa aktarımının son satırları ve yanında değeri $\lambda f.\,\lambda x.\,f\,(f\,x)$ olan ağaç. İfade tablosunun 9 ile 14 arasındaki satırları ağacı aşağıdan yukarı kurar: iki de Bruijn indisi, iki uygulama ve iki λ-terimi; her biri daha önceki numaralara başvurur. `def` satırı 8 numaralı tipi ve 14 numaralı değeri, 1 yüksekliğiyle birlikte adlandırır.
+`twice` tanımının dışa aktarımının son satırları ve yanında, tanımın $\lambda f.\,\lambda x.\,f\,(f\,x)$ değerinin ağacı. İfade tablosunun 9'dan 14'e kadar olan satırları ağacı aşağıdan yukarı kurar: iki de Bruijn indisi, iki uygulama ve iki λ-terimi; her biri daha önceki numaralara başvurur. `def` satırı 8 numaralı tipi ve 14 numaralı değeri, 1 yüksekliğiyle birlikte adlandırır.
 :::
 
 `Tiny.lean` Lean dosyasını prelude kapalı olarak yazdık: `N`, `z`, `s`, `P` ve `p0` aksiyomları, @fig:lkern-lazy içindeki `twice` ve `two` tanımları ve iki teorem. Lean 4.36.0'ın `leanexport` aracı, yani `lean4export` 3.1.0, dışa aktarımını 60 satırda yazar.
@@ -146,7 +146,7 @@ Bir dışa aktarımı okuyan ve içindeki her bildirimi, @sec:lkern-checking kur
 
 - Lean ile yazılmış `con-leche` ve Rust ile yazılmış `con-ron`. Kılavuz bunlara doğrulanmış çekirdekler der. `con-leche`'nin yardım metni `ConLeche.no_proof_of_False` teoremini belirtir: kabul ettiği bir ortamda `False` tipinde bir sabit yoktur;
 - Chris Bailey'nin Rust ile yazdığı `nanoda`;
-- Carneiro'nun Lean çekirdeğini yeniden Lean ile yazdığı `lean4lean`; parçaları tip teorisinin bir belirtimine karşı doğrulanmıştır [@carneiro2024].
+- Carneiro'nun Lean çekirdeğini yeniden Lean ile yazdığı `lean4lean`; bazı parçaları tip teorisinin bir belirtimine karşı doğrulanmıştır [@carneiro2024].
 
 Lean 4.36.0 araç zincirinin `bin` dizini dördünü de içerir. Ayrıca bir projenin dosyalarını Lean'in kendi çekirdeğinde yeniden oynatan `leanchecker` de oradadır.
 

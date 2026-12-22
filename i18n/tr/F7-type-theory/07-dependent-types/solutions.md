@@ -108,7 +108,7 @@ Serbest $y$ değişkeni nötr $y$ değerine gönderilir. $\lambda x\,y.\,x$ değ
 :::
 
 ::: solution exr:dept-compute
-`examples` klasöründen komutlar `go run ./F7/dept/cmd/dept -check "λn v. cons n zero v" -type "Π(n : Nat). Vec n → Vec (succ n)"` ve aynısı `-check "(one, cons zero zero nil)" -type "Σ(n : Nat). Vec n"` ile. Π örneği 17 satır yazdırır: 6 denetleme, 7 çıkarım ve 4 çevrim adımı. İlk satırları şunlardır:
+`examples` klasöründen komutlar `go run ./F7/dept/cmd/dept -check "λn v. cons n zero v" -type "Π(n : Nat). Vec n → Vec (succ n)"` ve bunun `-check "(one, cons zero zero nil)" -type "Σ(n : Nat). Vec n"` ile yazılmış hâlidir. Π örneği 17 satır yazdırır: 6 denetleme, 7 çıkarım ve 4 çevrim adımı. İlk satırları şunlardır:
 
 ```text
 check λn. λv. cons n zero v ⇐ Π(n : Nat). Vec n → Vec (succ n)
@@ -128,7 +128,7 @@ check λn. λv. cons n zero v ⇐ Π(n : Nat). Vec n → Vec (succ n)
 :::
 
 ::: solution exr:dept-sr-sigma
-İspat üç olgu kullanır, ispatları @lem:dept-pts-basic içindedir. Üretim: $\Gamma \vdash (a, b) : C$ ise bazı $A'$ ve $B'$ için $\Gamma \vdash a : A'$, $\Gamma \vdash b : B'[x := a]$ ve $C \equiv \Sigma x{:}A'.B'$; $\Gamma \vdash \mathrm{fst}\,p : C$ ise $C \equiv A$ olmak üzere $\Gamma \vdash p : \Sigma x{:}A.B$; $\Gamma \vdash \mathrm{snd}\,p : C$ ise aynısı $C \equiv B[x := \mathrm{fst}\,p]$ ile. Birebirlik: $\Sigma x{:}A.B \equiv \Sigma x{:}A'.B'$ ifadesi $A \equiv A'$ ve $B \equiv B'$ verir, çünkü @thm:dept-decidable gereğince ikisinin ortak bir indirgenmiş terimi bir Σ-tipidir.
+İspat üç olgu kullanır; bunların ispatları @lem:dept-pts-basic lemmasındaki ispatlar gibidir. Üretim: $\Gamma \vdash (a, b) : C$ ise bazı $A'$ ve $B'$ için $\Gamma \vdash a : A'$, $\Gamma \vdash b : B'[x := a]$ ve $C \equiv \Sigma x{:}A'.B'$; $\Gamma \vdash \mathrm{fst}\,p : C$ ise $C \equiv A$ olmak üzere $\Gamma \vdash p : \Sigma x{:}A.B$; $\Gamma \vdash \mathrm{snd}\,p : C$ ise aynısı $C \equiv B[x := \mathrm{fst}\,p]$ ile. Birebirlik: $\Sigma x{:}A.B \equiv \Sigma x{:}A'.B'$ ifadesi $A \equiv A'$ ve $B \equiv B'$ verir, çünkü @thm:dept-decidable gereğince ikisinin ortak bir indirgenmiş terimi bir Σ-tipidir.
 
 $\Gamma \vdash \mathrm{fst}\,(a, b) : C$ olsun. Üretim, $C \equiv A$ olmak üzere $\Gamma \vdash (a, b) : \Sigma x{:}A.B$ verir, sonra $\Sigma x{:}A'.B' \equiv \Sigma x{:}A.B$ olmak üzere $\Gamma \vdash a : A'$ verir. Birebirlik $A' \equiv A \equiv C$ verir. Tipler tipli olduğundan $C$ tiplidir, böylece çevrim $\Gamma \vdash a : C$ verir.
 
@@ -150,7 +150,7 @@ $t$ üzerinde tümevarımla, her $A' \equiv A$ için $\Gamma \vdash t : A$ ifade
 ::: solution exr:dept-fomega
 $F\omega$ sisteminin türleri $K ::= * \mid K \to K$, tipleri $A ::= X \mid A \to A \mid \forall X{:}K.\,A \mid \lambda X{:}K.\,A \mid A\,A$ ve terimleri $x$, $\lambda x{:}A.\,t$, $t\,u$, $\Lambda X{:}K.\,t$ ve $t\,A$'dır. Türler üzerinde $|*| = *$ ve $|K \to K'| = |K| \to |K'|$; tipler üzerinde $|X| = X$, $|A \to B| = |A| \to |B|$, $|\forall X{:}K.\,A| = \Pi X{:}|K|.\,|A|$, $|\lambda X{:}K.\,A| = \lambda X{:}|K|.\,|A|$ ve $|A\,B| = |A|\,|B|$; terimler üzerinde $|\Lambda X{:}K.\,t| = \lambda X{:}|K|.\,|t|$, $|t\,A| = |t|\,|A|$ tanımlanır ve terimlerin değişkenleri, λ'sı ve uygulaması için aynı durumlar geçerlidir. $F\omega$ bağlamı, bildirim bildirim eşlenir.
 
-Türetimler üzerinde tümevarımla: aksiyom ve $(\square, \square)$ kuralıyla $\vdash |K| : \square$; $\Theta \vdash A : K$ ifadesi $|\Theta| \vdash |A| : |K|$ verir, $\forall$ için $(\square, *)$, $\to$ için $(*, *)$ ve $\lambda X{:}K$ için $(\square, \square)$ kuralıyla; ve $\Theta; \Gamma \vdash t : A$ ifadesi $|\Theta|, |\Gamma| \vdash |t| : |A|$ verir. Eşleme yerine koymayla yer değiştirir, $|A[X := B]| = |A|[X := |B|]$, bu yüzden tiplerin bir β-adımı bir β-adımına eşlenir. Bir tipi β-eşit bir tipe çeviren $F\omega$ kuralı böylece çevrim kuralına eşlenir ve $t\,B$ durumu, uygulama kuralıyla $|t|\,|B| : |A|[X := |B|] = |A[X := B]|$ verir.
+Türetimler üzerinde tümevarımla: aksiyom ve $(\square, \square)$ kuralıyla $\vdash |K| : \square$; $\Theta \vdash A : K$ ifadesi $|\Theta| \vdash |A| : |K|$ verir, $\forall$ için $(\square, *)$, $\to$ için $(*, *)$ ve $\lambda X{:}K$ için $(\square, \square)$ kuralıyla; ve $\Theta; \Gamma \vdash t : A$ ifadesi $|\Theta|, |\Gamma| \vdash |t| : |A|$ verir. Eşleme yerine koymayla değişmelidir, $|A[X := B]| = |A|[X := |B|]$, bu yüzden tiplerin bir β-adımı bir β-adımına eşlenir. Bir tipi β-eşit bir tipe çeviren $F\omega$ kuralı böylece çevrim kuralına eşlenir ve $t\,B$ durumu, uygulama kuralıyla $|t|\,|B| : |A|[X := |B|] = |A[X := B]|$ verir.
 :::
 
 ::: solution exr:dept-coquand1988

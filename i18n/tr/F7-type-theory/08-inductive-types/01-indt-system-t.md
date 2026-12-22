@@ -70,7 +70,7 @@ T sisteminin her tipli terimi güçlü normalleşendir.
 :::
 
 ::: proof
-$\mathrm{Red}_{\mathbb{N}} = \mathrm{SN}$ alın ve $\mathrm{Red}_{A \to B}$ kümesini @def:stlc-reducible tanımındaki gibi alın. Bir terim soyutlama, $0$ ya da $S\,n$ değilse ona nötr terim deyin. Bir nötr terim bir argümana uygulandığında yeni bir redeks oluşmaz, çünkü $R_A$ her zaman üç argümanıyla birlikte yazılır. Bu yüzden CR1'den CR3'e kadar olan özellikler @prop:stlc-reducible-sn ispatıyla geçerlidir.
+$\mathrm{Red}_{\mathbb{N}} = \mathrm{SN}$ alın ve $\mathrm{Red}_{A \to B}$ kümesini @def:stlc-reducible tanımındaki gibi alın. Bir terim soyutlama, $0$ ya da $S\,n$ değilse ona nötr terim deyin. Bir nötr terim bir argümana uygulandığında yeni bir redeks oluşmaz, çünkü $R_A$ her zaman üç argümanıyla birlikte yazılır. Bu yüzden CR1, CR2 ve CR3 @prop:stlc-reducible-sn ispatıyla geçerlidir.
 
 König lemması gereğince $n \in \mathrm{SN}$ olan bir terimin sonlu sayıda indirgenmiş terimi vardır, çünkü indirgeme ağacı sonlu dallanır ve sonsuz yolu yoktur. $\ell(n)$, $n$'nin bir indirgenmişinin başında bulunan $S$ simgelerinin en büyük sayısı olsun. $n \to n'$ ise $\ell(n') \le \ell(n)$ olur ve $\ell(m) < \ell(S\,m)$ olur.
 

@@ -11,7 +11,7 @@ $(p \vee q) \wedge r \Rightarrow r \wedge (q \vee p)$ sekuentinin LJ içindeki b
 :::
 
 ::: exercise exr:cutel-last-rule {level=1}
-Her sekuent için, sonucu bu biçimde olan LJ kurallarını ve her birinin esas formülünü sıralayın. Bunlardan hangilerinin sekuentin bir türetimini bitirebileceğini söyleyin.
+Her sekuent için, sonucu bu biçimde olan LJ kurallarını ve her birinin esas formülünü listeleyin. Bunlardan hangilerinin sekuentin bir türetimini bitirebileceğini söyleyin.
 
 1. $p \wedge q \Rightarrow p \vee q$
 2. $p \to q, p \Rightarrow q$

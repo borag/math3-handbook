@@ -29,7 +29,7 @@ Bir $M \to M'$ adımı, $M$ içindeki bir dolambacı indirgenmiş terimiyle değ
 
 Üçüncü türden adımlara *sıra değiştirme dönüşümleri* denir. ${\vee}\mathrm{E}$ içeren bir türetim $C$'yi iki kez türetir, her dalda bir kez. Sonra kuralın altında $C$'yi eler. Dönüşüm elemeyi iki dala yukarı taşır. Orada eleme $C$'nin girişiyle karşılaşıp birinci türden bir dolambaç oluşturabilir. Bu adımlar olmasaydı normal bir terim bir case'in dalında bir bağlaç ekleyip case'in altında eleyebilirdi ve aşağıdaki alt formül özelliği bozulurdu.
 
-Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması @prop:stlc-substitution ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, başka bir sırada tiplenir. Bu yüzden @thm:cuho-curry-howard gereğince bir adım, $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
+Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması @prop:stlc-substitution ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, ters sırada tiplenir. Bu yüzden @thm:cuho-curry-howard gereğince bir adım, $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
 
 @fig:cuho-detour, $\wedge$ türünden bir dolambacı gösteriyor. Türetim, $q \wedge p$ ikilisini $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ olarak oluşturur ve onun birinci yarısını, yani $\operatorname{snd} x_1$'i alır. Normal türetim $x_1$'in ikinci yarısını doğrudan alır.
 
@@ -179,7 +179,7 @@ $\vee$ içermeyen parçada, tipi $\bot$ olan bir $P \in \mathrm{SN}$ için her $
 :::
 
 ::: proof
-$A$ üzerinde tümevarımla. $\operatorname{abort}_A P$'nin tek adımlık bir indirgenmiş terimi, $P \to P'$ olmak üzere $\operatorname{abort}_A P'$ terimidir. Ya da $P = \operatorname{abort}_\bot Q$ ise kökte $\bot$ türünden bir dolambaç olan $\operatorname{abort}_A Q$'dur. İki durumda da yeni terim olan $P'$ ya da $Q$, önce $\nu$'ya sonra boyuta göre sıralamada daha küçük bir $(\nu, |\cdot|)$ ikilisine sahiptir, çünkü $\nu(Q) \le \nu(P)$ ve $Q$, $P$'den küçüktür.
+$A$ üzerinde tümevarımla. $\operatorname{abort}_A P$'nin tek adımlık bir indirgenmiş terimi, $P \to P'$ olmak üzere $\operatorname{abort}_A P'$ terimidir. Ya da $P = \operatorname{abort}_\bot Q$ ise, ki o zaman kökte $\bot$ türünden bir dolambaç vardır, $\operatorname{abort}_A Q$'dur. İki durumda da yeni terim olan $P'$ ya da $Q$, önce $\nu$'ya sonra boyuta göre sıralamada daha küçük bir $(\nu, |\cdot|)$ ikilisine sahiptir, çünkü $\nu(Q) \le \nu(P)$ ve $Q$, $P$'den küçüktür.
 
 $A$ bir atom ya da $\bot$ ise $\operatorname{abort}_A P \in \mathrm{SN}$ olduğunu göstermeliyiz. $P$'nin ikilisi üzerinde tümevarımla her tek adımlık indirgenmiş terim SN içindedir, dolayısıyla $\operatorname{abort}_A P$ de SN içindedir.
 
@@ -207,7 +207,7 @@ Normal $M$ terimi üzerinde tümevarımla. $M$ bir değişken ya da giriş ise b
 ## Alt formül özelliği
 
 ::: theorem thm:cuho-subformula (Alt formül özelliği)
-$N$ normal olmak üzere $\Gamma \vdash N : A$ olsun. O zaman $N$'nin her alt teriminin, bulunduğu bağlamdaki tipi, $A$'nın ya da $\Gamma$'nın bir formülünün alt formülüdür. Özellikle $A$'nın normal bir türetimindeki her formül, $A$'nın ya da bir açık varsayımın alt formülüdür.
+$N$ normal olmak üzere $\Gamma \vdash N : A$ olsun. O zaman $N$'nin her alt teriminin, bulunduğu bağlamdaki tipi, $A$'nın ya da $\Gamma$'nın bir formülünün alt formülüdür. Özel olarak, $A$'nın normal bir türetimindeki her formül, $A$'nın ya da bir açık varsayımın alt formülüdür.
 :::
 
 Yani normal terimler **alt formül özelliği**ne (subformula property) sahiptir: normal bir türetim, sonucunun ya da açık varsayımlarının parçası olmayan hiçbir formülü kullanmaz. [[subformula|Alt formüller]] F2'dekilerdir: $\operatorname{Sub}(A)$ kümesi $A$'yı içerir ve $A$, $B \wedge C$, $B \vee C$ ya da $B \to C$ ise $\operatorname{Sub}(B)$ ve $\operatorname{Sub}(C)$ kümelerini de içerir.

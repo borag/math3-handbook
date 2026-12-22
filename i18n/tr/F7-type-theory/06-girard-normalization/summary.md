@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-- Tait'in $\forall X.A$ için maddesi, bir tipin kümesini, o tipin kendisini de içeren örneklerinin kümelerinden tanımlardı (@eq:girsn-tait-forall, @fig:girsn-circle). Saf terimleri Curry biçiminde ele almak yeterlidir (@lem:girsn-erasure).
+- Tait'in $\forall X.A$ için maddesi, bir tipin kümesini, aralarında o tipin kendisi de bulunan örneklerinin kümelerinden tanımlardı (@eq:girsn-tait-forall, @fig:girsn-circle). Saf terimleri Curry biçiminde ele almak yeterlidir (@lem:girsn-erasure).
 - İndirgenebilirlik adayı, CR1, CR2 ve CR3 özelliklerini sağlayan bir terim kümesidir (@def:girsn-neutral, @def:girsn-candidate). SN en büyük adaydır, $\mathrm{N}_0$ ise en küçük adaydır. Adaylar ok altında ve boş olmayan kesişimler altında kapalıdır (@prop:girsn-sn-candidate, @prop:girsn-arrow, @prop:girsn-forall, @fig:girsn-lattice). `Least`, sonlu bir terim kümesi içinde $\mathrm{N}_0$'ı bulur.
 - Bir tip bir aday olarak okunur ve $\forall X$ bütün adaylar üzerindeki kesişim olarak alınır (@def:girsn-interpretation, @thm:girsn-candidates). Tiplerde yerine koyma bu okumayla uyumludur (@prop:girsn-substitution).
 - Her tipli terim, tipinin yorumunun içinde yer alır (@thm:girsn-adequacy). Bu yüzden F sisteminin her terimi güçlü normalleşendir (@thm:girsn-girard, @fig:girsn-opening). `Longest`, en uzun indirgemenin uzunluğu olan $\nu$'yü hesaplar.

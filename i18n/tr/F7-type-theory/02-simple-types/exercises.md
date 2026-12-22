@@ -53,7 +53,7 @@ Her redeksin derecesini, her adımdaki $(d, n)$ çiftini ve normal biçimi verin
 :::
 
 ::: exercise exr:stlc-closed-normal {level=2}
-@lem:stlc-closed-normal ispatındaki yöntemi kullanarak her tip için kapalı normal Church biçimindeki terimleri sıralayın.
+@lem:stlc-closed-normal ispatındaki yöntemi kullanarak her tip için kapalı normal Church biçimindeki terimleri listeleyin.
 
 1. $o \to o \to o$
 2. $(o \to o) \to o$

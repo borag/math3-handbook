@@ -50,7 +50,7 @@ var Defs = [][2]string{
 
 Her tip, verisinin nasıl kullanıldığını söyler. $A \times B$ tipinin bir $p$ elemanı, $k : A \to B \to X$ fonksiyonunu alır ve ona iki bileşeni verir. Bu yüzden $\mathrm{fst}$, $\lambda a.\lambda b.a$ fonksiyonunu geçirir. $A + B$ tipinin bir elemanı iki fonksiyon alır ve bunlardan birini çağırır. Bu yüzden durum analizi $\mathrm{case}$ onları yalnızca iletir. $\mathrm{cons}$ ve $\mathrm{nil}$ ile kurulan $[a_1, a_2, a_3]$ listesinin normal biçimi, tipler çıkarılınca $\Lambda X.\lambda c.\lambda n.c\,a_1\,(c\,a_2\,(c\,a_3\,n))$ olur. Bu, $\mathrm{cons}$ yerine $c$, $\mathrm{nil}$ yerine $n$ konarak alınan liste katlamasıdır. Şu adımlar
 $$ \mathrm{fst}\,[A]\,[B]\,(\mathrm{pair}\,[A]\,[B]\,a\,b) \twoheadrightarrow_\beta a, \qquad \mathrm{case}\,[A]\,[B]\,[C]\,(\mathrm{inl}\,[A]\,[B]\,a)\,f\,g \twoheadrightarrow_\beta f\,a $$
-Bölüm 3'teki dolambaç indirgemeleridir ve $\beta$ ile $\beta\forall$ tarafından yapılır. Boş tip $\bot$'un eleme terimi $\mathrm{exfalso} : \forall A.\bot \to A$'dır ve argümanını $A$'ya uygular.
+Bölüm 3'teki dolambaç indirgemeleridir ve $\beta$ ile $\beta\forall$ tarafından yapılır. Boş tip $\bot$'un eleyicisi $\mathrm{exfalso} : \forall A.\bot \to A$'dır ve argümanını $A$'ya uygular.
 
 ## Boolean değerler ve sayılar
 
@@ -68,7 +68,7 @@ Kapalı bir normal terim argümanlara uygulanmış bir değişken değildir, ç�
 2. $\mathrm{Nat}$ tipindeki kapalı bir normal terim, $f : X \to X \vdash N : X \to X$ olan $\Lambda X.\lambda f{:}X \to X.N$'dir. Ya $N = f$ ya da $f : X \to X, x : X \vdash N' : X$ olan $N = \lambda x{:}X.N'$ olur. İkinci durumda $N'$, argümanlara uygulanmış bir değişkendir. $N'$ üzerinde tümevarımla, o $x$ ya da böyle bir $N''$ için $f\,N''$'dür. Böylece bir $n$ için $N' = f^n x$ olur.
 :::
 
-Bölüm 6'daki Girard teoremi gereğince her kapalı terimin bir normal biçimi vardır ve @thm:sysf-church-rosser gereğince bu biçim tektir. Bu yüzden $\mathrm{Bool}$ tipindeki her kapalı terim, $\mathrm{true}$ ve $\mathrm{false}$'tan tek birine indirgenir.
+Bölüm 6'daki Girard teoremi gereğince her kapalı terimin bir normal biçimi vardır ve @thm:sysf-church-rosser gereğince bu biçim tektir. Bu yüzden $\mathrm{Bool}$ tipindeki her kapalı terim, $\mathrm{true}$ ve $\mathrm{false}$'tan tam olarak birine indirgenir.
 
 ::: proposition prop:sysf-numerals (Sayı terimleri üzerinde aritmetik)
 Her $A$ tipi, her $f : A \to A$ ve $a : A$ kapalı terimi ve her $m, n \ge 0$ için:
@@ -83,14 +83,14 @@ Her $A$ tipi, her $f : A \to A$ ve $a : A$ kapalı terimi ve her $m, n \ge 0$ i�
 3. 1\. madde gereğince $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$ olur. Bu, $n = 0$ için $\mathrm{true}$'dur, aksi hâlde $\mathrm{false}$'a indirgenir.
 :::
 
-Bölüm 2'deki sayı terimleri, sabit tek bir $A$ için $N_A = (A \to A) \to A \to A$ tipindedir ve @prop:stlc-no-predecessor bunlar üzerinde öncelin tanımlanamadığını göstermişti. F sisteminde tek bir sayı terimi her tipte kullanılır ve $\mathrm{Nat}$ üzerindeki bir fonksiyon, $\mathrm{Nat}$'ın kendisinden kurulan bir tipte yineleme yapabilir. Öncel, ikililer üzerinde yineleme yapar: $(0, 0)$'dan başlayıp $(a, b) \mapsto (b, b + 1)$ adımını $n$ kez uygulamak, $n \ge 1$ için $(n - 1, n)$ verir ve cevap birinci bileşendir.
+Bölüm 2'deki sayı terimleri, sabit bir $A$ için $N_A = (A \to A) \to A \to A$ tipindedir ve @prop:stlc-no-predecessor bunlar üzerinde öncelin tanımlanamadığını göstermişti. F sisteminde tek bir sayı terimi her tipte kullanılır ve $\mathrm{Nat}$ üzerindeki bir fonksiyon, $\mathrm{Nat}$'ın kendisinden kurulan bir tipte yineleme yapabilir. Öncel, ikililer üzerinde yineleme yapar: $(0, 0)$'dan başlayıp $(a, b) \mapsto (b, b + 1)$ adımını $n$ kez uygulamak, $n \ge 1$ için $(n - 1, n)$ verir ve cevap birinci bileşendir.
 
 ::: proposition prop:sysf-predecessor (Öncel)
 $\mathrm{pred}\,\overline{0} \twoheadrightarrow_\beta \overline{0}$ ve her $n \ge 0$ için $\mathrm{pred}\,\overline{n + 1} \twoheadrightarrow_\beta \overline{n}$.
 :::
 
 ::: proof
-$\mathrm{pair}\,[\mathrm{Nat}]\,[\mathrm{Nat}]\,a\,b$ yerine $\langle a, b \rangle$ yazalım. $\mathrm{snd}$ ve $\mathrm{fst}$, bunların $\mathrm{Nat}$, $\mathrm{Nat}$ örnekleridir. $p \twoheadrightarrow_\beta \langle \overline{a}, \overline{b} \rangle$ ise @prop:sysf-numerals gereğince $\mathrm{step}\,p \twoheadrightarrow_\beta \langle \mathrm{snd}\,p, \mathrm{succ}\,(\mathrm{snd}\,p) \rangle \twoheadrightarrow_\beta \langle \overline{b}, \overline{b + 1} \rangle$ olur. $k$ üzerinde tümevarımla, $\mathrm{step}^k \langle \overline{0}, \overline{0} \rangle$ terimi $k = 0$ için $\langle \overline{0}, \overline{0} \rangle$'a, $k \ge 1$ için $\langle \overline{k - 1}, \overline{k} \rangle$'a indirgenir. Şimdi @prop:sysf-numerals önermesinin 1. maddesi gereğince $\mathrm{pred}\,\overline{n} \twoheadrightarrow_\beta \mathrm{fst}\,(\overline{n}\,[\mathrm{Nat} \times \mathrm{Nat}]\,\mathrm{step}\,\langle \overline{0}, \overline{0} \rangle) \twoheadrightarrow_\beta \mathrm{fst}\,(\mathrm{step}^n \langle \overline{0}, \overline{0} \rangle)$ olur ve $\mathrm{fst}$ birinci bileşeni alır.
+$\mathrm{pair}\,[\mathrm{Nat}]\,[\mathrm{Nat}]\,a\,b$ yerine $\langle a, b \rangle$ yazalım. $\mathrm{snd}$ ve $\mathrm{fst}$ de kendi $\mathrm{Nat}$, $\mathrm{Nat}$ örneklerini göstersin. $p \twoheadrightarrow_\beta \langle \overline{a}, \overline{b} \rangle$ ise @prop:sysf-numerals gereğince $\mathrm{step}\,p \twoheadrightarrow_\beta \langle \mathrm{snd}\,p, \mathrm{succ}\,(\mathrm{snd}\,p) \rangle \twoheadrightarrow_\beta \langle \overline{b}, \overline{b + 1} \rangle$ olur. $k$ üzerinde tümevarımla, $\mathrm{step}^k \langle \overline{0}, \overline{0} \rangle$ terimi $k = 0$ için $\langle \overline{0}, \overline{0} \rangle$'a, $k \ge 1$ için $\langle \overline{k - 1}, \overline{k} \rangle$'a indirgenir. Şimdi @prop:sysf-numerals önermesinin 1. maddesi gereğince $\mathrm{pred}\,\overline{n} \twoheadrightarrow_\beta \mathrm{fst}\,(\overline{n}\,[\mathrm{Nat} \times \mathrm{Nat}]\,\mathrm{step}\,\langle \overline{0}, \overline{0} \rangle) \twoheadrightarrow_\beta \mathrm{fst}\,(\mathrm{step}^n \langle \overline{0}, \overline{0} \rangle)$ olur ve $\mathrm{fst}$ birinci bileşeni alır.
 :::
 
 `sysf -norm "pred 3"` komutu terimi normal sırayla indirger ve şunu yazdırır:

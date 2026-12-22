@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ulc-free-variables {level=1}
-Her terim için ağacını çizin, @fig:ulc-tree içindeki gibi her bağlı bulunuşu kendi $\lambda$'sına bağlayın ve serbest değişkenlerini ile boyutunu bulun. Terimlerden hangileri kapalıdır?
+Her terim için ağacını çizin, @fig:ulc-tree içindeki gibi her bağlı bulunuşu kendi $\lambda$'sına bağlayın ve serbest değişkenleriyle boyutunu bulun. Terimlerden hangileri kapalıdır?
 
 1. $\lambda x.x y(\lambda y.y x)$
 2. $(\lambda x.x x)(\lambda y.y z)x$

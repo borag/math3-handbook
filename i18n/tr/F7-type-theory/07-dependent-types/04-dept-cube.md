@@ -130,6 +130,6 @@ Karşıtı da geçerlidir [@barendregt1992].
 
 ::: check chk:dept-cube
 1. $\mathrm{Nat} \to *$ türü hangi kuralı gerektirir ve hangi köşelerde bu kural vardır?
-2. $A : *$ bağlamında $\lambda F{:}* \to *.\,F\,A$ hangi köşelerde bir tipi vardır?
+2. $A : *$ bağlamında $\lambda F{:}* \to *.\,F\,A$ teriminin hangi köşelerde bir tipi vardır?
 3. $* : \square$ aksiyomu neden $\square$'e bir tip vermez?
 :::

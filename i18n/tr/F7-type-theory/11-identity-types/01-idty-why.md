@@ -15,7 +15,7 @@ inductive Eq {α : Sort u} (a : α) : α → Prop
   | refl : Eq a a
 ```
 
-Burada $a$ parametredir ve bir indeks vardır. Bu, @def:indt-family anlamında bir ailedir. `Eq.refl a` kurucusu `a = a` için bir ispat üretir ve başka bir şey üretmez. Bu yüzden bir `b` değişkeni için `a = b` ispatı yalnızca bir hipotez yoluyla var olabilir. `Eq.rec` özyineleyicisi @def:indt-recursor içindeki tarifi izler. `pp.proofs` seçeneği açıkken Lean 4.36.0 şunu yazdırır:
+Burada $a$ parametredir ve bir indis vardır. Bu, @def:indt-family anlamında bir ailedir. `Eq.refl a` kurucusu `a = a` için bir ispat üretir ve başka bir şey üretmez. Bu yüzden bir `b` değişkeni için `a = b` ispatı yalnızca bir hipotez yoluyla var olabilir. `Eq.rec` özyineleyicisi @def:indt-recursor içindeki tarifi izler. `pp.proofs` seçeneği açıkken Lean 4.36.0 şunu yazdırır:
 
 ```text
 @Eq.rec : {α : Sort u_2} → {a : α} → {motive : (a_1 : α) → a = a_1 → Sort u_1} →

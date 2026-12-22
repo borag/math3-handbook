@@ -14,7 +14,7 @@ Lean 4'ün çekirdeğinde Temmuz 2026'da bulunan iki hata, çekirdek hatasının
 
 Lean 4 deposunun 14484 numaralı sorununda Hulin, çekirdeğin bir `opaque` bildiriminin değerini, tanımlarda ve teoremlerde yaptığı gibi serbest değişkenler açısından denetlemediğini gösterdi. Bir metaprogram önce çekirdeğe, bir serbest değişkenin tipini önbelleğine kaydettirebiliyor, sonra değeri o serbest değişken olan, tipi `False` olan opak bir sabit ekleyebiliyordu. Düzeltme olan 14498 numaralı çekme isteği, çekirdeğin opak değerleri de denetlemesini sağlar. Düzeltme, dışa aktarma biçimi serbest bir değişkeni ifade edemediği için @sec:lkern-print-axioms içindeki bağımsız denetleyicilerin bu hatadan etkilenmediğini de not eder.
 
-14576 numaralı sorunda, Collatz sanısının Lean'deki iddia edilen bir ispatı denetlenirken aksiyomsuz bir `False` ispatı bulundu. Çekirdek, parametreleri yanlış tipli iç içe bir tümevarımsal tip kabul edildikten sonra, yapısı yansıttığı değerle uyuşmayan bir izdüşümü kabul etti. Düzeltme olan 14577 numaralı çekme isteği, çekirdeğin her iç içe geçen kullanımın parametrelerini denetlemesini sağlar. İç içe tiplerin çevirisi (@def:indt-declaration) bu parametreleri atlamıştı. Carneiro, `lean4lean` programını yazarken bulduğu üçüncü bir hatayı bildirir [@carneiro2024].
+14576 numaralı sorunda, Collatz sanısının Lean'deki iddia edilen bir ispatı denetlenirken aksiyomsuz bir `False` ispatı bulundu. Çekirdek, parametreleri yanlış tipli iç içe bir tümevarımsal tip kabul edildikten sonra, yapısı, izdüşümü alınan değerle uyuşmayan bir izdüşümü kabul etti. Düzeltme olan 14577 numaralı çekme isteği, çekirdeğin her iç içe geçen kullanımın parametrelerini denetlemesini sağlar. İç içe tiplerin çevirisi (@def:indt-declaration) bu parametreleri atlamıştı. Carneiro, `lean4lean` programını yazarken bulduğu üçüncü bir hatayı bildirir [@carneiro2024].
 
 ## Çekirdeğin çevresinden geçen yollar
 
@@ -30,9 +30,9 @@ Bunu Lean 4.36.0'da denetledik. `theorem nd : (12345 : Nat) * 6789 = 83810205 :=
 
 `implemented_by` ile aksiyom yanlış olabilir ve Lean 4.36.0 bu durumda bir `False` ispatını kabul eder (@exr:lkern-native-decide). `#print axioms` çıktısı yeni aksiyomu gösterir ve math3-lean içindeki `checkaxioms` onu reddeder (@prop:m3l-axioms-check). Başvuru kılavuzu, bu aksiyomların yalnızca çekirdeğe değil bütün derleyiciye bağlı olan ispatları izlediğini söyler [@leanreference2026].
 
-`sorryAx : (α : Sort u) → Bool → α` aksiyomu her tipten bir eleman verir. Ayrıntılandırıcı onu, bir ispatın eksik olduğu yere, `sorry` sözcüğünden ya da bir hatadan sonra koyar. Lean bildirimin `sorry` kullandığı konusunda uyarır ve `#print axioms` komutu `sorryAx` aksiyomunu listeler. Her şeyi ispatlayan bir aksiyomdur ve bitmiş bir ispat onu kullanmamalıdır.
+`sorryAx : (α : Sort u) → Bool → α` aksiyomu her tipten bir eleman verir. Ayrıntılandırıcı onu, bir ispatın eksik olduğu yere, `sorry` kelimesinden ya da bir hatadan sonra koyar. Lean bildirimin `sorry` kullandığı konusunda uyarır ve `#print axioms` komutu `sorryAx` aksiyomunu listeler. Her şeyi ispatlayan bir aksiyomdur ve bitmiş bir ispat onu kullanmamalıdır.
 
-Bazı yollar hiçbir aksiyom bırakmaz: @sec:lkern-role içindeki `debug.skipKernelTC` seçeneği, denetimsiz bir bildirim ekleyen `addDeclWithoutChecking` fonksiyonu ve bellekteki ortamı değiştiren bir metaprogram. `leanchecker` ve @sec:lkern-print-axioms içindeki dış denetleyicilerin nedeni bunlardır. Bu araçlar sonucu yeni bir süreçte ya da dışa aktarmadan yeniden denetler.
+Bazı yollar hiçbir aksiyom bırakmaz: @sec:lkern-role içindeki `debug.skipKernelTC` seçeneği, bir bildirimi denetlemeden ekleyen `addDeclWithoutChecking` fonksiyonu ve bellekteki ortamı değiştiren bir metaprogram. `leanchecker` ve @sec:lkern-print-axioms içindeki dış denetleyicilerin nedeni bunlardır. Bu araçlar sonucu yeni bir süreçte ya da dışa aktarmadan yeniden denetler.
 
 ## Derleyici ve makine
 
@@ -49,7 +49,7 @@ Son olarak kurallar yanlış olabilir: hatasız bir çekirdek de, tip teorisi `F
 ::: theorem thm:lkern-carneiro (Lean'in tip teorisi, Carneiro'ya göre)
 Lean 3'ün üç aksiyomlu tip teorisi için:
 
-1. her $n$ için $n$ tane erişilemez kardinalli ZFC tutarlıysa Lean tutarlıdır (Sonuç 6.8);
+1. $n$ tane erişilemez kardinalli ZFC, her $n$ için tutarlıysa Lean tutarlıdır (Sonuç 6.8);
 2. bir terimin tanımsal eşitlik farkıyla tek bir tipi vardır (Teorem 4.1);
 3. tanımsal eşitlik ve dolayısıyla tip denetimi karar verilemezdir;
 4. çekirdeğin yaptığı denetim, tanımsal eşitliği gerektiren karar verilebilir bir testtir, ama karar verdiği bağıntı geçişken değildir ve bu bağıntı için indirgeme tipleri korumaz.

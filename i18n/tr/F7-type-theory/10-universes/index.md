@@ -12,7 +12,7 @@ F4, Lean'in evrenlerini bir yığın olarak tanıttı: `Prop`, sonra `Type`, son
 Lean'in evrenleri ve bazı tipleri. `Prop` önermeleri tutar; bunların arasında `∀ p : Prop, p → p` vardır, bu önerme `Prop` üzerinde niceleme yapar ve `Prop` içinde kalır. `Type`, `ℕ`, `ℕ → Prop` ve `Bool` tiplerini tutar. `Type 1`, `Type` tipini ve `∀ α : Type, α → α` tipini tutar; bu tip `Type` üzerinde niceleme yapar ve bu yüzden bir düzey yukarı çıkar. Her evren, üstündeki evrenin bir terimidir.
 :::
 
-`examples/F7/univ` Go paketi, düzey ifadelerinin eşitsizliklerine karar verir ve tümevarımsal bildirimler üzerinde büyük eleme testini çalıştırır. Ayrıca Hurkens'in terimini, bütün tiplerin tipine sahip olan Bölüm 7'deki denetleyicide denetler; bu denetleyicide terim sonsuza kadar indirgenir. Lean 4.36.0 bu bölümün evrenlerini denetler ve her tip için bir kodu olan bir evrenin `False` verdiğine dair bir ispatı denetler.
+`examples/F7/univ` Go paketi, düzey ifadelerinin eşitsizliklerine karar verir ve tümevarımsal bildirimler üzerinde büyük eleme testini çalıştırır. Ayrıca Hurkens'in terimini, Bölüm 7'deki denetleyicinin bütün tiplerin tipini içeren hâlinde denetler; orada terim sonsuza kadar indirgenir. Lean 4.36.0 bu bölümün evrenlerini denetler ve her tip için bir kodu olan bir evrenin `False` verdiğine dair bir ispatı denetler.
 
 ## Hedefler
 

@@ -27,7 +27,7 @@ $\mathcal{E}; \Gamma \vdash t : A$ yargısı şu kurallarla verilir:
 $$ \dfrac{}{\mathcal{E}; \Gamma \vdash \mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)}\ \mathrm{sort} \qquad \dfrac{x : A \in \Gamma}{\mathcal{E}; \Gamma \vdash x : A}\ \mathrm{var} \qquad \dfrac{(c : A) \in \mathcal{E}}{\mathcal{E}; \Gamma \vdash c : A}\ \mathrm{const} $$
 $$ \dfrac{\mathcal{E}; \Gamma \vdash A : \mathrm{Sort}\,u \quad \mathcal{E}; \Gamma, x : A \vdash B : \mathrm{Sort}\,v}{\mathcal{E}; \Gamma \vdash \Pi x{:}A.B : \mathrm{Sort}\,(\mathrm{imax}(u, v))}\ \Pi \qquad \dfrac{\mathcal{E}; \Gamma, x : A \vdash b : B \quad \mathcal{E}; \Gamma \vdash \Pi x{:}A.B : \mathrm{Sort}\,u}{\mathcal{E}; \Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \lambda $$
 $$ \dfrac{\mathcal{E}; \Gamma \vdash f : \Pi x{:}A.B \quad \mathcal{E}; \Gamma \vdash a : A}{\mathcal{E}; \Gamma \vdash f\,a : B[x := a]}\ \mathrm{app} \qquad \dfrac{\mathcal{E}; \Gamma \vdash t : A \quad \mathcal{E}; \Gamma \vdash B : \mathrm{Sort}\,u \quad A \equiv B}{\mathcal{E}; \Gamma \vdash t : B}\ \mathrm{conv} $$
-Burada $\mathcal{E}$ iyi biçimlidir, $\Gamma$ $\mathcal{E}$ içinde iyi biçimli bir bağlamdır ve $(c : A) \in \mathcal{E}$, $\mathcal{E}$'nin $c$'yi $A$ tipiyle bildirdiği anlamına gelir. $\equiv$ çevrimi, terimler üzerinde şunları içeren en küçük uyum bağıntısıdır:
+Burada $\mathcal{E}$ iyi biçimlidir, $\Gamma$ $\mathcal{E}$ içinde iyi biçimli bir bağlamdır ve $(c : A) \in \mathcal{E}$, $\mathcal{E}$'nin $c$'yi $A$ tipiyle bildirdiği anlamına gelir. $\equiv$ çevrimi, terimler üzerinde şunları içeren en küçük kongrüanstır:
 
 1. $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ β-adımları;
 2. $\mathcal{E}$'nin her $c : A := t$ tanımı için $c \to_\delta t$ δ-adımları;
@@ -39,7 +39,7 @@ Sıralar, Π, λ ve uygulama için kurallar, $\mathrm{Sort}\,u$ sıraları, $\ma
 
 Her ι-adımı, bir özyineleyicinin bir kurucu üzerindeki hesabıdır. $M$ motifi ile $z$ ve $s$ durumlarına sahip `Nat` özyineleyicisi için iki adım şudur:
 $$ \mathrm{Nat.rec}\,M\,z\,s\,\mathrm{Nat.zero} \to_\iota z, \qquad \mathrm{Nat.rec}\,M\,z\,s\,(\mathrm{Nat.succ}\,n) \to_\iota s\,n\,(\mathrm{Nat.rec}\,M\,z\,s\,n). $$
-η-denklemi Lean'de çevrimin bir parçasıdır ve $\lambda x{:}\mathrm{Nat}.\,\mathrm{Nat.succ}\,x$ terimini $\mathrm{Nat.succ}$'a eşit yapar. Ama $\to$ yeniden yazma bağıntısının bir adımı değildir: bu bölümde $\to$, $\to_\beta$, $\to_\delta$ ve $\to_\iota$ bağıntılarının birleşimidir ve $\twoheadrightarrow$ onun yansıyan ve geçişken kapanışıdır. @fig:cic-conversion dördünü tek bir örnek üzerinde gösterir.
+η-denklemi Lean'de çevrimin bir parçasıdır ve $\lambda x{:}\mathrm{Nat}.\,\mathrm{Nat.succ}\,x$ terimini $\mathrm{Nat.succ}$'a eşit yapar. Ama $\to$ yeniden yazma bağıntısının bir adımı değildir: bu bölümde $\to$ bağıntısı, $\to_\beta$, $\to_\delta$ ve $\to_\iota$ bağıntılarının birleşimidir ve $\twoheadrightarrow$ onun yansıyan ve geçişken kapanışıdır. @fig:cic-conversion dördünü tek bir örnek üzerinde gösterir.
 
 ::: figure fig:cic-conversion {fig=f7-cic-conversion width=1.0}
 Tek bir örnek üzerinde dört çevrim türü; `Nat.add`, @eq:cic-add içindeki add tanımıdır. η-denklemi `Nat.succ`'ı bir λ-terimine çevirir. Bir δ-adımı `Nat.add`'i açar, iki β-adımı argümanları yerine yerleştirir ve özyineleyici, $1 = \mathrm{Nat.succ}\,0$ üzerinde bir ι-adımı, iki β-adımı ve bir ι-adımıyla hesap yapar. Çekirdek aynı adımları yazdırır.

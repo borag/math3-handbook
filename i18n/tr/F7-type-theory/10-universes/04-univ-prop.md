@@ -27,7 +27,7 @@ Bütün `a` ve `b` önermeleri için `PAnd a b ↔ a ∧ b` olur.
 @fig:univ-prop iki tür niceleyiciyi yan yana koyuyor.
 
 ::: figure fig:univ-prop {fig=f7-univ-prop width=1.0}
-Bir Π-tipinin indiği yer. Solda `∀ α : Type, α → α`, `Type` üzerinde niceleme yapar ve bir düzey yukarıdaki `Type 1` içine iner; kulede yukarı doğru bir okla çizilir. Sağda `∀ α : Type, Nonempty α → Nonempty α`, değişkenini `Type` içinden alır ve `Prop` içine iner, bu aşağı bir oktur. `∀ p : Prop, p → p` ise değişkenini `Prop` içinden alır ve orada kalır, bu bir halkadır.
+Bir Π-tipinin indiği yer. Solda `∀ α : Type, α → α`, `Type` üzerinde niceleme yapar ve bir düzey yukarıdaki `Type 1` içine iner; kulede yukarı doğru bir okla çizilir. Sağda `∀ α : Type, Nonempty α → Nonempty α`, değişkenini `Type` içinden alır ve `Prop` içine iner, bu aşağı bir oktur. `∀ p : Prop, p → p` ise değişkenini `Prop` içinden alır ve orada kalır, bu bir döngüdür.
 :::
 
 ## Kazanç
@@ -38,7 +38,7 @@ Kural ayrıca bir önermenin bütün önermeler üzerinde niceleme yapmasına iz
 
 ## Bedel
 
-Reynolds, F sisteminin tiplerinin, her tipin bütün değerlerinin bir kümesi olduğu bir modelinin bulunmadığını gösterdi (@thm:sysf-reynolds). Lean bu sorunu `Prop` için şöyle önler: ispatlar bilgi taşımaz ve bir model her önermeyi en çok bir elemanlı bir küme olarak okuyabilir. Bu tür kümelerin çarpımı da en çok bir elemanlıdır, dolayısıyla impredikatif kural orada zarar vermez. Bu okuma bir şeyi yasaklar: bir önermenin ispatlarını veriye gönderen ve iki ispatı birbirinden ayıran bir fonksiyonu.
+Reynolds, F sisteminin tiplerinin, her tipin kendi bütün değerlerinin kümesi olduğu bir modeli bulunmadığını gösterdi (@thm:sysf-reynolds). Lean bu sorunu `Prop` için şöyle önler: ispatlar bilgi taşımaz ve bir model her önermeyi en çok bir elemanlı bir küme olarak okuyabilir. Bu tür kümelerin çarpımı da en çok bir elemanlıdır, dolayısıyla impredikatif kural orada zarar vermez. Bu okuma bir şeyi yasaklar: bir önermenin ispatlarını veriye gönderen ve iki ispatı birbirinden ayıran bir fonksiyonu.
 
 Bir tümevarımsal tipin özyineleyicisi, terimlerini bir motife gönderir. `Prop` içindeki bir tip için, $u \ge 1$ olmak üzere `Sort u` içine giden bir motif ispatları veriye gönderirdi. Tümevarımsal bir önermenin `Prop` dışındaki bir evrene elenmesine **büyük eleme** (large elimination) denir. Lean buna yalnızca @sec:univ-irrelevance kısmındaki önermeler için izin verir. Diğerlerinde özyineleyicinin motifi `Prop` içine inmelidir: Lean'in yazdırdığı `@Or.rec` tipi `∀ {a b : Prop} {motive : a ∨ b → Prop}` ile başlar.
 

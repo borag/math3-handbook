@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Lean, `Init` kütüphanesinde dört güvenli aksiyom bildirir. Ayrıca yalnızca derleyici için olan, `lcProof` gibi sekiz `unsafe` aksiyom bildirir. Çekirdek bunları güvenli bir bildirimde kabul etmez. Dört aksiyomdan `sorryAx` eksik bir ispatın yerini tutar (@sec:lkern-trust). Diğer üçü, F4'teki [[standard-axioms|standart aksiyomlarıdır]] (@def:tac-standard-axioms). Bu kısım, F4'ün vaat ettiği Diaconescu teoremini ispatlar (@prop:tac-em-from-choice): seçim, diğer iki aksiyomla birlikte, üçüncü hâlin olmazlığını verir.
+Lean, `Init` kütüphanesinde dört güvenli aksiyom bildirir. Ayrıca yalnızca derleyici için olan, `lcProof` gibi sekiz `unsafe` aksiyom bildirir. Çekirdek bunları güvenli bir bildirimde kabul etmez. Dört aksiyomdan `sorryAx` eksik bir ispatın yerini tutar (@sec:lkern-trust). Diğer üçü, F4'ün [[standard-axioms|standart aksiyomlarıdır]] (@def:tac-standard-axioms). Bu kısım, F4'ün vaat ettiği Diaconescu teoremini ispatlar (@prop:tac-em-from-choice): seçim, diğer iki aksiyomla birlikte, üçüncü hâlin olmazlığını verir.
 
 ## Aksiyomlar
 
@@ -21,7 +21,7 @@ axiom Classical.choice {α : Sort u} : Nonempty α → α
 
 Çekirdek için her biri bir `axiomDecl`'dir (@def:lkern-environment). Bir tipi vardır, değeri yoktur ve hiçbir şey onu açmaz.
 
-`propext` aksiyomu (@def:sfq-propext) iki denk önermenin eşit olduğunu söyler. `Classical.choice` aksiyomu, $A$'nın bir elemanı olduğunun ispatını, yani `Nonempty A` önermesinin bir ispatını alır ve $A$'dan bir eleman verir. `Nonempty A`'nın bütün ispatları eşit olduğundan (@prop:lkern-proof-irrelevance), `Classical.choice` her boş olmayan tipten bir eleman seçer ve her seferinde aynı elemanı seçer.
+`propext` aksiyomu (@def:sfq-propext) iki denk önermenin eşit olduğunu söyler. `Classical.choice` aksiyomu, $A$'nın bir elemanı olduğunun ispatını, yani `Nonempty A` önermesinin bir ispatını alır ve $A$'dan bir eleman verir. `Nonempty A`'nın bütün ispatları eşit olduğundan (@prop:lkern-proof-irrelevance), `Classical.choice` boş olmayan her tipten bir eleman seçer ve her seferinde aynı elemanı seçer.
 
 Kütüphane `Classical.choose`'u bundan tanımlar. $A$ üzerinde bir $P$ yüklemi ve $\exists x,\ P\,x$ önermesinin bir $h$ ispatı için `Classical.choose h` terimi $A$'dan bir elemandır ve `Classical.choose_spec h` bu elemanın $P$ özelliğine sahip olduğunu ispatlar.
 
@@ -40,7 +40,7 @@ $$ {#eq:lkern-diaconescu-uv}
 
 İkisinin de bir elemanı vardır: $U\,\mathrm{True}$ sol tarafı sayesinde, $V\,\mathrm{False}$ da sol tarafı sayesinde sağlanır. Bu iki varlık ispatı $h_U$ ve $h_V$ olsun. $u := \mathrm{choose}\,h_U$ ve $v := \mathrm{choose}\,h_V$ olsun. O zaman `choose_spec` gereğince $U\,u$ ve $V\,v$ sağlanır.
 
-Önce $p$'nin $u = v$'yi gerektirdiğini gösterelim. $p$'yi varsayalım. O zaman her $x$ için $U\,x$ ve $V\,x$'in ikisi de sağ tarafları sayesinde sağlanır. Bu yüzden $U\,x \leftrightarrow V\,x$ olur ve `propext` $U\,x = V\,x$ verir. Fonksiyon genişlemesi $U = V$ verir. Şimdi $\mathrm{choose}\,h_U$ teriminde $U$'yu $V$ ile değiştirelim: terim $\mathrm{choose}\,h'$ olur ve $h'$, $\exists x,\ V\,x$ önermesinin bir ispatıdır. İspat ilgisizliği gereğince $h' \equiv h_V$ olur. Böylece $u = \mathrm{choose}\,h' = \mathrm{choose}\,h_V = v$ bulunur.
+Önce $p$'nin $u = v$'yi gerektirdiğini gösterelim. $p$'yi varsayalım. O zaman her $x$ için $U\,x$ ve $V\,x$'in ikisi de sağ tarafları sayesinde sağlanır. Bu yüzden $U\,x \leftrightarrow V\,x$ olur ve `propext` $U\,x = V\,x$ verir. Fonksiyon genişlemesi $U = V$ verir. Şimdi $\mathrm{choose}\,h_U$ teriminde $U$ yerine $V$ yazalım: terim $\mathrm{choose}\,h'$ olur ve $h'$, $\exists x,\ V\,x$ önermesinin bir ispatıdır. İspat ilgisizliği gereğince $h' \equiv h_V$ olur. Böylece $u = \mathrm{choose}\,h' = \mathrm{choose}\,h_V = v$ bulunur.
 
 Sonra $U\,u$ ve $V\,v$ olgularına bakalım. İkisinden birinin sağ tarafı sağlanıyorsa $p$ sağlanır ve $p \vee \neg p$ çıkar. Aksi hâlde $u = \mathrm{True}$ ve $v = \mathrm{False}$ olur. O zaman $u \neq v$ olur, çünkü $\mathrm{True} = \mathrm{False}$ olsaydı `True`'nun ispatı `False`'un ispatına dönüşürdü. İlk parça gereğince $p$ sağlansaydı $u = v$ olurdu. Demek ki $\neg p$ sağlanır ve $p \vee \neg p$ yine çıkar.
 :::
@@ -101,6 +101,6 @@ Terimi satır satır okuyun. İki `let`, @eq:lkern-diaconescu-uv içindeki $U$ v
 :::
 
 ::: check chk:lkern-axioms
-1. @thm:lkern-diaconescu teoreminin ispatı, $U = V$ adımında üç aksiyomdan hangisini kullanır?
+1. @thm:lkern-diaconescu teoreminin ispatı, $U = V$ adımında üç aksiyomdan hangilerini kullanır?
 2. İspat, $h'$ ve $h_V$ gibi iki ispat için neden $\mathrm{choose}\,h' = \mathrm{choose}\,h_V$ eşitliğine ihtiyaç duyar ve bunu çekirdeğin hangi kuralı verir?
 :::

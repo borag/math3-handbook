@@ -6,9 +6,9 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@def:dept-coc içindeki yapılar hesabının iki sırası vardır, $*$ ve $\square$. Tipleri yalnızca sıralar, değişkenler, uygulamalar ve Π-tipleridir. Doğal sayılar, listeler ve eşitlik, F sistemindeki gibi impredikatif kodlamalarla bu hesapta kodlanmak zorundadır ve bu kodların tümevarım ilkesi yoktur. Bölüm 8, Lean'e tümevarımsal tipleri kendi kuralları olan yeni sabitler olarak ekledi. **Tümevarımsal yapılar hesabı** (calculus of inductive constructions), yapılar hesabına üç ekleme yapılmış hâldir. `Prop`'un üstünde bir evren hiyerarşisi vardır, tanımları ve tümevarımsal bildirimleri tutan sabitlerden oluşan bir global ortam vardır ve çevrimde ι-adımları ile δ-adımları bulunur.
+@def:dept-coc içindeki yapılar hesabının iki sırası vardır, $*$ ve $\square$. Tipleri yalnızca sıralar, değişkenler, uygulamalar ve Π-tipleridir. Doğal sayılar, listeler ve eşitlik, F sistemindeki gibi impredikatif kodlamalarla bu hesapta kodlanmak zorundadır ve bu kodların tümevarım ilkesi yoktur. Bölüm 8, Lean'e tümevarımsal tipleri kendi kuralları olan yeni sabitler olarak ekledi. **Tümevarımsal yapılar hesabı** (calculus of inductive constructions), yapılar hesabına üç ekleme yapılmış hâldir. `Prop`'un üstünde bir evren hiyerarşisi vardır, sabitlerden oluşan ve tanımlar ile tümevarımsal bildirimleri tutan bir global ortam vardır ve çevrimde ι-adımları ile δ-adımları bulunur.
 
-Yapılar hesabını Coquand ve Huet tanımladı [@coquand1988]. Coquand ve Paulin ona tümevarımsal tipleri ekledi [@coquand1990] ve Lean'in çekirdeği de aynıdır [@demoura2021]. @fig:cic-family bu aileyi çizer.
+Yapılar hesabını Coquand ve Huet tanımladı [@coquand1988]. Coquand ve Paulin ona tümevarımsal tipleri ekledi [@coquand1990] ve Lean'in temelinde de aynı hesap vardır [@demoura2021]. @fig:cic-family bu aileyi çizer.
 
 ::: figure fig:cic-family {fig=f7-cic-family width=1.0}
 Hesap ailesi. Yapılar hesabı, λ-küpünün bir köşesidir. Tümevarımsal tipler ve evrenler tümevarımsal yapılar hesabını verir. Coq ve Lean bu hesabın iki sürümüdür.

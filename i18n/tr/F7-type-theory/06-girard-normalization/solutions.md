@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Aday değildir. CR3, $(\lambda x.x)\,y$ teriminde sağlanmaz: bu terim nötrdür ve tek indirgenmiş terimi olan $y$ kümenin içindedir. `ExampleUniverse` bunu gösterir.
 2. Aday değildir. CR2, $(\lambda x.x)\,(\lambda y.y)$ teriminde ve onun indirgenmiş terimi $\lambda y.y$ için sağlanmaz.
 3. Adaydır. CR1 tanımdan gelir. CR2 de sağlanır, çünkü bir terimin ve indirgenmiş teriminin normal biçimi aynıdır. CR3 için $M$ nötr olsun ve bütün indirgenmiş terimleri kümenin içinde olsun. O zaman $M \in \mathrm{SN}$ olur. $M$ normal ise normal biçimi $M$'dir ve bu nötrdür. Değilse normal biçimi bir indirgenmiş terimin normal biçimidir ve bu $\lambda x.\lambda y.y$ değildir.
-4. Aday değildir. CR3, $(\lambda z.z)^4\,x$ teriminde sağlanmaz. Bu terim, $\lambda z.z$ terimlerinin dört kopyasının art arda $x$'e uygulanmasıdır ve $(\lambda z.z)\,((\lambda z.z)\,(\cdots\,x))$ diye yazılır. Terim nötrdür ve $\nu = 4$ olur. İndirgenenlerinin her birinde üç kopya vardır ve $\nu = 3$ olur.
+4. Aday değildir. CR3, $(\lambda z.z)^4\,x$ teriminde sağlanmaz. Bu terim, $\lambda z.z$ teriminin dört kopyasının art arda $x$'e uygulanmasıdır ve $(\lambda z.z)\,((\lambda z.z)\,(\cdots\,x))$ diye yazılır. Terim nötrdür ve $\nu = 4$ olur. İndirgenmiş terimlerinin her birinde üç kopya vardır ve $\nu = 3$ olur.
 :::
 
 ::: solution exr:girsn-universe
@@ -34,7 +34,7 @@ $(\lambda x.x\,x)\,(\lambda y.y)$ teriminin evreni bu terim, $(\lambda y.y)\,(\l
 :::
 
 ::: solution exr:girsn-arrow-example
-$N \in \mathrm{N}_0$ olsun. $(\lambda x.x\,x)\,N$ terimi nötrdür. Bu yüzden $\mathrm{N}_0$ için CR3 gereğince indirgenmiş terimlerinin $\mathrm{N}_0$ içinde olması yeter ve $\nu(N)$ üzerinde tümevarım kullanırız. İndirgenenler, $N \to_\beta N'$ olan $(\lambda x.x\,x)\,N'$ terimleri ile $N\,N$ terimidir. Birincisi tümevarım hipotezi gereğince $\mathrm{N}_0$ içindedir. $N\,N$ terimi SN içindedir: $N$ hiçbir zaman bir soyutlamaya indirgenmediği için $N\,N$ indirgemesi kökte bir redeks oluşturmaz, yani $N$'nin iki kopyasının indirgemelerinden oluşur. Aynı nedenle hiçbir zaman bir soyutlamayla bitmez. Böylece $N\,N \in \mathrm{N}_0$ olur. İkinci kısım için $\lambda x.x\,x \in \mathrm{SN}$ ve $(\lambda x.x\,x)\,(\lambda x.x\,x) = \Omega \notin \mathrm{SN}$ olur.
+$N \in \mathrm{N}_0$ olsun. $(\lambda x.x\,x)\,N$ terimi nötrdür. Bu yüzden $\mathrm{N}_0$ için CR3 gereğince indirgenmiş terimlerinin $\mathrm{N}_0$ içinde olması yeter ve $\nu(N)$ üzerinde tümevarım kullanırız. İndirgenmiş terimleri, $N \to_\beta N'$ olan $(\lambda x.x\,x)\,N'$ terimleri ile $N\,N$ terimidir. Birincisi tümevarım hipotezi gereğince $\mathrm{N}_0$ içindedir. $N\,N$ terimi SN içindedir: $N$ hiçbir zaman bir soyutlamaya indirgenmediği için $N\,N$ indirgemesi kökte bir redeks oluşturmaz, yani $N$'nin iki kopyasının indirgemelerinden oluşur. Aynı nedenle hiçbir zaman bir soyutlamayla bitmez. Böylece $N\,N \in \mathrm{N}_0$ olur. İkinci kısım için $\lambda x.x\,x \in \mathrm{SN}$ ve $(\lambda x.x\,x)\,(\lambda x.x\,x) = \Omega \notin \mathrm{SN}$ olur.
 :::
 
 ::: solution exr:girsn-church-steps
@@ -50,7 +50,7 @@ Nötr terimler $x$, $x\,(\lambda y.y)$, $(\lambda x.\lambda y.y)\,z$ ve $(\lambd
 :::
 
 ::: solution exr:girsn-cr-graph
-$\lambda z.z$ ve $\lambda u.u$ yalnızca bağlı değişkenin adıyla ayrıldığı için ikisine de $I$ yazın; böylece $M = (\lambda x.x\,y)\,(I\,(I\,w))$ olur. Çizgede altı terim vardır. $M$ teriminin iki indirgenmiş terimi vardır: dış redeksten $I\,(I\,w)\,y$, $I\,(I\,w)$ içindeki iki redeksten birinden $(\lambda x.x\,y)\,(I\,w)$. $I\,(I\,w)\,y$ teriminin iki redeksi de $I\,w\,y$ verir. $(\lambda x.x\,y)\,(I\,w)$ teriminin indirgenmiş terimleri $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimleridir. $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimlerinin her birinin tek indirgenmiş terimi normal olan $w\,y$'dir. Böylece $\nu(w\,y) = 0$, onun üstündeki iki terimde $\nu = 1$, $M$'nin iki indirgenmiş teriminde $\nu = 2$ ve $\nu(M) = 3$ olur. Altı terimin hepsi uygulamadır, yani nötrdür. $R$ bir aday olsun. CR3, hiç indirgenmiş terimi olmayan $w\,y$ terimini $R$'ye koyar. Sonra $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimlerinin bütün indirgenmiş terimleri $R$ içindedir, bu yüzden CR3 onları da koyar. Sonra CR3, $M$'nin iki indirgenmiş terimini ve en sonda $M$'yi koyar. Sıra, artan $\nu$ sırasıdır.
+$\lambda z.z$ ve $\lambda u.u$ yalnızca bağlı değişkenin adıyla ayrıldığı için ikisine de $I$ yazın; böylece $M = (\lambda x.x\,y)\,(I\,(I\,w))$ olur. Çizgede altı terim vardır. $M$ teriminin iki indirgenmiş terimi vardır: dış redeksten $I\,(I\,w)\,y$, $I\,(I\,w)$ içindeki iki redeksten herhangi birinden $(\lambda x.x\,y)\,(I\,w)$. $I\,(I\,w)\,y$ teriminin iki redeksi de $I\,w\,y$ verir. $(\lambda x.x\,y)\,(I\,w)$ teriminin indirgenmiş terimleri $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimleridir. $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimlerinin her birinin tek indirgenmiş terimi normal olan $w\,y$'dir. Böylece $\nu(w\,y) = 0$, onun üstündeki iki terimde $\nu = 1$, $M$'nin iki indirgenmiş teriminde $\nu = 2$ ve $\nu(M) = 3$ olur. Altı terimin hepsi uygulamadır, yani nötrdür. $R$ bir aday olsun. CR3, hiç indirgenmiş terimi olmayan $w\,y$ terimini $R$'ye koyar. Sonra $I\,w\,y$ ve $(\lambda x.x\,y)\,w$ terimlerinin bütün indirgenmiş terimleri $R$ içindedir, bu yüzden CR3 onları da koyar. Sonra CR3, $M$'nin iki indirgenmiş terimini ve en sonda $M$'yi koyar. Sıra, artan $\nu$ sırasıdır.
 :::
 
 ::: solution exr:girsn-tait-agree
@@ -64,13 +64,13 @@ $A$ üzerinde tümevarımla. Bir atom için $[\![X]\!]\rho = \mathrm{SN} = \math
 :::
 
 ::: solution exr:girsn-nu
-$I = \lambda y.y$ ve $M = (\lambda x.x\,x)\,(I\,z)$ olsun. $M \to (I\,z)\,(I\,z) \to z\,(I\,z) \to z\,z$ indirgemesi üç adımdır. Daha uzun indirgeme yoktur: diğer ilk adım $(\lambda x.x\,x)\,z$ verir, sonra $z\,z$ olur ve $(I\,z)\,(I\,z)$ teriminden her adım iki redeksten birini kaldırır. Böylece $\nu(M) = 3$ olur ve `girsn -nu` komutu $6$ terimle $\nu = 3$ verir. $\overline{2}\,\overline{0} = (\lambda f.\lambda x.f\,(f\,x))\,(\lambda f.\lambda x.x)$ için en uzun indirgeme şudur:
+$I = \lambda y.y$ ve $M = (\lambda x.x\,x)\,(I\,z)$ olsun. $M \to (I\,z)\,(I\,z) \to z\,(I\,z) \to z\,z$ indirgemesi üç adımdır. Daha uzun indirgeme yoktur: diğer ilk adım $(\lambda x.x\,x)\,z$ verir, sonra $z\,z$ olur ve $(I\,z)\,(I\,z)$ teriminden her adım iki redeksten birini kaldırır. Böylece $\nu(M) = 3$ olur ve `girsn -nu` komutu $6$ terimle $\nu = 3$ verir. $\overline{2}\,\overline{0} = (\lambda f.\lambda x.f\,(f\,x))\,(\lambda f.\lambda x.x)$ için en uzun indirgemelerden biri şudur:
 $$ \overline{2}\,\overline{0} \to \lambda x.\overline{0}\,(\overline{0}\,x) \to \lambda x.\overline{0}\,(\lambda x'.x') \to \lambda x.\lambda x'.x', $$
-üç adım. Normal sıra önce dıştaki $\overline{0}\,(\cdots)$ redeksini indirger, bu içteki redeksi atar ve iki adım yeter. `girsn -nu` komutu $4$ terimle $\nu = 3$ verir.
+Bu indirgeme üç adımdır. Normal sıra önce dıştaki $\overline{0}\,(\cdots)$ redeksini indirger, bu içteki redeksi atar ve iki adım yeter. `girsn -nu` komutu $4$ terimle $\nu = 3$ verir.
 :::
 
 ::: solution exr:girsn-ack-steps
-`girsn -ack 3,4` komutu $A(3, 4) = 125$ değerini $15\,765$ adımda, `girsn -ack 4,0` komutu $A(4, 0) = 13$ değerini $195$ adımda verir. $m = 3$ satırı boyunca adım sayısının değere oranı yaklaşık $7.4$, $14.7$, $30.4$, $62.2$ ve $126.1$ olur. Yani oran değer kadar hızlı artar ve adımlar yaklaşık olarak değerin karesi gibi artar. $A(4, 1) = A(3, 13) = 2^{16} - 3 = 65\,533$ olur. Bu orana göre hesap, $10^5$'ten fazla sembolü olan terimler üzerinde $10^9$'dan fazla adım ister, çünkü $65\,533$ sayısının sayı terimi tek başına $1.3 \cdot 10^5$'ten fazla sembol içerir.
+`girsn -ack 3,4` komutu $A(3, 4) = 125$ değerini $15\,765$ adımda, `girsn -ack 4,0` komutu $A(4, 0) = 13$ değerini $195$ adımda verir. $m = 3$ satırı boyunca adım sayısının değere oranı yaklaşık $7.4$, $14.7$, $30.4$, $62.2$ ve $126.1$ olur. Yani oran yaklaşık olarak değer kadar hızlı artar ve adımlar yaklaşık olarak değerin karesi gibi artar. $A(4, 1) = A(3, 13) = 2^{16} - 3 = 65\,533$ olur. Bu orana göre hesap, $10^5$'ten fazla sembolü olan terimler üzerinde $10^9$'dan fazla adım ister, çünkü $65\,533$ sayısının sayı terimi tek başına $1.3 \cdot 10^5$'ten fazla sembol içerir.
 :::
 
 ::: solution exr:girsn-ack-stlc

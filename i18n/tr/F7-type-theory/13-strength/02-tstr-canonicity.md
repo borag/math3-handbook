@@ -44,7 +44,7 @@ Lean'de, aksiyomlarıyla birlikte, `Nat` tipindeki şu kapalı terimler bir say�
 :::
 
 ::: proof
-Madde 1 için, terimin başı `Classical.choice` aksiyomudur ve bütün argümanlarına uygulanmıştır. Hiçbir indirgeme kuralının başında bu sabit yoktur, bu yüzden terimin her indirgenmişi, argümanların indirgenmişlerine uygulanmış `Classical.choice` terimidir. Bir sayı teriminin her indirgenmişi o sayı teriminin kendisidir. Aksiyomlar kural eklemez, bu yüzden @thm:cic-confluence teoreminin 1. maddesi hâlâ geçerlidir ve terimin bir sayı terimiyle ortak indirgenmişi yoktur. İspat ilgisizliği ve yapılar için η uygulanmaz, çünkü `Nat` ne bir önermedir ne de bir yapıdır. Bu yüzden terim bir sayı terimine tanımsal olarak eşit değildir.
+Madde 1 için, terimin başı `Classical.choice` aksiyomudur ve bütün argümanlarına uygulanmıştır. Hiçbir indirgeme kuralının başında bu sabit yoktur, bu yüzden terimin her indirgenmiş hâli, argümanların indirgenmiş hâllerine uygulanmış `Classical.choice` terimidir. Bir sayı teriminin her indirgenmiş hâli o sayı teriminin kendisidir. Aksiyomlar kural eklemez, bu yüzden @thm:cic-confluence teoreminin 1. maddesi hâlâ geçerlidir ve terimin bir sayı terimiyle ortak indirgenmiş hâli yoktur. İspat ilgisizliği ve yapılar için η uygulanmaz, çünkü `Nat` ne bir önermedir ne de bir yapıdır. Bu yüzden terim bir sayı terimine tanımsal olarak eşit değildir.
 
 Madde 2 için, `Eq.rec` üzerindeki bir ι-adımı, ana öncül `h`'nin `Eq.refl` terimine indirgenmesini ister. `h`'nin başı bir aksiyom olan `propext`'tir, bu yüzden indirgenmez. Lean, ana öncülün tipinin indisleri eşit olduğunda, yani `True ∧ True ≡ True` olduğunda da bir ι-adımı kabul eder. Bu iki terim, farklı başları `And` ve `True` olan normal terimlerdir, bu yüzden tanımsal olarak eşit değildirler. Böylece terim takılı kalır ve madde 1'deki gibi bir sayı terimi değildir.
 :::
@@ -52,7 +52,7 @@ Madde 2 için, `Eq.rec` üzerindeki bir ι-adımı, ana öncül `h`'nin `Eq.refl
 Lean 4.36.0'da, iki terime `c0` ve `e` adı verilince, `#reduce` komutu `Classical.choice c0._proof_1` ve `tt ▸ 5` çıktısını verir; burada `tt`, `propext` ile kurulan ispattır. `e = 5` için hem `rfl` hem `decide` başarısız olur. Önerme yine de doğrudur ve `simp [e]` onu ispatlar: sabit bir aileye yapılan tip dönüştürmesi değeri korur. Aksiyomlar kanonikliği bozar ama tutarlılığı bozmaz: @sec:tstr-set-model, üç aksiyomun da geçerli olduğu bir model verir. @fig:tstr-canonicity, hesaplanan bir terimi ve duran bir terimi gösteriyor.
 
 ::: figure fig:tstr-canonicity {fig=f7-tstr-canonicity width=1.0}
-`choice` aksiyomlu Bölüm 9 çekirdeğinde `Nat` tipinde iki kapalı terim. Üstte, `double 2` zayıf baş normal biçiminin beş turunda $4$ sayı terimine indirgenir. Altta, $p$ ispatı `Nonempty.intro Nat 0` olmak üzere `Nat.add (choice Nat p) 1` bir `Nat.succ` verir. Sonra argümanı, argümanlarına uygulanmış `choice` aksiyomudur ve hiçbir kural onu indirgemez.
+`choice` aksiyomlu Bölüm 9 çekirdeğinde `Nat` tipinde iki kapalı terim. Üstte, `double 2` zayıf baş normal biçiminin beş turunda $4$ sayı terimine indirgenir. Altta, $p$ ispatı `Nonempty.intro Nat 0` olmak üzere `Nat.add (choice Nat p) 1` bir `Nat.succ` verir. Bu `Nat.succ` teriminin argümanı, argümanlarına uygulanmış `choice` aksiyomudur ve hiçbir kural onu indirgemez.
 :::
 
 ## Kapalı terimleri çalıştırmak

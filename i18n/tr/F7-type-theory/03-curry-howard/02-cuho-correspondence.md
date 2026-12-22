@@ -167,7 +167,7 @@ Madde 2, $\Delta \vdash M : A$ türetimi üzerinde tümevarımla ispatlanır ve 
 :::
 
 ::: theorem thm:cuho-curry-howard (Curry-Howard eşlemesi)
-$\Gamma = B_1, \dots, B_k$ formüller olsun. O zaman $\Gamma \vdash_{\mathrm{i}} A$ ancak ve ancak $x_1 : B_1, \dots, x_k : B_k \vdash M : A$ olan bir $M$ ispat terimi varsa geçerlidir. Özellikle $\vdash_{\mathrm{i}} A$ ancak ve ancak tip olarak okunan $A$'nın bir kapalı terimi varsa geçerlidir.
+$\Gamma = B_1, \dots, B_k$ formüller olsun. O zaman $\Gamma \vdash_{\mathrm{i}} A$ ancak ve ancak $x_1 : B_1, \dots, x_k : B_k \vdash M : A$ olan bir $M$ ispat terimi varsa geçerlidir. Özel olarak, $\vdash_{\mathrm{i}} A$ ancak ve ancak tip olarak okunan $A$'nın bir kapalı terimi varsa geçerlidir.
 :::
 
 ::: proof

@@ -20,7 +20,7 @@ $$ T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}) \to f_j\,\vec{a}\,h_{l_1} \cdots h_{l
 Bu adımlar $T$'nin ι-kurallarıdır. Hepsi birlikte, eleyicinin hesabı olan **ι-indirgeme** (ι-reduction) işlemini oluşturur. $r = 0$ için $h_l$ terimi $T.\mathrm{rec}\,\vec{f}\,a_l$ olur. T sisteminde $R_A\,a\,g\,n$, `Nat.rec (motive := fun _ => A) a g n` demektir ve @def:indt-system-t içindeki iki adımı `Nat`'ın ι-kurallarıdır. Herhangi bir motifle `Nat` için tanım, F4'teki @def:typ-recursor tanımını verir. ι-kuralları da @thm:typ-nat-rec içindeki iki denklemi verir. @fig:indt-recursor tarifi çizer.
 
 ::: figure fig:indt-recursor {fig=f7-indt-recursor width=1.0}
-Bir özyineleyicinin tipi için tarif. Parametreler örtük argüman olur, sonra motif ve her kurucu için bir küçük öncül gelir, en sonda da büyük öncül $t$ yer alır. Bir küçük öncül kurucusunun argümanlarını kopyalar, her özyinelemeli argüman için bir hipotez ekler ve kurucudaki motifle biter.
+Bir özyineleyicinin tipi için tarif. Parametreler örtük argüman olur, sonra motif ve her kurucu için bir küçük öncül gelir, en sonda da ana öncül $t$ yer alır. Bir küçük öncül kurucusunun argümanlarını kopyalar, her özyinelemeli argüman için bir hipotez ekler ve kurucudaki motifle biter.
 :::
 
 `examples/F7/indt` içindeki `Minor`, tanımı izler ve hipotezleri Lean'in yaptığı gibi adlandırır:

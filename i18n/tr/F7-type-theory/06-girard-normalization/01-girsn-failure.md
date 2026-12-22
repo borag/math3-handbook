@@ -17,7 +17,7 @@ $M$, Church biçiminde bir F sistemi terimi olsun. $|M|$ güçlü normalleşen i
 :::
 
 ::: proof
-$\Lambda(M)$, $M$ içindeki $\Lambda$ sembollerinin sayısı olsun. Bir $\beta\forall$-adımı $(\Lambda X.P)\,[B] \to_\beta P[X := B]$ bir $\Lambda$'yı kaldırır ve hiçbirini eklemez, çünkü $X$ yerine bir tip koymak hiçbir yere terim koymaz. Bu yüzden $\Lambda(M)$'yi $1$ azaltır ve silmeyi değiştirmez. $M$'nin bir $\beta$-adımı, $|M|$'nin bir $\beta$-adımını verir (@sec:sysf-rules). $M$'nin sonsuz bir indirgemesi olduğunu varsayalım. İki $\beta$-adımı arasında yalnızca sonlu sayıda $\beta\forall$-adımı vardır, çünkü her biri $\Lambda$'yı azaltır. Bu yüzden indirgemede sonsuz sayıda $\beta$-adımı vardır. Bunların silinmiş hâlleri $|M|$'nin sonsuz bir indirgemesini oluşturur ve bu mümkün değildir.
+$\Lambda(M)$, $M$ içindeki $\Lambda$ sembollerinin sayısı olsun. Bir $\beta\forall$-adımı $(\Lambda X.P)\,[B] \to_\beta P[X := B]$ bir $\Lambda$'yı kaldırır ve yenisini eklemez, çünkü $X$ yerine bir tip koymak hiçbir yere terim koymaz. Bu yüzden $\Lambda(M)$'yi $1$ azaltır ve silinmiş hâli değiştirmez. $M$'nin bir $\beta$-adımı, $|M|$'nin bir $\beta$-adımını verir (@sec:sysf-rules). $M$'nin sonsuz bir indirgemesi olduğunu varsayalım. İki $\beta$-adımı arasında yalnızca sonlu sayıda $\beta\forall$-adımı vardır, çünkü her biri $\Lambda$'yı azaltır. Bu yüzden indirgemede sonsuz sayıda $\beta$-adımı vardır. Bunların silinmiş hâlleri $|M|$'nin sonsuz bir indirgemesini oluşturur ve bu mümkün değildir.
 :::
 
 Bu nedenle Curry biçiminde tiplenebilen her terimin SN içinde olduğunu ispatlamak yeterlidir. Bölümün geri kalanında “terim”, saf bir λ-terimi demektir.

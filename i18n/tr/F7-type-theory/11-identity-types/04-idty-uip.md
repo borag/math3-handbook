@@ -15,7 +15,7 @@ $A$ için **K aksiyomu** (axiom K) şu önermedir: her $x : A$ için ve her $C :
 $$ C\,\mathrm{refl}_x \to \Pi p{:}\mathrm{Id}_A(x, x).\,C\,p. $$
 :::
 
-Streicher'e ait olan K aksiyomu, döngüler için bir tümevarım ilkesidir: $x$ noktasındaki her döngünün bir özelliğini ispatlamak için bu özelliği $\mathrm{refl}_x$ için ispatlamak yeter. @fig:idty-j içinde J'nin vermediği söylenen kural budur, çünkü K'nın motifi iki uç noktayı da sabitler. UIP, $A$ tipinin özdeşlik tipinin bir yol farkıyla en çok bir elemanı olduğunu söyler.
+Streicher'e ait olan K aksiyomu, ilmekler için bir tümevarım ilkesidir: $x$ noktasındaki her ilmeğin bir özelliğini ispatlamak için bu özelliği $\mathrm{refl}_x$ için ispatlamak yeter. @fig:idty-j içinde J'nin vermediği söylenen kural budur, çünkü K'nın motifi iki uç noktayı da sabitler. UIP, $A$ tipinin özdeşlik tipinin bir yol farkıyla en çok bir elemanı olduğunu söyler.
 
 ::: theorem thm:idty-k-uip (K ve UIP denktir)
 Her $A$ tipi için, $A$ için K aksiyomu, ancak ve ancak $A$ için UIP geçerli ise geçerlidir.
@@ -27,9 +27,9 @@ K geçerli olsun. $x$'i sabitleyin ve her $y$ ve $q : \mathrm{Id}_A(x, y)$ için
 UIP geçerli olsun ve $C$, $c : C\,\mathrm{refl}_x$ ile $p : \mathrm{Id}_A(x, x)$ verilsin. UIP bir $u : \mathrm{Id}(\mathrm{refl}_x, p)$ yolu verir ve $\mathrm{transport}^C(u, c)$ terimi $C\,p$ tipindedir. ∎
 :::
 
-İlk yarının ispatı $q$ üzerinde yol tümevarımı kullanır ve $p$ döngüsünü sabit tutar. J'nin yapamadığı işi K yapar. Hedberg, eşitliği karar verilebilir olan bir tipin, hiçbir aksiyom eklenmeden, yalnızca özdeşlik tipinin kurallarıyla UIP'yi sağladığını ispatladı [@hedberg1998]. Yani `Nat` ve `Bool`, hiçbir aksiyom olmadan UIP'yi sağlar. Soru, öteki tipler ve özellikle bir tipler evreni hakkındadır.
+İlk yarının ispatı $q$ üzerinde yol tümevarımı kullanır ve $p$ ilmeğini sabit tutar. J'nin yapamadığı işi K yapar. Hedberg, eşitliği karar verilebilir olan bir tipin, hiçbir aksiyom eklenmeden, yalnızca özdeşlik tipinin kurallarıyla UIP'yi sağladığını ispatladı [@hedberg1998]. Yani `Nat` ve `Bool`, hiçbir aksiyom olmadan UIP'yi sağlar. Soru, öteki tipler ve özellikle bir tipler evreni hakkındadır.
 
-Çekirdek engeli gösterir. Döngüler için UIP'yi, $\lambda z\,q.\,\mathrm{Id}(q, \mathrm{refl}_x)$ motifiyle tabanlı yol tümevarımıyla ispatlamayı deneyin. Bu motifte $z$ bir değişkense $q : \mathrm{Id}_A(x, z)$ ile $\mathrm{refl}_x : \mathrm{Id}_A(x, x)$ farklı tiplerdedir, bu yüzden motif iyi tiplenmiş değildir. `idty -laws` komutu çekirdeğin cevabıyla biter:
+Çekirdek engeli gösterir. İlmekler için UIP'yi, $\lambda z\,q.\,\mathrm{Id}(q, \mathrm{refl}_x)$ motifiyle tabanlı yol tümevarımıyla ispatlamayı deneyin. Bu motifte $z$ bir değişkense $q : \mathrm{Id}_A(x, z)$ ile $\mathrm{refl}_x : \mathrm{Id}_A(x, x)$ farklı tiplerdedir, bu yüzden motif iyi tiplenmiş değildir. `idty -laws` komutu çekirdeğin cevabıyla biter:
 
 ```text
 UIP by based path induction refused: in Id.rec.{1} α x (λ(z : α). λ(q : Id α x z). Id (Id α x z) q (Id.refl α x)): in Id (Id α x z) q (Id.refl α x): Id α x x ≢ Id α x z
@@ -41,10 +41,10 @@ Başarısız bir ispat, başarısızlığın ispatı değildir. Hofmann ve Strei
 Π-tipleri, Σ-tipleri, özdeşlik tipleri ve bir evren içeren içlemsel (intensional) Martin-Löf tip teorisinin bir modeli vardır. Bu modelde her kapalı tip bir grupoittir ve her kapalı $a : A$ terimi onun bir nesnesidir. $\mathrm{Id}_A(a, b)$'nin elemanları $a$'dan $b$'ye giden oklardır; $\mathrm{refl}_a$ birim oktur ve J grupoit yapısıyla tanımlanır. Bu modelde evren, kümelerin ve birebir örten dönüşümlerin grupoidi olarak alınabilir. Böylece $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$'un iki farklı elemanı olur. Dolayısıyla UIP ve K aksiyomu kurallardan ispatlanamaz [@hofmann1998].
 :::
 
-J'nin yorumunda grupoidin önemi ortaya çıkar. Bir $\Gamma$ bağlamına bağlı bir tip, $\Gamma$'nın grupoidinden grupoitlere giden bir funktördür, yani bağlamın her oku lifleri kaydırır. $\mathrm{Id}_A(x, y)$ özdeşlik tipi, $(x, y)$ çiftleri üzerinde $x$'ten $y$'ye giden okların kümelerinin ailesidir. Bu aile $x$ bakımından kontravaryanttır ve grupoidin tersleri onu bir funktöre çevirir. Bir $p : a \to b$ oku için, $1_a$ ve $p$ çifti, üçlülerin grupoidinde $(a, a, 1_a)$'dan $(a, b, p)$'ye giden bir oktur ve $\mathrm{J}_C(c, a, b, p)$, $c\,a$'nın bu okun altındaki görüntüsüdür. @fig:idty-groupoid-model, modelin evrenini `Bool` tipi ve iki döngüsüyle çizer.
+J'nin yorumunda grupoidin önemi ortaya çıkar. Bir $\Gamma$ bağlamına bağlı bir tip, $\Gamma$'nın grupoidinden grupoitlere giden bir funktördür, yani bağlamın her oku lifleri taşır. $\mathrm{Id}_A(x, y)$ özdeşlik tipi, $(x, y)$ ikilileri üzerinde $x$'ten $y$'ye giden okların kümelerinin ailesidir. Bu aile $x$ bakımından kontravaryanttır ve grupoidin tersleri onu bir funktöre çevirir. Bir $p : a \to b$ oku için, $1_a$ ve $p$ ikilisi, üçlülerin grupoidinde $(a, a, 1_a)$'dan $(a, b, p)$'ye giden bir oktur ve $\mathrm{J}_C(c, a, b, p)$, $c\,a$'nın bu okun altındaki görüntüsüdür. @fig:idty-groupoid-model, modelin evrenini `Bool` tipi ve iki ilmeğiyle çizer.
 
 ::: figure fig:idty-groupoid-model {fig=f7-idty-groupoid-model width=1.0}
-Grupoit modelinde evren, $\mathrm{Bool}$ nesnesinin yakınında. Grupoidin nesneleri kümeler, okları birebir örten dönüşümlerdir. $\mathrm{Bool}$'da iki döngü vardır: birim ve iki elemanın yer değiştirmesi. Bu yüzden $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$'un iki elemanı vardır. Yer değiştirmenin kendisiyle bileşkesi, grubun tablosunun gösterdiği gibi birimdir.
+Grupoit modelinde evren, $\mathrm{Bool}$ nesnesinin yakınında. Grupoidin nesneleri kümeler, okları birebir örten dönüşümlerdir. $\mathrm{Bool}$'da iki ilmek vardır: birim ve iki elemanın yer değiştirmesi. Bu yüzden $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$'un iki elemanı vardır. Yer değiştirmenin kendisiyle bileşkesi, grubun tablosunun gösterdiği gibi birimdir.
 :::
 
 Model, Martin-Löf'ün, $\mathrm{Id}_A(a, b)$'nin her ispatını bir $a \equiv b$ yargısına çeviren genişlemeli kuralını da çürütür. Bu kural UIP'yi gerektirir ve tip denetimini karar verilemez yapar. İçlemsel tip teorisi UIP'yi açık bırakır ve olası iki cevap iki teori verir. Biri, Agda'nın örüntü eşlemesinde `--without-K` seçeneği verilmedikçe varsayılan olarak yaptığı gibi, UIP'yi ya da K'yı ekler. Öteki yolları ciddiye alır ve bu bölümün son kısımlarında olduğu gibi onların bilgi taşımasına izin verir.

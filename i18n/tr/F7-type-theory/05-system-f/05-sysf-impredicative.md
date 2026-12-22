@@ -12,14 +12,14 @@ Bir tanım, tanımladığı nesneyi içeren bir topluluk üzerinde niceleme yap�
 
 ## Kümelerde model yoktur
 
-Basit tipli λ-hesabında bir tip bir küme olarak okunabilir: bir atom herhangi bir küme, $A \to B$ ise $A$'nın kümesinden $B$'nin kümesine giden bütün fonksiyonların kümesi olur. O zaman bir terim bir fonksiyondur ve β-denk terimler aynı fonksiyondur. F sistemi için bu okuma başarısız olur.
+Basit tipli λ-hesabında bir tip bir küme olarak okunabilir: bir atom herhangi bir küme, $A \to B$ ise $A$'nın kümesinden $B$'nin kümesine giden bütün fonksiyonların kümesi olur. O zaman bir terim bir fonksiyondur ve β-eşit terimler aynı fonksiyondur. F sistemi için bu okuma başarısız olur.
 
 ::: theorem thm:sysf-reynolds (Reynolds)
 Klasik küme teorisinde bir F sistemi modeli, serbest değişkenler kümelere ve elemanlara gönderildiğinde her tipe bir küme ve her terime bu kümenin bir elemanını versin. Modelin şu özellikleri olsun:
 1. bir tip değişkeni, gönderildiği kümeyi verir ve $A \to B$, $A$'nın kümesinden $B$'nin kümesine giden bütün fonksiyonların kümesini verir;
 2. $\forall X.A$'nın kümesinin bir elemanı, $X$'in gönderildiği her küme için $A$'nın kümesinin bir elemanını verir ve bunlarla belirlenir;
 3. $A[X := B]$, $X$ değişkeni $B$'nin kümesine gönderilmiş hâlde $A$'nın kümesini verir;
-4. $M\,N$, $M$'nin fonksiyonunun $N$'nin elemanına uygulanmasını verir, $M\,[B]$, $M$'nin elemanının $B$'nin kümesindeki değerini verir ve β-denk terimler aynı elemanı verir.
+4. $M\,N$, $M$'nin fonksiyonunun $N$'nin elemanına uygulanmasını verir, $M\,[B]$, $M$'nin elemanının $B$'nin kümesindeki değerini verir ve β-eşit terimler aynı elemanı verir.
 
 O zaman $\mathrm{true}$ ve $\mathrm{false}$ aynı elemanı verir.
 :::

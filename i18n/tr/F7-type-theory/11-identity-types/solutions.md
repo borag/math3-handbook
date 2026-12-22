@@ -47,7 +47,7 @@ burada $A$ yerine $\mathbb{N}$ konmuştur. Verilen motif için $c$, $\Pi x{:}\ma
 :::
 
 ::: solution exr:idty-sym
-$x$'i sabitleyin. Tabanlı biçim, $w : A$ ve $q : \mathrm{Id}_A(x, w)$ için bir $C\,w\,q$ motifi ister. $C\,w\,q = \mathrm{Id}_A(w, x)$ alın. Başlangıç adımı $C\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ için $\mathrm{refl}_x$ terimi vardır. Böylece $\mathrm{sym}(q)$, eleyicinin $\mathrm{refl}_x$ ve $q$'ya uygulanmasıdır ve tabanlı biçimin hesaplama kuralı $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ verir. Bu, gövdesi tek bir `Id.rec.{1}` olan `examples/F7/idty` içindeki `sym` terimidir.
+$x$'i sabitleyin. Tabanlı biçim, $w : A$ ve $q : \mathrm{Id}_A(x, w)$ için bir $C\,w\,q$ motifi ister. $C\,w\,q = \mathrm{Id}_A(w, x)$ alın. Başlangıç adımı $C\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ için $\mathrm{refl}_x$ terimi vardır. Böylece $\mathrm{sym}(q)$, eleyicinin $\mathrm{refl}_x$ ve $q$'ya uygulanmasıdır ve tabanlı biçimin hesaplama kuralı $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ verir. Bu, `examples/F7/idty` içindeki, gövdesi tek bir `Id.rec.{1}` olan `sym` terimidir.
 :::
 
 ::: solution exr:idty-transport-refl
@@ -63,11 +63,11 @@ $C\,x\,y\,p = \Pi z{:}A.\,\mathrm{Id}_A(y, z) \to \mathrm{Id}_A(x, z)$ motifi ve
 :::
 
 ::: solution exr:idty-ap-trans
-$p = \mathrm{refl}_x$ başlangıç adımında hedef $\mathrm{ap}_f(\mathrm{trans}(\mathrm{refl}_x, q)) = \mathrm{trans}(\mathrm{refl}_{f\,x}, \mathrm{ap}_f(q))$ olur. İki taraf da indirgenmez, çünkü $\mathrm{trans}$ yalnızca ikinci yolu üzerinde hesaplar; bu yüzden $\mathrm{refl}$ bir ispat değildir. Düzeltmek için $\lambda_q : \mathrm{trans}(\mathrm{refl}, q) = q$ olsun, yani @thm:idty-groupoid içindeki sol birim yasası. O zaman $\mathrm{ap}_f$ fonksiyonunun $\lambda_q$ üzerindeki $\mathrm{ap}$'i, sol taraftan $\mathrm{ap}_f(q)$'ya bir yol verir ve $\mathrm{sym}(\lambda_{\mathrm{ap}_f(q)})$ sağ tarafa devam eder. Bunların bileşkesi başlangıç adımını ispatlar. @prop:idty-ap içindeki gibi $q$ üzerinde tümevarım bu işi önler.
+$p = \mathrm{refl}_x$ başlangıç adımında hedef $\mathrm{ap}_f(\mathrm{trans}(\mathrm{refl}_x, q)) = \mathrm{trans}(\mathrm{refl}_{f\,x}, \mathrm{ap}_f(q))$ olur. İki taraftan hiçbiri indirgenmez, çünkü $\mathrm{trans}$ yalnızca ikinci yolu üzerinde hesaplar; bu yüzden $\mathrm{refl}$ bir ispat değildir. Düzeltmek için $\lambda_q : \mathrm{trans}(\mathrm{refl}, q) = q$ olsun, yani @thm:idty-groupoid içindeki sol birim yasası. O zaman $\mathrm{ap}_f$ fonksiyonunun $\lambda_q$ üzerindeki $\mathrm{ap}$'i, sol taraftan $\mathrm{ap}_f(q)$'ya bir yol verir ve $\mathrm{sym}(\lambda_{\mathrm{ap}_f(q)})$ sağ tarafa devam eder. Bunların bileşkesi başlangıç adımını ispatlar. @prop:idty-ap içindeki gibi $q$ üzerinde tümevarım bu işi önler.
 :::
 
 ::: solution exr:idty-k-uip
-$x$ noktasındaki döngüler üzerinde $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesini alın. $C\,\mathrm{refl}_x$ durumunda $\mathrm{refl}_{\mathrm{refl}_x}$ vardır, bu yüzden K, $\Pi p.\,\mathrm{Id}(p, \mathrm{refl}_x)$ verir. UIP için $p, q : \mathrm{Id}_A(x, y)$ olsun. Taban noktası $x$ ve $\lambda w\,q.\,\Pi p{:}\mathrm{Id}_A(x, w).\,\mathrm{Id}(p, q)$ motifiyle $q$ üzerinde tabanlı tümevarımla, $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$ ifadesini ispatlamak yeter; bu, ilk önce ispatlanan olgudur. K yalnızca bu olgu için kullanılır.
+$x$ noktasındaki ilmekler üzerinde $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesini alın. $C\,\mathrm{refl}_x$ durumunda $\mathrm{refl}_{\mathrm{refl}_x}$ vardır, bu yüzden K, $\Pi p.\,\mathrm{Id}(p, \mathrm{refl}_x)$ verir. UIP için $p, q : \mathrm{Id}_A(x, y)$ olsun. Taban noktası $x$ ve $\lambda w\,q.\,\Pi p{:}\mathrm{Id}_A(x, w).\,\mathrm{Id}(p, q)$ motifiyle $q$ üzerinde tabanlı tümevarımla, $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$ ifadesini ispatlamak yeter; bu, ilk önce ispatlanan olgudur. K yalnızca bu olgu için kullanılır.
 :::
 
 ::: solution exr:idty-contr-prop
@@ -79,7 +79,7 @@ $\mathrm{trans}'(\mathrm{refl}, q) \equiv q$ ile sol birim yasası $\equiv$ ile 
 :::
 
 ::: solution exr:idty-loops
-K, $x$ noktasında tüm aileler için geçerli olsun. $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesi için, @exr:idty-k-uip içindeki gibi her döngüden $\mathrm{refl}_x$'e bir yol verir. Tersine, her $p$ döngüsü için $u_p : \mathrm{Id}(\mathrm{refl}_x, p)$ olsun; bu, hipotezin simetrik biçimidir. $C$ ve $c : C\,\mathrm{refl}_x$ için $\mathrm{transport}^C(u_p, c)$ terimi $C\,p$ tipindedir, bu yüzden K, $x$ noktasında geçerlidir. Hipotez her noktada geçerliyse, @exr:idty-k-uip içindeki ikinci yarı $A$ için UIP verir, çünkü taban noktası $x$ keyfîdir.
+K, $x$ noktasında tüm aileler için geçerli olsun. $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesi için, @exr:idty-k-uip içindeki gibi her ilmekten $\mathrm{refl}_x$'e bir yol verir. Tersine, her $p$ ilmeği için $u_p : \mathrm{Id}(\mathrm{refl}_x, p)$ olsun; bu, hipotezin simetrik biçimidir. $C$ ve $c : C\,\mathrm{refl}_x$ için $\mathrm{transport}^C(u_p, c)$ terimi $C\,p$ tipindedir, bu yüzden K, $x$ noktasında geçerlidir. Hipotez her noktada geçerliyse, @exr:idty-k-uip içindeki ikinci yarı $A$ için UIP verir, çünkü taban noktası $x$ keyfîdir.
 :::
 
 ::: solution exr:idty-bool-equivs-tt
@@ -161,5 +161,5 @@ theorem trans_self (e : Bool ≃ Bool) : e.trans e = Equiv.refl Bool := by
   rcases bool_equivs e with rfl | rfl <;> exact Equiv.ext fun b => by cases b <;> rfl
 ```
 
-Yani iki denkliğin her biri kendi tersidir ve `Bool` denkliklerinin grubu iki elemanlı gruptur. Homotopi tip teorisinde, univalence gereğince aynısı döngüler için de geçerlidir: $\mathrm{trans}(\mathrm{ua}(\mathrm{not}), \mathrm{ua}(\mathrm{not})) = \mathrm{refl}$; yani @fig:idty-bool içindeki $\mathrm{ua}(\mathrm{not})$ döngüsü iki kez dolaşınca aşikâr döngüye gelir.
+Yani iki denkliğin her biri kendi tersidir ve `Bool` denkliklerinin grubu iki elemanlı gruptur. Homotopi tip teorisinde, univalence gereğince aynısı ilmekler için de geçerlidir: $\mathrm{trans}(\mathrm{ua}(\mathrm{not}), \mathrm{ua}(\mathrm{not})) = \mathrm{refl}$; yani @fig:idty-bool içindeki $\mathrm{ua}(\mathrm{not})$ ilmeği iki kez dolaşınca aşikâr ilmeğe gelir.
 :::

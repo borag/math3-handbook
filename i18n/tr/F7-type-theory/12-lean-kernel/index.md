@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-F4, Lean'e küçük bir çekirdek ve üç aksiyom aracılığıyla güvenmişti, Bölüm 9 ise tümevarımsal yapılar hesabı için bir çekirdek kurmuştu. Bu bölüm Lean 4'ün çekirdeğinin kendisini okur: ifadelerini, tanımsal eşitlik denetimini ve bölüm tiplerini. Sonra üç aksiyomu okur, Diaconescu teoremini ve `#print axioms` komutunun anlamını ispatlar ve Lean tarafından denetlenmiş bir ispatın bizden hâlâ neye güvenmemizi istediğini sıralar. @fig:lkern-opening, bir bildirimin Lean içindeki yolunu gösterir.
+F4, Lean'e küçük bir çekirdek ve üç aksiyom aracılığıyla güvenmişti, Bölüm 9 ise tümevarımsal yapılar hesabı için bir çekirdek kurmuştu. Bu bölüm Lean 4'ün çekirdeğinin kendisini okur: ifadelerini, tanımsal eşitlik denetimini ve bölüm tiplerini. Sonra üç aksiyomu okur, Diaconescu teoremini ve `#print axioms` komutunun anlamını ispatlar ve Lean tarafından denetlenmiş bir ispatın bizden hâlâ neye güvenmemizi istediğini listeler. @fig:lkern-opening, bir bildirimin Lean içindeki yolunu gösterir.
 
 ::: figure fig:lkern-opening {fig=f7-lkern-opening width=1.0}
 Bir bildirimin kaynak metinden ortama kadar izlediği yol. Ayrıştırıcı ve ayrıntılandırıcı, taktikler ve tip sınıflarıyla birlikte, metadeğişkensiz bir bildirim kurar. Boyalı gösterilen çekirdek bu bildirimi denetler. Bağımsız denetleyiciler onun dışa aktarımını yeniden denetler. Yalnızca boyalı kısma güvenmek gerekir.

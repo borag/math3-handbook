@@ -32,7 +32,7 @@ Girdi: $\vee$ içermeyen bir $A$ formülü. Çıktı: $A$'nın kapalı bir norma
 5. $A$ bir değişken ya da $\bot$ ise: $\Gamma$'nın her $x$ değişkeni için, en sonuncudan başlayarak, ve tipinde $A$'da biten (ya da $A \neq \bot$ iken $\bot$'de biten) her yol için yolun argümanlarının $\Gamma \vdash D$ hedeflerini arayın. Hepsi terim verirse omurgayı döndürün. Yol $\bot \neq A$ olacak biçimde $\bot$'de bitiyorsa omurganın çevresine bir abort koyun.
 6. Hiçbir durum terim vermezse başarısızlık bildirin.
 
-3 ile 5 arasındaki adımlarda, $\Gamma \vdash A$ hedefi, başlattığı aramalar için üstteki hedeflerin listesine eklenir.
+3'ten 5'e kadar olan adımlarda, $\Gamma \vdash A$ hedefi, başlattığı aramalar için üstteki hedeflerin listesine eklenir.
 :::
 
 ```go file=examples/F7/cuho/inhabit.go region=cuho-inhabit
@@ -168,7 +168,7 @@ F2, üç doğruluk değerli bir tabloyla Peirce yasasının $((p \to q) \to p) \
 @fig:cuho-search bu ağacı kıyasın ağacının yanında çizer.
 
 ::: figure fig:cuho-search {fig=f7-cuho-search width=1.0}
-@alg:cuho-inhabit algoritmasının iki arama ağacı, kök üstte. Her düğüm bir $\Gamma \vdash A$ hedefidir ve her kenar aramanın yaptığı işle işaretlenmiştir: bir koşullu önerme için $\lambda$ ya da bir omurganın başındaki değişken. Solda: kıyas $(p \to q) \to (q \to r) \to p \to r$. Her hedef karşılanır ve $\lambda x_1.\lambda x_2.\lambda x_3.x_2(x_1 x_3)$ terimi kenarlardan okunabilir. Sağda: Peirce yasası $((p \to q) \to p) \to p$. Yaprak hedef $(p \to q) \to p, p \vdash q$ başarısız olur, çünkü hiçbir varsayım $q$'da bitmez ve başarısızlık köke kadar geri döner.
+@alg:cuho-inhabit algoritmasının iki arama ağacı, kök üstte. Her düğüm bir $\Gamma \vdash A$ hedefidir ve her ayrıt aramanın yaptığı işle işaretlenmiştir: bir koşullu önerme için $\lambda$ ya da bir omurganın başındaki değişken. Solda: kıyas $(p \to q) \to (q \to r) \to p \to r$. Her hedef karşılanır ve $\lambda x_1.\lambda x_2.\lambda x_3.x_2(x_1 x_3)$ terimi ayrıtlardan okunabilir. Sağda: Peirce yasası $((p \to q) \to p) \to p$. Yaprak hedef $(p \to q) \to p, p \vdash q$ başarısız olur, çünkü hiçbir varsayım $q$'da bitmez ve başarısızlık köke kadar geri döner.
 :::
 
 ::: proposition prop:cuho-peirce (Peirce yasası dolu değildir)
@@ -186,17 +186,17 @@ $\vee$ içermeyen her $A$ formülü için @alg:cuho-inhabit durur ve $A$'nın ka
 :::
 
 ::: proof
-Arama durur. Ağaçtaki her $\Gamma \vdash B$ hedefinde $B$ ve $\Gamma$'nın formülleri $\operatorname{Sub}(A)$ içindedir. Bu, kökte geçerlidir ve 3 ile 5 arasındaki adımlar hedefleri yalnızca $B$'nin ve $\Gamma$'nın formüllerinin parçalarından üretir. Bir dal boyunca $\Gamma$ kümesi yalnızca büyür, çünkü 3. adım bir formül ekler, 4. ve 5. adımlar $\Gamma$'yı korur. Yani $\Gamma$ en çok $s$ kez değişir, burada $s$, $\operatorname{Sub}(A)$ içindeki formül sayısıdır. $\Gamma$ aynı kaldığı sürece daldaki hedefler 2. adım yüzünden birbirinden farklıdır, dolayısıyla en çok $s$ tanedir. Yani her dalda en çok $s(s + 1)$ düğüm vardır ve her düğümün sonlu sayıda çocuğu vardır. Demek ki ağaç sonludur.
+Arama durur. Ağaçtaki her $\Gamma \vdash B$ hedefinde $B$ ve $\Gamma$'nın formülleri $\operatorname{Sub}(A)$ içindedir. Bu, kökte geçerlidir ve 3'ten 5'e kadar olan adımlar hedefleri yalnızca $B$'nin ve $\Gamma$'nın formüllerinin parçalarından üretir. Bir dal boyunca $\Gamma$ kümesi yalnızca büyür, çünkü 3. adım bir formül ekler, 4. ve 5. adımlar $\Gamma$'yı korur. Yani $\Gamma$ en çok $s$ kez değişir, burada $s$, $\operatorname{Sub}(A)$ içindeki formül sayısıdır. $\Gamma$ aynı kaldığı sürece daldaki hedefler 2. adım yüzünden birbirinden farklıdır, dolayısıyla en çok $s$ tanedir. Yani her dalda en çok $s(s + 1)$ düğüm vardır ve her düğümün sonlu sayıda çocuğu vardır. Demek ki ağaç sonludur.
 
-Arama sağlamdır: her adım tip kurallarına göre hedefin bir terimini döndürür, bu yüzden döndürdüğü terim $A$'nın kapalı bir terimidir.
+Arama sağlamdır: her adım tipleme kurallarına göre hedefin bir terimini döndürür, bu yüzden döndürdüğü terim $A$'nın kapalı bir terimidir.
 
-Arama tamdır. Bir hedef için *arama ağacı*, 3 ile 5 arasındaki adımları izleyen ve her düğümde başarılı olan, 2. adımdaki test olmaksızın kurulan sonlu bir hedef ağacıdır. Üç şeyi gösteririz.
+Arama tamdır. Bir hedef için *arama ağacı*, 3'ten 5'e kadar olan adımları izleyen ve her düğümde başarılı olan, 2. adımdaki test olmaksızın kurulan sonlu bir hedef ağacıdır. Üç şeyi gösteririz.
 
 (a) $N$ normal olmak üzere $\Gamma \vdash N : B$ ise $\Gamma \vdash B$ hedefinin bir arama ağacı vardır. Zorluk, omurga olan, koşullu önerme ya da tümel evetleme tipli normal bir terimdir, çünkü 5. adım omurgaları yalnızca değişkenler ve $\bot$ için üretir. Önce bir iddia gösteririz. $\Gamma$'nın bir $H$ formülünün $B$'ye giden ve argüman hedeflerinin arama ağaçları olan bir yolu varsa $\Gamma \vdash B$'nin bir arama ağacı vardır. Ayrıca yol $\bot$'de bitiyorsa her $C$ için $\Gamma \vdash C$'nin de vardır. İspat $B$ ya da $C$ üzerinde tümevarımladır. $B$ bir değişken ya da $\bot$ ise 5. adım yolu kullanır. $B = D \to D'$ ise 3. adım $\Gamma, D \vdash D'$ hedefini verir. $D$'nin bir argümanıyla uzatılmış yol $H$'den $D'$'ye gider. Yeni argümanın $\Gamma, D \vdash D$ hedefinin arama ağacı, $D$'den çıkan boş yolla, daha kısa olan $D$ formülü için iddiadan gelir. Eski argüman hedeflerinin ağaçları aynıdır, yalnızca her bağlama $D$ eklenmiştir. $D'$ için iddia bir ağaç verir. $B = D \wedge D'$ ise 4. adım ve $\operatorname{fst}$ ile $\operatorname{snd}$ ile uzatılmış yollar aynı biçimde ağacı verir. $C$ durumu da aynıdır. Bu iddiayla (a), case dışındaki @lem:cuho-normal-shape biçimleri kullanılarak $N$ üzerinde tümevarımla çıkar.
 
 (b) Bir hedefin arama ağacı varsa, bir dalında hiçbir hedefin tekrar etmediği bir arama ağacı da vardır. Bir $G$ hedefi bir $u$ düğümünde ve $u$'nun altındaki bir $v$ düğümünde yine görünüyorsa $v$'deki alt ağacı $u$'daki alt ağacın yerine koyun. Bu, $u$'nun yerinde $G$ için bir arama ağacıdır, çünkü bir arama ağacı yalnızca hedeflere bağlıdır ve ağacın düğümleri daha azdır. Hiçbir hedef tekrar etmeyene kadar sürdürün.
 
-(c) Bir $G$ hedefinin, hiçbir dalında hiçbir hedefin tekrar etmediği ve hiçbir hedefin bir $L$ listesinde olmadığı bir arama ağacı varsa, $G$'nin üstünde $L$ listesi ile araması bir terim döndürür. Bu, ağacın yüksekliği üzerinde tümevarımladır. Ağacın kökü 3 ile 5 arasındaki adımların bir durumunu bazı alt hedeflerle kullanır ve her alt hedefin, $G$ eklenmiş $L$ listesi için aynı özelliğe sahip bir alt ağacı vardır. Arama durumları belli bir sırayla dener. Ağacın kullandığı duruma ulaşırsa aynı alt hedefleri aynı listeyle arar ve tümevarım hipotezi gereğince hepsi terim döndürür. Yani arama, o durumda ya da daha önceki bir durumda bir terim döndürür.
+(c) Bir $G$ hedefinin, hiçbir dalında hiçbir hedefin tekrar etmediği ve hiçbir hedefin bir $L$ listesinde olmadığı bir arama ağacı varsa, $G$'nin üstünde $L$ listesi ile araması bir terim döndürür. Bu, ağacın yüksekliği üzerinde tümevarımladır. Ağacın kökü 3'ten 5'e kadar olan adımların bir durumunu bazı alt hedeflerle kullanır ve her alt hedefin, $G$ eklenmiş $L$ listesi için aynı özelliğe sahip bir alt ağacı vardır. Arama durumları belli bir sırayla dener. Ağacın kullandığı duruma ulaşırsa aynı alt hedefleri aynı listeyle arar ve tümevarım hipotezi gereğince hepsi terim döndürür. Yani arama, o durumda ya da daha önceki bir durumda bir terim döndürür.
 
 $A$ doluysa @thm:cuho-normalization gereğince normal bir kapalı terimi vardır, (a) gereğince $\vdash A$ hedefinin bir arama ağacı vardır ve (b) gereğince tekrarlı hedefi olmayan bir arama ağacı vardır. Boş listeyle (c) gereğince arama bir terim döndürür.
 :::

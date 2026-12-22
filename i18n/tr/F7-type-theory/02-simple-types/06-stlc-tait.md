@@ -34,7 +34,7 @@ $\mathrm{Red}_A$ kümeleri, tipli olsun olmasın saf terimleri içerir. Nötr bi
 3. Serbest değişkenlerinin yerine indirgenebilir terimler konulmuş bir tipli terimin indirgenebilir olduğunu, tipleme türetimi üzerinde tümevarımla ispatlayın (@thm:stlc-tait). 2. adım, ${\to}\mathrm{I}$ durumudur.
 4. Serbest değişkenlerin yerine değişkenlerin kendisini koyun (@thm:stlc-strong-normalization). Değişkenler 1. adım gereğince indirgenebilirdir. Bu yüzden her tipli terim indirgenebilirdir, dolayısıyla güçlü normalleşendir.
 
-Tablo yüklemleri sıralar. Her satır tip üzerinde tümevarımla tanımlanır ya da ispatlanır.
+Tablo yüklemleri listeler. Her satır tip üzerinde tümevarımla tanımlanır ya da ispatlanır.
 
 | Yüklem | $A$ bir atom için | $A \to B$ için |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ Her $A$ tipi için:
 2. (CR2) $M \in \mathrm{Red}_A$ ve $M \to_\beta M'$ ise $M' \in \mathrm{Red}_A$.
 3. (CR3) $M$ nötr ise ve $M \to_\beta M'$ olan her $M'$ $\mathrm{Red}_A$ içindeyse $M \in \mathrm{Red}_A$.
 
-Özellikle CR3 gereğince her değişken $\mathrm{Red}_A$ içindedir, çünkü bir değişken nötrdür ve tek adımlı indirgenmiş terimi yoktur.
+Özel olarak, CR3 gereğince her değişken $\mathrm{Red}_A$ içindedir, çünkü bir değişken nötrdür ve tek adımlı indirgenmiş terimi yoktur.
 :::
 
 ::: proof
-$A$ üzerinde tümevarımla, üç özelliği birlikte ispatlayın.
+$A$ üzerinde tümevarımla, üç özellik birlikte ispatlanır.
 
 $A$ bir atom olsun, yani $\mathrm{Red}_A = \mathrm{SN}$. CR1 tanım gereğince geçerlidir. CR2 için, $M'$ teriminin sonsuz bir indirgemesi, başına $M \to_\beta M'$ adımı konularak $M$'nin sonsuz bir indirgemesini verirdi. CR3 için, $M$'nin sonsuz bir indirgemesi bir $M \to_\beta M'$ adımıyla başlar ve $M'$ teriminin sonsuz bir indirgemesi olarak sürer. Dolayısıyla böyle her $M'$ SN içindeyse $M$ de SN içindedir.
 

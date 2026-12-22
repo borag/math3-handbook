@@ -12,7 +12,7 @@ reviewed_by: ""
 - Coq sabit noktaları koruma koşuluyla denetler (@def:cic-guard, @fig:cic-guard), Lean ise yalnızca özyineleyicileri bilir. Her biri diğeriyle yazılabilir (@prop:cic-recursor-guard).
 - İndirgeme konfluenttir (@thm:cic-confluence) ve tipi korur (@thm:cic-subject-reduction), tipler de çevrim farkıyla tektir (@prop:cic-unique-type). Werner'in normalleşme teoremi (@thm:cic-sn) tip denetimini karar verilebilir kılar (@thm:cic-decidable).
 - Go çekirdeği tipleri çıkarır, zayıf baş normal biçime indirger ve çevrimi tembel δ-indirgeme ile test eder (@alg:cic-kernel, @alg:cic-whnf, @alg:cic-defeq, @fig:cic-kernel). $n + 0 = n$ eşitliğini çevrimle kabul eder, $0 + n = n$ eşitliğini reddeder (@prop:cic-nat-add, @fig:cic-trace) ve sağlamdır (@prop:cic-kernel-sound).
-- Lean'de tanımsal eşitlik geçişken değildir (@prop:cic-transitivity, @fig:cic-transitivity) ve tipli bir terimin normal biçimi yoktur (@prop:cic-abel-coquand).
+- Lean'de tanımsal eşitlik geçişken değildir (@prop:cic-transitivity, @fig:cic-transitivity) ve normal biçimi olmayan tipli bir terim vardır (@prop:cic-abel-coquand).
 
 ## Semboller
 

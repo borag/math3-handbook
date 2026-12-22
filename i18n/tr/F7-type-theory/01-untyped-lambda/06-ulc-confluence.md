@@ -30,7 +30,7 @@ Kökteki adım $(x x)[x := (\lambda y.y)z]$ verir, argümanın içindeki adım i
 @fig:ulc-diamond sorunu gösteriyor. Kökteki adım $(\lambda y.y)z$ redeksinden iki kopya yaptı, bu yüzden sol tarafın sağdaki tek adıma yetişmesi için iki adıma ihtiyacı var. Bir adım, $(\lambda x.y)\,\Omega \to_\beta y$ örneğindeki gibi bir redeksi silebilir de. O zaman öbür tarafın sıfır adıma ihtiyacı olur.
 
 ::: figure fig:ulc-diamond {fig=f7-ulc-diamond width=1.0}
-Solda elmas özelliği: $M$ teriminden çıkan verilmiş iki adım düz çizgiyle, $P$'de buluşan iki adım kesikli çizgiyle gösterilmiştir. Sağda @fig:ulc-opening içindeki $(\lambda x.x x)((\lambda y.y)z)$ terimi var. Tek adımlık iki indirgenmiş terimi $z z$ terimi içinde buluşur, ama soldakinin iki adıma ihtiyacı vardır, çünkü kökteki adım $(\lambda y.y)z$ redeksini kopyalamıştır.
+Solda elmas özelliği: $M$ teriminden çıkan verilmiş iki adım düz çizgiyle, $P$'de buluşan iki adım kesikli çizgiyle gösterilmiştir. Sağda @fig:ulc-opening içindeki $(\lambda x.x x)((\lambda y.y)z)$ terimi var. Tek adımlık iki indirgenmiş terimi $z z$ teriminde buluşur, ama soldakinin iki adıma ihtiyacı vardır, çünkü kökteki adım $(\lambda y.y)z$ redeksini kopyalamıştır.
 :::
 
 Bir bağıntının elmas özelliği, elmasları döşeyerek ardışık adımlarına geçer.
@@ -145,7 +145,7 @@ $M$'nin boyutu üzerinde tümevarımla.
 Solda üçgen özelliği: $M \Rightarrow N$ ise $N \Rightarrow M^*$ olur, yani $M$'nin her paralel indirgenmiş terimi bir paralel adım daha atarak $M^*$ ile buluşur. Sağda $(\lambda x.x x)((\lambda y.y)z)$ teriminin dört paralel indirgenmiş terimi var. Hepsi tek paralel adımda $M^* = z z$ terimine ulaşır.
 :::
 
-Paketteki `TriangleCounterexample` fonksiyonu, serbest değişkenleri $\{ z \}$ içinde olan, kapalı terimler dahil, boyutu en çok $8$ olan bütün terimlerde üçgen özelliğini kontrol eder. `ExampleTriangleCounterexample` her $n$ boyutu için bu boyuttaki terim sayısını, şimdiye kadar kontrol edilen $M \Rightarrow N$ çiftlerinin sayısını ve hiçbir çiftin başarısız olup olmadığını yazdırır:
+Paketteki `TriangleCounterexample` fonksiyonu, serbest değişkenleri $\{ z \}$ içinde olan, kapalı terimler dahil, boyutu en çok $8$ olan bütün terimlerde üçgen özelliğini kontrol eder. `ExampleTriangleCounterexample` her $n$ boyutu için bu boyuttaki terim sayısını, şimdiye kadar kontrol edilen $M \Rightarrow N$ çiftlerinin sayısını ve bütün çiftlerin özelliği sağlayıp sağlamadığını yazdırır:
 
 ```text
 1 1 1 true
@@ -173,7 +173,7 @@ Teoremin, cildin geri kalanında sürekli kullanılan sonuçları vardır.
 ::: proposition prop:ulc-unique-normal-form (Konfluentliğin sonuçları)
 1. $M =_\beta N$ eşitliği ancak ve ancak $M$ ile $N$'nin ortak bir indirgenmiş terimi varsa sağlanır: bir $P$ için $M \twoheadrightarrow_\beta P$ ve $N \twoheadrightarrow_\beta P$.
 2. Bir terimin en çok bir normal biçimi vardır.
-3. İki farklı normal biçim β-eşit değildir. Özellikle $\lambda x.\lambda y.x \neq_\beta \lambda x.\lambda y.y$ olur, yani bütün terimler β-eşit değildir.
+3. İki farklı normal biçim β-eşit değildir. Özellikle $\lambda x.\lambda y.x \neq_\beta \lambda x.\lambda y.y$ olur, yani birbirine β-eşit olmayan terimler vardır.
 :::
 
 ::: proof
@@ -182,7 +182,7 @@ Teoremin, cildin geri kalanında sürekli kullanılan sonuçları vardır.
 3. $N_1 =_\beta N_2$ ve ikisi de normal biçimdeyse, 1. madde ortak bir indirgenmiş terim verir ve 2. maddedeki gibi $N_1 = N_2$ olur. $\lambda x.\lambda y.x$ ve $\lambda x.\lambda y.y$ terimleri normal biçimdedir ve α-denk değildir.
 :::
 
-3\. madde, hesabın tutarlılığıdır: $M =_\beta N$ denklemleri her denklemi ispatlamaz. Church ve Rosser teoremlerini bu nedenle ispatladı [@churchrosser1936].
+3\. madde, hesabın tutarlılığıdır: $M =_\beta N$ denklemleriyle ispatlanamayan denklemler de vardır. Church ve Rosser teoremlerini bu nedenle ispatladı [@churchrosser1936].
 
 ## η ile konfluentlik
 
@@ -196,7 +196,7 @@ $M \to_\eta N_1$ ve $M \to_\eta N_2$ ise $N_1 = N_2$ olur ya da $N_1 \to_\eta P$
 İlk iddia @exr:ulc-eta alıştırmasıdır. Bu iddia, “$M \to_\eta N$ ya da $M = N$” bağıntısının elmas özelliğini taşıdığını söyler. Bu bağıntının sıfır ya da daha fazla adımı $\to_\eta$ bağıntısının sıfır ya da daha fazla adımıyla aynıdır, bu yüzden @lem:ulc-tiling ikinci iddiayı verir.
 :::
 
-$\to_{\beta\eta}$ bağıntısı da konfluenttir. İspat, $\twoheadrightarrow_\beta$ ile $\twoheadrightarrow_\eta$ bağıntılarının yer değiştirdiğini gösterir, sonra iki konfluent bağıntıyı birleştirir. Bkz. Barendregt [@barendregt1984, Bölüm 3]. Böylece bir terimin en çok bir βη-normal biçimi vardır ve $M =_{\beta\eta} N$ eşitliği ancak ve ancak bir $P$ için $M \twoheadrightarrow_{\beta\eta} P$ ve $N \twoheadrightarrow_{\beta\eta} P$ ise sağlanır.
+$\to_{\beta\eta}$ bağıntısı da konfluenttir. İspat, $\twoheadrightarrow_\beta$ ile $\twoheadrightarrow_\eta$ bağıntılarının birbiriyle değişmeli olduğunu gösterir, sonra iki konfluent bağıntıyı birleştirir. Bkz. Barendregt [@barendregt1984, Bölüm 3]. Böylece bir terimin en çok bir βη-normal biçimi vardır ve $M =_{\beta\eta} N$ eşitliği ancak ve ancak bir $P$ için $M \twoheadrightarrow_{\beta\eta} P$ ve $N \twoheadrightarrow_{\beta\eta} P$ ise sağlanır.
 
 ::: check chk:ulc-confluence
 1. $(\lambda x.y)((\lambda z.z)w)$ teriminin paralel indirgenmiş terimlerini sıralayın ve tam açılımını bulun.

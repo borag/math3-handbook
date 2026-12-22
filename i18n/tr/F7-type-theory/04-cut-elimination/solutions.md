@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cutel-translation
-1. Hiçbiri. Terimdeki her eleme kuralının ana parçası bir değişkendir: $x z$ içinde $x$ ve $y (x z)$ içinde $y$. $x z$ argümanı bir ana parça değildir.
+1. Hiç kesme yapmaz. Terimdeki her eleme kuralının ana kısmı bir değişkendir: $x z$ içinde $x$ ve $y (x z)$ içinde $y$. $x z$ argümanı bir ana kısım değildir.
 2. $x_1$ üzerinde $\mathrm{L}{\wedge}$; öncül terimi $\langle x_3, x_2 \rangle$, bağlamı $x_2 : p, x_3 : q$ ve $x_2$ yerine $\operatorname{fst} x_1$, $x_3$ yerine $\operatorname{snd} x_1$ konur: terim $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ olur.
 3. Sol öncülün kapalı terimi $N$, sağ öncülün $x : p \to p$ bağlamındaki terimi $P$ ise redeks $(\lambda x{:}p \to p.P) N$ olur.
 :::
@@ -83,7 +83,7 @@ Terim, fonksiyonu $\lambda x{:}p \to p.x$ bir değişken olmayan bir uygulamadı
 :::
 
 ::: solution exr:cutel-translate
-İki soyutlama iki kez $\mathrm{R}{\to}$ verir. $x\,(\operatorname{snd} y)$ uygulamasının ana parçası $x$ değişkenidir, bu yüzden $q \to r$ üzerinde $\mathrm{L}{\to}$ olur. Sol öncülü $\operatorname{snd} y$ argümanını ispatlar; onun ana parçası $y$ değişkenidir, bu yüzden bir aksiyomun üzerinde $p \wedge q$ ile $\mathrm{L}{\wedge}$ olur. Kesme yoktur. `seq -cut` şunu yazdırır:
+İki soyutlama iki kez $\mathrm{R}{\to}$ verir. $x\,(\operatorname{snd} y)$ uygulamasının ana kısmı $x$ değişkenidir, bu yüzden $q \to r$ üzerinde $\mathrm{L}{\to}$ olur. Sol öncülü $\operatorname{snd} y$ argümanını ispatlar; onun ana kısmı $y$ değişkenidir, bu yüzden bir aksiyomun üzerinde, $p \wedge q$ formülünde işleyen $\mathrm{L}{\wedge}$ olur. Kesme yoktur. `seq -cut` şunu yazdırır:
 
 ```text
 R→   ⇒ (q → r) → p ∧ q → r
@@ -192,15 +192,15 @@ Terimde $h$, $\neg\neg A \to A$ önermesini çürütür. $\bot$'ye ulaşmak içi
 :::
 
 ::: solution exr:cutel-admissible-proof
-1. Her madde, 1. maddedeki gibi, verilen $d$ türetiminin $h$ yüksekliği üzerinden tümevarımla yapılır. $d$'nin son kuralı söz konusu formüle etki etmiyorsa, her öncül onu aynı yerde içerir (bir sol kural yalnızca esas formülünü kaldırır ve $\mathrm{L}{\to}$ kuralının sol öncülü hiçbir şey kaldırmaz; bir sağ kural sol tarafı korur). Bu yüzden tümevarım hipotezi öncüllere uygulanır ve aynı kural işi bitirir. Atomu ya da $\bot$'si söz konusu formül olmayan bir aksiyom ya da $\mathrm{L}{\bot}$, aksiyom ya da $\mathrm{L}{\bot}$ olarak kalır. Yeni durumlar:
+1. Her madde, 1. maddedeki gibi, verilen $d$ türetiminin $h$ yüksekliği üzerinden tümevarımla yapılır. $d$'nin son kuralı söz konusu formül üzerinde işlemiyorsa, her öncül onu aynı yerde içerir (bir sol kural yalnızca esas formülünü kaldırır ve $\mathrm{L}{\to}$ kuralının sol öncülü hiçbir şey kaldırmaz; bir sağ kural sol tarafı korur). Bu yüzden tümevarım hipotezi öncüllere uygulanır ve aynı kural işi bitirir. Atomu ya da $\bot$'si söz konusu formül olmayan bir aksiyom ya da $\mathrm{L}{\bot}$, aksiyom ya da $\mathrm{L}{\bot}$ olarak kalır. Yeni durumlar:
 
    - 2. madde: son kural $A \vee B$ üzerinde $\mathrm{L}{\vee}$ ise, öncülleri istenen iki sekuenttir.
    - 3. madde: son kural $A \to B$ üzerinde $\mathrm{L}{\to}$ ise, sağ öncülü $\Gamma, B \Rightarrow C$ olur.
-   - 4. madde: son kural $\mathrm{R}{\to}$ ise, öncülü $\Gamma, A \Rightarrow B$ olur. Bir sol kural ise, sağda $A \to B$ varken öncüllere tümevarım hipotezini uygulayın. $\mathrm{L}{\to}$ kuralının sol öncülü için bunun yerine onu $A$ ile zayıflatın (@lem:cutel-weaken). Bir aksiyom olamaz ve $\mathrm{L}{\bot}$ ile yeni sekuent için $\mathrm{L}{\bot}$ alın.
-   - 5. madde: son kural $\mathrm{R}{\wedge}$ ise, öncülleri iki sekuenttir. Bir sol kural 4. maddedeki gibi gider, zayıflatma gerekmez. Bir aksiyom olamaz. $\mathrm{L}{\bot}$ ile yeni sağ tarafla $\mathrm{L}{\bot}$ alın.
+   - 4. madde: son kural $\mathrm{R}{\to}$ ise, öncülü $\Gamma, A \Rightarrow B$ olur. Bir sol kural ise, tümevarım hipotezini sağında $A \to B$ bulunan öncüllere uygulayın. $\mathrm{L}{\to}$ kuralının sol öncülü için bunun yerine onu $A$ ile zayıflatın (@lem:cutel-weaken). Son kural bir aksiyom olamaz; $\mathrm{L}{\bot}$ ise yeni sekuentle $\mathrm{L}{\bot}$ alın.
+   - 5. madde: son kural $\mathrm{R}{\wedge}$ ise, öncülleri iki sekuenttir. Bir sol kural 4. maddedeki gibi gider, zayıflatma gerekmez. Son kural bir aksiyom olamaz; $\mathrm{L}{\bot}$ ise yeni sağ tarafla $\mathrm{L}{\bot}$ alın.
 
    Her durumda yeni türetim $d$'den yüksek değildir.
-2. Son kural, $\Gamma = \Gamma', E \to F$ olmak üzere $\Gamma$ içindeki bir $E \to F$ formülü üzerinde $\mathrm{L}{\to}$ ise, öncülleri $\Gamma, A, A \Rightarrow E$ ve $\Gamma', F, A, A \Rightarrow C$ olur ve ikisinin de yüksekliği $h$'den küçüktür. Tümevarım hipotezi $\Gamma, A \Rightarrow E$ ve $\Gamma', F, A \Rightarrow C$ verir ve $\mathrm{L}{\to}$ kuralı $\Gamma, A \Rightarrow C$ verir. $C = E \to F$ ile $\mathrm{R}{\to}$ ise, öncülü $\Gamma, A, A, E \Rightarrow F$ olur. Tümevarım hipotezi $\Gamma, A, E \Rightarrow F$ verir ve $\mathrm{R}{\to}$ kuralı $\Gamma, A \Rightarrow C$ verir.
+2. Son kural, $\Gamma = \Gamma', E \to F$ olmak üzere $\Gamma$ içindeki bir $E \to F$ formülü üzerinde $\mathrm{L}{\to}$ ise, öncülleri $\Gamma, A, A \Rightarrow E$ ve $\Gamma', F, A, A \Rightarrow C$ olur ve ikisinin de yüksekliği $h$'den küçüktür. Tümevarım hipotezi $\Gamma, A \Rightarrow E$ ve $\Gamma', F, A \Rightarrow C$ verir ve $\mathrm{L}{\to}$ kuralı $\Gamma, A \Rightarrow C$ verir. Son kural, $C = E \to F$ iken $\mathrm{R}{\to}$ ise, öncülü $\Gamma, A, A, E \Rightarrow F$ olur. Tümevarım hipotezi $\Gamma, A, E \Rightarrow F$ verir ve $\mathrm{R}{\to}$ kuralı $\Gamma, A \Rightarrow C$ verir.
 3. LJ'de bir sekuentin sağ tarafı tek bir formüldür. Sağda zayıflatma iki formül yapardı ve sağda bir daraltmanın daraltılacak iki kopyası yoktur.
 :::
 
@@ -211,9 +211,9 @@ Terimde $h$, $\neg\neg A \to A$ önermesini çürütür. $\bot$'ye ulaşmak içi
 :::
 
 ::: solution exr:cutel-interpolation-proof
-1. 2\. parçada $A \vee B$ üzerinde $\mathrm{L}{\vee}$: öncüller, 2. parçada $A$ ve $B$ ile, $I_1$ ve $I_2$ verir; atomları sırasıyla $\Gamma_1$ ve $\Gamma_2', A, C$ içinde, ve $\Gamma_1$ ve $\Gamma_2', B, C$ içinde bulunur. Böylece $I_1 \wedge I_2$ formülünün atomları $\Gamma_1$ ve $\Gamma_2', A \vee B, C$ içinde bulunur. 2. parçada $A \to B$ üzerinde $\mathrm{L}{\to}$: $J$ formülünün atomları $\Gamma_1$ ve $\Gamma_2, A$ içindedir ve $A$, $\Gamma_2$ içindeki $A \to B$ içinde bulunur. $K$ formülünün atomları $\Gamma_1$ ve $\Gamma_2', B, C$ içindedir ve $B$, $A \to B$ içinde bulunur. Böylece $J \wedge K$ formülünün atomları $\Gamma_1$ ve $\Gamma_2, C$ içinde bulunur.
+1. 2\. parçada $A \vee B$ üzerinde $\mathrm{L}{\vee}$: öncüller, 2. parçada $A$ ve $B$ ile, $I_1$ ve $I_2$ verir; $I_1$'in atomları hem $\Gamma_1$ hem de $\Gamma_2', A, C$ içinde, $I_2$'nin atomları ise hem $\Gamma_1$ hem de $\Gamma_2', B, C$ içinde bulunur. Böylece $I_1 \wedge I_2$ formülünün atomları $\Gamma_1$ ve $\Gamma_2', A \vee B, C$ içinde bulunur. 2. parçada $A \to B$ üzerinde $\mathrm{L}{\to}$: $J$ formülünün atomları $\Gamma_1$ ve $\Gamma_2, A$ içindedir ve $A$, $\Gamma_2$ içindeki $A \to B$ içinde bulunur. $K$ formülünün atomları $\Gamma_1$ ve $\Gamma_2', B, C$ içindedir ve $B$, $A \to B$ içinde bulunur. Böylece $J \wedge K$ formülünün atomları $\Gamma_1$ ve $\Gamma_2, C$ içinde bulunur.
 2. Aynı bölmeyle, sol öncül $\Gamma_1 \Rightarrow J$ ve $\Gamma_2, J \Rightarrow A$ olacak biçimde bir $J$ verirdi. $J$'nin atomları $\Gamma_2, A$ içinde bulunurdu, ama $A$ 1. parçadan geldiği için $J$, $\Gamma_2, C$ içinde olmayan atomlara sahip olabilirdi. Ayrıca $A \to B$ formülü 1. parçadadır, bu yüzden $\Gamma_2, J \Rightarrow A$ sekuenti 2. parça tarafında işe yaramaz; 2. parça $A \to B$ üzerine $\mathrm{L}{\to}$ uygulayamaz.
-3. $I$, $A \mid \; \Rightarrow B$ için bir ara formül olsun. Atomu yoktur. $I$ üzerinde tümevarımla, $\bot$'den $\wedge$, $\vee$ ve $\to$ ile kurulan her formül LJ'de $\bot$'a ya da $\top$'a denktir: örneğin $\top \to \bot$, $\bot$'a ve $\bot \to D$, $\top$'a denktir. $I$, $\bot$'a denkse, $A \Rightarrow I$ ve bir kesme $A \Rightarrow \bot$ verir. $I$, $\top$'a denkse, $\Rightarrow I$ ve $I \Rightarrow B$ ile bir kesme $\Rightarrow B$ verir. @thm:cutel-hauptsatz gereğince kesmeler kaldırılabilir.
+3. $I$, $A \mid \; \Rightarrow B$ için bir ara formül olsun. Atomu yoktur. $I$ üzerinde tümevarımla, $\bot$'den $\wedge$, $\vee$ ve $\to$ ile kurulan her formül LJ'de $\bot$'ye ya da $\top$'a denktir: örneğin $\top \to \bot$, $\bot$'ye ve $\bot \to D$, $\top$'a denktir. $I$, $\bot$'ye denkse, $A \Rightarrow I$ ve bir kesme $A \Rightarrow \bot$ verir. $I$, $\top$'a denkse, $\Rightarrow I$ ve $I \Rightarrow B$ ile bir kesme $\Rightarrow B$ verir. @thm:cutel-hauptsatz gereğince kesmeler kaldırılabilir.
 :::
 
 ::: solution exr:cutel-g4ip-terminates
@@ -223,7 +223,7 @@ Terimde $h$, $\neg\neg A \to A$ önermesini çürütür. $\bot$'ye ulaşmak içi
 :::
 
 ::: solution exr:cutel-gentzen1935
-1. $d_2$, $\Gamma, D, D \Rightarrow C$ sekuentinden $\Gamma, D \Rightarrow C$ sekuentine bir daraltmayla bitsin. Kesmeyi yukarı itmek için $d_1$'i ($D$ ile zayıflatılmış olarak) öncülle kesin. Bu, daha alçak bir sağ öncülle $\Gamma, D \Rightarrow C$ verir. Ama $D$'nin bir kopyası hâlâ oradadır ve $d_1$ ile bu sonuç arasında ikinci bir kesme gerekir. Onun sağ öncülü, yüksekliği $d_2$'ninkiyle sınırlı olmayan ilk kesme elemesinin çıktısıdır. Bu yüzden $(|D|, h(d_1) + h(d_2))$ ikilisi azalmak zorunda değildir.
+1. $d_2$, $\Gamma, D, D \Rightarrow C$ sekuentinden $\Gamma, D \Rightarrow C$ sekuentine bir daraltmayla bitsin. Kesmeyi yukarı itmek için $d_1$'i ($D$ ile zayıflatılmış olarak) öncülle kesin. Bu, daha alçak bir sağ öncülle $\Gamma, D \Rightarrow C$ verir. Ama $D$'nin bir kopyası hâlâ oradadır ve $d_1$ ile bu sonuç arasında ikinci bir kesme gerekir. Onun sağ öncülü, ilk kesme elemesinin çıktısıdır ve bu çıktının yüksekliği $d_2$'ninkiyle sınırlı değildir. Bu yüzden $(|D|, h(d_1) + h(d_2))$ ikilisi azalmak zorunda değildir.
 2. Bir mix, sağ öncülden $D$'nin bütün kopyalarını bir kerede kaldırır. $d_1$ ile $\Gamma, D, D \Rightarrow C$ arasındaki bir mix, $d_1$ ile $\Gamma, D \Rightarrow C$ arasındaki bir mix ile aynı sonucu verir ve sağ öncül daha alçaktır. İkinci bir adım gerekmez.
 3. Bir kesme, bir mix ve ardından gelen zayıflatmalardır: zayıflatmalar, mix'in kaldırdığı $D$ kopyalarından kesmenin kaldırdığı tek kopyanın dışındakileri geri koyar. Bir mix ise $D$ kopyalarını bire indiren bir daraltma dizisi ve ardından bir kesmedir.
 4. Yüksekliği koruyan daraltma, @thm:cutel-admissible. Bizim LJ'mizde daraltma kuralı yoktur, bu yüzden 1. maddenin durumu ortaya çıkmaz. @lem:cutel-cut ispatı $D$'nin iki kopyasıyla karşılaştığında, aksiyomlu Durum 1'de, bu kopyaları teorem aracılığıyla daraltır.

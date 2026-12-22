@@ -15,7 +15,7 @@ Gödel'in ikinci teoremi, tutarlılığın her ispatını sınırlar. Aksiyom k�
 Peano aritmetiği $\mathrm{Con}_S \to \mathrm{Con}_T$ cümlesini ispatlıyorsa, $T$ teorisi $S$ teorisine göre **göreli tutarlı** (relatively consistent) olur ya da $S$'ye göre tutarlıdır denir. O zaman $T$'deki bir çelişki, bir hesaplamayla $S$'de bir çelişki verirdi. Bir teorinin **tutarlılık gücü** (consistency strength), teorileri bu bağıntıya göre sıralar. $T$, $S$'ye göre tutarlı ise $S$ en az $T$ kadar güçlüdür. Her biri ötekine göre tutarlı ise ikisi eş tutarlıdır. $S$, $\mathrm{Con}_T$'yi ispatlıyorsa $S$, $T$'den daha güçlüdür.
 
 ::: proposition prop:tstr-second-incompleteness (Tutarlılığın ispatı daha fazlasını gerektirir)
-$T$, aksiyom kümesi karar verilebilir olan ve Peano aritmetiğini yorumlayan tutarlı bir teori olsun. Bir $S$ teorisi $\mathrm{Con}_T$'yi ispatlıyorsa, $T$ teorisi $S$'nin ispatladığı aritmetik cümlelerin hepsini ispatlamaz. Özellikle $T$, $\mathrm{Con}_T$'yi ispatlamaz.
+$T$, aksiyom kümesi karar verilebilir olan ve Peano aritmetiğini yorumlayan tutarlı bir teori olsun. Bir $S$ teorisi $\mathrm{Con}_T$'yi ispatlıyorsa, $T$ teorisi $S$'nin ispatladığı aritmetik cümlelerden en az birini ispatlamaz. Özellikle $T$, $\mathrm{Con}_T$'yi ispatlamaz.
 :::
 
 ::: proof
@@ -50,7 +50,7 @@ $t$, $\bot$ tipinde kapalı bir terim olsun. 1. koşul gereğince $t$ bir $t'$ n
 
 ## Her yöntemin bedeli
 
-@prop:tstr-second-incompleteness gereğince her yöntem, $T$'den daha fazlasını ispatlayan bir $S$ teorisi gerektirir. Normalleşmede bedel 1. koşuldadır. Peano aritmetiği, T sisteminin bütün terimlerinin normalleştiğini ispatlamaz, çünkü T sistemi tam olarak ispatlanabilir biçimde toplam olan fonksiyonlarını tanımlar (@thm:indt-system-t-pa). İkinci mertebeden aritmetik, F sisteminin bütün terimlerinin normalleştiğini ispatlamaz (@thm:girsn-unprovable). Bir model için bedel, evrenlerin gerektirdiği kümelerdedir. @sec:tstr-strength, Lean'in küme modelinin, ZFC'nin varlığını ispatlayamadığı erişilemez kardinaller gerektirdiğini gösterir.
+@prop:tstr-second-incompleteness gereğince her yöntem, $T$'den daha fazlasını ispatlayan bir $S$ teorisi gerektirir. Normalleşmede bedel 1. koşuldadır. Peano aritmetiği, T sisteminin bütün terimlerinin normalleştiğini ispatlamaz, çünkü T sistemi, Peano aritmetiğinin tam olduğunu ispatladığı fonksiyonları ve yalnızca onları tanımlar (@thm:indt-system-t-pa). İkinci mertebeden aritmetik, F sisteminin bütün terimlerinin normalleştiğini ispatlamaz (@thm:girsn-unprovable). Bir model için bedel, evrenlerin gerektirdiği kümelerdedir. @sec:tstr-strength, Lean'in küme modelinin, ZFC'nin varlığını ispatlayamadığı erişilemez kardinaller gerektirdiğini gösterir.
 
 ::: check chk:tstr-ways
 1. @thm:tstr-normalization-consistency ispatının yazıldığı $S$ teorisi neden $T$ tip teorisinin kendisi olamaz?

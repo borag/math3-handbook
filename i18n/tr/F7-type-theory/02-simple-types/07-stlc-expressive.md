@@ -14,9 +14,9 @@ $n$ sayısının $A$ tipindeki Church sayısı, şu Church biçimindeki terimdir
 $$ \overline{n}_A = \lambda f{:}A \to A.\lambda x{:}A.f^n x, $$
 Tipi $N_A = (A \to A) \to A \to A$ olan bu terimde $f^n x$, $f$'nin $x$'e $n$ kez uygulanmasıdır. Bu, Bölüm 1'in sonundaki Bağlantı kısmındaki gibidir. Terimin silmesi, tipsiz $\overline{n}$ sayısıdır. @sec:stlc-weak içindeki gibi $N$, $N_o$'dur ve o kısımdaki $2_A$ terimi $\overline{2}_A$'dır. Tip açık olduğunda $\overline{n}_o$ yerine $\overline{n}$ yazarız.
 
-Bir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu, $N$ tipinde tanımlanabilirdir. Bunun koşulu şudur: $N$ tipinde $k$ argümanı olan ve $\vdash F : N \to \cdots \to N \to N$ sağlayan kapalı bir $F$ terimi vardır ve
+Bir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu şu koşulla $N$ tipinde tanımlanabilirdir: $N$ tipinde $k$ argümanı olan ve $\vdash F : N \to \cdots \to N \to N$ sağlayan öyle bir kapalı $F$ terimi vardır ki
 $$ F\,\overline{n_1} \cdots \overline{n_k} =_\beta \overline{f(n_1, \dots, n_k)} $$
-eşitliği her $n_1, \dots, n_k \in \mathbb{N}$ için geçerlidir. @thm:stlc-strong-normalization ve Church-Rosser teoremi gereğince sol tarafın tek bir normal biçimi vardır ve bu, $N$ tipinde kapalı bir normal terimdir. Sonraki lemma bu terimleri sıralar.
+eşitliği her $n_1, \dots, n_k \in \mathbb{N}$ için geçerlidir. @thm:stlc-strong-normalization ve Church-Rosser teoremi gereğince sol tarafın tek bir normal biçimi vardır ve bu, $N$ tipinde kapalı bir normal terimdir. Sonraki lemma bu terimleri listeler.
 
 ::: lemma lem:stlc-closed-normal (N tipinde kapalı normal terimler)
 $N = (o \to o) \to o \to o$ tipindeki kapalı normal Church biçimindeki terimler, $n \ge 0$ için $\overline{n}$ sayıları ile $\lambda f{:}o \to o.f$ terimidir.
@@ -70,7 +70,7 @@ func Value(m *ulc.Term, limit int, args ...int) (int, bool) {
 `true` sözcüğü, `Check`'in terime $N \to N \to N$ ya da $N \to N$ tipini verdiğini söyler. @fig:stlc-numerals içindeki resim üç tabloyu gösterir.
 
 ::: figure fig:stlc-numerals {fig=f7-stlc-numerals width=1.0}
-$\mathit{add}$, $\mathit{mul}$ ve $\mathit{zero}$ terimlerinin $N = (o \to o) \to o \to o$ tipindeki $0$ ile $3$ arası sayılar üzerindeki değerleri, paketin hesapladığı gibi. Solda $m + n$, ortada $m \cdot n$, sağda test: $0$'da $1$, başka yerlerde $0$. Her tablonun altında onu hesaplayan terim var, bağlı değişkenlerinin tipleri yazılmamış.
+$\mathit{add}$, $\mathit{mul}$ ve $\mathit{zero}$ terimlerinin $N = (o \to o) \to o \to o$ tipindeki $0$'dan $3$'e kadar olan sayılar üzerindeki değerleri, paketin hesapladığı gibi. Solda $m + n$, ortada $m \cdot n$, sağda test: $0$'da $1$, başka yerlerde $0$. Her tablonun altında onu hesaplayan terim var, bağlı değişkenlerinin tipleri yazılmamış.
 :::
 
 Üs alma eksiktir. Bölüm 1'de $\overline{n}\,\overline{m}$ terimi $\overline{m^n}$'ye indirgenir ve @sec:stlc-weak içinde $2_{o \to o}\,2_o$ terimi $N$ tipindedir. Ama orada iki sayının tipleri farklıdır: $N_{o \to o}$ ve $N_o$. $N \to N \to N$ tipinde hiçbir terim $m^n$'yi hesaplamaz. Schwichtenberg teoremi neyin tanımlanabildiğini tam olarak söyler.
@@ -91,14 +91,14 @@ Bir $\mathbb{N}^k \to \mathbb{N}$ fonksiyonu ancak ve ancak genişletilmiş bir 
 
 Teoremi ispatsız veriyoruz [@schwichtenberg1975]. Bir yön @exr:stlc-extended alıştırmasıdır: yukarıdaki üç terim, sabitler ve izdüşümlerle birlikte her genişletilmiş polinomu verir. Öbür yön, $N \to \cdots \to N \to N$ tipinde kapalı bir normal terim alır ve fonksiyonu terimin biçiminden okur. Bu, @lem:stlc-closed-normal içindeki türden normal terim çözümlemesiyle yapılır. Bir sonuç yalnızca teoremin ifadesini gerektirir.
 
-::: proposition prop:stlc-no-predecessor (Öncül fonksiyonu yoktur)
+::: proposition prop:stlc-no-predecessor (Öncel fonksiyonu yoktur)
 $\operatorname{pred}(0) = 0$ ve $\operatorname{pred}(n + 1) = n$ ile verilen öncel fonksiyonu $N$ tipinde tanımlanamaz. $n \mapsto 2^n$ de tanımlanamaz.
 :::
 
 ::: proof
 Önce, tek argümanlı her genişletilmiş $f$ polinomunun, tüm $n \ge 1$ için doğal katsayılı bir $p$ polinomu ile uyuştuğunu gösterelim. Bu, kurallar üzerinde tümevarımla ispatlanır. Sabitler ve birim fonksiyon polinomdur, polinomların toplamları ve çarpımları da polinomdur. $\operatorname{ifzero}(f, g, h)$ için $f$, $g$ ve $h$'nin $n \ge 1$'de sırasıyla $p$, $q$ ve $r$ polinomlarıyla uyuştuğunu varsayın. $p$ sıfır polinomu ise tüm $n \ge 1$ için $f(n) = 0$ olur ve $\operatorname{ifzero}(f, g, h)$ orada $q$ ile uyuşur. Değilse $p$'nin bir $n^i$ kuvvetinde $c \ge 1$ katsayısı vardır ve tüm katsayıları doğal sayıdır. Bu yüzden $n \ge 1$ için $p(n) \ge c\,n^i \ge 1$ olur ve $\operatorname{ifzero}(f, g, h)$ orada $r$ ile uyuşur.
 
-Öncül fonksiyonu tanımlanabilir olsaydı, @thm:stlc-schwichtenberg gereğince tüm $n \ge 1$ için $p(n) = n - 1$ olan doğal katsayılı bir $p$ polinomu bulunurdu. $p(n) - n + 1$ polinomunun sonsuz çok kökü olurdu, dolayısıyla sıfır olurdu. O zaman $p(n) = n - 1$ polinomunun sabit katsayısı $-1$ olurdu ve bu bir doğal sayı değildir. $2^n$ için, tüm $n \ge 1$ değerlerinde $p(n) = 2^n$ olan $e$ dereceli bir $p$ polinomu olamaz, çünkü $2^n / n^e$ sınırsızdır.
+Öncel fonksiyonu tanımlanabilir olsaydı, @thm:stlc-schwichtenberg gereğince tüm $n \ge 1$ için $p(n) = n - 1$ olan doğal katsayılı bir $p$ polinomu bulunurdu. $p(n) - n + 1$ polinomunun sonsuz çok kökü olurdu, dolayısıyla sıfır olurdu. O zaman $p(n) = n - 1$ polinomunun sabit katsayısı $-1$ olurdu ve bu bir doğal sayı değildir. $2^n$ için, tüm $n \ge 1$ değerlerinde $p(n) = 2^n$ olan $e$ dereceli bir $p$ polinomu olamaz, çünkü $2^n / n^e$ sınırsızdır.
 :::
 
 Church'ün öğrencisi Kleene, 1930'ların başında sayı çiftleriyle öncel fonksiyonunu tipsiz hesapta buldu. Tipli hesap aynı hileyi ancak sayının tipini değiştirerek yapabilir: girdi, çıktıdan daha büyük bir tipte olmalıdır. Tek bir tipte bu başarısız olur.
@@ -110,7 +110,7 @@ Tam bir hesap kendisi için bir yorumlayıcı içeremez. İspat, Cantor'un [[dia
 ::: proposition prop:stlc-no-interpreter (Yorumlayıcı yoktur)
 $M \mapsto \ulcorner M \urcorner$, $N \to N$ tipindeki kapalı Church biçimindeki terimlerden $\mathbb{N}$'ye giden herhangi bir birebir dönüşüm olsun. $N \to N$ tipindeki her kapalı $M$ terimi ve her $n \in \mathbb{N}$ için
 $$ E\,\overline{\ulcorner M \urcorner}\,\overline{n} =_\beta M\,\overline{n} $$
-eşitliğini sağlayan, $N \to N \to N$ tipinde kapalı bir $E$ terimi yoktur.
+eşitliğini bunların hepsi için birden sağlayan, $N \to N \to N$ tipinde kapalı bir $E$ terimi yoktur.
 :::
 
 ::: proof
@@ -125,7 +125,7 @@ Tipsiz hesapta, hesaplanabilir bir kodlama için böyle bir $E$ terimi vardır, 
 
 Genişletilmiş polinomlarla hesaplanabilir fonksiyonlar arasındaki boşluk, kısmen, doğal sayıları bir özyineleyiciyle birlikte temel tip olarak eklemekle doldurulur. Bu, F4'teki gibidir ([[recursor|özyineleyici]]). Gödel'in T sisteminin $\mathbb{N}$ temel tipi vardır ve $0 : \mathbb{N}$ ile $S : \mathbb{N} \to \mathbb{N}$ sabitlerini içerir. Her $A$ tipi için $R_A : A \to (\mathbb{N} \to A \to A) \to \mathbb{N} \to A$ sabiti vardır ve iki adımı şunlardır:
 $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
-Öncül fonksiyonu, $R_{\mathbb{N}}\,0\,(\lambda n.\lambda r.n)$ terimidir. Her ilkel özyinelemeli fonksiyon tanımlanabilirdir. $R_{\mathbb{N} \to \mathbb{N}}$ ile Ackermann fonksiyonu da tanımlanabilir ve bu fonksiyon bunların hepsinden hızlı büyür. Tait'in yöntemi yine güçlü normalleşmeyi ispatlar (@exr:stlc-tait1967). Yukarıdaki köşegen yöntemi gereğince T sistemi yine hesaplanabilir her fonksiyonu tanımlamaz. Lean'in `Nat.rec` terimi, bağımlı tipli $R_A$ özyineleyicisidir ve Bölüm 8 onu tümevarımsal tipin bildiriminden türetir.
+Öncel fonksiyonu, $R_{\mathbb{N}}\,0\,(\lambda n.\lambda r.n)$ terimidir. Her ilkel özyinelemeli fonksiyon tanımlanabilirdir. $R_{\mathbb{N} \to \mathbb{N}}$ ile Ackermann fonksiyonu da tanımlanabilir ve bu fonksiyon bunların hepsinden hızlı büyür. Tait'in yöntemi yine güçlü normalleşmeyi ispatlar (@exr:stlc-tait1967). Yukarıdaki köşegen yöntemi gereğince T sisteminin hesaplanabilir her fonksiyonu tanımladığı yine doğru değildir. Lean'in `Nat.rec` terimi, bağımlı tipli $R_A$ özyineleyicisidir ve Bölüm 8 onu tümevarımsal tipin bildiriminden türetir.
 
 ::: check chk:stlc-expressive
 1. $\mathit{zero}\,\overline{0}$ ve $\mathit{zero}\,\overline{2}$ terimlerini normal biçime indirgeyin.

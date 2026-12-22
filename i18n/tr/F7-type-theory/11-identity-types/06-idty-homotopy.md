@@ -17,7 +17,7 @@ $\mathrm{isProp}(A) = \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y)$ tipinde bir terimi var
 Büzülebilir bir tipin yollar farkıyla tek bir noktası vardır: merkez $c$ ve her noktaya giden bir yol. Bir önermenin yollar farkıyla en çok bir noktası vardır, bu yüzden noktası olan bir önerme büzülebilirdir. Küme, özdeşlik tipleri önerme olan bir tiptir. Yani $\mathrm{isSet}(A)$, @def:idty-uip içindeki biçimiyle $A$ için UIP'dir. Bunlar ilk üç h-düzeyidir: her $\mathrm{Id}_A(x, y)$ özdeşlik tipi $n$ düzeyindeyse $A$ tipi $n + 1$ düzeyindedir ve büzülebilir tipler 0 düzeyindedir. @fig:idty-hlevels üç düzeyi çizer. Hedberg teoremi gereğince `Nat` ve `Bool` kümedir, grupoit modelinin evreni ise küme değildir.
 
 ::: figure fig:idty-hlevels {fig=f7-idty-hlevels width=1.0}
-İlk üç h-düzeyi. Büzülebilir bir tip, her noktaya yolu olan tek bir noktadır. Boş tip ya da tek bir nokta gibi bir önerme, bir noktası olur olmaz büzülebilirdir. Bir kümenin birçok noktası olabilir ve iki nokta arasında homotopi farkıyla en çok bir yol vardır. Grupoit modelinin evreni gibi bu üç düzeyin dışındaki bir tipte, bir noktada iki farklı döngü vardır.
+İlk üç h-düzeyi. Büzülebilir bir tip, her noktaya yolu olan tek bir noktadır. Boş tip ya da tek bir nokta gibi bir önerme, bir noktası olur olmaz büzülebilirdir. Bir kümenin birçok noktası olabilir ve iki nokta arasında homotopi farkıyla en çok bir yol vardır. Grupoit modelinin evreni gibi bu üç düzeyin dışındaki bir tipte, bir noktada iki farklı ilmek vardır.
 :::
 
 Homotopi farkıyla tersi olan, uzaylar arasındaki bir fonksiyon bir denkliktir. Tip teorisinde ters, kendi yollarıyla birlikte gelmelidir ve bu verinin biçimi önemlidir.
@@ -39,7 +39,7 @@ $$ \mathrm{idtoeqv} : \mathrm{Id}_{\mathrm{Type}}(A, B) \to A \simeq B $$
 Tanım yol tümevarımıyla yapılır: $\mathrm{refl}_A$ noktasında $A$'nın birim denkliğini verir. Yollar farkıyla, $p$ noktasındaki ilk bileşeni $\mathrm{transport}^{\lambda X.\,X}(p, \cdot)$ fonksiyonudur, Lean'de `cast` bu fonksiyondur.
 
 ::: definition def:idty-univalence (Univalence aksiyomu)
-Bir $\mathrm{Type}$ evreni için **univalence aksiyomu** (univalence axiom), her $A, B : \mathrm{Type}$ için $\mathrm{idtoeqv}$'nin bir denklik olduğunu söyler. Tersi $\mathrm{ua} : A \simeq B \to \mathrm{Id}_{\mathrm{Type}}(A, B)$ ile yazılır.
+Bir $\mathrm{Type}$ evreni için **univalence aksiyomu** (univalence axiom), her $A, B : \mathrm{Type}$ için $\mathrm{idtoeqv}$'nin bir denklik olduğunu söyler. $\mathrm{idtoeqv}$'nin tersi $\mathrm{ua} : A \simeq B \to \mathrm{Id}_{\mathrm{Type}}(A, B)$ ile yazılır.
 :::
 
 Yani univalence $\mathrm{Id}_{\mathrm{Type}}(A, B) \simeq (A \simeq B)$ der: tipler arasındaki yollar denkliklerle aynıdır. @fig:idty-univalence iki dönüşümü çizer. Aksiyomu Voevodsky önerdi ve onunla birlikte, denk yapıların eşit olduğu ve bütün kurulumların denkliğe saygı gösterdiği bir tip teorisi önerdi.
@@ -68,7 +68,7 @@ Girdi: $n$ ve $m$ boyutları. Çıktı: $\mathrm{Fin}\,n \to \mathrm{Fin}\,m$ ç
 3. İkisi de varsa $f$'yi tutun.
 :::
 
-`Example_equivs` örneği, `false` 0 ve `true` 1 olacak şekilde $\mathrm{Bool} \to \mathrm{Bool}$ dönüşümlerinin dördünü, sonra $n, m \le 3$ için $k/M$ sayılarını yazdırır:
+`Example_equivs` örneği, `false` 0 ve `true` 1 olacak şekilde dört $\mathrm{Bool} \to \mathrm{Bool}$ dönüşümünü, sonra $n, m \le 3$ için $k/M$ sayılarını yazdırır:
 
 ```text
 const false [0 0] left inverse false right inverse false

@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:ulc-strategies
 1. Normal sırada $K I \Omega \to_\beta (\lambda y.\lambda x.x)\,\Omega \to_\beta \lambda x.x$. Uygulamalı sıra da ilk adımı atar, çünkü $K I$ en soldaki en içteki redekstir. Sonra $\Omega$'yı sonsuza kadar kendisine indirger.
 2. $(\lambda z.z)w((\lambda y.y)((\lambda z.z)w))$, sonra $w((\lambda y.y)((\lambda z.z)w))$, sonra $w((\lambda z.z)w)$, sonra $w w$.
-3. Evet: içinde bir redex olsa da bu bir λ-soyutlamasıdır. Hayır: $(\lambda y.y)(\lambda x.x)$ başta bir redekstir, ne bir λ-soyutlamasıdır ne de terimlere uygulanmış bir değişkendir.
+3. Evet: içinde bir redeks olsa da bu bir λ-soyutlamasıdır. Hayır: $(\lambda y.y)(\lambda x.x)$ başta bir redekstir, ne bir λ-soyutlamasıdır ne de terimlere uygulanmış bir değişkendir.
 :::
 
 ## Alıştırmalar
@@ -90,7 +90,7 @@ $5$ adımda. $a$ herhangi bir değişken olduğundan $S K K$, birim $I$ gibi dav
 ::: solution exr:ulc-develop
 1. $M$ üzerinde tümevarımla, @def:ulc-development tanımını izleyerek. Bir değişken, 1. kuralla $x \Rightarrow x$ verir. $M = \lambda x.P$ ise tümevarım hipotezi $P \Rightarrow P^*$ ve 2. kural $M \Rightarrow \lambda x.P^*$ verir. $M = (\lambda x.P) Q$ ise $P \Rightarrow P^*$ ve $Q \Rightarrow Q^*$ hipotezleri ile 4. kural $M \Rightarrow P^*[x := Q^*]$ verir. Aksi hâlde $M = P Q$ olur ve 3. kural $M \Rightarrow P^* Q^*$ verir.
 2. $\Omega^* = (x x)[x := \omega] = \Omega$, çünkü $\omega$ normal biçimdedir. İkinci terim için $((\lambda y.y x)z)^* = z x$, yani $M^* = (z x)[x := w] = z w$. Üçüncü terim için $D = \lambda x.x x x$ olmak üzere $M^* = (x x x)[x := D] = D D D$ olur, bu da @prop:ulc-omega içindeki $T_1$ terimidir.
-3. $(\lambda y.(\lambda z.z)y)^* = \lambda y.y$, bu yüzden $M^* = (x x)[x := \lambda y.y] = (\lambda y.y)(\lambda y.y)$ ve bu bir redekstir. Sonra $M^{**} = y[y := \lambda y.y] = \lambda y.y$ olur, bu da @sec:ulc-strategies içindeki tablonun 13. satırının normal biçimidir. $M^*$ içindeki redex yerine koymayla oluştu, bu yüzden $M$'nin açılımı onu indirgeyemezdi.
+3. $(\lambda y.(\lambda z.z)y)^* = \lambda y.y$, bu yüzden $M^* = (x x)[x := \lambda y.y] = (\lambda y.y)(\lambda y.y)$ ve bu bir redekstir. Sonra $M^{**} = y[y := \lambda y.y] = \lambda y.y$ olur, bu da @sec:ulc-strategies içindeki tablonun 13. satırının normal biçimidir. $M^*$ içindeki redeks yerine koymayla oluştu, bu yüzden $M$'nin açılımı onu indirgeyemezdi.
 :::
 
 ::: solution exr:ulc-weak-not-strong
@@ -115,11 +115,11 @@ $M = y$, $N = z$ ve $L = x$ alın, böylece $x \in \operatorname{FV}(L)$ olur. S
 ::: solution exr:ulc-twenty
 $K$ için $\lambda x.\lambda y.x$ yazın. 5. satır, normal sıra:
 $$ S K K \to_\beta (\lambda y.\lambda z.K z(y z))K \to_\beta \lambda z.K z(K z) \to_\beta \lambda z.(\lambda y.z)(K z) \to_\beta \lambda z.z. $$
-Uygulamalı sıra aynı ilk adımı atar. Sonra en soldaki en içteki redex kök değil, fonksiyonun içindeki $K z$'dir:
+Uygulamalı sıra aynı ilk adımı atar. Sonra en soldaki en içteki redeks kök değil, fonksiyonun içindeki $K z$'dir:
 $$ (\lambda y.\lambda z.K z(y z))K \to_\beta (\lambda y.\lambda z.(\lambda y.z)(y z))K \to_\beta (\lambda y.\lambda z.z)K \to_\beta \lambda z.z. $$
 İkisi de $4$ adım atar. 13. satır, normal sıra:
 $$ (\lambda x.x x)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda y.(\lambda z.z)y)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda z.z)(\lambda y.(\lambda z.z)y) \to_\beta \lambda y.(\lambda z.z)y \to_\beta \lambda y.y, $$
-$4$ adımda. Uygulamalı sıra önce argümanı indirger: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, $3$ adımda. 19. satırda her adımda bir redex vardır, bu yüzden iki strateji aynıdır:
+$4$ adımda. Uygulamalı sıra önce argümanı indirger: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, $3$ adımda. 19. satırda her adımda bir redeks vardır, bu yüzden iki strateji aynıdır:
 $$ (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) \to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), $$
 $3$ adımda. `examples` içinde çalıştırılan `go run ./F7/ulc/cmd/ulc 'S K K'` ve `go run ./F7/ulc/cmd/ulc -a 'S K K'` komutları bu izleri yazdırır, diğer iki satırın komutları da öyle.
 :::
@@ -164,7 +164,7 @@ theorem Tm.size_shift (m : Tm) (c : Nat) : (m.shift c).size = m.size := by
 
 Serbest değişkenler için $M$'nin boyutu üzerinde, $x \in \operatorname{FV}(M)$ ile tümevarım yapın. $M = x$ ise iki taraf da $\operatorname{FV}(N)$'dir. $M = P Q$ ise $x$'in serbest olduğu parçalar tümevarım hipotezinden gelir, $x$'in serbest olmadığı bir parça ise 1. maddeyle değişmez. $M = \lambda y.P$ ve $y \neq x$, $x \in \operatorname{FV}(P)$ ise 4. madde $\operatorname{FV}(P[x := N]) \setminus \{ y \} = ((\operatorname{FV}(P) \setminus \{ x \}) \cup \operatorname{FV}(N)) \setminus \{ y \}$ verir. $y \notin \operatorname{FV}(N)$ olduğundan bu, $(\operatorname{FV}(M) \setminus \{ x \}) \cup \operatorname{FV}(N)$'dir. 5. madde aynı hesaptır, yalnızca $P$ yerine $P[y := z]$, $y$ yerine $z$ gelir. Tümevarım hipotezi, boyutu $P$'nin boyutu olan $P[y := z]$ için geçerlidir ve $z$ ne $P$ içinde ne de $N$ içinde serbesttir.
 
-2. Önce yeniden adlandırma üzerine bir lemma: $w$, $P$, $N$, $P[x := N]$ ve $x$'in hiçbirinde bulunmuyorsa ve $y \neq x$, $y \notin \operatorname{FV}(N)$ ise $(P[x := N])\{w/y\} =_\alpha P\{w/y\}[x := N]$. Bu, $P$'nin boyutu üzerinde tümevarımla geçerlidir. Burada $N$ serbest $y$ ve $w$ içermez ve soldaki $y$'nin $w$ ile yerine konması yakalanamaz, çünkü $w$, $P[x := N]$ içinde hiçbir yerde yoktur. İki taraf, 5. maddenin seçtiği adlarda farklılaşabilir, bu yüzden yalnızca α farkıyla aynıdırlar. $P[x := N]$ ile ilgili koşul gereklidir: $P = \lambda u.x y$, $N = u$ ve $w = u'$ için 5. madde $\lambda u$'yu $\lambda u'$ olarak yeniden adlandırır, sol taraf $\lambda u'.u u'$ olur ve sağ taraf $\lambda u''.u u'$ olur. Lemmadan, $y \neq x$ ve $x \in \operatorname{FV}(P)$ ise bu koşulları sağlayan her $w$ için
+2. Önce yeniden adlandırma üzerine bir lemma: $w$, $P$, $N$, $P[x := N]$ ve $x$'in hiçbirinde bulunmuyorsa ve $y \neq x$, $y \notin \operatorname{FV}(N)$ ise $(P[x := N])\{w/y\} =_\alpha P\{w/y\}[x := N]$. Bu, $P$'nin boyutu üzerinde tümevarımla geçerlidir. Burada $N$ serbest $y$ ve $w$ içermez ve soldaki $y$'nin $w$ ile yerine konması yakalanamaz, çünkü $w$, $P[x := N]$ içinde hiçbir yerde yoktur. İki taraf, 5. maddenin seçtiği adlarda farklılaşabilir, bu yüzden yalnızca α-denklik farkıyla aynıdırlar. $P[x := N]$ ile ilgili koşul gereklidir: $P = \lambda u.x y$, $N = u$ ve $w = u'$ için 5. madde $\lambda u$'yu $\lambda u'$ olarak yeniden adlandırır, sol taraf $\lambda u'.u u'$ olur ve sağ taraf $\lambda u''.u u'$ olur. Lemmadan, $y \neq x$ ve $x \in \operatorname{FV}(P)$ ise bu koşulları sağlayan her $w$ için
 $$ (\lambda y.P)[x := N] =_\alpha \lambda w.(P\{w/y\}[x := N]), $$
 çünkü 4. maddede sağ taraf $\lambda y.P[x := N]$ içinde $y$'yi $w$ olarak yeniden adlandırır, 5. maddede ise $z$'yi $w$ olarak yeniden adlandırır.
 

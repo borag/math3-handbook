@@ -103,7 +103,7 @@ Girdi: @alg:idty-j ortamı. Çıktı: `sym`, `trans`, `ap` ve `transport` tanım
 3. Her ispatı ifadesine karşı denetleyin ve denetimin çevrimlerini yazdırın.
 :::
 
-`idty -laws` komutu algoritmayı çalıştırır ve her denetimin her çevrimini tam olarak yazdırır. `Id.rec` ile bir ispat iki çevrim ister. Birincisinde, tipi `Id (Id α x x) (Id.refl α x) (Id.refl α x)` ya da buna benzer olan ispatın başlangıç adımı, taban noktasındaki motifle eşleşmelidir. İkincisi, iki β-adımıyla, uç noktadaki motifi ifadeyle eşleştirir. Paketin `Example_laws` testi, her yasanın ilk çevriminin adımlarını yazdırır:
+`idty -laws` komutu algoritmayı çalıştırır ve her denetimin her çevrimini tam olarak yazdırır. `Id.rec` ile bir ispat iki çevrim ister. Birincisinde, ispatın, tipi `Id (Id α x x) (Id.refl α x) (Id.refl α x)` ya da buna benzer olan başlangıç adımı, taban noktasındaki motifle eşleşmelidir. İkincisi, iki β-adımıyla, uç noktadaki motifi ifadeyle eşleştirir. Paketin `Example_laws` testi, her yasanın ilk çevriminin adımlarını yazdırır:
 
 ```text
 trans_refl true: δ trans, β, β, β, β, β, β, ι Id.rec

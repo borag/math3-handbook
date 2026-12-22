@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Russell'ın tip hiyerarşisi [@russell1908] ve Martin-Löf'ün `V : V` içeren ilk teorisi [@martinlof1971], @sec:univ-why içindeki iki cevaptır. Girard doktora tezinde U sisteminin ve dolayısıyla ikinci cevabın tutarsız olduğunu gösterdi [@girard1972]. Bunun üzerine Martin-Löf, bütün tiplerin tipini bir evren hiyerarşisiyle değiştirdi.
+Russell'ın tip hiyerarşisi [@russell1908] ve Martin-Löf'ün `V : V` içeren ilk teorisi [@martinlof1971], @sec:univ-why içindeki iki cevaptır. Girard doktora tezinde U sisteminin ve dolayısıyla ikinci cevabın tutarsız olduğunu gösterdi [@girard1972]. Bunun üzerine Martin-Löf, bütün tiplerin tipinin yerine bir evren hiyerarşisi koydu.
 
-Coquand, yüksek mertebeden mantığın ve yapılar hesabının uzantılarının tutarlılığını inceledi ve paradoksun uygulandığı daha fazla sistem buldu [@coquand1986]. Hurkens, paradoksun terimini $\sigma$ ve $\tau$ dönüşümleri bulunan bir evren üzerine kurulu λU⁻ içinde kısa bir terime indirdi ve bu terimin nasıl indirgendiğini inceledi [@hurkens1995]. Harper ve Pollack, bir denetleyicinin evren düzeylerini nasıl çıkarabileceğini ve düzeyler arasındaki kısıtları nasıl çözebileceğini gösterdi. Bu, evren çok biçimliliğini kullanışlı hâle getirdi [@harper1991]. Carneiro, Lean'in tip teorisini düzeyleriyle, impredikatif `Prop` ile, tanımsal ispat ilgisizliğiyle ve alt tekil elemeyle birlikte yazdı ve erişilemez kardinallerle bunun bir küme modelini kurdu [@carneiro2019].
+Coquand, yüksek mertebeden mantığın ve yapılar hesabının uzantılarının tutarlılığını inceledi ve paradoksun uygulandığı daha fazla sistem buldu [@coquand1986]. Hurkens, paradoksun terimini, λU⁻ içinde, $\sigma$ ve $\tau$ dönüşümleri bulunan bir evren üzerine kurulu kısa bir terime indirdi ve bu terimin nasıl indirgendiğini inceledi [@hurkens1995]. Harper ve Pollack, bir denetleyicinin evren düzeylerini nasıl çıkarsayabileceğini ve düzeyler arasındaki kısıtları nasıl çözebileceğini gösterdi. Bu, evren çok biçimliliğini kullanışlı hâle getirdi [@harper1991]. Carneiro, Lean'in tip teorisini düzeyleriyle, impredikatif `Prop` ile, tanımsal ispat ilgisizliğiyle ve alt tekil elemeyle birlikte yazdı ve erişilemez kardinallerle bunun bir küme modelini kurdu [@carneiro2019].
 
 ## Buradan nereye
 

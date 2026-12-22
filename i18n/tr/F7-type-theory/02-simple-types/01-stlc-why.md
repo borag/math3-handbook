@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu kısım, tipsiz hesap bir mantık olarak okunduğunda neyin yanlış gittiğini ve her terimdeki bir tipin bunu nasıl durdurduğunu anlatır. Kısım, F4'ün tip denetleyicisini üç kural olarak okuyarak biter.
 
-## Öz uygulama
+## Kendine uygulama
 
 Bölüm 1'de her terim her terime uygulanabilir. Bir terim kendisine de uygulanabilir, $\lambda x.x x$ terimindeki gibi. Bu, kendisine tek adımda indirgenen ve bu yüzden normal biçimi olmayan $\Omega = (\lambda x.x x)(\lambda x.x x)$ terimini verir (@prop:ulc-omega). Aynı zamanda her $F$ terimi için $Y F =_\beta F(Y F)$ olan $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$ sabit nokta kombinatörünü de verir. Bölüm 1'in sonundaki Bağlantı kısmı fonksiyonları özyinelemeyle tanımlamak için $Y$'yi kullandı ve böylece tipsiz hesap her hesaplanabilir fonksiyonu hesaplar. Bunun bedeli, bazı terimlerin normal biçiminin olmamasıdır ve hangilerinin olmadığına karar veren bir algoritma yoktur.
 

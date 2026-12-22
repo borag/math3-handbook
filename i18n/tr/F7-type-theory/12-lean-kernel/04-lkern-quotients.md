@@ -68,7 +68,7 @@ $$
 e\,(\mathrm{Quot.mk}\,E\,f) = e\,(\mathrm{Quot.mk}\,E\,g).
 $$ {#eq:lkern-funext-type}
 
-Çekirdek bu tipin $f = g$ ile tanımsal olarak eşit olduğunu göstermelidir. Çekirdek gövdenin tipini çıkarırken iki `let` ζ-adımlarıyla kaldırılır (@def:lkern-whnf) ve `Quot.liftOn q f h` bir δ-adımıyla `Quot.lift f h q`'ya açılan bir tanımdır. @eq:lkern-funext-type eşitliğinin iki tarafının da ve $f = g$'nin başı `Eq` olduğundan, çekirdek argümanları karşılaştırır (@def:lkern-defeq, adım 7). Sol tarafta çekirdek, $e\,(\mathrm{Quot.mk}\,E\,f)$ ile $f$ serbest değişkenini karşılaştırır:
+Çekirdek bu tipin $f = g$ ile tanımsal olarak eşit olduğunu göstermelidir. Çekirdek gövdenin tipini çıkarırken iki `let` ζ-adımlarıyla kaldırılır (@def:lkern-whnf) ve `Quot.liftOn q f h` bir δ-adımıyla `Quot.lift f h q`'ya açılan bir tanımdır. Karşılaştırılan iki tipin, yani @eq:lkern-funext-type ile $f = g$'nin, başı `Eq` olduğundan, çekirdek argümanları karşılaştırır (@def:lkern-defeq, adım 7). Sol tarafta çekirdek, $e\,(\mathrm{Quot.mk}\,E\,f)$ ile $f$ serbest değişkenini karşılaştırır:
 
 1. Bir β-adımı $\lambda x.\,\mathrm{Quot.lift}\,(\lambda k.\,k\,x)\,(\ldots)\,(\mathrm{Quot.mk}\,E\,f)$ verir. Bu bir λ-terimidir, oysa $f$ bir değişkendir.
 2. Fonksiyonlar için η (adım 8), yeni bir $x$ değişkeni için gövdeyi $f\,x$ ile karşılaştırır.

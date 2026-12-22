@@ -22,5 +22,5 @@ reviewed_by: ""
 | $T.\mathrm{rec}$ | bir $T$ tümevarımsal tipinin özyineleyicisi | @sec:indt-recursor |
 | $M_c$ | bir $c$ kurucusunun küçük öncülü | @sec:indt-recursor |
 | $\mathrm{W}_{a : A}\,B\,a$ | $A$ etiketlerinden ve $B$ dallarından oluşan W-tipi | @sec:indt-w-types |
-| $\mathrm{sup}\,a\,f$ | $a$ etiketli bir W-ağacının düğümü | @sec:indt-w-types |
+| $\mathrm{sup}\,a\,f$ | bir W-ağacının $a$ etiketli düğümü | @sec:indt-w-types |
 | $b_l$ | $l$'nin kuyruklarındaki değerlerin tablosu | @sec:indt-compile |

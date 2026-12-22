@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bu kısım F5 ile buluşur. F5, Bölüm 5'te λ-hesabını bir hesaplama modeli olarak kullanır. Her şeyi hesaplayan bir hesabın neden mantık olarak kullanılamayacağını ve bu yüzden sonraki bölümün neden tipler eklediğini açıklar. Sonraki bölümler ona bağlı değildir.
+Bu kısım F5 ile buluşur. F5, Bölüm 5'te λ-hesabını bir hesaplama modeli olarak kullanır. Bu kısım, her şeyi hesaplayan bir hesabın neden mantık olarak kullanılamayacağını ve bu yüzden sonraki bölümün neden tipler eklediğini açıklar. Sonraki bölümler bu kısma bağlı değildir.
 
 ## Hesaplama {#sec:ulc-link-f5 link=F5}
 

@@ -35,7 +35,7 @@ theorem bool_equivs (e : Bool ≃ Bool) : e = Equiv.refl Bool ∨ e = notEquiv :
 Mathlib sayıyı da hesaplar: `Fintype.card (Bool ≃ Bool) = 2` eşitliği `rfl` ile sağlanır. Univalence ile bu iki denklik, $\mathrm{Bool}$'dan kendisine giden iki yol verir: $\mathrm{ua}(\mathrm{id})$ ve $\mathrm{ua}(\mathrm{not})$. Bu yollar birbirinden farklıdır, çünkü $\mathrm{idtoeqv}$ onları farklı denkliklere gönderir. @fig:idty-bool bunları çizer.
 
 ::: figure fig:idty-bool {fig=f7-idty-bool width=1.0}
-$\mathrm{Bool}$ tipinin iki denkliği ve bunların verdiği iki döngü. Solda birim fonksiyon ve değilleme, $\{\mathrm{false}, \mathrm{true}\}$ kümesinin iki kopyası arasında oklar olarak. Sağda $\mathrm{Bool}$ çevresindeki evren: $\mathrm{refl}$ olan $\mathrm{ua}(\mathrm{id})$ döngüsü ve $\mathrm{ua}(\mathrm{not})$ döngüsü.
+$\mathrm{Bool}$ tipinin iki denkliği ve bunların verdiği iki ilmek. Solda birim fonksiyon ve değilleme, $\{\mathrm{false}, \mathrm{true}\}$ kümesinin iki kopyası arasında oklar olarak. Sağda $\mathrm{Bool}$ çevresindeki evren: $\mathrm{refl}$ olan $\mathrm{ua}(\mathrm{id})$ ilmeği ve $\mathrm{ua}(\mathrm{not})$ ilmeği.
 :::
 
 Lean'de `Bool = Bool` bir önermedir, bu yüzden iki farklı ispatı olamaz. Lean'de `Equiv.cast : α = β → α ≃ β` vardır. Bu, $\mathrm{idtoeqv}$ dönüşümüdür ve `Equiv.cast rfl`, tanım gereği `Equiv.refl`'dir. Bu nedenle `Equiv.cast` dönüşümünün `Bool` üzerindeki bir tersi Lean ile çelişir.
@@ -56,13 +56,13 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
 ∎
 :::
 
-Teorem, univalence'ın yalnızca `Bool` üzerinde $\mathrm{idtoeqv}$'yi örten yapan yarısına ihtiyaç duyar. `#print axioms not_univalence_bool` komutu `propext`, `Classical.choice` ve `Quot.sound` aksiyomlarını listeler. Bunlar, Bölüm 12'nin incelediği Lean'in üç aksiyomudur. İspatın argümanı bunların hiçbirini kullanmaz: işi gören adım, çekirdeğin bir kuralı olan ispat ilgisizliğidir. @fig:idty-lean, `Eq`'in nerede durduğunu gösterir.
+Teorem, univalence'ın yalnızca `Bool` üzerinde $\mathrm{idtoeqv}$'yi örten yapan yarısına ihtiyaç duyar. `#print axioms not_univalence_bool` komutu `propext`, `Classical.choice` ve `Quot.sound` aksiyomlarını listeler. Bunlar, Lean'in, Bölüm 12'de incelenen üç aksiyomudur. İspatın argümanı bunların hiçbirini kullanmaz: işi gören adım, çekirdeğin bir kuralı olan ispat ilgisizliğidir. @fig:idty-lean, `Eq`'in nerede durduğunu gösterir.
 
 ::: figure fig:idty-lean {fig=f7-idty-lean width=1.0}
 Lean'in `Eq` tipinin yeri. `Prop` evreni her terim çifti için `a = b` önermesini tutar. Bu önermelerin terimleri içeriksiz ispatlardır, bu yüzden `Eq` tanım gereği UIP ve K aksiyomunu sağlar. Onun üstünde `Type u` evrenleri, çok sayıda terimi olan `α ≃ β` tipini tutar. Univalence, `Prop` içindeki `Bool = Bool` ile `Type` içindeki `Bool ≃ Bool` tiplerini birleştirirdi ve iki büyüklük birbirinden farklıdır.
 :::
 
-Böylece Lean ile homotopi tip teorisi, Kısım 11.4'teki ilk seçimde ayrılır. Lean, `Eq` tipini `Prop` içine koyar ve UIP'yi, bölüm tiplerinden fonksiyon genişlemesini ve daha basit bir çekirdeği kazanır. Homotopi tip teorisi yolları korur ve univalence'ı kazanır. Mathlib, univalence'ın verdiklerinin bir kısmına başka araçlarla ulaşır. Bir tip hakkındaki bir ifade, veri olarak `Equiv` kullanılarak elle denk bir tipe taşınır. Mathlib'de bir yapıyı bir denklik boyunca taşıyan fonksiyonlar vardır. Örneğin `Equiv.group`, `β` üzerindeki bir grup yapısından ve `α ≃ β` denkliğinden `α` için bir grup yapısı verir. Univalence, bütün bu aktarımları yol boyunca taşıma ile verirdi.
+Böylece Lean ile homotopi tip teorisi, Kısım 11.4'teki ilk seçimde ayrılır. Lean, `Eq` tipini `Prop` içine koyar ve UIP'yi, bölüm tiplerinden fonksiyon genişlemesini ve daha basit bir çekirdeği kazanır. Homotopi tip teorisi yolları korur ve univalence'ı kazanır. Mathlib, univalence'ın verdiklerinin bir kısmına başka araçlarla ulaşır. Bir tip hakkındaki bir ifade, veri olarak `Equiv` kullanılarak denk bir tipe elle taşınır. Mathlib'de bir yapıyı bir denklik boyunca taşıyan fonksiyonlar vardır. Örneğin `Equiv.group`, `β` üzerindeki bir grup yapısından ve `α ≃ β` denkliğinden `α` için bir grup yapısı verir. Univalence, bütün bu aktarımları yol boyunca taşıma ile verirdi.
 
 ::: check chk:idty-lean
 1. @thm:idty-not-lean ispatı, `ua (Equiv.refl Bool)` hakkındaki bir hipotez için neden başarısız olur?

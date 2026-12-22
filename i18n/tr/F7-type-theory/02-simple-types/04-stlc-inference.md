@@ -10,17 +10,17 @@ Bu kısımda Curry biçimindeki saf bir λ-terimi için hangi tiplere sahip oldu
 
 ## Yerine koymalar ve örnekler
 
-Tiplerin yerine koyması, sonlu sayıda tip değişkeninden tiplere giden bir $s$ dönüşümüdür. Bu dönüşüm bir $A$ tipi üzerinde, $A$'nın, $s$'nin tanım kümesindeki her $\alpha$ değişkeni yerine $s(\alpha)$ koyarak etki eder. Temel tipleri ve diğer değişkenleri olduğu gibi bırakır. Sonuç $s(A)$'dır. Bir $s$ yerine koyması için $A = s(B)$ ise $A$ tipi $B$ tipinin bir örneğidir. Böylece $o \to (o \to o) \to o$ tipi, $s(\alpha) = o$ ve $s(\beta) = o \to o$ ile $\alpha \to \beta \to \alpha$ tipinin bir örneğidir. $\alpha \to \alpha$ tipi de $\alpha \to \beta$ tipinin bir örneğidir ama tersi doğru değildir. İki tipten her biri ötekinin örneğiyse, bu tipler yalnızca değişkenlerinin adlarında farklıdır.
+Tiplerin yerine koyması, sonlu sayıda tip değişkeninden tiplere giden bir $s$ dönüşümüdür. Bu dönüşüm bir $A$ tipi üzerinde, $A$'nın, $s$'nin tanım kümesindeki her $\alpha$ değişkeni yerine $s(\alpha)$ koyarak etki eder. Temel tipleri ve diğer değişkenleri olduğu gibi bırakır. Sonuç $s(A)$'dır. Bir $s$ yerine koyması için $A = s(B)$ ise $A$ tipi $B$ tipinin bir örneğidir. Böylece $o \to (o \to o) \to o$ tipi, $s(\alpha) = o$ ve $s(\beta) = o \to o$ ile $\alpha \to \beta \to \alpha$ tipinin bir örneğidir. $\alpha \to \alpha$ tipi de $\alpha \to \beta$ tipinin bir örneğidir ama ters yönde bu doğru değildir. İki tipten her biri ötekinin örneğiyse, bu tipler yalnızca değişkenlerinin adlarında farklıdır.
 
-Yerine koyma türetimleri korur: $\Gamma \vdash M : A$ ise $s(\Gamma) \vdash M : s(A)$ olur. Burada $s(\Gamma)$, $\Gamma$ içindeki her tipe $s$'yi uygular. $s$'yi türetimdeki her tipe uygulamak yeni türetimi verir, çünkü her kural yine bir kural olarak kalır. Demek ki kapalı bir terimin tipleri örnek almaya göre kapalıdır. “$M$'nin hangi tipleri vardır?” sorusunun en iyi cevabı, bütün ötekilerin örnek olduğu tek bir tiptir.
+Yerine koyma türetimleri korur: $\Gamma \vdash M : A$ ise $s(\Gamma) \vdash M : s(A)$ olur. Burada $s(\Gamma)$, $\Gamma$ içindeki her tipe $s$'yi uygular. $s$'yi türetimdeki her tipe uygulamak yeni türetimi verir, çünkü her kural yine bir kural olarak kalır. Demek ki kapalı bir terimin tipleri örnek almaya göre kapalıdır. “$M$'nin hangi tipleri vardır?” sorusunun en iyi cevabı tek bir tiptir: öteki bütün tipler onun örnekleridir.
 
 ::: definition def:stlc-unifier (Birleştirici ve esas tip)
 1. Bir tip denklemi, $A = B$ olarak yazılan bir tip çiftidir. Sonlu bir $E$ tip denklemi kümesinin **birleştirici**si (unifier), $E$ içindeki her $A = B$ denklemi için $s(A) = s(B)$ olan bir $s$ yerine koymasıdır.
 2. $E$'nin bir $\sigma$ birleştiricisi, $E$'nin her $s$ birleştiricisi ondan geçerek çarpanlanıyorsa en genel birleştiricidir: her $A$ tipi için $s(A) = s(\sigma(A))$.
-3. Kapalı bir saf $M$ teriminin **esas tip**i (principal type), $\vdash M : A$ olan ve $\vdash M : B$ olan her $B$ tipinin $A$'nın bir örneği olduğu bir $A$ tipidir.
+3. Kapalı bir saf $M$ teriminin **esas tip**i (principal type), şu koşulu sağlayan bir $A$ tipidir: $\vdash M : A$ olur ve $\vdash M : B$ olan her $B$ tipi $A$'nın bir örneğidir.
 :::
 
-$\lambda x.x$ birim fonksiyonunun esas tipi $\alpha \to \alpha$'dır: tiplerinin her biri bir $B$ için $B \to B$ biçimindedir ve bu, $\alpha := B$ örneğidir. Bir terimin iki esas tipi birbirinin örneğidir, dolayısıyla yalnızca değişkenlerinin adlarında farklıdır ve biz esas tipten söz ederiz.
+$\lambda x.x$ birim fonksiyonunun esas tipi $\alpha \to \alpha$'dır: tiplerinin her biri bir $B$ için $B \to B$ biçimindedir ve bu, $\alpha := B$ örneğidir. Bir terimin herhangi iki esas tipi birbirinin örneğidir, dolayısıyla yalnızca değişkenlerinin adlarında farklıdır ve biz esas tipten söz ederiz.
 
 2\. maddedeki koşul $s = s \circ \sigma$ demektir, yani $s$ önce $\sigma$'nın yaptığını yapar, sonra daha fazlasını. Böylece her $A$ için $s(A)$, $\sigma(A)$'nın bir örneğidir: en genel birleştirici en az seçim yapandır.
 
@@ -116,7 +116,7 @@ func Unify(eqs []Equation, log *[]string) (Subst, error) {
 ```
 
 ::: proposition prop:stlc-unification (Robinson birleştirmesi)
-@alg:stlc-infer algoritmasının 3'ten 8'e kadar olan adımları, tip denklemlerinin her sonlu $E$ listesinde durur. Başarısız olurlarsa $E$'nin birleştiricisi yoktur. $E$ boşken dururlarsa $\sigma$ yerine koyması, başladıkları listenin en genel birleştiricisidir.
+@alg:stlc-infer algoritmasının 3'ten 8'e kadar olan adımları, tip denklemlerinin her sonlu $E$ listesinde durur. Başarısız olurlarsa $E$'nin birleştiricisi yoktur. $E$ boşken dururlarsa $\sigma$ yerine koyması, başladıkları listenin en genel bir birleştiricisidir.
 :::
 
 ::: proof
@@ -142,7 +142,7 @@ Algoritma başarısız olursa @prop:stlc-unification gereğince $E(M)$'nin birle
 Paketin raporu denklemleri, birleştirme günlüğünü ve tipi yazdırır. @fig:stlc-unification, $S$ üzerindeki çalıştırmayı gösteriyor.
 
 ::: figure fig:stlc-unification {fig=f7-stlc-unification width=1.0}
-$S = \lambda x.\lambda y.\lambda z.x z(y z)$ için tip çıkarımı. Solda, her bağlı değişkenin ve her uygulamanın tip değişkeniyle $S$'nin ağacı. Ortada, her uygulama için bir tane olmak üzere üç denklem. Sağda, her biri bir değişken yerine bir tip koyan birleştirmenin üç adımı ve değişkenler yeniden adlandırıldıktan sonra ortaya çıkan esas tip.
+$S = \lambda x.\lambda y.\lambda z.x z(y z)$ için tip çıkarımı. Solda, her bağlı değişkenin ve her uygulamanın tip değişkeniyle $S$'nin ağacı. Ortada, her uygulama için bir tane olmak üzere üç denklem. Sağda, birleştirmenin, her biri bir değişken yerine bir tip koyan üç adımı ve değişkenler yeniden adlandırıldıktan sonra ortaya çıkan esas tip.
 :::
 
 `ExampleReport` çıkarımı yedi terim üzerinde çalıştırır. Çıktısı şöyle başlar:

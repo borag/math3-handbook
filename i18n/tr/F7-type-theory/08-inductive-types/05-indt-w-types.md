@@ -82,7 +82,7 @@ Böylece $\mathrm{sup}$, $\mathrm{W}$'yi $X \mapsto \Sigma_{a : A}\,(B\,a \to X)
 
 İndisi olmayan bir bildirim alın. Bu bildirimde her özyinelemeli argümanın tipi $(\vec{y} : \vec{B}) \to T\,\vec{p}$ biçimindedir ve hiçbir argüman tipi bir özyinelemeli argüman kullanmaz. Etiket, özyinelemeli olmayan argümanlarının değerleriyle birlikte bir $c_j$ kurucusudur. Bu etiketteki dallar ise, $\vec{y}$ değerleriyle birlikte bir $l$ özyinelemeli argümanıdır; $r = 0$ olduğunda dal tipi $\mathrm{Unit}$'tir.
 
-W-tipinin özyineleyicisi, ι-kuralları tanım gereği geçerli olan bir katlama verir. Ancak tümevarım ilkesi fonksiyon genişlemesi ister: bu aksiyom, bütün $\mathrm{sup}\,\mathrm{zero}\,f$ ağaçlarını kodlanmış sıfıra eşit yapar. Fonksiyon genişlemesiyle kodlama, @prop:indt-nat-w önermesindeki gibi bir denkliktir. Aileler için, her indiste etiketleri olan indisli W-tipleri gerekir. Bu nedenlerle Lean, Coq ve Agda tümevarımsal bildirimleri temel alır ve `WType`'ı da tümevarımsal tiplerden yalnızca biri olarak tutar.
+W-tipinin özyineleyicisi, ι-kuralları tanım gereği geçerli olan bir katlama verir. Ancak tümevarım ilkesi fonksiyon genişlemesi ister: bu ilke, bütün $\mathrm{sup}\,\mathrm{zero}\,f$ ağaçlarını kodlanmış sıfıra eşit yapar. Fonksiyon genişlemesiyle kodlama, @prop:indt-nat-w önermesindeki gibi bir denkliktir. Aileler için, her indiste etiketleri olan indisli W-tipleri gerekir. Bu nedenlerle Lean, Coq ve Agda tümevarımsal bildirimleri temel alır ve `WType`'ı da tümevarımsal tiplerden yalnızca biri olarak tutar.
 
 ::: check chk:indt-w
 1. Hangi etiketler ve hangi dal tipleri, `α` üzerindeki listeleri bir W-tipi yapar?

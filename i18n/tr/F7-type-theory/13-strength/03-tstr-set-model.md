@@ -16,7 +16,7 @@ $$ [\![\Pi x{:}A.B]\!]\gamma = \prod_{a \in [\![A]\!]\gamma} [\![B]\!](\gamma, a
 burada çarpım, $[\![A]\!]\gamma$ üzerindeki ve her $a$ için $g(a) \in [\![B]\!](\gamma, a)$ koşulunu sağlayan bütün $g$ fonksiyonlarının kümesidir.
 :::
 
-Lean'in küme modelinde `Nat`, $\mathbb{N}$ kümesidir ve $\bot$, $\emptyset$ kümesidir. Bir önerme, en çok bir elemanı olan bir kümedir. Bu yüzden `Prop`, iki doğruluk değerinin $\{\emptyset, \{\emptyset\}\}$ kümesidir ve her ispatın değeri $\emptyset$'tir. Bir önermenin bütün ispatları aynı değere sahiptir ve bu, ispat ilgisizliğini (@prop:univ-irrelevance) doğrular. Değer kümesi bir önerme olan bir Π-tipi de bir önermedir, ama @eq:tstr-pi içindeki çarpım bir doğruluk değeri değil, bir fonksiyonlar kümesidir. Bu yüzden Carneiro onu, her $[\![B]\!](\gamma, a)$ boş değilse $\{\emptyset\}$, aksi hâlde $\emptyset$ olarak okur. Bir önermeye giden her λ'ya ve bir ispatın her uygulamasına $\emptyset$ değerini verir [@carneiro2019]. `Type u`, @sec:univ-sizes içindeki gibi, erişilemez bir kardinalde kümülatif hiyerarşinin $V_{\kappa_u}$ aşamasıdır. @fig:tstr-set-model bir Π-tipinin okunuşunu gösteriyor.
+Lean'in küme modelinde `Nat`, $\mathbb{N}$ kümesidir ve $\bot$, $\emptyset$ kümesidir. Bir önerme, en çok bir elemanı olan bir kümedir. Bu yüzden `Prop`, iki doğruluk değerinin $\{\emptyset, \{\emptyset\}\}$ kümesidir ve her ispatın değeri $\emptyset$'tir. Bir önermenin bütün ispatları aynı değere sahiptir ve bu, ispat ilgisizliğini (@prop:univ-irrelevance) doğrular. Değer kümesi bir önerme olan bir Π-tipi de bir önermedir, ama @eq:tstr-pi içindeki çarpım bir doğruluk değeri değil, bir fonksiyonlar kümesidir. Bu yüzden Carneiro onu, $[\![B]\!](\gamma, a)$ kümelerinin hiçbiri boş değilse $\{\emptyset\}$, aksi hâlde $\emptyset$ olarak okur. Bir önermeye giden her λ'ya ve bir ispatın her uygulamasına $\emptyset$ değerini verir [@carneiro2019]. `Type u`, @sec:univ-sizes içindeki gibi, erişilemez bir kardinalde kümülatif hiyerarşinin $V_{\kappa_u}$ aşamasıdır. @fig:tstr-set-model bir Π-tipinin okunuşunu gösteriyor.
 
 ::: figure fig:tstr-set-model {fig=f7-tstr-set-model width=1.0}
 Küme modelinde bağımlı bir tip. $A$ tipi üç elemanlı bir kümedir ve her $a$ elemanının üzerinde $B(a)$ kümesi durur. $\Pi x{:}A.B$ tipinin bir elemanı, her $B(a)$ kümesinde bir $g(a)$ noktası seçen bir fonksiyondur ve sütunlardan geçen bir yol olarak çizilir. Burada $|\Pi x{:}A.B| = 2 \cdot 3 \cdot 2 = 12$.
@@ -63,7 +63,7 @@ Lean'in küme modelinde `propext`, `Classical.choice` ve `Quot.sound` tiplerinin
 $X$ sonlu bir küme ise basit tipli hesabın modeli sonludur ve bir program onu hesaplayabilir. $|X| = k$ ise $|[\![o]\!]| = k$ ve $|[\![A \to B]\!]| = |[\![B]\!]|^{|[\![A]\!]|}$ olur. İki elemanlı küme üzerinde $o \to o$ tipinin $2^2 = 4$ elemanı, $(o \to o) \to o \to o$ tipinin $4^4 = 256$ elemanı vardır. @fig:tstr-finite dört fonksiyonu gösteriyor.
 
 ::: figure fig:tstr-finite {fig=f7-tstr-finite width=1.0}
-$X = \{0, 1\}$ üzerindeki model. Solda $o \to o$ tipinin dört elemanı: iki sabit fonksiyon, birim fonksiyon ve yer değiştirme. Her biri $X$'ten $X$'e oklarla çizilmiştir. Sağda $0$ ile $5$ arasındaki sayı terimlerinin dört fonksiyonun her birindeki değerleri. $1$, $3$ ve $5$ satırları eşittir ve tek bir tonla çizilmiştir. $2$ ve $4$ satırları eşittir ve başka bir tonla çizilmiştir.
+$X = \{0, 1\}$ üzerindeki model. Solda $o \to o$ tipinin dört elemanı: iki sabit fonksiyon, birim fonksiyon ve yer değiştirme. Her biri $X$'ten $X$'e oklarla çizilmiştir. Sağda $0$'dan $5$'e kadar olan sayı terimlerinin dört fonksiyonun her birindeki değerleri. $1$, $3$ ve $5$ satırları eşittir ve tek bir tonla çizilmiştir. $2$ ve $4$ satırları eşittir ve başka bir tonla çizilmiştir.
 :::
 
 ::: algorithm alg:tstr-finite-model (Sonlu küme modeli)
@@ -108,7 +108,7 @@ mult 2 2  (o → o) → o → o     6 steps  λf.λx.f(f(f(fx)))
 2 2 2     (o → o) → o → o    24 steps  λx.λx'.x(x(x(x(x(x(x(x(x(x(x(x(x(x(x(xx')))))))))))))))
 ```
 
-Model sağlamdır, ama sonlu bir model bütün normal biçimleri ayırmaz. Bölüm 2'deki $\overline{n}$ sayı teriminin değeri $f \mapsto f^n$'dir. `tstr -k 2 -table 5` komutu, $o \to o$ tipindeki her $f$ için $f^n$'yi, $f(0)\,f(1)$ listesi olarak yazdırır:
+Model sağlamdır, ama sonlu bir model normal biçimlerin hepsini birbirinden ayırmaz. Bölüm 2'deki $\overline{n}$ sayı teriminin değeri $f \mapsto f^n$'dir. `tstr -k 2 -table 5` komutu, $o \to o$ tipindeki her $f$ için $f^n$'yi, $f(0)\,f(1)$ listesi olarak yazdırır:
 
 ```text
      00 10 01 11

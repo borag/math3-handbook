@@ -32,4 +32,4 @@ reviewed_by: ""
 | $\mathrm{biinv}(f)$ | $f$'nin sol ve sağ tersleri ile yollarının tipi | @sec:idty-homotopy |
 | $A \simeq B$ | $A$'dan $B$'ye denkliklerin tipi | @sec:idty-homotopy |
 | $\mathrm{idtoeqv}$ | tipler arasındaki yollardan denkliklere giden dönüşüm | @sec:idty-homotopy |
-| $\mathrm{ua}$ | univalence ile verilen $\mathrm{idtoeqv}$'nin tersi | @sec:idty-homotopy |
+| $\mathrm{ua}$ | $\mathrm{idtoeqv}$'nin univalence ile verilen tersi | @sec:idty-homotopy |
