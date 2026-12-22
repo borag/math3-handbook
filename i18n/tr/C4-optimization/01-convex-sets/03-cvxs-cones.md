@@ -37,7 +37,7 @@ $\operatorname{cone} \{ a_1, \dots, a_k \}$ konisinin her noktası, $\{ a_1, \do
 :::
 
 ::: proof
-Bütün $\lambda_i > 0$ olmak üzere $b = \sum_{i \in I} \lambda_i a_i$ olsun ve $I$ kümesi en küçük olacak biçimde böyle bir bileşim seçin. $a_i$, $i \in I$ vektörlerinin doğrusal bağımlı olduğunu varsayın: $\mu_i$'lerin en az biri sıfırdan farklı olmak üzere $\sum_{i \in I} \mu_i a_i = 0$. Gerekirse $\mu$ yerine $-\mu$ alın, böylece bir $\mu_i$ pozitif olsun. $t = \min \{ \lambda_i / \mu_i : \mu_i > 0 \}$ olsun. O zaman $b = \sum_{i \in I} (\lambda_i - t \mu_i) a_i$ olur, bütün yeni ağırlıklar negatif değildir ve en az biri 0'dır. Onu atmak daha kısa bir bileşim verir. Bu da $I$'nın seçimine aykırıdır. Demek ki $i \in I$ için $a_i$ vektörleri doğrusal bağımsızdır. $b = 0$ ise boş küme işe yarar.
+Bütün $\lambda_i > 0$ olmak üzere $b = \sum_{i \in I} \lambda_i a_i$ olsun ve $I$ kümesi en küçük olacak biçimde böyle bir bileşim seçin. $a_i$, $i \in I$ vektörlerinin doğrusal bağımlı olduğunu varsayın: $\mu_i$'lerin en az biri sıfırdan farklı olmak üzere $\sum_{i \in I} \mu_i a_i = 0$. Gerekirse $\mu$ yerine $-\mu$ alın, böylece bir $\mu_i$ pozitif olsun. $t = \min \{ \lambda_i / \mu_i : \mu_i > 0 \}$ olsun. O zaman $b = \sum_{i \in I} (\lambda_i - t \mu_i) a_i$ olur, yeni ağırlıkların hiçbiri negatif değildir ve en az biri 0'dır. Onu atmak daha kısa bir bileşim verir. Bu da $I$'nın seçimine aykırıdır. Demek ki $i \in I$ için $a_i$ vektörleri doğrusal bağımsızdır. $b = 0$ ise boş küme işe yarar.
 :::
 
 İspat, ağırlıkların toplamının 1 olması koşulu olmadan @thm:cvxs-caratheodory ispatının aynısıdır. Lemma, @sec:cvxs-farkas kısmındaki Farkas lemması ispatının ihtiyaç duyduğu bir özelliği verir.

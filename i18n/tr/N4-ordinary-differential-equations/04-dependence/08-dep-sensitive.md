@@ -20,7 +20,7 @@ Orijinde Jacobi matrisinin $(x, y)$ içindeki bloğu $\begin{bmatrix} -10 & 10 \
 $$ \operatorname{div} \mathbf{f} = -\sigma - 1 - \beta = -\tfrac{41}{3} $$
 @prop:dep-volume gereğince, başlangıç durumlarından oluşan her bölgenin hacmi $e^{-41t/3}$ çarpanıyla küçülür.
 
-Hacim küçülür ama bütün çözümler bir denge noktasına gitmez. Bir çözüm $C_+$ çevresinde birkaç kez döner, sonra karşıya geçip $C_-$ çevresinde birkaç kez döner ve bu böyle, hiç tekrarlanmayan bir örüntüyle sürer. @fig:dep-lorenz içindeki resim bir çözümü $(x, z)$ düzleminde gösterir. Çözüm, bir sonraki önermenin ispatladığı gibi, uzayın sınırlı bir kısmında kalır.
+Hacim küçülür ama her çözümün bir denge noktasına gittiği doğru değildir. Bir çözüm $C_+$ çevresinde birkaç kez döner, sonra karşıya geçip $C_-$ çevresinde birkaç kez döner ve bu böyle, hiç tekrarlanmayan bir örüntüyle sürer. @fig:dep-lorenz içindeki resim bir çözümü $(x, z)$ düzleminde gösterir. Çözüm, bir sonraki önermenin ispatladığı gibi, uzayın sınırlı bir kısmında kalır.
 
 ::: proposition prop:dep-lorenz-bounded (Lorenz çözümleri sınırlıdır)
 $V(x, y, z) = x^2 + y^2 + (z - \sigma - \rho)^2$ olsun. @eq:dep-lorenz denkleminin her çözümü boyunca şu eşitlik sağlanır:

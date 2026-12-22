@@ -54,7 +54,7 @@ Demek ki her metrik uzay dizisel bir uzaydır, Sorgenfrey doğrusu da öyle. Yuk
 
 Dizisel bir uzayda diziler sürekliliği de test eder. $f \colon X \to Y$, $x_n \to x$ iken $f(x_n) \to f(x)$ olan bir dönüşüm olsun ve $C$, $Y$ içinde kapalı olsun. $f(x_n) \in C$ ve $x_n \to x$ ise $f(x_n) \to f(x)$ olur ve $C$ dizisel kapalı olduğundan $f(x) \in C$ olur. Yani $f^{-1}(C)$ dizisel kapalıdır, dolayısıyla kapalıdır ve $f$ süreklidir.
 
-Dizisel bir uzayın birinci sayılabilir olması gerekmez. @exr:fil-arens alıştırmasındaki Arens uzayı dizisel bir uzaydır ve bir noktasının sayılabilir bir komşuluk tabanı yoktur. Dizisel uzaylar böylece daha geniş bir sınıf oluşturur, ama bütün uzaylar bu sınıfta değildir. $\omega_1$'e aşağıdan ulaşmak için $[0, \omega_1)$ kadar uzun bir indis kümesi gerekir. Genel olarak ise bir noktanın komşuluklarının ailesi kadar büyük bir indis kümesi gerekir. Sonraki kısım böyle indis kümeleri alır.
+Dizisel bir uzayın birinci sayılabilir olması gerekmez. @exr:fil-arens alıştırmasındaki Arens uzayı dizisel bir uzaydır ve bir noktasının sayılabilir bir komşuluk tabanı yoktur. Dizisel uzaylar böylece daha geniş bir sınıf oluşturur, ama bu sınıfta olmayan uzaylar da vardır. $\omega_1$'e aşağıdan ulaşmak için $[0, \omega_1)$ kadar uzun bir indis kümesi gerekir. Genel olarak ise bir noktanın komşuluklarının ailesi kadar büyük bir indis kümesi gerekir. Sonraki kısım böyle indis kümeleri alır.
 
 ::: check chk:fil-sequences
 1. $[0, \omega_1]$ içinde $\alpha_n = n$ dizisi yakınsar mı? Yakınsıyorsa limiti nedir?

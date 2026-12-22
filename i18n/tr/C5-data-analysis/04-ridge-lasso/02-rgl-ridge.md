@@ -64,7 +64,7 @@ Demek ki $\lambda$ ağırlığı modeli, $p$ parametreli en küçük karelerden 
 Eğitim şaraplarının ridge katsayıları, etkin serbestlik derecesine karşı. Sağ uç en küçük karelerdir, sol uç $b = 0$'dır. Beş ölçüm renklidir: alkol, uçucu asitlik, sülfatlar, yoğunluk ve sabit asitlik. Kesikli çizgi $\lambda = 224$'ü gösterir.
 :::
 
-Katsayıların hepsi 0'a doğru hareket etmez. $\lambda = 224$ için alkol 0.317'den 0.247'ye iner, ama yoğunluk $-0.011$'den $-0.058$'e, sabit asitlik ise 0.026'dan 0.049'a gider. Ridge regresyonu uyumu temel doğrultular boyunca küçültür ve bir katsayı bunların hepsi üzerinden bir toplamdır. Korelasyonlu sütunlar benzer katsayılar almaya eğilimlidir.
+Her katsayının 0'a doğru hareket ettiği doğru değildir. $\lambda = 224$ için alkol 0.317'den 0.247'ye iner, ama yoğunluk $-0.011$'den $-0.058$'e, sabit asitlik ise 0.026'dan 0.049'a gider. Ridge regresyonu uyumu temel doğrultular boyunca küçültür ve bir katsayı bunların hepsi üzerinden bir toplamdır. Korelasyonlu sütunlar benzer katsayılar almaya eğilimlidir.
 
 ## Yanlılık, varyans ve bir önsel
 

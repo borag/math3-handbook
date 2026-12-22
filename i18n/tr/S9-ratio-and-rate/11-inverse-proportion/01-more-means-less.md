@@ -37,7 +37,7 @@ Eşit paylaşmak, miktarı her kişiye bir tane olmak üzere $n$ eşit paya böl
 
 ## Biri artınca öteki azalır, ama her zaman böyle değil
 
-Birçok hikâye “biri artınca öteki azalır” biçimindedir. Hepsi kurabiyelere benzemez. İşte aynı görünen ama farklı olan bir hikâye.
+Birçok hikâye “biri artınca öteki azalır” biçimindedir. Ama bunların bazıları kurabiyelere benzemez. İşte aynı görünen ama farklı olan bir hikâye.
 
 ::: example ex:ivp-tank (Örnek olmayan bir durum: su deposu)
 Bir depoda 60 litre su var. Alttaki bir musluk her dakika 10 litre su akıtıyor. 1 dakika sonra 50 litre, 2 dakika sonra 40 litre kalır ve 6 dakika sonra depo boşalır. @fig:ivp-tank kalan suyu gösteriyor.

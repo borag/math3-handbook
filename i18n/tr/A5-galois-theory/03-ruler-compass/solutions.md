@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:rcc-converse
 1. $4x^3 - 1$ türevinin tek bir gerçek sıfırı vardır: $x_0 = 4^{-1/3} \approx 0.63$. Demek ki $f$, $x_0$'a kadar azalır ve ondan sonra artar; $f(x_0) \approx -1.47 < 0$. $f$ iki uçta da $+\infty$'a ıraksadığı için tam olarak iki gerçek kökü vardır.
 2. Evet. $x^2$ cinsinden ikinci dereceden denklem olarak kökler $x^2 = 2 \pm \sqrt 2$'dir, yani $x = \pm\sqrt{2 \pm \sqrt 2}$. Bunlar iki ikinci dereceden adımlık bir kuledeki sayılardır.
-3. Derecesi 2 olan her sayı, kök formülüyle çizilebilirdir. Derecesi 8 olan sayıların hepsi çizilebilir değildir. $\alpha$, @ex:rcc-quartic içindeki gerçek kök olsun ve $\beta = \sqrt\alpha$ alın. $\beta$ çizilebilir olsaydı $\alpha = \beta^2$ de çizilebilir olurdu. Oysa $\beta$, $\mathbb{Q}$ üzerinde indirgenemez olan $x^8 - x^2 - 1$ polinomunun köküdür.
+3. Derecesi 2 olan her sayı, kök formülüyle çizilebilirdir. Derecesi 8 olan her sayının çizilebilir olduğu ise doğru değildir. $\alpha$, @ex:rcc-quartic içindeki gerçek kök olsun ve $\beta = \sqrt\alpha$ alın. $\beta$ çizilebilir olsaydı $\alpha = \beta^2$ de çizilebilir olurdu. Oysa $\beta$, $\mathbb{Q}$ üzerinde indirgenemez olan $x^8 - x^2 - 1$ polinomunun köküdür.
 :::
 
 ## Alıştırmalar

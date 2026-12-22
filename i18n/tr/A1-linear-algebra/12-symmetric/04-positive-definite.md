@@ -72,7 +72,7 @@ Hangi testi kullanmalısınız? $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ b
 Yarı tanımlı bir matris için 1, 2 ve 3. testler, aynı ispatlarla “$> 0$” yerine “$\ge 0$” ile ve 3. testte herhangi bir $R$ ile geçerlidir. 4. test yarı tanımlı matrislere taşınmaz: $\begin{bmatrix} 0 & 0 \\ 0 & -1 \end{bmatrix}$ matrisinin öncü minörleri 0 ve 0'dır, enerjisi $-y^2$ ise negatiftir. Doğru testi @exr:sym-sylvester-semidefinite verir.
 
 ::: pitfall pit:sym-minors-negative
-Negatif tanımlı bir matrisin öncü minörlerinin hepsi negatif değildir. İşaretleri dönüşümlü olur: $\det A_k$ ifadesi $(-1)^k$ işaretini taşır, çünkü pozitif tanımlı $B = -A$ için $\det(-B_k) = (-1)^k\det B_k$. Örneğin 2 boyutlu $-I$ matrisinin minörleri $-1$ ve $1$'dir.
+Negatif tanımlı bir matrisin öncü minörlerinin hepsinin negatif olduğu doğru değildir. İşaretleri dönüşümlü olur: $\det A_k$ ifadesi $(-1)^k$ işaretini taşır, çünkü pozitif tanımlı $B = -A$ için $\det(-B_k) = (-1)^k\det B_k$. Örneğin 2 boyutlu $-I$ matrisinin minörleri $-1$ ve $1$'dir.
 :::
 
 ## Kâse
