@@ -91,7 +91,7 @@ Solda: 6'ya 6'lık bir köşenin yerleri; $x + y$ çift olan yerler dolu noktayl
 :::
 
 ::: proof (@prop:cons-stones ispatı)
-*Amy 100 taş koyabilir.* $\sqrt{5}$ uzunluğundaki bir adım, $x + y$ değerini 1 ya da 3, yani bir tek sayı kadar değiştirir. Dolayısıyla $x + y$ çift olan iki yer hiçbir zaman $\sqrt{5}$ uzaklığında değildir; @fig:cons-stones içindeki sol resimde olduğu gibi. Böyle 200 yer vardır. Amy her taşı $x + y$ çift olan boş bir yere koyar ve uzaklık kuralı her zaman sağlanır. Amy'nin $i$. sırasından önce oyuncular $2(i - 1)$ taş koymuştur. $i \le 100$ için bu en çok 198'dir, yani $x + y$ çift olan bir yer hâlâ boştur.
+*Amy 100 taş koyabilir.* $\sqrt{5}$ uzunluğundaki bir adım, $x + y$ değerini 1 ya da 3, yani tek sayı kadar değiştirir. Dolayısıyla $x + y$ çift olan iki yer hiçbir zaman $\sqrt{5}$ uzaklığında değildir; @fig:cons-stones içindeki sol resimde olduğu gibi. Böyle 200 yer vardır. Amy her taşı $x + y$ çift olan boş bir yere koyar ve uzaklık kuralı her zaman sağlanır. Amy'nin $i$. sırasından önce oyuncular $2(i - 1)$ taş koymuştur. $i \le 100$ için bu en çok 198'dir, yani $x + y$ çift olan bir yer hâlâ boştur.
 
 *Ben, Amy'yi 100'de durdurabilir.* Tahtayı 4'e 4'lük 25 bloğa bölün. Her bloğu, @fig:cons-stones içindeki sağ resimde olduğu gibi, dört döngüye bölün. Bir bloğun yerleri $(0, 0)$'dan $(3, 3)$'e kadar numaralandırılırsa döngüler şunlardır:
 

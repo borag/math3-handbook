@@ -15,7 +15,7 @@ Bir şah, kendi hücresinin çevresindeki sekiz hücreye saldırır. $8 \times 8
 
 *Sınır.* Tahtayı $2 \times 2$ hücrelik 16 bloğa bölün. Bir bloğun herhangi iki hücresi, bir kenarda ya da bir köşede birbirine değer. Bu yüzden her blokta en çok bir şah bulunur. Demek ki en çok 16 şah sığar.
 
-*Örnek.* Satırı ve sütunu 1'den başlayarak sayıldığında ikisi de tek olan her hücreye bir şah koyun. Böyle iki hücre, satırda ya da sütunda en az 2 fark eder. Bu yüzden bu 16 şahtan hiçbir ikisi birbirine saldırmaz.
+*Örnek.* Satırı ve sütunu 1'den başlayarak sayıldığında ikisi de tek sayı olan her hücreye bir şah koyun. Böyle iki hücre, satırda ya da sütunda en az 2 fark eder. Bu yüzden bu 16 şahtan hiçbir ikisi birbirine saldırmaz.
 
 Cevap 16'dır. Sınır ile örnek buluşur. Sınırdaki bloklar, bir örneğin nasıl görünmesi gerektiğini de gösterir: her blokta bir şah.
 :::
@@ -27,12 +27,12 @@ Yukarıdaki örneği tahmin etmek kolaydı. Olimpiyat örneklerinin çoğu öyle
 $n \times n$ bir tahtaya $n$ kalenin yerleştirilmesinde, her satırda ve her sütunda tam olarak bir kale varsa yerleşime barışçıl diyelim. Satırları yukarıdan aşağıya, sütunları soldan sağa numaralandırırız.
 
 ::: proposition prop:cons-rooks (IMO 2014, Problem 2)
-$n \ge 2$ bir tam sayı olsun. $n^2$ birim kareden oluşan $n \times n$ bir satranç tahtası düşünün. Bu tahtadaki $n$ kalelik bir dizilim, her satırda ve her sütunda tam olarak bir kale varsa barışçıldır. $n$ kalenin her barışçıl dizilimi için, $k^2$ birim karesinin hiçbirinde kale bulunmayan bir $k \times k$ kare bulunacak şekildeki en büyük pozitif tam sayı $k$'yı bulun.
+$n \ge 2$ bir tam sayı olsun. $n^2$ birim kareden oluşan $n \times n$ bir satranç tahtası düşünün. Bu tahtadaki $n$ kalelik bir dizilim, her satırda ve her sütunda tam olarak bir kale varsa barışçıldır. $n$ kalenin her barışçıl dizilimi için, $k^2$ birim karesinin hiçbirinde kale bulunmayan bir $k \times k$ kare bulunacak şekildeki en büyük pozitif tam sayı $k$'yi bulun.
 
 Bu, Cape Town'da yapılan olimpiyatın 2. problemidir [@imo2014]. Cevap $k = \lfloor \sqrt{n - 1} \rfloor$'dir.
 :::
 
-İspattan önce küçük durumlara bakalım. $n = 2$ ve $n = 3$ için cevap 1'dir ve her zaman boş bir hücre vardır. $n = 4$ için cevap yine 1'dir, yani 4 kalelik bazı yerleşimlerde boş $2 \times 2$ kare kalmaz. $n = 5$ için cevap 2 olur. Sıçramalar $n = 2, 5, 10, 17, \dots$ değerlerinde gelir, yani karelerden bir fazlasında. Demek ki cevap ancak ve ancak $k^2 + 1 \le n \le (k + 1)^2$ ise $k$'dır.
+İspattan önce küçük durumlara bakalım. $n = 2$ ve $n = 3$ için cevap 1'dir ve her zaman boş bir hücre vardır. $n = 4$ için cevap yine 1'dir, yani 4 kalelik bazı yerleşimlerde boş $2 \times 2$ kare kalmaz. $n = 5$ için cevap 2 olur. Sıçramalar $n = 2, 5, 10, 17, \dots$ değerlerinde gelir, yani karelerden bir fazlasında. Demek ki cevap ancak ve ancak $k^2 + 1 \le n \le (k + 1)^2$ ise $k$'dir.
 
 ::: proof
 $k = \lfloor \sqrt{n - 1} \rfloor$ olsun. Bu durumda $k \ge 1$, $k^2 \le n - 1$ ve $(k + 1)^2 \ge n$ olur.

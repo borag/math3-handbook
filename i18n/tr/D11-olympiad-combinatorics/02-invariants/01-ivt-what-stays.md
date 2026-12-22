@@ -10,10 +10,10 @@ Bir tahtaya $1, 2, \dots, 10$ sayılarını yazın. Bir hamlede iki sayı silini
 
 Okumaya devam etmeden önce @fig:ivt-board içindeki gibi birkaç oyun deneyin. Son sayı oyundan oyuna değişir ve hangi değerlerin mümkün olduğunu henüz bilmiyoruz. Ama bir şey değişmez. Tahtadaki sayıların toplamı her hamlede azalır ve çift bir sayı kadar azalır: hamle $a + b$ toplamını çıkarır, $\lvert a - b \rvert$ ekler ve şu eşitlik geçerlidir:
 $$ a + b - \lvert a - b \rvert = 2 \min(a, b) . $$
-Yani toplamın paritesi hiç değişmez. Başlangıçta toplam $1 + 2 + \dots + 10 = 55$'tir ve bu sayı tektir. Sonda toplam son sayıdır, bu yüzden son sayı tektir ve 8 olamaz.
+Yani toplamın paritesi hiç değişmez. Başlangıçta toplam $1 + 2 + \dots + 10 = 55$'tir; bu, tek sayıdır. Sonda toplam son sayıdır, bu yüzden son sayı da tek sayıdır ve 8 olamaz.
 
 ::: figure fig:ivt-board {fig=d11-ivt-board}
-1'den 10'a kadar olan sayılarla bir oyun. Her satır, bir hamle daha yapıldıktan sonraki tahtadır ve gölgeli iki sayı bir sonraki hamlede silinir. Toplam 55'ten 35'e düşer ve tek kalır.
+1'den 10'a kadar olan sayılarla bir oyun. Her satır, bir hamle daha yapıldıktan sonraki tahtadır ve gölgeli iki sayı bir sonraki hamlede silinir. Toplam 55'ten 35'e düşer ve hep tek sayı olarak kalır.
 :::
 
 Bu argüman belirli bir oyunu izlemedi. Hiçbir hamlenin değiştirmediği bir nicelik buldu ve bu niceliğin başlangıçtaki değerini hedefteki değeriyle karşılaştırdı. Bu bölüm böyle niceliklerle ilgilidir.

@@ -85,11 +85,11 @@ $A$ ve $B$, $P$'ye atan iki kişi olsun. $P$, $A$'ya en yakın nokta olduğu iç
 :::
 
 ::: solution exr:xtr-polygon
-$O$ en alçak nokta olsun, en alçak noktalar arasında da en soldaki olsun. Diğer her nokta, $O$'dan geçen yatay doğrunun üstündedir ya da bu doğru üzerinde $O$'nun sağındadır. Bu yüzden $O$'dan diğer noktalara giden yönlerin açıları $[0°, 180°)$ aralığındadır. Üç nokta aynı doğru üzerinde olmadığı için bunlardan hiçbir ikisi eşit değildir. Diğer noktaları artan açıya göre $P_1, \dots, P_k$ diye sıralayın ve $O P_1 P_2 \dots P_k O$ çokgenini alın. $P_i P_{i+1}$ kenarı, $O P_i$ ve $O P_{i+1}$ ışınları arasındaki dilimde yer alır ve farklı dilimler yalnızca bu ışınlar boyunca buluşur. Demek ki komşu olmayan iki kenar buluşmaz ve komşu kenarlar yalnızca ortak köşelerinde buluşur.
+$O$ en alçak nokta olsun, en alçak noktalar arasında da en soldaki olsun. Diğer her nokta, $O$'dan geçen yatay doğrunun üstündedir ya da bu doğru üzerinde $O$'nun sağındadır. Bu yüzden $O$'dan diğer noktalara giden yönlerin açıları $[0°, 180°)$ aralığındadır. Hiçbir üç nokta aynı doğru üzerinde olmadığı için bunlardan hiçbir ikisi eşit değildir. Diğer noktaları artan açıya göre $P_1, \dots, P_k$ diye sıralayın ve $O P_1 P_2 \dots P_k O$ çokgenini alın. $P_i P_{i+1}$ kenarı, $O P_i$ ve $O P_{i+1}$ ışınları arasındaki dilimde yer alır ve farklı dilimler yalnızca bu ışınlar boyunca buluşur. Demek ki komşu olmayan iki kenar buluşmaz ve komşu kenarlar yalnızca ortak köşelerinde buluşur.
 :::
 
 ::: solution exr:xtr-max-principle
-Karelerin sayısı sonludur, bu yüzden bir kare en büyük $M$ sayısını taşır. Kare kenarlıktaysa işimiz biter. Değilse dört komşusu, en çok $M$ olan ve ortalaması $M$ olan sayılar taşır, bu yüzden hepsi $M$ taşır; özellikle solundaki kare $M$ taşır. Aynı işi o kareyle tekrarlayın. Sonlu sayıda adım sola gidince kenarlıkta olan ilk sütuna ulaşırız ve oradaki kare $M$ taşır.
+Karelerin sayısı sonludur, bu yüzden bir kare en büyük $M$ sayısını taşır. Kare kenardaysa işimiz biter. Değilse dört komşusu, en çok $M$ olan ve ortalaması $M$ olan sayılar taşır, bu yüzden hepsi $M$ taşır; özellikle solundaki kare $M$ taşır. Aynı işi o kareyle tekrarlayın. Sonlu sayıda adım sola gidince kenarda olan ilk sütuna ulaşırız ve oradaki kare $M$ taşır.
 :::
 
 ::: solution exr:xtr-rearrange-max
@@ -121,7 +121,7 @@ $A$ ve $B$ en yakın nokta çifti olsun. Diğer her $X$ noktası için $AB$ kena
 :::
 
 ::: hint exr:xtr-even-cycle
-$v_0 v_1 \dots v_m$ en uzun bir yol olsun. @lem:xtr-end gereğince $v_0$'ın yol üzerinde üç komşusu vardır: $v_1$, $v_i$ ve $v_j$, burada $1 < i < j$. $v_0 v_1 \dots v_i$, $v_0 v_1 \dots v_j$ ve $v_0 v_i v_{i+1} \dots v_j$ döngülerine bakın. Uzunlukları $i + 1$, $j + 1$ ve $j - i + 2$'dir. İlk ikisi tekse $i$ ve $j$ çifttir ve üçüncüsü çifttir.
+$v_0 v_1 \dots v_m$ en uzun bir yol olsun. @lem:xtr-end gereğince $v_0$'ın yol üzerinde üç komşusu vardır: $v_1$, $v_i$ ve $v_j$, burada $1 < i < j$. $v_0 v_1 \dots v_i$, $v_0 v_1 \dots v_j$ ve $v_0 v_i v_{i+1} \dots v_j$ döngülerine bakın. Uzunlukları $i + 1$, $j + 1$ ve $j - i + 2$'dir. İlk ikisi tek sayıysa $i$ ve $j$ çifttir ve üçüncüsü çifttir.
 :::
 
 ::: hint exr:xtr-imo2007

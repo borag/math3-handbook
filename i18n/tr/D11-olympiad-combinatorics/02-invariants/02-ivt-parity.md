@@ -12,7 +12,7 @@ En basit değişmez bir paritedir: bir sayımın ya da bir toplamın 2 modülün
 
 Bir masanın üzerinde yedi bardak ters duruyor. Bir hamle tam olarak iki bardağı çevirir. Birkaç hamleden sonra yedi bardağın hepsi dik durabilir mi?
 
-Dik duran bardakların sayısına $u$ deyin. Bir hamle iki bardağı çevirir. İkisi de dik idiyse $u$ 2 azalır, ikisi de ters idiyse $u$ 2 artar, biri dik biri ters idiyse $u$ aynı kalır. Böylece $u$'nun 2 modülündeki değeri bir değişmezdir. Başlangıçta $u = 0$ ve hedefte $u = 7$ olur, bu da tektir. @prop:ivt-unreachable gereğince hedefe ulaşılamaz.
+Dik duran bardakların sayısına $u$ deyin. Bir hamle iki bardağı çevirir. İkisi de dik idiyse $u$ 2 azalır, ikisi de ters idiyse $u$ 2 artar, biri dik biri ters idiyse $u$ aynı kalır. Böylece $u$'nun 2 modülündeki değeri bir değişmezdir. Başlangıçta $u = 0$ ve hedefte $u = 7$ olur, bu da tek sayıdır. @prop:ivt-unreachable gereğince hedefe ulaşılamaz.
 
 Hamleyi değiştirin: şimdi hamle tam olarak üç bardağı çeviriyor. O zaman $u$, $-3$, $-1$, $1$ ya da $3$ kadar değişir ve paritesi her hamlede değişir, yani parite artık bir değişmez değildir. Nitekim hedefe artık ulaşılabilir. Bardakları 1'den 7'ye kadar numaralandırın ve önce $\{1, 2, 3\}$, sonra $\{1, 4, 5\}$, sonra $\{1, 6, 7\}$ bardaklarını çevirin. 1 numaralı bardak üç kez, diğer her bardak bir kez çevrilir. Böylece her bardak tek sayıda çevrilir ve dik biter.
 
@@ -20,11 +20,11 @@ Bölümün örüntüsü budur. Uygun bir değişmez, bir hedefe ulaşılamayaca�
 
 ## Değişmez olarak el sıkışma lemması
 
-D1'deki el sıkışma lemması, @thm:handshake, bir çizgenin derecelerinin toplamının ayrıt sayısının iki katı olduğunu söyler. Sonuçlarından biri olan @thm:odd-degree-even, her çizgenin tek [[vertex-degree|dereceli]] köşe sayısının çift olduğunu söyler. İşte bir değişmezle yapılan bir ispat.
+D1'deki el sıkışma lemması, @thm:handshake, bir çizgenin derecelerinin toplamının ayrıt sayısının iki katı olduğunu söyler. Sonuçlarından biri olan @thm:odd-degree-even, her çizgede [[vertex-degree|derecesi]] tek sayı olan köşelerin sayısının çift olduğunu söyler. İşte bir değişmezle yapılan bir ispat.
 
-Çizgeyi hiç ayrıtı olmayan köşelerinden kurun ve ayrıtları birer birer ekleyin. Tek dereceli köşelerin sayısına $q$ deyin. Başlangıçta $q = 0$. $uv$ ayrıtını eklemek $u$ ve $v$'nin derecelerini 1 artırır ve diğer dereceleri değiştirmez. $u$ ve $v$'nin her biri tekten çifte ya da çiftten teke geçer, bu yüzden $q$, $-2$, $0$ ya da $+2$ kadar değişir. $q$'nun paritesi “ayrıt ekleme” sürecinin bir değişmezidir, dolayısıyla $q$ her çizge için çifttir.
+Çizgeyi hiç ayrıtı olmayan köşelerinden kurun ve ayrıtları birer birer ekleyin. Derecesi tek sayı olan köşelerin sayısına $q$ deyin. Başlangıçta $q = 0$. $uv$ ayrıtını eklemek $u$ ve $v$'nin derecelerini 1 artırır ve diğer dereceleri değiştirmez. $u$ ve $v$'nin her biri tekten çifte ya da çiftten teke geçer, bu yüzden $q$, $-2$, $0$ ya da $+2$ kadar değişir. $q$'nun paritesi “ayrıt ekleme” sürecinin bir değişmezidir, dolayısıyla $q$ her çizge için çifttir.
 
-İspat, bir sayımı, nesneyi adım adım kuran bir süreçle değiştirir. Aynı hile sonlu nesneler hakkındaki birçok önerme için işe yarar: nesneyi kurun ve kurarken bir niceliği izleyin.
+İspat, bir sayımın yerine, nesneyi adım adım kuran bir süreç koyar. Aynı hile sonlu nesneler hakkındaki birçok önerme için işe yarar: nesneyi kurun ve kurarken bir niceliği izleyin.
 
 ## Sıradaki lambalar
 
@@ -43,13 +43,13 @@ Bir hamle her sınıftan bir lambanın durumunu değiştirir, bu yüzden $c_0$, 
 :::
 
 ::: proof
-İlk iddia yukarıda gösterildi. Başlangıçta üç sayı da 0'dır. Tam olarak bir lamba yanıksa bir sayı 1, diğerleri 0'dır ve o zaman, yanık lambanın sınıfını hangi ikili içeriyorsa, $c_0 + c_1$ ya da $c_1 + c_2$ tektir. @prop:ivt-unreachable gereğince bu duruma ulaşılamaz.
+İlk iddia yukarıda gösterildi. Başlangıçta üç sayı da 0'dır. Tam olarak bir lamba yanıksa bir sayı 1, diğerleri 0'dır ve o zaman, yanık lambanın sınıfını hangi ikili içeriyorsa, $c_0 + c_1$ ya da $c_1 + c_2$ tek sayıdır. @prop:ivt-unreachable gereğince bu duruma ulaşılamaz.
 :::
 
 ::: lean prop:ivt-lamps
 :::
 
-Değişmez tek bir sayı değil, iki paritedir. Bu sık görülür: bir parite işe yaramadığında, durumun parçalarının birkaç paritesi birlikte işe yarayabilir. Kısım 6, bu iki paritenin bütün hikâyeyi anlattığını gösterir: iki toplamı da çift olan sıranın her durumuna ulaşılabilir.
+Değişmez tek bir sayı değil, iki paritedir. Bu sık görülür: bir parite işe yaramadığında, durumun parçalarının birkaç paritesi birlikte işe yarayabilir. Kısım 6, bu iki paritenin bütün hikâyeyi anlattığını gösterir: sıranın, iki toplamı da çift olan her durumuna ulaşılabilir.
 
 ::: check chk:ivt-parity
 1. Bir at, satranç tahtasında bir kareden başlayıp 25 hamle yapıyor. İlk karesine geri dönmüş olabilir mi?

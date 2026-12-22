@@ -26,4 +26,4 @@ Blichfeldt lemması ve Minkowski teoremi her boyutta geçerlidir. Bu durumda kaf
 
 ## Başka kitaplar
 
-[@engel1998, Bölüm 4], olimpiyat düzeyinde güvercin yuvası ilkesi problemlerinden oluşan uzun bir derlemedir. Bu problemlerin çoğu Doğu Avrupa'nın eski olimpiyatlarından alınmıştır. [@zeitz2017], güvercin yuvası ilkesini ekstremal ilkenin yanında ana taktiklerden biri olarak ele alır ve bu bölümün düzeyinde birçok problem içerir.
+[@engel1998, Bölüm 4], olimpiyat düzeyinde güvercin yuvası ilkesi problemlerinden oluşan uzun bir derlemedir. Bu problemlerin birçoğu Doğu Avrupa'nın eski olimpiyatlarından alınmıştır. [@zeitz2017], güvercin yuvası ilkesini ekstremal ilkenin yanında ana taktiklerden biri olarak ele alır ve bu bölümün düzeyinde birçok problem içerir.

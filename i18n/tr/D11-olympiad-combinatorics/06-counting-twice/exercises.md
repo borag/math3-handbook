@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:dbc-table {level=1}
-12 satırlı ve 9 sütunlu, 0 ve 1'lerden oluşan bir tabloda her satırda üç tane 1 var ve her iki sütun için ikisinde de 1 bulunan tek bir satır var. (a) Her sütunda dört tane 1 olduğunu gösterin. (b) Satırları @ex:dbc-grid içindeki 12 doğru olan böyle bir tablo yazın.
+12 satırlı ve 9 sütunlu, 0 ve 1'lerden oluşan bir tabloda her satırda üç tane 1 var ve herhangi iki sütun için ikisinde de 1 bulunan tek bir satır var. (a) Her sütunda dört tane 1 olduğunu gösterin. (b) Satırları @ex:dbc-grid içindeki 12 doğru olan böyle bir tablo yazın.
 :::
 
 ::: exercise exr:dbc-sum-sizes {level=1}
@@ -23,7 +23,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:dbc-judges-small {level=1}
-Üç jüri üyesi, @prop:dbc-judges içindeki gibi dört yarışmacıyı değerlendiriyor. (a) İki jüri üyesinin en az iki yarışmacı üzerinde uyuştuğunu gösterin. (b) Hiçbir iki jüri üyesinin ikiden fazla yarışmacı üzerinde uyuşmadığı bir tablo bulun.
+Üç jüri üyesi, @prop:dbc-judges içindeki gibi dört yarışmacıyı değerlendiriyor. (a) En az iki yarışmacı üzerinde uyuşan iki jüri üyesi bulunduğunu gösterin. (b) Hiçbir iki jüri üyesinin ikiden fazla yarışmacı üzerinde uyuşmadığı bir tablo bulun.
 :::
 
 ::: exercise exr:dbc-chains-between {level=1}
@@ -31,7 +31,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:dbc-cycles-four {level=1}
-@ex:dbc-cycles örneğini $n = 4$ için kontrol edin. $\{1, 2, 3, 4\}$ kümesinin 24 permütasyonunu devir sayılarına göre ayırın ve devirlerin toplamda $24 \bigl( 1 + \frac12 + \frac13 + \frac14 \bigr) = 50$ olduğunu gösterin.
+@ex:dbc-cycles örneğini $n = 4$ için kontrol edin. $\{1, 2, 3, 4\}$ kümesinin 24 permütasyonunu devir sayılarına göre ayırın ve devirlerin toplam sayısının $24 \bigl( 1 + \frac12 + \frac13 + \frac14 \bigr) = 50$ olduğunu gösterin.
 :::
 
 ::: exercise exr:dbc-second-moment {level=2}
@@ -39,15 +39,15 @@ $n \ge 2$ olsun. (a) $i \ne j$ sayılarının ikisi de $\sigma$ permütasyonunun
 :::
 
 ::: exercise exr:dbc-steiner {level=2}
-$n$ kişi, her iki kişi tek bir komitede birlikte yer alacak biçimde üçlü komiteler oluşturuyor. @prop:dbc-design önermesini kullanarak $n$ sayısının 6'ya bölümünden kalanın 1 ya da 3 olduğunu gösterin. Bu bölümün hangi örneklerinde $n = 7$ ve $n = 9$ vardır?
+$n$ kişi, herhangi iki kişi tek bir komitede birlikte yer alacak biçimde üçlü komiteler oluşturuyor. @prop:dbc-design önermesini kullanarak $n$ sayısının 6'ya bölümünden kalanın 1 ya da 3 olduğunu gösterin. Bu bölümün hangi örneklerinde $n = 7$ ve $n = 9$ vardır?
 :::
 
 ::: exercise exr:dbc-inversions {level=2}
-$\{1, \dots, n\}$ kümesinin bir $\sigma$ permütasyonunun bir inversiyonu, @sec:ivt-permutations içindeki gibi, $\sigma(i) > \sigma(j)$ olan bir $i < j$ ikilisidir. Bütün $n!$ permütasyon üzerinden inversiyon sayısının ortalamasının $n(n - 1)/4$ olduğunu gösterin. (Her permütasyonu, aynı değerleri ters sırayla sıralayan permütasyonla eşleyin.)
+$\{1, \dots, n\}$ kümesinin bir $\sigma$ permütasyonunun bir inversiyonu, @sec:ivt-permutations içindeki gibi, $\sigma(i) > \sigma(j)$ olan bir $i < j$ ikilisidir. Bütün $n!$ permütasyon üzerinden inversiyon sayısının ortalamasının $n(n - 1)/4$ olduğunu gösterin. (Her permütasyonu, aynı değerleri ters sırayla listeleyen permütasyonla eşleyin.)
 :::
 
 ::: exercise exr:dbc-mantel-sharp {level=2}
-(a) Tek $n$ için, $n$ köşeli ve üçgen içermeyen bir çizgenin en çok $(n^2 - 1)/4$ ayrıtı olduğunu gösterin. (b) Her $n$ için üçgen içermeyen ve $\lfloor n^2/4 \rfloor$ ayrıtı olan bir çizge bulun. (c) @ex:dbc-mantel ispatında, çift $n$ için eşitliğin bütün derecelerin $n/2$ olmasını gerektirdiğini gösterin.
+(a) $n$ tek sayı olmak üzere, $n$ köşeli ve üçgen içermeyen bir çizgenin en çok $(n^2 - 1)/4$ ayrıtı olduğunu gösterin. (b) Her $n$ için üçgen içermeyen ve $\lfloor n^2/4 \rfloor$ ayrıtı olan bir çizge bulun. (c) @ex:dbc-mantel ispatında, çift $n$ için eşitliğin bütün derecelerin $n/2$ olmasını gerektirdiğini gösterin.
 :::
 
 ::: exercise exr:dbc-ekr-star {level=2}
@@ -83,7 +83,7 @@ $x_i$ sayılarından $n - r$ tanesi $q$'ya, diğer $r$ tanesi $q + 1$'e eşit ol
 :::
 
 ::: exercise exr:dbc-bipartite-c4 {level=3}
-Bir iki parçalı çizgenin iki parçasının her birinde $n$ köşe var ve çizgede uzunluğu 4 olan döngü yok. Çizgenin en çok $\frac{n}{2} \bigl( 1 + \sqrt{4n - 3} \bigr)$ ayrıtı olduğunu gösterin. Bir yanda 7 nokta, öbür yanda 7 doğru bulunan ve @fig:dbc-opening içindeki her 1 için bir ayrıt içeren Fano düzleminin geliş çizgesinin bu sınıra ulaştığını kontrol edin.
+Bir iki parçalı çizgenin iki parçasının her birinde $n$ köşe var ve çizgede uzunluğu 4 olan döngü yok. Çizgenin en çok $\frac{n}{2} \bigl( 1 + \sqrt{4n - 3} \bigr)$ ayrıtı olduğunu gösterin. Fano düzleminin, bir yanda 7 nokta, öbür yanda 7 doğru bulunan ve @fig:dbc-opening içindeki her 1 için bir ayrıt içeren geliş çizgesinin bu sınıra ulaştığını kontrol edin.
 :::
 
 ::: exercise exr:dbc-max-cyclic {level=3}

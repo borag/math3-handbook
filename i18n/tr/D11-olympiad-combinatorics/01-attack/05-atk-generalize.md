@@ -48,18 +48,18 @@ Bir güçlendirme fazla ileri gidebilir. $s(n) \le 2 - \frac{2}{n}$ sınırı da
 
 ## Genel bir kuralla çember
 
-Açılıştaki resmin çemberine dönüyoruz. Yalnızca bir çember üzerindeki noktalara bakarsak $n$ nokta için bölgeleri saymak zordur. Bu yüzden daha genel bir soru soruyoruz: kirişler, nerede olurlarsa olsunlar, kaç bölge oluşturur? Burada kiriş, iki ucu çemberin üzerinde olan bir doğru parçasıdır. Daire içindeki hiçbir noktanın üç kirişin üzerinde birden bulunmadığı herhangi bir sonlu kiriş kümesi alın. Yanıt yalnızca iki sayıya bağlı çıkıyor: kaç kiriş olduğu ve kaç kez kesiştikleri.
+Açılıştaki resmin çemberine dönüyoruz. Yalnızca bir çember üzerindeki noktalara bakarsak $n$ nokta için bölgeleri saymak zordur. Bu yüzden daha genel bir soru soruyoruz: kirişler, nerede olurlarsa olsunlar, kaç bölge oluşturur? Burada kiriş, iki ucu çemberin üzerinde olan bir doğru parçasıdır. Disk içindeki hiçbir noktanın üç kirişin üzerinde birden bulunmadığı herhangi bir sonlu kiriş kümesi alın. Yanıt yalnızca iki sayıya bağlı çıkıyor: kaç kiriş olduğu ve kaç kez kesiştikleri.
 
 ::: lemma lem:atk-chords (Kirişlerden oluşan bölgeler)
-Bir çemberin $m$ kirişini, dairenin içindeki hiçbir nokta kirişlerden üçünün ya da daha fazlasının üzerinde olmayacak biçimde çizin. $c$, dairenin içinde iki kirişin kesiştiği noktaların sayısı olsun. O zaman kirişler daireyi tam olarak $1 + m + c$ bölgeye ayırır.
+Bir çemberin $m$ kirişini, diskin içindeki hiçbir nokta kirişlerden üçünün ya da daha fazlasının üzerinde olmayacak biçimde çizin. $c$, diskin içinde iki kirişin kesiştiği noktaların sayısı olsun. O zaman kirişler diski tam olarak $1 + m + c$ bölgeye ayırır.
 :::
 
 Kuralı küçük durumlarda kontrol edin: bir kiriş $1 + 1 + 0 = 2$ bölge verir, kesişen iki kiriş $1 + 2 + 1 = 4$ bölge verir ve kesişmeyen iki kiriş $1 + 2 + 0 = 3$ bölge verir. Kural her türlü kirişe izin verdiği için onu her seferinde bir kiriş ekleyerek ispatlayabiliriz. $n$ noktalık özel durumda böyle bir adım yoktur.
 
 ::: proof
-Önce bölgeleri tarif edelim. Bir kirişin doğrusu daireyle yalnızca kirişin kendisinde kesişir, çünkü kirişin uçları çemberin üzerindedir. Böylece kiriş, dairenin kalanını doğrusunun iki açık tarafına ayırır. Hiçbir kirişin üzerinde olmayan bir daire noktası, her kiriş için doğrusunun bir tarafındadır. Böyle iki nokta, ancak ve ancak her kirişin aynı tarafında bulunuyorlarsa aynı bölgededir. Her doğrunun aynı tarafındalarsa aralarındaki doğru parçası hiçbir kirişi kesmez. Bir doğrunun farklı taraflarındalarsa, aralarındaki daire içindeki her yol o kirişi keser. Dolayısıyla her bölge, açık dairenin bütün doğruların belirli taraflarında kalan kısmıdır ve bir dairenin yarı düzlemlerle kesişimi olarak dışbükey bir kümedir.
+Önce bölgeleri tarif edelim. Bir kirişin doğrusu diskle yalnızca kirişin kendisinde kesişir, çünkü kirişin uçları çemberin üzerindedir. Böylece kiriş, diskin kalanını doğrusunun iki açık tarafına ayırır. Hiçbir kirişin üzerinde olmayan bir disk noktası, her kiriş için doğrusunun bir tarafındadır. Böyle iki nokta, ancak ve ancak her kirişin aynı tarafında bulunuyorlarsa aynı bölgededir. Her doğrunun aynı tarafındalarsa aralarındaki doğru parçası hiçbir kirişi kesmez. Bir doğrunun farklı taraflarındalarsa, aralarındaki, disk içinde kalan her yol o kirişi keser. Dolayısıyla her bölge, açık diskin, bütün doğruların belirli taraflarında kalan kısmıdır ve bir diskin yarı düzlemlerle kesişimi olarak dışbükey bir kümedir.
 
-Şimdi kirişleri tek tek çizelim. İlk kirişten önce tek bölge vardır: daire. Bazı kirişler çizilmiş olsun ve yeni kiriş bunlardan $j$ tanesini dairenin içinde kessin. $j$ kesişim noktası birbirinden farklıdır, çünkü hiçbir nokta üç kirişin üzerinde değildir, bu yüzden yeni kirişi $j + 1$ parçaya ayırırlar. Her parça eski kirişlerden hiçbirini kesmez, bu yüzden bir eski bölgenin içindedir ve o bölgeyi bir yanından öbür yanına geçer. Bölge dışbükey olduğundan yeni kirişin doğrusu onu iki dışbükey parçaya ayırır. İki parça aynı bölgede olamaz. Bölge dışbükey olduğundan yeni kirişin iki parça arasındaki kısmını da içerirdi, ama o kısım bir kesişim noktası içerir ve bu nokta eski bir kirişin üzerindedir. Böylece yeni kiriş tam olarak $j + 1$ eski bölgeyi ikiye böler ve $j + 1$ bölge ekler. @fig:atk-chord-add, $j = 3$ olan bir adımı gösteriyor.
+Şimdi kirişleri tek tek çizelim. İlk kirişten önce tek bölge vardır: disk. Bazı kirişler çizilmiş olsun ve yeni kiriş bunlardan $j$ tanesini diskin içinde kessin. $j$ kesişim noktası birbirinden farklıdır, çünkü hiçbir nokta üç kirişin üzerinde değildir, bu yüzden yeni kirişi $j + 1$ parçaya ayırırlar. Her parça eski kirişlerden hiçbirini kesmez, bu yüzden bir eski bölgenin içindedir ve o bölgeyi bir yanından öbür yanına geçer. Bölge dışbükey olduğundan yeni kirişin doğrusu onu iki dışbükey parçaya ayırır. İki parça aynı bölgede olamaz. Bölge dışbükey olduğundan yeni kirişin iki parça arasındaki kısmını da içerirdi, ama o kısım bir kesişim noktası içerir ve bu nokta eski bir kirişin üzerindedir. Böylece yeni kiriş tam olarak $j + 1$ eski bölgeyi ikiye böler ve $j + 1$ bölge ekler. @fig:atk-chord-add, $j = 3$ olan bir adımı gösteriyor.
 
 Her kesişim noktası tam olarak iki kirişin üzerindedir, bu yüzden bir kez, iki kirişinden sonra çizileni eklerken sayılır. Kirişler üzerinden toplarsak sonda bölge sayısı şudur:
 $$ 1 + \sum_{\text{kirişler}} (j + 1) = 1 + m + c . $$
@@ -72,13 +72,13 @@ Vurgu renginde çizilen yeni kiriş, dört eski kirişin üçünü kesiyor. Üç
 Şimdi özel durum bir kesişim sayımıdır.
 
 ::: proposition prop:atk-circle-regions (Çember üzerindeki noktalar)
-Bir çember üzerine $n$ nokta koyun ve aralarındaki bütün kirişleri, dairenin içinde üç kiriş aynı noktadan geçmeyecek biçimde çizin. O zaman kirişler daireyi
+Bir çember üzerine $n$ nokta koyun ve aralarındaki bütün kirişleri, diskin içinde hiçbir üç kiriş aynı noktadan geçmeyecek biçimde çizin. O zaman kirişler diski
 $$ R(n) = 1 + \binom{n}{2} + \binom{n}{4} $$
 bölgeye ayırır.
 :::
 
 ::: proof
-Her nokta çifti için bir tane olmak üzere $m = \binom{n}{2}$ kiriş vardır. Bir ucu ortak olan iki kiriş yalnızca çember üzerinde buluşur. Çember üzerinde bu sırayla $A, B, C, D$ olan dört farklı uca sahip iki kiriş alın. Bunlar, ancak ve ancak $ABCD$ dışbükey dörtgeninin köşegenleri $AC$ ve $BD$ ise daire içinde kesişir. Dört noktayı ikişer ikişer eşleştirmenin diğer iki yolu, kesişmeyen $AB, CD$ ya da $AD, BC$ kenarlarını verir. Böylece noktaların her 4 elemanlı kümesi tam olarak bir kesişim verir ve kirişlerle ilgili koşul gereğince farklı kümeler farklı kesişim noktaları verir. Dolayısıyla $c = \binom{n}{4}$ olur ve @lem:atk-chords formülü verir.
+Her nokta çifti için bir tane olmak üzere $m = \binom{n}{2}$ kiriş vardır. Bir ucu ortak olan iki kiriş yalnızca çember üzerinde buluşur. Çember üzerinde bu sırayla $A, B, C, D$ olan dört farklı uca sahip iki kiriş alın. Bunlar, ancak ve ancak $ABCD$ dışbükey dörtgeninin köşegenleri $AC$ ve $BD$ ise disk içinde kesişir. Dört noktayı ikişer ikişer eşleştirmenin diğer iki yolu, kesişmeyen $AB, CD$ ya da $AD, BC$ kenarlarını verir. Böylece noktaların her 4 elemanlı kümesi tam olarak bir kesişim verir ve kirişlerle ilgili koşul gereğince farklı kümeler farklı kesişim noktaları verir. Dolayısıyla $c = \binom{n}{4}$ olur ve @lem:atk-chords formülü verir.
 :::
 
 Formül $n = 1, \dots, 10$ için $1, 2, 4, 8, 16, 31, 57, 99, 163, 256$ değerlerini verir. Alıştırmalar, ilk beş değerin neden 2'nin kuvveti olduğunu gösteriyor ve @lem:atk-chords sonucunu, üç kirişin merkezde buluştuğu @fig:atk-circle-six içindeki altıgene genişletiyor.

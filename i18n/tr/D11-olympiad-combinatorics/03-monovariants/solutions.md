@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mono-weights
-1. 1\. satır için bir askeri ötekinin altına koyun ve alttaki yukarı zıplasın. 2. satır için çizginin altındaki üst satırın $-1$, $0$, $1$ sütunlarındaki kareleri ve $-1$ sütununun altındaki kareyi kullanın. Alttaki asker komşusunun üzerinden zıplayarak 1. satıra çıkar. 1. sütundaki asker 0. sütunun üzerinden sola zıplayarak üst satırın $-1$ sütununa gelir. Bu asker 1. satırdaki askerin üzerinden yukarı zıplar ve 2. satıra iner.
+1. 1\. satır için bir askeri ötekinin altına koyun ve alttaki yukarı atlasın. 2. satır için çizginin altındaki üst satırın $-1$, $0$, $1$ sütunlarındaki kareleri ve $-1$ sütununun altındaki kareyi kullanın. Alttaki asker komşusunun üzerinden atlayarak 1. satıra çıkar. 1. sütundaki asker 0. sütunun üzerinden sola atlayarak üst satırın $-1$ sütununa gelir. Bu asker 1. satırdaki askerin üzerinden yukarı atlar ve 2. satıra iner.
 2. Çizginin altındaki üst satır artık 1 uzaklıktan başlar, bu yüzden yarı düzlemin ağırlığı $x \cdot \frac{1 + x}{(1 - x)^2} = x \cdot x^{-1} \cdot x^{-4} = x^{-4} \approx 6.85$ olur. Bu 1'den büyüktür, yani sonlu bir ordu 1'den çok ağırlıkta olabilir ve ispat bir çelişki vermez.
 3. $x^2 + x^1$ ağırlığı çıkar ve $x^0 = 1$ gelir, ayrıca $x^2 + x = 1$'dir. Yani $W$ değişmez.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:mono-ht
-$i < j$ olacak şekilde, $i$ yerinde H ve $j$ yerinde T bulunan yer çiftlerini sayın. $i$ ve $i + 1$ yerlerindeki bir hamle $(i, i + 1)$ çiftini ortadan kaldırır. Başka herhangi bir $k$ yeri için, $k$'yi $i$'ye ve $i + 1$'e bağlayan çiftler paralarını değiştirir, bu yüzden sayıları değişmez. Yani her hamle sayıyı tam olarak 1 düşürür. Süreç, hiçbir H'nin doğrudan bir T'nin önünde durmadığında, yani satır önce bütün T'ler sonra bütün H'ler olduğunda durur ve o zaman sayı 0'dır. Bu yüzden her koşu tam olarak başlangıçtaki sayı kadar hamle sürer.
+$i < j$ olacak şekilde, $i$ yerinde H ve $j$ yerinde T bulunan yer çiftlerini sayın. $i$ ve $i + 1$ yerlerindeki bir hamle $(i, i + 1)$ çiftini ortadan kaldırır. Başka herhangi bir $k$ yeri için, $k$'yi $i$'ye ve $i + 1$'e bağlayan çiftler paralarını birbiriyle değiş tokuş eder, bu yüzden sayıları değişmez. Yani her hamle sayıyı tam olarak 1 düşürür. Süreç, hiçbir H'nin doğrudan bir T'nin önünde durmadığında, yani satır önce bütün T'ler sonra bütün H'ler olduğunda durur ve o zaman sayı 0'dır. Bu yüzden her koşu tam olarak başlangıçtaki sayı kadar hamle sürer.
 :::
 
 ::: solution exr:mono-signs-run
@@ -55,7 +55,7 @@ $i < j$ olacak şekilde, $i$ yerinde H ve $j$ yerinde T bulunan yer çiftlerini 
 :::
 
 ::: solution exr:mono-pentagon-run
-Durumlar $-1, 0, 0, 2, 0$, sonra $1, -1, 0, 2, -1$, sonra $0, 1, -1, 2, -1$, sonra $0, 0, 1, 1, -1$, sonra $-1, 0, 1, 0, 1$, sonra $1, -1, 1, 0, 0$, sonra $0, 1, 0, 0, 0$ olur. $f$ değerleri 14, 12, 10, 8, 6, 4 ve 2'dir. Burada $S = 1$'dir ve her adım $y = -1$ noktasında işler, bu yüzden her adım $f$'yi $2 \cdot 1 \cdot 1 = 2$ düşürür; değerler de bunu gösterir.
+Durumlar $-1, 0, 0, 2, 0$, sonra $1, -1, 0, 2, -1$, sonra $0, 1, -1, 2, -1$, sonra $0, 0, 1, 1, -1$, sonra $-1, 0, 1, 0, 1$, sonra $1, -1, 1, 0, 0$, sonra $0, 1, 0, 0, 0$ olur. $f$ değerleri 14, 12, 10, 8, 6, 4 ve 2'dir. Burada $S = 1$'dir ve her adım $y = -1$ sayısında işler, bu yüzden her adım $f$'yi $2 \cdot 1 \cdot 1 = 2$ düşürür; değerler de bunu gösterir.
 :::
 
 ::: solution exr:mono-bag-which
@@ -71,7 +71,7 @@ $r$. satırdaki bir hedef için, $T$'nin sütunundaki çizginin altındaki üst 
 :::
 
 ::: solution exr:mono-sort-any
-$a$ $i$ yerinde, $b$ $j$ yerinde olsun; $i < j$ ve $a > b$ olsun. $(i, j)$ çifti, takastan önce bir inversiyondur, sonra değildir. $i$ ile $j$ arasındaki aralığın dışındaki bir $k$ yeri için, $k$'yi $i$'ye ve $j$'ye bağlayan çiftler değerlerini değiştirir, bu yüzden aynı sayıyı verir. $i$ ile $j$ arasındaki, değeri $v$ olan bir $k$ yeri için: $v > a$ ya da $v < b$ ise $(i, k)$ ve $(k, j)$ çiftleri önce bir, sonra bir inversiyon verir. $b < v < a$ ise önce iki, sonra hiç inversiyon vermez. Yani inversiyon sayısı, 1 artı arada kalan $b$ ile $a$ arasındaki değerlerin sayısının iki katı kadar, yani en az 1 azalır. @thm:mono-stops ile süreç durur.
+$a$ $i$ yerinde, $b$ $j$ yerinde olsun; $i < j$ ve $a > b$ olsun. $(i, j)$ çifti, takastan önce bir inversiyondur, sonra değildir. $i$ ile $j$ arasındaki aralığın dışındaki bir $k$ yeri için, $k$'yi $i$'ye ve $j$'ye bağlayan çiftler değerlerini birbiriyle değiş tokuş eder, bu yüzden aynı sayıyı verir. $i$ ile $j$ arasındaki, değeri $v$ olan bir $k$ yeri için: $v > a$ ya da $v < b$ ise $(i, k)$ ve $(k, j)$ çiftleri önce bir, sonra bir inversiyon verir. $b < v < a$ ise önce iki, sonra hiç inversiyon vermez. Yani inversiyon sayısı, 1 artı arada kalan $b$ ile $a$ arasındaki değerlerin sayısının iki katı kadar, yani en az 1 azalır. @thm:mono-stops ile süreç durur.
 :::
 
 ::: solution exr:mono-gcd-lcm
@@ -81,15 +81,15 @@ yani $g + l > a + b$'dir ve tahtadaki sayıların toplamı her hamlede en az 1 a
 :::
 
 ::: solution exr:mono-lex-words
-Azalan bir zincirde uzunluklar hiç artmaz, bu yüzden zincirin bütün kelimeleri ilk kelimenin $\ell$ uzunluğundan büyük olamaz. Uzunluğu 1 ile $\ell$ arasında olan yalnızca $2 + 4 + \dots + 2^\ell$ kelime vardır ve azalan bir zincirin kelimeleri hep farklıdır, bu yüzden zincir sonludur. “Bir ba'yı ab ile değiştirin” hamlesi uzunluğu korur ve iki kelimenin ilk farklı olduğu yer eski b'nin yeridir, orası a olur. Yani kelime sırada düşer ve süreç durur.
+Azalan bir zincirde uzunluklar hiç artmaz, bu yüzden zincirin bütün kelimeleri ilk kelimenin $\ell$ uzunluğundan büyük olamaz. Uzunluğu 1'den $\ell$'ye kadar olan yalnızca $2 + 4 + \dots + 2^\ell$ kelime vardır ve azalan bir zincirin kelimeleri hep farklıdır, bu yüzden zincir sonludur. “Bir ba'yı ab ile değiştirin” hamlesi uzunluğu korur ve iki kelimenin ilk farklı olduğu yer eski b'nin yeridir, orası a olur. Yani kelime sırada düşer ve süreç durur.
 :::
 
 ::: solution exr:mono-oslo-small
-Satırlar AABB, ABAB, ABBA, BAAB, BABA ve BBAA'dır ve hedef AABB ya da BBAA'dır. $k = 1$ için ABAB satırı hiç değişmez, çünkü ilk parası tek başına bir bloktur; yani $k = 1$ olmaz. $k = 2$ için her satır işe yarar: ABAB, BAAB'ye ve sonra AABB'ye gider; ABBA, BBAA'ya gider; BAAB, AABB'ye gider; BABA, ABBA'ya ve sonra BBAA'ya gider. $k = 3$ için her satır bir hamlede işe yarar. $k = 4$ için ABAB, BABA'ya gider ve sonsuza kadar geri döner, yani $k = 4$ olmaz. Dolayısıyla iyi değerler $k = 2$ ve $k = 3$'tür; bunlar @prop:mono-oslo içindeki $n \le k \le \lceil 3n/2 \rceil = 3$ değerleridir.
+Satırlar AABB, ABAB, ABBA, BAAB, BABA ve BBAA'dır ve hedef AABB ya da BBAA'dır. $k = 1$ için ABAB satırı hiç değişmez, çünkü ilk parası tek başına bir bloktur; yani $k = 1$ olmaz. $k = 2$ için her satır işe yarar: ABAB, BAAB'ye ve sonra AABB'ye gider; ABBA, BBAA'ya gider; BAAB, AABB'ye gider; BABA, ABBA'ya ve sonra BBAA'ya gider. $k = 3$ için her satır bir hamlede işe yarar. $k = 4$ için ABAB, BABA'ya gider, sonra yine ABAB'ye döner ve bu sonsuza kadar sürer, yani $k = 4$ olmaz. Dolayısıyla iyi değerler $k = 2$ ve $k = 3$'tür; bunlar @prop:mono-oslo içindeki $n \le k \le \lceil 3n/2 \rceil = 3$ değerleridir.
 :::
 
 ::: solution exr:mono-process-code
-Her $n$ için, `Total`'ın yaptığı gibi $2^n$ başlangıcın üzerinde döngü kurun ve `Steps` değerinin en büyüğünü ve ona ulaşan başlangıçları saklayın. Program en büyük değeri $n(n + 1)/2$ olarak bulur ve ona tek bir başlangıç ulaşır: H, TH, THH, TTHH, TTHHH, TTTHHH ve böyle devam eder; $\lfloor n/2 \rfloor$ tane T'nin ardından $\lceil n/2 \rceil$ tane H gelir. Beşgen için, bileşenleri $-4$ ile 4 arasında olan en uzun koşu, hep ilk negatif sayıda, 36 adım sürer. Yirmi başlangıç bunu verir; bunlar arasında $S = 1$ ve $f = 226$ olan $4, 4, 1, -4, -4$ vardır, bu yüzden @prop:mono-pentagon sınırı 113 adımdır.
+Her $n$ için, `Total`'ın yaptığı gibi $2^n$ başlangıcın üzerinde döngü kurun ve `Steps` değerinin en büyüğünü ve ona ulaşan başlangıçları saklayın. Program en büyük değeri $n(n + 1)/2$ olarak bulur ve ona tek bir başlangıç ulaşır: H, TH, THH, TTHH, TTHHH, TTTHHH ve böyle devam eder; $\lfloor n/2 \rfloor$ tane T'nin ardından $\lceil n/2 \rceil$ tane H gelir. Beşgen için, bileşenleri $-4$'ten $4$'e kadar olan en uzun koşu, hep ilk negatif sayıda, 36 adım sürer. Yirmi başlangıç bunu verir; bunlar arasında $S = 1$ ve $f = 226$ olan $4, 4, 1, -4, -4$ vardır, bu yüzden @prop:mono-pentagon sınırı 113 adımdır.
 :::
 
 ::: solution exr:mono-lean
@@ -101,8 +101,8 @@ Köşeleri $m$ modülünde numaralayın ve adım 0 köşesinde işlesin; $x_0 = 
 
 - $-1$, $0$, $1$ köşelerinin hiçbirini ya da üçünü birden içeren bir yay toplamını korur, çünkü $y - 2y + y = 0$.
 - $\{0\}$ yayının toplamı önce $y$, sonra $-y$'dir; mutlak değerleri aynıdır.
-- $1 \le j \le m - 2$ için, 0'dan $j$'ye giden yay ile 1'den $j$'ye giden yay toplamlarını değiştirir. 1'den $j$'ye köşelerin toplamı $R$ ise, önce bunlar $y + R$ ve $R$'dir; sonra $-y + (R + y) = R$ ve $R + y$ olur.
-- Aynı biçimde, 0'da biten ve $-1$'i içeren yaylar, 0 köşesi olmayan aynı yaylarla toplamlarını değiştirir.
+- $1 \le j \le m - 2$ için, 0'dan $j$'ye giden yay ile 1'den $j$'ye giden yay toplamlarını birbiriyle değiş tokuş eder. 1'den $j$'ye köşelerin toplamı $R$ ise, önce bunlar $y + R$ ve $R$'dir; sonra $-y + (R + y) = R$ ve $R + y$ olur.
+- Aynı biçimde, 0'da biten ve $-1$'i içeren yaylar, 0 köşesi olmayan aynı yaylarla toplamlarını değiş tokuş eder.
 - 0 dışındaki bütün köşelerin yayı hem $-1$'i hem $1$'i içerir, 0'ı içermez; toplamı $S - y$'den $S - y + 2y = S + y$'ye gider.
 
 Her yay bu gruplardan tam olarak birindedir, bu yüzden mutlak değerler önce ve sonra aynıdır; yalnızca $\lvert S - y \rvert = S - y$ değeri $\lvert S + y \rvert$ olur. Yani $g$, $(S - y) - \lvert S + y \rvert$ kadar azalır. $S + y \ge 0$ ise bu $-2y \ge 2$'dir, $S + y < 0$ ise $2S \ge 2$'dir. $g$ bir doğal sayı olduğu için süreç @thm:mono-stops ile durur.

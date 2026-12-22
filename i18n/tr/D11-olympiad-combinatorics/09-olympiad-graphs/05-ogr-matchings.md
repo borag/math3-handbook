@@ -60,7 +60,7 @@ Fitch Cheney kuralı gösterilen kartların 24 sıralamasından yalnızca 6'sın
 
 ## Ders programları
 
-Bir okulda öğretmenler ve sınıflar vardır ve her öğretmen, her biri bir sınıfa olmak üzere bir ders listesi vermelidir. Bir ders saatinde bir öğretmen en çok bir ders verir ve bir sınıfın en çok bir dersi olur. Öğretmenleri ve sınıfları iki parçalı bir çoklu çizgenin iki tarafı olarak alın ve her ders için bir ayrıt çizin. Bir öğretmenin bir sınıfla iki dersi, aynı çift arasındaki iki ayrıttır. O zaman bir ders saati bir eşlemedir ve $k$ ders saatlik bir program, ayrıtları $k$ eşlemeye ayırır.
+Bir okulda öğretmenler ve sınıflar vardır ve her öğretmen, her biri bir sınıfa olmak üzere bir ders listesi vermelidir. Bir ders saatinde bir öğretmen en çok bir ders verir ve bir sınıfın en çok bir dersi olur. Öğretmenleri ve sınıfları iki parçalı bir çoklu çizgenin iki tarafı olarak alın ve her ders için bir ayrıt çizin. Bir öğretmenin bir sınıfla iki dersi, aynı iki köşe arasındaki iki ayrıttır. O zaman bir ders saati bir eşlemedir ve $k$ ders saatlik bir program, ayrıtları $k$ eşlemeye ayırır.
 
 $k$ dersi olan bir öğretmenin en az $k$ ders saatine ihtiyacı vardır. $G$ çoklu çizgesinin en büyük derecesine $\Delta(G)$ deyin. Cevap, $\Delta(G)$ ders saatinin her zaman yettiğidir.
 
@@ -83,7 +83,7 @@ Sol: üç öğretmen $t_1, t_2, t_3$ ve üç sınıf $c_1, c_2, c_3$; 8 dersin h
 D. Kőnig düzenli durumu 1916'da ispatladı [@konig1916]. D1'de aynı eşlemeler bir Latin dikdörtgenini bir Latin karesine tamamlar (@exr:match-latin-square) ve D1 Bölüm 13'teki ayrıt boyamaları iki parçalı olmak zorunda olmayan çizgeleri ele alır. İşte bir kullanım daha.
 
 ::: example ex:ogr-rooks (İşaretli hücrelerde kaleler)
-$n \times n$ bir tahtada bazı hücreler işaretlidir; her satırda ve her sütunda tam olarak $k \ge 1$ işaretli hücre vardır. O zaman işaretli hücreler, her biri $n$ hücreli $k$ kümeye ayrılır ve her kümede her satırdan ve her sütundan bir hücre vardır. Böylece işaretli hücrelere, aynı satırda ya da sütunda ikisi bulunmayacak biçimde $n$ kale yerleştirilebilir. Satırları ve sütunları iki taraf olarak alın ve bir satırı, ortak hücreleri işaretliyse bir sütunla birleştirin. Çizge $k$-düzenlidir ve @prop:ogr-timetable onu $k$ mükemmel eşlemeye ayırır. Mükemmel bir eşleme her satırda, hepsi farklı sütunlarda olacak biçimde bir işaretli hücre seçer.
+$n \times n$ bir tahtada bazı hücreler işaretlidir; her satırda ve her sütunda tam olarak $k \ge 1$ işaretli hücre vardır. O zaman işaretli hücreler, her biri $n$ hücreli $k$ kümeye ayrılır ve her kümede her satırdan ve her sütundan bir hücre vardır. Böylece işaretli hücrelere, hiçbir ikisi aynı satırda ya da aynı sütunda olmayacak biçimde $n$ kale yerleştirilebilir. Satırları ve sütunları iki taraf olarak alın ve bir satırı, ortak hücreleri işaretliyse bir sütunla birleştirin. Çizge $k$-düzenlidir ve @prop:ogr-timetable onu $k$ mükemmel eşlemeye ayırır. Mükemmel bir eşleme her satırda, hepsi farklı sütunlarda olacak biçimde bir işaretli hücre seçer.
 :::
 
 ::: check chk:ogr-matchings

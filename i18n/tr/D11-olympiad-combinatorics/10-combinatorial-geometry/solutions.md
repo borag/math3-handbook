@@ -32,7 +32,7 @@ reviewed_by: ""
 1. $10 - 3 = 7$ köşegen ve $10 - 2 = 8$ üçgen.
 2. Beş: her köşe için bir tane, iki köşegen o köşeden başlar.
 3. $v_1$ köşesini birinci renkle, sonra $v_2, v_3, v_4, v_5, v_6$ köşelerini sırayla ikinci, üçüncü, ikinci, üçüncü ve ikinci renkle boyayın. Sınıflarda 1, 3 ve 2 köşe vardır. $v_1$ köşesindeki bir nöbetçi altıgenin tamamını görür.
-4. Yaylar $3, 3, 6$: evet, iki eşit tek yay vardır. Yaylar $2, 2, 8$: hayır, tek yay yoktur, bu yüzden hiçbir kenar iyi değildir. Yaylar $1, 5, 6$: hayır, iki iyi kenarın uzunlukları farklıdır.
+4. Yaylar $3, 3, 6$: evet, iki yay eşittir ve tek sayıdır. Yaylar $2, 2, 8$: hayır, tek sayı olan yay yoktur, bu yüzden hiçbir kenar iyi değildir. Yaylar $1, 5, 6$: hayır, iki iyi kenarın uzunlukları farklıdır.
 :::
 
 ::: answer chk:cgeo-lattice
@@ -69,7 +69,7 @@ Bütün kenarlar kafes doğruları üzerindedir, bu yüzden uzunluğu $\ell$ ola
 ::: solution exr:cgeo-comb-small
 (a) @thm:cgeo-art-gallery gereğince $\lfloor 4/3 \rfloor = \lfloor 5/3 \rfloor = 1$ nöbetçi yeter. İspatta nöbetçi, en küçük renk sınıfının bir köşesinde durur ve bu köşe her üçgenin içindedir.
 
-(b) @fig:cgeo-gallery içindeki tarağı iki dişle alın: köşeler $(0, 0)$, $(4, 0)$, $(4, 3)$, $(3, 0.2)$, $(1, 0.2)$, $(0, 3)$. $(0, 3)$ ucunu gören bir nokta sol dişin içinde ya da hemen altında yer alır. $(4, 3)$ ucunu gören bir nokta da sağ dişin içinde ya da hemen altında yer alır. Taban o kadar incedir ki bu iki kısım birleşmez, bu yüzden tek bir nöbetçi iki ucu birden göremez.
+(b) @fig:cgeo-gallery içindeki tarağı iki dişle alın: köşeler $(0, 0)$, $(4, 0)$, $(4, 3)$, $(3, 0.2)$, $(1, 0.2)$, $(0, 3)$. $(0, 3)$ ucunu gören bir nokta sol dişin içinde ya da hemen altında yer alır. $(4, 3)$ ucunu gören bir nokta da sağ dişin içinde ya da hemen altında yer alır. Taban o kadar incedir ki bu iki kısım kesişmez, bu yüzden tek bir nöbetçi iki ucu birden göremez.
 :::
 
 ::: solution exr:cgeo-convex-count
@@ -77,11 +77,11 @@ Bütün kenarlar kafes doğruları üzerindedir, bu yüzden uzunluğu $\ell$ ola
 :::
 
 ::: solution exr:cgeo-two-colour-regions
-Her doğruya bir yön verin. Bir $R$ bölgesi için $c(R)$, $R$'yi solunda bulunduran doğruların sayısı olsun. Bir bölge her doğrunun bir tarafında yer aldığı için bu iyi tanımlıdır. $c(R)$ çiftse $R$'yi birinci renge, tekse ikinci renge boyayın. Ortak kenarı pozitif uzunlukta olan iki bölge, bu kenarı taşıyan doğrunun farklı taraflarında yer alır. Ortak kenarın içinden başka hiçbir doğru geçmediği için öteki her doğrunun aynı tarafında yer alırlar. Bu yüzden $c$ değerleri bir farklıdır ve renkleri farklıdır.
+Her doğruya bir yön verin. Bir $R$ bölgesi için $c(R)$, $R$'yi solunda bulunduran doğruların sayısı olsun. Bir bölge her doğrunun bir tarafında yer aldığı için bu iyi tanımlıdır. $c(R)$ çiftse $R$'yi birinci renge, tek sayıysa ikinci renge boyayın. Ortak kenarı pozitif uzunlukta olan iki bölge, bu kenarı taşıyan doğrunun farklı taraflarında yer alır. Ortak kenarın içinden başka hiçbir doğru geçmediği için öteki her doğrunun aynı tarafında yer alırlar. Bu yüzden $c$ değerleri bir farklıdır ve renkleri farklıdır.
 :::
 
 ::: solution exr:cgeo-halving-count
-Bir $q$ noktası ve özel olmayan bir yön alın. $q$ üzerinden geçen doğrunun solunda $j$ nokta olsun. @lem:cgeo-turn ispatındaki gibi yönü $180°$ döndürün. Soldaki sayı $j$'den $n - 1 - j$'ye birer birimlik adımlarla gider. $\frac{n-2}{2}$ ve $\frac{n}{2}$ sayıları $j$ ile $n - 1 - j$ arasında yer alır, bu yüzden sayı bir an için bu ikisi arasında değişir. O anda doğru $q$ ve ikinci bir $r$ noktasından geçer, öteki $n - 2$ nokta da $\frac{n-2}{2}$ ve $\frac{n-2}{2}$ olarak ayrılır. Yani $qr$ doğrusu $q$ üzerinden geçen bir yarılayan doğrudur.
+Bir $q$ noktası ve özel olmayan bir yön alın. $q$ üzerinden geçen doğrunun solunda $j$ nokta olsun. @lem:cgeo-turn ispatındaki gibi yönü $180°$ döndürün. Soldaki sayı $j$'den $n - 1 - j$'ye birer birimlik adımlarla gider. $\frac{n-2}{2}$ ve $\frac{n}{2}$ sayıları $j$ ile $n - 1 - j$ arasında yer alır, bu yüzden bir anda sayı bu ikisinin birinden öbürüne geçer. O anda doğru $q$ ve ikinci bir $r$ noktasından geçer, öteki $n - 2$ nokta da $\frac{n-2}{2}$ ve $\frac{n-2}{2}$ olarak ayrılır. Yani $qr$ doğrusu $q$ üzerinden geçen bir yarılayan doğrudur.
 
 $n$ noktanın her biri bir yarılayan doğru üzerindedir ve her yarılayan doğru tam olarak iki noktadan geçer. Bu yüzden en az $n/2$ yarılayan doğru vardır.
 :::
@@ -111,11 +111,11 @@ Bir kafes üçgeninin eşkenar olduğunu ve kenarının $s$ olduğunu varsayın.
 ::: solution exr:cgeo-isosceles-small
 Köşeleri $0, \dots, 7$ diye numaralandırın.
 
-(a) Yayların toplamı 8'dir ve iyi-ikiz bir üçgenin iki eşit tek yayı vardır. Bu yüzden yaylar $1, 1, 6$ ya da $3, 3, 2$ olur.
+(a) Yayların toplamı 8'dir ve iyi-ikiz bir üçgenin eşit ve tek sayı olan iki yayı vardır. Bu yüzden yaylar $1, 1, 6$ ya da $3, 3, 2$ olur.
 
 (b) Yayları $3, 3, 2$ olan $0, 3, 6$ üçgenini alın. $0 2$ ve $3 5$ köşegenlerini ekleyin. $0 1 2$, $3 4 5$ ve $6 7 0$ üçgenlerinin yayları $1, 1, 6$'dır. $0 3 6$ ile birlikte bu 4 iyi-ikiz üçgen verir ve ayrışım $0 3$, $3 6$, $6 0$, $0 2$, $3 5$ olmak üzere 5 köşegen kullanır.
 
-(c) $0 1 2$, $2 3 4$, $4 5 6$, $6 7 0$ üçgenlerini $0 2$, $2 4$, $4 6$, $6 0$ köşegenleriyle kesin ve $0 2 4 6$ karesini $0 4$ köşegeniyle kesin. Sınırdaki dört üçgen iyi-ikizdir ve karedeki ikisinin yayları $2, 2, 4$'tür. Sekizgenin 132 ayrışımının tümü üzerinde yapılan bir bilgisayar taraması, dört iyi-ikiz üçgeni olan 36 ayrışım bulur; daha fazlasını içeren ayrışım yoktur.
+(c) $0 1 2$, $2 3 4$, $4 5 6$, $6 7 0$ üçgenlerini $0 2$, $2 4$, $4 6$, $6 0$ köşegenleriyle ayırın ve $0 2 4 6$ karesini $0 4$ köşegeniyle kesin. Sınırdaki dört üçgen iyi-ikizdir ve karedeki ikisinin yayları $2, 2, 4$'tür. Sekizgenin 132 ayrışımının tümü üzerinde yapılan bir bilgisayar taraması, dört iyi-ikiz üçgeni olan 36 ayrışım bulur; daha fazlasını içeren ayrışım yoktur.
 :::
 
 ::: solution exr:cgeo-pick-cases
@@ -147,9 +147,9 @@ Alt zincir için $j$ üzerinde tümevarım kullanın. En son okunan noktanın $x
 :::
 
 ::: hint exr:cgeo-circle-three
-Örtünün komşu iki köşesi $A$ ve $B$'yi alın, böylece öteki bütün noktalar $AB$ doğrusunun bir tarafında yer alır. Öteki her $C$ noktası için $ACB$ açısına bakın. Bu $2n + 1$ açının farklı olduğunu ve $D$'nin, ancak ve ancak $ADB$ açısı $ACB$ açısından büyükse $A$, $B$, $C$ üzerinden geçen çemberin içinde olduğunu gösterin. Ortadaki açıya sahip $C$ noktasını alın.
+Örtünün komşu iki köşesi $A$ ve $B$'yi alın, böylece öteki bütün noktalar $AB$ doğrusunun bir tarafında yer alır. Öteki her $C$ noktası için $ACB$ açısına bakın. Bu $2n + 1$ açının birbirinden farklı olduğunu ve $D$'nin, ancak ve ancak $ADB$ açısı $ACB$ açısından büyükse $A$, $B$, $C$ üzerinden geçen çemberin içinde olduğunu gösterin. Ortadaki açıya sahip $C$ noktasını alın.
 :::
 
 ::: hint exr:cgeo-lines-triangles
-Bir $\ell$ doğrusu sabitleyin. Öteki iki doğrunun kesişim noktaları arasından $\ell$'ye en yakın olan bir $P$ noktası alın. $P$ üzerinden geçen iki doğru, $\ell$ ile birlikte bir üçgen keser. Bu üçgenin içine giren bir doğrunun daha yakın bir kesişim noktası yaratacağını gösterin. Sayım için her üçgenin üç kenarı olduğunu not edin.
+Bir $\ell$ doğrusu sabitleyin. Öteki doğrulardan herhangi ikisinin kesişim noktaları arasından $\ell$'ye en yakın olan bir $P$ noktası alın. $P$ üzerinden geçen iki doğru, $\ell$ ile birlikte bir üçgen ayırır. Bu üçgenin içine giren bir doğrunun daha yakın bir kesişim noktası yaratacağını gösterin. Sayım için her üçgenin üç kenarı olduğunu not edin.
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 1. @ex:cons-kings içindeki her blokta en çok bir şah vardır. 16 blok ve 16 şah var, bu yüzden hiçbir blok boş değildir ve her blokta tam olarak bir şah vardır.
 2. $n = 9$ için $\lfloor \sqrt{8} \rfloor = 2$, $n = 10$ için 3, $n = 17$ için 4 bulunur.
 3. 0\. satır $0 \cdot 2 + 0$ olduğundan kalesi 0. sütundadır. 1, 2 ve 3. satırların kaleleri 2, 1 ve 3. sütunlardadır. 0 ve 1. satırlar 0 ve 2. sütunlarda, 1 ve 2. satırlar 2 ve 1. sütunlarda, 2 ve 3. satırlar 1 ve 3. sütunlarda kale tutar. Bu ikililerin her biri $\{0, 1\}$, $\{1, 2\}$ ve $\{2, 3\}$ sütun ikililerinin her biriyle kesişir.
-4. Sütun blokları, 1. sütunun yanındaki 2 ile $k^2 + 1$ arasındaki sütunlardır. Bunlar yalnızca $k^2 + 1 \le n$ olduğunda vardır.
+4. Sütun blokları, 1. sütunun yanındaki 2'den $k^2 + 1$'e kadar olan sütunlardır. Bunlar yalnızca $k^2 + 1 \le n$ olduğunda vardır.
 :::
 
 ::: answer chk:cons-induction
@@ -26,12 +26,12 @@ reviewed_by: ""
 ::: answer chk:cons-greedy
 1. $\frac{3}{7} = \frac{1}{3} + \frac{1}{11} + \frac{1}{231}$. $\frac{1}{3}$'ten sonra kalan $\frac{2}{21}$, $\frac{1}{11}$'den sonra kalan $\frac{1}{231}$'dir.
 2. $n = 1$ için $\frac{1}{n} \le \frac{p}{q}$ eşitsizliği $p \ge q$ demek olurdu. Ama $p < q$.
-3. Tutar 6'dır. Açgözlü yöntem $4 + 1 + 1$ öder ama $3 + 3$ iki madenî para kullanır. 1 ile 5 arasındaki tutarlar için açgözlü ödemeler $1$, $1 + 1$, $3$, $4$, $4 + 1$ en iyisidir.
+3. Tutar 6'dır. Açgözlü yöntem $4 + 1 + 1$ öder ama $3 + 3$ iki madenî para kullanır. 1'den 5'e kadar olan tutarlar için açgözlü ödemeler $1$, $1 + 1$, $3$, $4$, $4 + 1$ en iyisidir.
 4. Köşeleri döngü boyunca $v_1, \dots, v_6$ diye numaralayın. $v_1$'i seçin: bu, $v_6, v_1, v_2$'yi siler ve $v_3 v_4 v_5$ yolunu bırakır. Sonra $v_4$'ü seçmek 2 büyüklüğünde bir küme, önce $v_3$'ü sonra $v_5$'i seçmek 3 büyüklüğünde bir küme verir. Sınır $6/3 = 2$ vaat eder.
 :::
 
 ::: answer chk:cons-algorithms
-1. $B_j$ içindeki bir madenî paraya $2^{6-j}$ ağırlığını verin. tür 1 bir hamle $2^{6-j}$ ağırlığını alır ve $2 \cdot 2^{5-j}$ ekler, bu yüzden toplam ağırlık değişmez. Başlangıçta $32 + 16 + 8 + 4 + 2 + 1 = 63$'tür ve $B_6$ içindeki her madenî paranın ağırlığı 1'dir.
+1. $B_j$ içindeki bir madenî paraya $2^{6-j}$ ağırlığını verin. Tür 1 bir hamle $2^{6-j}$ ağırlığını alır ve $2 \cdot 2^{5-j}$ ekler, bu yüzden toplam ağırlık değişmez. Başlangıçta $32 + 16 + 8 + 4 + 2 + 1 = 63$'tür ve $B_6$ içindeki her madenî paranın ağırlığı 1'dir.
 2. $(2, 0, 0) \to (1, 2, 0) \to (1, 1, 2) \to (1, 0, 4) \to (0, 4, 0)$. Son adım, birinci kutudaki tür 2 hamledir.
 3. 100 toplamı 3'e bölündüğünde kalan 1 olur. Bu yüzden 0 ve 1 kalanlı kutuları adlandırır ve üçüncü kutu 2 kalanlı kutudur.
 4. $z$ kartı $Z$ içindedir ve @lem:cons-change, $z - 1$'i $Y$ içine, $z + 1$'i $X$ içine koyar.
@@ -47,11 +47,11 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:cons-kings-seven
-Cevap 16'dır. $r$ ve $c$ değerleri $\{1, 3, 5, 7\}$ içinde olan $(r, c)$ hücrelerine şah koyun. Bu hücrelerden herhangi ikisi bir satırda ya da sütunda en az 2 farklıdır, bu yüzden hiçbir iki şah birbirine saldırmaz. Sınır için tahtayı şu parçalara bölün: 1 ile 6 arasındaki satır ve sütunlarda dokuz $2 \times 2$ blok, 7. sütunda üç $1 \times 2$ parça, 7. satırda üç $2 \times 1$ parça ve tek hücre $(7, 7)$. Bunlar 16 parçadır. Bir parçanın herhangi iki hücresi birbirine değer, bu yüzden her parçada en çok bir şah vardır.
+Cevap 16'dır. $r$ ve $c$ değerleri $\{1, 3, 5, 7\}$ içinde olan $(r, c)$ hücrelerine şah koyun. Bu hücrelerden herhangi ikisi bir satırda ya da sütunda en az 2 farklıdır, bu yüzden hiçbir iki şah birbirine saldırmaz. Sınır için tahtayı şu parçalara bölün: 1'den 6'ya kadar olan satır ve sütunlarda dokuz $2 \times 2$ blok, 7. sütunda üç $1 \times 2$ parça, 7. satırda üç $2 \times 1$ parça ve tek hücre $(7, 7)$. Bunlar 16 parçadır. Bir parçanın herhangi iki hücresi birbirine değer, bu yüzden her parçada en çok bir şah vardır.
 :::
 
 ::: solution exr:cons-rooks-small
-(a) Satırları ve sütunları 1'den başlayarak numaralayın. 1 ile 6 arasındaki satırların kalelerini 1, 3, 5, 2, 4, 6. sütunlara koyun. Ardışık üç satır $\{1, 3, 5\}$, $\{3, 5, 2\}$, $\{5, 2, 4\}$ ya da $\{2, 4, 6\}$ sütunlarını tutar. Bu kümelerin her biri $\{1, 2, 3\}$, $\{2, 3, 4\}$, $\{3, 4, 5\}$ ve $\{4, 5, 6\}$ sütun bloklarının her biriyle kesişir.
+(a) Satırları ve sütunları 1'den başlayarak numaralayın. 1'den 6'ya kadar olan satırların kalelerini 1, 3, 5, 2, 4, 6. sütunlara koyun. Ardışık üç satır $\{1, 3, 5\}$, $\{3, 5, 2\}$, $\{5, 2, 4\}$ ya da $\{2, 4, 6\}$ sütunlarını tutar. Bu kümelerin her biri $\{1, 2, 3\}$, $\{2, 3, 4\}$, $\{3, 4, 5\}$ ve $\{4, 5, 6\}$ sütun bloklarının her biriyle kesişir.
 
 (b) Ardışık üç satır, üç farklı sütunda üç kale tutar. Üç sütunluk bir blok yalnızca iki sütun bırakır, bu yüzden üç kaleden biri blok içindedir.
 
@@ -77,7 +77,7 @@ $\frac{3}{7} = \frac{1}{3} + \frac{1}{11} + \frac{1}{231}$, @chk:cons-greedy iç
 :::
 
 ::: solution exr:cons-coins-seven
-Tutar 14'tür. Açgözlü yöntem beş madenî parayla $10 + 1 + 1 + 1 + 1$ öder, $7 + 7$ ise ikisini kullanır. Daha küçük $a$ tutarları için açgözlü yöntem en iyisidir. $a < 7$ ise yalnızca 1'lik madenî paralar uyar. $7 \le a \le 9$ ise bir ödeme en çok bir 7'lik kullanır ve açgözlü yöntem de bir tane kullanır, bu yüzden en iyisidir. $10 \le a \le 13$ ise açgözlü yöntem $a - 9$ madenî para kullanır. 10'luk madenî para olmayan bir ödeme en çok bir 7'lik, dolayısıyla en az $1 + (a - 7) = a - 6$ madenî para kullanır ve bu daha fazladır.
+Tutar 14'tür. Açgözlü yöntem beş madenî parayla $10 + 1 + 1 + 1 + 1$ öder, $7 + 7$ ise iki madenî para kullanır. Daha küçük $a$ tutarları için açgözlü yöntem en iyisidir. $a < 7$ ise yalnızca 1'lik madenî paralar sığar. $7 \le a \le 9$ ise bir ödeme en çok bir 7'lik kullanır ve açgözlü yöntem de bir tane kullanır, bu yüzden en iyisidir. $10 \le a \le 13$ ise açgözlü yöntem $a - 9$ madenî para kullanır. 10'luk madenî para olmayan bir ödeme en çok bir 7'lik, dolayısıyla en az $1 + (a - 7) = a - 6$ madenî para kullanır ve bu daha fazladır.
 :::
 
 ::: solution exr:cons-gray-formula
@@ -129,7 +129,7 @@ Cevap $4m^2$'dir. @prop:cons-stones ispatı, sayılar değiştirilerek aynen iş
 :::
 
 ::: solution exr:cons-japanese-four
-(a) Kırmızı daireler 1 ile 4 arasındaki satırlarda 1, 1, 3, 1. sıralardadır. Bir yol, 1'den başlayan ve her adımda 0 ya da 1 artan sıralarıyla verilir. $1111$, $1112$, $1122$, $1123$, $1222$, $1223$, $1233$, $1234$ yollarında sırasıyla 3, 2, 2, 2, 1, 1, 2, 2 kırmızı daire vardır. Yani en iyi yolda 3 vardır.
+(a) Kırmızı daireler 1'den 4'e kadar olan satırlarda sırasıyla 1, 1, 3, 1. sıralardadır. Bir yol, 1'den başlayan ve her adımda 0 ya da 1 artan sıralarıyla verilir. $1111$, $1112$, $1122$, $1123$, $1222$, $1223$, $1233$, $1234$ yollarında sırasıyla 3, 2, 2, 2, 1, 1, 2, 2 kırmızı daire vardır. Yani en iyi yolda 3 vardır.
 
 (b) $S_1 = M_1 = 1$. Sonra $S_2 \ge 1 + 1 + 1 = 3$ ve $M_2 \ge 3/2$, yani $M_2 \ge 2$. Sonra $S_3 \ge 3 + 2 + 1 = 6$ ve $M_3 \ge 2$. Sonra $S_4 \ge 6 + 2 + 1 = 9$ ve $M_4 \ge 9/4$, yani $M_4 \ge 3$. Demek ki 4 satırlı her üçgenin 3 kırmızı daireli bir yolu vardır ve $n = 4$ için cevap $3 = \lfloor \log_2 4 \rfloor + 1$'dir.
 :::
@@ -163,5 +163,5 @@ Bir dizinin $w_1, w_2, \dots, w_{2^k}$ pencerelerini, $w_1 = 0 \dots 0$ ile baş
 :::
 
 ::: hint exr:cons-prefer-one
-Kurala göre hiçbir kelime iki kez görünmez. Önce, çalıştırmanın yalnızca son $k - 1$ harfi sıfır olduğunda durduğunu gösterin. Son $k - 1$ harf, tümü sıfır olmayan bir $u$ kelimesi oluşturuyorsa $u$ başlangıçta geçmez, bu yüzden $u$'nun her geçişinden önce bir harf vardır. $u$'nun geçişlerini ve $0u$, $1u$, $u0$, $u1$ kelimelerini sayın. Sonra kural $u0$'ı yalnızca $u1$ göründüğünde ekler. Yani bir $xu$ kelimesi eksikse ve $u$ tümüyle sıfır değilse $u0$ da eksiktir: yine sayın. Eksik kelime $10 \dots 0$ olana kadar bu adımı tekrarlayın. Çalıştırmanın sonunda $k - 1$ uzunluğundaki $0 \dots 0$ kelimesi, biri başta olmak üzere üç kez geçer, bu yüzden $10 \dots 0$ görünmüştür.
+Kurala göre hiçbir kelime iki kez görünmez. Önce, çalıştırmanın yalnızca son $k - 1$ harfi sıfır olduğunda durduğunu gösterin. Son $k - 1$ harf, tümü sıfır olmayan bir $u$ kelimesi oluşturuyorsa $u$ başlangıçta geçmez, bu yüzden $u$'nun her geçişinden önce bir harf vardır. $u$'nun geçişlerini ve $0u$, $1u$, $u0$, $u1$ kelimelerini sayın. Sonra kural $u0$'ı yalnızca $u1$ daha önce görünmüşse ekler. Yani bir $xu$ kelimesi eksikse ve $u$ tümüyle sıfır değilse $u0$ da eksiktir: yine sayın. Eksik kelime $10 \dots 0$ olana kadar bu adımı tekrarlayın. Çalıştırmanın sonunda $k - 1$ uzunluğundaki $0 \dots 0$ kelimesi, biri başta olmak üzere üç kez geçer, bu yüzden $10 \dots 0$ görünmüştür.
 :::

@@ -23,10 +23,10 @@ Bunun nedeni $a_i < a_j$ ve $c_i < c_j$ olmasıdır. Takas toplamı azaltır, bu
 ## Kırmızı ve mavi noktalar
 
 ::: example ex:xtr-putnam (Putnam 1979, Problem A4)
-Düzlemde, üçü bir doğru üzerinde olmayan $2n$ nokta veriliyor. Bunların $n$ tanesi kırmızı, $n$ tanesi mavidir. Her biri bir kırmızı noktayı bir mavi noktaya bağlayan ve ortak noktası olmayan $n$ doğru parçası bulunmak zorunda mı?
+Düzlemde, hiçbir üçü bir doğru üzerinde olmayan $2n$ nokta veriliyor. Bunların $n$ tanesi kırmızı, $n$ tanesi mavidir. Her biri bir kırmızı noktayı bir mavi noktaya bağlayan ve ortak noktası olmayan $n$ doğru parçası bulunmak zorunda mı?
 :::
 
-Problem 1979 Putnam yarışmasındandır [@alexanderson1985]. Her kırmızı noktayı bir mavi noktaya bağlayın ve her mavi noktayı bir kez kullanın. Böyle bir eşleştirmeye kırmızı noktaların mavi noktalarla bir [[matching|eşlemesi]] denir. $n!$ eşleme vardır ve biz iki doğru parçasının kesişmediği bir tanesini istiyoruz. Üç nokta bir doğru üzerinde olmadığından, bir eşlemenin iki doğru parçası yalnızca ikisinin de içinde kalan bir noktada buluşabilir. Bu yüzden “ortak nokta yok” demek “kesişme yok” demektir.
+Problem 1979 Putnam yarışmasındandır [@alexanderson1985]. Her kırmızı noktayı bir mavi noktaya bağlayın ve her mavi noktayı bir kez kullanın. Böyle bir eşleştirmeye kırmızı noktaların mavi noktalarla bir [[matching|eşlemesi]] denir. $n!$ eşleme vardır ve biz hiçbir iki doğru parçasının kesişmediği bir tanesini istiyoruz. Hiçbir üç nokta bir doğru üzerinde olmadığından, bir eşlemenin iki doğru parçası yalnızca ikisinin de içinde kalan bir noktada buluşabilir. Bu yüzden “ortak nokta yok” demek “kesişme yok” demektir.
 
 Doğal nicelik doğru parçalarının toplam uzunluğudur ve onarım @fig:xtr-uncross içindeki takastır.
 
@@ -35,7 +35,7 @@ Solda: $R_1$, $R_2$ kırmızı noktaları (dolu) $B_1$, $B_2$ mavi noktalarıyla
 :::
 
 ::: proposition prop:xtr-noncrossing (En kısa toplam uzunluklu eşlemede kesişme yoktur)
-Düzlemde üçü bir doğru üzerinde olmayan $n$ kırmızı ve $n$ mavi nokta bulunsun. Toplam uzunluğu en küçük olan bir eşlemede kesişen iki doğru parçası yoktur. Özel olarak @ex:xtr-putnam sorusunun cevabı evettir.
+Düzlemde hiçbir üçü bir doğru üzerinde olmayan $n$ kırmızı ve $n$ mavi nokta bulunsun. Toplam uzunluğu en küçük olan bir eşlemede kesişen iki doğru parçası yoktur. Özel olarak @ex:xtr-putnam sorusunun cevabı evettir.
 :::
 
 ::: proof
@@ -81,6 +81,6 @@ Beş kırmızı nokta (dolu) ve beş mavi nokta (boş). Solda: sürecin durduğu
 
 ::: check chk:xtr-arrangements
 1. $a = (1, 2, 3, 4)$ ve $b = (2, 3, 5, 7)$ için, $b$'nin bütün $c$ sıralamaları üzerinden $a_1 c_1 + \dots + a_4 c_4$ toplamının en küçük ve en büyük değerini bulun.
-2. Üçü bir doğru üzerinde olmayan, ikisi kırmızı ikisi mavi dört nokta bulun. Bu noktaların kesişmesiz ama en küçük olmayan bir eşlemesi olsun.
+2. Hiçbir üçü bir doğru üzerinde olmayan, ikisi kırmızı ikisi mavi dört nokta bulun. Bu noktaların kesişmesiz ama en küçük olmayan bir eşlemesi olsun.
 3. Bir takasta kesişme sayısı artabildiği hâlde, kesişme giderme süreci neden durur?
 :::

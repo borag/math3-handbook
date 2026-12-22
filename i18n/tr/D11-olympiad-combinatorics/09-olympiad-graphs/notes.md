@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-L. Rédei 1934'te her turnuvada bütün oyuncuların üzerinden geçen bir yol bulunduğunu ve bu tür yolların sayısının tek olduğunu ispatladı [@redei1934]. P. Camion 1959'da, bütün oyuncuların üzerinden geçen bir döngünün ancak ve ancak her oyuncunun diğer her oyuncuya ulaşabildiği durumda var olduğunu ekledi [@camion1959]. Bu sonuç @exr:ogr-camion ile ele alınır. H. G. Landau turnuvaları hayvan topluluklarındaki üstünlük düzeninin bir modeli olarak inceledi. 1953'te hangi sayı listelerinin bir turnuvanın puanları olduğunu buldu ve en büyük puana sahip oyuncunun bir kral olduğunu ispatladı [@landau1953]. Böyle bir oyuncu için kral adı daha sonra yaygınlaştı.
+L. Rédei 1934'te her turnuvada bütün oyuncuların üzerinden geçen bir yol bulunduğunu ve bu tür yolların sayısının tek sayı olduğunu ispatladı [@redei1934]. P. Camion 1959'da, bütün oyuncuların üzerinden geçen bir döngünün ancak ve ancak her oyuncunun diğer her oyuncuya ulaşabildiği durumda var olduğunu ekledi [@camion1959]. Bu sonuç @exr:ogr-camion ile ele alınır. H. G. Landau turnuvaları hayvan topluluklarındaki üstünlük düzeninin bir modeli olarak inceledi. 1953'te hangi sayı listelerinin bir turnuvanın puanları olduğunu buldu ve en büyük puana sahip oyuncunun bir kral olduğunu ispatladı [@landau1953]. Böyle bir oyuncu için kral adı daha sonra yaygınlaştı.
 
 @ex:ogr-knights içindeki dört at, eski bir bulmacadır ve çoğunlukla onu on altıncı yüzyılın başında soran P. Guarini'nin adıyla anılır. H. E. Dudeney, hamleleri açıp bir döngü hâline getirme yöntemini bulmaca kitaplarında yaygınlaştırdı.
 

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir lig usulü müsabakada her iki oyuncu bir kez karşılaşır ve içlerinden biri kazanır. Oyuncuları nokta olarak çizin ve her oyun için kazanandan kaybedene bir ok çizin. Sonuç bir turnuvadır: her iki oyuncu arasında tam olarak bir ok bulunan bir oyuncu kümesi. $u$, $v$'yi yendiğinde $u \to v$ yazarız. Bir $v$ oyuncusunun puanı $s(v)$, $v$'nin yendiği oyuncuların sayısıdır. Her oyun bir galibiyet verir, bu yüzden $n$ oyunculu bir turnuvanın puanları toplam $\binom{n}{2}$ eder.
+Bir lig usulü müsabakada herhangi iki oyuncu bir kez karşılaşır ve içlerinden biri kazanır. Oyuncuları nokta olarak çizin ve her oyun için kazanandan kaybedene bir ok çizin. Sonuç bir turnuvadır: herhangi iki oyuncu arasında tam olarak bir ok bulunan bir oyuncu kümesi. $u$, $v$'yi yendiğinde $u \to v$ yazarız. Bir $v$ oyuncusunun puanı $s(v)$, $v$'nin yendiği oyuncuların sayısıdır. Her oyun bir galibiyet verir, bu yüzden $n$ oyunculu bir turnuvanın puanları toplam $\binom{n}{2}$ eder.
 
 Bir ok için oyuncuların sırası önemlidir, bu yüzden bir turnuva D1'deki anlamda bir çizge değildir. Ama aynı fikirler işe yarar. Bu kısımda bir turnuvada yol, $v_1 \to v_2 \to \dots \to v_k$ olacak biçimde birbirinden farklı oyunculardan oluşan $v_1, v_2, \dots, v_k$ listesidir. Oklar izlenir. Her oyuncuyu içeren bir yol bir sıralamadır: içindeki her oyuncu bir sonrakini yener.
 
@@ -68,7 +68,7 @@ default:
 
 Döngü, yorumu doğru tutar: `lo` konumundaki oyuncu $v$'yi yener ve $v$, `hi` konumundaki oyuncuyu yener. Böylece arama, okların yön değiştirdiği bir yerde biter. Bütün sıralama en çok yaklaşık $n \log_2 n$ oyun kullanır. Bu, iyi bir sıralama yöntemiyle aynı mertebedir. Programın testleri yolu 2000 rastgele turnuva üzerinde kontrol eder.
 
-L. Rédei, @thm:ogr-redei teoremini 1934'te ispatladı ve daha fazlasını da ispatladı [@redei1934]: bütün oyuncuların üzerinden geçen yolların sayısı her zaman tektir. Testler bunu da en çok beş oyunculu her turnuva için kontrol eder. İspat daha zordur ve onu vermiyoruz. @fig:ogr-opening içindeki açılış turnuvasında $4, 0, 1, 2, 3, 5$ yolu, tek sayıda olan yollardan biridir.
+L. Rédei, @thm:ogr-redei teoremini 1934'te ispatladı ve daha fazlasını da ispatladı [@redei1934]: bütün oyuncuların üzerinden geçen yolların sayısı her zaman tek sayıdır. Testler bunu da en çok beş oyunculu her turnuva için kontrol eder. İspat daha zordur ve onu vermiyoruz. @fig:ogr-opening içindeki açılış turnuvasında $4, 0, 1, 2, 3, 5$ yolu, sayısı tek olan bu yollardan biridir.
 
 ## Krallar
 

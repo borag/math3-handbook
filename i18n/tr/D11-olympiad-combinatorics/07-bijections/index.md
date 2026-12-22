@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:bij-opening içindeki resmin solunda görüldüğü gibi, bir altıgeni birbirini kesmeyen üç köşegenle dört üçgene bölün. Her üçgenin içine bir nokta koyun ve bir kenarı paylaşan iki üçgenin noktalarını birleştirin. Taban kenarındaki üçgen köktür ve her üçgenin üstünde en çok iki komşusu vardır: biri sol kenarının karşısında, biri sağ kenarının karşısında. Böylece noktalar bir ikili ağaç oluşturur ve ağaç ortada yeniden çizilmiştir. Sağda aynı ağacın, D1 Bölüm 7'den tanıdığınız Dyck yolu var. Üç nesnenin her biri öbür ikisini geri verir, bu yüzden üç ailenin büyüklüğü aynıdır.
+@fig:bij-opening içindeki resmin solunda görüldüğü gibi, bir altıgeni birbirini kesmeyen üç köşegenle dört üçgene bölün. Her üçgenin içine bir nokta koyun ve bir kenarı paylaşan iki üçgenin noktalarını birleştirin. Taban kenarındaki üçgen köktür ve her üçgenin üstünde en çok iki komşusu vardır: biri sol kenarının öbür yanında, biri sağ kenarının öbür yanında. Böylece noktalar bir ikili ağaç oluşturur ve ağaç ortada yeniden çizilmiştir. Sağda aynı ağacın, D1 Bölüm 7'den tanıdığınız Dyck yolu var. Üç nesnenin her biri öbür ikisini geri verir, bu yüzden üç ailenin büyüklüğü aynıdır.
 
 ::: figure fig:bij-opening {fig=d11-bij-opening}
 Üç biçimde tek bir nesne. Solda: köşeleri 0'dan 5'e numaralı bir altıgenin üçgenlemesi ve üçgenlerin dual ağacı, kökü tabandaki üçgendedir. Ortada: dört düğümlü aynı ikili ağaç. Sağda: $w(T) = U \, w(L) \, D \, w(R)$ kuralıyla elde edilen Dyck yolu $UUDUDDUD$.

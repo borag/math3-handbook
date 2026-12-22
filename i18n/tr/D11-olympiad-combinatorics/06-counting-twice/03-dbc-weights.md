@@ -56,7 +56,7 @@ Aynı fikir sabit nokta ikililerini de sayar. $X(X - 1)$ sayısı, farklı sabit
 Ağırlıklar sabit noktalardan daha ilginç olabilir. Bir permütasyon, D1 Bölüm 8'deki [[cycle-decomposition|devir ayrışımı]] ile $\{1, \dots, n\}$ kümesini devirlere ayırır. Örneğin $\{1, \dots, 5\}$ kümesinin $2, 3, 1, 5, 4$ permütasyonunun $(1\,2\,3)$ ve $(4\,5)$ devirleri vardır.
 
 ::: example ex:dbc-cycles (Devir sayısının ortalaması)
-$c(\sigma)$, $\sigma$'nın devir sayısı olsun. $C$'nin $\sigma$'nın bir devri olduğu $(\sigma, C)$ ikililerini sayarız. $k$ sayıdan oluşan bir $S$ kümesini sabitleyin. $S$'yi tek bir devir olarak içeren permütasyonlar, $S$'nin $(k - 1)!$ biçimde yapılabilen bir devirli sıralaması ile diğer $n - k$ sayının herhangi bir permütasyonudur. Yani $S$, tam $(k - 1)! \, (n - k)!$ permütasyonun bir devridir. Büyüklüğü $k$ olan $\binom{n}{k}$ küme üzerinden, sonra $k$ üzerinden toplayın:
+$c(\sigma)$, $\sigma$'nın devir sayısı olsun. $C$'nin $\sigma$'nın bir devri olduğu $(\sigma, C)$ ikililerini sayarız. $k$ sayıdan oluşan bir $S$ kümesini sabitleyin. Devirlerinden biri $S$ olan permütasyonlar, $S$'nin $(k - 1)!$ biçimde yapılabilen bir devirli sıralaması ile diğer $n - k$ sayının herhangi bir permütasyonudur. Yani $S$, tam $(k - 1)! \, (n - k)!$ permütasyonun bir devridir. Büyüklüğü $k$ olan $\binom{n}{k}$ küme üzerinden, sonra $k$ üzerinden toplayın:
 $$ \sum_{\sigma} c(\sigma) = \sum_{k=1}^{n} \binom{n}{k} (k - 1)! \, (n - k)! = \sum_{k=1}^{n} \frac{n!}{k} = n! \Bigl( 1 + \frac12 + \dots + \frac1n \Bigr) . $$
 Yani rastgele bir permütasyonun ortalamada $1 + \frac12 + \dots + \frac1n$ devri vardır, bu da yaklaşık $\ln n$'dir. $n = 3$ için devirlerin sayısı $3 + 2 + 2 + 2 + 1 + 1 = 11 = 6 \cdot \frac{11}{6}$'dir.
 :::

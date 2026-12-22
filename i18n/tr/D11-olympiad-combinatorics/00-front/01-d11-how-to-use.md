@@ -41,9 +41,9 @@ F1'e ve D1'in okuma yollarında adı geçen kısımlarına ihtiyacınız var. Ö
 
 Her bölüm aynı kısımlardan oluşur.
 
-1. Bölümün çözdüğü bir şekil ve bir problem.
+1. Bir şekil ve bölümün çözdüğü bir problem.
 2. Hedefler: bölümden sonra neler yapabileceğiniz.
-3. Ön koşullar: bölümün kullandığı bu kitaptaki, F1'deki ve D1'deki bölümler.
+3. Ön koşullar: bölümün bu kitaptan, F1'den ve D1'den kullandığı bölümler.
 4. Kısımlar. Bir kısım, çözülmüş bir problemle başlar. Sonra yöntemi adlandırır, mümkün olduğunda bir teorem olarak belirtir ve artan sırayla daha fazla problem verir. Çözülmüş bir problemin çözümü önce aramayı gösterir: ne denedik, neden olmadı ve fikir nereden geldi. Sonra ispatı verir; ispat tam ve bir yarışmada yazacağınız biçimde yazılmıştır.
 5. Algoritmalar. Bazı kısımlar Go dilinde bir program verir; program küçük durumları hesaplar, bir tahmini kontrol eder ya da bir oyun oynar. Programlar kitabın kaynağındaki `examples/D11` klasöründedir ve onları kontrol eden testler vardır.
 6. “Lean'de” adlı kutular. Kitaptaki bazı teoremler Lean'de de ispatlanmıştır; Lean, bir ispatın her adımını kontrol eden bir bilgisayar programıdır. Bu kutuları atlayabilirsiniz. Bunları nasıl okuyacağınızı F1, Bölüm 12 öğretir.
@@ -74,11 +74,11 @@ Kitap F1 ve D1'in gösterimini kullanır. $\{1, 2, \dots, n\}$ kümesi $[n]$'dir
 
 ## Dört kesim
 
-Kesim I (Bölüm 1 ile 4 arası) düşünme yollarını verir: bir probleme nasıl başlanır, değişmezler, monovaryantlar ve ekstremal ilke. Kesim II (Bölüm 5 ile 7 arası) sayma argümanlarını verir: tam gücüyle güvercin yuvası ilkesi, geliş matrisleriyle iki yoldan sayma ve birebir eşlemeler. Kesim III (Bölüm 8 ile 10 arası) bu fikirleri üç tür yapıya uygular: tahtalar ve boyamaları, çizgeler ve düzlemdeki sonlu nokta kümeleri. Kesim IV (Bölüm 11 ve 12) kurmak ve oynamakla ilgilidir: bir sınırın keskin olduğunu gösteren yapılar ve kitabın ana sonucu olan Sprague-Grundy teoremiyle oyunlar.
+Kesim I (Bölüm 1-4) düşünme yollarını verir: bir probleme nasıl başlanır, değişmezler, monovaryantlar ve ekstremal ilke. Kesim II (Bölüm 5-7) sayma argümanlarını verir: tam gücüyle güvercin yuvası ilkesi, geliş matrisleriyle iki yoldan sayma ve birebir eşlemeler. Kesim III (Bölüm 8-10) bu fikirleri üç tür yapıya uygular: tahtalar ve boyamaları, çizgeler ve düzlemdeki sonlu nokta kümeleri. Kesim IV (Bölüm 11 ve 12) kurmak ve oynamakla ilgilidir: bir sınırın keskin olduğunu gösteren yapılar ve kitabın ana sonucu olan Sprague-Grundy teoremiyle oyunlar.
 
 ## Okuma yolları
 
-- Başarılı bir lise öğrencisi. F1'in şu bölümlerini okuyun: Bölüm 1 ile 3 arası (mantık ve ispat), Bölüm 7 (tümevarım), Bölüm 8 ve 9 (tam sayılar ve denklikler) ve Bölüm 10 (güvercin yuvası ilkesiyle birlikte sonlu ve sayılabilir kümeler). Sonra D1'in şu bölümlerini okuyun: Bölüm 1 ile 6 arası (sayma, binom katsayıları, güvercin yuvası ilkesi, içerme ve dışlama, indirgeme bağıntıları) ve Bölüm 9 ile 15 arası (çizgeler, ağaçlar, eşlemeler, boyamalar, Ramsey teorisi ve sonlu olasılık). Sonra bu kitabı sırayla okuyun. Bu bölümlerin hiçbiri analiz ya da doğrusal cebir gerektirmez.
+- Başarılı bir lise öğrencisi. F1'in şu bölümlerini okuyun: Bölüm 1-3 (mantık ve ispat), Bölüm 7 (tümevarım), Bölüm 8 ve 9 (tam sayılar ve denklikler) ve Bölüm 10 (güvercin yuvası ilkesiyle birlikte sonlu ve sayılabilir kümeler). Sonra D1'in şu bölümlerini okuyun: Bölüm 1-6 (sayma, binom katsayıları, güvercin yuvası ilkesi, içerme ve dışlama, indirgeme bağıntıları) ve Bölüm 9-15 (çizgeler, ağaçlar, eşlemeler, boyamalar, Ramsey teorisi ve sonlu olasılık). Sonra bu kitabı sırayla okuyun. Bu bölümlerin hiçbiri analiz ya da doğrusal cebir gerektirmez.
 - D1'i bitirmiş bir öğrenci. Bu kitabı sırayla okuyun. Bölüm 1'i hızlı okuyabilirsiniz ama alıştırmalarını yapın.
 - Bir haftalık bir eğitim kampı. Bölüm 2, 3, 4, 8 ve 12'yi her gün bir tane olacak biçimde okuyun ve iki ve üç yıldızlı alıştırmaları problem kâğıdı olarak kullanın.
 - Bu kitaptan sonra. T1 Temel Sayı Teorisi olimpiyatların sayı teorisini, G24 Olimpiyat Geometrisi de geometrisini verir. D2 Kombinatorik ve D3 Çizge Teorisi, Kesim II ve III'ü ikinci yıl düzeyinde sürdürür; D4 Olasılıksal Yöntem ise Bölüm 6'nın sayma argümanlarını sürdürür.

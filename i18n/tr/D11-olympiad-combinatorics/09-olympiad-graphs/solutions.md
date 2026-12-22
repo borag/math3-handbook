@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:ogr-models
-1. Yedi kişi: hayır, çünkü $7 \cdot 3 = 21$ tektir ve @eq:ogr-handshake çift bir toplam ister. Sekiz kişi: evet. Onları yuvarlak bir masaya oturtun ve her kişi iki yanındaki komşuyu ve tam karşısındaki kişiyi tanısın.
+1. Yedi kişi: hayır, çünkü $7 \cdot 3 = 21$ tek sayıdır ve @eq:ogr-handshake çift bir toplam ister. Sekiz kişi: evet. Onları yuvarlak bir masaya oturtun ve her kişi iki yanındaki komşuyu ve tam karşısındaki kişiyi tanısın.
 2. Çizge $K_6$'dır, bu yüzden kulübün $\binom{6}{2} = 15$ üyesi vardır ve her komitede $5$ üye bulunur.
 3. $(1, 2)$ ve $(2, 1)$ hücreleri. Merkezden yapılan her at hamlesi tahtanın dışına çıkar, bu yüzden merkezin hiç ayrıtı yoktur ve hiçbir at oraya giremez.
 4. Köşeleri sırayla $1, \dots, 6$ olan $C_6$ içinde 1 ve 4 köşeleri arasındaki uzaklık 3'tür. En küçük derece 2'dir ve bu, $(6 - 1)/2 = 2.5$'ten küçüktür, bu yüzden @prop:ogr-close uygulanmaz.
@@ -33,7 +33,7 @@ reviewed_by: ""
 1. Yola $a - b - c - d$ deyin. $a$'dan yürüyüş $ab = 1$, $bc = 2$, $cd = 3$ verir. $b$ köşesinde $1, 2$ etiketleri, $c$ köşesinde $2, 3$ etiketleri olur. $b$'den, örneğin $c$'ye doğru, ilk yürüyüş $bc = 1$ ve $cd = 2$ verir ve $d$'de durur. İkinci yürüyüş $b$'den başlar ve $ba = 3$ verir. O zaman $b$ köşesinde $1, 3$ etiketleri, $c$ köşesinde $1, 2$ etiketleri olur. İki etiketleme de koşulu sağlar.
 2. $K_3$'te her derece 2'dir, bu yüzden $A = \{1, 2, 3\}$ ve $B = \varnothing$ olur. $a - b - c$ yolu için $A = \{a, c\}$ ve $B = \{b\}$ alın. İki kümenin de içinde ayrıt yoktur, bu yüzden içerideki bütün dereceler 0'dır.
 3. $a = 1$ tek ve $b = 2$ çifttir, bu yüzden $v$, $B$'ye girer.
-4. $\deg(v)$ çiftse $a$ ile $b$'nin paritesi aynıdır ve ikisi de tek olabilir. O zaman $v$'nin her kümede tek sayıda komşusu olur.
+4. $\deg(v)$ çiftse $a$ ile $b$'nin paritesi aynıdır ve ikisi de tek sayı olabilir. O zaman $v$'nin her kümede tek sayıda komşusu olur.
 :::
 
 ::: answer chk:ogr-matchings
@@ -53,7 +53,7 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:ogr-regular-count
-(a) Derecelerin toplamı $3n$'dir ve çift olmalıdır, bu yüzden $n$ çifttir. Ayrıca $n \ge 4$'tür, çünkü bir köşenin üç komşusu olmalıdır. Her çift $n \ge 4$ için $C_n$ döngüsünü alın ve her köşeyi döngü üzerinde tam karşısındaki köşeyle birleştirin. O zaman her köşenin derecesi 3 olur. (b) Beşer kişi: hayır, çünkü $7 \cdot 5 = 35$ tektir. Dörder kişi: evet. Yedi kişiyi yuvarlak bir masaya oturtun ve herkes iki yanındaki komşu dışında herkesle el sıkışsın.
+(a) Derecelerin toplamı $3n$'dir ve çift olmalıdır, bu yüzden $n$ çifttir. Ayrıca $n \ge 4$'tür, çünkü bir köşenin üç komşusu olmalıdır. Her çift $n \ge 4$ için $C_n$ döngüsünü alın ve her köşeyi döngü üzerinde tam karşısındaki köşeyle birleştirin. O zaman her köşenin derecesi 3 olur. (b) Beşer kişi: hayır, çünkü $7 \cdot 5 = 35$ tek sayıdır. Dörder kişi: evet. Yedi kişiyi yuvarlak bir masaya oturtun ve herkes iki yanındaki komşu dışında herkesle el sıkışsın.
 :::
 
 ::: solution exr:ogr-insert-run
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ogr-label-small
-1, 2, 3, 4 köşeli $K_4$ için 1'den bir yürüyüş, 1 ile 5 arası etiketlerle $1 \to 2 \to 3 \to 1 \to 4 \to 2$'dir. Yürüyüş 2'de durur. Son ayrıt $3 4$, 3'ten yapılan bir yürüyüşle 6 etiketini alır. 1 köşesinde $1, 3, 4$ etiketleri, 2 köşesinde $1, 2, 5$, 3 köşesinde $2, 3, 6$, 4 köşesinde $4, 5, 6$ etiketleri vardır. Her küme iki ardışık sayı içerir. $C_5$ için bir yürüyüş, 1 ile 5 arası etiketlerle bütün döngüyü dolaşır. Her köşenin iki ardışık etiketi vardır, başlangıç köşesinde ise $1$ ve $5$ vardır.
+1, 2, 3, 4 köşeli $K_4$ için 1'den bir yürüyüş, 1'den 5'e kadar olan etiketlerle $1 \to 2 \to 3 \to 1 \to 4 \to 2$'dir. Yürüyüş 2'de durur. Son ayrıt $3 4$, 3'ten yapılan bir yürüyüşle 6 etiketini alır. 1 köşesinde $1, 3, 4$ etiketleri, 2 köşesinde $1, 2, 5$, 3 köşesinde $2, 3, 6$, 4 köşesinde $4, 5, 6$ etiketleri vardır. Her küme iki ardışık sayı içerir. $C_5$ için bir yürüyüş, 1'den 5'e kadar olan etiketlerle bütün döngüyü dolaşır. Her köşenin iki ardışık etiketi vardır, başlangıç köşesinde ise $1$ ve $5$ vardır.
 :::
 
 ::: solution exr:ogr-goodman-values
@@ -97,7 +97,7 @@ En küçük puanlı $k$ oyuncu kendi aralarında $\binom{k}{2}$ oyun oynar ve he
 :::
 
 ::: solution exr:ogr-gallai-odd
-$G^+$, yeni $w$ köşesiyle birlikte $G$ olsun. @thm:ogr-gallai-even gereğince köşeleri $A^+$ ve $B$ olarak bölünür ve her kümenin içindeki bütün dereceler çifttir. Kümelere $w \in A^+$ olacak biçimde ad verin ve $A = A^+ \setminus \{w\}$ alın. $B$ kümesi $w$'yi içermez, bu yüzden $B$'nin içindeki dereceler $G$'de ve $G^+$'da aynıdır ve çifttir. $u \in A$ köşesi $w$'ye birleşiktir, bu yüzden $G$'de $A$ içindeki derecesi, $G^+$'da $A^+$ içindeki derecesinden 1 eksiktir. Bu tektir.
+$G^+$, yeni $w$ köşesiyle birlikte $G$ olsun. @thm:ogr-gallai-even gereğince köşeleri $A^+$ ve $B$ olarak bölünür ve her kümenin içindeki bütün dereceler çifttir. Kümelere $w \in A^+$ olacak biçimde ad verin ve $A = A^+ \setminus \{w\}$ alın. $B$ kümesi $w$'yi içermez, bu yüzden $B$'nin içindeki dereceler $G$'de ve $G^+$'da aynıdır ve çifttir. $u \in A$ köşesi $w$'ye birleşiktir, bu yüzden $G$'de $A$ içindeki derecesi, $G^+$'da $A^+$ içindeki derecesinden 1 eksiktir, yani tek sayıdır.
 :::
 
 ::: solution exr:ogr-even-half
@@ -117,7 +117,7 @@ $G^+$, yeni $w$ köşesiyle birlikte $G$ olsun. @thm:ogr-gallai-even gereğince 
 :::
 
 ::: solution exr:ogr-random
-Kaba kuvvetle bir sayım, her turnuva için oyuncuların $5! = 120$ sırasını dener. Ortaya çıkan sayılar $1, 3, 5, 9, 11, 13$ ve $15$'tir, hepsi tektir ve en büyüğü 15'tir. Tam olarak 120 turnuvanın tek bir yolu vardır: bunlar geçişli turnuvalardır, beş oyuncunun her sıralaması için bir tane.
+Kaba kuvvetle bir sayım, her turnuva için oyuncuların $5! = 120$ sırasını dener. Ortaya çıkan sayılar $1, 3, 5, 9, 11, 13$ ve $15$'tir, hepsi tek sayıdır ve en büyüğü 15'tir. Tam olarak 120 turnuvanın tek bir yolu vardır: bunlar geçişli turnuvalardır, beş oyuncunun her sıralaması için bir tane.
 :::
 
 ::: hint exr:ogr-camion
@@ -127,7 +127,7 @@ Kaba kuvvetle bir sayım, her turnuva için oyuncuların $5! = 120$ sırasını 
 ::: solution exr:ogr-k4-free
 $n$ üzerinden üçer üçer tümevarım kullanın. $n \le 3$ için bir çizgenin en çok $\binom{n}{2} \le n^2/3$ ayrıtı vardır. $n \ge 4$ olsun. Çizgenin üçgeni yoksa @prop:ogr-triangle en çok $n^2/4$ ayrıt verir. Aksi hâlde bir $T$ üçgeni alın. Başka hiçbir köşe $T$'nin üç köşesine birden birleşik değildir, çünkü bu bir $K_4$ yapardı. Bu yüzden $T$'yi geri kalanla en çok $2(n - 3)$ ayrıt birleştirir ve $T$'nin içinde 3 ayrıt vardır. Geri kalanda $K_4$ yoktur ve en çok $(n - 3)^2/3$ ayrıt vardır. Toplamda
 $$ e \le \frac{(n - 3)^2}{3} + 2(n - 3) + 3 = \frac{n^2 - 6n + 9 + 6n - 18 + 9}{3} = \frac{n^2}{3} . $$
-$n = 3k$ için köşeleri $k$'şer köşeli üç kümeye bölün ve farklı kümelerdeki her iki köşeyi birleştirin. Bir $K_4$ için bir kümede iki köşe gerekirdi. Çizgenin $3k^2 = n^2/3$ ayrıtı vardır.
+$n = 3k$ için köşeleri $k$'şer köşeli üç kümeye bölün ve farklı kümelerdeki herhangi iki köşeyi birleştirin. Bir $K_4$ için bir kümede iki köşe gerekirdi. Çizgenin $3k^2 = n^2/3$ ayrıtı vardır.
 :::
 
 ::: solution exr:ogr-cards-general

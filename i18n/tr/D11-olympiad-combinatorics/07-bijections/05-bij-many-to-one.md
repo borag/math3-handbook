@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birebir olan bir $f \colon A \to B$ dönüşümü, yani bir birebir fonksiyon, $\lvert A \rvert \le \lvert B \rvert$ olduğunu ispatlar. $B$'nin bir elemanı $f$'nin değeri değilse $\lvert A \rvert < \lvert B \rvert$ olur. $k$'ye 1 olan bir dönüşüm, Kısım 1'deki gibi $\lvert A \rvert = k \lvert B \rvert$ olduğunu ispatlar. Birçok olimpiyat problemi iki sayımı karşılaştırmayı ya da daha büyük bir kümenin sabit bir kesrini oluşturan bir kümeyi saymayı ister. Bu iki tür dönüşüm bu problemlere iyi uyar. Dönüşümün birebir eşleme olması nadiren gerekir. Yalnızca, denetleyebileceğimiz bir biçimde bilgi kaybetmesi yeterlidir.
+Birebir olan bir $f \colon A \to B$ dönüşümü, yani bir birebir fonksiyon, $\lvert A \rvert \le \lvert B \rvert$ olduğunu ispatlar. $B$'nin en az bir elemanı $f$'nin değeri değilse $\lvert A \rvert < \lvert B \rvert$ olur. $k$'ye 1 olan bir dönüşüm, Kısım 1'deki gibi $\lvert A \rvert = k \lvert B \rvert$ olduğunu ispatlar. Birçok olimpiyat problemi iki sayımı karşılaştırmayı ya da daha büyük bir kümenin sabit bir kesrini oluşturan bir kümeyi saymayı ister. Bu iki tür dönüşüm bu problemlere iyi uyar. Dönüşümün birebir eşleme olması nadiren gerekir. Yalnızca, denetleyebileceğimiz bir biçimde bilgi kaybetmesi yeterlidir.
 
 ## Bir birebir fonksiyon
 
-IMO 1989 problemi, iki permütasyon kümesini karşılaştırır. $\{1, 2, \dots, 2n\}$ kümesinin iki sayısı, farkları $n$ ise eş olsun. Her sayının tek bir eşi vardır: $i = 1, \dots, n$ için $i$ ve $i + n$ eştir. Bir $(x_1, \dots, x_{2n})$ permütasyonunda iki komşu $x_i$, $x_{i+1}$ eşse bu permütasyon P özelliğine sahiptir.
+IMO 1989 problemi, iki permütasyon kümesini karşılaştırır. $\{1, 2, \dots, 2n\}$ kümesinin iki sayısı, farkları $n$ ise eş olsun. Her sayının tek bir eşi vardır: $i = 1, \dots, n$ için $i$ ve $i + n$ eştir. Bir $(x_1, \dots, x_{2n})$ permütasyonunda eş olan iki komşu $x_i$, $x_{i+1}$ varsa bu permütasyon P özelliğine sahiptir.
 
 ::: proposition prop:bij-imo1989 (IMO 1989, Problem 6)
 Her $n \ge 1$ için, $\{1, 2, \dots, 2n\}$ kümesinin P özelliğine sahip permütasyonları, sahip olmayanlardan daha çoktur [@imo1989].
@@ -19,7 +19,7 @@ Her $n \ge 1$ için, $\{1, 2, \dots, 2n\}$ kümesinin P özelliğine sahip perm�
 ::: proof
 $A$, P özelliği olmayan permütasyonların kümesi olsun. $B$ de tek bir komşu ikilisinin eş olduğu permütasyonların kümesi olsun. O zaman $B$, P özelliğine sahip permütasyonlar kümesinin bir parçasıdır. Bu yüzden $\lvert A \rvert \le \lvert B \rvert$ olduğunu göstermek ve $B$'de olmayan, P özelliğine sahip bir permütasyon bulmak yeterlidir.
 
-$x = (x_1, \dots, x_{2n})$, $A$'da olsun ve $x_j$, $x_1$'in eşi olsun. $x_2$, $x_1$'in eşi olmadığı için $j \ge 3$ olur. $f(x)$, $x_1$'i baştan alıp doğrudan $x_j$'nin önüne koyunca elde ettiğimiz permütasyon olsun:
+$x = (x_1, \dots, x_{2n})$, $A$'da olsun ve $x_j$, $x_1$'in eşi olsun. $x_2$, $x_1$'in eşi olmadığı için $j \ge 3$ olur. $f(x)$, $x_1$'i baştan alıp hemen $x_j$'nin önüne koyunca elde ettiğimiz permütasyon olsun:
 $$ f(x) = (x_2, \dots, x_{j-1}, x_1, x_j, \dots, x_{2n}) . $$
 $f(x)$'teki yeni komşular $x_{j-1}, x_1$ ve $x_1, x_j$ ikilileridir ve $x_1, x_2$ ikilisi artık yoktur. $x_1$'in tek eşi $x_j$'dir, bu yüzden $x_{j-1}$ ve $x_1$ eş değildir. Diğer bütün komşu ikililer $x$'te de komşuydu ve eş değildi. Böylece $f(x)$'te yan yana duran tek bir eş ikilisi vardır ve bu ikili $j - 2$ ve $j - 1$ yerlerindedir. Yani $f(x) \in B$.
 
@@ -32,12 +32,12 @@ $n = 2$ için $\{1, 2, 3, 4\}$ kümesinin $24$ permütasyonu vardır ve eşler $
 
 ## Bir kaydırmanın yörüngeleri
 
-Bir kümeden kendisine giden bir dönüşüm, kümeyi sınıflara ayırabilir. $g$, sonlu bir $X$ kümesinden kendisine bir birebir eşleme olsun. $x$'in yörüngesi, $\{x, g(x), g(g(x)), \dots\}$ kümesidir. İki yörünge ya eşittir ya ayrıktır, bu yüzden yörüngeler $X$'i böler ve $g$ dönüşümü her yörüngeyi bir devir içinde dolaştırır. Yörüngelerin büyüklüğü biliniyorsa ve her yörünge istediğimiz nesnelerden bilinen sayıda içeriyorsa, sayım bir bölmedir.
+Bir kümeden kendisine giden bir dönüşüm, kümeyi sınıflara ayırabilir. $g$, sonlu bir $X$ kümesinden kendisine bir birebir eşleme olsun. $x$'in yörüngesi, $\{x, g(x), g(g(x)), \dots\}$ kümesidir. İki yörünge ya eşittir ya ayrıktır, bu yüzden yörüngeler $X$'i parçalara ayırır ve $g$ dönüşümü her yörüngeyi bir devir içinde dolaştırır. Yörüngelerin büyüklüğü biliniyorsa ve her yörünge istediğimiz nesnelerden bilinen sayıda içeriyorsa, sayım bir bölmedir.
 
 IMO 1995 problemi, toplamları üzerine bir koşul olan alt kümelerin sayısını sorar. Her kümenin bir kısmının kaydırılması işi görür.
 
 ::: proposition prop:bij-imo1995 (IMO 1995, Problem 6)
-$p$ bir tek asal sayı olsun. $\{1, 2, \dots, 2p\}$ kümesinin, elemanlarının toplamı $p$ ile bölünen $p$ elemanlı alt kümelerinin sayısı şudur:
+$p$, tek sayı olan bir asal olsun. $\{1, 2, \dots, 2p\}$ kümesinin, elemanlarının toplamı $p$ ile bölünen $p$ elemanlı alt kümelerinin sayısı şudur:
 $$ \frac{1}{p} \left( \binom{2p}{p} - 2 \right) + 2 $$
 [@imo1995].
 :::

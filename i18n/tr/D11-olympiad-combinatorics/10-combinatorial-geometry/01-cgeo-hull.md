@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemdeki bir nokta kümesi, kendi iki noktası arasındaki doğru parçasını her zaman içeriyorsa dışbükeydir. Bir disk, bir üçgen ve bir yarı düzlem dışbükeydir. Bir çokgenin içi, kenarlarıyla birlikte dışbükey bir küme ise çokgen dışbükeydir. Bu bölümde sonlu bir nokta kümesinin hiçbir üç noktası bir doğru üzerinde değilse küme genel konumdadır. Bölüm 5 ayrıca iki noktanın aynı $x$-koordinatına sahip olmamasını da istemişti. Burada buna ihtiyacımız yok.
+Düzlemdeki bir nokta kümesi, herhangi iki noktası arasındaki doğru parçasını içeriyorsa dışbükeydir. Bir disk, bir üçgen ve bir yarı düzlem dışbükeydir. Bir çokgenin içi, kenarlarıyla birlikte dışbükey bir küme ise çokgen dışbükeydir. Bu bölümde sonlu bir nokta kümesinin hiçbir üç noktası bir doğru üzerinde değilse küme genel konumdadır. Bölüm 5 ayrıca hiçbir iki noktanın aynı $x$-koordinatına sahip olmamasını da istemişti. Burada buna ihtiyacımız yok.
 
 ## Sonlu bir kümenin köşeleri
 
-$S$ sonlu bir nokta kümesi olsun. $S$'nin bir $p$ noktasından geçen öyle bir doğru varsa ki $S$'nin diğer bütün noktaları bu doğrunun kesin olarak bir tarafında kalıyorsa, $p$ noktasına $S$'nin köşesi denir. $S$ içinde $x$-koordinatı en küçük olan ve bunlar arasında $y$-koordinatı en küçük olan nokta her zaman bir köşedir. Bunu görmek için bu noktadan geçen düşey doğruyu biraz döndürün. Böylece düşey doğru üzerinde onun üstünde kalan noktalar sağ tarafa geçer.
+$S$ sonlu bir nokta kümesi olsun. $S$'nin bir $p$ noktasından, $S$'nin diğer bütün noktalarını kesin olarak bir tarafında bırakan bir doğru geçiyorsa $p$ noktasına $S$'nin köşesi denir. $S$ içinde $x$-koordinatı en küçük olan ve bunlar arasında $y$-koordinatı en küçük olan nokta her zaman bir köşedir. Bunu görmek için bu noktadan geçen düşey doğruyu biraz döndürün. Böylece düşey doğru üzerinde onun üstünde kalan noktalar sağ tarafa geçer.
 
 $S$'nin köşeleri, kümenin çevresindeki sırayla birleştirilirse $S$'yi içeren dışbükey bir çokgen oluşur. Bu çokgen $S$'nin dışbükey örtüsüdür ve köşeleri $S$'nin köşeleridir. @fig:cgeo-hull bir kümeyi ve örtüsünü gösteriyor. $S$'nin noktalarındaki çivilerin etrafına gerilen bir lastik bant örtünün biçimini alır. Bu olguları çalışma olgusu olarak kullanıyoruz. Aşağıdaki monoton zincir örtüyü kurar ve böylece örtünün var olduğunu gösterir.
 
@@ -68,7 +68,7 @@ A. M. Andrew'un monoton zinciri noktaları soldan sağa sıralar, önce örtün�
 1. noktaları $x$'e göre sıralayın, $x$-koordinatları eşitse $y$'ye göre sıralayın
 2. alt zincir: noktaları bu sırayla alın. Bir $r$ noktasını eklemeden önce, zincirin sonunda iki nokta $q'$, $q$ varken ve $\operatorname{cross}(q', q, r) \le 0$ iken zincirin son noktasını çıkarın. Sonra $r$'yi ekleyin
 3. üst zincir: noktaları ters sırayla alın ve aynı zincire aynı kuralla devam edin, ama alt zincirin hiçbir noktasını çıkarmayın
-4. zincirin son noktası yine ilk noktadır. Onu atın. Zincir köşeleri saat yönünün tersine sıralar
+4. zincirin son noktası yine ilk noktadır. Onu atın. Zincir köşeleri saat yönünün tersine listeler
 :::
 
 Alt zincirde $q'$, $q$, $r$ sağa dönüyorsa ya da düz gidiyorsa $q$ zincirden çıkar. O zaman $q$, soldan sağa doğru $q'$ ile $r$ arasında kalan $q'r$ doğru parçasının üzerinde ya da üstündedir. $q$'dan geçen ve düşey olmayan her doğrunun üzerinde ya da altında $q'$ veya $r$ vardır. Bu yüzden bu doğruların hiçbirinde şimdiye kadar okunan bütün noktalar kesin olarak doğrunun üstünde değildir ve $q$ alt kısmın bir köşesi değildir. Kalan noktalar yalnızca sola dönüş yapar ve zincir, şimdiye kadar okunan noktaların örtüsünün alt sınırıdır. Ayrıntıları @exr:cgeo-chain-proof ister, @fig:cgeo-hull bir çıkarmayı gösterir. examples/D11/hull programı algoritmayı izler.

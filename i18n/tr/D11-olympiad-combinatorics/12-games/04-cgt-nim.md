@@ -14,7 +14,7 @@ reviewed_by: ""
 $a$ ve $b$ ikili düzende yazılmış doğal sayılar olsun. Bunların **Nim toplamı** (nim-sum) $a \oplus b$, her basamağı, $a$ ile $b$'den tek biri o basamakta 1'e sahipse 1, aksi hâlde 0 olan sayıdır.
 :::
 
-Nim toplamı aynı basamaktaki değerleri 2 modunda toplar ve elde taşımaz. Örneğin ikili düzende $7 = 0111$ ve $9 = 1001$ olduğundan $7 \oplus 9 = 1110 = 14$ olur. Her basamakta $a \oplus b$ sayısının basamağı, iki basamağın 2 modundaki toplamıdır. Bu yüzden 2 modundaki toplamın kuralları basamak basamak geçerlidir:
+Nim toplamı aynı basamaktaki değerleri 2 modülünde toplar ve elde taşımaz. Örneğin ikili düzende $7 = 0111$ ve $9 = 1001$ olduğundan $7 \oplus 9 = 1110 = 14$ olur. Her basamakta $a \oplus b$ sayısının basamağı, iki basamağın 2 modülündeki toplamıdır. Bu yüzden 2 modülündeki toplamın kuralları basamak basamak geçerlidir:
 
 - $a \oplus b = b \oplus a$ ve $(a \oplus b) \oplus c = a \oplus (b \oplus c)$;
 - $a \oplus 0 = a$ ve $a \oplus a = 0$;
@@ -54,7 +54,7 @@ Solda: 7, 9 ve 12 taşlık yığınlarla Nim. İlk yığındaki iki içi boş ta
 
 Bir konumun birden çok kazandıran hamlesi olabilir: $s$'nin baştaki basamağında 1 bulunan her yığın için bir tane. 1, 2 ve 4'lük yığınlarda Nim toplamı 7'dir ve 4 basamağında yalnızca 4'lük yığında 1 vardır. Bu yüzden tek kazandıran hamle ondan 1 taş alıp 3'e indirir ve $1 \oplus 2 \oplus 3 = 0$ bırakır.
 
-examples/D11/grundy programı hamleyi birkaç satırda bulur. Döngü $h \oplus s < h$ koşulunu sınar. Bu koşul ancak ve ancak $h$ sayısı $s$'nin baştaki basamağında 1'e sahipse geçerlidir.
+examples/D11/grundy programı hamleyi birkaç satırda bulur. Döngü $h \oplus s < h$ koşulunu test eder. Bu koşul ancak ve ancak $h$ sayısı $s$'nin baştaki basamağında 1'e sahipse geçerlidir.
 
 ::: algorithm alg:cgt-nim-move (Nim'de kazandıran bir hamle)
 1. yığınların $s$ Nim toplamını hesaplayın
@@ -76,11 +76,11 @@ for i, h := range heaps {
 panic("unreachable: some heap has the leading digit of s")
 ```
 
-Testler, 12 taşı geçmeyen üç yığınlı bütün konumlar için teoremi oyun ağacının taranmasıyla karşılaştırır ve programın her hamlesinin Nim toplamını 0 bıraktığını kontrol eder.
+Testler, her biri en çok 12 taşlık üç yığınlı bütün konumlar için teoremi oyun ağacının taranmasıyla karşılaştırır ve programın her hamlesinin Nim toplamını 0 bıraktığını kontrol eder.
 
 ## Gizli Nim olan oyunlar
 
-Doğru yığınları bulduğumuzda birçok oyun Nim'e dönüşür. İşte bir örnek. Bir kare sırasında bazı madenî paralar vardır ve her karede en çok bir para bulunur. Bir hamlede bir para alınır ve başka bir paranın üstünden geçmeden, boş bir kareye, sola kaydırılır. Hamle yapamayan oyuncu kaybeder. Paraları sağdan başlayarak numaralandırın ve $g_i$, $i$ numaralı para ile solundaki para ya da sol uç arasındaki boş karelerin sayısı olsun. $i$ numaralı paranın $t$ kare hareket etmesi $g_i$ değerini $t$ azaltır ve $i \ge 2$ için $g_{i-1}$ değerini $t$ artırır. Yığınlar, tek sıradaki $g_1, g_3, g_5, \dots$ boşluklarıdır. Tek numaralı bir paranın hamlesi, bir yığında Nim hamlesidir. Çift numaralı $i$ paranın hamlesi tek $g_{i-1}$ boşluğunu artırır ve öbür oyuncu bu durumda $i - 1$ numaralı parayı aynı $t$ kare kadar oynatıp bütün tek boşlukları eski hâline getirebilir. Bu oyun, merdiven Nim oyununun bir biçimidir ve ayrıntıları @exr:cgt-staircase ister.
+Doğru yığınları bulduğumuzda birçok oyun Nim'e dönüşür. İşte bir örnek. Bir kare sırasında bazı madenî paralar vardır ve her karede en çok bir para bulunur. Bir hamlede bir para alınır ve başka bir paranın üstünden geçmeden, boş bir kareye, sola kaydırılır. Hamle yapamayan oyuncu kaybeder. Paraları sağdan başlayarak numaralandırın ve $g_i$, $i$ numaralı para ile solundaki para ya da sol uç arasındaki boş karelerin sayısı olsun. $i$ numaralı paranın $t$ kare hareket etmesi $g_i$ değerini $t$ azaltır ve $i \ge 2$ için $g_{i-1}$ değerini $t$ artırır. Yığınlar, sıra numarası tek sayı olan $g_1, g_3, g_5, \dots$ boşluklarıdır. Numarası tek sayı olan bir paranın hamlesi, bir yığında Nim hamlesidir. Numarası $i$ çift sayı olan bir paranın hamlesi, sıra numarası tek sayı olan $g_{i-1}$ boşluğunu artırır ve öbür oyuncu bu durumda $i - 1$ numaralı parayı aynı $t$ kare kadar oynatıp sıra numarası tek sayı olan bütün boşlukları eski hâline getirebilir. Bu oyun, merdiven Nim oyununun bir biçimidir ve ayrıntıları @exr:cgt-staircase ister.
 
 ::: check chk:cgt-nim
 1. $5 \oplus 6$, $12 \oplus 10$ ve $1 \oplus 2 \oplus 3$ değerlerini hesaplayın.

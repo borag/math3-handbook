@@ -25,7 +25,7 @@ $3\,6\,1\,5\,2\,4$ permütasyonu iplerle. Bir ip, üst satırdaki her sayıyı a
 Bir takas, yani transpozisyon, listenin iki bileşeninin yerini değiştirir ve diğerlerini yerinde bırakır. İki bileşenin yan yana olması gerekmez.
 
 ::: theorem thm:ivt-swap-parity (Bir takas inversiyonların paritesini değiştirir)
-$q$, $p$ permütasyonundan iki bileşenin takasıyla elde edilmişse $\operatorname{inv}(q) - \operatorname{inv}(p)$ tektir.
+$q$, $p$ permütasyonundan iki bileşenin takasıyla elde edilmişse $\operatorname{inv}(q) - \operatorname{inv}(p)$ tek sayıdır.
 :::
 
 ::: proof
@@ -35,7 +35,7 @@ $\{i, j\}$ çiftinin kendisi $p$'de $a, b$ ve $q$'da $b, a$ değerlerini içerir
 
 $i < k < j$ olan bir $k$ yeri ve $c = p_k$ değeri alalım. $p$'de $\{i, k\}$ ve $\{k, j\}$ çiftleri “$a$, $c$'den önce” ve “$c$, $b$'den önce” karşılaştırmasını yapar. $q$'da “$b$, $c$'den önce” ve “$c$, $a$'dan önce” karşılaştırmasını yapar. $c$ büyüklükçe $a$ ile $b$ arasındaysa iki çift de listelerden birinde inversiyondur, ötekinde hiçbiri değildir, bu yüzden sayı $\pm 2$ değişir. $c$ ikisinden de küçükse ya da ikisinden de büyükse her listede iki çiftten yalnızca biri inversiyondur ve sayı değişmez.
 
-Toplam değişim, $\pm 1$ ile $\{-2, 0, 2\}$ kümesinden terimlerin toplamıdır, yani tektir.
+Toplam değişim, $\pm 1$ ile $\{-2, 0, 2\}$ kümesinden terimlerin toplamıdır, yani tek sayıdır.
 :::
 
 ::: lean thm:ivt-swap-parity
@@ -47,7 +47,7 @@ Toplam değişim, $\pm 1$ ile $\{-2, 0, 2\}$ kümesinden terimlerin toplamıdır
 $2\,5\,3\,6\,1\,4$ listesinde 5 ile 1 bileşenlerini takas etmek $2\,1\,3\,6\,5\,4$ verir ve inversiyon sayısı 7'den 4'e düşer. Takas edilen çift 1 inversiyon kaybeder, aradaki 3 bileşeni 2 kaybeder, aradaki 6 bileşeni ise ne kaybeder ne kazanır.
 :::
 
-İki sonuç çıkar. Her permütasyon takaslarla özdeşliğe sıralanabilir ve her takas $\operatorname{inv}$'i tek bir sayı kadar değiştirir. Yani $k$ takas $p$'yi özdeşliğe götürüyorsa $k \equiv \operatorname{inv}(p) \pmod 2$ olur.
+İki sonuç çıkar. Her permütasyon takaslarla özdeşliğe sıralanabilir ve her takas $\operatorname{inv}$ değerini tek sayı kadar değiştirir. Yani $k$ takas $p$'yi özdeşliğe götürüyorsa $k \equiv \operatorname{inv}(p) \pmod 2$ olur.
 
 ::: corollary cor:ivt-swap-count (Takas sayısının paritesi sabittir)
 Bir $p$ permütasyonu bir yolla $k$ takasın, başka bir yolla $l$ takasın çarpımı olarak yazılıyorsa $k \equiv l \equiv \operatorname{inv}(p) \pmod 2$ olur.
@@ -66,10 +66,10 @@ On beş bulmacasının bir konumu için $\operatorname{inv}$, listesinin inversi
 :::
 
 ::: proof
-Bir hamle $\operatorname{inv}$'i tek bir sayı kadar, $d$'yi $\pm 1$ kadar değiştirir, bu yüzden $\operatorname{inv} + d$'yi çift bir sayı kadar değiştirir. Çözülmüş konumda $\operatorname{inv} = 0$ ve $d = 0$'dır. Değişmez testi, yani @prop:ivt-unreachable gereğince, $\operatorname{inv} + d$ tek olan bir konum ona ulaşamaz.
+Bir hamle $\operatorname{inv}$ değerini tek sayı kadar, $d$'yi $\pm 1$ kadar değiştirir, bu yüzden $\operatorname{inv} + d$'yi çift sayı kadar değiştirir. Çözülmüş konumda $\operatorname{inv} = 0$ ve $d = 0$'dır. Değişmez testi, yani @prop:ivt-unreachable gereğince, $\operatorname{inv} + d$ tek olan bir konum ona ulaşamaz.
 :::
 
-@fig:ivt-opening içinde sağda duran 1880 konumunda 14 ve 15 numaralı taşların yerleri değişmiştir ve boşluk köşesindedir. Listesinde tek bir inversiyon vardır: $(15, 14)$ çifti. $d = 0$ olduğundan $\operatorname{inv} + d = 1$ tektir. Hiçbir hamle dizisi bunu çözmez.
+@fig:ivt-opening içinde sağda duran 1880 konumunda 14 ve 15 numaralı taşların yerleri değişmiştir ve boşluk köşesindedir. Listesinde tek bir inversiyon vardır: $(15, 14)$ çifti. $d = 0$ olduğundan $\operatorname{inv} + d = 1$ tek sayıdır. Hiçbir hamle dizisi bunu çözmez.
 
 Teorem, W. W. Johnson ve W. E. Story'nin 1879 tarihli makalesinin ilk yarısıdır [@johnson1879]. İkinci yarı, $\operatorname{inv} + d$ çift olan her konumun çözülebileceğini gösterir. Böylece değişmez, $16!$ konumu eşit büyüklükte iki sınıfa ayırır ve her sınıfın içinde her konum ötekilerin hepsine ulaşır. Kısım 6, böyle bir önermeyi daha küçük olan 8 bulmacası için bir bilgisayar araması ile ispatlar. @exr:ivt-fifteen-solvable ise on beş bulmacası için ispatı ister.
 

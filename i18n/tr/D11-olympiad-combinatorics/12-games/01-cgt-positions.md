@@ -51,7 +51,7 @@ Bunun yerine $x$'in her seçeneğinin bir N-konumu olduğunu varsayalım. Hamle 
 
 İspattan bir kazandıran strateji de çıkar. Bir N-konumundan bir P-konumuna gidin. Diğer oyuncu bu durumda bir N-konumuna gider, çünkü bir P-konumunun her seçeneği bir N-konumudur, siz de yeniden bir P-konumuna gidersiniz. Oyun bir uç konumda biter ve bu konum bir P-konumudur. Son hamleyle oraya ulaşan oyuncu kazanır.
 
-E. Zermelo 1913'te, berabereliğle bitebilen taraflı bir oyun olan satranç hakkında yazdı [@zermelo1913]. Kitaplar onun sonucunu çoğu zaman bu türden bir teorem olarak yazar, ama makalesi başka sorular soruyordu [@schwalbe2001]. Aynı tümevarım bunu da ispatlar. İki oyunculu, tam bilgili, şansın olmadığı ve bir oyunun iki oyuncudan biri için kazançla ya da beraberlikle bitebildiği sonlu bir oyun alın. O zaman şu üç şeyden tek biri doğrudur: birinci oyuncu kazanmayı zorlayabilir, ikinci oyuncu kazanmayı zorlayabilir ya da her oyuncu en azından beraberliği zorlayabilir. Bu biçimi Kısım 3'te XOX ve Hex için kullanırız.
+E. Zermelo 1913'te, beraberlikle bitebilen taraflı bir oyun olan satranç hakkında yazdı [@zermelo1913]. Kitaplar onun sonucunu çoğu zaman bu türden bir teorem olarak yazar, ama makalesi başka sorular soruyordu [@schwalbe2001]. Aynı tümevarım bunu da ispatlar. İki oyunculu, tam bilgili, şansın olmadığı ve bir oyunun iki oyuncudan biri için kazançla ya da beraberlikle bitebildiği sonlu bir oyun alın. O zaman şu üç şeyden tek biri doğrudur: birinci oyuncu kazanmayı zorlayabilir, ikinci oyuncu kazanmayı zorlayabilir ya da her oyuncu en azından beraberliği zorlayabilir. Bu biçimi Kısım 3'te XOX ve Hex için kullanırız.
 
 ## Çıkarma oyunları
 

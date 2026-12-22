@@ -11,9 +11,9 @@ Geometride kutular düzlemin parçalarıdır. D1, bir birim kareyi $n^2$ küçü
 ## Bir karedeki noktalar
 
 ::: example ex:php-fifty-one (Elli bir nokta)
-Kenarı 1 olan bir karenin içinde elli bir nokta var. O hâlde bunlardan üçü, yarıçapı $\frac17$ olan bir dairenin içindedir. Kareyi, @fig:php-square-points içindeki gibi, kenarı $\frac15$ olan $25$ küçük kareye bölün. $51 > 2 \cdot 25$ olduğu için genelleştirilmiş güvercin yuvası ilkesi, en az $\lceil 51/25 \rceil = 3$ noktayı bir küçük karenin içine koyar. O küçük karenin merkezi etrafında köşelerinden geçen dairenin yarıçapı köşegenin yarısıdır:
+Kenarı 1 olan bir karenin içinde elli bir nokta var. O hâlde bunlardan üçü, yarıçapı $\frac17$ olan bir diskin içindedir. Kareyi, @fig:php-square-points içindeki gibi, kenarı $\frac15$ olan $25$ küçük kareye bölün. $51 > 2 \cdot 25$ olduğu için genelleştirilmiş güvercin yuvası ilkesi, en az $\lceil 51/25 \rceil = 3$ noktayı bir küçük karenin içine koyar. O küçük karenin merkezi etrafında köşelerinden geçen diskin yarıçapı köşegenin yarısıdır:
 $$ \frac{\sqrt2}{10} \approx 0.1414 < 0.1428 \approx \frac17 . $$
-Demek ki aynı merkez etrafında yarıçapı $\frac17$ olan daire, küçük kareyi ve üç noktayı içine alır.
+Demek ki aynı merkez etrafında yarıçapı $\frac17$ olan disk, küçük kareyi ve üç noktayı içine alır.
 :::
 
 ::: figure fig:php-square-points {fig=d11-php-square-points}
@@ -46,7 +46,7 @@ Lemmanın ikinci bir biçimi vardır. $R$'yi $-y$ kadar kaydırın. Kaydırılan
 
 ## Minkowski teoremi
 
-Bir $R$ bölgesi, kendi iki noktasıyla birlikte aralarındaki doğru parçasını da içeriyorsa dışbükey olur. Her $p$ noktasıyla birlikte $-p$ noktasını da içeriyorsa orijine göre simetriktir. Orijin merkezli bir daire, orijin merkezli bir kare ve orijin merkezli bir elips dışbükey ve simetriktir.
+Bir $R$ bölgesi, herhangi iki noktasıyla birlikte bunların arasındaki doğru parçasını da içeriyorsa dışbükey olur. Her $p$ noktasıyla birlikte $-p$ noktasını da içeriyorsa orijine göre simetriktir. Orijin merkezli bir disk, orijin merkezli bir kare ve orijin merkezli bir elips dışbükey ve simetriktir.
 
 ::: theorem thm:php-minkowski (Düzlemde Minkowski teoremi)
 $R$, alanı 4'ten büyük, orijine göre simetrik, sınırlı ve dışbükey bir düzlem bölgesi olsun. O zaman $R$ orijinden başka bir kafes noktası içerir [@minkowski1896].
@@ -64,7 +64,7 @@ $\lvert x \rvert < 1$ ve $\lvert y \rvert < 1$ olan bütün $(x, y)$ noktaların
 Minkowski teoremi noktaları değil, sayıları incelemek için kullandı. $x$ ve $y$ cinsinden eşitsizliklerle tanımlanan bir bölge, $x$ ve $y$ tam sayı olan bir nokta içerir ve bu nokta eşitsizlikleri tam sayılarla sağlar. @exr:php-dirichlet-minkowski bu yolla, D1 Bölüm 4'teki Dirichlet yaklaşım teoreminin (@thm:dirichlet-approximation) bir biçimini, $\frac{1}{N+1}$ yerine $\frac1N$ sınırıyla ispatlar.
 
 ::: check chk:php-area
-1. @ex:php-fifty-one içindeki argümanla, bir birim karedeki kaç nokta, bunlardan dördünü yarıçapı $\frac17$ olan bir dairenin içine zorlar?
+1. @ex:php-fifty-one içindeki argümanla, bir birim karedeki kaç nokta, bunlardan dördünü yarıçapı $\frac17$ olan bir diskin içinde olmaya zorlar?
 2. Alanı 4'ten büyük, orijine göre simetrik ama dışbükey olmayan ve orijinden başka kafes noktası içermeyen sınırlı bir bölge verin.
 3. Alanı 4'ten büyük, orijine göre simetrik olmayan ve hiç kafes noktası içermeyen sınırlı bir dışbükey bölge verin.
 :::

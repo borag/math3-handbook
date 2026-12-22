@@ -33,7 +33,7 @@ $d$ üzerinden [[proof-by-induction|tümevarım]] kullanırız. $d = 1$ için li
 ::: lean prop:cons-gray
 :::
 
-examples/D11/debruijn içindeki program kodu, bitleri bir tam sayı olarak saklayarak kurar. Yeni bit, değeri $2^i$ olan bittir ve ayna görüntüsü listenin geriye doğru okunmasıdır.
+examples/D11/debruijn içindeki program, kodu bitleri bir tam sayı olarak saklayarak kurar. Yeni bit, değeri $2^i$ olan bittir ve ayna görüntüsü listenin geriye doğru okunmasıdır.
 
 ```go file=examples/D11/debruijn/debruijn.go region=reflect
 code := []uint64{0}
@@ -66,7 +66,7 @@ Yönlü bir çoklu çizge bağlantılı olsun ve en az bir oku bulunsun. Her kö
 ::: proof
 @thm:euler-trail ispatı tek bir değişiklikle işler. Okların sayısı üzerinde güçlü tümevarım kullanırız. Oku olan bir $v$ köşesinden başlayın ve bulunulan köşeden çıkan kullanılmamış ok kalmayana kadar, kullanılmamış okları yönlerinde izleyerek yürüyün. Yürüyüşün $w \ne v$ köşesinde durduğunu varsayalım. $w$'nin daha önceki her ziyareti $w$'ye giren bir ok ve ondan çıkan bir ok kullanmıştır. Son varış ise $w$'ye giren bir ok daha kullanmıştır. Yani yürüyüş $w$'ye girerken çıkarken kullandığından bir ok fazla kullanmıştır. Giriş derecesi çıkış derecesine eşit olduğundan $w$'den çıkan kullanılmamış bir ok vardır. Bu bir çelişkidir, dolayısıyla yürüyüş $v$'de durur ve bir kapalı yürüyüş $C$ olur.
 
-$C$'nin oklarını kaldırın. $C$ her köşede girdiği kadar çıkan ok kullandı, bu yüzden giriş derecesi hâlâ çıkış derecesine eşittir. Oku olan her bileşenin tümevarımla bir Euler devresi vardır ve bu devre, @thm:euler-trail ispatındaki gibi $C$ ile bir köşeyi paylaşır. Bu devrelerin her birini $C$'nin içine, ortak bir köşede yerleştirin.
+$C$'nin oklarını kaldırın. $C$ her köşede giren ok kadar çıkan ok kullandı, bu yüzden giriş derecesi hâlâ çıkış derecesine eşittir. Oku olan her bileşenin tümevarımla bir Euler devresi vardır ve bu devre, @thm:euler-trail ispatındaki gibi $C$ ile bir köşeyi paylaşır. Bu devrelerin her birini $C$'nin içine, ortak bir köşede yerleştirin.
 :::
 
 Şimdi kelimeler için çizge. $k \ge 2$ için de Bruijn çizgesi $D_k$'nin köşeleri, $k - 1$ uzunluğundaki $2^{k-1}$ kelimedir. $k$ uzunluğundaki her $x = x_1 x_2 \dots x_k$ kelimesi, $x_1 \dots x_{k-1}$ köşesinden $x_2 \dots x_k$ köşesine giden bir oktur. @fig:cons-de-bruijn içindeki sol taraf $D_3$'ü gösteriyor.

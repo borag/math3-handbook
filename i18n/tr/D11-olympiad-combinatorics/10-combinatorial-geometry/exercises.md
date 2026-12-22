@@ -19,11 +19,11 @@ Altı doğru genel konumdadır. Bu doğrular kaç bölge oluşturur, bunlardan k
 :::
 
 ::: exercise exr:cgeo-pick-check {level=1}
-L biçimindeki kafes çokgenin köşeleri $(0, 0)$, $(5, 0)$, $(5, 2)$, $(2, 2)$, $(2, 5)$ ve $(0, 5)$ noktalarıdır. $B$ ve $I$ değerlerini sayın ve @eq:cgeo-pick eşitliğini, iki dikdörtgenden elde ettiğiniz alanla kontrol edin.
+L biçimindeki kafes çokgeninin köşeleri $(0, 0)$, $(5, 0)$, $(5, 2)$, $(2, 2)$, $(2, 5)$ ve $(0, 5)$ noktalarıdır. $B$ ve $I$ değerlerini sayın ve @eq:cgeo-pick eşitliğini, iki dikdörtgenden elde ettiğiniz alanla kontrol edin.
 :::
 
 ::: exercise exr:cgeo-visible-count {level=1}
-$1 \le a, b \le 6$ olan 36 $(a, b)$ noktasının kaçı orijinden görünür? $a = 6$ olan gizli noktaları sıralayın ve her biri için onu gizleyen görünür noktayı söyleyin.
+$1 \le a, b \le 6$ olan 36 $(a, b)$ noktasının kaçı orijinden görünür? $a = 6$ olan gizli noktaları listeleyin ve her biri için onu gizleyen görünür noktayı söyleyin.
 :::
 
 ::: exercise exr:cgeo-comb-small {level=1}
@@ -63,7 +63,7 @@ Bir üçgenlemenin kulağı, iki kenarı çokgenin sınırı üzerinde olan üç
 :::
 
 ::: exercise exr:cgeo-pick-cases {level=2}
-@thm:cgeo-pick teoreminin ispatındaki 3. adımı tamamlayın. (a) Bir kafes üçgeni $T$'nin köşelerinden birinin, $T$'yi içeren ve kenarları kafes doğruları üzerinde olan en küçük dikdörtgenin de bir köşesi olduğunu gösterin. (b) $T$'nin bu dikdörtgende duruşunun bütün biçimlerini sıralayın. Her durumda dikdörtgeni, $T$ ile dik kenarları kafes doğruları üzerinde olan dik üçgenlerin ve en çok bir daha küçük dikdörtgenin birleşimi olarak yazın. (c) Her durumda $T$ için Pick formülünü çıkarın.
+@thm:cgeo-pick teoreminin ispatındaki 3. adımı tamamlayın. (a) Bir kafes üçgeni $T$'nin köşelerinden birinin, $T$'yi içeren ve kenarları kafes doğruları üzerinde olan en küçük dikdörtgenin de bir köşesi olduğunu gösterin. (b) $T$'nin bu dikdörtgende duruşunun bütün biçimlerini listeleyin. Her durumda dikdörtgeni, $T$ ile dik kenarları kafes doğruları üzerinde olan dik üçgenlerin ve en çok bir daha küçük dikdörtgenin birleşimi olarak yazın. (c) Her durumda $T$ için Pick formülünü çıkarın.
 :::
 
 ::: exercise exr:cgeo-windmill-code {level=2 compute=true}
@@ -75,7 +75,7 @@ examples/D11/hull içindeki `Hull` fonksiyonunu kullanın. $n = 10, 100, 1000, 1
 :::
 
 ::: exercise exr:cgeo-chain-proof {level=3}
-@alg:cgeo-hull algoritmasının genel konumdaki noktalar için doğru olduğunu ispatlayın. Okunan nokta sayısı üzerinden tümevarım kullanın. $j$. noktadan sonra alt zincirin, ilk $j$ noktanın örtüsünün alt kısmının köşelerini sıraladığını gösterin ve aynısını üst zincir için yapın.
+@alg:cgeo-hull algoritmasının genel konumdaki noktalar için doğru olduğunu ispatlayın. Okunan nokta sayısı üzerinden tümevarım kullanın. $j$. noktadan sonra alt zincirin, ilk $j$ noktanın örtüsünün alt kısmının köşelerini listelediğini gösterin ve aynısını üst zincir için yapın.
 :::
 
 ::: exercise exr:cgeo-lattice-pentagon {level=3}

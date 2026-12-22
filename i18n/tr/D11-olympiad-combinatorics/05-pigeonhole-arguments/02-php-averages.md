@@ -11,7 +11,7 @@ Güvercin yuvası ilkesinin kutusuz bir biçimi vardır: gerçek sayılar arası
 ## Bir tahtada yol
 
 ::: example ex:php-board (Satranç tahtasında komşular)
-$1, 2, \dots, 64$ sayıları bir satranç tahtasının karelerine, her kareye bir sayı gelecek biçimde yazılmıştır. O zaman ortak kenarı olan iki karede, farkı en az 5 olan sayılar vardır.
+$1, 2, \dots, 64$ sayıları bir satranç tahtasının karelerine, her kareye bir sayı gelecek biçimde yazılmıştır. O zaman ortak kenarı olan öyle iki kare vardır ki üzerlerindeki sayıların farkı en az 5'tir.
 :::
 
 Ortalamasını aldığımız sayılar, bir yol boyunca farklardır. 1'in karesi $r$ satırında ve $c$ sütununda, 64'ün karesi $r'$ satırında ve $c'$ sütununda olsun. 1'in karesinden $r$ satırı boyunca $c'$ sütununa, oradan da $c'$ sütunu boyunca 64'ün karesine yürüyün. Her adım komşu bir kareye gider ve en çok $7 + 7 = 14$ adım vardır. Yol üzerindeki sayılar $x_0 = 1, x_1, \dots, x_k = 64$ olsun ve $k \le 14$ olsun. Farkların toplamı şudur:

@@ -46,7 +46,7 @@ Pay, Bölüm 3'teki gibi bir monovaryanttır: her adımda küçülen bir doğal 
 Sol: açgözlü yöntem $7/15$ kesrini $1/3 + 1/8 + 1/120$ olarak yazar. Üstteki şeridin uzunluğu 1'dir ve $7/15$'i boyalıdır. Altında üç birim kesir aynı uzunluğu doldurur. Sonuncusu çok ince bir parçadır. Sağ: değerleri 1, 3 ve 4 olan madenî paralar ve 6 tutarı. Açgözlü yöntem sığan en büyük parayı alır ve üç para kullanır, $4 + 1 + 1$. Oysa iki para, $3 + 3$, yeterlidir.
 :::
 
-İspat $p$ terimlik bir sınır verir. Yöntem her zaman az terim ya da küçük payda kullanmaz. $5/121$ için açgözlü yöntem şunu verir:
+İspat $p$ terimlik bir sınır verir. Yöntem her zaman az terimle ya da küçük paydalarla yetinmez. $5/121$ için açgözlü yöntem şunu verir:
 
 $$
 \frac{5}{121} = \frac{1}{25} + \frac{1}{757} + \frac{1}{763309} + \frac{1}{873960180913} + \frac{1}{1527612795642093418846225},
@@ -78,7 +78,7 @@ Bir çizgenin köşelerinden oluşan bir küme, köşelerinden hiçbir ikisini b
 Açgözlü kural şudur: herhangi bir köşe seçin, kümeye koyun ve komşularıyla birlikte silin. Köşe kaldıkça bunu yineleyin. Seçilen köşeler bağımsızdır, çünkü seçilen her köşenin komşuları bir sonraki seçimden önce silinmiştir. Her adım en çok $\Delta + 1$ köşe siler, bu yüzden en az $n/(\Delta + 1)$ adım vardır ve kümenin en az $n/(\Delta + 1)$ köşesi olur.
 :::
 
-Sınır keskindir: $K_{\Delta + 1}$ tam çizgesinin $n/(\Delta + 1)$ kopyasından oluşan bir çizgenin daha büyük bir bağımsız kümesi yoktur, çünkü her kopya köşelerinden en çok birini içerir. @exr:cons-caro-wei açgözlü kuralın daha dikkatli seçim yapmasını sağlar ve dereceler farklı olduğunda daha iyi bir sınır elde eder.
+Sınır keskindir: $K_{\Delta + 1}$ tam çizgesinin $n/(\Delta + 1)$ kopyasından oluşan bir çizgenin daha büyük bir bağımsız kümesi yoktur, çünkü her kopya böyle bir kümenin köşelerinden en çok birini içerir. @exr:cons-caro-wei açgözlü kuralın daha dikkatli seçim yapmasını sağlar ve dereceler farklı olduğunda daha iyi bir sınır elde eder.
 
 ::: check chk:cons-greedy
 1. Açgözlü yöntemi $3/7$ üzerinde çalıştırın.

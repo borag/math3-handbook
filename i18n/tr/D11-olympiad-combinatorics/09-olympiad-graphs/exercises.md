@@ -15,7 +15,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:ogr-transitive {level=1}
-Bir turnuva geçişlidir. (a) Bir oyuncunun diğer her oyuncuyu yendiğini gösterin. (b) Oyuncuların, her oyuncu kendinden sonraki her oyuncuyu yenecek biçimde sıralanabileceğini ve puanların $0, 1, \dots, n - 1$ olduğunu gösterin. (c) Karşıtını gösterin: puanlar $0, 1, \dots, n - 1$ ise turnuva geçişlidir.
+Bir turnuva geçişlidir. (a) Bir oyuncunun diğer her oyuncuyu yendiğini gösterin. (b) Oyuncuların, her oyuncu kendinden sonraki her oyuncuyu yenecek biçimde listelenebileceğini ve puanların $0, 1, \dots, n - 1$ olduğunu gösterin. (c) Karşıtını gösterin: puanlar $0, 1, \dots, n - 1$ ise turnuva geçişlidir.
 :::
 
 ::: exercise exr:ogr-label-small {level=1}
@@ -71,7 +71,7 @@ Bir destenin 52 kartı, 4'er kartlık 13 yığına dağıtılıyor. (a) Her yı�
 :::
 
 ::: exercise exr:ogr-random {level=2 compute=true}
-examples/D11/tournament programını, bütün oyunculardan geçen yolları sayacak biçimde genişletin. Numaralı 5 oyunculu $2^{10}$ turnuvanın hepsi için ortaya çıkan sayıları ve en büyük sayıyı bulun ve her sayının tek olduğunu kontrol edin. Turnuvaların kaçında bu tür yol tam olarak bir tanedir?
+examples/D11/tournament programını, bütün oyunculardan geçen yolları sayacak biçimde genişletin. Numaralı 5 oyunculu $2^{10}$ turnuvanın hepsi için ortaya çıkan sayıları ve en büyük sayıyı bulun ve bulunan her değerin tek sayı olduğunu kontrol edin. Turnuvaların kaçında bu tür yol tam olarak bir tanedir?
 :::
 
 ::: exercise exr:ogr-camion {level=3}
@@ -91,15 +91,15 @@ $n = 2k$ olsun. $K_n$ çizgesinin ayrıtlarını şöyle boyayın: köşeleri $k
 :::
 
 ::: exercise exr:ogr-friendship {level=4 source=erdos1966}
-Sonlu bir insan grubunda her iki kişinin tam olarak bir ortak arkadaşı var. Bir kişinin herkesin arkadaşı olduğunu gösterin. Bu, P. Erdős, A. Rényi ve V. T. Sós'a ait arkadaşlık teoremidir.
+Sonlu bir insan grubunda herhangi iki kişinin tam olarak bir ortak arkadaşı var. Bir kişinin herkesin arkadaşı olduğunu gösterin. Bu, P. Erdős, A. Rényi ve V. T. Sós'a ait arkadaşlık teoremidir.
 :::
 
 ::: exercise exr:ogr-two-rooms {level=4 source=imo2007}
-Bir matematik yarışmasında bazı yarışmacılar arkadaştır ve arkadaşlık karşılıklıdır. Herhangi ikisi arkadaş olan yarışmacılardan oluşan gruba klik denir. İkiden az yarışmacılı bir grup da kliktir. En büyük klibin büyüklüğü çifttir. Yarışmacıların iki odaya, bir odadaki en büyük klibin büyüklüğü diğer odadaki en büyük klibin büyüklüğüne eşit olacak biçimde yerleştirilebileceğini gösterin. Bu, 2007'de Hanoi'de düzenlenen 48. Uluslararası Matematik Olimpiyatı'nın 3. problemidir.
+Bir matematik yarışmasında bazı yarışmacılar arkadaştır ve arkadaşlık karşılıklıdır. Herhangi ikisi arkadaş olan yarışmacılardan oluşan gruba klik denir. İkiden az yarışmacılı bir grup da kliktir. En büyük kliğin büyüklüğü çifttir. Yarışmacıların iki odaya, bir odadaki en büyük kliğin büyüklüğü diğer odadaki en büyük kliğin büyüklüğüne eşit olacak biçimde yerleştirilebileceğini gösterin. Bu, 2007'de Hanoi'de düzenlenen 48. Uluslararası Matematik Olimpiyatı'nın 3. problemidir.
 :::
 
 ## Konuşalım
 
 - Bu bölümün her problemi köşelerin ve ayrıtların bir seçimiyle başlar. @ex:ogr-committees ve @ex:ogr-knights için diğer seçimleri bir arkadaşınızla tartışın ve bu seçimlerin problemleri neden zorlaştırdığını konuşun.
-- Beş kart numarasını bir arkadaşınıza gerçek bir deste ile öğretin. @ex:ogr-cheney kuralıyla yapın, arkadaşınızın yöntemi tahmin etmesine izin verin, sonra 124 kartlık bir destenin mümkün olduğunu ama 125 kartlık bir destenin mümkün olmadığını açıklayın.
+- Beş kart numarasını bir arkadaşınıza gerçek bir deste ile öğretin. @ex:ogr-cheney kuralıyla yapın, arkadaşınızın yöntemi tahmin etmesine izin verin, sonra 124 kartlık bir destenin neden mümkün olduğunu, 125 kartlık bir destenin ise neden mümkün olmadığını açıklayın.
 - Küçük proje: `examples/D11/tournament` programını bir turnuvanın bütün krallarını listeleyecek biçimde genişletin. Programı çok sayıda rastgele turnuvada çalıştırın ve her oyuncunun kral olduğu turnuvaları arayın.

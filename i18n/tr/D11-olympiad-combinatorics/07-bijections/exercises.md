@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:bij-compositions-k {level=1}
-(a) 7'nin 3 parçalı kaç bileşimi vardır? @ex:bij-compositions içindeki resimde çubukları ikinci ve altıncı noktadan sonra olan bileşim, 7'nin hangi bileşimidir? (b) $n$'nin her biri en az 2 olan $k$ parçalı bileşimlerinin sayısının $\binom{n - k - 1}{k - 1}$ olduğunu gösterin. Her parçadan 1 çıkarın.
+(a) 7'nin 3 parçalı kaç bileşimi vardır? @ex:bij-compositions içindeki resimde çubukları ikinci ve altıncı noktadan sonra olan bileşim, 7'nin hangi bileşimidir? (b) $n$'nin $k$ parçalı bileşimlerinden, her parçası en az 2 olanların sayısının $\binom{n - k - 1}{k - 1}$ olduğunu gösterin. Her parçadan 1 çıkarın.
 :::
 
 ::: exercise exr:bij-ones-twos {level=1}
-$f_n$, $n$'nin tek parçalı bileşimlerinin sayısı ve $g_n$, $n$'nin 1 ve 2 parçalarından oluşan bileşimlerinin sayısı olsun; $g_0 = 1$. (a) Her tek $2j + 1$ parçasını, bir 1 parçası ve ardından $j$ tane 2 parçasıyla değiştirin. Bunun, $n$'nin tek parçalı bileşimlerinden 1 ile başlayan 1'ler ve 2'lerden oluşan bileşimlerine bir birebir eşleme verdiğini ve bu yüzden $n \ge 1$ için $f_n = g_{n-1}$ olduğunu gösterin. (b) $n \ge 2$ için $g_n = g_{n-1} + g_{n-2}$ olduğunu gösterin; böylece $g_n$ sayıları $1, 1, 2, 3, 5, 8, \dots$ Fibonacci sayılarıdır. $f_5 = 5$ olduğunu bir listeyle kontrol edin.
+$f_n$, bütün parçaları tek sayı olan $n$ bileşimlerinin sayısı ve $g_n$, $n$'nin 1 ve 2 parçalarından oluşan bileşimlerinin sayısı olsun; $g_0 = 1$. (a) Tek sayı olan her $2j + 1$ parçasını, bir 1 parçası ve ardından $j$ tane 2 parçasıyla değiştirin. Bunun, bütün parçaları tek sayı olan $n$ bileşimlerinden, 1'lerden ve 2'lerden oluşan ve 1 ile başlayan $n$ bileşimlerine bir birebir eşleme verdiğini ve bu yüzden $n \ge 1$ için $f_n = g_{n-1}$ olduğunu gösterin. (b) $n \ge 2$ için $g_n = g_{n-1} + g_{n-2}$ olduğunu gösterin; böylece $g_n$ sayıları $1, 1, 2, 3, 5, 8, \dots$ Fibonacci sayılarıdır. $f_5 = 5$ olduğunu bir listeyle kontrol edin.
 :::
 
 ::: exercise exr:bij-catalan-read {level=1}
@@ -23,11 +23,11 @@ $1, 1, -1, 0, 1, -1, 1$ dizisinin bir çember üzerindeki iyi başlangıçların
 :::
 
 ::: exercise exr:bij-glaisher-small {level=1}
-@thm:bij-glaisher içindeki $g$ dönüşümünü $k = 2$ ile kullanın. (a) $g(7 + 3 + 3 + 1 + 1 + 1 + 1)$ değerini bulun. (b) $g(\lambda) = 8 + 4 + 3 + 2$ olan, tek parçalı $\lambda$ bölüntüsünü bulun.
+@thm:bij-glaisher içindeki $g$ dönüşümünü $k = 2$ ile kullanın. (a) $g(7 + 3 + 3 + 1 + 1 + 1 + 1)$ değerini bulun. (b) $g(\lambda) = 8 + 4 + 3 + 2$ olan ve bütün parçaları tek sayı olan $\lambda$ bölüntüsünü bulun.
 :::
 
 ::: exercise exr:bij-franklin-eight {level=1}
-8'in farklı parçalı bölüntülerini listeleyin. Onları Franklin hamlesiyle eşleyin ve @thm:bij-pentagonal teoreminin söylediği gibi $e(8) = o(8)$ olduğunu kontrol edin.
+8'in bölüntülerinden, parçaları birbirinden farklı olanları listeleyin. Onları Franklin hamlesiyle eşleyin ve @thm:bij-pentagonal teoreminin söylediği gibi $e(8) = o(8)$ olduğunu kontrol edin.
 :::
 
 ::: exercise exr:bij-rotation-three {level=1}
@@ -35,7 +35,7 @@ $1, 1, -1, 0, 1, -1, 1$ dizisinin bir çember üzerindeki iyi başlangıçların
 :::
 
 ::: exercise exr:bij-imo1989-small {level=1}
-@prop:bij-imo1989 içinde $n = 2$ alın; eşler $1, 3$ ve $2, 4$ olsun. $\{1, 2, 3, 4\}$ kümesinin P içermeyen 8 permütasyonunu listeleyin ve her birinin ispattaki $f$ dönüşümü altındaki görüntüsünü bulun. 8 görüntünün birbirinden farklı olduğunu ve her birinde yan yana duran tek bir eş ikilisi bulunduğunu kontrol edin.
+@prop:bij-imo1989 içinde $n = 2$ alın; eşler $1, 3$ ve $2, 4$ olsun. $\{1, 2, 3, 4\}$ kümesinin P özelliği olmayan 8 permütasyonunu listeleyin ve her birinin ispattaki $f$ dönüşümü altındaki görüntüsünü bulun. 8 görüntünün birbirinden farklı olduğunu ve her birinde yan yana duran tek bir eş ikilisi bulunduğunu kontrol edin.
 :::
 
 ::: exercise exr:bij-ballot {level=2}
@@ -47,11 +47,11 @@ Bir seçimde A adayı $a$ oy, B adayı $b$ oy alıyor ve $a > b$. Oylar rastgele
 :::
 
 ::: exercise exr:bij-handshakes {level=2}
-Yuvarlak bir masanın etrafında sırayla $1, \dots, 2n$ diye numaralanmış $2n$ kişi oturuyor. Aynı anda $n$ ikili hâlinde el sıkışıyorlar ve hiçbir iki kol kesişmiyor. 1. kişiden başlayarak masayı dolaşın; eşi sonra gelen kişi için $U$, eşi önce gelen kişi için $D$ yazın. Bunun, $2n$ uzunluğundaki Dyck kelimelerine bir birebir eşleme verdiğini, dolayısıyla yolların sayısının $C_n$ olduğunu gösterin. $n = 3$ için 5 yolu çizin.
+Yuvarlak bir masanın etrafında sırayla $1, \dots, 2n$ diye numaralanmış $2n$ kişi oturuyor. Aynı anda $n$ ikili hâlinde el sıkışıyorlar ve hiçbir iki kol kesişmiyor. 1. kişiden başlayarak masayı dolaşın; eşi sonra gelen kişi için $U$, eşi önce gelen kişi için $D$ yazın. Bunun, $2n$ uzunluğundaki Dyck kelimelerine bir birebir eşleme verdiğini, dolayısıyla el sıkışma biçimlerinin sayısının $C_n$ olduğunu gösterin. $n = 3$ için 5 biçimi çizin.
 :::
 
 ::: exercise exr:bij-staircase {level=2}
-(a) $k \ge 1$ olsun. $n$'nin $k$ farklı parçalı bölüntülerinin sayısının, $n - \binom{k}{2}$'nin tam $k$ parçalı bölüntülerinin sayısı kadar olduğunu gösterin. Diyagramın satırlarından $k - 1, k - 2, \dots, 1, 0$ hücre çıkarın. (b) Bunu $n = 10$ ve $k = 3$ için iki listeyle kontrol edin.
+(a) $k \ge 1$ olsun. Birbirinden farklı $k$ parçası olan $n$ bölüntülerinin sayısının, tam $k$ parçası olan $n - \binom{k}{2}$ bölüntülerinin sayısına eşit olduğunu gösterin. Diyagramın satırlarından $k - 1, k - 2, \dots, 1, 0$ hücre çıkarın. (b) Bunu $n = 10$ ve $k = 3$ için iki listeyle kontrol edin.
 :::
 
 ::: exercise exr:bij-surjection-zero {level=2}
@@ -59,7 +59,7 @@ $m, n \ge 1$ olsun. $X$, $S \subseteq [n]$ ve $h$, $[m]$'den $[n] \setminus S$ k
 :::
 
 ::: exercise exr:bij-subset-sums-p {level=2}
-$p$ bir tek asal sayı olsun. $\{1, 2, \dots, p\}$ kümesinin, her büyüklükteki, toplamı $p$'ye bölünen alt kümelerinin sayısının $(2^p - 2)/p + 2$ olduğunu gösterin. Her elemana 1 ekleyen ve $p + 1$'i 1 olarak okuyan kaydırmayı kullanın. $p = 3$ ve $p = 5$ için 4 ve 8 değerlerini listelerle kontrol edin.
+$p$, tek sayı olan bir asal olsun. $\{1, 2, \dots, p\}$ kümesinin, her büyüklükteki, toplamı $p$'ye bölünen alt kümelerinin sayısının $(2^p - 2)/p + 2$ olduğunu gösterin. Her elemana 1 ekleyen ve $p + 1$'i 1 olarak okuyan kaydırmayı kullanın. $p = 3$ ve $p = 5$ için 4 ve 8 değerlerini listelerle kontrol edin.
 :::
 
 ::: exercise exr:bij-binary-partitions {level=2}
@@ -83,15 +83,15 @@ $d_n$, $[n]$'nin çift düzensiz sıralamalarının sayısından tek olanların 
 :::
 
 ::: exercise exr:bij-imo1989-bonferroni {level=3}
-Bu alıştırma @prop:bij-imo1989 için ikinci bir ispat verir. $A_i$, $\{1, \dots, 2n\}$ kümesinin $i$ ile $i + n$'nin yan yana olduğu permütasyonlarının kümesi olsun. (a) $\lvert \bigcup_i A_i \rvert \ge \sum_i \lvert A_i \rvert - \sum_{i < j} \lvert A_i \cap A_j \rvert$ olduğunu gösterin. Tam $t$ kümede bulunan bir permütasyonun sağ tarafta kaç kez sayıldığını sayın. (b) $\lvert A_i \rvert$ ve $\lvert A_i \cap A_j \rvert$ değerlerini hesaplayın ve $(2n)!$ permütasyonun yarısından fazlasının P içerdiğini gösterin.
+Bu alıştırma @prop:bij-imo1989 için ikinci bir ispat verir. $A_i$, $\{1, \dots, 2n\}$ kümesinin $i$ ile $i + n$'nin yan yana olduğu permütasyonlarının kümesi olsun. (a) $\lvert \bigcup_i A_i \rvert \ge \sum_i \lvert A_i \rvert - \sum_{i < j} \lvert A_i \cap A_j \rvert$ olduğunu gösterin. Tam $t$ kümede bulunan bir permütasyonun sağ tarafta kaç kez sayıldığını sayın. (b) $\lvert A_i \rvert$ ve $\lvert A_i \cap A_j \rvert$ değerlerini hesaplayın ve $(2n)!$ permütasyonun yarısından fazlasının P özelliğine sahip olduğunu gösterin.
 :::
 
 ::: exercise exr:bij-k-subsets-shift {level=3}
-$n \ge 2$ ve $1 \le k < n$ olsun; $\gcd(k, n) = 1$. (a) Her $r$ için $\{0, 1, \dots, n - 1\}$ kümesinin $k$ elemanlı alt kümelerinden tam $\binom{n}{k}/n$ tanesinin toplamının $n$ modülünde $r$ kalanını verdiğini gösterin. Her elemana $n$ modülünde 1 ekleyen kaydırmayı kullanın. (b) $\{0, 1, 2, 3\}$ kümesinin 2 elemanlı alt kümelerinin listesiyle $\gcd(k, n) = 1$ koşulunun bırakılamayacağını gösterin.
+$n \ge 2$ ve $1 \le k < n$ olsun; $\gcd(k, n) = 1$. (a) Her $r$ için $\{0, 1, \dots, n - 1\}$ kümesinin $k$ elemanlı alt kümelerinden tam $\binom{n}{k}/n$ tanesinin toplamının $n$ modülünde $r$ kalanını verdiğini gösterin. Her elemana $n$ modülünde 1 ekleyen kaydırmayı kullanın. (b) $\{0, 1, 2, 3\}$ kümesinin 2 elemanlı alt kümelerinin listesiyle $\gcd(k, n) = 1$ koşulunun atılamayacağını gösterin.
 :::
 
 ::: exercise exr:bij-lamps-count {level=3}
-$M$, @prop:bij-lamps içindeki gibi, her lambanın tek sayıda kez açılıp kapandığı, $1, \dots, n$ lambalarının $k$ anahtar işleminden oluşan dizilerin sayısı olsun. Şunu gösterin:
+$M$, @prop:bij-lamps içindeki gibi, $1, \dots, n$ lambalarının durumunu değiştiren $k$ adımlık dizilerden, her lambanın durumunun tek sayıda kez değiştirildiği dizilerin sayısı olsun. Şunu gösterin:
 $$ M = \frac{1}{2^n} \sum_{j=0}^{n} (-1)^j \binom{n}{j} (n - 2j)^k . $$
 $n = 2$, $k = 4$ için $M = 8$ ve $n = 3$, $k = 5$ için $M = 60$ değerlerini kontrol edin.
 :::

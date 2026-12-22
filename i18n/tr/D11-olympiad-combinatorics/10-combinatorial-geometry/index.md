@@ -12,7 +12,7 @@ Düzleme, hiçbir üçü bir doğru üzerinde olmayan yedi nokta koyun. Bu nokta
 Hiçbir üçü bir doğru üzerinde olmayan yedi nokta üzerindeki yel değirmeni. Solda: doğru $P$ pivotunun çevresinde saat yönünde döner ve her iki tarafında üçer nokta vardır. Ortada: doğru $Q$ noktasına ulaşır. Sağda: $Q$ yeni pivottur ve doğru onun çevresinde dönmeyi sürdürür, yine her iki tarafında üçer nokta vardır.
 :::
 
-Bu bölümün problemleri nokta, doğru ve çokgenler hakkındadır ama argümanları önceki bölümlerden gelir: ekstremal bir seçim, bir değişmez, bir sayım, bir boyama ve tümevarım. Çok az geometri gerekir. Doğruları ve onların iki tarafını, açıları, alanları ve bir üçgenin ile bir yarı düzlemin, kendi iki noktası arasındaki her doğru parçasını içerdiği gerçeğini kullanırız.
+Bu bölümün problemleri nokta, doğru ve çokgenler hakkındadır ama argümanları önceki bölümlerden gelir: ekstremal bir seçim, bir değişmez, bir sayım, bir boyama ve tümevarım. Çok az geometri gerekir. Doğruları ve onların iki tarafını, açıları, alanları ve bir üçgenin ile bir yarı düzlemin, herhangi iki noktası arasındaki doğru parçasını içerdiği gerçeğini kullanırız.
 
 Kısım 1, sonlu bir kümenin hangi noktalarının dışbükey örtüsünün köşeleri olduğuna karar verir ve örtüyü monoton zincirle hesaplar. Kısım 2 doğruların oluşturduğu bölgeleri sayar ve 2013 olimpiyatının kırmızı ve mavi noktalarını ayırır. Kısım 3 doğruları noktaların çevresinde döndürür: yel değirmenini çözer ve bir kırmızı ile bir mavi noktadan geçen, iki rengi de yarıya bölen bir doğru bulur. Kısım 4 çokgenleri üçgenlere keser, köşelerini boyar ve sanat galerisi teoremini ispatlar; 2006 olimpiyatının 2006 kenarlı çokgeniyle biter. Kısım 5 üçgenleri birbirine yapıştırarak bir kafes çokgeninin alanı için Pick formülünü ispatlar.
 

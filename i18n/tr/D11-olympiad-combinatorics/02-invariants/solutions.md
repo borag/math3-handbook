@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: answer chk:ivt-what-stays
 1. Tahtadaki sayıların toplamı bir değişmezdir, çünkü hamle $a + b$ çıkarır ve $a + b$ ekler. Toplam 55 ile başlar, bu yüzden hamlelerin sırası ne olursa olsun son sayı 55'tir.
 2. Her hamlede bir para çevrilirse TT, TY, YY, YT durumları dört ayrıtlı bir döngü oluşturur ve tek bir bileşen vardır. İki para birden çevrilirse TT, YY ile ve TY, YT ile birleşir, bu yüzden iki bileşen vardır.
-3. $a, b \ge 0$ için $\lvert a - b \rvert \le \max(a, b)$ olduğundan yeni sayı, tahtadaki en büyük sayıdan büyük olmaz. Son sayı en çok 10'dur ve tek olduğu için en çok 9'dur.
+3. $a, b \ge 0$ için $\lvert a - b \rvert \le \max(a, b)$ olduğundan yeni sayı, tahtadaki en büyük sayıdan büyük olmaz. Son sayı en çok 10'dur ve tek sayı olduğu için en çok 9'dur.
 :::
 
 ::: answer chk:ivt-parity
 1. Hayır. At hamlesi açık renkli bir kareden koyu renkli bir kareye ya da tersine gider, bu yüzden atın bulunduğu karenin rengi her hamlede değişir. 25 hamleden sonra at öbür renkte durur.
-2. Üç bardağı çevirmek dik duran bardakların sayısını $-3$, $-1$, $1$ ya da $3$ kadar, yani tek bir sayı kadar değiştirir. Bu yüzden bu sayının paritesi her hamlede değişir. Sayı 0'dan 8'e gider, ikisi de çifttir, bu yüzden hamle sayısı çifttir. Bardaklar 1'den 8'e numaralanırsa işe yarayan dört hamle $\{1, 7, 8\}$, $\{2, 7, 8\}$, $\{3, 7, 8\}$ ve $\{4, 5, 6\}$'dır: 7 ve 8 numaralı bardaklar üç kez, öbürleri bir kez çevrilir.
-3. Hayır. 1 numaralı lamba 1 sınıfında, 5 numaralı lamba 2 sınıfındadır; bu yüzden $c_0 = 0$, $c_1 = 1$ ve $c_2 = 1$ olur ve $c_0 + c_1$ tektir.
+2. Üç bardağı çevirmek dik duran bardakların sayısını $-3$, $-1$, $1$ ya da $3$ kadar, yani tek sayı kadar değiştirir. Bu yüzden bu sayının paritesi her hamlede değişir. Sayı 0'dan 8'e gider, ikisi de çifttir, bu yüzden hamle sayısı çifttir. Bardaklar 1'den 8'e numaralanırsa işe yarayan dört hamle $\{1, 7, 8\}$, $\{2, 7, 8\}$, $\{3, 7, 8\}$ ve $\{4, 5, 6\}$'dır: 7 ve 8 numaralı bardaklar üç kez, öbürleri bir kez çevrilir.
+3. Hayır. 1 numaralı lamba 1 sınıfında, 5 numaralı lamba 2 sınıfındadır; bu yüzden $c_0 = 0$, $c_1 = 1$ ve $c_2 = 1$ olur ve $c_0 + c_1$ tek sayıdır.
 :::
 
 ::: answer chk:ivt-remainders
@@ -34,24 +34,24 @@ reviewed_by: ""
 
 ::: answer chk:ivt-permutations
 1. $2\,4\,1\,3$ içinde inversiyonlar $(2, 1)$, $(4, 1)$ ve $(4, 3)$'tür, yani 3 tanedir. $4\,3\,2\,1$ içinde her ikili bir inversiyondur, yani $\binom42 = 6$ tanedir.
-2. Hayır. Liste $15, 14, \dots, 1, 16$ biçimindedir. İlk 15 bileşen ters sıradadır, bu $\binom{15}{2} = 105$ inversiyon verir ve sondaki 16 bileşeni hiç inversiyon eklemez. $d = 0$ ile toplam 105'tir ve bu tektir.
+2. Hayır. Liste $15, 14, \dots, 1, 16$ biçimindedir. İlk 15 bileşen ters sıradadır, bu $\binom{15}{2} = 105$ inversiyon verir ve sondaki 16 bileşeni hiç inversiyon eklemez. $d = 0$ ile toplam 105'tir ve bu tek sayıdır.
 3. $1\,2\,3$ içinde ilk iki bileşeni takas ederek $2\,1\,3$ elde edin, sonra son ikisini takas ederek $2\,3\,1$ elde edin. İki takas gerekir: tek bir takas tek permütasyon verirdi. İnversiyonlar $(2, 1)$ ve $(3, 1)$'dir, yani ikidir ve bu çifttir.
 :::
 
 ::: answer chk:ivt-complete
-1. 2 ve 3 numaralı lambalar 2 ve 0 sınıflarındadır, bu yüzden $c_0 = 1$, $c_1 = 0$, $c_2 = 1$ olur ve $c_0 + c_1$ tektir: duruma ulaşılamaz. 1, 2, 4, 5 numaralı lambalar $c_0 = 0$, $c_1 = 2$, $c_2 = 2$ verir, bu yüzden iki toplam da çifttir ve $\{1, 2, 3\}$ ile $\{3, 4, 5\}$ üzerindeki hamleler duruma ulaştırır.
+1. 2 ve 3 numaralı lambalar 2 ve 0 sınıflarındadır, bu yüzden $c_0 = 1$, $c_1 = 0$, $c_2 = 1$ olur ve $c_0 + c_1$ tek sayıdır: duruma ulaşılamaz. 1, 2, 4, 5 numaralı lambalar $c_0 = 0$, $c_1 = 2$, $c_2 = 2$ verir, bu yüzden iki toplam da çifttir ve $\{1, 2, 3\}$ ile $\{3, 4, 5\}$ üzerindeki hamleler duruma ulaştırır.
 2. Satır toplamları $(r_1, r_2)$, $(2, 0)$, $(1, 1)$ ya da $(0, 2)$'dir ve sütun toplamları da aynı üç seçenekten biridir. $3 \cdot 3 = 9$ ikilinin her biri bir sınıftır.
-3. Hayır. Listede tek inversiyon $(8, 7)$ vardır ve boşluk köşesindedir, bu yüzden $\operatorname{inv} + d = 1$ tektir.
+3. Hayır. Listede tek inversiyon $(8, 7)$ vardır ve boşluk köşesindedir, bu yüzden $\operatorname{inv} + d = 1$ tek sayıdır.
 :::
 
 ## Alıştırmalar
 
 ::: solution exr:ivt-board-thirty
-Tahtadaki toplam $\lvert a - b \rvert - (a + b) = -2\min(a, b)$ kadar değişir, bu çift bir sayıdır; bu yüzden toplamın paritesi bir değişmezdir. Toplam $1 + 2 + \dots + 30 = 465$ ile başlar ve bu tektir. Sonda toplam, son sayıdır, bu yüzden son sayı tektir.
+Tahtadaki toplam $\lvert a - b \rvert - (a + b) = -2\min(a, b)$ kadar değişir, bu çift bir sayıdır; bu yüzden toplamın paritesi bir değişmezdir. Toplam $1 + 2 + \dots + 30 = 465$ ile başlar ve bu tek sayıdır. Sonda toplam, son sayıdır, bu yüzden son sayı da tek sayıdır.
 :::
 
 ::: solution exr:ivt-cups
-Dört bardağı çevirmek dik duran bardakların sayısını $-4$, $-2$, $0$, $2$ ya da $4$ değiştirir, bu yüzden bu sayının paritesi bir değişmezdir. Sayı 0 ile başlar ve 7 ile bitmelidir, bu yüzden bu imkânsızdır. Hamle başına beş bardakla, bardaklara $A, B, C, D, 1, 2, 3$ deyin ve $\{A, B, C, D, 1\}$, $\{A, B, C, D, 2\}$ ve $\{A, B, C, D, 3\}$ bardaklarını çevirin. $A, B, C, D$ bardaklarının her biri üç kez, 1, 2, 3 bardaklarının her biri bir kez çevrilir; bu yüzden her bardak tek sayıda çevrilir ve dik biter.
+Dört bardağı çevirmek dik duran bardakların sayısını $-4$, $-2$, $0$, $2$ ya da $4$ değiştirir, bu yüzden bu sayının paritesi bir değişmezdir. Sayı 0 ile başlar ve 7 ile bitmelidir, bu yüzden bu imkânsızdır. Hamle başına beş bardakla, bardaklara $A, B, C, D, 1, 2, 3$ deyin ve $\{A, B, C, D, 1\}$, $\{A, B, C, D, 2\}$ ve $\{A, B, C, D, 3\}$ bardaklarını çevirin. $A, B, C, D$ bardaklarının her biri üç kez, 1, 2, 3 bardaklarının her biri bir kez çevrilir; bu yüzden her bardak tek sayıda kez çevrilir ve dik biter.
 :::
 
 ::: solution exr:ivt-inversions-count
@@ -63,7 +63,7 @@ Bir hamle tahtadaki toplamı 1 azaltır ve tahtadaki sayıların adedini de 1 az
 :::
 
 ::: solution exr:ivt-difference-final
-Toplam tek olan 55 ile başlar, bu yüzden son sayı tektir. Kısım 1'deki kontrole göre en büyük sayı hiç büyümez, bu yüzden son sayı en çok 10'dur. Yani son sayı $1, 3, 5, 7, 9$ sayılarından biridir.
+Toplam, tek sayı olan 55 ile başlar, bu yüzden son sayı da tek sayıdır. Kısım 1'deki kontrole göre en büyük sayı hiç büyümez, bu yüzden son sayı en çok 10'dur. Yani son sayı $1, 3, 5, 7, 9$ sayılarından biridir.
 
 Bunların her biri son sayı olabilir. $(10, 9)$, $(8, 7)$, $(6, 5)$, $(4, 3)$, $(2, 1)$ hamleleri beş tane 1 bırakır ve bunların dördü ikişer ikişer sıfırlanır: son sayı 1'dir. $(10, 7)$, $(9, 8)$, $(6, 5)$, $(4, 3)$, $(2, 1)$ hamleleri $3, 1, 1, 1, 1$ bırakır; dört 1 sıfırlanır ve son sayı 3'tür. $(2, 3)$, $(4, 5)$, $(6, 7)$, $(8, 9)$ hamleleri $1, 1, 1, 1, 1, 10$ bırakır. 1'lerden $j$ tanesini 10'dan birer birer çıkarın, $10 - j$ elde edin ve öbür $5 - j$ tane 1'i ikişer ikişer sıfırlayın. $j = 5$, $j = 3$ ve $j = 1$ ile son sayı sırasıyla 5, 7 ve 9 olur.
 :::
@@ -81,11 +81,11 @@ $\frac{a + b}{ab} = \frac1a + \frac1b$ olduğundan sayıların çarpmaya göre t
 :::
 
 ::: solution exr:ivt-cycle-parity
-Bir $(a_1\,a_2 \dots a_m)$ devri, sondan başa doğru yapılan $m - 1$ takasın çarpımıdır: $a_1$ ile $a_2$, sonra $a_1$ ile $a_3$ ve böylece $a_1$ ile $a_m$'ye kadar. Bir sabit nokta $m = 1$ olan bir devirdir ve hiç takas gerektirmez. $p$'nin devirlerinin uzunlukları $m_1, \dots, m_c$ ise $p$, $\sum (m_j - 1) = n - c$ takasın çarpımıdır ve @cor:ivt-swap-count gereğince $\operatorname{inv}(p) \equiv n - c \pmod 2$ olur. Çift uzunluklu $m$ boyunda bir devir ile $n - m$ sabit nokta $c = n - m + 1$ devir verir, bu yüzden $n - c = m - 1$ tektir.
+Bir $(a_1\,a_2 \dots a_m)$ devri, sondan başa doğru yapılan $m - 1$ takasın çarpımıdır: $a_1$ ile $a_2$, sonra $a_1$ ile $a_3$ ve böylece $a_1$ ile $a_m$'ye kadar. Bir sabit nokta $m = 1$ olan bir devirdir ve hiç takas gerektirmez. $p$'nin devirlerinin uzunlukları $m_1, \dots, m_c$ ise $p$, $\sum (m_j - 1) = n - c$ takasın çarpımıdır ve @cor:ivt-swap-count gereğince $\operatorname{inv}(p) \equiv n - c \pmod 2$ olur. Uzunluğu çift bir $m$ sayısı olan bir devir ile $n - m$ sabit nokta $c = n - m + 1$ devir verir, bu yüzden $n - c = m - 1$ tek sayıdır.
 :::
 
 ::: solution exr:ivt-shifted-fifteen
-Hayır. Liste $16, 1, 2, \dots, 15$ biçimindedir. 16 bileşeni kendinden küçük 15 bileşenin önünde durur ve geri kalanlar sıradadır, bu yüzden 15 inversiyon vardır. Boşluk, sağ alt köşeden 3 satır ve 3 sütun uzaktadır, bu yüzden $d = 6$ olur. $15 + 6 = 21$ toplamı tektir ve @thm:ivt-fifteen gereğince konum çözülemez.
+Hayır. Liste $16, 1, 2, \dots, 15$ biçimindedir. 16 bileşeni kendinden küçük 15 bileşenin önünde durur ve geri kalanlar sıradadır, bu yüzden 15 inversiyon vardır. Boşluk, sağ alt köşeden 3 satır ve 3 sütun uzaktadır, bu yüzden $d = 6$ olur. $15 + 6 = 21$ toplamı tek sayıdır ve @thm:ivt-fifteen gereğince konum çözülemez.
 :::
 
 ::: solution exr:ivt-knights
@@ -113,15 +113,15 @@ $k \equiv W \pmod 5$ olsun ve $y$, $k$ köşesinde 2011 olan son durum eksi baş
 :::
 
 ::: hint exr:ivt-miu-complete
-İkiye katlama $\mathrm{M}\mathrm{I}^{2^j}$ verir ve 2'nin kuvvetleri 3 modülünde $1, 2, 1, 2, \dots$ gider. $2^j \ge k$ ve $2^j \equiv k \pmod 3$ olacak şekilde $j$ seçin ve $2^j - k = 3t$ yazın. Sondaki $t$ tane III bloğunu U ile değiştirin ve U harflerini ikişer ikişer silin. $t$ tekse önce 1. kuralla bir U ekleyin.
+İkiye katlama $\mathrm{M}\mathrm{I}^{2^j}$ verir ve 2'nin kuvvetleri 3 modülünde $1, 2, 1, 2, \dots$ gider. $2^j \ge k$ ve $2^j \equiv k \pmod 3$ olacak şekilde $j$ seçin ve $2^j - k = 3t$ yazın. Sondaki $t$ tane III bloğunu U ile değiştirin ve U harflerini ikişer ikişer silin. $t$ tek sayıysa önce 1. kuralla bir U ekleyin.
 :::
 
 ::: solution exr:ivt-lamps-circle
-Lambaları çemberin etrafında $0, 1, \dots, n - 1$ diye numaralayın ve sayıları $n$ modülünde okuyun. Sıradaki gibi, hamlelerin sırası önemli değildir ve her hamle geri alınabilir.
+Lambaları çemberin etrafında $0, 1, \dots, n - 1$ diye numaralayın ve sayıları $n$ modülünde okuyun. Lambaların bir sırada durduğu durumdaki gibi, hamlelerin yapılış sırası önemli değildir ve her hamle geri alınabilir.
 
 $3 \nmid n$ olsun. $\{k, k + 1, k + 2\}$ ve $\{k + 1, k + 2, k + 3\}$ üzerindeki hamleler birlikte yalnızca $k$ ve $k + 3$ lambalarını çevirir. $3 \nmid n$ olduğundan çember etrafındaki 3'er 3'er adımlar her lambaya uğrar, bu yüzden bu tür ikililerin bir zinciri, başka hiçbir lambaya dokunmadan herhangi iki lambayı çevirir. Bir hamle $k$, $k + 1$, $k + 2$ lambalarını çevirir ve $\{k + 1, k + 2\}$ ikilisi bunların ikisini geri çevirir, bu yüzden $k$ lambası başka hiçbir lamba olmadan çevrilebilir. O zaman her duruma ulaşılabilir.
 
-$3 \mid n$ olsun. O zaman bir lambanın 3 modülündeki sınıfı bütün çember boyunca tanımlıdır ve bir hamle her sınıftan bir lamba çevirir. @prop:ivt-lamps içindeki gibi, 2 modülünde $c_0 + c_1$ ve $c_1 + c_2$ değişmezdir; bu yüzden yalnızca $c_0$, $c_1$, $c_2$ değerlerinin üçü de aynı pariteye sahip olduğu durumlara ulaşılabilir ve bunlar durumların dörtte biridir, yani $2^{n-2}$ tanedir. Hepsine ulaşılabilir. Aynı sınıftan iki lamba, 3'er 3'er adımlardan oluşan bir zincirle bağlanır. Bu yüzden yukarıdaki ikili hamleler bir sınıfın herhangi iki lambasını çevirir ve üç sayısı da çift olan her duruma ulaşır. Bir hamle daha üç sayıyı da tek yapar ve ikili hamleler üç sayısı da tek olan her duruma ulaşır.
+$3 \mid n$ olsun. O zaman bir lambanın 3 modülündeki sınıfı bütün çember boyunca tanımlıdır ve bir hamle her sınıftan bir lamba çevirir. @prop:ivt-lamps içindeki gibi, 2 modülünde $c_0 + c_1$ ve $c_1 + c_2$ değişmezdir; bu yüzden yalnızca $c_0$, $c_1$, $c_2$ değerlerinin üçünün de aynı pariteye sahip olduğu durumlara ulaşılabilir ve bunlar durumların dörtte biridir, yani $2^{n-2}$ tanedir. Hepsine ulaşılabilir. Aynı sınıftan iki lamba, 3'er 3'er adımlardan oluşan bir zincirle bağlanır. Bu yüzden yukarıdaki ikili hamleler bir sınıfın herhangi iki lambasını çevirir ve üç sayısı da çift olan her duruma ulaşır. Bir hamle daha üç sayıyı da tek yapar ve ikili hamleler üç sayısı da tek olan her duruma ulaşır.
 :::
 
 ::: solution exr:ivt-chameleon-rule

@@ -11,7 +11,7 @@ Düşmeyi bırakan bir monovaryant, kaldığı durumlar hakkında bize bir şey 
 ## Oslo Bankası
 
 ::: example ex:mono-oslo (IMO 2022, Problem 1)
-Oslo Bankası alüminyum madenî paralar A ve bronz madenî paralar B basar. Marianne'in her türden $n$ madenî parası var ve bunlar bir satırda, herhangi bir düzende dizilidir. Aynı türden yan yana madenî paralardan oluşan bir diziye zincir denir. $k$ sayısı $1 \le k \le 2n$ olacak şekilde sabittir. Marianne şu hamleyi tekrarlar: soldan $k$. madenî parayı içeren en uzun zinciri alır ve sırasını bozmadan satırın sol ucuna taşır. Her başlangıç satırı için, bir anda soldaki $n$ madenî paranın hepsinin aynı türden olduğu tüm $(n, k)$ ikililerini bulun.
+Oslo Bankası alüminyum madenî paralar A ve bronz madenî paralar B basar. Marianne'in her türden $n$ madenî parası var ve bunlar bir satırda, herhangi bir düzende dizilidir. Aynı türden yan yana madenî paralardan oluşan bir diziye zincir denir. $k$ sayısı $1 \le k \le 2n$ olacak şekilde sabittir. Marianne şu hamleyi tekrarlar: soldan $k$. madenî parayı içeren en uzun zinciri alır ve sırasını bozmadan satırın sol ucuna taşır. Her başlangıç satırı için, sürecin en az bir anında soldaki $n$ madenî paranın hepsinin aynı türden olduğu tüm $(n, k)$ ikililerini bulun.
 :::
 
 Bu, Oslo'da yapılan olimpiyatın 1. problemiydi [@imo2022]. Problem, $n = 4$, $k = 4$ örneğini verir: AABBBABA, BBBAAABA, AAABBBBA, BBBBAAAA satırları gelir ve ondan sonra satır aynı kalır. @fig:mono-oslo, $n = 4$ ve $k = 5$ ile bir koşuyu gösteriyor.
@@ -24,7 +24,7 @@ Satırı bloklarına, yani en uzun zincirlerine ayırın; komşu blokların tür
 
 ## Blok sayısı hiç artmaz
 
-Bloklar türce dönüşümlüdür; bu yüzden ilk ve son blok, ancak ve ancak $c$ tekse aynı türdendir. Bir hamle, $k$. madenî parayı içeren $X$ bloğunu öne alır. Üç durum vardır.
+Bloklar türce dönüşümlüdür; bu yüzden ilk ve son blok, ancak ve ancak $c$ tek sayıysa aynı türdendir. Bir hamle, $k$. madenî parayı içeren $X$ bloğunu öne alır. Üç durum vardır.
 
 - $X$ ilk bloktur. Hiçbir şey değişmez ve hiçbir zaman da değişmeyecektir, çünkü $k$. madenî para ilk blokta kalır.
 - $X$, ilk ve son blokların kesinlikle arasındadır. İki komşusu aynı türdendir ve $X$ ayrılınca birleşirler: $c$ 2 azalır. Önde $X$, eski ilk blokla aynı türdense onunla birleşir; değilse $X$ yeni bir bloktur. Yani $c$ 1 ya da 2 azalır.
@@ -35,7 +35,7 @@ Her durumda $c$ hiç artmaz, dolayısıyla $c$ bir monovaryanttır. Bir doğal s
 ## Cevap
 
 ::: proposition prop:mono-oslo (Oslo Bankası'nın madenî paraları)
-“Her başlangıç satırı için bir anda soldaki $n$ madenî paranın hepsi aynı türdendir” önermesi ancak ve ancak $n \le k \le \lceil 3n/2 \rceil$ ise doğrudur.
+“Her başlangıç satırı için sürecin en az bir anında soldaki $n$ madenî paranın hepsi aynı türdendir” önermesi ancak ve ancak $n \le k \le \lceil 3n/2 \rceil$ ise doğrudur.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ Her durumda $c$ hiç artmaz, dolayısıyla $c$ bir monovaryanttır. Bir doğal s
 
 Bir hamlenin ilk bloğu aldığını varsayalım. O zaman ilk blok $k$. madenî parayı içerir, yani en az $k \ge n$ madenî parası vardır. Kendi türünün $n$ madenî parasının hepsini içerir ve satırda 2 blok vardır; bu, $c \ge 3$ ile çelişir.
 
-Demek ki her hamle son bloğu alır ve $c$ çifttir, yani $c \ge 4$. Hamle blokların sırasını bir adım döndürür, bu yüzden $c$ hamle içinde her blok bir kez son blok olur. Son blok her zaman $k$. madenî parayı içerir, yani $k$ ya da daha önceki yerden $2n$ yerine kadar uzanır ve en az $2n - k + 1$ madenî parası vardır. Böylece her bloğun en az $2n - k + 1$ madenî parası vardır. $c \ge 4$ olduğu için en az iki blok A'dan oluşur ve yalnızca $n$ tane A madenî parası vardır. Dolayısıyla $2(2n - k + 1) \le n$, yani $k \ge \frac{3n}{2} + 1$. Bu, $\lceil 3n/2 \rceil$'den büyüktür ve $k$ seçimimizle çelişir. Demek ki bir anda $c = 2$ olur.
+Demek ki her hamle son bloğu alır ve $c$ çifttir, yani $c \ge 4$. Hamle blokların sırasını bir adım döndürür, bu yüzden $c$ hamle içinde her blok bir kez son blok olur. Son blok her zaman $k$. madenî parayı içerir, yani $k$ ya da daha önceki yerden $2n$ yerine kadar uzanır ve en az $2n - k + 1$ madenî parası vardır. Böylece her bloğun en az $2n - k + 1$ madenî parası vardır. $c \ge 4$ olduğu için en az iki blok A'dan oluşur ve yalnızca $n$ tane A madenî parası vardır. Dolayısıyla $2(2n - k + 1) \le n$, yani $k \ge \frac{3n}{2} + 1$. Bu, $\lceil 3n/2 \rceil$'den büyüktür ve $k$ seçimimizle çelişir. Demek ki sürecin bir anında $c = 2$ olur.
 
 Şimdi $k < n$ olsun. $\mathrm{A}^{n-1}\mathrm{B}^n\mathrm{A}$ ile başlayın; yani $n - 1$ madenî para A, sonra $n$ madenî para B, sonra bir madenî para A. $k$. madenî para ilk bloktadır, bu yüzden satır hiç değişmez ve soldaki $n$ madenî parası $n - 1$ tane A ve bir tane B'dir.
 

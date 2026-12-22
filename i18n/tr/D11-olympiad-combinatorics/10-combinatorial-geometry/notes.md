@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-E. Klein, 1930'ların başında genel konumdaki çok sayıda noktanın, $n$ köşeli bir dışbükey çokgenin köşelerini içermek zorunda olup olmadığını sordu. Beş noktanın bir dışbükey dörtgen içerdiğini ispatladı. P. Erdős ve G. Szekeres 1935'te onun sorusunu yanıtladı. Makalelerine göre E. Makai dokuz noktanın bir dışbükey beşgen içerdiğini ispatlamıştı [@erdos1935]. Dokuz nokta durumunun yayımlanmış ilk ispatı J. D. Kalbfleisch, J. G. Kalbfleisch ve R. G. Stanton'a aittir [@kalbfleisch1970] ve bu ispat @exr:cgeo-pentagon-nine ile verilir.
+E. Klein, 1930'ların başında genel konumdaki çok sayıda noktanın, $n$ köşeli bir dışbükey çokgenin köşelerini içermek zorunda olup olmadığını sordu. Beş noktanın bir dışbükey dörtgen içerdiğini ispatladı. P. Erdős ve G. Szekeres 1935'te onun sorusunu yanıtladı. Makalelerine göre E. Makai dokuz noktanın bir dışbükey beşgen içerdiğini ispatlamıştı [@erdos1935]. Dokuz nokta durumunun yayımlanmış ilk ispatı J. D. Kalbfleisch, J. G. Kalbfleisch ve R. G. Stanton'a aittir [@kalbfleisch1970] ve bu durum @exr:cgeo-pentagon-nine alıştırmasıdır.
 
 @alg:cgeo-hull içindeki monoton zincir, noktaları açıya göre sıralayan daha eski bir yöntemin bir çeşidi olarak 1979'da yayımlayan A. M. Andrew'a aittir [@andrew1979]. Yalnızca @eq:cgeo-cross işaretine ihtiyaç duyar, bu yüzden tam sayı koordinatlarla yuvarlama hatası yapmaz.
 
@@ -20,7 +20,7 @@ Adı konmuş üç problem Uluslararası Matematik Olimpiyatı'ndan gelir. @prop:
 
 ## Buradan nereye
 
-G26, Dışbükey Geometri, her boyuttaki dışbükey kümeleri inceler: Helly, Radon ve Carathéodory teoremlerini, politopları ve dışbükey cisimlerin toplamlarının hacimlerini. D13, doğru ve hiperdüzlem düzenlemelerinin bölgelerini karakteristik polinomla sayar. Bu, @prop:cgeo-bounded sonucunu ve onun daha yüksek boyutlardaki biçimini verir. D23, nokta ve doğruların kesişimlerinin sayısını Szemerédi-Trotter teoremi ve kesişme lemmasıyla sınırlar. Bu araçlar, @exr:cgeo-halving-count içindeki yarılayan doğruların sayısını da yukarıdan sınırlar. D12, sıralamanın yaklaşık $n \log_2 n$ karşılaştırma gerektirdiğini ispatlar. Dışbükey örtü de bu kadar karşılaştırma gerektirir, çünkü bir örtü algoritması bir parabol üzerine yerleştirilmiş sayıları sıralayabilir.
+G26, Dışbükey Geometri, her boyuttaki dışbükey kümeleri inceler: Helly, Radon ve Carathéodory teoremlerini, politopları ve dışbükey cisimlerin toplamlarının hacimlerini. D13, doğru ve hiperdüzlem düzenlemelerinin bölgelerini karakteristik polinomla sayar. Bu, @prop:cgeo-bounded sonucunu ve onun daha yüksek boyutlardaki biçimini verir. D23, noktalar ile doğrular arasındaki gelişlerin sayısını Szemerédi-Trotter teoremi ve kesişme lemmasıyla sınırlar. Bu araçlar, @exr:cgeo-halving-count içindeki yarılayan doğruların sayısını da yukarıdan sınırlar. D12, sıralamanın yaklaşık $n \log_2 n$ karşılaştırma gerektirdiğini ispatlar. Dışbükey örtü de bu kadar karşılaştırma gerektirir, çünkü bir örtü algoritması bir parabol üzerine yerleştirilmiş sayıları sıralayabilir.
 
 Klein'ın sorusu hâlâ açıktır. Erdős ve Szekeres, genel konumdaki $2^{n-2} + 1$ noktanın her zaman $n$ köşeli bir dışbükey çokgen içerdiği sanısını ortaya attılar. A. Suk 2017'de $2^{n + o(n)}$ noktanın yeterli olduğunu ispatladı. Hikâyenin bu kısmını D23 anlatır.
 

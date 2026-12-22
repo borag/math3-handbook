@@ -33,13 +33,13 @@ Bu ağırlık ancak ve ancak $\omega^a = 1$ ya da $\omega^b = 1$ ise, yani $k$, 
 
 ## Bir kenarı tam sayı olan dikdörtgenler
 
-Sıradaki teorem kafesin dışına çıkar. Karolar artık düzlemde kenarları eksenlere paralel, herhangi gerçek boyutlu dikdörtgenlerdir. Bir kenarın uzunluğu bir tam sayı ise o kenara tam sayı uzunluklu kenar denir.
+Sıradaki teorem ızgaranın dışına çıkar. Karolar artık düzlemde kenarları eksenlere paralel, boyutları herhangi gerçek sayılar olan dikdörtgenlerdir. Bir kenarın uzunluğu bir tam sayı ise o kenara tam sayı uzunluklu kenar denir.
 
 ::: theorem thm:tile-integer-side (Tam sayı kenar teoremi)
 Bir dikdörtgen, her birinin en az bir kenarı tam sayı uzunluklu olan sonlu sayıda dikdörtgene bölünürse, bu dikdörtgenin tam sayı uzunluklu bir kenarı vardır.
 :::
 
-S. Wagon 1987'de bu teoremin on dört ispatını derledi [@wagon1987]. Aşağıdaki ispat, satranç tahtasının kafesini yarım birimlik bir kafesle değiştirir.
+S. Wagon 1987'de bu teoremin on dört ispatını derledi [@wagon1987]. Aşağıdaki ispat, satranç tahtasının ızgarasının yerine yarım birimlik bir ızgara koyar.
 
 ::: proof
 Düzlemi kenarı $\tfrac12$ olan karelerle boyayın, @fig:tile-integer-side içindeki solda olduğu gibi: $[\tfrac i2, \tfrac{i+1}{2}] \times [\tfrac j2, \tfrac{j+1}{2}]$ karesi, $i + j$ çift olduğunda koyu, $i + j$ tek olduğunda açıktır. Kenarları eksenlere paralel bir $R$ dikdörtgeni için $D(R)$, koyu kısmının alanından açık kısmının alanını çıkarmakla bulunan sayı olsun.
@@ -53,7 +53,7 @@ Büyük dikdörtgeni sol alt köşesi orijin olacak biçimde kaydırın: $R = [0
 :::
 
 ::: figure fig:tile-integer-side {fig=d11-tile-integer-side}
-Yarım birimlik dama tahtası. Solda: her birinin tam sayı uzunluklu bir kenarı olan altı dikdörtgene bölünmüş $3.5 \times 3$ dikdörtgeni; her biri kadar koyu alan ve açık alan örter. Sağda: $[0, 1.75] \times [0, 1.25]$ dikdörtgeni. Genişliği 1 olan şerit ile yüksekliği 1 olan şerit dengelidir. $0.75 \times 0.25$ boyutlu köşede $\tfrac18$ koyu, $\tfrac1{16}$ açık alan vardır, yani $D = h(0.75) h(0.25) = \tfrac1{16}$.
+Yarım birimlik dama tahtası. Solda: her birinin tam sayı uzunluklu bir kenarı olan altı dikdörtgene bölünmüş $3.5 \times 3$ dikdörtgeni; bu yüzden her biri açık alan kadar koyu alan örter. Sağda: $[0, 1.75] \times [0, 1.25]$ dikdörtgeni. Genişliği 1 olan şerit ile yüksekliği 1 olan şerit dengelidir. $0.75 \times 0.25$ boyutlu köşede $\tfrac18$ koyu, $\tfrac1{16}$ açık alan vardır, yani $D = h(0.75) h(0.25) = \tfrac1{16}$.
 :::
 
 İspat, renklerin sayı yerine alanlarla ölçüldüğü bir boyama argümanıdır. Orijinin seçimi önemlidir. Tam sayı kenarı olmayan bir dikdörtgen başka bir yerde yine de $D = 0$ olabilir, bu yüzden ispat önce büyük dikdörtgeni boyamanın bir köşesine kaydırır. $e^{2\pi i (x + y)}$ fonksiyonunun bir dikdörtgen üzerindeki integrali ikinci bir ispat verir. Bu, yukarıdaki karmaşık ağırlığın sürekli hâlidir (@exr:tile-integer-side-complex).

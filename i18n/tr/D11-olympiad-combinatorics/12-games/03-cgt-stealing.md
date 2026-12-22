@@ -10,7 +10,7 @@ Bazı oyunlar için ilk oyuncunun kazandığını ispatlayabiliriz ve yine de na
 
 ## Her tahtada XOX
 
-Sonlu bir hücre kümesi ve onun bazı alt kümelerini alın; bunlar doğrulardır. İki oyuncu sırayla sahibi olmayan bir hücreyi alır. Bir doğrunun bütün hücrelerine ilk sahip olan oyuncu kazanır. Bütün hücreler alınmış ve kimse kazanmamışsa oyun berabere biter. XOX oyununda 9 hücre ve 8 doğru vardır. $m \times n$ tahtada $k$ taşı yan yana dizme oyununda doğrular, yatay, dikey ve köşegen yönlerdeki $k$ komşu hücrelik sıralardır. Bu oyunlar taraflıdır, çünkü her oyuncunun işaretleri farklı türdedir.
+Sonlu bir hücre kümesi ve onun bazı alt kümelerini alın; bunlar doğrulardır. İki oyuncu sırayla sahibi olmayan bir hücreyi alır. Bir doğrunun bütün hücrelerine ilk sahip olan oyuncu kazanır. Bütün hücreler alınmış ve kimse kazanmamışsa oyun berabere biter. XOX oyununda 9 hücre ve 8 doğru vardır. $m \times n$ tahtada $k$ taşı yan yana dizme oyununda doğrular, yatay, düşey ve köşegen yönlerdeki $k$ komşu hücrelik sıralardır. Bu oyunlar taraflıdır, çünkü her oyuncunun işaretleri farklı türdedir.
 
 ::: proposition prop:cgt-tic-tac-toe (İlk oyuncu kaybetmez)
 Böyle bir oyunda ikinci oyuncunun kazanma stratejisi yoktur. Yani ilk oyuncu kazanmayı ya da berabere kalmayı zorlayabilir.

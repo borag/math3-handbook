@@ -105,10 +105,10 @@ for step := 0; step < limit; step++ {
 return states, false
 ```
 
-Testler, bileşenleri $-4$ ile $4$ arasında olan ve toplamı pozitif olan her başlangıcı çalıştırır. Her biri için sürecin durduğunu, $f$'nin her adımda en az $2S$ azaldığını ve adım sayısının en çok $f/(2S)$ olduğunu kontrol ederler. @fig:mono-stop içindeki, $3, 1, -5, 2, 0$ durumundan başlayan koşuda $S = 1$'dir ve $f$ 92'den 2'ye düşerken 21 adım sürer.
+Testler, bileşenleri $-4$'ten $4$'e kadar olan ve toplamı pozitif olan her başlangıcı çalıştırır. Her biri için sürecin durduğunu, $f$'nin her adımda en az $2S$ azaldığını ve adım sayısının en çok $f/(2S)$ olduğunu kontrol ederler. @fig:mono-stop içindeki, $3, 1, -5, 2, 0$ durumundan başlayan koşuda $S = 1$'dir ve $f$ 92'den 2'ye düşerken 21 adım sürer.
 
 ::: check chk:mono-must-stop
 1. Beşgen sürecini $1, 1, 1, 1, -3$ durumundan, her zaman ilk negatif sayıda çalıştırın. Kaç adım sürer? $f$'yi başlangıçta ve sonda hesaplayın.
 2. Durumları gerçek sayılar olan, kesin bir monovaryantı bulunan ve hiç durmayan bir süreç bulun.
-3. $n$ taşlık bir yığın, yığınlara bölünüyor. Bir hamle, en az 2 taşlık bir yığını alır ve onu iki daha küçük yığına böler. Sürecin durduğunu gösterin ve hamle sayısını bulun.
+3. $n$ taşlık bir yığın, yığınlara bölünüyor. Bir hamle, en az 2 taşlık bir yığını alır ve onu daha küçük iki yığına böler. Sürecin durduğunu gösterin ve hamle sayısını bulun.
 :::

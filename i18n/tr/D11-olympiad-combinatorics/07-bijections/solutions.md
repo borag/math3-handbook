@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:bij-same-size
-1. Bunların sayısı $\binom{4}{2} = 6$'dır. $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$, $2 + 2 + 1$, $2 + 1 + 2$ ve $1 + 2 + 2$ bileşimleri sırasıyla $\{3, 4\}$, $\{1, 4\}$, $\{1, 2\}$, $\{2, 4\}$, $\{2, 3\}$ ve $\{1, 3\}$ aralık kümelerini verir.
-2. 1 ve 2 numaralı lambalar için, $N$'nin saydığı dizilerde 1 numaralı lamba tek sayıda, 2 numaralı lamba çift sayıda açılıp kapanır: $1, 1, 1$ ve $1, 2, 2$ ve $2, 1, 2$ ve $2, 2, 1$. $M$'nin saydığı tek dizi $1, 1, 1$'dir. Yani $N = 4 = 2^{3-1} M$.
-3. $1, 1, 1, 2$ dizisinde 2 numaralı lamba yalnızca 4. adımda açılıp kapanır. Bir ters görüntü, $\{4\}$'ün bir çift alt kümesinin adımlarında onun yerine 4 numaralı lambayı açıp kapatır. Tek çift alt küme boş kümedir, bu yüzden 4. adım 2 numaralı lambayı açıp kapatır.
+1. Bunların sayısı $\binom{4}{2} = 6$'dır. $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$, $2 + 2 + 1$, $2 + 1 + 2$ ve $1 + 2 + 2$ bileşimleri sırasıyla $\{3, 4\}$, $\{1, 4\}$, $\{1, 2\}$, $\{2, 4\}$, $\{2, 3\}$ ve $\{1, 3\}$ boşluk kümelerini verir.
+2. 1 ve 2 numaralı lambalar için, $N$'nin saydığı dizilerde 1 numaralı lambanın durumu tek sayıda kez, 2 numaralı lambanın durumu çift sayıda kez değiştirilir: $1, 1, 1$ ve $1, 2, 2$ ve $2, 1, 2$ ve $2, 2, 1$. $M$'nin saydığı tek dizi $1, 1, 1$'dir. Yani $N = 4 = 2^{3-1} M$.
+3. $1, 1, 1, 2$ dizisinde 2 numaralı lambanın durumu yalnızca bir kez, 4. adımda değiştirilir. Bir ters görüntü, $\{4\}$'ün eleman sayısı çift olan bir alt kümesinin adımlarında onun yerine 4 numaralı lambanın durumunu değiştirir. Eleman sayısı çift olan yalnızca bir alt küme vardır, o da boş kümedir; bu yüzden 4. adım 2 numaralı lambanın durumunu değiştirir.
 :::
 
 ::: answer chk:bij-catalan
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:bij-involutions
 1. Sol taraf $1 - 5 + 10 = 6$, sağ taraf $\binom{4}{2} = 6$'dır. Eşi olmayan kümeler, $\{2, 3, 4, 5\}$'in altı tane 2 elemanlı alt kümesidir.
 2. Özdeşlik permütasyonunun en küçük sabit noktası 1'dir, bu yüzden eşi (özdeşlik, $\{1, 2, 3\}$) olur. Sabit ikililer (bir düzensiz sıralama, $\varnothing$) biçimindedir ve iki tanedir: uzunluğu 3 olan iki devir.
-3. 2 uzunluklu bir devirde $n = 4$ olan birinci tür: $(1 \, 4)(2 \, 3)$, $(2 \, 4)(1 \, 3)$ ve $(3 \, 4)(1 \, 2)$. 4'ün daha uzun bir devirde olduğu ikinci tür: uzunluğu 4 olan altı devir. Yani $9 = 3 \cdot (2 + 1)$; her $\sigma(4)$ değeri için ikinci türden $D_3 = 2$, birinci türden $D_2 = 1$ düzensiz sıralama vardır.
+3. $n = 4$'ün uzunluğu 2 olan bir devirde olduğu birinci tür: $(1 \, 4)(2 \, 3)$, $(2 \, 4)(1 \, 3)$ ve $(3 \, 4)(1 \, 2)$. 4'ün daha uzun bir devirde olduğu ikinci tür: uzunluğu 4 olan altı devir. Yani $9 = 3 \cdot (2 + 1)$; her $\sigma(4)$ değeri için ikinci türden $D_3 = 2$, birinci türden $D_2 = 1$ düzensiz sıralama vardır.
 :::
 
 ::: answer chk:bij-partitions
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bij-ones-twos
-(a) $2j + 1$ parçası ile $j$ tane 2 parçalı $1, 2, \dots, 2$ bloğunun toplamı aynıdır, bu yüzden görüntü, 1 ile başlayan, 1'lerden ve 2'lerden oluşan bir $n$ bileşimidir. Geri dönmek için, 1'lerden ve 2'lerden oluşan ve 1 ile başlayan bir bileşimi her 1 parçasının hemen önünden kesin. Her blok, ardından bazı 2'ler gelen bir 1'dir ve bir tek parça verir. Yani eşleme bir birebir eşlemedir. İlk 1 parçasını çıkarmak, 1'lerden ve 2'lerden oluşan $n - 1$ bileşimlerine bir birebir eşlemedir, bu yüzden $f_n = g_{n-1}$. (b) 1'lerden ve 2'lerden oluşan $n$ bileşimlerini son parçalarına göre ayırın. 1 ile bitenler $n - 1$ bileşimlerini, 2 ile bitenler $n - 2$ bileşimlerini verir. Yani $g_n = g_{n-1} + g_{n-2}$ ve $g_0, g_1, \dots, g_4 = 1, 1, 2, 3, 5$. 5'in tek parçalı bileşimleri $5$, $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$ ve $1 + 1 + 1 + 1 + 1$'dir, bu yüzden $f_5 = 5 = g_4$.
+(a) $2j + 1$ parçası ile $j$ tane 2 parçalı $1, 2, \dots, 2$ bloğunun toplamı aynıdır, bu yüzden görüntü, 1 ile başlayan, 1'lerden ve 2'lerden oluşan bir $n$ bileşimidir. Geri dönmek için, 1'lerden ve 2'lerden oluşan ve 1 ile başlayan bir bileşimi her 1 parçasının hemen önünden kesin. Her blok, ardından bazı 2'ler gelen bir 1'dir ve tek sayı olan bir parça verir. Yani eşleme bir birebir eşlemedir. İlk 1 parçasını çıkarmak, 1'lerden ve 2'lerden oluşan $n - 1$ bileşimlerine bir birebir eşlemedir, bu yüzden $f_n = g_{n-1}$. (b) 1'lerden ve 2'lerden oluşan $n$ bileşimlerini son parçalarına göre ayırın. 1 ile bitenler $n - 1$ bileşimlerini, 2 ile bitenler $n - 2$ bileşimlerini verir. Yani $g_n = g_{n-1} + g_{n-2}$ ve $g_0, g_1, \dots, g_4 = 1, 1, 2, 3, 5$. 5'in bileşimlerinden bütün parçaları tek sayı olanlar $5$, $3 + 1 + 1$, $1 + 3 + 1$, $1 + 1 + 3$ ve $1 + 1 + 1 + 1 + 1$'dir, bu yüzden $f_5 = 5 = g_4$.
 :::
 
 ::: solution exr:bij-catalan-read
@@ -57,11 +57,11 @@ Toplam 2'dir. 0 başlangıcından kısmi toplamlar $1, 2, 1, 1, 2, 1, 2$'dir, 6 
 :::
 
 ::: solution exr:bij-glaisher-small
-(a) 7 parçası bir kez geçer ve kalır. 3 parçası iki kez geçer, $2 = 0 + 1 \cdot 2$, bu yüzden bir 6 parçası olur. 1 parçası dört kez geçer, $4 = 1 \cdot 2^2$, bu yüzden bir 4 parçası olur. Görüntü $7 + 6 + 4$'tür. (b) Her parçayı bir tek sayı çarpı 2'nin bir kuvveti olarak yazın: $8 = 1 \cdot 8$, $4 = 1 \cdot 4$, $3 = 3 \cdot 1$ ve $2 = 1 \cdot 2$. Tek çarpanı 1 olan parçalar $8 + 4 + 2 = 14$ tane 1 parçası verir, 3 parçası da bir 3 parçası verir. Yani $\lambda = 3 + 1 + 1 + \dots + 1$'dir, on dört tane 1 vardır ve toplam iki tarafta da 17'dir.
+(a) 7 parçası bir kez geçer ve kalır. 3 parçası iki kez geçer, $2 = 0 + 1 \cdot 2$, bu yüzden bir 6 parçası olur. 1 parçası dört kez geçer, $4 = 1 \cdot 2^2$, bu yüzden bir 4 parçası olur. Görüntü $7 + 6 + 4$'tür. (b) Her parçayı, tek sayı olan bir çarpan ile 2'nin bir kuvvetinin çarpımı olarak yazın: $8 = 1 \cdot 8$, $4 = 1 \cdot 4$, $3 = 3 \cdot 1$ ve $2 = 1 \cdot 2$. Tek sayı olan çarpanı 1 olan parçalar $8 + 4 + 2 = 14$ tane 1 parçası verir, 3 parçası da bir 3 parçası verir. Yani $\lambda = 3 + 1 + 1 + \dots + 1$'dir, on dört tane 1 vardır ve toplam iki tarafta da 17'dir.
 :::
 
 ::: solution exr:bij-franklin-eight
-8'in farklı parçalı bölüntüleri $8$, $7 + 1$, $6 + 2$, $5 + 3$, $5 + 2 + 1$ ve $4 + 3 + 1$'dir. Franklin hamlesi $8$ ile $7 + 1$'i, $6 + 2$ ile $5 + 2 + 1$'i, $5 + 3$ ile $4 + 3 + 1$'i eşler. Örneğin $6 + 2$ için $b = 2$ ve $s = 1$'dir, bu yüzden üst hücre yeni bir satıra iner ve $5 + 2 + 1$ elde edilir. Her ikilide parça sayısı çift olan bir, tek olan bir bölüntü vardır, bu yüzden $e(8) = o(8) = 3$ olur. 8, $j (3j \mp 1)/2$ biçiminde olmadığından istisnai bölüntü yoktur.
+8'in bölüntülerinden parçaları birbirinden farklı olanlar $8$, $7 + 1$, $6 + 2$, $5 + 3$, $5 + 2 + 1$ ve $4 + 3 + 1$'dir. Franklin hamlesi $8$ ile $7 + 1$'i, $6 + 2$ ile $5 + 2 + 1$'i, $5 + 3$ ile $4 + 3 + 1$'i eşler. Örneğin $6 + 2$ için $b = 2$ ve $s = 1$'dir, bu yüzden üst hücre yeni bir satıra iner ve $5 + 2 + 1$ elde edilir. Her ikilide parça sayısı çift olan bir, tek olan bir bölüntü vardır, bu yüzden $e(8) = o(8) = 3$ olur. 8, $j (3j \mp 1)/2$ biçiminde olmadığından istisnai bölüntü yoktur.
 :::
 
 ::: solution exr:bij-rotation-three
@@ -87,7 +87,7 @@ Her ikili, önce gelen kişiye bir $U$, öbürüne bir $D$ verir, bu yüzden kel
 :::
 
 ::: solution exr:bij-staircase
-(a) $\lambda_1 > \lambda_2 > \dots > \lambda_k \ge 1$ olsun ve $\mu_i = \lambda_i - (k - i)$ alalım. O zaman $\mu_i - \mu_{i+1} = \lambda_i - \lambda_{i+1} - 1 \ge 0$ ve $\mu_k = \lambda_k \ge 1$'dir, bu yüzden $\mu$ tam $k$ parçalı bir bölüntüdür. Toplamı $n - (0 + 1 + \dots + (k - 1)) = n - \binom{k}{2}$'dir. $\mu_i$ parçasına $k - i$ eklemek yine farklı parçalar verir, bu yüzden eşleme bir birebir eşlemedir. (b) 10'un 3 farklı parçalı bölüntüleri $7 + 2 + 1$, $6 + 3 + 1$, $5 + 4 + 1$ ve $5 + 3 + 2$'dir. Bunlar, 7'nin 3 parçalı dört bölüntüsü olan $5 + 1 + 1$, $4 + 2 + 1$, $3 + 3 + 1$ ve $3 + 2 + 2$'ye gider.
+(a) $\lambda_1 > \lambda_2 > \dots > \lambda_k \ge 1$ olsun ve $\mu_i = \lambda_i - (k - i)$ alalım. O zaman $\mu_i - \mu_{i+1} = \lambda_i - \lambda_{i+1} - 1 \ge 0$ ve $\mu_k = \lambda_k \ge 1$'dir, bu yüzden $\mu$ tam $k$ parçalı bir bölüntüdür. Toplamı $n - (0 + 1 + \dots + (k - 1)) = n - \binom{k}{2}$'dir. $\mu_i$ parçasına $k - i$ eklemek yine birbirinden farklı parçalar verir, bu yüzden eşleme bir birebir eşlemedir. (b) 10'un bölüntülerinden birbirinden farklı 3 parçası olanlar $7 + 2 + 1$, $6 + 3 + 1$, $5 + 4 + 1$ ve $5 + 3 + 2$'dir. Bunlar, 7'nin 3 parçalı dört bölüntüsü olan $5 + 1 + 1$, $4 + 2 + 1$, $3 + 3 + 1$ ve $3 + 2 + 2$'ye gider.
 :::
 
 ::: solution exr:bij-surjection-zero
@@ -95,11 +95,11 @@ Her ikili, önce gelen kişiye bir $U$, öbürüne bir $D$ verir, bu yüzden kel
 :::
 
 ::: solution exr:bij-subset-sums-p
-$g$, $\{1, \dots, p\}$'nin bir $A$ alt kümesinin her elemanına 1 eklesin; burada $p + 1$ sayısı 1 diye okunur. @prop:bij-imo1995 ispatındaki gibi, $g$ toplamı $p$ modülünde $\lvert A \rvert$ kadar değiştirir. Boş küme ve bütün küme sabittir. Toplamları $0$ ve $p (p + 1)/2$'dir ve $p$ tek olduğundan ikisi de $p$'ye bölünür. Diğer her kümenin $0 < t < p$ elemanı vardır, bu yüzden yörüngesinde $p$ küme vardır; toplamları $\sigma, \sigma + t, \dots, \sigma + (p - 1) t$'dir, $p$ modülünde hepsi farklıdır ve bunlardan tek biri iyidir. Yani iyi kümelerin sayısı $(2^p - 2)/p + 2$'dir. $p = 3$ için bunlar $\varnothing$, $\{3\}$, $\{1, 2\}$ ve $\{1, 2, 3\}$'tür. $p = 5$ için bunlar $\varnothing$, $\{5\}$, $\{1, 4\}$, $\{2, 3\}$, $\{1, 4, 5\}$, $\{2, 3, 5\}$, $\{1, 2, 3, 4\}$ ve $\{1, 2, 3, 4, 5\}$'tir.
+$g$, $\{1, \dots, p\}$'nin bir $A$ alt kümesinin her elemanına 1 eklesin; burada $p + 1$ sayısı 1 diye okunur. @prop:bij-imo1995 ispatındaki gibi, $g$ toplamı $p$ modülünde $\lvert A \rvert$ kadar değiştirir. Boş küme ve bütün küme sabittir. Toplamları $0$ ve $p (p + 1)/2$'dir ve $p$ tek sayı olduğundan ikisi de $p$'ye bölünür. Diğer her kümenin $0 < t < p$ elemanı vardır, bu yüzden yörüngesinde $p$ küme vardır; toplamları $\sigma, \sigma + t, \dots, \sigma + (p - 1) t$'dir, $p$ modülünde hepsi farklıdır ve bunlardan tek biri iyidir. Yani iyi kümelerin sayısı $(2^p - 2)/p + 2$'dir. $p = 3$ için bunlar $\varnothing$, $\{3\}$, $\{1, 2\}$ ve $\{1, 2, 3\}$'tür. $p = 5$ için bunlar $\varnothing$, $\{5\}$, $\{1, 4\}$, $\{2, 3\}$, $\{1, 4, 5\}$, $\{2, 3, 5\}$, $\{1, 2, 3, 4\}$ ve $\{1, 2, 3, 4, 5\}$'tir.
 :::
 
 ::: solution exr:bij-binary-partitions
-(a) Bir tek sayının 2'nin kuvvetlerinden oluşan bir bölüntüsünde bir 1 parçası vardır, çünkü diğer parçalar çifttir. Bir 1 parçasını çıkarmak $2m$'nin bir bölüntüsünü verir ve bir 1 parçası eklemek bunu geri alır. (b) 1 parçası olan $2m$ bölüntüleri, bir 1 parçasını çıkararak $2m - 1$ bölüntüleriyle eşlenir. 1 parçası olmayan bir $2m$ bölüntüsünde bütün parçalar çifttir ve onları yarıya bölmek 2'nin kuvvetlerinden oluşan bir $m$ bölüntüsü verir. İkiyle çarpmak bunu geri alır. (c) $n = 0, 1, \dots, 10$ için değerler $1, 1, 2, 2, 4, 4, 6, 6, 10, 10, 14$'tür. 6'nın bölüntüleri $4 + 2$, $4 + 1 + 1$, $2 + 2 + 2$, $2 + 2 + 1 + 1$, $2 + 1 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir.
+(a) Tek olan (çift olmayan) bir sayının 2'nin kuvvetlerinden oluşan bir bölüntüsünde bir 1 parçası vardır, çünkü diğer parçalar çifttir. Bir 1 parçasını çıkarmak $2m$'nin bir bölüntüsünü verir ve bir 1 parçası eklemek bunu geri alır. (b) 1 parçası olan $2m$ bölüntüleri, bir 1 parçasını çıkararak $2m - 1$ bölüntüleriyle eşlenir. 1 parçası olmayan bir $2m$ bölüntüsünde bütün parçalar çifttir ve onları yarıya bölmek 2'nin kuvvetlerinden oluşan bir $m$ bölüntüsü verir. İkiyle çarpmak bunu geri alır. (c) $n = 0, 1, \dots, 10$ için değerler $1, 1, 2, 2, 4, 4, 6, 6, 10, 10, 14$'tür. 6'nın bölüntüleri $4 + 2$, $4 + 1 + 1$, $2 + 2 + 2$, $2 + 2 + 1 + 1$, $2 + 1 + 1 + 1 + 1$ ve $1 + 1 + 1 + 1 + 1 + 1$'dir.
 :::
 
 ::: solution exr:bij-compute
@@ -111,19 +111,19 @@ Kelimenin sonuna bir $U$ harfi ekleyin ve sonucu bir çember üzerinde okuyun. T
 :::
 
 ::: solution exr:bij-imo2002
-$h, k = 0, \dots, n - 1$ için $c_h$, birinci üyesi $h$ olan mavi noktaların sayısı, $r_k$ de ikinci üyesi $k$ olan mavi noktaların sayısı olsun. 1. tip bir kümede $n$ tane farklı birinci üye vardır ve bunlar $n$ üyenin hepsidir, bu yüzden her sütundan tek bir mavi nokta alır ve $c_0 c_1 \cdots c_{n-1}$ tane 1. tip küme vardır. Aynı biçimde $r_0 r_1 \cdots r_{n-1}$ tane 2. tip küme vardır. Kırmızı nokta sayısı üzerinden tümevarımla, $c_0, \dots, c_{n-1}$ ve $r_0, \dots, r_{n-1}$ listelerinin sıra farkıyla aynı olduğunu gösteririz.
+$h, k = 0, \dots, n - 1$ için $c_h$, birinci bileşeni $h$ olan mavi noktaların sayısı, $r_k$ de ikinci bileşeni $k$ olan mavi noktaların sayısı olsun. 1. tip bir kümede $n$ tane farklı birinci bileşen vardır ve bunlar olası $n$ değerin hepsidir, bu yüzden her sütundan tek bir mavi nokta alır ve $c_0 c_1 \cdots c_{n-1}$ tane 1. tip küme vardır. Aynı biçimde $r_0 r_1 \cdots r_{n-1}$ tane 2. tip küme vardır. Kırmızı nokta sayısı üzerinden tümevarımla, $c_0, \dots, c_{n-1}$ ve $r_0, \dots, r_{n-1}$ listelerinin sıra farkıyla aynı olduğunu gösteririz.
 
 Kırmızı nokta yoksa $c_h = n - h$ ve $r_k = n - k$'dir ve iki liste de $n, n - 1, \dots, 1$'dir. Aksi hâlde $h + k$ olabildiğince büyük olan bir $(h, k)$ kırmızı noktası seçin. Kendi satırında sağında ya da kendi sütununda üstünde hiçbir kırmızı nokta yoktur, çünkü o noktanın toplamı daha büyük olurdu. Bu yüzden onu mavi yapmak aynı özelliğe sahip ve bir kırmızı noktası eksik bir boyama verir. Bu boyamada $h$ sütununun kırmızı noktaları $(h, 0), \dots, (h, k - 1)$'dir ve $k$ satırının kırmızı noktaları $(0, k), \dots, (h - 1, k)$'dir. $h$ sütununda $n - h$ nokta vardır, bu yüzden $c_h = n - h - k$'dır. $k$ satırında $n - k$ nokta vardır, bu yüzden $r_k = n - k - h$'dır. Tümevarımla iki liste sıra farkıyla aynıdır. $(h, k)$'yi yeniden kırmızı yapmak, aynı $n - h - k$ değerinden $c_h$ ve $r_k$'yi birer birer azaltır, bu yüzden listeler hâlâ aynıdır. Dolayısıyla iki çarpım eşittir [@imo2002].
 :::
 
 ::: solution exr:bij-even-derangements
-(a) Birinci türde $\sigma$, diğer $n - 2$ elemanın bir düzensiz sıralaması olan $\tau$ ile $(j \, n)$ devrinin birleşimidir. 2 uzunluklu bir devir tektir, bu yüzden $\sigma$ ile $\tau$'nun işaretleri zıttır. İkinci türde $\sigma$, $\tau$'dan $n$'yi bir devire koyarak, onu bir uzatarak elde edilir. $\ell$ uzunluklu bir devrin işareti $(-1)^{\ell - 1}$'dir, bu yüzden yine $\sigma$ ile $\tau$'nun işaretleri zıttır. $\sigma(n)$'nin her $j$ değeri iki eşleme verir, bu yüzden $d_n = -(n - 1)(d_{n-1} + d_{n-2})$. (b) $d_1 = 0$'dır ve $d_2 = -(0 + 1) = -1$'dir, çünkü $[2]$'nin tek düzensiz sıralaması tektir. $n \ge 3$ için $d_{n-1} = (-1)^{n-2}(n - 2)$ ve $d_{n-2} = (-1)^{n-3}(n - 3)$ ise şu bulunur:
+(a) Birinci türde $\sigma$, diğer $n - 2$ elemanın bir düzensiz sıralaması olan $\tau$ ile $(j \, n)$ devrinin birleşimidir. 2 uzunluklu bir devir tek permütasyondur, bu yüzden $\sigma$ ile $\tau$'nun işaretleri zıttır. İkinci türde $\sigma$, $\tau$'dan $n$'yi bir devre koyarak, onu bir uzatarak elde edilir. $\ell$ uzunluklu bir devrin işareti $(-1)^{\ell - 1}$'dir, bu yüzden yine $\sigma$ ile $\tau$'nun işaretleri zıttır. $\sigma(n)$'nin her $j$ değeri iki eşleme verir, bu yüzden $d_n = -(n - 1)(d_{n-1} + d_{n-2})$. (b) $d_1 = 0$'dır ve $d_2 = -(0 + 1) = -1$'dir, çünkü $[2]$'nin yalnızca bir düzensiz sıralaması vardır ve o da tek permütasyondur. $n \ge 3$ için $d_{n-1} = (-1)^{n-2}(n - 2)$ ve $d_{n-2} = (-1)^{n-3}(n - 3)$ ise şu bulunur:
 $$ d_n = -(n - 1)(-1)^n \bigl( (n - 2) - (n - 3) \bigr) = (-1)^{n-1} (n - 1) . $$
-(c) 2 uzunluklu iki devrin üç çarpımı çifttir ve 4 uzunluklu altı devir tektir, bu yüzden $d_4 = 3 - 6 = -3 = (-1)^3 \cdot 3$.
+(c) 2 uzunluklu iki devrin üç çarpımı çift permütasyondur ve 4 uzunluklu altı devir tek permütasyondur, bu yüzden $d_4 = 3 - 6 = -3 = (-1)^3 \cdot 3$.
 :::
 
 ::: solution exr:bij-imo1989-bonferroni
-(a) Kümelerin tam $t$ tanesinde bulunan bir permütasyon sağ tarafta $t - \binom{t}{2}$ kez sayılır. $t = 0$ için bu 0'dır. $t \ge 1$ için en çok 1'dir, çünkü $1 - t + \binom{t}{2} = (t - 1)(t - 2)/2 \ge 0$. Birleşimdeki bir permütasyon solda bir kez sayılır, bu yüzden sağ taraf sol taraftan büyük olamaz. (b) $i$ ile $i + n$'i 2 sıradan biriyle tek bir blokta birleştirin ve bloğu diğer $2n - 2$ sayıyla dizin: $\lvert A_i \rvert = 2 (2n - 1)!$. Aynı biçimde $\lvert A_i \cap A_j \rvert = 4 (2n - 2)!$. Yani P özelliği olan permütasyonların sayısı en az şu sayıdır:
+(a) Kümelerin tam $t$ tanesinde bulunan bir permütasyon sağ tarafta $t - \binom{t}{2}$ kez sayılır. $t = 0$ için bu 0'dır. $t \ge 1$ için en çok 1'dir, çünkü $1 - t + \binom{t}{2} = (t - 1)(t - 2)/2 \ge 0$. Birleşimdeki bir permütasyon solda bir kez sayılır, bu yüzden sağ taraf sol taraftan büyük olamaz. (b) $i$ ile $i + n$'yi 2 sıradan biriyle tek bir blokta birleştirin ve bloğu diğer $2n - 2$ sayıyla dizin: $\lvert A_i \rvert = 2 (2n - 1)!$. Aynı biçimde $\lvert A_i \cap A_j \rvert = 4 (2n - 2)!$. Yani P özelliği olan permütasyonların sayısı en az şu sayıdır:
 $$ 2n (2n - 1)! - \binom{n}{2} 4 (2n - 2)! = (2n - 2)! \bigl( 2n (2n - 1) - 2n (n - 1) \bigr) = 2n^2 (2n - 2)! . $$
 Bütün permütasyonların yarısı $(2n)!/2 = n (2n - 1) (2n - 2)! = (2n^2 - n)(2n - 2)!$'dir ve bu daha küçüktür.
 :::
@@ -133,5 +133,5 @@ Bütün permütasyonların yarısı $(2n)!/2 = n (2n - 1) (2n - 2)! = (2n^2 - n)
 :::
 
 ::: solution exr:bij-lamps-count
-$[n]$ içindeki lambaların bir $s = (s_1, \dots, s_k)$ dizisi için $c_i$, $i$ numaralı lambanın açılıp kapanma sayısı olsun. $\prod_{i=1}^{n} \bigl( 1 - (-1)^{c_i} \bigr)$ çarpımı her $c_i$ tek olduğunda $2^n$, aksi hâlde 0'dır. Yani $2^n M$, bu çarpımın bütün $n^k$ dizi üzerindeki toplamıdır. Çarpımı açın: $\sum_{J \subseteq [n]} (-1)^{\lvert J \rvert} \prod_{i \in J} (-1)^{c_i}$. Sabit bir $J$ için $i \in J$ iken $\varepsilon(i) = -1$, aksi hâlde $\varepsilon(i) = 1$ olsun. O zaman $\prod_{i \in J} (-1)^{c_i} = \varepsilon(s_1) \cdots \varepsilon(s_k)$'dır ve bunun bütün diziler üzerindeki toplamı $\bigl( \sum_{i=1}^{n} \varepsilon(i) \bigr)^k = (n - 2 \lvert J \rvert)^k$'dır. Formülü elde etmek için $J$ kümelerini $j$ büyüklüğüne göre gruplayın. $n = 2$, $k = 4$ için $\frac14 (16 - 0 + 16) = 8$, $n = 3$, $k = 5$ için $\frac18 (243 - 3 - 3 + 243) = 60$ bulunur.
+$[n]$ içindeki lambaların bir $s = (s_1, \dots, s_k)$ dizisi için $c_i$, $i$ numaralı lambanın durumunun kaç kez değiştirildiği olsun. $\prod_{i=1}^{n} \bigl( 1 - (-1)^{c_i} \bigr)$ çarpımı her $c_i$ tek sayı olduğunda $2^n$, aksi hâlde 0'dır. Yani $2^n M$, bu çarpımın bütün $n^k$ dizi üzerindeki toplamıdır. Çarpımı açın: $\sum_{J \subseteq [n]} (-1)^{\lvert J \rvert} \prod_{i \in J} (-1)^{c_i}$. Sabit bir $J$ için $i \in J$ iken $\varepsilon(i) = -1$, aksi hâlde $\varepsilon(i) = 1$ olsun. O zaman $\prod_{i \in J} (-1)^{c_i} = \varepsilon(s_1) \cdots \varepsilon(s_k)$'dır ve bunun bütün diziler üzerindeki toplamı $\bigl( \sum_{i=1}^{n} \varepsilon(i) \bigr)^k = (n - 2 \lvert J \rvert)^k$'dır. Formülü elde etmek için $J$ kümelerini $j$ büyüklüğüne göre gruplayın. $n = 2$, $k = 4$ için $\frac14 (16 - 0 + 16) = 8$, $n = 3$, $k = 5$ için $\frac18 (243 - 3 - 3 + 243) = 60$ bulunur.
 :::

@@ -41,9 +41,9 @@ Solda: $(1, 2), (3, 4), \dots, (9, 10)$ ikilileri hâlinde on delik ve dört çi
 ## Delik ikilileri
 
 ::: proposition prop:cgt-pegs (Putnam 2020, Problem B2)
-$k$ ve $n$, $1 \le k < n$ olan tam sayılar olsun. Alice ve Bob, $n$ delikten oluşan bir sırada $k$ çiviyle bir oyun oynar. Oyunun başında çiviler en soldaki $k$ deliği doldurur. Kurallara uygun bir hamle, tek bir çiviyi daha sağdaki boş herhangi bir deliğe taşımaktır. Oyuncular sırayla hamle yapar ve ilk hamleyi Alice yapar. Pegler en sağdaki $k$ deliğe geldiğinde oyun biter. Sırası gelen oyuncu hamle yapamaz ve kaybeder. $n$ ve $k$ hangi değerler için Alice'in kazanma stratejisi vardır?
+$k$ ve $n$, $1 \le k < n$ olan tam sayılar olsun. Alice ve Bob, $n$ delikten oluşan bir sırada $k$ çiviyle bir oyun oynar. Oyunun başında çiviler en soldaki $k$ deliği doldurur. Kurallara uygun bir hamle, tek bir çiviyi daha sağdaki boş herhangi bir deliğe taşımaktır. Oyuncular sırayla hamle yapar ve ilk hamleyi Alice yapar. Çiviler en sağdaki $k$ deliğe geldiğinde oyun biter. Sırası gelen oyuncu hamle yapamaz ve kaybeder. $n$ ile $k$'nin hangi değerleri için Alice'in kazanma stratejisi vardır?
 
-Bu, 2020 Putnam yarışmasının B2 problemidir [@putnam2020]. Cevap: Alice ancak ve ancak $n$ ya da $k$ tek ise kazanır.
+Bu, 2020 Putnam yarışmasının B2 problemidir [@putnam2020]. Cevap: Alice ancak ve ancak $n$ ya da $k$ tek sayı ise kazanır.
 :::
 
 Önce küçük durumlara bakılır. $n = 4$ ve $k = 2$ için, Alice'in 1. ve 2. deliklerdeki çivilerden başlayarak dört hamlesi vardır ve kısa bir arama bunların her birinin kaybettirdiğini gösterir. examples/D11/grundy programı $n \le 12$ olan bütün oyunları oynar ve cevabı doğrular. Arama, @fig:cgt-mirror içindeki delik ikililerini düşündürür.
@@ -51,16 +51,16 @@ Bu, 2020 Putnam yarışmasının B2 problemidir [@putnam2020]. Cevap: Alice anca
 ::: proof
 Delikleri soldan sağa 1'den $n$'ye numaralandırın. Bir hamle, $p$ deliğindeki çiviyi, $q > p$ olan boş bir $q$ deliğine taşır. Oyun sonludur, çünkü çivi tutan deliklerin numaralarının toplamı her hamlede artar.
 
-Delikleri bloklara ayırın. Her blok, komşu iki deliğin $\{h, h + 1\}$ ikilisidir ya da tek bir deliktir. Tek başına blok olabilen delikler yalnızca 1. delik ve $n$. deliktir. Her ikili dolu ya da boşsa, tek ise 1. delik boşsa ve tek ise $n$. delikte çivi varsa konuma dengeli diyelim.
+Delikleri bloklara ayırın. Her blok, komşu iki deliğin $\{h, h + 1\}$ ikilisidir ya da tek bir deliktir. Tek başına blok olabilen delikler yalnızca 1. delik ve $n$. deliktir. Her ikili dolu ya da boşsa, 1. delik (tek başına bloksa) boşsa ve $n$. delikte (tek başına bloksa) çivi varsa konuma dengeli diyelim.
 
 Dengeli bir konumdan hamle yapmak zorunda olan oyuncunun kaybettiğini iddia ediyoruz. Hamle $p$ deliğinden $q$ deliğine gitsin. $n$. delikteki çivi hareket edemez ve hiçbir çivi 1. deliğe ulaşamaz, bu yüzden $p$ ve $q$ ikililerin içindedir. $p$ deliği $A$ ikilisinde, $q$ deliği $B$ ikilisinde olsun. $A$ ikilisinde çivi vardır, yani doludur. $B$ ikilisinde boş $q$ deliği vardır, yani $B$ boştur. Özellikle $B \ne A$ ve $q > p$ olduğundan $B$ ikilisi $A$'nın sağındadır. Cevap, $A$'nın diğer çivisini $B$'nin diğer deliğine taşır. Bu delik boştur ve $A$'nın her deliğinin sağındadır, bu yüzden cevap kurallara uygundur. Cevaptan sonra $A$ boştur, $B$ doludur ve konum yine dengelidir. Yani cevap veren oyuncunun hep bir hamlesi vardır ve dengeli konumlardan hamle yapan oyuncu sonunda kaybeder.
 
-Blokları seçmek kalıyor. Pegler başlangıçta $1, \dots, k$ deliklerindedir.
+Blokları seçmek kalıyor. Çiviler başlangıçta $1, \dots, k$ deliklerindedir.
 
-- $n$ ve $k$ ikisi de çiftse $\{1, 2\}, \{3, 4\}, \dots, \{n - 1, n\}$ ikililerini alın. Başlangıç ilk $k/2$ ikiliyi doldurur, bu yüzden dengelidir ve Alice ondan hamle yapmak zorundadır. Bob kazanır.
-- $n$ ve $k$ ikisi de tekse $\{1, 2\}, \dots, \{n - 2, n - 1\}$ ikililerini ve $n$. tek deliği alın. Alice, $k$. delikteki çiviyi $n$. deliğe taşır. Pegler bu durumda ilk $(k - 1)/2$ ikiliyi ve $n$. deliği doldurur, bu dengeli bir konumdur.
-- $n$ tek ve $k$ çiftse 1. tek deliği ve $\{2, 3\}, \dots, \{n - 1, n\}$ ikililerini alın. Alice, 1. delikteki çiviyi $k + 1 \le n$ deliğine taşır. Pegler bu durumda 2'den $k + 1$'e kadar olan delikleri, yani ilk $k/2$ ikiliyi doldurur.
-- $n$ çift ve $k$ tekse 1. ve $n$. tek delikleri ve $\{2, 3\}, \dots, \{n - 2, n - 1\}$ ikililerini alın. Alice, 1. delikteki çiviyi $n$. deliğe taşır. Pegler bu durumda 2'den $k$'ye kadar olan delikleri, yani ilk $(k - 1)/2$ ikiliyi ve $n$. deliği doldurur.
+- $n$ ve $k$ ikisi de çift sayıysa $\{1, 2\}, \{3, 4\}, \dots, \{n - 1, n\}$ ikililerini alın. Başlangıç ilk $k/2$ ikiliyi doldurur, bu yüzden dengelidir ve Alice ondan hamle yapmak zorundadır. Bob kazanır.
+- $n$ ve $k$ ikisi de tek sayıysa $\{1, 2\}, \dots, \{n - 2, n - 1\}$ ikililerini ve tek başına $n$. deliği alın. Alice, $k$. delikteki çiviyi $n$. deliğe taşır. Çiviler bu durumda ilk $(k - 1)/2$ ikiliyi ve $n$. deliği doldurur, bu dengeli bir konumdur.
+- $n$ tek sayı, $k$ çift sayıysa tek başına 1. deliği ve $\{2, 3\}, \dots, \{n - 1, n\}$ ikililerini alın. Alice, 1. delikteki çiviyi $k + 1 \le n$ deliğine taşır. Çiviler bu durumda 2'den $k + 1$'e kadar olan delikleri, yani ilk $k/2$ ikiliyi doldurur.
+- $n$ çift sayı, $k$ tek sayıysa tek başına 1. ve $n$. delikleri ve $\{2, 3\}, \dots, \{n - 2, n - 1\}$ ikililerini alın. Alice, 1. delikteki çiviyi $n$. deliğe taşır. Çiviler bu durumda 2'den $k$'ye kadar olan delikleri, yani ilk $(k - 1)/2$ ikiliyi ve $n$. deliği doldurur.
 
 Son üç durumda Bob dengeli bir konumdan hamle yapmak zorundadır ve Alice kazanır.
 :::
@@ -80,7 +80,7 @@ Bir çokyüzlü hakkında iki olgu kullanırız. Köşeler ve ayrıtlar bağlant
 ::: proof
 Önce en az dört ayrıtlı bir yüz buluruz. Her yüzün üçgen olduğunu varsayın. Her ayrıt iki yüzde bulunur, bu yüzden $3f = 2e$ olur. Her ayrıtın iki ucu vardır ve her köşe üç ayrıt üzerindedir, bu yüzden $3v = 2e$ olur. Euler formülü $\frac{2e}{3} - e + \frac{2e}{3} = 2$ verir, yani $e = 6$ ve $f = 4$. Bu, $f \ge 5$ ile çelişir.
 
-Demek ki bazı $A$ yüzünün $m \ge 4$ ayrıtı vardır. Bu ayrıtların karşısındaki yüzler, $A$ çevresinde sırayla $B_1, \dots, B_m$ olsun ve indisler $m$ modunda alınsın. Bunlar farklı yüzlerdir. $A$'nın $B_i$ ve $B_{i+1}$ yanındaki ayrıtları, $A$'nın bir köşesinde buluşur ve bu köşedeki üç yüz $A$, $B_i$ ve $B_{i+1}$'dir.
+Demek ki bir $A$ yüzünün $m \ge 4$ ayrıtı vardır. Bu ayrıtların karşısındaki yüzler, $A$ çevresinde sırayla $B_1, \dots, B_m$ olsun ve indisler $m$ modülünde alınsın. Bunlar farklı yüzlerdir. $A$'nın $B_i$ ve $B_{i+1}$ yanındaki ayrıtları, $A$'nın bir köşesinde buluşur ve bu köşedeki üç yüz $A$, $B_i$ ve $B_{i+1}$'dir.
 
 Birinci oyuncu $A$'yı imzalar. İkinci oyuncu bir yüz imzalar. $i$'yi, $B_{i-1}$, $B_i$ ve $B_{i+1}$ yüzlerinin üçü de imzasız olacak şekilde seçin. Bu mümkündür: ikinci oyuncu $B_j$'yi imzaladıysa $i = j + 2$ alın. O zaman $B_{i-1}$, $B_i$, $B_{i+1}$ yüzleri $B_{j+1}$, $B_{j+2}$, $B_{j+3}$'tür ve $m \ge 4$ olduğundan hepsi $B_j$'den farklıdır. Birinci oyuncu $B_i$'yi imzalar.
 

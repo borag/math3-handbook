@@ -43,7 +43,7 @@ Soldaki her terim en az $1 / \binom{n}{\lfloor n/2 \rfloor}$ kadardır, çünkü
 
 ## Katona çemberi
 
-Bir $\mathcal{F}$ küme ailesinde her iki kümenin ortak bir elemanı varsa aileye kesişen aile denir. $\{1, \dots, n\}$ kümesinin 1 elemanını içeren bütün $k$ elemanlı alt kümeleri kesişen bir aile oluşturur. Bu, 1'in yıldızıdır ve $\binom{n - 1}{k - 1}$ kümesi vardır. $n < 2k$ olduğunda her iki $k$-kümesi kesişir, bu yüzden yıldız en büyük aile değildir. $n \ge 2k$ olduğunda en büyüğüdür ve aşağıdaki ispat bir çember üzerindeki yayları sayar.
+Bir $\mathcal{F}$ küme ailesinde herhangi iki kümenin ortak bir elemanı varsa aileye kesişen aile denir. $\{1, \dots, n\}$ kümesinin 1 elemanını içeren bütün $k$ elemanlı alt kümeleri kesişen bir aile oluşturur. Bu, 1'in yıldızıdır ve $\binom{n - 1}{k - 1}$ kümesi vardır. $n < 2k$ olduğunda herhangi iki $k$-kümesi kesişir, bu yüzden yıldız en büyük aile değildir. $n \ge 2k$ olduğunda en büyüğüdür ve aşağıdaki ispat bir çember üzerindeki yayları sayar.
 
 $1, \dots, n$ elemanlarını bir sırayla bir çemberin etrafına yerleştirin. Böyle bir yerleştirmenin dönme farkıyla alınan hâline devirli sıralama denir. Bunlardan $(n - 1)!$ tane vardır. Bir devirli sıralamada çemberde yan yana duran $k$ elemanlık bir kümeye o sıralamanın yayı denir. Her devirli sıralamanın tam $n$ yayı vardır, her yerden başlayan birer tane. @fig:dbc-katona, $n = 7$ ve $k = 3$ durumunu gösteriyor.
 
@@ -79,6 +79,6 @@ Bu ispat, @thm:dbc-lym ispatıyla aynı biçime sahiptir. Orada yardımcı nesne
 
 ::: check chk:dbc-families
 1. @fig:dbc-chains içinde her düzeyin, toplam 24 zincirin üzerinde yer alan kümeler tuttuğunu kontrol edin, böylece her düzeyin ispattaki sınırı eşitlikle sağladığını görün.
-2. $\{1, 2, 3, 4\}$ kümesinin $(4 - 1)! = 6$ devirli sıralamasını sıralayın ve $k = 2$ için $\{1, 2\}$ kümesinin yay olduğu devirli sıralamaları bulun. Sonucu $k! \, (n - k)!$ ile karşılaştırın.
+2. $\{1, 2, 3, 4\}$ kümesinin $(4 - 1)! = 6$ devirli sıralamasını listeleyin ve $k = 2$ için $\{1, 2\}$ kümesinin yay olduğu devirli sıralamaları bulun. Sonucu $k! \, (n - k)!$ ile karşılaştırın.
 3. $n = 4$ ve $k = 2$ için, yıldız olmayan, üç tane 2 elemanlı kümeden oluşan kesişen bir aile bulun.
 :::

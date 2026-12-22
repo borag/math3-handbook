@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bazı süreçler, tek bir sayının açıklayamadığı bir nedenle durur. İşte bir örnek. Bir torbada toplar var ve her topun 1 ile 3 arasında bir etiketi var. Bir hamlede torbadan bir top çıkarılır ve yerine, her biri çıkarılan topun etiketinden küçük etiketli, sonlu sayıda yeni top konur. Etiketi 1 olan bir top yalnızca çıkarılabilir, yerine hiçbir şey konmaz. Süreç mutlaka durur mu?
+Bazı süreçler, tek bir sayının açıklayamadığı bir nedenle durur. İşte bir örnek. Bir torbada toplar var ve her topun 1'den 3'e kadar bir etiketi var. Bir hamlede torbadan bir top çıkarılır ve yerine, her biri çıkarılan topun etiketinden küçük etiketli, sonlu sayıda yeni top konur. Etiketi 1 olan bir top yalnızca çıkarılabilir, yerine hiçbir şey konmaz. Süreç mutlaka durur mu?
 
 Topların sayısı bir monovaryant değildir, çünkü etiketi 3 olan bir top, etiketi 2 olan bir milyon topla değiştirilebilir. Etiketlerin toplamı da aynı nedenle işe yaramaz. Yine de süreç durur. Etiketi 3 olan topları sayın. Hiçbir hamle bu sayıyı artırmaz ve etiketi 3 olan bir topu çıkaran hamle onu azaltır. Sayı aynı kaldığı sürece hamleler etiketi 2 ve 1 olan topları çıkarır, o zaman da etiketi 2 olan topların sayısı artmaz. Doğru monovaryant, üç sayıdan oluşan ve en büyük etiketten başlayarak okunan listedir.
 
@@ -16,7 +16,7 @@ Topların sayısı bir monovaryant değildir, çünkü etiketi 3 olan bir top, e
 $a = (a_1, \dots, a_k)$ ve $b = (b_1, \dots, b_k)$, $k$ doğal sayıdan oluşan listeler olsun ve $a \ne b$ olsun. $i$, listelerin ilk farklı olduğu yer olsun. $a_i < b_i$ ise sözlük sırasında $a < b$ olur.
 :::
 
-Bu, aynı uzunluktaki kelimeler için bir sözlüğün sıralamasıdır: ilk harf karar verir, sonraki harfler yalnızca öncekiler aynı olduğunda önem taşır. Yani $(2, 9, 9) < (3, 0, 0)$ ve $(3, 0, 5) < (3, 1, 0)$. Farklı olan her iki liste karşılaştırılabilir ve bu sıralama $\mathbb{N}^k$ üzerinde bir [[total-order|tam sıralama]] olur.
+Bu, aynı uzunluktaki kelimeler için bir sözlüğün sıralamasıdır: ilk harf karar verir, sonraki harfler yalnızca öncekiler aynı olduğunda önem taşır. Yani $(2, 9, 9) < (3, 0, 0)$ ve $(3, 0, 5) < (3, 1, 0)$. Farklı herhangi iki liste karşılaştırılabilir ve bu sıralama $\mathbb{N}^k$ üzerinde bir [[total-order|tam sıralama]] olur.
 
 Torbada, etiketi $j$ olan topların sayısına $c_j$ deyin ve $(c_3, c_2, c_1)$ listesini alın. Bir hamle etiketi $j$ olan bir topu çıkarır, böylece $c_j$ 1 azalır ve yalnızca $i < j$ olan $c_i$ sayılarını değiştirir. Bunlar listede daha sonra gelir. Listelerin ilk farklı olduğu yer $c_j$'nin yeridir ve orada yeni liste daha küçüktür. Yani liste her hamlede sözlük sırasında kesin olarak azalır.
 

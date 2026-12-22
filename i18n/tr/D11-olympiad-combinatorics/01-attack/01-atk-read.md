@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir problemdeki başarısız denemelerin çoğu ilk beş dakikada başarısız olur. Çözen kişi problemi bir kez okur, hesaba başlar ve bir saat sonra yaptığı işin başka bir soruyu yanıtladığını görür. Çaresi yavaş okumaktır. G. Pólya bir problem üzerindeki işi dört aşamaya ayırır: problemi anlamak, bir plan yapmak, planı uygulamak ve geriye bakmak [@polya2014]. @fig:atk-polya-loop bunları bir döngü olarak çizer, çünkü başarısız olan bir plan sizi yeniden probleme gönderir.
+Bir problemdeki başarısız denemelerin birçoğu ilk beş dakikada başarısız olur. Çözen kişi problemi bir kez okur, hesaba başlar ve bir saat sonra yaptığı işin başka bir soruyu yanıtladığını görür. Çaresi yavaş okumaktır. G. Pólya bir problem üzerindeki işi dört aşamaya ayırır: problemi anlamak, bir plan yapmak, planı uygulamak ve geriye bakmak [@polya2014]. @fig:atk-polya-loop bunları bir döngü olarak çizer, çünkü başarısız olan bir plan sizi yeniden probleme gönderir.
 
 ::: figure fig:atk-polya-loop {fig=d11-atk-polya-loop}
 Bir problem üzerindeki işin dört aşaması, Pólya'ya göre. İş döngüde dönüp durur. Kesik çizgili ok, başarısız olan ve yeniden yapılması gereken planı gösterir. Bu bölümün büyük kısmı ilk iki kutu hakkındadır.
@@ -14,13 +14,13 @@ Bir problem üzerindeki işin dört aşaması, Pólya'ya göre. İş döngüde d
 
 Bir problemi anlamak için üç soru sorun ve cevapları yazın.
 
-1. Ne veriliyor? Nesneleri, sayıları ve koşulları sıralayın. Her nesneye bir harfle ad verin.
+1. Ne veriliyor? Nesneleri, sayıları ve koşulları listeleyin. Her nesneye bir harfle ad verin.
 2. Ne isteniyor? Bir sayı mı, bir şeyin doğru olduğunun ispatı mı, bir özelliği sağlayan bütün nesneler mi, bir oyunda bir strateji mi?
 3. Cevap hangi biçimi alıyor? Bir sayı mı, $n$ cinsinden bir formül mü, $n$'nin değerlerinden oluşan bir küme mi, gerekçeli bir evet ya da hayır mı?
 
 Cevapları yazmak bir dakika sürer ve bu dakika fazlasıyla geri kazanılır. Bu kısımda bir problemi yavaş yavaş okuyup çözeceğiz ve yanlış başlangıçları da yerinde bırakacağız.
 
-## Beş çiftlik bir parti
+## Beş çiftin katıldığı bir parti
 
 ::: example ex:atk-handshake (El sıkışma bulmacası)
 Bay ve Bayan Smith dört çifti bir partiye davet ediyor, yani on kişi var. Bazıları el sıkışıyor. Kimse kendi elini ya da eşinin elini sıkmıyor ve hiçbir iki kişi iki kez el sıkışmıyor. Sonunda Bay Smith, diğer dokuz kişinin her birine kaç el sıktığını soruyor ve dokuz farklı cevap alıyor. Bayan Smith kaç el sıkmıştır?
@@ -50,7 +50,7 @@ On kişiyle devam etmeden önce aynı problemi daha küçük bir parti için ç�
 
 Yukarıdaki argümana göre 2 diyen kişi ile 0 diyen kişi eştir. Bayan Smith'in eşi cevap vermeyen Bay Smith'tir, bu yüzden Bayan Smith ne 2'dir ne de 0. O hâlde Ana ile Bob 2 ve 0 demiştir, Bayan Smith 1 demiştir. Böyle bir partinin var olduğunu kontrol edin: Ana, Bay ve Bayan Smith'in elini sıksın. O zaman Ana 2, Bob 0, Bayan Smith 1 ve Bay Smith 1 el sıkmış olur.
 
-Davet edilen iki çiftle cevaplar $0, 1, 2, 3, 4$ olur. 4 ile 0 eştir ve ikisi de Bayan Smith değildir. Şimdi ikinci fikir geliyor. 4 diyen kişi, eşi olan 0 dışında herkesin elini sıkmıştır. Bu çifti eve gönderirsek kalan herkes tam olarak bir el sıkışma kaybeder: 4 diyenle olanı. Kalanlardan hiçbiri 0 ile el sıkışmamıştı. Kalan ve sorulan üç kişinin cevapları $1, 2, 3$ idi ve bunlar $0, 1, 2$ olur. Bu, çözdüğümüz bir çiftlik partidir: Bayan Smith küçük partide 1 el sıkmıştı, o hâlde iki çiftli partide 2 el sıkmıştır.
+Davet edilen iki çiftle cevaplar $0, 1, 2, 3, 4$ olur. 4 ile 0 eştir ve ikisi de Bayan Smith değildir. Şimdi ikinci fikir geliyor. 4 diyen kişi, eşi olan 0 dışında herkesin elini sıkmıştır. Bu çifti eve gönderirsek kalan herkes tam olarak bir el sıkışma kaybeder: 4 diyenle olanı. Kalanlardan hiçbiri 0 ile el sıkışmamıştı. Kalan ve sorulan üç kişinin cevapları $1, 2, 3$ idi ve bunlar $0, 1, 2$ olur. Bu, tek bir çiftin davet edildiği ve çözdüğümüz partidir: Bayan Smith küçük partide 1 el sıkmıştı, o hâlde iki çiftli partide 2 el sıkmıştır.
 
 ## Çözüm
 
@@ -76,7 +76,7 @@ Bulmacanın partisi için $n = 4$ ve Bayan Smith 4 el sıkmıştır. Tahmin doğ
 Bulmacaya uyan tek parti. Her kişi, sıktığı el sayısıyla, Bay Smith ise S ile işaretlenmiştir. Eşler yan yana oturur ve kesik çizgiyle birleştirilir. Çiftler $8$ ile $0$, $7$ ile $1$, $6$ ile $2$, $5$ ile $3$ ve 4 ile işaretli Bayan Smith ile Bay Smith'tir. İki kişi ancak ve ancak eş değillerse ve sayılarının toplamı en az 9 ise el sıkışmıştır; burada S, 4 sayılır.
 :::
 
-Adımlara geriye bakın. Her biri metne sorulan bir sorudan geldi. Cevabın biçimi $0, 1, \dots, 8$ listesini verdi ve uç cevaplar $8$ ile $0$ çiftini verdi. Bay Smith'in eksik cevabı, Bayan Smith'i bu çiftin dışında tuttu ve küçük durum tümevarımı verdi.
+Geriye dönüp adımlara bakın. Her biri metne sorulan bir sorudan geldi. Cevabın biçimi $0, 1, \dots, 8$ listesini verdi ve uç cevaplar $8$ ile $0$ çiftini verdi. Bay Smith'in eksik cevabı, Bayan Smith'i bu çiftin dışında tuttu ve küçük durum tümevarımı verdi.
 
 ::: pitfall pit:atk-wrong-question
 Bu bulmacada sık yapılan bir hata, Bay Smith'i sorulan kişilerin arasında saymaktır. O zaman $\{0, \dots, 8\}$ içinde on farklı cevap olurdu ve bu imkânsızdır, çözen kişi de problemin yanlış olduğu sonucuna varır. Problem doğrudur, yanlış olan okumaydı. Bir problemin çözümü olmadığına karar vermeden önce onu bir kez daha, kelime kelime okuyun.

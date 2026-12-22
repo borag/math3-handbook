@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir eşleme, iki sayımın eşit olduğunu ispatlar. $1 - 4 + 6$ gibi alterne bir toplam, sayımların farkıdır. Pozitif ve negatif terimler arasındaki bir eşleme, terimlerin çoğunu götürür. Geriye kalan, toplamın değeridir. D1 Bölüm 1 bu fikri bir kez kullandı: 1 elemanını ekleyip çıkarmak, $[n]$ kümesinin çift ve tek elemanlı alt kümelerini eşler, böylece $\sum_k (-1)^k \binom{n}{k} = 0$ olur (@prop:cnt-even-odd). Bu kısım, bu fikri genel bir yönteme dönüştürür.
+Bir eşleme, iki sayımın eşit olduğunu ispatlar. $1 - 4 + 6$ gibi alterne bir toplam, sayımların farkıdır. Pozitif ve negatif terimler arasındaki bir eşleme, terimlerin çoğunu götürür. Geriye kalan, toplamın değeridir. D1 Bölüm 1 bu fikri bir kez kullandı: 1 elemanını ekleyip çıkarmak, $[n]$ kümesinin eleman sayısı çift olan alt kümelerini eleman sayısı tek olanlarla eşler, böylece $\sum_k (-1)^k \binom{n}{k} = 0$ olur (@prop:cnt-even-odd). Bu kısım, bu fikri genel bir yönteme dönüştürür.
 
 ## İşaret değiştiren involüsyonlar
 
@@ -49,7 +49,7 @@ bu da @thm:derangement-count formülüdür.
 
 ## Eşleme ile bir indirgeme bağıntısı
 
-Düzensiz sıralamalar, kendinden önceki iki terimli bir indirgeme bağıntısını da sağlar ve bunun doğrudan bir eşleme ispatı vardır. $D_0 = 1$ ve $D_1 = 0$ olduğunu hatırlayın.
+Düzensiz sıralamalar, önceki iki terimi içeren bir indirgeme bağıntısını da sağlar ve bunun eşleme yoluyla doğrudan bir ispatı vardır. $D_0 = 1$ ve $D_1 = 0$ olduğunu hatırlayın.
 
 ::: proposition prop:bij-derangement-recurrence (Düzensiz sıralamalar için bir indirgeme bağıntısı)
 $n \ge 2$ için

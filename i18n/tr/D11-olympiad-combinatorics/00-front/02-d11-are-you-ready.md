@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın F1 İspatlar ve D1 Ayrık Matematik kitaplarından kullandığı becerileri yoklar. 15 soru içerir. Kalemle çözün, bilgisayar kullanmayın. Çoğu kişi için yaklaşık 45 dakika yeter. Cevaplar kitabın sonunda, @sec:d11-answers kısmındadır ve her cevap, becerinin hangi F1 ya da D1 kısmında öğretildiğini belirtir.
 
-12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o beceriye ihtiyaç duyan bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. Soru 1 ile 4 arası Bölüm 1'den itibaren gereklidir. Soru 5 ve 6, Bölüm 2 ve 5 için gereklidir. Soru 7 ile 11 arası Bölüm 5 ile 8 arası için gereklidir. Soru 12 ile 15 arası Bölüm 4, 9 ve 12 için gereklidir.
+12 ya da daha fazla soruyu doğru yaparsanız Bölüm 1'den başlayın. Bir soruyu yanlış yaparsanız, bu kitabın o beceriye ihtiyaç duyan bölümüne gelmeden önce cevabında adı geçen kısmı okuyun. 1'den 4'e kadar olan sorular Bölüm 1'den itibaren gereklidir. Soru 5 ve 6, Bölüm 2 ve 5 için gereklidir. 7'den 11'e kadar olan sorular Bölüm 5-8 için gereklidir. 12'den 15'e kadar olan sorular Bölüm 4, 9 ve 12 için gereklidir.
 
 ## İspatlar
 
@@ -33,6 +33,6 @@ Bu test, bu kitabın F1 İspatlar ve D1 Ayrık Matematik kitaplarından kulland�
 ## Çizgeler
 
 12. Bir ağacın 10 köşesi var. Kaç ayrıtı vardır? En az iki yaprağı olduğunu ispatlayın.
-13. Küp çizgesinin köşeleri üç bitlik dizgilerdir ve iki dizgi, bir yerde farklı olduklarında komşudur. Küp çizgesi iki parçalı mıdır? $K_4$ tam çizgesi iki parçalı mıdır? Gerekçelerini verin.
+13. Küp çizgesinin köşeleri üç bitlik dizgilerdir ve iki dizgi, yalnızca bir yerde farklı olduklarında komşudur. Küp çizgesi iki parçalı mıdır? $K_4$ tam çizgesi iki parçalı mıdır? Gerekçelerini verin.
 14. A, B, C, D ve E adlı beş öğrencinin her biri yapabildiği işleri listeliyor. A, B ve C'nin her biri 1. işi ya da 2. işi yapabilir. D, 3. işi, 4. işi ya da 5. işi yapabilir, E ise 3. işi yapabilir. Her öğrenci farklı bir iş alabilir mi? Hall koşulunu kullanın.
 15. Herhangi altı kişi arasında birbirini tanıyan üç kişi ya da hiçbiri diğerini tanımayan üç kişi bulunduğunu ispatlayın.

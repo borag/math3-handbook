@@ -10,7 +10,7 @@ Parite, 2 modülünde kalandır. Bir hamle bir niceliği 3'ün, 5'in ya da başk
 
 ## Bukalemunlar
 
-Sıradaki bulmaca eskidir ve birçok derlemede yer almıştır. Bir adada 13 gri, 15 kahverengi ve 17 koyu kırmızı bukalemun var. Farklı renklerden iki bukalemun karşılaşınca ikisi de üçüncü renge dönüşür. Başka hiçbir renk değişimi olmaz. 45 bukalemunun hepsi aynı renkte olabilir mi?
+Sıradaki bulmaca eskidir ve birçok derlemede yer almıştır. Bir adada 13 gri, 15 kahverengi ve 17 koyu kırmızı bukalemun var. Farklı renklerden iki bukalemun karşılaşınca ikisi de üçüncü renge dönüşür. Başka hiçbir renk değişimi olmaz. 45 bukalemunun hepsi sonunda aynı renge dönüşmüş olabilir mi?
 
 Durumu $(g, b, c)$ olarak yazın: gri, kahverengi ve koyu kırmızı bukalemunların sayıları. Bir gri ile bir kahverengi bukalemunun karşılaşması $(g - 1, b - 1, c + 2)$ verir ve öbür karşılaşmalar da buna benzer. Her karşılaşma iki sayıya $-1$, üçüncü sayıya $+2$ ekler. Bu yüzden iki sayının her farkını 0 ya da $\pm 3$ kadar değiştirir. $g - b$, $b - c$ ve $c - g$ farklarının 3 modülündeki kalanları değişmezdir.
 
@@ -29,7 +29,7 @@ Düzgün bir beşgenin her köşesine bir tam sayı yazılmıştır ve beş tam 
 Köşeleri beşgenin çevresinde $0, 1, 2, 3, 4$ diye numaralandırın ve numaraları 5 modülünde okuyun; böylece 4 numaralı köşe 0 numaralı köşenin yanındadır. $x_i$, $i$ köşesindeki tam sayı olsun. $\{i + 2, i + 3\}$ kenarının karşısındaki köşe $i$'dir. Bu yüzden bir hamle, bir $i$ ve bir $m$ için $x_i$'ye $2m$, $x_{i+2}$ ve $x_{i+3}$'e $-m$ ekler. @fig:ivt-pentagon bir hamleyi gösteriyor.
 
 ::: figure fig:ivt-pentagon {fig=d11-ivt-pentagon}
-Beşgen oyunundan bir hamle. Solda: köşeler 0 ile 4 arasındaki ağırlıkları taşıyor, hamle 0 numaralı köşede ve onun karşısındaki işaretli kenarda etki ediyor. Sağda: $m = 100$ ile yapılan hamleden sonraki durum. Toplam 2011 olarak kalır, ağırlıklı toplam 5 modülünde 3 olarak kalır.
+Beşgen oyunundan bir hamle. Solda: köşeler 0'dan 4'e kadar olan ağırlıkları taşıyor, hamle 0 numaralı köşede ve onun karşısındaki işaretli kenarda etki ediyor. Sağda: $m = 100$ ile yapılan hamleden sonraki durum. Toplam 2011 olarak kalır, ağırlıklı toplam 5 modülünde 3 olarak kalır.
 :::
 
 Beş tam sayının toplamı değişmez, ama toplam problemde 2011 olarak sabitlenmiştir ve köşeleri birbirinden ayırmaz. $i$ köşesine $i$ ağırlığını verin ve şuna bakın:
@@ -60,7 +60,7 @@ D. Hofstadter, Gödel, Escher, Bach adlı kitabına [@hofstadter1979] M, I ve U 
 MU dizgisine ulaşabilir miyiz? @fig:ivt-miu kuralların ürettiği ilk dizgileri gösteriyor.
 
 ::: figure fig:ivt-miu {fig=d11-ivt-miu}
-MI'dan bir, iki ve üç kuralla elde edilen dizgiler. Her dizginin altında I harflerinin sayısının 3 modülündeki kalanı yazılıdır. Her dizgi için bu kalan 1 ya da 2'dir, hiçbir zaman 0 değildir.
+MI'dan bir, iki ve üç kural uygulanarak elde edilen dizgiler. Her dizginin altında I harflerinin sayısının 3 modülündeki kalanı yazılıdır. Her dizgi için bu kalan 1 ya da 2'dir, hiçbir zaman 0 değildir.
 :::
 
 ::: proposition prop:ivt-miu (MU'ya ulaşılamaz)

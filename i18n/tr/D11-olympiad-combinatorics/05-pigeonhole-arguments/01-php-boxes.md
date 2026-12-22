@@ -31,7 +31,7 @@ Her kalan için bir tane olmak üzere on kutu kullanılsaydı, argüman on bir t
 Sonraki problem, 1972 olimpiyatının ilk problemiydi ve D1 Bölüm 4, onun 1'den 100'e kadar sayılarla bir sürümünü çözmüştü (@ex:pig-equal-sums).
 
 ::: proposition prop:php-equal-sums (IMO 1972, Problem 1)
-Birbirinden farklı on iki basamaklı sayıdan oluşan herhangi bir kümeden, toplamları eşit olan iki ayrık ve boş olmayan alt küme seçilebilir [@imo1972].
+Her biri iki basamaklı olan, birbirinden farklı on sayıdan oluşan herhangi bir kümeden, toplamları eşit olan iki ayrık ve boş olmayan alt küme seçilebilir [@imo1972].
 :::
 
 ::: proof
@@ -74,7 +74,7 @@ Bu sayıların boş olmayan 255 alt kümesinin 255 farklı toplamı vardır ve p
 Problemler için ders şudur: ispatlamadan önce sayın. Nesneler kutuları büyük bir farkla aşıyorsa daha kaba bir kutu seçimi de işe yarayabilir. Sayım sınırdaysa kutular, sonraki kısımlarda olduğu gibi, dikkatle seçilmelidir.
 
 ::: check chk:php-boxes
-1. @ex:php-sum-difference içindeki tek ikilinin $\{5\}$ kutusundan geldiği yedi tam sayı bulun.
+1. @ex:php-sum-difference içindeki özelliğe sahip tek ikilisi $\{5\}$ kutusundan gelen yedi tam sayı bulun.
 2. @prop:php-equal-sums ispatında bir toplam neden en az 10'dur ve neden en çok 945'tir?
 3. 17 ile 32'yi 2 tabanında yazın ve 17 ile 32 maskelerinin, @fig:php-opening içindeki sayıların $\{12, 45\}$ ve $\{57\}$ alt kümelerini temsil ettiğini kontrol edin.
 :::

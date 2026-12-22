@@ -21,11 +21,11 @@ $n \ge 3$ lambalık bir sırada, başlangıçta hepsi sönük olmak üzere ve @p
 ::: proof
 Bir hamle iki kez yapılırsa hiçbir şey değişmez, bu yüzden her hamle geri alınabilir. İki toplamı da çift olan bir $s$ durumu almak ve $s$ durumundan bütün lambaların sönük olduğu duruma gitmek yeterlidir.
 
-Soldan sağa tarayın. Sırayla $k = 1, 2, \dots, n - 2$ için, $k$ lambası yanıksa $k$, $k + 1$, $k + 2$ lambalarının durumunu değiştiren hamleyi yapın. Bu, $k$ lambasını söndürür ve solundaki lambalara bir daha dokunmaz. Taramadan sonra 1 ile $n - 2$ arasındaki lambalar sönüktür ve yalnızca $n - 1$ ve $n$ lambaları yanık olabilir.
+Soldan sağa tarayın. Sırayla $k = 1, 2, \dots, n - 2$ için, $k$ lambası yanıksa $k$, $k + 1$, $k + 2$ lambalarının durumunu değiştiren hamleyi yapın. Bu, $k$ lambasını söndürür ve solundaki lambalara bir daha dokunmaz. Taramadan sonra 1'den $n - 2$'ye kadar olan lambalar sönüktür ve yalnızca $n - 1$ ve $n$ lambaları yanık olabilir.
 
-İki toplam hâlâ çifttir. $n - 1$ ve $n$ lambalarının numaraları ardışıktır, bu yüzden 3 modülünde farklı sınıflardadırlar. Biri yanıksa bir sayaç 1, diğer ikisi 0'dır. İkisi de yanıksa iki sayaç 1, üçüncüsü 0'dır. Her iki durumda da iki toplamdan biri tektir. Bu yüzden iki lamba da sönüktür ve tarama, bütün lambaların sönük olduğu duruma ulaşmıştır.
+İki toplam hâlâ çifttir. $n - 1$ ve $n$ lambalarının numaraları ardışıktır, bu yüzden 3 modülünde farklı sınıflardadırlar. Biri yanıksa bir sayaç 1, diğer ikisi 0'dır. İkisi de yanıksa iki sayaç 1, üçüncüsü 0'dır. Her iki durumda da iki toplamdan biri tek sayıdır. Bu yüzden iki lamba da sönüktür ve tarama, bütün lambaların sönük olduğu duruma ulaşmıştır.
 
-Sayım için tarama daha fazlasını gösterir. Hepsinin sönük olduğu durumdan ulaşılan durum, yalnızca $n - 2$ hamleden hangilerinin tek sayıda yapıldığına bağlıdır, çünkü hamlelerin sırası önemli değildir. Farklı seçimler farklı durumlar verir, çünkü bir durumdan başlayan tarama seçimi geri bulur: $k$ lambası $k$. adımda ancak ve ancak $k$. hamle seçilmişse yanıktır. Dolayısıyla ulaşılabilir $2^{n-2}$ durum vardır.
+Sayım için tarama daha fazlasını gösterir. Hepsinin sönük olduğu durumdan ulaşılan durum, yalnızca $n - 2$ hamleden hangilerinin tek sayıda kez yapıldığına bağlıdır, çünkü hamlelerin sırası önemli değildir. Farklı seçimler farklı durumlar verir, çünkü bir durumdan başlayan tarama seçimi geri bulur: $k$ lambası $k$. adımda ancak ve ancak $k$. hamle seçilmişse yanıktır. Dolayısıyla ulaşılabilir $2^{n-2}$ durum vardır.
 :::
 
 Değişmez 4 değer alır, bu yüzden $2^n$ durumu her biri $2^{n-2}$ durumdan oluşan 4 sınıfa böler ve her sınıf bir bileşendir.

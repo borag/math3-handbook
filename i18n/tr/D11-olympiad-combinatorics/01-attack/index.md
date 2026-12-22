@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çemberin üzerine altı nokta koyun ve her nokta çiftini bir kirişle birleştirin. Kirişler daireyi kaç bölgeye ayırır? @fig:atk-opening ilk altı durumu gösteriyor. Bir nokta ile bir bölge vardır, sonra 2, 4, 8 ve 16 gelir. Bu beş sayıya bakan herkes sıradaki sayının 32 olmasını bekler. Altıncı çemberde 31 bölge vardır.
+Bir çemberin üzerine altı nokta koyun ve her nokta çiftini bir kirişle birleştirin. Kirişler diski kaç bölgeye ayırır? @fig:atk-opening ilk altı durumu gösteriyor. Bir nokta ile bir bölge vardır, sonra 2, 4, 8 ve 16 gelir. Bu beş sayıya bakan herkes sıradaki sayının 32 olmasını bekler. Altıncı çemberde 31 bölge vardır.
 
 ::: figure fig:atk-opening {fig=d11-atk-opening}
 Bir çember üzerindeki $n$ nokta arasındaki kirişler, $n = 1, 2, \dots, 6$ için; içeride hiçbir üç kiriş aynı noktadan geçmez. Sayılar dört kez ikiye katlanır, sonra katlanma durur: altı nokta 32 değil, 31 bölge verir.

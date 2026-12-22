@@ -22,14 +22,14 @@ reviewed_by: ""
 
 ::: answer chk:dbc-weights
 1. Özdeşlik permütasyonunun 4 sabit noktası vardır. Tam 3 sabit noktalı bir permütasyon dördüncü sayıyı da sabit tutmak zorunda kalır, yani $p_4(3) = 0$. 6 transpozisyonun 2 sabit noktası vardır. Uzunluğu 3 olan 8 devrin 1 sabit noktası vardır. Kalan 9 permütasyonun, yani iki transpozisyonun 3 çarpımının ve uzunluğu 4 olan 6 devrin hiç sabit noktası yoktur. Böylece değerler $9, 8, 6, 0, 1$ olur, toplamları 24'tür ve $\sum_k k \, p_4(k) = 8 + 12 + 0 + 4 = 24 = 4!$.
-2. $p_4(2) = \binom{4}{2} D_2 = 6 \cdot 1 = 6$, çünkü iki sayının tek düzensiz sıralaması onları yer değiştirmektir.
+2. $p_4(2) = \binom{4}{2} D_2 = 6 \cdot 1 = 6$, çünkü iki sayının tek düzensiz sıralaması, ikisinin yerini değiştirendir.
 3. $\{1, 2, 3\}$ kümesinin devirli sıralaması $2! = 2$ yolla, $\{4, 5, 6\}$ kümesinin herhangi bir permütasyonu $3! = 6$ yolla seçilir. Böylece $12$ permütasyon vardır.
 :::
 
 ::: answer chk:dbc-graphs
 1. Orta köşelere göre: 8 köşenin her birinin $\binom{3}{2} = 3$ kirazı vardır, yani 24. Uç köşelere göre: küpün aralarındaki uzaklık 2 olan iki köşesinin sözcükleri iki yerde farklıdır. Bu köşelerin 2 ortak komşusu vardır: her birinden bu yerlerin birinde farklı olan iki sözcük. Her köşenin uzaklığı 2 olan 3 köşesi vardır, bu yüzden böyle $8 \cdot 3/2 = 12$ ikili vardır ve $12 \cdot 2 = 24$ bulunur. Komşu ikililerin ve uzaklığı 3 olan ikililerin ortak komşusu yoktur.
 2. Orta köşelere göre $5 \binom{2}{2} = 5$. Uç köşelere göre, döngü boyunca uzaklığı 2 olan 5 ikilinin her birinin bir ortak komşusu vardır. Diğer 5 ikili komşudur ve ortak komşuları yoktur.
-3. Sınır $\frac54 (1 + \sqrt{17}) \approx 6.4$ olur, yani en çok 6 ayrıt vardır. Bir ortak köşesi olan iki üçgenin 5 köşesi ve 6 ayrıtı vardır. Her iki köşenin en çok bir ortak komşusu vardır, bu yüzden 4 uzunluğunda döngü yoktur.
+3. Sınır $\frac54 (1 + \sqrt{17}) \approx 6.4$ olur, yani en çok 6 ayrıt vardır. Bir ortak köşesi olan iki üçgenin 5 köşesi ve 6 ayrıtı vardır. Herhangi iki köşenin en çok bir ortak komşusu vardır, bu yüzden 4 uzunluğunda döngü yoktur.
 :::
 
 ::: answer chk:dbc-families
@@ -81,13 +81,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dbc-second-moment
-(a) Permütasyonlara göre, $k$ sabit noktalı bir permütasyon, sabit noktaların farklı $(i, j)$ sıralı ikililerinden $k(k - 1)$ tane verir. İkililere göre, hem $i$'yi hem $j$'yi sabit tutan permütasyonlar, diğer sayıların $(n - 2)!$ permütasyonudur ve $n(n - 1)$ sıralı ikili vardır. Böylece sayı $n(n - 1)(n - 2)! = n!$ olur.
+(a) Permütasyonlara göre, $k$ sabit noktalı bir permütasyon, birbirinden farklı sabit noktalardan oluşan $(i, j)$ sıralı ikililerinden $k(k - 1)$ tane verir. İkililere göre, hem $i$'yi hem $j$'yi sabit tutan permütasyonlar, diğer sayıların $(n - 2)!$ permütasyonudur ve $n(n - 1)$ sıralı ikili vardır. Böylece sayı $n(n - 1)(n - 2)! = n!$ olur.
 
 (b) (a) ve @prop:dbc-fixed-points gereğince $\sum_k k^2 p_n(k) = \sum_k k(k - 1) p_n(k) + \sum_k k \, p_n(k) = n! + n! = 2 \cdot n!$. $n!$'e bölün: $\mathbb{E}[X^2] = 2$ ve $\mathbb{E}[X] = 1$, yani varyans $2 - 1 = 1$'dir.
 :::
 
 ::: solution exr:dbc-steiner
-Burada $k = 3$ ve $\lambda = 1$. @prop:dbc-design içindeki üçüncü denklem $r = (n - 1)/2$ verir, yani $n$ tektir. İkincisi $m = \binom{n}{2}/3 = n(n - 1)/6$ verir, yani 3, $n(n - 1)$'i böler ve $n$ sayısı 3'e bölündüğünde kalan 0 ya da 1'dir. 3'e bölündüğünde kalanı 0 ya da 1 olan tek sayılar, 6'ya bölündüğünde 3 ya da 1 kalanını verir. Fano düzleminde $n = 7$'dir ve @ex:dbc-grid içindeki ızgarada $n = 9$'dur.
+Burada $k = 3$ ve $\lambda = 1$. @prop:dbc-design içindeki üçüncü denklem $r = (n - 1)/2$ verir, yani $n$ tek sayıdır. İkincisi $m = \binom{n}{2}/3 = n(n - 1)/6$ verir, yani 3, $n(n - 1)$'i böler ve $n$ sayısı 3'e bölündüğünde kalan 0 ya da 1'dir. 3'e bölündüğünde kalanı 0 ya da 1 olan tek sayılar, 6'ya bölündüğünde 3 ya da 1 kalanını verir. Fano düzleminde $n = 7$'dir ve @ex:dbc-grid içindeki ızgarada $n = 9$'dur.
 :::
 
 ::: solution exr:dbc-inversions
@@ -97,7 +97,7 @@ Tablo diliyle: satırlar permütasyonlardır, sütunlar $i < j$ olan $\binom{n}{
 :::
 
 ::: solution exr:dbc-mantel-sharp
-(a) @ex:dbc-mantel gereğince $e \le n^2/4$. Tek $n$ için $n^2/4$ bir tam sayı değildir ve altındaki en büyük tam sayı $(n^2 - 1)/4$'tür.
+(a) @ex:dbc-mantel gereğince $e \le n^2/4$. $n$ tek sayıysa $n^2/4$ bir tam sayı değildir ve altındaki en büyük tam sayı $(n^2 - 1)/4$'tür.
 
 (b) Köşeleri $\lfloor n/2 \rfloor$ ve $\lceil n/2 \rceil$ büyüklüğünde iki parçaya ayırın ve bir parçanın her köşesini öbür parçanın her köşesine bağlayın. Çizge iki parçalıdır, bu yüzden üçgeni yoktur ve $\lfloor n/2 \rfloor \lceil n/2 \rceil = \lfloor n^2/4 \rfloor$ ayrıtı vardır.
 
@@ -105,7 +105,7 @@ Tablo diliyle: satırlar permütasyonlardır, sütunlar $i < j$ olan $\binom{n}{
 :::
 
 ::: solution exr:dbc-ekr-star
-(a) Yıldızın her kümesi 1'i içerir, bu yüzden yıldızın iki kümesi kesişir. Kümeler, $\{1\}$ ile diğer $n - 1$ elemanın bir $(k - 1)$-alt kümesinin birleşimidir, yani bunlardan $\binom{n-1}{k-1}$ tane vardır.
+(a) Yıldızın her kümesi 1'i içerir, bu yüzden yıldızın herhangi iki kümesi kesişir. Kümeler, $\{1\}$ ile diğer $n - 1$ elemanın bir $(k - 1)$-alt kümesinin birleşimidir, yani bunlardan $\binom{n-1}{k-1}$ tane vardır.
 
 (b) İki ayrık $k$-küme için $2k$ farklı eleman gerekir, bu da $n$'den fazladır, yani herhangi iki $k$-küme kesişir. Bunlardan $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ tane vardır ve $k \le n - 1$ olduğundan $\binom{n-1}{k} \ge 1$.
 
@@ -123,11 +123,11 @@ Bir üçlüde üç maç, üç oyuncuya üçlü içinde $0 + 1 + 2$ ya da $1 + 1 
 ::: solution exr:dbc-random-judges
 Sınır $k \ge a(b - 1)/(2b) = 20 \cdot 4/10 = 8$'dir. 10 000 rastgele tablonun bir denemesinde $k$'nin en küçük değeri 10 ve ortalaması yaklaşık $13.4$ çıktı, yani rastgele tablolar sınırın hayli üstünde kalır. Sayılarınız rastgele seçimlere bağlıdır ama yakın olmalıdır.
 
-Beş jüri üyesinden tam ikisinin “geçti” dediği on sütun, her jüri üyesi ikilisine 4 uyuşma verir: ikisinin de geçtiği 1 sütun ve ikisinin de kaldığı $\binom{3}{2} = 3$ sütun. Bu on sütunun iki kopyası, $a = 20$ ve $k = 8$ olan, sınıra ulaşan bir tablo yapar. Bu tabloda her sütunun $\binom{2}{2} + \binom{3}{2} = 4 = m^2$ uyuşan ikilisi vardır ve her jüri üyesi ikilisinin uyuşma sayısı aynıdır, bu yüzden ispattaki iki eşitsizlik de eşitliktir.
+Beş jüri üyesinden tam ikisinin “geçti” dediği on sütun, her jüri üyesi ikilisine 4 uyuşma verir: ikisinin de “geçti” dediği 1 sütun ve ikisinin de “kaldı” dediği $\binom{3}{2} = 3$ sütun. Bu on sütunun iki kopyası, $a = 20$ ve $k = 8$ olan, sınıra ulaşan bir tablo yapar. Bu tabloda her sütunun $\binom{2}{2} + \binom{3}{2} = 4 = m^2$ uyuşan ikilisi vardır ve her jüri üyesi ikilisinin uyuşma sayısı aynıdır, bu yüzden ispattaki iki eşitsizlik de eşitliktir.
 :::
 
 ::: solution exr:dbc-imo1989
-$S$'nin her $P$ noktası için, merkezi $P$ olan ve $S$'nin en az $k$ noktasından geçen bir çember seçin. $A \ne B$ olan ve $S$'nin $P$ için seçilen çember üzerindeki noktaları olduğu $(P, \{A, B\})$ üçlülerini sayın.
+$S$'nin her $P$ noktası için, merkezi $P$ olan ve $S$'nin en az $k$ noktasından geçen bir çember seçin. $A \ne B$ noktalarının, $S$'nin $P$ için seçilen çember üzerindeki noktaları olduğu $(P, \{A, B\})$ üçlülerini sayın.
 
 Merkezlere göre: her $P$ en az $\binom{k}{2}$ ikili verir, yani en az $n \binom{k}{2}$ üçlü vardır.
 
@@ -140,9 +140,9 @@ $$ k \le \frac12 + \sqrt{\frac14 + 2n - 2} < \frac12 + \sqrt{2n} . $$
 ::: solution exr:dbc-sperner
 (a) $0 \le k \le n$ için $\binom{n}{k} \le \binom{n}{\lfloor n/2 \rfloor}$. Bu yüzden @thm:dbc-lym içindeki her terim en az $1/\binom{n}{\lfloor n/2 \rfloor}$'dir ve $\lvert \mathcal{F} \rvert / \binom{n}{\lfloor n/2 \rfloor} \le 1$.
 
-(b) Çift $n$ için $k \ne n/2$ olduğunda $\binom{n}{k} < \binom{n}{n/2}$. $\lvert \mathcal{F} \rvert = \binom{n}{n/2}$ ise ve $\mathcal{F}$'nin bazı kümelerinin büyüklüğü $n/2$'den farklıysa, onun terimi $1/\binom{n}{n/2}$'yi aşar ve toplam 1'i aşardı. Bu yüzden bütün kümelerin büyüklüğü $n/2$'dir ve bunlardan $\binom{n}{n/2}$ tane vardır, yani $\mathcal{F}$ bütün düzeydir.
+(b) Çift $n$ için $k \ne n/2$ olduğunda $\binom{n}{k} < \binom{n}{n/2}$. $\lvert \mathcal{F} \rvert = \binom{n}{n/2}$ ise ve $\mathcal{F}$'nin bir kümesinin büyüklüğü $n/2$'den farklı olsaydı, onun terimi $1/\binom{n}{n/2}$'yi, toplam da 1'i aşardı. Bu yüzden bütün kümelerin büyüklüğü $n/2$'dir ve bunlardan $\binom{n}{n/2}$ tane vardır, yani $\mathcal{F}$ bütün düzeydir.
 
-(c) Büyüklüğü 1 olan düzey $\{1\}, \{2\}, \{3\}$ ve büyüklüğü 2 olan düzey $\{1, 2\}, \{1, 3\}, \{2, 3\}$. Tek $n$ için iki orta düzey de sınıra ulaşır.
+(c) Büyüklüğü 1 olan düzey $\{1\}, \{2\}, \{3\}$ ve büyüklüğü 2 olan düzey $\{1, 2\}, \{1, 3\}, \{2, 3\}$. $n$ tek sayıysa iki orta düzey de sınıra ulaşır.
 :::
 
 ::: solution exr:dbc-balanced

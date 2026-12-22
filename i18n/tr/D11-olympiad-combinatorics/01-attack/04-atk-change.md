@@ -11,7 +11,7 @@ Bir problem direniyorsa onu değiştirin. Başından değil, sonundan çözün. 
 ## Geriye doğru çalışın
 
 ::: example ex:atk-bachet (100'e kadar oyun)
-İki oyuncu 0 toplamından başlar ve sırayla oynar. Her hamle toplama 1 ile 10 arasında bir tam sayı ekler. Toplamı tam olarak 100'e getiren oyuncu kazanır. Hangi oyuncu kazanmayı garanti edebilir ve nasıl?
+İki oyuncu 0 toplamından başlar ve sırayla oynar. Her hamle toplama 1'den 10'a kadar (1 ve 10 dahil) bir tam sayı ekler. Toplamı tam olarak 100'e getiren oyuncu kazanır. Hangi oyuncu kazanmayı garanti edebilir ve nasıl?
 :::
 
 Bu oyunun bir biçimi, C.-G. Bachet'nin 1612'de basılan Fransızca sayı bulmacaları kitabında yer alır [@bachet1612]. Oyunu ileriye doğru oynamak kafa karıştırır: 0'dan on hamle vardır, her birinden sonra on hamle daha vardır ve ağacın dalları kimsenin kontrol edemeyeceği kadar çoktur. O hâlde sondan başlayın.
@@ -77,10 +77,10 @@ $\binom{m+k}{k}$ [[binomial-coefficient|binom katsayısı]], $m + k$ elemanlı b
 Terazi probleminde $1, 2, 4$ ağırlıklarını $1, 2, 3$ ile değiştirin. 3 ağırlığı $1 + 2$'den ağır değildir, bu yüzden @lem:atk-heaviest bozulur: “1 sol, 2 sol, 3 sağ” yerleştirmesi, $3 \le 3$ olduğu için geçerlidir, ama en ağır ağırlık sağdadır. Kısım 3'ün ispatı lemmaya dayanır, bu yüzden sayı değişebilir ve değişir: alıştırmalar 15 değil 17 yerleştirme bulur.
 :::
 
-Kısım 3'ün ispatı, her ağırlığın daha hafif olanların hepsinden birlikte ağır olduğunu kullandı ve yeni ağırlıklar tam olarak bunu bozar. Bir koşulu çıkarmak, ona nerede ihtiyaç duyulduğunu gösterdi.
+Kısım 3'ün ispatı, her ağırlığın daha hafif olanların hepsinin toplamından ağır olduğunu kullandı ve yeni ağırlıklar tam olarak bunu bozar. Bir koşulu çıkarmak, ona nerede ihtiyaç duyulduğunu gösterdi.
 
 ::: check chk:atk-change
 1. 100'e kadar oyunda bunun yerine rakip başlıyor. Rakip hata yaparsa yine de kazanabilirsiniz. Hangi toplamlarda araya girmelisiniz?
-2. 0 ve 1'lerden oluşan 5 uzunluğundaki dizgilerden kaç tanesinde yan yana iki 1 vardır? Yan yana iki 1 içermeyen 13 dizgiyi sıralayın.
+2. 0 ve 1'lerden oluşan 5 uzunluğundaki dizgilerden kaç tanesinde yan yana iki 1 vardır? Yan yana iki 1 içermeyen 13 dizgiyi listeleyin.
 3. @prop:atk-consecutive-product ile 4 ardışık tam sayının çarpımının 24'e bölündüğünü gösterin ve $5 \cdot 6 \cdot 7 \cdot 8$ için kontrol edin.
 :::

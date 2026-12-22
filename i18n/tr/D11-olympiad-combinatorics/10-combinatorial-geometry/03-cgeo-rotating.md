@@ -17,7 +17,7 @@ $u$ özel olmayan bir yön olsun ve $0 \le k \le n - 1$ olsun. $S$'nin tek bir $
 :::
 
 ::: proof
-$S$'nin noktalarından geçen ve yönü $u$ olan $n$ doğru paraleldir ve $u$ özel olmadığı için birbirinden farklıdır. Bunları $u$ boyunca bakarak soldan sağa sıralayın. $j$. sıradaki doğrunun solunda tam olarak önceki $j - 1$ nokta vardır. Bu yüzden $k$ sayısı $k + 1$. sıradaki doğruya aittir ve başka hiçbir doğruya ait değildir.
+$S$'nin noktalarından geçen ve yönü $u$ olan $n$ doğru paraleldir ve $u$ özel olmadığı için birbirinden farklıdır. Bunları $u$ boyunca bakarak soldan sağa listeleyin. $j$. sıradaki doğrunun solunda tam olarak önceki $j - 1$ nokta vardır. Bu yüzden $k$ sayısı $k + 1$. sıradaki doğruya aittir ve başka hiçbir doğruya ait değildir.
 :::
 
 Şimdi $S$'nin bir $q$ noktasını sabitleyin ve bir doğruyu $q$ etrafında döndürün. Diğer noktalardan hiçbir ikisi $q$ ile aynı doğru üzerinde olmadığı için, bu noktalar doğruyu teker teker keser. Her geçiş bir noktayı bir taraftan öbürüne taşır, bu yüzden soldaki sayı tam olarak bir birim değişir. @fig:cgeo-halving her iki olguyu da gösteriyor.
@@ -51,7 +51,7 @@ Bir pivot değişiminden hemen önce ve hemen sonra, yel değirmeninin doğrusun
 ::: proof
 Doğru $P$ etrafında dönsün ve $Q$ ile karşılaşsın. Koordinatları $P = (0, 0)$ olacak, doğru $x$-ekseni boyunca uzanacak ve yönü $(1, 0)$ olacak biçimde seçin. Önce $Q = (t, 0)$ ve $t > 0$ olsun. Değişimden hemen önce doğru, saat yönünde $x$-eksenine doğru döndüğü için, küçük bir $\varepsilon > 0$ için $P$'den $(1, \varepsilon)$ yönüyle geçer. $x = t$ noktasında bu doğrunun yüksekliği $\varepsilon t > 0$'dır, bu yüzden $Q$ onun altında, yani sağındadır. Değişimden hemen sonra doğru, $Q$'dan $(1, -\varepsilon)$ yönüyle geçer. $x = 0$ noktasında yüksekliği $\varepsilon t > 0$'dır, bu yüzden $P$ de onun altında, yani sağındadır.
 
-$Q = (t, 0)$ ve $t < 0$ ise aynı hesap iki yerde de $\varepsilon t < 0$ yüksekliklerini verir ve hem öndeki $Q$ hem sondaki $P$ solda kalır. Her iki durumda da $P$, $Q$'nun bulunduğu tarafta kalır. Diğer noktalar taraf değiştirmez, çünkü hiçbiri $PQ$ doğrusu üzerinde değildir. Böylece soldaki sayı önce ve sonra aynıdır.
+$Q = (t, 0)$ ve $t < 0$ ise aynı hesap iki yerde de $\varepsilon t < 0$ yüksekliklerini verir ve değişimden önce $Q$, değişimden sonra $P$ solda kalır. Her iki durumda da $P$, $Q$'nun bulunduğu tarafta kalır. Diğer noktalar taraf değiştirmez, çünkü hiçbiri $PQ$ doğrusu üzerinde değildir. Böylece soldaki sayı önce ve sonra aynıdır.
 :::
 
 ::: proposition prop:cgeo-windmill (Yel değirmeni)
@@ -99,7 +99,7 @@ $S$, genel konumda $n$ kırmızı ve $n$ mavi noktadan oluşsun, $n \ge 1$. $S$'
 :::
 
 ::: proof
-$p$, $S$'nin en alçak noktası olsun; en alçak iki nokta varsa bunlardan en soldaki olsun. $p$ kırmızı olsun; öbür durum renkler değiştirilerek aynıdır. Diğer bütün noktalar $p$'den geçen yatay doğrunun üstünde ya da bu doğru üzerinde onun sağındadır. Bunları $p$'den çıkan ışının açısına göre $0°$'den $180°$'ye kadar sıralayın. Diğer hiçbir iki nokta $p$ ile aynı doğru üzerinde olmadığı için açılar farklıdır.
+$p$, $S$'nin en alçak noktası olsun; en alçak iki nokta varsa bunlardan en soldaki olsun. $p$ kırmızı olsun; öbür durum renkler değiştirilerek aynıdır. Diğer bütün noktalar $p$'den geçen yatay doğrunun üstünde ya da bu doğru üzerinde onun sağındadır. Bunları $p$'den çıkan ışının açısına göre $0°$'den $180°$'ye kadar listeleyin. Diğer hiçbir iki nokta $p$ ile aynı doğru üzerinde olmadığı için açılar farklıdır.
 
 Liste boyunca yürüyün. 0 yüksekliğinde başlayın, kırmızı noktada bir yukarı, mavi noktada bir aşağı gidin. Listede $n - 1$ kırmızı ve $n$ mavi nokta vardır, bu yüzden yürüyüş $-1$ yüksekliğinde biter. Yürüyüşün $-1$'e ilk ulaştığı nokta $q$ olsun. $q$'ya giden adım aşağı yöndedir, bu yüzden $q$ mavidir ve yürüyüş $q$'dan önce 0 yüksekliğindeydi. Yani listede $q$'dan önceki noktalar eşit sayıda kırmızı ve mavi nokta içerir. @fig:cgeo-red-blue yürüyüşü gösteriyor.
 
@@ -107,7 +107,7 @@ $q$'dan önceki noktalar $pq$ doğrusunun bir tarafında, $q$'dan sonraki noktal
 :::
 
 ::: figure fig:cgeo-red-blue {fig=d11-cgeo-red-blue}
-Kırmızı noktalar dolu, mavi noktalar boş dairelerdir. Solda: en alçak $p$ noktası ve diğer yedi nokta, $p$'den çıkan ışının açısına göre numaralanmış. $p$'den mavi 5 numaralı noktadan geçen doğrunun sağında her renkten iki, solunda her renkten bir nokta vardır. Sağda: kırmızı noktalarda yukarı, mavi noktalarda aşağı giden yürüyüş. $-1$'e ilk kez 5 numaralı noktada ulaşır.
+Kırmızı noktalar dolu, mavi noktalar içi boş noktalardır. Solda: en alçak $p$ noktası ve diğer yedi nokta, $p$'den çıkan ışının açısına göre numaralanmış. $p$'den ve mavi olan 5 numaralı noktadan geçen doğrunun sağında her renkten iki, solunda her renkten bir nokta vardır. Sağda: kırmızı noktalarda yukarı, mavi noktalarda aşağı giden yürüyüş. $-1$'e ilk kez 5 numaralı noktada ulaşır.
 :::
 
 Önerme, Putnam 1979, Problem A4'ün eşlemesi için ikinci bir ispat verir. Bölüm 4 bu eşlemeyi en kısa toplam uzunlukla ispatlamıştı (@ex:xtr-putnam).

@@ -50,16 +50,16 @@ Kayles oyununun değerlerini kullanmadan, $n \ge 1$ lobutlu her sırada ilk oyun
 $a$, $b$ ve $c$ doğal sayılar olsun.
 
 1. $a + b = (a \oplus b) + 2 d$ olduğunu gösterin. Burada $d$, ikili gösteriminde bir basamağı, ancak ve ancak hem $a$ hem $b$ o basamakta 1'e sahipse 1 olan sayıdır.
-2. $a \oplus b \le a + b$ olduğunu ve $a \oplus b$ ile $a + b$ sayılarının ikisinin de çift ya da ikisinin de tek olduğunu çıkarın.
+2. $a \oplus b \le a + b$ olduğunu ve $a \oplus b$ ile $a + b$ sayılarının ikisinin de çift ya da ikisinin de tek sayı olduğunu çıkarın.
 3. $a \oplus b \oplus c = 0$ ise $a$, $b$ ve $c$ sayılarının en büyüğünün diğer ikisinin toplamından büyük olmadığını gösterin.
 :::
 
 ::: exercise exr:cgt-dominoes {level=2}
-İki oyuncu sırayla $m$ satırlı ve $n$ sütunlu bir tahtaya domino koyar. Her domino, bir kenarı ortak olan iki boş hücreyi kaplar ve domino koyamayan oyuncu kaybeder. $m$ ve $n$ ikisi de çift olduğunda ikinci oyuncunun, $m$ çift ve $n$ tek olduğunda ilk oyuncunun kazandığını gösterin.
+İki oyuncu sırayla $m$ satırlı ve $n$ sütunlu bir tahtaya domino koyar. Her domino, bir kenarı ortak olan iki boş hücreyi kaplar ve domino koyamayan oyuncu kaybeder. $m$ ve $n$ ikisi de çift olduğunda ikinci oyuncunun, $m$ çift ve $n$ tek sayı olduğunda ilk oyuncunun kazandığını gösterin.
 :::
 
 ::: exercise exr:cgt-pegs-small {level=2}
-@prop:cgt-pegs içinde $n = 4$ ve $k = 2$ alın. Alice'in dört ilk hamlesinin her biri için ispattaki Bob'un cevabını verin ve oyunu sonuna kadar oynayın. Sonra $n = 5$ ve $k = 2$ alın ve Alice'in kazandıran bütün ilk hamlelerini bir tarama ile bulun.
+@prop:cgt-pegs içinde $n = 4$ ve $k = 2$ alın. Alice'in dört ilk hamlesinin her biri için Bob'un ispattaki cevabını verin ve oyunu sonuna kadar oynayın. Sonra $n = 5$ ve $k = 2$ alın ve Alice'in kazandıran bütün ilk hamlelerini bir tarama ile bulun.
 :::
 
 ::: exercise exr:cgt-sum-values {level=2}
@@ -89,7 +89,7 @@ Bir insana karşı Nim oynayan bir program yazın. Program yığınları okusun 
 :::
 
 ::: exercise exr:cgt-misere {level=3}
-Misère Nim'de kurallar Nim'in kurallarıdır, ama son taşı alan oyuncu kaybeder. Bir konumda en az bir taş olsun. Bu konumun bir P-konumu olmasının tam olarak iki durumda gerçekleştiğini gösterin. Ya bir yığında en az 2 taş vardır ve Nim toplamı 0'dır, ya da her yığında en çok 1 taş vardır ve 1 taşlık yığınların sayısı tektir.
+Misère Nim'de kurallar Nim'in kurallarıdır, ama son taşı alan oyuncu kaybeder. Bir konumda en az bir taş olsun. Bu konumun bir P-konumu olmasının tam olarak iki durumda gerçekleştiğini gösterin. Ya bir yığında en az 2 taş vardır ve Nim toplamı 0'dır, ya da her yığında en çok 1 taş vardır ve 1 taşlık yığınların sayısı tek sayıdır.
 :::
 
 ::: exercise exr:cgt-staircase {level=3}

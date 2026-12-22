@@ -10,17 +10,17 @@ reviewed_by: ""
 
 ## İki satır
 
-@fig:tile-two-by-n içindeki gibi, $2 \times n$ tahtasının bir döşemesinin sol ucuna bakın. Ya 0. sütunu dikey bir domino kaplar ve geri kalanı $2 \times (n - 1)$ tahtasının bir döşemesidir, ya da $(0, 0)$ hücresini yatay bir domino kaplar. İkinci durumda onun üstündeki $(0, 1)$ hücresinde de yatay bir domino olmalıdır ve geri kalanı $2 \times (n - 2)$ tahtasının bir döşemesidir. Bu yüzden şu bağıntı elde edilir:
+@fig:tile-two-by-n içindeki gibi, $2 \times n$ tahtasının bir döşemesinin sol ucuna bakın. Ya 0. sütunu düşey bir domino kaplar ve geri kalanı $2 \times (n - 1)$ tahtasının bir döşemesidir, ya da $(0, 0)$ hücresini yatay bir domino kaplar. İkinci durumda onun üstündeki $(0, 1)$ hücresinde de yatay bir domino olmalıdır ve geri kalanı $2 \times (n - 2)$ tahtasının bir döşemesidir. Bu yüzden şu bağıntı elde edilir:
 $$ T(2, n) = T(2, n - 1) + T(2, n - 2) \quad (n \ge 2), $$
 burada $T(2, 0) = T(2, 1) = 1$'dir. Bunlar, indisi bir kaydırılmış [[fibonacci-number|Fibonacci sayılarıdır]]: $T(2, n) = F_{n+1}$. Bu, D1 Bölüm 6'daki @exr:rec-domino-strip alıştırmasıdır.
 
 ::: figure fig:tile-two-by-n {fig=d11-tile-two-by-n}
-$n = 1$ ile 5 arasında $2 \times n$ tahtasının bütün domino döşemeleri. Gölgeli döşemeler dikey bir dominoyla başlar ve bunlardan $T(2, n - 1)$ tane vardır. Diğerleri iki yatay dominoyla başlar ve bunlardan $T(2, n - 2)$ tane vardır. Sayılar 1, 2, 3, 5 ve 8'dir.
+$n$'nin 1'den 5'e kadar olan değerleri için $2 \times n$ tahtasının bütün domino döşemeleri. Gölgeli döşemeler düşey bir dominoyla başlar ve bunlardan $T(2, n - 1)$ tane vardır. Diğerleri iki yatay dominoyla başlar ve bunlardan $T(2, n - 2)$ tane vardır. Sayılar 1, 2, 3, 5 ve 8'dir.
 :::
 
 ## Üç satır
 
-$3 \times n$ tahtasında $3n$ hücre vardır, bu yüzden tek $n$ için $T(3, n) = 0$ olur. Çift $n$ için sol uçta daha çok durum vardır ve bunlardan biri dikdörtgen olmayan bir tahta bırakır. Bu yüzden iki tür tahtayı aynı anda sayarız. $f(n) = T(3, n)$ olsun. $g(n)$ de $3 \times n$ tahtasından sol üst hücresi $(0, 2)$ çıkarılınca kalan tahtanın domino döşemelerinin sayısı olsun.
+$3 \times n$ tahtasında $3n$ hücre vardır, bu yüzden $n$ tek sayıysa $T(3, n) = 0$ olur. Çift $n$ için sol uçta daha çok durum vardır ve bunlardan biri dikdörtgen olmayan bir tahta bırakır. Bu yüzden iki tür tahtayı aynı anda sayarız. $f(n) = T(3, n)$ olsun. $g(n)$ de $3 \times n$ tahtasından sol üst hücresi $(0, 2)$ çıkarılınca kalan tahtanın domino döşemelerinin sayısı olsun.
 
 ::: proposition prop:tile-three-by-n (Üç satır)
 $n \ge 2$ için $f(n) = f(n - 2) + 2 g(n - 1)$, $n \ge 3$ için $g(n) = f(n - 1) + g(n - 2)$ olur. Başlangıç değerleri $f(0) = 1$, $f(1) = 0$, $g(1) = 1$ ve $g(2) = 0$'dır. Böylece şu bağıntı elde edilir:
@@ -29,9 +29,9 @@ ve $T(3, 0), T(3, 2), T(3, 4), \dots$ değerleri $1, 3, 11, 41, 153, 571, 2131, 
 :::
 
 ::: proof
-@fig:tile-three-by-n içindeki soldaki gibi, tam tahtanın 0. sütununa bakın. Üç yatay domino onu kaplarsa 1. sütunu da kaplarlar ve $n - 2$ sütunluk tam bir tahta kalır. Aksi hâlde dikey bir domino 0. sütunun iki hücresini kaplar, ya 0 ve 1. satırları ya da 1 ve 2. satırları. Üçüncü hücrede yatay bir domino vardır ve geri kalan, üstte ya da altta bir köşe hücresi çıkarılmış $n - 1$ sütunluk bir tahtadır. Orta satıra göre bir yansıma alt köşeyi üst köşeye çevirir, bu yüzden iki durumun da $g(n - 1)$ döşemesi vardır. Bu, birinci indirgeme bağıntısını verir.
+@fig:tile-three-by-n içindeki soldaki gibi, tam tahtanın 0. sütununa bakın. Üç yatay domino onu kaplarsa 1. sütunu da kaplarlar ve $n - 2$ sütunluk tam bir tahta kalır. Aksi hâlde düşey bir domino 0. sütunun iki hücresini kaplar, ya 0 ve 1. satırları ya da 1 ve 2. satırları. Üçüncü hücrede yatay bir domino vardır ve geri kalan, üstte ya da altta bir köşe hücresi çıkarılmış $n - 1$ sütunluk bir tahtadır. Orta satıra göre bir yansıma alt köşeyi üst köşeye çevirir, bu yüzden iki durumun da $g(n - 1)$ döşemesi vardır. Bu, birinci indirgeme bağıntısını verir.
 
-Şimdi @fig:tile-three-by-n içindeki sağdaki gibi, sol üst hücresi çıkarılmış tahtayı alın. 0. sütunun 0 ve 1. satırlarda iki hücresi vardır. Ya dikey bir domino onları kaplar ve $n - 1$ sütunluk tam bir tahta kalır, ya da iki yatay domino onları ve 1. sütunun 0 ve 1. satırlarını kaplar. O zaman $(1, 2)$ hücresi yalnızca $(2, 2)$ ile yatay bir domino tutabilir ve sol üst hücresi çıkarılmış $n - 2$ sütunluk bir tahta kalır. Bu, ikinci indirgeme bağıntısını verir. Başlangıç değerleri küçük tahtalardan gelir: bir hücresi çıkarılmış $3 \times 1$ tahtası tek bir dikey dominodur ve bir hücresi çıkarılmış $3 \times 2$ tahtasında 5 hücre vardır.
+Şimdi @fig:tile-three-by-n içindeki sağdaki gibi, sol üst hücresi çıkarılmış tahtayı alın. 0. sütunun 0 ve 1. satırlarda iki hücresi vardır. Ya düşey bir domino onları kaplar ve $n - 1$ sütunluk tam bir tahta kalır, ya da iki yatay domino onları ve 1. sütunun 0 ve 1. satırlarını kaplar. O zaman $(1, 2)$ hücresi yalnızca $(2, 2)$ ile yatay bir domino tutabilir ve sol üst hücresi çıkarılmış $n - 2$ sütunluk bir tahta kalır. Bu, ikinci indirgeme bağıntısını verir. Başlangıç değerleri küçük tahtalardan gelir: bir hücresi çıkarılmış $3 \times 1$ tahtası tek bir düşey dominodur ve bir hücresi çıkarılmış $3 \times 2$ tahtasında 5 hücre vardır.
 
 Birinci bağıntı $2 g(n - 1) = f(n) - f(n - 2)$ verir. $n$ yerine $n - 2$ koyarsak $2 g(n - 3) = f(n - 2) - f(n - 4)$ olur. $n - 1$ için ikinci bağıntı $2 g(n - 1) - 2 g(n - 3) = 2 f(n - 2)$ verir. Yerine koyun: $f(n) - 2 f(n - 2) + f(n - 4) = 2 f(n - 2)$. Bu, $T(3, n)$ için bağıntıdır. Değerler $f(0) = 1$ ve $f(2) = 3$'ten çıkar.
 :::
@@ -52,7 +52,7 @@ Daha çok satırda sol uçtaki durumlar çoğalır ve bir program bunları liste
 ::: algorithm alg:tile-count (Domino döşemelerini sütun sütun saymak)
 1. $\mathrm{ways}[0] = 1$ ve diğer her $p$ profili için $\mathrm{ways}[p] = 0$ alın
 2. $n$ sütunun her biri için sıfırlardan oluşan yeni bir $\mathrm{next}$ tablosu başlatın
-3. $\mathrm{ways}[p] > 0$ olan her $p$ profili için, sütunun boş hücrelerini dikey dominolarla ve yatay dominoların sol yarılarıyla olası her yolla kaplayın. Her yol için $q$, yatay dominoların satırları olsun ve $\mathrm{next}[q]$ değerine $\mathrm{ways}[p]$ ekleyin
+3. $\mathrm{ways}[p] > 0$ olan her $p$ profili için, sütunun boş hücrelerini düşey dominolarla ve yatay dominoların sol yarılarıyla olası her yolla kaplayın. Her yol için $q$, yatay dominoların satırları olsun ve $\mathrm{next}[q]$ değerine $\mathrm{ways}[p]$ ekleyin
 4. $\mathrm{ways}$ yerine $\mathrm{next}$ koyun
 5. $\mathrm{ways}[0]$ değerini döndürün: son sütunun ötesine hiçbir şeyin taşmadığı döşemeler
 :::

@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çizge, kümeleri ayrıtları olan ve her biri 2 elemanlı bir küme sistemidir. El sıkışma lemması (@thm:handshake), bu sistem için @eq:dbc-rows-columns eşitliğidir: dereceler toplamı ayrıt sayısının iki katıdır. Bu kısım bir sonraki daha büyük örüntüyü sayar: iki ayrıtlı bir yol.
+Bir çizge, kümeleri çizgenin ayrıtları olan bir küme sistemidir ve bu kümelerin her biri 2 elemanlıdır. El sıkışma lemması (@thm:handshake), bu sistem için @eq:dbc-rows-columns eşitliğidir: dereceler toplamı ayrıt sayısının iki katıdır. Bu kısım bir sonraki daha büyük örüntüyü sayar: iki ayrıtlı bir yol.
 
 ## Kirazlar
 
-Bir basit çizgede, $uv$ ve $vw$ gibi iki ayrıtı olan ve $u \ne w$ olan bir $u - v - w$ yoluna kiraz denir. $v$ köşesi kirazın ortasıdır ve $\{u, w\}$ ikilisi uçlarıdır. $u$ ile $w$'nin sırası önemli değildir, bu yüzden $u - v - w$ ve $w - v - u$ aynı kirazdır. @fig:dbc-cherries bir çizgenin kirazlarını iki yolla sayar.
+Bir basit çizgede, $uv$ ve $vw$ gibi iki ayrıtı olan ve $u \ne w$ olan bir $u - v - w$ yoluna kiraz denir. $v$ köşesi kirazın ortasıdır ve $\{u, w\}$ ikilisi uçlarıdır. $u$ ile $w$'nin sırası önemli değildir, bu yüzden $u - v - w$ ve $w - v - u$ aynı kirazdır. @fig:dbc-cherries bir çizgenin kirazlarını iki yoldan sayar.
 
 ::: figure fig:dbc-cherries {fig=d11-dbc-cherries}
 Solda: altı köşeli bir çizge. Her köşe, ortası $v$ olan kirazların sayısı $\binom{\deg(v)}{2}$ ile işaretlenmiştir. $1 - 0 - 5$ kirazı kalın çizilmiştir. İşaretlerin toplamı $6 + 3 + 3 + 3 + 3 + 1 = 19$'dur. Sağda: aynı çizge, $\{1, 3\}$ ikilisi ve onun üç ortak komşusu $0$, $2$ ve $4$ ile. Bu ikili üç kirazın ucudur. 15 ikilinin ortak komşuları da toplamda 19 eder.
@@ -30,7 +30,7 @@ $$ \sum_{uv} \bigl( \deg(u) + \deg(v) \bigr) \le n e . $$
 Solda her $v$ köşesi, $\deg(v)$ ayrıtının her biri için bir kez görünür, bu yüzden sol taraf $\sum_v \deg(v)^2$'dir. @lem:dbc-convex ispatına ve el sıkışma lemmasına göre $\sum_v \deg(v)^2 \ge (\sum_v \deg(v))^2 / n = 4e^2/n$ olur. Böylece $4e^2/n \le ne$ ve $e \le n^2/4$ bulunur.
 :::
 
-Sınır, çift $n$ için keskindir. Tam iki parçalı çizge $K_{n/2, n/2}$'nin $n^2/4$ ayrıtı vardır ve üçgeni yoktur, çünkü bir üçgen tek uzunlukta bir döngü gerektirirdi. Tek $n$ durumunu @exr:dbc-mantel-sharp ele alır. W. Mantel sınırı 1907'de ispatladı. $r$ köşeli tam alt çizgesi olmayan çizgeler için genel biçimi Turán teoremidir ve D3 Bölüm 8'in konusudur.
+Sınır, çift $n$ için keskindir. Tam iki parçalı çizge $K_{n/2, n/2}$'nin $n^2/4$ ayrıtı vardır ve üçgeni yoktur, çünkü bir üçgen, uzunluğu tek sayı olan bir döngü gerektirirdi. $n$'nin tek sayı olduğu durumu @exr:dbc-mantel-sharp ele alır. W. Mantel sınırı 1907'de ispatladı. $r$ köşeli tam alt çizgesi olmayan çizgeler için genel biçimi Turán teoremidir ve D3 Bölüm 8'in konusudur.
 
 İspat, her $uv$ ayrıtını $\deg(u) + \deg(v)$ ağırlığıyla saydı, sonra aynı toplamı köşelere göre saydı. Bu, köşeler ve ayrıtlar tablosu için @eq:dbc-swap eşitliğidir: $v$ köşesinin ve $v$'deki bir ayrıtın hücresinde ağırlık $\deg(v)$'dir.
 

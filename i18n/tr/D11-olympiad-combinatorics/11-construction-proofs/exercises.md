@@ -73,7 +73,7 @@ examples/D11/debruijn içindeki `Egyptian` fonksiyonunu kullanın. En sade biçi
 ::: exercise exr:cons-fleas {level=3}
 Bu, Taejon'da yapılan olimpiyatın 3. problemidir [@imo2000]:
 
-$k$ pozitif bir gerçek sayıdır. $N$, 1'den büyük bir tam sayıdır. Bir doğru üzerine, hepsi çakışık olmayan $N$ nokta konur. Bir hamle şöyle yapılır. Çakışık olmayan herhangi iki $A$ ve $B$ noktasını seçin. $A$'nın $B$'nin sağında olduğunu varsayın. $B$ noktasını, $AB' = kBA$ olacak biçimde $A$'nın sağındaki başka bir $B'$ noktasıyla değiştirin. $k$'nın hangi değerleri için noktaları tekrarlanan hamlelerle istenildiği kadar sağa taşıyabiliriz?
+$k$ pozitif bir gerçek sayıdır. $N$, 1'den büyük bir tam sayıdır. Bir doğru üzerine $N$ nokta konur; bunların hepsi birden çakışık değildir. Bir hamle şöyle yapılır. Çakışık olmayan herhangi iki $A$ ve $B$ noktasını seçin. $A$'nın $B$'nin sağında olduğunu varsayın. $B$ noktasını, $AB' = kBA$ olacak biçimde $A$'nın sağındaki başka bir $B'$ noktasıyla değiştirin. $k$'nin hangi değerleri için noktaları tekrarlanan hamlelerle istenildiği kadar sağa taşıyabiliriz?
 :::
 
 ::: exercise exr:cons-caro-wei {level=3}

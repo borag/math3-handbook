@@ -18,14 +18,14 @@ reviewed_by: ""
 ::: answer chk:cgt-pairing
 1. Yığınlar farklıdır, bu yüzden birinci oyuncu 8 taşlı yığından 3 taş alarak kazanır. Geriye 5'er taşlı iki yığın kalır.
 2. $C'$ noktasındaki cevap yalnızca yeni madenî para $C$ noktasındaki parayla çakışırsa başarısız olur. İki para $|CC'| < 2r$ olduğunda, yani $|OC| < r$ olduğunda çakışır ve o zaman $C$ noktasındaki para merkezi örter. Merkezdeki ilk para bunu olanaksız kılar, çünkü sonraki bir para onunla çakışamaz.
-3. $n$ ve $k$ ikisi de tektir. Bloklar $\{1, 2\}$, $\{3, 4\}$, $\{5, 6\}$ ikilileri ve tek başına 7. deliktir. Alice 3. deliğin çivisini 7. deliğe taşır ve çiviler 1, 2 ve 7. deliklerde olur.
+3. $n$ ve $k$ ikisi de tek sayıdır. Bloklar $\{1, 2\}$, $\{3, 4\}$, $\{5, 6\}$ ikilileri ve tek başına 7. deliktir. Alice 3. deliğin çivisini 7. deliğe taşır ve çiviler 1, 2 ve 7. deliklerde olur.
 4. Her yüzün üç ayrıtı varsa ispattaki sayım $f = 4$ verir ve bu $f \ge 5$ koşuluna aykırıdır. Çifte tehdit için $m \ge 4$ de gerekir: $m = 3$ olsaydı $B_{j+1}$, $B_{j+2}$, $B_{j+3}$ yüzleri arasında $B_j$ de olurdu.
 :::
 
 ::: answer chk:cgt-stealing
 1. Tek hücrede köşe hücresi $c$ zehirli hücredir ve birinci oyuncu onu seçemez. Birinci oyuncunun hamlesi yoktur ve kaybeder.
 2. Zehirli hücrenin yanındaki hücreyi yiyin. Zehirli hücre dışında bütün satır gider ve ikinci oyuncunun hamlesi kalmaz.
-3. $\sigma$'nın istediği bir hücre, varsayımdaki oyunda boş olmalıdır. Farazi ikinci oyuncunun bütün hücreleri, birinci oyuncunun $\sigma$'yı izleyerek aldığı hücrelerdir, bu yüzden $\sigma$ onları bir daha istemez. Fazla hücre, varsayımdaki oyunda boş ama gerçek oyunda sahibi olan tek hücredir.
+3. $\sigma$'nın istediği bir hücre, varsayımdaki oyunda boş olmalıdır. Varsayımdaki ikinci oyuncunun bütün hücreleri, birinci oyuncunun $\sigma$'yı izleyerek aldığı hücrelerdir, bu yüzden $\sigma$ onları bir daha istemez. Fazla hücre, varsayımdaki oyunda boş ama gerçek oyunda sahibi olan tek hücredir.
 4. İspatın başında, beraberliği dışlamak için: dolu bir tahtada oyunculardan biri için her zaman bir zincir vardır, yani her oyunun bir kazananı vardır. Sonra Zermelo teoremi oyunculardan birine bir kazanma stratejisi verir. Strateji çalma kısmı yalnızca fazladan bir taşın asla zarar vermediği bilgisini kullanır.
 :::
 
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:cgt-sprague-grundy
 1. $\operatorname{mex} \{0, 2, 3\} = 1$, $\operatorname{mex} \{0, 1, 2\} = 3$ ve $\operatorname{mex} \{4\} = 0$.
-2. 0 ile 9 arasındaki yığınların değerleri $0, 1, 0, 1, 2, 3, 2, 0, 1, 0$'dır. 0 değeri 0, 2, 7 ve 9'da görünür. Bunlar @ex:cgt-one-three-four örneğinin P-konumlarıdır.
+2. 0'dan 9'a kadar olan yığınların değerleri $0, 1, 0, 1, 2, 3, 2, 0, 1, 0$'dır. 0 değeri 0, 2, 7 ve 9'da görünür. Bunlar @ex:cgt-one-three-four örneğinin P-konumlarıdır.
 3. Kazandıran bir hamle, değeri 0 olan bir köşeye gider. En üstteki köşeden böyle tek bir ok vardır: orta düzeydeki değeri 0 olan köşeye giden ok.
 4. Değer $(4 \bmod 3) \oplus (6 \bmod 4) = 1 \oplus 2 = 3$'tür. $G$'de $1 \oplus 3 = 2 > 1$, bu yüzden oraya giden kazandıran bir hamle yoktur. $H$'de $2 \oplus 3 = 1 < 2$, bu yüzden 6'dan değeri 1 olan 5'e gidin. Yeni $(4, 5)$ konumunun değeri $1 \oplus 1 = 0$'dır.
 :::
@@ -61,7 +61,7 @@ $P$, 4'ün katlarının kümesi olsun. $4q$'dan yapılan bir hamle 1, 2 ya da 3 
 :::
 
 ::: solution exr:cgt-sub-25
-0 ve 1 taşlı yığınların hamlesi yoktur. Sonra her değer, var oldukları yerde, 2 ve 5 adım gerideki değerlerin mex değeridir. 0 ile 13 arasındaki yığınların değerleri şunlardır:
+0 ve 1 taşlı yığınların hamlesi yoktur. Sonra her değer, var oldukları yerde, 2 ve 5 adım gerideki değerlerin mex değeridir. 0'dan 13'e kadar olan yığınların değerleri şunlardır:
 $$ 0, 0, 1, 1, 0, 2, 1, 0, 0, 1, 1, 0, 2, 1 . $$
 0 ve 7'deki 5 uzunluklu pencerelerin ikisi de $(0, 0, 1, 1, 0)$'dır, bu yüzden teste göre değerler baştan itibaren 7 periyotludur. P-konumları, 7'ye bölündüğünde kalanı 0, 1 ya da 4 olan yığınlardır. 100 taşlı yığının kalanı 2'dir. 2 taş almak kalanı 0 olan 98'i, 5 taş almak kalanı 4 olan 95'i bırakır. İki hamle de kazandırır.
 :::
@@ -71,7 +71,7 @@ $3 \oplus 5 \oplus 6 = 011 \oplus 101 \oplus 110 = 000$, bu yüzden 3, 5 ve 6 ta
 :::
 
 ::: solution exr:cgt-mex-small
-$n$ taşlı yığının seçenekleri $n - 1, \dots, n - \lfloor n/2 \rfloor$'dir. 0 ile 15 arasındaki yığınların değerleri şunlardır:
+$n$ taşlı yığının seçenekleri $n - 1, \dots, n - \lfloor n/2 \rfloor$'dir. 0'dan 15'e kadar olan yığınların değerleri şunlardır:
 $$ 0, 0, 1, 0, 2, 1, 3, 0, 4, 2, 5, 1, 6, 3, 7, 0 . $$
 Bunlar arasında P-konumları 0, 1, 3, 7 ve 15'tir. Tahmin, P-konumlarının $2^j - 1$ sayıları olduğudur. Liste daha fazlasını düşündürür: $\mathcal{G}(2k) = k$ ve $\mathcal{G}(2k + 1) = \mathcal{G}(k)$, ve $n$ üzerinden tümevarımla ispat iki kuralı da doğrular.
 :::
@@ -81,7 +81,7 @@ Bir dörtyüzlünün her köşesi üç yüz üzerindedir: karşısındaki yüz d
 :::
 
 ::: solution exr:cgt-wythoff-small
-$b_k \le 20$ olan ikililer, $k = 0$ ile $8$ için $(0, 0)$, $(1, 2)$, $(3, 5)$, $(4, 7)$, $(6, 10)$, $(8, 13)$, $(9, 15)$, $(11, 18)$ ve $(12, 20)$'dir. $(5, 9)$'dan: $5 = b_2$ olduğu için ikinci yığından 6 taş alan hamle P-konumu olan $(5, 3)$'e varır. Başka hiçbir hamle kazandırmaz. $W$'nin 9 içeren tek ikilisi, sıra göz ardı edilirse, $(9, 15)$'tir ve 15, 5'ten küçük değildir. İki yığından birden alan bir hamle farkı 4 olarak korur ve $W$'nin farkı 4 olan tek ikilisi $(6, 10)$'dur, o da $(5, 9)$'un altında değildir.
+$b_k \le 20$ olan ikililer, $k$'nin 0'dan 8'e kadar olan değerleri için $(0, 0)$, $(1, 2)$, $(3, 5)$, $(4, 7)$, $(6, 10)$, $(8, 13)$, $(9, 15)$, $(11, 18)$ ve $(12, 20)$'dir. $(5, 9)$'dan: $5 = b_2$ olduğu için ikinci yığından 6 taş alan hamle P-konumu olan $(5, 3)$'e varır. Başka hiçbir hamle kazandırmaz. $W$'nin 9 içeren tek ikilisi, sıra göz ardı edilirse, $(9, 15)$'tir ve 15, 5'ten küçük değildir. İki yığından birden alan bir hamle farkı 4 olarak korur ve $W$'nin farkı 4 olan tek ikilisi $(6, 10)$'dur, o da $(5, 9)$'un altında değildir.
 :::
 
 ::: solution exr:cgt-chomp-square
@@ -97,7 +97,7 @@ $b \ne t + 1$ olan $(t, b)$'den, ya $b \ge t + 2$ ya da $b = t \ge 1$ olur. İlk
 :::
 
 ::: solution exr:cgt-kayles-first
-$n$ tekse birinci oyuncu ortadaki lobutu devirir. $n$ çiftse ortadaki iki lobutu devirir. Her iki durumda da, her yanda birer tane olmak üzere eşit iki sıra kalır. Sol sıranın her lobutunu sağ sıranın aynı yerdeki lobutuyla eşleyin. İkinci oyuncu bir sırada bir ya da iki lobutu devirince birinci oyuncu öbür sırada onların eşlerini devirir. Eşler hâlâ ayaktadır, çünkü iki sıra hamleden önce eşitti ve iki komşu lobutun eşleri de komşudur. Yani karşılık geçerlidir ve ondan sonra sıralar yine eşittir. Birinci oyuncunun hamlesi hiç bitmez, bu yüzden ikinci oyuncu kaybeder.
+$n$ tek sayıysa birinci oyuncu ortadaki lobutu devirir. $n$ çiftse ortadaki iki lobutu devirir. Her iki durumda da, her yanda birer tane olmak üzere eşit iki sıra kalır. Sol sıranın her lobutunu sağ sıranın aynı yerdeki lobutuyla eşleyin. İkinci oyuncu bir sırada bir ya da iki lobutu devirince birinci oyuncu öbür sırada onların eşlerini devirir. Eşler hâlâ ayaktadır, çünkü iki sıra hamleden önce eşitti ve iki komşu lobutun eşleri de komşudur. Yani karşılık geçerlidir ve ondan sonra sıralar yine eşittir. Birinci oyuncunun hamlesi hiç bitmez, bu yüzden ikinci oyuncu kaybeder.
 :::
 
 ::: solution exr:cgt-nim-sum-props
@@ -111,7 +111,7 @@ $O$ tahtanın merkezi olsun ve bir hücrenin görüntüsü, $O$ etrafındaki yar
 
 İkisi de çift: ikinci oyuncu her $D$ dominosuna $D'$ ile karşılık verir. O zaman örtülen hücreler, her karşılıktan sonra yarım dönüşün kendi üzerine gönderdiği bir küme oluşturur. $D$ hamlesinden önce bu doğrudur, $D$ boş olduğu için $D'$ hücreleri de boştur. $D$ ile $D'$'nin ortak hücresi olmadığını kontrol etmeliyiz. Bir hücre asla kendi görüntüsü değildir, çünkü $O$ hücrelerin bir köşesidir, bir hücrenin merkezi değildir. $D$ bir $c$ hücresini ve onun görüntüsünü içerseydi $D$ bu iki hücre olurdu ve $O$ aralarındaki kenarın orta noktası olurdu. Ama $O$ hücrelerin bir köşesidir. Yani karşılık geçerlidir ve ikinci oyuncunun hamlesi hiç bitmez.
 
-$m$ çift ve $n$ tek: şimdi $O$, orta sütunun iki orta hücresi arasındaki kenarın orta noktasıdır. Birinci oyuncu bu iki hücreyi, kendi görüntüsü olan bir dominoyla örter, sonra her $D$ dominosuna $D'$ ile karşılık verir. Daha önce olduğu gibi $D'$ boştur. $D$ ile $D'$ bir hücreyi paylaşsaydı $D$ ortadaki domino olurdu ve o zaten tahtadadır. Yani birinci oyuncu kazanır.
+$m$ çift ve $n$ tek sayı: şimdi $O$, orta sütunun iki orta hücresi arasındaki kenarın orta noktasıdır. Birinci oyuncu bu iki hücreyi, kendi görüntüsü olan bir dominoyla örter, sonra her $D$ dominosuna $D'$ ile karşılık verir. Daha önce olduğu gibi $D'$ boştur. $D$ ile $D'$ bir hücreyi paylaşsaydı $D$ ortadaki domino olurdu ve o zaten tahtadadır. Yani birinci oyuncu kazanır.
 :::
 
 ::: solution exr:cgt-pegs-small
@@ -135,7 +135,7 @@ $n = 5$ ve $k = 2$ için arama, ispattaki gibi tek bir kazandıran hamle bulur: 
 :::
 
 ::: solution exr:cgt-grundy-code
-Values(41, Subtraction([]int{2, 5, 6})) çağrısı, 0 ile 10 arasındaki yığınlar için şu değerleri verir:
+Values(41, Subtraction([]int{2, 5, 6})) çağrısı, 0'dan 10'a kadar olan yığınlar için şu değerleri verir:
 $$ 0, 0, 1, 1, 0, 2, 1, 3, 0, 2, 1 $$
 Sonra aynı blok tekrar tekrar gelir. En büyük hamle 6'dır ve 0 ile 11'deki 6 uzunluklu pencerelerin ikisi de $(0, 0, 1, 1, 0, 2)$'dir. Teste göre periyot baştan itibaren 11'dir. P-konumları, 11'e bölündüğünde kalanı 0, 1, 4 ya da 8 olan yığınlardır.
 :::
@@ -145,11 +145,11 @@ Program yığınları bir dilimde tutar. Sırası gelince NimMove'u çağırır.
 :::
 
 ::: hint exr:cgt-misere
-Bir taş içeren ve ifadedeki iki türden birine giren bir konuma iyi konum deyin. Kısım 1'deki iki koşulu tek bir değişiklikle kontrol edin: son taşı alan hamle kaybeder, bu yüzden asla iyi bir konuma hamle sayılmaz. Bir yığında en az 2 taş varsa ve Nim toplamı 0 ise, en az iki yığında en az 2 taş vardır. Yani her hamleden sonra bir yığında hâlâ en az 2 taş vardır ve Nim toplamı 0 değildir. Tam olarak bir yığında en az 2 taş olan kötü bir konumdan, o yığını 0 ya da 1'e indirin, öyle ki 1 taşlı yığınların sayısı tek kalsın. Öteki kötü konumlardan Nim'in hamlesini oynayın.
+Bir taş içeren ve ifadedeki iki türden birine giren bir konuma iyi konum deyin. Kısım 1'deki iki koşulu tek bir değişiklikle kontrol edin: son taşı alan hamle kaybeder, bu yüzden asla iyi bir konuma hamle sayılmaz. Bir yığında en az 2 taş varsa ve Nim toplamı 0 ise, en az iki yığında en az 2 taş vardır. Yani her hamleden sonra bir yığında hâlâ en az 2 taş vardır ve Nim toplamı 0 değildir. Tam olarak bir yığında en az 2 taş olan kötü bir konumdan, o yığını 0 ya da 1'e indirin, öyle ki 1 taşlı yığınların sayısı tek sayı olsun. Öteki kötü konumlardan Nim'in hamlesini oynayın.
 :::
 
 ::: hint exr:cgt-staircase
-$s = g_1 \oplus g_3 \oplus g_5 \oplus \dots$ olsun ve $s = 0$ ise konuma iyi konum deyin. $i$ madenî parasını $t$ kare oynatan bir hamle $g_i$'yi $t$ azaltır ve $i \ge 2$ için $g_{i-1}$'i $t$ artırır. $i$ ile $i - 1$'den yalnızca biri tek sayıdır, bu yüzden hamle tek sıradaki aralıklardan yalnızca birini değiştirir ve $s$ değişir. $s \ne 0$ olan bir konumdan, @thm:cgt-bouton ispatındaki gibi $g_j \oplus s < g_j$ olan bir tek $j$ seçin ve $j$ madenî parasını $g_j - (g_j \oplus s)$ kare sola oynatın. Bu geçerlidir, çünkü $j$ madenî parasının solunda $g_j$ boş kare vardır. Uç konumda bütün aralıklar 0'dır.
+$s = g_1 \oplus g_3 \oplus g_5 \oplus \dots$ olsun ve $s = 0$ ise konuma iyi konum deyin. $i$ madenî parasını $t$ kare oynatan bir hamle $g_i$'yi $t$ azaltır ve $i \ge 2$ için $g_{i-1}$'i $t$ artırır. $i$ ile $i - 1$'den tam olarak biri tek sayıdır, bu yüzden hamle sıra numarası tek sayı olan boşluklardan tam olarak birini değiştirir ve $s$ değişir. $s \ne 0$ olan bir konumdan, @thm:cgt-bouton ispatındaki gibi $g_j \oplus s < g_j$ koşulunu sağlayan ve tek sayı olan bir $j$ seçin ve $j$ madenî parasını $g_j - (g_j \oplus s)$ kare sola oynatın. Bu geçerlidir, çünkü $j$ madenî parasının solunda $g_j$ boş kare vardır. Uç konumda bütün boşluklar 0'dır.
 :::
 
 ::: solution exr:cgt-two-moves
@@ -163,7 +163,7 @@ Kısım 1'deki argümana göre iyi yığınlar P-konumlarıdır. $S = \{2, 5\}$ 
 :::
 
 ::: solution exr:cgt-wythoff-mex
-$a = 0$ ile $5$ satırları, $b = 0$ ile $5$ için şöyledir:
+$a$'nın 0'dan 5'e kadar olan değerlerinin satırları, $b$'nin 0'dan 5'e kadar olan değerleri için şöyledir:
 
 | $a$ | $b = 0$ | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|---|
@@ -176,9 +176,9 @@ $a = 0$ ile $5$ satırları, $b = 0$ ile $5$ için şöyledir:
 
 Sıfırlar, $(0, 0)$, $(1, 2)$, $(2, 1)$, $(3, 5)$ ve $(5, 3)$ P-konumlarıdır.
 
-*En çok bir kez.* $b' < b$ olan $(a, b)$ ve $(a, b')$ konumlarından ikincisi birincinin bir seçeneğidir, bu yüzden değerleri farklıdır. İkinci girdisi aynı olan iki konum için de, $b - a = \text{sabit}$ olan bir köşegen üzerindeki iki konum için de aynısı geçerlidir.
+*En çok bir kez.* $b' < b$ olan $(a, b)$ ve $(a, b')$ konumlarından ikincisi birincinin bir seçeneğidir, bu yüzden değerleri farklıdır. İkinci bileşeni aynı olan iki konum için de, $b - a = \text{sabit}$ olan bir köşegen üzerindeki iki konum için de aynısı geçerlidir.
 
-*En az bir kez.* $v$ değerinin $a$ satırında görünmediğini varsayın. Satırdaki değerlerin hepsi farklıdır, bu yüzden en çok $v$ tanesi $v$'den küçüktür. Diğer her $b$ için $\mathcal{G}(a, b) > v$ olur ve Kısım 5'teki 1. olguya göre $(a, b)$'nin bir seçeneğinin değeri $v$'dir. Bu seçenek $a$ satırında değildir, yani $i < a$ olan $(i, b)$ ya da $e \ge 1$ olan $(a - e, b - e)$ biçimindedir. İki durumda da ilk girdisi $a$'dan küçüktür. İlk adıma göre $0, \dots, a - 1$ satırlarının her biri $v$ değerini en çok bir kez içerir, bu yüzden ilk girdisi $a$'dan küçük olan ve değeri $v$ olan en çok $a$ konum vardır. Bir $(i, j)$ konumu, bu biçimlerde $(a, b)$'nin bir seçeneği olarak yalnızca $b = j$ ya da $b = j + a - i$ için görünür. Yani bu $a$ konum en çok $2a$ tane $b$ değerine hizmet eder. Ama en çok $v$ tanesi dışında bütün $b$ değerlerinin birine ihtiyacı vardır. Bu bir çelişkidir.
+*En az bir kez.* $v$ değerinin $a$ satırında görünmediğini varsayın. Satırdaki değerlerin hepsi farklıdır, bu yüzden en çok $v$ tanesi $v$'den küçüktür. Diğer her $b$ için $\mathcal{G}(a, b) > v$ olur ve Kısım 5'teki 1. olguya göre $(a, b)$'nin bir seçeneğinin değeri $v$'dir. Bu seçenek $a$ satırında değildir, yani $i < a$ olan $(i, b)$ ya da $e \ge 1$ olan $(a - e, b - e)$ biçimindedir. İki durumda da ilk bileşeni $a$'dan küçüktür. İlk adıma göre $0, \dots, a - 1$ satırlarının her biri $v$ değerini en çok bir kez içerir, bu yüzden ilk bileşeni $a$'dan küçük olan ve değeri $v$ olan en çok $a$ konum vardır. Bir $(i, j)$ konumu, bu biçimlerde $(a, b)$'nin bir seçeneği olarak yalnızca $b = j$ ya da $b = j + a - i$ için görünür. Yani bu $a$ konum en çok $2a$ tane $b$ değerine hizmet eder. Ama en çok $v$ tanesi dışında bütün $b$ değerlerinin birine ihtiyacı vardır. Bu bir çelişkidir.
 :::
 
 ::: hint exr:cgt-kayles-period
@@ -186,5 +186,5 @@ $n \ge 2 n_0 + p + 2$ için $n$ üzerinden güçlü tümevarım kullanın. Bir s
 :::
 
 ::: hint exr:cgt-hex-theorem
-Tahtanın üstüne ve altına birer koyu hücre satırı, her yanına birer açık hücre sütunu ekleyin. Bir yanında koyu, öbür yanında açık hücre olan altıgenlerin kenarlarını çizin. Altıgenlerin her köşesinde üç hücre buluşur, bu yüzden bu kenarlardan ikisi bir köşede buluşursa üçüncüsü buluşmaz. Sınırların buluştuğu bir tahta köşesinden bir yürüyüş başlatın ve bu kenarları izleyin. Yürüyüşün tahtanın içinde duramayacağını ve tahtanın başka bir köşesinden çıkması gerektiğini gösterin. Yürüyüşün bir yanındaki koyu hücreler, ya da öbür yanındaki açık hücreler, o zaman sağ kenarlar arasında bir zincir oluşturur. “En çok bir” için, üstten alta koyu bir zincirin tahtayı bir sol ve bir sağ parçaya ayırdığını gösterin.
+Tahtanın üstüne ve altına birer koyu hücre satırı, her yanına birer açık hücre sütunu ekleyin. Bir yanında koyu, öbür yanında açık hücre olan altıgen kenarlarını çizin. Altıgenlerin her köşesinde üç hücre buluşur, bu yüzden bu kenarlardan ikisi bir köşede buluşursa üçüncüsü buluşmaz. Sınırların buluştuğu bir tahta köşesinden bir yürüyüş başlatın ve bu kenarları izleyin. Yürüyüşün tahtanın içinde duramayacağını ve tahtanın başka bir köşesinden çıkması gerektiğini gösterin. Yürüyüşün bir yanındaki koyu hücreler, ya da öbür yanındaki açık hücreler, o zaman gereken kenarlar arasında bir zincir oluşturur. “En çok bir” için, üstten alta koyu bir zincirin tahtayı bir sol ve bir sağ parçaya ayırdığını gösterin.
 :::

@@ -11,7 +11,7 @@ D1, parti problemini ispatladı: $K_6$'nın ayrıtlarının iki renkle her boyan
 ## On yedi bilim insanı
 
 ::: proposition prop:ogr-scientists (IMO 1964, Problem 4)
-On yedi kişi birbirine mektup yazıyor, her biri bütün öbürlerine. Mektuplarda yalnızca üç konu işleniyor ve her iki kişi birbirine yalnızca tek bir konuda yazıyor. O zaman birbirine aynı konuda yazan üç kişi vardır.
+On yedi kişi birbirine mektup yazıyor, her biri bütün öbürlerine. Mektuplarda yalnızca üç konu işleniyor ve herhangi iki kişi birbirine yalnızca tek bir konuda yazıyor. O zaman birbirine aynı konuda yazan üç kişi vardır.
 :::
 
 ::: proof
@@ -26,7 +26,7 @@ Solda: bir $v$ kişisi ve diğer 16 kişi. Ayrıt renkleri konulardır ve 6, 5 v
 
 ## Tek renkli kaç üçgen var
 
-Parti problemi $K_6$'da bir tek renkli üçgen vaat eder, aslında her zaman iki tane vardır (@exr:ram-goodman). Aynı fikir bunları her $n$ için sayar.
+Parti problemi $K_6$'da tek renkli bir üçgen vaat eder, aslında her zaman iki tane vardır (@exr:ram-goodman). Aynı fikir bunları her $n$ için sayar.
 
 $K_n$'nin ayrıtlarını iki renkle boyayın. Bir $v$ köşesinde, farklı renkli iki ayrıt bir karışık açı oluşturur. Tek renkli bir üçgenin karışık açısı yoktur. İki renkli bir üçgenin tam olarak iki karışık açısı vardır: ayrıtlarının renkleri $x, x, y$ ise $y$ renkli ayrıtın bir $x$ renkli ayrıtla buluştuğu iki açı karışıktır.
 
@@ -42,12 +42,12 @@ $$ 2T \le n \left\lfloor \frac{(n - 1)^2}{4} \right\rfloor , $$
 ve tek renkli üçgenlerin sayısı $\binom{n}{3} - T$ olduğundan en az @eq:ogr-goodman içindeki sınır kadardır.
 :::
 
-$n = 6$ için sınır $20 - 3 \cdot 6 = 2$'dir ve bu, @exr:ram-goodman alıştırmasının sonucudur. @fig:ogr-scientists içindeki sağdaki boyamanın tam olarak iki tek renkli üçgeni vardır, yani sınıra ulaşılır. $n = 3, 4, \dots, 9$ için sınırın bir tam sayıya yukarı yuvarlanmış değerleri $0, 0, 0, 2, 4, 8, 12$'dir. Bütün boyamalar üzerinde yapılan bir tarama bunların gerçek minimumlar olduğunu doğrular. Goodman [@goodman1959], yuvarlanmış sınırın her $n$ için tam minimum olduğunu ispatladı. Sınır yaklaşık $\binom{n}{3}/4$'tür, yani boyama ne olursa olsun üçgenlerin yaklaşık dörtte biri tek renklidir. @exr:ogr-goodman-sharp, çift $n$ için bu sınıra ulaşan boyamalar kurar.
+$n = 6$ için sınır $20 - 3 \cdot 6 = 2$'dir ve bu, @exr:ram-goodman alıştırmasının sonucudur. @fig:ogr-scientists içindeki sağdaki boyamanın tam olarak iki tek renkli üçgeni vardır, yani sınıra ulaşılır. $n = 3, 4, \dots, 9$ için sınırın bir tam sayıya yukarı yuvarlanmış değerleri $0, 0, 0, 2, 4, 8, 12$'dir. Bütün boyamalar üzerinde yapılan bir tarama bunların gerçek minimumlar olduğunu doğrular. Goodman [@goodman1959], yuvarlanmış sınırın her $n$ için kesin minimum olduğunu ispatladı. Sınır yaklaşık $\binom{n}{3}/4$'tür, yani boyama ne olursa olsun üçgenlerin yaklaşık dörtte biri tek renklidir. @exr:ogr-goodman-sharp, çift $n$ için bu sınıra ulaşan boyamalar kurar.
 
 ## Uzayda dokuz nokta
 
 ::: proposition prop:ogr-imo1992 (IMO 1992, Problem 3)
-Uzayda hiçbir dördü aynı düzlemde olmayan dokuz nokta verilmiştir. Her nokta çifti bir doğru parçasıyla birleştirilir ve her doğru parçası kırmızıya ya da maviye boyanır ya da boyanmadan bırakılır. Tam olarak $n$ doğru parçasının her boyanışında bütün kenarları aynı renkte olan bir üçgenin bulunduğu en küçük $n$ değeri $n = 33$'tür.
+Uzayda hiçbir dördü aynı düzlemde olmayan dokuz nokta verilmiştir. Her nokta ikilisi bir doğru parçasıyla birleştirilir ve her doğru parçası kırmızıya ya da maviye boyanır ya da boyanmadan bırakılır. Tam olarak $n$ doğru parçasının her boyanışında bütün kenarları aynı renkte olan bir üçgenin bulunduğu en küçük $n$ değeri $n = 33$'tür.
 :::
 
 Düzlemlerle ilgili koşul yalnızca 36 doğru parçasının birbirinden farklı olmasını sağlar ve problem $K_9$ ile ilgilidir. Problemin iki yanı vardır: 33 boyalı doğru parçası her zaman böyle bir üçgen verir, 32 boyalı doğru parçası ise vermeyebilir.

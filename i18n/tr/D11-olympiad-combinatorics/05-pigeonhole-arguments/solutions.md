@@ -103,7 +103,7 @@ Noktaları $x$'e göre sıralayın ve $y$ koordinatlarını okuyun. Bu, $n^4 + 1
 :::
 
 ::: solution exr:php-subsetsum-run
-`randomTwoDigit` yerine 1'den 100'e kadar on farklı sayı döndüren bir fonksiyon koyun. Boş olmayan alt kümelerin toplamları 1 ile $91 + \dots + 100 = 955$ arasındadır, bu yüzden ispat, programın $956$ alt kümeden önce duracağını söyler. 5000 rastgele kümeden oluşan bir çalıştırmada en çok 192 alt küme görüldü, yani sınır yine sıkı olmaktan çok uzaktır. Nedeni @fig:php-opening içindekiyle aynıdır: alt kümelerin toplamları aralığın ortasında toplanır ve çoğu tekrar eder.
+`randomTwoDigit` yerine 1'den 100'e kadar on farklı sayı döndüren bir fonksiyon koyun. Boş olmayan alt kümelerin toplamları 1 ile $91 + \dots + 100 = 955$ arasındadır, bu yüzden ispat, programın en geç $956$. alt kümede duracağını söyler. 5000 rastgele kümeden oluşan bir çalıştırmada en çok 192 alt küme görüldü, yani sınır yine sıkı olmaktan çok uzaktır. Nedeni @fig:php-opening içindekiyle aynıdır: alt kümelerin toplamları aralığın ortasında toplanır ve çoğu tekrar eder.
 :::
 
 ::: solution exr:php-ellipse
@@ -111,7 +111,7 @@ Elipsin yarı eksenleri $\sqrt c$ ve $\sqrt{c/5}$'tir, bu yüzden alanı $\pi c/
 :::
 
 ::: solution exr:php-imo2001-p4
-$S(a)$ değerlerini bütün $n!$ permütasyon üzerinden toplayın. Sabit bir $i$ yeri için her $j$ değeri $(n - 1)!$ permütasyonda $i$ yerinde durur, bu yüzden bütün permütasyonlar üzerinden $a_i$'lerin toplamı $(n - 1)! (1 + 2 + \dots + n) = n! \cdot \frac{n + 1}{2}$'dir. $n$ tek olduğundan $\frac{n+1}{2}$ bir tam sayıdır ve
+$S(a)$ değerlerini bütün $n!$ permütasyon üzerinden toplayın. Sabit bir $i$ yeri için her $j$ değeri $(n - 1)!$ permütasyonda $i$ yerinde durur, bu yüzden bütün permütasyonlar üzerinden $a_i$'lerin toplamı $(n - 1)! (1 + 2 + \dots + n) = n! \cdot \frac{n + 1}{2}$'dir. $n$ tek sayı olduğundan $\frac{n+1}{2}$ bir tam sayıdır ve
 $$ \sum_a S(a) = \sum_{i=1}^n k_i \cdot n! \cdot \frac{n + 1}{2} \equiv 0 \pmod{n!} . $$
 Şimdi $n!$ tane $S(a)$ sayısından hiçbir ikisinin $n!$ modülündeki kalanının aynı olmadığını varsayın. O zaman kalanları bir sırayla $0, 1, \dots, n! - 1$'dir ve toplamlarının kalanı şunun kalanıdır:
 $$ 0 + 1 + \dots + (n! - 1) = \frac{n!}{2} (n! - 1) \equiv -\frac{n!}{2} \equiv \frac{n!}{2} \pmod{n!} , $$
@@ -133,7 +133,7 @@ ve payda pozitiftir: $1 + xy = \cos(t_i - t_j)/(\cos t_i \cos t_j)$ ve üç kosi
 :::
 
 ::: solution exr:php-board-n
-Kareleri numaralarının sırasıyla doldurun ve $m$, $m$'nin karesi doldurulduktan sonra bir satırın ya da sütunun dolu olduğu ilk numara olsun. Bunun bir satır olduğunu söyleyelim; sütun için satır ve sütun sözcüklerini değiştirin.
+Kareleri numaralarının sırasıyla doldurun ve $m$, $m$'nin karesi doldurulduktan sonra bir satırın ya da sütunun dolu olduğu ilk numara olsun. Bunun bir satır olduğunu varsayalım; sütun için satır ve sütun sözcüklerini birbirinin yerine koyun.
 
 $m$. adımdan sonra hiçbir sütun dolu değilse, her sütunun, dolu satırda bir dolu karesi ve bir boş karesi vardır. Yani her sütunda, üstünde ya da altında bir boş kareye komşu dolu bir kare vardır. Bu, $n$ farklı sütunda $n$ komşu ikilisi verir. Dolu kareleri en çok $m$ olan $n$ farklı sayı içerir, bu yüzden bunların en küçüğü en çok $m - n + 1$'dir. Boş komşusu en az $m + 1$ içerir ve fark en az $n$'dir.
 

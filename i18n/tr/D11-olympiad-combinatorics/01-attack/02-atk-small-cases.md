@@ -19,7 +19,7 @@ Problemin arkasındaki hikâye, birinci yüzyılda yaşamış tarihçi Flavius J
 $n = 10$ için insanlar çemberde ilk turda $2, 4, 6, 8, 10$ sırasıyla ayrılır. 10'dan sonra ayakta duran sıradaki kişi 1'dir, atlanır ve 3 ayrılır. Sonra 5 atlanır ve 7 ayrılır, 9 atlanır ve 1 ayrılır, 5 atlanır ve 9 ayrılır. 5. kişi kalır, yani $J(10) = 5$. @fig:atk-josephus içindeki sol yarı sırayı gösteriyor.
 
 ::: figure fig:atk-josephus {fig=d11-atk-josephus}
-Solda: on kişilik çember. Her kişinin ayrıldığı tur çemberin içine yazılmıştır. Hayatta kalan 5'tir. Sağda: $n$ 1'den 40'a kadar giderken hayatta kalan $J(n)$. Değerler 2'şer artar ve $n = 1, 2, 4, 8, 16, 32$ için 1'e geri düşer.
+Solda: on kişilik çember. Her kişinin kaçıncı sırada ayrıldığı çemberin içine yazılmıştır. Hayatta kalan 5'tir. Sağda: $n$ 1'den 40'a kadar giderken hayatta kalan $J(n)$. Değerler 2'şer artar ve $n = 1, 2, 4, 8, 16, 32$ için 1'e geri düşer.
 :::
 
 Oyunu 16'ya kadar her $n$ için oynamak şu tabloyu verir.
@@ -30,7 +30,7 @@ Oyunu 16'ya kadar her $n$ için oynamak şu tabloyu verir.
 
 Şimdi tabloya bakın ve gördüğünüz her şeyi, küçük şeyleri bile yazın.
 
-- Her değer tektir. Bunun bir nedeni var: çemberde ilk turda bütün çift numaralı kişiler, herhangi bir tek numaralı kişiden önce ayrılır.
+- Her değer tek sayıdır. Bunun bir nedeni var: çemberde ilk turda bütün çift numaralı kişiler, herhangi bir tek numaralı kişiden önce ayrılır.
 - 1 değeri $n = 1, 2, 4, 8, 16$ için, yani 2'nin kuvvetlerinde geri gelir.
 - İki 2 kuvveti arasında değerler her adımda 2 artar: $n = 4$'ten $n = 7$'ye $1, 3, 5, 7$ ve $n = 8$'den $n = 15$'e $1, 3, \dots, 15$.
 
@@ -61,19 +61,19 @@ Program, her kişi için solunda ayakta duran sonraki kişiyi tutar ve bir kişi
 Bir tablo ancak elemanları kadar iyidir. Beş alışkanlık yardım eder.
 
 1. **Her elemanı iki kez hesaplayın:** elle ve bir programla ya da iki elle sayımla. Yanlış bir eleman bile bir örüntüyü gizleyebilir ya da yanlış bir örüntü yaratabilir.
-2. **Yeterince ileri gidin.** Dört eleman nadiren bir örüntü gösterir. Sekiz ile on eleman çoğu zaman gösterir.
+2. **Yeterince ileri gidin.** Dört eleman nadiren bir örüntü gösterir. Sekiz, dokuz ya da on eleman çoğu zaman gösterir.
 3. **Tabloya birkaç biçimde bakın:** farklara, oranlara, değerlerin başa döndüğü yerlere, çarpanlara, 2 ya da 3 modülünde kalanlara.
 4. **Gözlemleri yazın,** küçük olanları bile. Tahmin genellikle bunlardan ikisini ya da üçünü birleştirir.
 5. **Tahmini, onu yapmak için kullanılmamış yeni bir elemanda deneyin.**
 
 ## Başarısız olan bir örüntü
 
-Şimdi açılıştaki resmin çemberine dönün. Bir çember üzerine $n$ nokta koyun ve aralarındaki bütün kirişleri çizin. Daire içinde hiçbir üç kirişin aynı noktadan geçmemesini isteriz; bu durumda noktaların genel konumda olduğu söylenir. $R(n)$, dairenin bölge sayısı olsun.
+Şimdi açılıştaki resmin çemberine dönün. Bir çember üzerine $n$ nokta koyun ve aralarındaki bütün kirişleri çizin. Diskin içinde hiçbir üç kirişin aynı noktadan geçmemesini isteriz; bu durumda noktaların genel konumda olduğu söylenir. $R(n)$, diskin bölge sayısı olsun.
 
 Açılıştaki resim $R(1), \dots, R(5) = 1, 2, 4, 8, 16$ tablosunu verir. Her değer bir öncekinin iki katıdır ve bunun bir nedeni var gibi görünür: yeni her noktanın eski her bölgeyi ikiye böldüğü düşünülebilir. Tahmin $R(n) = 2^{n-1}$ olur. Bunu yeni bir elemanda, $n = 6$ için deneyin. @fig:atk-circle-six içindeki sol yarı genel konumda altı nokta gösteriyor ve dikkatli bir sayım 32 değil, 31 bölge verir.
 
 ::: figure fig:atk-circle-six {fig=d11-atk-circle-six}
-Solda: genel konumda altı nokta. İki kirişin kesiştiği 15 nokta işaretlenmiştir. Kirişler daireyi 31 bölgeye ayırır. Sağda: düzgün bir altıgenin köşeleri. Üç uzun köşegen merkezden geçer, bu yüzden altıgen genel konumda değildir ve 30 bölgesi vardır.
+Solda: genel konumda altı nokta. İki kirişin kesiştiği 15 nokta işaretlenmiştir. Kirişler diski 31 bölgeye ayırır. Sağda: düzgün bir altıgenin köşeleri. Üç uzun köşegen merkezden geçer, bu yüzden altıgen genel konumda değildir ve 30 bölgesi vardır.
 :::
 
 31 bölgeyi elle saymakta kolayca yanılınır, bu yüzden düzenli bir yolla sayın. Kısım 5 bunu yapan bir kuralı ispatlar: bölge sayısı, 1 ile kiriş sayısı ile kesişim noktası sayısının toplamıdır. Genel konumdaki altı nokta için bu $1 + 15 + 15 = 31$ verir. $2^{n-1}$ tahmini ölmüştür. Düşünüldüğünden de çabuk ölür: 10 nokta için $512$ verirdi ama Kısım 5'in kuralı $R(10) = 256$ verir.
@@ -90,7 +90,7 @@ Bir tablo, bütün $n$ için hiçbir şeyi ispatlamaz. Beş değer birçok kural
 
 ## Koşullar önemlidir
 
-@fig:atk-circle-six içindeki sağ yarı başka bir ders gösteriyor. Düzgün bir altıgenin köşelerinde üç uzun köşegen merkezde buluşur ve kirişler daireyi 31 değil, 30 bölgeye ayırır. Yani bölge sayısı noktaların nerede olduğuna bağlıdır ve “içeride hiçbir üç kiriş aynı noktadan geçmez” koşulu, cevabı yalnızca $n$'nin bir fonksiyonu yapan şeydir. Bir problem bir koşul verdiğinde, bunun ne işe yaradığını sorun.
+@fig:atk-circle-six içindeki sağ yarı başka bir ders gösteriyor. Düzgün bir altıgenin köşelerinde üç uzun köşegen merkezde buluşur ve kirişler diski 31 değil, 30 bölgeye ayırır. Yani bölge sayısı noktaların nerede olduğuna bağlıdır ve “içeride hiçbir üç kiriş aynı noktadan geçmez” koşulu, cevabı yalnızca $n$'nin bir fonksiyonu yapan şeydir. Bir problem bir koşul verdiğinde, bunun ne işe yaradığını sorun.
 
 ::: check chk:atk-small-cases
 1. $J(16)$, $J(17)$, $J(31)$ ve $J(32)$ değerlerini tahminden hesaplayın ve ikisini oyunu oynayarak kontrol edin.

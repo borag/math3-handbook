@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ivt-board-thirty {level=1}
-Bir tahtada $1, 2, \dots, 30$ sayıları duruyor. Bir hamlede iki sayı $a$ ve $b$ silinir ve yerine $\lvert a - b \rvert$ yazılır. Son kalan sayının tek olduğunu gösterin.
+Bir tahtada $1, 2, \dots, 30$ sayıları duruyor. Bir hamlede iki sayı $a$ ve $b$ silinir ve yerine $\lvert a - b \rvert$ yazılır. Son kalan sayının tek sayı olduğunu gösterin.
 :::
 
 ::: exercise exr:ivt-cups {level=1}
@@ -27,7 +27,7 @@ Kısım 1'deki $a, b \mapsto \lvert a - b \rvert$ hamleleriyle $1, 2, \dots, 10$
 :::
 
 ::: exercise exr:ivt-chameleons {level=2}
-Bir adada 14 gri, 15 kahverengi ve 17 koyu kırmızı bukalemun var ve Kısım 3'teki kural geçerli. Hepsinin kahverengi olabileceğini gösterin ve buluşmaları yazın.
+Bir adada 14 gri, 15 kahverengi ve 17 koyu kırmızı bukalemun var ve Kısım 3'teki kural geçerli. Hepsinin kahverengi olabileceğini gösterin ve karşılaşmaları yazın.
 :::
 
 ::: exercise exr:ivt-product-board {level=2}
@@ -83,4 +83,4 @@ $\operatorname{inv} + d$ değeri çift olan her on beş bulmacası konumunun ç�
 - Bir değişmez bir şeyin olamayacağını ispatlar, bir yapı ise bir şeyin olabileceğini ispatlar. Bu bölümden bir problem seçin ve iki yarıdan hangisinin neden daha zor olduğunu bir arkadaşınızla konuşun.
 - Kısım 4, bir sayı tahtasının değişmezinin simetrik olması gerektiğini söylüyor. Sayılar bir sırada duruyorsa ve bir hamle yalnızca komşuları birleştirebiliyorsa neyin değiştiğini konuşun.
 - On beş bulmacasını ispatı görmemiş birine öğretin. Önce ona 1880 konumunu verin ve denemesine izin verin. Sonra @fig:ivt-inversions içindeki ip resmiyle onu inversiyonlara yönlendirin.
-- Küçük proje: $n = 3$ ile $12$ arasında, bir sırada duran lambaların durum çizgesini bulan ve bileşenlerini sayan bir program yazın. Sayıyı @prop:ivt-lamps içindeki değişmezin dört değeriyle karşılaştırın.
+- Küçük proje: $n$ sayısının 3'ten 12'ye kadar olan her değeri için, bir sırada duran lambaların durum çizgesini bulan ve bileşenlerini sayan bir program yazın. Sayıyı @prop:ivt-lamps içindeki değişmezin dört değeriyle karşılaştırın.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir yığında 4 taş var. İki oyuncu sırayla oynuyor ve her hamlede bir ya da iki taş alınıyor. Son taşı alan kazanıyor. Kim kazanır ve nasıl? @fig:cgt-opening bu soruyu iki yolla yanıtlıyor. Solda, 4'ten başlayan bütün oyunların ağacı yapraklardan yukarı doğru etiketlenmiştir. 0 taşlı yığın, hamle sırası kendisinde olan oyuncu için kayıptır. Bir hamle kayıp bir yığına götürüyorsa o yığın kazançlıdır. Sağda aynı etiketler bir yığın sırasının üzerinde durur ve kayıp yığınlar 0, 3 ve 6'dır. İlk oyuncu 4'ten bir taş alıp 3 bırakarak kazanır.
+Bir yığında 4 taş var. İki oyuncu sırayla oynuyor ve her hamlede bir ya da iki taş alınıyor. Son taşı alan kazanıyor. Kim kazanır ve nasıl? @fig:cgt-opening bu soruyu iki yolla yanıtlıyor. Solda, 4'ten başlayan bütün oyunların ağacı yapraklardan yukarı doğru etiketlenmiştir. 0 taşlı yığın, hamle sırası kendisinde olan oyuncu için kayıptır. Kayıp bir yığına götüren bir hamlesi olan yığın kazançlıdır. Sağda aynı etiketler bir yığın sırasının üzerinde durur ve kayıp yığınlar 0, 3 ve 6'dır. İlk oyuncu 4'ten bir taş alıp 3 bırakarak kazanır.
 
 ::: figure fig:cgt-opening {fig=d11-cgt-opening}
 Solda: bir hamlede bir ya da iki taş alınırken 4 taşlı bir yığından başlayan bütün oyunların ağacı. Her düğüm bir yığındır ve çocukları, bir hamle sonraki yığınlardır. 0 yaprağı P ile işaretlenir, P işaretli bir çocuğu olan düğüm N ile işaretlenir ve bütün çocukları N işaretli olan düğüm P ile işaretlenir. Sağda: her hamle için bir okla gösterilen 0'dan 7'ye kadar yığınlar. P işaretli yığınlar 3'ün katlarıdır.

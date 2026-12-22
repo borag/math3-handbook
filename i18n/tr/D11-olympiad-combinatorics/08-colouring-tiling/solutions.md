@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: answer chk:tile-chessboard
 1. $(0, 0)$ hücresi koyu, $(0, 7)$ hücresi açık renklidir, bu yüzden @thm:tile-gomory gereğince ilk tahta döşenebilir. $(2, 6)$ hücresi $(0, 0)$ gibi koyudur. İkinci tahtada 30 koyu ve 32 açık hücre vardır, bu yüzden @prop:tile-balance gereğince döşenemez.
 2. Yol $c_0 = (0, 0)$, $c_1 = (1, 0)$ diye gider ve $c_7 = (7, 0)$ hücresine ulaşır, sonra $c_8 = (7, 1)$ ve $c_9 = (6, 1)$ gelir. Çıkarılan hücreler $c_{13} = (2, 1)$ ve $c_{38} = (5, 5)$ olduğundan $i = 13$ ve $j = 38$ olur. Kapalı yolun iki parçasında $38 - 13 - 1 = 24$ ve $64 - 24 - 2 = 38$ hücre vardır, ikisi de çifttir.
-3. Renkler yol boyunca dönüşümlü gelir, bu yüzden aynı renkli iki hücre için $j - i$ çifttir. O zaman parçalarda $j - i - 1$ ve $64 - (j - i) - 1$ hücre vardır, ikisi de tektir ve tek sayıda hücreli bir yol dominolara kesilemez.
+3. Renkler yol boyunca dönüşümlü gelir, bu yüzden aynı renkli iki hücre için $j - i$ çifttir. O zaman parçalarda $j - i - 1$ ve $64 - (j - i) - 1$ hücre vardır, ikisi de tek sayıdır ve tek sayıda hücreli bir yol dominolara kesilemez.
 :::
 
 ::: answer chk:tile-more-colours
 1. $6 \times 10$ tahtası: 4'lü çubuklarla döşenemez, çünkü 4 ne 6'yı ne de 10'u böler. Ama 6'lı çubuklarla döşenebilir, çünkü 6, 6'yı böler. $8 \times 9$ tahtası: 4'lü çubuklarla döşenebilir, çünkü 4, 8'i böler. Ama 6'lı çubuklarla döşenemez. $10 \times 15$ tahtası: hiçbiriyle döşenemez.
 2. Köşede $0 \le u \le 2$ ve $0 \le v \le 1$ olan $(u, v)$ hücreleri vardır. $r - 1 = 1$ rengi $(1, 0)$ ve $(0, 1)$ hücrelerinde, $t = 3$ rengi ise yalnızca $(2, 1)$ hücresindedir.
-3. Hayır. @cor:tile-bricks gereğince 8, 12'yi ya da 15'i bölmelidir ve ikisini de bölmez.
+3. Hayır. @cor:tile-bricks gereğince 8'in 12'yi ya da 15'i bölmesi gerekirdi, oysa ikisini de bölmez.
 :::
 
 ::: answer chk:tile-polyominoes
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:tile-moves
 1. $4 \times 4$ bloğunda $x + y$ toplamı, $0, 1, \dots, 6$ değerlerini sırasıyla $1, 2, 3, 4, 3, 2, 1$ hücrede alır. Böylece $a_0 = 1 + 4 + 1 = 6$, $a_1 = 2 + 3 = 5$ ve $a_2 = 3 + 2 = 5$ olur. Burada $a_0 - a_1$ tek, $a_1 - a_2$ çifttir. $1, 0, 0$ son konumunda pariteler aynıdır, bu yüzden boyama tek taşa inmeyi yasaklamaz. Boyama, son taşın 0 renkli bir hücrede durduğunu gösterir ve $(3, 3)$ bu renktedir.
 2. $(0, 0)$ hücresinden $(2, 0)$ hücresine sıçrama $(1, 0)$ taşını kaldırır ve $(2, 0)$, $(0, 1)$, $(1, 1)$ taşlarını bırakır. $(0, 1)$ hücresinden $(2, 1)$ hücresine sıçrama $(1, 1)$ taşını kaldırır ve $(2, 0)$ ile $(2, 1)$ taşlarını bırakır. $(2, 1)$ hücresinden $(2, -1)$ hücresine sıçrama $(2, 0)$ taşını kaldırır ve $(2, -1)$ hücresinde tek bir taş bırakır.
-3. Dış satırdaki bir at yine bir iç satıra iner. Ama $2n$ dış ve $3n$ iç hücre vardır, bu yüzden dış hücrelerin ardıllarının sayısı $3n$ iç hücrenin yalnızca $2n$ tanesidir. Bazı iç hücrelerin ardılları iç hücrelerdir ve dış ile iç hücrelerin sırayla gelmesi gerekmez.
+3. Dış satırdaki bir at yine bir iç satıra iner. Ama $2n$ dış ve $3n$ iç hücre vardır, bu yüzden dış hücrelerin ardılları, $3n$ iç hücrenin yalnızca $2n$ tanesidir. Bazı iç hücrelerin ardılları iç hücrelerdir ve dış ile iç hücrelerin dönüşümlü gelmesi gerekmez.
 :::
 
 ::: answer chk:tile-counting
@@ -47,15 +47,15 @@ reviewed_by: ""
 ## Alıştırmalar
 
 ::: solution exr:tile-two-cells
-(a) Evet. $(0, 0)$ hücresi koyu, $(3, 4)$ hücresi açıktır, çünkü $3 + 4$ tektir, bu yüzden @thm:tile-gomory uygulanır. (b) Hayır. İkisi de koyudur, çünkü $3 + 5$ çifttir, bu yüzden 30 koyu ve 32 açık hücre kalır ve @prop:tile-balance döşemeyi yasaklar. (c) Hayır. $7 \times 7$ tahtasında 25 koyu ve 24 açık hücre vardır ve $(0, 1)$ hücresi açıktır. Böylece 25 koyu ve 23 açık hücre kalır.
+(a) Evet. $(0, 0)$ hücresi koyu, $(3, 4)$ hücresi açıktır, çünkü $3 + 4$ tek sayıdır, bu yüzden @thm:tile-gomory uygulanır. (b) Hayır. İkisi de koyudur, çünkü $3 + 5$ çifttir, bu yüzden 30 koyu ve 32 açık hücre kalır ve @prop:tile-balance döşemeyi yasaklar. (c) Hayır. $7 \times 7$ tahtasında 25 koyu ve 24 açık hücre vardır ve $(0, 1)$ hücresi açıktır. Böylece 25 koyu ve 23 açık hücre kalır.
 :::
 
 ::: solution exr:tile-odd-tour
-(a) Her adım komşu bir hücreye gider ve rengi değiştirir. $N$ hücrenin her birini bir kez ziyaret eden kapalı bir yürüyüşün $N$ adımı vardır ve $N$ renk değişiminden sonra başlangıcının rengine döner. Bu yüzden $N$ çifttir. (b) Bir at hamlesi $x + y$ değerini 1 ya da 3 değiştirir, yani rengi de değiştirir. Aynı argüman, kapalı bir turun çift sayıda hücre içerdiğini gösterir ve $5 \times 5 = 25$ tektir.
+(a) Her adım komşu bir hücreye gider ve rengi değiştirir. $N$ hücrenin her birini bir kez ziyaret eden kapalı bir yürüyüşün $N$ adımı vardır ve $N$ renk değişiminden sonra başlangıcının rengine döner. Bu yüzden $N$ çifttir. (b) Bir at hamlesi $x + y$ değerini 1 ya da 3 değiştirir, yani rengi de değiştirir. Aynı argüman, kapalı bir turun çift sayıda hücre içerdiğini gösterir ve $5 \times 5 = 25$ tek sayıdır.
 :::
 
 ::: solution exr:tile-ten-by-ten
-(a) Hayır, @thm:tile-bars gereğince, çünkü 4, 10'u bölmez. (b) Hayır. Bir döşemede $100 / 4 = 25$ karo olurdu, bu tek bir sayıdır ve @prop:tile-t-tetromino çift sayı ister. (c) Evet. 10 satırı 2 satırlık 5 şeride kesin ve her şeridi 2 satır ve 4 sütunluk 3 tuğlaya kesin.
+(a) Hayır, @thm:tile-bars gereğince, çünkü 4, 10'u bölmez. (b) Hayır. Bir döşemede $100 / 4 = 25$ karo olurdu; 25 tek sayıdır ve @prop:tile-t-tetromino çift sayı ister. (c) Evet. 10 satırı 2 satırlık 5 şeride kesin ve her şeridi 2 satır ve 4 sütunluk 3 tuğlaya kesin.
 :::
 
 ::: solution exr:tile-five-tetrominoes
@@ -63,7 +63,7 @@ $4 \times 5$ tahtasında 10 koyu ve 10 açık hücre vardır. Çubuk, kare, L ve
 :::
 
 ::: solution exr:tile-two-by-ten
-Değerler $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$ olur. Dikey domino içermeyen bir döşemede her $2j, 2j + 1$ sütun çiftinde iki yatay domino vardır ve böyle tek bir döşeme vardır. Tam iki dikey domino içeren bir döşemede kalan 8 sütun, iki yatay dominoluk 4 bloğa ayrılır. Bu, ikisi dikey domino olan 6 bloktan oluşan bir dizidir, yani $\binom{6}{2} = 15$ tanedir.
+Değerler $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$ olur. Düşey domino içermeyen bir döşemede her $2j, 2j + 1$ sütun çiftinde iki yatay domino vardır ve böyle tek bir döşeme vardır. Tam iki düşey domino içeren bir döşemede kalan 8 sütun, iki yatay dominoluk 4 bloğa ayrılır. Bu, ikisi düşey domino olan 6 bloktan oluşan bir dizidir, yani $\binom{6}{2} = 15$ tanedir.
 :::
 
 ::: solution exr:tile-tromino-four
@@ -71,7 +71,7 @@ $(1, 2)$ hücresi sol üst çeyrektedir. Merkezdeki tromino, öteki çeyreklerin
 :::
 
 ::: solution exr:tile-three-table
-$n = 0, 1, \dots, 10$ için $f(n)$ değerleri $1, 0, 3, 0, 11, 0, 41, 0, 153, 0, 571$ olur. $n = 1, \dots, 10$ için $g(n)$ değerleri $1, 0, 4, 0, 15, 0, 56, 0, 209, 0$ olur. Tam tahtada $3n$ hücre vardır ve $n$ tek olduğunda bu sayı tektir, bu yüzden $f(n) = 0$ olur. Bir hücresi eksik tahtada $3n - 1$ hücre vardır ve $n$ çift olduğunda bu sayı tektir, bu yüzden $g(n) = 0$ olur.
+$n = 0, 1, \dots, 10$ için $f(n)$ değerleri $1, 0, 3, 0, 11, 0, 41, 0, 153, 0, 571$ olur. $n = 1, \dots, 10$ için $g(n)$ değerleri $1, 0, 4, 0, 15, 0, 56, 0, 209, 0$ olur. Tam tahtada $3n$ hücre vardır ve $n$ tek sayı olduğunda bu sayı da tek sayıdır, bu yüzden $f(n) = 0$ olur. Bir hücresi eksik tahtada $3n - 1$ hücre vardır ve $n$ çift olduğunda bu sayı tek sayıdır, bu yüzden $g(n) = 0$ olur.
 :::
 
 ::: solution exr:tile-five-by-five
@@ -87,11 +87,11 @@ Tahtanın orta doğrulara göre yansımaları $(2, 2)$ hücresini $(5, 2)$, $(2,
 :::
 
 ::: solution exr:tile-replace
-$x$ ve $y$ ikisi de çiftse hücreye çift hücre diyelim. Bir $2 \times 2$ karesi $x \in \{a, a + 1\}$ ve $y \in \{b, b + 1\}$ olan hücreleri kaplar ve bunların tek biri çifttir. $y$ satırındaki bir $1 \times 4$ çubuğu, $y$ tekken hiçbir çift hücre, $y$ çiftken iki çift hücre kaplar. Bir sütundaki çubuk da aynı biçimde davranır. Bu yüzden zeminin bir döşemesi $s$ kare kullanıyorsa, zeminin çift hücre sayısı $N$, $s$ artı bir çift sayıdır ve $s \equiv N \pmod 2$ olur. Bu, zeminin her döşemesi için geçerlidir. Değiştirme $s$ sayısını 1 değiştirir, bu yüzden yeni döşeme $s \pm 1 \equiv N$ verirdi ve bu yanlıştır.
+$x$ ve $y$ ikisi de çiftse hücreye çift hücre diyelim. Bir $2 \times 2$ karesi $x \in \{a, a + 1\}$ ve $y \in \{b, b + 1\}$ olan hücreleri kaplar ve bunlardan tam olarak biri çifttir. $y$ satırındaki bir $1 \times 4$ çubuğu, $y$ tekken hiçbir çift hücre, $y$ çiftken iki çift hücre kaplar. Bir sütundaki çubuk da aynı biçimde davranır. Bu yüzden zeminin bir döşemesi $s$ kare kullanıyorsa, zeminin çift hücre sayısı $N$, $s$ artı bir çift sayıdır ve $s \equiv N \pmod 2$ olur. Bu, zeminin her döşemesi için geçerlidir. Değiştirme $s$ sayısını 1 değiştirir, bu yüzden yeni döşeme $s \pm 1 \equiv N$ verirdi ve bu yanlıştır.
 :::
 
 ::: solution exr:tile-l-tetromino
-Bir döşemede $mn / 4$ karo vardır, bu yüzden 4, $mn$ sayısını böler ve $m$ ya da $n$ çifttir. Sütun sayısı $n$ çift olsun, değilse satırları kullanın. $x$ çiftse $x$ sütununu koyu boyayın. Çubuğu bir sütunda duran bir L-tetromino, tek renkten üç hücre kaplar ve dördüncü hücresi öbür renkli bir sonraki sütundadır. Çubuğu bir satırda duran bir L-tetromino $x$, $x + 1$, $x + 2$ sütunlarını kaplar, yani $x$ renginden iki hücre ve öbür renkten bir hücre kaplar. Dördüncü hücresi $x$ ya da $x + 2$ sütunundadır, yani $x$ rengindedir. Böylece her karo bir renkten üç, öbüründen bir hücre kaplar.
+Bir döşemede $mn / 4$ karo vardır, bu yüzden 4, $mn$ sayısını böler ve $m$ ya da $n$ çifttir. Sütun sayısı $n$ çift olsun, değilse satırları kullanın. $x$ çiftse $x$ sütununu koyu boyayın. Çubuğu bir sütunda duran bir L-tetromino, bir renkten üç hücre kaplar ve dördüncü hücresi öbür renkli bir sonraki sütundadır. Çubuğu bir satırda duran bir L-tetromino $x$, $x + 1$, $x + 2$ sütunlarını kaplar, yani $x$ renginden iki hücre ve öbür renkten bir hücre kaplar. Dördüncü hücresi $x$ ya da $x + 2$ sütunundadır, yani $x$ rengindedir. Böylece her karo bir renkten üç, öbüründen bir hücre kaplar.
 
 $a$ karo üç koyu hücre, $b$ karo bir koyu hücre kaplasın. Tahtada $3a + b$ koyu ve $a + 3b$ açık hücre vardır. $n$ çift olduğundan bu sayılar eşittir, yani $a = b$ olur. Tahtada $4(a + b) = 8a$ hücre vardır ve 8, $mn$ sayısını böler.
 :::
@@ -115,9 +115,9 @@ $n = 1$ için: $\cos \frac{\pi}{2} = 0$ ve çarpım 1'dir. $n = 2$ için: $4 \co
 :::
 
 ::: solution exr:tile-gomory-general
-Satırları $0, \dots, m - 1$ ve sütunları $0, \dots, n - 1$ diye numaralayın. $(0, 0)$ hücresinden başlayın ve 0. satır boyunca $(n - 1, 0)$ hücresine yürüyün. Sonra yalnızca 1'den $n - 1$'e kadar olan sütunlarda 1'den $m - 1$'e kadar olan satırlardan geçin: 1. satır sağdan sola, 2. satır soldan sağa, böyle devam eder. $m - 1$ tek olduğundan $m - 1$ numaralı satır sağdan sola gider ve $(1, m - 1)$ hücresinde biter. $(0, m - 1)$ hücresine adım atın, 0. sütunda $(0, 1)$ hücresine inin ve $(0, 0)$ hücresine geri adım atın. Bu kapalı yol her hücreyi bir kez ziyaret eder. $n = 2$ için 1'den $m - 1$'e kadar olan satırlar 1. sütunun tek hücreleridir ve yol yine işe yarar.
+Satırları $0, \dots, m - 1$ ve sütunları $0, \dots, n - 1$ diye numaralayın. $(0, 0)$ hücresinden başlayın ve 0. satır boyunca $(n - 1, 0)$ hücresine yürüyün. Sonra yalnızca 1'den $n - 1$'e kadar olan sütunlarda 1'den $m - 1$'e kadar olan satırlardan geçin: 1. satır sağdan sola, 2. satır soldan sağa, böyle devam eder. $m - 1$ tek sayı olduğundan $m - 1$ numaralı satır sağdan sola gider ve $(1, m - 1)$ hücresinde biter. $(0, m - 1)$ hücresine adım atın, 0. sütunda $(0, 1)$ hücresine inin ve $(0, 0)$ hücresine geri adım atın. Bu kapalı yol her hücreyi bir kez ziyaret eder. $n = 2$ için 1'den $m - 1$'e kadar olan satırların her biri 1. sütunun yalnızca bir hücresidir ve yol yine işe yarar.
 
-Şimdi @thm:tile-gomory ispatını yineleyin. Renkler kapalı yol boyunca dönüşümlü gelir. Bir koyu ve bir açık hücreyi çıkarmak yolu iki yola keser ve çıkarılan iki hücre $c_i$ ve $c_j$ için $j - i$ tektir. Böylece iki yolda $j - i - 1$ ve $mn - (j - i) - 1$ hücre vardır, $mn$ çift olduğundan ikisi de çifttir. Her yolu boyunca dominolara kesin.
+Şimdi @thm:tile-gomory ispatını yineleyin. Renkler kapalı yol boyunca dönüşümlü gelir. Bir koyu ve bir açık hücreyi çıkarmak yolu iki yola keser ve çıkarılan iki hücre $c_i$ ve $c_j$ için $j - i$ tek sayıdır. Böylece iki yolda $j - i - 1$ ve $mn - (j - i) - 1$ hücre vardır, $mn$ çift olduğundan ikisi de çifttir. Her yolu boyunca dominolara kesin.
 :::
 
 ::: solution exr:tile-tromino-five
@@ -139,5 +139,5 @@ yani üç geometrik toplamın çarpımı. Üç boyutta aynı ispatla geçerli ol
 ::: solution exr:tile-l-tetromino-sufficient
 Gereklilik @exr:tile-l-tetromino ile gösterildi. Yeterlilik için iki küçük döşemeye ihtiyacımız var. 4 sütun ve 2 satırlık $2 \times 4$ tahtası, $\{(0, 0), (1, 0), (2, 0), (0, 1)\}$ ve $\{(1, 1), (2, 1), (3, 1), (3, 0)\}$ olmak üzere iki karodur. 8 sütun ve 3 satırlık $3 \times 8$ tahtası şu altı karodur: $\{(0, 0), (0, 1), (0, 2), (1, 2)\}$, $\{(1, 0), (2, 0), (3, 0), (1, 1)\}$, $\{(4, 0), (5, 0), (6, 0), (6, 1)\}$, $\{(7, 0), (7, 1), (7, 2), (6, 2)\}$, $\{(2, 2), (3, 2), (4, 2), (2, 1)\}$ ve $\{(3, 1), (4, 1), (5, 1), (5, 2)\}$.
 
-Şimdi 8, $mn$ sayısını bölsün. Bir kenar çift, öbürü 4'e bölünebiliyorsa tahta, gerektiğinde döndürülmüş $2 \times 4$ tahtalarına kesilir. Değilse bir kenar tektir, diyelim $m$ tektir ve o zaman 8, $n$ sayısını böler. $m \ge 3$ olduğundan $m = 3 + 2j$ yazın. Tahtayı 3 satırlık bir şeride ve 2 satırlık $j$ şeride kesin. 3 satırlık şeridi $3 \times 8$ tahtalarına, 2 satırlık her şeridi $2 \times 4$ tahtalarına kesin.
+Şimdi 8, $mn$ sayısını bölsün. Bir kenar çift, öbürü 4'e bölünebiliyorsa tahta, gerektiğinde döndürülmüş $2 \times 4$ tahtalarına kesilir. Değilse bir kenar tek sayıdır, diyelim $m$ tek sayıdır ve o zaman 8, $n$ sayısını böler. $m \ge 3$ olduğundan $m = 3 + 2j$ yazın. Tahtayı 3 satırlık bir şeride ve 2 satırlık $j$ şeride kesin. 3 satırlık şeridi $3 \times 8$ tahtalarına, 2 satırlık her şeridi $2 \times 4$ tahtalarına kesin.
 :::

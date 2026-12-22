@@ -21,7 +21,7 @@ Oyun, tahtada tek bir taşla ancak ve ancak $n$ sayısı 3'e bölünmüyorsa bit
 ::: proof
 @fig:tile-solitaire içinde solda olduğu gibi, $(x, y)$ hücresini $(x + y) \bmod 3$ rengine boyayın. 0, 1 ve 2 renkli hücrelerdeki taş sayılarına $a_0$, $a_1$ ve $a_2$ diyelim. Bir sıçrama, bir satırın ya da bir sütunun ardışık üç hücresini kullanır. Bu hücrelerin $x + y$ toplamları ardışık üç tam sayıdır, bu yüzden üç hücre üç farklı renktedir. Sıçrama iki hücredeki taşları kaldırır ve üçüncü hücreye bir taş koyar. Böylece $a_0, a_1, a_2$ sayılarından ikisi 1 azalır, biri 1 artar. Üç sayının her biri paritesini değiştirir, bu yüzden $a_0 - a_1$ ve $a_1 - a_2$ farklarının pariteleri aynı kalır.
 
-$n = 3m$ olsun. Bloğun her satırında ardışık $n$ hücre vardır ve her renkten $m$ hücre bulunur. Bu yüzden başlangıçta $a_0 = a_1 = a_2 = 3m^2$ olur ve $a_0 - a_1$ ile $a_1 - a_2$ çifttir. Geriye tek taş kaldığında sayılar bir sırayla 1, 0 ve 0 olur ve iki farktan biri tektir. Bu yüzden hiçbir sıçrama dizisi başlangıçtan tek bir taşa götürmez.
+$n = 3m$ olsun. Bloğun her satırında ardışık $n$ hücre vardır ve her renkten $m$ hücre bulunur. Bu yüzden başlangıçta $a_0 = a_1 = a_2 = 3m^2$ olur ve $a_0 - a_1$ ile $a_1 - a_2$ çifttir. Geriye tek taş kaldığında sayılar bir sırayla 1, 0 ve 0 olur ve iki farktan biri tek sayıdır. Bu yüzden hiçbir sıçrama dizisi başlangıçtan tek bir taşa götürmez.
 
 Şimdi $n$ sayısı 3'e bölünmesin. Yapı, üç sıçramadan oluşan ve @fig:tile-solitaire içinde sağda gösterilen bir hamle kullanır. Bir sütunda $(x, y)$, $(x, y - 1)$ ve $(x, y - 2)$ hücrelerinde üç taş, $(x - 1, y)$ hücresinde dördüncü bir taş bulunsun ve $(x + 1, y)$ hücresi boş olsun. $(x - 1, y)$ hücresindeki taş $(x + 1, y)$ hücresine sıçrar. $(x, y - 2)$ hücresindeki taş $(x, y)$ hücresine sıçrar. $(x + 1, y)$ hücresindeki taş $(x - 1, y)$ hücresine geri sıçrar. Sütundaki üç taş gitmiştir, dördüncü taş yerine dönmüştür ve başka hiçbir hücre değişmemiştir. Aynı hamle, tahtanın herhangi bir döndürülmesinden ya da yansıtılmasından sonra da işe yarar.
 
@@ -62,7 +62,7 @@ Satranç tahtası renkleri de tur boyunca dönüşümlüdür. Dolayısıyla tur 
 $4 \times 6$ boyutlu tahtanın iki boyaması. Solda: satranç tahtası boyaması; $(2, 1)$ hücresinden yapılan altı at hamlesinin hepsi rengi değiştirir. Sağda: 0 ve 3 numaralı dış satırlar gölgeli; $(1, 0)$ hücresinden yapılan üç at hamlesinin hepsi bir iç satırda biter.
 :::
 
-İki boyamadan hiçbiri, ötekisi olmadan önermeyi ispatlamaz: satranç tahtası boyaması her renkten $2n$ hücreli bir ture izin verir ve dış satırlar hücrelerin tam yarısını içerir. Çelişki, ikisinin karşılaştırılmasından doğar. İki boyama fikri @ex:tile-monomino içinde de görülmüştü.
+İki boyamadan hiçbiri, ötekisi olmadan önermeyi ispatlamaz: satranç tahtası boyaması her renkten $2n$ hücreli bir tura izin verir ve dış satırlar hücrelerin tam yarısını içerir. Çelişki, ikisinin karşılaştırılmasından doğar. İki boyama fikri @ex:tile-monomino içinde de görülmüştü.
 
 ::: check chk:tile-moves
 1. Solitaire oyununun $4 \times 4$ boyutlu bloğunda $a_0$, $a_1$ ve $a_2$ değerlerini bulun. Bunlar sonda tek bir taşı engelliyor mu?

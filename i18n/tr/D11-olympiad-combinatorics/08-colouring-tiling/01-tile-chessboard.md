@@ -14,9 +14,9 @@ Bu bölümdeki bir tahta, kareli kâğıt üzerine çizilir. Kâğıdın kareler
 Tahta, hücrelerden oluşan sonlu bir kümedir. Şekil de hücrelerden oluşan sonlu bir kümedir. Bir şeklin karosu, o şeklin başka bir yere taşınmış, problem izin veriyorsa döndürülmüş ya da yansıtılmış bir kopyasıdır. Bir şekil kümesi verilsin. Bu şekillerin $B$'nin alt kümesi olan, ikişer ikişer ayrık olan ve birlikte $B$'yi örten karolarından oluşan bir kümeye, $B$ tahtasının bu şekillerle bir **döşeme**si (tiling) denir.
 :::
 
-Yani bir döşemenin parçaları tahtanın bir [[partition|bölüntüsünü]] oluşturur. Domino, bir kenarı ortak iki hücreden oluşan bir şekildir ve domino döşemesi, her iki yönde de dominolarla yapılan bir döşemedir. $B$ tahtasının ızgara çizgesinin köşeleri $B$'nin hücreleridir ve bir kenarı ortak olan iki hücre arasında bir ayrıt vardır. $B$'nin bir domino döşemesi, bu çizgenin bir [[perfect-matching|mükemmel eşlemesi]] ile aynı şeydir. Her domino, eşlemenin bir ayrıtıdır.
+Yani bir döşemenin karoları tahtanın bir [[partition|bölüntüsünü]] oluşturur. Domino, bir kenarı ortak iki hücreden oluşan bir şekildir ve domino döşemesi, iki yönden herhangi birinde duran dominolarla yapılan bir döşemedir. $B$ tahtasının ızgara çizgesinin köşeleri $B$'nin hücreleridir ve bir kenarı ortak olan iki hücre arasında bir ayrıt vardır. $B$'nin bir domino döşemesi, bu çizgenin bir [[perfect-matching|mükemmel eşlemesi]] ile aynı şeydir. Her domino, eşlemenin bir ayrıtıdır.
 
-$x + y$ çiftse $(x, y)$ hücresini koyu, tekse açık renge boyayın. Bu, satranç tahtası boyamasıdır ve $(0, 0)$ köşesi koyudur. Bir kenarı ortak olan iki hücre bir koordinatta 1 farklıdır, bu yüzden renkleri farklıdır. Çizge diliyle, renkler ızgara çizgesini iki parçaya ayırır ve çizge [[bipartite-graph|iki parçalıdır]].
+$x + y$ çiftse $(x, y)$ hücresini koyu, tek sayıysa açık renge boyayın. Bu, satranç tahtası boyamasıdır ve $(0, 0)$ köşesi koyudur. Bir kenarı ortak olan iki hücre bir koordinatta 1 farklıdır, bu yüzden renkleri farklıdır. Çizge diliyle, renkler ızgara çizgesini iki parçaya ayırır ve çizge [[bipartite-graph|iki parçalıdır]].
 
 ::: proposition prop:tile-balance (Dominolar renkleri dengeler)
 Bir tahta dominolarla döşenebiliyorsa, koyu hücre sayısı açık hücre sayısına eşittir.
@@ -46,19 +46,19 @@ $8 \times 8$ tahtadan bir koyu ve bir açık hücre çıkarın. Geriye kalan 62 
 :::
 
 ::: proof
-Tahtada, @fig:tile-gomory içindeki solda gösterildiği gibi yürüyün. $(0, 0)$'dan başlayın ve alt satır boyunca sağa doğru $(7, 0)$'a gidin. Sonra 1'den 7'ye kadar sütunlarda ileri geri gidin: 1. satır boyunca sola, 2. satır boyunca sağa ve böylece $(1, 7)$'de biten 7. satıra kadar. Sonra 0. sütun boyunca $(0, 7)$'den $(0, 1)$'e inin ve $(0, 0)$'a geri adım atın. Bu $c_0, c_1, \dots, c_{63}$ kapalı yolu 64 hücrenin her birini bir kez ziyaret eder ve yolda yan yana olan her iki hücrenin, $c_{63}$ ve $c_0$ dahil, bir kenarı ortaktır. D1 Bölüm 10'un terimleriyle bu, ızgara çizgesinin bir [[hamiltonian-cycle|Hamilton döngüsüdür]].
+Tahtada, @fig:tile-gomory içindeki solda gösterildiği gibi yürüyün. $(0, 0)$'dan başlayın ve alt satır boyunca sağa doğru $(7, 0)$'a gidin. Sonra 1'den 7'ye kadar sütunlarda ileri geri gidin: 1. satır boyunca sola, 2. satır boyunca sağa ve böylece $(1, 7)$'de biten 7. satıra kadar. Sonra 0. sütun boyunca $(0, 7)$'den $(0, 1)$'e inin ve $(0, 0)$'a geri adım atın. Bu $c_0, c_1, \dots, c_{63}$ kapalı yolu 64 hücrenin her birini bir kez ziyaret eder ve yolda yan yana olan herhangi iki hücrenin, $c_{63}$ ve $c_0$ dahil, bir kenarı ortaktır. D1 Bölüm 10'un terimleriyle bu, ızgara çizgesinin bir [[hamiltonian-cycle|Hamilton döngüsüdür]].
 
-Yolda komşu olan hücrelerin renkleri farklıdır, bu yüzden renkler yol boyunca dönüşümlü gelir. Çıkarılan hücreler $i < j$ olmak üzere $c_i$ ve $c_j$ olsun. Renkleri farklıdır, bu yüzden $j - i$ tektir. Yol iki parçaya ayrılır: $j - i - 1$ hücreli $c_{i+1}, \dots, c_{j-1}$ ve $64 - (j - i) - 1$ hücreli $c_{j+1}, \dots, c_{63}, c_0, \dots, c_{i-1}$. İki sayı da çifttir ve bir parça boş olabilir. Her parçayı bir uçtan başlayarak ardışık ikililere ayırın. Her ikilinin bir kenarı ortaktır, yani bir dominodur ve bu dominolar, @fig:tile-gomory içindeki sağda gösterildiği gibi, $c_i$ ve $c_j$ olmayan tahtayı döşer.
+Yolda komşu olan hücrelerin renkleri farklıdır, bu yüzden renkler yol boyunca dönüşümlü gelir. Çıkarılan hücreler $i < j$ olmak üzere $c_i$ ve $c_j$ olsun. Renkleri farklıdır, bu yüzden $j - i$ tek sayıdır. Yol iki parçaya ayrılır: $j - i - 1$ hücreli $c_{i+1}, \dots, c_{j-1}$ ve $64 - (j - i) - 1$ hücreli $c_{j+1}, \dots, c_{63}, c_0, \dots, c_{i-1}$. İki sayı da çifttir ve bir parça boş olabilir. Her parçayı bir uçtan başlayarak ardışık ikililere ayırın. Her ikilinin bir kenarı ortaktır, yani bir dominodur ve bu dominolar, @fig:tile-gomory içindeki sağda gösterildiği gibi, $c_i$ ve $c_j$ olmayan tahtayı döşer.
 :::
 
 ::: figure fig:tile-gomory {fig=d11-tile-gomory}
 Gomory'nin ispatı. Solda: 64 hücrenin hepsinden geçen kapalı bir yol. Renkleri farklı olan çıkarılmış $(2, 1)$ ve $(5, 5)$ hücreleri yolu, her biri çift sayıda hücre içeren düz çizgili bir parçaya ve kesikli çizgili bir parçaya böler. Sağda: iki parçadan kesilen 31 domino.
 :::
 
-İspat, tahta hakkında iki olguyu kullanır: ızgara çizgesinin bütün hücrelerden geçen kapalı bir yolu vardır ve renkler her yol boyunca dönüşümlü gelir. İlk olgu, $m$ çift ve $n \ge 2$ olan her $m \times n$ tahtası için geçerlidir, bu yüzden Gomory teoremi bu tahtalar için de geçerlidir (@exr:tile-gomory-general). Hücre sayısı tek olan bir tahtada bütün hücrelerden geçen kapalı bir yol yoktur, çünkü renkler onun çevresinde dönüşümlü gelir.
+İspat, tahta hakkında iki olguyu kullanır: ızgara çizgesinin bütün hücrelerden geçen kapalı bir yolu vardır ve renkler her yol boyunca dönüşümlü gelir. İlk olgu, $m$ çift ve $n \ge 2$ olan her $m \times n$ tahtası için geçerlidir, bu yüzden Gomory teoremi bu tahtalar için de geçerlidir (@exr:tile-gomory-general). Hücre sayısı tek sayı olan bir tahtada bütün hücrelerden geçen kapalı bir yol yoktur, çünkü renkler onun çevresinde dönüşümlü gelir.
 
 ::: check chk:tile-chessboard
 1. $(0, 0)$ ve $(0, 7)$ hücreleri çıkarılmış $8 \times 8$ tahta dominolarla döşenebilir mi? $(0, 0)$ ve $(2, 6)$ çıkarılmış tahta döşenebilir mi?
-2. @thm:tile-gomory ispatında $c_0, \dots, c_9$ hücrelerini sıralayın ve @fig:tile-gomory içindeki çıkarılmış $(2, 1)$ ve $(5, 5)$ hücreleri için $i$ ve $j$ değerlerini bulun.
+2. @thm:tile-gomory ispatında $c_0, \dots, c_9$ hücrelerini listeleyin ve @fig:tile-gomory içindeki çıkarılmış $(2, 1)$ ve $(5, 5)$ hücreleri için $i$ ve $j$ değerlerini bulun.
 3. Çıkarılan iki hücrenin rengi aynı olduğunda ispat neden işe yaramaz?
 :::

@@ -51,7 +51,7 @@ $n = 2^m + l$ yazın. $n = 17, \dots, 24$ için $m = 4$ ve $l = 1, \dots, 8$ olu
 :::
 
 ::: solution exr:atk-handshake-small
-Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ ile $1$, $4$ ile $2$ ve 3 ile işaretli Bayan Smith ile Bay Smith'tir. İki kişi, eş değillerse ve işaretlerinin toplamı en az 7 ise el sıkışır, Bay Smith 3 sayılır. O zaman 6, $5, 4, 3, 2, 1$ ve Bay Smith ile; 5, $6, 4, 3, 2$ ve Bay Smith ile; 4, $6, 5, 3$ ve Bay Smith ile el sıkışır. Bayan Smith $6, 5, 4$ ile, 2 numaralı kişi $6$ ve $5$ ile, 1 numaralı kişi $6$ ile el sıkışır, 0 numaralı kimseyle el sıkışmaz. Sayılar işaretlendiği gibi $6, 5, 4, 3, 2, 1, 0$'dır ve Bay Smith 3 el sıkmıştır: 6'nın, 5'in ve 4'ün elleri.
+Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ ile $1$, $4$ ile $2$ ve 3 ile işaretli Bayan Smith ile Bay Smith'tir. İki kişi, eş değillerse ve işaretlerinin toplamı en az 7 ise el sıkışır, Bay Smith 3 sayılır. O zaman 6, $5, 4, 3, 2, 1$ ve Bay Smith ile; 5, $6, 4, 3, 2$ ve Bay Smith ile; 4, $6, 5, 3$ ve Bay Smith ile el sıkışır. Bayan Smith $6, 5, 4$ ile, 2 numaralı kişi $6$ ve $5$ ile, 1 numaralı kişi $6$ ile el sıkışır, 0 numaralı kişi kimseyle el sıkışmaz. Sayılar işaretlendiği gibi $6, 5, 4, 3, 2, 1, 0$'dır ve Bay Smith 3 el sıkmıştır: 6'nın, 5'in ve 4'ün elleri.
 :::
 
 ::: solution exr:atk-complement-digits
@@ -65,7 +65,7 @@ Bayan Smith $n = 3$ el sıkmıştır. Uyan bir parti: çiftler $6$ ile $0$, $5$ 
 :::
 
 ::: solution exr:atk-josephus-binary
-1. $n = 2^m + l$ ve $0 \le l < 2^m$ ise $n$'nin ikili basamakları, bir 1 ve ardından başına sıfır eklenmiş $l$'nin $m$ basamağıdır. 1'i sona taşımak, $l$'nin basamaklarının ardından bir 1 verir ve bu $2l + 1 = J(n)$'dir.
+1. $n = 2^m + l$ ve $0 \le l < 2^m$ ise $n$'nin ikili basamakları, bir 1 ve ardından $l$'nin, başına sıfırlar eklenerek $m$ basamağa tamamlanmış yazılışıdır. 1'i sona taşımak, $l$'nin basamaklarının ardından bir 1 verir ve bu $2l + 1 = J(n)$'dir.
 2. $J(n) = 2l + 1 \le 2^m + l = n$, çünkü $l + 1 \le 2^m$. Eşitlik ancak ve ancak $l = 2^m - 1$, yani $n = 2^{m+1} - 1$ ise geçerlidir.
 3. $100 = (1100100)_2$ için $(1001001)_2 = 73$, sonra $(0010011)_2 = 19$, sonra $(00111)_2 = 7$ ve $J(7) = 7$. Her adım basamaklar arasındaki 1'lerin sayısını korur ve sayıyı artırmaz. Sıfırlar öne gelince basamak kaybeder ve kaybedecek bir şey kalmadığında durur, bu da yalnızca bütün basamaklar 1 olduğunda olur. Yani $n$'nin ikili basamaklarındaki 1'lerin sayısı $k$ ise $2^k - 1$'de durur.
 :::
@@ -116,7 +116,7 @@ $n = 1$ için kiriş yoktur ve 1 bölge vardır, bu yüzden $n \ge 2$ olsun. Her
 
 Üzerinde $c$ kesişim noktası olan bir kiriş $c + 1$ parçaya bölünür. Her kesişim iki kirişin üzerindedir, bu yüzden bütün kirişlerdeki kesişim noktaları toplam $2\binom{n}{4}$ eder ve kirişler $\binom{n}{2} + 2\binom{n}{4}$ ayrıt verir. Çember $n$ yay verir. Uçları aynı olan iki ayrıttan kaçınmak için her yayın ortasına fazladan bir köşe koyun. Bu, $V$'ye $n$ ve $E$'ye $n$ ekler ve $V - E$'yi değiştirmez. Fazladan köşeler olmadan,
 $$ V - E = n + \binom{n}{4} - n - \binom{n}{2} - 2\binom{n}{4} = -\binom{n}{2} - \binom{n}{4} . $$
-Çizge bağlantılıdır, çünkü yaylar çemberin bütün noktalarını birleştirir ve her kesişim, bu noktalardan ikisi arasındaki bir kirişin üzerindedir. Euler formülü $F = 2 - V + E = 2 + \binom{n}{2} + \binom{n}{4}$ verir. Yüzlerden biri çemberin dışıdır, bu yüzden dairenin $1 + \binom{n}{2} + \binom{n}{4}$ bölgesi vardır.
+Çizge bağlantılıdır, çünkü yaylar çemberin bütün noktalarını birleştirir ve her kesişim, bu noktalardan ikisi arasındaki bir kirişin üzerindedir. Euler formülü $F = 2 - V + E = 2 + \binom{n}{2} + \binom{n}{4}$ verir. Yüzlerden biri çemberin dışıdır, bu yüzden diskin $1 + \binom{n}{2} + \binom{n}{4}$ bölgesi vardır.
 :::
 
 ::: solution exr:atk-josephus-three
@@ -134,11 +134,11 @@ $$ V - E = n + \binom{n}{4} - n - \binom{n}{2} - 2\binom{n}{4} = -\binom{n}{2} -
 
 **Başka hiçbiri olmaz.** Üç kümenin toplamı aynı $s$ ise $3s = n(n + 1)/2$ olur, bu yüzden 3, $n(n + 1)$'i böler ve $n \equiv 0$ ya da $2 \pmod 3$ olur. $n$'yi içeren kümenin toplamı en az $n$'dir, bu yüzden $n(n + 1)/6 \ge n$ ve $n \ge 5$.
 
-**Bu değerler olur.** $n = 5$ için: $\{5\}, \{1, 4\}, \{2, 3\}$. $n = 6$ için: $\{1, 6\}, \{2, 5\}, \{3, 4\}$. $n = 8$ için: $\{1, 3, 8\}, \{2, 4, 6\}, \{5, 7\}$, her birinin toplamı 12. $n = 9$ için: $\{6, 9\}, \{7, 8\}, \{1, 2, 3, 4, 5\}$, her birinin toplamı 15. $\{1, \dots, n\}$ bölünebiliyorsa $\{1, \dots, n + 6\}$ de bölünebilir: yeni sayılar $(n + 1, n + 6)$, $(n + 2, n + 5)$, $(n + 3, n + 4)$ ikililerini oluşturur, her birinin toplamı $2n + 7$'dir ve her kümeye bir ikili ekleriz. $n \equiv 0$ ya da $2 \pmod 3$ olan $n \ge 5$ sayıları 6'ya bölündüğünde 5, 0, 2 ya da 3 kalanını verir ve her türün en küçükleri 5, 6, 8 ve 9'dur. Bunlardan başlayarak tekrar tekrar 6 eklemek hepsine ulaşır.
+**Bu değerler olur.** $n = 5$ için: $\{5\}, \{1, 4\}, \{2, 3\}$. $n = 6$ için: $\{1, 6\}, \{2, 5\}, \{3, 4\}$. $n = 8$ için: $\{1, 3, 8\}, \{2, 4, 6\}, \{5, 7\}$, her birinin toplamı 12. $n = 9$ için: $\{6, 9\}, \{7, 8\}, \{1, 2, 3, 4, 5\}$, her birinin toplamı 15. $\{1, \dots, n\}$ böyle ayrılabiliyorsa $\{1, \dots, n + 6\}$ de ayrılabilir: yeni sayılar $(n + 1, n + 6)$, $(n + 2, n + 5)$, $(n + 3, n + 4)$ ikililerini oluşturur, her birinin toplamı $2n + 7$'dir ve her kümeye bir ikili ekleriz. $n \equiv 0$ ya da $2 \pmod 3$ olan $n \ge 5$ sayıları 6'ya bölündüğünde 5, 0, 2 ya da 3 kalanını verir ve her türün en küçükleri 5, 6, 8 ve 9'dur. Bunlardan başlayarak tekrar tekrar 6 eklemek hepsine ulaşır.
 :::
 
 ::: hint exr:atk-three-sets
-$n(n + 1)/2$ toplamı 3'e bölünmelidir ve her küme en az $n$ içermelidir. Kurmak için $n = 5, 6, 8, 9$ için bölmeleri elle bulun ve her seferinde altı ardışık sayıyı, toplamları eşit olan üç ikili hâlinde ekleyin.
+$n(n + 1)/2$ toplamı 3'e bölünmelidir ve her kümenin toplamı en az $n$ olmalıdır. Kurulum için, $n = 5, 6, 8, 9$ durumlarındaki ayırmaları elle bulun ve her seferinde altı ardışık sayıyı, toplamları eşit olan üç ikili hâlinde ekleyin.
 :::
 
 ::: solution exr:atk-balance-superincreasing
@@ -166,7 +166,7 @@ Birinci madde için, @lem:atk-heaviest ve @prop:atk-balance ispatlarının 2'nin
 :::
 
 ::: hint exr:atk-circle-polynomial
-Pascal kuralı $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ kuralını ve $2^{n-1} = (1 + 1)^{n-1}$ için binom teoremini kullanın. Derecesi en çok 4 olan sıfırdan farklı bir polinomun en çok 4 kökü vardır.
+$\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$ Pascal kuralını ve $2^{n-1} = (1 + 1)^{n-1}$ için binom teoremini kullanın. Derecesi en çok 4 olan sıfırdan farklı bir polinomun en çok 4 kökü vardır.
 :::
 
 ::: solution exr:atk-no-prime-polynomial

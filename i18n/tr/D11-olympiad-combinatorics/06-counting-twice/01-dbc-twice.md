@@ -43,7 +43,7 @@ Birinci denklem @eq:dbc-rows-columns denklemidir: $m$ satırın her birinde $k$ 
 Böylece $r$ ve $m$, $n$, $k$ ve $\lambda$ tarafından belirlenir ve ikisi de tam sayı olmalıdır. Bu sınama birçok sistemi bir anda eler.
 
 ::: example ex:dbc-committees (Var olamayan komiteler)
-On kişi dörder kişilik komiteler kurmak istiyor ve her iki kişinin tek bir komitede birlikte oturmasını istiyor. $n = 10$, $k = 4$ ve $\lambda = 1$ ile @prop:dbc-design gereğince her kişi $r = 9/3 = 3$ komitede yer alır. O zaman komite sayısı $m = nr/k = 30/4$ olur ve bu bir tam sayı değildir. Demek ki böyle komiteler yoktur. İkinci denklem de aynı şeyi söyler: $m \binom{4}{2} = 6m$, $\binom{10}{2} = 45$'e eşit olmalıdır.
+On kişi dörder kişilik komiteler kurmak istiyor ve herhangi iki kişinin tek bir komitede birlikte oturmasını istiyor. $n = 10$, $k = 4$ ve $\lambda = 1$ ile @prop:dbc-design gereğince her kişi $r = 9/3 = 3$ komitede yer alır. O zaman komite sayısı $m = nr/k = 30/4$ olur ve bu bir tam sayı değildir. Demek ki böyle komiteler yoktur. İkinci denklem de aynı şeyi söyler: $m \binom{4}{2} = 6m$, $\binom{10}{2} = 45$'e eşit olmak zorunda kalırdı.
 :::
 
 Sınama gereklidir ama yeterli değildir. $n = 43$ nokta, $k = 7$ noktalı kümeler ve $\lambda = 1$ alın. Sayımlar $r = 42/6 = 7$ ve $m = 43 \cdot 7/7 = 43$ verir, ikisi de tam sayıdır. Yine de böyle bir sistem yoktur: bu, R. H. Bruck ve H. J. Ryser'in 1949 tarihli bir teoreminden çıkar ve sayımdan daha fazlasını ister. Sayımların tuttuğu ve bir sistemin var olduğu durumlar, tasarım teorisinin konusudur.

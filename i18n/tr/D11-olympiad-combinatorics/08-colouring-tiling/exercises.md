@@ -11,7 +11,7 @@ Bu tahtalardan hangileri dominolarla döşenebilir? (a) $8 \times 8$ tahtadan $(
 :::
 
 ::: exercise exr:tile-odd-tour {level=1}
-(a) Bir kale, hücre sayısı tek olan bir tahtada, her seferinde bir satırda ya da bir sütunda bir hücre ilerleyerek yürüyor. Kalenin her hücreyi bir kez ziyaret edip bir adım daha atarak başladığı yere dönemeyeceğini gösterin. (b) $5 \times 5$ tahtanın kapalı bir at turuna sahip olmadığını gösterin.
+(a) Bir kale, hücre sayısı tek sayı olan bir tahtada, her seferinde bir satırda ya da bir sütunda bir hücre ilerleyerek yürüyor. Kalenin her hücreyi bir kez ziyaret edip bir adım daha atarak başladığı yere dönemeyeceğini gösterin. (b) $5 \times 5$ tahtanın kapalı bir at turuna sahip olmadığını gösterin.
 :::
 
 ::: exercise exr:tile-ten-by-ten {level=1}
@@ -23,15 +23,15 @@ Bu tahtalardan hangileri dominolarla döşenebilir? (a) $8 \times 8$ tahtadan $(
 :::
 
 ::: exercise exr:tile-tromino-four {level=1}
-@thm:tile-tromino ispatını kullanarak $4 \times 4$ tahtadan $(1, 2)$ hücresi çıkarılmış hâlini L-trominolarla döşeyin. Her trominonun hücrelerini sıralayın.
+@thm:tile-tromino ispatını kullanarak $4 \times 4$ tahtadan $(1, 2)$ hücresi çıkarılmış hâlini L-trominolarla döşeyin. Her trominonun hücrelerini listeleyin.
 :::
 
 ::: exercise exr:tile-two-by-ten {level=1}
-$n = 1, \dots, 10$ için $T(2, n)$ değerini bulun. $2 \times 10$ tahtanın döşemelerinden kaçında hiç dikey domino kullanılmaz? Kaçında tam iki dikey domino kullanılır?
+$n = 1, \dots, 10$ için $T(2, n)$ değerini bulun. $2 \times 10$ tahtanın döşemelerinden kaçında hiç düşey domino kullanılmaz? Kaçında tam iki düşey domino kullanılır?
 :::
 
 ::: exercise exr:tile-three-table {level=1}
-@prop:tile-three-by-n içindeki indirgeme bağıntılarını kullanarak $n \le 10$ için $f(n)$ ve $g(n)$ değerlerini bulun. Çift $n$ için $g(n) = 0$ ve tek $n$ için $f(n) = 0$ olduğunu kontrol edin ve her iki durumu da hücreleri sayarak açıklayın.
+@prop:tile-three-by-n içindeki indirgeme bağıntılarını kullanarak $n \le 10$ için $f(n)$ ve $g(n)$ değerlerini bulun. Çift $n$ için $g(n) = 0$ ve $n$ tek sayıyken $f(n) = 0$ olduğunu kontrol edin ve her iki durumu da hücreleri sayarak açıklayın.
 :::
 
 ::: exercise exr:tile-five-by-five {level=2}

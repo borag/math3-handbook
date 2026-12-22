@@ -31,7 +31,7 @@ Bir mecliste her üyenin en çok üç düşmanı var ve düşmanlık karşılık
 :::
 
 ::: exercise exr:mono-sort-any {level=2}
-Bir satırda $1, \dots, n$ sayıları bir düzende duruyor. Bir hamlede yalnızca komşuları değil, $i < j$ olacak şekilde herhangi iki yer seçilir; büyük sayı $i$ yerindeyse iki sayının yeri değiştirilir. Her hamlenin inversiyon sayısını azalttığını ve bu yüzden sürecin durduğunu gösterin.
+Bir satırda $1, \dots, n$ sayıları bir düzende duruyor. Bir hamlede, büyük sayı $i$ yerinde olmak üzere, yalnızca komşular değil, herhangi iki $i < j$ yeri seçilir ve iki sayının yeri değiştirilir. Her hamlenin inversiyon sayısını azalttığını ve bu yüzden sürecin durduğunu gösterin.
 :::
 
 ::: exercise exr:mono-gcd-lcm {level=2}
@@ -47,7 +47,7 @@ Oslo Bankası probleminde $n = 2$ alın. Altı başlangıç satırını yazın v
 :::
 
 ::: exercise exr:mono-process-code {level=2 compute=true}
-examples/D11/process programını, 12'ye kadar her $n$ için $L$'nin en büyük değerini ve ona ulaşan bütün başlangıçları bulacak şekilde değiştirin. Sonra beşgen sürecini, bileşenleri $-4$ ile $4$ arasında olan ve toplamı pozitif olan her başlangıçtan çalıştırın; en uzun koşuyu ve onu veren başlangıçları bulun.
+examples/D11/process programını, 12'ye kadar her $n$ için $L$'nin en büyük değerini ve ona ulaşan bütün başlangıçları bulacak şekilde değiştirin. Sonra beşgen sürecini, bileşenleri $-4$'ten $4$'e kadar olan ve toplamı pozitif olan her başlangıçtan çalıştırın; en uzun koşuyu ve onu veren başlangıçları bulun.
 :::
 
 ::: exercise exr:mono-lean {level=2 lean=true}
@@ -55,7 +55,7 @@ Mathlib'li Lean 4'te, bir durum tipi üzerinde bir `step` bağıntısı ve `step
 :::
 
 ::: exercise exr:mono-ngon {level=3}
-Bir çokgenin $m \ge 3$ köşesine toplamı pozitif bir $S$ olan tam sayılar yerleştirin ve beşgen probleminin adımlarını kullanın. Bir yay, $1$ ile $m - 1$ arasında sayıda komşu köşenin oluşturduğu bir dizidir. $g$, bütün yaylar üzerinden, yay üzerindeki sayıların toplamının mutlak değerlerinin toplamı olsun. $y < 0$ üzerindeki bir adımın $g$'yi $(S - y) - \lvert S + y \rvert \ge 2$ kadar azalttığını gösterin ve sürecin her $m$ için durduğu sonucuna varın.
+$m \ge 3$ köşeli bir çokgenin köşelerine toplamı pozitif bir $S$ olan tam sayılar yerleştirin ve beşgen probleminin adımlarını kullanın. Bir yay, sayısı $1$'den $m - 1$'e kadar olan komşu köşelerin oluşturduğu bir dizidir. $g$, bütün yaylar üzerinden, yay üzerindeki sayıların toplamının mutlak değerlerinin toplamı olsun. $y < 0$ sayısında yapılan bir adımın $g$'yi $(S - y) - \lvert S + y \rvert \ge 2$ kadar azalttığını gösterin ve sürecin her $m$ için durduğu sonucuna varın.
 :::
 
 ::: exercise exr:mono-ducci {level=3}
@@ -71,7 +71,7 @@ Kısım 1'deki işaret sürecinin gerçek sayılardan oluşan her tablo için du
 :::
 
 ::: exercise exr:mono-bulgarian {level=4 source=brandt1982}
-$n = 1 + 2 + \dots + k$ kartlık bir deste yığınlara bölünür. Bir hamlede her yığından bir kart alınır ve bu kartlar yeni bir yığın olarak bir araya konur. Durum, yığın boyutlarının verdiği $n$ sayısının [[integer-partition|bölüntüsü]]dür. Sürecin her başlangıçtan $k, k - 1, \dots, 1$ bölüntüsüne ulaştığını ve orada kaldığını ispatlayın.
+$n = 1 + 2 + \dots + k$ kartlık bir deste yığınlara bölünür. Bir hamlede her yığından bir kart alınır ve bu kartlar yeni bir yığın olarak bir araya konur. Durum, yığın boyutlarının verdiği $n$ sayısının [[integer-partition|bölüntüsüdür]]. Sürecin her başlangıçtan $k, k - 1, \dots, 1$ bölüntüsüne ulaştığını ve orada kaldığını ispatlayın.
 :::
 
 ## Konuşalım

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Boyama argümanı hücreleri boyar, her karonun belirli bir biçimde eklediği bir nicelik bulur ve toplamı tahtadaki değerle karşılaştırır. Dominolar bir koyu ve bir açık hücre kaplar, bu yüzden kesilmiş satranç tahtası döşenemez (@ex:tile-mutilated).
-- Bir boyama, hiçbir döşemenin var olmadığını ispatlar. Karşı yön için bir yapı gerekir. Bir koyu ve bir açık hücresi çıkarılmış satranç tahtası, bütün hücrelerden geçen kapalı bir yol keserek her zaman döşenebilir (@thm:tile-gomory).
+- Bir boyama, hiçbir döşemenin var olmadığını ispatlar. Karşı yön için bir yapı gerekir. Bir koyu ve bir açık hücresi çıkarılmış satranç tahtası, bütün hücrelerden geçen kapalı bir yolu keserek her zaman döşenebilir (@thm:tile-gomory).
 - $(x + y) \bmod k$ boyaması, $1 \times k$ çubukların $a \times b$ tahtasını ancak ve ancak $k$, $a$ ya da $b$'yi bölüyorsa döşediğini gösterir (@thm:tile-bars). Öbür köşegenler boyunca ikinci bir boyama, eksik bir hücrenin yerini bulur (@ex:tile-monomino).
 - L-trominolar, dört çeyrek üzerinde bir tümevarımla, kenarı $2^n$ olan ve herhangi bir hücresi çıkarılmış tahtayı döşer (@thm:tile-tromino). T-tetrominoların her biri satranç tahtası dengesini 2 bozar, bu yüzden bir döşemede bunlardan çift sayıda vardır ve $8$, $mn$'yi böler (@prop:tile-t-tetromino).
 - Her karoda 0 olan bir ağırlık, döşenmiş her tahtada 0'dır (@prop:tile-weights). $\omega^{x + y}$ karmaşık ağırlığı, renk sayımını iki geometrik toplama çevirir. Yarım birimlik bir dama tahtası, bir kenarı tam sayı olan dikdörtgenlere kesilmiş bir dikdörtgenin de bir kenarının tam sayı olduğunu ispatlar (@thm:tile-integer-side).

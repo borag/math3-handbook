@@ -14,21 +14,21 @@ Bir nesnenin var olduğunu göstermek için, onu kuran bir yöntem tarif edebili
 $B_1, B_2, B_3, B_4, B_5, B_6$ altı kutusunun her birinde başlangıçta bir madenî para var. İki tür işleme izin verilir:
 
 - Tür 1: $1 \le j \le 5$ olmak üzere boş olmayan bir $B_j$ kutusu seçin. $B_j$ kutusundan bir madenî para çıkarın ve $B_{j+1}$ kutusuna iki madenî para ekleyin.
-- Tür 2: $1 \le k \le 4$ olmak üzere boş olmayan bir $B_k$ kutusu seçin. $B_k$ kutusundan bir madenî para çıkarın ve (boş olabilen) $B_{k+1}$ ile $B_{k+2}$ kutularının içeriklerini değiştirin.
+- Tür 2: $1 \le k \le 4$ olmak üzere boş olmayan bir $B_k$ kutusu seçin. $B_k$ kutusundan bir madenî para çıkarın ve (boş olabilen) $B_{k+1}$ ile $B_{k+2}$ kutularının içeriklerini birbiriyle değiştirin.
 
 Bu işlemlerden oluşan, sonunda $B_1, B_2, B_3, B_4, B_5$ kutularının boş olduğu ve $B_6$ kutusunda tam olarak $2010^{2010^{2010}}$ madenî para bulunduğu sonlu bir dizi olup olmadığını belirleyin. ($a^{b^c} = a^{(b^c)}$ olduğuna dikkat edin.)
 
 Bu, Astana'da yapılan olimpiyatın 5. problemidir [@imo2010]. Cevap evettir.
 :::
 
-$A = 2010^{2010^{2010}}$ yazalım ve bir durumu kutulardaki madenî para sayılarının listesi olarak yazalım. Tür 1 bir hamle, bir madenî parayı ikiye katlar ve bir kutu sağa taşır. Tür 2 bir hamle, iki kutuyu değiştirmek için bir madenî para harcar. Yalnızca tür 1 hamlelerle altı madenî para, son kutuda en çok $2^5 + 2^4 + \dots + 1 = 63$ madenî para verir. Sayıları büyüten şey değiştirmelerdir. Yöntemi, her biri birkaç ardışık kutuyla ilgili olan iki lemmadan kurarız ve öteki kutular değişmez. @fig:cons-boxes solda bütün yolu, sağda birinci lemmayı gösteriyor.
+$A = 2010^{2010^{2010}}$ yazalım ve bir durumu kutulardaki madenî para sayılarının listesi olarak yazalım. Tür 1 bir hamle, bir madenî parayı ikiye katlar ve bir kutu sağa taşır. Tür 2 bir hamle, iki kutunun içeriklerini birbiriyle değiştirmek için bir madenî para harcar. Yalnızca tür 1 hamlelerle altı madenî para, son kutuda en çok $2^5 + 2^4 + \dots + 1 = 63$ madenî para verir. Sayıları büyüten şey bu karşılıklı değiştirmelerdir. Yöntemi, her biri birkaç ardışık kutuyla ilgili olan iki lemmadan kurarız ve öteki kutular değişmez. @fig:cons-boxes solda bütün yolu, sağda birinci lemmayı gösteriyor.
 
 ::: lemma lem:cons-double (İkiye katlama)
 $a \ge 1$ ve $k \le 4$ olsun. $B_k, B_{k+1}, B_{k+2}$ kutularının $(a, 0, 0)$ durumu $(0, 2^a, 0)$ durumuna dönüşebilir.
 :::
 
 ::: proof
-$B_k$ üzerinde tür 1 bir hamle $(a - 1, 2, 0)$ verir. Şimdi durumun $(a - j, 2^j, 0)$ olduğunu ve $a - j \ge 1$ olduğunu varsayalım. $B_{k+1}$ üzerinde $2^j$ tane tür 1 hamle yaparak $(a - j, 0, 2^{j+1})$ elde ederiz. Sonra $B_k$ üzerinde tür 2 bir hamle son iki kutuyu değiştirir ve $(a - j - 1, 2^{j+1}, 0)$ verir. Böyle $a - 1$ turdan sonra durum $(0, 2^a, 0)$ olur.
+$B_k$ üzerinde tür 1 bir hamle $(a - 1, 2, 0)$ verir. Şimdi durumun $(a - j, 2^j, 0)$ olduğunu ve $a - j \ge 1$ olduğunu varsayalım. $B_{k+1}$ üzerinde $2^j$ tane tür 1 hamle yaparak $(a - j, 0, 2^{j+1})$ elde ederiz. Sonra $B_k$ üzerinde tür 2 bir hamle son iki kutunun içeriklerini birbiriyle değiştirir ve $(a - j - 1, 2^{j+1}, 0)$ verir. Böyle $a - 1$ turdan sonra durum $(0, 2^a, 0)$ olur.
 :::
 
 ::: lean lem:cons-double
@@ -59,7 +59,7 @@ $$
 
 Şimdi $A$ ile $P_{16}$'yı karşılaştıralım. $2010 < 2^{11}$ olduğundan $A < 2^{11 \cdot 2010^{2010}}$ buluruz. Ayrıca $11 \cdot 2010^{2010} < 2^4 \cdot 2^{11 \cdot 2010} = 2^{22114}$ olur. Yani $A < 2^{2^{22114}}$ olur. $P_j$ sayıları artar, bu yüzden $P_{14} \ge P_4 = 65536 > 22114$ olur ve sonra $P_{15} = 2^{P_{14}} > 2^{22114}$ ve $P_{16} = 2^{P_{15}} > 2^{2^{22114}} > A$ elde edilir.
 
-2010 çift olduğundan ve üs en az 2 olduğundan $A$ sayısı 4'e bölünür. $B_4$ üzerinde tür 2 bir hamle, $B_4$ kutusundan bir madenî para çıkarır ve boş olan $B_5$ ile $B_6$ kutularını değiştirir. $(0, 0, 0, A/4, 0, 0)$ durumuna ulaşmak için böyle $P_{16} - A/4$ hamle kullanın. Sonra $B_4$ üzerinde $A/4$ tane tür 1 hamle $(0, 0, 0, 0, A/2, 0)$ verir ve $B_5$ üzerinde $A/2$ tane tür 1 hamle $(0, 0, 0, 0, 0, A)$ verir.
+2010 çift olduğundan ve üs en az 2 olduğundan $A$ sayısı 4'e bölünür. $B_4$ üzerinde tür 2 bir hamle, $B_4$ kutusundan bir madenî para çıkarır ve boş olan $B_5$ ile $B_6$ kutularının içeriklerini birbiriyle değiştirir. $(0, 0, 0, A/4, 0, 0)$ durumuna ulaşmak için böyle $P_{16} - A/4$ hamle kullanın. Sonra $B_4$ üzerinde $A/4$ tane tür 1 hamle $(0, 0, 0, 0, A/2, 0)$ verir ve $B_5$ üzerinde $A/2$ tane tür 1 hamle $(0, 0, 0, 0, 0, A)$ verir.
 :::
 
 İlk kutunun madenî paraları, bir döngünün sayacı gibi, lemmadaki turları yürütür. @exr:cons-boxes-finite ile her hamle dizisinin durması gerektiği görülür. Bu yüzden büyük sayılar, sonsuza kadar çalışan bir süreçten değil, hamlelerin sırasından gelir.
@@ -89,18 +89,18 @@ $n + z$ toplamı $X + Z$ kümesindedir ve $n + z = (n + 1) + (z - 1)$ olur. $z -
 :::
 
 ::: proof (@prop:cons-magician önermesinin ispatı)
-*İki iyi yerleştirme ailesi.* Her kartı, 3 ile bölümünden kalanın kutusuna koyun. Kalanları 1 ve 2 olan kutulardan gelen iki kartın toplamı 3'ün katıdır. 0 ile 1 ve 0 ile 2 kalan ikilileri, kalanı 1 ve 2 olan toplamlar verir. Bu yüzden toplamın kalanı ikiliyi söyler. Üç kalan üç kutuya $3! = 6$ yolla dağıtılabilir. Sonra 1 kartını bir kutuya, 2'den 99'a kadar kartları ikinci kutuya, 100 kartını üçüncü kutuya koyun. @fig:cons-magician içindeki gibi toplamlar 3'ten 100'e, sonra 101, sonra 102'den 199'a olur. Bu yüzden yerleştirme iyidir. Bu, ilk 6'dan farklı 6 yerleştirme daha verir.
+*İki iyi yerleştirme ailesi.* Her kartı, 3 ile bölümünden kalanın kutusuna koyun. Kalanları 1 ve 2 olan kutulardan gelen iki kartın toplamı 3'ün katıdır. 0 ile 1 ve 0 ile 2 kalan ikilileri, sırasıyla kalanı 1 ve 2 olan toplamlar verir. Bu yüzden toplamın kalanı ikiliyi söyler. Üç kalan üç kutuya $3! = 6$ yolla dağıtılabilir. Sonra 1 kartını bir kutuya, 2'den 99'a kadar kartları ikinci kutuya, 100 kartını üçüncü kutuya koyun. @fig:cons-magician içindeki gibi toplamlar 3'ten 100'e, sonra 101, sonra 102'den 199'a olur. Bu yüzden yerleştirme iyidir. Bu, ilk 6'dan farklı 6 yerleştirme daha verir.
 
 *Başka yerleştirme yoktur.* İyi bir yerleştirme alın. Kutular boş olmadığından bir değişim vardır. İki durum var.
 
-Durum 1: bir $n, n + 1$ değişiminin üçüncü kutusunda, $2 \le z \le 99$ olan bir $z$ kartı var. Kutuları, $n$ kartı $X$ kutusunda, $n + 1$ kartı $Y$ kutusunda ve $z$ kartı $Z$ kutusunda olacak biçimde adlandırın. @lem:cons-change lemmasına göre $z - 1$ kartı $Y$ kutusunda, $z + 1$ kartı $X$ kutusundadır. Böylece $z - 1, z$ kartları $Y$'den $Z$'ye bir değişimdir ve $X$'in $z + 1$ kartı 2 ile 99 arasındadır. Ayrıca $z, z + 1$ kartları $Z$'den $X$'e bir değişimdir ve $Y$'nin $z - 1$ kartı bu aralıktadır. Lemmayı üç değişimin hepsine uygularız: $X$'ten $Y$'ye, $Y$'den $Z$'ye ve $Z$'den $X$'e. Bu, $2 \le t \le 99$ olan her $t$ kartı için bir kural verir: $t + 1$ kartının kutusu, $X \to Y \to Z \to X$ döngüsünde $t$ kartının kutusundan sonra gelir ve $t - 1$ kartının kutusu ondan önce gelir. Kuralın ilk kısmı $t = 2, \dots, 99$ için, $3, \dots, 100$ kartlarının kutularını 2 kartının kutusundan belirler. $t = 2$ için ikinci kısım 1 kartının kutusunu belirler. Böylece $1, 2, \dots, 100$ kartlarının kutuları döngüyü izler ve yerleştirme, kalanlara göre olan altı yerleştirmeden biridir.
+Durum 1: bir $n, n + 1$ değişiminin üçüncü kutusunda, $2 \le z \le 99$ olan bir $z$ kartı var. Kutuları, $n$ kartı $X$ kutusunda, $n + 1$ kartı $Y$ kutusunda ve $z$ kartı $Z$ kutusunda olacak biçimde adlandırın. @lem:cons-change lemmasına göre $z - 1$ kartı $Y$ kutusunda, $z + 1$ kartı $X$ kutusundadır. Böylece $z - 1, z$ kartları $Y$'den $Z$'ye bir değişimdir ve $X$'in $z + 1$ kartı 2'den 99'a kadar olan aralıktadır. Ayrıca $z, z + 1$ kartları $Z$'den $X$'e bir değişimdir ve $Y$'nin $z - 1$ kartı bu aralıktadır. Lemmayı üç değişimin hepsine uygularız: $X$'ten $Y$'ye, $Y$'den $Z$'ye ve $Z$'den $X$'e. Bu, $2 \le t \le 99$ olan her $t$ kartı için bir kural verir: $t + 1$ kartının kutusu, $X \to Y \to Z \to X$ döngüsünde $t$ kartının kutusundan sonra gelir ve $t - 1$ kartının kutusu ondan önce gelir. Kuralın ilk kısmı $t = 2, \dots, 99$ için, $3, \dots, 100$ kartlarının kutularını 2 kartının kutusundan belirler. $t = 2$ için ikinci kısım 1 kartının kutusunu belirler. Böylece $1, 2, \dots, 100$ kartlarının kutuları döngüyü izler ve yerleştirme, kalanlara göre olan altı yerleştirmeden biridir.
 
-Durum 2: her değişim için üçüncü kutuda 2'den 99'a kadar hiçbir kart yoktur. 2'den 99'a kadar iki kartın farklı kutularda olduğunu varsayalım. O zaman $2 \le t < t + 1 \le 99$ olan bir $t, t + 1$ değişimi vardır, diyelim $X$'ten $Y$'ye, ve üçüncü kutu $Z$, $\{1, 100\}$ kümesinin bir alt kümesidir. 1 kartı $Z$ kutusundaysa 1 ve 2 kartları bir değişim oluşturur ve onun üçüncü kutusunda $t$ ya da $t + 1$ vardır, yani 2 ile 99 arasında bir kart. 100 kartı $Z$ kutusundaysa 99 ve 100 kartları aynı sorunla bir değişim oluşturur. İkisi de Durum 2 ile çelişir. Bu yüzden 2'den 99'a kadar kartlar tek bir kutudadır. Öteki iki kutu boş değildir ve yalnızca 1-100 kartlarını kullanır, yani biri 1'i, öbürü 100'ü tutar. Bu, ikinci ailenin altı yerleştirmesinden biridir.
+Durum 2: her değişim için üçüncü kutuda 2'den 99'a kadar hiçbir kart yoktur. 2'den 99'a kadar iki kartın farklı kutularda olduğunu varsayalım. O zaman $2 \le t < t + 1 \le 99$ olan bir $t, t + 1$ değişimi vardır, diyelim $X$'ten $Y$'ye, ve üçüncü kutu $Z$, $\{1, 100\}$ kümesinin bir alt kümesidir. 1 kartı $Z$ kutusundaysa 1 ve 2 kartları bir değişim oluşturur ve onun üçüncü kutusunda $t$ ya da $t + 1$ vardır, yani 2'den 99'a kadar olan kartlardan biri. 100 kartı $Z$ kutusundaysa 99 ve 100 kartları aynı sorunla bir değişim oluşturur. İkisi de Durum 2 ile çelişir. Bu yüzden 2'den 99'a kadar kartlar tek bir kutudadır. Öteki iki kutu boş değildir ve yalnızca 1 ve 100 kartlarını kullanır, yani biri 1'i, öbürü 100'ü tutar. Bu, ikinci ailenin altı yerleştirmesinden biridir.
 :::
 
 ::: check chk:cons-algorithms
 1. Yalnızca tür 1 hamlelerle $B_6$ kutusu neden hiçbir zaman 63'ten çok madenî para tutamaz?
-2. @lem:cons-double lemmasını $a = 2$ için izleyin ve durumları sıralayın.
+2. @lem:cons-double lemmasını $a = 2$ için izleyin ve durumları listeleyin.
 3. Kalanlara göre yerleştirmede 100 toplamı hangi kutu ikilisini söyler?
-4. @prop:cons-magician önermesinin ispatındaki Durum 1'de $z - 1$, $z$ ve $z + 1$ kartlarının kutuları neden hep farklıdır?
+4. @prop:cons-magician önermesinin ispatındaki Durum 1'de $z - 1$, $z$ ve $z + 1$ kartlarının kutuları neden birbirinden farklıdır?
 :::

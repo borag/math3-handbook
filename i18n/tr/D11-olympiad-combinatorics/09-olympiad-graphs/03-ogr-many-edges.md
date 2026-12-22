@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir çizgedeki üçgen, her ikisi birbirine bağlı üç köşeden oluşan kümedir. Pek çok olimpiyat problemi, yeterince tanışıklığı olan bir grubun içinde birbirini tanıyan üç kişinin bulunduğunu söyler. Bölüm 6, bu türden temel sınırı iki yoldan sayma ile ispatladı (@ex:dbc-mantel). Bu kısım sınırı bu kez tümevarımla yeniden ispatlar, sonra fazla ayrıtların kaç üçgen zorladığını sayar.
+Bir çizgedeki üçgen, herhangi ikisi birbirine bağlı üç köşeden oluşan kümedir. Pek çok olimpiyat problemi, yeterince tanışıklığı olan bir grubun içinde hepsi birbirini tanıyan üç kişinin bulunduğunu söyler. Bölüm 6, bu türden temel sınırı iki yoldan sayma ile ispatladı (@ex:dbc-mantel). Bu kısım sınırı bu kez tümevarımla yeniden ispatlar, sonra fazla ayrıtların kaç üçgen zorladığını sayar.
 
 ## Tümevarımla Mantel sınırı
 
@@ -30,7 +30,7 @@ $$ e \le \frac{(n - 2)^2}{4} + n - 1 = \frac{n^2 - 4n + 4 + 4n - 4}{4} = \frac{n
 Solda: $16 = 8^2/4$ ayrıtlı ve üçgensiz $K_{4,4}$ tam iki parçalı çizgesi. Üst yanın içine eklenen bir ayrıt daha (kesikli çizgi) renkli bir üçgen oluşturur. Sağda: sekiz köşeli ve üçgensiz bir çizgede bir $uv$ ayrıtı. Hiçbir köşe hem $u$'ya hem de $v$'ye bağlı değildir, bu yüzden $\deg(u) + \deg(v) \le 8$ olur. Burada toplam 7'dir.
 :::
 
-Mantel sınırı 1907'de ispatladı. Üçgen yerine $r$ köşeli bir [[clique|klik]] için ekstremal çizgeler köşeleri $r - 1$ hemen hemen eşit parçaya böler ve farklı parçalardaki her iki köşeyi birleştirir. Bu, D3 Bölüm 8'in konusu olan Turán teoremidir ve @exr:ogr-k4-free, $r = 4$ durumunu ele alır.
+Mantel sınırı 1907'de ispatladı. Üçgen yerine $r$ köşeli bir [[clique|klik]] için ekstremal çizgeler köşeleri $r - 1$ hemen hemen eşit parçaya böler ve farklı parçalardaki herhangi iki köşeyi birleştirir. Bu, D3 Bölüm 8'in konusu olan Turán teoremidir ve @exr:ogr-k4-free, $r = 4$ durumunu ele alır.
 
 ## Üçgenleri saymak
 
@@ -55,7 +55,7 @@ $m \le n^2/4$ için sınır hiçbir şey söylemez ve bu, $K_{n/2, n/2}$ ile uyu
 ::: example ex:ogr-ten-people (On kişi, 26 arkadaşlık)
 10 kişilik bir grupta 26 arkadaş ikilisi var. O zaman @eq:ogr-many-triangles şunu verir:
 $$ t \ge \frac{26 \cdot (104 - 100)}{30} = \frac{104}{30} > 3 , $$
-yani içindeki her iki kişinin arkadaş olduğu en az dört üçlü vardır. $n^2/4 = 25$ sınırı yalnızca bir tanesini güvence eder.
+yani içindeki herhangi iki kişinin arkadaş olduğu en az dört üçlü vardır. $n^2/4 = 25$ sınırı yalnızca bir tanesini güvence eder.
 :::
 
 Sınır her zaman keskin değildir ama bazı çizgeler için keskindir. Her ayrıtı tam olarak $2d - n$ üçgen içinde bulunan bir [[regular-graph|düzenli çizge]] sınıra ulaşır, çünkü o zaman ispattaki iki eşitsizliğin ikisi de eşitliktir. $K_n$ tam çizgesi bir örnektir: $m = \binom{n}{2}$, $d = n - 1$ ve sınır, üçgenlerinin sayısı olan $\binom{n}{3}$'ü verir. Daha keskin bir sayım @exr:ogr-rademacher alıştırmasının konusudur.

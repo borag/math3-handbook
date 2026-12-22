@@ -21,7 +21,7 @@ $n \ge 2$ olsun. O zaman genel konumdaki $n$ doğru düzlemi tam olarak $2n$ sı
 
 Çemberin dışında doğrular, birbirini kesmeyen $2n$ ışın olur. Bu ışınlar dışarıyı, her yayın ötesinde bir tane olmak üzere $2n$ parçaya böler ve her parça tek bir bölgenin içinde kalır. Sınırlı bir bölge, köşeleri kesişim noktaları olan dışbükey bir çokgendir. Bu yüzden çemberin içinde kalır ve hiçbir parçayı içermez. Sınırsız bir bölge çemberin içine sığmaz, bu yüzden en az bir parça içerir.
 
-Birbirinden farklı iki parça $A$ ve $B$, farklı bölgelerde yer alır. Doğruların uçları, $A$'dan $B$'ye giden yay üzerindekiler ve $B$'den $A$'ya giden yay üzerindekiler olarak ayrılır ve iki küme de boş değildir. Her doğrunun iki ucunun da bu iki yaydan birinin üzerinde olduğunu varsayın. O zaman iki ucu birinci yay üzerinde olan bir doğru ile iki ucu ikinci yay üzerinde olan bir doğru çemberin içinde kesişmez. Demek ki bir doğrunun her yayda birer ucu vardır. Bu doğru $A$'yı $B$'den ayırır.
+Birbirinden farklı iki parça $A$ ve $B$, farklı bölgelerde yer alır. Doğruların uçları, $A$'dan $B$'ye giden yay üzerindekiler ve $B$'den $A$'ya giden yay üzerindekiler olarak ayrılır ve iki küme de boş değildir. Her doğrunun iki ucunun da bu iki yaydan birinin üzerinde olduğunu varsayın. O zaman iki ucu birinci yay üzerinde olan bir doğru ile iki ucu ikinci yay üzerinde olan bir doğru çemberin içinde kesişmezdi. Demek ki bir doğrunun her yayda birer ucu vardır. Bu doğru $A$'yı $B$'den ayırır.
 
 Böylece her parça için bir tane olmak üzere tam olarak $2n$ sınırsız bölge vardır ve sınırlı bölgelerin sayısı
 $$1 + \frac{n(n+1)}{2} - 2n = \frac{n^2 - 3n + 2}{2} = \binom{n-1}{2}.$$
@@ -58,7 +58,7 @@ $n \ge 1$ olsun. Genel konumdaki $n$ kırmızı ve $n + 1$ mavi noktadan oluşan
 ::: proof
 Önce $n$ doğru bulalım. Her kırmızı noktanın her mavi noktadan en az bir doğruyla ayrıldığından emin olmak yeterlidir. İki kırmızı nokta $A$ ve $B$, @lem:cgeo-strip içindeki iki doğruyu alırsa $A$ ve $B$ şeridin içinde kalır ve her mavi nokta onun dışında kalır. Bu durumda iki doğrudan biri, $A$ ve $B$'nin her birini her mavi noktadan ayırır. Renkler değiştirilince de aynısı geçerlidir.
 
-$n$ çiftse kırmızı noktaları $\frac{n}{2}$ ikiliye ayırın ve her ikiliye kendi şeridini verin. Bu, $n$ doğru kullanır. $n$ tekse örtünün köşelerine bakın. $2n + 1 \ge 3$ nokta bir doğru üzerinde olmadığı için en az üç köşe vardır.
+$n$ çiftse kırmızı noktaları $\frac{n}{2}$ ikiliye ayırın ve her ikiliye kendi şeridini verin. Bu, $n$ doğru kullanır. $n$ tek sayıysa örtünün köşelerine bakın. $2n + 1 \ge 3$ nokta bir doğru üzerinde olmadığı için en az üç köşe vardır.
 
 - Bir $C$ köşesi kırmızıdır. $C$'den geçen ve diğer bütün noktaları bir yanında bırakan bir doğru vardır. Onu diğer noktalara doğru biraz kaydırın. Artık $C$'yi diğer bütün noktalardan ayırır. Diğer $n - 1$ kırmızı noktayı ikililere ayırın ve her ikiliye kendi şeridini verin. Bu, $1 + (n - 1) = n$ doğru kullanır.
 - Bütün köşeler mavidir. Örtünün komşu iki köşesi $B_1$ ve $B_2$'yi alın. Diğer bütün noktalar $B_1 B_2$ doğrusunun bir yanında kalır. Doğruyu onlara doğru biraz kaydırın, böylece $B_1$ ve $B_2$'yi geri kalandan ayırır. Diğer $n - 1$ mavi noktayı ikililere ayırın ve her ikiliye kendi şeridini verin. Yine $n$ doğru kullanılır.
@@ -72,7 +72,7 @@ Her durumda her kırmızı nokta her mavi noktadan ayrılır, bu yüzden bu $n$ 
 Kırmızı noktalar dolu, mavi noktalar boş noktalarla gösterilmiştir. Solda: bir çember üzerinde üç kırmızı ve dört mavi nokta. Çemberin çevresinde renk altı kez değişir ve her doğru altı yaydan en çok ikisini keser, bu yüzden üç doğru gerekir. Her biri bir kırmızı noktayı ayıran üç doğru yeterlidir. Sağda: iki kırmızı nokta $A$ ve $B$ için @lem:cgeo-strip içindeki şerit.
 :::
 
-İspatın iki yarısı farklı biçimdedir. Alt sınır bir sayımdır: çember üzerindeki konfigürasyonda doğru gerektiren $2n$ yer vardır ve her doğru bunlardan en çok ikisine hizmet eder. Üst sınır bir yapıdır ve tek $n$ için örtü, tek bir doğrunun ayırabileceği bir nokta ya da bir nokta ikilisi sağlar.
+İspatın iki yarısı farklı biçimdedir. Alt sınır bir sayımdır: çember üzerindeki konfigürasyonda doğru gerektiren $2n$ yer vardır ve her doğru bunlardan en çok ikisine hizmet eder. Üst sınır bir yapıdır ve $n$ tek sayı olduğunda örtü, tek bir doğrunun ayırabileceği bir nokta ya da bir nokta ikilisi sağlar.
 
 ::: check chk:cgeo-lines
 1. Genel konumdaki 5 doğru düzlemi kaç bölgeye ayırır? Bunlardan kaçı sınırlıdır?

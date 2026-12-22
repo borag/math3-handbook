@@ -31,11 +31,11 @@ $a = (1, 2, 3, 4)$ için, $1, 2, 3, 4$ sayılarının tüm $c$ sıralamaları ü
 :::
 
 ::: exercise exr:xtr-descent-three {level=2}
-$x^2 + y^2 = 3z^2$ denkleminin, $x = y = z = 0$ dışında tam sayılarda çözümü olmadığını gösterin. (3 modülünde karelere bakın ve $\lvert z \rvert$ pozitif değeri en küçük olan bir çözüm alın.)
+$x^2 + y^2 = 3z^2$ denkleminin, $x = y = z = 0$ dışında tam sayılarda çözümü olmadığını gösterin. (3 modülünde karelere bakın ve $\lvert z \rvert$ değeri pozitif ve en küçük olan bir çözüm alın.)
 :::
 
 ::: exercise exr:xtr-sqrt-three {level=2}
-$\sqrt3$ sayısının irrasyonel olduğunu Kısım 4'teki gibi bir inişle ispatlayın: $\sqrt3 = a/b$ eşitliğinden, paydası daha küçük pozitif olan, $\sqrt3$ için bir kesir kurun.
+$\sqrt3$ sayısının irrasyonel olduğunu Kısım 4'teki gibi bir inişle ispatlayın: $\sqrt3 = a/b$ eşitliğinden, $\sqrt3$ için, paydası daha küçük bir pozitif sayı olan bir kesir kurun.
 :::
 
 ::: exercise exr:xtr-pie-five {level=2}
@@ -55,7 +55,7 @@ $m \times n$ bir tahtanın her karesinde bir gerçek sayı var. Tahtanın kenar�
 :::
 
 ::: exercise exr:xtr-matching-code {level=2 compute=true}
-examples/D11/uncross programını kullanın. $n$ 3 ile 7 arasında olmak üzere, rastgele $n$ kırmızı ve $n$ mavi noktadan oluşan kümeler için, rastgele bir eşlemeden başlayan kesişme giderme sürecinin ne sıklıkla uzunluğu en küçük olan eşlemede durduğunu bulun. Karşılaştığınız en büyük takas sayısını da bulun.
+examples/D11/uncross programını kullanın. $n$ sayısının 3'ten 7'ye kadar olan değerleri için, rastgele $n$ kırmızı ve $n$ mavi noktadan oluşan kümeler için, rastgele bir eşlemeden başlayan kesişme giderme sürecinin ne sıklıkla uzunluğu en küçük olan eşlemede durduğunu bulun. Karşılaştığınız en büyük takas sayısını da bulun.
 :::
 
 ::: exercise exr:xtr-lean {level=2 lean=true}

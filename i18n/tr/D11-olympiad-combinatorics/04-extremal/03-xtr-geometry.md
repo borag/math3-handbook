@@ -11,7 +11,7 @@ Düzlemde sonlu bir nokta kümesi, sonlu sayıda ikili, üçgen ve doğru verir.
 ## En yakın çift
 
 ::: example ex:xtr-pie (Pasta savaşı)
-Bir tarlada tek sayıda insan duruyor ve her iki kişi arasındaki uzaklıklar birbirinden farklı. Bir işaretle her kişi, kendine en yakın kişiye bir pasta atıyor. En az bir kişinin pastayla vurulmadığını gösterin.
+Bir tarlada tek sayıda insan duruyor ve herhangi iki kişi arasındaki uzaklıkların hepsi birbirinden farklı. Bir işaretle her kişi, kendine en yakın kişiye bir pasta atıyor. En az bir kişinin pastayla vurulmadığını gösterin.
 :::
 
 Bunu, tek sayı olan insan sayısı $n$ üzerinden tümevarımla ispatlarız. $n = 1$ için kimse pasta atmaz ve tarladaki tek kişi kuru kalır. $n \ge 3$ olsun ve $A$ ile $B$, bütün uzaklıkların en küçüğünde duran en yakın çift olsun. O zaman $B$, $A$'ya en yakındır ve $A$ da $B$'ye en yakındır. Bu yüzden $A$ ve $B$ birbirine pasta atar. İki durum vardır.
@@ -51,7 +51,7 @@ Buradaki eşitsizlik $|QA| < |PA|$ olmasından gelir. Sonuç olarak $d(B, m) < |
 Kelly ispatının adımı. Solda: $\ell$ doğrusu $C$, $B$, $A$ olmak üzere üç nokta içeriyor ve $B$, ayak $Q$ ile $A$ arasında. Sağda: $B$, ayak $Q$'dur. İki panelde de $B$'den $m = PA$ doğrusuna olan uzaklık $|PQ|$'dan küçüktür.
 :::
 
-İspat gerçek düzlemin iki olgusunu kullandı: uzaklık ve bir doğru üzerindeki noktaların sırası. İkinci olgu, $Q$'nun bir yanında iki nokta bulmamızı sağladı. İkisi de gereklidir. Karmaşık sayılar düzleminde dokuz nokta vardır ve bunlardan ikisinden geçen her doğru üçüncüyü de içerir, @exr:xtr-hesse. Yani teorem gerçek sayılara ait bir olgudur ve hiçbir ispat gerçek sayılardan kaçamaz.
+İspat gerçek düzlemin iki olgusunu kullandı: uzaklık ve bir doğru üzerindeki noktaların sırası. İkinci olgu, $Q$'nun bir yanında iki nokta bulmamızı sağladı. İkisi de gereklidir. Karmaşık sayılar düzleminde dokuz nokta vardır ve bunlardan ikisinden geçen her doğru bir üçüncüsünü de içerir, @exr:xtr-hesse. Yani teorem gerçek sayılara ait bir olgudur ve hiçbir ispat gerçek sayılardan kaçamaz.
 
 Teoremin de Bruijn ve Erdős'e ait bir sayma biçimi vardır. Hepsi aynı doğru üzerinde olmayan $n \ge 3$ noktalı bir küme en az $n$ doğru belirler. İspat tümevarımladır ve adım, bir sıradan doğrunun bir noktasını kaldırır, @exr:xtr-de-bruijn-erdos.
 

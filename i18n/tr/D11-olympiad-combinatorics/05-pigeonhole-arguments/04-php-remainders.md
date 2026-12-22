@@ -38,7 +38,7 @@ Yedi tam sayı alın. Bunların herhangi üçü arasında, $n = 2$ durumuna gör
 $n = 4$ durumundaki eşleştirme, kalanların yerine üslerin paritelerinin geçtiği 1985 tarihli bir problemi de çözer.
 
 ::: proposition prop:php-fourth-power (IMO 1985, Problem 4)
-$M$, hiçbirinin 26'dan büyük bir asal böleni olmayan 1985 farklı pozitif tam sayıdan oluşan bir küme olsun. O zaman $M$'nin, çarpımı bir tam sayının dördüncü kuvveti olan dört farklı elemanı vardır [@imo1985].
+$M$, hiçbirinin 26'dan büyük bir asal böleni olmayan, birbirinden farklı 1985 pozitif tam sayıdan oluşan bir küme olsun. O zaman $M$'nin, çarpımı bir tam sayının dördüncü kuvveti olan, birbirinden farklı dört elemanı vardır [@imo1985].
 :::
 
 26'ya kadar olan asallar $2, 3, 5, 7, 11, 13, 17, 19, 23$'tür, yani dokuz asaldır. Bu yüzden $M$'nin her elemanı, $e_1, \dots, e_9$ doğal sayıları için $2^{e_1} 3^{e_2} \cdots 23^{e_9}$ biçimindedir. Bir elemanın parite vektörü, $e_1, \dots, e_9$ sayılarının paritelerinin listesidir; 0 ya da 1 olan dokuz basamaklık bir listedir. $2^9 = 512$ parite vektörü vardır. Parite vektörü aynı olan iki sayının çarpımının üsleri çifttir ve bu çarpım bir karedir.

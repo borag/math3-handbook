@@ -21,7 +21,7 @@ Solda: 1'den 5'e kadar olan sayılar iki renkte. 1 ve 4 turuncu, 2, 3 ve 5 mavid
 ## 1978 derneği
 
 ::: proposition prop:php-society (IMO 1978, Problem 6)
-Uluslararası bir derneğin üyeleri altı farklı ülkeden gelmektedir. Üye listesinde $1, 2, \dots, 1978$ diye numaralanmış 1978 isim vardır. O zaman bir üyenin numarası, kendi ülkesinden iki üyenin numaralarının toplamıdır ya da kendi ülkesinden bir üyenin numarasının iki katıdır [@imo1978].
+Uluslararası bir derneğin üyeleri altı farklı ülkeden gelmektedir. Üye listesinde $1, 2, \dots, 1978$ diye numaralanmış 1978 isim vardır. O zaman öyle bir üye vardır ki numarası, kendi ülkesinden iki üyenin numaralarının toplamıdır ya da kendi ülkesinden bir üyenin numarasının iki katıdır [@imo1978].
 :::
 
 1'den 1978'e kadar her sayıyı, üyesinin ülkesine göre boyayın. Aynı renkte $x$, $y$ ve $x + y$ sayılarını istiyoruz ve $x = y$ olabilir. $0, 1, \dots, 1978$ diye 1979 köşe üzerinde bir tam çizge kurun ve $\{i, j\}$ ayrıtını $\lvert i - j \rvert$ numaralı üyenin ülkesine göre boyayın. Farklar hilesine göre, üç ayrıtı aynı renkte olan bir üçgen problemi çözer. Bu yüzden, ayrıtları 6 renkte olan 1979 köşe arasında böyle bir üçgen bulmak yeter.

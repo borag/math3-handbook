@@ -23,7 +23,7 @@ Kenarı 1 olan bir karenin içinde elli bir nokta var ve bunlardan hiçbir üç�
 :::
 
 ::: exercise exr:php-schur-three {level=1}
-Bir derneğin üyeleri üç ülkedendir ve üyeler $1, 2, \dots, 16$ ile numaralanmıştır. (a) @prop:php-society ispatını izleyerek, bir üyenin numarasının, kendi ülkesinden iki üyenin numaralarının toplamı ya da bir üyenin numarasının iki katı olduğunu gösterin. (b) D1 Bölüm 14'teki $\{1, 4, 10, 13\}$, $\{2, 3, 11, 12\}$ ve $\{5, 6, 7, 8, 9\}$ sınıflarıyla yapılan boyamayı kullanarak 13 üyenin yetmediğini gösterin.
+Bir derneğin üyeleri üç ülkedendir ve üyeler $1, 2, \dots, 16$ ile numaralanmıştır. (a) @prop:php-society ispatını izleyerek, numarası, kendi ülkesinden iki üyenin numaralarının toplamı ya da kendi ülkesinden bir üyenin numarasının iki katı olan bir üye bulunduğunu gösterin. (b) D1 Bölüm 14'teki $\{1, 4, 10, 13\}$, $\{2, 3, 11, 12\}$ ve $\{5, 6, 7, 8, 9\}$ sınıflarıyla yapılan boyamayı kullanarak 13 üyenin yetmediğini gösterin.
 :::
 
 ::: exercise exr:php-cycle-small {level=1}
@@ -31,11 +31,11 @@ Bir derneğin üyeleri üç ülkedendir ve üyeler $1, 2, \dots, 16$ ile numaral
 :::
 
 ::: exercise exr:php-cycle-count {level=2}
-@lem:php-cycle kullanarak, $n + 1$ tane $+1$ ve $n$ tane $-1$ terimi olan ve tüm kısmi toplamları pozitif olan dizilerin sayısını bulun. Bunların $\frac{1}{2n+1} \binom{2n+1}{n}$ tane olduğunu gösterin ve $n = 2$ için hepsini listeleyin. (Önce böyle bir dizinin $2n + 1$ kaydırmasının hepsinin birbirinden farklı olduğunu gösterin.)
+@lem:php-cycle kullanarak, $n + 1$ tane $+1$ ve $n$ tane $-1$ terimi olan ve tüm kısmi toplamları pozitif olan dizilerin sayısını bulun. Bunların $\frac{1}{2n+1} \binom{2n+1}{n}$ tane olduğunu gösterin ve $n = 2$ için hepsini listeleyin. (Önce böyle bir dizinin $2n + 1$ döndürmesinin hepsinin birbirinden farklı olduğunu gösterin.)
 :::
 
 ::: exercise exr:php-distinct-sums {level=2}
-$n$ pozitif tam sayının $2^n$ alt kümesi olsun ve bu alt kümelerin toplamları birbirinden farklı olsun. Boş küme toplamı 0 olarak sayılır. Sayıların en büyüğünün en az $(2^n - 1)/n$ olduğunu gösterin. Buradan @prop:php-equal-sums önermesini yeniden çıkarın ve sınırı Kısım 1'deki sekiz sayıyla kontrol edin.
+$n$ pozitif tam sayının $2^n$ alt kümesi olsun ve bu alt kümelerin toplamları birbirinden farklı olsun. Boş küme de 0 toplamıyla sayılır. Sayıların en büyüğünün en az $(2^n - 1)/n$ olduğunu gösterin. Buradan @prop:php-equal-sums önermesini yeniden çıkarın ve sınırı Kısım 1'deki sekiz sayıyla kontrol edin.
 :::
 
 ::: exercise exr:php-egz-six {level=2}
@@ -59,7 +59,7 @@ examples/D11/subsetsum testini, @ex:pig-equal-sums içindeki gibi $1, 2, \dots, 
 :::
 
 ::: exercise exr:php-imo2001-p4 {level=3}
-$n$, 1'den büyük bir tek tam sayı olsun ve $k_1, k_2, \dots, k_n$ verilen tam sayılar olsun. $1, 2, \dots, n$ sayılarının $n!$ permütasyonunun her biri $a = (a_1, a_2, \dots, a_n)$ için $S(a) = k_1 a_1 + k_2 a_2 + \dots + k_n a_n$ olsun. $n!$ sayısının $S(b) - S(c)$ farkını böldüğü iki $b \ne c$ permütasyonu bulunduğunu ispatlayın. Bu, IMO 2001'in 4. problemidir [@imo2001].
+$n$ tek sayı ve $n > 1$ olsun ve $k_1, k_2, \dots, k_n$ verilen tam sayılar olsun. $1, 2, \dots, n$ sayılarının $n!$ permütasyonunun her biri $a = (a_1, a_2, \dots, a_n)$ için $S(a) = k_1 a_1 + k_2 a_2 + \dots + k_n a_n$ olsun. $n!$ sayısının $S(b) - S(c)$ farkını böldüğü iki $b \ne c$ permütasyonu bulunduğunu ispatlayın. Bu, IMO 2001'in 4. problemidir [@imo2001].
 :::
 
 ::: exercise exr:php-egz-product {level=3}
@@ -77,7 +77,7 @@ koşulunu sağlayan $x$ ve $y$ gibi iki sayı bulunduğunu gösterin. (Her sayı
 :::
 
 ::: exercise exr:php-board-n {level=3}
-$1, 2, \dots, n^2$ sayıları $n \ge 2$ olmak üzere $n \times n$ bir tahtaya yazılmıştır. Ortak kenarı olan iki karenin içindeki sayıların farkının en az $n$ olduğunu ve $n$ yerine $n + 1$ konamayacağını gösterin. (Sayıları tahtaya artan sırayla birer birer yazın ve bir satırın ya da bir sütunun ilk kez dolduğu anda durun.)
+$1, 2, \dots, n^2$ sayıları $n \ge 2$ olmak üzere $n \times n$ bir tahtaya yazılmıştır. Ortak kenarı olan ve içlerindeki sayıların farkı en az $n$ olan iki kare bulunduğunu ve $n$ yerine $n + 1$ konamayacağını gösterin. (Sayıları tahtaya artan sırayla birer birer yazın ve bir satırın ya da bir sütunun ilk kez dolduğu anda durun.)
 :::
 
 ::: exercise exr:php-dirichlet-minkowski {level=3}

@@ -47,7 +47,7 @@ Terazi probleminde $1, 2, \dots, 2^{n-1}$ ağırlıklarının yerleştirilme sı
 :::
 
 ::: exercise exr:atk-bachet-general {level=2}
-İki oyuncu 0'dan başlar ve sırayla bir toplama 1 ile $k$ arasında bir tam sayı ekler. $N$'yi söyleyen oyuncu kazanır. İlk oyuncunun kazanmayı ancak ve ancak $k + 1$, $N$'yi bölmüyorsa garantileyebildiğini gösterin ve her durumda kazananın stratejisini anlatın.
+İki oyuncu 0'dan başlar ve sırayla bir toplama 1'den $k$'ye kadar (1 ve $k$ dahil) bir tam sayı ekler. $N$'yi söyleyen oyuncu kazanır. İlk oyuncunun kazanmayı ancak ve ancak $k + 1$, $N$'yi bölmüyorsa garantileyebildiğini gösterin ve her durumda kazananın stratejisini anlatın.
 :::
 
 ::: exercise exr:atk-induction-gap {level=2}
@@ -101,16 +101,16 @@ $\{1, 2, \dots, n\}$ kümesinin toplamları eşit olan üç kümeye ayrılabildi
 :::
 
 ::: exercise exr:atk-circle-multiplicity {level=3}
-@lem:atk-chords içindeki “hiçbir üç kiriş aynı noktadan geçmez” koşulunu kaldırın. Bir çemberin $m$ kirişi çizilmiş olsun ve dairenin içinde iki ya da daha fazla kirişin buluştuğu her $P$ noktası için $k_P$, $P$'den geçen kiriş sayısı olsun.
+@lem:atk-chords içindeki “hiçbir üç kiriş aynı noktadan geçmez” koşulunu kaldırın. Bir çemberin $m$ kirişi çizilmiş olsun ve diskin içinde iki ya da daha fazla kirişin buluştuğu her $P$ noktası için $k_P$, $P$'den geçen kiriş sayısı olsun.
 
-1. Kirişlerin daireyi $1 + m + \sum_P (k_P - 1)$ bölgeye ayırdığını gösterin.
+1. Kirişlerin diski $1 + m + \sum_P (k_P - 1)$ bölgeye ayırdığını gösterin.
 2. Bunu @fig:atk-circle-six içindeki düzgün altıgene uygulayın ve 30 sayısını doğrulayın.
 :::
 
 ::: exercise exr:atk-circle-polynomial {level=3}
 1. $n \ge 1$ için $1 + \binom{n}{2} + \binom{n}{4} = \binom{n-1}{0} + \binom{n-1}{1} + \binom{n-1}{2} + \binom{n-1}{3} + \binom{n-1}{4}$ olduğunu gösterin.
 2. $n \le 5$ için $R(n) = 2^{n-1}$ ve $n \ge 6$ için $R(n) < 2^{n-1}$ olduğunu çıkarın.
-3. $n = 1, 2, 3, 4, 5$ için $1, 2, 4, 8, 16$ değerlerini alan ve derecesi en çok 4 olan her $n$ polinomunun $R(n)$ olduğunu gösterin. Yani beş değere uyan basit kurallar arasında doğru cevap, yanlış cevap kadar doğaldır.
+3. $n = 1, 2, 3, 4, 5$ için $1, 2, 4, 8, 16$ değerlerini alan, $n$ cinsinden ve derecesi en çok 4 olan yalnızca bir polinom bulunduğunu ve bunun $R(n)$ olduğunu gösterin. Yani beş değere uyan basit kurallar arasında doğru cevap, yanlış cevap kadar doğaldır.
 :::
 
 ::: exercise exr:atk-no-prime-polynomial {level=3}
@@ -127,4 +127,4 @@ $n \ge 1$ için $f(1) = \alpha$, $f(2n) = 2f(n) + \beta$ ve $f(2n + 1) = 2f(n) +
 - $R(n)$ tablosu pek çok kişiyi yanılttı, $J(n)$ tablosu yanıltmadı. Herhangi bir ispattan önce bir örüntüye ötekinden daha çok güvenmenizi neyin sağlayabileceğini tartışın: eleman sayısı, örüntünün arkasındaki bir gerekçe ya da yeni bir elemanda yapılan bir deneme.
 - Kısım 6, bir jürinin yalnızca sayfayı okuduğunu söyler. Yazılı bir çözümü bir arkadaşınızla değiş tokuş edin, birbirinizin çözümünü bir jüri gibi okuyun ve gerekçesi olmayan her adımı işaretleyin.
 - El sıkışma bulmacasını onu görmemiş birine öğretin. Önce on dakika denemesine izin verin. Sonra onu yalnızca sorularla, Kısım 1'deki sırayla cevaba götürün: verilen nedir, cevap hangi biçimi alır ve uç cevaplar bize ne söyler.
-- Küçük bir proje: bir çember üzerinde $n$ rastgele nokta çizen, bölgeleri `examples/D11/smallcases` içindeki `CircleRegions` ile sayan ve sayıyı $1 + \binom{n}{2} + \binom{n}{4}$ ile karşılaştıran bir program yazın. Sonra noktaları düzgün bir $n$-genin köşelerine koyun ve $n = 6$ ile $12$ arasında kaç bölgenin kaybolduğunu gösteren bir tablo yapın.
+- Küçük bir proje: bir çember üzerinde $n$ rastgele nokta çizen, bölgeleri `examples/D11/smallcases` içindeki `CircleRegions` ile sayan ve sayıyı $1 + \binom{n}{2} + \binom{n}{4}$ ile karşılaştıran bir program yazın. Sonra noktaları düzgün bir $n$-genin köşelerine koyun ve $n$ sayısının 6'dan 12'ye kadar olan değerleri için kaç bölgenin kaybolduğunu gösteren bir tablo yapın.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Çokgen, kenarları denen doğru parçalarından oluşan kapalı bir yoldur. İki kenar yalnızca komşu olduklarında ve yalnızca ortak köşelerinde buluşur. Çokgenler için Jordan eğri teoremi (@thm:col-jordan) gereğince bir çokgenin bir içi ve bir dışı vardır. Bir çokgenin köşegeni, iki köşe arasındaki ve iki ucu dışında çokgenin içinde kalan bir doğru parçasıdır. Dışbükey çokgenler kolay durumdur: orada komşu olmayan iki köşe arasındaki her doğru parçası bir köşegendir. Genel durumda bu doğru parçalarının çoğu çokgenin dışına çıkar.
+Çokgen, kenarları denen doğru parçalarından oluşan kapalı bir yoldur. İki kenar yalnızca komşu olduklarında ve yalnızca ortak köşelerinde buluşur. Çokgenler için Jordan eğri teoremi (@thm:col-jordan) gereğince bir çokgenin bir içi ve bir dışı vardır. Bir çokgenin köşegeni, iki köşe arasındaki ve iki ucu dışında çokgenin içinde kalan bir doğru parçasıdır. Dışbükey çokgenler kolay durumdur: orada komşu olmayan iki köşe arasındaki her doğru parçası bir köşegendir. Genel durumda bu doğru parçalarının birçoğu çokgenin dışına çıkar.
 
 ## Her çokgenin bir köşegeni vardır
 
@@ -17,7 +17,7 @@ $n \ge 4$ köşeli her çokgenin bir köşegeni vardır.
 ::: proof
 $v$, $x$-koordinatı en küçük olan köşe olsun. Bu özellikte birden çok köşe varsa $y$-koordinatı en küçük olanı alın. Bütün çokgen, $v$ üzerinden geçen düşey doğrunun sağındadır ya da doğrunun üzerindedir. Bu yüzden çokgenin $v$ köşesindeki açısı $180°$'den küçüktür. $u$ ve $w$, $v$'nin komşuları olsun. $v$'nin yakınında $uvw$ üçgeni çokgenin içinde kalır.
 
-$u$, $v$, $w$ dışında hiçbir köşe $uvw$ üçgeninin içinde değilse hiçbir kenar üçgenin içinde bitmeden üçgene giremez ve $uw$ bir köşegendir. Değilse üçgenin içindeki köşeler arasından $uw$ doğrusuna olabildiğince uzak olan bir $x$ köşesi alın. $x$ üzerinden geçen ve $uw$'ye paralel olan doğru, $v$ köşesinde daha küçük bir üçgen keser ve bu üçgenin kesin olarak içinde hiçbir köşe yoktur. $vx$ doğru parçasını $x$ dışındaki bir noktada kesen bir kenar, bu küçük üçgene paralel doğrudan girmek ve kesin olarak içindeki bir köşede bitmek zorunda kalırdı. Böyle bir köşe yoktur. Demek ki $vx$ hiçbir kenarı kesmez, $v$'de içeriye doğru başlar ve bir köşegendir.
+$u$, $v$, $w$ dışında hiçbir köşe $uvw$ üçgeninin içinde değilse hiçbir kenar üçgenin içinde bitmeden üçgene giremez ve $uw$ bir köşegendir. Değilse üçgenin içindeki köşeler arasından $uw$ doğrusuna olabildiğince uzak olan bir $x$ köşesi alın. $x$ üzerinden geçen ve $uw$'ye paralel olan doğru, $v$ köşesinde daha küçük bir üçgen ayırır ve bu üçgenin kesin olarak içinde hiçbir köşe yoktur. $vx$ doğru parçasını $x$ dışındaki bir noktada kesen bir kenar, bu küçük üçgene paralel doğrudan girmek ve kesin olarak içindeki bir köşede bitmek zorunda kalırdı. Böyle bir köşe yoktur. Demek ki $vx$ hiçbir kenarı kesmez, $v$'de içeriye doğru başlar ve bir köşegendir.
 :::
 
 @fig:cgeo-diagonal iki durumu da gösteriyor. İkinci durumda $uw$ köşegen olamaz, bu yüzden $x$'in seçimi önemlidir.
@@ -71,14 +71,14 @@ Solda: 11 köşeli bir çokgen, 8 köşegenle 9 üçgene ayrılmış. Köşeler 
 ## 2006 kenarlı çokgen
 
 ::: example ex:cgeo-imo2006 (IMO 2006, Problem 2)
-$P$ düzgün bir 2006 kenarlı çokgen olsun. $P$'nin bir köşegeninin uç noktaları $P$'nin sınırını, her biri $P$'nin tek sayıda kenarından oluşan iki parçaya ayırıyorsa bu köşegene iyi denir. $P$'nin kenarlarına da iyi denir. $P$'nin, $P$'nin iç bölgesinde ortak noktası olmayan 2003 köşegenle üçgenlere ayrıldığını varsayın. Böyle bir düzenlemede ortaya çıkabilecek, iki iyi kenarı olan ikizkenar üçgenlerin en büyük sayısını bulun.
+$P$ düzgün bir 2006 kenarlı çokgen olsun. $P$'nin bir köşegeninin uç noktaları $P$'nin sınırını, her biri $P$'nin tek sayıda kenarından oluşan iki parçaya ayırıyorsa bu köşegene iyi denir. $P$'nin kenarlarına da iyi denir. $P$'nin, hiçbir ikisinin $P$'nin iç bölgesinde ortak noktası olmayan 2003 köşegenle üçgenlere ayrıldığını varsayın. Böyle bir düzenlemede ortaya çıkabilecek, iki iyi kenarı olan ikizkenar üçgenlerin en büyük sayısını bulun.
 
 Bu, Ljubljana'da yapılan olimpiyatın 2. problemidir [@imo2006]. Cevap 1003'tür. Problemi $2m$ köşeli düzgün bir çokgen için çözeriz ve cevap $m$ olur.
 :::
 
 Düzgün bir $2m$ kenarlı çokgenin köşeleri bir çember üzerindedir. Ayrışımın bir üçgeninin köşeleri çokgenin köşelerinde olsun. Üç kenarı sınırı keser ve her kenar için, üçüncü köşeyi içermeyen sınır parçasındaki çokgen kenarlarını sayarız. Bu üç sayıya üçgenin $a$, $b$, $c$ yayları diyelim. O zaman $a + b + c = 2m$ olur.
 
-$a$ yaylı bir kenar sınırı $a$ ve $2m - a$ kenarlı parçalara böler ve bu sayıların tek ya da çift olması aynıdır. Bu yüzden kenar, ancak ve ancak $a$ tek ise iyidir. Üçgenin iki kenarı, ancak ve ancak yayları eşitse eşittir, çünkü bir çemberde yayları eşit olan kirişler eşittir ve $a = 2m - b$ olsaydı $c = 0$ olurdu. $a + b + c$ çift olduğu için ya hiçbir yay ya da tam olarak iki yay tektir. Yani bir üçgen ancak ve ancak iki yayı eşit ve tek ise iki iyi kenarlı bir ikizkenar üçgendir; böyle üçgenlere iyi-ikiz diyelim. O zaman üçüncü yay çifttir.
+$a$ yaylı bir kenar sınırı $a$ ve $2m - a$ kenarlı parçalara böler ve bu sayıların tek ya da çift olması aynıdır. Bu yüzden kenar, ancak ve ancak $a$ tek sayı ise iyidir. Üçgenin iki kenarı, ancak ve ancak yayları eşitse eşittir, çünkü bir çemberde yayları eşit olan kirişler eşittir ve $a = 2m - b$ olsaydı $c = 0$ olurdu. $a + b + c$ çift olduğu için ya hiçbir yay ya da tam olarak iki yay tek sayıdır. Yani bir üçgen ancak ve ancak iki yayı eşit ve tek sayı ise iki iyi kenarlı bir ikizkenar üçgendir; böyle üçgenlere iyi-ikiz diyelim. O zaman üçüncü yay çifttir.
 
 ::: lemma lem:cgeo-iso-region (Bir bölge için sınır)
 $AB$, ayrışımın bir kenarı ya da köşegeni olsun. $L$, $A$ ile $B$ arasındaki sınırın iki parçasından biri olsun ve $s$ kenarlı olsun, $s \le m$. O zaman ayrışımın en çok $s/2$ iyi-ikiz üçgeni, $AB$ ile $L$ arasındaki bölgede bulunur.
@@ -99,11 +99,11 @@ $O$ çokgenin merkezi olsun. $O$ ayrışımın bir köşegeni üzerindeyse bu k�
 
 Değilse $O$, ayrışımın $a$, $b$, $c$ yaylı bir $ABC$ üçgeninin içindedir. Bir çembere çizilmiş bir üçgen merkezi yalnızca her yayı çemberin yarısından küçükse içerir, yani $a, b, c < m$. Lemma, $ABC$'nin kenarlarının ötesindeki üç bölgeye uygulanır. $ABC$ iyi-ikiz ise, örneğin $a = b$ tek ve $c$ çift ise toplam en çok $\frac{a-1}{2} + \frac{b-1}{2} + \frac{c}{2} + 1 = m$ olur. Değilse toplam en çok $\frac{a + b + c}{2} = m$ olur.
 
-Örnek için köşeleri çokgenin çevresinde $P_0, P_1, \dots, P_{2m-1}$ diye numaralandırın. İndisleri $2m$ modunda alarak $P_{2i} P_{2i+2}$ biçimindeki $m$ köşegen, yayları 1, 1 ve $2m - 2$ olan $P_{2i} P_{2i+1} P_{2i+2}$ biçimindeki $m$ üçgeni keser. Her biri iyi-ikizdir. Geriye kalan $m$ kenarlı $P_0 P_2 \dots P_{2m-2}$ çokgenini $m - 3$ köşegen daha üçgenler. Bu, problemin istediği gibi toplam $2m - 3$ köşegen kullanır ve @fig:cgeo-2006 bunu $m = 6$ için gösterir.
+Örnek için köşeleri çokgenin çevresinde $P_0, P_1, \dots, P_{2m-1}$ diye numaralandırın. İndisleri $2m$ modunda alarak $P_{2i} P_{2i+2}$ biçimindeki $m$ köşegen, yayları 1, 1 ve $2m - 2$ olan $P_{2i} P_{2i+1} P_{2i+2}$ biçimindeki $m$ üçgeni çokgenden ayırır. Her biri iyi-ikizdir. Geriye kalan $m$ kenarlı $P_0 P_2 \dots P_{2m-2}$ çokgenini $m - 3$ köşegen daha üçgenler. Bu, problemin istediği gibi toplam $2m - 3$ köşegen kullanır ve @fig:cgeo-2006 bunu $m = 6$ için gösterir.
 :::
 
 ::: figure fig:cgeo-2006 {fig=d11-cgeo-2006}
-Solda: 9 köşegenle ayrılmış düzgün bir 12 kenarlı çokgen. Boyalı altı üçgen iyi-ikizdir, bu yüzden $m = 6$ sınırına ulaşılır. Sağda: @lem:cgeo-iso-region içindeki adım. $AB$ köşegeni 6 kenarlı bir parça keser ve $ABC$ üçgeninin bu parçadaki yayları $a = b = 3$'tür, dolayısıyla $AC = CB$ olur ve ikisi de iyidir.
+Solda: 9 köşegenle ayrılmış düzgün bir 12 kenarlı çokgen. Boyalı altı üçgen iyi-ikizdir, bu yüzden $m = 6$ sınırına ulaşılır. Sağda: @lem:cgeo-iso-region içindeki adım. $AB$ köşegeni 6 kenarlı bir parça ayırır ve $ABC$ üçgeninin bu parçadaki yayları $a = b = 3$'tür, dolayısıyla $AC = CB$ olur ve ikisi de iyidir.
 :::
 
 Resmi çizen betik sınırı bilgisayarla da kontrol eder: $m = 2, \dots, 9$ için düzgün $2m$ kenarlı çokgenin bütün ayrışımları üzerinde çalışan bir dinamik program iyi-ikiz üçgenlerin en büyük sayısını bulur ve bu sayı her seferinde $m$'dir.

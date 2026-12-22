@@ -15,7 +15,7 @@ $P$ ve $Q$ kafes noktaları olsun, $Q - P = (a, b) \ne (0, 0)$ olsun ve $d = \gc
 :::
 
 ::: proof
-$P$'yi orijine taşıyın. $a = d a'$ ve $b = d b'$ yazın, böylece $\gcd(a', b') = 1$ olur. $k = 0, 1, \dots, d$ için $k (a', b')$ olan $d + 1$ nokta, doğru parçası üzerinde eşit aralıklı kafes noktalarıdır. Şimdi tersini gösterelim: $0 \le t \le 1$ olmak üzere $t (a, b)$ bir kafes noktası olsun, yani $ta$ ve $tb$ tam sayı olsun. [[greatest-common-divisor|Bézout özdeşliği]] ile $u a' + v b' = 1$ olacak şekilde $u$, $v$ tam sayıları vardır. O zaman $td = u (t a) + v (t b)$ bir tam sayıdır, dolayısıyla $0 \le k \le d$ olan bir $k$ tam sayısı için $t = k/d$ olur.
+$P$'yi orijine taşıyın. $a = d a'$ ve $b = d b'$ yazın, böylece $\gcd(a', b') = 1$ olur. $k = 0, 1, \dots, d$ için $k (a', b')$ olan $d + 1$ nokta, doğru parçası üzerinde eşit aralıklı kafes noktalarıdır. Tersine, $0 \le t \le 1$ olmak üzere $t (a, b)$ bir kafes noktası olsun, yani $ta$ ve $tb$ tam sayı olsun. [[greatest-common-divisor|Bézout özdeşliği]] ile $u a' + v b' = 1$ olacak şekilde $u$, $v$ tam sayıları vardır. O zaman $td = u (t a) + v (t b)$ bir tam sayıdır, dolayısıyla $0 \le k \le d$ olan bir $k$ tam sayısı için $t = k/d$ olur.
 :::
 
 Demek ki bir kafes çokgeninin sınırındaki kafes noktaları kenarlardan gelir: vektörü $(a, b)$ olan bir kenar $\gcd(a, b)$ nokta ekler. Bunlar kenarın uzak ucu ile kenarın içindeki noktalardır.
@@ -47,7 +47,7 @@ $$
 
 olur, çünkü doğru parçasının $k$ noktası hem $B_1$ hem $B_2$ içinde sayılır ve $B$'ye yalnızca iki uç aittir. O zaman $f(P) = I_1 + I_2 + \frac{B_1 + B_2}{2} - 2 = f(P_1) + f(P_2)$ olur. Alan da aynı biçimde toplanır. Dolayısıyla $P$, $P_1$, $P_2$ çokgenlerinden ikisi Pick formülünü sağlıyorsa üçüncüsü de sağlar.
 
-*Adım 2: dikdörtgenler.* $R$, kenarları $a$ ve $b$ olan ve kafes doğrularına paralel bir dikdörtgen olsun. O zaman $I = (a - 1)(b - 1)$ ve $B = 2a + 2b$ olur, dolayısıyla $f(R) = ab$ bulunur. Bu da alandır.
+*Adım 2: dikdörtgenler.* $R$, kenarları kafes doğruları üzerinde bulunan ve kenar uzunlukları $a$ ve $b$ olan bir dikdörtgen olsun. O zaman $I = (a - 1)(b - 1)$ ve $B = 2a + 2b$ olur, dolayısıyla $f(R) = ab$ bulunur. Bu da alandır.
 
 *Adım 3: üçgenler.* $R$ dikdörtgeninin bir köşegeni onu dik kenarları $a$ ve $b$ olan iki dik üçgene böler. $R$'nin merkezi etrafındaki yarım dönüş kafesi kendisine götürür ve iki üçgeni birbiriyle değiştirir, bu yüzden ikisinin $f$ değeri aynıdır. Adım 1 ile her birinin $f$ değeri $ab/2$'dir ve bu da alanıdır. Genel bir $T$ kafes üçgeni, onu içeren ve kenarları kafes doğruları üzerinde olan en küçük dikdörtgenin içinde durur. @fig:cgeo-pick içindeki olağan durumda dikdörtgen, $T$ ile $T$'nin kenarları boyunca yapıştırılmış bu türden üç dik üçgenin birleşimidir. Adım 1'i üç kez uygulamak $T$ için Pick formülünü verir. $T$'nin bir kenarının kafes doğrusu üzerinde olduğu ya da dikdörtgene bir küçük dikdörtgen daha gerektiği diğer durumlar da aynı biçimde çözülür (@exr:cgeo-pick-cases).
 
@@ -62,7 +62,7 @@ olur, çünkü doğru parçasının $k$ noktası hem $B_1$ hem $B_2$ içinde say
 Burada $I = 0$ ve $B = 3$'tür ve @eq:cgeo-pick ile $0 + 3/2 - 1 = 1/2$ bulunur.
 :::
 
-Pick teoremi üç boyuta genişlemez. 1957'de Reeve, köşelerinden başka kafes noktası olmayan ve hacmi istediğimiz kadar büyük olan kafes dört yüzlüleri buldu [@reeve1957]. @exr:cgeo-reeve bunları ister.
+Pick teoremi üç boyuta genişlemez. 1957'de Reeve, köşelerinden başka kafes noktası olmayan ve hacmi istediğimiz kadar büyük olan kafes dörtyüzlüleri buldu [@reeve1957]. @exr:cgeo-reeve bunları ister.
 
 ## Görünür noktalar
 
@@ -80,7 +80,7 @@ $(a, b) \ne (0, 0)$ kafes noktası, orijinden ancak ve ancak $\gcd(a, b) = 1$ is
 :::
 
 ::: example ex:cgeo-hidden-block (Gizli bir blok)
-Her $n \ge 1$ için hiçbiri orijinden görünmeyen $n \times n$ boyutunda bir kafes noktaları bloğu vardır.
+Her $n \ge 1$ için hiçbir noktası orijinden görünmeyen $n \times n$ boyutunda bir kafes noktaları bloğu vardır.
 
 $\{0, 1, \dots, n - 1\}$ içindeki bütün $i, j$ için $\gcd(a + i, b + j) > 1$ olacak şekilde $a, b > 0$ tam sayıları istiyoruz. Her $(i, j)$ ikilisi için bir tane olmak üzere $n^2$ farklı $p_{ij}$ asalı alın. [[chinese-remainder-theorem|Çin kalan teoremi]] ile, modüller aralarında asal olduğundan bütün ikililer için $a \equiv -i \pmod{p_{ij}}$ olan bir $a > 0$ vardır. Aynı biçimde bütün ikililer için $b \equiv -j \pmod{p_{ij}}$ olan bir $b > 0$ vardır. O zaman $p_{ij}$ hem $a + i$ hem $b + j$ sayısını böler ve @prop:cgeo-visible ile $(a + i, b + j)$ noktası gizlidir. $n = 2$ için $p_{00} = 2$, $p_{01} = 7$, $p_{10} = 5$ ve $p_{11} = 3$ asalları $a = 14$ ve $b = 20$ verir ve $(14, 20)$, $(14, 21)$, $(15, 20)$, $(15, 21)$ bloğu gizlidir.
 :::

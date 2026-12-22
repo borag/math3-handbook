@@ -26,7 +26,7 @@ Her $n \ge 0$ için, herhangi bir hücresi çıkarılmış $2^n \times 2^n$ taht
 :::
 
 ::: proof
-$n$ üzerinden [[proof-by-induction|tümevarımla]] ilerleyelim. $n = 0$ için tahtadan hücresi çıkarılınca geriye boş küme kalır ve boş döşeme kümesi onu döşer. $n \ge 1$ olsun ve önermenin $n - 1$ için doğru olduğunu varsayalım. Tahtayı, @fig:tile-tromino içindeki solda görüldüğü gibi, her biri $2^{n-1} \times 2^{n-1}$ hücreli dört çeyreğe kesin. Çıkarılan hücre bir çeyreğin içindedir. Tahtanın ortasındaki dört hücre, her çeyrekten bir tane, bir $2 \times 2$ kare oluşturur. Bunlardan üçü diğer üç çeyreğin içindedir ve bu üç hücre bir L-tromino oluşturur. Bu trominoyu yerleştirin. Şimdi her çeyrekte tek bir hücre eksiktir: bir çeyrekte çıkarılan hücre, diğer çeyreklerin her birinde ise ortadaki trominonun bir hücresi. Tümevarım varsayımı gereğince her çeyrek, eksik hücresi dışında L-trominolarla döşenebilir. Bu döşemeler ve ortadaki tromino, tahtayı çıkarılan hücre dışında döşer.
+$n$ üzerinden [[proof-by-induction|tümevarımla]] ilerleyelim. $n = 0$ için tahtadan hücresi çıkarılınca geriye boş küme kalır ve boş karo kümesi onu döşer. $n \ge 1$ olsun ve önermenin $n - 1$ için doğru olduğunu varsayalım. Tahtayı, @fig:tile-tromino içindeki solda görüldüğü gibi, her biri $2^{n-1} \times 2^{n-1}$ hücreli dört çeyreğe kesin. Çıkarılan hücre bir çeyreğin içindedir. Tahtanın ortasındaki dört hücre, her çeyrekten bir tane, bir $2 \times 2$ kare oluşturur. Bunlardan üçü diğer üç çeyreğin içindedir ve bu üç hücre bir L-tromino oluşturur. Bu trominoyu yerleştirin. Şimdi her çeyrekte tek bir hücre eksiktir: bir çeyrekte çıkarılan hücre, diğer çeyreklerin her birinde ise ortadaki trominonun bir hücresi. Tümevarım varsayımı gereğince her çeyrek, eksik hücresi dışında L-trominolarla döşenebilir. Bu döşemeler ve ortadaki tromino, tahtayı çıkarılan hücre dışında döşer.
 :::
 
 ::: figure fig:tile-tromino {fig=d11-tile-tromino}
@@ -44,7 +44,7 @@ $m \times n$ tahta T-tetrominolarla döşenebiliyorsa, karo sayısı çifttir ve
 :::
 
 ::: proof
-Her parça 4 hücre kaplar, bu yüzden $4 \mid mn$ olur ve $mn$ çifttir. $mn$ çift olan bir tahtada koyu ve açık hücre sayıları eşittir: $n$ çiftse her satırda her renkten $n/2$ hücre vardır, $m$ çiftse aynısı her sütun için geçerlidir. $p$ karo üç koyu hücreyi, $q$ karo üç açık hücreyi kaplasın. Koyu hücrelerin sayısı $3p + q$, açık hücrelerin sayısı $p + 3q$ olur. Bunlar eşittir, yani $p = q$ ve karo sayısı $p + q = 2p$ çifttir. Tahtada $4 \cdot 2p = 8p$ hücre vardır.
+Her karo 4 hücre kaplar, bu yüzden $4 \mid mn$ olur ve $mn$ çifttir. $mn$ çift olan bir tahtada koyu ve açık hücre sayıları eşittir: $n$ çiftse her satırda her renkten $n/2$ hücre vardır, $m$ çiftse aynısı her sütun için geçerlidir. $p$ karo üç koyu hücreyi, $q$ karo üç açık hücreyi kaplasın. Koyu hücrelerin sayısı $3p + q$, açık hücrelerin sayısı $p + 3q$ olur. Bunlar eşittir, yani $p = q$ ve karo sayısı $p + q = 2p$ çifttir. Tahtada $4 \cdot 2p = 8p$ hücre vardır.
 :::
 
 ::: figure fig:tile-t-tetromino {fig=d11-tile-t-tetromino}

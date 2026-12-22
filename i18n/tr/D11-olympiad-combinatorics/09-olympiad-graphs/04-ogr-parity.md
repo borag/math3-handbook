@@ -41,15 +41,15 @@ Her çizgenin köşeleri $A$ ve $B$ gibi iki kümeye öyle ayrılabilir ki $A$ i
 ::: proof
 Köşe sayısı $n$ üzerinden tümevarım kullanırız. $n = 0$ için ispatlanacak bir şey yoktur. $n \ge 1$ olsun. Her derece çiftse $A = V$ ve $B = \varnothing$ alın. Değilse $v$, derecesi tek olan bir köşe olsun.
 
-Diğer $n - 1$ köşe üzerinde bir $G'$ çizgesi kurun. $N(v)$ içindeki iki köşe $G'$'de ancak ve ancak $G$'de komşu değillerse komşudur. Diğer her köşe çifti $G'$'de ancak ve ancak $G$'de komşuysa komşudur. Tümevarım hipotezine göre $G'$'nin köşeleri, ürettikleri $G'$ alt çizgelerinde bütün dereceler çift olacak biçimde $A'$ ve $B'$ olarak ayrılır.
+Diğer $n - 1$ köşe üzerinde bir $G'$ çizgesi kurun. $N(v)$ içindeki iki köşe $G'$'de ancak ve ancak $G$'de komşu değillerse komşudur. Diğer her köşe ikilisi $G'$'de ancak ve ancak $G$'de komşuysa komşudur. Tümevarım hipotezine göre $G'$'nin köşeleri, ürettikleri $G'$ alt çizgelerinde bütün dereceler çift olacak biçimde $A'$ ve $B'$ olarak ayrılır.
 
-$a = \lvert N(v) \cap A' \rvert$ ve $b = \lvert N(v) \cap B' \rvert$ olsun. O zaman $a + b = \deg(v)$ tektir, bu yüzden $a$ ile $b$'den yalnızca biri çifttir. $a$ çift olsun; diğer durum adlar değiştirilerek aynı biçimde çözülür. $A = A' \cup \{v\}$ ve $B = B'$ alın. $G$'deki her köşeyi kontrol edelim.
+$a = \lvert N(v) \cap A' \rvert$ ve $b = \lvert N(v) \cap B' \rvert$ olsun. O zaman $a + b = \deg(v)$ tek sayıdır, bu yüzden $a$ ile $b$'den tam olarak biri çifttir. $a$ çift olsun; diğer durum adlar değiştirilerek aynı biçimde çözülür. $A = A' \cup \{v\}$ ve $B = B'$ alın. $G$'deki her köşeyi kontrol edelim.
 
 $v$ köşesinin $A$ içinde $a$ komşusu vardır ve bu çift bir sayıdır. $u \notin N(v)$ olan bir köşenin, kendi kümesinin diğer köşelerine giden ayrıtları $G$'de de $G'$'dekiyle aynıdır ve $u$ köşesi $v$ ile komşu değildir. Yani derecesi hâlâ çifttir.
 
 Şimdi $u \in N(v) \cap A'$ olsun. $A'$ içinde $u$ köşesinin $N(v)$'den $a - 1$ başka köşesi vardır. $u$ köşesinin $G$'de bunlardan $x$ tanesiyle komşu olduğunu söyleyelim, yani $G'$'de $a - 1 - x$ tanesiyle komşudur. $u$ köşesinin $A'$ içindeki diğer bütün ayrıtları iki çizgede de aynıdır. $G$'de $u$ köşesinin ayrıca $v \in A$ köşesine giden ayrıtı vardır. Böylece $u$ köşesinin $G$'de $A$ içindeki derecesi, $G'$'de $A'$ içindeki derecesine eşit olup
 $$ x - (a - 1 - x) + 1 = 2x - a + 2 , $$
-kadar değişir ve $a$ çift olduğu için bu sayı çifttir. Son olarak $u \in N(v) \cap B'$ olsun. Aynı sayım, $a - 1$ yerine $b - 1$ alınarak ve $B$ içinde $v$'ye giden ayrıt olmadan yapılırsa $x - (b - 1 - x) = 2x - b + 1$ değişimini verir. $b$ tek olduğu için bu sayı çifttir. Böylece $A$ içindeki ve $B$ içindeki bütün dereceler çifttir.
+kadar değişir ve $a$ çift olduğu için bu sayı çifttir. Son olarak $u \in N(v) \cap B'$ olsun. Aynı sayım, $a - 1$ yerine $b - 1$ alınarak ve $B$ içinde $v$'ye giden ayrıt olmadan yapılırsa $x - (b - 1 - x) = 2x - b + 1$ değişimini verir. $b$ tek sayı olduğu için bu sayı çifttir. Böylece $A$ içindeki ve $B$ içindeki bütün dereceler çifttir.
 :::
 
 @fig:ogr-even-split böyle bir ayrımı gösteriyor. İspat, derecesi tek olan köşeleri tek tek çıkararak onu hesaplamanın bir yolunu verir.
