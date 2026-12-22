@@ -24,7 +24,7 @@ Madde 1, N2'deki @prop:ext-convex-tangent önermesidir. Madde 2, @exr:cvxf-first
 
 @eq:cvxf-first-order eşitsizliğinin sağ tarafı, grafiği $x$ noktasındaki teğet düzlem olan afin fonksiyondur. Yani türevlenebilir dışbükey bir fonksiyon, teğet düzlemlerinin her birinin üstünde kalır. $x = y$ için eşitlik sağlandığından da fonksiyon bunların supremumudur:
 $$ f(y) = \sup_{x \in C} \big( f(x) + \langle \nabla f(x), y - x \rangle \big) . $$
-@eq:cvxf-first-order eşitsizliği, $x$ noktasındaki yerel bilgiyi, yani değeri ve gradyanı, $f$ için $C$ üzerinde her yerde geçerli bir alt sınıra çevirir. Dışbükey problemlerin kesin bir güvenceyle çözülebilmesinin nedeni budur; Bölüm 6 ile 8 arasındaki yöntemler her adımda bu sınırı kullanır.
+@eq:cvxf-first-order eşitsizliği, $x$ noktasındaki yerel bilgiyi, yani değeri ve gradyanı, $f$ için $C$ üzerinde her yerde geçerli bir alt sınıra çevirir. Dışbükey problemlerin kesin bir güvenceyle çözülebilmesinin nedeni budur; Bölüm 6-8'deki yöntemler her adımda bu sınırı kullanır.
 
 ## Monoton gradyanlar
 

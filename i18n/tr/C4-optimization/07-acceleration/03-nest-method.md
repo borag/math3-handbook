@@ -74,7 +74,7 @@ $f$ dışbükey ve L-pürüzsüz olsun ve bir $x^*$ minimum noktası olsun. @eq:
 $$ f(x_k) - f^* \le \frac{2L \lVert x_0 - x^* \rVert^2}{(k + 1)^2} . $$ {#eq:nest-convex-rate}
 :::
 
-@thm:nest-lower-convex alt sınırı $3L \lVert x_0 - x^* \rVert^2 / (32 (k + 1)^2)$ olup bundan $64/3$ sabit çarpanı kadar küçüktür. Yani en kötü durumda hiçbir birinci mertebeden yöntem Nesterov yöntemini bu çarpandan fazla geçemez. @thm:gdes-convex-rate sınırına sahip gradyan inişi ise yaklaşık olarak bu adım sayısının karesi kadar adıma ihtiyaç duyar.
+@thm:nest-lower-convex alt sınırı $3L \lVert x_0 - x^* \rVert^2 / (32 (k + 1)^2)$ olup üst sınırın $64/3$ sabit çarpanına bölünmüş hâlidir. Yani en kötü durumda hiçbir birinci mertebeden yöntem Nesterov yöntemini bundan büyük bir çarpanla geçemez. @thm:gdes-convex-rate sınırına sahip gradyan inişi ise yaklaşık olarak bu adım sayısının karesi kadar adıma ihtiyaç duyar.
 
 ## Bir Lyapunov fonksiyonu
 

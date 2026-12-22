@@ -35,7 +35,7 @@ $-x \le 0$ ve $x - 1 \le 0$ olarak yazılan $[0, 1]$ aralığı için engel $\va
 Engel yöntemi, bir $t > 0$ parametresi için @eq:ipm-problem problemini $t f + \varphi$ fonksiyonunu minimize etme problemiyle değiştirir. Küçük bir $t$ engeli, büyük bir $t$ amaç fonksiyonunu öne çıkarır.
 
 ::: definition def:ipm-central-path (Merkezî yol)
-$t > 0$ için $x^*(t)$, var olduğunda ve tek olduğunda $t f + \varphi$ fonksiyonunun minimum noktası olsun. $t \mapsto x^*(t)$ eğrisine @eq:ipm-problem probleminin **merkezî yol** (central path) denir. $\varphi$'nin minimum noktası, varsa, $D^\circ$ kümesinin analitik merkezidir.
+$t > 0$ için $x^*(t)$, var olduğunda ve tek olduğunda $t f + \varphi$ fonksiyonunun minimum noktası olsun. $t \mapsto x^*(t)$ eğrisine @eq:ipm-problem probleminin **merkezî yol**u (central path) denir. $\varphi$'nin minimum noktası, varsa, $D^\circ$ kümesinin analitik merkezidir.
 :::
 
 “$[0, 1]$ üzerinde $x$'i minimize edin” için $t - 1/x + 1/(1 - x) = 0$ koşulu $t x^2 - (t + 2) x + 1 = 0$ denklemidir ve bunun $(0, 1)$ içindeki kökü şudur:

@@ -36,7 +36,7 @@ Bir beşgenin normal konileri, bulundukları noktalarda çizilmiştir. Bir kenar
 
 ::: proposition prop:kkt-normal-cone-examples (Üç normal koni)
 1. $l_i < u_i$ olmak üzere $C = \{ x : l \le x \le u \}$ kutusu için, bir $g$ vektörü ancak ve ancak $x_i = l_i$ olan yerlerde $g_i \le 0$, $x_i = u_i$ olan yerlerde $g_i \ge 0$ ve $l_i < x_i < u_i$ olan yerlerde $g_i = 0$ ise $N_C(x)$ içindedir.
-2. $C = \{ x : \lVert x \rVert \le r \}$ topu ve $\lVert x \rVert = r$ için $N_C(x) = \{ s x : s \ge 0 \}$'dır.
+2. $C = \{ x : \lVert x \rVert \le r \}$ yuvarı ve $\lVert x \rVert = r$ için $N_C(x) = \{ s x : s \ge 0 \}$'dır.
 3. $\Delta_n$ standart simpleksi için, bir $g$ vektörü ancak ve ancak $x_i > 0$ olan yerlerde $g_i = s$ ve $x_i = 0$ olan yerlerde $g_i \le s$ olacak biçimde bir $s$ sayısı varsa $N_{\Delta_n}(x)$ içindedir.
 :::
 
@@ -64,7 +64,7 @@ Madde 1'in ispatı @exr:kkt-variational-proof alıştırmasıdır: $d_k \to d$ o
 Bir iç noktada $N_C(x^*) = \{ 0 \}$'dır ve teorem Fermat kuralına dönüşür. Sınırda $-\nabla f(x^*)$, $C$'nin dışına, normal koninin içine yönelir: $C$'nin içine giden her yön yokuş yukarıdır. @prop:kkt-normal-cone-examples ile birleştirilince teorem üç küme üzerindeki koşulları verir.
 
 - Kutu: $\partial f / \partial x_i (x^*)$, $x^*_i = l_i$ olan yerlerde $\ge 0$, $x^*_i = u_i$ olan yerlerde $\le 0$, arada ise $0$'dır.
-- Top: içeride $\nabla f(x^*) = 0$, küre üzerinde ise $s \ge 0$ ile $\nabla f(x^*) = -s x^*$'dır.
+- Yuvar: içeride $\nabla f(x^*) = 0$, küre üzerinde ise $s \ge 0$ ile $\nabla f(x^*) = -s x^*$'dır.
 - Simpleks: $\partial f / \partial x_i (x^*)$ kısmi türevleri $x^*_i > 0$ olan yerlerde tek bir $c$ sayısına eşit, $x^*_i = 0$ olan yerlerde ise en az $c$'dir.
 
 Sonuncusu eşit marjinal maliyetler kuralıdır. Birkaç kullanım arasında paylaştırılan bir bütçe, küçük bir miktarı bir kullanımdan ötekine aktarmak maliyeti düşürmüyorsa en iyidir.

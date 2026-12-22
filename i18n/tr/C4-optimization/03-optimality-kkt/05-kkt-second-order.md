@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir KKT noktasının minimum noktası olması gerekmez, tıpkı bir kritik noktanın minimum noktası olmasının gerekmemesi gibi. Kısıtsız durumda Hesse matrisi karar verir. Kısıtlı durumda iki değişiklik gerekir. $f$'nin Hesse matrisinin yerini, kısıtların eğriliğini taşıyan Lagrange fonksiyonunun Hesse matrisi alır. Ayrıca yalnızca birinci mertebenin bir şey söylemediği yönler test edilir. Bu kısımda $f$, $g_i$ ve $h_j$ fonksiyonları $C^2$ sınıfındadır.
+Bir KKT noktasının minimum noktası olması gerekmez, tıpkı bir kritik noktanın minimum noktası olmasının gerekmemesi gibi. Kısıtsız durumda Hesse matrisi karar verir. Kısıtlı durumda iki değişiklik gerekir. $f$'nin Hesse matrisinin yerini, kısıtların eğriliğini taşıyan Lagrange fonksiyonunun Hesse matrisi alır. Ayrıca yalnızca birinci mertebenin bir şey söylemediği yönler test edilir. Bu kısımda $f$, $g_i$ ve $h_j$ fonksiyonları $C^2$ sınıfındandır.
 
 ## Kritik koni
 

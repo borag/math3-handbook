@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:ldual-one-constraint {level=1}
-“$x^2 \le 1$ kısıtıyla $x$'i minimize edin” probleminin dual fonksiyonu hesaplayın. Dual problemi çözün ve $d^* = p^*$ olduğunu kontrol edin.
+“$x^2 \le 1$ kısıtıyla $x$'i minimize edin” probleminin dual fonksiyonunu hesaplayın. Dual problemi çözün ve $d^* = p^*$ olduğunu kontrol edin.
 :::
 
 ::: exercise exr:ldual-weak-disc {level=1}
-“$x^2 + y^2 \le 2$ kısıtıyla $x + y$'yi minimize edin” probleminin dual fonksiyonu hesaplayın ve dual optimal $\lambda^*$ değerini bulun. Boşluk olmadığını göstermek için $(-1, -1)$ noktasını kullanın.
+“$x^2 + y^2 \le 2$ kısıtıyla $x + y$'yi minimize edin” probleminin dual fonksiyonunu hesaplayın ve dual optimal $\lambda^*$ değerini bulun. Boşluk olmadığını göstermek için $(-1, -1)$ noktasını kullanın.
 :::
 
 ::: exercise exr:ldual-lp-inequality {level=1}

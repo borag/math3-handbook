@@ -16,7 +16,7 @@ V. Klee ve G. Minty, 1972'de Dantzig kuralının $2^n - 1$ pivot gerektirebilece
 
 ## Buradan nereye
 
-Bölüm 9, doğrusal programlar için iç nokta yöntemlerini kurar. Bu yöntemler çokyüzlünün içinde bir merkezî yolu izler ve adım sayıları verinin boyutunda bir polinomla sınırlıdır. Aynı bölüm, bu bölümdeki dualiteyi değişkenin pozitif yarı tanımlı bir matris olduğu yarı tanımlı programlara da genişletir. C7 cildi, en büyük akış ve en küçük kesimi bir çift dual doğrusal program olarak ele alır. C3 cildi ise gözden geçirilmiş simpleks yönteminin ihtiyaç duyduğu seyrek ayrışımları verir.
+Bölüm 9, doğrusal programlar için iç nokta yöntemlerini kurar. Bu yöntemler çokyüzlünün içinde bir merkezî yolu izler ve adım sayıları verinin boyutunun bir polinomuyla sınırlıdır. Aynı bölüm, bu bölümdeki dualiteyi değişkenin pozitif yarı tanımlı bir matris olduğu yarı tanımlı programlara da genişletir. C7 cildi, en büyük akış ve en küçük kesimi bir çift dual doğrusal program olarak ele alır. C3 cildi ise gözden geçirilmiş simpleks yönteminin ihtiyaç duyduğu seyrek ayrışımları verir.
 
 ## Başka kitaplar
 

@@ -43,7 +43,7 @@ Burada $D = \operatorname{diag}(\frac14, \frac16)$, $A D A^{\mathsf T} = \frac{5
 ## Alıştırmalar
 
 ::: solution exr:ipm-penalty-numbers
-$P_\rho(x) = x^2 + \frac\rho2 (x - 1)^2$ fonksiyonunun türevi $2x + \rho(x - 1)$'dir, dolayısıyla $x_\rho = \rho/(2 + \rho)$ olur: $\rho = 1$ için $\frac13$, $\rho = 100$ için $\frac{50}{51} \approx 0.980$. $\rho (x_\rho - 1) = -2\rho/(2 + \rho)$ kestirimi $\nu^* = -2$'ye yaklaşır. $1 - x_\rho = 2/(2 + \rho)$ olduğundan hata, $\rho > 2 \cdot 10^6 - 2$ için $10^{-6}$'nın altındadır.
+$P_\rho(x) = x^2 + \frac\rho2 (x - 1)^2$ fonksiyonunun türevi $2x + \rho(x - 1)$'dir, dolayısıyla $x_\rho = \rho/(2 + \rho)$ olur: $\rho = 1$ için $\frac13$, $\rho = 100$ için $\frac{50}{51} \approx 0.980$. $\rho (x_\rho - 1) = -2\rho/(2 + \rho)$ kestirimi $\nu^* = -2$'ye yakınsar. $1 - x_\rho = 2/(2 + \rho)$ olduğundan hata, $\rho > 2 \cdot 10^6 - 2$ için $10^{-6}$'nın altındadır.
 :::
 
 ::: solution exr:ipm-central-path-interval
@@ -55,7 +55,7 @@ $-\log x - \log y - \log(1 - x - y)$ fonksiyonunun gradyanı $1/x = 1/y = 1/(1 -
 :::
 
 ::: solution exr:ipm-penalty-multiplier-limit
-Çözüm $(-1, -1)$'dir ve orada $(1, 1) + \nu (2x_1, 2x_2) = 0$ koşulu $\nu^* = \frac12$ verir. $h = x_1^2 + x_2^2 - 2$ ile $P_\rho$'nun gradyanı $(1, 1) + 2\rho h \, (x_1, x_2)$'dir. Bu yüzden durağan bir noktada $h \ne 0$'dır ve $x_1 = x_2 = u = -1/(2\rho h)$ olur. Buradan $h = 2u^2 - 2$ ve $1 + 4\rho u (u^2 - 1) = 0$ elde edilir, ayrıca $\rho h = -1/(2u)$'dur. $\rho \to \infty$ iken $u(u^2 - 1) = -1/(4\rho) \to 0$ olur, dolayısıyla $-1$ civarındaki kök $-1$'e yaklaşır ve $\rho h \to \frac12 = \nu^*$ olur.
+Çözüm $(-1, -1)$'dir ve orada $(1, 1) + \nu (2x_1, 2x_2) = 0$ koşulu $\nu^* = \frac12$ verir. $h = x_1^2 + x_2^2 - 2$ ile $P_\rho$'nun gradyanı $(1, 1) + 2\rho h \, (x_1, x_2)$'dir. Bu yüzden durağan bir noktada $h \ne 0$'dır ve $x_1 = x_2 = u = -1/(2\rho h)$ olur. Buradan $h = 2u^2 - 2$ ve $1 + 4\rho u (u^2 - 1) = 0$ elde edilir, ayrıca $\rho h = -1/(2u)$'dur. $\rho \to \infty$ iken $u(u^2 - 1) = -1/(4\rho) \to 0$ olur, dolayısıyla $-1$ civarındaki kök $-1$'e yakınsar ve $\rho h \to \frac12 = \nu^*$ olur.
 :::
 
 ::: solution exr:ipm-multipliers-error
@@ -105,11 +105,11 @@ $\alpha = 1$ iken $j$ üzerinden toplam $n \sigma \mu$'dur, çünkü $\langle \D
 :::
 
 ::: solution exr:ipm-fiacco-mccormick
-1. $(-\infty, 0)$ üzerinde $u \mapsto -1/u$ fonksiyonunun türevleri $1/u^2 > 0$ ve $-2/u^3 > 0$'dır, dolayısıyla fonksiyon dışbükey ve artandır ve @prop:cvxf-composition gereğince her $-1/g_i$ dışbükeydir. 2. Burada $B(x) = 1/x + 1/(1 - x)$'dir ve $x_r$, $1 - r/x^2 + r/(1 - x)^2 = 0$ denklemini çözer. Bu yüzden $x_r^2 = r / \big( 1 + r/(1 - x_r)^2 \big)$ olur. Küçük $r$ için kök küçüktür, dolayısıyla $x_r^2 = r (1 + O(r))$ ve $x_r \approx \sqrt r$'dir. $x + r \varphi$ fonksiyonunun minimum noktası $x^*(1/r) \approx r$'dir. 3. $-1/g_i$'nin gradyanı $\nabla g_i / g_i^2$'dir, dolayısıyla $f + rB$ fonksiyonunun durağanlığı, $\lambda_i = r / g_i^2 > 0$ olmak üzere $\nabla f + \sum_i \lambda_i \nabla g_i = 0$ olur. @thm:ipm-central-path-gap içindeki gibi $\lambda$ dual olurludur ve boşluk $-\sum_i \lambda_i g_i = r B(x_r)$'dir. Örnekte bu yaklaşık $r/\sqrt r = \sqrt r$'dir ve genel durumda önceden bilinmez. Logaritma ise $m r$ boşluğunu tam olarak verir; bu boşluk $r$'de doğrusaldır ve problemden bağımsızdır.
+1. $(-\infty, 0)$ üzerinde $u \mapsto -1/u$ fonksiyonunun türevleri $1/u^2 > 0$ ve $-2/u^3 > 0$'dır, dolayısıyla fonksiyon dışbükey ve artandır ve @prop:cvxf-composition gereğince her $-1/g_i$ dışbükeydir. 2. Burada $B(x) = 1/x + 1/(1 - x)$'dir ve $x_r$, $1 - r/x^2 + r/(1 - x)^2 = 0$ denklemini çözer. Bu yüzden $x_r^2 = r / \big( 1 + r/(1 - x_r)^2 \big)$ olur. Küçük $r$ için kök küçüktür, dolayısıyla $x_r^2 = r (1 + O(r))$ ve $x_r \approx \sqrt r$'dir. $x + r \varphi$ fonksiyonunun minimum noktası $x^*(1/r) \approx r$'dir. 3. $-1/g_i$'nin gradyanı $\nabla g_i / g_i^2$'dir, dolayısıyla $f + rB$ fonksiyonunun durağanlığı, $\lambda_i = r / g_i^2 > 0$ olmak üzere $\nabla f + \sum_i \lambda_i \nabla g_i = 0$ olur. @thm:ipm-central-path-gap içindeki gibi $\lambda$ dual olurludur ve boşluk $-\sum_i \lambda_i g_i = r B(x_r)$'dir. Örnekte bu yaklaşık $r/\sqrt r = \sqrt r$'dir ve genel durumda önceden bilinmez. Logaritma ise $m r$ boşluğunu tam olarak verir; bu boşluk $r$'ye göre doğrusaldır ve problemden bağımsızdır.
 :::
 
 ::: solution exr:ipm-diet-compute
-$x = s = e$ noktasından başlayan yöntem $6$ adım atar. $\mu$ değerleri @sec:ipm-primal-dual kısmındakilerdir. $\lVert r_p \rVert$ ve $\lVert r_d \rVert$ artıkları başlangıçta $4.12$ ve $2.83$'tür, bir adım sonra yaklaşık $0.29$ ve $0.51$ olur, sonra $\mu$ ile birlikte düşer. $\sigma$ parametresi ilk adımda $7.8 \cdot 10^{-3}$, sonrasında $10^{-6}$'nın altındadır. Adım uzunlukları ilk adımda $\alpha_p = 0.929$ ve $\alpha_d = 0.821$, ikinci adımda $0.982$ ve $0.987$, ondan sonra $0.99$'dur. $x = s = 10e$ noktasından başlayan yöntem $8$ adım atar. $0.9$ çarpanıyla $e$ noktasından $10$, $10e$ noktasından $12$ adım atar, çünkü sonda $\mu$ adım başına yalnızca yaklaşık $10$ kat düşer. $\mu = 1$ olan merkezî noktadan başlayan kısa adım yöntemi $94$ adım atar (`TestShortStep`).
+$x = s = e$ noktasından başlayan yöntem $6$ adım atar. $\mu$ değerleri @sec:ipm-primal-dual kısmındakilerdir. $\lVert r_p \rVert$ ve $\lVert r_d \rVert$ artıkları başlangıçta $4.12$ ve $2.83$'tür, bir adım sonra yaklaşık $0.29$ ve $0.51$ olur, sonra $\mu$ ile birlikte düşer. $\sigma$ parametresi ilk adımda $7.8 \cdot 10^{-3}$, sonrasında $10^{-6}$'nın altındadır. Adım uzunlukları ilk adımda $\alpha_p = 0.929$ ve $\alpha_d = 0.821$, ikinci adımda $0.982$ ve $0.987$, ondan sonra $0.99$'dur. $x = s = 10e$ noktasından başlayan yöntem $8$ adım atar. $0.9$ çarpanıyla $e$ noktasından $10$, $10e$ noktasından $12$ adım atar, çünkü sonda $\mu$ adım başına yalnızca yaklaşık onda birine iner. $\mu = 1$ olan merkezî noktadan başlayan kısa adım yöntemi $94$ adım atar (`TestShortStep`).
 :::
 
 ::: solution exr:ipm-barrier-counts-compute

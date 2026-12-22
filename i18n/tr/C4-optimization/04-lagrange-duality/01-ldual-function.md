@@ -30,7 +30,7 @@ Sabit bir $x \in D$ için $(\lambda, \nu) \mapsto \mathcal{L}(x, \lambda, \nu)$ 
 @fig:ldual-dual-function içindeki resim bunu @eq:ldual-running için çizer. Olurlu ya da olurlu olmayan her $x$, bir $\lambda \mapsto f(x) + \lambda g(x)$ doğrusu verir ve $q$, bu doğruların hepsinin alt kenarıdır. $g(x) > 0$ olan bir nokta yükselen bir doğru, $g(x) < 0$ olan bir nokta alçalan bir doğru verir.
 
 ::: figure fig:ldual-dual-function {fig=c4-ldual-dual-function width=0.75}
-$x = 0, 1, 1.5, 2, 2.5$ ve $3$ için $\lambda \mapsto x^2 + 1 + \lambda (x - 2)(x - 4)$ doğruları ve vurgu renginde alt zarfları $q(\lambda)$. $x = 2$ doğrusu $5$ yüksekliğinde yataydır, çünkü kısıt orada aktiftir. Doğru, $q$'ya maksimumu olan $q(2) = 5$ noktasında değer.
+$x = 0, 1, 1.5, 2, 2.5$ ve $3$ için $\lambda \mapsto x^2 + 1 + \lambda (x - 2)(x - 4)$ doğruları ve alt zarfları $q(\lambda)$ (vurgulu). $x = 2$ doğrusu $5$ yüksekliğinde yataydır, çünkü kısıt orada aktiftir. Doğru, $q$'ya maksimumu olan $q(2) = 5$ noktasında değer.
 :::
 
 ## Dört örnek
@@ -110,7 +110,7 @@ $$ q(\lambda, \nu) = \inf_x \big( f(x) + \langle A^{\mathsf T} \lambda + C^{\mat
 ve $y = -A^{\mathsf T} \lambda - C^{\mathsf T} \nu$ için $\inf_x ( f(x) - \langle y, x \rangle ) = -f^*(y)$'dir.
 :::
 
-Demek ki bir eşlenikler tablosu aynı zamanda bir dualler tablosudur. Herhangi bir norm ile “$Ax = b$ kısıtıyla $\lVert x \rVert$ fonksiyonunu minimize edin” problemi için normun eşleniği, @sec:cvxf-conjugate kısmındaki $\lVert \cdot \rVert_*$ dual normunun birim topunun gösterge fonksiyonudur. Dual fonksiyon, $\lVert A^{\mathsf T} \nu \rVert_* \le 1$ olduğunda $q(\nu) = -\langle b, \nu \rangle$, aksi hâlde $-\infty$'dur. $\nu$ yerine $-\nu$ yazarsanız dual problem “$\lVert A^{\mathsf T} \nu \rVert_* \le 1$ kısıtıyla $\langle b, \nu \rangle$ fonksiyonunu maksimize edin” biçimini alır.
+Demek ki bir eşlenikler tablosu aynı zamanda bir dualler tablosudur. Herhangi bir norm ile “$Ax = b$ kısıtıyla $\lVert x \rVert$ fonksiyonunu minimize edin” problemi için normun eşleniği, @sec:cvxf-conjugate kısmındaki $\lVert \cdot \rVert_*$ dual normunun birim yuvarının gösterge fonksiyonudur. Dual fonksiyon, $\lVert A^{\mathsf T} \nu \rVert_* \le 1$ olduğunda $q(\nu) = -\langle b, \nu \rangle$, aksi hâlde $-\infty$'dur. $\nu$ yerine $-\nu$ yazarsanız dual problem “$\lVert A^{\mathsf T} \nu \rVert_* \le 1$ kısıtıyla $\langle b, \nu \rangle$ fonksiyonunu maksimize edin” biçimini alır.
 
 ::: check chk:ldual-function
 “$2 - x \le 0$ kısıtıyla $x^2$'yi minimize edin” probleminin dual fonksiyonunu hesaplayın. En büyük değerini nerede alır ve bu en büyük değer nedir?

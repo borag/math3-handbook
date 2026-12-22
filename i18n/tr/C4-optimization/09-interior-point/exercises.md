@@ -19,7 +19,7 @@ $T$, $x \ge 0$, $y \ge 0$, $x + y \le 1$ koşullarıyla verilen üçgen olsun. $
 :::
 
 ::: exercise exr:ipm-penalty-multiplier-limit {level=2}
-$x_1^2 + x_2^2 = 2$ koşulu altında $x_1 + x_2$ ifadesini minimize edin. Çözümü ve $\nu^*$'yi bulun. $P_\rho$'nun her durağan noktasının $(u, u)$ biçiminde olduğunu ve $4 \rho u (u^2 - 1) = -1$ sağlandığını gösterin. $-1$'e yakın $u$ kökü için $\rho \, h = -1/(2u)$ olduğunu ve $\rho \to \infty$ iken bunun $\nu^*$'ya yaklaştığını gösterin.
+$x_1^2 + x_2^2 = 2$ koşulu altında $x_1 + x_2$ ifadesini minimize edin. Çözümü ve $\nu^*$'yi bulun. $P_\rho$'nun her durağan noktasının $(u, u)$ biçiminde olduğunu ve $4 \rho u (u^2 - 1) = -1$ sağlandığını gösterin. $-1$'e yakın $u$ kökü için $\rho \, h = -1/(2u)$ olduğunu ve $\rho \to \infty$ iken bunun $\nu^*$'ye yakınsadığını gösterin.
 :::
 
 ::: exercise exr:ipm-multipliers-error {level=2}

@@ -12,7 +12,7 @@ Kısa adımlı yöntem merkezî yola yakın bir başlangıç noktası ister ve a
 
 @eq:ipm-newton-system sisteminin ilk iki satırı doğrusaldır, bu yüzden Newton yöntemi bunları tek bir tam adımda çözer. Daha kısa bir adım bunların bir kısmını çözer. $x_+ = x + \alpha_p \Delta x$ ise şu olur:
 $$ r_p^+ = b - A x - \alpha_p A \Delta x = (1 - \alpha_p) \, r_p , $$
-ve $y$ ile $s$ da $\alpha_d$ adımıyla hareket ederse aynı biçimde $r_d^+ = (1 - \alpha_d) r_d$ olur. Dolayısıyla yöntem, $x = s = e$ ve $y = 0$ gibi, $x > 0$, $s > 0$ olan herhangi bir noktadan başlayabilir. Artıklar $1 - \alpha_p$ ve $1 - \alpha_d$ çarpanlarıyla azalır ve ilk tam adımdan sonra sıfır olur. $x$ için $\alpha_p$ adımı ile $(y, s)$ için $\alpha_d$ adımı birbirinden farklı olabilir.
+ve $y$ ile $s$ da $\alpha_d$ adımıyla hareket ederse aynı biçimde $r_d^+ = (1 - \alpha_d) r_d$ olur. Dolayısıyla yöntem, $x = s = e$ ve $y = 0$ gibi, $x > 0$, $s > 0$ olan herhangi bir noktadan başlayabilir. Artıklar $1 - \alpha_p$ ve $1 - \alpha_d$ ile çarpılarak azalır ve ilk tam adımdan sonra sıfır olur. $x$ için $\alpha_p$ adımı ile $(y, s)$ için $\alpha_d$ adımı birbirinden farklı olabilir.
 
 ## Öngörücü-düzeltici yöntem
 
@@ -57,7 +57,7 @@ Burada `maxStep`, $1$'i geçmeyen en büyük adımı, `maxStep2` ise üst sını
 
 Bölüm 5'teki diyet problemi standart biçimde, $n = 5$ ve $x = s = e$, $y = 0$ başlangıcıyla ele alındığında dualite ölçüleri şöyledir:
 $$ \mu_0, \dots, \mu_6 = 1, \ 0.332, \ 4.89 \cdot 10^{-3}, \ 4.89 \cdot 10^{-5}, \ 4.89 \cdot 10^{-7}, \ 4.89 \cdot 10^{-9}, \ 4.89 \cdot 10^{-11} . $$
-$x$'in ilk iki bileşeni $(1, 1)$'den $(0.963, 1.940)$'a, sonra $(0.998, 2.0016)$'ya gider ve sonda $\langle c, x \rangle - \langle b, y \rangle$ boşluğu $2.6 \cdot 10^{-10}$ olur. $y$ çarpanları, Bölüm 5'in dual çözümü olan $(1, 1, 0)$'a ulaşır (`TestDiet`). Üçüncü adımdan itibaren $\mu$ her adımda $100$ çarpanıyla azalır. Bu, sınıra $0.99$ adım atmanın etkisidir: adım, $\mu$'yü neredeyse sıfır yapacak olan afin adıma yakındır ve $0.01$ çarpanı geriye kalır.
+$x$'in ilk iki bileşeni $(1, 1)$'den $(0.963, 1.940)$'a, sonra $(0.998, 2.0016)$'ya gider ve sonda $\langle c, x \rangle - \langle b, y \rangle$ boşluğu $2.6 \cdot 10^{-10}$ olur. $y$ çarpanları, Bölüm 5'in dual çözümü olan $(1, 1, 0)$'a ulaşır (`TestDiet`). Üçüncü adımdan itibaren $\mu$ her adımda yüzde birine iner. Bu, sınıra kadar olan yolun $0.99$'unu almanın etkisidir: adım, $\mu$'yü neredeyse sıfır yapacak olan afin adıma yakındır ve $0.01$ çarpanı geriye kalır.
 
 $5$ satırlı ve $10$ sütunlu $100$ rastgele problemde yöntem $8$ ile $14$ arasında adım atar. Optimal değerleri, Bölüm 5'teki kesin simpleks yönteminin değerleriyle $10^{-8}$'in altında bir bağıl hatayla uyuşur (`TestRandomLPs`). @fig:ipm-counts içindeki resim, adım sayısının büyüklükle nasıl arttığını gösterir.
 

@@ -28,13 +28,13 @@ Dolayısıyla $x$ ile $y$'nin orta noktasından geçen $\langle a, z \rangle = \
 $y \notin C$ ve $x \in C$ olduğundan $a \ne 0$. @eq:cvxs-obtuse ölçütü $z \in C$ için $\langle a, z - x \rangle \le 0$ olduğunu söyler; bu birinci eşitsizliktir. İkincisi $\langle a, y - x \rangle = \lVert a \rVert^2 > 0$ eşitsizliğidir. $\langle a, \cdot \rangle$ fonksiyonunun orta noktadaki değeri $\langle a, x \rangle + \frac12 \lVert a \rVert^2$ olur, bu yüzden @def:cvxs-separating-hyperplane içinde $\varepsilon = \frac12 \lVert a \rVert^2$ işe yarar.
 :::
 
-@fig:cvxs-separation içindeki resim, teoremi birim dairenin dışındaki bir nokta için gösterir.
+@fig:cvxs-separation içindeki resim, teoremi birim diskin dışındaki bir nokta için gösterir.
 
 ::: figure fig:cvxs-separation {fig=c4-cvxs-separation width=0.7}
-$y = (2.4, 1.8)$ noktası $C$ birim dairesinin dışındadır ve izdüşümü $P_C(y) = (0.8, 0.6)$ olur. $a = y - P_C(y) = (1.6, 1.2)$ için $\langle a, z \rangle = 4$ doğrusu aradaki boşluğun orta noktasından geçer. $C$ üzerinde $\langle a, z \rangle \le 2$ ve $\langle a, y \rangle = 6$ olur, bu yüzden doğru $y$'yi $C$'den kesin olarak ayırır.
+$y = (2.4, 1.8)$ noktası $C$ birim diskinin dışındadır ve izdüşümü $P_C(y) = (0.8, 0.6)$ olur. $a = y - P_C(y) = (1.6, 1.2)$ için $\langle a, z \rangle = 4$ doğrusu aradaki boşluğun orta noktasından geçer. $C$ üzerinde $\langle a, z \rangle \le 2$ ve $\langle a, y \rangle = 6$ olur, bu yüzden doğru $y$'yi $C$'den kesin olarak ayırır.
 :::
 
-Teoremin, kapalı dışbükey kümelerin tanımı için ilk bir sonucu vardır. Kapalı dışbükey bir küme noktalarıyla tanımlanır, ama onu içeren yarı uzaylarla da kesilip çıkarılır.
+Teoremin, kapalı dışbükey kümelerin betimlenmesi için ilk bir sonucu vardır. Kapalı dışbükey bir küme noktalarıyla tanımlanır, ama onu içeren yarı uzaylarla da kesilip çıkarılır.
 
 ::: proposition prop:cvxs-intersection-halfspaces (Kapalı dışbükey küme yarı uzayların kesişimidir)
 Boş olmayan kapalı dışbükey bir $C \subseteq \mathbb{R}^n$ kümesi, onu içeren bütün kapalı yarı uzayların kesişimidir.
@@ -82,7 +82,7 @@ $C \subseteq \mathbb{R}^n$ ve $x_0 \in \mathbb{R}^n$ olsun. $a \ne 0$ olmak üze
 Yani $C$, hiperdüzlemin iki kapalı yarı uzayından birinin içinde kalır ve hiperdüzlem $x_0$'dan geçer. Genellikle $x_0$, $C$'nin bir sınır noktasıdır. @fig:cvxs-supporting içindeki resim, bir köşede birçok destek hiperdüzlemi olabileceğini, sınırın pürüzsüz bir noktasında ise yalnızca birinin, yani teğetin bulunduğunu gösterir.
 
 ::: figure fig:cvxs-supporting {fig=c4-cvxs-supporting width=0.7}
-Yarıçapı $\frac32$ olan ve $x \le 1$ yarı düzlemiyle kesilen daire. $(1, \frac{\sqrt5}{2})$ köşesinde birçok destek doğrusu vardır ve üçü çizilmiştir. Sınırın pürüzsüz olduğu $(-\frac32, 0)$ noktasında $x = -\frac32$ teğeti tek destek doğrusudur.
+Yarıçapı $\frac32$ olan ve $x \le 1$ yarı düzlemiyle kesilen disk. $(1, \frac{\sqrt5}{2})$ köşesinde birçok destek doğrusu vardır ve üçü çizilmiştir. Sınırın pürüzsüz olduğu $(-\frac32, 0)$ noktasında $x = -\frac32$ teğeti tek destek doğrusudur.
 :::
 
 ::: theorem thm:cvxs-supporting (Destek hiperdüzlemi teoremi)
@@ -112,7 +112,7 @@ $C = C_1 - C_2$ kümesi dışbükeydir ve 0'ı içermez, bu yüzden 0, $C$'nin i
 $\mathbb{R}^2$ içindeki $\{ y < 0 \}$ ve $\{ y > 0 \}$ açık yarı düzlemleri ayrık ve dışbükeydir. $x$ ekseni onları ayırır ve hiçbir doğru onları kesin olarak ayırmaz.
 
 ::: check chk:cvxs-separation
-1. @thm:cvxs-separation ile $(3, 0)$ noktasını birim daireden kesin olarak ayıran bir doğru bulun.
+1. @thm:cvxs-separation ile $(3, 0)$ noktasını birim diskten kesin olarak ayıran bir doğru bulun.
 2. $[0, 1]^2$ karesinin $(1, 1)$ köşesindeki ve $(1, \frac12)$ noktasındaki bütün destek doğrularını bulun.
 3. $\{ (x, y) : y \ge x^2 \}$ ve $\{ (x, y) : y \le -1 \}$ kümeleri ayrıktır. Ayıran bir doğru bulun.
 :::

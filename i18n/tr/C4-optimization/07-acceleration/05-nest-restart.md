@@ -81,7 +81,7 @@ $$ f(\hat x_{j+1}) - f^* \le \frac{4 \kappa}{(K + 1)^2} \big( f(\hat x_j) - f^* 
 çünkü $(K + 1)^2 \ge 8 \kappa$ olur. $j$ üzerinden tümevarım @eq:nest-restart-linear sonucunu verir.
 :::
 
-Böylece yaklaşık $\sqrt{8 \kappa}$ adımlık $\lceil \log_2 (1/\varepsilon) \rceil$ devir, farkı $\varepsilon$ çarpanıyla azaltır. Bu yaklaşık $4.1 \sqrt{\kappa} \log(1/\varepsilon)$ adımdır ve @thm:nest-lower-strong alt sınırıyla aynı mertebededir. $\mu$ değeri yalnızca $K$ seçiminde yer alır: vadide $\sqrt{800} \approx 28.3$ olduğundan $K = 28$ olur. Uyarlamalı yeniden başlatma ise 38 adımlık aralığını $\mu$ olmadan bulur.
+Böylece yaklaşık $\sqrt{8 \kappa}$ adımlık $\lceil \log_2 (1/\varepsilon) \rceil$ devir, farkı $\varepsilon$ katına indirir. Bu yaklaşık $4.1 \sqrt{\kappa} \log(1/\varepsilon)$ adımdır ve @thm:nest-lower-strong alt sınırıyla aynı mertebededir. $\mu$ değeri yalnızca $K$ seçiminde yer alır: vadide $\sqrt{800} \approx 28.3$ olduğundan $K = 28$ olur. Uyarlamalı yeniden başlatma ise 38 adımlık aralığını $\mu$ olmadan bulur.
 
 ## Gradyandaki hatalar
 
@@ -111,5 +111,5 @@ $X$ noktasından $x^*$'a doğru uygulanan @eq:cvxf-first-order dışbükeylik e�
 $t = 2 t_{k-1} \sqrt{s}$ ve $s = 1/L$ ile $E$ değerinin yarısı, baş mertebeden terimler düzeyinde @eq:nest-energy enerjisidir ve $1/t^2$ hızı, @thm:nest-convex-rate içindeki $L/k^2$ hızıdır.
 
 ::: check chk:nest-restart
-$\kappa = 100$ alın. @prop:nest-restart-linear önermesi hangi $K$ değerini seçer ve $f - f^*$ farkını $10^{-6}$ çarpanıyla azaltmak için kaç adımı garanti eder? Bunu vadide @alg:nest-agd-strong algoritmasının 84 adımıyla ve gradyan inişinin 653 adımıyla karşılaştırın.
+$\kappa = 100$ alın. @prop:nest-restart-linear önermesi hangi $K$ değerini seçer ve $f - f^*$ farkının kaç adımda $10^{-6}$ katına ineceğini garanti eder? Bunu vadide @alg:nest-agd-strong algoritmasının 84 adımıyla ve gradyan inişinin 653 adımıyla karşılaştırın.
 :::

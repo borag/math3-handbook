@@ -82,7 +82,7 @@ $x \in \mathbb{R}^n$ için $\operatorname{lse}(x) = \log (e^{x_1} + \dots + e^{x
 
 $m = \max_i x_i$ olsun. $e^{x_1} + \dots + e^{x_n}$ toplamı $e^m$ ile $n e^m$ arasındadır, bu yüzden şu eşitsizlikler geçerlidir:
 $$ \max_i x_i \le \operatorname{lse}(x) \le \max_i x_i + \log n . $$ {#eq:cvxf-lse-bounds}
-Yani log-sum-exp, maksimuma $\log n$ kadar yakın pürüzsüz bir fonksiyondur. Programlar bunu $m + \log \sum_i e^{x_i - m}$ olarak hesaplar: her $e^{x_i - m}$ terimi en çok 1'dir ve toplam taşmaz.
+Yani log-sum-exp, maksimumdan en çok $\log n$ kadar farklı olan pürüzsüz bir fonksiyondur. Programlar bunu $m + \log \sum_i e^{x_i - m}$ olarak hesaplar: her $e^{x_i - m}$ terimi en çok 1'dir ve toplam taşmaz.
 
 ::: proposition prop:cvxf-log-sum-exp (Log-sum-exp dışbükeydir)
 $p = p(x)$, elemanları $p_i = e^{x_i} / \sum_j e^{x_j}$ olan vektör olsun. O zaman $\nabla \operatorname{lse}(x) = p$ ve $\nabla^2 \operatorname{lse}(x) = \operatorname{diag}(p) - p p^{\mathsf T}$ olur ve bu matris pozitif yarı tanımlıdır. Yani $\operatorname{lse}$ dışbükeydir.

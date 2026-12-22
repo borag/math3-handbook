@@ -66,10 +66,10 @@ $$ \nabla f(x + tp)^{\mathsf T} p \ge c_2 \nabla f(x)^{\mathsf T} p . $$ {#eq:qn
 Birincisi @eq:gdes-armijo ile verilen [[armijo-condition|Armijo koşulu]], ikincisi **eğrilik koşulu**dur (curvature condition). Kuvvetli Wolfe koşulları, @eq:qnwt-curvature yerine $\lvert \nabla f(x + tp)^{\mathsf T} p \rvert \le c_2 \lvert \nabla f(x)^{\mathsf T} p \rvert$ koşulunu koyar [@wolfe1969].
 :::
 
-Eğrilik koşulu, $\varphi$ hâlâ dik düştüğü için fazla kısa kalan adımları eler. $s = tp$ için $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$ elde edilir. Böylece @prop:qnwt-bfgs-positive gereğince, Wolfe adımlarıyla çalışan BFGS her $H_k$'yi pozitif tanımlı tutar. Olağan sabitler $c_1 = 10^{-4}$ ve $c_2 = 0.9$'dur [@nocedal2006, Kısım 3.1]. @fig:qnwt-wolfe içindeki resim her iki koşulu da sağlayan adımları gösterir.
+Eğrilik koşulu fazla kısa olan, sonrasında $\varphi$'nin hâlâ dik düştüğü adımları eler. $s = tp$ için $s^{\mathsf T} y = t (\varphi'(t) - \varphi'(0)) \ge (c_2 - 1) t \varphi'(0) > 0$ elde edilir. Böylece @prop:qnwt-bfgs-positive gereğince, Wolfe adımlarıyla çalışan BFGS her $H_k$'yi pozitif tanımlı tutar. Olağan sabitler $c_1 = 10^{-4}$ ve $c_2 = 0.9$'dur [@nocedal2006, Kısım 3.1]. @fig:qnwt-wolfe içindeki resim her iki koşulu da sağlayan adımları gösterir.
 
 ::: figure fig:qnwt-wolfe {fig=c4-qnwt-wolfe width=0.8}
-$\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ için $c_1 = 0.1$ (doğru görünsün diye büyük) ve $c_2 = 0.5$ ile Wolfe adımları. Eğrilik koşulu $t < 0.220$ için sağlanmaz. @eq:qnwt-armijo-w ile verilen kesikli doğru, $(1.578, 1.8)$ aralığında ve $t > 3.422$ için $\varphi$'nin altındadır. Gölgeli adımlar $[0.220, 1.578] \cup [1.8, 3.422]$ kalır.
+$\varphi(t) = 1 - 1.35 t + 1.8 t^2 - 0.85 t^3 + 0.125 t^4$ için $c_1 = 0.1$ (doğru görünsün diye büyük) ve $c_2 = 0.5$ ile Wolfe adımları. Eğrilik koşulu $t < 0.220$ için sağlanmaz. @eq:qnwt-armijo-w ile verilen kesikli doğru, $(1.578, 1.8)$ aralığında ve $t > 3.422$ için $\varphi$'nin altındadır. Boyalı adımlar $[0.220, 1.578] \cup [1.8, 3.422]$ kalır.
 :::
 
 ::: theorem thm:qnwt-wolfe-exists (Wolfe adımları vardır)
@@ -80,7 +80,7 @@ $f$ sürekli türevlenebilir olsun, $\nabla f(x)^{\mathsf T} p < 0$ olsun ve $\v
 
 1. $\ell(t) = \varphi(0) + c_1 t \varphi'(0)$ doğrusu alttan sınırsızdır ve $0^+$ yakınında $\varphi < \ell$ olur. Bu yüzden $\varphi(t') = \ell(t')$ olacak biçimde en küçük bir $t' > 0$ vardır.
 2. Ortalama değer teoremi gereğince bir $t'' \in (0, t')$ için $\varphi'(t'') = (\varphi(t') - \varphi(0))/t' = c_1 \varphi'(0)$ olur. O zaman $c_2 \varphi'(0) < \varphi'(t'') < 0$ çıkar.
-3. Böylece $t''$ her iki kuvvetli Wolfe koşulunu da sıkı biçimde sağlar ve süreklilik gereğince $t''$'ye yakın her $t$ de sağlar.
+3. Böylece $t''$ her iki kuvvetli Wolfe koşulunu da kesin olarak sağlar ve süreklilik gereğince $t''$'ye yakın her $t$ de sağlar.
 
 ## Wolfe koşulları için bir doğru araması
 
@@ -141,7 +141,7 @@ Kesin doğru aramalarıyla kesin dışbükey bir kuadratik üzerinde BFGS, en ç
 $\frac12 x^{\mathsf T} A x$ üzerinde BFGS'nin $z^{\mathsf T} B_k z = 1$ elipsleri. $A$'nın satırları $(6, 2)$ ve $(2, 3)$'tür, başlangıç $x_0 = (1, 1.5)$, $B_0 = I$ ve doğru aramaları kesindir. $B_1$'in özdeğerleri $0.985$ ve $6.978$'dir, $B_2 = A$'dır. $B_1 s_0 = A s_0$ olduğundan, $B_1$ ve $A$ elipsleri $s_0$ doğrusu üzerinde buluşur (kesikli).
 :::
 
-Daha eski DFP güncellemesi [@davidon1959], @eq:qnwt-bfgs-h eşitliğinde $H$ yerine $B$ konup $y$ ile $s$ yer değiştirerek elde edilir. Kötü bir matrisi daha yavaş düzeltir [@nocedal2006, Kısım 6.1]. $v = y - B_k s$ olmak üzere $B_{k+1} = B_k + v v^{\mathsf T} / (v^{\mathsf T} s)$ simetrik rank-bir güncellemesi kiriş denklemini sağlar ama pozitif tanımlılığı kaybedebilir (@exr:qnwt-sr1).
+Daha eski DFP güncellemesi [@davidon1959], @eq:qnwt-bfgs-h eşitliğinde $H$ yerine $B$ konup $y$ ile $s$'nin yerleri değiştirilerek elde edilir. Kötü bir matrisi daha yavaş düzeltir [@nocedal2006, Kısım 6.1]. $v = y - B_k s$ olmak üzere $B_{k+1} = B_k + v v^{\mathsf T} / (v^{\mathsf T} s)$ simetrik rank-bir güncellemesi kiriş denklemini sağlar ama pozitif tanımlılığı kaybedebilir (@exr:qnwt-sr1).
 
 ## Süperlineer yakınsama
 

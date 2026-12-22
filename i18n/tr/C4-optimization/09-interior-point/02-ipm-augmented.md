@@ -38,10 +38,10 @@ nu = next
 
 @sec:ipm-penalty içindeki örnekte $L_\rho(\cdot, \nu)$ fonksiyonunun minimum noktası $x = y = (\rho - \nu)/(2 + 2\rho)$ olur. Buradan $h = -(\nu + 1)/(1 + \rho)$ bulunur ve güncelleme şunu verir:
 $$ \nu_{k+1} + 1 = \frac{\nu_k + 1}{1 + \rho} . $$
-Çarpanın hatası her turda sabit $1 + \rho$ çarpanıyla azalır. $\rho = 1$ ve $\nu_0 = 0$ için $\nu_k = -1 + 2^{-k}$ olur. $\rho = 10$ için hata $11^{-k}$ olur (`TestMultipliers`). @fig:ipm-multipliers ikisini de gösterir. $\rho = 10$ ile ceza yöntemi $h = -1/11$ kısıt hatasında durur. Aynı $\rho$ ile çarpanlar yöntemi ise sekiz turda $10^{-8}$ hatasına ulaşır.
+Çarpanın hatası her turda sabit $1 + \rho$ sayısına bölünür. $\rho = 1$ ve $\nu_0 = 0$ için $\nu_k = -1 + 2^{-k}$ olur. $\rho = 10$ için hata $11^{-k}$ olur (`TestMultipliers`). @fig:ipm-multipliers ikisini de gösterir. $\rho = 10$ ile ceza yöntemi $h = -1/11$ kısıt hatasında durur. Aynı $\rho$ ile çarpanlar yöntemi ise sekiz turda $10^{-8}$ hatasına ulaşır.
 
 ::: figure fig:ipm-multipliers {fig=c4-ipm-multipliers width=0.8}
-$x + y = 1$ kısıtı altında $x^2 + y^2$ için, $\nu_0 = 0$ noktasından başlayan çarpanlar yönteminin $\nu_k + 1$ hatası, logaritmik ölçekte. $\rho = 1$ için hata her turda yarıya iner, $\rho = 10$ için $11$ çarpanıyla azalır.
+$x + y = 1$ kısıtı altında $x^2 + y^2$ için, $\nu_0 = 0$ noktasından başlayan çarpanlar yönteminin $\nu_k + 1$ hatası, logaritmik ölçekte. $\rho = 1$ için hata her turda yarıya iner, $\rho = 10$ için on birde birine iner.
 :::
 
 ## Dual yükseliş

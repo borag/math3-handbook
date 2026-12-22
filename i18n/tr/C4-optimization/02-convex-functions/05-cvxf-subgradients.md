@@ -11,7 +11,7 @@ $\lvert x \rvert$ fonksiyonu dışbükeydir ama $0$ noktasında türevi yoktur. 
 Bu kısımda $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ dışbükey ve has bir fonksiyondur.
 
 ::: theorem thm:cvxf-continuity (Dışbükey fonksiyonlar süreklidir)
-Dışbükey bir $f$ fonksiyonu, $\operatorname{dom} f$ kümesinin içinde süreklidir. Daha açık söylersek, her iç nokta $x$ için tanım kümesinde, üzerinde $f \le M$ olan bir $B(x, 2r)$ yuvarı vardır ve $f$, $B(x, r)$ üzerinde $2 (M - f(x)) / r$ sabitiyle Lipschitz'tir.
+Dışbükey bir $f$ fonksiyonu, $\operatorname{dom} f$ kümesinin iç kısmında süreklidir. Daha açık söylersek, her iç nokta $x$ için tanım kümesinde, üzerinde $f \le M$ olan bir $B(x, 2r)$ yuvarı vardır ve $f$, $B(x, r)$ üzerinde $2 (M - f(x)) / r$ sabitiyle Lipschitz'tir.
 :::
 
 İspatın üç adımı vardır ve @exr:cvxf-continuity-proof alıştırması bunları ister. Birincisi, $f$ fonksiyonu, köşeleri $x \pm \delta e_i$ olan ve tanım kümesinde bulunan çapraz politop üzerinde, köşelerdeki değerleri ve Jensen eşitsizliği sayesinde üstten sınırlıdır. Dolayısıyla bu politopun içindeki bir yuvar üzerinde de üstten sınırlıdır. İkincisi, $f(x) \le \frac12 f(x + h) + \frac12 f(x - h)$ olduğundan $f$ yuvar üzerinde alttan da sınırlıdır. Üçüncüsü, $B(x, r)$ içindeki her doğru parçası boyunca $f$ fonksiyonunun eğimi, bu iki sınırla ve $B(x, 2r)$ kenarına olan $r$ uzaklığıyla kontrol edilir. Tanım kümesinin sınırında süreklilik bozulabilir: $(0, 1)$ üzerinde $0$, $0$ ve $1$ noktalarında $1$ olan fonksiyon $[0, 1]$ üzerinde dışbükeydir.

@@ -11,7 +11,7 @@ $C$ boş olmayan kapalı bir dışbükey küme ve $x \in C$ olsun.
 
 1. $\partial \iota_C(x) = \{ g : \langle g, y - x \rangle \le 0 \text{, şu noktaların her biri için: } y \in C \}$ olduğunu ve bu kümenin kapalı bir dışbükey koni olduğunu gösterin.
 2. $C = [0, 1]^2$ karesi için $\partial \iota_C(x)$ kümesini $x = (\frac12, \frac12)$, $x = (1, \frac12)$ ve $x = (1, 1)$ noktalarında bulun.
-3. Birim daire için, $\lVert x \rVert = 1$ olan bir $x$ noktasında $\partial \iota_C(x)$ kümesini bulun.
+3. Birim disk için, $\lVert x \rVert = 1$ olan bir $x$ noktasında $\partial \iota_C(x)$ kümesini bulun.
 :::
 
 ::: exercise exr:cvxf-quasiconvex-line {level=2}
@@ -79,7 +79,7 @@ theorem convexOn_sq_add_norm :
 :::
 
 ::: exercise exr:cvxf-continuity-proof {level=3}
-@thm:cvxf-continuity teoremini, ondan sonra verilen üç adımda ispatlayın. Adım 1'de $\delta$ sayısını, $x \pm \delta e_i$ köşeleri $\operatorname{dom} f$ kümesinin içinde kalacak şekilde seçin. Sonra bu köşelere sahip, $B(x, \delta / \sqrt{n})$ yuvarını içeren çapraz politopu ve onun her noktasının köşelerinin bir dışbükey bileşimi olduğunu kullanın. Adım 3'te, $y \ne z$ olan $y, z \in B(x, r)$ için $w = z + r (z - y) / \lVert z - y \rVert$ alın ve $z$ noktasını $y$ ile $w$ noktalarının bir dışbükey bileşimi olarak yazın.
+@thm:cvxf-continuity teoremini, ondan sonra verilen üç adımda ispatlayın. Adım 1'de $\delta$ sayısını, $x \pm \delta e_i$ köşeleri $\operatorname{dom} f$ kümesinin iç kısmında kalacak şekilde seçin. Sonra bu köşelere sahip, $B(x, \delta / \sqrt{n})$ yuvarını içeren çapraz politopu ve onun her noktasının köşelerinin bir dışbükey bileşimi olduğunu kullanın. Adım 3'te, $y \ne z$ olan $y, z \in B(x, r)$ için $w = z + r (z - y) / \lVert z - y \rVert$ alın ve $z$ noktasını $y$ ile $w$ noktalarının bir dışbükey bileşimi olarak yazın.
 :::
 
 ::: exercise exr:cvxf-cocoercive-proof {level=3}

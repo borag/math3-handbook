@@ -8,10 +8,10 @@ reviewed_by: ""
 
 Şu bölgede
 $$ x^2 + y^2 \le 5 , \qquad y \le 1 $$ {#eq:kkt-running}
-$f(x, y) = -x - 2y$ fonksiyonunun en küçük olduğu noktayı bulun. Bölge, yarıçapı $\sqrt5$ olan ve üst kısmı $y = 1$ doğrusuyla kesilmiş bir dairedir. $f$ fonksiyonunun $x + 2y = c$ düzey eğrileri paralel doğrulardır ve $c$ büyüdükçe $f$ azalır. @fig:kkt-opening içindeki resimde bir düzey doğrusunu, bölgeden çıkana kadar yukarı ve sağa kaydırın. Doğrunun değdiği son nokta, çemberin doğruyla kesiştiği $(2, 1)$ köşesidir. Demek ki minimum $f(2, 1) = -4$ değeridir.
+$f(x, y) = -x - 2y$ fonksiyonunun en küçük olduğu noktayı bulun. Bölge, yarıçapı $\sqrt5$ olan ve üst kısmı $y = 1$ doğrusuyla kesilmiş bir disktir. $f$ fonksiyonunun $x + 2y = c$ düzey eğrileri paralel doğrulardır ve $c$ büyüdükçe $f$ azalır. @fig:kkt-opening içindeki resimde bir düzey doğrusunu, bölgeden çıkana kadar yukarı ve sağa kaydırın. Doğrunun değdiği son nokta, çemberin doğruyla kesiştiği $(2, 1)$ köşesidir. Demek ki minimum $f(2, 1) = -4$ değeridir.
 
 ::: figure fig:kkt-opening {fig=c4-kkt-opening width=0.75}
-@eq:kkt-running ile verilen bölge (renkli) ve amaç fonksiyonunun $c = 0, 2, 4$ ve $5$ için $x + 2y = c$ düzey doğruları. $c = 4$ doğrusu bölgeye yalnızca $(2, 1)$ köşesinde değer. $c = 5$ doğrusu tam daireye $(1, 2)$ noktasında değer, ama bu nokta kesilip atılmıştır.
+@eq:kkt-running ile verilen bölge (renkli) ve amaç fonksiyonunun $c = 0, 2, 4$ ve $5$ için $x + 2y = c$ düzey doğruları. $c = 4$ doğrusu bölgeye yalnızca $(2, 1)$ köşesinde değer. $c = 5$ doğrusu tam diske $(1, 2)$ noktasında değer, ama bu nokta kesilip atılmıştır.
 :::
 
 Kesme olmasaydı minimum $(1, 2)$ noktasında olurdu; orada $-\nabla f = (1, 2)$ vektörü çemberin dış normali yönündedir. Bu, N2, Bölüm 9'daki Lagrange kuralıdır. Köşede iki kısıt eşitlikle sağlanır ve kural değişir. $-\nabla f(2, 1) = (1, 2)$ vektörü tek bir normalin katı değil, iki normalin negatif olmayan ağırlıklarla bir bileşimidir:
@@ -27,7 +27,7 @@ Programlar `examples/C4/kkt/` içindedir. Her resim, `figs/C4/` içindeki ve res
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - bir problemi standart biçimde yazmak, bir minimum noktasının var olup olmadığına ve problemin dışbükey olup olmadığına karar vermek;
-- kısıtsız bir noktanın minimum olup olmadığını gradyan ve Hesse matrisinin özdeğerleriyle test etmek;
+- kısıtsız durumda bir noktanın minimum noktası olup olmadığını gradyan ve Hesse matrisinin özdeğerleriyle test etmek;
 - dışbükey bir küme üzerinde birinci mertebeden koşulu normal koni ile ve izdüşümün bir sabit noktası olarak yazmak;
 - bir kısıt nitelemesini kontrol etmek, KKT koşullarını yazmak ve bunları aktif kümenin durumlarına ayırarak çözmek;
 - bir KKT noktasının kesin yerel minimum noktası olup olmadığına kritik koni ile karar vermek;

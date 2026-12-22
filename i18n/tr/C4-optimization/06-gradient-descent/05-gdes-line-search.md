@@ -115,7 +115,7 @@ $\mu \le L$ olduğundan $0 < \mu t_{\min} \le \mu \beta / L < 1$ olur. $k$ üzer
 4. İspat, değişen adımlara dikkat edilerek @thm:gdes-convex-rate ispatını izler; bu, @exr:gdes-backtracking-proof alıştırmasıdır.
 :::
 
-$t_0 \ge \beta/L$ olduğunda sınırlar, @thm:gdes-nonconvex-rate, @thm:gdes-strong-rate ve @thm:gdes-convex-rate teoremlerindeki sınırların $L$ yerine $L/\beta$ konmuş hâlidir. $\beta = \frac12$ için en çok $2$ çarpanı kadar kayıp olur ve hiçbir sabitin bilinmesi gerekmez. Bir adımdaki deneme sayısı en çok $1 + \log_{1/\beta} (t_0/t_{\min})$'dir. Genel bir $c$ için hızlar yalnızca sabitlerinde değişir; @exr:gdes-armijo-rule, Armijo'nun analizini izler [@armijo1966].
+$t_0 \ge \beta/L$ olduğunda sınırlar, @thm:gdes-nonconvex-rate, @thm:gdes-strong-rate ve @thm:gdes-convex-rate teoremlerindeki sınırların $L$ yerine $L/\beta$ konmuş hâlidir. $\beta = \frac12$ için sınırlar en çok $2$ çarpanıyla kötüleşir ve hiçbir sabitin bilinmesi gerekmez. Bir adımdaki deneme sayısı en çok $1 + \log_{1/\beta} (t_0/t_{\min})$'dir. Genel bir $c$ için hızlar yalnızca sabitlerinde değişir; @exr:gdes-armijo-rule, Armijo'nun analizini izler [@armijo1966].
 
 Boyd ve Vandenberghe geri izlemeyi şu fonksiyon üzerinde dener:
 $$ f(x, y) = e^{x + 3y - 0.1} + e^{x - 3y - 0.1} + e^{-x - 0.1} , $$

@@ -13,7 +13,7 @@ $x + y - 4 \le 0$, $-x \le 0$ ve $-y \le 0$ kısıtlarıyla $-xy$ fonksiyonunu m
 :::
 
 ::: answer chk:kkt-unconstrained
-$(3x^2 - 3, \ 2y)$ gradyanı $(1, 0)$ ve $(-1, 0)$ noktalarında sıfırdır. Hesse matrisi, köşegen elemanları $6x$ ve $2$ olan köşegen matristir. $(1, 0)$ noktasında $6$ ve $2$ özdeğerleri pozitiftir, bu yüzden bu nokta bir kesin yerel minimum noktasıdir. $(-1, 0)$ noktasında özdeğerler $-6$ ve $2$'dir, bu yüzden bu nokta bir eyer noktasıdır. Yerel minimum noktası global değildir, çünkü $x \to -\infty$ iken $f(x, 0) \to -\infty$ olur.
+$(3x^2 - 3, \ 2y)$ gradyanı $(1, 0)$ ve $(-1, 0)$ noktalarında sıfırdır. Hesse matrisi, köşegen elemanları $6x$ ve $2$ olan köşegen matristir. $(1, 0)$ noktasında $6$ ve $2$ özdeğerleri pozitiftir, bu yüzden bu nokta bir kesin yerel minimum noktasıdır. $(-1, 0)$ noktasında özdeğerler $-6$ ve $2$'dir, bu yüzden bu nokta bir eyer noktasıdır. Yerel minimum noktası global değildir, çünkü $x \to -\infty$ iken $f(x, 0) \to -\infty$ olur.
 :::
 
 ::: answer chk:kkt-convex-set
@@ -25,7 +25,7 @@ Kısıt $g = 2 - x - y \le 0$'dır. Durağanlık koşulu $(2x, 2y) + \lambda (-1
 :::
 
 ::: answer chk:kkt-second-order
-$(0, 0)$ noktasında durağanlık koşulu $(0, 2) + \nu (0, -c) = 0$ olarak yazılır, bu yüzden $\nu^* = 2/c$ olur. Lagrange fonksiyonunun Hesse matrisi, köşegen elemanları $-2 + 2\nu^* = -2 + 4/c$ ve $2$ olan köşegen matristir. Kısıtın teğet uzayını $(1, 0)$ gerer, bu yüzden indirgenmiş Hesse matrisi $-2 + 4/c$'dir. Bu değer $c < 2$ için pozitiftir ve orijin o zaman bir kesin yerel minimum noktasıdir. Kısıt üzerinde $y = x^2/c$ olur, bu yüzden $f = x^4/c^2 + (2/c - 1) x^2$ bulunur. $c = 2$ için bu $x^4/4$ olur, yani test bir şey söylemese de orijin hâlâ bir kesin minimum noktasıdir. $c > 2$ için orijin bir minimum noktası değildir.
+$(0, 0)$ noktasında durağanlık koşulu $(0, 2) + \nu (0, -c) = 0$ olarak yazılır, bu yüzden $\nu^* = 2/c$ olur. Lagrange fonksiyonunun Hesse matrisi, köşegen elemanları $-2 + 2\nu^* = -2 + 4/c$ ve $2$ olan köşegen matristir. Kısıtın teğet uzayını $(1, 0)$ gerer, bu yüzden indirgenmiş Hesse matrisi $-2 + 4/c$'dir. Bu değer $c < 2$ için pozitiftir ve orijin o zaman bir kesin yerel minimum noktasıdır. Kısıt üzerinde $y = x^2/c$ olur, bu yüzden $f = x^4/c^2 + (2/c - 1) x^2$ bulunur. $c = 2$ için bu $x^4/4$ olur, yani test bir şey söylemese de orijin hâlâ bir kesin minimum noktasıdır. $c > 2$ için orijin bir minimum noktası değildir.
 :::
 
 ::: answer chk:kkt-convex
@@ -47,7 +47,7 @@ $g_1 = x^2 + y^2 - 1$ ve $g_2 = -y$ yazın. $(1, 0)$ noktasında ikisi de aktift
 :::
 
 ::: solution exr:kkt-saddle-line
-Evet. $y = 0$ doğrusu üzerinde $f = x^2 \ge 0$ olur, bu yüzden $(0, 0)$ hatta bir kesin global minimum noktasıdir. $f$'nin Hesse matrisi, köşegen elemanları $2$ ve $-2$ olan köşegen matristir ve belirsizdir. Ama $\nabla f(0, 0) = 0$ olduğundan $\nu^* = 0$ olur, bu yüzden $H$, $f$'nin Hesse matrisidir ve kritik koni $d_2 = 0$ doğrusudur. Orada $d \ne 0$ için $d^{\mathsf T} H d = 2 d_1^2 > 0$ olur ve @thm:kkt-second-order teoreminin 2. maddesi uygulanır.
+Evet. $y = 0$ doğrusu üzerinde $f = x^2 \ge 0$ olur, bu yüzden $(0, 0)$ hatta bir kesin global minimum noktasıdır. $f$'nin Hesse matrisi, köşegen elemanları $2$ ve $-2$ olan köşegen matristir ve belirsizdir. Ama $\nabla f(0, 0) = 0$ olduğundan $\nu^* = 0$ olur, bu yüzden $H$, $f$'nin Hesse matrisidir ve kritik koni $d_2 = 0$ doğrusudur. Orada $d \ne 0$ için $d^{\mathsf T} H d = 2 d_1^2 > 0$ olur ve @thm:kkt-second-order teoreminin 2. maddesi uygulanır.
 :::
 
 ::: solution exr:kkt-triangle
@@ -63,7 +63,7 @@ Köşe noktası $(x_\varepsilon, 1 + \varepsilon)$'dur ve $x_\varepsilon = \sqrt
 :::
 
 ::: solution exr:kkt-no-multiplier
-Yarıçapı $1$ olan iki daire yalnızca orijinde birbirine değer, bu yüzden olurlu küme $\{ (0, 0) \}$'dır ve orijin minimum noktasıdır. Hiçbir noktada iki $g_i$ birden $< 0$ değildir, bu yüzden Slater koşulu bozulur. Orijinde $\nabla g_1 = (-2, 0)$ ve $\nabla g_2 = (2, 0)$'dır ve $(1, 1) + \lambda_1 (-2, 0) + \lambda_2 (2, 0) = 0$ durağanlık koşulu ikinci bileşende bozulur.
+Yarıçapı $1$ olan iki disk yalnızca orijinde birbirine değer, bu yüzden olurlu küme $\{ (0, 0) \}$'dır ve orijin minimum noktasıdır. Hiçbir noktada iki $g_i$ birden $< 0$ değildir, bu yüzden Slater koşulu bozulur. Orijinde $\nabla g_1 = (-2, 0)$ ve $\nabla g_2 = (2, 0)$'dır ve $(1, 1) + \lambda_1 (-2, 0) + \lambda_2 (2, 0) = 0$ durağanlık koşulu ikinci bileşende bozulur.
 :::
 
 ::: solution exr:kkt-mfcq-not-licq
@@ -71,7 +71,7 @@ $(-1, 0)$, $(0, -1)$ ve $(-1, -1)$ gradyanlarının üçü de $\mathbb{R}^2$ iç
 :::
 
 ::: solution exr:kkt-entropy
-İki denklemin $\eta$ ve $\beta$ çarpanlarıyla durağanlık koşulu $\log p_i + 1 + \eta + \beta a_i = 0$ olarak yazılır, bu yüzden $p_i = e^{-1 - \eta} e^{-\beta a_i}$ olur ve $\sum_i p_i = 1$ eşitliği $p_i = e^{-\beta a_i} / Z(\beta)$ verir. $m(\beta) = \sum_i a_i p_i$ ortalamasının türevi $-\sum_i (a_i - m(\beta))^2 p_i < 0$'dır, çünkü $a_i$'lerin hepsi birbirine eşit değildir. Ortalama, $\beta \to -\infty$ iken $\max a_i$'ye, $\beta \to +\infty$ iken $\min a_i$'ye yakınsar. Bu yüzden $m(\beta) = m$ eşitliğini sağlayan tek bir $\beta$ vardır. Amaç fonksiyonu $p > 0$ üzerinde kesin dışbükeydir ve kısıtlar afindir, bu yüzden bu KKT noktası tek minimum noktasıdır.
+İki denklemin $\eta$ ve $\beta$ çarpanlarıyla durağanlık koşulu $\log p_i + 1 + \eta + \beta a_i = 0$ olarak yazılır, bu yüzden $p_i = e^{-1 - \eta} e^{-\beta a_i}$ olur ve $\sum_i p_i = 1$ eşitliği $p_i = e^{-\beta a_i} / Z(\beta)$ verir. $m(\beta) = \sum_i a_i p_i$ ortalamasının türevi $-\sum_i (a_i - m(\beta))^2 p_i < 0$'dır, çünkü $a_i$'lerin en az ikisi birbirinden farklıdır. Ortalama, $\beta \to -\infty$ iken $\max a_i$'ye, $\beta \to +\infty$ iken $\min a_i$'ye yakınsar. Bu yüzden $m(\beta) = m$ eşitliğini sağlayan tek bir $\beta$ vardır. Amaç fonksiyonu $p > 0$ üzerinde kesin dışbükeydir ve kısıtlar afindir, bu yüzden bu KKT noktası tek minimum noktasıdır.
 :::
 
 ::: solution exr:kkt-portfolio-compute
@@ -114,7 +114,7 @@ olur, yani $d^{\mathsf T} H d \ge 0$.
 
 ::: solution exr:kkt-karush
 1. $\gamma$, $d$ için verilen eğri olsun. O zaman $x_k = \gamma(1/k)$ noktaları $S$ içindedir ve $k(x_k - x^*) \to d$ olur, bu yüzden $d \in T_S(x^*)$ bulunur. @prop:kkt-tangent-linearized ile bu $\mathcal{F}(x^*) = T_S(x^*)$ verir. @thm:kkt-licq ispatının 1, 2, 3 ve 4. adımları, çarpanların tekliği dışında, LICQ'yu yalnızca bu eşitlik yoluyla kullanır.
-2. Orijinde $g_1 = -y$ ve $g_2 = y - x^3$ ikisi de aktiftir ve gradyanları $(0, -1)$ ile $(0, 1)$'dir. Bu yüzden $\mathcal{F}(0) = \{ d : d_2 = 0 \}$ kümesi $(-1, 0)$'ı içerir. Bu hıza sahip bir eğri için küçük $t > 0$ değerlerinde $x < 0$ olur, ama $S$ üzerinde $x^3 \ge y \ge 0$ olduğundan orada $x \ge 0$ olmalıdır.
+2. Orijinde $g_1 = -y$ ve $g_2 = y - x^3$ kısıtlarının ikisi de aktiftir ve gradyanları $(0, -1)$ ile $(0, 1)$'dir. Bu yüzden $\mathcal{F}(0) = \{ d : d_2 = 0 \}$ kümesi $(-1, 0)$'ı içerir. Bu hıza sahip bir eğri için küçük $t > 0$ değerlerinde $x < 0$ olur, ama $S$ üzerinde $x^3 \ge y \ge 0$ olduğundan orada $x \ge 0$ olmalıdır.
 :::
 
 ::: solution exr:kkt-kuhn-tucker

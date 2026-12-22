@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Dışbükeylik, bir fonksiyonun yukarı doğru eğrildiğini söyler ama ne kadar eğrildiğini söylemez. Bölüm 6 ile 8 arasındaki yöntemlerin hızları, $f$ fonksiyonunun eğriliğini alttan ve üstten sınırlayan iki sayıya bağlıdır.
+Dışbükeylik, bir fonksiyonun yukarı doğru eğrildiğini söyler ama ne kadar eğrildiğini söylemez. Bölüm 6-8'deki yöntemlerin hızları, $f$ fonksiyonunun eğriliğini alttan ve üstten sınırlayan iki sayıya bağlıdır.
 
 ## İki kuadratik sınır
 
@@ -20,7 +20,7 @@ $\mu > 0$ olsun. $f(x) - \frac{\mu}{2} \lVert x \rVert^2$ dışbükey ise $f$ fo
 $L > 0$ olsun. $f$'nin gradyanı $L$ sabitli bir [[lipschitz-map|Lipschitz dönüşümü]] ise, yani her $x, y$ için $\lVert \nabla f(x) - \nabla f(y) \rVert \le L \lVert x - y \rVert$ ise $f$ fonksiyonuna **L-pürüzsüz** (L-smooth) denir.
 :::
 
-Kuvvetli dışbükey bir fonksiyon kesin dışbükeydir. $\frac{\mu}{2} \lVert x \rVert^2$ fonksiyonunun kendisi $\mu$ modülüyle kuvvetli dışbükeydir ve gradyanı $\mu x$ olduğu için $\mu$-düzgündür. $\mathbb{R}$ üzerinde $e^x$ fonksiyonu kesin dışbükeydir ama kuvvetli dışbükey değildir, çünkü $e^x - \frac{\mu}{2} x^2$ fonksiyonunun ikinci türevi $e^x - \mu$'dür ve $x < \log \mu$ için negatiftir. $e^x$ L-pürüzsüz de değildir, çünkü $e^x$ her doğrusal fonksiyondan daha hızlı büyür.
+Kuvvetli dışbükey bir fonksiyon kesin dışbükeydir. $\frac{\mu}{2} \lVert x \rVert^2$ fonksiyonunun kendisi $\mu$ modülüyle kuvvetli dışbükeydir ve gradyanı $\mu x$ olduğu için $\mu$-pürüzsüzdür. $\mathbb{R}$ üzerinde $e^x$ fonksiyonu kesin dışbükeydir ama kuvvetli dışbükey değildir, çünkü $e^x - \frac{\mu}{2} x^2$ fonksiyonunun ikinci türevi $e^x - \mu$'dür ve $x < \log \mu$ için negatiftir. $e^x$ L-pürüzsüz de değildir, çünkü $e^x$ her doğrusal fonksiyondan daha hızlı büyür.
 
 ::: proposition prop:cvxf-strong-quadratic-bound (Kuadratik alt sınır)
 $f$, $\mu$ modülüyle kuvvetli dışbükey olsun. O zaman her $x, y$ için şu eşitsizlik geçerlidir:
@@ -62,7 +62,7 @@ Kuvvetli dışbükey bir fonksiyonun tek bir minimum noktası vardır. @eq:cvxf-
 
 Bir matris eşitsizliğinde $A \preceq B$, $B - A$ matrisinin pozitif yarı tanımlı olduğu anlamına gelir.
 
-::: proposition prop:cvxf-hessian-bounds (Hesse matrisiyle kuvvetli dışbükeylik ve düzgünlük)
+::: proposition prop:cvxf-hessian-bounds (Hesse matrisiyle kuvvetli dışbükeylik ve pürüzsüzlük)
 $f$, $C^2$ sınıfından olsun ve $0 < \mu \le L$ olsun.
 
 1. $f$ fonksiyonu ancak ve ancak her $x$ için $\mu I \preceq \nabla^2 f(x)$ ise $\mu$ modülüyle kuvvetli dışbükeydir.

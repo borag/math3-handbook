@@ -88,7 +88,7 @@ $$ \sum_i \alpha_i (v_i, 1) + \sum_j \mu_j (d_j, 0) = (x, 1) , \qquad \alpha, \m
 Farkas lemması (@thm:cvxs-farkas) gereğince, her $i$ için $\langle a', v_i \rangle + \beta' \ge 0$, her $j$ için $\langle a', d_j \rangle \ge 0$ ve $\langle a', x \rangle + \beta' < 0$ olan bir $(a', \beta') \in \mathbb{R}^{n+1}$ vardır. $a = -a'$ ve $\beta = \beta'$ alın. O zaman $(a, \beta) \in Q^\circ$ ve $\langle a, x \rangle > \beta$ olur. $\gamma \ge 0$ olmak üzere $(a, \beta) = \sum_k \gamma_k (a_k, \beta_k)$ yazın. $x$ bütün $\langle a_k, x \rangle \le \beta_k$ eşitsizliklerini sağlasaydı $\langle a, x \rangle \le \beta$ de sağlanırdı. Demek ki $x$ bunlardan birini sağlamaz.
 :::
 
-Diyet bölgesi için $v_i$ olarak dört köşe, yön olarak da $d_1 = (1, 0)$ ve $d_2 = (0, 1)$ alınabilir: bölge, köşelerin oluşturduğu dörtgen ile birinci bölgenin toplamıdır. Bir politop için hiç $d_j$ yoktur ve teorem yine @prop:cvxs-minkowski-weyl-bounded önermesidir.
+Diyet bölgesi için $v_i$ olarak dört köşe, yön olarak da $d_1 = (1, 0)$ ve $d_2 = (0, 1)$ alınabilir: bölge, köşelerin oluşturduğu dörtgen ile birinci çeyrek düzlemin toplamıdır. Bir politop için hiç $d_j$ yoktur ve teorem yine @prop:cvxs-minkowski-weyl-bounded önermesidir.
 
 ## Köşelerden biri optimaldir
 

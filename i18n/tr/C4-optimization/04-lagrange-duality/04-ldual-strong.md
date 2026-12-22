@@ -14,7 +14,7 @@ $d^* = p^*$ olduğunda problemde **güçlü dualite** (strong duality) vardır: 
 $$ \mathcal{G} = \{ (u, t) \in \mathbb{R}^m \times \mathbb{R} : g(x) \le u \text{ ve } f(x) \le t \text{ olacak biçimde bir } x \} . $$
 Tek bir kısıt için $\lambda \ge 0$ fiyatı, eğimi $-\lambda$ olan $t + \lambda u = c$ doğrularını verir. $q(\lambda) = \inf_x ( f(x) + \lambda g(x) )$ değeri, $\mathcal{G}$ kümesinin doğrunun üstünde ya da üzerinde kaldığı en büyük $c$ sayısıdır; yani $q(\lambda)$, böyle doğruların en yükseğinin $u = 0$ eksenini kestiği yüksekliktir. Dual problem, eksenle en yüksekte kesişen doğruyu arar. $p^*$ primal değeri, $\mathcal{G}$ kümesinin eksen üzerindeki en alçak noktasıdır. Güçlü dualite, bir doğrunun ya da bir doğru dizisinin $(0, p^*)$ noktasına kadar çıktığını söyler.
 
-$\mathcal{G}$ dışbükey olduğunda destek hiperdüzlemi teoremi, $(0, p^*)$ sınır noktasından geçen ve $\mathcal{G}$ kümesinin tamamını üstünde bırakan bir doğru verir. Tek tehlike, $-\lambda$ eğimi olmayan dikey bir doğrudur. Slater koşulu eksenin kesin olarak solunda $\mathcal{G}$ kümesinin bir noktasını verir, bu yüzden $(0, p^*)$ noktasından geçen ve $\mathcal{G}$ kümesini sağında bırakan dikey bir doğru olamaz. Bu, @thm:kkt-convex-slater ispatıydı ve sonucu güçlü dualitedir.
+$\mathcal{G}$ dışbükey olduğunda destek hiperdüzlemi teoremi, $(0, p^*)$ sınır noktasından geçen ve $\mathcal{G}$ kümesinin tamamını üstünde bırakan bir doğru verir. Tek tehlike, $-\lambda$ eğimi olmayan düşey bir doğrudur. Slater koşulu eksenin kesin olarak solunda $\mathcal{G}$ kümesinin bir noktasını verir, bu yüzden $(0, p^*)$ noktasından geçen ve $\mathcal{G}$ kümesini sağında bırakan düşey bir doğru olamaz. Bu, @thm:kkt-convex-slater ispatıydı ve sonucu güçlü dualitedir.
 
 ## Teorem
 
@@ -29,7 +29,7 @@ $f, g_1, \dots, g_m \colon \mathbb{R}^n \to \mathbb{R}$ dışbükey olsun. Eşit
 2. *Ayırma.* Bir $x$ için $g(x) \le u$, $Ax - b = v$ ve $f(x) \le t$ olan $(u, v, t)$ üçlülerinin kümesi $\mathcal{G}$ dışbükeydir, çünkü $g_i$ ve $f$ dışbükeydir ve $Ax - b$ afindir. Bu küme, $s < p^*$ için $(0, 0, s)$ noktalarının dışbükey kümesiyle kesişmez. @prop:cvxs-disjoint-separation gereğince şu koşulu sağlayan bir $(\lambda, \nu, \mu) \ne 0$ vardır:
 $$ \langle \lambda, u \rangle + \langle \nu, v \rangle + \mu t \ge \mu p^* \quad \text{şu noktaların her biri için: } (u, v, t) \in \mathcal{G} , $$
 ve bu eşitsizlik, @thm:kkt-convex-slater ispatının 2. adımındaki gibi $s \to p^*$ alınarak elde edilir. $\mathcal{G}$ kümesi her noktasıyla birlikte $u$ ve $t$ değerleri daha büyük olan bütün noktaları da içerdiğinden ayrıca $\lambda \ge 0$ ve $\mu \ge 0$'dır.
-3. *Dikey değil.* $\mu = 0$ olsun. $\bar x$ noktası $(g(\bar x), 0, f(\bar x)) \in \mathcal{G}$ verir, dolayısıyla $\langle \lambda, g(\bar x) \rangle \ge 0$ olur. $\lambda \ge 0$ ve $g(\bar x) < 0$ olduğundan bu, $\lambda = 0$ olmasını zorunlu kılar. O zaman her $x$ için $\langle \nu, Ax - b \rangle \ge 0$ olur. $x$'in alttan sınırlı bir afin fonksiyonu sabittir. Bu yüzden $A^{\mathsf T} \nu = 0$ olur ve $A$ matrisinin satırları bağımsız olduğundan $\nu = 0$ çıkar. Bu, $(\lambda, \nu, \mu) \ne 0$ ile çelişir. Demek ki $\mu > 0$'dır.
+3. *Düşey değil.* $\mu = 0$ olsun. $\bar x$ noktası $(g(\bar x), 0, f(\bar x)) \in \mathcal{G}$ verir, dolayısıyla $\langle \lambda, g(\bar x) \rangle \ge 0$ olur. $\lambda \ge 0$ ve $g(\bar x) < 0$ olduğundan bu, $\lambda = 0$ olmasını zorunlu kılar. O zaman her $x$ için $\langle \nu, Ax - b \rangle \ge 0$ olur. $x$'in alttan sınırlı bir afin fonksiyonu sabittir. Bu yüzden $A^{\mathsf T} \nu = 0$ olur ve $A$ matrisinin satırları bağımsız olduğundan $\nu = 0$ çıkar. Bu, $(\lambda, \nu, \mu) \ne 0$ ile çelişir. Demek ki $\mu > 0$'dır.
 4. *Bir dual optimal ikili.* $\lambda^* = \lambda / \mu \ge 0$ ve $\nu^* = \nu / \mu$ olsun. Her $x$, $\mathcal{G}$ kümesinin $(g(x), Ax - b, f(x))$ noktasını verir, dolayısıyla $\mathcal{L}(x, \lambda^*, \nu^*) \ge p^*$ olur. Buradan $q(\lambda^*, \nu^*) \ge p^*$ çıkar. Zayıf dualite gereğince $q(\lambda^*, \nu^*) \le d^* \le p^*$'dır, dolayısıyla üçü de eşittir ve $(\lambda^*, \nu^*)$ dual optimaldir.
 :::
 
@@ -70,10 +70,10 @@ burada eşitsizlik $x = 1$ ve $x = -1$ alınarak elde edilir. $\lambda = 2$ içi
 2. $x^2 / y$ fonksiyonu, $x^2$'nin perspektifi olarak $D$ üzerinde dışbükeydir (@prop:cvxf-perspective). Olurlu bir noktada $x = 0$ olur, dolayısıyla $p^* = e^0 = 1$ olur. $\lambda \ge 0$ için $x = t$ ve $y = t^3$ alın ve $t \to \infty$ olsun. O zaman $e^{-t} + \lambda / t \to 0$ olur ve Lagrange fonksiyonu pozitiftir, dolayısıyla $q(\lambda) = 0$ ve $d^* = 0$ olur.
 :::
 
-@fig:ldual-gap içindeki resim birinci problemi gösterir. $\mathcal{G}$ kümesi, burada $(x, f(x))$ ikililerinin kümesi, dışbükey değildir ve en iyi doğru ona eksenin iki yanındaki iki noktada değer. İkinci problemde $\mathcal{G}$ kümesi dışbükeydir ama tanım kümesinin hiçbir noktasında $x^2 / y < 0$ değildir. $\mathcal{G}$ kümesi eksenin soluna uzanmaz ve ayıran doğru diktir.
+@fig:ldual-gap içindeki resim birinci problemi gösterir. $\mathcal{G}$ kümesi, burada $(x, f(x))$ ikililerinin kümesi, dışbükey değildir ve en iyi doğru ona eksenin iki yanındaki iki noktada değer. İkinci problemde $\mathcal{G}$ kümesi dışbükeydir ama tanım kümesinin hiçbir noktasında $x^2 / y < 0$ değildir. $\mathcal{G}$ kümesi eksenin soluna uzanmaz ve ayıran doğru düşeydir.
 
 ::: figure fig:ldual-gap {fig=c4-ldual-gap width=0.75}
-$-1.6 \le x \le 1.6$ için $(u, t) = (x, (x^2 - 1)^2 - 2x)$ ikililerinin eğrisi. $u \le 0$ olurlu kısmı vurgu renginde gösterilmiştir. Eğrinin eksen üzerindeki en alçak noktası $(0, 1) = (0, p^*)$'dır. Kesikli $t = -2u$ doğrusu eğriye $u = -1$ ve $u = 1$ noktalarında değer ve ekseni $d^* = 0$ noktasında keser. Boşluk $1$'dir.
+$-1.6 \le x \le 1.6$ için $(u, t) = (x, (x^2 - 1)^2 - 2x)$ ikililerinin eğrisi. $u \le 0$ olurlu kısmı vurguludur. Eğrinin eksen üzerindeki en alçak noktası $(0, 1) = (0, p^*)$'dır. Kesikli $t = -2u$ doğrusu eğriye $u = -1$ ve $u = 1$ noktalarında değer ve ekseni $d^* = 0$ noktasında keser. Boşluk $1$'dir.
 :::
 
 ::: check chk:ldual-strong

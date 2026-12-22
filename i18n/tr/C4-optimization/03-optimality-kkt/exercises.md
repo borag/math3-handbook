@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:kkt-half-disc-active {level=1}
-$S$, $x^2 + y^2 \le 1$, $y \ge 0$ ile verilen yarım daire olsun. $(1, 0)$, $(0, 1)$ ve $(0, 0)$ noktalarındaki aktif kısıtları bulun ve her noktada LICQ koşulunu kontrol edin.
+$S$, $x^2 + y^2 \le 1$, $y \ge 0$ ile verilen yarım disk olsun. $(1, 0)$, $(0, 1)$ ve $(0, 0)$ noktalarındaki aktif kısıtları bulun ve her noktada LICQ koşulunu kontrol edin.
 :::
 
 ::: exercise exr:kkt-saddle-line {level=1}
@@ -39,7 +39,7 @@ $-x \le 0$, $-y \le 0$ ve $-x - y \le 0$ kısıtlarını ve $(0, 0)$ noktasını
 :::
 
 ::: exercise exr:kkt-entropy {level=2}
-$a_1, \dots, a_n$ hepsi birbirine eşit olmayan sayılar olsun ve $\min a_i < m < \max a_i$ olsun. $p > 0$ açık kümesinde $\sum_i p_i = 1$ ve $\sum_i a_i p_i = m$ kısıtlarıyla $\sum_i p_i \log p_i$'yi minimize edin. Minimum noktasının, tek bir $\beta$ için, $Z(\beta) = \sum_k e^{-\beta a_k}$ olmak üzere $p_i = e^{-\beta a_i} / Z(\beta)$ Gibbs dağılımı olduğunu gösterin.
+$a_1, \dots, a_n$ en az ikisi birbirinden farklı sayılar olsun ve $\min a_i < m < \max a_i$ olsun. $p > 0$ açık kümesinde $\sum_i p_i = 1$ ve $\sum_i a_i p_i = m$ kısıtlarıyla $\sum_i p_i \log p_i$'yi minimize edin. Minimum noktasının, tek bir $\beta$ için, $Z(\beta) = \sum_k e^{-\beta a_k}$ olmak üzere $p_i = e^{-\beta a_i} / Z(\beta)$ Gibbs dağılımı olduğunu gösterin.
 :::
 
 ::: exercise exr:kkt-portfolio-compute {level=2 compute=true}

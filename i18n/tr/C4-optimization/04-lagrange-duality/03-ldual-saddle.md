@@ -31,7 +31,7 @@ Her $x' \in X$ ve $y' \in Y$ için $\inf_x F(x, y') \le F(x', y') \le \sup_y F(x
 
 ## Eyer noktaları
 
-İki değerin de erişildiği durumda minimaks eşitsizliğinde eşitlik, iki tarafın da yerinden oynamak istemediği bir nokta çifti demektir.
+İki değere de ulaşıldığı durumda minimaks eşitsizliğinde eşitlik, iki tarafın da yerinden oynamak istemediği bir nokta çifti demektir.
 
 ::: definition def:ldual-saddle-point (Lagrange fonksiyonunun eyer noktası)
 $x^* \in D$ ve $\lambda^* \ge 0$ olmak üzere şu koşulu sağlayan bir $(x^*, \lambda^*, \nu^*)$ üçlüsüne **Lagrange fonksiyonunun eyer noktası** (saddle point of the Lagrange function) denir:
@@ -51,7 +51,7 @@ $(x^*, \lambda^*, \nu^*)$ bir eyer noktası olsun. @eq:ldual-saddle içindeki bi
 @fig:ldual-saddle içindeki resim, @eq:ldual-running ile verilen ve bölüm boyunca izlenen örneğin eyer noktasını düzey eğrilerinin bir kesişimi olarak gösterir. $(x^*, \lambda^*) = (2, 2)$ noktası N2 anlamında da bir eyer noktasıdır: $\mathcal{L}$ fonksiyonunun, yerel ekstremum olmayan bir kritik noktasıdır. Ama $\lambda$ üzerindeki maksimum kesin değildir. Kısıt aktiftir, yani $g(2) = 0$'dır ve $x = 2$ doğrusu üzerinde $\mathcal{L}(2, \lambda) = 5 + \lambda g(2) = 5$ fonksiyonu sabittir.
 
 ::: figure fig:ldual-saddle {fig=c4-ldual-saddle width=0.75}
-$\mathcal{L}(x, \lambda) = x^2 + 1 + \lambda (x - 2)(x - 4)$ fonksiyonunun $3, 4, 5, 6$ ve $7$ düzeyleri için düzey eğrileri. Vurgu renginde gösterilen $\mathcal{L} = 5$ düzey eğrisi, $x = 2$ doğrusu ile $\lambda = (x + 2)/(4 - x)$ eğrisinden oluşur ve ikisi $(2, 2)$ eyer noktasında kesişir. $\lambda = 2$ doğrusu boyunca $3(x - 2)^2 + 5$ fonksiyonu minimumunu $x = 2$ noktasında alır.
+$\mathcal{L}(x, \lambda) = x^2 + 1 + \lambda (x - 2)(x - 4)$ fonksiyonunun $3, 4, 5, 6$ ve $7$ düzeyleri için düzey eğrileri. $\mathcal{L} = 5$ düzey eğrisi (vurgulu), $x = 2$ doğrusu ile $\lambda = (x + 2)/(4 - x)$ eğrisinden oluşur ve ikisi $(2, 2)$ eyer noktasında kesişir. $\lambda = 2$ doğrusu boyunca $3(x - 2)^2 + 5$ fonksiyonu minimumunu $x = 2$ noktasında alır.
 :::
 
 ## Oyunlar

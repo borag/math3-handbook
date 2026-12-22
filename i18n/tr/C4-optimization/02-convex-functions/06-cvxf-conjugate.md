@@ -15,10 +15,10 @@ $f \colon \mathbb{R}^n \to \mathbb{R} \cup \{ +\infty \}$ has bir fonksiyon olsu
 $$ f^*(y) = \sup_{x \in \operatorname{dom} f} \big( \langle y, x \rangle - f(x) \big) , \qquad y \in \mathbb{R}^n . $$ {#eq:cvxf-conjugate}
 :::
 
-$x \mapsto \langle y, x \rangle - c$ afin fonksiyonu, ancak ve ancak her $x$ için $c \ge \langle y, x \rangle - f(x)$, yani $c \ge f^*(y)$ ise $f$'nin altında kalır. Bu yüzden $-f^*(y)$, eğimi $y$ olan ve $f$'nin grafiğinin altında kalan bir doğrunun dikey eksenle kesişim değerlerinin en büyüğüdür; @fig:cvxf-conjugate içindeki (a) resmi bunu gösterir. Her $x$ için $y \mapsto \langle y, x \rangle - f(x)$ fonksiyonu afindir. Bu nedenle $f^*$ afin fonksiyonların supremumudur ve $f$ dışbükey olmasa bile @prop:cvxf-supremum gereğince dışbükeydir. Epigrafı kapalı yarı uzayların kesişimidir, dolayısıyla kapalıdır.
+$x \mapsto \langle y, x \rangle - c$ afin fonksiyonu, ancak ve ancak her $x$ için $c \ge \langle y, x \rangle - f(x)$, yani $c \ge f^*(y)$ ise $f$'nin altında kalır. Bu yüzden $-f^*(y)$, eğimi $y$ olan ve $f$'nin grafiğinin altında kalan bir doğrunun düşey eksenle kesişim değerlerinin en büyüğüdür; @fig:cvxf-conjugate içindeki (a) resmi bunu gösterir. Her $x$ için $y \mapsto \langle y, x \rangle - f(x)$ fonksiyonu afindir. Bu nedenle $f^*$ afin fonksiyonların supremumudur ve $f$ dışbükey olmasa bile @prop:cvxf-supremum gereğince dışbükeydir. Epigrafı kapalı yarı uzayların kesişimidir, dolayısıyla kapalıdır.
 
 ::: figure fig:cvxf-conjugate {fig=c4-cvxf-conjugate width=0.95}
-(a) $e^x$ fonksiyonu ve ona $x = \log 2$ noktasında değen, eğimi $2$ olan doğru. Doğru dikey ekseni $2 - 2 \log 2 \approx 0.614$ noktasında keser, dolayısıyla $f^*(2) = 2 \log 2 - 2 \approx -0.614$ olur. (b) $(x^2 - 1)^2$ çift kuyusu ve çift eşleniği, yani altında kalan en büyük dışbükey fonksiyon: $[-1, 1]$ üzerinde $0$'a, dışında kuyuya eşittir.
+(a) $e^x$ fonksiyonu ve ona $x = \log 2$ noktasında değen, eğimi $2$ olan doğru. Doğru düşey ekseni $2 - 2 \log 2 \approx 0.614$ noktasında keser, dolayısıyla $f^*(2) = 2 \log 2 - 2 \approx -0.614$ olur. (b) $(x^2 - 1)^2$ çift kuyusu ve çift eşleniği, yani altında kalan en büyük dışbükey fonksiyon: $[-1, 1]$ üzerinde $0$'a, dışında kuyuya eşittir.
 :::
 
 $\mathbb{R}^n$ üzerinde türevlenebilir dışbükey bir $f$ için eşleniği bulmak bir analiz hesabıdır: @eq:cvxf-conjugate içindeki supremum, böyle bir $x$ varsa, @prop:cvxf-minimizers gereğince $\nabla f(x) = y$ olan noktada alınır.
@@ -70,7 +70,7 @@ $f^*$'ın alt diferansiyeli, $f$'ninkinin tersidir. $A$ pozitif tanımlı olmak 
 
 ## Ayrık Legendre dönüşümü
 
-Bilgisayarda $f$, $x_1 < \dots < x_n$ noktalarında bilinir ve eşlenik $s_1 < \dots < s_m$ eğimlerinde istenir. Her $j$ için $\max_i (s_j x_i - f(x_i))$ değerinin doğrudan hesabı $nm$ işleme mal olur. Lucet'nin yöntemi [@lucet1997] $O(n + m)$ işleme mal olur. $i$ üzerindeki maksimum, $(x_i, f(x_i))$ noktalarının alt dışbükey örtüsünün bir köşesinde alınır. Bu nokta, A. Andrew yöntemiyle tek geçişte bulunur (@sec:cvxs-hulls). $s_j$ eğimi büyüdükçe, eğimi $s_j$ olan doğrunun örtüye değdiği köşe sağa kayar. Böylece $j$ eğimler üzerinde ilerlerken tek bir işaretçi örtü boyunca yürür.
+Bilgisayarda $f$, $x_1 < \dots < x_n$ noktalarında bilinir ve eşlenik $s_1 < \dots < s_m$ eğimlerinde istenir. Her $j$ için $\max_i (s_j x_i - f(x_i))$ değerinin doğrudan hesabı $nm$ işleme mal olur. Lucet'nin yöntemi [@lucet1997] $O(n + m)$ işleme mal olur. $i$ üzerindeki maksimum, $(x_i, f(x_i))$ noktalarının alt dışbükey örtüsünün bir köşesinde alınır. Bu örtü, A. Andrew'un yöntemiyle tek geçişte bulunur (@sec:cvxs-hulls). $s_j$ eğimi büyüdükçe, eğimi $s_j$ olan doğrunun örtüye değdiği köşe sağa kayar. Böylece $j$ eğimler üzerinde ilerlerken tek bir işaretçi örtü boyunca yürür.
 
 ```go file=examples/C4/convfn/convfn.go region=legendre
 // move right while the next edge of the hull is not steeper than s_j

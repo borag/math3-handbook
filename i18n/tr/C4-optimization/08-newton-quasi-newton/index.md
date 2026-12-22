@@ -28,7 +28,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - Newton yönteminin yerel karesel yakınsamasını ispatlamak ve minimum noktasından uzakta neden başarısız olabileceğini örneklerle göstermek;
 - Newton azalmasını bir durdurma testi olarak kullanmak ve geri izlemeli Newton yönteminin sönümlü ve saf aşamasını açıklamak;
 - belirsiz bir Hesse matrisini değiştirmek ve dogleg adımıyla bir güven bölgesi yöntemi çalıştırmak;
-- BFGS güncellemesini kiriş denkleminden türetmek, Wolfe koşullarıyla pozitif tanımlı tutmak ve L-BFGS adımını iki döngülü indirgemeyle hesaplamak;
+- BFGS güncellemesini kiriş denkleminden türetmek, Wolfe koşullarıyla pozitif tanımlı tutmak ve L-BFGS adımını iki döngülü özyinelemeyle hesaplamak;
 - doğrusal olmayan en küçük kareler problemlerini Gauss-Newton ve Levenberg-Marquardt yöntemleriyle çözmek;
 - verilen bir problem için gradyan inişi, Newton yöntemi ve bir yarı Newton yöntemi arasında seçim yapmak.
 

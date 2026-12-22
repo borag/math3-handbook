@@ -24,7 +24,7 @@ Girdi: türevleriyle birlikte $f$ ve $h$, bir başlangıç noktası $x_0$, bir i
 6. $x$ ve $\nu$ döndürün
 :::
 
-$f(x, y) = x^2 + y^2$ ve $h(x, y) = x + y - 1$ alalım. Çözüm $(\frac12, \frac12)$ noktasıdır ve orada Lagrange koşulu $2x + \nu = 0$ çarpanı $\nu^* = -1$ olarak verir. Simetri gereği $P_\rho$ fonksiyonunun minimum noktasında $x = y$ olur ve $2x + \rho (2x - 1) = 0$ denkleminden $x_\rho = y_\rho = \rho / (2 + 2\rho)$ çıkar. Bu değer $\rho = 1$, $10$, $100$ ve $1000$ için sırasıyla $0.25$, $0.4545$, $0.4950$ ve $0.4995$'tir. $P_\rho$ kuadratik olduğundan her minimizasyon tek bir Newton adımı alır (`TestPenaltyExample`). $\rho \, h(x_\rho) = -\rho / (1 + \rho)$ kestirimi $\nu^* = -1$ değerine yaklaşır. @fig:ipm-penalty içindeki resim düzey eğrilerini gösterir.
+$f(x, y) = x^2 + y^2$ ve $h(x, y) = x + y - 1$ alalım. Çözüm $(\frac12, \frac12)$ noktasıdır ve orada Lagrange koşulu $2x + \nu = 0$ çarpanı $\nu^* = -1$ olarak verir. Simetri gereği $P_\rho$ fonksiyonunun minimum noktasında $x = y$ olur ve $2x + \rho (2x - 1) = 0$ denkleminden $x_\rho = y_\rho = \rho / (2 + 2\rho)$ çıkar. Bu değer $\rho = 1$, $10$, $100$ ve $1000$ için sırasıyla $0.25$, $0.4545$, $0.4950$ ve $0.4995$'tir. $P_\rho$ kuadratik olduğundan her minimizasyon tek bir Newton adımı alır (`TestPenaltyExample`). $\rho \, h(x_\rho) = -\rho / (1 + \rho)$ kestirimi $\nu^* = -1$ değerine yakınsar. @fig:ipm-penalty içindeki resim düzey eğrilerini gösterir.
 
 ::: figure fig:ipm-penalty {fig=c4-ipm-penalty width=1}
 $x^2 + y^2$ fonksiyonunun $x + y = 1$ kısıtıyla ceza fonksiyonunun, $\rho = 1$, $10$ ve $100$ için, $d = 0.02$, $0.08$ ve $0.2$ değerleriyle $P_\rho = \min P_\rho + d$ düzey eğrileri. Siyah nokta $x_\rho = y_\rho = \rho/(2 + 2\rho)$ minimum noktasıdır, içi boş nokta ise gri doğru üzerindeki $(\frac12, \frac12)$ çözümüdür. Hesse matrisinin doğruya dik yönde özdeğeri $2 + 2\rho$, doğru boyunca ise $2$'dir. Bu yüzden $\rho$ büyüdükçe elipsler incelir.
@@ -46,7 +46,7 @@ $f$ ve $h$ sürekli olsun ve $x^*$, $\{ h = 0 \}$ kümesinde $f$ fonksiyonunun b
 
 Uygulamada $x_k$ bir global minimum noktası değil, bir durağan noktadır. O zaman @alg:ipm-penalty algoritmasının 4. adımındaki kestirim çarpanları verir.
 
-::: proposition prop:ipm-penalty-multiplier (Ceza çarpanları kestirir)
+::: proposition prop:ipm-penalty-multiplier (Ceza, çarpanları kestirir)
 $f$ ve $h$ fonksiyonları $C^1$ sınıfından olsun ve $h$'nin Jacobi matrisi $J(x)$ olsun. $\rho_k \to \infty$, $\nabla P_{\rho_k}(x_k) = 0$ ve $x_k \to \bar x$ olsun; burada $J(\bar x)$ matrisinin rankı $p$'dir. O zaman $\nu_k = \rho_k h(x_k)$ bir $\nu^*$ vektörüne yakınsar ve şunlar sağlanır:
 $$ h(\bar x) = 0 , \qquad \nabla f(\bar x) + J(\bar x)^{\mathsf T} \nu^* = 0 . $$
 :::
@@ -67,7 +67,7 @@ $H$ simetrik bir $n \times n$ matris olsun, $J$ rankı $p < n$ ve en küçük te
 $R(v)$, $H + \rho J^{\mathsf T} J$ matrisinin Rayleigh bölümü olsun. Boyutu $p$ olan, $J$'nin satır uzayında $\lVert Jv \rVert \ge s_p \lVert v \rVert$ olur, dolayısıyla $R(v) \ge -\lVert H \rVert + \rho s_p^2$ olur. Boyutu $n - p$ olan, $J$'nin sıfır uzayında $R(v) = v^{\mathsf T} H v / \lVert v \rVert^2 \le \lVert H \rVert$ olur. Courant ve Fischer teoremi (@thm:man-courant-fischer) bu iki sınırı $\lambda_p \ge \rho s_p^2 - \lVert H \rVert$ ve $\lambda_{p+1} \le \lVert H \rVert$ sonucuna çevirir. Son olarak $\rho J^{\mathsf T} J$ pozitif yarı tanımlı olduğundan $\lambda_n \ge -\lVert H \rVert$ olur.
 :::
 
-$P_\rho$ fonksiyonunun Hesse matrisi $\nabla^2 f + \sum_j \rho h_j \nabla^2 h_j + \rho J^{\mathsf T} J$ ifadesidir. İlk iki terimi, $\nu = \rho h$ noktasında Lagrange fonksiyonunun Hesse matrisini oluşturur ve bu matris @prop:ipm-penalty-multiplier gereğince sınırlı kalır. Böylece $p$ özdeğer $\rho$ gibi büyür, diğerleri sınırlı kalır ve koşul sayısı en az $\rho$ gibi büyür. Örnekte özdeğerler $2 + 2\rho$ ve $2$'dir. Newton yöntemi afin değişmezdir (@prop:qnwt-affine-invariance), bu yüzden yavaşlamaz, ama her Newton sistemi yaklaşık $\log_{10} \rho$ basamak kaybeder. Gradyan inişi ise $\rho$ çarpanı kadar yavaşlar.
+$P_\rho$ fonksiyonunun Hesse matrisi $\nabla^2 f + \sum_j \rho h_j \nabla^2 h_j + \rho J^{\mathsf T} J$ ifadesidir. İlk iki terimi, $\nu = \rho h$ noktasında Lagrange fonksiyonunun Hesse matrisini oluşturur ve bu matris @prop:ipm-penalty-multiplier gereğince sınırlı kalır. Böylece $p$ özdeğer $\rho$ gibi büyür, diğerleri sınırlı kalır ve koşul sayısı en az $\rho$ gibi büyür. Örnekte özdeğerler $2 + 2\rho$ ve $2$'dir. Newton yöntemi afin değişmezdir (@prop:qnwt-affine-invariance), bu yüzden yavaşlamaz, ama her Newton sistemi yaklaşık $\log_{10} \rho$ basamak kaybeder. Gradyan inişi ise $\rho$ kat yavaşlar.
 
 ## Kesin cezalar
 

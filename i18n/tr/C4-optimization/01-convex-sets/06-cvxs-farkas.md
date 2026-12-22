@@ -72,7 +72,7 @@ $u$ vektörü eşitsizliklerin nasıl toplanacağını söyler: $u \ge 0$ olduğ
 
 Örnek: @eq:cvxs-diet diyet problemine bir bütçe ekleyin. Çiftlik günde en çok 6 harcayabilir, yani $3x + 2y \le 6$. $Ax \le b$ biçiminde altı satır şunlardır:
 $$ -2x - y \le -4 , \quad -x - y \le -3 , \quad -x - 3y \le -6 , \quad 3x + 2y \le 6 , \quad -x \le 0 , \quad -y \le 0 . $$
-$u = (1, 1, 0, 1, 0, 0)$ vektörü $\ge 0$'dır ve $A^{\mathsf T} u = (-2 - 1 + 3, \ -1 - 1 + 2) = (0, 0)$ ile $b^{\mathsf T} u = -4 - 3 + 6 = -1 < 0$ olur. Sözle: ilk iki istek toplanınca $3x + 2y \ge 7$ çıkar, bütçe ise $3x + 2y \le 6$ der. Bu, bölümün açılışındaki sınırın ters yönden okunuşudur. `TestDietBudgetCertificate` testi $u$'yu kontrol eder ve `Farkas` ile $A^{\mathsf T} u = 0$, $b^{\mathsf T} u = -1$, $u \ge 0$ sisteminden bir sertifika bulur.
+$u = (1, 1, 0, 1, 0, 0)$ vektörü $\ge 0$'dır ve $A^{\mathsf T} u = (-2 - 1 + 3, \ -1 - 1 + 2) = (0, 0)$ ile $b^{\mathsf T} u = -4 - 3 + 6 = -1 < 0$ olur. Sözle: ilk iki talep toplanınca $3x + 2y \ge 7$ çıkar, bütçe ise $3x + 2y \le 6$ der. Bu, bölümün açılışındaki sınırın ters yönden okunuşudur. `TestDietBudgetCertificate` testi $u$'yu kontrol eder ve `Farkas` ile $A^{\mathsf T} u = 0$, $b^{\mathsf T} u = -1$, $u \ge 0$ sisteminden bir sertifika bulur.
 
 ## Gordan teoremi
 

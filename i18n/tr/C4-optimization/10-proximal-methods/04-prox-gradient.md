@@ -143,5 +143,5 @@ $x^\circ$ içinde sıfırdan farklı olan dört eleman ilk olarak, diğerlerinde
 Bölüm 4'teki dual, durdurma için bir test verir. Herhangi bir $x$ için, $r = b - Ax$ olmak üzere $y = r \min(1, \lambda / \lVert A^{\mathsf T} r \rVert_\infty)$ noktası, $\tau = \lambda$ ile @eq:ldual-lasso-dual için olurludur. @thm:ldual-fenchel gereğince $F(x) - \langle b, y \rangle + \frac12 \lVert y \rVert^2$ boşluğu $F(x) - F^*$ farkını üstten sınırlar ve $0$'a yakınsar.
 
 ::: check chk:prox-gradient
-$A$, köşegen elemanları $1$ ve $2$ olan $2 \times 2$ köşegen matris, $b = (3, 2)$ ve $\lambda = 1$ olsun. $L$ ve $\lambda_{\max}$ değerlerini bulun. $x_0 = 0$ noktasından @eq:prox-ista yönteminin iki adımını çalıştırın. İkinci elemanın bir adımdan sonra kesin olduğunu ve birinci elemanın hatasının her adımda $\frac34$ çarpanıyla azaldığını gösterin.
+$A$, köşegen elemanları $1$ ve $2$ olan $2 \times 2$ köşegen matris, $b = (3, 2)$ ve $\lambda = 1$ olsun. $L$ ve $\lambda_{\max}$ değerlerini bulun. $x_0 = 0$ noktasından @eq:prox-ista yönteminin iki adımını çalıştırın. İkinci elemanın bir adımdan sonra kesin olduğunu ve birinci elemanın hatasının her adımda $\frac34$ katına indiğini gösterin.
 :::

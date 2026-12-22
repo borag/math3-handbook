@@ -63,7 +63,7 @@ $J \in \mathbb{R}^{N \times n}$ ve $J^{\mathsf T} r \ne 0$ olan $r \in \mathbb{R
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
 1. $d(\lambda)$, $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$ ifadesinin tek minimum noktasıdır.
 2. $d(\lambda)$, $\lVert J d + r \rVert^2$ ifadesini $\lVert d \rVert \le \lVert d(\lambda) \rVert$ yuvarı üzerinde minimize eder.
-3. $\lVert d(\lambda) \rVert$, $\lambda$ arttıkça kesin olarak azalır ve $\lambda \to \infty$ iken $\lambda d(\lambda) \to -J^{\mathsf T} r$ olur. $J$'nin tam sütun rankı varsa $\lambda \to 0$ iken $d(\lambda)$ Gauss-Newton adımına yaklaşır.
+3. $\lVert d(\lambda) \rVert$, $\lambda$ arttıkça kesin olarak azalır ve $\lambda \to \infty$ iken $\lambda d(\lambda) \to -J^{\mathsf T} r$ olur. $J$'nin tam sütun rankı varsa $\lambda \to 0$ iken $d(\lambda)$ Gauss-Newton adımına yakınsar.
 :::
 
 ::: proof
@@ -77,7 +77,7 @@ $$ \lVert d(\lambda) \rVert^2 = \sum_{i=1}^n \frac{c_i^2}{(\theta_i + \lambda)^2
 Toplamın her terimi $\lambda$ arttıkça azalır, $c_i \ne 0$ ise kesin olarak azalır. $\lambda \to \infty$ iken $\lambda d(\lambda) \to -Q c = -J^{\mathsf T} r$ olur. Tam sütun rankı varsa her $\theta_i > 0$ olur ve $d(\lambda) \to -Q \operatorname{diag}(1/\theta_i) c = -(J^{\mathsf T} J)^{-1} J^{\mathsf T} r$ elde edilir.
 :::
 
-(2) gereğince $d(\lambda)$, $\frac12 \lVert J d + r \rVert^2$ modeli için $\lVert d(\lambda) \rVert$ yarıçaplı, @sec:qnwt-modified kısmındaki güven bölgesi adımıdır. Yöntem yarıçap yerine $\lambda$'yı denetler. (3) gereğince büyük bir $\lambda$, $-\nabla f / \lambda$ gradyan adımına yakın kısa bir adım verir, küçük bir $\lambda$ ise Gauss-Newton adımını verir. @eq:qnwt-lm adımlarını atan yönteme **Levenberg-Marquardt yöntemi** (Levenberg-Marquardt method) denir. Bu yöntem, $f$'yi düşüren bir adımdan sonra $\lambda_k$'yı azaltır, düşürmeyen bir adımdan sonra $\lambda_k$'yı artırır ve yeniden dener.
+(2) gereğince $d(\lambda)$, $\frac12 \lVert J d + r \rVert^2$ modeli için $\lVert d(\lambda) \rVert$ yarıçaplı, @sec:qnwt-modified kısmındaki güven bölgesi adımıdır. Yöntem yarıçap yerine $\lambda$'yı denetler. (3) gereğince büyük bir $\lambda$, $-\nabla f / \lambda$ gradyan adımına yakın kısa bir adım verir, küçük bir $\lambda$ ise Gauss-Newton adımını verir. @eq:qnwt-lm adımlarını atan yönteme **Levenberg-Marquardt yöntemi** (Levenberg-Marquardt method) denir. Bu yöntem, $f$'yi düşüren bir adımdan sonra $\lambda_k$'yi azaltır, düşürmeyen bir adımdan sonra $\lambda_k$'yi artırır ve yeniden dener.
 
 ::: algorithm alg:qnwt-gauss-newton (Levenberg-Marquardt; $\lambda_0 = 0$ için Gauss-Newton)
 Girdi: $r$ ve $J$, bir başlangıç noktası $x_0$, $\lambda_0 \ge 0$ parametresi ve adım sayısı $n$.

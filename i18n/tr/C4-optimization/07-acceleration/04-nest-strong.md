@@ -79,5 +79,5 @@ $$ f(x_k) \le \phi_k(x^*) \le (1 - \lambda_k) f^* + \lambda_k \phi_0(x^*) , $$
 dolayısıyla $f(x_k) - f^* \le \lambda_k \big( \phi_0(x^*) - f^* \big)$ olur. Nesterov $\phi_k$ fonksiyonlarını kuadratik fonksiyonlar olarak kurar; her biri $\phi_{k-1}$ ile yeni bir noktadaki @eq:cvxf-strong-lower alt sınırının bir karışımıdır. Noktaları da $f(x_k) \le \min \phi_k$ doğru kalacak biçimde seçer. $\phi_0(x) = f(x_0) + \frac{\mu}{2} \lVert x - x_0 \rVert^2$ ve $\lambda_k = (1 - 1/\sqrt{\kappa})^k$ ile bu, @eq:nest-strong-rate sonucunu verir.
 
 ::: check chk:nest-strong
-$\kappa = 400$ olsun. @alg:nest-agd-strong algoritmasının $\beta$ momentumunu ve @thm:nest-strong-rate teoremindeki $1 - 1/\sqrt{\kappa}$ çarpanını verin. Sınır, $\Phi_0$'ı $10^{-6}$ çarpanıyla küçültmek için kaç adım gerektirir? Gradyan inişinin $1 - 1/\kappa$ çarpanıyla karşılaştırın.
+$\kappa = 400$ olsun. @alg:nest-agd-strong algoritmasının $\beta$ momentumunu ve @thm:nest-strong-rate teoremindeki $1 - 1/\sqrt{\kappa}$ çarpanını verin. Sınır, $\Phi_0$'ı $10^{-6}$ katına indirmek için kaç adım gerektirir? Gradyan inişinin $1 - 1/\kappa$ çarpanıyla karşılaştırın.
 :::

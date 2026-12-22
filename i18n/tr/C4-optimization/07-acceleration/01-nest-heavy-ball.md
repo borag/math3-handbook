@@ -68,27 +68,27 @@ Her $\varepsilon > 0$ için, $A$ ve $\varepsilon$'a bağlı olan ama $x_0$'a ba�
 ::: proof
 $s = \sqrt{L} + \sqrt{\mu}$ ve $d = \sqrt{L} - \sqrt{\mu}$ yazalım; o zaman $\alpha = 4/s^2$ ve $\beta = d^2/s^2$ olur. $s^2 + d^2 = 2(L + \mu)$ olduğundan @eq:nest-char içindeki orta katsayı şudur:
 $$ c(\lambda) = 1 + \beta - \alpha \lambda = \frac{2(L + \mu) - 4\lambda}{s^2} . $$
-Bu katsayı $\lambda$'ya göre doğrusaldır; $c(\mu) = 2(L - \mu)/s^2 = 2d/s = 2\sqrt{\beta}$ ve $c(L) = -2\sqrt{\beta}$ olur. Yani $[\mu, L]$ üzerinde $c(\lambda)^2 \le 4\beta$ geçerlidir. $c(\lambda)^2 = 4\beta$ ise kök, $\pm\sqrt{\beta}$ çift köküdür. Aksi hâlde kökler $\frac12 \big( c(\lambda) \pm i \sqrt{4\beta - c(\lambda)^2} \big)$ olur ve modülün karesi $\frac14 \big( c(\lambda)^2 + 4\beta - c(\lambda)^2 \big) = \beta$ olur. Böylece $\rho(T) = \sqrt{\beta} = d/s$ olur ve $d$ ile $s$'yi $\sqrt{\mu}$'ye bölmek $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ değerini verir. $C_\varepsilon$ ile verilen sınır Gelfand formülünden çıkar; ayrıntılar @exr:nest-heavy-ball-proof alıştırmasındadır.
+Bu katsayı $\lambda$'ya göre doğrusaldır; $c(\mu) = 2(L - \mu)/s^2 = 2d/s = 2\sqrt{\beta}$ ve $c(L) = -2\sqrt{\beta}$ olur. Yani $[\mu, L]$ üzerinde $c(\lambda)^2 \le 4\beta$ geçerlidir. $c(\lambda)^2 = 4\beta$ ise kök, $\pm\sqrt{\beta}$ çift katlı köküdür. Aksi hâlde kökler $\frac12 \big( c(\lambda) \pm i \sqrt{4\beta - c(\lambda)^2} \big)$ olur ve modülün karesi $\frac14 \big( c(\lambda)^2 + 4\beta - c(\lambda)^2 \big) = \beta$ olur. Böylece $\rho(T) = \sqrt{\beta} = d/s$ olur ve $d$ ile $s$'yi $\sqrt{\mu}$'ye bölmek $(\sqrt{\kappa} - 1)/(\sqrt{\kappa} + 1)$ değerini verir. $C_\varepsilon$ ile verilen sınır Gelfand formülünden çıkar; ayrıntılar @exr:nest-heavy-ball-proof alıştırmasındadır.
 :::
 
 @fig:nest-spectral içindeki resimde momentum, özdeğerleri gerçek eksenin dışına taşır; en iyi $2/(\mu + L)$ adımıyla gradyan inişi ise onları gerçek eksende tutar (@prop:gdes-optimal-step).
 
 ::: figure fig:nest-spectral {fig=c4-nest-spectral width=0.7}
-$\mu = 1$ ve $L = 100$ için, $\alpha = \frac{4}{121}$ ve $\beta = \frac{81}{121}$ ile, $[1, 100]$ aralığındaki $25$ $\lambda$ değeri için $T$ matrisinin özdeğerleri (dolu noktalar). Özdeğerler, $\lambda = 1$ için çift özdeğer $\frac{9}{11}$ değerinden $\lambda = 100$ için $-\frac{9}{11}$ değerine kadar eşlenik çiftler hâlinde ilerler. İçi boş noktalar, $\frac{2}{101}$ adımıyla gradyan inişinin özdeğerleridir ve $[-\frac{99}{101}, \frac{99}{101}]$ aralığındadır. Sürekli çizgili çemberin yarıçapı $\frac{9}{11}$'dir, birim çember kesikli çizgilidir.
+$\mu = 1$ ve $L = 100$ için, $\alpha = \frac{4}{121}$ ve $\beta = \frac{81}{121}$ ile, $[1, 100]$ aralığındaki $25$ $\lambda$ değeri için $T$ matrisinin özdeğerleri (dolu noktalar). Özdeğerler, $\lambda = 1$ için çift katlı özdeğer $\frac{9}{11}$ değerinden $\lambda = 100$ için $-\frac{9}{11}$ değerine kadar eşlenik çiftler hâlinde ilerler. İçi boş noktalar, $\frac{2}{101}$ adımıyla gradyan inişinin özdeğerleridir ve $[-\frac{99}{101}, \frac{99}{101}]$ aralığındadır. Sürekli çizgili çemberin yarıçapı $\frac{9}{11}$'dir, birim çember kesikli çizgilidir.
 :::
 
-Hatanın bir ondalık basamağı ağır topla $\log 10 / \log \frac{11}{9} \approx 11.5$ adıma, en iyi adımlı gradyan inişiyle ise $\log 10 / \log \frac{101}{99} \approx 115$ adıma mal olur. Büyük $\kappa$ için çarpanlar yaklaşık $1 - 2/\sqrt{\kappa}$ ve $1 - 2/\kappa$ değerleridir: momentum $\kappa$ yerine $\sqrt{\kappa}$ koyar. $\kappa = 100$ olan vadide $(1, 1)$ noktasından başlayınca ağır top $f$ değerini $69$ adımda $10^{-6}$'nın altına indirir; $1/L$ adımlı gradyan inişi için bu $653$ adımdır (`TestCounts`). Boyut büyüdükçe, $\mu$ ve $L$ sabitli tüm kuadratik fonksiyonlar için başka hiçbir $(\alpha, \beta)$ çifti daha iyi sonuç vermez; bu, bir sonraki kısımdaki @thm:nest-lower-strong alt sınırından çıkar.
+Hatanın bir ondalık basamağı ağır topla $\log 10 / \log \frac{11}{9} \approx 11.5$ adıma, en iyi adımlı gradyan inişiyle ise $\log 10 / \log \frac{101}{99} \approx 115$ adıma mal olur. Büyük $\kappa$ için çarpanlar yaklaşık $1 - 2/\sqrt{\kappa}$ ve $1 - 2/\kappa$ değerleridir: momentum $\kappa$ yerine $\sqrt{\kappa}$ koyar. $\kappa = 100$ olan vadide $(1, 1)$ noktasından başlayınca ağır top $f$ değerini $69$ adımda $10^{-6}$'nın altına indirir; $1/L$ adımlı gradyan inişi için bu $653$ adımdır (`TestCounts`). Boyut büyüdükçe, $\mu$ ve $L$ sabitli kuadratik fonksiyonların hepsinde birden başka hiçbir $(\alpha, \beta)$ çifti daha iyi sonuç vermez; bu, bir sonraki kısımdaki @thm:nest-lower-strong alt sınırından çıkar.
 
 ## Ağır topun başarısız olduğu bir fonksiyon
 
 Kuadratik bir fonksiyonda $T$ matrisi her adımda aynıdır. Diğer fonksiyonlarda matris değişir ve tek tek matrislerin özdeğerleri çarpımı kontrol etmez. Lessard, Recht ve Packard tek değişkenli bir örnek buldu [@lessard2016].
 
-::: proposition prop:nest-heavy-ball-fails (Ağır top devre girebilir)
+::: proposition prop:nest-heavy-ball-fails (Ağır top döngüye girebilir)
 $f : \mathbb{R} \to \mathbb{R}$ şu fonksiyon olsun:
 $$ f(x) = \begin{cases} \frac{25}{2} x^2 , & x < 1 , \\ \frac12 x^2 + 24 x - 12 , & 1 \le x < 2 , \\ \frac{25}{2} x^2 - 24 x + 36 , & x \ge 2 . \end{cases} $$ {#eq:nest-lrp}
-O zaman $f$, $\mu = 1$ ile kuvvetli dışbükeydir, $L = 25$ ile L-pürüzsüzdür ve $x^* = 0$'dır. @eq:nest-heavy-ball-parameters parametreleri $\alpha = \frac19$ ve $\beta = \frac49$ olur. Bu parametrelerle ağır top yönteminin $3$ periyotlu şu devri vardır:
+O zaman $f$, $\mu = 1$ ile kuvvetli dışbükeydir, $L = 25$ ile L-pürüzsüzdür ve $x^* = 0$'dır. @eq:nest-heavy-ball-parameters parametreleri $\alpha = \frac19$ ve $\beta = \frac49$ olur. Bu parametrelerle ağır top yönteminin $3$ periyotlu şu döngüsü vardır:
 $$ \frac{792}{1225} \;\to\; -\frac{2208}{1225} \;\to\; \frac{2592}{1225} \;\to\; \frac{792}{1225} \;\to\; \cdots $$
-Bu devir $x_{-1} = \frac{2592}{1225}$ ve $x_0 = \frac{792}{1225}$ değerlerinden başlar; dolayısıyla yöntem her başlangıçtan yakınsamaz. $1/L$ adımlı gradyan inişi her başlangıçtan yakınsar.
+Bu döngü $x_{-1} = \frac{2592}{1225}$ ve $x_0 = \frac{792}{1225}$ değerlerinden başlar; dolayısıyla yöntem bazı başlangıçlardan yakınsamaz. $1/L$ adımlı gradyan inişi her başlangıçtan yakınsar.
 :::
 
 ::: proof
@@ -103,7 +103,7 @@ $a = \frac{792}{1225}$, $b = -\frac{2208}{1225}$ ve $c = \frac{2592}{1225} \appr
 Yani yinelemeler sonsuza kadar $a, b, c$ değerlerini tekrarlar. Gradyan inişi için @thm:gdes-strong-rate, $f(x_k) - f^* \le (1 - \frac{1}{25})^k (f(x_0) - f^*)$ eşitsizliğini verir.
 :::
 
-$x_0 = x_{-1} = 3.3$ noktasından başlayınca yinelemeler yaklaşık $0.6465$, $-1.8024$ ve $2.1159$ değerlerinden geçerek aynı devre yaklaşır; $\frac{1}{25}$ adımlı gradyan inişi ise yakınsar (`TestHeavyBallCycles`). Demek ki ağır topun hızı kuadratik fonksiyonlara ait bir olgudur, kuvvetli dışbükey L-pürüzsüz fonksiyonlar sınıfı için bir güvence değildir. @sec:nest-method kısmındaki Nesterov yöntemi gradyanı momentumun ulaştığı noktada alır ve bu değişiklikle hızlanma bütün sınıf için geçerli olur.
+$x_0 = x_{-1} = 3.3$ noktasından başlayınca yinelemeler yaklaşık $0.6465$, $-1.8024$ ve $2.1159$ değerlerinden geçerek aynı döngüye yaklaşır; $\frac{1}{25}$ adımlı gradyan inişi ise yakınsar (`TestHeavyBallCycles`). Demek ki ağır topun hızı kuadratik fonksiyonlara ait bir olgudur, kuvvetli dışbükey L-pürüzsüz fonksiyonlar sınıfı için bir güvence değildir. @sec:nest-method kısmındaki Nesterov yöntemi gradyanı momentumun ulaştığı noktada alır ve bu değişiklikle hızlanma bütün sınıf için geçerli olur.
 
 ::: check chk:nest-heavy-ball
 $\lambda > 0$ olmak üzere tek değişkenli $f(x) = \frac12 \lambda x^2$ fonksiyonunu alın ve ağır topu $\alpha$ adımı ve $\beta$ momentumuyla çalıştırın. $2 \times 2$ yineleme matrisini yazın. $\lambda = 4$, $\alpha = \frac14$ ve $\beta = \frac14$ için özdeğerlerini ve spektral yarıçapını bulun. $\frac14$ adımlı gradyan inişiyle karşılaştırın.

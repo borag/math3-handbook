@@ -72,7 +72,7 @@ $$ 1 - x_{k+1} = (1 - x_k)^2 $$
 eşitliği tam olarak sağlanır. $x_0 = 0.5$ noktasından yinelemeler $0.75$, $0.9375$, $0.99609375$, $0.9999847412109375$ olur ve $1 - x_k$ hatası $0.5^{2^k}$ değerindedir (`TestXMinusLog`). @fig:qnwt-quadratic içindeki resim bu hatayı çizer.
 
 ::: figure fig:qnwt-quadratic {fig=c4-qnwt-quadratic width=0.8}
-$f(x) = x - \log x$ için $x_0 = 0.5$ noktasından başlayan $1 - x_k$ hatası, logaritmik ölçekte. Newton yönteminde $\log_{10} (1 - x_k)$ değeri $k = 1, \dots, 5$ için $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ olur. $\frac14 = 1/L$ adımıyla gradyan inişi (burada $L = 4$, $[0.5, \infty)$ üzerinde $f''$ için bir sınırdır) her adımda hatayı $\frac34$'e yakın bir çarpanla küçültür ve $k = 12$ iken hâlâ $0.0076$ değerindedir.
+$f(x) = x - \log x$ için $x_0 = 0.5$ noktasından başlayan $1 - x_k$ hatası, logaritmik ölçekte. Newton yönteminde $\log_{10} (1 - x_k)$ değeri $k = 1, \dots, 5$ için $-0.6$, $-1.2$, $-2.4$, $-4.8$, $-9.6$ olur. $\frac14 = 1/L$ adımıyla gradyan inişi (burada $L = 4$, $[0.5, \infty)$ üzerinde $f''$ için bir sınırdır) her adımda hatayı yaklaşık $\frac34$ katına indirir ve $k = 12$ iken hâlâ $0.0076$ değerindedir.
 :::
 
 Teorem ihtiyatlıdır. Burada $\mu = f''(1) = 1$ ve $[1 - r, 1 + r]$ üzerinde $L = \max \lvert f''' \rvert = 2/(1 - r)^3$ olur, dolayısıyla $r = \mu/(2L)$ için $r \approx 0.152$ çıkar. Oysa kesin formül, $(0, 2)$ aralığındaki her $x_0$ için yakınsama olduğunu gösterir.

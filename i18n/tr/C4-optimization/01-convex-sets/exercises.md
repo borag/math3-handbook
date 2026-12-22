@@ -15,9 +15,9 @@ $C = \{ (x, y) \in \mathbb{R}^2 : xy \ge 1 , \ x > 0 \}$ olsun.
 :::
 
 ::: exercise exr:cvxs-project-disc {level=1}
-1. $(3, 4)$ noktasının birim daireye izdüşümünü ve daireye uzaklığını bulun.
+1. $(3, 4)$ noktasının birim diske izdüşümünü ve diske uzaklığını bulun.
 2. $(3, 4)$ noktasının $[-1, 1]^2$ karesine izdüşümünü bulun ve @eq:cvxs-obtuse ölçütünü $(-1, -1)$ köşesinde kontrol edin.
-3. Daire karenin içinde yer alır. Daireye izdüşüm, kareye izdüşümün ardından daireye izdüşüm müdür? $(3, 0.5)$ noktasını deneyin.
+3. Disk karenin içinde yer alır. Diske izdüşüm, kareye izdüşümün ardından diske izdüşüm müdür? $(3, 0.5)$ noktasını deneyin.
 :::
 
 ::: exercise exr:cvxs-simplex-example {level=2}
@@ -45,7 +45,7 @@ $c > 0$ için $K_c = \{ (x, y) \in \mathbb{R}^2 : |y| \le c x \}$ olsun.
 $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ simetrik matrisini $(a, b, c) \in \mathbb{R}^3$ noktasıyla özdeşleştirin.
 
 1. Matrisin ancak ve ancak $a \ge 0$, $c \ge 0$ ve $ac \ge b^2$ ise pozitif yarı tanımlı olduğunu ve bu noktaların oluşturduğu $\mathbb{S}^2_+$ kümesinin kapalı bir dışbükey koni olduğunu gösterin.
-2. $\mathbb{S}^2_+$ kümesinin $a + c = 2$ düzlemiyle kesitinin, $u^2 + b^2 \le 1$ olan $(1 + u, b, 1 - u)$ noktalarının kümesi, yani bir dairenin birebir bir afin dönüşüm altındaki görüntüsü olduğunu gösterin.
+2. $\mathbb{S}^2_+$ kümesinin $a + c = 2$ düzlemiyle kesitinin, $u^2 + b^2 \le 1$ olan $(1 + u, b, 1 - u)$ noktalarının kümesi, yani bir diskin birebir bir afin dönüşüm altındaki görüntüsü olduğunu gösterin.
 3. Çokyüzlü bir koni $\{ z : Gz \le 0 \}$ düzlemle bir çokyüzlüde kesişir. @prop:cvxs-extreme-active sonucunu kullanarak $\mathbb{S}^2_+$ kümesinin çokyüzlü bir koni olmadığını gösterin.
 :::
 
@@ -53,7 +53,7 @@ $\begin{bmatrix} a & b \\ b & c \end{bmatrix}$ simetrik matrisini $(a, b, c) \in
 $X \subseteq \mathbb{R}^n$ olsun.
 
 1. $X$, boyutu $d$ olan bir afin kümenin içinde yer alsın. $\operatorname{conv} X$ kümesinin her noktasının $X$'in en çok $d + 1$ noktasının dışbükey bileşimi olduğunu gösterin. @thm:cvxs-caratheodory teoreminin ispatını izleyin.
-2. $x \in \operatorname{conv} X$, $\operatorname{conv} X$ kümesinin içinde olmayan bir nokta olsun. $x$'in $X$'in en çok $n$ noktasının dışbükey bileşimi olduğunu gösterin. $x$'ten geçen bir $H$ hiperdüzlemini bulmak için @thm:cvxs-supporting teoremini kullanın, $x$ için bir bileşimde pozitif ağırlığı olan $X$ noktalarının hepsinin $H$ içinde olduğunu gösterin ve madde 1'i uygulayın.
+2. $x \in \operatorname{conv} X$, $\operatorname{conv} X$ kümesinin iç noktası olmayan bir nokta olsun. $x$'in $X$'in en çok $n$ noktasının dışbükey bileşimi olduğunu gösterin. $x$'ten geçen bir $H$ hiperdüzlemini bulmak için @thm:cvxs-supporting teoremini kullanın, $x$ için bir bileşimde pozitif ağırlığı olan $X$ noktalarının hepsinin $H$ içinde olduğunu gösterin ve madde 1'i uygulayın.
 3. $\mathbb{R}^2$ içinde bir örnekle, iç bölgedeki bir noktanın $n + 1 = 3$ noktaya ihtiyaç duyabileceğini gösterin.
 :::
 

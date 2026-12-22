@@ -32,10 +32,10 @@ Zayıf dualite ispatındaki iki eşitsizliğin eşitlik durumları optimallik ko
 $$ A^{\mathsf T} y^* \in \partial f(x^*) , \qquad -y^* \in \partial g(A x^*) . $$ {#eq:ldual-fenchel-kkt}
 Bunlar, $z$ değişkenli problemin KKT koşullarıdır.
 
-@fig:ldual-fenchel içindeki resim teoremi $n = m = 1$ ve $A = 1$ için gösterir. Primal değer, $-g$ grafiğinden $f$ grafiğine olan en küçük dikey uzaklıktır. Bir $y$ eğimi için $-f^*(y)$ sayısı, $f$'nin altında kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en yüksek değer, $g^*(-y)$ ise $-g$'nin üstünde kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en düşük değerdir. Böylece $y$ noktasındaki dual değer, iki grafiği ayıran iki paralel doğru arasındaki uzaklıktır. Dual problem, bu türden en geniş şeridi arar.
+@fig:ldual-fenchel içindeki resim teoremi $n = m = 1$ ve $A = 1$ için gösterir. Primal değer, $-g$ grafiğinden $f$ grafiğine olan en küçük düşey uzaklıktır. Bir $y$ eğimi için $-f^*(y)$ sayısı, $f$'nin altında kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en yüksek değer, $g^*(-y)$ ise $-g$'nin üstünde kalan $y$ eğimli bir doğrunun düşey ekseni kesebileceği en düşük değerdir. Böylece $y$ noktasındaki dual değer, iki grafiği ayıran iki paralel doğru arasındaki uzaklıktır. Dual problem, bu türden en geniş şeridi arar.
 
 ::: figure fig:ldual-fenchel {fig=c4-ldual-fenchel width=0.75}
-$f(x) = x^2$ ve $-g(x) = -\frac12 (x - 3)^2$ fonksiyonlarının grafikleri. Aralarındaki en küçük dikey uzaklık $x = 1$ noktasında $3$'tür. $y^* = 2$ eğimli $t = 2x - 1$ ve $t = 2x - 4$ kesikli doğruları, grafiklere $x = 1$ noktasında değer ve grafiklerin arasında kalır. Aralarındaki dikey uzaklık da $3$'tür.
+$f(x) = x^2$ ve $-g(x) = -\frac12 (x - 3)^2$ fonksiyonlarının grafikleri. Aralarındaki en küçük düşey uzaklık $x = 1$ noktasında $3$'tür. $y^* = 2$ eğimli $t = 2x - 1$ ve $t = 2x - 4$ kesikli doğruları, grafiklere $x = 1$ noktasında değer ve grafiklerin arasında kalır. Aralarındaki düşey uzaklık da $3$'tür.
 :::
 
 ## Üç dual
@@ -48,7 +48,7 @@ $$ \text{maksimize edin: } \langle b, y \rangle \quad \text{kısıtlar:} \quad A
 $$ \text{maksimize edin: } \langle b, y \rangle - \tfrac12 \lVert y \rVert^2 \quad \text{kısıtlar:} \quad \lVert A^{\mathsf T} y \rVert_\infty \le \tau . $$ {#eq:ldual-lasso-dual}
 Amaç fonksiyonu $\frac12 \lVert b \rVert^2 - \frac12 \lVert y - b \rVert^2$ ifadesidir, bu yüzden $y^*$, $b$'nin bir çokyüzlü üzerine izdüşümüdür. @eq:ldual-fenchel-kkt koşullarının ikincisi $y^* = b - A x^*$ verir, yani artığı. Birincisi, $\lvert (A^{\mathsf T} y^*)_i \rvert \le \tau$ olduğunu ve $x^*_i \ne 0$ olan yerlerde eşitliğin geçerli olduğunu söyler. Özellikle $x^* = 0$, ancak ve ancak $y^* = b$ dual olurlu ise, yani $\lVert A^{\mathsf T} b \rVert_\infty \le \tau$ ise çözümdür. Bu, lassonun sıfır vektörünü döndürdüğü en küçük $\tau$ değerini verir. Bölüm 10'daki proksimal yöntemler primal problemi çözer ve dualite boşluğu onlara ne zaman duracaklarını söyler.
 
-*Pürüzsüz dualler.* $f$, $\mu$-kuvvetli dışbükey ise @sec:cvxf-conjugate kısmında belirtildiği gibi eşleniği türevlenebilir ve $\frac1\mu$-düzgündür. O zaman $-f^*(A^{\mathsf T} y) - g^*(-y)$ dual fonksiyonunun pürüzsüz bir parçası vardır ve $f(x) - \langle A^{\mathsf T} y, x \rangle$ fonksiyonunun minimum noktası olan $x(y) = \nabla f^*(A^{\mathsf T} y)$ bir formülle verilir. $f(x) = \frac12 \lVert x \rVert^2$ için bu $x(y) = A^{\mathsf T} y$ olur. Bölüm 10'da dual üzerinde çalışan gradyan yöntemleri bunu kullanır.
+*Pürüzsüz dualler.* $f$, $\mu$-kuvvetli dışbükey ise @sec:cvxf-conjugate kısmında belirtildiği gibi eşleniği türevlenebilir ve $\frac1\mu$-pürüzsüzdür. O zaman $-f^*(A^{\mathsf T} y) - g^*(-y)$ dual fonksiyonunun pürüzsüz bir parçası vardır ve $f(x) - \langle A^{\mathsf T} y, x \rangle$ fonksiyonunun minimum noktası olan $x(y) = \nabla f^*(A^{\mathsf T} y)$ bir formülle verilir. $f(x) = \frac12 \lVert x \rVert^2$ için bu $x(y) = A^{\mathsf T} y$ olur. Bölüm 10'da dual üzerinde çalışan gradyan yöntemleri bunu kullanır.
 
 ::: check chk:ldual-fenchel
 $A = 1$ alarak “$x \in \mathbb{R}$ üzerinden $\frac12 x^2 + \lvert x - 1 \rvert$ fonksiyonunu minimize edin” probleminin Fenchel dualini yazın. İki problemi de çözün ve değerleri karşılaştırın.

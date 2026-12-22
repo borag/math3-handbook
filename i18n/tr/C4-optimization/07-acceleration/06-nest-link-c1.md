@@ -25,7 +25,7 @@ $$ \frac{1}{T_k(\sigma)} \le 2 \Bigl( \frac{\sqrt\kappa - 1}{\sqrt\kappa + 1} \B
 Bu, @thm:nest-heavy-ball-quadratic içindeki ağır top yönteminin çarpanıdır. Bu çarpanın karesi, en kötü fonksiyonu kuadratik olan @thm:nest-lower-strong alt sınırının çarpanıdır. Yani kuadratik fonksiyonlarda bu çarpan iyileştirilemez. @fig:nest-chebyshev içindeki resim, $\kappa = 100$ için $c_8$ polinomunu sekiz gradyan adımının polinomuyla yan yana gösterir.
 
 ::: figure fig:nest-chebyshev {fig=c4-nest-chebyshev width=0.8}
-$[\mu, L] = [1, 100]$ için @eq:nest-chebyshev ile verilen $c_8$ polinomu ve $1/L$ adım uzunluklu sekiz gradyan adımının $(1 - \lambda/100)^8$ polinomu. $[1, 100]$ üzerindeki taralı şeritte $c_8$, dokuz noktada $\pm 0.386$ değerine ulaşır. Gradyan polinomu $\lambda = 1$ noktasında $0.923$ değerini alır (nokta).
+$[\mu, L] = [1, 100]$ için @eq:nest-chebyshev ile verilen $c_8$ polinomu ve $1/L$ adım uzunluklu sekiz gradyan adımının $(1 - \lambda/100)^8$ polinomu. $[1, 100]$ üzerindeki boyalı şeritte $c_8$, dokuz noktada $\pm 0.386$ değerine ulaşır. Gradyan polinomu $\lambda = 1$ noktasında $0.923$ değerini alır (nokta).
 :::
 
 Tablo, $[1, 100]$ üzerinde $\lvert p_8 \rvert$ değerinin maksimumlarını verir. @eq:nest-chebyshev-bound sınırı $2 (9/11)^8 = 0.402$ olur.

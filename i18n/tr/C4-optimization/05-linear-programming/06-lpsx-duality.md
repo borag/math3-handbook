@@ -118,7 +118,7 @@ Diyetin optimal maliyeti, birinci gereksinim $t$'nin fonksiyonu olarak. $t = 3$'
 
 Fonksiyon, madde 2'nin söylediği gibi dışbükeydir: gereksinim büyüdükçe fiyatlar artar, çünkü her yeni birim daha pahalı bir yiyecek karışımından gelmelidir.
 
-Tablo ayrıca ikinci bir yöntem verir. Dual simpleks yöntemi, indirgenmiş maliyetleri $\ge 0$ olan tabanlarla çalışır, böylece $y$ dual olurludur, ama bazı $x_{B(i)}$ negatiftir. Negatif elemanları yok etmek için pivot yapar ve $x_B \ge 0$ olduğunda durur. Aynı tablo üzerinde duala uygulanan simpleks yöntemidir. $b$ değiştikten sonra ya da yeni bir kısıt eklendikten sonra tercih edilen yöntemdir, çünkü eski optimal taban dual olurlu kalır. C7 bunu tamsayılı programlar için bu biçimde kullanır.
+Tablo ayrıca ikinci bir yöntem verir. Dual simpleks yöntemi, indirgenmiş maliyetleri $\ge 0$ olan tabanlarla çalışır, böylece $y$ dual olurludur, ama bazı $x_{B(i)}$ negatiftir. Negatif elemanları yok etmek için pivot yapar ve $x_B \ge 0$ olduğunda durur. Aynı tablo üzerinde duale uygulanan simpleks yöntemidir. $b$ değiştikten sonra ya da yeni bir kısıt eklendikten sonra tercih edilen yöntemdir, çünkü eski optimal taban dual olurlu kalır. C7 bunu tamsayılı programlar için bu biçimde kullanır.
 
 F4, Farkas lemmasını Fourier ve Motzkin yok etmesiyle ispatlar ve notları, lemmanın bu ciltte doğrusal programların dualitesini vereceğini vaat eder. @thm:lpsx-duality teoreminin ilk ispatı bu sözü tutar.
 

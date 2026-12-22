@@ -20,7 +20,7 @@ Bir $m \times n$ boyutlu $A$ matrisi ve $b \in \mathbb{R}^m$ için $P = \{ x \in
 $C$ dışbükey olsun. Bir $x \in C$ noktası, $C$ içindeki hiçbir doğru parçasının uçlarından farklı bir noktası değilse, bu noktaya $C$'nin bir **uç nokta**sı (extreme point) denir: $y, z \in C$ ve $0 < t < 1$ için $x = (1 - t) y + t z$ ise $y = z = x$ olmalıdır. Uç noktalar kümesini $\operatorname{ext} C$ ile yazarız.
 :::
 
-Bir çokgenin uç noktaları köşeleridir, bir dairenin uç noktaları da çemberinin noktalarıdır. Bir yarı düzlemin, bir doğrunun ve bir açık dairenin uç noktası yoktur. Bir çokyüzlünün uç noktalarına köşe de denir. Bunları bulmak için, $x \in P$ noktasında $a_i^{\mathsf T} x = b_i$ ise $i$ kısıtına bu noktada aktif diyelim ve aktif kısıtların kümesi $I(x)$ olsun.
+Bir çokgenin uç noktaları köşeleridir, bir diskin uç noktaları da çemberinin noktalarıdır. Bir yarı düzlemin, bir doğrunun ve bir açık diskin uç noktası yoktur. Bir çokyüzlünün uç noktalarına köşe de denir. Bunları bulmak için, $x \in P$ noktasında $a_i^{\mathsf T} x = b_i$ ise $i$ kısıtına bu noktada aktif diyelim ve aktif kısıtların kümesi $I(x)$ olsun.
 
 ::: proposition prop:cvxs-extreme-active (Bir çokyüzlünün uç noktaları)
 $P = \{ x \in \mathbb{R}^n : Ax \le b \}$ ve $x \in P$ olsun. O zaman $x$ ancak ve ancak $i \in I(x)$ olan $a_i$ satırları arasında $n$ tane doğrusal bağımsız satır varsa $P$'nin bir uç noktasıdır. Özel olarak $P$'nin en çok $\binom{m}{n}$ uç noktası vardır.
@@ -38,7 +38,7 @@ Sınır için: bir uç nokta, $n$ doğrusal bağımsız aktif satırın $n$ denk
 
 Demek ki bir çokyüzlünün uç noktaları bütün durumlar tek tek denenerek bulunabilir. $n$ satırlık her küme için $n$ denklemi çözün. Satırlar doğrusal bağımsızsa ve çözüm $m$ eşitsizliğin hepsini sağlıyorsa, çözüm bir köşedir.
 
-::: algorithm alg:cvxs-vertices (Aktif kümelerin sayılmasıyla bir çokyüzlünün köşeleri)
+::: algorithm alg:cvxs-vertices (Aktif kümelerin tek tek denenmesiyle bir çokyüzlünün köşeleri)
 1. $V \leftarrow$ boş liste
 2. $A$'nın $n$ satırından oluşan her $J$ kümesi için:
 3. | $a_i$, $i \in J$ satırları doğrusal bağımsızsa:
@@ -59,7 +59,7 @@ $P = \{ x : Ax \le b \}$ boş olmasın ve $P$'nin, $d \ne 0$ olmak üzere hiçbi
 Aktif satırlarının gerdiği alt uzayın boyutu $r$ en büyük olan bir $x \in P$ seçin. $r < n$ olduğunu varsayın ve bütün $i \in I(x)$ için $a_i^{\mathsf T} d = 0$ olan bir $d \ne 0$ seçin. Diğer bütün $i$ için de $a_i^{\mathsf T} d = 0$ ise her $x + td$ noktası $Ax \le b$ koşulunu sağlar ve $P$ bir doğru içerir. Demek ki $i \notin I(x)$ olan bir $i$ için $a_i^{\mathsf T} d \ne 0$ olur. Gerekirse $d$ yerine $-d$ alın, böylece böyle bir $i$ için $a_i^{\mathsf T} d > 0$ olsun; $x + td \in P$ koşulunu sağlayan en büyük sayı $t > 0$ olsun. Bu sayı, $a_i^{\mathsf T} d > 0$ olan $i$'ler üzerinden $(b_i - a_i^{\mathsf T} x)/(a_i^{\mathsf T} d)$ sayılarının en küçüğüdür. $x + td$ noktasında $I(x)$ kısıtları hâlâ aktiftir, çünkü onlar için $a_i^{\mathsf T} d = 0$'dır, ve bir kısıt $k$ daha aktif olur. $a_k$ satırı, $I(x)$ satırlarının gerdiği uzayda değildir, çünkü $a_k^{\mathsf T} d > 0$ iken o satırlar $d$'ye ortogonaldir. Böylece $x + td$ noktasındaki aktif satırlar $r + 1$ boyutlu bir alt uzayı gerer. Bu, $x$'in seçimiyle çelişir. Dolayısıyla $r = n$ olur ve @prop:cvxs-extreme-active gereğince $x$ bir uç noktadır.
 :::
 
-$A$'nın sütunları doğrusal bağımsızsa, $Ad = 0$ yalnızca $d = 0$ için olur, bu yüzden $P$ doğru içermez. Bu, Bölüm 5'teki $Ax = b$, $x \ge 0$ kısıtlarında olduğu gibi, $x \ge 0$ kısıtları olan her çokyüzlü için geçerlidir. Yani bu türden boş olmayan bir çokyüzlünün bir köşe vardır.
+$A$'nın sütunları doğrusal bağımsızsa, $Ad = 0$ yalnızca $d = 0$ için olur, bu yüzden $P$ doğru içermez. Bu, Bölüm 5'teki $Ax = b$, $x \ge 0$ kısıtlarında olduğu gibi, $x \ge 0$ kısıtları olan her çokyüzlü için geçerlidir. Yani bu türden boş olmayan bir çokyüzlünün bir köşesi vardır.
 
 ## Minkowski teoremi
 
@@ -75,7 +75,7 @@ $K$ dışbükey olduğundan $\operatorname{conv}(\operatorname{ext} K) \subseteq
 Şimdi $x \in \operatorname{ri} K$ olsun. $x$'ten geçen ve $\operatorname{aff} K$ içinde kalan bir doğru seçin. $K$ kompakt ve dışbükey olduğundan doğrunun $K$ ile kesişimi, $x$'i içeren bir $[y, z]$ doğru parçasıdır. Bu doğru parçasının $y$ ve $z$ uçları bağıl içte değildir, çünkü doğrunun onların ötesindeki noktaları $K$ içinde değildir. İlk durum gereğince $y, z \in \operatorname{conv}(\operatorname{ext} K)$ olur ve $x$ de öyledir.
 :::
 
-Teorem H. Minkowski'ye aittir [@minkowski1896]. Kompaktlık gereklidir: kapalı bir yarı düzlemin uç noktası yoktur, açık bir dairenin de yoktur. @thm:cvxs-caratheodory ile birlikte teorem, $\mathbb{R}^n$ içindeki kompakt bir dışbükey kümenin her noktasının en çok $n + 1$ uç noktanın dışbükey bileşimi olduğunu söyler.
+Teorem H. Minkowski'ye aittir [@minkowski1896]. Kompaktlık gereklidir: kapalı bir yarı düzlemin uç noktası yoktur, açık bir diskin de yoktur. @thm:cvxs-caratheodory ile birlikte teorem, $\mathbb{R}^n$ içindeki kompakt bir dışbükey kümenin her noktasının en çok $n + 1$ uç noktanın dışbükey bileşimi olduğunu söyler.
 
 ::: proposition prop:cvxs-minkowski-weyl-bounded (Sınırlı kümeler için Minkowski ve Weyl)
 Sınırlı bir çokyüzlü bir politoptur ve bir politop sınırlı bir çokyüzlüdür.
@@ -84,10 +84,10 @@ Sınırlı bir çokyüzlü bir politoptur ve bir politop sınırlı bir çokyüz
 ::: proof
 $P$ sınırlı bir çokyüzlü olsun. Kapalı ve sınırlıdır, yani kompakttır ve @thm:cvxs-minkowski gereğince uç noktalarının örtüsüdür. @prop:cvxs-extreme-active gereğince bunların sayısı sonludur. Demek ki $P$ bir politoptur.
 
-Tersine, $Q = \operatorname{conv} \{ v_1, \dots, v_N \}$ olsun. İspatın taslağını veririz [@rockafellar1970, Kısım 19]. $x \notin Q$ için $\sum_j \lambda_j v_j = x$, $\sum_j \lambda_j = 1$, $\lambda \ge 0$ sisteminin çözümü yoktur ve @thm:cvxs-farkas, bütün $j$ için $\langle a, v_j \rangle \le \beta$ ve $\langle a, x \rangle > \beta$ olan bir $(a, \beta)$ verir. Bütün $j$ için $\langle a, v_j \rangle \le \beta$, $\max_i \lvert a_i \rvert \le 1$ ve $\beta \le \max_j \lVert v_j \rVert_1$ olan $(a, \beta)$ ikilileri $\mathbb{R}^{n+1}$ içinde sınırlı bir çokyüzlü oluşturur. Her $x \notin Q$ için ikili, gerekirse ölçeklenip $\beta$ küçültülerek bu çokyüzlünün içine alınabilir. İspatın ilk kısmı gereğince bu çokyüzlü sonlu sayıda noktanın örtüsüdür ve bu noktaların eşitsizlikleri $Q$'yu keser.
+Tersine, $Q = \operatorname{conv} \{ v_1, \dots, v_N \}$ olsun. İspatın taslağını veririz [@rockafellar1970, Kısım 19]. $x \notin Q$ için $\sum_j \lambda_j v_j = x$, $\sum_j \lambda_j = 1$, $\lambda \ge 0$ sisteminin çözümü yoktur ve @thm:cvxs-farkas, bütün $j$ için $\langle a, v_j \rangle \le \beta$ ve $\langle a, x \rangle > \beta$ olan bir $(a, \beta)$ verir. Bütün $j$ için $\langle a, v_j \rangle \le \beta$, $\max_i \lvert a_i \rvert \le 1$ ve $\beta \le \max_j \lVert v_j \rVert_1$ olan $(a, \beta)$ ikilileri $\mathbb{R}^{n+1}$ içinde sınırlı bir çokyüzlü oluşturur. Her $x \notin Q$ için ikili, gerekirse ölçeklenip $\beta$ küçültülerek bu çokyüzlünün içine alınabilir. İspatın ilk kısmı gereğince bu çokyüzlü sonlu sayıda noktanın örtüsüdür ve bu noktaların eşitsizlikleri $Q$'yu kesip çıkarır.
 :::
 
-İfadenin ilk yarısı Minkowski'ye, ikinci yarısı H. Weyl'e dayanır [@weyl1935]. Sınırsız kümeler için ifade şu olur: bir çokyüzlü, bir politop ile sonlu üreteçli bir koninin toplamıdır. Bölüm 5 sınırlı durumu ve @prop:cvxs-extreme-active içindeki köşelerini kullanır.
+İfadenin ilk yarısı Minkowski'ye, ikinci yarısı H. Weyl'e dayanır [@weyl1935]. Sınırsız kümeler için ifade şu olur: bir çokyüzlü, bir politop ile sonlu üreteçli bir koninin toplamıdır. Bölüm 5 sınırlı durumu ve @prop:cvxs-extreme-active içindeki köşeleri kullanır.
 
 ## Üç politop
 

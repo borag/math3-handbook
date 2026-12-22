@@ -27,7 +27,7 @@ Denklemler $x + s_1 = 1$, $y + s_2 = 1$ ve $x + y + s_3 = 2$'dir. $(1, 1)$ nokta
 :::
 
 ::: answer chk:lpsx-start
-Son tablodaki $a_2$ satırı, $A_B^{-1}$'in $w^{\mathsf T}$ satırı için, özgün satırların $w^{\mathsf T}$ ile birleşimidir. $A$'nın sütunlarındaki $0$ elemanları $w^{\mathsf T} A = 0$ demektir ve $w \ne 0$'dır. Yani $A$'nın satırları doğrusal bağımlıdır ve $w_i \ne 0$ olan $i$. satır diğerlerinin bir birleşimidir. $P$ boş olmadığından $i$. denklem gereksizdir. Yöntem bu satırı ve $a_2$ değişkenini siler, $m - 1$ satırla devam eder.
+Son tablodaki $a_2$ satırı, $A_B^{-1}$'in $w^{\mathsf T}$ satırı için, özgün satırların $w^{\mathsf T}$ ile çarpımıdır. $A$'nın sütunlarındaki $0$ elemanları $w^{\mathsf T} A = 0$ demektir ve $w \ne 0$'dır. Yani $A$'nın satırları doğrusal bağımlıdır ve $w_i \ne 0$ olan $i$. satır diğerlerinin bir bileşimidir. $P$ boş olmadığından $i$. denklem gereksizdir. Yöntem bu satırı ve $a_2$ değişkenini siler, $m - 1$ satırla devam eder.
 :::
 
 ::: answer chk:lpsx-duality
@@ -120,7 +120,7 @@ $v$, $P$'nin değeri ve $v'$, $k$ sütunu olmadan $P$'nin değeri olsun. Küçü
 
 ::: solution exr:lpsx-support
 1. $S$, $x$'in desteği olsun. Bazı $z_j \ne 0$ olan bir $\sum_{j \in S} z_j A_j = 0$ doğrusal bağımlılığı, $j \notin S$ için $z_j = 0$ alındığında $Az = 0$ verir.
-2. Gerekirse $z$ yerine $-z$ alın ki $\langle c, z \rangle < 0$ olsun. $t \ge 0$ için $x + tz$ noktası denklemleri sağlar ve $z_j \ne 0$ olan her yerde $x_j > 0$ olduğundan küçük $t$ için $\ge 0$ kalır. Maliyeti $\langle c, x \rangle + t \langle c, z \rangle$ azalır. $z \ge 0$ ise her $t \ge 0$ için $x + tz \in P$ olur ve $p^* = -\infty$'dur. Aksi hâlde $t^* = \min \{ x_j / (-z_j) : z_j < 0 \}$ olsun. $x + t^* z$ noktası $P$'dedir, daha düşük maliyetlidir ve minimumun elde edildiği yerde yeni bir $0$ elemanı vardır.
+2. Gerekirse $z$ yerine $-z$ alın ki $\langle c, z \rangle < 0$ olsun. $t \ge 0$ için $x + tz$ noktası denklemleri sağlar ve $z_j \ne 0$ olan her yerde $x_j > 0$ olduğundan küçük $t$ için $\ge 0$ kalır. Maliyeti $\langle c, x \rangle + t \langle c, z \rangle$ azalır. $z \ge 0$ ise her $t \ge 0$ için $x + tz \in P$ olur ve $p^* = -\infty$'dur. Aksi hâlde $t^* = \min \{ x_j / (-z_j) : z_j < 0 \}$ olsun. $x + t^* z$ noktası $P$'dedir, daha düşük maliyetlidir ve minimuma ulaşılan yerde yeni bir $0$ elemanı vardır.
 3. Şimdi $z$ yerine gerekirse $-z$ alın ki $z$'nin negatif bir elemanı olsun. Aynı $t^*$, $P$'de aynı maliyetli ve daha küçük destekli bir nokta verir.
 4. $p^*$ sonluysa madde 2'deki $z \ge 0$ durumu oluşmaz. Desteğin sütunları bağımlı olduğu sürece madde 2 ve 3'ü yineleyin. Destek her adımda küçülür, bu yüzden süreç, destek sütunları bağımsız olan ve $\langle c, x' \rangle \le \langle c, x \rangle$ sağlayan bir $x'$ noktasında durur. @prop:lpsx-bfs-extreme gereğince $x'$ bir temel olurlu çözümdür. Sonlu sayıda temel olurlu çözüm vardır. $v$, bunlardan en az maliyetli olan olsun. O zaman her $x \in P$ için $\langle c, v \rangle \le \langle c, x \rangle$ olur, yani $p^*$ değerine $v$'de ulaşılır.
 :::

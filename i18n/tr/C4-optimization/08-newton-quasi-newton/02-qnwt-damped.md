@@ -77,7 +77,7 @@ for p.F(axpy(x, t, d)) > fx-alpha*t*lam2 { // backtracking on the Newton step
 x = axpy(x, t, d)
 ```
 
-Rosenbrock fonksiyonunda $(-1.2, 1)$ noktasından, $\alpha = 10^{-4}$ ve $\beta = \frac12$ ile ilk adım tamdır ve $f$, $24.2$'den $4.732$'ye düşer. İkinci adım $t = \frac18$ değerine kısaltılır. Toplamda yöntem, gradyanı $10^{-8}$'in altına indirmek için $21$ adım ve $50$ kez $f$ değeri hesaplar (`TestRosenbrock`). Burada ve aşağıda değer sayısı, koddaki $f$'ye yapılan her çağrıyı, aynı noktadaki tekrarlı çağrılar dâhil, kapsar. `Direction` fonksiyonu, pozitif tanımlı olmayan bir Hesse matrisini de kaydırır; bunu @sec:qnwt-modified kısmı açıklar.
+Rosenbrock fonksiyonunda $(-1.2, 1)$ noktasından, $\alpha = 10^{-4}$ ve $\beta = \frac12$ ile ilk adım tamdır ve $f$, $24.2$'den $4.732$'ye düşer. İkinci adım $t = \frac18$ değerine kısaltılır. Toplamda yöntem, gradyanı $10^{-8}$'in altına indirmek için $21$ adım atar ve $f$'yi $50$ kez hesaplar (`TestRosenbrock`). Burada ve aşağıda değer sayısı, koddaki $f$'ye yapılan her çağrıyı, aynı noktadaki tekrarlı çağrılar dâhil, kapsar. `Direction` fonksiyonu ayrıca pozitif tanımlı olmayan bir Hesse matrisini kaydırır; bunu @sec:qnwt-modified kısmı açıklar.
 
 ## İki aşama
 

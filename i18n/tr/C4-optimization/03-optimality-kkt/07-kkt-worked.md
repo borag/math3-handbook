@@ -74,7 +74,7 @@ for _, v := range grad {
 }
 ```
 
-`TestCheckDisc` testi birim daire üzerinde $x + y$ fonksiyonunu minimize eder. $\lambda = 1/\sqrt2$ ile $-(1, 1)/\sqrt2$ noktasında bütün artıklar $10^{-15}$'in altındadır. $(1, 1)/\sqrt2$ maksimum noktasında durağanlık $\lambda = -1/\sqrt2$ ister ve $0.707$ olan işaret artığı bu noktayı reddeder.
+`TestCheckDisc` testi birim disk üzerinde $x + y$ fonksiyonunu minimize eder. $\lambda = 1/\sqrt2$ ile $-(1, 1)/\sqrt2$ noktasında bütün artıklar $10^{-15}$'in altındadır. $(1, 1)/\sqrt2$ maksimum noktasında durağanlık $\lambda = -1/\sqrt2$ ister ve $0.707$ olan işaret artığı bu noktayı reddeder.
 
 ## Markowitz portföyü
 
@@ -154,7 +154,7 @@ $x^2/a^2 + y^2/b^2 + z^2/c^2 \le 1$ elipsoidinin içindeki, ayrıtları eksenler
 
 Kısıt aktif olmalıdır, çünkü bir köşesi gevşek olan kutu büyüyebilir. Durağanlık $-1/x + 2\lambda x/a^2 = 0$ verir, yani $x^2/a^2 = 1/(2\lambda)$ olur; $y$ ve $z$ için de aynıdır. Kısıt $3/(2\lambda) = 1$ verir, yani $\lambda = \frac32$'dir ve şu bulunur:
 $$ x = \frac{a}{\sqrt3} , \quad y = \frac{b}{\sqrt3} , \quad z = \frac{c}{\sqrt3} , \qquad \text{hacim: } \frac{8abc}{3\sqrt3} . $$
-Kutu, hacmi $\frac43 \pi abc$ olan elipsoidin $2/(\sqrt3 \pi) \approx 0.37$ kadarını doldurur. Oran $a$, $b$ ve $c$'ye bağlı değildir, çünkü eksenleri uzatan bir dönüşüm problemi top durumuna götürür.
+Kutu, hacmi $\frac43 \pi abc$ olan elipsoidin $2/(\sqrt3 \pi) \approx 0.37$ kadarını doldurur. Oran $a$, $b$ ve $c$'ye bağlı değildir, çünkü eksenleri uzatan bir dönüşüm problemi yuvar durumuna götürür.
 
 ::: check chk:kkt-worked
 $x \ge 0$, $y \ge 0$, $x + y \le 1$ üçgeninin $(-1, 3)$ noktasına en yakın noktasını çarpanlarıyla birlikte bulun. Sonra $1, 2, 4$ tabanları ve $6$ toplam gücü için su düzeyini ve güçleri bulun.

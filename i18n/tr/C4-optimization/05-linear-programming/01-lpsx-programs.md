@@ -58,7 +58,7 @@ Her doğrusal program, çözümleri esaslı biçimde değiştirmeyen dört deği
 3. $\langle a_i, x \rangle \ge b_i$ eşitsizliği, $s_i \ge 0$ ile $\langle a_i, x \rangle - s_i = b_i$ denklemine dönüşür.
 4. İşaret kısıtı olmayan bir $x_j$ değişkeni, $x_j^+, x_j^- \ge 0$ olmak üzere $x_j = x_j^+ - x_j^-$ diye yazılır.
 
-Adım 2 ve 3'teki yeni $s_i$ değişkenine **aylak değişken** (slack variable) denir. Kısıtın aktif olmaktan ne kadar uzak olduğunu ölçer ve maliyeti $0$'dır. Eski problemin bir olurlu noktası, aynı maliyetli yeni bir olurlu nokta verir ve tersi de geçerlidir. Adım 4'te yeni problemin bir noktası $x_j = x_j^+ - x_j^-$ verir, eski problemin bir noktası ise $x_j^+ = \max(x_j, 0)$ ve $x_j^- = \max(-x_j, 0)$ verir.
+Adım 2 ve 3'teki yeni $s_i$ değişkenine **aylak değişken** (slack variable) denir. Kısıtın aktif olmaktan ne kadar uzak olduğunu ölçer ve maliyeti $0$'dır. Eski problemin bir olurlu noktası, yeni problemin aynı maliyetli bir olurlu noktasını verir ve tersi de geçerlidir. Adım 4'te yeni problemin bir noktası $x_j = x_j^+ - x_j^-$ verir, eski problemin bir noktası ise $x_j^+ = \max(x_j, 0)$ ve $x_j^- = \max(-x_j, 0)$ verir.
 
 Diyet probleminde üç gereksinim $s_1, s_2, s_3$ aylak değişkenlerini alır ve standart biçimde $(x_1, x_2, s_1, s_2, s_3)$ olmak üzere $n = 5$ değişken vardır:
 $$ A = \begin{pmatrix} 2 & 1 & -1 & 0 & 0 \\ 1 & 1 & 0 & -1 & 0 \\ 1 & 3 & 0 & 0 & -1 \end{pmatrix} , \qquad b = \begin{pmatrix} 4 \\ 3 \\ 6 \end{pmatrix} , \qquad c = (3, 2, 0, 0, 0) . $$ {#eq:lpsx-diet-standard}
@@ -72,7 +72,7 @@ Bir doğrusal program, @def:kkt-convex-problem anlamında dışbükey bir proble
 $$ c - A^{\mathsf T} y \ge 0 \quad \text{ve} \quad x_j (c - A^{\mathsf T} y)_j = 0 \ \text{şu değerlerin her biri için: } j . $$
 Burada $y = -\nu$ olup $\nu$, $Ax - b = 0$ denklemlerinin çarpanlarıdır. $c - A^{\mathsf T} y$ ise $x \ge 0$ kısıtının çarpanlarından oluşan $\lambda$ vektörüdür. $y$ vektörü, Bölüm 4'teki @eq:ldual-lp-dual dualinin bir olurlu noktasıdır. @sec:lpsx-duality bu gerçekleri doğrusal programların diliyle yeniden ispatlar ve simpleks yöntemi $x$ ile $y$'yi birlikte hesaplar.
 
-Doğrusal programlarda iki şey özeldir. Birincisi, optimal değer sonlu olduğunda her zaman elde edilir (@thm:lpsx-fundamental), oysa $\inf_{x > 0} 1/x = 0$ elde edilmez. İkincisi, bir optimal nokta her zaman sonlu sayıda nokta arasında, yani $P$'nin köşeleri arasında bulunabilir. Sonraki kısım ikisini de ispatlar.
+Doğrusal programlarda iki şey özeldir. Birincisi, optimal değer sonlu olduğunda ona her zaman ulaşılır (@thm:lpsx-fundamental), oysa $\inf_{x > 0} 1/x = 0$ değerine ulaşılmaz. İkincisi, bir optimal nokta her zaman sonlu sayıda nokta arasında, yani $P$'nin köşeleri arasında bulunabilir. Sonraki kısım ikisini de ispatlar.
 
 ::: check chk:lpsx-programs
 “$x_1 + x_2 \le 2$ ve $x_1 - x_2 \ge -1$ altında, $x_2 \ge 0$ ve $x_1$ serbest olmak üzere $x_1 - x_2$'yi maksimize edin” problemini standart biçimde yazın. $A$, $b$ ve $c$ nelerdir?

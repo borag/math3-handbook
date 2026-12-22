@@ -44,7 +44,7 @@ Bu noktalar, $x_B - \theta d \ge 0$ olduğu sürece $P$ içinde kalır. Geometri
 ::: proposition prop:lpsx-ratio-test (Oran testi)
 $B$ olurlu bir taban olsun, $\bar c_s < 0$ olsun ve $d = A_B^{-1} A_s$ vektörünün pozitif bir elemanı bulunsun. $\theta^*$ şu sayı olsun:
 $$ \theta^* = \min \Big\{ \frac{x_{B(i)}}{d_i} : d_i > 0 \Big\} , $$ {#eq:lpsx-ratio}
-$r$ de minimumun elde edildiği bir indis olsun. O zaman $B(r)$ yerine $s$ konarak elde edilen $B'$ listesi olurlu bir tabandır. Temel çözümü, $\theta = \theta^*$ için @eq:lpsx-edge noktasıdır ve maliyeti $\langle c, x \rangle + \theta^* \bar c_s$ olur. Bu maliyet, $\theta^* > 0$ ise $\langle c, x \rangle$'ten düşüktür.
+$r$ de minimuma ulaşılan bir indis olsun. O zaman $B(r)$ yerine $s$ konarak elde edilen $B'$ listesi olurlu bir tabandır. Temel çözümü, $\theta = \theta^*$ için @eq:lpsx-edge noktasıdır ve maliyeti $\langle c, x \rangle + \theta^* \bar c_s$ olur. Bu maliyet, $\theta^* > 0$ ise $\langle c, x \rangle$'ten düşüktür.
 :::
 
 ::: proof
@@ -65,7 +65,7 @@ $d \le 0$ ve $\theta \ge 0$ için $x_B - \theta d \ge x_B \ge 0$ olur ve $\langl
 
 ## Tablo
 
-Tek bir adımı yineleyen şu yönteme **simpleks yöntemi** (simplex method) denir: indirgenmiş maliyetleri test edin, $\bar c_s < 0$ olan bir giren $s$ sütunu seçin, çıkan $r$ satırını oran testiyle bulun ve ikisini değiştirin. Adımın gereksindiği bütün sayılar tek bir tabloya sığar.
+Tek bir adımı yineleyen şu yönteme **simpleks yöntemi** (simplex method) denir: indirgenmiş maliyetleri test edin, $\bar c_s < 0$ olan bir giren $s$ sütunu seçin, çıkan $r$ satırını oran testiyle bulun ve ikisinin yerini değiştirin. Adımın gereksindiği bütün sayılar tek bir tabloya sığar.
 
 ::: definition def:lpsx-tableau (Simpleks tablosu)
 Olurlu bir $B$ tabanının **simpleks tablosu** (simplex tableau), $(m + 1) \times (n + 1)$ boyutlu şu tablodur:
@@ -80,7 +80,7 @@ $B'$, @prop:lpsx-ratio-test içindeki taban olsun. $(r, s)$ elemanı üzerindeki
 :::
 
 ::: proof
-Satır işlemleri üst kısmı soldan tersinir bir $E$ matrisiyle çarpar. Yeni üst kısım, tersinir $M = E A_B^{-1}$ ile $M [A \mid b]$ olur. Bu matriste $B'$ sütunları, $B'$ sırasıyla, birim vektörlerdir. Yani $M A_{B'} = I$ ve $M = A_{B'}^{-1}$ olur. Alt satır $[c^{\mathsf T} - y^{\mathsf T} A \mid -\langle y, b \rangle]$ ile başlar ve pivot, $[A \mid b]$ satırlarının bir bileşiminin katını çıkarır. Böylece alt satır, bir $y'$ için $[c^{\mathsf T} - y'^{\mathsf T} A \mid -\langle y', b \rangle]$ biçiminde kalır. $B'$ sütunlarındaki elemanları $0$'dır, dolayısıyla $A_{B'}^{\mathsf T} y' = c_{B'}$ olur. Bu, $y'$'yü $B'$'nin simpleks çarpanları vektörü yapar ve @prop:lpsx-cost-identity ispatındaki gibi $\langle y', b \rangle = \langle c_{B'}, x'_{B'} \rangle$ olur.
+Satır işlemleri üst kısmı soldan tersinir bir $E$ matrisiyle çarpar. Yeni üst kısım, tersinir $M = E A_B^{-1}$ ile $M [A \mid b]$ olur. Bu matriste $B'$ sütunları, $B'$ sırasıyla, birim vektörlerdir. Yani $M A_{B'} = I$ ve $M = A_{B'}^{-1}$ olur. Alt satır başlangıçta $[c^{\mathsf T} - y^{\mathsf T} A \mid -\langle y, b \rangle]$ biçimindedir ve pivot, $[A \mid b]$ satırlarının bir bileşiminin katını çıkarır. Böylece alt satır, bir $y'$ için $[c^{\mathsf T} - y'^{\mathsf T} A \mid -\langle y', b \rangle]$ biçiminde kalır. $B'$ sütunlarındaki elemanları $0$'dır, dolayısıyla $A_{B'}^{\mathsf T} y' = c_{B'}$ olur. Bu, $y'$'yü $B'$'nin simpleks çarpanları vektörü yapar ve @prop:lpsx-cost-identity ispatındaki gibi $\langle y', b \rangle = \langle c_{B'}, x'_{B'} \rangle$ olur.
 :::
 
 $s$ seçimi kuralına pivot kuralı denir. Dantzig kuralı, indirgenmiş maliyeti en negatif olan sütunu alır. Bu, $x_s$'nin birimi başına en dik iniş kuralıdır. @sec:lpsx-degeneracy içindeki Bland kuralı, indirgenmiş maliyeti negatif olan ilk sütunu alır.

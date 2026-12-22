@@ -49,7 +49,7 @@ Bir doğru araması önce bir yön, sonra bir uzunluk seçer. Güven bölgesi y�
 ::: definition def:qnwt-trust-region (Güven bölgesi yöntemi)
 $f$ iki kez sürekli türevlenebilir olsun, $B_k$ simetrik olsun (örneğin $\nabla^2 f(x_k)$) ve $m_k(p) = f(x_k) + \nabla f(x_k)^{\mathsf T} p + \frac12 p^{\mathsf T} B_k p$ olsun. $\eta \in [0, \frac14)$ ve $\Delta_{\max} > 0$ seçin. $\Delta_k \in (0, \Delta_{\max}]$ verildiğinde **güven bölgesi yöntemi** (trust region method), $m_k(p_k) < m_k(0)$ olacak biçimde
 $$ \min_p \; m_k(p) \quad \text{kısıtlar:} \quad \lVert p \rVert \le \Delta_k , $$ {#eq:qnwt-tr-sub}
-probleminin yaklaşık bir çözümü $p_k$'yı ve gerçek azalmanın öngörülen azalmaya oranını alır:
+probleminin yaklaşık bir çözümü $p_k$'yi ve gerçek azalmanın öngörülen azalmaya oranını alır:
 $$ \rho_k = \frac{f(x_k) - f(x_k + p_k)}{m_k(0) - m_k(p_k)} . $$ {#eq:qnwt-ratio}
 $\rho_k > \eta$ ise $x_{k+1} = x_k + p_k$, aksi hâlde $x_{k+1} = x_k$ alır. $\rho_k < \frac14$ ise $\Delta_{k+1} = \Delta_k / 4$, $\rho_k > \frac34$ ve $\lVert p_k \rVert = \Delta_k$ ise $\Delta_{k+1} = \min(2 \Delta_k, \Delta_{\max})$, aksi hâlde $\Delta_{k+1} = \Delta_k$ alır.
 :::

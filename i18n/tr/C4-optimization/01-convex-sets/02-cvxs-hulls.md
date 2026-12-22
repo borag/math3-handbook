@@ -62,13 +62,13 @@ $K \subseteq \mathbb{R}^n$ kompakt ise $\operatorname{conv} K$ kompakttır.
 
 ## Afin örtü ve bağıl iç
 
-$\mathbb{R}^2$ içindeki bir doğru parçasının iç noktası yoktur: doğru parçasının bir noktası etrafındaki her daire onun dışına taşar. Yine de doğru parçasının içerideki noktaları ve uç noktaları vardır, aynısı $\mathbb{R}^3$ içindeki bir üçgen için de geçerlidir. Bunlardan söz etmek için içi, kümeyi içeren en küçük düzlemin içinde ölçeriz. $\sum_i \lambda_i = 1$ olan ve $\lambda_i$'lerin işaretleri üzerinde koşul bulunmayan bir $\sum_i \lambda_i x_i$ toplamı bir afin bileşimdir.
+$\mathbb{R}^2$ içindeki bir doğru parçasının iç noktası yoktur: doğru parçasının bir noktası etrafındaki her disk onun dışına taşar. Yine de doğru parçasının içerideki noktaları ve uç noktaları vardır, aynısı $\mathbb{R}^3$ içindeki bir üçgen için de geçerlidir. Bunlardan söz etmek için içi, kümeyi içeren en küçük düzlemin içinde ölçeriz. $\sum_i \lambda_i = 1$ olan ve $\lambda_i$'lerin işaretleri üzerinde koşul bulunmayan bir $\sum_i \lambda_i x_i$ toplamı bir afin bileşimdir.
 
 ::: definition def:cvxs-affine-hull (Afin örtü)
 $S \subseteq \mathbb{R}^n$ kümesinin **afin örtü**sü (affine hull) $\operatorname{aff} S$, $S$'nin sonlu sayıda noktasının bütün afin bileşimlerinin kümesidir.
 :::
 
-İki farklı noktanın afin örtüsü bu noktalardan geçen doğrudur, bir doğru üzerinde olmayan üç noktanın afin örtüsü de bunlardan geçen düzlemdir. $x_0 \in S$ ise $\operatorname{aff} S = x_0 + V$ olur; burada $V$, $x \in S$ için $x - x_0$ vektörlerinin gerdiği alt uzaydır. Gerçekten, $\sum_i \lambda_i = 1$ iken $\sum_i \lambda_i x_i = x_0 + \sum_i \lambda_i (x_i - x_0)$'dır. Demek ki afin örtü bir alt uzayın ötelemesidir ve kapalıdır. Bir $C$ dışbükey kümesinin boyutu, bu $V$ alt uzayının boyutudur.
+İki farklı noktanın afin örtüsü bu noktalardan geçen doğrudur, aynı doğru üzerinde olmayan üç noktanın afin örtüsü de bunlardan geçen düzlemdir. $x_0 \in S$ ise $\operatorname{aff} S = x_0 + V$ olur; burada $V$, $x \in S$ için $x - x_0$ vektörlerinin gerdiği alt uzaydır. Gerçekten, $\sum_i \lambda_i = 1$ iken $\sum_i \lambda_i x_i = x_0 + \sum_i \lambda_i (x_i - x_0)$'dır. Demek ki afin örtü bir alt uzayın ötelemesidir ve kapalıdır. Bir $C$ dışbükey kümesinin boyutu, bu $V$ alt uzayının boyutudur.
 
 ::: definition def:cvxs-relative-interior (Bağıl iç)
 Bir $C \subseteq \mathbb{R}^n$ dışbükey kümesinin **bağıl iç**i (relative interior) şu kümedir:

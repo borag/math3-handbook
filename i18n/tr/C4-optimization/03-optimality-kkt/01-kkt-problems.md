@@ -18,7 +18,7 @@ $$ p^* = \inf \{ f(x) : x \in S \} , $$
 burada $S$ boşsa $p^* = +\infty$, $f$ fonksiyonu $S$ üzerinde alttan sınırlı değilse $p^* = -\infty$ alınır. Bir $x^* \in S$ noktası, her $x \in S$ için $f(x^*) \le f(x)$ ise bir *global minimum noktası*, $\lVert x - x^* \rVert < r$ koşulunu sağlayan her $x \in S$ için $f(x^*) \le f(x)$ olacak biçimde bir $r > 0$ varsa bir *yerel minimum noktası*dır. $x \ne x^*$ için eşitsizlik kesinse bu nokta *kesin* minimum noktasıdır.
 :::
 
-Bir $u(x) \ge v(x)$ kısıtı $v(x) - u(x) \le 0$ biçiminde yazılır ve bir $l \le x \le u$ kutusu $2n$ kısıttır. Açılış probleminde $n = 2$, $m = 2$ ve $p = 0$'dır; $g_1(x, y) = x^2 + y^2 - 5$ ve $g_2(x, y) = y - 1$'dir. Minimum noktası $(2, 1)$ ve $p^* = -4$'tür. Bir minimum noktasına çoğu zaman çözüm denir. $p^*$ değeri her durumda vardır, ama bir minimum noktası olmayabilir. $\mathbb{R}$ üzerinde $f(x) = e^x$ için $p^* = 0$'dır ve hiçbir nokta bu değeri almaz.
+Bir $u(x) \ge v(x)$ kısıtı $v(x) - u(x) \le 0$ biçiminde yazılır ve bir $l \le x \le u$ kutusu $2n$ kısıttır. Açılış probleminde $n = 2$, $m = 2$ ve $p = 0$'dır; $g_1(x, y) = x^2 + y^2 - 5$ ve $g_2(x, y) = y - 1$'dir. Minimum noktası $(2, 1)$ ve $p^* = -4$'tür. Bir minimum noktasına çoğu zaman çözüm denir. $p^*$ değeri her durumda vardır, ama bir minimum noktası olmayabilir. $\mathbb{R}$ üzerinde $f(x) = e^x$ için $p^* = 0$'dır ve hiçbir noktada bu değere ulaşılmaz.
 
 ::: proposition prop:kkt-existence (Minimum noktasının varlığı)
 $f$, $g_i$ ve $h_j$ sürekli olsun ve $S$ olurlu kümesi boş olmasın. O zaman $S$ kapalıdır ve şu iki durumun her birinde $f$ fonksiyonunun $S$ üzerinde bir global minimum noktası vardır.

@@ -26,13 +26,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cvxs-projection
-1. Kutu $(1, 2)$ verir. Noktanın normu $\sqrt{13}$'tür, bu yüzden daire $\frac{2}{\sqrt{13}} (2, 3) = (4/\sqrt{13}, 6/\sqrt{13}) \approx (1.109, 1.664)$ verir.
+1. Kutu $(1, 2)$ verir. Noktanın normu $\sqrt{13}$'tür, bu yüzden disk $\frac{2}{\sqrt{13}} (2, 3) = (4/\sqrt{13}, 6/\sqrt{13}) \approx (1.109, 1.664)$ verir.
 2. $a = (1, 1, 1)$ ile $\langle a, y \rangle = 6 > 3$ olduğundan izdüşüm $y - \frac{6 - 3}{3} a = (0, 1, 2)$'dir.
 3. $(2, 0, -1)$ için: $u_1 - (S_1 - 1)/1 = 1 > 0$ ve $u_2 - (S_2 - 1)/2 = -\frac12$, yani $k^* = 1$, $\tau = 1$ ve izdüşüm $(1, 0, 0)$'dır. $(0.4, 0.3, 0.2)$ için: $k^* = 3$ ve $\tau = (0.9 - 1)/3 = -\frac{1}{30}$, yani izdüşüm $(\frac{13}{30}, \frac{10}{30}, \frac{7}{30})$'dir.
 :::
 
 ::: answer chk:cvxs-separation
-1. $(3, 0)$ noktasının daireye izdüşümü $(1, 0)$'dır ve $a = (2, 0)$'dır. Orta nokta $(2, 0)$'dan geçen ve normali $a$ olan doğru $x = 2$'dir.
+1. $(3, 0)$ noktasının diske izdüşümü $(1, 0)$'dır ve $a = (2, 0)$'dır. Orta nokta $(2, 0)$'dan geçen ve normali $a$ olan doğru $x = 2$'dir.
 2. $(1, 1)$ noktasında destek doğruları, $a_1, a_2 \ge 0$ ve ikisi birden 0 olmamak üzere $a_1 x + a_2 y = a_1 + a_2$ doğrularıdır. Bunların arasında $x = 1$, $y = 1$ ve $x + y = 2$ vardır. $(1, \frac12)$ noktasında tek destek doğrusu $x = 1$'dir.
 3. $y = -\frac12$ doğrusu: birinci kümenin her noktasında $y \ge 0$, ikincinin her noktasında $y \le -1$ olur.
 :::
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: solution exr:cvxs-project-disc
 1. $(3, 4)$ noktasının normu 5'tir, bu yüzden izdüşümü $(3, 4)/5 = (0.6, 0.8)$ ve uzaklık $5 - 1 = 4$'tür.
 2. Kareye izdüşüm, koordinat koordinat $(1, 1)$'dir. $y - p = (2, 3)$ ve $z = (-1, -1)$ köşesi için $z - p = (-2, -2)$ ile iç çarpım $-4 - 6 = -10 \le 0$ olur.
-3. Hayır. $(3, 4)$ için iki adım $(0.6, 0.8)$ yerine $(1, 1)/\sqrt2 \approx (0.707, 0.707)$ verir. $(3, 0.5)$ için $(1, 0.5)/\sqrt{1.25} \approx (0.894, 0.447)$ verir, daireye izdüşüm ise $(3, 0.5)/\sqrt{9.25} \approx (0.986, 0.164)$'tür.
+3. Hayır. $(3, 4)$ için iki adım $(0.6, 0.8)$ yerine $(1, 1)/\sqrt2 \approx (0.707, 0.707)$ verir. $(3, 0.5)$ için $(1, 0.5)/\sqrt{1.25} \approx (0.894, 0.447)$ verir, diske izdüşüm ise $(3, 0.5)/\sqrt{9.25} \approx (0.986, 0.164)$'tür.
 :::
 
 ::: solution exr:cvxs-simplex-example
@@ -83,7 +83,7 @@ reviewed_by: ""
 ::: solution exr:cvxs-psd-not-polyhedral
 1. Matrisin özdeğerlerinin toplamı $a + c$, çarpımı $ac - b^2$'dir. İkisi de, ancak ve ancak iki özdeğer de $\ge 0$ ise $\ge 0$ olur. $ac \ge b^2$ ise $a$ ve $c$ zıt işaretli olamaz, bu yüzden $a + c \ge 0$ eşitsizliği ancak ve ancak $a, c \ge 0$ ise geçerlidir. Her $v$ için $\{ M : v^{\mathsf T} M v \ge 0 \}$ kümesi $\mathbb{R}^3$ içinde 0'dan geçen kapalı bir yarı uzaydır, çünkü $v^{\mathsf T} M v = a v_1^2 + 2 b v_1 v_2 + c v_2^2$ ifadesi $(a, b, c)$'de doğrusaldır. $\mathbb{S}^2_+$ bu yarı uzayların kesişimidir, bu yüzden kapalı bir dışbükey konidir.
 2. Düzlemin üzerinde bir $u$ sayısı için $a = 1 + u$ ve $c = 1 - u$ olur ve $ac - b^2 = 1 - u^2 - b^2$ çıkar. Böylece $ac \ge b^2$ koşulu $u^2 + b^2 \le 1$ olur ve bundan $|u| \le 1$ çıkar, yani $a, c \ge 0$ sağlanır. $(u, b) \mapsto (1 + u, b, 1 - u)$ dönüşümü afin ve birebirdir.
-3. $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$ olsaydı, dilim $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$ çokyüzlüsü olurdu ve @prop:cvxs-extreme-active gereğince sonlu sayıda uç noktası bulunurdu. Ama birebir bir afin dönüşüm uç noktaları uç noktalara götürür ve $u^2 + b^2 = 1$ çemberinin her noktası, Öklid normunun kesin dışbükeyliği gereğince, dairenin bir uç noktasıdır. Yani dilimin sonsuz sayıda uç noktası vardır. Bu bir çelişkidir.
+3. $\mathbb{S}^2_+ = \{ z : Gz \le 0 \}$ olsaydı, kesit $\{ z : Gz \le 0 , \ a + c \le 2 , \ -a - c \le -2 \}$ çokyüzlüsü olurdu ve @prop:cvxs-extreme-active gereğince sonlu sayıda uç noktası bulunurdu. Ama birebir bir afin dönüşüm uç noktaları uç noktalara götürür ve $u^2 + b^2 = 1$ çemberinin her noktası, Öklid normunun kesin dışbükeyliği gereğince, diskin bir uç noktasıdır. Yani kesitin sonsuz sayıda uç noktası vardır. Bu bir çelişkidir.
 :::
 
 ::: solution exr:cvxs-caratheodory-boundary

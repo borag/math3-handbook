@@ -104,7 +104,7 @@ Bland kuralıyla iki aşamalı yöntem, @eq:lpsx-standard biçimindeki her probl
 Birinci aşama @prop:lpsx-phase-one gereğince durur. $w^* > 0$ ise problemin olurlu noktası yoktur. Aksi hâlde adım 4, gereksiz satırları silinmiş problemin olurlu bir tabanını verir ve bu problemin olurlu kümesi aynıdır. İkinci aşama sonra @thm:lpsx-bland gereğince durur: adım 3'te @prop:lpsx-unbounded içindeki ışınla ya da adım 1'de optimal bir tabanla.
 :::
 
-Sonuç, @thm:lpsx-fundamental teoreminin iki kısmını da bir algoritmayla yeniden ispatlar: $P$ boş değilse birinci aşama bir temel olurlu çözüm bulur ve $p^*$ sonluysa minimuma bunlardan birinde ulaşılır.
+Sonuç, @thm:lpsx-fundamental teoreminin iki maddesini de bir algoritmayla yeniden ispatlar: $P$ boş değilse birinci aşama bir temel olurlu çözüm bulur ve $p^*$ sonluysa minimuma bunlardan birinde ulaşılır.
 
 Başlamanın daha eski bir yolu büyük-M yöntemidir. Büyük bir $M$ sayısı için maliyeti $\langle c, x \rangle + M \sum_i a_i$ olan tek bir problemi çözer. $M$ yeterince büyükse, $P$ boş değil ve $p^*$ sonlu olduğunda yapay değişkenler optimumda $0$ olur. Ama $M$'nin ne kadar büyük olması gerektiğini önceden kimse bilmez ve kayan noktalı aritmetikte büyük bir $M$ gerçek maliyetleri bastırır ve indirgenmiş maliyetleri bozar. İki aşamalı yöntem böyle bir sayıya ihtiyaç duymaz, bu yüzden kodlar onu ya da bir türevini kullanır.
 

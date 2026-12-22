@@ -50,7 +50,7 @@ Bir matris oyununda, her $i$ için $P_{ik} \ge P_{ij}$ ise $k$ sütunu $j$ sütu
 Bu alıştırma @thm:lpsx-fundamental teoreminin 2. maddesini Minkowski-Weyl teoremini kullanmadan ispatlar. $x \in P$ olsun ve $x_j > 0$ olan $A_j$ sütunları doğrusal bağımlı olsun.
 
 1. $Az = 0$ ve $x_j = 0$ olan her $j$ için $z_j = 0$ koşullarını sağlayan bir $z \ne 0$ bulunduğunu gösterin.
-2. $\langle c, z \rangle \ne 0$ olduğunu varsayın. Belirli bir işaretteki küçük $t$ değerleri için $x + tz$ noktasının $x$'ten daha düşük maliyetli olduğunu gösterin. $p^* = -\infty$ olduğunu ya da daha az pozitif elemanlı ve daha düşük maliyetli bir $P$ noktası bulunduğu sonucunu çıkarın.
+2. $\langle c, z \rangle \ne 0$ olduğunu varsayın. Belirli bir işaretteki küçük $t$ değerleri için $x + tz$ noktasının $x$'ten daha düşük maliyetli olduğunu gösterin. Buradan, $p^* = -\infty$ olduğunu ya da daha az pozitif elemanlı ve daha düşük maliyetli bir $P$ noktası bulunduğunu çıkarın.
 3. $\langle c, z \rangle = 0$ olduğunu varsayın. Aynı maliyetli ve daha az pozitif elemanlı bir $P$ noktası bulun.
 4. $p^*$ sonlu ise her $x \in P$ için $\langle c, x' \rangle \le \langle c, x \rangle$ olan bir temel olurlu çözüm $x'$ bulunduğunu çıkarın. @thm:lpsx-fundamental teoreminin 2. maddesini çıkarın.
 :::

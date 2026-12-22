@@ -25,7 +25,7 @@ Sabit adımla gradyan inişi $x_{k+1} = x_k + t r_k$ olur; bu, C3'teki [[richard
 
 ### Eşlenik gradyanlar
 
-Gradyan inişi unutkandır: $x_{k+1}$, $x_k$'ye bağlıdır, daha öncekilerin hiçbirine bağlı değildir. [[conjugate-gradient|Eşlenik gradyan yöntemi]] bir vektör daha, yani önceki yönü saklar ve her yeni yönü öncekilerin hepsine A-eşlenik yapar. @thm:nla-cg-optimal gereğince, $x_0 = 0$ için $x_k$ yinelemesi hatanın A-normunu $\mathcal{K}_k(A, b)$ Krylov uzayı üzerinde minimize eder, yani $f$'yi orada minimize eder. Herhangi $t_0, \dots, t_{k-1}$ adımlarıyla gradyan inişinde $e_k = (I - t_{k-1} A) \cdots (I - t_0 A) e_0$ olur ve $x_k$ aynı uzayda yer alır. Bu yüzden $k$. adımda eşlenik gradyanlar, en iyi $k$ adımla yapılan gradyan inişi kadar iyidir, ondan kötü değildir.
+Gradyan inişi unutkandır: $x_{k+1}$, $x_k$'ye bağlıdır, daha öncekilerin hiçbirine bağlı değildir. [[conjugate-gradient|Eşlenik gradyan yöntemi]] bir vektör daha, yani önceki yönü saklar ve her yeni yönü öncekilerin hepsine A-eşlenik yapar. @thm:nla-cg-optimal gereğince, $x_0 = 0$ için $x_k$ yinelemesi hatanın A-normunu $\mathcal{K}_k(A, b)$ Krylov uzayı üzerinde minimize eder, yani $f$'yi orada minimize eder. Herhangi $t_0, \dots, t_{k-1}$ adımlarıyla gradyan inişinde $e_k = (I - t_{k-1} A) \cdots (I - t_0 A) e_0$ olur ve $x_k$ aynı uzayda yer alır. Bu yüzden $k$. adımda eşlenik gradyanlar, en iyi $k$ adımla yapılan gradyan inişi kadar ya da ondan daha iyidir.
 
 @thm:itm-cg-chebyshev sınırı şudur:
 $$ \lVert e_k \rVert_A \le 2 \Bigl( \frac{\sqrt\kappa - 1}{\sqrt\kappa + 1} \Bigr)^k \lVert e_0 \rVert_A , $$
@@ -36,7 +36,7 @@ yani @eq:itm-cg-bound sınırı. Bir adımın çarpanı yaklaşık $1 - 2/\sqrt\
 | $10^2$ | $1375$ | $691$ | $73$ |
 | $10^4$ | $138\,149$ | $69\,078$ | $726$ |
 
-Kazanç yaklaşık $\sqrt\kappa$ kadardır. Bölüm 7, genel $L$-pürüzsüz kuvvetli dışbükey fonksiyonlar için $\kappa$ yerine $\sqrt\kappa$'ya ulaşır. C3'teki Chebyshev yinelemesi (@thm:cit-chebyshev-semi) buna en yakın olandır: sabit katsayıları $\lambda_{\min}$ ve $\lambda_{\max}$ değerlerini gerektirir, tıpkı Bölüm 7'nin $\mu$ ve $L$ değerlerini gerektirmesi gibi. Eşlenik gradyanlar katsayılarını iç çarpımlardan hesaplar ve ikisine de ihtiyaç duymaz.
+Kazanç, yaklaşık $\sqrt\kappa$ büyüklüğünde bir çarpandır. Bölüm 7, genel $L$-pürüzsüz kuvvetli dışbükey fonksiyonlar için $\kappa$ yerine $\sqrt\kappa$'ya ulaşır. C3'teki Chebyshev yinelemesi (@thm:cit-chebyshev-semi) buna en yakın olandır: sabit katsayıları $\lambda_{\min}$ ve $\lambda_{\max}$ değerlerini gerektirir, tıpkı Bölüm 7'nin $\mu$ ve $L$ değerlerini gerektirmesi gibi. Eşlenik gradyanlar katsayılarını iç çarpımlardan hesaplar ve ikisine de ihtiyaç duymaz.
 
 C3 sınırı yeniden ispatlar (@cor:cgm-kappa-bound) ve bir [[preconditioner|ön koşullandırıcı]] olan $M$ ile uygular; bu durumda $\kappa(A)$ yerine $\kappa(M^{-1} A)$ gelir. @sec:gdes-practice kısmındaki ölçekleme, gradyan inişi için aynı fikirdir. $DD^{\mathsf T} = \mathrm{diag}(A)^{-1}$ ve $t = 1$ ile @eq:gdes-scaled adımı $x_{k+1} = x_k + \mathrm{diag}(A)^{-1} r_k$ olur. Bu, C1'deki [[jacobi-iteration|Jacobi yöntemi]]dir (@def:itm-jacobi). @eq:gdes-contraction-factor ve @exr:gdes-quadratic-steps alıştırmasındaki akıl yürütme gereğince yöntem, ancak ve ancak $\mathrm{diag}(A)^{-1} A$'nın özdeğerlerinin hepsi $2$'den küçükse her başlangıçtan yakınsar. Yani Jacobi yöntemi simetrik pozitif tanımlı bir $A$ için başarısız olabilir: $1$ adımı fazla uzun olabilir.
 

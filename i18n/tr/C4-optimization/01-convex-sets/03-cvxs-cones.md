@@ -21,7 +21,7 @@ Bir koni $0$ noktasını içerir, çünkü $0 = 0 \cdot x$. Bir $K$ konisi, anca
 3. Pozitif yarı tanımlı matrislerin $\mathbb{S}^n_+$ konisi: $X$ ve $Y$ pozitif yarı tanımlı ve $t \ge 0$ ise $tX$ ve $X + Y$ de öyledir.
 
 ::: figure fig:cvxs-cones {fig=c4-cvxs-cones width=0.95}
-$\mathbb{R}^3$ içinde üç dışbükey koni. (a) Negatif olmayan ortant, köşesinin yakınında. (b) ve (c) panelleri 1 yüksekliğinde kesilmiştir. (b) Üst yüzü birim daire olan ikinci mertebeden koni $\mathcal{Q}_2$. (c) Üst yüzü bir kare olan, $(\pm 1, 0, 1)$ ve $(0, \pm 1, 1)$ dört vektörünün ürettiği koni. Üreteçler (b) konisinin sınırı üzerindedir, bu yüzden (c) konisi onun içinde kalır.
+$\mathbb{R}^3$ içinde üç dışbükey koni. (a) Negatif olmayan ortant, köşesinin yakınında. (b) ve (c) panelleri 1 yüksekliğinde kesilmiştir. (b) Üst yüzü birim disk olan ikinci mertebeden koni $\mathcal{Q}_2$. (c) Üst yüzü bir kare olan, $(\pm 1, 0, 1)$ ve $(0, \pm 1, 1)$ dört vektörünün ürettiği koni. Üreteçler (b) konisinin sınırı üzerindedir, bu yüzden (c) konisi onun içinde kalır.
 :::
 
 ## Sonlu üreteçli koniler
@@ -37,7 +37,7 @@ $\operatorname{cone} \{ a_1, \dots, a_k \}$ konisinin her noktası, $\{ a_1, \do
 :::
 
 ::: proof
-Bütün $\lambda_i > 0$ olmak üzere $b = \sum_{i \in I} \lambda_i a_i$ olsun ve $I$ kümesi en küçük olacak biçimde böyle bir bileşim seçin. $a_i$, $i \in I$ vektörlerinin doğrusal bağımlı olduğunu varsayın: $\mu_i$'ler hepsi 0 olmamak üzere $\sum_{i \in I} \mu_i a_i = 0$. Gerekirse $\mu$ yerine $-\mu$ alın, böylece bir $\mu_i$ pozitif olsun. $t = \min \{ \lambda_i / \mu_i : \mu_i > 0 \}$ olsun. O zaman $b = \sum_{i \in I} (\lambda_i - t \mu_i) a_i$ olur, bütün yeni ağırlıklar negatif değildir ve en az biri 0'dır. Onu atmak daha kısa bir bileşim verir. Bu da $I$'nın seçimine aykırıdır. Demek ki $i \in I$ için $a_i$ vektörleri doğrusal bağımsızdır. $b = 0$ ise boş küme işe yarar.
+Bütün $\lambda_i > 0$ olmak üzere $b = \sum_{i \in I} \lambda_i a_i$ olsun ve $I$ kümesi en küçük olacak biçimde böyle bir bileşim seçin. $a_i$, $i \in I$ vektörlerinin doğrusal bağımlı olduğunu varsayın: $\mu_i$'lerin en az biri sıfırdan farklı olmak üzere $\sum_{i \in I} \mu_i a_i = 0$. Gerekirse $\mu$ yerine $-\mu$ alın, böylece bir $\mu_i$ pozitif olsun. $t = \min \{ \lambda_i / \mu_i : \mu_i > 0 \}$ olsun. O zaman $b = \sum_{i \in I} (\lambda_i - t \mu_i) a_i$ olur, bütün yeni ağırlıklar negatif değildir ve en az biri 0'dır. Onu atmak daha kısa bir bileşim verir. Bu da $I$'nın seçimine aykırıdır. Demek ki $i \in I$ için $a_i$ vektörleri doğrusal bağımsızdır. $b = 0$ ise boş küme işe yarar.
 :::
 
 İspat, ağırlıkların toplamının 1 olması koşulu olmadan @thm:cvxs-caratheodory ispatının aynısıdır. Lemma, @sec:cvxs-farkas kısmındaki Farkas lemması ispatının ihtiyaç duyduğu bir özelliği verir.
@@ -63,7 +63,7 @@ Bir $K \subseteq \mathbb{R}^n$ kümesinin **dual koni**si (dual cone) şu kümed
 $$ K^* = \{ y \in \mathbb{R}^n : \langle y, x \rangle \ge 0 \text{, şu noktaların her biri için: } x \in K \} . $$ {#eq:cvxs-dual-cone}
 :::
 
-Her $x$ için $\langle y, x \rangle \ge 0$ koşulunu sağlayan $y$ kümesi, 0'dan geçen kapalı bir yarı uzaydır; $x = 0$ ise bütün $\mathbb{R}^n$ olur. Yani $K^*$, 0'dan geçen kapalı yarı uzayların bir kesişimidir. $K$ dışbükey olmasa bile, her $K$ kümesi için kapalı bir dışbükey konidir. $K \subseteq L$ ise $L^* \subseteq K^*$ olur: daha büyük bir küme daha çok koşul getirir. Sonlu üreteçli bir koni için üreteçleri test etmek yeterlidir:
+Her $x$ için $\langle y, x \rangle \ge 0$ koşulunu sağlayan $y$'lerin kümesi, 0'dan geçen kapalı bir yarı uzaydır; $x = 0$ ise bütün $\mathbb{R}^n$ olur. Yani $K^*$, 0'dan geçen kapalı yarı uzayların bir kesişimidir. $K$ dışbükey olmasa bile, her $K$ kümesi için kapalı bir dışbükey konidir. $K \subseteq L$ ise $L^* \subseteq K^*$ olur: daha büyük bir küme daha çok koşul getirir. Sonlu üreteçli bir koni için üreteçleri test etmek yeterlidir:
 $$ \big( \operatorname{cone} \{ a_1, \dots, a_k \} \big)^* = \{ y : \langle a_i, y \rangle \ge 0 \text{, şu değerler için: } i = 1, \dots, k \} = \{ y : A^{\mathsf T} y \ge 0 \} , $$ {#eq:cvxs-dual-finite}
 çünkü $\langle y, \sum_i \lambda_i a_i \rangle = \sum_i \lambda_i \langle y, a_i \rangle$. Düzlemde, iki ışın arasındaki bir koninin duali, bu ışınlara dik olan iki ışın arasındaki konidir; @fig:cvxs-dual-cone içindeki resim bunu gösterir. Koni ne kadar dar olursa duali o kadar geniştir.
 
@@ -87,7 +87,7 @@ yani $\mathcal{Q}_n \subseteq \mathcal{Q}_n^*$. Tersine $(y, s) \in \mathcal{Q}_
 Yarı tanımlı koni. Bir $v$ vektörü için $v v^{\mathsf T}$ matrisi pozitif yarı tanımlıdır ve $\operatorname{tr}(X v v^{\mathsf T}) = v^{\mathsf T} X v$ olur. $Y \in (\mathbb{S}^n_+)^*$ ise her $v$ için $v^{\mathsf T} Y v = \operatorname{tr}(v v^{\mathsf T} Y) \ge 0$ olur, yani $Y$ pozitif yarı tanımlıdır. Tersine $X, Y \in \mathbb{S}^n_+$ olsun. Spektral teoreme (@thm:spectral-real) göre $Y = \sum_i \mu_i v_i v_i^{\mathsf T}$ yazılır. Burada özdeğerler $\mu_i \ge 0$ ve özvektörler $v_i$ ortonormaldir. O zaman $\operatorname{tr}(XY) = \sum_i \mu_i v_i^{\mathsf T} X v_i \ge 0$ olur.
 :::
 
-Her koni öz-dual değildir. $(1, 0)$ ve $(1, 1)$ vektörlerinin ürettiği koninin duali, $(0, 1)$ ve $(1, -1)$ vektörleriyle üretilir ve daha büyüktür. 0'dan geçen bir doğrunun duali, ona dik olan ve 0'dan geçen hiperdüzlemdir. Bir $V$ alt uzayının duali, onun ortogonal tümleyeni $V^\perp$'dir.
+Öz-dual olmayan koniler de vardır. $(1, 0)$ ve $(1, 1)$ vektörlerinin ürettiği koninin duali, $(0, 1)$ ve $(1, -1)$ vektörleriyle üretilir ve daha büyüktür. 0'dan geçen bir doğrunun duali, ona dik olan ve 0'dan geçen hiperdüzlemdir. Bir $V$ alt uzayının duali, onun ortogonal tümleyeni $V^\perp$'dir.
 
 Koni kapalı ve dışbükeyse, dualinin duali koninin kendisidir. İspat için @sec:cvxs-separation kısmındaki ayırma gerekir ve orada @prop:cvxs-bidual-cone olarak verilir.
 

@@ -91,7 +91,7 @@ $u_1 \ge u_2 \ge \dots \ge u_n$, $y$'nin koordinatlarının azalan sıradaki diz
 :::
 
 ::: proof
-$g(\tau) = \sum_i \max(y_i - \tau, 0)$ fonksiyonu sürekli ve azalmayandır. $\tau \ge \max_i y_i$ için 0'dır, $\tau \to -\infty$ iken sonsuza ıraksar ve pozitif olduğu yerde kesin olarak azalır. Dolayısıyla $g(\tau) = 1$ denkleminin tek bir çözümü vardır. $x$, @eq:cvxs-simplex-projection ile verilen nokta olsun. O zaman $x \ge 0$ ve $\sum_i x_i = g(\tau) = 1$ olur, yani $x \in \Delta_n$. $x_i > 0$ ise $y_i - x_i = \tau$ olur. $x_i = 0$ ise $y_i \le \tau$ ve $y_i - x_i = y_i \le \tau$ olur. $z \in \Delta_n$ için bundan şu çıkar:
+$g(\tau) = \sum_i \max(y_i - \tau, 0)$ fonksiyonu sürekli ve artmayandır. $\tau \ge \max_i y_i$ için 0'dır, $\tau \to -\infty$ iken sonsuza ıraksar ve pozitif olduğu yerde kesin olarak azalır. Dolayısıyla $g(\tau) = 1$ denkleminin tek bir çözümü vardır. $x$, @eq:cvxs-simplex-projection ile verilen nokta olsun. O zaman $x \ge 0$ ve $\sum_i x_i = g(\tau) = 1$ olur, yani $x \in \Delta_n$. $x_i > 0$ ise $y_i - x_i = \tau$ olur. $x_i = 0$ ise $y_i \le \tau$ ve $y_i - x_i = y_i \le \tau$ olur. $z \in \Delta_n$ için bundan şu çıkar:
 $$ \langle y - x, z \rangle = \sum_i (y_i - x_i) z_i \le \tau \sum_i z_i = \tau \qquad \text{ve} \qquad \langle y - x, x \rangle = \sum_{x_i > 0} \tau x_i = \tau , $$
 dolayısıyla $\langle y - x, z - x \rangle \le 0$ olur ve @thm:cvxs-projection gereğince $x = P_{\Delta_n}(y)$ bulunur.
 
@@ -131,7 +131,7 @@ for i, v := range y {
 ```
 
 ::: check chk:cvxs-projection
-1. $(2, 3)$ noktasını $[0, 1] \times [0, 2]$ kutusuna ve $(0, 0)$ merkezli, yarıçapı 2 olan daireye izdüşürün.
+1. $(2, 3)$ noktasını $[0, 1] \times [0, 2]$ kutusuna ve $(0, 0)$ merkezli, yarıçapı 2 olan diske izdüşürün.
 2. $(1, 2, 3)$ noktasını $x_1 + x_2 + x_3 \le 3$ yarı uzayına izdüşürün.
 3. $(2, 0, -1)$ ve $(0.4, 0.3, 0.2)$ noktalarını $\Delta_3$ üzerine izdüşürün.
 :::

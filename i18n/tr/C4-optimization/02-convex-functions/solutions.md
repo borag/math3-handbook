@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Kendinizi kontrol edin
+## Kendinizi sınayın
 
 ::: answer chk:cvxf-definition
 Evet: bu fonksiyon üç afin fonksiyonun maksimumudur ve her afin fonksiyon dışbükeydir. 0 düzeyindeki alt düzey kümesi $\{ (x, y) : x + y \le 0 , \ 2x - y \le 0 \}$ kümesidir, yani düzlemin $2x \le y \le -x$ olan kısmıdır. Bu küme iki yarı düzlemin kesişimidir, dolayısıyla dışbükey bir fonksiyonun her alt düzey kümesi gibi dışbükeydir.
@@ -41,7 +41,7 @@ Hayır. $(1, 0)$ ve $(0, 1)$ noktaları 0 düzeyindeki alt düzey kümesindedir 
 ::: solution exr:cvxf-normal-cone
 1. $g \in \partial \iota_C(x)$ demek, her $y$ için $\iota_C(y) \ge \langle g, y - x \rangle$ demektir. $y \notin C$ için bu geçerlidir, $y \in C$ için $\langle g, y - x \rangle \le 0$ demektir. Her $y$ için bu $g$'lerin kümesi 0'dan geçen kapalı bir yarı uzaydır, bu yüzden kesişimleri kapalı bir dışbükey konidir.
 2. Merkezde $\{ 0 \}$. $(1, \frac12)$ noktasında $\{ (t, 0) : t \ge 0 \}$ ışını. $(1, 1)$ noktasında $\{ (s, t) : s, t \ge 0 \}$ birinci bölgesi.
-3. $\{ t x : t \ge 0 \}$ ışını: Cauchy-Schwarz eşitsizliği gereğince, dairedeki her $y$ için ancak ve ancak $g$, $x$'in negatif olmayan bir katı ise $\langle g, y - x \rangle \le 0$ olur.
+3. $\{ t x : t \ge 0 \}$ ışını: Cauchy-Schwarz eşitsizliği gereğince, diskteki her $y$ için ancak ve ancak $g$, $x$'in negatif olmayan bir katı ise $\langle g, y - x \rangle \le 0$ olur.
 :::
 
 ::: solution exr:cvxf-quasiconvex-line
@@ -78,7 +78,7 @@ $x \in P$ için $s = 1/(c^{\mathsf T} x + d) > 0$ ve $z = sx$ çifti $Gz = s Gx 
 
 ::: solution exr:cvxf-legendre-compute
 1. En büyük hata yaklaşık $5 \cdot 10^{-5}$'tir ve $y = \pm 4$ civarındadır. $yx - f(x)$ ifadesinin maksimum noktası $x^* = \operatorname{sign}(y) \sqrt{\lvert y \rvert}$ ızgaradan en çok $h/2$ uzaktadır, burada $h = 0.01$'dir. Bu yüzden hata en çok $\frac12 f''(x^*) (h/2)^2 = \lvert x^* \rvert h^2 / 4$ olur ve en büyük değerini $\lvert x^* \rvert = 2$ iken alır.
-2. Çift eşlenik, $\cos$ fonksiyonunun $[0, 4\pi]$ üzerindeki dışbükey zarfıdır. $[\pi, 3\pi]$ üzerinde $-1$'e eşittir. $[0, \pi]$ üzerinde ise $(0, 1)$ noktasından çıkıp grafiğe $1 - \cos x = x \sin x$ denkleminin $x_0 \approx 2.331$ köküne teğet olan doğrudur, sonra $\cos$ fonksiyonunun kendisidir. İkisi $[x_0, \pi]$ üzerinde, $4\pi - x_0 \approx 10.235$ olmak üzere $[3\pi, 4\pi - x_0]$ üzerinde ve $0$ ile $4\pi$ uçlarında çakışır.
+2. Çift eşlenik, $\cos$ fonksiyonunun $[0, 4\pi]$ üzerindeki dışbükey zarfıdır. $[\pi, 3\pi]$ üzerinde $-1$'e eşittir. $[0, \pi]$ üzerinde ise $(0, 1)$ noktasından çıkıp grafiğe $1 - \cos x = x \sin x$ denkleminin $x_0 \approx 2.331$ kökünde teğet olan doğrudur, sonra $\cos$ fonksiyonunun kendisidir. İkisi $[x_0, \pi]$ üzerinde, $4\pi - x_0 \approx 10.235$ olmak üzere $[3\pi, 4\pi - x_0]$ üzerinde ve $0$ ile $4\pi$ uçlarında çakışır.
 :::
 
 ::: solution exr:cvxf-lean-convex
