@@ -11,7 +11,7 @@ Let $r \ge 1$. A family of $r$ distinct sets $S_1, \dots, S_r$ is a **sunflower*
 The petals of a sunflower are pairwise disjoint, since a point in two petals would lie in an intersection, and so in $K$. Conversely, distinct sets that all contain $K$ and whose parts outside $K$ are pairwise disjoint form a sunflower. Pairwise disjoint sets form a sunflower with the empty kernel. One set is a sunflower with one petal, and any two distinct sets form a sunflower with two petals. @fig:kkc-sunflower shows an example.
 
 ::: figure fig:kkc-sunflower {fig=d4-kkc-sunflower width=0.5}
-A sunflower with $3$ petals. Each of the sets $S_1$, $S_2$ and $S_3$ has $4$ points. The two larger points in the center form the kernel $K$, which all three sets contain. The other two points of each set form its petal, and the petals are disjoint.
+A sunflower with $3$ petals. Each of the sets $S_1$, $S_2$ and $S_3$ has $4$ points. The two larger dots in the center form the kernel $K$, which all three sets contain. The other two points of each set form its petal, and the petals are disjoint.
 :::
 
 ## The bound of Erdős and Rado
@@ -80,7 +80,7 @@ The proof of @thm:kkc-erdos-rado loses the factor $w!$ because at each step it c
 
 In its sharpest form, the spread lemma says this. If a family of sets of size $w$ is $\tau$-spread, then a random set of density $C \tau \ln w$, for a large constant $C$, contains a member with probability close to $1$. With probability $1/2$ in place of a probability close to $1$, this is @cor:kkc-fknp, and the proof of @lem:kkc-fragment is a sharper form of the same count.
 
-::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu and Zhang, stated)
+::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu and Zhang, stated) {lean="none: a cited result, stated without proof in the book"}
 There is a constant $C$ such that, for all $r \ge 2$ and $w \ge 3$, a family of more than $(C r^3 \ln w \ln \ln w)^w$ distinct sets of size $w$ holds a sunflower with $r$ petals [@alweiss2021].
 :::
 

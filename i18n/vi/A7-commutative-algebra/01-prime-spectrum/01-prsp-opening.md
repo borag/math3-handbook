@@ -52,7 +52,7 @@ Một đa thức $g \in \mathbb{Z}[x]$ có bậc dương cho một đường con
 - Theo môđun $5$, $x^2 + 1 = (x - 2)(x - 3)$, và đường cong cắt thớ tại hai điểm $(5, x - 2)$ và $(5, x - 3)$.
 - Theo môđun $7$, $x^2 + 1$ không có nghiệm, và đường cong cắt thớ tại đúng một điểm $(7, x^2 + 1)$.
 
-Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ rẽ nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
+Đây là ba cách một số nguyên tố hành xử trong các số nguyên Gauss, vì $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. Số nguyên tố $2$ phân nhánh, $3$ và $7$ vẫn nguyên tố, còn $5 = (2 + i)(2 - i)$ phân rã. Chương 10 sẽ quay lại điều này.
 
 Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích $\bar{g}$ và tìm ra các điểm này.
 
@@ -60,7 +60,7 @@ Với $p$ nhỏ, một phép tìm kiếm trên các đa thức monic phân tích
 Đầu vào: một đa thức $g \in \mathbb{Z}[x]$ và một số nguyên tố $p$. Đầu ra: các điểm đóng $(p, f)$ chứa $g$, mỗi điểm kèm bội của $\bar{f}$ trong $\bar{g}$, hoặc câu trả lời rằng $p$ chia hết mọi hệ số của $g$.
 
 1. Rút gọn các hệ số của $g$ theo môđun $p$ để được $h$. Nếu $h = 0$, báo rằng mọi điểm của thớ đều chứa $g$, và dừng.
-2. Nhân $h$ với nghịch đảo của hệ số dẫn đầu của nó, để $h$ là monic.
+2. Nhân $h$ với nghịch đảo của hệ số cao nhất của nó, để $h$ là monic.
 3. Với $d = 1, 2, \dots$ chừng nào $2d \le \deg h$, và với mỗi $f$ monic bậc $d$ trên $\mathbb{F}_p$: chia $h$ cho $f$ chừng nào phần dư còn bằng $0$, và ghi lại $f$ cùng số lần đó nếu nó dương.
 4. Nếu cuối cùng $\deg h > 0$, ghi lại $h$ với bội $1$.
 :::

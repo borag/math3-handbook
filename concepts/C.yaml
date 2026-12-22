@@ -5404,7 +5404,7 @@
 - id: inertia-tensor
   term:
     en: inertia tensor
-    vi: tenxơ quán tính
+    vi: tensor quán tính
   forms:
     en: [inertia tensors]
   home: C8/06-rigid-bodies/03-rigb-inertia
@@ -5443,6 +5443,7 @@
     vi: con quay nặng
   forms:
     en: [heavy tops, Lagrange top, Lagrange tops]
+    vi: [các con quay nặng, con quay Lagrange, các con quay Lagrange]
   home: C8/06-rigid-bodies/07-rigb-top
   prerequisites: [rigid-body, principal-moments-of-inertia]
 - id: phase-space
@@ -5817,3 +5818,863 @@
     en: [semantically secure]
   home: C9/01-security-definitions/06-secd-reductions
   prerequisites: [security-reduction, efficient-adversary, negligible-function]
+- id: averaging-principle
+  term:
+    en: averaging principle
+    vi: nguyên lý trung bình hóa
+  forms:
+    en: [principle of averaging]
+  home: C8/11-perturbation-kam/02-kam-averaging
+  prerequisites: [action-angle-variables, frequency-map]
+- id: adiabatic-invariant
+  term:
+    en: adiabatic invariant
+    vi: bất biến đoạn nhiệt
+  forms:
+    en: [adiabatic invariants]
+    vi: [các bất biến đoạn nhiệt]
+  home: C8/11-perturbation-kam/03-kam-adiabatic
+  prerequisites: [action-angle-variables, averaging-principle]
+- id: small-divisors
+  term:
+    en: small divisors
+    vi: mẫu số nhỏ
+  forms:
+    en: [small denominators]
+    vi: [các mẫu số nhỏ]
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [quasi-periodic-motion, resonant-torus]
+- id: diophantine-condition
+  term:
+    en: Diophantine condition
+    vi: điều kiện Diophantus
+  forms:
+    en: [Diophantine conditions]
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [small-divisors]
+- id: lindstedt-series
+  term:
+    en: Lindstedt series
+    vi: chuỗi Lindstedt
+  home: C8/11-perturbation-kam/04-kam-small-divisors
+  prerequisites: [small-divisors]
+- id: kolmogorov-nondegeneracy
+  term:
+    en: Kolmogorov nondegeneracy condition
+    vi: điều kiện không suy biến Kolmogorov
+  home: C8/11-perturbation-kam/05-kam-theorem
+  prerequisites: [frequency-map]
+- id: kam-theorem
+  term:
+    en: KAM theorem
+    vi: định lý KAM
+  forms:
+    en: [Kolmogorov-Arnold-Moser theorem]
+    vi: [định lý Kolmogorov-Arnold-Moser]
+  home: C8/11-perturbation-kam/05-kam-theorem
+  prerequisites: [invariant-torus, diophantine-condition, kolmogorov-nondegeneracy]
+- id: kicked-rotor
+  term:
+    en: kicked rotor
+    vi: rôto bị kích
+  forms:
+    en: [kicked rotors]
+    vi: [các rôto bị kích]
+  home: C8/11-perturbation-kam/06-kam-standard-map
+  prerequisites: [hamiltonian-function]
+
+# C6 Chapter 1 Linear time-invariant systems
+- id: linear-time-invariant-system
+  term:
+    en: linear time-invariant system
+    vi: hệ tuyến tính bất biến theo thời gian
+  forms:
+    en: [LTI system, LTI systems, linear time-invariant systems]
+    vi: [hệ LTI]
+  home: C6/01-lti-systems/01-ltis-opening
+  prerequisites: [linear-map, sequence-space]
+- id: unit-impulse
+  term:
+    en: unit impulse
+    vi: xung đơn vị
+  forms:
+    en: [unit impulses]
+    vi: [các xung đơn vị]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [linear-time-invariant-system]
+- id: impulse-response
+  term:
+    en: impulse response
+    vi: đáp ứng xung
+  forms:
+    en: [impulse responses]
+    vi: [các đáp ứng xung]
+  home: C6/01-lti-systems/02-ltis-impulse
+  prerequisites: [unit-impulse, linear-time-invariant-system]
+- id: convolution-of-sequences
+  term:
+    en: convolution of sequences
+    vi: tích chập của dãy
+  forms:
+    en: [convolutions of sequences]
+    vi: [tích chập các dãy]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response, convolution-of-functions]
+- id: causal-system
+  term:
+    en: causal system
+    vi: hệ nhân quả
+  forms:
+    en: [causal systems, causal filter, causal filters]
+    vi: [bộ lọc nhân quả]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [linear-time-invariant-system]
+- id: finite-impulse-response
+  term:
+    en: finite impulse response
+    vi: đáp ứng xung hữu hạn
+  forms:
+    en: [FIR filter, FIR filters]
+    vi: [bộ lọc FIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: infinite-impulse-response
+  term:
+    en: infinite impulse response
+    vi: đáp ứng xung vô hạn
+  forms:
+    en: [IIR filter, IIR filters]
+    vi: [bộ lọc IIR]
+  home: C6/01-lti-systems/03-ltis-convolution
+  prerequisites: [impulse-response]
+- id: bibo-stability
+  term:
+    en: bounded-input bounded-output stable
+    vi: ổn định đầu vào bị chặn đầu ra bị chặn
+  forms:
+    en: [BIBO stable, BIBO stability]
+    vi: [ổn định BIBO]
+  home: C6/01-lti-systems/04-ltis-stability
+  prerequisites: [convolution-of-sequences]
+- id: frequency-response
+  term:
+    en: frequency response
+    vi: đáp ứng tần số
+  forms:
+    en: [frequency responses]
+    vi: [các đáp ứng tần số]
+  home: C6/01-lti-systems/05-ltis-frequency
+  prerequisites: [impulse-response, fourier-coefficient]
+- id: group-delay
+  term:
+    en: group delay
+    vi: trễ nhóm
+  forms:
+    en: [group delays]
+    vi: [độ trễ nhóm]
+  home: C6/01-lti-systems/06-ltis-delay
+  prerequisites: [frequency-response]
+- id: cross-correlation
+  term:
+    en: cross-correlation
+    vi: tương quan chéo
+  forms:
+    en: [cross-correlations]
+    vi: [hàm tương quan chéo]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [convolution-of-sequences]
+- id: autocorrelation
+  term:
+    en: autocorrelation
+    vi: tự tương quan
+  forms:
+    en: [autocorrelations]
+    vi: [hàm tự tương quan]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [cross-correlation]
+- id: white-noise
+  term:
+    en: white noise
+    vi: nhiễu trắng
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [uncorrelated]
+- id: matched-filter
+  term:
+    en: matched filter
+    vi: bộ lọc phối hợp
+  forms:
+    en: [matched filters]
+    vi: [các bộ lọc phối hợp]
+  home: C6/01-lti-systems/07-ltis-matched
+  prerequisites: [autocorrelation, white-noise]
+
+# C6 Chapter 2 The sampling theorem
+- id: folding-frequency
+  term:
+    en: folding frequency
+    vi: tần số gấp
+  forms:
+    en: [folding frequencies]
+    vi: [các tần số gấp]
+  home: C6/02-sampling/01-smpl-opening
+  prerequisites: [aliasing]
+- id: anti-aliasing-filter
+  term:
+    en: anti-aliasing filter
+    vi: bộ lọc chống chồng phổ
+  forms:
+    en: [anti-aliasing filters]
+    vi: [các bộ lọc chống chồng phổ]
+  home: C6/02-sampling/03-smpl-space
+  prerequisites: [aliasing, folding-frequency, fourier-transform]
+- id: oversampling
+  term:
+    en: oversampling
+    vi: lấy mẫu vượt mức
+  forms:
+    en: [oversampled]
+    vi: [lấy mẫu dư]
+  home: C6/02-sampling/04-smpl-oversampling
+  prerequisites: [nyquist-rate, band-limited-function]
+- id: zero-order-hold
+  term:
+    en: zero-order hold
+    vi: khâu giữ bậc không
+  forms:
+    en: [zero-order holds]
+    vi: [các khâu giữ bậc không]
+  home: C6/02-sampling/05-smpl-hold
+  prerequisites: [fourier-transform]
+- id: uniform-quantizer
+  term:
+    en: uniform quantizer
+    vi: bộ lượng tử hóa đều
+  forms:
+    en: [uniform quantizers, quantization]
+    vi: [lượng tử hóa]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [floor-function]
+- id: quantization-error
+  term:
+    en: quantization error
+    vi: sai số lượng tử hóa
+  forms:
+    en: [quantization errors]
+    vi: [các sai số lượng tử hóa]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [uniform-quantizer]
+- id: dither
+  term:
+    en: dither
+    vi: nhiễu rung
+  forms:
+    en: [dithered]
+    vi: [nhiễu dither]
+  home: C6/02-sampling/06-smpl-quantization
+  prerequisites: [quantization-error, independent-random-variables]
+- id: sigma-delta-modulation
+  term:
+    en: sigma-delta modulation
+    vi: điều chế sigma-delta
+  forms:
+    en: [sigma-delta converter, sigma-delta converters]
+    vi: [bộ chuyển đổi sigma-delta]
+  home: C6/02-sampling/07-smpl-sigma-delta
+  prerequisites: [oversampling, uniform-quantizer]
+- id: bandpass-sampling
+  term:
+    en: bandpass sampling
+    vi: lấy mẫu thông dải
+  forms:
+    en: [bandpass-sampled]
+    vi: [lấy mẫu tín hiệu thông dải]
+  home: C6/02-sampling/08-smpl-irregular
+  prerequisites: [shannon-sampling-theorem]
+- id: irregular-sampling
+  term:
+    en: irregular sampling
+    vi: lấy mẫu không đều
+  forms:
+    en: [irregular samples]
+    vi: [các mẫu không đều]
+  home: C6/02-sampling/08-smpl-irregular
+  prerequisites: [band-limited-function, wirtinger-inequality]
+- id: downsampling
+  term:
+    en: downsampling
+    vi: giảm mẫu
+  forms:
+    en: [downsampled]
+    vi: [hạ tần số lấy mẫu]
+  home: C6/02-sampling/09-smpl-rate
+  prerequisites: [aliasing]
+- id: upsampling
+  term:
+    en: upsampling
+    vi: tăng mẫu
+  forms:
+    en: [upsampled]
+    vi: [nâng tần số lấy mẫu]
+  home: C6/02-sampling/09-smpl-rate
+  prerequisites: [linear-map]
+
+# C6 Chapter 3 The discrete Fourier transform and the FFT
+- id: frequency-bin
+  term:
+    en: frequency bin
+    vi: ngăn tần số
+  forms:
+    en: [frequency bins]
+    vi: [các ngăn tần số]
+  home: C6/03-discrete-fourier-transform/01-fftp-opening
+  prerequisites: [discrete-fourier-transform]
+- id: spectral-window
+  term:
+    en: window function
+    vi: hàm cửa sổ
+  forms:
+    en: [window functions, Hann window, Hann windows, Hamming window, Hamming windows]
+    vi: [cửa sổ Hann, cửa sổ Hamming]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [frequency-bin]
+- id: kaiser-window
+  term:
+    en: Kaiser window
+    vi: cửa sổ Kaiser
+  forms:
+    en: [Kaiser windows]
+    vi: [các cửa sổ Kaiser]
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window]
+- id: spectral-leakage
+  term:
+    en: spectral leakage
+    vi: rò rỉ phổ
+  home: C6/03-discrete-fourier-transform/02-fftp-windows
+  prerequisites: [spectral-window, dirichlet-kernel]
+- id: mixed-radix-transform
+  term:
+    en: mixed-radix fast Fourier transform
+    vi: biến đổi Fourier nhanh cơ số hỗn hợp
+  forms:
+    en: [mixed-radix transform, mixed-radix transforms]
+    vi: [biến đổi cơ số hỗn hợp]
+  home: C6/03-discrete-fourier-transform/03-fftp-factoring
+  prerequisites: [discrete-fourier-transform]
+- id: bluestein-algorithm
+  term:
+    en: Bluestein's algorithm
+    vi: thuật toán Bluestein
+  home: C6/03-discrete-fourier-transform/04-fftp-bluestein
+  prerequisites: [discrete-fourier-transform, circular-convolution]
+- id: overlap-add-method
+  term:
+    en: overlap-add method
+    vi: phương pháp chồng và cộng
+  home: C6/03-discrete-fourier-transform/05-fftp-overlap
+  prerequisites: [circular-convolution, zero-padding]
+- id: toeplitz-matrix
+  term:
+    en: Toeplitz matrix
+    vi: ma trận Toeplitz
+  forms:
+    en: [Toeplitz matrices]
+    vi: [các ma trận Toeplitz]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [matrix]
+- id: circulant-matrix
+  term:
+    en: circulant matrix
+    vi: ma trận tuần hoàn
+  forms:
+    en: [circulant matrices]
+    vi: [các ma trận tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [toeplitz-matrix, circular-convolution]
+- id: circulant-preconditioner
+  term:
+    en: circulant preconditioner
+    vi: tiền điều kiện tuần hoàn
+  forms:
+    en: [circulant preconditioners]
+    vi: [các tiền điều kiện tuần hoàn]
+  home: C6/03-discrete-fourier-transform/06-fftp-toeplitz
+  prerequisites: [circulant-matrix, preconditioner, conjugate-gradient]
+- id: periodogram
+  term:
+    en: periodogram
+    vi: chu kỳ đồ
+  forms:
+    en: [periodograms]
+    vi: [các chu kỳ đồ]
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [discrete-fourier-transform, exponential-distribution]
+- id: welch-method
+  term:
+    en: Welch's method
+    vi: phương pháp Welch
+  home: C6/03-discrete-fourier-transform/08-fftp-periodogram
+  prerequisites: [periodogram, spectral-window]
+
+# C6 Chapter 4 Filters
+- id: passband
+  term:
+    en: passband
+    vi: dải thông
+  forms:
+    en: [passbands, stopband, stopbands, transition band, transition bands]
+    vi: [các dải thông, dải chắn, dải chuyển tiếp]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [frequency-response]
+- id: low-pass-filter
+  term:
+    en: low-pass filter
+    vi: bộ lọc thông thấp
+  forms:
+    en: [low-pass filters, high-pass filter, high-pass filters, band-pass filter, band-pass filters]
+    vi: [bộ lọc thông cao, bộ lọc thông dải]
+  home: C6/04-filters/01-fltr-opening
+  prerequisites: [passband, frequency-response]
+- id: ideal-low-pass-filter
+  term:
+    en: ideal low-pass filter
+    vi: bộ lọc thông thấp lý tưởng
+  forms:
+    en: [ideal low-pass filters]
+    vi: [các bộ lọc thông thấp lý tưởng]
+  home: C6/04-filters/02-fltr-ideal
+  prerequisites: [low-pass-filter, impulse-response]
+- id: linear-phase-filter
+  term:
+    en: linear-phase filter
+    vi: bộ lọc pha tuyến tính
+  forms:
+    en: [linear-phase filters, linear phase]
+    vi: [pha tuyến tính]
+  home: C6/04-filters/03-fltr-linear-phase
+  prerequisites: [finite-impulse-response, group-delay]
+- id: window-design-method
+  term:
+    en: window design method
+    vi: phương pháp thiết kế bằng cửa sổ
+  forms:
+    en: [design by a window]
+    vi: [thiết kế bằng cửa sổ]
+  home: C6/04-filters/04-fltr-window
+  prerequisites: [ideal-low-pass-filter, spectral-window]
+- id: alternation-theorem-compact
+  term:
+    en: alternation theorem on a compact set
+    vi: định lý luân phiên trên tập compact
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [equioscillation-theorem]
+- id: equiripple-filter
+  term:
+    en: equiripple filter
+    vi: bộ lọc gợn sóng đều
+  forms:
+    en: [equiripple filters]
+    vi: [các bộ lọc gợn sóng đều]
+  home: C6/04-filters/06-fltr-equiripple
+  prerequisites: [linear-phase-filter, alternation-theorem-compact, remez-algorithm]
+- id: wide-sense-stationary
+  term:
+    en: wide-sense stationary sequence
+    vi: dãy dừng theo nghĩa rộng
+  forms:
+    en: [wide-sense stationary sequences, wide-sense stationary]
+    vi: [dừng theo nghĩa rộng]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [covariance, white-noise]
+- id: power-spectral-density
+  term:
+    en: power spectral density
+    vi: mật độ phổ công suất
+  forms:
+    en: [power spectral densities]
+    vi: [các mật độ phổ công suất]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, frequency-response]
+- id: wiener-filter
+  term:
+    en: Wiener filter
+    vi: bộ lọc Wiener
+  forms:
+    en: [Wiener filters]
+    vi: [các bộ lọc Wiener]
+  home: C6/04-filters/07-fltr-wiener
+  prerequisites: [wide-sense-stationary, orthogonal-projection, normal-equations]
+- id: least-mean-squares-algorithm
+  term:
+    en: least mean squares algorithm
+    vi: thuật toán bình phương trung bình nhỏ nhất
+  forms:
+    en: [LMS algorithm]
+    vi: [thuật toán LMS]
+  home: C6/04-filters/08-fltr-lms
+  prerequisites: [wiener-filter, stochastic-gradient-descent]
+
+# C6 Chapter 5 The z-transform
+- id: z-transform
+  term:
+    en: z-transform
+    vi: biến đổi z
+  forms:
+    en: [z-transforms]
+    vi: [phép biến đổi z]
+  home: C6/05-z-transform/02-ztrf-transform
+  prerequisites: [laurent-series, frequency-response]
+- id: region-of-convergence
+  term:
+    en: region of convergence
+    vi: miền hội tụ
+  forms:
+    en: [regions of convergence]
+    vi: [miền hội tụ của biến đổi z]
+  home: C6/05-z-transform/02-ztrf-transform
+  prerequisites: [z-transform, annulus]
+- id: transfer-function
+  term:
+    en: transfer function
+    vi: hàm truyền
+  forms:
+    en: [transfer functions]
+    vi: [hàm truyền đạt]
+  home: C6/05-z-transform/03-ztrf-difference
+  prerequisites: [z-transform, impulse-response, linear-difference-equation]
+- id: schur-cohn-test
+  term:
+    en: Schur-Cohn test
+    vi: phép thử Schur-Cohn
+  forms:
+    en: [test of Schur and Cohn]
+    vi: [tiêu chuẩn Schur-Cohn]
+  home: C6/05-z-transform/04-ztrf-stability
+  prerequisites: [transfer-function, bibo-stability, rouche-theorem]
+- id: digital-resonator
+  term:
+    en: digital resonator
+    vi: bộ cộng hưởng số
+  forms:
+    en: [digital resonators]
+    vi: [mạch cộng hưởng số]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, pole]
+- id: notch-filter
+  term:
+    en: notch filter
+    vi: bộ lọc chặn dải hẹp
+  forms:
+    en: [notch filters]
+    vi: [bộ lọc khía]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, pole]
+- id: all-pass-filter
+  term:
+    en: all-pass filter
+    vi: bộ lọc toàn thông
+  forms:
+    en: [all-pass filters]
+    vi: [bộ lọc thông tất]
+  home: C6/05-z-transform/05-ztrf-geometry
+  prerequisites: [transfer-function, group-delay]
+- id: fejer-riesz-theorem
+  term:
+    en: Fejér-Riesz theorem
+    vi: định lý Fejér-Riesz
+  forms:
+    en: [theorem of Fejér and Riesz]
+    vi: [định lý của Fejér và Riesz]
+  home: C6/05-z-transform/06-ztrf-factorization
+  prerequisites: [trigonometric-polynomial, transfer-function]
+- id: minimum-phase
+  term:
+    en: minimum phase
+    vi: pha tối thiểu
+  forms:
+    en: [minimum-phase filter, minimum-phase filters]
+    vi: [bộ lọc pha tối thiểu]
+  home: C6/05-z-transform/06-ztrf-factorization
+  prerequisites: [fejer-riesz-theorem, all-pass-filter]
+- id: butterworth-filter
+  term:
+    en: Butterworth filter
+    vi: bộ lọc Butterworth
+  forms:
+    en: [Butterworth filters]
+    vi: [mạch lọc Butterworth]
+  home: C6/05-z-transform/07-ztrf-bilinear
+  prerequisites: [frequency-response, pole]
+- id: bilinear-transform
+  term:
+    en: bilinear transform
+    vi: biến đổi song tuyến tính
+  forms:
+    en: [bilinear transforms]
+    vi: [phép biến đổi song tuyến tính]
+  home: C6/05-z-transform/07-ztrf-bilinear
+  prerequisites: [mobius-transformation, transfer-function]
+- id: second-order-section
+  term:
+    en: second-order section
+    vi: khâu bậc hai
+  forms:
+    en: [second-order sections]
+    vi: [các khâu bậc hai]
+  home: C6/05-z-transform/08-ztrf-realization
+  prerequisites: [transfer-function, condition-number]
+# C6 Signal Processing, Chapter 8: Image processing.
+- id: digital-image
+  term:
+    en: digital image
+    vi: ảnh số
+  forms:
+    en: [digital images]
+  home: C6/08-image-processing/01-imgp-opening
+- id: pixel
+  term:
+    en: pixel
+    vi: điểm ảnh
+  forms:
+    en: [pixels]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image]
+- id: separable-filter
+  term:
+    en: separable filter
+    vi: bộ lọc tách biến
+  forms:
+    en: [separable filters]
+  home: C6/08-image-processing/01-imgp-opening
+  prerequisites: [digital-image, rank-of-matrix]
+- id: gaussian-filter
+  term:
+    en: Gaussian filter
+    vi: bộ lọc Gauss
+  forms:
+    en: [Gaussian filters]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [separable-filter]
+- id: scale-space
+  term:
+    en: scale space
+    vi: không gian tỉ lệ
+  forms:
+    en: [scale spaces]
+  home: C6/08-image-processing/02-imgp-gaussian
+  prerequisites: [gaussian-filter, heat-equation]
+- id: edge-detection
+  term:
+    en: edge detection
+    vi: phát hiện cạnh
+  forms:
+    en: [edge detector, edge detectors]
+  home: C6/08-image-processing/03-imgp-edges
+  prerequisites: [gaussian-filter, gradient]
+- id: histogram-equalization
+  term:
+    en: histogram equalization
+    vi: cân bằng biểu đồ tần số
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [digital-image, distribution-function]
+- id: median-filter
+  term:
+    en: median filter
+    vi: bộ lọc trung vị
+  forms:
+    en: [median filters]
+  home: C6/08-image-processing/04-imgp-nonlinear
+  prerequisites: [median, digital-image]
+- id: deconvolution
+  term:
+    en: deconvolution
+    vi: giải chập
+  home: C6/08-image-processing/05-imgp-deblurring
+  prerequisites: [convolution, discrete-fourier-transform]
+- id: discrete-total-variation
+  term:
+    en: discrete total variation
+    vi: biến phân toàn phần rời rạc
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [total-variation, digital-image]
+- id: total-variation-denoising
+  term:
+    en: total variation denoising
+    vi: khử nhiễu bằng biến phân toàn phần
+  home: C6/08-image-processing/06-imgp-total-variation
+  prerequisites: [discrete-total-variation]
+- id: transform-coding
+  term:
+    en: transform coding
+    vi: mã hóa bằng biến đổi
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis]
+- id: dct-type-two
+  term:
+    en: discrete cosine transform of type II
+    vi: biến đổi côsin rời rạc loại II
+  forms:
+    en: [DCT-II]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [orthonormal-basis, discrete-cosine-transform]
+- id: karhunen-loeve-transform
+  term:
+    en: Karhunen-Loève transform
+    vi: biến đổi Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève transforms]
+  home: C6/08-image-processing/07-imgp-jpeg
+  prerequisites: [covariance-matrix, orthonormal-basis]
+- id: radon-transform
+  term:
+    en: Radon transform
+    vi: biến đổi Radon
+  forms:
+    en: [Radon transforms]
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [fourier-transform]
+- id: filtered-back-projection
+  term:
+    en: filtered back-projection
+    vi: chiếu ngược có lọc
+  home: C6/08-image-processing/08-imgp-radon
+  prerequisites: [radon-transform]
+
+# C6 Signal Processing, Chapter 9: Sparse representations.
+- id: sparse-vector
+  term:
+    en: sparse vector
+    vi: vectơ thưa
+  forms:
+    en: [k-sparse, k-sparse vector, sparse vectors]
+    vi: [k-thưa, vectơ k-thưa]
+  home: C6/09-sparse-representations/01-sprs-opening
+- id: best-k-term-approximation
+  term:
+    en: best k-term approximation
+    vi: xấp xỉ k số hạng tốt nhất
+  forms:
+    en: [best k-term approximations]
+  home: C6/09-sparse-representations/01-sprs-opening
+  prerequisites: [sparse-vector]
+- id: wavelet-thresholding
+  term:
+    en: wavelet thresholding
+    vi: lấy ngưỡng sóng con
+  home: C6/09-sparse-representations/03-sprs-denoising
+  prerequisites: [soft-thresholding, sparse-vector]
+- id: redundant-dictionary
+  term:
+    en: redundant dictionary
+    vi: từ điển dư thừa
+  forms:
+    en: [redundant dictionaries]
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [sparse-vector]
+- id: spark-of-matrix
+  term:
+    en: spark of a matrix
+    vi: spark của ma trận
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [linear-independence]
+- id: mutual-coherence
+  term:
+    en: mutual coherence
+    vi: độ kết hợp tương hỗ
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [redundant-dictionary]
+- id: welch-bound
+  term:
+    en: Welch bound
+    vi: cận Welch
+  home: C6/09-sparse-representations/04-sprs-dictionary
+  prerequisites: [mutual-coherence, trace]
+- id: orthogonal-matching-pursuit
+  term:
+    en: orthogonal matching pursuit
+    vi: theo đuổi khớp trực giao
+  home: C6/09-sparse-representations/07-sprs-greedy
+  prerequisites: [redundant-dictionary, orthogonal-projection]
+- id: basis-pursuit
+  term:
+    en: basis pursuit
+    vi: theo đuổi cơ sở
+  home: C6/09-sparse-representations/08-sprs-basis-pursuit
+  prerequisites: [redundant-dictionary, linear-program]
+- id: dual-certificate
+  term:
+    en: dual certificate
+    vi: chứng chỉ đối ngẫu
+  forms:
+    en: [dual certificates]
+  home: C6/09-sparse-representations/08-sprs-basis-pursuit
+  prerequisites: [basis-pursuit]
+- id: dictionary-learning
+  term:
+    en: dictionary learning
+    vi: học từ điển
+  home: C6/09-sparse-representations/09-sprs-learning
+  prerequisites: [orthogonal-matching-pursuit, normal-equations]
+
+# C6 Signal Processing, Chapter 10
+- id: compressed-sensing
+  term:
+    en: compressed sensing
+    vi: lấy mẫu nén
+  forms:
+    en: [compressive sensing]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: measurement-matrix
+  term:
+    en: measurement matrix
+    vi: ma trận đo
+  forms:
+    en: [measurement matrices]
+  home: C6/10-compressed-sensing/01-cpsr-opening
+  mathlib: none
+- id: null-space-property
+  term:
+    en: null space property
+    vi: tính chất không gian null
+  home: C6/10-compressed-sensing/02-cpsr-null-space
+  prerequisites: [sparse-vector, basis-pursuit]
+  mathlib: none
+- id: restricted-isometry-constant
+  term:
+    en: restricted isometry constant
+    vi: hằng số đẳng cự hạn chế
+  forms:
+    en: [restricted isometry constants]
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [sparse-vector]
+  mathlib: none
+- id: restricted-isometry-property
+  term:
+    en: restricted isometry property
+    vi: tính chất đẳng cự hạn chế
+  home: C6/10-compressed-sensing/03-cpsr-isometry
+  prerequisites: [restricted-isometry-constant]
+  mathlib: none
+- id: prony-method
+  term:
+    en: Prony's method
+    vi: phương pháp Prony
+  home: C6/10-compressed-sensing/07-cpsr-lower
+  prerequisites: [sparse-vector, vandermonde-matrix]
+  mathlib: none
+- id: iterative-hard-thresholding
+  term:
+    en: iterative hard thresholding
+    vi: lấy ngưỡng cứng lặp
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [sparse-vector, restricted-isometry-constant]
+  mathlib: none
+- id: phase-transition-recovery
+  term:
+    en: phase transition of sparse recovery
+    vi: chuyển pha của khôi phục thưa
+  home: C6/10-compressed-sensing/08-cpsr-algorithms
+  prerequisites: [basis-pursuit]
+  mathlib: none
