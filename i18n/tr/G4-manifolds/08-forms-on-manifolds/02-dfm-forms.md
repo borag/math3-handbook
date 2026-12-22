@@ -1,12 +1,12 @@
 ---
 title: Manifoldlar üzerinde diferansiyel formlar
 source: content/G4-manifolds/08-forms-on-manifolds/02-dfm-forms.md
-source_hash: "82f32fa3"
+source_hash: "a016d52d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir manifold üzerinde $1$-form, Bölüm 7'deki gibi bir kovektör alanıdır. @fig:dfm-opening içindeki (a) paneli, düzlemde bir fonksiyonun $df$ diferansiyelini seviye çizgilerinin istifi olarak çiziyor. $(df)_p(v)$ değeri, $v$'nin kestiği çizgileri sayar. Bir $2$-form her teğet uzaya alterne bir $2$-tensör yerleştirir. (b) paneli bunlardan birini $S^2$ üzerinde, her biri bir dönüş yönü taşıyan küçük karelerden oluşan bir alan olarak çiziyor. Bu kısım resmi kesinleştirir.
+Bir manifold üzerinde $1$-form, Bölüm 7'deki gibi bir kovektör alanıdır. @fig:dfm-opening içindeki (a) paneli, düzlemde bir fonksiyonun $df$ diferansiyelini seviye çizgilerinin istifi olarak çiziyor. Bir $2$-form her teğet uzaya alterne bir $2$-tensör yerleştirir. (b) paneli bunlardan birini $S^2$ üzerinde, her biri bir dönüş yönü taşıyan küçük karelerden oluşan bir alan olarak çiziyor.
 
 ## Alterne tensörlerin demeti
 
@@ -50,7 +50,7 @@ $S^2$'nin alan formu iki haritada. (a) Küre üzerinde $\pi/3 \le \varphi \le \p
 
 @eq:smf-stereographic içindeki $(u, v) = \varphi_N(x, y, z)$ stereografik haritasında aynı form şudur:
 $$ \omega = -\frac{4}{(1 + u^2 + v^2)^2} \, du \wedge dv , $$ {#eq:dfm-area-stereo}
-bunu @ex:dfm-stereo-pullback ispatlar. $4/(1 + u^2 + v^2)^2$ yoğunluğu, güney kutbunun görüntüsü olan orijin yakınında büyüktür ve harita kuzey kutbu yakınındaki bölgeyi sıkıştırdığı için uzakta küçüktür. İşaret $-$'dir: kürenin dışından bakıldığında harita saat yönünde döner.
+bunu @ex:dfm-stereo-pullback ispatlar. İşaret $-$'dir: kürenin dışından bakıldığında harita saat yönünde döner.
 
 ## Simit üzerinde formlar
 

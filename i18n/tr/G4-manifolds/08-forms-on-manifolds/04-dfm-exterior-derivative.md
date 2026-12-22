@@ -1,18 +1,18 @@
 ---
 title: Dış türev
 source: content/G4-manifolds/08-forms-on-manifolds/04-dfm-exterior-derivative.md
-source_hash: "55a31659"
+source_hash: "6554f23d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{R}^n$ içindeki bir açık kümede N2, dış türevi koordinatlardaki formülüyle tanımlamıştı (@def:exterior-derivative):
 $$ d\Big( \sum_I \omega_I \, dx^I \Big) = \sum_I d\omega_I \wedge dx^I = \sum_I \sum_{j=1}^n \frac{\partial \omega_I}{\partial x^j} \, dx^j \wedge dx^I . $$ {#eq:dfm-d-coordinates}
-$\mathbb{R}^3$ üzerinde bu formül gradyanı, rotasyoneli ve diverjansı verir. Bir manifold üzerinde aynı formülü bir haritada kullanmak isteriz. O zaman iki haritanın aynı sonucu vermesi gerekir. Bu kısım, hiçbir haritayı adlandırmayan bir $d$ tarifiyle bunun doğru olduğunu gösterir.
+$\mathbb{R}^3$ üzerinde bu formül gradyanı, rotasyoneli ve diverjansı verir. Bir manifold üzerinde aynı formülü bir haritada kullanmak isteriz ve bu kısım, hiçbir haritayı adlandırmayan bir $d$ tarifiyle iki haritanın aynı sonucu verdiğini gösterir.
 
 ## $\mathbb{R}^3$ içinde üç örnek
 
-Formül kısmi türevlerden başka bir şey istemez. $f = x^2 y + z$ alın. O zaman şu bulunur:
+$f = x^2 y + z$ alın. O zaman şu bulunur:
 $$ df = 2xy \, dx + x^2 \, dy + dz , \qquad d(df) = (2x - 2x) \, dx \wedge dy = 0 , $$
 çünkü $dx \wedge dz$ ve $dy \wedge dz$ içeren terimlerin katsayısı $0$'dır. Dönme alanının iş formu $-y \, dx + x \, dy$ için $d(-y \, dx + x \, dy) = -dy \wedge dx + dx \wedge dy = 2 \, dx \wedge dy$ bulunur. @eq:dfm-area-form-r3 içindeki $\Phi = x \, dy \wedge dz + y \, dz \wedge dx + z \, dx \wedge dy$ formu için şu bulunur:
 $$ d\Phi = dx \wedge dy \wedge dz + dy \wedge dz \wedge dx + dz \wedge dx \wedge dy = 3 \, dx \wedge dy \wedge dz . $$ {#eq:dfm-d-phi}
@@ -58,7 +58,7 @@ $M$ üzerindeki her $k$-form $\omega$ için $d(d\omega) = 0$ olur.
 Bir haritada çalışın; orada $d\omega = \sum_I d\omega_I \wedge dx^I$ olur. Özellik 2 gereğince $d(d\omega) = \sum_I \big( d(d\omega_I) \wedge dx^I - d\omega_I \wedge d(dx^I) \big)$ bulunur. İlk terim özellik 3 gereğince $0$'dır. İkinci terim için, özellik 2 ve $d(dx^i) = 0$ gereğince $d(dx^I) = 0$ olur.
 :::
 
-$\mathbb{R}^n$ üzerinde özellik 3, @thm:d-squared-zero ispatındaki gibi, ikinci türevlerin $\partial_i \partial_j f = \partial_j \partial_i f$ simetrisidir. Yukarıdaki üç örnek, olması gerektiği gibi, $d$'nin iki adımından sonra $0$ ile biter.
+$\mathbb{R}^n$ üzerinde özellik 3, @thm:d-squared-zero ispatındaki gibi, ikinci türevlerin $\partial_i \partial_j f = \partial_j \partial_i f$ simetrisidir.
 
 ## d geri çekmeyle yer değiştirir
 
@@ -92,7 +92,7 @@ Dolayısıyla $d \circ d = 0$, $\operatorname{curl} \nabla f = 0$ ve $\operatorn
 Üç formül, @eq:dfm-d-coordinates formülünden gelen N2'nin @eq:df-grad-curl-div eşitlikleridir. Sonra @thm:dfm-dd-zero gereğince $\Phi_{\operatorname{curl} \nabla f} = d\omega_{\nabla f} = d(df) = 0$ ve $(\operatorname{div} \operatorname{curl} \mathbf{F}) \, \mathrm{vol} = d\Phi_{\operatorname{curl} \mathbf{F}} = d(d\omega_{\mathbf{F}}) = 0$ olur.
 :::
 
-@fig:dfm-table içindeki tablo bu önermedir. N2 aynı zinciri @fig:df-forms-table içinde çizmişti. Formlar, vektör analizinin iki özdeşliğini $d \circ d = 0$ tek ifadesine dönüştürür ve her manifold üzerinde anlamlıdır. Vektör alanları ise metriği ve yönlendirmesiyle $\mathbb{R}^3$'e ihtiyaç duyar.
+@fig:dfm-table içindeki tablo bu önermedir. N2 aynı zinciri @fig:df-forms-table içinde çizmişti. Formlar her manifold üzerinde anlamlıdır, vektör alanları ise metriği ve yönlendirmesiyle $\mathbb{R}^3$'e ihtiyaç duyar.
 
 ## Koordinatsız bir formül
 
@@ -111,7 +111,7 @@ $$ (Xf)(Yg) + f \, X(Yg) - (Yf)(Xg) - f \, Y(Xg) - f \, [X, Y]g . $$
 
 Sağdaki son iki terim $X$'te $C^\infty(M)$-doğrusal değildir ama toplamları doğrusaldır, dolayısıyla sağ tarafın tamamı doğrusaldır. $T^2$ üzerinde $\omega = d\theta$ ve sabit $X = \partial_\theta$, $Y = \partial_\varphi$ alanları için üç terimin hepsi $0$'dır. Bir $k$-form için aynı fikir şunu verir:
 $$ d\omega(X_0, \dots, X_k) = \sum_{i} (-1)^i X_i\big( \omega(\dots, \widehat{X_i}, \dots) \big) + \sum_{i < j} (-1)^{i+j} \omega([X_i, X_j], \dots, \widehat{X_i}, \dots, \widehat{X_j}, \dots) , $$ {#eq:dfm-invariant-general}
-burada ispat, $f \, dg^1 \wedge \dots \wedge dg^k$ biçimindeki formlar üzerinde aynıdır. Bazı kitaplar bu formülü $d$'nin tanımı olarak kullanır.
+burada ispat, $f \, dg^1 \wedge \dots \wedge dg^k$ biçimindeki formlar üzerinde aynıdır.
 
 ## Bilgisayarla dış türev
 

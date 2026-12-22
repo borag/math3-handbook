@@ -1,12 +1,12 @@
 ---
 title: Vektör normları
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/02-cond-vector-norms.md
-source_hash: "b162cb41"
+source_hash: "a55c077c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$F = \mathbb{R}$ ya da $\mathbb{C}$ olmak üzere $F^n$ üzerinde bir [[norm|norm]], $x \ne 0$ için pozitif olan, $\lVert cx \rVert = |c| \, \lVert x \rVert$ koşulunu sağlayan ve üçgen eşitsizliğini sağlayan bir $x \mapsto \lVert x \rVert$ fonksiyonudur (@def:rn-norm). A2'de üç norm kullanıldı: 1, 2 ve maksimum normları (@eq:man-p-norms). Bunlar tek bir ailenin üç üyesidir. $F^n$'nin vektörleri sütundur ve $y^* = \bar y^{\mathsf T}$ eşlenik devriktir, böylece $y^* x = \sum_i \bar y_i x_i$ olur.
+$F = \mathbb{R}$ ya da $\mathbb{C}$ olmak üzere $F^n$ üzerinde bir [[norm|norm]], $x \ne 0$ için pozitif olan, $\lVert cx \rVert = |c| \, \lVert x \rVert$ koşulunu sağlayan ve üçgen eşitsizliğini sağlayan bir $x \mapsto \lVert x \rVert$ fonksiyonudur (@def:rn-norm). A2'deki 1, 2 ve maksimum normları (@eq:man-p-norms) aynı ailenin üç üyesidir. $F^n$'nin vektörleri sütundur ve $y^* = \bar y^{\mathsf T}$ eşlenik devriktir, böylece $y^* x = \sum_i \bar y_i x_i$ olur.
 
 ## p-normlar
 
@@ -84,7 +84,7 @@ $p$-normlar yalnızca elemanların modüllerini görür. Her norm böyle değild
 $F^n$ üzerinde bir norm, her $x$ için $\lVert\, |x| \,\rVert = \lVert x \rVert$ ise **mutlak**tır (absolute). $|x| \le |y|$ olduğunda $\lVert x \rVert \le \lVert y \rVert$ oluyorsa norm **monoton**dur (monotone).
 :::
 
-$p$-normlar hem mutlak hem monotondur. Bu iki özellik farklı görünür ama Bauer, Stoer ve Witzgall bunların aynı olduğunu ispatlamıştır [@bauerstoerwitzgall1961]. Özelliğin üçüncü bir biçimi köşegen matrislerle ilgilidir ve sonraki bölümlerin kullandığı biçim budur.
+$p$-normlar hem mutlak hem monotondur ve Bauer, Stoer ve Witzgall bu iki özelliğin aynı olduğunu ispatlamıştır [@bauerstoerwitzgall1961]. Özelliğin köşegen matrislerle ilgili üçüncü biçimi, sonraki bölümlerin kullandığı biçimdir.
 
 ::: proposition prop:cond-absolute-monotone (Mutlak normlar monotondur)
 $F^n$ üzerinde bir norm için aşağıdakiler denktir.

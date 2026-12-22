@@ -1,7 +1,7 @@
 ---
 title: Varyantlar
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "ffdae7fb"
+source_hash: "d2e16b66"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,10 +55,10 @@ Tek şerit olarak üç şerit. Yukarıda, kafaları $2$, $0$ ve $3$ hücrelerind
 
 ::: algorithm alg:turm-multitape (Tek şeritte $k$ şeridi simüle etmek)
 1. girdi: $k$ şeritli bir $M$ makinesi ve uzunluğu $n$ olan bir $w$ kelimesi
-2. $w$ kelimesinin soluna $\triangleright$ yazın; sağa doğru tarayın ve $w$ kelimesinin her $a$ simgesini, $1$. izde $a$, diğer izlerde boşluklar ve ilk sütunda tüm kafa işaretleri olan sütuna çevirin; son sütundan sonra, $\triangleright$ işaretinden en az bir sütun uzağa $\triangleleft$ yazın; $\triangleright$ işaretine geri yürüyün
+2. $w$ kelimesinin soluna $\triangleright$ yazın. Sağa doğru tarayın ve $w$ kelimesinin her $a$ simgesini, $1$. izde $a$, diğer izlerde boşluklar ve ilk sütunda tüm kafa işaretleri olan sütuna çevirin. Son sütundan sonra, $\triangleright$ işaretinden en az bir sütun uzağa $\triangleleft$ yazın ve $\triangleright$ işaretine geri yürüyün
 3. $\triangleleft$ işaretine kadar sağa doğru tarayın ve her kafa işaretinin altındaki simgeyi durumda tutun; okunan simgeler $a_1, \dots, a_k$ olsun
 4. $\delta(q, a_1, \dots, a_k)$ tanımsızsa durun; aksi hâlde $(b_1, \dots, b_k, D_1, \dots, D_k, p)$ olsun
-5. $\triangleright$ işaretine kadar sola doğru tarayın; $i$ kafasının işaretinde $i$. ize $b_i$ yazın ve işareti $D_i$ yönünde bir sütun oynatın; işaret $\triangleleft$ ya da $\triangleright$ üzerine giderse önce o işareti bir hücre dışarı alın, bu bir boş sütun ekler
+5. $\triangleright$ işaretine kadar sola doğru tarayın; $i$ kafasının işaretinde $i$. ize $b_i$ yazın ve işareti $D_i$ yönünde bir sütun oynatın. İşaret $\triangleleft$ ya da $\triangleright$ üzerine giderse önce o işareti bir hücre dışarı alın, bu bir boş sütun ekler
 6. $q \leftarrow p$ yapın ve 3. adıma gidin
 :::
 

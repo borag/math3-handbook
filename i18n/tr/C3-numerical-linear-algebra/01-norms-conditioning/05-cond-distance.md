@@ -1,12 +1,12 @@
 ---
 title: Tekilliğe uzaklık
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/05-cond-distance.md
-source_hash: "b61d3f93"
+source_hash: "8873b986"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Açılıştaki matris tekil bir matrise yakındır: son elemanını $10^{-10}$ kadar değiştirirseniz satırlar eşit olur. Koşul sayısı büyüktür. Bu bir rastlantı değildir. Koşul sayısı, bir matrisin tekil matrislere ne kadar yakın olduğunu tam olarak ölçer.
+Açılıştaki matris tekil bir matrise yakındır: son elemanını $10^{-10}$ kadar değiştirirseniz satırlar eşit olur. Koşul sayısının büyük olması bir rastlantı değildir. Koşul sayısı, bir matrisin tekil matrislere ne kadar yakın olduğunu tam olarak ölçer.
 
 ## Gastinel ve Kahan teoremi
 
@@ -44,7 +44,7 @@ Açılıştaki matris için $\delta = 10^{-10}$ alınca tekil değerler $\sigma_
 $A = \operatorname{diag}(2, 0.5)$ matrisinden geçen, $A + s E_1 + t E_2$ matrislerinin düzlemi. Burada $E_1 = e_2 e_2^{\mathsf T}$ ve $E_2 = (e_1 e_2^{\mathsf T} + e_2 e_1^{\mathsf T})/\sqrt2$'dir. Düzlemin tekil matrisleri $s = t^2/4 - 0.5$ parabolünü oluşturur. $A$ merkezli ve yarıçapı $\sigma_2 = 0.5$ olan daire, parabole yalnızca tepe noktasında, yani $A - \sigma_2 u_2 v_2^{\mathsf T} = \operatorname{diag}(2, 0)$ matrisinde değer.
 :::
 
-Teorem, koşul sayısının geometrik bir nicelik olduğunu söyler: en yakın tekil matrise olan bağıl uzaklığın çarpmaya göre tersidir. Bölüm 6'da aynı fikir özdeğerler için karşımıza çıkar: koşul sayısı büyük olan bir özdeğer, çift özdeğeri olan bir matrise yakın bir matrise aittir.
+Bölüm 6, koşul sayısı ile uzaklığı özdeğerler için aynı biçimde birbirine bağlar: koşul sayısı büyük olan bir özdeğer, çift özdeğeri olan bir matrise yakın bir matrise aittir.
 
 ::: check chk:cond-distance
 1. $\operatorname{diag}(3, 0.01)$ matrisinin tekil matrislere 2-norm uzaklığını ve en yakın bir tekil matrisi bulun.

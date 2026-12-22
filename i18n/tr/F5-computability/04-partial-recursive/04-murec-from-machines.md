@@ -1,12 +1,12 @@
 ---
 title: "Makineler özyinelemelidir"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "d77ecfb7"
+source_hash: "372fa2b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:murec-recursive-computable teoreminin karşıtı, bir yazmaç programının çalışmasını özyinelemeli fonksiyonlarla anlatmanın bir yolunu ister. Yol F2'dekiyle aynıdır; orada Gödel formüllere ve ispatlara numara vermişti: her konfigürasyona bir sayı, her çalışmaya bir sayı verin. O zaman “$s$, $P_e$ programının $x$ girdisi üzerindeki duran bir çalışmasının numarasıdır” ifadesi $e$, $x$ ve $s$ için ilkel özyinelemeli bir yüklemdir ve çalışmanın değeri $s$'nin ilkel özyinelemeli bir fonksiyonudur. $s$ üzerinde tek bir arama çalışmayı bulur.
+@thm:murec-recursive-computable teoreminin karşıtı, bir yazmaç programının çalışmasını özyinelemeli fonksiyonlarla anlatmanın bir yolunu ister. Yol F2'dekiyle aynıdır; orada Gödel formüllere ve ispatlara numara vermişti: her konfigürasyona bir sayı, her çalışmaya bir sayı verin. O zaman “$s$, $P_e$ programının $x$ girdisi üzerindeki duran bir çalışmasının numarasıdır” ifadesi $e$, $x$ ve $s$ için ilkel özyinelemeli bir yüklemdir. Çalışmanın değeri $s$'nin ilkel özyinelemeli bir fonksiyonudur. $s$ üzerinde tek bir arama çalışmayı bulur.
 
 ## Sayılar olarak konfigürasyonlar
 
@@ -150,7 +150,7 @@ Hesaplanabilir bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ fonksiyonu
 @eq:murec-normal-form eşitliğinin sağ tarafı, $\varphi^{(k)}_e$'nin **Kleene normal biçimi**dir (Kleene normal form). Arama, ilkel özyinelemeli fonksiyonlarla kısmi özyinelemeli fonksiyonlar arasındaki bütün farktır. @fig:murec-normal-form şekli çiziyor. Arama, hesaplamak için umutsuz bir yoldur: Add'in $1, 0$ üzerindeki çalışmasını bulmak için $210$ basamaklı bir sayının altındaki her sayıyı denemesi gerekirdi. Teorem neyin tanımlanabileceğiyle ilgilidir, hızla ilgili değildir.
 
 ::: figure fig:murec-normal-form {fig=f5-murec-normal-form width=1.0}
-Bir boru hattı olarak $U(\mu s \, [\, T_k(e, x, s) \,])$ normal biçimi. Arama, sabit $e$ ve $x$ ile $s = 0, 1, 2, \dots$ değerlerini ilkel özyinelemeli $T_k$ testine verir, testi geçen ilk $s$'de durur ve onu değeri okuyan ilkel özyinelemeli $U$'ya iletir. $T_k$ çevresindeki döngü dışında her şey ilkel özyinelemelidir.
+Bir boru hattı olarak $U(\mu s \, [\, T_k(e, x, s) \,])$ normal biçimi. Arama, sabit $e$ ve $x$ ile $s = 0, 1, 2, \dots$ değerlerini ilkel özyinelemeli $T_k$ testine verir. Testi geçen ilk $s$'de durur ve onu değeri okuyan ilkel özyinelemeli $U$'ya iletir. $T_k$ çevresindeki döngü dışında her şey ilkel özyinelemelidir.
 :::
 
 ::: proposition prop:murec-one-mu (Tek arama yeter)

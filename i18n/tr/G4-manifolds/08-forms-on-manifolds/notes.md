@@ -1,14 +1,14 @@
 ---
 title: Notlar
 source: content/G4-manifolds/08-forms-on-manifolds/notes.md
-source_hash: "69cca5eb"
+source_hash: "132c531c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 ## Tarihçe
 
-Grassmann 1844'te, çarpanların yerleri değiştirildiğinde işaret değiştiren, doğruların ve düzlemlerin bir çarpımına sahip olan, geniş büyüklükler cebirini kurdu [@grassmann1844]. Kitabı zor okunuyordu ve onu on yıllar boyunca çok az matematikçi izledi. @sec:dfm-alternating kısmındaki alterne tensörler ve kama çarpımı, onun çarpımlarının modern biçimidir.
+Grassmann 1844'te, çarpanların yerleri değiştirildiğinde işaret değiştiren, doğruların ve düzlemlerin bir çarpımına sahip olan, geniş büyüklükler cebirini kurdu [@grassmann1844]. @sec:dfm-alternating kısmındaki alterne tensörler ve kama çarpımı, onun çarpımlarının modern biçimidir.
 
 Katlı integraller, formlara başka bir yoldan götürdü. Değişken değiştirmede $dx \, dy$ elemanı, @eq:dfm-top-change eşitliğindeki gibi, Jacobi determinantı ile işaretiyle birlikte değişir. Poincaré 1887'de iki karmaşık değişkenli fonksiyonların çift katlı integrallerini ve böyle bir integralin yalnızca sınırına bağlı olduğu koşulları inceledi [@poincare1887]. Bu koşullar, kapalı formların bir yuvar üzerinde tam olduğu önermesinin ilk durumlarıdır.
 

@@ -1,12 +1,12 @@
 ---
 title: Maxwell denklemleri
 source: content/G4-manifolds/08-forms-on-manifolds/07-dfm-maxwell.md
-source_hash: "c2897134"
+source_hash: "593c28fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Uzayda bir elektrik alanı $E$ ve bir manyetik alan $B$, $\mathbb{R}^3$ üzerinde $t$ zamanıyla değişen iki vektör alanıdır. Maxwell'in dört denklemi bunları, $\rho$ yük yoğunluğunu ve $J$ akım yoğunluğunu birbirine bağlar. Vektör analizinde bu dört denklem birbirinden farklı görünür. Formlar dilinde ise $E$ ve $B$, $\mathbb{R}^4$ üzerinde tek bir $2$-formdur ve dört denklem ikiye iner: $dF = 0$ ve $d{\star}F = j$. @fig:dfm-maxwell formu bir tablo olarak ve türevini gösterir.
+Uzayda bir elektrik alanı $E$ ve bir manyetik alan $B$, $\mathbb{R}^3$ üzerinde $t$ zamanıyla değişen iki vektör alanıdır. Maxwell'in dört denklemi bunları, $\rho$ yük yoğunluğunu ve $J$ akım yoğunluğunu birbirine bağlar. Formlar dilinde $E$ ve $B$, $\mathbb{R}^4$ üzerinde tek bir $2$-formdur ve dört denklem ikiye iner: $dF = 0$ ve $d{\star}F = j$. @fig:dfm-maxwell formu bir tablo olarak ve türevini gösterir.
 
 Işık hızının ve boşluk sabitlerinin $1$ olduğu birimleri kullanırız. $\mathbb{R}^4$ uzayının koordinatları $(t, x, y, z)$'dir ve $E \cdot dx$, $E_x \, dx + E_y \, dy + E_z \, dz$ ifadesini gösterir.
 
@@ -16,11 +16,11 @@ Elektromanyetik alan formu. (a) @eq:dfm-maxwell-form içindeki $F$'nin $F_{\mu\n
 
 ## 2-form olarak alan
 
-@sec:dfm-exterior-derivative kısmında $\mathbb{R}^3$ üzerindeki bir $B$ vektör alanı akı formu $\Phi_B$'yi, bir $E$ vektör alanı ise iş formu $\omega_E = E \cdot dx$'i vermişti. $B$'nin küçük bir yüzeyden akısı ve $E$'nin küçük bir yol boyunca işi, aletlerin ölçtüğü niceliklerdir. $\mathbb{R}^4$ üzerinde bu ikisi tek bir formda birleşir.
+@sec:dfm-exterior-derivative kısmında $\mathbb{R}^3$ üzerindeki bir $B$ vektör alanı akı formu $\Phi_B$'yi, bir $E$ vektör alanı ise iş formu $\omega_E = E \cdot dx$'i vermişti. $\mathbb{R}^4$ üzerinde bu ikisi tek bir formda birleşir.
 
 $\mathbb{R}^4$ üzerindeki şu $2$-forma $E$ ve $B$ alanlarının **elektromanyetik alan formu** (electromagnetic field form) denir:
 $$ F = B_x \, dy \wedge dz + B_y \, dz \wedge dx + B_z \, dx \wedge dy + (E \cdot dx) \wedge dt . $$ {#eq:dfm-maxwell-form}
-Altı bileşeni, @fig:dfm-maxwell içindeki (a) panelinde olduğu gibi, $B$'nin üç ve $E$'nin üç bileşenidir. @prop:dfm-wedge-basis gereğince $\Lambda^2((\mathbb{R}^4)^*)$ uzayının boyutu $\binom{4}{2} = 6$'dır. Bu yüzden $\mathbb{R}^4$ üzerindeki her $2$-form, tek bir $(E, B)$ ikilisinin alan formudur. Uzay ve zaman koordinatlarının değişimi $F$ üzerinde geri çekmeyle etki eder ve $E$ ile $B$'yi karıştırır. Hareket eden bir gözlemci, saf bir elektrik alanın bir kısmını manyetik alan olarak görür.
+Altı bileşeni, @fig:dfm-maxwell içindeki (a) panelinde olduğu gibi, $B$'nin üç ve $E$'nin üç bileşenidir. @prop:dfm-wedge-basis gereğince $\Lambda^2((\mathbb{R}^4)^*)$ uzayının boyutu $\binom{4}{2} = 6$'dır. Bu yüzden $\mathbb{R}^4$ üzerindeki her $2$-form, tek bir $(E, B)$ ikilisinin alan formudur.
 
 ::: proposition prop:dfm-maxwell (Homojen Maxwell denklemleri)
 $E$ ve $B$, $\mathbb{R}^4$'ün bir açık kümesi üzerinde pürüzsüz alanlar olsun ve $F$ onların alan formu olsun. O zaman şu eşitlik geçerlidir:
@@ -45,7 +45,7 @@ $$ j = \rho \, dx \wedge dy \wedge dz - (J_x \, dy \wedge dz + J_y \, dz \wedge 
 $$ \operatorname{div} E = \rho , \qquad \operatorname{curl} B - \partial_t E = J . $$
 Bunlar Gauss yasası ve Maxwell düzeltmesiyle Ampère yasasıdır. $d^2 = 0$ olduğundan $d{\star}F = j$ denklemi $dj = 0$ olmasını gerektirir. Kısa bir hesap şunu verir:
 $$ dj = -(\partial_t \rho + \operatorname{div} J) \, dx \wedge dy \wedge dz \wedge dt , $$ {#eq:dfm-charge}
-yani $dj = 0$, yükün korunumudur: $\partial_t \rho + \operatorname{div} J = 0$. Maxwell'in yer değiştirme akımı olan $\partial_t E$ terimi, denklemleri bu yasayla tutarlı kılar. Maxwell bu terimi 1861 ve 1862'de, “On Physical Lines of Force” çalışmasının III. kısmında, ortamın mekanik bir modelinden hareketle ortaya koymuştur.
+yani $dj = 0$, yükün korunumudur: $\partial_t \rho + \operatorname{div} J = 0$. Maxwell'in yer değiştirme akımı olan $\partial_t E$ terimi, denklemleri bu yasayla tutarlı kılar.
 
 Orijindeki durağan bir $q$ nokta yükünün alanı $E = q \, p / (4\pi r^3)$ ve $B = 0$'dır. Sabit bir zamanda ${\star}F$'nin uzay üzerindeki kısmı $E$'nin akı formudur ve bu form $q \sigma / 4\pi$'ye eşittir. Burada $\sigma$, @prop:dfm-area-form-closed önermesindeki kapalı formdur. Bu formun orijin çevresindeki her küre üzerindeki integrali, $S^2$'nin alanı $4\pi$ olduğundan $q$'dur.
 
@@ -55,7 +55,7 @@ Yıldız biçimli olan $\mathbb{R}^4$'ün tamamında, kapalı $F$ formu @thm:poi
 $$ dA = \Phi_{\operatorname{curl} \vec{A}} + \big( (-\nabla\phi - \partial_t \vec{A}) \cdot dx \big) \wedge dt , $$
 dolayısıyla $B = \operatorname{curl} \vec{A}$ ve $E = -\nabla\phi - \partial_t \vec{A}$ bulunur. Bunlar N2'deki skaler potansiyel ile [[vector-potential|vektör potansiyelidir]]. Potansiyel tek değildir. $\mathbb{R}^4$ üzerindeki her $f$ fonksiyonu için $A + df$ potansiyeli aynı alanı verir, çünkü $d(df) = 0$. $A$'daki bu değişime ayar dönüşümü denir. Paket, $F = dA$ için hem $dF = 0$ eşitliğini hem de ayar serbestliğini $20$ denemede kontrol eder.
 
-Yıldız biçimli olmayan bir açık kümede kapalı bir $F$'nin potansiyeli olmayabilir. Orijinde $g$ şiddetinde bir manyetik monopol, $B = g \, p / r^3$ ve $E = 0$ alanına sahip olurdu. O zaman $(\mathbb{R}^3 \setminus \{0\}) \times \mathbb{R}$ üzerinde $F = g \sigma$ olur. Bu form kapalıdır ve @sec:dfm-closed-exact gereğince tam değildir. Fizikte böyle bir alan, her biri $z$ ekseninin bir yarısı dışında tanımlı iki potansiyelle anlatılır. Bu potansiyeller kesişimde bir ayar dönüşümüyle yapıştırılır.
+Yıldız biçimli olmayan bir açık kümede kapalı bir $F$'nin potansiyeli olmayabilir. Orijinde $g$ şiddetinde bir manyetik monopol, $B = g \, p / r^3$ ve $E = 0$ alanına sahip olurdu. O zaman $(\mathbb{R}^3 \setminus \{0\}) \times \mathbb{R}$ üzerinde $F = g \sigma$ olur. Bu form kapalıdır ve @sec:dfm-closed-exact gereğince tam değildir.
 
 ::: check chk:dfm-maxwell
 1. $E = (0, 0, 1)$ ve $B = (0, 0, 2)$ sabit alanlarının $F$ alan formunu yazın. $dF = 0$ mıdır?

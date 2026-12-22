@@ -1,7 +1,7 @@
 ---
 title: Bir problemin koşulu
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/04-cond-problems.md
-source_hash: "9a7352a8"
+source_hash: "7eb006b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Burada $\lVert A^{-1} \rVert \, \lVert b \rVert / \lVert x \rVert = 1$ olduğund
 
 `norms` paketinin `WorstPerturbation` fonksiyonu, ispattaki değişimleri $\infty$-normu için kurar. Burada $w$, $A^{-1}$'in 1-normu en büyük olan satırının işaretlerinden oluşan vektördür ve $y$, $x$'in $\infty$-normu için dual vektörüdür. Satırları $(1, 2)$ ve $(3, 4)$ olan $A$ için $A^{-1}$'in ilk satırının 1-normu en büyüktür, bu yüzden $w = (-1, 1)$, $x = A^{-1} w = (3, -2)$ ve $y = (1, 0)$ olur. $\varepsilon = 10^{-3}$ ile $x$'in bağıl değişimi $0.022/0.979 \approx 0.02247$ bulunur. `TestWorstPerturbation` testi, mertebesi 4 olan on rastgele matris için eşitliği altı basamağa kadar kontrol eder.
 
-@fig:cond-perturbation, sınırı rastgele değişimlerle karşılaştırır. Rastgele değişimlerde hata genellikle sınırın epey altında kalır, ama tek güvenli tahmin sınırdır ve büyüklüğünü $\kappa(A)$ belirler.
+@fig:cond-perturbation, sınırı rastgele değişimlerle karşılaştırır; bu değişimlerin hataları genellikle sınırın epey altında kalır. Ama tek güvenli tahmin sınırdır ve büyüklüğünü $\kappa(A)$ belirler.
 
 ::: figure fig:cond-perturbation {fig=c3-cond-perturbation width=0.8}
 $\kappa_2(A) = 1, 10, \dots, 10^7$ olan 8. mertebeden matrisler ve rastgele sağ taraflar, $\infty$-normunda $\varepsilon = 10^{-8}$ kadar değiştirilmiştir. Grafik, $\lVert \Delta x \rVert_\infty / (\varepsilon \lVert x \rVert_\infty)$ değerini $\kappa_\infty(A)$'ya karşı gösterir. @thm:cond-perturbation ispatındaki değişimler (noktalar), sınırları $\kappa + 1$ olduğu için $\kappa$ düz çizgisi üzerinde durur. Her matris için 20 rastgele değişim (daireler) bunun altında kalır, çoğu 3 ile 100 arasında bir çarpanla. Kesikli çizgi $2\kappa$'dır; yani @eq:cond-perturbation içindeki ikinci sınırdır.

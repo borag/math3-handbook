@@ -1,12 +1,12 @@
 ---
 title: Geri çekme
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "0fccbda3"
+source_hash: "0f63f94c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Pürüzsüz bir dönüşüm noktaları ileri taşır, bu yüzden formları geri taşır: yeni formu $p$ noktasındaki vektörler üzerinde hesaplamak için vektörleri ileri itin ve eski formu $F(p)$ noktasında hesaplayın. Bölüm 7 bunu kovektör alanları ve bütün kovaryant tensör alanları için yaptı (@eq:tlie-pullback-tensor). Formlarda geri çekme kama çarpımını korur ve üst formlarda bir Jacobi determinantıyla çarpar.
+Pürüzsüz bir dönüşüm noktaları ileri taşır, bu yüzden formları geri taşır: yeni formu $p$ noktasındaki vektörler üzerinde hesaplamak için vektörleri ileri itin ve eski formu $F(p)$ noktasında hesaplayın.
 
 ## İlk örnek
 
@@ -58,7 +58,7 @@ Kural 1 gereğince $g = 1$ almak yeterlidir. @prop:dfm-wedge-basis gereğince $F
 
 Bu, N2'deki @eq:df-pullback-det eşitliğidir; şimdi manifoldların haritaları arasındadır. $F$ yerine $M$'nin birim dönüşümünü ve iki harita alırsak, üst taban formunun değişimini verir:
 $$ d\tilde{x}^1 \wedge \dots \wedge d\tilde{x}^n = \det\Big( \frac{\partial \tilde{x}^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n , $$ {#eq:dfm-top-change}
-yani @eq:dfm-basis-change eşitliğinin $k = n$ durumu. Haritalar değişince bir üst formun bileşeni bir Jacobi determinantıyla çarpılır. Bir integralde değişken değiştirmek, integrali alınan fonksiyonu onun mutlak değeriyle çarpar. Bölüm 9'un formların integralini almak için yönlendirmelere ihtiyaç duyması bu yüzdendir.
+yani @eq:dfm-basis-change eşitliğinin $k = n$ durumu. Bir integralde değişken değiştirmek, integrali alınan fonksiyonu bu determinantın mutlak değeriyle çarpar. Bölüm 9'un formların integralini almak için yönlendirmelere ihtiyaç duyması bu yüzdendir.
 
 ::: example ex:dfm-stereo-pullback (Stereografik haritada alan formu)
 $\sigma = \varphi_N^{-1} \colon \mathbb{R}^2 \to S^2$, stereografik haritanın tersi olsun, @eq:smf-stereo-inverse. @eq:dfm-area-stereo eşitliğini, yani $\sigma^*\omega = -4 (1 + u^2 + v^2)^{-2} \, du \wedge dv$ olduğunu ispatlıyoruz. @prop:dfm-wedge-basis gereğince $\sigma^*\omega = h \, du \wedge dv$ olur, burada

@@ -1,12 +1,12 @@
 ---
 title: Projektif uzaylar ve Grassmann manifoldları
 source: content/G4-manifolds/01-smooth-manifolds/05-smf-projective.md
-source_hash: "1d4fe50d"
+source_hash: "7a223ac6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@sec:smf-four-examples içindeki projektif düzlem, bir Öklid uzayının içinde apaçık bir biçimde durmaz. Onun bir noktası bir doğrudur. Bu kısım ona ve $k$ boyutlu alt uzayların uzaylarına, kendi koordinatlarından pürüzsüz yapılar verir.
+@sec:smf-four-examples içindeki projektif düzlemin bir noktası bir doğrudur. Bu kısım ona ve $k$ boyutlu alt uzayların uzaylarına, kendi koordinatlarından pürüzsüz yapılar verir.
 
 ## Gerçek projektif uzay
 

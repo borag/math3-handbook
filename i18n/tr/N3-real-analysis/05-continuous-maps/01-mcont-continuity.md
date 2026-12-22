@@ -19,7 +19,7 @@ $f$ dönüşümü $X$'in her noktasında sürekli ise $f$'ye **sürekli dönüş
 
 Yuvar diliyle, $f$ dönüşümünün $x$ noktasında sürekli olması, her $B(f(x), \varepsilon)$ yuvarının, $x$ çevresindeki bir yuvarın $f(B(x, \delta))$ görüntüsünü içermesi demektir. $|x - y|$ uzaklığıyla donatılmış, gerçek sayılardan oluşan bir küme üzerindeki bir fonksiyon için bu, N1'in tanımıdır (@def:continuous-at). $\delta$ sayısı $\varepsilon$'a ve $x$ noktasına bağlı olabilir.
 
-$x$ noktasındaki süreklilik yalnızca $x$'e yakın noktalara bakar. Bu yüzden $x$, $X$'in bir yalıtılmış noktası ise (@def:mtop-isolated-point), $X$ üzerindeki her dönüşüm $x$ noktasında süreklidir: yalnızca $x$'i içeren bir $B(x, \delta)$ yuvarı her $\varepsilon$ için işe yarar. Özellikle ayrık metrikli bir uzaydan tanımlı her dönüşüm süreklidir. Her sabit dönüşüm süreklidir, $X$'in özdeşlik dönüşümü de öyledir.
+$x$ noktasındaki süreklilik yalnızca $x$'e yakın noktalara bakar. Bu yüzden $x$, $X$'in bir yalıtılmış noktası ise (@def:mtop-isolated-point), $X$ üzerindeki her dönüşüm $x$ noktasında süreklidir: yalnızca $x$'i içeren bir $B(x, \delta)$ yuvarı her $\varepsilon$ için işe yarar. Özellikle ayrık metrikli bir uzaydan tanımlı her dönüşüm süreklidir. Her sabit dönüşüm süreklidir, $X$'in birim dönüşümü de öyledir.
 
 ## Dizi biçimi
 

@@ -1,12 +1,12 @@
 ---
 title: Normal demetler ve tüpler
 source: content/G4-manifolds/06-vector-bundles/05-vbd-normal.md
-source_hash: "97a1fce8"
+source_hash: "45228a7f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{R}^3$ içinde kapalı bir eğri alın ve eğrinin her noktasında, eğriye dik duran küçük bir daire alın. Daireler eğrinin çevresinde ince bir tüpü doldurur ve farklı daireler kesişmez. Bir noktadaki daire, o noktadaki normal vektörlerin düzleminde yer alır. Bu düzlemler eğri üzerinde bir demet oluşturur ve tüp, uzunluğu yarıçaptan küçük olan vektörlerin bir kopyasıdır. Bu kısım resmi kesin hâle getirir.
+$\mathbb{R}^3$ içinde kapalı bir eğri alın ve eğrinin her noktasında, eğriye dik duran küçük bir daire alın. Daireler eğrinin çevresinde ince bir tüpü doldurur ve farklı daireler kesişmez. Bir noktadaki daire, o noktadaki normal vektörlerin düzleminde yer alır. Bu düzlemler eğri üzerinde bir demet oluşturur ve tüp, uzunluğu yarıçaptan küçük olan vektörlerin bir kopyasıdır.
 
 ## Normal demet
 
@@ -66,8 +66,6 @@ $NM$ toplam uzayı $m + (n - m) = n$ boyutlu bir manifolddur ve $E$ pürüzsüzd
 
 Böylece $E$, $NM_\varepsilon$'un $U_\varepsilon$ üzerine birebir örten bir yerel difeomorfizmasıdır. Tersi pürüzsüzdür, çünkü her noktanın yakınında ters fonksiyon teoreminin yerel tersidir.
 :::
-
-İspat, teoremin söylediğinden fazlasını verir. 4. adımdaki $p$ noktası, birebirlik nedeniyle $M$'nin $x$'e en yakın tek noktasıdır, bu yüzden en yakın nokta dönüşümü $U_\varepsilon \to M$, $x \mapsto p$, pürüzsüzdür. Bu bir retraksiyondur: $M$'nin noktalarını sabit bırakır. Teorem kompakt olmayan $M$ için de geçerlidir. Bu durumda sabitin yerine, birimin ayrışımı yoluyla pozitif bir $\varepsilon(p)$ fonksiyonu kullanılır.
 
 ## Kapalı bir eğrinin tüpü
 

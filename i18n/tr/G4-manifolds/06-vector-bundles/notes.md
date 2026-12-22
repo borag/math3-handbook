@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G4-manifolds/06-vector-bundles/notes.md
-source_hash: "2e564a8a"
+source_hash: "d71b9f60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Vektör demetleri, manifoldlar üzerindeki vektör alanlarının ve çatıların incelenmesinden doğdu. 1935'te Stiefel, tezinde bir manifoldun her noktada doğrusal bağımsız $k$ tane vektör alanını ne zaman taşıdığını sordu ve Whitney aynı yıl küre demetlerinin incelenmesine başladı. Teğet demet, bir altmanifoldun normal demeti ve bir örtünün demeti ilk örneklerdi. 1936'da Whitney, bu cildin kullandığı türevlenebilir manifold tanımını verdi ve her birinin bir Öklid uzayına gömüldüğünü ispatladı [@whitney1936]. 1931 tarihli Hopf dönüşümü [@hopf1931], yani @prop:vbd-ts3-trivial ile verilen çatının arkasındaki $S^3 \to S^2$ çember demeti, çarpım olmayan bir başka erken demetti.
 
-Steenrod'un 1951 tarihli kitabı [@steenrod1951] genel teorisi ortaya koydu. Kitapta koordinat demetleri, @eq:vbd-cocycle koçevrim koşulunu sağlayan koordinat dönüşümleri ve bir demetin dönüşümlerinden kurulması vardır. Kitap ayrıca küreler üzerindeki demetleri karakteristik dönüşümlerle, yani @sec:vbd-clutching içindeki yapıştırma fonksiyonlarıyla sınıflandırır (@exr:vbd-steenrod). Milnor, 1957'de Princeton'da karakteristik sınıflar üzerine bir ders verdi. Stasheff ile birlikte ders notlarını 1974 tarihli kitaba dönüştürdü [@milnorstasheff1974]. Kitabın ilk kısımları $\mathbb{R}P^n$ üzerindeki kanonik doğru demetini ve Whitney toplamını ele alır (@exr:vbd-milnorstasheff). 1958'de Bott ile Milnor ve Kervaire, pozitif boyutlu paralelleştirilebilir kürelerin yalnızca $S^1$, $S^3$ ve $S^7$ olduğunu ispatladı.
+Steenrod'un 1951 tarihli kitabı [@steenrod1951] genel teorisi ortaya koydu. Kitapta koordinat demetleri, @eq:vbd-cocycle koçevrim koşulunu sağlayan koordinat dönüşümleri ve bir demetin dönüşümlerinden kurulması vardır. Kitap ayrıca küreler üzerindeki demetleri karakteristik dönüşümlerle, yani @sec:vbd-clutching içindeki yapıştırma fonksiyonlarıyla sınıflandırır (@exr:vbd-steenrod). Milnor, 1957'de Princeton'da karakteristik sınıflar üzerine bir ders verdi. Stasheff ile birlikte ders notlarını 1974 tarihli kitaba dönüştürdü [@milnorstasheff1974]. Kitabın ilk kısımları $\mathbb{R}P^n$ üzerindeki kanonik doğru demetini ve Whitney toplamını ele alır (@exr:vbd-milnorstasheff).
 
 ## Buradan nereye
 

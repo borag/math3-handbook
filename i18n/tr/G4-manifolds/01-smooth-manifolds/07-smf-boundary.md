@@ -1,12 +1,12 @@
 ---
 title: Sınırı olan manifoldlar
 source: content/G4-manifolds/01-smooth-manifolds/07-smf-boundary.md
-source_hash: "494355e6"
+source_hash: "c9560dd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kapalı daire bir manifold değildir: kenar çemberinin bir noktasının, $\mathbb{R}^2$'nin bir açık kümesine homeomorf olan bir komşuluğu yoktur. Ama bir manifolda yakındır. Bir kenar noktasının yakınında yarı düzlemin bir parçası gibi görünür. Bölüm 9'daki Stokes teoremi bu tür uzaylara ihtiyaç duyar, çünkü bir bölge üzerindeki integrali bölgenin kenarı üzerindeki bir integralle ilişkilendirir. Bu kısım, tanımları bir kenara izin verecek biçimde genişletir.
+Kapalı daire bir manifold değildir: kenar çemberinin bir noktasının, $\mathbb{R}^2$'nin bir açık kümesine homeomorf olan bir komşuluğu yoktur. Bir kenar noktasının yakınında yarı düzlemin bir parçası gibi görünür. Bölüm 9'daki Stokes teoremi bu tür uzaylara ihtiyaç duyar, çünkü bir bölge üzerindeki integrali bölgenin kenarı üzerindeki bir integralle ilişkilendirir.
 
 ## Yarı uzay
 

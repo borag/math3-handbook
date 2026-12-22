@@ -1,7 +1,7 @@
 ---
 title: Yapıştırma
 source: content/G4-manifolds/06-vector-bundles/07-vbd-clutching.md
-source_hash: "1216a5bd"
+source_hash: "58065c68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Tersine, $E$, $S^2$ üzerinde $k$ rankında bir demetse ve $S^2 \setminus \{ N \
 
 İki kümeyle koçevrim koşulu yalnızca $g_{NS} = g_{SN}^{-1}$ ister, bu yüzden her pürüzsüz $c$ dönüşümü bir demet verir. $c = I$ sabit döngüsü aşikâr demeti verir. $k = 2$ için, $m$ bir tam sayı olmak üzere $m\theta$ açısıyla dönme olan $R_m(\theta)$ döngüleri, rankı $2$ olan $E_{R_m}$ demetlerini verir. Koordinat aşikârlaştırmalarıyla teğet demet için @eq:vbd-ts2-transition şu yapıştırma fonksiyonunu verir:
 $$ c_{TS^2}(\theta) = I - 2\mathbf{u}\mathbf{u}^{\mathsf T} = \begin{pmatrix} -\cos 2\theta & -\sin 2\theta \\ -\sin 2\theta & \cos 2\theta \end{pmatrix} . $$ {#eq:vbd-ts2-clutching}
-Bu, $\mathbf{u}$'ya ortogonal doğruya göre yansımadır. $\lVert \mathbf{u} \rVert = r$ çemberinde geçiş fonksiyonu, aynı matrisin $r^{-2}$ katıdır.
+$\lVert \mathbf{u} \rVert = r$ çemberinde geçiş fonksiyonu, aynı matrisin $r^{-2}$ katıdır.
 
 ## Bir matris döngüsünün dolanım sayısı
 
@@ -56,7 +56,7 @@ $TS^2$'nin @eq:vbd-ts2-clutching yapıştırma fonksiyonunun dolanım sayısı $
 (a) Ekvatorun on iki noktasında, $\varphi_N$'nin (mavi) ve $\varphi_S$'nin (turuncu) $\partial/\partial u^1$ koordinat vektörüyle küre. İki çatı @eq:vbd-ts2-clutching ile yapıştırılır. (b) $c_{TS^2}(\theta)$'nın ilk sütunu, $\theta$'nın on iki değeri için $(\cos\theta, \sin\theta)$ noktasında çizilmiştir. Nokta bir kez dolaşırken sütun iki kez döner.
 :::
 
-Bilgisayar dolanım sayısını örneklerden okur. Bir örnekten sonrakine açı adımı $(-\pi, \pi]$ içinde alınır ve adımlar toplanır.
+Bilgisayar dolanım sayısını örneklerden okur.
 
 ::: algorithm alg:vbd-clutching (Bir matris döngüsünün dolanım sayısı)
 Girdi: tersinir $2 \times 2$ matrislerden oluşan bir $A$ döngüsü ve bir $n$ örnek sayısı.
@@ -130,11 +130,11 @@ $$ g_{SN}(p) = b(p) \, a(p)^{-1} , \qquad p \in S^2 \setminus \{ N, S \} . $$ {#
 $$ A_s(\theta) = b\big( \varphi_S^{-1}((1 - s)\mathbf{u}) \big) \, a\big( \varphi_N^{-1}((1 - s)\mathbf{u}) \big)^{-1} , \qquad \mathbf{u} = (\cos\theta, \sin\theta) . $$
 $\varphi_S^{-1}((1 - s)\mathbf{u})$ noktası ekvatordan $b$'nin tanımlı olduğu $N$'ye gider, $\varphi_N^{-1}((1 - s)\mathbf{u})$ ise $a$'nın tanımlı olduğu $S$'ye gider. Böylece $A_s(\theta)$ tersinirdir ve $(s, \theta)$ bakımından pürüzsüzdür. $s = 0$ için iki nokta da ekvatorun $\mathbf{u}$ noktasıdır ve @eq:vbd-frame-split gereğince $A_0 = c_{TS^2}$ olur. $s = 1$ için $A_1(\theta) = b(N) \, a(S)^{-1}$ döngüsü sabittir. @lem:vbd-winding-homotopy gereğince $w(c_{TS^2}) = w(A_1) = 0$ olur. Bu, @prop:vbd-clutching-degree ile çelişir, dolayısıyla global çatı yoktur.
 
-Aynı argüman daha fazlasını gösterir. İki kapak üzerinde aşikârlaştırmaları olan $S^2$ üzerindeki bir demet aşikârsa, yapıştırma fonksiyonu sabit bir döngüye deforme edilebilir ve dolanım sayısı $0$'dır. Bu yüzden $m \ne 0$ için $E_{R_m}$ aşikâr değildir. $S^2$ üzerinde rankı $2$ olan yönlendirilmiş demetlerin izomorfizma sınıflarının, determinantı pozitif bir yapıştırma fonksiyonunun dolanım sayısı aracılığıyla tam sayılara karşılık geldiği gösterilebilir [@steenrod1951]. $\varphi_S$ haritasını $(u^1, u^2) \mapsto (u^1, -u^2)$ yansımasıyla değiştirirsek, $TS^2$'nin yapıştırma fonksiyonu dolanım sayısı $-2$ olan bir dönme döngüsü olur (@exr:vbd-clutching-ts2). Haritaların belirlediği işaret farkıyla $2$ sayısı bir rastlantı değildir: o, $S^2$'nin Euler karakteristiğidir ve Bölüm 10 ona yeniden rastlar.
+Aynı argüman daha fazlasını gösterir. İki kapak üzerinde aşikârlaştırmaları olan $S^2$ üzerindeki bir demet aşikârsa, yapıştırma fonksiyonu sabit bir döngüye deforme edilebilir ve dolanım sayısı $0$'dır. Bu yüzden $m \ne 0$ için $E_{R_m}$ aşikâr değildir. $S^2$ üzerinde rankı $2$ olan yönlendirilmiş demetlerin izomorfizma sınıflarının, determinantı pozitif bir yapıştırma fonksiyonunun dolanım sayısı aracılığıyla tam sayılara karşılık geldiği gösterilebilir [@steenrod1951]. $\varphi_S$ haritasını $(u^1, u^2) \mapsto (u^1, -u^2)$ yansımasıyla değiştirirsek, $TS^2$'nin yapıştırma fonksiyonu dolanım sayısı $-2$ olan bir dönme döngüsü olur (@exr:vbd-clutching-ts2).
 
 ## Çember üzerindeki doğru demetleri
 
-Çember, iki yerde yapıştırılmış iki yaydır ve üzerindeki bir doğru demeti iki işaretle belirlenir. Sonraki teorem, $S^1$ üzerinde yalnızca iki doğru demeti olduğunu söyler.
+Çember, iki yerde yapıştırılmış iki yaydır ve üzerindeki bir doğru demeti iki işaretle belirlenir.
 
 ::: theorem thm:vbd-line-bundles-circle (Çember üzerindeki doğru demetleri)
 $S^1$ üzerindeki her pürüzsüz doğru demeti, $E_0$ silindirine ya da $E_1$ Möbius şeridine izomorftur, ikisine birden değil.
@@ -152,7 +152,7 @@ Möbius şeridi için $\Phi_j$'leri, $I_j$'nin açıları yukarıdaki aralıkta 
 $\epsilon(L) = -1$ olsun. $\mathrm{Hom}(E_1, L)$ demetinin geçiş fonksiyonları, @sec:vbd-constructions gereğince $g^L_{j, j+1} / g^{E_1}_{j, j+1}$'dir ve işaretleri $\epsilon_j(L) \, \epsilon_j(E_1)$'dir. Bunların çarpımı $(-1)(-1) = 1$ olduğundan $\mathrm{Hom}(E_1, L)$ aşikârdır ve sıfırı olmayan bir $F$ kesiti vardır. O zaman $F$, her lifte izomorfizma olan bir $E_1 \to L$ demet homomorfizmasıdır ve @lem:vbd-fibrewise-iso gereğince bir izomorfizmadır.
 :::
 
-Böylece işaret çarpımı $\epsilon(L)$, çember üzerindeki doğru demetlerinin tam bir değişmezidir. Doğru demetlerinin tensör çarpımı onu çarpar, çünkü geçiş fonksiyonları çarpılır. Bu yüzden yine $E_1 \otimes E_1 \cong E_0$ olur ve $S^1$ üzerindeki doğru demetleri $\otimes$ altında iki elemanlı bir grup oluşturur. Bölüm 9 bu işarete, bir demetin yönlendirilebilirliği olarak yeniden rastlar.
+Böylece işaret çarpımı $\epsilon(L)$, çember üzerindeki doğru demetlerinin tam bir değişmezidir. Doğru demetlerinin tensör çarpımı onu çarpar, çünkü geçiş fonksiyonları çarpılır. Bu yüzden yine $E_1 \otimes E_1 \cong E_0$ olur ve $S^1$ üzerindeki doğru demetleri $\otimes$ altında iki elemanlı bir grup oluşturur.
 
 ::: check chk:vbd-clutching
 1. $\theta \mapsto \operatorname{diag}(e^{\cos\theta}, 1) \, R_3(\theta)$ döngüsünün dolanım sayısı kaçtır?

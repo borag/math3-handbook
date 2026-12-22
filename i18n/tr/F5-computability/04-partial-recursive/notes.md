@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F5-computability/04-partial-recursive/notes.md
-source_hash: "eb6fe656"
+source_hash: "c37b1aef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Church 1936'da, etkili bir yöntemle hesaplanabilen fonksiyonların tam da λ-ta
 
 Bölüm 1'deki yazmaç makinelerini Minsky ile Shepherdson ve Sturgis tanımladı. Bu yazarlar, makinelerin hesapladığı fonksiyonların tam da kısmi özyinelemeli fonksiyonlar olduğunu ispatladı [@minsky1961; @shepherdson1963]. Gandy, paralel çalışan makineleri de kapsamak için 1980'de mekanizmalara ilişkin ilkelerini ortaya koydu [@gandy1980]. Wolfram, 110 kuralının herhangi bir Turing makinesini simüle edebileceğini sanmıştı ve Cook bunu ispatladı [@cook2004].
 
-Soare 1996'da, konunun ele aldığı şey neyin hesaplanabileceği olduğundan, ona özyineleme yerine hesaplanabilirlik denmesi gerektiğini savundu ve tezin tarihini bu bakış açısından anlattı [@soare1996]. Bu cilt onun kullanımını izler.
+Soare 1996'da, konunun ele aldığı şey neyin hesaplanabileceği olduğundan, ona özyineleme yerine hesaplanabilirlik denmesi gerektiğini savundu. Tezin tarihini bu bakış açısından anlattı [@soare1996]. Bu cilt onun kullanımını izler.
 
 ## Buradan nereye
 

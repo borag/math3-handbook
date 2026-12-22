@@ -1,7 +1,7 @@
 ---
 title: "Özyinelemeli fonksiyonlar hesaplanabilirdir"
 source: content/F5-computability/04-partial-recursive/03-murec-to-machines.md
-source_hash: "708d15e1"
+source_hash: "0f7539e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -111,7 +111,7 @@ Başlangıç fonksiyonları: $R_0$ başlangıçta $0$'dır, $\mathrm{copy}(i, 0)
 Minimizasyon: 1. ile 4. satırlar arasındaki döngünün $i$. turundan önce $R_y = i$ olur. $f(x, i)$ tanımsızsa 1. satır sonsuza dek çalışır, aksi hâlde $R_v = f(x, i)$ olur. $f(x, i) = 0$ ise 2. satır 5. satıra atlar, değilse 3. ve 4. satırlar $i + 1$ ile devam eder. Böylece program ancak ve ancak $f(x, y) = 0$ olan ve her $i < y$ için $f(x, i)$ tanımlı ve sıfırdan farklı olan bir $y$ varsa durur. Bu durumda $R_0$ içinde böyle $y$ değerlerinin en küçüğü bulunur. Bu, @def:murec-minimization tanımıdır.
 :::
 
-@fig:murec-compile, çarpma programını, $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3))$, blok blok gösterir. Derlenmiş programlar uzundur. Her çağrı bir yazmaç bloğunu temizler ve argümanlarını kopyalar, çağrılar da terim kadar derine iner. Tablo, beş terim için makro programın satırlarını, açılımın komutlarını ve yazmaçlarını, açılımın verilen argümanlarla çalışmasının adımlarını ve aynı argümanlarla @alg:murec-eval algoritmasının çağrılarını listeler.
+@fig:murec-compile, çarpma programını, $\operatorname{mult} = \operatorname{Rec}(\operatorname{zero}, \operatorname{add} \circ (\operatorname{proj}^3_1, \operatorname{proj}^3_3))$, blok blok gösterir. Derlenmiş programlar uzundur. Her çağrı bir yazmaç bloğunu temizler ve argümanlarını kopyalar, çağrılar da terim kadar derine iner. Tablo, beş terim için makro programın satırlarını ve açılımın komutları ile yazmaçlarını listeler. Ayrıca açılımın verilen argümanlarla çalışmasının adımlarını ve aynı argümanlarla @alg:murec-eval algoritmasının çağrılarını verir.
 
 ::: figure fig:murec-compile {fig=f5-murec-compile width=1.0}
 $x \cdot y$ teriminden derlenen yazmaç programı. Makro programın yedi satırı vardır, her satır sade komutlardan oluşan bir bloğa açılır. 1. satır, $R_4 \leftarrow \operatorname{zero}(R_1)$, $1$ ile $23$ arasındaki komutlardır. 3. satır, yani $G = \operatorname{add}(\operatorname{proj}^3_1, \operatorname{proj}^3_3)$ adımının $R_4 \leftarrow G(R_1, R_3, R_4)$ çağrısı, $25$ ile $571$ arasındaki komutlardır. $\mathrm{dec}(2, 6)$ testi $24$. komut, sayaç $572$, geri atlama $573$, son kopyalama $574$ ile $582$ arası, $\mathrm{halt}$ ise $583$. komuttur.

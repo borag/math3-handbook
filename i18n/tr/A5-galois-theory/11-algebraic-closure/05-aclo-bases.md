@@ -1,12 +1,12 @@
 ---
 title: Aşkınlık tabanları ve aşkınlık derecesi
 source: content/A5-galois-theory/11-algebraic-closure/05-aclo-bases.md
-source_hash: "5b7c44c0"
+source_hash: "5807e2f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir vektör uzayının tabanı, uzayı geren bağımsız bir kümedir. Bir aşkınlık tabanı ise cebirsel bağımsız bir kümedir ve bütün cisim bu küme üzerinde cebirseldir. Bu kısımda böyle bir tabanın var olduğunu, bütün tabanların aynı büyüklükte olduğunu ispatlıyor ve bu büyüklüğü örneklerde hesaplıyoruz.
+Aşkınlık tabanı, bir vektör uzayının tabanının benzeridir. Bu kısımda böyle bir tabanın var olduğunu, bütün tabanların aynı büyüklükte olduğunu ispatlıyor ve bu büyüklüğü örneklerde hesaplıyoruz.
 
 ## Aşkınlık tabanları
 
@@ -43,7 +43,7 @@ $m > n$ ise tümevarım $k = n$'ye ulaşır ve $B_n = \{c_1, \dots, c_n\}$ bir a
 Şimdi $B$ ve $C$ sonsuz aşkınlık tabanları olsun. Her $b \in B$ elemanı $K(C)$ üzerinde cebirseldir, dolayısıyla $C$'nin bir sonlu $C_b \subseteq C$ alt kümesi için $K(C_b)$ üzerinde cebirseldir. $C' = \bigcup_{b \in B} C_b$ olsun. O zaman $B \subseteq \operatorname{cl}(C')$ olur, yani $L$, $K(C')$ üzerinde cebirseldir. Bir $c \in C$ elemanı $C'$ içinde olmasaydı, $c$ elemanı $K(C')$ üzerinde cebirsel olurdu; bu, $C$'nin bağımsızlığına aykırıdır. Demek ki $C = C'$, $|B|$ tane sonlu kümenin birleşimidir ve @thm:crd-union-bound gereğince $|C| \leq |B| \cdot \aleph_0$ olur. $B$ sonsuz olduğundan $|B| \cdot \aleph_0 = |B|$ (@prop:crd-max), yani $|C| \leq |B|$. Simetri gereğince $|B| \leq |C|$ ve Schröder-Bernstein teoremi (@thm:schroeder-bernstein) gereğince $|B| = |C|$.
 :::
 
-Teoremin 1. maddesi varlıktan fazlasını söyler. Her cebirsel bağımsız küme bir aşkınlık tabanına genişler ve $L$'nin üzerinde cebirsel olduğu her küme bir aşkınlık tabanı içerir. Bunlar, vektör uzayları için @thm:fld-basis-exists içindeki sonucun iki yarısıdır.
+Teoremin 1. maddesi, vektör uzayları için olan @thm:fld-basis-exists teoreminin benzeridir.
 
 ## Derecenin hesaplanması
 
@@ -56,9 +56,9 @@ Teoremin 1. maddesi varlıktan fazlasını söyler. Her cebirsel bağımsız kü
 6. Çemberin fonksiyon cismi (@prop:aclo-circle), $x$ aşkın ve $y^2 = 1 - x^2$ olmak üzere $\mathbb{Q}(x, y)$ cismidir. Aşkınlık derecesi 1'dir ve taban $\{x\}$'tir.
 :::
 
-Üçüncü örnek birçok biçimde karşımıza çıkar. $L$, $n$ elemanla üretiliyorsa ve aşkınlık derecesi $n$ ise, teoremin 1. maddesi gereğince bu $n$ eleman bir tabandır. $L$, $n$ elemanla üretiliyorsa aşkınlık derecesi en çok $n$'dir.
+Teoremin 1. maddesi gereğince, $L$ cismi $n$ elemanla üretiliyorsa aşkınlık derecesi en çok $n$'dir ve bu derece $n$'ye eşitse bu $n$ eleman bir tabandır.
 
-Karakteristik 0'da pratik bir test vardır. $f_1, \dots, f_m \in K[x_1, \dots, x_n]$ polinomları, ancak ve ancak $J = (\partial f_i/\partial x_j)$ Jacobi matrislerinin $K(x_1, \dots, x_n)$ üzerindeki rankı $m$ ise cebirsel bağımsızdır.
+Karakteristik 0'da, $J = (\partial f_i/\partial x_j)$ Jacobi matrisiyle yapılan pratik bir test vardır.
 
 ::: remark rem:aclo-jacobian (Jacobi ölçütü)
 $K$'nin karakteristiği 0 olsun ve $f_1, \dots, f_m \in K[x_1, \dots, x_n]$ olsun. O zaman $\operatorname{trdeg}_K K(f_1, \dots, f_m)$, $J$ Jacobi matrisinin $K(x_1, \dots, x_n)$ üzerindeki rankına eşittir. Bunu burada ispatlamıyoruz. Bir yön zincir kuralından çıkar. Sıfırdan farklı, en küçük dereceli bir $F$ için $F(f_1, \dots, f_m) = 0$ olsun. O zaman $(\partial F/\partial y_i)(f_1, \dots, f_m)$ vektörü sıfırdan farklıdır ve $J$ bu vektörle soldan çarpıldığında sıfır olur. $J$'nin bir noktadaki rankı, $K(x_1, \dots, x_n)$ üzerindeki rankını aşmaz ve has bir hiperyüzeyin dışındaki her noktada eşitlik sağlanır. Bu yüzden birkaç rastgele noktadaki en büyük rank, yüksek olasılıkla dereceyi verir.
@@ -189,7 +189,7 @@ $L$ ve $L'$ aynı karakteristikli cebirsel kapalı cisimler olsun ve $k$ ortak a
 $B$ ve $B'$ sırasıyla $L/k$ ve $L'/k$ genişlemelerinin aşkınlık tabanları olsun ve $\beta \colon B \to B'$ bir birebir örten dönüşüm olsun. $B$ ve $B'$ cebirsel bağımsız olduğundan, @def:aclo-independent sonrasındaki tartışmadaki gibi $\beta$, bir $\sigma \colon k(B) \to k(B')$ izomorfizmasına genişler. $L$, $k(B)$ üzerinde cebirsel ve cebirsel kapalıdır, dolayısıyla $k(B)$'nin bir cebirsel kapanışıdır. Aynı biçimde $L'$, $k(B')$'nin ve $\sigma$ aracılığıyla $k(B)$'nin bir cebirsel kapanışıdır. @thm:aclo-uniqueness gereğince $\sigma$, bir $L \to L'$ izomorfizmasına genişler.
 :::
 
-$\mathbb{C}$ için $\mathbb{Q}$ üzerindeki aşkınlık derecesi, $\mathbb{R}$'nin kardinalitesidir. Bir $B$ aşkınlık tabanı sayılabilir olamaz: o zaman $\mathbb{Q}(B)$ sayılabilir olurdu ve @prop:aclo-countable ispatı gereğince onun üzerinde cebirsel elemanlar da sayılabilir olurdu. $\mathbb{Q}(B)$'nin $\mathbb{C}$ içindeki cebirsel kapanışı bütün $\mathbb{C}$'dir, dolayısıyla $B$ sayılamazdır. Aynı türden daha keskin bir sayım $|B| = |\mathbb{R}|$ verir.
+$\mathbb{C}$ için $\mathbb{Q}$ üzerindeki aşkınlık derecesi, $\mathbb{R}$'nin kardinalitesidir. Bir $B$ aşkınlık tabanı sayılabilir olamaz: o zaman $\mathbb{Q}(B)$ sayılabilir olurdu ve @prop:aclo-countable ispatı gereğince onun üzerinde cebirsel elemanlar da sayılabilir olurdu, ama bu elemanlar $\mathbb{C}$'nin tamamıdır. Aynı türden daha keskin bir sayım $|B| = |\mathbb{R}|$ verir.
 
 ::: example ex:aclo-automorphisms-c (Karmaşık sayıların vahşi otomorfizmaları)
 $\{\pi\}$'yi $\mathbb{C}/\mathbb{Q}$ genişlemesinin bir $B$ aşkınlık tabanına, $\{e\}$'yi bir $B'$ tabanına genişletin. $B \setminus \{\pi\}$ ve $B' \setminus \{e\}$ kümelerinin ikisinin de kardinalitesi $\mathbb{R}$'ninkine eşittir, dolayısıyla $\pi$'yi $e$'ye gönderen bir $B \to B'$ birebir örten dönüşümü vardır. @prop:aclo-closed-isomorphic ispatı bunu, $\sigma(\pi) = e$ olan bir $\sigma$ otomorfizmasına dönüştürür. Böyle bir $\sigma$ sürekli değildir, çünkü $\mathbb{C}$'nin sürekli otomorfizmaları yalnızca birim dönüşüm ve karmaşık eşlenik almadır ve ikisi de $\pi$'yi sabit bırakır. Böyle bir $\sigma$ ancak Zorn lemması sayesinde vardır ve kimse onu açıkça yazamaz.

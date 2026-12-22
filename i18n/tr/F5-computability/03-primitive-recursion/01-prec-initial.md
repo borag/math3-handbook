@@ -1,7 +1,7 @@
 ---
 title: "Başlangıç fonksiyonları ve bileşke"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "c743c708"
+source_hash: "2daa2df4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F5-computability/03-primitive-recursion/solutions.md
-source_hash: "e6a11ec6"
+source_hash: "b87e470c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ $2n^2 + 7n + 5$ formülü $n = 0$ için $5$'tir ve $n$'den $n + 1$'e $2(2n + 1) 
 :::
 
 ::: solution exr:prec-loop-depth-one
-Şunu gösteriyoruz: derinliği en çok $1$ olan her $P$ programı için bir $c_P \ge 1$ vardır ve $P$ başlarken her yazmaç en çok $B \ge 1$ ise bittiğinde her yazmaç en çok $c_P B$'dir. $R_i \leftarrow 0$ ve $R_i \leftarrow R_j$ için $c = 1$. $R_i \leftarrow R_i + 1$ için $B + 1 \le 2B$, yani $c = 2$. Bir komut listesi için sabitleri çarpın. Derinliği $0$ olan $Q$ ve $q$ komutlu bir $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$ döngüsü için: bir tur en büyük yazmacı en çok $q$ artırır, çünkü yalnızca artırmalar yükseltir ve bir kopyalama onu aşmaz. Döngü en çok $B$ tur yapar, bu yüzden sonunda her yazmaç en çok $B + qB$'dir ve $c = 1 + q$.
+Derinliği en çok $1$ olan her $P$ programı için şu özelliği taşıyan bir $c_P \ge 1$ sabiti olduğunu gösteriyoruz. Başlangıçta her yazmaç en çok $B \ge 1$ ise bitişte her yazmaç en çok $c_P B$'dir. $R_i \leftarrow 0$ ve $R_i \leftarrow R_j$ için $c = 1$. $R_i \leftarrow R_i + 1$ için $B + 1 \le 2B$, yani $c = 2$. Bir komut listesi için sabitleri çarpın. Derinliği $0$ olan $Q$ ve $q$ komutlu bir $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$ döngüsü için: bir tur en büyük yazmacı en çok $q$ artırır, çünkü yalnızca artırmalar yükseltir ve bir kopyalama onu aşmaz. Döngü en çok $B$ tur yapar, bu yüzden sonunda her yazmaç en çok $B + qB$'dir ve $c = 1 + q$.
 
 Başlangıçta yazmaçlar $x_1, \dots, x_k$ ve sıfırları tutar, hepsi en çok $B = \max x + 1$'dir. Yani $f(x) \le c_P (\max x + 1)$. Derinliği $1$ olan bir program $x \cdot y$'yi hesaplasaydı her $n$ için $n^2 \le c_P (n + 1)$ olurdu. Bu $n = c_P + 1$ için bozulur, çünkü orada $n^2 = c_P n + n > c_P n + c_P$.
 :::
@@ -133,12 +133,12 @@ Sol taraf geçerliyse, 2. madde gereğince çalışma $K(m, v)$ adım içinde $v
 
 ::: solution exr:prec-ackermann1928
 1. Makale $\varphi(a, b, 0) = a + b$, $\varphi(a, 0, 1) = 0$, $\varphi(a, 0, 2) = 1$, $n \ge 3$ için $\varphi(a, 0, n) = a$ ve $\varphi(a, b + 1, n + 1) = \varphi(a, \varphi(a, b, n + 1), n)$ tanımlar. $1$. düzey, $0$'dan başlayarak önceki değere $a$ ekler, yani $\varphi(a, b, 1) = a \cdot b$. $2$. düzey, $1$'den başlayarak $a$ ile çarpar, yani $\varphi(a, b, 2) = a^b$. $3$. düzey, $a$'dan başlayarak $a$'yı önceki değerin kuvvetine yükseltir, yani $\varphi(a, b, 3)$, $b + 1$ tane $a$'dan oluşan bir kuleye eşittir.
-2. Özetle, Ackermann bu bölümdeki özyinelemelerle kurulan her fonksiyonun, tanımı üzerinden tümevarımla, $\varphi$'nin sabit bir düzeyiyle sınırlandığını ve $\varphi$'nin kendisinin sınırlanmadığını gösterir, çünkü onun düzeyi bir argümandır. Bu, $A$'nın satırlarının yerine $\varphi$'nin düzeyleri konmuş hâliyle @thm:prec-ackermann-dominates planıdır.
+2. Özetle, Ackermann bu bölümdeki özyinelemelerle kurulan her fonksiyonun, tanımı üzerinden tümevarımla, $\varphi$'nin sabit bir düzeyiyle sınırlandığını gösterir. $\varphi$ fonksiyonunun kendisi böyle sınırlanmaz, çünkü onun düzeyi bir argümandır. Bu, $A$'nın satırlarının yerine $\varphi$'nin düzeyleri konmuş hâliyle @thm:prec-ackermann-dominates planıdır.
 :::
 
 ::: solution exr:prec-peter1935
-1. Péter satırları $\varphi_m$ fonksiyonları olarak yazar ve $\varphi_0(n) = 2n + 1$ ile başlar; $\varphi_{m + 1}(0) = \varphi_m(1)$ ve $\varphi_{m + 1}(n + 1) = \varphi_m(\varphi_{m + 1}(n))$ [@peter1935, s. 56]. Robinson son iki denklemi korur, satırları iki argümanlı tek bir fonksiyon olarak yazar ve ilk satırı $A(0, n) = n + 1$ ile değiştirir [@robinson1948]. Bu seçimlerle her satır, @eq:prec-ackermann-iterate içindeki gibi, bir öncekinin $1$'den başlayan yinelemesidir; $1$. ve $2$. satırlar $n + 2$ ve $2n + 3$ çıkar ve @sec:prec-ackermann ispatları yalnızca üç denkleme ihtiyaç duyar.
-2. Bir köşegen yöntemi, ilkel özyinelemeli fonksiyonların bir listesini ve $e$. fonksiyonu $x$'te hesaplamanın bir yolunu ister. @thm:prec-diagonal listeyi terimlerin kodlarından alır ve bir yığınlı programla hesaplar. Péter, 1936'daki hesaplanabilirlik tanımlarından önce yazdı, bu yüzden bir programa başvuramazdı: köşegen fonksiyonunun, ilkel özyinelemeden daha genel türde bir özyinelemenin denklemleriyle verildiğini göstermesi gerekti. Fikir aynıdır: $e$. fonksiyonun $e$. değerini değiştirmek.
+1. Péter satırları $\varphi_m$ fonksiyonları olarak yazar ve $\varphi_0(n) = 2n + 1$ ile başlar; $\varphi_{m + 1}(0) = \varphi_m(1)$ ve $\varphi_{m + 1}(n + 1) = \varphi_m(\varphi_{m + 1}(n))$ [@peter1935, s. 56]. Robinson son iki denklemi korur, satırları iki argümanlı tek bir fonksiyon olarak yazar ve ilk satırı $A(0, n) = n + 1$ ile değiştirir [@robinson1948]. Bu seçimlerle her satır, @eq:prec-ackermann-iterate içindeki gibi, bir öncekinin $1$'den başlayan yinelemesidir. $1$. ve $2$. satırlar $n + 2$ ve $2n + 3$ çıkar ve @sec:prec-ackermann ispatları yalnızca üç denkleme ihtiyaç duyar.
+2. Bir köşegen yöntemi, ilkel özyinelemeli fonksiyonların bir listesini ve $e$. fonksiyonu $x$'te hesaplamanın bir yolunu ister. @thm:prec-diagonal listeyi terimlerin kodlarından alır ve bir yığınlı programla hesaplar. Péter, 1936'daki hesaplanabilirlik tanımlarından önce yazdı, bu yüzden bir programa başvuramazdı. Köşegen fonksiyonunun, ilkel özyinelemeden daha genel türde bir özyinelemenin denklemleriyle verildiğini göstermesi gerekti. Fikir aynıdır: $e$. fonksiyonun $e$. değerini değiştirmek.
 :::
 
 ::: solution exr:prec-compute

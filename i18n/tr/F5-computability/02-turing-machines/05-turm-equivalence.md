@@ -1,7 +1,7 @@
 ---
 title: Turing makineleri ve yazmaç makineleri
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "01ecad57"
+source_hash: "c8d74781"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,9 +20,9 @@ $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ ve $R_3 = 1$ yazmaçlarının şerit üzerinde, 
 
 ::: algorithm alg:turm-from-regm (Bir yazmaç programını bir Turing makinesine derlemek)
 1. girdi: $k$ argümanlı fonksiyonlar için, $R_0, \dots, R_m$ yazmaçlarını kullanan bir $P = I_1, \dots, I_n$ programı
-2. hazırlık: $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$ üzerinde, bloklar arasındaki ve son bloktan sonraki her boşluğa $\#$ yazın; $R_{k + 1}, \dots, R_m$ yazmaçları için $\#$ ekleyin; geri yürüyüp solda $\#\$$ yazın, bu $R_0$ yazmacının boş bloğudur; $\$$ işaretinin sağındaki hücrede $I_1$ komutunun durumuna girin
-3. $\mathrm{inc}(r)$: $r$ ayırıcıyı geçin; $R_r$ bloğunun ilk hücresine $1$ yazın ve şeridin geri kalanını bir hücre sağa kaydırın, bunu yaparken durumda bir simge taşıyın; $\$$ işaretine geri yürüyün ve sonraki komutun durumuna girin
-4. $\mathrm{dec}(r, j)$: $r$ ayırıcıyı geçin; $\#$ görürseniz blok boştur, geri yürüyün ve $I_j$ komutunun durumuna girin; $1$ görürseniz ona $X$ işareti koyun, $\$$ işaretine geri yürüyün, şeridi $\$$ ile işaret arasında bir hücre sağa kaydırın, bu $1$'i siler, ve sonraki komutun durumuna girin
+2. hazırlık: $1^{x_1} \sqcup \cdots \sqcup 1^{x_k}$ üzerinde, bloklar arasındaki ve son bloktan sonraki her boşluğa $\#$ yazın. $R_{k + 1}, \dots, R_m$ yazmaçları için $\#$ ekleyin. Geri yürüyüp solda $\#\$$ yazın, bu $R_0$ yazmacının boş bloğudur; $\$$ işaretinin sağındaki hücrede $I_1$ komutunun durumuna girin
+3. $\mathrm{inc}(r)$: $r$ ayırıcıyı geçin; $R_r$ bloğunun ilk hücresine $1$ yazın ve şeridin geri kalanını bir hücre sağa kaydırın, bunu yaparken durumda bir simge taşıyın. $\$$ işaretine geri yürüyün ve sonraki komutun durumuna girin
+4. $\mathrm{dec}(r, j)$: $r$ ayırıcıyı geçin. $\#$ görürseniz blok boştur, geri yürüyün ve $I_j$ komutunun durumuna girin. $1$ görürseniz ona $X$ işareti koyun ve $\$$ işaretine geri yürüyün. Şeridi $\$$ ile işaret arasında bir hücre sağa kaydırın, bu $1$'i siler, ve sonraki komutun durumuna girin
 5. $\mathrm{halt}$ ya da $1, \dots, n$ dışında bir numara: $R_0$ bloğu dışındaki her bloğu silin, $\$$ işaretini ve ayırıcıları silin ve $R_0$ bloğunun ilk $1$ hücresinde durun
 :::
 
@@ -63,7 +63,7 @@ Bir makro program yazarız ve @prop:rgm-macro bunu bir programa çevirir. Progra
 2. *Bir adım.* Her $q$ durumu için bir satır bloğu vardır. Blok $a = R \bmod d$ değerini hesaplar ve $a$'nın $0, 1, \dots, d - 1$ ile test edilmesiyle $(q, a)$ ikilisinin bloğuna gider. $\delta(q, a) = (b, D, p)$ ise bu blok, $b$ ve $D$ için @eq:turm-move-numbers hesabını yapar ve $p$ durumunun bloğuna gider. $\delta(q, a)$ tanımsızsa çıktıya gider.
 3. *Çıktı.* $M$, kafadan itibaren $1^y$ ile ve diğer her hücre boş olarak durduğunda, $R$'nin basamakları $y$ tane birdir ve sonra sıfırlardır. Program, $R$'nin en düşük basamaklarındaki $1$'leri, her seferinde $d$'ye bölerek sayar ve $R_0$ içinde $y$ ile durur.
 
-$t$ üzerinden tümevarımla, program bir durumun bloğuna toplamda $(t+1)$-inci kez girdiğinde, $L$ ve $R$, $M$'nin $t$ adım sonraki şeridinin iki yarısıdır ve bu durum $M$'nin durumudur. Bu yüzden program ancak ve ancak $M$ duruyorsa durur ve $R_0$ içinde $f(x_1, \dots, x_k)$ bulunur.
+Programın bir durumun bloğuna toplamda $(t+1)$-inci kez girdiği anı ele alın. $t$ üzerinden tümevarımla, o anda $L$ ve $R$, $M$'nin $t$ adım sonraki şeridinin iki yarısıdır ve bu durum $M$'nin durumudur. Bu yüzden program ancak ve ancak $M$ duruyorsa durur ve $R_0$ içinde $f(x_1, \dots, x_k)$ bulunur.
 :::
 
 ::: theorem thm:turm-equivalence (Turing makineleri ile yazmaç makineleri uyuşur)

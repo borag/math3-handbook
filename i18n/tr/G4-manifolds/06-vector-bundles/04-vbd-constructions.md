@@ -1,12 +1,12 @@
 ---
 title: Eski demetlerden yeni demetler
 source: content/G4-manifolds/06-vector-bundles/04-vbd-constructions.md
-source_hash: "bd7c1f0a"
+source_hash: "49966683"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Doğrusal cebir, eski vektör uzaylarından yeni vektör uzayları kurar: toplamlar, dualler, tensör çarpımları ve doğrusal dönüşümler uzayları. Bu işlemlerin her biri demetlerde de lif lif çalışır. Tarif hep aynıdır. İşlemi her life ve geçiş fonksiyonlarına uygularız, pürüzsüz yapıyı da @thm:vbd-cocycle verir.
+Doğrusal cebir, eski vektör uzaylarından yeni vektör uzayları kurar: toplamlar, dualler, tensör çarpımları ve doğrusal dönüşümler uzayları. Bu işlemlerin her biri demetlerde de çalışır. İşlemi her life ve geçiş fonksiyonlarına uygularız, pürüzsüz yapıyı da @thm:vbd-cocycle verir.
 
 ## Altdemetler
 
@@ -25,13 +25,13 @@ $E$ ve $F$, $M$ üzerinde rankları $k$ ve $l$ olan vektör demetleri olsun. Bun
 $$ \begin{pmatrix} g_{\alpha\beta} & 0 \\ 0 & h_{\alpha\beta} \end{pmatrix} . $$ {#eq:vbd-sum-transition}
 :::
 
-Blok matrisler @eq:vbd-cocycle koşulunu sağlar, çünkü her blok sağlar. Bu yüzden @thm:vbd-cocycle uygulanır. İki demet için her zaman tek bir örtü kullanabiliriz: iki örtünün $U_\alpha \cap V_\beta$ kesişimlerini alın. $\Phi_\alpha \oplus \Psi_\alpha$ aşikârlaştırmaları $E_p \oplus F_p$ ile $\mathbb{R}^k \times \mathbb{R}^l$ uzayını özdeşleştirir ve geçiş fonksiyonları @eq:vbd-sum-transition olur. Ad, küre demetlerinin incelenmesini 1935'te başlatan Whitney'i anımsatır.
+Blok matrisler @eq:vbd-cocycle koşulunu sağlar, çünkü her blok sağlar. Bu yüzden @thm:vbd-cocycle uygulanır. İki demet için her zaman tek bir örtü kullanabiliriz: iki örtünün $U_\alpha \cap V_\beta$ kesişimlerini alın. $\Phi_\alpha \oplus \Psi_\alpha$ aşikârlaştırmaları $E_p \oplus F_p$ ile $\mathbb{R}^k \times \mathbb{R}^l$ uzayını özdeşleştirir ve geçiş fonksiyonları @eq:vbd-sum-transition olur.
 
 ::: example ex:vbd-sum-tangent-normal (Teğet artı normal)
 $\nu$, $S^2 \times \mathbb{R}^3$'ün $\{ (p, cp) : p \in S^2, c \in \mathbb{R} \}$ doğru altdemeti olsun. Her $\mathbb{R}^3$ lifi, $T_pS^2 \oplus \mathbb{R}p$ ortogonal toplamıdır. Yani $S^2 \times \mathbb{R}^3$, $TS^2$ ile $\nu$'nün Whitney toplamıdır. $\nu$ doğru demeti aşikârdır, $p \mapsto (p, p)$ onun bir global çatısıdır.
 :::
 
-Şaşırtıcı olan şu sonuçtur. Aşikâr olmayan bir demete aşikâr bir demet eklediğimizde demet aşikâr olabilir.
+Aşikâr olmayan bir demete aşikâr bir demet eklediğimizde demet aşikâr olabilir.
 
 ::: proposition prop:vbd-ts2-sum (S^2'nin teğet demeti artı bir doğru)
 Şu dönüşüm
@@ -57,7 +57,7 @@ $E$ ile $F$'nin aynı örtüdeki geçiş fonksiyonları $g_{\alpha\beta}$ ve $h_
 2. $E \otimes F$ tensör çarpımı demetinin lifleri, liflerin [[tensor-product|tensör çarpımı]] olan $E_p \otimes F_p$'dir. Geçiş fonksiyonları $g_{\alpha\beta} \otimes h_{\alpha\beta}$, yani Kronecker çarpımlarıdır.
 3. $\mathrm{Hom}(E, F)$ demetinin lifleri $\mathrm{Hom}(E_p, F_p)$'dir. Geçiş fonksiyonları $l \times k$ boyutlu bir $A$ matrisini $h_{\alpha\beta} A g_{\alpha\beta}^{-1}$'e gönderir.
 
-Bu ailelerin her biri bir koçevrimdir, çünkü işlem çarpımlara uyar: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$ ve $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. Kotanjant demet, teğet demetin dualidir: $T^*M = (TM)^*$. $TM$'nin @eq:tgt-change-components geçiş fonksiyonlarıyla $(g^{-1})^{\mathsf T}$ kuralı, bir kovektörün bileşenlerinin değişimini verir. Her zamanki $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$ izomorfizması bir tabana bağlı değildir, bu yüzden $E^* \otimes F \cong \mathrm{Hom}(E, F)$ izomorfizmasını verir. $\mathrm{Hom}(E, F)$'nin bir kesiti, birim dönüşüm üzerinde bir $E \to F$ demet homomorfizmasıdır. Bölüm 7 bu yapıları $M$'nin tensör demetlerini oluşturmak için kullanır.
+Bu ailelerin her biri bir koçevrimdir, çünkü işlem çarpımlara uyar: $(g g')^{-1 \mathsf T} = g^{-1 \mathsf T} g'^{-1 \mathsf T}$ ve $(g \otimes h)(g' \otimes h') = gg' \otimes hh'$. Kotanjant demet, teğet demetin dualidir: $T^*M = (TM)^*$. $TM$'nin @eq:tgt-change-components geçiş fonksiyonlarıyla $(g^{-1})^{\mathsf T}$ kuralı, bir kovektörün bileşenlerinin değişimini verir. Her zamanki $V^* \otimes W \to \mathrm{Hom}(V, W)$, $\lambda \otimes w \mapsto \lambda(\cdot) w$ izomorfizması bir tabana bağlı değildir, bu yüzden $E^* \otimes F \cong \mathrm{Hom}(E, F)$ izomorfizmasını verir. $\mathrm{Hom}(E, F)$'nin bir kesiti, birim dönüşüm üzerinde bir $E \to F$ demet homomorfizmasıdır.
 
 Doğru demetlerinde geçiş fonksiyonları sıfırdan farklı sayılardır ve çarpımları değişmelidir. O zaman $L \otimes L'$ demetinin geçiş fonksiyonları $g_{\alpha\beta} h_{\alpha\beta}$, $L^*$ demetinin geçiş fonksiyonları $1/g_{\alpha\beta}$ olur. Möbius şeridi için $g_{12} = \pm 1$ olduğundan $E_1 \otimes E_1$ demetinin geçiş fonksiyonu $1$'dir ve demet aşikârdır (@exr:vbd-line-bundles).
 

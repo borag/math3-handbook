@@ -1,20 +1,20 @@
 ---
 title: Cebirsel kapanış ve aşkınlık tabanları
 source: content/A5-galois-theory/11-algebraic-closure/index.md
-source_hash: "000efbd7"
+source_hash: "059a2870"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{C}$ üzerindeki her polinomun $\mathbb{C}$ içinde bir kökü vardır. Bu bölüm aynı özelliği herhangi bir $K$ cismi üzerinde arar. $K$ üzerinde cebirsel olan ve içinde her polinomun bir kökü bulunan bir $\overline{K}$ cismi kurar. Sonra $\overline{K}$ cisminin $K$ üzerinde bir izomorfizma farkıyla tek olduğunu gösterir. $\mathbb{Q}$ için cevap cebirsel sayıların $\overline{\mathbb{Q}}$ cismidir, $\mathbb{F}_p$ için ise $\mathbb{F}_{p^{n!}}$ sonlu cisimlerinin birleşimidir.
+$\mathbb{C}$ üzerindeki her polinomun $\mathbb{C}$ içinde bir kökü vardır. Bu bölüm, herhangi bir $K$ cismi için, $K$ üzerinde cebirsel olan ve içinde her polinomun bir kökü bulunan bir $\overline{K}$ cismi kurar ve bu cismin $K$ üzerinde bir izomorfizma farkıyla tek olduğunu gösterir. $\mathbb{Q}$ için bu, cebirsel sayıların $\overline{\mathbb{Q}}$ cismidir, $\mathbb{F}_p$ için ise $\mathbb{F}_{p^{n!}}$ sonlu cisimlerinin birleşimidir.
 
-$\overline{\mathbb{Q}}$ cismi sayılabilirdir, $\mathbb{R}$ ise değildir. Bu yüzden gerçek sayıların çoğu cebirsel değildir. @fig:aclo-opening içindeki resim, derecesi en çok 3 olan ve katsayılarının mutlak değeri en çok 2 olan tam sayı katsayılı polinomların gerçek köklerini gösterir. Bu köklerin sayısı 187'dir. $\sum_k 10^{-k!} = 0.110001000\dots$ sayısı paydaları küçük kesirlere, hiçbir cebirsel sayının olamayacağı kadar yakındır. Liouville 1844'te bunu kullanarak aşkın olduğu ispatlanan ilk sayıları verdi.
+$\overline{\mathbb{Q}}$ cismi sayılabilirdir, $\mathbb{R}$ ise değildir. Bu yüzden gerçek sayıların çoğu cebirsel değildir. @fig:aclo-opening, 187 gerçek cebirsel sayıyı gösterir. $\sum_k 10^{-k!} = 0.110001000\dots$ sayısı paydaları küçük kesirlere, hiçbir cebirsel sayının olamayacağı kadar yakındır ve Liouville 1844'te bunu kullanarak aşkın olduğu ispatlanan ilk sayıları verdi.
 
 ::: figure fig:aclo-opening {fig=a5-aclo-opening width=0.95}
 Derecesi en çok 3 olan ve her katsayısı $\{-2, \dots, 2\}$ kümesinde olan tam sayı katsayılı polinomların 187 gerçek kökü. Hepsi $-3$ ile $3$ arasındadır. Her işaretin yüksekliği, kökün $\mathbb{Q}$ üzerindeki derecesidir. Liouville'in $\sum_k 10^{-k!}$ sayısı, $e$ ve $\pi$ işaretlenmiştir. Üçü de aşkındır.
 :::
 
-Bölümün ikinci yarısı bir genişlemenin cebirsellikten ne kadar uzak olduğunu ölçer. $t_1, \dots, t_n$ elemanları, $K(x_1, \dots, x_n)$ cisminin değişkenleri gibi hiçbir polinom denklemini sağlamadığında cebirsel bağımsızdır. Bu tür elemanların maksimal bir kümesi bir aşkınlık tabanıdır ve bütün aşkınlık tabanlarının büyüklüğü aynıdır: aşkınlık derecesi. İspatlar A1'deki doğrusal cebiri izler; “germesinde” yerine “üzerinde cebirsel” gelir. Bölüm Lüroth teoremiyle biter: $K$ ile $K(t)$ arasında kalan ve ikisinden de farklı olan her cisim yine $K(u)$ biçimindedir. $x^2 + y^2 = 1$ çemberi, $t = y/(1 + x)$ parametresiyle buna bir örnektir.
+Bölümün ikinci yarısı bir genişlemenin cebirsellikten ne kadar uzak olduğunu ölçer. $t_1, \dots, t_n$ elemanları, hiçbir polinom denklemini sağlamadığında cebirsel bağımsızdır. Bu tür elemanların maksimal bir kümesi bir aşkınlık tabanıdır ve bütün aşkınlık tabanlarının büyüklüğü aynıdır: aşkınlık derecesi. İspatlar A1'deki doğrusal cebiri izler; “germesinde” yerine “üzerinde cebirsel” gelir. Bölüm Lüroth teoremiyle biter: $K$ ile $K(t)$ arasında kalan ve ikisinden de farklı olan her cisim yine $K(u)$ biçimindedir.
 
 ## Hedefler
 

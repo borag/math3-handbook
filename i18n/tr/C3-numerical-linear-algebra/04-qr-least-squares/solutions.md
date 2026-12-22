@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C3-numerical-linear-algebra/04-qr-least-squares/solutions.md
-source_hash: "a078ef93"
+source_hash: "ccdd189e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ $K_\alpha (y, z) = 0$ olsun, yani $\alpha y + A z = 0$ ve $A^{\mathsf T} y = 0$.
 :::
 
 ::: solution exr:qrl-lean-rotation
-`Matrix.mem_orthogonalGroup_iff` sonrasında hedef $A \cdot \operatorname{star} A = 1$ olur. `ext` ve `fin_cases` taktikleri onu dört elemana böler; `Matrix.mul_apply` ve `Fin.sum_univ_two` ile `simp`, her elemanı iki çarpımın toplamı olarak yazar; $\mathbb{R}$ üzerinde bir sayının yıldızı sayının kendisidir. Elemanlar $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ ve $s^{2} + c^{2} = 1$'dir. Köşegen olanlar varsayımdan `linear_combination h` ile, köşegen dışındakiler `ring` ile çıkar.
+`Matrix.mem_orthogonalGroup_iff` sonrasında hedef $A \cdot \operatorname{star} A = 1$ olur. `ext` ve `fin_cases` taktikleri onu dört elemana böler; `Matrix.mul_apply` ve `Fin.sum_univ_two` ile `simp`, her elemanı iki çarpımın toplamı olarak yazar. $\mathbb{R}$ üzerinde bir sayının yıldızı sayının kendisidir. Elemanlar $c^{2} + s^{2} = 1$, $c s - s c = 0$, $s c - c s = 0$ ve $s^{2} + c^{2} = 1$'dir. Köşegen olanlar varsayımdan `linear_combination h` ile, köşegen dışındakiler `ring` ile çıkar.
 
 ```lean
 import Mathlib

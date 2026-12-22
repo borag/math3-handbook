@@ -23,7 +23,7 @@ Büzülme dönüşümü, sabiti $1$'den küçük olan bir Lipschitz dönüşüm�
 Bir $D$ dairesi ve $f$ dönüşümü altındaki $f(D), \dots, f^5(D)$ görüntüleri. $f$, düzlemi orijin etrafında $40^\circ$ döndürür, $0.6$ çarpanıyla küçültür ve sonra $(1, 0.4)$ vektörüyle öteler. Yarıçaplar her adımda $0.6$ çarpanıyla küçülür ve daireler $f$'nin $p$ sabit noktasında toplanır.
 :::
 
-$f$'nin $n$ kopyasının bileşkesine $f^n$ yazarız; $f^0$ özdeşlik dönüşümüdür. Bir $x_0$ noktası için $x_n = f^n(x_0)$ dizisi, $x_0$'ın yinelemeler dizisidir ve $x_{n+1} = f(x_n)$ olur.
+$f$'nin $n$ kopyasının bileşkesine $f^n$ yazarız; $f^0$ birim dönüşümdür. Bir $x_0$ noktası için $x_n = f^n(x_0)$ dizisi, $x_0$'ın yinelemeler dizisidir ve $x_{n+1} = f(x_n)$ olur.
 
 ::: theorem thm:cmap-banach (Banach sabit nokta teoremi)
 $(X, d)$ boş olmayan tam bir metrik uzay olsun ve $f \colon X \to X$, $L$ sabitli bir büzülme dönüşümü olsun. O zaman:

@@ -1,7 +1,7 @@
 ---
 title: "Bir köşegen yöntemi"
 source: content/F5-computability/03-primitive-recursion/07-prec-diagonal.md
-source_hash: "81286a12"
+source_hash: "06276df5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bir kod elemanlarını belirlediği için farklı terimlerin kodları farklıdı
 $$ [\operatorname{zero}] = 1, \quad [\operatorname{succ}] = 2, \quad [\operatorname{proj}^1_1] = 76, \quad [\operatorname{zero} \circ \operatorname{zero}] = 88, $$
 ardından $\operatorname{succ} \circ \operatorname{zero}$, $\operatorname{zero} \circ \operatorname{succ}$ ve $\operatorname{succ} \circ \operatorname{succ}$ için $150$, $297$ ve $462$ gelir. Sekizinci terim $\operatorname{proj}^1_1 \circ \operatorname{zero}$ olup kodu $4\,769\,413$'tür. Kodlar bir terimin derinliğiyle hızla büyür: @prop:prec-arithmetic içindeki $\operatorname{add}$ teriminin kodu $196$ basamaklıdır.
 
-$f_0, f_1, f_2, \dots$ aritesi $1$ olan terimler olsun ve kodlarının sırasıyla dizilsin. $f_e$ ile terimin gösterdiği fonksiyonu da gösterin. Tek değişkenli her ilkel özyinelemeli fonksiyon bir $e$ için $f_e$'dir, hatta sonsuz çoklukta $e$ için, çünkü @def:prec-primitive-recursive gereğince aritesi $1$ olan bir $t$ terimi vardır ve $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ aynı fonksiyonun başka terimleridir.
+$f_0, f_1, f_2, \dots$ aritesi $1$ olan terimler olsun ve kodlarının sırasıyla dizilsin. $f_e$ ile terimin gösterdiği fonksiyonu da gösterin. Tek değişkenli her ilkel özyinelemeli fonksiyon bir $e$ için $f_e$'dir, hatta sonsuz çoklukta $e$ için. @def:prec-primitive-recursive gereğince aritesi $1$ olan bir $t$ terimi vardır ve $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ aynı fonksiyonun başka terimleridir.
 
 ::: theorem thm:prec-diagonal (Köşegen fonksiyonu)
 $d(e) = f_e(e) + 1$ fonksiyonu tamdır ve hesaplanabilirdir, ama ilkel özyinelemeli değildir.

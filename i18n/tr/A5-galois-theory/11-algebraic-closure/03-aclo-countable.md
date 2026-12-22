@@ -1,12 +1,12 @@
 ---
 title: Sayılabilir cebirsel sayılar ve Liouville teoremi
 source: content/A5-galois-theory/11-algebraic-closure/03-aclo-countable.md
-source_hash: "dcdc597d"
+source_hash: "be141ad4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Her karmaşık sayı cebirsel midir? Cantor 1874'te sayarak cevap verdi: cebirsel sayılar bir listeye dizilebilir, gerçek sayılar dizilemez. Otuz yıl önce Liouville, kesirlerin bazı sayılara çok hızlı yaklaştığını göstererek cebirsel olmayan somut sayılar bulmuştu. Bu kısım iki ispatı da verir.
+Her karmaşık sayı cebirsel midir? Cantor 1874'te sayarak cevap verdi: cebirsel sayılar bir listeye dizilebilir, gerçek sayılar dizilemez. Otuz yıl önce Liouville cebirsel olmayan somut sayılar bulmuştu. Bu kısım iki ispatı da verir.
 
 ## Cebirsel sayıları saymak
 
@@ -14,7 +14,7 @@ Her karmaşık sayı cebirsel midir? Cantor 1874'te sayarak cevap verdi: cebirse
 Bir karmaşık sayı $\mathbb{Q}$ üzerinde cebirsel değilse, yani rasyonel katsayılı sıfırdan farklı hiçbir polinomun kökü değilse bu sayıya **aşkın sayı** (transcendental number) denir.
 :::
 
-Bu, bir [[transcendental-element|aşkın eleman]] için $K = \mathbb{Q}$, $L = \mathbb{C}$ durumudur (@def:fext-algebraic). Karmaşık aşkın sayılar $\mathbb{C} \setminus \overline{\mathbb{Q}}$ kümesini oluşturur.
+Bu, bir [[transcendental-element|aşkın eleman]] için $K = \mathbb{Q}$, $L = \mathbb{C}$ durumudur (@def:fext-algebraic).
 
 ::: proposition prop:aclo-countable (Cebirsel sayılar sayılabilirdir)
 $\overline{\mathbb{Q}}$ cismi sayılabilirdir. Bu yüzden gerçek aşkın sayıların kümesi sayılamazdır ve özellikle boş değildir.
@@ -26,7 +26,7 @@ Paydaları eşitleyerek her cebirsel sayının, tam sayı katsayılı sıfırdan
 $\mathbb{R}$ kümesi sayılamazdır (@ex:card-reals-uncountable) ve $\mathbb{R} \cap \overline{\mathbb{Q}}$ ile gerçek aşkın sayıların birleşimidir. İkisi de sayılabilir olsaydı $\mathbb{R}$ sayılabilir olurdu. O hâlde gerçek aşkın sayılar sayılamaz bir küme oluşturur.
 :::
 
-Bu ispat bir varlık ispatıdır. Tek bir aşkın sayının bile adını vermez. Ama bir inşaya dönüştürülebilir. Tam sayı katsayılı bir polinomun yüksekliği, katsayılarının mutlak değerlerinin en büyüğüdür. Gerçek cebirsel sayıları polinomlarının yüksekliğine göre listeleyin, sonra Cantor'un köşegen yönteminde olduğu gibi (@thm:cantor-diagonal) $k$'inci sayıdan $k$'inci ondalık basamakta farklı olan bir gerçek sayı kurun. Liste, aşağıdaki algoritmayla etkin biçimde elde edilir.
+Bu ispat hiçbir aşkın sayının adını vermez, ama bir inşaya dönüştürülebilir. Tam sayı katsayılı bir polinomun yüksekliği, katsayılarının mutlak değerlerinin en büyüğüdür. Gerçek cebirsel sayıları polinomlarının yüksekliğine göre listeleyin ve Cantor'un köşegen yönteminde olduğu gibi (@thm:cantor-diagonal) $k$'inci sayıdan $k$'inci ondalık basamakta farklı olan bir gerçek sayı kurun. Listeyi aşağıdaki algoritma oluşturur.
 
 ::: algorithm alg:aclo-enumerate (Gerçek cebirsel sayıların listelenmesi)
 1. $h = 1, 2, 3, \dots$ için:
@@ -88,7 +88,7 @@ func AlgebraicPoints(d, h int) []float64 {
 }
 ```
 
-Bu sayıların adedi hızla artar. Derecesi en çok 2 olan ve katsayıları $\{-1, 0, 1\}$ içinde olan polinomların 7 farklı gerçek kökü vardır: $0$, $\pm 1$, $\pm\varphi$ ve $\pm 1/\varphi$ ($\varphi = (1 + \sqrt 5)/2$). Derecesi en çok 3 ve katsayıları $\{-2, \dots, 2\}$ içinde olan polinomlar için 187 kök vardır. Bunlar @fig:aclo-opening içindeki noktalardır.
+Derecesi en çok 3 ve katsayıları $\{-2, \dots, 2\}$ içinde olan polinomların 187 gerçek kökü vardır. Bunlar @fig:aclo-opening içindeki noktalardır.
 
 @fig:aclo-diagonal içindeki resim, köşegen inşasını listenin 0 ile 1 arasındaki ilk sekiz sayısı üzerinde uygular.
 
@@ -98,7 +98,7 @@ Bu sayıların adedi hızla artar. Derecesi en çok 2 olan ve katsayıları $\{-
 
 ## Liouville teoremi
 
-Bir irrasyonel $\alpha$ sayısına $p/q$ kesirleriyle istediğimiz kadar yaklaşılabilir. Soru, paydası $q$ olan bir kesrin ne kadar yaklaşabileceğidir. $\sqrt 2$ için cevap şudur: yaklaşık $0.34/q^2$'den daha yakın olmaz ve ispatlanabilir biçimde $0.26/q^2$'den daha yakın olmaz. Nedeni cebirseldir: $p^2 - 2q^2$ sıfırdan farklı bir tam sayıdır, bu yüzden mutlak değeri en az 1'dir.
+Bir irrasyonel $\alpha$ sayısına $p/q$ kesirleriyle istediğimiz kadar yaklaşılabilir. Soru, paydası $q$ olan bir kesrin ne kadar yaklaşabileceğidir. $\sqrt 2$ için cevap cebirden gelir: $p^2 - 2q^2$ sıfırdan farklı bir tam sayıdır, bu yüzden mutlak değeri en az 1'dir.
 
 ::: example ex:aclo-sqrt2 (Kesirler 2'nin kareköküne ne kadar yaklaşır)
 $|\sqrt 2 - p/q| < 1$ olan bir $p/q$ kesri alın. Bu durumda
@@ -124,7 +124,7 @@ $$ \frac{1}{q^d} \leq |f(p/q)| = |f(p/q) - f(\alpha)| = |f'(\xi)|\,\Big|\frac pq
 sağlayan bir $\xi$ vardır. Böylece $|\alpha - p/q| \geq 1/(Mq^d) \geq c/q^d$.
 :::
 
-$\alpha = \sqrt 2$ için ispat $f = x^2 - 2$ ve $M = 2(\sqrt 2 + 1)$ kullanır, yani $c = 1/(2\sqrt 2 + 2) \approx 0.207$ olur. @ex:aclo-sqrt2 örneğindeki doğrudan yöntem daha iyi olan $0.261$ sabitini verir. Teorem en iyi sabiti aramaz. Önemli olan $d$ üssüdür.
+$\alpha = \sqrt 2$ için ispat $c = 1/(2\sqrt 2 + 2) \approx 0.207$ verir, @ex:aclo-sqrt2 ise $0.261$ verir. Önemli olan sabit değil, $d$ üssüdür.
 
 ## Liouville sayıları
 
@@ -150,7 +150,7 @@ $$ 0 < L - \frac{p_n}{q_n} < 2 \cdot 10^{-(n+1)!} = \frac{2}{q_n^{\,n+1}} . $$
 $m$ verilsin ve $n \geq m$ alın. $q_n \geq 10$ olduğundan $2/q_n^{n+1} < 1/q_n^n \leq 1/q_n^m$ elde ederiz. Demek ki $L$ bir Liouville sayısıdır ve @cor:aclo-liouville-transcendental gereğince aşkındır.
 :::
 
-Hatanın büyüklüğü kolayca okunur. $q_n^d\,|L - p_n/q_n|$ sayısı yaklaşık $10^{d \cdot n! - (n+1)!}$ kadardır. $n = 3$ için üsler $d = 2, 3, 4$ değerlerinde $-12$, $-6$ ve $0$'dır. Yani $q_3^3|L - p_3/q_3| \approx 10^{-6}$ ve $n$ büyüdükçe $q_n^3|L - p_n/q_n|$ sayısı 0'a yakınsar. Böylece herhangi bir üçüncü dereceden irrasyonel sayının $c$ sabitinin altına düşer. Her $d$ için üs, $n$ büyüdükçe $-\infty$'a ıraksar. Bu yüzden hiçbir $d$ derecesi mümkün değildir (@fig:aclo-liouville).
+$q_n^d\,|L - p_n/q_n|$ sayısı yaklaşık $10^{d \cdot n! - (n+1)!}$ kadardır. $n = 3$ için üsler $d = 2, 3, 4$ değerlerinde $-12$, $-6$ ve $0$'dır. Her $d$ için üs, $n$ büyüdükçe $-\infty$'a ıraksar. Bu yüzden hiçbir $d$ derecesi mümkün değildir (@fig:aclo-liouville).
 
 ::: algorithm alg:aclo-liouville (Liouville sayısının kısmi toplamları ve hataları)
 1. $q \gets 10^{n!}$ ve $p \gets \sum_{k=1}^{n} 10^{n! - k!}$ olsun, böylece $p/q = \sum_{k=1}^{n} 10^{-k!}$ olur
@@ -190,7 +190,7 @@ Liouville teoremi, yalnızca az sayıda sayı için aşkınlığı ispatlayan bi
 
 ## e ve pi sayıları
 
-Hermite 1873'te $e$'nin aşkın olduğunu [@hermite1873], Lindemann 1882'de $\pi$'nin aşkın olduğunu [@lindemann1882] ispatladı. İki ispat da polinomların $e^{-x}$ ile çarpımlarının integrallerini kullanır. Sonuçları ispatsız veriyoruz. S16, ikincisini çemberin kareye dönüştürülemeyeceğini göstermek için kullandı (@thm:cns-lindemann).
+Hermite 1873'te $e$'nin aşkın olduğunu [@hermite1873], Lindemann 1882'de $\pi$'nin aşkın olduğunu [@lindemann1882] ispatladı. Sonuçları ispatsız veriyoruz. S16, ikincisini çemberin kareye dönüştürülemeyeceğini göstermek için kullandı (@thm:cns-lindemann).
 
 ::: proposition prop:aclo-hermite-lindemann (Hermite ve Lindemann) {lean="none: the proofs of Hermite and Lindemann are quoted for their consequences, and they need analysis beyond this volume"}
 $e$ ve $\pi$ sayıları aşkındır. Daha genel olarak, $\alpha \neq 0$ cebirsel ise $e^\alpha$ aşkındır.

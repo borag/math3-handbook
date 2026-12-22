@@ -98,7 +98,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mcont-lean
-İlk ifade, özdeşlik dönüşümünün ve bir sabitin sürekliliğini birleştirir. İkinci ve üçüncü ifade Mathlib lemmalarıdır. Sonuncusu sürekliliği `Metric.continuous_iff` ile yeniden yazar:
+İlk ifade, birim dönüşümün ve bir sabitin sürekliliğini birleştirir. İkinci ve üçüncü ifade Mathlib lemmalarıdır. Sonuncusu sürekliliği `Metric.continuous_iff` ile yeniden yazar:
 
 ```lean
 example {X : Type*} [MetricSpace X] (p : X) : Continuous fun x : X => dist x p :=

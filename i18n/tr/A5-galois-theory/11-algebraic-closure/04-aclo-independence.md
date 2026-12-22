@@ -1,7 +1,7 @@
 ---
 title: Cebirsel bağımsızlık
 source: content/A5-galois-theory/11-algebraic-closure/04-aclo-independence.md
-source_hash: "2ded3bcc"
+source_hash: "3f1f3603"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,8 +25,6 @@ Yani cebirsel bağımsız elemanlar tıpkı değişkenler gibi davranır. Tek bi
 4. $\mathbb{Q}(x, y)$ içindeki $x + y$ ve $xy$ elemanları bağımsızdır. Bunlar $(T - x)(T - y)$ polinomunun katsayılarıdır ve @exr:aclo-symmetric-independent bağımsızlıklarını aşkınlık derecelerini karşılaştırarak ispatlar.
 5. $\mathbb{Q}$ üzerinde, bir cebirsel sayı içeren her liste bağımlıdır: $\alpha$, $m$'nin kökü ise ve $x_i$, $\alpha$'nın değişkeni ise $f = m(x_i)$ sıfırdan farklıdır ve listede sıfırlanır. Yani $\sqrt 2$ ve $\pi$ bağımlıdır.
 :::
-
-$e$ ve $\pi$ sayılarının $\mathbb{Q}$ üzerinde cebirsel bağımsız olup olmadığı bilinmemektedir. $e + \pi$ sayısının irrasyonel olup olmadığı bile bilinmemektedir. Nesterenko 1996'da $\pi$ ve $e^\pi$'nin bağımsız olduğunu ispatladı, ama böyle sonuçlar enderdir.
 
 ## Bir eleman eklemek
 
@@ -71,7 +69,7 @@ $\mathbb{Q}(x, y)$ içinde $S = \{x, y\}$ ve $t = x^2 + y^2$ ile değişim lemma
 3. $t \in \operatorname{cl}(S)$ ise sonlu bir $S_0 \subseteq S$ için $t \in \operatorname{cl}(S_0)$ olur, çünkü bir polinomun katsayıları sonludur.
 4. @prop:aclo-exchange içindeki değişim özelliği.
 
-Bir vektör uzayındaki germenin de aynı dört özelliği vardır ve sonraki kısımdaki ispatlar yalnızca bunları kullanır. Bu yüzden sonraki kısım, bir vektör uzayının bütün tabanlarının aynı büyüklükte olduğunu gösteren ispatı (@thm:dimension-well-defined) aynı yöntemle izleyebilir.
+Bir vektör uzayındaki germenin de aynı dört özelliği vardır. Sonraki kısım yalnızca bunları kullanır ve bir vektör uzayının bütün tabanlarının aynı büyüklükte olduğunu gösteren ispatı (@thm:dimension-well-defined) izler.
 
 ::: check chk:aclo-independence
 1. $x^2$ ve $y^3$'ün $\mathbb{Q}(x, y)$ içinde cebirsel bağımsız olduğunu, $x^2$, $y^3$ ve $xy$'nin ise olmadığını gösterin.

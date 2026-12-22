@@ -1,7 +1,7 @@
 ---
 title: "Modellerin denkliği"
 source: content/F5-computability/04-partial-recursive/05-murec-equivalence.md
-source_hash: "79106d15"
+source_hash: "61bef5fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Kodların aşağıdaki fonksiyonları ilkel özyinelemelidir.
 4. Uzunluk, elemanlar ve $\operatorname{cons}$, @prop:prec-coding gereğince ilkel özyinelemelidir. $u$ ve $v$ listelerinin birleştirmesi $C(u, v, \operatorname{lh}(u))$'dur; burada $C(u, v, 0) = v$ ve $C(u, v, n + 1) = \operatorname{cons}(\operatorname{entry}(u, \operatorname{lh}(u) \mathbin{\dot -} n), C(u, v, n))$ olup $u$'nun elemanlarını sondan başa doğru $v$'nin önüne koyar. $u$'nun tersi $R(u, \operatorname{lh}(u))$'dur; burada $R(u, 0) = 0$ ve $R(u, n + 1) = \operatorname{cons}(\operatorname{entry}(u, n + 1), R(u, n))$ olur.
 :::
 
-Önermenin 2. maddesi, kod seçiminin neden önemli olmadığını gösterir: dizgiler üzerindeki bir fonksiyon, ancak ve ancak öbür kod için hesaplanabilirse bir kod için hesaplanabilirdir, çünkü iki kod iki yanda da ilkel özyinelemeli dönüşümlerle birbirinden ayrılır. Aynı akıl yürütme, birbirinden hesaplanabilen herhangi iki kod için de işler. Bir Turing makinesi kelimeler üzerinde doğrudan hesap yapar. Dizgiler üzerinde, kodlar üzerinde hesap yapmakla aynı fonksiyonları verir. Bu, @thm:turm-equivalence teoreminden ve bir kelimeyi kodunun birli gösterimine çeviren ve geri çeviren Turing makinelerinden çıkar. Böyle makineler Bölüm 2'nin yöntemleriyle kurulabilir ve cilt bu olguyu kullanmaz.
+Önermenin 2. maddesi, kod seçiminin neden önemli olmadığını gösterir. Dizgiler üzerindeki bir fonksiyon, ancak ve ancak öbür kod için hesaplanabilirse bir kod için hesaplanabilirdir, çünkü iki kod iki yanda da ilkel özyinelemeli dönüşümlerle birbirinden ayrılır. Aynı akıl yürütme, birbirinden hesaplanabilen herhangi iki kod için de işler. Bir Turing makinesi kelimeler üzerinde doğrudan hesap yapar. Dizgiler üzerinde, kodlar üzerinde hesap yapmakla aynı fonksiyonları verir. Bu, @thm:turm-equivalence teoreminden ve bir kelimeyi kodunun birli gösterimine çeviren ve geri çeviren Turing makinelerinden çıkar. Böyle makineler Bölüm 2'nin yöntemleriyle kurulabilir ve cilt bu olguyu kullanmaz.
 
 ::: check chk:murec-equivalence
 1. $\zeta(-3)$, $\zeta(3)$ değerlerini ve $8$ koduna sahip tam sayıyı hesaplayın.

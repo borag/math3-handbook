@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:lgp-su2-so3
 1. $q = \cos\frac{\pi}{4} + \sin\frac{\pi}{4} j$, $e_2$ etrafında $\pi/2$ dönmesini verir. $a = c = 1/\sqrt{2}$ ve $b = d = 0$ için @eq:lgp-rotation-matrix, satırları $(0, 0, 1)$, $(0, 1, 0)$, $(-1, 0, 0)$ olan matrisi verir; bu matris $e_1$'i $-e_3$'e ve $e_3$'ü $e_1$'e gönderir.
-2. $\pm\mathbf{n}$, $\mathbf{n}$ etrafında $\pi$ dönmesini, $\pm 1$ ise özdeşlik dönüşümünü verir.
+2. $\pm\mathbf{n}$, $\mathbf{n}$ etrafında $\pi$ dönmesini, $\pm 1$ ise birim dönüşümü verir.
 3. $\mathbf{n}^2 = -1$ olduğundan $\varphi \mapsto \cos\varphi + \sin\varphi \, \mathbf{n}$ eğrisi, $e^{i\varphi}$'de olduğu gibi, hız vektörü $\mathbf{n}$ olan ve $S^3$'te bulunan tek parametreli bir alt gruptur. Yani bu eğri $\exp(\varphi\mathbf{n})$'dir. @thm:lgp-su2-so3 teoreminin 2. maddesi ve @eq:lgp-rodrigues gereğince $\rho(\exp(\frac{\theta}{2}\mathbf{n})) = R(\mathbf{n}, \theta) = \exp(\theta\hat{\mathbf{n}})$ ve $d\rho_1(\frac{\theta}{2}\mathbf{n}) = \theta\hat{\mathbf{n}}$.
 :::
 
@@ -160,5 +160,5 @@ example : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => z⁻¹) :=
 example (w : Circle) : ContMDiff (𝓡 1) (𝓡 1) ω (fun z : Circle => w * z) :=
   contMDiff_const.mul contMDiff_id
 ```
-Örnek, bunu ispatlayan küreler dosyasından `inferInstance` ile bulunur. Ters almanın analitik olması, her Lie grubunda geçerli olan `contMDiff_inv` ile elde edilir. Bir sol öteleme, sabit bir dönüşümün ve özdeşlik dönüşümünün çarpımıdır, bu yüzden `ContMDiff.mul` uygulanır. Dosya Mathlib'e karşı kontrol edildi.
+Örnek, bunu ispatlayan küreler dosyasından `inferInstance` ile bulunur. Ters almanın analitik olması, her Lie grubunda geçerli olan `contMDiff_inv` ile elde edilir. Bir sol öteleme, sabit bir dönüşümün ve birim dönüşümün çarpımıdır, bu yüzden `ContMDiff.mul` uygulanır. Dosya Mathlib'e karşı kontrol edildi.
 :::

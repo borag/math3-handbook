@@ -1,7 +1,7 @@
 ---
 title: "Ackermann-Péter fonksiyonu"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "a52cb1ab"
+source_hash: "b85a6da8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ func AckStack(m, n int, show func([]int)) (value, steps, height int) {
 2. $A$ tanımı gereği tamdır. Bir yazmaç programı, tepesinde $a_k$ olan $a_1, \dots, a_k$ yığınını, @prop:prec-coding içindeki $\operatorname{code}(a_k, \dots, a_1)$ sayısı olarak, tepe önce gelecek biçimde tek bir yazmaçta tutabilir. O zaman çekmek $\operatorname{hd}$ ve $\operatorname{tl}$'dir, $a$ koymak $z \mapsto \operatorname{cons}(a, z)$'dir, iki sayı olup olmadığının testi $\operatorname{lh}(z) \ge 2$'dir. Bunlar @prop:prec-coding ve @thm:prec-computable ile hesaplanabilirdir. Böylece @alg:prec-ackermann döngülü bir makro programdır ve @prop:rgm-macro onu bir yazmaç programına çevirir. 1. madde gereğince bu program $A$'yı hesaplar.
 :::
 
-Bu programın döngüsünün kaç tur döneceği önceden bilinmez ve $A$ ile birlikte büyür: bir adım yığındaki en büyük sayıyı en çok $1$ artırır, bu yüzden çalışma en az $A(m, n) - \max(m, n)$ adım sürer (@exr:prec-compute). Adım sayısına $N(m, n)$ deyin. 1. maddenin ispatından şunlar çıkar:
+Bu programın döngüsünün kaç tur döneceği önceden bilinmez ve $A$ ile birlikte büyür. Bir adım yığındaki en büyük sayıyı en çok $1$ artırır, bu yüzden çalışma en az $A(m, n) - \max(m, n)$ adım sürer (@exr:prec-compute). Adım sayısına $N(m, n)$ deyin. 1. maddenin ispatından şunlar çıkar:
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 Böylece $N(1, n) = 2n + 2$ olur ve $m = 2$ ile $m = 3$ satırları şöyle başlar:
 

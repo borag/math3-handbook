@@ -30,7 +30,7 @@ Demek ki $v^L$ alanı $\varphi(v)^L$ ile, $w^L$ alanı da $\varphi(w)^L$ ile $F$
 3. $F_1$ ve $F_2$, $e$ noktasında aynı türeve sahip homomorfizmalar olsun. 1. maddeye göre bunlar $\exp(\mathfrak{g})$ üzerinde ve dolayısıyla onun ürettiği alt grupta aynıdır. @lem:lgp-generated gereğince bu alt grup $G$'dir.
 :::
 
-3\. madde, her Lie cebiri homomorfizmasının bir grup homomorfizmasından geldiğini söylemez. $\mathbb{R}$'nin özdeşlik dönüşümü, $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümünün türevidir. Ama türevi özdeşlik dönüşümü olan hiçbir $S^1 \to \mathbb{R}$ homomorfizması yoktur. Kompakt bir grubun $\mathbb{R}$ içindeki görüntüsü kompakt bir alt grup, yani $\{0\}$ olurdu. @sec:lgp-su2-so3 kısmı aynı başarısızlıkla $SO(3)$'te karşılaşır.
+3\. madde, her Lie cebiri homomorfizmasının bir grup homomorfizmasından geldiğini söylemez. $\mathbb{R}$'nin birim dönüşümü, $\mathbb{R} \to S^1$, $t \mapsto e^{it}$ dönüşümünün türevidir. Ama türevi birim dönüşüm olan hiçbir $S^1 \to \mathbb{R}$ homomorfizması yoktur. Kompakt bir grubun $\mathbb{R}$ içindeki görüntüsü kompakt bir alt grup, yani $\{0\}$ olurdu. @sec:lgp-su2-so3 kısmı aynı başarısızlıkla $SO(3)$'te karşılaşır.
 
 İlk sonuç, homomorfizma teoreminin hemen verdiği bir formüldür.
 

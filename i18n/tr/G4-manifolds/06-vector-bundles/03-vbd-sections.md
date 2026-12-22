@@ -1,7 +1,7 @@
 ---
 title: Kesitler ve çatılar
 source: content/G4-manifolds/06-vector-bundles/03-vbd-sections.md
-source_hash: "d62375f7"
+source_hash: "548aba3c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,8 +26,6 @@ Bir $(U, (x^i))$ haritası, $TM$'nin $U$ üzerindeki $\partial/\partial x^1, \do
 $M$ üzerindeki rankı $k$ olan bir $E$ vektör demeti, $M \times \mathbb{R}^k$ çarpımına izomorfsa, yani bir global aşikârlaştırması varsa **aşikâr demet** (trivial bundle) adını alır. $M \times \mathbb{R}^k$ çarpım demeti için $\varepsilon^k$ yazarız.
 :::
 
-Aşağıdaki teorem, aşikârlık sorusunu kesitler hakkında bir soruya çevirir.
-
 ::: theorem thm:vbd-frame-trivial (Çatılar ve aşikârlaştırmalar)
 $E$, $M$ üzerinde rankı $k$ olan bir vektör demeti ve $U \subseteq M$ açık olsun. $U$ üzerindeki her $s_1, \dots, s_k$ yerel çatısı için, $\Phi(s_i(p)) = (p, \mathbf{e}_i)$ koşulunu sağlayan, $U$ üzerinde tek bir $\Phi$ yerel aşikârlaştırması vardır. Özel olarak, $E$ ancak ve ancak bir global çatısı varsa aşikârdır.
 :::
@@ -36,7 +34,7 @@ $E$, $M$ üzerinde rankı $k$ olan bir vektör demeti ve $U \subseteq M$ açık 
 $F \colon U \times \mathbb{R}^k \to \pi^{-1}(U)$, $F(p, c) = \sum_i c^i s_i(p)$ olsun. $F$ her lifte doğrusaldır ve $s_i(p)$ kümesi $E_p$'nin bir tabanı olduğundan birebir örtendir. $F$ pürüzsüzdür: $V \subseteq U$ üzerindeki bir yerel aşikârlaştırma $\Psi$ için, $\Psi(s_i(p)) = (p, \sigma_i(p))$ olmak üzere, $F$ burada $(p, c) \mapsto (p, S(p) c)$ biçiminde yazılır. Burada $S(p)$, sütunları $\sigma_i(p)$ olan matristir. Böylece $F$, $U$ üzerinde bir demet homomorfizmasıdır, her lifte bir izomorfizmadır ve @lem:vbd-fibrewise-iso gereğince bir demet izomorfizmasıdır. Tersi $\Phi = F^{-1}$, $\Phi(s_i(p)) = (p, \mathbf{e}_i)$ koşulunu sağlayan bir yerel aşikârlaştırmadır ve bu koşul, doğrusallık nedeniyle $\Phi$'yi her lifte belirler. Tersine, bir global aşikârlaştırma $\Phi$, @ex:vbd-coordinate-frame içindeki $\Phi^{-1}(p, \mathbf{e}_i)$ global çatısını verir.
 :::
 
-Demek ki bir doğru demeti, ancak ve ancak hiçbir yerde sıfır olmayan pürüzsüz bir kesiti varsa aşikârdır. @ex:vbd-mobius-section gereğince Möbius şeridinin böyle bir kesiti yoktur ve bildiğimiz gibi şerit aşikâr değildir.
+Demek ki bir doğru demeti, ancak ve ancak hiçbir yerde sıfır olmayan pürüzsüz bir kesiti varsa aşikârdır. @ex:vbd-mobius-section gereğince Möbius şeridinin böyle bir kesiti yoktur ve şerit aşikâr değildir.
 
 ## Paralelleştirilebilir manifoldlar
 
@@ -62,7 +60,7 @@ Bunlar @exr:vff-s3-frame içindeki alanlardır. $X_1$ alanı, @prop:vff-odd-sphe
 @prop:vbd-ts3-trivial içindeki $X_1, X_2, X_3$ çatısı, $S^3$'ün bir Hopf çemberinin sekiz noktasında, $(0, 0, 0, 1)$ noktasından stereografik izdüşümle $\mathbb{R}^3$ içinde çizilmiştir. $X_1$ okları çembere teğettir. Çatı çember boyunca döner ama her noktada bir taban olarak kalır.
 :::
 
-Aynı yapı oktonyonlarla, $S^7$'nin paralelleştirilebilir olduğunu gösterir. Bott ile Milnor'a ve Kervaire'e ait 1958 tarihli bir teorem, paralelleştirilebilir kürelerin yalnızca $S^0$, $S^1$, $S^3$ ve $S^7$ olduğunu söyler. Bölüm 12, sol değişmez alanlarla her Lie grubunun paralelleştirilebilir olduğunu gösterir. $S^2$ küresi paralelleştirilebilir değildir.
+Aynı yapı oktonyonlarla, $S^7$'nin paralelleştirilebilir olduğunu gösterir. Bott ile Milnor'a ve Kervaire'e ait 1958 tarihli bir teorem, paralelleştirilebilir kürelerin yalnızca $S^0$, $S^1$, $S^3$ ve $S^7$ olduğunu söyler. $S^2$ küresi paralelleştirilebilir değildir.
 
 ::: theorem thm:vbd-ts2-nontrivial (S^2 küresinin teğet demeti)
 $TS^2$ teğet demeti aşikâr değildir: $S^2$ üzerinde, her $p$ noktasında $T_pS^2$'nin bir tabanı olan iki pürüzsüz vektör alanı yoktur.
@@ -82,4 +80,4 @@ $S^2$ üzerinde hiçbir yerde sıfır olmayan pürüzsüz bir $X$ vektör alanı
 
 ## G3'ten ilk bir ispat {#sec:vbd-sections-g3 link=G3}
 
-G3, [[hairy-ball-theorem|tüylü top teoremini]] (@thm:ggb-hairy-ball) ispatladı: $\chi(S) \ne 0$ olan kompakt yönlendirilmiş bir $S$ yüzeyi üzerindeki her vektör alanının bir sıfırı vardır ve $S^2$ böyle bir yüzeydir. Bu, [[poincare-hopf-theorem|Poincaré-Hopf teoreminden]] (@thm:ggb-poincare-hopf) çıkar, çünkü sıfırların indekslerinin toplamı [[euler-characteristic|Euler karakteristiği]] $\chi(S^2) = 2 \ne 0$ eder. @thm:vbd-ts2-nontrivial sonrasındaki not ile birlikte bu, $TS^2$'nin aşikâr olmadığının ilk ispatını verir: bir global çatının ilk alanının sıfırı olmazdı. Aynı argüman, $\chi \ne 0$ olan kompakt yönlendirilmiş bir yüzeyin teğet demetinin aşikâr olmadığını gösterir. $\chi = 0$ olan simit paralelleştirilebilirdir. Bölüm 10, bir dönüşümün derecesiyle, çift boyutlu her $S^{2k}$ küresi üzerindeki her alanın bir sıfırı olduğunu ispatlar.
+G3, [[hairy-ball-theorem|tüylü top teoremini]] (@thm:ggb-hairy-ball) ispatladı: $\chi(S) \ne 0$ olan kompakt yönlendirilmiş bir $S$ yüzeyi üzerindeki her vektör alanının bir sıfırı vardır ve $S^2$ böyle bir yüzeydir. Bu, [[poincare-hopf-theorem|Poincaré-Hopf teoreminden]] (@thm:ggb-poincare-hopf) çıkar, çünkü sıfırların indekslerinin toplamı [[euler-characteristic|Euler karakteristiği]] $\chi(S^2) = 2 \ne 0$ eder. @thm:vbd-ts2-nontrivial sonrasındaki not ile birlikte bu, $TS^2$'nin aşikâr olmadığının ilk ispatını verir: bir global çatının ilk alanının sıfırı olmazdı. Aynı argüman, $\chi \ne 0$ olan kompakt yönlendirilmiş bir yüzeyin teğet demetinin aşikâr olmadığını gösterir.

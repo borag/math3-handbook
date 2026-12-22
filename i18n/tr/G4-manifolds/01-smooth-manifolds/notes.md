@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G4-manifolds/01-smooth-manifolds/notes.md
-source_hash: "385adbd6"
+source_hash: "c7beefe2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Haritalar boyutu taşıyabilsin diye iki sorunun çözülmesi gerekiyordu. Brouw
 
 ## Buradan nereye
 
-Bölüm 2, manifoldlar arası pürüzsüz dönüşümleri ve bir noktadaki teğet uzayı tanımlar. $t \mapsto t^3$ haritasıyla verilen doğrunun $\mathbb{R}$ ile difeomorf olduğunu gösterir ve ters fonksiyon teoremiyle sınırın değişmezliğini ispatlar. Bölüm 3, manifoldları pürüzsüz dönüşümlerin seviye kümeleri olarak bulur ve bu yolla $S^n$'yi ve ortogonal grup $O(n)$'yi elde eder. Bölüm 4, kompakt manifoldlar için Whitney gömme teoremini ve Sard teoremini ispatlar. Bölüm 9, geçiş dönüşümlerinin Jacobi determinantlarının işaretlerinden, bu bölümdeki manifoldlardan hangilerinin yönlendirilebilir olduğuna karar verir ve sınırı olan manifoldlar üzerinde Stokes teoremini ispatlar. Bölüm 12, $SO(3)$'ü bir Lie grubu yapar. G5, topolojik manifoldlar için boyutun ve sınırın değişmezliğini ispatlar.
+Bölüm 2, manifoldlar arası pürüzsüz dönüşümleri ve bir noktadaki teğet uzayı tanımlar. Bölüm 3, manifoldları pürüzsüz dönüşümlerin seviye kümeleri olarak bulur ve bu yolla $S^n$'yi ve ortogonal grup $O(n)$'yi elde eder. Bölüm 4, kompakt manifoldlar için Whitney gömme teoremini ve Sard teoremini ispatlar. Bölüm 9, geçiş dönüşümlerinin Jacobi determinantlarının işaretlerinden, bu bölümdeki manifoldlardan hangilerinin yönlendirilebilir olduğuna karar verir ve sınırı olan manifoldlar üzerinde Stokes teoremini ispatlar. Bölüm 12, $SO(3)$'ü bir Lie grubu yapar.
 
 ## Başka kitaplar
 

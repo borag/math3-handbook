@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/F5-computability/04-partial-recursive/summary.md
-source_hash: "4fd23080"
+source_hash: "51f31f5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,12 +1,12 @@
 ---
 title: Kapalı ve tam formlar
 source: content/G4-manifolds/08-forms-on-manifolds/06-dfm-closed-exact.md
-source_hash: "06d36fc2"
+source_hash: "0e9999e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemde orijinin çevresinde bir kez dolaşın ve açıyı izleyin. Başlangıç noktanıza dönersiniz ama açı $2\pi$ kadar artmıştır. Orijini çevrelemeyen bir döngüde dolaşırsanız açı ilk değerine geri döner. @fig:dfm-angle iki döngüyü de gösteriyor. $d\theta$ açı formu için $d(d\theta) = 0$ olur, ama bu form delinmiş düzlemde bir fonksiyonun diferansiyeli değildir. “Kapalı” ile “tam” arasındaki bu fark, kitabın formlar üzerine kalan incelemesinin konusudur. Bu fark manifoldun deliklerini ölçer.
+Düzlemde orijinin çevresinde bir kez dolaşın ve açıyı izleyin. Başlangıç noktanıza dönersiniz ama açı $2\pi$ kadar artmıştır. Orijini çevrelemeyen bir döngüde dolaşırsanız açı ilk değerine geri döner. @fig:dfm-angle iki döngüyü de gösteriyor. $d\theta$ açı formu için $d(d\theta) = 0$ olur, ama bu form delinmiş düzlemde bir fonksiyonun diferansiyeli değildir. “Kapalı” ile “tam” arasındaki bu fark manifoldun deliklerini ölçer.
 
 ::: figure fig:dfm-angle {fig=g4-dfm-angle width=1.0}
 $\mathbb{R}^2 \setminus \{0\}$ üzerinde açı formu. (a) $\theta$ açısının $\pi/6$ katlarındaki seviye ışınları ve iki kapalı döngü. $A$ döngüsü, orijini çevreleyen $(0.2 + 1.3 \cos s, -0.1 + 0.9 \sin s)$ elipsidir. $B$ döngüsü, $(1.6, 1.2)$ noktası çevresindeki $0.5$ yarıçaplı çemberdir ve orijini çevrelemez. (b) Her döngü boyunca sürekli ölçülen açı, $s \in [0, 2\pi]$ için bir fonksiyon olarak. $A$ boyunca açı $2\pi$ artar, bu da $d\theta$'nın $A$ üzerindeki integralidir. $B$ boyunca açı bir artıp bir azalır ve başlangıç değerine döner, bu yüzden $B$ üzerindeki integral $0$'dır.
@@ -26,7 +26,7 @@ $k \ge 1$ olmak üzere $\omega \in \Omega^k(M)$ formu için bir $\eta \in \Omega
 
 Her tam form kapalıdır, çünkü @thm:dfm-dd-zero gereğince $d(d\eta) = 0$ olur. İki özellik de geri çekmede korunur: $d\omega = 0$ ise $d(F^*\omega) = F^*(d\omega) = 0$ olur, $\omega = d\eta$ ise @thm:dfm-pullback-d gereğince $F^*\omega = d(F^*\eta)$ olur. $k = \dim M$ olan her $k$-form kapalıdır, çünkü daha yüksek dereceden sıfırdan farklı form yoktur. Bu yüzden $S^2$'nin alan formu $\omega$ ve $T^2$'nin $d\theta \wedge d\varphi$ formu kapalıdır. Kapalı bir $0$-form, $df = 0$ olan bir fonksiyondur ve $M$'nin her bileşeninde sabittir.
 
-$k$ dereceli kapalı formlar bir vektör uzayı oluşturur ve tam formlar bir alt uzay oluşturur. Bu kısmın sorusu, bu iki uzayın ne zaman eşit olduğudur. Cevap $M$'nin biçimine bağlıdır ve aşağıdaki örnekler üç durum gösterir.
+$k$ dereceli kapalı formlar bir vektör uzayı oluşturur ve tam formlar bir alt uzay oluşturur. Bu kısmın sorusu, bu iki uzayın ne zaman eşit olduğudur.
 
 ## Açı formu
 
@@ -67,7 +67,7 @@ $\omega$, $S^2$ üzerinde tam mıdır? $\omega = d\eta$ olsaydı, Bölüm 9'daki
 
 ## Poincaré lemması {#sec:dfm-closed-exact-link-n2 link=N2}
 
-$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ispatladı. Bir manifoldun her noktasının bir yuvara giden bir haritası olduğundan lemma yerel bir sonuç verir. $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. Bölüm 10'un çıkış noktası budur. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
+$\mathbb{R}^n$'nin yıldız biçimli bir açık kümesinde, $k \ge 1$ olan her kapalı $k$-form tamdır (@thm:poincare-lemma-forms). N2 bunu, merkezden çıkan ışınlar boyunca integral alan bir $K$ koni operatörüyle ispatladı. Bir manifoldun her noktasının bir yuvara giden bir haritası olduğundan $M$ üzerindeki kapalı bir form her noktanın yakınında tamdır. $M$'nin tamamında tamlığın önündeki engel globaldir, açı formu ile alan formu bunu gösterir. Bu örneklerde yerel ilkelleri birleştirmek başarısız olur, çünkü ilkeller kesişimlerde tam olması gerekmeyen kapalı formlarla birbirinden ayrılır. N2'deki formlar için [[closed-form|kapalı formlar]] ve [[exact-form|tam formlar]] kavramlarına bakın.
 
 ::: check chk:dfm-closed-exact
 1. $\eta = x \, dy - y \, dx$ formu $\mathbb{R}^2$ üzerinde kapalı mıdır? Onun $S^1$'e geri çekmesi tam mıdır?

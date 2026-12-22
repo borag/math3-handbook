@@ -172,7 +172,7 @@ Kod, Lean 4.36.0 ve Mathlib ile kontrol edildi.
 ::: solution exr:refl-strict-not-enough
 1. $N(x) = (\sum_k 2^{-k} x_k^2)^{1/2}$ olsun. Bu, ağırlıklı bir iç çarpımın normudur ve $N(x) \le (\sum_k 2^{-k})^{1/2} \lVert x \rVert_\infty = \lVert x \rVert_\infty$ olur. Demek ki $|||\cdot|||$, iki sınırla birlikte, bir normdur.
 2. $|||x||| = |||y||| = 1$ ve $|||x + y||| = 2$ olsun. $\lVert \cdot \rVert_\infty$ ve $N$ için olan iki üçgen eşitsizliği de eşitlik olmalıdır. $N$ için, $x \ne 0$ olduğundan, Cauchy-Schwarz eşitsizliğindeki eşitlik $\lambda \ge 0$ ile $y = \lambda x$ verir. O zaman $|||y||| = \lambda |||x|||$, $\lambda = 1$ verir, dolayısıyla $x = y$ olur.
-3. 1\. madde gereğince özdeşlik dönüşümü, $(c_0, \lVert \cdot \rVert_\infty)$'dan $(c_0, |||\cdot|||)$ üzerine bir izomorfizmadır. @thm:refl-not-reflexive ve @prop:refl-isomorphic gereğince yeni uzay refleksif değildir. @thm:refl-milman-pettis gereğince düzgün dışbükey değildir.
+3. 1\. madde gereğince birim dönüşüm, $(c_0, \lVert \cdot \rVert_\infty)$'dan $(c_0, |||\cdot|||)$ üzerine bir izomorfizmadır. @thm:refl-not-reflexive ve @prop:refl-isomorphic gereğince yeni uzay refleksif değildir. @thm:refl-milman-pettis gereğince düzgün dışbükey değildir.
 :::
 
 ::: solution exr:refl-linfty-dual-hb

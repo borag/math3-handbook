@@ -125,7 +125,7 @@ dolayısıyla $|\nu_n(u)| \le (2 \lVert u \rVert_\infty + \lVert u' \rVert_\inft
 
 ::: solution exr:wtop-sequential
 1. Serinin her terimi en çok $2^{-k} \cdot 2$'dir, dolayısıyla $d$ sonludur. Simetriktir ve terim terim üçgen eşitsizliğini sağlar. $d(f, g) = 0$ ise $x_k$'lerin $\overline{B}_X$ içindeki yoğun kümesi üzerinde $f = g$'dir, dolayısıyla süreklilikten $\overline{B}_X$ üzerinde ve doğrusallıktan $X$ üzerinde $f = g$ olur.
-2. $g$'yi sabitleyin. Her $\sum_{k \le N} 2^{-k} |f(x_k) - g(x_k)|$ sonlu toplamı $f$'ye göre zayıf-yıldız süreklidir ve serinin geri kalanı en çok $2^{1-N}$'dir. Demek ki $f \mapsto d(f, g)$, zayıf-yıldız sürekli fonksiyonların düzgün bir limitidir ve zayıf-yıldız süreklidir. Demek ki $d$'nin her yuvarı zayıf-yıldız açıktır ve özdeşlik dönüşümü süreklidir. Tanım kümesi @thm:wtop-alaoglu gereğince kompakttır ve değer kümesi, Hausdorff olan bir metrik uzaydır. @thm:tcpt-homeomorphism gereğince bir homeomorfizmadır.
+2. $g$'yi sabitleyin. Her $\sum_{k \le N} 2^{-k} |f(x_k) - g(x_k)|$ sonlu toplamı $f$'ye göre zayıf-yıldız süreklidir ve serinin geri kalanı en çok $2^{1-N}$'dir. Demek ki $f \mapsto d(f, g)$, zayıf-yıldız sürekli fonksiyonların düzgün bir limitidir ve zayıf-yıldız süreklidir. Demek ki $d$'nin her yuvarı zayıf-yıldız açıktır ve birim dönüşüm süreklidir. Tanım kümesi @thm:wtop-alaoglu gereğince kompakttır ve değer kümesi, Hausdorff olan bir metrik uzaydır. @thm:tcpt-homeomorphism gereğince bir homeomorfizmadır.
 3. Sınırlı bir dizi bir $r \overline{B}_{X^*}$ içindedir ve bu küme, $\overline{B}_{X^*}$'ın $f \mapsto r f$ zayıf-yıldız homeomorfizması altındaki görüntüsüdür. Demek ki dizi kompakt bir metrik uzaydadır ve @thm:cpt-sequential-equivalence yakınsak bir alt dizi verir.
 :::
 
@@ -177,5 +177,5 @@ example : IsCompact (WeakDual.toStrongDual ⁻¹' Metric.closedBall (0 : StrongD
   WeakDual.isCompact_closedBall (𝕜 := ℝ) 0 1
 ```
 
-`WeakDual ℝ E`, zayıf-yıldız topolojisiyle dualdir ve `WeakDual.toStrongDual`, normla duale özdeşlik dönüşümüdür. Demek ki küme, zayıf-yıldız topolojisinde görülen, dualin kapalı birim yuvarıdır. Mathlib teoremi, Kısım 7.5'teki gibi, Tychonoff teoremiyle ispatlar.
+`WeakDual ℝ E`, zayıf-yıldız topolojisiyle dualdir ve `WeakDual.toStrongDual`, normla duale birim dönüşümdür. Demek ki küme, zayıf-yıldız topolojisinde görülen, dualin kapalı birim yuvarıdır. Mathlib teoremi, Kısım 7.5'teki gibi, Tychonoff teoremiyle ispatlar.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bileşen bazında koşullanma
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/06-cond-componentwise.md
-source_hash: "ee27f391"
+source_hash: "80193e74"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \lVert A^{-1} D^{-1} \rVert_\infty = \lVert\, |A^{-1}| \, |D^{-1}| e \,\rVert
 Dolayısıyla $\kappa_\infty(DA) = 1 \cdot \operatorname{cond}(A)$ olur.
 :::
 
-Bu ölçeklemeye satır **dengeleme** (equilibration) denir: satırlar aynı norma sahip olacak biçimde ölçeklenir. Uygulamada satırlar, çoğu zaman sütunlar da ölçeklenir ve ölçek çarpanları 2'nin kuvvetlerine yuvarlanır, böylece ölçeklemenin kendisi yuvarlama hatası yapmaz. LAPACK'ın `xGEEQUB` rutini bu türden ölçek çarpanlarını hesaplar. Teorem, satır dengelemenin $\infty$-normundaki bir analize neden yardım ettiğini açıklar: dengelemeden sonra $\kappa_\infty$, ölçeklemeye bağlı olmayan Skeel sayısıdır. Aşağıdaki algoritma $\operatorname{cond}(A)$'yı ve dengelenmiş matrisi hesaplar.
+Bu ölçeklemeye satır **dengeleme** (equilibration) denir: satırlar aynı norma sahip olacak biçimde ölçeklenir. Uygulamada satırlar, çoğu zaman sütunlar da ölçeklenir ve ölçek çarpanları 2'nin kuvvetlerine yuvarlanır, böylece ölçeklemenin kendisi yuvarlama hatası yapmaz. LAPACK'ın `xGEEQUB` rutini bu türden ölçek çarpanlarını hesaplar. Aşağıdaki algoritma $\operatorname{cond}(A)$'yı ve dengelenmiş matrisi hesaplar.
 
 ::: algorithm alg:cond-skeel (Skeel koşul sayısı ve satır dengeleme)
 1. $X = A^{-1}$ matrisini kısmi pivotlamalı LU ile hesaplayın

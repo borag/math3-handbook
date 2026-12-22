@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/A3-groups/00-front/01-a3-how-to-use.md
-source_hash: "d15a220f"
+source_hash: "2670ed3d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Kitabı bitirdiğinizde şunları yapabileceksiniz:
 
 Kitap, F1 İspatlar ve A1 Doğrusal Cebir kitaplarını bitirmiş, üniversitenin ikinci yılındaki öğrenciler içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı grup teorisini isteyen yetişkinler için de yazılmıştır. İkinci yılın ilk cebir kitabıdır. A4 Halkalar, A5 Galois Teorisi, G2 Klasik Geometri ve D8 Toplamsal Kombinatorik ondan başlar.
 
-F1'in tamamı gerekir: ispatlar, kümeler ve fonksiyonlar, denklik bağıntıları ve bölüm kümeleri, tümevarım, bölünebilirlik ve denklikler. A1'in Bölüm 2, 3, 7 ve 10'u da gerekir: matrisler ve çarpımları, determinantlar, bir permütasyonun işareti ve ortogonal matrisler. Birçok okur D1 Ayrık Matematik ve A2 İleri Doğrusal Cebir kitaplarını da okumuştur. Bu kitap onlara dayanmaz, ama onlarla nerede buluştuğunu söyler. Önce @sec:a3-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
+F1'in tamamı gerekir: ispatlar, kümeler ve fonksiyonlar, denklik bağıntıları ve bölüm kümeleri, tümevarım, bölünebilirlik ve denklikler. A1'in Bölüm 2 ile 7 arası ve Bölüm 10'u da gerekir: matrisler ve çarpımları, alt uzaylar, tabanlar, çekirdekleri ve görüntüleriyle birlikte doğrusal dönüşümler, determinantlar, bir permütasyonun işareti ve ortogonal matrisler. Birçok okur D1 Ayrık Matematik ve A2 İleri Doğrusal Cebir kitaplarını da okumuştur. Bu kitap onlara dayanmaz, ama onlarla nerede buluştuğunu söyler. Önce @sec:a3-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o beceriyi öğreten F1 ya da A1 kısmının adını verir; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
 ## Bir bölüm nasıl ilerler
 

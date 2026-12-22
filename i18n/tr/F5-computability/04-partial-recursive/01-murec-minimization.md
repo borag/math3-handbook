@@ -1,7 +1,7 @@
 ---
 title: "Sınırsız arama"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "1a94a789"
+source_hash: "c692e897"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $\mu$ operatörüne μ operatörü ya da sınırsız arama da denir. Değer, aç
 1. her $f(x, y)$ tanımlıdır ve hiçbiri $0$ değildir, bu yüzden arama hiç durmaz;
 2. ilk $0$'a ulaşılmadan önce bir $f(x, z)$ tanımsızdır, bu yüzden $f(x, z)$'nin hesabı hiç durmaz ve arama $z$'yi hiçbir zaman geçemez.
 
-İkinci durum teknik bir ayrıntı değildir. Bir algoritma $f(x, z)$'yi atlayamaz, çünkü $f(x, z)$'nin hesabının hiç bitmeyeceğini bilemez. Tanımsız değerlerin ötesine bakan bir $\mu$, bir programın durup durmadığına karar verirdi. $g(e, 0)$, $P_e$ programı $e$ girdisinde durursa $0$, aksi hâlde tanımsız olsun. Bir program bunu $P_e$'yi $e$ üzerinde çalıştırıp sonra $0$ yazarak hesaplar. Ayrıca $g(e, 1) = 0$ olsun. (Bölüm 6, $P_e$'yi çalıştıran evrensel programı kurar.) Tanımsız değerleri atlayan bir arama, $P_e$ programı $e$ girdisinde duruyorsa $0$, durmuyorsa $1$ döndürürdü ve Bölüm 6 hiçbir programın bunu yapamayacağını ispatlar.
+İkinci durum teknik bir ayrıntı değildir. Bir algoritma $f(x, z)$'yi atlayamaz, çünkü $f(x, z)$'nin hesabının hiç bitmeyeceğini bilemez. Tanımsız değerlerin ötesine bakan bir $\mu$, bir programın durup durmadığına karar verirdi. $g(e, 0)$, $P_e$ programı $e$ girdisinde durursa $0$, aksi hâlde tanımsız olsun. Bir program bunu $P_e$'yi $e$ üzerinde çalıştırıp sonra $0$ yazarak hesaplar. Ayrıca $g(e, 1) = 0$ olsun. (Bölüm 6, $P_e$'yi çalıştıran evrensel programı kurar.) Tanımsız değerleri atlayan bir arama, $P_e$ programı $e$ girdisinde duruyorsa $0$, durmuyorsa $1$ döndürürdü. Bölüm 6, hiçbir programın bunu yapamayacağını ispatlar.
 
 ::: figure fig:murec-search {fig=f5-murec-search width=1.0}
 İki arama. Üstte, $x = 10$ için $\mu y \, [\, (x + 1) \mathbin{\dot -} (y + 1)^2 = 0 \,]$: $y = 0, 1, 2, 3$ için değerler $10$, $7$, $2$, $0$'dır, bu yüzden arama $10$'un tam sayı karekökü olan $3$'te durur. Altta, $y = 0$ için $2$, $y = 1$ için tanımsız ve $y = 2$ için $0$ olan bir fonksiyon: arama $y = 1$'de sonsuza kadar bekler ve $f(x, 2) = 0$ olmasına rağmen minimizasyon tanımsızdır.

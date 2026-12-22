@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyineleme"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "f9078e49"
+source_hash: "98b7c7e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Sabit her $x$ için $y \mapsto h(x, y)$ dizisi bir başlangıç değeri ve bir k
 ## Aritmetik
 
 ::: proposition prop:prec-arithmetic (Aritmetik ilkel özyinelemelidir)
-Şu fonksiyonlar ilkel özyinelemelidir: $x + y$, $x \cdot y$, $x^0 = 1$ olmak üzere $x^y$, $x!$, öncül $\operatorname{pred}(x) = x \mathbin{\dot -} 1$, $x \ge y$ ise $x - y$, aksi hâlde $0$ olan kesik çıkarma $x \mathbin{\dot -} y$, $x = 0$ için $0$, aksi hâlde $1$ olan işaret $\operatorname{sg}(x)$, $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ ve $\max(x, y)$.
+$x + y$, $x \cdot y$, $x^0 = 1$ olmak üzere $x^y$ ve $x!$ fonksiyonları ilkel özyinelemelidir. Öncül $\operatorname{pred}(x) = x \mathbin{\dot -} 1$ ile $x \ge y$ ise $x - y$, aksi hâlde $0$ olan kesik çıkarma $x \mathbin{\dot -} y$ de ilkel özyinelemelidir. $x = 0$ için $0$, aksi hâlde $1$ olan işaret $\operatorname{sg}(x)$ ile $\overline{\operatorname{sg}}(x) = 1 \mathbin{\dot -} \operatorname{sg}(x)$, $|x - y|$, $\min(x, y)$ ve $\max(x, y)$ fonksiyonları da öyledir.
 :::
 
 ::: proof
@@ -111,7 +111,7 @@ Her ilkel özyinelemeli fonksiyon tamdır ve bir yazmaç programıyla hesaplanab
 :::
 
 ::: proof
-Terimler üzerinde tümevarımla. Başlangıç fonksiyonları tamdır ve her biri kısa bir yazmaç programıyla hesaplanır: $\operatorname{zero}$ hemen duran programla, $\operatorname{succ}$, $R_1$'i $R_0$'a taşıyıp $1$ ekleyen programla, $\operatorname{proj}^k_i$ ise $R_i$'yi $R_0$'a taşıyan programla.
+Terimler üzerinde tümevarımla. Başlangıç fonksiyonları tamdır ve her biri kısa bir yazmaç programıyla hesaplanır. $\operatorname{zero}$ için olan program hemen durur, $\operatorname{succ}$ için olan $R_1$'i $R_0$'a taşıyıp $1$ ekler, $\operatorname{proj}^k_i$ için olan ise $R_i$'yi $R_0$'a taşır.
 
 Tam ve hesaplanabilir fonksiyonların bir $g \circ (f_1, \dots, f_l)$ bileşkesi tamdır ve @prop:rgm-macro gereğince hesaplanabilirdir.
 

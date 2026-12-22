@@ -1,12 +1,12 @@
 ---
 title: Kötü koşullu matrisler resimlerde
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/07-cond-pictures.md
-source_hash: "aab5343e"
+source_hash: "cd4c3f93"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Kötü koşullanmanın örneği olarak iki matris ailesi sürekli karşımıza çıkar: Hilbert matrisleri ve Vandermonde matrisleri. İkisi de $1, x, x^2, \dots$ tek terimlilerinden gelir. Bu tek terimliler, derece büyüdükçe bir aralıkta birbirine daha çok benzer. Bu kısım, bu matrislerin koşul sayılarını hesaplar ve ne kadar hızlı büyüdüklerini gösterir.
+Kötü koşullanmanın örneği olarak iki matris ailesi sürekli karşımıza çıkar: Hilbert matrisleri ve Vandermonde matrisleri. İkisi de $1, x, x^2, \dots$ tek terimlilerinden gelir. Bu tek terimliler, derece büyüdükçe bir aralıkta birbirine daha çok benzer.
 
 ## Hilbert matrisi
 
@@ -94,7 +94,7 @@ Demek ki sorun düğümlerde değil, tek terimli tabandadır. İnterpolasyon pol
 
 Bu kısım, bölümü N6'nın integrallerine bağlar. @thm:cond-holder ispatı yalnızca Young eşitsizliğini @eq:cond-young ve bir toplamı kullandı. Toplamı bir integralle değiştirirseniz aynı ispat, fonksiyonlar için Hölder eşitsizliğini verir: bir ölçü uzayında ölçülebilir $f$ ve $g$ fonksiyonları ile $1 < p, q < \infty$ eşlenik üsleri için
 $$ \int |f g| \le \Big( \int |f|^p \Big)^{1/p} \Big( \int |g|^q \Big)^{1/q} . $$ {#eq:cond-holder-integral}
-Sağdaki iki integral sonlu ve pozitif olduğunda, bunların 1 olması için $f$ ve $g$'yi normalleştirin, her noktada $a = |f|$ ve $b = |g|$ için @eq:cond-young eşitsizliğini uygulayın ve integral alın. Vektörlerde olduğu gibi eşitsizlik Minkowski eşitsizliğini verir ve böylece $L^p$ uzaylarının $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ normlarını verir. @def:cond-dual-norm tanımındaki dual norm da aynen geçer: $1 < p < \infty$ için $L^p$ üzerindeki her sürekli doğrusal fonksiyonel, $L^q$ içindeki bir $g$ fonksiyonu için $f \mapsto \int f g$ biçimindedir ve normu $\lVert g \rVert_q$'dur. Bizim vektörlerimiz, her birinin kütlesi 1 olan $n$ noktalı bir ölçü uzayının durumudur. Bu yolla bu bölümün $p$-normları, N6'nın kurduğu fonksiyon uzaylarının sonlu bir modelidir.
+Sağdaki iki integral sonlu ve pozitif olduğunda, bunların 1 olması için $f$ ve $g$'yi normalleştirin, her noktada $a = |f|$ ve $b = |g|$ için @eq:cond-young eşitsizliğini uygulayın ve integral alın. Vektörlerde olduğu gibi eşitsizlik Minkowski eşitsizliğini verir ve böylece $L^p$ uzaylarının $\lVert f \rVert_p = (\int |f|^p)^{1/p}$ normlarını verir. @def:cond-dual-norm tanımındaki dual norm da aynen geçer: $1 < p < \infty$ için $L^p$ üzerindeki her sürekli doğrusal fonksiyonel, $L^q$ içindeki bir $g$ fonksiyonu için $f \mapsto \int f g$ biçimindedir ve normu $\lVert g \rVert_q$'dur. Bizim vektörlerimiz, her birinin kütlesi 1 olan $n$ noktalı bir ölçü uzayının durumudur; böylece bu bölümün $p$-normları, N6'nın kurduğu fonksiyon uzaylarının sonlu bir modelidir.
 
 ::: check chk:cond-pictures
 1. $H_2 x = (1, 0)$ ve $H_2 x = (1, 1)$ sistemlerini çözmek için @eq:cond-hilbert-two denklemini kullanın.

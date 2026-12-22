@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/F5-computability/03-primitive-recursion/notes.md
-source_hash: "c10aca6b"
+source_hash: "0bb1ace8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Dedekind 1888'de, doğal sayılar üzerinde bir fonksiyonun, $0$'daki değeri ve bir sonraki değer için bir kural verilerek tanımlanabileceğini ispatladı. Toplamayı, çarpmayı ve kuvvetleri bu yolla tanımladı [@dedekind1888]. Skolem 1923'te doğal sayıların aritmetiğini, bütün sayılar üzerinde niceleyici kullanmadan, bu tür tanımlardan ve tümevarımla ispatlardan kurdu [@skolem1923]. Onun makalesi, bugün ilkel özyinelemeli aritmetik denen alanın başlangıcıdır.
 
-Gödel 1931'de bu sınıfı, biçimsel bir sistemin formüllerini ve ispatlarını numaralamak için kullandı ve “$x$, $y$ numaralı formülün bir ispatının numarasıdır” yüklemini sınıfın içinde gösterdi [@godel1931]. Bu fonksiyonlara özyinelemeli dedi. İlkel özyinelemeli adı sonradan geldi ve onları daha geniş sınıflardan ayırmak için kullanıldı. Bu geniş sınıflardan biri, Bölüm 4'teki μ-özyinelemeli fonksiyonlardır.
+Gödel 1931'de bu sınıfı, biçimsel bir sistemin formüllerini ve ispatlarını numaralamak için kullandı. “$x$, $y$ numaralı formülün bir ispatının numarasıdır” yükleminin bu sınıfta olduğunu gösterdi [@godel1931]. Bu fonksiyonlara özyinelemeli dedi. İlkel özyinelemeli adı sonradan geldi ve onları daha geniş sınıflardan ayırmak için kullanıldı. Bu geniş sınıflardan biri, Bölüm 4'teki μ-özyinelemeli fonksiyonlardır.
 
 Ackermann, Hilbert'in aritmetiğin temelleri programı üzerinde çalışırken 1928'de üç argümanlı bir fonksiyon verdi. Bu fonksiyonun ilk düzeyleri toplama, çarpma ve kuvvetlerdir. Ackermann, fonksiyonun sınıf için fazla hızlı büyüdüğünü ispatladı [@ackermann1928]. Péter onu 1935'te iç içe bir özyinelemeyle tanımlanan iki argümanlı bir fonksiyona dönüştürdü ve sınıfın dışında kaldığını hem büyümesiyle hem de bir köşegen yöntemi ile gösterdi [@peter1935]. Robinson 1948'de, çoğu kitabın kullandığı @def:prec-ackermann tanımındaki basit biçimi verdi [@robinson1948].
 

@@ -35,7 +35,7 @@ $\exp(v) = \gamma_v(1)$ ile tanımlanan $\exp \colon \mathfrak{g} \to G$ dönü�
 $s \in \mathbb{R}$ için $t \mapsto \gamma_v(st)$ eğrisi, $0$'da hızı $sv$ olan bir tek parametreli alt gruptur. Teoreme göre $\gamma_{sv}(t) = \gamma_v(st)$ olur ve $\exp(tv) = \gamma_v(t)$ elde ederiz: tek parametreli alt gruplar, $t \mapsto \exp(tv)$ eğrileridir.
 
 ::: proposition prop:lgp-exp-local (Üstel dönüşümün özellikleri)
-1. $\exp$ dönüşümü pürüzsüzdür ve $d\exp_0 \colon \mathfrak{g} \to T_eG$ özdeşlik dönüşümüdür. Dolayısıyla $\exp$, $\mathfrak{g}$ içinde $0$'ın bir komşuluğunu $e$'nin bir komşuluğu üzerine difeomorfik olarak götürür.
+1. $\exp$ dönüşümü pürüzsüzdür ve $d\exp_0 \colon \mathfrak{g} \to T_eG$ birim dönüşümdür. Dolayısıyla $\exp$, $\mathfrak{g}$ içinde $0$'ın bir komşuluğunu $e$'nin bir komşuluğu üzerine difeomorfik olarak götürür.
 2. $H$ bir matris Lie grubuysa ve $A \in \mathfrak{h}$ ise $\exp(A) = e^A$ olur. Özel olarak her $t$ için $e^{tA} \in H$.
 :::
 
@@ -44,7 +44,7 @@ $s \in \mathbb{R}$ için $t \mapsto \gamma_v(st)$ eğrisi, $0$'da hızı $sv$ ol
 2. $H$ üzerinde $A$'nın sol değişmez alanı, $\mathrm{GL}_n(\mathbb{R})$ üzerindeki $A^L$ ile $\iota$-ilişkilidir (@prop:lgp-commutator ispatı). Dolayısıyla $I$'dan geçen integral eğrisi, $A^L$ alanının $\mathrm{GL}_n(\mathbb{R})$ içinde $I$'dan geçen bir integral eğrisidir, yani $e^{tA}$'dır.
 :::
 
-$e$'nin bir komşuluğunda tanımlı olan, $\exp$'in $e$ yakınındaki tersine $\log$ diyoruz. 1. madde gereğince $\log$ pürüzsüzdür ve $d\log_e$ özdeşlik dönüşümüdür. Bu yüzden bir matris grubunda $\log(g) = (g - I) + O(\lVert g - I \rVert^2)$.
+$e$'nin bir komşuluğunda tanımlı olan, $\exp$'in $e$ yakınındaki tersine $\log$ diyoruz. 1. madde gereğince $\log$ pürüzsüzdür ve $d\log_e$ birim dönüşümdür. Bu yüzden bir matris grubunda $\log(g) = (g - I) + O(\lVert g - I \rVert^2)$.
 
 ## Dönmeler
 

@@ -1,7 +1,7 @@
 ---
 title: Totolojik demet
 source: content/G4-manifolds/06-vector-bundles/06-vbd-tautological.md
-source_hash: "81684d27"
+source_hash: "2ec06aa0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,13 +49,11 @@ $n \ge 1$ için $\gamma^1_n$ demetinin her sürekli kesitinin bir sıfırı vard
 $s$ sürekli bir kesit olsun ve $\mathbf{x} \in S^n$ için $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ yazalım. O zaman $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$ olur; burada $s$'nin ikinci bileşeni kullanılır. Bu yüzden $\lambda$, $S^n$ üzerinde sürekli bir fonksiyondur. $\mathbf{x}$ ve $-\mathbf{x}$ noktaları aynı doğruyu verir, dolayısıyla $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$ ve $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$ olur. $\mathbf{x}$ noktasını $-\mathbf{x}$ noktasına, $n \ge 1$ için bağlantılı olan $S^n$ içinde bir yolla bağlayın. Yol boyunca $\lambda$, $\lambda(\mathbf{x})$ değerinden $-\lambda(\mathbf{x})$ değerine gider, bu yüzden ara değer teoremi gereğince bir yerde $0$ olur. O noktada $s$ sıfırdır. @thm:vbd-frame-trivial gereğince aşikâr bir doğru demetinin sıfırı olmayan bir kesiti vardır.
 :::
 
-$\gamma^1_n$ demetinin kesitleri, bu anlamda, $S^n$ üzerindeki tek fonksiyonlardır. $n = 1$ için aynı argüman, @ex:vbd-mobius-section içindeki argümandır.
-
 ## Grassmann manifoldu
 
 $\mathrm{Gr}(k, \mathbb{R}^n)$ üzerindeki $\gamma^k(\mathbb{R}^n)$ demeti, $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$ çarpımının rankı $k$ olan bir altdemetidir. $\mathbb{R}^n = P \oplus Q$ ayrışımının $U_Q$ haritası üzerinde, bir $S$ alt uzayı, @eq:smf-grassmann-graph ile bir $A \colon P \to Q$ doğrusal dönüşümünün grafiğidir. $P$'nin bir $\mathbf{e}_1, \dots, \mathbf{e}_k$ tabanı için $s_i(S) = \mathbf{e}_i + A\mathbf{e}_i$ vektörleri $S$'nin bir tabanıdır ve $A$'nın elemanları harita koordinatları olduğundan $S$'ye göre pürüzsüzdürler. Böylece $s_1, \dots, s_k$, $U_Q$ üzerinde $\gamma^k(\mathbb{R}^n)$ demetinin bir yerel çatısıdır. $S^\perp$ ortogonal tümleyenleri, rankı $n - k$ olan ikinci bir altdemet oluşturur ve $\gamma^k(\mathbb{R}^n) \oplus (\gamma^k(\mathbb{R}^n))^\perp$, @prop:vbd-normal-subbundle içindeki $TM$ ve $NM$ için olduğu gibi, $\mathrm{Gr}(k, \mathbb{R}^n) \times \mathbb{R}^n$ aşikâr demetidir.
 
-Totolojik demetler şu anlamda evrenseldir. $M \subseteq \mathbb{R}^n$, boyutu $k$ olan gömülü bir altmanifold olsun. $G(p) = T_pM$ ile verilen $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$ Gauss dönüşümü pürüzsüzdür ve $G^*\gamma^k(\mathbb{R}^n) \cong TM$ olur, çünkü ikisinin de $p$ üzerindeki lifi $T_pM$'dir. Aynı biçimde $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$ olur. $\mathbb{R}^3$ içindeki bir yüzeyde $T_pM$ düzlemi, birim normali ile işaret farkıyla belirlenir ve $G$, G3'teki Gauss dönüşümüdür; normal doğru aracılığıyla $\mathbb{R}P^2 = \mathrm{Gr}(1, \mathbb{R}^3)$ içinde okunur. Kompakt bir manifold üzerindeki her vektör demeti, büyük bir $n$ için, bir $\gamma^k(\mathbb{R}^n)$ demetinin geri çekmesidir ve $n$ yeterince büyükse bu dönüşüm homotopi farkıyla tektir. Bu, karakteristik sınıflar teorisinin başlangıcıdır, bkz. [@milnorstasheff1974].
+Totolojik demetler şu anlamda evrenseldir. $M \subseteq \mathbb{R}^n$, boyutu $k$ olan gömülü bir altmanifold olsun. $G(p) = T_pM$ ile verilen $G \colon M \to \mathrm{Gr}(k, \mathbb{R}^n)$ Gauss dönüşümü pürüzsüzdür ve $G^*\gamma^k(\mathbb{R}^n) \cong TM$ olur, çünkü ikisinin de $p$ üzerindeki lifi $T_pM$'dir. Aynı biçimde $G^*(\gamma^k(\mathbb{R}^n))^\perp \cong NM$ olur. Kompakt bir manifold üzerindeki her vektör demeti, büyük bir $n$ için, bir $\gamma^k(\mathbb{R}^n)$ demetinin bir dönüşümle geri çekmesidir ve $n$ yeterince büyükse bu dönüşüm homotopi farkıyla tektir. Bu, karakteristik sınıflar teorisinin başlangıcıdır, bkz. [@milnorstasheff1974].
 
 ::: check chk:vbd-tautological
 1. $\gamma^1_2$ demetinin $g_{12}$ geçiş fonksiyonunu, @eq:vbd-tautological-transition içindeki gibi, $[1 : -2 : 3]$ noktasında verin.

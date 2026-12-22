@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F5-computability/04-partial-recursive/solutions.md
-source_hash: "ccbc8807"
+source_hash: "51162100"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:murec-church-turing
 1. “Hesaplanabilir ise bir algoritmayla hesaplanabilir” yönü: bir yazmaç programı bir algoritmadır. Diğer yön, tanımı biçimsel olmayan kavramla karşılaştırır ve bu yüzden ispatlanamaz.
-2. Sıra $0\,0\,1\,1\,0\,0\,0$ olur: $1$'in solundaki hücre $001$ görür ve $1$ olur, $1$ olan hücre $010$ görür ve $1$ kalır, sağındaki hücre $100$ görür ve $0$ kalır, diğer her hücre $000$ görür.
+2. Sıra $0\,0\,1\,1\,0\,0\,0$ olur: $1$'in solundaki hücre $001$ görür ve $1$ olur, $1$ olan hücre $010$ görür ve $1$ kalır. Sağındaki hücre $100$ görür ve $0$ kalır, diğer her hücre $000$ görür.
 3. Programı ya da bir terimi, Bölüm 1'den 4'e kadarki bölümlerin makroları, kodlamaları ve aramalarıyla tariften yazın.
 :::
 
@@ -130,13 +130,13 @@ bu, ilkel özyinelemeli bir fonksiyondur. Çalışma $s$ koduyla duruyorsa, tek 
 :::
 
 ::: solution exr:murec-gandy1980
-1. Özetle: makinenin bir durumu, etiketli sonlu sayıda parçadan kurulmuş sonlu bir yapıdır; parçalar sınırlı bir derinliğe kadar iç içedir; bir durum, sınırlı büyüklükteki parçalarıyla ve bunların nasıl bir araya geldiğiyle belirlenir; ve sınırlı büyüklükteki her bölgenin sonraki durumu yalnızca şimdiki durumdaki sınırlı bir komşuluğuna bağlıdır [@gandy1980]. Sonlu sıralar üzerindeki bir hücresel otomat bu özelliklere sahiptir: durum, etiketli hücrelerden oluşan sonlu bir sıradır, derinliği birdir, üç hücrelik pencereleriyle belirlenir ve bir hücrenin yeni değeri yalnızca çevresindeki üç hücreye bağlıdır.
+1. Özetle, makinenin bir durumu, etiketli sonlu sayıda parçadan kurulmuş sonlu bir yapıdır ve parçalar sınırlı bir derinliğe kadar iç içedir. Bir durum, sınırlı büyüklükteki parçalarıyla ve bunların nasıl bir araya geldiğiyle belirlenir. Sınırlı büyüklükteki her bölgenin sonraki durumu yalnızca şimdiki durumdaki sınırlı bir komşuluğuna bağlıdır [@gandy1980]. Sonlu sıralar üzerindeki bir hücresel otomat bu özelliklere sahiptir. Durum, etiketli hücrelerden oluşan sonlu bir sıradır, derinliği birdir ve üç hücrelik pencereleriyle belirlenir. Bir hücrenin yeni değeri yalnızca çevresindeki üç hücreye bağlıdır.
 2. Bu, yerel nedensellik ilkesini ve onunla birlikte, bir adımın bağlı olabileceği parçalar üzerindeki sınırı bozar. Gandy'nin ispatı sonraki durumu, her biri sonlu bir tabloyla verilen sonlu sayıda yerel güncellemeden hesaplar ve bu yüzden kodlar üzerinde hesaplanabilir bir dönüşümdür. Sınır olmadan, makinenin bir adımı sınırsız bir durumun tamamına, hiçbir sonlu tablonun anlatamayacağı bir biçimde bağlı olabilir ve ispat hiçbir şey vermez. O zaman teorem, makinenin bir Turing makinesinden fazlasını hesaplayıp hesaplamadığını söylemez.
 :::
 
 ::: solution exr:murec-compute
 1. `TestSizes` testi @sec:murec-to-machines kısmındaki tabloyu yazdırır ve `TestCompile` testi derlenmiş programları küçük argümanlar için `Eval` ile karşılaştırır.
-2. $\operatorname{mult}$, $\dot -$ ve $\lfloor \sqrt{\cdot} \rfloor$ için çağrılar $21$, $21$ ve $604$'tür. Adımların çağrılara oranı yaklaşık $116$, $76$ ve $210$'dur, yani sabit değildir: derlenmiş programın her çağrısı terimin her düzeyinde yazmaçları temizler ve kopyalar ve iç içelik arttıkça her çağrı daha pahalıya gelir.
+2. $\operatorname{mult}$, $\dot -$ ve $\lfloor \sqrt{\cdot} \rfloor$ için çağrılar $21$, $21$ ve $604$'tür. Adımların çağrılara oranı yaklaşık $116$, $76$ ve $210$'dur, yani sabit değildir. Derlenmiş programın her çağrısı terimin her düzeyinde yazmaçları temizler ve kopyalar ve iç içelik arttıkça her çağrı daha pahalıya gelir.
 3. $1\,490$ çağrı: $1\,489$ ile değerlendirici “şimdilik tanımsız” bildirir. `TestSizes` testi bu sayıyı bulur.
 :::
 

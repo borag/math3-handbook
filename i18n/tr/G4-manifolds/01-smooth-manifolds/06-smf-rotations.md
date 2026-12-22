@@ -1,7 +1,7 @@
 ---
 title: Dönme grubu
 source: content/G4-manifolds/01-smooth-manifolds/06-smf-rotations.md
-source_hash: "0c9d0937"
+source_hash: "a628ebda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,8 +30,6 @@ $$ \det(A - I) = \det(A - A A^{\mathsf T}) = \det A \, \det(I - A^{\mathsf T}) =
 
 ## $\pi$ yarıçaplı yuvar
 
-Lemma bir resim önerir. $R(\mathbf{n}, \theta)$ dönmesini, uzunluğu $\theta \le \pi$ olan $\theta\mathbf{n}$ vektörüne gönderin. Açısı $\pi$'den küçük her dönme, $\pi$ yarıçaplı açık yuvarın bir noktasını, açısı $\pi$ olan her dönme ise sınır küresinin iki karşıt noktasını alır.
-
 ::: proposition prop:smf-so3-ball (Bir yuvar olarak dönme grubu)
 $\bar B$, $\mathbb{R}^3$ içinde $\pi$ yarıçaplı kapalı yuvar olsun ve $F \colon \bar B \to SO(3)$ dönüşümünü $F(\mathbf{v}) = R(\mathbf{v}/\lVert \mathbf{v} \rVert, \lVert \mathbf{v} \rVert)$ ve $F(\mathbf{0}) = I$ ile tanımlayın.
 
@@ -50,13 +48,11 @@ $$ F(\mathbf{v}) = I + \frac{\sin \lVert \mathbf{v} \rVert}{\lVert \mathbf{v} \r
 3. $G(\mathbf{v}) = \big( \sin(\lVert \mathbf{v} \rVert/2) \, \mathbf{v}/\lVert \mathbf{v} \rVert, \ \cos(\lVert \mathbf{v} \rVert/2) \big)$ ve $G(\mathbf{0}) = (0, 0, 0, 1)$ olsun. Bu, $\bar B$'den $\{ \mathbf{x} \in S^3 : x^4 \ge 0 \}$ kapalı üst yarım küresi üzerine bir homeomorfizmadır; tersi $\mathbf{x} \mapsto 2\arccos(x^4) \, (x^1, x^2, x^3)/\lVert (x^1, x^2, x^3) \rVert$ ve $(0, 0, 0, 1) \mapsto \mathbf{0}$'dır. $\lVert \mathbf{v} \rVert = \pi$ için $G(-\mathbf{v}) = -G(\mathbf{v})$ olur ve bu, $x^4 = 0$ ekvatorunun bir noktasıdır. $\mathbb{R}^4$ içinde $0$'dan geçen her doğru kapalı üst yarım küreyle bir noktada ya da ekvatorun iki karşıt noktasında kesişir. Yani $\mathbb{R}P^3$, ekvatorunun karşıt noktaları yapıştırılmış kapalı üst yarım küredir; bu, @sec:smf-four-examples içindeki $\mathbb{R}P^2$ gibidir. $G$ aracılığıyla bu, $\bar B/{\sim}$'dır.
 :::
 
-@fig:smf-so3-ball resmi gösteriyor. Açısı $\pi$'den küçük bir dönmenin yakınında açık yuvar iyi bir haritadır. Açısı $\pi$ olan bir dönmenin yakınında küçük bir komşuluk, bir çapın karşıt uçlarında duran ve düz yüzleriyle yuvarın merkezinden geçerek yapıştırılan iki yarım yuvardır. Dolayısıyla resim orada bir harita değildir ve başka haritalara ihtiyacımız vardır.
+@fig:smf-so3-ball bu yuvarı gösteriyor. Açısı $\pi$'den küçük bir dönmenin yakınında açık yuvar iyi bir haritadır. Açısı $\pi$ olan bir dönmenin yakınında küçük bir komşuluk, bir çapın karşıt uçlarında duran ve düz yüzleriyle yuvarın merkezinden geçerek yapıştırılan iki yarım yuvardır. Dolayısıyla resim orada bir harita değildir ve başka haritalara ihtiyacımız vardır.
 
 ::: figure fig:smf-so3-ball {fig=g4-smf-so3-ball width=0.55}
 $\pi$ yarıçaplı kapalı yuvar olarak dönme grubu. Merkez, birim matris $I$'dır. $R_1$ noktası düşey eksen etrafında $\pi/2$ kadar dönmedir, $R_2$ ise okuyucuya doğru bir eksen etrafında $2\pi/3$ kadar dönmedir. Kesikli çapın iki ucu tek bir $R_3$ dönmesidir: birinci koordinat ekseni etrafında $\pi$ kadar dönme.
 :::
-
-Yuvar, matrislerden görmesi zor bir olguyu gösterir. $I$'dan başlayıp bir çap boyunca sınıra doğru ilerleyin. Zıt uca varırsınız ve $I$'ya geri dönersiniz. Bu dönme döngüsü, yani bir eksen etrafında $0$'dan $2\pi$'ye kadar olan dönmeler, $SO(3)$ içinde $I$'ya büzülemez; aynı döngü iki kez izlenirse büzülebilir. Fizikteki “kemer hilesi”nin nedeni budur ve Bölüm 12 bunu, döngüleri $S^3 \to SO(3)$ çift örtüsü üzerinden kaldırarak ispatlar.
 
 ## Cayley haritaları
 
@@ -96,8 +92,6 @@ $A \in SO(3)$ olsun. Açısı $\pi$'den küçükse $A \in V_I$. Değilse @lem:sm
 $$ \operatorname{tr}(B^{\mathsf T} A) = \operatorname{tr}\big( 4 (\mathbf{e}_i \cdot \mathbf{n}) \, \mathbf{e}_i\mathbf{n}^{\mathsf T} - 2\mathbf{e}_i\mathbf{e}_i^{\mathsf T} - 2\mathbf{n}\mathbf{n}^{\mathsf T} + I \big) = 4(n^i)^2 - 1 > -1 , $$
 yani $B^{\mathsf T} A$'nın açısı $\pi$'den küçüktür ve $A \in V_B$.
 :::
-
-Bölüm 3 daha fazlasını gösterir: $SO(3)$, $\mathbb{R}^9$'un bir altmanifoldudur ve bu yapı teoremdeki yapıdır. Bölüm 12, $SO(3)$'ü Lie gruplarının ilk örneği yapar.
 
 ## Dönmelerle hesap yapmak
 

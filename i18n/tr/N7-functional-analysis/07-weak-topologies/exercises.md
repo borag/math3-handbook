@@ -88,7 +88,7 @@ $S$, uzayın birim küresi olsun.
 @prop:wtop-sequential önermesini ispatlayın.
 
 1. $d$'nin $\overline{B}_{X^*}$ üzerinde bir metrik olduğunu gösterin. $d(f, g) = 0 \Rightarrow f = g$ için $x_k$'lerin $\overline{B}_X$ içinde yoğun olduğunu kullanın.
-2. Zayıf-yıldız topolojisiyle $\overline{B}_{X^*}$'dan $d$ metriğiyle $\overline{B}_{X^*}$'a özdeşlik dönüşümünün sürekli olduğunu gösterin. @thm:tcpt-homeomorphism ile 1. maddeyi çıkarın.
+2. Zayıf-yıldız topolojisiyle $\overline{B}_{X^*}$'dan $d$ metriğiyle $\overline{B}_{X^*}$'a birim dönüşümün sürekli olduğunu gösterin. @thm:tcpt-homeomorphism ile 1. maddeyi çıkarın.
 3. @thm:cpt-sequential-equivalence ile 2. maddeyi çıkarın.
 :::
 

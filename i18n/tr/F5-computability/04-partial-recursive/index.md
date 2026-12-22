@@ -1,7 +1,7 @@
 ---
 title: "Kısmi özyinelemeli fonksiyonlar ve Church-Turing tezi"
 source: content/F5-computability/04-partial-recursive/index.md
-source_hash: "2570d927"
+source_hash: "5ebdb9f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,12 +11,12 @@ Bölüm 3 bir dersle bitti: bir algoritmayla listelenebilen tam fonksiyonlardan 
 Ana teorem şunu söyler: kısmi özyinelemeli fonksiyonlar tam da Bölüm 1'deki hesaplanabilir fonksiyonlardır. Bir yön, her özyinelemeli terimi bir yazmaç programına derler. Öbür yön, bir programın her çalışmasını bir sayıyla kodlar ve çalışmayı bir aramayla bulur. Bölüm 2 ile birlikte bu, @fig:murec-opening ile çizilen bir simülasyon çemberini kapatır: yazmaç makineleri, Turing makineleri ve kısmi özyinelemeli fonksiyonlar aynı kısmi fonksiyonları hesaplar. Bölüm 5 çembere λ-hesabını ekler.
 
 ::: figure fig:murec-opening {fig=f5-murec-opening width=1.0}
-Simülasyon çemberi. Bir modelden diğerine giden ok, ilk modelde hesaplanan her kısmi fonksiyonun ikincisinde de hesaplandığı anlamına gelir ve bunu ispatlayan sonucu adlandırır: Bölüm 2'deki @thm:turm-simulates-regm ve @thm:turm-regm-simulates, bu bölümdeki @thm:murec-recursive-computable ve @thm:murec-normal-form. λ-hesabına giden ve λ-hesabından gelen kesikli oklar Bölüm 5'te ispatlanır.
+Simülasyon çemberi. Bir modelden diğerine giden ok, ilk modelde hesaplanan her kısmi fonksiyonun ikincisinde de hesaplandığı anlamına gelir. Ok, bunu ispatlayan sonucu adlandırır: Bölüm 2'deki @thm:turm-simulates-regm ve @thm:turm-regm-simulates, bu bölümdeki @thm:murec-recursive-computable ve @thm:murec-normal-form. λ-hesabına giden ve λ-hesabından gelen kesikli oklar Bölüm 5'te ispatlanır.
 :::
 
 Bu kadar çok modelin, birbirinden çok farklı biçimlerde tanımlanmış olmasına rağmen uyuşması, Church-Turing tezi için başlıca delildir: Bölüm 1'deki hesaplanabilir fonksiyonlar, tam da bir algoritmanın hesapladığı fonksiyonlardır. Tez bir teorem değildir. Bölüm, tezin neyi ileri sürdüğünü, neyin onu desteklediğini ve cildin geri kalanının onu nasıl kullandığını söyler.
 
-Birinci kısım aramayı, ikinci kısım kısmi özyinelemeli fonksiyonları ve kısmi fonksiyonların bileşkesini alma kurallarını tanımlar. Üçüncü kısım özyinelemeli terimleri yazmaç programlarına derler. Dördüncü kısım bir yazmaç makinesinin konfigürasyonlarını sayılarla kodlar, bir adımın ilkel özyinelemeli olduğunu ispatlar ve Kleene'nin normal biçim teoremini ispatlar: her hesaplanabilir fonksiyon, sabit bir ilkel özyinelemeli $T$ ve $U$ için $U(\mu s \, T(e, x, s))$ biçimindedir. Beşinci kısım modellerin denkliğini bundan çıkarır, altıncı kısım Church-Turing tezini ifade eder. Yedinci kısım aynı sonuçları Mathlib'de okur. `examples/F5/mu` Go paketi, kısmi özyinelemeli terimleri bir bütçeyle değerlendirir, onları yazmaç programlarına derler ve çalışma kodları üzerinde $T$ ile $U$'yu hesaplar. Böylece bölümdeki sayıları kendiniz kontrol edebilirsiniz.
+Birinci kısım aramayı, ikinci kısım kısmi özyinelemeli fonksiyonları ve kısmi fonksiyonların bileşkesini alma kurallarını tanımlar. Üçüncü kısım özyinelemeli terimleri yazmaç programlarına derler. Dördüncü kısım bir yazmaç makinesinin konfigürasyonlarını sayılarla kodlar ve bir adımın ilkel özyinelemeli olduğunu ispatlar. Sonra Kleene'nin normal biçim teoremini ispatlar: her hesaplanabilir fonksiyon, sabit bir ilkel özyinelemeli $T$ ve $U$ için $U(\mu s \, T(e, x, s))$ biçimindedir. Beşinci kısım modellerin denkliğini bundan çıkarır, altıncı kısım Church-Turing tezini ifade eder. Yedinci kısım aynı sonuçları Mathlib'de okur. `examples/F5/mu` Go paketi, kısmi özyinelemeli terimleri bir bütçeyle değerlendirir, onları yazmaç programlarına derler ve çalışma kodları üzerinde $T$ ile $U$'yu hesaplar. Böylece bölümdeki sayıları kendiniz kontrol edebilirsiniz.
 
 ## Hedefler
 

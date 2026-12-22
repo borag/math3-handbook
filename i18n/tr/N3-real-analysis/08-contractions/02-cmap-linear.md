@@ -12,7 +12,7 @@ denklemini çözmek istiyoruz. Denklemi $x = Tx + y$ biçiminde yazarsak, $F(x) 
 
 $F$'nin $x_0 = 0$ noktasından başlayan yinelemeleri $x_1 = y$, $x_2 = Ty + y$ olur ve genel olarak şudur:
 $$ x_n = y + Ty + T^2 y + \cdots + T^{n-1} y . $$
-Yani çözüm, $\sum_k T^k y$ serisinin toplamıdır. Sıradaki önerme, operatörlerin serisini Banach uzayı $L(V)$ içinde toplar ve $I - T$'nin tersini bulur. Burada $I$, $V$'nin özdeşlik dönüşümüdür.
+Yani çözüm, $\sum_k T^k y$ serisinin toplamıdır. Sıradaki önerme, operatörlerin serisini Banach uzayı $L(V)$ içinde toplar ve $I - T$'nin tersini bulur. Burada $I$, $V$'nin birim dönüşümüdür.
 
 ::: proposition prop:cmap-neumann (Neumann serisi)
 $V$ bir Banach uzayı olsun ve $T \in L(V)$ için $\sum_{k \ge 0} \lVert T^k \rVert < \infty$ olsun. Bu koşul $\lVert T \rVert < 1$ iken sağlanır. O zaman $I - T$, $V$'nin birebir örten bir dönüşümüdür, tersi sınırlıdır ve şu eşitlik geçerlidir:

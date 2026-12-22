@@ -1,14 +1,14 @@
 ---
 title: Alterne tensörler
 source: content/G4-manifolds/08-forms-on-manifolds/01-dfm-alternating.md
-source_hash: "589619ae"
+source_hash: "a65a14a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir diferansiyel form, bir kovektör alanı gibi teğet vektörleri alır ve bir sayı verir. Bir $2$-form iki vektör alır ve bu vektörlerin yeri değişince işaret değiştirir. İlk resim düzlemdir. $u = (u^1, u^2)$ ve $v = (v^1, v^2)$ vektörleri için şunu yazalım:
 $$ (dx \wedge dy)(u, v) = u^1 v^2 - u^2 v^1 = \det \begin{pmatrix} u^1 & v^1 \\ u^2 & v^2 \end{pmatrix} . $$
-Bu, $u$ ve $v$ vektörlerinin paralelkenarının alanıdır. $u$'dan $v$'ye dönüş saat yönünün tersinde ise işaret $+$ olur. $u = (2, 0.5)$ ve $v = (0.5, 1.5)$ için değer $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$'tir. Yeri değiştirilmiş ikili için değer $-2.75$'tir. @fig:dfm-wedge bunu gösteriyor. Bu kısım, böyle fonksiyonları tek bir vektör uzayı üzerinde inceler. Sonraki kısım, bir manifoldun her noktasına böyle bir fonksiyon yerleştirir.
+Bu, $u$ ve $v$ vektörlerinin paralelkenarının alanıdır. $u$'dan $v$'ye dönüş saat yönünün tersinde ise işaret $+$ olur. $u = (2, 0.5)$ ve $v = (0.5, 1.5)$ için değer $2 \cdot 1.5 - 0.5 \cdot 0.5 = 2.75$'tir. Yeri değiştirilmiş ikili için değer $-2.75$'tir. @fig:dfm-wedge bunu gösteriyor.
 
 ::: figure fig:dfm-wedge {fig=g4-dfm-wedge width=1.0}
 İşaretli alan olarak $dx \wedge dy$ $2$-formu. (a) Düzlemin $u = (2, 0.5)$ ve $v = (0.5, 1.5)$ vektörleri ve paralelkenarları. $(dx \wedge dy)(u, v) = 2.75$ değeri paralelkenarın alanıdır. $u$'dan $v$'ye dönüş saat yönünün tersinde olduğu için işaret $+$'dır. (b) $\mathbb{R}^3$ içindeki $u = (1.6, 0.3, 0.8)$ ve $v = (0.4, 1.2, 1.0)$ vektörleri, paralelkenarları ve bu paralelkenarın $(x, y)$-düzlemindeki gölgesi. $(dx \wedge dy)(u, v) = 1.8$ değeri gölgenin işaretli alanıdır. Paralelkenarın $\lvert u \times v \rvert \approx 2.305$ alanı değildir.
@@ -36,7 +36,6 @@ Kovektörler, determinantlar yoluyla alterne tensörler verir. $V^*$ içindeki $
 $$ (\omega^1 \wedge \dots \wedge \omega^k)(v_1, \dots, v_k) = \det \big( \omega^i(v_j) \big)_{i, j = 1}^{k} . $$ {#eq:dfm-wedge-det}
 Determinant her sütunda doğrusaldır ve iki sütunun yeri değişince işaret değiştirir. Dolayısıyla bu bir alterne $k$-tensördür. Satırlar kovektörlere karşılık geldiği için, her $\omega^i$ değişkeninde doğrusaldır ve kovektörlerde alternedir. İki kovektör için,
 $$ (\omega \wedge \eta)(u, v) = \omega(u) \, \eta(v) - \omega(v) \, \eta(u) . $$
-$\mathbb{R}^2$ üzerinde $\omega = dx$ ve $\eta = dy$ için bu, girişteki işaretli alandır.
 
 Kama, her dereceden alterne tensöre genişler. $\alpha \in \Lambda^k(V^*)$ ve $\beta \in \Lambda^l(V^*)$ için $\alpha \wedge \beta$ tensörü şu $(k + l)$-tensördür:
 $$ (\alpha \wedge \beta)(v_1, \dots, v_{k+l}) = \frac{1}{k! \, l!} \sum_{\sigma} \operatorname{sgn}(\sigma) \, \alpha(v_{\sigma(1)}, \dots, v_{\sigma(k)}) \, \beta(v_{\sigma(k+1)}, \dots, v_{\sigma(k+l)}) , $$ {#eq:dfm-wedge}
@@ -253,11 +252,11 @@ func minor(rows []int, v [][]float64) float64 {
 }
 ```
 
-Paketin testleri, bu kısmın kurallarını tam sayı katsayılı polinomlar üzerinde kesin olarak kontrol eder. $dx \wedge dy$ formunun @fig:dfm-wedge içindeki vektörler üzerindeki değeri $2.75$'tir, yeri değiştirilmiş ikili için $-2.75$'tir. $\mathbb{R}^4$ üzerindeki $30$ rastgele form üçlüsünde kama birleşmelidir ve kural 3'ü sağlar. @eq:dfm-square karesi $2 \, dx^1 \wedge dx^2 \wedge dx^3 \wedge dx^4$ çıkar. $20$ rastgele ikilide içsel çarpım @eq:dfm-interior-antiderivation eşitliğini ve $i_v i_v = 0$ eşitliğini sağlar.
+Paketin testleri, bu kısmın kurallarını tam sayı katsayılı polinomlar üzerinde kesin olarak kontrol eder. Testler, @fig:dfm-wedge içindeki $\pm 2.75$ değerlerini, $\mathbb{R}^4$ üzerindeki $30$ rastgele form üçlüsünde kama çarpımının birleşme özelliğini ve kural 3'ü, @eq:dfm-square karesini ve $20$ rastgele ikilide $i_v i_v = 0$ ile birlikte @eq:dfm-interior-antiderivation eşitliğini kontrol eder.
 
 ## A2'deki dış kuvvet {#sec:dfm-alternating-link-a2 link=A2}
 
-A2, bir vektör uzayının $\Lambda^k V$ [[exterior-power|dış kuvvetini]] evrensel bir özellikle kurdu (@def:wedge-exterior-power): her [[alternating-map|alterne dönüşüm]] $f \colon V^k \to W$, $\Lambda^k V \to W$ biçiminde tek bir doğrusal dönüşüm üzerinden çarpanlara ayrılır. $W = \mathbb{R}$ alındığında bu, $V$ üzerindeki alterne $k$-tensörlerin $\Lambda^k V$ üzerindeki doğrusal formlar olduğunu söyler. Yani $\Lambda^k(V^*) \cong (\Lambda^k V)^*$ olur. A2 ayrıca $e_S$ elemanlarının $\Lambda^k V$ uzayının bir tabanı olduğunu gösterdi (@thm:wedge-basis). @prop:dfm-wedge-basis içindeki $\varepsilon^I$ tabanı onun dual tabanıdır, çünkü $\varepsilon^I(e_{j_1}, \dots, e_{j_k})$ değeri $J = I$ için $1$, diğer durumlarda $0$'dır.
+A2, bir vektör uzayının $\Lambda^k V$ [[exterior-power|dış kuvvetini]] evrensel bir özellikle kurdu (@def:wedge-exterior-power): her [[alternating-map|alterne dönüşüm]] $f \colon V^k \to W$, $\Lambda^k V \to W$ biçiminde tek bir doğrusal dönüşüm üzerinden çarpanlara ayrılır. $W = \mathbb{R}$ alındığında bu, $V$ üzerindeki alterne $k$-tensörlerin $\Lambda^k V$ üzerindeki doğrusal formlar olduğunu söyler. Yani $\Lambda^k(V^*) \cong (\Lambda^k V)^*$ olur. A2 ayrıca $e_S$ elemanlarının $\Lambda^k V$ uzayının bir tabanı olduğunu gösterdi (@thm:wedge-basis). @prop:dfm-wedge-basis içindeki $\varepsilon^I$ tabanı onun dual tabanıdır.
 
 İkinci bir bakış açısı daha var. $\langle \omega^1 \wedge \dots \wedge \omega^k , v_1 \wedge \dots \wedge v_k \rangle = \det(\omega^i(v_j))$ eşleşmesi, $\Lambda^k(V^*)$ uzayını $V^*$ uzayının $\Lambda^k$ uzayıyla özdeşleştirir. O zaman $\Lambda(V^*)$ üzerinde A2'nin [[exterior-product|dış çarpımı]] (@def:wedge-exterior-product), @eq:dfm-wedge-det kamasıdır. A2, determinantı bir operatörün en üst kuvvet $\Lambda^n V$ üzerindeki etkisi olarak buldu (@thm:wedge-det-top). Dual tarafta bir $T \colon V \to V$ doğrusal dönüşümü $\Lambda^n(V^*)$ üzerinde $\alpha \mapsto \alpha(T \cdot, \dots, T \cdot)$ ile etki eder ve bu, $\det T$ ile çarpmadır. @sec:dfm-pullback bu kuralı manifold dönüşümleri için kullanır.
 

@@ -33,7 +33,7 @@ $\lVert \cdot \rVert_a$ ve $\lVert \cdot \rVert_b$, bir $X$ vektör uzayı üzer
 :::
 
 ::: proof
-$(X, \lVert \cdot \rVert_a)$'dan $(X, \lVert \cdot \rVert_b)$'ye özdeşlik dönüşümü, Banach uzayları arasında sınırlı ve birebir örten bir dönüşümdür. Tersi @thm:omap-bounded-inverse gereğince sınırlıdır, dolayısıyla $\lVert x \rVert_a \le C' \lVert x \rVert_b$ olur.
+$(X, \lVert \cdot \rVert_a)$'dan $(X, \lVert \cdot \rVert_b)$'ye birim dönüşüm, Banach uzayları arasında sınırlı ve birebir örten bir dönüşümdür. Tersi @thm:omap-bounded-inverse gereğince sınırlıdır, dolayısıyla $\lVert x \rVert_a \le C' \lVert x \rVert_b$ olur.
 :::
 
 $C[0, 1]$ üzerinde $\lVert f \rVert_1 \le \lVert f \rVert_\infty$ olur ve maksimum normu tamdır. Demek ki önerme, @exr:omap-l1-incomplete alıştırmasının kontrol etmenizi istediği gibi, $\lVert \cdot \rVert_1$'in $C[0, 1]$ üzerinde tam olup olmadığına karar verebilir.

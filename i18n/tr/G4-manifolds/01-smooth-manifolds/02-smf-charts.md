@@ -1,7 +1,7 @@
 ---
 title: Topolojik manifoldlar ve haritalar
 source: content/G4-manifolds/01-smooth-manifolds/02-smf-charts.md
-source_hash: "72d496d1"
+source_hash: "abece133"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ G1, $n$ boyutlu bir [[topological-manifold|topolojik manifold]] tanımlamıştı
 2. $M$, [[second-countable|ikinci sayılabilir]] uzaydır: topolojisinin sayılabilir bir tabanı vardır;
 3. $M$, $n$ boyutlu yerel Öklidyendir: her $p$ noktasının, $\mathbb{R}^n$'nin bir açık kümesi üzerine bir $\varphi \colon U \to \varphi(U)$ homeomorfizması bulunan bir $U$ açık komşuluğu vardır.
 
-Koşul 3'teki $(U, \varphi)$ ikilisi bir haritadır ve $U$ onun tanım kümesidir. Bir haritanın koordinatlarını üst indislerle $\varphi = (x^1, \dots, x^n)$ diye yazarız ve $x^i \colon U \to \mathbb{R}$ fonksiyonlarına koordinat fonksiyonları deriz. $p \in U$ olan bir harita, $p$ noktasındaki bir haritadır. $\varphi(p) = 0$ ise harita $p$ merkezlidir. $p$ noktasındaki bir harita, $\mathbb{R}^n$ içinde bir öteleme yapıldıktan sonra $p$ merkezli bir harita verir. Bu kısımda kürenin haritalarına ve koşul 1 ile koşul 2'nin nedenlerine bakıyoruz.
+Koşul 3'teki $(U, \varphi)$ ikilisi bir haritadır ve $U$ onun tanım kümesidir. Bir haritanın koordinatlarını üst indislerle $\varphi = (x^1, \dots, x^n)$ diye yazarız ve $x^i \colon U \to \mathbb{R}$ fonksiyonlarına koordinat fonksiyonları deriz. $p \in U$ olan bir harita, $p$ noktasındaki bir haritadır. $\varphi(p) = 0$ ise harita $p$ merkezlidir. $p$ noktasındaki bir harita, $\mathbb{R}^n$ içinde bir öteleme yapıldıktan sonra $p$ merkezli bir harita verir.
 
 ## Kürenin stereografik haritaları
 
@@ -46,13 +46,13 @@ Tek olmayan bir limit, analizin büyük bölümünü bozar. $L$ üzerinde $0_1$'
 
 ## Neden ikinci sayılabilir
 
-G1'in uzun doğrusu (@prop:metz-long-line) Hausdorff'tur ve her noktasının $\mathbb{R}$'nin bir açık aralığına homeomorf bir komşuluğu vardır. Sayılabilir bir tabana sahip olamayacak kadar uzundur. G1, onun metriklenebilir olmadığını ve parakompakt olmadığını göstermişti. Koşul 2'yi sağlayan bir topolojik manifold parakompakttır ve birimin ayrışımlarına sahiptir (@thm:ury-partition). Bölüm 4, her pürüzsüz manifold üzerinde pürüzsüz birimin ayrışımlarını kurar ve bu kitabın birçok kurulumu onlara ihtiyaç duyar. Uzun doğrunun böyle ayrışımları yoktur ve koşul 2 onu dışarıda bırakır.
+G1'in uzun doğrusu (@prop:metz-long-line) Hausdorff'tur ve her noktasının $\mathbb{R}$'nin bir açık aralığına homeomorf bir komşuluğu vardır. Sayılabilir bir tabana sahip olamayacak kadar uzundur. G1, onun metriklenebilir olmadığını ve parakompakt olmadığını göstermişti. Koşul 2'yi sağlayan bir topolojik manifold parakompakttır ve birimin ayrışımlarına sahiptir (@thm:ury-partition). Bölüm 4, her pürüzsüz manifold üzerinde birimin pürüzsüz ayrışımlarını kurar ve bu kitabın birçok kurulumu onlara ihtiyaç duyar. Koşul 2, uzun doğruyu dışarıda bırakır.
 
 Koşul 2'nin ikinci bir kullanımı vardır. İkinci sayılabilir bir uzayın ve her açık kümesinin en çok sayılabilir sayıda bileşeni vardır. Ayrık topolojili sayılamaz bir küme, $0$ boyutlu yerel Öklidyendir ve Hausdorff'tur ama ikinci sayılabilir değildir. Koşul 2 onu da dışarıda bırakır ve böylece sayılamaz sayıda doğrunun ayrık birleşimini de dışarıda bırakır.
 
 ## Boyut
 
-Koşul 3'teki $n$ sayısı, $M$'nin boyutudur. Boş olmayan bir uzayın, $m \ne n$ iken hem $\mathbb{R}^n$'nin hem $\mathbb{R}^m$'nin açık kümeleri üzerine haritaları olabilir mi? $\mathbb{R}^n$'nin boş olmayan bir açık kümesi ile $\mathbb{R}^m$'nin boş olmayan bir açık kümesi, $m \ne n$ olduğunda hiçbir zaman homeomorf olmaz. Bu, boyutun değişmezliğidir ve Brouwer'in bir teoremidir [@brouwer1911b]. Açık kümeler için ispatı cebirsel topolojinin araçlarını ister ve G5 onu ispatlar. Pürüzsüz manifoldlar için soru daha kolaydır. Bölüm 2, $\mathbb{R}^n$ ve $\mathbb{R}^m$'nin açık kümeleri arasındaki bir difeomorfizmanın zincir kuralıyla $m = n$ olmasını gerektirdiğini ispatlar. Böylece bir pürüzsüz manifoldun boyutu iyi tanımlıdır ve $\dim M = n$ yazarız. $n$ boyutlu bir manifolda $n$-manifold deriz.
+Koşul 3'teki $n$ sayısı, $M$'nin boyutudur. Boş olmayan bir uzayın, $m \ne n$ iken hem $\mathbb{R}^n$'nin hem $\mathbb{R}^m$'nin açık kümeleri üzerine haritaları olabilir mi? $\mathbb{R}^n$'nin boş olmayan bir açık kümesi ile $\mathbb{R}^m$'nin boş olmayan bir açık kümesi, $m \ne n$ olduğunda hiçbir zaman homeomorf olmaz. Bu, boyutun değişmezliğidir ve Brouwer'in bir teoremidir [@brouwer1911b]. G5 bunu cebirsel topolojinin araçlarıyla ispatlar. Pürüzsüz manifoldlar için soru daha kolaydır. Bölüm 2, $\mathbb{R}^n$ ve $\mathbb{R}^m$'nin açık kümeleri arasındaki bir difeomorfizmanın zincir kuralıyla $m = n$ olmasını gerektirdiğini ispatlar. Böylece bir pürüzsüz manifoldun boyutu iyi tanımlıdır ve $\dim M = n$ yazarız. $n$ boyutlu bir manifolda $n$-manifold deriz.
 
 ::: check chk:smf-charts
 1. $\varphi_N(0, 0.6, 0.8)$ ve $\varphi_S(0, 0.6, 0.8)$ değerlerini bulun ve ikincinin, birincinin uzunluğunun karesine bölünmesiyle elde edildiğini kontrol edin.

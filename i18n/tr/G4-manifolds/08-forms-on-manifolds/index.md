@@ -1,7 +1,7 @@
 ---
 title: Diferansiyel formlar
 source: content/G4-manifolds/08-forms-on-manifolds/index.md
-source_hash: "93a4db64"
+source_hash: "78a43a9f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Bir $1$-form, bir fonksiyonun $df$ diferansiyelinin yaptığı gibi, her noktada
 Derecesi $1$ ve $2$ olan formlar. (a) $f(x, y) = x + y^2/4$ fonksiyonunun $df$ $1$-formu, $f = k/2$ seviye çizgilerinin yığını olarak; $p = (0.2, 0.5)$ noktasında $v = (0.9, 0.6)$ vektörüyle birlikte. $(df)_p(v) = 1.05$ değeri, $v$'nin kestiği çizgilerin sayısı olan yaklaşık $2.1$ ile aralarındaki uzaklık olan $1/2$'nin çarpımıdır. (b) $S^2$'nin alan formu, alanları aynı olan küçük teğet karelerden oluşan bir alan olarak; her karede doğudan kuzeye dönen bir yay vardır, bu dış normalin yönüdür. (c) $T^2$ üzerinde $d\theta \wedge d\varphi$ formu; karşılıklı kenarları yapıştırılmış $[0, 2\pi]^2$ karesi üzerinde çizilmiştir: her birinde saat yönünün tersine dönen aynı yay bulunan on altı eşit hücre.
 :::
 
-N2, $\mathbb{R}^n$'nin açık kümeleri üzerinde formları ve $d$ dış türevini kurdu, A2 ise bir vektör uzayının dış cebirini kurdu. Bu bölüm ikisini de manifoldlara taşır. $M$ üzerinde bir $k$-form, her teğet uzayda alterne bir $k$-tensörün pürüzsüz bir seçimidir. Pürüzsüz bir dönüşümle geri çekme, kama çarpımı ve $d$ haritalar kullanılmadan tanımlanır ve birbirleriyle yer değiştirir. Bu yüzden N2'nin her formülü $M$ üzerinde de geçerlidir ve $S^2$'nin alan formu, çemberin açı formu, $SO(3)$ ve $\mathbb{R}P^2$ üzerindeki formlar birer örnek olur.
+N2, $\mathbb{R}^n$'nin açık kümeleri üzerinde formları ve $d$ dış türevini kurdu, A2 ise bir vektör uzayının dış cebirini kurdu. Bu bölüm ikisini de manifoldlara taşır. Pürüzsüz bir dönüşümle geri çekme, kama çarpımı ve $d$ haritalar kullanılmadan tanımlanır ve birbirleriyle yer değiştirir. Bu yüzden N2'nin her formülü $M$ üzerinde de geçerlidir ve $S^2$'nin alan formu, çemberin açı formu, $SO(3)$ ve $\mathbb{R}P^2$ üzerindeki formlar birer örnek olur.
 
-Bölüm 7'deki Lie türevi, bir akışın bir tensör alanını nasıl değiştirdiğini ölçer. Formlar üzerinde Lie türevinin $d$ ve içsel çarpım cinsinden kısa bir ifadesi vardır: Cartan formülü. Onunla dönmelerin kürenin alanını koruduğunu ve bir akışın, ancak ve ancak alanının diverjansı $0$ ise $\mathbb{R}^n$'nin hacmini koruduğunu göstereceğiz.
+Bölüm 7'deki Lie türevi, bir akışın bir tensör alanını nasıl değiştirdiğini ölçer. Formlar üzerinde Lie türevinin $d$ ve içsel çarpım cinsinden kısa bir ifadesi vardır: Cartan formülü.
 
 $d\omega = 0$ olan bir formun başka bir formun $d$'si olması gerekmez. Çemberin açı formu ve kürenin alan formu ilk örneklerdir ve tam olmamaları delikleri ortaya çıkarır. Bölüm 9 ve 10 bunu kesinleştirir. Son iki kısım formların fizikte iş başında olduğunu gösterir. Elektromanyetizmanın dört Maxwell denklemi, uygun birimlerde, uzay ve zaman üzerindeki bir $2$-form $F$ için $dF = 0$ ve $d{\star}F = j$ olur. Mekaniğin Hamilton denklemleri, bir simplektik form $\omega$ için $i_{X_H} \omega = dH$ olur ve sarkaç sürekli kullanılan örnektir.
 

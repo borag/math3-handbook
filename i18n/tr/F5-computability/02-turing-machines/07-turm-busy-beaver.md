@@ -1,7 +1,7 @@
 ---
 title: Meşgul kunduz
 source: content/F5-computability/02-turing-machines/07-turm-busy-beaver.md
-source_hash: "1865bf3e"
+source_hash: "679ff918"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $\Sigma(n)$ ve $S(n)$'yi bulmak için her makine çalıştırılır. Sorun durma
 ::: algorithm alg:turm-busy-beaver ($n$ durumlu makineleri aramak)
 1. girdi: $n \ge 1$ ve adım sayısı için bir $N$ sınırı
 2. $\sigma \leftarrow 0$, $s \leftarrow 0$
-3. $\bigl(4(n + 1)\bigr)^{2n}$ tablonun her biri için: makineyi $A$'dan boş şeritte en çok $N$ adım çalıştırın; $t$ adım sonra şeritte $k$ tane $1$ varken $H$'ye girerse $\sigma \leftarrow \max(\sigma, k)$ ve $s \leftarrow \max(s, t)$ atayın
+3. $\bigl(4(n + 1)\bigr)^{2n}$ tablonun her biri için: makineyi $A$'dan boş şeritte en çok $N$ adım çalıştırın. $t$ adım sonra şeritte $k$ tane $1$ varken $H$'ye girerse $\sigma \leftarrow \max(\sigma, k)$ ve $s \leftarrow \max(s, t)$ atayın
 4. $\sigma$ ve $s$ değerlerini, her biri için bir makineyle birlikte döndürün
 :::
 

@@ -39,7 +39,7 @@ Baire teoremi kapalı kümelerle çalıştığından adım 1 yalnızca $T(B_X)$'
 
 Adım 2 yalnızca iki olguyu kullanır: $T(B_X)$'in kapanışı $0$ merkezli bir yuvar içerir ve $X$ tamdır. Kısım 5.4, adım 2'yi Baire olmadan bir kez daha kullanır.
 
-$T(B_X) \supseteq B(0, \delta)$ olan doğrusal bir $T$ dönüşümü örtendir, çünkü görüntü kümesi $0$ merkezli bir yuvar içeren bir alt uzaydır. Demek ki açık bir doğrusal dönüşüm örtendir ve teoremin koşulu gereklidir. Tamlık olmadan teorem bozulur: $C[0, 1]$'in, maksimum normundan $\lVert f \rVert_1 = \int_0^1 |f|$ normuna özdeşlik dönüşümü sınırlı ve örtendir ve Kısım 5.4 onun açık olmadığını gösterir.
+$T(B_X) \supseteq B(0, \delta)$ olan doğrusal bir $T$ dönüşümü örtendir, çünkü görüntü kümesi $0$ merkezli bir yuvar içeren bir alt uzaydır. Demek ki açık bir doğrusal dönüşüm örtendir ve teoremin koşulu gereklidir. Tamlık olmadan teorem bozulur: $C[0, 1]$'in, maksimum normundan $\lVert f \rVert_1 = \int_0^1 |f|$ normuna birim dönüşüm sınırlı ve örtendir ve Kısım 5.4 onun açık olmadığını gösterir.
 
 ## Denetimli çözümler
 

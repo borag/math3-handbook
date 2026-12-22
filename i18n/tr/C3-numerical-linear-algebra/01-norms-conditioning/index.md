@@ -1,7 +1,7 @@
 ---
 title: Normlar ve koşullanma
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/index.md
-source_hash: "61908e68"
+source_hash: "240f9252"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $(1, 1)$ ve $(1, 1 + 10^{-10})$ satırlarından oluşan matrisi alın. İki sat�
 $x_1 + x_2 = 2$ ve $x_1 + 1.2 x_2 = 2.2$ doğruları $(1, 1)$ noktasında kesişir. İkinci doğrunun sağ tarafı $2.2$'den $2.4$'e değişince (kesikli çizgi) kesişim noktası $(0, 2)$'ye kayar. Burada $\delta = 0.2$ ve $\kappa_\infty(A) = (2 + \delta)^2/\delta = 24.2$'dir. $\delta = 10^{-10}$ olsaydı doğrular resimde birbirinden ayırt edilemezdi ve $\kappa_\infty(A) \approx 4 \cdot 10^{10}$ olurdu.
 :::
 
-Burada suçlanacak bir algoritma yoktur. Problemin kendisi verisindeki değişiklikleri büyütür ve koşul sayısı $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ bunun ne kadar büyüttüğünü ölçer. Bu bölüm bu ölçüyü kesinleştirir. A1 ve A2'de kullanılandan daha çeşitli vektör ve matris normlarına ihtiyaç duyar, bu yüzden onlarla başlar. Sonra doğrusal cebirin temel problemlerinin koşul sayılarını bulur. $1/\kappa(A)$ sayısının, $A$'dan en yakın tekil matrise olan bağıl uzaklık olduğunu ispatlar. Sonra değişiklikleri eleman eleman ölçer. Bu, Skeel koşul sayısına ve satırların ölçeklenmesine götürür. Son kısım, iki ünlü matris ailesinin koşul sayılarını çizer.
+Burada suçlanacak bir algoritma yoktur. Problemin kendisi verisindeki değişiklikleri büyütür ve koşul sayısı $\kappa(A) = \lVert A \rVert \, \lVert A^{-1} \rVert$ bunun ne kadar büyüttüğünü ölçer. Bu bölüm bu ölçüyü kesinleştirir. A1 ve A2'de kullanılandan daha çeşitli vektör ve matris normlarına ihtiyaç duyar, bu yüzden onlarla başlar.
 
 Programlar `examples/C3/mat/` ve `examples/C3/norms/` içindedir. Her resim, sayılarını kontrol eden ve `figs/C3/` içinde bulunan bir programla çizilir.
 

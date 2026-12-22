@@ -1,12 +1,12 @@
 ---
 title: Bir cebirsel kapanışın varlığı ve tekliği
 source: content/A5-galois-theory/11-algebraic-closure/02-aclo-closure.md
-source_hash: "3a2f4519"
+source_hash: "724ce950"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\overline{\mathbb{Q}}$ cismini $\mathbb{C}$ içinde bulduk. $\mathbb{F}_p$ ya da $\mathbb{F}_p(t)$ gibi bir cisim bilinen hiçbir cebirsel kapalı cismin içinde yer almaz, bu yüzden bir tane inşa etmemiz gerekir. Bu kısım, onu her polinom için bir değişken içeren bir polinom halkasından inşa eder, sonra sonucun izomorfizma farkıyla tek olduğunu gösterir.
+$\mathbb{F}_p$ ya da $\mathbb{F}_p(t)$ gibi bir cisim bilinen hiçbir cebirsel kapalı cismin içinde yer almaz, bu yüzden bir tane inşa etmemiz gerekir. Bu kısım onu inşa eder ve izomorfizma farkıyla tek olduğunu gösterir.
 
 ## Cebirsel kapanışlar
 
@@ -14,7 +14,7 @@ $\overline{\mathbb{Q}}$ cismini $\mathbb{C}$ içinde bulduk. $\mathbb{F}_p$ ya d
 $K$ bir cisim olsun. $L$, $K$ üzerinde cebirsel ve $L$ cebirsel kapalı ise bir $L/K$ genişlemesine $K$'nin bir **cebirsel kapanış**ı (algebraic closure) denir. $K$'nin bir cebirsel kapanışını $\overline{K}$ ile yazarız.
 :::
 
-İki koşul zıt yönlere çeker. $K$ üzerinde cebirsel olmak $L$'yi küçük tutar, cebirsel kapalı olmak ise $L$'yi büyük yapar. @prop:aclo-qbar-closed gereğince $\overline{\mathbb{Q}}$, $\mathbb{Q}$'nun bir cebirsel kapanışıdır. $[\mathbb{C} : \mathbb{R}] = 2$ olduğundan $\mathbb{C}$, $\mathbb{R}$'nin bir cebirsel kapanışıdır. Ama $\pi$, $\mathbb{Q}$ üzerinde cebirsel olmadığından $\mathbb{C}$, $\mathbb{Q}$'nun bir cebirsel kapanışı değildir. Daha genel olarak, $L/K$ herhangi bir genişleme ve $L$ cebirsel kapalı ise $L$'nin $K$ üzerinde cebirsel elemanları $K$'nin bir cebirsel kapanışını oluşturur. Bu da yine @prop:aclo-qbar-closed ile görülür.
+@prop:aclo-qbar-closed gereğince $\overline{\mathbb{Q}}$, $\mathbb{Q}$'nun bir cebirsel kapanışıdır. $[\mathbb{C} : \mathbb{R}] = 2$ olduğundan $\mathbb{C}$, $\mathbb{R}$'nin bir cebirsel kapanışıdır, ama $\pi$, $\mathbb{Q}$ üzerinde cebirsel olmadığından $\mathbb{Q}$'nun bir cebirsel kapanışı değildir.
 
 ## Artin'in inşası
 
@@ -44,7 +44,7 @@ olur. $g_i$ yalnızca sonlu sayıda değişken kullanır. @thm:splf-existence ge
 $K = \mathbb{Q}$ için Artin'in inşası. Solda: $R$ halkasında $x^2 - 2$, $x^2 + 1$ ve $x^3 - x - 1$ gibi her monik $f$ polinomu için bir $x_f$ değişkeni vardır ve $I$ ideali $f(x_f)$ elemanlarıyla üretilir. Sağda: $E_1 = R/\mathfrak{m}$ cisminde $\bar x_f$ sınıfı $f$'nin bir köküdür, yani her rasyonel polinomun $E_1$ içinde bir kökü vardır.
 :::
 
-$E_1$ cismi şimdiden bir seçime, yani Zorn lemmasından gelen $\mathfrak{m}$ maksimal idealine bağlıdır. Bu yüzden ispat $\overline{K}$'yi somut bir biçimde tanımlamaz. $K = \mathbb{Q}$ için, sonraki teorem gereğince $\overline{\mathbb{Q}}$'ya izomorf bir cisim verir ama onu $\mathbb{C}$ içine yerleştirmez. $E_1$'in zaten cebirsel kapalı olduğu gösterilebilir, yani 2. adıma gerek yoktur, ama bunun ispatı daha uzundur.
+$\mathfrak{m}$ maksimal ideali Zorn lemmasından gelir, bu yüzden ispat $\overline{K}$'yi somut bir biçimde tanımlamaz. $E_1$'in zaten cebirsel kapalı olduğu gösterilebilir, ama bunun ispatı daha uzundur.
 
 ::: pitfall pit:aclo-one-polynomial (Her seferinde tek polinomun kökleri yetmez)
 Polinomların parçalanma cisimlerini birbiri ardına almak, polinomları sıralanabilen sayılabilir bir cisim için işe yarar (@exr:aclo-countable-construction). $\mathbb{Q}(t_r : r \in \mathbb{R})$ gibi bir cisim için polinomlar bir dizi hâlinde sıralanamaz ve $\mathbb{N}$ ile indekslenen bir parçalanma cismi zinciri hepsine hiçbir zaman ulaşmaz. $R$ halkası hepsini aynı anda ele alır.
@@ -73,13 +73,13 @@ $M \neq L$ olsun ve $\alpha \in L \setminus M$ alın. Bu eleman $M$ üzerinde ce
 Son ifade için $C = L'$ alın ve $\sigma$, $K \to L'$ içerme dönüşümü olsun. $L'$, $K$ üzerinde cebirseldir, dolayısıyla 2. madde uygulanır.
 :::
 
-Teoremdeki izomorfizma tek değildir. $K = \mathbb{R}$ ve $L = L' = \mathbb{C}$ alın. Hem birim dönüşüm hem de karmaşık eşlenik alma $\mathbb{R}$ üzerinde izomorfizmadır. $K = \mathbb{Q}$ için $\overline{\mathbb{Q}}$'nun $\mathbb{Q}$ üzerinde sayılamaz sayıda otomorfizması vardır (@exr:aclo-galois-qbar). Bu yüzden “bir” cebirsel kapanış deriz ve $\overline{K}$ onu yalnızca sabitlemediğimiz bir izomorfizma farkıyla adlandırır.
+Teoremdeki izomorfizma tek değildir. $K = \mathbb{R}$ ve $L = L' = \mathbb{C}$ için hem birim dönüşüm hem de karmaşık eşlenik alma $\mathbb{R}$ üzerinde izomorfizmadır; $\overline{\mathbb{Q}}$'nun ise $\mathbb{Q}$ üzerinde sayılamaz sayıda otomorfizması vardır (@exr:aclo-galois-qbar). Bu yüzden $\overline{K}$ bir cebirsel kapanışı yalnızca sabitlemediğimiz bir izomorfizma farkıyla adlandırır.
 
-Teoremin 1. maddesinin kendine özgü bir kullanımı da vardır. $K$'nin her cebirsel genişlemesi $K$ üzerinde $\overline{K}$ içine gömülür. Böylece $K$'nin bütün cebirsel genişlemelerine tek bir cismin alt cisimleri gibi bakabiliriz. $K = \mathbb{Q}$ için her sayı cismi $\overline{\mathbb{Q}}$ içine, dolayısıyla $\mathbb{C}$ içine gömülür.
+Madde 1 gereğince $K$'nin her cebirsel genişlemesi $K$ üzerinde $\overline{K}$ içine gömülür, böylece bunların hepsine aynı cismin alt cisimleri gibi bakabiliriz.
 
 ## Sonlu bir cismin cebirsel kapanışı
 
-$K = \mathbb{F}_p$ için kapanış, sonlu alt cisimleriyle tanımlanabilir. Ana araç şudur (@thm:ffld-subfields): $\mathbb{F}_{p^n}$'nin alt cisimleri, $m \mid n$ olan $\mathbb{F}_{p^m}$ cisimleridir.
+$K = \mathbb{F}_p$ için kapanış, sonlu alt cisimleriyle tanımlanır. Ana araç @thm:ffld-subfields teoremidir.
 
 ::: proposition prop:aclo-fpbar ($\mathbb{F}_p$'nin cebirsel kapanışı)
 $\Omega$, $\mathbb{F}_p$'nin bir cebirsel kapanışı olsun.
@@ -103,13 +103,11 @@ Solda: birleşimi $\overline{\mathbb{F}}_p$ olan $\mathbb{F}_{p^{n!}}$ cisimleri
 
 Önerme elemanları saymayı da sağlar. $\Omega$'nın bir elemanı, $\mathbb{F}_{64}$ içinde olup $\mathbb{F}_8$, $\mathbb{F}_4$ ve $\mathbb{F}_2$ has alt cisimlerinin hiçbirinde olmadığında $\mathbb{F}_2$ üzerindeki derecesi tam olarak 6'dır. $\mathbb{F}_8 \cap \mathbb{F}_4 = \mathbb{F}_2$ olduğundan böyle $64 - 8 - 4 + 2 = 54$ eleman vardır. $\mathbb{F}_2$ üzerinde indirgenemez her altıncı derece polinomun kökleri bunlardan 6 tanesidir, bu yüzden $54/6 = 9$ tane indirgenemez altıncı derece polinom vardır.
 
-Her cebirsel kapalı cisim gibi $\Omega$ da sonsuzdur. Sonlu kümelerin sayılabilir birleşimi olarak sayılabilirdir (@prop:card-countable-union). Sıfırdan farklı elemanlarının hepsi birim köktür, çünkü sıfırdan farklı her $a \in \mathbb{F}_{p^m}$ için $a^{p^m - 1} = 1$ olur.
+$\Omega$ cismi, sonlu kümelerin sayılabilir birleşimi olarak sayılabilirdir (@prop:card-countable-union) ve sıfırdan farklı elemanlarının hepsi birim köktür, çünkü sıfırdan farklı her $a \in \mathbb{F}_{p^m}$ için $a^{p^m - 1} = 1$ olur.
 
 ## Sonsuz Galois teorisine doğru
 
-Bölüm 12, bir cebirsel kapanışın otomorfizmalarını inceler. $\Omega = \overline{\mathbb{F}}_p$ için $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü, $\Omega$'nın $\mathbb{F}_p$ üzerinde bir otomorfizmasıdır. Her $\mathbb{F}_{p^n}$'ye kısıtlaması, $n$ mertebeli devirli $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p)$ grubunu üretir (@thm:ffld-galois-cyclic). Ancak $\operatorname{Fr}$'nin kuvvetleri $\Omega$'nın bütün otomorfizmaları değildir. Bölüm 12 geri kalanları bulur ve bu grubun profinit tam sayıların $\widehat{\mathbb{Z}}$ grubu olduğu ortaya çıkar.
-
-$\overline{\mathbb{Q}}$ cisminin $\mathbb{Q}$ üzerindeki otomorfizmalarının grubu, $\overline{\mathbb{Q}}$ içindeki her sonlu Galois $L/\mathbb{Q}$ genişlemesi için kısıtlama yoluyla $\operatorname{Gal}(L/\mathbb{Q})$ grubunun üzerine örten biçimde gider (@thm:aclo-uniqueness). Karmaşık eşlenik alma bu grubun bir elemanıdır. Bu yüzden $\mathbb{Q}$ üzerindeki her sonlu Galois grubu bu grubun bir bölüm grubudur. Bu grup cebirsel sayı teorisinin ana nesnesidir ve tam olarak anlaşılmaktan çok uzaktır.
+Bölüm 12, bir cebirsel kapanışın otomorfizmalarını inceler. $\Omega = \overline{\mathbb{F}}_p$ için $\operatorname{Fr}(a) = a^p$ Frobenius dönüşümü, $\Omega$'nın $\mathbb{F}_p$ üzerinde bir otomorfizmasıdır ve her $\mathbb{F}_{p^n}$'ye kısıtlaması $\operatorname{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p)$ grubunu üretir (@thm:ffld-galois-cyclic). Ancak Bölüm 12'nin göstereceği gibi, $\operatorname{Fr}$'nin kuvvetleri $\Omega$'nın bütün otomorfizmaları değildir.
 
 ::: check chk:aclo-closure
 1. $\mathbb{C}$, $\mathbb{Q}(i)$'nin bir cebirsel kapanışı mıdır? $\overline{\mathbb{Q}}$ öyle midir?

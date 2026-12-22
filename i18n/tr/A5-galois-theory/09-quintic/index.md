@@ -1,7 +1,7 @@
 ---
 title: Beşinci dereceden denklem ve Abel-Ruffini teoremi
 source: content/A5-galois-theory/09-quintic/index.md
-source_hash: "65ac2289"
+source_hash: "73c413fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,4 +32,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bölüm 8'den [[solvable-by-radicals|köklerle çözülebilirlik]] (@def:kumm-solvable-radicals), [[galois-criterion|Galois ölçütü]] (@thm:kumm-criterion) ve $x^5 - 2$ polinomunun $F_{20}$ grubu (@prop:kumm-x5-minus-2) gerekir. Bölüm 6'dan [[galois-group-of-polynomial|bir polinomun Galois grubu]], Artin teoremi (@thm:ftgt-artin), temel teorem (@thm:ftgt-fundamental) ve indirgenemez bir polinomun grubunun geçişli olduğu (@prop:ftgt-transitive) gerekir. Bölüm 2'den [[elementary-symmetric-polynomial|temel simetrik polinomlar]] ve [[symmetric-polynomial|simetrik polinomlar]] üzerine temel teorem (@thm:splf-symmetric-fundamental) gerekir. A3'ten [[transitive-action|geçişli etkiler]] (@def:act-fixed-points), [[transposition|transpozisyonlar]] ve bunların $S_n$'yi ürettiği (@prop:alt-transpositions-generate), Cauchy teoremi (@thm:act-cauchy), yörünge-sabitleyen teoremi (@thm:act-orbit-stabilizer), alt grupların normalleyenleri, Sylow teoremleri (@thm:syl-second, @thm:syl-third), $A_5$'in [[simple-group|basitliği]] (@thm:alt-a5-simple) ve çözülebilir simetrik gruplar (@thm:solv-sn) gerekir. A4'ten [[eisenstein-criterion|Eisenstein ölçütü]] (@thm:irrt-eisenstein) gerekir. N1'den ara değer teoremi (@thm:intermediate-value) ve Rolle teoremi (@thm:rolle) gerekir.
+Bölüm 8'den [[solvable-by-radicals|köklerle çözülebilirlik]] (@def:kumm-solvable-radicals), [[galois-criterion|Galois ölçütü]] (@thm:kumm-criterion) ve $x^5 - 2$ polinomunun $F_{20}$ grubu (@prop:kumm-x5-minus-2) gerekir. Bölüm 6'dan [[galois-group-of-polynomial|bir polinomun Galois grubu]], Artin teoremi (@thm:ftgt-artin), temel teorem (@thm:ftgt-fundamental) ve indirgenemez bir polinomun grubunun geçişli olduğu (@prop:ftgt-transitive) gerekir. Bölüm 2'den [[elementary-symmetric-polynomial|temel simetrik polinomlar]] ve [[symmetric-polynomial|simetrik polinomlar]] üzerine temel teorem (@thm:splf-symmetric-fundamental) gerekir. A3'ten [[transitive-action|geçişli etkiler]] (@def:act-fixed-points), [[transposition|transpozisyonlar]] ve bunların $S_n$'yi ürettiği (@prop:alt-transpositions-generate), Cauchy teoremi (@thm:act-cauchy), yörünge-sabitleyen teoremi (@thm:act-orbit-stabilizer) ve alt grupların normalleyenleri gerekir. A3'ten ayrıca Sylow teoremleri (@thm:syl-second, @thm:syl-third), $A_5$'in [[simple-group|basitliği]] (@thm:alt-a5-simple) ve çözülebilir simetrik gruplar (@thm:solv-sn) gerekir. A4'ten [[eisenstein-criterion|Eisenstein ölçütü]] (@thm:irrt-eisenstein) gerekir. N1'den ara değer teoremi (@thm:intermediate-value) ve Rolle teoremi (@thm:rolle) gerekir.

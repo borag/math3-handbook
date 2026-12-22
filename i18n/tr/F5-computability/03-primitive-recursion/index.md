@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyinelemeli fonksiyonlar ve Ackermann fonksiyonu"
 source: content/F5-computability/03-primitive-recursion/index.md
-source_hash: "69fcf74a"
+source_hash: "11f36974"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

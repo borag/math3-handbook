@@ -1,7 +1,7 @@
 ---
 title: "LOOP programları"
 source: content/F5-computability/03-primitive-recursion/04-prec-loop.md
-source_hash: "b9969552"
+source_hash: "85026bd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Bir $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonu, ancak ve ancak onu hesapl
 *İlkel özyinelemeli fonksiyonların LOOP programları vardır.* Terimler üzerinden tümevarımla, $k$ argümanlı her $t$ terimi için $t$'yi hesaplayan ve ayrıca $R_1, \dots, R_k$ yazmaçlarını olduğu gibi bırakan bir $P_t$ programı kurarız. $P_t$ programı $R_0, \dots, R_{m_t}$ yazmaçlarını kullansın.
 
 - $\operatorname{zero}$ için program $R_0 \leftarrow 0$'dır. $\operatorname{succ}$ için $R_0 \leftarrow R_1$, $R_0 \leftarrow R_0 + 1$'dir. $\operatorname{proj}^k_i$ için $R_0 \leftarrow R_i$'dir.
-- Bir $P$ programını verilen yazmaçlar üzerinde alt program olarak çalıştırmak için yazmaçlarını yeni yazmaçlarla yeniden adlandırın, hepsini sıfırlayın, argümanları yeniden adlandırılmış $R_1, \dots, R_k$ içine kopyalayın, programı çalıştırın ve yeniden adlandırılmış $R_0$'ını değerin istendiği yere kopyalayın. Sıfırlama, önceki turlar yazmaçlarında ne bırakmış olursa olsun, alt programın @def:prec-loop-program içindeki bir çalışma gibi başlamasını sağlar.
+- Bir $P$ programını verilen yazmaçlar üzerinde alt program olarak çalıştırmak için yazmaçlarını yeni yazmaçlarla yeniden adlandırın ve hepsini sıfırlayın. Argümanları yeniden adlandırılmış $R_1, \dots, R_k$ içine kopyalayın, programı çalıştırın ve yeniden adlandırılmış $R_0$'ını değerin istendiği yere kopyalayın. Sıfırlama, önceki turlar yazmaçlarında ne bırakmış olursa olsun, alt programın @def:prec-loop-program içindeki bir çalışma gibi başlamasını sağlar.
 - $g \circ (f_1, \dots, f_l)$ için: $P_{f_1}, \dots, P_{f_l}$ programlarını $R_1, \dots, R_k$ üzerinde alt program olarak çalıştırın ve değerlerini yeni $S_1, \dots, S_l$ yazmaçlarında saklayın. Sonra $P_g$ programını $S_1, \dots, S_l$ üzerinde alt program olarak çalıştırın ve değeri $R_0$'a koyun.
 - $k + 1$ argümanlı $\operatorname{Rec}(f, g)$ için: $P_f$ programını $R_1, \dots, R_k$ üzerinde alt program olarak çalıştırın ve değeri yeni bir $H$ yazmacına koyun. Yeni bir $Y$ yazmacını $Y \leftarrow 0$ yapın. Sonra şunu çalıştırın:
 $$ \mathrm{LOOP}\ R_{k + 1}\ \mathrm{DO}\ \ H \leftarrow P_g(R_1, \dots, R_k, Y, H);\ \ Y \leftarrow Y + 1\ \ \mathrm{END}, $$

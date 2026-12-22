@@ -1,12 +1,12 @@
 ---
 title: Pürüzsüz atlaslar
 source: content/G4-manifolds/01-smooth-manifolds/03-smf-atlases.md
-source_hash: "19dc64cb"
+source_hash: "b7f6b87d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir topolojik manifoldun haritaları vardır ve biz bu haritalarda analiz yapmak istiyoruz. $M$ üzerindeki bir $f$ fonksiyonu, $p$ noktasındaki bir $(U, \varphi)$ haritası için $f \circ \varphi^{-1}$ pürüzsüz olduğunda $p$ yakınında pürüzsüz sayılmalıdır. Bunun anlamlı olması için cevap haritaya bağlı olmamalıdır. $(V, \psi)$, $p$ noktasındaki ikinci bir harita ise $\psi(p)$ yakınında $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ olur. O hâlde $\varphi \circ \psi^{-1}$ harita değişiminin pürüzsüz olması gerekir. Bu kısım, bu gereksinimi bir tanıma dönüştürür.
+Bir topolojik manifoldun haritaları vardır ve biz bu haritalarda analiz yapmak istiyoruz. $M$ üzerindeki bir $f$ fonksiyonu, $p$ noktasındaki bir $(U, \varphi)$ haritası için $f \circ \varphi^{-1}$ pürüzsüz olduğunda $p$ yakınında pürüzsüz sayılmalıdır. Bunun anlamlı olması için cevap haritaya bağlı olmamalıdır. $(V, \psi)$, $p$ noktasındaki ikinci bir harita ise $\psi(p)$ yakınında $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ olur. O hâlde $\varphi \circ \psi^{-1}$ harita değişiminin pürüzsüz olması gerekir.
 
 ## Geçiş dönüşümleri
 
@@ -21,7 +21,7 @@ $\varphi(U \cap V)$ ve $\psi(U \cap V)$ kümeleri $\mathbb{R}^n$ içinde açıkt
 Bir topolojik manifoldun $(U, \varphi)$ ve $(V, \psi)$ haritalarına, $U \cap V = \emptyset$ ise ya da $\psi \circ \varphi^{-1}$ ve $\varphi \circ \psi^{-1}$ geçiş dönüşümlerinin ikisi de pürüzsüz ise **pürüzsüz uyumlu** (smoothly compatible) haritalar denir. O zaman her geçiş dönüşümü, $\mathbb{R}^n$'nin açık kümeleri arasında bir [[diffeomorphism|difeomorfizma]]dır.
 :::
 
-İki yön de gereklidir. $\mathbb{R}$'den $\mathbb{R}$ üzerine $t \mapsto t^3$ dönüşümü pürüzsüz ve bir homeomorfizmadır, ama tersi $0$ noktasında pürüzsüz değildir. Buna aşağıda döneceğiz.
+İki yön de gereklidir. $\mathbb{R}$'den $\mathbb{R}$ üzerine $t \mapsto t^3$ dönüşümü pürüzsüz ve bir homeomorfizmadır, ama tersi $0$ noktasında pürüzsüz değildir.
 
 ::: proposition prop:smf-stereographic-transition (Stereografik geçiş dönüşümü)
 $S^2$ üzerindeki stereografik haritalar $\varphi_N$ ve $\varphi_S$, görüntüleri $\mathbb{R}^2 \setminus \{ \mathbf{0} \}$ olan $S^2 \setminus \{ N, S \}$ kümesinde örtüşür. Geçiş dönüşümü
@@ -37,7 +37,7 @@ $$ \frac{1}{r^4} \begin{pmatrix} r^2 - 2(u^1)^2 & -2u^1u^2 \\ -2u^1u^2 & r^2 - 2
 determinantı da $\big( (r^2 - 2(u^1)^2)(r^2 - 2(u^2)^2) - 4(u^1u^2)^2 \big)/r^8 = (r^4 - 2r^4)/r^8 = -1/r^4$ eder.
 :::
 
-$\iota$ dönüşümü, birim çembere göre ters çevirmedir. @fig:smf-transition bunun kutupsal bir ızgaraya ne yaptığını gösteriyor. $0$ noktasından çıkan her ışın kendine gider, $r$ yarıçaplı çember $1/r$ yarıçaplı çembere gider ve birim çember sabit kalır. Jacobi determinantının işareti negatiftir: $\iota$ yönlendirmeyi tersine çevirir. Bu işareti Bölüm 9'da yeniden göreceğiz. Orada bir yönlendirmenin haritalarını özenle seçmemizi gerektirir.
+$\iota$ dönüşümü, birim çembere göre ters çevirmedir. @fig:smf-transition bunun kutupsal bir ızgaraya ne yaptığını gösteriyor. $0$ noktasından çıkan her ışın kendine gider, $r$ yarıçaplı çember $1/r$ yarıçaplı çembere gider ve birim çember sabit kalır. Jacobi determinantının işareti negatiftir: $\iota$ yönlendirmeyi tersine çevirir.
 
 ::: figure fig:smf-transition {fig=g4-smf-transition width=0.9}
 İki stereografik haritanın $\mathbf{u} \mapsto \mathbf{u}/\lVert \mathbf{u} \rVert^2$ geçiş dönüşümü. (a) Yarıçapları $0.5$, $1$ ve $2$ olan ve boyalı bir dilimi bulunan kutupsal ızgara. (b) Görüntüsü: $0.5$ ve $2$ yarıçaplı çemberler yer değiştirir, ışınlar ve birim çember yerinde kalır, dilim birim çemberin dışına geçer.
@@ -108,7 +108,7 @@ $\varphi(t) = t$ ve $\psi(t) = t^3$ dönüşümleri, $\mathbb{R}$'nin tanım kü
 $\psi$ dönüşümü, sürekli tersi $t \mapsto t^{1/3}$ olan, $\mathbb{R}$'den $\mathbb{R}$'ye sürekli ve birebir örten bir dönüşümdür, yani bir homeomorfizmadır ve $(\mathbb{R}, \psi)$ bir haritadır. Tek haritalı bir atlas pürüzsüz bir atlastır, çünkü bir haritanın kendisine geçiş dönüşümü birim dönüşümdür. $\varphi \circ \psi^{-1}(t) = t^{1/3}$ geçiş dönüşümünün $0$ noktasındaki fark bölümü $h^{1/3}/h = h^{-2/3}$'tür ve $h \to 0$ iken sınırlı değildir. Bu yüzden $0$ noktasında türevlenebilir değildir ve haritalar uyumlu değildir. @thm:smf-maximal-atlas gereğince iki maksimal atlas farklıdır.
 :::
 
-@fig:smf-cube-root iki geçiş dönüşümünü gösteriyor. Küp kökün $0$ noktasında düşey bir teğeti vardır. İki yapı farklı harita kümeleridir, ama adların değiştirilmesi farkıyla aynı manifoldu verirler. Bölüm 2, $t \mapsto t^{1/3}$ dönüşümünün $\psi$ haritalı $\mathbb{R}$'den $\varphi$ haritalı $\mathbb{R}$'ye bir difeomorfizma olduğunu gösterir. Yani iki manifold difeomorfizma farkıyla aynıdır, tıpkı sayfa numaraları farklı olan bir kitabın iki nüshasının aynı kitap olması gibi.
+@fig:smf-cube-root iki geçiş dönüşümünü gösteriyor. Küp kökün $0$ noktasında düşey bir teğeti vardır. İki yapı farklı harita kümeleridir. Bölüm 2, $t \mapsto t^{1/3}$ dönüşümünün $\psi$ haritalı $\mathbb{R}$'den $\varphi$ haritalı $\mathbb{R}$'ye bir difeomorfizma olduğunu gösterir; yani iki manifold difeomorfizma farkıyla aynıdır.
 
 ::: figure fig:smf-cube-root {fig=g4-smf-cube-root width=0.8}
 $\mathbb{R}$'nin $\varphi(t) = t$ ve $\psi(t) = t^3$ haritalarının geçiş dönüşümleri. (a) $\psi \circ \varphi^{-1}(t) = t^3$ pürüzsüzdür. (b) $\varphi \circ \psi^{-1}(t) = t^{1/3}$ dönüşümünün $0$ noktasında düşey bir teğeti vardır, bu yüzden pürüzsüz değildir.
@@ -152,11 +152,11 @@ Bu topolojide her $U_\alpha$ açıktır. $\varphi_\alpha$ dönüşümü $U_\alph
 Manifold koşullarını kontrol etmek kalıyor. $M$, haritalar sayesinde yerel Öklidyendir. Hausdorff'tur: aynı $U_\alpha$ kümesindeki iki noktanın, $\mathbb{R}^n$'nin açık bir kümesine homeomorf olan $U_\alpha$ içinde ayrık komşulukları vardır ve ayrık $U_\alpha$ ile $U_\beta$ kümelerinin iki noktası bu kümelerle ayrılır. İkinci sayılabilirdir: $\mathbb{R}^n$'nin açık bir kümesine homeomorf bir uzay olarak her $U_\alpha$'nın sayılabilir bir tabanı vardır ve sayılabilir çoklukta $U_\alpha$ $M$'yi örter. Son olarak, haritalar koşul 3 gereğince pürüzsüz uyumludur.
 :::
 
-Koşul 5 Hausdorff özelliğini, koşul 4 sayılabilir tabanı verir. İki orijinli doğruda $0_1$ ve $0_2$ noktaları için koşul 5 bozulur.
+İki orijinli doğruda $0_1$ ve $0_2$ noktaları için koşul 5 bozulur.
 
 ## Bir atlası bilgisayarla test etmek
 
-Geçiş dönüşümlerinin pürüzsüz olduğunun ispatı asıl testtir. Bununla birlikte bilgisayarla yapılan bir test, bir haritadaki yanlış işaret ya da yanlış tanım kümesi gibi hataları çabuk bulur. `examples/G4/atlas` paketi, $S^2$'nin bir haritasını dört fonksiyonla tanımlar: tanım kümesinin noktaları için bir test, $\varphi$ dönüşümü, $\varphi^{-1}$ tersi ve görüntüsünün noktaları için bir test.
+Bir atlasın bilgisayarla yapılan testi, bir haritadaki yanlış işaret ya da yanlış tanım kümesi gibi hataları çabuk bulur. `examples/G4/atlas` paketi, $S^2$'nin bir haritasını dört fonksiyonla tanımlar: tanım kümesinin noktaları için bir test, $\varphi$ dönüşümü, $\varphi^{-1}$ tersi ve görüntüsünün noktaları için bir test.
 
 ::: algorithm alg:smf-transition (Bir atlasın geçiş dönüşümlerini test etmek)
 Girdi: $S^2$'nin iki haritası $(U, \varphi)$ ve $(V, \psi)$, bir $[-L, L]^2$ karesi, bir $n$ ızgara boyutu ve bir $m > 0$ payı.

@@ -1,7 +1,7 @@
 ---
 title: "Kısmi özyinelemeli fonksiyonlar"
 source: content/F5-computability/04-partial-recursive/02-murec-partial.md
-source_hash: "703f6fd3"
+source_hash: "f93949cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Vektör demetleri
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "66ff78d4"
+source_hash: "ad6c675d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $E$ manifoldu toplam uzay, $M$ taban ve $\pi$ izdüşümdür. Rankı $1$ olan bi
 @def:vbd-vector-bundle tanımındaki 2. koşulda olduğu gibi bir $\Phi$ dönüşümüne, $E$'nin $U$ üzerinde **yerel aşikârlaştırma**sı (local trivialization) denir. $\xi \in E_p$ için $\Phi(\xi) = (\pi(\xi), \Phi_p(\xi))$ yazarız. Böylece $\Phi_p \colon E_p \to \mathbb{R}^k$ doğrusal bir izomorfizmadır. Bütün $M$ üzerinde bir yerel aşikârlaştırma, global bir aşikârlaştırmadır.
 :::
 
-@fig:vbd-trivialization, üst üste binen aralıklar üzerinde tek bir doğru demetinin iki yerel aşikârlaştırmasını çiziyor. Her biri demeti kendi aralığı üzerinde düzleştirir ve aralarındaki fark her lifte bir çarpandır.
+@fig:vbd-trivialization, üst üste binen aralıklar üzerinde tek bir doğru demetinin iki yerel aşikârlaştırmasını çiziyor.
 
 ::: figure fig:vbd-trivialization {fig=g4-vbd-trivialization width=1.0}
 $U_\alpha \cup U_\beta$ aralığı üzerinde, bir doğru şeridi olarak çizilen bir doğru demeti. (a) $U_\alpha$ üzerindeki $\Phi_\alpha$ aşikârlaştırması, $U_\alpha$ üzerindeki doğruları dikey yapar ve $\pm 1$ yüksekliklerini işaretler. (b) $U_\beta$ üzerindeki $\Phi_\beta$ aşikârlaştırması aynısını başka işaretlerle yapar. (c) Kesişimde $\Phi_\alpha$ içindeki yükseklik, $\Phi_\beta$ içindeki yüksekliğin $g_{\alpha\beta}(p)$ katıdır ve $g_{\alpha\beta}(p)$ çarpanı $p$ ile değişir.
@@ -39,11 +39,11 @@ $$ \Phi \Big( p, \sum_{i=1}^n v^i \frac{\partial}{\partial x^i}\Big|_p \Big) = \
 $\pi^{-1}(U) \subseteq TM$ kümesini $U \times \mathbb{R}^n$ üzerine götürür ve her teğet uzayda doğrusaldır. Ardından $\varphi \times \mathrm{id}$ uygulanırsa, $TM$'nin @eq:tgt-natural-chart doğal haritası elde edilir, dolayısıyla bu bir difeomorfizmadır. Böylece @thm:tgt-tangent-bundle gereğince $TM$, rankı $n$ olan bir vektör demetidir ve her harita bir yerel aşikârlaştırma verir. Aynı biçimde $\sum_i \xi_i \, dx^i|_p$ ifadesinin $(\xi_1, \dots, \xi_n)$ bileşenleri, $T^*M$'nin yerel aşikârlaştırmalarını verir (@def:tgt-cotangent-bundle).
 :::
 
-$E_1$ Möbius şeridinin @eq:vbd-mobius-chart yerel aşikârlaştırmaları vardır, ama onu henüz pürüzsüz bir manifold yapmadık. Aşağıdaki @prop:vbd-mobius bunu genel bir yapıyla yapar.
+$E_1$ Möbius şeridinin @eq:vbd-mobius-chart yerel aşikârlaştırmaları vardır, ama şerit henüz pürüzsüz bir manifold değildir. Aşağıdaki @prop:vbd-mobius onu genel bir yapıyla pürüzsüz bir manifold yapar.
 
 ## Geçiş fonksiyonları
 
-Üst üste binen kümeler üzerindeki iki yerel aşikârlaştırma, aynı lifi $\mathbb{R}^k$ ile iki yolla karşılaştırır. Aralarındaki fark her noktada tersinir bir matristir. Tersinir gerçek $k \times k$ matrislerin grubunu $\mathrm{GL}(k, \mathbb{R})$ ile yazarız. Bu grup $\mathbb{R}^{k^2}$ içinde açık bir kümedir.
+Üst üste binen kümeler üzerindeki iki yerel aşikârlaştırma, aynı lifi $\mathbb{R}^k$ ile iki yolla karşılaştırır. Tersinir gerçek $k \times k$ matrislerin grubunu $\mathrm{GL}(k, \mathbb{R})$ ile yazarız. Bu grup $\mathbb{R}^{k^2}$ içinde açık bir kümedir.
 
 ::: definition def:vbd-transition (Geçiş fonksiyonu)
 $\Phi_\alpha$ ve $\Phi_\beta$, $E$'nin sırasıyla $U_\alpha$ ve $U_\beta$ üzerindeki yerel aşikârlaştırmaları olsun. $p \in U_\alpha \cap U_\beta$ için $\Phi_{\alpha, p} \circ \Phi_{\beta, p}^{-1}$ dönüşümü, $\mathbb{R}^k$'nin doğrusal bir izomorfizmasıdır. Bu dönüşümün $g_{\alpha\beta}(p)$ matrisi şöyle tanımlanır:
@@ -259,7 +259,7 @@ Her lifte doğrusal bir izomorfizma olan, $M$ üzerindeki bir $F \colon E \to E'
 $F$ birebir örtendir ve tersi her lifte doğrusaldır. Her noktanın yakınında, $E$'nin $\Phi$ ve $E'$'nin $\Phi'$ yerel aşikârlaştırmalarını tek bir $U$ kümesi üzerinde seçin. O zaman $A(p)$ tersinir olmak üzere $\Phi' \circ F \circ \Phi^{-1}(p, v) = (p, A(p) v)$ ve $\Phi \circ F^{-1} \circ \Phi'^{-1}(p, w) = (p, A(p)^{-1} w)$ olur. Cramer kuralı gereğince $A(p)^{-1}$'in elemanları pürüzsüzdür, dolayısıyla $F^{-1}$ pürüzsüzdür.
 :::
 
-Bir örtü üzerindeki iki koçevrim, pürüzsüz $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$ dönüşümleri için $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ olduğunda izomorf demetler verir: $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ dönüşümleri bir araya gelerek bir izomorfizma oluşturur. $\Phi_\alpha$ aşikârlaştırmaları olan bir $E$ demeti, $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$ ile, geçiş fonksiyonlarından @thm:vbd-cocycle teoreminin kurduğu demete izomorftur. Dolayısıyla o demet, izomorfizma farkıyla tektir. Şimdi Möbius şeridini, iki yay üzerindeki bir koçevrimden pürüzsüz bir demet yapabiliriz.
+Bir örtü üzerindeki iki koçevrim, pürüzsüz $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$ dönüşümleri için $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ olduğunda izomorf demetler verir: $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ dönüşümleri bir araya gelerek bir izomorfizma oluşturur. $\Phi_\alpha$ aşikârlaştırmaları olan bir $E$ demeti, $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$ ile, geçiş fonksiyonlarından @thm:vbd-cocycle teoreminin kurduğu demete izomorftur. Dolayısıyla o demet, izomorfizma farkıyla tektir.
 
 ::: proposition prop:vbd-mobius (Möbius demeti)
 $S^1$'i $U_1 = S^1 \setminus \{ (1, 0) \}$ ve $U_2 = S^1 \setminus \{ (-1, 0) \}$ ile örtün. Kesişimleri, çemberin açık üst yarısı $A$ ile açık alt yarısı $B$'nin birleşimidir. Şunu alın:

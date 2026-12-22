@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam mı yoksa refleksif mi olduğuna karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini bilirsiniz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve dağılımlarla tanıştınız. Bu beceriler birkaç yol açar.
+Artık fonksiyonların ve operatörlerin normlarını hesaplayabilir, bir normlu uzayın tam ya da refleksif olup olmadığına karar verebilirsiniz. Hahn-Banach teoremini, düzgün sınırlılık ilkesini ve açık dönüşüm teoremini kullanabilir, zayıf ve zayıf-yıldız topolojilerini biliyorsunuz. Bir operatörün spektrumunu hesaplayabilir, Fredholm alternatifini ve kompakt öz-eşlenik operatörler için spektral teoremi ispatlayabilirsiniz. Gelfand dönüşümüyle birlikte Banach cebirleriyle ve dağılımlarla tanıştınız. Bu beceriler birkaç yol açar.
 
 ## N8 Fourier Analizi
 
@@ -30,7 +30,7 @@ Kısım 7.5 kompakt bir metrik uzayın her sürekli dönüşümü için değişm
 
 ## N20 Geometrik Ölçü Teorisi
 
-Bölüm 7, bir dual uzayın birim yuvarının zayıf-yıldız kompakt olduğunu ve $C(K)$ uzayının dualinin bir ölçüler uzayı olduğunu ispatladı. N20 bu kompaktlığı ölçülere ve diferansiyel formların duali olan akımlara uygular. Federer ve Fleming'in kompaktlık teoremini ve en küçük alanlı yüzeylerin düzenliliğini ispatlar. G4 de gerekir.
+Bölüm 7, bir dual uzayın birim yuvarının zayıf-yıldız kompakt olduğunu ispatladı; $C(K)$ uzayının duali ise bir ölçüler uzayıdır. N20 bu kompaktlığı ölçülere ve diferansiyel formların duali olan akımlara uygular. Federer ve Fleming'in kompaktlık teoremini ve en küçük alanlı yüzeylerin düzenliliğini ispatlar. G4 de gerekir.
 
 ## Olasılık: P6 ve P8
 
@@ -38,7 +38,7 @@ Sonlu varyanslı rastgele değişkenler, bir olasılık uzayının $L^2$ Hilbert
 
 ## C17 Dışbükey Analiz
 
-Bölüm 4 dışbükey kümeleri kapalı hiperdüzlemlerle ayırdı, Kısım 7.7 ise Krein-Milman teoremini ispatladı. C17 sonsuz boyuttaki ayırmadan başlar ve dışbükey eşlenikleri, alt diferansiyelleri ve Fenchel ile Rockafellar dualitesini kurar. Eniyilemenin iç nokta yöntemleriyle biter. C4 Optimizasyon da gerekir.
+Bölüm 4 dışbükey kümeleri kapalı hiperdüzlemlerle ayırdı, Kısım 7.7 ise Krein-Milman teoremini ispatladı. C17 sonsuz boyuttaki ayırmadan başlar ve dışbükey eşlenikleri, alt diferansiyelleri ve Fenchel ile Rockafellar dualitesini kurar. Optimizasyonun iç nokta yöntemleriyle biter. C4 Optimizasyon da gerekir.
 
 ## F22 İspat Madenciliği ve X6 Yoğunlaşmış Matematik
 

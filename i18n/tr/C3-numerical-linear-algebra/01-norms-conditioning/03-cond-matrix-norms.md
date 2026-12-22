@@ -1,7 +1,7 @@
 ---
 title: Matris normları
 source: content/C3-numerical-linear-algebra/01-norms-conditioning/03-cond-matrix-norms.md
-source_hash: "dcca349f"
+source_hash: "020441d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A2, kare bir matrisin [[operator-norm|operatör normunu]] tanımladı (@def:man-
 $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert Ax \rVert}{\lVert x \rVert} . $$ {#eq:cond-operator-norm}
 İki tarafta da $p$-norm kullanırsak $\lVert A \rVert_p$ yazarız. A2'deki formüller dikdörtgen matrisler için aynı ispatlarla geçerlidir: $\lVert A \rVert_1$, $|A|$ matrisinin en büyük sütun toplamıdır, $\lVert A \rVert_\infty$ en büyük satır toplamıdır ve $\lVert A \rVert_2 = \sigma_1(A)$'dır. Burada $|A|$, $|a_{ij}|$ modüllerinden oluşan matristir. $A$'nın sütun toplamları $A^*$'ın satır toplamları olduğundan $\lVert A \rVert_1 = \lVert A^* \rVert_\infty$ olur.
 
-Rankı bir olan matrislerin operatör normu basittir ve bu bölümde onu birkaç kez kullanırız.
+Rankı bir olan matrislerin operatör normu basittir.
 
 ::: lemma lem:cond-rank-one (Rankı bir olan bir matrisin normu)
 $a \in F^m$ ve $b \in F^n$ olsun. $F^n$ ve $F^m$ üzerinde normlar verilmiş olsun ve $\lVert \cdot \rVert_D$, $F^n$ üzerindeki normun dual normu olsun. O zaman $\lVert a b^* \rVert = \lVert a \rVert \, \lVert b \rVert_D$ olur.
@@ -102,7 +102,7 @@ for steps = 1; steps <= maxit; steps++ {
 
 ## Üniter değişmez normlar
 
-2-norm ve Frobenius normu, $A$ bir üniter matrisle çarpıldığında değişmez. Bu normlar yalnızca tekil değerleri görür.
+2-norm ve Frobenius normu, $A$ bir üniter matrisle çarpıldığında değişmez.
 
 ::: definition def:cond-unitarily-invariant (Üniter değişmez norm)
 $m \times n$ matrisler üzerindeki bir norma, her $A$ için ve $m$ mertebeli her üniter $U$ ile $n$ mertebeli her üniter $V$ için $\lVert UAV \rVert = \lVert A \rVert$ oluyorsa **üniter değişmez** (unitarily invariant) denir.

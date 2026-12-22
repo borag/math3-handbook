@@ -1,12 +1,12 @@
 ---
 title: Başlangıç için dört uzay
 source: content/G4-manifolds/01-smooth-manifolds/01-smf-four-examples.md
-source_hash: "e687ceca"
+source_hash: "d8da339e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Tanımlardan önce, @fig:smf-opening içindeki dört test uzayına tek tek bakıyoruz. Her biri için iki soru soruyoruz. Uzay nerede yaşıyor? Ve uzayın bir noktasına nasıl koordinatlar veririz?
+Tanımlardan önce, @fig:smf-opening içindeki dört test uzayına tek tek bakıyoruz. Her biri için uzayın nerede yaşadığını ve noktalarına nasıl koordinat verdiğimizi soruyoruz.
 
 ## Küre
 
@@ -22,7 +22,7 @@ Yarıçapları $a > b > 0$ olan dönel simit, şu dönüşümün görüntüsüd�
 $$ \mathbf{x}(u, v) = \big( (a + b\cos v)\cos u, \ (a + b\cos v)\sin u, \ b\sin v \big) . $$ {#eq:smf-torus}
 $u$ açısı dönme ekseninin etrafında, $v$ açısı ise tüpün etrafında döner. Simidin bir noktasının birçok açı ikilisi vardır: $(u, v)$, $(u + 2\pi, v)$, $(u, v + 2\pi)$ ve benzerleri. Tek bir ikili elde etmek için her açıya $2\pi$ uzunluğunda bir aralık seçeriz. $u \in (0, 2\pi)$ ve $v \in (0, 2\pi)$ alırsak $u = 0$ çemberini ve $v = 0$ çemberini kaybederiz. Açık aralıkların dört seçimi, yani her açı için $(0, 2\pi)$ ya da $(-\pi, \pi)$, simidi birlikte örten dört koordinat dönüşümü verir (@fig:smf-torus-charts).
 
-Simidin ikinci bir betimlemesi vardır: iki çemberin $S^1 \times S^1$ çarpımı. $S^1 \times S^1$'in bir noktası, birim karmaşık sayıların $(e^{iu}, e^{iv})$ ikilisidir ve $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ dönüşümü dönel simit üzerine bir homeomorfizmadır. Bu ikinci betimleme $\mathbb{R}^3$'ü hiç kullanmaz. $\mathbb{C}^2 = \mathbb{R}^4$ içinde yaşar ve $a$ ile $b$ sayılarının hiçbir rolü yoktur.
+Simidin ikinci bir betimlemesi vardır: iki çemberin $S^1 \times S^1$ çarpımı. $S^1 \times S^1$'in bir noktası, birim karmaşık sayıların $(e^{iu}, e^{iv})$ ikilisidir ve $(e^{iu}, e^{iv}) \mapsto \mathbf{x}(u, v)$ dönüşümü dönel simit üzerine bir homeomorfizmadır.
 
 ## Projektif düzlem
 
@@ -42,7 +42,7 @@ $\mathbb{R}^3$'ün bir dönmesi, $A^{\mathsf T} A = I$ ve $\det A = 1$ koşullar
 
 Her durumda uzayı örten koordinat dönüşümleri bulduk ve her dönüşüm, uzayın bir parçasından $\mathbb{R}^2$ ya da $\mathbb{R}^3$'ün bir açık kümesi üzerine birebir bir dönüşümdür. İki dönüşümün örtüştüğü yerde bir noktanın iki koordinat kümesi vardır ve bir kümeden ötekine geçiş, $\mathbb{R}^n$'nin açık kümeleri arasında bir dönüşümdür. Küre ve simit üzerinde bu geçişler pürüzsüzdür; bu, N2 ile kontrol edilebilir. $\mathbb{R}P^2$ üzerinde $(x/z, y/z)$'den $(y/x, z/x)$'e geçiş $s \ne 0$ üzerinde $(s, t) \mapsto (t/s, 1/s)$ dönüşümüdür ve o da pürüzsüzdür.
 
-Bu bölümün fikri, bu pürüzsüz koordinat değişimlerini tanım yapmaktır. Pürüzsüz manifold, koordinat değişimleri pürüzsüz olan bir koordinat dönüşümleri ailesiyle donatılmış bir uzaydır. Herhangi bir $\mathbb{R}^N$ içinde yer alması gerekmez. Bu, $\mathbb{R}P^2$ ve $SO(3)$ için, daha sonra da fizikten ve grup teorisinden gelen uzaylar için önemlidir. G3, $\mathbb{R}^3$ içindeki yüzeylerle çalıştı; orada yüzeyin çevresindeki uzay işin büyük kısmını yapıyordu. Bundan sonra bütün işi haritalar yapar.
+Bu bölümün fikri, bu pürüzsüz koordinat değişimlerini tanım yapmaktır. Pürüzsüz manifold, koordinat değişimleri pürüzsüz olan bir koordinat dönüşümleri ailesiyle donatılmış bir uzaydır. Herhangi bir $\mathbb{R}^N$ içinde yer alması gerekmez. Bu, $\mathbb{R}P^2$ ve $SO(3)$ için önemlidir.
 
 ::: check chk:smf-four-examples
 1. $(2, -4, 2)$'den geçen doğrunun $(x/z, y/z)$ koordinatlarını ve $(y/x, z/x)$ koordinatlarını bulun.

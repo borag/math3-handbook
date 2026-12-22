@@ -1,12 +1,12 @@
 ---
 title: Saf aşkın genişlemeler ve Lüroth teoremi
 source: content/A5-galois-theory/11-algebraic-closure/06-aclo-luroth.md
-source_hash: "6830a207"
+source_hash: "f65f4394"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Aşkınlık derecesi $n$ olan en basit genişlemeler, rasyonel fonksiyonlar cisimleri $K(t_1, \dots, t_n)$'dir. Bu kısımda $K(t)$'nin hangi alt cisimlerinin yine $K(t)$ gibi göründüğünü soruyoruz. Lüroth teoremi, $K$'nin kendisi dışında hepsinin böyle olduğunu söyler. Çember klasik örneği verir.
+Aşkınlık derecesi $n$ olan en basit genişlemeler, rasyonel fonksiyonlar cisimleri $K(t_1, \dots, t_n)$'dir. Bu kısımda $K(t)$'nin hangi alt cisimlerinin yine $K(t)$ gibi göründüğünü soruyoruz. Lüroth teoremi, $K$'nin kendisi dışında hepsinin böyle olduğunu söyler.
 
 ## Saf aşkın genişlemeler
 
@@ -14,7 +14,7 @@ Aşkınlık derecesi $n$ olan en basit genişlemeler, rasyonel fonksiyonlar cisi
 $K$ üzerinde cebirsel bağımsız bir $B$ kümesi için $L = K(B)$ ise $L/K$ genişlemesine **saf aşkın genişleme** (purely transcendental extension) denir.
 :::
 
-O zaman $B$ bir aşkınlık tabanıdır ve $L$, $x_b$, $b \in B$ değişkenlerindeki rasyonel fonksiyonlar cismine izomorftur. @thm:aclo-degree-invariant gereğince her $L/K$ genişlemesi, saf aşkın bir genişlemenin cebirsel genişlemesidir: @fig:aclo-tower içindeki gibi $K \subseteq K(B) \subseteq L$. $K(B)$ cismi $B$'nin seçimine bağlıdır. $\mathbb{Q}(x)$ içinde hem $\mathbb{Q}(x)$ hem $\mathbb{Q}(x^2)$, $\mathbb{Q}$ üzerinde saf aşkındır ve $\mathbb{Q}(x)$, ikincisi üzerinde 2. dereceden cebirseldir.
+O zaman $B$ bir aşkınlık tabanıdır ve $L$, $x_b$, $b \in B$ değişkenlerindeki rasyonel fonksiyonlar cismine izomorftur. @thm:aclo-degree-invariant gereğince her $L/K$ genişlemesi, saf aşkın bir genişlemenin cebirsel genişlemesidir: @fig:aclo-tower içindeki gibi $K \subseteq K(B) \subseteq L$.
 
 $K(t)$'nin, tek bir rasyonel fonksiyonun ürettiği alt cisim üzerindeki derecesini hesaplamak kolaydır.
 
@@ -30,7 +30,7 @@ $m = \max(\deg f, \deg g)$ ve $F(X) = f(X) - u\,g(X)$ olsun. O zaman $F(t) = 0$.
 Geriye $F$'nin $K(u)$ üzerinde indirgenemez olduğunu göstermek kalır. $F$'yi $K[u][X] = K[X][u]$ içinde bir eleman olarak görün. $K[X]$ üzerinde $u$'ya göre bir polinom olarak $F = f(X) - g(X)\,u$'dur; derecesi 1'dir ve katsayıları $f$ ile $g$ aralarında asaldır. $K[X][u]$ içindeki bir çarpanlara ayırmada çarpanlardan birinin $u$'ya göre derecesi 0'dır; bu, hem $f$'yi hem $g$'yi bölen bir $h(X)$ polinomudur. Yani $h$ sabittir ve $F$, $K[u][X]$ içinde indirgenemezdir. $F$, $K[u]$ üzerinde ilkeldir, çünkü katsayılarının ortak bir çarpanı $X$'e göre derecesi 0 olan bir çarpan olurdu. @prop:pring-irreducible-over-fraction-field gereğince $F$, $K(u)[X]$ içinde indirgenemezdir.
 :::
 
-Böylece $[\mathbb{Q}(t) : \mathbb{Q}(t^2)] = 2$ olur ve minimal polinom $X^2 - t^2$'dir. Ayrıca $t + 1/t = (t^2 + 1)/t$ olduğundan $[\mathbb{Q}(t) : \mathbb{Q}(t + 1/t)] = 2$'dir ve minimal polinom $X^2 - (t + 1/t)X + 1$'dir. Özel olarak, ancak ve ancak $ad - bc \neq 0$ olmak üzere $u = (at + b)/(ct + d)$ ise $K(u) = K(t)$ olur.
+Böylece $[\mathbb{Q}(t) : \mathbb{Q}(t^2)] = 2$ olur ve minimal polinom $X^2 - t^2$'dir. Özel olarak, ancak ve ancak $ad - bc \neq 0$ olmak üzere $u = (at + b)/(ct + d)$ ise $K(u) = K(t)$ olur.
 
 ## Lüroth teoremi
 
@@ -65,11 +65,9 @@ $f(X) - u\,g(X) \in M[X]$ polinomunun kökü $t$'dir, bu yüzden $P$ onu $M[X]$ 
 4. $h(t) = h(-t)$ olan rasyonel fonksiyonların $M$ cismi için $[\mathbb{Q}(t) : M] = 2$'dir, çünkü $t \mapsto -t$, sabit cismi $M$ olan ve mertebesi 2 olan bir otomorfizmadır (@thm:ftgt-artin). $t$'nin $M$ üzerindeki minimal polinomu $X^2 - t^2$'dir, yani $M = \mathbb{Q}(t^2)$.
 :::
 
-$\mathbb{C}$ üzerinde teorem iki değişkene genişler. Aşkınlık derecesi 2 olan ve $\mathbb{C}(s, t)$'nin üzerinde sonlu olduğu, $\mathbb{C}$ ile $\mathbb{C}(s, t)$ arasındaki her cisim yine saf aşkındır. Bu, Castelnuovo teoremidir ve çok daha zordur. Karakteristiği $p$ olan cisimler üzerinde geçersiz olabilir. Üç değişkende $\mathbb{C}$ üzerinde bile geçersizdir: $\mathbb{C}$ ile $\mathbb{C}(s, t, r)$ arasında, aşkınlık derecesi 3 olan ve saf aşkın olmayan cisimler vardır.
-
 ## Çemberin parametrelenmesi
 
-$h(x, y) = 0$ polinom denklemiyle verilen bir eğrinin fonksiyon cismi vardır: $h$ indirgenemez ise $K[x, y]/(h)$'nin kesirler cismi. $x^2 + y^2 = 1$ çemberi için bu cisim, $x$ aşkın ve $y^2 = 1 - x^2$ olan $K(x, y)$'dir; aşkınlık derecesi 1'dir. Lüroth teoremi bunun saf aşkın olup olmadığını sorar. Çember için öyledir ve üreteç geometriden gelir.
+$h(x, y) = 0$ polinom denklemiyle verilen bir eğrinin fonksiyon cismi vardır: $h$ indirgenemez ise $K[x, y]/(h)$'nin kesirler cismi. $x^2 + y^2 = 1$ çemberi için bu cisim, $x$ aşkın ve $y^2 = 1 - x^2$ olan $K(x, y)$'dir; aşkınlık derecesi 1'dir.
 
 ::: proposition prop:aclo-circle (Çember rasyoneldir)
 $K$ karakteristiği 2 olmayan bir cisim olsun ve $K(x, y)$, $x^2 + y^2 = 1$ çemberinin fonksiyon cismi olsun. $t = y/(1 + x)$ olsun. O zaman $K(x, y) = K(t)$ olur, $t$, $K$ üzerinde aşkındır ve şu eşitlikler sağlanır:
@@ -86,7 +84,7 @@ $t$ elemanı $K(x, y)$ içindedir; $x$ aşkın olduğundan $1 + x \neq 0$ olduğ
 $(-1, 0)$ noktasından geçen ve eğimi $t$ olan doğru, $x^2 + y^2 = 1$ çemberiyle bir noktada daha kesişir: $((1 - t^2)/(1 + t^2), 2t/(1 + t^2))$. $t = 1/2$, $2/3$ ve $3/4$ olan doğrular $(3/5, 4/5)$, $(5/13, 12/13)$ ve $(7/25, 24/25)$ rasyonel noktalarını verir.
 :::
 
-Geometrik olarak $t$, @fig:aclo-circle içindeki gibi, $(-1, 0)$ ile $(x, y)$ noktalarından geçen doğrunun eğimidir. Rasyonel bir eğim rasyonel bir nokta verir ve $(-1, 0)$ noktasından farklı rasyonel bir nokta rasyonel bir eğim verir. Paydaları temizleyince $t = q/p$, $(p^2 - q^2, 2pq, p^2 + q^2)$ Pisagor üçlüsünü verir. $t = 2/3$ için bu üçlü $(5, 12, 13)$'tür.
+Geometrik olarak $t$, @fig:aclo-circle içindeki gibi, $(-1, 0)$ ile $(x, y)$ noktalarından geçen doğrunun eğimidir. Rasyonel bir eğim rasyonel bir nokta verir ve $(-1, 0)$ noktasından farklı rasyonel bir nokta rasyonel bir eğim verir. Paydaları temizleyince $t = q/p$, $(p^2 - q^2, 2pq, p^2 + q^2)$ Pisagor üçlüsünü verir.
 
 $x^2 + y^2 = z^2$ konisi de aynı şekilde rasyoneldir ve aşkınlık derecesi 2'dir (@exr:aclo-cone). $y^2 = x^3 - x$ eğrisi öyle değildir: fonksiyon cisminin aşkınlık derecesi 1'dir ama saf aşkın değildir. Bu tür eğriler, T4'teki eliptik eğrilerdir.
 
