@@ -17,7 +17,7 @@ Seri, @thm:slaw-variance-series gereğince hemen hemen kesin yakınsar. Böyle b
 :::
 
 ::: figure fig:slaw-kronecker {fig=p3-slaw-kronecker width=1.0 panels=2}
-Adil işaretlerin tek bir yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $u_n = \sum_{k \le n} \varepsilon_k / k$ kısmi toplamları (düz çizgi) ve bunların $\frac1n \sum_{k < n} u_k$ hareketli ortalaması (kesikli çizgi): ikisi de aynı değere yerleşir. (b) Ortalamanın $u_0, \ldots, u_{n-1}$ değerlerine verdiği $1/n$ ağırlıkları, $n = 10$ ve $n = 40$ için: sabit tutulan her $u_k$ değeri, $0$'a yakınsayan bir ağırlık alır.
+Adil işaretlerin tek bir yolu, $n$ en çok $10^5$ olmak üzere $\log_{10} n$'ye karşı çizilmiştir. (a) $u_n = \sum_{k \le n} \varepsilon_k / k$ kısmi toplamları (düz çizgi) ve bunların $\frac1n \sum_{k < n} u_k$ birikimli ortalaması (kesikli çizgi): ikisi de aynı değere yerleşir. (b) Ortalamanın $u_0, \ldots, u_{n-1}$ değerlerine verdiği $1/n$ ağırlıkları, $n = 10$ ve $n = 40$ için: sabit tutulan her $u_k$ değeri, $0$'a yakınsayan bir ağırlık alır.
 :::
 
 ## Kronecker lemması
@@ -86,7 +86,7 @@ Adım 3. $|X_1|$ sınırıyla baskın yakınsaklık teoremi (@thm:mct-dominated)
 :::
 
 ::: example ex:slaw-pareto-means (Sonlu ortalamalı bir Pareto dağılımı)
-$X$, $x \ge 1$ için $\mathbb{P}(X > x) = x^{-1.5}$ olan Pareto dağılımlı olsun. Ortalaması $3$'tür ve varyansı sonsuzdur. Adım 1'deki $\sum_{n \ge 1} \mathbb{P}(X > n) = \sum_n n^{-1.5} = \zeta(1.5) = 2.612$ değeri $\mathbb{E}[X] = 3$'ten küçüktür. Program, $17$, $18$ ve $19$ tohumları için hareketli ortalamaları yazdırır:
+$X$, $x \ge 1$ için $\mathbb{P}(X > x) = x^{-1.5}$ olan Pareto dağılımlı olsun. Ortalaması $3$'tür ve varyansı sonsuzdur. Adım 1'deki $\sum_{n \ge 1} \mathbb{P}(X > n) = \sum_n n^{-1.5} = \zeta(1.5) = 2.612$ değeri $\mathbb{E}[X] = 3$'ten küçüktür. Program, $17$, $18$ ve $19$ tohumları için birikimli ortalamaları yazdırır:
 
 | tohum | $n = 10^2$ | $10^4$ | $10^6$ |
 | --- | --- | --- | --- |

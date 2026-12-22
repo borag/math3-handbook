@@ -8,8 +8,8 @@ reviewed_by: ""
 
 @prop:slaw-iid-truncation ile verilen güçlü yasa, sonlu bir ortalama ister. Bu kısım, bu koşulun atılamayacağını gösterir. Önce koşul olmadığında ne olduğuna bakalım.
 
-::: example ex:slaw-cauchy-means (Cauchy değişkenlerinin hareketli ortalamaları)
-Standart Cauchy dağılımının yoğunluğu $1 / (\pi (1 + x^2))$ ifadesidir. Dağılım $0$ etrafında simetriktir, ama $|x| / (1 + x^2)$ integrallenebilir olmadığı için $\mathbb{E}[|X|] = \infty$ olur. Program bu dağılımdan, $U$ düzgün olmak üzere $\tan(\pi (U - \frac12))$ ile örnek alır ve üç tohum için $S_n / n$ hareketli ortalamalarını yazdırır:
+::: example ex:slaw-cauchy-means (Cauchy değişkenlerinin birikimli ortalamaları)
+Standart Cauchy dağılımının yoğunluğu $1 / (\pi (1 + x^2))$ ifadesidir. Dağılım $0$ etrafında simetriktir, ama $|x| / (1 + x^2)$ integrallenebilir olmadığı için $\mathbb{E}[|X|] = \infty$ olur. Program bu dağılımdan, $U$ düzgün olmak üzere $\tan(\pi (U - \frac12))$ ile örnek alır ve üç tohum için $S_n / n$ birikimli ortalamalarını yazdırır:
 
 | tohum | $n = 10$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17,11 +17,11 @@ Standart Cauchy dağılımının yoğunluğu $1 / (\pi (1 + x^2))$ ifadesidir. D
 | $8$ | $0.570$ | $1.083$ | $-0.248$ | $-0.475$ | $0.299$ | $-0.105$ |
 | $9$ | $2.463$ | $521.477$ | $61.459$ | $5.996$ | $1.132$ | $-12.360$ |
 
-Aynı tohumlarla standart normal değişkenlerin hareketli ortalamaları, $n = 10^6$ için $-0.0005$, $0.0011$ ve $-0.0002$'dir. Cauchy ortalamaları yerleşmez. $9$ tohumunda ilk $100$ değer arasındaki $5 \cdot 10^4$ civarındaki tek bir değer ortalamayı $521$'e taşır ve sonraki değerler onu ancak yavaşça geri çeker. @fig:slaw-cauchy iki türlü hareketli ortalamayı çizer.
+Aynı tohumlarla standart normal değişkenlerin birikimli ortalamaları, $n = 10^6$ için $-0.0005$, $0.0011$ ve $-0.0002$'dir. Cauchy ortalamaları yerleşmez. $9$ tohumunda ilk $100$ değer arasındaki $5 \cdot 10^4$ civarındaki tek bir değer ortalamayı $521$'e taşır ve sonraki değerler onu ancak yavaşça geri çeker. @fig:slaw-cauchy iki türlü birikimli ortalamayı çizer.
 :::
 
 ::: figure fig:slaw-cauchy {fig=p3-slaw-cauchy width=1.0 panels=2}
-$n$ en çok $10^5$ olmak üzere $S_n / n$ hareketli ortalamaları, $\log_{10} n$'ye karşı çizilmiştir; her panelde tohumlanmış beş yol vardır. (a) Standart normal değişkenler: yollar $0$'a yaklaşır. (b) Standart Cauchy değişkenler: yollar tek büyük değerlerde sıçrar ve yaklaşmaz. (b) panelinin dikey ölçeği $\pm 10$'da kesilmiştir.
+$n$ en çok $10^5$ olmak üzere $S_n / n$ birikimli ortalamaları, $\log_{10} n$'ye karşı çizilmiştir; her panelde tohumlanmış beş yol vardır. (a) Standart normal değişkenler: yollar $0$'a yaklaşır. (b) Standart Cauchy değişkenler: yollar tek büyük değerlerde sıçrar ve yaklaşmaz. (b) panelinin dikey ölçeği $\pm 10$'da kesilmiştir.
 :::
 
 $9$ tohumlu yolun davranışı bir rastlantı değil, kuraldır. Bölüm 6, karakteristik fonksiyonlarla her $n$ için $S_n / n$'nin dağılımının standart Cauchy dağılımı olduğunu gösterir. Yani bir milyon Cauchy değerinin ortalamasını almak, $0$ merkezi için tek bir değerden daha iyi bir kestirim vermez.
@@ -41,7 +41,7 @@ $$ \infty = \mathbb{E}[Y] = \int_0^\infty \mathbb{P}(Y > t) \, dt \le \sum_{n \g
 Şimdi $X_n = S_n - S_{n-1}$ olduğundan $|X_n| \le |S_n| + |S_{n-1}|$ olur. $A_n$ üzerinde iki terimden biri $C n / 2$'den büyüktür. Yani $|S_n| / n > C/2$ olur, ya da $n \ge 2$ ve $|S_{n-1}| / (n-1) > |S_{n-1}| / n > C/2$ olur, çünkü $S_0 = 0$'dır. Dolayısıyla hemen hemen kesin olarak $\limsup_n |S_n| / n \ge C/2$ olur. $C = 1, 2, 3, \ldots$ alın ve olasılığı $1$ olan sayılabilir sayıda olayın kesişimini alın.
 :::
 
-@prop:slaw-iid-truncation ile birlikte bu teorem, bağımsız ve aynı dağılımlı diziler için eksiksiz bir cevap verir. $S_n / n$ hemen hemen kesin olarak sonlu bir $c$ limitine yakınsıyorsa $\mathbb{E}[|X_1|] < \infty$ olur ve bu durumda $c = \mathbb{E}[X_1]$ olur. Cauchy dağılımı bu koşulu sağlamaz ve hareketli ortalamaları @ex:slaw-cauchy-means örneğindeki gibi davranır.
+@prop:slaw-iid-truncation ile birlikte bu teorem, bağımsız ve aynı dağılımlı diziler için eksiksiz bir cevap verir. $S_n / n$ hemen hemen kesin olarak sonlu bir $c$ limitine yakınsıyorsa $\mathbb{E}[|X_1|] < \infty$ olur ve bu durumda $c = \mathbb{E}[X_1]$ olur. Cauchy dağılımı bu koşulu sağlamaz ve birikimli ortalamaları @ex:slaw-cauchy-means örneğindeki gibi davranır.
 
 ::: pitfall pit:slaw-symmetric-centre (Simetrik bir dağılımın ortalaması olmayabilir)
 Simetrik bir dağılımın merkezi $0$'dır ve merkezi örneklem ortalamasıyla kestirmek çekicidir. Cauchy dağılımı için bu yöntem @thm:slaw-converse gereğince bozulur. @exr:slaw-cauchy-median alıştırmasının gösterdiği gibi, Cauchy dağılımı için örneklem ortancası ise merkeze yakınsar. Güçlü yasa simetrik bir dağılım değil, sonlu bir ortalama ister.
@@ -49,7 +49,7 @@ Simetrik bir dağılımın merkezi $0$'dır ve merkezi örneklem ortalamasıyla 
 
 ## Ortalaması sonsuz olan negatif olmayan değişkenler
 
-Negatif olmayan bir dizide sonsuz ortalamanın etkisi daha basittir: hareketli ortalamalar sonsuza ıraksar.
+Negatif olmayan bir dizide sonsuz ortalamanın etkisi daha basittir: birikimli ortalamalar sonsuza ıraksar.
 
 ::: proposition prop:slaw-infinite-mean (Sonsuz ortalamalar)
 $X_1, X_2, \ldots$ bağımsız, aynı dağılımlı ve negatif olmayan olsun ve $\mathbb{E}[X_1] = \infty$ olsun. O zaman hemen hemen kesin olarak $S_n / n \to \infty$ olur.
@@ -62,7 +62,7 @@ $M = 1, 2, 3, \ldots$ büyüdükçe $\min(X_1, M)$ artarak $X_1$'e yakınsar, bu
 :::
 
 ::: example ex:slaw-pareto-infinite (Ortalaması sonsuz bir Pareto dağılımı)
-$x \ge 1$ için $\mathbb{P}(X > x) = x^{-0.8}$ olsun. O zaman $\mathbb{E}[X] = \infty$ olur. Program üç tohum için hareketli ortalamaları yazdırır:
+$x \ge 1$ için $\mathbb{P}(X > x) = x^{-0.8}$ olsun. O zaman $\mathbb{E}[X] = \infty$ olur. Program üç tohum için birikimli ortalamaları yazdırır:
 
 | tohum | $n = 10$ | $10^2$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ Ortalamalar artar, ama düzenli artmaz: büyük bir değer gelmediği sürece or
 :::
 
 ::: check chk:slaw-converse
-1. $X$, $k = 1, 2, \ldots$ için $2^k$ değerini $2^{-k}$ olasılıkla alsın (St. Petersburg oyunu). @prop:slaw-infinite-mean hareketli ortalamalar hakkında ne söyler?
+1. $X$, $k = 1, 2, \ldots$ için $2^k$ değerini $2^{-k}$ olasılıkla alsın (St. Petersburg oyunu). @prop:slaw-infinite-mean birikimli ortalamalar hakkında ne söyler?
 2. $X$ simetrik olsun ve $x \ge 1$ için $\mathbb{P}(|X| > x) = 1/x$ olsun. $S_n / n$ hemen hemen kesin yakınsar mı?
 3. @thm:slaw-converse ispatında bağımsızlık nerede kullanılır?
 :::

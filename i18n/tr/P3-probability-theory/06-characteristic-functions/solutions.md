@@ -91,7 +91,7 @@ reviewed_by: ""
 
 ::: solution exr:chf-cauchy-stable
 1. @prop:chf-basic önermesinin 4. maddesi gereğince $a_k X_k$ değişkeninin karakteristik fonksiyonu $e^{-a_k \lvert t \rvert}$'dir. @prop:chf-sum gereğince toplamın karakteristik fonksiyonu $e^{-(a_1 + \cdots + a_n)\lvert t \rvert}$ olur; bu, $(a_1 + \cdots + a_n) X_1$ değişkeninin karakteristik fonksiyonudur. @thm:chf-uniqueness teoremini kullanın.
-2. $a_k = 1/n$ alın; toplam $1$ olur. Yani $n$ değerin ortalaması, her $n$ için tek bir değerle aynı dağılıma sahiptir. @ex:slaw-cauchy-means örneğindeki hareketli ortalamalar, $10\,000$ değerden sonra da bir değerden sonra olduğu kadar yayılır ve bir değere yerleşmez.
+2. $a_k = 1/n$ alın; toplam $1$ olur. Yani $n$ değerin ortalaması, her $n$ için tek bir değerle aynı dağılıma sahiptir. @ex:slaw-cauchy-means örneğindeki birikimli ortalamalar, $10\,000$ değerden sonra da bir değerden sonra olduğu kadar yayılır ve bir değere yerleşmez.
 :::
 
 ::: solution exr:chf-lattice
