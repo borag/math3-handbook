@@ -1,0 +1,10 @@
+# The labels of figs/A7/a7-grob-flow.py in Turkish.
+'$G$: the $f_i$ that are not $0$': '$G$: $0$ olmayan $f_i$''ler'
+'is a pair left?': 'çift kaldı mı?'
+'$G$ is a Gröbner basis': '$G$ bir Gröbner tabanı'
+'$r$ = remainder of $S(g, g'')$': '$S(g, g'')$ kalanı: $r$'
+'is $r = 0$?': '$r = 0$ mı?'
+'append $r$ to $G$': '$r$''yi $G$''ye ekleyin'
+'no': 'hayır'
+'yes': 'evet'
+'new pairs': 'yeni çiftler'

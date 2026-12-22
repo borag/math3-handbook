@@ -1,0 +1,10 @@
+# The labels of figs/A7/a7-grob-map.py in Turkish.
+'monomial orders': 'sıralamalar'
+'division': 'bölme'
+'Gröbner bases': 'Gröbner tabanları'
+'Buchberger''s algorithm': 'Buchberger algoritması'
+'membership': 'üyelik'
+'elimination': 'yok etme'
+'Hilbert functions': 'Hilbert fonksiyonu'
+'zeros, radicals': 'sıfırlar, radikal'
+'intersections, quotients': 'kesişim, bölüm ideali'

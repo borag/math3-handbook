@@ -1,0 +1,9 @@
+# The labels of figs/A7/a7-pdec-dictionary.py in Turkish.
+'$\text{primary component } \mathfrak{q}_i$': '$\text{primer bileşen } \mathfrak{q}_i$'
+'a piece of $V(I)$ with extra structure': '$V(I)$ içinde fazladan yapılı bir parça'
+'$\text{associated prime } \mathfrak{p}_i$': '$\text{ilişkili asal } \mathfrak{p}_i$'
+'the generic point of that piece': 'o parçanın jenerik noktası'
+'$\text{isolated prime } (x)$': '$\text{yalıtılmış asal } (x)$'
+'an irreducible component: the line $x = 0$': 'bir indirgenemez bileşen: $x = 0$ doğrusu'
+'$\text{embedded prime } (x, y)$': '$\text{gömülü asal } (x, y)$'
+'an embedded point: the origin': 'bir gömülü nokta: orijin'

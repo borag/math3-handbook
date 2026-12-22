@@ -18,7 +18,7 @@ Bölüm 7 modülleri lokalize etti, Bölüm 12 Nakayama lemmasını ispatladı. 
 
 ## A9 Lie Cebirleri
 
-Bir Lie cebiri bir modül üzerinde etki eder ve onun modülleri bir halkanın, yani evrensel sarmalayan cebirinin modülleridir. Bu cebir, Bölüm 8'deki tensör cebirinin bir bölüm cebiridir. A9, $\mathbb{C}$ üzerinde yarı basit bir Lie cebirinin her sonlu boyutlu modülünün, Bölüm 10'daki anlamda yarı basit olduğunu söyleyen Weyl teoremini ispatlar. Bölüm 8'in simetrik cebir için verdiği gibi sarmalayan cebir için bir taban veren Poincaré, Birkhoff ve Witt teoremini ispatlar. Basit modülleri de en yüksek ağırlıklarıyla sınıflandırır.
+Bir Lie cebiri bir modül üzerinde etki eder ve onun modülleri bir halkanın, yani evrensel zarf cebirinin modülleridir. Bu cebir, Bölüm 8'deki tensör cebirinin bir bölüm cebiridir. A9, $\mathbb{C}$ üzerinde yarı basit bir Lie cebirinin her sonlu boyutlu modülünün, Bölüm 10'daki anlamda yarı basit olduğunu söyleyen Weyl teoremini ispatlar. Bölüm 8'in simetrik cebir için verdiği gibi zarf cebiri için bir taban veren Poincaré, Birkhoff ve Witt teoremini ispatlar. Basit modülleri de en yüksek ağırlıklarıyla sınıflandırır.
 
 ## A10 Homolojik Cebir
 

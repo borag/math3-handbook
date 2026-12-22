@@ -1,0 +1,9 @@
+# The labels of figs/A7/a7-rlr-map.py in Turkish.
+'integral domain': 'tamlık bölgesi'
+'$A/(x_1, \dots, x_i) \text{ regular}$': '$A/(x_1, \dots, x_i) \text{ düzenli}$'
+'$\hat A \text{ regular}$': '$\hat A \text{ düzenli}$'
+'$A_{\mathfrak{p}} \text{ regular}$': '$A_{\mathfrak{p}} \text{ düzenli}$'
+'Serre': 'Serre'
+'$\text{DVR, if } d = 1$': '$\text{DVR, eğer } d = 1$'
+'$\text{unique factorization}$': '$\text{tek türlü çarpanlama}$'
+'Auslander, Buchsbaum': 'Auslander, Buchsbaum'
