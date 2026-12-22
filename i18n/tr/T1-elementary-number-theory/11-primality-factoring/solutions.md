@@ -89,7 +89,7 @@ $2046 = 2 \cdot 1023$ ve $3^{1023} \equiv 1565$, $3^{2046} \equiv 1013 \pmod{204
 :::
 
 ::: solution exr:prt-ll-converse
-$p$ tek olduğundan $M \equiv 3 \pmod 4$ ve $M \equiv 2 - 1 = 1 \pmod 3$. Karşılıklılık yasasına göre $\left(\frac{3}{M}\right) = -\left(\frac{M}{3}\right) = -1$. Ayrıca $M \equiv 7 \pmod 8$, bu yüzden $\left(\frac{2}{M}\right) = 1$. $X$ içinde Euler ölçütü $(\sqrt 3)^M = 3^{(M-1)/2} \sqrt 3 = -\sqrt 3$ ve $2^{(M-1)/2} = 1$ verir. $M$, $0 < k < M$ için $\binom{M}{k}$ binom katsayılarını böldüğünden $(a + b\sqrt 3)^M = a^M + b^M (\sqrt 3)^M = a - b\sqrt 3$. Şimdi $(1 + \sqrt 3)^2/2 = 2 + \sqrt 3 = \omega$ ve
+$p$ tek sayı olduğundan $M \equiv 3 \pmod 4$ ve $M \equiv 2 - 1 = 1 \pmod 3$. Karşılıklılık yasasına göre $\left(\frac{3}{M}\right) = -\left(\frac{M}{3}\right) = -1$. Ayrıca $M \equiv 7 \pmod 8$, bu yüzden $\left(\frac{2}{M}\right) = 1$. $X$ içinde Euler ölçütü $(\sqrt 3)^M = 3^{(M-1)/2} \sqrt 3 = -\sqrt 3$ ve $2^{(M-1)/2} = 1$ verir. $M$, $0 < k < M$ için $\binom{M}{k}$ binom katsayılarını böldüğünden $(a + b\sqrt 3)^M = a^M + b^M (\sqrt 3)^M = a - b\sqrt 3$. Şimdi $(1 + \sqrt 3)^2/2 = 2 + \sqrt 3 = \omega$ ve
 $$
 \omega^{(M+1)/2} = \frac{(1 + \sqrt 3)(1 + \sqrt 3)^M}{2 \cdot 2^{(M-1)/2}} = \frac{(1 + \sqrt 3)(1 - \sqrt 3)}{2} = -1 .
 $$

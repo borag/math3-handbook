@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ord-primitive-p
 1. 3 ve 5. 3'ün kuvvetleri $3, 2, 6, 4, 5, 1$'dir ve $\gcd(5, 6) = 1$ olmak üzere $5 \equiv 3^5$.
 2. $28 = 2^2 \cdot 7$, bu yüzden 14 ve 4 üslerini test ederiz. $2^4 = 16$ ve $2^7 = 128 \equiv 12$, dolayısıyla $2^{14} \equiv 144 \equiv -1$. İkisi de 1 değildir.
-3. $k$ tek olmak üzere $3^k$ kuvvetleri: 3, 10, 5, 11, 14, 7, 12 ve 6.
+3. $k$ tek sayı olmak üzere $3^k$ kuvvetleri: 3, 10, 5, 11, 14, 7, 12 ve 6.
 :::
 
 ::: answer chk:ord-which-n
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:ord-decimals
 1. $\operatorname{ord}_{21}(10) = \operatorname{lcm}(\operatorname{ord}_3(10), \operatorname{ord}_7(10)) = \operatorname{lcm}(1, 6) = 6$ ve $1/21 = 0.047619\ldots$. $1000 = 37 \cdot 27 + 1$ olduğu için $\operatorname{ord}_{27}(10) = 3$ ve $1/27 = 0.037037\ldots$.
-2. 4 bir karedir. Bir tek asal $p$ için $4^{(p-1)/2} = 2^{p-1} \equiv 1$, bu yüzden 4'ün mertebesi en çok $(p - 1)/2$'dir.
+2. 4 bir karedir. Tek sayı olan bir $p$ asalı için $4^{(p-1)/2} = 2^{p-1} \equiv 1$, bu yüzden 4'ün mertebesi en çok $(p - 1)/2$'dir.
 3. Periyot ancak ve ancak $p \mid 10^5 - 1$ ve $p \nmid 10 - 1$ ise 5'tir. Yani $p = 41$ ya da $p = 271$: $1/41 = 0.02439\ldots$ ve $1/271 = 0.00369\ldots$.
 :::
 
@@ -73,7 +73,7 @@ $g$ bir ilkel kök olsun. İlkel kökler $1 \leq k < p - 1$ ve $\gcd(k, p - 1) =
 :::
 
 ::: solution exr:ord-inverse-order
-$(n - 1)^2 \equiv (-1)^2 = 1$ ve $n \geq 3$ için $-1 \not\equiv 1$, bu yüzden mertebe 2'dir. Ayrıca ancak ve ancak $a^k \equiv 1$ ise $(a^{-1})^k \equiv 1$ olur, bu yüzden $a$ ve $a^{-1}$ aynı mertebeye sahiptir. $a$'nın mertebesi olan $d$ tek sayı olsun. $m$ tek olmak üzere $(-a)^m \equiv 1$ ise $a^m \equiv -1$, bu yüzden $a^{2m} \equiv 1$ ve $d \mid 2m$, dolayısıyla $d \mid m$ ve $a^m \equiv 1 \not\equiv -1$ olur, bu bir çelişkidir. Demek ki $m$ çifttir, $a^m \equiv 1$ ve $d \mid m$, bu yüzden $2d \mid m$. Ayrıca $(-a)^{2d} = a^{2d} \equiv 1$. Yani $-a$'nın mertebesi $2d$'dir.
+$(n - 1)^2 \equiv (-1)^2 = 1$ ve $n \geq 3$ için $-1 \not\equiv 1$, bu yüzden mertebe 2'dir. Ayrıca ancak ve ancak $a^k \equiv 1$ ise $(a^{-1})^k \equiv 1$ olur, bu yüzden $a$ ve $a^{-1}$ aynı mertebeye sahiptir. $a$'nın mertebesi olan $d$ tek sayı olsun. $m$ tek sayı olmak üzere $(-a)^m \equiv 1$ ise $a^m \equiv -1$, bu yüzden $a^{2m} \equiv 1$ ve $d \mid 2m$, dolayısıyla $d \mid m$ ve $a^m \equiv 1 \not\equiv -1$ olur, bu bir çelişkidir. Demek ki $m$ çifttir, $a^m \equiv 1$ ve $d \mid m$, bu yüzden $2d \mid m$. Ayrıca $(-a)^{2d} = a^{2d} \equiv 1$. Yani $-a$'nın mertebesi $2d$'dir.
 :::
 
 ::: solution exr:ord-fifth-powers
@@ -98,7 +98,7 @@ $g$ bir ilkel kök olsun. $1, \dots, p - 1$ tersinir elemanları $g^0, \dots, g^
 
 ::: solution exr:ord-universal-exponent
 1. Her mertebe $\varphi(n)$'yi böler, bu yüzden en küçük ortak katları da böler. $n \geq 3$ için $-1$ tersinir elemanının mertebesi 2'dir, bu yüzden $2 \mid \lambda_C(n)$.
-2. @prop:ord-carmichael-formula gereğince $\lambda_C(n)$, $n$'nin $q$ asal kuvvet çarpanları üzerinden $\lambda_C(q)$ değerlerinin en küçük ortak katıdır. Yani ancak ve ancak her $\lambda_C(q) \leq 2$ ise $\lambda_C(n) \leq 2$ olur. Tek asal kuvvetleri arasında yalnızca $q = 3$ için $\lambda_C(q) = p^{k-1}(p - 1) \leq 2$ olur, 2'nin kuvvetleri arasında da yalnızca 2, 4 ve 8 için olur. Yani ancak ve ancak $n \mid 24$ ise $\lambda_C(n) \leq 2$ olur ve 24'ün $n \geq 3$ olan bölenleri için $\lambda_C(n) = 2$.
+2. @prop:ord-carmichael-formula gereğince $\lambda_C(n)$, $n$'nin $q$ asal kuvvet çarpanları üzerinden $\lambda_C(q)$ değerlerinin en küçük ortak katıdır. Yani ancak ve ancak her $\lambda_C(q) \leq 2$ ise $\lambda_C(n) \leq 2$ olur. Tek sayı olan asal kuvvetleri arasında yalnızca $q = 3$ için $\lambda_C(q) = p^{k-1}(p - 1) \leq 2$ olur, 2'nin kuvvetleri arasında da yalnızca 2, 4 ve 8 için olur. Yani ancak ve ancak $n \mid 24$ ise $\lambda_C(n) \leq 2$ olur ve 24'ün $n \geq 3$ olan bölenleri için $\lambda_C(n) = 2$.
 :::
 
 ::: solution exr:ord-midy
@@ -111,8 +111,8 @@ $g$ bir ilkel kök olsun. $1, \dots, p - 1$ tersinir elemanları $g^0, \dots, g^
 :::
 
 ::: hint exr:ord-heath-brown
-1. 2, 3 ve 5 asaldır ve hiçbiri $-1$ ya da bir kare değildir. Sanı en çok iki asal için geçersizdir, bu yüzden üçünden biri için geçerlidir.
-2. $k = 2$ ile @thm:ord-power-residue gereğince bir tersinir eleman ancak ve ancak indeksi çiftse bir karedir. $\operatorname{ind}(a)$ ve $\operatorname{ind}(b)$ tekse, $\operatorname{ind}(ab) \equiv \operatorname{ind}(a) + \operatorname{ind}(b)$ çift olan $p - 1$ modülünde çifttir. Bir kare ilkel kök değildir, bu yüzden $a$ ve $b$ ilkel kökse $ab$ değildir.
+1. 2, 3 ve 5 asaldır ve hiçbiri $-1$ ya da bir kare değildir. Sanı en çok iki asal için geçersizdir, bu yüzden üçünden en az biri için geçerlidir.
+2. $k = 2$ ile @thm:ord-power-residue gereğince bir tersinir eleman ancak ve ancak indeksi çiftse bir karedir. $\operatorname{ind}(a)$ ve $\operatorname{ind}(b)$ tek sayıysa, $\operatorname{ind}(ab) \equiv \operatorname{ind}(a) + \operatorname{ind}(b)$ çift olan $p - 1$ modülünde çifttir. Bir kare ilkel kök değildir, bu yüzden $a$ ve $b$ ilkel kökse $ab$ değildir.
 :::
 
 ::: hint exr:ord-diffie-hellman-paper
@@ -120,5 +120,5 @@ Dinleyici $A$'dan $a = \operatorname{ind}_g(A)$ değerini ve sonra $B^a$ anahtar
 :::
 
 ::: solution exr:ord-least-roots-compute
-$10^5$'in altındaki asalları bir kalburla bulun ve her biri için `PrimitiveRoot` fonksiyonunu çağırın. En küçük ilkel köklerin en büyüğü 44'tür; $p = 71\,761$ için ortaya çıkar. $10^5$'in altındaki 9591 tek asal arasında 3603 tanesinin en küçük ilkel kökü 2'dir. Bu, $0.3757$ oranıdır ve Artin sabiti $0.3739558$'e yakındır. 10 sayısı, 2 ve 5 dışındaki asalların $0.3772$ oranı için bir ilkel köktür.
+$10^5$'in altındaki asalları bir kalburla bulun ve her biri için `PrimitiveRoot` fonksiyonunu çağırın. En küçük ilkel köklerin en büyüğü 44'tür; $p = 71\,761$ için ortaya çıkar. $10^5$'in altındaki tek sayı olan 9591 asaldan 3603'ünün en küçük ilkel kökü 2'dir. Bu, $0.3757$ oranıdır ve Artin sabiti $0.3739558$'e yakındır. 10 sayısı, 2 ve 5 dışındaki asalların $0.3772$ oranı için bir ilkel köktür.
 :::

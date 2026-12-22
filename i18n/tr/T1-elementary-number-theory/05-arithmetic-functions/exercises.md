@@ -11,7 +11,7 @@ $n = 210$, $1024$ ve $2025$ için $\tau(n)$, $\sigma(n)$, $\varphi(n)$ ve $\mu(n
 :::
 
 ::: exercise exr:arf-sigma-odd {level=1}
-$\sigma(n)$ sayısının ancak ve ancak $n$ bir kare ya da bir karenin iki katı ise tek olduğunu ispatlayın. Tek $p$ için ve $p = 2$ için $\sigma(p^a)$ değerine bakın.
+$\sigma(n)$ sayısının ancak ve ancak $n$ bir kare ya da bir karenin iki katı ise tek sayı olduğunu ispatlayın. Tek sayı olan $p$ için ve $p = 2$ için $\sigma(p^a)$ değerine bakın.
 :::
 
 ::: exercise exr:arf-convolution-12 {level=2}
@@ -35,10 +35,10 @@ Her $n \geq 1$ için $\tau(n) < 2\sqrt{n}$ olduğunu ispatlayın. Sonra her $p$ 
 :::
 
 ::: exercise exr:arf-even-perfect-digits {level=3}
-$n$ bir çift mükemmel sayı olsun.
+$n$ çift sayı olan bir mükemmel sayı olsun.
 
 1. $n$'nin son basamağının 6 ya da 8 olduğunu ispatlayın.
-2. $n \neq 6$ için $n \equiv 1 \pmod 9$ olduğunu ispatlayın. $p$'nin tek olduğunu ve $2^6 \equiv 1 \pmod 9$ olduğunu kullanın.
+2. $n \neq 6$ için $n \equiv 1 \pmod 9$ olduğunu ispatlayın. $p$'nin tek sayı olduğunu ve $2^6 \equiv 1 \pmod 9$ olduğunu kullanın.
 :::
 
 ::: exercise exr:arf-mu-floor {level=3}
@@ -54,7 +54,7 @@ Her gerçek $x \geq 1$ için $\sum_{n \leq x} \mu(n) \lfloor x/n \rfloor = 1$ ol
 :::
 
 ::: exercise exr:arf-odd-perfect {level=3}
-$n$ bir tek mükemmel sayı olsun.
+$n$ tek sayı olan bir mükemmel sayı olsun.
 
 1. Her asal kuvveti için $\sigma(p^a)/p^a < p/(p - 1)$ olduğunu ve $\sigma(n)/n < \prod_{p \mid n} p/(p - 1)$ olduğunu ispatlayın.
 2. Buradan $n$'nin en az üç farklı asal çarpanı olduğunu çıkarın.
@@ -82,5 +82,5 @@ N1'den şu olguyu kullanın: $m \geq 1$ tam sayıları için $H(m) = \log m + \g
 :::
 
 ::: exercise exr:arf-abundant-compute {level=2 compute=true}
-@alg:arf-sieve algoritmasındaki gibi $\sigma$ için bir kalbur kullanarak $10^5$'ten küçük bol sayıları listeleyen bir program yazın. Bunların 24 794 tane olduğunu, en küçük tek olanın 945 olduğunu ve 210 tanesinin tek olduğunu kontrol edin. Sonra $k = 2, \dots, 5$ için $10^k$'dan küçük bol sayıların oranını yazdırın.
+@alg:arf-sieve algoritmasındaki gibi $\sigma$ için bir kalbur kullanarak $10^5$'ten küçük bol sayıları listeleyen bir program yazın. Bunların 24 794 tane olduğunu, tek sayı olanların en küçüğünün 945 olduğunu ve 210 tanesinin tek sayı olduğunu kontrol edin. Sonra $k = 2, \dots, 5$ için $10^k$'den küçük bol sayıların oranını yazdırın.
 :::

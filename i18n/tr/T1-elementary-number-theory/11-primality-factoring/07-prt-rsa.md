@@ -25,7 +25,7 @@ Bu durumda $m = m_2 + hq$ sayısı $c^d \bmod n$ değerine eşittir.
 :::
 
 ::: proof
-$p \nmid c$ ise $c^{p-1} \equiv 1 \pmod p$ olur ve $d \equiv d_p \pmod{p - 1}$ olduğundan $c^d \equiv c^{d_p} \pmod p$ bulunur. $p \mid c$ ise iki taraf da 0'dır. Böylece $c^d \equiv m_1 \pmod p$ olur ve aynı şekilde $c^d \equiv m_2 \pmod q$ olur. Şimdi $m \equiv m_2 \pmod q$ ve $m \equiv m_2 + q q'(m_1 - m_2) \equiv m_1 \pmod p$ eşitlikleri geçerlidir. Ayrıca $0 \leq m \leq (q - 1) + (p - 1)q = n - 1$ olur. @thm:zn-crt-map gereğince $m = c^d \bmod n$ olur.
+$p \nmid c$ ise $c^{p-1} \equiv 1 \pmod p$ olur ve $d \equiv d_p \pmod{p - 1}$ olduğundan $c^d \equiv c^{d_p} \pmod p$ bulunur. $p \mid c$ ise iki taraf da 0'dır. Böylece $c^d \equiv m_1 \pmod p$ olur ve aynı şekilde $c^d \equiv m_2 \pmod q$ olur. Şimdi $m \equiv m_2 \pmod q$ ve $m \equiv m_2 + q q'(m_1 - m_2) \equiv m_1 \pmod p$ denklikleri geçerlidir. Ayrıca $0 \leq m \leq (q - 1) + (p - 1)q = n - 1$ olur. @thm:zn-crt-map gereğince $m = c^d \bmod n$ olur.
 :::
 
 ::: algorithm alg:prt-rsa-crt (Çin kalan teoremiyle RSA şifre çözme)
@@ -63,7 +63,7 @@ $n$'yi çarpanlarına ayıran herkes, F1'de Bob'un yaptığı gibi $d$'yi hesapl
 - Birbirine yakın asallar. $|p - q| < 2n^{1/4}$ ise Fermat yöntemi $n$'yi hemen çarpanlarına ayırır (@prop:prt-fermat-factor).
 - Pürüzsüz $p - 1$. Pollard yöntemi $p$'yi bulur (@prop:prt-pollard-p-1). 1024 bitlik rastgele asallar, yüksek olasılıkla ondan güvendedir.
 - Ortak asallar. İki anahtar $n_1$ ve $n_2$ bir asalı paylaşıyorsa $\gcd(n_1, n_2)$ onu bir anda ortaya çıkarır. Rastgele sayı üretimi zayıf olan cihazlar böyle anahtarlar üretmiştir.
-- Küçük iletiler. $e = 3$ ve $m < n^{1/3}$ ise $c = m^3$ bir tam sayı olarak elde edilir ve onun küpkökü $m$'dir. Gerçek sistemler her iletiyi rastgele bitlerle doldurur (@pit:pc-rsa-toy).
+- Küçük iletiler. $e = 3$ ve $m < n^{1/3}$ ise tam sayılarda da $c = m^3$ olur ve $c$'nin küpkökü $m$'dir. Gerçek sistemler her iletiyi rastgele bitlerle doldurur (@pit:pc-rsa-toy).
 
 En büyük tehdit yeni türden bir makinedir. 1994'te Shor, bir kuantum bilgisayarda $n$'yi, basamak sayısının bir polinomu kadar sürede çarpanlarına ayıran bir algoritma buldu [@shor1997]. Algoritma, $n$ modülünde bir tersinir elemanın mertebesini bulur ve @exr:prt-order-factor alıştırmasındakine çok benzer biçimde mertebe bir çarpan verir. Henüz hiçbir kuantum bilgisayar bunun gerektirdiği büyüklüğe yaklaşmış değildir. Yine de NIST, Ağustos 2024'te FIPS 203'ü yayımladı. Bu, çarpanlara ayırmaya değil kafeslere dayanan bir anahtar değişimi standardıdır [@fips203].
 

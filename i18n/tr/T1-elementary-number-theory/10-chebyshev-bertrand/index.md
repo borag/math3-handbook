@@ -12,15 +12,15 @@ reviewed_by: ""
 $x \leq 1000$ için $x$'e kadar olan asalların sayısı $\pi(x)$. $x = 17$'den itibaren basamaklı çizgi $x/\log x$ (alttaki eğri) ile $1.26\, x/\log x$ (üstteki eğri) arasında yer alır.
 :::
 
-Bu bölüm, sabit çarpanlar farkıyla $\pi(x)$'in $x/\log x$ büyüklüğünde olduğunu ispatlar. Araçlar elementerdir: $n!$ içindeki bir asalın üssü ve $4^n$'e yakın olan, $2n$'e kadar olan asallardan oluşan merkezî binom katsayısı $\binom{2n}{n}$. Aynı araçlar, $n$ ile $2n$ arasında her zaman bir asal bulunduğunu söyleyen Bertrand postulatını da ispatlar. Sonra bölüm, asallar üzerinden alınan $1/p$ toplamının sınırlı olmadığını gösterir ve $\equiv 1 \pmod n$ olan sonsuz sayıda asal bulur. Bölüm, ispatları T3'te verilecek olan Dirichlet teoremiyle ve Hadamard ile de la Vallée Poussin teoremiyle sona erer.
+Bu bölüm, sabit çarpanlar farkıyla $\pi(x)$'in $x/\log x$ büyüklüğünde olduğunu ispatlar. Araçlar elementerdir: bir asalın $n!$ içindeki üssü ve $4^n$'ye yakın olan, $2n$'ye kadar olan asallardan oluşan merkezî binom katsayısı $\binom{2n}{n}$. Aynı araçlar, $n$ ile $2n$ arasında her zaman bir asal bulunduğunu söyleyen Bertrand postulatını da ispatlar. Sonra bölüm, asallar üzerinden alınan $1/p$ toplamının sınırlı olmadığını gösterir ve $\equiv 1 \pmod n$ olan sonsuz sayıda asal bulur. Bölüm, ispatları T3'te verilecek olan Dirichlet teoremiyle ve Hadamard ile de la Vallée Poussin teoremiyle sona erer.
 
 ## Hedefler
 
 Bu bölümün sonunda şunları yapabileceksiniz:
 
 - küçük $x$ için $\pi(x)$, $\theta(x)$ ve $\psi(x)$ değerlerini hesaplamak ve Gauss ile Legendre'ın $x/\log x$ tahminini açıklamak;
-- $n!$ içindeki bir asalın üssünü Legendre formülüyle, bir binom katsayısındaki üssünü Kummer teoremiyle hesaplamak;
-- $\binom{2n}{n}$ için ve $n$'e kadar olan asalların çarpımı için sınır bulmak ve $\pi(x)$ için Chebyshev sınırlarını çıkarmak;
+- bir asalın $n!$ içindeki üssünü Legendre formülüyle, bir binom katsayısındaki üssünü Kummer teoremiyle hesaplamak;
+- $\binom{2n}{n}$ için ve $n$'ye kadar olan asalların çarpımı için sınır bulmak ve $\pi(x)$ için Chebyshev sınırlarını çıkarmak;
 - Bertrand postulatını Erdős yöntemiyle ispatlamak;
 - $\sum 1/p$ toplamının ıraksadığını ve $\equiv 1 \pmod n$ olan sonsuz sayıda asal bulunduğunu ispatlamak;
 - Dirichlet teoremini ve asal sayı teoremini ifade etmek.

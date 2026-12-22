@@ -35,11 +35,11 @@ $x^4 + y^4 = z^2$ denkleminin pozitif tam sayılarda çözümü yoktur.
 ::: proof
 $(x, y, z)$ pozitif tam sayılarda bir çözüm olsun. Daha küçük $z$ içeren bir çözüm kurarız ve @prop:dio-descent önermesi ispatı tamamlar.
 
-Bir $p$ asalı hem $x$'i hem $y$'yi bölüyorsa $p^4$, $z^2$'yi böler. O zaman $p^2$, $z$'yi böler ve $(x/p, y/p, z/p^2)$, daha küçük $z$ içeren bir çözümdür. Bu yüzden $\gcd(x, y) = 1$ kabul edebiliriz. O zaman $(x^2, y^2, z)$ ilkel bir Pisagor üçlüsüdür. Gerekirse $x$ ile $y$'yi değiştirerek $y$ çift olur ve @thm:dio-pythagorean gereğince
+Bir $p$ asalı hem $x$'i hem $y$'yi bölüyorsa $p^4$, $z^2$'yi böler. O zaman $p^2$, $z$'yi böler ve $(x/p, y/p, z/p^2)$, daha küçük $z$ içeren bir çözümdür. Bu yüzden $\gcd(x, y) = 1$ kabul edebiliriz. O zaman $(x^2, y^2, z)$ ilkel bir Pisagor üçlüsüdür. Gerekirse $x$ ile $y$'nin yerini değiştirerek $y$'yi çift alabiliriz ve @thm:dio-pythagorean gereğince
 $$
 x^2 = m^2 - n^2, \qquad y^2 = 2mn, \qquad z = m^2 + n^2
 $$
-olur; burada $m > n > 0$ aralarında asaldır ve zıt paritelidir. $m$ çift, $n$ tek olsaydı $x^2 = m^2 - n^2 \equiv -1 \pmod 4$ olurdu ve bu imkânsızdır. Demek ki $m$ tek, $n$ çifttir.
+olur; burada $m > n > 0$ aralarında asaldır ve zıt paritelidir. $m$ çift, $n$ tek sayı olsaydı $x^2 = m^2 - n^2 \equiv -1 \pmod 4$ olurdu ve bu imkânsızdır. Demek ki $m$ tek, $n$ çifttir.
 
 Şimdi $\gcd(m, n) = 1$ olmak üzere $x^2 + n^2 = m^2$ olur, yani $(x, n, m)$ ilkel bir üçlüdür ve $n$ çifttir. Yine @thm:dio-pythagorean gereğince $n = 2rs$ ve $m = r^2 + s^2$ olur; burada $r > s > 0$ aralarında asaldır. O zaman
 $$
@@ -75,9 +75,9 @@ $x^4 - y^4 = z^2$ denkleminin pozitif tam sayılarda çözümü yoktur.
 ::: proof
 $(x, y, z)$ pozitif tam sayılarda bir çözüm olsun. Daha önceki gibi $\gcd(x, y) = 1$ kabul edebiliriz; o zaman $(z, y^2, x^2)$ ilkel bir üçlüdür: $z^2 + (y^2)^2 = (x^2)^2$. Daha küçük $x$ içeren bir çözüm buluruz.
 
-$y$ tekse, @thm:dio-pythagorean gereğince bir $m > n > 0$ için $y^2 = m^2 - n^2$ ve $x^2 = m^2 + n^2$ olur. Çarparsak $m^4 - n^4 = (xy)^2$ elde ederiz. Bu, $m < x$ olan bir çözümdür.
+$y$ tek sayıysa, @thm:dio-pythagorean gereğince bir $m > n > 0$ için $y^2 = m^2 - n^2$ ve $x^2 = m^2 + n^2$ olur. Çarparsak $m^4 - n^4 = (xy)^2$ elde ederiz. Bu, $m < x$ olan bir çözümdür.
 
-$y$ çiftse, $y^2 = 2mn$ ve $x^2 = m^2 + n^2$ olur; burada $m$ ve $n$ aralarında asaldır ve zıt paritelidir. $2mn$ bir kare olduğundan, $m, n$ sayılarından tek olan bir $P^2$ karesidir, çift olan ise bir karenin iki katıdır. Şimdi $(m, n, x)$ ilkel bir üçlüdür, bu yüzden çift dik kenarı $2pq$, tek dik kenarı $p^2 - q^2$ olur; burada $p$ ve $q$ aralarında asaldır. Çift dik kenar bir karenin iki katı olduğundan $pq$ bir karedir ve $p = P_1^2$, $q = Q_1^2$ olur. Tek dik kenar $P^2 = P_1^4 - Q_1^4$ verir. Bu, $P_1 \leq p < p^2 + q^2 = x$ olan bir çözümdür.
+$y$ çiftse, $y^2 = 2mn$ ve $x^2 = m^2 + n^2$ olur; burada $m$ ve $n$ aralarında asaldır ve zıt paritelidir. $2mn$ bir kare olduğundan, $m$ ve $n$ sayılarından tek sayı olanı bir $P^2$ karesidir, çift sayı olanı ise bir karenin iki katıdır. Şimdi $(m, n, x)$ ilkel bir üçlüdür, bu yüzden uzunluğu çift olan dik kenarı $2pq$, uzunluğu tek sayı olan dik kenarı $p^2 - q^2$ olur; burada $p$ ve $q$ aralarında asaldır. Çift dik kenar bir karenin iki katı olduğundan $pq$ bir karedir ve $p = P_1^2$, $q = Q_1^2$ olur. Uzunluğu tek sayı olan dik kenar $P^2 = P_1^4 - Q_1^4$ verir. Bu, $P_1 \leq p < p^2 + q^2 = x$ olan bir çözümdür.
 :::
 
 ::: theorem thm:dio-right-triangle (Fermat'nın dik üçgen teoremi)
@@ -89,7 +89,7 @@ Kenarları rasyonel olan bir dik üçgenin alanı, $r$ rasyonel olmak üzere $r^
 $$
 \frac{ab}{2} = mn(m - n)(m + n) .
 $$
-Dört çarpan ikişer ikişer aralarında asaldır: $m$ ve $n$ zıt paritelidir ve aralarında asaldır, bu yüzden $m \pm n$ tektir; $m + n$ ile $m - n$'nin bir ortak böleni $2m$'yi ve $2n$'yi böler. Çarpımları bir kare olduğundan her biri bir karedir: $m = X^2$, $n = Y^2$ ve $m^2 - n^2 = (m + n)(m - n) = W^2$. O zaman pozitif tam sayılarla $X^4 - Y^4 = W^2$ olur ve @lem:dio-four-minus lemması bunu dışlar.
+Dört çarpan ikişer ikişer aralarında asaldır: $m$ ve $n$ zıt paritelidir ve aralarında asaldır, bu yüzden $m \pm n$ tek sayılardır; $m + n$ ile $m - n$'nin bir ortak böleni $2m$'yi ve $2n$'yi böler. Çarpımları bir kare olduğundan her biri bir karedir: $m = X^2$, $n = Y^2$ ve $m^2 - n^2 = (m + n)(m - n) = W^2$. O zaman pozitif tam sayılarla $X^4 - Y^4 = W^2$ olur ve @lem:dio-four-minus lemması bunu dışlar.
 :::
 
 Hangi tam sayıların kongrüent olduğuna karar vermek zor bir problemdir. Bu, $y^2 = x^3 - n^2 x$ eğrisinin rasyonel noktalarına bağlıdır ve T4'ün bir konusudur.
@@ -97,5 +97,5 @@ Hangi tam sayıların kongrüent olduğuna karar vermek zor bir problemdir. Bu, 
 ::: check chk:dio-descent
 1. $p/q = \sqrt 2$ için $\sqrt 2 = (2q - p)/(p - q)$ özdeşliğini kontrol edin.
 2. Dik kenarları $24/5$ ve $35/12$ olan üçgenin hipotenüsünün $337/60$, alanının 7 olduğunu kontrol edin.
-3. @prop:dio-flt4 Fermat'nın son teoremini neden $n = 4$ ve $n$'nin bir tek asal olduğu üslere indirger?
+3. @prop:dio-flt4 Fermat'nın son teoremini neden $n = 4$ ve $n$'nin tek sayı olan bir asal olduğu üslere indirger?
 :::

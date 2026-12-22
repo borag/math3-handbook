@@ -12,7 +12,7 @@ Hangi sayılar iki karenin toplamıdır? 5 sayısı $2^2 + 1^2$'ye eşittir, 25 
 $n = 5$, $25$ ve $65$ için $x^2 + y^2 = n$ çemberleri üzerindeki tam sayı koordinatlı noktalar. İşaretler ve sıra önemlidir, bu yüzden $5 = (\pm 2)^2 + (\pm 1)^2 = (\pm 1)^2 + (\pm 2)^2$ yazımı 8 nokta verir.
 :::
 
-Fermat asal sayılar için cevabı 1640'ta buldu: bir tek asal sayı, ancak ve ancak 4'e bölündüğünde kalan 1 ise iki karenin toplamıdır. Bu bölüm onun iddiasını iki kez ispatlar: bir kez güvercin yuvası ilkesiyle, bir kez de tek bir involüsyonla. Sonra iki karenin toplamı olan bütün sayıları bulur, her çember üzerindeki noktaları $a + bi$ biçimindeki Gauss tam sayılarıyla sayar ve her pozitif tam sayının dört karenin toplamı olduğunu söyleyen Lagrange teoremini ispatlar. Bölüm üç kareyle ve küpler ile daha yüksek kuvvetler için Waring problemiyle biter.
+Fermat asal sayılar için cevabı 1640'ta buldu: tek sayı olan bir asal, ancak ve ancak 4'e bölündüğünde kalan 1 ise iki karenin toplamıdır. Bu bölüm onun iddiasını iki kez ispatlar: bir kez güvercin yuvası ilkesiyle, bir kez de tek bir involüsyonla. Sonra iki karenin toplamı olan bütün sayıları bulur, her çember üzerindeki noktaları $a + bi$ biçimindeki Gauss tam sayılarıyla sayar ve her pozitif tam sayının dört karenin toplamı olduğunu söyleyen Lagrange teoremini ispatlar. Bölüm üç kareyle ve küpler ile daha yüksek kuvvetler için Waring problemiyle biter.
 
 ## Hedefler
 
@@ -26,4 +26,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-F1'den [[prime|asal]] sayıları, [[congruence|denklikleri]], [[euclid-lemma|Öklid lemmasını]] ve onun [[bezout-identity|Bézout özdeşliğiyle]] ispatını, [[fundamental-theorem-of-arithmetic|aritmetiğin temel teoremini]] ve [[pigeonhole-principle|güvercin yuvası ilkesini]] (@cor:card-pigeonhole) bilmeniz gerekir. Bölüm 3'ten, $-1$'in bir tek asal $p$ modülünde ancak ve ancak $p \equiv 1 \pmod 4$ ise kare olduğunu (@sec:qres-minus-one-two) ve Euler ölçütünü (@thm:qres-euler-criterion) bilmeniz gerekir. @sec:sqs-gaussian kısmında okuldan bildiğiniz $a + bi$ karmaşık sayıları ve onların mutlak değeri kullanılır.
+F1'den [[prime|asal]] sayıları, [[congruence|denklikleri]], [[euclid-lemma|Öklid lemmasını]] ve onun [[bezout-identity|Bézout özdeşliğiyle]] ispatını, [[fundamental-theorem-of-arithmetic|aritmetiğin temel teoremini]] ve [[pigeonhole-principle|güvercin yuvası ilkesini]] (@cor:card-pigeonhole) bilmeniz gerekir. Bölüm 3'ten, $-1$'in tek sayı olan bir $p$ asalı modülünde ancak ve ancak $p \equiv 1 \pmod 4$ ise kare olduğunu (@sec:qres-minus-one-two) ve Euler ölçütünü (@thm:qres-euler-criterion) bilmeniz gerekir. @sec:sqs-gaussian kısmında okuldan bildiğiniz $a + bi$ karmaşık sayıları ve onların mutlak değeri kullanılır.

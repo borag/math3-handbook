@@ -13,7 +13,7 @@ $F(x, y) = x^2 - B(y) x + C(y)$ olsun. Burada $B$ ve $C$ tam sayı katsayılı p
 $$
 x' = B(y) - x, \qquad \text{ve} \qquad x' = C(y)/x \ \text{ eğer } x \neq 0 ,
 $$
-öbür köktür ve $(x', y)$ yine bir tam sayı çözümüdür. $(x, y)$ çiftinden $(x', y)$ çiftine geçen adıma, ya da aynı adımın $y$ için yapılmasına bir Vieta adımı denir. Bu tür adımları kullanan bir inişe (@prop:dio-descent) **Vieta atlaması** (Vieta jumping) denir.
+öbür köktür ve $(x', y)$ yine bir tam sayı çözümüdür. $(x, y)$ ikilisinden $(x', y)$ ikilisine geçen adıma, ya da aynı adımın $y$ için yapılmasına bir Vieta adımı denir. Bu tür adımları kullanan bir inişe (@prop:dio-descent) **Vieta atlaması** (Vieta jumping) denir.
 :::
 
 $x'$ için birinci biçim, onun bir tam sayı olduğunu gösterir. İkinci biçim ise büyüklüğünü ve işaretini sınırlar. Girişteki problem şudur.
@@ -30,10 +30,10 @@ $$
 olur. $y^2 \neq k$ olduğundan $x'$ sıfır değildir. $x' < 0$ ise $x'^2 + y^2 = k(x'y + 1) \leq 0$ olur ve bu yanlıştır. Bu yüzden $x' \geq 1$ ve $x' < y^2/x \leq x$ bulunur. O zaman $(x', y)$ pozitif tam sayılardan oluşan bir çözümdür ve $x' + y < x + y$ olur. Bu, $(x, y)$ seçimine aykırıdır.
 :::
 
-Engel, Avustralya problem komitesinin altı üyesinden hiçbirinin bu problemi çözemediğini ve olimpiyatta on bir öğrencinin tam çözüm verdiğini aktarır [@engel1998]. Bölümü $k = m^2$ olan bir çözümden başlayan aynı iniş, @fig:oly-vieta-descent içindeki resimde görüldüğü gibi $(m, 0)$ ya da $(0, m)$ çiftinde biter. Geriye doğru okunduğunda bütün çözümler $x_0 = 0$, $x_1 = m$ ve $x_{i+1} = m^2 x_i - x_{i-1}$ ile elde edilir.
+Engel, Avustralya problem komitesinin altı üyesinden hiçbirinin bu problemi çözemediğini ve olimpiyatta on bir öğrencinin tam çözüm verdiğini aktarır [@engel1998]. Bölümü $k = m^2$ olan bir çözümden başlayan aynı iniş, @fig:oly-vieta-descent içindeki resimde görüldüğü gibi $(m, 0)$ ya da $(0, m)$ ikilisinde biter. Geriye doğru okunduğunda bütün çözümler $x_0 = 0$, $x_1 = m$ ve $x_{i+1} = m^2 x_i - x_{i-1}$ ile elde edilir.
 
 ::: figure fig:oly-vieta-descent {fig=t1-oly-vieta-descent width=0.55}
-$k = 4$ ve $k = 9$ için $x^2 - kxy + y^2 = k$ denkleminin inişi, logaritmik ölçeklerle. Her atlama büyük bileşeni öbür kökle değiştirir, bu yüzden yol her adımda $x = y$ köşegenini keser. $k = 4$ için yol $(21\,728, 5822)$ çiftinden $(8, 2)$ çiftine, $k = 9$ için $(18\,957, 2133)$ çiftinden $(3, 27)$ çiftine iner. Bir atlama daha yapılırsa bir bileşen 0 olur.
+$k = 4$ ve $k = 9$ için $x^2 - kxy + y^2 = k$ denkleminin inişi, logaritmik ölçeklerle. Her atlama büyük bileşeni öbür kökle değiştirir, bu yüzden yol her adımda $x = y$ köşegenini keser. $k = 4$ için yol $(21\,728, 5822)$ ikilisinden $(8, 2)$ ikilisine, $k = 9$ için $(18\,957, 2133)$ ikilisinden $(3, 27)$ ikilisine iner. Bir atlama daha yapılırsa bir bileşen 0 olur.
 :::
 
 ## Markov üçlüleri
@@ -57,7 +57,7 @@ $f(t) = t^2 - 3xy \cdot t + x^2 + y^2$ polinomunun kökleri $z$ ve $z' = 3xy - z
 $x < y < z$ iken $x$ ve $y$ için yapılan atlamalar $3yz - x > z$ ve $3xz - y > z$ verir. Bu yüzden ilk üçü dışındaki her üçlünün bir küçük komşusu ve iki büyük komşusu vardır ve üçlüler @fig:oly-markov-tree içindeki resimdeki ağacı oluşturur. 1000'in altındaki Markov sayıları 1, 2, 5, 13, 29, 34, 89, 169, 194, 233, 433, 610 ve 985'tir. $(1, 5, 13), (1, 13, 34), \dots$ dalı Fibonacci sayılarından, $(2, 5, 29), (2, 29, 169), \dots$ dalı Pell sayılarından oluşur.
 
 ::: figure fig:oly-markov-tree {fig=t1-oly-markov-tree width=1.0}
-5\. derinliğe kadar Markov ağacı. $(1, 1, 1)$, $(1, 1, 2)$ ve $(1, 2, 5)$ üçlülerinden sonra her $(x, y, z)$ üçlüsünün iki çocuğu vardır: $(x, z, 3xz - y)$ ve $(y, z, 3yz - x)$. En alttaki dal $x = 1$ değerini korur ve tek indeksli Fibonacci sayılarını içerir.
+5\. derinliğe kadar Markov ağacı. $(1, 1, 1)$, $(1, 1, 2)$ ve $(1, 2, 5)$ üçlülerinden sonra her $(x, y, z)$ üçlüsünün iki çocuğu vardır: $(x, z, 3xz - y)$ ve $(y, z, 3yz - x)$. En alttaki dal $x = 1$ değerini korur ve indeksi tek sayı olan Fibonacci sayılarını içerir.
 :::
 
 Frobenius 1913'te her Markov sayısının yalnızca bir üçlünün en büyük bileşeni olduğu sanısını ortaya attı. Bu teklik sanısı hâlâ açıktır [@aigner2013]. @alg:oly-markov algoritması ağacı atlamalarla listeler ve test, sonucu 200'e kadar bütün üçlülerin aranmasıyla karşılaştırır.
@@ -111,7 +111,7 @@ func Markov(limit int64) []Triple {
 ```
 
 ::: check chk:oly-vieta
-1. $(27, 240)$ çiftinin bir tam sayı $k$ için $x^2 + y^2 = k(xy + 1)$ denklemini sağladığını kontrol edin ve bir bileşen 0 olana kadar aşağı atlayın.
+1. $(27, 240)$ ikilisinin bir tam sayı $k$ için $x^2 + y^2 = k(xy + 1)$ denklemini sağladığını kontrol edin ve bir bileşen 0 olana kadar aşağı atlayın.
 2. Markov ağacında $(5, 29, 433)$ üçlüsünün çocuklarını bulun.
 3. $x \leq y \leq z$ olan bir Markov üçlüsü $(x, y, z)$ için $\gcd(x, y) = 1$ olduğunu gösterin.
 :::

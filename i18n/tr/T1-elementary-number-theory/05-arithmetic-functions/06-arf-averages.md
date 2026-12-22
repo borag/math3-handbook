@@ -14,7 +14,7 @@ Bunu her $x \geq 1$ gerçek sayısı için, hata üzerinde açık sınırlarla y
 
 ## Bölen problemi
 
-$D(x)$ toplamı, $de \leq x$ koşulunu sağlayan $(d, e)$ pozitif tam sayı ikililerini sayar: her $n \leq x$, $de = n$ olan $\tau(n)$ ikiliye katkı yapar. Bunlar, $de = x$ hiperbolü üzerindeki ve altındaki kafes noktalarıdır. Onları sütun sütun sayın. Sabit bir $d \leq x$ için olası $e$ değerleri $1, \dots, \lfloor x/d \rfloor$ olur. Böylece şu bulunur:
+$D(x)$ toplamı, $de \leq x$ koşulunu sağlayan $(d, e)$ pozitif tam sayı ikililerini sayar: her $n \leq x$, $de = n$ olan $\tau(n)$ ikiliyle katkıda bulunur. Bunlar, $de = x$ hiperbolü üzerindeki ve altındaki kafes noktalarıdır. Onları sütun sütun sayın. Sabit bir $d \leq x$ için olası $e$ değerleri $1, \dots, \lfloor x/d \rfloor$ olur. Böylece şu bulunur:
 $$
 D(x) = \sum_{d \leq x} \Big\lfloor \frac{x}{d} \Big\rfloor .
 $$
@@ -110,7 +110,7 @@ $$
 @prop:arf-phi-sum gereğince $C(N)/N^2$, $6/\pi^2 = 0.6079\ldots$ sayısından en çok $(5 + 2\log N)/N$ kadar farklıdır. Yani $\{1, \dots, N\}^2$ içinden rastgele seçilen bir ikili, $6/\pi^2$ sayısına yakın bir olasılıkla, yaklaşık $\%61$ olasılıkla aralarında asaldır. @fig:arf-coprime-grid içindeki resim $N = 40$ durumunu gösterir: $C(40) = 979$ ikili, yani $\%61.2$.
 
 ::: figure fig:arf-coprime-grid {fig=t1-arf-coprime-grid width=0.5}
-$1 \leq a, b \leq 40$ olan her aralarında asal $(a, b)$ ikilisi için bir nokta: 1600 noktanın 979'u. Çift sayıların satırları ve sütunları yalnızca tek eşlerini tutar ve köşegen, $(1, 1)$ dışında boştur.
+$1 \leq a, b \leq 40$ olan her aralarında asal $(a, b)$ ikilisi için bir nokta: 1600 noktanın 979'u. Çift sayıların satırları ve sütunları yalnızca tek sayı olan eşlerini tutar ve köşegen, $(1, 1)$ dışında boştur.
 :::
 
 ::: check chk:arf-averages

@@ -36,14 +36,14 @@ Demek ki $1, a, a^2, \dots, a^{d-1}$ kuvvetleri $d$ farklı tersinir elemandır 
 $n = 2, \dots, 20$ için $n$ modülündeki mertebeler. $n$ satırı ile $a$ sütununun kesiştiği hücre $\operatorname{ord}_n(a)$ değerini taşır. $a$ tersinir eleman değilse hücrede bir nokta vardır. Mavi hücrelerin mertebesi $\varphi(n)$'dir. 8, 12, 15, 16 ve 20 satırlarında (turuncu) mavi hücre yoktur.
 :::
 
-$a$'nın bir kuvvetini aldığımızda mertebe nasıl değişir? $d$ mertebeli bir tersinir elemanın kuvvetinin mertebesi $d$'yi böler. Tam değer bir en büyük ortak bölene bağlıdır.
+$a$'nın bir kuvvetini aldığımızda mertebe nasıl değişir? $d$ mertebeli bir tersinir elemanın kuvvetinin mertebesi $d$'yi böler. Kesin değer bir en büyük ortak bölene bağlıdır.
 
 ::: proposition prop:ord-order-of-power (Bir kuvvetin mertebesi)
 $\gcd(a, n) = 1$, $d = \operatorname{ord}_n(a)$ ve $k \geq 1$ olsun. O zaman
 $$
 \operatorname{ord}_n(a^k) = \frac{d}{\gcd(k, d)}.
 $$
-Özel olarak, $a^k$'nın mertebesi ancak ve ancak $\gcd(k, d) = 1$ ise $d$'dir.
+Özel olarak, $a^k$'nin mertebesi ancak ve ancak $\gcd(k, d) = 1$ ise $d$'dir.
 :::
 
 ::: proof

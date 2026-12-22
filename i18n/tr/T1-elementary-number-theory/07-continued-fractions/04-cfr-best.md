@@ -17,7 +17,7 @@ $x$ bir gerçek sayı ve $p/q$, $q \geq 1$ olan bir kesir olsun. $p'/q' \neq p/q
 :::
 
 ::: theorem thm:cfr-best-approximation (Yakınsayanlar en iyi yaklaşımlardır)
-$x$ irrasyonel olsun, yakınsayanları $p_n/q_n$ ve $n \geq 0$ olsun. $1 \leq q < q_{n+1}$ ve $p/q \neq p_n/q_n$ ise $|qx - p| > |q_n x - p_n|$ olur. Böylece $n \geq 1$ için her $p_n/q_n$ yakınsayanı $x$'in bir en iyi yaklaşımıdır ayrıca $q \leq q_n$ olan her başka $p/q$ kesri için $|x - p/q| > |x - p_n/q_n|$ olur.
+$x$ irrasyonel olsun, yakınsayanları $p_n/q_n$ ve $n \geq 0$ olsun. $1 \leq q < q_{n+1}$ ve $p/q \neq p_n/q_n$ ise $|qx - p| > |q_n x - p_n|$ olur. Böylece $n \geq 1$ için her $p_n/q_n$ yakınsayanı $x$'in bir en iyi yaklaşımıdır; ayrıca $q \leq q_n$ olan her başka $p/q$ kesri için $|x - p/q| > |x - p_n/q_n|$ olur.
 :::
 
 ::: proof
@@ -31,7 +31,7 @@ ifadesinin iki terimi aynı işaretlidir ve $|qx - p| \geq |q_n x - p_n| + |q_{n
 Karşıtı da doğrudur: $x$'in her en iyi yaklaşımı bir yakınsayandır (@exr:cfr-best-converse). @fig:cfr-lattice-sail geometrik anlamı verir. $|qx - p|/\sqrt{1 + x^2}$ sayısı, $(q, p)$ kafes noktasının $p = xq$ doğrusuna uzaklığıdır. Yani en iyi yaklaşımlar, doğruya kendilerinden önceki bütün noktalardan daha çok yaklaşan kafes noktalarıdır.
 
 ::: figure fig:cfr-lattice-sail {fig=t1-cfr-lattice-sail width=0.6}
-$(q, p)$ kafes noktaları ve $p = \sqrt 2\, q$ doğrusu. Doğrunun altındaki noktaların dışbükey örtüsünün (mavi) köşeleri $(1, 1)$, $(5, 7)$, $(29, 41), \dots$ noktalarıdır, yani çift yakınsayanlardır. Üstteki noktaların örtüsünün (turkuaz) köşeleri $(2, 3)$, $(12, 17), \dots$ noktalarıdır, yani tek yakınsayanlardır.
+$(q, p)$ kafes noktaları ve $p = \sqrt 2\, q$ doğrusu. Doğrunun altındaki noktaların dışbükey örtüsünün (mavi) köşeleri $(1, 1)$, $(5, 7)$, $(29, 41), \dots$ noktalarıdır, yani çift sıralı yakınsayanlardır. Üstteki noktaların örtüsünün (turkuaz) köşeleri $(2, 3)$, $(12, 17), \dots$ noktalarıdır, yani tek sıralı yakınsayanlardır.
 :::
 
 ## Dirichlet ve Legendre
@@ -70,7 +70,7 @@ Bu, Hurwitz'in 1891'de Farey kesirleriyle ispatladığı **Hurwitz teoremi**dir 
 
 ## $\pi$ sayısı ve takvim
 
-$\pi = [3; 7, 15, 1, 292, 1, 1, 1, 2, \dots]$ açılımının yakınsayanları $3$, $\frac{22}{7}$, $\frac{333}{106}$, $\frac{355}{113}$, $\frac{103993}{33102}$, $\dots$ değerleridir. Büyük kısmi bölüm 292, $355/113$ kesrini son derece iyi yapar: $|\pi - 355/113| < 2.7 \cdot 10^{-7}$ iken $1/113^2 \approx 7.8 \cdot 10^{-5}$'tir. Beşinci yüzyıl Çin'inde Zu Chongzhi, $\pi$ için yaklaşık değer olarak $22/7$ kesrini, hassas değer olarak $355/113$ kesrini verdi ve $3.1415926 < \pi < 3.1415927$ olduğunu gösterdi [@oconnor2003zc]. @fig:cfr-best-pi, $\pi$ yakınındaki kesirleri karşılaştırır.
+$\pi = [3; 7, 15, 1, 292, 1, 1, 1, 2, \dots]$ açılımının yakınsayanları $3$, $\frac{22}{7}$, $\frac{333}{106}$, $\frac{355}{113}$, $\frac{103\,993}{33\,102}$, $\dots$ değerleridir. Büyük kısmi bölüm 292, $355/113$ kesrini son derece iyi yapar: $|\pi - 355/113| < 2.7 \cdot 10^{-7}$ iken $1/113^2 \approx 7.8 \cdot 10^{-5}$'tir. Beşinci yüzyıl Çin'inde Zu Chongzhi, $\pi$ için yaklaşık değer olarak $22/7$ kesrini, hassas değer olarak $355/113$ kesrini verdi ve $3.1415926 < \pi < 3.1415927$ olduğunu gösterdi [@oconnor2003zc]. @fig:cfr-best-pi, $\pi$ yakınındaki kesirleri karşılaştırır.
 
 ::: figure fig:cfr-best-pi {fig=t1-cfr-best-pi width=0.95}
 Her $q \leq 120$ için $\pi$'nin en yakın $p/q$ kesrine uzaklığı, logaritmik ölçekte. Turkuaz noktalar rekorlardır: paydası daha küçük bütün kesirlerden daha yakındırlar. Dört turuncu nokta, $3$, $\frac{22}{7}$, $\frac{333}{106}$ ve $\frac{355}{113}$ yakınsayanlarıdır.
@@ -117,7 +117,7 @@ func Best(x *big.Rat, n int64) *big.Rat {
 }
 ```
 
-Testler `Best` fonksiyonunu, $\pi$, $\sqrt 2$, $e$ ve iki rasyonel sayı için 300'e kadar bütün paydalar üzerinde yapılan bir aramayla karşılaştırır. $\pi$ için cevap $N = 100$ iken $311/99$, $113 \leq N \leq 16603$ iken $355/113$ olur. Daha iyi olan ilk kesir $52163/16604$ kesridir.
+Testler `Best` fonksiyonunu, $\pi$, $\sqrt 2$, $e$ ve iki rasyonel sayı için 300'e kadar bütün paydalar üzerinde yapılan bir aramayla karşılaştırır. $\pi$ için cevap $N = 100$ iken $311/99$, $113 \leq N \leq 16\,603$ iken $355/113$ olur. Daha iyi olan ilk kesir $52\,163/16\,604$ kesridir.
 
 Bir takvim de aynı problemle karşılaşır. Bir yıl yaklaşık $365.2422$ gündür, bu yüzden yılda yaklaşık $0.2422$ artık gün gerekir. $0.2422 = [0; 4, 7, 1, 3, 4, 1, 1, 1, 2]$ açılımının yakınsayanları $\frac14, \frac{7}{29}, \frac{8}{33}, \frac{31}{128}, \dots$ değerleridir. Jülyen takvimi her 4 yılda bir artık gün ekler. Gregoryen takvimi 400 yılda bunlardan 3'ünü atar ve $97/400$ oranını elde eder; bu bir yakınsayan değildir. @fig:cfr-calendar kuralları karşılaştırır.
 

@@ -12,7 +12,7 @@ Pozitif çözümler büyüklüklerine göre sıralanır, bu yüzden bir en küç
 $x^2 - d y^2 = 1$ denkleminin, $y_1$ değeri en küçük olan $(x_1, y_1)$ pozitif çözümüne **esas çözüm** (fundamental solution) denir. $\varepsilon = x_1 + y_1 \sqrt d$ sayısına da esas çözüm deriz.
 :::
 
-@lem:pell-sizes gereğince $\varepsilon$, $\mathbb{Z}[\sqrt d]$ içinde normu 1 olan ve 1'den büyük en küçük sayıdır. @thm:pell-from-cf gereğince, periyot uzunluğu $k$ çiftse $(x_1, y_1) = (p_{k-1}, q_{k-1})$, $k$ tekse $(p_{2k-1}, q_{2k-1})$ olur. Aşağıdaki tablo birkaç örnek verir.
+@lem:pell-sizes gereğince $\varepsilon$, $\mathbb{Z}[\sqrt d]$ içinde normu 1 olan ve 1'den büyük en küçük sayıdır. @thm:pell-from-cf gereğince, periyot uzunluğu $k$ çiftse $(x_1, y_1) = (p_{k-1}, q_{k-1})$, $k$ tek sayıysa $(p_{2k-1}, q_{2k-1})$ olur. Aşağıdaki tablo birkaç örnek verir.
 
 | $d$ | $\sqrt d$ | $k$ | $(x_1, y_1)$ |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ $n(n+1)/2$ üçgensel sayısı ne zaman bir $m^2$ karesi olur? $n(n+1) = 2m^2$ e
 :::
 
 ::: check chk:pell-all
-1. Yineleme bağıntısıyla $x^2 - 3y^2 = 1$ denkleminin ilk dört pozitif çözümünü sıralayın.
+1. Yineleme bağıntısıyla $x^2 - 3y^2 = 1$ denkleminin ilk dört pozitif çözümünü listeleyin.
 2. $d = 2$ için $(-3, 2)$ bir çözüm müdür? Onu $\pm\varepsilon^n$ biçiminde yazın.
 3. $d = 2$ iken her $n$ için $y_n$ sayısının çift olduğunu ispatlayın.
 :::

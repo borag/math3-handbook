@@ -40,7 +40,7 @@ $p = 13$ ve $a = 5$ için $0 \leq u, v \leq 3$ olan 16 tane $(u, v)$ ikilisi; he
 ## Teorem
 
 ::: theorem thm:sqs-two-squares-prime (İki kare toplamı olan asallar)
-Bir tek asal $p$, ancak ve ancak $p \equiv 1 \pmod 4$ ise iki karenin toplamıdır. $2 = 1^2 + 1^2$ asalı da öyledir.
+Tek sayı olan bir $p$ asalı, ancak ve ancak $p \equiv 1 \pmod 4$ ise iki karenin toplamıdır. $2 = 1^2 + 1^2$ asalı da öyledir.
 :::
 
 ::: proof

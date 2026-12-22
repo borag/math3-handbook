@@ -24,7 +24,7 @@ $(p + 1)/4$ üssü bir tam sayıdır. Euler ölçütü gereğince $x^2 = a^{(p+1
 
 $p \equiv 1 \pmod 4$ için $(p + 1)/4$ üssü bir tam sayı değildir ve $a$'nın, bu tür bütün $p$'ler için işe yarayan tek bir kuvveti bilinmemektedir. Engel, $p - 1$ içindeki 2 çarpanıdır. Şöyle yazalım:
 $$
-p - 1 = 2^s q \quad \text{burada } q \text{ tektir}.
+p - 1 = 2^s q \quad \text{burada } q \text{ tek sayıdır}.
 $$
 $p \equiv 3 \pmod 4$ durumu $s = 1$ durumudur. $s$ ne kadar büyükse o kadar çok iş gerekir.
 
@@ -33,7 +33,7 @@ $p \equiv 3 \pmod 4$ durumu $s = 1$ durumudur. $s$ ne kadar büyükse o kadar ç
 Fikir, karesi $a$ ile bir $t$ hatasının çarpımı olan bir $x$ tahminiyle başlayıp hatayı küçültmektir. $x = a^{(q+1)/2}$ ve $t = a^q$ alın. Bu durumda $x^2 = a^{q+1} = a t$ olur. $t$ hatası bir anlamda 2'nin bir kuvvetidir: $t^{2^{s-1}} = a^{(p-1)/2} \equiv 1$, bu yüzden $t$'nin mertebesi 2'nin bir kuvvetidir. $t \equiv 1$ ise $x$ bir köktür. Değilse $x$'i bir $b$ tersinir elemanıyla, $t$'yi de $b^2$ ile çarparız. Bu $x^2 \equiv a t$ bağıntısını korur ve $b$ iyi seçilirse $t$'nin mertebesi düşer. $b$ tersinir elemanları bir $z$ karesel kalan olmayanından elde edilir. Bu yönteme **Tonelli-Shanks algoritması** (Tonelli-Shanks algorithm) denir.
 
 ::: algorithm alg:qres-sqrt (Tonelli-Shanks)
-1. girdi: bir tek asal $p$, bir $a$ kalanı, bir $z$ kalan olmayanı ve $q$ tek olmak üzere $p - 1 = 2^s q$
+1. girdi: tek sayı olan bir $p$ asalı, bir $a$ kalanı, bir $z$ kalan olmayanı ve $q$ tek sayı olmak üzere $p - 1 = 2^s q$
 2. hepsi $p$ modülünde olmak üzere $m = s$, $c = z^q$, $t = a^q$ ve $x = a^{(q+1)/2}$ olsun
 3. $t \not\equiv 1$ olduğu sürece
 4. | $t$'nin ardışık karelerini alarak $t^{2^i} \equiv 1$ koşulunu sağlayan en küçük $i \geq 1$ değerini bulun
@@ -43,7 +43,7 @@ Fikir, karesi $a$ ile bir $t$ hatasının çarpımı olan bir $x$ tahminiyle ba�
 :::
 
 ::: theorem thm:qres-tonelli-shanks (Tonelli-Shanks algoritması doğrudur)
-$p$, $q$ tek olmak üzere $p - 1 = 2^s q$ olan bir tek asal; $a$, $p$ modülünde bir kalan ve $z$, $p$ modülünde bir kalan olmayan olsun. Bu durumda @alg:qres-sqrt döngünün en çok $s - 1$ turundan sonra durur ve $x^2 \equiv a \pmod p$ koşulunu sağlayan bir $x$ döndürür. Algoritma $p$ modülünde en çok $s^2 + 6 \log_2 p$ çarpma kullanır.
+$p$ tek sayı olan bir asal ve $q$ tek sayı olmak üzere $p - 1 = 2^s q$ olsun; $a$, $p$ modülünde bir kalan ve $z$, $p$ modülünde bir kalan olmayan olsun. Bu durumda @alg:qres-sqrt döngünün en çok $s - 1$ turundan sonra durur ve $x^2 \equiv a \pmod p$ koşulunu sağlayan bir $x$ döndürür. Algoritma $p$ modülünde en çok $s^2 + 6 \log_2 p$ çarpma kullanır.
 :::
 
 ::: proof

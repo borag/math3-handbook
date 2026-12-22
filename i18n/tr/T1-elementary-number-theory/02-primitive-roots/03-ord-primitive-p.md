@@ -75,7 +75,7 @@ Her adımda $a^k \equiv 1$ olur, dolayısıyla mertebe $k$'yi böler. $q_i$ içi
 $p$ modülünde en küçük ilkel kökü bulmak için @prop:ord-test testiyle $g = 2, 3, \dots$ değerlerini deneyin.
 
 ::: algorithm alg:ord-primitive-root (p modülünde en küçük ilkel kök)
-1. girdi: bir tek asal $p$ ve $p - 1$'i bölen $q_1, \dots, q_r$ asalları
+1. girdi: tek sayı olan bir $p$ asalı ve $p - 1$'i bölen $q_1, \dots, q_r$ asalları
 2. $g = 2, 3, \dots$ için
 3. | $i = 1, \dots, r$ için $g^{(p-1)/q_i} \not\equiv 1 \pmod p$ ise $g$'yi döndürün
 :::
@@ -111,5 +111,5 @@ $p < 1000$ olan her $p$ asalının en küçük ilkel kökü $g(p)$. Değerlerin 
 ::: check chk:ord-primitive-p
 1. 7 modülünde bütün ilkel kökleri bulun.
 2. @prop:ord-test testini kullanarak 2'nin 29 modülünde bir ilkel kök olduğunu gösterin.
-3. 3'ün 17 modülünde bir ilkel kök olduğu biliniyor. 17 modülündeki bütün ilkel kökleri sıralayın.
+3. 3'ün 17 modülünde bir ilkel kök olduğu biliniyor. 17 modülündeki bütün ilkel kökleri listeleyin.
 :::

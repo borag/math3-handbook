@@ -14,7 +14,7 @@ V. A. Lebesgue, $x^m = y^2 + 1$ denklemini 1850'de çözdü [@lebesgue1850]. Cat
 
 ## Buradan nereye
 
-Bölüm 12, olimpiyat problemlerinde çarpanlara ayırmayı, denklikleri ve inişi kullanır. Burada Vieta atlaması bir iniş biçimidir. T2'de $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$ ve $\mathbb{Z}[\zeta]$ halkaları sayı cisimlerinin tam sayılar halkaları olur ve Kummer'in ideal sayıları ideallere dönüşür. @sec:dio-conics kısmındaki Hasse ilkesi, $p$-adik sayılarla yeniden karşımıza çıkar. T4'te kongrüent sayıların $y^2 = x^3 + k$ ve $y^2 = x^3 - n^2 x$ denklemleri eliptik eğriler olur ve bu eğrilerin rasyonel noktaları bir grup oluşturur.
+Bölüm 12, olimpiyat problemlerinde çarpanlara ayırmayı, denklikleri ve inişi kullanır. Burada Vieta atlaması bir iniş biçimidir. T2'de $\mathbb{Z}[i]$, $\mathbb{Z}[\sqrt{-2}]$ ve $\mathbb{Z}[\zeta]$ halkaları sayı cisimlerinin tam sayılar halkaları olur ve Kummer'in ideal sayıları ideallere dönüşür. @sec:dio-conics kısmındaki Hasse ilkesi, $p$-adik sayılarla yeniden karşımıza çıkar. T4'te $y^2 = x^3 + k$ denklemi ile kongrüent sayıların $y^2 = x^3 - n^2 x$ denklemi eliptik eğriler olur ve bu eğrilerin rasyonel noktaları bir grup oluşturur.
 
 ## Başka kitaplar
 

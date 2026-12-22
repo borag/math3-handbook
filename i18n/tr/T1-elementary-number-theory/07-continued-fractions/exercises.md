@@ -7,11 +7,11 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:cfr-expand-rationals {level=1}
-$355/113$, $89/55$ ve $-17/5$ sayılarını sürekli kesir olarak açın ve her birinin yakınsayanlarını sıralayın.
+$355/113$, $89/55$ ve $-17/5$ sayılarını sürekli kesir olarak açın ve her birinin yakınsayanlarını listeleyin.
 :::
 
 ::: exercise exr:cfr-sqrt-small {level=1}
-$\sqrt 3$ ve $\sqrt 7$ sayılarını @prop:cfr-sqrt-algorithm içindeki yineleme bağıntısıyla açın. $q < 50$ olan $p/q$ yakınsayanlarını sıralayın ve her biri için $p^2 - d q^2$ değerini hesaplayın.
+$\sqrt 3$ ve $\sqrt 7$ sayılarını @prop:cfr-sqrt-algorithm içindeki yineleme bağıntısıyla açın. $q < 50$ olan $p/q$ yakınsayanlarını listeleyin ve her biri için $p^2 - d q^2$ değerini hesaplayın.
 :::
 
 ::: exercise exr:cfr-linear {level=1}
@@ -39,7 +39,7 @@ $a_0 \geq 1$ olsun. $n \geq 0$ için $p_n/p_{n-1} = [a_n; a_{n-1}, \dots, a_0]$ 
 :::
 
 ::: exercise exr:cfr-periods {level=2 compute=true}
-`Sqrt` fonksiyonunu kullanarak kare olmayan her $d \leq 10^5$ için $\sqrt d$ sayısının periyot uzunluğunu hesaplayın. Uzunlukların kaç tanesi tektir? En uzun periyot hangi $d$ için elde edilir?
+`Sqrt` fonksiyonunu kullanarak kare olmayan her $d \leq 10^5$ için $\sqrt d$ sayısının periyot uzunluğunu hesaplayın. Uzunlukların kaç tanesi tek sayıdır? En uzun periyot hangi $d$ için elde edilir?
 :::
 
 ::: exercise exr:cfr-best-converse {level=3}

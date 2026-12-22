@@ -11,7 +11,7 @@ Karesel karşılıklılık yasasını ve tamamlayıcı yasaları kullanarak $\le
 :::
 
 ::: exercise exr:rcp-minus-three {level=1}
-$p > 3$ olan her asal $p$ için $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$ olduğunu gösterin. 50'nin altında $-3$'ün kare olduğu asalları sıralayın.
+$p > 3$ olan her asal $p$ için $\left(\frac{-3}{p}\right) = \left(\frac{p}{3}\right)$ olduğunu gösterin. 50'nin altında $-3$'ün kare olduğu asalları listeleyin.
 :::
 
 ::: exercise exr:rcp-gauss-five {level=1}
@@ -23,7 +23,7 @@ Eisenstein lemmasını kullanarak $\left(\frac{5}{11}\right)$ ve $\left(\frac{3}
 :::
 
 ::: exercise exr:rcp-seven {level=2}
-$p \neq 7$ bir tek asal olsun. Ancak ve ancak $p \equiv \pm 1, \pm 3, \pm 9 \pmod{28}$ ise $\left(\frac{7}{p}\right) = 1$ olduğunu gösterin.
+$p \neq 7$ tek sayı olan bir asal olsun. Ancak ve ancak $p \equiv \pm 1, \pm 3, \pm 9 \pmod{28}$ ise $\left(\frac{7}{p}\right) = 1$ olduğunu gösterin.
 :::
 
 ::: exercise exr:rcp-ten {level=2}
@@ -31,11 +31,11 @@ $p \neq 7$ bir tek asal olsun. Ancak ve ancak $p \equiv \pm 1, \pm 3, \pm 9 \pmo
 :::
 
 ::: exercise exr:rcp-jacobi-compute {level=2}
-10 007 sayısı asaldır. @alg:rcp-jacobi ile $\left(\frac{2024}{10\,007}\right)$ değerini hesaplayın ve her turdaki $(a, n)$ ikililerini sıralayın. 2024, 10 007 modülünde bir kare midir?
+10 007 sayısı asaldır. @alg:rcp-jacobi ile $\left(\frac{2024}{10\,007}\right)$ değerini hesaplayın ve her turdaki $(a, n)$ ikililerini listeleyin. 2024, 10 007 modülünde bir kare midir?
 :::
 
 ::: exercise exr:rcp-jacobi-21 {level=2}
-21 modülünde $\left(\frac{a}{21}\right) = 1$ olan tersinir $a$ elemanlarını ve 21 modülünde kare olan tersinir elemanları ayrı ayrı sıralayın. Hangi tersinir elemanlar birinci listede olup ikinci listede yoktur?
+21 modülünde $\left(\frac{a}{21}\right) = 1$ olan tersinir $a$ elemanlarını ve 21 modülünde kare olan tersinir elemanları ayrı ayrı listeleyin. Hangi tersinir elemanlar birinci listede olup ikinci listede yoktur?
 :::
 
 ::: exercise exr:rcp-8k3 {level=2}
@@ -47,7 +47,7 @@ $n \geq 2$ olsun ve $N = 5 (n!)^2 - 1$ olsun. $N$'nin her $q$ asal çarpanı iç
 :::
 
 ::: exercise exr:rcp-test-pairs {level=2 compute=true}
-1000'in altındaki birbirinden farklı tek asal ikililerinin hepsi için karesel karşılıklılık yasasını, her sembol için Euler ölçütüyle kontrol eden bir program yazın. Kaç çiftte $p \equiv q \equiv 3 \pmod 4$ olur? Programınızı `examples/T1/qres/jacobi_test.go` içindeki testle karşılaştırın.
+1000'in altında, tek sayı olan ve birbirinden farklı iki asaldan oluşan bütün ikililer için karesel karşılıklılık yasasını, her sembol için Euler ölçütüyle kontrol eden bir program yazın. Kaç çiftte $p \equiv q \equiv 3 \pmod 4$ olur? Programınızı `examples/T1/qres/jacobi_test.go` içindeki testle karşılaştırın.
 :::
 
 ::: exercise exr:rcp-gauss-square-direct {level=3}
@@ -59,7 +59,7 @@ Bu alıştırma $g^2 = \left(\frac{-1}{p}\right) p$ eşitliğini karmaşık say�
 :::
 
 ::: exercise exr:rcp-squares-count {level=3}
-$p$ ve $q$ birbirinden farklı tek asallar olsun. $N$, $x_1^2 + \dots + x_q^2 \equiv 1 \pmod p$ denkliğinin $p$ modülündeki $(x_1, \dots, x_q)$ çözümlerinin sayısı olsun. $N = p^{q-1} + p^{(q-1)/2} \left(\frac{(-1)^{(q-1)/2}}{p}\right)$ eşitliğini verilmiş kabul edin.
+$p$ ve $q$ birbirinden farklı ve tek sayı olan asallar olsun. $N$, $x_1^2 + \dots + x_q^2 \equiv 1 \pmod p$ denkliğinin $p$ modülündeki $(x_1, \dots, x_q)$ çözümlerinin sayısı olsun. $N = p^{q-1} + p^{(q-1)/2} \left(\frac{(-1)^{(q-1)/2}}{p}\right)$ eşitliğini verilmiş kabul edin.
 
 1. Koordinatların devirli kaydırılması çözümleri çözümlere götürür. $N \equiv 1 + \left(\frac{q}{p}\right) \pmod q$ olduğunu gösterin.
 2. $N$ formülünü Euler ölçütüyle $q$ modülünde indirgeyin ve karesel karşılıklılık yasasını çıkarın.
@@ -70,11 +70,11 @@ $m \geq 2$ olsun ve $q$, $F_m = 2^{2^m} + 1$ sayısının bir asal çarpanı ols
 :::
 
 ::: exercise exr:rcp-composite-test {level=3}
-$n > 1$ tek sayı olsun ve kare olmasın. $n$ modülünde $\left(\frac{a}{n}\right) = -1$ olan bir tersinir $a$ elemanı bulunduğunu gösterin. İpucu: $n$'nin asal çarpanlara ayrılışında üssü tek olan bir $p$ asalı vardır.
+$n > 1$ tek sayı olsun ve kare olmasın. $n$ modülünde $\left(\frac{a}{n}\right) = -1$ olan bir tersinir $a$ elemanı bulunduğunu gösterin. İpucu: $n$'nin asal çarpanlara ayrılışında üssü tek sayı olan bir $p$ asalı vardır.
 :::
 
 ::: exercise exr:rcp-eisenstein-even {level=4 source=eisenstein1844}
-Eisenstein'ın notu $u = 2, 4, \dots, p - 1$ çift sayılarını kullanır. $p$ bir tek asal olsun ve $p \nmid a$ olsun; $a$ çift olabilir. $au = p \lfloor au/p \rfloor + r_u$ yazın.
+Eisenstein'ın notu $u = 2, 4, \dots, p - 1$ çift sayılarını kullanır. $p$ tek sayı olan bir asal olsun ve $p \nmid a$ olsun; $a$ çift olabilir. $au = p \lfloor au/p \rfloor + r_u$ yazın.
 
 1. $(-1)^{r_u} r_u$ sayılarının $p$ modülünde, bir sırayla, $2, 4, \dots, p - 1$ çift sayılarına denk olduğunu gösterin.
 2. Buradan $\left(\frac{a}{p}\right) = (-1)^{\sum_u r_u}$ olduğunu, sonra da $\left(\frac{a}{p}\right) = (-1)^{\sum_u \lfloor au/p \rfloor}$ olduğunu çıkarın.

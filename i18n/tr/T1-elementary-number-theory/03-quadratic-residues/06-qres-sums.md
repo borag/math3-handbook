@@ -15,7 +15,7 @@ $p$ modülünde tersinir elemanların yarısı kalandır, ama hangi yarısı? @f
 ## Bir parabol üzerindeki toplam
 
 ::: proposition prop:qres-quadratic-sum (Parabol üzerindeki toplam)
-$p$ bir tek asal ve $p \nmid a$ olsun. Bu durumda
+$p$ tek sayı olan bir asal ve $p \nmid a$ olsun. Bu durumda
 $$
 \sum_{x=0}^{p-1} \left(\frac{x^2 + a}{p}\right) = -1.
 $$
@@ -30,7 +30,7 @@ $\pm 1$ değerli (en çok ikisi sıfır olan) $p$ terimin bu toplamı olabildiğ
 ## Bir çember üzerindeki noktalar
 
 ::: proposition prop:qres-circle-count (Bir çember üzerindeki noktalar)
-$p$ bir tek asal ve $p \nmid a$ olsun. $x^2 + y^2 \equiv a \pmod p$ denkliğinin tam olarak $p - \left(\frac{-1}{p}\right)$ tane $(x, y)$ çözümü vardır.
+$p$ tek sayı olan bir asal ve $p \nmid a$ olsun. $x^2 + y^2 \equiv a \pmod p$ denkliğinin tam olarak $p - \left(\frac{-1}{p}\right)$ tane $(x, y)$ çözümü vardır.
 :::
 
 ::: proof
@@ -51,10 +51,10 @@ $p - \left(\frac{-1}{p}\right) > 0$ olduğundan her $a$ kalan sınıfı, $p$ mod
 
 ## En küçük kalan olmayan
 
-$n_p$, $p$ tek asalı modülündeki en küçük karesel kalan olmayan olsun. @sec:qres-roots, Tonelli-Shanks algoritmasını başlatmak için bir kalan olmayana ihtiyaç duyar ve $2, 3, 4, \dots$ araması $n_p$'de durur. $n_p$ ne kadar büyük olabilir?
+$n_p$, tek sayı olan bir $p$ asalı modülündeki en küçük karesel kalan olmayan olsun. @sec:qres-roots, Tonelli-Shanks algoritmasını başlatmak için bir kalan olmayana ihtiyaç duyar ve $2, 3, 4, \dots$ araması $n_p$'de durur. $n_p$ ne kadar büyük olabilir?
 
 ::: proposition prop:qres-least-nonresidue (En küçük kalan olmayan küçüktür)
-$p$ bir tek asal olsun. En küçük kalan olmayan $n_p$ bir asaldır ve $n_p < \sqrt{p} + 1$ olur.
+$p$ tek sayı olan bir asal olsun. En küçük kalan olmayan $n_p$ bir asaldır ve $n_p < \sqrt{p} + 1$ olur.
 :::
 
 ::: proof

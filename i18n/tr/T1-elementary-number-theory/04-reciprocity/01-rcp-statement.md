@@ -9,27 +9,27 @@ reviewed_by: ""
 Bölüm 3, $\left(\frac{a}{p}\right)$ değerini $a$'nın tek bir kuvvetiyle hesapladı. Bu işlem $p$ modülünde yaklaşık $2 \log_2 p$ çarpma gerektirir ve örüntü hakkında hiçbir şey söylemez: hangi $p$ asalları için 3 bir karedir? @fig:qres-pattern içindeki resim, satırlarda açık bir kural göstermez. Bu kısımdaki yasa kuralı verir.
 
 ::: theorem thm:rcp-reciprocity (Karesel karşılıklılık)
-$p$ ve $q$ birbirinden farklı tek asallar olsun. O zaman
+$p$ ve $q$ birbirinden farklı ve tek sayı olan asallar olsun. O zaman
 $$
 \left(\frac{p}{q}\right) \left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}.
 $$
 Yani $p \equiv 1$ ya da $q \equiv 1 \pmod 4$ iken $\left(\frac{q}{p}\right) = \left(\frac{p}{q}\right)$, $p \equiv q \equiv 3 \pmod 4$ iken $\left(\frac{q}{p}\right) = -\left(\frac{p}{q}\right)$ olur.
 :::
 
-Bu önermeye **karesel karşılıklılık yasası** (law of quadratic reciprocity) denir. $\frac{p-1}{2} \cdot \frac{q-1}{2}$ üssü ancak ve ancak iki çarpan da tek ise, yani $p \equiv q \equiv 3 \pmod 4$ ise tektir. Bu, ikinci biçimi verir. @sec:rcp-lattice ve @sec:rcp-gauss-proof yasayı iki yolla ispatlar. Burada onu kullanırız. @fig:rcp-table içindeki resim, 50'nin altındaki asallar için $\left(\frac{p}{q}\right)$ sembollerini gösterir: tablo simetriktir, yalnızca ikisi de $\equiv 3 \pmod 4$ olan asal çiftlerinde işaret değiştirir.
+Bu önermeye **karesel karşılıklılık yasası** (law of quadratic reciprocity) denir. $\frac{p-1}{2} \cdot \frac{q-1}{2}$ üssü ancak ve ancak iki çarpan da tek sayı ise, yani $p \equiv q \equiv 3 \pmod 4$ ise tek sayıdır. Bu, ikinci biçimi verir. @sec:rcp-lattice ve @sec:rcp-gauss-proof yasayı iki yolla ispatlar. Burada onu kullanırız. @fig:rcp-table içindeki resim, 50'nin altındaki asallar için $\left(\frac{p}{q}\right)$ sembollerini gösterir: tablo simetriktir, yalnızca ikisi de $\equiv 3 \pmod 4$ olan asal çiftlerinde işaret değiştirir.
 
 ::: figure fig:rcp-table {fig=t1-rcp-table width=0.75}
-50'nin altındaki tek asallar $p$ (satır) ve $q$ (sütun) için $\left(\frac{p}{q}\right)$ sembolü: $+1$ için koyu kare, $-1$ için açık kare. Köşegene göre yansıtılınca tablo değerlerini korur, yalnızca $p \equiv q \equiv 3 \pmod 4$ olan (çerçeveli) hücrelerde değerler değişir.
+50'nin altındaki ve tek sayı olan $p$ (satır) ve $q$ (sütun) asalları için $\left(\frac{p}{q}\right)$ sembolü: $+1$ için koyu kare, $-1$ için açık kare. Köşegene göre yansıtılınca tablo değerlerini korur, yalnızca $p \equiv q \equiv 3 \pmod 4$ olan (çerçeveli) hücrelerde değerler değişir.
 :::
 
-Kısa bir biçim çoğu zaman işe yarar. Bir $q$ tek asalı için $q^* = (-1)^{(q-1)/2} q$ alın. Böylece $q \equiv 1 \pmod 4$ için $q^* = q$, $q \equiv 3 \pmod 4$ için $q^* = -q$ olur. O zaman her iki durumda $q^* \equiv 1 \pmod 4$ olur ve şu eşitlik sağlanır:
+Kısa bir biçim çoğu zaman işe yarar. Tek sayı olan bir $q$ asalı için $q^* = (-1)^{(q-1)/2} q$ alın. Böylece $q \equiv 1 \pmod 4$ için $q^* = q$, $q \equiv 3 \pmod 4$ için $q^* = -q$ olur. O zaman her iki durumda $q^* \equiv 1 \pmod 4$ olur ve şu eşitlik sağlanır:
 $$
 \left(\frac{q^*}{p}\right) = \left(\frac{-1}{p}\right)^{\frac{q-1}{2}} \left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}} \left(\frac{q}{p}\right) = \left(\frac{p}{q}\right).
 $$
 
 ## Yasayla hesaplama
 
-$\left(\frac{a}{p}\right)$ değerini hesaplamak için $a$'yı $p$ modülünde indirgeyin, çarpanlarına ayırın ve @prop:qres-multiplicative önermesini kullanın. $-1$ ve $2$ çarpanlarını @thm:qres-supplements verir. Her tek asal çarpan $q$ için yasa, $\left(\frac{q}{p}\right)$ yerine $\pm\left(\frac{p}{q}\right)$ koyar ve $p$, daha küçük olan $q$ modülünde indirgenebilir. Sayılar küçülene kadar tekrarlayın.
+$\left(\frac{a}{p}\right)$ değerini hesaplamak için $a$'yı $p$ modülünde indirgeyin, çarpanlarına ayırın ve @prop:qres-multiplicative önermesini kullanın. $-1$ ve $2$ çarpanlarını @thm:qres-supplements verir. Tek sayı olan her $q$ asal çarpanı için yasa, $\left(\frac{q}{p}\right)$ yerine $\pm\left(\frac{p}{q}\right)$ koyar ve $p$, daha küçük olan $q$ modülünde indirgenebilir. Sayılar küçülene kadar tekrarlayın.
 
 ::: example ex:rcp-219
 219, 383 asalı modülünde bir kare midir? Burada $219 = 3 \cdot 73$. $383 \equiv 3 \pmod 4$ ve $3 \equiv 3 \pmod 4$ olduğundan yasa şunu verir:
@@ -61,13 +61,13 @@ $p$ bir asal olsun.
 2. $5 \equiv 1 \pmod 4$ olduğundan $\left(\frac{5}{p}\right) = \left(\frac{p}{5}\right)$ olur. 5 modülünde kareler 1 ve 4'tür.
 :::
 
-Aynı yol her $a$ için işler. $a$'yı tek asallar $q_i$ ile $\pm 2^e q_1 \cdots q_r$ biçiminde yazın. $\left(\frac{\pm 1}{p}\right)$ çarpanı $p$'nin 4 modülündeki sınıfına, $\left(\frac{2}{p}\right)$ çarpanı $p$'nin 8 modülündeki sınıfına, $\left(\frac{q_i}{p}\right) = \left(\frac{-1}{p}\right)^{(q_i-1)/2} \left(\frac{p}{q_i}\right)$ çarpanı ise $p$'nin $4 q_i$ modülündeki sınıfına bağlıdır. Böylece $\left(\frac{a}{p}\right)$ yalnızca $p$'nin $4|a|$ modülündeki sınıfına bağlıdır. Euler yasayı bu biçimiyle, $x^2 - a$ ifadesini bölen asalların tablolarından buldu.
+Aynı yol her $a$ için işler. $a$'yı, $q_i$ tek sayı olan asallar olmak üzere, $\pm 2^e q_1 \cdots q_r$ biçiminde yazın. $\left(\frac{\pm 1}{p}\right)$ çarpanı $p$'nin 4 modülündeki sınıfına, $\left(\frac{2}{p}\right)$ çarpanı $p$'nin 8 modülündeki sınıfına, $\left(\frac{q_i}{p}\right) = \left(\frac{-1}{p}\right)^{(q_i-1)/2} \left(\frac{p}{q_i}\right)$ çarpanı ise $p$'nin $4 q_i$ modülündeki sınıfına bağlıdır. Böylece $\left(\frac{a}{p}\right)$ yalnızca $p$'nin $4|a|$ modülündeki sınıfına bağlıdır. Euler yasayı bu biçimiyle, $x^2 - a$ ifadesini bölen asalların tablolarından buldu.
 
 ## Tarihçe
 
 Euler yasayı 1740'larda tablolardan buldu ve 1783'te basılan bir makalede ifade etti. Legendre onu 1785'te, kendi sembolüyle de 1798 tarihli *Essai* kitabında ifade etti [@legendre1798]. İspatları, aritmetik dizilerdeki asallar hakkında ispatlayamadığı olgulara dayanıyordu. Gauss yasayı öğrenciyken kendi başına buldu. 8 Nisan 1796'da, on sekiz yaşında ispatladı ve ispatı 1801 tarihli *Disquisitiones Arithmeticae* kitabında bastırdı [@gauss1801]. Orada ona temel teorem dedi. Aynı kitapta ikinci bir ispat ve sonraki yıllarda altı ispat daha verdi.
 
-@fig:rcp-history içindeki resim, ispatlardan bazılarını gösterir. Eisenstein'ın 1844 tarihli ispatı [@eisenstein1844], @sec:rcp-lattice içindeki kafes noktalı ispattır. @sec:rcp-gauss-proof içindeki Gauss toplamlı ispat, Gauss'un dördüncü ve altıncı ispatlarının fikrini izler. Lemmermeyer'in 2000 tarihli kitabı yayımlanmış 196 ispat sıralar [@lemmermeyer2000] ve listesi 2015'e kadar 300'ü aştı. Bunların çoğu birbirinden çok az farklıdır ama yasa yeni fikirleri çekmeyi sürdürür. Yasanın daha yüksek kuvvetlere ve sayı cisimlerine genellemeleri, yirminci yüzyılın sınıf cismi teorisine götürür.
+@fig:rcp-history içindeki resim, ispatlardan bazılarını gösterir. Eisenstein'ın 1844 tarihli ispatı [@eisenstein1844], @sec:rcp-lattice içindeki kafes noktalı ispattır. @sec:rcp-gauss-proof içindeki Gauss toplamlı ispat, Gauss'un dördüncü ve altıncı ispatlarının fikrini izler. Lemmermeyer'in 2000 tarihli kitabı yayımlanmış 196 ispat sıralar [@lemmermeyer2000] ve listesi 2015'e kadar 300'ü aştı. Bunların birçoğu birbirinden çok az farklıdır ama yasa yeni fikirleri çekmeyi sürdürür. Yasanın daha yüksek kuvvetlere ve sayı cisimlerine genellemeleri, yirminci yüzyılın sınıf cismi teorisine götürür.
 
 ::: figure fig:rcp-history {fig=t1-rcp-history width=0.95}
 Euler'in ifadesinden Lemmermeyer'in ispat sayısına kadar karesel karşılıklılık yasasının zaman çizelgesi.

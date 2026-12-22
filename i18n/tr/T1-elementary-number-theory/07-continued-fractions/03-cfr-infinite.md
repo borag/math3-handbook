@@ -31,7 +31,7 @@ Demek ki $p_n/q_n \to x$ olur ve $x = [a_0; a_1, a_2, \dots]$ yazarız. $(-1)^n$
 $\sqrt 2 = [1; 2, 2, 2, \dots]$ sayısının $1, \frac32, \frac75, \frac{17}{12}, \frac{41}{29}, \dots$ yakınsayanları, $n$'ye karşı. Çift sıralı olanlar $\sqrt 2$'nin altında, tek sıralı olanlar üstündedir ve aralıklar hızla küçülür.
 :::
 
-::: proposition prop:cfr-alternating (Yakınsayanlar sırayla yer değiştirir)
+::: proposition prop:cfr-alternating (Yakınsayanlar sırayla iki yanda yer alır)
 $x$ irrasyonel ise çift sıralı yakınsayanlar artar, tek sıralı yakınsayanlar azalır ve
 $$
 \frac{p_0}{q_0} < \frac{p_2}{q_2} < \frac{p_4}{q_4} < \cdots < x < \cdots < \frac{p_5}{q_5} < \frac{p_3}{q_3} < \frac{p_1}{q_1} .
@@ -46,7 +46,7 @@ $$
 $n = 0, \dots, 12$ için $|\pi - p_n/q_n|$ hatası (turuncu) ve $1/q_n^2$ sınırı (mavi), logaritmik ölçekte. $n = 3$ iken sonraki kısmi bölüm $a_4 = 292$ olduğundan $q_4 \approx 292\, q_3$ olur ve $355/113$ yakınsayanı $1/q_3^2$ sınırından çok daha iyidir.
 :::
 
-Tersine, $a_0$, $a_1, a_2, \dots \geq 1$ olan her tam sayı dizisi, tek bir irrasyonel sayının açılımıdır. Dizinin çift ve tek sıralı yakınsayanları aynı bir $x$ sayısına iki yandan yaklaşır ve $x$'in açılımı $a_n$ değerlerini geri verir [@hardy2008, Bölüm 10]. Böylece sonsuz basit sürekli kesirlerle irrasyonel sayılar birebir eşleşir.
+Tersine, $a_0$, $a_1, a_2, \dots \geq 1$ olan her tam sayı dizisi, tek bir irrasyonel sayının açılımıdır. Dizinin çift ve tek sıralı yakınsayanları aynı $x$ sayısına iki yandan yaklaşır ve $x$'in açılımı $a_n$ değerlerini geri verir [@hardy2008, Bölüm 10]. Böylece sonsuz basit sürekli kesirlerle irrasyonel sayılar birebir eşleşir.
 
 ## Altın oran
 

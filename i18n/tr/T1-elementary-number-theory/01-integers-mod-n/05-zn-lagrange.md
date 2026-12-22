@@ -45,7 +45,7 @@ $x^{p-1}$ terimleri birbirini götürür, dolayısıyla $h$'nin derecesi en çok
 
 ## Wilson teoremi
 
-@prop:zn-fermat-factor önermesindeki sabit terimleri karşılaştırın: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Tek $p$ için $(-1)^{p-1} = 1$ olur, $p = 2$ için de iki taraf da tektir. Böylece, karşıtıyla birlikte, **Wilson teoremi** (Wilson's theorem) elde edilir.
+@prop:zn-fermat-factor önermesindeki sabit terimleri karşılaştırın: $-1 \equiv (-1)^{p-1} (p - 1)! \pmod p$. Tek sayı olan $p$ için $(-1)^{p-1} = 1$ olur, $p = 2$ için de iki taraf da tek sayıdır. Böylece, karşıtıyla birlikte, **Wilson teoremi** (Wilson's theorem) elde edilir.
 
 ::: theorem thm:zn-wilson (Wilson teoremi)
 Bir $n \geq 2$ tam sayısı ancak ve ancak $(n - 1)! \equiv -1 \pmod n$ ise asaldır.

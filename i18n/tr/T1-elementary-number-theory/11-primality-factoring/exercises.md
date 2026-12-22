@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:prt-fermat-6077 {level=1}
-$6077$ sayısını Fermat yöntemiyle çarpanlarına ayırın. @alg:prt-fermat-factor algoritmasının denediği $x$ değerlerini sıralayın.
+$6077$ sayısını Fermat yöntemiyle çarpanlarına ayırın. @alg:prt-fermat-factor algoritmasının denediği $x$ değerlerini listeleyin.
 :::
 
 ::: exercise exr:prt-561-direct {level=1}
@@ -23,7 +23,7 @@ $1105$ ve $1729$ sayılarının Carmichael sayısı olduğunu gösterin. 1729 i�
 :::
 
 ::: exercise exr:prt-carmichael-shape {level=2}
-@thm:prt-korselt teoremini kullanarak bir Carmichael sayısının tek olduğunu ve en az üç asal çarpanı bulunduğunu gösterin. İkinci kısım için $n = pq$ ve $p < q$ olduğunu varsayın, sonra $n - 1$ sayısına $q - 1$ modülünde bakın.
+@thm:prt-korselt teoremini kullanarak bir Carmichael sayısının tek sayı olduğunu ve en az üç asal çarpanı bulunduğunu gösterin. İkinci kısım için $n = pq$ ve $p < q$ olduğunu varsayın, sonra $n - 1$ sayısına $q - 1$ modülünde bakın.
 :::
 
 ::: exercise exr:prt-chain-2047 {level=2}
@@ -31,11 +31,11 @@ $n = 2047$ ve $a = 3$ için @alg:prt-miller-rabin algoritmasının zincirini hes
 :::
 
 ::: exercise exr:prt-pepin-small {level=2}
-@prop:prt-pepin önermesiyle $F_3 = 257$ sayısının asal olduğunu elle ispatlayın. $k = 0, \dots, 7$ için $3^{2^k} \bmod 257$ değerlerini sıralayın. Sonra aynısını $F_4 = 65\,537$ için bir bilgisayarla yapın.
+@prop:prt-pepin önermesiyle $F_3 = 257$ sayısının asal olduğunu elle ispatlayın. $k = 0, \dots, 7$ için $3^{2^k} \bmod 257$ değerlerini listeleyin. Sonra aynısını $F_4 = 65\,537$ için bir bilgisayarla yapın.
 :::
 
 ::: exercise exr:prt-chain-prime {level=2}
-$n$ bir tek asal olsun, $d$ tek olmak üzere $n - 1 = 2^s d$ ve $1 \leq a \leq n - 1$ olsun. $a^d \equiv 1$ olduğunu ya da bir $r < s$ için $a^{2^r d} \equiv -1$ olduğunu gösterin. Bundan, bir asalın hiçbir zaman güçlü sahte asal olmadığını çıkarın.
+$n$ tek sayı olan bir asal olsun, $d$ tek sayı olmak üzere $n - 1 = 2^s d$ ve $1 \leq a \leq n - 1$ olsun. $a^d \equiv 1$ olduğunu ya da bir $r < s$ için $a^{2^r d} \equiv -1$ olduğunu gösterin. Bundan, bir asalın hiçbir zaman güçlü sahte asal olmadığını çıkarın.
 :::
 
 ::: exercise exr:prt-chernick {level=3}
@@ -47,7 +47,7 @@ $k \geq 1$, $6k + 1$, $12k + 1$ ve $18k + 1$ sayılarının üçü de asal olaca
 :::
 
 ::: exercise exr:prt-order-factor {level=3}
-$n = pq$ olsun, burada $p \neq q$ tek asallardır. $k$, $\lambda_C(n)$ sayısının bir katı olsun, örneğin bir RSA anahtarı için $ed - 1$. $t$ tek olmak üzere $k = 2^s t$ yazın. Bir tersinir eleman $a$ için $a^t, a^{2t}, \dots, a^{2^s t}$ zincirinin 1'de bittiğini gösterin. Ayrıca tersinir elemanların en az yarısı için ilk 1'den önceki terimin, $\pm 1$ dışında 1'in bir karekökü olduğunu gösterin. Gizli $d$ sayısının $n$'nin çarpanlarını ortaya çıkardığı sonucuna varın ve bunu @ex:pc-rsa-small örneğindeki anahtar için deneyin.
+$n = pq$ olsun, burada $p \neq q$ tek sayı olan asallardır. $k$, $\lambda_C(n)$ sayısının bir katı olsun, örneğin bir RSA anahtarı için $ed - 1$. $t$ tek sayı olmak üzere $k = 2^s t$ yazın. Bir tersinir eleman $a$ için $a^t, a^{2t}, \dots, a^{2^s t}$ zincirinin 1'de bittiğini gösterin. Ayrıca tersinir elemanların en az yarısı için ilk 1'den önceki terimin, $\pm 1$ dışında 1'in bir karekökü olduğunu gösterin. Gizli $d$ sayısının $n$'nin çarpanlarını ortaya çıkardığı sonucuna varın ve bunu @ex:pc-rsa-small örneğindeki anahtar için deneyin.
 :::
 
 ::: exercise exr:prt-miller-source {level=4 source=miller1976}
@@ -75,5 +75,5 @@ Go paketi `primality` ile $10^{100} + 1, \dots, 10^{100} + 1000$ sayılarını `
 :::
 
 ::: exercise exr:prt-compute-rho {level=2 compute=true}
-$2^{59} - 1$ sayısını `factor` paketinin `Rho` fonksiyonuyla çarpanlarına ayırın. Sonra `Rho` fonksiyonunu `math/big` ile yeniden yazın ve $2^{67} - 1$ sayısını çarpanlarına ayırın. Her çarpanlara ayırma kaç adım sürüyor ve bu, küçük çarpanın karekökü ile nasıl karşılaştırılıyor?
+$2^{59} - 1$ sayısını `factor` paketinin `Rho` fonksiyonuyla çarpanlarına ayırın. Sonra `Rho` fonksiyonunu `math/big` ile yeniden yazın ve $2^{67} - 1$ sayısını çarpanlarına ayırın. Her çarpanlara ayırma kaç adım sürüyor ve bu sayı, küçük çarpanın kareköküne göre nasıldır?
 :::

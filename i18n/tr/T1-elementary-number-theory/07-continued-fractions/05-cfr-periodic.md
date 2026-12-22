@@ -9,12 +9,12 @@ reviewed_by: ""
 $\varphi$ ve $\sqrt 2$ sayılarının açılımları tekrar eder. Bu kısım, bir sayının açılımının ancak ve ancak sayı ikinci dereceden bir denklemin kökü ise tekrar ettiğini gösterir.
 
 ::: definition def:cfr-quadratic-irrational (Karesel irrasyonel)
-Hepsi birden 0 olmayan bazı $A$, $B$, $C$ tam sayıları için $A x^2 + B x + C = 0$ eşitliğini sağlayan irrasyonel bir $x$ gerçek sayısına **karesel irrasyonel** (quadratic irrational) denir. Buna denk olarak, $x = (P + \sqrt d)/Q$ yazılabilir; burada $P$ ve $Q \neq 0$ tam sayılardır ve $d > 0$ kare olmayan bir tam sayıdır. Eşleniği $x' = (P - \sqrt d)/Q$ sayısıdır.
+En az biri 0'dan farklı olan bazı $A$, $B$, $C$ tam sayıları için $A x^2 + B x + C = 0$ eşitliğini sağlayan irrasyonel bir $x$ gerçek sayısına **karesel irrasyonel** (quadratic irrational) denir. Buna denk olarak, $x = (P + \sqrt d)/Q$ yazılabilir; burada $P$ ve $Q \neq 0$ tam sayılardır ve $d > 0$ kare olmayan bir tam sayıdır. Eşleniği $x' = (P - \sqrt d)/Q$ sayısıdır.
 :::
 
 İki tanımın denk olduğu, ikinci dereceden denklemin kök formülünden çıkar. $r$ ve $s$ rasyonel olmak üzere $r + s\sqrt d$ biçimindeki sayıların toplamları, çarpımları ve oranları da bu biçimdedir ve eşlenik alma bunlarla uyumludur. Bu yüzden her karesel irrasyonel $x$ ve $ae - bc \neq 0$ koşulunu sağlayan tam sayılar için $(ax + b)/(cx + e)$ bir karesel irrasyoneldir.
 
-Bir açılım, her $n \geq m$ için $a_{n+k} = a_n$ olacak biçimde $m \geq 0$ ve $k \geq 1$ varsa bu açılıma **periyodik sürekli kesir** (periodic continued fraction) denir. Bunu $[a_0; \dots, a_{m-1}, \overline{a_m, \dots, a_{m+k-1}}]$ diye yazarız ve böyle $k$ değerlerinin en küçüğü periyodun uzunluğudur. $m = 0$ ise açılım saf periyodiktir. Örneğin $\sqrt 2 = [1; \overline{2}]$ ve $\varphi = [\overline{1}]$.
+Bir açılımda her $n \geq m$ için $a_{n+k} = a_n$ olacak biçimde $m \geq 0$ ve $k \geq 1$ varsa bu açılıma **periyodik sürekli kesir** (periodic continued fraction) denir. Bunu $[a_0; \dots, a_{m-1}, \overline{a_m, \dots, a_{m+k-1}}]$ diye yazarız ve böyle $k$ değerlerinin en küçüğü periyodun uzunluğudur. $m = 0$ ise açılım saf periyodiktir. Örneğin $\sqrt 2 = [1; \overline{2}]$ ve $\varphi = [\overline{1}]$.
 
 ::: proposition prop:cfr-euler-periodic (Periyodik açılımlar karesel olur)
 $x$ sayısının açılımı periyodik ise $x$ bir karesel irrasyoneldir.
@@ -37,7 +37,7 @@ O zaman $P_k$ ve $Q_k$ tam sayıdır, $Q_k \neq 0$ ve $Q_k \mid d - P_k^2$ olur;
 :::
 
 ::: proof
-Önerme $k$ için doğru olsun. O zaman $P_{k+1} \equiv -P_k \pmod{Q_k}$ olur, dolayısıyla $d - P_{k+1}^2 \equiv d - P_k^2 \equiv 0 \pmod{Q_k}$ ve $Q_{k+1}$ bir tam sayıdır. $d$ kare olmadığı için $Q_{k+1}$ sıfır değildir. Ayrıca $d - P_{k+1}^2 = Q_k Q_{k+1}$ sayısını böler. Sonra,
+İddia $k$ için doğru olsun. O zaman $P_{k+1} \equiv -P_k \pmod{Q_k}$ olur, dolayısıyla $d - P_{k+1}^2 \equiv d - P_k^2 \equiv 0 \pmod{Q_k}$ ve $Q_{k+1}$ bir tam sayıdır. $d$ kare olmadığı için $Q_{k+1}$ sıfır değildir. Ayrıca $d - P_{k+1}^2 = Q_k Q_{k+1}$ sayısını böler. Sonra,
 $$
 \frac{1}{x_k - a_k} = \frac{Q_k}{\sqrt d - P_{k+1}} = \frac{Q_k (\sqrt d + P_{k+1})}{d - P_{k+1}^2} = \frac{P_{k+1} + \sqrt d}{Q_{k+1}} .
 $$
@@ -111,7 +111,7 @@ func Sqrt(d int64) (int64, []int64) {
 Bu fonksiyon $\sqrt 3 = [1; \overline{1, 2}]$, $\sqrt 7 = [2; \overline{1, 1, 1, 4}]$, $\sqrt{13} = [3; \overline{1, 1, 1, 1, 6}]$, $\sqrt{19} = [4; \overline{2, 1, 3, 1, 2, 8}]$ ve $\sqrt{61} = [7; \overline{1, 4, 3, 1, 2, 2, 1, 3, 4, 1, 14}]$ sonuçlarını verir. @fig:cfr-sqrt-periods periyotların uzunluklarını gösterir. Testler $d \leq 1000$ için her periyodun $2a_0$'dan önce bir palindrom olduğunu ve ilk periyodun sonundaki $p_{k-1}/q_{k-1}$ yakınsayanının $p_{k-1}^2 - d q_{k-1}^2 = (-1)^k$ eşitliğini sağladığını kontrol eder. Bölüm 8 bunu ispatlar ve Pell denklemini bununla çözer.
 
 ::: figure fig:cfr-sqrt-periods {fig=t1-cfr-sqrt-periods width=0.95}
-$d \leq 200$ olan kare olmayan $d$ sayıları için $\sqrt d$ sayısının periyodunun $k$ uzunluğu. Tek uzunluklar turuncu, çift uzunluklar mavidir. En uzun periyot $d = 166$ için 22'dir; $d = 61$ için periyodun uzunluğu 11'dir.
+$d \leq 200$ olan kare olmayan $d$ sayıları için $\sqrt d$ sayısının periyodunun $k$ uzunluğu. Tek sayı olan uzunluklar turuncu, çift uzunluklar mavidir. En uzun periyot $d = 166$ için 22'dir; $d = 61$ için periyodun uzunluğu 11'dir.
 :::
 
 ::: check chk:cfr-periodic

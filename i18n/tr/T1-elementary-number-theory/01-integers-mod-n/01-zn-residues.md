@@ -16,7 +16,7 @@ Sınıflarla hesap yapmak için her sınıftan bir tam sayı seçeriz. Olağan s
 $n \geq 2$ olsun. $n$ tam sayıdan oluşan bir küme $n$ modülündeki her kalan sınıfından tek bir tam sayı içeriyorsa, bu kümeye $n$ modülünde bir **tam kalan sistemi** (complete residue system) denir.
 :::
 
-$n$ tane sınıf olduğundan, $n$ tam sayıdan oluşan bir küme ancak ve ancak hiçbir iki elemanı $n$ modülünde denk değilse bir tam kalan sistemidir. $\{0, 1, \dots, n-1\}$ kalanları bir tam kalan sistemi oluşturur. Tek $n$ için $-(n-1)/2$ ile $(n-1)/2$ arasındaki sayılar bir başkasını oluşturur: en küçük mutlak kalanlar. 7 modülünde bunlar $-3, -2, \dots, 3$ sayılarıdır ve elle yapılan hesapları kısaltır: $6 \cdot 5 \equiv (-1)(-2) = 2 \pmod 7$.
+$n$ tane sınıf olduğundan, $n$ tam sayıdan oluşan bir küme ancak ve ancak hiçbir iki elemanı $n$ modülünde denk değilse bir tam kalan sistemidir. $\{0, 1, \dots, n-1\}$ kalanları bir tam kalan sistemi oluşturur. Tek sayı olan $n$ için $-(n-1)/2$'den $(n-1)/2$'ye kadar olan sayılar bir başkasını oluşturur: en küçük mutlak kalanlar. 7 modülünde bunlar $-3, -2, \dots, 3$ sayılarıdır ve elle yapılan hesapları kısaltır: $6 \cdot 5 \equiv (-1)(-2) = 2 \pmod 7$.
 
 ::: proposition prop:zn-shift-scale (Tam kalan sistemini taşımak)
 $\{r_1, \dots, r_n\}$ kümesi $n$ modülünde bir tam kalan sistemi, $\gcd(a, n) = 1$ ve $b$ herhangi bir tam sayı olsun. O zaman $\{a r_1 + b, \dots, a r_n + b\}$ kümesi $n$ modülünde bir tam kalan sistemidir.

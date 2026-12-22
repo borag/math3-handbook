@@ -6,14 +6,14 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$p$ ve $q$ birbirinden farklı tek asallar olsun. Gauss toplamı $g$, $p^* = \left(\frac{-1}{p}\right) p$ sayısının bir kareköküdür. Onun $q$. kuvvetini iki yolla hesaplayın. Bir yanda $g^q = g \cdot (p^*)^{(q-1)/2}$ olur ve Euler ölçütüne göre $(p^*)^{(q-1)/2} \equiv \left(\frac{p^*}{q}\right)$ elde edilir. Öbür yanda, $q$ modülünde bir toplamın $q$. kuvveti terimlerin $q$. kuvvetlerinin toplamına denktir. Bu da $g$'yi $\left(\frac{q}{p}\right) g$ yapar. İki sonucu karşılaştırınca yasa çıkar. Her adımı tam sayıların içinde tutmak için $g$ karmaşık sayısı yerine $G(x)$ polinomuyla çalışırız.
+$p$ ve $q$ birbirinden farklı ve tek sayı olan asallar olsun. Gauss toplamı $g$, $p^* = \left(\frac{-1}{p}\right) p$ sayısının bir kareköküdür. Onun $q$. kuvvetini iki yolla hesaplayın. Bir yanda $g^q = g \cdot (p^*)^{(q-1)/2}$ olur ve Euler ölçütüne göre $(p^*)^{(q-1)/2} \equiv \left(\frac{p^*}{q}\right)$ elde edilir. Öbür yanda, $q$ modülünde bir toplamın $q$. kuvveti terimlerin $q$. kuvvetlerinin toplamına denktir. Bu da $g$'yi $\left(\frac{q}{p}\right) g$ yapar. İki sonucu karşılaştırınca yasa çıkar. Her adımı tam sayıların içinde tutmak için $g$ karmaşık sayısı yerine $G(x)$ polinomuyla çalışırız.
 
 ## q modülünde kuvvetler
 
 Tam sayı katsayılı iki polinomun katsayıları $q$ modülünde denkse bu iki polinom $q$ modülünde denktir. Çarpımlar ve toplamlar bu denklikleri korur.
 
 ::: proposition prop:rcp-frobenius-sum (Bir toplamın q. kuvveti)
-$q$ bir asal ve $A(x)$ tam sayı katsayılı bir polinom olsun. O zaman $A(x)^q \equiv A(x^q) \pmod q$ olur. Özel olarak, tek $q$ için $G(x)^q \equiv G(x^q) \pmod q$ olur.
+$q$ bir asal ve $A(x)$ tam sayı katsayılı bir polinom olsun. O zaman $A(x)^q \equiv A(x^q) \pmod q$ olur. Özel olarak, tek sayı olan $q$ için $G(x)^q \equiv G(x^q) \pmod q$ olur.
 :::
 
 ::: proof
@@ -25,7 +25,7 @@ $q$ bir asal ve $A(x)$ tam sayı katsayılı bir polinom olsun. O zaman $A(x)^q 
 İki kuralı aynı anda sağlayan bir denkliğe ihtiyacımız var: katsayıların $q$ modülünde alınması ve $\Phi_p(x) = 0$. $A - B = qU + \Phi_p V$ olacak biçimde tam sayı katsayılı $U$, $V$ polinomları varsa $A \equiv B \pmod{q, \Phi_p}$ yazın. Bu bağıntı da toplamları ve çarpımları korur. $\Phi_p$, $x^p - 1$'i böldüğü için $x^p - 1$ modülündeki bir denklik $(q, \Phi_p)$ modülünde de geçerlidir; $q$ modülündeki bir denklik de öyle.
 
 ::: lemma lem:rcp-constant
-$c \equiv 0 \pmod{q, \Phi_p}$ koşulunu sağlayan bir $c$ tam sayısı olsun. O zaman $q \mid c$ olur.
+$c$, $c \equiv 0 \pmod{q, \Phi_p}$ koşulunu sağlayan bir tam sayı olsun. O zaman $q \mid c$ olur.
 :::
 
 ::: proof

@@ -46,14 +46,14 @@ reviewed_by: ""
 
 ::: answer chk:pell-cattle
 1. $\frac56 \cdot 1602 + 891 = 1335 + 891 = 2226$, $\frac{9}{20} \cdot 1580 + 891 = 711 + 891 = 1602$ ve $\frac{13}{42} \cdot 2226 + 891 = 689 + 891 = 1580$.
-2. $T = n(n+1)/2$ için $8T + 1 = (2n + 1)^2$ olur. Tersine, $8T + 1 = h^2$ ise $h$ tektir, $h = 2n + 1$ yazılır ve $T = n(n+1)/2$ bulunur.
+2. $T = n(n+1)/2$ için $8T + 1 = (2n + 1)^2$ olur. Tersine, $8T + 1 = h^2$ ise $h$ tek sayıdır, $h = 2n + 1$ yazılır ve $T = n(n+1)/2$ bulunur.
 3. $600 \cdot 7766 + 9 \cdot 7766 = 4\,659\,600 + 69\,894 = 4\,729\,494$.
 :::
 
 ## Alıştırmalar
 
 ::: solution exr:pell-small
-$(3, 2)$, $(2, 1)$, $(9, 4)$, $(5, 2)$, $(8, 3)$. Periyotlar $\sqrt 2 = [1; \overline 2]$, $\sqrt 3 = [1; \overline{1, 2}]$, $\sqrt 5 = [2; \overline 4]$, $\sqrt 6 = [2; \overline{2, 4}]$ ve $\sqrt 7 = [2; \overline{1, 1, 1, 4}]$'dir. Tek $k = 1$ için cevap $p_1/q_1$'dir, yani $3/2$ ve $9/4$. $k = 2$ için cevap yine $p_1/q_1$'dir, yani $2/1$ ve $5/2$. $k = 4$ için cevap $p_3/q_3 = 8/3$'tür.
+$(3, 2)$, $(2, 1)$, $(9, 4)$, $(5, 2)$, $(8, 3)$. Periyotlar $\sqrt 2 = [1; \overline 2]$, $\sqrt 3 = [1; \overline{1, 2}]$, $\sqrt 5 = [2; \overline 4]$, $\sqrt 6 = [2; \overline{2, 4}]$ ve $\sqrt 7 = [2; \overline{1, 1, 1, 4}]$'dir. Tek sayı olan $k = 1$ için cevap $p_1/q_1$'dir, yani $3/2$ ve $9/4$. $k = 2$ için cevap yine $p_1/q_1$'dir, yani $2/1$ ve $5/2$. $k = 4$ için cevap $p_3/q_3 = 8/3$'tür.
 :::
 
 ::: solution exr:pell-next
@@ -65,11 +65,11 @@ Her iki taraf da $x^2u^2 + d^2y^2v^2 - d x^2 v^2 - d y^2 u^2$ biçiminde açıl�
 :::
 
 ::: solution exr:pell-13-29
-$d = 13$ için yakınsayanlar $3/1, 4/1, 7/2, 11/3, 18/5$'tir ve $18^2 - 13 \cdot 5^2 = -1$. Kare alınca $(18 + 5\sqrt{13})^2 = 649 + 180\sqrt{13}$ bulunur. $d = 29$ için yakınsayanlar $5/1, 11/2, 16/3, 27/5, 70/13$'tür ve $70^2 - 29 \cdot 13^2 = -1$. Kare alınca $(70 + 13\sqrt{29})^2 = 9801 + 1820\sqrt{29}$ bulunur. Her iki durumda da $k = 5$ tektir, bu yüzden @thm:pell-negative uygulanır.
+$d = 13$ için yakınsayanlar $3/1, 4/1, 7/2, 11/3, 18/5$'tir ve $18^2 - 13 \cdot 5^2 = -1$. Kare alınca $(18 + 5\sqrt{13})^2 = 649 + 180\sqrt{13}$ bulunur. $d = 29$ için yakınsayanlar $5/1, 11/2, 16/3, 27/5, 70/13$'tür ve $70^2 - 29 \cdot 13^2 = -1$. Kare alınca $(70 + 13\sqrt{29})^2 = 9801 + 1820\sqrt{29}$ bulunur. Her iki durumda da $k = 5$ tek sayıdır, bu yüzden @thm:pell-negative uygulanır.
 :::
 
 ::: solution exr:pell-near-isosceles
-$a^2 + (a + 1)^2 = c^2$ eşitliği $2a^2 + 2a + 1 = c^2$ demektir. 2 ile çarpın: $(2a + 1)^2 + 1 = 2c^2$. Tersine, $X^2 - 2c^2 = -1$ denkleminin her pozitif $(X, c)$ çözümünde $X$ tektir, bu yüzden $a = (X - 1)/2$ olur. @exr:pell-group gereğince bu çözümler $1 + \sqrt 2$ sayısının tek kuvvetleridir: $(1, 1)$, $(7, 5)$, $(41, 29)$, $(239, 169)$, $(1393, 985)$. $a = 0$ dışarıda bırakılırsa üçgenler $(3, 4, 5)$, $(20, 21, 29)$, $(119, 120, 169)$, $(696, 697, 985)$'tir.
+$a^2 + (a + 1)^2 = c^2$ eşitliği $2a^2 + 2a + 1 = c^2$ demektir. 2 ile çarpın: $(2a + 1)^2 + 1 = 2c^2$. Tersine, $X^2 - 2c^2 = -1$ denkleminin her pozitif $(X, c)$ çözümünde $X$ tek sayıdır, bu yüzden $a = (X - 1)/2$ olur. @exr:pell-group gereğince bu çözümler $1 + \sqrt 2$ sayısının üssü tek sayı olan kuvvetleridir: $(1, 1)$, $(7, 5)$, $(41, 29)$, $(239, 169)$, $(1393, 985)$. $a = 0$ dışarıda bırakılırsa üçgenler $(3, 4, 5)$, $(20, 21, 29)$, $(119, 120, 169)$, $(696, 697, 985)$'tir.
 :::
 
 ::: solution exr:pell-recurrence-3
@@ -89,7 +89,7 @@ Burada $\varepsilon = 2 + \sqrt 3$ ve @chk:pell-general gereğince $|v| \leq 1$ 
 :::
 
 ::: solution exr:pell-prime-negative
-$x_1$ çift olsaydı $y_1$ tek olurdu ve $x_1^2 - p y_1^2 \equiv -1 \pmod 4$ çıkardı. İkisi de tek olsaydı sonuç $\equiv 0$ olurdu. Demek ki $x_1$ tektir ve $y_1 = 2y$ çifttir. $(x_1 - 1)/2$ ve $(x_1 + 1)/2$ çarpanları aralarında asaldır ve çarpımları $p y^2$'dir. Bu yüzden biri $s^2$, öbürü $p t^2$ olur ve $st = y$ sağlanır. $x_1 + 1 = 2s^2$ ve $x_1 - 1 = 2pt^2$ olsaydı, $0 < t < y_1$ olmak üzere $s^2 - pt^2 = 1$ çıkardı ve bu minimallikle çelişirdi. Öyleyse $x_1 - 1 = 2s^2$ ve $x_1 + 1 = 2pt^2$ olur, çıkarma da $s^2 - pt^2 = -1$ verir.
+$x_1$ çift olsaydı $y_1$ tek sayı olurdu ve $x_1^2 - p y_1^2 \equiv -1 \pmod 4$ çıkardı. İkisi de tek sayı olsaydı sonuç $\equiv 0$ olurdu. Demek ki $x_1$ tek sayıdır ve $y_1 = 2y$ çifttir. $(x_1 - 1)/2$ ve $(x_1 + 1)/2$ çarpanları aralarında asaldır ve çarpımları $p y^2$'dir. Bu yüzden biri $s^2$, öbürü $p t^2$ olur ve $st = y$ sağlanır. $x_1 + 1 = 2s^2$ ve $x_1 - 1 = 2pt^2$ olsaydı, $0 < t < y_1$ olmak üzere $s^2 - pt^2 = 1$ çıkardı ve bu minimallikle çelişirdi. Öyleyse $x_1 - 1 = 2s^2$ ve $x_1 + 1 = 2pt^2$ olur, çıkarma da $s^2 - pt^2 = -1$ verir.
 :::
 
 ::: solution exr:pell-chakravala-start
@@ -105,7 +105,7 @@ Kontrol: $34 \cdot 36 - 1 + 2 = 1225$ ve $34 \cdot 1225 - 36 + 2 = 41\,616$.
 :::
 
 ::: solution exr:pell-group
-$N(\alpha) = -1$ için $\alpha' = -1/\alpha$ olur ve @lem:pell-sizes ispatındaki gibi, ancak ve ancak $x, y > 0$ ise $\alpha > 1$ olur. @thm:pell-from-cf gereğince $k$ periyodu tektir ve $\pm 1$ denkleminin en küçük pozitif çözümü, normu $-1$ olan $(p_{k-1}, q_{k-1})$ ikilisidir. Bu çözüm $\eta$'dır. $\alpha > 0$ normu $\pm 1$ olan bir sayı olsun ve $\eta^n \leq \alpha < \eta^{n+1}$ olacak şekilde $n$ seçin. O zaman $\beta = \alpha\eta^{-n}$ sayısının normu $\pm 1$'dir ve $1 \leq \beta < \eta$ olur, yani $\beta = 1$. $\pm\eta^n$ sayısının normu $(-1)^n$'dir.
+$N(\alpha) = -1$ için $\alpha' = -1/\alpha$ olur ve @lem:pell-sizes ispatındaki gibi, ancak ve ancak $x, y > 0$ ise $\alpha > 1$ olur. @thm:pell-from-cf gereğince periyodun $k$ uzunluğu tek sayıdır ve $\pm 1$ denkleminin en küçük pozitif çözümü, normu $-1$ olan $(p_{k-1}, q_{k-1})$ ikilisidir. Bu çözüm $\eta$'dır. $\alpha > 0$ normu $\pm 1$ olan bir sayı olsun ve $\eta^n \leq \alpha < \eta^{n+1}$ olacak şekilde $n$ seçin. O zaman $\beta = \alpha\eta^{-n}$ sayısının normu $\pm 1$'dir ve $1 \leq \beta < \eta$ olur, yani $\beta = 1$. $\pm\eta^n$ sayısının normu $(-1)^n$'dir.
 :::
 
 ::: solution exr:pell-cattle
@@ -113,9 +113,9 @@ Boğalar için yazılan üç denklemin rasyonel çözümlerinin uzayı bir boyut
 :::
 
 ::: solution exr:pell-williams
-Amthor'un yolu çok daha küçük olan $D_0$ sayısıyla çalışır: 92 terimlik bir periyot $u$ sayısını verir ve $u^{2329}$ için 11 kare alma ile 4 çarpma yeter. $\sqrt D$ sayısının tam periyodu 203 254 terimlidir ve sonuna yakın yakınsayanların her biri yaklaşık 100 000 basamaklıdır. Bu yüzden periyodu çalıştırmak, çok büyük sayılar üzerinde yüz binlerce adım demektir. 206 545 ondalık basamaklı bir tam sayı yaklaşık $206\,545 \log_2 10 \approx 686\,100$ bittir, bu yüzden 36 bitlik yaklaşık 19 060 sözcük ister.
+Amthor'un yolu çok daha küçük olan $D_0$ sayısıyla çalışır: 92 terimlik bir periyot $u$ sayısını verir ve $u^{2329}$ için 11 kare alma ile 4 çarpma yeter. $\sqrt D$ sayısının tam periyodu 203 254 terimlidir ve sonuna yakın yakınsayanların her biri yaklaşık 100 000 basamaklıdır. Bu yüzden periyodu çalıştırmak, çok büyük sayılar üzerinde yüz binlerce adım demektir. 206 545 ondalık basamaklı bir tam sayı yaklaşık $206\,545 \log_2 10 \approx 686\,100$ bittir, bu yüzden 36 bitlik yaklaşık 19 060 kelime ister.
 :::
 
 ::: solution exr:pell-table
-$d \leq 1000$ için en büyük esas çözüm $d = 661$ için elde edilir; $x_1 = 16\,421\,658\,242\,965\,910\,275\,055\,840\,472\,270\,471\,049$ sayısı 38 basamaklıdır. Tam kare olmayan 969 tane $d \leq 1000$ sayısından 152'sinin periyodu tektir. Chakravala yöntemi daha az adım ister (@fig:pell-chakravala), ama her adımda bir modüler ters hesaplanır. Süreleri kendi makinenizde karşılaştırın.
+$d \leq 1000$ için en büyük esas çözüm $d = 661$ için elde edilir; $x_1 = 16\,421\,658\,242\,965\,910\,275\,055\,840\,472\,270\,471\,049$ sayısı 38 basamaklıdır. Tam kare olmayan 969 tane $d \leq 1000$ sayısından 152'sinin periyodunun uzunluğu tek sayıdır. Chakravala yöntemi daha az adım ister (@fig:pell-chakravala), ama her adımda bir modüler ters hesaplanır. Süreleri kendi makinenizde karşılaştırın.
 :::

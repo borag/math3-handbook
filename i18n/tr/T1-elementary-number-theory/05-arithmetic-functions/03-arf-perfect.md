@@ -18,7 +18,7 @@ Böyle bir $n$ sayısına **mükemmel sayı** (perfect number) denir. Her asal s
 $n \leq 200$ için $\sigma(n)/n$ oranı. Mükemmel sayılar 6 ve 28, 2 yüksekliğindeki kesikli doğru üzerindedir. 46 bol sayı (turuncu) bunun üstündedir ve en küçüğü 12'dir. Hepsi çifttir. Asallar $1 + 1/p$ değerinde en alttaki bandı oluşturur.
 :::
 
-En küçük tek bol sayı $945 = 3^3 \cdot 5 \cdot 7$'dir ve $\sigma(945) = 40 \cdot 6 \cdot 8 = 1920$ olur. $\sigma(n)/n = \sum_{d \mid n} 1/d$ oranı sınırlı değildir: $n = k!$ için en az $1 + \frac12 + \dots + \frac1k$ olur ve bu toplam sınırsız büyür.
+Tek sayı olan en küçük bol sayı $945 = 3^3 \cdot 5 \cdot 7$'dir ve $\sigma(945) = 40 \cdot 6 \cdot 8 = 1920$ olur. $\sigma(n)/n = \sum_{d \mid n} 1/d$ oranı sınırlı değildir: $n = k!$ için en az $1 + \frac12 + \dots + \frac1k$ olur ve bu toplam sınırsız büyür.
 
 ## Öklid ve Euler
 
@@ -29,11 +29,11 @@ Bir $n$ çift sayısı, ancak ve ancak $2^p - 1$ asal olmak üzere $n = 2^{p-1}(
 :::
 
 ::: proof
-$q = 2^p - 1$ asal olsun ve $n = 2^{p-1} q$ alalım. $\sigma$ çarpımsal olduğu ve $q$ tek olduğu için
+$q = 2^p - 1$ asal olsun ve $n = 2^{p-1} q$ alalım. $\sigma$ çarpımsal olduğu ve $q$ tek sayı olduğu için
 $$
 \sigma(n) = \sigma(2^{p-1}) \sigma(q) = (2^p - 1)(q + 1) = q \cdot 2^p = 2n .
 $$
-Tersine, $n$ çift ve mükemmel olsun. $n = 2^{k-1} m$ yazalım; burada $k \geq 2$ ve $m$ tektir. O zaman
+Tersine, $n$ çift bir mükemmel sayı olsun. $n = 2^{k-1} m$ yazalım; burada $k \geq 2$ ve $m$ tek sayıdır. O zaman
 $$
 2^k m = 2n = \sigma(n) = \sigma(2^{k-1}) \sigma(m) = (2^k - 1) \sigma(m) .
 $$
@@ -50,7 +50,7 @@ $2^k - 1$ asal ise $k$ asaldır.
 $1 < a < k$ olmak üzere $k = ab$ olsun. $x - 1$, $x^b - 1$'i böldüğü için $2^a - 1$ sayısı $(2^a)^b - 1 = 2^k - 1$'i böler. Ayrıca $1 < 2^a - 1 < 2^k - 1$ olduğundan $2^k - 1$ bileşiktir.
 :::
 
-Karşıtı yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift mükemmel sayılar, Mersenne asallarıyla birebir karşılık gelir. @fig:arf-perfect-history içindeki resim ilk sekizini listeliyor.
+Karşıtı yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift mükemmel sayılar, Mersenne asallarına birebir karşılık gelir. @fig:arf-perfect-history içindeki resim ilk sekizini listeliyor.
 
 ::: figure fig:arf-perfect-history {fig=t1-arf-perfect-history width=0.95}
 İlk sekiz Mersenne asalı $2^p - 1$ ve onların mükemmel sayıları $2^{p-1}(2^p - 1)$. İlk dört mükemmel sayı antik çağda biliniyordu. Son sütun, GIMPS listesine göre [@gimps] her Mersenne asalının bulunduğu yılı verir.
@@ -58,9 +58,9 @@ Karşıtı yanlıştır: $2^{11} - 1 = 2047 = 23 \cdot 89$. Böylece çift müke
 
 Büyük Mersenne sayıları için Lucas ve Lehmer'e ait, hızlı bir asallık testi vardır ve Bölüm 11 bunu ispatlar. 1996'dan beri Great Internet Mersenne Prime Search (GIMPS) bunu birçok bilgisayarda çalıştırıyor. 2024'te bilinen 52. Mersenne asalını, 41 024 320 basamaklı $2^{136279841} - 1$ sayısını buldu [@gimps]. O sırada bilinen en büyük asaldı. Sonsuz sayıda Mersenne asalı olup olmadığını kimse bilmiyor.
 
-## Tek mükemmel sayılar ve dost çiftler
+## Tek sayı olan mükemmel sayılar ve dost çiftler
 
-Hiçbir tek mükemmel sayı bilinmiyor ve böyle bir sayının olmadığını da kimse ispatlamadı. @exr:arf-odd-perfect alıştırması, her tek mükemmel sayının en az üç farklı asal çarpanı olduğunu gösterir ve çok daha fazlası bilinir. Bu soru, matematiğin en eski açık problemlerinden biridir.
+Tek sayı olan hiçbir mükemmel sayı bilinmiyor ve böyle bir sayının olmadığını da kimse ispatlamadı. @exr:arf-odd-perfect alıştırması, tek sayı olan her mükemmel sayının en az üç farklı asal çarpanı olduğunu gösterir ve çok daha fazlası bilinir. Bu soru, matematiğin en eski açık problemlerinden biridir.
 
 İlgili bir soru Pisagorculara kadar uzanır. Farklı iki $m$ ve $n$ sayısı, her biri ötekinin öz bölenlerinin toplamıysa, yani $\sigma(m) - m = n$ ve $\sigma(n) - n = m$ ise bir dost çift oluşturur. En küçük çift $(220, 284)$'tür:
 $$
@@ -71,5 +71,5 @@ $$
 ::: check chk:arf-perfect
 1. @prop:arf-tau-sigma-formulas ile $496$ ve $8128$'in mükemmel olduğunu kontrol edin.
 2. Bilgisayar kullanmadan $2^{15} - 1$ ve $2^{21} - 1$ sayılarının birer çarpanını bulun.
-3. $m$ tek ve 3'ün bir kuvveti iken $n = 2^{k-1} m$ mükemmel olur mu? @thm:arf-euclid-euler teoreminin ispatını kullanın.
+3. $m$ tek sayı ve 3'ün bir kuvveti iken $n = 2^{k-1} m$ mükemmel olur mu? @thm:arf-euclid-euler teoreminin ispatını kullanın.
 :::

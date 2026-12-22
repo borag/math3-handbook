@@ -11,7 +11,7 @@ Asallarla ilgili birçok soru, hangi asalların bir polinomun değerlerini böld
 ## İkinci dereceden polinomların asal bölenleri
 
 ::: proposition prop:rcp-primes-n2-plus-1 (n² + 1, n² − 2 ve n² + n + 1 ifadelerinin asal bölenleri)
-$p$ bir tek asal olsun.
+$p$ tek sayı olan bir asal olsun.
 
 1. Ancak ve ancak $p \equiv 1 \pmod 4$ ise $p \mid n^2 + 1$ olacak biçimde bir $n$ tam sayısı vardır.
 2. Ancak ve ancak $p \equiv \pm 1 \pmod 8$ ise $p \mid n^2 - 2$ olacak biçimde bir $n$ vardır.
@@ -28,7 +28,7 @@ Böylece $3, 7, 13, 21, 31, 43, 57, 73, 91, \dots$ olan $n^2 + n + 1$ sayıları
 
 ## x² + 3y² biçimindeki asallar
 
-Fermat, $x^2 + y^2$ biçimindeki tek asalların $\equiv 1 \pmod 4$ olanlar olduğunu ileri sürdü ve Bölüm 6 bunu ispatlar. Benzer iddiaları $x^2 + 2y^2$ ve $x^2 + 3y^2$ için de ortaya attı. İkincisi için bir $p$ asalı ancak ve ancak $p = 3$ ya da $p \equiv 1 \pmod 3$ olduğunda $x^2 + 3y^2$ biçimindedir. Bir yarısı yasadan çıkar.
+Fermat, $x^2 + y^2$ biçiminde olan ve tek sayı olan asalların $\equiv 1 \pmod 4$ olanlar olduğunu ileri sürdü ve Bölüm 6 bunu ispatlar. Benzer iddiaları $x^2 + 2y^2$ ve $x^2 + 3y^2$ için de ortaya attı. İkincisi için bir $p$ asalı ancak ve ancak $p = 3$ ya da $p \equiv 1 \pmod 3$ olduğunda $x^2 + 3y^2$ biçimindedir. Bir yarısı yasadan çıkar.
 
 $p = x^2 + 3y^2$ ve $p \neq 3$ olsun. $p \mid y$ ise $p \mid x$ olur ve $p^2$, $x^2 + 3y^2 = p$ sayısını böler. Bu yanlıştır. Demek ki $y$, $p$ modülünde tersinir bir elemandır ve $(x y^{-1})^2 \equiv -3$ olur. Dolayısıyla $\left(\frac{-3}{p}\right) = 1$ olur ve yukarıdaki 3. madde gereğince $p \equiv 1 \pmod 3$ olur. Karşıt yön için, $p$ modülünde $-3$'ün bir karekökü ve Thue lemması, Bölüm 6'nın yöntemiyle $x^2 + 3y^2 = p$ verir. Örneğin $7 = 2^2 + 3$, $13 = 1 + 3 \cdot 2^2$, $19 = 4^2 + 3$ ve $31 = 2^2 + 3 \cdot 3^2$'dir.
 
@@ -43,7 +43,7 @@ $$
 Bölüm 11 karşıtını ispatlar: bu denklik sağlanıyorsa $F$ asaldır. Yani tek bir kuvvet, başka bir deyişle 3'ün $F$ modülünde art arda $2^m - 1$ kez karesini almak, $F_m$ sayısının asal olup olmadığını belirler. Selfridge ve Hurwitz 1960'ların başında testi $F_{14}$ sayısının bileşik olduğunu göstermek için kullandı ve bir çarpan ancak 2010'da bulundu. Test, bilinen çarpanı olmayan Fermat sayıları için hâlâ kullanılır.
 
 ::: check chk:rcp-applications
-1. 40'ın altındaki hangi tek asallar $n^2 + n + 1$ ifadesinin bir değerini böler?
+1. 40'ın altında, tek sayı olan hangi asallar $n^2 + n + 1$ ifadesinin bir değerini böler?
 2. 37 ve 43 sayılarını $x^2 + 3y^2$ biçiminde yazın.
 3. Pépin denkliğini $F_1 = 5$ ve $F_2 = 17$ için kontrol edin.
 :::

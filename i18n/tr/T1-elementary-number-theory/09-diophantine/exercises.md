@@ -55,12 +55,12 @@ $\mathbb{Z}[i]$ halkasındaki tek türlü çarpanlara ayırmayı (@sec:sqs-gauss
 :::
 
 ::: exercise exr:dio-berggren {level=3}
-$(a, b, c)$, $a$ tek olan ve $(3, 4, 5)$ dışında bir ilkel üçlü olsun. $a' = a + 2b - 2c$, $b' = 2a + b - 2c$ ve $c' = 3c - 2a - 2b$ alın.
+$(a, b, c)$, $a$'sı tek sayı olan ve $(3, 4, 5)$ dışında bir ilkel üçlü olsun. $a' = a + 2b - 2c$, $b' = 2a + b - 2c$ ve $c' = 3c - 2a - 2b$ alın.
 
 1. $A(a, b, c) = B(a, -b, c)$ ve $C(a, b, c) = B(-a, b, c)$ olduğunu ve $B(a', b', c') = (a, b, c)$ olduğunu gösterin.
 2. $a'^2 + b'^2 = c'^2$ ve $0 < c' < c$ olduğunu gösterin.
-3. $a'$ sayısının tek olduğunu, $b' \neq 0$ olduğunu ve $a'$ ile $b'$ sayılarının ikisinin birden negatif olmadığını gösterin.
-4. $a$ tek olan her ilkel üçlünün ağaçta tam bir kez göründüğü sonucuna varın.
+3. $a'$ değerinin tek sayı olduğunu, $b' \neq 0$ olduğunu ve $a'$ ile $b'$ sayılarının ikisinin birden negatif olmadığını gösterin.
+4. $a$'sı tek sayı olan her ilkel üçlünün ağaçta tam olarak bir kez göründüğü sonucuna varın.
 :::
 
 ::: exercise exr:dio-sqrt-minus-two {level=3}

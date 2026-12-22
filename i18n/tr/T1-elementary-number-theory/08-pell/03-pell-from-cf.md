@@ -75,7 +75,7 @@ Tam kare olmayan her pozitif $d$ için $x^2 - d y^2 = 1$ Pell denkleminin bir po
 @thm:pell-from-cf teoreminde $j = 2$ alın: $(-1)^{2k} = 1$ olduğundan $(p_{2k-1}, q_{2k-1})$ denklemi sağlar.
 :::
 
-$k$ çiftse ilk periyot zaten $p_{k-1}^2 - d q_{k-1}^2 = 1$ verir. $k$ tekse ilk periyodun sonu $-1$, ikinci periyodun sonu $+1$ verir. $d = 61$ ve $k = 11$ için $p_{21}/q_{21}$ yakınsayanı $1\,766\,319\,049/226\,153\,980$ olur. @fig:pell-sizes içindeki resim, $d \leq 200$ için en küçük çözümün basamak sayısını gösterir.
+$k$ çiftse ilk periyot zaten $p_{k-1}^2 - d q_{k-1}^2 = 1$ verir. $k$ tek sayıysa ilk periyodun sonu $-1$, ikinci periyodun sonu $+1$ verir. $d = 61$ ve $k = 11$ için $p_{21}/q_{21}$ yakınsayanı $1\,766\,319\,049/226\,153\,980$ olur. @fig:pell-sizes içindeki resim, $d \leq 200$ için en küçük çözümün basamak sayısını gösterir.
 
 ::: figure fig:pell-sizes {fig=t1-pell-sizes width=0.95}
 Tam kare olmayan $d \leq 200$ için $x^2 - d y^2 = 1$ denkleminin en küçük pozitif çözümü olan $x_1$ sayısının basamak sayısı. Rekorlar: 10 basamakla $d = 61$, 15 basamakla $d = 109$ ve 19 basamakla $d = 181$.
@@ -84,7 +84,7 @@ Tam kare olmayan $d \leq 200$ için $x^2 - d y^2 = 1$ denkleminin en küçük po
 ::: algorithm alg:pell-fundamental (Sürekli kesirden en küçük çözüm)
 1. girdi: tam kare olmayan bir $d > 0$
 2. @prop:cfr-sqrt-algorithm ile $a_0$ ve $\sqrt d$ sayısının $a_1, \dots, a_k$ periyodunu hesaplayın
-3. $k$ tekse periyodu bir kez daha yineleyin, böylece $2k$ terim olsun
+3. $k$ tek sayıysa periyodu bir kez daha yineleyin, böylece $2k$ terim olsun
 4. @thm:cfr-recurrence teoremindeki yineleme bağıntısını sondan bir önceki terime kadar uygulayın
 5. son $(p, q)$ yakınsayanını döndürün
 :::
@@ -114,5 +114,5 @@ Testler, her $d \leq 2000$ için sonucun denklemi sağladığını, ayrıca $d =
 ::: check chk:pell-from-cf
 1. $\sqrt 7 = [2; \overline{1, 1, 1, 4}]$ açılımını kullanarak $x^2 - 7y^2 = 1$ denkleminin en küçük pozitif çözümünü bulun.
 2. $d = 13$ için periyodun uzunluğu 5'tir. Hangi yakınsayanlar $x^2 - 13y^2 = -1$ denklemini, hangileri $x^2 - 13 y^2 = 1$ denklemini sağlar?
-3. $x^2 - d y^2 = 2$ denklemi neden @lem:pell-convergent ile olduğu haliyle ele alınamaz?
+3. $x^2 - d y^2 = 2$ denklemi neden @lem:pell-convergent ile olduğu hâliyle ele alınamaz?
 :::

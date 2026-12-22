@@ -54,14 +54,14 @@ Bileşik bir $n$ sayısı ancak ve ancak $n$ karesizsa ve $n$'yi bölen her $p$ 
 :::
 
 ::: proof
-@prop:ord-carmichael-formula gereğince $\lambda_C(n)$, $n$'yi tam bölen $p^e$ asal kuvvetleri üzerinden $\lambda_C(p^e)$ sayılarının en küçük ortak katıdır. Bu yüzden ancak ve ancak her $\lambda_C(p^e)$ sayısı $n - 1$'i bölüyorsa $\lambda_C(n) \mid n - 1$ olur.
+@prop:ord-carmichael-formula gereğince $\lambda_C(n)$, $n$'nin asal çarpanlara ayrılışındaki $p^e$ asal kuvvetleri üzerinden $\lambda_C(p^e)$ sayılarının en küçük ortak katıdır. Bu yüzden ancak ve ancak her $\lambda_C(p^e)$ sayısı $n - 1$'i bölüyorsa $\lambda_C(n) \mid n - 1$ olur.
 
-$n$ çift olsun. Bileşik çift bir $n$, ya 4'e ya da bir tek asal $p$'ye bölünür ve o zaman $\lambda_C(4) = 2$, $e \geq 3$ için $\lambda_C(2^e) = 2^{e-2}$ ya da $\lambda_C(p^e) = p^{e-1}(p - 1)$ çifttir. Dolayısıyla $\lambda_C(n)$ çifttir ve tek olan $n - 1$'i bölmez, yani $n$ Carmichael sayısı değildir. Korselt koşulu da sağlanmaz, çünkü ya $n$ karesiz değildir ya da $p - 1$ çifttir ve $n - 1$'i bölmez.
+$n$ çift olsun. Bileşik çift bir $n$, ya 4'e ya da tek sayı olan bir $p$ asalına bölünür ve o zaman $\lambda_C(4) = 2$, $e \geq 3$ için $\lambda_C(2^e) = 2^{e-2}$ ya da $\lambda_C(p^e) = p^{e-1}(p - 1)$ çifttir. Dolayısıyla $\lambda_C(n)$ çifttir ve tek sayı olan $n - 1$'i bölmez, yani $n$ Carmichael sayısı değildir. Korselt koşulu da sağlanmaz, çünkü ya $n$ karesiz değildir ya da $p - 1$ çifttir ve $n - 1$'i bölmez.
 
-$n$ tek olsun. Her $\lambda_C(p^e) = p^{e-1}(p - 1)$ sayısı, ancak ve ancak $e = 1$ ve $p - 1 \mid n - 1$ ise $n - 1$'i böler, çünkü $n$'yi bölen $p$, $n - 1$'i bölemez.
+$n$ tek sayı olsun. Her $\lambda_C(p^e) = p^{e-1}(p - 1)$ sayısı, ancak ve ancak $e = 1$ ve $p - 1 \mid n - 1$ ise $n - 1$'i böler, çünkü $n$'yi bölen $p$, $n - 1$'i bölemez.
 :::
 
-$561 = 3 \cdot 11 \cdot 17$ sayısı karesizdir ve $2$, $10$ ve $16$ sayıları $560$'ı böler. Yani 561 bir Carmichael sayısıdır, hem de en küçüğü. Carmichael bunu 1910'da yayımladı [@carmichael1910]; sonrakiler $1105 = 5 \cdot 13 \cdot 17$ ve $1729 = 7 \cdot 13 \cdot 19$'dur. Korselt ölçütü ayrıca bir Carmichael sayısının tek olduğunu ve en az üç asal çarpanı bulunduğunu gösterir (@exr:prt-carmichael-shape). $10^6$'nın altında bunlardan 43 tane vardır. 1994'te Alford, Granville ve Pomerance bunların sonsuz sayıda olduğunu, hatta yeterince büyük her $x$ için $x$'in altında $x^{2/7}$'den fazla olduğunu ispatladı [@alford1994].
+$561 = 3 \cdot 11 \cdot 17$ sayısı karesizdir ve $2$, $10$ ve $16$ sayıları $560$'ı böler. Yani 561 bir Carmichael sayısıdır, hem de en küçüğü. Carmichael bunu 1910'da yayımladı [@carmichael1910]; sonrakiler $1105 = 5 \cdot 13 \cdot 17$ ve $1729 = 7 \cdot 13 \cdot 19$'dur. Korselt ölçütü ayrıca bir Carmichael sayısının tek sayı olduğunu ve en az üç asal çarpanı bulunduğunu gösterir (@exr:prt-carmichael-shape). $10^6$'nın altında bunlardan 43 tane vardır. 1994'te Alford, Granville ve Pomerance bunların sonsuz sayıda olduğunu, hatta yeterince büyük her $x$ için $x$'in altında $x^{2/7}$'den fazla olduğunu ispatladı [@alford1994].
 
 Bir Carmichael sayısında Fermat testi “bileşik” cevabını yalnızca $\gcd(a, n) > 1$ olan bir $a$ tabanı için verir. $n$'nin asal çarpanları büyükse böyle tabanlar seyrektir ve test hemen hemen her zaman “muhtemelen asal” der. Sonraki iki kısım bunu düzeltir.
 

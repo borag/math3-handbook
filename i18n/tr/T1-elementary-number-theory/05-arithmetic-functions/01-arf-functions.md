@@ -64,7 +64,7 @@ Tablo, bu kısımdaki fonksiyonları $n \leq 12$ için listeler.
 | $\lambda(n)$ | 1 | $-1$ | $-1$ | 1 | $-1$ | 1 | $-1$ | $-1$ | 1 | 1 | $-1$ | $-1$ |
 | $\Lambda(n)$ | 0 | $\log 2$ | $\log 3$ | $\log 2$ | $\log 5$ | 0 | $\log 7$ | $\log 2$ | $\log 3$ | 0 | $\log 11$ | 0 |
 
-Üç fonksiyon daha basittir ama @sec:arf-convolution içinde işe yarar. $\mathbf{1}(n) = 1$ sabit fonksiyonunu $\mathbf{1}$ ile, $\mathrm{id}(n) = n$ özdeşlik fonksiyonunu $\mathrm{id}$ ile, $\varepsilon(1) = 1$ ve $n > 1$ için $\varepsilon(n) = 0$ olan fonksiyonu $\varepsilon$ ile gösterin.
+Basit olan ama @sec:arf-convolution içinde işe yarayan üç fonksiyon daha vardır. $\mathbf{1}(n) = 1$ sabit fonksiyonunu $\mathbf{1}$ ile, $\mathrm{id}(n) = n$ özdeşlik fonksiyonunu $\mathrm{id}$ ile, $\varepsilon(1) = 1$ ve $n > 1$ için $\varepsilon(n) = 0$ olan fonksiyonu $\varepsilon$ ile gösterin.
 
 ::: example ex:arf-360 (360'ta bütün fonksiyonlar)
 $n = 360 = 2^3 \cdot 3^2 \cdot 5$ olsun. Bölenler $a \leq 3$, $b \leq 2$, $c \leq 1$ olmak üzere $2^a 3^b 5^c$ sayılarıdır, dolayısıyla $\tau(360) = 4 \cdot 3 \cdot 2 = 24$ olur. $(1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5)$ çarpımını açmak her böleni bir kez verir, dolayısıyla $\sigma(360) = 15 \cdot 13 \cdot 6 = 1170$ olur. Ayrıca $\varphi(360) = 360 \cdot \frac12 \cdot \frac23 \cdot \frac45 = 96$, $\omega(360) = 3$, $\Omega(360) = 6$ bulunur. $4 \mid 360$ olduğundan $\mu(360) = 0$, ayrıca $\lambda(360) = 1$ olur. 360 bir asal kuvveti olmadığından $\Lambda(360) = 0$'dır.

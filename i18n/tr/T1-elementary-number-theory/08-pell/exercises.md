@@ -43,7 +43,7 @@ $x^2 - 3y^2 = -2$ denkleminin her çözümünün bir $n$ tam sayısı için $\pm
 :::
 
 ::: exercise exr:pell-prime-negative {level=3}
-$p \equiv 1 \pmod 4$ bir asal sayı olsun ve $(x_1, y_1)$, $x^2 - p y^2 = 1$ denkleminin esas çözümü olsun. $x_1$ sayısının tek olduğunu gösterin. $(x_1 - 1)(x_1 + 1) = p y_1^2$ çarpımını çarpanlarına ayırın ve işaretin seçimlerinden biri için, $s$ ve $t$ pozitif tam sayılarıyla $x_1 \pm 1 = 2s^2$ ve $x_1 \mp 1 = 2p t^2$ olduğunu gösterin. Seçimlerden birini $(x_1, y_1)$ çözümünün minimalliğiyle eleyin ve diğerinden $s^2 - p t^2 = -1$ sonucunu çıkarın.
+$p \equiv 1 \pmod 4$ bir asal sayı olsun ve $(x_1, y_1)$, $x^2 - p y^2 = 1$ denkleminin esas çözümü olsun. $x_1$ değerinin tek sayı olduğunu gösterin. $(x_1 - 1)(x_1 + 1) = p y_1^2$ çarpımını çarpanlarına ayırın ve işaretin seçimlerinden biri için, $s$ ve $t$ pozitif tam sayılarıyla $x_1 \pm 1 = 2s^2$ ve $x_1 \mp 1 = 2p t^2$ olduğunu gösterin. Seçimlerden birini $(x_1, y_1)$ çözümünün minimalliğiyle eleyin ve diğerinden $s^2 - p t^2 = -1$ sonucunu çıkarın.
 :::
 
 ::: exercise exr:pell-chakravala-start {level=3}
@@ -55,7 +55,7 @@ $u_0 = 0$, $u_1 = 1$, $u_2 = 36$ olmak üzere $u_n$, $n$'inci kare üçgensel sa
 :::
 
 ::: exercise exr:pell-group {level=3}
-$x^2 - d y^2 = -1$ denkleminin $\eta > 1$ olan çözümlerinin en küçüğü $\eta$ olsun. $x^2 - d y^2 = \pm 1$ denkleminin çözümlerinin $n \in \mathbb{Z}$ için $\pm\eta^n$ sayıları ve yalnızca bunlar olduğunu, $x^2 - d y^2 = -1$ eşitliğinin ise ancak ve ancak $n$ tek ise sağlandığını ispatlayın.
+$x^2 - d y^2 = -1$ denkleminin $\eta > 1$ olan çözümlerinin en küçüğü $\eta$ olsun. $x^2 - d y^2 = \pm 1$ denkleminin çözümlerinin $n \in \mathbb{Z}$ için $\pm\eta^n$ sayıları ve yalnızca bunlar olduğunu, $x^2 - d y^2 = -1$ eşitliğinin ise ancak ve ancak $n$ tek sayı ise sağlandığını ispatlayın.
 :::
 
 ::: exercise exr:pell-cattle {level=4 source=lenstra2002}
@@ -67,5 +67,5 @@ Williams, German ve Zarnke'nin sığır problemini 1965'te nasıl çözdüğün�
 :::
 
 ::: exercise exr:pell-table {level=2 compute=true}
-Go dilindeki `Fundamental` fonksiyonunu kullanarak $d \leq 1000$ olan her tam kare olmayan $d$ için esas çözümü hesaplayın. Hangi $d$ en büyük $x_1$ değerini verir ve bu değer kaç basamaklıdır? $d \leq 1000$ olan kaç $d$ için $\sqrt d$ sayısının periyodu tektir? Süreyi `Chakravala` ile karşılaştırın.
+Go dilindeki `Fundamental` fonksiyonunu kullanarak tam kare olmayan her $d \leq 1000$ için esas çözümü hesaplayın. Hangi $d$ en büyük $x_1$ değerini verir ve bu değer kaç basamaklıdır? $d \leq 1000$ olan kaç $d$ için $\sqrt d$ sayısının periyodunun uzunluğu tek sayıdır? Süreyi `Chakravala` ile karşılaştırın.
 :::

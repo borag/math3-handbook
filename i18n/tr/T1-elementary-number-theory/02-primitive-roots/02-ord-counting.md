@@ -37,7 +37,7 @@ $N(d)$, mertebesi $d$ olan tersinir elemanların sayısı olsun. @prop:ord-divid
 $$
 \sum_{d \mid p - 1} N(d) = p - 1.
 $$
-Her $d$ için $N(d) \leq \varphi(d)$ olduğunu gösterelim. $N(d) = 0$ ise bu açıktır. Değilse $a$'nın mertebesi $d$ olsun. $1, a, \dots, a^{d-1}$ biçimindeki $d$ tersinir eleman birbirinden farklıdır ve her biri $x^d - 1$'in bir köküdür, çünkü $(a^i)^d = (a^d)^i \equiv 1$. @thm:zn-lagrange gereğince $x^d - 1$'in $p$ modülünde en çok $d$ kökü vardır, yani bunlar onun bütün kökleridir. Mertebesi $d$ olan bir tersinir eleman bir köktür, dolayısıyla $0 \leq k < d$ olmak üzere $a^k$ biçiminde bir kuvvettir. @prop:ord-order-of-power gereğince $a^k$'nın mertebesi ancak ve ancak $\gcd(k, d) = 1$ ise $d$'dir. Demek ki bu durumda $N(d) = \varphi(d)$.
+Her $d$ için $N(d) \leq \varphi(d)$ olduğunu gösterelim. $N(d) = 0$ ise bu açıktır. Değilse $a$'nın mertebesi $d$ olsun. $1, a, \dots, a^{d-1}$ biçimindeki $d$ tersinir eleman birbirinden farklıdır ve her biri $x^d - 1$'in bir köküdür, çünkü $(a^i)^d = (a^d)^i \equiv 1$. @thm:zn-lagrange gereğince $x^d - 1$'in $p$ modülünde en çok $d$ kökü vardır, yani bunlar onun bütün kökleridir. Mertebesi $d$ olan bir tersinir eleman bir köktür, dolayısıyla $0 \leq k < d$ olmak üzere $a^k$ biçiminde bir kuvvettir. @prop:ord-order-of-power gereğince $a^k$'nin mertebesi ancak ve ancak $\gcd(k, d) = 1$ ise $d$'dir. Demek ki bu durumda $N(d) = \varphi(d)$.
 
 Şimdi her $d$ için $N(d) \leq \varphi(d)$ ve @thm:ord-sum-phi gereğince $p - 1$'in bölenleri üzerindeki iki toplam da $p - 1$'e eşittir. Bu yüzden her $d$ için $N(d) = \varphi(d)$ olur.
 :::
@@ -51,5 +51,5 @@ Her $d$ için $N(d) \leq \varphi(d)$ olduğunu gösterelim. $N(d) = 0$ ise bu a�
 ::: check chk:ord-counting
 1. @thm:ord-sum-phi teoremini $n = 20$ için kontrol edin.
 2. 31 modülünde kaç tersinir elemanın mertebesi 5'tir? 6'dır? 7'dir?
-3. 15 modülünde mertebesi 2 olan tersinir elemanları sıralayın ve sayılarını $\varphi(2)$ ile karşılaştırın.
+3. 15 modülünde mertebesi 2 olan tersinir elemanları listeleyin ve sayılarını $\varphi(2)$ ile karşılaştırın.
 :::

@@ -38,7 +38,7 @@ Her sistemi çözün ya da çözümünün olmadığını gösterin.
 ::: exercise exr:zn-square-roots-of-one {level=2}
 $N(n)$, $x^2 \equiv 1 \pmod n$ denkliğinin köklerinin sayısı olsun.
 
-1. Bir tek asal $p$ ve $k \geq 1$ için $N(p^k) = 2$ olduğunu gösterin.
+1. Tek sayı olan bir $p$ asalı ve $k \geq 1$ için $N(p^k) = 2$ olduğunu gösterin.
 2. $N(2) = 1$, $N(4) = 2$ ve $k \geq 3$ için $N(2^k) = 4$ olduğunu gösterin.
 3. $N(n)$ için bir formül verin ve onu @fig:zn-root-counts içindeki resimle karşılaştırın.
 :::
@@ -48,12 +48,12 @@ Bilgisayar kullanmadan $10! \bmod 11$, $12! \bmod 13$ ve $11! \bmod 13$ değerle
 :::
 
 ::: exercise exr:zn-half-factorial {level=2}
-$p$ bir tek asal ve $h = (p - 1)/2$ olsun. $(p - 1)!$ içinde $k$ ile $p - k$'yı eşleştirerek $(h!)^2 \equiv (-1)^{(p+1)/2} \pmod p$ olduğunu gösterin. Buradan $p \equiv 1 \pmod 4$ ise $x^2 \equiv -1 \pmod p$ denkliğinin bir kökü olduğu sonucunu çıkarın ve $p = 13$ için bir kök bulun.
+$p$ tek sayı olan bir asal ve $h = (p - 1)/2$ olsun. $(p - 1)!$ içinde $k$ ile $p - k$'yi eşleştirerek $(h!)^2 \equiv (-1)^{(p+1)/2} \pmod p$ olduğunu gösterin. Buradan $p \equiv 1 \pmod 4$ ise $x^2 \equiv -1 \pmod p$ denkliğinin bir kökü olduğu sonucunu çıkarın ve $p = 13$ için bir kök bulun.
 :::
 
 ::: exercise exr:zn-many-roots {level=2}
 1. Derecesi 2 olduğu hâlde $x^2 \equiv x \pmod 6$ denkliğinin dört kökü olduğunu gösterin.
-2. 4 modülündeki her sınıfın bir kökü olduğu 2. dereceden bir polinom bulun. Bu neden @thm:zn-lagrange ile çelişmez?
+2. 4 modülünde her sınıfı kök olan, 2. dereceden bir polinom bulun. Bu neden @thm:zn-lagrange ile çelişmez?
 :::
 
 ::: exercise exr:zn-idempotents {level=2}
@@ -81,7 +81,7 @@ $n \geq 3$ olsun. $n$ modülündeki bütün tersinir elemanların çarpımının
 :::
 
 ::: exercise exr:zn-gauss-product {level=4 source=gauss1801}
-Gauss, *Disquisitiones* kitabında bir $n \geq 3$ modülündeki bütün tersinir elemanların çarpımının, bir tek asal $p$ için $n$ sayısı 4, $p^k$ ya da $2p^k$ ise $-1$, aksi hâlde $+1$ olduğunu ispatladı. Bunu @exr:zn-product-of-units ve @exr:zn-square-roots-of-one alıştırmaları yardımıyla ispatlayın.
+Gauss, *Disquisitiones* kitabında bir $n \geq 3$ modülündeki bütün tersinir elemanların çarpımının, tek sayı olan bir $p$ asalı için $n$ sayısı 4, $p^k$ ya da $2p^k$ ise $-1$, aksi hâlde $+1$ olduğunu ispatladı. Bunu @exr:zn-product-of-units ve @exr:zn-square-roots-of-one alıştırmaları yardımıyla ispatlayın.
 :::
 
 ::: exercise exr:zn-wilson-history {level=4 source=weil1984}

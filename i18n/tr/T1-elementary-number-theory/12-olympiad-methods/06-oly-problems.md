@@ -21,7 +21,7 @@ $7 \mid 2^n - 1$ olacak şekildeki bütün pozitif $n$ tam sayılarını bulun v
 ::: example ex:oly-imo1978 (IMO 1978, Problem 1)
 $1978^m$ ve $1978^n$ sayılarının son üç basamağı eşittir ve $1 \leq m < n$ olur. $m + n$ en küçük olacak şekilde $m$ ve $n$'yi bulun [@imo1978].
 
-$k = n - m$ için $1000 \mid 1978^m (1978^k - 1)$ olmalıdır. İkinci çarpan tektir, bu yüzden $8 \mid 1978^m$ olur ve bu da $m \geq 3$ demektir. Ayrıca $125 \mid 1978^k - 1$ olmalıdır. 5 modülünde $1978 \equiv 3$ sayısının mertebesi 4'tür, dolayısıyla $4 \mid k$ olur. @thm:oly-lte gereğince $v_5(1978^{4j} - 1) = v_5(1978^4 - 1) + v_5(j) = 1 + v_5(j)$ bulunur. Bu yüzden $25 \mid j$ ve $100 \mid k$ olur. En küçük $m + n = 2m + k$ değeri $6 + 100$'dür ve $m = 3$, $n = 103$ için elde edilir.
+$k = n - m$ için $1000 \mid 1978^m (1978^k - 1)$ olmalıdır. İkinci çarpan tek sayıdır, bu yüzden $8 \mid 1978^m$ olur ve bu da $m \geq 3$ demektir. Ayrıca $125 \mid 1978^k - 1$ olmalıdır. 5 modülünde $1978 \equiv 3$ sayısının mertebesi 4'tür, dolayısıyla $4 \mid k$ olur. @thm:oly-lte gereğince $v_5(1978^{4j} - 1) = v_5(1978^4 - 1) + v_5(j) = 1 + v_5(j)$ bulunur. Bu yüzden $25 \mid j$ ve $100 \mid k$ olur. En küçük $m + n = 2m + k$ değeri $6 + 100$'dür ve $m = 3$, $n = 103$ için elde edilir.
 :::
 
 ::: example ex:oly-imo1981 (IMO 1981, Problem 3)
@@ -33,19 +33,19 @@ $n < m$ ise $|n^2 - mn - m^2| \geq m^2 > 1$ olur. $m = n$ ise $m = n = 1$ olmak 
 ::: example ex:oly-imo1986 (IMO 1986, Problem 1)
 $d$, 2, 5 ve 13'ten farklı bir pozitif tam sayı olsun. $\{2, 5, 13, d\}$ kümesinde, $ab - 1$ sayısı kare olmayan farklı $a, b$ elemanları bulunduğunu gösterin [@imo1986].
 
-$2d - 1$, $5d - 1$ ve $13d - 1$ sayılarının hepsinin kare olduğunu varsayalım. Tek kare olan $2d - 1$ sayısı $1 \pmod 8$ olur, dolayısıyla $d$ tektir. O zaman $5d - 1$ ve $13d - 1$ çift karelerdir: $4u^2$ ve $4w^2$. Farkları $8d$ olduğundan $w^2 - u^2 = 2d \equiv 2 \pmod 4$ bulunur. Ama iki karenin farkı hiçbir zaman $2 \pmod 4$ olamaz.
+$2d - 1$, $5d - 1$ ve $13d - 1$ sayılarının hepsinin kare olduğunu varsayalım. Tek sayı olan $2d - 1$ karesi $1 \pmod 8$ olur, dolayısıyla $d$ tek sayıdır. O zaman $5d - 1$ ve $13d - 1$ çift karelerdir: $4u^2$ ve $4w^2$. Farkları $8d$ olduğundan $w^2 - u^2 = 2d \equiv 2 \pmod 4$ bulunur. Ama iki karenin farkı hiçbir zaman $2 \pmod 4$ olamaz.
 :::
 
 ::: example ex:oly-imo1999 (IMO 1999, Problem 4)
 $p$ asal, $1 \leq n \leq 2p$ ve $n^{p-1} \mid (p - 1)^n + 1$ olacak şekildeki bütün $(n, p)$ ikililerini bulun [@imo1999].
 
-$(1, p)$ ikilileri koşulu sağlar. $p = 2$ için $n = 2$ de sağlar. $p$ tek ve $n > 1$ olsun. O zaman $(p - 1)^n + 1$ tektir, dolayısıyla $n$ tektir. $q$, $n$'nin en küçük asal çarpanı olsun. $p - 1$'in $q$ modülündeki mertebesi $2n$'yi ve $q - 1$'i böler, yani $\gcd(2n, q - 1) = 2$'yi böler. O zaman $(p - 1)^n \equiv p - 1$ olur, dolayısıyla $p \equiv 0 \pmod q$ ve $q = p$ bulunur. Yani $p \mid n$ olur ve $n \leq 2p$ tek olduğundan $n = p$ çıkar. @thm:oly-lte gereğince $v_p((p - 1)^p + 1) = 2$ olur, bu yüzden $p - 1 \leq 2$ bulunur. Cevap $(1, p)$, $(2, 2)$ ve $(3, 3)$'tür.
+$(1, p)$ ikilileri koşulu sağlar. $p = 2$ için $n = 2$ de sağlar. $p$ tek sayı ve $n > 1$ olsun. O zaman $(p - 1)^n + 1$ tek sayıdır, dolayısıyla $n$ tek sayıdır. $q$, $n$'nin en küçük asal çarpanı olsun. $p - 1$'in $q$ modülündeki mertebesi $2n$'yi ve $q - 1$'i böler, yani $\gcd(2n, q - 1) = 2$'yi böler. O zaman $(p - 1)^n \equiv p - 1$ olur, dolayısıyla $p \equiv 0 \pmod q$ ve $q = p$ bulunur. Yani $p \mid n$ olur ve $n \leq 2p$ tek sayı olduğundan $n = p$ çıkar. @thm:oly-lte gereğince $v_p((p - 1)^p + 1) = 2$ olur, bu yüzden $p - 1 \leq 2$ bulunur. Cevap $(1, p)$, $(2, 2)$ ve $(3, 3)$'tür.
 :::
 
 ::: example ex:oly-imo2000 (IMO 2000, Problem 5)
-Tam 2000 farklı asal çarpanı olan ve $N \mid 2^N + 1$ koşulunu sağlayan bir $N$ var mıdır [@imo2000]?
+Tam olarak 2000 farklı asal çarpanı olan ve $N \mid 2^N + 1$ koşulunu sağlayan bir $N$ var mıdır [@imo2000]?
 
-Evet. @thm:oly-lte gereğince $v_3(2^{3^k} + 1) = 1 + k$ olur, dolayısıyla $n = 9$ için $n \mid 2^n + 1$ sağlanır. $n \geq 9$ tek ve $n \mid 2^n + 1$ olsun. @thm:oly-zsigmondy gereğince $2^{2n} - 1$ sayısının bir ilkel asal böleni $p$ vardır. $p$ sayısı $2^n - 1$'i bölmez, bu yüzden $p \mid 2^n + 1$ olur ve $p \equiv 1 \pmod{2n}$ olduğundan $p \nmid n$ bulunur. Hem $n$ hem $p$, $2^{np} + 1$'i bölen $2^n + 1$'i böler. Böylece $np$ bir asal çarpan daha kazanır ve $np \mid 2^{np} + 1$ olur. $9$'dan başlayıp 1999 kez tekrar edin. İlk adım $p = 19$ verir ve $171 \mid 2^{171} + 1$ olur.
+Evet. @thm:oly-lte gereğince $v_3(2^{3^k} + 1) = 1 + k$ olur, dolayısıyla $n = 9$ için $n \mid 2^n + 1$ sağlanır. $n \geq 9$ tek sayı ve $n \mid 2^n + 1$ olsun. @thm:oly-zsigmondy gereğince $2^{2n} - 1$ sayısının bir ilkel asal böleni $p$ vardır. $p$ sayısı $2^n - 1$'i bölmez, bu yüzden $p \mid 2^n + 1$ olur ve $p \equiv 1 \pmod{2n}$ olduğundan $p \nmid n$ bulunur. Hem $n$ hem $p$, $2^{np} + 1$'i bölen $2^n + 1$'i böler. Böylece $np$ bir asal çarpan daha kazanır ve $np \mid 2^{np} + 1$ olur. $9$'dan başlayıp 1999 kez tekrar edin. İlk adım $p = 19$ verir ve $171 \mid 2^{171} + 1$ olur.
 :::
 
 ::: example ex:oly-imo2003 (IMO 2003, Problem 6)
@@ -67,7 +67,7 @@ yani $p \mid a_{p-2}$ olur. Her asal bir terimi böler.
 ::: example ex:oly-imo2006 (IMO 2006, Problem 4)
 $1 + 2^x + 2^{2x+1} = y^2$ denklemini sağlayan bütün $(x, y)$ tam sayı ikililerini bulun [@imo2006].
 
-$x < 0$ için sol taraf bir kare tam sayı değildir ve $x = 0$ için $y = \pm 2$ bulunur. $x = 1, 2$ durumları 11 ve 37 verir. $x \geq 3$ ve $y > 0$ olsun. O zaman $(y - 1)(y + 1) = 2^x(1 + 2^{x+1})$ olur ve çift çarpanlardan biri $2 \pmod 4$'tür. Bu yüzden $m$ tek ve $\epsilon = \pm 1$ olmak üzere $y = 2^{x-1} m + \epsilon$ yazılır. Bunu yerine koyup $2^x$'e bölün:
+$x < 0$ için sol taraf bir kare tam sayı değildir ve $x = 0$ için $y = \pm 2$ bulunur. $x = 1, 2$ durumları 11 ve 37 verir. $x \geq 3$ ve $y > 0$ olsun. O zaman $(y - 1)(y + 1) = 2^x(1 + 2^{x+1})$ olur ve çift çarpanlardan biri $2 \pmod 4$'tür. Bu yüzden $m$ tek sayı ve $\epsilon = \pm 1$ olmak üzere $y = 2^{x-1} m + \epsilon$ yazılır. Bunu yerine koyup $2^x$'e bölün:
 $$
 1 - \epsilon m = 2^{x-2} (m^2 - 8) .
 $$

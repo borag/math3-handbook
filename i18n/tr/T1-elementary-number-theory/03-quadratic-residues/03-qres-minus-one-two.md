@@ -25,17 +25,17 @@ Sonsuz sayıda $p \equiv 1 \pmod 4$ asalı vardır.
 :::
 
 ::: proof
-$p_1, \dots, p_r$, $\equiv 1 \pmod 4$ olan asalların herhangi bir sonlu listesi ve $N = (2 p_1 \cdots p_r)^2 + 1$ olsun. $N > 1$ tektir, dolayısıyla bir tek asal çarpanı, diyelim $q$, vardır. $(2 p_1 \cdots p_r)^2 \equiv -1 \pmod q$ olduğundan $-1$, $q$ modülünde bir kalandır, bu yüzden $q \equiv 1 \pmod 4$ olur. $q$, $p_i$'lerden biri olsaydı $N - (2 p_1 \cdots p_r)^2 = 1$ sayısını bölerdi. Demek ki $q$, $\equiv 1 \pmod 4$ olan yeni bir asaldır ve hiçbir sonlu liste bu asalların hepsini içermez.
+$p_1, \dots, p_r$, $\equiv 1 \pmod 4$ olan asalların herhangi bir sonlu listesi ve $N = (2 p_1 \cdots p_r)^2 + 1$ olsun. $N > 1$ tek sayıdır, dolayısıyla tek sayı olan bir $q$ asal çarpanı vardır. $(2 p_1 \cdots p_r)^2 \equiv -1 \pmod q$ olduğundan $-1$, $q$ modülünde bir kalandır, bu yüzden $q \equiv 1 \pmod 4$ olur. $q$, $p_i$'lerden biri olsaydı $N - (2 p_1 \cdots p_r)^2 = 1$ sayısını bölerdi. Demek ki $q$, $\equiv 1 \pmod 4$ olan yeni bir asaldır ve hiçbir sonlu liste bu asalların hepsini içermez.
 :::
 
 $\equiv 3 \pmod 4$ olan asallar için daha basit bir argüman, $4 p_1 \cdots p_r - 1$ sayısıyla işler: bu sayı $\equiv 3 \pmod 4$ olduğundan asal çarpanlarından biri $\equiv 3 \pmod 4$ olur. $1 \pmod 4$ için bu argüman bozulur, çünkü $\equiv 3 \pmod 4$ olan asalların bir çarpımı $\equiv 1$ olabilir; bu yüzden $-1$ kalanına ihtiyaç vardır.
 
 ## Gauss lemması
 
-2 kalanı için Euler ölçütü $2^{(p-1)/2} \bmod p$ değerini ister ve ortada bir formül görünmez. Gauss bir sembolü saymayla hesaplamanın başka bir yolunu buldu. Bu yola **Gauss lemması** (Gauss's lemma) denir.
+2 kalanı için Euler ölçütü $2^{(p-1)/2} \bmod p$ değerini ister ve ortada bir formül görünmez. Gauss bir sembolü hesaplamanın başka bir yolunu, saymayı buldu. Bu yola **Gauss lemması** (Gauss's lemma) denir.
 
 ::: theorem thm:qres-gauss-lemma (Gauss lemması)
-$p$ bir tek asal, $p \nmid a$ ve $h = (p - 1)/2$ olsun. $a, 2a, \dots, ha$ katlarını $p$ modülünde $0, \dots, p - 1$ aralığına indirgeyin ve $\mu$, bunlardan $p/2$'den büyük olanların sayısı olsun. Bu durumda
+$p$ tek sayı olan bir asal, $p \nmid a$ ve $h = (p - 1)/2$ olsun. $a, 2a, \dots, ha$ katlarını $p$ modülünde $0, \dots, p - 1$ aralığına indirgeyin ve $\mu$, bunlardan $p/2$'den büyük olanların sayısı olsun. Bu durumda
 $$
 \left(\frac{a}{p}\right) = (-1)^{\mu}.
 $$
@@ -60,7 +60,7 @@ $p = 13$ ve $a = 5$ için Gauss lemması. $1 \cdot 5, \dots, 6 \cdot 5$ sayılar
 $a = 2$ için $2, 4, \dots, 2h = p - 1$ katlarının hepsi $p$'den küçüktür, bu yüzden indirgemeye gerek yoktur ve $\mu$, $p/2$ ile $p$ arasındaki çift sayıların sayısıdır.
 
 ::: theorem thm:qres-supplements (Tamamlayıcı yasalar)
-$p$ bir tek asal olsun. Bu durumda
+$p$ tek sayı olan bir asal olsun. Bu durumda
 $$
 \left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}, \qquad \left(\frac{2}{p}\right) = (-1)^{(p^2-1)/8}.
 $$
@@ -70,12 +70,12 @@ Yani $-1$ ancak ve ancak $p \equiv 1 \pmod 4$ ise kalandır, $2$ ise ancak ve an
 ::: proof
 İlk formül yukarıda ispatlandı. İkincisi için: $2k > p/2$ olması ancak ve ancak $k > p/4$ ise gerçekleşir, bu yüzden $\mu = h - \lfloor p/4 \rfloor$ olur. $r \in \{1, 3, 5, 7\}$ olmak üzere $p = 8m + r$ yazın:
 
-1. $r = 1$: $\mu = 4m - 2m = 2m$, çift;
-2. $r = 3$: $\mu = (4m + 1) - 2m$, tek;
-3. $r = 5$: $\mu = (4m + 2) - (2m + 1)$, tek;
-4. $r = 7$: $\mu = (4m + 3) - (2m + 1)$, çift.
+1. $r = 1$: $\mu = 4m - 2m = 2m$, çift sayı;
+2. $r = 3$: $\mu = (4m + 1) - 2m$, tek sayı;
+3. $r = 5$: $\mu = (4m + 2) - (2m + 1)$, tek sayı;
+4. $r = 7$: $\mu = (4m + 3) - (2m + 1)$, çift sayı.
 
-Demek ki $\left(\frac{2}{p}\right) = 1$ olması ancak ve ancak $p \equiv \pm 1 \pmod 8$ ise gerçekleşir. $(p^2 - 1)/8$ üssünün tek ya da çift oluşu da aynıdır: $p = 8m \pm 1$ için üs $8m^2 \pm 2m$'dir ve çifttir; $p = 8m \pm 3$ için $8m^2 \pm 6m + 1$'dir ve tektir.
+Demek ki $\left(\frac{2}{p}\right) = 1$ olması ancak ve ancak $p \equiv \pm 1 \pmod 8$ ise gerçekleşir. $(p^2 - 1)/8$ üssünün tek ya da çift oluşu da aynıdır: $p = 8m \pm 1$ için üs $8m^2 \pm 2m$'dir ve çift sayıdır; $p = 8m \pm 3$ için $8m^2 \pm 6m + 1$'dir ve tek sayıdır.
 :::
 
 İki yasa çarpılınca, $\left(\frac{-2}{p}\right) = 1$ olmasının ancak ve ancak $p \equiv 1$ ya da $3 \pmod 8$ ise gerçekleştiği elde edilir. @fig:qres-two içindeki resim üç sembolü bir arada gösterir. Örneğin 2; 7, 17, 23 ve 31 modülünde bir karedir: $3^2 \equiv 2 \pmod 7$ ve $6^2 = 36 \equiv 2 \pmod{17}$.
@@ -86,7 +86,7 @@ $-1$'in, $2$'nin ve $-2$'nin $p$ modülündeki sembolleri yalnızca $p \bmod 8$'
 
 @prop:qres-primes-4k1 önermesindeki yöntem şimdi başka aritmetik diziler de verir. $P$, aynı sınıftaki asalların bir sonlu listesinin çarpımı olsun.
 
-- $p \equiv 3 \pmod 8$ asalları: $P$ tek olmak üzere $N = P^2 + 2$ olsun. Bu durumda $N \equiv 3 \pmod 8$ olur. $N$'yi bölen her $q$ asalı için $\left(\frac{-2}{q}\right) = 1$ olur, yani $q \equiv 1$ ya da $3 \pmod 8$ olur. Bunların hepsi $\equiv 1$ olamaz, çünkü o zaman $N \equiv 1$ olurdu. Demek ki $N$'yi $q \equiv 3 \pmod 8$ olan bir $q$ asalı böler ve $q$ listede yoktur.
+- $p \equiv 3 \pmod 8$ asalları: $P$ tek sayı olmak üzere $N = P^2 + 2$ olsun. Bu durumda $N \equiv 3 \pmod 8$ olur. $N$'yi bölen her $q$ asalı için $\left(\frac{-2}{q}\right) = 1$ olur, yani $q \equiv 1$ ya da $3 \pmod 8$ olur. Bunların hepsi $\equiv 1$ olamaz, çünkü o zaman $N \equiv 1$ olurdu. Demek ki $N$'yi $q \equiv 3 \pmod 8$ olan bir $q$ asalı böler ve $q$ listede yoktur.
 - $p \equiv 5 \pmod 8$ asalları: $N = P^2 + 4 \equiv 5 \pmod 8$ olsun. $N$'yi bölen her $q$ asalı için $\left(\frac{-1}{q}\right) = \left(\frac{-4}{q}\right) = 1$ olur, yani $q \equiv 1$ ya da $5 \pmod 8$ olur ve önceki gibi bu asallardan biri $q \equiv 5 \pmod 8$ koşulunu sağlar.
 - $p \equiv 1 \pmod 8$ asalları: $N = (2P)^4 + 1$ olsun. $N$'yi bölen bir $q$ asalı için $x = 2P$, $x^4 \equiv -1$ ve $x^8 \equiv 1$ koşullarını sağlar, bu yüzden $\operatorname{ord}_q(x) = 8$ olur ve @prop:ord-divides gereğince $8 \mid q - 1$ olur.
 

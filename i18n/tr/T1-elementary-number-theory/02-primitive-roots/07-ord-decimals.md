@@ -38,12 +38,12 @@ Sonsuz sayıda tam periyotlu asal var mıdır? @fig:ord-decimal-periods içindek
 $a$, $-1$ olmayan ve tam kare olmayan bir tam sayı olsun. O zaman $a$, sonsuz sayıda asal modülünde bir ilkel köktür.
 :::
 
-İki istisna gereklidir. $-1$ tersinir elemanının mertebesi en çok 2'dir. $a = b^2$ tam karesi için, $b$'yi bölmeyen her tek asal $p$ için $a^{(p-1)/2} = b^{p-1} \equiv 1$ olur, dolayısıyla mertebesi en çok $(p - 1)/2$'dir. Emil Artin, **Artin sanısı**nı (Artin's conjecture) 1927'de ortaya attı. Ayrıca $a$'nın ilkel kök olduğu asalların oranı için bir tahmin de verdi. $a = 2$ ve $a = 10$ için tahmini yaklaşık $0.3739558$'dir ve bu, yukarıdaki sayımlara yakındır.
+İki istisna gereklidir. $-1$ tersinir elemanının mertebesi en çok 2'dir. $a = b^2$ tam karesi için, $b$'yi bölmeyen ve tek sayı olan her $p$ asalı için $a^{(p-1)/2} = b^{p-1} \equiv 1$ olur, dolayısıyla mertebesi en çok $(p - 1)/2$'dir. Emil Artin, **Artin sanısı**nı (Artin's conjecture) 1927'de ortaya attı. Ayrıca $a$'nın ilkel kök olduğu asalların oranı için bir tahmin de verdi. $a = 2$ ve $a = 10$ için tahmini yaklaşık $0.3739558$'dir ve bu, yukarıdaki sayımlara yakındır.
 
 Bilinenler daha azdır ve bu kitaptaki her şeyden daha zordur. 1967'de Christopher Hooley, sanıyı Artin'in oranıyla birlikte, sayı cisimlerine bağlı fonksiyonların sıfırları hakkında ispatlanmamış bir iddia olan genelleştirilmiş Riemann hipotezi altında ispatladı [@hooley1967]. 1986'da Roger Heath-Brown, ispatlanmamış hiçbir hipotez olmadan, sanıyı sağlamayan $a$ asallarının en çok iki tane olduğunu ispatladı [@heathbrown1986]. Yani 2, 3 ve 5'ten en az biri sonsuz sayıda asal modülünde bir ilkel köktür. Ama bu, hiçbir $a$ için, 2 için bile, bilinmiyor.
 
 ::: check chk:ord-decimals
 1. @prop:ord-decimal-period ile $1/21$ ve $1/27$ sayılarının ondalık periyotlarını bulun.
-2. 4 neden hiçbir tek asal modülünde ilkel kök değildir?
+2. 4 neden tek sayı olan hiçbir asal modülünde ilkel kök değildir?
 3. $10^5 - 1 = 99\,999 = 9 \cdot 41 \cdot 271$ eşitliğini kullanarak $1/p$ sayısının periyodunun 5 olduğu asalları bulun.
 :::

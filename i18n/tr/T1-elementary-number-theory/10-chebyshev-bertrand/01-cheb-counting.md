@@ -17,7 +17,7 @@ Böylece $\pi(10) = 4$ ve $\pi(100) = 25$ olur. Burada $\pi$, $3.14159\ldots$ sa
 | $\pi(x)$ | 4 | 25 | 168 | 1229 | 78 498 | 50 847 534 | 37 607 912 018 |
 | $x/\pi(x)$ | 2.5 | 4.0 | 6.0 | 8.1 | 12.7 | 19.7 | 26.6 |
 
-Son satır, $x$ her 1000 kat arttığında yaklaşık $6.9$, her 10 kat arttığında ise $6.9/3 \approx 2.3$ artar. $\log 10 = 2.30\ldots$ olduğundan bu, $x/\pi(x)$ değerinin $\log x$'e yakın olduğunu, yani $\pi(x)$ değerinin $x/\log x$'e yakın olduğunu söyler.
+Son satır, $x$ her 1000 katına çıktığında yaklaşık $6.9$, her 10 katına çıktığında ise $6.9/3 \approx 2.3$ artar. $\log 10 = 2.30\ldots$ olduğundan bu, $x/\pi(x)$ değerinin $\log x$'e yakın olduğunu, yani $\pi(x)$ değerinin $x/\log x$'e yakın olduğunu söyler.
 
 ## Gauss ve Legendre'ın tahminleri
 
@@ -49,7 +49,7 @@ bu toplam sonludur, çünkü $y < 2$ için $\theta(y) = 0$ olur. $\pi$ ve $\thet
 
 ## Asallar arasındaki boşluklar
 
-Ortalama olarak, $x$ civarındaki asallar birbirinden $\log x$ uzaktadır. Bazı boşluklar çok daha uzundur. F1'deki @prop:pc-prime-gaps gereğince $n! + 2, \dots, n! + n$ sayılarının hepsi bileşiktir, dolayısıyla her uzunlukta boşluk vardır. Bu yapı bileşik sayı dizilerini çok uzağa yerleştirir. 13 bileşik sayıdan oluşan ilk dizi, $14!$ civarında değil, 114'te başlar. Uzunluğu en az 100 olan ilk boşluk ise 370 261 asalının ardından gelir. Öbür yönde, @sec:cheb-bertrand kısmı bir $p$ asalından sonraki boşluğun her zaman $p$'den küçük olduğunu gösterir.
+Ortalama olarak, $x$ civarındaki asallar birbirinden $\log x$ uzaktadır. Bazı boşluklar çok daha uzundur. F1'deki @prop:pc-prime-gaps gereğince $n! + 2, \dots, n! + n$ sayılarının hepsi bileşiktir, dolayısıyla her uzunlukta boşluk vardır. Bu kurulum bileşik sayı dizilerini çok uzağa yerleştirir. 13 bileşik sayıdan oluşan ilk dizi, $14!$ civarında değil, 114'te başlar. Uzunluğu en az 100 olan ilk boşluk ise 370 261 asalının ardından gelir. Öbür yönde, @sec:cheb-bertrand kısmı bir $p$ asalından sonraki boşluğun her zaman $p$'den küçük olduğunu gösterir.
 
 ::: check chk:cheb-counting
 1. $\pi(50)$, $\theta(12)$ ve $\psi(12)$ değerlerini hesaplayın.

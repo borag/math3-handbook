@@ -16,7 +16,7 @@ $(a, b, c)$ bir üçlü ise her $k \geq 1$ için $(ka, kb, kc)$ de bir üçlüd�
 $\gcd(a, b) = 1$ ise $(a, b, c)$ Pisagor üçlüsüne **ilkel Pisagor üçlüsü** (primitive Pythagorean triple) denir. O zaman $\gcd(a, c) = \gcd(b, c) = 1$ de olur.
 :::
 
-İlkel bir üçlüde $a$ ve $b$ birlikte çift olamaz. İkisi birlikte tek de olamaz, çünkü o zaman $a^2 + b^2 \equiv 2 \pmod 4$ bir kare olurdu. Demek ki dik kenarlardan tek biri çifttir ve $c$ tektir. Tek olan dik kenarı başa yazarız.
+İlkel bir üçlüde $a$ ve $b$ birlikte çift olamaz. İkisi birden tek sayı da olamaz, çünkü o zaman $a^2 + b^2 \equiv 2 \pmod 4$ bir kare olurdu. Demek ki dik kenarlardan tek biri çifttir ve $c$ tek sayıdır. Uzunluğu tek sayı olan dik kenarı başa yazarız.
 
 ::: theorem thm:dio-pythagorean (İlkel üçlüler)
 $b$ çift olan $(a, b, c)$ ilkel Pisagor üçlülerinin tamamı şunlardır:
@@ -31,9 +31,9 @@ $(a, b, c)$, $b$ çift olan ilkel bir üçlü olsun. O zaman $c - a$ ve $c + a$ 
 $$
 \left(\frac b2\right)^2 = \frac{c + a}{2} \cdot \frac{c - a}{2} .
 $$
-$u = (c + a)/2$ ve $v = (c - a)/2$ olsun. $u$ ile $v$'nin bir ortak böleni $u + v = c$ sayısını ve $u - v = a$ sayısını böler, dolayısıyla $\gcd(u, v) = 1$ olur. Çarpımı bir kare olan aralarında asal iki pozitif tam sayı, asal çarpanlara ayırmanın tekliği gereğince birer karedir. Yani $m > n > 0$ ve $\gcd(m, n) = 1$ olmak üzere $u = m^2$ ve $v = n^2$ olur. Buradan $c = m^2 + n^2$, $a = m^2 - n^2$ ve $b = 2mn$ bulunur. $c$ tek olduğu için $m$ ve $n$ zıt paritelidir.
+$u = (c + a)/2$ ve $v = (c - a)/2$ olsun. $u$ ile $v$'nin bir ortak böleni $u + v = c$ sayısını ve $u - v = a$ sayısını böler, dolayısıyla $\gcd(u, v) = 1$ olur. Çarpımı bir kare olan aralarında asal iki pozitif tam sayı, asal çarpanlara ayırmanın tekliği gereğince birer karedir. Yani $m > n > 0$ ve $\gcd(m, n) = 1$ olmak üzere $u = m^2$ ve $v = n^2$ olur. Buradan $c = m^2 + n^2$, $a = m^2 - n^2$ ve $b = 2mn$ bulunur. $c$ tek sayı olduğu için $m$ ve $n$ zıt paritelidir.
 
-Tersine, $m$ ve $n$ belirtildiği gibi olsun. $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ özdeşliği bir üçlü verir ve $a$ tektir. Bir $p$ asalı $a$ ve $c$'yi bölüyorsa $p$ tektir ve $2m^2 = c + a$ ile $2n^2 = c - a$ sayılarını böler, dolayısıyla $p$ hem $m$'yi hem $n$'yi böler. Bu olanaksızdır, yani üçlü ilkeldir. Son olarak $m^2 = (c + a)/2$ ve $n^2 = (c - a)/2$ eşitlikleri $m$ ile $n$'yi üçlüden geri elde ettirir.
+Tersine, $m$ ve $n$ belirtildiği gibi olsun. $(m^2 - n^2)^2 + (2mn)^2 = (m^2 + n^2)^2$ özdeşliği bir üçlü verir ve $a$ tek sayıdır. Bir $p$ asalı $a$ ve $c$'yi bölüyorsa $p$ tek sayıdır ve $2m^2 = c + a$ ile $2n^2 = c - a$ sayılarını böler, dolayısıyla $p$ hem $m$'yi hem $n$'yi böler. Bu olanaksızdır, yani üçlü ilkeldir. Son olarak $m^2 = (c + a)/2$ ve $n^2 = (c - a)/2$ eşitlikleri $m$ ile $n$'yi üçlüden geri elde ettirir.
 :::
 
 $(2, 1)$, $(3, 2)$, $(4, 1)$, $(4, 3)$, $(5, 2)$ ikilileri sırasıyla $(3, 4, 5)$, $(5, 12, 13)$, $(15, 8, 17)$, $(7, 24, 25)$ ve $(21, 20, 29)$ üçlülerini verir. $(3, 1)$ ikilisi dışarıda kalır: $(8, 6, 10)$ verir, bu da $(4, 3, 5)$'in iki katıdır.
@@ -64,21 +64,21 @@ $t = n/m$ ile nokta $\bigl((m^2 - n^2)/(m^2 + n^2), 2mn/(m^2 + n^2)\bigr)$ olur;
 Bilinen en eski Pisagor üçlüsü listesi, şimdi Columbia Üniversitesi'nde bulunan Plimpton 322 kil tabletidir. Tablet, MÖ 1800 dolaylarında Irak'ın güneyindeki Larsa kentinde yazılmıştır [@robson2002]. On beş satırı, dik üçgenlerin kısa kenarı $s$ ile köşegeni $d$'yi altmışlık sayılarla verir. Birkaç değer yanlış kopyalanmıştır; @fig:dio-plimpton içindeki resim satırları bu değerler düzeltilmiş olarak gösteriyor.
 
 ::: figure fig:dio-plimpton {fig=t1-dio-plimpton width=0.95}
-Plimpton 322 satırları, çağdaş sayılarla: kısa kenar $s$, köşegen $d$ ve tablette bulunmayan uzun kenar $l$. Renkli değerler, [@robson2002] izlenerek düzeltilmiş kopyalama hatalarıdır.
+Plimpton 322 satırları, çağdaş sayılarla: kısa kenar $s$, köşegen $d$ ve tablette bulunmayan uzun kenar $l$. Renkli değerler, [@robson2002] izlenerek kopyalama hatalarının düzeltilmiş hâlleridir.
 :::
 
 Üçlüler küçük değildir: 4. satır $(12\,709, 13\,500, 18\,541)$ üçlüsüdür. Bunlar deneme yanılmayla bulunmuş olamaz. Her satır, bir $x$ sayısından ve onun çarpmaya göre tersinden gelir: $s/l = (x - 1/x)/2$ ve $d/l = (x + 1/x)/2$ [@robson2002]. $x = m/n$ ile bunlar, @thm:dio-pythagorean içindeki formüllerin $2mn$'ye bölünmüş hâlidir. $x$ değerleri ilk satırda $12/5$'ten son satırda $9/5$'e düşer. Robson, tabletin bir üçlüler teorisi değil, bir öğretmenin problem listesi olduğunu savunur [@robson2002].
 
 ## İlkel üçlülerin ağacı
 
-$a$ tek olan her ilkel $(a, b, c)$ üçlüsünün, $(3, 4, 5)$ dışında, bir ebeveyni vardır. Bu yüzden bu üçlüler bir ağaç oluşturur. B. Berggren bunu 1934'te tanımladı [@berggren1934]. Şu üç dönüşüm, $a$ tek olan bir ilkel üçlüyü yine $a$ tek olan ve hipotenüsü daha büyük başka bir ilkel üçlüye gönderir:
+$a$'sı tek sayı olan her ilkel $(a, b, c)$ üçlüsünün, $(3, 4, 5)$ dışında, bir ebeveyni vardır. Bu yüzden bu üçlüler bir ağaç oluşturur. B. Berggren bunu 1934'te tanımladı [@berggren1934]. Şu üç dönüşüm, $a$'sı tek sayı olan bir ilkel üçlüyü yine $a$'sı tek sayı olan ve hipotenüsü daha büyük başka bir ilkel üçlüye gönderir:
 $$
 \begin{aligned} A(a, b, c) &= (a - 2b + 2c,\ 2a - b + 2c,\ 2a - 2b + 3c), \\ B(a, b, c) &= (a + 2b + 2c,\ 2a + b + 2c,\ 2a + 2b + 3c), \\ C(a, b, c) &= (-a + 2b + 2c,\ -2a + b + 2c,\ -2a + 2b + 3c) \end{aligned}
 $$
-@fig:dio-berggren-tree içindeki resim ilk üç düzeyi gösteriyor. Her dönüşüm $a^2 + b^2 - c^2$ değerini korur. $a$ tek olan ve $(3, 4, 5)$'ten farklı bir ilkel üçlü için üç ters dönüşümden tek biri pozitif bileşenler verir ve $c$'yi küçültür. @exr:dio-berggren alıştırması, $a$ tek olan her ilkel üçlünün ağaçta tam bir kez göründüğünü ispatlar.
+@fig:dio-berggren-tree içindeki resim ilk üç düzeyi gösteriyor. Her dönüşüm $a^2 + b^2 - c^2$ değerini korur. $a$'sı tek sayı olan ve $(3, 4, 5)$'ten farklı bir ilkel üçlü için üç ters dönüşümden tek biri pozitif bileşenler verir ve $c$'yi küçültür. @exr:dio-berggren alıştırması, $a$'sı tek sayı olan her ilkel üçlünün ağaçta tam olarak bir kez göründüğünü ispatlar.
 
 ::: figure fig:dio-berggren-tree {fig=t1-dio-berggren-tree width=0.95}
-İlkel Pisagor üçlüleri ağacının ilk üç düzeyi. $A$, $B$ ve $C$ dönüşümleri her üçlüyü soldan sağa üç çocuğuna gönderir. Her üçlüde tek olan dik kenar başta yer alır.
+İlkel Pisagor üçlüleri ağacının ilk üç düzeyi. $A$, $B$ ve $C$ dönüşümleri her üçlüyü soldan sağa üç çocuğuna gönderir. Her üçlüde uzunluğu tek sayı olan dik kenar başta yer alır.
 :::
 
 ::: algorithm alg:dio-triples (Ağaçla ilkel üçlüler)
@@ -127,6 +127,6 @@ func Triples(max int64) []Triple {
 
 ::: check chk:dio-pythagoras
 1. Hangi $(m, n)$ ikilisi $(20, 21, 29)$ üçlüsünü verir?
-2. $c < 50$ olan ilkel üçlüleri sıralayın.
+2. $c < 50$ olan ilkel üçlüleri listeleyin.
 3. @prop:dio-rational-circle önermesinde $t$'nin hangi değeri $(5/13, 12/13)$ noktasını verir?
 :::

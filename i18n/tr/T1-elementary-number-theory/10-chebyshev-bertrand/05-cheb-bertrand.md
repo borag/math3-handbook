@@ -68,5 +68,5 @@ Aynı yöntem daha fazlasını verir. Ramanujan, $(n, 2n]$ aralığının $n \ge
 ::: check chk:cheb-bertrand
 1. $n = 10$, $100$ ve $1000$ için $(n, 2n]$ içindeki en küçük asalı bulun.
 2. Zinciri 631'in ötesine, her biri kendinden öncekinin iki katından küçük olan üç asalla daha uzatın.
-3. @thm:cheb-bertrand teoremi neden her $d \geq 1$ için tam $d$ ondalık basamaklı bir asal verir?
+3. @thm:cheb-bertrand teoremi neden her $d \geq 1$ için tam olarak $d$ ondalık basamaklı bir asal verir?
 :::

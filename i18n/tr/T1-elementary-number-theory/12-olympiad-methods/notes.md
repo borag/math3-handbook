@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Uluslararası Matematik Olimpiyatı 1959'da Romanya'da yedi ülkeyle başladı ve sayı teorisi o günden beri hemen her yıl sorularda yer aldı. Bu bölümdeki soruların metinleri resmî sınav kâğıtlarındaki metinlerdir [@imo1964; @imo1978; @imo1981; @imo1986; @imo1988; @imo1990; @imo1999; @imo2000; @imo2003; @imo2005; @imo2006; @imo2007]. 1981'in resmî İngilizce metni $m^3 + n^3$ ifadesinin maksimumunu ister. Sonraki kaynakların çoğu $m^2 + n^2$ ifadesini verir ve ikisi de aynı ikilide en büyük değerini alır.
+Uluslararası Matematik Olimpiyatı 1959'da Romanya'da yedi ülkeyle başladı ve sayı teorisi o günden beri hemen her yıl sorularda yer aldı. Bu bölümdeki soruların metinleri resmî sınav kâğıtlarındaki metinlerdir [@imo1964; @imo1978; @imo1981; @imo1986; @imo1988; @imo1990; @imo1999; @imo2000; @imo2003; @imo2005; @imo2006; @imo2007]. 1981'in resmî İngilizce metni $m^3 + n^3$ ifadesinin maksimumunu ister. Sonraki birçok kaynak $m^2 + n^2$ ifadesini verir ve ikisi de aynı ikilide en büyük değerini alır.
 
 Üs yükseltme lemması eskidir. Lucas'ın 1878 tarihli, Fibonacci ve Lucas dizileri üzerine yazdığı makale, indeks $p$ ile çarpıldığında bir terimdeki $p$ kuvvetinin nasıl büyüdüğünü söyler [@lucas1878]. Bu, söz konusu diziler için lemmadır. @thm:oly-lte teoreminin adı ve biçimi olimpiyat eğitiminden gelir.
 

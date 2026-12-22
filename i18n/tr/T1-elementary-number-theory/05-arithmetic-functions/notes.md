@@ -12,10 +12,10 @@ reviewed_by: ""
 
 Möbius ters çevirme formülünü 1832'de, kuvvet serilerinin ters çevrilmesi üzerine bir makalede verdi [@mobius1832]. @exr:arf-lambert içindeki seriler bu makaleden gelir. Dirichlet, 1849'da hiperbol yöntemiyle $\tau(n)$ fonksiyonunun ortalama değerini $O(\sqrt{x})$ hatasıyla buldu ve aynı makalede $\varphi(n)$ fonksiyonunun ortalama değerini de buldu [@dirichlet1849].
 
-## Buradan sonrası
+## Buradan nereye
 
 Bölüm 10, Chebyshev'in $\psi(x)$ fonksiyonunu tanımlamak için $\Lambda$ fonksiyonunu kullanır, asalların sayısı için Chebyshev'in sınırlarını ispatlar ve $\equiv 1 \pmod n$ olan sonsuz sayıda asal bulmak için @sec:arf-mobius kısmındaki siklotomik polinomları kullanır. Ayrıca asal sayı teoremini ifade eder. Bölüm 11, Mersenne sayıları için Lucas ve Lehmer'in testini ispatlar. T3'te Dirichlet çarpımı, $\sum f(n) n^{-s}$ biçimindeki Dirichlet serilerinin çarpımına dönüşür, $\mu$ serisi $1/\zeta(s)$ olur ve @sec:arf-averages içindeki toplamlar analitik sayı teorisinin başlangıcı olur. @prop:arf-irreducible-count önermesindeki sayım A5'te, sonlu cisimlerle birlikte yeniden karşımıza çıkar.
 
 ## Başka kitaplar
 
-[@hardy2008, Bölüm 16 ile 18 arası], aritmetik fonksiyonları, Möbius ters çevirmesini ve $\tau$, $\sigma$ ile $\varphi$ fonksiyonlarının ortalama değerlerini çok daha fazla tahminle ele alır. [@irelandrosen1990, Bölüm 2], çarpımsal fonksiyonlar, Möbius ters çevirmesi ve mükemmel sayılar üzerine kısa bir anlatımdır. [@nivenzuckerman1991, Bölüm 4], aynı konuları birçok alıştırmayla işler.
+[@hardy2008, Bölüm 16-18], aritmetik fonksiyonları, Möbius ters çevirmesini ve $\tau$, $\sigma$ ile $\varphi$ fonksiyonlarının ortalama değerlerini çok daha fazla tahminle ele alır. [@irelandrosen1990, Bölüm 2], çarpımsal fonksiyonlar, Möbius ters çevirmesi ve mükemmel sayılar üzerine kısa bir anlatımdır. [@nivenzuckerman1991, Bölüm 4], aynı konuları birçok alıştırmayla işler.

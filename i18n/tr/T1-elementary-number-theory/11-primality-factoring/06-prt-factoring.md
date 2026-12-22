@@ -11,19 +11,19 @@ Başarısız bir Miller-Rabin testi $n$'nin bileşik olduğunu ispatlar ama nadi
 ## Fermat yöntemi
 
 ::: proposition prop:prt-fermat-factor (Çarpanlar ve kareler farkı)
-$n$ tek tam sayı olsun.
+$n$ bir tek sayı olsun.
 
 1. $a \geq b \geq 1$ olan $n = ab$ çarpanlarına ayırmaları, $x > y \geq 0$ olan $n = x^2 - y^2$ yazılışlarıyla $x = (a + b)/2$ ve $y = (a - b)/2$ üzerinden birebir karşılık gelir.
 2. $b$, $n$'nin $b \leq \sqrt n$ olan en büyük böleni ve $a = n/b$ olsun. $x^2 - n$ bir kare olacak biçimdeki en küçük $x \geq \sqrt n$ değeri $x = (a + b)/2$'dir ve $x - \sqrt n = (\sqrt a - \sqrt b)^2/2$'dir.
 :::
 
 ::: proof
-1. $a$ ve $b$ tek olduğu için $x$ ve $y$ tam sayıdır ve $x^2 - y^2 = ab$ olur. Tersine, $n = x^2 - y^2 = (x + y)(x - y)$ eşitliği $a = x + y$ ve $b = x - y$ verir.
+1. $a$ ve $b$ tek sayı olduğu için $x$ ve $y$ tam sayıdır ve $x^2 - y^2 = ab$ olur. Tersine, $n = x^2 - y^2 = (x + y)(x - y)$ eşitliği $a = x + y$ ve $b = x - y$ verir.
 2. 1\. madde gereğince söz konusu $x$ değerleri, $b' \leq \sqrt n$ olan bölenler için $(b' + n/b')/2$ sayılarıdır ve $b' + n/b'$, $b'$ değeri $\sqrt n$'ye kadar büyürken azalır. En küçüğü $(a + b)/2$'dir ve $(a + b)/2 - \sqrt n = (a + b)/2 - \sqrt{ab} = (\sqrt a - \sqrt b)^2/2$ olur.
 :::
 
 ::: algorithm alg:prt-fermat-factor (Fermat yöntemi)
-1. girdi: bir tek $n \geq 3$; $x = \lceil \sqrt n \rceil$ olsun
+1. girdi: bir $n \geq 3$ tek sayısı; $x = \lceil \sqrt n \rceil$ olsun
 2. $x^2 - n$ bir kare olmadığı sürece $x$ yerine $x + 1$ yazın
 3. $y = \sqrt{x^2 - n}$ olsun ve $x - y$ ile $x + y$ değerlerini döndürün
 :::
@@ -35,7 +35,7 @@ $n = 8051$ için $\lceil \sqrt n \rceil = 90$ ve $90^2 - 8051 = 49 = 7^2$ olur, 
 Bütün asal çarpanları en çok $B$ olan bir sayıya **pürüzsüz** (smooth) ya da $B$-pürüzsüz denir. Birçok sayı makul bir $B$ için pürüzsüzdür ve 1974 tarihli **Pollard p - 1 yöntemi** (Pollard's p - 1 method), $n$'nin $p - 1$ sayısı pürüzsüz olan bir $p$ asal çarpanından yararlanır [@pollard1974].
 
 ::: proposition prop:prt-pollard-p-1 (Pollard p - 1 yöntemi)
-$B \geq 2$ ve $L = \operatorname{lcm}(1, 2, \dots, B)$ olsun. $p$, $n$'nin bir asal çarpanı olsun ve $p - 1$'i bölen her asal kuvvet en çok $B$ olsun, ayrıca $p \nmid a$ olsun. O zaman $p \mid \gcd(a^L - 1, n)$ olur.
+$B \geq 2$ ve $L = \operatorname{lcm}(1, 2, \dots, B)$ olsun. $p$, $n$'nin bir asal çarpanı olsun ve $p - 1$'i bölen her asal kuvveti en çok $B$ olsun, ayrıca $p \nmid a$ olsun. O zaman $p \mid \gcd(a^L - 1, n)$ olur.
 :::
 
 ::: proof
@@ -102,7 +102,7 @@ En hızlı yöntemler, $x \not\equiv \pm y$ olan $x^2 \equiv y^2 \pmod n$ denkli
 @fig:prt-factoring-records içindeki resim, RSA Laboratories meydan okuma sayılarını çarpanlarına ayrıldıkları sırayla gösteriyor. 250 basamaklı RSA-250, Şubat 2020'de Boudot, Gaudry, Guillevic, Heninger, Thomé ve Zimmermann tarafından sayı cismi kalburuyla çarpanlarına ayrıldı [@boudot2020].
 
 ::: figure fig:prt-factoring-records {fig=t1-prt-factoring-records width=0.85}
-RSA meydan okuma sayıları, çarpanlarına ayrıldıkları yıla göre, 1991'deki RSA-100'den 2020'deki RSA-250'ye kadar. Basamak sayısı için her rekor bir basamakla sonrakine bağlanır. Öbürleri daha soluk çizilmiştir.
+RSA meydan okuma sayıları, çarpanlarına ayrıldıkları yıla göre, 1991'deki RSA-100'den 2020'deki RSA-250'ye kadar. Her basamak sayısı rekoru, sonrakine merdiven biçiminde bir çizgiyle bağlanır. Öbürleri daha soluk çizilmiştir.
 :::
 
 ::: check chk:prt-factoring

@@ -48,7 +48,7 @@ $n \geq 1$ olsun, $p$ bir asal olsun ve $N = \binom{2n}{n}$ olsun.
 (4) Burada $1 \leq n/p < 3/2$ olur, bu yüzden $\lfloor n/p \rfloor = 1$ ve $\lfloor 2n/p \rfloor = 2$ ve $k = 1$ terimi 0'dır. Ayrıca $p > 2n/3 \geq 2$, yani $p \geq 3$ ve $p^2 \geq 3p > 2n$. Böylece öbür terimler de 0'dır.
 :::
 
-@fig:cheb-central içindeki resim bu olguları $n = 30$ için gösteriyor. 31 ile 59 arasındaki asallar birer kez görünür. $(20, 30]$ aralığındaki 23 ve 29 asalları görünmez. $\sqrt{60} < 8$ değerine kadar olan asallar daha yüksek kuvvetlerle görünebilir, ama bunların en büyüğü olan $2^4 = 16$ yine de 60'ın altındadır.
+@fig:cheb-central içindeki resim bu olguları $n = 30$ için gösteriyor. 31'den 59'a kadar olan asallar birer kez görünür. $(20, 30]$ aralığındaki 23 ve 29 asalları görünmez. $\sqrt{60} < 8$ değerine kadar olan asallar daha yüksek kuvvetlerle görünebilir, ama bunların en büyüğü olan $2^4 = 16$ yine de 60'ın altındadır.
 
 ::: figure fig:cheb-central {fig=t1-cheb-central width=0.9}
 $\binom{60}{30}$ sayısının çarpanlara ayrılması: $p \leq 60$ olan her asal $p$ için yüksekliği $\log p^{v_p}$ olan bir çubuk. Hiçbir çubuk kesikli $\log 60$ çizgisini geçmez. $(20, 30]$ aralığındaki asallar $\binom{60}{30}$ sayısını bölmez, $(30, 60]$ aralığındaki her asal onu bir kez böler.

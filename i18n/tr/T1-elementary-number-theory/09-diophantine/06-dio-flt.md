@@ -12,7 +12,7 @@ reviewed_by: ""
 Her $n \geq 3$ tam sayısı için $x^n + y^n = z^n$ denkleminin pozitif tam sayılarda çözümü olmadığını söyleyen önermeye **Fermat'nın son teoremi** (Fermat's last theorem) denir.
 :::
 
-Fermat'nın genel $n$ için bir ispatı bilinmiyor. $n = 4$ için ispatı, @thm:dio-fermat-four teoremindeki iniştir. @prop:dio-flt4 gereğince $n = 4$ durumunu ve $n = p$ sayısının bir tek asal olduğu durumları ele almak yeter. $p \mid n$ ise $n$ için bir çözüm, $x^{n/p}$, $y^{n/p}$, $z^{n/p}$ ile $p$ için bir çözüm verir.
+Fermat'nın genel $n$ için bir ispatı bilinmiyor. $n = 4$ için ispatı, @thm:dio-fermat-four teoremindeki iniştir. @prop:dio-flt4 gereğince $n = 4$ durumunu ve $n = p$ sayısının tek sayı olan bir asal olduğu durumları ele almak yeter. $p \mid n$ ise $n$ için bir çözüm, $x^{n/p}$, $y^{n/p}$, $z^{n/p}$ ile $p$ için bir çözüm verir.
 
 @fig:dio-flt-history içindeki resim, sonraki 358 yıldaki ana adımları gösteriyor.
 
@@ -26,7 +26,7 @@ Euler, $n = 3$ durumunu 1770 tarihli Cebir kitabında ele aldı [@euler1770]. İ
 
 ## Kummer ve siklotomik tam sayılar
 
-$p$ bir tek asal ve $\zeta$, karmaşık bir $p$. dereceden birim kök olsun. O zaman
+$p$ tek sayı olan bir asal ve $\zeta$, karmaşık bir $p$. dereceden birim kök olsun. O zaman
 $$
 x^p + y^p = (x + y)(x + \zeta y)(x + \zeta^2 y) \cdots (x + \zeta^{p - 1} y) .
 $$

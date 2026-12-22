@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:oly-lte
 1. $v_7(8^{49} - 1) = v_7(7) + v_7(49) = 3$ ve $v_5(6^{100} - 1) = v_5(5) + v_5(100) = 3$.
-2. $v_2(5^{12} - 1) = 2 + 1 + 2 - 1 = 4$ ve $244\,140\,624 = 16 \cdot 15\,258\,789$; ikinci çarpan tektir.
+2. $v_2(5^{12} - 1) = 2 + 1 + 2 - 1 = 4$ ve $244\,140\,624 = 16 \cdot 15\,258\,789$; ikinci çarpan tek sayıdır.
 3. $6^3 - 3^3 = 189 = 3^3 \cdot 7$, yani $v_3 = 3$, ama formül $v_3(3) + v_3(3) = 2$ verirdi. İspatta $a^{n-1-i} b^i \equiv b^{n-1}$ terimlerinin tersinir olması için $p \nmid b$ gerekir.
 :::
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:oly-zsigmondy
 1. $2^{10} - 1 = 3 \cdot 11 \cdot 31$; burada 3, $2^2 - 1$'i ve 31, $2^5 - 1$'i böler. Yalnızca 11 ilkeldir. $3^4 - 1 = 2^4 \cdot 5$ ve 5 ilkeldir.
-2. $a$ tek ise $2 \mid a - 1$. $a$ çift ise $a^n - 1$ tektir.
+2. $a$ tek sayı ise $2 \mid a - 1$. $a$ çift ise $a^n - 1$ tek sayıdır.
 3. $5^2 - 3^2 = 16$ ve $2 \mid 5 - 3$. Burada $a + b = 8$, 2'nin bir kuvvetidir.
 :::
 
@@ -49,7 +49,7 @@ $v_3(10^{27} - 1) = v_3(9) + v_3(27) = 5$. $2^{42} - 1 = 8^{14} - 1$ olduğundan
 :::
 
 ::: solution exr:oly-order-13
-3'ün 13 modülündeki mertebesi 3'tür, yani tektir. $3^n \equiv -1$ ise $3^{2n} \equiv 1$ olur, yani $3 \mid 2n$, $3 \mid n$ ve $3^n \equiv 1 \neq -1$. 2'nin mertebesi 12'dir ve $2^6 = 64 \equiv -1$, bu yüzden ancak ve ancak $n \equiv 6 \pmod{12}$ ise $13 \mid 2^n + 1$ olur.
+3'ün 13 modülündeki mertebesi 3'tür, yani tek sayıdır. $3^n \equiv -1$ ise $3^{2n} \equiv 1$ olur, yani $3 \mid 2n$, $3 \mid n$ ve $3^n \equiv 1 \neq -1$. 2'nin mertebesi 12'dir ve $2^6 = 64 \equiv -1$, bu yüzden ancak ve ancak $n \equiv 6 \pmod{12}$ ise $13 \mid 2^n + 1$ olur.
 :::
 
 ::: solution exr:oly-markov-descend
@@ -57,7 +57,7 @@ $(13, 34, 1325) \to (1, 13, 34) \to (1, 5, 13) \to (1, 2, 5) \to (1, 1, 2) \to (
 :::
 
 ::: solution exr:oly-2n-3n
-Tek $n$ için $v_2(3^n - 1) = 1$ olur, bu yüzden yalnızca $n = 1$ koşulu sağlar. Çift $n$ için $v_2(3^n - 1) = 1 + 2 + v_2(n) - 1 = 2 + v_2(n)$. $2 + v_2(n) \geq n$ gerekir; bu $n = 2$ ve $n = 4$ için doğrudur, $n \geq 6$ için sağlanmaz, çünkü $v_2(n) \leq \log_2 n$. Cevap $n = 1, 2, 4$'tür.
+Tek sayı olan $n$ için $v_2(3^n - 1) = 1$ olur, bu yüzden yalnızca $n = 1$ koşulu sağlar. Çift $n$ için $v_2(3^n - 1) = 1 + 2 + v_2(n) - 1 = 2 + v_2(n)$. $2 + v_2(n) \geq n$ gerekir; bu $n = 2$ ve $n = 4$ için doğrudur, $n \geq 6$ için sağlanmaz, çünkü $v_2(n) \leq \log_2 n$. Cevap $n = 1, 2, 4$'tür.
 :::
 
 ::: solution exr:oly-n2n1
@@ -65,7 +65,7 @@ $p \mid n^2 + n + 1$ olsun. O zaman $p \mid n^3 - 1$. $p \mid n - 1$ ise $n^2 + 
 :::
 
 ::: solution exr:oly-n-divides-2n-plus-2
-$2^6 + 2 = 66 = 6 \cdot 11$. 66 için $2^{66} + 2$ 2 modülünde $0$'dır, 3 modülünde $1 + 2 \equiv 0$'dır ve 11 modülünde $2^{66} = 2^{60} \cdot 2^6 \equiv 64 \equiv -2$'dir. Şimdi $n \mid 2^n + 2$ olan bir tek $n > 1$ alalım; bu durumda $2^{n-1} \equiv -1 \pmod n$. $s = v_2(n - 1) \geq 1$ olsun. $p \mid n$ olan bir $p$ asalı için 2'nin $p$ modülündeki $d$ mertebesi $2(n - 1)$'i böler ama $n - 1$'i bölmez, yani $v_2(d) = s + 1$. $d \mid p - 1$ olduğundan $p \equiv 1 \pmod{2^{s+1}}$. O zaman böyle asalların çarpımı olan $n$, $\equiv 1 \pmod{2^{s+1}}$ olur; bu da $v_2(n - 1) = s$ ile çelişir.
+$2^6 + 2 = 66 = 6 \cdot 11$. 66 için $2^{66} + 2$ sayısı, 2 modülünde $0$'dır, 3 modülünde $1 + 2 \equiv 0$'dır ve 11 modülünde $2^{66} = 2^{60} \cdot 2^6 \equiv 64 \equiv -2$'dir. Şimdi $n \mid 2^n + 2$ olan bir $n > 1$ tek sayısı alalım; bu durumda $2^{n-1} \equiv -1 \pmod n$. $s = v_2(n - 1) \geq 1$ olsun. $p \mid n$ olan bir $p$ asalı için 2'nin $p$ modülündeki $d$ mertebesi $2(n - 1)$'i böler ama $n - 1$'i bölmez, yani $v_2(d) = s + 1$. $d \mid p - 1$ olduğundan $p \equiv 1 \pmod{2^{s+1}}$. O zaman böyle asalların çarpımı olan $n$, $\equiv 1 \pmod{2^{s+1}}$ olur; bu da $v_2(n - 1) = s$ ile çelişir.
 :::
 
 ::: solution exr:oly-2n-plus-1
@@ -85,19 +85,19 @@ Sabit bir $y$ için $x$, $t^2 - 3yt + y^2 + 1 = 0$ denkleminin bir köküdür. �
 :::
 
 ::: solution exr:oly-markov-primes
-@chk:oly-vieta cevabı gereğince ikişer ikişer alınan en büyük ortak bölenler 1'dir. $p$, $z$'nin bir tek asal çarpanı olsun. O zaman $x^2 + y^2 \equiv 0 \pmod p$ ve $p \nmid x$, yani $(y x^{-1})^2 \equiv -1 \pmod p$. Böylece $-1$, $p$ modülünde bir karedir ve $p \equiv 1 \pmod 4$.
+@chk:oly-vieta cevabı gereğince ikişer ikişer alınan en büyük ortak bölenler 1'dir. $p$, $z$'nin tek sayı olan bir asal çarpanı olsun. O zaman $x^2 + y^2 \equiv 0 \pmod p$ ve $p \nmid x$, yani $(y x^{-1})^2 \equiv -1 \pmod p$. Böylece $-1$, $p$ modülünde bir karedir ve $p \equiv 1 \pmod 4$.
 :::
 
 ::: solution exr:oly-lte-two
-$n = 2^s m$ olsun; $s \geq 1$ ve $m$ tek. O zaman
+$n = 2^s m$ olsun; $s \geq 1$ ve $m$ tek sayı. O zaman
 $$
 a^n - b^n = (a^m - b^m)(a^m + b^m)(a^{2m} + b^{2m}) \cdots (a^{2^{s-1} m} + b^{2^{s-1} m}) .
 $$
-Tek durumdan $v_2(a^m - b^m) = v_2(a - b)$. $a^m + b^m = (a + b)(a^{m-1} - \dots + b^{m-1})$ ve ikinci çarpanda $m$ tane tek terim olduğundan $v_2(a^m + b^m) = v_2(a + b)$. Son $s - 1$ çarpanın her biri iki tek karenin toplamıdır, yani $2 \pmod 4$ olur ve 1 ekler. Toplam $v_2(a - b) + v_2(a + b) + s - 1$ olur.
+Üssün tek sayı olduğu durumdan $v_2(a^m - b^m) = v_2(a - b)$. $a^m + b^m = (a + b)(a^{m-1} - \dots + b^{m-1})$ ve ikinci çarpanda her biri tek sayı olan $m$ terim bulunduğundan $v_2(a^m + b^m) = v_2(a + b)$. Son $s - 1$ çarpanın her biri tek sayı olan iki karenin toplamıdır, yani $2 \pmod 4$ olur ve 1 ekler. Toplam $v_2(a - b) + v_2(a + b) + s - 1$ olur.
 :::
 
 ::: solution exr:oly-imo1990
-@sec:oly-orders kısmı gereğince $n$ tektir ve en küçük asal çarpanı 3'tür. @thm:oly-lte gereğince $v_3(2^n + 1) = 1 + v_3(n)$ ve bu en az $2 v_3(n)$ olmalıdır, yani $v_3(n) = 1$. $n = 3m$ yazalım, $3 \nmid m$; $m > 1$ ve en küçük asal çarpanı $q \geq 5$ olsun. 2'nin $q$ modülündeki mertebesi $2n$'yi ve $q - 1$'i böler. $\gcd(2n, q - 1)$'in asal çarpanları 2 ve 3'tür, her biri birinci kuvvetten, bu yüzden mertebe 6'yı böler ve $q \mid 2^6 - 1 = 63$. Yani $q = 7$, ama @ex:oly-imo1964 örneği gereğince $2^n \not\equiv -1 \pmod 7$. Dolayısıyla $n = 3$ ve $9 \mid 2^3 + 1$.
+@sec:oly-orders kısmı gereğince $n$ tek sayıdır ve en küçük asal çarpanı 3'tür. @thm:oly-lte gereğince $v_3(2^n + 1) = 1 + v_3(n)$ ve bu en az $2 v_3(n)$ olmalıdır, yani $v_3(n) = 1$. $n = 3m$ yazalım, $3 \nmid m$; $m > 1$ ve en küçük asal çarpanı $q \geq 5$ olsun. 2'nin $q$ modülündeki mertebesi $2n$'yi ve $q - 1$'i böler. $\gcd(2n, q - 1)$'in asal çarpanları 2 ve 3'tür, her biri birinci kuvvetten, bu yüzden mertebe 6'yı böler ve $q \mid 2^6 - 1 = 63$. Yani $q = 7$, ama @ex:oly-imo1964 örneği gereğince $2^n \not\equiv -1 \pmod 7$. Dolayısıyla $n = 3$ ve $9 \mid 2^3 + 1$.
 :::
 
 ::: solution exr:oly-imo2007
@@ -105,7 +105,7 @@ $M = 4ab - 1$ olsun. $4ab \equiv 1$ olduğundan $4b(4a^2 - 1) = 4a \cdot 4ab - 4
 :::
 
 ::: solution exr:oly-pq
-Cevap $(2, 2)$, $(2, 3)$ ve $(3, 2)$'dir. $p = 2$ ve $q$ tek ise $2^q \equiv 2 \pmod q$, yani $q \mid 4 + 2 = 6$ ve $q = 3$. $p = q$ tek ise $p^2 \mid 2^{p+1}$ imkânsızdır. $p \neq q$ tek olsun. $q$ modülünde $2^p + 2 \equiv 0$, yani $2^{p-1} \equiv -1$. @exr:oly-n-divides-2n-plus-2 alıştırmasındaki gibi, 2'nin $q$ modülündeki mertebesi $v_2(q - 1) > v_2(p - 1)$ olduğunu gösterir. Aynı biçimde $v_2(p - 1) > v_2(q - 1)$ bulunur; bu bir çelişkidir.
+Cevap $(2, 2)$, $(2, 3)$ ve $(3, 2)$'dir. $p = 2$ ve $q$ tek sayı ise $2^q \equiv 2 \pmod q$, yani $q \mid 4 + 2 = 6$ ve $q = 3$. $p = q$ tek ise $p^2 \mid 2^{p+1}$ imkânsızdır. $p \neq q$ tek sayılar olsun. $q$ modülünde $2^p + 2 \equiv 0$, yani $2^{p-1} \equiv -1$. @exr:oly-n-divides-2n-plus-2 alıştırmasındaki gibi, 2'nin $q$ modülündeki mertebesi $v_2(q - 1) > v_2(p - 1)$ olduğunu gösterir. Aynı biçimde $v_2(p - 1) > v_2(q - 1)$ bulunur; bu bir çelişkidir.
 :::
 
 ::: solution exr:oly-zsigmondy-source
@@ -129,5 +129,5 @@ $x^3 + y^3 = (x + y)(x^2 - xy + y^2) = 33 - z^3$, bu yüzden $d = x + y$, $33 - 
 :::
 
 ::: solution exr:oly-compute-primitive
-$n \leq 60$ olan 34 değer için yalnızca bir tane vardır: $n = 2, 3, 4, 5, 7, 8, 9, 10, 12$'den $22$'ye kadar ve $24, 26, 27, 30, 31, 32, 33, 34, 38, 40, 42, 46, 49, 54, 56$. $n = 6$ için hiç yoktur. Tek $n$ için $2 \equiv (2^{(n+1)/2})^2$ $p$ modülünde bir karedir, bu yüzden $n$ mertebesi $(p - 1)/2$'yi böler ve $p \equiv 1 \pmod{2n}$. Örneğin $2^{49} - 1$ sayısının yalnızca bir ilkel asal böleni vardır: $4\,432\,676\,798\,593 = 1 + 98 \cdot 45\,231\,395\,904$.
+$n \leq 60$ olan 34 değer için yalnızca bir tane vardır: $n = 2, 3, 4, 5, 7, 8, 9, 10, 12$'den $22$'ye kadar ve $24, 26, 27, 30, 31, 32, 33, 34, 38, 40, 42, 46, 49, 54, 56$. $n = 6$ için hiç yoktur. Tek sayı olan $n$ için $2 \equiv (2^{(n+1)/2})^2$ $p$ modülünde bir karedir, bu yüzden $n$ mertebesi $(p - 1)/2$'yi böler ve $p \equiv 1 \pmod{2n}$. Örneğin $2^{49} - 1$ sayısının yalnızca bir ilkel asal böleni vardır: $4\,432\,676\,798\,593 = 1 + 98 \cdot 45\,231\,395\,904$.
 :::

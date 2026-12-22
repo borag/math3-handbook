@@ -23,7 +23,7 @@ $v_2(n!) = n - s_2(n)$ olduğunu gösterin. Buradan $n \geq 1$ için $2^n \nmid 
 :::
 
 ::: exercise exr:cheb-kummer-rows {level=2}
-@prop:cheb-kummer önermesini kullanarak Pascal üçgeninin $n$. satırında tam $2^{s_2(n)}$ tane tek eleman bulunduğunu gösterin. Hangi satırlarda yalnızca tek elemanlar vardır? 30. ve 31. satırlar için bu sayıları @fig:cheb-kummer içindeki resimde kontrol edin.
+@prop:cheb-kummer önermesini kullanarak Pascal üçgeninin $n$. satırında tam olarak $2^{s_2(n)}$ elemanın tek sayı olduğunu gösterin. Hangi satırlarda bütün elemanlar tek sayıdır? 30. ve 31. satırlar için bu sayıları @fig:cheb-kummer içindeki resimde kontrol edin.
 :::
 
 ::: exercise exr:cheb-central-lower {level=2}

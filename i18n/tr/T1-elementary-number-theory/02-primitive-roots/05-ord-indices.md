@@ -9,7 +9,7 @@ reviewed_by: ""
 $g$, $n$ modülünde bir ilkel kök olduğunda her tersinir eleman $g$'nin bir kuvvetidir. Üs bu durumda logaritmanın görevini görür ve çarpımları toplamlara çevirir.
 
 ::: definition def:ord-index (İndeks)
-$g$, $n$ modülünde bir ilkel kök ve $a$ bir tersinir eleman olsun. $0 \leq k < \varphi(n)$ ve $g^k \equiv a \pmod n$ koşullarını sağlayan tek $k$ sayısına $a$'nın $g$ tabanına göre **indeks**i (index) denir. Bunu $\operatorname{ind}_g(a)$ ile yazarız. Buna $a$'nın ayrık logaritması da denir.
+$g$, $n$ modülünde bir ilkel kök ve $a$ bir tersinir eleman olsun. $0 \leq k < \varphi(n)$ ve $g^k \equiv a \pmod n$ koşullarını yalnızca bir $k$ sayısı sağlar; bu sayıya $a$'nın $g$ tabanına göre **indeks**i (index) denir. Bunu $\operatorname{ind}_g(a)$ ile yazarız. Buna $a$'nın ayrık logaritması da denir.
 :::
 
 ::: proposition prop:ord-index-rules (İndeks kuralları)
@@ -30,7 +30,7 @@ Bunlar, üslerin $\varphi(n)$ modülünde alındığı logaritma kurallarıdır.
 :::
 
 ::: example ex:ord-solve-with-indices (İndekslerle denklik çözmek)
-13 modülünde ve $g = 2$ ile üç denklik çözün. İndeksler @fig:ord-index-table içinden okunur ve bütün üsler 12 modülündedir.
+13 modülünde ve $g = 2$ ile üç denklik çözün. İndeksler @fig:ord-index-table içindeki resimden okunur ve bütün üsler 12 modülündedir.
 
 1. $x^5 \equiv 7$. $y = \operatorname{ind}_2(x)$ olsun. O zaman $5y \equiv \operatorname{ind}_2(7) = 11$ olur. 5'in 12 modülünde tersi 5'tir, bu yüzden $y \equiv 55 \equiv 7$ ve $x \equiv 2^7 \equiv 11$ bulunur. Kontrol: $11 \equiv -2$ ve $(-2)^5 = -32 \equiv 7$.
 2. $x^3 \equiv 5$. Şimdi $3y \equiv 9 \pmod{12}$, yani $y \equiv 3 \pmod 4$ ve $y = 3, 7, 11$ olur. Böylece $x \equiv 8, 11, 7$ bulunur, yani üç çözüm vardır.
@@ -57,7 +57,7 @@ ise $a$ bir $k$. kuvvet kalanıdır; bu durumda $x^k \equiv a$ denkliğinin $n$ 
 $g$ bir ilkel kök ve $b = \operatorname{ind}_g(a)$ olsun. Her $x$ çözümü tersinir eleman olduğundan $x = g^y$ yazılır ve @prop:ord-index-rules gereğince $x^k \equiv a$ denkliği $ky \equiv b \pmod{\varphi(n)}$ demektir. @thm:zn-linear-congruence gereğince bu denkliğin ancak ve ancak $d \mid b$ ise çözümü vardır ve o zaman $\varphi(n)$ modülünde $d$ tane $y$ çözümü, dolayısıyla $d$ tane $x$ çözümü vardır. Şimdi $a^{\varphi(n)/d} = g^{b\varphi(n)/d}$ olur ve bu, ancak ve ancak $\varphi(n)$, $b\varphi(n)/d$ sayısını bölüyorsa, yani $d \mid b$ ise $\equiv 1$ olur. $d \mid b$ olan $b$ indeksleri $0, d, 2d, \dots$ sayılarıdır ve bunlardan $\varphi(n)/d$ tane vardır.
 :::
 
-$k = 2$ ve bir tek asal $p$ için $d = 2$ olur ve teorem, $a$'nın $p$ modülünde ancak ve ancak $a^{(p-1)/2} \equiv 1$ ise bir kare olduğunu söyler. Bu, Bölüm 3'ün başlangıç noktası olan Euler ölçütüdür. Tersinir elemanların tam yarısı karedir.
+$k = 2$ ve tek sayı olan bir $p$ asalı için $d = 2$ olur ve teorem, $a$'nın $p$ modülünde ancak ve ancak $a^{(p-1)/2} \equiv 1$ ise bir kare olduğunu söyler. Bu, Bölüm 3'ün başlangıç noktası olan Euler ölçütüdür. Tersinir elemanların tam yarısı karedir.
 
 ## İndeksleri hesaplamak: bebek adımlar ve dev adımlar
 

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bu test, bu kitabın F1 İspatlar kitabından ve okul cebirinden kullandığı becerileri kontrol eder. 15 sorusu vardır. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişinin yaklaşık 40 dakikaya ihtiyacı olur. Cevaplar kitabın sonunda, @sec:t1-answers kısmındadır ve her cevap, o beceriyi öğreten kısmın adını verir.
 
-12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1 ile 10 arası Bölüm 1'den itibaren gerekir. Soru 11 ve 12 Bölüm 1 ve 4 için, soru 13 Bölüm 6 ve 7 için, soru 14 Bölüm 10 için, soru 15 de Bölüm 3, 4 ve 12 için gerekir.
+12 ya da daha fazla doğru cevabınız varsa Bölüm 1 ile başlayın. Bir soruyu kaçırırsanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1-10 Bölüm 1'den itibaren gerekir. Soru 11 ve 12 Bölüm 1 ve 4 için, soru 13 Bölüm 6 ve 7 için, soru 14 Bölüm 10 için, soru 15 de Bölüm 3, 4 ve 12 için gerekir.
 
 ## İspatlar ve bağıntılar
 

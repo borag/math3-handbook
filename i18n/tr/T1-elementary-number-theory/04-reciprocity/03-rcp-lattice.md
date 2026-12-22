@@ -9,7 +9,7 @@ reviewed_by: ""
 Eisenstein lemması, hem $\left(\frac{q}{p}\right)$ hem de $\left(\frac{p}{q}\right)$ değerini kafes noktası sayımlarından gelen birer işaret olarak yazar. İki sayım bir dikdörtgeni doldurur ve bu, yasayı ispatlar.
 
 ::: proposition prop:rcp-lattice-count (İki sayım bir dikdörtgeni doldurur)
-$p$ ve $q$ farklı tek asal sayılar olsun, $h = (p - 1)/2$ ve $k = (q - 1)/2$ olsun. O zaman şu eşitlik sağlanır:
+$p$ ve $q$ birbirinden farklı ve tek sayı olan asallar olsun, $h = (p - 1)/2$ ve $k = (q - 1)/2$ olsun. O zaman şu eşitlik sağlanır:
 $$
 \sum_{x=1}^{h} \left\lfloor \frac{qx}{p} \right\rfloor + \sum_{y=1}^{k} \left\lfloor \frac{py}{q} \right\rfloor = hk.
 $$
@@ -30,13 +30,13 @@ $p = 5$ ve $q = 7$ için dikdörtgen. $5y = 7x$ köşegeni, altındaki $(1, 1)$,
 Şimdi @thm:rcp-reciprocity teoremini ispatlayabiliriz.
 
 ::: proof (Karesel karşılıklılık yasasının ispatı)
-$p$ ve $q$ ikisi de tektir. Eisenstein lemması gereğince $\left(\frac{q}{p}\right) = (-1)^{T_1}$ ve $\left(\frac{p}{q}\right) = (-1)^{T_2}$ olur. Burada $T_1$ ve $T_2$, @prop:rcp-lattice-count önermesindeki iki toplamdır. Böylece şu eşitlik elde edilir:
+$p$ ve $q$ sayılarının ikisi de tek sayıdır. Eisenstein lemması gereğince $\left(\frac{q}{p}\right) = (-1)^{T_1}$ ve $\left(\frac{p}{q}\right) = (-1)^{T_2}$ olur. Burada $T_1$ ve $T_2$, @prop:rcp-lattice-count önermesindeki iki toplamdır. Böylece şu eşitlik elde edilir:
 $$
 \left(\frac{q}{p}\right) \left(\frac{p}{q}\right) = (-1)^{T_1 + T_2} = (-1)^{hk} = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}.
 $$
 :::
 
-İspatın tamamı üç adımdan oluşur: Gauss lemması (@thm:qres-gauss-lemma), Eisenstein lemması (@thm:rcp-eisenstein) ve dikdörtgenin sayımı. Her adım yalnızca kalanları ve pariteleri kullanır. İspat işareti de açıklar: işaret, bir dikdörtgendeki nokta sayısının paritesidir. Dikdörtgenin nokta sayısı ancak ve ancak $h$ ve $k$ kenarlarının ikisi de tek ise tektir.
+İspatın tamamı üç adımdan oluşur: Gauss lemması (@thm:qres-gauss-lemma), Eisenstein lemması (@thm:rcp-eisenstein) ve dikdörtgenin sayımı. Her adım yalnızca kalanları ve pariteleri kullanır. İspat işareti de açıklar: işaret, bir dikdörtgendeki nokta sayısının paritesidir. Dikdörtgenin nokta sayısı ancak ve ancak $h$ ve $k$ kenarlarının ikisi de tek sayı ise tek sayıdır.
 
 Gauss'un 1808 tarihli üçüncü ispatı aynı biçimde sayıyordu, ama resim kullanmıyordu. Eisenstein kafes noktalarını 1844'te, Berlin'de öğrenciyken yazdığı üç sayfalık bir notta çizdi [@eisenstein1844].
 

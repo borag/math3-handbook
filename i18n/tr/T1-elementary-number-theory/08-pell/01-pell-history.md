@@ -24,7 +24,7 @@ Daha sonra @fig:pell-sizes içindeki resim, en küçük çözümün büyüklüğ
 
 ## Uzun bir tarih
 
-@fig:pell-history içindeki resim ana olayları bir zaman çizgisi üzerine yerleştirir. Brahmagupta, 628 tarihli Brahmasphutasiddhanta adlı eserinde, $x^2 - d y^2 = k$ ve $x^2 - d y^2 = k'$ denklemlerinin iki çözümünü $kk'$ için bir çözümde nasıl bileştireceğini buldu [@oconnor2002pe]. Bu bileştirme ile çok sayıda durumu çözdü. Ayrıca $k = \pm 2$ ya da $\pm 4$ için bir çözüm bilindiğinde işi bitiren kuralları vardı. 1150'de II. Bhaskara, devirli yöntemi, yani chakravala yöntemini verdi ve $x^2 - 61y^2 = 1$ denklemini onunla çözdü [@oconnor2002pe]. Yöntemi güvenle kullandı; bu güven neredeyse kesinlikle deneyimden geliyordu, çünkü yöntemin her zaman sona erdiğine dair bir ispatı yoktu.
+@fig:pell-history içindeki resim ana olayları bir zaman çizgisi üzerine yerleştirir. Brahmagupta, 628 tarihli Brahmasphutasiddhanta adlı eserinde, $x^2 - d y^2 = k$ ve $x^2 - d y^2 = k'$ denklemlerinin birer çözümünü $kk'$ için bir çözümde nasıl bileştireceğini buldu [@oconnor2002pe]. Bu bileştirme ile çok sayıda durumu çözdü. Ayrıca $k = \pm 2$ ya da $\pm 4$ için bir çözüm bilindiğinde işi bitiren kuralları vardı. 1150'de II. Bhaskara, devirli yöntemi, yani chakravala yöntemini verdi ve $x^2 - 61y^2 = 1$ denklemini onunla çözdü [@oconnor2002pe]. Yöntemi güvenle kullandı; bu güven neredeyse kesinlikle deneyimden geliyordu, çünkü yöntemin her zaman sona erdiğine dair bir ispatı yoktu.
 
 ::: figure fig:pell-history {fig=t1-pell-history width=0.95}
 Pell denkleminin ölçeksiz bir zaman çizgisi. Brahmagupta, II. Bhaskara ve Fermat için tarihler [@oconnor2002pe] kaynağını izler. Diğerleri [@lenstra2002] kaynağını izler.

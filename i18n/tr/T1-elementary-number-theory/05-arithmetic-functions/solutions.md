@@ -55,7 +55,7 @@ $2025 = 3^4 \cdot 5^2$: $\tau = 5 \cdot 3 = 15$, $\sigma = 121 \cdot 31 = 3751$,
 :::
 
 ::: solution exr:arf-sigma-odd
-$\sigma$ çarpımsal olduğundan $\sigma(n)$, ancak ve ancak her $\sigma(p^a)$ çarpanı tek ise tektir. $\sigma(2^a) = 2^{a+1} - 1$ tektir. Tek $p$ için $\sigma(p^a)$, $a + 1$ tane tek terimin toplamıdır ve ancak ve ancak $a$ çift ise tektir. Demek ki $\sigma(n)$, ancak ve ancak $m$ tek olmak üzere $n = 2^b m^2$ ise tektir: $b$ çiftse bir kare, $b$ tekse bir karenin iki katı.
+$\sigma$ çarpımsal olduğundan $\sigma(n)$, ancak ve ancak her $\sigma(p^a)$ çarpanı tek sayı ise tek sayıdır. $\sigma(2^a) = 2^{a+1} - 1$ tek sayıdır. Tek sayı olan $p$ için $\sigma(p^a)$, her biri tek sayı olan $a + 1$ terimin toplamıdır ve ancak ve ancak $a$ çift ise tek sayıdır. Demek ki $\sigma(n)$, ancak ve ancak $m$ tek sayı olmak üzere $n = 2^b m^2$ ise tek sayıdır: $b$ çift sayıysa bir kare, $b$ tek sayıysa bir karenin iki katı.
 :::
 
 ::: solution exr:arf-convolution-12
@@ -63,7 +63,7 @@ $(\mu * \tau)(12)$ için $d = 1, 2, 3, 4, 6, 12$ olduğunda $\mu(d) \tau(12/d)$ 
 :::
 
 ::: solution exr:arf-amicable
-$k \geq 2$ olduğundan $p$ ve $q$ asalları tektir ve $r$'den farklıdır, bu yüzden @prop:arf-tau-sigma-formulas önermesindeki formüller uygulanır. $p + 1 = 3 \cdot 2^{k-1}$, $q + 1 = 3 \cdot 2^k$ ve $r + 1 = 9 \cdot 2^{2k-1}$ olduğundan şu bulunur:
+$k \geq 2$ olduğundan $p$ ve $q$ asalları tek sayıdır ve $r$'den farklıdır, bu yüzden @prop:arf-tau-sigma-formulas önermesindeki formüller uygulanır. $p + 1 = 3 \cdot 2^{k-1}$, $q + 1 = 3 \cdot 2^k$ ve $r + 1 = 9 \cdot 2^{2k-1}$ olduğundan şu bulunur:
 $$
 \sigma(2^k p q) = (2^{k+1} - 1) \cdot 9 \cdot 2^{2k-1} = \sigma(2^k r) .
 $$
@@ -81,7 +81,7 @@ Tersine, $f * \mu f = \varepsilon$ ise $p^a$ noktasında yalnızca iki terim kal
 :::
 
 ::: solution exr:arf-liouville-sum
-Toplam, çarpımsal bir fonksiyon olan $(\lambda * \mathbf{1})(n)$'dir. $p^a$ noktasında $1 - 1 + 1 - \dots + (-1)^a$ olur, bu da çift $a$ için 1, tek $a$ için 0'dır. Demek ki çarpım, $n$'deki her üs çift olduğunda, yani $n$ bir kare olduğunda 1, aksi halde 0 olur.
+Toplam, çarpımsal bir fonksiyon olan $(\lambda * \mathbf{1})(n)$'dir. $p^a$ noktasında $1 - 1 + 1 - \dots + (-1)^a$ olur, bu da $a$ çift sayıysa 1, tek sayıysa 0'dır. Demek ki çarpım, $n$'deki her üs çift olduğunda, yani $n$ bir kare olduğunda 1, aksi halde 0 olur.
 :::
 
 ::: solution exr:arf-tau-bound
@@ -98,7 +98,7 @@ $\tau(n)/n^{1/3}$, $n$ içindeki $p^a$'lar üzerinden $(a + 1)/p^{a/3}$ çarpım
 :::
 
 ::: solution exr:arf-mu-floor
-$\lfloor x/n \rfloor$ terimi, $nm \leq x$ olan $m \geq 1$ sayısını sayar. $(n, m)$ ikililerini $k = nm$ çarpımına göre gruplayınca şu bulunur:
+$\lfloor x/n \rfloor$ terimi, $nm \leq x$ olan $m \geq 1$ sayılarını sayar. $(n, m)$ ikililerini $k = nm$ çarpımına göre gruplayınca şu bulunur:
 $$
 \sum_{n \leq x} \mu(n) \Big\lfloor \frac{x}{n} \Big\rfloor = \sum_{k \leq x} \sum_{n \mid k} \mu(n) = \sum_{k \leq x} \varepsilon(k) = 1 .
 $$
@@ -117,7 +117,7 @@ burada $p/(p - 1) \leq 2$ kullanıldı. Demek ki $n N_p(n) > p^n - 2p^{n/2} = p^
 
 ::: solution exr:arf-odd-perfect
 1. $\sigma(p^a)/p^a = (p^{a+1} - 1)/(p^a (p - 1)) < p/(p - 1)$ olur ve $\sigma(n)/n$ çarpımsaldır.
-2. $p/(p - 1)$, $p$ arttıkça azalır. En çok iki tek asal ile $\sigma(n)/n < \frac{3}{2} \cdot \frac{5}{4} = \frac{15}{8} < 2$ olur.
+2. $p/(p - 1)$, $p$ arttıkça azalır. Tek sayı olan en çok iki asal ile $\sigma(n)/n < \frac{3}{2} \cdot \frac{5}{4} = \frac{15}{8} < 2$ olur.
 3. $p \geq 5$ ise çarpım en çok $\frac{5}{4} \cdot \frac{7}{6} \cdot \frac{11}{10} = \frac{385}{240} < 2$ olur. Demek ki $p = 3$. $q \geq 7$ ise çarpım en çok $\frac{3}{2} \cdot \frac{7}{6} \cdot \frac{11}{10} = \frac{231}{120} < 2$ olur. Demek ki $q = 5$. Sonra $\frac{15}{8} \cdot \frac{r}{r - 1} > 2$ eşitsizliği $15r > 16r - 16$ verir, yani $r < 16$ olur ve $r$, 7, 11 ya da 13'tür.
 :::
 
@@ -141,5 +141,5 @@ $\pm 2t\sqrt{x}$ terimleri birbirini götürür. Şimdi $|E_2| + t^2 < 3$, $|E_1
 :::
 
 ::: solution exr:arf-abundant-compute
-Bir diziyi @alg:arf-sieve ile ya da her $d$'yi katlarına ekleyerek $\sigma(n)$ değerleriyle doldurun ve $\sigma(n) > 2n$ olan $n$'leri tutun. $k = 2, \dots, 5$ için $10^k$'nın altındaki bol sayıların sayısı $21$, $245$, $2487$ ve $24\,794$'tür, dolayısıyla oran $0.248$ civarına yerleşir. Tek olanlar 945, 1575, 2205 ile başlar.
+Bir diziyi @alg:arf-sieve ile ya da her $d$'yi katlarına ekleyerek $\sigma(n)$ değerleriyle doldurun ve $\sigma(n) > 2n$ olan $n$'leri tutun. $k = 2, \dots, 5$ için $10^k$'nin altındaki bol sayıların sayısı $21$, $245$, $2487$ ve $24\,794$'tür, dolayısıyla oran $0.248$ civarına yerleşir. Tek sayı olanlar 945, 1575, 2205 ile başlar.
 :::

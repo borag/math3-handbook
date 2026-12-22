@@ -39,7 +39,7 @@ $p$, $p = a^2 + b^2 = c^2 + d^2$ eşitliğini sağlayan bir asal olsun. $\{a^2, 
 :::
 
 ::: exercise exr:sqs-x2-2y2 {level=3}
-Bir tek asal $p$'nin, ancak ve ancak $p \equiv 1$ ya da $3 \pmod 8$ ise $x^2 + 2y^2$ biçiminde olduğunu ispatlayın. $\left(\frac{-2}{p}\right)$ için @thm:qres-supplements teoremini kullanın ve @thm:sqs-two-squares-prime teoreminin Thue lemmasıyla yapılan ispatını izleyin.
+Tek sayı olan bir $p$ asalının, ancak ve ancak $p \equiv 1$ ya da $3 \pmod 8$ ise $x^2 + 2y^2$ biçiminde olduğunu ispatlayın. $\left(\frac{-2}{p}\right)$ için @thm:qres-supplements teoremini kullanın ve @thm:sqs-two-squares-prime teoreminin Thue lemmasıyla yapılan ispatını izleyin.
 :::
 
 ::: exercise exr:sqs-sqrt-minus-5 {level=3}

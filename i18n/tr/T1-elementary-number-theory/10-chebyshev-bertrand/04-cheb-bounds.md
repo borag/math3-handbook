@@ -13,14 +13,14 @@ Her $n \geq 1$ için $n\# < 4^n$. Denk olarak, her gerçek $x \geq 1$ için $\th
 :::
 
 ::: proof
-$n$ üzerinden tümevarım uygulayın. $n = 1$ ve $n = 2$ için $1 < 4$ ve $2 < 16$ olur. Şimdi $n \geq 3$ olsun. $n$ çift ise $n$ asal değildir ve $n\# = (n - 1)\# < 4^{n - 1} < 4^n$ olur. $n = 2m + 1$ tek ise, $m + 1 < p \leq 2m + 1$ koşulunu sağlayan her $p$ asalı $(2m + 1)!$'i böler ama $m!\,(m + 1)!$'i bölmez. Bu yüzden bu asalların çarpımı şunu böler:
+$n$ üzerinden tümevarım uygulayın. $n = 1$ ve $n = 2$ için $1 < 4$ ve $2 < 16$ olur. Şimdi $n \geq 3$ olsun. $n$ çift ise $n$ asal değildir ve $n\# = (n - 1)\# < 4^{n - 1} < 4^n$ olur. $n = 2m + 1$ tek sayı ise, $m + 1 < p \leq 2m + 1$ koşulunu sağlayan her $p$ asalı $(2m + 1)!$'i böler ama $m!\,(m + 1)!$'i bölmez. Bu yüzden bu asalların çarpımı şunu böler:
 $$
 M = \binom{2m + 1}{m} = \frac{(2m + 1)!}{m!\,(m + 1)!} .
 $$
 $2m + 1$. satırın eşit iki terimi $\binom{2m + 1}{m}$ ve $\binom{2m + 1}{m + 1}$ terimlerinin toplamı en çok $2^{2m + 1}$'dir, dolayısıyla $M \leq 4^m$ olur. Tümevarım hipotezi gereğince $(m + 1)\# < 4^{m + 1}$ olur. Böylece $n\# \leq (m + 1)\#\, M < 4^{m + 1} 4^m = 4^n$. Gerçek $x$ için bunu $n = \lfloor x \rfloor$ ile uygulayın.
 :::
 
-@fig:cheb-primorial içindeki resim, $\theta(n)$'yi bu sınırla karşılaştırıyor. Sınır yaklaşık $\log 4 = 1.386$ çarpanı kadar büyüktür. $n \leq 1000$ için $\theta(n)/n$'nin en büyük değeri, $n = 887$'de $0.970$'tir.
+@fig:cheb-primorial içindeki resim, $\theta(n)$'yi bu sınırla karşılaştırıyor. Sınır, $\theta(n)$'nin yaklaşık $\log 4 = 1.386$ katıdır. $n \leq 1000$ için $\theta(n)/n$'nin en büyük değeri, $n = 887$'de $0.970$'tir.
 
 ::: figure fig:cheb-primorial {fig=t1-cheb-primorial width=0.85}
 $n \leq 1000$ için $\theta(n)$ fonksiyonu (basamaklı çizgi), $y = n$ doğrusu (kesikli) ve @prop:cheb-primorial önermesindeki $y = n \log 4$ sınırı.
@@ -42,7 +42,7 @@ Alt sınır. $m \geq 1$ için $N = \binom{2m}{m}$ olsun. @prop:cheb-central-prim
 $$
 \pi(2m) \geq \frac{\log N}{\log 2m} \geq \frac{2m \log 2 - \log 2m}{\log 2m} \geq \frac{m \log 2}{\log 2m} ,
 $$
-burada son adım $2^m \geq 2m$ eşitsizliğini kullanır. Bu, çift $n = 2m$ için istenen sonuçtur. Tek $n = 2m + 1$ için $\pi(n) \geq \pi(2m)$ ve $\log 2m < \log n$ olur. Bu yüzden $(2m \log 2 - \log 2m) \geq (m + 1/2) \log 2$ olması yeterlidir. Bu, $2^m/(2m) \geq \sqrt 2$ demektir ve $m \geq 4$ için doğrudur. $n \leq 7$ olan tek sayılarda $\pi(3) = 2$, $\pi(5) = 3$ ve $\pi(7) = 4$ olur ve hepsi sınırın üstündedir.
+burada son adım $2^m \geq 2m$ eşitsizliğini kullanır. Bu, çift $n = 2m$ için istenen sonuçtur. Tek sayı olan $n = 2m + 1$ için $\pi(n) \geq \pi(2m)$ ve $\log 2m < \log n$ olur. Bu yüzden $(2m \log 2 - \log 2m) \geq (m + 1/2) \log 2$ olması yeterlidir. Bu, $2^m/(2m) \geq \sqrt 2$ demektir ve $m \geq 4$ için doğrudur. $n \leq 7$ olan tek sayılarda $\pi(3) = 2$, $\pi(5) = 3$ ve $\pi(7) = 4$ olur ve hepsi sınırın üstündedir.
 
 Üst sınır. $\sqrt n$'e kadar olan asalların sayısı en çok $\sqrt n$'dir. $\sqrt n < p \leq n$ olan her $p$ asalı için $\log p > \frac12 \log n$ olur, bu yüzden bu asalların sayısı $2\theta(n)/\log n$'den azdır. @prop:cheb-primorial önermesiyle şunu elde ederiz:
 $$

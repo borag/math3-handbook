@@ -40,6 +40,6 @@ Değerler $k = 1$ için $0.415$, $k = 2$ için $0.170$ ve $k = 3$ için $0.093$'
 
 ::: check chk:cfr-famous
 1. $e$ sayısının yakınsayanlarını açılımdan başlayarak $\frac{87}{32}$'ye kadar hesaplayın.
-2. $e$ sayısının açılımı, $e$'nin hepsi birden 0 olmayan $A, B, C$ tam sayıları için $A x^2 + B x + C$ polinomunun bir kökü olmadığını neden gösterir?
+2. $e$ sayısının açılımı, $e$'nin en az biri 0'dan farklı olan $A, B, C$ tam sayıları için $A x^2 + B x + C$ polinomunun bir kökü olmadığını neden gösterir?
 3. $k = 1, 2, 3$ için Gauss-Kuzmin değerlerinin toplamının $\log_2 \frac{8}{5}$ olduğunu kontrol edin.
 :::

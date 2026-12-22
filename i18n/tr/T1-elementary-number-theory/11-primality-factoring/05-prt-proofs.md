@@ -47,7 +47,7 @@ Pépin bu testi 1877'de verdi [@pepin1877]. Test, $F_n$ modülünde $2^n - 1$ ka
 @prop:arf-mersenne-prime-exponent gereğince $M_p = 2^p - 1$ yalnızca $p$ asal olduğunda asal olabilir. Burada $M_p + 1$ sayısı 2'nin bir kuvvetidir ve Lucas'ın, Lehmer'in 1930'da son biçimini verdiği bir testi bunu kullanır [@lucas1878; @lehmer1930].
 
 ::: theorem thm:prt-lucas-lehmer (Lucas-Lehmer testi)
-$p$ bir tek asal olsun. $s_0 = 4$ ve $k \geq 0$ için $s_{k+1} = s_k^2 - 2$ olsun. O zaman ancak ve ancak $M_p \mid s_{p-2}$ ise $M_p$ asaldır.
+$p$ tek sayı olan bir asal olsun. $s_0 = 4$ ve $k \geq 0$ için $s_{k+1} = s_k^2 - 2$ olsun. O zaman ancak ve ancak $M_p \mid s_{p-2}$ ise $M_p$ asaldır.
 :::
 
 ::: proof
@@ -55,7 +55,7 @@ $M_p \mid s_{p-2}$ koşulunun $M = M_p$ sayısını asal yaptığını ispatlıy
 $$
 \big(\omega^{2^k} + \bar\omega^{2^k}\big)^2 - 2 = \omega^{2^{k+1}} + \bar\omega^{2^{k+1}} + 2(\omega \bar\omega)^{2^k} - 2 .
 $$
-$M$ sayısının bileşik olduğunu varsayalım ve $q$ onun en küçük asal çarpanı olsun, böylece $q^2 \leq M$ olur ve $q$ tektir. $X$, $a, b \in \mathbb{Z}_q$ için $a + b\sqrt 3$ elemanlarının kümesi olsun ve çarpma $(\sqrt 3)^2 = 3$ kuralıyla yapılsın. Bu, $q^2$ elemanlı bir halkadır, dolayısıyla elemanlarından en çok $q^2 - 1$ tanesi tersinirdir. $q \mid s_{p-2}$ olduğundan $X$ içinde
+$M$ sayısının bileşik olduğunu varsayalım ve $q$ onun en küçük asal çarpanı olsun, böylece $q^2 \leq M$ olur ve $q$ tek sayıdır. $X$, $a, b \in \mathbb{Z}_q$ için $a + b\sqrt 3$ elemanlarının kümesi olsun ve çarpma $(\sqrt 3)^2 = 3$ kuralıyla yapılsın. Bu, $q^2$ elemanlı bir halkadır, dolayısıyla elemanlarından en çok $q^2 - 1$ tanesi tersinirdir. $q \mid s_{p-2}$ olduğundan $X$ içinde
 $$
 \omega^{2^{p-2}} = -\bar\omega^{2^{p-2}}, \qquad \text{yani} \qquad \omega^{2^{p-1}} = -(\omega \bar\omega)^{2^{p-2}} = -1 .
 $$
@@ -63,7 +63,7 @@ Yani $\omega$, $X$ içinde $\omega^{2^p} = 1$ ve $\omega^{2^{p-1}} \neq 1$ olan 
 :::
 
 ::: algorithm alg:prt-lucas-lehmer (Lucas-Lehmer testi)
-1. girdi: bir tek asal $p$; $M = 2^p - 1$ ve $s = 4$ olsun
+1. girdi: tek sayı olan bir $p$ asalı; $M = 2^p - 1$ ve $s = 4$ olsun
 2. $p - 2$ kez tekrarlayın: $s$ yerine $(s^2 - 2) \bmod M$ yazın
 3. $s = 0$ ise “asal”, değilse “bileşik” döndürün
 :::

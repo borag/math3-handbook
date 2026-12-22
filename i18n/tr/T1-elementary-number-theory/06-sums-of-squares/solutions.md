@@ -59,17 +59,17 @@ $n = (a/c)^2 + (b/c)^2$ yazın; burada $a, b$ tam sayı ve $c \geq 1$. O zaman $
 :::
 
 ::: solution exr:sqs-hypotenuse
-$p = x^2 + y^2$ yazın. O zaman $p^2 = (x^2 - y^2)^2 + (2xy)^2$ olur ve iki terim de sıfırdan farklıdır, çünkü $p$ tek ve asaldır, bu yüzden $x \neq \pm y$ ve $xy \neq 0$ olur. $13 = 3^2 + 2^2$ için üçgen $5, 12, 13$'tür. $29 = 5^2 + 2^2$ için $21, 20, 29$'dur. 7 için bir üçgen, $a, b > 0$ olmak üzere $49 = a^2 + b^2$ verirdi. @lem:sqs-divides-both gereğince $7 \mid a$ ve $7 \mid b$ olur, bu yüzden bunlardan biri 0 olur. Yani böyle bir üçgen yoktur.
+$p = x^2 + y^2$ yazın. O zaman $p^2 = (x^2 - y^2)^2 + (2xy)^2$ olur ve iki terim de sıfırdan farklıdır, çünkü $p$ tek sayı olan bir asaldır, bu yüzden $x \neq \pm y$ ve $xy \neq 0$ olur. $13 = 3^2 + 2^2$ için üçgen $5, 12, 13$'tür. $29 = 5^2 + 2^2$ için $21, 20, 29$'dur. 7 için bir üçgen, $a, b > 0$ olmak üzere $49 = a^2 + b^2$ verirdi. @lem:sqs-divides-both gereğince $7 \mid a$ ve $7 \mid b$ olur, bu yüzden bunlardan biri 0 olur. Yani böyle bir üçgen yoktur.
 :::
 
 ::: solution exr:sqs-uniqueness
-$p = 2$ için iddia açıktır, o hâlde $p$ tek olsun. Birinci ispat: $a + bi$ ve $c + di$'nin normu $p$ asalıdır, bu yüzden ikisi de Gauss asalıdır. $(a + bi)(a - bi) = (c + di)(c - di)$ eşitliğinden ve tek türlü çarpanlara ayırmadan, $c + di$, $a + bi$ ya da $a - bi$'nin tersinir bir elemanla çarpımıdır. $\pm 1$ ve $\pm i$ ile çarpmak yalnızca işaretleri değiştirir ve iki kısmın yerini değiştirir, bu yüzden $\{c^2, d^2\} = \{a^2, b^2\}$ olur.
+$p = 2$ için iddia açıktır, o hâlde $p$ tek sayı olsun. Birinci ispat: $a + bi$ ve $c + di$'nin normu $p$ asalıdır, bu yüzden ikisi de Gauss asalıdır. $(a + bi)(a - bi) = (c + di)(c - di)$ eşitliğinden ve tek türlü çarpanlara ayırmadan, $c + di$, $a + bi$ ya da $a - bi$'nin tersinir bir elemanla çarpımıdır. $\pm 1$ ve $\pm i$ ile çarpmak yalnızca işaretleri değiştirir ve iki kısmın yerini değiştirir, bu yüzden $\{c^2, d^2\} = \{a^2, b^2\}$ olur.
 
 İkinci ispat: $p$ modülünde $b^2 \equiv -a^2$ ve $d^2 \equiv -c^2$ olur, bu yüzden $(ac + bd)(ac - bd) = a^2 c^2 - b^2 d^2 \equiv a^2 c^2 - a^2 c^2 = 0$ olur. @prop:sqs-brahmagupta özdeşliğinden $p^2 = (ac + bd)^2 + (ad - bc)^2 = (ac - bd)^2 + (ad + bc)^2$ elde edilir. $p \mid ac + bd$ olduğunu varsayalım. $|ac + bd| \leq p$ olduğundan ya $ac + bd = \pm p$ ve $ad = bc$ olur ya da $ac + bd = 0$ olur. $(a, b)$ ve $(c, d)$ vektörleri aynı uzunluktadır, bu yüzden birinci durumda $(c, d) = \pm (a, b)$, ikincide $(c, d) = \pm (-b, a)$ olur. $p \mid ac - bd$ durumu, $d$ yerine $-d$ konarak aynı biçimde çözülür. Böylece $p$'nin $(\pm a, \pm b)$ ve $(\pm b, \pm a)$ olmak üzere 8 gösterimi vardır ve başka gösterimi yoktur. $a \neq \pm b$ ve $ab \neq 0$ olduğundan bunlar birbirinden farklıdır.
 :::
 
 ::: solution exr:sqs-x2-2y2
-$p = x^2 + 2y^2$ tek ise $x$ tektir ve $x^2 \equiv 1 \pmod 8$ olur, oysa $2y^2$, 8 modülünde $0$ ya da $2$'dir. Yani $p \equiv 1$ ya da $3 \pmod 8$ olur. Tersine, bu $p$'ler için tamamlayıcı yasalar $\left(\frac{-2}{p}\right) = \left(\frac{-1}{p}\right)\left(\frac{2}{p}\right) = 1$ verir. $a^2 \equiv -2$ olacak biçimde bir $a$ seçin ve Thue lemmasını uygulayın: $0 < |x|, |y| < \sqrt p$ olmak üzere $ax \equiv y$ olur. O zaman $y^2 + 2x^2 \equiv (a^2 + 2) x^2 \equiv 0 \pmod p$ ve $0 < y^2 + 2x^2 < 3p$ olur. Bu toplam $p$'ye eşitse işimiz biter. $2p$'ye eşitse $y$ çifttir, $y = 2y'$ ve $p = x^2 + 2y'^2$ olur.
+$p = x^2 + 2y^2$ tek sayı ise $x$ tek sayıdır ve $x^2 \equiv 1 \pmod 8$ olur, oysa $2y^2$, 8 modülünde $0$ ya da $2$'dir. Yani $p \equiv 1$ ya da $3 \pmod 8$ olur. Tersine, bu $p$'ler için tamamlayıcı yasalar $\left(\frac{-2}{p}\right) = \left(\frac{-1}{p}\right)\left(\frac{2}{p}\right) = 1$ verir. $a^2 \equiv -2$ olacak biçimde bir $a$ seçin ve Thue lemmasını uygulayın: $0 < |x|, |y| < \sqrt p$ olmak üzere $ax \equiv y$ olur. O zaman $y^2 + 2x^2 \equiv (a^2 + 2) x^2 \equiv 0 \pmod p$ ve $0 < y^2 + 2x^2 < 3p$ olur. Bu toplam $p$'ye eşitse işimiz biter. $2p$'ye eşitse $y$ çifttir, $y = 2y'$ ve $p = x^2 + 2y'^2$ olur.
 :::
 
 ::: solution exr:sqs-sqrt-minus-5
@@ -77,7 +77,7 @@ Norm, $\mathbb{Z}[i]$'de olduğu gibi çarpımsaldır. Normlar $N(2) = 4$, $N(3)
 :::
 
 ::: solution exr:sqs-descent
-Daha fazlasını ispatlarız: her $k \geq 1$ için $x^2 + y^2 + z^2 = 2^k xyz$ denkleminin bir çözümünde $x, y, z$'nin hepsi çifttir. Sağ taraf çifttir, bu yüzden $x, y, z$'den çift sayıda tanesi tektir. İkisi tek ise sol taraf 4 modülünde $2$'dir, oysa üçüncü sayı çift olduğundan sağ taraf $2^{k+1} \geq 4$'e bölünür. Demek ki üçü de çifttir ve $(x/2, y/2, z/2)$, $2^k$ yerine $2^{k+1}$ yazılmış denklemi sağlar. Tümevarımla, her $m$ için $2^m$, $x, y, z$'yi böler, bu yüzden $x = y = z = 0$ olur.
+Daha fazlasını ispatlarız: her $k \geq 1$ için $x^2 + y^2 + z^2 = 2^k xyz$ denkleminin bir çözümünde $x, y, z$'nin hepsi çifttir. Sağ taraf çifttir, bu yüzden $x, y, z$ arasında çift sayıda tek sayı vardır. İkisi tek sayı ise sol taraf 4 modülünde $2$'dir, oysa üçüncü sayı çift olduğundan sağ taraf $2^{k+1} \geq 4$'e bölünür. Demek ki üçü de çifttir ve $(x/2, y/2, z/2)$, $2^k$ yerine $2^{k+1}$ yazılmış denklemi sağlar. Tümevarımla, her $m$ için $2^m$, $x, y, z$'yi böler, bu yüzden $x = y = z = 0$ olur.
 :::
 
 ::: solution exr:sqs-zagier

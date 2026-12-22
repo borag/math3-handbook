@@ -69,15 +69,15 @@ $x = 10^3$, $10^6$ ve $10^9$ için $x/\log x$ değerleri $145$, $72\,382$ ve $48
 :::
 
 ::: solution exr:cheb-kummer-rows
-@prop:cheb-kummer gereğince, $k + (n - k)$ toplamında 2 tabanında elde yoksa $\binom{n}{k}$ tektir. Bu, ancak ve ancak $k$'nin ikili gösteriminde 1 olan basamaklar $n$'nin 1 olan basamakları arasında ise gerçekleşir ve o zaman $n - k$ öbürlerini taşır. Yani tek elemanlar, $n$'nin 1 olan $s_2(n)$ basamağının alt kümelerine karşılık gelir ve bunlar $2^{s_2(n)}$ tanedir. Bütün elemanlar ancak ve ancak $2^{s_2(n)} = n + 1$, yani $n = 2^m - 1$ ise tektir. $30 = 11110_2$ satırında 16 tek eleman, $31 = 11111_2$ satırında 32 tek eleman vardır.
+@prop:cheb-kummer gereğince, $k + (n - k)$ toplamında 2 tabanında elde yoksa $\binom{n}{k}$ tek sayıdır. Bu, ancak ve ancak $k$'nin ikili gösteriminde 1 olan basamaklar $n$'nin 1 olan basamakları arasında ise gerçekleşir ve o zaman $n - k$ öbürlerini taşır. Yani tek sayı olan elemanlar, $n$'nin 1 olan $s_2(n)$ basamağının alt kümelerine karşılık gelir ve bunlar $2^{s_2(n)}$ tanedir. Bütün elemanlar ancak ve ancak $2^{s_2(n)} = n + 1$, yani $n = 2^m - 1$ ise tek sayıdır. $30 = 11110_2$ satırında 16 eleman, $31 = 11111_2$ satırında 32 eleman tek sayıdır.
 :::
 
 ::: solution exr:cheb-central-lower
-$n = 1$ için iki taraf da 2'dir. Ardışık terimlerin oranı $\binom{2n + 2}{n + 1}/\binom{2n}{n} = (2n + 1)(2n + 2)/(n + 1)^2 = 2(2n + 1)/(n + 1)$'dir. Bunun en az $4\sqrt n/\sqrt{n + 1}$ olması yeter, yani $(2n + 1)^2 \geq 4n(n + 1)$, bu da $1 \geq 0$ demektir. Sınır, $4^n/(2n)$ sınırından $\sqrt n$ çarpanı kadar daha iyidir.
+$n = 1$ için iki taraf da 2'dir. Ardışık terimlerin oranı $\binom{2n + 2}{n + 1}/\binom{2n}{n} = (2n + 1)(2n + 2)/(n + 1)^2 = 2(2n + 1)/(n + 1)$'dir. Bunun en az $4\sqrt n/\sqrt{n + 1}$ olması yeter, yani $(2n + 1)^2 \geq 4n(n + 1)$, bu da $1 \geq 0$ demektir. Sınır, $4^n/(2n)$ sınırının $\sqrt n$ katıdır, yani ondan daha iyidir.
 :::
 
 ::: solution exr:cheb-lcm
-$\operatorname{lcm}(1, \dots, n)$ içindeki $p$'nin üssü, $p^k \leq n$ olan en büyük $k$'dir; bu da $p^k \leq n$ olan $k \geq 1$ sayısıdır. Yani $\log \operatorname{lcm}(1, \dots, n) = \sum_p \sum_{p^k \leq n} \log p = \psi(n)$. @prop:cheb-central-primes önermesinin 1. maddesi gereğince $N = \binom{2n}{n}$ için $p^{v_p(N)} \leq 2n$ olur, bu yüzden $v_p(N)$ en çok $\operatorname{lcm}(1, \dots, 2n)$ içindeki $p$'nin üssü kadardır. Dolayısıyla $N$ onu böler ve @prop:cheb-central-bounds önermesi gereğince $\psi(2n) \geq \log N \geq n \log 4 - \log 2n$ olur.
+$p$'nin $\operatorname{lcm}(1, \dots, n)$ içindeki üssü, $p^k \leq n$ olan en büyük $k$'dir; bu da $p^k \leq n$ olan $k \geq 1$ tam sayılarının adedidir. Yani $\log \operatorname{lcm}(1, \dots, n) = \sum_p \sum_{p^k \leq n} \log p = \psi(n)$. @prop:cheb-central-primes önermesinin 1. maddesi gereğince $N = \binom{2n}{n}$ için $p^{v_p(N)} \leq 2n$ olur, bu yüzden $v_p(N)$ en çok $p$'nin $\operatorname{lcm}(1, \dots, 2n)$ içindeki üssü kadardır. Dolayısıyla $N$ onu böler ve @prop:cheb-central-bounds önermesi gereğince $\psi(2n) \geq \log N \geq n \log 4 - \log 2n$ olur.
 :::
 
 ::: solution exr:cheb-theta-pi
@@ -93,11 +93,11 @@ $p = p_k$ yazın, yani $\pi(p) = k$. @thm:cheb-bounds teoremindeki üst sınır 
 :::
 
 ::: solution exr:cheb-factorial-square
-$m \geq 1$ olmak üzere $n = 2m$ ya da $n = 2m + 1$ yazın. @thm:cheb-bertrand teoremi gereğince $m < p \leq 2m \leq n$ olan bir $p$ asalı vardır. Bu durumda $p \geq m + 1 > n/2$, yani $2p > n$ ve $v_p(n!) = 1$. 1 üssü tektir, bu yüzden $n!$ bir tam kare değildir.
+$m \geq 1$ olmak üzere $n = 2m$ ya da $n = 2m + 1$ yazın. @thm:cheb-bertrand teoremi gereğince $m < p \leq 2m \leq n$ olan bir $p$ asalı vardır. Bu durumda $p \geq m + 1 > n/2$, yani $2p > n$ ve $v_p(n!) = 1$. 1 üssü tek sayıdır, bu yüzden $n!$ bir tam kare değildir.
 :::
 
 ::: solution exr:cheb-harmonic-integer
-@exr:cheb-factorial-square çözümündeki gibi, $n/2 < p \leq n$ olan bir $p$ asalı vardır. $n$'ye kadar $p$'nin tek katı odur. $L = \operatorname{lcm}(1, \dots, n)$ olsun, yani $v_p(L) = 1$. $L \cdot H(n) = \sum_{k \leq n} L/k$ toplamında $k \neq p$ olan her terim $p$'nin katıdır, $L/p$ terimi ise değildir. Yani $p \nmid L \cdot H(n)$. $H(n)$ bir tam sayı olsaydı, $L \cdot H(n)$ sayısı $L$'nin katı, dolayısıyla $p$'nin katı olurdu.
+@exr:cheb-factorial-square çözümündeki gibi, $n/2 < p \leq n$ olan bir $p$ asalı vardır. $n$'ye kadar $p$'nin ondan başka katı yoktur. $L = \operatorname{lcm}(1, \dots, n)$ olsun, yani $v_p(L) = 1$. $L \cdot H(n) = \sum_{k \leq n} L/k$ toplamında $k \neq p$ olan her terim $p$'nin katıdır, $L/p$ terimi ise değildir. Yani $p \nmid L \cdot H(n)$. $H(n)$ bir tam sayı olsaydı, $L \cdot H(n)$ sayısı $L$'nin katı, dolayısıyla $p$'nin katı olurdu.
 :::
 
 ::: solution exr:cheb-erdos-reciprocals
@@ -109,11 +109,11 @@ $\Phi_8 = x^4 + 1$, $\Phi_9 = x^6 + x^3 + 1$, $\Phi_{10} = x^4 - x^3 + x^2 - x +
 :::
 
 ::: solution exr:cheb-run-proof
-$n = 4$ için $P = 4$ olur ve $\Phi_4(4) = 17$. $\{17\}$ listesiyle $P = 68$ ve $\Phi_4(68) = 4625 = 5^3 \cdot 37$. 5 ve 37 ikisi de $\equiv 1 \pmod 4$ ve yenidir. $n = 3$ için $\Phi_3(3) = 13$. $n = 5$ için $\Phi_5(5) = 781 = 11 \cdot 71$ ve ikisi de $\equiv 1 \pmod 5$'tir.
+$n = 4$ için $P = 4$ olur ve $\Phi_4(4) = 17$. $\{17\}$ listesiyle $P = 68$ ve $\Phi_4(68) = 4625 = 5^3 \cdot 37$. 5 ile 37'nin ikisi de $\equiv 1 \pmod 4$'tür ve yenidir. $n = 3$ için $\Phi_3(3) = 13$. $n = 5$ için $\Phi_5(5) = 781 = 11 \cdot 71$ ve ikisi de $\equiv 1 \pmod 5$'tir.
 :::
 
 ::: solution exr:cheb-five-mod-six
-$p_1, \dots, p_r$ sayıları $\equiv 5 \pmod 6$ olan asallar olsun ve $N = 6 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 5 \pmod 6$, yani $N$ tektir ve 3'ün katı değildir. $N$'nin her asal çarpanı $\equiv 1$ ya da $5 \pmod 6$'dır. Hepsi $\equiv 1$ olsaydı $N \equiv 1$ olurdu. Yani bir $q \equiv 5 \pmod 6$ asal çarpanı vardır ve $N \equiv -1 \pmod{p_i}$ olduğundan $q \neq p_i$. $1 \pmod 6$ sınıfında ise $\equiv 1 \pmod 6$ olan bir sayı, $25 = 5 \cdot 5$ örneğindeki gibi $\equiv 5 \pmod 6$ asalların çarpımı olabilir, bu yüzden istenen sınıftan bir çarpan zorunlu olmaz.
+$p_1, \dots, p_r$ sayıları $\equiv 5 \pmod 6$ olan asallar olsun ve $N = 6 p_1 \cdots p_r - 1$ olsun. O zaman $N \equiv 5 \pmod 6$, yani $N$ tek sayıdır ve 3'ün katı değildir. $N$'nin her asal çarpanı $\equiv 1$ ya da $5 \pmod 6$'dır. Hepsi $\equiv 1$ olsaydı $N \equiv 1$ olurdu. Yani bir $q \equiv 5 \pmod 6$ asal çarpanı vardır ve $N \equiv -1 \pmod{p_i}$ olduğundan $q \neq p_i$. $1 \pmod 6$ sınıfında ise $\equiv 1 \pmod 6$ olan bir sayı, $25 = 5 \cdot 5$ örneğindeki gibi $\equiv 5 \pmod 6$ olan asalların çarpımı olabilir, bu yüzden istenen sınıftan bir çarpan zorunlu olmaz.
 :::
 
 ::: solution exr:cheb-chebyshev-source

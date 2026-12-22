@@ -15,7 +15,7 @@ $n \geq 2$ olsun. $n$ modülündeki her $a$ tersinir elemanı için $a^e \equiv 
 Çoğu kitap $\lambda(n)$ yazar. Bu cilt $\lambda_C(n)$ yazar, çünkü Bölüm 5, $\lambda(n)$'yi Liouville fonksiyonu için kullanır. @prop:ord-divides gereğince, ancak ve ancak her mertebe $e$'yi bölüyorsa her tersinir eleman için $a^e \equiv 1$ olur. Böylece $\lambda_C(n)$, tersinir elemanların mertebelerinin en küçük ortak katıdır ve $\varphi(n)$'yi böler.
 
 ::: proposition prop:ord-carmichael-formula (Carmichael fonksiyonunun hesaplanması)
-1. Bir tek asal $p$ ve $k \geq 1$ için $\lambda_C(p^k) = \varphi(p^k) = p^{k-1}(p - 1)$ olur. Ayrıca $\lambda_C(2) = 1$, $\lambda_C(4) = 2$ ve $k \geq 3$ için $\lambda_C(2^k) = 2^{k-2}$ olur.
+1. Tek sayı olan bir $p$ asalı ve $k \geq 1$ için $\lambda_C(p^k) = \varphi(p^k) = p^{k-1}(p - 1)$ olur. Ayrıca $\lambda_C(2) = 1$, $\lambda_C(4) = 2$ ve $k \geq 3$ için $\lambda_C(2^k) = 2^{k-2}$ olur.
 2. $\gcd(m, n) = 1$ ise $\lambda_C(mn) = \operatorname{lcm}(\lambda_C(m), \lambda_C(n))$ olur.
 3. $n$ modülünde mertebesi $\lambda_C(n)$ olan bir tersinir eleman vardır.
 

@@ -8,21 +8,21 @@ reviewed_by: ""
 
 Bir $p$ asalı modülünde 1'in yalnızca iki karekökü vardır, $\pm 1$, çünkü $p \mid (x - 1)(x + 1)$ ise $p \mid x - 1$ ya da $p \mid x + 1$ olmak zorundadır. Miller-Rabin testi, Fermat testinin zaten hesapladığı kuvvetler arasında 1'in başka bir karekökünü arar.
 
-$n$ tek olsun ve $n - 1 = 2^s d$ yazın, burada $d$ tektir. Bir $a$ tabanı için
+$n$ tek sayı olsun ve $n - 1 = 2^s d$ yazın, burada $d$ tek sayıdır. Bir $a$ tabanı için
 $$
 a^d, \ a^{2d}, \ a^{4d}, \ \dots, \ a^{2^s d} = a^{n-1} \pmod n
 $$
 zincirinin her terimi bir öncekinin karesidir. $n$ asalsa zincir Fermat'nın küçük teoremi gereğince 1'de biter ve ya $a^d \equiv 1$ olur ya da ilk 1'den önceki terim $-1$ olur (@exr:prt-chain-prime).
 
 ::: definition def:prt-strong-pseudoprime (Güçlü sahte asal)
-$n$ tek ve bileşik olsun, $n - 1 = 2^s d$ ve $d$ tek olsun, ayrıca $1 \leq a \leq n - 1$ olsun. $a^d \equiv 1 \pmod n$ ise ya da $0 \leq r < s$ olan bir $r$ için $a^{2^r d} \equiv -1 \pmod n$ ise $n$'ye $a$ tabanına göre bir **güçlü sahte asal** (strong pseudoprime), $a$'ya da $n$ için bir güçlü yalancı denir.
+$n$ bileşik bir tek sayı olsun, $n - 1 = 2^s d$ ve $d$ tek sayı olsun, ayrıca $1 \leq a \leq n - 1$ olsun. $a^d \equiv 1 \pmod n$ ise ya da $0 \leq r < s$ olan bir $r$ için $a^{2^r d} \equiv -1 \pmod n$ ise $n$'ye $a$ tabanına göre bir **güçlü sahte asal** (strong pseudoprime), $a$'ya da $n$ için bir güçlü yalancı denir.
 :::
 
 Bunu rastgele tabanlar için denetleyen teste **Miller-Rabin testi** (Miller-Rabin test) denir.
 
 ::: algorithm alg:prt-miller-rabin (Miller-Rabin testi)
-1. girdi: bir tek $n \geq 5$ ve $t$ tur sayısı
-2. $d$ tek olmak üzere $n - 1 = 2^s d$ yazın
+1. girdi: bir $n \geq 5$ tek sayısı ve $t$ tur sayısı
+2. $d$ tek sayı olmak üzere $n - 1 = 2^s d$ yazın
 3. $t$ kez tekrarlayın:
 4. | $2 \leq a \leq n - 2$ olan rastgele bir $a$ seçin ve $x = a^d \bmod n$ olsun
 5. | $x = 1$ ya da $x = n - 1$ ise sonraki tura geçin
@@ -89,7 +89,7 @@ func IsPrime(n uint64) bool {
 @sec:prt-fermat kısmındaki argüman, bir tersinir elemanın dürüst olduğu bilindiğinde yalancıları sınırlar. Güçlü yalancılar için dürüst bir tersinir eleman her zaman vardır.
 
 ::: lemma lem:prt-half (Tabanların yarısı bir bileşik sayıyı ele verir)
-$n$ tek ve bileşik olsun. O zaman $n$ modülündeki tersinir elemanların en çok $\varphi(n)/2$ tanesi güçlü yalancıdır. $n = p^e$ ve $e \geq 2$ ise bunların en çok $p - 1$ tanesi güçlü yalancıdır ve $p - 1 \leq (n - 1)/4$ olur.
+$n$ bileşik bir tek sayı olsun. O zaman $n$ modülündeki tersinir elemanların en çok $\varphi(n)/2$ tanesi güçlü yalancıdır. $n = p^e$ ve $e \geq 2$ ise bunların en çok $p - 1$ tanesi güçlü yalancıdır ve $p - 1 \leq (n - 1)/4$ olur.
 :::
 
 ::: proof
@@ -101,13 +101,13 @@ Aksi durumda $n = n_1 n_2$ yazılır; burada $n_1, n_2 \geq 3$ aralarında asald
 Gerçek daha iyidir. Rabin ve Monier 1980'de birbirinden bağımsız olarak sınırın dörtte bir olduğunu ispatladılar [@rabin1980; @monier1980]. İspat, $n$'nin her asal kuvveti modülünde $x^{2^r d} \equiv -1$ denkliğinin çözümlerini ilkel kökler yardımıyla sayar ve [@crandall2005] içinde yer alır.
 
 ::: theorem thm:prt-miller-rabin (Rabin ve Monier)
-Tek ve bileşik bir $n$ sayısının en çok $(n - 1)/4$ güçlü yalancısı vardır.
+Bileşik bir $n$ tek sayısının en çok $(n - 1)/4$ güçlü yalancısı vardır.
 :::
 
 Sınıra $n = 9$ için ulaşılır; güçlü yalancıları 1 ve 8'dir. @fig:prt-liars içindeki resim, bileşik sayıların çoğunun çok daha az yalancısı olduğunu gösterir. Bu yüzden @alg:prt-miller-rabin algoritmasının $t$ turu, bileşik bir $n$ için en çok $4^{-t}$ olasılıkla “muhtemelen asal” cevabını verir. Carmichael sayısı 561'in 10 güçlü yalancısı vardır; Euler yalancıları 80, Fermat yalancıları 320'dir.
 
 ::: figure fig:prt-liars {fig=t1-prt-liars width=0.85}
-$n < 2000$ olan tek bileşik sayılar için, $1 \leq a \leq n - 1$ tabanları arasındaki güçlü yalancıların payı. Hiçbir pay $1/4$'ü aşmaz; buna $n = 9$ ulaşır. Sonraki en büyük pay, $1891 = 31 \cdot 61$ için $5/21$'dir. Sayıların dörtte üçünün payı $1/100$'ün altındadır. Carmichael sayıları 561, 1105 ve 1729 işaretlenmiştir.
+$n < 2000$ olan bileşik tek sayılar için, $1 \leq a \leq n - 1$ tabanları arasındaki güçlü yalancıların payı. Hiçbir pay $1/4$'ü aşmaz; buna $n = 9$ ulaşır. Sonraki en büyük pay, $1891 = 31 \cdot 61$ için $5/21$'dir. Sayıların dörtte üçünün payı $1/100$'ün altındadır. Carmichael sayıları 561, 1105 ve 1729 işaretlenmiştir.
 :::
 
 ## Sabit tabanlar

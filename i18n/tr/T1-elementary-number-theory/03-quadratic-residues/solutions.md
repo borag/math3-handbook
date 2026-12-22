@@ -67,7 +67,7 @@ Asallar 11, 13, 23, 37 ve 47'dir; hepsi $\equiv \pm 1 \pmod{12}$'dir. 5, 7, 17, 
 :::
 
 ::: solution exr:qres-8k7
-$P = p_1 \cdots p_r$ tek sayıdır, bu yüzden $P^2 \equiv 1$ ve $N \equiv 7 \pmod 8$. $q \mid N$ ise $q$ tektir ve $P^2 \equiv 2 \pmod q$ olur, bu yüzden @thm:qres-supplements gereğince $q \equiv \pm 1 \pmod 8$ olur. Bütün $q$'lar $\equiv 1 \pmod 8$ olsaydı $N \equiv 1$ olurdu, bu yanlıştır. $N$'yi bölen bir $q \equiv 7$ asalı hiçbir $p_i$'ye eşit değildir, çünkü o zaman $q \mid 2$ olurdu. $p_1 = 7$ ile başlayın ve tekrarlayın.
+$P = p_1 \cdots p_r$ tek sayıdır, bu yüzden $P^2 \equiv 1$ ve $N \equiv 7 \pmod 8$. $q \mid N$ ise $q$ tek sayıdır ve $P^2 \equiv 2 \pmod q$ olur, bu yüzden @thm:qres-supplements gereğince $q \equiv \pm 1 \pmod 8$ olur. Bütün $q$'lar $\equiv 1 \pmod 8$ olsaydı $N \equiv 1$ olurdu, bu yanlıştır. $N$'yi bölen bir $q \equiv 7$ asalı hiçbir $p_i$'ye eşit değildir, çünkü o zaman $q \mid 2$ olurdu. $p_1 = 7$ ile başlayın ve tekrarlayın.
 :::
 
 ::: solution exr:qres-product
@@ -89,7 +89,7 @@ $1 \leq k \leq (p - 1)/2$ için $3k < 3p/2$ olur. $3k > p$ ise $3k - p$ kalanı 
 ::: solution exr:qres-minus-three
 1. $x$'in mertebesi 3 ise $x^3 - 1 = (x - 1)(x^2 + x + 1) \equiv 0$ ve $x \not\equiv 1$ olur, bu yüzden $(2x + 1)^2 \equiv -3$. $y^2 \equiv -3$ ise $x = (y - 1)/2$ alın; o zaman $x^2 + x + 1 \equiv 0$ ve $p \neq 3$ olduğu için $x \not\equiv 1$.
 2. Mertebesi 3 olan bir tersinir eleman ancak ve ancak $3 \mid p - 1$ ise, yani $p \equiv 1 \pmod 6$ ise vardır (@prop:ord-count-of-order-d).
-3. $p_i \equiv 1 \pmod 6$ olsun. $N$ tektir ve 3'e bölünmez; $N$'yi bölen her $q$ asalı için $\left(\frac{-3}{q}\right) = 1$ olur, bu yüzden $q \equiv 1 \pmod 6$. Hiçbir $p_i$, $N$'yi bölmez.
+3. $p_i \equiv 1 \pmod 6$ olsun. $N$ tek sayıdır ve 3'e bölünmez; $N$'yi bölen her $q$ asalı için $\left(\frac{-3}{q}\right) = 1$ olur, bu yüzden $q \equiv 1 \pmod 6$. Hiçbir $p_i$, $N$'yi bölmez.
 :::
 
 ::: solution exr:qres-consecutive
@@ -101,12 +101,12 @@ $\bigl(a^{(p-1)/4}\bigr)^2 = a^{(p-1)/2} \equiv 1$, bu yüzden $a^{(p-1)/4} \equ
 :::
 
 ::: solution exr:qres-mod-n-count
-@prop:qres-mod-n-count gereğince $d = 1$ için sayı $N_2 \cdot 2^r$'dir, burada $r$, $n$'nin tek asal çarpanlarının sayısıdır. Bu sayı ancak ve ancak $N_2 = 1$ ve $r = 1$ ($n = p^k$ ya da $2p^k$) ya da $N_2 = 2$ ve $r = 0$ ($n = 4$) ise 2'dir. Bunlar, ilkel kökü olan ve 2'den büyük modüllerdir: mertebesi çift olan bir devirli grupta $x^2 = 1$ koşulunu sağlayan tam olarak iki eleman vardır.
+@prop:qres-mod-n-count gereğince $d = 1$ için sayı $N_2 \cdot 2^r$'dir, burada $r$, $n$'nin tek sayı olan asal çarpanlarının sayısıdır. Bu sayı ancak ve ancak $N_2 = 1$ ve $r = 1$ ($n = p^k$ ya da $2p^k$) ya da $N_2 = 2$ ve $r = 0$ ($n = 4$) ise 2'dir. Bunlar, ilkel kökü olan ve 2'den büyük modüllerdir: mertebesi çift olan bir devirli grupta $x^2 = 1$ koşulunu sağlayan tam olarak iki eleman vardır.
 :::
 
 ::: solution exr:qres-gauss-two
-1. $x^2 \equiv 2$ ise $(p - x)^2$ de öyledir ve $x$, $p - x$ sayılarından biri tektir. O zaman $x \geq 3$ ve $0 < x^2 - 2 < p^2$.
-2. $x$ tektir, bu yüzden $pm = x^2 - 2 \equiv 7 \pmod 8$. $p \equiv 3$ ile bu $m \equiv 5$, $p \equiv 5$ ile $m \equiv 3$ verir. $\pm 1 \pmod 8$ olan asalların çarpımı $\equiv \pm 1$'dir, bu yüzden $m$'nin $\equiv \pm 3$ olan bir $q$ asal çarpanı vardır ve $q \leq m < p$.
+1. $x^2 \equiv 2$ ise $(p - x)^2$ de öyledir ve $x$, $p - x$ sayılarından biri tek sayıdır. O zaman $x \geq 3$ ve $0 < x^2 - 2 < p^2$.
+2. $x$ tek sayıdır, bu yüzden $pm = x^2 - 2 \equiv 7 \pmod 8$. $p \equiv 3$ ile bu $m \equiv 5$, $p \equiv 5$ ile $m \equiv 3$ verir. $\pm 1 \pmod 8$ olan asalların çarpımı $\equiv \pm 1$'dir, bu yüzden $m$'nin $\equiv \pm 3$ olan bir $q$ asal çarpanı vardır ve $q \leq m < p$.
 3. $q \mid x^2 - 2$, bu yüzden 2, $q$ modülünde bir kalandır; oysa $q$, dışlanan türden daha küçük bir asaldır.
 :::
 
@@ -117,5 +117,5 @@ $\bigl(a^{(p-1)/4}\bigr)^2 = a^{(p-1)/2} \equiv 1$, bu yüzden $a^{(p-1)/4} \equ
 :::
 
 ::: solution exr:qres-least-nonresidue-compute
-En büyük değer $p = 366\,791$ için $n_p = 43$'tür. Rekorlar, $p$ için $n_p$ olarak yazılırsa, 3 için 2, 7 için 3, 23 için 5, 71 için 7, 311 için 11 ve 479 için 13'tür. Devamında 1559 için 17, 5711 için 19, 10 559 için 23, 18 191 için 29, 31 391 için 31 ve 366 791 için 43 gelir. 78 497 tek asaldan 39 276 tanesinde $n_p = 2$'dir; bu yaklaşık 0.5003 oranıdır. $n_p$'nin ortalaması yaklaşık 3.65'tir. $p = 366\,791$ için $\sqrt p + 1 \approx 606.6$ ve $2 (\ln p)^2 \approx 328$'dir; ikisi de 43'ün çok üstündedir.
+En büyük değer $p = 366\,791$ için $n_p = 43$'tür. Rekorlar, $p$ için $n_p$ olarak yazılırsa, 3 için 2, 7 için 3, 23 için 5, 71 için 7, 311 için 11 ve 479 için 13'tür. Devamında 1559 için 17, 5711 için 19, 10 559 için 23, 18 191 için 29, 31 391 için 31 ve 366 791 için 43 gelir. Tek sayı olan 78 497 asaldan 39 276 tanesinde $n_p = 2$'dir; bu yaklaşık 0.5003 oranıdır. $n_p$'nin ortalaması yaklaşık 3.65'tir. $p = 366\,791$ için $\sqrt p + 1 \approx 606.6$ ve $2 (\ln p)^2 \approx 328$'dir; ikisi de 43'ün çok üstündedir.
 :::

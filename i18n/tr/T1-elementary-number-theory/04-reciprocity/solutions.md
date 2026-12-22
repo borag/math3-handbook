@@ -38,7 +38,7 @@ reviewed_by: ""
 ::: answer chk:rcp-jacobi
 1. Kurallarla: $\left(\frac{21}{55}\right) = \left(\frac{55}{21}\right) = \left(\frac{13}{21}\right) = \left(\frac{21}{13}\right) = \left(\frac{8}{13}\right) = \left(\frac{2}{13}\right)^3 = -1$. Tanımla: $\left(\frac{21}{5}\right) \left(\frac{21}{11}\right) = \left(\frac{1}{5}\right) \left(\frac{10}{11}\right) = 1 \cdot (-1) = -1$.
 2. $21 \equiv 5 \pmod 8$ olduğundan $\left(\frac{2}{21}\right) = -1$. Demek ki 2, 21 modülünde bir kare değildir; hatta 3 modülünde de bir kare değildir.
-3. Tanım, Legendre sembollerini $n$'nin asal çarpanları üzerinden çarpar ve bunlar yalnızca tek asallar için tanımlıdır. Çarpanlara ayırma için $n \geq 1$ gerekir ve $n = 1$ boş çarpım olan 1'i verir.
+3. Tanım, Legendre sembollerini $n$'nin asal çarpanları üzerinden çarpar ve bunlar yalnızca tek sayı olan asallar için tanımlıdır. Çarpanlara ayırma için $n \geq 1$ gerekir ve $n = 1$ boş çarpım olan 1'i verir.
 :::
 
 ::: answer chk:rcp-applications
@@ -82,15 +82,15 @@ $\left(\frac{a}{21}\right) = \left(\frac{a}{3}\right) \left(\frac{a}{7}\right)$ 
 :::
 
 ::: solution exr:rcp-8k3
-$P = p_1 \cdots p_r$ tek olduğundan $P^2 \equiv 1$ ve $N \equiv 3 \pmod 8$. $q \mid N$ olan bir $q$ asalı tektir ve $P^2 \equiv -2 \pmod q$ sağlar, bu yüzden $\left(\frac{-2}{q}\right) = \left(\frac{-1}{q}\right) \left(\frac{2}{q}\right) = 1$. İki çarpan ancak ve ancak $q \equiv 1, 3 \pmod 8$ ise eşittir. Her asal çarpan $\equiv 1 \pmod 8$ olsaydı $N \equiv 1$ olurdu. Demek ki $N$'yi $q \equiv 3 \pmod 8$ olan bir $q$ böler ve $q$ hiçbir $p_i$ değildir, çünkü öyle olsaydı $q \mid 2$ olurdu. $p_1 = 3$ ile başlayın ve tekrarlayın.
+$P = p_1 \cdots p_r$ tek sayı olduğundan $P^2 \equiv 1$ ve $N \equiv 3 \pmod 8$. $q \mid N$ olan bir $q$ asalı tek sayıdır ve $P^2 \equiv -2 \pmod q$ sağlar, bu yüzden $\left(\frac{-2}{q}\right) = \left(\frac{-1}{q}\right) \left(\frac{2}{q}\right) = 1$. İki çarpan ancak ve ancak $q \equiv 1, 3 \pmod 8$ ise eşittir. Her asal çarpan $\equiv 1 \pmod 8$ olsaydı $N \equiv 1$ olurdu. Demek ki $N$'yi $q \equiv 3 \pmod 8$ olan bir $q$ böler ve $q$ hiçbir $p_i$ değildir, çünkü öyle olsaydı $q \mid 2$ olurdu. $p_1 = 3$ ile başlayın ve tekrarlayın.
 :::
 
 ::: solution exr:rcp-5k4
-$N$ tektir ve $N \equiv -1 \pmod 5$. $q \mid N$ olan bir $q$ asalı tektir, $q \neq 5$ ve $q > n$'dir; çünkü $q \leq n$ olsaydı $q \mid n!$ ve $q \mid 1$ olurdu. $5 (n!)^2 \equiv 1 \pmod q$ olduğundan $\left(\frac{5}{q}\right) = \left(\frac{5 (n!)^2}{q}\right) = 1$. Karşılıklılık yasasına göre $\left(\frac{q}{5}\right) = 1$, yani $q \equiv \pm 1 \pmod 5$. Her asal çarpan $\equiv 1$ olsaydı $N \equiv 1 \pmod 5$ olurdu. Demek ki bir asal çarpan $\equiv 4 \pmod 5$ olur ve bu çarpan $n$'den büyüktür. $n$ keyfî olduğundan böyle sonsuz çoklukta asal vardır.
+$N$ tek sayıdır ve $N \equiv -1 \pmod 5$. $q \mid N$ olan bir $q$ asalı tek sayıdır, $q \neq 5$ ve $q > n$'dir; çünkü $q \leq n$ olsaydı $q \mid n!$ ve $q \mid 1$ olurdu. $5 (n!)^2 \equiv 1 \pmod q$ olduğundan $\left(\frac{5}{q}\right) = \left(\frac{5 (n!)^2}{q}\right) = 1$. Karşılıklılık yasasına göre $\left(\frac{q}{5}\right) = 1$, yani $q \equiv \pm 1 \pmod 5$. Her asal çarpan $\equiv 1$ olsaydı $N \equiv 1 \pmod 5$ olurdu. Demek ki bir asal çarpan $\equiv 4 \pmod 5$ olur ve bu çarpan $n$'den büyüktür. $n$ keyfî olduğundan böyle sonsuz çoklukta asal vardır.
 :::
 
 ::: solution exr:rcp-test-pairs
-1000'in altında 167 tek asal ve $\binom{167}{2} = 13\,861$ çift vardır. Asallardan 87'si $\equiv 3 \pmod 4$'tür, bu da zıt sembollü $\binom{87}{2} = 3741$ çift verir. Bir program asalları kalburla listeler, her sembolü art arda kare alarak $a^{(p-1)/2} \bmod p$ olarak hesaplar ve $\left(\frac{p}{q}\right) \left(\frac{q}{p}\right)$ değerini $(-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}$ ile karşılaştırır. `jacobi_test.go` içindeki `TestReciprocity` aynı işi Bölüm 3'teki `Legendre` fonksiyonuyla yapar.
+1000'in altında tek sayı olan 167 asal ve $\binom{167}{2} = 13\,861$ çift vardır. Asallardan 87'si $\equiv 3 \pmod 4$'tür, bu da zıt sembollü $\binom{87}{2} = 3741$ çift verir. Bir program asalları kalburla listeler, her sembolü art arda kare alarak $a^{(p-1)/2} \bmod p$ olarak hesaplar ve $\left(\frac{p}{q}\right) \left(\frac{q}{p}\right)$ değerini $(-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}$ ile karşılaştırır. `jacobi_test.go` içindeki `TestReciprocity` aynı işi Bölüm 3'teki `Legendre` fonksiyonuyla yapar.
 :::
 
 ::: solution exr:rcp-gauss-square-direct
@@ -109,12 +109,12 @@ $2^{2^m} \equiv -1 \pmod q$ olduğundan 2'nin $q$ modülünde mertebesi $2^{m+1}
 :::
 
 ::: solution exr:rcp-composite-test
-$n = p^k m$ yazın; burada $k$ tektir ve $p \nmid m$. $p$ modülünde karesel kalan olmayan bir $b$ seçin ve Çin kalan teoremiyle $a \equiv b \pmod p$ ve $a \equiv 1 \pmod m$ olan bir $a$ bulun. O zaman $a$, $n$ modülünde tersinir bir elemandır ve $\left(\frac{a}{n}\right) = \left(\frac{b}{p}\right)^k \left(\frac{1}{m}\right) = (-1)^k = -1$.
+$n = p^k m$ yazın; burada $k$ tek sayıdır ve $p \nmid m$. $p$ modülünde karesel kalan olmayan bir $b$ seçin ve Çin kalan teoremiyle $a \equiv b \pmod p$ ve $a \equiv 1 \pmod m$ olan bir $a$ bulun. O zaman $a$, $n$ modülünde tersinir bir elemandır ve $\left(\frac{a}{n}\right) = \left(\frac{b}{p}\right)^k \left(\frac{1}{m}\right) = (-1)^k = -1$.
 :::
 
 ::: solution exr:rcp-eisenstein-even
-1. $r_u$ çiftse $(-1)^{r_u} r_u = r_u$ çifttir ve 2 ile $p - 1$ arasındadır. $r_u$ tekse $-r_u \equiv p - r_u$ çifttir ve 2 ile $p - 1$ arasındadır. İki sayı eşitse $au \equiv \pm av$ ve $p \mid u \mp v$ olur. Ama $u - v$ büyüklükçe $p$'den küçüktür ve $u + v$ çifttir, yani $u + v \neq p$. Dolayısıyla $u = v$ ve $(p - 1)/2$ sayı, çift sayıları doldurur.
-2. $r_u$'ların çarpımı $\equiv \prod au = a^{(p-1)/2} \prod u$ olur ve madde 1 gereğince $(-1)^{r_u} r_u$'ların çarpımı $\equiv \prod u$'dur. Böylece $a^{(p-1)/2} (-1)^{\sum r_u} \equiv 1$ olur ve Euler ölçütü ilk formülü verir. $au$ çift, $p$ tek olduğundan $r_u \equiv \lfloor au/p \rfloor \pmod 2$, bu da ikinci formülü verir.
+1. $r_u$ çift sayıysa $(-1)^{r_u} r_u = r_u$ çift sayıdır ve 2 ile $p - 1$ arasındadır. $r_u$ tek sayıysa $-r_u \equiv p - r_u$ olur; $p - r_u$ çift sayıdır ve 2 ile $p - 1$ arasındadır. İki sayı eşitse $au \equiv \pm av$ ve $p \mid u \mp v$ olur. Ama $u - v$ büyüklükçe $p$'den küçüktür ve $u + v$ çifttir, yani $u + v \neq p$. Dolayısıyla $u = v$ ve $(p - 1)/2$ sayı, çift sayıları doldurur.
+2. $r_u$'ların çarpımı $\equiv \prod au = a^{(p-1)/2} \prod u$ olur ve madde 1 gereğince $(-1)^{r_u} r_u$'ların çarpımı $\equiv \prod u$'dur. Böylece $a^{(p-1)/2} (-1)^{\sum r_u} \equiv 1$ olur ve Euler ölçütü ilk formülü verir. $au$ çift sayı, $p$ tek sayı olduğundan $r_u \equiv \lfloor au/p \rfloor \pmod 2$, bu da ikinci formülü verir.
 3. $u = 2, 4, 6$ için $\lfloor 2u/7 \rfloor$ değerleri $0, 1, 1$'dir ve toplamları 2'dir. Böylece $\left(\frac{2}{7}\right) = 1$ ve gerçekten $3^2 \equiv 2 \pmod 7$.
 :::
 

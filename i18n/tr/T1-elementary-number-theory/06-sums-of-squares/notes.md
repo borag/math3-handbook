@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Tarihçe
 
-Fermat, iki kare teoremini asallar için 25 Aralık 1640 tarihli Mersenne'e yazdığı bir mektupta ifade etti bu teorem ve dört kare teoremi için iniş yöntemiyle ispatları olduğunu söyledi. Euler, iki kare teoremini 1749 dolaylarında ispatladı ve dört kare özdeşliğini 1748'de buldu, ama dört kare için ispatı tamamlayamadı [@weil1984]. Bunu 1770'te Lagrange başardı [@lagrange1770]. Lagrange'ın ispatı @thm:sqs-four-squares ispatındaki inişi kullanır. Legendre, üç kare teoremini 1798'de ifade etti [@legendre1798] ve Gauss onu 1801 tarihli Disquisitiones'te ispatladı [@gauss1801].
+Fermat, iki kare teoremini asallar için Mersenne'e yazdığı 25 Aralık 1640 tarihli bir mektupta ifade etti; bu teorem ve dört kare teoremi için iniş yöntemiyle ispatları olduğunu söyledi. Euler, iki kare teoremini 1749 dolaylarında ispatladı ve dört kare özdeşliğini 1748'de buldu, ama dört kare için ispatı tamamlayamadı [@weil1984]. Bunu 1770'te Lagrange başardı [@lagrange1770]. Lagrange'ın ispatı @thm:sqs-four-squares ispatındaki inişi kullanır. Legendre, üç kare teoremini 1798'de ifade etti [@legendre1798] ve Gauss onu 1801 tarihli Disquisitiones'te ispatladı [@gauss1801].
 
 Gauss, $\mathbb{Z}[i]$ halkasını 1832'de tanıttı. Jacobi ise $r_2(n)$ ve $r_4(n)$ için formülleri eliptik fonksiyonlarla buldu [@hardy2008]. Waring kendi problemini 1770'te ortaya attı ve Hilbert onu 1909'da çözdü [@hilbert1909]. Zagier'in ispatı 1990'da yayımlandı [@zagier1990].
 

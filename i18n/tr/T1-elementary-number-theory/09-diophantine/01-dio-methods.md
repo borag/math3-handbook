@@ -10,7 +10,7 @@ reviewed_by: ""
 Bir **Diofant denklemi** (Diophantine equation), $f(x_1, \dots, x_n) = 0$ biçiminde bir denklemdir. Burada $f$ tam sayı katsayılı bir polinomdur ve bilinmeyenlerin tam sayı olması istenir. Bazen bunun yerine bilinmeyenlerin rasyonel sayı olması istenir ve metin o zaman bunu söyler.
 :::
 
-Sorular hep aynıdır. Çözüm var mı? Sonlu sayıda mı, sonsuz sayıda mı? Hepsini sıralayabilir miyiz? Tam sayılar üzerinde bir Diofant denklemi, iki bilinmeyenli ve 3. dereceden olsa bile zor olabilir. Genel olarak bir çözümün var olup olmadığına karar veren bir algoritma yoktur. Bu yüzden sık sık işe yarayan yöntemleri bir araya getiriyoruz.
+Sorular hep aynıdır. Çözüm var mı? Sonlu sayıda mı, sonsuz sayıda mı? Hepsini listeleyebilir miyiz? Tam sayılar üzerinde bir Diofant denklemi, iki bilinmeyenli ve 3. dereceden olsa bile zor olabilir. Genel olarak bir çözümün var olup olmadığına karar veren bir algoritma yoktur. Bu yüzden sık sık işe yarayan yöntemleri bir araya getiriyoruz.
 
 ## Doğrusal denklemler
 

@@ -23,11 +23,11 @@ $y^2 = x^3 - 2$ denkleminin tam sayılardaki tek çözümleri $(3, 5)$ ve $(3, -
 :::
 
 ::: proof
-$y$ çift ise $x$ de çifttir ve $y^2 + 2 \equiv 2 \pmod 4$ iken $x^3 \equiv 0 \pmod 8$ olur. Bu yüzden $y$ ve $x$ tektir. $\mathbb{Z}[\sqrt{-2}]$ içinde
+$y$ çift ise $x$ de çifttir ve $y^2 + 2 \equiv 2 \pmod 4$ iken $x^3 \equiv 0 \pmod 8$ olur. Bu yüzden $y$ ve $x$ tek sayıdır. $\mathbb{Z}[\sqrt{-2}]$ içinde
 $$
 (y + \sqrt{-2})(y - \sqrt{-2}) = x^3 .
 $$
-İki çarpanın bir $\delta$ ortak böleni, bunların $2\sqrt{-2} = -(\sqrt{-2})^3$ farkını böler. $\sqrt{-2}$ elemanının normu 2'dir, bu yüzden asaldır. $\delta$ tersinir değilse $\sqrt{-2}$, $y + \sqrt{-2}$ elemanını böler ve 2, $N(y + \sqrt{-2}) = y^2 + 2$ sayısını böler. Oysa bu sayı tektir. Demek ki çarpanlar aralarında asaldır. Çarpımları bir küp olduğundan, tek türlü çarpanlara ayırma gereğince her biri tersinir bir elemanla bir küpün çarpımıdır. $\pm 1$ tersinir elemanları zaten küptür, bu yüzden
+İki çarpanın bir $\delta$ ortak böleni, bunların $2\sqrt{-2} = -(\sqrt{-2})^3$ farkını böler. $\sqrt{-2}$ elemanının normu 2'dir, bu yüzden asaldır. $\delta$ tersinir değilse $\sqrt{-2}$, $y + \sqrt{-2}$ elemanını böler ve 2, $N(y + \sqrt{-2}) = y^2 + 2$ sayısını böler. Oysa bu sayı tek sayıdır. Demek ki çarpanlar aralarında asaldır. Çarpımları bir küp olduğundan, tek türlü çarpanlara ayırma gereğince her biri tersinir bir elemanla bir küpün çarpımıdır. $\pm 1$ tersinir elemanları zaten küptür, bu yüzden
 $$
 y + \sqrt{-2} = (a + b\sqrt{-2})^3 = (a^3 - 6ab^2) + (3a^2 b - 2b^3)\sqrt{-2} .
 $$
@@ -49,11 +49,11 @@ $y^2 = x^3 + 7$ denkleminin tam sayılarda çözümü yoktur.
 :::
 
 ::: proof
-$x$ çift ise $y^2 \equiv 7 \pmod 8$ olur ve bu imkânsızdır. Bu yüzden $x$ tektir. Her iki tarafa 1 ekleyin:
+$x$ çift ise $y^2 \equiv 7 \pmod 8$ olur ve bu imkânsızdır. Bu yüzden $x$ tek sayıdır. Her iki tarafa 1 ekleyin:
 $$
 y^2 + 1 = x^3 + 8 = (x + 2)(x^2 - 2x + 4) .
 $$
-İkinci çarpan $(x - 1)^2 + 3$ ifadesidir. $x$ tek olduğundan $(x - 1)^2 \equiv 0 \pmod 4$ olur. Bu yüzden bu çarpan pozitiftir ve 4 modülünde 3'e denktir. 4 modülünde 3'e denk olan pozitif bir tam sayının $q \equiv 3 \pmod 4$ olan bir asal çarpanı vardır, çünkü 4 modülünde 1'e denk olan asalların çarpımı da 4 modülünde 1'e denktir. O zaman $q$, $y^2 + 1$ sayısını böler, yani $-1$ sayısı $q$ modülünde bir karedir. Bu, @thm:qres-supplements ile çelişir.
+İkinci çarpan $(x - 1)^2 + 3$ ifadesidir. $x$ tek sayı olduğundan $(x - 1)^2 \equiv 0 \pmod 4$ olur. Bu yüzden bu çarpan pozitiftir ve 4 modülünde 3'e denktir. 4 modülünde 3'e denk olan pozitif bir tam sayının $q \equiv 3 \pmod 4$ olan bir asal çarpanı vardır, çünkü 4 modülünde 1'e denk olan asalların çarpımı da 4 modülünde 1'e denktir. O zaman $q$, $y^2 + 1$ sayısını böler, yani $-1$ sayısı $q$ modülünde bir karedir. Bu, @thm:qres-supplements ile çelişir.
 :::
 
 ## Nokta aramak
@@ -64,7 +64,7 @@ Bir bilgisayar araması $y^2 = x^3 + k$ denkleminin küçük çözümlerini bulu
 1. girdi: $k$ ve bir $B$ sınırı
 2. $x = -B, \dots, B$ için:
 3. | $n = x^3 + k$ olsun; $n < 0$ ise sonraki $x$'e geçin
-4. | $n$, 64, 63, 65 ya da 11 modülünde bir kare değilse sonraki $x$'e geçin
+4. | $n$, 64, 63, 65 ve 11 modüllerinden en az birinde kare değilse sonraki $x$'e geçin
 5. | $y = \lfloor \sqrt n \rfloor$ için $n = y^2$ ise $(x, \pm y)$ ikililerini yazdırın
 :::
 

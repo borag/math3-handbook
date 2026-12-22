@@ -37,9 +37,9 @@ $d$, $a$'nın $q$ modülündeki mertebesi olsun. O zaman $d \mid n$ ve $d < n$ o
 $$
 Q_r = \frac{a^n - 1}{a^{n/r} - 1} .
 $$
-$q$ tek ise @thm:oly-lte teoremini $A = a^d$ ve $1$ için uygulayın. Bu, $v_q(Q_r) = v_q(m) - v_q(m/r)$ verir. Bu değer $r = q$ ise 1, aksi hâlde 0'dır. Yani $m$'nin her asal çarpanı $q$'dur ve $n = d q^j$ olur. $d \mid q - 1$ olduğundan $d$'nin bütün asal çarpanları $q$'dan küçüktür, bu yüzden $q$, $n$'nin en büyük asal çarpanıdır. Ayrıca $v_q(\Phi_n(a)) \leq v_q(Q_q) = 1$.
+$q$ tek sayı ise @thm:oly-lte teoremini $A = a^d$ ve $1$ için uygulayın. Bu, $v_q(Q_r) = v_q(m) - v_q(m/r)$ verir. Bu değer $r = q$ ise 1, aksi hâlde 0'dır. Yani $m$'nin her asal çarpanı $q$'dur ve $n = d q^j$ olur. $d \mid q - 1$ olduğundan $d$'nin bütün asal çarpanları $q$'dan küçüktür, bu yüzden $q$, $n$'nin en büyük asal çarpanıdır. Ayrıca $v_q(\Phi_n(a)) \leq v_q(Q_q) = 1$.
 
-$q = 2$ ise $a$ tektir ve $d = 1$ olur. Bir tek $r$ asalı için $Q_r$, $a$'nın $r$ tane tek kuvvetinin toplamıdır, dolayısıyla tektir. Bu yüzden $m$ ve $n$ 2'nin kuvvetleridir. O zaman $n \geq 4$ ve $\Phi_n(a) = a^{n/2} + 1 \equiv 2 \pmod 4$ olur, çünkü $a^{n/2}$ bir tek karedir.
+$q = 2$ ise $a$ tek sayıdır ve $d = 1$ olur. Tek sayı olan bir $r$ asalı için $Q_r$, $a$'nın $r$ tane kuvvetinin toplamıdır. Bu kuvvetlerin hepsi tek sayıdır, dolayısıyla $Q_r$ de tek sayıdır. Bu yüzden $m$ ve $n$ 2'nin kuvvetleridir. O zaman $n \geq 4$ ve $\Phi_n(a) = a^{n/2} + 1 \equiv 2 \pmod 4$ olur, çünkü $a^{n/2}$ tek sayı olan bir karedir.
 
 Şimdi $a \geq 3$ olsun ve $P$, $n$'nin en büyük asal çarpanı olsun. $a^n - 1$ sayısının ilkel asal böleni olmasaydı, ilk kısım gereğince $\Phi_n(a)$, $P$'yi bölerdi. Ama her ilkel $n$. dereceden $\zeta \neq 1$ birim kökü için $|a - \zeta| > a - 1 \geq 2$ olduğundan $|\Phi_n(a)| > 2^{\varphi(n)}$ olur. $P \mid n$ olduğundan $\varphi(n) \geq P - 1$ ve $2^{P-1} \geq P$ olur. Yani $|\Phi_n(a)| > P$ olur ve bu bir çelişkidir.
 :::

@@ -13,7 +13,7 @@ reviewed_by: ""
 $p$'den $p^k$'ye geçiş, binom teoremiyle yapılan tek bir hesaba dayanır.
 
 ::: proposition prop:ord-lift-step (Bir asal kuvvetinin katının 1 ile toplamını p. kuvvete yükseltmek)
-$p$ bir asal, $m \geq 1$ ve $p \nmid u$ olmak üzere $x = 1 + p^m u$ olsun. $p$ tek ise ya da $p = 2$ ve $m \geq 2$ ise $x^p = 1 + p^{m+1} u'$ olur ve $p \nmid u'$ sağlanır.
+$p$ bir asal, $m \geq 1$ ve $p \nmid u$ olmak üzere $x = 1 + p^m u$ olsun. $p$ tek sayı ise ya da $p = 2$ ve $m \geq 2$ ise $x^p = 1 + p^{m+1} u'$ olur ve $p \nmid u'$ sağlanır.
 :::
 
 ::: proof
@@ -21,11 +21,11 @@ Binom teoremine göre
 $$
 x^p = 1 + p \cdot p^m u + \binom{p}{2} p^{2m} u^2 + \sum_{i=3}^{p} \binom{p}{i} p^{im} u^i.
 $$
-İkinci terim $p^{m+1} u$'dur. $p$ tek ise $p$, $\binom{p}{2}$'yi böler. Bu yüzden üçüncü terim $p^{2m+1}$'e bölünür ve $2m + 1 \geq m + 2$'dir. $i \geq 3$ olan terimler $p^{3m}$'e bölünür ve $3m \geq m + 2$'dir. Böylece bir $t$ tam sayısı için $x^p = 1 + p^{m+1}(u + pt)$ olur ve $p \nmid u + pt$'dir. $p = 2$ için toplam $x^2 = 1 + 2^{m+1} u + 2^{2m} u^2 = 1 + 2^{m+1}(u + 2^{m-1} u^2)$ olur. $u$ tek ve $m \geq 2$ ise $u + 2^{m-1} u^2$ tektir.
+İkinci terim $p^{m+1} u$'dur. $p$ tek sayı ise $p$, $\binom{p}{2}$'yi böler. Bu yüzden üçüncü terim $p^{2m+1}$'e bölünür ve $2m + 1 \geq m + 2$'dir. $i \geq 3$ olan terimler $p^{3m}$'e bölünür ve $3m \geq m + 2$'dir. Böylece bir $t$ tam sayısı için $x^p = 1 + p^{m+1}(u + pt)$ olur ve $p \nmid u + pt$'dir. $p = 2$ için toplam $x^2 = 1 + 2^{m+1} u + 2^{2m} u^2 = 1 + 2^{m+1}(u + 2^{m-1} u^2)$ olur. $u$ tek sayı ve $m \geq 2$ ise $u + 2^{m-1} u^2$ tek sayıdır.
 :::
 
-::: proposition prop:ord-lift-prime-power (Tek asal kuvvetleri modülünde ilkel kökler)
-$p$ bir tek asal, $g$ de $p$ modülünde bir ilkel kök olsun.
+::: proposition prop:ord-lift-prime-power (Tek sayı olan asalların kuvvetleri modülünde ilkel kökler)
+$p$ tek sayı olan bir asal, $g$ de $p$ modülünde bir ilkel kök olsun.
 
 1. $g^{p-1} \not\equiv 1 \pmod{p^2}$ ise $g$, her $k \geq 1$ için $p^k$ modülünde bir ilkel köktür.
 2. $g^{p-1} \equiv 1 \pmod{p^2}$ ise $g + p$, $p$ modülünde bir ilkel köktür ve $(g + p)^{p-1} \not\equiv 1 \pmod{p^2}$ olur.
@@ -42,20 +42,20 @@ Yani her $k \geq 1$ için $p^k$'nin bir ilkel kökü vardır.
 Madde 2'deki durum ortaya çıkar ama nadirdir. 10 sayısı 487 modülünde bir ilkel köktür ve ayrıca $10^{486} \equiv 1 \pmod{487^2}$ olur. Yani 10'un $487^2$ modülündeki mertebesi $\varphi(487^2) = 486 \cdot 487$ değil, 486'dır. $10 + 487 = 497$ ise 487'nin her kuvveti modülünde bir ilkel köktür. 2 tabanı için, $10^{15}$'in altındaki asallardan yalnızca 1093 ve 3511 için $2^{p-1} \equiv 1 \pmod{p^2}$ olur.
 :::
 
-$2p^k$ için $\varphi(2p^k) = \varphi(p^k)$ olduğuna dikkat edin. $g$, $p^k$ modülünde bir ilkel kök olsun ve $h$, $g$ ile $g + p^k$ sayılarından tek olanı olsun. O zaman $h$, $2p^k$ modülünde bir tersinir elemandır ve $\operatorname{ord}_{2p^k}(h) = \operatorname{lcm}(\operatorname{ord}_2(h), \operatorname{ord}_{p^k}(h)) = \operatorname{lcm}(1, \varphi(p^k)) = \varphi(2p^k)$ olur. Yani $h$, $2p^k$ modülünde bir ilkel köktür. Örneğin 2, 9 modülünde bir ilkel köktür, bu yüzden $2 + 9 = 11$, 18 modülünde bir ilkel köktür.
+$2p^k$ için $\varphi(2p^k) = \varphi(p^k)$ olduğuna dikkat edin. $g$, $p^k$ modülünde bir ilkel kök olsun ve $h$, $g$ ile $g + p^k$ sayılarından tek sayı olanı olsun. O zaman $h$, $2p^k$ modülünde bir tersinir elemandır ve $\operatorname{ord}_{2p^k}(h) = \operatorname{lcm}(\operatorname{ord}_2(h), \operatorname{ord}_{p^k}(h)) = \operatorname{lcm}(1, \varphi(p^k)) = \varphi(2p^k)$ olur. Yani $h$, $2p^k$ modülünde bir ilkel köktür. Örneğin 2, 9 modülünde bir ilkel köktür, bu yüzden $2 + 9 = 11$, 18 modülünde bir ilkel köktür.
 
 ## 2'nin kuvvetleri
 
 2 modülünde 1 tersinir elemanı, 4 modülünde ise 3 tersinir elemanı bir ilkel köktür. 8'den itibaren hiçbir tersinir eleman ilkel kök değildir.
 
 ::: proposition prop:ord-two-power (2'nin bir kuvveti modülünde tersinir elemanlar)
-$k \geq 3$ olsun. Her tek $a$ için $a^{2^{k-2}} \equiv 1 \pmod{2^k}$ olur ve 5'in $2^k$ modülündeki mertebesi $2^{k-2}$'dir. $2^k$ modülündeki her tersinir eleman, $0 \leq j < 2^{k-2}$ olmak üzere $\pm 5^j$ sayılarından tek bir tanesine denktir. Özel olarak $2^k$'nin ilkel kökü yoktur.
+$k \geq 3$ olsun. Tek sayı olan her $a$ için $a^{2^{k-2}} \equiv 1 \pmod{2^k}$ olur ve 5'in $2^k$ modülündeki mertebesi $2^{k-2}$'dir. $2^k$ modülündeki her tersinir eleman, $0 \leq j < 2^{k-2}$ olmak üzere $\pm 5^j$ sayılarından tek bir tanesine denktir. Özel olarak $2^k$'nin ilkel kökü yoktur.
 :::
 
 ::: proof
-Tek $a$ için $a^2 - 1 = (a - 1)(a + 1)$ ardışık iki çift sayının çarpımıdır, bu yüzden $8 \mid a^2 - 1$ olur. $m \geq 1$ için $x \equiv 1 \pmod{2^m}$ ise $x^2 - 1 = (x - 1)(x + 1)$ olur ve $x + 1$ çifttir, bu yüzden $x^2 \equiv 1 \pmod{2^{m+1}}$ elde ederiz. $a^2 \equiv 1 \pmod 8$ ile başlayıp $k - 3$ kez kare alırsak $a^{2^{k-2}} \equiv 1 \pmod{2^k}$ bulunur.
+Tek sayı olan $a$ için $a^2 - 1 = (a - 1)(a + 1)$ ardışık iki çift sayının çarpımıdır, bu yüzden $8 \mid a^2 - 1$ olur. $m \geq 1$ için $x \equiv 1 \pmod{2^m}$ ise $x^2 - 1 = (x - 1)(x + 1)$ olur ve $x + 1$ çifttir, bu yüzden $x^2 \equiv 1 \pmod{2^{m+1}}$ elde ederiz. $a^2 \equiv 1 \pmod 8$ ile başlayıp $k - 3$ kez kare alırsak $a^{2^{k-2}} \equiv 1 \pmod{2^k}$ bulunur.
 
-Şimdi $5 = 1 + 2^2 \cdot 1$ ve @prop:ord-lift-step ($p = 2$ için) bize $u_j$ tek olmak üzere $5^{2^j} = 1 + 2^{j+2} u_j$ verir. Yani $5^{2^{k-3}} \not\equiv 1 \pmod{2^k}$. 5'in mertebesi $2^{k-2}$'yi böler, $2^{k-3}$'ü bölmez, yani $2^{k-2}$'dir.
+Şimdi $5 = 1 + 2^2 \cdot 1$ ve @prop:ord-lift-step ($p = 2$ için) bize $u_j$ tek sayı olmak üzere $5^{2^j} = 1 + 2^{j+2} u_j$ verir. Yani $5^{2^{k-3}} \not\equiv 1 \pmod{2^k}$. 5'in mertebesi $2^{k-2}$'yi böler, $2^{k-3}$'ü bölmez, yani $2^{k-2}$'dir.
 
 $0 \leq j < 2^{k-2}$ olan $2^{k-2}$ tane $5^j$ kuvveti @prop:ord-divides gereğince birbirinden farklıdır ve hepsi $\equiv 1 \pmod 4$'tür. Bunların negatifleri de birbirinden farklıdır ve hepsi $\equiv 3 \pmod 4$'tür. Bunlar $2^{k-1} = \varphi(2^k)$ farklı tersinir elemandır, yani bütün tersinir elemanlar bunlardır. En büyük mertebe $2^{k-2} < \varphi(2^k)$'dir.
 :::
@@ -69,7 +69,7 @@ $0 \leq j < 2^{k-2}$ olan $2^{k-2}$ tane $5^j$ kuvveti @prop:ord-divides gereği
 ## Ana teorem
 
 ::: theorem thm:ord-which-n (Hangi modüllerin ilkel kökü vardır)
-$n \geq 2$ olsun. Ancak ve ancak bir tek asal $p$ ve bir $k \geq 1$ için $n$; 2, 4, $p^k$ ya da $2p^k$ ise $n$ modülünde bir ilkel kök vardır.
+$n \geq 2$ olsun. Ancak ve ancak tek sayı olan bir $p$ asalı ve bir $k \geq 1$ için $n$; 2, 4, $p^k$ ya da $2p^k$ ise $n$ modülünde bir ilkel kök vardır.
 :::
 
 ::: proof

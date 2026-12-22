@@ -99,7 +99,7 @@ ve $n$ üzerinden tümevarım iddiayı ispatlar. Burada $a_0 \geq 1$ olması bü
 :::
 
 ::: solution exr:cfr-periods
-$d$ üzerinde `Sqrt` kullanan bir döngü bir saniyeden kısa sürer. $d \leq 10^5$ olan tam kare olmayanlar arasında 11486 tanesinin periyodunun uzunluğu tektir. En uzun periyodun uzunluğu 750'dir ve $d = 95131$ için görülür. $d \leq 200$ için en uzunu 22'dir ve $d = 166$ için görülür, @fig:cfr-sqrt-periods içindeki gibi.
+$d$ üzerinde `Sqrt` kullanan bir döngü bir saniyeden kısa sürer. $d \leq 10^5$ olan tam kare olmayanlar arasında 11 486 tanesinin periyodunun uzunluğu tek sayıdır. En uzun periyodun uzunluğu 750'dir ve $d = 95\,131$ için görülür. $d \leq 200$ için en uzunu 22'dir ve $d = 166$ için görülür, @fig:cfr-sqrt-periods içindeki gibi.
 :::
 
 ::: solution exr:cfr-best-converse

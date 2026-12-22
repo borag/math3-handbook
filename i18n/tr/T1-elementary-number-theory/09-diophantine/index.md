@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$3, 4, 5$ üçlüsü $3^2 + 4^2 = 5^2$ eşitliğini sağlar. $5, 12, 13$ ve $20, 21, 29$ üçlüleri de sağlar. Böyle sonsuz sayıda üçlü var mı ve hepsini sıralayabilir miyiz? @fig:dio-opening içindeki resim, ortak çarpanı olmayan ve $c \leq 300$ koşulunu sağlayan bütün üçlüleri gösteriyor. Bunlardan 47 tane vardır ve çeyrek daire üzerine belirgin bir düzen olmadan dağılırlar. @sec:dio-pythagoras kısmı her birini bir kez veren bir formül bulur.
+$3, 4, 5$ üçlüsü $3^2 + 4^2 = 5^2$ eşitliğini sağlar. $5, 12, 13$ ve $20, 21, 29$ üçlüleri de sağlar. Böyle sonsuz sayıda üçlü var mı ve hepsini listeleyebilir miyiz? @fig:dio-opening içindeki resim, ortak çarpanı olmayan ve $c \leq 300$ koşulunu sağlayan bütün üçlüleri gösteriyor. Bunlardan 47 tane vardır ve çeyrek disk üzerine belirgin bir düzen olmadan dağılırlar. @sec:dio-pythagoras kısmı her birini bir kez veren bir formül bulur.
 
 ::: figure fig:dio-opening {fig=t1-dio-opening width=0.7}
 $c \leq 300$ olmak üzere $a^2 + b^2 = c^2$ denkleminin ilkel çözümleri; her biri $(a, b)$ ve $(b, a)$ noktaları olarak çizilmiştir. Hipotenüsü $c$ olan bir çözüm, $c$ sayısı 100, 200 ya da 300 ise yarıçapı $c$ olan kesikli çember üzerinde, aksi hâlde bu çemberlerin arasında yer alır.

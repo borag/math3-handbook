@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$1, 2, \dots, 12$ sayılarının 13 modülünde karelerini alın. Sonuçlar $1, 4, 9, 3, 12, 10, 10, 12, 3, 9, 4, 1$ olur. Yalnızca altı sınıf ortaya çıkar: 1, 3, 4, 9, 10 ve 12; her biri iki kez görünür, çünkü $x$ ile $13 - x$ aynı kareye sahiptir. @fig:qres-opening kare alma dönüşümünü oklarla çizer. Vurulan altı sınıf 13 modülünde karesel kalanlardır, vurulmayan altı sınıf ise kalan olmayanlardır.
+$1, 2, \dots, 12$ sayılarının 13 modülünde karelerini alın. Sonuçlar $1, 4, 9, 3, 12, 10, 10, 12, 3, 9, 4, 1$ olur. Yalnızca altı sınıf ortaya çıkar: 1, 3, 4, 9, 10 ve 12; her biri iki kez görünür, çünkü $x$ ile $13 - x$ aynı kareye sahiptir. @fig:qres-opening kare alma dönüşümünü oklarla çizer. Ulaşılan altı sınıf 13 modülünde karesel kalanlardır, ulaşılmayan altı sınıf ise kalan olmayanlardır.
 
 ::: figure fig:qres-opening {fig=t1-qres-opening width=0.5}
 13 modülünde kareler. Dış çemberdeki her $x$'ten iç çemberdeki $x^2 \bmod 13$'e bir ok gider. Altı kalan 1, 3, 4, 9, 10 ve 12 (turuncu) ikişer ok alır, diğer altı sınıf hiç ok almaz.

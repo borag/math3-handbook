@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## İnvolüsyonlar ve sabit noktalar
 
-Sonlu bir $S$ kümesinden kendisine giden bir $f$ dönüşümü, her $s$ için $f(f(s)) = s$ ise bu dönüşüme involüsyon denir. $f(s) = s$ olan bir nokta sabit noktadır. Diğer noktalar, $f(s) \neq s$ olan $\{s, f(s)\}$ çiftlerine ayrılır. Bu yüzden sabit noktaların sayısı $|S|$ ile aynı paritededir. Özellikle $|S|$ tek ise $S$'nin her involüsyonunun bir sabit noktası vardır.
+Sonlu bir $S$ kümesinden kendisine giden bir $f$ dönüşümü, her $s$ için $f(f(s)) = s$ ise bu dönüşüme involüsyon denir. $f(s) = s$ olan bir nokta sabit noktadır. Diğer noktalar, $f(s) \neq s$ olan $\{s, f(s)\}$ çiftlerine ayrılır. Bu yüzden sabit noktaların sayısı $|S|$ ile aynı paritededir. Özellikle $|S|$ tek sayı ise $S$'nin her involüsyonunun bir sabit noktası vardır.
 
 ## Yel değirmeni kümesi
 
@@ -18,7 +18,7 @@ $p \equiv 1 \pmod 4$ olan bir asal $p$ sabitleyin ve şu kümeyi tanımlayın:
 $$
 S = \{ (x, y, z) : x, y, z \text{ pozitif tam sayılar}, \ x^2 + 4 y z = p \} .
 $$
-$x, y, z < p$ olduğundan $S$ kümesi sonludur. $(1, 1, (p - 1)/4)$ noktasını içerdiğinden boş değildir. $(x, y, z) \mapsto (x, z, y)$ yer değiştirmesi $S$'nin bir involüsyonudur ve sabit noktalarında $y = z$ olur, yani $p = x^2 + (2y)^2$ elde edilir. Bu yüzden $|S|$'nin tek olduğunu göstermek yeterlidir. Bunun için Zagier ikinci bir involüsyon kullanır.
+$x, y, z < p$ olduğundan $S$ kümesi sonludur. $(1, 1, (p - 1)/4)$ noktasını içerdiğinden boş değildir. $(x, y, z) \mapsto (x, z, y)$ yer değiştirmesi $S$'nin bir involüsyonudur ve sabit noktalarında $y = z$ olur, yani $p = x^2 + (2y)^2$ elde edilir. Bu yüzden $|S|$'nin tek sayı olduğunu göstermek yeterlidir. Bunun için Zagier ikinci bir involüsyon kullanır.
 
 ::: proposition prop:sqs-zagier-involution (Zagier'in involüsyonu)
 Şu dönüşüm $S$'nin bir involüsyonudur ve tek bir sabit noktası, $(1, 1, (p - 1)/4)$ noktası vardır:
@@ -35,7 +35,7 @@ Sonra $\iota$'nın $S$'yi $S$'ye götürdüğünü gösterelim. Birinci durumda 
 Son olarak sabit noktalara bakalım. Birinci durumda yeni $x$ daha büyüktür, üçüncü durumda daha küçüktür. Bu yüzden bir sabit nokta ikinci durumdadır ve orada $2y - x = x$ demek $x = y$ demektir. O zaman $p = x^2 + 4xz = x(x + 4z)$ olur. $p$ asal ve $x < x + 4z$ olduğundan $x = 1$ bulunur, dolayısıyla $y = 1$ ve $z = (p - 1)/4$ olur.
 :::
 
-Şimdi @thm:sqs-two-squares-prime teoreminin tek satırlık ispatı gelir. $\iota$ involüsyonunun bir sabit noktası vardır, bu yüzden $|S|$ tektir. O zaman yer değiştirmenin de bir sabit noktası vardır ve bu, $p = x^2 + (2y)^2$ verir.
+Şimdi @thm:sqs-two-squares-prime teoreminin tek satırlık ispatı gelir. $\iota$ involüsyonunun yalnızca bir sabit noktası vardır, bu yüzden $|S|$ tek sayıdır. O zaman yer değiştirmenin de bir sabit noktası vardır ve bu, $p = x^2 + (2y)^2$ verir.
 
 @fig:sqs-zagier-windmill içindeki resim, $S$'ye neden yel değirmeni kümesi dendiğini gösterir. $x^2 + 4yz$ sayısı, kenarı $x$ olan bir karenin ve onu bir yel değirmeninin kanatları gibi çevreleyen dört $y \times z$ dikdörtgenin alanıdır. $\iota$ dönüşümü yel değirmeninin dış çizgisini korur ve merkezdeki kareyi onun içinde yeniden çizer. Zagier, ispatın Heath-Brown'un bir argümanının sadeleştirilmiş hâli olduğunu belirtir [@zagier1990].
 

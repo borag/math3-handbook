@@ -6,13 +6,13 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Yasanın ikinci ispatı yeni bir nesneye ihtiyaç duyar. $p$ bir tek asal olsun ve $\zeta = e^{2\pi i/p} = \cos(2\pi/p) + i \sin(2\pi/p)$ olsun. O zaman $\zeta^p = 1$ olur, yani $\zeta^a$ yalnızca $a$'nın $p$ modülündeki sınıfına bağlıdır ve $1, \zeta, \dots, \zeta^{p-1}$ sayıları birim çember üzerindeki $p$ kenarlı düzgün bir çokgenin köşeleridir. $p \nmid m$ olan bir $m$ tam sayısı için geometrik serinin toplamı şunu verir:
+Yasanın ikinci ispatı yeni bir nesneye ihtiyaç duyar. $p$ tek sayı olan bir asal olsun ve $\zeta = e^{2\pi i/p} = \cos(2\pi/p) + i \sin(2\pi/p)$ olsun. O zaman $\zeta^p = 1$ olur, yani $\zeta^a$ yalnızca $a$'nın $p$ modülündeki sınıfına bağlıdır ve $1, \zeta, \dots, \zeta^{p-1}$ sayıları birim çember üzerindeki $p$ kenarlı düzgün bir çokgenin köşeleridir. $p \nmid m$ olan bir $m$ tam sayısı için geometrik serinin toplamı şunu verir:
 $$
 \sum_{a=0}^{p-1} \zeta^{am} = \frac{\zeta^{pm} - 1}{\zeta^m - 1} = 0.
 $$
 
 ::: definition def:rcp-gauss-sum
-$p$ bir tek asal olsun. $p$ modülündeki **Gauss toplamı** (Gauss sum) şu karmaşık sayıdır:
+$p$ tek sayı olan bir asal olsun. $p$ modülündeki **Gauss toplamı** (Gauss sum) şu karmaşık sayıdır:
 $$
 g = \sum_{a=1}^{p-1} \left(\frac{a}{p}\right) \zeta^a.
 $$
@@ -63,7 +63,7 @@ $G(x^b) = \sum_a \left(\frac{a}{p}\right) x^{ab}$ olur ve $c \equiv ab \pmod p$,
 $\Phi_p(x) = 1 + x + x^2 + \dots + x^{p-1}$ olsun. O zaman $(x - 1) \Phi_p(x) = x^p - 1$ olur ve yukarıdaki toplamda $m = 1$ alınca $\Phi_p(\zeta) = 0$ bulunur.
 
 ::: theorem thm:rcp-gauss-sum-square (Bir Gauss toplamının karesi)
-$p$ bir tek asal olsun. O zaman şunlar sağlanır:
+$p$ tek sayı olan bir asal olsun. O zaman şunlar sağlanır:
 $$
 G(x)^2 \equiv \left(\frac{-1}{p}\right) \bigl(p - \Phi_p(x)\bigr) \pmod{x^p - 1}, \qquad g^2 = \left(\frac{-1}{p}\right) p.
 $$
@@ -90,5 +90,5 @@ Yani $p \equiv 1 \pmod 4$ için $g = \pm\sqrt p$, $p \equiv 3 \pmod 4$ için $g 
 ::: check chk:rcp-gauss-sums
 1. 7 modülündeki Gauss toplamını $\zeta$'nın kuvvetlerinin toplamı olarak yazın ve $g^2$'nin ne olduğunu söyleyin.
 2. $p = 5$ ve $b = 2$ için @prop:rcp-shift önermesini kontrol edin: $\sum_a \left(\frac{a}{5}\right) \zeta^{2a}$ toplamını açıp yazın.
-3. İspattaki $c_m$ katsayısını $p = 5$ ve $m = 1$ için terimleri sıralayarak bulun.
+3. İspattaki $c_m$ katsayısını $p = 5$ ve $m = 1$ için terimleri listeleyerek bulun.
 :::

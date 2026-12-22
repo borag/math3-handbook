@@ -1,5 +1,5 @@
 ---
-title: Asal kuvvetlere yükseltme
+title: Asal kuvvetlerine yükseltme
 source: content/T1-elementary-number-theory/01-integers-mod-n/06-zn-hensel.md
 source_hash: "7cd9a454"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -70,10 +70,10 @@ $p \mid f'(a)$ ise ispat, her $t$ için $f(a + t p^j) \equiv f(a) \pmod{p^{j+1}}
 $f(x) = x^2 - 1$ ve $p = 2$ için $f'(x) = 2x$ her zaman çifttir. 8 modülünde kökler 1, 3, 5 ve 7'dir. $f(1) = 0$ ve $f(7) = 48$ sayıları 16'nın katı olduğundan 1 ve 7 kökleri 16 modülünde $1, 9$ ve $7, 15$ köklerini verir. $f(3) = 8$ ve $f(5) = 24$ ise 16'nın katı olmadığından 3 ve 5 kökleri hiçbir kök vermez. Böylece $x^2 \equiv 1 \pmod{16}$ denkliğinin yine dört kökü vardır: 1, 7, 9 ve 15.
 :::
 
-Artık $x^2 \equiv 1$ denkliğinin köklerini sayabiliriz. Bir tek asal $p$ için $f'(\pm 1) = \pm 2$ olduğundan $\pm 1$ kökleri basittir, bu yüzden her $p^k$ modülünde iki kök vardır. $2^k$ modülünde $k = 1$, $k = 2$ ve $k \geq 3$ için sırasıyla 1, 2 ve 4 kök vardır (@exr:zn-square-roots-of-one). @prop:zn-root-count gereğince $N(n)$, 2'nin bir kuvvetidir; @fig:zn-root-counts içindeki resim $n \leq 100$ için değerleri gösterir.
+Artık $x^2 \equiv 1$ denkliğinin köklerini sayabiliriz. Tek sayı olan bir $p$ asalı için $f'(\pm 1) = \pm 2$ olduğundan $\pm 1$ kökleri basittir, bu yüzden her $p^k$ modülünde iki kök vardır. $2^k$ modülünde $k = 1$, $k = 2$ ve $k \geq 3$ için sırasıyla 1, 2 ve 4 kök vardır (@exr:zn-square-roots-of-one). @prop:zn-root-count gereğince $N(n)$, 2'nin bir kuvvetidir; @fig:zn-root-counts içindeki resim $n \leq 100$ için değerleri gösterir.
 
 ::: figure fig:zn-root-counts {fig=t1-zn-root-counts width=0.95}
-$2 \leq n \leq 100$ için $x^2 \equiv 1 \pmod n$ denkliğinin kök sayısı $N(n)$. $n$'deki her tek asal kuvveti sayıyı iki katına çıkarır, $n$'deki 2'nin kuvveti ise sayıyı 1, 2 ya da 4 ile çarpar. En büyük değer olan 8, şu $n$ değerlerinde görülür: 24, 40, 48, 56, 60, 72, 80, 84, 88 ve 96.
+$2 \leq n \leq 100$ için $x^2 \equiv 1 \pmod n$ denkliğinin kök sayısı $N(n)$. $n$'deki tek sayı olan her asal kuvveti sayıyı iki katına çıkarır, 2'nin $n$'deki kuvveti ise sayıyı 1, 2 ya da 4 ile çarpar. En büyük değer olan 8, şu $n$ değerlerinde görülür: 24, 40, 48, 56, 60, 72, 80, 84, 88 ve 96.
 :::
 
 ::: check chk:zn-hensel

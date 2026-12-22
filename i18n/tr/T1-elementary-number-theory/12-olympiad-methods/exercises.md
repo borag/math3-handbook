@@ -11,7 +11,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:oly-power-residues {level=1}
-13 modülünde küpleri ve 5 modülünde dördüncü kuvvetleri sıralayın. Bu listedeki hangi modül, $x^4 + y^4 = 5z + 3$ denkleminin tam sayı çözümü olmadığını gösterir?
+13 modülünde küpleri ve 5 modülünde dördüncü kuvvetleri listeleyin. Bu listedeki hangi modül, $x^4 + y^4 = 5z + 3$ denkleminin tam sayı çözümü olmadığını gösterir?
 :::
 
 ::: exercise exr:oly-order-13 {level=1}
@@ -19,7 +19,7 @@ Her $n \geq 1$ için $13 \nmid 3^n + 1$ olduğunu gösterin. $13 \mid 2^n + 1$ o
 :::
 
 ::: exercise exr:oly-markov-descend {level=1}
-$(13, 34, 1325)$ Markov üçlüsünden başlayın ve $(1, 1, 1)$ üçlüsüne ulaşana kadar en büyük bileşeni Vieta adımıyla değiştirin. Yoldaki üçlüleri sıralayın.
+$(13, 34, 1325)$ Markov üçlüsünden başlayın ve $(1, 1, 1)$ üçlüsüne ulaşana kadar en büyük bileşeni Vieta adımıyla değiştirin. Yoldaki üçlüleri listeleyin.
 :::
 
 ::: exercise exr:oly-2n-3n {level=2}
@@ -31,7 +31,7 @@ $n^2 + n + 1$ sayısının her asal çarpanının 3 olduğunu ya da $\equiv 1 \p
 :::
 
 ::: exercise exr:oly-n-divides-2n-plus-2 {level=2}
-$n = 6$ ve $n = 66$ sayılarının $n \mid 2^n + 2$ koşulunu sağladığını kontrol edin. Sonra 1'den büyük hiçbir tek $n$ sayısının bunu sağlamadığını gösterin. İkinci kısım için $s = v_2(n - 1)$ olsun. $n$'nin her asal çarpanı modülünde 2'nin mertebesinin $v_2$ değerini $s$ ile karşılaştırın.
+$n = 6$ ve $n = 66$ sayılarının $n \mid 2^n + 2$ koşulunu sağladığını kontrol edin. Sonra 1'den büyük hiçbir $n$ tek sayısının bunu sağlamadığını gösterin. İkinci kısım için $s = v_2(n - 1)$ olsun. $n$'nin her asal çarpanı modülünde 2'nin mertebesinin $v_2$ değerini $s$ ile karşılaştırın.
 :::
 
 ::: exercise exr:oly-2n-plus-1 {level=2}
@@ -47,11 +47,11 @@ $x^2 + y^2 + 1 = 3xy$ olan bütün pozitif $x, y$ tam sayılarını bulun. Bunla
 :::
 
 ::: exercise exr:oly-vieta-k4 {level=2}
-$x^2 + y^2 = 4(xy + 1)$ ve $x \leq 2000$ koşullarını sağlayan $x \geq y \geq 0$ ikililerini sıralayın. Bunların bir tek zincir oluşturduğunu gösterin ve $(x, y)$ ikilisinden sonra gelen ikiliyi yazın.
+$x^2 + y^2 = 4(xy + 1)$ ve $x \leq 2000$ koşullarını sağlayan $x \geq y \geq 0$ ikililerini listeleyin. Bunların bir tek zincir oluşturduğunu gösterin ve $(x, y)$ ikilisinden sonra gelen ikiliyi yazın.
 :::
 
 ::: exercise exr:oly-markov-primes {level=2}
-$(x, y, z)$ bir Markov üçlüsü olsun. Bileşenlerin ikişer ikişer aralarında asal olduğunu ve $z$'nin her tek asal çarpanının $\equiv 1 \pmod 4$ olduğunu gösterin.
+$(x, y, z)$ bir Markov üçlüsü olsun. Bileşenlerin ikişer ikişer aralarında asal olduğunu ve $z$'nin tek sayı olan her asal çarpanının $\equiv 1 \pmod 4$ olduğunu gösterin.
 :::
 
 ::: exercise exr:oly-lte-two {level=3}
@@ -83,5 +83,5 @@ Booker, $33$ sayısını üç küpün toplamı $x^3 + y^3 + z^3$ olarak, $z$ üz
 :::
 
 ::: exercise exr:oly-compute-primitive {level=2 compute=true}
-@alg:oly-zsigmondy algoritmasının Go fonksiyonunu kullanarak $n \leq 60$ için $2^n - 1$ sayısının ilkel asal bölenlerini sıralayın. Hangi $n$ değerleri için yalnızca bir tane vardır? Her birinin $\equiv 1 \pmod n$ olduğunu ve $n$ tek olduğunda $\equiv 1 \pmod{2n}$ olduğunu kontrol edin.
+@alg:oly-zsigmondy algoritmasının Go fonksiyonunu kullanarak $n \leq 60$ için $2^n - 1$ sayısının ilkel asal bölenlerini listeleyin. Hangi $n$ değerleri için yalnızca bir tane vardır? Her birinin $\equiv 1 \pmod n$ olduğunu ve $n$ tek sayı olduğunda $\equiv 1 \pmod{2n}$ olduğunu kontrol edin.
 :::

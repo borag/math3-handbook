@@ -72,7 +72,7 @@ $\pi$ bir Gauss asalı olsun. $\pi$, $\pi \bar\pi = N(\pi)$ sayısını böler. 
 
 $N(\pi) = p$ ise $\pi = a + bi$ ve $a^2 + b^2 = p$ olur. Bu durumda ya $p = 2$ olur ve $\pi$, $1 + i$'nin ilişkili elemanıdır ya da $p \equiv 1 \pmod 4$ olur. $N(\pi) = p^2$ ise $N(\kappa) = 1$ olacak biçimde $p = \kappa \pi$ olur, yani $p$'nin kendisi bir Gauss asalıdır. Bu, $p = 2$ ve $p \equiv 1 \pmod 4$ için geçersizdir, çünkü $p = (a + bi)(a - bi)$ ve çarpanların normu $p$'dir. Dolayısıyla $p \equiv 3 \pmod 4$ olur.
 
-Tersine, listedeki asal normlu her sayı bir Gauss asalıdır. $q \equiv 3 \pmod 4$ olan bir $q$ asalı da öyledir: tersinir olmayan ve ilişkili eleman da olmayan bir $\beta$ çarpanının normu $q$ olurdu, ama $q$ iki karenin toplamı değildir. Son olarak, bir $\varepsilon$ tersinir elemanı için $a - bi = \varepsilon (a + bi)$ ise dört tersinir elemanı denemek $a = 0$, $b = 0$ ya da $a = \pm b$ verir; $a^2 + b^2$ bir tek asal olduğundan bu imkânsızdır.
+Tersine, listedeki asal normlu her sayı bir Gauss asalıdır. $q \equiv 3 \pmod 4$ olan bir $q$ asalı da öyledir: tersinir olmayan ve ilişkili eleman da olmayan bir $\beta$ çarpanının normu $q$ olurdu, ama $q$ iki karenin toplamı değildir. Son olarak, bir $\varepsilon$ tersinir elemanı için $a - bi = \varepsilon (a + bi)$ ise dört tersinir elemanı denemek $a = 0$, $b = 0$ ya da $a = \pm b$ verir; $a^2 + b^2$ tek sayı olan bir asal olduğundan bu imkânsızdır.
 :::
 
 @fig:sqs-gaussian-plane içindeki resim, normu 400'ün altında olan Gauss asallarını gösterir. Tersinir elemanlarla çarpma ve eşlenik alma asalları asallara götürdüğü için resim, karenin simetrileri altında değişmez.

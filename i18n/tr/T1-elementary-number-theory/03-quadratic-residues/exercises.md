@@ -31,7 +31,7 @@ $p_1, \dots, p_r$, $\equiv 7 \pmod 8$ olan asallar ve $N = (p_1 \cdots p_r)^2 - 
 :::
 
 ::: exercise exr:qres-product {level=2}
-$p$ bir tek asal olsun. $1, \dots, p - 1$ arasındaki karesel kalanların çarpımının $\equiv (-1)^{(p+1)/2} \pmod p$ olduğunu gösterin. Kalan olmayanların çarpımı nedir? İkisini de $p = 7$ ve $p = 13$ için kontrol edin.
+$p$ tek sayı olan bir asal olsun. $1, \dots, p - 1$ arasındaki karesel kalanların çarpımının $\equiv (-1)^{(p+1)/2} \pmod p$ olduğunu gösterin. Kalan olmayanların çarpımı nedir? İkisini de $p = 7$ ve $p = 13$ için kontrol edin.
 :::
 
 ::: exercise exr:qres-lift-7 {level=2}
@@ -55,7 +55,7 @@ $p > 3$ bir asal olsun.
 :::
 
 ::: exercise exr:qres-consecutive {level=3}
-$p$ bir tek asal olsun. $1 \leq a \leq p - 2$ olup $a$ ile $a + 1$'in ikisinin de kalan olduğu $a$'ların sayısının $\bigl(p - 4 - \left(\frac{-1}{p}\right)\bigr)/4$ olduğunu gösterin. $\bigl(1 + \left(\frac{a}{p}\right)\bigr)\bigl(1 + \left(\frac{a+1}{p}\right)\bigr)$ terimlerinin toplamından başlayın ve $\sum_a \left(\frac{a(a+1)}{p}\right)$ için @prop:qres-quadratic-sum önermesini kullanın.
+$p$ tek sayı olan bir asal olsun. $1 \leq a \leq p - 2$ olup $a$ ile $a + 1$'in ikisinin de kalan olduğu $a$'ların sayısının $\bigl(p - 4 - \left(\frac{-1}{p}\right)\bigr)/4$ olduğunu gösterin. $\bigl(1 + \left(\frac{a}{p}\right)\bigr)\bigl(1 + \left(\frac{a+1}{p}\right)\bigr)$ terimlerinin toplamından başlayın ve $\sum_a \left(\frac{a(a+1)}{p}\right)$ için @prop:qres-quadratic-sum önermesini kullanın.
 :::
 
 ::: exercise exr:qres-five-mod-eight {level=3}
@@ -63,7 +63,7 @@ $p \equiv 5 \pmod 8$ bir asal ve $a$, $p$ modülünde bir kalan olsun. $a^{(p-1)
 :::
 
 ::: exercise exr:qres-mod-n-count {level=3}
-$n > 2$ olsun. Şunu gösterin: $x^2 \equiv 1 \pmod n$ denkliğinin ancak ve ancak $n$, bir tek asal $p$ için 4, $p^k$ ya da $2 p^k$ ise tam olarak iki çözümü vardır. Sonucu Bölüm 2'deki ilkel kökü olan modüller listesiyle karşılaştırın.
+$n > 2$ olsun. Şunu gösterin: $x^2 \equiv 1 \pmod n$ denkliğinin ancak ve ancak $n$, tek sayı olan bir $p$ asalı için 4, $p^k$ ya da $2 p^k$ ise tam olarak iki çözümü vardır. Sonucu Bölüm 2'deki ilkel kökü olan modüller listesiyle karşılaştırın.
 :::
 
 ::: exercise exr:qres-gauss-two {level=4 source=gauss1801}
@@ -83,5 +83,5 @@ Bu alıştırma, Vinogradov ve Burgess sınırlarının ardındaki fikri açıkl
 :::
 
 ::: exercise exr:qres-least-nonresidue-compute {level=2 compute=true}
-`qres` içindeki `LeastNonresidue` fonksiyonuyla $10^6$'dan küçük her tek asal $p$ için $n_p$ değerini hesaplayın. Hangi asalın $n_p$ değeri en büyüktür? $n_p$'nin yeni bir rekor kırdığı asalları listeleyin. Asalların ne kadarlık bir kesri için $n_p = 2$'dir ve $n_p$'nin aritmetik ortalaması nedir? En büyük değeri $\sqrt{p} + 1$ ve $2 (\ln p)^2$ ile karşılaştırın.
+`qres` içindeki `LeastNonresidue` fonksiyonuyla $10^6$'dan küçük olan ve tek sayı olan her $p$ asalı için $n_p$ değerini hesaplayın. Hangi asalın $n_p$ değeri en büyüktür? $n_p$'nin yeni bir rekor kırdığı asalları listeleyin. Asalların ne kadarlık bir kesri için $n_p = 2$'dir ve $n_p$'nin aritmetik ortalaması nedir? En büyük değeri $\sqrt{p} + 1$ ve $2 (\ln p)^2$ ile karşılaştırın.
 :::

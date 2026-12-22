@@ -58,13 +58,13 @@ $$
 $n = 2^c \prod p_j^{e_j} \prod q_k^{f_k}$ ve $p_j \equiv 1$, $q_k \equiv 3 \pmod 4$ ise, tüm $f_k$ çift olduğunda bu sayı $4 \prod (e_j + 1)$, aksi hâlde $0$ olur.
 :::
 
-$\sum_{d \mid n} \chi(d)$ toplamı @thm:arf-multiplicative-sum gereğince çarpımsaldır. Değeri, $p \equiv 1$ olmak üzere bir $p^e$ kuvvetinde $e + 1$, $2^c$ kuvvetinde $1$, $q \equiv 3$ olmak üzere bir $q^f$ kuvvetinde ise $1 - 1 + 1 - \dots$ olur. Bu da çift $f$ için $1$, tek $f$ için $0$ eder. Böylece iki biçim uyuşur. Bunların noktaları saydığının ispatı @sec:sqs-gaussian kısmında gelir. Örneğin 65'in bölenleri $1, 5, 13, 65$'tir ve hepsi $\equiv 1 \pmod 4$ olduğundan $r_2(65) = 16$ olur. @fig:sqs-r2 içindeki resim, $n \leq 100$ için $r_2(n)$ değerlerini gösterir.
+$\sum_{d \mid n} \chi(d)$ toplamı @thm:arf-multiplicative-sum gereğince çarpımsaldır. Değeri, $p \equiv 1$ olmak üzere bir $p^e$ kuvvetinde $e + 1$, $2^c$ kuvvetinde $1$, $q \equiv 3$ olmak üzere bir $q^f$ kuvvetinde ise $1 - 1 + 1 - \dots$ olur. Bu da $f$ çift sayıysa $1$, tek sayıysa $0$ eder. Böylece iki biçim uyuşur. Bunların noktaları saydığının ispatı @sec:sqs-gaussian kısmında gelir. Örneğin 65'in bölenleri $1, 5, 13, 65$'tir ve hepsi $\equiv 1 \pmod 4$ olduğundan $r_2(65) = 16$ olur. @fig:sqs-r2 içindeki resim, $n \leq 100$ için $r_2(n)$ değerlerini gösterir.
 
 ::: figure fig:sqs-r2 {fig=t1-sqs-r2 width=0.95}
 $n \leq 100$ için $x^2 + y^2 = n$ çemberi üzerindeki noktaların sayısı $r_2(n)$. Bu $n$ değerlerinden 57'si için sayı 0'dır. En büyük değer olan 16, $65 = 5 \cdot 13$ ve $85 = 5 \cdot 17$ için alınır (turuncu).
 :::
 
-$r_2(n)$'nin ortalaması $\pi$'dir: $\sum_{n \leq x} r_2(n)$ toplamı, alanı $\pi x$ olan bir dairedeki $\mathbb{Z}^2$ noktalarını sayar ve her nokta, daireye yakın ve yalnızca kendisine ait bir birim karenin içindedir.
+$r_2(n)$'nin ortalaması $\pi$'dir: $\sum_{n \leq x} r_2(n)$ toplamı, alanı $\pi x$ olan bir diskteki $\mathbb{Z}^2$ noktalarını sayar ve her nokta, diske yakın ve yalnızca kendisine ait bir birim karenin içindedir.
 
 ::: check chk:sqs-two-all
 1. @prop:sqs-brahmagupta ile $221 = 13 \cdot 17$ sayısını iki karenin toplamı olarak iki farklı biçimde yazın.

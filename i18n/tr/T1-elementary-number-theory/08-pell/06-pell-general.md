@@ -11,20 +11,20 @@ reviewed_by: ""
 $x^2 - d y^2 = -1$ denklemine **negatif Pell denklemi** (negative Pell equation) denir. $d = 2$ için denklemin $(1, 1)$ çözümü vardır. $d = 3$ için çözümü yoktur: bir kare 3 modülünde $0$ ya da $1$'dir, bu yüzden $x^2 \equiv -1 \pmod 3$ olamaz. Her durumu sürekli kesir belirler.
 
 ::: theorem thm:pell-negative (Negatif Pell denklemi)
-$x^2 - d y^2 = -1$ denkleminin ancak ve ancak $\sqrt d$ sayısının periyodunun $k$ uzunluğu tek ise bir tam sayı çözümü vardır. Bu durumda en küçük pozitif çözümü olan $\eta = p_{k-1} + q_{k-1}\sqrt d$ için $\eta^2 = \varepsilon$ olur.
+$x^2 - d y^2 = -1$ denkleminin ancak ve ancak $\sqrt d$ sayısının periyodunun $k$ uzunluğu tek sayı ise bir tam sayı çözümü vardır. Bu durumda en küçük pozitif çözümü olan $\eta = p_{k-1} + q_{k-1}\sqrt d$ için $\eta^2 = \varepsilon$ olur.
 :::
 
 ::: proof
-Bir çözümde $y \neq 0$ olur, bu yüzden işaretleri değiştirmek pozitif bir çözüm verir. @thm:pell-from-cf gereğince $\pm 1$ için pozitif çözümler $(p_{jk-1}, q_{jk-1})$ ikilileridir ve işaret $(-1)^{jk}$'dir. $k$ çiftse her işaret $+1$'dir ve $-1$ için çözüm yoktur. $k$ tekse $j = 1$ değeri $-1$ için en küçük pozitif çözüm $\eta$'yı, $j = 2$ değeri $\varepsilon$'u verir. Şimdi $\eta^2 > 1$ sayısının normu $(-1)^2 = 1$'dir, bu yüzden @thm:pell-all-solutions gereğince $n \geq 1$ için $\eta^2 = \varepsilon^n$ olur. $1 < \eta < \varepsilon$ olduğundan $\eta^2 < \varepsilon^2$ buluruz, dolayısıyla $n = 1$ olur.
+Bir çözümde $y \neq 0$ olur, bu yüzden işaretleri değiştirmek pozitif bir çözüm verir. @thm:pell-from-cf gereğince $\pm 1$ için pozitif çözümler $(p_{jk-1}, q_{jk-1})$ ikilileridir ve işaret $(-1)^{jk}$'dir. $k$ çiftse her işaret $+1$'dir ve $-1$ için çözüm yoktur. $k$ tek sayıysa $j = 1$ değeri $-1$ için en küçük pozitif çözüm $\eta$'yı, $j = 2$ değeri $\varepsilon$'u verir. Şimdi $\eta^2 > 1$ sayısının normu $(-1)^2 = 1$'dir, bu yüzden @thm:pell-all-solutions gereğince $n \geq 1$ için $\eta^2 = \varepsilon^n$ olur. $1 < \eta < \varepsilon$ olduğundan $\eta^2 < \varepsilon^2$ buluruz, dolayısıyla $n = 1$ olur.
 :::
 
-$d = 61$ için $\eta = 29\,718 + 3805\sqrt{61}$ ve $\eta^2 = 1\,766\,319\,049 + 226\,153\,980\sqrt{61}$ bulunur. @fig:pell-period-parity içindeki resim, periyodu tek olan $d \leq 100$ sayılarını gösterir. Basit bir koşul birçoğunu eler.
+$d = 61$ için $\eta = 29\,718 + 3805\sqrt{61}$ ve $\eta^2 = 1\,766\,319\,049 + 226\,153\,980\sqrt{61}$ bulunur. @fig:pell-period-parity içindeki resim, periyodunun uzunluğu tek sayı olan $d \leq 100$ sayılarını gösterir. Basit bir koşul birçoğunu eler.
 
 ::: figure fig:pell-period-parity {fig=t1-pell-period-parity width=0.95}
-$x^2 - d y^2 = -1$ denkleminin çözümü olan $d \leq 100$ sayıları turuncu, kareler gri gösterilmiştir. Her hücredeki küçük sayı $\sqrt d$ sayısının periyodunun uzunluğudur; bu sayı ancak ve ancak hücre turuncu ise tektir. $p \equiv 1 \pmod 4$ olan her asal turuncudur.
+$x^2 - d y^2 = -1$ denkleminin çözümü olan $d \leq 100$ sayıları turuncu, kareler gri gösterilmiştir. Her hücredeki küçük sayı $\sqrt d$ sayısının periyodunun uzunluğudur; bu sayı ancak ve ancak hücre turuncu ise tek sayıdır. $p \equiv 1 \pmod 4$ olan her asal turuncudur.
 :::
 
-$x^2 - d y^2 = -1$ ise, $d$'yi bölen her $p$ asalı modülünde $x^2 \equiv -1$ olur. Tamamlayıcı yasaya (@thm:qres-supplements) göre, tek sayı olan bir $p$ asalı modülünde $-1$ yalnızca $p \equiv 1 \pmod 4$ ise bir karedir. Ayrıca $x^2 \equiv -1 \pmod 4$ olamaz. Bu yüzden $4 \mid d$ olan ya da $p \equiv 3 \pmod 4$ biçiminde bir asal çarpanı bulunan $d$ için çözüm yoktur. Karşıtı geçerli değildir: $d = 34 = 2 \cdot 17$ bu testi geçer ama $\sqrt{34} = [5; \overline{1, 4, 1, 10}]$ sayısının periyodu çifttir. $d = p \equiv 1 \pmod 4$ asalı için her zaman bir çözüm vardır (@exr:pell-prime-negative).
+$x^2 - d y^2 = -1$ ise, $d$'yi bölen her $p$ asalı modülünde $x^2 \equiv -1$ olur. Tamamlayıcı yasaya (@thm:qres-supplements) göre, tek sayı olan bir $p$ asalı modülünde $-1$ yalnızca $p \equiv 1 \pmod 4$ ise bir karedir. Ayrıca $x^2 \equiv -1 \pmod 4$ olamaz. Bu yüzden $4 \mid d$ olan ya da $p \equiv 3 \pmod 4$ biçiminde bir asal çarpanı bulunan $d$ için çözüm yoktur. Karşıtı geçerli değildir: $d = 34 = 2 \cdot 17$ bu testi geçer ama $\sqrt{34} = [5; \overline{1, 4, 1, 10}]$ sayısının periyodunun uzunluğu çifttir. $d = p \equiv 1 \pmod 4$ asalı için her zaman bir çözüm vardır (@exr:pell-prime-negative).
 
 ## Genel denklem
 
@@ -56,6 +56,6 @@ Bir sınıfın eşleniği de bir sınıftır: $3 - \sqrt 2 = (5 + 3\sqrt 2)\vare
 
 ::: check chk:pell-general
 1. $x^2 - 7y^2 = -1$ denkleminin çözümü olmadığını iki yolla gösterin: 7 modülünde ve $\sqrt 7$ sayısının periyodu ile.
-2. $\sqrt{17}$ sayısının periyodu tek midir? $x^2 - 17y^2 = -1$ denkleminin en küçük pozitif çözümünü bulun.
+2. $\sqrt{17}$ sayısının periyodunun uzunluğu tek sayı mıdır? $x^2 - 17y^2 = -1$ denkleminin en küçük pozitif çözümünü bulun.
 3. $x^2 - 3y^2 = -2$ denklemi için $|v|$ üzerindeki pencere sınırını bulun.
 :::

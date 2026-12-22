@@ -75,12 +75,12 @@ $h = f * g$ olsun. O zaman $h(1) = 1$'dir. $\gcd(m, n) = 1$ olsun. @lem:arf-divi
 $$
 h(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) \, g(m/d_1) \, g(n/d_2) = h(m) \, h(n) .
 $$
-Ters için, her asal kuvvette $k(p^a) = f^{-1}(p^a)$ olan çarpımsal fonksiyona $k$ deyin. O zaman ilk kısım gereğince $f * k$ çarpımsaldır. Bir asal kuvvetteki değeri yalnızca aynı asalın kuvvetlerinde $f$ ve $k$'yi kullanır ve orada $k$, $f^{-1}$ ile aynıdır. Bu yüzden $f * k$, bütün asal kuvvetlerde $\varepsilon$ ile aynıdır. İkisi de çarpımsal olduğundan $f * k = \varepsilon$ olur ve teklikten dolayı $k = f^{-1}$'dir.
+Ters için, her asal kuvvetinde $k(p^a) = f^{-1}(p^a)$ olan çarpımsal fonksiyona $k$ deyin. O zaman ilk kısım gereğince $f * k$ çarpımsaldır. Bir asal kuvvetindeki değeri yalnızca aynı asalın kuvvetlerinde $f$ ve $k$'yi kullanır ve orada $k$, $f^{-1}$ ile aynıdır. Bu yüzden $f * k$, bütün asal kuvvetlerinde $\varepsilon$ ile aynıdır. İkisi de çarpımsal olduğundan $f * k = \varepsilon$ olur ve teklikten dolayı $k = f^{-1}$'dir.
 :::
 
-Bu önerme, $g = \mathbf{1}$ durumu olan @thm:arf-multiplicative-sum teoremini içerir. Ayrıca özdeşlikleri hızlı kontrol etmeyi sağlar: iki çarpımsal fonksiyon, asal kuvvetlerde aynı olur olmaz eşittir.
+Bu önerme, $g = \mathbf{1}$ durumu olan @thm:arf-multiplicative-sum teoremini içerir. Ayrıca özdeşlikleri hızlı kontrol etmeyi sağlar: iki çarpımsal fonksiyon, asal kuvvetlerinde aynı olur olmaz eşittir.
 
-## Çarpımları ve terslerini hesaplamak
+## Çarpımları ve tersleri hesaplamak
 
 $f * g$ fonksiyonunu $1, \dots, N$ üzerinde tablolamak için $de \leq N$ olan $(d, e)$ ikililerinin hepsini dolaşın ve $f(d) g(e)$ değerini tablonun $de$ yerindeki elemanına ekleyin. Ters, @thm:arf-convolution-group teoreminin ispatını izler: $g(1), g(2), \dots$ değerlerini sırayla hesaplayın ve her yeni değeri ona ihtiyaç duyan toplamlara ekleyin.
 

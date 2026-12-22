@@ -14,7 +14,7 @@ Lessing sığır problemini 1773'te yayımladı. Amthor onu 1880'de $D_0 = 4\,72
 
 ## Buradan nereye
 
-Bölüm 9, ikinci dereceden başka Diofant denklemlerini çözer ve bunlardan bazıları için Pell denklemini kullanır. Bölüm 12, Pell denklemleriyle olimpiyat problemlerinde, çoğu kez Vieta atlamasından sonra karşılaşır. T2'de esas çözüm, $\mathbb{Q}(\sqrt d)$ gerçek kuadratik cisminin tam sayılar halkasının tersinir bir elemanı olur ve @prop:pell-general-classes önermesindeki sınıflar ideal sınıfları olur. Lenstra'nın derlemesi, $\log \varepsilon$ ile ölçülen esas çözümün büyüklüğünün, çözümü basamak basamak yazan her yöntemin maliyetini neden belirlediğini açıklar [@lenstra2002].
+Bölüm 9, ikinci dereceden başka Diofant denklemlerini çözer ve bunlardan bazıları için Pell denklemini kullanır. Bölüm 12, Pell denklemleriyle olimpiyat problemlerinde, çoğu kez Vieta atlamasından sonra karşılaşır. T2'de esas çözüm, $\mathbb{Q}(\sqrt d)$ gerçek kuadratik cisminin tam sayılar halkasının tersinir bir elemanı olur ve @prop:pell-general-classes önermesindeki sınıflar ideal sınıfları olur. Lenstra'nın derlemesi, esas çözümün $\log \varepsilon$ ile ölçülen büyüklüğünün, çözümü basamak basamak yazan her yöntemin maliyetini neden belirlediğini açıklar [@lenstra2002].
 
 ## Başka kitaplar
 

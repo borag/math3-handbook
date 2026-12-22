@@ -78,9 +78,9 @@ Yalnızca 0 içeren 0'ın satırını ve sütununu atlayın. 5 modülünde 1, 2,
 :::
 
 ::: solution exr:zn-square-roots-of-one
-1. Kökler $p^k \mid (x - 1)(x + 1)$ koşulunu sağlar. İki çarpanın farkı 2'dir, bu yüzden tek asal $p$ bunlardan en çok birini böler ve $p^k$ o çarpanı böler. Böylece $x \equiv 1$ ya da $x \equiv -1$ olur, bunlar iki farklı sınıftır.
-2. 2 modülünde kök 1'dir, 4 modülünde kökler 1 ve 3'tür. $k \geq 3$ olsun. Bir $x$ kökü tektir, dolayısıyla $x - 1$ ve $x + 1$ çifttir ve bunlardan biri bir tek sayının $2$ katıdır. Böylece $2^k$ çarpımı ancak ve ancak $2^{k-1}$ diğer çarpanı bölüyorsa, yani $x \equiv \pm 1 \pmod{2^{k-1}}$ ise böler. Bu, $2^k$ modülünde $1$, $-1$, $1 + 2^{k-1}$ ve $-1 + 2^{k-1}$ olmak üzere dört sınıf verir.
-3. @prop:zn-root-count gereğince $N(n) = 2^r c$ olur; burada $r$, $n$'yi bölen tek asalların sayısıdır. $c$ çarpanı, $n$'deki 2'nin üssü 0, 1, 2 ya da en az 3 olduğunda sırasıyla 1, 1, 2 ya da 4'tür. Örneğin @fig:zn-root-counts içindeki resimde olduğu gibi $N(60) = 2^2 \cdot 2 = 8$.
+1. Kökler $p^k \mid (x - 1)(x + 1)$ koşulunu sağlar. İki çarpanın farkı 2'dir, bu yüzden tek sayı olan $p$ asalı bunlardan en çok birini böler ve $p^k$ o çarpanı böler. Böylece $x \equiv 1$ ya da $x \equiv -1$ olur, bunlar iki farklı sınıftır.
+2. 2 modülünde kök 1'dir, 4 modülünde kökler 1 ve 3'tür. $k \geq 3$ olsun. Bir $x$ kökü tek sayıdır, dolayısıyla $x - 1$ ve $x + 1$ çifttir ve bunlardan biri $2$ ile bir tek sayının çarpımıdır. Böylece $2^k$ çarpımı ancak ve ancak $2^{k-1}$ diğer çarpanı bölüyorsa, yani $x \equiv \pm 1 \pmod{2^{k-1}}$ ise böler. Bu, $2^k$ modülünde $1$, $-1$, $1 + 2^{k-1}$ ve $-1 + 2^{k-1}$ olmak üzere dört sınıf verir.
+3. @prop:zn-root-count gereğince $N(n) = 2^r c$ olur; burada $r$, $n$'yi bölen ve tek sayı olan asalların sayısıdır. $c$ çarpanı, $n$'deki 2'nin üssü 0, 1, 2 ya da en az 3 olduğunda sırasıyla 1, 1, 2 ya da 4'tür. Örneğin @fig:zn-root-counts içindeki resimde olduğu gibi $N(60) = 2^2 \cdot 2 = 8$.
 :::
 
 ::: solution exr:zn-wilson-13
@@ -88,7 +88,7 @@ Wilson teoremine göre $10! \equiv -1 \equiv 10 \pmod{11}$. 13 modülünde @fig:
 :::
 
 ::: solution exr:zn-half-factorial
-$(p - 1)! = \prod_{k=1}^{h} k (p - k)$ içinde her $p - k \equiv -k$ olur. Böylece $-1 \equiv (p - 1)! \equiv (-1)^h (h!)^2$ ve $(h!)^2 \equiv (-1)^{h+1} = (-1)^{(p+1)/2}$ bulunur. $p \equiv 1 \pmod 4$ için $(p + 1)/2$ tektir, dolayısıyla $x = h!$ için $x^2 \equiv -1$ olur. $p = 13$ için $6! = 720 \equiv 5$ ve gerçekten de $25 = 26 - 1$.
+$(p - 1)! = \prod_{k=1}^{h} k (p - k)$ içinde her $p - k \equiv -k$ olur. Böylece $-1 \equiv (p - 1)! \equiv (-1)^h (h!)^2$ ve $(h!)^2 \equiv (-1)^{h+1} = (-1)^{(p+1)/2}$ bulunur. $p \equiv 1 \pmod 4$ için $(p + 1)/2$ tek sayıdır, dolayısıyla $x = h!$ için $x^2 \equiv -1$ olur. $p = 13$ için $6! = 720 \equiv 5$ ve gerçekten de $25 = 26 - 1$.
 :::
 
 ::: solution exr:zn-many-roots
@@ -123,7 +123,7 @@ $n \geq 3$ için $x^2 \equiv 1$ denkliğinin bir $x$ kökü hiçbir zaman $-x$'e
 :::
 
 ::: hint exr:zn-wilson-history
-@prop:zn-fermat-factor önermesinde $x$ yerine $-x$ yazın. Tek $p$ için $p - 1$ çifttir, bu yüzden $(x + 1) \cdots (x + p - 1) \equiv x^{p-1} - 1$ katsayı katsayı doğrudur. Solda $x^{p-1-j}$'nin katsayısı $e_j$'dir, dolayısıyla $1 \leq j \leq p - 2$ için $e_j \equiv 0$ olur. Lagrange aynı denklikleri başka bir yolla buldu: $P(x) = (x + 1) \cdots (x + p - 1)$ için $(x + 1) P(x + 1)$ ile $(x + p) P(x)$'in katsayılarını karşılaştırdı [@weil1984]. Sonra $x = 1$ koyun: $P(1) = p!$ sayısı $p$'nin katıdır, dolayısıyla $1 + e_1 + \dots + e_{p-1} \equiv 0$ ve $(p - 1)! = e_{p-1} \equiv -1$ olur.
+@prop:zn-fermat-factor önermesinde $x$ yerine $-x$ yazın. Tek sayı olan $p$ için $p - 1$ çift sayıdır, bu yüzden $(x + 1) \cdots (x + p - 1) \equiv x^{p-1} - 1$ katsayı katsayı doğrudur. Solda $x^{p-1-j}$'nin katsayısı $e_j$'dir, dolayısıyla $1 \leq j \leq p - 2$ için $e_j \equiv 0$ olur. Lagrange aynı denklikleri başka bir yolla buldu: $P(x) = (x + 1) \cdots (x + p - 1)$ için $(x + 1) P(x + 1)$ ile $(x + p) P(x)$'in katsayılarını karşılaştırdı [@weil1984]. Sonra $x = 1$ koyun: $P(1) = p!$ sayısı $p$'nin katıdır, dolayısıyla $1 + e_1 + \dots + e_{p-1} \equiv 0$ ve $(p - 1)! = e_{p-1} \equiv -1$ olur.
 :::
 
 ::: solution exr:zn-roots-compute

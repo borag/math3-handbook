@@ -27,7 +27,7 @@ $p > 3$ bir asal olsun. $p$ modülündeki ilkel köklerden $1, \dots, p - 1$ ara
 :::
 
 ::: exercise exr:ord-inverse-order {level=2}
-$n \geq 3$ ve $\gcd(a, n) = 1$ olsun. $\operatorname{ord}_n(n - 1) = 2$ ve $\operatorname{ord}_n(a^{-1}) = \operatorname{ord}_n(a)$ olduğunu gösterin. $\operatorname{ord}_n(a)$ tek ise $\operatorname{ord}_n(-a)$ kaçtır?
+$n \geq 3$ ve $\gcd(a, n) = 1$ olsun. $\operatorname{ord}_n(n - 1) = 2$ ve $\operatorname{ord}_n(a^{-1}) = \operatorname{ord}_n(a)$ olduğunu gösterin. $\operatorname{ord}_n(a)$ tek sayı ise $\operatorname{ord}_n(-a)$ kaçtır?
 :::
 
 ::: exercise exr:ord-fifth-powers {level=2}
@@ -43,7 +43,7 @@ $\gcd(m, n) = 1$ ve $\gcd(a, mn) = 1$ olsun. $\operatorname{ord}_{mn}(a) = \oper
 :::
 
 ::: exercise exr:ord-safe-prime {level=3}
-$p$ ve $q = 2p + 1$ tek asallar olsun. $1 < a < q - 1$ koşulunu sağlayan her $a$'nın $q$ modülündeki mertebesinin $p$ ya da $2p$ olduğunu ve $a$ ile $-a$'dan tek birinin $q$ modülünde ilkel kök olduğunu gösterin. Bunu $q = 23$ ve $a = 5$ için kontrol edin.
+$p$ ve $q = 2p + 1$ tek sayı olan asallar olsun. $1 < a < q - 1$ koşulunu sağlayan her $a$'nın $q$ modülündeki mertebesinin $p$ ya da $2p$ olduğunu ve $a$ ile $-a$'dan tek birinin $q$ modülünde ilkel kök olduğunu gösterin. Bunu $q = 23$ ve $a = 5$ için kontrol edin.
 :::
 
 ::: exercise exr:ord-power-sums {level=3}
@@ -71,13 +71,13 @@ Hooley, genelleştirilmiş Riemann hipotezi altında, 2'nin ilkel kök olduğu $
 Heath-Brown, Artin sanısının en çok iki asal için geçersiz olabileceğini ispatladı.
 
 1. Buradan 2, 3 ve 5'ten en az birinin sonsuz sayıda asal modülünde ilkel kök olduğunu çıkarın.
-2. $p$ bir tek asal, $a$ ve $b$ de $p$ modülünde kare olmayan tersinir elemanlar olsun. İndeksleri kullanarak $ab$'nin bir kare olduğunu gösterin. Yani $a$, $b$ ve $ab$'den en çok ikisi $p$ modülünde ilkel köktür.
+2. $p$ tek sayı olan bir asal, $a$ ve $b$ de $p$ modülünde kare olmayan tersinir elemanlar olsun. İndeksleri kullanarak $ab$'nin bir kare olduğunu gösterin. Yani $a$, $b$ ve $ab$'den en çok ikisi $p$ modülünde ilkel köktür.
 :::
 
 ::: exercise exr:ord-diffie-hellman-paper {level=4 source=diffie1976}
-Diffie ve Hellman değişimlerini 1976'da önerdi. $p$ modülünde indeksleri hesaplayabilen bir dinleyicinin anahtarı bulabileceğini açıklayın. $p$, $g$, $g^a$ ve $g^b$ değerlerinden $g^{ab}$'yi bulabilen bir dinleyicinin indeksleri de hesaplayıp hesaplayamayacağını kimse bilmiyor. Sonra $p = 101$ ve $g = 2$ ile, $a = 37$ ve $b = 58$ gizli sayılarıyla değişimi yapın.
+Diffie ve Hellman değişimlerini 1976'da önerdi. $p$ modülünde indeksleri hesaplayabilen bir dinleyicinin anahtarı neden bulabileceğini açıklayın. $p$, $g$, $g^a$ ve $g^b$ değerlerinden $g^{ab}$'yi bulabilen bir dinleyicinin indeksleri de hesaplayıp hesaplayamayacağını kimse bilmiyor. Sonra $p = 101$ ve $g = 2$ ile, $a = 37$ ve $b = 58$ gizli sayılarıyla değişimi yapın.
 :::
 
 ::: exercise exr:ord-least-roots-compute {level=2 compute=true}
-`modarith` paketindeki `PrimitiveRoot` fonksiyonuyla $10^5$'in altındaki her asalın en küçük ilkel kökünü hesaplayın. Hangi asalın en büyük ilkel kökü var? Asalların hangi oranında bu kök 2'dir ve bu oran @sec:ord-decimals kısmındaki $0.3739558$ sabitiyle nasıl karşılaştırılır? Sonra $10^5$'in altındaki asallardan 10'un ilkel kök olduğu asalların oranını hesaplayın.
+`modarith` paketindeki `PrimitiveRoot` fonksiyonuyla $10^5$'in altındaki her asalın en küçük ilkel kökünü hesaplayın. Bu en küçük ilkel kök hangi asalda en büyüktür? Asalların hangi oranında bu kök 2'dir ve bu oran @sec:ord-decimals kısmındaki $0.3739558$ sabitiyle nasıl karşılaştırılır? Sonra $10^5$'in altındaki asallardan 10'un ilkel kök olduğu asalların oranını hesaplayın.
 :::

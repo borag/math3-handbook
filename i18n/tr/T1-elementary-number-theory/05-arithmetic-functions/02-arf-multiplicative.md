@@ -22,7 +22,7 @@ $f$ çarpımsal olsun ve $n = p_1^{a_1} \cdots p_r^{a_r}$ olsun; burada $p_i$ fa
 $$
 f(n) = f(p_1^{a_1}) f(p_2^{a_2}) \cdots f(p_r^{a_r}) .
 $$
-Demek ki bir çarpımsal fonksiyon, asal kuvvetlerdeki değerleriyle belirlenir ve bu değerlerin her seçimi bir çarpımsal fonksiyon verir. Tam çarpımsal bir fonksiyon asallardaki değerleriyle belirlenir, çünkü o zaman $f(p^a) = f(p)^a$ olur.
+Demek ki bir çarpımsal fonksiyon, asal kuvvetlerindeki değerleriyle belirlenir ve bu değerlerin her seçimi bir çarpımsal fonksiyon verir. Tam çarpımsal bir fonksiyon asallardaki değerleriyle belirlenir, çünkü o zaman $f(p^a) = f(p)^a$ olur.
 
 Şimdiye kadarki örnekler şöyle sınıflanır.
 
@@ -60,7 +60,7 @@ F(mn) = \sum_{d_1 \mid m} \sum_{d_2 \mid n} f(d_1) f(d_2) = \Big( \sum_{d_1 \mid
 $$
 :::
 
-$f = \mathbf{1}$ alındığında teorem $\tau$'nun çarpımsal olduğunu, $f(n) = n^k$ alındığında $\sigma_k$ için aynısını gösterir. Asal kuvvetlerdeki değerleri bulmak kolaydır: $p^a$'nın bölenleri $1, p, \dots, p^a$ sayılarıdır.
+$f = \mathbf{1}$ alındığında teorem $\tau$'nun çarpımsal olduğunu, $f(n) = n^k$ alındığında $\sigma_k$ için aynısını gösterir. Asal kuvvetlerindeki değerleri bulmak kolaydır: $p^a$'nın bölenleri $1, p, \dots, p^a$ sayılarıdır.
 
 ::: proposition prop:arf-tau-sigma-formulas (Tau ve sigma için formüller)
 $n = p_1^{a_1} \cdots p_r^{a_r}$ olsun; burada $p_i$ farklı asallardır. O zaman

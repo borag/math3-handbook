@@ -9,7 +9,7 @@ reviewed_by: ""
 Legendre, “$a$, $p$ modülünde bir kare midir?” sorusunun cevabını bir sayı olarak yazdı.
 
 ::: definition def:qres-legendre (Legendre sembolü)
-$p$ bir tek asal ve $a$ bir tam sayı olsun. $a$'nın $p$ modülündeki **Legendre sembolü** (Legendre symbol) şudur:
+$p$ tek sayı olan bir asal ve $a$ bir tam sayı olsun. $a$'nın $p$ modülündeki **Legendre sembolü** (Legendre symbol) şudur:
 $$
 \left(\frac{a}{p}\right) = \begin{cases} 1 & \text{eğer } a \text{ şu modülde karesel kalan ise: } p, \\ -1 & \text{eğer } a \text{ şu modülde karesel kalan olmayan ise: } p, \\ 0 & \text{eğer } p \mid a. \end{cases}
 $$
@@ -20,7 +20,7 @@ Sembol bir kesir değildir ve “$a$'nın $p$'ye göre Legendre sembolü” diye
 Bir sembolü tanımdan hesaplamak için bir karekök aramamız gerekir. Euler tek bir kuvvetle yapılan bir test buldu; bu teste bugün **Euler ölçütü** (Euler's criterion) denir.
 
 ::: theorem thm:qres-euler-criterion (Euler ölçütü)
-$p$ bir tek asal ve $a$ bir tam sayı olsun. Bu durumda
+$p$ tek sayı olan bir asal ve $a$ bir tam sayı olsun. Bu durumda
 $$
 \left(\frac{a}{p}\right) \equiv a^{(p-1)/2} \pmod p.
 $$
@@ -30,7 +30,7 @@ $$
 $p \mid a$ ise iki taraf da $\equiv 0$ olur. $p \nmid a$ ve $b = a^{(p-1)/2}$ olsun. Fermat'nın küçük teoremi gereğince $b^2 = a^{p-1} \equiv 1$ olur, dolayısıyla @prop:qres-half gereğince $b \equiv 1$ ya da $b \equiv -1$ olur. $a \equiv x^2$ bir kalan ise $b \equiv x^{p-1} \equiv 1$ olur. Yani $(p - 1)/2$ kalanın her biri $x^{(p-1)/2} - 1$ polinomunun bir köküdür. @thm:zn-lagrange gereğince bu polinomun $p$ modülünde en çok $(p - 1)/2$ kökü vardır, bu yüzden hiçbir kalan olmayan bir kök değildir. Demek ki kalan olmayan bir $a$ için $b \not\equiv 1$, yani $b \equiv -1$ olur.
 :::
 
-İspatta ilkel kök kullanılmadı. Bir $g$ ilkel kökü ile de ölçüt açıktır: $g^{(p-1)/2}$'nin karesi 1'dir ve kendisi 1 değildir, bu yüzden $g^{(p-1)/2} \equiv -1$ olur; dolayısıyla $(g^k)^{(p-1)/2} \equiv (-1)^k$ olur. Bu değer, @prop:qres-even-index önermesinin söylediği gibi, çift $k$ için $1$, tek $k$ için $-1$'dir. @fig:qres-euler içindeki resim ölçütü 11 modülünde gösterir.
+İspatta ilkel kök kullanılmadı. Bir $g$ ilkel kökü ile de ölçüt açıktır: $g^{(p-1)/2}$'nin karesi 1'dir ve kendisi 1 değildir, bu yüzden $g^{(p-1)/2} \equiv -1$ olur; dolayısıyla $(g^k)^{(p-1)/2} \equiv (-1)^k$ olur. Bu değer, @prop:qres-even-index önermesinin söylediği gibi, $k$ çift sayıysa $1$, tek sayıysa $-1$'dir. @fig:qres-euler içindeki resim ölçütü 11 modülünde gösterir.
 
 ::: figure fig:qres-euler {fig=t1-qres-euler width=0.7}
 11 modülünde Euler ölçütü. Her $a$ için çubuk $a^5 \bmod 11$ değerini gösterir; bu değer $1$ ya da $10 \equiv -1$'dir. Çubuklar 1, 3, 4, 5 ve 9'da, yani 11 modülündeki karelerde yukarı çıkar.
@@ -43,7 +43,7 @@ $5^9 \bmod 19$ değerini ardışık kare almayla hesaplarız: $5^2 = 25 \equiv 6
 @prop:qres-even-index önermesindeki kurallar tek bir formül olur.
 
 ::: proposition prop:qres-multiplicative (Legendre sembolü çarpımsaldır)
-$p$ bir tek asal, $a$ ve $b$ tam sayılar olsun. Bu durumda
+$p$ tek sayı olan bir asal, $a$ ve $b$ tam sayılar olsun. Bu durumda
 $$
 \left(\frac{ab}{p}\right) = \left(\frac{a}{p}\right) \left(\frac{b}{p}\right),
 $$
@@ -61,7 +61,7 @@ Yani bir çarpımın sembolü sembollerin çarpımıdır ve $\left(\frac{q}{p}\r
 Euler ölçütü, tablo ve arama gerektirmeyen bir algoritma verir.
 
 ::: algorithm alg:qres-legendre (Euler ölçütüyle Legendre sembolü)
-1. girdi: bir tek asal $p$ ve bir $a$ tam sayısı
+1. girdi: tek sayı olan bir $p$ asalı ve bir $a$ tam sayısı
 2. $r = a^{(p-1)/2} \bmod p$ değerini ardışık kare almayla hesaplayın
 3. $r = 0$ ise 0 döndürün; $r = 1$ ise 1 döndürün; aksi hâlde $r = p - 1$'dir, $-1$ döndürün
 :::
