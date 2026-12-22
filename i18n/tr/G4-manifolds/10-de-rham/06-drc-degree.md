@@ -100,7 +100,7 @@ $$ H(x, t) = \cos(\pi t) \, x + \sin(\pi t) \, v(x) $$
 için $|H(x, t)| = 1$'dir, yani $H$, $S^n$ içinde birim dönüşümden antipodal dönüşüme giden pürüzsüz bir homotopidir. Dolayısıyla $\deg a = \deg \mathrm{id} = 1$ olur ve @prop:drc-antipodal gereğince $(-1)^{n+1} = 1$'dir. Yani $n$ tek sayıdır.
 :::
 
-$n = 2$ için bu, **boyutu çift sayı olan küreler için tüylü top teoremi**nin (hairy ball theorem for even spheres) ilk durumudur: $S^2$ üzerindeki her vektör alanının bir sıfırı vardır. @fig:drc-hairy-ball bir sıfırı olan bir alanı ve sıfırı olmayan bir alanın vereceği homotopiyi gösteriyor. İspat, G3'teki ispatın (@thm:ggb-hairy-ball) aksine indeks teorisi kullanmaz.
+$n = 2$ için bu, **çift boyutlu küreler için tüylü top teoremi**nin (hairy ball theorem for even spheres) ilk durumudur: $S^2$ üzerindeki her vektör alanının bir sıfırı vardır. @fig:drc-hairy-ball bir sıfırı olan bir alanı ve sıfırı olmayan bir alanın vereceği homotopiyi gösteriyor. İspat, G3'teki ispatın (@thm:ggb-hairy-ball) aksine indeks teorisi kullanmaz.
 
 ::: figure fig:drc-hairy-ball {fig=g4-drc-hairy-ball width=1.0}
 Tüylü top. (a) Düzlemin sabit bir alanının, kuzey kutbundan stereografik izdüşümün tersi altında $S^2$ üzerindeki görüntüsü. Akış çizgileri kuzey kutbundan geçen çemberlerdir ve alan yalnızca orada sıfırdır; indeksi $2$'dir. (b) $S^1$ üzerinde $v(x)$ birim alanının sıfırı yoktur ve $t \mapsto \cos(\pi t) \, x + \sin(\pi t) \, v(x)$ yayları her noktayı antipoduna taşır. $S^2$ üzerinde böyle bir homotopi, derecesi $-1$ olan antipodal dönüşümü birim dönüşüme homotop yapardı.
