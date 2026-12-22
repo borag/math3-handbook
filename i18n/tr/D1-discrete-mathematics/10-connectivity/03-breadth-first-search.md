@@ -1,7 +1,7 @@
 ---
 title: Uzaklık ve genişlik öncelikli arama
 source: content/D1-discrete-mathematics/10-connectivity/03-breadth-first-search.md
-source_hash: "9726e7dc"
+source_hash: "8f796caf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kasabadan ötekine en kısa yolculuk kaç tren aktarması ister? Bir çizged
 
 ::: definition def:graph-distance (Uzaklık)
 $u$ ve $v$, bir $G$ çizgesinin köşeleri olsun. $u$'dan $v$'ye giden bir yürüyüşün en küçük uzunluğuna **uzaklık** (distance) denir ve $d(u, v)$ ile gösterilir. $v$ köşesine $u$'dan erişilemiyorsa $d(u, v) = \infty$ alırız.
+:::
+
+::: lean def:graph-distance
 :::
 
 @prop:walk-contains-path gereğince en kısa yürüyüş bir yoldur, bu yüzden $d(u, v)$ aynı zamanda $u$'dan $v$'ye giden bir yolun en küçük uzunluğudur. Uzaklık, geometrideki uzaklığın özelliklerine sahiptir: ancak ve ancak $u = v$ ise $d(u, v) = 0$ olur, $d(u, v) = d(v, u)$ olur ve şu eşitsizlik geçerlidir:
@@ -28,6 +31,9 @@ Bir başlangıç köşesi $s$ seçin. Uzaklığı 1 olan köşeler $s$'nin komş
 3. $\quad$ kuyruğun başındaki $u$ köşesini alın
 4. $\quad$ $u$'nun $\mathrm{dist}(v) = -1$ olan her $v$ komşusu için:
 5. $\quad\quad$ $\mathrm{dist}(v) = \mathrm{dist}(u) + 1$ ve $\mathrm{parent}(v) = u$ yapın, $v$'yi kuyruğun sonuna koyun
+:::
+
+::: lean alg:bfs
 :::
 
 $-1$ değeri, aramanın henüz bulmadığı bir köşeyi işaretler. `examples/D1/bfs` içindeki `Search` fonksiyonu bu adımları Bölüm 9'daki çizge tipi üzerinde yapar:

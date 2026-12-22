@@ -1,7 +1,7 @@
 ---
 title: Tutte'nin f-faktör teoremi
 source: content/D3-graph-theory/03-factors/05-fctr-f-factor.md
-source_hash: "ef728db4"
+source_hash: "d752bf53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Bir $k$-faktör, bütün $v$ köşeleri için $f(v) = k$ olan bir $f$-faktördü
 Solda: dört ayrıtlı ve $f(v) = 2$ olan bir $v$ köşesi. Sağda: onun düzeneği; dört dış köşe $o_1, \dots, o_4$ ve içi boş çizilmiş $4 - 2 = 2$ iç köşe vardır. İç köşeler eşlemede $o_1$ ile $o_3$'ü alır. $o_2$ ve $o_4$ köşeleri kendi ayrıtları boyunca eşlenmek zorundadır, bu yüzden $v$, $e_2$ ve $e_4$ ayrıtlarını tutar.
 :::
 
-::: theorem thm:fctr-gadget (Tutte'nin düzeneği)
+::: theorem thm:fctr-gadget (Tutte'nin düzeneği) {lean="none: Mathlib has no f-factors; the gadget graph and its matchings are a long proof"}
 Her $v$ köşesi için $f(v) \le \deg_G(v)$ olsun. O zaman $G$'nin ancak ve ancak $G_f$'nin bir mükemmel eşlemesi varsa bir $f$-faktörü vardır.
 :::
 
@@ -91,7 +91,7 @@ Sonra `blossom.Max` düzeneği eşler ve dış uçları eşlenmiş ayrıtlar fak
 
 Tutte teoremini $G_f$ çizgesine uygulamak, $G$'nin kendisi üzerine bir koşul verir. Bir $X$ köşe kümesi için $f(X) = \sum_{v \in X} f(v)$ yazın. Ayrık $S$ ve $T$ kümeleri için, $f(C)$ ile $C$ ve $T$ arasındaki ayrıtların sayısının toplamı tek sayı ise $G - S - T$ çizgesinin bir $C$ bileşenine *tek* deyin ve $q(S, T)$ tek bileşenlerin sayısı olsun.
 
-::: theorem thm:fctr-f-factor (Tutte'nin $f$-faktör teoremi)
+::: theorem thm:fctr-f-factor (Tutte'nin $f$-faktör teoremi) {lean="none: Tutte's f-factor theorem is not in Mathlib; the proof is long"}
 Bir $G$ çizgesinin ancak ve ancak köşelerin bütün ayrık $S$ ve $T$ kümeleri için
 $$ f(S) - f(T) + \sum_{v \in T} \deg_{G - S}(v) - q(S, T) \ge 0 $$
 koşulu sağlanıyorsa bir $f$-faktörü vardır.
@@ -103,7 +103,7 @@ Bütün $v$ için $f(v) = 1$ ve $T = \emptyset$ olduğunda koşul $\lvert S \rve
 
 Dereceleri $d_1, \dots, d_n$ olan basit bir çizge, $f(v_i) = d_i$ olmak üzere $K_n$'nin bir $f$-faktörüdür. $K_n$ için @thm:fctr-f-factor teoremindeki koşul basit bir biçim alır. Erdős ve Gallai bu koşulu ilk olarak, başka yollarla buldu.
 
-::: theorem thm:fctr-erdos-gallai (Erdős ve Gallai)
+::: theorem thm:fctr-erdos-gallai (Erdős ve Gallai) {lean="none: the Erdős-Gallai theorem is not in Mathlib; the proof is long"}
 $d_1 \ge d_2 \ge \dots \ge d_n \ge 0$ tam sayılar olsun. Bu sayılar ancak ve ancak $d_1 + \dots + d_n$ toplamı çiftse ve her $k = 1, \dots, n$ için şu eşitsizlik sağlanıyorsa basit bir çizgenin dereceleridir:
 $$ \sum_{i \le k} d_i \le k(k - 1) + \sum_{i > k} \min(d_i, k) . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Rastgele sıralar"
 source: content/D4-probabilistic-method/01-first-moment/04-fmm-set-pairs.md
-source_hash: "fd1a18f7"
+source_hash: "64af9722"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Rastgele nesnenin bir boyama olması gerekmez. Sonlu bir kümenin düzgün dağ�
 
 Sonlu kümelerden oluşan $(A_1, B_1), \dots, (A_h, B_h)$ ikililerini alalım; her $i$ için $A_i \cap B_i = \emptyset$ ve bütün $i \ne j$ için $A_i \cap B_j \ne \emptyset$ olsun. Her $i$ için $|A_i| = a$ ve $|B_i| = b$ ise en çok kaç ikili olabilir? $\{1, \dots, a + b\}$ kümesinin $a$ elemanlı herhangi bir $A$ alt kümesini ve onun tümleyeni $B$'yi alın. Bu $\binom{a+b}{a}$ ikili koşulu sağlar, çünkü $A_i \cap B_j = \emptyset$ demek $A_i \subseteq A_j$ demektir ve bu, aynı büyüklükteki kümeler için $i = j$ anlamına gelir. Bollobás hiçbir ailenin daha iyisini yapamadığını ispatladı [@bollobas1965].
 
-::: theorem thm:fmm-set-pairs (Bollobás)
+::: theorem thm:fmm-set-pairs (Bollobás) {lean="none: the random-permutation proof is long, and Mathlib does not have the theorem"}
 $(A_1, B_1), \dots, (A_h, B_h)$, her $i$ için $|A_i| = a$ ve $|B_i| = b$ olan sonlu küme ikilileri olsun. $A_i \cap B_j = \emptyset$ ancak ve ancak $i = j$ ise sağlanıyorsa,
 $$
 h \le \binom{a + b}{a}.

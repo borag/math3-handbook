@@ -1,7 +1,7 @@
 ---
 title: "Yalıtılmış köşeler ve bağlantılılık"
 source: content/D4-probabilistic-method/04-random-graphs/04-gnp-connectivity.md
-source_hash: "a22044e7"
+source_hash: "0198f819"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $n \ge 2$ köşeli bağlantılı bir çizgenin yalıtılmış köşesi, yani der
 
 Seyrek olayların bir $X$ sayımı çoğu zaman dağılımda bir Poisson dağılımına yakınsar. Bir ispat, $\mathbb{E}[X^{\underline{r}}]$ faktöriyel momentlerini, beklenen değeri $\lambda$ olan Poisson dağılımının faktöriyel momentleri olan $\lambda^r$ ile karşılaştırır. Burada $X^{\underline{r}}$, farklı nesnelerden oluşan sıralı $r$-lileri sayar.
 
-::: proposition prop:gnp-factorial-moments (Faktöriyel momentler yöntemi)
+::: proposition prop:gnp-factorial-moments (Faktöriyel momentler yöntemi) {lean="none: the method of moments for the Poisson law; the proof is long"}
 $\lambda > 0$ olsun ve $X_n$, değerleri $\{0, 1, 2, \dots\}$ içinde olan, momentleri sonlu rastgele değişkenler olsun. Her $r \ge 1$ tam sayısı için $\mathbb{E}[X_n^{\underline{r}}] \to \lambda^r$ ise her $k \ge 0$ için $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ olur.
 :::
 
@@ -28,7 +28,7 @@ ve tek sayı olan $t$ için aynısı $\ge$ ile geçerlidir. $t$'yi, çift sayı 
 
 ## Yalıtılmış köşeler
 
-::: theorem thm:gnp-isolated-poisson (Yalıtılmış köşeler)
+::: theorem thm:gnp-isolated-poisson (Yalıtılmış köşeler) {lean="none: rests on prop:gnp-factorial-moments"}
 $c$ bir gerçek sabit, $p = (\ln n + c)/n$ ve $X$, $G(n, p)$'nin yalıtılmış köşelerinin sayısı olsun. O zaman her $r \ge 1$ için $\mathbb{E}[X^{\underline{r}}] \to e^{-cr}$ olur ve $X$ dağılımda, beklenen değeri $e^{-c}$ olan Poisson dağılımına yakınsar. Özel olarak $\mathbb{P}(X = 0) \to e^{-e^{-c}}$ olur.
 :::
 
@@ -48,7 +48,7 @@ $G(1000, (\ln n + c)/n)$'nin 1000 örneğindeki yalıtılmış köşeler (tohum 
 
 ## Bağlantılılık
 
-::: theorem thm:gnp-connectivity (G(n, p)'nin bağlantılılığı)
+::: theorem thm:gnp-connectivity (G(n, p)'nin bağlantılılığı) {lean="none: rests on thm:gnp-isolated-poisson and a count of small components; the proof is long"}
 $c$ bir gerçek sabit ve $p = (\ln n + c)/n$ olsun. O zaman
 $$ \mathbb{P}(G(n, p) \text{ bağlantılı}) \to e^{-e^{-c}} . $$ {#eq:gnp-connectivity}
 $c = c(n) \to \infty$ ise olasılık 1'e, $c = c(n) \to -\infty$ ise 0'a yakınsar.
@@ -85,7 +85,7 @@ $Q = (Q_n)$ aşikâr olmayan artan bir özellik olsun. Değerleri $(0, 1)$ için
 Sabit bir çarpan farkıyla bile keskin eşik olmayan bir eşik fonksiyonuna [kaba eşik]{.idx} denir.
 :::
 
-::: corollary cor:gnp-connectivity-sharp (Bağlantılılığın keskin bir eşiği vardır)
+::: corollary cor:gnp-connectivity-sharp (Bağlantılılığın keskin bir eşiği vardır) {lean="none: rests on thm:gnp-connectivity"}
 $\ln n / n$ fonksiyonu, bağlantılılık için ve ayrıca yalıtılmış köşesi olmama özelliği için bir keskin eşiktir.
 :::
 

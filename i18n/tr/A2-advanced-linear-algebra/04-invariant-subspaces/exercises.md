@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/exercises.md
-source_hash: "a5c40e27"
+source_hash: "6b8783ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ $\mathbb{R}^4$ içinde $U = \operatorname{span}((1, 0, 1, 0), (0, 1, 0, 1))$ ve 
 
 ::: exercise exr:inv-lean-kernel {level=2 lean=true}
 $S$ ve $T$, $V$ üzerinde $ST = TS$ olan operatörler olsun. $\ker T$ ve $\operatorname{im} T$ alt uzaylarının $S$ altında değişmez olduğunu ispatlayın. $\mathbb{R}^2$ üzerinde, birbiriyle değişmeli olmayan ve $\ker T$'nin $S$ altında değişmez olmadığı $S$ ve $T$ operatörlerine bir örnek verin.
+:::
+
+::: lean exr:inv-lean-kernel
 :::
 
 ::: exercise exr:inv-projection-family {level=3}

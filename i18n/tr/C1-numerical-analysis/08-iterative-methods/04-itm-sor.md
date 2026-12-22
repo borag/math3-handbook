@@ -1,7 +1,7 @@
 ---
 title: Ardışık aşırı gevşetme
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "f547ae78"
+source_hash: "13207c0d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Gauss-Seidel yöntemi her noktada $x_i$ değerini, $i$ numaralı denklemi sağla
 ::: definition def:itm-sor (Ardışık aşırı gevşetme)
 $A$ matrisinin köşegeni sıfırdan farklı olsun ve $\omega$ bir gerçek sayı olsun. $\omega$ [gevşetme parametresi]{.idx} olmak üzere **ardışık aşırı gevşetme** (successive over-relaxation, SOR) yöntemi, $i = 1, \dots, n$ için sırayla şunu hesaplar:
 $$ (x_{k + 1})_i = (x_k)_i + \omega \bigl( \tilde{x}_i - (x_k)_i \bigr) , \qquad \tilde{x}_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-sor}
+:::
+
+::: lean def:itm-sor
 :::
 
 Burada $\tilde{x}_i$ Gauss-Seidel değeridir ve SOR, o değere giden yolun $\omega$ kesri kadarını alır. $\omega = 1$ için yöntem Gauss-Seidel olur, $\omega > 1$ için hedefi aşar, $\omega < 1$ için de eksik gevşetme adı verilir. @eq:itm-sor denklemini $a_{ii}$ ile çarpın ve yeni değerleri sol tarafta toplayın:

@@ -1,7 +1,7 @@
 ---
 title: "İlk eşiklerin ötesi"
 source: content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md
-source_hash: "8969dd27"
+source_hash: "36b6a8af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Sayılabilir bir $R$ çizgesi şunu sağladığında *genişleme özelliğine* s
 
 Tanım boş değildir: @ex:gnp-bit bir Rado çizgesi verir; @prop:gnp-rado da rastgele bir sayılabilir çizgenin 1 olasılıkla bir Rado çizgesi olduğunu gösterir.
 
-::: proposition prop:gnp-rado (Sayılabilir rastgele çizge)
+::: proposition prop:gnp-rado (Sayılabilir rastgele çizge) {lean="none: needs `G(ℕ, p)` as a measure and a back-and-forth isomorphism; the proof is long"}
 $0 < p < 1$ olsun.
 
 1. 1 olasılıkla $G(\mathbb{N}, p)$ genişleme özelliğine sahiptir.
@@ -49,7 +49,7 @@ Genişleme özelliği. (a) Ayrık ve sonlu $U$ ve $W$ kümeleri için, ikisinin 
 
 Bir [[perfect-matching|mükemmel eşleme]] için hiç yalıtılmış köşe olmaması, bir [[hamiltonian-cycle|Hamilton döngüsü]] için her derecenin en az 2 olması gerekir. Her iki özellik için de son engel bu yerel engeldir.
 
-::: proposition prop:gnp-hamilton (Eşlemeler ve Hamilton döngüleri, ispatsız)
+::: proposition prop:gnp-hamilton (Eşlemeler ve Hamilton döngüleri, ispatsız) {lean="none: a cited result, stated without proof in the book"}
 $c$ bir gerçek sabit olsun.
 
 1. $n$ çift sayı ve $p = (\ln n + c)/n$ olsun. O zaman $\mathbb{P}(G(n, p) \text{'nin bir mükemmel eşlemesi var}) \to e^{-e^{-c}}$ olur.

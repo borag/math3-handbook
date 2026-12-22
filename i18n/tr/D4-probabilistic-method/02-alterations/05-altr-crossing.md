@@ -1,7 +1,7 @@
 ---
 title: "Kesişme lemması"
 source: content/D4-probabilistic-method/02-alterations/05-altr-crossing.md
-source_hash: "39ce247e"
+source_hash: "19435f70"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir çizgenin, düzlemde hiçbir iki ayrıtı kesişmeyen bir çizimi varsa çiz
 
 Bir $G$ çizgesinin bir çizimi, her köşeyi düzlemin kendine ait bir noktasına, her ayrıtı da iki ucunu birleştiren ve başka hiçbir köşeden geçmeyen basit bir eğriye koyar. Şu üç özelliği olan bir çizime iyi deriz. Herhangi iki ayrıt sonlu sayıda noktada buluşur. Ortak bir ucu olan iki ayrıt yalnızca o uçta buluşur. Ortak ucu olmayan iki ayrıt en çok bir kez buluşur ve orada kesişir. Kesişme, ortak ucu olmayan ve buluşan bir ayrıt ikilisidir. Ayrıtları doğru parçaları olan ve hiçbir üç köşesi aynı doğru üzerinde olmayan çizimler iyidir. @fig:altr-crossing, $K_6$'nın böyle iki çizimini gösteriyor.
 
-::: definition def:altr-crossing-number (Kesişme sayısı)
+::: definition def:altr-crossing-number (Kesişme sayısı) {lean="none: drawings of graphs in the plane are not in Mathlib"}
 Bir $G$ çizgesinin iyi bir çizimindeki kesişmelerin sayısının alabileceği en küçük değere $G$'nin **kesişme sayısı** (crossing number) denir ve $\operatorname{cr}(G)$ ile gösterilir.
 :::
 
@@ -22,7 +22,7 @@ $K_6$'nın ayrıtları doğru parçaları olan iki çizimi. (a) Düzgün altıge
 
 ## Euler formülünden bir sınır
 
-::: proposition prop:altr-crossing-euler (Euler formülünden kesişmeler)
+::: proposition prop:altr-crossing-euler (Euler formülünden kesişmeler) {lean="none: needs drawings in the plane and Euler's formula, not in Mathlib"}
 $G$'nin $n \ge 3$ köşesi ve $m$ ayrıtı olsun. O zaman $\operatorname{cr}(G) \ge m - 3n + 6$. Demek ki her $G$ çizgesi için $\operatorname{cr}(G) \ge m - 3n$.
 :::
 
@@ -38,7 +38,7 @@ $K_6$ için sınır $15 - 18 + 6 = 3$'tür ve @fig:altr-crossing (b) içindeki �
 
 ## Kesişme lemması
 
-::: theorem thm:altr-crossing-lemma (Kesişme lemması)
+::: theorem thm:altr-crossing-lemma (Kesişme lemması) {lean="none: rests on the crossing number, which needs drawings in the plane"}
 $G$'nin $n$ köşesi ve $m \ge 4n$ ayrıtı olsun. O zaman
 $$ \operatorname{cr}(G) \ge \frac{m^3}{64 n^2} . $$
 :::
@@ -96,7 +96,7 @@ Programın testleri, düzgün altıgen üzerindeki $K_6$ için 15, düzgün beş
 
 $P$ düzlemde sonlu bir nokta kümesi, $L$ de sonlu bir doğru kümesi olsun. Geliş, $q \in P$, $\ell \in L$ ve $q$, $\ell$ üzerinde olan bir $(q, \ell)$ ikilisidir. $I(P, L)$ gelişlerin sayısı olsun. İki noktadan tek bir doğru geçer, bu yüzden kısa bir sayım $I(P, L) \le \lvert P \rvert \lvert L \rvert^{1/2} + \lvert L \rvert$ verir; E. Szemerédi ve W. T. Trotter doğru mertebeyi buldu [@szemereditrotter1983]. L. A. Székely, kesişme lemmasının kısa bir ispat verdiğini gördü [@szekely1997].
 
-::: theorem thm:altr-szemeredi-trotter (Szemerédi ve Trotter)
+::: theorem thm:altr-szemeredi-trotter (Szemerédi ve Trotter) {lean="none: rests on the crossing lemma"}
 Düzlemde sonlu bir $P$ nokta kümesi ve sonlu bir $L$ doğru kümesi için
 $$ I(P, L) \le 4 \bigl( \lvert P \rvert \lvert L \rvert \bigr)^{2/3} + 4 \lvert P \rvert + \lvert L \rvert . $$
 :::

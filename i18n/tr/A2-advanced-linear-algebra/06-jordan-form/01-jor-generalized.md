@@ -1,7 +1,7 @@
 ---
 title: Genelleştirilmiş özvektörler
 source: content/A2-advanced-linear-algebra/06-jordan-form/01-jor-generalized.md
-source_hash: "b3a13031"
+source_hash: "7f795666"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ kayma matrisinin tek bir özdeğe
 
 ::: definition def:jor-generalized-eigenvector (Genelleştirilmiş özvektör)
 $\lambda$, $F$ içinde olsun. Bir $k \geq 1$ için $(T - \lambda)^k v = 0$ olan $v \neq 0$ vektörüne $T$'nin $\lambda$ için bir **genelleştirilmiş özvektör**ü (generalized eigenvector) denir.
+:::
+
+::: lean def:jor-generalized-eigenvector
 :::
 
 ::: definition def:jor-generalized-eigenspace (Genelleştirilmiş özuzay)
@@ -30,6 +33,9 @@ Bir $k$ için $\ker S^k = \ker S^{k+1}$ ise her $j \geq 0$ için $\ker S^{k+j} =
 
 ::: proof
 $S^k v = 0$ ise $S^{k+1} v = S(S^k v) = 0$ olur. Demek ki çekirdekler büyür. $\ker S^k = \ker S^{k+1}$ olsun ve $S^{k+2} v = 0$ olsun. O zaman $S^{k+1}(Sv) = 0$ olur, yani $Sv$, $\ker S^{k+1} = \ker S^k$ içindedir. Böylece $S^{k+1} v = S^k(Sv) = 0$ ve $\ker S^{k+2} = \ker S^{k+1}$ olur. $j$ üzerinden tümevarım ikinci iddiayı verir. Zincir büyürken her adım boyuta en az $1$ ekler ve boyut en çok $n$'dir. Yani zincir en çok $n$ kez büyür ve $\ker S^n = \ker S^{n+1}$ olur.
+:::
+
+::: lean lem:jor-kernel-chain
 :::
 
 Böylece $n = \dim V$ olmak üzere $G_\lambda(T) = \ker (T - \lambda)^n$ olur. Hesap yaparken, art arda iki rank eşit olana kadar $r_k = \operatorname{rank}(A - \lambda I)^k$ ranklarını hesaplarız. O zaman $\dim \ker (A - \lambda I)^k = n - r_k$ olur.
@@ -62,6 +68,9 @@ $\lambda$, $F$ içinde olsun ve $G = G_\lambda(T)$ olsun.
 2. $(T - \lambda)^n$, $G$ üzerinde $0$'dır.
 3. $v$, $G$ içinde ve $(T - \mu) v = 0$ olsun. O zaman $(T - \lambda) v = (\mu - \lambda) v$ olur, yani $0 = (T - \lambda)^n v = (\mu - \lambda)^n v$. $\mu \neq \lambda$ olduğundan $v = 0$ çıkar. Böylece $T - \mu$, sonlu boyutlu değişmez alt uzay $G$ üzerinde birebir olur ve bu yüzden $G$ üzerinde tersinirdir.
 4. $\lambda$ bir özdeğerse özvektörleri $G$ içindedir. Tersine, $v \neq 0$ vektörü $G$ içinde olsun ve $k \geq 1$, $(T - \lambda)^k v = 0$ olan en küçük sayı olsun. O zaman $w = (T - \lambda)^{k-1} v \neq 0$ ve $(T - \lambda) w = 0$ olur, yani $w$ bir özvektördür.
+:::
+
+::: lean prop:jor-generalized-invariant
 :::
 
 Madde 3, $\lambda$ için bir genelleştirilmiş özvektörün başka hiçbir $\mu$ için genelleştirilmiş özvektör olmadığını söyler. Farklı özdeğerlerin genelleştirilmiş özuzayları yalnızca $0$'da kesişir.

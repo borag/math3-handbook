@@ -1,7 +1,7 @@
 ---
 title: "Eşleniklikler, Yoneda ve eşlenik funktör teoremi"
 source: content/F6-category-theory/13-mathlib/05-ctml-adjunctions.md
-source_hash: "ec9222ac"
+source_hash: "cb4c7a4a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Mathlib, `Adjunction.mkOfHomEquiv`'i şu birebir örten fonksiyona uygular:
 Bu fonksiyon üç adımda kurulur. `GrpCat`'in bir morfizması `ConcreteCategory.homEquiv` ile bir `FreeGroup α →* G` homomorfizması olur, bir homomorfizma `FreeGroup.lift.symm` ile bir `α → G` fonksiyonu olur ve bir fonksiyon `TypeCat.homEquiv.symm` ile tiplerin bir morfizması olur. `α`'daki doğallık, bir serbest gruptan çıkan ve üreteçlerde uyuşan iki homomorfizmanın eşit olmasından gelir; bu, `FreeGroup.ext_hom`'dur. Bu, @prop:adj-free-group ispatıdır.
 :::
 
+::: lean thm:ctml-free-group-adjunction
+:::
+
 Mathlib'in iki serbest funktörü daha aynı biçimdedir. `AddCommGrpCat.adj` serbest değişmeli grubun eşlenikliğidir; `CommRingCat.adj` ise `α` değişkenleriyle $\mathbb{Z}$ üzerindeki polinomların `MvPolynomial α ℤ` değişmeli halkasının eşlenikliğidir. Bunlar @ex:adj-free-three örneğindeki serbest nesnelerdir. Bir eşlenikliğin üçgen özdeşlikleri birer alandır, bu yüzden bunların her biri için kullanıma hazırdır.
 
 ```lean
@@ -64,6 +67,9 @@ Bu fonksiyon bir `η` doğal dönüşümünü `η.app (op X) (𝟙 X)`'e gönder
 
 ::: proof
 Bu, $\alpha \mapsto \alpha_X(1_X)$ ve tersi $\alpha^x_Y(f) = F(f)(x)$ ile @thm:yon-lemma teoreminin 1. maddesidir. Mathlib'de iki fonksiyonun birbirinin tersi olduğunun ispatı, `η`'nın doğallığını `NatTrans.naturality_apply` biçiminde kullanan, `ext` ve ardından `simp`'tir.
+:::
+
+::: lean thm:ctml-yoneda
 :::
 
 Kitabın $\operatorname{Hom}(-, X)$'i `yoneda.obj X`, kitabın $F(X)$'i `F.obj (op X)`'tir ve kitabın $f \colon Y \to X$ morfizması `Cᵒᵖ` içinde `f.op` olarak görünür. Lemmanın üç örneği: `F = yoneda.obj X'` için, temsil edilebilir ön demetlerin doğal dönüşümleri ile `X ⟶ X'` morfizmaları arasındaki birebir örten fonksiyonu, yani @thm:yon-embedding teoremindeki Yoneda gömmesini verir. Bir ön sıralamanın ön demeti için, ancak ve ancak her `W ≤ U` için `W ≤ V` ise `U ≤ V` olduğunu söyler. Bir monoidin tek nesneli kategorisi için, $M$'den bir $S$ sağ $M$-kümesine giden sağ $M$-kümesi dönüşümlerinin $S$'nin elemanlarına karşılık geldiğini söyler.

@@ -1,7 +1,7 @@
 ---
 title: Kararlı eşlemeler
 source: content/D1-discrete-mathematics/12-matchings/05-stable-matchings.md
-source_hash: "d7ce0d97"
+source_hash: "f10b9880"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $n!$ tane mükemmel eşleme vardır, bu yüzden hepsini denetlemek büyük $n$ i
 7. $r$'nin $p$'yi tuttuğu $(p, r)$ çiftlerini döndürün
 :::
 
+::: lean alg:gale-shapley
+:::
+
 Bir teklif alan hiçbir teklifi kesin olarak kabul etmez. O ana kadarki en iyi teklifi tutar ve onu sonra bırakabilir. Bu nedenle yönteme [ertelenmiş kabul]{.idx} da denir. @fig:gale-shapley-rounds içindeki resim, yöntemi yukarıdaki listelerde, her turda bütün serbest teklif edenler aynı anda teklif ederek çalıştırıyor. 1. turda $A$ ve $B$, $1$'e; $C$ ise $2$'ye teklif eder. Teklif alan $1$, $B$'yi tercih eder, bu yüzden $B$'yi tutar ve $A$'yı reddeder. 2. turda $A$, $2$'ye teklif eder ve $2$, $A$'yı $C$'ye tercih eder, bu yüzden $C$ yeniden serbest olur. 3. turda $C$, $3$'e teklif eder ve bütün teklif edenler tutulmuş olur.
 
 ::: figure fig:gale-shapley-rounds {fig=d1-gale-shapley-rounds width=1.0}
@@ -51,7 +54,7 @@ Gale ve Shapley algoritmasının üç turu. Renkli ok, teklif alanın tuttuğu b
 
 $\{A2, B1, C3\}$ sonucu kararlıdır. $B$ ilk tercihine kavuşmuştur, bu yüzden hiçbir engelleyen çiftte yer almaz. $A$, $2$ yerine $1$'i tercih eder ama $1$, eşi $B$'yi $A$'ya tercih eder. $C$, $3$ yerine $2$'yi tercih eder ama $2$, eşi $A$'yı $C$'ye tercih eder.
 
-::: theorem thm:gale-shapley (Gale-Shapley teoremi)
+::: theorem thm:gale-shapley (Gale-Shapley teoremi) {lean="none: needs the bound on the number of proposals and the stability of the output of `matchGaleShapley`; the proof is long"}
 Bütün tercih listeleri için @alg:gale-shapley en çok $n^2$ teklifte durur ve kararlı bir eşleme döndürür. Yani kararlı bir eşleme her zaman vardır.
 :::
 

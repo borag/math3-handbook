@@ -1,7 +1,7 @@
 ---
 title: Brooks teoremi
 source: content/D1-discrete-mathematics/13-colorings-planar/04-brooks-theorem.md
-source_hash: "d0178026"
+source_hash: "6307f792"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tam çizgeler ve uzunluğu tek sayı olan döngüler, açgözlü $\chi(G) \le \D
 
 ## İfade
 
-::: theorem thm:brooks (Brooks teoremi)
+::: theorem thm:brooks (Brooks teoremi) {lean="none: Brooks's theorem is not in Mathlib; the regular case is a long proof"}
 $G$ bağlantılı bir çizge olsun. $G$ ne bir tam çizge ne de uzunluğu tek sayı olan bir döngü ise şu eşitsizlik geçerlidir:
 $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 :::
@@ -19,7 +19,7 @@ $$ \chi(G) \le \Delta(G) . $$ {#eq:col-brooks}
 
 Bir köşenin derecesi $\Delta(G)$'den küçükse, açgözlü algoritma için iyi bir sıra bulmak kolaydır: bu köşeyi en son boyayın ve diğer her köşeyi, komşularından biri henüz boyanmamışken boyayın.
 
-::: proposition prop:col-brooks-nonregular (Düzenli olmayan çizgeler için Brooks)
+::: proposition prop:col-brooks-nonregular (Düzenli olmayan çizgeler için Brooks) {lean="none: needs greedy coloring in the order of decreasing distance to r; the proof is long"}
 $G$, derecesi $\Delta(G)$'den küçük bir $r$ köşesi olan bağlantılı bir çizge olsun. O zaman $\chi(G) \le \Delta(G)$ olur.
 :::
 

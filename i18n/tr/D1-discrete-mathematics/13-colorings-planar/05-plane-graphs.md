@@ -1,7 +1,7 @@
 ---
 title: Düzlem çizgeleri ve Euler formülü
 source: content/D1-discrete-mathematics/13-colorings-planar/05-plane-graphs.md
-source_hash: "01c74d83"
+source_hash: "4630e1e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Geometriyi basit tutmak için ayrıtları çokgensel yaylar olarak çizeriz. Ço
 Bir $G$ çizgesinin düzlemde çizimi, her köşeyi bir noktaya yerleştirir ve farklı köşeler için farklı noktalar kullanır. Her $uv$ ayrıtını, $u$'nun noktasından $v$'nin noktasına giden bir çokgensel yay olarak çizer. İki yay yalnızca ortak bir uçta buluşabilir ve bir yay, kendi iki ucu dışında hiçbir köşeden geçmez. Böyle bir çizimle birlikte verilen çizgeye **düzlem çizgesi** (plane graph) denir. Düzlemde bir çizimi olan çizgeye **düzlemsel çizge** (planar graph) denir.
 :::
 
+::: lean def:plane-graph
+:::
+
 Bir düzlemsel çizgenin birçok çizimi vardır ve bir düzlem çizgesi bunlardan biridir. @fig:map-coloring içindeki haritanın çizgesinin bir çizimi (b) resminde verilmiştir, yani o çizge düzlemseldir. $K_4$ tam çizgesi düzlemseldir: bir üçgen çizin ve dördüncü köşeyi içine koyup üç köşeye bağlayın.
 
 ## Yüzler
@@ -24,6 +27,9 @@ Bir çizimin noktalarını ve yaylarını düzlemden çıkarın. Geriye kalan k�
 
 ::: definition def:face (Yüz)
 Bir düzlem çizgesinin **yüz**leri (face), çiziminin düzlemin geri kalanını böldüğü bölgelerdir. Sınırsız olan tek bir yüz vardır; ona dış yüz denir. Bir yüzün uzunluğu, sınırındaki ayrıt sayısıdır; yüz bir ayrıtın her iki yanında da bulunuyorsa o ayrıt iki kez sayılır.
+:::
+
+::: lean def:face
 :::
 
 @fig:plane-graph-faces içindeki resim, bir düzlem çizgesini dört yüzüyle birlikte gösteriyor.
@@ -36,7 +42,7 @@ Her ayrıtın iki yanı vardır ve her yan tek bir yüzde bulunur, bu yüzden y�
 
 Düzlemin geometrisinden bir olguya ihtiyacımız var. Kapalı çokgen, sonlu sayıda doğru parçasından oluşan ve kendini kesmeyen kapalı bir eğridir.
 
-::: theorem thm:col-jordan (Çokgenler için Jordan eğri teoremi)
+::: theorem thm:col-jordan (Çokgenler için Jordan eğri teoremi) {lean="none: Mathlib has no Jordan curve theorem, not even for polygons; the elementary proof is long"}
 Kapalı bir çokgen, düzlemin geri kalanını tam iki bölgeye ayırır: sınırlı bir iç bölge ve sınırsız bir dış bölge. İçteki bir noktadan dıştaki bir noktaya giden her çokgensel yay çokgenle kesişir.
 :::
 
@@ -46,7 +52,7 @@ Kapalı bir çokgen, düzlemin geri kalanını tam iki bölgeye ayırır: sını
 
 Bir dışbükey cismin köşe, ayrıt ve yüz sayıları $v - e + f = 2$ eşitliğini sağlar. Bir küpte $8 - 12 + 6 = 2$ olur. Aynısı her bağlantılı düzlem çizgesi için de geçerlidir. Yukarıdaki resimde $7 - 9 + 4 = 2$ olur.
 
-::: theorem thm:euler-formula (Euler formülü)
+::: theorem thm:euler-formula (Euler formülü) {lean="none: rests on thm:col-jordan for the faces of a drawing"}
 $G$, $v$ köşeli, $e$ ayrıtlı ve $f$ yüzlü bağlantılı bir düzlem çizgesi olsun. O zaman şu eşitlik geçerlidir:
 $$ v - e + f = 2 . $$ {#eq:col-euler}
 :::

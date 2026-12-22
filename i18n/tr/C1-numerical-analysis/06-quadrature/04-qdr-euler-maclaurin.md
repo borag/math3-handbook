@@ -1,7 +1,7 @@
 ---
 title: Bileşik kurallar ve Euler-Maclaurin formülü
 source: content/C1-numerical-analysis/06-quadrature/04-qdr-euler-maclaurin.md
-source_hash: "de57e430"
+source_hash: "c6a7434e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N1'deki bileşik yamuk kuralı $T_n$'nin hatası $c_1 h^{2} + O(h^{4})$'tür (@p
 $B_0(x) = 1$ ve $k \ge 1$ için şu koşullarla tanımlanan $B_0, B_1, B_2, \dots$ polinomlarına **Bernoulli polinomları** (Bernoulli polynomials) denir:
 $$ B_k'(x) = k \, B_{k - 1}(x) , \qquad \int_0^1 B_k(x) \, dx = 0 . $$
 $B_k = B_k(0)$ sayılarına **Bernoulli sayıları** (Bernoulli numbers) denir.
+:::
+
+::: lean def:qdr-bernoulli
 :::
 
 Birinci koşul $B_k$'yi bir sabit farkıyla belirler, ikinci koşul da sabiti belirler. $B_0 = 1$'den başlayarak:

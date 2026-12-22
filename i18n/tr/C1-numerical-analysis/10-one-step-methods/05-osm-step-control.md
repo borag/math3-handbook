@@ -1,7 +1,7 @@
 ---
 title: Hata kestirimi ve adım uzunluğu kontrolü
 source: content/C1-numerical-analysis/10-one-step-methods/05-osm-step-control.md
-source_hash: "3e19a932"
+source_hash: "235d20b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ y_{n + 1} - \hat y_{n + 1} = \hat\tau_{n + 1} + O(h^{p + 1}) . $$
 
 ::: proof
 Fark $(y(t_{n + 1}) - \hat y_{n + 1}) - (y(t_{n + 1}) - y_{n + 1}) = \hat\tau_{n + 1} - \tau_{n + 1}$ olur ve birinci yöntemin mertebesine göre $\tau_{n + 1} = O(h^{p + 1})$ olur.
+:::
+
+::: lean thm:osm-embedded-estimate
 :::
 
 Demek ki fark, büyüklüğü $h^{q + 1}$ olan düşük mertebeli sonucun hatasını kestirir. Buna rağmen programlar, hatası daha da küçük olan yüksek mertebeli $y_{n + 1}$ sonucuyla devam eder. Buna [yerel ekstrapolasyon]{.idx} denir. Bu durumda kestirim küçük $h$ için kötümserdir; bu da güvenli yönde bir yanılgıdır.

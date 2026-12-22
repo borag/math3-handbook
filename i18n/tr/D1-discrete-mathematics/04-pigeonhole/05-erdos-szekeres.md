@@ -1,7 +1,7 @@
 ---
 title: Erdős-Szekeres teoremi
 source: content/D1-discrete-mathematics/04-pigeonhole/05-erdos-szekeres.md
-source_hash: "071088a2"
+source_hash: "5b377183"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Birbirinden farklı $N$ gerçek sayıdan oluşan her dizide uzunluğu en az $\lc
 $r = \lceil \sqrt{N} \rceil - 1$ olsun. O zaman $r < \sqrt{N}$ olur, yani $r^2 + 1 \le N$. @thm:erdos-szekeres teoremini $s = r$ alarak ilk $r^2 + 1$ terime uygulayın: uzunluğu $r + 1 = \lceil \sqrt{N} \rceil$ olan monoton bir alt dizi vardır.
 :::
 
+::: lean cor:pig-monotone-sqrt
+:::
+
 ## Sabır sıralaması
 
 Bir dizinin, uzunluğu mümkün olan en büyük değerde olan artan alt dizisine **en uzun artan alt dizi** (longest increasing subsequence) denir. Birkaç tane olabilir ama hepsinin uzunluğu aynıdır. Seidenberg'in etiketleri birini $O(N^2)$ sürede bulur: her $u_i$ için solundaki bütün yerlere bakmak gerekir. Bir kart oyunu daha iyisini yapar.
@@ -62,6 +65,9 @@ Girdi: $a_1, \dots, a_N$ sayı dizisi.
 6. son destenin en üst teriminden başlayarak geri bağlantıları izleyin ve terimleri ters sırada yazdırın
 :::
 
+::: lean alg:patience-sorting
+:::
+
 $3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7$ dizisi için oyun, soldan sağa üst terimleri $1, 2, 3, 5, 7, 9$ olan altı deste ile biter ve geri bağlantılar $1, 2, 3, 5, 8, 9$ dizisini verir.
 
 ::: proposition prop:patience-sorting (Sabır sıralaması doğrudur)
@@ -76,6 +82,9 @@ $L$, sondaki deste sayısı olsun. Her deste alttan yukarı okunduğunda artmaya
 $a_i$ terimi $j > 0$ destesine gittiğinde, geri bağlantısı $j - 1$ destesindeki, $a_i$'den küçük ve daha önceki bir terimi gösterir. Son destenin en üst teriminden başlayıp bağlantıları izleyin. Bağlantılar $L - 1, L - 2, \dots, 0$ numaralı desteleri gezer ve her adım daha önceki ve daha küçük bir terime gider. Böylece terimler ters sırada okunduğunda uzunluğu $L$ olan artan bir alt dizi oluşturur.
 
 $N$ adımın her biri en çok $N$ üst terim arasında bir ikili aramadır ve $O(\log N)$ zaman alır.
+:::
+
+::: lean prop:patience-sorting
 :::
 
 Program desteleri aynı biçimde dağıtır. `tops` dilimi üst terimlerin yerlerini tutar ve `sort.Search` ikili aramadır.

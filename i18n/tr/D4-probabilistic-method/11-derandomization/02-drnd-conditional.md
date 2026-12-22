@@ -1,7 +1,7 @@
 ---
 title: "Yöntem"
 source: content/D4-probabilistic-method/11-derandomization/02-drnd-conditional.md
-source_hash: "058577e9"
+source_hash: "9a6a9a9a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım yöntemi genel olarak ifade eder ve formüllere ve $K_n$'nin boyamala
 
 $\Omega = \Omega_1 \times \dots \times \Omega_n$, $n \ge 1$ olmak üzere, sonlu olasılık uzaylarının çarpım olasılığıyla birlikte bir çarpımı olsun; böylece $\omega_1, \dots, \omega_n$ koordinatları bağımsızdır. $a_1, \dots, a_j$ değerleri için $A(a_1, \dots, a_j)$, $\{\omega_1 = a_1, \dots, \omega_j = a_j\}$ olayı olsun; $A() = \Omega$'dır.
 
-::: definition def:drnd-conditional-method (Koşullu beklenen değerler yöntemi)
+::: definition def:drnd-conditional-method (Koşullu beklenen değerler yöntemi) {lean="none: an algorithm on probability spaces; algorithms are not modeled"}
 $X \colon \Omega \to \mathbb{R}$, sonlu olasılık uzaylarının bir $\Omega = \Omega_1 \times \dots \times \Omega_n$ çarpımı üzerinde bir rastgele değişken olsun. **Koşullu beklenen değerler yöntemi** (method of conditional expectations), $a_1 \in \Omega_1, \dots, a_n \in \Omega_n$ değerlerini sırayla seçer. $j$ numaralı adımda, $\mathbb{P}(\omega_j = a) > 0$ olan $a$ değerleri arasından
 $$ \mathbb{E}[X \mid A(a_1, \dots, a_{j-1}, a)] , $$
 değerini en büyük yapan birini alır ve $(a_1, \dots, a_n)$ noktasını döndürür. $X$'i küçük yapmak için, bu beklenen değeri en küçük yapan bir değer alır.
@@ -32,7 +32,7 @@ Yöntem en çok $\sum_j \lvert \Omega_j \rvert$ koşullu beklenen değer hesapla
 
 ## Büyük kesimler
 
-::: theorem thm:drnd-max-cut (Doğrusal sürede büyük kesimler)
+::: theorem thm:drnd-max-cut (Doğrusal sürede büyük kesimler) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 $G$, $n$ köşeli ve $m$ ayrıtlı bir çizge olsun. @alg:drnd-max-cut, $G$'nin en az $m/2$ ayrıtlı bir kesimini $O(n + m)$ sürede bulur.
 :::
 
@@ -69,7 +69,7 @@ Test bunu, 30'dan az köşesi olan 1000 rastgele çizge üzerinde çalıştırı
 
 Bölüm 5'teki gibi, bir $k$-SAT formülünün $x_1, \dots, x_n$ Boole değişkenleri ve tümceleri vardır; her tümce, $k$ farklı değişken üzerindeki $k$ literalin bir “veya”sıdır; bir literal $x_i$ ya da $\neg x_i$'dir. Düzgün dağılımlı rastgele bir atama bir tümceyi $2^{-k}$ olasılıkla ihlal eder; dolayısıyla sağladığı tümcelerin beklenen sayısı $(1 - 2^{-k}) m$'dir.
 
-::: theorem thm:drnd-max-sat (Bir formülün tümcelerinin çoğu)
+::: theorem thm:drnd-max-sat (Bir formülün tümcelerinin çoğu) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 $k \ge 1$ olsun ve $\varphi$, $n$ değişkenli ve $m$ tümceli bir $k$-SAT formülü olsun. @alg:drnd-max-sat, $\varphi$'nin en az $(1 - 2^{-k}) m$ tümcesini sağlayan bir atamayı $O(k n m)$ sürede bulur.
 :::
 
@@ -98,7 +98,7 @@ $r = 1, \dots, 10$ için, $n = 50$ değişkenli ve $m = 50r$ tümceli rastgele 3
 
 Bölüm 1, $K_n$'nin rastgele bir boyamasındaki tek renkli $K_k$'lerin beklenen sayısını hesapladı (@eq:fmm-ramsey-mean). Yöntem bu sayıya ulaşır.
 
-::: proposition prop:drnd-ramsey-coloring (Koşullu beklenen değerlerle $K_n$'nin boyamaları)
+::: proposition prop:drnd-ramsey-coloring (Koşullu beklenen değerlerle $K_n$'nin boyamaları) {lean="none: the statement is about an algorithm and its running time, which are not modeled"}
 $2 \le k \le n$ olsun. Bir algoritma, $K_n$'nin ayrıtlarını, en çok $\binom{n}{k} 2^{1 - \binom{k}{2}}$ tek renkli $K_k$ kopyası olacak biçimde, $O\big( k^3 \binom{n}{k} \big)$ sürede kırmızıya ve maviye boyar. Sabit bir $k$ için bu süre $O(n^k)$'dir.
 :::
 

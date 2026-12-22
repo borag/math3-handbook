@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/D4-probabilistic-method/12-thresholds/solutions.md
-source_hash: "07b4e046"
+source_hash: "739eee71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Kod, Lean 4.36.0 ve Mathlib ile kontrol edildi. `Finset` üzerinde `S ≤ T` sı
 :::
 
 ::: solution exr:kkc-compute-ratio
-`examples/D4/thresholds/` içindeki `TestQBelowPc` testi bunu, $(5, 6)$ tohumlu PCG üreteciyle ve en az $4$, en çok $8$ noktayla yapar. Testin $50$ ailesi üzerinde en büyük $p_c / (q \ln \ell)$ oranı $1.72$'dir; bu, $46.2$'nin $26$'da birinden küçüktür. Başka tohumlar başka sayılar verir. $\{1, 2\}$'yi içeren kümelerin ailesi, @sec:kkc-open kısmındaki gibi, $1/\ln 2 \approx 1.44$ verir.
+`examples/D4/thresholds/` içindeki `TestQBelowPc` testi bunu, $(5, 6)$ tohumlu PCG üreteciyle ve en az $4$, en çok $8$ noktayla yapar. Testin $50$ ailesi üzerinde en büyük $p_c / (q \ln \ell)$ oranı $1.72$'dir; bu, $46.2$'nin $26$'da birinden küçüktür. Başka tohumlar başka sayılar verir. $\{1, 2\}$'yi içeren kümelerin ailesi, @sec:kkc-expectation kısmındaki tabloya göre $1/\ln 2 \approx 1.44$ verir.
 :::
 
 ::: hint exr:kkc-fragment-uniform

@@ -1,7 +1,7 @@
 ---
 title: Kırmızı-siyah ağaçlar ve B-ağaçları
 source: content/D12-algorithms/04-data-structures/05-dst-red-black.md
-source_hash: "9e5bed17"
+source_hash: "b45526f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Her iç düğümü kırmızı ya da siyah olan, nil yaprakları siyah olan ve a�
 $x$ sayılmadan ve nil yaprağı sayılarak bulunan bu sayıya [siyah yükseklik]{.idx} $\mathrm{bh}(x)$ denir.
 :::
 
+::: lean def:dst-red-black
+:::
+
 @fig:dst-red-black, 10 iç düğümlü bir kırmızı-siyah ağacı gösteriyor. Kökten bir nil yaprağına inen her yol, kök ve nil yaprağı sayılarak 3 siyah düğüme uğrar, yani $\mathrm{bh}(\text{kök}) = 2$. 2. kural kırmızı düğümlerin bazı yolları uzatmasına izin verir, ama 3. kurala göre en uzun yol en kısa yolun en çok iki katıdır.
 
 ::: theorem thm:dst-red-black-height (Kırmızı-siyah ağacın yüksekliği)
@@ -30,6 +33,9 @@ $n$ iç düğümlü bir kırmızı-siyah ağacın yüksekliği en çok $2 \log_2
 
 ::: proof
 Her $x$ düğümünün altındaki alt ağaç, $x$'in yüksekliği üzerinden tümevarımla, en az $2^{\mathrm{bh}(x)} - 1$ iç düğüm içerir (@exr:dst-red-black-height). Yükseklik $H$ olsun. Kökten $H$ ayrıt boyunca bir iç düğüme inen ve oradan onun nil yapraklarından birine giden bir yol alalım. Kökün altında bu yol $H + 1$ düğüm içerir ve sonuncusu siyahtır. 2. kurala göre iki kırmızı düğüm yan yana olamaz, bu yüzden bu $H + 1$ düğümün en az yarısı siyahtır. Böylece $\mathrm{bh}(\text{kök}) \ge H/2$ ve $n \ge 2^{H/2} - 1$ olur. O zaman $H \le 2 \log_2(n + 1)$ bulunur.
+:::
+
+::: lean thm:dst-red-black-height
 :::
 
 Bir ekleme, 3. kuralı koruyan kırmızı bir düğüm ekler. Ebeveyni kırmızıysa 2. kural bozulur. Onarım, köke kadar yoldaki düğümleri yeniden renklendirir ve en çok iki döndürme yapar. Bir silme en çok üç döndürme yapar [@cormen2022, Bölüm 13]. @thm:dst-red-black-height gereğince ikisi de $O(\log n)$ adım tutar. Yani bir kırmızı-siyah ağaç, bir silmede her düzeyde döndürebilen AVL ağacına göre her güncellemede daha az bağlantı değiştirir. $2 \log_2(n + 1)$ yükseklik sınırı, @thm:dst-avl-height içindeki $1.45 \log_2(n + 2)$ sınırından daha zayıftır, bu yüzden aramalar biraz daha uzun sürebilir.

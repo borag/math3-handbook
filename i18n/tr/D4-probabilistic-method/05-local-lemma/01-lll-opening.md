@@ -1,7 +1,7 @@
 ---
 title: "Olayların bağımlılık çizgeleri"
 source: content/D4-probabilistic-method/05-local-lemma/01-lll-opening.md
-source_hash: "5603cb67"
+source_hash: "a306e3aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $[n]$ üzerindeki tam çizge, olaylar ne olursa olsun, olayların bir bağımlı
 
 Bu bölümün kullanımlarında her olay, bağımsız değişkenlerden oluşan bir ailenin bazılarına bağlıdır ve çizge, ortak bir değişkeni olan iki olayı birleştirir.
 
-::: lemma lem:lll-variables (Ayrık değişken kümelerinin olayları)
+::: lemma lem:lll-variables (Ayrık değişken kümelerinin olayları) {lean="none: independence of events from disjoint sets of variables; the proof is long with the API of Mathlib"}
 $X_1, \dots, X_m$, her biri sonlu sayıda değer alan [[independent-random-variables|bağımsız rastgele değişkenler]] olsun. Her $i \in [n]$ için $S_i \subseteq [m]$ olsun ve $A_i$, $v \in S_i$ olan $X_v$ değişkenlerinin belirlediği bir olay olsun. O zaman $[n]$ üzerinde, $i \ne j$'yi $S_i \cap S_j \ne \emptyset$ olduğunda birleştiren çizge, $A_1, \dots, A_n$ için olayların bir bağımlılık çizgesidir.
 :::
 

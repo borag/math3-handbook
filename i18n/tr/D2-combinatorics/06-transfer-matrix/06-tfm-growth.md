@@ -1,7 +1,7 @@
 ---
 title: Büyüme hızları
 source: content/D2-combinatorics/06-transfer-matrix/06-tfm-growth.md
-source_hash: "5f6bc517"
+source_hash: "17c75c95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $a_n$ dizisinin rasyonel üreteç fonksiyonu $P(x)/Q(x)$ olsun, $Q(0) = 1$ olsun
 $$ a_n = C \rho^n + O(r^n) \quad \text{şu koşulu sağlayan her } r \text{ için: } \lvert \lambda_j \rvert < r < \rho \text{, her } j \ne i , $$ {#eq:tfm-dominant}
 burada $C$ bir sabittir ve $P$ polinomunda $1 - \rho x$ çarpanı yoksa $C$ sıfır değildir. Bir çizgedeki yürüyüşler için @prop:tfm-cramer-entries gereğince $\lambda_i$ sayıları $A$ matrisinin özdeğerleridir, çünkü $x^m p_A(1/x) = \prod (1 - \lambda x)$ eşitliği, özdeğerler katlılıklarıyla alınarak geçerlidir. Negatif olmayan elemanlı bir matris için böyle bir $\rho$'nun ne zaman var olduğunu Perron ve Frobenius teoremi söyler.
 
-::: theorem thm:tfm-growth (Perron ve Frobenius)
+::: theorem thm:tfm-growth (Perron ve Frobenius) {lean="none: Perron-Frobenius is not in Mathlib, and A2 is not importable from D2"}
 $A$, negatif olmayan elemanlı bir kare matris olsun ve bir $A^N$ kuvvetinin bütün elemanları pozitif olsun. O zaman $A$ matrisinin cebirsel katlılığı 1 olan pozitif bir $\rho$ özdeğeri vardır, diğer her $\lambda$ özdeğeri için $\lvert \lambda \rvert < \rho$ olur ve $A \mathbf{v} = \rho \mathbf{v}$ ile $\mathbf{u}^{\mathsf T} A = \rho \mathbf{u}^{\mathsf T}$ eşitliklerini sağlayan, elemanları pozitif $\mathbf{v}$ ve $\mathbf{u}$ vektörleri vardır. Bütün $i$ ve $j$ için, bir $r < \rho$ ile şu eşitlik geçerlidir:
 $$ (A^n)_{ij} = \frac{v_i u_j}{\mathbf{u}^{\mathsf T} \mathbf{v}} \, \rho^n + O(r^n) $$
 :::

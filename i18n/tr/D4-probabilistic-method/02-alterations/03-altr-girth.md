@@ -1,7 +1,7 @@
 ---
 title: "Büyük çevre ve büyük kromatik sayı, yeniden"
 source: content/D4-probabilistic-method/02-alterations/03-altr-girth.md
-source_hash: "59c5095e"
+source_hash: "58aecb86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ D3, Erdős teoremini (@thm:vcol-erdos-girth) ispatladı: her $k$ ve $g$ için, [
 
 İlk adım, kısa döngülerin beklenen sayısını ister. D3 bunu her $i$ uzunluğu için $n^i p^i$ ile sınırladı. Kesin değer şudur.
 
-::: proposition prop:altr-short-cycles (Rastgele bir çizgede kısa döngüler)
+::: proposition prop:altr-short-cycles (Rastgele bir çizgede kısa döngüler) {lean="none: counts of cycles in `G(n, p)`, which needs a theory of copies in random graphs"}
 $3 \le \ell \le n$ olsun. $G(n, p)$'de uzunluğu $\ell$ olan döngülerin beklenen sayısı şudur:
 $$ \frac{n^{\underline{\ell}} \, p^\ell}{2 \ell} , \qquad n^{\underline{\ell}} = n (n - 1) \cdots (n - \ell + 1) . $$ {#eq:altr-cycles-mean}
 Demek ki uzunluğu en çok $g$ olan döngülerin sayısı $X_g$'nin beklenen değeri şunu sağlar:
@@ -39,7 +39,7 @@ ayrıtlı bir çizge vardır. $g = 4$ için çizgede $C_3$ ve $C_4$ yoktur ve ya
 
 Aynı ispat küme sistemleri için de geçerlidir. $k$-düzgün bir hiperçizge, bir köşe kümesinin $k$-kümelerinden oluşan bir ailedir; bu $k$-kümeler onun ayrıtlarıdır. Kromatik sayısı, köşelerin hiçbir ayrıtı tek renkli olmayan bir boyamasındaki en az renk sayısıdır. Uzunluğu $\ell \ge 2$ olan bir döngü, $v_i, v_{i+1} \in e_i$ olan, birbirinden farklı $v_1, \dots, v_\ell$ köşelerinden ve birbirinden farklı $e_1, \dots, e_\ell$ ayrıtlarından oluşan bir dizidir; burada $v_{\ell + 1} = v_1$'dir. Uzunluğu 2 olan bir döngü, iki ortak köşesi olan bir ayrıt ikilisidir.
 
-::: proposition prop:altr-hypergraph-girth (Erdős ve Hajnal)
+::: proposition prop:altr-hypergraph-girth (Erdős ve Hajnal) {lean="none: cycles in hypergraphs and a random construction; the proof is long"}
 Bütün $k \ge 2$, $g \ge 2$ ve $r \ge 2$ tam sayıları için, uzunluğu en çok $g$ olan döngüsü olmayan ve kromatik sayısı $r$'den büyük olan bir $k$-düzgün hiperçizge vardır.
 :::
 

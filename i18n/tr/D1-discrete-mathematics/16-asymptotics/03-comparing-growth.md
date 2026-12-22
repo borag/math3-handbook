@@ -1,7 +1,7 @@
 ---
 title: Büyüme hızlarını karşılaştırmak
 source: content/D1-discrete-mathematics/16-asymptotics/03-comparing-growth.md
-source_hash: "780a5a7c"
+source_hash: "3f1b5aed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Dolayısıyla $H_n = \Theta(\log n)$ ve $H_n = \ln n + O(1)$.
 $k \ge 1$ olsun ve $y = (k+1)/k$ alalım. O zaman $y - 1 = 1/k$ ve $1 - 1/y = 1/(k+1)$ olur, bu yüzden @eq:asy-ln-bounds şunu verir:
 $$ \frac{1}{k+1} \le \ln(k+1) - \ln k \le \frac{1}{k} . $$
 $k = 1, \dots, n$ için sağdaki eşitsizlikleri toplayın. Logaritma farklarının toplamı, ardışık terimler birbirini götürerek $\ln(n+1) - \ln 1 = \ln(n+1)$ olur; yani $\ln(n+1) \le H_n$. $k = 1, \dots, n - 1$ için soldaki eşitsizlikleri toplayın. Bu, $H_n - 1 \le \ln n$ verir.
+:::
+
+::: lean prop:harmonic-log
 :::
 
 Örneğin $H_{10^6}$, $\ln(10^6 + 1) \approx 13.82$ ile $1 + 13.82 = 14.82$ arasındadır. Değeri yaklaşık 14.39'dur. Bölüm 15'te kupon toplayıcının ortalama $n H_n$ kutuya ihtiyaç duyduğunu bulmuştuk; yani bu sayı $n \ln n + O(n)$'dir. $\sum_{k=1}^n 1/k$ gibi bir toplam, bir algoritma $k$. turunda $n/k$ adım yaptığında da ortaya çıkar: toplam $n H_n = \Theta(n \log n)$ olur.

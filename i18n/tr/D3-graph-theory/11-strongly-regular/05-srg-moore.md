@@ -1,14 +1,14 @@
 ---
 title: Moore çizgeleri
 source: content/D3-graph-theory/11-strongly-regular/05-srg-moore.md
-source_hash: "c20e8ecf"
+source_hash: "f4b088f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bağlantılı bir çizgenin [çapı]{.idx}, köşelerinden ikisi arasındaki en büyük uzaklıktır (@def:graph-distance). Her düğümde az sayıda bağlantısı olan ve bütün düğümler arasında kısa yollar bulunan bir ağ, en büyük derecesi küçük ve çapı küçük olan bir çizgedir. Böyle bir çizgenin en çok kaç köşesi olabilir?
 
-::: theorem thm:srg-moore-bound (Moore sınırı)
+::: theorem thm:srg-moore-bound (Moore sınırı) {lean="none: the bound is short, but the case of equality with girth 5 is long"}
 $G$, en büyük derecesi $k \ge 2$ ve çapı 2 olan bir çizge olsun. O zaman $n \le k^2 + 1$ olur. Eşitlik ancak ve ancak $G$ $k$-düzenli ve çevresi 5 ise sağlanır.
 :::
 
@@ -31,7 +31,7 @@ $v$ köşesinden görülen Petersen çizgesi. 3 komşusu ve onların öbür 6 ko
 ::: lean def:srg-moore-graph
 :::
 
-::: theorem thm:srg-moore-srg (Moore çizgeleri güçlü düzenlidir)
+::: theorem thm:srg-moore-srg (Moore çizgeleri güçlü düzenlidir) {lean="none: Mathlib has no Moore graphs; the proof is long"}
 Bir Moore çizgesi, bir $k \ge 2$ için $k$-düzenlidir. $k^2 + 1$ köşesi vardır ve $(k^2 + 1, k, 0, 1)$ parametreleriyle güçlü düzenlidir.
 :::
 
@@ -45,7 +45,7 @@ Bu yüzden derece, $\bar G$ tümleyeninin her ayrıtı boyunca sabittir. $\bar G
 
 $C_5$ döngü çizgesi $k = 2$ için, Petersen çizgesi $k = 3$ için bir Moore çizgesidir. Özdeğerler, başka hangi derecelerin mümkün olduğunu belirler.
 
-::: theorem thm:srg-hoffman-singleton (Hoffman-Singleton teoremi)
+::: theorem thm:srg-hoffman-singleton (Hoffman-Singleton teoremi) {lean="none: rests on the eigenvalues and multiplicities of strongly regular graphs"}
 Bir Moore çizgesinin derecesi $k \in \{2, 3, 7, 57\}$ olur.
 :::
 
@@ -59,7 +59,7 @@ Sol taraf ve $d^4 - 2d^2$, $d$'nin katlarıdır, bu yüzden $d$, 15'i böler. B�
 
 $k = 3$ için @thm:srg-moore-bound ispatı daha fazlasını yapar. Çizgeyi kurar.
 
-::: corollary cor:srg-petersen-unique (Petersen çizgesi tektir)
+::: corollary cor:srg-petersen-unique (Petersen çizgesi tektir) {lean="none: needs an isomorphism to the Petersen graph; the proof is long"}
 Derecesi 3 olan her Moore çizgesi Petersen çizgesine izomorftur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Çok doğrusal dönüşümler
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/01-wedge-multilinear.md
-source_hash: "8d780d77"
+source_hash: "d19d02ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 11, iki vektörün dönüşümlerini doğrusal dönüşümlere çevirdi.
 $V_1, \dots, V_k$ ve $W$ bir $F$ cismi üzerinde vektör uzayları olsun. Bir $f : V_1 \times \dots \times V_k \to W$ dönüşümü, diğer argümanlar sabit tutulduğunda her argümanında doğrusal ise, ona **çok doğrusal dönüşüm** (multilinear map) ya da $k$-doğrusal dönüşüm denir: her $i$ için
 $$ f(\dots, v_i + v_i', \dots) = f(\dots, v_i, \dots) + f(\dots, v_i', \dots), \qquad f(\dots, c\, v_i, \dots) = c\, f(\dots, v_i, \dots), $$
 burada noktalar üç yerde de aynı vektörleri gösterir. $W = F$ ise çok doğrusal dönüşüme çok doğrusal form denir. Bütün $V_i$'ler aynı $V$ uzayı ise $V \times \dots \times V$ yerine $V^k$ yazarız.
+:::
+
+::: lean def:wedge-multilinear
 :::
 
 @def:tp-bilinear içindeki bir çift doğrusal dönüşüm, 2-doğrusal bir dönüşümdür. Aşağıda, her biri bir $F$ cismi üzerinde olan başka örnekler var.
@@ -32,6 +35,9 @@ Determinantın iki özelliği daha vardır: iki sütunu eşitse sıfırdır ve i
 $k$-doğrusal bir $f : V^k \to W$ dönüşümü, bazı $i \ne j$ için $v_i = v_j$ olduğunda her zaman $f(v_1, \dots, v_k) = 0$ oluyorsa, ona **alterne dönüşüm** (alternating map) denir.
 :::
 
+::: lean def:wedge-alternating
+:::
+
 ::: proposition prop:wedge-alternating-rules (Alterne dönüşümlerin kuralları)
 $f : V^k \to W$ alterne olsun.
 
@@ -45,6 +51,9 @@ $f : V^k \to W$ alterne olsun.
 Madde 1 için yalnızca $i$ ve $j$ yerlerini yazın ve ikisine de $v_i + v_j$ koyun. Dönüşüm alterne olduğundan bu 0 verir ve iki yerin her birindeki doğrusallık şunu verir:
 $$ 0 = f(v_i + v_j, v_i + v_j) = f(v_i, v_i) + f(v_i, v_j) + f(v_j, v_i) + f(v_j, v_j) = f(v_i, v_j) + f(v_j, v_i) . $$
 Madde 2 için $\sigma$'yı transpozisyonların çarpımı olarak yazın. 1. madde gereğince her biri işareti değiştirir ve transpozisyonların sayısı ancak ve ancak $\operatorname{sgn} \sigma = 1$ ise çifttir (@def:permutation-sign). 3. madde için $f(\dots, v_i + c v_j, \dots, v_j, \dots) = f(\dots, v_i, \dots, v_j, \dots) + c f(\dots, v_j, \dots, v_j, \dots)$ olur ve son terim 0'dır. 4. madde için vektörlerden biri, örneğin $v_i$, diğerlerinin bir $\sum_{j \ne i} c_j v_j$ bileşimidir. $i$ yerindeki doğrusallık $f(v_1, \dots, v_k) = \sum_{j \ne i} c_j f(\dots, v_j, \dots)$ verir; burada $v_j$, $i$ yerinde durur. Her terimde $v_j$ iki yerde bulunduğundan her terim 0'dır.
+:::
+
+::: lean prop:wedge-alternating-rules
 :::
 
 @fig:wedge-dependent içindeki resim 4. maddeyi uzaydaki hacim için gösteriyor: bir kutunun üçüncü ayrıtı diğer ikisinin düzlemine düştüğünde kutu yassılaşır. 4. madde ayrıca, boyutu $n < k$ olan bir uzay üzerindeki alterne $k$-doğrusal bir dönüşümün sıfır olduğunu söyler, çünkü böyle bir uzayda $k$ vektör her zaman bağımlıdır.
@@ -71,6 +80,9 @@ $$ D(v_1, \dots, v_n) = \sum_{i_1, \dots, i_n} a_{i_1 1} a_{i_2 2} \cdots a_{i_n
 İki indisi eşit olan bir terim 0'dır, çünkü $D$ alternedir. Diğer terimlerde $j \mapsto i_j$ bir $\sigma$ permütasyonudur ve @prop:wedge-alternating-rules önermesinin 2. maddesi $D(e_{\sigma(1)}, \dots, e_{\sigma(n)}) = \operatorname{sgn} \sigma \, D(e_1, \dots, e_n)$ verir. Böylece şu elde edilir:
 $$ D(v_1, \dots, v_n) = D(e_1, \dots, e_n) \sum_{\sigma} \operatorname{sgn} \sigma \; a_{\sigma(1) 1} \cdots a_{\sigma(n) n} , $$
 ve @thm:det-formula ile @prop:det-transpose gereğince bu toplam $A = [a_{ij}]$ matrisinin determinantıdır.
+:::
+
+::: lean prop:wedge-top-forms
 :::
 
 İspat her cisim üzerinde geçerlidir ve permütasyonlu formülün nereden geldiğini gösterir: açılımın $n^n$ terimi, indisleri farklı olan $n!$ terime iner. Sonraki kısım bu hesabı bir uzaya dönüştürür.

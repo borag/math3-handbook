@@ -1,7 +1,7 @@
 ---
 title: Geometrik seri ve akrabaları
 source: content/D1-discrete-mathematics/07-generating-functions/02-series-inverses.md
-source_hash: "6d93895d"
+source_hash: "94a32487"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ b_n = -\frac{1}{a_0} \sum_{k=1}^{n} a_k b_{n-k} . $$ {#eq:gf-inverse}
 $A(x) B(x)$'in sabit terimi $a_0 b_0$'dır. Bu yüzden bir ters için $a_0 b_0 = 1$ gerekir ve $a_0 \ne 0$ olmalıdır. Şimdi $a_0 \ne 0$ olsun. $A(x) B(x) = 1$ denklemi $a_0 b_0 = 1$ ve $n \ge 1$ için $\sum_{k=0}^{n} a_k b_{n-k} = 0$ demektir. İkinci denklem $a_0 b_n = -\sum_{k=1}^n a_k b_{n-k}$ biçimindedir. Böylece denklemler $b_0, b_1, b_2, \dots$ sayılarını @eq:gf-inverse içindeki gibi birbiri ardına belirler ve bu sayılardan oluşan seri bir terstir. $B$ ve $B^*$ iki ters ise @prop:convolution-product gereğince $B = B (A B^*) = (B A) B^* = B^*$ olur.
 :::
 
+::: lean prop:gf-inverse
+:::
+
 Tersi $\frac{1}{A(x)}$ diye yazarız ve $B(x) \cdot \frac{1}{A(x)}$ için $\frac{B(x)}{A(x)}$ yazarız. Bu gösterimle, her paydanın sabit terimi sıfırdan farklı olduğu sürece formal kuvvet serilerinin kesirleri sayıların kesirlerinin kurallarına uyar. Örneğin $\frac{1}{A(x) B(x)} = \frac{1}{A(x)} \cdot \frac{1}{B(x)}$ olur, çünkü sağ tarafın $A(x) B(x)$ ile çarpımı 1'dir. Geometrik seri artık şöyle yazılır:
 $$ \frac{1}{1 - cx} = \sum_{n \ge 0} c^n x^n . $$ {#eq:gf-geometric}
 
@@ -61,6 +64,9 @@ $$ \frac{1}{(1 - cx)^k} = \sum_{n \ge 0} \binom{n + k - 1}{k - 1} c^n x^n . $$ {
 
 ::: proof
 Önce $c = 1$ alın. @prop:convolution-product gereğince $\sum_{e \ge 0} x^e$ serisinin $k$ kopyasının çarpımında $x^n$'nin katsayısı, $e_1 + \dots + e_k = n$ olan $e_i \ge 0$ tam sayılarından oluşan $(e_1, \dots, e_k)$ demetlerinin sayısıdır. Yıldızlar ve çubuklar (@thm:stars-and-bars) ile bu sayı $\binom{n + k - 1}{k - 1}$ olur. Genel bir $c$ için $x$ yerine $cx$ koyun.
+:::
+
+::: lean prop:gf-negative-powers
 :::
 
 $k = 2$ için formül $\frac{1}{(1 - x)^2} = \sum (n + 1) x^n$ olur. Türev de aynı sonucu verir: @prop:gf-derivative gereğince $(1 - x) \cdot \frac{1}{1 - x} = 1$ eşitliğinin türevi $-\frac{1}{1 - x} + (1 - x) \bigl( \frac{1}{1 - x} \bigr)' = 0$ olur. Buradan $\bigl( \frac{1}{1 - x} \bigr)' = \frac{1}{(1 - x)^2}$ çıkar ve $\sum x^n$ serisinin türevi $\sum (n + 1) x^n$ olur.

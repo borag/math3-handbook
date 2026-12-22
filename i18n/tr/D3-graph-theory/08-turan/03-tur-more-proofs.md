@@ -1,7 +1,7 @@
 ---
 title: İki ispat daha
 source: content/D3-graph-theory/08-turan/03-tur-more-proofs.md
-source_hash: "da93b842"
+source_hash: "347e6c9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Turán teoremi, eksik ayrıtı az olan bir çizgenin büyük bir klik içerdiği
 ::: theorem thm:tur-caro-wei (Caro-Wei sınırı)
 Her $G$ çizgesi şu eşitsizliği sağlar:
 $$ \alpha(G) \ge \sum_{v} \frac{1}{\deg v + 1} . $$
+:::
+
+::: lean thm:tur-caro-wei
 :::
 
 Sağdaki toplama $G$'nin **Caro-Wei sınırı** (Caro-Wei bound) denir. $K_n$ için bu toplam $n \cdot \frac{1}{n} = 1$, ayrıtı olmayan bir çizge için $n$'dir. İkisi de kesindir.
@@ -68,6 +71,9 @@ $$ n^2 \le \sum_v \frac{1}{\deg v + 1} \cdot \sum_v (\deg v + 1) = \sum_v \frac{
 $n(d+1)$ ile bölün ve @thm:tur-caro-wei kullanın.
 :::
 
+::: lean cor:tur-independence
+:::
+
 ## Caro-Wei'den Turán
 
 $G$'nin $n$ köşesi, $m$ ayrıtı olsun ve $K_{r+1}$ içermesin. Tümleyeni $\overline{G}$ için $\alpha(\overline{G}) = \omega(G) \le r$ olur. $\overline{G}$'nin ortalama derecesi $n - 1 - d$'dir. Burada $d = 2m/n$, $G$'nin ortalama derecesidir. @cor:tur-independence ile
@@ -82,7 +88,7 @@ $$ \Delta = \{ x \in \mathbb{R}^n : x_v \ge 0 \text{ şu köşelerin her biri i�
 $$ f(x) = \sum_{uv \in E} x_u x_v = \tfrac{1}{2}\, x^{\mathsf{T}} A x . $$
 $x$'i, bir birim ağırlığı köşeler arasında paylaştırmanın bir yolu olarak düşünün. O zaman $f(x)$, ayrıtların topladığı ağırlıktır.
 
-::: theorem thm:tur-motzkin-straus (Motzkin-Straus teoremi)
+::: theorem thm:tur-motzkin-straus (Motzkin-Straus teoremi) {lean="none: an optimization over the simplex; the proof is long"}
 En az bir köşesi olan her $G$ çizgesi için şu eşitlik geçerlidir:
 $$ \max_{x \in \Delta} f(x) = \frac{1}{2}\left(1 - \frac{1}{\omega(G)}\right) . $$
 :::

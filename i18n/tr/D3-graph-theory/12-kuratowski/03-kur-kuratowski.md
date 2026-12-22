@@ -1,14 +1,14 @@
 ---
 title: Kuratowski teoremi
 source: content/D3-graph-theory/12-kuratowski/03-kur-kuratowski.md
-source_hash: "a18b8373"
+source_hash: "b9fa0d3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Şimdi D1'in @thm:col-kuratowski olarak ifade ettiği teoremi ispatlıyoruz. İspat C. Thomassen'e aittir [@thomassen1981]. İspat, teoremi 3-bağlantılı çizgelere indirger, Thomassen'in lemmasıyla (@thm:kcon-contractible-edge) bir ayrıtı daraltır, daha küçük çizgeyi tümevarımla çizer ve sonra ayrıtı yeniden açar.
 
-::: theorem thm:kur-kuratowski (Kuratowski teoremi)
+::: theorem thm:kur-kuratowski (Kuratowski teoremi) {lean="none: Kuratowski's theorem is not in Mathlib, and it needs plane drawings"}
 Bir çizge ancak ve ancak Kuratowski alt çizgesi yoksa düzlemseldir.
 :::
 
@@ -16,7 +16,7 @@ Düzlemsel bir çizgenin Kuratowski alt çizgesi yoktur. Bu, @cor:col-k5-k33 ile
 
 ## 3-bağlantılı çizgelere indirgeme
 
-::: lemma lem:kur-three-connected-reduction (En küçük karşı örnek 3-bağlantılıdır)
+::: lemma lem:kur-three-connected-reduction (En küçük karşı örnek 3-bağlantılıdır) {lean="none: a step in the proof of Kuratowski's theorem, which needs plane drawings"}
 $G$ çizgesi 3-bağlantılıdır.
 :::
 
@@ -34,7 +34,7 @@ $H_1$'in bir $K$ Kuratowski alt çizgesi olsaydı, $G_1$'in Kuratowski alt çizg
 
 @lem:kur-three-connected-reduction gereğince $G$ 3-bağlantılıdır. $K_4$ düzlemsel olduğundan $G \ne K_4$ olur. @thm:kcon-contractible-edge gereğince $G$'nin, $G/e$ 3-bağlantılı olacak biçimde bir $e = xy$ ayrıtı vardır. $G/e$ çizgesinin $G$'den daha az ayrıtı vardır ve @lem:kur-contraction gereğince Kuratowski alt çizgesi yoktur. Bu yüzden $G/e$ düzlemseldir. Bir sonraki lemma $G$'nin düzlemsel olduğunu gösterir. Bu, @thm:kur-kuratowski teoremini ispatlayan çelişkidir.
 
-::: lemma lem:kur-extend-embedding (Bir ayrıtı yeniden açmak)
+::: lemma lem:kur-extend-embedding (Bir ayrıtı yeniden açmak) {lean="none: needs plane drawings and their faces"}
 $G$, Kuratowski alt çizgesi olmayan 3-bağlantılı bir çizge olsun ve $e = xy$, $G/e$ çizgesi 3-bağlantılı ve düzlemsel olacak biçimde bir ayrıt olsun. O zaman $G$ düzlemseldir.
 :::
 
@@ -66,7 +66,7 @@ Bu, @thm:kur-kuratowski teoreminin ispatını tamamlar. İspat, kılık değişt
 
 K. Wagner teoremi 1937'de minörlerle ifade etti [@wagner1937].
 
-::: theorem thm:kur-wagner (Wagner teoremi)
+::: theorem thm:kur-wagner (Wagner teoremi) {lean="none: rests on Kuratowski's theorem and graph minors"}
 Bir çizge ancak ve ancak minör olarak ne $K_5$'i ne de $K_{3,3}$'ü içeriyorsa düzlemseldir.
 :::
 

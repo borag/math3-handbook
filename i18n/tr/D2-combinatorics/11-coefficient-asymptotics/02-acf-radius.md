@@ -1,7 +1,7 @@
 ---
 title: Yakınsaklık yarıçapı
 source: content/D2-combinatorics/11-coefficient-asymptotics/02-acf-radius.md
-source_hash: "fdd0485f"
+source_hash: "5c5dc68a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $(a_n)$ dizisinin üstel büyüme hızı $K$ olsun. O zaman $\sum a_n z^n$ seris
 @thm:cauchy-hadamard için verilen ispat karmaşık $z$ için değişmeden çalışır. $\lvert z \rvert < 1/K$ olsun ve $K \lvert z \rvert < q < 1$ olacak şekilde bir $q$ seçin. O zaman $\varepsilon = q/\lvert z \rvert - K > 0$ olur ve @def:acf-growth-rate tanımının 1. koşulu, yeterince büyük $n$ için $\lvert a_n z^n \rvert \le q^n$ verir. Böylece seri, $\sum q^n$ ile karşılaştırılarak mutlak yakınsar. $\lvert z \rvert > 1/K$ olsun. O zaman 2. koşul, sonsuz sayıda $n$ için $\lvert a_n z^n \rvert \ge 1$ verir, terimler 0'a yakınsamaz ve seri ıraksar.
 :::
 
+::: lean thm:acf-growth-radius
+:::
+
 Demek ki büyüme hızı ve yarıçap aynı bilgidir: $K = 1/R$. $R > 0$ olan bir sayım en çok üstel hızla büyür ve üreteç fonksiyonu $\lvert z \rvert < R$ açık diski üzerinde bir fonksiyondur. Disk içinde D1'deki formal serilerle yapılan işlemler, fonksiyonlarla yapılan işlemlerle uyuşur. Toplam, çarpım, $A(0) \ne 0$ olan bir seriye bölme ve $B(0) = 0$ iken $A(B(z))$ bileşkesi iki tarafta da katsayı katsayı hesaplanır ve seriler, iki çarpanın da yakınsadığı yerde mutlak yakınsar. Örneğin Bölüm 8'deki $1/(2 - e^x)$ formal serisi, 0 yakınında $1/(2 - e^z)$ fonksiyonudur.
 
 ## En yakın tekillik
@@ -31,7 +34,7 @@ Yarıçap, 0'dan en yakın tekilliğe olan uzaklıktır. Kesin ifade için karma
 
 Katsayıları negatif olmayan bir seride, en yakın tekilliklerden birini bulmak için gerçek eksen yeter.
 
-::: theorem thm:acf-pringsheim (Vivanti ve Pringsheim)
+::: theorem thm:acf-pringsheim (Vivanti ve Pringsheim) {lean="none: not in Mathlib; needs the Taylor expansion of the sum at an inner point"}
 Her $n$ için $a_n \ge 0$ olsun ve $\sum a_n z^n$ serisinin yarıçapı $R$ olsun, öyle ki $0 < R < \infty$. O zaman $A(z)$ fonksiyonu, $z = R$ noktası çevresindeki hiçbir disk üzerinde analitik bir fonksiyona genişletilemez.
 :::
 

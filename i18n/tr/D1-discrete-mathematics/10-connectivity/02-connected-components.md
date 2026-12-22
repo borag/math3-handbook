@@ -1,7 +1,7 @@
 ---
 title: Bağlantılı çizgeler ve bileşenler
 source: content/D1-discrete-mathematics/10-connectivity/02-connected-components.md
-source_hash: "d3edc71a"
+source_hash: "66b471d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir yol haritasında adalar olabilir: hiçbir yolun geri kalanına bağlamadığ
 
 ::: definition def:connected (Bağlantılı)
 $G$ bir çizge olsun. $G$ içinde $u$ köşesinden $v$ köşesine bir yürüyüş varsa $v$ köşesine $u$ köşesinden [erişilebilir]{.idx} denir. $G$ çizgesinin en az bir köşesi varsa ve her köşe her diğer köşeden erişilebiliyorsa $G$ çizgesine **bağlantılı** (connected) denir.
+:::
+
+::: lean def:connected
 :::
 
 @prop:walk-contains-path gereğince, $v$ köşesi $u$ köşesinden ancak ve ancak $u$'dan $v$'ye bir yol varsa erişilebilirdir. $K_n$, $P_n$, $C_n$ ve $p, q \ge 1$ için $K_{p,q}$ çizgeleri bağlantılıdır. İki ya da daha fazla köşeli boş çizge bağlantılı değildir.
@@ -35,6 +38,9 @@ Geçişkenliğin ispatı, yürüyüşlerle çalışmanın nedenidir. Uç uca ekl
 Erişilebilirliğin [[equivalence-class|denklik sınıfları]], $G$ çizgesinin bileşenlerinin köşe kümeleridir. Böyle bir $S$ sınıfı için üretilmiş $G[S]$ alt çizgesine $G$ çizgesinin bir **bağlantılı bileşen**i (connected component) ya da kısaca **bileşen**i (component) denir.
 :::
 
+::: lean def:connected-component
+:::
+
 Her bileşen bağlantılıdır ve $G$ çizgesinin her ayrıtı tek bir bileşende bulunur, çünkü iki ucu birbirine erişir. Yani $G$, bileşenlerinin birleşimidir ve iki bileşen arasında hiçbir ayrıt yoktur. Bir çizge ancak ve ancak tek bir bileşeni varsa bağlantılıdır. @fig:components içindeki resim üç bileşenli bir çizgeyi gösterir. Derecesi 0 olan bir köşe [yalıtılmış köşe]{.idx}dir ve tek başına bir bileşen oluşturur.
 
 ::: figure fig:components {fig=d1-components width=0.8}
@@ -53,6 +59,9 @@ $G$, $n$ köşeli, $m$ ayrıtlı ve $c$ bileşenli bir çizge olsun. O zaman $c 
 
 ::: proof
 $V$ üzerinde hiç ayrıtı olmayan, $n$ bileşenli çizgeyle başlayın ve $G$ çizgesinin ayrıtlarını teker teker ekleyin. Bir $uv$ ayrıtının bir $H$ çizgesine eklendiğini varsayın. $u$ ve $v$, $H$ çizgesinin aynı bileşenindeyse bileşenler aynı kalır. Değilse $u$ ve $v$ köşelerinin bileşenleri $H + uv$ çizgesinde tek bir bileşen olur ve ötekiler aynı kalır. Gerçekten, $H + uv$ çizgesinde yeni ayrıtı kullanan bir yürüyüş, $u$ köşesinin bileşeninden $v$ köşesinin bileşenine geçer. Yeni ayrıtı kullanmayan yürüyüşler $H$ çizgesinin yürüyüşleridir. Böylece her ayrıt bileşen sayısını en çok 1 azaltır ve $m$ ayrıttan sonra en az $n - m$ bileşen kalır. Bağlantılı bir çizge için $1 \ge n - m$ olur.
+:::
+
+::: lean prop:conn-edges-components
 :::
 
 $n - 1$ ayrıtlı bir çizge, $P_n$ gibi, bağlantılı olabilir. Bu çizgeler Bölüm 11'in ağaçlarıdır. Çok ayrıtlı bir çizge ise başka bir nedenle bağlantılıdır: büyük dereceli iki köşenin ortak bir komşusu olmak zorundadır.

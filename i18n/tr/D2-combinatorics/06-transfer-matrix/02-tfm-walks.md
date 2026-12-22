@@ -1,7 +1,7 @@
 ---
 title: Yürüyüşler ve $I - xA$ matrisinin determinantı
 source: content/D2-combinatorics/06-transfer-matrix/02-tfm-walks.md
-source_hash: "af5b79bc"
+source_hash: "807847ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ (I - xA)^{-1} = \frac{1}{1 - x - x^2} \begin{bmatrix} 1 & x \\ x & 1 - x \end
 
 Uzunluğu $n$ olan bir kapalı yürüyüş, aynı köşede başlar ve biter. $i$ köşesinde başlayan kapalı yürüyüşlerin sayısı $(A^n)_{ii}$'dir. Başlangıcı işaretlenmiş bütün kapalı yürüyüşlerin sayısı ise $\operatorname{tr}(A^n)$ izidir. Bu sayının üreteç fonksiyonu yalnızca $Q$'ya bağlıdır.
 
-::: theorem thm:tfm-cycle-trace (Kapalı yürüyüşler ve logaritmik türev)
+::: theorem thm:tfm-cycle-trace (Kapalı yürüyüşler ve logaritmik türev) {lean="none: needs the log derivative of `det(I - xA)` over power series, long"}
 $A$, $m \times m$ bir matris ve $Q(x) = \det(I - xA)$ olsun. O zaman
 $$ \sum_{n \ge 1} \operatorname{tr}(A^n) \, x^n = \frac{-x Q'(x)}{Q(x)} . $$ {#eq:tfm-cycle-trace}
 :::

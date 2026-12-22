@@ -1,7 +1,7 @@
 ---
 title: Parametreler
 source: content/D2-combinatorics/07-symbolic-method/05-smb-parameters.md
-source_hash: "677632db"
+source_hash: "0a9f1a42"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $x^n u^k$'nin katsayısı $\binom{n-1}{k-1}$'dir, yani @prop:smb-compositions i�
 $n \ge 1$ ve $1 \le k \le n$ için **Narayana sayısı** (Narayana number) $N(n, k)$, $n$ ayrıtlı ve $k$ yapraklı düzlem ağaçlarının sayısıdır. Yaprak, çocuğu olmayan bir köşedir.
 :::
 
+::: lean def:smb-narayana
+:::
+
 @thm:invol-catalan-bijections içindeki kontur eşlemesinde yaprak, hemen ardından geri adımın geldiği bir aşağı adımdır, yani Dyck yolunun bir $UD$ tepesidir. Böylece $N(n, k)$, yarı uzunluğu $n$ olan ve $k$ tepeli Dyck yollarını da sayar, @exr:invol-narayana-count alıştırmasındaki gibi. @fig:smb-narayana içindeki resim, 4 ayrıtlı 14 düzlem ağacını yapraklarına göre sıralar.
 
 ::: figure fig:smb-narayana {fig=d2-smb-narayana width=1.0}
@@ -40,7 +43,7 @@ $x$ köşeler için, $u$ yapraklar için alınırsa bir düzlem ağacı, bir yap
 $$ P(x, u) = xu + x \frac{P(x, u)}{1 - P(x, u)} , $$ {#eq:smb-narayana-bgf}
 ve ilk satırlar @exr:smb-narayana-bgf alıştırmasında bu denklemden hesaplanır. Bölüm 1'deki devir lemması kapalı bir formül verir.
 
-::: proposition prop:smb-narayana (Narayana formülü)
+::: proposition prop:smb-narayana (Narayana formülü) {lean="none: needs a bijection or Lagrange inversion"}
 $n \ge 1$ ve $1 \le k \le n$ için şu eşitlik geçerlidir:
 $$ N(n, k) = \frac{1}{n} \binom{n}{k} \binom{n}{k-1} . $$ {#eq:smb-narayana}
 :::
@@ -69,6 +72,9 @@ ve $\operatorname{Var} \chi = \mathbb{E} \bigl( \chi(\chi - 1) \bigr) + \mathbb{
 
 ::: proof
 $A_u$ içinde $x^n$'nin katsayısı $A_n'(u) = \sum_k k \, a_{n,k} u^{k-1}$'dir ve bu, $u = 1$'de $\sum_k k \, a_{n,k}$ olur. $\chi = k$ olan her nesnenin olasılığı $1/a_n$'dir, bu yüzden bu toplam $a_n \mathbb{E} \chi$'dir. Aynı biçimde $A_n''(1) = \sum_k k(k - 1) a_{n,k}$ olur. Son olarak $\operatorname{Var} \chi = \mathbb{E}(\chi^2) - (\mathbb{E} \chi)^2$ ve $\chi^2 = \chi(\chi - 1) + \chi$ olur.
+:::
+
+::: lean thm:smb-mean-variance
 :::
 
 Bir bileşimin parça sayısı için @eq:smb-composition-bgf şunu verir:

@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "22f760af"
+source_hash: "221e76e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ z \cdot t = (m_z \otimes \mathrm{id}_V)(t), \qquad \text{yani} \quad z \cdot 
 
 ::: definition def:tp-complexification (Karmaşıklaştırma)
 Gerçek bir $V$ vektör uzayının **karmaşıklaştırma**sı (complexification), yukarıdaki karmaşık skalerlerle çarpımla birlikte $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$ karmaşık vektör uzayıdır. Gerçek bir $T : V \to W$ doğrusal dönüşümünün karmaşıklaştırması $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$ dönüşümüdür.
+:::
+
+::: lean def:tp-complexification
 :::
 
 $T_{\mathbb{C}}$ dönüşümü karmaşık doğrusaldır: $T_{\mathbb{C}}$ ile $m_z \otimes \mathrm{id}$ değişmelidir, çünkü @prop:tp-map-product gereğince iki bileşke de $m_z \otimes T$'dir.

@@ -1,7 +1,7 @@
 ---
 title: Blok üçgen matrisler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/04-inv-block-triangular.md
-source_hash: "b2274840"
+source_hash: "9350c02b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $D$ bloğunun da bir anlamı vardır: Bölüm 2'deki $V/U$ bölüm uzayı üzeri
 $U$, $T$ altında değişmez olsun. $(T/U)(v + U) = Tv + U$ ile verilen $T/U \colon V/U \to V/U$ dönüşümüne **bölüm operatörü** (quotient operator) denir.
 :::
 
+::: lean def:inv-quotient-operator
+:::
+
 Formül, $v$'nin kendi yan kümesindeki seçimine bağlı değildir. $v + U = v' + U$ ise $v - v'$, $U$'dadır, bu yüzden $Tv - Tv' = T(v - v')$ da $U$'dadır ve $Tv + U = Tv' + U$ olur. Burada $U$'nun değişmez olduğunu kullanırız. $T/U$ operatörü, $T$ doğrusal olduğu için doğrusaldır.
 
 ::: proposition prop:inv-quotient-block (Bölüm operatörünün bloğu)
@@ -69,6 +72,9 @@ $U$, $T$ altında değişmez ise $T$'nin karakteristik polinomu, $T|_U$ ile $T/U
 
 ::: proof
 @eq:inv-block ile $xI - [T]_{\mathcal{B}}$, köşegen blokları $xI - A$ ve $xI - D$ olan bir blok üçgen matristir. @lem:inv-block-det sonucunu uygulayın ve $D$ için @prop:inv-quotient-block sonucunu kullanın.
+:::
+
+::: lean cor:inv-charpoly-factors
 :::
 
 Böylece $T$'nin özdeğerleri, cebirsel katlılıklarıyla birlikte, $T|_U$'nun özdeğerleri ile $T/U$'nun özdeğerlerinin birleşimidir. Açılıştaki örnekte $U$ düzlemi $x^2 - 2x + 2$ verir ve bölüm operatörünün matrisi $1 \times 1$ boyutlu $[2]$ matrisidir.

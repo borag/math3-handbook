@@ -1,7 +1,7 @@
 ---
 title: Bir özdeğerin koşulu
 source: content/C1-numerical-analysis/09-eigenvalue-computation/01-evc-conditioning.md
-source_hash: "4255380f"
+source_hash: "e07f80f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $A$ matrisinin $\lambda$ özdeğeri için bir [sol özvektör]{.idx}, $y^{*} A =
 ::: definition def:evc-eigenvalue-condition (Bir özdeğerin koşul sayısı)
 $\lambda$, $A$ matrisinin basit bir özdeğeri olsun; sağ özvektörü $x$, sol özvektörü $y$ olsun. Bu durumda $\lambda$ için **özdeğerin koşul sayısı** (condition number of an eigenvalue) şu sayıdır:
 $$ \kappa(\lambda) = \frac{\lVert y \rVert_2 \, \lVert x \rVert_2}{\lvert y^{*} x \rvert} . $$ {#eq:evc-condition}
+:::
+
+::: lean def:evc-eigenvalue-condition
 :::
 
 $x$ ya da $y$ ölçeklendirildiğinde bu sayı değişmez ve Cauchy-Schwarz eşitsizliğine göre $\kappa(\lambda) \ge 1$ olur. Payda sıfır olamaz. $\lambda$ basit olduğundan $\mathbb{C}^{n}$, $x$ vektörünün doğrusu ile $A - \lambda I$ matrisinin görüntü kümesinin direkt toplamıdır. $y^{*}(A - \lambda I) = 0$ olduğundan $y^{*}$ satırı bu görüntü kümesinde sıfırdır. Bir de $y^{*} x = 0$ olsaydı $y^{*}$, $\mathbb{C}^{n}$ uzayının tamamında sıfır olurdu ve $y = 0$ çıkardı.

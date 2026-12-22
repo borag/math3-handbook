@@ -1,7 +1,7 @@
 ---
 title: Tutte teoremi
 source: content/D1-discrete-mathematics/12-matchings/06-tutte-theorem.md
-source_hash: "258fe845"
+source_hash: "dc8c296b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Köşe sayısı çift olan bağlantılı bir çizge $S = \emptyset$ için koşul
 
 @fig:tutte-odd içindeki çizgenin köprüleri vardır. Petersen 1891'de köprü olmadığında bunun olamayacağını ispatladı [@petersen1891].
 
-::: theorem thm:match-petersen (Petersen teoremi)
+::: theorem thm:match-petersen (Petersen teoremi) {lean="none: Mathlib has Tutte's theorem, but the parity count of the edges from each odd component is a proof of about 200 lines"}
 Her köşesinin derecesi 3 olan ve hiçbir ayrıtı köprü olmayan her çizgenin mükemmel eşlemesi vardır.
 :::
 

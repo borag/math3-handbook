@@ -1,7 +1,7 @@
 ---
 title: "W-tipleri"
 source: content/F7-type-theory/08-inductive-types/05-indt-w-types.md
-source_hash: "581c88f4"
+source_hash: "9081f4ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Martin-Löf, diğerlerini içinde barındıran tek bir tümevarımsal tip buldu 
 $A$ bir tip ve $B : A \to \mathrm{Type}$ olsun. $\mathrm{W}_{a : A}\,B\,a$ **W-tipi** (W-type), tek bir kurucusu olan şu tümevarımsal tiptir:
 $$ \mathrm{sup} : (a : A) \to (B\,a \to \mathrm{W}_{a : A}\,B\,a) \to \mathrm{W}_{a : A}\,B\,a. $$
 $\mathrm{sup}\,a\,f$ değeri, $a$ etiketli bir düğümdür ve her $b : B\,a$ için bir $f\,b$ alt ağacı vardır. $B\,a$ boş olan bir $a$ etiketi bir yaprak oluşturur.
+:::
+
+::: lean def:indt-w-type
 :::
 
 Burada $(a : A) \to \dots$ ifadesi, @def:dept-pi içindeki $\Pi a{:}A.\dots$ Π-tipinin Lean gösterimidir. $\mathrm{sup}$'ın $B\,a \to \mathrm{W}$ tipindeki argümanı kesin pozitiftir ve sonucu $\mathrm{W}$'dir, bu yüzden @def:indt-recursor içindeki tarif uygulanır. $\mathrm{W}_{a : A}\,B\,a$ yerine $\mathrm{W}$ yazarsak özyineleyici ve onun ι-kuralı şöyledir:
@@ -37,6 +40,9 @@ burada $e : \mathrm{Empty} \to N$ boş tipten çıkan fonksiyondur. O zaman her 
 $\mathit{to}$ dönüşümü `Nat.rec`'tir, $\mathit{from}$ ise etiket üzerinde durum ayrımı yapan `W.rec`'tir, bu yüzden eşitlikler ι-adımlarıdır. $n$ üzerinde tümevarımla $\mathit{from}\,(\mathit{to}\,(n+1)) = \mathit{from}\,(\mathit{to}\,n) + 1 = n + 1$ olur.
 
 Diğer yön için $N$'nin önermelere giden özyineleyicisini kullanın. $\mathrm{sup}\,\mathrm{zero}\,f$ noktasında $\mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e$ elde ederiz ve fonksiyon genişlemesiyle $e = f$ olur, çünkü `Empty`'den çıkan iki fonksiyon her noktada aynı değeri alır. $\mathrm{sup}\,\mathrm{succ}\,f$ noktasında hipotez, her $b : \mathrm{Unit}$ için $\mathit{to}\,(\mathit{from}\,(f\,b)) = f\,b$ eşitliğidir. O zaman $\mathit{to}\,(\mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f)) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,(\mathit{from}\,(f\,())))$ olur. Buradaki fonksiyon, tek nokta $()$'de $f$ ile aynı değeri alır, bu yüzden fonksiyon genişlemesiyle $f$'ye eşittir.
+:::
+
+::: lean prop:indt-nat-w
 :::
 
 Mathlib'de bu dönüşümler `WType.ofNat` ve `WType.toNat` adıyla, denklik de `WType.equivNat` adıyla bulunur. Bir liste, etiketleri `Option α` olan bir ağaçtır: `none`'ın dalı yoktur, `some a`'nın kuyruk için bir dalı vardır. İkili ağacın etiketleri aynıdır, ancak `some a` noktasında `Bool` ile indislenmiş iki dal vardır:
@@ -74,6 +80,9 @@ eşitliğini tanımsal eşitlik olarak sağlar. Fonksiyon genişlemesiyle, aynı
 ::: proof
 ι-kuralı gereğince $h\,(\mathrm{sup}\,a\,f) \to c\,\langle a, \lambda b.\,h\,(f\,b) \rangle$ olur ve $\lambda b.\,h\,(f\,b)$ ifadesi $h \circ f$'dir. Teklik için $k\,t = h\,t$ eşitliğini $t$ üzerinde tümevarımla ispatlayın. $\mathrm{sup}\,a\,f$ noktasında hipotez, her $b : B\,a$ için $k\,(f\,b) = h\,(f\,b)$ verir. Bu yüzden fonksiyon genişlemesiyle $k \circ f = h \circ f$ olur ve
 $$ k\,(\mathrm{sup}\,a\,f) = c\,\langle a, k \circ f \rangle = c\,\langle a, h \circ f \rangle = h\,(\mathrm{sup}\,a\,f). $$
+:::
+
+::: lean thm:indt-w-initial
 :::
 
 Böylece $\mathrm{sup}$, $\mathrm{W}$'yi $X \mapsto \Sigma_{a : A}\,(B\,a \to X)$ funktörü için başlangıç cebiri yapar. Lean'de $h$, `WType.elim C c` olarak bulunur ve `WType.equivSigma`, tersi $\mathrm{sup}$ olan $\mathrm{W} \simeq \Sigma_{a : A}\,(B\,a \to \mathrm{W})$ denkliğini verir.

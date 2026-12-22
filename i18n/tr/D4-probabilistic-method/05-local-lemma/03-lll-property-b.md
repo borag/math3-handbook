@@ -1,7 +1,7 @@
 ---
 title: "Hiperçizgeler ve k-SAT"
 source: content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md
-source_hash: "201f5661"
+source_hash: "acb653a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 1, ayrıt sayısı $2^{k - 1}$'den küçük olan $k$-düzgün bir hiper�
 
 ## B özelliği
 
-::: theorem thm:lll-property-b (Az kesişmeden B özelliği)
+::: theorem thm:lll-property-b (Az kesişmeden B özelliği) {lean="none: rests on cor:lll-symmetric"}
 $k \ge 2$ olsun ve $H$, her ayrıtı en çok $d$ başka ayrıtla kesişen sonlu bir $k$-düzgün hiperçizge olsun. Şu eşitsizlik geçerliyse:
 $$ e (d + 1) \le 2^{k - 1} , $$ {#eq:lll-property-b}
 $H$'nin B özelliği vardır.
@@ -46,7 +46,7 @@ return Resample(n, 2, events, maxSteps, rng)
 
 Bir $k$-SAT formülünde $x_1, \dots, x_n$ Boole değişkenleri ve bir tümceler listesi vardır. Her tümce, $k$ farklı değişken üzerindeki $k$ literalin “veya”sıdır; burada bir literal, bir $x_j$ değişkeni ya da onun $\neg x_j$ değillemesidir. Değişkenlere 0 ve 1 değerlerinin bir ataması, her tümcenin doğru bir literali olduğunda formülü sağlar. Bir tümceyi, değişkenlerinin $2^k$ atamasından tek bir tanesi ihlal eder.
 
-::: theorem thm:lll-ksat (Sağlanabilir formüller)
+::: theorem thm:lll-ksat (Sağlanabilir formüller) {lean="none: rests on cor:lll-symmetric"}
 $k \ge 2$ olsun. Bir $k$-SAT formülünün her tümcesinin en çok $d$ başka tümceyle ortak değişkeni varsa ve
 $$ e (d + 1) \le 2^{k} , $$ {#eq:lll-ksat}
 ise formül sağlanabilirdir.

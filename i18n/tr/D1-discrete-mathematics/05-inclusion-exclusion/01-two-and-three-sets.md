@@ -1,7 +1,7 @@
 ---
 title: İki ve üç küme
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/01-two-and-three-sets.md
-source_hash: "dd2a7917"
+source_hash: "59042c1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \lvert A \cup B \cup C \rvert = \lvert A \rvert + \lvert B \rvert + \lvert C 
 @eq:ie-two eşitliğini $A \cup B$ ve $C$ kümelerine uygulayın:
 $$ \lvert A \cup B \cup C \rvert = \lvert A \cup B \rvert + \lvert C \rvert - \lvert (A \cup B) \cap C \rvert . $$
 Birinci terim, @eq:ie-two gereğince $\lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ olur. $(A \cup B) \cap C$ kesişimi, $A \cap C$ ile $B \cap C$ kümelerinin birleşimidir ve bu ikisinin kesişimi $A \cap B \cap C$ kümesidir. Bu yüzden @eq:ie-two eşitliği $\lvert (A \cup B) \cap C \rvert = \lvert A \cap C \rvert + \lvert B \cap C \rvert - \lvert A \cap B \cap C \rvert$ sonucunu verir. İki sonucu birleştirin.
+:::
+
+::: lean prop:ie-three-sets
 :::
 
 İkinci bir ispat, @fig:ie-venn-three içindeki gibi resmin bölgelerine bakar. $A \cup B \cup C$ kümesinin her elemanı yedi bölgeden tek birindedir ve @eq:ie-three eşitliğinin sağ tarafı her bölgenin elemanlarını tam bir kez sayar.

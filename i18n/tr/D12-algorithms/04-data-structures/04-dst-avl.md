@@ -1,7 +1,7 @@
 ---
 title: AVL ağaçları
 source: content/D12-algorithms/04-data-structures/04-dst-avl.md
-source_hash: "c558a2b9"
+source_hash: "410fe5b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,10 +24,16 @@ Bir döndürme üç bağlantıyı $O(1)$ adımda değiştirir. Ağacın sıralı
 Sağa döndürme, $y$'nin üst bağlantısını $x$'e, $x$'in sağ bağlantısını $y$'ye ve $y$'nin sol bağlantısını $B$'ye çevirir. Döndürmeden önce alt ağacın sıralı gezinti dizisi $A, x, B, y, C$'dir: $y$'nin sol alt ağacı $A, x, B$ dizisini verir. Döndürmeden sonra $x$, sol alt ağacı $A$'dan sonra ve dizisi $B, y, C$ olan sağ alt ağacından önce gelir. Yani dizi yine $A, x, B, y, C$'dir ve ağacın geri kalanı değişmez. Son iddia @prop:dst-inorder önermesinden çıkar.
 :::
 
+::: lean prop:dst-rotation
+:::
+
 ## Denge koşulu
 
 ::: definition def:dst-avl (AVL ağacı)
 Her düğümde sol ve sağ alt ağacın yüksekliklerinin en çok 1 farklı olduğu ikili arama ağacına **AVL ağacı** (AVL tree) denir. Boş alt ağacın yüksekliği $-1$'dir.
+:::
+
+::: lean def:dst-avl
 :::
 
 Her düğüm yüksekliğini saklar, böylece bir düğümdeki dengeyi kontrol etmek $O(1)$ adım sürer. Soru, yüksekliği $h$ olan bir AVL ağacının en az kaç düğümlü olabileceğidir. $N(h)$, yüksekliği $h$ olan bir AVL ağacının en az düğüm sayısı olsun. O zaman $N(0) = 1$ ve $N(1) = 2$. Yüksekliği $h \ge 2$ olan en küçük ağacın bir alt ağacının yüksekliği $h - 1$'dir. Küçük kalması için öbür alt ağacın yüksekliği $h - 2$'dir ve ikisi de kendi yüksekliklerinin en küçük AVL ağaçlarıdır. Böylece
@@ -53,6 +59,9 @@ $$
 n + 2 \ge N(h) + 2 = F_{h+3} + 1 > \phi^{h+3}/\sqrt5 .
 $$
 $\phi$ tabanında logaritma alın: $h < \log_\phi(n + 2) + \log_\phi \sqrt5 - 3$. Burada $\log_\phi x = \log_2 x / \log_2 \phi$ ve $1/\log_2 \phi = 1.44042\ldots$, ayrıca $\log_\phi \sqrt5 - 3 = -1.32772\ldots$. Bu da sınırı verir.
+:::
+
+::: lean thm:dst-avl-height
 :::
 
 Sınır gerçeğe yakındır: @fig:dst-avl-fibonacci içindeki ağaçların yüksekliği $h$ ve düğüm sayısı $F_{h+3} - 1$'dir. Yani bir AVL ağacı mükemmel bir ağaçtan yaklaşık $\%44$ daha yüksek olabilir, ama daha fazla değil. Search, Min ve Successor işlemleri $O(\log n)$ adım tutar.

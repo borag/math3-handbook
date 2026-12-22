@@ -1,7 +1,7 @@
 ---
 title: "Monoton özellikler ve eşikler"
 source: content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md
-source_hash: "7a39daf0"
+source_hash: "168bfba0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Düzgün dağılımlı sayıların bir örneği, @fig:gnp-coupling içindeki gib
 $n = 6$, $p = 0.3$ ve $p' = 0.6$ için bağlaşım (tohum 17). (a) Her ikili için düzgün dağılımlı bir $U_e$. (b) $G_p$ (düz), $U_e \le p$ olan ikililerden oluşur; $G_{p'}$, $p < U_e \le p'$ olan kesikli ikilileri ekler.
 :::
 
-::: proposition prop:gnp-monotone-coupling (Artan bir özelliğin olasılığı p ile büyür)
+::: proposition prop:gnp-monotone-coupling (Artan bir özelliğin olasılığı p ile büyür) {lean="none: a coupling with uniform variables, not in Mathlib's `binomialRandom` API"}
 $(U_e)$, $[n]$'nin her $e$ ikilisi için bir tane olmak üzere, $[0, 1]$ üzerinde düzgün dağılımlı bağımsız rastgele değişkenler olsun ve $0 \le p \le 1$ için $G_p$, ayrıtları $\{e : U_e \le p\}$ olan çizge olsun.
 
 1. Her $G_p$'nin dağılımı $G(n, p)$'nin dağılımıdır ve $p \le q$ için $G_p \subseteq G_q$ olur.
@@ -69,7 +69,7 @@ $$ 1 - e^{-pN} \le \mathbb{P}_p(Q) \le pN . $$
 $pN \sim pn^2/2$ olduğundan $1/n^2$ bir eşiktir. $p = a / n^2$'de ayrıtların sayısı, @thm:poisson-limit gereğince dağılımda, beklenen değeri $a/2$ olan Poisson dağılımına yakınsar, dolayısıyla $\mathbb{P}_{a / n^2}(Q) \to 1 - e^{-a/2}$ olur. Olasılık bütün $p = \Theta(1/n^2)$ aralığı boyunca değişir.
 :::
 
-::: theorem thm:gnp-bollobas-thomason (Bollobás ve Thomason)
+::: theorem thm:gnp-bollobas-thomason (Bollobás ve Thomason) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 $Q$, $[n]$ üzerindeki çizgelerin aşikâr olmayan artan bir özelliği olsun ve $p^*$, $\mathbb{P}_{p^*}(Q) = 1/2$ olan değer olsun. $\omega \ge 1$ gerçek sayı ve $k = \lfloor \omega \rfloor$ olsun.
 
 1. $p \le p^* / \omega$ ise $\mathbb{P}_p(Q) \le (\ln 2) / k$ olur.
@@ -80,7 +80,7 @@ Dolayısıyla aşikâr olmayan artan bir $Q = (Q_n)$ dizisi için $p^*(n)$ fonks
 
 İspat, $G(n, p)$'nin $k$ bağımsız kopyasının birleşimini kullanır.
 
-::: lemma lem:gnp-union (Bağımsız kopyaların birleşimi)
+::: lemma lem:gnp-union (Bağımsız kopyaların birleşimi) {lean="none: rests on the coupling of prop:gnp-monotone-coupling"}
 $Q$ artan, $k \ge 1$ bir tam sayı ve $0 \le p \le 1/k$ olsun. O zaman
 $$ 1 - \mathbb{P}_{kp}(Q) \le \big( 1 - \mathbb{P}_p(Q) \big)^k . $$ {#eq:gnp-union}
 :::

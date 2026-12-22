@@ -1,7 +1,7 @@
 ---
 title: Teoremin sınırları
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "a854f2b3"
+source_hash: "492a81ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Thomassen teoremi düzlemsel çizgeler için 5 boyutlu listeler verir. Dört ren
 
 ## 4-seçilebilir olmayan bir düzlemsel çizge
 
-::: theorem thm:lcol-voigt (Voigt teoremi)
+::: theorem thm:lcol-voigt (Voigt teoremi) {lean="none: needs an explicit planar graph with many vertices and a proof that it is planar"}
 4-seçilebilir olmayan bir düzlemsel çizge vardır.
 :::
 
@@ -45,7 +45,7 @@ $H$'nin her listesinin boyutu 4'tür. $H$'nin bir $L$-boyamasında komşu $u$ ve
 
 $H$ çizgesinde birçok üçgen vardır ve argüman onlara ihtiyaç duyar: her düzenek iki renkli bir üçgenle biter. Üçgensiz düzlemsel çizgelerin ayrıtları daha azdır ve daha kısa listeler yeter. Kratochvíl ve Tuza aşağıdaki sınırı belirtti [@kratochvil1994].
 
-::: proposition prop:lcol-triangle-free (Üçgensiz düzlemsel çizgeler)
+::: proposition prop:lcol-triangle-free (Üçgensiz düzlemsel çizgeler) {lean="none: needs Euler's formula for plane graphs, which Mathlib does not have"}
 Üçgeni olmayan her düzlemsel çizge 4-seçilebilirdir.
 :::
 
@@ -70,7 +70,7 @@ $V(G)$ üzerinde, $G$'nin her $uv$ ayrıtı için $uv$ ve $vu$ yaylarından tek 
 
 $D$'nin bir [Euler alt çizgesi]{.idx}, her köşenin kuyruğu olduğu yay sayısının başı olduğu yay sayısına eşit olduğu bir $F$ yay kümesidir. Boş küme de bir Euler alt çizgesidir. $|F|$ çift ya da tek olduğuna göre $F$'ye çift ya da tek deyin.
 
-::: theorem thm:lcol-alon-tarsi (Alon-Tarsi teoremi)
+::: theorem thm:lcol-alon-tarsi (Alon-Tarsi teoremi) {lean="none: Mathlib has the Combinatorial Nullstellensatz, but the graph polynomial and the count of Eulerian subgraphs are a long proof"}
 $D$, $G$'nin bir yönlendirmesi olsun ve $D$'nin çift Euler alt çizgelerinin sayısı tek olanların sayısından farklı olsun. $L$, her $v$ köşesi için $|L(v)| > \deg^{+}_D(v)$ olan bir liste ataması olsun. O zaman $G$'nin bir $L$-boyaması vardır.
 :::
 
@@ -78,7 +78,7 @@ $D$, $G$'nin bir yönlendirmesi olsun ve $D$'nin çift Euler alt çizgelerinin s
 
 $D$'de yönlü döngü yoksa boş kümeden başka Euler alt çizgesi yoktur. Bir tane çift Euler alt çizgesi vardır, tek olan yoktur ve teorem açgözlü sınırı yeniden verir. İki parçalı bir çizgede her Euler alt çizgesi, ortak yayı olmayan yönlü döngülerin birleşimidir ve her döngünün uzunluğu çifttir. Bu yüzden her Euler alt çizgesi çifttir, tek olan yoktur ve teorem her yönlendirme için geçerlidir.
 
-::: corollary cor:lcol-planar-bipartite (Düzlemsel iki parçalı çizgeler)
+::: corollary cor:lcol-planar-bipartite (Düzlemsel iki parçalı çizgeler) {lean="none: needs Euler's formula for plane graphs and the Alon-Tarsi theorem"}
 Her düzlemsel iki parçalı çizge 3-seçilebilirdir.
 :::
 

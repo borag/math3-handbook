@@ -1,7 +1,7 @@
 ---
 title: "UIP ve K aksiyomu"
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "7d727c64"
+source_hash: "e91f4607"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $A$ için **K aksiyomu** (axiom K) şu önermedir: her $x : A$ için ve her $C :
 $$ C\,\mathrm{refl}_x \to \Pi p{:}\mathrm{Id}_A(x, x).\,C\,p. $$
 :::
 
+::: lean def:idty-uip
+:::
+
 Streicher'e ait olan K aksiyomu, ilmekler için bir tümevarım ilkesidir: $x$ noktasındaki her ilmeğin bir özelliğini ispatlamak için bu özelliği $\mathrm{refl}_x$ için ispatlamak yeter. @fig:idty-j içinde J'nin vermediği söylenen kural budur, çünkü K'nın motifi iki uç noktayı da sabitler. UIP, $A$ tipinin özdeşlik tipinin bir yol farkıyla en çok bir elemanı olduğunu söyler.
 
 ::: theorem thm:idty-k-uip (K ve UIP denktir)
@@ -25,6 +28,9 @@ Her $A$ tipi için, $A$ için K aksiyomu, ancak ve ancak $A$ için UIP geçerli 
 K geçerli olsun. $x$'i sabitleyin ve her $y$ ve $q : \mathrm{Id}_A(x, y)$ için $\Pi p{:}\mathrm{Id}_A(x, y).\,\mathrm{Id}(p, q)$ önermesini, $x$ taban noktası ile $q$ üzerinde tabanlı yol tümevarımıyla ispatlayın. Başlangıç adımı $\Pi p{:}\mathrm{Id}_A(x, x).\,\mathrm{Id}(p, \mathrm{refl}_x)$ önermesidir. Bu, $C\,p = \mathrm{Id}(p, \mathrm{refl}_x)$ ailesi için K'dır ve $C\,\mathrm{refl}_x$ durumunun terimi $\mathrm{refl}_{\mathrm{refl}_x}$'tir.
 
 UIP geçerli olsun ve $C$, $c : C\,\mathrm{refl}_x$ ile $p : \mathrm{Id}_A(x, x)$ verilsin. UIP bir $u : \mathrm{Id}(\mathrm{refl}_x, p)$ yolu verir ve $\mathrm{transport}^C(u, c)$ terimi $C\,p$ tipindedir. ∎
+:::
+
+::: lean thm:idty-k-uip
 :::
 
 İlk yarının ispatı $q$ üzerinde yol tümevarımı kullanır ve $p$ ilmeğini sabit tutar. J'nin yapamadığı işi K yapar. Hedberg, eşitliği karar verilebilir olan bir tipin, hiçbir aksiyom eklenmeden, yalnızca özdeşlik tipinin kurallarıyla UIP'yi sağladığını ispatladı [@hedberg1998]. Yani `Nat` ve `Bool`, hiçbir aksiyom olmadan UIP'yi sağlar. Soru, öteki tipler ve özellikle bir tipler evreni hakkındadır.
@@ -57,6 +63,9 @@ Lean'de herhangi iki `p q : a = b` ispatı, `proof_irrel p q` ile ve hatta `rfl`
 
 ::: proof
 `Eq`, `Prop` içinde yaşar ve `proof_irrel : ∀ {a : Prop} (h₁ h₂ : a), h₁ = h₂`, tanımsal ispat ilgisizliği kuralından çıkan bir Lean teoremidir: bir önermenin iki terimi tanımsal olarak eşittir. Yani `p ≡ q` ve `rfl : p = p` terimi `p = q` tipindedir. K için `p ≡ rfl` olduğundan `C p ≡ C rfl` olur ve `c : C rfl` terimi çevrimle `C p` tipindedir. ∎
+:::
+
+::: lean prop:idty-lean-uip
 :::
 
 Lean 4.36.0 her iki terimi de kabul eder. Ayrıca her `c : P a` ve `h : a = a` için `@Eq.rec α a (fun x _ => P x) c a h = c` eşitliğini `rfl` ile kabul eder. Bu, böyle her `h`'yi `Eq.refl a` sayan bir çekirdek indirgemesidir. Kısım 11.7'deki @fig:idty-lean, bunun `Eq`'i nereye yerleştirdiğini gösterir.

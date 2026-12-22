@@ -1,7 +1,7 @@
 ---
 title: "Kromatik sayı az sayıda değer alır"
 source: content/D4-probabilistic-method/07-exposure-martingales/03-expo-chromatic.md
-source_hash: "abe97f9b"
+source_hash: "fba61188"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ func ChromaticNumber(g Graph) (int, error) {
 
 Seyrek bir rastgele çizgede küçük köşe kümelerinin içinde az ayrıt vardır. Dört renk gerektiren bir çizgenin çok ayrıtlı bir parçası vardır, bu yüzden küçük kümeler için en çok üç renk gerekir.
 
-::: lemma lem:expo-three-colorable (Küçük kümeler 3-boyanabilirdir)
+::: lemma lem:expo-three-colorable (Küçük kümeler 3-boyanabilirdir) {lean="none: a first moment bound on dense small subgraphs of `G(n, p)`; the proof is long"}
 $\alpha > 5/6$ ve $c > 0$ sabit ve $p = n^{-\alpha}$ olsun. O zaman yüksek olasılıkla, $G(n, p)$'nin en çok $c \sqrt{n}$ köşeli her kümesinin ürettiği çizge 3-boyanabilirdir.
 :::
 
@@ -101,7 +101,7 @@ $\alpha > 5/6$ olduğundan $5/4 - 3\alpha/2$ üssü negatiftir ve $q \to 0$. Top
 
 ## Shamir ve Spencer teoremi
 
-::: theorem thm:expo-shamir-spencer (Seyrek çizgeler için dört değer)
+::: theorem thm:expo-shamir-spencer (Seyrek çizgeler için dört değer) {lean="none: rests on lem:expo-three-colorable and martingale concentration"}
 $\alpha > 5/6$ sabit ve $p = n^{-\alpha}$ olsun. O zaman şu koşulu sağlayan $u = u(n)$ tam sayıları vardır:
 $$ \mathbb{P}\big( u \le \chi(G(n, p)) \le u + 3 \big) \to 1 \qquad \text{şu limitte: } n \to \infty . $$
 :::

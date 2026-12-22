@@ -1,7 +1,7 @@
 ---
 title: Ayrıt örtüleri ve Gallai özdeşlikleri
 source: content/D3-graph-theory/02-general-matchings/07-gmat-gallai-identities.md
-source_hash: "9f4f0be4"
+source_hash: "3ac9d80b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $G$, yalıtılmış köşesi olmayan bir çizge olsun. $G$'nin **ayrıt örtüs�
 
 Yalıtılmış köşesi olan bir çizgenin ayrıt örtüsü yoktur, bu yüzden tanım bu çizgeleri dışarıda bırakır. Bir ayrıt iki köşeyi örter, bu yüzden $\beta'(G) \ge n/2$ olur. Eşitlik ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sağlanır. $\alpha$, $\beta$, $\nu$ ve $\beta'$ sayıları iki çift oluşturur: biri köşeler için, biri ayrıtlar için.
 
-::: theorem thm:gmat-gallai-identities (Gallai özdeşlikleri)
+::: theorem thm:gmat-gallai-identities (Gallai özdeşlikleri) {lean="none: Mathlib has the first identity as `isIndepSet_compl_iff_isVertexCover`, but has no matching number or edge cover number for the second"}
 $n$ köşeli her $G$ çizgesi için şu eşitlik geçerlidir:
 $$ \alpha(G) + \beta(G) = n . $$
 $G$'nin yalıtılmış köşesi yoksa ayrıca şu da geçerlidir:
@@ -40,7 +40,7 @@ $\{05, 26, 34\}$ en büyük eşlemesi yalnızca 1 köşesini örtmez. Eklenen $1
 
 İki parçalı bir çizgede Kőnig teoremi iki çifti birbirine bağlar.
 
-::: proposition prop:gmat-konig-edge-cover (Ayrıt örtüleri için Kőnig teoremi)
+::: proposition prop:gmat-konig-edge-cover (Ayrıt örtüleri için Kőnig teoremi) {lean="none: rests on the Gallai identities and Kőnig's theorem for matchings"}
 $G$ iki parçalı ise ve yalıtılmış köşesi yoksa $\alpha(G) = \beta'(G)$ olur.
 :::
 

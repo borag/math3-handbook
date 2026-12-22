@@ -1,7 +1,7 @@
 ---
 title: Kutudaki bölüntüler
 source: content/D2-combinatorics/04-q-analogues/03-qan-partitions-in-box.md
-source_hash: "5da3a1b6"
+source_hash: "c50b4dfd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Yolun üstündeki hücreleri üstten başlayarak satır satır okuyun. Kutunun d
 
 Tersine, $(n - k) \times k$ kutusuna sığan bir $\lambda$ bölüntüsünün, diyagramının sağ alt kenarı boyunca $(0, 0)$ noktasından $(k, n - k)$ noktasına giden tek bir yolu vardır. Yani kelimeler, yollar ve kutudaki bölüntüler aynı ailenin üç görünümüdür.
 
-::: theorem thm:qan-partitions-in-box (Kutudaki bölüntüler)
+::: theorem thm:qan-partitions-in-box (Kutudaki bölüntüler) {lean="none: needs the bijection of partitions in a box with words; long"}
 $a, b \ge 0$ tam sayıları için şu eşitlik geçerlidir:
 $$ \sum_{\lambda \text{ şu kutuya sığar: } a \times b} q^{|\lambda|} = \binom{a + b}{a}_q , $$ {#eq:qan-box}
 burada $|\lambda|$, $\lambda$ bölüntüsünün parçalarının toplamıdır. Yani $\binom{a + b}{a}_q$ içinde $q^m$'nin katsayısı, $m$ sayısının en çok $a$ parçalı ve her parçası en çok $b$ olan bölüntülerinin sayısıdır.
@@ -42,7 +42,7 @@ Kutunun simetrileri, @prop:qan-symmetry içindeki simetrileri yeniden verir. @de
 
 Kutunun $b$ genişliğini büyütün. $m$ sayısının en çok $a$ parçalı bir bölüntüsü, $b \ge m$ olur olmaz $a \times b$ kutusuna sığar. Bu yüzden her $m$ için, $b \ge m$ olur olmaz $\binom{a + b}{a}_q$ içinde $q^m$'nin katsayısı, $m$ sayısının en çok $a$ parçalı bölüntülerinin sayısıdır. Eşlenik alınca bu sayı, $m$ sayısının parçaları en çok $a$ olan bölüntülerinin sayısına da eşittir ve D1 bunları @eq:gf-partitions-at-most çarpımıyla saymıştı. Bu, sonraki sonucu ispatlar.
 
-::: corollary cor:qan-box-limit (Sağ tarafı olmayan kutu)
+::: corollary cor:qan-box-limit (Sağ tarafı olmayan kutu) {lean="none: rests on thm:qan-partitions-in-box"}
 Her $a \ge 0$ için, $q$ cinsinden formal kuvvet serileri olarak şu eşitlik geçerlidir:
 $$ \lim_{b \to \infty} \binom{a + b}{a}_q = \sum_{\lambda \text{ en çok } a \text{ parçalı}} q^{|\lambda|} = \frac{1}{(1 - q)(1 - q^2) \cdots (1 - q^a)} . $$ {#eq:qan-box-limit}
 Limit, her $m$ için $q^m$'nin katsayısının bütün $b \ge m$ değerleri için aynı olduğu anlamına gelir.
@@ -62,6 +62,9 @@ Toplam, $0 \le j \le m$ ve $0 \le k - j \le n$ koşullarını sağlayan $j$ değ
 $u \in W(m + n, k)$ olsun ve onu $m$ uzunluğundaki ilk parça $u'$ ve $n$ uzunluğundaki ikinci parça $u''$ olmak üzere ikiye kesin. $u'$ içinde $j$ tane 1 varsa $u' \in W(m, j)$ ve $u'' \in W(n, k - j)$ olur ve böyle her kelime ikilisi bir $u$ verir. $u$ kelimesinin bir inversiyonu, bir 0'dan önce gelen bir 1'dir. İki harf de $u'$ içindedir, ya da ikisi de $u''$ içindedir, ya da 1 $u'$ içinde, 0 $u''$ içindedir. $u'$ içinde $j$ tane 1, $u''$ içinde $n - (k - j)$ tane 0 vardır, dolayısıyla
 $$ \operatorname{inv}(u) = \operatorname{inv}(u') + \operatorname{inv}(u'') + j (n - k + j) . $$
 Verilen bir $j$ için kelimeler üzerinden $q^{\operatorname{inv}(u)}$ toplamını alın. @thm:qan-inversions-of-words gereğince bu, @eq:qan-q-vandermonde eşitliğinin sağ tarafındaki $j$ indisli terimi verir. Terimleri $j$ üzerinden toplayın.
+:::
+
+::: lean thm:qan-q-vandermonde
 :::
 
 Kutuda kesim çizgisi bir köşegen doğrudur. $u$ yolu, $m$ adım sonra $x + y = m$ doğrusunu $(j, m - j)$ noktasında keser. @fig:qan-q-vandermonde içindeki resim yolun üstündeki hücrelerin üç parçasını gösterir. Yolun ilk parçasının üstündeki hücreler $(m - j) \times j$ kutusunda bir bölüntü oluşturur, ikinci parçanın üstündekiler ise $(n - k + j) \times (k - j)$ kutusunda bir bölüntü oluşturur. İkisinin arasında, $j$ sütunlu ve $n - k + j$ satırlı, tamamı yolun üstünde olan bir dikdörtgen yer alır. Onun $j (n - k + j)$ hücresi $q$'nun kuvvetini verir.

@@ -1,7 +1,7 @@
 ---
 title: Kararlılık
 source: content/D3-graph-theory/08-turan/04-tur-stability.md
-source_hash: "58a5dbfe"
+source_hash: "97e5c7b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \sum_{v \in C} \deg v \le 2\ell + 2(n - \ell) = 2n . $$
 Ama her derece $2n/5$'ten büyüktür, bu yüzden toplam $\ell \cdot 2n/5 \ge 2n$ değerinden büyüktür. Bu çelişki teoremi ispatlar.
 :::
 
+::: lean thm:tur-andrasfai
+:::
+
 ## Sınır keskindir
 
 ::: proposition prop:tur-blowup ($C_5$'in şişirilmesi)
@@ -34,6 +37,9 @@ $t \ge 1$ olsun. 5-döngünün her köşesini $t$ köşeli bir bağımsız küme
 
 ::: proof
 İki köşe yalnızca kümeleri $C_5$'in komşu köşelerinden geliyorsa komşudur. Bir üçgen, $C_5$'in ikişer ikişer komşu üç köşesinden gelirdi ve $C_5$'te böyle köşeler yoktur. Her köşenin iki komşu kümenin her birinde $t$ komşusu vardır. Her kümeden birer köşe alınca bir 5-döngü elde edilir, bu yüzden çizge iki parçalı değildir.
+:::
+
+::: lean prop:tur-blowup
 :::
 
 Bu çizge, @fig:tur-blowup içindeki resimde çizilen, $C_5$'in [şişirilme]{.idx}sidir. Bu nedenle @thm:tur-andrasfai içindeki $2/5$ sabiti küçültülemez. Teoremin ayrıtlar cinsinden ne söylediğine dikkat edin. $\delta > 2n/5$ olan bir çizgenin $n^2/5$'ten çok ayrıtı vardır. Bu, Mantel'in $n^2/4$ değerinin çok altındadır. En küçük derece üzerindeki bir koşul, ayrıt sayısı üzerindeki bir koşuldan daha güçlüdür ve kesin yapıyı verir.

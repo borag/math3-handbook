@@ -1,7 +1,7 @@
 ---
 title: Permütasyonlar ve devirleri
 source: content/D1-discrete-mathematics/08-partitions-stirling/03-permutation-cycles.md
-source_hash: "b11a22e3"
+source_hash: "d4738e8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun; $\sigma$'nın $i$ ke
 
 ::: definition def:cycle-decomposition (Devirler ve devir ayrışımı)
 $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun, $a \in A$ olsun ve $\ell \ge 1$, $\sigma^\ell(a) = a$ olan en küçük tam sayı olsun. $\sigma$'nın $a$ üzerinden geçen devri $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$ listesidir ve $\ell$ onun uzunluğudur. Uzunluğu 1 olan bir devir, $\sigma$'nın bir sabit noktasıdır. $\sigma$'nın **devir ayrışımı** (cycle decomposition), farklı devirlerinin yan yana yazılmış listesidir.
+:::
+
+::: lean def:cycle-decomposition
 :::
 
 @fig:ptn-cycles içindeki $\sigma$'nın devir ayrışımı $(1\,4\,3)(2\,7)(5\,8)(6)$'dır. 4 üzerinden geçen devir $(4\,3\,1)$'dir; bu, başka bir başlangıçla aynı halkadır. Biri diğerinin döndürülmüşü olan iki devri aynı sayarız. Her $\sigma$ için tek bir kelime elde etmek üzere her devri en küçük elemanıyla başlatın ve devirleri ilk elemanlarına göre sıralayın. Bu standart biçimdir ve yukarıdaki örnek bu biçimdedir.
@@ -51,6 +54,9 @@ $\sigma$'nın devirlerinin uzunlukları toplamı $n$'dir. Büyükten küçüğe 
 $n, k \ge 0$ tam sayılar olsun. $[n]$ kümesinin tam olarak $k$ devri olan permütasyonlarının sayısına **birinci tür Stirling sayısı** (Stirling number of the first kind) denir ve bu sayı $c(n, k)$ ile gösterilir.
 :::
 
+::: lean def:stirling-first
+:::
+
 $[0]$ kümesinin boş permütasyonunun devri yoktur, bu yüzden $c(0, 0) = 1$ ve $n \ge 1$ için $c(n, 0) = 0$'dır. $n$ devri olan tek permütasyon birim permütasyondur, bu yüzden $c(n, n) = 1$'dir. Her permütasyonun belli sayıda devri vardır, bu yüzden toplama ilkesi ve @thm:count-permutations şunu verir:
 $$ \sum_{k=0}^{n} c(n, k) = n! . $$
 Başka kitaplar $c(n, k)$ sayısına işaretsiz birinci tür Stirling sayısı der ve işaretli olanı $(-1)^{n-k} c(n, k)$ ile yazar. Biz yalnızca işaretsiz sayıları kullanırız.
@@ -66,6 +72,9 @@ $[n]$ kümesinin $k$ devirli permütasyonlarını, $n$'yi içeren devirlerine g�
 $n$ bir sabit nokta ise $(n)$ devrini çıkarın. Geriye $[n - 1]$ kümesinin $k - 1$ devirli bir permütasyonu kalır ve böyle her permütasyon bir kez ortaya çıkar. Bu, $c(n - 1, k - 1)$ permütasyon verir.
 
 $n$, uzunluğu en az 2 olan bir devir üzerindeyse $n$'yi devrinden çıkarın: $n$'den önceki eleman şimdi $n$'den sonraki elemana gider. Sonuç olan $\tau$, $[n - 1]$ kümesinin $k$ devirli bir permütasyonudur. Tersine, böyle bir $\tau$'dan bu türden bir permütasyonu, $n$'yi bir devirde bir $i \in [n - 1]$ elemanının hemen arkasına koyarak, yani $\sigma(i) = n$ ve $\sigma(n) = \tau(i)$ alarak elde ederiz. $i$ için $n - 1$ seçenek $n - 1$ farklı permütasyon verir. Bu türden her $\sigma$, kendi $\tau$ permütasyonundan ve $n$'den önceki eleman olan $i$ ile tam bir kez ortaya çıkar. Bu, $(n - 1) \, c(n - 1, k)$ permütasyon verir ve toplama ilkesi iki durumu toplar.
+:::
+
+::: lean thm:stirling-first-recurrence
 :::
 
 Bu kural @eq:ptn-second-rule kuralından tek bir yerde ayrılır: ağırlık sütun numarası $k$ değil, satır numarası $n - 1$'dir. $n \le 7$ için satırlar şunlardır:
@@ -88,6 +97,9 @@ Bu kural @eq:ptn-second-rule kuralından tek bir yerde ayrılır: ağırlık sü
 Bir $x$ sayısı ve bir $n \ge 0$ tam sayısı için $x^{\overline{n}} = x (x + 1) \cdots (x + n - 1)$ ifadesine **artan faktöriyel** (rising factorial) denir. Bu, $x$'ten başlayıp 1'er artan $n$ çarpanın çarpımıdır ve $x^{\overline{0}} = 1$'dir.
 :::
 
+::: lean def:rising-factorial
+:::
+
 ::: proposition prop:ptn-rising-expansion (Artan faktöriyel ve devirler)
 Her $n \ge 0$ tam sayısı için şu eşitlik geçerlidir:
 $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
@@ -97,6 +109,9 @@ $$ x^{\overline{n}} = \sum_{k=0}^{n} c(n, k) \, x^k . $$ {#eq:ptn-rising}
 $n$ üzerinden tümevarım kullanın. $n = 0$ için iki taraf da 1'dir. $n \ge 1$ olsun ve formülün $n - 1$ için doğru olduğunu varsayın. O zaman şu eşitlik geçerlidir:
 $$ x^{\overline{n}} = x^{\overline{n-1}} \, (x + n - 1) = \sum_{k} c(n - 1, k) \, x^{k+1} + (n - 1) \sum_{k} c(n - 1, k) \, x^k . $$
 Sağ taraftaki $x^k$'nin katsayısı $c(n - 1, k - 1) + (n - 1) \, c(n - 1, k)$'dir ve $k \ge 1$ için bu, @eq:ptn-first-rule gereğince $c(n, k)$'dir. $k = 0$ için katsayı $(n - 1) \, c(n - 1, 0) = 0 = c(n, 0)$'dır.
+:::
+
+::: lean prop:ptn-rising-expansion
 :::
 
 Örneğin $x (x + 1) (x + 2) = x^3 + 3x^2 + 2x$ tablonun 3. satırını verir. $x = 1$ ile @eq:ptn-rising, $\sum_k c(n, k) = n!$ toplamını yeniden verir.

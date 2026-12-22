@@ -1,7 +1,7 @@
 ---
 title: "Uzaylar olarak tipler"
 source: content/F7-type-theory/11-identity-types/06-idty-homotopy.md
-source_hash: "27d337b3"
+source_hash: "8623cbb4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısım 11.3'ün grupoit yasaları yollar farkıyla geçerlidir ve yollar arası
 $A$ tipinin aşağıdaki tipte bir terimi varsa $A$'ya **büzülebilir tip** (contractible type) denir:
 $$ \mathrm{isContr}(A) = \Sigma c{:}A.\,\Pi x{:}A.\,\mathrm{Id}_A(c, x). $$
 $\mathrm{isProp}(A) = \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y)$ tipinde bir terimi varsa $A$ bir önermedir. $\mathrm{isSet}(A) = \Pi x\,y{:}A.\,\mathrm{isProp}(\mathrm{Id}_A(x, y))$ tipinde bir terimi varsa $A$ bir kümedir.
+:::
+
+::: lean def:idty-contractible
 :::
 
 Büzülebilir bir tipin yollar farkıyla tek bir noktası vardır: merkez $c$ ve her noktaya giden bir yol. Bir önermenin yollar farkıyla en çok bir noktası vardır, bu yüzden noktası olan bir önerme büzülebilirdir. Küme, özdeşlik tipleri önerme olan bir tiptir. Yani $\mathrm{isSet}(A)$, @def:idty-uip içindeki biçimiyle $A$ için UIP'dir. Bunlar ilk üç h-düzeyidir: her $\mathrm{Id}_A(x, y)$ özdeşlik tipi $n$ düzeyindeyse $A$ tipi $n + 1$ düzeyindedir ve büzülebilir tipler 0 düzeyindedir. @fig:idty-hlevels üç düzeyi çizer. Hedberg teoremi gereğince `Nat` ve `Bool` kümedir, grupoit modelinin evreni ise küme değildir.
@@ -28,6 +31,9 @@ $$ \mathrm{biinv}(f) = (\Sigma g{:}B \to A.\,\Pi x{:}A.\,\mathrm{Id}(g\,(f\,x), 
 Denkliklerin tipi $A \simeq B = \Sigma f{:}A \to B.\,\mathrm{biinv}(f)$ tipidir.
 :::
 
+::: lean def:idty-equivalence
+:::
+
 Tanım, birbirinden farklı olabilen bir sol ters $g$ ve bir sağ ters $h$ ister. O zaman her $y$ için yollarla $g\,y = g\,(f\,(h\,y)) = h\,y$ olur, yani her biri yollar farkıyla iki yanlı bir terstir. İki yolu da olan tek bir ters aynı denklikleri verir ama tipi genelde bir önerme değildir. Fonksiyon genişlemesiyle $\mathrm{biinv}(f)$ tipi bir önermedir, bu yüzden bir denklik, ek bir yapı taşımayan, yalnızca bir özelliği olan $f$'dir [@hottbook2013, Bölüm 4]. $A$'nın birim fonksiyonu, $g = h = \mathrm{id}$ ve $\mathrm{refl}$ yollarıyla bir denkliktir.
 
 Lean'de bu kavram, Mathlib'in `α ≃ β` diye yazılan `Equiv` yapısıdır. Alanları `toFun`, `invFun`, `left_inv` ve `right_inv`'dir: iki eşitliği de olan tek bir ters. Eşitlikler `Prop` içinde ispat olduğundan, biçim seçimi orada fark yaratmaz.
@@ -40,6 +46,9 @@ Tanım yol tümevarımıyla yapılır: $\mathrm{refl}_A$ noktasında $A$'nın bi
 
 ::: definition def:idty-univalence (Univalence aksiyomu)
 Bir $\mathrm{Type}$ evreni için **univalence aksiyomu** (univalence axiom), her $A, B : \mathrm{Type}$ için $\mathrm{idtoeqv}$'nin bir denklik olduğunu söyler. $\mathrm{idtoeqv}$'nin tersi $\mathrm{ua} : A \simeq B \to \mathrm{Id}_{\mathrm{Type}}(A, B)$ ile yazılır.
+:::
+
+::: lean def:idty-univalence
 :::
 
 Yani univalence $\mathrm{Id}_{\mathrm{Type}}(A, B) \simeq (A \simeq B)$ der: tipler arasındaki yollar denkliklerle aynıdır. @fig:idty-univalence iki dönüşümü çizer. Aksiyomu Voevodsky önerdi ve onunla birlikte, denk yapıların eşit olduğu ve bütün kurulumların denkliğe saygı gösterdiği bir tip teorisi önerdi.

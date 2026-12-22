@@ -1,7 +1,7 @@
 ---
 title: Hall teoremi
 source: content/D1-discrete-mathematics/12-matchings/02-hall-theorem.md
-source_hash: "98891080"
+source_hash: "b9df5255"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $k \ge 1$ olsun. Her $k$-düzenli iki parçalı çizgenin bir mükemmel eşlemes
 
 ::: proof
 Tarafları $X$ ve $Y$ olsun. Her ayrıtın bir ucu $X$ içindedir, bu yüzden çizgenin $k \lvert X \rvert$ ayrıtı vardır. Aynı biçimde $k \lvert Y \rvert$ ayrıtı da vardır. Böylece $\lvert X \rvert = \lvert Y \rvert$ olur. $S \subseteq X$ olsun. $S$'nin köşelerindeki $k \lvert S \rvert$ ayrıtın hepsi $N(S)$ içinde biter ve $N(S)$'nin köşelerinin birlikte yalnızca $k \lvert N(S) \rvert$ ayrıtı vardır. Bu yüzden $k \lvert S \rvert \le k \lvert N(S) \rvert$ olur ve Hall koşulu sağlanır. $X$'i örten eşleme, $\lvert X \rvert = \lvert Y \rvert$ olduğu için $Y$'yi de örter.
+:::
+
+::: lean cor:match-regular
 :::
 
 Bir mükemmel eşleme çıkarıldığında $(k-1)$-düzenli bir iki parçalı çizge kalır. Böylece $k$-düzenli bir iki parçalı çizgenin ayrıtları $k$ mükemmel eşlemeye ayrılır. Bunu Kőnig 1916'da ispatlamıştır.

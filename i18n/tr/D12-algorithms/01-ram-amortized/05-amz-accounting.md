@@ -1,7 +1,7 @@
 ---
 title: Muhasebe yöntemi
 source: content/D12-algorithms/01-ram-amortized/05-amz-accounting.md
-source_hash: "4fab457f"
+source_hash: "ad7f753e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ q.Steps++
 Doğruluk. Değişmez şudur: kuyruğun öğeleri, en eskiden en yeniye doğru, önce $\mathit{Out}$ öğeleridir (tepeden aşağıya), ardından $\mathit{In}$ öğeleridir (aşağıdan yukarıya). Değişmez boş yığıtlar için geçerlidir. Bir ekleme en yeni öğeyi $\mathit{In}$'in tepesine, yani sıranın sonuna koyar. 3. satırdaki aktarma yalnızca $\mathit{Out}$ boşken olur ve $\mathit{In}$'in en alttaki öğesini $\mathit{Out}$'un tepesine koyar, böylece sırayı korur. Sonra 5. satır en eski öğeyi çeker.
 
 Maliyet. Her ekleme için 3, her çıkarma için 1 yükleyin. Bir ekleme kendi itmesi için 1 öder ve yeni öğenin üzerinde 2 kredi bırakır. Aktarılan bir öğe, $\mathit{In}$'den bir çekme ve $\mathit{Out}$ üzerine bir itme gerektirir ve bunlar öğenin 2 kredisiyle ödenir. 5. satırdaki çekmeyi çıkarmanın yükü öder. Böylece “$\mathit{In}$ üzerindeki her öğe 2 kredi taşır” değişmezi baştan sona geçerlidir ve krediler hiçbir zaman negatif olmaz.
+:::
+
+::: lean prop:amz-two-stack-queue
 :::
 
 Paketin testi, Go kuyruğu ve kuyruk olarak kullanılan bir Go dilimi üzerinde $10^5$ rastgele işlem yapar. İkisinin de aynı öğeleri verdiğini ve maliyetin $3m$'nin altında kaldığını kontrol eder.

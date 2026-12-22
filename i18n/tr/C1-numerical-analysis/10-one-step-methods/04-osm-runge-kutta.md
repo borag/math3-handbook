@@ -1,7 +1,7 @@
 ---
 title: Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "dbd8be02"
+source_hash: "cf356cc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Heun yöntemi, her adımda $f$'nin iki değerini kullanarak ve $f$'nin türevler
 $s \ge 1$ olsun, $A = (a_{ij})$ bir $s \times s$ matris ve $b, c \in \mathbb{R}^{s}$ olsun. Bu katsayılara sahip, $s$ aşamalı **Runge-Kutta yöntemi** (Runge-Kutta method) şu adımı yapar:
 $$ k_i = f\Big( t_n + c_i h, \; y_n + h \sum_{j = 1}^{s} a_{ij} k_j \Big) \quad (i = 1, \dots, s) , \qquad y_{n + 1} = y_n + h \sum_{i = 1}^{s} b_i k_i . $$ {#eq:osm-runge-kutta}
 $j \ge i$ için $a_{ij} = 0$ ise yönteme [açık]{.idx}, değilse [kapalı]{.idx} denir. $Y_i = y_n + h \sum_j a_{ij} k_j$ noktası $i$ numaralı [aşama değeri]{.idx}, $k_i$ ise bu noktadaki eğimdir.
+:::
+
+::: lean def:osm-runge-kutta
 :::
 
 Açık bir yöntemde $k_1 = f(t_n, y_n)$ olur ve her $k_i$ yalnızca $k_1, \dots, k_{i - 1}$'i kullanır, bu yüzden eğimler birbiri ardına hesaplanır. Kapalı bir yöntemde $k_1, \dots, k_s$ için bir sistem çözmek gerekir; en basit durumları @sec:osm-implicit kısmı ele alır. Her zaman $c_i = \sum_j a_{ij}$ varsayarız: bir aşamanın $t_n + c_i h$ zamanı, $y_n$'den $Y_i$'ye giden adımla uyumludur.

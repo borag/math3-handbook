@@ -1,7 +1,7 @@
 ---
 title: Parçalanışlar ve yakınsama
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "7829afaa"
+source_hash: "49b08fa7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $Ax = b$ çözümü için bir tahminimiz $x$ olsun. Ayrıca $A$'ya yakın ama te
 Bir kare $A$ matrisini, $M$ tersinir olmak üzere $A = M - N$ biçiminde yazmanın bir yoluna $A$'nın **matris parçalanışı** (splitting) denir. Parçalanışın yinelemesi şudur:
 $$ M x_{k + 1} = N x_k + b , \qquad \text{yani} \qquad x_{k + 1} = x_k + M^{-1}(b - A x_k) , $$ {#eq:itm-splitting}
 ve $G = M^{-1} N = I - M^{-1} A$ matrisine bu yinelemenin [yineleme matrisi]{.idx} denir.
+:::
+
+::: lean def:itm-splitting
 :::
 
 @eq:itm-splitting içindeki iki biçim, $N = M - A$ olduğu için aynıdır. $Ax^{*} = b$ ise $M x^{*} = N x^{*} + b$ olur, yani çözüm bir sabit noktadır. $e_k = x^{*} - x_k$ hatasını bulmak için iki denklemi birbirinden çıkarın:

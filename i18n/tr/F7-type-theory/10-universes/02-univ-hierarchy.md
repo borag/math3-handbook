@@ -1,7 +1,7 @@
 ---
 title: "Hiyerarşiler"
 source: content/F7-type-theory/10-universes/02-univ-hierarchy.md
-source_hash: "5032427c"
+source_hash: "00b3835d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Martin-Löf sonraki evrenlerini bu biçimde ifade etti. À la Tarski bir evren, 
 
 ::: definition def:univ-cumulative (Kümülatif evren)
 $U_0 : U_1 : U_2 : \cdots$ evren kulesinde bir evrenin her tipi, üstündeki her evrenin de tipiyse bu kuleye **kümülatif evren** (cumulative universe) hiyerarşisi denir: $\Gamma \vdash A : U_i$ ve $i \le j$ iken $\Gamma \vdash A : U_j$ sonucuna varabiliriz.
+:::
+
+::: lean def:univ-cumulative
 :::
 
 Kümülatiflik varsa bir terimin birçok tipi olabilir: belli bir düzeyden itibaren her evrende bir tane. Coq'un kümülatif evrenleri vardır: `Type@{i}` içindeki bir tip, $i \le j$ için `Type@{j}` içindeki bir tiptir ve çevrim kuralı bir alt tipleme kuralına dönüşür. Lean kümülatif değildir, Agda da varsayılan olarak değildir. Lean'de her terimin tanımsal eşitlik farkıyla tek bir tipi vardır, yani `ℕ : Type` doğrudur, `ℕ : Type 1` doğru değildir.
@@ -48,6 +51,9 @@ Böylece `ULift.{r} α`, `α` tipinden bir terim tutar ve evreni, `α`'nın evre
 
 ::: proof
 Bir yapı, her alanın evrenini üstten sınırlayan her evrende bildirilebilir. `down : α` alanı `Type u` içindedir ve $u \le \max\,u\,v$ olduğundan bildirilen `Type (max u v)` evreni geçerlidir. `down` izdüşümü, `fun _ => α` motifinde ve `fun a => a` durumuyla alınan özyineleyicidir. Onun ι-kuralı (@def:indt-recursor) `(ULift.up a).down ≡ a` eşitliğini verir. İkinci eşitlik için Lean'de yapılar için η-kuralı vardır: bir yapı tipinden `x` terimi, kurucunun kendi izdüşümlerine uygulanmasına, yani `ULift.up x.down` terimine tanımsal olarak eşittir. `PLift` için ispat, `PLift.up` ve `PLift.down` ile aynıdır.
+:::
+
+::: lean prop:univ-ulift
 :::
 
 Mathlib bu önermeyi `Equiv.ulift` ve `Equiv.plift` denklikleri olarak ifade eder. Lean, kümülatif bir sistemin hiçbir şey eklemeyeceği yerlere kullanıcıdan `ULift.up` ve `ULift.down` eklemesini ister. Karşılığında her terimin tipi tektir ve çevrim denetimi alt tipleme gerektirmez.

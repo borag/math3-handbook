@@ -1,7 +1,7 @@
 ---
 title: Doğrusal fonksiyoneller
 source: content/A2-advanced-linear-algebra/03-duality/01-dual-functionals.md
-source_hash: "8398b3b8"
+source_hash: "84a8c697"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $V$ üzerinde bir **doğrusal fonksiyonel** (linear functional), $\varphi \colon
 
 ::: definition def:dual-space (Dual uzay)
 $V$'nin **dual uzay**ı (dual space), $V$ üzerindeki doğrusal fonksiyonellerin $V^{*} = \operatorname{Hom}(V, F)$ uzayıdır.
+:::
+
+::: lean def:dual-space
 :::
 
 @def:fld-hom-space gereğince $V^{*}$ bir vektör uzayıdır: $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ ve $(c\varphi)(v) = c\,\varphi(v)$. Sıfırı, her vektörü 0'a gönderen fonksiyoneldir. Bir fonksiyonele kovektör ya da doğrusal form da denir.

@@ -1,7 +1,7 @@
 ---
 title: Olasılıksal yöntem
 source: content/D1-discrete-mathematics/15-probability/07-probabilistic-method.md
-source_hash: "220c07cb"
+source_hash: "08941700"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Madde 1, bir rastgele değişkenin her zaman ortalamasının altında kalamayaca
 $G$, köşe kümesi $V$ olan bir çizge olsun. Bir $S \subseteq V$ alt kümesi için, bir ucu $S$ içinde, öteki ucu $V \setminus S$ içinde olan ayrıtların kümesine $(S, V \setminus S)$ **kesim**i (cut) denir. Kesimin büyüklüğü bu ayrıtların sayısıdır.
 :::
 
+::: lean def:dp-cut
+:::
+
 Bir çizgenin ne kadar büyük bir kesimi olmak zorundadır? İki parçalı bir çizgenin bütün ayrıtlarını içeren bir kesimi vardır. $K_3$ tam çizgesinin 3 ayrıtından 2'sinden fazlasını içeren bir kesimi yoktur. Rastgele bir $S$ kümesi genel bir sınır verir.
 
 ::: proposition prop:large-cut (Her çizgenin büyük bir kesimi vardır)
@@ -40,6 +43,9 @@ $m$ ayrıtlı her çizgenin en az $m/2$ ayrıtlı bir kesimi vardır.
 
 ::: proof
 Her köşeyi bağımsız olarak $1/2$ olasılıkla $S$'ye koyun: uzay, bütün $S \subseteq V$ alt kümeleri üzerindeki düzgün uzaydır. $X$, $(S, V \setminus S)$ kesiminin büyüklüğü olsun. Bir $uv$ ayrıtı için $A_{uv}$, $u$ ve $v$'nin farklı taraflarda olması olayı olsun. $u$ ve $v$'nin taraflarının eş olasılıklı dört seçeneğinden ikisi onları ayırır; dolayısıyla $\mathbb{P}(A_{uv}) = 1/2$'dir. $X$ gerçekleşen $A_{uv}$ olaylarını sayar; bu yüzden @eq:dp-count-mean gereğince $\mathbb{E}[X] = m/2$'dir. @prop:dp-first-moment önermesinin 1. maddesi gereğince $X \ge m/2$ olan bir $S$ kümesi vardır.
+:::
+
+::: lean prop:large-cut
 :::
 
 @fig:large-cut içindeki resim Petersen çizgesinin rastgele bir kesimini gösteriyor. İspat $S$'yi bulmak için bir kural vermez, ama beklenen değer bunda da yardımcı olur. `examples/D1/simulate` içindeki `RandomCut` birkaç kez çalıştırılırsa ayrıtların yarısı tipik bir sonuçtur ve birkaç deneme en az bu büyüklükte bir kesim bulur. @exr:dp-cut-greedy alıştırması, hiç rastgelelik kullanmadan böyle bir kesim bulan bir yöntem verir.
@@ -62,6 +68,9 @@ $1, \dots, n$ köşelerini alın ve $\binom{n}{2}$ ikilinin her birini bağıms�
 $X$ gerçekleşen $A_K$ olaylarını saysın. @eq:dp-count-mean gereğince şu bulunur:
 $$ \mathbb{E}[X] = \binom{n}{k} 2^{1 - \binom{k}{2}} < \frac{n^k}{k!} \cdot 2^{1 - k(k-1)/2} \le \frac{2^{k^2/2}}{k!} \cdot 2^{1 - k^2/2 + k/2} = \frac{2^{1 + k/2}}{k!} . $$
 Burada $\binom{n}{k} \le n^k / k!$ ve $n^k \le 2^{k^2/2}$ eşitsizliklerini kullandık. $k \ge 3$ için sağ taraf 1'den küçüktür, çünkü $k! \ge 2^{1 + k/2}$ eşitsizliği $k = 3$ için sağlanır ve sol taraf daha hızlı büyür. @prop:dp-first-moment önermesinin 2. maddesi gereğince $X = 0$ olan bir çizge vardır.
+:::
+
+::: lean prop:dp-random-graph
 :::
 
 Bölüm 14'ün diliyle bu, @thm:erdos-lower-bound teoremindeki $R(k, k) > 2^{k/2}$ eşitsizliğini ispatlar. $k = 20$ için 1024 köşeli, 20 büyüklüğünde ne kliği ne de bağımsız kümesi olan bir çizge verir. Büyük $k$ için böyle bir çizgenin nasıl kurulacağını kimse bilmiyor: bilinen en iyi açık kurgular rastgele olandan çok daha zayıftır.

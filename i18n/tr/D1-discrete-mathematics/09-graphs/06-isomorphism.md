@@ -1,7 +1,7 @@
 ---
 title: İzomorfizma
 source: content/D1-discrete-mathematics/09-graphs/06-isomorphism.md
-source_hash: "dfc5e1ca"
+source_hash: "329a55d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $K_{3,3}$'ün iki çizimi. Solda: $\{1, 3, 5\}$ ve $\{2, 4, 6\}$ tarafları iki 
 $G$ ve $H$ birer çizge olsun. $G$'nin her $u, v$ köşesi için şu koşulu sağlayan birebir örten bir $f\colon V(G) \to V(H)$ fonksiyonuna $G$'den $H$'ye bir **izomorfizma** (isomorphism) denir:
 $$ uv \in E(G) \iff f(u) f(v) \in E(H) . $$
 $G$'den $H$'ye bir izomorfizma varsa çizgeler **izomorf**tur ve $G \cong H$ yazarız.
+:::
+
+::: lean def:graph-isomorphism
 :::
 
 Koşulun iki yönü vardır. Bir ayrıt bir ayrıta, ayrıt olmayan bir ikili de ayrıt olmayan bir ikiliye gider. $f$ birebir örten olduğu için $f$, $E(G)$'den $E(H)$'ye birebir örten bir fonksiyon verir. Bu yüzden izomorf çizgelerin ayrıt sayısı aynıdır.
@@ -51,12 +54,18 @@ $G = C_5$ olsun ve ayrıtları $12$, $23$, $34$, $45$, $51$ olsun. Tümleyeninin
 Birbirine izomorf herhangi iki çizge için aynı olan bir özelliğe ya da sayıya **çizge değişmezi** (graph invariant) denir.
 :::
 
+::: lean def:graph-invariant
+:::
+
 ::: proposition prop:isomorphism-invariants (Bazı değişmezler)
 $G \cong H$ ise $G$ ve $H$'nin köşe sayısı, ayrıt sayısı, derece dizisi ve üçgen sayısı aynıdır ve $\overline{G} \cong \overline{H}$ olur.
 :::
 
 ::: proof
 $f$, $G$'den $H$'ye bir izomorfizma olsun. $f$ köşeler üzerinde birebir örtendir ve ayrıtlar üzerinde de birebir örten bir fonksiyon verdiğini gördük. Bir $v$ köşesi için $f$, $v$'nin komşularını $f(v)$'nin komşularına götürür ve $f(v)$'nin her komşusu, $v$'nin bir $u$ komşusu için $f(u)$ biçimindedir. Yani $f$, $N(v)$'yi $N(f(v))$ üzerine götürür ve $\deg_H f(v) = \deg_G v$ olur. Böylece $H$'nin dereceler listesi, $G$'nin dereceler listesinin başka bir sıradaki hâlidir ve sıralanmış listeler aynıdır. $G$'nin bir $\{u, v, w\}$ üçgeninin üç ikilisi $E(G)$'dedir, dolayısıyla $\{f(u), f(v), f(w)\}$, $H$'nin bir üçgenidir. $f^{-1}$ ile aynı akıl yürütme $H$'nin üçgenlerini geri götürür, bu yüzden sayılar aynıdır. Son olarak $f$, ayrıt olmayan ikilileri iki yönde de ayrıt olmayan ikililere götürür. Bu da $\overline{G}$'den $\overline{H}$'ye bir izomorfizma olmanın koşuludur.
+:::
+
+::: lean prop:isomorphism-invariants
 :::
 
 Bir değişmez çizgeleri ancak birbirinden ayırabilir. İki çizge @prop:isomorphism-invariants içindeki bütün değişmezlerde aynı olup yine de izomorf olmayabilir, ama birinde farklıysalar izomorf değildir. @fig:non-isomorphic içindeki resim, 6 köşeli, 9 ayrıtlı ve derece dizisi $(3, 3, 3, 3, 3, 3)$ olan iki çizgeyi gösterir. Prizmanın iki üçgeni vardır. $K_{3,3}$ çizgesinin hiç üçgeni yoktur: iki parçalıdır ve bir üçgen, köşelerinden ikisinin aynı tarafta olmasını gerektirirdi. Dolayısıyla izomorf değildirler.
@@ -79,6 +88,9 @@ $n$ köşeden oluşan sabit bir küme üzerindeki çizge sayısı $2^{\binom{n}{
 
 ::: proof
 $V$ üzerindeki bir çizge, ayrıt kümesinin seçilmesidir ve bu küme $V$'nin $\binom{n}{2}$ ikilisinin herhangi bir alt kümesidir. $\binom{n}{2}$ elemanlı bir kümenin $2^{\binom{n}{2}}$ alt kümesi vardır.
+:::
+
+::: lean prop:graph-count-labelled
 :::
 
 $n = 3$ için bu, 8 etiketli çizge verir, ama izomorfizma farkıyla yalnızca 4 çizge vardır: her ayrıt sayısı için bir tane. Bir izomorfizma sınıfı, $V$ üzerinde en çok $n!$ etiketli çizge içerir; $V$'nin kendi üzerine her birebir örten fonksiyonu için bir tane, çoğu zaman da daha azı. Bu yüzden $n$ köşeli etiketsiz çizgelerin sayısı en az şudur:

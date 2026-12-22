@@ -1,7 +1,7 @@
 ---
 title: Karesel değişim ve pürüzlü yollar
 source: content/P3-probability-theory/13-brownian-motion/05-brown-paths.md
-source_hash: "04d52950"
+source_hash: "4facd8be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 @thm:brown-quadratic-variation teoreminin, @thm:brown-invariance ile kaydırılmış harekete uygulanmasıyla, hemen hemen kesin olarak $Q(B, \pi_n) \to t - s > 0$ olur. Yol $[s, t]$ üzerinde düzgün süreklidir, bu yüzden $\max_k \lvert \Delta_k \rvert \to 0$ olur. Dolayısıyla $V(B, \pi_n) \to \infty$ olur. Rasyonel $s < t$ çiftleri sayılabilirdir ve her aralık böyle bir $[s, t]$ aralığı içerir.
 :::
 
-Tablodaki ortalama değişim, $h = 2^{-j}$ uzunluklu $2^j$ parça üzerinde toplanan $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ değeridir ve $\sqrt{2/\pi} \, 2^{j/2}$ sonucunu verir. Bu yüzden $\int f \, dB$ Stieltjes integrali, $f = B$ gibi genel sürekli integrandlar için yol yol tanımlanamaz. P4'teki Itô integrali bunun yerine @thm:brown-quadratic-variation teoremini, $(dB_t)^2 = dt$ kuralı aracılığıyla kullanır.
+Tablodaki ortalama değişim, $h = 2^{-j}$ uzunluklu $2^j$ parça üzerinde toplanan $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ değeridir ve $\sqrt{2/\pi} \, 2^{j/2}$ sonucunu verir. Bu yüzden $\int f \, dB$ Stieltjes integrali, $f = B$ gibi genel sürekli integrandlar için yol yol tanımlanamaz. P6'daki Itô integrali bunun yerine @thm:brown-quadratic-variation teoremini, $(dB_t)^2 = dt$ kuralı aracılığıyla kullanır.
 
 ## Hiçbir yerde türev yok
 

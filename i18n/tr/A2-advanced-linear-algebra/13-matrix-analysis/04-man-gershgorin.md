@@ -1,7 +1,7 @@
 ---
 title: Özdeğerlerin bulunduğu yer
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/04-man-gershgorin.md
-source_hash: "fd4f7abe"
+source_hash: "6e54245b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Büyük bir matrisin özdeğerlerini bulmak pahalıdır, ama onları içeren bir
 
 ::: definition def:man-gershgorin-disc (Gershgorin diski)
 $A$, $n \times n$ karmaşık bir matris olsun ve $R_i = \sum_{j \ne i} |a_{ij}|$ olsun. $A$ matrisinin $i$ numaralı **Gershgorin diski** (Gershgorin disc), $D_i = \{ z \in \mathbb{C} : |z - a_{ii}| \le R_i \}$ kapalı diskidir.
+:::
+
+::: lean def:man-gershgorin-disc
 :::
 
 ::: theorem thm:man-gershgorin (Gershgorin)
@@ -41,6 +44,9 @@ Her $i$ için $|a_{ii}| > R_i$ ise $A$ tersinirdir.
 
 ::: proof
 Hiçbir disk $0$ değerini içermez, bu yüzden $0$ bir özdeğer değildir.
+:::
+
+::: lean cor:man-diagonally-dominant
 :::
 
 Her $i$ için $|a_{ii}| > R_i$ olan bir matrise kesin olarak köşegen baskın denir. Bu tür matrisler birçok ayrık modelden gelir ve @exr:man-iteration içindeki Jacobi yinelemesi bunlar için yakınsar. `examples/A2/gershgorin` içindeki diskler, satırlar üzerinden tek bir geçişle bulunur:

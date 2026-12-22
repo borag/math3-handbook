@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "cbf49b7a"
+source_hash: "bfb2c865"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $h > 0$ olsun ve $t_n = t_0 + nh$ alalım. @eq:osm-ivp için bir **tek adımlı yöntem** (one-step method), $y_1, y_2, \dots$ değerlerini $y_0$'dan şu bağıntıyla hesaplar:
 $$ y_{n + 1} = y_n + h \, \Phi(t_n, y_n; h) , $$ {#eq:osm-one-step}
 burada [artım fonksiyonu]{.idx} $\Phi : [t_0, T] \times \mathbb{R}^{n} \times (0, h_0] \to \mathbb{R}^{n}$, $f$'den kurulur. $y_n$ değeri, $y(t_n)$ için bir yaklaşımdır.
+:::
+
+::: lean def:osm-one-step
 :::
 
 Euler yönteminde $\Phi(t, y; h) = f(t, y)$ olur. Heun yönteminde
@@ -39,6 +42,9 @@ $$ \tau_{n + 1} = y(t_{n + 1}) - y(t_n) - h \, \Phi(t_n, y(t_n); h) . $$ {#eq:os
 $n$. adımdaki **global hata** (global error) $e_n = y(t_n) - y_n$ olarak tanımlanır.
 :::
 
+::: lean def:osm-local-error
+:::
+
 Euler yönteminde Taylor teoremi, @prop:euler-method-error ispatındaki gibi, skaler durumda $\tau_{n + 1} = \frac{1}{2} h^{2} y''(\xi)$ verir. Bir sistemde aynı sonuç her bileşen için, kendi $\xi$ noktasıyla geçerlidir. Bu yüzden maksimum normda $\lvert \tau_{n + 1} \rvert \le \frac{1}{2} h^{2} \max \lvert y'' \rvert$ olur.
 
 @fig:osm-local-global içindeki resim, $y' = y$ denkleminde $h = 0.25$ ile dört adım atan Euler yönteminde iki parçanın nasıl birleştiğini gösterir. Her $(t_n, y_n)$ noktasından denklemin bir çözümü geçer: $y_n e^{t - t_n}$. $y_n$'den atılan adım bu çözümü $y_n (e^{h} - 1 - h)$ yerel hatasıyla ıskalar. Yeni noktadan geçen çözüm bu sıçramayı $t = 1$'e taşır ve sıçrama yolda $e^{1 - t_{n + 1}}$ katına çıkar. Taşınan dört sıçrama $0.072$, $0.070$, $0.068$ ve $0.066$'dır ve toplamları $e - 1.25^{4} = 0.277$ global hatasıdır.
@@ -51,9 +57,15 @@ $h = 0.25$ ile $y' = y$, $y(0) = 1$ için Euler yöntemi. Her Euler noktasından
 Her $t$ ve $y$ için $\Phi(t, y; 0) = f(t, y)$ ise @eq:osm-one-step yöntemine @eq:osm-ivp için bir **tutarlı yöntem** (consistent method) denir; burada $\Phi(t, y; 0)$, $h \to 0$ iken $\Phi(t, y; h)$ değerinin limitidir.
 :::
 
+::: lean def:osm-consistent
+:::
+
 ::: definition def:osm-order (Yöntemin mertebesi)
 Yeterince sürekli türevi olan her $f$ için şu koşulu sağlayan $C$ ve $h_0 > 0$ sayıları varsa @eq:osm-one-step yönteminin mertebesi $p \ge 1$'dir:
 $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{şu değerlerin her biri için: } 0 < h \le h_0 \text{ ve şu koşulu sağlayan her } n \text{: } t_{n + 1} \le T . $$ {#eq:osm-order}
+:::
+
+::: lean def:osm-order
 :::
 
 Böyle $p$ sayılarının en büyüğüne **yöntemin mertebesi** (order of a method) denir. Yerel hatadaki kuvvet $p + 1$'dir, yani mertebeden bir fazladır. Bunun nedeni, yaklaşık $(T - t_0)/h$ yerel hatanın toplanıp global hatayı oluşturmasıdır; global hatanın $h^{p}$ büyüklüğünde olacağını göreceğiz. Euler yönteminin mertebesi 1, Heun yönteminin mertebesi 2'dir.
@@ -83,6 +95,9 @@ $$ a_n \le e^{n h \Lambda} a_0 + \frac{\delta}{h \Lambda} \big( e^{n h \Lambda} 
 $n$ üzerinden tümevarımla $a_n \le (1 + h \Lambda)^{n} a_0 + \delta \sum_{j = 0}^{n - 1} (1 + h \Lambda)^{j}$ bulunur. Geometrik toplam $((1 + h \Lambda)^{n} - 1) / (h \Lambda)$ değerine eşittir ve $1 + h \Lambda \le e^{h \Lambda}$ olur.
 :::
 
+::: lean lem:osm-discrete-gronwall
+:::
+
 Bu lemmaya **ayrık Gronwall lemması** (discrete Gronwall lemma) denir; Grönwall eşitsizliğinin (@thm:gronwall) diziler için karşılığıdır. $e^{n h \Lambda} = e^{\Lambda (t_n - t_0)}$ çarpanı, @eq:osm-growth eşitsizliğindekiyle aynıdır.
 
 ::: theorem thm:osm-convergence (Tek adımlı yöntemlerin yakınsaması)
@@ -92,6 +107,9 @@ $$ \lvert y(t_n) - y_n \rvert \le e^{\Lambda (t_n - t_0)} \lvert y(t_0) - y_0 \r
 
 ::: proof
 @eq:osm-error-recursion eşitliğinde normları alıp Lipschitz koşulunu kullanalım: $\lvert e_{n + 1} \rvert \le (1 + h \Lambda) \lvert e_n \rvert + C h^{p + 1}$. @lem:osm-discrete-gronwall, $\delta = C h^{p + 1}$ ile @eq:osm-convergence sonucunu verir, çünkü $\delta / (h \Lambda) = C h^{p} / \Lambda$ ve $n h = t_n - t_0$'dır.
+:::
+
+::: lean thm:osm-convergence
 :::
 
 Yeterince sürekli türevi olan her $f$ için $h \to 0$ ve $y_0 \to y(t_0)$ iken $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ ise yönteme **yakınsak yöntem** (convergent method) denir. @thm:osm-convergence gereğince artım fonksiyonu Lipschitz olan tutarlı bir yöntem yakınsar ve mertebesi $p$ olan bir yöntemin global hatası $O(h^{p})$'dir. Euler yönteminde $\Phi = f$ olduğundan $\Lambda = L$ olur ve $C = \frac{1}{2} K$ ile teorem, N1'deki @eq:ode-euler-bound sınırını verir. Heun yönteminde $\Phi$, $\Lambda = L (1 + \frac{1}{2} h L)$ ile Lipschitz'tir (@exr:osm-heun-tableau).

@@ -1,7 +1,7 @@
 ---
 title: Tutte teoremi
 source: content/D3-graph-theory/02-general-matchings/02-gmat-tutte.md
-source_hash: "6421c7fb"
+source_hash: "6f9f3693"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Her iki durumda da $C$, ayrıtları sırayla $M_2$'de ve $M_2$'nin dışında ol
 
 D1, Petersen teoremini Tutte teoreminden türetti: köprüsü olmayan bir kübik çizgenin mükemmel eşlemesi vardır (@thm:match-petersen). Aynı sayım iki köprüye izin verir.
 
-::: corollary cor:gmat-petersen-again (Az köprülü kübik çizgeler)
+::: corollary cor:gmat-petersen-again (Az köprülü kübik çizgeler) {lean="none: Mathlib has Tutte's theorem, but the count of the edges from odd components in a cubic graph is a long proof"}
 En çok iki köprüsü olan her kübik çizgenin mükemmel eşlemesi vardır.
 :::
 

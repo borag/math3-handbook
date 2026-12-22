@@ -1,7 +1,7 @@
 ---
 title: "Demetleştirme"
 source: content/F6-category-theory/12-sheaves/06-shv-sheafification.md
-source_hash: "5744af5b"
+source_hash: "09bea811"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım her ön demeti, étalé uzayının sürekli kesitleriyle, mümkün ol
 $F$, $X$ üzerinde bir ön demet olsun. $F^{\#}$ bir demet ve $\eta \colon F \to F^{\#}$ bir morfizma olsun; bir $G$ demetine giden her $\varphi \colon F \to G$ morfizması, tek bir $\psi \colon F^{\#} \to G$ morfizması için $\psi \circ \eta$ biçiminde olsun. O zaman $\eta$ ile birlikte $F^{\#}$ demetine $F$'nin bir **demetleştirme**si (sheafification) denir.
 :::
 
+::: lean def:shv-sheafification
+:::
+
 $F$'nin iki demetleştirmesi, her evrensel özellikte olduğu gibi, $\eta$'ya uyan tek bir izomorfizmayla izomorftur. Étalé uzayı bir demetleştirme verir.
 
 ::: theorem thm:shv-sheafification (Demetleştirme)
@@ -24,6 +27,9 @@ $F$, $X$ üzerinde bir ön demet, $F^{\#}(U)$, $\pi \colon \operatorname{Et}(F) 
 $F^{\#}$, @prop:shv-continuous gereğince bir demettir. Sürekli bir $\sigma$ kesiti, @thm:shv-etale-equivalence ispatı gereğince her $x$ noktasının yakınında bir $\hat{s}$ ile uyuşur, bu yüzden $\eta_x$ örtendir. $\hat{s}$ ile $\hat{t}$'nin $x$'teki filizleri aynı ise $[s]_x = \hat{s}(x) = \hat{t}(x) = [t]_x$ olur, bu yüzden $\eta_x$ birebirdir.
 
 $G$ bir demet olmak üzere $\varphi \colon F \to G$ verilsin. $\varphi_x$ fonksiyonları $X$ üzerinde bir $\operatorname{Et}(F) \to \operatorname{Et}(G)$ dönüşümü oluşturur. Bu dönüşüm süreklidir, çünkü $s$'nin temel kümesini $\varphi_U(s)$'nin temel kümesine götürür. Kesitlerin bu dönüşümle bileşkesini almak $F^{\#} \to G^{\#}$ morfizmasını verir ve @thm:shv-etale-equivalence gereğince $G^{\#} \cong G$ olur. Bu, $\psi \circ \eta = \varphi$ olan bir $\psi$ morfizmasıdır. $\psi'$ böyle bir başka morfizma ise $\psi_x \circ \eta_x = \psi'_x \circ \eta_x$ olur, bu yüzden her $x$ için $\psi_x = \psi'_x$'tir. Dolayısıyla $\psi_U(\sigma)$ ile $\psi'_U(\sigma)$'nın filizleri aynıdır ve @prop:shv-germs-equal gereğince eşittirler. @thm:adj-universal-arrows gereğince $F \mapsto F^{\#}$, içermenin bir sol eşleniğidir.
+:::
+
+::: lean thm:shv-sheafification
 :::
 
 Özel olarak $\eta$, ancak ve ancak $F$ bir demet ise bir izomorfizmadır ve bir ön demet ile demetleştirmesinin sapları aynıdır.
@@ -96,6 +102,9 @@ $3$ nokta üzerindeki $29$ topolojinin hepsinde program, $k$ bileşeni olan bir 
 $x \in X$ ve $A$ bir küme olsun. $x \in U$ olduğunda $x_\ast A(U) = A$, $x \notin U$ olduğunda ise tek noktalı bir küme olan $x_\ast A$ demetine **gökdelen demeti** (skyscraper sheaf) denir. Kısıtlama dönüşümleri $A$'nın birim fonksiyonu ve bir noktaya giden fonksiyonlardır.
 :::
 
+::: lean def:shv-skyscraper
+:::
+
 Bu bir demettir: $x \in U$ olan bir $U$ açık kümesinin bir örtüsünün, $x$'i içeren bir $U_i$ elemanı vardır. $U_i$'ye kısıtlama $A$'nın birim fonksiyonudur, bu yüzden yerellik sağlanır ve uyumlu bir aile oradaki bileşenine yapışır. $y$'yi içeren her açık küme $x$'i de içerdiğinde, yani $y$, $\{x\}$'in kapanışında olduğunda $y$'deki sapı $A$'dır, öbür durumlarda bir noktadır. @fig:shv-skyscraper içindeki resim iki örnek gösterir. $\{1\}$'in açık olduğu Sierpiński uzayı üzerinde ise $1_\ast A$'nın iki noktadaki sapı da $A$'dır.
 
 ::: figure fig:shv-skyscraper {fig=f6-shv-skyscraper width=0.95}
@@ -114,6 +123,9 @@ $\mathsf{Sh}(X, \mathsf{Ab})$ kategorisi bir Abel kategorisidir (@def:abc-abelia
 Morfizmaların toplamları kesit kesit alınır ve $U \mapsto F(U) \times G(U)$ bir demettir, yani direkt toplamdır. $\varphi(s)$ bir örtünün her kümesi üzerinde $0$ ise yerellik gereğince $0$'dır. Bu yüzden $\ker \varphi_U$ çekirdekleri bir demet oluşturur ve bu demet $\mathsf{Sh}(X, \mathsf{Ab})$ içindeki çekirdektir. $Q$ bölüm ön demeti, ön demetler arasında bir koçekirdektir. Demetleştirme bir sol eşleniktir, bu yüzden kolimitleri korur (@thm:adj-preserves-limits) ve $Q^{\#}$ demetler arasındaki koçekirdektir. Bir sap bir filtreli kolimittir. Değişmeli grupların filtreli kolimitleri ve sonlu limitleri altta yatan kümeler üzerinde hesaplanır, bu yüzden @thm:lim-filtered-commute gereğince yer değiştirirler; kolimitler de kolimitlerle yer değiştirir. $Q_x \cong Q^{\#}_x$ ile birlikte, $\varphi$'nin çekirdeğinin ve koçekirdeğinin sapları $\ker \varphi_x$ ve $G_x / \varphi_x(F_x)$'tir.
 
 $\varphi$ bir monomorfizma olsun; o zaman çekirdeği $0$'dır. $F$'den $G \to \operatorname{coker} \varphi$'nin çekirdeğine giden kanonik morfizma her sap üzerinde birebir örtendir, çünkü bu, değişmeli gruplar için doğrudur. Bu yüzden @thm:shv-stalks-iso gereğince bir izomorfizmadır. Dual olarak bir epimorfizma, çekirdeğinin koçekirdeğidir. Tamlık bir görüntüyü bir çekirdekle karşılaştırır ve ikisi de sap almakla yer değiştirir, bu yüzden @thm:shv-stalks-iso ona saplar üzerinde karar verir.
+:::
+
+::: lean thm:shv-abelian
 :::
 
 ::: example ex:shv-abelian (Demetlerin çekirdekleri ve koçekirdekleri)

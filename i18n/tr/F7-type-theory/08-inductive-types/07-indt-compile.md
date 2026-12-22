@@ -1,7 +1,7 @@
 ---
 title: "Örüntü eşlemeden özyineleyicilere"
 source: content/F7-type-theory/08-inductive-types/07-indt-compile.md
-source_hash: "75a615cb"
+source_hash: "6da30a4d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ g\,l \equiv F\,l\,b_l. $$
 
 ::: proof
 $\mathit{go}\,(x :: t)$'nin ikinci bileşeninin tipi $\mathrm{motive}\,t \times \mathrm{List.below}\,t$ olur. Bu tip bir ι-adımıyla $\mathrm{List.below}\,(x :: t)$ olur, yani tanımın bir tipi vardır. $\mathit{go}\,l \equiv \langle g\,l, b_l \rangle$ eşitliğini $l$'nin uzunluğu üzerinde tümevarımla ispatlayın. $[\,]$ için ι-kuralı $\mathit{go}\,[\,] \equiv \langle F\,[\,]\,(), () \rangle$ verir. Bunun ilk bileşeni $g\,[\,]$'dir ve $b_{[\,]} = ()$'dir. $x :: t$ için ι-kuralı $\mathit{go}\,(x :: t) \equiv \langle F\,(x :: t)\,(\mathit{go}\,t), \mathit{go}\,t \rangle$ verir ve hipoteze göre $\mathit{go}\,t \equiv \langle g\,t, b_t \rangle = b_{x :: t}$'dir. Böylece ilk bileşen $g\,(x :: t) \equiv F\,(x :: t)\,b_{x :: t}$, ikinci bileşen $b_{x :: t}$ olur.
+:::
+
+::: lean prop:indt-compile
 :::
 
 Dolayısıyla özyinelemeli çağrıları argümanın kuyruklarına düşen bir tanım, uygun bir $F$ için $g$ olur. $k$-inci kuyruğa yapılan bir çağrı, ikinci bileşene $k - 1$ adım indikten sonra $b$'nin ilk bileşenini okur. Lean `List.brecOn`'u bu yolla kurar. Şu tanım için
@@ -86,6 +89,9 @@ sağlanır.
 ::: proof
 1. `Acc.rec`'i `Prop` içine, “hiçbir azalan dizi $x$'ten başlamaz” motifiyle kullanın. `intro x h ih` durumunda, $x$'ten başlayan bir dizide $r\,x_1\,x$ vardır ve $\mathit{ih}\,x_1$, hiçbir azalan dizinin $x_1$'den başlamadığını söyler. Oysa $x_1, x_2, \dots$ böyle bir dizidir.
 2. $a : \mathrm{Acc}\,r\,x$ için $\phi\,x\,a = \mathrm{Acc.rec}\,(\lambda x\,h\,\mathit{ih}.\,F\,x\,\mathit{ih})\,a$ yazın; böylece $\mathit{fix}\,x = \phi\,x\,(\mathit{wf}\,x)$ olur. `Acc`'in ι-kuralı $\phi\,x\,(\mathrm{intro}\,x\,h) \equiv F\,x\,(\lambda y\,p.\,\phi\,y\,(h\,y\,p))$ verir. Her $a : \mathrm{Acc}\,r\,x$ için $\phi\,x\,a = F\,x\,(\lambda y\,\_.\,\mathit{fix}\,y)$ eşitliğini, $a$ üzerinde `Prop` içine durum ayrımıyla ispatlayın, sonra $a = \mathit{wf}\,x$ alın. $a = \mathrm{intro}\,x\,h$ için `Acc r y` ispatları $h\,y\,p$ ve $\mathit{wf}\,y$ tanım gereği eşittir, çünkü ispat ilgisizliği Lean'in tanımsal eşitliğinin bir kuralıdır. Böylece $\lambda y\,p.\,\phi\,y\,(h\,y\,p) \equiv \lambda y\,\_.\,\mathit{fix}\,y$ olur ve ι-kuralı istenen sonucu verir.
+:::
+
+::: lean prop:indt-acc
 :::
 
 Madde 2'deki denklem bir teoremdir, bir adım değildir: `Acc`'in ι-kuralı yalnızca bir `intro x h` ispatında çalışır ve $\mathit{wf}\,x$, `intro`'ya indirgenmeyen lemmalar ve aksiyomlar kullanabilir. Lean'de `WellFounded.fix` ve `WellFounded.fix_eq` denklemi vardır ve yukarıdaki `bits`, ℕ için bir çeşidini kullanır. Elle şöyle yazılır:

@@ -1,7 +1,7 @@
 ---
 title: Konfluentlik
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "f5bcf40e"
+source_hash: "0c9cccc2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\to$, bir küme üzerinde bir [[relation|bağıntı]] olsun. $\twoheadrightarro
 2. $\twoheadrightarrow$ elmas özelliğini taşıyorsa $\to$ bağıntısı **konfluent**tir (confluent): $M \twoheadrightarrow N_1$ ve $M \twoheadrightarrow N_2$ ise bir $P$ için $N_1 \twoheadrightarrow P$ ve $N_2 \twoheadrightarrow P$ olur.
 :::
 
+::: lean def:ulc-confluent
+:::
+
 En basit plan, $\to_\beta$ bağıntısının elmas özelliğini taşıdığını ispatlamaktır. Bu, küçük bir nedenle başarısız olur: $(\lambda x.x)y \to_\beta y$ ve $y$'nin hiçbir adımı yoktur, bu yüzden $(\lambda x.x)y$ teriminden çıkan iki eşit adım kapatılamaz. Sonraki plan sıfır adıma izin vermek ve “$M \to_\beta N$ ya da $M = N$” bağıntısı için elmas özelliğini ispatlamaktır. Bu da başarısız olur, hem de daha iyi bir nedenle.
 
 ::: proposition prop:ulc-diamond-fails (En çok bir β-adımı bağıntısı elmas özelliğini taşımaz)
@@ -25,6 +28,9 @@ $M = (\lambda x.x x)((\lambda y.y)z)$ terimi için $M \to_\beta (\lambda y.y)z((
 
 ::: proof
 Kökteki adım $(x x)[x := (\lambda y.y)z]$ verir, argümanın içindeki adım ise $(\lambda x.x x)z$ verir. $(\lambda x.x x)z$ teriminin bir redeksi vardır ve tek adımlık tek indirgenmiş terimi $z z$'dir. $(\lambda y.y)z((\lambda y.y)z)$ teriminin iki redeksi vardır ve tek adımlık indirgenmiş terimleri $z((\lambda y.y)z)$ ve $(\lambda y.y)z z$'dir. Yani birinci terim en çok bir adımla kendisine, $z((\lambda y.y)z)$ terimine ve $(\lambda y.y)z z$ terimine ulaşır. İkinci terim ise kendisine ve $z z$ terimine ulaşır. İki kümenin ortak terimi yoktur.
+:::
+
+::: lean prop:ulc-diamond-fails
 :::
 
 @fig:ulc-diamond sorunu gösteriyor. Kökteki adım $(\lambda y.y)z$ redeksinden iki kopya yaptı, bu yüzden sol tarafın sağdaki tek adıma yetişmesi için iki adıma ihtiyacı var. Bir adım, $(\lambda x.y)\,\Omega \to_\beta y$ örneğindeki gibi bir redeksi silebilir de. O zaman öbür tarafın sıfır adıma ihtiyacı olur.
@@ -45,6 +51,9 @@ $N$'ye $M$'den tam $n$ adımda ulaşılıyorsa $M \to^n N$ yazın. Önce $n$ üz
 Şimdi $M \to^m N_1$ ve $M \twoheadrightarrow N_2$ olsun ve $m$ üzerinde tümevarım yapalım. $m = 0$ için $P = N_2$ alın. $m + 1$ için $M \to^m N' \to N_1$ olsun. Tümevarım hipotezi, $N' \twoheadrightarrow P'$ ve $N_2 \twoheadrightarrow P'$ olan bir $P'$ verir. İspatın ilk kısmını $N' \to N_1$ ve $N' \twoheadrightarrow P'$ adımlarına uygularsak $P' \to P$ ve $N_1 \twoheadrightarrow P$ olan bir $P$ buluruz. Böylece $N_2 \twoheadrightarrow P' \to P$ olur.
 :::
 
+::: lean lem:ulc-tiling
+:::
+
 Döşeme lemması, $\to$ yerine ikinci bir bağıntıyla da çalışır. Bir $\Rightarrow$ bağıntısı için $\to \subseteq \Rightarrow \subseteq \twoheadrightarrow$ ise, $\Rightarrow$ bağıntısının sıfır ya da daha fazla adımı, $\to$ bağıntısının sıfır ya da daha fazla adımıyla aynıdır. Dolayısıyla $\Rightarrow$ elmas özelliğini taşırsa $\to$ konfluent olur. Plan, β için böyle bir $\Rightarrow$ bağıntısı bulmaktır.
 
 ## Paralel indirgeme
@@ -58,6 +67,9 @@ Terimler üzerindeki $M \Rightarrow N$ bağıntısı, şu dört kurala uyan en k
 2. $M \Rightarrow M'$ ise $\lambda x.M \Rightarrow \lambda x.M'$.
 3. $M \Rightarrow M'$ ve $N \Rightarrow N'$ ise $M N \Rightarrow M' N'$.
 4. $M \Rightarrow M'$ ve $N \Rightarrow N'$ ise $(\lambda x.M) N \Rightarrow M'[x := N']$.
+:::
+
+::: lean def:ulc-parallel
 :::
 
 $(\lambda x.M) N$ için 3. kural redeksi korur, 4. kural onu indirger. $M \Rightarrow N$ olan bir $N$ terimi, $M$'nin paralel indirgenmiş terimidir. Bu yüzden $(\lambda x.x x)((\lambda y.y)z)$ teriminin dört paralel indirgenmiş terimi vardır: kendisi, $(\lambda y.y)z((\lambda y.y)z)$, $(\lambda x.x x)z$ ve $z z$. Sonuncusu iki redeksi tek bir paralel adımda indirger ve @prop:ulc-diamond-fails içindeki boşluğu kapatır.
@@ -74,6 +86,9 @@ $(\lambda x.M) N$ için 3. kural redeksi korur, 4. kural onu indirger. $M \Right
 3. $M \Rightarrow M'$ kuralları üzerinde tümevarımla, 4. kural durumunda yerine koyma lemması @thm:ulc-substitution-lemma ile. Ayrıntıları @exr:ulc-triangle-proof alıştırması istiyor.
 :::
 
+::: lean lem:ulc-parallel
+:::
+
 Böylece $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$ olur, plan da bunu ister.
 
 ## Tam açılım
@@ -83,6 +98,9 @@ Bir terimin paralel indirgenmiş terimlerinden biri özeldir: bütün redeksleri
 ::: definition def:ulc-development (Tam açılım)
 Bir $M$ teriminin $M^*$ ile gösterilen **tam açılım**ı (complete development), $M$ üzerinde özyinelemeyle tanımlanır:
 $$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ eğer } M \text{ bir } \lambda\text{-soyutlaması değilse}. $$
+:::
+
+::: lean def:ulc-development
 :::
 
 4\. kuralla ve $M$ üzerinde tümevarımla $M \Rightarrow M^*$ olur. Paketteki `Develop` fonksiyonu, indisli terimler üzerinde dört maddeyi izler ve üçüncü madde için @alg:ulc-subst içindeki `Beta` fonksiyonunu kullanır.
@@ -139,6 +157,9 @@ $M$'nin boyutu üzerinde tümevarımla.
 4. $M = (\lambda x.P) Q$ ise $M^* = P^*[x := Q^*]$ olur ve iki durum vardır. Son kural 3. kuralsa $N = (\lambda x.P') Q'$, $P \Rightarrow P'$ ve $Q \Rightarrow Q'$ olur. 4. kural ile $P' \Rightarrow P^*$ ve $Q' \Rightarrow Q^*$ tümevarım hipotezleri $N \Rightarrow P^*[x := Q^*]$ verir. Son kural 4. kuralsa $N = P'[x := Q']$, $P \Rightarrow P'$ ve $Q \Rightarrow Q'$ olur. @lem:ulc-parallel lemmasının 3. maddesi ve aynı tümevarım hipotezleri $N \Rightarrow P^*[x := Q^*]$ verir.
 :::
 
+::: lean thm:ulc-triangle
+:::
+
 @fig:ulc-triangle üçgeni çiziyor ve dört paralel indirgenmiş terimi olan bir terim üzerinde gösteriyor.
 
 ::: figure fig:ulc-triangle {fig=f7-ulc-triangle width=1.0}
@@ -168,6 +189,9 @@ $\to_\beta$ bağıntısı konfluenttir: $M \twoheadrightarrow_\beta N_1$ ve $M \
 $M \Rightarrow N_1$ ve $M \Rightarrow N_2$ ise @thm:ulc-triangle gereğince $N_1 \Rightarrow M^*$ ve $N_2 \Rightarrow M^*$ olur, yani $\Rightarrow$ elmas özelliğini taşır. @lem:ulc-parallel gereğince $\to_\beta \subseteq \Rightarrow \subseteq \twoheadrightarrow_\beta$ olur, dolayısıyla $\Rightarrow$ bağıntısının sıfır ya da daha fazla adımı $\to_\beta$ bağıntısının sıfır ya da daha fazla adımıyla aynıdır. @lem:ulc-tiling gereğince $\twoheadrightarrow_\beta$ elmas özelliğini taşır.
 :::
 
+::: lean thm:ulc-church-rosser
+:::
+
 Teoremin, cildin geri kalanında sürekli kullanılan sonuçları vardır.
 
 ::: proposition prop:ulc-unique-normal-form (Konfluentliğin sonuçları)
@@ -180,6 +204,9 @@ Teoremin, cildin geri kalanında sürekli kullanılan sonuçları vardır.
 1. Ortak bir indirgenmiş terim $M =_\beta P =_\beta N$ verir. Karşıtı için @exr:ulc-church-rosser-proof, “ortak bir indirgenmiş terimi olmak” bağıntısının bir [[equivalence-relation|denklik bağıntısı]] olduğunu gösterir. Geçişkenlik için @thm:ulc-church-rosser kullanılır. Bu bağıntı $\to_\beta$'yı içerir, dolayısıyla $=_\beta$'yı da içerir.
 2. $N_1$ ve $N_2$, $M$'nin normal biçimleriyse, @thm:ulc-church-rosser gereğince ortak bir $P$ indirgenmiş terimleri vardır. Normal biçimdeki bir terimin adımı yoktur, bu yüzden $N_1 = P = N_2$ olur.
 3. $N_1 =_\beta N_2$ ve ikisi de normal biçimdeyse, 1. madde ortak bir indirgenmiş terim verir ve 2. maddedeki gibi $N_1 = N_2$ olur. $\lambda x.\lambda y.x$ ve $\lambda x.\lambda y.y$ terimleri normal biçimdedir ve α-denk değildir.
+:::
+
+::: lean prop:ulc-unique-normal-form
 :::
 
 3\. madde, hesabın tutarlılığıdır: $M =_\beta N$ denklemleriyle ispatlanamayan denklemler de vardır. Church ve Rosser teoremlerini bu nedenle ispatladı [@churchrosser1936].

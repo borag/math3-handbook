@@ -1,7 +1,7 @@
 ---
 title: Chebyshev serisi
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "f4640ca7"
+source_hash: "c7b43531"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $x = \cos \theta$ altında $f \in C[-1, 1]$ fonksiyonu, çift ve $2\pi$-periyodi
 $f \in C[-1, 1]$ fonksiyonunun Chebyshev katsayıları şunlardır:
 $$ a_k = \frac{2}{\pi} \int_{-1}^{1} \frac{f(x) T_k(x)}{\sqrt{1 - x^2}} \, dx = \frac{2}{\pi} \int_0^{\pi} f(\cos \theta) \cos k\theta \, d\theta \qquad (k \ge 1) , $$ {#eq:bap-cheb-coeff}
 ve $a_0$, bu ifadenin $k = 0$ için değerinin yarısıdır. $f$ fonksiyonunun **Chebyshev serisi** (Chebyshev series) $\sum_{k \ge 0} a_k T_k(x)$ serisidir ve $f_n = \sum_{k = 0}^{n} a_k T_k$ onun $n$. dereceden kesilmiş hâlidir.
+:::
+
+::: lean def:bap-chebyshev-series
 :::
 
 $a_k$ katsayıları, $F$ fonksiyonunun [[fourier-coefficient|Fourier katsayıları]]dır; bunlar A1 içindeki (@def:fourier-coefficient) ayrık katsayıların sürekli biçimidir. @eq:bap-chebyshev-orth gereğince bunlar aynı zamanda ortogonal taban $T_k$ için @eq:bap-ls-orth katsayılarıdır, dolayısıyla $f_n$, $(1 - x^2)^{-1/2}$ ağırlıklı 2-normunda $n$. dereceden en iyi yaklaşımdır. Örneğin $e^{x}$ için, Bessel fonksiyonu $I_k$ ile $a_k = 2 I_k(1)$ olur:
@@ -77,6 +80,9 @@ Runge fonksiyonu $[-1, 1]$ üzerinde pürüzsüzdür, ama katsayıları yalnızc
 
 ::: definition def:bap-bernstein-ellipse (Bernstein elipsi)
 $\rho > 1$ için **Bernstein elipsi** (Bernstein ellipse) $E_\rho$, $\lvert z \rvert = \rho$ çemberinin $x = \frac{1}{2}(z + z^{-1})$ dönüşümü altındaki görüntüsüdür. Odakları $\pm 1$ ve yarı eksenleri $\frac{1}{2}(\rho + \rho^{-1})$ ile $\frac{1}{2}(\rho - \rho^{-1})$ olan bir elipstir.
+:::
+
+::: lean def:bap-bernstein-ellipse
 :::
 
 Dönüşüm birim çemberi, iki kez, $[-1, 1]$ üzerine gönderir ve $1 < \lvert z \rvert < \rho$ dairesel halkasını, $E_\rho$ içindeki bölgeden aralığın çıkarılmasıyla elde edilen kümenin üzerine gönderir. Bir $x_0$ noktası, $\rho = \lvert x_0 + \sqrt{x_0^2 - 1} \rvert$ için $E_\rho$ üzerindedir; burada kök, bu değer en az $1$ olacak biçimde seçilir. $x_0 = i/5$ için bu, @fig:bap-bernstein-ellipses içindeki resimde görüldüğü gibi $\rho = \frac{1}{5} + \sqrt{1.04} = 1.2198$ verir.

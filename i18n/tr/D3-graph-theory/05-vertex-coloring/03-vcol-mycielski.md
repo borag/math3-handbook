@@ -1,7 +1,7 @@
 ---
 title: Büyük kromatik sayılı üçgensiz çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/03-vcol-mycielski.md
-source_hash: "b9740d6a"
+source_hash: "f85bee98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $u_i$ köşesi $v_i$'nin bir kopyasıdır: $v_1, \dots, v_n$ arasında $v_i$ ile
 $M(C_5)$ Mycielski çizgesi. Alt sıra $C_5$ döngüsüdür, orta sıra $u_i$ kopyalarını içerir ve her biri $v_i$'nin iki komşusuna bağlıdır, üstteki $w$ köşesi bütün kopyalara bağlıdır. Renkler @thm:vcol-mycielski ispatının ilk kısmındakilerdir: her $u_i$, $v_i$'nin rengini taşır ve $w$ yeni bir renk taşır.
 :::
 
-::: theorem thm:vcol-mycielski (Mycielski teoremi)
+::: theorem thm:vcol-mycielski (Mycielski teoremi) {lean="none: Mathlib has no Mycielski graph; the proof for the chromatic number is long"}
 $G$, en az bir ayrıtı olan bir çizge olsun. O zaman $\chi(M(G)) = \chi(G) + 1$ ve $\omega(M(G)) = \omega(G)$ olur. Özellikle $G$ üçgensizse $M(G)$ de üçgensizdir.
 :::
 
@@ -46,7 +46,7 @@ $M(G)$'nin $k$ renkli uygun bir $c'$ boyaması olduğunu varsayın. Renkleri, $c
 Kliklere gelince, $M(G)$ çizgesi $G$'yi içerir, bu yüzden $\omega(M(G)) \ge \omega(G)$ olur. $K$, $M(G)$'nin bir kliği olsun. $w \in K$ ise $K$'nin diğer köşeleri ikişer ikişer komşu olmayan kopyalardır, dolayısıyla $\lvert K \rvert \le 2 \le \omega(G)$ olur. $w \notin K$ ise $K$ en çok bir $u_i$ kopyası içerir. Bir tane içeriyorsa $u_i v_i$ bir ayrıt olmadığından $v_i \notin K$ olur ve $K$'nin diğer köşeleri $v_i$'nin komşularıdır. $u_i$ yerine $v_i$ koyun. Sonuç, $G$'nin aynı büyüklükte bir kliğidir. Her durumda $\lvert K \rvert \le \omega(G)$ olur.
 :::
 
-::: corollary cor:vcol-triangle-free (Çok renkli üçgensiz çizgeler)
+::: corollary cor:vcol-triangle-free (Çok renkli üçgensiz çizgeler) {lean="none: rests on Mycielski's theorem"}
 Her $k \ge 2$ için kromatik sayısı $k$ olan üçgensiz bir çizge vardır.
 :::
 
@@ -58,7 +58,7 @@ $\chi = 2$ olan ve üçgeni bulunmayan $K_2$ ile başlayın ve $M$ işlemini tek
 
 $M(C_5)$ ile başlayan Mycielski çizgelerinin çevresi 4'tür. $M(C_5)$ içinde $v_1, v_2, v_3, u_2$ köşeleri uzunluğu 4 olan bir döngü oluşturur, çünkü $u_2$ köşesi $v_1$ ve $v_3$ köşelerine komşudur ve sonraki her çizge bir öncekini içerir. Yapı üçgenleri uzak tutar, 4-döngüleri uzak tutmaz. A. A. Zykov altı yıl önce başka bir yapı bulmuştu [@zykov1949].
 
-::: theorem thm:vcol-zykov (Zykov yapısı)
+::: theorem thm:vcol-zykov (Zykov yapısı) {lean="none: the proof for the chromatic number of the construction is long"}
 $H_1, \dots, H_k$, $\chi(H_i) = i$ olan ayrık üçgensiz çizgeler olsun. $x_1 \in H_1, \dots, x_k \in H_k$ köşelerinin her seçimi için $x_1, \dots, x_k$ köşelerine komşu yeni bir köşe ekleyin. Sonuç, kromatik sayısı $k + 1$ olan üçgensiz bir çizgedir.
 :::
 

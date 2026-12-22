@@ -1,7 +1,7 @@
 ---
 title: Mükemmel çizgeler ve kirişli çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/07-vcol-perfect.md
-source_hash: "96260470"
+source_hash: "b7131674"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $K_4$ ile $C_5$ çizgelerinin ayrık birleşiminde $\chi = \omega = 4$ olur, ama
 
 İki parçalı çizgeler mükemmeldir, çünkü üretilmiş bir $H$ alt çizgesi iki parçalıdır ve $\chi(H) = \omega(H) \le 2$ olur. Bunların tümleyenleri de mükemmeldir.
 
-::: corollary cor:vcol-bipartite-complement (İki parçalı çizgelerin tümleyenleri)
+::: corollary cor:vcol-bipartite-complement (İki parçalı çizgelerin tümleyenleri) {lean="none: Mathlib has no perfect graphs; the proof needs Kőnig's theorem on edge covers"}
 $H$ iki parçalı ise $\overline{H}$ mükemmeldir.
 :::
 
@@ -46,7 +46,7 @@ Yani mükemmel bir eleme sıralamasında, her köşenin sonraki komşuları bir 
 
 $a$ ve $b$, bağlantılı bir çizgenin komşu olmayan köşeleri olsun. $a$ ve $b$ içermeyen bir $S$ köşe kümesi, $G - S$ çizgesinde $a$ ve $b$ farklı bileşenlerde kalıyorsa bir [$a$-$b$ ayırıcısı]{.idx} olur. $S$'nin hiçbir öz alt kümesi $a$-$b$ ayırıcısı değilse $S$ minimal bir $a$-$b$ ayırıcısıdır.
 
-::: lemma lem:vcol-separator-clique (Minimal ayırıcılar kliktir)
+::: lemma lem:vcol-separator-clique (Minimal ayırıcılar kliktir) {lean="none: Mathlib has no chordal graphs and no minimal separators; the proof is long"}
 Kirişli bir çizgede her minimal $a$-$b$ ayırıcısı bir kliktir.
 :::
 
@@ -56,7 +56,7 @@ $S$, kirişli bir $G$ çizgesinin minimal bir $a$-$b$ ayırıcısı olsun. $A$ v
 $x, y \in S$ köşelerinin komşu olmadığını varsayalım. $P$, iç köşelerinin hepsi $A$ içinde olan, $x$ ile $y$ arasındaki en kısa yol olsun. $Q$ da iç köşeleri $B$ içinde olan böyle bir yol olsun. Her birinin en az iki ayrıtı vardır. Birlikte uzunluğu en az 4 olan bir döngü oluştururlar. Bu döngünün kirişi yoktur: $P$ ve $Q$ en kısadır, hiçbir ayrıt $A$ ile $B$ arasında bağlantı kurmaz ve $xy$ bir ayrıt değildir. Bu, $G$ için yapılan seçimle çelişir.
 :::
 
-::: lemma lem:vcol-dirac-simplicial (Dirac lemması)
+::: lemma lem:vcol-dirac-simplicial (Dirac lemması) {lean="none: Mathlib has no chordal graphs and no simplicial vertices; the proof is long"}
 Her kirişli çizgenin bir simpleksel köşesi vardır. Çizge tam değilse, komşu olmayan iki simpleksel köşesi vardır.
 :::
 
@@ -68,7 +68,7 @@ Kirişli $G_A = G[A \cup S]$ çizgesinin köşe sayısı $G$'den azdır. Tam ise
 
 G. A. Dirac bu lemmayı 1961'de ispatladı [@dirac1961].
 
-::: theorem thm:vcol-chordal-peo (Kirişli çizgeler ve eleme sıralamaları)
+::: theorem thm:vcol-chordal-peo (Kirişli çizgeler ve eleme sıralamaları) {lean="none: Mathlib has no chordal graphs and no perfect elimination orders; the proof is long"}
 Bir çizge ancak ve ancak mükemmel bir eleme sıralaması varsa kirişlidir.
 :::
 
@@ -78,7 +78,7 @@ $G$ kirişli olsun. @lem:vcol-dirac-simplicial gereğince $G$ çizgesinin bir $v
 Tersine, $v_1, \dots, v_n$ mükemmel bir eleme sıralaması olsun ve $C$ uzunluğu en az 4 olan bir döngü olsun. $v_i$, $C$ köşeleri arasında sıralamada ilk gelen köşe olsun. $C$ üzerindeki iki komşusu sonra gelir, bu yüzden birbirine komşudur. $C$'nin uzunluğu en az 4 olduğundan bu iki köşe $C$ üzerinde ardışık değildir. Dolayısıyla aralarındaki ayrıt $C$'nin bir kirişidir.
 :::
 
-::: theorem thm:vcol-chordal-perfect (Kirişli çizgeler mükemmeldir)
+::: theorem thm:vcol-chordal-perfect (Kirişli çizgeler mükemmeldir) {lean="none: Mathlib has no perfect graphs and no greedy coloring in a given order"}
 $v_1, \dots, v_n$, $G$ çizgesinin mükemmel bir eleme sıralaması olsun. $v_n, v_{n-1}, \dots, v_1$ sırasıyla yapılan açgözlü boyama $\omega(G)$ renk kullanır. Özellikle her kirişli çizge mükemmeldir.
 :::
 
@@ -124,7 +124,7 @@ for i := n; i > 0; i-- {
 return order
 ```
 
-::: theorem thm:vcol-lexbfs (Rose, Tarjan ve Lueker)
+::: theorem thm:vcol-lexbfs (Rose, Tarjan ve Lueker) {lean="none: a statement about the output of the LexBFS algorithm, and Mathlib has no model of it"}
 $G$ çizgesi ancak ve ancak @alg:vcol-lexbfs ile elde edilen sıralamanın tersi mükemmel bir eleme sıralamasıysa kirişlidir.
 :::
 
@@ -138,13 +138,13 @@ Sekiz köşeli kirişli bir çizge. (a) Sayılar, @alg:vcol-lexbfs ile elde edil
 
 İki teoremi ispatsız veriyoruz. İkisini de C. Berge 1961'de sanı olarak ortaya attı [@berge1961].
 
-::: theorem thm:vcol-perfect-graph (Mükemmel çizge teoremi)
+::: theorem thm:vcol-perfect-graph (Mükemmel çizge teoremi) {lean="none: the perfect graph theorem is not in Mathlib; the proof is long"}
 Bir çizge ancak ve ancak tümleyeni mükemmelse mükemmeldir.
 :::
 
 L. Lovász bunu 1972'de ispatladı [@lovasz1972b]. $r \ge 2$ olmak üzere uzunluğu tek sayı olan, üretilmiş bir $C_{2r+1}$ döngüsüne [tek delik]{.idx} denir, bunun tümleyenine de [tek karşı delik]{.idx} denir. @def:vcol-perfect tanımından sonraki gözlem ve mükemmel çizge teoremi gereğince mükemmel bir çizge bunların hiçbirini içermez.
 
-::: theorem thm:vcol-strong-perfect (Güçlü mükemmel çizge teoremi)
+::: theorem thm:vcol-strong-perfect (Güçlü mükemmel çizge teoremi) {lean="none: the strong perfect graph theorem is not in Mathlib; its proof has about 150 pages"}
 Bir çizge ancak ve ancak hiçbir tek delik (uzunluğu tek sayı olan delik) ve hiçbir tek karşı delik içermiyorsa mükemmeldir.
 :::
 

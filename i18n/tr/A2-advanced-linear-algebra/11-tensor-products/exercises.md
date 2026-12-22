@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/11-tensor-products/exercises.md
-source_hash: "fe538ff3"
+source_hash: "56575def"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,11 +115,17 @@ Mathlib'de iki modülün tensör çarpımı `TensorProduct R M N` ile gösterili
 2. Bunun @thm:tp-basis teoreminin hangi kısmını kontrol ettiğini, hangi kısmını etmediğini açıklayın.
 :::
 
+::: lean exr:tp-lean-finrank
+:::
+
 ::: exercise exr:tp-lean-trace {level=3 lean=true}
 Mathlib'de `A ⊗ₖ B` (`open scoped Kronecker` sonrasında) matrislerin Kronecker çarpımıdır ve indisleri çiftlerdir. `Matrix.trace_kronecker`, @prop:tp-kronecker-rules önermesinin 4. maddesidir.
 
 1. Mathlib'de `Matrix.trace_kronecker` ve `Matrix.det_kronecker` teoremlerini bulun ve ifadelerini @prop:tp-kronecker-rules ve @prop:tp-kronecker-det ile karşılaştırın. `det_kronecker` neden değişmeli bir halka ister de `trace_kronecker` istemez?
 2. Değişmeli bir halka üzerindeki kare matrisler için `Matrix.trace (A ⊗ₖ B) = Matrix.trace A * Matrix.trace B` önermesini `trace_kronecker` kullanmadan ispatlayın. (`Matrix.kronecker_apply`, `Fintype.sum_prod_type` ve `Finset.sum_mul_sum` lemmaları yardımcı olur.)
+:::
+
+::: lean exr:tp-lean-trace
 :::
 
 ::: exercise exr:tp-rank-r-vs-c {level=3}

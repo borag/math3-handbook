@@ -1,7 +1,7 @@
 ---
 title: Karşılaştırmalı sıralamalar için alt sınırlar
 source: content/D12-algorithms/02-sorting-selection/04-srt-lower-bound.md
-source_hash: "09cec677"
+source_hash: "d2651e0a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$
 $f(x) = x \log_2 x$ fonksiyonu $x > 0$ için dışbükeydir, çünkü $f''(x) = 1/(x \ln 2) > 0$. Bu yüzden $f(N_1) + f(N_2) \ge 2 f(N/2) = N \log_2 N - N$ ve $D(T) \ge N \log_2 N$ olur.
 
 İkinci ifade için karar ağacından, hiçbir girdinin ulaşmadığı her yaprağı, sonra altında yaprak kalmayan her iç düğümü silin. Diğer yaprakların derinlikleri değişmez. Yeni ağacın tam $N = n!$ yaprağı vardır, anahtarların her sırası için bir tane. Ortalama karşılaştırma sayısı $D(T)/N \ge \log_2 N = \log_2 n!$ olur.
+:::
+
+::: lean thm:srt-average-lower-bound
 :::
 
 @fig:srt-decision-average, üç anahtar üzerinde eklemeli sıralamanın ağacını gösteriyor. Altı yaprağının ortalama derinliği $16/6 \approx 2.67$ ve $\log_2 6 \approx 2.58$ olur. $N \log_2 N$ sınırına yalnızca $N$ 2'nin bir kuvveti olduğunda ve bütün yapraklar aynı derinlikte olduğunda ulaşılır.

@@ -1,7 +1,7 @@
 ---
 title: Tutte matrisi
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "7fdf420d"
+source_hash: "09f2b8e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $G$, köşeleri $1, \dots, n$ olan bir çizge olsun ve $i < j$ olan her $ij$ ayr
 
 Matris çarpık simetriktir: $T^{\mathsf T} = -T$. Determinantı, $x_{ij}$ değişkenlerinde tam sayı katsayılı bir polinomdur. @exr:gmat-tutte-matrix, Tutte'un aşağıdaki teoremini istemişti [@tutte1947]. Onu burada ispatlıyoruz.
 
-::: theorem thm:gmx-tutte-matrix (Tutte'un determinant teoremi)
+::: theorem thm:gmx-tutte-matrix (Tutte'un determinant teoremi) {lean="none: the Tutte matrix is not in Mathlib; the expansion of its determinant is long"}
 $\det T(G)$ polinomu ancak ve ancak $G$'nin bir mükemmel eşlemesi varsa sıfır değildir. Her $M$ mükemmel eşlemesi için $\prod_{e \in M} x_e^2$ tek terimlisinin $\det T(G)$ içindeki katsayısı 1'dir.
 :::
 
@@ -53,7 +53,10 @@ $m$ üzerinden tümevarım. $m = 1$ için, sıfır olmayan $d$ dereceli bir poli
 $$ \Pr[p = 0] \le \Pr[A] + \Pr[p = 0 \text{ ve değil } A] \le \frac{d - t}{\lvert S \rvert} + \frac{t}{\lvert S \rvert} . $$
 :::
 
-::: corollary cor:gmx-random-matching-test (Mükemmel eşleme için rastgele bir test)
+::: lean thm:gmx-schwartz-zippel
+:::
+
+::: corollary cor:gmx-random-matching-test (Mükemmel eşleme için rastgele bir test) {lean="none: rests on Tutte's determinant theorem"}
 $G$'nin $n$ köşesi olsun ve $q$ bir asal sayı olsun. $T(G)$'nin her değişkenine $\{0, 1, \dots, q - 1\}$ kümesinden bağımsız ve düzgün olarak bir değer verin ve determinantı $q$ modülünde hesaplayın. $G$'nin mükemmel eşlemesi yoksa sonuç her zaman 0'dır. Varsa sonuç en çok $n/q$ olasılıkla 0'dır.
 :::
 
@@ -90,7 +93,7 @@ return RankModP(t) == n // the determinant is nonzero modulo P
 
 Gauss yok etmesi yaklaşık $n^3$ işlem alır. Rank, L. Lovász'ın bir teoremiyle en büyük eşlemenin boyutunu da verir [@lovasz1979].
 
-::: theorem thm:gmx-lovasz-rank (Tutte matrisinin rankı)
+::: theorem thm:gmx-lovasz-rank (Tutte matrisinin rankı) {lean="none: rests on the Tutte matrix and the Tutte-Berge formula"}
 $T(G)$'nin, $x_{ij}$ değişkenlerindeki rasyonel fonksiyonlar cismi üzerindeki rankı $2\nu(G)$'dir.
 :::
 
@@ -102,7 +105,7 @@ Bir domino, bir tahtanın iki komşu karesini örter. Bir $m \times n$ tahtanın
 
 Daha geniş tahtalar için böyle kısa bir yineleme bilinmiyor. P. W. Kasteleyn ile ondan bağımsız olarak H. N. V. Temperley ve M. E. Fisher bir çarpım formülü buldu [@kasteleyn1961; @temperley1961].
 
-::: theorem thm:gmx-kasteleyn (Kasteleyn formülü)
+::: theorem thm:gmx-kasteleyn (Kasteleyn formülü) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 Bir $m \times n$ tahtanın domino döşemesi sayısı
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \left( 4\cos^2\frac{\pi j}{m+1} + 4\cos^2\frac{\pi k}{n+1} \right) . $$
 :::

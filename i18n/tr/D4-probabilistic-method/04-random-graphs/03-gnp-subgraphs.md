@@ -1,7 +1,7 @@
 ---
 title: "Alt çizgelerin eşikleri"
 source: content/D4-probabilistic-method/04-random-graphs/03-gnp-subgraphs.md
-source_hash: "eb7e94c3"
+source_hash: "63b470b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ kopya içerir; burada $n^{\underline{v}} = n (n - 1) \cdots (n - v + 1)$'dir. $n
 $$ \frac{n^{v_H}}{2^{v_H} \, v_H!} \le N_H \le n^{v_H} . $$ {#eq:gnp-copies-count}
 $X_H$, $H$'nin $G(n, p)$ içindeki kopyalarının sayısı olsun. O zaman $\mathbb{E} X_H = N_H \, p^{e_H}$ olur.
 
-::: theorem thm:gnp-subgraph-threshold (Bir alt çizgenin eşiği)
+::: theorem thm:gnp-subgraph-threshold (Bir alt çizgenin eşiği) {lean="none: first and second moments of subgraph counts in `G(n, p)`; the proof is long"}
 $H$, en az bir ayrıtı olan bir çizge ve $m = m(H)$ olsun. O zaman $n^{-1/m}$, $G(n, p)$'nin bir $H$ kopyası içermesi özelliği için bir eşik fonksiyonudur:
 
 1. $p \, n^{1/m} \to 0$ ise $\mathbb{P}(X_H > 0) \to 0$ olur;

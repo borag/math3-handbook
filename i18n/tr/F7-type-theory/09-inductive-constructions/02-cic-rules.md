@@ -1,7 +1,7 @@
 ---
 title: "Kurallar"
 source: content/F7-type-theory/09-inductive-constructions/02-cic-rules.md
-source_hash: "184ff5e1"
+source_hash: "d1705fea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir **global ortam** (global environment) $\mathcal{E}$, her biri üç türden b
 3. @def:indt-declaration içindeki gibi, bir $T$ tip oluşturucusunun kurucularıyla birlikte tümevarımsal bildirimi. Bu bildirim $T$ sabitini, her $c$ kurucusu için $T.c$ sabitini ve $T.\mathrm{rec}$ özyineleyicilerini ekler.
 
 Bir ad en çok bir kez bildirilir ve her bildirim yalnızca kendinden önce bildirilen sabitleri kullanır. Her bildirim için kendinden önceki ortamda $A$ bir tip ve $t : A$ olduğunda, ayrıca her tümevarımsal bildirim orada @def:cic-inductive içindeki koşulları sağladığında ortam iyi biçimlidir.
+:::
+
+::: lean def:cic-environment
 :::
 
 Bir ortamın sabitlerinin tipleri kapalıdır, bu yüzden bir sabit her bağlamda kullanılabilir. Bir $c : A := t$ tanımı, $c \to_\delta t$ δ-adımını verir.
@@ -33,6 +36,9 @@ Burada $\mathcal{E}$ iyi biçimlidir, $\Gamma$ $\mathcal{E}$ içinde iyi biçiml
 2. $\mathcal{E}$'nin her $c : A := t$ tanımı için $c \to_\delta t$ δ-adımları;
 3. @def:indt-recursor içindeki gibi, $\mathcal{E}$'nin özyineleyicilerinin ι-adımları;
 4. $x$, $f$ içinde serbest olmadığında $\lambda x{:}A.f\,x \equiv f$ η-denklemleri.
+:::
+
+::: lean def:cic-judgement
 :::
 
 Sıralar, Π, λ ve uygulama için kurallar, $\mathrm{Sort}\,u$ sıraları, $\mathrm{Sort}\,u : \mathrm{Sort}\,(u+1)$ aksiyomları ve $(u, v, \mathrm{imax}(u, v))$ kurallarıyla verilen saf tip sisteminin kurallarıdır. Π kuralının iki durumu vardır. $B$ bir önermeyse $v = 0$ olur ve $A$'nın sırası ne olursa olsun $\Pi x{:}A.B$ de bir önermedir: bu, `Prop`'un impredikatifliğidir ve yapılar hesabındaki $(\square, *)$ kuralıdır. Aksi hâlde düzey maksimumdur ve `Prop`'un üstündeki hiyerarşi predikatiftir: $\Pi x{:}\mathrm{Type}.\,x$ ifadesinin tipi $\mathrm{Type}$ değil, $\mathrm{Type}\,1$'dir. $\mathrm{Sort}\,u : \mathrm{Sort}\,u$ aksiyomu, Bölüm 10'da kurulan Girard paradoksunu verirdi.

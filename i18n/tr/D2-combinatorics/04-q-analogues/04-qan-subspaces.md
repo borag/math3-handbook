@@ -1,7 +1,7 @@
 ---
 title: Sonlu cisim üzerindeki alt uzaylar
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "84cf3ec5"
+source_hash: "c8ea50cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $n = 2$ için teorem $(p^2 - 1)(p^2 - p)$ tersinir matris verir. Bu sayı $p = 2
 
 ## Alt uzayları saymak
 
-::: theorem thm:qan-subspace-count ($\mathbb{F}_p$ üzerindeki alt uzaylar)
+::: theorem thm:qan-subspace-count ($\mathbb{F}_p$ üzerindeki alt uzaylar) {lean="none: needs the count of subspaces by ordered bases with `GL_k`, long"}
 $0 \le k \le n$ için $\mathbb{F}_p^n$'nin $k$ boyutlu alt uzaylarının sayısı $\binom{n}{k}_p$'dir, yani Gauss binom katsayısının $q = p$ için değeridir.
 :::
 
@@ -65,7 +65,7 @@ $$ \{\text{boyutu } k \text{ olan, şu uzayın alt uzayları: } \mathbb{F}_p^n\}
 
 Şimdi bu matrisleri pivot sütunlarına, $c_1 < c_2 < \dots < c_k$ sütunlarına göre sınıflandırın. İndirgenmiş basamak biçimi elemanların çoğunu belirler. $i$. satırın $c_i$ sütununda bir 1 vardır, solunda sıfırlar vardır ve diğer pivot sütunlarında sıfırlar vardır. $i$. satırın geri kalan elemanları $c_i$'nin sağında, pivot içermeyen sütunlardadır. Bu elemanlar serbesttir: onların her seçimi, aynı pivotlara sahip indirgenmiş basamak biçiminde bir matris verir.
 
-::: proposition prop:qan-rref-cells (Serbest elemanlar bir bölüntü oluşturur)
+::: proposition prop:qan-rref-cells (Serbest elemanlar bir bölüntü oluşturur) {lean="none: needs reduced echelon forms, not in Mathlib"}
 $1 \le c_1 < \dots < c_k \le n$ olsun ve $\lambda_i$, pivot sütunları $c_1, \dots, c_k$ olan, indirgenmiş basamak biçimindeki bir $k \times n$ matrisin $i$. satırındaki serbest elemanların sayısı olsun. O zaman
 $$ \lambda_i = (n - k) - (c_i - i) , $$ {#eq:qan-free-row}
 ve $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_k \ge 0$, $k \times (n - k)$ kutusuna sığan bir bölüntüdür. Pivot sütun kümelerinden bu bölüntülere giden dönüşüm bir eşlemedir.

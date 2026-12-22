@@ -1,7 +1,7 @@
 ---
 title: "En uzun artan alt diziler"
 source: content/D4-probabilistic-method/07-exposure-martingales/06-expo-lis.md
-source_hash: "f24fab72"
+source_hash: "84a878c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ func Length(a []float64) int {
 
 $D_n$, $\sigma$'nın bir en uzun azalan alt dizisinin uzunluğu olsun. Erdős-Szekeres teoremi (D1, @thm:erdos-szekeres) gereğince, $L_n \le r$ ve $D_n \le s$ olan $n$ farklı gerçek sayılık bir dizi için $n \le rs$'dir. $r = L_n$ ve $s = D_n$ ile bu, her permütasyon için $L_n D_n \ge n$ verir.
 
-::: proposition prop:expo-lis-size ($L_n$'nin büyüklüğü)
+::: proposition prop:expo-lis-size ($L_n$'nin büyüklüğü) {lean="none: random permutations and increasing subsequences; the proof is long"}
 $n \ge 1$ olsun.
 
 1. $\mathbb{E} L_n \ge \sqrt{n}$.
@@ -69,7 +69,7 @@ Vershik ve Kerov [@vershik1977] ile Logan ve Shepp [@logan1977], $\mathbb{E} L_n
 
 Sınırlı farklar eşitsizliği $L_n$'ye uygulanır. $U_1, \dots, U_n$ bağımsız ve $[0, 1]$ üzerinde düzgün dağılımlı olsun. Değerleri 1 olasılıkla birbirinden farklıdır ve sıra numaraları düzgün dağılımlı rastgele bir permütasyon oluşturur, dolayısıyla $U_1, \dots, U_n$'nin bir en uzun artan alt dizisinin uzunluğunun dağılımı $L_n$'nin dağılımıdır. Bir $U_i$'nin değişmesi bu uzunluğu en çok 1 değiştirir. $U_i$'lerin uzayı sonlu değildir, ama genel biçim [@mcdiarmid1989] ya da @thm:expo-lis teoreminin ispatındaki ayrıklaştırma $\mathbb{P}(|L_n - \mathbb{E} L_n| \ge u) \le 2 e^{-2u^2/n}$ verir. Bu, yalnızca $u$'nun büyüklüğü $\sqrt{n}$, yani $L_n$'nin kendi büyüklüğü kadar olduğunda küçüktür. Talagrand eşitsizliği daha iyisini yapar, çünkü $L_n$ sertifikalanabilirdir.
 
-::: theorem thm:expo-lis (En uzun artan alt dizinin yoğunlaşması)
+::: theorem thm:expo-lis (En uzun artan alt dizinin yoğunlaşması) {lean="none: rests on thm:expo-certifiable"}
 $n \ge 1$, $m_n$, @prop:expo-lis-size önermesindeki ortanca ve $0 < s \le n^{1/4}$ olsun. O zaman
 $$ \mathbb{P}\big( |L_n - m_n| \ge s n^{1/4} \big) \le 4 e^{-s^2/16} . $$ {#eq:expo-lis}
 :::

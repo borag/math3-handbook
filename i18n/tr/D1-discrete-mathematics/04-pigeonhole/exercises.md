@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/04-pigeonhole/exercises.md
-source_hash: "7da20355"
+source_hash: "f35c0259"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Mathlib ile Lean'de `Fintype.exists_ne_map_eq_of_card_lt`, `Fintype.card β < Fi
 1. Her `f : Fin 13 → Fin 12` için `f a = f b` eşitliğini sağlayan `a ≠ b` bulunduğunu Lean'de ifade edin ve ispatlayın: 13 kişi arasında ikisinin doğum günü aynı aydadır.
 2. Hiçbir `f : Fin (n + 1) → Fin n` fonksiyonunun birebir olmadığını ifade edin ve ispatlayın.
 3. Her `f : ℕ → Fin 10` için bir `f ⁻¹' {d}` lifinin sonsuz olduğunu ifade edin ve ispatlayın. Bu, Kısım 6'daki $\pi$ basamakları örneğine karşılık gelir.
+:::
+
+::: lean exr:pig-lean
 :::
 
 ::: exercise exr:pig-erdos-szekeres-full {level=3 source=erdos1935}

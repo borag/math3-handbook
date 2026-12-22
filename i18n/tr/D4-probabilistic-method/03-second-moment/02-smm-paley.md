@@ -1,7 +1,7 @@
 ---
 title: "Paley-Zygmund eşitsizliği"
 source: content/D4-probabilistic-method/03-second-moment/02-smm-paley.md
-source_hash: "2fc5af9a"
+source_hash: "b050406f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $\mathbb{E}[X^2] \ge (\mathbb{E} X)^2$ olduğundan bu sınır hiçbir zaman @eq:
 
 $\sigma(i) = i$ olduğunda $i$, $[n]$'nin bir $\sigma$ [[permutation|permütasyonunun]] sabit noktasıdır. Hiç sabit noktası olmayan bir permütasyon bir [[derangement|düzensiz sıralamadır]] (@def:derangement). $\sigma$, $n!$ permütasyon arasından düzgün dağılımla seçilsin ve $F$ onun sabit noktalarının sayısı olsun.
 
-::: proposition prop:smm-fixed-points (Sabit noktalar)
+::: proposition prop:smm-fixed-points (Sabit noktalar) {lean="none: random permutations as a probability space and their moments; the proof is long"}
 $n \ge 2$ olsun. O zaman $\mathbb{E} F = 1$, $\mathbb{E}[F^2] = 2$ ve $\operatorname{Var} F = 1$ olur. @thm:smm-second-moment teoreminin $\mathbb{P}(F = 0)$ için verdiği sınır 1'dir, @thm:smm-paley-zygmund ise şunu verir:
 $$ \mathbb{P}(F > \theta) \ge \frac{(1 - \theta)^2}{2} \quad \text{şu değerler için: } 0 \le \theta < 1 , \qquad \text{dolayısıyla} \quad \mathbb{P}(F \ge 1) \ge \frac{1}{2} . $$
 :::

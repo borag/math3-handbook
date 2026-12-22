@@ -1,7 +1,7 @@
 ---
 title: Euler yönlü çizgeleri ve de Bruijn dizileri
 source: content/D3-graph-theory/09-directed-graphs/06-dig-de-bruijn.md
-source_hash: "ea18e66b"
+source_hash: "5ea674cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bir $D$ yönlü çizgesinin [Euler devresi]{.idx}, $D$'nin her yayını tam olar
 
 $D$'nin [altta yatan çizgesi]{.idx} yayların yönlerini unutur ve ilmekleri atar.
 
-::: theorem thm:dig-euler-directed (Yönlü çizgeler için Euler teoremi)
+::: theorem thm:dig-euler-directed (Yönlü çizgeler için Euler teoremi) {lean="none: the Digraph library of Mathlib has no walks and no Euler circuits"}
 $D$, en az bir yayı olan ve altta yatan çizgesi bağlantılı olan bir yönlü çizge olsun. O zaman $D$'nin ancak ve ancak her $v$ köşesi için $\deg^{+}(v) = \deg^{-}(v)$ ise bir Euler devresi vardır.
 :::
 
@@ -63,7 +63,7 @@ $k$ ve $n$ için bir **de Bruijn dizisi** (de Bruijn sequence), $k^n$ harfli dev
 
 Yani bir yay, kuyruğunun ilk harfini atar ve sona bir harf ekler. Her köşenin çıkış derecesi $k$'dir, eklenen her harf için bir yay vardır. Giriş derecesi de $k$'dir, atılan her harf için bir yay vardır. Çizgenin $k^n$ yayı vardır, uzunluğu $n$ olan her kelime için bir tane. $0 \dots 0$ ve $(k-1) \dots (k-1)$ kelimelerinde ilmek vardır. @fig:dig-de-bruijn, $B(2, 3)$'ü gösteriyor.
 
-::: theorem thm:dig-de-bruijn (De Bruijn dizileri vardır)
+::: theorem thm:dig-de-bruijn (De Bruijn dizileri vardır) {lean="none: rests on Euler's theorem for directed graphs"}
 Her $k \ge 2$ ve $n \ge 2$ için $k$ ve $n$ değerlerine ait bir de Bruijn dizisi vardır.
 :::
 

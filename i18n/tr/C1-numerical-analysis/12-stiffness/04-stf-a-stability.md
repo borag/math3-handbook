@@ -1,7 +1,7 @@
 ---
 title: A-kararlılık ve L-kararlılık
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "c19cd12a"
+source_hash: "f058a21e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Katı bir problemin $\lambda$ özdeğerlerinin gerçek kısımları büyük ve n
 ::: definition def:stf-a-stable (A-kararlı yöntem)
 Mutlak kararlılık bölgesi kapalı sol yarı düzlemi içeren yönteme **A-kararlı** (A-stable) denir:
 $$ \mathbb{C}^{-} = \{ z \in \mathbb{C} : \operatorname{Re} z \le 0 \} \subseteq \mathcal{S} . $$
+:::
+
+::: lean def:stf-a-stable
 :::
 
 @prop:stf-linear-system gereğince, $\operatorname{Re} \lambda_i \le 0$ olan özdeğerlere sahip, köşegenleştirilebilir bir $J$ için $y' = J y$ denklemine uygulanan A-kararlı bir Runge-Kutta yöntemi, her $h > 0$ için $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ verir. Kararlılıktan gelen hiçbir adım uzunluğu kısıtı yoktur.
@@ -25,6 +28,9 @@ Kapalı Euler yöntemi ve yamuk yöntemi A-kararlıdır. Yamuk yönteminin bölg
 Kapalı Euler için $\lvert R(z) \rvert = 1/\lvert 1 - z \rvert \le 1$ olması, $\lvert z - 1 \rvert \ge 1$ olmasına denktir. $\operatorname{Re} z \le 0$ olan her $z$ için $\lvert z - 1 \rvert \ge 1$ sağlanır. Yamuk yöntemi için
 $$ \lvert R(z) \rvert = \frac{\lvert 2 + z \rvert}{\lvert 2 - z \rvert} = \frac{\lvert z - (-2) \rvert}{\lvert z - 2 \rvert} , $$
 bu değer ancak ve ancak $z$ noktası $-2$'ye en az $2$'ye olduğu kadar yakınsa, yani $\operatorname{Re} z \le 0$ ise en çok 1'dir.
+:::
+
+::: lean prop:stf-trapezoid-a-stable
 :::
 
 Açık yöntemler bunu yapamaz. Nedeni basittir: kararlılık fonksiyonları polinomdur ve sabit olmayan bir polinom sınırsızdır.
@@ -61,6 +67,9 @@ A-kararlılık tek başına hızlı bileşenleri yok etmez. Yamuk yönteminde $z
 A-kararlı olan ve $\lim_{z \to \infty} R(z) = 0$ koşulunu sağlayan bir Runge-Kutta yöntemine **L-kararlı** (L-stable) denir.
 :::
 
+::: lean def:stf-l-stable
+:::
+
 Kapalı Euler L-kararlıdır. Yamuk yöntemi ve Gauss yöntemlerinin hiçbiri L-kararlı değildir. @fig:stf-l-stability içindeki resim, dört yöntem için $\lvert R(-x) \rvert$ ile $e^{-x}$'i karşılaştırır. $x \le 1$ için dördü de üstel fonksiyonla uyuşur. Büyük $x$ için ayrışırlar ve yalnızca L-kararlı yöntemler sönümler. L-kararlı bir yöntemin sönümlemesi orta büyüklükteki $x$ için zayıf olabilir: 5. mertebeden Radau IIA yönteminde $R(z) \approx -3/z$ olur. Bu değer $x > 15$ için kapalı Euler'in $1/(1 + x)$ değerinden büyüktür, ama 0'a yakınsar.
 
 ::: figure fig:stf-l-stability {fig=c1-stf-l-stability width=0.8}
@@ -73,6 +82,9 @@ Logaritmik ölçeklerde $0.1 \le x \le 10^{4}$ için $\lvert R(-x) \rvert$ ve $e
 
 ::: definition def:stf-a-alpha (A(α)-kararlı yöntem)
 $0 < \alpha \le \pi/2$ olsun. Bölgesi $\{ z \ne 0 : \lvert \arg(-z) \rvert \le \alpha \}$ sektörünü içeren yönteme **A(α)-kararlı** (A(α)-stable) denir.
+:::
+
+::: lean def:stf-a-alpha
 :::
 
 A-kararlılık, A($\pi/2$)-kararlılıktır. @fig:stf-bdf-regions içindeki resimde kesikli ışınlar, BDF1'den BDF6'ya kadar bu türden en büyük sektörü gösterir. Açı, sınır eğrisinin sol yarı düzlemde yer alan $z$ noktaları üzerinde $\lvert \arg(-z) \rvert$ değerinin en küçüğüdür. BDF1 ve BDF2 A-kararlıdır. BDF3'ten BDF6'ya kadar $\alpha$ değerleri $86.03°$, $73.35°$, $51.84°$ ve $17.84°$'tür. Küçük bir $\alpha$ gerçek bir sınırdır: hafif sönümlü bir salınımda olduğu gibi $\arg(-\lambda)$ değeri $90°$'ye yakın olan bir özdeğer, orta büyüklükte bir adımla BDF6'da kararsız olabilir.

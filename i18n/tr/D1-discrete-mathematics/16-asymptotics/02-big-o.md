@@ -1,7 +1,7 @@
 ---
 title: O, Ω ve Θ gösterimi
 source: content/D1-discrete-mathematics/16-asymptotics/02-big-o.md
-source_hash: "dc844d42"
+source_hash: "817db619"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bu kısımda $f$ ve $g$ gerçek sayı dizileridir: $n$ doğal sayıları için $
 ::: definition def:big-o (Büyük O)
 Şu koşulu sağlayan bir $C > 0$ gerçek sayısı ve bir $n_0$ doğal sayısı varsa $f(n) = O(g(n))$ yazarız ve $f$, $g$'nin **büyük O**'sudur (big O) deriz:
 $$ |f(n)| \le C \, |g(n)| \qquad \text{şu değerlerin her biri için: } n \ge n_0 . $$ {#eq:asy-big-o}
+:::
+
+::: lean def:big-o
 :::
 
 @fig:big-o-definition resmi gösteriyor. $C$ sabiti makineler arasındaki farkları içine alır, $n_0$ ise küçük girdileri yok saymamızı sağlar.
@@ -47,9 +50,15 @@ Büyük O bir üst sınır verir. İki sembol daha, bir alt sınırı ve iki sı
 Her $n \ge n_0$ için $|f(n)| \ge c \, |g(n)|$ koşulunu sağlayan bir $c > 0$ gerçek sayısı ve bir $n_0$ doğal sayısı varsa $f(n) = \Omega(g(n))$ yazarız ve $f$, $g$'nin **büyük Omega**'sıdır (big Omega) deriz.
 :::
 
+::: lean def:big-omega
+:::
+
 ::: definition def:big-theta (Büyük Teta)
 $f(n) = O(g(n))$ ve $f(n) = \Omega(g(n))$ ise $f(n) = \Theta(g(n))$ yazarız ve $f$, $g$'nin **büyük Teta**'sıdır (big Theta) deriz. Yani şu koşulu sağlayan $c > 0$, $C > 0$ ve $n_0$ vardır:
 $$ c \, |g(n)| \le |f(n)| \le C \, |g(n)| \qquad \text{şu değerlerin her biri için: } n \ge n_0 . $$
+:::
+
+::: lean def:big-theta
 :::
 
 Böylece $f(n) = \Omega(g(n))$ ancak ve ancak $g(n) = O(f(n))$ ise doğrudur: $C = 1/c$ alın. $f(n) = \Theta(g(n))$ ise, $f$ ile $g$'nin sabit çarpanlar farkıyla aynı biçimde büyüdüğünü söyler. @ex:asy-quadratic örneğinde her $n$ için $T(n) \ge 3n^2$ olduğundan $T(n) = \Theta(n^2)$ olur.
@@ -90,6 +99,9 @@ Kural 1 gereğince ve $n \ge 1$ için $n^k \le n^d$ olduğundan her terim $a_k n
 $$ p(n) \ge a_d n^d - A n^{d-1} = n^{d-1} (a_d n - A) \ge \tfrac{a_d}{2} n^d $$
 :::
 
+::: lean cor:asy-polynomial
+:::
+
 ## Toplamlar
 
 Döngüler maliyetleri toplar; bu yüzden çoğu zaman bir toplamın büyümesine ihtiyaç duyarız.
@@ -101,6 +113,9 @@ $$ \sum_{k=1}^{n} k^d = \Theta(n^{d+1}) . $$
 
 ::: proof
 $n$ terimin her biri en çok $n^d$ olduğundan toplam en çok $n^{d+1}$ olur. Alt sınır için yalnızca $k \ge n/2$ olan terimleri tutun. Bunlardan en az $n/2$ tane vardır ve her biri en az $(n/2)^d$ kadardır. Böylece toplam en az $(n/2)^{d+1} = 2^{-d-1} n^{d+1}$ olur.
+:::
+
+::: lean prop:asy-power-sum
 :::
 
 Alt sınırdaki hile, yani terimlerin üst yarısını tutmak, birçok toplamda işe yarar. $\sum k = n(n+1)/2$ ve $\sum k^2 = n(n+1)(2n+1)/6$ tam değerleri önermeyle uyuşur.

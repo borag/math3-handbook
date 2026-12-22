@@ -1,7 +1,7 @@
 ---
 title: Gauss binom katsayıları
 source: content/D2-combinatorics/04-q-analogues/02-qan-gaussian-binomial.md
-source_hash: "1ece0e32"
+source_hash: "f51c1540"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $$ [n]_q! = \Bigl( \sum_{u \in W(n, k)} q^{\operatorname{inv}(u)} \Bigr) \, [k]_
 Sıfır polinomu olmayan $[k]_q! \, [n - k]_q!$ çarpımına bölün.
 :::
 
+::: lean thm:qan-inversions-of-words
+:::
+
 Teorem, @exr:pst-maj-q-binomial alıştırmasının 1. maddesini yanıtlar. 2. madde, majör indeksin $W(n, k)$ üzerinde aynı polinomu verdiğini söyler. Dolayısıyla Gauss binom katsayıları kelimeler üzerinde de Mahonian'dır.
 
 ::: proposition prop:qan-polynomial (Gauss binomları polinomdur)
@@ -56,6 +59,9 @@ $0 \le k \le n$ için $\binom{n}{k}_q$, $q$ cinsinden derecesi $k (n - k)$ olan 
 
 ::: proof
 @thm:qan-inversions-of-words gereğince $q^i$'nin katsayısı, $i$ inversiyonu olan kelimeleri sayar. Hiç inversiyonu olmayan tek kelime $0^{n-k} 1^k$, $k (n - k)$ inversiyonu olan tek kelime ise $1^k 0^{n-k}$'dir ve bu, olabilecek en büyük inversiyon sayısıdır.
+:::
+
+::: lean prop:qan-polynomial
 :::
 
 ::: corollary cor:qan-q-to-one (q = 1 değeri)
@@ -123,6 +129,9 @@ $$ \binom{n}{k}_q = \binom{n}{n - k}_q \qquad \text{ve} \qquad q^{k(n-k)} \binom
 @eq:qan-gaussian tanımı $k$ ve $n - k$ bakımından simetrik olduğu için ilk eşitlik sağlanır. İkincisi için $\binom{n}{k}_q = \sum_i a_i q^i$ yazın. Burada $a_i$, $W(n, k)$ içinde $i$ inversiyonu olan kelimelerin sayısıdır. Harflerin sırasını ters çevirmek $W(n, k)$ kümesini kendi içine götürür. Bir kelimede bir 1 ve bir 0'dan oluşan $k(n - k)$ ikili vardır. Böyle bir ikili, ancak ve ancak karşılık gelen ikili $u$'nun bir inversiyonu değilse ters çevrilmiş kelimenin bir inversiyonudur. Bu yüzden $i$ inversiyon, $k(n - k) - i$ inversiyona dönüşür. Dolayısıyla $a_i = a_{k(n-k)-i}$ olur ve bu ikinci eşitliktir.
 :::
 
+::: lean prop:qan-symmetry
+:::
+
 İkinci eşitlik, katsayıların baştan ve sondan okunduğunda aynı olduğunu söyler: polinom palindromiktir. @fig:qan-coefficients içindeki resim $\binom{8}{4}_q$ polinomunun katsayılarını gösterir. Katsayılar ortaya kadar yükselir, sonra alçalır.
 
 ::: figure fig:qan-coefficients {fig=d2-qan-coefficients width=1.0}
@@ -131,7 +140,7 @@ $\binom{8}{4}_q$ polinomunun katsayıları, $q^0$'dan $q^{16}$'ya. Toplamları $
 
 $a_0, a_1, \dots, a_m$ dizisi, bir maksimuma kadar yükselip sonra alçalıyorsa [tek tepeli]{.idx}dir: $a_0 \le a_1 \le \dots \le a_j \ge a_{j+1} \ge \dots \ge a_m$ olacak şekilde bir $j$ vardır. Binom katsayılarının satırları, $\binom{n}{k+1} / \binom{n}{k} = (n - k)/(k + 1)$ oranı sayesinde tek tepelidir. Bir Gauss binomunun katsayıları için böyle bir oran yoktur ve tek tepeliliklerinin bilinen ispatları uzundur.
 
-::: theorem thm:qan-unimodal (Sylvester teoremi)
+::: theorem thm:qan-unimodal (Sylvester teoremi) {lean="none: Sylvester's theorem needs sl2 representations or O'Hara's proof, long"}
 $0 \le k \le n$ için $\binom{n}{k}_q$ polinomunun katsayıları tek tepeli bir dizi oluşturur.
 :::
 

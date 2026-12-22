@@ -1,7 +1,7 @@
 ---
 title: Yürüyüşler, patikalar, yollar ve döngüler
 source: content/D1-discrete-mathematics/10-connectivity/01-walks-trails-paths.md
-source_hash: "a32eb3c3"
+source_hash: "ef4cc5b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,18 +14,30 @@ Bir çizgede gezen kişi bir köşeden bir komşusuna, sonra o komşunun bir kom
 $G$ bir çizge ve $k \ge 0$ olsun. Her $i = 1, \dots, k$ için $v_{i-1} v_i$ bir ayrıt olan $W = (v_0, v_1, \dots, v_k)$ köşe listesine $G$ içinde $k$ uzunluğunda bir **yürüyüş** (walk) denir. Bu, $v_0$ köşesinden $v_k$ köşesine bir yürüyüştür ve $v_{i-1} v_i$ ayrıtları onun adımlarıdır. $v_k = v_0$ ise yürüyüş [kapalı]{.idx} olur.
 :::
 
+::: lean def:walk
+:::
+
 Uzunluk köşeleri değil, adımları sayar. Uzunluğu 0 olan bir yürüyüş, bir köşeden ve sıfır adımdan oluşur. Bir yürüyüş bir ayrıtı birkaç kez kullanabilir ve en son kullandığı ayrıt boyunca geri de dönebilir.
 
 ::: definition def:trail (Patika)
 Hiçbir ayrıtı iki kez kullanmayan yürüyüşe **patika** (trail) denir: $i = 1, \dots, k$ için $v_{i-1} v_i$ ayrıtlarının hepsi farklıdır.
 :::
 
+::: lean def:trail
+:::
+
 ::: definition def:path (Yol)
 $v_0, v_1, \dots, v_k$ köşelerinin hepsi farklı olan yürüyüşe **yol** (path) denir.
 :::
 
+::: lean def:path
+:::
+
 ::: definition def:cycle (Döngü)
 $v_0, \dots, v_{k-1}$ köşelerinin hepsi farklı olan $(v_0, v_1, \dots, v_k = v_0)$ kapalı yürüyüşüne $k \ge 3$ uzunluğunda bir **döngü** (cycle) denir.
+:::
+
+::: lean def:cycle
 :::
 
 Bir yol bir patikadır: iki eşit adım, tekrarlanan bir köşe gerektirir. Uzunluğu en az 3 olduğu için bir döngü kapalı bir patikadır. Bölümün başındaki @fig:walk-trail-path içindeki resim, üç türü tek bir çizgede gösterir.
@@ -57,6 +69,9 @@ Uzunluğu tek sayı olan her kapalı yürüyüş, uzunluğu tek sayı olan bir d
 
 ::: proof
 $(v_0, \dots, v_k = v_0)$ kapalı yürüyüşünün uzunluğu $k$ üzerinde [[strong-induction|güçlü tümevarım]] kullanırız. Uzunluk en az 3'tür, çünkü uzunluğu 1 olan bir kapalı yürüyüş bir ilmek olurdu. $v_0, \dots, v_{k-1}$ hepsi farklıysa yürüyüş, uzunluğu tek sayı olan bir döngüdür. Değilse $0 \le i < j \le k - 1$ için $v_i = v_j$ alın. Yürüyüş iki kapalı yürüyüşe ayrılır: uzunluğu $j - i$ olan $(v_i, v_{i+1}, \dots, v_j)$ ve uzunluğu $k - (j - i)$ olan $(v_j, \dots, v_k = v_0, v_1, \dots, v_i)$. İki uzunluğun toplamı tek sayı $k$ olduğundan biri tek sayıdır ve $k$'den kısadır, en az 1'dir. Tümevarım gereğince bu yürüyüş, uzunluğu tek sayı olan bir döngü içerir.
+:::
+
+::: lean prop:conn-odd-closed-walk
 :::
 
 ::: pitfall pit:conn-walk-length (Uzunluk ayrıtları sayar)

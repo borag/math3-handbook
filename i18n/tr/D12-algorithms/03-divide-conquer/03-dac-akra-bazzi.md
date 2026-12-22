@@ -1,7 +1,7 @@
 ---
 title: Akra-Bazzi teoremi
 source: content/D12-algorithms/03-divide-conquer/03-dac-akra-bazzi.md
-source_hash: "0d5988d4"
+source_hash: "5a46648f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ T(x) = \sum_{i=1}^{k} a_i T(b_i x) + g(x) \qquad \text{şu değerler için: } x 
 $$
 :::
 
+::: lean def:dac-akra-bazzi-recurrence
+:::
+
 $x_0 \ge 1/b_i$ koşulu, $x > x_0$ için $b_i x \ge 1$ olmasını sağlar. Böylece indirgeme bağıntısı, $T$'nin yalnızca $[1, \infty)$ üzerindeki değerlerini kullanır. $g$ fonksiyonu çok hızlı değişmemelidir. Bunun anlamı şudur.
 
 ::: definition def:dac-polynomial-growth (Polinom büyüme)
@@ -26,6 +29,9 @@ $[1, \infty)$ aralığından $[0, \infty)$ aralığına giden bir $g$ fonksiyonu
 $$
 c_1 g(x) \le g(u) \le c_2 g(x) \qquad \text{eğer } x \ge x_1 \text{ ve } bx \le u \le x .
 $$
+:::
+
+::: lean def:dac-polynomial-growth
 :::
 
 $c \ge 0$ ve $d \ge 0$ olmak üzere her $x^c (\log x)^d$ fonksiyonu polinom büyümeye sahiptir. Her pozitif sabit de öyledir. $2^x$ fonksiyonu sahip değildir, çünkü $2^{x/2}/2^x = 2^{-x/2}$ 0'a yakınsar.

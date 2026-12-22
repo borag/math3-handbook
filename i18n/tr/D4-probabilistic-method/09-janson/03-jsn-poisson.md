@@ -1,7 +1,7 @@
 ---
 title: "Poisson paradigması"
 source: content/D4-probabilistic-method/09-janson/03-jsn-poisson.md
-source_hash: "daa4f056"
+source_hash: "d8f14dc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $A_1, \dots, A_m$ bir olasılık uzayındaki olaylar ve $X$, bunlardan gerçekle
 $$ S_r = \sum_{I \subseteq [m], \; \lvert I \rvert = r} \mathbb{P}\Big( \bigcap_{i \in I} A_i \Big) , $$ {#eq:jsn-sieve-sums}
 ve $S_0 = 1$ olsun. Hepsi gerçekleşen $r$ olaydan oluşan kümelerin sayısı $\binom{X}{r}$'dir, dolayısıyla $S_r = \mathbb{E} \binom{X}{r}$ olur.
 
-::: theorem thm:jsn-brun (Brun kalburu)
+::: theorem thm:jsn-brun (Brun kalburu) {lean="none: Bonferroni bounds and the Poisson limit; the proof is long"}
 1. Yukarıdaki gösterimle, her $t \ge 0$ tam sayısı için
 $$ \sum_{j=0}^{2t+1} (-1)^j S_j \le \mathbb{P}(X = 0) \le \sum_{j=0}^{2t} (-1)^j S_j . $$ {#eq:jsn-bonferroni}
 2. $\lambda \ge 0$ olsun. Her $n$ için $X_n$, sonlu bir ailede gerçekleşen olayların sayısı ve $S_r(n)$ bu ailenin toplamları olsun. Her $r \ge 1$ için $S_r(n) \to \lambda^r / r!$ ise her $k \ge 0$ için $\mathbb{P}(X_n = k) \to e^{-\lambda} \lambda^k / k!$ olur.
@@ -31,7 +31,7 @@ Madde 1, olasılıklar için @thm:bonferroni teoremidir ve $t = 0$ için alt sı
 
 $H$, $v$ köşeli, $e \ge 1$ ayrıtlı ve $a_H$ otomorfizmalı bir çizge olsun. Bölüm 4'teki gibi $K_n$, $H$'nin $N_H = n^{\underline{v}} / a_H$ kopyasını içerir ve $X_H$, $G(n, p)$ içindeki kopyaların sayısıdır.
 
-::: theorem thm:jsn-balanced-poisson (Eşikteki kopyalar)
+::: theorem thm:jsn-balanced-poisson (Eşikteki kopyalar) {lean="none: rests on thm:jsn-brun"}
 $H$ kesin dengeli (@def:gnp-balanced), $c > 0$ bir sabit, $p = c \, n^{-v/e}$ ve $\lambda = c^e / a_H$ olsun. O zaman $X_H$ dağılımda, beklenen değeri $\lambda$ olan Poisson dağılımına yakınsar.
 :::
 
@@ -57,7 +57,7 @@ $G(200, 3/200)$'ün $1000$ örneğindeki üçgenlerin sayısı (tohum 7), sütun
 
 ## Yeniden yalıtılmış köşeler
 
-::: proposition prop:jsn-isolated (Kalburla yalıtılmış köşeler)
+::: proposition prop:jsn-isolated (Kalburla yalıtılmış köşeler) {lean="none: rests on thm:jsn-brun"}
 $c$ bir gerçek sabit, $p = (\ln n + c)/n$ ve $X$, $G(n, p)$'nin yalıtılmış köşelerinin sayısı olsun. O zaman her $r \ge 1$ için $S_r \to e^{-cr} / r!$ olur ve $X$ dağılımda, beklenen değeri $e^{-c}$ olan Poisson dağılımına yakınsar.
 :::
 

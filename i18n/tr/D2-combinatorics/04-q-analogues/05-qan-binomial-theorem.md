@@ -1,7 +1,7 @@
 ---
 title: q-binom teoremi
 source: content/D2-combinatorics/04-q-analogues/05-qan-binomial-theorem.md
-source_hash: "75819d10"
+source_hash: "d7345dbb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\mu_i = s_i - (i - 1)$ koyun. $s_{i+1} \ge s_i + 1$ olduğundan bu sayılar $0 
 
 @eq:qan-q-binomial çarpımının, çarpanların tersleri için ikinci bir sonlu biçimi vardır.
 
-::: proposition prop:qan-negative-q-binomial (Ters çarpım)
+::: proposition prop:qan-negative-q-binomial (Ters çarpım) {lean="none: infinite power series identity in two variables, long"}
 Her $n \ge 1$ için, katsayıları $q$ cinsinden polinomlar olan, $x$ cinsinden formal kuvvet serileri olarak şu eşitlik geçerlidir:
 $$ \prod_{i=0}^{n-1} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \binom{n + k - 1}{k}_q x^k . $$ {#eq:qan-inverse-product}
 :::
@@ -57,7 +57,7 @@ $q = 1$ için bu, çoklu kümeleri sayan, D1 Bölüm 7'deki $(1 - x)^{-n} = \sum
 $$ (q)_k = (1 - q)(1 - q^2) \cdots (1 - q^k) , $$
 burada $(q)_0 = 1$'dir. Bu, @eq:qan-box-limit eşitliğinin paydasıdır.
 
-::: theorem thm:qan-euler-infinite (Euler'in iki çarpımı)
+::: theorem thm:qan-euler-infinite (Euler'in iki çarpımı) {lean="none: infinite products in two variables, long"}
 $x$ ve $q$ cinsinden formal kuvvet serileri olarak şu eşitlikler geçerlidir:
 $$ \prod_{i \ge 0} (1 + q^i x) = \sum_{k \ge 0} \frac{q^{\binom{k}{2}}}{(q)_k} \, x^k , $$ {#eq:qan-euler-distinct}
 $$ \prod_{i \ge 0} \frac{1}{1 - q^i x} = \sum_{k \ge 0} \frac{1}{(q)_k} \, x^k . $$ {#eq:qan-euler-all}

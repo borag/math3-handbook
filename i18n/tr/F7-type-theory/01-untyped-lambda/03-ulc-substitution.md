@@ -1,7 +1,7 @@
 ---
 title: Yerine koyma
 source: content/F7-type-theory/01-untyped-lambda/03-ulc-substitution.md
-source_hash: "a50aa24e"
+source_hash: "0e875282"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,6 +103,9 @@ $u \in \operatorname{FV}(P)$ ise bu, @def:ulc-substitution tanımının 4. madde
 $M = x$ ise iki taraf da $N[y := L]$ olur. $M = y$ ise sol taraf $y[y := L] = L$ olur, çünkü $y \neq x$. Sağ taraf $L[x := N[y := L]] = L$ olur, birinci olgu gereğince, çünkü $x \notin \operatorname{FV}(L)$. $M$ başka bir $z$ değişkeniyse iki taraf da $z$ olur. $M = P Q$ ise iki taraf da 2. maddeyle ayrışır ve $P$ ile $Q$ için tümevarım hipotezi sonucu verir. $M = \lambda z.P$ ise $z$, $N$, $L$ ve $N[y := L]$ içinde serbest değildir. Bu yüzden @eq:ulc-under-lambda, her iki tarafta da iki yerine koymayı $\lambda$'nın içine alır:
 $$ (\lambda z.P)[x := N][y := L] = \lambda z.P[x := N][y := L] = \lambda z.P[y := L][x := N[y := L]], $$
 bu eşitlik $P$ için tümevarım hipotezinden ve @def:ulc-alpha tanımının 3. maddesinden gelir. Sağ taraf ise $(\lambda z.P)[y := L][x := N[y := L]]$ olur.
+:::
+
+::: lean thm:ulc-substitution-lemma
 :::
 
 $x \notin \operatorname{FV}(L)$ koşulu atılamaz (@exr:ulc-substitution-lemma-fails). Paketin `TestSubstitutionLemma` testi, serbest değişkenleri $x$, $y$ ve $z$ arasında olan, boyutu $5$'e kadar bütün $M$ terimleri için, $N$'nin üç seçimi ve $L$'nin iki seçimi ile @eq:ulc-substitution-lemma eşitliğini kontrol eder.

@@ -1,7 +1,7 @@
 ---
 title: Bonferroni eşitsizlikleri
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/06-bonferroni.md
-source_hash: "133b1a80"
+source_hash: "067e3a72"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ N_0 \le \sum_{j=0}^{t} (-1)^j S_j \quad \text{$t$ çiftse,} \qquad N_0 \ge \s
 @thm:inclusion-exclusion teoreminin ispatındaki gibi, kısmi toplamın her $x$ elemanını kaç kez saydığını sayın. $m$, $x$'in özelliklerinin sayısı olsun. O zaman $x$, $\lvert J \rvert = j$ olan $A_J$ kümelerinin $\binom{m}{j}$ tanesinde bulunur, dolayısıyla kısmi toplama $\sum_{j=0}^{t} (-1)^j \binom{m}{j}$ katkı yapar. $m = 0$ ise bu değer 1'dir, yani $x$'in $N_0$'a katkısıyla aynıdır. $m \ge 1$ ise @lem:ie-partial-binomial gereğince değer $(-1)^t \binom{m-1}{t}$ olur, oysa $x$, $N_0$'a 0 ekler. Böylece şu olur:
 $$ \sum_{j=0}^{t} (-1)^j S_j - N_0 = (-1)^t \sum_{x \,:\, m(x) \ge 1} \binom{m(x) - 1}{t} , $$
 burada $m(x)$, $x$'in özelliklerinin sayısıdır. Sağdaki toplam 0'dan küçük değildir, bu yüzden fark ya $(-1)^t$ ile aynı işaretlidir ya da 0'dır.
+:::
+
+::: lean thm:bonferroni
 :::
 
 İspat eşitsizliklerden fazlasını, hatanın kendisini verir. $m \le t$ için $\binom{m-1}{t} = 0$ olduğundan, $t$'den fazla özelliğe sahip eleman azsa hata küçüktür.

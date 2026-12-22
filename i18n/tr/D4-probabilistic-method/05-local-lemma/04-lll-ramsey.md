@@ -1,7 +1,7 @@
 ---
 title: "Ramsey sayıları ve aritmetik diziler"
 source: content/D4-probabilistic-method/05-local-lemma/04-lll-ramsey.md
-source_hash: "085515b0"
+source_hash: "68c1d802"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $K_n$'nin ayrıtlarının rastgele bir boyaması, her $k$ elemanlı köşe küme
 
 ## Köşegen Ramsey sayıları
 
-::: theorem thm:lll-ramsey ($R(k, k)$ için Spencer sınırı)
+::: theorem thm:lll-ramsey ($R(k, k)$ için Spencer sınırı) {lean="none: rests on the local lemma, and Ramsey numbers are not in Mathlib"}
 $k \ge 3$ ve $n \ge k$ olsun. Şu eşitsizlik geçerliyse:
 $$ e \Big( \binom{k}{2} \binom{n}{k - 2} + 1 \Big) 2^{1 - \binom{k}{2}} \le 1 , $$ {#eq:lll-ramsey}
 $R(k, k) > n$ olur. Bunun sonucu olarak, $k \to \infty$ iken $R(k, k) \ge \big( \sqrt{2}/e + o(1) \big) \, k \, 2^{k/2}$ olur.
@@ -40,7 +40,7 @@ $4 \le k \le 100$ için üç $n < R(k, k)$ alt sınırı, $k \, 2^{k/2}$'ye böl
 
 $R(3, k)$ için iki tür kötü olayın büyüklükleri farklıdır: bir üçgenin 3 ayrıtı, bir $k$-kümenin $\binom{k}{2}$ ayrıtı vardır. Genel lemma onlara farklı ağırlıklar verir. Bölüm 2, $R(3, k) > \frac{1}{300} (k/\ln k)^{3/2}$ olduğunu silmeyle ispatladı (@prop:altr-r3k). Yerel lemma üssü 2'ye yükseltir.
 
-::: proposition prop:lll-r3k ($R(3, k)$ için yerel lemma)
+::: proposition prop:lll-r3k ($R(3, k)$ için yerel lemma) {lean="none: rests on the local lemma"}
 Her $n \ge 3$ tam sayısı için $R(3, \lceil 20 \sqrt{n} \ln n \rceil) > n$ olur. Bunun sonucu olarak, $k^2/(1700 \ln^2 k) \ge 3$ olan her $k \ge 2$ için $R(3, k) > k^2/(1700 \ln^2 k)$ olur.
 :::
 
@@ -70,7 +70,7 @@ olur. Demek ki $k' = \lceil 20 \sqrt{n} \ln n \rceil \le k$'dir. Mavi $K_{k'}$ i
 
 $[n] = \{1, \dots, n\}$'nin iki renkli her boyamasında tek renkli $k$ terimli bir aritmetik dizi bulunmasını sağlayan en küçük $n$ için $W(k)$ yazın. Bu sayı @thm:van-der-waerden gereğince vardır.
 
-::: proposition prop:lll-van-der-waerden ($W(k)$ için bir alt sınır)
+::: proposition prop:lll-van-der-waerden ($W(k)$ için bir alt sınır) {lean="none: rests on the local lemma"}
 Her $k \ge 2$ için
 $$ W(k) > \Big\lfloor \frac{2^{k - 1} (k - 1)}{e k^2} \Big\rfloor . $$
 :::

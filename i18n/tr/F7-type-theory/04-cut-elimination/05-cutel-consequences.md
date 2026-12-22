@@ -1,7 +1,7 @@
 ---
 title: Kesme elemesinin sonuçları
 source: content/F7-type-theory/04-cut-elimination/05-cutel-consequences.md
-source_hash: "9e225c1f"
+source_hash: "61ef445b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ LJ'deki bir türetimin her formülü, son sekuentinin bir formülünün alt form
 LJ'nin her kuralı için, öncüllerin her formülü sonucun bir formülünün alt formülüdür. Sağ kurallar ile $\wedge$ ve $\vee$ için sol kurallar bir formülü kendi parçalarıyla değiştirir. $\mathrm{L}{\to}$ kuralının öncüllerinde sağda $A$, solda $B$ vardır ve ikisi de $A \to B$'nin parçasıdır. Yükseklik üzerinde tümevarım, iddiayı bütün türetim için verir.
 :::
 
+::: lean prop:cutel-subformula
+:::
+
 @thm:cutel-hauptsatz ile birlikte, LJ + Cut'ta türetilebilen bir sekuentin, her formülü son sekuentin bir alt formülü olan bir türetimi vardır.
 
 ## Tutarlılık ve disjonksiyon özelliği
@@ -30,6 +33,9 @@ $\Rightarrow A \vee B$ sekuenti LJ + Cut'ta türetilebiliyorsa, $\Rightarrow A$ 
 
 ::: proof
 @thm:cutel-hauptsatz gereğince LJ'de bir türetim alalım. Son sekuentinin sol tarafı boştur, bu yüzden son kuralı bir aksiyom, $\mathrm{L}{\bot}$ ya da bir sol kural değildir. Son kural $\vee$ için bir sağ kuraldır ve öncülü $\Rightarrow A$ ya da $\Rightarrow B$'dir.
+:::
+
+::: lean prop:cutel-disjunction
 :::
 
 İspat yalnızca son kurala bakar. Bütün normal terimlerin biçimini gerektiren @prop:cuho-disjunction ile karşılaştırın.

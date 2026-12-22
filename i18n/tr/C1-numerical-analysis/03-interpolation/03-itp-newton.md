@@ -1,7 +1,7 @@
 ---
 title: Newton biçimi ve bölünmüş farklar
 source: content/C1-numerical-analysis/03-interpolation/03-itp-newton.md
-source_hash: "0435a8c7"
+source_hash: "d7679f49"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ olacak biçimde bir $c$ sayısı vardır. Newton biçimi $p_n$'yi bu tür düzel
 $x_0, \dots, x_k$ farklı noktalar olsun ve $f$ bu noktalarda tanımlı bir fonksiyon olsun. $f$'yi $x_0, \dots, x_k$ noktalarında interpole eden $p \in \mathcal{P}_k$ polinomunda $x^{k}$'nin katsayısına $f[x_0, \dots, x_k]$ **bölünmüş fark**ı (divided difference) denir.
 :::
 
+::: lean def:itp-divided-difference
+:::
+
 Yani $f[x_0] = f(x_0)$ ve $f[x_0, x_1] = (f(x_1) - f(x_0))/(x_1 - x_0)$ kirişin eğimidir. İnterpolasyon polinomu düğümlerin sırasına bağlı değildir, bu yüzden $f[x_0, \dots, x_k]$ de bağlı değildir.
 
 ::: proposition prop:itp-divided-symmetric (Simetri ve indirgeme bağıntısı)
@@ -27,6 +30,9 @@ $$ f[x_0, \dots, x_k] = \frac{f[x_1, \dots, x_k] - f[x_0, \dots, x_{k - 1}]}{x_k
 Simetriyi yukarıda belirttik. $q_0$, $f$'yi $x_0, \dots, x_{k - 1}$ noktalarında, $q_1$ ise $x_1, \dots, x_k$ noktalarında interpole etsin. İkisi de $\mathcal{P}_{k - 1}$ içindedir. Şu polinomu alın:
 $$ q(x) = \frac{(x - x_0) q_1(x) - (x - x_k) q_0(x)}{x_k - x_0} $$
 Bu polinom $\mathcal{P}_k$ içindedir. $x_0$'da $f(x_0)$ değerini, $x_k$'da $f(x_k)$ değerini alır. $0 < i < k$ için $x_i$'de $\bigl( (x_i - x_0) - (x_i - x_k) \bigr) f(x_i)/(x_k - x_0) = f(x_i)$ verir. Demek ki $q$, $x_0, \dots, x_k$ noktalarındaki interpolasyon polinomudur ve $x^k$'nin katsayısı @eq:itp-divided-rec denkleminin sağ tarafıdır.
+:::
+
+::: lean prop:itp-divided-symmetric
 :::
 
 ## Newton biçimi

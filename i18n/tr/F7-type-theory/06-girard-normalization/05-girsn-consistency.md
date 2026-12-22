@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılık"
 source: content/F7-type-theory/06-girard-normalization/05-girsn-consistency.md
-source_hash: "e1eecdd8"
+source_hash: "982d52df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ Normal biçimdeki her kapalı saf terim bir soyutlamadır.
 Soyutlama olmayan normal biçimdeki bir terim, bir değişken ya da bir uygulamadır. Dolayısıyla terim, $k \ge 0$ olmak üzere $y\,P_1 \cdots P_k$ biçimindedir, çünkü başta duran $(\lambda z.Q)\,P_1$ uygulaması bir redeks olurdu. Baştaki $y$ değişkeni serbesttir, bu yüzden terim kapalı değildir.
 :::
 
+::: lean prop:girsn-no-closed-normal
+:::
+
 ::: theorem thm:girsn-consistency (Tutarlılık)
 Church ya da Curry biçimindeki F sisteminin hiçbir kapalı terimi $\forall X.X$ tipine sahip değildir. Bu nedenle ikinci mertebeden önerme mantığı $\bot$ türetmez: tutarlıdır.
 :::
 
 ::: proof
 $\forall X.X$ tipindeki Church biçimindeki kapalı bir terim silindiğinde, aynı tipte Curry biçimindeki kapalı bir terim elde edilir. Bu yüzden Curry biçimini ele almak yeter. $M$ kapalı olmak üzere $\vdash M : \forall X.X$ olsun. Hiç değişken olmadan uygulanan @thm:girsn-adequacy, her $\rho$ değerlemesi için $M \in [\![\forall X.X]\!]\rho$ verir ve bu küme $\mathrm{N}_0$'dır (@sec:girsn-interpretation). Dolayısıyla $M \in \mathrm{SN}$ olur ve $M$'nin hiçbir indirgemesi bir soyutlamayla bitmez. İndirgeme serbest değişken eklemediği için $M$'nin normal biçimi kapalıdır ve bir soyutlama değildir. Bu, @prop:girsn-no-closed-normal ile çelişir. İkinci mertebeden önerme mantığında hiçbir varsayım olmadan $\bot = \forall X.X$ için bir türetim olsaydı, @sec:sysf-logic gereğince bu tipte bir kapalı terim elde edilirdi.
+:::
+
+::: lean thm:girsn-consistency
 :::
 
 İspat, yeterliliği tek bir değerleme ve en küçük aday için kullanır ve hiçbir indirgeme stratejisine dayanmaz. @sec:sysf-logic normal biçimlerden giden ikinci bir yol vermişti: $\forall X.X$ tipindeki kapalı bir normal terim, $N$ tipi $X$ olan kapalı bir normal terim olmak üzere $\Lambda X.N$ olurdu ve böyle bir terim yoktur. @thm:girsn-girard ile bu yol da tamamlanır.

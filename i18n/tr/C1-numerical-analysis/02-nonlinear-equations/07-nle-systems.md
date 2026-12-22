@@ -1,7 +1,7 @@
 ---
 title: Denklem sistemleri
 source: content/C1-numerical-analysis/02-nonlinear-equations/07-nle-systems.md
-source_hash: "d846e73f"
+source_hash: "c30ee4cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\lVert \cdot \rVert$, $\mathbb{R}^n$ üzerinde bir norm olsun, $D \subseteq \ma
 Tümevarımla $\lVert \mathbf{x}_{k + 1} - \mathbf{x}_k \rVert \le L^k \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert$ bulunur. Geometrik seriyi toplarsak $m > n$ için $\lVert \mathbf{x}_m - \mathbf{x}_n \rVert \le L^n \lVert \mathbf{x}_1 - \mathbf{x}_0 \rVert / (1 - L)$ elde ederiz. Demek ki dizi Cauchy dizisidir ve bir $\mathbf{p}$ limiti vardır. $D$ kapalı olduğu için bu limit $D$ içindedir. $\mathbf{g}$ sürekli olduğundan $\mathbf{p} = \mathbf{g}(\mathbf{p})$ olur. Sınırı elde etmek için $m \to \infty$ alın. İki sabit nokta $\lVert \mathbf{p} - \mathbf{q} \rVert \le L \lVert \mathbf{p} - \mathbf{q} \rVert$ eşitsizliğini sağlardı, bu yüzden birbirine eşittirler.
 :::
 
+::: lean prop:nle-contraction-rn
+:::
+
 Bu, @thm:cmap-banach teoreminin $\mathbb{R}^n$ için hâlidir ve normun seçimi önemlidir. $A$'nın satırları $(0.5, 1)$ ve $(0, 0.5)$ ise $\mathbf{g}(\mathbf{x}) = A \mathbf{x}$ dönüşümünde $\lVert A \rVert_\infty = 1.5$ olur. $\max(\lvert x_1 \rvert, 4 \lvert x_2 \rvert)$ normunda ise $L = 0.75$ ile bir büzülme dönüşümüdür, çünkü $\lvert 0.5 x_1 + x_2 \rvert \le 0.5 \lVert \mathbf{x} \rVert + \lVert \mathbf{x} \rVert/4$.
 
 ## Sistemler için Newton yöntemi
@@ -30,6 +33,9 @@ $\mathbf{x}_n$ yakınında $\mathbf{f}(\mathbf{x}_n + \mathbf{s}) \approx \mathb
 $\mathbf{f} : D \to \mathbb{R}^n$, $D \subseteq \mathbb{R}^n$ açık kümesi üzerinde türevlenebilir olsun. Bu durumda **sistemler için Newton yöntemi** (Newton's method for systems)
 $$ J_{\mathbf{f}}(\mathbf{x}_n) \, \mathbf{s}_n = -\mathbf{f}(\mathbf{x}_n) $$ {#eq:nle-newton-system}
 doğrusal denklem sistemini çözer ve $J_{\mathbf{f}}(\mathbf{x}_n)$ tersinir olduğu sürece $\mathbf{x}_{n + 1} = \mathbf{x}_n + \mathbf{s}_n$ alır.
+:::
+
+::: lean def:nle-newton-system
 :::
 
 Bir adımın maliyeti şudur: $\mathbf{f}$'nin bir değeri, $n^2$ elemanlı bir Jacobi matrisi ve doğrusal bir denklem sisteminin Gauss yok etmesiyle çözümü, yani yaklaşık $\tfrac23 n^3$ işlem (Bölüm 7). Adımın maksimum normunu durdurma testi olarak kullanan Go kodu:

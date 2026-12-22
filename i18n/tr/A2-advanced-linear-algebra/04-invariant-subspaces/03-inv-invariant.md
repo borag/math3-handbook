@@ -1,7 +1,7 @@
 ---
 title: Değişmez alt uzaylar
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "001e00dc"
+source_hash: "be00cfef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bundan sonra $T$, $V$ üzerinde bir operatördür: $V$'den $V$'ye bir doğrusal 
 
 ::: definition def:inv-invariant-subspace (Değişmez alt uzay)
 $V$'nin bir $U$ alt uzayı için, $U$ içindeki her $u$ için $Tu$ da $U$ içindeyse $U$'ya $T$'nin bir **değişmez alt uzay**ı (invariant subspace) denir ya da $U$'nun $T$ altında değişmez olduğu söylenir.
+:::
+
+::: lean def:inv-invariant-subspace
 :::
 
 ::: example ex:inv-first-invariant (İlk örnekler)
@@ -49,6 +52,9 @@ Bölüm 7, $U$ alt uzayına $v$'nin devirli alt uzayı der ve rasyonel kanonik b
 $U$, $T$ altında değişmez olsun. $T|_U(u) = Tu$ ile verilen $T|_U \colon U \to U$ operatörüne $T$'nin $U$'ya **kısıtlama**sı (restriction) denir.
 :::
 
+::: lean def:inv-restriction
+:::
+
 Kısıtlama, $T$ doğrusal olduğu için doğrusaldır ve $U$ değişmez olduğu için $U$ üzerinde bir operatördür. Özvektörleri, $T$'nin $U$ içinde bulunan özvektörleridir. Açılış örneğinde $A$'nın $z = 0$ düzlemine kısıtlaması, $e_1, e_2$ tabanında $\begin{bmatrix} 1 & -1 \\ 1 & 1 \end{bmatrix}$ matrisine sahiptir.
 
 ::: example ex:inv-rotations (Dönmeler)
@@ -74,6 +80,9 @@ $U$ ve $W$, $T$ altında değişmezse $U + W$ ve $U \cap W$ de $T$ altında değ
 
 ::: proof
 $T(u + w) = Tu + Tw$, $U + W$ içindedir. $v$ hem $U$ hem $W$ içindeyse $Tv$ de ikisinin içindedir. $u \in U$ için $(T - \lambda I)u = Tu - \lambda u$, $U$ içindedir ve $T^2 u = T(Tu)$ de $U$ içindedir.
+:::
+
+::: lean prop:inv-sum-intersection
 :::
 
 ::: pitfall pit:inv-not-fixed (Değişmez, sabit demek değildir)

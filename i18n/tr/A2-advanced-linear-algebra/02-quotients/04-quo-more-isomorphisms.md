@@ -1,7 +1,7 @@
 ---
 title: İkinci ve üçüncü izomorfizma teoremleri
 source: content/A2-advanced-linear-algebra/02-quotients/04-quo-more-isomorphisms.md
-source_hash: "31af833c"
+source_hash: "af3956dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ (V/U) / (W/U) \cong V/W . $$ {#eq:quo-third-iso}
 $w \in W$ için $w + U$ yan kümelerinden oluşan $W/U$ kümesi, $V/U$'nun işlemleri altında kapalıdır, dolayısıyla bir alt uzaydır. $T \colon V/U \to V/W$ dönüşümü $v + U$'yu $v + W$'ye göndersin. Bu dönüşüm iyi tanımlıdır; bunu @thm:quo-universal teoremini $V \to V/W$ bölüm dönüşümüne uygulayarak görürüz, çünkü $U \subseteq W$ olduğundan bu dönüşüm $U$ üzerinde sıfırdır. Dönüşüm örtendir. Çekirdeği, $v \in W$ olan $v + U$ yan kümelerinin kümesidir, yani $W/U$. Şimdi @thm:quo-first-isomorphism uygulayın.
 :::
 
+::: lean thm:quo-third-isomorphism
+:::
+
 Sözle: önce $U$'ya, sonra $W$'nin görüntüsüne göre bölüm almak, doğrudan $W$'ye göre bölüm almakla aynıdır. @fig:quo-third-isomorphism içindeki resim üç dönüşümü gösteriyor.
 
 ::: figure fig:quo-third-isomorphism {fig=a2-quo-third-isomorphism width=0.8}
@@ -61,6 +64,9 @@ $U$, $V$'nin bir alt uzayı ve $q \colon V \to V/U$ bölüm dönüşümü olsun.
 
 ::: proof
 $q$ doğrusal olduğundan $q^{-1}(S)$ ters görüntüsü bir alt uzaydır. Bu alt uzay $U = q^{-1}(0)$'ı içerir. $q$ örten olduğundan $q(q^{-1}(S)) = S$ olur. $W$, $U$'yu içeriyorsa $q^{-1}(q(W))$, bir $w \in W$ için $v + U = w + U$ olan $v$'lerin kümesidir, yani $v \in w + U \subseteq W$. Dolayısıyla $q^{-1}(q(W)) = W$. Görüntüler ve ters görüntüler gibi, iki dönüşüm de içermeyi korur.
+:::
+
+::: lean thm:quo-correspondence
 :::
 
 Demek ki $V/U$'nun alt uzayları, $V$'nin alt uzaylarından $U$'nun üstünde kalan kısmın bir kopyasıdır. Örneğin bir $L$ doğrusu için $\mathbb{R}^3/L$'nin doğruları, $\mathbb{R}^3$'ün $L$'yi içeren düzlemlerine karşılık gelir.

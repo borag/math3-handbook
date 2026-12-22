@@ -1,7 +1,7 @@
 ---
 title: İspatların normalleşmesi
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "93b86dcc"
+source_hash: "b36d76cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ ve $\operatorname{inr}_A M$ için aynısı, $N_2[y := M]$ ile. Bunlara $\to$, $\
 3. Ana kısmı bir case olan bir $E[\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2]$ elemesi, $\vee\mathrm{c}$ türünden. İndirgenmiş terimi $\operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow E[N_1] \mid \operatorname{inr} y \Rightarrow E[N_2]$'dir. $E$'de $x$ ve $y$ serbestse önce bunlar yeniden adlandırılır.
 
 Bir $M \to M'$ adımı, $M$ içindeki bir dolambacı indirgenmiş terimiyle değiştirir. Dolambacı olmayan bir ispat terimine *normal* denir. Bir türetimin ispat terimi dolambaç içeriyorsa türetimde dolambaç vardır, normalse türetim normaldir.
+:::
+
+::: lean def:cuho-detour
 :::
 
 Üçüncü türden adımlara *sıra değiştirme dönüşümleri* denir. ${\vee}\mathrm{E}$ içeren bir türetim $C$'yi iki kez türetir, her dalda bir kez. Sonra kuralın altında $C$'yi eler. Dönüşüm elemeyi iki dala yukarı taşır. Orada eleme $C$'nin girişiyle karşılaşıp birinci türden bir dolambaç oluşturabilir. Bu adımlar olmasaydı normal bir terim bir case'in dalında bir bağlaç ekleyip case'in altında eleyebilirdi ve aşağıdaki alt formül özelliği bozulurdu.
@@ -166,6 +169,9 @@ func Normalize(g Context, m *Term, limit int) ([]*Term, []string, bool) {
 2. Her ispat teriminin bir normal biçimi vardır: ondan başlayan en az bir adım dizisi normal bir terimde biter [@prawitz1965].
 :::
 
+::: lean thm:cuho-normalization
+:::
+
 Madde 1'i ispatlıyoruz, madde 2'yi Prawitz'den alıyoruz.
 
 ::: proof
@@ -184,6 +190,9 @@ $A$ üzerinde tümevarımla. $\operatorname{abort}_A P$'nin tek adımlık bir in
 $A$ bir atom ya da $\bot$ ise $\operatorname{abort}_A P \in \mathrm{SN}$ olduğunu göstermeliyiz. $P$'nin ikilisi üzerinde tümevarımla her tek adımlık indirgenmiş terim SN içindedir, dolayısıyla $\operatorname{abort}_A P$ de SN içindedir.
 
 $A = B \to C$ ise $N \in \mathrm{Red}_B$ alalım. Bu uygulama nötr olduğundan $C$ için CR3 ile $(\operatorname{abort}_A P) N \in \mathrm{Red}_C$ olduğunu gösteririz. Burada CR1 gereğince $N \in \mathrm{SN}$'dir ve $\nu(N)$ ile $P$'nin ikilisi üzerinde tümevarım kullanırız. Tek adımlık indirgenmiş terimleri iki türdendir. Kökteki dolambacın indirgenmiş terimi $\operatorname{abort}_C P$, tip üzerindeki tümevarım hipotezi gereğince $\mathrm{Red}_C$ içindedir. $(\operatorname{abort}_A P') N$, $(\operatorname{abort}_A Q) N$ ile $(\operatorname{abort}_A P) N'$ terimleri ise $\nu(N)$ ve $P$'nin ikilisi üzerindeki tümevarımla, $N'$ için CR2 ile $\mathrm{Red}_C$ içindedir. $A = B \wedge C$ ise aynı argüman $\operatorname{fst} (\operatorname{abort}_A P)$ ve $\operatorname{snd} (\operatorname{abort}_A P)$ için geçerlidir.
+:::
+
+::: lean lem:cuho-abort
 :::
 
 Sıra değiştirme dönüşümleri, teoremin iki maddeye ayrılmasının nedenidir. Güçlü normalleşme onlarla da geçerlidir ama ispat, Bölüm 2'nin verdiği hâliyle Tait yönteminden fazlasını ister. $A \vee B$'nin indirgenebilir terimleri, onları ayıran case terimleri aracılığıyla tanımlanmalıdır. Girard ispatı bu biçimde verir [@girard1989].
@@ -228,6 +237,9 @@ $\bot$'nin kapalı bir ispat terimi yoktur. Yani $\nvdash_{\mathrm{i}} \bot$: se
 
 ::: proof
 $\vdash M : \bot$ olsun. @thm:cuho-normalization gereğince $M$'nin bir $N$ normal biçimi vardır ve $\vdash N : \bot$ olur. @lem:cuho-normal-shape gereğince $N$ bir giriş, bir omurga, bir omurganın abortu ya da bir omurga üzerinde bir case'tir. Giriş değildir, çünkü hiçbir girişin tipi $\bot$ değildir. Öteki üç biçimde $N$, $N$'nin bir $\lambda$'sının ya da dalının içinde olmayan bir $S$ omurgası için $S$, $\operatorname{abort}_\bot S$ ya da $S$ üzerinde bir case'tir. $S$'nin başı bir değişkendir ve $S$, $N$'nin hiçbir bağlayıcısının altında olmadığından baş $N$'de serbesttir. Yani $N$ kapalı değildir. Bu bir çelişkidir.
+:::
+
+::: lean prop:cuho-consistency
 :::
 
 ::: proposition prop:cuho-disjunction (Disjonksiyon özelliği)

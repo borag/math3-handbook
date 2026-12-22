@@ -1,7 +1,7 @@
 ---
 title: Krallar ve puanlar
 source: content/D3-graph-theory/09-directed-graphs/04-dig-kings-scores.md
-source_hash: "b0def948"
+source_hash: "1f8b8e79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Her turnuvada, puanı en büyük olan köşe bir kraldır.
 $v$ en büyük puanlı köşe olsun ve $w \ne v$, $v$'nin yenmediği bir köşe olsun, yani $w \to v$. $v$'nin yendiği hiçbir köşenin $w$'yi yenmediğini varsayalım. O zaman $w$, $v$'nin yendiği her köşeyi yener ve $v$'yi de yener. Böylece $s(w) \ge s(v) + 1$ olur ve bu, $v$'nin seçimiyle çelişir. Demek ki bir $x$ için $v \to x \to w$ olur.
 :::
 
+::: lean thm:dig-landau-king
+:::
+
 @fig:dig-king bir kraldan çıkan yolları gösteriyor. Bir turnuvanın birçok kralı olabilir: uzunluğu 3 olan yönlü döngüde üç köşe de kraldır. Diğerlerinin hepsini yenen bir köşe tek kraldır. Hiçbir köşe diğer hepsini yenmiyorsa en az üç kral vardır (@exr:dig-three-kings).
 
 ::: figure fig:dig-king {fig=d3-dig-king width=0.62}
@@ -44,7 +47,7 @@ $n$ köşeli bir turnuvanın **puan dizisi** (score sequence), puanlarının art
 
 Puanlar basit bir gerekli koşulu sağlar. Herhangi $k$ köşe kendi aralarında $\binom{k}{2}$ oyun oynar ve bu oyunların her biri bu $k$ köşeden birine bir puan verir. Bu yüzden en küçük $k$ puanın toplamı en az $\binom{k}{2}$'dir. Landau bu koşulun yeterli olduğunu ispatladı.
 
-::: theorem thm:dig-landau-scores (Landau'nun puan dizileri teoremi)
+::: theorem thm:dig-landau-scores (Landau'nun puan dizileri teoremi) {lean="none: Mathlib has no tournaments and no score sequences; the proof is long"}
 $0 \le s_1 \le s_2 \le \dots \le s_n$ tam sayıları ancak ve ancak şu koşul sağlanıyorsa bir turnuvanın puan dizisidir:
 $$ \sum_{i=1}^{k} s_i \ge \binom{k}{2} \quad \text{şu değerler için: } k = 1, \dots, n, \quad \text{eşitlik şu değerde: } k = n . $$ {#eq:dig-landau}
 :::

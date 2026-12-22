@@ -1,7 +1,7 @@
 ---
 title: Döngüsüz bir hesap
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "be9ffcad"
+source_hash: "cbc06cd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
+::: lean def:cutel-g4ip
+:::
+
 G4ip hesabı bir **daraltmasız sekuent hesabı**dır (contraction-free sequent calculus): hiçbir kuralın öncülünde esas formül yeniden bulunmaz, bu yüzden hiçbir kural gizli bir daraltma içermez. $\bot \to E$ formülü için kural yoktur. Bu formül $\top$'a denktir ve solda kullanılmadan kalır. Dört kuralın her biri sağlamdır: her öncülün yeni sol formülleri, LJ içinde sonucun sol tarafından çıkar, dolayısıyla sonuç öncüllerden çıkar. $\mathrm{L}0{\to}$ kuralında $p$ atomu ve $p \to E$, $E$'yi verir. $\mathrm{L}{\wedge}{\to}$ ve $\mathrm{L}{\vee}{\to}$ kurallarında yeni formüller eskisinden çıkar. $\mathrm{L}{\to}{\to}$ kuralında ise $B \to E$ formülü $(A \to B) \to E$'den çıkar ve $A \to B$ ondan çıkıyorsa $E$ de çıkar.
 
 Döngüyü kaldıran kural $\mathrm{L}{\to}{\to}$ kuralıdır. Şöyle okunur: $(A \to B) \to E$ formülünü kullanmak için $A \to B$'yi ispatlayın, ama $(A \to B) \to E$ yerine daha zayıf olan $B \to E$ ile. Bu yeterlidir, çünkü $(A \to B) \to E$ varsayımı, $A \to B$ ispatında ancak $A$ elde olduktan sonra işe yarar. O zaman $A \to B$, $B$ ile aynıdır ve $B \to E$ aynı işi görür.
@@ -48,6 +51,9 @@ Sağ kurallar $C$'yi kaybeder ve onun parçalarını kazanır. $\mathrm{L}{\wedg
 $\prec$ bağıntısı sekuent ağırlıkları üzerinde iyi temellidir. Bir $S$ sekuentinden başlayan bir aramadaki bütün ağırlıklar, $S$ içindeki en büyük $n$ ağırlığını aşmaz, çünkü her kazanç bir kayıptan hafiftir. $\{1, \ldots, n\}$ içindeki sayılardan oluşan bir $M$ çoklu kümesini $(c_n, c_{n-1}, \ldots, c_1)$ vektörüne eşleyin; burada $c_k$, $M$ içindeki $k$ kopyalarının sayısıdır. $N \prec M$ ise ve çıkarılan en büyük eleman $k$ ise, $N$'de $k$'nin kopya sayısı $M$'dekinden azdır ve daha büyük her elemanın sayısı aynıdır. Bu yüzden $N$'nin vektörü sözlük sıralamasında daha küçüktür. $n$ doğal sayılık vektörler üzerindeki sözlük sıralamasında sonsuz azalan zincir yoktur; bu, $n$ üzerinde tümevarımla görülür. Böyle bir zincirde ilk bileşen hiç artmaz, bu yüzden bir noktadan sonra sabit kalır. O noktadan sonra öteki bileşenler, $n - 1$ sayılık vektörlerden oluşan sonsuz bir azalan zincir oluşturur. Demek ki bir dalda ağırlıkların sonsuz azalan zinciri yoktur.
 
 Bir sekuentin arama ağacı sonlu dallanır: her düğümde denenecek sonlu sayıda kural ve esas formül vardır. Her dal sonludur, bu yüzden König lemması (@thm:psc-konig) gereğince ağaç sonludur ve arama durur.
+:::
+
+::: lean thm:cutel-g4ip-terminates
 :::
 
 ::: proposition prop:cutel-g4ip-equivalent (G4ip ve LJ)

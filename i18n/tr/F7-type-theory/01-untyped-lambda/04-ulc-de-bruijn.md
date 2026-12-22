@@ -1,7 +1,7 @@
 ---
 title: De Bruijn indisleri
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "2ee00990"
+source_hash: "6b363128"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir terimin ağacında, bağlı bir bulunuştan kendi $\lambda$'sına çıkan yo
 3. $\ulcorner \lambda x.M \urcorner_\Gamma = \lambda.\ulcorner M \urcorner_{\Gamma, x}$.
 
 $M$'nin çevirisi, boş listeyle, $\ulcorner M \urcorner = \ulcorner M \urcorner_{\varnothing}$'dir. Bağlı bir bulunuşun yerine geçen sayıya **de Bruijn indisi** (de Bruijn index) denir: bulunuş ile bağlayıcısı arasında kalan $\lambda$ düğümlerinin sayısıdır.
+:::
+
+::: lean def:ulc-de-bruijn
 :::
 
 $\Gamma$ listesi, bulunulan yerin üstündeki $\lambda$ düğümlerinin adlarını tutar, en yakın olan sonda. Serbest bir değişken adını korur. İndisler, Lean'in indisleri gibi $0$'dan başlar. De Bruijn'in kendisi $1$'den başlamıştı [@debruijn1972]. Örneğin,
@@ -51,6 +54,9 @@ $$ i[j := N] = \begin{cases} N & \text{eğer } i = j, \\ i & \text{eğer } i \ne
 $$ (\lambda.M)[j := N] = \lambda.(M[j + 1 := \mathrm{shift}^1_0(N)]), \qquad (M P)[j := N] = M[j := N]\; P[j := N]. $$
 β'nın indisler üzerindeki adımı şudur:
 $$ (\lambda.M)\, N \;\to\; \mathrm{shift}^{-1}_0\big(M[0 := \mathrm{shift}^1_0(N)]\big). $$ {#eq:ulc-beta-indices}
+:::
+
+::: lean def:ulc-shift
 :::
 
 $\lambda$ altında eşik $1$ artar, çünkü eşiğin altındaki indisler artık terimin içindeki bağlayıcılara işaret eder. Yerine koymada, yerine konan değişkenin indisi her $\lambda$ altında $1$ artar ve $N$'nin serbest indisleri dışarıya işaret etmeye devam etsin diye $N$ terimi $1$ kaydırılır. @eq:ulc-beta-indices içinde $\lambda$ kaybolur, bu yüzden gövdenin onun ötesine işaret eden indisleri $1$ azalır. Argüman önce yukarı kaydırılır ki bu azaltma onu eski hâlinde bıraksın. Aşağıdaki algoritma bu üç tanımdan ibarettir. Çeviriyi @alg:ulc-parse verir.
@@ -122,6 +128,9 @@ $$ \mathrm{shift}^1_0(M) = 1\,(\lambda.0\,2)\,z, \qquad M[0 := w] = w\,(\lambda.
 
 ::: proof
 $M$ üzerinde tümevarımla, bütün $c$ değerleri için aynı anda ispatlarız, çünkü eşik $\lambda$ altında değişir. Bir $i$ indisi için: 1. maddede $i + 0 = i$. 2. maddede $i \ge c$ ise $i + e \ge c$ olur, bu yüzden iki taraf da $i + e + d$'dir. $i < c$ ise iki taraf da $i$'dir. 3. maddede $i \ge c$ ise $i + 1 \ge c$ olur ve sonuç $i + 1 - 1 = i$'dir. $i < c$ ise hiçbir kaydırma $i$'yi değiştirmez. Bir değişken her kaydırmada aynı kalır. $\lambda.M$ ve $M N$ için, $\lambda$ altında $c + 1$ eşiğiyle tümevarım hipotezi sonucu verir.
+:::
+
+::: lean prop:ulc-shift
 :::
 
 ## Adlara geri dönüş

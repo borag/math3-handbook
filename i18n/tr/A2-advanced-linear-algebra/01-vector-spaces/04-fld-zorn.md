@@ -1,7 +1,7 @@
 ---
 title: Her uzayın bir tabanı vardır
 source: content/A2-advanced-linear-algebra/01-vector-spaces/04-fld-zorn.md
-source_hash: "f86f35c2"
+source_hash: "3f906c04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ F1, Bölüm 6'dan bir $P$ kümesi üzerinde bir [[partial-order>|kısmi sıralam
 
 ::: definition def:fld-chain (Zincir)
 Kısmi sıralı bir $P$ kümesinde bir **zincir** (chain), herhangi iki elemanın karşılaştırılabildiği bir $C$ alt kümesidir: $C$ içindeki $x$, $y$ için $x \le y$ ya da $y \le x$ olur.
+:::
+
+::: lean def:fld-chain
 :::
 
 İçerme ile sıralanmış kümelerde zincir, herhangi ikisinin iç içe olduğu, yani birinin ötekinin içinde kaldığı bir küme ailesidir. $F[x]$ içindeki $S_n = \{1, x, \dots, x^{n - 1}\}$ kümeleri bir zincir oluşturur ve bu zincir @fig:fld-zorn-chain içindeki resimde çizilmiştir. Kümelerden oluşan bir zincirin birleşimi, her üyeyi içerdiği için zincirin bir üst sınırıdır.
@@ -47,6 +50,9 @@ $V$ bir vektör uzayı olsun.
 Madde 1 için $P$, $S$'yi içeren ve $V$'nin bağımsız alt kümeleri olan kümelerin kümesi olsun ve içerme ile sıralansın. $S$ onun içinde olduğundan $P$ boş değildir. $C$, $P$ içinde bir zincir olsun ve $U$ üyelerinin birleşimi olsun ($C$ boşsa $U = S$ alın). $U$'nun bağımsız olduğunu gösterelim. $U$'nun farklı vektörlerinden oluşan sonlu bir $u_1, \dots, u_k$ kümesi ve bir $\sum c_j u_j = 0$ bileşimi alın. Her $u_j$, $C$'nin bir $A_j$ üyesinin içindedir. Sonlu sayıdaki $A_1, \dots, A_k$ kümeleri iç içedir, bu yüzden bunların en büyüğü bütün $u_j$ vektörlerini içerir. Bu küme bağımsızdır, dolayısıyla bütün $c_j$ sıfırdır. Böylece $U$, $P$ içindedir ve $C$'nin bir üst sınırıdır. Zorn lemması gereğince $P$'nin bir $B$ maksimal elemanı vardır. $B$ uzayı germeseydi, germesinin dışındaki bir $v$ vektörü $P$ içinde daha büyük $B \cup \{v\}$ bağımsız kümesini verirdi. Yani $B$ uzayı gerer ve $S$'yi içeren bir tabandır.
 
 Madde 2 için aynı ispatı $S$ boş alarak ve $P$ olarak $T$'nin bağımsız alt kümelerini alarak yürütün. Bu $P$ içindeki maksimal bir $B$ için $T$'nin her $t$ elemanı $B$'nin germesindedir, çünkü aksi hâlde $B \cup \{t\}$ daha büyük olurdu. O zaman $B$'nin germesi $T$'yi içerir ve dolayısıyla $V$'ye eşittir. Madde 3, madde 1'in $S = \emptyset$ için yazılmış hâlidir.
+:::
+
+::: lean thm:fld-basis-exists
 :::
 
 ::: example ex:fld-basis-r-over-q (Gerçek sayıların rasyonel sayılar üzerindeki bir tabanı)

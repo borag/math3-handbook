@@ -1,21 +1,21 @@
 ---
 title: Lagrange ters çevirme formülü
 source: content/D2-combinatorics/12-lagrange-inversion/02-lgi-formula.md
-source_hash: "d0ffea00"
+source_hash: "c1bf2c53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım, $T$ ve kuvvetlerinin katsayıları için Lagrange formülünü verir ve formülü formal Laurent serileriyle ispatlar. İspat kısadır ama $1/n$ çarpanının neden ortaya çıktığına dair bir ipucu vermez. @sec:lgi-plane-trees kısmındaki, ağaçlarla yapılan ispat bunu açıklar.
 
-::: theorem thm:lgi-lagrange-inversion (Lagrange ters çevirme formülü)
+::: theorem thm:lgi-lagrange-inversion (Lagrange ters çevirme formülü) {lean="none: needs residues of formal Laurent series, not in Mathlib"}
 $\phi$ bir formal kuvvet serisi olsun ve $T$, $T(0) = 0$ koşuluyla $T = x \, \phi(T)$ denkleminin çözümü olsun. O zaman $n \ge 1$ için,
 $$ [x^n] \, T = \frac{1}{n} [w^{n-1}] \, \phi(w)^n . $$ {#eq:lgi-lagrange}
 :::
 
 Bu denklem, $T$'nin her katsayısını bilinen $\phi$ serisinin bir kuvvetinin katsayılarından verir. Bu formüle **Lagrange ters çevirme formülü** (Lagrange inversion formula) denir. $T$'nin kuvvetleri için de aynı türden bir formül vardır.
 
-::: theorem thm:lgi-lagrange-powers (Kuvvetler için Lagrange ters çevirmesi)
+::: theorem thm:lgi-lagrange-powers (Kuvvetler için Lagrange ters çevirmesi) {lean="none: rests on Lagrange inversion"}
 $\phi$ ve $T$, @thm:lgi-lagrange-inversion teoremindeki gibi olsun. O zaman $k \ge 1$ ve $n \ge 1$ için,
 $$ [x^n] \, T^k = \frac{k}{n} [w^{n-k}] \, \phi(w)^n . $$ {#eq:lgi-powers}
 $n < k$ için iki taraf da 0'dır.
@@ -39,7 +39,7 @@ $w$ cinsinden bir [formal Laurent serisi]{.idx}, negatif dereceli yalnızca sonl
 
 $[w^{-1}] F$ katsayısı, $F$'nin [formal rezidü]{.idx}südür. Rezidüyle ilgili iki olgu ispatı taşır.
 
-::: proposition prop:lgi-residue (İki rezidü)
+::: proposition prop:lgi-residue (İki rezidü) {lean="none: needs the derivative of formal Laurent series, not in Mathlib"}
 1. Her formal Laurent serisi $F$ için $[w^{-1}] \, F' = 0$.
 2. $m$ bir tam sayı ve $U$, $U(0) \ne 0$ olan bir kuvvet serisi olmak üzere $F = w^m U(w)$ ise $[w^{-1}] \, F'/F = m$ olur.
 :::

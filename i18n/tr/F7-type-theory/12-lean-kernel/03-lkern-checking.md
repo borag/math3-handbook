@@ -1,7 +1,7 @@
 ---
 title: "Çıkarım, indirgeme ve tanımsal eşitlik"
 source: content/F7-type-theory/12-lean-kernel/03-lkern-checking.md
-source_hash: "901bb53e"
+source_hash: "d8d61344"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ Adım 3'te bir özyineleyicinin ana öncülü önce zayıf baş normal biçime g
 11. $t$'nin tipi alanı olmayan bir yapıysa, tipler eşit olduğunda evet cevabını verin.
 :::
 
+::: lean def:lkern-defeq
+:::
+
 Bunlar, Lean 4.36.0'ın `type_checker.cpp` dosyasındaki `is_def_eq_core` fonksiyonunun adımlarıdır ve sırası da aynıdır. Adım 2, `decide` yoludur: ispat terimi `Eq.refl true` ifadesine `decide p = true` tipini verir ve adım 2, `decide p` ifadesini sonuna kadar hesaplar. Adım 1, 3 ve 5-8, @alg:cic-defeq algoritmasının işini daha hızlı yapar. Adım 4, 9 ve 11 yenidir: bunlar hiçbir indirgemenin vermediği eşitliklerdir. Lean'de bunların hepsi `rfl` ile gösterilir:
 
 ```lean
@@ -79,6 +82,9 @@ olur ve @def:lkern-defeq denetimi bunu ispatlar. $n = 0$ ise $S\,\vec{p}$ tipind
 Sağ tarafa $s$ deyin. $t$ zayıf baş normal biçimde olsun, başında tanım bulunmasın ve bir kurucu uygulaması olmasın; bir değişken böyledir. Diğer durumları @exr:lkern-eta-structure-proof ele alır. O zaman çekirdek $t$ ve $s$ üzerinde adım 9'a ulaşır: $s$, $n$ alana uygulanmış bir kurucudur, $t$ ise değildir ve önceki adımlar farklı olan başları karşılaştırır. Adım 9 şunları denetler: $s$ tüm parametrelerine ve alanlarına uygulanmış kurucudur, $S$'nin tek kurucusu vardır, indisi ve özyinelemeli alanı yoktur ve $t$ ile $s$'nin tipleri eşittir. İkisinin de tipi $S\,\vec{p}$'dir. Sonra $s$'nin $i$. alanını, yani $\mathrm{proj}\,S\,i\,t$ terimini, aynı ifade olan $\mathrm{proj}\,S\,i\,t$ ile karşılaştırır. Böylece tüm karşılaştırmalar başarılı olur. $n = 0$ ise adım 11, tipleri eşit olduğu için herhangi $t, t' : S\,\vec{p}$ için uygulanır.
 :::
 
+::: lean prop:lkern-eta-structure
+:::
+
 @eq:lkern-eta-structure eşitliğine **yapılar için η** (η for structures) kuralı denir. Bu bir indirgeme değildir: @def:lkern-whnf içindeki hiçbir adım $t$'yi $S.\mathrm{mk}\,\vec{p}\,\dots$ biçimine çevirmez, tersini de yapmaz. Lean önermenin koşullarını ister, çünkü iki kurucusu olan ya da indisleri olan bir tip için eşitlik yanlış olurdu: `b : Bool` terimi iki kurucudan hiçbirine eşit değildir.
 
 ::: proposition prop:lkern-proof-irrelevance (Çekirdekte ispat ilgisizliği)
@@ -88,6 +94,9 @@ Sağ tarafa $s$ deyin. $t$ zayıf baş normal biçimde olsun, başında tanım b
 
 ::: proof
 Adım 4, $h_1$'in $p$ tipini çıkarır ve $p$'nin bir önerme olup olmadığını sorar, yani $p$'nin tipinin `Sort 0`'a indirgenip indirgenmediğini. Öyleyse $h_2$'nin $q$ tipi için $p \equiv q$ sorusunu cevaplar ve bu testin cevabı $h_1 \equiv h_2$ için de cevaptır. Madde 1'de $q$ ile $p$ aynıdır ve hızlı test evet cevabını verir. Madde 2'de test hayır cevabını verir ve denetim bu cevapla durur. İki durumda da denetim $h_1$ ile $h_2$'yi karşılaştırmaz.
+:::
+
+::: lean prop:lkern-proof-irrelevance
 :::
 
 Madde 1, çekirdekten bakıldığında @prop:univ-irrelevance önermesidir. `Acc`'in büyük elemesiyle birlikte bu kural tanımsal eşitliği karar verilemez yapar [@carneiro2019]. Bu yüzden Lean'in denetimi sağlam ama tam değildir (@sec:cic-limits).

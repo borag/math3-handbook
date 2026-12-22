@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/04-cut-elimination/exercises.md
-source_hash: "eff46002"
+source_hash: "b28b8102"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ De Morgan'ın dört yasası $\neg(p \vee q) \to \neg p \wedge \neg q$, $\neg p \
 
 ::: exercise exr:cutel-lean-term {level=2 lean=true}
 Lean ve Mathlib içinde $\neg\neg(\neg\neg A \to A)$ önermesini (yirmi formülün 16. formülü) `itauto` ile ispatlayın ve aksiyomlarını yazdırın. Sonra elle bir ispat terimi yazın ve onu da `#print axioms` ile kontrol edin. 20. formül olan $((A \to B) \to B) \to (B \to A) \to A$ üzerinde `itauto` çalıştırın ve neden başarısız olduğunu söyleyin.
+:::
+
+::: lean exr:cutel-lean-term
 :::
 
 ::: exercise exr:cutel-lk-tautology {level=2}

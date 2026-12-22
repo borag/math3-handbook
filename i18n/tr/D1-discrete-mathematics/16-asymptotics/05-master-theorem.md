@@ -1,7 +1,7 @@
 ---
 title: Böl ve yönet
 source: content/D1-discrete-mathematics/16-asymptotics/05-master-theorem.md
-source_hash: "b5f91c78"
+source_hash: "72fed018"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ $T(n)$ bütün $n \ge 1$ için tanımlı ve azalmayan olsun ve $b$'nin kuvvetler
 
 ::: proof
 İspatı @exr:asy-master-all-n alıştırmasına bırakıyoruz.
+:::
+
+::: lean cor:asy-master-all-n
 :::
 
 Uygulamada $T$'nin azalmayan olduğunu çoğu zaman doğrudan algoritmadan kontrol edersiniz. Örneğin ikili arama için daha büyük bir girdi, en kötü durumda hiçbir zaman daha az adım gerektirmez, çünkü daha uzun bir listenin aralığı hiçbir zaman daha kısa olmaz.

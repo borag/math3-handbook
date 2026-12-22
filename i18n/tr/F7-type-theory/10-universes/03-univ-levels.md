@@ -1,7 +1,7 @@
 ---
 title: "Düzey ifadeleri"
 source: content/F7-type-theory/10-universes/03-univ-levels.md
-source_hash: "1ea0ddeb"
+source_hash: "b21a8829"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,17 @@ $$ l ::= 0 \mid u \mid l + 1 \mid \max\,l\,l \mid \mathrm{imax}\,l\,l, $$
 burada $u$ düzey değişkenleri üzerinde değişir. Bir $n$ sayı terimi $0 + 1 + \cdots + 1$ ifadesini gösterir. Bir $\rho$ değerlemesi her değişkeni bir doğal sayıya gönderir ve $[\![l]\!]_\rho$, $l$'nin değeridir. Burada $\max$ ve $\mathrm{imax}$ @def:univ-imax içindeki gibi okunur. Her $\rho$ değerlemesi için $[\![l]\!]_\rho \le [\![m]\!]_\rho$ olduğunda $l \le m$ yazarız. $l \le m$ ve $m \le l$ olduğunda $l \equiv m$ yazarız.
 :::
 
+::: lean def:univ-level
+:::
+
 Lean, $l$ düzeyindeki evreni `Sort l` diye yazar. Böylece `Prop`, `Sort 0` ve `Type u`, `Sort (u + 1)` olur. Lean'in tip teorisinde `Sort l` ve `Sort m` sıraları ancak ve ancak $l \equiv m$ ise tanımsal olarak eşittir [@carneiro2019]. Çekirdek, iki tipi her karşılaştırdığında bunu düzeylerin bir normal biçimiyle test eder. Yeni işlem `imax`'tır.
 
 ::: definition def:univ-imax (imax)
 $a$ ve $b$ doğal sayıları için, $b = 0$ ise $\mathrm{imax}\,a\,b = 0$ olsun. $b \ge 1$ ise $\mathrm{imax}\,a\,b = \max\,a\,b$ olsun. Lean bir Π-tipinin tipini şu kuralla verir:
 $$ \dfrac{\Gamma \vdash A : \mathrm{Sort}\,u \qquad \Gamma, x : A \vdash B : \mathrm{Sort}\,v}{\Gamma \vdash \Pi x{:}A.\,B : \mathrm{Sort}\,(\mathrm{imax}\,u\,v)}. $$
+:::
+
+::: lean def:univ-imax
 :::
 
 Kapalı düzeylerde bu kural, @def:dept-pts anlamında, $\mathrm{Sort}\,n$ sıralarına, $\mathrm{Sort}\,n : \mathrm{Sort}\,(n + 1)$ aksiyomlarına ve $(\mathrm{Sort}\,m, \mathrm{Sort}\,n, \mathrm{Sort}\,(\mathrm{imax}\,m\,n))$ kurallarına sahip bir saf tip sistemidir. @fig:univ-imax işlemin tablosunu veriyor.
@@ -40,6 +46,9 @@ Demek ki bir Π-tipi, ancak ve ancak değer kümesi bir önerme ise bir önermed
 
 ::: proof
 $b = 0$ ise $\mathrm{imax}\,a\,b = 0 \le \max\,a\,b$ olur. $b \ge 1$ ise $\mathrm{imax}\,a\,b = \max\,a\,b \ge b \ge 1$ olur. Bu, iki maddeyi de verir. $A : \mathrm{Sort}\,u$ ve $B : \mathrm{Sort}\,v$ olan bir Π-tipi için 1. madde, ancak ve ancak $v = 0$ ise $\mathrm{imax}\,u\,v = 0$ olduğunu söyler. $v \ge 1$ ise 2. madde $\max\,u\,v$ düzeyini verir.
+:::
+
+::: lean prop:univ-imax-prop
 :::
 
 ## Kısıtlara karar vermek

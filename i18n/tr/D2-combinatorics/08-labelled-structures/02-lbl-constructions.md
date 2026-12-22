@@ -1,7 +1,7 @@
 ---
 title: Etiketli yapılar
 source: content/D2-combinatorics/08-labelled-structures/02-lbl-constructions.md
-source_hash: "6a073f11"
+source_hash: "246d2074"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,9 +56,12 @@ $\mathcal{A}$, $a_0 = 0$ olan bir etiketli sınıf olsun ve $k \ge 0$ olsun. $\o
 2. $k \ge 1$ için $\operatorname{CYC}_k(\mathcal{A})$ sınıfı, döndürme farkıyla alınan $\operatorname{SEQ}_k(\mathcal{A})$ nesnelerinden oluşur; yani $(\gamma_1, \dots, \gamma_k)$ ile $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ aynı devri verir. Bu sınıfların $k \ge 1$ üzerinden toplamı olan $\operatorname{CYC}(\mathcal{A})$ sınıfına **etiketli devir yapısı** (labelled cycle construction) denir.
 :::
 
+::: lean def:lbl-set-construction
+:::
+
 Bir etiketli nesnenin parçalarının etiket kümeleri kesişmez ve $a_0 = 0$ olduğu için her biri boş değildir. Bu yüzden parçalar $k$ farklı nesnedir. Sonraki teoremin dayandığı olgu budur ve bu olgu, iki parçanın eşit olabildiği etiketsiz nesnelerde geçersizdir.
 
-::: theorem thm:lbl-set-cycle (Kümeler ve devirler)
+::: theorem thm:lbl-set-cycle (Kümeler ve devirler) {lean="none: needs `exp` and `log` of power series under `subst` (no `log` in Mathlib)"}
 $\mathcal{A}$, $a_0 = 0$ olan bir etiketli sınıf olsun. O zaman
 $$ \operatorname{SET}_k(\mathcal{A})(x) = \frac{A(x)^k}{k!} , \qquad \operatorname{CYC}_k(\mathcal{A})(x) = \frac{A(x)^k}{k} , $$
 ve dolayısıyla

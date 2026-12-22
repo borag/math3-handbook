@@ -1,7 +1,7 @@
 ---
 title: Döngünün var olmadığının ispatları
 source: content/D3-graph-theory/04-hamiltonicity/05-ham-obstructions.md
-source_hash: "4116483d"
+source_hash: "afb2dad3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,16 @@ reviewed_by: ""
 $G$, parçalarının büyüklükleri $a$ ve $b$ olan iki parçalı bir çizge olsun. $G$ bir Hamilton çizgesi ise $a = b$ olur. $G$ izlenebilir ise $\lvert a - b \rvert \le 1$ olur.
 :::
 
+::: lean prop:ham-bipartite-count
+:::
+
 Bu önerme @thm:ham-tough-necessary teoreminin özel bir durumudur. $a < b$ ise $a$ köşeli parçayı çıkarmak $b$ tane yalıtılmış köşe bırakır, bu yüzden $t(G) \le a/b < 1$ olur. @fig:ham-opening içindeki Herschel çizgesi bunun standart örneğidir. 11 köşesi, 18 ayrıtı ve 5 ile 6 köşeli iki parçası vardır, bu yüzden Hamilton döngüsü yoktur. Düzlemsel ve 3-bağlantılıdır, yani bir çokyüzlünün çizgesidir. Bir Hamilton yolu vardır; bu, önermeyle uyumludur.
 
 ## Petersen çizgesi
 
 Petersen çizgesi iki parçalı değildir ve $4/3$-dayanıklıdır. Şimdiye kadarki testler uygulanamaz, bu yüzden bir durum incelemesi yaparız. Köşelerini @fig:ham-petersen içindeki gibi numaralayın: dış döngü $u_0 u_1 u_2 u_3 u_4$'tür, iç köşelerde her $v_i$ köşesi $v_{i+2}$'ye komşudur ve kollar $u_i v_i$ ayrıtlarıdır. Bütün indisler 5 modülündedir.
 
-::: theorem thm:ham-petersen
+::: theorem thm:ham-petersen {lean="none: D1 has the Petersen graph, but a check with decide is too slow and a proof by hand is long"}
 Petersen çizgesi Hamilton çizgesi değildir.
 :::
 
@@ -44,7 +47,7 @@ Petersen çizgesi Hamilton çizgesi olmaya yakındır. Herhangi bir köşesi ç�
 
 $G$, bir $C$ Hamilton döngüsü olan bir düzlem çizgesi olsun. Döngü kapalı bir eğridir ve $G$'nin yüzlerini $C$'nin içindeki ve dışındaki yüzler olarak ikiye ayırır. Uzunluğu $k$ olan yüzlerin içerideki sayısı $f'_k$, dışarıdaki sayısı $f''_k$ olsun.
 
-::: theorem thm:ham-grinberg (Grinberg)
+::: theorem thm:ham-grinberg (Grinberg) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 $C$, bir $G$ düzlem çizgesinin bir Hamilton döngüsü ise şu eşitlik sağlanır:
 $$ \sum_{k \ge 3} (k - 2) (f'_k - f''_k) = 0 . $$
 :::

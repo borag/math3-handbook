@@ -1,7 +1,7 @@
 ---
 title: Kiriş yöntemi
 source: content/C1-numerical-analysis/02-nonlinear-equations/04-nle-secant.md
-source_hash: "32b23528"
+source_hash: "2206e817"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Newton yöntemi $f'$ ister. Çoğu zaman $f'$ için bir formül yoktur ya da $f'
 $x_0 \ne x_1$ olan iki başlangıç noktasından yola çıkan **kiriş yöntemi** (secant method)
 $$ x_{n + 1} = x_n - f(x_n) \frac{x_n - x_{n - 1}}{f(x_n) - f(x_{n - 1})} \qquad (n \ge 1) , $$ {#eq:nle-secant}
 adımını alır. Bu, $f(x_n) \ne f(x_{n - 1})$ olduğu sürece $(x_{n - 1}, f(x_{n - 1}))$ ve $(x_n, f(x_n))$ noktalarından geçen doğrunun sıfırıdır.
+:::
+
+::: lean def:nle-secant
 :::
 
 ```go file=examples/C1/roots/newton.go region=secant

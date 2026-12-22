@@ -1,14 +1,14 @@
 ---
 title: Dört renk teoreminin biçimsel bir ispatı
 source: content/D3-graph-theory/12-kuratowski/08-kur-formal-proof.md
-source_hash: "6717b73f"
+source_hash: "f55e3d0a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Kısım 6'daki ispatlar bir soru bırakıyor: programların doğru olduğunu nereden biliriz? 2005'te G. Gonthier, B. Werner ile birlikte bu soruyu, bir ispat asistanının baştan sona kontrol ettiği bir ispatla yanıtladı [@gonthier2008]. Bu kısım, o ispatın bu bölümle bağlantılı kısımlarını anlatır.
 
-::: theorem thm:kur-gonthier (Coq ile kontrol edilmiş dört renk teoremi)
+::: theorem thm:kur-gonthier (Coq ile kontrol edilmiş dört renk teoremi) {lean="none: a statement about a proof in Coq, so it has no mathematical content to state in Lean"}
 Düzlemdeki sonlu sayıda bölgeli haritalar için dört renk teoreminin Coq ispat asistanının mantığında bir ispatı vardır ve Coq bu ispatı kontrol eder.
 :::
 

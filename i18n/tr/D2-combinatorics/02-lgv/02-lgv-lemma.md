@@ -1,7 +1,7 @@
 ---
 title: Lemma
 source: content/D2-combinatorics/02-lgv/02-lgv-lemma.md
-source_hash: "53e98024"
+source_hash: "e6a6d6e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ toplam bütün yol aileleri üzerinden alınır. Bölüm 1'in diliyle $\det M$, 
 
 ## Kuyruk değişimi
 
-::: theorem thm:lgv-lemma (Lindström-Gessel-Viennot lemması)
+::: theorem thm:lgv-lemma (Lindström-Gessel-Viennot lemması) {lean="none: the sign-reversing tail-swap involution on path families is long"}
 $G$, ağırlıkları değişmeli bir halkada olan, kaynakları $a_1, \dots, a_k$, hedefleri $b_1, \dots, b_k$ ve yol matrisi $M$ olan sonlu, döngüsüz bir yönlü çizge olsun. O zaman
 $$ \det M = \sum_{(\sigma, \mathbf{P}) \text{ kesişmeyen}} \operatorname{sgn} \sigma \; w(\mathbf{P}) , $$ {#eq:lgv-lemma}
 toplam kesişmeyen yol aileleri üzerinden alınır.

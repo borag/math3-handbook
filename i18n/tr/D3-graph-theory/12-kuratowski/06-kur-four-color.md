@@ -1,7 +1,7 @@
 ---
 title: Dört renk teoremi
 source: content/D3-graph-theory/12-kuratowski/06-kur-four-color.md
-source_hash: "1a0702f2"
+source_hash: "2b198e21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Derecesi 3 olan bir $v$ köşesi bulunamaz: $G - v$'yi $G$'nin seçimi gereğinc
 
 Ayırıcı üçgenler de olamaz. Argüman, bir indirgemenin ilk örneğidir.
 
-::: proposition prop:kur-separating-triangle (Ayırıcı üçgen yoktur)
+::: proposition prop:kur-separating-triangle (Ayırıcı üçgen yoktur) {lean="none: needs the faces of plane triangulations"}
 En küçük bir karşı örnek olan $G$'de her üçgen bir yüzü sınırlar.
 :::
 
@@ -28,7 +28,7 @@ G. D. Birkhoff bunu 1913'te uzunluğu 4 olan ayırıcı döngülere ve yalnızca
 
 ## Konfigürasyonlar
 
-::: definition def:kur-configuration (İndirgenebilir konfigürasyonlar ve kaçınılmaz kümeler)
+::: definition def:kur-configuration (İndirgenebilir konfigürasyonlar ve kaçınılmaz kümeler) {lean="none: needs the faces of plane triangulations"}
 Bir $T$ düzlem üçgenlemesindeki bir **konfigürasyon** (configuration), $T$'nin bir $R$ döngüsünden, yani halkadan, $R$'nin içindeki köşelerden ve ayrıtlardan ve bu iç köşelerin $T$'deki derecelerinden oluşur. Dört renk teoreminin hiçbir en küçük karşı örneği bir konfigürasyonu içermiyorsa, bu konfigürasyona **indirgenebilir konfigürasyon** (reducible configuration) denir. En küçük derecesi 5 olan her düzlem üçgenlemesi bir konfigürasyon kümesinin konfigürasyonlarından birini içeriyorsa, bu kümeye **kaçınılmaz küme** (unavoidable set) denir.
 :::
 
@@ -40,7 +40,7 @@ Dört komşusu halka olan, derecesi 4 olan bir köşe, gördüğümüz gibi, ind
 
 Diğer yarı bir sayıma dayanır. Bir düzlem üçgenlemesinin her $v$ köşesine [yük]{.idx} olarak $\deg(v) - 6$ değerini verin.
 
-::: proposition prop:kur-charge-sum (Toplam yük)
+::: proposition prop:kur-charge-sum (Toplam yük) {lean="none: needs Euler's formula for plane triangulations"}
 $n$ köşeli bir düzlem üçgenlemesinde,
 $$ \sum_{v} \bigl(\deg(v) - 6\bigr) = -12 . $$ {#eq:kur-charge}
 :::
@@ -51,7 +51,7 @@ $$ \sum_{v} \bigl(\deg(v) - 6\bigr) = -12 . $$ {#eq:kur-charge}
 
 Yükü, toplam $-12$ kalacak biçimde, köşeler arasında sabit yerel kurallarla taşımaya **yük boşaltma** (discharging) denir. Kurallar, verilen bir kümenin bir konfigürasyonu bulunmadıkça her köşeyi en az 0 yükle bırakıyorsa, bu küme kaçınılmazdır. İşte P. Wernicke'ye ait en basit örnek [@wernicke1904].
 
-::: theorem thm:kur-wernicke (Wernicke teoremi)
+::: theorem thm:kur-wernicke (Wernicke teoremi) {lean="none: needs Euler's formula and a discharging argument on plane triangulations"}
 En küçük derecesi 5 olan bir düzlem üçgenlemesinde, derecesi 5 olan bir köşeyi derecesi 5 ya da 6 olan bir köşeye bağlayan bir ayrıt vardır.
 :::
 
@@ -73,7 +73,7 @@ Demek ki derecesi 4 olan köşe, derecesi 5 olan iki köşe arasındaki bir ayr�
 
 K. Appel ve W. Haken ispatı 1976'da tamamladı [@appel1977]. Birkaç yüz yük boşaltma kuralı ve 1936 konfigürasyondan oluşan kaçınılmaz bir küme kullandılar ve her birinin indirgenebilirliğini bir bilgisayar kontrol etti. N. Robertson, D. Sanders, P. Seymour ve R. Thomas aynı çerçevede daha kısa bir ispat verdi [@robertson1997].
 
-::: theorem thm:kur-rsst (İndirgenebilir konfigürasyonlardan oluşan kaçınılmaz bir küme)
+::: theorem thm:kur-rsst (İndirgenebilir konfigürasyonlardan oluşan kaçınılmaz bir küme) {lean="none: a part of the proof of the four color theorem; its computer check is far too large for this library"}
 Her birinin halkası en çok 14 köşeli olan, 633 indirgenebilir konfigürasyondan oluşan kaçınılmaz bir küme vardır. Bu küme 32 yük boşaltma kuralıyla bulunur.
 :::
 

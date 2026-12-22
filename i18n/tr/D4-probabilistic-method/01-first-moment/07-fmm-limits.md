@@ -1,7 +1,7 @@
 ---
 title: "Hamilton yolları ve beklenen değerin sınırları"
 source: content/D4-probabilistic-method/01-first-moment/07-fmm-limits.md
-source_hash: "ee569afb"
+source_hash: "01ac2a8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Son uygulama beklenen değeri öbür yönde kullanır: bir sayım, en az bir yer
 
 Bir turnuvanın [[hamiltonian-path|Hamilton yolu]], bütün oyuncuların, her $i$ için $v_i$'nin $v_{i+1}$'i yendiği bir $v_1, \dots, v_n$ sırasıdır. Rédei her turnuvanın bir Hamilton yolu olduğunu (@thm:dig-redei), üstelik bunların sayısının tek sayı olduğunu ispatladı. Bir turnuvanın kaç Hamilton yolu olabilir? Geçişli turnuvanın tam olarak bir tane vardır. 1943'te Szele en büyük sayıyı sordu ve ilk alt sınırı rastgele bir turnuvayla buldu [@szele1943].
 
-::: proposition prop:fmm-szele (Szele)
+::: proposition prop:fmm-szele (Szele) {lean="none: a double count of Hamiltonian paths over all tournaments; the proof is long"}
 Her $n \ge 1$ için, $n$ oyunculu ve en az $n!/2^{n-1}$ Hamilton yolu olan bir turnuva vardır.
 :::
 

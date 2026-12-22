@@ -1,7 +1,7 @@
 ---
 title: "Mathlib'de limitler"
 source: content/F6-category-theory/13-mathlib/04-ctml-limits.md
-source_hash: "b7844a95"
+source_hash: "e043b3f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Bir limitin varlığı bir önermedir.
 Bir `F : J ⥤ C` funktörü için `HasLimit F` önermesi, `F`'nin bir limit konisinin var olduğunu söyler. Alanı `exists_limit : Nonempty (LimitCone F)`'tir; burada bir `LimitCone F`, `IsLimit`'in bir terimiyle birlikte bir konidir.
 :::
 
+::: lean def:ctml-has-limit
+:::
+
 Bir önermenin ispatı veri taşımaz, bu yüzden `HasLimit F`'nin bir ispatı hangi limit olduğunu söylemez. O zaman Mathlib seçim aksiyomuyla bir tane seçer: `getLimitCone F`, `Classical.choice HasLimit.exists_limit`'tir. Seçilen koninin tepe nesnesi `limit F`, bacakları `limit.π F j`'dir. Bir `c` konisinden ona giden morfizma `limit.lift F c : c.pt ⟶ limit F`'dir. `limit.hom_ext` lemması, her `j` için `f ≫ limit.π F j = f' ≫ limit.π F j` olduğunda iki `f f' : X ⟶ limit F` morfizmasının eşit olduğunu söyler. Bu, @def:lim-limit tanımındaki evrensel özelliğin teklik parçasıdır, bir ispatın kullandığı biçimde. @fig:ctml-limits içindeki resim iki biçimi yan yana koyar.
 
 ::: figure fig:ctml-limits {fig=f6-ctml-limits width=0.95}
@@ -56,6 +59,9 @@ Tipler kategorisinde $X = \{0, 1\}$ ile $Y = \{0, 1, 2\}$'nin çarpımı için, 
 
 ::: proof
 Bir `s` konisi ve tepe nesnesinin bir `v` elemanı için yükseltme, `v`'yi `j ↦ s.π.app j v` ailesine gönderir. Aile `s.π`'nin doğallığı gereğince uyumludur ve yükseltme, tanımı gereğince bacaklarla değişmelidir. Bacaklarla değişmeli olan bir `m` morfizması için her `j`'de `(m v) j = s.π.app j v` olur, bu yüzden `m` yükseltmedir. Bu, @prop:lim-set ispatıdır ve `Types.limitConeIsLimit`'in tanımı onu izler.
+:::
+
+::: lean prop:ctml-types-limits
 :::
 
 `max v u` evreni, `J` biçiminin diyagramın tiplerinden daha aşağıdaki bir evrende yaşamasına izin verir. Aynı dosyadaki bir örnekle `Type u` kategorisinin bütün limitleri vardır ve `example : HasLimits (Type u) := inferInstance` satırı bunu kontrol eder. İşte tiplerin üç limiti.

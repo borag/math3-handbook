@@ -1,7 +1,7 @@
 ---
 title: Basit çizgeler
 source: content/D1-discrete-mathematics/09-graphs/02-simple-graphs.md
-source_hash: "91f16f04"
+source_hash: "5e2b12cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $\{u, v\}$ ayrıtı, birbirinden farklı iki köşeden oluşan bir kümedir, bu 
 $G = (V, E)$ bir çizge olsun. $uv \in E$ olduğunda $u$ ve $v$ köşeleri **komşu**dur (adjacent). O zaman $u$, $v$'nin bir [komşu]{.idx}sudur, $uv$ ayrıtı $u$ ile $v$'yi [birleştirir]{.idx} ve $u$ ile $v$ ayrıtın [uç]{.idx}larıdır. $v$'nin komşularından oluşan $N(v) = \{u \in V : uv \in E\}$ kümesine $v$'nin **komşuluk** (neighbourhood) kümesi denir.
 :::
 
+::: lean def:graph-adjacent
+:::
+
 Bir çizge, iki özelliği olan bir bağıntıyla aynı şeydir. $R$, $V$ üzerinde ancak ve ancak $uv \in E$ ise $u \mathrel{R} v$ olan [[relation|bağıntı]] olsun. O zaman $uv = vu$ olduğundan $R$, [[symmetric-relation|simetriktir]] ve ilmek olmadığından hiçbir köşe kendisiyle ilişkili değildir. Tersine, sonlu bir $V$ kümesi üzerinde hiçbir elemanın kendisiyle ilişkili olmadığı simetrik bir bağıntı bir çizge verir: $u \mathrel{R} v$ olan $\{u, v\}$ kümelerini ayrıt olarak alın. Yani iki bakış aynı bilgiyi taşır. Kümelerle bakış ayrıtları saymak için, bağıntılarla bakış komşuluk hakkındaki ispatlar için daha iyidir.
 
 ::: example ex:graph-small (Beş köşeli bir çizge)
@@ -37,10 +40,16 @@ $n$ köşeli bir çizgenin en çok $\binom{n}{2} = n(n-1)/2$ ayrıtı vardır, �
 Bir $G$ çizgesinde $v$ köşesinin **derece**si (degree), komşularının sayısıdır: $\deg(v) = \lvert N(v) \rvert$. Aynı zamanda $v$'yi içeren ayrıtların sayısıdır. Çizgeyi belirtmemiz gerektiğinde $\deg_G(v)$ yazarız.
 :::
 
+::: lean def:degree
+:::
+
 Derecesi 0 olan köşe [yalıtılmış]{.idx}tır. $G$'nin en küçük derecesi $\delta(G)$, en büyüğü $\Delta(G)$'dir. $G$'nin **derece dizisi** (degree sequence), köşelerinin derecelerinin büyükten küçüğe yazılmış listesidir. @ex:graph-small çizgesinde $1, 2, 3, 4, 5$ köşelerinin dereceleri $2, 2, 3, 2, 1$'dir. Bu yüzden derece dizisi $(3, 2, 2, 2, 1)$, $\delta(G) = 1$ ve $\Delta(G) = 3$'tür.
 
 ::: definition def:graph-regular (Düzenli çizge)
 Her köşesinin derecesi $k$ olan çizgeye $k$ dereceli **düzenli** (regular) çizge ya da $k$-düzenli çizge denir.
+:::
+
+::: lean def:graph-regular
 :::
 
 0-düzenli çizgenin ayrıtı yoktur. 1-düzenli çizge, bir dans pistindeki dansçı çiftleri gibi, ortak ucu olmayan ayrıtlardan oluşan bir kümedir. 2-düzenli çizge, Bölüm 10'un ispatladığı gibi, döngülerin birleşimidir. 3-düzenli çizgeye [kübik]{.idx} de denir. Adını küpten alır: küpün köşeleri ve ayrıtları 8 köşeli 3-düzenli bir çizge oluşturur.

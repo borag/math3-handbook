@@ -1,7 +1,7 @@
 ---
 title: İnişler ve majör indeks
 source: content/D2-combinatorics/03-permutation-statistics/03-pst-major-index.md
-source_hash: "fcc14139"
+source_hash: "d99adbf4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bir iniş, iki komşunun inversiyonudur, bu yüzden $\operatorname{des}(w) \le \
 
 ## MacMahon teoremi
 
-::: theorem thm:pst-macmahon (MacMahon teoremi)
+::: theorem thm:pst-macmahon (MacMahon teoremi) {lean="none: needs Foata or a second insertion argument"}
 $\operatorname{maj}$ ve $\operatorname{inv}$ istatistikleri $S_n$ üzerinde aynı dağılımlıdır:
 $$ \sum_{w \in S_n} q^{\operatorname{maj}(w)} = \sum_{w \in S_n} q^{\operatorname{inv}(w)} = \prod_{k=1}^{n} \bigl(1 + q + \dots + q^{k-1}\bigr) . $$ {#eq:pst-macmahon}
 :::
@@ -62,7 +62,7 @@ Her $n$ için $S_n$ üzerinde $\operatorname{inv}$ ile aynı dağılımlı olan 
 ::: lean def:pst-mahonian
 :::
 
-::: corollary cor:pst-mahonian (Mahonian sayıları)
+::: corollary cor:pst-mahonian (Mahonian sayıları) {lean="none: rests on MacMahon"}
 $\operatorname{maj}$ istatistiği Mahonian'dır. $I(n, k)$, $\operatorname{inv}(w) = k$ olan $w \in S_n$ permütasyonlarının sayısı olsun. O zaman $I(n, k)$ aynı zamanda $\operatorname{maj}(w) = k$ olan $w \in S_n$ permütasyonlarının sayısıdır ve şu eşitlikler vardır:
 $$ I(n, k) = I\bigl(n, \tbinom{n}{2} - k\bigr), \qquad I(n, k) = \sum_{j=0}^{\min(k, n-1)} I(n - 1, k - j) . $$ {#eq:pst-mahonian-rec}
 :::
@@ -114,7 +114,7 @@ for _, x := range w {
 $w = 315426$ üzerinde Foata eşlemesi. Her satır $u$ kelimesini bir sonraki $x$ harfi için bloklara keser, her bloğun son harfini bloğun başına taşır (renkli) ve $x$'i sona ekler. Sonuç olan $534126$ kelimesinin 8 inversiyonu vardır ve $\operatorname{maj}(w) = 8$ olur.
 :::
 
-::: theorem thm:pst-foata (Foata teoremi)
+::: theorem thm:pst-foata (Foata teoremi) {lean="none: a long bijection"}
 @alg:pst-foata algoritmasının $F$ dönüşümü, $S_n$'den $S_n$'ye bir eşlemedir; $\operatorname{inv}(F(w)) = \operatorname{maj}(w)$ olur ve $F(w)$'nin son harfi $w$'ninkiyle aynıdır.
 :::
 

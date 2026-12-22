@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarda sayılar
 source: content/C1-numerical-analysis/01-floating-point/01-flp-numbers.md
-source_hash: "1f1902e8"
+source_hash: "02ad87de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ N1, `float64` sayılarını anlattı (@def:num-float). Diğer biçimler yalnızc
 $\beta \ge 2$ ve $p \ge 1$ tam sayı olsun, $e_{\min} < e_{\max}$ de tam sayılar olsun. $F(\beta, p, e_{\min}, e_{\max})$ kayan noktalı sayı sistemi, şu gerçek sayıların kümesidir:
 $$ x = \pm (d_0 . d_1 d_2 \ldots d_{p - 1})_\beta \cdot \beta^{e} = \pm \Bigl( d_0 + \frac{d_1}{\beta} + \dots + \frac{d_{p - 1}}{\beta^{p - 1}} \Bigr) \beta^{e} , $$ {#eq:flp-system}
 Burada basamaklar $d_i \in \{0, 1, \dots, \beta - 1\}$ ve üs $e_{\min} \le e \le e_{\max}$ koşulunu sağlar. $d_0 \ne 0$ ise sayı normaldir. $d_0 = 0$ ve $e = e_{\min}$ ise sayı alt normaldir. $0$ sayısı sistemin içindedir. $\beta$ tam sayısı tabandır, $p$ ise duyarlıktır.
+:::
+
+::: lean def:flp-system
 :::
 
 Normal bir $x$ sayısı için $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$ olur. $x = \pm M \beta^{e - p + 1}$ yazın; burada $M = (d_0 d_1 \ldots d_{p - 1})_\beta$ bir tam sayıdır. $x$ normalse $\beta^{p - 1} \le M < \beta^{p}$, alt normalse $0 < M < \beta^{p - 1}$ olur. 2 tabanında normal bir sayının baştaki basamağı 1'dir ve saklanmaz.
@@ -47,6 +50,9 @@ Her $[\beta^{e}, \beta^{e + 1})$ aralığında sistemin sayıları $\beta^{e - p
 $x$, $\lvert x \rvert \ge \beta^{e_{\min}}$ olan bir gerçek sayı olsun ve $e$, $\beta^{e} \le \lvert x \rvert < \beta^{e + 1}$ koşulunu sağlayan tam sayı olsun. $x$'in **son basamak birimi** (unit in the last place) $\operatorname{ulp}(x) = \beta^{e - p + 1}$'dir. $\lvert x \rvert < \beta^{e_{\min}}$ için $\operatorname{ulp}(x) = \beta^{e_{\min} - p + 1}$'dir.
 :::
 
+::: lean def:flp-ulp
+:::
+
 Yani $\operatorname{ulp}(x)$, sistemin $x$'e komşu iki sayısı arasındaki boşluktur. Çift duyarlıkta $\operatorname{ulp}(1) = 2^{-52}$ ve $\operatorname{ulp}(10^{16}) = 2$'dir. $2^{53}$'ün üstünde boşluk 1'i aşar ve $2^{53} + 1$ saklanmaz. Normal bir $x$ için $\beta^{-p} \lvert x \rvert < \operatorname{ulp}(x) \le \beta^{1 - p} \lvert x \rvert$ olur: bağıl boşluk $10^{-300}$ civarında da $10^{300}$ civarında da aynıdır ve kayan nokta adı buradan gelir. @fig:flp-spacing içindeki resim boşlukların merdivenini gösterir.
 
 ::: figure fig:flp-spacing {fig=c1-flp-spacing width=0.95}
@@ -56,6 +62,9 @@ Yani $\operatorname{ulp}(x)$, sistemin $x$'e komşu iki sayısı arasındaki bo�
 ::: definition def:flp-unit-roundoff (Birim yuvarlama)
 $F(\beta, p, e_{\min}, e_{\max})$ sisteminin makine epsilonu $\varepsilon_{\mathrm{mach}} = \operatorname{ulp}(1) = \beta^{1 - p}$'dir. Şu sayıya **birim yuvarlama** (unit roundoff) denir:
 $$ u = \frac{1}{2} \beta^{1 - p} = \frac{\varepsilon_{\mathrm{mach}}}{2} . $$ {#eq:flp-u}
+:::
+
+::: lean def:flp-unit-roundoff
 :::
 
 Bu, A2'deki [[machine-epsilon|makine epsilonu]] ile uyumludur (@def:nla-machine-epsilon). Çift duyarlıkta $u = 2^{-53} \approx 1.11 \cdot 10^{-16}$, tek duyarlıkta $u = 2^{-24} \approx 5.96 \cdot 10^{-8}$'dir. Bir biçim yaklaşık $-\log_{10} u$ ondalık basamak tutar: çift duyarlıkta 16, tek duyarlıkta 7. Go'da `math.Nextafter(x, y)`, `x`'ten sonra `y` yönündeki sonraki sayıdır ve boşluğu verir:

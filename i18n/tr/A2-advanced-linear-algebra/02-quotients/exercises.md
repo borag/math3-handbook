@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/02-quotients/exercises.md
-source_hash: "bafb61ff"
+source_hash: "e7829af2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -110,4 +110,7 @@ Mathlib ile Lean içinde `f.quotKerEquivRange`, bir `f` doğrusal dönüşümü 
 1. `V ⧸ LinearMap.ker f`, `LinearMap.range f` ile izomorftur.
 2. İzomorfizma, `v` elemanının sınıfını `f v` elemanına gönderir.
 3. `V` sonlu boyutluysa ve `U` bir alt uzaysa `finrank K (V ⧸ U) + finrank K U = finrank K V` olur.
+:::
+
+::: lean exr:quo-lean-first-iso
 :::

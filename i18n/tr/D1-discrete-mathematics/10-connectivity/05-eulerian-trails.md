@@ -1,7 +1,7 @@
 ---
 title: Euler patikaları ve devreleri
 source: content/D1-discrete-mathematics/10-connectivity/05-eulerian-trails.md
-source_hash: "b9f12300"
+source_hash: "11af3b83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 9, Königsberg'in köprülerinin her birinden tam bir kez geçen bir yü
 
 ::: definition def:eulerian-trail (Euler patikası)
 Bir $G$ çoklu çizgesinde, $G$'nin her ayrıtını tam bir kez kullanan patikaya **Euler patikası** (Eulerian trail) denir. Kapalı bir Euler patikasına **Euler devresi** (Eulerian circuit) denir.
+:::
+
+::: lean def:eulerian-trail
 :::
 
 @sec:graphs-as-models kısmındaki tek-çift argümanı iki olguyu gösterir. $G$'nin bir Euler devresi varsa her köşenin derecesi çift sayıdır. $G$'nin $x$ köşesinden $y \ne x$ köşesine bir Euler patikası varsa $x$ ve $y$'nin dereceleri tek sayıdır ve diğer bütün köşelerin dereceleri çift sayıdır. Teorem, bağlantılı çoklu çizgeler için bu koşulların yeterli olduğunu da söyler.
@@ -49,6 +52,9 @@ Köşeleri sırayla $1, 2, 3, 4$ olan bir kare çizin; 1 ve 2 altta olsun. İki 
 2. $C$'nin kullanılmamış bir ayrıtı olan bir $u$ köşesi olduğu sürece:
 3. $\quad$ $u$'dan, takılıp kalana kadar kullanılmamış ayrıtlar boyunca yürüyün; bu $u$'da olur
 4. $\quad$ bu kapalı patikayı $C$'nin içine $u$'da yerleştirin
+:::
+
+::: lean alg:hierholzer
 :::
 
 ::: figure fig:euler-circuit {fig=d1-euler-circuit width=0.95}

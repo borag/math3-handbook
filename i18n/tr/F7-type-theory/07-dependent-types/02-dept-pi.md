@@ -1,7 +1,7 @@
 ---
 title: "Π-tipleri"
 source: content/F7-type-theory/07-dependent-types/02-dept-pi.md
-source_hash: "8f17b05b"
+source_hash: "842a2883"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bağımlı tiplerde bir tip değişkenler içerebilir. Bu yüzden $\Gamma \vdash
 $\Gamma \vdash A : \mathrm{Type}$ olsun ve $B$, $\Gamma, x : A$ bağlamında bir tip olsun. **Π-tipi** (Π-type) $\Pi x{:}A.B$, her $a : A$ elemanını $B[x := a]$ tipinden bir terime gönderen fonksiyonların tipidir. Oluşum, giriş ve eleme kuralları şunlardır:
 $$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
 Hesaplama kuralı ise β-kuralı $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ olur. $x$ değişkeni $B$ içinde ve $b$ içinde bağlıdır.
+:::
+
+::: lean def:dept-pi
 :::
 
 @fig:dept-pi dört kuralı yan yana koyuyor. $\Pi\mathrm{E}$ kuralında $f\,a$ teriminin tipi yalnızca $a$'nın tipine değil, $a$ argümanının kendisine de bağlıdır. $\mathrm{cons}$ için ve $\mathrm{succ}\,\mathrm{zero}$ argümanı için bu kural şunu verir:
@@ -31,6 +34,9 @@ $x$, $B$ içinde serbest olmayan bir değişken olsun ve $\Pi x{:}A.B$ için $A 
 $x$, $B$ içinde serbest olmadığından $B[x := a]$ yerine koyması $B$'dir. Dolayısıyla $\Pi\mathrm{E}$, $f : A \to B$ ve $a : A$ için $f\,a : B$ sonucunu çıkarır ve bu $\to\mathrm{E}$'dir. $\Pi\mathrm{I}$ kuralı, $\Gamma, x : A \vdash b : B$ yargısından $\lambda x{:}A.b : A \to B$ sonucunu çıkarır ve bu $\to\mathrm{I}$'dir. $\Pi\mathrm{F}$ kuralında $B$ tipi $x$'i kullanmaz. Bu yüzden $\Gamma, x : A \vdash B : \mathrm{Type}$ öncülü ancak ve ancak $\Gamma \vdash B : \mathrm{Type}$ ise sağlanır. Bu, zayıflatmayı ve güçlendirmeyi (kullanılmayan bir bildirimin silinmesi) kullanır. İkisi de bu bölümdeki bütün sistemlerde geçerlidir [@barendregt1992].
 :::
 
+::: lean prop:dept-arrow
+:::
+
 Lean'de `(x : A) → B x` ifadesi $\Pi x{:}A.B$'dir ve `∀ n : Nat, P n` ifadesi `(n : Nat) → P n` ile aynı terimdir (@sec:typ-dependent):
 
 ```lean
@@ -48,6 +54,9 @@ $A$ bir tip olsun ve $P$, $A$ üzerinde bir önerme ailesi olsun, yani $\Gamma, 
 $f : \Pi x{:}A.\,P\,x$ ve $a : A$ için $\Pi\mathrm{E}$ kuralı $f\,a : P\,a$ sonucunu verir ve bu ${\forall}\mathrm{E}$'dir. Yerine koyma yakalamadan kaçınır (@sec:ulc-substitution), bu yüzden terim her zaman yerine konabilir.
 
 ${\forall}\mathrm{I}$ için $b$, $\Gamma, x : A$ bağlamında $P\,x$'in bir ispatı olsun. Açık varsayımları $\Gamma$ içindeki $h : C$ biçiminde ispat değişkenleridir ve $x$, $\Gamma$'nın tamamından sonra gelir. Bu yüzden $x$ hiçbir $C$ içinde serbest değildir: özdeğişken koşulu budur. O zaman $\Pi\mathrm{I}$ kuralı $\lambda x{:}A.b : \Pi x{:}A.\,P\,x$ sonucunu verir. Tersine, $x$ bir $h : C$ açık varsayımında serbestse $x$, $h$'den önce bildirilmiştir ve $\Pi\mathrm{I}$ yalnızca bağlamın son değişkenini bağlar. Bu yüzden kural, özdeğişken koşulunun istediği gibi $x$'i bağlayamaz.
+:::
+
+::: lean prop:dept-forall-rules
 :::
 
 ::: check chk:dept-pi

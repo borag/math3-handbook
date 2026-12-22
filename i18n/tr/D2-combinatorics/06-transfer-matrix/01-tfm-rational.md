@@ -1,7 +1,7 @@
 ---
 title: Rasyonel üreteç fonksiyonlar
 source: content/D2-combinatorics/06-transfer-matrix/01-tfm-rational.md
-source_hash: "10f2c410"
+source_hash: "c9e76238"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $n \ge 0$ tam sayılarından karmaşık sayılara giden bir $f$ fonksiyonu, bir 
 
 $(-1)^n$ ya da bir $\zeta$ birim kökü için $\zeta^n$ gibi periyodik bir fonksiyon, derecesi 0 olan bir yarı polinomdur. Bunların polinomlarla çarpımları, örneğin $n (-1)^n$, ve bu tür çarpımların toplamları da öyledir. Sonraki teorem, bir rasyonel fonksiyonun verebileceği bütün örneklerin bunlar olduğunu söyler.
 
-::: theorem thm:tfm-quasipolynomial (Yarı polinomlar ve birim kökler)
+::: theorem thm:tfm-quasipolynomial (Yarı polinomlar ve birim kökler) {lean="none: partial fractions over roots of unity, long"}
 $A(x) = \sum_n a_n x^n = P(x)/Q(x)$ olsun. Burada $\deg P < \deg Q$ ve $Q$'nun her kökü bir birim köktür. O zaman $a_n$ bir yarı polinomdur. $Q$'nun her $\zeta$ kökü için $\zeta^N = 1$ ise $N$ bir periyottur. Derece, $Q$'nun bir kökünün en büyük katlılığından küçüktür.
 :::
 
@@ -45,7 +45,7 @@ Karşıtı da doğrudur: periyodu $N$ ve derecesi $d$ olan bir yarı polinomun �
 $$ c(n) = [x^n] \frac{1}{(1 - x^{v_1}) (1 - x^{v_2}) \cdots (1 - x^{v_s})} . $$ {#eq:tfm-coins}
 Her $1 - x^{v}$ çarpanının kökleri $\zeta^v = 1$ olan $\zeta$ sayılarıdır. Yani paydanın kökleri birim köklerdir ve @thm:tfm-quasipolynomial gereğince $N = \operatorname{lcm}(v_1, \dots, v_s)$ bir periyottur. 1 sayısı her çarpanın köküdür, bu yüzden katlılığı $s$'dir ve başka hiçbir kökün katlılığı bundan büyük değildir.
 
-::: proposition prop:tfm-coin-problem (Madenî para problemi)
+::: proposition prop:tfm-coin-problem (Madenî para problemi) {lean="none: rests on the quasipolynomial theorem"}
 $v_1, \dots, v_s$ değerli madenî paralarla $n$ tutarının ödenme yollarının sayısı olan $c(n)$, $n$ cinsinden periyodu $\operatorname{lcm}(v_1, \dots, v_s)$ ve derecesi en çok $s - 1$ olan bir yarı polinomdur. Değerlerin en büyük ortak böleni 1 ise
 $$ c(n) = \frac{n^{s-1}}{(s - 1)! \, v_1 v_2 \cdots v_s} + (\text{derecesi en çok şu olan bir yarı polinom: } s - 2) . $$ {#eq:tfm-coin-leading}
 :::

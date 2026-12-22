@@ -1,7 +1,7 @@
 ---
 title: İnterpolasyona dayalı kurallar
 source: content/C1-numerical-analysis/06-quadrature/02-qdr-interpolatory.md
-source_hash: "6169e41b"
+source_hash: "5073933e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Burada düğümler $x_j \in [a, b]$ farklı noktalardır ve ağırlıklar $w_j$ 
 $Q_n(f) = I(f)$ ise $Q_n$ kuralı $f$ için kesindir. $Q_n$ kuralının **kesinlik derecesi** (degree of exactness), $Q_n$'in derecesi en çok $d$ olan her polinom için kesin olduğu en büyük $d$ sayısıdır.
 :::
 
+::: lean def:qdr-degree-exactness
+:::
+
 Doğrusallık nedeniyle, derece ancak ve ancak $Q_n$ kuralı $1, x, \dots, x^{d}$ için kesinse en az $d$'dir. $\frac{b - a}{2}(f(a) + f(b))$ yamuk kuralı $1$ ve $x$ için kesindir ama $x^{2}$ için kesin değildir, bu yüzden derecesi 1'dir. Simpson kuralının derecesi, N1'in gösterdiği gibi 3'tür (@eq:num-simpson-panel). Bir karşı örnek: $[0, 1]$ üzerinde $f(0) + f(1)$ kuralı $f = 1$ için $2$ verir, bu yüzden kesinlik derecesi yoktur.
 
 Düğümler verildiğinde, dereceyi olabildiğince büyük yapan ağırlıklar interpolasyondan gelir. $\ell_j$, düğümlerin Lagrange tabanı polinomları olsun ve $\ell_j(x_i) = \delta_{ij}$ sağlansın. $p = \sum_j f(x_j) \ell_j$ de derecesi en çok $n - 1$ olan interpolasyon polinomu olsun. O zaman
@@ -32,6 +35,9 @@ $n$ farklı düğümlü bir kuralın kesinlik derecesi ancak ve ancak ağırlık
 Derece en az $n - 1$ ise kuralı derecesi $n - 1$ olan $\ell_j$'ye uygulayın: $\int_a^b \ell_j = Q_n(\ell_j) = \sum_i w_i \ell_j(x_i) = w_j$. Tersine, $w_j = \int \ell_j$ olsun ve $q$ polinomunun derecesi en çok $n - 1$ olsun. İki taraf da $q$'yu $n$ düğümde interpole ettiği için $q = \sum_j q(x_j) \ell_j$ olur, dolayısıyla $Q_n(q) = \sum_j q(x_j) \int \ell_j = \int q$.
 :::
 
+::: lean prop:qdr-interpolatory
+:::
+
 İnterpolasyona dayalı bir kuralın hatası, interpolasyon hatasından, yani @thm:itp-error ile verilen sonuçtan çıkar: $f \in C^{n}[a, b]$ ve $\lvert f^{(n)} \rvert \le M_n$ ise şu sınır geçerlidir:
 $$ \lvert E(f) \rvert = \Bigl\lvert \int_a^b (f - p) \Bigr\rvert \le \frac{M_n}{n!} \int_a^b \lvert \ell(x) \rvert \, dx , $$ {#eq:qdr-interpolatory-error}
 Burada $\ell(x) = \prod_j (x - x_j)$, @def:itp-node-polynomial içindeki düğüm polinomudur. @sec:qdr-peano daha keskin sabitler verir.
@@ -40,6 +46,9 @@ Burada $\ell(x) = \prod_j (x - x_j)$, @def:itp-node-polynomial içindeki düğü
 
 ::: definition def:qdr-newton-cotes (Newton-Cotes formülleri)
 $n \ge 1$ ve $h = (b - a)/n$ olsun. $n + 1$ düğümlü kapalı **Newton-Cotes formülü** (Newton-Cotes formula), $a + jh$, $j = 0, \dots, n$ eşit aralıklı düğümlerinin interpolasyona dayalı kuralıdır. $n - 1$ düğümlü açık Newton-Cotes formülü ise $a + jh$, $j = 1, \dots, n - 1$ iç düğümlerinin interpolasyona dayalı kuralıdır.
+:::
+
+::: lean def:qdr-newton-cotes
 :::
 
 $x = a + th$ değişken değiştirmesiyle kapalı kuralın ağırlıklarının $h \alpha_j$ olduğu görülür. Buradaki $\alpha_j$ sayıları yalnızca $n$'ye bağlıdır. Bunlar $k = 0, \dots, n$ için $\sum_{j = 0}^{n} \alpha_j \, j^{k} = n^{k + 1}/(k + 1)$ moment denklemlerini sağlar. Aşağıdaki Go fonksiyonu bu denklemleri `math/big` ile kesin rasyonel aritmetikte kurar ve yok etme ile çözer, böylece ağırlıklar kesir olarak çıkar:

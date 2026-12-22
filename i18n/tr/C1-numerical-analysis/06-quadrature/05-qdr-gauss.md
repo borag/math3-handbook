@@ -1,7 +1,7 @@
 ---
 title: Gauss kuadratürü
 source: content/C1-numerical-analysis/06-quadrature/05-qdr-gauss.md
-source_hash: "912b3a31"
+source_hash: "c620d62e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $\omega \ge 0$, $[a, b]$ üzerinde $\int_a^b \omega > 0$ olan bir ağırlık fon
 $\omega$ ağırlığı için $n$ düğümlü Gauss kuralı, düğümleri $x_1, \dots, x_n$, $p_n$'nin kökleri olan interpolasyona dayalı kuraldır (@prop:qdr-interpolatory). Gauss kurallarıyla integral almaya **Gauss kuadratürü** (Gaussian quadrature) denir. $[-1, 1]$ üzerinde $\omega = 1$ için, yani $p_n$ Legendre polinomu $P_n$'nin bir katı olduğunda, buna Gauss-Legendre kuadratürü denir.
 :::
 
+::: lean def:qdr-gauss
+:::
+
 ::: theorem thm:qdr-gauss-exact (Gauss kurallarının kesinliği)
 $n$ düğümlü Gauss kuralı, derecesi en çok $2n - 1$ olan her polinom için kesindir.
 :::
 
 ::: proof
 $\deg q \le 2n - 1$ olsun. $p_n$'ye bölün: $q = s \, p_n + r$, burada $\deg s \le n - 1$ ve $\deg r \le n - 1$. O zaman $\int \omega s p_n = \langle s, p_n \rangle = 0$ olur, çünkü $p_n$ daha düşük dereceli bütün polinomlara ortogonaldir. Böylece $I(q) = I(r)$ bulunur. Düğümlerde $p_n(x_j) = 0$ olduğundan $Q_n(q) = Q_n(r)$ olur. Kural $n$ düğümlü, interpolasyona dayalı bir kuraldır, bu yüzden $r$ için kesindir ve $Q_n(q) = Q_n(r) = I(r) = I(q)$ olur.
+:::
+
+::: lean thm:qdr-gauss-exact
 :::
 
 $n$ düğümlü hiçbir kural derecesi $2n$ olan bütün polinomlar için kesin değildir: kuralı $\prod_j (x - x_j)^{2}$ üzerine uygulayın; bu, @exr:qdr-no-degree-2n alıştırmasında yapılır. Yani Gauss kurallarının derecesi mümkün olan en yüksek derecedir.
@@ -32,6 +38,9 @@ Bir Gauss kuralının ağırlıkları pozitiftir ve $\sum_j w_j = \int_a^b \omeg
 
 ::: proof
 $\ell_j^{2}$ polinomunun derecesi $2n - 2$'dir, bu yüzden kural onun için kesindir: $\int \omega \ell_j^{2} = \sum_i w_i \ell_j(x_i)^{2} = w_j$. Sol taraf pozitiftir, çünkü $\ell_j^{2} \ge 0$ ve hiçbir aralıkta sıfır değildir. Toplam, kuralın $f = 1$ üzerine uygulanmasıdır.
+:::
+
+::: lean prop:qdr-gauss-weights-positive
 :::
 
 Böylece $\sum_j \lvert w_j \rvert = \int \omega$ olur ve kural, @sec:qdr-interpolatory içindeki Newton-Cotes kurallarının aksine, $f$ değerlerindeki hataları hiçbir zaman büyütmez. $n = 3$ için Gauss-Legendre düğümleri $0, \pm \sqrt{3/5}$ ve ağırlıkları $\frac{8}{9}, \frac{5}{9}, \frac{5}{9}$'dur. $\int_{-1}^{1} e^{x}$ için $n = 2$ ve $3$ olan kuralların hataları $7.7 \cdot 10^{-3}$ ve $6.5 \cdot 10^{-5}$'tir. Üç değerli Simpson kuralının hatası ise $1.2 \cdot 10^{-2}$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Tümevarımsal aileler ve yapılar"
 source: content/F7-type-theory/08-inductive-types/06-indt-families.md
-source_hash: "fb47f9eb"
+source_hash: "0a65f41d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir vektör uzunluğunu tipinde taşır: `Vec α 3`, uzunluğu 3 olan listelerin
 
 ::: definition def:indt-family (Tümevarımsal aile)
 Kurucuları, kurucudan kurucuya farklı olabilen $\vec{e}$ indis terimleri için $T\,\vec{p}\,\vec{e}$ döndüren bir `inductive T (p⃗ : P⃗) : (ı⃗ : I⃗) → Sort u` bildirimine **tümevarımsal aile** (inductive family) denir. $\vec{p}$ parametreleri her kurucuda ve her özyinelemeli argümanda aynıdır. $\vec{\imath}$ indisleri orada herhangi bir değer alabilir ve $T$ onların içinde yer almaz.
+:::
+
+::: lean def:indt-family
 :::
 
 Bir parametre bütün bildirim boyunca sabittir, bir indis ise kurucuların kurduğu şeyin parçasıdır: `Vec α n` içinde `α` bir parametre, `n` bir indistir. @def:indt-positive indislere zaten izin verir ve @def:indt-recursor tarifi iki yerde değişir. Motif indisleri de alır: $\mathrm{motive} : (\vec{\imath} : \vec{I}) \to T\,\vec{p}\,\vec{\imath} \to \mathrm{Sort}\,v$. Her durum ise kurucunun verdiği indislerle birlikte $\mathrm{motive}\,\vec{e}\,(c\,\vec{a})$ ile biter. `Vec` için `cons` durumu, hem programda hem de `#check @Vec.rec` çıktısında `(a : α) → {n : Nat} → (v : Vec α n) → motive n v → motive (n + 1) (Vec.cons a v)` biçimindedir. @fig:indt-families aileyi çiziyor.
@@ -53,6 +56,9 @@ motif $\lambda s.\,A_j[a_i := \mathrm{proj}_i\,s]$ olsun. O zaman tanımın bir 
 
 ::: proof
 $j$ üzerinde tümevarımla. $\lambda \vec{a}.\,a_j$ durumunun tipi $(\vec{a} : \vec{A}) \to A_j$'dir ve özyineleyici $(\vec{a} : \vec{A}) \to A_j[a_i := \mathrm{proj}_i\,(\mathrm{mk}\,\vec{a})]$ ister. $i < j$ için önceki adım $\mathrm{proj}_i\,(\mathrm{mk}\,\vec{a}) \to_\iota a_i$ verir, bu yüzden iki tip tanımsal olarak eşittir ve $\mathrm{proj}_j$ belirtilen tiptedir. Onun ι-adımı $S.\mathrm{rec}\,(\lambda \vec{a}.\,a_j)\,(\mathrm{mk}\,\vec{a}) \to (\lambda \vec{a}.\,a_j)\,\vec{a} \to_\beta a_j$ olur. Son iddia için, $\lambda s.\,\mathrm{mk}\,(\mathrm{proj}_1\,s) \cdots (\mathrm{proj}_m\,s) = s$ motifiyle önermeler içine giden özyineleyiciyi kullanın. $s = \mathrm{mk}\,\vec{a}$ noktasında sol taraf ι-adımlarıyla $\mathrm{mk}\,\vec{a}$ ifadesine indirgenir, bu yüzden bu durum yansıma ile $\mathrm{mk}\,\vec{a} = \mathrm{mk}\,\vec{a}$ eşitliğinin bir ispatıdır.
+:::
+
+::: lean prop:indt-projection
 :::
 
 F4'teki yapılar ([[structure-type|yapı tipleri]]) bu tiplerdir. Lean izdüşümleri ilkel yapar: `#print Point.x` çıktısı `fun self => self.1` gösterir ve çekirdek, yukarıdaki ι-adımının yaptığı gibi `(Point.mk x y).1` ifadesini `x`'e indirger. @prop:indt-projection önermesinin son iddiası Lean'de tanım gereği geçerlidir. Bu kurala yapılar için η denir:

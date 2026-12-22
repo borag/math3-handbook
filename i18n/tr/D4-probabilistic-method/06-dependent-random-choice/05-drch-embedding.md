@@ -1,14 +1,14 @@
 ---
 title: "İki parçalı çizgeleri gömme"
 source: content/D4-probabilistic-method/06-dependent-random-choice/05-drch-embedding.md
-source_hash: "7f456db8"
+source_hash: "0cbccaa4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım, seyrek iki parçalı bir çizgenin bir kopyasını @thm:drch-lemma teoreminin $U$ kümesinin yardımıyla bulur. Dönüşüm açgözlüdür: $H$'nin bir parçası $U$'nun içine herhangi bir biçimde gider, öteki parçası da birer birer, ortak komşulukların içine gider.
 
-::: lemma lem:drch-embedding (Zengin bir kümenin içine gömme)
+::: lemma lem:drch-embedding (Zengin bir kümenin içine gömme) {lean="none: a greedy embedding of a bipartite graph; the proof is long"}
 $H$, $\lvert A \rvert = a$ ve $\lvert B \rvert = b$ olan $A$ ve $B$ parçalarıyla [[bipartite-graph|iki parçalı bir çizge]] olsun ve $r \ge 1$ olsun. $B$'nin her köşesinin en çok $r$ komşusu olduğunu varsayalım. $G$, $\lvert U \rvert \ge \max(a, r)$ olan ve herhangi $r$ köşesinin en az $a + b$ ortak komşusu olan bir $U$ köşe kümesi bulunan bir çizge olsun. O zaman $G$, $H$'yi içerir.
 :::
 

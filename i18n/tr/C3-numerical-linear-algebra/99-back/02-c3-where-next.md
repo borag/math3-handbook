@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/C3-numerical-linear-algebra/99-back/02-c3-where-next.md
-source_hash: "914e4068"
+source_hash: "21b8c25f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir veri tablosu bir matristir ve C5'in yöntemleri, bu kitabın ayrışımları
 
 ## C6 Sinyal İşleme
 
-Bir filtre, yapısı olan bir matristir: bir Toeplitz matrisi ya da hızlı Fourier dönüşümünün köşegenleştirdiği bir dolaşımlı matris. C6 bu yapıları kullanarak bir filtreyi $O(n \log n)$ işlemle uygular. Filtre tasarlamak ve gürültüyü gidermek için Bölüm 4 ve 5'teki en küçük kareleri ve tekil değer ayrışımını kullanır. Dönüm noktası olan, seyrek bir vektörün $\ell_1$ minimizasyonuyla kesin olarak geri elde edilmesi, satırlardan çok daha fazla sütunu olan bir matrisin tekil değerlerini ve Bölüm 5'in sınırlarını gerektirir. C6 dördüncü yılın kitabıdır ve bu kitabın yanında N8 Fourier Analizi de gerekir.
+Bir filtre, yapısı olan bir matristir: bir Toeplitz matrisi ya da hızlı Fourier dönüşümünün köşegenleştirdiği bir dolaşımlı matris. C6 bu yapıları kullanarak bir filtreyi $O(n \log n)$ işlemle uygular. Filtre tasarlamak ve gürültüyü gidermek için Bölüm 4 ve 5'teki en küçük kareleri ve tekil değer ayrışımını kullanır. Dönüm noktası olan, seyrek bir vektörün $\ell_1$ minimizasyonuyla kesin olarak geri elde edilmesi, satırlardan çok daha fazla sütunu olan bir matrisin tekil değerlerini ve Bölüm 5'in sınırlarını gerektirir. C6 dördüncü yılın kitabıdır ve bu kitabın yanında N8 Fourier Analizi, P1 Olasılık ve C4 Optimizasyon da gerekir.
 
 ## C26 Rastgele Sayısal Doğrusal Cebir
 

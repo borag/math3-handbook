@@ -1,7 +1,7 @@
 ---
 title: Minimal polinom
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/03-minp-minimal-polynomial.md
-source_hash: "b5560f78"
+source_hash: "a4b97bd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ $m$, $T$'yi sıfırlayan sıfırdan farklı polinomlar arasında derecesi en kü
 $p = qm$ ise $p(T) = q(T) m(T) = 0$ olur. Tersine, $p(T) = 0$ olsun ve bölelim: $\deg r < \deg m$ olmak üzere $p = qm + r$. O zaman $r(T) = p(T) - q(T) m(T) = 0$ olur, yani $r$ de $T$'yi sıfırlar. $m$'nin seçiminden $r = 0$ bulunur. $T$'yi sıfırlayan, aynı dereceden ikinci bir monik $m'$ polinomu varsa $m \mid m'$ olur ve $m \mid m'$ koşulunu sağlayan, aynı dereceden iki monik polinom eşittir.
 :::
 
+::: lean lem:minp-killing
+:::
+
 ::: definition def:minp-minimal-polynomial (Minimal polinom)
 $T$'nin **minimal polinom**u (minimal polynomial) $m_T$, $m_T(T) = 0$ olan, derecesi en küçük monik polinomdur. Bir kare $A$ matrisinin $m_A$ minimal polinomu da aynı biçimde tanımlanır.
+:::
+
+::: lean def:minp-minimal-polynomial
 :::
 
 Benzer matrislerin minimal polinomu aynıdır, çünkü $p(S^{-1} A S) = S^{-1} p(A) S$ olur. Böylece $m_T$, $T$'nin herhangi bir tabandaki matrisinin minimal polinomudur. $V \neq \{0\}$ olduğundan $I \neq 0$ olur ve $m_T$'nin derecesi en az $1$'dir.
@@ -48,6 +54,9 @@ Teorem, özdeğerleri determinant kullanmadan verir. Karakteristik polinomun da 
 
 ::: definition def:minp-nilpotent (Nilpotent operatör)
 Bir $k \geq 1$ için $N^k = 0$ ise $N$ operatörüne **nilpotent operatör** (nilpotent operator) denir.
+:::
+
+::: lean def:minp-nilpotent
 :::
 
 $N^k = 0$ ise $m_N$, $x^k$'yı böler, dolayısıyla bir $j \leq k$ için $m_N = x^j$ olur. @thm:minp-minimal-polynomial içindeki 2. madde gereğince $N$'nin tek özdeğeri $0$'dır. Sonraki kısım $j \leq n$ olduğunu gösterir, yani boyutu $n$ olan bir uzayda her nilpotent $N$ için $N^n = 0$ olur. @ex:minp-nilpotent-shift içindeki kaydırma ve türev, $j = n$ olan nilpotent operatörlerdir.

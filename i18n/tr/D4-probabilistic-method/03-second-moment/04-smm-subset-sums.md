@@ -1,7 +1,7 @@
 ---
 title: "Farklı alt küme toplamları"
 source: content/D4-probabilistic-method/03-second-moment/04-smm-subset-sums.md
-source_hash: "4afe0455"
+source_hash: "8c0634fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $k$ pozitif tam sayıdan oluşan bir $\{x_1, \dots, x_k\}$ kümesinin $2^k$ alt 
 
 İlk sınır saymadan gelir. $[n]$ içindeki bir kümenin $2^k$ toplamının hepsi $\{0, 1, \dots, kn\}$ içindedir ve bunlar farklıdır, dolayısıyla $2^k \le kn + 1$. Böylece $n \ge (2^k - 1)/k$ olur ve logaritma almak $k \le \log_2 n + \log_2 \log_2 n + O(1)$ verir. Ama toplamların çoğu ortaya yakındır. Rastgele bir alt kümenin toplamının beklenen değeri $\frac12 \sum x_i$'dir, standart sapması ise $nk$ değil, $n \sqrt{k}$ mertebesindedir. Chebyshev eşitsizliği bunu kesinleştirir.
 
-::: theorem thm:smm-subset-sums (Erdős ve Moser)
+::: theorem thm:smm-subset-sums (Erdős ve Moser) {lean="none: a second moment bound with real estimates; the proof is long"}
 $\{x_1, \dots, x_k\} \subseteq [n]$ kümesinin alt küme toplamları farklıysa
 $$ n \ge \frac{2^{k + 1} - 3}{3 \sqrt{3k}} . $$ {#eq:smm-subset-bound}
 Dolayısıyla $k \le \log_2 n + \frac12 \log_2 \log_2 n + O(1)$ olur.

@@ -1,7 +1,7 @@
 ---
 title: Matris-ağaç teoremi
 source: content/D1-discrete-mathematics/11-trees/07-matrix-tree-theorem.md
-source_hash: "53bb509e"
+source_hash: "ad15eac9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cayley formülü tam çizgenin kapsayan ağaçlarını sayar. Başka çizgeler i
 
 Bu kısım A1'deki determinantları kullanır. $G$, köşeleri $1, \dots, n$ olan bir çizge olsun. Onun [[graph-laplacian|Laplace matrisi]] $L = D - A$ matrisidir. Burada $A$ [[adjacency-matrix|komşuluk matrisi]] ve $D$ derecelerden oluşan köşegen matristir. Yani $L_{vv} = \deg v$, $u$ ile $v$ komşu olduğunda $L_{uv} = -1$ ve diğer durumlarda $L_{uv} = 0$ olur. $L$'nin her satırının toplamı 0'dır, bu yüzden $\det L = 0$ olur. Ağaçların sayısı daha küçük bir [[determinant]] içindedir.
 
-::: theorem thm:tree-matrix-tree (Matris-ağaç teoremi)
+::: theorem thm:tree-matrix-tree (Matris-ağaç teoremi) {lean="none: the matrix-tree theorem is not in Mathlib; Mathlib has the Laplacian `SimpleGraph.lapMatrix`, but not the Cauchy-Binet formula"}
 $G$, köşeleri $1, \dots, n$ olan ve Laplace matrisi $L$ olan bir çizge olsun. $L_v$, $L$'den $v$ köşesinin satırı ve sütunu silindiğinde kalan matris olsun. O zaman her $v$ köşesi için $\tau(G) = \det L_v$ olur.
 :::
 

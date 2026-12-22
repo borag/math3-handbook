@@ -1,7 +1,7 @@
 ---
 title: "Sol ve sağ Kan genişlemeleri"
 source: content/F6-category-theory/11-kan-extensions/02-kan-definition.md
-source_hash: "c2575e6e"
+source_hash: "f02a0989"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ $$ \alpha = \beta K \circ \eta . $$ {#eq:kan-left}
 $L$ yerine $\operatorname{Lan}_K F$ yazarız ve $\eta$'ya birim deriz.
 :::
 
+::: lean def:kan-left
+:::
+
 ::: definition def:kan-right (Sağ Kan genişlemesi)
 $F$'nin $K$ boyunca bir **sağ Kan genişlemesi** (right Kan extension), bir $\varepsilon \colon R \circ K \Rightarrow F$ doğal dönüşümü ile birlikte bir $R \colon \mathcal{D} \to \mathcal{E}$ funktörüdür; öyle ki her $S \colon \mathcal{D} \to \mathcal{E}$ funktörü ve her $\alpha \colon S \circ K \Rightarrow F$ için $\alpha = \varepsilon \circ \beta K$ olan tek bir $\beta \colon S \Rightarrow R$ vardır. $R$ yerine $\operatorname{Ran}_K F$ yazarız ve $\varepsilon$'a kobirim deriz.
+:::
+
+::: lean def:kan-right
 :::
 
 @fig:kan-left içindeki resim, bir sol Kan genişlemesinin üçgenini ve $\mathcal{D}$'nin, birim olmayan tek bir $0 \to 1$ morfizması bulunan $\mathsf{2}$ kategorisi olduğu bir örneği çizer.
@@ -48,6 +54,9 @@ Dual olarak, her $F$'nin $K$ boyunca bir sağ Kan genişlemesi varsa, $\varepsil
 
 ::: proof
 Bir $\alpha \colon F \Rightarrow K^\ast S$ dönüşümü için, $K^\ast \beta \circ \eta_F = \alpha$ olan bir $\beta \colon \operatorname{Lan}_K F \Rightarrow S$ dönüşümü tam olarak @eq:kan-left içindeki $\beta$'dır. Demek ki $(\operatorname{Lan}_K F, \eta_F)$, $F$'den $K^\ast$'a bir evrensel oktur (@def:adj-universal-arrow) ve @thm:adj-universal-arrows funktörü ve eşlenikliği verir. Sağ Kan genişlemeleri üzerine olan ifade dual ifadedir.
+:::
+
+::: lean thm:kan-adjoint
 :::
 
 Tersine, bir eşlenikliğin birimi bir evrensel oktur. Demek ki $K^\ast$'ın birimi $\eta$ olan bir $L$ sol eşleniği varsa, her $(L(F), \eta_F)$, $F$'nin $K$ boyunca bir sol Kan genişlemesidir.

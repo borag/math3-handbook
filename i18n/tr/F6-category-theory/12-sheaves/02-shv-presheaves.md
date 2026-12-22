@@ -1,7 +1,7 @@
 ---
 title: "Bir uzay üzerinde ön demetler"
 source: content/F6-category-theory/12-sheaves/02-shv-presheaves.md
-source_hash: "3a488313"
+source_hash: "9a31db70"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir uzayın açık kümeleri kapsama ile sıralanır ve bir sıralama bir katego
 
 ::: definition def:shv-open-sets (Açık kümeler kategorisi)
 $X$ bir [[topological-space|topolojik uzay]] olsun. Nesneleri $X$'in açık kümeleri olan, $U \subseteq V$ olduğunda tek bir $U \to V$ morfizması bulunan ve öbür durumlarda hiç morfizması bulunmayan $\mathsf{Open}(X)$ kategorisine **açık kümeler kategorisi** (category of open sets) denir.
+:::
+
+::: lean def:shv-open-sets
 :::
 
 Bileşke, kapsamanın geçişkenliğidir ve $U$'nun birim morfizması $U \subseteq U$'dur. Boş küme bir başlangıç nesnesi, $X$ ise bir son nesnedir. İki açık küme $U$ ve $V$'nin çarpımı $U \cap V$, koçarpımı $U \cup V$'dir, çünkü bir açık küme ancak ve ancak $U \cap V$'nin içinde ise ikisinin de içindedir ve ancak ve ancak $U \cup V$'yi içeriyorsa ikisini de içerir.
@@ -34,6 +37,9 @@ Span uzayı ve açık kümeler kategorisi. Solda: açık kümeleri $\varnothing$
 
 ::: definition def:shv-presheaf (Bir uzay üzerinde ön demet)
 Bir $X$ uzayı üzerindeki bir ön demet, $\mathsf{Open}(X)$ üzerindeki bir [[presheaf|ön demet]]tir (@def:yon-presheaf), yani bir $F \colon \mathsf{Open}(X)^{\mathrm{op}} \to \mathsf{Set}$ funktörüdür. Bir $s \in F(U)$ elemanına, $F$ için $U$ üzerinde bir **ön demetin kesiti** (section of a presheaf), $F(X)$'in bir elemanına ise global kesit denir. $V \subseteq U$ açık kümeleri için $F(U) \to F(V)$ dönüşümüne **kısıtlama dönüşümü** (restriction map) denir ve $s \mapsto s|_V$ diye yazılır. Ön demetlerin bir $\varphi \colon F \to G$ morfizması bir doğal dönüşümdür. $X$ üzerindeki ön demetler $\mathsf{PSh}(X)$ kategorisini oluşturur.
+:::
+
+::: lean def:shv-presheaf
 :::
 
 $\mathsf{Open}(X)$ içinde iki nesne arasında en çok bir morfizma olduğundan, funktör aksiyomları yalnızca şunu söyler:

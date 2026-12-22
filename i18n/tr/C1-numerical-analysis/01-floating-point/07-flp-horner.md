@@ -1,7 +1,7 @@
 ---
 title: Bir polinomun değerini hesaplamak
 source: content/C1-numerical-analysis/01-floating-point/07-flp-horner.md
-source_hash: "58e6da6d"
+source_hash: "dc30dcb5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ p(x) = a_0 + x \Bigl( a_1 + x \bigl( a_2 + \dots + x (a_{n - 1} + x a_n) \cdo
 **Horner algoritması** (Horner's method), $p(x) = \sum_{i = 0}^{n} a_i x^{i}$ değerini
 $$ q_n = a_n , \qquad q_i = x \, q_{i + 1} + a_i \quad (i = n - 1, \dots, 0) , $$ {#eq:flp-horner}
 yinelemesiyle hesaplar ve $q_0 = p(x)$ değerini verir.
+:::
+
+::: lean def:flp-horner
 :::
 
 Bu algoritma $n$ çarpma ve $n$ toplama ister. Terimlerin toplamını $x^{i}$ kuvvetlerini adım adım üreterek hesaplamak ise $2n$ çarpma ister. A. Ostrowski 1954'te $n \le 4$ için, V. Pan 1966'da her $n$ için şunu ispatladı: toplama ve çarpmayla çalışan hiçbir yöntem her polinomun değerini $n$'den az çarpmayla hesaplayamaz [@knuth1997, Kısım 4.6.4].
@@ -42,6 +45,9 @@ $$ \lvert \hat{q}_0 - p(x) \rvert \le \gamma_{2n} \sum_{i = 0}^{n} \lvert a_i \r
 Her adımda iki yuvarlama yapılır: $\hat{q}_i = \bigl( x \hat{q}_{i + 1} (1 + \epsilon_i) + a_i \bigr)(1 + \delta_i)$, burada $\lvert \epsilon_i \rvert, \lvert \delta_i \rvert \le u$ ve $\hat{q}_n = a_n$. Yinelemeyi $i = n - 1$'den $0$'a kadar açın:
 $$ \hat{q}_0 = \sum_{i = 0}^{n - 1} a_i x^{i} (1 + \delta_i) \prod_{j = 0}^{i - 1} (1 + \epsilon_j)(1 + \delta_j) + a_n x^{n} \prod_{j = 0}^{n - 1} (1 + \epsilon_j)(1 + \delta_j) . $$
 $i < n$ için $a_i$ katsayısı $2i + 1 \le 2n - 1$ çarpan taşır, $a_n$ ise $2n$ çarpan taşır. @lem:nla-gamma gereğince her çarpım, $\lvert \theta_i \rvert \le \gamma_{2n}$ olmak üzere $1 + \theta_i$ biçimindedir. İleri sınır, üçgen eşitsizliğinden çıkar.
+:::
+
+::: lean thm:flp-horner-backward
 :::
 
 Demek ki hesaplanan değer, katsayıları en fazla $\gamma_{2n}$ kadar değiştirilmiş bir polinom için kesindir. Birleşik çarpma-toplama kullanılırsa bu sınır $\gamma_n$ olur. Katsayılardaki bağıl değişimler altında $p(x)$'in koşul sayısı

@@ -1,7 +1,7 @@
 ---
 title: Ağaçlar ve ormanlar
 source: content/D1-discrete-mathematics/11-trees/01-trees-forests.md
-source_hash: "fc50ae32"
+source_hash: "16b8f6f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Ağaç, bir arada duran ve bir arada durmak için gerekenden fazlasını taşım
 Döngüsü olmayan bağlantılı bir çizgeye **ağaç** (tree) denir.
 :::
 
+::: lean def:tree
+:::
+
 ::: definition def:forest (Orman)
 Döngüsü olmayan bir çizgeye **orman** (forest) denir. Döngüsü olmayan bir çizgeye [döngüsüz]{.idx} çizge de denir.
+:::
+
+::: lean def:forest
 :::
 
 Bir ormanın her bileşeni döngüsü olmayan bağlantılı bir çizgedir, yani bir ağaçtır. Bir orman, ortak köşesi olmayan ağaçların birleşimidir. $P_n$ yolu ve $K_{1,n-1}$ yıldızı ağaçtır. $C_n$ döngüsü ağaç değildir, $n \ge 3$ için $K_n$ de değildir. Tek köşeli çizge bir ağaçtır. Köşesi olmayan çizge ise ağaç değildir, çünkü hiç bileşeni yoktur ve ona bağlantılı demeyiz.
@@ -34,6 +40,9 @@ Bölüm 10'dan iki olgu kullanıyoruz. Bir ayrıt, ancak ve ancak köprü ise hi
 $G$ bir orman olsun. $m$ üzerinden tümevarım kullanırız. $m = 0$ için her köşe bir bileşendir ve $c = n$ olur. $m \ge 1$ için bir $e$ ayrıtı alalım. Bu ayrıt hiçbir döngü üzerinde değildir, yani bir köprüdür. $G - e$, $m - 1$ ayrıtlı ve $c + 1$ bileşenli bir ormandır. Tümevarım gereğince $m - 1 = n - (c + 1)$ olur, dolayısıyla $m = n - c$.
 
 $G$ bir döngü içersin ve $e$ bu döngünün bir ayrıtı olsun. O zaman $e$ köprü değildir, bu yüzden $G - e$ çizgesinin $n$ köşesi, $m - 1$ ayrıtı ve $c$ bileşeni vardır. @prop:conn-edges-components gereğince $c \ge n - (m - 1)$ olur, yani $m \ge n - c + 1$.
+:::
+
+::: lean prop:tree-forest-edges
 :::
 
 Ağaç, bağlantılı bir ormandır. Bu yüzden $n$ köşeli bir ağacın tam olarak $n - 1$ ayrıtı vardır. 20 köşe üzerinde 3 ağaçtan oluşan bir ormanın, ağaçların biçimi ne olursa olsun, 17 ayrıtı vardır.

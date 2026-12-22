@@ -1,7 +1,7 @@
 ---
 title: Cisim üzerinde kuadratik formlar
 source: content/A2-advanced-linear-algebra/10-forms/03-form-quadratic.md
-source_hash: "528586ed"
+source_hash: "89672c3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ ile $Q \mapsto B$ dönüşümü, $V$ üzerindeki simetrik çift doğrusal formla
 
 ::: proof
 $B$ simetrik olmak üzere $Q(v) = B(v, v)$ ise $Q(u + v) - Q(u) - Q(v) = B(u, v) + B(v, u) = 2B(u, v)$ olur, dolayısıyla @eq:form-polarization yeniden $B$'yi verir. Tersine, $Q$ bir kuadratik form ve $B = \frac12B_Q$ olsun. O zaman $B$ çift doğrusal ve simetriktir, ayrıca $B(v, v) = \frac12(Q(2v) - 2Q(v)) = \frac12(4Q(v) - 2Q(v)) = Q(v)$ olur.
+:::
+
+::: lean thm:form-polarization
 :::
 
 Matrislerde $\sum_{i \le j} c_{ij}x_ix_j$ polinomu, köşegen elemanları $c_{ii}$ ve köşegen dışındaki elemanları $c_{ij}/2$ olan simetrik matrise karşılık gelir. Böylece $x_1^2 + 6x_1x_2 + 5x_2^2$ polinomunun matrisi $\begin{pmatrix} 1 & 3 \\ 3 & 5 \end{pmatrix}$ olur. İki kuadratik form ancak ve ancak matrisleri kongrüent ise denktir ve @thm:form-orthogonal-basis her kuadratik formun bir [köşegen forma]{.idx} denk olduğunu söyler: $d_1x_1^2 + \dots + d_nx_n^2$. Gerçek durumda bu, Lagrange'ın yöntemiydi: her seferinde bir değişken alarak kareye tamamlamak.

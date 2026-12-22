@@ -1,7 +1,7 @@
 ---
 title: "Beklenen değer eşiği"
 source: content/D4-probabilistic-method/12-thresholds/02-kkc-expectation.md
-source_hash: "8de7eefe"
+source_hash: "edfe477c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ $K_n$'nin mükemmel eşlemelerinin iki eşiğinin $n$ ile çarpımı, $n$'ye gö
 
 Bir sonraki örnek, $p_c / q$ oranının $\ln \ell$ gibi büyüyebileceğini gösterir. Demek ki @sec:kkc-park-pham kısmının teoremindeki logaritmik çarpan kaldırılamaz.
 
-::: proposition prop:kkc-log-gap (Bir ızgaranın satırları)
+::: proposition prop:kkc-log-gap (Bir ızgaranın satırları) {lean="none: real estimates of `q` and `p_c` for the grid; the proof is long"}
 $n \ge 2$, $X = [n] \times [n]$ olsun ve $\mathcal{F}_n$, $X$'in her $\{i\} \times [n]$ satırıyla kesişen alt kümelerinin yukarı kümesi olsun. O zaman $\ell(\mathcal{F}_n) = n$ ve
 $$ \frac{1}{2n} \le q(\mathcal{F}_n) < \frac{1}{n} , \qquad \frac{L}{n + L} \le p_c(\mathcal{F}_n) \le \frac{\ln (2n / \ln 2)}{n} , \qquad L = \ln \frac{n}{\ln 2} . $$
 olur. Özel olarak $p_c(\mathcal{F}_n) / q(\mathcal{F}_n) > n L / (n + L)$'dir ve bu, $\ln n$ gibi büyür.

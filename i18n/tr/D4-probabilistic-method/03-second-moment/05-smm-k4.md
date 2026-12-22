@@ -1,7 +1,7 @@
 ---
 title: "K_4'ün eşiği"
 source: content/D4-probabilistic-method/03-second-moment/05-smm-k4.md
-source_hash: "1a938fe5"
+source_hash: "eb799cdb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Beklenen değer $n^4 p^6 = (p \, n^{2/3})^6$ mertebesindedir. Dolayısıyla $p \
 
 ## Teorem
 
-::: theorem thm:smm-k4-threshold ($K_4$'ün eşiği)
+::: theorem thm:smm-k4-threshold ($K_4$'ün eşiği) {lean="none: needs copies of `K_4` in `G(n, p)` and their variance; the proof is long"}
 $X$, $p = p(n)$ olmak üzere $G(n, p)$ içindeki $K_4$ kopyalarının sayısı olsun.
 
 1. $p \, n^{2/3} \to 0$ ise yüksek olasılıkla $X = 0$ olur.

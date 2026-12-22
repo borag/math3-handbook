@@ -1,7 +1,7 @@
 ---
 title: Ötesinde ne var
 source: content/D1-discrete-mathematics/16-asymptotics/07-what-lies-beyond.md
-source_hash: "e6fc43b6"
+source_hash: "a484c8a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Karşılaştırmayla sıralayan bir algoritma, girdisi hakkında yalnızca “$a
 
 ::: definition def:asy-decision-tree (Karar ağacı)
 $n$ elemanı sıralamak için bir **karar ağacı** (decision tree), çocukları olan her köşesinin “$a_i \le a_j$ mi?” sorusunu taşıdığı bir ikili ağaçtır. Evet cevabına sol çocuk, hayır cevabına sağ çocuk karşılık gelir. Her yaprak, $0, \dots, n - 1$ konumlarının bir permütasyonunu, yani algoritmanın çıktı olarak verdiği sırayı taşır.
+:::
+
+::: lean def:asy-decision-tree
 :::
 
 Algoritmanın bir girdi üzerindeki çalışması, cevapların seçtiği, kökten bir yaprağa giden yoldur. Bu girdideki karşılaştırma sayısı, yolun uzunluğudur. Bu yüzden en kötü durumdaki karşılaştırma sayısı, ağacın yüksekliğidir. @fig:decision-tree, $n = 3$ için eklemeli sıralamanın ağacını gösteriyor.

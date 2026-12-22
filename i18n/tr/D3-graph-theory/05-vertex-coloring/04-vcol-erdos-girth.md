@@ -1,14 +1,14 @@
 ---
 title: Büyük çevre ve büyük kromatik sayı
 source: content/D3-graph-theory/05-vertex-coloring/04-vcol-erdos-girth.md
-source_hash: "f01c4f01"
+source_hash: "ffe45321"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Çevresi büyük olan bir çizge, her köşenin yakınında bir ağaca benzer: çevre $2r + 1$'den büyükse, bir köşenin etrafındaki $r$ yarıçaplı top bir ağaçtır. Ağaçlar iki renk ister. 1959'da P. Erdős, bir çizgenin her köşenin yakınında bir ağaca benzeyip yine de çok renk gerektirebileceğini ispatladı [@erdos1959]. Onun ispatı, D1, Bölüm 13'ün notlarındaki sözü tutar. İspat bir rastgele çizge ve yalnızca D1, Bölüm 15'teki sonlu olasılığı kullanır.
 
-::: theorem thm:vcol-erdos-girth (Erdős'ün çevre ve kromatik sayı teoremi)
+::: theorem thm:vcol-erdos-girth (Erdős'ün çevre ve kromatik sayı teoremi) {lean="none: Mathlib has the random graph G(V, p), but not the bounds on short cycles and independent sets in it"}
 $k \ge 1$ ve $g \ge 3$ olan her $k$ ve $g$ tam sayısı için, çevresi $g$'den büyük ve kromatik sayısı $k$'den büyük bir çizge vardır.
 :::
 
@@ -18,7 +18,7 @@ $n$ sayısını ve $0 < p < 1$ olan bir $p$ sayısını sabitleyin. $N = \binom{
 $$ p^m (1 - p)^{N - m} . $$
 Her köşe ikilisi için bir kez atılan ve ikiliyi $p$ olasılıkla bir ayrıt yapan bir madenî para düşünün. Binom teoremine göre ağırlıkların toplamı $(p + (1 - p))^N = 1$ olur, yani bu, D1'deki gibi bir sonlu olasılık uzayıdır.
 
-::: lemma lem:vcol-random-pairs (Rastgele çizgede sabit ikililer)
+::: lemma lem:vcol-random-pairs (Rastgele çizgede sabit ikililer) {lean="none: Mathlib has the random graph G(V, p) and the probability of one graph, but not the probability that all pairs of a set are edges"}
 $F$, $f$ tane köşe ikilisinden oluşan bir küme olsun. $\mathcal{G}(n, p)$ içinde $F$'nin bütün ikililerinin ayrıt olma olasılığı $p^f$, $F$'nin hiçbir ikilisinin ayrıt olmama olasılığı $(1 - p)^f$'dir.
 :::
 

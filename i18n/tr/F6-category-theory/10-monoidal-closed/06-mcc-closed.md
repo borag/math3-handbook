@@ -1,7 +1,7 @@
 ---
 title: "Kapalı kategoriler"
 source: content/F6-category-theory/10-monoidal-closed/06-mcc-closed.md
-source_hash: "a0ddfd4c"
+source_hash: "a5bb821d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathcal{C}(X \otimes A, Y) \cong \mathcal{C}(X, [A, Y]) , $$ {#eq:mcc-closed
 $[A, Y]$ nesnesine $A$ ve $Y$'nin **iç hom**'u (internal hom) denir. Eşlenikliğin kobirimi $\operatorname{ev} \colon [A, Y] \otimes A \to Y$ değerlendirmesidir.
 :::
 
+::: lean def:mcc-closed
+:::
+
 @thm:adj-unique gereğince sağ eşlenik tek bir izomorfizma farkıyla tektir, dolayısıyla kapalı olmak monoidal bir kategorinin bir özelliğidir. Bir $u \colon A' \to A$ morfizması için $\operatorname{ev} \circ (1_{[A, Y]} \otimes u) \colon [A, Y] \otimes A' \to Y$ morfizmasının devriği bir $[A, Y] \to [A', Y]$ morfizmasıdır. Demek ki iç hom, hom-funktörü gibi bir $\mathcal{C}^{\mathrm{op}} \times \mathcal{C} \to \mathcal{C}$ funktörüdür. Mathlib bunun yerine $A \otimes -$ için bir sağ eşlenik ister. Simetrik bir monoidal kategoride örgü, bir biçimi ötekine çevirir.
 
 ::: theorem thm:mcc-vect-closed (Vektör uzayları kapalıdır)
@@ -26,6 +29,9 @@ $K$ bir cisim olsun. $(\mathsf{Vect}_K, \otimes, K)$ monoidal kategorisi kapalı
 Tensör çarpımının evrensel özelliği gereğince (@thm:tp-universal) $U \otimes V \to W$ doğrusal dönüşümleri, $h \mapsto (u, v) \mapsto h(u \otimes v)$ yoluyla $\beta \colon U \times V \to W$ çift doğrusal dönüşümlerine karşılık gelir. Bir $\beta$ dönüşümü, ancak ve ancak her $\beta(u, -)$ doğrusal ve $u \mapsto \beta(u, -)$ bir $U \to \operatorname{Hom}(V, W)$ doğrusal dönüşümü ise çift doğrusaldır. Bileşke olan birebir örten fonksiyon şudur:
 $$ \varphi(h)(u)(v) = h(u \otimes v) . $$
 $a \colon U' \to U$ ve $k \colon W \to W'$ doğrusal dönüşümleri için hem $\varphi(k \circ h \circ (a \otimes 1_V))(u')(v)$ hem $(k \circ \varphi(h)(a(u')))(v)$, $k(h(a(u') \otimes v))$'ye eşittir. Bu, @eq:adj-natural eşitliğidir, dolayısıyla $\varphi$ bir eşlenikliktir. Kobirimi $\varphi^{-1}(1_{\operatorname{Hom}(V, W)})$, yani $f \otimes v \mapsto f(v)$ dönüşümüdür.
+:::
+
+::: lean thm:mcc-vect-closed
 :::
 
 Aynı ispat, $\operatorname{Hom}(A, B)$ ile değişmeli gruplar için ve değişmeli bir halka üzerindeki modüller için de geçerlidir. @fig:mcc-evaluation içindeki resim, $\mathbb{Q}^2$ için değerlendirmeyi bir matris olarak gösterir.
@@ -49,6 +55,9 @@ Sonlu çarpımları olan bir $\mathcal{C}$ kategorisinde, her $A$ nesnesi için 
 $$ \operatorname{ev} \circ (\hat{f} \times 1_A) = f . $$ {#eq:mcc-transpose}
 :::
 
+::: lean def:mcc-cartesian-closed
+:::
+
 Açık biçim, eşlenikliğin evrensel ok biçiminin (@thm:adj-universal-arrows) dualidir. Demek ki Kartezyen kapalı bir kategori, tensör çarpımı çarpım olan kapalı bir monoidal kategoridir.
 
 ::: theorem thm:mcc-set-ccc (Kümeler Kartezyen kapalıdır)
@@ -57,6 +66,9 @@ $\mathsf{Set}$ kategorisi Kartezyen kapalıdır; $B^A$, bütün $A \to B$ fonksi
 
 ::: proof
 @prop:adj-exponential önermesinin 1. maddesi, $\hat{f}(x)(a) = f(x, a)$ olmak üzere $f \mapsto \hat{f}$ ile $- \times A \dashv (-)^A$ eşlenikliğini verir. @eq:adj-transpose gereğince kobirimi, $1_{B^A}$'nın devriği, yani $(g, a) \mapsto g(a)$ fonksiyonudur.
+:::
+
+::: lean thm:mcc-set-ccc
 :::
 
 @exr:mcc-prove-set-ccc alıştırması @eq:mcc-transpose eşitliğini elemanlarla kontrol eder. Bir bilgisayar, sonlu kümeler arasındaki bir fonksiyonu değerlerinin tablosu olarak saklar ve algoritma iki tablo arasında geçiş yapar.
@@ -91,6 +103,9 @@ $\mathcal{C}$ küçük bir kategori olsun. $\mathcal{C}$ üzerindeki ön demetle
 
 ::: proof
 $x \in X(c)$ için $\tilde{x} \colon y(c) \to X$, $\tilde{x}_c(1_c) = x$ olan doğal dönüşüm olsun (@thm:yon-lemma). $h \colon X \times F \to G$ için $\hat{h}_c(x) = h \circ (\tilde{x} \times 1_F)$ olsun. $g \colon X \to G^F$ için $\check{g}_c(x, s) = g_c(x)_c(1_c, s)$ olsun. Yoneda lemması gereğince iki fonksiyon birbirinin tersidir ve $\check{g} = \operatorname{ev} \circ (g \times 1_F)$ olur. @exr:mcc-prove-presheaf alıştırması ayrıntıları kontrol eder.
+:::
+
+::: lean thm:mcc-presheaf-ccc
 :::
 
 Bir nesnesi ve bir morfizması olan $\mathcal{C}$ için bu yine $\mathsf{Set}$'tir. Kategori olarak bir $H$ grubu için bir ön demet, $H$'nin bir küme üzerindeki bir $x \mapsto x h$ sağ etkisidir. $h \cdot x = x h^{-1}$ kuralı onu bir sol etkiye çevirir, dolayısıyla ön demetler $H$-kümeleridir. İki $H$-kümesinin üsteli, aralarındaki bütün fonksiyonların kümesidir ve $h$, bir $f$ fonksiyonu üzerinde $x \mapsto h f(h^{-1} x)$ ile etki eder.
@@ -129,6 +144,9 @@ $A$ yerel kompakt bir Hausdorff uzayı olsun. O zaman $- \times A \colon \mathsf
 Bu, G1, @thm:fsp-exponential-law teoremine dayanan @prop:adj-exponential önermesinin 2. maddesidir. Kobirim $(g, a)$'yı $g(a)$'ya gönderir ve G1, @thm:fsp-evaluation gereğince süreklidir.
 :::
 
+::: lean prop:mcc-exponential-law
+:::
+
 Kartezyen kapalı bir uzaylar kategorisi elde etmek için topologlar $\mathsf{Top}$'un yerine, değiştirilmiş bir çarpımla, @exr:lim-compactly-generated alıştırmasındaki kompakt üretilmiş uzayları koyar.
 
 ## Çarpımlar toplamlar üzerine dağılır
@@ -139,6 +157,9 @@ $\mathcal{C}$, sonlu koçarpımları olan Kartezyen kapalı bir kategori olsun. 
 
 ::: proof
 $- \times C$ funktörü bir sol eşleniktir, dolayısıyla koçarpımları ve başlangıç nesnelerini korur (@thm:adj-preserves-limits). Demek ki $i_1 \times 1_C$ ve $i_2 \times 1_C$ ile $(A + B) \times C$, $A \times C$ ve $B \times C$'nin bir koçarpımıdır. Önermedeki morfizma iki koçarpımı karşılaştırır, dolayısıyla bir izomorfizmadır.
+:::
+
+::: lean prop:mcc-distributive
 :::
 
 Bir $0$ sıfır nesnesi olan bir kategoride son nesne $0$'dır, dolayısıyla $C \cong 0 \times C$ olur ve $0 \times C$ bir başlangıç nesnesi olurdu. Demek ki $\mathsf{Vect}_K$, $\mathsf{Ab}$ ve $\mathsf{Grp}$ Kartezyen kapalı değildir. Vektör uzayları $\otimes$ için kapalıdır, $\oplus$ çarpımı için değildir.

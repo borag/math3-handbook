@@ -1,7 +1,7 @@
 ---
 title: "İkinci momentin başarısız olduğu durum"
 source: content/D4-probabilistic-method/03-second-moment/07-smm-limits.md
-source_hash: "ee353834"
+source_hash: "0f6440c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $H$, 1, 2, 3, 4 köşeleri üzerindeki $K_4$'e, 1 köşesine bağlı bir 5 köş
 (a) $H$ çizgesi: 1'den 4'e kadar olan köşeler üzerinde kalın çizilmiş bir $K_4$ ve 5 köşesine giden sarkan bir ayrıt. Köşe başına $7/5$ ayrıtı, $K_4$'ünün ise $3/2$ ayrıtı vardır. (b) $p = n^{-a}$ için, $0.6 \le a \le 0.8$ aralığında, $\mathbb{E} X_H$'deki $n$'nin üssü $5 - 7a$ ve $\mathbb{E} X_{K_4}$'teki üs $4 - 6a$. $2/3 < a < 5/7$ şeridinde birincisi pozitif, ikincisi negatiftir.
 :::
 
-::: proposition prop:smm-unbalanced (Büyük bir beklenen değer ve hiç kopya olmaması)
+::: proposition prop:smm-unbalanced (Büyük bir beklenen değer ve hiç kopya olmaması) {lean="none: copies of a fixed graph in `G(n, p)` and asymptotics; the proof is long"}
 $H$ yukarıdaki çizge ve $2/3 < a < 5/7$ olmak üzere $p = n^{-a}$ olsun. $X_H$, $H$'nin $G(n, p)$ içindeki kopyalarının sayısı olsun. O zaman
 $$ \mathbb{E} X_H \to \infty , \qquad \mathbb{P}(X_H > 0) \to 0 , \qquad \frac{\operatorname{Var} X_H}{(\mathbb{E} X_H)^2} \to \infty . $$
 :::

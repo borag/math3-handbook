@@ -1,7 +1,7 @@
 ---
 title: Simetrik üç köşegenli matrisler, Sturm dizileri ve Jacobi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/05-evc-sturm.md
-source_hash: "980d515d"
+source_hash: "87436768"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $T$, köşegeni $a_1, \dots, a_n$ ve köşegen dışı elemanları $b_1, \dots, 
 $T$ matrisinin $x$ noktasındaki **Sturm dizisi** (Sturm sequence), $q_0(x), q_1(x), \dots, q_n(x)$ dizisidir; burada $q_i(x) = \det(T_i - xI)$ olur. Bu dizi şu bağıntıları sağlar:
 $$ q_0 = 1 , \qquad q_1 = a_1 - x , \qquad q_i = (a_i - x) \, q_{i - 1} - b_{i - 1}^{2} \, q_{i - 2} \quad (i \ge 2) . $$ {#eq:evc-sturm}
 [Sturm sayımı]{.idx} $\nu(x)$, dizideki işaret değişimlerinin sayısıdır.
+:::
+
+::: lean def:evc-sturm
 :::
 
 İndirgeme bağıntısı, $\det(T_i - xI)$ determinantının son satır boyunca açılmasından gelir. Bu bağıntı, ortogonal polinomların üç terimli indirgeme bağıntısıyla (@eq:bap-three-term) aynı biçimdedir ve Kısım 6'nın göstereceği gibi bu bir rastlantı değildir. Kayan noktada $q_i$ değerlerini hesaplamayız, çünkü taşarlar. Bunun yerine $d_i = q_i / q_{i - 1}$ oranlarını hesaplarız. Bunlar $T - xI$ üzerindeki Gauss yok etmesinin pivotlarıdır:

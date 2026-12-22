@@ -1,7 +1,7 @@
 ---
 title: Hızlı Fourier dönüşümü
 source: content/D12-algorithms/03-divide-conquer/07-dac-fft.md
-source_hash: "4f5483b8"
+source_hash: "f49ed264"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$
 Burada $A(x) = \sum_j a_j x^j$. Buna $a$'nın ayrık Fourier dönüşümü de denir.
 :::
 
+::: lean def:dac-transform
+:::
+
 Horner algoritmasıyla dönüşüm $\Theta(n^2)$ işlem alır. Birim kökler, sonraki lemma sayesinde her düzeyde @sec:dac-point-value içindeki bölmeyi yapmamıza izin verir. @fig:dac-roots-of-unity bunu $n = 8$ için gösteriyor.
 
 ::: lemma lem:dac-halving (Yarılama lemması)
@@ -28,6 +31,9 @@ $n$ çift sayı ve $\omega$ ilkel bir $n$. dereceden birim kök olsun. O zaman $
 
 ::: proof
 $z = \omega^{n/2}$ sayısı için $z^2 = \omega^n = 1$ olduğundan $z = \pm 1$ olur. $\omega$ ilkel ve $0 < n/2 < n$ olduğundan $z \ne 1$ olur. Yani $z = -1$. Sonra, $(\omega^2)^j = 1$ eşitliği ancak ve ancak $n$, $2j$'yi bölüyorsa, yani $n/2$, $j$'yi bölüyorsa sağlanır. Yani $\omega^2$ ilkel bir $(n/2)$. dereceden birim köktür.
+:::
+
+::: lean lem:dac-halving
 :::
 
 ::: figure fig:dac-roots-of-unity {fig=d12-dac-roots-of-unity width=0.8}
@@ -84,6 +90,9 @@ $n = 2^k$ için @alg:dac-fft, $a$'nın dönüşümünü $\omega$'nın kuvvetleri
 Doğruluk, yukarıdaki iki formülden $k$ üzerinde tümevarımla çıkar. Yarılar, $\omega^2$ kökü ile alınan dönüşümlerdir ve @lem:dac-halving gereğince $\omega^2$ ilkel bir $(n/2)$. dereceden birim köktür. $M(n)$ ve $S(n)$ çarpma ve toplama sayısını göstersin. O zaman $M(1) = S(1) = 0$, $M(n) = 2M(n/2) + n/2$ ve $S(n) = 2S(n/2) + n$ olur. Özyineleme ağacının her düzeyi $n/2$ çarpma ve $n$ toplama yapar ve $k = \log_2 n$ düzey vardır. Yani $M(n) = \frac{n}{2} \log_2 n$ ve $S(n) = n \log_2 n$.
 :::
 
+::: lean thm:dac-fft
+:::
+
 ## Özyinelemesiz
 
 Özyineleme ağacının yaprakları girdileri yeni bir sırayla tutar. $n = 8$ için ilk bölme $a_0, a_2, a_4, a_6$'yı sola koyar, ikinci bölme $a_0, a_4$'ü $a_2, a_6$'dan önce koyar. Yapraklar $a_0, a_4, a_2, a_6, a_1, a_5, a_3, a_7$ sırasını tutar. $a_j$ girdisi, 3 ikili basamağı $j$'nin basamaklarının ters sırası olan yere gider: $a_1 = a_{001}$, $100 = 4$ numaralı yere gider. Bir program diziyi bu bit-ters sıraya permüte edebilir, sonra $2, 4, \dots, n$ uzunluklu blokları yapraklardan yukarıya doğru yerinde birleştirebilir. 6. satırın iki girdi üzerinde yaptığı adıma kelebek denir. Adını @fig:dac-butterfly içindeki çiziminin biçiminden alır. Go paketindeki `FFTIter` fonksiyonu bunu yapar ve aşağıdaki @alg:dac-ntt aynı döngülere sahiptir.
@@ -110,6 +119,9 @@ $$
 İç toplam, $n$ sayısı $l - j$'yi bölüyorsa $n$, bölmüyorsa 0'dır (@prop:uni-power-sums). $0 \le j, l < n$ için $n$ yalnızca $l = j$ iken $l - j$'yi böler. Yani toplam $n a_j$'dir.
 :::
 
+::: lean prop:dac-inverse-transform
+:::
+
 Ters dönüşüm de bir dönüşümdür, bu yüzden FFT onu $O(n \log n)$ işlemde hesaplar.
 
 ::: theorem thm:dac-convolution (FFT ile çarpımlar)
@@ -118,6 +130,9 @@ $A$ ve $B$, derecesi $n$'den küçük polinomlar olsun ve $N$, $N \ge 2n - 1$ ko
 
 ::: proof
 $\hat a$ vektörü $A(\omega^k)$ değerlerini, $\hat b$ vektörü $B(\omega^k)$ değerlerini ve çarpımları $0 \le k < N$ için $C(\omega^k)$ değerlerini tutar. $C$'nin derecesi en çok $2n - 2 < N$ olduğundan bu değerler, $N$ uzunluğuna tamamlanmış $C$ katsayılarının dönüşümüdür. @prop:dac-inverse-transform katsayıları geri verir. Üç dönüşüm $O(N \log N)$ işlem, çarpımlar $N$ işlem alır ve $N < 4n$.
+:::
+
+::: lean thm:dac-convolution
 :::
 
 Go paketindeki `PolyMulFFT` fonksiyonu, `FFTIter` ile teoremi izler. Her biri $10^6$ elemanlı iki vektör, evrişim formülüyle yaklaşık $10^{12}$ çarpım ister. $N = 2^{21}$ ile üç dönüşüm yaklaşık $2 \cdot 10^8$ işlem ister.

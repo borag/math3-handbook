@@ -1,7 +1,7 @@
 ---
 title: Fazladan terimli indirgeme bağıntıları
 source: content/D1-discrete-mathematics/06-recurrence-relations/04-inhomogeneous.md
-source_hash: "0c8c5c0b"
+source_hash: "99e46bec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $Q$, $d$. dereceden bir polinom ve $s \ne 0$ olmak üzere fazladan terim $f(n) =
 $(a_n)$ herhangi bir çözüm olsun. $n$ yerine $n + k$ için yazılan @eq:rec-linear kuralı, $L_p a$'nın $g_n = f(n + k) = Q(n + k) s^k \cdot s^n$ olan, yani $d$. dereceden bir polinom çarpı $s^n$ olan $g$ dizisi olduğunu söyler. @lem:rec-step lemmasının 2. maddesi gereğince $\Delta_s$'yi $g$'ye uygulamak polinomun derecesini düşürür, dolayısıyla $d + 1$ adım sıfır dizisini verir. @lem:rec-peel lemması $d + 1$ kez kullanılınca şu olur:
 $$ L_{p(x)(x - s)^{d+1}} \, a = \Delta_s \bigl( \Delta_s ( \cdots \Delta_s (L_p a) \cdots ) \bigr) = 0 , $$
 yani $a$, $s$'nin katlılığı $m + d + 1$ olan bir kök olduğu $p(x)(x - s)^{d+1}$ polinomuna uyar. @thm:repeated-roots-solution gereğince $a_n$, $\deg q^* < m + d + 1$ olan bir $q^*(n) s^n$ terimi ile $p$'nin öteki $r_j$ kökleri için, $\deg q_j$ o kökün $p$ içindeki katlılığından küçük olan $q_j(n) r_j^n$ terimlerinin toplamıdır. Bu terimler ve $q^*(n) s^n$ içindeki $i < m$ olan $c_i n^i s^n$ terimleri, yine @thm:repeated-roots-solution gereğince homojen kısmın çözümleridir. Bunları $a_n$'den çıkarın. Geriye kalan, @thm:inhomogeneous-solution gereğince hâlâ bir çözümdür ve $\sum_{i=m}^{m+d} c_i n^i s^n = n^m q(n) s^n$ biçimindedir.
+:::
+
+::: lean prop:rec-particular
 :::
 
 Uygulamada, katsayıları bilinmeyen $n^m q(n) s^n$ ifadesini kuralda yerine koyar ve iki tarafı karşılaştırırız. Önerme, bu denklemlerin bir çözümü olduğunu güvence altına alır.

@@ -1,7 +1,7 @@
 ---
 title: Toplamlar ve çarpımlar
 source: content/C1-numerical-analysis/01-floating-point/03-flp-sums.md
-source_hash: "9d4dc29a"
+source_hash: "ac6990cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \lvert \hat{s} - s \rvert \le \gamma_{n - 1} \sum_{i = 1}^{n} \lvert x_i \rve
 @eq:flp-sum-step bağıntısını açın. $x_1$ terimi $\hat{s}_1$ aşamasında girer ve $k = 2, \dots, n$ adımlarının her birinde $1 + \delta_k$ ile çarpılır, yani $n - 1$ çarpanla. $i \ge 2$ olan $x_i$ terimi $i$. adımda girer ve $k = i, \dots, n$ için $1 + \delta_k$ ile çarpılır, yani $n - i + 1$ çarpanla. Böylece
 $$ \hat{s} = x_1 \prod_{k = 2}^{n} (1 + \delta_k) + \sum_{i = 2}^{n} x_i \prod_{k = i}^{n} (1 + \delta_k) . $$
 @lem:nla-gamma gereğince bu türden $m$ çarpanın çarpımı, $\lvert \theta \rvert \le \gamma_m$ olmak üzere $1 + \theta$ biçimindedir. Bu da @eq:flp-sum-backward bağıntısını verir. Sonra $\hat{s} - s = \sum_i x_i \theta_i$ olur ve $\gamma_m$, $m$ ile arttığı için her $\lvert \theta_i \rvert \le \gamma_{n - 1}$ sağlanır. Üçgen eşitsizliği @eq:flp-sum-forward bağıntısını verir.
+:::
+
+::: lean thm:flp-recursive-sum
 :::
 
 Demek ki hesaplanan toplam, terimlerin en çok $\gamma_{n - 1} \approx (n - 1) u$ kadar bağıl miktarlarla değiştirilmesiyle elde edilen kesin toplamdır. Bu, @sec:flp-stability kısmının diliyle küçük bir geri hatadır. @eq:flp-sum-forward sınırı $\lvert s \rvert$'ye değil, $\sum \lvert x_i \rvert$'ye göre bağıldır. Terimler tek işaretliyse ikisi eşittir. Terimler birbirini götürürse bağıl hata büyük olabilir.

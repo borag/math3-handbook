@@ -1,7 +1,7 @@
 ---
 title: Multinom katsayıları
 source: content/D1-discrete-mathematics/02-permutations-combinations/04-multinomial-coefficients.md
-source_hash: "e2b5bf61"
+source_hash: "3c4dac02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ MATHS kelimesinin, 5 farklı harfinin her permütasyonu için bir tane olmak üz
 ::: definition def:multinomial-coefficient (Multinom katsayısı)
 Toplamı $n$ olan $k_1, \dots, k_m \ge 0$ tam sayıları verilsin. Bu durumda **multinom katsayısı** (multinomial coefficient) şöyle tanımlanır:
 $$ \binom{n}{k_1, k_2, \dots, k_m} = \frac{n!}{k_1! \, k_2! \cdots k_m!} . $$
+:::
+
+::: lean def:multinomial-coefficient
 :::
 
 $m = 2$ için $\binom{n}{k, n - k}$ multinom katsayısı, $\binom{n}{k}$ binom katsayısıdır. Tanım, bu kesrin bir tam sayı olduğunu göstermez. Bunu bir sonraki teorem gösterir, çünkü bir sayım her zaman bir tam sayıdır.
@@ -60,6 +63,9 @@ Burada toplam, toplamı $n$ olan negatif olmayan tam sayılardan oluşan bütün
 
 ::: proof
 $n$ tane $(x_1 + \cdots + x_m)$ çarpanının çarpımını benzer terimleri bir araya getirmeden açın. Açılımın her terimi her çarpandan bir değişken seçer. Böylece terimler, $\{x_1, \dots, x_m\}$ üzerinde $n$ uzunluğundaki kelimelere karşılık gelir ve $w$ kelimesi, harflerinin çarpımı olan terimi verir. Bu terim $x_1^{k_1} \cdots x_m^{k_m}$'dir ve $k_i$, $x_i$'nin $w$'de kaç kez geçtiğidir. @thm:multinomial-count gereğince tam $\binom{n}{k_1, \dots, k_m}$ kelime bu terimi verir.
+:::
+
+::: lean thm:sel-multinomial-theorem
 :::
 
 Örneğin $(a + b + c)^4$ içinde $a^2 b c$'nin katsayısı, AABC'nin anagram sayısı olan $\binom{4}{2, 1, 1} = 12$'dir. Bütün katsayıların toplamı $x_1 = \cdots = x_m = 1$ noktasındaki değerdir ve bu $m^n$'dir: $m$ harfle yazılan $n$ uzunluğundaki her kelimenin bir harf sayıları listesi vardır. $m = 2$ durumu, Bölüm 3'ün incelediği binom teoremidir.

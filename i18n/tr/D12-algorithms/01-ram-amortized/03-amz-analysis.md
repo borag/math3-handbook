@@ -1,7 +1,7 @@
 ---
 title: En kötü durum, ortalama durum ve analiz araçları
 source: content/D12-algorithms/01-ram-amortized/03-amz-analysis.md
-source_hash: "1234b373"
+source_hash: "7cff8178"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,11 +15,17 @@ $c(I)$, bir algoritmanın $I$ girdisi üzerindeki adım sayısı olsun. Algoritm
 $$ T(n) = \max \{\, c(I) : I \text{ girdisinin büyüklüğü } n \,\} . $$
 :::
 
+::: lean def:amz-worst-case
+:::
+
 Bu, D1'deki çalışma süresidir. Bir güvencedir: büyüklüğü $n$ olan hiçbir girdinin maliyeti $T(n)$'den fazla değildir. Bu kitap başka söz eklemeden “maliyet” dediğinde en kötü durum maliyetini kasteder.
 
 ::: definition def:amz-average-case (Ortalama durum maliyeti)
 Her $n$ için büyüklüğü $n$ olan girdiler üzerinde bir olasılık dağılımı sabitleyin ve $I_n$ bu dağılıma sahip rastgele bir girdi olsun. Algoritmanın **ortalama durum maliyeti** (average-case cost) şu beklenen değerdir:
 $$ A(n) = \mathbb{E}[c(I_n)] = \sum_{I} \Pr[I_n = I] \, c(I) . $$
+:::
+
+::: lean def:amz-average-case
 :::
 
 Bir ortalama en büyük değerden fazla olamayacağı için ortalama durum maliyeti en kötü durum maliyetinden fazla değildir. Maliyet dağılıma bağlıdır ve dağılım algoritmanın kullanımına uymalıdır.
@@ -46,6 +52,9 @@ $f$, $[a, b]$ üzerinde artmayan bir fonksiyonsa iki eşitsizlik de ters döner.
 $k \le x \le k + 1$ için $f(k) \le f(x) \le f(k+1)$ olur. $[k, k+1]$ üzerinde integral alın: $f(k) \le \int_k^{k+1} f(x)\,dx \le f(k+1)$. Bu eşitsizlikleri $k = a, \dots, b - 1$ için toplayın. Artmayan bir $f$ için bütün eşitsizlikler ters döner.
 :::
 
+::: lean prop:amz-sum-integral
+:::
+
 $f(x) = 1/x$ fonksiyonunu $[1, n+1]$ ve $[1, n]$ üzerinde alırsak, @prop:harmonic-log içindeki gibi, $H_n = 1 + 1/2 + \dots + 1/n$ harmonik sayısı için $\ln(n+1) \le H_n \le 1 + \ln n$ elde ederiz. @fig:amz-sum-integral, $f(x) = \log_2 x$ durumunu gösteriyor. $\ln x$ fonksiyonunun ters türevi $x \ln x - x$ olduğundan, $\log_2 x$ fonksiyonunun ters türevi $x \log_2 x - x \log_2 e$ olur.
 
 ::: figure fig:amz-sum-integral {fig=d12-amz-sum-integral width=0.8}
@@ -66,6 +75,9 @@ Böylece $\log_2 n! = n \log_2 n - n \log_2 e + O(\log n)$ olur.
 $\log_2 n! = \sum_{k=2}^{n} \log_2 k$ olur ve $\log_2 x$ artandır. @prop:amz-sum-integral, $[1, n]$ üzerinde alt sınırı verir:
 $$ \log_2 n! \geq \int_1^n \log_2 x\,dx = n \log_2 n - n \log_2 e + \log_2 e . $$
 $[1, n+1]$ üzerinde $\log_2 n! \le (n+1) \log_2 (n+1) - n \log_2 e$ elde edilir. $\ln(1 + y) \le y$ olduğundan $\log_2(n+1) = \log_2 n + \log_2(1 + 1/n) \le \log_2 n + (\log_2 e)/n$ olur. Böylece $(n+1)/n \le 2$ kullanarak $(n+1) \log_2(n+1) \le n \log_2 n + \log_2 n + 2 \log_2 e$ buluruz. Bu, üst sınırı verir.
+:::
+
+::: lean prop:amz-log-factorial
 :::
 
 $n = 8$ için sınırlar $13.90 \le 15.30 \le 18.34$'tür ve $[1, 9]$ üzerindeki integral tek başına 16.99 verir.

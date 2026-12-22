@@ -1,7 +1,7 @@
 ---
 title: Doluluk
 source: content/F7-type-theory/03-curry-howard/05-cuho-inhabitation.md
-source_hash: "8ec19a5d"
+source_hash: "4c136439"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -177,6 +177,9 @@ $((p \to q) \to p) \to p$ tipinin kapalı bir terimi yoktur. Yani $\nvdash_{\mat
 
 ::: proof
 Kapalı bir terimi olduğunu varsayalım. @thm:cuho-normalization gereğince kapalı bir normal $N$ terimi vardır ve @lem:cuho-normal-shape gereğince $N$ bir giriştir, çünkü kapalı bir terim omurga, abort ya da case değildir. Yani $N = \lambda x{:}(p \to q) \to p.N_1$ ve $x : (p \to q) \to p \vdash N_1 : p$ olur. $N_1$ bir giriş değildir, çünkü $p$ bir değişkendir. Bir case de değildir, çünkü $\vee$ yoktur. Bu bağlamdaki bir omurganın başı $x$'tir ve tipi $(p \to q) \to p$ ya da $p$'dir. Hiçbiri $\bot$'de bitmez, bu yüzden $N_1$ bir abort değildir ve $N_1 = x\,M$, $x : (p \to q) \to p \vdash M : p \to q$ olur. Bu bağlamdaki bir omurga $p \to q$ tipine sahip değildir. $M$ bir abort da değildir, çünkü hiçbir omurga tipi $\bot$'de bitmez, bir case de değildir, çünkü $\vee$ yoktur. Yani $M$ bir giriştir: $M = \lambda y{:}p.M_1$ ve $x : (p \to q) \to p, y : p \vdash M_1 : q$. Şimdi $M_1$ bir giriş değildir, çünkü $q$ bir değişkendir. $x$ ve $y$ başlı omurgaların tipleri $(p \to q) \to p$, $p$ ve $p$'dir ve hiçbiri $q$ ya da $\bot$ olmadığından $M_1$ bir omurga ya da bir omurganın abortu da değildir. Bu bir çelişkidir.
+:::
+
+::: lean prop:cuho-peirce
 :::
 
 ## Karar verilebilirlik

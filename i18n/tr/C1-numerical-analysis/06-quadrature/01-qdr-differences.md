@@ -1,7 +1,7 @@
 ---
 title: Sonlu farklar
 source: content/C1-numerical-analysis/06-quadrature/01-qdr-differences.md
-source_hash: "f2d4beee"
+source_hash: "972b6ac4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir fonksiyonu minimize eden ya da $f(x) = 0$ denklemini Newton yöntemiyle çö
 $k \ge 1$ olsun, $j_0 < j_1 < \dots < j_r$ tam sayılar ve $c_0, \dots, c_r$ gerçek sayılar olsun. $j_0, \dots, j_r$ şablonuyla ve $c_i$ katsayılarıyla verilen **sonlu fark formülü** (finite difference formula), $f^{(k)}(x)$ türevine şu ifadeyle yaklaşır:
 $$ D_h f(x) = \frac{1}{h^{k}} \sum_{i = 0}^{r} c_i \, f(x + j_i h) . $$
 Yeterince sürekli türevi olan her $f$ için $h \to 0$ iken $D_h f(x) - f^{(k)}(x) = O(h^{p})$ ise formülün mertebesi $p$'dir.
+:::
+
+::: lean def:qdr-finite-difference
 :::
 
 Birinci ve ikinci türev için üç temel örnek şunlardır:
@@ -34,6 +37,9 @@ $f$, $[x - h, x + h]$ aralığını içeren bir aralıkta gerçek değerli olsun
 1. @thm:taylor-lagrange gereğince $f(x + h) = f(x) + h f'(x) + \frac{h^{2}}{2} f''(\xi)$ olur. $f(x)$'i çıkarın ve $h$'ye bölün.
 2. @thm:taylor-lagrange gereğince $f(x \pm h) = f(x) \pm h f'(x) + \frac{h^{2}}{2} f''(x) \pm \frac{h^{3}}{6} f'''(\xi_\pm)$ olur; burada $\xi_+ \in (x, x + h)$ ve $\xi_- \in (x - h, x)$'tir. İki satırın farkı $2h$'ye bölününce $f'(x) + \frac{h^{2}}{6} \cdot \frac{1}{2} (f'''(\xi_+) + f'''(\xi_-))$ elde edilir. Sürekli $f'''$ fonksiyonunun iki değerinin ortalaması, ara değer teoremi gereğince, bu iki değer arasında bir $f'''(\xi)$ değeridir.
 3. Aynı akıl yürütme bir terim daha ekleyerek uygulanır: iki açılımın 4. mertebeye kadar toplamı tek mertebeli terimleri götürür ve geriye $2 f(x) + h^{2} f''(x) + \frac{h^{4}}{24} (f^{(4)}(\xi_+) + f^{(4)}(\xi_-))$ kalır.
+:::
+
+::: lean prop:qdr-central-error
 :::
 
 Demek ki ileri farkın mertebesi 1, iki merkezi farkın mertebesi 2'dir. Merkezi fark, ileri farkla aynı sayıda, yani $f$'nin iki değerine mal olur ve simetri sayesinde bir mertebe kazanır.
@@ -65,6 +71,9 @@ Sınır, $h_* = (3 \varepsilon M_0/M_3)^{1/3}$ için en küçüktür ve orada $\
 $\hat{D} - D_h = (f(x + h) \delta_+ - f(x - h) \delta_-)/(2h)$ olur ve bunun büyüklüğü en çok $2 \varepsilon M_0/(2h)$'dir. @prop:qdr-central-error içindeki kesme hatasını ekleyin. $g(h) = M_3 h^{2}/6 + \varepsilon M_0/h$ fonksiyonunun türevi $M_3 h/3 - \varepsilon M_0/h^{2}$'dir ve $h_*$'da sıfır olur. Orada $M_3 h_*^{2}/6 = \frac{1}{2} \varepsilon M_0/h_*$ olur, dolayısıyla $g(h_*) = \frac{3}{2} \varepsilon M_0/h_*$ bulunur.
 :::
 
+::: lean prop:qdr-best-step
+:::
+
 $e^{x}$ için $1$ noktasında, $\varepsilon = u = 1.1 \cdot 10^{-16}$ ve $M_0 = M_3 = e$ alındığında en iyi adım $h_* = (3u)^{1/3} = 6.9 \cdot 10^{-6}$ ve sınır $6.6 \cdot 10^{-11}$ olur. $h = 10^{-5}$ ve $10^{-6}$ için ölçülen hatalar $5.9 \cdot 10^{-11}$ ve $1.6 \cdot 10^{-10}$'dur. Aynı akıl yürütme ileri fark için $M_2 h/2 + 2\varepsilon M_0/h$ sınırını, $2 (\varepsilon M_0/M_2)^{1/2}$ en iyi adımını ve $\sqrt{\varepsilon}$ mertebesinde bir hatayı verir. Çift duyarlıkta kurallar şöyledir: ileri farkla ve $h \approx \sqrt{u}$ ile yaklaşık 8 basamak, merkezi farkla ve $h \approx u^{1/3}$ ile yaklaşık 10 basamak. Mertebesi $p$ olan bir formül, $h \approx u^{1/(p + 1)}$ ile yaklaşık $u^{p/(p + 1)}$ doğruluk verir. Yani yüksek mertebe yardımcı olur ama tam doğruluğa ulaşılamaz.
 
 Bir karşı örnek: $f$ bağıl gürültüsü $\varepsilon = 10^{-3}$ olan ölçülmüş veri ise, merkezi fark için en iyi adım yalnızca yaklaşık $\varepsilon^{2/3} = 10^{-2}$ doğruluk, yani iki basamak verir. Türev almak gürültüyü büyütür ve hiçbir formül seçimi bunu düzeltmez.
@@ -76,6 +85,9 @@ $f$ için olan altprogram karmaşık argümanları da kabul ediyorsa, çıkarma 
 ::: definition def:qdr-complex-step (Karmaşık adım türevi)
 $f$, gerçek bir $x$ noktası çevresindeki bir diskte analitik olsun ve gerçek eksende gerçek değerli olsun. Gerçek bir $h > 0$ için **karmaşık adım türevi** (complex step derivative) şudur:
 $$ D^{\mathrm{cs}}_h f(x) = \frac{\operatorname{Im} f(x + ih)}{h} . $$
+:::
+
+::: lean def:qdr-complex-step
 :::
 
 $x$ noktasındaki Taylor serisinin katsayıları gerçektir, bu yüzden

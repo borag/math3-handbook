@@ -1,7 +1,7 @@
 ---
 title: Kapsayan ağaçlar
 source: content/D1-discrete-mathematics/11-trees/03-spanning-trees.md
-source_hash: "c05b669d"
+source_hash: "154b7fa4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bağlantılı her çizgenin içinde, bütün köşelerine ulaşan bir ağaç var
 
 ::: definition def:spanning-tree (Kapsayan ağaç)
 $G$'nin bir alt çizgesi olan, ağaç olan ve $G$'nin bütün köşelerini içeren çizgeye $G$ çizgesinin bir **kapsayan ağaç**ı (spanning tree) denir.
+:::
+
+::: lean def:spanning-tree
 :::
 
 ::: theorem thm:spanning-tree-exists (Kapsayan ağaçlar vardır)
@@ -43,6 +46,9 @@ $T$, $G$'nin bir kapsayan ağacı olsun ve $e = uv$, $G$'nin $T$'de olmayan bir 
 
 ::: proof
 $T + e$'nin bir döngüsü $e$'yi kullanmak zorundadır, çünkü $T$'nin döngüsü yoktur. Döngünün geri kalanı $T$'de $v$'den $u$'ya giden bir yoldur ve @thm:tree-characterizations gereğince bunun yalnızca bir tane vardır. $f$ bu döngünün bir ayrıtı olsun. O zaman $f$, $T + e$'nin bir köprüsü değildir (@prop:conn-bridge-cycle), bu yüzden $T + e - f$ bağlantılıdır. $n$ köşesi ve $n - 1$ ayrıtı vardır, dolayısıyla bir ağaçtır.
+:::
+
+::: lean prop:tree-exchange
 :::
 
 ## Kaç tane?

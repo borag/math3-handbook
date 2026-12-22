@@ -1,7 +1,7 @@
 ---
 title: Hiperdüzlemler ve interpolasyon
 source: content/A2-advanced-linear-algebra/03-duality/07-dual-interpolation.md
-source_hash: "921996d4"
+source_hash: "b97c2487"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$ l_i(x) = \prod_{k \neq i} \frac{x - t_k}{t_i - t_k} . $$ {#eq:dual-lagrange}
 @eq:dual-lagrange ile verilen $l_0, \dots, l_n$ polinomlarına, $t_0, \dots, t_n$ düğümleri için $\mathcal{P}_n$'nin **Lagrange tabanı** (Lagrange basis) denir.
 :::
 
+::: lean def:dual-lagrange-basis
+:::
+
 ::: proposition prop:dual-lagrange (Lagrange interpolasyonu)
 $t_0, \dots, t_n$, $F$'nin farklı elemanları olsun. $l_0, \dots, l_n$ polinomları $\mathcal{P}_n$'nin bir tabanını oluşturur ve $\operatorname{ev}_{t_0}, \dots, \operatorname{ev}_{t_n}$ fonksiyonelleri bu tabanın dual tabanıdır. Dolayısıyla $\mathcal{P}_n$ içindeki her $p$ ve $\mathcal{P}_n$ üzerindeki her $\Lambda$ fonksiyoneli için şu eşitlikler geçerlidir:
 $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_i) \, \operatorname{ev}_{t_i} . $$ {#eq:dual-lagrange-expansions}
@@ -56,6 +59,9 @@ $$ p = \sum_{i=0}^{n} p(t_i) \, l_i , \qquad \Lambda = \sum_{i=0}^{n} \Lambda(l_
 
 ::: proof
 $l_i$ polinomları bağımsızdır: $\sum_i c_i l_i = 0$ ise $t_j$ noktasında değerlendirilince $c_j = 0$ bulunur. Bunlar $n + 1$ boyutlu bir uzayda $n + 1$ bağımsız vektördür, dolayısıyla bir taban oluştururlar. $\operatorname{ev}_{t_j}(l_i) = l_i(t_j) = \delta_{ij}$ eşitlikleri, değerlendirme fonksiyonellerinin dual taban olduğunu söyler. İki formül, bu taban çifti için yazılmış @eq:dual-expansions eşitlikleridir.
+:::
+
+::: lean prop:dual-lagrange
 :::
 
 @eq:dual-lagrange-expansions içindeki birinci formül, S17'deki interpolasyon teoremidir (@thm:rft-interpolation), ama artık herhangi bir cisim üzerinde. $y_0, \dots, y_n$ değerleri verildiğinde $\sum_i y_i l_i$ polinomu, $\mathcal{P}_n$ içinde düğümlerde bu değerleri alan tek polinomdur. Buradaki ispat köklerle bir teklik argümanı gerektirmez: teklik, değerlendirme fonksiyonellerinin bağımsızlığıdır. @fig:dual-lagrange-basis içindeki resim, 0, 1, 2, 3 düğümleri için Lagrange tabanını gösteriyor.

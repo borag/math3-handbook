@@ -1,7 +1,7 @@
 ---
 title: Doğrusal indirgeme bağıntıları ve farklı kökler
 source: content/D1-discrete-mathematics/06-recurrence-relations/02-distinct-roots.md
-source_hash: "da7a0101"
+source_hash: "7f1668c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kısım 1'deki $T_n = 2T_{n-1} + 1$, $L_n = L_{n-1} + n$ ve $F_n = F_{n-1} + F_{
 $k \ge 1$, $c_k \ne 0$ olmak üzere $c_1, \dots, c_k$ sayılar ve $(f(n))_{n \ge k}$ bir dizi olsun. Şu kurala sabit katsayılı, $k$. mertebeden bir **doğrusal indirgeme bağıntısı** (linear recurrence) denir:
 $$ a_n = c_1 a_{n-1} + c_2 a_{n-2} + \dots + c_k a_{n-k} + f(n) \qquad \text{şu değerler için: } n \ge k $$ {#eq:rec-linear}
 Her $n$ için $f(n) = 0$ ise bağıntı homojendir. Bir çözüm, her $n \ge k$ için bu kurala uyan bir $(a_n)_{n \ge 0}$ [[sequence|dizisidir]].
+:::
+
+::: lean def:linear-recurrence
 :::
 
 Fibonacci kuralı $c_1 = c_2 = 1$ olan, 2. mertebeden homojen bir bağıntıdır. Hanoi kuralı $c_1 = 2$ ve $f(n) = 1$ olan, 1. mertebeden bir bağıntıdır. Bölüm 5'teki $D_n = n D_{n-1} + (-1)^n$ kuralı doğrusaldır ama $n$ katsayısı sabit değildir, bu yüzden bu bölümün yöntemleri ona uygulanmaz. $a_n = a_{n-1}^2$ kuralı doğrusal değildir. $c_k \ne 0$ koşulu, kuralın tam $k$ adım geriye uzandığını söyler.
@@ -45,6 +48,9 @@ Bu ifade, ancak ve ancak parantez içindeki polinom $r$'de sıfırsa her $n \ge 
 $$ p(x) = x^k - c_1 x^{k-1} - c_2 x^{k-2} - \dots - c_{k-1} x - c_k . $$
 :::
 
+::: lean def:recurrence-characteristic-polynomial
+:::
+
 $p$'nin sabit terimi $-c_k \ne 0$ olur, bu yüzden 0, $p$'nin bir kökü değildir. $F_n = F_{n-1} + F_{n-2}$ kuralının karakteristik polinomu $x^2 - x - 1$, $a_n = 5a_{n-1} - 6a_{n-2}$ kuralınınki ise $x^2 - 5x + 6 = (x - 2)(x - 3)$ olur. $p$'yi yazmak için kuralın bütün terimlerini sola taşıyın ve $a_{n-i}$ yerine $x^{k-i}$ koyun.
 
 ::: proposition prop:rec-geometric-solution (Geometrik çözümler)
@@ -53,6 +59,9 @@ $r \ne 0$ olsun. $(r^n)$ dizisi, ancak ve ancak $p(r) = 0$ ise karakteristik pol
 
 ::: proof
 Yukarıdaki hesaba göre kural $n$'de $r^{n-k} p(r)$ farkıyla bozulur ve $r^{n-k} \ne 0$ olur.
+:::
+
+::: lean prop:rec-geometric-solution
 :::
 
 Demek ki $2^n$ ve $3^n$, $a_n = 5a_{n-1} - 6a_{n-2}$ bağıntısının çözümleridir ve @prop:rec-solutions gereğince her $b_1$ ve $b_2$ sayısı için $b_1 2^n + b_2 3^n$ de bir çözümdür. Bunlar bütün çözümler midir? Evet; nedeni, bunların herhangi iki başlangıç değerine uyacak kadar çok olmasıdır.
@@ -70,6 +79,9 @@ Bu biçimdeki diziler, @prop:rec-geometric-solution önermesi ve @prop:rec-solut
 $k = 2$, kökler $r_1 \ne r_2$ ve $(a_n)$ bir çözüm olsun. Şu koşulu sağlayan $b_1$ ve $b_2$ arıyoruz:
 $$ b_1 + b_2 = a_0 , \qquad b_1 r_1 + b_2 r_2 = a_1 . $$
 İkinci denklemden birinci denklemin $r_1$ katını çıkarın: $b_2 (r_2 - r_1) = a_1 - r_1 a_0$. $r_2 \ne r_1$ olduğundan bu $b_2$'yi verir, sonra da $b_1 = a_0 - b_2$ olur. Bu sayılarla $b_1 r_1^n + b_2 r_2^n$ dizisi, ilk iki terimi $(a_n)$'ninkilerle aynı olan bir çözümdür. @prop:rec-solutions önermesinin 1. maddesi gereğince iki dizi eşittir.
+:::
+
+::: lean thm:distinct-roots-solution
 :::
 
 İspat aynı zamanda yöntemdir. Homojen bir indirgeme bağıntısını çözmek için:

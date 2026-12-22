@@ -1,7 +1,7 @@
 ---
 title: Hall teoremi ve kolyeler
 source: content/D2-combinatorics/09-mobius-inversion/06-mob-hall.md
-source_hash: "bab96f17"
+source_hash: "32850f5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Zincirler ve Möbius fonksiyonu
 
-::: theorem thm:mob-hall (Hall teoremi)
+::: theorem thm:mob-hall (Hall teoremi) {lean="none: needs chains in the incidence algebra, long"}
 Yerel sonlu bir kısmi sıralı kümede $s < t$ olsun ve $c_i$, $s = u_0 < u_1 < \dots < u_i = t$ biçimindeki $i$ uzunluklu zincirlerin sayısı olsun. O zaman şu eşitlik vardır:
 $$ \mu(s, t) = -c_1 + c_2 - c_3 + \dots = \sum_{i \ge 1} (-1)^i c_i . $$ {#eq:mob-hall}
 :::
@@ -46,7 +46,7 @@ $0001$, $0011$ ve $0111$ kelimeleri Lyndon kelimeleridir. $0101 = (01)^2$ kelime
 4 uzunluklu 6 ikili kolye; her biri bir çember üzerinde dört boncuk olarak çizilmiş ve döndürmeleri altına yazılmıştır. 3 ilkel kolye renklidir ve Lyndon kelimeleri $0001$, $0011$ ve $0111$ en üsttedir. $0000$, $1111$ ve $0101$ kolyeleri daha kısa kelimelerin kuvvetleridir ve 4'ten az döndürmeleri vardır.
 :::
 
-::: lemma lem:mob-primitive (İlkel kökler)
+::: lemma lem:mob-primitive (İlkel kökler) {lean="none: primitive roots of words, long"}
 $n \ge 1$ uzunluklu her $w$ kelimesi, uzunluğu $n$'yi bölen bir $d$ sayısı olan tek bir $u$ ilkel kelimesi için $u^{n/d}$ biçimindedir. $n$ uzunluklu bir ilkel kelimenin $n$ farklı döndürmesi vardır ve bunların hepsi ilkeldir.
 :::
 
@@ -56,7 +56,7 @@ $\rho$, bir kelimeyi bir yer döndürsün. @thm:smb-cycle teoreminin ispatı, $\
 Bir $w$ kelimesinin tam olarak $d$ farklı döndürmesi vardır, bu yüzden ilkel bir kelimenin $n$ döndürmesi vardır. $u^m$ kelimesinin bir döndürmesi, $u'$ kelimesi $u$'nun bir döndürmesi olmak üzere $(u')^m$ biçimindedir. Bu yüzden ilkel bir kelimenin döndürmeleri ilkeldir.
 :::
 
-::: theorem thm:mob-lyndon-count (Lyndon kelimelerini saymak)
+::: theorem thm:mob-lyndon-count (Lyndon kelimelerini saymak) {lean="none: rests on lem:mob-primitive and Lyndon factorization"}
 $k$ harf üzerinde $n$ uzunluklu Lyndon kelimelerinin sayısı şudur:
 $$ M_k(n) = \frac{1}{n} \sum_{d \mid n} \mu(d) \, k^{n/d} . $$ {#eq:mob-lyndon}
 Bu sayı aynı zamanda $k$ harf üzerinde $n$ uzunluklu ilkel kolyelerin sayısıdır.
@@ -110,7 +110,7 @@ for i < n {
 
 Aynı sayım cebirde de karşımıza çıkar. $\mathbb{F}_p$ üzerindeki bir polinomun baş katsayısı 1 ise polinom monik, derecesi en az 1 ise ve daha küçük dereceli iki polinomun çarpımı değilse indirgenemezdir. Cebirden şu bilgiyi alırız: her monik polinom, çarpanların sırası farkıyla tek türlü olarak monik indirgenemez polinomların çarpımıdır.
 
-::: corollary cor:mob-irreducible-count (İndirgenemez polinomlar)
+::: corollary cor:mob-irreducible-count (İndirgenemez polinomlar) {lean="none: the count of irreducible polynomials over `F_p` is not in Mathlib; long"}
 $I_n$, $\mathbb{F}_p$ üzerinde $n$ dereceli monik indirgenemez polinomların sayısı olsun. O zaman şu eşitlikler vardır:
 $$ p^n = \sum_{d \mid n} d \, I_d \quad \text{ve} \quad I_n = \frac{1}{n} \sum_{d \mid n} \mu(d) \, p^{n/d} = M_p(n) . $$
 Özel olarak her $n \ge 1$ için $I_n \ge 1$ olur.

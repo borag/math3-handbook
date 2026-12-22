@@ -1,7 +1,7 @@
 ---
 title: Yan kümeler
 source: content/A2-advanced-linear-algebra/02-quotients/01-quo-cosets.md
-source_hash: "0558e956"
+source_hash: "5a5173e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu bölümde $V$, bir $F$ cismi üzerinde bir vektör uzayıdır ve $W$, $V$'nin
 ::: definition def:quo-coset (Yan küme)
 $V$ içindeki bir $v$ için, $W$'nin $v$'den geçen **yan küme**si (coset) şu kümedir:
 $$ v + W = \{v + w : w \in W\} . $$
+:::
+
+::: lean def:quo-coset
 :::
 
 $\mathbb{R}^2$'de bir $W$ doğrusu için yan kümeler, @fig:quo-opening içindeki resimde olduğu gibi, $W$'ye paralel doğrulardır. $\mathbb{R}^3$'te bir $W$ düzlemi için yan kümeler, $W$'ye paralel düzlemlerdir (@fig:quo-cosets-planes). $0 + W$ yan kümesi $W$'nin kendisidir.

@@ -1,7 +1,7 @@
 ---
 title: Spektral yarıçap
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "9f98f4d2"
+source_hash: "0f5176c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $n \times n$ boyutlu karmaşık bir $A$ matrisinin **spektral yarıçap**ı (spe
 $$ \rho(A) = \max \{ |\lambda| : \lambda \text{, şu matrisin bir özdeğeri: } A \} . $$
 :::
 
+::: lean def:man-spectral-radius
+:::
+
 $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ dönmesinin özdeğerleri $\pm i$'dir ve $\rho = 1$'dir. $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ matrisi için $\rho = 0$'dır, ama bu matris 0 değildir. Bu yüzden $\rho$ bir norm değildir. $\rho$, her operatör normu için bir alt sınırdır.
 
 ::: proposition prop:man-rho-norm (Spektral yarıçap ve normlar)
@@ -21,6 +24,9 @@ $\lVert \cdot \rVert$, $\mathbb{C}^n$ üzerinde bir norm olsun. Her $n \times n$
 
 ::: proof
 $x \ne 0$ olmak üzere $Ax = \lambda x$ olsun. O zaman $|\lambda| \, \lVert x \rVert = \lVert Ax \rVert \le \lVert A \rVert \, \lVert x \rVert$ olur, dolayısıyla $|\lambda| \le \lVert A \rVert$ olur.
+:::
+
+::: lean prop:man-rho-norm
 :::
 
 Sınır, $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$ matrisinde olduğu gibi zayıf olabilir. Ama her matris için spektral yarıçapa yakın kalan bir norm vardır.
@@ -71,6 +77,9 @@ olur; burada seri eleman eleman yakınsar. Bir operatör normunda $\lVert A \rVe
 
 ::: proof
 $S_m = I + A + \dots + A^{m-1}$ olsun. O zaman $(I - A) S_m = I - A^m$ olur. $\varepsilon$ ve $\lVert \cdot \rVert_N$ değerlerini @thm:man-gelfand ispatındaki gibi seçin ve $q = \rho(A) + \varepsilon < 1$ alın. Bir $B$ matrisinin her elemanının büyüklüğü, bir $C'$ sabiti için en çok $C' \lVert B \rVert_N$'dir. Dolayısıyla $A^k$'nin her elemanının büyüklüğü en çok $C' q^k$'dir. Geometrik seriyle karşılaştırınca $S_m$, bir $S$ matrisine eleman eleman yakınsar. $A^m \to 0$ olduğundan $(I - A) S_m = I - A^m$ ifadesinin limiti $(I - A) S = I$ olur. Sınır için $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$ olur ve limitin normu da aynı sınıra uyar.
+:::
+
+::: lean prop:man-neumann
 :::
 
 Seri, bir yinelemenin ne zaman yakınsadığını açıklar. Bir yöntem, $x = Bx + c$ denklemini çözmek için herhangi bir $x_0$'dan başlar ve $x_{k+1} = B x_k + c$ hesaplar. Hata $e_k = x_k - x$ için $e_{k+1} = B e_k$ olur, dolayısıyla $e_k = B^k e_0$ olur. @thm:man-gelfand gereğince yöntem ancak ve ancak $\rho(B) < 1$ ise her başlangıçtan yakınsar ve o zaman $x = (I - B)^{-1} c = \sum_k B^k c$ olur. @exr:man-iteration bunu Jacobi yöntemine uygular.

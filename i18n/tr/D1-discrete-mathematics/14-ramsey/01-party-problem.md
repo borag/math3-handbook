@@ -1,7 +1,7 @@
 ---
 title: Parti problemi
 source: content/D1-discrete-mathematics/14-ramsey/01-party-problem.md
-source_hash: "f99db723"
+source_hash: "f8371e88"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Partideki altı kişiyi $K_6$ tam çizgesinin köşelerine yerleştirin. İki ki
 
 ::: definition def:monochromatic (Ayrıtların boyaması, tek renkli)
 $n \ge 1$ ve $r \ge 1$ olsun. $K_n$'nin ayrıtlarının $r$ renkle boyaması, $K_n$'nin ayrıtları kümesinden $\{1, \dots, r\}$ kümesine giden bir $c$ fonksiyonudur. Bir $S$ köşe kümesinin iki ucu da $S$'de olan her ayrıtı $i$ rengindeyse, $S$ kümesi $i$ renginde **tek renkli** (monochromatic) bir kümedir. $|S| = s$ ise $S$'ye $i$ renginde bir $K_s$ deriz. Tek renkli bir üçgen, 3 köşeli tek renkli bir kümedir.
+:::
+
+::: lean def:monochromatic
 :::
 
 İki renk olduğunda bunlara kırmızı ve mavi deriz. Tek köşeli bir kümenin ayrıtı yoktur, bu yüzden her renkte tek renklidir.

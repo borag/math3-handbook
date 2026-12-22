@@ -1,7 +1,7 @@
 ---
 title: Düzlem bölüntüleri ve eşkenar dörtgen döşemeleri
 source: content/D2-combinatorics/02-lgv/04-lgv-plane-partitions.md
-source_hash: "dae34108"
+source_hash: "4fc1c4a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Yığını, uzaktan $(1, 1, 1)$ yönünde bakan gözün gördüğü gibi düzlem
 Düzlemde $u, v \in \mathbb{Z}$ olmak üzere $u e_1 + v e_2$ noktalarından geçen ve $e_1$, $e_2$, $e_3$'e paralel olan doğrular düzlemi birim üçgenlere böler. Bir eşkenar dörtgen, ortak bir kenarı olan iki birim üçgenin birleşimidir. Bir bölgenin **eşkenar dörtgen döşemesi** (lozenge tiling), bölgeyi örten ve ortak iç noktası olmayan eşkenar dörtgenlerden oluşan bir kümedir.
 :::
 
+::: lean def:lgv-lozenge-tiling
+:::
+
 Bir eşkenar dörtgenin iki kenarı üç vektörden ikisine paraleldir, dolayısıyla üç tür eşkenar dörtgen vardır. $e_1 + e_2 + e_3 = 0$ olduğuna dikkat edin. Bu yüzden bir eşkenar dörtgenin kısa köşegeni üçüncü vektöre paraleldir ve her birim üçgenin üç yönün her birinde bir kenarı vardır. $(1, 1, 1)$ yönünden bakan göz, her yığının üstünü ve $+x$ ile $+y$ boyunca bakan yüzleri görür. Küp olmayan yerlerde tabanı ve iki arka duvarı görür. Bu yüzler, @fig:lgv-lozenges içindeki gibi $H(a, b, c)$'nin bir eşkenar dörtgen döşemesini oluşturur. $ab$ üst yüz, $+x$ boyunca bakan $bc$ yüz ve $+y$ boyunca bakan $ca$ yüz vardır.
 
 ::: figure fig:lgv-lozenges {fig=d2-lgv-lozenges width=0.62}
@@ -45,7 +48,7 @@ $\pi$ düzlem bölüntüsü, $H(2, 3, 2)$ altıgeninin bir eşkenar dörtgen dö
 
 Yollar, yan yana duran iki kafes yolu hakkında bir lemmadan gelir. Bir kafes yolu için E adımlarının yükseklikleri, bu adımların sırayla $y$-koordinatlarıdır.
 
-::: lemma lem:lgv-side-by-side (Yan yana yollar)
+::: lemma lem:lgv-side-by-side (Yan yana yollar) {lean="none: needs planar lattice-path geometry"}
 $L$, E adımları $h_1 \le \dots \le h_r$ yüksekliklerinde olan ve $(x_0, y_0)$ noktasından başlayan bir kafes yolu olsun. $L'$ ise $y'_0 \le y_0$ olmak üzere $(x_0 + 1, y'_0)$ noktasından başlayan, E adımları $r' \ge r$ olmak üzere $h'_1 \le \dots \le h'_{r'}$ yüksekliklerinde olan bir kafes yolu olsun. O zaman $L$ ile $L'$ ancak ve ancak $t = 1, \dots, r$ için $h'_t < h_t$ ise kesişmez. Bu durumda, iki yolun da eriştiği her yükseklikte $L'$'nin bütün noktaları $L$'nin bütün noktalarının sağındadır.
 :::
 
@@ -57,7 +60,7 @@ Bütün $t \le r$ için $h'_t < h_t$ olduğunu varsayın. $h_t \le h$ olan her $
 Şimdi bunun yerine bir $t \le r$ için $h'_t \ge h_t$ olduğunu varsayın ve böyle en küçük $t$'yi alın. $h = h_t$ olsun. $y'_0 \le y_0 \le h \le h'_t$ olduğundan iki yol da $h$ yüksekliğine erişir. $s < t$ için $h'_s < h_s \le h$ olur ve $s \ge t$ için $h'_s \ge h'_t \ge h$ olur. Bu yüzden $L'$'nin $h$ yüksekliğindeki en küçük $x$ değeri $x_0 + 1 + (t - 1) = x_0 + t$'dir. $L$'nin $h_1, \dots, h_t$ yüksekliklerindeki E adımlarının hepsi en çok $h$ yüksekliğindedir, bu yüzden $L$'nin orada en büyük $x$ değeri en az $x_0 + t$'dir ve en küçük $x$ değeri en çok $x_0 + t - 1$'dir. Böylece $(x_0 + t, h)$ noktası iki yolun da üzerindedir.
 :::
 
-::: proposition prop:lgv-plane-partition-tiling (Bir düzlem bölüntüsünün üç resmi)
+::: proposition prop:lgv-plane-partition-tiling (Bir düzlem bölüntüsünün üç resmi) {lean="none: three bijections, long"}
 $i = 1, \dots, a$ için $A_i = (i, -i)$ ve $B_i = (i + b, c - i)$ olsun. $a \times b \times c$ kutusundaki düzlem bölüntüleri, $H(a, b, c)$'nin eşkenar dörtgen döşemeleri ve $i = 1, \dots, a$ için $A_i$'den $B_i$'ye giden ve kesişmeyen $L_i$ kafes yollarının listeleri arasında eşlemeler vardır.
 :::
 
@@ -79,7 +82,7 @@ Tersine, kesişmeyen $L_1, \dots, L_a$ yollarını alın ve ilk iki türden eşk
 
 ## MacMahon formülü
 
-::: theorem thm:lgv-macmahon-box (MacMahon'un kutu formülü)
+::: theorem thm:lgv-macmahon-box (MacMahon'un kutu formülü) {lean="none: rests on LGV and a determinant evaluation"}
 $a, b, c \ge 1$ için
 $$ \operatorname{PP}(a, b, c) = \det \left( \binom{b + c}{b - i + j} \right)_{i,j=1}^{a} = \prod_{i=1}^{a} \prod_{j=1}^{b} \prod_{k=1}^{c} \frac{i + j + k - 1}{i + j + k - 2} . $$ {#eq:lgv-macmahon}
 :::
@@ -105,7 +108,7 @@ for i := 1; i <= a; i++ {
 }
 ```
 
-::: corollary cor:lgv-tilings-of-hexagon (Bir altıgenin döşemeleri)
+::: corollary cor:lgv-tilings-of-hexagon (Bir altıgenin döşemeleri) {lean="none: rests on MacMahon"}
 $H(a, b, c)$'nin eşkenar dörtgen döşemelerinin sayısı @eq:lgv-macmahon içindeki çarpımdır. Özellikle $H(1, 1, 1)$'in 2, $H(2, 2, 2)$'nin 20 ve $H(3, 3, 3)$'ün 980 döşemesi vardır.
 :::
 

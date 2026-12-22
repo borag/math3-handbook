@@ -1,7 +1,7 @@
 ---
 title: Denemeler, doğum günleri ve kuponlar
 source: content/D1-discrete-mathematics/15-probability/06-birthdays-coupons.md
-source_hash: "e2467210"
+source_hash: "36eb918b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ \mathbb{E}[W_n] = \sum_{k=0}^{n} (1 - q)^k = \frac{1 - (1 - q)^{n+1}}{q} . $$
 Her sonuçta $Y = \sum_{k=0}^{m-1} \chi_{\{Y > k\}}$ olur, çünkü göstergelerden tam $Y$ tanesi 1'dir: $k < Y$ olanlar. Doğrusallığı kullanarak beklenen değeri alın. $W_n$ için $m = n + 1$'dir ve $k \le n$ için $\{W_n > k\}$ olayı “ilk $k$ deneme başarısız olur” olayıdır; geometrik toplam kapalı biçimi verir.
 :::
 
+::: lean prop:dp-tail-sum
+:::
+
 $n$ büyüdükçe $\mathbb{E}[W_n]$ artarak $1/q$'ya yakınsar. Yani uzun vadede $q$ olasılıklı bir başarı için $1/q$ deneme beklersiniz: örneğin bir zarda 6 gelmesi için ortalama 6 atış. Sonsuz sayıda sonucu olan bir uzay, bütün deneme dizisini içerir ve $\mathbb{E}[W] = 1/q$ değerini kesin olarak verir. P1 böyle uzayları kurar ve aşağıda $1/q$ değerini kullanırız.
 
 ## Doğum günü problemi
@@ -60,6 +63,9 @@ Doğum günü aynı olan kişi çiftlerinin beklenen sayısı $\binom{n}{2} / N$
 
 ::: proof
 $n$ harfi birbirinden farklı olan kelimeler, $n$ kişiden $N$ güne giden birebir fonksiyonlardır ve @thm:count-injections gereğince bunlardan $N^{\underline{n}}$ tane vardır. $N^n$'ye bölün. Sınır için her çarpanda $1 - x \le e^{-x}$ eşitsizliğini ve $0 + 1 + \dots + (n - 1) = n(n - 1)/2$ eşitliğini kullanın. Çiftler için $A_{ij}$, $i$ ve $j$ numaralı kişilerin doğum gününün aynı olması olayı olsun. Bu olayın olasılığı $1/N$'dir ve @eq:dp-count-mean böyle $\binom{n}{2}$ terimi toplar.
+:::
+
+::: lean prop:birthday
 :::
 
 $N = 365$ için ortak bir doğum gününün olasılığı $1 - q_n$, $n = 23$'te $1/2$'yi aşar ve değeri yaklaşık $0.507$ olur. 23 kişide $\binom{23}{2} = 253$ çift vardır ve her çift $1/365$ olasılıkla eşleşir, dolayısıyla ortalama $0.69$ çift eşleşir. @fig:birthday-curve içindeki resim eğrinin tamamını gösteriyor; eğri hızla yükselir: 50 kişide ortak bir doğum günü neredeyse kesindir. Sınır nedenini gösterir. Bir çakışma, $n^2$ sayısı $N$ ile kıyaslanabilir olunca olası hâle gelir, yani $N$ çekilişten sonra değil, yaklaşık $\sqrt{N}$ çekilişten sonra.
@@ -93,6 +99,9 @@ Kutuların beklenen sayısı $\mathbb{E}[T] = n H_n$'dir.
 ::: proof
 Kutuları aşamalara bölün. $i = 0, 1, \dots, n - 1$ için $i$ numaralı aşama, elinizde $i$ çeşit olduğunda başlar ve yeni bir çeşit getiren kutuyla biter. $T_i$, $i$ numaralı aşamadaki kutu sayısı olsun, böylece $T = T_0 + T_1 + \dots + T_{n-1}$ olur. $i$ numaralı aşamada her kutu, önceki kutulardan bağımsız olarak $(n - i)/n$ olasılıkla yeni bir çeşit getirir. Dolayısıyla $T_i$, bu olasılıklı bir başarı için bekleme süresidir ve beklenen değeri $n/(n - i)$'dir. Doğrusallıktan şu çıkar:
 $$ \mathbb{E}[T] = \sum_{i=0}^{n-1} \frac{n}{n - i} = n \Bigl(\frac{1}{n} + \frac{1}{n - 1} + \dots + \frac{1}{1}\Bigr) = n H_n . $$
+:::
+
+::: lean prop:coupon-collector
 :::
 
 Yavaş olanlar son aşamalardır: son çeşit tek başına ortalama $n$ kutu gerektirir. Bölüm 16, $H_n$'nin $\ln n$ ile $\ln n + 1$ arasında kaldığını gösterir, dolayısıyla $\mathbb{E}[T]$, $n \ln n$'ye yakındır. $n = 50$ çeşit için $\mathbb{E}[T] = 50 H_{50} \approx 225$ olur. @fig:coupon-collector içindeki resim formülü bir simülasyonla karşılaştırıyor.

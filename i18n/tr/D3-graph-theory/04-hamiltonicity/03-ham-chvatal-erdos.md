@@ -1,14 +1,14 @@
 ---
 title: Chvátal-Erdős teoremi
 source: content/D3-graph-theory/04-hamiltonicity/03-ham-chvatal-erdos.md
-source_hash: "58859cac"
+source_hash: "cc0527ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Şimdiye kadarki koşullar dereceleri sayıyordu. Bir çizgenin dereceleri küçük olsa da yapısal bir nedenle Hamilton çizgesi olabilir: çizgeyi kesmek zordur ve çizgede birbirinden kaçan büyük bir köşe kümesi yoktur. Chvátal ve Erdős iki sayıyı karşılaştırdı [@chvatal1972]. Bölüm 1'deki $\kappa(G)$ bağlantılılığı, bir ayırıcı kümenin en küçük büyüklüğüdür. D1'deki $\alpha(G)$ bağımsızlık sayısı ise bir [[independent-set|bağımsız kümenin]] en büyük büyüklüğüdür.
 
-::: theorem thm:ham-chvatal-erdos (Chvátal ve Erdős)
+::: theorem thm:ham-chvatal-erdos (Chvátal ve Erdős) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 $G$ çizgesinin $n \ge 3$ köşesi olsun. $\kappa(G) \ge \alpha(G)$ ise $G$ bir Hamilton çizgesidir.
 :::
 
@@ -34,7 +34,7 @@ Teorem keskindir. $K_{k,k+1}$ çizgesinde $\kappa = k$ ve $\alpha = k + 1$'dir v
 
 $K_1$ ile katılım, yollar için olan biçimi verir.
 
-::: corollary cor:ham-path-chvatal-erdos (Yollar)
+::: corollary cor:ham-path-chvatal-erdos (Yollar) {lean="none: rests on thm:ham-chvatal-erdos"}
 $\kappa(G) \ge \alpha(G) - 1$ ise $G$ izlenebilirdir.
 :::
 

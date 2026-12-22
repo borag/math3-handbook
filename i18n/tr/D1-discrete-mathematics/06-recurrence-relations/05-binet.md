@@ -1,7 +1,7 @@
 ---
 title: Binet formülü ve altın oran
 source: content/D1-discrete-mathematics/06-recurrence-relations/05-binet.md
-source_hash: "8a21bcab"
+source_hash: "1213a52d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $F_n = F_{n-1} + F_{n-2}$ Fibonacci kuralının karakteristik polinomu $x^2 - x 
 
 ::: definition def:golden-ratio (Altın oran)
 $\phi = \frac{1 + \sqrt{5}}{2} \approx 1.618$ sayısına **altın oran** (golden ratio) denir. $x^2 - x - 1$ polinomunun öbür kökünü $\psi = \frac{1 - \sqrt{5}}{2} \approx -0.618$ ile gösteririz.
+:::
+
+::: lean def:golden-ratio
 :::
 
 $x^2 - x - 1$ polinomunun iki kökünün toplamı 1, çarpımı $-1$'dir, bu yüzden şunlar olur:
@@ -46,6 +49,9 @@ Her $n \ge 0$ için $F_n$, $\phi^n / \sqrt{5}$ sayısına en yakın tam sayıdı
 @eq:rec-binet gereğince $F_n - \phi^n/\sqrt{5} = -\psi^n/\sqrt{5}$ olur. $\lvert \psi \rvert < 1$ ve $\sqrt{5} > 2$ olduğundan bu farkın mutlak değeri $\frac12$'den küçüktür.
 :::
 
+::: lean prop:rec-fib-nearest
+:::
+
 Dolayısıyla $F_n$, @fig:rec-growth içindeki resmin gösterdiği gibi, $\phi$'nin bir kuvveti gibi büyür: her adımda yaklaşık 1.618 katına çıkar. Ondalık yazımda $F_n$ yaklaşık $n \log_{10} \phi \approx 0.209 n$ basamaklıdır: $F_{100} = 354\,224\,848\,179\,261\,915\,075$ sayısının 21 basamağı vardır. İki komşunun oranı, @fig:rec-ratio içindeki resimdeki gibi, $\phi$'ye yaklaşır.
 
 ::: proposition prop:rec-fib-ratio (Komşuların oranları)
@@ -56,6 +62,9 @@ bu fark tek $n$ için negatif, çift $n$ için pozitiftir ve mutlak değeri $0.6
 
 ::: proof
 @eq:rec-binet gereğince $\sqrt{5} (F_{n+1} - \phi F_n) = \phi^{n+1} - \psi^{n+1} - \phi^{n+1} + \phi \psi^n = \psi^n (\phi - \psi) = \sqrt{5} \, \psi^n$ olur. $F_n \ge 1$ sayısına bölün. İşaret, $\psi^n$'nin işaretidir ve $\lvert \psi \rvert < 0.62$ olur.
+:::
+
+::: lean prop:rec-fib-ratio
 :::
 
 ::: figure fig:rec-ratio {fig=d1-fibonacci-ratio width=0.85}
@@ -79,6 +88,9 @@ $m \ge 1$'i sabitleyin ve $n$ üzerinden güçlü tümevarım kullanın. $n = 0$
 $m = n = k \ge 1$ için formül $F_{2k} = F_k F_{k+1} + F_{k-1} F_k = F_k (F_{k+1} + F_{k-1})$ verir ve $F_{k-1} = F_{k+1} - F_k$ olur. $m = k + 1$ ve $n = k$ için formül $F_{2k+1} = F_{k+1}^2 + F_k^2$ verir. $F_0 = 0$ ve $F_1 = 1$ olduğundan iki eşitlik $k = 0$ için de geçerlidir.
 :::
 
+::: lean prop:rec-doubling
+:::
+
 İkiye katlama formülleri $(F_k, F_{k+1})$ ikilisini $(F_{2k}, F_{2k+1})$ ikilisine götürür, sonra tek bir toplama $(F_{2k+1}, F_{2k+2})$ ikilisini verir. $n$'yi 2 tabanında yazın ve bitlerini soldan okuyun. Şimdiye kadar okunan bitlerin oluşturduğu sayı $k$ ise, sonraki $\beta$ biti $k$'yi $2k + \beta$ yapar.
 
 ::: algorithm alg:fast-doubling (Hızlı ikiye katlama)
@@ -88,6 +100,9 @@ $m = n = k \ge 1$ için formül $F_{2k} = F_k F_{k+1} + F_{k-1} F_k = F_k (F_{k+
 4. | $(c, d) = \bigl( a(2b - a), \; a^2 + b^2 \bigr)$ olsun
 5. | $\beta_i = 1$ ise $(a, b) = (d, c + d)$ olsun, değilse $(a, b) = (c, d)$ olsun
 6. $a$'yı döndürün
+:::
+
+::: lean alg:fast-doubling
 :::
 
 Her turdan önce, $k$ şimdiye kadar okunan bitlerin oluşturduğu sayı olmak üzere $(a, b) = (F_k, F_{k+1})$ olur; başlangıçta $k = 0$'dır. @prop:rec-doubling gereğince tur $(a, b) = (F_{2k+\beta_i}, F_{2k+\beta_i+1})$ yapar; bu da sonraki $k$ için aynı değişmezdir. Son turdan sonra $k = n$ olur. Döngü $\ell \approx \log_2 n$ kez çalışır ve her turda birkaç çarpma yapılır. Go dilinde, `math/big` paketinin büyük tam sayılarıyla:

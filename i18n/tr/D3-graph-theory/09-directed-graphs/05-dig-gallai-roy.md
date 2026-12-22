@@ -1,7 +1,7 @@
 ---
 title: Yollar ve boyamalar
 source: content/D3-graph-theory/09-directed-graphs/05-dig-gallai-roy.md
-source_hash: "1aa25ebf"
+source_hash: "f021834b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Rédei teoremi, $K_n$'nin her yönlendirmesinde $n$ köşeli bir yönlü yol old
 
 ## Gallai-Roy teoremi
 
-::: theorem thm:dig-gallai-roy (Gallai-Roy teoremi)
+::: theorem thm:dig-gallai-roy (Gallai-Roy teoremi) {lean="none: the Digraph library of Mathlib has no directed paths; the proof is long"}
 Her $G$ çizgesi için şu eşitlik geçerlidir:
 $$ \chi(G) = 1 + \min_{D} \ell(D) , $$
 burada $D$, $G$'nin bütün yönlendirmeleri üzerinde dolaşır. Yani $G$'nin her yönlendirmesinde $\chi(G)$ köşeli bir yönlü yol vardır ve bir yönlendirmede bundan daha uzun yönlü yol yoktur.
@@ -26,7 +26,7 @@ $D_A$ içinde her yönlü yürüyüş bir yoldur, çünkü bir köşeyi tekrarla
 
 B. Roy 1967'de, T. Gallai 1968'de teoremi birbirlerinden bağımsız olarak buldu [@roy1967; @gallai1968]. @fig:dig-gallai-roy kolay yarıyı bir tekerlek üzerinde gösteriyor. $K_n$ için teorem Rédei teoremini bir kez daha verir.
 
-::: corollary cor:dig-redei-again (Rédei teoremi yeniden)
+::: corollary cor:dig-redei-again (Rédei teoremi yeniden) {lean="none: rests on the Gallai-Roy theorem"}
 $n$ köşeli her turnuvanın bir Hamilton yolu vardır.
 :::
 
@@ -44,7 +44,7 @@ Teorem bir minimaks formülüdür ama $\chi(G)$'yi hesaplamak için hızlı bir 
 
 İspattaki boyamadan gelen yönlendirme döngüsüzdür. Tersine, döngüsüz bir $D$ yönlendirmesi, $A$ bütün yayların kümesi alınarak ispattaki $c$ boyamasını verir. Bölüm 5'te Stanley teoremi (@thm:vcol-stanley) verilmişti: $n$ köşeli bir $G$ çizgesinin döngüsüz yönlendirmelerinin sayısı $a(G)$, $(-1)^n P(G, -1)$'dir. Artık bunu ispatlayabiliriz. $G/e$'nin $e$'nin iki ucunu birleştirdiğini ve iki ayrıt paralel hâle geldiğinde birini tuttuğunu hatırlayın.
 
-::: proposition prop:dig-acyclic-recursion (Silme ve daraltmayla döngüsüz yönlendirmeler)
+::: proposition prop:dig-acyclic-recursion (Silme ve daraltmayla döngüsüz yönlendirmeler) {lean="none: needs acyclic orientations and edge contraction, which Mathlib does not have"}
 Bir $G$ çizgesinin her $e$ ayrıtı için $a(G) = a(G - e) + a(G / e)$ olur.
 :::
 

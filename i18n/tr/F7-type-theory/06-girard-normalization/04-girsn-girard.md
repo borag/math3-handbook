@@ -1,7 +1,7 @@
 ---
 title: "Girard teoremi"
 source: content/F7-type-theory/06-girard-normalization/04-girsn-girard.md
-source_hash: "421a4a8a"
+source_hash: "d2accde5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $R$ ve $S$ aday olsun. Her $N \in R$ için $P[x := N] \in S$ ise $\lambda x.P \i
 
 ::: proof
 @lem:stlc-abstraction ispatı yalnızca $\mathrm{Red}_A$ ve $\mathrm{Red}_B$ için CR1, CR2 ve CR3'ü ve @lem:stlc-subst-step sonucunu kullanır. $R$ ve $S$ yerlerine konunca aynı ispat bu lemmayı verir.
+:::
+
+::: lean lem:girsn-abstraction
 :::
 
 @thm:stlc-tait teoreminde olduğu gibi, önerme bütün serbest değişkenlerin yerine aynı anda terim koyar. Bunun için @sec:stlc-tait kısmındaki eşzamanlı yerine koyma $M[\vec{x} := \vec{N}]$ ve onun @eq:stlc-simultaneous özelliği kullanılır.
@@ -40,6 +43,9 @@ Son kural ${\forall}\mathrm{I}$ ise $B = \forall X.A$ olur ve $\Gamma \vdash M :
 Son kural ${\forall}\mathrm{E}$ ise $B = A[X := C]$ olur ve $\Gamma \vdash M : \forall X.A$ sağlanır. Tümevarım hipotezi $M[\vec{x} := \vec{N}] \in [\![\forall X.A]\!]\rho$ sonucunu verir. $[\![C]\!]\rho$ kümesi @thm:girsn-candidates gereğince bir adaydır. Yani kesişimdeki $R$'lerden biridir ve @prop:girsn-substitution gereğince $M[\vec{x} := \vec{N}] \in [\![A]\!]\rho[X \mapsto [\![C]\!]\rho] = [\![A[X := C]]\!]\rho$ olur.
 :::
 
+::: lean thm:girsn-adequacy
+:::
+
 İmpredikatiflik ${\forall}\mathrm{E}$ durumunda devreye girer. $[\![C]\!]\rho$ adayı, $\forall X.A$'dan daha büyük bir tipin, hatta $\forall X.A$'nın kendisinin yorumu olabilir. Kesişim bütün adaylar üzerinden alındığı için bunu da kapsar. Tait'in @eq:girsn-tait-forall koşulu tam bu noktada başarısız oldu.
 
 @fig:girsn-adequacy, son kuralı $C = \mathrm{Nat}$ alan $\vdash \lambda x.x : \mathrm{Nat} \to \mathrm{Nat}$ türetimi üzerindeki tümevarımı izler.
@@ -56,6 +62,9 @@ Church ya da Curry biçiminde F sisteminde tiplenebilen her terim güçlü norma
 
 ::: proof
 Curry biçiminde $x_1 : A_1, \dots, x_n : A_n \vdash M : B$ olsun. $\rho$, her tip değişkenini SN'ye göndersin. SN, @prop:girsn-sn-candidate gereğince bir adaydır. Her $[\![A_i]\!]\rho$ kümesi @thm:girsn-candidates gereğince bir adaydır, bu yüzden $x_i$ değişkenini içerir. @thm:girsn-adequacy teoremi $N_i = x_i$ ile $M \in [\![B]\!]\rho$ sonucunu verir ve CR1 gereğince $[\![B]\!]\rho \subseteq \mathrm{SN}$ olur. Church biçimindeki bir türetim silindiğinde, silinmiş terimin Curry biçimindeki bir türetimi elde edilir. Böylece Church biçimindeki bir $M$ terimi için $|M| \in \mathrm{SN}$ olur ve @lem:girsn-erasure gereğince $M$ güçlü normalleşendir.
+:::
+
+::: lean thm:girsn-girard
 :::
 
 Bu, **Girard normalleşme teoremi** (Girard's normalization theorem) olarak bilinir. @thm:sysf-church-rosser ile birlikte her tipli terimin tek bir normal biçimi vardır ve her indirgeme ona ulaşır. Böylece @sec:sysf-encodings kısmında duyurulduğu gibi $\mathrm{Bool}$ tipindeki kapalı terimler $\mathrm{true}$ ya da $\mathrm{false}$ terimine indirgenir. İki tipli terim ancak ve ancak normal biçimleri eşit ise β-eşittir ve bunu bir program karara bağlayabilir.

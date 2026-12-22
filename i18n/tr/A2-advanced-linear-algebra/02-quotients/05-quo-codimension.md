@@ -1,7 +1,7 @@
 ---
 title: Koboyut
 source: content/A2-advanced-linear-algebra/02-quotients/05-quo-codimension.md
-source_hash: "faa026f4"
+source_hash: "a59cabce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $V/W$ bölüm uzayının boyutu, $V$'nin ne kadarının $W$'nin dışında kald�
 
 ::: definition def:quo-codimension (Koboyut)
 $V$'nin bir $W$ alt uzayı için $\operatorname{codim} W = \dim V/W$ sayısına $W$'nin **koboyut**u (codimension) denir.
+:::
+
+::: lean def:quo-codimension
 :::
 
 $V$ sonlu boyutlu olduğunda @thm:quo-dimension, $\operatorname{codim} W = \dim V - \dim W$ eşitliğini verir. $\mathbb{R}^3$ içindeki bir doğrunun koboyutu 2, bir düzlemin koboyutu 1, $\{0\}$ kümesinin koboyutu 3'tür. Koboyut, $W$'yi $V$ içinden ayıran bağımsız doğrusal koşulları sayar. Boyut ise $W$ içindeki serbest parametreleri sayar.

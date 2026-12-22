@@ -1,7 +1,7 @@
 ---
 title: Euler'in phi fonksiyonu
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/05-euler-totient.md
-source_hash: "ead75906"
+source_hash: "826e0999"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Girdi: bir $n \ge 1$ tam sayısı. Çıktı: $1 \le m \le n$ için $\varphi(m)$.
 1. Her $m \le n$ için $t(m) = m$ olsun.
 2. $p = 2, 3, \dots, n$ için: $t(p) = p$ ise $p$'nin $m \le n$ olan her $m$ katı için $t(m)$ yerine $t(m) - t(m)/p$ yazın.
 3. $t$'yi döndürün.
+:::
+
+::: lean alg:totient-sieve
 :::
 
 Bu neden doğrudur? $p$ işlenmeden hemen önce, çarpım $m$'yi bölen $q < p$ asalları üzerinden alınmak üzere $t(m) = m \prod (1 - 1/q)$ olur; dolayısıyla ancak ve ancak $p$'den küçük hiçbir asal $p$'yi bölmüyorsa, yani $p$ asalsa $t(p) = p$ olur. Bir $p$ asalı $m$'yi böldüğünde $t(m)$ hâlâ $p$ ile bölünür: $t(m) = (m / \prod q) \prod (q - 1)$ olur ve $p$, $m / \prod q$ sayısını böler. Yani $t(m) - t(m)/p = t(m) (1 - 1/p)$ bir tam sayıdır ve adımlar kesin kalır. Sonunda $m$'nin her asal çarpanı bir kez kullanılmıştır ve @eq:ie-totient gereğince $t(m) = \varphi(m)$ olur.

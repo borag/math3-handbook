@@ -1,7 +1,7 @@
 ---
 title: Artırıcı yollar
 source: content/D1-discrete-mathematics/12-matchings/04-augmenting-paths.md
-source_hash: "f423ddb3"
+source_hash: "be113842"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $M$, bir $G$ çizgesinde bir eşleme olsun. Ayrıtları sırayla $M$ içinde ola
 
 ::: definition def:augmenting-path (Artırıcı yol)
 $M$, bir $G$ çizgesinde bir eşleme olsun. $M$ için bir **artırıcı yol** (augmenting path), iki ucu da serbest olan ve en az bir ayrıtı bulunan bir değişimli yoldur.
+:::
+
+::: lean def:augmenting-path
 :::
 
 Artırıcı yolun ilk ve son ayrıtı $M$ içinde değildir, çünkü uçları serbesttir. Bu yüzden bir artırıcı yolda, bir $k \ge 0$ için, $M$ içinde $k$ ayrıt ve $M$ dışında $k + 1$ ayrıt vardır. İki ucu da serbest olan tek bir ayrıt, $k = 0$ olan bir artırıcı yoldur.
@@ -32,6 +35,9 @@ $P$ bir $M$ eşlemesi için bir artırıcı yol ise, $M \mathbin{\triangle} E(P)
 
 ::: proof
 Değişim, $P$ üzerindeki $k$ tane $M$ ayrıtını çıkarır ve $P$ yolunun öbür $k + 1$ ayrıtını ekler, böylece büyüklük bir artar. $P$ yolunun bir iç köşesi, $P$ yolunun $M$ içindeki bir ayrıtıyla örtülüyordu; değişimden sonra $P$ yolunun o köşedeki öbür ayrıtıyla örtülür. $P$ yolunun iki ucu serbestti; değişimden sonra her biri $P$ yolunun bir ayrıtıyla örtülür. $P$ dışındaki bir köşe, varsa $M$ ayrıtını korur ve bu ayrıt $P$ yoluna değmez. Bu yüzden hiçbir köşe yeni kümenin iki ayrıtının ucu olmaz.
+:::
+
+::: lean prop:match-switch
 :::
 
 ## Berge teoremi
@@ -67,6 +73,9 @@ $G$, tarafları $X$ ve $Y$ olan iki parçalı bir çizge olsun. Serbest bir $u \
 5. $M$ eşlemesini döndürün
 :::
 
+::: lean alg:bipartite-matching
+:::
+
 `examples/D1/matching` içindeki `Max` fonksiyonu bu adımları yapar. `try` fonksiyonu $X$ tarafının bir $u$ köşesinden arama yapar. Serbest olan bir $v$ komşusu, artırıcı yolu sonlandırır. Değilse arama, $v$ köşesinin eşinden devam eder. Arama başarılı olunca özyineleme, geri dönerken ayrıtları değiştirir:
 
 ```go file=examples/D1/matching/matching.go region=augment
@@ -95,7 +104,7 @@ for u := 0; u < g.L; u++ {
 
 Her arama her ayrıta en çok bir kez bakar. Bu yüzden $n$ köşeli ve $m$ ayrıtlı bir çizgede süresi $n + m$ ile orantılıdır. Algoritmanın tamamı $n (n + m)$ ile orantılı sürer.
 
-::: theorem thm:match-bipartite-correct (Algoritma doğrudur)
+::: theorem thm:match-bipartite-correct (Algoritma doğrudur) {lean="none: needs the other direction of Berge's theorem and an invariant of the search in `matchBipartite`; the proof is long"}
 İki parçalı bir çizge için @alg:bipartite-matching en büyük eşlemeyi döndürür.
 :::
 
@@ -112,7 +121,7 @@ Hopcroft ve Karp 1973'te daha hızlı bir yöntem buldu [@hopcroft1973]. Her tur
 Algoritma durduğunda son aramalar, eşlemenin en büyük olduğunun bir ispatını da verir. $Z$, $X$ tarafının serbest bir köşesinden başlayan değişimli bir yolun eriştiği köşelerin kümesi olsun. $X$ tarafının serbest köşeleri de bu kümeye dâhildir. Şunları tanımlayalım:
 $$ C = (X \setminus Z) \cup (Y \cap Z) , \qquad S = X \cap Z . $$
 
-::: proposition prop:match-cover-from-search (Arama bir örtü ve bir Hall kümesi verir)
+::: proposition prop:match-cover-from-search (Arama bir örtü ve bir Hall kümesi verir) {lean="none: needs the state of the last search of `matchBipartite`; the proof is long"}
 $M$, iki parçalı bir çizgenin en büyük eşlemesi olsun. O zaman $C$, $\lvert C \rvert = \lvert M \rvert$ olan bir köşe örtüsüdür. Ayrıca $N(S) = Y \cap Z$ ve $\lvert S \rvert - \lvert N(S) \rvert$, $X$ tarafının serbest köşelerinin sayısıdır.
 :::
 

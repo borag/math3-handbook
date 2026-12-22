@@ -1,7 +1,7 @@
 ---
 title: QR algoritması
 source: content/C1-numerical-analysis/09-eigenvalue-computation/04-evc-qr.md
-source_hash: "05fa80a6"
+source_hash: "5592b750"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $A$, $n \times n$ boyutlu olsun ve $\hat Q_0$, ortonormal sütunlu $n \times p$ boyutlu bir matris olsun. $k = 1, 2, \dots$ için şunları hesaplayan yönteme **eş zamanlı yineleme** (simultaneous iteration) denir:
 $$ Z_k = A \hat Q_{k - 1} , \qquad Z_k = \hat Q_k \hat R_k , $$
 burada $\hat Q_k \hat R_k$, $Z_k$'nin QR ayrışımıdır ve $\hat R_k$'nın köşegeni pozitiftir.
+:::
+
+::: lean def:evc-simultaneous
 :::
 
 $\hat Q_k$'nın ilk sütunu kuvvet yöntemini işletir. İlk $i$ sütunun gerdiği uzay, $\hat Q_0$'ın ilk $i$ sütununun gerdiği uzaya $A^k$ uygulanarak elde edilir; QR ayrışımı yalnızca bu uzay için bir ortonormal taban seçer. $\lvert \lambda_i \rvert > \lvert \lambda_{i + 1} \rvert$ olduğunda bu uzay, $v_1, \dots, v_i$ vektörlerinin gerdiği değişmez alt uzaya $\lvert \lambda_{i + 1} / \lambda_i \rvert$ hızıyla yakınsar [@golubvanloan2013, Kısım 7.3]. Dolayısıyla $\hat Q_k$'nın ilk $i - 1$ sütuna ortogonal olan $i$. sütunu, bu alt uzayda $v_1, \dots, v_{i - 1}$ vektörlerine ortogonal olan yöne yakınsar.
@@ -44,6 +47,9 @@ $$ A^{k} = A \bar Q_{k - 1} \bar R_{k - 1} = \bar Q_{k - 1} A_{k - 1} \bar R_{k 
 olur. Burada ikinci adım $A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1}$ eşitliğini kullanır. Son iddia için $\hat Q_{k - 1} = \bar Q_{k - 1}$ olsun. O zaman $Z_k = A \bar Q_{k - 1} = \bar Q_{k - 1} A_{k - 1} = \bar Q_k R_k$ olur ve bu, köşegeni pozitif bir QR ayrışımıdır. $Z_k$ tersinir olduğundan bu ayrışım tektir, dolayısıyla $\hat Q_k = \bar Q_k$.
 :::
 
+::: lean thm:evc-qr-simultaneous
+:::
+
 Yani $A_k$'nın $(i, j)$ elemanı, $\bar Q_k$'nın $q_i$ sütunları için $q_i^{\mathsf T} A q_j$'dir. $\lvert \lambda_1 \rvert > \dots > \lvert \lambda_n \rvert$ olan simetrik bir $A$ için köşegen dışı elemanlar 0'a yakınsar ve $(j + 1, j)$ alt köşegen elemanı her adımda yaklaşık $\lvert \lambda_{j + 1} / \lambda_j \rvert$ çarpanıyla küçülür [@trefethenbau1997, Ders 28]. QR algoritması bu işi açıkça $A^k$ hesaplamadan yapar ve ortogonal çarpanlar onu geriye doğru kararlı tutar. A2 önce $A$'yı Hessenberg biçimine indirger (@thm:nla-hessenberg), çünkü bir QR adımı bu biçimi korur ve o zaman $O(n^{2})$ flop tutar (@thm:nla-qr-step); simetrik bir matris üç köşegenli olur ve bir adım $O(n)$ tutar.
 
 @fig:evc-qr içindeki (a) resminde, @fig:evc-rqi içindeki üç köşegenli $B$ matrisi üzerinde kaydırmasız 40 adım çalıştırılır. Dört alt köşegen elemanı $0.73$, $0.71$, $0.60$ ve $0.14$ çarpanlarıyla küçülür. Yalnızca sonuncusu işe yarar bir sürede yakınsar.
@@ -62,6 +68,9 @@ $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ alın. Özdeğerleri $1$ ve $
 $H$'nin sondaki $2 \times 2$ bloğu $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ olsun. **Wilkinson kaydırması** (Wilkinson shift), bu bloğun $d$'ye daha yakın olan özdeğeridir. Simetrik bir blok ($c = b$) için bu kaydırma şudur:
 $$ s = d - \frac{\operatorname{sign}(\delta) \, b^{2}}{\lvert \delta \rvert + \sqrt{\delta^{2} + b^{2}}} , \qquad \delta = \frac{a - d}{2} , $$ {#eq:evc-wilkinson-shift}
 burada $\operatorname{sign}(0) = 1$ alınır.
+:::
+
+::: lean def:evc-wilkinson-shift
 :::
 
 @ex:evc-qr-stall örneğinde blok bütün matristir ve Wilkinson kaydırması kesin bir özdeğerdir, bu yüzden tek adımda deflasyon olur. Genel durumda kaydırma, yakınsamaya yakınken Rayleigh kaydırması kadar iyidir, çünkü o zaman $b$ küçüktür ve $s - d = O(b^{2})$ olur. Yakınsamadan uzakken ise matrisin daha büyük bir kısmını kullanır. Wilkinson, simetrik üç köşegenli bir matris için bu kaydırmalı QR algoritmasının her zaman yakınsadığını ispatladı [@wilkinson1968]. Uygulamada her özdeğer için iki ya da üç adım gerekir. `Eig` fonksiyonunun kaydırmalı döngüsü, deflasyon testiyle birlikte şöyledir:

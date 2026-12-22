@@ -1,7 +1,7 @@
 ---
 title: "Sonuçlar"
 source: content/D4-probabilistic-method/12-thresholds/05-kkc-consequences.md
-source_hash: "a28dec64"
+source_hash: "7880cd75"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ olur. $\ln (m - s) \le \ln m$ olduğundan sağ taraf en az $m \ln m - (m - s) \l
 
 ## Hamilton döngüleri
 
-::: theorem thm:kkc-hamilton (Hamilton döngüleri)
+::: theorem thm:kkc-hamilton (Hamilton döngüleri) {lean="none: rests on cor:kkc-fknp"}
 $n \ge 3$ olsun ve $\mathcal{F}$, $[n]$ üzerindeki, Hamilton döngüsü olan çizgelerin yukarı kümesi olsun. O zaman
 $$ p_c(\mathcal{F}) \le \frac{32 e \big( \lfloor \log_2 n \rfloor + 1 \big)}{n - 1} . $$
 :::
@@ -45,7 +45,7 @@ $G(n, p)$ içinde Hamilton döngüleri; logaritmik eksenler üzerinde $n p$, $n$
 
 Bölümün başı, rastgele bir $3$-düzgün hiperçizgede bir mükemmel eşlemenin eşiğini sordu. Aynı yöntem bunu, sabit bir çarpan farkıyla, her $k$ düzgünlüğü için yanıtlar.
 
-::: theorem thm:kkc-hypergraph-matching (Düzgün hiperçizgelerin mükemmel eşlemeleri)
+::: theorem thm:kkc-hypergraph-matching (Düzgün hiperçizgelerin mükemmel eşlemeleri) {lean="none: rests on cor:kkc-fknp"}
 $k \ge 2$ olsun ve $n \ge k$, $k$'nin bir katı olsun. $X$, $[n]$'nin büyüklüğü $k$ olan $\binom{n}{k}$ alt kümesinin kümesi; $\mathcal{F}$ de $X$ üzerinde, $[n]$ köşe kümeli ve mükemmel eşlemesi olan $k$-düzgün hiperçizgelerin yukarı kümesi olsun. O zaman
 $$ p_c(\mathcal{F}) \le 16 \Big( \frac{e k}{n} \Big)^{k-1} \Big( \Big\lfloor \log_2 \frac{n}{k} \Big\rfloor + 1 \Big) . $$
 :::
@@ -62,7 +62,7 @@ olur; son adım, $m = n/k$ ile @lem:kkc-falling gereğincedir. Demek ki $M$'nin 
 
 $k = 3$ için sınır $\ln n / n^2$ mertebesindedir; bu, bölümün başının yalıtılmış köşelerden bulduğu mertebedir. $k = 2$ için, $G(n, p)$'nin mükemmel eşlemeleri için $p_c \le 32 e \big( \lfloor \log_2 (n/2) \rfloor + 1 \big)/n$ verir. Johansson, Kahn ve Vu daha fazlasını ispatladı.
 
-::: proposition prop:kkc-jkv (Shamir problemi, ispatsız)
+::: proposition prop:kkc-jkv (Shamir problemi, ispatsız) {lean="none: a cited result, stated without proof in the book"}
 Her $k \ge 2$ için şöyle bir $C_k$ sabiti vardır. $p = C_k \ln n / n^{k-1}$ olsun ve $n$, $k$'nin katları boyunca sonsuza gitsin. O zaman $[n]$ üzerindeki rastgele $k$-düzgün hiperçizgenin, $1$'e yakınsayan bir olasılıkla, bir mükemmel eşlemesi vardır [@johanssonkahnvu2008].
 :::
 
@@ -72,7 +72,7 @@ Her $k \ge 2$ için şöyle bir $C_k$ sabiti vardır. $p = C_k \ln n / n^{k-1}$ 
 
 $Y$, $n \ge 2$ olmak üzere $[n]$ üzerinde, en büyük derecesi $\Delta$ olan bir ağaç olsun. $Y$'nin bir *kopyası*, $[n]$'nin bir $\sigma$ permütasyonu için $\sigma(Y) = \{ \sigma(u) \sigma(v) : uv \in Y \}$ ayrıt kümesidir. $\mathcal{F}$, $[n]$ üzerindeki, $Y$'nin bir kopyasını içeren çizgelerin yukarı kümesi olsun. Minimal elemanları, her birinde $\ell = n - 1$ ayrıt olan kopyalardır.
 
-::: proposition prop:kkc-spanning-tree (Kapsayan ağaçlar)
+::: proposition prop:kkc-spanning-tree (Kapsayan ağaçlar) {lean="none: rests on cor:kkc-fknp"}
 $n \ge 2$ olmak üzere $[n]$ üzerinde, en büyük derecesi $\Delta$ olan bir $Y$ ağacı için
 $$ p_c(\mathcal{F}) \le \frac{16 e^2 \Delta \big( \lfloor \log_2 (n - 1) \rfloor + 1 \big)}{n} . $$
 :::
@@ -87,7 +87,7 @@ olur. Demek ki $S$'nin dağılımı, $\tau = e^2 \Delta / n$ ile $\tau$-yayılm�
 
 Bir yol için $\Delta = 2$'dir ve sınır $\ln n / n$ mertebesindedir; kapsayan bir yolu olan bir çizgenin yalıtılmış köşesi olmadığından bu mertebe doğrudur. Bir yıldız için $\Delta = n - 1$'dir ve sınır işe yaramaz; böyle de olmalıdır: yıldız, derecesi $n - 1$ olan bir köşe gerektirir ve böyle bir köşe yalnızca $1$ yakınındaki $p$ için ortaya çıkar. Derecenin sınırlı olduğu durumda mertebesi doğru olan sınırı Montgomery ispatladı; bu sınırı Kahn sanı olarak ortaya atmıştı.
 
-::: proposition prop:kkc-montgomery (Kapsayan ağaçlar, ispatsız)
+::: proposition prop:kkc-montgomery (Kapsayan ağaçlar, ispatsız) {lean="none: a cited result, stated without proof in the book"}
 Her $\Delta$ için şöyle bir $C_\Delta$ sabiti vardır. Her $n$ için $Y_n$, $[n]$ üzerinde, en büyük derecesi en çok $\Delta$ olan bir ağaç olsun. O zaman $G(n, C_\Delta \ln n / n)$ rastgele çizgesi, $1$'e yakınsayan bir olasılıkla, $Y_n$'nin bir kopyasını içerir [@montgomery2019].
 :::
 

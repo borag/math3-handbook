@@ -1,7 +1,7 @@
 ---
 title: Euler'in p(n) için indirgeme bağıntısı
 source: content/D2-combinatorics/05-partition-identities/04-ptid-recurrence.md
-source_hash: "b3857fb4"
+source_hash: "a6efac83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ yani $p(n) = p(n - 1) + p(n - 2) - p(n - 5) - p(n - 7) + p(n - 12) + p(n - 15) -
 @eq:ptid-euler-product gereğince $(q; q)_\infty \cdot \sum_{m \ge 0} p(m) q^m = 1$ olur. Birinci çarpanı @eq:ptid-pentagonal ile yazın ve $n \ge 1$ için $q^n$ katsayılarını karşılaştırın:
 $$ \sum_{k = -\infty}^{\infty} (-1)^k \, p\bigl(n - k(3k - 1)/2\bigr) = 0 . $$
 $k = 0$ terimi $p(n)$'dir. Diğer terimleri sağ tarafa geçirin ve $k$ ile $-k$'yi bir arada toplayın.
+:::
+
+::: lean thm:ptid-euler-recurrence
 :::
 
 Toplam, beşgen sayılar $n$'yi geçince durur. $n = 30$ için 30'a kadar olan genelleştirilmiş beşgen sayılar $1, 2, 5, 7, 12, 15, 22, 26$'dır ve
@@ -82,7 +85,7 @@ D1, `examples/D1/partitions` içinde $p(n)$ değerini çarpımla hesapladı. O p
 
 $\sigma(n)$, $n$'nin pozitif bölenlerinin toplamı olsun; örneğin $\sigma(6) = 1 + 2 + 3 + 6 = 12$. Bu fonksiyon çarpmadan, $p(n)$ ise toplamadan gelir. Ama Euler, $\sigma(n)$'nin $p(n)$'nin indirgeme bağıntısını tek bir değişiklikle sağladığını buldu.
 
-::: theorem thm:ptid-sigma-recurrence (Bölenlerin toplamı için Euler'in indirgeme bağıntısı)
+::: theorem thm:ptid-sigma-recurrence (Bölenlerin toplamı için Euler'in indirgeme bağıntısı) {lean="none: needs the logarithmic derivative of the Euler product"}
 $m < 0$ için $\sigma(m) = 0$ alın. Her $n \ge 1$ için
 $$ \sigma(n) = \sum_{k \ge 1} (-1)^{k+1} \Bigl( \sigma\bigl(n - \tfrac{k(3k-1)}{2}\bigr) + \sigma\bigl(n - \tfrac{k(3k+1)}{2}\bigr) \Bigr) , $$ {#eq:ptid-sigma-recurrence}
 burada $\sigma(0)$ terimi $n$ olarak okunur.

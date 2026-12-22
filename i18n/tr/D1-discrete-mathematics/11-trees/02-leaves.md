@@ -1,7 +1,7 @@
 ---
 title: Yapraklar ve ağaçlarda tümevarım
 source: content/D1-discrete-mathematics/11-trees/02-leaves.md
-source_hash: "209ce395"
+source_hash: "77876a12"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:leaf (Yaprak)
 Bir çizgenin derecesi 1 olan köşesine **yaprak** (leaf) denir. Bir ağacın yaprak olmayan köşesine [iç köşe]{.idx} denir.
+:::
+
+::: lean def:leaf
 :::
 
 ::: proposition prop:tree-two-leaves (İki yaprak)
@@ -43,6 +46,9 @@ $T$, $n \ge 2$ köşeli bir ağaç ve $v$ bir yaprağı olsun. O zaman $T - v$, 
 
 ::: proof
 $T$ döngü içermediği için $T - v$ de döngü içermez. $x$, $y$, $T - v$ çizgesinin köşeleri olsun. $T$ içinde $x$'ten $y$'ye giden yol $v$'den geçmez, çünkü bir yolun iç köşesinin yol üzerinde iki komşusu vardır ve $v$'nin yalnızca bir komşusu vardır. Demek ki yol $T - v$ içindedir ve $T - v$ bağlantılıdır. Karşıt için, yeni çizge bağlantılıdır ve $T'$ çizgesinin $n'$ köşesi varsa yeni çizgenin $n' + 1$ köşesi ve $n'$ ayrıtı vardır. Bu yüzden @thm:tree-characterizations gereğince bir ağaçtır.
+:::
+
+::: lean prop:tree-remove-leaf
 :::
 
 Böylece her ağaç, tek bir köşeden başlayarak yapraklar birer birer eklenerek kurulur ve bütün ağaçlar hakkındaki bir önerme $n$ üzerinden tümevarımla ispatlanabilir. Adımda $n + 1$ köşeli bir $T$ ağacı alınır, bir $v$ yaprağı çıkarılır, $T - v$ ağacına tümevarım hipotezi uygulanır ve $v$ yerine konur.

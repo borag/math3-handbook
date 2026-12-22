@@ -1,7 +1,7 @@
 ---
 title: Tensör çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/02-tp-construction.md
-source_hash: "81eea504"
+source_hash: "2375812c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $V$ ve $W$, $F$ üzerinde vektör uzayları olsun. Bir $V \otimes W$ vektör uzayı, $(v, w) \mapsto v \otimes w$ ile yazılan bir $V \times W \to V \otimes W$ çift doğrusal dönüşümüyle birlikte şu koşulu sağlıyorsa bu uzaya $V$ ile $W$'nin bir **tensör çarpımı** (tensor product) denir: her $U$ vektör uzayı ve her $\beta : V \times W \to U$ çift doğrusal dönüşümü için şu eşitliği sağlayan tek bir $\tilde\beta : V \otimes W \to U$ doğrusal dönüşümü vardır:
 $$ \tilde\beta(v \otimes w) = \beta(v, w) \quad \text{şu değerlerin her biri için: } v \in V, \ w \in W. $$ {#eq:tp-universal}
 $V \otimes W$ uzayının elemanlarına tensör denir.
+:::
+
+::: lean def:tp-tensor-product
 :::
 
 Bu, Bölüm 2'deki bölüm uzayında olduğu gibi evrensel bir özelliktir: uzay, kendisinden çıkan dönüşümlerle betimlenir. $\otimes$ çift doğrusal dönüşümü, $V \times W$ üzerindeki en genel çift doğrusal dönüşümdür; yani diğer her çift doğrusal dönüşüm onun üzerinden çarpanlara ayrılır.
@@ -33,6 +36,9 @@ $T = E / R$ olsun (@def:quo-quotient-space) ve $v \otimes w$, $\delta_{(v, w)}$'
 $\beta : V \times W \to U$ çift doğrusal olsun. @thm:fld-free-on-basis gereğince $L(\delta_{(v, w)}) = \beta(v, w)$ koşulunu sağlayan tek bir $L : E \to U$ doğrusal dönüşümü vardır. $\beta$ çift doğrusal olduğundan $L$, $R$'nin dört tür üretecinin her birini sıfıra gönderir; yani $L$, $R$ üzerinde sıfırdır. Bölüm uzayının evrensel özelliği (@thm:quo-universal) gereğince $\tilde\beta(v \otimes w) = L(\delta_{(v, w)}) = \beta(v, w)$ koşulunu sağlayan bir $\tilde\beta : T \to U$ doğrusal dönüşümü vardır. Böyle tek bir dönüşüm vardır: $\delta_{(v, w)}$ vektörleri $E$'yi gerer, dolayısıyla onların sınıfları olan $v \otimes w$ elemanları $T$'yi gerer ve doğrusal bir dönüşüm, bir germe kümesi üzerindeki değerleriyle belirlenir.
 :::
 
+::: lean thm:tp-universal
+:::
+
 Teklik kısmı sayesinde *tensör çarpımından* söz edebiliriz ve bu özelliğe sahip her uzay için $V \otimes W$ yazarız. İspattaki $E$ uzayı çok büyüktür: $V = W = \mathbb{R}^2$ için düzlemin her nokta çifti başına bir taban vektörü vardır. Bu yapı yalnızca bir kez, uzayın var olduğunu bilmek için kullanılır. Bundan sonra yalnızca evrensel özelliği ve @thm:tp-basis ile verilen tabanı kullanırız.
 
 Cisim önemli olduğunda $V \otimes_F W$ yazarız. Bu durum @sec:tp-extension kısmında ortaya çıkar. Orada $\mathbb{C}$, hem $\mathbb{R}$ hem de $\mathbb{C}$ üzerinde bir vektör uzayıdır ve iki tensör çarpımı birbirinden farklıdır.
@@ -41,6 +47,9 @@ Cisim önemli olduğunda $V \otimes_F W$ yazarız. Bu durum @sec:tp-extension k�
 
 ::: definition def:tp-pure-tensor (Saf tensör)
 $v \in V$ ve $w \in W$ olmak üzere $v \otimes w$ biçimindeki bir tensöre **saf tensör** (pure tensor) denir. Başka kitaplar buna basit ya da ayrışabilir tensör der.
+:::
+
+::: lean def:tp-pure-tensor
 :::
 
 $\otimes$ çift doğrusal olduğundan saf tensörler şu kurallara uyar:
@@ -53,6 +62,9 @@ $V \otimes W$'nin her elemanı, saf tensörlerin $v_1 \otimes w_1 + \dots + v_r 
 
 ::: proof
 Saf tensörler $V \otimes W$'yi gerer, bu yüzden her tensör $\sum_k c_k (v_k \otimes w_k)$ biçiminde bir bileşimdir ve $c_k(v_k \otimes w_k) = (c_k v_k) \otimes w_k$ saftır.
+:::
+
+::: lean prop:tp-sum-of-pure
 :::
 
 ::: pitfall pit:tp-not-pure (Her tensör saf değildir)

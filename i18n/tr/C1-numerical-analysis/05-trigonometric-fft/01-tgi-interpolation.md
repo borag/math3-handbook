@@ -1,7 +1,7 @@
 ---
 title: Periyodik verilerin interpolasyonu
 source: content/C1-numerical-analysis/05-trigonometric-fft/01-tgi-interpolation.md
-source_hash: "9c0b0f03"
+source_hash: "538f461e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Ters dönüşüm de bir ileri dönüşümdür: $f = \frac{1}{N} \overline{G}$, b
 @prop:cip-dft-unitary gereğince elemanları $\omega^{jk}/\sqrt{N}$ olan $U$ matrisi üniterdir ve $F = \sqrt{N} \, U^{*} f$ olur. Buradan $f = U U^{*} f = \frac{1}{\sqrt{N}} U F$ bulunur ve bu, @eq:tgi-inverse eşitliğidir. İkinci iddia için $G_j = \sum_k \overline{F_k} \, \omega^{-jk}$ olduğundan $\overline{G_j} = \sum_k F_k \, \omega^{jk} = N f_j$ olur.
 :::
 
+::: lean prop:tgi-inverse
+:::
+
 Yani ileri dönüşüm için yazılmış bir program, iki eşlenik alma ve $N$'ye bölme ile ters dönüşümü de hesaplar.
 
 ## İnterpolasyon polinomu
@@ -38,6 +41,9 @@ $$ p(x) = \sum_{k = -n}^{n} \tilde{c}_k \, e^{ikx} . $$
 Çift $N = 2n$ için şudur:
 $$ p(x) = \sum_{k = -n + 1}^{n - 1} \tilde{c}_k \, e^{ikx} + \tilde{c}_n \cos nx . $$ {#eq:tgi-interpolant}
 Her iki durumda da $\tilde{c}_k$, @eq:tgi-coefficients ile verilir.
+:::
+
+::: lean def:tgi-interpolant
 :::
 
 Tanımdaki dalgaların gerdiği uzaya $\mathcal{T}_N$ deriz: tek $N$ için $\lvert k \rvert \le n$ olan $e^{ikx}$ dalgaları, çift $N$ için $\lvert k \rvert < n$ olan $e^{ikx}$ dalgaları ve $\cos nx$. Her iki durumda boyutu $N$'dir.

@@ -1,7 +1,7 @@
 ---
 title: Bir operatörün modülü
 source: content/A2-advanced-linear-algebra/07-rational-form/01-rcf-module.md
-source_hash: "cac68965"
+source_hash: "9cb8f4e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $T$, $V$ üzerinde ve $T'$, $V'$ üzerinde etki etsin; ikisi de $F$ üzerinde ol
 3. Bu, tersinir bir $S$ için madde 2'dir. Matrisler için tersinir bir $S: F^n \to F^n$ dönüşümü tersinir bir matristir ve $B = SAS^{-1}$ benzerliğin tanımıdır.
 4. Bu, $m_T$'nin tanımıdır (@thm:minp-minimal-polynomial).
 5. $v$'yi içeren her alt modül her $p(T)v$ vektörünü içerir. Bu vektörlerin kümesi bir alt modüldür, çünkü $q \cdot p(T)v = (qp)(T)v$.
+:::
+
+::: lean prop:rcf-dictionary
 :::
 
 @fig:rcf-dictionary içindeki resim iki dili yan yana koyar. Bölümün geri kalanı her ikisinde de çalışır. Önermeler matrisler ve benzerlik hakkındadır. İspatlar çoğu zaman modüller diliyle daha iyi okunur.

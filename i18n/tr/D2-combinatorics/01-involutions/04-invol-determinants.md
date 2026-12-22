@@ -1,7 +1,7 @@
 ---
 title: Determinantlar işaretli toplamlar olarak
 source: content/D2-combinatorics/01-involutions/04-invol-determinants.md
-source_hash: "7a04d293"
+source_hash: "27345114"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ burada toplam $[n]$ üzerindeki bütün turnuvalar üzerinden alınır. $n = 3$ 
 
 Bir turnuvada oyuncular, her oyuncu sıralamada kendinden aşağıdaki bütün oyuncuları yenecek biçimde sıralanabiliyorsa bu turnuvaya [geçişli]{.idx} denir. O zaman puanlar, bir sırayla, $0, 1, \dots, n - 1$ olur. Bunun karşıtı da doğrudur.
 
-::: lemma lem:invol-distinct-scores (Farklı puanlar)
+::: lemma lem:invol-distinct-scores (Farklı puanlar) {lean="none: tournaments are not defined in D2 or Mathlib; the transitivity proof is long"}
 Puanlarının hepsi farklı olan $[n]$ üzerindeki bir turnuva geçişlidir.
 :::
 

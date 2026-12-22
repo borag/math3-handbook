@@ -1,7 +1,7 @@
 ---
 title: Cebirsel bağlantılılık
 source: content/D3-graph-theory/10-graphs-and-matrices/07-gmx-algebraic-connectivity.md
-source_hash: "e363d5c9"
+source_hash: "fe1584f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $P_n$ yol çizgesi düzenli değildir. Laplace özdeğerleri $j = 0, \dots, n - 
 
 ## Cebirsel bağlantılılık ve köşe bağlantılılığı
 
-::: theorem thm:gmx-fiedler (Fiedler sınırı)
+::: theorem thm:gmx-fiedler (Fiedler sınırı) {lean="none: needs the algebraic connectivity and the vertex connectivity; the proof is long"}
 $G$ tam çizge değilse $\mu_2 \le \kappa(G)$ olur.
 :::
 
@@ -49,7 +49,7 @@ Bir $X$ köşe kümesi için $e(X, \bar X)$, $X$'ten tümleyenine giden ayrıtla
 $$ h(G) = \min \left\{ \frac{e(X, \bar X)}{|X|} : 0 < |X| \le n/2 \right\} . $$
 Küçük bir $h(G)$, büyük bir parçayı ayıran küçük bir kesim demektir, yani bir darboğazdır. $h(G)$ ile $\mu_2$'yi [ayrık Cheeger eşitsizliği]{.idx} karşılaştırır.
 
-::: theorem thm:gmx-cheeger (Ayrık Cheeger eşitsizliği)
+::: theorem thm:gmx-cheeger (Ayrık Cheeger eşitsizliği) {lean="none: the discrete Cheeger inequality is not in Mathlib; the proof is long"}
 Her $G$ çizgesi için $\mu_2 \le 2h(G)$ olur. $G$ çizgesi $k$-düzenliyse $h(G) \le \sqrt{2k\mu_2}$ olur.
 :::
 

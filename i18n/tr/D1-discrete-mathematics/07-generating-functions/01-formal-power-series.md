@@ -1,7 +1,7 @@
 ---
 title: Dizilerin kuvvet serisi olarak yazılması
 source: content/D1-discrete-mathematics/07-generating-functions/01-formal-power-series.md
-source_hash: "8c791d15"
+source_hash: "918b44ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ A(x) = \sum_{n \ge 0} a_n x^n = a_0 + a_1 x + a_2 x^2 + \dots . $$
 $a_n$ sayısı, $A(x)$ içinde $x^n$'nin katsayısıdır ve onu $[x^n] A(x)$ diye yazarız. İki formal kuvvet serisinin $x^n$ katsayıları her $n \ge 0$ için aynıysa bu iki seri eşittir.
 :::
 
+::: lean def:formal-power-series
+:::
+
 $x$ harfi, katsayıların yerlerini işaretleyen bir semboldür. Bir sayı değildir ve bu bölümde, Kısım 7'deki Bağlantı dışında, yerine hiçbir sayı koymayız. Bu yüzden yakınsaklık sorusu ortaya çıkmaz: $\sum_{n \ge 0} n! \, x^n$, hiçbir $x \ne 0$ için yakınsamasa da diğerleri kadar geçerli bir formal kuvvet serisidir. Polinom, sıfırdan farklı katsayısı sonlu sayıda olan bir formal kuvvet serisidir. Katsayılar karmaşık sayılar da olabilir; aşağıdaki bütün kurallar aynı kalır. Karışıklık olmadığında “formal kuvvet serisi” yerine “seri” deriz.
 
 ::: definition def:ordinary-generating-function (Sıradan üreteç fonksiyon)
 $\sum_{n \ge 0} a_n x^n$ formal kuvvet serisine $(a_n)_{n \ge 0}$ dizisinin **sıradan üreteç fonksiyon**u (ordinary generating function) denir.
+:::
+
+::: lean def:ordinary-generating-function
 :::
 
 Yani bir dizi ile üreteç fonksiyonu, iki biçimde yazılmış aynı nesnedir. “Sıradan” sözü onu Kısım 6'daki üstel üreteç fonksiyonlardan ayırır ve karışıklık olmadığında onu yazmayız. Bazı ilk örnekler:
@@ -87,6 +93,9 @@ Bir serinin türevi, ancak ve ancak seri bir $a_0$ sabiti ise 0'dır.
 İlk iki kural her katsayıda ayrı ayrı geçerlidir. Çarpım için, $(AB)'$ içinde $x^n$'nin katsayısı, $AB$ içindeki $x^{n+1}$ katsayısının $(n + 1)$ katıdır, yani şudur:
 $$ (n + 1) \sum_{k=0}^{n+1} a_k b_{n+1-k} = \sum_{k=0}^{n+1} k \, a_k b_{n+1-k} + \sum_{k=0}^{n+1} (n + 1 - k) \, a_k b_{n+1-k} . $$
 İlk toplamda $k = 0$ terimi sıfırdır ve $k \ge 1$ için terim $(k a_k) b_{n-(k-1)}$'dir; yani ilk toplam, $A' B$ içindeki $x^n$ katsayısıdır. Aynı biçimde ikinci toplam, $A B'$ içindeki $x^n$ katsayısıdır. Son olarak, $A' = 0$ her $n \ge 0$ için $(n + 1) a_{n+1} = 0$ demektir, yani her $m \ge 1$ için $a_m = 0$.
+:::
+
+::: lean prop:gf-derivative
 :::
 
 Tümevarımla, çarpım kuralı her $k \ge 1$ için $(A^k)' = k A^{k-1} A'$ verir. Türev, $a_n$ ve $n a_n$ gibi diziler arasında geçiş yapmamızı sağlar ve Kısım 4 onu Catalan sayılarını bulmak için kullanır.

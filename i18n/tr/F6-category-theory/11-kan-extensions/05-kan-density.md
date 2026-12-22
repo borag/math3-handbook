@@ -1,7 +1,7 @@
 ---
 title: "Yoğunluk teoremi"
 source: content/F6-category-theory/11-kan-extensions/05-kan-density.md
-source_hash: "7534b45f"
+source_hash: "df9af634"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Her ön demet, temsil edilebilir ön demetlerin bir kolimitidir.
 
 ::: proof
 @thm:lim-pointwise teoreminin duali gereğince kolimiti her $x$ nesnesinde kontrol etmek yeterlidir. @prop:lim-set gereğince $\mathsf{y}(c)(x) = \mathcal{C}(x, c)$ kümelerinin kolimiti, $f \colon x \to c$ olan $[(c, p), f]$ ikililerinin, her $f \colon (c', p') \to (c, p)$ morfizması için $[(c', p'), g] \sim [(c, p), f \circ g]$'nin ürettiği bağıntı farkıyla kümesidir. Kokoni, $[(c, p), f]$'yi $P(f)(p)$'ye gönderir. $\operatorname{el}(P)$'nin $f \colon (x, P(f)(p)) \to (c, p)$ morfizması $[(x, P(f)(p)), 1_x] \sim [(c, p), f]$ verir. Demek ki her sınıf, fonksiyonun $q$'ya gönderdiği bir $[(x, q), 1_x]$ ikilisi içerir. Görüntüsü $q$ olan iki sınıfın ikisi de $[(x, q), 1_x]$'i içerir, dolayısıyla eşittirler ve fonksiyon birebir örtendir.
+:::
+
+::: lean thm:kan-density
 :::
 
 Bu sonuca **yoğunluk teoremi** (density theorem) denir: her ön demet onlardan yapıştırıldığı için temsil edilebilir ön demetler yoğundur. @fig:kan-density içindeki resim $\mathsf{2}$ üzerindeki bir ön demet için kolimiti hesaplar.
@@ -54,6 +57,9 @@ $(\mathsf{y} \downarrow P)$'nin bir nesnesi, $a \colon \mathsf{y}(c) \Rightarrow
 Madde 2 için, @eq:kan-realization kolimitinden $e$'ye bir morfizma bir kokonidir, yani $F(c) \to e$ morfizmalarından, dolayısıyla $R(e)(c)$'nin elemanlarından oluşan bir ailedir. Kokoni koşulu bu ailenin bir $P \Rightarrow R(e)$ doğal dönüşümü olduğunu söyler; ayrıntıları @exr:kan-yoneda-unique kontrol eder.
 
 Madde 3 için $P$'yi @eq:kan-density kolimiti olarak yazın. O zaman $L(P) \cong \operatorname{colim} L(\mathsf{y}(c)) \cong \operatorname{colim} F(c)$ olur ve bu izomorfizmalar $P$'de doğaldır.
+:::
+
+::: lean thm:kan-yoneda-extension
 :::
 
 Madde 3, $[\mathcal{C}^{\mathrm{op}}, \mathsf{Set}]$'in $\mathcal{C}$'nin serbest kotamlaması olduğunu söyler: ondan çıkan ve kolimitleri koruyan bir funktör, temsil edilebilir ön demetler üzerindeki değerleriyle belirlenir. @fig:kan-yoneda-extension içindeki resim bir genişlemeyi hesaplar.

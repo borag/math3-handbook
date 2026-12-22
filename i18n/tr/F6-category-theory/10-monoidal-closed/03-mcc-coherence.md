@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılık ve monoidal funktörler"
 source: content/F6-category-theory/10-monoidal-closed/03-mcc-coherence.md
-source_hash: "4ff68474"
+source_hash: "fe28db01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bunu ifade etmek için $x_1, x_2, \dots$ değişkenlerini sabitleyelim. Bir keli
 
 ::: theorem thm:mcc-coherence (Tutarlılık teoremi)
 $\mathcal{C}$ monoidal bir kategori olsun. İki $W$ ve $W'$ kelimesi ve değişkenler için $\mathcal{C}$'nin nesnelerinden yapılan her seçim için, $W$'den $W'$'ye herhangi iki biçimsel morfizma $\mathcal{C}$'nin aynı morfizmasını verir. Ayrıca $\mathcal{C}$, güçlü bir monoidal funktörle (@def:mcc-monoidal-functor) katı bir monoidal kategoriye denktir.
+:::
+
+::: lean thm:mcc-coherence
 :::
 
 Bu teoreme **tutarlılık teoremi** (coherence theorem) denir. Mac Lane onu 1963'te, bir simetri için olan bir biçimiyle birlikte ispatladı [@maclane1963natural] ve Kelly daha sonra Mac Lane'in aksiyomlarından bazılarının ötekilerden çıktığını gösterdi. $I$ içermeyen kelimeler için fikri verelim. $x_1 \otimes (x_2 \otimes (x_3 \otimes \cdots))$ biçiminde olan bir kelimeye sağdan parantezli diyelim. Tersini değil de bir $\alpha$ birleştiricisini uygulayan bir adım, parantezleri sağa taşır ve sonlu sayıda böyle adım her kelimeyi sağdan parantezli kelimeye götürür. İki farklı ilk adım kelimenin ayrı parçaları üzerinde etki edebilir; o zaman, $\otimes$ bir funktör ve $\alpha$ doğal olduğundan, yer değiştirirler. Aksi durumda dört çarpan üzerinde örtüşürler ve beşgen aradaki boşluğu kapatır. En uzun yolun uzunluğu üzerinde tümevarımla, $W$'den sağdan parantezli kelimeye böyle adımlardan oluşan herhangi iki yol uyuşur. O zaman bir $W \to W'$ biçimsel morfizması, $W$'den sağdan parantezli kelimeye giden yolun ardından $W'$'den gelen yolun tersine eşittir. Birimler için üçgen, bir de beşgen ile üçgenden çıkan iki eşitlik gerekir: $\lambda_{A \otimes B} \circ \alpha_{I, A, B} = \lambda_A \otimes 1_B$ ve $\lambda_I = \rho_I$. @exr:mcc-coherence alıştırması birinci parçanın ayrıntılarını ister.
@@ -63,6 +66,9 @@ $$ F(\lambda_A) \circ \varphi_{I, A} \circ (\varphi_0 \otimes 1_{F(A)}) = \lambd
 $\varphi_0$ ve her $\varphi_{A, B}$ bir izomorfizma olduğunda buna **güçlü monoidal funktör** (strong monoidal functor), bunlar birim morfizmalar olduğunda katı denir. Mathlib ve birçok metin güçlü bir monoidal funktöre **monoidal funktör** (monoidal functor) der ve biz de onlara uyarız.
 :::
 
+::: lean def:mcc-monoidal-functor
+:::
+
 Üç örnek aşağıdadır.
 
 1. *Unutkan funktör.* $U \colon \mathsf{Vect}_K \to \mathsf{Set}$ doğrusal yapıyı unutsun. $\varphi(v, w) = v \otimes w$ ve $\varphi_0(\ast) = 1$ ile bu, $(\mathsf{Vect}_K, \otimes, K)$'den $(\mathsf{Set}, \times, 1)$'e gevşek monoidaldir: birinci eşitliğin iki tarafı da $((u, v), w)$'yi $u \otimes (v \otimes w)$'ye gönderir. Güçlü değildir: $K^2 \otimes K^2$'nin $e_1 \otimes e_1 + e_2 \otimes e_2$ tensörü saf bir tensör değildir, dolayısıyla $\varphi$'nin bir değeri değildir.
@@ -79,6 +85,9 @@ $X \mapsto K^{(X)}$ funktörünü $(\mathsf{Set}, \times, 1)$'den $(\mathsf{Vect
 $(u, v) \mapsto \sum_{x, y} u_x v_y e_{(x, y)}$ dönüşümü çift doğrusaldır, dolayısıyla @thm:tp-universal gereğince $\varphi(e_x \otimes e_y) = e_{(x, y)}$ olan bir $\varphi_{X, Y}$ doğrusal dönüşümü verir. $\psi(e_{(x, y)}) = e_x \otimes e_y$ olan $\psi$ doğrusal dönüşümü bir taban üzerinde tanımlanmıştır. O zaman $\varphi \psi$ her $e_{(x, y)}$'yi, $\psi \varphi$ de her $e_x \otimes e_y$'yi sabit bırakır ve $u \otimes v = \sum_{x, y} u_x v_y \, e_x \otimes e_y$ olduğundan bu tensörler $K^{(X)} \otimes K^{(Y)}$'yi gerer. Demek ki $\varphi$ bir izomorfizmadır, $\varphi_0$ da öyledir.
 
 $f \colon X \to X'$ ve $g \colon Y \to Y'$ fonksiyonları için hem $\varphi \circ (K^{(f)} \otimes K^{(g)})$ hem $K^{(f \times g)} \circ \varphi$, $e_x \otimes e_y$'yi $e_{(f(x), g(y))}$'ye gönderir, dolayısıyla $\varphi$ doğaldır. @def:mcc-monoidal-functor tanımının birinci eşitliğinde iki taraf da $(e_x \otimes e_y) \otimes e_z$'yi $e_{(x, (y, z))}$'ye gönderir. İkincisinde iki taraf da $c \otimes e_x$'i $c e_x$'e gönderir ve üçüncüsü de aynıdır. Bu vektörler kaynakları gerer, dolayısıyla eşitlikler geçerlidir.
+:::
+
+::: lean prop:mcc-free-strong
 :::
 
 Sonlu kümeler için önerme $|X \times Y| = |X| \cdot |Y|$'yi bir boyut eşitliği olarak verir.

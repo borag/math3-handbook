@@ -1,7 +1,7 @@
 ---
 title: Barisentrik formül
 source: content/C1-numerical-analysis/03-interpolation/02-itp-barycentric.md
-source_hash: "ec65ad9a"
+source_hash: "fbcf4269"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $x_0, \dots, x_n$ düğümlerinin **düğüm polinomu** (node polynomial) şudur
 $$ \ell(x) = (x - x_0)(x - x_1) \cdots (x - x_n) . $$
 Barisentrik ağırlıklar şu sayılardır:
 $$ w_j = \frac{1}{\prod_{k \ne j} (x_j - x_k)} = \frac{1}{\ell'(x_j)} \qquad (j = 0, \dots, n) . $$ {#eq:itp-weights}
+:::
+
+::: lean def:itp-node-polynomial
 :::
 
 Düğüm polinomunun derecesi $n + 1$'dir ve sıfır yerleri tam olarak düğümlerdir. $w_j$'nin iki biçimi birbirine eşittir, çünkü $\ell'(x_j)$, $\ell$'nin $x - x_j$ dışındaki çarpanlarının çarpımının $x_j$'deki değeridir. $\ell(x)/(x - x_j) = \prod_{k \ne j} (x - x_k)$ olduğundan Lagrange tabanı şudur:
@@ -33,6 +36,9 @@ $$ p(x) = \ell(x) \sum_{j = 0}^{n} \frac{w_j}{x - x_j} f_j \qquad \text{ve} \qqu
 
 ::: proof
 İlk biçim, @eq:itp-lj-from-ell ile birlikte yazılmış @eq:itp-lagrange-form formülüdür. Bunu kendi interpolasyon polinomu olan $1$ sabitine uygulayın: $1 = \ell(x) \sum_j w_j/(x - x_j)$. İlk biçimi buna bölünce $\ell(x)$ sadeleşir.
+:::
+
+::: lean prop:itp-barycentric
 :::
 
 İlk biçim değiştirilmiş Lagrange formülüdür. İkincisi **barisentrik formül** (barycentric formula) adını taşır, çünkü $p(x)$, toplamı 1 olan ağırlıklarla $f_j$ değerlerinin ağırlıklı ortalamasıdır. İkinci biçimde ağırlıklar bir oran içinde yer alır, bu yüzden bütün $w_j$'lerin ortak çarpanı sadeleşir. Ağırlıklar bir kez $O(n^2)$ işlem tutar, sonra $p$'nin her değeri yaklaşık $5n$ işlem tutar. Yeni bir $x_{n + 1}$ düğümü $O(n)$ işlem tutar: her $w_j$'yi $x_j - x_{n + 1}$'e bölün ve $w_{n + 1}$'i hesaplayın.

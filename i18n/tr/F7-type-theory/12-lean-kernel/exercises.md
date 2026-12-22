@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/12-lean-kernel/exercises.md
-source_hash: "31d60d22"
+source_hash: "5d6f7dcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Aşağıdaki satırlar `Tiny.lean` dosyasının dışa aktarımının bir parça
 
 ::: exercise exr:lkern-diaconescu-lean {level=2 lean=true}
 @thm:lkern-diaconescu ispatını Lean'de `Classical.em` ile değil, `Classical.choose` ve `Classical.choose_spec` ile yazın. `#print axioms` ile ispatın `propext`, `Classical.choice` ve `Quot.sound` aksiyomlarına bağlı olduğunu kontrol edin.
+:::
+
+::: lean exr:lkern-diaconescu-lean
 :::
 
 ::: exercise exr:lkern-diaconescu-bool {level=3}

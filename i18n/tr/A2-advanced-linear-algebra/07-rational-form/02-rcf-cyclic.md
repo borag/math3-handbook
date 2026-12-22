@@ -1,7 +1,7 @@
 ---
 title: Devirli alt uzaylar ve eşlik matrisleri
 source: content/A2-advanced-linear-algebra/07-rational-form/02-rcf-cyclic.md
-source_hash: "ad7446a2"
+source_hash: "5f808558"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bir $v$ için $Z(v) = V$ ise $T$ operatörü devirlidir ve böyle bir $v$, $T$'n
 ::: definition def:rcf-companion (Eşlik matrisi)
 $p = x^d + a_{d-1} x^{d-1} + \dots + a_1 x + a_0$, $d \geq 1$ dereceli monik bir polinom olsun. $p$'nin **eşlik matrisi** (companion matrix) şu $d \times d$ matristir:
 $$ C(p) = \begin{bmatrix} 0 & 0 & \cdots & 0 & -a_0 \\ 1 & 0 & \cdots & 0 & -a_1 \\ 0 & 1 & \cdots & 0 & -a_2 \\ \vdots & & \ddots & & \vdots \\ 0 & 0 & \cdots & 1 & -a_{d-1} \end{bmatrix}. $$
+:::
+
+::: lean def:rcf-companion
 :::
 
 Bu matriste köşegenin hemen altında birler, son sütunda $p$'nin katsayılarının eksi işaretlileri ve geri kalan yerlerde sıfırlar vardır. $d = 1$ için $C(x - a) = [a]$ olur. @fig:rcf-companion-shape içindeki resim bu biçimi gösterir. Bazı kitaplar katsayıları son satıra yazar ya da devriğini kullanır. Bu bölümün sonuçları bu yazımların her biri için geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: Derinlik öncelikli arama ve köprüler
 source: content/D1-discrete-mathematics/10-connectivity/04-depth-first-search.md
-source_hash: "33bcdcfc"
+source_hash: "85b2c14e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Derinlik öncelikli arama, kendini çağıran bir fonksiyon olarak en kısa biç
 2. $\quad$ $u$'yu görülmüş olarak işaretleyin
 3. $\quad$ $u$'nun görülmemiş her komşusu $v$ için:
 4. $\quad\quad$ $\mathrm{parent}(v) = u$ yapın ve $\mathrm{visit}(v)$ çağrısını yapın
+:::
+
+::: lean alg:dfs
 :::
 
 ```go file=examples/D1/dfs/dfs.go region=dfs
@@ -63,6 +66,9 @@ Bazı ayrıtlar bir çizgeyi öbürlerinden daha çok bir arada tutar. @fig:comp
 $G - e$ çizgesinin bileşen sayısı $G$ çizgesininkinden fazlaysa, $G$ çizgesinin $e$ ayrıtına **köprü** (bridge) denir.
 :::
 
+::: lean def:bridge
+:::
+
 @prop:conn-edges-components önermesinin ispatı gereğince, bir ayrıtı çıkarmak bileşen sayısını en çok 1 artırır. Yani bir $uv$ köprüsü bir bileşeni tam olarak iki parçaya böler: biri $u$ köşesini, öbürü $v$ köşesini içerir.
 
 ::: proposition prop:conn-bridge-cycle (Köprüler ve döngüler)
@@ -73,6 +79,9 @@ Bir $e = uv$ ayrıtı ancak ve ancak $G$ çizgesinin hiçbir döngüsü $e$ ayr�
 Bir döngünün $e$ ayrıtını içerdiğini varsayalım. Döngünün geri kalanı, $G - e$ çizgesinde $u$ köşesinden $v$ köşesine giden bir yoldur. $G$ çizgesinde $e$ ayrıtını kullanan her yürüyüş, onun yerine bu yoldan gidebilir. Bu yüzden $G - e$ çizgesinin erişilebilirlik bağıntısı $G$ çizgesininkiyle aynıdır ve $e$ bir köprü değildir.
 
 $e$ ayrıtının bir köprü olmadığını varsayalım. O zaman $u$ ve $v$ köşeleri $G - e$ çizgesinin aynı bileşenindedir, çünkü $G$ çizgesinde aynı bileşendedirler ve $G$ çizgesinin bileşenleri bütün kalır. Yani $G - e$ çizgesinde $v$ köşesinden $u$ köşesine giden bir $(v, \dots, u)$ yolu vardır. Bu yol $uv$ ayrıtıyla birlikte bir döngüdür: köşeleri birbirinden farklıdır ve uzunluğu en az 3'tür, çünkü yol $e$ ayrıtını kullanmaz ve bu yüzden uzunluğu en az 2'dir.
+:::
+
+::: lean prop:conn-bridge-cycle
 :::
 
 Bütün dereceleri çift sayı olan bir çizgede köprü yoktur: @exr:conn-bridge-even alıştırmasında bunu iki parçadaki tek sayı olan dereceleri sayarak gösterirsiniz. Köprüsü olmayan bir yol ağı, herhangi bir yolun kapatılmasına dayanır.

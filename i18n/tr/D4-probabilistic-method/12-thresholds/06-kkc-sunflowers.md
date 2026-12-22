@@ -1,7 +1,7 @@
 ---
 title: "Ayçiçekleri"
 source: content/D4-probabilistic-method/12-thresholds/06-kkc-sunflowers.md
-source_hash: "7295862f"
+source_hash: "0523b7f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Arama eksiksizdir. $S_1 < \dots < S_r$, sıralanmış düzende bir ayçiçeğiys
 
 En keskin biçiminde yayılma lemması şunu söyler. Büyüklüğü $w$ olan kümelerden oluşan bir aile $\tau$-yayılmışsa, büyük bir $C$ sabiti için yoğunluğu $C \tau \ln w$ olan rastgele bir küme, $1$'e yakın olasılıkla bir üye içerir. $1$'e yakın bir olasılığın yerine $1/2$ olasılığıyla bu, @cor:kkc-fknp sonucudur ve @lem:kkc-fragment lemmasının ispatı aynı saymanın daha keskin bir biçimidir.
 
-::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu ve Zhang, ispatsız)
+::: theorem thm:kkc-alwz (Alweiss, Lovett, Wu ve Zhang, ispatsız) {lean="none: a cited result, stated without proof in the book"}
 Şöyle bir $C$ sabiti vardır: bütün $r \ge 2$ ve $w \ge 3$ için, her birinin büyüklüğü $w$ olan, birbirinden farklı, sayıları $(C r^3 \ln w \ln \ln w)^w$'den çok kümelerden oluşan bir aile, $r$ taç yapraklı bir ayçiçeği içerir [@alweiss2021].
 :::
 

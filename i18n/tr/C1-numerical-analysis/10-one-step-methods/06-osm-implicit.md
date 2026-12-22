@@ -1,7 +1,7 @@
 ---
 title: Kapalı tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/06-osm-implicit.md
-source_hash: "b0b57836"
+source_hash: "7660a83c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ y_{n + 1} = y_n + \tfrac{1}{2} h \big( f(t_n, y_n) + f(t_{n + 1}, y_{n + 1}) 
 İkisinde de $y_{n + 1}$, denklemin çözümü olarak tanımlanır.
 :::
 
+::: lean def:osm-implicit-euler
+:::
+
 Kapalı Euler yöntemine geri Euler yöntemi de denir. Yamuk yöntemi, [[trapezoidal-rule|yamuk kuralını]] $\int_{t_n}^{t_{n + 1}} f(t, y(t)) \, dt$ integraline uygular. Heun yöntemi ise sağ taraftaki $y_{n + 1}$'in yerine bir Euler adımı koyan açık yöntemdir. İki yöntem de Runge-Kutta yöntemidir. Kapalı Euler yönteminde $s = 1$, $a_{11} = 1$, $b_1 = c_1 = 1$ olur. Yamuk yönteminde $c = (0, 1)$, $a_{21} = a_{22} = \frac{1}{2}$, $a_{11} = a_{12} = 0$ ve $b = (\frac{1}{2}, \frac{1}{2})$ olur.
 
 ::: proposition prop:osm-implicit-solvable (Kapalı denklemin bir çözümü vardır)
@@ -28,6 +31,9 @@ denkleminin $z \in \mathbb{R}^{n}$ içinde tek bir çözümü vardır ve $z^{(k 
 
 ::: proof
 $G(z) = y_n + h \theta f(t_{n + 1}, z) + g$ dönüşümü $\lvert G(z) - G(w) \rvert \le \theta h L \lvert z - w \rvert$ eşitsizliğini sağlar. Yani $G$, tam bir uzay olan $\mathbb{R}^{n}$ üzerinde bir [[contraction|büzülme dönüşümüdür]]; bu yüzden tek sabit noktayı ve yakınsama hızını @prop:nle-contraction-rn verir.
+:::
+
+::: lean prop:osm-implicit-solvable
 :::
 
 $\theta = 1$ ve $g = 0$ için bu denklem kapalı Euler adımını, $\theta = \frac{1}{2}$ ve $g = \frac{1}{2} h f(t_n, y_n)$ için yamuk adımını verir.

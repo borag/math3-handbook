@@ -1,7 +1,7 @@
 ---
 title: İnterpolasyon problemi
 source: content/C1-numerical-analysis/03-interpolation/01-itp-problem.md
-source_hash: "760d6965"
+source_hash: "5bc4143d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $x_0, \dots, x_n$ düğümlerinin **Vandermonde matrisi** (Vandermonde matrix), 
 $$ V = \begin{pmatrix} 1 & x_0 & x_0^2 & \cdots & x_0^n \\ \vdots & \vdots & \vdots & & \vdots \\ 1 & x_n & x_n^2 & \cdots & x_n^n \end{pmatrix} , \qquad V \mathbf{a} = \mathbf{f} . $$ {#eq:itp-vandermonde}
 :::
 
+::: lean def:itp-vandermonde
+:::
+
 ::: proposition prop:itp-vandermonde-det (Vandermonde determinantı)
 $$ \det V = \prod_{0 \le i < j \le n} (x_j - x_i) . $$
 Demek ki $V$ ancak ve ancak düğümler birbirinden farklıysa tersinirdir ve o zaman @eq:itp-problem sisteminin $\mathcal{P}_n$ içinde tek bir çözümü vardır.
@@ -26,6 +29,9 @@ Demek ki $V$ ancak ve ancak düğümler birbirinden farklıysa tersinirdir ve o 
 
 ::: proof
 $n$ üzerinden tümevarımla ilerleriz; $n = 0$ için iki taraf da $1$'dir. Son satırda $x_n$ yerine bir $t$ değişkeni yazın. Bu satır boyunca açılım, $D(t) = \det V$ ifadesinin $t$ cinsinden derecesi en çok $n$ olan bir polinom olduğunu ve $t^n$ katsayısının $x_0, \dots, x_{n - 1}$ düğümlerinin Vandermonde determinantı olduğunu gösterir. $t = x_i$, $i < n$ için iki satır eşittir, dolayısıyla $D(x_i) = 0$ olur. Buradan $D(t) = c \prod_{i < n} (t - x_i)$ bulunur; $c$ burada $t^n$ katsayısıdır ve tümevarım hipotezi $c = \prod_{0 \le i < j \le n - 1} (x_j - x_i)$ verir. $t = x_n$ koyun.
+:::
+
+::: lean prop:itp-vandermonde-det
 :::
 
 ::: example ex:itp-four-points (Vandermonde sisteminden bir kübik polinom)

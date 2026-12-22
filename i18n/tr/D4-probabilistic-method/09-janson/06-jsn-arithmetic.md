@@ -1,7 +1,7 @@
 ---
 title: "Rastgele tam sayı kümeleri"
 source: content/D4-probabilistic-method/09-janson/06-jsn-arithmetic.md
-source_hash: "a67db5c8"
+source_hash: "25a11157"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ ve $n \ge 4$ için $n^2/8 \le N_3 \le n^2/4$'tür. $R$, $[n]$'nin her sayıyı $
 İki dizi, bir ya da iki ortak sayıları olduğunda bağımlıdır; o zaman birleşimlerinin sırasıyla $5$ ya da $4$ sayısı vardır. Bir $x$ sayısı en çok $n - 1$ dizide bulunur: bunların en çok $(n - x)/2$ tanesi $x$'te başlar, en çok $(x - 1)/2$ tanesi $x$'te biter ve en çok $\min(x - 1, n - x)$ tanesinin ortasında $x$ vardır. Dolayısıyla bir $P$ dizisi en çok $3(n - 2)$ başka diziyle kesişir. $x < y$ sayılarının ikisi birden en çok üç dizide bulunur; üçüncü sayı $2x - y$, $(x + y)/2$ ya da $2y - x$'tir. Dolayısıyla $P$'nin en çok $6$ başka diziyle iki ortak sayısı vardır ve
 $$ \Delta \le N_3 \big( 3(n - 2) p^5 + 6 p^4 \big) = \mu \big( 3(n - 2) p^2 + 6p \big) . $$ {#eq:jsn-ap-delta}
 
-::: proposition prop:jsn-progressions (Rastgele bir kümede dizi bulunmaması)
+::: proposition prop:jsn-progressions (Rastgele bir kümede dizi bulunmaması) {lean="none: rests on thm:jsn-janson"}
 $X$, $R$ içindeki $3$ terimli dizilerin sayısı olsun.
 
 1. $n \ge 81$ ve $0 \le p \le 1/(3 \sqrt{n})$ ise $e^{-p^3 n^2 / 2} \le \mathbb{P}(X = 0) \le e^{-p^3 n^2 / 16}$ olur.

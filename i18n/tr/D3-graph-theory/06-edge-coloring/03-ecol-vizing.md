@@ -1,7 +1,7 @@
 ---
 title: Vizing teoremi
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "423a43a4"
+source_hash: "37751b99"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $u$ köşesinde bir $v_0, v_1, v_2$ yelpazesi; dört renk ve $\Delta = 3$. $uv_0
 
 Yelpaze, eksik rengi yelpaze boyunca kaydırmamızı sağlar. Her yelpaze ayrıtı bir sonrakinin rengini alır.
 
-::: lemma lem:ecol-fan-rotation (Yelpazenin döndürülmesi)
+::: lemma lem:ecol-fan-rotation (Yelpazenin döndürülmesi) {lean="none: Mathlib has no partial edge colorings and no fans; the proof is long"}
 $v_0, \dots, v_k$, $u$ köşesinde bir yelpaze olsun ve $d$, hem $u$ hem de $v_k$ köşesinde boş olan bir renk olsun. $1 \le i \le k$ için $uv_{i-1}$ ayrıtına $uv_i$ ayrıtının eski rengini verin ve $uv_k$ ayrıtına $d$ rengini verin. Sonuç, $uv_0$ ayrıtının bir renge sahip olduğu kısmi bir ayrıt boyamasıdır; başka hiçbir ayrıt renk kazanmaz ya da kaybetmez.
 :::
 
@@ -39,7 +39,7 @@ Bir döndürme. Önce 4 rengi $u$ köşesinde ve $v_2$ köşesinde boştur. Sonr
 
 Bir renk $u$ köşesinde ve maksimal bir yelpazenin son köşesinde boşsa, lemma $uv_0$ ayrıtını boyar. Değilse önce bir yol değişimi böyle bir rengi boş yapar.
 
-::: theorem thm:ecol-misra-gries (Misra-Gries adımı)
+::: theorem thm:ecol-misra-gries (Misra-Gries adımı) {lean="none: rests on the rotation of fans and the swap along alternating paths; the proof is long"}
 $G$, en büyük derecesi $\Delta$ olan bir çizge olsun, $c$, $G$'nin $\Delta + 1$ renkli kısmi bir ayrıt boyaması olsun ve $uv_0$ renksiz bir ayrıt olsun. O zaman, renkli ayrıtları $c$'nin ayrıtları ve $uv_0$ ayrıtı olan, $\Delta + 1$ renkli kısmi bir ayrıt boyaması vardır.
 :::
 

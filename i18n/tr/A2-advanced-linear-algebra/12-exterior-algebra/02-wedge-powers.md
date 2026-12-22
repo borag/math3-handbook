@@ -1,7 +1,7 @@
 ---
 title: Dış kuvvetler
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/02-wedge-powers.md
-source_hash: "8cfcbe65"
+source_hash: "fe7c373e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ burada $S$, $\{1, \dots, n\}$ kümesinin $k$ elemanlı alt kümeleri üzerinde d
 $V$, $F$ üzerinde bir vektör uzayı ve $k \ge 1$ olsun. $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k$ biçiminde yazılan alterne $k$-doğrusal bir $V^k \to \Lambda^k V$ dönüşümüyle birlikte verilen ve şu evrensel özelliği taşıyan bir $\Lambda^k V$ vektör uzayına **dış kuvvet** (exterior power) denir: her $W$ vektör uzayı ve her alterne $k$-doğrusal $f : V^k \to W$ dönüşümü için, şu koşulu sağlayan tek bir $L : \Lambda^k V \to W$ doğrusal dönüşümü vardır:
 $$ L(v_1 \wedge \dots \wedge v_k) = f(v_1, \dots, v_k) \quad \text{şu vektörlerin her biri için: } v_1, \dots, v_k \in V . $$
 $\Lambda^0 V = F$ ve $\Lambda^1 V = V$ olarak tanımlarız. $\Lambda^k V$'nin elemanlarına $k$-vektör denir; $v_1 \wedge \dots \wedge v_k$ elemanları da $k$ vektörün kama çarpımlarıdır.
+:::
+
+::: lean def:wedge-exterior-power
 :::
 
 @thm:tp-universal teoreminde olduğu gibi, iki dış kuvvet arasında kama çarpımlarını kama çarpımlarına götüren tek bir izomorfizma vardır; bu yüzden dış kuvvetten tek bir nesne olarak söz edebiliriz.

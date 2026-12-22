@@ -1,7 +1,7 @@
 ---
 title: En kısa yollar
 source: content/D1-discrete-mathematics/16-asymptotics/06-shortest-paths.md
-source_hash: "e671ebe5"
+source_hash: "e32bc44f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Girdi: $w(e) \ge 0$ ağırlıklı bir çizge ve bir $s$ köşesi.
 4. $\quad$ $v \notin F$ olan her $uv$ ayrıtı için:
 5. $\quad\quad$ $D(u) + w(uv) < D(v)$ ise $D(v) = D(u) + w(uv)$ ve $P(v) = u$ olsun
 6. $D$ ve $P$'yi döndürün
+:::
+
+::: lean alg:dijkstra
 :::
 
 Satır 5'e $uv$ ayrıtını gevşetme denir: $u$'ya şimdiye dek bulunan yürüyüş, ardından $uv$ ayrıtı, $v$'ye giden daha iyi bir yürüyüştür. $P(v)$ köşesi, bu yürüyüşte $v$'den önceki köşedir. @fig:dijkstra-steps, altı köşeli bir çizge üzerinde bir çalıştırmayı gösteriyor.

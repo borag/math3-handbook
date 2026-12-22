@@ -1,7 +1,7 @@
 ---
 title: Uzunluğu tek sayı olan döngüler ve tek bileşenler
 source: content/D3-graph-theory/02-general-matchings/01-gmat-odd-components.md
-source_hash: "b5e8336e"
+source_hash: "a2d12261"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $G$'nin $n$ köşesi olsun ve $S$ bir köşe kümesi olsun.
 Köşe sayısı, $G - S$'nin $K$ bileşenleri üzerinden toplanarak $n = \lvert S \rvert + \sum_K \lvert K \rvert$ olur. 2 modülünde bu toplam $\operatorname{odd}(G - S)$'ye denktir ve $\lvert S \rvert \equiv -\lvert S \rvert$ olur. Bu, 1. maddeyi verir.
 
 $M$ bir eşleme olsun. Tek sayıda köşesi olan bir $K$ bileşeni $K$ içindeki $M$ ayrıtlarıyla örtülürse $\lvert K \rvert$ çift olur. Bu yüzden tek sayıda köşesi olan her bileşenin ya serbest olan ya da $K$ dışındaki bir köşeyle eşleşen bir köşesi vardır. $G - S$'nin iki bileşenini birleştiren ayrıt olmadığından $K$ dışındaki bu köşe $S$ içindedir. Tek sayıda köşesi olan en çok $\lvert S \rvert$ bileşen $S$ içinde bir eş bulur, bu yüzden en az $\operatorname{odd}(G - S) - \lvert S \rvert$ tanesi serbest bir köşe içerir. Bir eşleme $2\lvert M \rvert$ köşeyi örter, bu yüzden her $S$ için $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ olur.
+:::
+
+::: lean prop:gmat-deficiency-parity
 :::
 
 ::: example

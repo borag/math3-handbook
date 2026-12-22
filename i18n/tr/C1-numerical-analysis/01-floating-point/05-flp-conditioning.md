@@ -1,7 +1,7 @@
 ---
 title: Koşullanma
 source: content/C1-numerical-analysis/01-floating-point/05-flp-conditioning.md
-source_hash: "db187aa5"
+source_hash: "013a71ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \kappa_f(x) = \lim_{\varepsilon \to 0} \ \sup_{0 < \lvert \Delta x \rvert \le
 değeridir. Verisi $x \in \mathbb{R}^n$ ve sonucu $f(x) \in \mathbb{R}^m$ olan bir problem için, mutlak değerlerin yerine normlar konarak aynı formül $\kappa_f(x)$'i tanımlar.
 :::
 
+::: lean def:flp-condition-number
+:::
+
 Bu sayı, verideki küçük bir bağıl değişimin sonuçta en çok kaç katına çıkabileceğini gösterir. $\kappa_f(x)$ küçükse problem $x$ noktasında iyi koşulludur, büyükse kötü koşulludur. Büyük ya da küçük olması duyarlığa göre değerlendirilir: $\kappa = 10^{8}$ iken çift duyarlık yaklaşık 8 doğru basamak bırakır, tek duyarlık hiç bırakmaz.
 
 ::: proposition prop:flp-kappa-derivative (Türevlenebilir bir fonksiyonun koşul sayısı)
@@ -27,6 +30,9 @@ $$ \kappa_f(x) = \Bigl\lvert \frac{x f'(x)}{f(x)} \Bigr\rvert . $$ {#eq:flp-kapp
 $f(x + \Delta x) - f(x) = f'(x) \Delta x + r(\Delta x) \Delta x$ yazalım. Burada $\Delta x \to 0$ iken $r(\Delta x) \to 0$ olur. O zaman @eq:flp-kappa içindeki oran
 $$ \frac{\lvert f'(x) + r(\Delta x) \rvert \, \lvert \Delta x \rvert / \lvert f(x) \rvert}{\lvert \Delta x \rvert / \lvert x \rvert} = \Bigl\lvert \frac{x}{f(x)} \Bigr\rvert \, \lvert f'(x) + r(\Delta x) \rvert . $$
 olur. $\varepsilon \to 0$ iken $0 < \lvert \Delta x \rvert \le \varepsilon \lvert x \rvert$ üzerindeki supremum, $\lvert x f'(x)/f(x) \rvert$ değerine yakınsar.
+:::
+
+::: lean prop:flp-kappa-derivative
 :::
 
 ::: example ex:flp-kappa-examples (Basit fonksiyonların koşul sayıları)

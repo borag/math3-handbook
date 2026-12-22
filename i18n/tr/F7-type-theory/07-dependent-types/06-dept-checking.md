@@ -1,7 +1,7 @@
 ---
 title: Bağımlı tiplerle tip denetimi
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "9e129ab3"
+source_hash: "c68daf33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bağımlı tiplerle bir tip, hesaplanan bir terim içerebilir. Bu yüzden bir de
 ::: definition def:dept-conversion (Çevrim)
 Sabitlerden ve $c := d$ biçimindeki tanımlardan oluşan bir imza seçin. $A \equiv B$ çevrimi, terimler üzerinde β-kuralını, $\mathrm{fst}\,(a, b) \to a$ ve $\mathrm{snd}\,(a, b) \to b$ kurallarını, bir tip notunun $(t : A) \to t$ ile silinmesini (aşağıda tanımlanır) ve her tanım için δ-kuralı $c \to d$'yi içeren en küçük kongrüanstır. Bu adımların yansıyan ve geçişken kapanışı için $\twoheadrightarrow$ yazın. Şu kurala **çevrim kuralı** (conversion rule) denir:
 $$ \dfrac{\Gamma \vdash t : A \quad \Gamma \vdash B : s \quad A \equiv B}{\Gamma \vdash t : B}\ \mathrm{conversion} $$
+:::
+
+::: lean def:dept-conversion
 :::
 
 Σ-tipleri ve tanımlar yoksa $\equiv$ β-eşitliğidir ve bu, @def:dept-pts içindeki çevrim kuralıdır. @fig:dept-conversion bu kuralı gerektiren bir yargıyı gösteriyor.
@@ -66,6 +69,9 @@ $A$'ya karşı denetlenen bir $c$ için $c^A$ yazın. Bu, her λ'nın karşısı
 Madde 1 türetim üzerinde tümevarımla ispatlanır. Bir değişken start ve weakening kurallarını kullanır. λ için tümevarım hipotezi $\Gamma, x : A \vdash c^B : B$ verir ve abstraction kuralı $\Gamma \vdash \lambda x{:}A.\,c^B : \Pi x{:}A.B$ verir. Bir uygulama için çevrim, $e^*$'ın tipini $\Pi x{:}A.B$ yapar ve application kuralı $\Gamma \vdash e^*\,c^A : B[x := c^A]$ verir. Tip notu durumu açıktır. Kip değişimi çevrim kuralıdır. Bir ikili için tümevarım hipotezleri ve $\Sigma\mathrm{I}$, $\Sigma x{:}A.B$ tipini verir. Bir izdüşüm bir uygulamaya benzer.
 
 Madde 2 için: normal bir terim bir λ, bir ikili, bir sıra, bir Π-tipi, bir Σ-tipi ya da nötr bir terimdir. Nötr terim $h\,u_1 \cdots u_n$ biçimindedir. Burada $h$ bir değişkendir ve her $u_i$ bir argüman ya da bir izdüşümdür. $t$ üzerinde tümevarımla ayrıca şunu ispatlarız: $\Gamma \vdash t : A$ olan nötr bir $t$, $A'' \equiv A$ olan bir tip çıkarır. Bir değişken için üretim $B \equiv A$ olan $x : B \in \Gamma$ verir ve değişkenler kuralı $B$'yi çıkarır. Nötr bir $f\,u$ için tümevarım hipotezi $f$ için bir $C$ tipi çıkarır ve üretim, $\Gamma \vdash u : D$ ve $A \equiv E[x := u]$ olmak üzere $C \equiv \Pi x{:}D.E$ verir. $C$ ile $\Pi x{:}D.E$'nin ortak bir indirgenmiş terimi (@thm:dept-decidable) bir Π-tipidir. Bu yüzden $C$ bir $\Pi x{:}D'.E'$ tipine normalleşir ve birebirlik $D' \equiv D$ ile $E' \equiv E$ verir. Tümevarım hipotezi $u^\circ \Leftarrow D'$ denetler, böylece uygulama kuralı $A$ ile çevrilebilir olan $E'[x := u]$'yu çıkarır. $t = \lambda x{:}B.b$ için üretim, $\Gamma, x : B \vdash b : E$ olmak üzere $A' \equiv A \equiv \Pi x{:}B.E$ verir. Bu yüzden önceki gibi $A'$'nın normal biçimi, $B' \equiv B$ ve $E' \equiv E$ olmak üzere $\Pi x{:}B'.E'$ olur. Bağlamdaki çevrim $\Gamma, x : B' \vdash b : E$ verir, tümevarım hipotezi orada $b^\circ \Leftarrow E'$ verir ve λ kuralı uygulanır. Nötr bir terim, $A'' \equiv A \equiv A'$ olan bir $A''$ tipi çıkarır ve kip değişimi uygulanır. Üretim ve birebirlik Σ-tipleri için aynı ispatlarla geçerlidir, bu yüzden bir ikili bir λ'ya, bir izdüşüm bir uygulamaya benzer. Sıralar, Π-tipleri ve Σ-tipleri nötr terimlere benzer.
+:::
+
+::: lean thm:dept-bidirectional
 :::
 
 Normal olmayan bir terim tip notları gerektirir: $(\lambda x.\,x)\,\mathrm{zero}$ içinde baştaki λ yalnızca denetlenebilir, ama $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ terimi $\mathrm{Nat}$ çıkarır.

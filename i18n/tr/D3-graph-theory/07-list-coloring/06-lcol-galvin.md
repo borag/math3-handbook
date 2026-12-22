@@ -1,7 +1,7 @@
 ---
 title: Çekirdekler ve Galvin teoremi
 source: content/D3-graph-theory/07-list-coloring/06-lcol-galvin.md
-source_hash: "cc3eccdf"
+source_hash: "8198996e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Her yönlü çizgenin bir çekirdeği olmak zorunda değildir. @fig:lcol-kernel 
 
 Çekirdekler, sonraki teoremle liste boyamaları verir. Bu teorem, $|L(v)| > \deg^{+}_D(v)$ açgözlü sınırını, yönlü döngüsü olmayan yönlendirmelerden bütün çekirdek-mükemmel yönlendirmelere genişletir.
 
-::: theorem thm:lcol-kernel-coloring (Çekirdek-mükemmel yönlendirmeler liste boyamaları verir)
+::: theorem thm:lcol-kernel-coloring (Çekirdek-mükemmel yönlendirmeler liste boyamaları verir) {lean="none: Mathlib has no kernels of directed graphs; the proof is long"}
 $D$, bir $G$ çizgesinin çekirdek-mükemmel bir yönlendirmesi olsun ve $L$, her $v$ köşesi için $|L(v)| > \deg^{+}_D(v)$ olan bir liste ataması olsun. O zaman $G$'nin bir $L$-boyaması vardır.
 :::
 
@@ -55,7 +55,7 @@ $G$, $X$ ve $Y$ tarafları olan iki parçalı bir çizge olsun. Bölüm 6'daki $
 Bu yönlendirme $D_c$ olsun. $i$ renkli bir $e = xy$ ayrıtının $x$ ucunda, rengi daha büyük en çok $\Delta - i$ ayrıt ve $y$ ucunda, rengi daha küçük en çok $i - 1$ ayrıt vardır. Böylece şu eşitsizlik sağlanır:
 $$ \deg^{+}_{D_c}(e) \le (\Delta - i) + (i - 1) = \Delta - 1 . $$
 
-::: lemma lem:lcol-stable-kernel (Kararlı eşlemeler çekirdeklerdir)
+::: lemma lem:lcol-stable-kernel (Kararlı eşlemeler çekirdeklerdir) {lean="none: needs stable matchings and kernels; the proof is long"}
 $D_c$ yönlendirmesi çekirdek-mükemmeldir.
 :::
 
@@ -76,7 +76,7 @@ Bir $G$ çizgesinin **liste kromatik indeksi** (list chromatic index) $\operator
 
 Eşit listeler $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$ olduğunu gösterir.
 
-::: theorem thm:lcol-galvin (Galvin teoremi)
+::: theorem thm:lcol-galvin (Galvin teoremi) {lean="none: rests on kernels and stable matchings; the proof is long"}
 İki parçalı her $G$ çizgesi için $\operatorname{ch}'(G) = \Delta(G)$ olur.
 :::
 

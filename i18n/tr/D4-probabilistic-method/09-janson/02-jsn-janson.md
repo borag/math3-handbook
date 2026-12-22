@@ -1,7 +1,7 @@
 ---
 title: "Janson eşitsizliği"
 source: content/D4-probabilistic-method/09-janson/02-jsn-janson.md
-source_hash: "64037e1a"
+source_hash: "d9fdfebd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Aşağıdaki teoreme **Janson eşitsizliği** (Janson's inequality) denir. İspat, R. Boppana ve J. Spencer'ınkidir [@boppanaspencer1989]. Önceki olaylara göre koşullandırır ve sırayla her olay için Harris eşitsizliğini kullanır.
 
-::: theorem thm:jsn-janson (Janson eşitsizliği)
+::: theorem thm:jsn-janson (Janson eşitsizliği) {lean="none: Janson's inequality is not in Mathlib; the proof uses Harris and conditional probabilities"}
 @def:jsn-setting ortamında
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-janson}
 :::
@@ -39,7 +39,7 @@ Teorem, @eq:jsn-harris ile birlikte iki tarafı da verir. Her $\mathbb{P}(A_i) \
 $$ e^{-\mu / (1 - \varepsilon)} \le \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu + \Delta/2} . $$ {#eq:jsn-two-sides}
 Demek ki $\varepsilon \to 0$ ve $\Delta = o(\mu)$ olan bir aileler dizisi için olasılığın logaritması $-(1 + o(1)) \mu$'dür.
 
-::: proposition prop:jsn-triangle-free (G(n, p) içinde üçgen bulunmaması)
+::: proposition prop:jsn-triangle-free (G(n, p) içinde üçgen bulunmaması) {lean="none: rests on thm:jsn-janson"}
 $n \ge 3$ olsun, $X$, $G(n, p)$'nin üçgenlerinin sayısı olsun ve $\mu = \binom{n}{3} p^3$, $\Delta = 3 (n - 3) p^2 \mu$ olsun.
 
 1. $0 \le p < 1$ ise $e^{-\mu / (1 - p^3)} \le \mathbb{P}(X = 0) \le e^{-\mu + \Delta/2}$ olur. Dolayısıyla $p > 0$ ve $p \, n^{1/2} \to 0$ ise $\ln \mathbb{P}(X = 0) = -(1 + o(1)) \mu$'dür.
@@ -89,7 +89,7 @@ $G(100, p)$'nin hiç üçgen içermemesi olasılığı için Harris sınırı (g
 
 $\Delta \ge \mu$ için $e^{-\mu + \Delta/2}$ sınırı en az $e^{-\mu/2}$'dir, $\Delta \ge 2\mu$ için ise en az $1$'dir. Daha küçük bir olay ailesinin $\Delta$'sı daha küçüktür ve bir alt ailenin doğru seçimi işe yarar bir sınır verir.
 
-::: theorem thm:jsn-extended (Genişletilmiş Janson eşitsizliği)
+::: theorem thm:jsn-extended (Genişletilmiş Janson eşitsizliği) {lean="none: rests on thm:jsn-janson"}
 @def:jsn-setting ortamında $\Delta \ge \mu > 0$ olsun. O zaman
 $$ \mathbb{P}\Big( \bigcap_{i=1}^{m} A_i^c \Big) \le e^{-\mu^2 / (2 \Delta)} . $$ {#eq:jsn-extended}
 :::

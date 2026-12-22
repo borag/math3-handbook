@@ -1,7 +1,7 @@
 ---
 title: "Negatif korelasyon"
 source: content/D4-probabilistic-method/08-correlation-inequalities/07-corr-limits.md
-source_hash: "68558b51"
+source_hash: "0d402a13"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu bölümün eşitsizlikleri bir çarpım ölçüsü ya da @thm:corr-fkg teorem
 
 $G$, ayrıt kümesi $E$ olan bağlantılı bir çizge ve $T$, $G$'nin bütün kapsayan ağaçları arasından düzgün dağılımla seçilen bir [[spanning-tree|kapsayan ağacı]] olsun. $T$'nin dağılımı $E$'nin alt kümeleri üzerinde bir ölçüdür ve $e \in T$ olayı artandır. @thm:corr-harris teoreminin sonucu bu dağılım için geçerli olsaydı iki ayrıt pozitif korelasyonlu olurdu. Doğru olan bunun tersidir.
 
-::: proposition prop:corr-spanning-tree (Düzgün dağılımlı bir kapsayan ağacın ayrıtları)
+::: proposition prop:corr-spanning-tree (Düzgün dağılımlı bir kapsayan ağacın ayrıtları) {lean="none: needs uniform spanning trees and electrical networks; the proof is long"}
 $G$ bağlantılı bir çizge, $T$, $G$'nin düzgün dağılımlı rastgele bir kapsayan ağacı ve $e \ne f$, $G$'nin ayrıtları olsun. O zaman
 $$ \mathbb{P}(e \in T, \, f \in T) \le \mathbb{P}(e \in T) \, \mathbb{P}(f \in T) . $$ {#eq:corr-spanning-tree}
 :::

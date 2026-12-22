@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin tensör çarpımı ve Kronecker çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "2242d49a"
+source_hash: "9cad189f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $S' : V'' \to V$ ve $T' : W'' \to W$ doğrusal dönüşümleri için $(S \otimes
 $(v, w) \mapsto Sv \otimes Tw$ dönüşümü çift doğrusaldır, bu yüzden evrensel özellik böyle tek bir doğrusal dönüşüm verir. Çarpım kuralının iki tarafı da $v \otimes w$ elemanını $SS'v \otimes TT'w$ elemanına götüren doğrusal dönüşümlerdir ve saf tensörler uzayı gerer, bu yüzden bu iki dönüşüm eşittir. Birim dönüşümle ilgili iddia aynı biçimde ispatlanır, tersle ilgili iddia da çarpım kuralından çıkar.
 :::
 
+::: lean prop:tp-map-product
+:::
+
 ## Kronecker çarpımı
 
 ::: definition def:tp-kronecker (Kronecker çarpımı)
 $m \times n$ boyutlu $A = [a_{ij}]$ matrisi ile $p \times q$ boyutlu $B$ matrisinin **Kronecker çarpımı** (Kronecker product), $mp \times nq$ boyutlu şu blok matristir:
 $$ A \otimes B = \begin{bmatrix} a_{11} B & a_{12} B & \cdots & a_{1n} B \\ \vdots & \vdots & & \vdots \\ a_{m1} B & a_{m2} B & \cdots & a_{mn} B \end{bmatrix}. $$ {#eq:tp-kronecker}
 $(i - 1)p + k$ numaralı satır ile $(j - 1)q + l$ numaralı sütundaki elemanı $a_{ij} b_{kl}$'dir.
+:::
+
+::: lean def:tp-kronecker
 :::
 
 @fig:tp-kronecker-pattern içindeki resim, iki $2 \times 2$ matris için blok desenini gösteriyor. İki sütun vektörünün Kronecker çarpımı bir sütun vektörüdür: $u \in F^m$ ve $w \in F^p$ için $u \otimes w$ vektörünün blokları $u_1 w, \dots, u_m w$'dir. @eq:tp-matrices izomorfizması altında bu vektör, satır satır okunan $u w^{\mathsf T}$ matrisidir.
@@ -61,6 +67,9 @@ $e_j \otimes f_l$ taban vektörü, $V \otimes W$ tabanının sırasında $(j - 1
 Madde 1, @prop:tp-map-product önermesindeki çarpım kuralının @thm:tp-kronecker-matrix üzerinden okunmasıdır; burada $A$, $B$, $C$, $D$, sütun vektörlerinden oluşan uzaylar arasındaki dönüşümlerin matrisleridir. Madde 3, madde 1'den çıkar. Madde 2 için $(A \otimes B)^{\mathsf T}$ matrisinin $(j - 1)q + l$ numaralı satır ile $(i - 1)p + k$ numaralı sütundaki elemanı $a_{ij} b_{kl}$'dir ve bu, $A^{\mathsf T} \otimes B^{\mathsf T}$ matrisinin aynı yerdeki elemanıdır. Madde 4 için $A \otimes B$ matrisinin köşegen blokları $a_{11} B, \dots, a_{nn} B$'dir, bu yüzden iz $\sum_i a_{ii} \operatorname{tr} B$ olur.
 :::
 
+::: lean prop:tp-kronecker-rules
+:::
+
 Kronecker çarpımı değişmeli değildir, ama @thm:tp-isomorphisms teoremindeki $V \otimes W \to W \otimes V$ izomorfizması taban vektörlerinin yerlerini değiştirir. Bu yüzden iki permütasyon matrisi $P$ ve $Q$ için $B \otimes A = P (A \otimes B) Q$ olur ve $A$ ile $B$ kare matris ise $P = Q^{-1}$'dir.
 
 `examples/A2/tensor/kron.go` dosyasındaki Go fonksiyonu `Kron`, @def:tp-kronecker tanımındaki $a_{ij} b_{kl}$ elemanlarını 0'dan başlayan indislerle doldurur. Testleri, @fig:tp-kronecker-pattern içindeki örneği ve @prop:tp-kronecker-rules önermesinin 1. maddesini rastgele matrislerde kontrol eder.
@@ -86,6 +95,9 @@ $$ \det(A \otimes B) = (\det A)^m (\det B)^n. $$ {#eq:tp-kronecker-det}
 @prop:tp-kronecker-rules önermesinin 1. maddesi gereğince $A \otimes B = (A \otimes I_m)(I_n \otimes B)$ olur. İkinci çarpan, $n$ tane $B$ bloğu olan bir blok köşegen matristir. Birincisi, kurallardan sonraki açıklama gereğince bir $P$ permütasyon matrisi için $P^{-1}(I_m \otimes A)P$ matrisidir. @thm:det-product ile verilen çarpım kuralı $(\det A)^m (\det B)^n$ sonucunu verir.
 :::
 
+::: lean prop:tp-kronecker-det
+:::
+
 ## vec özdeşliği
 
 Birçok matris denkleminde bilinmeyen, $AXB = C$ örneğindeki gibi bir çarpımın ortasındadır. Tensör çarpımı bunları sıradan doğrusal denklem sistemlerine çevirir. $n \times p$ boyutlu bir $X$ matrisinin sütunlarını, ilk sütun en üstte olacak şekilde üst üste dizerek elde edilen $np$ uzunluğundaki sütuna, @fig:tp-vec-trick içindeki (a) resminde olduğu gibi, $\operatorname{vec} X$ deyin. O zaman $\operatorname{vec}$, $F^{n \times p}$ uzayından $F^{np}$ uzayına bir izomorfizmadır ve $u \in F^n$ ile $w \in F^p$ sütunları için $\operatorname{vec}(u w^{\mathsf T}) = w \otimes u$ olur, çünkü $u w^{\mathsf T}$ matrisinin $j$ numaralı sütunu $w_j u$'dur.
@@ -99,6 +111,9 @@ $$ \operatorname{vec}(AXB) = (B^{\mathsf T} \otimes A) \operatorname{vec} X. $$ 
 İki taraf da $X$'e göre doğrusaldır ve $u w^{\mathsf T}$ matrisleri $F^{n \times p}$ uzayını gerer, bu yüzden $X = u w^{\mathsf T}$ almak yeterlidir. O zaman $AXB = (Au)(B^{\mathsf T} w)^{\mathsf T}$ olur ve
 $$ \operatorname{vec}(AXB) = B^{\mathsf T} w \otimes Au = (B^{\mathsf T} \otimes A)(w \otimes u) = (B^{\mathsf T} \otimes A) \operatorname{vec} X, $$
 burada $w$ ve $u$ sütun vektörleri için @prop:tp-kronecker-rules önermesinin 1. maddesi kullanıldı.
+:::
+
+::: lean prop:tp-vec
 :::
 
 ::: figure fig:tp-vec-trick {fig=a2-tp-vec-trick width=1}

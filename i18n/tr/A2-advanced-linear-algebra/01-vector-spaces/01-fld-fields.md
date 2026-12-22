@@ -1,7 +1,7 @@
 ---
 title: Cisimler
 source: content/A2-advanced-linear-algebra/01-vector-spaces/01-fld-fields.md
-source_hash: "84c083c2"
+source_hash: "65b2b072"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $\mathbb{F}_5$ cismi. (a) $a$ satırı ve $b$ sütunundaki $a + b$ toplamı. (b)
 4. | $(r_0, r_1)$ ikilisini $(r_1, r_0 - qr_1)$ ile, $(s_0, s_1)$ ikilisini $(s_1, s_0 - qs_1)$ ile değiştirin
 5. $r_0 \neq 1$ ise $a$'nın tersi olmadığını bildirin
 6. $s_0$'ın $n$ modülüne göre kalanını döndürün
+:::
+
+::: lean alg:fld-inverse-mod-p
 :::
 
 ```go file=examples/A2/field/field.go region=inverse
@@ -88,6 +91,9 @@ $\mathbb{F}_2$ içinde $1 + 1 = 0$ olur, $\mathbb{F}_5$ içinde $1 + 1 + 1 + 1 +
 Bir $F$ cisminin **karakteristik**i (characteristic) $\operatorname{char} F$, $m \cdot 1 = 0$ olan en küçük $m$ pozitif tam sayısıdır. Böyle bir $m$ yoksa karakteristik 0'dır.
 :::
 
+::: lean def:fld-characteristic
+:::
+
 Dolayısıyla $\operatorname{char} \mathbb{F}_p = p$ olur ve $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$, $\mathbb{Q}(\sqrt{2})$ ile $\mathbb{Q}(x)$ cisimlerinin karakteristiği 0'dır. $\mathbb{F}_p(x)$ cismi sonsuzdur ama karakteristiği $p$'dir.
 
 ::: proposition prop:fld-char-prime (Karakteristik 0 ya da bir asaldır)
@@ -96,6 +102,9 @@ Bir cismin karakteristiği 0 ya da bir asaldır. $\operatorname{char} F = p > 0$
 
 ::: proof
 $m = \operatorname{char} F > 0$ olsun. O zaman $m \ge 2$ olur, çünkü $1 \cdot 1 = 1 \neq 0$. $1 < a, b < m$ için $m = ab$ olsaydı dağılma özelliği gereğince $(a \cdot 1)(b \cdot 1) = m \cdot 1 = 0$ olurdu. Bir cismin iki elemanının çarpımı yalnızca biri sıfır olduğunda sıfırdır, çünkü öbürünün tersiyle çarpabiliriz. Demek ki $a \cdot 1 = 0$ ya da $b \cdot 1 = 0$ olur ve ikisi de $m$'nin en küçük seçilmesiyle çelişir. Bu yüzden $m$ asaldır. Son olarak $p \cdot a = (p \cdot 1)a = 0$.
+:::
+
+::: lean prop:fld-char-prime
 :::
 
 Karakteristik 2'de $1 + 1 = 0$ kuralı her $a$ için $a + a = 0$ ve $-a = a$ verir, yani çıkarma toplamadır. A1'deki kodların bitleri neden tek bir işlemle toplayıp çıkarabildiği buradan gelir. Bu kural 2'ye bölen bazı ispatları da bozar. $\mathbb{R}$ üzerinde her matris bir simetrik ve bir çarpık matrisin toplamıdır, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, ama $\mathbb{F}_2$ üzerinde $\frac12$ kesri yoktur.
@@ -108,6 +117,9 @@ $m \cdot 1$ katları bir cismin en küçük parçasını oluşturur. Karakterist
 
 ::: definition def:fld-prime-field (Asal cisim)
 Bir $F$ cisminin **asal cisim**i (prime field), $m$, $k$ tam sayıları ve $k \cdot 1 \neq 0$ olmak üzere $(m \cdot 1)(k \cdot 1)^{-1}$ oranlarının kümesidir. Bu, $F$'nin en küçük alt cismidir ve $\operatorname{char} F = p$ olduğunda $\mathbb{F}_p$'nin, $\operatorname{char} F = 0$ olduğunda $\mathbb{Q}$'nun bir kopyasıdır.
+:::
+
+::: lean def:fld-prime-field
 :::
 
 Her alt cisim 1'i ve dolayısıyla bütün bu oranları içerir. Asal cismin en küçük alt cisim olması bu yüzdendir. Böylece her cisim $\mathbb{F}_p$'nin ya da $\mathbb{Q}$'nun bir kopyasını içerir ve @sec:fld-change-of-field kısmında bu, bir sonlu cismin elemanlarını saymak için kullanılır.

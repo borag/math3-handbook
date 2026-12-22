@@ -1,7 +1,7 @@
 ---
 title: Thomassen teoremi
 source: content/D3-graph-theory/07-list-coloring/04-lcol-thomassen.md
-source_hash: "eba7a435"
+source_hash: "bd887f06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1 her düzlemsel çizgenin 5-boyanabilir olduğunu ispatladı (@thm:five-color)
 
 D1'deki gibi düzlem çizgelerini kullanırız (@def:plane-graph, @def:face). Ayrıca Bölüm 12'nin tam olarak açıkladığı bazı olgulardan yararlanırız. En az üç köşeli her basit düzlem çizgesi, bir düzlem üçgenlemesinin kapsayan alt çizgesidir. Düzlem üçgenlemesi, her yüzü bir üçgenle sınırlanan basit bir düzlem çizgesidir. Bir düzlem çizgesinin döngüsü kapalı bir çokgen ya da eğridir ve Jordan eğri teoremine (@thm:col-jordan) göre bir içi ve bir dışı vardır.
 
-::: definition def:lcol-near-triangulation (Yakın üçgenleme)
+::: definition def:lcol-near-triangulation (Yakın üçgenleme) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 En az üç köşeli ve dış yüz dışındaki her yüzü bir üçgenle sınırlanan bir düzlem çizgesine **yakın üçgenleme** (near-triangulation) denir. Dış yüzü bir $C$ döngüsüyle sınırlanmalıdır. Bu döngüye [dış döngü]{.idx} denir. $C$ üzerinde olmayan köşeler iç köşelerdir. $C$'nin [kiriş]{.idx}i, $C$'nin iki köşesini birleştiren ve $C$'nin ayrıtı olmayan bir ayrıttır.
 :::
 
@@ -29,7 +29,7 @@ Tümevarım, Jordan eğri teoreminden çıkan iki olguyu kullanır. Bunları tam
 
 ## Daha güçlü önerme
 
-::: theorem thm:lcol-thomassen (Thomassen teoremi)
+::: theorem thm:lcol-thomassen (Thomassen teoremi) {lean="none: needs the faces of plane graphs, which Mathlib does not have"}
 $G$, dış döngüsü $C = v_1 v_2 \dots v_k$ olan bir yakın üçgenleme olsun. $L$ şu özelliklere sahip bir liste ataması olsun:
 
 - $v_1$ ve $v_2$ köşelerinin $\alpha$ ve $\beta$ gibi farklı renkleri belirlenmiştir;
@@ -63,7 +63,7 @@ Geriye $v_k$'yi boyamak kalır. Komşuları şunlardır: rengi $\alpha \notin \{
 
 Tümevarım işler, çünkü önerme istediğimiz sonuçtan daha güçlüdür. 2. durumda $u_i$ köşeleri boyutu 3 olan listelerle dış döngüye geçer. 1. durumda ikinci kısım iki boyalı köşeyle başlar. Her yerde boyutu 5 olan listeleri öngören bir önerme bu adımların hiçbirine dayanamazdı.
 
-::: theorem thm:lcol-five-choosable (Düzlemsel çizgeler 5-seçilebilirdir)
+::: theorem thm:lcol-five-choosable (Düzlemsel çizgeler 5-seçilebilirdir) {lean="none: rests on Thomassen's theorem on near-triangulations"}
 Her düzlemsel çizge 5-seçilebilirdir.
 :::
 

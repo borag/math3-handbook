@@ -1,7 +1,7 @@
 ---
 title: Kuvvet yöntemi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/02-evc-power.md
-source_hash: "ca05dd0b"
+source_hash: "dc54cd1c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Dolayısıyla kuvvet yönteminde $\lvert R(x_k) - \lambda_1 \rvert \le (\lambda_
 $\lVert x \rVert = 1$ olmak üzere $x = \sum_i c_i v_i$ yazalım. Böylece $\lvert c_j \rvert = \cos\theta$ ve $\sum_{i \ne j} c_i^{2} = \sin^{2}\theta$ olur. O zaman
 $$ R(x) - \lambda_j = \sum_i c_i^{2} \lambda_i - \lambda_j \sum_i c_i^{2} = \sum_{i \ne j} c_i^{2} (\lambda_i - \lambda_j) , $$
 ayrıca her $\lvert \lambda_i - \lambda_j \rvert \le \lambda_{\max} - \lambda_{\min}$ olur. Kuvvet yöntemi için $\sin \le \tan$ eşitsizliğini ve @eq:evc-power-tan eşitsizliğini kullanırız.
+:::
+
+::: lean thm:evc-rayleigh-symmetric
 :::
 
 @fig:evc-power içindeki resimde yöntem, özdeğerleri $10, 8, 5, 3, 2, 1$ olan simetrik bir $6 \times 6$ matris üzerinde çalıştırılır. İki teoremin öngördüğü gibi açı her adımda $0.8$ çarpanıyla, bölümün hatası $0.64$ çarpanıyla küçülür. On adım, vektörün bir, özdeğerin iki basamağını verir.

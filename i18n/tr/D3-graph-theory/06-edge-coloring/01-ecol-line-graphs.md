@@ -1,7 +1,7 @@
 ---
 title: Ayrıt boyamalar ve ayrıt çizgeleri
 source: content/D3-graph-theory/06-edge-coloring/01-ecol-line-graphs.md
-source_hash: "a01a3858"
+source_hash: "922973b6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Ayrıt çizgesinin $m$ köşesi ve en çok $\sum_v \binom{d(v)}{2}$ ayrıtı var
 
 Bölüm 1, ayrıtlar için Menger teoremini ispatladı (@thm:kcon-menger-edge) ve @exr:kcon-line-graph, köşeler için olan biçimden ikinci bir ispat istedi. İşte o ispat.
 
-::: proposition prop:ecol-menger-edge (Köşeler için Menger teoreminden ayrıtlar için Menger teoremi)
+::: proposition prop:ecol-menger-edge (Köşeler için Menger teoreminden ayrıtlar için Menger teoremi) {lean="none: needs the line graph and Menger's theorem, and Menger's theorem is not in Mathlib"}
 $x$ ve $y$, $G$'nin iki farklı köşesi olsun. $G'$, $G$'ye iki yeni köşe $x'$ ve $y'$ ile iki yeni ayrıt $a = x'x$ ve $b = yy'$ eklenerek elde edilen çizge olsun. O zaman:
 
 1. $G$'nin bir $F$ ayrıt kümesi, ancak ve ancak $F$, $L(G')$ içinde $a$ ile $b$'yi ayırıyorsa, $G$ içindeki $x$'ten $y$'ye giden her yolu keser;

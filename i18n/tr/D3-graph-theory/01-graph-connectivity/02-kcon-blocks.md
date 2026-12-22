@@ -1,7 +1,7 @@
 ---
 title: Kesim köşeleri ve bloklar
 source: content/D3-graph-theory/01-graph-connectivity/02-kcon-blocks.md
-source_hash: "9d544b8a"
+source_hash: "fead2a42"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ On iki köşeli ve beş bloklu bir çizge: $B_1$ üçgeni, $c, d, e, f$ üzerind
 
 Her ayrıt bir blokta bulunur ve sıradaki önerme bu blokun tek olduğunu gösterir.
 
-::: proposition prop:kcon-blocks-meet (İki blok en çok bir köşede kesişir)
+::: proposition prop:kcon-blocks-meet (İki blok en çok bir köşede kesişir) {lean="none: Mathlib has no blocks of a graph; a block library over subgraphs is a long proof"}
 $G$'nin farklı iki bloku $B_1$ ve $B_2$ en çok bir köşeyi ortak kullanır. Bir $v$ köşesini ortak kullanıyorlarsa $v$, $G$'nin bir kesim köşesidir. Tersine, $G$'nin her kesim köşesi en az iki blokta bulunur.
 :::
 
@@ -57,7 +57,7 @@ $G$ çizgesinin **blok-kesim köşesi ağacı** (block-cutvertex tree), $G$'nin 
 ::: lean def:kcon-block-graph
 :::
 
-::: theorem thm:kcon-block-tree (Bloklar bir ağaç oluşturur)
+::: theorem thm:kcon-block-tree (Bloklar bir ağaç oluşturur) {lean="none: Mathlib has no blocks and no block-cutvertex graph; the tree proof is long"}
 $G$ bağlantılıysa blok-kesim köşesi çizgesi bir [[tree|ağaç]]tır.
 :::
 
@@ -77,7 +77,7 @@ D1, köprüleri tek bir [[depth-first-search|derinlik öncelikli arama]] ile bul
 $$ \mathrm{low}(u) = \min\bigl( \{\mathrm{pre}(u)\} \cup \{\mathrm{pre}(w) : uw \text{ yukarı giden bir geri ayrıt}\} \cup \{\mathrm{low}(v) : v \text{ şunun bir çocuğu: } u\} \bigr) , $$ {#eq:kcon-low}
 bu yüzden arama onu $u$'nun ziyareti biterken hesaplar.
 
-::: proposition prop:kcon-lowpoint (Düşük nokta testi)
+::: proposition prop:kcon-lowpoint (Düşük nokta testi) {lean="none: a statement about a run of depth-first search, and Mathlib has no model of this algorithm"}
 Bağlantılı bir çizgede kök $r$'den derinlik öncelikli arama çalıştırın. O zaman:
 
 1. $r$ kökü, ancak ve ancak en az iki çocuğu varsa bir kesim köşesidir;

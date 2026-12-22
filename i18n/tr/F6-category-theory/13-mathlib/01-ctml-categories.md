@@ -1,7 +1,7 @@
 ---
 title: "Lean'de kategoriler"
 source: content/F6-category-theory/13-mathlib/01-ctml-categories.md
-source_hash: "97d337c0"
+source_hash: "e4d7ca64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ class Category (obj : Type u) : Type max u (v + 1) extends CategoryStruct.{v} ob
 
 ::: definition def:ctml-category (Mathlib'de kategori)
 `C : Type u` bir tip olsun. Mathlib'de `C` üzerindeki bir [[category|kategori]], `Category.{v} C` sınıfının bir örneğidir. Bütün `X` ve `Y` nesneleri için morfizmaların bir `X ⟶ Y : Type v` tipini ve bir `𝟙 X : X ⟶ X` birim morfizmasını verir. Ayrıca `f : X ⟶ Y` ve `g : Y ⟶ Z` için bir `f ≫ g : X ⟶ Z` bileşkesi verir. `id_comp`, `comp_id` ve `assoc` aksiyomları $f \circ 1_X = f$, $1_Y \circ f = f$ ve $h \circ (g \circ f) = (h \circ g) \circ f$ olduğunu söyler.
+:::
+
+::: lean def:ctml-category
 :::
 
 `f ≫ g` bileşkesi, okların sırasıyla yazılmış olarak kitabın $g \circ f$'sidir: önce $f$, sonra $g$. Bu, kitabın başındaki $f \gg g$ gösterimidir. Morfizmaların uzun oku `⟶`, fonksiyon tiplerinin oku `→`'dan farklıdır. `≫` bileşkesi sağdan birleşir, yani `f ≫ g ≫ h`, `f ≫ (g ≫ h)` demektir. Her aksiyomun varsayılan ispatı `by cat_disch`'tir; bu, @sec:ctml-automation kısmındaki bir taktiktir. Bu yüzden taktik aksiyomları ispatladığında bir örnek onları yazmayabilir. @fig:ctml-notation içindeki resim kitabın gösterimi ile Lean'in gösterimini karşı karşıya koyar.
@@ -71,6 +74,9 @@ Hom U V := ULift (PLift (U ≤ V))
 
 ::: proof
 `homOfLE` fonksiyonu `U ≤ V`'nin bir ispatını bir morfizmaya, `leOfHom` ise bir morfizmayı bir ispata gönderir. Bir morfizma, iki sarmalayıcının içindeki bir `U ≤ V` ispatıdır. Lean'de bir önermenin iki ispatı eşittir, bu yüzden iki morfizma eşittir ve Mathlib bunu `Preorder.subsingleton_hom` örneği olarak kaydeder.
+:::
+
+::: lean prop:ctml-preorder-thin
 :::
 
 ```lean

@@ -1,7 +1,7 @@
 ---
 title: "Seyrek iki parçalı çizgelerin Ramsey sayıları"
 source: content/D4-probabilistic-method/06-dependent-random-choice/04-drch-ramsey.md
-source_hash: "956ce03a"
+source_hash: "387e77f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $H$'nin $k$ köşesi olsun. O zaman $H$, $K_k$'nin bir alt çizgesidir, bu yüzd
 
 Seyrek çizgeler için durum farklıdır. Burr ve Erdős [@burrerdos1975], $n$ köşeli ve en büyük derecesi $\Delta$ olan her $H$ çizgesi için $r(H) \le c(\Delta) \, n$ olduğu sanısını ortaya koydu; burada $c(\Delta)$ yalnızca $\Delta$'ya bağlıdır. Chvátal, Rödl, Szemerédi ve Trotter bunu ispatladı ve bir $c > 0$ sabiti için bazı iki parçalı çizgeler $c(\Delta) \ge 2^{c \Delta}$ olmasını gerektirir [@foxsudakov2011, Kısım 6]. İki parçalı çizgeler için bağımlı rastgele seçim $2^{c \Delta} n$ biçiminde bir sınır verir.
 
-::: theorem thm:drch-ramsey-bipartite (Sınırlı dereceli iki parçalı çizgeler)
+::: theorem thm:drch-ramsey-bipartite (Sınırlı dereceli iki parçalı çizgeler) {lean="none: rests on dependent random choice for colorings and an embedding; the proof is long"}
 $H$, $n$ köşeli ve en büyük derecesi $\Delta \ge 1$ olan iki parçalı bir çizge olsun. O zaman
 $$ r(H) \le \Delta \, 2^{\Delta + 3} \, n \le 2^{2 \Delta + 3} \, n . $$
 :::
@@ -76,7 +76,7 @@ $Q_d$ [[hypercube-graph|hiperküpünün]] köşeleri, uzunluğu $d$ olan $2^d$ i
 $Q_3$ ve $Q_4$ küpleri; ağırlığı çift sayı olan kelimeler vurgu renginde, ağırlığı tek sayı olan kelimeler mürekkep rengindedir. (a) $Q_3$'ün 4'erli parçalarda 8 köşesi ve 12 ayrıtı vardır. (b) $Q_4$'ün 8'erli parçalarda 16 köşesi ve 32 ayrıtı vardır.
 :::
 
-::: corollary cor:drch-cube (Küplerin Ramsey sayıları)
+::: corollary cor:drch-cube (Küplerin Ramsey sayıları) {lean="none: rests on thm:drch-ramsey-bipartite"}
 Her $d \ge 1$ için
 $$ r(Q_d) \le d \, 2^{2d + 3} . $$
 :::

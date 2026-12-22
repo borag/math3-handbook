@@ -1,7 +1,7 @@
 ---
 title: Kübik spline'lar
 source: content/C1-numerical-analysis/03-interpolation/07-itp-splines.md
-source_hash: "c401c601"
+source_hash: "8d340ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $x = 0, \dots, 7$ noktalarında sekiz veri noktası. Siyah: 7. dereceden interpo
 
 ::: definition def:itp-spline (Kübik spline)
 $a = x_0 < x_1 < \dots < x_n = b$ düğüm noktaları olsun. Bu düğümler üzerinde bir **kübik spline** (cubic spline), her $[x_i, x_{i + 1}]$ aralığında derecesi en çok 3 olan bir polinom olan $s \in C^2[a, b]$ fonksiyonudur. Bir **doğal kübik spline** (natural cubic spline) ayrıca $s''(a) = s''(b) = 0$ koşulunu sağlar.
+:::
+
+::: lean def:itp-spline
 :::
 
 Ad, çizimcilerin çivilerin arasından büktüğü ince ahşap cetvelden, yani spline'dan gelir. Matematiksel tanımı Schoenberg vermiştir [@schoenberg1946]. Bir interpolasyon spline'ı için koşulları sayın: $n$ kübiğin $4n$ katsayısı vardır. Düğümlerdeki değerler ile $n - 1$ iç düğümde $s'$ ve $s''$ sürekliliği $2n + 2(n - 1) = 4n - 2$ koşul verir. İki koşul kalır, her uçta bir tane. Doğal spline orada $s'' = 0$ alır.

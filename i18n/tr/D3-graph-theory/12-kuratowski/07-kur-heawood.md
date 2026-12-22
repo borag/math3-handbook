@@ -1,7 +1,7 @@
 ---
 title: Yüzeyler üzerindeki çizgeler
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "78b36a98"
+source_hash: "632faf6b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $0, 1, 2, 3$ köşeli $K_4$'ü alın. $0: (1, 2, 3)$, $1: (0, 3, 2)$, $2: (0, 1,
 
 Düzlemdeki bağlantılı bir çizge çiziminde Euler formülüne göre $n - m + f = 2$ olur. Başka döndürme sistemlerinde $n - m + f$ daha küçüktür ve 2'şer 2'şer azalır.
 
-::: theorem thm:kur-genus-integer (Döndürme sistemleri için Euler eşitsizliği)
+::: theorem thm:kur-genus-integer (Döndürme sistemleri için Euler eşitsizliği) {lean="none: needs rotation systems and counts of faces; the proof is long"}
 Bağlantılı bir çizgenin bir döndürme sistemi için $2 - n + m - f$ çift bir sayıdır ve en az 0'dır.
 :::
 
@@ -71,6 +71,9 @@ $d$ ve $d'$ iki farklı yüz yürüyüşünde yer alıyorsa bu iki yürüyüş b
 
 ::: definition def:kur-genus (Cins)
 Bağlantılı bir çizgenin bir döndürme sisteminin **cins**i (genus) $g = (2 - n + m - f)/2$'dir. Bağlantılı bir $G$ çizgesinin $\gamma(G)$ cinsi, döndürme sistemlerinin en küçük cinsidir.
+:::
+
+::: lean def:kur-genus
 :::
 
 $g$ cinsli bir döndürme sisteminin her yüz yürüyüşüne bir çokgen yapıştırın. Sonuç kapalı bir yüzeydir, yani $g$ kulplu bir küredir ve çizge onun üzerinde kesişmesiz durur. 0 cinsli döndürme sistemleri düzlemdeki çizimlerdir ve bağlantılı bir çizge ancak ve ancak $\gamma(G) = 0$ ise düzlemseldir. Topolojiden gelen bu olguları ispatlamıyoruz. G. Gonthier'nin dört renk teoreminin biçimsel ispatı, düzlem haritasının tanımı olarak $n - m + f = 2$ eşitliğinin kendisini alır [@gonthier2008] ve Kısım 8 buna döner.
@@ -87,7 +90,7 @@ $g \ge 0$ tam sayısı için
 $$ H(g) = \left\lfloor \frac{7 + \sqrt{1 + 48 g}}{2} \right\rfloor $$ {#eq:kur-heawood}
 sayısına $g$'nin **Heawood sayısı** (Heawood number) denir. Böylece $H(0) = 4$, $H(1) = 7$, $H(2) = 8$ ve $H(3) = 9$ olur. $h = H(g)$ sayısı, $(h - 3)(h - 4) \le 12 g$ koşulunu sağlayan en büyük tam sayıdır.
 
-::: theorem thm:kur-heawood (Heawood teoremi)
+::: theorem thm:kur-heawood (Heawood teoremi) {lean="none: needs graphs on surfaces and Euler's formula for them"}
 $g \ge 1$ olsun ve $G$, bütün bileşenlerinin cinsi en çok $g$ olan bir çizge olsun. O zaman $\chi(G) \le H(g)$ olur.
 :::
 
@@ -99,7 +102,7 @@ Buradan $h^2 - 7h + 12 \le 12 g$, yani $(h - 3)(h - 4) \le 12 g$ ve $h \le H(g)$
 
 $g = 0$ için son adım bozulur, çünkü $12 g - 12 < 0$'dır ve $H(0) = 4$ sınırı dört renk teoremidir. Yani küre, Heawood'un argümanının gerçeğe ulaşmadığı tek yüzeydir.
 
-::: corollary cor:kur-k7-torus (Simitte yedi renk)
+::: corollary cor:kur-k7-torus (Simitte yedi renk) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Simit üzerindeki çizgeler 7-boyanabilirdir ve $K_7$ simit üzerinde durur.
 :::
 
@@ -109,7 +112,7 @@ Simit üzerindeki çizgeler 7-boyanabilirdir ve $K_7$ simit üzerinde durur.
 
 @fig:kur-torus içindeki resim bu döndürme sistemini, karşılıklı kenarları yapıştırılmış bir kare üzerinde çizer; bu da simittir. Yani simit için kesin cevap 7'dir. G. Ringel ve J. W. T. Youngs tam çizgelerin cinsinin hesabını 1968'de tamamladı [@ringel1968].
 
-::: theorem thm:kur-ringel-youngs ($K_n$'nin cinsi)
+::: theorem thm:kur-ringel-youngs ($K_n$'nin cinsi) {lean="none: needs graphs on surfaces; the proof is very long"}
 $n \ge 3$ için $\gamma(K_n) = \lceil (n - 3)(n - 4)/12 \rceil$ olur.
 :::
 

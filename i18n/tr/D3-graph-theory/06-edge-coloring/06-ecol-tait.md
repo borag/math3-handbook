@@ -1,7 +1,7 @@
 ---
 title: Tait boyamaları ve dört renk teoremi
 source: content/D3-graph-theory/06-edge-coloring/06-ecol-tait.md
-source_hash: "ba4efa3d"
+source_hash: "a5f5efca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Böylece $00$ dışındaki üç ikili bir Tait boyamasının üç rengi, dört i
 
 Bölüm 12'deki düzlem çizgeleri hakkında bazı olguları kullanırız. Bir düzlem çizgesinde, bir döngü üzerindeki ayrıtın iki yanında Jordan eğri teoremine (@thm:col-jordan) göre farklı yüzler bulunur. Bir köprünün iki yanında ise aynı yüz bulunur. Köşe sayısı en az üç olan her basit düzlem çizgesi, bir düzlem üçgenlemesinin, yani her yüzü bir üçgenle sınırlanan basit bir düzlem çizgesinin kapsayan alt çizgesidir. Bir düzlem çizgesinin dualinin her yüzde bir köşesi ve her ayrıtı kesen bir ayrıtı vardır ve bu bir düzlem çoklu çizgesidir. Köşe sayısı en az dört olan bir üçgenlemenin duali kübiktir ve köprüsü yoktur.
 
-::: theorem thm:ecol-tait (Tait teoremi)
+::: theorem thm:ecol-tait (Tait teoremi) {lean="none: needs plane graphs and the four color theorem, which Mathlib does not have"}
 Dört renk teoremi ancak ve ancak köprüsü olmayan her kübik düzlem çizgesinin bir Tait boyaması varsa geçerlidir.
 :::
 

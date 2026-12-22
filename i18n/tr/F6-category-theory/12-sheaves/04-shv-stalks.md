@@ -1,7 +1,7 @@
 ---
 title: "Saplar ve filizler"
 source: content/F6-category-theory/12-sheaves/04-shv-stalks.md
-source_hash: "9a87466f"
+source_hash: "0d33721d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $x$, $X$'in bir noktası olsun. $x$'i içeren açık kümeler, ters çevrilmiş 
 
 ::: definition def:shv-stalk (Sap ve filiz)
 $F$, $X$ üzerinde bir ön demet ve $x \in X$ olsun. $x$'i içeren $U$ açık kümeleri üzerinden alınan $F_x = \operatorname{colim}_{U \ni x} F(U)$ filtreli kolimitine $F$'nin $x$'teki **sap**ı (stalk) denir. Bir $s \in F(U)$ kesitinin $F_x$ içindeki görüntüsüne $s$'nin $x$'teki **filiz**i (germ) denir ve $[s]_x$ ile gösterilir.
+:::
+
+::: lean def:shv-stalk
 :::
 
 @prop:lim-filtered-set gereğince sap, $x$'i içeren açık kümeler üzerindeki kesitlerin, $x$ yakınında uyuşma farkıyla alınan kümesidir:
@@ -50,6 +53,9 @@ $F$, $X$ üzerinde bir demet olsun ve her $x \in U$ için $[s]_x = [t]_x$ olan $
 Her $x \in U$ için @eq:shv-germ, $x \in W_x \subseteq U$ ve $s|_{W_x} = t|_{W_x}$ olan bir $W_x$ açık kümesi verir. $W_x$ kümeleri $U$'yu örter, bu yüzden yerellik $s = t$ verir.
 :::
 
+::: lean prop:shv-germs-equal
+:::
+
 $\{p, q\}$ ayrık uzayı üzerinde, @ex:shv-non-sheaves örneğindeki $F(\{p, q\}) = \{0, 1\}$ olan $F$ ön demetinin sapları birer noktadır. Bu yüzden iki global kesitin filizleri her yerde aynıdır, ama kesitler yine de farklıdır.
 
 ::: theorem thm:shv-stalks-iso (Saplar izomorfizmaları saptar)
@@ -60,6 +66,9 @@ $\varphi \colon F \to G$, $X$ üzerindeki demetlerin bir morfizması olsun. Büt
 Her $\varphi_U$ birebir olsun. $\varphi_x([s]_x) = \varphi_x([t]_x)$ ise $x$'i içeren bir $W$ açık kümesi için $\varphi_W(s|_W) = \varphi_W(t|_W)$ olur, dolayısıyla $s|_W = t|_W$ ve $[s]_x = [t]_x$ olur. Tersine, her $\varphi_x$ birebir olsun ve $\varphi_U(s) = \varphi_U(t)$ olsun. O zaman $\varphi_x([s]_x) = \varphi_x([t]_x)$ olur, bu yüzden her $x \in U$ için $[s]_x = [t]_x$'tir ve @prop:shv-germs-equal gereğince $s = t$ olur.
 
 Sap bir funktör olduğundan bir izomorfizma saplar üzerinde birebir örten fonksiyonlar verir. Tersine, her $\varphi_x$ birebir örten olsun. O zaman her $\varphi_U$ birebirdir ve örten olduğunu göstereceğiz. $t \in G(U)$ olsun. Her $x \in U$ için, $x$ yakınındaki bir $s$ kesitiyle $[t]_x = \varphi_x([s]_x)$ olur. @eq:shv-germ gereğince $x$'i içeren bir $W_x$ açık kümesi ve $\varphi_{W_x}(s^x) = t|_{W_x}$ olan bir $s^x \in F(W_x)$ vardır. $W_x \cap W_y$ üzerinde $s^x$ ve $s^y$'nin ikisi de $t$'nin kısıtlamasına gider, bu yüzden birebirlik gereğince orada uyuşurlar. $F$'de yapıştırma, $s|_{W_x} = s^x$ olan bir $s \in F(U)$ verir. O zaman $\varphi_U(s)$ ile $t$ her $W_x$ üzerinde uyuşur, dolayısıyla $G$'deki yerellik gereğince eşittir. Ters fonksiyonlar, @thm:fnt-componentwise-iso gereğince bir doğal dönüşüm oluşturur.
+:::
+
+::: lean thm:shv-stalks-iso
 :::
 
 ::: example ex:shv-stalks-iso (Morfizmaları saplar üzerinde test etmek)

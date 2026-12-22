@@ -1,7 +1,7 @@
 ---
 title: İnşa olarak ispatlar
 source: content/F7-type-theory/03-curry-howard/01-cuho-bhk.md
-source_hash: "139ad47c"
+source_hash: "bd76a65f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Bir formülün ispatının ne olduğunu formül üzerinde tümevarımla söyleye
 4. $\bot$ için bir ispat yoktur.
 
 Bir atomik formülün ispatı açık bırakılır; atomun ne söylediğine bağlıdır. $\neg A$ formülü $A \to \bot$ olduğundan, $\neg A$'nın bir ispatı, $A$'nın her ispatını $\bot$'nin bir ispatına çeviren bir yöntemdir ve böylece $A$'nın ispatının olmadığını gösterir.
+:::
+
+::: lean def:cuho-bhk
 :::
 
 Madde 3'teki “yöntem” sözcüğü kesin tanımlanmamıştır, bu yüzden tanım bir kılavuzdur ve F2'nin doğruluk için verdiği türden matematiksel bir tanım değildir. Bölümün geri kalanı onu belirli bir biçimde kesinleştirir. Yöntem tipli bir λ-terimidir ve $A \wedge B$'nin ispatı bir $\langle M, N \rangle$ ikilisidir. $A \vee B$'nin ispatı hangi tarafın geçerli olduğu bilgisini taşıyan $\operatorname{inl}_B M$ ya da $\operatorname{inr}_A N$ terimidir. Bu terimler @sec:cuho-correspondence kısmında tanımlanır.

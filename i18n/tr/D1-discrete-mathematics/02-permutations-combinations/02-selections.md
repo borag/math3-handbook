@@ -1,7 +1,7 @@
 ---
 title: Seçimler
 source: content/D1-discrete-mathematics/02-permutations-combinations/02-selections.md
-source_hash: "301a6ea4"
+source_hash: "83428e7d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:combination (Kombinasyon)
 $A$ sonlu bir küme ve $k \ge 0$ bir tam sayı olsun. $A$'nın tam $k$ elemanlı bir alt kümesine $A$'nın bir $k$-**kombinasyon**u (combination) ya da $k$ elemanlı bir alt kümesi denir. $A$'nın bütün $k$ elemanlı alt kümelerinin kümesini $\binom{A}{k}$ ile gösteririz.
+:::
+
+::: lean def:combination
 :::
 
 $[4]$ kümesinin 2 elemanlı alt kümeleri $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{2,3\}$, $\{2,4\}$ ve $\{3,4\}$'tür, toplam altı tane. 31 gibi bir 2-dizilim $\{1, 3\}$ alt kümesini verir, 13 de aynı alt kümeyi verir. Her 2 elemanlı alt küme 2 dizilimden gelir ve $4^{\underline{2}} = 12$ dizilim vardır, yani $12 / 2 = 6$ alt küme vardır.
@@ -60,6 +63,9 @@ $m, n \ge 0$ olsun. $(0, 0)$ noktasından $(m, n)$ noktasına giden kafes yollar
 
 ::: proof
 Bir yolu adımlarının kelimesi olarak kaydedin: $\{\mathrm{E}, \mathrm{N}\}$ üzerinde uzunluğu $m + n$ olan ve tam $m$ tane E harfi içeren bir kelime. Yol ve kelime birbirini belirler, yani bu birebir eşlemedir. Böyle bir kelime de E'nin bulunduğu yerlerin kümesiyle belirlenir: $[m + n]$'nin $m$ elemanlı bir alt kümesi. $m$ elemanlı her alt küme bir kelime verir. Yani yolların sayısı, $[m + n]$'nin $m$ elemanlı alt kümelerinin sayısıdır ve @thm:count-combinations gereğince bu $\binom{m + n}{m}$'dir.
+:::
+
+::: lean prop:sel-lattice-paths
 :::
 
 @fig:lattice-paths (a) bir yolu ve kelimesini gösterir.

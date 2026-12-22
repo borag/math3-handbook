@@ -1,7 +1,7 @@
 ---
 title: Ağaçlar ve moleküller
 source: content/D2-combinatorics/10-polya/06-pol-trees.md
-source_hash: "603f1553"
+source_hash: "ba4b0c03"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Pólya teoremini kimyasal bileşikleri saymak için yazdı ve başlıca örnekle
 
 $Z(S_0) = 1$ olsun.
 
-::: theorem thm:pol-symmetric-cycle-index (Simetrik gruplar birlikte)
+::: theorem thm:pol-symmetric-cycle-index (Simetrik gruplar birlikte) {lean="none: needs `exp` of power series over polynomials and the cycle type count"}
 Katsayıları $p_1, p_2, \dots$ değişkenlerindeki polinomlar olan $t$ cinsinden kuvvet serilerinde şu eşitlik geçerlidir:
 $$ \sum_{n \ge 0} Z(S_n) \, t^n = \exp \Bigl( \sum_{k \ge 1} \frac{p_k \, t^k}{k} \Bigr) . $$ {#eq:pol-symmetric-gf}
 :::

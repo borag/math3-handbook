@@ -1,7 +1,7 @@
 ---
 title: Yığınlar ve yığın sıralaması
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "32d5fe43"
+source_hash: "31dc695b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$
 a_{\lfloor (i-1)/2 \rfloor} \ge a_i \quad \text{şu değerler için: } 1 \le i < n .
 $$
 Bir [düğümün yüksekliği]{.idx}, ondan aşağıya bir yaprağa giden en uzun yoldaki ayrıt sayısıdır. Yığının yüksekliği de kökünün yüksekliğidir.
+:::
+
+::: lean def:srt-heap
 :::
 
 Bu bir en büyük yığındır. En küçük yığında sıra tersidir ve aşağıdaki her şey sıra tersine çevrilerek onun için de geçerlidir. @fig:srt-heap on anahtarlı bir yığını hem ağaç hem dizi olarak gösteriyor. Kökten aşağıya giden her yol boyunca anahtarlar azalır ya da eşit kalır, bu yüzden $a_0$ kökü en büyük anahtarı tutar. Bunun dışında sıra gevşektir: 90, 2. konumdadır, 85, 6. konumdadır, 80 ise 1. konumdadır.

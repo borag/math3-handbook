@@ -1,7 +1,7 @@
 ---
 title: Bürmann biçimi ve kullanımları
 source: content/D2-combinatorics/12-lagrange-inversion/05-lgi-burmann.md
-source_hash: "c33f6dbc"
+source_hash: "60e023ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Lagrange-Bürmann formülü
 
-::: theorem thm:lgi-burmann (Lagrange-Bürmann formülü)
+::: theorem thm:lgi-burmann (Lagrange-Bürmann formülü) {lean="none: rests on Lagrange inversion"}
 $\phi$, $\phi(0) \ne 0$ olan bir formal kuvvet serisi olsun, $T = x \, \phi(T)$ ve $T(0) = 0$ olsun, $H$ de bir formal kuvvet serisi olsun.
 
 1. $n \ge 1$ için şu eşitlik geçerlidir:
@@ -41,7 +41,7 @@ $m = 3$ ve $k = 2$ için, toplam $n = 1, 2, 3$ iç düğümü olan üçlü ağa�
 
 ## Dönüşümler ve Abel özdeşliği
 
-::: corollary cor:lgi-mappings (Dönüşümler)
+::: corollary cor:lgi-mappings (Dönüşümler) {lean="none: rests on Lagrange-Bürmann"}
 $T = x \, e^T$ olsun. O zaman her $b$ sayısı için şunlar geçerlidir:
 $$ \frac{1}{1 - T} = \sum_{n \ge 0} n^n \frac{x^n}{n!} , \qquad e^{bT} = \sum_{n \ge 0} b \, (b + n)^{n-1} \frac{x^n}{n!} , \qquad \frac{e^{bT}}{1 - T} = \sum_{n \ge 0} (b + n)^n \frac{x^n}{n!} $$
 Burada ikinci toplamın $n = 0$ terimi 1'dir.
@@ -59,7 +59,7 @@ $$ n! \, [x^n] \, C = (n - 1)! \, [w^{n-1}] \, \frac{e^{nw}}{1 - w} = (n - 1)! \
 $n = 1, 2, 3, 4$ için bu değerler $1, 3, 17, 142$'dir.
 :::
 
-::: theorem thm:lgi-abel (Abel özdeşliği)
+::: theorem thm:lgi-abel (Abel özdeşliği) {lean="none: rests on Lagrange-Bürmann"}
 Her $a, b$ sayısı ve $n \ge 0$ için şu eşitlik geçerlidir:
 $$ \sum_{k=0}^{n} \binom{n}{k} \, a \, (a + k)^{k-1} \, (b + n - k)^{n-k} = (a + b + n)^n , $$ {#eq:lgi-abel}
 burada $k = 0$ terimi $(b + n)^n$'dir.
@@ -75,7 +75,7 @@ $n = 2$ için sol taraf $(b + 2)^2 + 2a \, (b + 1) + a \, (a + 2)$'dir ve bu $(a
 
 Köklü etiketli ağaçların $T$ serisi, $w \, e^{-w}$ ifadesinin bileşke tersidir. $w \, e^{w}$ ifadesinin tersi, iki işareti değişmiş aynı seridir.
 
-::: proposition prop:lgi-lambert (Lambert W fonksiyonu)
+::: proposition prop:lgi-lambert (Lambert W fonksiyonu) {lean="none: rests on Lagrange inversion"}
 Şu seri, $w \, e^w$ ifadesinin bileşke tersidir, yani $W(x) \, e^{W(x)} = x$ eşitliğini sağlar:
 $$ W(x) = -T(-x) = \sum_{n \ge 1} (-n)^{n-1} \frac{x^n}{n!} = x - x^2 + \frac{3}{2} x^3 - \frac{8}{3} x^4 + \dots $$ {#eq:lgi-lambert}
 :::

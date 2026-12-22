@@ -1,7 +1,7 @@
 ---
 title: Aileler, bağımsızlık ve tabanlar
 source: content/A2-advanced-linear-algebra/01-vector-spaces/03-fld-families.md
-source_hash: "fbefa307"
+source_hash: "698c4d2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ toplamı, $c_i \neq 0$ olan $i$'ler üzerinden alınan sonlu toplam anlamına ge
 $V$ içindeki bir $(v_i)_{i \in I}$ ailesi için, $\sum_{i \in I} c_i v_i = 0$ eşitliğini sağlayan sonlu destekli tek $(c_i)_{i \in I}$ ailesi sıfır aile, yani her $i$ için $c_i = 0$ ise bu aileye **bağımsız aile** (independent family) denir. Aksi hâlde aile bağımlıdır.
 :::
 
+::: lean def:fld-family-independent
+:::
+
 Demek ki bir aile, ancak ve ancak her sonlu parçası @def:linearly-independent anlamında bağımsız olduğunda bağımsızdır. $v_1 = v_2$ olan bir aile bağımlıdır, çünkü $1 \cdot v_1 + (-1) v_2 = 0$ olur. Oysa $\{v_1, v_2\}$ kümesinin yalnızca bir elemanı vardır. Ailelerle çalışmamızın nedeni budur: bir vektör listesi vektörlerini tekrarlarıyla birlikte sayar, bir aile de öyle. Bir $S$ vektör kümesi, kümenin kendisiyle indislenen $(v)_{v \in S}$ ailesi bağımsız olduğunda bağımsızdır.
 
 ::: definition def:fld-basis-family (Taban)
 $V$'nin bir tabanı, germesi $V$ olan bağımsız bir $(v_i)_{i \in I}$ ailesidir.
+:::
+
+::: lean def:fld-basis-family
 :::
 
 Sonlu bir $I$ için bu, A1'deki @def:basis tanımıdır. Orada olduğu gibi, her $v$ vektörü bir tabanın bileşimi olarak tek bir biçimde yazılır: $\sum c_i v_i = \sum d_i v_i$ ise $\sum (c_i - d_i) v_i$ sonlu bileşimi sıfırdır, dolayısıyla her $i$ için $c_i = d_i$ olur. $(c_i)$ ailesi $v$'nin koordinatlar ailesidir ve sonlu desteği vardır.

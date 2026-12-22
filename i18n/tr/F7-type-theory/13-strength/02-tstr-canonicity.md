@@ -1,7 +1,7 @@
 ---
 title: "Normalleşme ve kanoniklik"
 source: content/F7-type-theory/13-strength/02-tstr-canonicity.md
-source_hash: "dcb719d6"
+source_hash: "e3ca103e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Normalleşme, tümevarımsal bir tipin kapalı teriminin ne olduğunu da söyler
 
 ::: definition def:tstr-canonicity (Kanoniklik)
 Her kapalı $t : \mathrm{Nat}$ terimi bir $\underline{k}$ sayı terimine tanımsal olarak eşitse, bir tip teorisinin `Nat` için **kanoniklik** (canonicity) özelliği vardır. Daha genel olarak, $T$ tipinde her kapalı terim, $T$'nin argümanlara uygulanmış bir kurucusuna tanımsal olarak eşitse, teorinin $T$ tümevarımsal tipi için kanoniklik özelliği vardır.
+:::
+
+::: lean def:tstr-canonicity
 :::
 
 Kanoniklik varsa $f : \mathrm{Nat} \to \mathrm{Nat}$ fonksiyonu bir programdır: indirgeme, $f\,\underline{k}$ teriminin sayı terimini bulur.

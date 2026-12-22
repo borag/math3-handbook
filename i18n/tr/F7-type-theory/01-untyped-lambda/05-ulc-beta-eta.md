@@ -1,7 +1,7 @@
 ---
 title: β ve η
 source: content/F7-type-theory/01-untyped-lambda/05-ulc-beta-eta.md
-source_hash: "441f9784"
+source_hash: "d05c78f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $(\lambda x.M) N$ biçimindeki bir terime β-redeksi denir ve bu redeksin indirg
 4. **βη-çevrim** (βη-conversion), $\to_{\beta\eta}$'yı içeren en küçük denklik bağıntısı $=_{\beta\eta}$'dir.
 
 β-redeksi olmayan bir terim β-normal biçimdedir, kısaca normal biçimdedir. Bu, F4'teki [[normal-form|normal biçim]]in β kuralı için olan hâlidir. $M \twoheadrightarrow_\beta N$ olacak biçimde normal biçimde olan bir $N$ terimi, $M$'nin bir normal biçimidir.
+:::
+
+::: lean def:ulc-beta-eta
 :::
 
 $M \to_\beta N$ ise $N$, $M$'nin bir adımlık indirgenmiş terimidir. $M \twoheadrightarrow_\beta N$ ise $N$, $M$'nin bir indirgenmiş terimidir.
@@ -82,6 +85,9 @@ Bir terimin indirgeme çizgesi, terimin ulaştığı terimlerin kümesidir ve ar
 Normal biçimi olan bir $M$ terimi **zayıf normalleşen** (weakly normalizing) bir terimdir. $M = M_0 \to_\beta M_1 \to_\beta M_2 \to_\beta \cdots$ biçiminde sonsuz bir dizi yoksa $M$ **güçlü normalleşen** (strongly normalizing) bir terimdir. WN ve SN, sırasıyla zayıf ve güçlü normalleşen terimlerin kümeleridir. $M \in \mathrm{SN}$ için $\nu(M)$, $M$'nin en uzun indirgemesinin uzunluğudur.
 :::
 
+::: lean def:ulc-normalizing
+:::
+
 Güçlü normalleşen bir terim zayıf normalleşendir: sonsuza kadar sürmeyen bir indirgeme, bir normal biçimde durur. $M \in \mathrm{SN}$ için $\nu(M)$ sayısı vardır, çünkü bir terimin sonlu sayıda redeksi vardır. Bu yüzden $M$'nin indirgemeleri sonsuz yolu olmayan, sonlu dallanan bir ağaç oluşturur ve böyle bir ağaç sonludur (@exr:ulc-nu). Güçlü normalleşen bir terimin yine de büyük bir çizgesi ve uzun indirgemeleri olabilir. Bu bölümün sonundaki Bağlantı kısmının hatırlattığı, sayıları terimlerle kodlama yönteminde $2^2$'yi hesaplayan $(\lambda f.\lambda x.f(f x))(\lambda f.\lambda x.f(f x))$ teriminin indirgeme çizgesinde $12$ terim vardır ve $\nu = 6$'dır. Paketin `Longest` fonksiyonu $\nu$'yü çizgede arama yaparak hesaplar. Tabloda $S = \lambda x.\lambda y.\lambda z.x z(y z)$ ve $K = \lambda x.\lambda y.x$ vardır. Bunlar, Curry'nin temel fonksiyonlar olarak aldığı kapalı terimler olan kombinatörlerinden ikisidir [@curry1958].
 
 ```text
@@ -103,6 +109,9 @@ Normal biçimi olmayan terimler de vardır. $\omega = \lambda x.x x$ terimi arg�
 1. $\Omega$'nın tek redeksi $\Omega$'nın kendisidir, çünkü $\lambda x.x x$ biçimindeki iki $\lambda$-terimi normal biçimdedir. Bu redeksin indirgenmiş hâli $(x x)[x := \lambda x.x x] = \Omega$'dır. Yani $\Omega$'nın her indirgemesi $\Omega \to_\beta \Omega \to_\beta \cdots$ biçimindedir ve hiçbir zaman bir normal biçime ulaşmaz.
 2. Kökü indirgemek $y[x := \Omega] = y$ verir, bu bir normal biçimdir. İçerideki $\Omega$'yı indirgemek terimi aynen geri verir, bu yüzden $(\lambda x.y)\,\Omega \to_\beta (\lambda x.y)\,\Omega \to_\beta \cdots$ sonsuz bir indirgemedir.
 3. $D = \lambda x.x x x$ olsun, boyutu $6$'dır. $T_k = D D D \cdots D$ olsun; burada $D$'nin $k + 2$ kopyası vardır, parantezler soldan gruplanır, öyle ki $T_0 = D D$ ve $T_{k+1} = T_k D$ olur. $D$ normal biçimdedir, bu yüzden $T_k$'nin tek redeksi ilk $D D$'dir. Onu indirgemek $D D$ yerine $(x x x)[x := D] = D D D$ verir, yani $T_k \to_\beta T_{k+1}$ olur ve bu $T_k$'nin tek adımıdır. Demek ki $T_0$'ın tek indirgemesi $T_0 \to_\beta T_1 \to_\beta T_2 \to_\beta \cdots$'dir. $T_k$'nin boyutu $13 + 7k$'dır ve hiçbir $T_k$ normal biçimde değildir.
+:::
+
+::: lean prop:ulc-omega
 :::
 
 @fig:ulc-omega, $\Omega$ ile $(\lambda x.y)\,\Omega$'nın çizgelerini ve $I = \lambda x.x$ olmak üzere $K I \Omega$'nın çizgesini çizer: bu terim $\lambda x.x$'e iki adımda ulaşır ve ilk iki teriminin her birinin kendisine giden bir adımı vardır.

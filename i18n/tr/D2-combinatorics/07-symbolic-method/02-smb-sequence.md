@@ -1,7 +1,7 @@
 ---
 title: Diziler
 source: content/D2-combinatorics/07-symbolic-method/02-smb-sequence.md
-source_hash: "8eb8bc5d"
+source_hash: "9410f221"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \operatorname{SEQ}(\mathcal{B}) = \mathcal{E} + \mathcal{B} + \mathcal{B} \ti
 
 $k = 0$ olan boş dizi, büyüklüğü 0 olan nesnedir. $b_0 = 0$ koşulu gereklidir. $\mathcal{B}$ sınıfında büyüklüğü 0 olan bir $\varepsilon$ nesnesi olsaydı, $(\varepsilon)$, $(\varepsilon, \varepsilon)$, $(\varepsilon, \varepsilon, \varepsilon)$ ve benzeri dizilerin hepsinin büyüklüğü 0 olurdu ve $\operatorname{SEQ}(\mathcal{B})$ bir sınıf olmazdı.
 
-::: theorem thm:smb-sequence (Dizi yapısı)
+::: theorem thm:smb-sequence (Dizi yapısı) {lean="none: needs `Nat.card` of the fibers of lists of an infinite class, long"}
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. O zaman $\operatorname{SEQ}(\mathcal{B})$ bir sınıftır ve üreteç fonksiyonu şudur:
 $$ \operatorname{SEQ}(\mathcal{B})(x) = \frac{1}{1 - B(x)} . $$ {#eq:smb-sequence}
 :::

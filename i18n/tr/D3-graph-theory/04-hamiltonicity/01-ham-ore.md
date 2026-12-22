@@ -1,7 +1,7 @@
 ---
 title: Dirac ve Ore
 source: content/D3-graph-theory/04-hamiltonicity/01-ham-ore.md
-source_hash: "e013e1f8"
+source_hash: "20d97bee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,11 +25,14 @@ En az iki köşesi olan bir $G$ çizgesi, ancak ve ancak $G \vee K_1$ bir Hamilt
 $v_1, \dots, v_n$, $G$'nin bir Hamilton yolu olsun. O zaman $y, v_1, \dots, v_n, y$, $G \vee K_1$ çizgesinin bir Hamilton döngüsüdür. Tersine, $G \vee K_1$ çizgesinin bir Hamilton döngüsünden $y$'yi silin. Geriye $G$'nin bütün köşelerinden geçen bir yol kalır.
 :::
 
+::: lean prop:ham-traceable
+:::
+
 ## Kesişme argümanı
 
 D1'deki Dirac teoremi ispatında asıl işi yapan bir adım vardır: bazı köşelerden geçen bir yol, iki ucunun çok sayıda komşusu olduğunda aynı köşelerden geçen bir döngüye kapanır. Bu adımı ayrıca ele alıyoruz.
 
-::: lemma lem:ham-crossing (Kesişme lemması)
+::: lemma lem:ham-crossing (Kesişme lemması) {lean="none: the crossing argument on a Hamiltonian path is long; the D1 proof of Dirac's theorem has about 200 lines"}
 $G$'nin $n \ge 3$ köşesi olsun ve $v_1, \dots, v_n$, $G$'nin bir Hamilton yolu olsun. $v_1$ ile $v_n$ komşu değilse ve $\deg(v_1) + \deg(v_n) \ge n$ ise $G$ bir Hamilton çizgesidir.
 :::
 
@@ -51,7 +54,7 @@ $n = 9$ için kesişme lemması. $v_1$ köşesinin komşuları $v_2, v_3, v_5, v
 
 Dirac her köşede büyük bir derece ister. Ore, ispatın yalnızca yolun iki ucunda büyük derece gerektirdiğini ve bu uçların komşu olmadığını gördü [@ore1960].
 
-::: theorem thm:ham-ore (Ore teoremi)
+::: theorem thm:ham-ore (Ore teoremi) {lean="none: rests on the crossing lemma"}
 $G$'nin $n \ge 3$ köşesi olsun ve komşu olmayan her $u$, $v$ köşe çifti için $\deg(u) + \deg(v) \ge n$ olsun. O zaman $G$ bir Hamilton çizgesidir.
 :::
 

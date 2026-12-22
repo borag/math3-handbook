@@ -1,7 +1,7 @@
 ---
 title: Sıfırlayanlar
 source: content/A2-advanced-linear-algebra/03-duality/04-dual-annihilators.md
-source_hash: "83d44f76"
+source_hash: "98bcce0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $V$'nin bir $W$ alt uzayı içeriden, onu geren vektörlerle ya da dışarıdan,
 ::: definition def:dual-annihilator (Sıfırlayan)
 $W$, $V$'nin bir alt uzayı olsun. $W$ üzerinde sıfır olan fonksiyonellerin kümesine $W$'nin **sıfırlayan**ı (annihilator) denir:
 $$ W^0 = \{ \varphi \in V^{*} : \varphi(w) = 0 \text{ şu değerlerin her biri için: } w \in W \} . $$
+:::
+
+::: lean def:dual-annihilator
 :::
 
 $W^0$, $V^{*}$'nin bir alt uzayıdır: $\varphi$ ve $\psi$ fonksiyonelleri $W$ üzerinde sıfırsa $\varphi + \psi$ ve $c\varphi$ da sıfırdır. İki durum açıktır: $\{0\}^0 = V^{*}$ ve $V^0 = \{0\}$. Alt uzay büyüdükçe bir fonksiyonelin sağlaması gereken koşullar artar, bu yüzden sıfırlayan küçülür: $W_1 \subseteq W_2$ ise $W_2^0 \subseteq W_1^0$.
@@ -64,6 +67,9 @@ $$ (W_1 + W_2)^0 = W_1^0 \cap W_2^0 , \qquad (W_1 \cap W_2)^0 = W_1^0 + W_2^0 . 
 Sonra, $V^{*}$'nin her $U$ alt uzayı için $Z(U)^0 = U$ olduğunu gösterelim. $U$'nun her fonksiyoneli $Z(U)$ üzerinde sıfırdır, yani $U \subseteq Z(U)^0$. Boyutlar için @thm:dual-annihilator-dimension teoremini $V^{*}$ içindeki $U$'ya uygulayın: $\dim U^0 = n - \dim U$ olur ve burada $U^0$, $V^{**}$ içindedir. @thm:dual-double-dual içindeki $E$ değerlendirme dönüşümü bir izomorfizmadır ve $E(v)$, ancak ve ancak $v$, $Z(U)$ içindeyse $U^0$ içindedir. Böylece $\dim Z(U) = n - \dim U$ olur ve @eq:dual-annihilator-dimension gereğince $\dim Z(U)^0 = \dim U$ bulunur. $Z(U)^0$'ın aynı boyutlu bir alt uzayı, onun tamamıdır.
 
 Demek ki iki dönüşüm birbirinin tersidir. Bir fonksiyonel, ancak ve ancak $W_1$ üzerinde ve $W_2$ üzerinde sıfır olduğunda $W_1 + W_2$ üzerinde sıfırdır. Bu, birinci formülü verir. İkincisi, düzeyi 3 olan bir alıştırmadır.
+:::
+
+::: lean prop:dual-annihilator-match
 :::
 
 Önerme bir sözlük gibidir. $V$ içindeki $k$ boyutlu bir alt uzay, $V^{*}$ içindeki $n - k$ boyutlu bir alt uzayla aynı şeydir: onu belirleyen denklemlerin uzayı. $\mathbb{R}^3$ içindeki doğrular fonksiyonellerin düzlemleriyle, düzlemler de fonksiyonellerin doğrularıyla eşleşir. $V$'nin büyük alt uzayları için az sayıda denklem yeter.

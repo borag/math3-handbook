@@ -1,7 +1,7 @@
 ---
 title: "Örnek uzaylar için bir alt sınır"
 source: content/D4-probabilistic-method/11-derandomization/06-drnd-lower.md
-source_hash: "217baf35"
+source_hash: "34f94e85"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Polinom uzayının $p^k$ noktası vardır; bu, $n$ değişken için yaklaşık $
 
 ## Sınır
 
-::: theorem thm:drnd-sample-lower (k'li bağımsız bir uzayın büyüklüğü)
+::: theorem thm:drnd-sample-lower (k'li bağımsız bir uzayın büyüklüğü) {lean="none: a linear algebra rank argument; the proof is long"}
 $k, n \ge 1$ olsun ve $X_1, \dots, X_n$, sonlu bir olasılık uzayı üzerinde $k$'li bağımsız rastgele değişkenler olsun. Hiçbir $X_j$'nin, olasılığı pozitif olan noktaların $\Omega'$ kümesi üzerinde sabit olmadığını varsayın. O zaman
 $$ \lvert \Omega' \rvert \ge \sum_{i=0}^{\lfloor k/2 \rfloor} \binom{n}{i} . $$ {#eq:drnd-sample-lower}
 :::

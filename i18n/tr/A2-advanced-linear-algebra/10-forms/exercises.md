@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/10-forms/exercises.md
-source_hash: "fcb60f4e"
+source_hash: "a659f328"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $\mathbb{C}^2$ üzerinde matrisleri $\begin{pmatrix} 2 & 1 + i \\ 1 - i & 1 \end
 $B$, sonlu boyutlu bir $V$ uzayı üzerinde dejenere olmayan, simetrik ya da alterne bir form olsun ve $W$ bir alt uzay olsun. $\dim W + \dim W^\perp = \dim V$ ve $(W^\perp)^\perp = W$ olduğunu ispatlayın. Ancak ve ancak $B$'nin $W$'ye kısıtlaması dejenere olmayan bir form ise $V = W \oplus W^\perp$ olduğunu gösterin.
 :::
 
+::: lean exr:form-perp-dim
+:::
+
 ::: exercise exr:form-quadratic-polynomial {level=2}
 Bir $Q : F^n \to F$ dönüşümünün, ancak ve ancak $F$ içindeki bazı $c_{ij}$ sayıları için $Q(x) = \sum_{i \le j} c_{ij}x_ix_j$ ise @def:form-quadratic-field anlamında bir kuadratik form olduğunu ispatlayın. İspatınız karakteristik 2'de de çalışmalıdır. $c_{ij}$ sayılarını $Q$ ve $B_Q$ cinsinden ifade edin.
 :::
@@ -68,6 +71,9 @@ $A$, $\det A \neq 0$ olan gerçek simetrik bir $n \times n$ matris olsun. Öyle 
 
 ::: exercise exr:form-odd-skew {level=3 lean=true}
 $F$, $1 + 1 \neq 0$ olan bir cisim olsun ve $A$, $n$ tek sayı olmak üzere, $F$ üzerinde $A^{\mathsf T} = -A$ koşulunu sağlayan bir $n \times n$ matris olsun. @thm:form-symplectic-basis teoremini kullanmadan $\det A = 0$ olduğunu ispatlayın. İddianın $\mathbb{F}_2$ üzerinde geçersiz olduğunu gösterin ve alterne $A$ için @thm:form-symplectic-basis teoreminin orada neden yine de $\det A = 0$ verdiğini açıklayın.
+:::
+
+::: lean exr:form-odd-skew
 :::
 
 ::: exercise exr:form-trace-signature {level=3}

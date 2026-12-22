@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarda çizgeler
 source: content/D1-discrete-mathematics/09-graphs/07-adjacency.md
-source_hash: "ebc0bf43"
+source_hash: "f739b1d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Ayrıtın zaten var olup olmadığını sınamak en çok $\deg u$ adım sürer. 
 4. $\quad$ $u$ ve $v$ olmak üzere iki sayı okuyun
 5. $\quad$ $u$ ya da $v$, $\{0, \dots, n - 1\}$ kümesinde değilse ya da $u = v$ ise ya da $uv$ zaten bir ayrıtsa hatayla durun
 6. $\quad$ $v$'yi $u$'nun listesine, $u$'yu $v$'nin listesine ekleyin
+:::
+
+::: lean alg:graph-type
 :::
 
 `Read` fonksiyonu bu adımları izler. Paket ayrıca @sec:special-graphs içindeki çizgeleri, tümleyeni, üretilmiş alt çizgeleri ve komşuluk tablosunu oluşturur. `String` ise bir çizgeyi metin biçiminde yazar.

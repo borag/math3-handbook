@@ -1,7 +1,7 @@
 ---
 title: "Liste boyamaları ve yönlü çizgelerde döngüler"
 source: content/D4-probabilistic-method/05-local-lemma/05-lll-colorings.md
-source_hash: "2ad1fa26"
+source_hash: "65739557"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısımda rastgele seçim, her köşe için bir renktir. Kötü olaylar yerel
 
 D3'ten hatırlayın: bir $L$ liste ataması, bir çizgenin her $v$ köşesine bir $L(v)$ renk kümesi verir. Bir $L$-boyaması, her $v$ için $c(v) \in L(v)$ olan bir uygun boyamadır (@def:lcol-list-assignment). $L(v)$'nin bir rengi $v$'nin az sayıda komşusunun listesinde bulunuyorsa, listelerden yapılan rastgele bir seçim nadiren çatışır.
 
-::: theorem thm:lll-list-coloring (Az çatışmalı listeler)
+::: theorem thm:lll-list-coloring (Az çatışmalı listeler) {lean="none: rests on the local lemma, and list colorings are not in Mathlib"}
 $G$ sonlu bir çizge, $d \ge 1$ bir tam sayı ve $L$, $G$'nin, her $v$ köşesi için $|L(v)| \ge 2ed$ olan bir liste ataması olsun. Her $v$ köşesi ve her $c \in L(v)$ rengi için, $v$'nin, $c \in L(u)$ olan en çok $d$ komşusu $u$ bulunduğunu varsayalım. O zaman $G$'nin bir [[list-coloring|$L$-boyaması]] vardır.
 :::
 
@@ -38,7 +38,7 @@ $\{1, \dots, 18\}$'den alınan 6 renkli listelerle $K_{3,3}$ çizgesi; her $u_i 
 
 Her köşesinin çıkış derecesi en az 1 olan bir [[directed-graph|yönlü çizgede]] yönlü bir döngü vardır: bir köşe tekrarlanana kadar yayları izleyin. N. Alon ve N. Linial, çıkış dereceleri büyük olduğunda ve giriş dereceleri onlardan çok büyük olmadığında uzunluğu çift sayı olan bir döngü bulmak için yerel lemmayı kullandı [@alonlinial1989].
 
-::: proposition prop:lll-even-cycle (Uzunluğu çift sayı olan döngüler)
+::: proposition prop:lll-even-cycle (Uzunluğu çift sayı olan döngüler) {lean="none: rests on the local lemma"}
 $D$, her köşesinin [[out-degree|çıkış derecesi]] en az $\delta \ge 1$ ve giriş derecesi en çok $\Delta$ olan sonlu bir yönlü çizge olsun. Şu eşitsizlik geçerliyse:
 $$ e \, (\Delta \delta + 1) \, 2^{-\delta} \le 1 , $$ {#eq:lll-even-cycle}
 $D$'nin uzunluğu çift sayı olan bir yönlü döngüsü vardır.

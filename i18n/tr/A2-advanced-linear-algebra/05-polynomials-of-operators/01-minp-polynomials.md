@@ -1,7 +1,7 @@
 ---
 title: Cisim üzerinde polinomlar
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/01-minp-polynomials.md
-source_hash: "a72a4a58"
+source_hash: "cfe4d2d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ $b = x - c$ iken kalan bir sabittir ve $x = c$ yazmak bunun $a(c)$ olduğunu gö
 $a$ ve $b$, ikisi birden sıfır olmayan, $F$ üzerinde polinomlar olsun. $a$ ile $b$'nin bir [en büyük ortak bölen]{.idx}i, $a$'yı ve $b$'yi bölen ve $a$ ile $b$'nin her ortak böleni tarafından bölünen monik bir $g$ polinomudur. $g = \gcd(a, b)$ yazarız. $\gcd(a, b) = 1$ olduğunda $a$ ve $b$ polinomları aralarında asaldır.
 :::
 
+::: lean def:minp-gcd
+:::
+
 Birbirini bölen iki monik polinom eşittir. Dolayısıyla en çok bir EBOB vardır. Sonraki önerme EBOB'un var olduğunu ve $a$ ile $b$'nin bir bileşimi olduğunu gösterir.
 
 ::: proposition prop:minp-bezout (Bézout)
@@ -80,6 +83,9 @@ Bu, $sa + tb$ biçimindeki polinomlar arasında derecesi en küçük olan monik 
 
 ::: proof
 $I = \{sa + tb : s, t \in F[x]\}$ kümesi sıfırdan farklı bir polinom içerir. $g$, $I \setminus \{0\}$ içinde derecesi en küçük olan bir polinom olsun ve onu baş katsayısına bölün; böylece $g$ monik olur ve hâlâ $I$ içindedir. $a$'yı $g$'ye bölün: $a = qg + r$ ve $\deg r < \deg g$. O zaman $r = a - qg$ polinomu $I$ içindedir ve derecesi $g$'nin derecesinden küçüktür, yani $r = 0$. Böylece $g \mid a$ olur ve aynı biçimde $g \mid b$ olur. $d$, $a$ ve $b$'yi bölüyorsa $d$, $sa + tb = g$'yi de böler. Yani $g$, EBOB'dur.
+:::
+
+::: lean prop:minp-bezout
 :::
 
 İspat, $s$ ve $t$'yi bulmak için bir yöntem vermez. [[euclidean-algorithm|Öklid algoritması]] verir. $a$'yı $b$'ye, sonra $b$'yi kalana bölün ve kalan $0$ olana kadar sürdürün:
@@ -126,6 +132,9 @@ $\mathbb{Q}$ üzerinde $a = x^3 - 1$ ve $b = x^2 - 1$ olsun. İlk bölme $x^3 - 
 $F$ üzerinde derecesi en az $1$ olan bir $p$ polinomu, $F$ üzerinde daha küçük dereceli iki polinomun çarpımı değilse, $p$'ye $F$ üzerinde **indirgenemez polinom** (irreducible polynomial) denir.
 :::
 
+::: lean def:minp-irreducible
+:::
+
 İndirgenemezlik cisme bağlıdır. $1$ dereceli her polinom indirgenemezdir. İndirgenemez olmayan $2$ ya da $3$ dereceli bir polinomun $1$ dereceli bir çarpanı vardır; bu yüzden bu derecelerdeki bir polinom ancak ve ancak $F$ içinde kökü yoksa $F$ üzerinde indirgenemezdir.
 
 ::: example ex:minp-irreducible (Aynı polinom, dört cisim)
@@ -145,6 +154,9 @@ $p$ indirgenemez olsun. $p$, $ab$'yi bölüyorsa $p$, $a$'yı böler ya da $p$, 
 $p$'nin monik bölenleri $1$ ve $p$'nin baş katsayısına bölünmüş hâlidir. $p$, $a$'yı bölmüyorsa $\gcd(p, a) = 1$ olur, yani bir $s$ ve $t$ için $sp + ta = 1$ olur. $b$ ile çarpın: $b = spb + tab$. $p$ polinomu iki terimi de böler, dolayısıyla $b$'yi böler.
 :::
 
+::: lean lem:minp-euclid
+:::
+
 ::: proposition prop:minp-unique-factorization (Tek türlü çarpanlara ayırma)
 $F$ üzerinde derecesi en az $1$ olan her monik $a$ polinomu, monik indirgenemez polinomların bir $a = p_1 p_2 \cdots p_k$ çarpımıdır. Çarpanlar, sıraları farkıyla tektir.
 :::
@@ -153,6 +165,9 @@ $F$ üzerinde derecesi en az $1$ olan her monik $a$ polinomu, monik indirgenemez
 Varlık, derece üzerinden tümevarımla gösterilir. $a$ indirgenemezse $k = 1$ alın. Değilse $a = bc$ olur; burada $b$ ve $c$ daha küçük derecelidir ve monik alınabilir. $b$ ve $c$'yi çarpanlarına ayırın ve listeleri birleştirin.
 
 Teklik, $k$ üzerinden tümevarımla gösterilir. $p_1 \cdots p_k = p'_1 \cdots p'_l$ olsun. @lem:minp-euclid tekrar tekrar uygulanırsa $p_1$ bir $p'_j$ polinomunu böler. İkisi de monik ve indirgenemezdir, yani $p_1 = p'_j$ olur. Onu sadeleştirin ve tümevarımı daha kısa iki çarpıma uygulayın.
+:::
+
+::: lean prop:minp-unique-factorization
 :::
 
 Eşit çarpanları gruplayıp, farklı monik indirgenemez $p_i$'ler için $a = p_1^{e_1} \cdots p_k^{e_k}$ yazarız. O zaman $a$'nın monik bölenleri, $0 \leq d_i \leq e_i$ olmak üzere $p_1^{d_1} \cdots p_k^{d_k}$ çarpımlarıdır ve $\gcd(a, b)$ her $p_i$ için küçük olan üssü alır. Bir polinom $1$ dereceli çarpanların çarpımı olduğunda, onun $F$ üzerinde [parçalandığını]{.idx} söyleriz. Her polinom $\mathbb{C}$ üzerinde parçalanır.

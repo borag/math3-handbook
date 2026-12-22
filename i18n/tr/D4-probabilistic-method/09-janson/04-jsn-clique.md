@@ -1,7 +1,7 @@
 ---
 title: "Klik sayısının alt kuyruğu"
 source: content/D4-probabilistic-method/09-janson/04-jsn-clique.md
-source_hash: "f6433a2b"
+source_hash: "69a113f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bölüm 3'teki gibi $f(k) = \binom{n}{k} 2^{-\binom{k}{2}}$, $G(n, 1/2)$ içinde
 
 ## Kuyruk sınırı
 
-::: theorem thm:jsn-clique-tail (Klik sayısının alt kuyruğu)
+::: theorem thm:jsn-clique-tail (Klik sayısının alt kuyruğu) {lean="none: rests on thm:jsn-extended"}
 Bütün büyük $n$'ler için
 $$ \mathbb{P}\big( \omega(G(n, 1/2)) < k_0 - 3 \big) \le \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$ {#eq:jsn-clique-tail}
 :::
@@ -53,7 +53,7 @@ $k = 5, \dots, 12$ için $\log_{10} \mathbb{P}(\omega(G(200, 1/2)) < k)$ üzerin
 
 $G(n, 1/2)$'nin tümleyeni yine $G(n, 1/2)$'dir ve tümleyen alma, bir çizgenin bağımsız kümelerini tümleyeninin kliklerine götürür. Dolayısıyla $\alpha(G(n, 1/2))$ bağımsızlık sayısının dağılımı $\omega(G(n, 1/2))$'ninkiyle aynıdır.
 
-::: corollary cor:jsn-independence-number (G(n, 1/2)'nin bağımsızlık sayısı)
+::: corollary cor:jsn-independence-number (G(n, 1/2)'nin bağımsızlık sayısı) {lean="none: rests on thm:jsn-clique-tail"}
 Bütün büyük $n$'ler için
 $$ \mathbb{P}\big( k_0 - 3 \le \alpha(G(n, 1/2)) \le k_0 + 1 \big) \ge 1 - n^{-1/2} - \exp\Big( -\frac{n^2}{6 (2 \log_2 n + 1)^8} \Big) . $$
 Özel olarak, yüksek olasılıkla $\alpha(G(n, 1/2)) < 2 \log_2 n + 2$'dir.

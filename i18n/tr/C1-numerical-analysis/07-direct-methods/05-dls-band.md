@@ -1,7 +1,7 @@
 ---
 title: Pozitif tanımlı, bant ve üç köşegenli sistemler
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "9ecad917"
+source_hash: "c3bf9040"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 3'teki doğal kübik spline, 1000 düğüm için 999. mertebeden @eq:itp
 
 ::: definition def:dls-band (Bant matris)
 $n \times n$ boyutlu bir $A$ matrisinde, $i > j + p$ veya $j > i + q$ olduğunda her zaman $a_{ij} = 0$ ise $A$ matrisine alt bant genişliği $p$ ve üst bant genişliği $q$ olan bir **bant matris** (band matrix) denir. $p = q = 1$ olan bir bant matrise **üç köşegenli matris** (tridiagonal matrix) denir.
+:::
+
+::: lean def:dls-band
 :::
 
 Örnek: @eq:itp-spline-system matrisi üç köşegenlidir. Bir doğru üzerindeki $-u_{i - 1} + 2u_i - u_{i + 1}$ ikinci farkının matrisi üç köşegenlidir. $m \times m$ noktalı bir kare ızgarada, satır satır numaralandırılırsa $p = q = m$ olan bir bant matris olur.
@@ -80,6 +83,9 @@ Sınırda büyüme çarpanı yoktur, bu yüzden Cholesky her pozitif tanımlı m
 Kare bir $A$ matrisi, her $i$ için $\lvert a_{ii} \rvert > \sum_{j \ne i} \lvert a_{ij} \rvert$ ise satırlara göre **kesin olarak köşegen baskın** (strictly diagonally dominant) olarak adlandırılır. $A^{\mathsf T}$ satırlara göre kesin olarak köşegen baskınsa $A$, sütunlara göre kesin olarak köşegen baskındır.
 :::
 
+::: lean def:dls-diagonally-dominant
+:::
+
 Örnek: spline matrisinin köşegen elemanı $2(h_{i - 1} + h_i)$, köşegen dışı toplamı $h_{i - 1} + h_i$ olduğundan matris satırlara göre kesin olarak köşegen baskındır. Satırları $(-1, 2, -1)$ olan ikinci fark matrisi öyle değildir: iç satırlarda eşitlik vardır. Bunun yerine pozitif tanımlıdır.
 
 ::: theorem thm:dls-diagonal-dominance (Köşegen baskın matrislerde yok etme)
@@ -92,6 +98,9 @@ $$ \sum_{j \ge 2, \, j \ne i} \lvert a'_{ij} \rvert \le \sum_{j \ge 2, \, j \ne 
 Çıkaralım: $\lvert a'_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a'_{ij} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ge 2, j \ne i} \lvert a_{ij} \rvert - \frac{\lvert a_{i1} \rvert}{\lvert a_{11} \rvert} \sum_{j \ge 2} \lvert a_{1j} \rvert \ge \lvert a_{ii} \rvert - \sum_{j \ne i} \lvert a_{ij} \rvert > 0$. Burada $\sum_{j \ge 2} \lvert a_{1j} \rvert \le \lvert a_{11} \rvert$ eşitsizliğini kullandık. Böylece kalan blok satırlara göre kesin olarak köşegen baskındır ve tümevarımla her pivot sıfırdan farklıdır.
 
 Büyüme için, $j = i$ terimi çıkarılmadan aynı kestirim $\sum_{j \ge 2} \lvert a'_{ij} \rvert \le \sum_{j \ge 2} \lvert a_{ij} \rvert + \lvert a_{i1} \rvert = \sum_{j} \lvert a_{ij} \rvert$ verir. Yani bir satırdaki mutlak değerlerin toplamı yok etme boyunca hiç artmaz ve her ara matrisin $i$. satırındaki her eleman en çok $\sum_j \lvert a_{ij} \rvert < 2 \lvert a_{ii} \rvert \le 2 \max \lvert a_{ij} \rvert$ olur. Buradan $\rho_n \le 2$ çıkar.
+:::
+
+::: lean thm:dls-diagonal-dominance
 :::
 
 @thm:dls-wilkinson ve @cor:dls-normwise gereğince, pivotsuz yok etme bu durumda geriye doğru kararlıdır. Sütunlara göre kesin olarak köşegen baskın bir matris için kısmi pivotlama hiçbir satırın yerini değiştirmez (@exr:dls-dominance-columns) ve yine $\rho_n \le 2$ olur.

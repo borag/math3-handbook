@@ -1,7 +1,7 @@
 ---
 title: Tip olarak formüller
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "b4ca741e"
+source_hash: "c0de6096"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ M ::= x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operato
 Tipleme kuralları, @def:stlc-typing içindeki var, ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ kuralları, @sec:stlc-rules içindeki çarpım ve toplam kuralları ($A \times B$ yerine $A \wedge B$, $A + B$ yerine $A \vee B$ yazılarak) ve $\bot$ için şu kuraldır:
 $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {\bot}\mathrm{E} $$
 $\Gamma$ bağlamında $A$'nın bir ispat terimi, $\Gamma \vdash M : A$ olan bir $M$ terimidir.
+:::
+
+::: lean def:cuho-proof-term
 :::
 
 $\Gamma$ bağlamı, @def:stlc-context içindeki gibi, formüllü ve birbirinden farklı değişkenlerin listesidir. Yalnızca $\lambda$ ve uygulamanın geçtiği bir terim, koşullu önerme parçasının terimidir. Bu kısmın geri kalanı bu terimler hakkındadır, öbürlerini @sec:cuho-connectives ele alır. Her terim kurucusunun tek bir tipleme kuralı olduğundan, verilen bir bağlamda her terimin en çok bir tipi vardır ve @prop:stlc-unique-type önermesinde olduğu gibi $\Gamma \vdash M : A$ türetimini $M$ belirler.
@@ -166,12 +169,18 @@ Madde 1, $D$ üzerinde tümevarımla ispatlanır ve koşullu önerme için durum
 Madde 2, $\Delta \vdash M : A$ türetimi üzerinde tümevarımla ispatlanır ve her tipleme kuralı, aynı adlı mantık kuralına dönüşür. Burada var kuralı, değişkenin etiketini taşıyan bir yaprağa, ${\to}\mathrm{E}$ ise ${\to}\mathrm{E}$ kuralına dönüşür. $\lambda x{:}B.M_1$ için ${\to}\mathrm{I}$ kuralı, $x$'in etiketini taşıyan ${\to}\mathrm{I}$ kuralına dönüşür. Bu kural $x$'in yapraklarını kapatır ve başkalarını kapatmaz, çünkü farklı değişkenlerin etiketleri farklıdır. Madde 3, bir eşlemenin her adımı ötekinin bir adımını geri aldığı için geçerlidir.
 :::
 
+::: lean prop:cuho-proof-to-term
+:::
+
 ::: theorem thm:cuho-curry-howard (Curry-Howard eşlemesi)
 $\Gamma = B_1, \dots, B_k$ formüller olsun. O zaman $\Gamma \vdash_{\mathrm{i}} A$ ancak ve ancak $x_1 : B_1, \dots, x_k : B_k \vdash M : A$ olan bir $M$ ispat terimi varsa geçerlidir. Özel olarak, $\vdash_{\mathrm{i}} A$ ancak ve ancak tip olarak okunan $A$'nın bir kapalı terimi varsa geçerlidir.
 :::
 
 ::: proof
 $\Gamma \vdash_{\mathrm{i}} A$ ise açık varsayımları $\Gamma$ içinde olan, $A$'nın sezgici bir $D$ türetimini alın. @prop:cuho-proof-to-term önermesinin 1. maddesi, $\Delta$'nın formülleri $\Gamma$ içinde olacak biçimde $\Delta \vdash M : A$ verir. $\Delta$'nın $B_i$ formüllü her değişkenini $x_i$ ile değiştirin. Aynı formüllü iki değişken tek değişken olur ve bu, $M$'nin tipini korur. Zayıflatma, geçmeyen $x_i$'leri ekler. Tersine, 2. madde bir terimi, açık varsayımlarının formülleri $B_1, \dots, B_k$ arasında olan, $A$'nın sezgici bir türetimine çevirir.
+:::
+
+::: lean thm:cuho-curry-howard
 :::
 
 Eşleme her bağlaç için geçerlidir: @sec:cuho-connectives, $\wedge$, $\vee$ ve $\bot$ için ispatın durumlarını verir. Buna **Curry-Howard eşlemesi** (Curry-Howard correspondence) denir: formüller tiplerdir, sezgici türetimler ispat terimleridir ve türetilebilir formüller, kapalı terimi olan tiplerdir.

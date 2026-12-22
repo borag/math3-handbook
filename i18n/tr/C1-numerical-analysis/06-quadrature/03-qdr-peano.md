@@ -1,7 +1,7 @@
 ---
 title: Peano çekirdeği
 source: content/C1-numerical-analysis/06-quadrature/03-qdr-peano.md
-source_hash: "a0f14a4c"
+source_hash: "a8e2d635"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $E(f) = I(f) - Q_n(f)$, düğümleri $[a, b]$ içinde olan bir kuralın $[a, b]$
 $E$, kesinlik derecesi en az $m$ olan bir kuralın hatası olsun. $E$'nin $m$ mertebesinden **Peano çekirdeği** (Peano kernel) şu fonksiyondur:
 $$ K(t) = \frac{1}{m!} \, E\bigl( x \mapsto (x - t)_+^{m} \bigr) , \qquad a \le t \le b , $$
 Burada $E$, $(x - t)_+^{m}$ üzerine $x$'in fonksiyonu olarak etki eder.
+:::
+
+::: lean def:qdr-peano-kernel
 :::
 
 ::: theorem thm:qdr-peano (Peano çekirdeği teoremi)

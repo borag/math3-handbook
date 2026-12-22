@@ -1,7 +1,7 @@
 ---
 title: Koşullu olasılık ve Bayes kuralı
 source: content/D1-discrete-mathematics/15-probability/02-conditional-finite.md
-source_hash: "de426959"
+source_hash: "0660c951"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir bilgi parçası olasılıkları değiştirir. İki zarın toplamının en az
 ::: definition def:conditional-probability-finite (Koşullu olasılık)
 $B$, $\mathbb{P}(B) > 0$ olan bir olay olsun. Bir $A$ olayı için, $B$ verildiğinde $A$'nın **koşullu olasılık** (conditional probability) değeri denen sayı şudur:
 $$ \mathbb{P}(A \mid B) = \frac{\mathbb{P}(A \cap B)}{\mathbb{P}(B)} . $$
+:::
+
+::: lean def:conditional-probability-finite
 :::
 
 Düzgün uzayda bu bir sayım oranıdır, $\mathbb{P}(A \mid B) = \lvert A \cap B \rvert / \lvert B \rvert$: $B$'nin sonuçları yeni bir düzgün uzay oluşturur ve $A$'nın sonuçlarını bu uzayda sayarız. İki zar için “toplam en az 10'dur” olayı $B$'nin 6 sonucu vardır: $(4, 6), (5, 5), (6, 4), (5, 6), (6, 5), (6, 6)$. Bunların üçünde kırmızı zar 6'dır; bu yüzden kırmızı zarın 6 gelmesinin koşullu olasılığı $3/6 = 1/2$'dir, bilgi olmadan ise $1/6$'dır.
@@ -54,6 +57,9 @@ $$ \mathbb{P}(B_j \mid A) = \frac{\mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j)}{\su
 
 ::: proof
 Tanım ve çarpma kuralı gereğince $\mathbb{P}(B_j \mid A) = \mathbb{P}(A \cap B_j) / \mathbb{P}(A) = \mathbb{P}(A \mid B_j) \, \mathbb{P}(B_j) / \mathbb{P}(A)$ olur. $\mathbb{P}(A)$ yerine @eq:dp-total toplamını yazın.
+:::
+
+::: lean thm:bayes-finite
 :::
 
 ::: example ex:dp-test (Bir tıbbi test)

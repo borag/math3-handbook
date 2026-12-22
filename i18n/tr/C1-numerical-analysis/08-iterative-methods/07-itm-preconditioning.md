@@ -1,7 +1,7 @@
 ---
 title: Ön koşullandırma
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "89406bdc"
+source_hash: "6c2bd59d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Eşlenik gradyan yöntemi yaklaşık $\sqrt{\kappa}$ adım ister ve model proble
 
 ::: definition def:itm-preconditioner (Ön koşullandırıcı)
 $A$ simetrik pozitif tanımlı olsun. $A$ için bir **ön koşullandırıcı** (preconditioner), $Mz = r$ sistemlerinin çözümü ucuz olan ve $M^{-1} A$ matrisinin özdeğerleri kümelenmiş olan, ya da $\kappa(M^{-1} A) = \lambda_{\max}(M^{-1} A) / \lambda_{\min}(M^{-1} A)$ oranı küçük olan simetrik pozitif tanımlı bir $M$ matrisidir.
+:::
+
+::: lean def:itm-preconditioner
 :::
 
 Örnek: köşegen elemanları birkaç büyüklük mertebesi boyunca değişen bir matris için $M = D$ köşegeni iyi bir ön koşullandırıcıdır. Buna [Jacobi ön koşullandırıcısı]{.idx} denir. Karşı örnek: Gauss-Seidel yönteminin alt üçgeni $M = D - L$'nin tersi ucuza alınır ve bu matris $A$'ya yakındır, ama simetrik değildir. Bu yüzden tanımdaki anlamda bir ön koşullandırıcı değildir. Simetrik sürümü, yani bir ileri taramayı bir geri tarama izleyen yöntem (SSOR), $0 < \omega < 2$ için simetrik pozitif tanımlı bir $M$ verir.
@@ -86,6 +89,9 @@ Eşlenik gradyan yöntemi simetrik pozitif tanımlı bir matris ister ve @prop:i
 
 ::: definition def:itm-gmres (GMRES)
 $A$ tersinir olsun. Genelleştirilmiş en küçük artık yöntemi, yani **GMRES**, $x_k$ olarak $\mathcal{K}_k(A, b)$ Krylov alt uzayının, $\lVert b - A x_k \rVert_2$ artığı en küçük olan vektörünü alır.
+:::
+
+::: lean def:itm-gmres
 :::
 
 GMRES, $\mathcal{K}_k(A, b)$ için ortonormal bir tabanı A2 cildindeki Arnoldi süreciyle (@prop:nla-arnoldi) kurar, sonra küçük bir en küçük kareler problemini çözer [@saad1986]. Eşlenik gradyan yöntemi gibi, kesin aritmetikte en çok $n$ adımda biter ve artığı $p \in \mathcal{P}_k$ üzerinden $\min \lVert p(A) b \rVert_2$ değerine eşittir. Eşlenik gradyan yönteminden farklı olarak kısa bir indirgeme bağıntısı yoktur: $k$. adım bütün $k$ taban vektörünü ister, bu yüzden iş ve bellek $k$ ile büyür. Uygulamada yöntem sabit sayıda adımdan sonra yeniden başlatılır ve yeniden başlatılan yöntem tıkanabilir.

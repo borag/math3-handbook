@@ -1,7 +1,7 @@
 ---
 title: Daha fazla renk
 source: content/D1-discrete-mathematics/14-ramsey/03-more-colors.md
-source_hash: "011b5037"
+source_hash: "7d87dd43"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tam bir çizgenin ayrıtlarını iki renk yerine üç renkle boyayın. Yine tek 
 
 ::: definition def:ram-multicolor (Daha fazla renk için Ramsey sayıları)
 $r \ge 1$ ve $k_1, \dots, k_r \ge 1$ olsun. $R(k_1, \dots, k_r)$ Ramsey sayısı, $K_n$ çizgesinin ayrıtlarının $1, \dots, r$ renkleriyle yapılan her boyamasında, bir $i$ için $i$ renginde bir $K_{k_i}$ bulunmasını sağlayan en küçük $n$ sayısıdır. $r$ bileşenli $R(3, \dots, 3)$ için $R_r(3)$ yazarız.
+:::
+
+::: lean def:ram-multicolor
 :::
 
 $r = 2$ için bu, kırmızı 1. renk, mavi 2. renk olmak üzere @def:ramsey-number ile aynıdır. $r = 1$ için tek renk vardır, her ayrıt o renktedir ve $R(k_1) = k_1$ olur.
@@ -40,6 +43,9 @@ $R(3, 3, 3) \le 17$.
 
 ::: proof
 $K_{17}$ çizgesinin ayrıtlarını üç renkle boyayın ve bir $v$ köşesi seçin. Bu köşenin 16 ayrıtı vardır. Genelleştirilmiş güvercin yuvası ilkesi (@thm:pigeonhole-general) gereğince bunların en az $\lceil 16/3 \rceil = 6$ tanesi aynı renktedir, örneğin 1. renk, ve bunlar $|A| \ge 6$ olan bir $A$ kümesinin köşelerine gider. $A$ içindeki bir ayrıt 1. renkteyse $v$ ile birlikte 1. renkte bir üçgen oluşturur. Değilse $A$ içindeki ayrıtlar yalnızca 2 ve 3 renklerindedir. $|A| \ge 6 = R(3, 3)$ olduğundan $A$ kümesi, 2. renkte ya da 3. renkte bir üçgen içerir.
+:::
+
+::: lean prop:ram-r333
 :::
 
 Sınır kesindir: R. E. Greenwood ve A. M. Gleason 1955'te, $K_{16}$ çizgesinin tek renkli üçgen içermeyen bir üç renkli boyamasını verdiler [@greenwood1955]. Yani $R(3, 3, 3) = 17$ olur (@exr:ram-r333). Bu, ikiden fazla renkli bir Ramsey sayısının, aşikâr durumlar dışında bilinen tek kesin değeridir.

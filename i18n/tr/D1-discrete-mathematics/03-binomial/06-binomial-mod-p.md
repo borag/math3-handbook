@@ -1,7 +1,7 @@
 ---
 title: Bir asala göre binom katsayıları
 source: content/D1-discrete-mathematics/03-binomial/06-binomial-mod-p.md
-source_hash: "bb5f3dd2"
+source_hash: "f33e279d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ (1 + x^{2^j})(1 + x)^r = \sum_k \binom{r}{k} x^k + \sum_k \binom{r}{k} x^{k +
 Sağ tarafta $x^k$'nin katsayısı $\binom{r}{k} + \binom{r}{k - 2^j}$, sol tarafta ise $\binom{2^j + r}{k}$ olur.
 :::
 
+::: lean prop:pascal-mod-2
+:::
+
 Madde 3, @fig:sierpinski-pascal içindeki resmin örüntüsüdür. $r < 2^j$ olduğundan $\binom{r}{k}$ terimi $k > r$ için 0'dır ve $\binom{r}{k - 2^j}$ terimi $k < 2^j$ için 0'dır. Böylece $2^j + r$. satırın sol ucunda $r$. satır, sağ ucunda $r$. satırın bir kopyası, aralarında da çift elemanlar vardır. Yani $2^j$ ile $2^{j+1} - 1$ arasındaki satırlar, en üstteki $2^j$ satırı, çift elemanlardan oluşan bir üçgenin iki yanında, yan yana iki kez tekrarlar.
 
 ::: corollary cor:bin-odd-entries (Bir satırın tek sayı olan elemanları)
@@ -62,6 +65,9 @@ $s(n)$, $n$ sayısının ikili yazılışındaki 1 basamaklarının sayısı ols
 
 ::: proof
 $n$ üzerinden güçlü tümevarımla. 0. satırın tek bir elemanı vardır, 1, ve $s(0) = 0$ olur. $n \ge 1$ için $2^j$, $2^j \le n$ olan en büyük 2 kuvveti olsun ve $0 \le r < 2^j$ ile $n = 2^j + r$ yazın. $n$ sayısının ikili yazılışı, bir 1 basamağını $r$ sayısının ikili yazılışının izlemesidir, bu yüzden $s(n) = s(r) + 1$ olur. @prop:pascal-mod-2 içindeki madde 3 ve ondan sonraki açıklama gereğince, $n$. satırın tek sayı olan elemanları, $r$. satırın tek sayı olan elemanları ile bunların $2^j$ kadar kaydırılmış kopyalarıdır ve bu iki küme kesişmez. Böylece $n$. satırdaki tek sayı olan elemanların sayısı $r$. satırdakilerin iki katıdır, yani $2 \cdot 2^{s(r)} = 2^{s(n)}$ olur.
+:::
+
+::: lean cor:bin-odd-entries
 :::
 
 Örneğin ikili yazılışta $10 = 1010$ olur, bu yüzden 10. satırda tek sayı olan $2^2 = 4$ eleman vardır: $\binom{10}{0} = 1$, $\binom{10}{2} = 45$, $\binom{10}{8} = 45$ ve $\binom{10}{10} = 1$.
@@ -75,6 +81,9 @@ $p$ bir asal olsun ve $n$ ile $k$ sayılarını $p$ tabanında yazın:
 $$ n = n_0 + n_1 p + \dots + n_r p^r , \qquad k = k_0 + k_1 p + \dots + k_r p^r , $$
 burada bütün $n_i, k_i$ basamakları $\{0, 1, \dots, p - 1\}$ kümesindedir. O zaman
 $$ \binom{n}{k} \equiv \binom{n_0}{k_0} \binom{n_1}{k_1} \cdots \binom{n_r}{k_r} \pmod{p} . $$
+:::
+
+::: lean thm:lucas
 :::
 
 Teoremi @exr:bin-lucas alıştırmasında, @prop:pascal-mod-2 içindeki madde 3'ü ispatladığımız gibi, @prop:bin-prime-row önermesinden ispatlıyoruz. $k_i > n_i$ olduğunda $\binom{n_i}{k_i}$ çarpanı 0'dır. Yani $p$, ancak ve ancak $k$ sayısının bir basamağı $n$ sayısının aynı konumdaki basamağından büyükse $\binom{n}{k}$ sayısını böler. $p = 2$ için basamaklar 0 ve 1'dir ve $k_i = 1$ ile $n_i = 0$ olmadıkça her çarpan 1'dir. Dolayısıyla $\binom{n}{k}$, ancak ve ancak $k$ sayısının 1'leri $n$ sayısının 1 bulunan basamaklarında duruyorsa tek sayıdır ve böyle $2^{s(n)}$ tane $k$ vardır; bu, yine @cor:bin-odd-entries sonucudur.

@@ -1,7 +1,7 @@
 ---
 title: Möbius fonksiyonlarını hesaplamak
 source: content/D2-combinatorics/09-mobius-inversion/05-mob-computing.md
-source_hash: "5760feff"
+source_hash: "0bb4e30b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bölenler
 
-::: theorem thm:mob-divisor (Bölenlerin Möbius fonksiyonu)
+::: theorem thm:mob-divisor (Bölenlerin Möbius fonksiyonu) {lean="none: needs the divisibility order as a locally finite poset type"}
 Pozitif tam sayıları bölünebilme ile sıralayın ve $a \mid b$ olsun. Bu durumda $\mu(a, b) = \mu(b/a)$ olur. Burada $m$, $r$ farklı asalın çarpımı ise $\mu(m) = (-1)^r$, bir asalın karesi $m$'yi bölüyorsa $\mu(m) = 0$ olur.
 :::
 
@@ -41,7 +41,7 @@ $f = \varphi$ ve $g(n) = n$ ile @eq:mob-classical gereğince $\varphi(n) = \sum_
 
 $L_n(p)$ içinde, $\dim W - \dim U = k$ olan bir $[U, W]$ aralığı $L_k(p)$ ile izomorftur. Bunu görmek için $U$'nun bir tabanını alın ve onu $W$'nin bir tabanına tamamlayın. $k$ yeni vektör, $U \cap Y = \{\mathbf{0}\}$ ve $U + Y = W$ olan bir $Y$ alt uzayını gerer. $Z \mapsto Z \cap Y$ dönüşümü $[U, W]$'yi $Y$'nin alt uzaylarına gönderir ve $X \mapsto U + X$ geri götürür. İkisi de sıralamayı korur ve $Z \supseteq U$ olan her $Z$ için $U + (Z \cap Y) = Z$ olur, çünkü $z \in Z$ vektörü $u \in U$, $y \in Y$ ile $u + y$ biçimindedir ve o zaman $y = z - u \in Z$ olur. Yani $\mu(U, W)$ yalnızca $k$'ye bağlıdır ve biz $\mu(\{\mathbf{0}\}, \mathbb{F}_p^k)$ değerini hesaplarız.
 
-::: theorem thm:mob-subspace (Alt uzayların Möbius fonksiyonu)
+::: theorem thm:mob-subspace (Alt uzayların Möbius fonksiyonu) {lean="none: needs the subspace lattice and Gaussian binomials, long"}
 $U \subseteq W$, $\mathbb{F}_p^n$ içinde $\dim W - \dim U = k$ olan alt uzaylar olsun. Bu durumda şu eşitlik vardır:
 $$ \mu(U, W) = (-1)^k p^{\binom{k}{2}} . $$
 :::
@@ -60,7 +60,7 @@ $p = 2$ ve $k = 3$ için @fig:mob-subspace içindeki resimde $\mu(\{\mathbf{0}\}
 
 Aynı fikir $\Pi_n$ üzerinde de işler; doğrusal dönüşümlerin yerine bütün dönüşümler alınır. Bir $h : [n] \to [x]$ dönüşümünün bir çekirdeği vardır: $[n]$ kümesinin, blokları boş olmayan $h^{-1}(c)$ kümeleri olan küme bölüntüsü.
 
-::: theorem thm:mob-partition-lattice ($\Pi_n$'nin Möbius fonksiyonu)
+::: theorem thm:mob-partition-lattice ($\Pi_n$'nin Möbius fonksiyonu) {lean="none: rests on prop:mob-partition-intervals"}
 $\Pi_n$ içinde $\mu(\hat{0}, \hat{1}) = (-1)^{n-1} (n - 1)!$ olur. Daha genel olarak $\sigma \le \tau$ olsun ve $\tau$'nun blokları $\sigma$'nın sırasıyla $c_1, \dots, c_m$ bloğunu içersin. O zaman şu eşitlik vardır:
 $$ \mu(\sigma, \tau) = \prod_{j=1}^{m} (-1)^{c_j - 1} (c_j - 1)! . $$ {#eq:mob-partition-mu}
 :::
@@ -81,7 +81,7 @@ $[n]$ üzerindeki bir çizge, köşelerin bağlantılı bileşenlerine bir böl�
 $$ a(\sigma) = \sum_{\tau \le \sigma} c(\tau) , \qquad a(\sigma) = \prod_{B \in \sigma} 2^{\binom{\lvert B \rvert}{2}} , $$
 çünkü blokların içindeki ayrıtlar serbesttir.
 
-::: proposition prop:mob-connected-graphs (Ters çevirmeyle bağlantılı çizgeler)
+::: proposition prop:mob-connected-graphs (Ters çevirmeyle bağlantılı çizgeler) {lean="none: rests on the partition lattice"}
 $[n]$ üzerindeki bağlantılı çizgelerin sayısı şudur:
 $$ c_n = \sum_{\tau \in \Pi_n} (-1)^{\lvert \tau \rvert - 1} (\lvert \tau \rvert - 1)! \prod_{B \in \tau} 2^{\binom{\lvert B \rvert}{2}} . $$ {#eq:mob-connected}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Örüntüler
 source: content/D2-combinatorics/03-permutation-statistics/06-pst-patterns.md
-source_hash: "df748644"
+source_hash: "57c4d0b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $S_n$'nin üç dönüşümü örüntülere etki eder. $w_n \cdots w_1$ ters sır
 
 ## Uzunluğu 3 olan örüntüler
 
-::: theorem thm:pst-avoid-132 (132'den kaçınanlar)
+::: theorem thm:pst-avoid-132 (132'den kaçınanlar) {lean="none: a Catalan decomposition of avoiders, long"}
 Her $n \ge 0$ için $|\operatorname{Av}_n(132)| = C_n$, yani Catalan sayısıdır. Aynısı $231$, $213$ ve $312$ örüntüleri için de geçerlidir.
 :::
 
@@ -77,7 +77,10 @@ Bir yığından tek geçiş. Her resim solda çıktıyı, sonra yığını ve sa
 @alg:pst-stack-sort algoritmasının çıktısı $1 2 \cdots n$ ise $w$ permütasyonuna **yığınla sıralanabilir** (stack-sortable) denir.
 :::
 
-::: theorem thm:pst-stack-sortable (Knuth'un yığınlar teoremi)
+::: lean def:pst-stack-sortable
+:::
+
+::: theorem thm:pst-stack-sortable (Knuth'un yığınlar teoremi) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}
 Bir permütasyon ancak ve ancak $231$ örüntüsünden kaçınıyorsa yığınla sıralanabilirdir. Dolayısıyla $[n]$ kümesinin $C_n$ permütasyonu yığınla sıralanabilirdir.
 :::
 
@@ -95,7 +98,7 @@ Knuth bu soruyu 1968'de yığınlar ve kuyruklar için sordu [@knuth1968, Kısı
 
 Uzunluğu 3 olan bir örüntü için kaçınanların sayısı $4^n$ gibi büyür, çünkü $C_n \le 4^n$'dir. Daha uzun örüntüler için kesin sayımlar nadirdir. Bóna, $1342$'den kaçınanları saydı; bunlar $8^n$ gibi büyür [@bona1997]. $1234$'ten kaçınanlar ise $9^n$ gibi büyür. $1324$ için bilinen bir formül yoktur. Stanley ve Wilf, her örüntüden kaçınanların sayısının en çok üstel olduğu sanısını ortaya attı; Marcus ve Tardos bunu 2004'te ispatladı.
 
-::: theorem thm:pst-marcus-tardos (Marcus-Tardos teoremi)
+::: theorem thm:pst-marcus-tardos (Marcus-Tardos teoremi) {lean="none: the Füredi-Hajnal argument, long"}
 Her $p$ örüntüsü için, $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ eşitsizliğini bütün $n$ değerleri için birden sağlayan bir $c_p$ sabiti vardır.
 :::
 

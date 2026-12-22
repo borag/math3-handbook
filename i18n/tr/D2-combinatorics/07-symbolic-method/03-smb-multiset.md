@@ -1,7 +1,7 @@
 ---
 title: Çoklu kümeler, kümeler ve devirler
 source: content/D2-combinatorics/07-symbolic-method/03-smb-multiset.md
-source_hash: "5e5327cc"
+source_hash: "6f74b3fb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $A(x)$, sabit terimi 0 olan bir formal kuvvet serisi olsun. O zaman $A^k$ içind
 $$ \exp A = \sum_{k \ge 0} \frac{A^k}{k!} , \qquad \log \frac{1}{1 - A} = \sum_{k \ge 1} \frac{A^k}{k} $$ {#eq:smb-exp-log}
 Her birinde $x^n$'nin katsayısı $k \le n$ üzerinden alınan sonlu bir toplamdır. $A = x$ için ilki, @prop:gf-exp-add içindeki $E(x)$ serisidir.
 
-::: lemma lem:smb-exp-log (exp ve log için kurallar)
+::: lemma lem:smb-exp-log (exp ve log için kurallar) {lean="none: needs `exp` and `log` of power series under `subst`; `log` is not in Mathlib"}
 $A$ ve $B$, sabit terimi 0 olan formal kuvvet serileri olsun.
 
 1. $\exp(A + B) = \exp A \cdot \exp B$.
@@ -43,7 +43,7 @@ Bir çoklu küme, D1'deki anlamıyla bir [[multiset-selection|çoklu küme]]dir:
 Köklü ağaçlardan oluşan bir sınıftan alınan, büyüklüğü 10 olan bir çoklu küme. Büyüklük, köşe sayısıdır. Ağaçlar türlerine göre gruplanmıştır, her tür kendi renginde gösterilir ve katlılığı $m_\beta$ grubun altında yazılır. Her $\beta$ türü, @eq:smb-multiset içindeki $1/(1 - x^{\lvert \beta \rvert})$ çarpanını verir ve çoklu küme bu çarpandan $x^{m_\beta \lvert \beta \rvert}$ terimini alır.
 :::
 
-::: theorem thm:smb-multiset (Çoklu küme yapısı)
+::: theorem thm:smb-multiset (Çoklu küme yapısı) {lean="none: needs Euler products over an infinite class, and `exp`/`log`"}
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. O zaman $\operatorname{MSET}(\mathcal{B})$ bir sınıftır ve üreteç fonksiyonu şudur:
 $$ \operatorname{MSET}(\mathcal{B})(x) = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{b_n}} = \exp \Bigl( \sum_{k \ge 1} \frac{B(x^k)}{k} \Bigr) . $$ {#eq:smb-multiset}
 :::
@@ -60,7 +60,7 @@ Bu ifade, $x^N$'ye kadar $\sum_k B(x^k)/k$ ile aynıdır.
 
 @eq:smb-multiset içindeki sağ taraftaki seri, $B$'nin [Pólya üsteli]{.idx}dir. Bu seri $\exp B(x)$ değildir. $k \ge 2$ olan terimler tekrar eden nesneler için gereken düzeltmeyi yapar ve Bölüm 8, düz $\exp B(x)$ serisinin etiketli nesnelerden oluşan kümeleri saydığını gösterir. İlk örnek tam sayı bölüntüleridir.
 
-::: corollary cor:smb-partitions-again (Çoklu küme olarak bölüntüler)
+::: corollary cor:smb-partitions-again (Çoklu küme olarak bölüntüler) {lean="none: rests on the log derivative of the Euler product"}
 $\mathcal{I}$, pozitif tam sayıların sınıfı olsun. O zaman $\operatorname{MSET}(\mathcal{I})$ tam sayı bölüntülerinin sınıfıdır ve serisi @eq:gf-euler-product ile verilen Euler çarpımıdır. Ayrıca şu eşitlik geçerlidir:
 $$ n \, p(n) = \sum_{k=1}^{n} \sigma(k) \, p(n - k) \qquad (n \ge 1) , $$ {#eq:smb-sigma-recurrence}
 burada $\sigma(k)$, $k$'nin bölenlerinin toplamıdır.
@@ -124,7 +124,10 @@ $\mathcal{B} = \mathcal{I}$ için bu, parçaları farklı olan bölüntülerin $
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun. $\mathcal{B}$'nin bir devri, dönme farkıyla belirlenen, $k \ge 1$ olan bir $(\beta_1, \dots, \beta_k)$ dizisidir: $(\beta_1, \dots, \beta_k)$ ve $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ dizileri aynı devri verir. Her devrin büyüklüğü dizisinin büyüklüğü olmak üzere, bu devirlerin $\operatorname{CYC}(\mathcal{B})$ sınıfına **devir yapısı** (cycle construction) denir.
 :::
 
-::: theorem thm:smb-cycle (Devir yapısı)
+::: lean def:smb-cycle
+:::
+
+::: theorem thm:smb-cycle (Devir yapısı) {lean="none: needs `log` of power series and the Möbius computation"}
 $\mathcal{B}$, $b_0 = 0$ olan bir sınıf olsun ve $\varphi$ Euler fonksiyonu olsun. O zaman şu eşitlik geçerlidir:
 $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)} . $$ {#eq:smb-cycle}
 :::

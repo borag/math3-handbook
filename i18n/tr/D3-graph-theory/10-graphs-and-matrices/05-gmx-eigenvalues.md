@@ -1,7 +1,7 @@
 ---
 title: En büyük özdeğer ve iç içe geçme
 source: content/D3-graph-theory/10-graphs-and-matrices/05-gmx-eigenvalues.md
-source_hash: "3d096d40"
+source_hash: "fd5e8e53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ R(\mathbf{x}) = \frac{\sum_i c_i^2\lambda_i}{\sum_i c_i^2} . $$ {#eq:gmx-rayl
 
 ## En büyük özdeğer
 
-::: theorem thm:gmx-degree-bounds (Derecelerle sınırlar)
+::: theorem thm:gmx-degree-bounds (Derecelerle sınırlar) {lean="none: Mathlib has the Rayleigh quotient, but not its link to the largest eigenvalue of the adjacency matrix"}
 $G$ çizgesinin ortalama derecesi $\bar d = 2m/n$, en büyük derecesi $\Delta$ olsun. O zaman $\bar d \le \lambda_1 \le \Delta$ olur. Ayrıca ancak ve ancak $G$ düzenli ise $\lambda_1 = \bar d$ olur.
 :::
 
@@ -26,7 +26,7 @@ $G$ çizgesi $k$-düzenli ise $\bar d = \Delta = k$ olur. $\lambda_1 = \bar d = 
 
 $K_{1,n-1}$ yıldızı için $\bar d < 2$ ve $\Delta = n - 1$ olur, ama $\lambda_1 = \sqrt{n - 1}$ değerini alır. Sonraki sonuç, Perron ve Frobenius teoreminin çizgeler için biçimidir. A2 bu teoremi, elemanları negatif olmayan bütün matrisler için ispatlar. Çizgeler için ispat kısadır.
 
-::: proposition prop:gmx-perron-graph (Çizgeler için Perron teoremi)
+::: proposition prop:gmx-perron-graph (Çizgeler için Perron teoremi) {lean="none: A2 has the Perron-Frobenius theorem, but its link to the sorted eigenvalues of a graph is long"}
 $G$ bağlantılı bir çizge olsun. O zaman:
 
 1. $\lambda_1$'in, bütün elemanları pozitif olan bir özvektörü vardır;
@@ -44,7 +44,7 @@ $\lambda_1$ için pozitif birim özvektöre $G$'nin [Perron vektörü]{.idx} den
 
 ## İki parçalı çizgeler ve çap
 
-::: theorem thm:gmx-bipartite-symmetric (İki parçalı çizgelerin spektrumu simetriktir)
+::: theorem thm:gmx-bipartite-symmetric (İki parçalı çizgelerin spektrumu simetriktir) {lean="none: needs the multiplicities of eigenvalues and the traces of powers; the proof is long"}
 Bir $G$ çizgesi ancak ve ancak spektrumu 0'a göre simetrik ise iki parçalıdır: yani her $\lambda$ için $\lambda$ ile $-\lambda$'nın katlılıkları eşitse. Bağlantılı bir $G$ çizgesi ancak ve ancak $\lambda_n = -\lambda_1$ ise iki parçalıdır.
 :::
 
@@ -56,7 +56,7 @@ Spektrum simetrik ise tek sayı olan her $k$ için $\operatorname{tr} A^k = \sum
 $G$ bağlantılı ve $\lambda_n = -\lambda_1$ olsun. $\mathbf{x}$, $\lambda_n$ için bir özvektör olsun. $\lambda = \lambda_n$ için @eq:gmx-perron-chain bir eşitlik zinciridir. @prop:gmx-perron-graph ispatındaki gibi, $\mathbf{x}$'in hiçbir elemanı sıfır değildir. Üçgen eşitsizliğindeki eşitlik ve $\sum a_{uv}x_ux_v = \lambda_n\mathbf{x}^{\mathsf T}\mathbf{x} < 0$ olması, her $uv$ ayrıtı için $x_ux_v < 0$ demektir. Böylece $\mathbf{x}$'in işaretleri $V$'yi, kendi içinde hiç ayrıt bulunmayan iki tarafa ayırır.
 :::
 
-::: theorem thm:gmx-diameter (Çap ve farklı özdeğerler)
+::: theorem thm:gmx-diameter (Çap ve farklı özdeğerler) {lean="none: needs the minimal polynomial of the adjacency matrix and counts of walks; the proof is long"}
 Çapı $D$ olan bağlantılı bir çizgenin en az $D + 1$ farklı özdeğeri vardır.
 :::
 
@@ -70,7 +70,7 @@ Bu sınır $K_n$, Petersen çizgesi ve $Q_d$ küpleri için keskindir.
 
 Bir köşeyi silmek özdeğerleri fazla oynatamaz. $G - v$ çizgesinin özdeğerleri, $G$'nin özdeğerleri arasındaki boşluklara düşer. Bu **iç içe geçme** (interlacing), silinen köşe sayısı kadar bir kaymayla her üretilmiş alt çizge için geçerlidir.
 
-::: theorem thm:gmx-interlacing (İç içe geçme)
+::: theorem thm:gmx-interlacing (İç içe geçme) {lean="none: Mathlib has no Courant-Fischer theorem and no interlacing of eigenvalues"}
 $H$, $G$'nin $n - k$ köşeli bir üretilmiş alt çizgesi olsun ve $\theta_1 \ge \dots \ge \theta_{n-k}$ onun özdeğerleri olsun. O zaman
 $$ \lambda_i \ge \theta_i \ge \lambda_{i+k} \qquad (1 \le i \le n - k) . $$
 Özel olarak, $G - v$ çizgesinin özdeğerleri $G$'nin özdeğerleriyle iç içe geçer: $\lambda_1 \ge \theta_1 \ge \lambda_2 \ge \theta_2 \ge \dots \ge \theta_{n-1} \ge \lambda_n$.

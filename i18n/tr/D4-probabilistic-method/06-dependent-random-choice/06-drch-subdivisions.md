@@ -1,7 +1,7 @@
 ---
 title: "Yoğun çizgelerde altbölüntüler"
 source: content/D4-probabilistic-method/06-dependent-random-choice/06-drch-subdivisions.md
-source_hash: "166d8ee4"
+source_hash: "c4e2b433"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $F$'nin 1-altbölüntüsü iki parçalıdır. Bir parça $V(F)$'dir, öteki par�
 
 Bollobás ve Thomason ile onlardan bağımsız olarak Komlós ve Szemerédi, $c p^2 n$ ayrıtın, $n$ köşeli bir çizgede $K_p$'nin bir altbölüntüsünü zorunlu kıldığını ispatladı. Demek ki $\varepsilon n^2$ ayrıtlı bir çizgede, köşe sayısı $\sqrt{n}$ mertebesinde olan bir tam çizgenin bir altbölüntüsü vardır, ama yollar uzun olabilir. Erdős, $c$ yalnızca $\varepsilon$'a bağlı olmak üzere, $\varepsilon n^2$ ayrıtın, $c \sqrt{n}$ köşeli bir tam çizgenin 1-altbölüntüsünü zorunlu kılıp kılmadığını sordu [@foxsudakov2011, Kısım 3.2]. Bağımlı rastgele seçim kısa bir ispat verir.
 
-::: theorem thm:drch-subdivision (Tam çizgelerin 1-altbölüntüleri)
+::: theorem thm:drch-subdivision (Tam çizgelerin 1-altbölüntüleri) {lean="none: rests on dependent random choice and an embedding; the proof is long"}
 $\varepsilon > 0$ olmak üzere $G$, $n$ köşeli ve en az $\varepsilon n^2$ ayrıtlı bir çizge olsun. O zaman $G$, $1 \le k \le \varepsilon^{3/2} \sqrt{n}$ olan her $k$ tam sayısı için $K_k$'nin 1-altbölüntüsünü içerir.
 :::
 

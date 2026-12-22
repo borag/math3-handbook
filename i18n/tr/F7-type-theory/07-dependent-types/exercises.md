@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/07-dependent-types/exercises.md
-source_hash: "38a8715b"
+source_hash: "9f5c06c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -94,4 +94,7 @@ Barendregt'ten uyarlanmıştır. $\lambda P$ sisteminden $\lambda{\to}$ sistemin
 
 ::: exercise exr:dept-lean-sigma {level=2 lean=true}
 `p : (n : Nat) × Fin (n + 1)` terimi `⟨3, 2⟩` olsun. Lean'de `rfl` ile `p.fst = 3` ve `p.snd = 2` olduğunu ispatlayın. İkinci ifade neden iyi biçimlidir ve `2` sayısal sabiti hangi tipi alır?
+:::
+
+::: lean exr:dept-lean-sigma
 :::

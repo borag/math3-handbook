@@ -1,7 +1,7 @@
 ---
 title: "Hiperçizgeler ve B özelliği"
 source: content/D4-probabilistic-method/01-first-moment/03-fmm-property-b.md
-source_hash: "d715cfb1"
+source_hash: "dc6796af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Paketin testi, 20 nokta üzerinde 15 rastgele ayrıttan oluşan 5-düzgün bir a
 
 ## Rastgele bir hiperçizge
 
-::: theorem thm:fmm-property-b-upper (Erdős)
+::: theorem thm:fmm-property-b-upper (Erdős) {lean="none: a random choice of edges and an optimization in `n`, with an asymptotic constant; the proof is long"}
 Her $k \ge 2$ için $m(k) < k^2 2^k$. Üstelik $k \to \infty$ iken $m(k) \le (1 + o(1)) \frac{\sqrt e \ln 2}{2} k^2 2^k$.
 :::
 
@@ -114,7 +114,7 @@ $k = 3$ için küçük ve ünlü bir örnek vardır. 7 modülündeki kalan sın�
 B özelliği olmayan 3-düzgün bir hiperçizge olarak 7 noktalı ve 7 doğrulu düzlem. (a) 7 modülündeki $\{i, i + 1, i + 3\}$ doğruları: üç kenar, üç kenarortay ve çember. (b) Tek renkli bir doğrusu, mavi $\{0, 1, 3\}$ doğrusu olan bir boyama. 128 boyamanın hiçbirinde tek renkli doğru sayısı birden az değildir.
 :::
 
-::: proposition prop:fmm-m3 ($m(3)$'ün değeri)
+::: proposition prop:fmm-m3 ($m(3)$'ün değeri) {lean="none: `m(3) ≤ 7` is a finite check, but `m(3) ≥ 7` ranges over all vertex sets"}
 @fig:fmm-fano içindeki yedi doğru, B özelliği olmayan 3-düzgün bir hiperçizge oluşturur ve $m(3) = 7$'dir.
 :::
 

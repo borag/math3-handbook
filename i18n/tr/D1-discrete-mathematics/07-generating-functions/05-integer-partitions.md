@@ -1,7 +1,7 @@
 ---
 title: Tam sayı bölüntüleri
 source: content/D1-discrete-mathematics/07-generating-functions/05-integer-partitions.md
-source_hash: "d6ac0d92"
+source_hash: "1d0463bc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Terimlerin sırası önemli değilse, 5'i pozitif tam sayıların toplamı olara
 
 ::: definition def:integer-partition (Tam sayı bölüntüsü)
 $n \ge 0$ bir tam sayı olsun. $\lambda_1 \ge \lambda_2 \ge \dots \ge \lambda_\ell$ ve $\lambda_1 + \dots + \lambda_\ell = n$ olacak biçimde pozitif tam sayılardan oluşan sonlu bir $\lambda = (\lambda_1, \lambda_2, \dots, \lambda_\ell)$ listesine $n$'nin bir **tam sayı bölüntüsü** (integer partition) denir. $\lambda_i$ sayıları bölüntünün parçalarıdır. $n$'nin tam sayı bölüntülerinin sayısını $p(n)$ ile yazarız.
+:::
+
+::: lean def:integer-partition
 :::
 
 Parçalar en büyükten en küçüğe doğru sıralanır, bu yüzden $n$'yi sırayı yok sayarak toplam olarak yazmanın her yolu tek bir liste verir. Bir bölüntüyü $3 + 1 + 1$ gibi bir toplam olarak da yazarız. 0 sayısının tek bir bölüntüsü vardır, boş liste; bu yüzden $p(0) = 1$ olur. İlk değerler şunlardır:
@@ -58,6 +61,9 @@ $$ \prod_{k=1}^{K} (1 + x^k) = \prod_{\substack{j \le K \\ j \text{ tek}}} \frac
 Son çarpım, 1 ile derecesi $K$'den büyük terimlerin toplamıdır. $n \le K$ için iki yandaki $x^n$ katsayılarını karşılaştırın: $n$'nin, parçaları birbirinden farklı ve en çok $K$ olan bölüntülerinin sayısı, bütün parçaları tek sayı ve en çok $K$ olan bölüntülerinin sayısına eşittir. $n \le K$ olduğundan, parçalar üzerindeki $K$ sınırı bir koşul değildir ve teorem çıkar.
 :::
 
+::: lean thm:odd-equals-distinct
+:::
+
 İspat, serilerle yapılan bir hesaptır ve bir türün bölüntüsünü öbür türün bölüntüsüne nasıl çevireceğimiz konusunda hiçbir ipucu vermez. J. W. L. Glaisher 1883'te böyle bir birebir eşleme buldu [@glaisher1883]. Eşleme iki olguyu kullanır. Her pozitif tam sayı, $m$ tek sayı ve $j \ge 0$ olmak üzere tek bir yolla $m \cdot 2^j$ olarak yazılır; ayrıca tek bir yolla farklı 2 kuvvetlerinin toplamı olarak yazılır, bu da onun ikili gösterimidir.
 
 ::: proof (Glaisher'in ispatı)
@@ -81,6 +87,9 @@ Euler çarpımı bir algoritma da verir. 1 serisiyle başlayın, $k = 1, 2, \dot
 4. | $k$'den $n$'ye kadar her $m$ için
 5. | | $r_m = r_m + r_{m-k}$ olsun
 6. $p(0), \dots, p(n)$ olan $r_0, \dots, r_n$ sayılarını döndürün
+:::
+
+::: lean alg:partition-numbers
 :::
 
 $k$ için yapılan turdan sonra $r_m$ sayısı, @eq:gf-partitions-at-most gereğince $p_{\le k}(m)$ olur, yani $m$'nin parçaları en çok $k$ olan bölüntülerinin sayısı. Algoritma yaklaşık $n^2/2$ toplama yapar. Sayılar hızla büyür, bu yüzden `examples/D1/partitions` içindeki Go sürümü `math/big` paketinin büyük tam sayılarını kullanır:

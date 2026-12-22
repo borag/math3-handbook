@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin matrisleri
 source: content/D3-graph-theory/10-graphs-and-matrices/01-gmx-matrices.md
-source_hash: "5c8b92e0"
+source_hash: "a3acca1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Köşeleri yeniden numaralamak, bir permütasyon matrisi $P$ için $A$ yerine $P
 $$ \sum_i \lambda_i = 0 , \qquad \sum_i \lambda_i^2 = 2m , \qquad \sum_i \lambda_i^3 = 6 \cdot (\text{üçgen sayısı}) . $$
 $L$ için, birlerden oluşan $\mathbf{1}$ vektörü $L\mathbf{1} = \mathbf{0}$ eşitliğini sağlar, dolayısıyla $\mu_1 = 0$. @eq:gmx-laplacian-form gereğince her $\mathbf{x}$ için $\mathbf{x}^{\mathsf T}L\mathbf{x} \ge 0$ olur, yani her $\mu_i \ge 0$. $G$ çizgesi $k$-düzenli ise $L = kI - A$ ve $\mu_i = k - \lambda_i$ olur.
 
-::: proposition prop:gmx-spectra-examples (Bazı spektrumlar)
+::: proposition prop:gmx-spectra-examples (Bazı spektrumlar) {lean="none: needs the spectra of six families of graphs, and each one is a long computation"}
 1. $K_n$'nin $n - 1$ özdeğeri bir kez, $-1$ özdeğeri $n - 1$ katlılıkla vardır.
 2. $K_{p,q}$'nun $\sqrt{pq}$ ve $-\sqrt{pq}$ özdeğerleri birer kez, $0$ özdeğeri $p + q - 2$ katlılıkla vardır.
 3. $C_n$ döngüsünün özdeğerleri $j = 0, 1, \dots, n - 1$ için $2\cos(2\pi j/n)$ sayılarıdır.

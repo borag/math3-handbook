@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/06-jordan-form/exercises.md
-source_hash: "e40a3491"
+source_hash: "0bcaef29"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ A = \begin{bmatrix} 0 & 1 & 4 & 2 & -1 & 3 \\ 11 & -4 & 6 & 0 & -4 & 4 \\ 13 
 
 ::: exercise exr:jor-lean {level=2 lean=true}
 Mathlib ile Lean'de `N3 : Matrix (Fin 3) (Fin 3) ℚ`, `!![0, 1, 0; 0, 0, 1; 0, 0, 0]` olarak yazılan $J_3(0)$ nilpotent bloğu olsun. `N3 ^ 3 = 0 ∧ N3 ^ 2 ≠ 0` olduğunu ispatlayın. Bu, $J_3(0)$ matrisinin nilpotentlik indeksinin $3$ olduğunu söyler.
+:::
+
+::: lean exr:jor-lean
 :::
 
 ::: exercise exr:jor-resonance {level=2}

@@ -1,7 +1,7 @@
 ---
 title: Normlu uzayda en iyi yaklaşım
 source: content/C1-numerical-analysis/04-best-approximation/01-bap-normed.md
-source_hash: "b4b8ab05"
+source_hash: "c53a3e50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $V$ bir normlu uzay, $W$ onun bir doğrusal alt uzayı ve $f \in V$ olsun. $f$'d
 $$ E_n(f) = \min_{p \in \mathcal{P}_n} \lVert f - p \rVert_\infty . $$
 :::
 
+::: lean def:bap-best
+:::
+
 $\mathcal{P}_n \subseteq \mathcal{P}_{n + 1}$ olduğundan $E_n(f)$ sayıları $n$ büyüdükçe azalır. Weierstrass yaklaşım teoremine (@thm:weierstrass-approximation) göre her sürekli $f$ için bu sayılar $0$'a yakınsar. Teorem hız hakkında bir şey söylemez. @sec:bap-series bu hızı $f$'nin pürüzsüzlüğüne bağlar. $E_n(f)$ tanımındaki minimumun gerçekten alındığını bir sonraki teorem söyler.
 
 ::: theorem thm:bap-existence (En iyi yaklaşımın varlığı)
@@ -39,6 +42,9 @@ $W$, bir $V$ normlu uzayının sonlu boyutlu bir alt uzayı olsun. O zaman her $
 $\varphi_1, \dots, \varphi_m$, $W$'nin bir tabanı olsun ve $c \in \mathbb{R}^{m}$ için $\nu(c) = \lVert c_1 \varphi_1 + \dots + c_m \varphi_m \rVert$ yazalım. $\varphi_i$ bağımsız olduğundan $\nu$, $\mathbb{R}^{m}$ üzerinde bir normdur ve Öklid normuna denktir (@thm:norms-equivalent). $g(c) = \lVert f - \sum c_i \varphi_i \rVert$ fonksiyonu $\lvert g(c) - g(d) \rvert \le \nu(c - d)$ eşitsizliğini sağlar, bu yüzden süreklidir. $K = \{ c : \nu(c) \le 2 \lVert f \rVert \}$ kümesi kapalıdır ve normların denkliği nedeniyle sınırlıdır, dolayısıyla kompakttır (@thm:heine-borel). Böylece $g$, $K$ üzerinde bir $c^*$ noktasında en küçük değerini alır. $c \notin K$ için şu eşitsizlik geçerlidir:
 $$ g(c) \ge \nu(c) - \lVert f \rVert > \lVert f \rVert = g(0) \ge g(c^*) , $$
 çünkü $0 \in K$. Demek ki $c^*$, bütün $\mathbb{R}^{m}$ üzerinde en küçük değeri verir.
+:::
+
+::: lean thm:bap-existence
 :::
 
 İspat sonlu boyutu tek bir yerde kullanır: kapalı ve sınırlı kümeler kompakttır. Bu olmadan teorem geçersiz olur. Bazı $f$ için en yakın noktası bulunmayan, kapalı ve sonsuz boyutlu alt uzaylar vardır.
@@ -55,6 +61,9 @@ $V$ bir iç çarpım uzayı ve $W$ sonlu boyutlu bir alt uzay olsun. O zaman her
 $w_1$ ve $w_2$ en iyi yaklaşımlar olsun ve $\lVert f - w_1 \rVert = \lVert f - w_2 \rVert = d$ olsun. $u = f - w_1$ ve $v = f - w_2$ için paralelkenar yasası şunu verir:
 $$ \Bigl\lVert f - \frac{w_1 + w_2}{2} \Bigr\rVert^2 = \frac{2 \lVert u \rVert^2 + 2 \lVert v \rVert^2 - \lVert u - v \rVert^2}{4} = d^2 - \frac{\lVert w_1 - w_2 \rVert^2}{4} . $$
 $(w_1 + w_2)/2 \in W$ olduğundan sol taraf en az $d^2$'dir, dolayısıyla $w_1 = w_2$ olur. Gram-Schmidt ile $W$'nin ortonormal bir tabanı vardır, bu yüzden izdüşüm vardır ve @thm:best-approximation gereğince $f$'ye $W$'nin her başka noktasından daha yakındır.
+:::
+
+::: lean prop:bap-unique-2-norm
 :::
 
 @fig:bap-norms içindeki doğru için, $[-1, 1]$ üzerinde $\langle e^{x} - a - bx, 1 \rangle = 0$ ve $\langle e^{x} - a - bx, x \rangle = 0$ koşulları $2a = e - e^{-1}$ ve $\frac{2}{3} b = 2 e^{-1}$ verir. Buradan $a = \sinh 1 = 1.1752$ ve $b = 3/e = 1.1036$ bulunur.

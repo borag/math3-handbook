@@ -1,14 +1,14 @@
 ---
 title: "Bağımsız kümeler"
 source: content/D4-probabilistic-method/02-alterations/02-altr-independent.md
-source_hash: "876d23c2"
+source_hash: "6b6ae730"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Ayrıtı az olan bir çizgenin büyük bir [[independent-set|bağımsız kümesi]] vardır: küçük bir rastgele köşe kümesi az ayrıt içerir ve her birinin bir ucunu çıkarırız.
 
-::: theorem thm:altr-independent (Silmeyle bağımsız kümeler)
+::: theorem thm:altr-independent (Silmeyle bağımsız kümeler) {lean="none: the deletion proof uses a random subset with a real probability; the proof is long"}
 $G$, $n$ köşeli ve ortalama derecesi $d \ge 1$ olan bir çizge olsun. O zaman
 $$ \alpha(G) \ge \frac{n}{2d} . $$
 :::

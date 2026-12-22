@@ -1,7 +1,7 @@
 ---
 title: "Tümevarımsal bildirimler"
 source: content/F7-type-theory/09-inductive-constructions/03-cic-inductives.md
-source_hash: "83b771de"
+source_hash: "26c7be33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ kurucuları $c_j : (\vec{p} : \vec{P}) \to (a_1 : A_1) \to \cdots \to (a_m : A_m
 5. $\ell > 0$ ise her $A_i$'nin $u_i \le \ell$ olacak şekilde bir $\mathrm{Sort}\,u_i$ tipi vardır.
 
 Bu durumda @def:indt-recursor içindeki $T.\mathrm{rec}$ özyineleyicisi bütün argümanları açıkça, şu sırayla alır: parametreler, motif, küçük öncüller, indisler, ana öncül. Motifi, $\ell > 0$ ise her $u$ düzeyi için $\mathrm{Sort}\,u$ ile, $\ell = 0$ ise `Prop` ile biter.
+:::
+
+::: lean def:cic-inductive
 :::
 
 Koşul 5 evren kısıtıdır ve parametreler için geçerli değildir: `List (α : Type) : Type` kabul edilebilirdir. `Big : Type` tipinin `Big.mk : Type → Big` kurucusu kısıtı bozar, çünkü `Type`'ın sırası `Type 1`'dir. Lean 4.36.0 `Big` bildirimini reddeder: `Big.mk`'nin parametresi, evren düzeyi 2'de `Type` tipindedir ve bu düzey, `Big`'in düzeyi olan 1'den küçük ya da ona eşit değildir. `Big` ile `Type` tipi `Type` içine sığardı ve Bölüm 10'daki paradoks ortaya çıkardı. `Prop` içinde kısıt gerekmez, çünkü impredikatif bir sıra her şeyi tutabilir. Bunun yerine motif kısıtlanır: bölümün çekirdeğinde `Prop` içindeki bir tip yalnızca `Prop` içine eleme yapar. Lean, `Eq` ve `Acc` gibi bazı önermelerin her sıraya eleme yapmasına izin verir ve Bölüm 10 bunların hangileri olduğunu söyler.
@@ -57,6 +60,9 @@ $T_1, \dots, T_n$, her biri $\mathrm{Sort}\,\ell$ içinde olan, $\vec{p} : \vec{
 Kurucuların tipleri, $U$'nun tanımı gereği doğrudur. $j = 1, \dots, n$ için $M_j : T_j \to \mathrm{Sort}\,u$ motiflerini alın. $U$'nun $M$ motifini, her sıraya eleme yapan $K.\mathrm{rec}$ ile indis üzerinde durumlara ayırarak tanımlayın; böylece β farkıyla $M\,k_j\,t \to_\iota M_j\,t$ olur. $U.\mathrm{rec}$'in $M$ motifiyle $c'$ için küçük öncülü, bu durumda karşılıklı özyineleyicinin $M_1, \dots, M_n$ motifleriyle $c$ için küçük öncülüne çevrilebilirdir. $T_j.\mathrm{rec}$, $\lambda \vec{f}\,t.\,U.\mathrm{rec}\,M\,\vec{f}\,k_j\,t$ olsun. $U.\mathrm{rec}$'in $c'\,\vec{a}$ üzerindeki bir ι-adımı, $\vec{a}$'ya ve $a_l : U\,k_m$ özyinelemeli argümanları için $U.\mathrm{rec}\,M\,\vec{f}\,k_m\,a_l$ hipotezlerine uygulanan $c$ durumunu verir. β farkıyla bunlar $T_m.\mathrm{rec}\,\vec{f}\,a_l$'dir ve bu, karşılıklı özyineleyicinin ι-kuralını verir.
 :::
 
+::: lean prop:cic-mutual
+:::
+
 İki tip için indis `Bool` olabilir. Bölümün çekirdeği ağaçları ve ormanları bu biçimde bildirir; ağaçlar için `TF Bool.true`, ağaç listeleri olan ormanlar için `TF Bool.false` kullanılır:
 
 ```text
@@ -67,6 +73,9 @@ ve özyineleyiciyi, Lean'in iki motifi yerine tek bir $\Pi(a : \mathrm{Bool}).\,
 
 ::: definition def:cic-nested (İç içe tümevarımsal tip)
 $F$, $T$'den önce bildirilmiş bir tümevarımsal tip olsun. Bir $T$ bildirimi, $T$'nin bir kurucusunun bir argümanının tipi $F\,\vec{q}$ içeriyorsa ve $T$, $\vec{q}$ içindeki bir parametrede geçiyorsa **iç içe tümevarımsal tip** (nested inductive type) olur. $F\,\vec{q}$'yu aşağıdaki gibi yeni bir tiple değiştirmek kabul edilebilir karşılıklı bildirimler veriyorsa bildirim kabul edilebilirdir.
+:::
+
+::: lean def:cic-nested
 :::
 
 Gül ağaçları ilk örnektir: `inductive Rose | node : List Rose → Rose`; burada bir ağacın alt ağaçlardan oluşan bir listesi vardır. `List Rose` içindeki `Rose` geçişi, $T$'ye yalnızca başta izin veren @def:indt-positive anlamında kesin pozitif değildir. Bu geçiş zararsızdır, çünkü `List` parametresini yalnızca kesin pozitif yerlerde kullanır. Lean, `List Rose` yerine `List` kurucularına sahip yeni bir `RoseList` tipi koyar ve karşılıklı çifti denetler. `#check @Rose.rec` için Lean 4.36.0 şunu yazdırır:
@@ -92,6 +101,9 @@ $F$, tek bir $\alpha$ parametresi olan, indissiz, $\alpha$'nın yalnızca kesin 
 $\varphi$'yi, karşılıklı çiftin, motifi $T'$ üzerinde $T'$, $F'$ üzerinde $F\,T'$ olan özyineleyicisiyle tanımlayın. Her durum, $T'$'nin bir elemanını kendisine gönderir; $F'$'nin bir $d'$ kurucusunu da $F$'nin $d$ kurucusuna gönderir ve $F'$ tipindeki özyinelemeli argümanlar görüntüleriyle değiştirilir. $\psi$'yi, $F$'nin $T'$ parametresindeki özyineleyicisiyle öbür yönde tanımlayın: $d$, $d'$'ye gider ve her özyinelemeli argüman görüntüsüne gider. İkisi de iyi tiplidir, çünkü $F'$'nin bir kurucusunun her argümanı, $\alpha$ yerine $T'$ ve $F\,\alpha$ yerine $F'$ konmuş olarak $F$'nin karşılık gelen argümanının tipindedir.
 
 $\psi\,(\varphi\,x) = x$ için, karşılıklı çiftin `Prop` içine özyineleyicisini kullanın; motif $F'$ üzerinde $\lambda x.\,\psi\,(\varphi\,x) = x$, $T'$ üzerinde ise her zaman doğru olan önermedir. $d'\,\vec{a}$ durumunda iki ι-adımı $\psi\,(\varphi\,(d'\,\vec{a})) \equiv d'\,\vec{b}$ verir; burada $a_i$ özyinelemeli bir argümansa $b_i = \psi\,(\varphi\,a_i)$, değilse $b_i = a_i$'dir. Tümevarım hipotezleri $b_i = a_i$ verir ve kongrüans da eşitliği verir. $\varphi\,(\psi\,y) = y$ ispatı aynıdır; $y$ üzerinde, $F$'nin `Prop` içine özyineleyicisiyle tümevarım yapılır.
+:::
+
+::: lean thm:cic-nested-reduction
 :::
 
 Lean'in çekirdeği `Rose`'u, $F'$ yerine `List Rose` olan karşılıklı çift olarak denetler ve özyineleyicinin tiplerini ve ι-kurallarını geri çevirir. $\varphi$ ve $\psi$ fonksiyonları, çevirinin hiçbir şey kaybetmediğini gösterir.

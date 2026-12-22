@@ -1,7 +1,7 @@
 ---
 title: Faktörler ve faktörizasyonlar
 source: content/D3-graph-theory/03-factors/01-fctr-factors.md
-source_hash: "8d5df4c2"
+source_hash: "e580a516"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bir $k$-faktörizasyonu olan çizge düzenlidir ve derecesi $k$'nin katıdır. $
 
 @fig:fctr-opening içindeki turnuva, $K_6$'nın bir 1-faktörizasyonudur. Aynı yapı bütün çift mertebeli tam çizgeler için işe yarar.
 
-::: theorem thm:fctr-complete-one-factorization (Çift mertebeli tam çizgeler)
+::: theorem thm:fctr-complete-one-factorization (Çift mertebeli tam çizgeler) {lean="none: Mathlib has no 1-factorizations; the explicit construction is long"}
 Her $n \ge 1$ için $K_{2n}$ tam çizgesinin bir 1-faktörizasyonu vardır.
 :::
 
@@ -53,7 +53,7 @@ Boyamayı açık biçimde yazalım. $\infty$ ve $0, 1, \dots, 2n - 2$ köşeleri
 
 Sıradaki teoremin ispatı bir seferde bir mükemmel eşlemeyi çıkarır.
 
-::: theorem thm:fctr-regular-bipartite (Kőnig)
+::: theorem thm:fctr-regular-bipartite (Kőnig) {lean="none: Mathlib has Hall's theorem, but the induction on k that removes one perfect matching at a time is long"}
 $k \ge 1$ olsun. Her $k$-düzenli iki parçalı çizgenin bir 1-faktörizasyonu vardır.
 :::
 

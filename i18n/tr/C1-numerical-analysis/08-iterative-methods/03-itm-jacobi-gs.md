@@ -1,7 +1,7 @@
 ---
 title: Jacobi ve Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "98d97f4e"
+source_hash: "3eb65040"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $A = D - L - U$ yazın. Burada $D$, $A$'nın köşegenidir, $-L$ köşegenin alt
 $A$'nın köşegeni sıfırdan farklı olsun. $M = D$, $N = L + U$ matris parçalanışının yinelemesine **Jacobi yöntemi** (Jacobi iteration) denir:
 $$ x_{k + 1} = D^{-1} \bigl( (L + U) x_k + b \bigr) , \qquad (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j \ne i} a_{ij} (x_k)_j \Bigr) . $$ {#eq:itm-jacobi}
 Yineleme matrisi $G_J = D^{-1}(L + U) = I - D^{-1} A$ olur.
+:::
+
+::: lean def:itm-jacobi
 :::
 
 Her yeni eleman yalnızca eski vektörü kullanır, bu yüzden bütün elemanlar aynı anda hesaplanabilir. Model problemde yeni değer, dört eski komşunun ortalaması artı $h^{2} f_{ij}/4$ olur:
@@ -62,6 +65,9 @@ $$ \lVert G_J \rVert_\infty = \max_i \sum_{j \ne i} \frac{\lvert a_{ij} \rvert}{
 bu kesin baskınlıktan gelir. Sonra $\lVert e_k \rVert_\infty = \lVert G_J^{k} e_0 \rVert_\infty \le \lVert G_J \rVert_\infty^{k} \lVert e_0 \rVert_\infty$ olur.
 :::
 
+::: lean thm:itm-jacobi-dominant
+:::
+
 ::: pitfall pit:itm-weak-dominance
 Model problem kesin olarak köşegen baskın değildir. Dört iç komşusu olan bir noktada $\lvert a_{ii} \rvert = 4/h^{2}$, diğer elemanların toplamına eşittir ve teorem yalnızca $\lVert G_J \rVert_\infty = 1$ verir. Jacobi model problemde yakınsar, ama bunu görmek için özdeğerlere ihtiyacımız vardır. Genel olarak pozitif tanımlı matrisler de yardımcı olmaz: Jacobi, simetrik pozitif tanımlı bir matriste ıraksayabilir (@exr:itm-jacobi-spd-diverges).
 :::
@@ -74,6 +80,9 @@ Jacobi taraması bilgiyi boşa harcar. $x_i$ bilinmeyenine geldiğinde $x_1, \do
 $A$'nın köşegeni sıfırdan farklı olsun. $M = D - L$, $N = U$ matris parçalanışının yinelemesine **Gauss-Seidel yöntemi** (Gauss-Seidel iteration) denir:
 $$ (x_{k + 1})_i = \frac{1}{a_{ii}} \Bigl( b_i - \sum_{j < i} a_{ij} (x_{k + 1})_j - \sum_{j > i} a_{ij} (x_k)_j \Bigr) , \qquad i = 1, \dots, n . $$ {#eq:itm-gauss-seidel}
 Yineleme matrisi $G_{GS} = (D - L)^{-1} U$ olur.
+:::
+
+::: lean def:itm-gauss-seidel
 :::
 
 Matris biçiminde $(D - L) x_{k + 1} = U x_k + b$ olur, bu alt üçgen bir sistemdir. Uygulamada $x$'in üzerine yazarız ve tek bir vektör yeter. Sonuç, bilinmeyenlerin sırasına bağlıdır. Sonraki kısımdaki Go kodu $\omega = 1$ ile satır satır sıralamada Gauss-Seidel yöntemidir.

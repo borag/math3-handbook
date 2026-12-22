@@ -1,7 +1,7 @@
 ---
 title: Beşgen sayı teoremi
 source: content/D2-combinatorics/05-partition-identities/03-ptid-pentagonal.md
-source_hash: "7a365a4d"
+source_hash: "c060e340"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Hamleler iki durumda başarısız olur. $t = r$ ve $s = r$ ise A hamlesi tabanda
 İki hamlenin de başarısız olduğu üç parçalı iki bölüntü: 12'nin $5 + 4 + 3$ bölüntüsü ve 15'in $6 + 5 + 4$ bölüntüsü. Eğim bütün satırlardan geçer ve renkli tabanla son hücresinde buluşur. Birincisinde $s = t = r$, ikincisinde $s = t + 1$ ve $t = r$'dir.
 :::
 
-::: proposition prop:ptid-franklin-involution (Franklin involüsyonu)
+::: proposition prop:ptid-franklin-involution (Franklin involüsyonu) {lean="none: a long case analysis on `Nat.Partition`"}
 Her $n \ge 0$ için $\varphi$ dönüşümü, $D_n$ üzerinde işaret değiştiren bir involüsyondur. Tek sabit noktası, $n = k(3k - 1)/2$ ve $k \ge 1$ ise $(2k - 1) + \dots + k$ bölüntüsü, $n = k(3k + 1)/2$ ve $k \ge 1$ ise $2k + \dots + (k + 1)$ bölüntüsü, $n = 0$ ise $\varnothing$'dir. Diğer $n$ değerleri için sabit noktası yoktur.
 :::
 

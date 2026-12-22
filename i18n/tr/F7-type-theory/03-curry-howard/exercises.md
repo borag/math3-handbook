@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/03-curry-howard/exercises.md
-source_hash: "c24d4a0c"
+source_hash: "75bca264"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Lean'de şu önermeleri taktiklerle değil, terimlerle ispatlayın. `fun`, anoni
 4. `p → ¬p → q`
 
 Hiçbir ispatın bir aksiyom kullanmadığını `#print axioms` ile kontrol edin. Sonra `¬¬p → p` önermesini `Classical.byContradiction` ile ispatlayın ve bunun için `#print axioms` komutunun ne yazdırdığını ve nedenini söyleyin.
+:::
+
+::: lean exr:cuho-lean-terms
 :::
 
 ::: exercise exr:cuho-negative-compute {level=2 compute=true}

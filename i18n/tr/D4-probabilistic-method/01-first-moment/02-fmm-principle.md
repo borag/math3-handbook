@@ -1,7 +1,7 @@
 ---
 title: "Birinci moment ilkesi"
 source: content/D4-probabilistic-method/01-first-moment/02-fmm-principle.md
-source_hash: "9138dd68"
+source_hash: "abee6462"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $$
 $$ {#eq:fmm-ramsey-mean}
 olur ve $\mathbb{E} X < 1$, tek renkli $K_k$ içermeyen bir boyama verir, dolayısıyla $R(k,k) > n$ olur. D1, $\binom{n}{k}$'yi $n^k/k!$ ile sınırladı, sonra $k!$ çarpanını attı. $k!$ için daha iyi bir sınır daha fazlasını verir.
 
-::: proposition prop:fmm-ramsey-sharper (Daha keskin bir Ramsey sınırı)
+::: proposition prop:fmm-ramsey-sharper (Daha keskin bir Ramsey sınırı) {lean="none: an asymptotic bound from Stirling-type estimates of `C(n, k)`; the proof is long, and Ramsey numbers are not in Mathlib"}
 $k \ge 2$ olsun. O zaman şu koşulu sağlayan her $n$ tam sayısı için $R(k,k) > n$ olur:
 $$
 n \le 2^{-1/k} \frac{k \, 2^{k/2}}{e \sqrt{2}}.

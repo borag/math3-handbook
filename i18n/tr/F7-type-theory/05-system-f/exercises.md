@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/05-system-f/exercises.md
-source_hash: "9bf7f6fe"
+source_hash: "06abccbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $T = \exists Y.Y \times (Y \to \mathrm{Bool})$ olsun. Bu, gizli bir durumu ve te
 
 ::: exercise exr:sysf-lean-connectives {level=2 lean=true}
 @sec:sysf-logic içindeki tarzda, Lean'de $\vee$ ve $\exists$ için impredikatif tanımlarla `ImpOr (A B : Prop) : Prop` ve `ImpEx {α : Type} (P : α → Prop) : Prop` tanımlayın, `ImpOr A B ↔ A ∨ B` ve `ImpEx P ↔ ∃ a, P a` önermelerini ispatlayın ve `#print axioms` ile ispatların hiçbir aksiyom kullanmadığını kontrol edin.
+:::
+
+::: lean exr:sysf-lean-connectives
 :::
 
 ::: exercise exr:sysf-erasure {level=3}

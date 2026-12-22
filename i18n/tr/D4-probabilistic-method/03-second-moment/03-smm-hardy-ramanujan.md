@@ -1,7 +1,7 @@
 ---
 title: "Asal çarpanların sayısı"
 source: content/D4-probabilistic-method/03-second-moment/03-smm-hardy-ramanujan.md
-source_hash: "1c7a56fe"
+source_hash: "af127487"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ burada toplam $p \le x$ asalları üzerindendir ve $M \approx 0.2615$ bir sabitt
 
 ## Turán'ın ispatı
 
-::: theorem thm:smm-hardy-ramanujan (Hardy ve Ramanujan)
+::: theorem thm:smm-hardy-ramanujan (Hardy ve Ramanujan) {lean="none: needs Mertens' estimate that the sum of 1/p over the primes p ≤ N is ln ln N + O(1), which is not in Mathlib"}
 $N \to \infty$ iken $g(N) \to \infty$ olsun ve $n$, $[N]$ içinde düzgün dağılımlı olsun. O zaman
 $$ \mathbb{P}\Bigl( \lvert \omega(n) - \ln \ln N \rvert > g(N) \sqrt{\ln \ln N} \Bigr) \to 0 , $$
 ve aynısı $\omega(n)$ yerine $\Omega(n)$ için de geçerlidir.
@@ -54,7 +54,7 @@ G. H. Hardy ve S. Ramanujan bu teoremi 1917'de ispatladı [@hardyramanujan1917];
 
 $\omega(n)$'nin dağılımı, beklenen değeri ve varyansı $\ln \ln N$ olan [[normal-distribution|normal dağılımın]] biçimindedir.
 
-::: proposition prop:smm-erdos-kac (Erdős ve Kac)
+::: proposition prop:smm-erdos-kac (Erdős ve Kac) {lean="none: a central limit theorem for `ω(n)`, far beyond Mathlib"}
 $n$, $[N]$ içinde düzgün dağılımlı olsun. Her $x$ gerçek sayısı için
 $$ \mathbb{P}\Bigl( \frac{\omega(n) - \ln \ln N}{\sqrt{\ln \ln N}} \le x \Bigr) \to \Phi(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^{x} e^{-t^2/2} \, dt \quad \text{şu limitte: } N \to \infty . $$
 Aynısı $\Omega(n)$ için de geçerlidir.

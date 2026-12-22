@@ -1,7 +1,7 @@
 ---
 title: Genel biçim
 source: content/D1-discrete-mathematics/04-pigeonhole/02-general-form.md
-source_hash: "5a0837e1"
+source_hash: "9d8e8b4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:pig-ceiling (Tavan)
 $x$ gerçek sayısının **tavan** (ceiling) değeri $\lceil x \rceil$, $c \ge x$ olan en küçük $c$ tam sayısıdır.
+:::
+
+::: lean def:pig-ceiling
 :::
 
 Yani $\lceil 13/4 \rceil = 4$, $\lceil 3 \rceil = 3$ ve $\lceil -1.5 \rceil = -1$. Tavanın eşi, F1 Bölüm 5'te kullanılan $\lfloor x \rfloor$ tam değeridir, yani $x$'ten büyük olmayan en büyük tam sayıdır. Tanımdan hemen iki olgu çıkar: $\lceil x \rceil - 1 < x \le \lceil x \rceil$ ve bir $c$ tam sayısı için $c \ge x$ eşitsizliği ancak ve ancak $c \ge \lceil x \rceil$ ise geçerlidir.
@@ -35,6 +38,9 @@ $x_1, \dots, x_n$, ortalaması $\mu = (x_1 + \dots + x_n)/n$ olan gerçek sayıl
 
 ::: proof
 Her $i$ için $x_i < \mu$ olsaydı, $x_1 + \dots + x_n < n\mu = x_1 + \dots + x_n$ olurdu ve bu yanlıştır. İkinci iddia aynı biçimde çıkar.
+:::
+
+::: lean prop:pig-average
 :::
 
 Genel ilke, tam sayılar için @prop:pig-average önermesidir: bir lifin en az $m/n$ elemanı vardır ve eleman sayısı bir tam sayı olduğundan en az $\lceil m/n \rceil$ elemanı vardır.

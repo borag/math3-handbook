@@ -1,7 +1,7 @@
 ---
 title: "Kümeleri dengelemek"
 source: content/D4-probabilistic-method/10-discrepancy/01-dsc-opening.md
-source_hash: "42443347"
+source_hash: "f0ea2e25"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Her $i$ için $\operatorname{disc}(\mathcal{S}) < \lvert S_i \rvert$ ise bir en 
 
 Her $\chi(j)$'yi, birbirinden bağımsız olarak, $1/2$ olasılıkla $+1$, $1/2$ olasılıkla $-1$ seçin. Bir $S$ kümesi için $\chi(S)$ toplamının beklenen değeri 0, varyansı $\lvert S \rvert$'dir. Hoeffding eşitsizliği büyük bir toplamın olasılığını sınırlar, birleşim sınırı da bütün kümeleri birlikte ele alır.
 
-::: theorem thm:dsc-random (Rastgele bir boyama)
+::: theorem thm:dsc-random (Rastgele bir boyama) {lean="none: Chernoff bounds for `±1` sums in counting form are not in Mathlib"}
 $n, m \ge 1$ olmak üzere $\mathcal{S} = (S_1, \dots, S_m)$, $[n]$ üzerinde bir küme sistemi olsun ve
 $$ t = \sqrt{2 n \ln(2m)} . $$ {#eq:dsc-random-bound}
 Düzgün dağılımlı rastgele bir $\chi$ boyaması, pozitif olasılıkla, her $i$ için $\lvert \chi(S_i) \rvert \le t$ eşitsizliğini sağlar. Dolayısıyla $\operatorname{disc}(\mathcal{S}) \le \sqrt{2 n \ln(2m)}$'dir. Özel olarak, $n$ nokta üzerindeki $n$ kümenin diskrepansı en çok $\sqrt{2 n \ln(2n)}$'dir.

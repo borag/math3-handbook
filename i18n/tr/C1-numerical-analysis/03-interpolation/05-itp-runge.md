@@ -1,7 +1,7 @@
 ---
 title: Runge olayı ve Chebyshev noktaları
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "38077552"
+source_hash: "5a9fe2c4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $f$ bütün gerçek sayı doğrusu üzerinde analitik olduğu hâlde, eşit aral
 $x_0, \dots, x_n$, $[a, b]$ aralığının farklı noktaları olsun ve Lagrange tabanı $\ell_0, \dots, \ell_n$ olsun. Noktaların **Lebesgue fonksiyonu** (Lebesgue function) $\lambda_n(x) = \sum_{j = 0}^{n} \lvert \ell_j(x) \rvert$ ile, **Lebesgue sabiti** (Lebesgue constant) ise $\Lambda_n = \max_{x \in [a, b]} \lambda_n(x)$ ile tanımlanır.
 :::
 
+::: lean def:itp-lebesgue-constant
+:::
+
 $I_n f$, $f$'nin bu noktalardaki interpolasyon polinomu olsun. Her $f_j$ değeri en fazla $\varepsilon$ kadar değişirse $I_n f$, $\sum_j \delta_j \ell_j$ kadar değişir. Bunun büyüklüğü en fazla $\Lambda_n \varepsilon$'dur ve işaretlerin uygun bir seçimi bu sınıra ulaşır. Demek ki $\Lambda_n$, düzgün normlu $C[a, b]$ uzayında $I_n$ doğrusal dönüşümünün normudur: interpolasyonun koşul sayısıdır. $\sum_j \ell_j = 1$ olduğu için her zaman $\Lambda_n \ge 1$'dir. $a, b$ iki noktası için $\ell_0, \ell_1$ fonksiyonları $[a, b]$ üzerinde pozitiftir, bu yüzden $\Lambda_1 = 1$'dir.
 
 ::: theorem thm:itp-lebesgue (Lebesgue eşitsizliği)
@@ -31,6 +34,9 @@ $$ \lVert f - I_n f \rVert_\infty \le (1 + \Lambda_n) \, \lVert f - p^* \rVert_\
 
 ::: proof
 $I_n$ dönüşümü $\mathcal{P}_n$'yi aynen korur, bu yüzden $I_n p^* = p^*$ olur. Böylece $f - I_n f = (f - p^*) - I_n (f - p^*)$ ve her $g$ için $\lVert I_n g \rVert_\infty \le \Lambda_n \lVert g \rVert_\infty$ olur.
+:::
+
+::: lean thm:itp-lebesgue
 :::
 
 Weierstrass teoremine (@thm:weierstrass-approximation) göre $\lVert f - p^* \rVert_\infty \to 0$ olur. Dolayısıyla $\Lambda_n$ küçükse interpolasyon, en iyi yaklaşıma yakın iyilikte bir sonuç verir. @fig:itp-lebesgue içindeki resim, 10 noktalı iki kümenin Lebesgue fonksiyonlarını karşılaştırır.
@@ -53,6 +59,9 @@ $\Lambda_n$ Lebesgue sabitinin $n$'ye göre değişimi, 10'un kuvvetleriyle öl�
 
 ::: definition def:itp-chebyshev-points (Chebyshev noktaları)
 $n$ dereceli **Chebyshev noktaları** (Chebyshev points), $[-1, 1]$ üzerinde $x_j = \cos(j \pi/n)$, $j = 0, \dots, n$ noktalarıdır. $[a, b]$ üzerinde bunlar $\frac{a + b}{2} + \frac{b - a}{2} \cos(j \pi/n)$ noktalarıdır.
+:::
+
+::: lean def:itp-chebyshev-points
 :::
 
 @fig:itp-chebyshev-points içindeki resimde görüldüğü gibi bunlar, birim çemberin üst yarısındaki $n + 1$ eşit aralıklı noktanın eksen üzerindeki izdüşümleridir. Aynı zamanda $T_n(\cos \theta) = \cos n \theta$ Chebyshev polinomunun $\pm 1$ uç değerlerini aldığı noktalardır. Uçlara yakın yerlerde noktalar arası uzaklıklar yaklaşık $\pi^2/(2 n^2)$, ortada ise yaklaşık $\pi/n$'dir.

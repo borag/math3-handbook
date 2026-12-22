@@ -1,7 +1,7 @@
 ---
 title: Kripke modelleri
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "9c9941ae"
+source_hash: "791ecd6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir dünyayı, araştırmanın bir aşamasındaki bir bilgi durumu olarak düş�
 Boş olmayan bir $W$ dünyalar kümesinden, bu küme üzerinde bir $\leq$ kısmi sıralamasından ve her $w$ dünyasına bir $V(w)$ değişkenler kümesi veren bir $V$ fonksiyonundan oluşan ve $w \leq v$ ise $V(w) \subseteq V(v)$ koşulunu sağlayan $K = (W, \leq, V)$ üçlüsüne **Kripke modeli** (Kripke model) denir. $W$ sonluysa model sonludur. $w \leq v$ ise $v$'nin $w$'nin üstünde olduğunu söyleriz.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Zorlama)
 Bir Kripke modelinde “$w$, $A$'yı zorlar” diye okunan $w \Vdash A$ bağıntısı, $A$ üzerinde tümevarımla tanımlanır:
 
@@ -27,6 +30,9 @@ Bir Kripke modelinde “$w$, $A$'yı zorlar” diye okunan $w \Vdash A$ bağınt
 $w$, $A$'yı zorlamıyorsa $w \nVdash A$ yazarız. $w$, $\Gamma$'nın her formülünü zorluyorsa $w \Vdash \Gamma$ yazarız.
 :::
 
+::: lean def:cuho-forcing
+:::
+
 Yalnızca 4. madde başka dünyalara bakar. Bu madde, koşullu önerme için BHK maddesini bilgi diliyle okur: $A$'nın kesinleştiği her sonraki aşamada $B$ de kesinleşmişse $A \to B$, $w$'de kesinleşmiştir. Bir değilleme için, $w$'nin üstündeki hiçbir dünya $A$'yı zorlamıyorsa $w \Vdash \neg A$ olur: $\neg A$, $A$ hiçbir zaman kesinleşemiyorsa kesinleşmiştir. Tek dünyalı bir model, F2'deki bir değerlemedir ve onda zorlama doğruluktur.
 
 ::: lemma lem:cuho-persistence (Kalıcılık)
@@ -35,6 +41,9 @@ $w \Vdash A$ ve $w \leq v$ ise $v \Vdash A$ olur.
 
 ::: proof
 $A$ üzerinde tümevarımla. Bir değişken için bu, $V$ üzerindeki koşuldur ve $\bot$ için gösterilecek bir şey yoktur. $\wedge$ ve $\vee$ durumları tümevarım hipotezinden çıkar. $w \Vdash A \to B$ ve $w \leq v$ ise, geçişkenlik gereğince her $u \geq v$ için $u \geq w$ de sağlanır. Bu yüzden $A$'yı zorlayan her $u \geq v$, $B$'yi de zorlar.
+:::
+
+::: lean lem:cuho-persistence
 :::
 
 ## Üçüncü hâlin olmazlığını çürüten bir model
@@ -53,6 +62,9 @@ $\Gamma \vdash_{\mathrm{i}} A$ ise her Kripke modelinde, $w \Vdash \Gamma$ olan 
 
 ::: proof
 $A$'nın, açık varsayımları $\Gamma$ içinde olan bir sezgici türetimi üzerinde tümevarımla, bütün $\Gamma$ ve $w$ için aynı anda. Bir varsayım $\Gamma$ içindedir, bu yüzden $w$ onu zorlar. $\wedge$ kuralları ve ${\vee}\mathrm{I}$, 2. ve 3. maddelerden çıkar. ${\to}\mathrm{E}$ için, 4. maddede $v = w$ alınırsa $w \Vdash B \to A$ ve $w \Vdash B$ koşulları $w \Vdash A$'yı verir. ${\to}\mathrm{I}$ için, sonuç $A = B \to C$ iken $C$'nin türetiminin açık varsayımları $\Gamma \cup \{B\}$ içindedir. $v \geq w$ ve $v \Vdash B$ olsun. Kalıcılık gereğince $v \Vdash \Gamma$ olur. Böylece $v$'deki tümevarım hipotezi $v \Vdash C$'yi verir, dolayısıyla $w \Vdash B \to C$ olur. ${\vee}\mathrm{E}$ için, $w \Vdash B \vee C$ koşulundan $w \Vdash B$ ya da $w \Vdash C$ çıkar. Karşılık gelen dalın türetimi için, $\Gamma \cup \{B\}$ ya da $\Gamma \cup \{C\}$ ile, tümevarım hipotezi $w \Vdash A$'yı verir. ${\bot}\mathrm{E}$ için öncül $w \Vdash \bot$ verirdi ve bu hiçbir zaman sağlanmaz, yani bu durum ortaya çıkmaz.
+:::
+
+::: lean prop:cuho-kripke-sound
 :::
 
 RAA kuralı Kripke modelleri için sağlam değildir: yukarıdaki model $w_0$'da $\neg\neg p$'yi zorlar ama $p$'yi zorlamaz. Yani ispat, olması gerektiği gibi, RAA'da bozulur.

@@ -1,7 +1,7 @@
 ---
 title: Dahlquist denklik teoremi
 source: content/C1-numerical-analysis/11-multistep-methods/05-lmm-equivalence.md
-source_hash: "9f262d2f"
+source_hash: "f709939b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir yöntem için artık iki koşulumuz var: yerel hatayı küçük tutan tutarl
 Şu koşul sağlanıyorsa @eq:lmm-method yöntemine [[convergent-method|yakınsak]] denir: $f$ fonksiyonu sürekli olan ve $y$'ye göre Lipschitz koşulunu sağlayan, $[t_0, T]$ üzerindeki her @eq:osm-ivp başlangıç değer problemi için ve
 $$ \max_{0 \le j < k} \lvert y(t_j) - y_j \rvert \to 0 \qquad (h \to 0) , $$
 koşulunu sağlayan bütün başlangıç değerleri için hesaplanan değerler, $h \to 0$ iken $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ koşulunu sağlar.
+:::
+
+::: lean def:lmm-convergent
 :::
 
 Sıradaki teorem **Dahlquist denklik teoremi**dir (Dahlquist's equivalence theorem) [@dahlquist1956]. İspatının planı @fig:lmm-equivalence içindeki resimdedir.

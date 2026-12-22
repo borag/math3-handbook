@@ -1,7 +1,7 @@
 ---
 title: Sınırlar ve dejenerelik
 source: content/D3-graph-theory/05-vertex-coloring/01-vcol-degeneracy.md
-source_hash: "8656e740"
+source_hash: "f1799e2c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return order, d
 
 $v$ için arama $n$ adım sürer, bu yüzden program $O(n^2 + m)$ zamanda çalışır. Köşeleri dereceye göre kovalara ayırmak $O(n + m)$ zaman verir.
 
-::: theorem thm:vcol-szekeres-wilf (Szekeres ve Wilf)
+::: theorem thm:vcol-szekeres-wilf (Szekeres ve Wilf) {lean="none: the smallest-last order is an algorithm, and its link to induced subgraphs is a long proof"}
 $G$'nin en az bir köşesi olsun ve $d$, @alg:vcol-smallest-last algoritmasının bir köşeyi seçtiği anda o köşenin sahip olduğu en büyük derece olsun. O zaman $d = \max_H \delta(H)$ olur; burada $H$, $G$'nin üretilmiş alt çizgeleri üzerinde değişir. Her köşenin sırada kendinden önce en çok $d$ komşusu vardır ve
 $$ \chi(G) \le \operatorname{col}(G) = 1 + \max_{H} \delta(H) . $$ {#eq:vcol-szekeres-wilf}
 :::
@@ -101,7 +101,7 @@ Bazı çizgeler için iyi bir sıra kromatik sayının kesin değerini verir. İ
 
 Zaman bakımından çakışan iki ders farklı salonlar ister, bu yüzden gereken en az salon sayısı aralık çizgesinin kromatik sayısıdır.
 
-::: proposition prop:vcol-interval (Aralık çizgeleri $\omega$ renk ister)
+::: proposition prop:vcol-interval (Aralık çizgeleri $\omega$ renk ister) {lean="none: Mathlib has no interval graphs and no greedy coloring in a given order"}
 Bir $G$ aralık çizgesinin aralıklarını sol uçlarına göre sıralayın. Bu sırayla yapılan açgözlü boyama $\omega(G)$ renk kullanır, dolayısıyla $\chi(G) = \omega(G)$.
 :::
 

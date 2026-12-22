@@ -1,7 +1,7 @@
 ---
 title: Minimax yaklaşımı
 source: content/C1-numerical-analysis/04-best-approximation/04-bap-minimax.md
-source_hash: "0fb690c9"
+source_hash: "38669068"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:bap-minimax (Minimax yaklaşımı)
 $f \in C[a, b]$ ve $n \ge 0$ olsun. $\lVert f - p^* \rVert_\infty = E_n(f)$ koşulunu sağlayan bir $p^* \in \mathcal{P}_n$ polinomuna, $f$ için $n$. dereceden bir **minimax yaklaşımı** (minimax approximation) denir. Ad, $E_n(f) = \min_{p} \max_{x} \lvert f(x) - p(x) \rvert$ eşitliğinden gelir.
+:::
+
+::: lean def:bap-minimax
 :::
 
 @thm:bap-existence gereğince bir minimax yaklaşımı vardır. $a \le x_1 < x_2 < \dots < x_m \le b$ noktaları ve bir $\sigma = \pm 1$ işareti için şu eşitlikler sağlanıyorsa, $e = f - p$ hatasının $m$ noktada eşit salınım yaptığını söyleriz:

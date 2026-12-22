@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler ve ortogonal polinomlar
 source: content/C1-numerical-analysis/04-best-approximation/02-bap-least-squares.md
-source_hash: "5c0e6eb7"
+source_hash: "0066af3e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu matrisin ünlü bir adı vardır.
 
 ::: definition def:bap-hilbert (Hilbert matrisi)
 $n$ mertebeli **Hilbert matrisi** (Hilbert matrix), elemanları $(H_n)_{ij} = 1/(i + j + 1)$, $i, j = 0, \dots, n - 1$ olan $n \times n$ boyutlu $H_n$ matrisidir. Bu matris, tek terimlilerin $[0, 1]$ üzerindeki Gram matrisidir: $\int_0^1 x^{i} x^{j} \, dx$.
+:::
+
+::: lean def:bap-hilbert
 :::
 
 $c \ne 0$ için $c^{\mathsf T} H_n c = \int_0^1 p(x)^2 \, dx > 0$ olduğundan $H_n$ simetrik ve pozitif tanımlıdır. Ama koşul sayısı, @fig:bap-hilbert içindeki resimde görüldüğü gibi, hızla büyür. $n = 12$ için $10^{16}$'yı aşar. Bu yüzden 11. dereceden normal denklemler çift duyarlıkta bütün basamakları kaybedebilir. Nedeni, $x^{10}$ ve $x^{11}$ vektörlerinin 2-normunda neredeyse paralel olmasıdır: aralarındaki açı yaklaşık $0.045$ radyandır, yani 3 dereceden küçüktür.
@@ -29,6 +32,9 @@ $$ \langle f, g \rangle = \int_a^b f(x) g(x) w(x) \, dx . $$ {#eq:bap-weighted}
 
 ::: definition def:bap-orthogonal-polynomials (Ortogonal polinomlar)
 $\deg p_k = k$ olan ve $j \ne k$ için $\langle p_j, p_k \rangle = 0$ sağlayan $p_0, p_1, p_2, \dots$ polinom dizisine $w$ ağırlığı için **ortogonal polinomlar** (orthogonal polynomials) dizisi denir. Her $p_k$'nin baş katsayısı 1 ise dizi moniktir.
+:::
+
+::: lean def:bap-orthogonal-polynomials
 :::
 
 $1, x, x^2, \dots$ üzerine uygulanan [[gram-schmidt|Gram-Schmidt yöntemi]] (@thm:gram-schmidt) böyle bir dizi verir. Dizi, her $p_k$'de bir çarpan farkıyla tektir: $\mathcal{P}_{k - 1}$ ile ortogonal olan en çok $k$ dereceli polinomlar 1 boyutlu bir uzay oluşturur. $p_0, \dots, p_n$, $\mathcal{P}_n$ uzayının ortogonal tabanı olduğundan, ağırlıklı 2-normunda $n$. dereceden en iyi yaklaşım şudur:

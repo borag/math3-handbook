@@ -1,7 +1,7 @@
 ---
 title: Köklü ağaçlar ve ikili ağaçlar
 source: content/D1-discrete-mathematics/11-trees/05-rooted-trees.md
-source_hash: "ef49aa82"
+source_hash: "d5abd6b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 10'daki arama ağaçlarının bir başlangıç köşesi vardır ve diğe
 
 ::: definition def:rooted-tree (Köklü ağaç)
 Kök adı verilen bir $r$ köşesi seçilmiş bir $T$ ağacına **köklü ağaç** (rooted tree) denir. $v \ne r$ olan bir köşe için $v$'nin [ebeveyn]{.idx}i, $v$'den $r$'ye giden yolda $v$'den sonra gelen köşedir ve $v$, ebeveyninin bir [çocuk]{.idx} köşesidir.
+:::
+
+::: lean def:rooted-tree
 :::
 
 Kökten başka her köşenin tek bir ebeveyni vardır, kökün ise yoktur. $v$'nin [derinliği]{.idx}, $v$'den $r$'ye giden yolun uzunluğudur ve ağacın [yüksekliği]{.idx} en büyük derinliktir. $v$'den $r$'ye giden yoldaki köşeler $v$'nin [ata]{.idx}larıdır ve $v$ bunların her birinin [torun]{.idx}udur. Her $v$ köşesi, torunlarından oluşan alt ağacın köküdür. Köklü bir ağaçta çocuğu olmayan köşeye çoğu zaman yaprak denir. Bu, @def:leaf tanımından yalnızca kökte ayrılır: derecesi 1 olan bir kökün bir çocuğu vardır.
@@ -45,6 +48,9 @@ Yüksekliği $h$ olan bir ikili ağacın en çok $2^{h+1} - 1$ köşesi vardır.
 
 ::: proof
 Her köşenin en çok iki çocuğu olduğu için $d$ derinliğinde en çok $2^d$ köşe vardır. Bu yüzden en çok $1 + 2 + \dots + 2^h = 2^{h+1} - 1$ köşe vardır.
+:::
+
+::: lean prop:tree-binary-height
 :::
 
 Bu sınır arama ağaçlarının hızının ardındadır: $n$ anahtarı saklayan bir ikili ağacın yüksekliği $\log_2 n$'ye yakın olabilir ve bir arama kökten başlayan tek bir yolu izler. Aynı sınır, sıralama için de bir alt sınırın ardındadır. Her adımda iki anahtarı karşılaştıran bir sıralama yöntemi, yaprakları $n!$ olası sıralama olan bir ikili ağacı izler. Bu yüzden olası sıralamalardan biri en az $\log_2 n!$ karşılaştırma gerektirir ve bu sayı yaklaşık $n \log_2 n$'dir.

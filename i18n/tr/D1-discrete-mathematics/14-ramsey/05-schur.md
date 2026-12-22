@@ -1,7 +1,7 @@
 ---
 title: Schur teoremi
 source: content/D1-discrete-mathematics/14-ramsey/05-schur.md
-source_hash: "d3a967ed"
+source_hash: "072a493d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ramsey teorisi yalnızca çizgelerle ilgili değildir. 1916'da I. Schur, $x^m + 
 
 ::: definition def:sum-free (Toplamsız küme)
 Pozitif tam sayılardan oluşan bir $A$ kümesinde $x + y \in A$ olacak biçimde hiçbir $x, y \in A$ yoksa $A$ kümesine **toplamsız küme** (sum-free set) denir. Burada $x = y$ olabilir: toplamsız bir küme hiçbir zaman hem $x$'i hem de $2x$'i içermez.
+:::
+
+::: lean def:sum-free
 :::
 
 Tek sayılar toplamsız bir küme oluşturur, çünkü iki tek sayının toplamı çifttir. $\{n + 1, \dots, 2n\}$ kümesi toplamsızdır, çünkü elemanlarından ikisinin toplamı en az $2n + 2$'dir. $\{1, 2, 3\}$ kümesi toplamsız değildir, çünkü $1 + 2 = 3$. $\{2, 4\}$ kümesi de toplamsız değildir, çünkü $2 + 2 = 4$.

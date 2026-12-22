@@ -1,7 +1,7 @@
 ---
 title: Alterne permütasyonlar
 source: content/D2-combinatorics/08-labelled-structures/06-lbl-alternating.md
-source_hash: "9cd1c0a6"
+source_hash: "b336bdf3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $[5]$ kümesinin 16 alterne permütasyonu; her biri $(i, w_i)$ noktalarından ge
 
 ## En büyük etiketten ayırma
 
-::: lemma lem:lbl-zigzag-recurrence (Zikzak indirgeme bağıntısı)
+::: lemma lem:lbl-zigzag-recurrence (Zikzak indirgeme bağıntısı) {lean="none: needs a bijection on alternating permutations, long"}
 $n \ge 1$ için şu eşitlik vardır:
 $$ 2 E_{n+1} = \sum_{k=0}^{n} \binom{n}{k} E_k \, E_{n-k} . $$ {#eq:lbl-zigzag-recurrence}
 :::
@@ -50,7 +50,7 @@ Kosinüs ve sinüsün formal serilerini,
 $$ \cos x = \sum_{m \ge 0} (-1)^m \frac{x^{2m}}{(2m)!} , \qquad \sin x = \sum_{m \ge 0} (-1)^m \frac{x^{2m+1}}{(2m+1)!} , $$
 ve $\cos x$ serisinin sabit terimi 1 olduğu için var olan $\sec x = 1/\cos x$ ile $\tan x = \sin x/\cos x$ serilerini kullanırız. Terim terim türev alınırsa $(\sin x)' = \cos x$ ve $(\cos x)' = -\sin x$. Böylece $(\cos^2 x + \sin^2 x)' = 0$ ve türevi 0 olan bir seri sabit terimine eşit olduğu için $\cos^2 x + \sin^2 x = 1$. N1'de bu seriler aynı adlı fonksiyonlardır.
 
-::: theorem thm:lbl-andre (André teoremi)
+::: theorem thm:lbl-andre (André teoremi) {lean="none: rests on the zigzag recurrence and the series of `sec` and `tan`"}
 Euler zikzak sayılarının üstel üreteç fonksiyonu şudur:
 $$ \sum_{n \ge 0} E_n \frac{x^n}{n!} = \sec x + \tan x . $$ {#eq:lbl-andre}
 Yani $E_{2m}$, $\sec x$ içindeki $x^{2m}$ teriminin katsayısının $(2m)!$ katıdır ve $E_{2m+1}$, $\tan x$ içindeki $x^{2m+1}$ teriminin katsayısının $(2m+1)!$ katıdır.
@@ -72,7 +72,7 @@ $E_{2m}$ sayıları $1, 1, 5, 61, 1385$ [sekant sayıları]{.idx}, $E_{2m+1}$ sa
 
 Seri bir bölme gerektirir. Bir toplama üçgeni aynı sayıları verir ve $E_n$'yi ilk elemana göre ayırır.
 
-::: proposition prop:lbl-boustrophedon (Boustrophedon)
+::: proposition prop:lbl-boustrophedon (Boustrophedon) {lean="none: a long bijection"}
 $0 \le k \le n$ için $T(n, k)$, $[n + 1]$ kümesinin ilk elemanı $k + 1$ olan aşağı-yukarı permütasyonlarının sayısı olsun. O zaman $T(0, 0) = 1$, $n \ge 1$ için $T(n, 0) = 0$ ve şu eşitlik vardır:
 $$ T(n, k) = T(n, k - 1) + T(n - 1, n - k) \qquad (1 \le k \le n) . $$ {#eq:lbl-boustrophedon}
 Ayrıca $T(n, n) = E_n$ ve $\sum_{k} T(n, k) = E_{n+1}$.

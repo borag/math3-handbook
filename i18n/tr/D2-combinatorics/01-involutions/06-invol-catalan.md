@@ -1,7 +1,7 @@
 ---
 title: Catalan nesneleri ve devir lemması
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "7de2f2d8"
+source_hash: "e4b35c41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Beş ayrıtlı bir düzlem ağacı ve konturu $UUDUDDUUDD$. Her ayrıtın üzeri
 
 Catalan formülünün üçüncü ispatı, kelimeleri döndürmelerine göre sayar. $x = (x_1, \dots, x_N)$ tam sayılardan oluşan bir dizi olsun; bu sayılara adım diyoruz. Dizinin [kısmi toplam]{.idx}ları, $s_0 = 0$ olmak üzere $s_j = x_1 + \dots + x_j$ sayılarıdır. $0 \le r < N$ için $x$'in $r$ kadar [döndürme]{.idx}si $(x_{r+1}, \dots, x_N, x_1, \dots, x_r)$ dizisidir. Bir döndürmenin bütün $s_1, \dots, s_N$ kısmi toplamları pozitifse ona iyi diyelim. İyi döndürmeleri sayan sonuca **devir lemması** (cycle lemma) denir.
 
-::: theorem thm:invol-cycle-lemma (Devir lemması)
+::: theorem thm:invol-cycle-lemma (Devir lemması) {lean="none: a long combinatorial proof on rotations"}
 $x_1, \dots, x_N$ tam sayılar olsun. Her $i$ için $x_i \le 1$ ve $k = x_1 + \dots + x_N \ge 1$ olsun. O zaman $x$'in $N$ döndürmesinden tam $k$ tanesi iyidir.
 :::
 
@@ -152,7 +152,7 @@ $W$, $n + 1$ tane $U = +1$ ve $n$ tane $D = -1$ harfi içeren kelimelerin kümes
 
 $a$ tane $+1$ ve $b$ tane $-1$ harfiyle yapılan aynı sayım, D1'deki [[ballot-problem|oy sayımı teoremi]]ni yeniden verir.
 
-::: corollary cor:invol-ballot (Devir lemmasıyla oy sayımı teoremi)
+::: corollary cor:invol-ballot (Devir lemmasıyla oy sayımı teoremi) {lean="none: rests on the cycle lemma"}
 $a > b \ge 0$ olsun. $a$ tane $+1$ ve $b$ tane $-1$ harfi içeren $\binom{a+b}{a}$ kelimeden tam olarak $\frac{a - b}{a + b}\binom{a+b}{a}$ tanesinin bütün kısmi toplamları pozitiftir.
 :::
 

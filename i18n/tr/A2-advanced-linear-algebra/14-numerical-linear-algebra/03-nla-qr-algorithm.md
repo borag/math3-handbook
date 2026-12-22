@@ -1,7 +1,7 @@
 ---
 title: QR algoritması
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/03-nla-qr-algorithm.md
-source_hash: "96c97590"
+source_hash: "9732349a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ A1'deki kuvvet yöntemi (@alg:power-method) yalnızca bir özdeğeri, mutlak de�
 
 ::: definition def:nla-hessenberg (Hessenberg matrisi)
 Kare bir $H$ matrisinde $i > j + 1$ olduğunda her zaman $h_{ij} = 0$ ise $H$'ye üst **Hessenberg matrisi** (Hessenberg matrix) denir. Buna ek olarak her $j$ için $h_{j + 1, j} \neq 0$ ise $H$'ye indirgenmemiş denir.
+:::
+
+::: lean def:nla-hessenberg
 :::
 
 Yani alt köşegenin altındaki bütün elemanlar 0'dır. Üçgen bir matris daha da iyi olurdu, ama rasyonel işlemlerden ve karekök almaktan oluşan sonlu bir süreç genel olarak ona ulaşamaz, çünkü ulaşsaydı eşlik matrisi aracılığıyla her polinomun köklerini verirdi. Hessenberg biçimi, sonlu bir sürecin verebileceği en iyi biçimdir.

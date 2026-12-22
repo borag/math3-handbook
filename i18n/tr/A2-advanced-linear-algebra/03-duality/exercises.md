@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/03-duality/exercises.md
-source_hash: "e96ff8e7"
+source_hash: "a5f87875"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Lean ve Mathlib'de `Module.Dual K V` dual uzaydır ve `b.dualBasis`, bir `b` tab
 1. Sonlu bir tür ile indislenmiş bir `b` tabanı için `b.dualBasis i (b j)`, `j = i` ise `1`, aksi hâlde `0` olur.
 2. `f.dualMap ψ v = ψ (f v)`.
 3. `V` sonlu boyutluysa `finrank K U + finrank K U.dualAnnihilator = finrank K V` olur.
+:::
+
+::: lean exr:dual-lean
 :::
 
 ::: exercise exr:dual-annihilator-basis-proof {level=3}

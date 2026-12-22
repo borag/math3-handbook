@@ -1,7 +1,7 @@
 ---
 title: Rasyonel ve meromorf fonksiyonlar
 source: content/D2-combinatorics/11-coefficient-asymptotics/03-acf-poles.md
-source_hash: "8766ae3d"
+source_hash: "ba468b33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ En sade biçimde yazılmış bir $P/Q$ rasyonel fonksiyonu için tekillikler $Q$
 
 ## Rasyonel fonksiyonlar
 
-::: theorem thm:acf-rational-asymptotics (Rasyonel fonksiyonlar)
+::: theorem thm:acf-rational-asymptotics (Rasyonel fonksiyonlar) {lean="none: needs partial fractions over `ℂ`"}
 $A(x) = P(x)/Q(x)$ olsun. $P$ ve $Q$'nun ortak kökü olmasın ve $Q(0) \ne 0$ olsun. $\rho$, $Q$'nun mutlak değeri en küçük olan ve katlılığı $m$ olan bir kökü olsun. $Q$'nun mutlak değeri $\lvert \rho \rvert$ olan diğer her kökünün katlılığının $m$'den küçük olduğunu varsayın. $Q(x) = (1 - x/\rho)^m Q_1(x)$ yazın. O zaman şu eşitlik geçerlidir:
 $$ a_n = \frac{P(\rho)}{Q_1(\rho) \, (m - 1)!} \, n^{m-1} \rho^{-n} \bigl( 1 + O(1/n) \bigr) . $$ {#eq:acf-rational}
 Basit bir kök için, yani $m = 1$ iken, sabit $P(\rho)/Q_1(\rho) = -P(\rho)/\bigl(\rho \, Q'(\rho)\bigr)$ olur.
@@ -45,7 +45,7 @@ Sağ panelde payda $x^2$ cinsinden bir polinomdur. Bu, @eq:tfm-domino-3n içinde
 
 Bir fonksiyon bir disk üzerinde, $f$ analitik ve $f(\zeta) \ne 0$ olmak üzere $f(z)/(z - \zeta)^m$ biçiminde olduğu ayrık noktalar dışında analitikse, bu disk üzerinde [meromorf]{.idx} bir fonksiyondur. Böyle bir nokta $m$ mertebeli bir kutuptur. Analitik fonksiyonların oranları meromorftur ve kutupları paydanın sıfırlarındadır. Sıradaki teorem tek bir basit kutbu ele alır. İspat, yarıçapla ilgili Bağlantı kısmında verilen iki olguyu kullanır.
 
-::: theorem thm:acf-meromorphic (Tek bir basit kutup)
+::: theorem thm:acf-meromorphic (Tek bir basit kutup) {lean="none: needs Cauchy estimates for the remainder; long"}
 $A(z)$, $\lvert z \rvert < R'$ diskinde, $0 < \lvert \rho \rvert < R'$ olan tek bir $\rho$ noktası dışında analitik olsun ve $z \to \rho$ iken $(1 - z/\rho) A(z)$ ifadesi bir $c \ne 0$ sayısına yakınsasın. O zaman $\lvert \rho \rvert < r < R'$ olan her $r$ için şu eşitlik geçerlidir:
 $$ a_n = c \, \rho^{-n} + O(r^{-n}) . $$ {#eq:acf-meromorphic}
 :::
@@ -56,7 +56,7 @@ $B(z) = A(z) - c/(1 - z/\rho)$ fonksiyonu, belki $\rho$ dışında, $\lvert z \r
 
 Hata terimi, ana terimden üstel olarak daha küçüktür. Sıradaki kutup $R'$ değerini ve onunla birlikte hatanın büyüklüğünü belirler. Teorem, yol üzerindeki birkaç kutba da genelleşir: $m$ mertebeli her kutup @eq:acf-rational gibi bir terim ekler ve hata bir sonraki tekillikten gelir.
 
-::: proposition prop:acf-surjections (Sıralı küme bölüntüleri)
+::: proposition prop:acf-surjections (Sıralı küme bölüntüleri) {lean="none: rests on thm:acf-meromorphic"}
 $r < \lvert \log 2 + 2\pi i \rvert \approx 6.3213$ olan her $r$ için, $[n]$ kümesinin sıralı küme bölüntülerinin sayısı olan $a_n$ değerleri şu eşitliği sağlar:
 $$ \frac{a_n}{n!} = \frac{1}{2 (\log 2)^{n+1}} + O(r^{-n}) $$
 Yani $a_n \sim n! / \bigl( 2 (\log 2)^{n+1} \bigr)$ olur.

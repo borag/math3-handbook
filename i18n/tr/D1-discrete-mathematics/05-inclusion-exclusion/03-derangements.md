@@ -1,7 +1,7 @@
 ---
 title: Düzensiz sıralamalar
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/03-derangements.md
-source_hash: "2debd181"
+source_hash: "8f5ad0cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Konukları ve şapkalarını $1, \dots, n$ diye numaralandırın. Şapkaların g
 
 ::: definition def:derangement (Düzensiz sıralama)
 $\sigma$, sonlu bir $A$ kümesinin bir permütasyonu olsun. $\sigma$'nın bir sabit noktası, $\sigma(a) = a$ olan bir $a \in A$ elemanıdır. $A$'nın sabit noktası olmayan bir permütasyonuna $A$'nın bir **düzensiz sıralama**sı (derangement) denir. $[n]$'nin düzensiz sıralamalarının sayısını $D_n$ ile yazarız.
+:::
+
+::: lean def:derangement
 :::
 
 $n \ge 1$ iken $[n]$'nin birim permütasyonu bir düzensiz sıralama değildir, çünkü her eleman bir sabit noktadır. $[4]$'ün $\sigma(1), \sigma(2), \sigma(3), \sigma(4) = 2, 1, 4, 3$ olan $\sigma$ permütasyonu, ki onu Bölüm 2'deki gibi 2143 kelimesi olarak yazarız, bir düzensiz sıralamadır. 2134 kelimesi düzensiz sıralama değildir, çünkü $\sigma(3) = 3$ olur. $\varnothing$ kümesinin tek permütasyonu boş fonksiyondur ve onun sabit noktası yoktur, bu yüzden $D_0 = 1$ olur. Ayrıca $D_1 = 0$, $D_2 = 1$ (21 kelimesi) ve $D_3 = 2$ (231 ve 312 kelimeleri) olur. $[4]$'ün düzensiz sıralamaları @fig:ie-hats içindeki resimde listelenmiştir.
@@ -53,6 +56,9 @@ $n \ge 1$ için $D_n = n D_{n-1} + (-1)^n$.
 @eq:ie-derangements gereğince $D_n$, $k = 0, \dots, n$ için $(-1)^k n!/k!$ terimlerinin toplamıdır. $k \le n - 1$ olan terimler, $D_{n-1}$'in terimlerinin $n$ katıdır, çünkü $n!/k! = n \cdot (n-1)!/k!$ olur. Son terim $(-1)^n n!/n! = (-1)^n$ olur.
 :::
 
+::: lean prop:ie-derangement-step
+:::
+
 Böylece $D_5 = 5 \cdot 9 - 1 = 44$ ve $D_6 = 6 \cdot 44 + 1 = 265$ olur. @exr:ie-derangement-recurrence alıştırması ikinci bir indirgeme bağıntısını formülü kullanmadan, sayarak ispatlar; Bölüm 7 de formülü bir üreteç fonksiyonla yeniden bulur.
 
 ::: example ex:ie-fixed-points (Tam $k$ sabit nokta)
@@ -85,6 +91,9 @@ ve $D_n$, $n!/e$ değerine en yakın tam sayıdır.
 
 ::: proof
 $\sum_k (-1)^k / k!$ serisi, $1/k!$ terimleri azalarak 0'a yakınsayan bir [[alternating-series|alterne seridir]]. Alterne seri testi (N1, @thm:alternating-series-test) gereğince serinin $1/e$ toplamı ile $k = n$'ye kadarki kısmi toplam arasındaki uzaklık en çok bir sonraki terim, yani $1/(n+1)!$ olur. $n!$ ile çarpın: $\lvert D_n - n!/e \rvert \le 1/(n+1)$ olur ve bu, $n \ge 2$ için $1/2$'den küçüktür. $n = 1$ için $D_1 = 0$ ve $1/e < 1/2$ olur. Yani $D_n$ dışındaki hiçbir tam sayı $n!/e$'ye bu kadar yakın değildir.
+:::
+
+::: lean prop:ie-derangement-limit
 :::
 
 Oranın ne kadar hızlı yerine oturduğunu @fig:ie-ratio içindeki resim gösterir. Daha 6 konukta hiç kimsenin kendi şapkasını almama olasılığı $265/720 = 0.3681$ olur, yüz konukta ise bu olasılık $1/e$ ile yüzden çok ondalık basamağa kadar aynıdır. Yanıtın konuk sayısına neredeyse hiç bağlı olmaması, bununla ilk kez karşılaşan çoğu kişiyi şaşırtır.

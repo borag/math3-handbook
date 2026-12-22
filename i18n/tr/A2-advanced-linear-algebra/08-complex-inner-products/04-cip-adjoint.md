@@ -1,7 +1,7 @@
 ---
 title: Eşlenik operatör
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/04-cip-adjoint.md
-source_hash: "af83c38a"
+source_hash: "5063e423"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,8 +24,14 @@ $$ \langle T^*(w_1 + cw_2), v \rangle = \langle w_1 + cw_2, Tv \rangle = \langle
 Birinci yuvadan gelen iki eşlenik birbirini götürür. Böylece $T^*(w_1 + cw_2) = T^*w_1 + cT^*w_2$ olur.
 :::
 
+::: lean thm:cip-adjoint-exists
+:::
+
 ::: definition def:cip-adjoint (Eşlenik operatör)
 @thm:cip-adjoint-exists içindeki $T^*$ dönüşümüne $T$'nin **eşlenik operatör**ü (adjoint) denir.
+:::
+
+::: lean def:cip-adjoint
 :::
 
 @eq:cip-adjoint eşitliğinin eşleniği, yuvaları yer değiştirmiş aynı kuralı verir: $\langle v, T^*w \rangle = \langle Tv, w \rangle$.

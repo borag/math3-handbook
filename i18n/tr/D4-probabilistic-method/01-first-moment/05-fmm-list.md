@@ -1,7 +1,7 @@
 ---
 title: "Renklerin rastgele ayrılması"
 source: content/D4-probabilistic-method/01-first-moment/05-fmm-list.md
-source_hash: "a979518f"
+source_hash: "9d3363db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir [[list-coloring|liste boyamasında]] her $v$ köşesinin izin verilen renkle
 
 $K_{n,n}$'de her sol köşe her sağ köşeye komşudur. Bu yüzden bir boyama ancak ve ancak hiçbir renk iki tarafta birden kullanılmıyorsa uygundur. Bu, önce hangi renklerin sola, hangilerinin sağa gidebileceğine karar vermeyi düşündürür.
 
-::: theorem thm:fmm-list-knn (Erdős, Rubin ve Taylor)
+::: theorem thm:fmm-list-knn (Erdős, Rubin ve Taylor) {lean="none: list colorings are not in Mathlib, and the proof needs a random split of the colors"}
 $k \ge 1$ ve $n < 2^{k-1}$ olsun. O zaman $K_{n,n}$ [[k-choosable-graph|k-seçilebilirdir]]. Dolayısıyla her $n \ge 1$ için $\operatorname{ch}(K_{n,n}) \le \log_2 n + 2$.
 :::
 
@@ -38,7 +38,7 @@ $\{0, \dots, 5\}$'ten 3 renkli listelerle $K_{4,4}$ için renklerin rastgele bir
 
 B özelliği olmayan bir hiperçizge, her ayırmayı yenen listeler verir.
 
-::: proposition prop:fmm-list-lower (Bir hiperçizgeden listeler)
+::: proposition prop:fmm-list-lower (Bir hiperçizgeden listeler) {lean="none: needs list colorings, which are not in Mathlib"}
 $H$, $m$ ayrıtlı ve B özelliği olmayan $k$-düzgün bir hiperçizge olsun. O zaman $K_{m,m}$ $k$-seçilebilir değildir. Dolayısıyla her $n \ge m(k)$ için $\operatorname{ch}(K_{n,n}) > k$.
 :::
 

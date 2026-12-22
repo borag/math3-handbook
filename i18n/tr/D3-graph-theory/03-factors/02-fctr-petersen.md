@@ -1,7 +1,7 @@
 ---
 title: Petersen teoremine yeniden bakış
 source: content/D3-graph-theory/03-factors/02-fctr-petersen.md
-source_hash: "10f3acc0"
+source_hash: "73e31698"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1'de Petersen teoremi ispatlandı: köprüsü olmayan kübik bir çizgenin bir 
 
 Bölüm 1'deki gibi, bir $X$ köşe kümesi için $[X, \overline{X}]$, tek bir ucu $X$ içinde olan ayrıtların kümesidir.
 
-::: theorem thm:fctr-regular-edge-connected (Plesník)
+::: theorem thm:fctr-regular-edge-connected (Plesník) {lean="none: needs Tutte's theorem with a count of the edges from odd components; the proof is long"}
 $r \ge 2$ olsun ve $G$, köşe sayısı çift olan, $r$-düzenli ve $(r - 1)$-ayrıt-bağlantılı bir çizge olsun. O zaman en çok $r - 1$ ayrıttan oluşan her $F$ kümesi için $G - F$ çizgesinin bir mükemmel eşlemesi vardır.
 :::
 
@@ -32,7 +32,7 @@ Bu, $q \le \lvert S \rvert + 2 - 2/r < \lvert S \rvert + 2$ verir. $G - F$ çizg
 
 $r = 3$ için teorem şunu söyler: köprüsü olmayan kübik bir çizgeden herhangi iki ayrıt çıkarıldıktan sonra da bir mükemmel eşleme kalır. Bu sonuç Schönberger'e aittir.
 
-::: theorem thm:fctr-schonberger (Schönberger)
+::: theorem thm:fctr-schonberger (Schönberger) {lean="none: a long proof on cubic graphs without bridges"}
 $G$ köprüsü olmayan kübik bir çizge olsun ve $e$ ile $f$, $G$'nin iki ayrıtı olsun. O zaman $G$'nin ne $e$'yi ne de $f$'yi içeren bir mükemmel eşlemesi vardır.
 :::
 
@@ -42,7 +42,7 @@ Kübik bir çizgede $3n = 2m$ olur, yani $n$ çifttir ve aynısı her bileşen i
 
 En çok iki ayrıt isteyebiliriz: $K_4$'ün bir mükemmel eşlemesi her üçgenle kesişir (@exr:fctr-small). Teorem ayrıca verilen herhangi bir ayrıttan geçen bir mükemmel eşleme de sağlar. Bu, @exr:gmat-edge-through alıştırmasını yanıtlar.
 
-::: theorem thm:fctr-every-edge (Her ayrıt bir mükemmel eşlemede)
+::: theorem thm:fctr-every-edge (Her ayrıt bir mükemmel eşlemede) {lean="none: rests on thm:fctr-schonberger"}
 Köprüsü olmayan kübik bir çizgede her ayrıt bir mükemmel eşlemede bulunur.
 :::
 
@@ -62,7 +62,7 @@ $M$, kübik bir $G$ çizgesinin bir mükemmel eşlemesiyse $G - M$ 2-düzenlidir
 
 Bir köprü ters sonucu verir: kendini her mükemmel eşlemeye zorla sokar.
 
-::: proposition prop:fctr-bridge-no-matching (Kübik çizgelerde köprüler)
+::: proposition prop:fctr-bridge-no-matching (Kübik çizgelerde köprüler) {lean="none: needs the parity of the two sides of a bridge in a cubic graph; the proof is long"}
 $G$, bir $e$ köprüsü olan kübik bir çizge olsun. O zaman $G$'nin her mükemmel eşlemesi $e$'yi içerir. Bu yüzden $G$'nin 1-faktörizasyonu yoktur.
 :::
 

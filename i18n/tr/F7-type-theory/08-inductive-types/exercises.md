@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/08-inductive-types/exercises.md
-source_hash: "e5b81fd1"
+source_hash: "f81b12b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $A = \mathrm{Bool}$, $B\,\mathrm{false} = \mathrm{Empty}$ ve $B\,\mathrm{true} =
 
 ::: exercise exr:indt-lean-wtype {level=2 lean=true}
 @sec:indt-w-types içindeki `WTree α` ikili ağaçları için, düğüm sayısını veren `WTree.size : WTree α → Nat` fonksiyonunu `WType.elim` ile tanımlayın. `WTree.size (WTree.node l a r) = WTree.size l + WTree.size r + 1` eşitliğini `rfl` ile ispatlayın ve @fig:indt-w-tree içindeki ağacın boyutunu hesaplayın. Sonra `#check @WType.equivSigma` çıktısını okuyun ve tersinin `⟨a, f⟩` elemanını `WType.mk a f` elemanına gönderdiğini ispatlayın.
+:::
+
+::: lean exr:indt-lean-wtype
 :::
 
 ::: exercise exr:indt-family-rec-type {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Düzlem çizgelerine yeniden bakış
 source: content/D3-graph-theory/12-kuratowski/01-kur-plane-graphs.md
-source_hash: "3867c99c"
+source_hash: "fa6b4de6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1, ayrıtları çokgensel yaylar olan çizgeler çizmişti (@def:plane-graph) v
 
 Bu bölümün ispatları Jordan eğri teoremini (@thm:col-jordan) ve çizimlerle ilgili üç bilgiyi daha kullanır. Bunları ispatsız veriyoruz, çünkü ispatları uzundur; bkz. [@diestel2017, Bölüm 4].
 
-::: theorem thm:kur-plane-facts (Çizimlerle ilgili bilgiler)
+::: theorem thm:kur-plane-facts (Çizimlerle ilgili bilgiler) {lean="none: needs the topology of plane drawings, such as the Jordan curve theorem, which Mathlib does not have"}
 $G$ bir düzlem çizgesi olsun.
 
 1. $G$'nin bir döngü üzerinde bulunan bir ayrıtının iki yanında iki farklı yüz vardır. Bir köprünün iki yanında aynı yüz vardır.
@@ -22,7 +22,7 @@ $G$ bir düzlem çizgesi olsun.
 
 Bu bilgilerden 1. madde D1'de vardır. 2. madde Jordan eğri teoreminden çıkar. 3. madde için düzlemi bir küreye şöyle yerleştirin: düzlemin her noktası, kürenin kuzey kutbu dışındaki bir noktaya gitsin. Küreyi, $F$'nin bir noktası kuzey kutbunda olana kadar döndürün ve küreyi yeniden düzleme yerleştirin. $F$ yüzü artık orijinden uzak bütün noktaları içerir, yani dış yüzdür. Bu dönüşümde doğrular çembere dönüşür, bu yüzden ayrıtlar artık çember yaylarından oluşur ve her bir yayı ona yakın çokgensel bir yayla değiştiririz.
 
-::: proposition prop:kur-face-cycles (2-bağlantılı çizgelerin yüzleri)
+::: proposition prop:kur-face-cycles (2-bağlantılı çizgelerin yüzleri) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 2-bağlantılı bir düzlem çizgesinde her yüzün sınırı bir döngüdür.
 :::
 
@@ -34,7 +34,7 @@ Bu bilgilerden 1. madde D1'de vardır. 2. madde Jordan eğri teoreminden çıkar
 
 Bir haritadaki ülkeleri, sınır paylaşan ülkeler farklı renkte olacak biçimde boyayın. Bu, bir düzlem çizgesinin yüzlerinin boyanmasıdır ve duale geçtiğimizde köşelerin boyanmasına dönüşür. Duallerde ilmekler ve çoklu ayrıtlar olabilir, bu yüzden birer [[multigraph|çoklu çizge]]dir.
 
-::: definition def:kur-dual (Dual çizge)
+::: definition def:kur-dual (Dual çizge) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 $G$ bağlantılı bir düzlem çizgesi olsun. Onun **dual çizge**si (dual graph) $G^{*}$, $G$'nin her $f$ yüzünde bir $f^{*}$ köşesi bulunan düzlem çoklu çizgesidir. $G$'nin her $e$ ayrıtı için, $e$'nin iki yanındaki iki yüzün köşelerini birleştiren bir $e^{*}$ ayrıtı vardır. $e^{*}$ ayrıtının yayı, $e$'nin yayını bir kez keser ve $G$ çiziminin başka hiçbir parçasıyla kesişmez.
 :::
 
@@ -44,7 +44,7 @@ $e$ bir köprüyse, 1. madde gereğince $e$'nin iki yanı da aynı yüzdedir ve 
 5 köşeli, 6 ayrıtlı ve 3 yüzlü bir $G$ düzlem çizgesi (noktalar, düz ayrıtlar) ve duali $G^{*}$ (halkalar, kesikli ayrıtlar). $G$'nin derecesi 1 olan köşedeki köprüsü, $G^{*}$'ın bir ilmeğini verir. Dış yüz iki üçgenin her biriyle iki ayrıt paylaşır, bu yüzden $G^{*}$'da dış köşeden diğer her köşeye iki ayrıt gider.
 :::
 
-::: proposition prop:kur-dual-faces (Dual için sayılar)
+::: proposition prop:kur-dual-faces (Dual için sayılar) {lean="none: needs the faces of plane drawings and Euler's formula"}
 $G$, $n$ köşeli, $m$ ayrıtlı ve $f$ yüzlü bağlantılı bir düzlem çizgesi olsun. O zaman $G^{*}$ bağlantılıdır ve $f$ köşesi, $m$ ayrıtı ve $n$ yüzü vardır. $G^{*}$ içinde $f^{*}$'ın derecesi, $f$ yüzünün uzunluğudur.
 :::
 
@@ -58,13 +58,13 @@ Gerçekte $G^{*}$'ın her yüzü $G$'nin tek bir köşesini içerir ve $(G^{*})^
 
 Çok ayrıtlı bir düzlem çizgesinin yüzleri kısadır. Uç durumda yalnızca üçgenler vardır.
 
-::: definition def:kur-triangulation (Düzlem üçgenlemesi)
+::: definition def:kur-triangulation (Düzlem üçgenlemesi) {lean="none: needs the faces of plane drawings, which Mathlib does not have"}
 En az üç köşesi olan ve her yüzünün sınırı bir üçgen olan düzlem çizgesine **düzlem üçgenlemesi** (plane triangulation) denir. Bir düzlemsel çizgeye herhangi yeni bir ayrıt eklemek düzlemsel olmayan bir çizge veriyorsa, bu çizgeye **maksimal düzlemsel çizge** (maximal planar graph) denir.
 :::
 
 İçinde bir köşe bulunan bir üçgen olarak çizilen $K_4$ çizgesi bir düzlem üçgenlemesidir; @fig:platonic-graphs içindeki sekizyüzlü ve yirmiyüzlü de öyledir. Bölüm 7, dış yüzün daha uzun olabildiği yakın üçgenlemeleri (@def:lcol-near-triangulation) kullandı.
 
-::: proposition prop:kur-triangulation-edges (Üçgenlemeler)
+::: proposition prop:kur-triangulation-edges (Üçgenlemeler) {lean="none: needs the faces of plane drawings and Euler's formula"}
 $n \ge 3$ olsun.
 
 1. $n$ köşeli bir düzlem üçgenlemesinin $3n - 6$ ayrıtı ve $2n - 4$ yüzü vardır.

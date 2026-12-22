@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/11-identity-types/exercises.md
-source_hash: "6837f6cb"
+source_hash: "eb2ee2ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $\mathrm{trans}'$, @exr:idty-assoc içindeki geçişkenlik olsun, yani ilk yol �
 @thm:idty-not-lean teoremini genelleyin: `α : Type` tipinin `e ≠ Equiv.refl α` olan bir `e : α ≃ α` denkliği olsun ve `ua`, her `e` için `Equiv.cast (ua e) = e` eşitliğini sağlasın. `False` önermesini hem kâğıt üzerinde hem de Lean'de ispatlayın.
 :::
 
+::: lean exr:idty-not-lean-general
+:::
+
 ::: exercise exr:idty-groupoid-interpretation {level=4}
 [@hofmann1998] kaynağını okuyun. Bir $G$ grupoidi olarak yorumlanan kapalı bir tip için $\mathrm{Id}$, $\mathrm{refl}$ ve J'nin yorumunu yazın ve J'nin hesaplama kuralını kontrol edin. Sonra UIP'nin evren için geçerli olmadığını gösterin.
 :::
@@ -74,6 +77,12 @@ $p : \mathrm{Id}_A(a, b)$ ve $c : A$ olsun. $q$, üç durumda sırasıyla $\math
 Lean'de `transport P h u` işlemini, `fun x _ => P x` motifiyle `Eq.rec` kullanarak tanımlayın. `transport P rfl u = u` eşitliğini `rfl` ile ispatlayın, @prop:idty-transport içindeki ikinci yasayı ispatlayın ve `transport P h u = h ▸ u` eşitliğinin `rfl` ile geçerli olduğunu gösterin.
 :::
 
+::: lean exr:idty-lean-transport
+:::
+
 ::: exercise exr:idty-lean-bool {level=2 lean=true}
 Lean'de `Equiv.ext` ve Kısım 11.7'deki `bool_equivs` teoremini kullanarak her `e : Bool ≃ Bool` için `e.trans e = Equiv.refl Bool` eşitliğini ispatlayın. Bu, @fig:idty-bool içindeki iki ilmek hakkında ne söyler?
+:::
+
+::: lean exr:idty-lean-bool
 :::

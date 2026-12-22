@@ -1,14 +1,14 @@
 ---
 title: "Park ve Pham teoremi"
 source: content/D4-probabilistic-method/12-thresholds/04-kkc-park-pham.md
-source_hash: "a6cd3049"
+source_hash: "915b6b8c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım Kahn ve Kalai sanısını açık sabitlerle ispatlar. İspat Park ve Pham'ı izler [@parkpham2024], ama onların büyüklüğü sabit olan kümelerinin yerine bağımsız turlar ve yarıya bölme koyar. Birkaç turda rastgele bir $W$ kümesi kurar ve $W$'nin en az $1/2$ olasılıkla $\mathcal{F}$ içinde olduğunu gösterir. $W$, $\mathcal{F}$ içinde değilse ispat $W$'den $\mathcal{F}$'nin bir örtüsünü kurar ve bir sayma lemması bu örtünün ortalamada ucuz olduğunu gösterir. $\mathcal{F}$'nin $q(\mathcal{F})$'nin üstünde ucuz bir örtüsü olmadığından başarısızlık seyrek olmak zorundadır.
 
-::: theorem thm:kkc-park-pham (Park-Pham teoremi)
+::: theorem thm:kkc-park-pham (Park-Pham teoremi) {lean="none: the Park-Pham theorem is a long proof"}
 $\mathcal{F}$, sonlu bir kümenin alt kümelerinden oluşan, aşikâr olmayan bir yukarı küme ve $q = q(\mathcal{F})$, $\ell = \ell(\mathcal{F})$ olsun. O zaman
 $$ p_c(\mathcal{F}) \le 16 \, q \, \big( \lfloor \log_2 \ell \rfloor + 1 \big) . $$ {#eq:kkc-park-pham}
 olur. $\ell \ge 2$ ise $p_c(\mathcal{F}) \le 32 \, q \log_2 \ell < 46.2 \, q \ln \ell$'dir.
@@ -34,7 +34,7 @@ Bir minimal parça. Ailenin dört üyesi vardır. Bunlardan $S$ ve $S''$, $W \cu
 
 Parça, $W$ verildikten sonra $S$'nin, ailenin izin verdiği en ucuz biçimde, hâlâ gereken kısmıdır. $W$ çok noktalı rastgele bir kümeyse parçaların çoğu küçüktür. Bir sonraki lemma bunu kesinleştirir.
 
-::: lemma lem:kkc-fragment (Büyük parçalar seyrektir)
+::: lemma lem:kkc-fragment (Büyük parçalar seyrektir) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 $\mathcal{H}'$, $X$'in, her birinin en çok $m$ noktası olan alt kümelerinden oluşan bir aile olsun. $0 < \rho \le 1$ ve $W = X_\rho$ olsun. Bir $t \ge 0$ tam sayısı için $M_t$, $S \in \mathcal{H}'$ üzerinden, büyüklüğü $t$ olan birbirinden farklı $T(S, W)$ kümelerinin sayısı olsun. O zaman
 $$ \mathbb{E}[M_t] \le \binom{m}{t} \Big( \frac{1 - \rho}{\rho} \Big)^t . $$
 :::
@@ -93,7 +93,7 @@ $\ell = 8$, dolayısıyla $r = 4$ için, $24$ noktalı bir küme üzerinde ispat
 
 Özellik 3 ve $i$ üzerinde tümevarım gereğince, $\mathcal{H}_i$'nin her üyesinin $W_1 \cup \dots \cup W_i$ ile birleşimi $\mathcal{H}$'nin bir üyesini içerir. $i = 0$ için bu açıktır. $T = T_i(S) \in \mathcal{H}_i$ ise $T \cup W_i$, $\mathcal{H}_{i-1}$'in bir $S''$ üyesini, $S'' \cup W_1 \cup \dots \cup W_{i-1}$ de $\mathcal{H}$'nin bir üyesini içerir.
 
-::: lemma lem:kkc-cover (Büyük parçalar bir örtü oluşturur)
+::: lemma lem:kkc-cover (Büyük parçalar bir örtü oluşturur) {lean="none: rests on the fragment construction of the Park-Pham proof"}
 $W \notin \mathcal{F}$ ise $\mathcal{G} = \mathcal{G}_1 \cup \dots \cup \mathcal{G}_r$, $\mathcal{F}$'nin bir örtüsüdür.
 :::
 
@@ -129,7 +129,7 @@ Testler, en çok $8$ nokta üzerindeki $50$ rastgele aile için, @sec:kkc-expect
 
 Frankston, Kahn, Narayanan ve Park teoremi hemen çıkar.
 
-::: corollary cor:kkc-fknp (Kesirli beklenen değer eşikleri)
+::: corollary cor:kkc-fknp (Kesirli beklenen değer eşikleri) {lean="none: rests on thm:kkc-park-pham"}
 Aşikâr olmayan her $\mathcal{F}$ yukarı kümesi için $p_c(\mathcal{F}) \le 16 \, q_f(\mathcal{F}) \big( \lfloor \log_2 \ell \rfloor + 1 \big)$ olur. $\mathcal{F}$'nin minimal elemanları $\tau$-yayılmış bir ölçü taşıyorsa $p_c(\mathcal{F}) \le 16 \, \tau \big( \lfloor \log_2 \ell \rfloor + 1 \big)$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kapanış
 source: content/D3-graph-theory/04-hamiltonicity/02-ham-closure.md
-source_hash: "7e9ea0c9"
+source_hash: "cb0460f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ore teoreminin ispatı, çizge Hamilton çizgesi olmak üzereyken durana kadar a
 
 Kesişme lemması Ore teoreminden fazlasını verir: derece toplamı büyük olan iki köşe arasındaki bir ayrıtın sonucu etkilemediğini söyler.
 
-::: theorem thm:ham-closure (Bondy ve Chvátal)
+::: theorem thm:ham-closure (Bondy ve Chvátal) {lean="none: rests on the crossing lemma"}
 $G$ çizgesinin $n \ge 3$ köşesi olsun ve $u$ ile $v$, $\deg(u) + \deg(v) \ge n$ olan ve komşu olmayan iki köşe olsun. O zaman $G$, ancak ve ancak $G + uv$ bir Hamilton çizgesi ise bir Hamilton çizgesidir.
 :::
 
@@ -31,7 +31,7 @@ $G$'nin $n$ köşesi olsun. Komşu olmayan ve o anki çizgedeki dereceleri için
 
 Tanım, ayrıtların ekleniş sırasının seçimine bağlıdır. Sonraki önerme, sonucun bu seçime bağlı olmadığını gösterir.
 
-::: proposition prop:ham-closure-unique (Kapanış iyi tanımlıdır)
+::: proposition prop:ham-closure-unique (Kapanış iyi tanımlıdır) {lean="none: Mathlib has no Hamiltonian closure; the proof that it is unique is long"}
 Ayrıtlar hangi sırayla eklenirse eklensin aynı $\operatorname{cl}(G)$ çizgesi elde edilir.
 :::
 
@@ -41,7 +41,7 @@ Ayrıtlar hangi sırayla eklenirse eklensin aynı $\operatorname{cl}(G)$ çizges
 
 Her adım, @thm:ham-closure teoremindeki koşulu sağlayan bir ayrıt eklediği için teorem bütün zincir boyunca aktarılır.
 
-::: corollary cor:ham-dirac-again (Kapanış ölçütü)
+::: corollary cor:ham-dirac-again (Kapanış ölçütü) {lean="none: rests on thm:ham-closure"}
 $n \ge 3$ köşeli bir $G$ çizgesi, ancak ve ancak $\operatorname{cl}(G)$ bir Hamilton çizgesi ise bir Hamilton çizgesidir. Özel olarak, $\operatorname{cl}(G) = K_n$ ise $G$ bir Hamilton çizgesidir.
 :::
 
@@ -87,7 +87,7 @@ Bir tur $n^2$ ile orantılı zaman alır ve sonuncusu dışındaki her tur bir a
 
 Ore koşulu köşe çiftlerine bakar. Chvátal, yalnızca derece listesine bakan bir koşul buldu [@chvatal1972b]. $G$'nin derecelerini $d_1 \le d_2 \le \dots \le d_n$ diye sıralayın.
 
-::: theorem thm:ham-chvatal-degree (Chvátal teoremi)
+::: theorem thm:ham-chvatal-degree (Chvátal teoremi) {lean="none: rests on the closure theorem and a long count of degrees"}
 $G$'nin $n \ge 3$ köşesi ve $d_1 \le \dots \le d_n$ dereceleri olsun. $1 \le i < n/2$ olan her $i$ için şunun sağlandığını varsayın:
 $$ d_i \le i \implies d_{n-i} \ge n - i . $$
 O zaman $G$ bir Hamilton çizgesidir.
@@ -127,7 +127,7 @@ Test, `Chvatal` testini geçen her çizgenin kapanışının tam olduğunu doğr
 
 Chvátal koşulu, türünün en iyisidir. Bir dizi bu koşulu sağlamıyorsa, dereceleri terim terim en az bu dizi kadar büyük olan ve Hamilton çizgesi olmayan bir çizge vardır [@chvatal1972b]. Pósa'nın daha eski bir koşulu [@posa1962] özel bir durumdur.
 
-::: corollary cor:ham-posa (Pósa teoremi)
+::: corollary cor:ham-posa (Pósa teoremi) {lean="none: rests on Chvátal's theorem"}
 $G$'nin $n \ge 3$ köşesi olsun. $1 \le k < (n - 1)/2$ olan her $k$ için derecesi en çok $k$ olan köşelerin sayısı $k$'den az olsun ve derecesi en çok $(n - 1)/2$ olan köşelerin sayısı en çok $(n - 1)/2$ olsun. O zaman $G$ bir Hamilton çizgesidir.
 :::
 

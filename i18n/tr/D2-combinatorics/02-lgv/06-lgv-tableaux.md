@@ -1,7 +1,7 @@
 ---
 title: Yarı standart tablolar
 source: content/D2-combinatorics/02-lgv/06-lgv-tableaux.md
-source_hash: "db3644d4"
+source_hash: "870a8d5e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Yollar satırlardan gelir. $T$'nin $i$. satırı, $A_i = (1 - i, 1)$ noktasında
 Satırları $1\,1\,3$, $2\,3$ ve $4$ olan, elemanları en çok 4 olan $(3, 2, 1)$ biçimli tablo ve satırlara göre renklendirilmiş üç yolu. $i$. satırın yolunun E adımları, $i$. satırın elemanlarının yüksekliklerindedir.
 :::
 
-::: theorem thm:lgv-tableau-count (Determinant olarak tablolar)
+::: theorem thm:lgv-tableau-count (Determinant olarak tablolar) {lean="none: rests on LGV"}
 $\lambda$, $k$ parçalı bir bölüntü olsun ve $n \ge 1$ olsun. Elemanları en çok $n$ olan $\lambda$ biçimli yarı standart tabloların sayısı şudur:
 $$ \det \left( \binom{\lambda_j - j + i + n - 1}{n - 1} \right)_{i,j=1}^{k} , $$ {#eq:lgv-tableau-det}
 burada $n - 1$'den küçük her $m$ tam sayısı için $\binom{m}{n - 1} = 0$ alınır.

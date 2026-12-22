@@ -1,7 +1,7 @@
 ---
 title: Newton yöntemi
 source: content/C1-numerical-analysis/02-nonlinear-equations/03-nle-newton.md
-source_hash: "5e043544"
+source_hash: "a1af6921"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $$ \frac{N_m(x) - p}{(x - p)^2} \to \frac{h'(p)}{m h(p)} \qquad (x \to p) . $$
 $e = x - p$ alın. O zaman $f'(x) = e^{m - 1} (m h + e h')$ olur, dolayısıyla $f/f' = e h/(m h + e h')$ bulunur. Buradan
 $$ N(x) - p = e \Bigl( 1 - \frac{h}{m h + e h'} \Bigr) , \qquad N_m(x) - p = \frac{e^2 h'}{m h + e h'} , $$
 çıkar; $h$ ve $h'$ değerleri $x$ noktasındadır. Sonra $x \to p$ alın.
+:::
+
+::: lean prop:nle-multiple-root
 :::
 
 $x_0 = 2$ noktasından başlayarak $x^4 - x^3 - 3x^2 + 5x - 2$ olarak saklanan $f(x) = (x - 1)^3 (x + 2)$ fonksiyonunu alın. Düz yöntemin hataları her adımda $2/3$ katına iner. Değiştirilmiş yöntemin hataları ise $h'(1)/(3 h(1)) = 1/9$ olduğundan $e_{n + 1} \approx e_n^2/9$ eşitliğini sağlar. Go örneği düz yöntemin $n = 10$ ve $30$ için hatalarını, $e_{20}/e_{19}$ oranını ve değiştirilmiş yöntemin hatalarını yazdırır:

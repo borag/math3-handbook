@@ -1,7 +1,7 @@
 ---
 title: Yasaklı iki parçalı çizgeler
 source: content/D3-graph-theory/08-turan/05-tur-bipartite.md
-source_hash: "d551e8a7"
+source_hash: "56a0b87b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Her iki parçalı $H$ çizgesi, bir $K_{s,t}$ çizgesinin alt çizgesidir. Bu y�
 $s = 2$ ve $t = 3$ için çifte sayım. (a) Derecesi 4 olan bir köşe, $\binom{4}{2} = 6$ tane $K_{1,2}$ yıldızının merkezidir. (b) $\{x, y\}$ kümesi, $x$ ve $y$'nin her ortak komşusu için bir yıldızın yapraklar kümesidir. $K_{2,3}$ yoksa en çok iki tane vardır.
 :::
 
-::: theorem thm:tur-kst (Kővári-Sós-Turán sınırı)
+::: theorem thm:tur-kst (Kővári-Sós-Turán sınırı) {lean="none: Mathlib defines the Zarankiewicz numbers but does not have the Kővári-Sós-Turán bound; the proof is long"}
 $1 \le s \le t$ olsun. O zaman şu eşitsizlik geçerlidir:
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s}\, n^{2 - 1/s} + \frac{(s - 1)\, n}{2} . $$
 :::
@@ -50,7 +50,7 @@ $x \cdot x = 0$ olan bir $x$ noktası kendisine komşu olurdu ve bu ilmekleri d�
 Her noktası koordinatlarıyla adlandırılmış $\operatorname{ER}_3$ kutupluluk çizgesi. 13 köşesi ve 24 ayrıtı vardır. İçi boş dört köşe mutlak noktalardır ve dereceleri 3'tür. Diğerlerinin derecesi 4'tür. Hiçbir iki köşenin iki ortak komşusu yoktur.
 :::
 
-::: theorem thm:tur-polarity (Kutupluluk çizgesi)
+::: theorem thm:tur-polarity (Kutupluluk çizgesi) {lean="none: needs the projective plane over ZMod p and counts of its points; the proof is long"}
 $p$ bir asal olsun.
 
 1. $\operatorname{ER}_p$'nin derecesi $p$ olan $p + 1$ köşesi ve derecesi $p + 1$ olan $p^2$ köşesi vardır, dolayısıyla $\frac{1}{2} p (p + 1)^2$ ayrıtı vardır.
@@ -76,7 +76,7 @@ for i, x := range pts {
 
 Test, @thm:tur-polarity teoreminin iki maddesini de $p = 2, 3, 5, 7, 11, 13$ için, bütün köşe ikilileri üzerinde ortak komşu sayarak kontrol eder.
 
-::: theorem thm:tur-c4 ($\operatorname{ex}(n, C_4)$ değerinin mertebesi)
+::: theorem thm:tur-c4 ($\operatorname{ex}(n, C_4)$ değerinin mertebesi) {lean="none: an asymptotic result that needs the polarity graphs and primes in short intervals"}
 $n \to \infty$ iken $\operatorname{ex}(n, C_4) = \left(\frac{1}{2} + o(1)\right) n^{3/2}$ olur.
 :::
 

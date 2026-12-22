@@ -1,7 +1,7 @@
 ---
 title: Uyarlamalı kuadratür
 source: content/C1-numerical-analysis/06-quadrature/07-qdr-adaptive.md
-source_hash: "0c63c8e3"
+source_hash: "7484bd92"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Hesaplanmış iki sayının farkı, iyi olanın hatasını kestirir. Kestirimi $
 
 ::: definition def:qdr-adaptive (Uyarlamalı kuadratür)
 $\int_a^b f$ integralini, alt aralıklarda bir temel kural ve bir hata kestirimi uygulayarak ve yalnızca kestirimi çok büyük olan alt aralıkları bölerek verilen bir toleransa kadar hesaplayan yönteme **uyarlamalı kuadratür** (adaptive quadrature) denir. Alt aralıklar hesap sırasında $f$'nin değerlerinden seçilir.
+:::
+
+::: lean def:qdr-adaptive
 :::
 
 En basit biçim özyineleme ile böler. Her yarı toleransın yarısını alır.

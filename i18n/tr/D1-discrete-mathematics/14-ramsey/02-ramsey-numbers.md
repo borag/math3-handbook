@@ -1,7 +1,7 @@
 ---
 title: Ramsey sayıları
 source: content/D1-discrete-mathematics/14-ramsey/02-ramsey-numbers.md
-source_hash: "bef22c70"
+source_hash: "d9a8d66b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $s, t \ge 2$ olsun. $K_a$ $(s - 1, t)$ özelliğine ve $K_b$ $(s, t - 1)$ özell
 $K_{a + b}$'nin ayrıtlarının bir boyamasını ve bir $v$ köşesini alın. $A$, $v$'ye kırmızı bir ayrıtla bağlı köşelerin kümesi, $B$ ise $v$'ye mavi bir ayrıtla bağlı köşelerin kümesi olsun. Diğer $a + b - 1$ köşenin her biri $A$ ile $B$'den tam birinde bulunur, bu yüzden $|A| + |B| = a + b - 1$. O zaman $|A| \ge a$ ya da $|B| \ge b$ olur, çünkü aksi hâlde $|A| + |B| \le a + b - 2$ olurdu.
 
 $|A| \ge a$ olsun. $A$'nın içindeki ayrıtlar kırmızı bir $K_{s-1}$ ya da mavi bir $K_t$ içerir. Mavi bir $K_t$ istediğimiz şeydir. $A$ içindeki kırmızı bir $K_{s-1}$, $v$ ile birlikte kırmızı bir $K_s$ olur, çünkü $v$'den $A$'ya giden her ayrıt kırmızıdır. $|B| \ge b$ durumu, renkler yer değiştirerek aynıdır: $B$ içindeki mavi bir $K_{t-1}$ ve $v$, mavi bir $K_t$ oluşturur.
+:::
+
+::: lean lem:ram-split
 :::
 
 @fig:ramsey-recursion bu ayırmayı gösteriyor. @thm:r33 ispatı, bu lemmanın $s = t = 3$ ve $a = b = 3$ için hâlidir: $K_3$ $(2, 3)$ özelliğine sahiptir, çünkü bir üçgenin boyamasında kırmızı bir ayrıt vardır ya da üçgen mavidir.
@@ -45,6 +48,9 @@ $s + t$ üzerinden tümevarım kullanırız. $s = 1$ ise $n = 1$ işe yarar: tek
 $s, t \ge 1$ olsun. $K_n$'nin ayrıtlarının kırmızı ve mavi her boyamasında kırmızı bir $K_s$ ya da mavi bir $K_t$ bulunmasını sağlayan en küçük $n$ sayısına **Ramsey sayısı** (Ramsey number) denir ve $R(s, t)$ ile gösterilir.
 :::
 
+::: lean def:ramsey-number
+:::
+
 @thm:ramsey-finite gereğince böyle bir $n$ vardır, dolayısıyla en küçüğü de vardır. $R(s, t) \le n$ olduğunu ispatlamak için $K_n$'nin her boyamasında kırmızı bir $K_s$ ya da mavi bir $K_t$ olduğunu gösterirsiniz. $R(s, t) > n$ olduğunu ispatlamak için ikisini de içermeyen bir $K_n$ boyaması verirsiniz. @thm:r33 ve @ex:ram-k5 gereğince $R(3, 3) = 6$.
 
 Çizge diliyle $R(s, t)$, $n$ köşeli her çizgenin büyüklüğü $s$ olan bir klik ya da büyüklüğü $t$ olan bir bağımsız küme içerdiği en küçük $n$'dir.
@@ -61,6 +67,9 @@ $s, t \ge 1$ olsun.
 2. Tek bir köşe kırmızı bir $K_1$'dir, bu yüzden $R(1, t) = 1$. $R(2, t)$ için $K_t$'nin ayrıtlarını boyayın. Bir ayrıt kırmızıysa kırmızı bir $K_2$'dir. Hiçbir ayrıt kırmızı değilse $K_t$'nin tamamı mavi bir $K_t$'dir. Yani $R(2, t) \le t$. $t \ge 2$ için, bütün ayrıtları mavi olan $K_{t-1}$ boyamasında kırmızı $K_2$ de mavi $K_t$ de yoktur, bu yüzden $R(2, t) > t - 1$. $t = 1$ için madde 1 gereğince $R(2, 1) = 1$.
 :::
 
+::: lean prop:ram-small
+:::
+
 ## Bir üst sınır
 
 ::: theorem thm:ramsey-upper-bound (Ramsey sayıları için üst sınırlar)
@@ -75,6 +84,9 @@ $$ R(s, t) \le \binom{s + t - 2}{s - 1} . $$ {#eq:ram-binomial}
 
 @eq:ram-binomial için $s + t$ üzerinden tümevarım kullanırız. $s = 1$ ise sağ taraf $\binom{t - 1}{0} = 1 = R(1, t)$'dir. $t = 1$ ise $\binom{s - 1}{s - 1} = 1 = R(s, 1)$'dir. $s, t \ge 2$ için @eq:ram-recursion, tümevarım hipotezi ve Pascal kuralı şunu verir:
 $$ R(s, t) \le \binom{s + t - 3}{s - 2} + \binom{s + t - 3}{s - 1} = \binom{s + t - 2}{s - 1} . $$
+:::
+
+::: lean thm:ramsey-upper-bound
 :::
 
 İndirgeme bağıntısı $R(3, 4) \le R(2, 4) + R(3, 3) = 4 + 6 = 10$ ve $R(4, 4) \le 10 + 10 = 20$ verir. Gerçek değerler $R(3, 4) = 9$ ve $R(4, 4) = 18$'dir. Bir parite argümanı, sağ taraftaki iki terim de çiftse bağıntıyı bir birim iyileştirir (@exr:ram-r34).
@@ -99,6 +111,9 @@ Girdi: $n$, $s$ ve $t$ tam sayıları. Çıktı: $K_n$'nin kırmızı $K_s$ ve m
 2. Listede ilerleyin. Sıradaki ayrıta kırmızı rengi verin ve bu ayrıtı içeren, yalnızca boyanmış ayrıtları olan köşe kümelerini kontrol edin. Bunlardan biri kırmızı bir $K_s$ ise rengi maviye çevirin ve mavi bir $K_t$ için kontrol edin.
 3. İki renk de başarısız olursa önceki ayrıta geri dönün. O kırmızıysa maviye çevirin ve yeniden kontrol edin. Maviyse bir ayrıt daha geri gidin. İlk ayrıtın da gerisine geçerseniz boyamanın olmadığını bildirin.
 4. Bütün ayrıtlar boyanmışsa boyamayı bildirin.
+:::
+
+::: lean alg:ramsey-search
 :::
 
 `examples/D1/ramsey` içindeki Go fonksiyonu `Search`, @alg:ramsey-search algoritmasını uygular. $\{i, j\}$ ayrıtı boyanırken $j$ köşesindeki boyalı ayrıtlar, $0, \dots, i - 1$ köşelerinden gelenlerdir. Bu yüzden $\{i, j\}$ üzerinden geçen $c$ renginde yeni bir klik, $i$, $j$ ve $i$ ile $j$'nin o renkteki $w < i$ ortak komşuları arasındaki $c$ renginde bir klikten oluşur:

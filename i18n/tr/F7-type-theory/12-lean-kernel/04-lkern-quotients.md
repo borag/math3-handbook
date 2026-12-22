@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekte bölüm tipleri"
 source: content/F7-type-theory/12-lean-kernel/04-lkern-quotients.md
-source_hash: "eb187979"
+source_hash: "7564337d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$
 $$ {#eq:lkern-quot-iota}
 
 `Quot.sound` aksiyomunun tipi $r\,a\,b \to \mathrm{Quot.mk}\,r\,a = \mathrm{Quot.mk}\,r\,b$ olarak verilir.
+:::
+
+::: lean def:lkern-quot
 :::
 
 Çekirdek dört sabiti eklemeden önce, ortamda `Eq` tipinin ve onun tek kurucusu `Eq.refl`'in bulunduğunu kontrol eder, çünkü `Quot.lift` tipi `Eq`'ten söz eder. @eq:lkern-quot-iota kuralı `whnf_core` içindedir (@def:lkern-whnf, adım 3 ve @fig:lkern-quot). `Quot.lift` için altıncı argüman ya da `Quot.ind` için beşinci argüman `Quot.mk r a` zayıf baş normal biçimine sahipse, çekirdek fonksiyonu `a`'ya uygular.
@@ -76,6 +79,9 @@ $$ {#eq:lkern-funext-type}
 4. Bir β-adımı sağ taraf olan $f\,x$'i verir.
 
 Aynı dört adım $e\,(\mathrm{Quot.mk}\,E\,g) \equiv g$'yi gösterir. Terimin sabitleri `Quot`, `Quot.mk`, `Quot.lift`, `Quot.liftOn`, `congrArg`, `Eq` ve `Quot.sound`'dur ve yalnızca sonuncusu bir aksiyomdur, bu yüzden `#print axioms funext` çıktısı `[Quot.sound]` olur.
+:::
+
+::: lean thm:lkern-funext
 :::
 
 Adım 3'teki ι-adımı, F4'ün @thm:sfq-lift kuralıyla yaptığı işi yapar (@exr:lkern-funext-proof).

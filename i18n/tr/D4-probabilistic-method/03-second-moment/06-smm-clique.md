@@ -1,7 +1,7 @@
 ---
 title: "Rastgele bir çizgenin klik sayısı"
 source: content/D4-probabilistic-method/03-second-moment/06-smm-clique.md
-source_hash: "e03416f0"
+source_hash: "b93aa2e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $k_0 = k_0(n)$, $f(k) \ge 1$ olan en büyük $k$ olsun. @fig:smm-clique-f, $n = 
 $G(1000, 1/2)$ içindeki $k$ büyüklüğündeki kliklerin beklenen sayısı $f(k)$, $\log_2$ ölçeğinde, $k = 1, \dots, 21$ için. En büyük değer $k = 7$'dedir. $f(k) \ge 1$ olan son $k$, $k_0 = 15$'tir. Kesikli çizgi $2 \log_2 1000 = 19.93$'ü gösterir.
 :::
 
-::: proposition prop:smm-clique-k0 (Beklenen değerin 1'in altına indiği nokta)
+::: proposition prop:smm-clique-k0 (Beklenen değerin 1'in altına indiği nokta) {lean="none: real estimates of `f(k)` near `2 log_2 n`; the proof is long"}
 1. $1 \le k < n$ için
 $$ \frac{f(k + 1)}{f(k)} = \frac{n - k}{(k + 1) \, 2^k} . $$ {#eq:smm-clique-ratio}
 $k \ge \frac32 \log_2 n$ ise bu oran en çok $n^{-1/2}$'dir.
@@ -40,7 +40,7 @@ Birinci moment gereğince $\mathbb{P}(\omega(G) \ge k) = \mathbb{P}(X_k > 0) \le
 
 ## Klik sayımının ikinci momenti
 
-::: lemma lem:smm-clique-variance (Klik sayımının varyansı)
+::: lemma lem:smm-clique-variance (Klik sayımının varyansı) {lean="none: the variance of the clique count in `G(n, 1/2)`; the proof is long"}
 Yeterince büyük her $n$ için ve $\frac32 \log_2 n \le k \le 2 \log_2 n + 1$ olan her $k$ için
 $$ \mathbb{P}(\omega(G) < k) = \mathbb{P}(X_k = 0) \le \frac{2}{f(k)} + \frac{4 k^4}{n} . $$ {#eq:smm-clique-lemma}
 :::
@@ -65,7 +65,7 @@ $j < k/2$'den $2k - j - 1 > \frac32 k - 1$, $k \ge \frac32 \log_2 n$'den de $2^{
 
 ## İki değer
 
-::: theorem thm:smm-clique-two-point (Klik sayısının iki noktada yoğunlaşması)
+::: theorem thm:smm-clique-two-point (Klik sayısının iki noktada yoğunlaşması) {lean="none: rests on lem:smm-clique-variance"}
 Yeterince büyük her $n$ için, şu koşulu sağlayan bir $k \in \{k_0 - 1, k_0\}$ tam sayısı vardır:
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) \in \{k, k + 1\} \bigr) \ge 1 - 3 n^{-1/4} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 Özel olarak, olasılıkta $\omega(G(n, 1/2)) / (2 \log_2 n) \to 1$ olur.
@@ -85,7 +85,7 @@ Yüksek olasılıkla iki değerden birini alan bir rastgele değişkenin göster
 
 $n$'lerin çoğu için iki değer bire iner. $f(k_0) \ge \ln n$ ve $f(k_0 + 1) \le 1 / \ln n$ olduğunda $n$'ye iyi deyin.
 
-::: corollary cor:smm-clique-one-value ($n$'lerin çoğu için bir değer)
+::: corollary cor:smm-clique-one-value ($n$'lerin çoğu için bir değer) {lean="none: rests on thm:smm-clique-two-point"}
 Yeterince büyük her iyi $n$ için
 $$ \mathbb{P}\bigl( \omega(G(n, 1/2)) = k_0 \bigr) \ge 1 - \frac{3}{\ln n} - \frac{4 (2 \log_2 n + 1)^4}{n} . $$
 İyi olmayan $n \le N$ sayılarının sayısı $O(N \ln \ln N / \ln N)$'dir.

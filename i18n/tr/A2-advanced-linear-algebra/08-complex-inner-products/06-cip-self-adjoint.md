@@ -1,7 +1,7 @@
 ---
 title: Öz-eşlenik operatörler
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/06-cip-self-adjoint.md
-source_hash: "26b4246b"
+source_hash: "6e897beb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $z$ karmaşık sayısı, $\overline{z} = z$ olduğunda gerçektir. Operatör
 
 ::: definition def:cip-self-adjoint (Öz-eşlenik operatör)
 Sonlu boyutlu karmaşık bir iç çarpım uzayında bir $T$ operatörü için $T^* = T$, yani her $u$ ve $v$ için $\langle Tu, v \rangle = \langle u, Tv \rangle$ ise $T$'ye **öz-eşlenik** (self-adjoint) operatör denir. $A^* = A$ olan bir karmaşık kare matrise **Hermitsel matris** (Hermitian matrix) denir.
+:::
+
+::: lean def:cip-self-adjoint
 :::
 
 @sec:cip-adjoint gereğince, bir operatör ancak ve ancak bir ortonormal tabandaki matrisi Hermitsel ise öz-eşleniktir. Hermitsel bir matrisin köşegeni gerçektir ve $a_{jk} = \overline{a_{kj}}$ olur. @ex:cip-derivative içindeki $-iD$ dönüşümü öz-eşleniktir.
@@ -42,6 +45,9 @@ dolayısıyla $(\lambda - \mu)\langle u, v \rangle = 0$ ve $\langle u, v \rangle
 İkinci madde. Her $S$ operatörü ve her $u$, $w$ için operatörlere ait kutuplama özdeşliği geçerlidir:
 $$ \langle u, Sw \rangle = \frac14\sum_{k=0}^{3} i^k\,\langle x_k, Sx_k \rangle, \qquad x_k = i^ku + w . $$ {#eq:cip-operator-polarization}
 İspat, @prop:cip-polarization önermesinin ispatıyla aynıdır: açın, $i^k$ ile çarpın ve toplayın. Şimdi @eq:cip-operator-polarization bağıntısını $S = T$ ve $S = T^*$ için uygulayın. Her $x$ için $\langle x, T^*x \rangle = \langle Tx, x \rangle = \overline{\langle x, Tx \rangle} = \langle x, Tx \rangle$ olur, çünkü $\langle x, Tx \rangle$ gerçektir. Böylece iki sağ taraf eşittir ve her $u$, $w$ için $\langle u, T^*w \rangle = \langle u, Tw \rangle$ olur. Demek ki $T^* = T$.
+:::
+
+::: lean thm:cip-self-adjoint-real
 :::
 
 Aynı yolla, her $v$ için $\langle v, Tv \rangle = 0$ ise $T = 0$ bulunur. $\mathbb{R}$ üzerinde bu iki olgu da bozulur: $\mathbb{R}^2$ içindeki çeyrek tur dönme $R$ için her $v$ vektöründe $\langle v, Rv \rangle = 0$ olur.

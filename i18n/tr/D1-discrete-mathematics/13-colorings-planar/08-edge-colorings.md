@@ -1,7 +1,7 @@
 ---
 title: Ayrıt boyamaları
 source: content/D1-discrete-mathematics/13-colorings-planar/08-edge-colorings.md
-source_hash: "d6066842"
+source_hash: "fac9d0fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sekiz takım, her takımın diğer her takımla bir kez karşılaştığı bir t
 
 ::: definition def:edge-coloring (Ayrıt boyama)
 $G$ bir çizge ve $k \ge 1$ olsun. $G$'nin $k$ renkli bir **ayrıt boyama**sı (edge coloring), $G$'nin ayrıtlarından $\{1, \dots, k\}$ kümesine giden ve ortak bir ucu olan iki ayrıtın farklı renkler aldığı bir fonksiyondur. $G$'nin $k$ renkli bir ayrıt boyamasının var olduğu en küçük $k$ sayısına $G$'nin **kromatik indeks**i (chromatic index) denir ve bu sayı $\chi'(G)$ ile gösterilir.
+:::
+
+::: lean def:edge-coloring
 :::
 
 Derecesi $d$ olan bir köşede $d$ ayrıt $d$ farklı renk ister. Bu yüzden şu eşitsizlik geçerlidir:
@@ -39,6 +42,9 @@ $n$ çift olsun ve $m = n - 1$ olsun; $m$ tek sayıdır. Köşeleri $0, 1, \dots
 $M_r$'nin bir mükemmel eşleme olduğunu gösterelim. $m$ tek sayı olduğu için 2'nin $m$ modülünde tersi vardır. $i < m$ olan bir köşe alın. $M_r$ içindeki eşi, $j \equiv 2r - i \pmod m$ koşulunu sağlayan $j$ olmak zorundadır ve böyle yalnızca bir $j$ vardır. Bu $j$, ancak ve ancak $2i \equiv 2r$ ise, yani $i = r$ ise $i$'ye eşittir. Böylece $r$'den farklı her $i$'nin $m$'nin altında $i$'den farklı tek bir eşi vardır, $r$'nin ise orada eşi yoktur; $r$, $\infty$ ile eşlenir. Her ayrıt tek bir $M_r$ içinde yer alır, çünkü $r$, $2r \equiv i + j$ ile belirlenir, $\{i, \infty\}$ ayrıtı için ise $r = i$ ile belirlenir. Böylece $m$ tur, $m = n - 1$ renkli bir ayrıt boyaması verir. @eq:col-index-lower eşitsizliğinden $\chi'(K_n) \ge \Delta = n - 1$ olur.
 
 $n$ tek olsun. $K_n$ içindeki bir eşleme en çok $(n - 1)/2$ ayrıt içerir, bu yüzden $k$ eşleme en çok $k(n - 1)/2$ ayrıt içerir. $n(n - 1)/2$ ayrıtın hepsi örtülmelidir, bu yüzden $k \ge n$ olur. Üst sınır için bir köşe ekleyerek $K_{n+1}$'i elde edin, ayrıtlarını $n$ renkle boyayın ve yeni köşeyi yeniden silin.
+:::
+
+::: lean prop:col-round-robin
 :::
 
 Aşağıdaki Go fonksiyonu fikstürü kurar. $(m + 1)/2$ sayısının 2'nin $m$ modülündeki tersi olduğunu kullanır, çünkü $2 \cdot (m + 1)/2 = m + 1 \equiv 1$.

@@ -1,7 +1,7 @@
 ---
 title: Fonksiyonlar, alt kümeler ve kelimeler
 source: content/D1-discrete-mathematics/01-counting/04-functions-subsets-words.md
-source_hash: "031d1f0e"
+source_hash: "7589f558"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir bisiklet kilidinin üç çarkı vardır ve her çarkta 0'dan 9'a kadar basam
 
 ::: definition def:word (Kelime)
 $A$, [alfabe]{.idx} adı verilen sonlu bir küme ve $k \ge 0$ bir tam sayı olsun. $A$ üzerinde uzunluğu $k$ olan bir **kelime** (word), $A$'nın elemanlarından oluşan ve $a_1a_2 \cdots a_k$ biçiminde yazılan $(a_1, a_2, \dots, a_k)$ listesidir. Bu kelimelerin kümesi $A^k$'dir. $k = 0$ için tek bir kelime, [boş kelime]{.idx} vardır.
+:::
+
+::: lean def:word
 :::
 
 Kilidin ayarları, $\{0, 1, \dots, 9\}$ üzerinde uzunluğu 3 olan kelimelerdir. Uzunluğu 3 olan [ikili kelime]{.idx}ler, $\{0, 1\}$ üzerindeki kelimelerdir: 000, 001, 010, 011, 100, 101, 110, 111. Bir DNA zinciri, $\{\mathrm{A}, \mathrm{C}, \mathrm{G}, \mathrm{T}\}$ üzerinde bir kelimedir. Örnek olmayan bir durum: $\{0, 4, 7\}$ kümesi bir kelime değildir, çünkü sırası yoktur ve $\{0, 4, 7\} = \{7, 4, 0\}$.
@@ -57,6 +60,9 @@ $A$, $n$ elemanlı sonlu bir küme olsun. Onun [[power-set|kuvvet kümesi]] $\ma
 $S \mapsto \chi_S$ dönüşümü, $A$'nın her alt kümesini $A$'dan $\{0, 1\}$'e giden bir fonksiyona gönderir. Bu fonksiyon birebir örtendir. Tersi, bir $g \colon A \to \{0, 1\}$ fonksiyonunu $\{x \in A : g(x) = 1\}$ alt kümesine gönderir ve iki dönüşüm birbirini geri alır: $\chi_S$'nin alt kümesi $S$'dir ve $\{x : g(x) = 1\}$ kümesinin göstergesi $g$'dir. @thm:count-functions gereğince $A$'dan $\{0, 1\}$'e giden $2^n$ fonksiyon vardır, dolayısıyla @prop:cnt-same-size gereğince $\lvert \mathcal{P}(A) \rvert = 2^n$.
 :::
 
+::: lean thm:count-subsets
+:::
+
 Alt kümeler üzerindeki koşullar çoğu zaman kelimenin sabit yerlerine dönüşür. $[10]$ kümesinin 1'i içeren ve 2'yi içermeyen alt kümelerinin kelimeleri 10 ile başlar. Diğer 8 yer serbesttir, dolayısıyla böyle $2^8 = 256$ alt küme vardır.
 
 ## Bir programla listelemek
@@ -68,6 +74,9 @@ Alt kümeler üzerindeki koşullar çoğu zaman kelimenin sabit yerlerine dönü
 2. $\quad S \gets \varnothing$
 3. $\quad$ 0'dan $n - 1$'e kadar her $i$ için: $\mathit{mask}$'in $i$. biti 1 ise $S$'ye $i + 1$ ekleyin
 4. $\quad$ $S$'yi yazdırın
+:::
+
+::: lean alg:enumerate-subsets
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=subsets
@@ -90,6 +99,9 @@ $m$ harfli bir alfabe üzerindeki kelimeler için, $k$ çarklı bir kilometre sa
 3. $\quad$ çarklardaki kelimeyi yazdırın
 4. $\quad$ sağdan başlayarak, son harfi gösteren her çarkı ilk harfe geri çevirin
 5. $\quad$ hiç çark kalmadıysa durun; yoksa sıradaki çarkı bir harf ilerletin
+:::
+
+::: lean alg:cnt-enumerate-words
 :::
 
 ```go file=examples/D1/enumerate/enumerate.go region=words

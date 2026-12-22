@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/09-inductive-constructions/exercises.md
-source_hash: "df271c94"
+source_hash: "204cf49a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Bölümün ortamını ve reddettiği bildirimleri yazdıran `cic -env` komutunu 
 
 ::: exercise exr:cic-lean {level=2 lean=true}
 Lean'de `#print Nat.rec` ve `#check @Nat.add` komutlarını çalıştırın, motifi, küçük öncülleri ve iki kuralı okuyun. `Nat.add n 0 = n` önermesini `rfl` ile ispatlayın. Sonra `Nat.add 0 n = n` önermesini `Nat.rec` ile ispatlayın ve orada `rfl`'nin neden işe yaramadığını söyleyin.
+:::
+
+::: lean exr:cic-lean
 :::
 
 ::: exercise exr:cic-vec-iota {level=3}

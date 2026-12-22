@@ -1,7 +1,7 @@
 ---
 title: Yapısal kurallar
 source: content/F7-type-theory/04-cut-elimination/02-cutel-structural.md
-source_hash: "58b8f758"
+source_hash: "91ab2330"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\Gamma \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi varsa, he
 
 ::: proof
 Türetimdeki her sekuentin sol tarafına $A$ ekleyin. LJ'nin her kuralı herhangi bir bağlama izin verdiğinden her adım kendi kuralının bir örneği olarak kalır. $\Gamma, p \Rightarrow p$ aksiyomu $\Gamma, A, p \Rightarrow p$ aksiyomuna dönüşür ve diğer her kuralda $A$, sonucun ve her öncülün bağlamına girer. Ağacın biçimi aynı kalır, dolayısıyla yüksekliği de aynı kalır.
+:::
+
+::: lean lem:cutel-weaken
 :::
 
 ```go file=examples/F7/seq/admissible.go region=cutel-weaken
@@ -50,6 +53,9 @@ Soldaki sekuentin bir türetiminin yüksekliği $h$ olsun. Sağdaki her sekuenti
 Madde 1'i $h$ üzerinde tümevarımla ispatlarız. Diğer maddelerin ispatları aynı türdendir ve @exr:cutel-admissible-proof alıştırmasında istenir. $d$, $\Gamma, A \wedge B \Rightarrow C$ sekuentinin yüksekliği $h$ olan bir türetimi olsun ve son kuralına bakalım.
 
 Son kural $A \wedge B$ üzerinde işleyen $\mathrm{L}{\wedge}$ ise öncülü $\Gamma, A, B \Rightarrow C$ olur ve bunun yüksekliği $h - 1$ olan bir türetimi vardır. Son kural $\mathrm{Ax}$ ise $C$, sol tarafın bir atomudur. Bu atom $A \wedge B$ olmadığından $C$, $\Gamma$ içindedir ve $\Gamma, A, B \Rightarrow C$ de bir aksiyomdur. Son kural $\mathrm{L}{\bot}$ ise $\bot$, $\Gamma$ içindedir ve aynı sonuç geçerlidir. Diğer her durumda kural sağ tarafta ya da $\Gamma$'nın bir formülü üzerinde işler ve öncüllerinin her birinin solunda $A \wedge B$ bulunur. Bunun nedeni, bir sol kuralın yalnızca esas formülünü kaldırması ve $\mathrm{L}{\to}$ kuralının sol öncülünün hiçbir şey kaldırmamasıdır. Öncüllerin yükseklikleri $h$'den küçüktür. Bu yüzden tümevarım hipotezi, her birinde $A \wedge B$ yerine $A, B$ koyar ve yükseklik artmaz. Aynı kural da yüksekliği en çok $h$ olan $\Gamma, A, B \Rightarrow C$ sekuentini verir.
+:::
+
+::: lean prop:cutel-inversion
 :::
 
 Madde 2 ve 3 için `InvOr` ve `InvImpL` fonksiyonları, madde 1 için `InvAnd` ile aynı biçimdedir. Aşağıda `InvAnd` ile, madde 4 için olan ve zayıflatma yapması gereken `InvImpR` fonksiyonu verilmiştir:
@@ -140,6 +146,9 @@ func Contract(d *Deriv, a *P) *Deriv {
 Şu kurala **kesme kuralı** (cut rule) denir:
 $$ \dfrac{\Gamma \Rightarrow D \qquad \Gamma, D \Rightarrow C}{\Gamma \Rightarrow C}\ \mathrm{Cut} $$
 Burada $\Gamma$ herhangi bir çoklu küme, $D$ ve $C$ herhangi birer formüldür. $D$ formülüne *kesme formülü* denir. Kesme kuralı eklenmiş LJ'ye LJ + Cut hesabı denir.
+:::
+
+::: lean def:cutel-cut
 :::
 
 Kesme, bir matematikçinin bir lemmayı kullanma biçimidir: $D$'yi $\Gamma$'dan ispatlayın, sonra $C$'yi ispatlamak için $D$'yi $\Gamma$ ile birlikte kullanın. Sekuentlerin okunuşu bakımından sağlamdır ve türetimleri kısaltan kuraldır. Aynı zamanda alt formül özelliğini bozan tek kuraldır. Kesme formülü $D$ sonuçta yer almaz. Bu yüzden kesmeyi aşağıdan yukarı okuyan bir arama, onu sonsuz sayıda formül arasından tahmin etmek zorunda kalırdı. @sec:cutel-hauptsatz kısmındaki Gentzen'in Hauptsatz'ı, kesme kuralının LJ'de kabul edilebilir olduğunu söyler. Önce @sec:cutel-translation kısmı, doğal çıkarımın eleme kurallarının kesmelere dönüştüğünü gösterir.

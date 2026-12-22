@@ -1,7 +1,7 @@
 ---
 title: Örüntü ve özyineleme ağacı
 source: content/D12-algorithms/03-divide-conquer/01-dac-pattern.md
-source_hash: "29db0078"
+source_hash: "a4b1a918"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ küçük büyüklükler için $T(n) = \Theta(1)$ olur. Bir ağaç, bağıntını
 
 ::: definition def:dac-recursion-tree (Özyineleme ağacı)
 Düğümleri büyüklüklerle etiketlenmiş ve aşağıdaki gibi kurulan köklü ağaca, yukarıdaki bağıntının $n$ büyüklüğü için **özyineleme ağacı** (recursion tree) denir. Kökün büyüklüğü $n$'dir. Küçük olmayan $m$ büyüklüğünde bir düğümün, $m$ üzerindeki çağrıların her $m_1, \dots, m_a$ büyüklüğü için bir çocuğu vardır. Küçük büyüklükte bir düğüm ise yapraktır. $m$ büyüklüğünde bir düğümün maliyeti $f(m)$, bir yaprağın maliyeti $T(m)$'dir.
+:::
+
+::: lean def:dac-recursion-tree
 :::
 
 $n$ üzerinde [[strong-induction|güçlü tümevarım]] ile $T(n)$, ağacın bütün düğümlerinin maliyetlerinin toplamıdır. Kökün ağacı, kök ile onun altındaki çocuklarının ağaçlarından oluşur ve maliyetler bağıntıdaki gibi toplanır. Toplamı düzey düzey almak en iyisidir. $j$ düzeyi, $j$ derinliğindeki düğümleri içerir ve düzey toplamı bu düğümlerin maliyetlerinin toplamıdır.

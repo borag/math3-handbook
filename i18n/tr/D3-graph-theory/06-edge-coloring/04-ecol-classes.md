@@ -1,7 +1,7 @@
 ---
 title: Birinci sınıf ve ikinci sınıf
 source: content/D3-graph-theory/06-edge-coloring/04-ecol-classes.md
-source_hash: "45fcac3d"
+source_hash: "6af33fe2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $n$ köşeli ve $m$ ayrıtlı bir $G$ çizgesi, $m > \Delta(G) \lfloor n/2 \rflo
 
 Aşırı dolu bir çizgenin köşe sayısı tek sayıdır, çünkü çift $n$ için derecelerin toplamı $2m \le \Delta n$ verir.
 
-::: theorem thm:ecol-overfull (Aşırı dolu çizgeler ikinci sınıftır)
+::: theorem thm:ecol-overfull (Aşırı dolu çizgeler ikinci sınıftır) {lean="none: needs the chromatic index and a count of color classes; the proof is long"}
 $G$ basit bir çizge olsun. $G$'nin, $\Delta(H) = \Delta(G)$ olan ve aşırı dolu olan bir $H$ alt çizgesi varsa $G$ ikinci sınıftır. Özel olarak, köşe sayısı tek sayı olan her düzenli çizge ikinci sınıftır.
 :::
 
@@ -50,7 +50,7 @@ Beş köşeli iki aşırı dolu çizge, dolayısıyla eşlemelerin en çok iki a
 
 Bölüm 3, Petersen çizgesinin 1-faktörizasyonunun olmadığını vaat etmişti. Kübik bir çizge, ancak ve ancak 1-faktörizasyonu varsa birinci sınıftır.
 
-::: theorem thm:ecol-petersen-class-two (Petersen çizgesi ikinci sınıftır)
+::: theorem thm:ecol-petersen-class-two (Petersen çizgesi ikinci sınıftır) {lean="none: D1 has the Petersen graph, but a check of all edge colorings with three colors by decide is too slow"}
 $P$ Petersen çizgesi için $\chi'(P) = 4$'tür.
 :::
 
@@ -77,7 +77,7 @@ Petersen çizgesi en küçük snarktır. Bazı yazarlar, daha küçük snarklard
 
 @sec:ecol-tait gereğince dört renk teoremi, hiçbir snarkın düzlemsel olmadığını söyler. Snarkları tanımak da zordur.
 
-::: theorem thm:ecol-holyer (Holyer)
+::: theorem thm:ecol-holyer (Holyer) {lean="none: NP-completeness needs a model of computation and reductions, which Mathlib does not have"}
 Kübik bir çizgenin üç renkli bir ayrıt boyamasının olup olmadığına karar verme problemi NP-tamdır.
 :::
 

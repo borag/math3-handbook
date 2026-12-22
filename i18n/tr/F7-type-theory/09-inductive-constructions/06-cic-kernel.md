@@ -1,7 +1,7 @@
 ---
 title: "Küçük bir çekirdek"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "448339b2"
+source_hash: "808c9bf6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Girdi: iyi biçimli bir $\mathcal{E}$ ortamı, bir $\Gamma$ bağlamı ve bir $t$
 5. $t = f\,a$ ise $f$'nin tipini @alg:cic-whnf ile $\Pi x{:}A.B$ biçimine indirgeyin, $a$'nın $A'$ tipini çıkarın, $A' \equiv A$ testini @alg:cic-defeq ile yapın ve $B[x := a]$ döndürün.
 
 $t : A$ denetlemek için $A$'nın bir sırası olduğunu bulun, $t$'nin bir tipini çıkarın ve bu tipin $A$ ile çevrilebilir olduğunu test edin. Bir bildirim eklemek için @def:cic-inductive içindeki beş koşulu sırayla test edin. $c : A := d$ tanımını eklemek için $d : A$ yargısını denetleyin ve $c$'ye, $d$ içindeki tanımların en büyük yüksekliğinden bir fazla yükseklik verin.
+:::
+
+::: lean alg:cic-kernel
 :::
 
 Çekirdeğin tipleri karşılaştırdığı tek yer 5. adımdır; `kernel.go` dosyasındaki `cic-infer-app` bölgesindedir.
@@ -78,6 +81,9 @@ Bölümün ortamında $\lambda (n : \mathrm{Nat}).\,\mathrm{Eq.refl}\,\mathrm{Na
 Her satır @def:cic-judgement içindeki bir kuraldır: iki kez sabit, iki kez uygulama, λ ve sonda $\mathrm{Nat.add}\,n\,0 \equiv n$ eşitliğini haklı çıkaran adımlarla birlikte çevrim kuralı. İkinci yargıda çıkarılan tip aynıdır ve çevrim testi $\mathrm{Nat.rec}\,(\lambda \_.\,\mathrm{Nat})\,0\,(\lambda (k\,\mathit{ih} : \mathrm{Nat}).\,\mathrm{Nat.succ}\,\mathit{ih})\,n$ ile $n$'yi karşılaştırmaya varır. Birincisi, ana öncülü $n$ değişkeni olan bir özyineleyicidir. Bu yüzden ikisi de başları farklı zayıf baş normal biçimlerdir ve test hayır der.
 :::
 
+::: lean prop:cic-nat-add
+:::
+
 @fig:cic-trace izi bir ağaç olarak çiziyor. η olmadan iki terim birbirinden farklı normal biçimlerdir, bu yüzden @thm:cic-confluence teoreminin 1. maddesi gereğince çevrilebilir değildir ve ikinci yargı geçerli değildir. Çekirdek şu iletiyle durur: `Π(n : Nat). Eq Nat n n ≢ Π(n : Nat). Eq Nat (Nat.add 0 n) n`. Önerme yine de tümevarımla doğrudur: $\mathrm{Nat.rec}.\{0\}$ ve `Eq.rec` içeren bir terim onu ispatlar ve çekirdek bunu 65 satırlık izle kabul eder. Lean'de `example (n : Nat) : n + 0 = n := rfl` kabul edilir; aynısı `0 + n` ile tip uyuşmazlığı hatası verir.
 
 ::: figure fig:cic-trace {fig=f7-cic-trace width=1.0}
@@ -90,6 +96,9 @@ Her satır @def:cic-judgement içindeki bir kuraldır: iki kez sabit, iki kez uy
 
 ::: proof
 Önce, @alg:cic-whnf algoritmasının attığı her adım bir $\to$ adımıdır. @alg:cic-defeq algoritmasının her evet cevabı bağlı adlar farkıyla eşitlikten, $\to$ adımlarından, parçalar üzerindeki kongrüanstan ya da η'dan gelir. Yani test evet dediğinde $a \equiv b$ olur. Sonra, @alg:cic-kernel çağrıları üzerinde tümevarımla, $t$ için $\Gamma$ içinde döndürülen bir $B$ tipi $\mathcal{E}; \Gamma \vdash t : B$ sonucunu verir. Ortaya çıkan bağlamlar iyi biçimlidir, çünkü $x : A$ bağı ancak $A$'nın bir sırası olduktan sonra eklenir. 1'den 3'e kadar olan adımlar sıra, değişken, sabit ve Π kurallarıdır. 4. adımda gövdenin $B$ tipi, tiplerin tiplenmesi gereğince bir sıradır ya da bir sırası vardır, bu yüzden $\Pi x{:}A.B$'nin bir sırası vardır ve λ kuralı uygulanır. 5. adımda $f$'nin tipi $\Pi x{:}A.B$'ye, $a$'nın tipi de $A$'ya çevrilir. Π-tipinin bir sırası vardır; bu, özne indirgemesinden gelir. Çevrim kuralının iki kullanımı ve uygulama kuralı $f\,a : B[x := a]$ sonucunu verir. $t : A$ denetlemesi çevrim kuralının bir kullanımını daha ekler; $A$'nın sırası önce bulunur. Ortama gelince, her tanım girmeden önce denetlenir. Her bildirim ancak oluşturucusunun ve kurucularının sıraları olduğunda, kesin pozitiflik düzgün parametrelerle sağlandığında (`indt.Positive` bunu test eder) ve düzeyler 5. koşulu sağladığında kabul edilir; yani bildirim kabul edilebilirdir.
+:::
+
+::: lean prop:cic-kernel-sound
 :::
 
 Karşıtı tamlıktır: çekirdek geçerli olan her yargıyı kabul eder. Bunun için her çağrının sona ermesini sağlayan normalleşme gerekir ve Lean için tamlık sağlanmaz; @sec:cic-limits bunu gösteriyor.

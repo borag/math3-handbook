@@ -1,7 +1,7 @@
 ---
 title: Evrişim
 source: content/C1-numerical-analysis/05-trigonometric-fft/04-tgi-convolution.md
-source_hash: "853be13c"
+source_hash: "67c024c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $a, b \in \mathbb{C}^{N}$ vektörlerinin **dairesel evrişim**i (circular convol
 $$ (a \circledast b)_j = \sum_{m = 0}^{N - 1} a_m \, b_{(j - m) \bmod N}, \qquad j = 0, \dots, N - 1 . $$
 :::
 
+::: lean def:tgi-circular-convolution
+:::
+
 $b$'nin indisi vektörün sonundan başa sarılır. $N = 4$ için $(a \circledast b)_0 = a_0 b_0 + a_1 b_3 + a_2 b_2 + a_3 b_1$ olur. $m \mapsto j - m$ yer değiştirmesi $a$ ile $b$'nin rollerini birbiriyle değiştirdiği için bu çarpım değişmelidir. Matris biçiminde $a \circledast b = C b$ yazılır. Burada $C$, $m$ numaralı sütunu $a$'nın döngüsel olarak $m$ basamak aşağı kaydırılmışı olan dairesel matristir.
 
 $a$'nın ölçeklenmemiş dönüşümünü, @eq:tgi-coefficients içindeki gibi, $\hat{a}$ ile gösteririz.
@@ -31,6 +34,9 @@ $$ \widehat{a \circledast b}_k = \hat{a}_k \, \hat{b}_k, \qquad k = 0, \dots, N 
 ::: proof
 $l = (j - m) \bmod N$ alalım. $m$ sabitken $j$, $0, \dots, N - 1$ değerlerini aldıkça $l$ de aynı değerleri alır ve $j \equiv m + l \pmod N$ olduğundan $\omega^{-jk} = \omega^{-mk} \omega^{-lk}$ olur. Böylece
 $$ \widehat{a \circledast b}_k = \sum_{j} \sum_{m} a_m b_{(j - m) \bmod N} \, \omega^{-jk} = \sum_{m} a_m \omega^{-mk} \sum_{l} b_l \, \omega^{-lk} = \hat{a}_k \hat{b}_k . $$
+:::
+
+::: lean thm:tgi-convolution
 :::
 
 Bu sonuç **evrişim teoremi** (convolution theorem) olarak bilinir. @prop:tgi-inverse ile birlikte bir algoritma verir: $a$ ve $b$'yi dönüştürün, dönüşümleri eleman eleman çarpın ve geri dönüştürün. $N = 2^{p}$ için bu üç FFT ve $N$ çarpımdır. Toplamla hesabın $N^{2}$ çarpmasına karşılık yaklaşık $\frac{3}{2} N \log_2 N + N$ karmaşık çarpma yapılır. Matris diliyle söylersek, Fourier tabanı her dairesel matrisi köşegenleştirir ve $\hat{a}$ onun özdeğerlerini listeler.

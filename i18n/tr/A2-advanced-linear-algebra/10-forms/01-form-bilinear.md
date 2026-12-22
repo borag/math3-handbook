@@ -1,7 +1,7 @@
 ---
 title: Çift doğrusal formlar
 source: content/A2-advanced-linear-algebra/10-forms/01-form-bilinear.md
-source_hash: "cca588b4"
+source_hash: "75c3f021"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Hermitsel iç çarpım çift doğrusal değildir, çünkü birinci değişkende 
 $v_1, \dots, v_n$, $V$'nin bir tabanı olsun. Bu tabanda $B$ için **formun matrisi** (matrix of the form), elemanları $a_{ij} = B(v_i, v_j)$ olan $n \times n$ türünden $A$ matrisidir.
 :::
 
+::: lean def:form-matrix
+:::
+
 $x$ ve $y$, sırasıyla $u$ ve $v$'nin koordinat vektörleriyse çift doğrusallık şunu verir:
 $$ B(u, v) = \sum_{i,j} x_iy_jB(v_i, v_j) = x^{\mathsf T}Ay . $$ {#eq:form-matrix}
 Böylece $F$ üzerindeki her $n \times n$ türünden $A$ matrisi $F^n$ üzerinde bir çift doğrusal form verir. $V$ üzerindeki her çift doğrusal form da verilen bir tabanda tek bir matristen gelir. Form ancak ve ancak $A^{\mathsf T} = A$ ise simetrik, ancak ve ancak $A^{\mathsf T} = -A$ ise çarpık simetriktir. İşaretli alanın standart tabandaki matrisi $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ matrisidir.
@@ -42,6 +45,9 @@ Yeni matris $P^{\mathsf T}AP$'dir. Bir doğrusal operatör için kural $P^{-1}AP
 
 ::: definition def:form-congruent (Kongrüent matrisler)
 $F$ üzerindeki iki $n \times n$ türünden $A$ ve $A'$ matrisi, tersinir bir $P$ matrisi için $A' = P^{\mathsf T}AP$ ise bu iki matrise **kongrüent matrisler** (congruent matrices) denir.
+:::
+
+::: lean def:form-congruent
 :::
 
 Kongrüentlik bir denklik bağıntısıdır. İki matris ancak ve ancak aynı çift doğrusal formun iki tabandaki matrisleri ise kongrüenttir. $P$ ve $P^{\mathsf T}$ tersinir olduğundan kongrüent matrislerin rankı aynıdır. Determinant değişebilir: $\det(P^{\mathsf T}AP) = (\det P)^2\det A$. Yani determinant, $F$'nin sıfırdan farklı bir karesiyle çarpılır. $\mathbb{R}$ üzerinde işareti değişmez, $\mathbb{C}$ üzerinde ise hiçbir bilgi taşımaz.
@@ -60,6 +66,9 @@ Bir çift doğrusal form, Bölüm 3'teki dual uzaya giden ve $\beta(u) = B(u, \c
 
 ::: definition def:form-nondegenerate (Dejenere olmayan form)
 Simetrik ya da çarpık simetrik bir $B$ formunun **radikal**i (radical), $V$'deki her $v$ için $B(u, v) = 0$ olan $u$ vektörlerinin oluşturduğu $\operatorname{rad} B$ alt uzayıdır. $\operatorname{rad} B = 0$ ise $B$'ye **dejenere olmayan** (nondegenerate) form denir.
+:::
+
+::: lean def:form-nondegenerate
 :::
 
 Radikal, $\beta$'nın çekirdeğidir ve koordinatlarda aynı zamanda $A$'nın sıfır uzayıdır. Bu yüzden sonlu boyutlu $V$ için şunlar denktir: $B$ dejenere olmayan bir formdur, $\beta : V \to V^*$ bir izomorfizmadır ve $\det A \neq 0$ olur. Standart iç çarpım dejenere olmayan bir formdur. $F^2$ üzerindeki $x_1y_1$ formu dejeneredir ve radikali $(0, 1)$ tarafından gerilir. Formun rankı $A$'nın rankıdır, yani $n - \dim \operatorname{rad} B$'dir.

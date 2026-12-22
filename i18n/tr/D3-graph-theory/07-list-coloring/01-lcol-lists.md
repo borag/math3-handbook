@@ -1,7 +1,7 @@
 ---
 title: Listeler ve seçilebilirlik
 source: content/D3-graph-theory/07-list-coloring/01-lcol-lists.md
-source_hash: "2035e6dc"
+source_hash: "ae7f08da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $k \ge 2$ ve $m = \binom{2k-1}{k}$ olsun. O zaman $K_{m,m}$ tam iki parçalı ç
 $S = \{1, \dots, 2k - 1\}$ olsun. $S$ kümesinin boyutu $k$ olan tam olarak $m$ alt kümesi vardır. Bu $m$ alt kümeyi, her köşeye bir alt küme olacak şekilde $X$ tarafının $m$ köşesine liste olarak verin ve aynısını $Y$ tarafında yapın. $c$ bir $L$-boyaması olsun. $A$, $c$'nin $X$ üzerinde kullandığı renklerin kümesi, $B$ de $Y$ üzerinde kullandığı renklerin kümesi olsun.
 
 $|A| \le k - 1$ olsun. O zaman $S \setminus A$ en az $k$ eleman içerir, dolayısıyla boyutu $k$ olan bir alt küme içerir. Bu alt küme bir $x \in X$ köşesinin listesidir ve bu durumda $c(x) \notin A$ olur; bu olanaksızdır. Demek ki $|A| \ge k$ ve aynı biçimde $|B| \ge k$. $X$'in her köşesi $Y$'nin her köşesiyle komşudur, bu yüzden $A$ ve $B$, $S$'nin ayrık alt kümeleridir. O zaman $|S| \ge |A| + |B| \ge 2k$ olur ve bu $|S| = 2k - 1$ ile çelişir.
+:::
+
+::: lean thm:lcol-bipartite-not-choosable
 :::
 
 $k = 2$ için teorem $m = 3$ verir ve listeler @fig:lcol-opening içindeki listelerdir. Bütün $K_{m,m}$ çizgelerinin kromatik sayısı 2'dir. Yani $\operatorname{ch}(G) - \chi(G)$ farkı, iki parçalı çizgeler için bile istediğimiz kadar büyük olabilir.

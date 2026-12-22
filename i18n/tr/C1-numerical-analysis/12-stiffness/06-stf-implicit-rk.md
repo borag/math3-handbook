@@ -1,7 +1,7 @@
 ---
 title: Kapalı Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/12-stiffness/06-stf-implicit-rk.md
-source_hash: "adcfab0c"
+source_hash: "93af6d2a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $c_1, \dots, c_s$, $[0, 1]$ aralığında birbirinden farklı sayılar olsun. Bu düğümlerle **kolokasyon yöntemi** (collocation method), derecesi en çok $s$ olan ve
 $$ u(t_0) = y_0 , \qquad u'(t_0 + c_i h) = f\big( t_0 + c_i h, \, u(t_0 + c_i h) \big) \quad (i = 1, \dots, s) , $$ {#eq:stf-collocation}
 koşullarını sağlayan $u$ polinomunu alır ve $y_1 = u(t_0 + h)$ olarak belirler.
+:::
+
+::: lean def:stf-collocation
 :::
 
 Polinom, adımın $s$ düğümünde diferansiyel denklemi sağlar. Kolokasyon yöntemi bir Runge-Kutta yöntemidir. $\ell_1, \dots, \ell_s$, düğümlerin $s - 1$ dereceli Lagrange tabanı olsun. $u'$'in derecesi en çok $s - 1$ olduğundan kendi interpolasyon polinomudur: $k_j = u'(t_0 + c_j h)$ olmak üzere $u'(t_0 + \tau h) = \sum_j k_j \ell_j(\tau)$. 0'dan $c_i$'ye ve 0'dan 1'e integral alın:

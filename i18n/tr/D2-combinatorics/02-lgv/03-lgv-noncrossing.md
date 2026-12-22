@@ -1,7 +1,7 @@
 ---
 title: Yalnızca birim permütasyonun kaldığı durum
 source: content/D2-combinatorics/02-lgv/03-lgv-noncrossing.md
-source_hash: "fe86d358"
+source_hash: "a163264d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Her kesişmeyen aile birim permütasyona ait olduğunda lemma bir sayma formül�
 
 ## Uyumlu kaynaklar ve hedefler
 
-::: theorem thm:lgv-noncrossing-count (Determinantla sayma)
+::: theorem thm:lgv-noncrossing-count (Determinantla sayma) {lean="none: rests on thm:lgv-lemma"}
 @thm:lgv-lemma içindeki ortamda her kesişmeyen yol ailesinde $\sigma = \mathrm{id}$ olduğunu varsayın. O zaman şu eşitlik vardır:
 $$ \det M = \sum_{\mathbf{P}} w(P_1) w(P_2) \cdots w(P_k) , $$
 toplam, $a_i$'den $b_i$'ye giden ve kesişmeyen $P_i$ yollarının listeleri üzerinden alınır. Bütün ağırlıklar 1 ise $\det M$, bu tür listelerin sayısıdır.
@@ -22,7 +22,7 @@ toplam, $a_i$'den $b_i$'ye giden ve kesişmeyen $P_i$ yollarının listeleri üz
 
 Bu koşul, uçları @fig:lgv-opening içindeki sırada duran kafes yolları için sağlanır. Noktaları sol üstten sağ alta doğru sıralarız. $\mathbb{Z}^2$ içindeki $p_1, \dots, p_k$ noktaları, her $p_{i+1}$ noktası $p_i$ noktasının zayıf anlamda sağında ve zayıf anlamda altında ise [güneydoğu sırası]{.idx}ndadır: $x(p_i) \le x(p_{i+1})$ ve $y(p_i) \ge y(p_{i+1})$.
 
-::: lemma lem:lgv-crossing (Birbirini kesen yollar kesişir)
+::: lemma lem:lgv-crossing (Birbirini kesen yollar kesişir) {lean="none: needs planar lattice-path geometry"}
 $A_1, \dots, A_k$ ve $B_1, \dots, B_k$, güneydoğu sırasında iki nokta listesi olsun. $i < j$ ve $l < m$ ise $A_i$ noktasından $B_m$ noktasına giden her kafes yolu, $A_j$ noktasından $B_l$ noktasına giden her kafes yoluyla kesişir. Dolayısıyla kaynakları ve hedefleri bunlar olan kafeste her kesişmeyen ailede $\sigma = \mathrm{id}$ olur.
 :::
 
@@ -42,7 +42,7 @@ $s$ değerlerinin ortak aralığı boş değildir. $Q$ yolunun varlığından ve
 
 $k = 2$ için teorem, $2 \times 2$ bir determinant hakkında bir önermedir.
 
-::: proposition prop:lgv-two-paths (İki yol)
+::: proposition prop:lgv-two-paths (İki yol) {lean="none: rests on thm:lgv-lemma"}
 $A_1, A_2$ ve $B_1, B_2$ güneydoğu sırasında olsun. Biri $A_1$'den $B_1$'e, öteki $A_2$'den $B_2$'ye giden ve kesişmeyen kafes yolu çiftlerinin sayısı şudur:
 $$ m(A_1, B_1)\, m(A_2, B_2) - m(A_1, B_2)\, m(A_2, B_1) . $$
 :::

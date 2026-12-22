@@ -1,7 +1,7 @@
 ---
 title: Toplu analiz
 source: content/D12-algorithms/01-ram-amortized/04-amz-aggregate.md
-source_hash: "bd25f8f1"
+source_hash: "aa112ebd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bir veri yapısı $D_0$ durumunda başlar ve bir işlem dizisi onu $D_1, D_2, \d
 ::: definition def:amz-amortized-cost (Amortize maliyet)
 Her $i$ işlemine, işlemin türünden ve ondan önceki durumdan hesaplanan bir $\hat{c}_i$ sayısı verin. $D_0$ durumundan başlayan her işlem dizisi her $m$ için şu eşitsizliği sağlıyorsa, her $\hat{c}_i$ sayısına $i$ işleminin **amortize maliyet**i (amortized cost) denir:
 $$ \sum_{i=1}^{m} c_i \le \sum_{i=1}^{m} \hat{c}_i . $$
+:::
+
+::: lean def:amz-amortized-cost
 :::
 
 Artırma için 2 olan bir amortize maliyet, her dizi hakkında verilmiş bir sözdür: $m$ artırma en çok $2m$ tutar. Tek bir artırma 2'den fazla tutabilir ve bu durumda önceki bazıları daha az tutar. Amortize maliyetler diziler için en kötü durum sınırlarıdır. Olasılık kullanmazlar.
@@ -45,6 +48,9 @@ Girdi: bir sayacın $b_0, b_1, \dots, b_{k-1}$ bitleri; $b_0$ en düşük bittir
 $i - 1$'den $i$'ye geçen artırma $0, 1, \dots, t$ bitlerini çevirir; burada $t$, $i - 1$'in sondaki birlerinin sayısıdır. Bu birler sıfır olur, böylece $i$ tam olarak $t$ sıfırla biter. Demek ki artırma $j$ bitini ancak ve ancak $2^j$, $i$'yi bölüyorsa çevirir. $1, \dots, n$ arasında $2^j$'nin $\lfloor n/2^j \rfloor$ katı vardır, bu yüzden toplam $\sum_{j \geq 0} \lfloor n/2^j \rfloor$ olur.
 
 $n = \sum_t d_t 2^t$ yazın; $d_t$ ikili basamaklardır. O zaman $\lfloor n/2^j \rfloor = \sum_{t \geq j} d_t 2^{t-j}$ olur. $j$ üzerindeki toplamda $d_t$ basamağının çarpanı $2^t + 2^{t-1} + \dots + 1 = 2^{t+1} - 1$ olur. Böylece toplam $\sum_t d_t (2^{t+1} - 1) = 2n - s(n)$ olur. $n \geq 1$ için $s(n) \geq 1$ olduğundan toplam $2n$'den azdır.
+:::
+
+::: lean thm:amz-counter
 :::
 
 Go'daki `Increment` metodu @alg:amz-counter algoritmasını izler. Bitleri bir dilimde, en düşük bit önce gelecek biçimde tutar:
@@ -106,6 +112,9 @@ Boş bir dinamik diziyle başlayın. O zaman $n$ eklemenin maliyeti $3n$ adımda
 Yalnızca eklemeler olurken, $i$ eklemeden sonraki kapasite, 2'nin $i$'den küçük olmayan en küçük kuvvetidir. Bu yüzden $i$. ekleme bloğu ancak ve ancak $i - 1$ sayısı 0 ya da 2'nin bir kuvvetiyse dolu bulur ve o zaman $i - 1$ öğe kopyalar. $n$ eklemenin kopyaları
 $$ \sum_{0 \le j \le \log_2 (n-1)} 2^j = 2^{\lfloor \log_2 (n - 1) \rfloor + 1} - 1 < 2(n - 1) $$
 adım tutar ($n \geq 2$ için); $n = 1$ için 0 adım tutar. Yazmalar $n$ adım tutar. Toplam $3n$'den azdır.
+:::
+
+::: lean thm:amz-dynamic-array
 :::
 
 @fig:amz-opening 64 eklemeyi gösterdi: toplam 127 adımdır ve ilk $i$ maliyetin ortalaması en çok $32/11 \approx 2.91$'dir ve bu $i = 33$ için olur. 3 sınırı, 2 olan katlama çarpanına ihtiyaç duymaz. $g > 1$ çarpanı $(2g - 1)/(g - 1)$ sınırını verir; bunu @exr:amz-growth-three-halves ve @exr:amz-growth-compute gösterir. Silmeler daha fazla özen ister ve @sec:amz-potential bunları ele alır.

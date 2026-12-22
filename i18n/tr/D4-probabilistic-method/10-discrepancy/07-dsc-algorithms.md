@@ -1,7 +1,7 @@
 ---
 title: "Algoritmalar"
 source: content/D4-probabilistic-method/10-discrepancy/07-dsc-algorithms.md
-source_hash: "eb877e85"
+source_hash: "4f3b37ce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Bansal, polinom zamanda çalışan ve $n$ nokta üzerindeki $n$ küme için diskrepansı $O(\sqrt{n})$ olan bir boyama bulan rastgele bir algoritma verdi [@bansal2010]. Algoritması, $[-1, 1]^n$'deki bir vektörü küçük rastgele adımlarla hareket ettirir. Her adımın dağılımını bir yarı tanımlı program çözerek seçer ve kısmi boyama lemması programın bir çözümü olduğunu gösterir. Lovett ve Meka, ne yarı tanımlı program ne de boyamaların varlığı üzerine bir teorem gerektiren daha basit bir yürüyüş buldu [@lovettmeka2015]. Ana adımları, bileşenleri gerçek sayı olan bir kısmi boyamadır.
 
-::: proposition prop:dsc-lovett-meka (Lovett ve Meka)
+::: proposition prop:dsc-lovett-meka (Lovett ve Meka) {lean="none: a randomized algorithm with Gaussian walks; algorithms are not modeled"}
 $v_1, \dots, v_m$, $\mathbb{R}^n$'de vektörler, $x_0 \in [-1, 1]^n$ olsun ve $c_1, \dots, c_m \ge 0$ sayıları şunu sağlasın:
 $$ \sum_{i=1}^{m} \exp(-c_i^2/16) \le \frac{n}{16} . $$
 $\delta > 0$ olsun. Rastgele bir algoritma, en az $1/10$ olasılıkla, her $i$ için $\lvert (x - x_0) \cdot v_i \rvert \le c_i \lVert v_i \rVert$ ve en az $n/2$ tane $j$ indisi için $\lvert x_j \rvert \ge 1 - \delta$ olan bir $x \in [-1, 1]^n$ noktası bulur. Çalışma süresi $m$, $n$ ve $1/\delta$'nın bir polinomudur.

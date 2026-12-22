@@ -1,7 +1,7 @@
 ---
 title: Bölüntülerin üreteç fonksiyonları
 source: content/D2-combinatorics/05-partition-identities/01-ptid-generating-functions.md
-source_hash: "04fd8d0e"
+source_hash: "79fc9b18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Kenarı $i$ olan kare diyagrama ancak ve ancak ilk $i$ satırın her birinde en 
 34'ün $8 + 7 + 6 + 5 + 3 + 2 + 2 + 1$ bölüntüsü ve renkli gösterilen, kenarı 4 olan Durfee karesi. Karenin sağındaki hücreler en çok 4 parçalı $4 + 3 + 2 + 1$ bölüntüsünü oluşturur. Altındaki hücreler parçaları en çok 4 olan $3 + 2 + 2 + 1$ bölüntüsünü oluşturur. Büyüklükler toplamı $16 + 10 + 8 = 34$'tür.
 :::
 
-::: theorem thm:ptid-durfee (Durfee karesi özdeşliği)
+::: theorem thm:ptid-durfee (Durfee karesi özdeşliği) {lean="none: needs the Durfee decomposition with partitions in a box"}
 $q$ değişkenli formal kuvvet serileri olarak,
 $$ \sum_{d \ge 0} \frac{q^{d^2}}{(q)_d^2} = \frac{1}{(q; q)_\infty} . $$ {#eq:ptid-durfee}
 :::

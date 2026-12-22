@@ -1,7 +1,7 @@
 ---
 title: Genel ilke
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/02-general-principle.md
-source_hash: "a1b7dbcf"
+source_hash: "4090a416"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \sum_{j=0}^{n} (-1)^j \binom{n}{j} a_j . $$
 
 ::: proof
 @eq:ie-general içindeki terimleri $j = \lvert J \rvert$ değerine göre gruplayın. $j$ elemanlı $\binom{n}{j}$ tane $J$ kümesi vardır ve her birinin terimi $(-1)^j a_j$'dir.
+:::
+
+::: lean cor:ie-symmetric
 :::
 
 ::: example ex:ie-digits (1, 2 ve 3 basamaklarını içeren dizgiler)

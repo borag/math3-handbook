@@ -1,7 +1,7 @@
 ---
 title: Beş renk teoremi
 source: content/D1-discrete-mathematics/13-colorings-planar/07-five-colors.md
-source_hash: "ed38f298"
+source_hash: "84e12b58"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Altı renk
 
-::: proposition prop:col-six-colors (Altı renk yeter)
+::: proposition prop:col-six-colors (Altı renk yeter) {lean="none: rests on cor:col-degree-five and the deletion of a vertex from a drawing"}
 Her düzlemsel çizge 6 renkle boyanabilir.
 :::
 
@@ -26,6 +26,9 @@ Beş renk için bu plan yalnızca $v$'nin beş farklı renkte beş komşusu vars
 $c$, bir $G$ çizgesinin bir boyaması olsun ve $i \ne j$ iki renk olsun. $G_{ij}$, $G$'nin $i$ ya da $j$ renkli köşeleri tarafından üretilmiş alt çizgesi olsun. $i$ ve $j$ renklerinde bir **Kempe zinciri** (Kempe chain), $G_{ij}$'nin bir bağlantılı bileşenidir. $i$ ya da $j$ renkli bir $u$ köşesi için $u$'nun Kempe zinciri, $G_{ij}$'nin $u$'yu içeren bileşenidir.
 :::
 
+::: lean def:col-kempe-chain
+:::
+
 ::: lemma lem:col-kempe-swap (Bir zincir üzerinde renkleri değiştirmek)
 $c$, $G$'nin bir boyaması olsun ve $K$, $i$ ve $j$ renklerinde bir Kempe zinciri olsun. $K$'nin köşelerinde $i$ ve $j$ renklerini birbiriyle değiştirin, diğer bütün renkleri koruyun. Sonuç $G$'nin bir boyamasıdır.
 :::
@@ -39,7 +42,7 @@ $xy$ bir ayrıt olsun. Uçlardan hiçbiri $K$'de değilse $xy$'de hiçbir şey d
 
 ## Beş renk
 
-::: theorem thm:five-color (Beş renk teoremi)
+::: theorem thm:five-color (Beş renk teoremi) {lean="none: rests on cor:col-degree-five and on the order of the neighbours of a vertex in a drawing"}
 Her düzlemsel çizge 5 renkle boyanabilir.
 :::
 
@@ -61,7 +64,7 @@ Beş renk teoreminin ispatındaki adım. $v$ köşesi henüz boyanmamıştır ve
 
 ## Dört renk
 
-::: theorem thm:four-color (Dört renk teoremi)
+::: theorem thm:four-color (Dört renk teoremi) {lean="none: every known proof checks hundreds of configurations by computer, and there is no Lean form of it to build on"}
 Her düzlemsel çizge 4 renkle boyanabilir.
 :::
 

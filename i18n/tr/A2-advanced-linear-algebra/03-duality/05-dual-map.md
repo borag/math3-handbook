@@ -1,7 +1,7 @@
 ---
 title: Dual dönüşüm
 source: content/A2-advanced-linear-algebra/03-duality/05-dual-map.md
-source_hash: "e9d5d1d9"
+source_hash: "f4b264fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir $T \colon V \to W$ doğrusal dönüşümü vektörleri $V$'den $W$'ye taşı
 ::: definition def:dual-map (Dual dönüşüm)
 $T \colon V \to W$ doğrusal olsun. $T$'nin **dual dönüşüm**ü (dual map) şudur:
 $$ T' \colon W^{*} \to V^{*}, \qquad T'(\psi) = \psi \circ T . $$
+:::
+
+::: lean def:dual-map
 :::
 
 $\psi \circ T$ bileşkesi $V$'den $F$'ye doğrusaldır, bu yüzden $V^{*}$ içindedir. $T'$ dönüşümü doğrusaldır: $(\psi_1 + \psi_2) \circ T = \psi_1 \circ T + \psi_2 \circ T$ ve $(c\psi) \circ T = c(\psi \circ T)$. @fig:dual-map-diagram içindeki resim tanımı bir diyagram olarak gösteriyor. $W$ üzerinde bir $\psi$ verildiğinde, $V$ üzerinde bir fonksiyonel elde etmenin apaçık bir yolu vardır ve $T'$ bu yoldur.
@@ -57,6 +60,9 @@ $T \colon U \to V$ ve $S \colon V \to W$ doğrusal olsun. O zaman $(S T)' = T' S
 $W^{*}$ içindeki $\psi$ için $(ST)'(\psi) = \psi \circ S \circ T = T'(\psi \circ S) = T'(S'(\psi))$ olur. Birim dönüşüm için eşitlik açıktır. $T$'nin tersi $T^{-1}$ varsa, $T' (T^{-1})' = (T^{-1} T)' = I'$ olur ve aynı biçimde $(T^{-1})' T' = I'$ olur.
 :::
 
+::: lean prop:dual-map-rules
+:::
+
 Sıra tersine döner, çünkü $T'$ geriye doğru gider. $W$ üzerindeki bir fonksiyoneli $U$'ya çekmek için önce $S$ aracılığıyla $V$'ye, sonra $T$ aracılığıyla $U$'ya çekeriz.
 
 ## Dual dönüşümün çekirdeği
@@ -70,6 +76,9 @@ $$ \ker T' = (\operatorname{im} T)^0 . $$ {#eq:dual-kernel}
 
 ::: proof
 $T'(\psi) = 0$, $V$ içindeki her $v$ için $\psi(Tv) = 0$ demektir, yani $\psi$, $\operatorname{im} T$ üzerinde sıfırdır.
+:::
+
+::: lean prop:dual-map-kernel
 :::
 
 Dolayısıyla ancak ve ancak $\operatorname{im} T$'nin sıfırlayanı 0 ise, yani $T$ örtense $T'$ birebirdir. Burada, $W$'den farklı bir alt uzayın sıfırlayanının sıfırdan farklı olduğunu kullanırız. Bunu @prop:dual-annihilator-match ispatının ilk adımı her boyutta gösterir. Düzeyi 2 olan bir alıştırma ayna ifadeyi ister: ancak ve ancak $T$ birebir ise $T'$ örtendir.

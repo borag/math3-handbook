@@ -1,7 +1,7 @@
 ---
 title: Sayarak özdeşlikler
 source: content/D1-discrete-mathematics/03-binomial/02-identities-by-counting.md
-source_hash: "e107a29e"
+source_hash: "cf474488"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Sağ taraf, $[n+1]$ kümesinin $(k+1)$ elemanlı $S$ alt kümelerini sayar. Bunl
 $$ \binom{n+1}{k+1} = \sum_{m=k+1}^{n+1} \binom{m-1}{k} = \sum_{j=k}^{n} \binom{j}{k} . $$
 :::
 
+::: lean thm:hockey-stick
+:::
+
 Ad, @fig:pascal-identities (b) içindeki elemanların biçiminden gelir: bir köşegen boyunca aşağı inen uzun bir sap ve sonunda kısa bir uç. $k = 1$ için teorem $1 + 2 + \dots + n = \binom{n+1}{2} = n(n+1)/2$ der; bu, F1 Bölüm 7'deki toplamdır ve burada yeni bir ispatı vardır: $[n+1]$ kümesinin en büyük elemanı $m$ olan 2 elemanlı bir alt kümesinde küçük eleman için $m - 1$ seçenek vardır. @thm:hockey-stick içindeki formüle **hokey sopası özdeşliği** (hockey stick identity) diyoruz.
 
 ::: example ex:bin-cannonballs (Bir gülle yığını)
@@ -59,6 +62,9 @@ $$ \sum_{j=0}^{k} \binom{m}{j} \binom{n}{k-j} = \binom{m+n}{k} . $$ {#eq:bin-van
 
 ::: proof
 Bir kulüpte $m$ kadın ve $n$ erkek, toplam $m + n$ üye vardır ve sağ taraf bu kulübün $k$ üyeli komitelerini sayar. Komiteleri içlerindeki kadın sayısı $j$'ye göre, 0'dan $k$'ye kadar sınıflandırın. $j$ kadınlı bir komite, kadınların $j$ elemanlı bir alt kümesi ile erkeklerin $(k-j)$ elemanlı bir alt kümesinden oluşur. İki seçim birbirinden bağımsızdır, bu yüzden çarpma ilkesi bu tür $\binom{m}{j}\binom{n}{k-j}$ komite verir. Toplama ilkesi sınıfları toplar. $j > m$ ya da $k - j > n$ olan terimler 0'dır, olması gerektiği gibi: böyle bir komite yoktur.
+:::
+
+::: lean thm:vandermonde
 :::
 
 @fig:vandermonde içindeki resim 4 kadın, 3 erkek ve 3 kişilik komiteler durumunu gösterir. @eq:bin-vandermonde eşitliğine **Vandermonde özdeşliği** (Vandermonde's identity) diyoruz; @exr:bin-vandermonde-two-ways alıştırması onu ikinci kez, cebirle ispatlar.

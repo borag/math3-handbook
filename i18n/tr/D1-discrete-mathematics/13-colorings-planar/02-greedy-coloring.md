@@ -1,7 +1,7 @@
 ---
 title: Açgözlü algoritma ve Δ + 1 sınırı
 source: content/D1-discrete-mathematics/13-colorings-planar/02-greedy-coloring.md
-source_hash: "a0423f02"
+source_hash: "82c5c29c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Girdi: bir $G$ çizgesi ve köşelerinin bir $v_1, \dots, v_n$ sırası.
 2. $\quad$ $U$, $v_i$ köşesinin $v_1, \dots, v_{i-1}$ arasındaki komşularının renklerinin kümesi olsun
 3. $\quad$ $c(v_i) \gets$ $U$ içinde olmayan en küçük pozitif tam sayı
 4. $c$'yi döndürün
+:::
+
+::: lean alg:greedy-coloring
 :::
 
 Aşağıdaki Go sürümü köşeleri ve renkleri 0'dan numaralandırır. Derecesi $d$ olan bir köşenin en çok $d$ tane boyanmış komşusu vardır. Bu yüzden $0, \dots, d$ renklerinden biri boştur ve `used` diliminin $d + 1$ yeri vardır.
@@ -77,6 +80,9 @@ Her $G$ çizgesinin, @alg:greedy-coloring algoritmasının tam $\chi(G)$ renk ku
 $k = \chi(G)$ olsun ve $k$ renkli bir $c$ boyaması seçin. Köşeleri öyle sıralayın ki $c$ altında 1 renkli bütün köşeler önce, sonra 2 renkli olanlar gelsin ve böyle sürsün. Açgözlü yöntemin her $v$ köşesine en çok $c(v)$ olan bir renk verdiğini ispatlıyoruz. Bunun $v$'den önceki bütün köşeler için doğru olduğunu varsayın ve $c(v) = j$ olsun. $v$'nin sınıfı bağımsız bir küme olduğundan, $v$'den önce boyanan komşularının $c$-renkleri $j$'den küçüktür. Varsayıma göre açgözlü yöntem onlara $\{1, \dots, j - 1\}$ içinden renkler vermiştir. Böylece $v$ için en çok $j - 1$ renk engellenmiştir ve en küçük boş renk en çok $j$ olur. Demek ki açgözlü yöntem en çok $k$ renk kullanır ve $k = \chi(G)$ olduğundan daha azını kullanamaz.
 :::
 
+::: lean prop:col-good-order
+:::
+
 Bu ispat uygulamada yardımcı olmaz, çünkü en iyi bir boyamadan yola çıkar. Her çizgenin kromatik sayısını bulan hızlı bir yöntem bilinmiyor. Yapabileceğimiz tek şey, iyi sonuç verme eğiliminde olan sıraları denemektir.
 
 ## Welsh-Powell sırası
@@ -102,6 +108,9 @@ renk kullanır. Dolayısıyla $\chi(G)$ en çok bu sayıdır.
 
 ::: proof
 $v_i$ boyanırken 2. adımdaki $U$ kümesinin en çok $\deg(v_i)$ elemanı vardır. Ayrıca $v_i$'den önce yalnızca $i - 1$ köşe geldiği için en çok $i - 1$ elemanı vardır. Böylece $c(v_i) \le \min(\deg(v_i), i - 1) + 1$ olur ve bu, @eq:col-welsh-powell içindeki $i$ terimidir.
+:::
+
+::: lean prop:col-welsh-powell
 :::
 
 Bu sınır $\Delta(G) + 1$'den hiçbir zaman kötü değildir ve derecesi büyük köşe sayısı az olduğunda daha iyidir. $W_5$ tekerleği için dereceler $5, 3, 3, 3, 3, 3$, terimler $1, 2, 3, 4, 4, 4$ ve sınır 4'tür; bu da $\chi(W_5)$ değeridir. @exr:col-random-orders alıştırması birçok rastgele sırayı dener.

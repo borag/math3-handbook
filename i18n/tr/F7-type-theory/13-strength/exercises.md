@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/13-strength/exercises.md
-source_hash: "fea9bc89"
+source_hash: "20a47ebc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Sonlu küme modelini, Bölüm 2'nin `tstr.Terms` içindeki her tipli terimi üze
 
 ::: exercise exr:tstr-lean-zfset {level=2 lean=true}
 Mathlib'li Lean'de `#check ZFSet` ve `#check @Cardinal.IsInaccessible.univ` komutlarını çalıştırın. Çıktıdaki evren düzeylerini okuyun: `ZFSet.{u}` hangi evrende bulunur ve teorem hangi kardinalin erişilemez olduğunu söyler? Mathlib ile `Cardinal.univ.{0, 1}` kardinalinin erişilemez olduğunu ve `Cardinal.{0}` tipinin kardinali olduğunu ispatlayın, ardından bunu @fig:tstr-universes içindeki $\kappa_0$ ile ilişkilendirin.
+:::
+
+::: lean exr:tstr-lean-zfset
 :::
 
 ::: exercise exr:tstr-system-t {level=3}

@@ -1,7 +1,7 @@
 ---
 title: Jacobi üçlü çarpımı
 source: content/D2-combinatorics/05-partition-identities/05-ptid-triple-product.md
-source_hash: "5fda5bc3"
+source_hash: "bc807ed4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Beşgen sayı teoreminin, ikinci bir değişkeni olan bir atası vardır. C. G. 
 
 Bu kısımdaki çarpımların çarpanları $1 + x q^j$ ve $1 + x^{-1} q^j$ biçimindedir. Katsayıları $x$ değişkenli Laurent polinomları, yani $k \in \mathbb{Z}$ olmak üzere $\sum_k c_k x^k$ biçiminde sonlu toplamlar olan $q$ değişkenli formal kuvvet serileriyle çalışırız. Böyle seriler her zamanki gibi toplanabilir ve çarpılabilir, çünkü bir çarpımın her katsayısı sonlu bir toplamdır.
 
-::: theorem thm:ptid-triple-product (Jacobi üçlü çarpımı)
+::: theorem thm:ptid-triple-product (Jacobi üçlü çarpımı) {lean="none: rests on Wright's bijection"}
 Katsayıları $x$ değişkenli Laurent polinomları olan $q$ değişkenli formal kuvvet serileri olarak,
 $$ \prod_{n \ge 1} (1 - q^n)(1 + x q^n)(1 + x^{-1} q^{n-1}) = \sum_{k = -\infty}^{\infty} x^k q^{k(k+1)/2} , $$ {#eq:ptid-triple-wright}
 ve buna denk olarak
@@ -42,7 +42,7 @@ Wright'ın dönüşümünün $A = \{7, 5, 4, 1\}$, $B = \{3, 0\}$ ikilisi üzeri
 Merdivenler $a(a + 1)/2$ ve $b(b - 1)/2$ hücre içerir. Böylece $\Sigma A + \Sigma B = |\alpha| + |\beta| + a(a + 1)/2 + b(b - 1)/2$ olur, buna karşılık $|\lambda| = ab + |\alpha| + |\beta|$'dır. Fark şudur:
 $$ \frac{a(a + 1)}{2} + \frac{b(b - 1)}{2} - ab = \frac{(a - b)^2 + (a - b)}{2} = \frac{k(k + 1)}{2} . $$ {#eq:ptid-wright-weight}
 
-::: lemma lem:ptid-wright (Wright'ın eşlemesi)
+::: lemma lem:ptid-wright (Wright'ın eşlemesi) {lean="none: a long bijection"}
 Her $k$ tam sayısı için $(A, B) \mapsto \lambda$ dönüşümü, $|A| - |B| = k$ olan ikililerden bütün bölüntülere bir eşlemedir ve $\Sigma A + \Sigma B = |\lambda| + k(k + 1)/2$ olur.
 :::
 
@@ -72,7 +72,7 @@ Bu, $k = 0$ için @eq:ptid-durfee eşitliğidir. @exr:ptid-durfee-rectangle, bun
 
 $x = \pm 1$ iki özdeşlik daha verir. Bunları C. F. Gauss biliyordu.
 
-::: corollary cor:ptid-gauss-identities (Gauss özdeşlikleri)
+::: corollary cor:ptid-gauss-identities (Gauss özdeşlikleri) {lean="none: rests on the triple product"}
 $q$ değişkenli formal kuvvet serileri olarak,
 $$ \sum_{k = -\infty}^{\infty} (-1)^k q^{k^2} = \frac{(q; q)_\infty}{(-q; q)_\infty} \qquad \text{ve} \qquad \sum_{k \ge 0} q^{k(k+1)/2} = \frac{(q^2; q^2)_\infty}{(q; q^2)_\infty} . $$ {#eq:ptid-gauss}
 :::

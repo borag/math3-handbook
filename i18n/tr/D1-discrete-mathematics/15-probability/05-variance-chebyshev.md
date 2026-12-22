@@ -1,7 +1,7 @@
 ---
 title: Varyans ve Chebyshev eşitsizliği
 source: content/D1-discrete-mathematics/15-probability/05-variance-chebyshev.md
-source_hash: "cb3dc070"
+source_hash: "65635faf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Beklenen değer, bir rastgele değişkenin merkezini verir. Değerlerin merkez e
 $X$ sonlu bir uzay üzerinde bir rastgele değişken ve $\mu = \mathbb{E}[X]$ olsun. $X$'in **varyans**ı (variance) şudur:
 $$ \operatorname{Var}(X) = \mathbb{E}\bigl[(X - \mu)^2\bigr] = \sum_{\omega \in \Omega} p(\omega) \bigl(X(\omega) - \mu\bigr)^2 . $$
 Varyansın karekökü $X$'in standart sapmasıdır.
+:::
+
+::: lean def:variance-finite
 :::
 
 Varyans negatif olmayan terimlerin toplamıdır; bu yüzden $\operatorname{Var}(X) \ge 0$'dır. Varyans ancak ve ancak $X$ pozitif ağırlıklı her sonuçta $\mu$'ye eşitse 0'dır. Standart sapmanın birimi $X$'inkiyle aynıdır; varyansı hesaplamak ise daha kolaydır.
@@ -34,6 +37,9 @@ $$ \operatorname{Var}(X + Y) = \operatorname{Var}(X) + \operatorname{Var}(Y) + 2
 $X - \mu$ ve $Y - \nu$ rastgele değişkenleri bağımsızdır, çünkü her $\{X - \mu = s\}$ olayı bir $\{X = s + \mu\}$ olayıdır. @prop:dp-product-mean gereğince son beklenen değer $\mathbb{E}[X - \mu] \, \mathbb{E}[Y - \nu] = 0 \cdot 0$'dır.
 :::
 
+::: lean prop:dp-variance-rules
+:::
+
 Madde 3'ün ispatı yalnızca her ikili için $\mathbb{E}[XY] = \mathbb{E}[X] \, \mathbb{E}[Y]$ olmasını kullanır. Bu yüzden ikişer ikişer bağımsız rastgele değişkenlerin toplamının varyansı, varyanslarının toplamıdır.
 
 ::: example ex:dp-variance-trials (Başarı sayısının varyansı)
@@ -51,6 +57,9 @@ $$ \mathbb{P}(X \ge a) \le \frac{\mathbb{E}[X]}{a} . $$
 
 ::: proof
 $A = \{X \ge a\}$ olsun. Her sonuçta $X \ge a \chi_A$'dır: $A$ üzerinde sağ taraf $a \le X$'tir, $A$ dışında ise $0 \le X$'tir. $\mathbb{E}[X]$ toplamının her terimi, $a \chi_A$ için olan toplamın karşılık gelen teriminden küçük değildir; bu yüzden $\mathbb{E}[X] \ge a \, \mathbb{E}[\chi_A] = a \, \mathbb{P}(A)$'dır.
+:::
+
+::: lean prop:dp-markov
 :::
 
 ::: theorem thm:chebyshev-finite (Chebyshev eşitsizliği)

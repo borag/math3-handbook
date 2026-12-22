@@ -1,7 +1,7 @@
 ---
 title: Soyut veri tipleri
 source: content/D12-algorithms/04-data-structures/01-dst-adt.md
-source_hash: "44b974f5"
+source_hash: "297ab0b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir durum kümesi ile bir işlem listesinin oluşturduğu bütüne **soyut veri 
 Anahtarlar tam sıralı bir kümeden geliyorsa, sıralı bir sözlükte Min, Max, Successor($k$) ve Predecessor($k$) işlemleri de bulunur.
 :::
 
+::: lean def:dst-dictionary
+:::
+
 Bir veri yapısı bir soyut veri tipini gerçekler: durumu kelime RAM belleğinde (@def:amz-word-ram) saklar ve her işlem için bir yöntem verir. Aynı tip için iki yapının maliyetleri farklı olabilir. Saklanan anahtar sayısına $n$ deriz.
 
 Önce üç basit tip gelir. [Yığıt]{.idx} için Push ve Pop işlemleri vardır ve Pop, en son eklenen öğeyi çıkarır. [Kuyruk]{.idx} için Enqueue ve Dequeue işlemleri vardır ve Dequeue, ilk eklenen öğeyi çıkarır. @alg:amz-dynamic-array içindeki dinamik dizi, her işlem için $O(1)$ amortize adımla bir yığıt verir ve iki yığıt bir kuyruk verir (@alg:amz-two-stack-queue). [Bağlı liste]{.idx} her öğeyi, bir sonraki öğenin adresiyle birlikte bir bellek bloğunda saklar. Bilinen bir öğenin yanına öğe ekler ya da oradan öğe çıkarır ve bunu $O(1)$ adımda yapar, ama $i$. öğeye ancak $i$ adım sonra ulaşır. Bir dizi $i$. öğeye tek adımda ulaşır, ama ortaya bir öğe eklemek en çok $n$ öğeyi kaydırır.
@@ -33,6 +36,9 @@ Sonlu bir öğe kümesi saklayan ve her $v$ öğesinin tam sıralı bir kümeden
 - DecreaseKey($v, k$): kuyruktaki bir $v$ öğesi ve $k \le \kappa(v)$ için $\kappa(v) = k$ yapın.
 
 Birleştirilebilir bir öncelik kuyruğunda Union($Q_1, Q_2$) işlemi de bulunur. Bu işlem, iki kuyruğun öğelerini içeren tek bir kuyruk döndürür.
+:::
+
+::: lean def:dst-priority-queue
 :::
 
 DecreaseKey, öğenin anahtarını değil, $v$ öğesinin kendisini adlandırır. Bu yüzden yapı, her öğe için tuttuğu bir işaretçi ya da indis aracılığıyla $v$ öğesini anahtarla arama yapmadan bulabilmelidir. Bir sözlük de en küçük anahtarı bulabilir, ama bir öncelik kuyruğu bir sözlükten daha azına ihtiyaç duyar ve daha hızlı olabilir.

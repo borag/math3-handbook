@@ -1,7 +1,7 @@
 ---
 title: Pólya teoremi
 source: content/D2-combinatorics/10-polya/04-pol-polya.md
-source_hash: "bd650d28"
+source_hash: "4ca95ebf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ burada $a_i$, $i$ renginde olan noktaların sayısıdır. $g \cdot f = f \circ g
 
 ::: definition def:pol-pattern-inventory (Örüntü envanteri)
 $G$'nin $k$ renkle **örüntü envanteri** (pattern inventory), $X \to [k]$ boyamalarının $G$ altındaki $O$ yörüngeleri üzerinden alınan $\sum_O w(O)$ polinomudur.
+:::
+
+::: lean def:pol-pattern-inventory
 :::
 
 Örüntü envanterinde $y_1^{a_1} \cdots y_k^{a_k}$ teriminin katsayısı, boyamalarında her $i$ için $i$ renginde $a_i$ nokta bulunan yörüngelerin sayısıdır. $y_1 = \dots = y_k = 1$ için envanter, bütün yörüngelerin sayısıdır. Siyah ve beyaz renkleri $b$ ve $w$ değişkenleriyle gösterirsek, küpün yüzlerinin envanteri şudur:
@@ -35,9 +38,12 @@ $$ \sum_{O} w(O) = \frac{1}{\lvert G \rvert} \sum_{g \in G} \; \sum_{y \,:\, g \
 $g \cdot y = y$ olan $(g, y)$ ikilileri üzerinden $w(y)$'leri toplayın. $g$'ye göre toplanırsa bu, $\sum_g \sum_{g \cdot y = y} w(y)$ olur. $y$'ye göre toplanırsa $\sum_y \lvert G_y \rvert \, w(y)$ olur. @thm:pol-burnside ispatındaki gibi, bir $O$ yörüngesinin noktaları $(\lvert G \rvert / \lvert O \rvert) \, w(O)$'ye eşit $\lvert O \rvert$ terim verir ve bunların toplamı $\lvert G \rvert \, w(O)$ eder.
 :::
 
+::: lean lem:pol-weighted-burnside
+:::
+
 $w \equiv 1$ için lemma @thm:pol-burnside ile aynıdır.
 
-::: theorem thm:pol-polya (Pólya teoremi)
+::: theorem thm:pol-polya (Pólya teoremi) {lean="none: rests on the weighted Burnside lemma and the count of fixed colourings by cycles"}
 $G$, $X$ üzerinde bir permütasyon grubu olsun. $G$'nin $k$ renkle örüntü envanteri, $Z(G)$ devir indeksinde her $p_j$ yerine şu kuvvet toplamının konmasıyla elde edilir:
 $$ p_j = y_1^j + y_2^j + \dots + y_k^j . $$ {#eq:pol-power-sum}
 :::

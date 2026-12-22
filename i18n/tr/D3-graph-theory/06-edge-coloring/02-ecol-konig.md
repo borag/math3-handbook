@@ -1,7 +1,7 @@
 ---
 title: Kőnig'in doğru boyama teoremi
 source: content/D3-graph-theory/06-edge-coloring/02-ecol-konig.md
-source_hash: "f863f23b"
+source_hash: "3400f676"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\alpha$ ve $\beta$ iki renk olsun. Bu iki renkteki ayrıtlar, her köşenin der
 
 ## Teorem
 
-::: theorem thm:ecol-konig (Kőnig'in ayrıt boyama teoremi)
+::: theorem thm:ecol-konig (Kőnig'in ayrıt boyama teoremi) {lean="none: Mathlib has no chromatic index; the swap along alternating paths is long"}
 Her iki parçalı $G$ çizgesi için $\chi'(G) = \Delta(G)$ olur.
 :::
 
@@ -62,7 +62,7 @@ $X$'in bir köşesinin derecesinin $\Delta$'dan küçük olduğunu varsayın. O 
 
 İkinci ispat Hall teoremini @thm:fctr-regular-bipartite aracılığıyla kullanır. Birinci ispat bir algoritma verir ve eşlemeler üzerine bir teoreme ihtiyaç duymaz. Her ispat yan ürün olarak eşlemeler hakkında bir olgu verir.
 
-::: corollary cor:ecol-regular-bipartite (En büyük dereceli köşelerden geçen bir eşleme)
+::: corollary cor:ecol-regular-bipartite (En büyük dereceli köşelerden geçen bir eşleme) {lean="none: rests on Kőnig's line coloring theorem"}
 En az bir ayrıtı olan her iki parçalı $G$ çizgesinin, derecesi $\Delta(G)$ olan bütün köşeleri örten bir eşlemesi vardır. Ayrıtları böyle $\Delta(G)$ eşlemeye ayrılır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/15-probability/exercises.md
-source_hash: "f3f713c8"
+source_hash: "cc3c9436"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ def expect {Ω : Type} [Fintype Ω] (p : Ω → ℚ) (X : Ω → ℚ) : ℚ := �
 2. `expect p (fun ω => c * X ω) = c * expect p X` eşitliğini ispatlayın. (`Finset.mul_sum` kullanın.)
 3. `A : Finset Ω` için `fun ω => if ω ∈ A then 1 else 0` gösterge fonksiyonunun beklenen değerinin `∑ ω ∈ A, p ω` olduğunu ispatlayın.
 4. Üç ispattan hangisi $p \ge 0$ ve $\sum p = 1$ koşullarını kullanır?
+:::
+
+::: lean exr:dp-lean-linearity
 :::
 
 ::: exercise exr:dp-coupon-tail {level=3}

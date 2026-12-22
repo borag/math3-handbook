@@ -1,7 +1,7 @@
 ---
 title: Mantel teoremi
 source: content/D3-graph-theory/08-turan/01-tur-mantel.md
-source_hash: "71b5a6a8"
+source_hash: "f90e15ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ \sum_v (\deg v)^2 \ge \frac{1}{n} \Big( \sum_v \deg v \Big)^2 = \frac{4 e(G)^
 
 ## Sınırın üstündeki üçgenler
 
-::: proposition prop:tur-triangle-count (Çok ayrıt çok üçgen verir)
+::: proposition prop:tur-triangle-count (Çok ayrıt çok üçgen verir) {lean="none: a long counting argument over the edges"}
 $n$ köşeli ve $m$ ayrıtlı bir $G$ çizgesinde en az $\dfrac{m (4m - n^2)}{3n}$ üçgen vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kelime RAM
 source: content/D12-algorithms/01-ram-amortized/01-amz-ram.md
-source_hash: "0d60c554"
+source_hash: "a0f52f34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $w \geq 1$ bir tam sayı, yani kelime büyüklüğü olsun. $M[0], M[1], M[2], \
 3. bir karşılaştırma sağlanıyorsa ya da her durumda, programın başka bir talimatına atlamak.
 
 $n$ büyüklüğünde bir girdi $n$ kelimeyi doldurur ve $w \geq \log_2 n$ olduğunu varsayarız. Bir çalıştırmanın maliyeti, adım sayısıdır.
+:::
+
+::: lean def:amz-word-ram
 :::
 
 @fig:amz-ram makineyi gösteriyor. $a[1..n]$ dizisi, bir $b$ başlangıç adresinden itibaren ardışık adresli kelimeleri doldurur, yani $a[i]$ değeri $b + i - 1$ adresindedir. Bir toplama adresi verir, bir okuma da $a[i]$ değerini verir. Modele adını veren rastgele erişim budur: her kelimenin okunma maliyeti, nerede olursa olsun aynıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Talagrand eşitsizliği"
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "88ec27b9"
+source_hash: "880764b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ ve $x = (3, 3)$ o
 
 Koordinatlar üzerindeki her ağırlık seçimi $x$'i $A$'dan uzak bıraktığında dışbükey uzaklık büyüktür. Sonraki lemma bunun bir yönünü ispatlar.
 
-::: lemma lem:expo-weights (Ağırlıklar alt sınırlar verir)
+::: lemma lem:expo-weights (Ağırlıklar alt sınırlar verir) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 $A \subseteq \Omega$ boş olmayan bir küme, $x \in \Omega$ olsun ve $a \in \mathbb{R}^N$ için her $i$'de $a_i \ge 0$ ve $|a| = 1$ olsun. O zaman
 $$ d_T(x, A) \ge \min_{y \in A} \sum_{i : x_i \ne y_i} a_i . $$
 :::
@@ -42,7 +42,7 @@ $\mu_y \ge 0$ ve $\sum_y \mu_y = 1$ ile $v = \sum_{y \in A} \mu_y u(x, y)$ olsun
 
 $\xi = (\xi_1, \dots, \xi_N)$, $\Omega$'nın koordinatları bağımsız olan rastgele bir noktası olsun. $A \subseteq \Omega$ için $\mathbb{P}(\xi \in A)$ yerine $\mathbb{P}(A)$ yazarız. Sonraki teoreme **Talagrand eşitsizliği** (Talagrand's inequality) denir.
 
-::: theorem thm:expo-talagrand (Talagrand eşitsizliği)
+::: theorem thm:expo-talagrand (Talagrand eşitsizliği) {lean="none: Talagrand's inequality is not in Mathlib; the induction is long"}
 $A \subseteq \Omega$ ve $\mathbb{P}(A) > 0$ olsun. O zaman
 $$ \mathbb{E}\big[ e^{d_T(\xi, A)^2/4} \big] \le \frac{1}{\mathbb{P}(A)} , $$ {#eq:expo-talagrand-moment}
 ve her $t \ge 0$ için
@@ -51,7 +51,7 @@ $$ \mathbb{P}(A) \, \mathbb{P}\big( d_T(\xi, A) \ge t \big) \le e^{-t^2/4} . $$ 
 
 İspat, analizden bir olgu gerektirir.
 
-::: lemma lem:expo-exponent (Tümevarım için bir sınır)
+::: lemma lem:expo-exponent (Tümevarım için bir sınır) {lean="none: a real inequality whose proof is a case study of a function; the proof is long"}
 $0 \le r \le 1$ olan her $r$ için $r^{-\lambda} e^{(1 - \lambda)^2/4} \le 2 - r$ olan bir $\lambda \in [0, 1]$ vardır; burada $r = 0$ için de $r^{-0} = 1$'dir.
 :::
 
@@ -97,7 +97,7 @@ $f \colon \Omega \to \{0, 1, 2, \dots\}$ bir fonksiyon olsun. $f(y) \ge s$ olan 
 
 $y$'nin $I$'daki koordinatları, öteki koordinatlar ne olursa olsun $f \ge s$ olduğuna sertifika olur. Bir en uzun artan alt dizinin uzunluğu sertifikalanabilirdir: artan bir alt dizinin $s$ terimi, uzunluğun en az $s$ olduğuna sertifika olur. $G(n, p)$'nin ayrıt sayısı, sertifika olarak $s$ ayrıtın $s$ ikilisiyle, sertifikalanabilirdir.
 
-::: theorem thm:expo-certifiable (Sertifikalanabilir fonksiyonların yoğunlaşması)
+::: theorem thm:expo-certifiable (Sertifikalanabilir fonksiyonların yoğunlaşması) {lean="none: rests on thm:expo-talagrand"}
 $f$ sertifikalanabilir olsun, $x$ ile $x'$ bir koordinatta farklı olduğunda hep $|f(x) - f(x')| \le 1$ olsun ve $X = f(\xi)$ olsun. Her $b \ge 1$ tam sayısı ve her $t > 0$ için
 $$ \mathbb{P}\big( X \le b - t\sqrt{b} \big) \, \mathbb{P}(X \ge b) \le e^{-t^2/4} . $$ {#eq:expo-certifiable}
 :::
@@ -112,7 +112,7 @@ $$ \sum_{i : y_i \ne z_i} a_i = \frac{k}{\sqrt{|I|}} \ge \frac{t \sqrt{b}}{\sqrt
 
 $X$'in bir [[median|ortancasının]], $\mathbb{P}(X \le m) \ge 1/2$ ve $\mathbb{P}(X \ge m) \ge 1/2$ olan bir $m$ sayısı olduğunu anımsayın. Tam sayı değerli bir $X$'in tam sayı olan bir ortancası vardır: $\mathbb{P}(X \le m) \ge 1/2$ olan en küçük $m$ tam sayısı; bunun için $\mathbb{P}(X \ge m) = 1 - \mathbb{P}(X \le m - 1) > 1/2$'dir.
 
-::: corollary cor:expo-median (Ortanca etrafında yoğunlaşma)
+::: corollary cor:expo-median (Ortanca etrafında yoğunlaşma) {lean="none: rests on thm:expo-certifiable"}
 $f$ ve $X$, @thm:expo-certifiable teoremindeki gibi, $m$, $X$'in tam sayı olan bir ortancası ve $t > 0$ olsun.
 
 1. $m \ge 1$ ise $\mathbb{P}(X \le m - t\sqrt{m}) \le 2 e^{-t^2/4}$.

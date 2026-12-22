@@ -1,7 +1,7 @@
 ---
 title: Zincirleme ile özetleme
 source: content/D12-algorithms/04-data-structures/06-dst-chaining.md
-source_hash: "d763573d"
+source_hash: "919eeb4a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$
 Özet fonksiyonunu evrensel bir aileden rastgele çekmeye **evrensel özetleme** (universal hashing) denir.
 :::
 
+::: lean def:dst-universal-family
+:::
+
 $h(x)$ gözler üzerinde düzgün dağılıyorsa ve farklı anahtarlar için bağımsızsa çakışma olasılığı tam $1/m$'dir. Bu varsayıma [basit düzgün özetleme]{.idx} denir. Bu bir özet fonksiyonları modelidir, bir yöntem değildir: $U$'nun tamamı için bağımsız rastgele değerlerden oluşan bir tablo çok büyük olurdu. Evrensel bir aile, $h$'nin küçük bir tanımıyla çakışmalar için aynı sınırı verir.
 
 ::: theorem thm:dst-chaining (Zincirlemede beklenen maliyet)
@@ -50,6 +53,9 @@ Zincirlemeli bir tablo $m$ gözde $n$ anahtar tutsun, $\alpha = n/m$ olsun ve $h
 
 ::: proof
 $k_1, \dots, k_n$ tablodaki anahtarlar olsun ve $I_j$, $h(k_j) = h(k)$ olayının [[indicator-variable|göstergesi]] olsun. $k$ tabloda değilse her $j$ için $k_j \ne k$ olur, bu yüzden $\mathbb{E}[I_j] \le 1/m$'dir. Zincirin uzunluğu $\sum_j I_j$'dir ve beklenen değerin doğrusallığı gereğince ortalaması en çok $n/m = \alpha$'dır. $k = k_i$ ise $I_i = 1$ olur ve diğer $n - 1$ terimin her birinin ortalaması en çok $1/m$'dir, bu yüzden ortalama en çok $1 + (n - 1)/m < 1 + \alpha$'dır. Her işlem $h(k)$'yi hesaplar ve bir zinciri tarar.
+:::
+
+::: lean thm:dst-chaining
 :::
 
 Beklenen değer $h$'nin seçimi üzerinden alınır ve anahtarlar $h$ çekilmeden önce sabitlenir. Hiçbir girdi kötü değildir ama her tablo şanssız olabilir. Basit düzgün özetleme altında @thm:dst-chaining teoreminin sınırları aynı ispatla geçerlidir. Carter ve Wegman [@carter1979] aşağıdaki aileyi verdi.

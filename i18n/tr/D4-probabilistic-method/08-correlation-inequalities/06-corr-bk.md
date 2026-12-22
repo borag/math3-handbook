@@ -1,7 +1,7 @@
 ---
 title: "Ayrık gerçekleşme"
 source: content/D4-probabilistic-method/08-correlation-inequalities/06-corr-bk.md
-source_hash: "34074ee9"
+source_hash: "aa9efc20"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $n = 4$ ve $\mathcal{A}$, en az $2$ elemanı olan kümelerin yukarı kümesi ols
 
 ## Van den Berg ve Kesten eşitsizliği
 
-::: theorem thm:corr-bk (Van den Berg ve Kesten eşitsizliği)
+::: theorem thm:corr-bk (Van den Berg ve Kesten eşitsizliği) {lean="none: the van den Berg-Kesten inequality is not in Mathlib; the proof is long"}
 $n \ge 0$, her $p_i$, $[0, 1]$'de olmak üzere $p = (p_1, \dots, p_n)$ olsun ve $\mathcal{A}, \mathcal{B}$, $[n]$'nin alt kümelerinden oluşan yukarı kümeler olsun. O zaman
 $$ \mu_p(\mathcal{A} \square \mathcal{B}) \le \mu_p(\mathcal{A}) \, \mu_p(\mathcal{B}) . $$ {#eq:corr-bk}
 :::

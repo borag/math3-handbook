@@ -1,7 +1,7 @@
 ---
 title: Dual taban
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "651a058f"
+source_hash: "4df25ce8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $b_1, \dots, b_n$, $V$'nin bir tabanı olsun. $V$ içindeki her $v$, tek bir ska
 ::: definition def:dual-basis (Dual taban)
 $b_1, \dots, b_n$, $V$'nin bir tabanı olsun. **Dual taban** (dual basis), şu koşulu sağlayan $\varphi_1, \dots, \varphi_n$ fonksiyonelleri listesidir:
 $$ \varphi_i(b_j) = \delta_{ij} = \begin{cases} 1 & \text{eğer } i = j , \\ 0 & \text{eğer } i \neq j . \end{cases} $$ {#eq:dual-delta}
+:::
+
+::: lean def:dual-basis
 :::
 
 @thm:fld-free-on-basis gereğince, tabanda bu değerleri alan tek bir $\varphi_i \colon V \to F$ doğrusal dönüşümü vardır. Bu yüzden tanım anlamlıdır. $\varphi_i$ fonksiyoneli $i$. koordinattır: $\varphi_i(v) = c_i$. $\delta_{ij}$ sembolü Kronecker deltasıdır.

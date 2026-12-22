@@ -1,7 +1,7 @@
 ---
 title: Basit tipli λ-hesabı
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "cd98390b"
+source_hash: "00fd549e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,16 @@ $o, o', o'', \dots$ temel tiplerinden oluşan bir küme ve $\alpha, \beta, \gamm
 $A \to B$, $A$'dan $B$'ye giden fonksiyonların tipidir. Ok sağa doğru gruplanır: $A \to B \to C$, $A \to (B \to C)$ demektir; bu, $A$ tipinde bir argüman alıp $B \to C$ tipinde bir fonksiyon veren fonksiyonların tipidir.
 :::
 
+::: lean def:stlc-type
+:::
+
 Basit tipler, önerme mantığının formülleri gibi kurulur: atomlar önerme değişkenlerine, ok da tek bağlaca karşılık gelir. Bu yüzden bütün tiplerle ilgili bir iddia [[induction-on-formulas|formüller üzerinde tümevarım]] ile ispatlanır. Bir tip bir ağaçtır ve iki tip, aynı ağaç olduklarında eşittir. Temel tipler, Lean'in `Nat` tipi gibi verilmiş kümeleri temsil eder. Tip değişkenleri herhangi bir tipi temsil eder; bir terimin tipinin hesaplandığı @sec:stlc-inference kısmında bunlara ihtiyaç vardır.
 
 ::: definition def:stlc-context (Tipleme bağlamı)
 $x_1, \dots, x_n$ değişkenleri birbirinden farklı olan, tipli değişkenlerin $\Gamma = x_1 : A_1, \dots, x_n : A_n$ biçimindeki sonlu bir listesine **tipleme bağlamı** (typing context) denir. $\{ x_1, \dots, x_n \}$ kümesi, $\Gamma$'nın tanım kümesi $\operatorname{dom}(\Gamma)$'dır. $x \notin \operatorname{dom}(\Gamma)$ olan bir değişken için $\Gamma, x : A$ bağlamı, sonuna $x : A$ eklenmiş $\Gamma$'dır. Boş bağlam hiçbir şey yazılmadan gösterilir: $\vdash M : A$, $\emptyset \vdash M : A$ demektir.
+:::
+
+::: lean def:stlc-context
 :::
 
 Bir bağlam, bir terimin serbest değişkenlerinin tiplerini listeler; tıpkı bir doğal çıkarım ispatının varsayımlarının, ispatın varsaydığı formülleri listelemesi gibi. Her değişken bir kez geçtiği için listenin sırası aşağıdaki kurallar açısından önemli değildir.
@@ -37,6 +43,9 @@ Serbest değişkenler, α-denklik, yerine koyma ve β-indirgeme Bölüm 1'deki g
 $\Gamma \vdash M : A$ biçimindeki bir ifadeye **tipleme yargısı** (typing judgement) denir; bu ifade “$M$, $\Gamma$ bağlamında $A$ tipindedir” diye okunur. Bir yargı, şu üç kuralla kurulan sonlu bir ağacın sonucuysa Church biçimindeki **basit tipli λ-hesabı** (simply typed λ-calculus) içinde türetilebilirdir:
 $$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ şunun içinde: } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
 Burada ${\to}\mathrm{I}$ kuralında $x$, $\operatorname{dom}(\Gamma)$ içinde değildir. Böyle bir ağaç bir tipleme türetimidir. Curry biçiminde $M$ ve $N$ saf λ-terimleridir ve ${\to}\mathrm{I}$ kuralı, $\Gamma, x : A \vdash M : B$ yargısından $\Gamma \vdash \lambda x.M : A \to B$ sonucunu çıkarır. Bir $M$ terimi, bazı $\Gamma$ ve $A$ için $\Gamma \vdash M : A$ türetilebiliyorsa tiplenebilirdir.
+:::
+
+::: lean def:stlc-typing
 :::
 
 $\Gamma \vdash M : A$ yargısı F2'deki $\vdash$ işaretini kullanır; orada $\Gamma \vdash \varphi$, $\varphi$'nin $\Gamma$'dan türetilebildiğini söyler. Bu eşleşme bir söz oyunu değildir. Bir tipleme türetiminden terimler silinirse kurallar, F2'nin koşullu önerme kurallarına dönüşür: var bir varsayımdır, ${\to}\mathrm{I}$, $\to$ için giriş kuralıdır, ${\to}\mathrm{E}$ ise modus ponens'tir. Kuralların adları buradan gelir ve Bölüm 3 bu eşleşmeyi anlatır.

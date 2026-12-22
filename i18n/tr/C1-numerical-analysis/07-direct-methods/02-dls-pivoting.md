@@ -1,7 +1,7 @@
 ---
 title: Pivotlama
 source: content/C1-numerical-analysis/07-direct-methods/02-dls-pivoting.md
-source_hash: "5a68883b"
+source_hash: "b87f03d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Küçük çarpanlar elemanların büyümesini durdurmaz. Elemanların büyüklü
 $A$ üzerindeki yok etmenin **pivot büyüme çarpanı** (pivot growth factor) şudur:
 $$ \rho_n = \frac{\max_{i, j, k} \lvert a_{ij}^{(k)} \rvert}{\max_{i, j} \lvert a_{ij} \rvert} , $$
 Burada $A^{(1)} = A, A^{(2)}, \dots, A^{(n)} = U$ yok etmenin matrisleridir.
+:::
+
+::: lean def:dls-growth-factor
 :::
 
 Go fonksiyonu `Growth` aynı döngüleri çalıştırır ve en büyük elemanı tutar:

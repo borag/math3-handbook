@@ -1,7 +1,7 @@
 ---
 title: 2-faktörler
 source: content/D3-graph-theory/03-factors/03-fctr-two-factors.md
-source_hash: "53f30396"
+source_hash: "9a05bb05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Petersen'in 2-faktör teoremi
 
-::: theorem thm:fctr-petersen-two-factor (Petersen'in 2-faktör teoremi)
+::: theorem thm:fctr-petersen-two-factor (Petersen'in 2-faktör teoremi) {lean="none: needs Euler tours and Kőnig's theorem on regular bipartite graphs; the proof is long"}
 $k \ge 1$ olsun. Her $2k$-düzenli çizgenin bir 2-faktörü vardır.
 :::
 
@@ -32,7 +32,7 @@ Solda: 4-düzenli bir çizge olan sekizyüzlü ve oklarla gösterilen $0\,1\,3\,
 @fig:fctr-euler-split içindeki mükemmel eşleme $0 \to 2 \to 4 \to 0$ ve $1 \to 3 \to 5 \to 1$ oklarını verir, bu yüzden 2-faktör iki üçgendir (düz çizgi). Öbür ayrıtlar $0\,1\,2\,3\,4\,5$ altıgenini (kesikli çizgi), yani ikinci bir 2-faktörü oluşturur.
 :::
 
-::: corollary cor:fctr-two-factorable (Çift dereceli düzenli çizgeler)
+::: corollary cor:fctr-two-factorable (Çift dereceli düzenli çizgeler) {lean="none: rests on Petersen's 2-factor theorem"}
 $k \ge 1$ için her $2k$-düzenli çizge 2-faktörize edilebilir.
 :::
 
@@ -100,7 +100,7 @@ $K_{2k+1}$ tam çizgesi $2k$-düzenlidir ve Walecki 1880'lerde onun bir Hamilton
 $K_7$'nin Walecki ayrışımıyla üç Hamilton döngüsüne ayrılışı; 6 köşesi $\infty$ yerine geçer. $i$. döngü 6'dan $i$'ye gider, altıgenin içinde paralel kirişler boyunca zikzak çizerek $i + 3$'e varır ve 6'ya döner. 6 köşesi merkezin biraz dışındadır, böylece hiçbir çap ondan geçmez.
 :::
 
-::: theorem thm:fctr-walecki (Walecki)
+::: theorem thm:fctr-walecki (Walecki) {lean="none: Mathlib has no Hamiltonian decompositions; the explicit construction is long"}
 Her $k \ge 1$ için $K_{2k+1}$ tam çizgesinin bir Hamilton ayrışımı vardır.
 :::
 

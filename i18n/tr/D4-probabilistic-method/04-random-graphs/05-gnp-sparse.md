@@ -1,7 +1,7 @@
 ---
 title: "Seyrek rastgele çizgeler"
 source: content/D4-probabilistic-method/04-random-graphs/05-gnp-sparse.md
-source_hash: "b1f1468c"
+source_hash: "0cb31d1c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ olur ve bunun $k/n$ katı, @fig:gnp-sparse içindeki noktaları verir.
 $G(1000, 0.5/1000)$'in bir örneği (tohum 2026). (a) En büyük sekiz bileşen; hepsi ağaçtır. (b) $k$ köşeli bileşenlerde bulunan köşelerin oranı (sütunlar) ve $k^{k - 1} c^{k - 1} e^{-ck} / k!$ limiti (noktalar).
 :::
 
-::: theorem thm:gnp-subcritical (Kritik altı faz)
+::: theorem thm:gnp-subcritical (Kritik altı faz) {lean="none: exploration of components and branching estimates; the proof is long"}
 $0 < c < 1$, $p = c/n$ ve $\alpha = c - 1 - \ln c$ olsun. O zaman $\alpha > 0$'dır ve her $K > 1/\alpha$ sabiti için yüksek olasılıkla
 
 1. $G(n, p)$'nin her bileşeninin en çok bir döngüsü vardır ve
@@ -29,7 +29,7 @@ $0 < c < 1$, $p = c/n$ ve $\alpha = c - 1 - \ln c$ olsun. O zaman $\alpha > 0$'d
 
 Bir teta çizgesi, iç köşeleri ayrık üç yolla birleştirilen iki köşedir. Sekiz biçimli bir çizge, bir ortak köşesi olan iki döngüdür. Bir halter çizgesi, ayrık iki döngü ve onları birleştiren bir yoldur.
 
-::: lemma lem:gnp-two-cycles (Bir bileşende iki döngü)
+::: lemma lem:gnp-two-cycles (Bir bileşende iki döngü) {lean="none: a structural lemma on connected graphs with long case analysis"}
 $F$, $e_F \ge v_F + 1$ olan bağlantılı bir çizge olsun. O zaman $F$ bir teta çizgesi, sekiz biçimli bir çizge ya da bir halter çizgesi içerir. Bunların $k$ köşeli olan her birinin $k + 1$ ayrıtı vardır ve köşeleri, $v_1 v_2, \dots, v_{k - 1} v_k$ ayrıt olacak ve öteki iki ayrıt bazı $a, b$ için $v_1 v_a$ ve $v_k v_b$ olacak biçimde $v_1, \dots, v_k$ olarak listelenebilir.
 :::
 
@@ -63,7 +63,7 @@ $1/\alpha$ sabiti doğru sabittir: en büyük bileşenin yüksek olasılıkla $(
 
 ## Kısa döngüler
 
-::: proposition prop:gnp-cycles-poisson (Kısa döngüler Poisson dağılımlıdır)
+::: proposition prop:gnp-cycles-poisson (Kısa döngüler Poisson dağılımlıdır) {lean="none: rests on the method of moments"}
 $c > 0$, $p = c/n$ olsun ve $Y_k$, sabit bir $k \ge 3$ için, $G(n, p)$ içindeki $k$ uzunluğundaki döngülerin sayısı olsun. O zaman $Y_k$ dağılımda, beklenen değeri $\lambda_k = c^k / (2k)$ olan Poisson dağılımına yakınsar. Özel olarak $\mathbb{P}(G(n, c/n) \text{ üçgen içermez}) \to e^{-c^3/6}$ olur.
 :::
 

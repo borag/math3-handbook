@@ -1,7 +1,7 @@
 ---
 title: Euleryen sayılar
 source: content/D2-combinatorics/03-permutation-statistics/04-pst-eulerian.md
-source_hash: "24fe027f"
+source_hash: "a5ecc2f6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $1 \le k \le n$ için $\operatorname{des}(w) = k - 1$ olan $w \in S_n$ permütas
 
 Yani $A_n(x) = \sum_{w \in S_n} x^{\operatorname{des}(w) + 1}$ olur; bu, $\operatorname{des} + 1$ istatistiğinin üreteç polinomudur. Bir birimlik kaydırma aşağıdaki özdeşlikleri daha sade yapar. Knuth'u izliyoruz [@knuth1998, Kısım 5.1.3]; başka kitaplar $\operatorname{des}(w) = k$ ile sayar ve indisi kaydırır. $n = 3$ için $123$ permütasyonunun hiç inişi yoktur, $132$, $213$, $231$ ve $312$ permütasyonlarının birer inişi, $321$ permütasyonunun iki inişi vardır. Böylece $A(3, 1) = 1$, $A(3, 2) = 4$, $A(3, 3) = 1$ olur.
 
-::: proposition prop:pst-eulerian-recurrence (Euleryen sayılar için indirgeme bağıntısı)
+::: proposition prop:pst-eulerian-recurrence (Euleryen sayılar için indirgeme bağıntısı) {lean="none: insertion bijection on descents, long"}
 $A(1, 1) = 1$ olur ve $n \ge 2$ ile $1 \le k \le n$ için şu bağıntı geçerlidir:
 $$ A(n, k) = k \, A(n - 1, k) + (n - k + 1) \, A(n - 1, k - 1) , $$ {#eq:pst-eulerian-rec}
 burada $A(n - 1, 0) = A(n - 1, n) = 0$ alınır. Ayrıca $A(n, k) = A(n, n + 1 - k)$ olur.
@@ -39,7 +39,7 @@ Solda Pascal üçgeni, $n$ satırında $\binom{n-1}{k-1}$. Sağda Euleryen üçg
 
 ## Worpitzky özdeşliği
 
-::: theorem thm:pst-worpitzky (Worpitzky özdeşliği)
+::: theorem thm:pst-worpitzky (Worpitzky özdeşliği) {lean="none: rests on the Eulerian recurrence or barred permutations"}
 Her $n \ge 1$ için $x$ değişkenli polinomlar olarak şu eşitlik vardır:
 $$ x^n = \sum_{k=1}^{n} A(n, k) \binom{x + k - 1}{n} . $$ {#eq:pst-worpitzky}
 :::
@@ -64,7 +64,7 @@ Nokta olarak çizilmiş $f \colon [n] \to [x]$ kelimeleri, $w(f)$ permütasyonla
 
 ## Euler'in serisi
 
-::: theorem thm:pst-eulerian-gf (Kuvvetler serisi)
+::: theorem thm:pst-eulerian-gf (Kuvvetler serisi) {lean="none: rests on Worpitzky"}
 Her $n \ge 1$ için formal kuvvet serileri olarak şu eşitlik vardır:
 $$ \sum_{m \ge 0} m^n x^m = \frac{A_n(x)}{(1 - x)^{n+1}} . $$ {#eq:pst-eulerian-gf}
 :::

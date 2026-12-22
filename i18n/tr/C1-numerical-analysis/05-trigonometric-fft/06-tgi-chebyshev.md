@@ -1,7 +1,7 @@
 ---
 title: FFT ile Chebyshev katsayıları
 source: content/C1-numerical-analysis/05-trigonometric-fft/06-tgi-chebyshev.md
-source_hash: "bf611c69"
+source_hash: "a8669dc5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Açıları bütün çembere genişletin: $j = 0, \dots, 2n - 1$ için $\theta_j 
 $y_0, \dots, y_n$ gerçek sayılarının **ayrık kosinüs dönüşümü** (discrete cosine transform), şu listedir:
 $$ Y_k = \sum_{j = 0}^{n}{}'' \, y_j \cos \frac{jk\pi}{n}, \qquad k = 0, \dots, n , $$
 Burada çift üs işareti, $j = 0$ ve $j = n$ terimlerini yarıya indirir.
+:::
+
+::: lean def:tgi-dct
 :::
 
 Başka kosinüs dönüşümleri örnekleri $(j + \frac{1}{2})\pi/n$ orta noktalarına yerleştirir. Resimler için kullanılan JPEG biçimi bunlardan birini kullanır.

@@ -1,7 +1,7 @@
 ---
 title: İnvolüsyon ilkesi
 source: content/D2-combinatorics/01-involutions/05-invol-garsia-milne.md
-source_hash: "a8c6eb9e"
+source_hash: "bac392d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $A$ ve $B$ işaretli kümelerinin işaretli toplamları aynı olsun ve her birin
 
 ## İlke
 
-::: theorem thm:invol-garsia-milne (İnvolüsyon ilkesi)
+::: theorem thm:invol-garsia-milne (İnvolüsyon ilkesi) {lean="none: the iteration of four maps and its termination is a long proof"}
 $A$ ve $B$ sonlu işaretli kümeler olsun. $f: A \to B$, her $a$ için $\operatorname{sgn} f(a) = \operatorname{sgn} a$ koşulunu sağlayan bir eşleme olsun. $\alpha$ ve $\beta$ sırasıyla $A$ ve $B$ kümelerinin, bütün sabit noktaları pozitif olan işaret değiştiren involüsyonları olsun. $a \in \operatorname{Fix} \alpha$ için önce $f$ uygulayın, sonra sırayla $\beta$, $f^{-1}$, $\alpha$, $f$ dönüşümlerini uygulayın. Bu, bir $f$ adımından sonra $\operatorname{Fix} \beta$ içinden bir eleman ilk kez görünene kadar sürer. Bu süreç durur ve $a$'yı o elemana götüren $\Phi$ dönüşümü bir $\operatorname{Fix} \alpha \to \operatorname{Fix} \beta$ eşlemesidir.
 :::
 

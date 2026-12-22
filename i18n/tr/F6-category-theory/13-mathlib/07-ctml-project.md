@@ -1,7 +1,7 @@
 ---
 title: "Küçük bir proje"
 source: content/F6-category-theory/13-mathlib/07-ctml-project.md
-source_hash: "bbce2277"
+source_hash: "ae730505"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ def half (j : Fin 8) : Fin 4 := ⟨j.val / 2, by omega⟩
 `i ⟶ j` morfizması `leOfHom` ile `i ≤ j` verir, bu yüzden `h` `f i ≤ f j` verir ve `homOfLE` `f i ⟶ f j` morfizmasını verir. `map_id` ve `map_comp` aksiyomları iki `f i ⟶ f k` morfizmasını karşılaştırır ve bunların herhangi ikisi eşittir.
 :::
 
+::: lean prop:ctml-functor-monotone
+:::
+
 $\mathbb{N}$ üzerindeki ardıl fonksiyonu bir örnektir. `Nat.succ_le_succ` lemması $m \le n$'yi $m + 1 \le n + 1$'e götürür, bu yüzden monotonluğu ispatlar.
 ```lean
 def succF : ℕ ⥤ ℕ := Monotone.functor (f := Nat.succ) (fun _ _ h => Nat.succ_le_succ h)
@@ -46,6 +49,9 @@ Mathlib'de `GaloisConnection l u`, bütün `a` ve `b` için `l a ≤ b ↔ a ≤
 
 ::: proof
 @prop:ctml-preorder-thin gereğince `l a ⟶ b` tipinin, `l a ≤ b` olduğunda bir elemanı vardır, öbür durumda hiç elemanı yoktur. `a ⟶ u b` tipinin, `a ≤ u b` olduğunda bir elemanı vardır, öbür durumda hiç elemanı yoktur. Galois bağlantısı gereğince iki koşul denktir, bu yüzden iki tip arasında birebir örten bir fonksiyon vardır. `Adjunction.mkOfHomEquiv`'in doğallık eşitlikleri, bir ön sıralamanın kaynağı ve hedefi aynı olan iki morfizmasını karşılaştırır, bu yüzden sağlanırlar. Mathlib `gc.adjunction`'ı bu yolla kurar.
+:::
+
+::: lean thm:ctml-galois-adjunction
 :::
 
 `dbl` ve `half` için Galois bağlantısı, ancak ve ancak $i \le \lfloor j/2 \rfloor$ ise $2i \le j$ olduğunu söyler. Tanımlar açıldıktan sonra `omega` taktiği bunu ispatlar.

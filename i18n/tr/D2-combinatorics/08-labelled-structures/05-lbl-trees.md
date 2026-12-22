@@ -1,7 +1,7 @@
 ---
 title: Etiketli ağaçlar ve dönüşümler
 source: content/D2-combinatorics/08-labelled-structures/05-lbl-trees.md
-source_hash: "d91181f5"
+source_hash: "86017a9a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\mathcal{T}$, köşe kümesi bir $n \ge 1$ için $[n]$ olan [[rooted-tree|kökl
 $[9]$ üzerinde, kökü 6 olan ve kökü en üstte çizilmiş köklü bir ağaç. $\{1, 4, 8\}$, $\{2, 9\}$ ve $\{3, 5, 7\}$ etiket kümeleri üzerindeki üç alt ağacın her biri kendi rengindedir. Ağaç, kök ile üç alt ağacın kümesinin etiketli çarpımıdır.
 :::
 
-::: theorem thm:lbl-tree-equation (Ağaç denklemi)
+::: theorem thm:lbl-tree-equation (Ağaç denklemi) {lean="none: needs labelled rooted trees and Lagrange inversion"}
 $t_n$, $[n]$ üzerindeki köklü ağaçların sayısı olsun ve $T(x) = \sum_{n \ge 1} t_n x^n/n!$ olsun. O zaman
 $$ \mathcal{T} \cong \mathcal{Z} \star \operatorname{SET}(\mathcal{T}) , \qquad T(x) = x \exp T(x) , $$ {#eq:lbl-tree-equation}
 ve $T(x)$, sabit terimi 0 olan ve bu denklemi sağlayan tek seridir. Ayrıca $t_n = n^{n-1}$.

@@ -1,7 +1,7 @@
 ---
 title: "İmpredikatif Prop"
 source: content/F7-type-theory/10-universes/04-univ-prop.md
-source_hash: "53956c89"
+source_hash: "8146e3e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bütün `a` ve `b` önermeleri için `PAnd a b ↔ a ∧ b` olur.
 
 ::: proof
 @def:univ-imax gereğince Π-tipi `Sort (imax u 0)` içinde yaşar ve $\mathrm{imax}\,u\,0 = 0$ olduğundan `Prop` içinde yaşar. `PAnd` tanımının gövdesi, `c : Prop` üzerinden bir önermeye giden bir Π-tipidir, dolayısıyla `Prop : Type` olsa da bir önermedir. Denklik için, `PAnd a b` önermesinin bir `h` ispatı `h (a ∧ b) And.intro : a ∧ b` verir. Tersine, `x : a` ve `y : b` olduğunda `fun c k => k x y` terimi `PAnd a b` önermesini ispatlar.
+:::
+
+::: lean prop:univ-prop-impredicative
 :::
 
 @fig:univ-prop iki tür niceleyiciyi yan yana koyuyor.
@@ -48,6 +51,9 @@ Lean'e, her sıraya giden bir motifi olan ve iki ι-kuralıyla birlikte gelen bi
 
 ::: proof
 `f : True ∨ True → Bool`, motifi `fun _ => Bool` olan ve durumları `fun _ => true` ile `fun _ => false` olan özyineleyici olsun. ι-kuralları gereğince `f (Or.inl trivial) ≡ true` ve `f (Or.inr trivial) ≡ false` olur. `Or.inl trivial` ve `Or.inr trivial` ispatlarının tipi aynıdır ve bir önermedir, bu yüzden ispat ilgisizliği gereğince tanımsal olarak eşittirler (@sec:univ-irrelevance). Böylece `true ≡ f (Or.inl trivial) ≡ f (Or.inr trivial) ≡ false` olur. O zaman `rfl : true = false` elde edilir ve motifi `fun _ => Prop` olan `Bool.rec False True : Bool → Prop` fonksiyonu `true` değerini `True` önermesine, `false` değerini `False` önermesine gönderir, dolayısıyla `True` ispatını `False` ispatına çevirir. `False` önermesinden `False.rec`, her tipin bir terimini verir.
+:::
+
+::: lean thm:univ-no-large-or
 :::
 
 İspat yalnızca ispat ilgisizliğini ve kapalı, birbirinden farklı iki ispatı kullanır. Yalnızca önermesel ispat ilgisizliğiyle (@prop:typ-proof-irrelevance) `congrArg f` ile `true = false` elde edilir ve sonuç aynıdır. Bölüm 8, `Type` içine giden `Or` için aynı argümanla karşılaşmıştı (@exr:indt-paulinmohring1993). Yani Lean'in bir seçim yapması gerekir: ya ispatlar ilgisizdir, ya da iki kurucusu olan önermeler `Type` içine elenebilir. Lean ilgisizliği korur.

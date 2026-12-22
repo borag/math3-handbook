@@ -1,7 +1,7 @@
 ---
 title: "Univalence ve Lean"
 source: content/F7-type-theory/11-identity-types/07-idty-lean.md
-source_hash: "e330be4f"
+source_hash: "e4db8c0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kısım 11.6, `Bool` tipinden kendisine giden iki denkliği saymıştı. Mathlib
 
 ::: proof
 İki denklik, fonksiyonları her noktada aynı değeri verdiğinde eşittir. Bu, `Equiv.ext` ile gösterilir. Bir `e` denkliği birebir olduğundan `e true` ile `e false` farklıdır. Bu iki değerin dört durumundan geriye ikisi kalır. `e true = true` ve `e false = false` ise `e`, her iki noktada birim fonksiyonla aynı değeri verir. `e true = false` ve `e false = true` ise `e`, `not` ile aynı değeri verir. Bu ikisi `true` noktasında farklı değerler aldığından birbirinden farklıdır. ∎
+:::
+
+::: lean prop:idty-bool-equivs
 :::
 
 Mathlib'li Lean 4.36.0 bu ispatı denetler:
@@ -54,6 +57,9 @@ theorem not_univalence_bool (ua : (Bool ≃ Bool) → Bool = Bool)
 ```
 
 ∎
+:::
+
+::: lean thm:idty-not-lean
 :::
 
 Teorem, univalence'ın yalnızca `Bool` üzerinde $\mathrm{idtoeqv}$'yi örten yapan yarısına ihtiyaç duyar. `#print axioms not_univalence_bool` komutu `propext`, `Classical.choice` ve `Quot.sound` aksiyomlarını listeler. Bunlar, Lean'in, Bölüm 12'de incelenen üç aksiyomudur. İspatın argümanı bunların hiçbirini kullanmaz: işi gören adım, çekirdeğin bir kuralı olan ispat ilgisizliğidir. @fig:idty-lean, `Eq`'in nerede durduğunu gösterir.

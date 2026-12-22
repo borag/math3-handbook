@@ -1,7 +1,7 @@
 ---
 title: Güçlü bağlantılılık
 source: content/D3-graph-theory/09-directed-graphs/02-dig-strong.md
-source_hash: "10320df1"
+source_hash: "c54b1938"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Girdi: bir $D$ yönlü çizgesi. Henüz ulaşılmamış her $v$ köşesi için $
 
 $\operatorname{low}(v)$ sayısı, aramanın $v$'nin altındaki köşelerden, yığındaki bir köşeye giden tek bir yayla görebildiği en küçük indekstir. Arama, bir $C$ güçlü bileşeninin köşelerine ilk kez onlardan birinde ulaşır. Bu köşeye $C$'nin [kök]{.idx}ü diyoruz. Kök $r$ için $\operatorname{visit}(r)$ çalışırken, $C$'nin her diğer köşesine $r$'den, henüz ulaşılmamış köşeler üzerinden ulaşılabilir. Yani $C$'nin her köşesine $\operatorname{visit}(r)$ içinde, arama ağacında $r$'nin soyundan gelen bir köşe olarak ulaşılır.
 
-::: proposition prop:dig-tarjan (Tarjan algoritması doğrudur)
+::: proposition prop:dig-tarjan (Tarjan algoritması doğrudur) {lean="none: a statement about Tarjan's algorithm, and Mathlib has no model of it"}
 3\. adım, $D$'nin güçlü bileşenlerini ve yalnızca onları çıktı olarak verir. Bir $v$ köşesi ancak ve ancak kendi bileşeninin kökü ise bir bileşenin son köşesi olarak yığından çıkarılır ve onunla birlikte çıkarılan köşeler bileşenin diğer köşeleridir.
 :::
 
@@ -123,7 +123,7 @@ $G$ çizgesinin **güçlü yönlendirme**si (strong orientation), $G$'nin güçl
 ::: lean def:dig-strong-orientation
 :::
 
-::: theorem thm:dig-robbins (Robbins teoremi)
+::: theorem thm:dig-robbins (Robbins teoremi) {lean="none: the Digraph library of Mathlib has no walks and no strong connectivity"}
 En az iki köşeli bir çizgenin ancak ve ancak 2-ayrıt-bağlantılı ise bir güçlü yönlendirmesi vardır.
 :::
 

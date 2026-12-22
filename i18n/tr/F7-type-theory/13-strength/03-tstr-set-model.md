@@ -1,7 +1,7 @@
 ---
 title: "Küme modelleri"
 source: content/F7-type-theory/13-strength/03-tstr-set-model.md
-source_hash: "aded5f56"
+source_hash: "19c4ec30"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Bir tip teorisinin **küme modeli** (set model), her $\Gamma$ bağlamına ortamların bir $[\![\Gamma]\!]$ kümesini, $\Gamma$ içindeki her $A$ tipine her $\gamma \in [\![\Gamma]\!]$ için bir $[\![A]\!]\gamma$ kümesini ve her $\Gamma \vdash t : A$ terimine bir $[\![t]\!]\gamma \in [\![A]\!]\gamma$ elemanını verir. Tanımsal olarak eşit terimlerin değerleri eşit olmalıdır. Π-tipleri, λ ve uygulama şöyle okunur:
 $$ [\![\Pi x{:}A.B]\!]\gamma = \prod_{a \in [\![A]\!]\gamma} [\![B]\!](\gamma, a) , \qquad [\![\lambda x{:}A.\,t]\!]\gamma = \bigl( a \mapsto [\![t]\!](\gamma, a) \bigr) , \qquad [\![f\,u]\!]\gamma = [\![f]\!]\gamma\,\bigl([\![u]\!]\gamma\bigr) , $$ {#eq:tstr-pi}
 burada çarpım, $[\![A]\!]\gamma$ üzerindeki ve her $a$ için $g(a) \in [\![B]\!](\gamma, a)$ koşulunu sağlayan bütün $g$ fonksiyonlarının kümesidir.
+:::
+
+::: lean def:tstr-set-model
 :::
 
 Lean'in küme modelinde `Nat`, $\mathbb{N}$ kümesidir ve $\bot$, $\emptyset$ kümesidir. Bir önerme, en çok bir elemanı olan bir kümedir. Bu yüzden `Prop`, iki doğruluk değerinin $\{\emptyset, \{\emptyset\}\}$ kümesidir ve her ispatın değeri $\emptyset$'tir. Bir önermenin bütün ispatları aynı değere sahiptir ve bu, ispat ilgisizliğini (@prop:univ-irrelevance) doğrular. Değer kümesi bir önerme olan bir Π-tipi de bir önermedir, ama @eq:tstr-pi içindeki çarpım bir doğruluk değeri değil, bir fonksiyonlar kümesidir. Bu yüzden Carneiro onu, $[\![B]\!](\gamma, a)$ kümelerinin hiçbiri boş değilse $\{\emptyset\}$, aksi hâlde $\emptyset$ olarak okur. Bir önermeye giden her λ'ya ve bir ispatın her uygulamasına $\emptyset$ değerini verir [@carneiro2019]. `Type u`, @sec:univ-sizes içindeki gibi, erişilemez bir kardinalde kümülatif hiyerarşinin $V_{\kappa_u}$ aşamasıdır. @fig:tstr-set-model bir Π-tipinin okunuşunu gösteriyor.
@@ -40,6 +43,9 @@ Madde 1, türetim üzerinde tümevarımla ispatlanır. Bir değişkenin değeri 
 Madde 2 için önce $[\![M[x := N]]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho]$ yerine koyma lemmasını $M$ üzerinde tümevarımla ispatlarız. $x$ değişkeni için iki taraf da $[\![N]\!]\rho$'dur, başka bir $y$ değişkeni için iki taraf da $\rho(y)$'dir. Bir uygulama için tümevarım hipotezi gereğince iki taraf da parçaların değerlerinin uygulamasıdır. $y$ yeni olmak üzere $\lambda y{:}B.M_1$ için iki taraf da $b$'yi $[\![M_1]\!]\rho[x \mapsto [\![N]\!]\rho][y \mapsto b]$'ye gönderen fonksiyondur. İki fonksiyon her $b$ noktasında aynı değeri alır, bu yüzden eşit kümelerdir.
 
 Kökteki bir β-adımı o zaman $[\![(\lambda x{:}A.M)\,N]\!]\rho = [\![M]\!]\rho[x \mapsto [\![N]\!]\rho] = [\![M[x := N]]\!]\rho$ olur. Kökteki bir η-adımı, $x$ serbest olarak $M$ içinde bulunmadığından $[\![\lambda x{:}A.\,M\,x]\!]\rho = (a \mapsto [\![M]\!]\rho\,(a)) = [\![M]\!]\rho$ olur. Bir terimin içindeki bir adım tek bir parçayı değiştirir ve bu parça, adımın konumu üzerinde tümevarımla değerini korur. Başlangıç durumu kök durumlarıdır. Bütün terimin değeri parçalarının değerlerinden hesaplanır ve bir λ altındaki adım, fonksiyonu her argümanda aynı eşitlikle değiştirir. Böylece her adım değeri korur. İki yöndeki adımlardan oluşan bir zincir olan $=_{\beta\eta}$ da değeri korur.
+:::
+
+::: lean thm:tstr-set-model
 :::
 
 Böylece $X = \emptyset$ için, $o$ temel tipli → parçasında $o$ tipinde kapalı terim yoktur, çünkü böyle bir terimin değeri $\emptyset$ içinde bir eleman olurdu. $X$ boş değilse, değerleri farklı olan terimler βη-eşit değildir. @exr:tstr-set-model-sums çarpımları ve toplamları ekler.
@@ -130,6 +136,9 @@ $|X| = k$ ve $m < n$ olsun. $\overline{m}$ ile $\overline{n}$ sayı terimleri, a
 $f : X \to X$ ve $x \in X$ olsun. $x, f(x), f^2(x), \ldots$ dizisi, en çok $k - d \le k - 1$ adım sonra uzunluğu $d \le k$ olan bir döngüye girer. $m \ge k - 1$ ve $d$, $n - m$ sayısını bölüyorsa $f^m(x)$ döngü üzerindedir ve $f^n(x) = f^{n-m}(f^m(x)) = f^m(x)$ olur. Böylece her $f$ için $f^m = f^n$ olur.
 
 Tersine, $X = \{0, \ldots, k - 1\}$ olsun. $m < k - 1$ ise $f(x) = \min(x + 1, k - 1)$ alın. O zaman $f^m(0) = m$ ve $f^n(0) = \min(n, k - 1) \ne m$ olur. $d \le k$ olan bir $d$ sayısı $n - m$ sayısını bölmüyorsa, $0, 1, \ldots, d - 1$ noktalarını bir döngüde döndüren ve diğer noktaları sabit bırakan bir $f$ alın. O zaman $f^m(0) \ne f^n(0)$ olur.
+:::
+
+::: lean prop:tstr-finite-model
 :::
 
 $k = 3$ için kural, $0 \mapsto 1 \mapsto 2 \mapsto 0$ döngüsüyle $\overline{2}$ ile $\overline{4}$ terimlerini ayırır. Sonsuz bir küme üzerinde model bütün sayı terimlerini ayırır (@exr:tstr-infinite-faithful).

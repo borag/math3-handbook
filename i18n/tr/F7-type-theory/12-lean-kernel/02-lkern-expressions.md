@@ -1,7 +1,7 @@
 ---
 title: "İfadeler ve ortam"
 source: content/F7-type-theory/12-lean-kernel/02-lkern-expressions.md
-source_hash: "ccd9a0f0"
+source_hash: "8ea15c11"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Lean 4'ün **çekirdek ifadesi** (kernel expression), `Lean.Expr` tipinin bir de
 12. `proj S i e`, $S$ yapısının bir terimi olan $e$'nin 0'dan başlayarak sayılan $i$ numaralı alanı.
 
 Bir düzey `zero`, `succ u`, `max u v`, `imax u v`, bir parametre `param p` ya da bir düzey metadeğişkenidir.
+:::
+
+::: lean def:lkern-expression
 :::
 
 `lam` ve `forallE` ifadelerinin bağlayıcı bilgisi, yani argümanın açık, örtük ya da örnek olduğunu söyleyen bilgi, ayrıntılandırıcı içindir. Çekirdek bunu yok sayar. `letE` içindeki `nd` bayrağını ve `mdata` içindeki üstveriyi de yok sayar.
@@ -56,6 +59,9 @@ Ayrıntılandırıcı, gösterimi, tip sınıflarını ve her sabitin düzeyleri
 8. hesaplama kuralları olan bir özyineleyici.
 
 Bir bildirim yalnızca ortamda zaten bulunan sabitleri kullanabilir. Karşılıklı bir tümevarımsal bloğun tipleri ve kurucuları bunun dışındadır. Bir ad da yalnızca bir kez bildirilir.
+:::
+
+::: lean def:lkern-environment
 :::
 
 Bu, @def:cic-environment içindeki global ortamdır, yalnızca daha fazla türü vardır. Çekirdek bir teoremin tipinin bir önerme olduğunu denetler ve teoremi `opaque` ipucuna sahipmiş gibi ele alır, bu yüzden @sec:lkern-checking kısmındaki denetim onu en son açar. Opak bir sabit bir tanım gibi denetlenir ama ortama bilinen bir tanığı olan bir aksiyom gibi girer, bu yüzden değeri hiçbir zaman açılmaz.

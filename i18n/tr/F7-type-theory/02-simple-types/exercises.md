@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/02-simple-types/exercises.md
-source_hash: "abb5126f"
+source_hash: "177f9e92"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ $S K$, $K I$, $C = \lambda x.\lambda y.\lambda z.x z y$, $B = \lambda x.\lambda 
 
 ::: exercise exr:stlc-lean-numerals {level=2 lean=true}
 Lean'de `Num (α : Type) := (α → α) → α → α` tanımını yapın. Örtük tipli `two` ve `four` sayılarını ve her doğal sayının Church sayısını veren `num : Nat → Num α` fonksiyonunu tanımlayın. `two (α := Nat → Nat) two = (four : Num Nat)` eşitliğini `rfl` ile ispatlayın. `pow (m : Num (α → α)) (n : Num α) : Num α := m n` tanımını yapın ve iki değerini `rfl` ile kontrol edin. Sonra `two (α := Nat) two` ifadesini deneyin ve hatayı @sec:stlc-weak ile açıklayın.
+:::
+
+::: lean exr:stlc-lean-numerals
 :::
 
 ::: exercise exr:stlc-strengthening {level=3}

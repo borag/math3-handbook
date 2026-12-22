@@ -1,7 +1,7 @@
 ---
 title: Saymanın anlamı
 source: content/D1-discrete-mathematics/01-counting/01-what-counting-means.md
-source_hash: "2d4136da"
+source_hash: "1e3072c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Demek ki bir sayım, pozitif tam sayıların bir baş parçasıyla kurulan bireb
 
 ::: definition def:finite-count (Sonlu bir kümenin büyüklüğü)
 $n \ge 0$ bir tam sayı olsun ve $[n] = \{1, 2, \dots, n\}$ ile $[0] = \varnothing$ yazalım. Bir $f \colon [n] \to A$ birebir örten fonksiyonu varsa $A$ kümesi $n$ elemanlı [sonlu]{.idx} bir kümedir. $n$ sayısı $A$'nın [büyüklük]{.idx} değeridir ve $\lvert A \rvert$ ile yazılır.
+:::
+
+::: lean def:finite-count
 :::
 
 $f$ birebir örten fonksiyonu, $A$'nın elemanlarının tekrarsız ve boşluksuz bir listesidir: $f(1)$ birinci eleman, $f(2)$ ikinci eleman olur ve böyle sürer. $A$'nın birçok listesi vardır, her sıra için bir tane. Hepsinin uzunluğu aynıdır. F1 Bölüm 10 bunu ispatlar: $m \ne n$ ise $[m]$'den $[n]$'ye birebir örten fonksiyon yoktur. Bu yüzden $\lvert A \rvert$ sayma sırasına bağlı değildir. Bir sayımdan herkesin beklediği budur ve bu cilt bunu F1'den alır.

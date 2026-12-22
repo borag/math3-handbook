@@ -1,7 +1,7 @@
 ---
 title: Hamilton döngüleri
 source: content/D1-discrete-mathematics/10-connectivity/06-hamiltonian-cycles.md
-source_hash: "fb8acf59"
+source_hash: "62841015"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Euler'in sorusu, her ayrıtı bir kez kullanan bir tur ister. Aynı soruyu köş
 
 ::: definition def:hamiltonian-cycle (Hamilton döngüsü)
 Bir $G$ çizgesinin her köşesini içeren döngüye $G$'nin bir **Hamilton döngüsü** (Hamiltonian cycle) denir. Her köşeyi içeren yola [Hamilton yolu]{.idx} denir. Hamilton döngüsü olan çizgeye [Hamilton çizgesi]{.idx} denir.
+:::
+
+::: lean def:hamiltonian-cycle
 :::
 
 1857'de Hamilton, bir düzgün on iki yüzlünün köşeleri üzerinde İkosyen oyununu icat etti. Oyuncu, ayrıtlar boyunca 20 köşenin hepsini ziyaret eden bir tur bulmalıdır. @fig:hamilton-dodecahedron içindeki resim, çizgeyi düzlemde ve bir çözümle birlikte gösterir. $n \ge 3$ için $K_n$ ve $C_n$ çizgeleri Hamilton çizgesidir. $d \ge 2$ için $Q_d$ hiperküpü de Hamilton çizgesidir. Bunun için, ardışık herhangi iki kelimenin yalnızca bir yerde farklı olduğu bir ikili kelime listesi kullanılır (@exr:conn-gray-code).
@@ -28,6 +31,9 @@ $G$ bir Hamilton çizgesi ve $S$, $k$ köşeli boş olmayan bir küme olsun. O z
 
 ::: proof
 $C$ bir Hamilton döngüsü olsun. $S$'nin $k$ köşesini $C$'den çıkarın. Döngü, her biri bir yol ya da boş olan en çok $k$ parçaya ayrılır ve bu yollar $G - S$'nin bütün köşelerini içerir. Her yol $G - S$'nin tek bir bileşeninde yer alır, bu yüzden en çok $k$ bileşen vardır.
+:::
+
+::: lean prop:conn-hamilton-components
 :::
 
 Demek ki $p < q$ olan $K_{p,q}$ Hamilton çizgesi değildir: küçük taraftaki $p$ köşeyi çıkarırsak geriye $q$ yalıtılmış köşe kalır. Tek sayıda köşesi olan bir iki parçalı çizge de Hamilton çizgesi değildir, çünkü bir döngü iki taraf arasında dönüşümlü gider ve uzunluğu çifttir. Petersen çizgesi Hamilton çizgesi değildir ama bu iki sınama bunu göstermez. @exr:conn-petersen-hamilton alıştırması durumlara ayırarak bir ispat verir.

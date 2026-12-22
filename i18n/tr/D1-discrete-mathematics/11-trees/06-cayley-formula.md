@@ -1,7 +1,7 @@
 ---
 title: Cayley formülü
 source: content/D1-discrete-mathematics/11-trees/06-cayley-formula.md
-source_hash: "e6f3ec26"
+source_hash: "674252c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $T$, köşe kümesi $n \ge 2$ sayıdan oluşan bir ağaç olsun. Şöyle elde ed
 8 köşeli bir ağacın Prüfer kodu. Her karede en küçük yaprak içi boştur ve ayrıtı renklidir. Adım yaprağı siler ve komşusunu yazar. Her karenin altında şimdiye kadarki kod vardır. En sonda $78$ ayrıtı kalır.
 :::
 
-::: proposition prop:tree-code-degree (Koddaki dereceler)
+::: proposition prop:tree-code-degree (Koddaki dereceler) {lean="none: needs an invariant of the Prüfer encoder `treePrueferCode` through each removal of a leaf; the proof is long"}
 $T$'nin her $v$ köşesi, $T$'nin Prüfer kodunda tam olarak $\deg v - 1$ kez görünür. Özel olarak $T$'nin yaprakları tam olarak kodda görünmeyen köşelerdir.
 :::
 
@@ -45,6 +45,9 @@ Bir $v$ köşesi, $v$ kalırken komşularından biri her silindiğinde yazılır
 3. $\quad$ $\ell$, $V$'nin $(c_i, \dots, c_{n-2})$ içinde geçmeyen en küçük elemanı olsun
 4. $\quad$ $\ell c_i$ ayrıtını ekleyin ve $\ell$'yi $V$'den çıkarın
 5. $V$'de kalan iki eleman arasındaki ayrıtı ekleyin
+:::
+
+::: lean alg:pruefer
 :::
 
 @fig:pruefer içinde $(6, 4, 6, 8, 4, 8)$ kodunda görünmeyen köşeler 1, 2, 3, 5 ve 7'dir, bu yüzden ilk ayrıt $16$'dır. Sonra 1 gitmiştir ve $(4, 6, 8, 4, 8)$ içinde görünmeyen en küçük köşe 2'dir, bu da $24$ ayrıtını verir. `examples/D1/pruefer` içindeki `Decode` fonksiyonu köşeleri 0'dan numaralandırır. Her köşe için, kodun geri kalanındaki yerlerinin sayısından bir fazlasını tutar. Değeri 1 olan bir köşe, kalan ağacın bir yaprağıdır:
@@ -81,7 +84,7 @@ for w := range deg { // two vertices are left, and they form the last edge
 
 ## Sayım
 
-::: theorem thm:cayley-formula (Cayley formülü)
+::: theorem thm:cayley-formula (Cayley formülü) {lean="none: Mathlib has no Cayley formula; the proof that the Prüfer code is a bijection onto the words of length n - 2 is long"}
 $n \ge 2$ için $\{1, 2, \dots, n\}$ köşe kümesine sahip tam olarak $n^{n-2}$ ağaç vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/07-generating-functions/exercises.md
-source_hash: "47fb74a4"
+source_hash: "6965c2ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,6 +81,9 @@ Mathlib'de `catalan : ℕ → ℕ`, @eq:gf-catalan-rule kuralıyla tanımlanır;
 1. @thm:catalan-formula teoremini bütün $n$ için Lean'de yazın ve `catalan_eq_centralBinom_div` teoremiyle ispatlayın.
 2. `catalan 4 = 14` eşitliğini ispatlayın.
 3. `/` işlemindeki bölme aşağı yuvarlar. `(n + 1) * catalan n = n.centralBinom` diyen `succ_mul_catalan_eq_centralBinom` teoremini kullanarak yuvarlamanın burada neden önemli olmadığını açıklayın.
+:::
+
+::: lean exr:gf-catalan-lean
 :::
 
 ::: exercise exr:gf-catalan-binomial {level=2}

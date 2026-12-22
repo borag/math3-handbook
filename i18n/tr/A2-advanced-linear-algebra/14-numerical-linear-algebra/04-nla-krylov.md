@@ -1,7 +1,7 @@
 ---
 title: Krylov yöntemleri
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "a56ac35e"
+source_hash: "5c1827ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bilim ve mühendislikteki matrisler çoğu zaman büyük ve seyrektir: $n$ değe
 ::: definition def:nla-krylov-subspace (Krylov alt uzayı)
 $A$, $n \times n$ boyutlu bir matris ve $b \neq 0$ olsun. $k$. mertebeden **Krylov alt uzayı** (Krylov subspace) şudur:
 $$ \mathcal{K}_k(A, b) = \operatorname{span} \{ b, Ab, A^2 b, \dots, A^{k - 1} b \} . $$
+:::
+
+::: lean def:nla-krylov-subspace
 :::
 
 $A^j b$ vektörleri, kuvvet yönteminde olduğu gibi baskın özvektöre doğru döner, bu yüzden kötü bir taban oluştururlar. Arnoldi yöntemi [@arnoldi1951] bunun yerine Gram-Schmidt ile ortonormal bir taban kurar: $q_1 = b / \lVert b \rVert_2$ alır ve $j = 1, 2, \dots$ için $w = A q_j$, $i \le j$ olmak üzere $h_{ij} = q_i^{\mathsf T} w$, $w \leftarrow w - \sum_{i \le j} h_{ij} q_i$, $h_{j + 1, j} = \lVert w \rVert_2$ ve $q_{j + 1} = w / h_{j + 1, j}$ olarak belirler.

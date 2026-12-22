@@ -1,7 +1,7 @@
 ---
 title: İkili arama ağaçları
 source: content/D12-algorithms/04-data-structures/03-dst-bst.md
-source_hash: "d3e43636"
+source_hash: "7f07ae1b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ D1'deki gibi, her düğümünün en çok iki çocuğu, yani bir sol çocuğu ve 
 Her düğümünde bir anahtar bulunan, anahtarları birbirinden farklı olan ve tam sıralı bir kümeden gelen ve şu koşulu sağlayan ikili ağaca **ikili arama ağacı** (binary search tree) denir: her $x$ düğümü için, $x$'in sol alt ağacındaki her anahtar $x$'in anahtarından küçüktür, sağ alt ağacındaki her anahtar ise ondan büyüktür.
 :::
 
+::: lean def:dst-bst
+:::
+
 $k$'yi aramak için kökten başlayın. Anahtarı $k$ olan bir $x$ düğümünde durun. $k$, $x$'in anahtarından küçükse sol çocuğa, değilse sağ çocuğa gidin. Çocuk yoksa $k$ ağaçta yoktur. Arama her düzeyde bir düğüm ziyaret eder, bu yüzden yüksekliği $h$ olan bir ağaçta $O(h)$ adım tutar. En küçük anahtar en soldaki düğümdür: kökten başlayıp sol çocukları izleyin. Bir $x$ düğümünün ardılı, $x$'in bir sağ çocuğu varsa sağ alt ağacının en soldaki düğümüdür. Yoksa sol alt ağacı $x$'i içeren en alçak atadır (@exr:dst-successor). $k$'yi eklemek için onu arayın. Arama eksik bir çocukta biterse, anahtarı $k$ olan yeni bir düğümü oraya koyun.
 
 ::: proposition prop:dst-inorder (Sıralı gezinti)
@@ -24,6 +27,9 @@ Sıralı gezinti önce sol alt ağacı, sonra kökü, sonra sağ alt ağacı ziy
 
 ::: proof
 Düğüm sayısı üzerinden güçlü tümevarımla. Önerme boş ağaç için doğrudur. Kök $r$'nin anahtarı $k$ olsun. Tümevarım gereğince sol alt ağacın gezintisi anahtarlarını artan sırada listeler ve hepsi $k$'dan küçüktür. Aynısı, anahtarları $k$'dan büyük olan sağ alt ağaç için de geçerlidir. Böylece listenin tamamı artandır. Tersine, liste artansa sol alt ağacın her anahtarı listede $k$'dan önce gelir, dolayısıyla $k$'dan küçüktür, sağ alt ağacın her anahtarı ise ondan büyüktür. Alt ağaçların listeleri de artandır, bu yüzden tümevarımla onlar da arama ağaçlarıdır.
+:::
+
+::: lean prop:dst-inorder
 :::
 
 $n$ düğümlü bir ağaç, gezinti her düğümü bir kez ziyaret ettiği için anahtarlarını $O(n)$ adımda listeler. Yani bir arama ağacı anahtarlarını sıralar ve $n$ eklemeli bir sıralama, Bölüm 2'deki alt sınıra göre en az $\log_2 n!$ karşılaştırma yapar.

@@ -1,7 +1,7 @@
 ---
 title: "Örgüler ve simetri"
 source: content/F6-category-theory/10-monoidal-closed/04-mcc-braided.md
-source_hash: "61a1dd00"
+source_hash: "8bb08f16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir **örgülü monoidal kategori** (braided monoidal category), bir $\sigma_{A,
 $$ \alpha_{B, C, A} \circ \sigma_{A, B \otimes C} \circ \alpha_{A, B, C} = (1_B \otimes \sigma_{A, C}) \circ \alpha_{B, A, C} \circ (\sigma_{A, B} \otimes 1_C) , $$ {#eq:mcc-hexagon}
 $$ \alpha^{-1}_{C, A, B} \circ \sigma_{A \otimes B, C} \circ \alpha^{-1}_{A, B, C} = (\sigma_{A, C} \otimes 1_B) \circ \alpha^{-1}_{A, C, B} \circ (1_A \otimes \sigma_{B, C}) . $$
 Ayrıca bütün $A$ ve $B$ için $\sigma_{B, A} \circ \sigma_{A, B} = 1_{A \otimes B}$ olduğunda buna **simetrik monoidal kategori** (symmetric monoidal category) denir.
+:::
+
+::: lean def:mcc-braided
 :::
 
 Birinci altıgen, $A$'yı sağa taşımanın iki yolunu karşılaştırır: $B \otimes C$'nin ötesine tek adımda ya da önce $B$'nin, sonra $C$'nin ötesine (@fig:mcc-hexagon). İkincisi aynısını sola taşınan $C$ için yapar. Simetrik bir monoidal kategoride ikinci altıgen birinciden çıkar, çünkü $\sigma_{A, B}$, $\sigma_{B, A}$'nın tersidir. Tutarlılık teoreminin izin verdiği gibi birleştiricileri yazmazsak altıgenler şöyle okunur:

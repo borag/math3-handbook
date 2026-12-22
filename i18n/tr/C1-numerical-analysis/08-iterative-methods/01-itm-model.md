@@ -1,7 +1,7 @@
 ---
 title: Model problem
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "88fc41e3"
+source_hash: "737f4872"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ A_1 = \frac{1}{h^{2}} \begin{pmatrix} 2 & -1 & & \\ -1 & 2 & \ddots & \\ & \d
 İki boyutlu ayrık Laplasyen, $1 \le i, j \le m$ için $u_{ij}$ ızgara değerlerini şuna götüren, mertebesi $n = m^{2}$ olan $A_2$ matrisidir:
 $$ (A_2 u)_{ij} = \frac{4 u_{ij} - u_{i - 1, j} - u_{i + 1, j} - u_{i, j - 1} - u_{i, j + 1}}{h^{2}} , $$ {#eq:itm-five-point}
 burada $i$ ya da $j$ 0 veya $m + 1$ ise $u_{ij} = 0$ alınır. $f_{ij} = f(jh, ih)$ olmak üzere $A_2 u = f$ sistemine bu bölümde [model problem]{.idx} denir.
+:::
+
+::: lean def:itm-discrete-laplacian
 :::
 
 @eq:itm-five-point formülüne beş noktalı [şablon]{.idx} denir: noktada ağırlık 4, dört komşuda $-1$. Bilinmeyenleri satır satır numaralandırırsak, yani $u_{ij}$'yi $(i - 1) m + j$ konumuna koyarsak, $A_2$ blok üç köşegenli olur:

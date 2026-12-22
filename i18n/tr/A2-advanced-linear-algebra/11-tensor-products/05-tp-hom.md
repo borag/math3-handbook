@@ -1,7 +1,7 @@
 ---
 title: Tensör olarak dönüşümler
 source: content/A2-advanced-linear-algebra/11-tensor-products/05-tp-hom.md
-source_hash: "8afa78f9"
+source_hash: "9b52c847"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $V$ ve $W$ sonlu boyutlu ise @eq:tp-hom-map ile verilen $\Phi$ dönüşümü bir
 $e_1, \dots, e_n$, $V$'nin bir tabanı olsun ve dual tabanı $\varepsilon_1, \dots, \varepsilon_n$ olsun (@thm:dual-basis). $f_1, \dots, f_m$ de $W$'nin bir tabanı olsun. @thm:tp-basis gereğince $\varepsilon_j \otimes f_i$ tensörleri $V^{*} \otimes W$'nin bir tabanını oluşturur. $\Phi(\varepsilon_j \otimes f_i)$ dönüşümü $e_j$'yi $f_i$'ye, diğer $e_k$'leri 0'a gönderir. Bu yüzden matrisi, $(i, j)$ yerinde tek bir 1 bulunan ve öteki elemanları 0 olan $E_{ij}$ matrisidir. Bu $mn$ matris, $m \times n$ boyutlu matrislerin bir tabanını oluşturur. Dolayısıyla $\Phi(\varepsilon_j \otimes f_i)$ dönüşümleri $\operatorname{Hom}(V, W)$'nin bir tabanını oluşturur. Bir tabanı bir tabana gönderen doğrusal dönüşüm bir izomorfizmadır.
 :::
 
+::: lean thm:tp-hom
+:::
+
 İspat geri dönüşün yolunu da verir. İki tabanda matrisi $[a_{ij}]$ olan bir $T$ dönüşümü şudur:
 $$ T = \Phi\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes f_i\Bigr). $$ {#eq:tp-hom-coordinates}
 
@@ -38,6 +41,9 @@ $V^{*} \otimes V$ içindeki bir tensörün bir fonksiyonel için, bir de vektör
 $V^{*} \otimes V$ üzerindeki **tensör daralması** (tensor contraction), $c(\alpha \otimes v) = \alpha(v)$ olan $c : V^{*} \otimes V \to F$ doğrusal dönüşümüdür. Daha genel olarak, $V^{*}$ ve $V$'yi içeren birkaç çarpanlı bir tensör çarpımında bu iki çarpanın daralması, $c$'yi onlara uygular ve diğer çarpanları değiştirmez.
 :::
 
+::: lean def:tp-contraction
+:::
+
 @thm:tp-hom ile tensör olarak okunan, $V$'nin bir $T$ operatörü üzerinde daralma, tanıdık bir sayı verir.
 
 ::: proposition prop:tp-trace-contraction (İz bir daralmadır)
@@ -47,6 +53,9 @@ $V$ sonlu boyutlu olsun ve $T \in \operatorname{End}(V)$ olsun. O zaman $\operat
 ::: proof
 $V$'nin bir $e_1, \dots, e_n$ tabanını seçin ve $T$'nin matrisi $[a_{ij}]$ olsun. $f_i = e_i$ alınarak @eq:tp-hom-coordinates eşitliğinden $\Phi^{-1}(T) = \sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i$ olur ve
 $$ c\Bigl(\sum_{i, j} a_{ij}\, \varepsilon_j \otimes e_i\Bigr) = \sum_{i, j} a_{ij}\, \varepsilon_j(e_i) = \sum_i a_{ii} = \operatorname{tr} T. $$
+:::
+
+::: lean prop:tp-trace-contraction
 :::
 
 $c$ daralması ve $\Phi$ dönüşümü tabansız tanımlıdır. Bu yüzden bu sonuç, taban seçmeden bir operatörün izini verir. A1'de bu bağımsızlık için $\operatorname{tr}(AB) = \operatorname{tr}(BA)$ kuralı gerekmişti (@prop:similar-trace).

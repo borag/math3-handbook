@@ -1,7 +1,7 @@
 ---
 title: Sıralama problemi
 source: content/D12-algorithms/02-sorting-selection/01-srt-problem.md
-source_hash: "aacd4089"
+source_hash: "fa633aaa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Adım sayısının yanı sıra bir sıralama yönteminin iki özelliği uygulama
 Eşit anahtarlı kayıtlar çıktıda girdideki sırayla görünüyorsa sıralama yöntemine **kararlı sıralama** (stable sort) denir. Girdi dizisi dışında yalnızca $O(1)$ ek bellek kelimesi ya da özyinelemeli çağrıların yığıtı için $O(\log n)$ kelime kullanan bir algoritmaya **yerinde algoritma** (in-place algorithm) denir.
 :::
 
+::: lean def:srt-stable
+:::
+
 Kararlılık, kayıtlar iki kez sıralandığında önemlidir. Bir sınıf listesini önce ada göre, sonra kararlı bir sıralamayla nota göre sıralayın. O zaman notları eşit olan öğrenciler alfabetik sırada kalır. @sec:srt-linear içindeki taban sıralaması bu fikri anahtarların her basamağı için kullanır. Bellek ise veriler makinenin belleğine zor sığdığında önemlidir. $n$ kayıtlık ikinci bir dizi isteyen bir yöntem o zaman işe yaramaz, yerinde bir yöntem ise çalışmayı sürdürür.
 
 ::: example ex:srt-stable-sorts
@@ -34,6 +37,9 @@ Bir dizi sıralı olmaktan ne kadar uzaktır? Bir ölçü, yanlış sıradaki ç
 
 ::: definition def:srt-inversion (İnversiyon)
 $a_0, \dots, a_{n-1}$ bir anahtar dizisi olsun. $i < j$ ve $a_i > a_j$ olan bir $(i, j)$ indis çiftine **dizinin inversiyonu** (inversion of a sequence) denir. $a$ dizisinin inversiyon sayısı $\operatorname{inv}(a)$ ile yazılır.
+:::
+
+::: lean def:srt-inversion
 :::
 
 $5, 2, 4, 6, 1, 3$ dizisinin 9 inversiyonu vardır. Anahtarlarıyla yazılırsa bunlar $(5, 2)$, $(5, 4)$, $(5, 1)$, $(5, 3)$, $(2, 1)$, $(4, 1)$, $(4, 3)$, $(6, 1)$ ve $(6, 3)$'tür. Sıralı bir dizinin inversiyonu yoktur. Azalan sırada $n$ farklı anahtardan oluşan bir dizide ise $\binom{n}{2} = n(n-1)/2$ çiftin hepsi inversiyondur. $\{1, \dots, n\}$ kümesinin bir permütasyonu için bu, D2'nin işareti tanımlamak için kullandığı permütasyonun inversiyonudur.
@@ -51,6 +57,9 @@ $a_k > a_{k+1}$ olan iki komşu $a_k$ ve $a_{k+1}$'in yer değiştirmesi tek bir
 $$
 \mathbb{E}[\operatorname{inv}(a)] = \sum_{i < j} \mathbb{E}[X_{ij}] = \binom{n}{2} \cdot \frac12 = \frac{n(n-1)}{4} .
 $$
+:::
+
+::: lean prop:srt-insertion-inversions
 :::
 
 Yani eklemeli sıralama ortalamada $n(n-1)/4$ ile $n(n-1)/4 + n - 1$ arasında karşılaştırma yapar. Ortalama maliyeti $\Theta(n^2)$'dir, yani en kötü durumuyla aynı mertebededir. Birinci madde daha fazlasını söyler: kayıtları yalnızca komşu yer değiştirmeleriyle hareket ettiren her yöntemin, örneğin [kabarcık sıralaması]{.idx} yönteminin, ortalama maliyeti $\Omega(n^2)$'dir. Hızlı bir sıralama kayıtları uzun mesafelere taşımalıdır. Birleştirmeli sıralama onları ikinci bir diziye taşır, yığın sıralaması bir ağacın kökü ile yaprakları arasında taşır, hızlı sıralama ise bir pivotun öte yanına taşır.

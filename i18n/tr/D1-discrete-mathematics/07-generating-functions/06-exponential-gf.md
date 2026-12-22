@@ -1,7 +1,7 @@
 ---
 title: Üstel üreteç fonksiyonlar
 source: content/D1-discrete-mathematics/07-generating-functions/06-exponential-gf.md
-source_hash: "26176b06"
+source_hash: "bdc2a722"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Sıradan üreteç fonksiyonların çarpımı, büyüklükleri toplanan nesne çi
 ::: definition def:exponential-generating-function (Üstel üreteç fonksiyon)
 $(a_n)_{n \ge 0}$ dizisinin **üstel üreteç fonksiyon**u (exponential generating function) şu formal kuvvet serisidir:
 $$ \hat{A}(x) = \sum_{n \ge 0} a_n \frac{x^n}{n!} = a_0 + a_1 x + a_2 \frac{x^2}{2} + a_3 \frac{x^3}{6} + \dots . $$
+:::
+
+::: lean def:exponential-generating-function
 :::
 
 Yani $a_n$, $x^n$ katsayısının $n!$ katıdır. İlk birkaç örnek: $1, 1, 1, \dots$ dizisinin üstel üreteç fonksiyonu şudur:
@@ -44,6 +47,9 @@ Her $a$ ve $b$ sayısı için $E(ax) E(bx) = E((a + b) x)$ olur. Özel olarak $E
 $E(ax)$ serisi, $a^n$ dizisinin üstel üreteç fonksiyonudur. @prop:gf-binomial-convolution gereğince $E(ax)E(bx)$ çarpımı, binom teoremi (@prop:bin-expansion) gereğince $\sum_k \binom{n}{k} a^k b^{n-k} = (a + b)^n$ dizisinin üstel üreteç fonksiyonudur. $a = 1$ ve $b = -1$ için bu $E(0 \cdot x) = 1$ verir ve $j$ üzerinden tümevarım $E(x)^j = E(jx)$ verir.
 :::
 
+::: lean prop:gf-exp-add
+:::
+
 Tam sayı olan $j$ değerleri için son formülün bir sayma ispatı da vardır. $[n]$ kümesinden $[j]$ kümesine giden bir fonksiyon, $[n]$ kümesini $f^{-1}(1), \dots, f^{-1}(j)$ gibi $j$ etiketli kümeye ayırır ve her kümede tek bir yapı vardır. Bu yüzden $E(x)^j$ fonksiyonları sayar ve @thm:count-functions gereğince bunların sayısı $j^n$'dir.
 
 ## Düzensiz sıralamalara yeniden bakış
@@ -71,6 +77,9 @@ $$ \sum_{n \ge 0} \operatorname{Sur}(n, k) \, \frac{x^n}{n!} = \bigl( E(x) - 1 \
 
 ::: proof
 $k$ tane üstel üreteç fonksiyonun çarpımının sayma anlamına göre, $(E(x) - 1)^k$ içinde $x^n/n!$ katsayısı, $[n]$ kümesini her biri boş olmayan $k$ etiketli $S_1, \dots, S_k$ kümesine ayırma yollarının sayısıdır. Bu ayırmalar, $S_i = f^{-1}(i)$ ile $[k]$ üzerine örten $f$ fonksiyonlarıyla eşleşir (@def:surjection-count).
+:::
+
+::: lean prop:gf-surjection-egf
 :::
 
 Kuvveti binom teoremiyle açın ve $E(x)^{k-j} = E((k-j)x)$ eşitliğini kullanın:

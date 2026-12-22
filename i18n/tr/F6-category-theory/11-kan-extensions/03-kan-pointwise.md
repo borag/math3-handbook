@@ -1,7 +1,7 @@
 ---
 title: "Noktasal formül"
 source: content/F6-category-theory/11-kan-extensions/03-kan-pointwise.md
-source_hash: "87afd18a"
+source_hash: "e19cd460"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lambda_{(c, a)} = L(a) \circ \eta_c \colon F(c) \to L(d) , \qquad (c, a) \in
 $F \circ P_d$ üzerinde bir kokoni oluşturur. Bu kokoni her $d$ için bir kolimit olduğunda genişlemeye **noktasal Kan genişlemesi** (pointwise Kan extension) denir. Dual olarak, bir $(R, \varepsilon)$ sağ Kan genişlemesi, $(d \downarrow K)$ içindeki $(c, a)$'lar için $\varepsilon_c \circ R(a) \colon R(d) \to F(c)$ morfizmaları her $d$ için bir limit oluşturduğunda noktasaldır.
 :::
 
+::: lean def:kan-pointwise
+:::
+
 Morfizmalar bir kokoni oluşturur: $h \colon (c, a) \to (c', a')$ için $\eta$'nın doğallığı $L(a') \circ \eta_{c'} \circ F(h) = L(a') \circ L(K(h)) \circ \eta_c = L(a) \circ \eta_c$ verir. Demek ki noktasal bir Kan genişlemesi şunu sağlar:
 $$ (\operatorname{Lan}_K F)(d) = \operatorname{colim}_{(c, a) \in (K \downarrow d)} F(c) , \qquad (\operatorname{Ran}_K F)(d) = \lim_{(c, a) \in (d \downarrow K)} F(c) . $$ {#eq:kan-pointwise}
 
@@ -35,6 +38,9 @@ $g \colon d \to d'$ için $\lambda^{d'}_{(c, g \circ a)}$ morfizmaları $F \circ
 $S \colon \mathcal{D} \to \mathcal{E}$ bir funktör, $\alpha \colon F \Rightarrow S \circ K$ olsun. $h \colon (c, a) \to (c', a')$ için $S(a') \circ \alpha_{c'} \circ F(h) = S(a') \circ S(K(h)) \circ \alpha_c = S(a) \circ \alpha_c$ olur. Demek ki $S(a) \circ \alpha_c$ morfizmaları $F \circ P_d$ üzerinde bir kokoni oluşturur ve tek bir $\beta_d \colon L(d) \to S(d)$ için $\beta_d \circ \lambda^d_{(c, a)}$ biçiminde çarpanlara ayrılır. $g \colon d \to d'$ için $S(g) \circ \beta_d$ ve $\beta_{d'} \circ L(g)$ morfizmaları her $\lambda^d_{(c, a)}$ üzerinde uyuşur, çünkü ikisi de $S(g \circ a) \circ \alpha_c$ verir. Demek ki eşittirler ve $\beta$ doğaldır. $(c, 1_{K(c)})$'de $\beta_{K(c)} \circ \eta_c = \alpha_c$ buluruz; bu, @eq:kan-left eşitliğidir.
 
 $\beta'$, $\beta' K \circ \eta = \alpha$ olan başka bir dönüşüm olsun. O zaman $\beta'_d \circ \lambda^d_{(c, a)} = \beta'_d \circ L(a) \circ \eta_c = S(a) \circ \beta'_{K(c)} \circ \eta_c = S(a) \circ \alpha_c$ olur. Demek ki çarpanlara ayırmanın tekliği gereğince $\beta' = \beta$'dır. Sağ Kan genişlemeleri için ispat dual ispattır.
+:::
+
+::: lean thm:kan-pointwise
 :::
 
 $\mathcal{C}$ küçük ve $\mathcal{D}$ yerel olarak küçük olduğundan $(K \downarrow d)$ kategorileri küçüktür. Demek ki $\mathcal{E}$ kotam olduğunda (@def:lim-complete) her $F$ funktörünün $K$ boyunca noktasal bir sol Kan genişlemesi vardır. $F$'nin iki sol Kan genişlemesi birimlere uyan bir izomorfizmayla izomorftur, dolayısıyla bu durumda $F$'nin $K$ boyunca her sol Kan genişlemesi noktasaldır. $\mathsf{Set}$'te kolimiti @prop:lim-set hesaplar: $(\operatorname{Lan}_K F)(d)$, $x \in F(c)$ olan $((c, a), x)$ ikililerinin, $h \colon (c, a) \to (c', a')$ için $((c, a), x) \sim ((c', a'), F(h)(x))$'in ürettiği denklik bağıntısı farkıyla kümesidir.

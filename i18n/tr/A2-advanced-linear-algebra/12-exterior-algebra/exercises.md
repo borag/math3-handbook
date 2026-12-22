@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/exercises.md
-source_hash: "9860eec1"
+source_hash: "d41f7959"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -96,8 +96,14 @@ Mathlib'de dış kuvvet `⋀[R]^n M` ile gösterilir ve `exteriorPower.finrank_e
 2. Bu, @thm:wedge-basis teoreminin hangi iddiasını kontrol eder?
 :::
 
+::: lean exr:wedge-lean-finrank
+:::
+
 ::: exercise exr:wedge-lean-dependent {level=2 lean=true}
 Mathlib'de $v : \iota \to M$ vektörlerinin alterne bir dönüşümü, `M [⋀^ι]→ₗ[R] N` tipinin bir terimidir. `AlternatingMap.map_linearDependent` lemmasını bulun ve şunu ispatlamak için kullanın: `f : M [⋀^Fin 3]→ₗ[ℚ] N` ve `¬ LinearIndependent ℚ v` ise `f v = 0` olur. Bu, @prop:wedge-alternating-rules önermesinin hangi maddesidir?
+:::
+
+::: lean exr:wedge-lean-dependent
 :::
 
 ::: exercise exr:wedge-go-volume {level=2 compute=true}

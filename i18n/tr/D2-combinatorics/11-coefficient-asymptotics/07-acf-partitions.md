@@ -1,7 +1,7 @@
 ---
 title: Bölüntü sayılarının büyümesi
 source: content/D2-combinatorics/11-coefficient-asymptotics/07-acf-partitions.md
-source_hash: "ce9c837f"
+source_hash: "7b5868e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 5'teki $p(n)$ bölüntü sayıları, $n$'nin her kuvvetinden daha hızl�
 
 ## Bir alt sınır
 
-::: proposition prop:acf-partition-lower (Bölüntüler için bir alt sınır)
+::: proposition prop:acf-partition-lower (Bölüntüler için bir alt sınır) {lean="none: an explicit lower bound for `p(n)`, long"}
 Her $n \ge 1$ için $\log p(n) \ge 2\sqrt n - 2 \log n - 6$.
 :::
 
@@ -24,7 +24,7 @@ $k > \sqrt n - 1$ ve $\log k \le \tfrac12 \log n$ olduğundan bu değer en az $2
 
 Demek ki $\log p(n)$, $2\sqrt n - O(\log n)$ ile $2.565\sqrt n$ arasındadır. Alt sınır yalnızca yaklaşık $\sqrt n$ parçalı bölüntüleri sayar. Oysa $n$'nin bir bölüntüsü tipik olarak yaklaşık $\frac{\sqrt{6n}}{2\pi} \log n$ parçalıdır ve sabit bu yüzden kaybolur. Daha ince bir sayım tam sonucu verir.
 
-::: theorem thm:acf-partition-log (p(n) sayısının logaritması)
+::: theorem thm:acf-partition-log (p(n) sayısının logaritması) {lean="none: rests on the two bounds"}
 $\log p(n) \sim \pi \sqrt{2n/3}$.
 :::
 
@@ -32,7 +32,7 @@ $\log p(n) \sim \pi \sqrt{2n/3}$.
 
 ## Hardy ve Ramanujan formülü
 
-::: theorem thm:acf-hardy-ramanujan (Hardy ve Ramanujan)
+::: theorem thm:acf-hardy-ramanujan (Hardy ve Ramanujan) {lean="none: the circle method, long"}
 $$ p(n) \sim \frac{1}{4\sqrt3 \, n} \, e^{\pi \sqrt{2n/3}} . $$ {#eq:acf-hardy-ramanujan}
 :::
 

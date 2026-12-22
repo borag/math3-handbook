@@ -1,7 +1,7 @@
 ---
 title: "Gödel'in T sistemi"
 source: content/F7-type-theory/08-inductive-types/01-indt-system-t.md
-source_hash: "fa3a2c6a"
+source_hash: "07fa4137"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \frac{}{\Gamma \vdash 0 : \mathbb{N}} \qquad \frac{\Gamma \vdash n : \mathbb{
 $S$ ve $R_A$ sabitleri her zaman bütün argümanlarıyla yazılır. β-adımının yanında özyineleyici için iki adım daha vardır:
 $$ R_A\,a\,g\,0 \to a, \qquad R_A\,a\,g\,(S\,n) \to g\,n\,(R_A\,a\,g\,n). $$
 $\underline{k}$ sayı terimi, $k$ tane $S$ simgesiyle $S(S(\cdots(S\,0)))$ terimidir.
+:::
+
+::: lean def:indt-system-t
 :::
 
 Özyineleyici, her tipte ilkel özyinelemedir. Bir sayı teriminde her $S$ için bir kez açılır ve sonuç, $g$'nin o kadar çok kez uygulanmasıdır (@fig:indt-system-t). Öncel $\mathit{pred} = \lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.k)\,n$ ile verilir; toplama ve çarpma @exr:indt-add-mul alıştırmasındadır. $\mathbb{N} \to \mathbb{N}$ tipindeki bir özyineleyici, ilkel özyinelemeli olmayan Ackermann fonksiyonunu tanımlar, çünkü $m + 1$ numaralı satır, $m$ numaralı satırın yinelenmesidir:

@@ -1,7 +1,7 @@
 ---
 title: Çift doğrusal dönüşümleri doğrusal dönüşümlere çevirmek
 source: content/A2-advanced-linear-algebra/11-tensor-products/01-tp-problem.md
-source_hash: "e3c5454d"
+source_hash: "22767790"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $V$, $W$ ve $U$, $F$ üzerinde vektör uzayları olsun. Bir $\beta : V \times W 
 $$ \beta(v + v', w) = \beta(v, w) + \beta(v', w), \qquad \beta(cv, w) = c\,\beta(v, w), $$
 $$ \beta(v, w + w') = \beta(v, w) + \beta(v, w'), \qquad \beta(v, cw) = c\,\beta(v, w), $$
 her $v, v' \in V$, $w, w' \in W$ ve $c \in F$ için.
+:::
+
+::: lean def:tp-bilinear
 :::
 
 $U = F$ ve $W = V$ olduğunda bu, Bölüm 10'un konusu olan bir çift doğrusal formdur. Burada iki uzay farklı olabilir ve değerler herhangi bir $U$ uzayında yer alabilir.
@@ -38,6 +41,9 @@ $$ \beta(v, w) = \sum_{i=1}^{m} \sum_{j=1}^{n} v_i w_j\, u_{ij}, \qquad v = \sum
 
 ::: proof
 $\beta$ çift doğrusal ise önce birinci yuvadaki $v$'yi, sonra ikinci yuvadaki $w$'yi açın: $\beta(v, w) = \sum_i v_i \beta(e_i, w) = \sum_i \sum_j v_i w_j \beta(e_i, f_j)$. Demek ki $\beta(e_i, f_j)$ değerleri $\beta$'yı belirler. Tersine, @eq:tp-bilinear-coordinates eşitliğinin sağ tarafı çift doğrusaldır, çünkü $v_i$ koordinatları $v$'de, $w_j$ koordinatları $w$'de doğrusaldır ve bu ifade $(e_i, f_j)$ noktasında $u_{ij}$ değerini alır.
+:::
+
+::: lean prop:tp-bilinear-basis
 :::
 
 Böylece $V \times W \to U$ çift doğrusal dönüşümleri, boyutu $mn \dim U$ olan bir vektör uzayı oluşturur. Bu boyut, $mn$ boyutlu bir uzaydan $U$'ya giden doğrusal dönüşümlerin boyutuyla aynıdır. $V \times W \to F$ çift doğrusal dönüşümleri, $mn$ sayıdan oluşan tablolardır: yukarıdaki $\beta$ dönüşümü için $u_{ij}$, $M_{ij}$ elemanıdır. Bu durum bölümün problemini akla getirir.

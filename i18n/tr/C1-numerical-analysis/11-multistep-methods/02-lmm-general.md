@@ -1,7 +1,7 @@
 ---
 title: Doğrusal çok adımlı yöntemler
 source: content/C1-numerical-analysis/11-multistep-methods/02-lmm-general.md
-source_hash: "d2d4803e"
+source_hash: "526908cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \sum_{j = 0}^{k} \alpha_j y_{n + j} = h \sum_{j = 0}^{k} \beta_j f_{n + j} , 
 $\beta_k = 0$ ise yöntem açıktır, değilse kapalıdır. Yöntem $k$ başlangıç değerine ihtiyaç duyar: $y_0, \dots, y_{k - 1}$. $y \in C^{1}$ olan bir fonksiyon için şunu tanımlayalım:
 $$ L[y, h](t) = \sum_{j = 0}^{k} \big( \alpha_j y(t + jh) - h \beta_j y'(t + jh) \big) . $$ {#eq:lmm-operator}
 $n + k$ adımındaki [[local-truncation-error|yerel kesme hatası]] $\tau_{n + k} = L[y, h](t_n)$ ifadesidir; burada $y$, @eq:osm-ivp denkleminin çözümüdür.
+:::
+
+::: lean def:lmm-method
 :::
 
 “Doğrusal” sözcüğü, doğrusal olarak giren $f_{n + j}$ değerlerine işaret eder; $f$'nin kendisi doğrusal olmayabilir. $\alpha_0$ ve $\beta_0$ üzerindeki koşul, yöntemin tam olarak $k$ adımlı olduğunu söyler. Bölüm 10'daki gibi, $\tau_{n + k}$ çözümün yöntemi sağlamadaki sapma miktarıdır. Geçmiş değerler kesin ve yöntem açıksa, $\alpha_k = 1$ olduğundan bu, yeni değerin $y(t_{n + k}) - y_{n + k}$ hatasıdır. Yeterince sürekli türevi olan her $f$ için $\lvert \tau_{n + k} \rvert \le C h^{p + 1}$ ise, @def:osm-order içindeki gibi yöntemin mertebesi $p$'dir deriz.
@@ -45,6 +48,9 @@ if b[k] != 0 {
 ::: definition def:lmm-characteristic (Karakteristik polinomlar)
 @eq:lmm-method çok adımlı yönteminin **birinci karakteristik polinom**u (first characteristic polynomial) ve **ikinci karakteristik polinom**u (second characteristic polynomial) aşağıdaki polinomlardır; bu ikisine birlikte **çok adımlı yöntemin karakteristik polinomları** (characteristic polynomials of a multistep method) denir:
 $$ \rho(\zeta) = \sum_{j = 0}^{k} \alpha_j \zeta^{j} , \qquad \sigma(\zeta) = \sum_{j = 0}^{k} \beta_j \zeta^{j} . $$ {#eq:lmm-rho-sigma}
+:::
+
+::: lean def:lmm-characteristic
 :::
 
 $\rho, \sigma$ çifti yöntemi belirler, bu yüzden $(\rho, \sigma)$ yönteminden söz edebiliriz. $k$ adımlı Adams yöntemlerinde $\rho(\zeta) = \zeta^{k} - \zeta^{k - 1}$ olur. Açık orta nokta kuralı ve Milne-Simpson yönteminde $\rho(\zeta) = \zeta^{2} - 1$'dir. @fig:lmm-opening içindeki yöntemde ise $\rho(\zeta) = \zeta^{2} + 4 \zeta - 5 = (\zeta - 1)(\zeta + 5)$'tir. İkinci kök olan $-5$, patlamayı açıklayacak.
@@ -100,6 +106,9 @@ $C_{p + 1}$ sabiti katsayıların ölçeğine bağlıdır: $2 \rho, 2 \sigma$ y�
 
 ::: definition def:lmm-error-constant (Hata sabiti)
 @eq:lmm-method yönteminin mertebesi $p \ge 1$ olsun. Yöntemin **hata sabiti** (error constant) $C_{p + 1}/\sigma(1)$'dir.
+:::
+
+::: lean def:lmm-error-constant
 :::
 
 Birinci karakteristik polinomunun 1'de basit bir kökü olan ve mertebesi en az 1 olan her yöntem için $\sigma(1) \ne 0$ olduğunu @sec:lmm-consistency kısmında göreceğiz. Adams yöntemlerinde $\sigma(1) = 1$'dir ve hata sabiti, @prop:lmm-adams-coefficients içindeki $\gamma_p$ ya da $\gamma_p^{*}$ sabitidir. Aynı mertebedeki yöntemler arasında, hata sabiti daha küçük olanın global hatası genellikle daha küçüktür [@hairer1993, Kısım III.2]. Tablo, şimdiye kadarki yöntemlerin hata sabitlerini, programın hesapladığı biçimde verir.

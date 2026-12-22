@@ -1,7 +1,7 @@
 ---
 title: Alterne formlar
 source: content/A2-advanced-linear-algebra/10-forms/06-form-alternating.md
-source_hash: "ca0392ce"
+source_hash: "f0629fb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Alterne bir form çarpık simetriktir. Bunu görmek için $0 = B(u + v, u + v) =
 
 ::: definition def:form-symplectic-basis (Simplektik taban)
 $B$, $V$ üzerinde alterne bir form olsun. $B$ için bir **simplektik taban** (symplectic basis), $V$'nin $e_1, \dots, e_m, f_1, \dots, f_m, z_1, \dots, z_r$ tabanıdır; her $k$ için $B(e_k, f_k) = 1$ olur ve $x$ listede $y$'den önce gelmek üzere diğer her $x$, $y$ taban vektörü çifti için $B(x, y) = 0$ olur.
+:::
+
+::: lean def:form-symplectic-basis
 :::
 
 $B$ çarpık simetrik olduğundan $B(f_k, e_k) = -1$ olur. Simplektik bir tabanda $B$'nin matrisi, $J_m$ matrisine $r$ tane sıfır satır ve sütun eklenerek elde edilen matristir ve $z_j$ vektörleri radikali gerer.

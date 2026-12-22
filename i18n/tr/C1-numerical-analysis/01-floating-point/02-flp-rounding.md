@@ -1,7 +1,7 @@
 ---
 title: Yuvarlama ve standart model
 source: content/C1-numerical-analysis/01-floating-point/02-flp-rounding.md
-source_hash: "783f1827"
+source_hash: "6d2e63e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le \frac{1}{2} \beta^{e - p + 1} = \f
 $\delta = (\operatorname{fl}(x) - x)/x$ alın. İkinci biçim için, $\beta^{e}$ sayısı $F$ içinde olduğundan ve yuvarlama sırayı koruduğundan $\operatorname{fl}(x) \ge \beta^{e}$ olur; bu yüzden aynı sınır en fazla $u \operatorname{fl}(x)$'tir; $\eta = (x - \operatorname{fl}(x))/\operatorname{fl}(x)$ alın.
 :::
 
+::: lean thm:flp-rounding
+:::
+
 Bu, N1'deki @prop:num-rounding önermesinin her sistem için hâlidir. Eşit uzaklıktaki $x = 1 + u$ için $\lvert \delta \rvert = u/(1 + u)$ olur ve bu en kötü durumdur. @fig:flp-rounding içindeki resim birçok gerçek sayı için bağıl hatayı gösterir.
 
 ::: figure fig:flp-rounding {fig=c1-flp-rounding width=0.9}
@@ -44,6 +47,9 @@ $$ \operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y)(1 + \delta
 koşulunu sağladığını söyler ve hiçbir sonucun taşmaması ya da büyüklükçe $\beta^{e_{\min}}$'in altına düşmemesi koşuluyla $\lvert \delta \rvert \le u$ olmak üzere $\operatorname{fl}(\sqrt{x}) = \sqrt{x} (1 + \delta)$ olur. $\delta$ her işlem için farklı olabilir.
 :::
 
+::: lean def:flp-standard-model
+:::
+
 @thm:flp-rounding teoreminin ikinci biçimiyle, $\lvert \eta \rvert \le u$ olmak üzere $\operatorname{fl}(x \operatorname{op} y) = (x \operatorname{op} y) / (1 + \eta)$ de kullanabiliriz. Model $u$ büyüklüğünde her hataya izin verir, bu yüzden sınırları standardı izleyen her bilgisayarda geçerlidir. Donanımın bazı kesin özellikleri modelden çıkmaz ve birkaç algoritma onları kullanır. En yararlı olan şudur.
 
 ::: lemma lem:flp-sterbenz (Sterbenz lemması)
@@ -54,6 +60,9 @@ $x$ ve $y$, $\beta = 2$ olan $F$'nin sayıları olsun ve $y/2 \le x \le 2y$ olsu
 İki sayı da pozitiftir. $y \le x$ olsun; diğer durum, $x$ ile $y$'nin yeri değiştirilince aynıdır. $e$, $y$'nin üssü olmak üzere $y = M_y 2^{e - p + 1}$ yazalım; burada $M_y$, $0 < M_y < 2^{p}$ koşulunu sağlayan bir tam sayıdır. $x$'in üssü en az $e$'dir, bu yüzden bir $M_x$ tam sayısıyla $x = M_x 2^{e - p + 1}$ olur. O zaman
 $$ x - y = (M_x - M_y) \, 2^{e - p + 1} , \qquad 0 \le x - y \le 2y - y = y , $$
 olur; böylece $0 \le M_x - M_y \le M_y < 2^{p}$ elde edilir. $0 \le M < 2^{p}$ olan bir tam sayı $M$ ve $e \ge e_{\min}$ için her $M 2^{e - p + 1}$ sayısı $F$ içindedir, bu yüzden $x - y$ de $F$ içindedir.
+:::
+
+::: lean lem:flp-sterbenz
 :::
 
 Yani birbirine yakın iki sayının çıkarılması yeni bir hata yapmaz. Ama @sec:flp-cancellation işin karanlık yüzünü gösterir: $x$ ve $y$'nin eski hatalarını korur ve bu hatalar sonuca göre büyük olur.

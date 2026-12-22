@@ -1,7 +1,7 @@
 ---
 title: Bir düzlemsellik testi
 source: content/D3-graph-theory/12-kuratowski/05-kur-planarity-test.md
-source_hash: "c3891b8d"
+source_hash: "54e5ed31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ Bir çizgenin düzlemsel olup olmadığına karar veren algoritmaya **düzlemsel
 $H$, $G$'nin bir alt çizgesi olsun. $G$'nin $H$'ye göre bir **parçacık**ı (fragment) iki türden biridir. Ya $G$'nin $H$'de olmayan ama iki ucu da $H$'de olan bir ayrıtıdır, ya da $G - V(H)$'nin bir $D$ bileşeni ile $D$'den $H$'ye giden ayrıtların ve bu ayrıtların uçlarının birleşimidir. Bir parçacığın $H$'de bulunan her köşesine onun bir **bağlanma noktası** (attachment) denir. $H$ çizilmişse, parçacığın bütün bağlanma noktaları $H$'nin bir yüzünün sınırı üzerindeyse, bu yüze o parçacık için [kabul edilebilir]{.idx} yüz denir.
 :::
 
+::: lean def:kur-fragment
+:::
+
 $G$'nin $H$ dışındaki her ayrıtı tek bir parçacıkta bulunur. $G$'nin, $H$'nin çizimini genişleten bir çiziminde, bir $B$ parçacığı $H$ ile yalnızca kendi bağlanma noktalarında buluşur. Bu yüzden $B$, $H$'nin tek bir yüzünde yer alır ve bu yüz $B$ için kabul edilebilirdir. Aynı yüzdeki iki parçacık birbirinin yoluna çıkmamalıdır. $C$ bir döngü olsun. $C$'ye göre iki parçacık, üç ortak bağlanma noktası varsa ya da dönüşümlü bağlanma noktaları varsa [çakışır]{.idx}. İkinci durum şunu söyler: birincinin $a_1, b_1$, ikincinin $a_2, b_2$ bağlanma noktaları dört farklı köşedir ve $C$ boyunca $a_1, a_2, b_1, b_2$ sırasıyla gelir.
 
-::: proposition prop:kur-fragments-conflict (Çakışan parçacıklar)
+::: proposition prop:kur-fragments-conflict (Çakışan parçacıklar) {lean="none: needs plane drawings and the Jordan curve theorem"}
 $C$, bir düzlem çizgesinde bir döngü olsun. $C$'ye göre, ikisi de $C$'nin içinde bulunan iki parçacık çakışmaz.
 :::
 
@@ -84,7 +87,7 @@ for len(edgeH) < m {
 }
 ```
 
-::: theorem thm:kur-dmp (Testin doğruluğu)
+::: theorem thm:kur-dmp (Testin doğruluğu) {lean="none: a statement about a planarity test algorithm"}
 @alg:kur-dmp, döngünün $m$'den az turundan sonra durur. $G$ düzlemselse $G$'nin bir çizimini, değilse “düzlemsel değil” çıktısını verir.
 :::
 
@@ -102,7 +105,7 @@ Bir çizge ancak ve ancak her bloğu düzlemselse düzlemseldir. Gerçekten de b
 
 Yüzleriyle verilen bir çizimi kontrol etmek kolaydır: yüzleri izleyin ve @def:kur-rotation-system içindeki gibi Euler formülünü test edin. “Düzlemsel değil” cevabı da bir ispat ister ve Kuratowski teoremi her zaman bir ispatın var olduğunu söyler.
 
-::: corollary cor:kur-certificate (Kuratowski alt çizgeleri bulunabilir)
+::: corollary cor:kur-certificate (Kuratowski alt çizgeleri bulunabilir) {lean="none: rests on Kuratowski's theorem"}
 $G$ düzlemsel olmayan bir çizge olsun. $G$'nin ayrıtlarını teker teker çıkarın ve geri kalan düzlemselse çıkardığınız ayrıtı hemen geri koyun. Geriye kalan ayrıtlar $G$'nin bir Kuratowski alt çizgesini oluşturur.
 :::
 

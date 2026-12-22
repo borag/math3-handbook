@@ -1,7 +1,7 @@
 ---
 title: Kritik çizgeler
 source: content/D3-graph-theory/05-vertex-coloring/05-vcol-critical.md
-source_hash: "7afa368c"
+source_hash: "c9d017a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,9 +35,12 @@ Her $k$-kritik $G$ çizgesi için $\delta(G) \ge k - 1$ olur.
 Bir $v$ köşesinin derecesi en çok $k - 2$ olsun. $G - v$ bir öz alt çizgedir, bu yüzden $k - 1$ renkle uygun bir boyaması vardır. $v$'nin komşuları bu renklerin en çok $k - 2$ tanesini kullanır, bu yüzden bir renk $v$ için boş kalır. Bu, $G$'yi $k - 1$ renkle boyar ve bu imkânsızdır.
 :::
 
+::: lean thm:vcol-critical-degree
+:::
+
 Bir $S$ köşe kümesi, $G - S$ bağlantılı değilse bağlantılı bir $G$ çizgesini [ayırır]{.idx}. [Ayırıcı klik]{.idx}, klik olan bir ayırıcı kümedir. Bir kesim köşesi, büyüklüğü 1 olan bir ayırıcı kliktir.
 
-::: proposition prop:vcol-critical-no-cut (Ayırıcı klik yoktur)
+::: proposition prop:vcol-critical-no-cut (Ayırıcı klik yoktur) {lean="none: Mathlib has no critical graphs; to glue colorings over a clique is long"}
 Bir $k$-kritik çizgenin ayırıcı kliği yoktur. Özel olarak, $k \ge 3$ olan bir $k$-kritik çizge 2-bağlantılıdır.
 :::
 
@@ -51,7 +54,7 @@ $S$, $k$-kritik bir $G$ çizgesinin bir kliği olsun ve $G - S$ bağlantılı ol
 
 $k$-kritik bir çizgeyi ayrıtlarla kesmek de zordur [@dirac1952b]. İspat, bir kesim boyunca iki boyamayı birleştirir ve Kőnig teoremi bunların renklerini eşleştirir.
 
-::: theorem thm:vcol-dirac-edge-connected (Dirac'ın ayrıt bağlantılılığı teoremi)
+::: theorem thm:vcol-dirac-edge-connected (Dirac'ın ayrıt bağlantılılığı teoremi) {lean="none: needs critical graphs and edge cuts; the proof is long"}
 $k \ge 2$ olan her $k$-kritik çizge $(k - 1)$-ayrıt-bağlantılıdır.
 :::
 
@@ -71,7 +74,7 @@ Sınır $K_k$ için kesindir: $K_k$ çizgesi $(k - 1)$-ayrıt-bağlantılıdır 
 
 İki teoremi daha ispatsız veriyoruz. Birincisi, en küçük derece olan $k - 1$ dereceli köşelerle ilgilidir. [Gallai ağacı]{.idx}, her bloğu bir tam çizge ya da uzunluğu tek sayı olan bir döngü olan bağlantılı bir çizgedir.
 
-::: theorem thm:vcol-gallai-low (Düşük köşeler için Gallai teoremi)
+::: theorem thm:vcol-gallai-low (Düşük köşeler için Gallai teoremi) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 $G$, $k \ge 4$ olan bir $k$-kritik çizge olsun ve $L$, derecesi $k - 1$ olan köşelerin kümesi olsun. O zaman $G[L]$'nin her bileşeni bir Gallai ağacıdır.
 :::
 
@@ -83,7 +86,7 @@ T. Gallai bunu 1963'te ispatladı [@gallai1963]. Bloklar, Brooks teoremindeki bl
 $K_4$'ün iki kopyasının Hajós birleşimi. (a) Kopyalar $x$ köşesini paylaşır ve kesikli $x y_1$ ile $x y_2$ ayrıtları silinir. (b) Yeni $y_1 y_2$ ayrıtı birleşimi tamamlar. Sonuç, 7 köşeli ve 11 ayrıtlı Moser iğidir. 4-kritiktir.
 :::
 
-::: proposition prop:vcol-hajos-join (Birleşim $k$ rengi korur)
+::: proposition prop:vcol-hajos-join (Birleşim $k$ rengi korur) {lean="none: Mathlib has no Hajós join; the proof is long"}
 $\chi(G_1) \ge k$ ve $\chi(G_2) \ge k$ ise Hajós birleşimleri $G$ için $\chi(G) \ge k$ olur.
 :::
 
@@ -91,7 +94,7 @@ $\chi(G_1) \ge k$ ve $\chi(G_2) \ge k$ ise Hajós birleşimleri $G$ için $\chi(
 $G$'nin $k - 1$ renkle uygun bir $c$ boyaması olsun ve $x$ birleştirilmiş köşe olsun. $c$'nin $G_1$'den gelen parçaya kısıtlaması $G_1 - x_1 y_1$'in uygun bir boyamasıdır. $c(x) \ne c(y_1)$ olsaydı bu, $G_1$'in $k - 1$ renkle uygun bir boyaması olurdu. Demek ki $c(x) = c(y_1)$. Aynı şekilde $c(x) = c(y_2)$. O zaman $c(y_1) = c(y_2)$ olur, ama $y_1 y_2$ bir ayrıttır.
 :::
 
-::: theorem thm:vcol-hajos (Hajós teoremi)
+::: theorem thm:vcol-hajos (Hajós teoremi) {lean="none: Hajós's theorem is not in Mathlib; the proof is long"}
 Bir çizgenin kromatik sayısı ancak ve ancak, $K_k$'nin kopyalarından Hajós birleşimleriyle ve komşu olmayan iki köşeyi tek köşede birleştirmeyle kurulabilen bir alt çizge içeriyorsa en az $k$'dir.
 :::
 

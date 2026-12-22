@@ -1,7 +1,7 @@
 ---
 title: En yakın nokta çifti
 source: content/D12-algorithms/03-divide-conquer/02-dac-closest-pair.md
-source_hash: "38fd164e"
+source_hash: "cf3db030"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir hava trafik kontrolörü haritada $n$ uçağı izliyor ve birbirine en yakı
 
 ::: definition def:dac-closest-pair (En yakın nokta çifti problemi)
 Düzlemde $n \ge 2$ tane $p_1, \dots, p_n$ noktası verildiğinde en küçük $\delta = \min_{i < j} |p_i - p_j|$ uzaklığını ve bu uzaklığa ulaşan bir çifti bulma problemine **en yakın nokta çifti problemi** (closest pair problem) denir.
+:::
+
+::: lean def:dac-closest-pair
 :::
 
 Noktalar tekrar edebilir, o zaman $\delta = 0$ olur. Buradaki kelime RAM'de her adım bir gerçek koordinatı işler. Algoritma noktaları ilk çağrıdan önce bir kez $x$'e göre sıralar. Sonra her çağrı noktalarını $x$'e göre sıralı alır ve birleştirmeli sıralamada olduğu gibi $y$'ye göre sıralı döndürür.

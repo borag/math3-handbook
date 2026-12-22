@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/14-ramsey/exercises.md
-source_hash: "efed6eb9"
+source_hash: "096ca407"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Sonlu boyamaları bir bilgisayar kontrol edebilir ve Lean'in `decide` taktiği b
 1. @ex:ram-k5 örneğindeki boyamayı `pent : Fin 5 → Fin 5 → Bool` fonksiyonu olarak tanımlayın. Burada `true` kırmızı demektir. `decide` ile birbirinden farklı hiçbir üç köşenin tek renkli bir üçgen oluşturmadığını ispatlayın.
 2. @fig:schur-coloring içindeki boyamayı doğal sayılar üzerinde bir fonksiyon olarak tanımlayın. `decide` ile, $x + y \le 13$ olan hiçbir $x, y \ge 1$ için $x$, $y$ ve $x + y$ sayılarının aynı renkte olmadığını ispatlayın.
 3. Aynı yöntem $R(4, 5) \le 25$ sonucunu neden uygulamada ispatlayamaz?
+:::
+
+::: lean exr:ram-lean
 :::
 
 ::: exercise exr:ram-infinite-monotone {level=2}

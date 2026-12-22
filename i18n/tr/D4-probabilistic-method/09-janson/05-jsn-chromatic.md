@@ -1,7 +1,7 @@
 ---
 title: "G(n, 1/2)'nin kromatik sayısı"
 source: content/D4-probabilistic-method/09-janson/05-jsn-chromatic.md
-source_hash: "c6cc06b0"
+source_hash: "00b3301a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir çizgenin uygun bir boyaması köşelerini bağımsız kümelere ayırır (@
 
 ## Bollobás teoremi
 
-::: theorem thm:jsn-chromatic (G(n, 1/2)'nin kromatik sayısı)
+::: theorem thm:jsn-chromatic (G(n, 1/2)'nin kromatik sayısı) {lean="none: rests on thm:jsn-clique-tail; the proof is long"}
 Her $\varepsilon > 0$ için
 $$ \mathbb{P}\Big( (1 - \varepsilon) \frac{n}{2 \log_2 n} \le \chi(G(n, 1/2)) \le (1 + \varepsilon) \frac{n}{2 \log_2 n} \Big) \to 1 . $$
 :::

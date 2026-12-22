@@ -1,7 +1,7 @@
 ---
 title: Sekuentler
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "82d0d3cc"
+source_hash: "00cf3587"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Formüller Bölüm 3'tekilerdir: $p$, $q$, $r$, ... atomları, $\bot$ formülü 
 Formüllerden oluşan sonlu bir $\Gamma$ çoklu kümesi (*sol tarafı*) ile bir $C$ formülünün (*sağ tarafı*) oluşturduğu $\Gamma \Rightarrow C$ ikilisine **sekuent** (sequent) denir. Bunu “$\Gamma$'nın formülleri $C$'yi verir” diye okuruz. $A$'nın bir kopyası daha eklenmiş $\Gamma$ için $\Gamma, A$ yazarız. İki çoklu kümenin kopyaları toplanmış birleşimi için $\Gamma, \Delta$ yazarız. Sol tarafı boş olan bir sekuent için $\Rightarrow C$ yazarız.
 :::
 
+::: lean def:cutel-sequent
+:::
+
 Çoklu küme, bir elemanın birden fazla kez bulunabildiği bir kümedir: $p, q, p$ içindeki sıra sayılmaz ama $p$'nin iki kopyası sayılır. Bu yüzden $p, q, p \Rightarrow r$ ile $q, p, p \Rightarrow r$ aynı sekuenttir, $p, q \Rightarrow r$ ise başka bir sekuenttir.
 
 ::: definition def:cutel-lj (LJ hesabı)
@@ -25,6 +28,9 @@ $$ \dfrac{\Gamma \Rightarrow A \quad \Gamma \Rightarrow B}{\Gamma \Rightarrow A 
 $$ \dfrac{\Gamma \Rightarrow A}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_1 \qquad \dfrac{\Gamma \Rightarrow B}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_2 \qquad \dfrac{\Gamma, A \Rightarrow C \quad \Gamma, B \Rightarrow C}{\Gamma, A \vee B \Rightarrow C}\ \mathrm{L}{\vee} $$
 $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} \qquad \dfrac{\Gamma, A \to B \Rightarrow A \quad \Gamma, B \Rightarrow C}{\Gamma, A \to B \Rightarrow C}\ \mathrm{L}{\to} $$
 Çizginin üstündeki sekuentler *öncüller*, altındaki ise *sonuçtur*. Bir sol kuralda sonuçtaki $A \wedge B$, $A \vee B$ ya da $A \to B$ formülü *esas formüldür* ve kural onun *üzerinde işler*. Bir sağ kuralda sonucun sağ tarafı esastır. $\Gamma$ çoklu kümesi *bağlamdır*. *Türetim*, her sekuentin ve onun hemen üstündeki sekuentlerin bir kuralın örneği olduğu sonlu bir sekuent ağacıdır. Türetim, kökündeki sekuentin, yani *son sekuentin* türetimidir. Bir sekuentin bir türetimi varsa sekuent *LJ'de türetilebilirdir*.
+:::
+
+::: lean def:cutel-lj
 :::
 
 Sağ kurallar, varsayımları sola yazılmış olarak doğal çıkarımın giriş kurallarıdır. Sol kurallar elemelerin işini yapar. $\mathrm{L}{\wedge}$ kuralı, $A$ ve $B$'den çıkan her şeyin $A \wedge B$'den de çıktığını söyler. $\mathrm{L}{\to}$ ise $\Gamma$, $A$'yı veriyorsa $A \to B$'nin yerine $B$ konabileceğini söyler. $\mathrm{L}{\to}$'nun sol öncülü $A \to B$'yi tutar ve başka hiçbir öncül esas formülünü tutmaz. Bunun bir arama için neden önemli olduğunu @sec:cutel-g4ip gösterir.
@@ -39,6 +45,9 @@ Aşağıdan yukarıya okunduğunda bu bir aramadır. $p \wedge q \Rightarrow q \
 Bir türetimin *yüksekliği*, en uzun dalındaki kural sayısıdır; *boyutu* ise kurallarının sayısıdır. Tek başına bir $\mathrm{Ax}$ ya da $\mathrm{L}{\bot}$ aksiyomunun yüksekliği $1$, boyutu $1$'dir.
 :::
 
+::: lean def:cutel-height
+:::
+
 Yukarıdaki türetimin yüksekliği $3$, boyutu $4$'tür. Bu bölümün ispatları yükseklik üzerinde tümevarımla yapılır. Bir kuralın öncülünün türetimi sonucunkinden daha küçük yükseklikli olduğundan bu, F2'deki türetimler üzerinde tümevarımın (@lem:pnd-induction-derivations) başka bir biçimidir.
 
 Aksiyom bir atom ister. Bileşik bir $A$ ile $\Gamma, A \Rightarrow A$ sekuenti yine de türetilebilirdir ve türetim $A$'yı iki tarafta da parçalar.
@@ -49,6 +58,9 @@ Her $\Gamma$ çoklu kümesi ve $A$ formülü için $\Gamma, A \Rightarrow A$ sek
 
 ::: proof
 $A$ üzerinde tümevarımla. $A$ bir atomsa $\mathrm{Ax}$, $A = \bot$ ise $\mathrm{L}{\bot}$ kullanılır. $A = B \wedge C$ ise tümevarım hipotezi $\Gamma, C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. $\mathrm{R}{\wedge}$, $\Gamma, B, C \Rightarrow B \wedge C$ verir ve $\mathrm{L}{\wedge}$, $\Gamma, B \wedge C \Rightarrow B \wedge C$ verir. $A = B \vee C$ ise tümevarım hipotezi $\Gamma, B \Rightarrow B$ ve $\Gamma, C \Rightarrow C$ verir. $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ ve sonra $\mathrm{L}{\vee}$, $\Gamma, B \vee C \Rightarrow B \vee C$ verir. $A = B \to C$ ise tümevarım hipotezi $\Gamma, B \to C, B \Rightarrow B$ ve $\Gamma, B, C \Rightarrow C$ verir. Bunlar, sonucu $\Gamma, B \to C, B \Rightarrow C$ olan $\mathrm{L}{\to}$ kuralının öncülleridir. $\mathrm{R}{\to}$ ise $\Gamma, B \to C \Rightarrow B \to C$ verir.
+:::
+
+::: lean lem:cutel-identity
 :::
 
 Paketin `Id` fonksiyonu bu türetimi kurar.

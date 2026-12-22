@@ -1,7 +1,7 @@
 ---
 title: Yoğun çizgeler yüksek bağlantılı alt çizgeler içerir
 source: content/D3-graph-theory/01-graph-connectivity/07-kcon-mader.md
-source_hash: "a70d8ce9"
+source_hash: "aeaa9e7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Birbirinden ayrık iki $K_{100}$ kopyasında $\delta = 99$ ve $\kappa = 0$ olur,
 
 $n$ köşeli ve $m$ ayrıtlı bir çizgenin [ortalama derecesi]{.idx}, el sıkışma lemmasına (@thm:handshake) göre $2m/n$'dir. Bir $H$ alt çizgesi için köşe ve ayrıt sayılarını $n_H$ ve $m_H$ ile yazarız.
 
-::: theorem thm:kcon-mader (Mader teoremi)
+::: theorem thm:kcon-mader (Mader teoremi) {lean="none: needs the vertex connectivity of subgraphs; the extremal proof is long"}
 $k \ge 1$ olsun. Ortalama derecesi en az $4k$ olan her $G$ çizgesinin, $m_H/n_H > m/n - k$ koşulunu sağlayan $(k + 1)$-bağlantılı bir $H$ alt çizgesi vardır.
 :::
 

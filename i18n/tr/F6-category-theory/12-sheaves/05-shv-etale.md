@@ -1,7 +1,7 @@
 ---
 title: "Étalé uzayı"
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "de5372ce"
+source_hash: "3e4d21a3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım, bir ön demetin saplarını $X$ üzerinde tek bir uzaya yapıştır�
 
 ::: definition def:shv-etale (Étalé uzayı)
 $F$, $X$ üzerinde bir ön demet olsun. $x \in X$ üzerinden $F_x$ saplarının ayrık birleşimi olan ve $F_x$'i $x$'e gönderen $\pi \colon \operatorname{Et}(F) \to X$ dönüşümüyle birlikte alınan $\operatorname{Et}(F)$ kümesine, $F$'nin **étalé uzayı** (étalé space) denir. Topolojisinin tabanı, $U$ açık kümeleri ve $s \in F(U)$ kesitleri için $\{ [s]_x : x \in U \}$ kümelerinden oluşur.
+:::
+
+::: lean def:shv-etale
 :::
 
 Bu kümeler bir taban oluşturur. Bir $g$ filizi $s \in F(U)$'nun ve $t \in F(V)$'nin kümelerinde ise $g = [s]_x = [t]_x$ olur, bu yüzden $s$ ve $t$, $x$'i içeren bir $W$ açık kümesi üzerinde uyuşur. $s|_W$'nin kümesi $g$'yi içerir ve ikisinin de içindedir. Her $s \in F(U)$ kesiti, $\pi \circ \hat{s} = 1_U$ olan $\hat{s} \colon U \to \operatorname{Et}(F)$, $x \mapsto [s]_x$ dönüşümünü verir. Bu dönüşüm süreklidir, çünkü $t \in F(V)$'nin kümesinin ters görüntüsü $s$ ile $t$'nin filizlerinin aynı olduğu noktaların kümesidir ve bu küme @eq:shv-germ gereğince açıktır.

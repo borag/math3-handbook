@@ -1,7 +1,7 @@
 ---
 title: "Monoid nesneleri"
 source: content/F6-category-theory/10-monoidal-closed/05-mcc-monoid-objects.md
-source_hash: "e85e4260"
+source_hash: "400bea91"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir $M$ [[monoid|monoidinin]] aksiyomları (@def:cat-monoid), fonksiyonlar aras�
 $\mathcal{C}$ monoidal bir kategori olsun. $\mathcal{C}$'nin bir $(M, \mu, \eta)$ **monoid nesnesi** (monoid object), bir $M$ nesnesi ile şu koşulları sağlayan $\mu \colon M \otimes M \to M$ ve $\eta \colon I \to M$ morfizmalarından oluşur:
 $$ \mu \circ (\mu \otimes 1_M) = \mu \circ (1_M \otimes \mu) \circ \alpha_{M, M, M} , \qquad \mu \circ (\eta \otimes 1_M) = \lambda_M , \qquad \mu \circ (1_M \otimes \eta) = \rho_M . $$
 Monoid nesnelerinin bir $f \colon (M, \mu, \eta) \to (N, \mu', \eta')$ morfizması, $f \circ \mu = \mu' \circ (f \otimes f)$ ve $f \circ \eta = \eta'$ olan bir $f \colon M \to N$ morfizmasıdır.
+:::
+
+::: lean def:mcc-monoid-object
 :::
 
 Birinci eşitlik, @fig:mcc-monoid-object ile gösterildiği gibi, birleşme yasasıdır; öteki ikisi birim yasalarıdır. Simetrik bir monoidal kategoride, $\mu \circ \sigma_{M, M} = \mu$ olduğunda bir monoid nesnesi değişmelidir.
@@ -40,6 +43,9 @@ Her durumda monoid nesnelerinin morfizmaları homomorfizmalardır; 4. maddede s�
 4. Madde 1'in akıl yürütmesi geçerlidir. Noktadan çıkan bir dönüşüm süreklidir, dolayısıyla tek yeni koşul $\mu$'nün sürekli olmasıdır.
 :::
 
+::: lean thm:mcc-monoid-objects
+:::
+
 Değişmeli monoid nesneleri; değişmeli monoidler, değişmeli halkalar ve değişmeli cebirlerdir. $\mathbb{Z}/6 \otimes \mathbb{Z}/6$, üreteci $1 \otimes 1$ olan devirli bir grup olduğundan, $\mathbb{Z}/6$ grubu üzerindeki bir halka yapısı $k = \mu(1 \otimes 1)$ ile verilir ve $k$ bir tersinir eleman olmalıdır. @fig:mcc-monoid-object içindeki resim $k = 1$ durumunu gösterir.
 
 Gevşek bir $(F, \varphi, \varphi_0)$ monoidal funktörü, aksiyomların kontrolünün gösterdiği gibi, bir $(M, \mu, \eta)$ monoid nesnesini $(F(M), F(\mu) \circ \varphi_{M, M}, F(\eta) \circ \varphi_0)$ monoid nesnesine gönderir. Üç örnek aşağıdadır.
@@ -62,6 +68,9 @@ $$ (\mu \otimes 1_T)_X = T(1_{T(X)}) \circ \mu_{T(X)} = \mu_{T(X)} , \qquad (1_T
 Aynı biçimde $(\eta \otimes 1_T)_X = \eta_{T(X)}$ ve $(1_T \otimes \eta)_X = T(\eta_X)$ olur. $X$ nesnesinde @def:mcc-monoid-object tanımının üç eşitliği şunlara dönüşür:
 $$ \mu_X \circ \mu_{T(X)} = \mu_X \circ T(\mu_X) , \qquad \mu_X \circ \eta_{T(X)} = 1_{T(X)} , \qquad \mu_X \circ T(\eta_X) = 1_{T(X)} , $$
 ve bunlar @def:mnd-monad tanımının yasalarıdır. İki doğal dönüşüm, bileşenleri eşit olduğunda eşittir, dolayısıyla iki koşul kümesi uyuşur.
+:::
+
+::: lean thm:mcc-endofunctor-monads
 :::
 
 “Bir monad, endofunktörler kategorisinde bir monoiddir” sözünün anlamı budur. @fig:mcc-endofunctors içindeki resim, yukarıdaki üçüncü örneğin verdiği, bir $M$ monoidinin $T = M \times -$ monadı için birleşme yasasını izler. Bu monadın çarpması $\mu_X(m, (n, x)) = (m n, x)$, birimi $\eta_X(x) = (e, x)$'tir.

@@ -1,7 +1,7 @@
 ---
 title: Cayley-Hamilton teoremi
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/04-minp-cayley-hamilton.md
-source_hash: "87f0b350"
+source_hash: "cf65264a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: theorem thm:minp-cayley-hamilton (Cayley-Hamilton)
 $F$ cismi üzerindeki $n \times n$ türünden her $A$ matrisi için $\chi_A(A) = 0$. Dolayısıyla $m_A$, $\chi_A$'yı böler ve $\deg m_A \leq n$. Aynı sonuç, boyutu $n$ olan bir uzay üzerindeki $T$ operatörü için de geçerlidir.
+:::
+
+::: lean thm:minp-cayley-hamilton
 :::
 
 $n = 2$ için teorem $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$ olduğunu söyler. Bunu elemanlardan kontrol edebilirsiniz. Bölümün başındaki matris için $\operatorname{tr} A = 5$ ve $\det A = -2$ olur ve bu eşitlik $A^2 = 5A + 2I$ biçimini alır.

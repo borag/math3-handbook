@@ -1,7 +1,7 @@
 ---
 title: Catalan sayıları
 source: content/D1-discrete-mathematics/07-generating-functions/04-catalan-numbers.md
-source_hash: "fb3d816a"
+source_hash: "251ac5cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Açılıştaki soruya dönüyoruz. Bir ikili ağaç ya boştur ya da bir kök il
 
 ::: definition def:catalan-number (Catalan sayısı)
 $n \ge 0$ için $n$ düğümlü ikili ağaçların sayısına **Catalan sayısı** (Catalan number) denir ve $C_n$ ile gösterilir.
+:::
+
+::: lean def:catalan-number
 :::
 
 Boş ağaç $C_0 = 1$ verir. $n + 1$ düğümlü bir ağaç; bir kök, belli bir $k$ sayıda düğümlü bir sol alt ağaç ve $n - k$ düğümlü bir sağ alt ağaçtan oluşur. $k$ üzerinden toplama ilkesi ve çarpma ilkesiyle şunu buluruz:
@@ -50,6 +53,9 @@ $$ C_n = \frac{4n - 2}{n + 1} \, C_{n-1} \qquad (n \ge 1) . $$ {#eq:gf-catalan-r
 $$ C_n = \frac{2(2n - 1)}{n + 1} \cdot \frac{(2n - 2)!}{(n - 1)! \, n!} = \frac{2n (2n - 1) (2n - 2)!}{n (n - 1)! \cdot (n + 1) n!} = \frac{(2n)!}{n! \, (n + 1)!} , $$
 :::
 
+::: lean thm:catalan-formula
+:::
+
 @eq:gf-catalan-ratio kuralı hızlı bir hesap yoludur: $C_7 = \frac{26}{8} \cdot 132 = 429$ ve $C_8 = \frac{30}{9} \cdot 429 = 1430$. Kural büyümeyi de gösterir. $\frac{4n - 2}{n + 1}$ çarpanı 4'ten küçüktür ve 4'e yakınsar. Bu yüzden $C_n$ her adımda yaklaşık 4 katına çıkar, yani $4^n$'den biraz daha yavaş büyür. Dikkatli bir tahmin $C_n \approx 4^n / (n^{3/2} \sqrt{\pi})$ verir.
 
 ## Dyck yolları
@@ -66,6 +72,9 @@ Her $n \ge 0$ için $2n$ uzunluklu Dyck yollarının sayısı $C_n$'dir.
 
 ::: proof
 $c_n$, $2n$ uzunluklu Dyck yollarının sayısı olsun. Boş yol için $c_0 = 1$ olur. $2n + 2$ uzunluklu bir $P$ yolu $U$ ile başlar. $P$'nin başlangıçtan sonra eksene ilk döndüğü nokta $(2k + 2, 0)$ olsun. O zaman $P = U P_1 D P_2$ olur. Burada $P_1$, ilk adım ile bu dönüş arasındaki bir birim yukarı kaldırılmış parça, $P_2$ ise geri kalandır. $P_1$, sonundan önce eksene değmediği için $2k$ uzunluklu bir Dyck yoludur, $P_2$ ise $2(n - k)$ uzunluklu bir Dyck yoludur. Tersine, her $k$ seçimi ile $P_1$ ve $P_2$ seçimi, ilk dönüşü $(2k + 2, 0)$ noktasında olan $2n + 2$ uzunluklu bir $U P_1 D P_2$ yolu verir. Böylece $c_{n+1} = \sum_{k=0}^{n} c_k c_{n-k}$ olur. Bu, aynı $c_0 = C_0$ başlangıcıyla @eq:gf-catalan-rule kuralıdır; dolayısıyla güçlü tümevarımla her $n$ için $c_n = C_n$ bulunur.
+:::
+
+::: lean prop:gf-dyck-count
 :::
 
 Kafes yolları, hiç üreteç fonksiyon kullanmadan Catalan formülünün ikinci bir ispatını verir.
@@ -92,6 +101,9 @@ Her $n \ge 1$ için $n + 2$ köşeli bir dışbükey çokgen, birbirini kesmeyen
 
 ::: proof
 $t_n$, köşeleri sırayla $0, 1, \dots, n + 1$ olan bir dışbükey çokgenin bu tür üçgenlemelerinin sayısı olsun. İki köşeli çokgen, yani bir doğru parçası için $t_0 = 1$ alın. Bir üçgenlemede $0$ ile $n + 1$ arasındaki kenar tek bir üçgende yer alır. Bu üçgenin üçüncü köşesi $k$, $1, \dots, n$ değerlerinden biridir. Üçgen çokgeni, köşeleri $0, \dots, k$ olan çokgene ve köşeleri $k, \dots, n + 1$ olan çokgene ayırır. Bunların $k + 1$ ve $n - k + 2$ köşesi vardır ve üçgenlemenin geri kalanı her birinin bir üçgenlemesidir. Böylece $t_n = \sum_{k=1}^{n} t_{k-1} t_{n-k}$ olur. Bu, indisi bir kaydırılmış @eq:gf-catalan-rule kuralıdır. $t_0 = 1$ olduğundan güçlü tümevarımla $t_n = C_n$ bulunur. @fig:gf-triangulations içindeki resim $n = 4$ durumunu gösterir.
+:::
+
+::: lean prop:gf-triangulations
 :::
 
 ::: figure fig:gf-triangulations {fig=d1-triangulations width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: "İki parçalı çizgelerin Turán sayıları"
 source: content/D4-probabilistic-method/06-dependent-random-choice/03-drch-turan.md
-source_hash: "21f0ea2e"
+source_hash: "4f09642b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\operatorname{ex}(n, H)$ [[extremal-number|ekstremal sayısı]], $n$ köşeli v
 $$ \operatorname{ex}(n, K_{s,t}) \le \frac{1}{2} (t - 1)^{1/s} \, n^{2 - 1/s} + \frac{(s - 1) \, n}{2} , $$
 verir ve 4-döngü için $\operatorname{ex}(n, C_4) = (\frac{1}{2} + o(1)) \, n^{3/2}$'dir (@thm:tur-c4). Bağımlı rastgele seçim, bir parçasının köşelerinin derecesi en çok $r$ olan her iki parçalı çizge için $2 - 1/r$ üssünü verir.
 
-::: theorem thm:drch-turan-bipartite (Bir tarafta sınırlı dereceli iki parçalı çizgeler)
+::: theorem thm:drch-turan-bipartite (Bir tarafta sınırlı dereceli iki parçalı çizgeler) {lean="none: rests on lem:drch-embedding and subgraph containment; the proof is long"}
 $H$, $A$ ve $B$ parçalı iki parçalı bir çizge olsun; burada $a = \lvert A \rvert \ge 1$ ve $b = \lvert B \rvert$'dir. $h = a + b$ olsun. $r \ge 1$ olsun ve $B$'nin her köşesinin en çok $r$ komşusu olduğunu varsayalım. O zaman $n$ köşeli ve en az $h \, n^{2 - 1/r}$ ayrıtlı her çizge $H$'yi içerir. Demek ki
 $$ \operatorname{ex}(n, H) < h \, n^{2 - 1/r} . $$
 :::
@@ -41,7 +41,7 @@ Teorem, Füredi'nin daha önceki bir sonucundan da çıkar [@furedi1991]. Yukar�
 
 $K_{s,t}$ için lemma, sınırı doğrudan, gömme adımı olmadan ve @thm:tur-kst teoremindekine yakın bir sabitle verir.
 
-::: proposition prop:drch-kst-again (Bağımlı rastgele seçimle tam iki parçalı çizgeler)
+::: proposition prop:drch-kst-again (Bağımlı rastgele seçimle tam iki parçalı çizgeler) {lean="none: rests on thm:drch-lemma with real estimates; the proof is long"}
 $1 \le s \le t$ olsun. $n$ köşeli ve ayrıt sayısı en az
 $$ \frac{1}{2} \left( \frac{t^s}{s!} + s \right)^{1/s} n^{2 - 1/s} $$
 olan her çizge $K_{s,t}$'yi içerir.

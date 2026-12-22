@@ -1,7 +1,7 @@
 ---
 title: "Kesin pozitiflik"
 source: content/F7-type-theory/08-inductive-types/04-indt-positivity.md
-source_hash: "7bb618f8"
+source_hash: "b9f0c299"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:indt-positive (Kesin pozitiflik)
 $T$ bildirilen tip olsun. $T$, $A$ içinde geçmiyorsa ya da $k \ge 0$ ve $\vec{p}$ parametreler olmak üzere $A = (y_1 : B_1) \to \cdots \to (y_k : B_k) \to T\,\vec{p}\,\vec{\imath}$ ise ve $T$ hiçbir $B_j$ içinde ve hiçbir $\vec{\imath}$ indisinde geçmiyorsa, $A$ tipine $T$ bakımından **kesin pozitif** (strictly positive) denir. Her kurucunun her argüman tipi $T$ bakımından kesin pozitifse ve her kurucu, içinde $T$ bulunmayan indislere uygulanmış $T\,\vec{p}$ döndürüyorsa, bildirim kesin pozitiftir.
+:::
+
+::: lean def:indt-positive
 :::
 
 Oku bir işaret değişimi olarak okuyun: solundaki yer negatif, sağındaki yer pozitiftir, bu yüzden $(T \to \mathrm{Bool}) \to \mathrm{Bool}$ içindeki $T$ yeniden pozitiftir. Kesin pozitiflik daha fazlasını ister: $T$ bir argümanın yalnızca son sonucu olarak yer alabilir, hiçbir zaman bir okun solunda olamaz ve `List T` örneğindeki gibi başka bir tipin argümanı içinde de olamaz. Lean, bu tür iç içe tipleri Bölüm 9'da anlatılan bir çeviriyle kabul eder.
@@ -30,6 +33,9 @@ $H = \lambda y.\,D.\mathrm{rec}\,F\,(\omega\,y)$ ile terim şöyle indirgenir:
 $$ \omega\,\delta \to_\beta D.\mathrm{rec}\,F\,\delta\,\delta \to_\iota F\,\omega\,H\,\delta \to_\beta (\lambda h.\,\omega)\,H\,\delta \to_\beta \omega\,\delta. $$
 $H$ içindeki redeksler $\omega\,y$ biçimindedir ve onu daraltmak $H' = \lambda y.\,D.\mathrm{rec}\,F\,(D.\mathrm{rec}\,F\,y\,y)$ terimini verir. $y$ bir değişken olduğu için $H'$ içinde redeks yoktur. $\omega$, $F$ ve $\delta$ terimlerinde redeks yoktur. Dolayısıyla, $H$'nin yerlerinde $H$ ya da $H'$ bulunabilen döngünün dört teriminden oluşan küme, herhangi bir yerde yapılan tek bir indirgeme adımı altında kapalıdır. Kümedeki her terimin başında bir redeks vardır, bu yüzden hiçbiri normal değildir. $\Omega$'nın bütün indirgenmişleri kümenin içindedir, bu yüzden $\Omega$'nın normal biçimi yoktur.
 2. `notBad : Bad → False` terimi `fun b => Bad.rec' (fun f => f b) b` olsun, `C := False` ile: durum `f : Bad → False` alır ve onu `b`'ye uygular. O zaman `notBad (Bad.mk notBad) : False`.
+:::
+
+::: lean thm:indt-negative
 :::
 
 Her iki madde de yalnızca durum analizini kullanır, çünkü $F$ tümevarım hipotezini bırakır. Bu yüzden hata kurucudadır, özyineleyicinin gücünde değildir. @fig:indt-negative döngüyü çiziyor: $\delta$, $\omega$ fonksiyonunu tutar ve $\omega$, $\delta$'ya uygulanınca $\delta$'yı yeniden açar.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/06-recurrence-relations/exercises.md
-source_hash: "e8a8b41a"
+source_hash: "3e732e47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Lean'de Mathlib ile `Real.goldenRatio`, $\phi$; `Real.goldenConj` de $\psi$'dir;
 1. @thm:binet teoremini $n = 10$ için Lean'de ifade edin ve `Real.coe_fib_eq` ile ispatlayın.
 2. `φ ^ 3 = 2 * φ + 1` eşitliğini `Real.goldenRatio_sq` ile, `ring` ya da `linear_combination` kullanarak ispatlayın.
 3. `Nat.fib 12 = 144` eşitliğini `Nat.fib_add_two` ile adım adım ispatlayın ve `decide` ile karşılaştırın.
+:::
+
+::: lean exr:rec-binet-lean
 :::
 
 ::: exercise exr:rec-repeated-root {level=3}

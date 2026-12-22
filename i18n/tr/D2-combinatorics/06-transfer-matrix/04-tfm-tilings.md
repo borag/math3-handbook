@@ -1,7 +1,7 @@
 ---
 title: Domino döşemeleri
 source: content/D2-combinatorics/06-transfer-matrix/04-tfm-tilings.md
-source_hash: "2f570566"
+source_hash: "d5041ff2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $3 \times n$ bir şeridin kesimlerinin 0 durumundan ulaşılabilen altı durumu 
 
 2 ve 5 durumları hiç görünmez, çünkü 2'den serbest kalan 0 ve 2 satırları komşu değildir ve ikisi de yatay domino ister, bu da 5'i verir; 5'ten sonraki durum ise 2'dir.
 
-::: proposition prop:tfm-domino-3n ($3 \times n$ şeridin döşemeleri)
+::: proposition prop:tfm-domino-3n ($3 \times n$ şeridin döşemeleri) {lean="none: needs a transfer matrix for the `3 × n` strip, long"}
 $t_n$, $3 \times n$ bir şeridin domino döşemelerinin sayısı olsun. O zaman
 $$ \sum_{n \ge 0} t_n x^n = \frac{1 - x^2}{1 - 4x^2 + x^4} , $$ {#eq:tfm-domino-3n}
 dolayısıyla tek $n$ için $t_n = 0$, çift $n \ge 4$ için $t_n = 4 t_{n-2} - t_{n-4}$ olur; başlangıç değerleri $t_0 = 1$ ve $t_2 = 3$'tür.
@@ -102,7 +102,7 @@ fill(0, 0)
 
 Sabit bir $m$ yüksekliği için $m \times n$ tahtaların döşemelerinin üreteç fonksiyonu, @thm:tfm-transfer gereğince rasyoneldir ve paydasının derecesi en çok $2^m$'dir. Derece $m$ ile hızla büyür ve $n \times n$ kare tahtalar için transfer matrisi kapalı bir formül vermez. Kasteleyn ile Temperley ve Fisher 1961'de farklı bir yöntemle bir formül buldu. Bu yöntem sayıyı, ızgara çizgesinin işaretli bir matrisinin determinantı olarak yazar.
 
-::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley ve Fisher)
+::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley ve Fisher) {lean="none: Kasteleyn matrices and their eigenvalues, long"}
 $m$ satır ve $n$ sütunlu bir tahtanın domino döşemelerinin sayısı şudur:
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \Bigl( 4 \cos^2 \frac{j \pi}{m + 1} + 4 \cos^2 \frac{k \pi}{n + 1} \Bigr) . $$ {#eq:tfm-kasteleyn}
 :::

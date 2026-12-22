@@ -1,7 +1,7 @@
 ---
 title: Alt çizgeler ve tümleyenler
 source: content/D1-discrete-mathematics/09-graphs/05-subgraphs-complements.md
-source_hash: "45a3842c"
+source_hash: "cd7c010e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Bir alt çizge bazı köşeleri ve bazı ayrıtları tutar. $H$ bir çizge oldu�
 $G = (V, E)$ bir çizge ve $S \subseteq V$ olsun. Köşe kümesi $S$ olan ve ayrıtları, $G$'nin iki ucu da $S$ içinde olan ayrıtlarının hepsi olan $G[S]$ çizgesine $S$ tarafından **üretilmiş alt çizge** (induced subgraph) denir.
 :::
 
+::: lean def:induced-subgraph
+:::
+
 Yani $G[S]$, $G$'nin köşe kümesi $S$ olan en büyük alt çizgesidir: tutabildiği her ayrıtı tutar. $G$'nin bir $H$ alt çizgesi, $H = G[V(H)]$ olduğunda bir [üretilmiş alt çizge]{.idx}dir. @fig:subgraph-induced içindeki resim farkı gösterir.
 
 ::: figure fig:subgraph-induced {fig=d1-subgraph-induced width=1.0}
@@ -41,6 +44,9 @@ $K_4$'ün kaç kapsayan alt çizgesi vardır? Kapsayan bir alt çizge, 6 ayrıt�
 
 ::: definition def:complement-graph (Tümleyen)
 Aynı $V$ köşe kümesine sahip olan ve iki farklı köşesi ancak ve ancak $G$'de komşu değilse komşu olan $\overline{G}$ çizgesine $G = (V, E)$ çizgesinin **tümleyen**i (complement) denir.
+:::
+
+::: lean def:complement-graph
 :::
 
 $G$ ve $\overline{G}$ çizgelerinin ayrıtları birlikte $\binom{n}{2}$ ikilinin hepsidir ve hiçbir ikili ikisinde birden yoktur. Bu yüzden her $v$ köşesi için şu eşitlikler geçerlidir:

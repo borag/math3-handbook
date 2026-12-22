@@ -1,7 +1,7 @@
 ---
 title: Pozitif operatörler ve karekökler
 source: content/A2-advanced-linear-algebra/09-spectral/06-spec-positive.md
-source_hash: "5e3c7f67"
+source_hash: "337a931e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Bir $z$ karmaşık sayısı ancak ve ancak bir $w$ için $z = \overline{w}w$ ise
 Sonlu boyutlu bir iç çarpım uzayı üzerinde, öz-eşlenik olan ve her $v$ vektörü için $\langle v, Tv \rangle \ge 0$ koşulunu sağlayan bir $T$ operatörüne **pozitif operatör** (positive operator) denir. Ayrıca her $v \neq 0$ için $\langle v, Tv \rangle > 0$ ise [pozitif tanımlı]{.idx} olur.
 :::
 
+::: lean def:spec-positive-operator
+:::
+
 Karmaşık bir uzayda $T = T^*$ koşulu kendiliğinden sağlanır: her $\langle v, Tv \rangle$ gerçekse, @thm:cip-self-adjoint-real gereğince $T$ öz-eşleniktir. Gerçek bir uzayda bu koşul gereklidir, çünkü çeyrek dönüşte her $v$ için $\langle v, Rv \rangle = 0$ olur. Pozitif operatör, A1'in pozitif yarı tanımlı dediği şeydir. Birçok kitap burada da “pozitif yarı tanımlı” der ve “pozitif” sözünü pozitif tanımlı için saklar.
 
 ::: definition def:spec-square-root (Karekök)
 Bir $T$ operatörü için $R^2 = T$ eşitliğini sağlayan her $R$ operatörüne **operatörün karekökü** (square root) denir: $R$, $T$'nin bir kareköküdür.
+:::
+
+::: lean def:spec-square-root
 :::
 
 ::: theorem thm:spec-square-root (Pozitif operatörler ve karekökler)

@@ -1,7 +1,7 @@
 ---
 title: Tam sayı bölüntüleri ve parça sayısı
 source: content/D1-discrete-mathematics/08-partitions-stirling/04-partitions-by-parts.md
-source_hash: "539eb65a"
+source_hash: "e60ebac6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \lambda'_j = \text{şu koşulu sağlayan } i \text{ değerlerinin sayısı: }
 Ferrers diyagramı, $\lambda$ diyagramının sol üst köşeden geçen köşegene göre yansıtılmış hâlidir, böylece satırlar sütun olur.
 :::
 
+::: lean def:conjugate-partition
+:::
+
 ::: figure fig:ptn-conjugate {fig=d1-conjugate-partition width=0.75}
 $5 + 3 + 3 + 1$ bölüntüsü ve onun eşleniği $4 + 3 + 3 + 1 + 1$. Soldaki diyagramın boyalı ilk sütunu 4 hücrelidir ve sağdaki diyagramın ilk satırı olur. Her diyagram 12 hücre içerir.
 :::
@@ -75,6 +78,9 @@ $\lambda$, $n$'nin $\ell$ parçalı ve en büyük parçası $\lambda_1$ olan bir
 2. Parçalar büyükten küçüğe sıralıdır, bu yüzden $\lambda_i \ge j$ olan $i$ değerleri tam olarak $1, \dots, \lambda'_j$'dir. Dolayısıyla $\lambda_i \ge j$ koşulu ancak ve ancak $\lambda'_j \ge i$ ise sağlanır. $(i, j)$ hücresi ancak ve ancak $(j, i)$ hücresi $\lambda'$ diyagramındaysa $\lambda$ diyagramındadır ve $(\lambda')'$ diyagramı, $\lambda$ diyagramıdır. Kendi tersi olan bir fonksiyon birebir örtendir.
 
 3. Madde 1 ve 2 gereğince eşlenik alma, $k$ parçalı bölüntülerden en büyük parçası $k$ olanlara birebir örten bir fonksiyondur. İkinci iddia için 0'dan $k$'ye kadar parça sayıları üzerinden toplayın.
+:::
+
+::: lean thm:conjugate-partition
 :::
 
 Teorem, bölüntülerin parça sayısına göre üreteç fonksiyonlarını verir. Bölüm 7'ye göre (@eq:gf-partitions-at-most), parçaları en çok $k$ olan bölüntülerin serisi $\prod_{j=1}^{k} \frac{1}{1 - x^j}$'dir ve madde 3 gereğince en çok $k$ parçalı bölüntülerin serisi de budur. En büyük parçası tam olarak $k$ olan bir bölüntü, bir $k$ parçası ile $n - k$'nin parçaları en çok $k$ olan bir bölüntüsünden oluşur. Böylece şunu buluruz:

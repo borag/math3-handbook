@@ -1,7 +1,7 @@
 ---
 title: Çekirdekler ve yarı çekirdekler
 source: content/D3-graph-theory/09-directed-graphs/07-dig-kernels.md
-source_hash: "697296c1"
+source_hash: "d1da09d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $K$ kümesi ancak ve ancak her $v$ köşesi şu kuralı sağlıyorsa bir çe
 $$ v \in K \iff \text{hiçbir yay } v \text{ köşesinden şu kümeye gitmez: } K . $$ {#eq:dig-kernel-rule}
 Gerçekten de soldan sağa yön $K$'nin bağımsız olduğunu, öbür yön ise $K$'nin dışındaki her köşeden $K$'ye bir yay gittiğini söyler.
 
-::: proposition prop:dig-acyclic-kernel (Döngüsüz çizgelerin tek bir çekirdeği vardır)
+::: proposition prop:dig-acyclic-kernel (Döngüsüz çizgelerin tek bir çekirdeği vardır) {lean="none: the Digraph library of Mathlib has no kernels and no cycles"}
 Her yönlü döngüsüz çizgenin tek bir çekirdeği vardır.
 :::
 
@@ -24,7 +24,7 @@ Her yönlü döngüsüz çizgenin tek bir çekirdeği vardır.
 
 Özellikle her kuyu çekirdeğin içindedir. `examples/D3/digraph` içindeki `AcyclicKernel` fonksiyonu ispatı izler. M. Richardson 1953'te varlık kısmını çok daha geniş bir sınıfa genişletti [@richardson1953]. Teoremini ispatsız veriyoruz. @exr:dig-richardson-strong alıştırması güçlü bağlantılı bir çizgenin durumunu ispatlar.
 
-::: theorem thm:dig-richardson (Richardson teoremi)
+::: theorem thm:dig-richardson (Richardson teoremi) {lean="none: Richardson's theorem is not in Mathlib; the proof is long"}
 Uzunluğu tek sayı olan yönlü döngüsü olmayan her yönlü çizgenin bir çekirdeği vardır.
 :::
 
@@ -43,7 +43,7 @@ Bir $D$ yönlü çizgesinde, dışındaki her köşenin $S$'ye uzunluğu en çok
 
 Her çekirdek bir yarı çekirdektir. Chvátal ve Lovász yayları ters yönde kullandı: yollar $S$'den öbür köşelere gidiyordu. İki biçim aynı teoremdir; biri $D$'ye, öbürü bütün yayları ters çevrilmiş $D$'ye uygulanır.
 
-::: theorem thm:dig-semi-kernel (Chvátal ve Lovász)
+::: theorem thm:dig-semi-kernel (Chvátal ve Lovász) {lean="none: Mathlib has no semi-kernels; the proof is long"}
 Her yönlü çizgenin bir yarı çekirdeği vardır.
 :::
 

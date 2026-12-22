@@ -1,7 +1,7 @@
 ---
 title: Özdeğerler
 source: content/D3-graph-theory/11-strongly-regular/02-srg-eigenvalues.md
-source_hash: "e74f0a71"
+source_hash: "e2c433c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $A^2$ matrisinin $(u, v)$ konumundaki elemanı, $u$ köşesinden $v$ köşesine 
 
 $G$ çizgesi $k$-düzenli olduğundan $A\mathbf 1 = k\mathbf 1$ olur ve $k$ bir özdeğerdir. Öbür özdeğerleri denklem belirler.
 
-::: theorem thm:srg-three-eigenvalues (Üç özdeğer)
+::: theorem thm:srg-three-eigenvalues (Üç özdeğer) {lean="none: Mathlib has the matrix equation of a strongly regular graph as `IsSRGWith.matrix_eq`, but not the eigenvalues that follow from it"}
 $G$, $(n, k, a, c)$ parametreli, bağlantılı bir güçlü düzenli çizge olsun. O zaman $G$ çizgesinin tam üç farklı özdeğeri vardır: katlılığı 1 olan $k$ ve şu denklemin $r > s$ olan iki kökü:
 $$ x^2 - (a - c)x - (k - c) = 0 . $$ {#eq:srg-quadratic}
 Böylece $r$ ve $s$, $\Delta = (a - c)^2 + 4(k - c)$ olmak üzere $\frac12\big((a - c) \pm \sqrt{\Delta}\big)$ sayılarıdır.
@@ -38,7 +38,7 @@ $f$ ve $g$, $r$ ile $s$ özdeğerlerinin katlılıkları olsun. İki doğrusal d
 $$ 1 + f + g = n , \qquad k + fr + gs = 0 . $$
 $r - s = \sqrt\Delta$ ve $r + s = a - c$ eşitliklerini kullanarak çözeriz.
 
-::: theorem thm:srg-multiplicities (Katlılıklar)
+::: theorem thm:srg-multiplicities (Katlılıklar) {lean="none: rests on thm:srg-three-eigenvalues and a count with traces"}
 @thm:srg-three-eigenvalues içindeki $r$ ve $s$ özdeğerlerinin katlılıkları şunlardır:
 $$ f, \ g = \frac12\left( (n - 1) \mp \frac{2k + (n - 1)(a - c)}{\sqrt\Delta} \right) . $$ {#eq:srg-multiplicities}
 :::

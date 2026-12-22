@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/07-rational-form/exercises.md
-source_hash: "21ef1b48"
+source_hash: "080570b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $$ A = \begin{bmatrix} 0 & -1 & 1 & 1 \\ 0 & 1 & 0 & 0 \\ 0 & -1 & 1 & -1 \\ 1 &
 
 ::: exercise exr:rcf-lean {level=2 lean=true}
 Lean ve Mathlib ile $x^2 + a_1 x + a_0$ polinomunun eşlik matrisinin karakteristik polinomunun bu polinom olduğunu ispatlayın: `a₀ a₁ : ℚ` için `!![0, -a₀; 1, -a₁]` matrisinin `charpoly = X ^ 2 + C a₁ * X + C a₀` olduğunu gösterin. $2 \times 2$ bir matrisin karakteristik polinomu için olan formülü kullanın.
+:::
+
+::: lean exr:rcf-lean
 :::
 
 ::: exercise exr:rcf-transpose {level=3}

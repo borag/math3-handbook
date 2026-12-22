@@ -1,7 +1,7 @@
 ---
 title: Test denklemi ve kararlılık bölgeleri
 source: content/C1-numerical-analysis/12-stiffness/02-stf-regions.md
-source_hash: "1e5194eb"
+source_hash: "ad068f57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Dahlquist'in **test denklemi** (test equation)
 $$ y' = \lambda y , \qquad y(0) = 1 , \qquad \lambda \in \mathbb{C} , $$ {#eq:stf-test}
 denklemidir ve çözümü $y(t) = e^{\lambda t}$ olur. $\operatorname{Re} \lambda < 0$ olduğunda çözüm sönümlenir.
+:::
+
+::: lean def:stf-test-equation
 :::
 
 $\lambda$ sayısı karmaşıktır, çünkü gerçek matrislerin karmaşık özdeğerleri olabilir; örneğin bir osilatörünkiler $\pm i \omega$'dır. @eq:stf-test denklemine $h$ adımıyla uygulanan bir yöntem, $h$ ve $\lambda$'ya yalnızca $z = h \lambda$ çarpımı yoluyla bağlıdır. Kesin çözüm sönümlendiğinde hesaplanan değerlerin de sönümlenmesini, ya da en azından sınırlı kalmasını isteriz.
@@ -28,8 +31,14 @@ Yani $R$, payının ve paydasının derecesi en çok $s$ olan bir rasyonel fonks
 @eq:osm-runge-kutta içindeki aşamalar için $K_i = h k_i$ yazalım. $f(t, y) = \lambda y$ için bunlar $K_i = z (y_0 + \sum_j a_{ij} K_j)$ eşitliğini, yani $(I - z A) K = z y_0 \mathbb{1}$ eşitliğini sağlar. O zaman $y_1 = y_0 + b^{T} K = (1 + z b^{T} (I - z A)^{-1} \mathbb{1}) \, y_0$ olur. İkinci biçim için, $M = I - z A$, $u = z \mathbb{1}$ ve $v = b$ ile matris determinant lemması $\det (M + u v^{T}) = \det M \, (1 + v^{T} M^{-1} u)$ oranı verir. Her elemanın derecesi en çok 1 olduğundan her determinant, $z$ cinsinden derecesi en çok $s$ olan bir polinomdur. Açık bir yöntem için $A$ kesin alt üçgensel olduğundan $\det (I - z A) = 1$ olur. Mertebesi $p$ olan bir yöntemin, $\lambda$ sabitlenmiş pürüzsüz @eq:stf-test probleminde yerel hatası $O(h^{p + 1})$'dir. $y(h) = e^{z}$ olduğundan bu, $R(z) - e^{z} = O(z^{p + 1})$ verir.
 :::
 
+::: lean thm:stf-stability-function
+:::
+
 ::: definition def:stf-stability-function (Kararlılık fonksiyonu)
 @eq:stf-stability-function ile verilen $R$ rasyonel fonksiyonuna Runge-Kutta yönteminin **kararlılık fonksiyonu** (stability function) denir.
+:::
+
+::: lean def:stf-stability-function
 :::
 
 Açık Euler için $R(z) = 1 + z$ olur. Bu, $z = -50 h$ ile @eq:stf-euler-factor ifadesidir. Kapalı Euler için $R(z) = 1/(1 - z)$, yamuk yöntemi için $R(z) = (1 + z/2)/(1 - z/2)$ olur. $s$ aşamalı ve mertebesi $p = s \le 4$ olan açık bir yöntemde $R$ polinomu, $z^{s}$'e kadar $e^{z}$ ile örtüşür. Dolayısıyla $R$, $1 + z + \dots + z^{s}/s!$ Taylor polinomudur. RK4 için bu polinom şudur:
@@ -62,6 +71,9 @@ return r
 $R$ kararlılık fonksiyonuna sahip bir Runge-Kutta yönteminin **mutlak kararlılık bölgesi** (region of absolute stability) şu kümedir:
 $$ \mathcal{S} = \{ z \in \mathbb{C} : \lvert R(z) \rvert \le 1 \} . $$ {#eq:stf-region}
 @eq:lmm-method doğrusal çok adımlı yöntemi için $\mathcal{S}$, $\alpha_k - z \beta_k \ne 0$ olan ve $\rho(\zeta) - z \sigma(\zeta)$ polinomunun @def:lmm-root-condition içindeki kök koşulunu sağladığı $z$ değerlerinin kümesidir.
+:::
+
+::: lean def:stf-region
 :::
 
 $z \in \mathcal{S}$ için $y_n = R(z)^{n}$ değerleri sınırlı kalır. $\lvert R(z) \rvert > 1$ olduğunda bu değerler $\lvert R(z) \rvert^{n}$ gibi büyür, oysa kesin çözüm sönümlenebilir. Çok adımlı durum @sec:stf-multistep-regions kısmında açıklanır. Bu bölümdeki şekiller $\mathcal{S}$ kümesini bir ızgara üzerinde hesaplar: program her ızgara noktasında bir test yapar ve bölgenin sınırı $\lvert R \rvert = 1$ eş düzey eğrisi olarak çizilir.

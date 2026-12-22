@@ -1,7 +1,7 @@
 ---
 title: Çok sayıda alt uzayın direkt toplamı
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/01-inv-direct-sums.md
-source_hash: "80ad76d1"
+source_hash: "af4e5e79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ A1, @sec:subspace-sums kısmında $U$ ve $W$ alt uzaylarını $U + W$ toplamınd
 
 ::: definition def:inv-direct-sum-family (Alt uzayların direkt toplamı)
 $V_1, \dots, V_k$, $V$'nin alt uzayları olsun. Bunların $V_1 + \dots + V_k$ toplamı, her $j$ için $v_j$, $V_j$ içinde olmak üzere $v_1 + \dots + v_k$ biçimindeki bütün vektörlerin kümesidir. Toplamın her vektörü, $v_j$ vektörleri $V_j$ içinde olmak üzere, $v_1 + \dots + v_k$ olarak yalnızca tek biçimde yazılabiliyorsa toplama **alt uzayların direkt toplamı** (direct sum of subspaces) denir. O zaman toplamı $V_1 \oplus \dots \oplus V_k$ diye yazarız ve $v_j$'ye vektörün $V_j$ içindeki parçası deriz.
+:::
+
+::: lean def:inv-direct-sum-family
 :::
 
 Toplam bir alt uzaydır: $0 = 0 + \dots + 0$ vektörünü içerir ve bu biçimdeki vektörlerin toplamları ve katları aynı biçimdedir. $k = 2$ için tanım, A1'deki direkt toplamdır. Sıradaki teorem bir toplamı test etmek için beş yol verir. Üçüncüsü, A1'deki testin her seferinde tek bir alt uzaya uygulanmış hâlidir.
@@ -60,6 +63,9 @@ Düzlem, $U$ ve $W$ doğrularının direkt toplamıdır. $v = (4, 3)$ vektörü,
 $V_1, \dots, V_k$, $F$ üzerinde vektör uzayları olsun. Bunların **dış direkt toplam**ı (external direct sum) $V_1 \oplus \dots \oplus V_k$, her $j$ için $v_j$, $V_j$ içinde olmak üzere $(v_1, \dots, v_k)$ listelerinin kümesidir; toplam ve katlar eleman eleman alınır.
 :::
 
+::: lean def:inv-external-direct-sum
+:::
+
 Bir vektör uzayının her kuralı eleman eleman geçerlidir, bu yüzden dış direkt toplam, sıfırı $(0, \dots, 0)$ olan bir vektör uzayıdır. $F^n$ uzayı, $F$'nin $n$ kopyasının dış direkt toplamıdır. $\mathcal{B}_j$, $V_j$'nin bir tabanı ise bir elemanı $\mathcal{B}_j$'den, bütün öteki elemanları $0$ olan listeler bir taban oluşturur. Dolayısıyla boyut $\dim V_1 + \dots + \dim V_k$ olur.
 
 ::: proposition prop:inv-internal-external (İç ve dış toplamlar)
@@ -68,6 +74,9 @@ $V_1, \dots, V_k$, $V$'nin alt uzayları olsun. Dış direkt toplamdan $V$'ye gi
 
 ::: proof
 $V$'deki toplama doğrusal olduğu için dönüşüm doğrusaldır. Görüntüsü, bütün $v_1 + \dots + v_k$ toplamlarının kümesidir. Çekirdeği, $v_1 + \dots + v_k = 0$ olan listelerin kümesidir. Bir doğrusal dönüşüm ancak ve ancak çekirdeği $\{0\}$ ise birebirdir ve çekirdek ancak ve ancak test 2 geçerliyse $\{0\}$'dır.
+:::
+
+::: lean prop:inv-internal-external
 :::
 
 Demek ki alt uzayların direkt toplamı, $\sigma$ dönüşümü aracılığıyla dış direkt toplamın bir kopyasıdır. İkisine de aynı $\oplus$ simgesinin verilmesinin nedeni budur. Kitabın geri kalanında hangisini kastettiğimizi bağlam söyler.

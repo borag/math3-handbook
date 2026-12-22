@@ -1,7 +1,7 @@
 ---
 title: Aşımlar ve temel eşleme
 source: content/D2-combinatorics/03-permutation-statistics/05-pst-fundamental-bijection.md
-source_hash: "f7596198"
+source_hash: "6ac702f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ for m := 1; m <= len(w); m++ {
 $w = 3612574$ üzerinde temel eşleme. Solda: $w$'nin devirleri, renkli. Sağda: $\hat{w} = 3157426$ kelimesi. Kelimenin rekorları olan 3, 5 ve 7 devirleri başlatır ve her rekorun önündeki bir çizgi kelimeyi yeniden devirlere ayırır.
 :::
 
-::: theorem thm:pst-fundamental-bijection (Temel eşleme)
+::: theorem thm:pst-fundamental-bijection (Temel eşleme) {lean="none: needs the standard cycle form, not in Mathlib"}
 $w \mapsto \hat{w}$ dönüşümü $S_n$'den $S_n$'ye bir eşlemedir. Her $w \in S_n$ için şu eşitlikler vardır:
 $$ \operatorname{cyc}(w) = \operatorname{rec}(\hat{w}), \qquad \operatorname{des}(\hat{w}) = |\{i : w_i < i\}| = \operatorname{exc}(w^{-1}) . $$ {#eq:pst-fundamental}
 :::
@@ -60,7 +60,7 @@ Böylece $w$, $u = \hat{w}$ kelimesinden geri okunabilir: $u$'yu her rekordan ö
 İnişler için $\hat{w}$'nin iki komşu harfine, $a$ ve $b$'ye bakalım. $b$ yeni bir devir başlatıyorsa bir rekordur, yani $a < b$ bir çıkıştır. Bu durumda $a$ kendi devrinin son harfidir, dolayısıyla $w(a)$ o devrin ilk harfidir, yani en büyüğüdür ve $w(a) \ge a$ olur. $a$ ve $b$ aynı devirdeyse $b = w(a)$ olur, dolayısıyla ancak ve ancak $w(a) < a$ ise $a > b$ olur. $\hat{w}$'nin son harfi kendi devrinin son harfidir, yani yine $w(a) \ge a$ olur. Böylece $\hat{w}$'nin inişleri, $w(a) < a$ olan $a$ harflerine birebir karşılık gelir. Son eşitlik yukarıda gösterilmişti.
 :::
 
-::: corollary cor:pst-exc-eulerian (Aşımlar ve rekorlar)
+::: corollary cor:pst-exc-eulerian (Aşımlar ve rekorlar) {lean="none: rests on the fundamental bijection"}
 $1 \le k \le n$ için $\operatorname{exc}(w) = k - 1$ olan $w \in S_n$ permütasyonlarının sayısı $A(n, k)$ Euleryen sayısıdır. $\operatorname{rec}(w) = k$ olan $w \in S_n$ permütasyonlarının sayısı $c(n, k)$ Stirling sayısıdır.
 :::
 

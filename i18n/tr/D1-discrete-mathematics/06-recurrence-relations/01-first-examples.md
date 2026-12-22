@@ -1,7 +1,7 @@
 ---
 title: Hanoi, doğrular ve tavşanlar
 source: content/D1-discrete-mathematics/06-recurrence-relations/01-first-examples.md
-source_hash: "e4570cbd"
+source_hash: "c2c5ccb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Her $n \ge 1$ için $L_n = L_{n-1} + n$ olur. Dolayısıyla her $n \ge 0$ için 
 Genel konumdaki $n$ doğruyu alın ve sonuncusunu kaldırın. Kalan $n - 1$ doğru genel konumdadır ve $L_{n-1}$ bölge oluşturur. Şimdi son doğruyu yeniden çizin. Bu doğru, öteki doğruların her birini bir noktada keser ve bu $n - 1$ nokta birbirinden farklıdır, çünkü hiçbir üç doğru aynı noktadan geçmez. Noktalar son doğruyu $n$ parçaya böler: iki yarı doğru ve $n - 2$ doğru parçası. Her parça, $n - 1$ doğrunun oluşturduğu bir bölgeden geçer ve onu ikiye böler. Böylece son doğru tam $n$ bölge ekler. Formül tümevarımla çıkar, çünkü $1 + \frac{(n-1)n}{2} + n = 1 + \frac{n(n+1)}{2}$.
 :::
 
+::: lean prop:lines-regions
+:::
+
 Doğrular genel konumda olduğu sürece sayı, doğruların seçimine bağlı değildir. İki paralel doğru ya da aynı noktadan geçen üç doğru daha az bölge verir (@chk:rec-first-examples).
 
 ## Tavşanlar
@@ -69,6 +72,9 @@ Her $n \ge 0$ için $1 \times n$ hücreli şeridin karelerle ve dominolarla $t_n
 
 ::: proof
 Boş şeridin parçasız tek bir döşemesi vardır, yani $t_0 = 1 = F_1$ olur; ayrıca $t_1 = 1 = F_2$ olur. $n \ge 2$ olsun. Şeridin döşemeleri ilk parçalarına göre iki sınıfa ayrılır. İlk parça bir kareyse geri kalan, $n - 1$ hücreli şeridin bir döşemesidir ve böyle her döşeme bir kez ortaya çıkar. İlk parça bir dominoysa geri kalan, $n - 2$ hücrenin bir döşemesidir. [[sum-rule|Toplama ilkesi]] gereğince $t_n = t_{n-1} + t_{n-2}$ olur. $(t_n)$ ve $(F_{n+1})$ dizileri aynı kurala uyar ve $n = 0$ ile $n = 1$ için aynıdır, bu yüzden güçlü tümevarımla bütün $n$ için aynıdırlar.
+:::
+
+::: lean prop:rec-square-domino
 :::
 
 İspat, bu kısmın tamamındaki örüntüyü izler: $n$ büyüklüğündeki nesneleri ilk parçalarına, en büyük disklerine ya da son doğrularına göre ayırırız ve geri kalan, daha küçük büyüklükte bir nesnedir. Aynı sayıları veren başka bir problemi @fig:rec-dominoes içindeki resim gösterir. İspatı @exr:rec-domino-strip alıştırması ister, @exr:rec-no-adjacent-ones alıştırması da üçüncü bir problem verir.

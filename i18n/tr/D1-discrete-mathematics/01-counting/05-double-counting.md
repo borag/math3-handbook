@@ -1,7 +1,7 @@
 ---
 title: Eşleme yoluyla ispat ve iki yoldan sayma
 source: content/D1-discrete-mathematics/01-counting/05-double-counting.md
-source_hash: "30e90441"
+source_hash: "bc127c33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $$ \sum_{a \in A} r(a) = \lvert R \rvert = \sum_{b \in B} c(b) . $$ {#eq:cnt-dou
 
 ::: proof
 $a \in A$ için $R_a = \{(a, b) \in R : b \in B\}$ olsun, yani $R$'nin $a$ ile başlayan ikilileri. $R$'nin her ikilisi tek bir $R_a$ içinde yer alır, bu yüzden $R_a$ kümeleri ayrıktır ve birleşimleri $R$'dir. $(a, b) \mapsto b$ dönüşümü, $R_a$'dan $(a, b) \in R$ olan $b$'lerin kümesine birebir örten bir fonksiyondur, bu yüzden $\lvert R_a \rvert = r(a)$ olur. Toplama ilkesi (@thm:sum-rule) $\lvert R \rvert = \sum_a r(a)$ verir. $b$ ile biten ikililerle yapılan aynı akıl yürütme $\lvert R \rvert = \sum_b c(b)$ verir.
+:::
+
+::: lean thm:double-counting
 :::
 
 Bir özdeşliği **iki yoldan sayma** (double counting) ile ispatlamak için, iki tarafın da saydığı tek bir küme bulun ve onu iki yolla sayın. Bütün fikir $R$ kümesidir, bu yüzden ispatta ona ad verin.

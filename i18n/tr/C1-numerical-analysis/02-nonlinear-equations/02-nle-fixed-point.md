@@ -1,7 +1,7 @@
 ---
 title: Sabit nokta yinelemesi
 source: content/C1-numerical-analysis/02-nonlinear-equations/02-nle-fixed-point.md
-source_hash: "877f8d6c"
+source_hash: "f3ad3a70"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $x = \cos x$ için örümcek ağları. Sol: $x_0 = 1$ noktasından $g = \cos$, $
 $x_n \to p$ olsun ve $e_n = x_n - p \ne 0$ olsun. $e_{n + 1}/e_n \to 0$ ise dizi **süperlineer yakınsama** (superlinear convergence) gösterir. $q \ge 1$ ve
 $$ \lim_{n \to \infty} \frac{\lvert e_{n + 1} \rvert}{\lvert e_n \rvert^q} = \lambda \quad \text{ve} \quad 0 < \lambda < \infty , $$ {#eq:nle-aec}
 ise $\lambda$, $q$ mertebesinin **asimptotik hata sabiti**dir (asymptotic error constant); $q = 1$ için $\lambda < 1$ isteriz.
+:::
+
+::: lean def:nle-superlinear
 :::
 
 Bu anlamda $q > 1$ mertebesi süperlineer yakınsama verir. $\lambda$ sabiti büyük $n$ için kazanılan basamakları belirler. @def:order-of-convergence içindeki $C$ sınırı ise tüm $n \ge N$ için geçerlidir. Bir karşı örnek: $e_n = 1/n!$ süperlineer yakınsar, ama her $q > 1$ için $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ olur, bu yüzden 1'in üstündeki hiçbir mertebenin sonlu bir sabiti yoktur.
@@ -54,6 +57,9 @@ $\Delta x_n = (C - 1 + \delta_n) e_n$ ve
 $$ \Delta^2 x_n = e_n \bigl( (C + \delta_{n + 1})(C + \delta_n) - 2 (C + \delta_n) + 1 \bigr) = e_n \bigl( (C - 1)^2 + \varepsilon_n \bigr) $$
 elde edilir; burada $\varepsilon_n \to 0$'dır. $C \ne 1$ olduğundan büyük $n$ için $\Delta^2 x_n \ne 0$ olur ve
 $$ \frac{\hat{x}_n - p}{e_n} = 1 - \frac{(C - 1 + \delta_n)^2}{(C - 1)^2 + \varepsilon_n} \to 1 - 1 = 0 . $$
+:::
+
+::: lean prop:nle-aitken
 :::
 
 Go'da, $\Delta x_n$ ve $\Delta^2 x_n$ için `d1` ve `d2` ile:

@@ -1,7 +1,7 @@
 ---
 title: "Kurallar"
 source: content/F7-type-theory/05-system-f/02-sysf-rules.md
-source_hash: "276b5c0c"
+source_hash: "7f083a68"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ A, B ::= X \mid A \to B \mid \forall X.A. $$
 $\forall X.A$ içinde $X$ tip değişkeni bağlıdır ve kapsamı $A$'dır. Serbest tip değişkenleri $\operatorname{FTV}(A)$, bir λ-teriminin serbest değişkenleri gibi tanımlanır. Yalnızca bağlı değişkenlerin adlarında farklılaşan tipler, @def:ulc-alpha içindeki gibi özdeş sayılır. $A[X := B]$ yerine koyması, $A$ içindeki serbest $X$'in yerine $B$'yi yazar ve $B$'nin hiçbir serbest değişkeni yakalanmasın diye $A$'nın bağlı değişkenlerini yeniden adlandırır; bu, @def:ulc-substitution içindeki gibidir. $\forall$ içeren bir tipe **çok biçimli tip** (polymorphic type) denir.
 :::
 
+::: lean def:sysf-types
+:::
+
 Böylece $\forall X.X \to X$ ve $\forall Y.Y \to Y$ aynı tiptir ve $(\forall Y.X \to Y)[X := Y] = \forall Z.Y \to Z$ olur. Ok sağa doğru gruplanır ve $\forall X$ sağa olabildiğince uzanır: $\forall X.X \to X$, $\forall X.(X \to X)$ demektir.
 
 ::: definition def:sysf-typing (F sistemi)
@@ -26,6 +29,9 @@ $$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \Lambda X.M : \forall X.A}\ {\foral
 $\to_\beta$ indirgemesi, terim kurucularına göre kapalı olan ve şu iki kuralı içeren en küçük bağıntıdır:
 $$ (\lambda x{:}A.M)\,N \to_\beta M[x := N], \qquad (\Lambda X.M)\,[B] \to_\beta M[X := B], $$
 burada $M[X := B]$, $M$ içindeki tiplerde $X$ yerine $B$ yazar. İkisini ayırmak gerektiğinde ikincisine $\beta\forall$-adımı denir. Sıfır ya da daha çok adım için $\twoheadrightarrow_\beta$, bunların doğurduğu denklik için $=_\beta$ yazarız; bu, Bölüm 1'deki gibidir.
+:::
+
+::: lean def:sysf-typing
 :::
 
 Her terim biçiminin tek bir kuralı vardır, bu yüzden terim bir türetimin son kuralını belirler. $M$ üzerinde tümevarımla, bir terimin bir bağlamda, bağlı tip değişkenlerinin adları farkıyla, en çok bir tipi vardır; bu, @prop:stlc-unique-type içindeki gibidir. ${\forall}\mathrm{I}$ kuralının yan koşulu, $X$ tipinin keyfî olduğunu söyler: $\Gamma$'nın hiçbir varsayımı onun hakkında bir şey söylemez. Bu koşul olmasaydı $x : X \vdash x : X$ türetiminden $x : X \vdash \Lambda X.x : \forall X.X$, sonra @sec:sysf-encodings içindeki $\mathrm{Bool}$ tipi için $x : X \vdash (\Lambda X.x)\,[\mathrm{Bool}] : \mathrm{Bool}$ elde edilirdi. Böylece argümanını döndüren $\Lambda X.\lambda x{:}X.(\Lambda X.x)\,[\mathrm{Bool}]$ terimi $\forall X.X \to \mathrm{Bool}$ tipine sahip olurdu. Kural, $x : X$ bağlamında $\Lambda X.x$ için, $\Lambda X_1.x$ yeniden adlandırmasından sonra uygulanır ve zararsız $\forall X_1.X$ tipini verir.
@@ -61,6 +67,9 @@ case TApp:
 `Check(g, m)`, `m`'nin biçimine ait tek kuralı izler, önce öncülleri denetler ve türetimi ya da başarısız olan kuralı döndürür. $\Lambda X.M$ durumunda, $X$ $\Gamma$ içinde serbestse onu yeniden adlandırır. $M\,[B]$ durumunda $M$ için $\forall X.A$ biçiminde bir tip ister ve yakalamasız `TSubst` ile $X$ yerine $B$'yi koyar. Her alt terimi bir kez ziyaret eder ve her alt terimde tipleri karşılaştırır ya da tiplerde yerine koyma yapar.
 :::
 
+::: lean alg:sysf-check
+:::
+
 `sysf -check "id [Nat] 2"` komutu türetimi yazdırır; öncüller sonuçlarının altında girintilidir:
 
 ```text
@@ -84,12 +93,18 @@ $\mathrm{Nat}$ tipi @sec:sysf-encodings içinde tanımlanır. $\lambda x{:}\fora
 2. Türetim üzerinde tümevarımla. var kuralında, $\Gamma$ içindeki $x : A$ bildirimi $\Gamma[X := B]$ içinde $x : A[X := B]$ verir. $\to$ kuralları yerine koymayla değişmelidir. ${\forall}\mathrm{I}$ için $M = \Lambda Y.P$ ve $A = \forall Y.C$ olsun; $\Gamma \vdash P : C$ ve $Y \notin \operatorname{FTV}(\Gamma)$ geçerlidir. $Y$'yi ayrıca $Y \ne X$ ve $Y \notin \operatorname{FTV}(B)$ olacak biçimde yeniden adlandırın. Tümevarım hipotezi $\Gamma[X := B] \vdash P[X := B] : C[X := B]$ verir, $Y$ de $\Gamma[X := B]$ içinde serbest değildir; bu yüzden ${\forall}\mathrm{I}$, $\forall Y.C[X := B] = A[X := B]$ tipini verir. ${\forall}\mathrm{E}$ için $M = P\,[D]$ ve $A = C[Y := D]$ olsun; $\Gamma \vdash P : \forall Y.C$ geçerlidir ve $Y$ yukarıdaki gibi yeniden adlandırılmıştır. Tümevarım hipotezi ve ${\forall}\mathrm{E}$, $C[X := B][Y := D[X := B]]$ tipini verir. Bu tip, tipler için yerine koyma lemmasıyla $C[Y := D][X := B]$'ye eşittir; lemma @thm:ulc-substitution-lemma gibi $C$ üzerinde tümevarımla ispatlanır.
 :::
 
+::: lean prop:sysf-substitution
+:::
+
 ::: theorem thm:sysf-subject-reduction (Özne indirgemesi)
 $\Gamma \vdash M : A$ ve $M \to_\beta N$ ise $\Gamma \vdash N : A$ olur.
 :::
 
 ::: proof
 Adım üzerinde tümevarımla, bütün $\Gamma$ ve $A$ için aynı anda ispatlarız. Kökteki bir $\beta$-adımı, @prop:sysf-substitution önermesinin 1. maddesiyle birlikte @thm:stlc-subject-reduction içindeki durumdur. Kökteki bir $\beta\forall$-adımında $M = (\Lambda X.P)\,[B]$ ve $N = P[X := B]$ olur. Türetimin son kuralı ${\forall}\mathrm{E}$'dir; bu yüzden $A = C[X := B]$ ve $\Gamma \vdash \Lambda X.P : \forall X.C$ geçerlidir. Bunun üstündeki kural ${\forall}\mathrm{I}$'dir; yani $P$ ve $C$ içinde $X$ birlikte yeniden adlandırıldıktan sonra $\Gamma \vdash P : C$ ve $X \notin \operatorname{FTV}(\Gamma)$ olur. 2. madde $\Gamma[X := B] \vdash P[X := B] : C[X := B]$ verir ve $X$ $\Gamma$ içinde serbest olmadığından $\Gamma[X := B] = \Gamma$ olur. Bir terimin içindeki adım, @thm:stlc-subject-reduction içindeki gibi, tümevarım hipotezinden ve terimin biçimine ait kuraldan çıkar. $\Lambda X.P$ ve $P\,[B]$ için kurallar ${\forall}\mathrm{I}$ ve ${\forall}\mathrm{E}$'dir; $\Gamma$ değişmediği için ${\forall}\mathrm{I}$'nın yan koşulu doğru kalır.
+:::
+
+::: lean thm:sysf-subject-reduction
 :::
 
 Paketin `TestArithmetic` testi teoremi yaptığı her indirgeme boyunca denetler: indirgemenin her terimi, ilkinin tipini alır.

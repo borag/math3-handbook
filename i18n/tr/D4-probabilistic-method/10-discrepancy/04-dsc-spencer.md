@@ -1,14 +1,14 @@
 ---
 title: "Altı standart sapma"
 source: content/D4-probabilistic-method/10-discrepancy/04-dsc-spencer.md
-source_hash: "fceb92b6"
+source_hash: "a1a8f45c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:dsc-partial-coloring, noktaların onda birini boyar ve $m = n$ olduğunda her toplamı $\sqrt{n}$ mertebesinde tutar. Onu kalan noktalara yeniden, sonra bir daha uygularız. Turlar hızla küçülür, dolayısıyla turların sınırlarının toplamı sonludur ve $\sqrt{n}$ mertebesindedir.
 
-::: theorem thm:dsc-spencer (Spencer)
+::: theorem thm:dsc-spencer (Spencer) {lean="none: rests on thm:dsc-partial-coloring"}
 $m \ge n \ge 1$ olsun ve $\mathcal{S}$, $[n]$ üzerinde $m$ kümeden oluşan bir sistem olsun. O zaman
 $$ \operatorname{disc}(\mathcal{S}) < 120 \sqrt{n} + 78 \sqrt{n \ln(m/n)} . $$ {#eq:dsc-spencer-bound}
 Özel olarak, $n$ nokta üzerindeki $n$ kümenin diskrepansı $120 \sqrt{n}$'den küçüktür.

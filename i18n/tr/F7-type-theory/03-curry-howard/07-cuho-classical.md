@@ -1,7 +1,7 @@
 ---
 title: Klasik mantık ve kontrol
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "80f8b12a"
+source_hash: "ea626f95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Klasik mantıkta $\neg\neg A$ ile $A$ denktir, ama sezgici mantıkta $\neg\neg A
 Bir $A$ formülünün **negatif çeviri**si (negative translation) $A^{\mathrm{N}}$, $A$ üzerinde tümevarımla tanımlanır:
 $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
 Formüllerden oluşan bir $\Gamma$ kümesi için $\Gamma^{\mathrm{N}}$, formüllerinin çevirilerinden oluşan kümedir.
+:::
+
+::: lean def:cuho-negative
 :::
 
 Çeviri $\wedge$ ve $\to$ simgelerini korur ve sonucunda hiç $\vee$ bulunmaz. Bir tikel evetleme, iki yanın birlikte çürütülemeyeceği önermesine dönüşür. Bu, hangi yanın doğru olduğu iddiası olmadan $\vee$'nın klasik anlamıdır. $\neg A$, $A \to \bot$ olduğundan $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$ olur. Gödel ve Gentzen çeviriyi 1933'te birbirinden bağımsız olarak buldu [@sorensen2006]. Paket bunu hesaplar:
@@ -54,6 +57,9 @@ $A$ üzerinde tümevarımla. Kısa terimleri olan üç olguyu kullanırız: $\la
 Bir değişken için $p^{\mathrm{N}} = \neg\neg p$ bir değillemedir ve her $\neg C$ değillemesi birinci olgu gereğince kararlıdır. $\neg\neg\neg\neg p \to \neg\neg p$ de $C = \neg p$ durumudur. Bir tikel evetlemenin çevirisi de bir değillemedir, bu yüzden kararlıdır. $\bot$ için $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ terimi $\neg\neg\bot \to \bot$ tipindedir. $A \wedge B$ için, $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$'den ikinci olgu $\neg\neg A^{\mathrm{N}}$ ve $\neg\neg B^{\mathrm{N}}$'yi verir, tümevarım hipotezi de $A^{\mathrm{N}}$ ve $B^{\mathrm{N}}$'yi verir. $A \to B$ için, $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ ve $A^{\mathrm{N}}$'den üçüncü olgu $\neg\neg B^{\mathrm{N}}$'yi verir, tümevarım hipotezi de $B^{\mathrm{N}}$'yi verir. Sonra ${\to}\mathrm{I}$ koşullu önermeyi verir.
 :::
 
+::: lean lem:cuho-stable
+:::
+
 ::: proposition prop:cuho-double-negation (Çift değilleme çevirisi)
 Ancak ve ancak $\Gamma^{\mathrm{N}} \vdash_{\mathrm{i}} A^{\mathrm{N}}$ ise klasik mantıkta $\Gamma \vdash A$ olur.
 :::
@@ -68,6 +74,9 @@ ${\vee}\mathrm{I}$: $A^{\mathrm{N}}$'den, $a$ verilen $A^{\mathrm{N}}$ ispatı o
 ${\vee}\mathrm{E}$: elimizde $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})$ vardır ve $\Gamma^{\mathrm{N}}$ ile $A^{\mathrm{N}}$'den ve $\Gamma^{\mathrm{N}}$ ile $B^{\mathrm{N}}$'den $C^{\mathrm{N}}$ vardır. @lem:cuho-stable gereğince $\neg\neg C^{\mathrm{N}}$'yi türetmek yeter. $\neg C^{\mathrm{N}}$'yi varsayın. O zaman $\neg A^{\mathrm{N}}$ olur, çünkü $A^{\mathrm{N}}$'den $C^{\mathrm{N}}$ ve böylece $\bot$ elde ederiz. Aynı biçimde $\neg B^{\mathrm{N}}$ olur ve ikisinin ikilisi birinci öncülle çelişir. Böylece ${\to}\mathrm{I}$ kuralı $\neg\neg C^{\mathrm{N}}$'yi verir.
 
 RAA: $\Gamma$ ile $\neg A$'dan $\bot$ vardır. O hâlde tümevarım hipotezi gereğince $\Gamma^{\mathrm{N}}$ ile $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$'den $\bot$ vardır. Sonra ${\to}\mathrm{I}$ kuralı $\neg\neg A^{\mathrm{N}}$'yi, @lem:cuho-stable ise $A^{\mathrm{N}}$'yi verir.
+:::
+
+::: lean prop:cuho-double-negation
 :::
 
 Önerme, klasik mantığı sezgici mantığın içine gömer: klasik bir $A$ teoremi sezgici $A^{\mathrm{N}}$ teoremi olur ve hiçbir şey kaybolmaz. Bir sonuç: klasik mantık $\bot$'yi ispatlasaydı sezgici mantık $\bot^{\mathrm{N}} = \bot$'yi ispatlardı, ama @prop:cuho-consistency bunu dışlar. Yani normalleşme teoremi klasik mantığın da tutarlı olduğunu ispatlar.

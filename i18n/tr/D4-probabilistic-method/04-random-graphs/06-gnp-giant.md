@@ -1,7 +1,7 @@
 ---
 title: "Dev bileşen"
 source: content/D4-probabilistic-method/04-random-graphs/06-gnp-giant.md
-source_hash: "262f96c7"
+source_hash: "59165e8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $c > 1$ ile $p = c/n$'de bir bileşen köşelerin sabit bir oranını içerir, �
 
 ## beta(c) oranı
 
-::: lemma lem:gnp-beta (Dev bileşenin denklemi)
+::: lemma lem:gnp-beta (Dev bileşenin denklemi) {lean="none: branching processes are not in Mathlib"}
 $c > 1$ olsun. $1 - \beta = e^{-c\beta}$ denkleminin $(0, 1)$ içinde tek bir $\beta = \beta(c)$ kökü vardır. $q = 1 - \beta$ sayısı, döl dağılımı, beklenen değeri $c$ olan Poisson dağılımı olarak alınan dallanma sürecinin tükenme olasılığıdır ve $c q < 1$'dir.
 :::
 
@@ -60,7 +60,7 @@ Demek ki $A_t$, adımları $\xi_t - 1$ olan ve deneme sayısı yavaşça azalan 
 
 Bir binom sayımının iki kuyruğuna ihtiyacımız var. İkisi de Chernoff sınırından çıkar.
 
-::: lemma lem:gnp-lower-tail (Bir binom dağılımının kuyrukları)
+::: lemma lem:gnp-lower-tail (Bir binom dağılımının kuyrukları) {lean="none: Chernoff bounds for the binomial law are not in Mathlib in this form"}
 $X$, $N$ denemeli ve $r$ olasılıklı binom dağılımına sahip olsun; $\mu = N r$ ve $0 < \delta < 1$ olsun. O zaman
 $$ \mathbb{P}\big( X \le (1 - \delta) \mu \big) \le e^{-\delta^2 \mu / 2} , \qquad \mathbb{P}(X \ge 2\mu) \le (e/4)^{\mu} . $$
 :::
@@ -71,7 +71,7 @@ $$ \mathbb{P}\big( X \le (1 - \delta)\mu \big) \le e^{s(1 - \delta)\mu} \, \math
 çünkü $1 + x \le e^x$'tir. $e^{-s} = 1 - \delta$ seçin. Üs $-\mu \big( \delta + (1 - \delta) \ln(1 - \delta) \big)$ olur. $g(\delta) = \delta + (1 - \delta)\ln(1 - \delta)$ fonksiyonu için $g(0) = 0$ ve $g'(\delta) = -\ln(1 - \delta) \ge \delta$'dır, dolayısıyla $g(\delta) \ge \delta^2 / 2$'dir. Üst kuyruk için, $s = \ln 2$ ile @thm:chernoff-bound ve $\mathbb{E}[e^{sX}]$ üzerindeki aynı sınır $\mathbb{P}(X \ge 2\mu) \le e^{-2\mu \ln 2} e^{\mu(2 - 1)} = (e/4)^\mu$ verir.
 :::
 
-::: theorem thm:gnp-giant (Dev bileşen)
+::: theorem thm:gnp-giant (Dev bileşen) {lean="none: the giant component theorem is a long proof"}
 $c > 1$, $p = c/n$ olsun ve $\beta = \beta(c)$, $1 - \beta = e^{-c\beta}$'nın $(0, 1)$ içindeki kökü olsun. Öyle bir $K = K(c)$ sabiti vardır ki her $\varepsilon > 0$ için, yüksek olasılıkla $G(n, p)$'nin köşe sayısı $(\beta - \varepsilon) n$ ile $(\beta + \varepsilon) n$ arasında olan bir bileşeni vardır ve öteki her bileşenin en çok $K \ln n$ köşesi vardır.
 :::
 
@@ -79,7 +79,7 @@ Bu tek bileşene **dev bileşen** (giant component) denir. İspatın üç adım�
 
 Adım 1, $k_-$ adım boyunca süren bir keşfin $k_+$'ya kadar büyümeyi sürdürdüğünü söyler. Bunu, ayrıca en çok $3c k_+$ köşeli bir $D$ kümesinden de kaçınması gereken bir keşif için ifade ederiz. Böyle bir çalıştırma $D$'nin köşelerini ne nötr ne de etkin sayar ve $D$'ye giden bir ayrıt ortaya çıktığında durur.
 
-::: lemma lem:gnp-exploration (Süren keşifler büyümeyi sürdürür)
+::: lemma lem:gnp-exploration (Süren keşifler büyümeyi sürdürür) {lean="none: the exploration process is not modeled"}
 $D$, en çok $3c k_+$ köşeli rastgele bir küme olsun; öyle ki $D$ verildiğinde, hiçbir ucu $D$'de olmayan ikililer hâlâ $p$ olasılıklı bağımsız ayrıtlar olsun. $v \notin D$ olsun. $G(n, p)$'de $v$'den başlayan keşfi $D$'den kaçınarak çalıştırın. Büyük $n$ ve $k_- \le t \le k_+$ olan her $t$ için, çalıştırmanın $t$ adım sürmesi ve bunlardan sonra $(c - 1)t/2$'den az etkin köşesi olması olasılığı en çok $n^{-4}$'tür.
 :::
 

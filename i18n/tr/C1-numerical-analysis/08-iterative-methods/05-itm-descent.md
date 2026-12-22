@@ -1,7 +1,7 @@
 ---
 title: Minimizasyon ve en dik iniş
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "35439f59"
+source_hash: "fd8dd947"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ f(x^{*} + e) = \tfrac{1}{2} x^{*\mathsf T} A x^{*} + e^{\mathsf T} A x^{*} + 
 Simetrik $A$ için $\frac{1}{2} x^{\mathsf T} A x$ ifadesinin gradyanı $Ax$'tir ve $b^{\mathsf T} x$ ifadesinin gradyanı $b$'dir.
 :::
 
+::: lean prop:itm-quadratic
+:::
+
 $f$ fonksiyonunun seviye kümeleri, eksenleri $A$'nın özvektörleri doğrultusunda olan, $x^{*}$ çevresindeki elipsoitlerdir. $\lambda$ özdeğerine ait eksenin uzunluğu $\lambda^{-1/2}$ ile orantılıdır. Bu yüzden en uzun eksenin en kısa eksene oranı $\sqrt{\kappa}$'dır. Burada $\kappa = \lambda_n/\lambda_1$ koşul sayısıdır.
 
 Artığı $r$ olan bir $x$ noktasında olalım ve bir $p$ yönünde yürüyelim. $\alpha \mapsto f(x + \alpha p)$ fonksiyonu bir paraboldür: $f(x) - \alpha p^{\mathsf T} r + \frac{1}{2} \alpha^{2} p^{\mathsf T} A p$. Minimumu, yani [kesin doğru araması]{.idx}, şu noktadadır:
@@ -39,6 +42,9 @@ Fonksiyon en hızlı, negatif gradyan yönünde düşer; bu yön artık vektör�
 ::: definition def:itm-steepest-descent (Bir doğrusal sistem için en dik iniş)
 $A$ simetrik pozitif tanımlı olsun. $Ax = b$ için [en dik iniş]{.idx} yöntemi $x_0$ noktasından başlar ve $k = 0, 1, 2, \dots$ için şunları hesaplar:
 $$ r_k = b - A x_k , \qquad \alpha_k = \frac{r_k^{\mathsf T} r_k}{r_k^{\mathsf T} A r_k} , \qquad x_{k + 1} = x_k + \alpha_k r_k . $$ {#eq:itm-steepest}
+:::
+
+::: lean def:itm-steepest-descent
 :::
 
 Her adımda $A$ ile tek bir çarpım yeterlidir, çünkü $r_{k + 1} = r_k - \alpha_k A r_k$ aynı çarpımı yeniden kullanır:

@@ -1,7 +1,7 @@
 ---
 title: Küme bölüntüleri ve ikinci tür Stirling sayıları
 source: content/D1-discrete-mathematics/08-partitions-stirling/01-set-partitions.md
-source_hash: "41c3081d"
+source_hash: "5dcfaba3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Bir $A$ kümesinin bölüntüsü, ikişer ikişer ayrık olan ve birleşimi $A$ 
 $n, k \ge 0$ tam sayılar olsun. $[n]$'nin $k$ bloklu bir bölüntüsü, $[n]$'nin tam olarak $k$ bloğu olan bir [[partition|bölüntüsüdür]]. Bölüntüyü çubuklu bir kelime olarak yazarız: her blok elemanlarını artan sırayla sıralar ve bloklar en küçük elemanlarının sırasına göre ardı ardına gelir.
 :::
 
+::: lean def:set-partition
+:::
+
 Böylece $13|24$, $[4]$'ün iki bloklu $\{\{1, 3\}, \{2, 4\}\}$ bölüntüsüdür ve $1|2|34$ üç bloklu bir bölüntüdür. Bu kurallarla her bölüntünün tek bir kelimesi vardır. $n = 0$ için boş kümenin tek bir bölüntüsü vardır: hiç blok içermeyen boş küme. Bu bölüntünün $k = 0$ bloğu vardır.
 
 ::: definition def:stirling-second (İkinci tür Stirling sayıları)
 $n, k \ge 0$ tam sayılar olsun. $[n]$'nin $k$ bloklu bölüntülerinin sayısına **ikinci tür Stirling sayısı** (Stirling number of the second kind) denir ve bu sayı $S(n, k)$ ile gösterilir.
+:::
+
+::: lean def:stirling-second
 :::
 
 İki küme arasındaki birebir eşleme, birinin bölüntülerini blok blok ötekinin bölüntülerine taşır. Bu yüzden $n$ elemanlı her kümenin $k$ bloklu $S(n, k)$ bölüntüsü vardır. Bazı değerler tanımdan hemen çıkar:
@@ -75,6 +81,9 @@ $$ x^n = \sum_{k=0}^{n} S(n, k) \, x^{\underline{k}} . $$ {#eq:ptn-powers}
 Önce $x = m$ pozitif bir tam sayı olsun ve $f \colon [n] \to [m]$ fonksiyonlarını iki yoldan sayın. @thm:count-functions gereğince bunların sayısı $m^n$'dir. Şimdi onları görüntülerinin $k$ büyüklüğüne göre sınıflayın. Böyle bir $f$, $[n]$'nin $k$ bloklu bir bölüntüsünü, yani boş olmayan $f^{-1}(y)$ kümelerini verir. Ayrıca blok kümesinden $[m]$'ye birebir bir fonksiyon verir; bu fonksiyon her bloğu $f$'nin o blokta aldığı ortak değere gönderir. Tersine, $k$ bloklu bir bölüntü ve bloklarından $[m]$'ye birebir bir fonksiyon, görüntüsü $k$ büyüklüğünde tek bir fonksiyon verir. Çarpma ilkesi ve @thm:count-injections gereğince böyle $S(n, k) \, m^{\underline{k}}$ fonksiyon vardır ve toplama ilkesi $x = m$ için @eq:ptn-powers eşitliğini verir.
 
 @eq:ptn-powers eşitliğinin iki tarafı da $x$'te polinomdur. Farkları, kökleri bütün pozitif tam sayılar olan, yani sonsuz kökü bulunan bir polinomdur. Sıfırdan farklı bir polinomun kök sayısı en çok derecesi kadardır, bu yüzden fark sıfır polinomudur.
+:::
+
+::: lean prop:powers-by-falling-factorials
 :::
 
 $n = 3$ için önerme $x^3 = x + 3 x (x - 1) + x (x - 1) (x - 2)$ der ve bunu açarak kontrol edebilirsiniz. İspatın ikinci kısmının bir adı vardır: polinom argümanı. Polinomlar arasındaki bir özdeşlik, sonsuz çoklukta değer için geçerliyse bütün $x$ için geçerlidir.

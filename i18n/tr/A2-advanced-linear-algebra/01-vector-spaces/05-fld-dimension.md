@@ -1,7 +1,7 @@
 ---
 title: Boyut
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "dd3155f2"
+source_hash: "08ae7e6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $\mathbb{Q}$ üzerinde $\mathbb{R}$'nin her tabanı sayılamazdır.
 
 ::: proof
 $\mathbb{R}$'nin $\mathbb{Q}$ üzerinde sonlu ya da sayılabilir bir tabanı olduğunu varsayın. O zaman @prop:fld-sequences-no-countable-basis ispatı, $\mathbb{R}$'nin sayılabilir olduğunu gösterirdi. İlk $n$ vektörün bileşimleri her $n$ için sayılabilir bir küme oluşturur ve $\mathbb{R}$ bu kümelerin sayılabilir birleşimi olurdu. Ama Cantor'un köşegen yöntemi (@thm:cantor-diagonal) gereğince $\mathbb{R}$ sayılamazdır.
+:::
+
+::: lean prop:fld-r-over-q
 :::
 
 Sonlu sayıda gerçek sayı $\mathbb{R}$'nin yalnızca küçük bir kısmını gerer, ama bu kısım yoğun olabilir. @fig:fld-q-span içindeki resim bunu $1$ ve $\sqrt{2}$'nin germesi için gösteriyor.

@@ -1,7 +1,7 @@
 ---
 title: Klasik kullanımlar
 source: content/D1-discrete-mathematics/04-pigeonhole/03-classic-uses.md
-source_hash: "069c2b58"
+source_hash: "5ac01135"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $\{1, 2, \dots, 2n\}$ kümesinden alınan herhangi $n + 1$ sayı arasında biri 
 
 ::: proof
 Her $x$ pozitif tam sayısı, $m$ tek sayı ve $k \ge 0$ olmak üzere tek bir biçimde $x = m \cdot 2^k$ olarak yazılır: sonuç tek sayı olana kadar 2'ye bölün. $m$'ye $x$'in tek sayı çarpanı deyin. $x \le 2n$ için tek sayı çarpanı, $1, 3, \dots, 2n - 1$ biçimindeki $n$ tek sayıdan biridir. Kutular bunlardır. $n + 1$ sayı arasında ikisinin tek sayı çarpanı aynı $m$'dir, örneğin $k < l$ olmak üzere $x = m 2^k$ ve $y = m 2^l$. O zaman $y = 2^{l - k} x$ olur, yani $x$, $y$'yi böler.
+:::
+
+::: lean prop:divisor-pair
 :::
 
 @fig:divisor-chains içindeki resim $n = 10$ için on kutuyu gösterir. Bir kutunun içindeki sayılar, her birinin bir sonrakini böldüğü bir zincir oluşturur, bu yüzden aynı kutudaki herhangi iki sayı bir bölen ikilisidir. Sınır keskindir. $n + 1, n + 2, \dots, 2n$ biçimindeki $n$ sayıda bölen ikilisi yoktur, çünkü her biri için $2x > 2n$ olur ve hiçbiri daha büyük bir sayıyı bölmez. Bu sayılar $n$ farklı kutuda, her birinde bir tane yer alır.

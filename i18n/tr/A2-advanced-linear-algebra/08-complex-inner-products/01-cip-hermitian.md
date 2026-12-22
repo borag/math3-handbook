@@ -1,7 +1,7 @@
 ---
 title: Hermitsel iç çarpımlar
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/01-cip-hermitian.md
-source_hash: "82b37ae0"
+source_hash: "54f07831"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Matrisler için, eşleniklerden oluşan $z^*$ satırının genel bir biçimi var
 
 ::: definition def:cip-conjugate-transpose (Eşlenik devrik)
 $m \times n$ boyutlu karmaşık bir $A$ matrisi için elemanları $(A^*)_{jk} = \overline{a_{kj}}$ olan $n \times m$ boyutlu $A^*$ matrisine $A$'nın **eşlenik devrik** (conjugate transpose) matrisi denir. Bu matris, $A$'nın devriğinin her elemanının eşleniği alınarak elde edilir.
+:::
+
+::: lean def:cip-conjugate-transpose
 :::
 
 Örneğin,

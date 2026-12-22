@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/01-untyped-lambda/exercises.md
-source_hash: "91609e12"
+source_hash: "11e66156"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Her yerine koymayı @def:ulc-substitution ile hesaplayın ve her $\lambda$ için
 
 ::: exercise exr:ulc-lean-shift {level=2 lean=true}
 Lean'de indisli ve adlı değişken içermeyen terimleri `var`, `lam` ve `app` kurucularıyla `Tm` adlı bir tümevarımsal tip olarak tanımlayın. @def:ulc-shift içindeki $\mathrm{shift}^1_c$ kaydırmasını da `Tm.shift (c : Nat) : Tm → Tm` fonksiyonu olarak tanımlayın. $M = 0\,(\lambda.0\,1)$ için $\mathrm{shift}^1_0(M) = 1\,(\lambda.0\,2)$ eşitliğini `rfl` ile kontrol edin. Sonra bir terimin boyutunu tanımlayın ve kaydırmanın boyutu değiştirmediğini ispatlayın.
+:::
+
+::: lean exr:ulc-lean-shift
 :::
 
 ::: exercise exr:ulc-substitution-alpha {level=3}

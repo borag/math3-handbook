@@ -1,7 +1,7 @@
 ---
 title: Menger teoremi
 source: content/D3-graph-theory/01-graph-connectivity/05-kcon-menger.md
-source_hash: "38127911"
+source_hash: "7e418cdd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $s$'den $t$'ye giden üç iç ayrık yol ve $s$'yi $t$'den ayıran, içi boş k�
 
 ## Teorem
 
-::: theorem thm:kcon-menger (Menger teoremi)
+::: theorem thm:kcon-menger (Menger teoremi) {lean="none: Menger's theorem is not in Mathlib; the proof is long"}
 1. Her $G$ çizgesi ve tüm $A, B \subseteq V(G)$ kümeleri için, $A$'yı $B$'den ayıran bir kümenin en küçük büyüklüğü, ayrık $A$-$B$ yollarının en büyük sayısına eşittir.
 2. Komşu olmayan iki $x$ ve $y$ köşesi için, $x$'i $y$'den ayıran bir köşe kümesinin en küçük büyüklüğü, $x$'ten $y$'ye giden iç ayrık yolların en büyük sayısına eşittir.
 :::
@@ -50,7 +50,7 @@ Bir $A$-$X$ yolu $P$ ile bir $X$-$B$ yolu $Q$, $X$ dışında bir $u$ köşesini
 
 [[edge-connectivity|Ayrıt bağlantılılığı]] için teoremin kendi biçimi vardır. İki yol, hiçbir ayrıtı paylaşmıyorsa [ayrıt ayrık]{.idx} yollardır.
 
-::: theorem thm:kcon-menger-edge (Ayrıtlar için Menger teoremi)
+::: theorem thm:kcon-menger-edge (Ayrıtlar için Menger teoremi) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 Bir çizgenin farklı iki $x$ ve $y$ köşesi için, kaldırıldığında $x$'ten $y$'ye hiç yol bırakmayan ayrıtların en küçük sayısı, $x$'ten $y$'ye giden ayrıt ayrık yolların en büyük sayısına eşittir.
 :::
 
@@ -64,7 +64,10 @@ $G$, $k \ge 1$ için $k$-bağlantılı ve $e$ bir ayrıt ise $G - e$ çizgesi $(
 $S$ en çok $k - 2$ köşeli olsun ve $G - e - S$ bağlantısız olsun. $G - S$ bağlantılı olduğundan $e = xy$, $G - S$ çizgesinin bir köprüsüdür ve $G - S - e$ çizgesinin $x \in X$ ve $y \in Y$ olan iki bileşeni vardır. Birlikte $n - \lvert S \rvert \ge 3$ köşeleri vardır, dolayısıyla bunlardan birinin, diyelim $X$'in, $x$ dışında bir köşesi vardır. O zaman $G - (S \cup \{x\})$ bağlantısızdır, oysa $S \cup \{x\}$ kümesinin $k$'den az köşesi vardır. Bu imkânsızdır.
 :::
 
-::: theorem thm:kcon-whitney-k-connected (Whitney teoremi)
+::: lean lem:kcon-delete-edge
+:::
+
+::: theorem thm:kcon-whitney-k-connected (Whitney teoremi) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 $G$'nin en az iki köşesi olsun.
 
 1. $G$ ancak ve ancak herhangi iki köşesi $k$ tane iç ayrık yolla birleştiriliyorsa $k$-bağlantılıdır.
@@ -90,7 +93,10 @@ $G$ $k$-bağlantılı ve $G'$, $G$'nin en az $k$ köşesine komşu yeni bir $y$ 
 $S$'nin $k$'den az köşesi olsun. $y \in S$ ise $G' - S = G - (S \setminus \{y\})$ bağlantılıdır. $y \notin S$ ise $G - S$ bağlantılıdır ve $y$'nin $S$ dışında bir komşusu vardır. Ayrıca $G'$'nin $k + 1$'den fazla köşesi vardır.
 :::
 
-::: lemma lem:kcon-fan (Yelpaze lemması)
+::: lean lem:kcon-expansion
+:::
+
+::: lemma lem:kcon-fan (Yelpaze lemması) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 $G$ $k$-bağlantılı olsun, $x$ bir köşe ve $U$, $x$'i içermeyen en az $k$ köşeli bir küme olsun. O zaman $G$'de $x$'ten $U$'ya giden, yalnızca $x$'i paylaşan ve $U$ ile yalnızca son köşelerinde kesişen $k$ yol vardır.
 :::
 
@@ -104,7 +110,7 @@ Böyle bir yol kümesine $x$'ten $U$'ya bir [yelpaze]{.idx} denir. @fig:kcon-fan
 Her köşenin her iki yanda en yakın iki köşeye komşu olduğu, on köşeli 4-bağlantılı çizgede $x = 0$'dan $U = \{4, 5, 6, 7\}$ kümesine bir yelpaze. $0\,2\,4$, $0\,1\,3\,5$, $0\,8\,6$ ve $0\,9\,7$ dört yolu yalnızca $0$'ı paylaşır.
 :::
 
-::: corollary cor:kcon-two-paths (İki küme arasındaki yollar)
+::: corollary cor:kcon-two-paths (İki küme arasındaki yollar) {lean="none: rests on Menger's theorem, which is not in Mathlib"}
 $G$ $k$-bağlantılı ve $A, B \subseteq V(G)$ kümelerinin her birinin en az $k$ köşesi varsa, $G$'nin $k$ tane ayrık $A$-$B$ yolu vardır.
 :::
 
@@ -114,7 +120,7 @@ $X$'in $k$'den az köşesi olsun. O zaman $G - X$ bağlantılıdır ve $A$'dan b
 
 Dirac, @thm:kcon-whitney-two-connected teoremini iki köşeden $k$ köşeye genişletti [@dirac1960].
 
-::: proposition prop:kcon-dirac-cycle (Döngüler üzerine Dirac teoremi)
+::: proposition prop:kcon-dirac-cycle (Döngüler üzerine Dirac teoremi) {lean="none: rests on Menger's theorem and the fan lemma"}
 $k \ge 2$ olsun. $k$-bağlantılı bir çizgede herhangi $k$ köşe ortak bir döngü üzerinde bulunur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Bell sayıları
 source: content/D1-discrete-mathematics/08-partitions-stirling/02-bell-numbers.md
-source_hash: "d95b80f7"
+source_hash: "c34eb7cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Açılıştaki dört arkadaş toplam 15 farklı biçimde oturabilir. Bu sayı, 4
 ::: definition def:bell-number (Bell sayısı)
 Bir $n \ge 0$ tam sayısı için $[n]$ kümesinin bölüntülerinin sayısına **Bell sayısı** (Bell number) denir ve bu sayı $B_n$ ile gösterilir. Toplama ilkesi gereğince şu eşitlik geçerlidir:
 $$ B_n = \sum_{k=0}^{n} S(n, k) . $$
+:::
+
+::: lean def:bell-number
 :::
 
 @fig:ptn-stirling-triangle içindeki satır toplamları şunu verir:
@@ -64,6 +67,9 @@ $n$ üzerinden tümevarım kullanırız. $n = 0$ için iki taraf da 1'dir. $n \g
 Şimdi $1 \le k \le n$ olsun ve formülün $A(n, k - 1)$ için geçerli olduğunu varsayalım. Üçgenin kuralı ve iki formül gereğince şunu buluruz:
 $$ A(n, k) = \sum_{j} \binom{k-1}{j} B_{n-k+1+j} + \sum_{j} \binom{k-1}{j} B_{n-k+j} = \sum_{j} \Bigl( \binom{k-1}{j-1} + \binom{k-1}{j} \Bigr) B_{n-k+j} , $$
 burada birinci toplamda $j$ yerine $j - 1$ yazıldı. Pascal kuralı (@eq:bin-pascal-rule) parantezi $\binom{k}{j}$ yapar. Bu, formülü $k$ için ispatlar. $k = n$ için yine @eq:ptn-bell-rule gereğince $A(n, n) = \sum_j \binom{n}{j} B_j = B_{n+1}$ elde edilir.
+:::
+
+::: lean prop:ptn-bell-triangle
 :::
 
 Üçgen, $B_0, \dots, B_n$ için yaklaşık $n^2/2$ toplama ister ve aynı anda yalnızca bir satırı tutar. Bell sayıları hızla büyür: $B_{25}$ hâlâ 64 bite sığar ama $B_{26}$ sığmaz. `examples/D1/stirling` içindeki Go sürümü, `math/big` paketinin büyük tam sayılarını kullanır:

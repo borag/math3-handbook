@@ -1,7 +1,7 @@
 ---
 title: İki renk ve tek uzunlukta döngüler
 source: content/D1-discrete-mathematics/13-colorings-planar/03-two-colorings.md
-source_hash: "c683acc4"
+source_hash: "bbac777b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Köşeleri döngü boyunca $0, 1, \dots, n - 1$ diye numaralandırın. Böylece 
 $n$ çift olsun. $i$ çift ise $i$ köşesine 1, $i$ tek ise 2 rengini verin. $\{i, i + 1\}$ ayrıtının uçlarının paritesi farklıdır. $\{n - 1, 0\}$ ayrıtının uçlarının paritesi de farklıdır, çünkü $n - 1$ tek sayıdır. Demek ki bu bir 2-boyamadır.
 
 $n$ tek olsun ve $c$ bir 2-boyama olsun. $i$ ve $i + 1$ komşularının renkleri farklıdır, bu yüzden $c(i + 1) = 3 - c(i)$ olur. $i$ üzerinden tümevarımla, çift $i$ için $c(i) = c(0)$ ve tek $i$ için $c(i) = 3 - c(0)$ olur. O zaman $n - 1$ çifttir, yani $c(n - 1) = c(0)$, ama $n - 1$ ile $0$ komşudur. Bu çelişki $\chi(C_n) \ge 3$ olduğunu gösterir. Üç renk yeter: $0, 1, \dots, n - 2$ yolunu sırayla 1 ve 2 ile boyayın, $n - 1$ köşesine 3 rengini verin.
+:::
+
+::: lean prop:odd-cycle-chromatic
 :::
 
 @fig:odd-cycle-colors içindeki resim iki durumu gösteriyor.
@@ -59,6 +62,9 @@ Bölüm 10'daki @thm:bipartite-odd-cycle teoreminin ispatı bir algoritma da ver
 
 ::: corollary cor:col-three-odd-cycle (Üç renk ve uzunluğu tek sayı olan döngüler)
 $\chi(G) \ge 3$ ise $G$, uzunluğu tek sayı olan bir döngü içerir.
+:::
+
+::: lean cor:col-three-odd-cycle
 :::
 
 ::: pitfall pit:col-no-triangle (Üçgenin olmaması iki renk demek değildir)

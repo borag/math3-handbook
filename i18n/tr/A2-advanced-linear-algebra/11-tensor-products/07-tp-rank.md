@@ -1,7 +1,7 @@
 ---
 title: Tensör rankı ve hızlı matris çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "b6b80a7b"
+source_hash: "da3ddb18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Dolayısıyla $\langle 2, 2, 2 \rangle$ tensörünün rankı en çok 7'dir.
 
 ::: proof
 Her çarpımı açın ve her terimde $A$'nın elemanını solda tutun. $C_{12}$ için $M_3 + M_5 = A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}$ olur; @exr:tp-strassen-expand alıştırması öteki üç elemanı aynı biçimde hesaplıyor. Hiçbir adım iki çarpanın sırasını değiştirmez, bu yüzden ispat her halkada geçerlidir. Her $M_k$, $u_k$ ve $v_k$ doğrusal formları için $u_k(A)\,v_k(B)$'dir ve @eq:tp-strassen-sums, elemanları $0$ ve $\pm 1$ olan sabit $W_k$ matrisleri için $AB = \sum_{k=1}^{7} u_k(A)\, v_k(B)\, W_k$ yazar. Bu, $r = 7$ için @eq:tp-bilinear-algorithm eşitliğidir.
+:::
+
+::: lean prop:tp-strassen
 :::
 
 @fig:tp-strassen-products içindeki resim yedi $u_k \otimes v_k \otimes W_k$ saf tensörünü çiziyor. Resmin betiği, bunların toplamının $m = n = p = 2$ için @eq:tp-matmul-tensor tensörü olduğunu kontrol eder; bu, @prop:tp-strassen önermesinin ikinci bir ispatıdır.

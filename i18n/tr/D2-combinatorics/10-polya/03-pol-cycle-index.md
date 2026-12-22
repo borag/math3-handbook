@@ -1,7 +1,7 @@
 ---
 title: Devir indeksi
 source: content/D2-combinatorics/10-polya/03-pol-cycle-index.md
-source_hash: "1cd239bb"
+source_hash: "b1aeccbf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ ve köşelerin iki renkle, $D_4$ farkıyla boyamalarının sayısı $(16 + 4 + 1
 
 ## Devirli ve dihedral gruplar
 
-::: proposition prop:pol-cyclic-cycle-index (Devirli grup)
+::: proposition prop:pol-cyclic-cycle-index (Devirli grup) {lean="none: needs the cycle type of a rotation of `ZMod n`"}
 $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
@@ -36,7 +36,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 @thm:pol-necklaces ispatı gereğince $\rho^r$ elemanının uzunluğu $n/\gcd(r, n)$ olan $\gcd(r, n)$ devri vardır ve $\varphi(d)$ tane çevirme için $\gcd(r, n) = n/d$ olur.
 :::
 
-::: proposition prop:pol-dihedral-cycle-index (Dihedral grup)
+::: proposition prop:pol-dihedral-cycle-index (Dihedral grup) {lean="none: rests on the cyclic case and the reflections"}
 $n \ge 3$ için,
 $$ Z(D_n) = \frac{1}{2} Z(C_n) + \begin{cases} \tfrac{1}{2} \, p_1 \, p_2^{(n-1)/2} & n \text{ tek} , \\ \tfrac{1}{4} \bigl( p_2^{n/2} + p_1^2 \, p_2^{(n-2)/2} \bigr) & n \text{ çift} . \end{cases} $$
 :::
@@ -85,7 +85,7 @@ Bir küpün beş tür dönmesi. Her türün bir ekseni kesik çizgiyle çizilmi�
 
 Türler $1 + 6 + 3 + 8 + 6 = 24$ dönme içerir. Bu, @sec:pol-groups kısmında bulunan mertebedir. Demek ki liste tamdır.
 
-::: proposition prop:pol-cube (Bir küpün dönmeleri)
+::: proposition prop:pol-cube (Bir küpün dönmeleri) {lean="none: needs the rotation group of the cube as a permutation group"}
 Bir küpün dönme grubunun yüzler, köşeler ve ayrıtlar üzerindeki devir indeksleri şunlardır:
 $$ \begin{aligned} Z_{\text{yüzler}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_4 + 3 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2^3 \bigr) , \\ Z_{\text{köşeler}} &= \tfrac{1}{24} \bigl( p_1^8 + 6 p_4^2 + 3 p_2^4 + 8 p_1^2 p_3^2 + 6 p_2^4 \bigr) , \\ Z_{\text{ayrıtlar}} &= \tfrac{1}{24} \bigl( p_1^{12} + 6 p_4^3 + 3 p_2^6 + 8 p_3^4 + 6 p_1^2 p_2^5 \bigr) . \end{aligned} $$ {#eq:pol-cube}
 :::

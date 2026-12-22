@@ -1,7 +1,7 @@
 ---
 title: Tip çıkarımı
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "74e15516"
+source_hash: "7400287a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Yerine koyma türetimleri korur: $\Gamma \vdash M : A$ ise $s(\Gamma) \vdash M :
 1. Bir tip denklemi, $A = B$ olarak yazılan bir tip çiftidir. Sonlu bir $E$ tip denklemi kümesinin **birleştirici**si (unifier), $E$ içindeki her $A = B$ denklemi için $s(A) = s(B)$ olan bir $s$ yerine koymasıdır.
 2. $E$'nin bir $\sigma$ birleştiricisi, $E$'nin her $s$ birleştiricisi ondan geçerek çarpanlanıyorsa en genel birleştiricidir: her $A$ tipi için $s(A) = s(\sigma(A))$.
 3. Kapalı bir saf $M$ teriminin **esas tip**i (principal type), şu koşulu sağlayan bir $A$ tipidir: $\vdash M : A$ olur ve $\vdash M : B$ olan her $B$ tipi $A$'nın bir örneğidir.
+:::
+
+::: lean def:stlc-unifier
 :::
 
 $\lambda x.x$ birim fonksiyonunun esas tipi $\alpha \to \alpha$'dır: tiplerinin her biri bir $B$ için $B \to B$ biçimindedir ve bu, $\alpha := B$ örneğidir. Bir terimin herhangi iki esas tipi birbirinin örneğidir, dolayısıyla yalnızca değişkenlerinin adlarında farklıdır ve biz esas tipten söz ederiz.

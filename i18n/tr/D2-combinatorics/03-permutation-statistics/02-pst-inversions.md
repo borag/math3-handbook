@@ -1,7 +1,7 @@
 ---
 title: İnversiyonlar ve Lehmer kodu
 source: content/D2-combinatorics/03-permutation-statistics/02-pst-inversions.md
-source_hash: "8cb985af"
+source_hash: "bb26a9df"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Yani $c_i$, sol ucu $i$ yerinde olan inversiyonları sayar ve şu eşitlik vard�
 $$ \operatorname{inv}(w) = c_1 + c_2 + \dots + c_n . $$ {#eq:pst-inv-code}
 $i$'den sonra $n - i$ yer vardır, bu yüzden $0 \le c_i \le n - i$ olur. $w = 35142$ için kod $(2, 3, 0, 1, 0)$'dır: 3'ten sonra ondan küçük 1 ve 2 elemanları gelir, 5'ten sonra 1, 4 ve 2 gelir ve böyle devam eder.
 
-::: proposition prop:pst-lehmer-bijection (Lehmer kodu bir eşlemedir)
+::: proposition prop:pst-lehmer-bijection (Lehmer kodu bir eşlemedir) {lean="none: no Lehmer code in Mathlib; injectivity is a long proof"}
 $w \mapsto L(w)$ dönüşümü, $S_n$ kümesinden $0 \le c_i \le n - i$ koşulunu sağlayan $(c_1, \dots, c_n)$ tam sayı dizilerinin kümesine bir eşlemedir.
 :::
 
@@ -97,7 +97,7 @@ bu, sıra numarasını [faktöriyel sayı sistemi]{.idx}nde yazar. `TestLehmer` 
 
 ## Üreteç polinomu
 
-::: theorem thm:pst-inversion-gf (İnversiyon polinomu)
+::: theorem thm:pst-inversion-gf (İnversiyon polinomu) {lean="none: needs the insertion bijection on `Perm (Fin n)`"}
 Her $n \ge 1$ için,
 $$ \sum_{w \in S_n} q^{\operatorname{inv}(w)} = (1)(1 + q)(1 + q + q^2) \cdots (1 + q + \dots + q^{n-1}) . $$ {#eq:pst-inversion-gf}
 :::

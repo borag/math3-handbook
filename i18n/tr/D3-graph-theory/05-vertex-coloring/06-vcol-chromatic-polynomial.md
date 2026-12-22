@@ -1,7 +1,7 @@
 ---
 title: Kromatik polinom
 source: content/D3-graph-theory/05-vertex-coloring/06-vcol-chromatic-polynomial.md
-source_hash: "9e8a363c"
+source_hash: "8753db6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $$ P(G, k) = P(G - e, k) - P(G / e, k) . $$ {#eq:vcol-deletion-contraction}
 $e = uv$ olsun. $G - e$ çizgesinin uygun boyamaları iki gruba ayrılır. Birinci grupta $u$ ve $v$ farklı renklere sahiptir. Bunlar $G$'nin uygun boyamalarıdır. İkinci grupta $u$ ve $v$ aynı renge sahiptir. Böyle bir boyama, ortak rengin birleşen köşeye verilmesiyle $G/e$'nin uygun bir boyamasını verir. $G/e$'nin her uygun boyaması bu gruptaki tek bir boyamadan gelir. Böylece $P(G - e, k) = P(G, k) + P(G/e, k)$ olur.
 :::
 
+::: lean thm:vcol-deletion-contraction
+:::
+
 Sağdaki çizgelerin ayrıtı daha azdır. Ayrıtı olmayan bir çizgenin $k^n$ boyaması vardır, bu yüzden ayrıtlar üzerinden tümevarım, $P(G, k)$'nin $k$'de bir polinom olduğunu gösterir. @fig:vcol-deletion-contraction içinde özyineleme $C_4$'e uygulanıyor.
 
 ::: figure fig:vcol-deletion-contraction {fig=d3-vcol-deletion-contraction width=0.9}
@@ -44,7 +47,7 @@ $$ P(C_4, k) = k (k - 1)^3 - k (k - 1)(k - 2) = k (k - 1)(k^2 - 3k + 3) = k^4 - 
 $k = 2$ için bu, döngü boyunca dönüşümlü giden iki boyamayı verir.
 :::
 
-::: proposition prop:vcol-tree-polynomial (Ağaçlar ve döngüler)
+::: proposition prop:vcol-tree-polynomial (Ağaçlar ve döngüler) {lean="none: Mathlib has no chromatic polynomial, and the D3 count of colorings is a number, not a polynomial"}
 $n$ köşeli her $T$ ağacı için $P(T, k) = k (k - 1)^{n-1}$ olur. $n \ge 3$ için $C_n$ döngüsünde
 $$ P(C_n, k) = (k - 1)^n + (-1)^n (k - 1) . $$ {#eq:vcol-cycle-polynomial}
 :::
@@ -60,7 +63,7 @@ Farklı çizgeler aynı polinoma sahip olabilir: $n$ köşeli bütün ağaçlar 
 
 ## Katsayılar
 
-::: proposition prop:vcol-polynomial-coefficients (Katsayılar)
+::: proposition prop:vcol-polynomial-coefficients (Katsayılar) {lean="none: Mathlib has no chromatic polynomial, so its coefficients are not available"}
 $G$'nin $n \ge 1$ köşesi ve $m$ ayrıtı olsun ve $P(G, k) = \sum_{i=0}^{n} c_i k^i$ yazın. O zaman:
 
 1. $c_n = 1$ ve $c_{n-1} = -m$;
@@ -78,7 +81,7 @@ Demek ki kromatik polinomun negatif kökü yoktur. $x < 0$ için her $c_i x^i$ t
 
 $-1$'deki değer de bir şeyi sayar. $G$'nin bir yönlendirmesinde yönlü döngü yoksa o yönlendirmeye [döngüsüz]{.idx} denir.
 
-::: theorem thm:vcol-stanley (Stanley teoremi)
+::: theorem thm:vcol-stanley (Stanley teoremi) {lean="none: needs the chromatic polynomial at a negative value and acyclic orientations, which Mathlib does not have"}
 $n$ köşeli her $G$ çizgesi için $(-1)^n P(G, -1)$, $G$'nin döngüsüz yönlendirmelerinin sayısıdır.
 :::
 

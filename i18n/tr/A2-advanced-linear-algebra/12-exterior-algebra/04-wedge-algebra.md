@@ -1,7 +1,7 @@
 ---
 title: Dış cebir
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "2a95915b"
+source_hash: "63fd1d8d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ son adım 2. madde gereğincedir. @sec:wedge-plucker kısmında bu eşitlik, $\o
 $V$, boyutu $n$ olan bir vektör uzayı olsun. $V$'nin **dış cebir**i (exterior algebra), şu direkt toplamdır:
 $$ \Lambda V = \Lambda^0 V \oplus \Lambda^1 V \oplus \dots \oplus \Lambda^n V $$
 ve çarpımı, @def:wedge-exterior-product içindeki kama çarpımını çift doğrusallıkla genişleten çarpımdır: $(\sum_k \alpha_k) \wedge (\sum_l \beta_l) = \sum_{k, l} \alpha_k \wedge \beta_l$, burada $k + l > n$ ise $\alpha_k \wedge \beta_l = 0$'dır. $\Lambda^k V$'nin bir elemanına $k$. dereceden homojen eleman denir.
+:::
+
+::: lean def:wedge-exterior-algebra
 :::
 
 @prop:wedge-product-rules gereğince $\Lambda V$ üzerindeki çarpım birleşmeli ve çift doğrusaldır, $1 \in \Lambda^0 V$ de bir birim elemandır. Dolayısıyla $\Lambda V$ birimli, birleşmeli bir cebirdir. Boyutu $2^n$'dir ve $\{1, \dots, n\}$'nin her alt kümesi için bir tane olmak üzere $e_S$'lerden oluşan bir tabanı vardır (@fig:wedge-subsets). 2. madde gereğince çift dereceli elemanlar her elemanla değişmelidir.

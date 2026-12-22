@@ -1,7 +1,7 @@
 ---
 title: Üstel formül
 source: content/D2-combinatorics/08-labelled-structures/03-lbl-exponential-formula.md
-source_hash: "5d5de63b"
+source_hash: "3d0c6768"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Birçok etiketli nesne, daha fazla bölünemeyen parçalara ayrılır: bir çizg
 
 ## Bağlantılı parçalardan oluşan nesneler
 
-::: theorem thm:lbl-exponential-formula (Üstel formül)
+::: theorem thm:lbl-exponential-formula (Üstel formül) {lean="none: same, plus the decomposition into parts"}
 $\mathcal{G}$ ve $\mathcal{C}$, $c_0 = 0$ ve $\mathcal{G} \cong \operatorname{SET}(\mathcal{C})$ olan, serileri $G(x)$ ve $C(x)$ olan etiketli sınıflar olsun.
 
 1. $G(x) = \exp C(x)$.
@@ -41,7 +41,7 @@ Bir $n \ge 1$ için $[n]$ köşe kümesi üzerindeki bağlantılı bir çizgeye 
 1'den 12'ye kadar etiketler üzerinde, her biri kendi renginde dört bağlantılı bileşeni olan bir çizge. Parçaları $\{1, 5, 9, 12\}$, $\{2, 6, 7\}$, $\{3, 8, 10, 11\}$ ve $\{4\}$ etiket kümeleri üzerindedir ve bu kümeler $[12]$ kümesini parçalara ayırır.
 :::
 
-::: theorem thm:lbl-connected-graphs (Bağlantılı etiketli çizgeler)
+::: theorem thm:lbl-connected-graphs (Bağlantılı etiketli çizgeler) {lean="none: rests on the exponential formula"}
 $c_n$, $[n]$ üzerindeki bağlantılı etiketli çizgelerin sayısı olsun ve $c_0 = 0$ olsun. O zaman
 $$ \sum_{n \ge 1} c_n \frac{x^n}{n!} = \log \sum_{n \ge 0} 2^{\binom{n}{2}} \frac{x^n}{n!} , $$ {#eq:lbl-connected}
 ve $n \ge 1$ için $c_n = 2^{\binom{n}{2}} - \sum_{k=1}^{n-1} \binom{n-1}{k-1} c_k \, 2^{\binom{n-k}{2}}$.

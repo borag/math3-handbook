@@ -1,7 +1,7 @@
 ---
 title: "Küçük örnek uzaylar"
 source: content/D4-probabilistic-method/11-derandomization/05-drnd-kwise.md
-source_hash: "f48978cf"
+source_hash: "d2b304da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $B_1, \dots, B_b$ bağımsız, düzgün dağılımlı bitler olsun. Boş olmayan
 $$ Y_S = \sum_{i \in S} B_i \bmod 2 , $$ {#eq:drnd-parity}
 yani $S$ içindeki bitlerin paritesi olsun. @fig:drnd-pairwise bu bitleri $b = 3$ için listeliyor.
 
-::: proposition prop:drnd-pairwise-bits (İkişerli bağımsız bitler)
+::: proposition prop:drnd-pairwise-bits (İkişerli bağımsız bitler) {lean="none: a finite but long computation of the joint laws"}
 $b \ge 1$ olsun. Boş olmayan $S \subseteq [b]$ kümeleri için $2^b - 1$ tane $Y_S$ biti ikişerli bağımsızdır ve her biri $\{0, 1\}$ üzerinde düzgün dağılımlıdır. Örnek uzaylarının $2^b$ noktası vardır. $b \ge 2$ için bu bitler 3'lü bağımsız değildir.
 :::
 
@@ -48,7 +48,7 @@ Daha büyük $k$ için polinomlar bir örnek uzay verir. $p$ bir asal olsun. $p$
 $$ f(x) = a_0 + a_1 x + \dots + a_{k-1} x^{k-1} , \qquad X_c = f(c) \quad \text{şu değerler için: } c \in \mathbb{F}_p . $$ {#eq:drnd-poly-space}
 Örnek uzay, düzgün dağılımla birlikte $p^k$ katsayı vektörünün kümesidir.
 
-::: theorem thm:drnd-polynomial-space (Polinom örnek uzayı)
+::: theorem thm:drnd-polynomial-space (Polinom örnek uzayı) {lean="none: needs interpolation over `𝔽_p` turned into independence; the proof is long"}
 $p$ bir asal ve $1 \le k \le p$ olsun. @eq:drnd-poly-space içindeki $p$ tane $X_0, \dots, X_{p-1}$ rastgele değişkeni $k$'li bağımsızdır ve her biri $\mathbb{F}_p$ üzerinde düzgün dağılımlıdır. Örnek uzaylarının $p^k$ noktası vardır.
 :::
 
@@ -97,7 +97,7 @@ Test, $p = 7$ ve $k = 3$ için değişkenlerin her üçlüsünün her değer ü�
 
 Bölüm 2, ortalama derecesi $d \ge 1$ olan bir çizgede en az $n/(2d)$ köşeli bir bağımsız küme bulur (@thm:altr-independent). İspatı rastgele bir köşe kümesi alır ve bu kümenin içindeki her ayrıtın bir ucunu siler. Yalnızca köşe ikilileri önemlidir, dolayısıyla ikişerli bağımsızlık yeterlidir.
 
-::: proposition prop:drnd-independent-set (İkişerli bağımsızlıkla bağımsız kümeler)
+::: proposition prop:drnd-independent-set (İkişerli bağımsızlıkla bağımsız kümeler) {lean="none: rests on thm:drnd-polynomial-space and a search algorithm"}
 $G$, $n \ge 1$ köşesi, $m$ ayrıtı ve $d = 2m/n \ge 1$ ortalama derecesi olan bir çizge olsun. $p \ge n$ bir asal olsun. $p^2$ nokta üzerinde bir arama, $G$'nin $n/(2d) - 1/8$'den çok köşesi olan bir bağımsız kümesini $O(p^2 (n + m))$ sürede bulur.
 :::
 

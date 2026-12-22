@@ -1,7 +1,7 @@
 ---
 title: "Kalıtsal diskrepans"
 source: content/D4-probabilistic-method/10-discrepancy/06-dsc-hereditary.md
-source_hash: "ab48fee6"
+source_hash: "c5a56d18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $\mathcal{S}$, $[n]$'nin @ex:dsc-intervals örneğindeki aralıkları ve $J = \{
 
 Lovász, Spencer ve Vesztergombi, küçük bir kalıtsal diskrepansın her vektör için iyi bir yuvarlama verdiğini ispatladı [@lovaszspencervesztergombi1986]. İspat her seferinde bir ikili basamağı yuvarlar.
 
-::: theorem thm:dsc-lindisc (Lovász, Spencer ve Vesztergombi)
+::: theorem thm:dsc-lindisc (Lovász, Spencer ve Vesztergombi) {lean="none: a rounding argument over binary digits; the proof is long"}
 $n, m \ge 1$ olmak üzere, $[n]$ üzerindeki her $\mathcal{S}$ küme sistemi için $\operatorname{lindisc}(\mathcal{S}) \le 2 \operatorname{herdisc}(\mathcal{S})$'dir.
 :::
 
@@ -51,7 +51,7 @@ dolayısıyla $E(x, w) \le (2 - 2^{-k+1}) H + 2^{-k} H = (2 - 2^{-k}) H$'dir.
 
 $[n]$ içindeki bir aritmetik dizi, $k \ge 1$ ve $d \ge 1$ olan bir $\{a, a + d, \dots, a + (k - 1) d\} \subseteq [n]$ kümesidir. $\mathcal{P}_n$, $[n]$ içindeki bütün aritmetik dizilerin, her küme bir kez listelenerek oluşturulan sistemi olsun.
 
-::: proposition prop:dsc-progressions (Diziler ve rastgele bir boyama)
+::: proposition prop:dsc-progressions (Diziler ve rastgele bir boyama) {lean="none: rests on thm:dsc-random"}
 Her $n \ge 1$ için $\mathcal{P}_n$ sisteminin en çok $n^3$ kümesi vardır ve $\operatorname{disc}(\mathcal{P}_n) \le \sqrt{6 n \ln(2n)}$'dir.
 :::
 
@@ -67,7 +67,7 @@ $[64]$'ün düzgün dağılımlı rastgele bir boyaması (tohum 3); koyu hücrel
 
 Rastgele bir boyama burada gerçek değerden uzaktır. Roth, daha küçük mertebede bir alt sınır ispatladı.
 
-::: proposition prop:dsc-roth (Roth)
+::: proposition prop:dsc-roth (Roth) {lean="none: Roth's lower bound uses Fourier analysis; the proof is long"}
 Her $n \ge 1$ için $\operatorname{disc}(\mathcal{P}_n) \ge c \, n^{1/4}$ olacak biçimde bir $c > 0$ sabiti vardır.
 :::
 

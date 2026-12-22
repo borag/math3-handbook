@@ -1,7 +1,7 @@
 ---
 title: "Demetler"
 source: content/F6-category-theory/12-sheaves/03-shv-sheaves.md
-source_hash: "e5f626e6"
+source_hash: "286beff3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Bir $X$ uzayı üzerindeki bir $F$ ön demetine, her $U$ açık kümesi ve $U$'n
 İkinci koşula **yapıştırma aksiyomu** (gluing axiom) denir. $X$ üzerindeki demetler, $\mathsf{PSh}(X)$'in $\mathsf{Sh}(X)$ tam alt kategorisini oluşturur. Bir değişmeli grup demeti, bir küme demeti olan bir değişmeli grup ön demetidir.
 :::
 
+::: lean def:shv-sheaf
+:::
+
 Yerellik, yapıştırma aksiyomundaki $s$ kesitini tek kılar. Boş kümenin, $I = \varnothing$ olan boş örtüsü vardır. Bu örtünün tek bir ailesi, yani boş ailesi vardır ve o aile uyumludur. Bu yüzden yerellik $F(\varnothing)$'nin en çok bir elemanı olduğunu, yapıştırma ise en az bir elemanı olduğunu söyler. Bir demette $F(\varnothing)$ tek noktalı bir kümedir.
 
 $U$'nun kendisini içeren bir örtü hiçbir koşul getirmez. $U_k = U$ ise $s|_{U_k} = s$ olur, yani yerellik sağlanır. Uyumlu bir aile $s = s_k$ kesitine yapışır, çünkü $s_k|_{U_i} = s_k|_{U_k \cap U_i} = s_i|_{U_k \cap U_i} = s_i$.
@@ -36,6 +39,9 @@ $X$ üzerindeki bir $F$ ön demeti, ancak ve ancak her açık kümenin her ört�
 
 ::: proof
 @eq:shv-restriction gereğince $p(e(s))_{ij} = (s|_{U_i})|_{U_i \cap U_j} = s|_{U_i \cap U_j} = q(e(s))_{ij}$ olur, yani $p \circ e = q \circ e$. @prop:lim-set gereğince $p$ ile $q$'nun $\mathsf{Set}$ içindeki bir eşitleyicisi, $p(t) = q(t)$ olan $t$ ailelerinin, yani uyumlu ailelerin kümesinin içermesidir. Bu yüzden $e$, ancak ve ancak bu kümeye birebir örten bir fonksiyon ise bir eşitleyicidir. $e$, ancak ve ancak örtü için yerellik sağlanıyorsa birebirdir ve görüntüsü, ancak ve ancak yapıştırma sağlanıyorsa uyumlu ailelerin kümesidir.
+:::
+
+::: lean thm:shv-equalizer
 :::
 
 @fig:shv-equalizer içindeki resim eşitleyiciyi çizer ve onu span uzayı üzerindeki bir örtü için test eder.
@@ -54,6 +60,9 @@ $X$ ve $Y$ uzay olsun. $X$ üzerindeki sürekli dönüşümlerin $C(-, Y)$ ön d
 
 ::: proof
 $U$ üzerinde, her $U_i$'de uyuşan iki dönüşüm $U$'nun her noktasında uyuşur, yani yerellik sağlanır. Sürekli $s_i \colon U_i \to Y$ dönüşümlerinin uyumlu bir ailesi için, $x \in U_i$ olan herhangi bir $i$ ile $s(x) = s_i(x)$ olsun. Uyumluluk bunu $i$'den bağımsız kılar. Bir $W \subseteq Y$ açık kümesi için $s^{-1}(W)$ ters görüntüsü $s_i^{-1}(W)$ açık kümelerinin birleşimidir, dolayısıyla $s$ süreklidir (@def:mcont-continuous). Her $s_i$, $p$'nin bir kesiti ise $p(s(x)) = p(s_i(x)) = x$ olur, yani $s$ bir kesittir. Her $s_i$ türevlenebilir ise $s$, $x$'i içeren $U_i$ açık kümesi üzerinde $s_i$ ile uyuşur, dolayısıyla $s$, $x$'te türevlenebilirdir ve $s'(x) = s_i'(x)$ olur.
+:::
+
+::: lean prop:shv-continuous
 :::
 
 Açık alt kümelerin $O$ ön demeti $C(-, S)$'ye izomorftur, bu yüzden bir demettir. Aynı ispat, yerel bir koşulla belirlenen her fonksiyon sınıfı için işler: pürüzsüz fonksiyonlar, $\mathbb{C}$'nin açık kümeleri üzerindeki holomorf fonksiyonlar ve bir diferansiyel denklemin çözümleri.

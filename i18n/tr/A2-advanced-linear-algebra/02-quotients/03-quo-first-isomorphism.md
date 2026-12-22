@@ -1,7 +1,7 @@
 ---
 title: Birinci izomorfizma teoremi
 source: content/A2-advanced-linear-algebra/02-quotients/03-quo-first-isomorphism.md
-source_hash: "3786061b"
+source_hash: "d1a7487a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ V / \ker T \cong \operatorname{im} T . $$ {#eq:quo-first-iso}
 
 ::: proof
 @thm:quo-universal teoremini $W = \ker T$ ile uygulayın ve $\bar{T}$'yi $\operatorname{im} T$ üzerine bir dönüşüm olarak görün. Dönüşüm örtendir, çünkü her $T(v)$, $\bar{T}(v + \ker T)$'dir. Dönüşüm birebirdir: $\bar{T}(v + \ker T) = 0$ ise $T(v) = 0$ olur, yani $v$, $\ker T$ içindedir ve $v + \ker T$ sıfır yan kümesidir.
+:::
+
+::: lean thm:quo-first-isomorphism
 :::
 
 $\ker T$'nin yan kümeleri $T$'nin lifleridir: @thm:solution-structure gereğince $v + \ker T$, $T(x) = T(v)$ olan bütün $x$'lerin kümesidir. Yani teorem, her lifi bir noktaya indirmenin görüntünün bir kopyasını verdiğini söyler. @fig:quo-first-isomorphism içindeki resim bunu $\mathbb{R}^2$'den $\mathbb{R}$'ye giden $T(x, y) = x + y$ için gösteriyor.

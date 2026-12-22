@@ -1,7 +1,7 @@
 ---
 title: Tutte-Berge formülü
 source: content/D3-graph-theory/02-general-matchings/03-gmat-tutte-berge.md
-source_hash: "90aaa4b4"
+source_hash: "a7d95bd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Formül
 
-::: theorem thm:gmat-tutte-berge (Tutte-Berge formülü)
+::: theorem thm:gmat-tutte-berge (Tutte-Berge formülü) {lean="none: Mathlib has Tutte's theorem only for perfect matchings; the form with the deficiency is a long proof"}
 $n$ köşeli her $G$ çizgesi için,
 $$ \nu(G) = \frac{n - \operatorname{def}(G)}{2} = \min_{S \subseteq V(G)} \frac{n + \lvert S \rvert - \operatorname{odd}(G - S)}{2} . $$ {#eq:gmat-tutte-berge}
 :::
@@ -36,7 +36,7 @@ Bir çizgenin birçok engeli olabilir. $G$'nin mükemmel eşlemesi varsa boş k�
 İçi boş gösterilen $S = \{s_1, s_2, s_3\}$ kümesi bir engeldir. $G - S$ çizgesinin tek bileşenleri $u_1$, $u_2$, $u_3$, $abc$ ve $def$, çift bileşeni $gh$'dir. Bu yüzden $\operatorname{def}(G) = 5 - 3 = 2$ ve $\nu(G) = (14 - 2)/2 = 6$ olur.
 :::
 
-::: corollary cor:gmat-barrier-maximum (Engeller ve en büyük eşlemeler)
+::: corollary cor:gmat-barrier-maximum (Engeller ve en büyük eşlemeler) {lean="none: rests on the Tutte-Berge formula"}
 1. $M$, $G$'nin bir eşlemesi ve $S$, $2\lvert M \rvert = n - \operatorname{odd}(G - S) + \lvert S \rvert$ koşulunu sağlayan bir köşe kümesi olsun. O zaman $M$ bir en büyük eşlemedir ve $S$ bir engeldir.
 2. $S$ bir engel ve $M$ bir en büyük eşleme olsun. O zaman $M$, $S$'nin her köşesini $G - S$'nin tek bileşenlerinden birinin bir köşesiyle eşler ve $S$'nin farklı köşeleri için farklı bileşenler kullanılır. $G - S$'nin tek sayıda köşesi olan her $K$ bileşeninde, $K$'nin bir köşesiyle eşlenmemiş tam olarak bir köşe vardır. $G - S$'nin her çift bileşeni, kendi içindeki $M$ ayrıtlarıyla örtülür.
 :::

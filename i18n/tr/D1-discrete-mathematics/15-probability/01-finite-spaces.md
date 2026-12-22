@@ -1,7 +1,7 @@
 ---
 title: Sonlu olasılık uzayları
 source: content/D1-discrete-mathematics/15-probability/01-finite-spaces.md
-source_hash: "b0966f63"
+source_hash: "69d09954"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \sum_{\omega \in \Omega} p(\omega) = 1 . $$
 $\Omega$'nın elemanlarına sonuç, $\Omega$'ya örnek uzay, $p(\omega)$ sayısına da $\omega$ sonucunun ağırlığı denir.
 :::
 
+::: lean def:finite-probability-space
+:::
+
 ::: definition def:event (Olay)
 Bir $A \subseteq \Omega$ alt kümesine **olay** (event) denir. Bir olayın olasılığı, sonuçlarının ağırlıklarının toplamıdır:
 
 $$ \mathbb{P}(A) = \sum_{\omega \in A} p(\omega) . $$
+:::
+
+::: lean def:event
 :::
 
 Deneyin sonucu $A$ içinde olduğunda $A$ olayı gerçekleşir. @fig:sample-space-dice içindeki resimde “toplam 7'dir” olayı, altı sonuçtan oluşan $\{(1, 6), (2, 5), \dots, (6, 1)\}$ kümesidir; bu yüzden olasılığı $6/36 = 1/6$'dır. Tek bir $\omega$ sonucu, $\mathbb{P}(\{\omega\}) = p(\omega)$ olan $\{\omega\}$ olayını verir.

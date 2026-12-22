@@ -1,7 +1,7 @@
 ---
 title: Bir operatörde değerlendirme
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/02-minp-evaluation.md
-source_hash: "5ae123ad"
+source_hash: "db1a361f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bundan sonra $V$, $F$ üzerinde sonlu boyutu $n \geq 1$ olan bir vektör uzayıd
 $p(x) = a_0 + a_1 x + \dots + a_m x^m$, $F$ üzerinde bir polinom olsun. $T$ operatörü için şu operatöre
 $$ p(T) = a_0 I + a_1 T + a_2 T^2 + \dots + a_m T^m $$
 $p$ ile verilen **operatörün polinomu** (polynomial of the operator) denir. Burada $T^k$, $T$'nin kendisiyle $k$ kez bileşkesidir ve $T^0 = I$. $n \times n$ bir $A$ matrisi için $p(A)$ matrisi aynı biçimde tanımlanır.
+:::
+
+::: lean def:minp-evaluation
 :::
 
 Sabit terim $a_0$ olmaz, $a_0 I$ olur. Bölümün başındaki $A$ matrisi ve $p(x) = x^2 - 5x - 2$ için $p(A) = A^2 - 5A - 2I = 0$ olur. $[T]$, $T$'nin bir tabandaki matrisi ise $p(T)$'nin matrisi $p([T])$'dir, çünkü operatörlerin toplamı, skaler katları ve çarpımları, matrislerinde aynı işlemlere karşılık gelir.
@@ -39,6 +42,9 @@ Her $p$ polinomu için $\ker p(T)$ ve $\operatorname{im} p(T)$ alt uzayları, $T
 $ST = TS$ ise $S$, $T$'nin her kuvvetiyle, dolayısıyla $p(T)$ ile değişmelidir. Bölüm 4'teki @prop:inv-commuting-eigenspaces gereğince bir operatör, değişmeli olduğu her operatörün çekirdeğini ve görüntüsünü korur.
 :::
 
+::: lean cor:minp-kernel-invariant
+:::
+
 $E_\lambda = \ker(T - \lambda I)$ özuzayı, $p = x - \lambda$ durumudur. Kitabın bu kesimindeki değişmez alt uzayların çoğu, $T$'nin polinomlarının çekirdekleridir.
 
 ## Özvektörler ve polinomlar
@@ -51,6 +57,9 @@ $Tv = \lambda v$ ise her $p$ polinomu için $p(T)v = p(\lambda) v$ olur.
 
 ::: proof
 Tümevarımla $T^k v = \lambda^k v$ olur: $T^{k+1} v = T(\lambda^k v) = \lambda^k Tv = \lambda^{k+1} v$. Sonra $p(T)v = \sum a_k T^k v = \sum a_k \lambda^k v = p(\lambda) v$ olur.
+:::
+
+::: lean prop:minp-eigen-poly
 :::
 
 Dolayısıyla $T$'nin, özdeğerleri $\lambda_1, \dots, \lambda_n$ olan $v_1, \dots, v_n$ özvektörlerinden oluşan bir tabanı varsa, $p(T)$'nin özvektörleri aynıdır ve özdeğerleri $p(\lambda_1), \dots, p(\lambda_n)$ olur (@fig:minp-functional-calculus). Matris biçiminde, $D$ köşegen olmak üzere $A = SDS^{-1}$ ise

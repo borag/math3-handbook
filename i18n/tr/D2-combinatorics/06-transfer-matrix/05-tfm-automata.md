@@ -1,7 +1,7 @@
 ---
 title: Sonlu otomatlar ve örüntüler
 source: content/D2-combinatorics/06-transfer-matrix/05-tfm-automata.md
-source_hash: "ed114cb0"
+source_hash: "d81b7814"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bir dil, bir sonlu otomatın kabul ettiği kelimelerin kümesi olduğunda **düz
 
 Yan yana iki 1 içermeyen kelimeler düzenli bir dil oluşturur. Bu dilin otomatının durumları, @fig:tfm-state-graph içindeki resimde görülen ve son harfi gösteren 0 ve 1 durumları ile üçüncü bir durumdur. 0 ve 1 kabul durumlarıdır; üçüncü durum kabul durumu değildir, otomat ilk 11 görüldüğünde bu duruma girer ve bir daha çıkmaz. Başlangıç durumu 0'dır, sanki kelime bir 0'dan sonra gelmiş gibi.
 
-::: theorem thm:tfm-automaton-rational (Düzenli dillerin rasyonel üreteç fonksiyonları vardır)
+::: theorem thm:tfm-automaton-rational (Düzenli dillerin rasyonel üreteç fonksiyonları vardır) {lean="none: needs Cramer's rule over power series for the DFA matrix"}
 $L$, $1, \dots, m$ durumlarına sahip bir sonlu otomatın dili olsun. $A$, $a_{st}$ elemanı $\delta(s, a) = t$ koşulunu sağlayan $a$ harflerinin sayısı olan $m \times m$ matris olsun. O zaman şu eşitlik geçerlidir:
 $$ \sum_{n \ge 0} \ell_n x^n = \mathbf{e}^{\mathsf T} (I - xA)^{-1} \mathbf{f} , $$
 Burada $\mathbf{e}$ başlangıç durumunu, $\mathbf{f}$ kabul durumlarını işaretler. Bu yüzden $L$ dilinin üreteç fonksiyonu, paydası $\det(I - xA)$ olan iki polinomun oranıdır.
@@ -100,7 +100,7 @@ burada $w$'nin son $k - i$ harfi ilk $k - i$ harfi ise $c_i = 1$, değilse $c_i 
 
 Yani $w$, sağa $i$ yer kaydırılmış kendi kopyasıyla üst üste geldikleri kısımda uyuşuyorsa $c_i = 1$ olur. Her zaman $c_0 = 1$ olur. 0110 için 3 yer kaydırılmış kopya 0 harfinde üst üste biner, dolayısıyla $c_{0110}(x) = 1 + x^3$ olur. 0101 için 2 yer kaydırılmış kopya 01'de üst üste biner, dolayısıyla $c_{0101}(x) = 1 + x^2$ olur. 0000 için her kaydırma uyar ve $c(x) = 1 + x + x^2 + x^3$ olur.
 
-::: theorem thm:tfm-pattern-avoid (Guibas ve Odlyzko)
+::: theorem thm:tfm-pattern-avoid (Guibas ve Odlyzko) {lean="none: the Guibas-Odlyzko equations, long"}
 $w$, $q$ harfli bir alfabe üzerinde $k$ uzunluğunda bir kelime olsun. $w$'den kaçınan kelimelerin üreteç fonksiyonu şudur:
 $$ f(x) = \frac{c_w(x)}{x^k + (1 - qx) \, c_w(x)} . $$ {#eq:tfm-pattern-avoid}
 :::
@@ -119,7 +119,7 @@ $w = 11$ için korelasyon polinomu $1 + x$'tir ve @eq:tfm-pattern-avoid eşitli�
 
 Hilesiz bir madenî para atın ve tura için 0, yazı için 1 yazın. $T$, $w$ örüntüsünün ilk kez görüldüğü ana kadar yapılan atış sayısı olsun. $n$ uzunluğundaki kelimelerin hepsi eşit olasılıklıdır, bu yüzden $P(T > n) = a_n / 2^n$ olur. Burada $a_n$, $w$'den kaçınan $n$ uzunluğundaki kelimelerin sayısıdır. $T$'nin beklenen değeri $\sum_{n \ge 1} n P(T = n)$ toplamıdır ve $P(T = n)$ terimleri $j = 0, \dots, n - 1$ satırlarına yazılıp satır satır toplanırsa bu, $\sum_{n \ge 0} P(T > n)$ olur.
 
-::: proposition prop:tfm-waiting-time (Bir örüntü için bekleme süresi)
+::: proposition prop:tfm-waiting-time (Bir örüntü için bekleme süresi) {lean="none: needs probability on words; rests on thm:tfm-pattern-avoid"}
 $q$ harfli bir alfabe üzerinde $k$ uzunluğunda bir $w$ örüntüsü verilsin. Harfler rastgele çekildiğinde, $w$'nin ilk kez görülmesine kadar çekilen harflerin beklenen sayısı şudur:
 $$ q^k c_w(1/q) = \sum_{i \,:\, c_i = 1} q^{k - i} . $$ {#eq:tfm-waiting-time}
 :::
@@ -135,7 +135,7 @@ Hilesiz bir madenî para için 0110 örüntüsü ortalama $16 + 2 = 18$ atış, 
 İki oyuncunun her biri uzunluğu 3 olan bir örüntü seçer ve örüntülerden biri görülene kadar bir madenî para atılır. Örüntüsü önce gelen oyuncu kazanır. Penney bu oyunu 1969'da ortaya attı; şaşırtıcı olan, ikinci oyuncunun her zaman kazanma şansı daha yüksek bir örüntü seçebilmesidir. $k$ uzunluğundaki iki $u$ ve $v$ kelimesi için Conway sayısı şudur:
 $$ uv = \sum_{m=1}^{k} 2^{m-1} \, [\text{şu ikisi aynıdır: son } m \text{ harf, kelime } u \text{; ilk } m \text{ harf, kelime } v] . $$
 
-::: corollary cor:tfm-penney (Conway kuralı)
+::: corollary cor:tfm-penney (Conway kuralı) {lean="none: rests on the waiting time"}
 $A$ ve $B$, $k$ uzunluğunda iki farklı örüntü olsun. Hilesiz madenî para atışlarında $B$'nin $A$'dan önce görülmesinin bahis oranı $(AA - AB) : (BB - BA)$'dır.
 :::
 

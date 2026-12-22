@@ -1,7 +1,7 @@
 ---
 title: Pençesiz çizgeler
 source: content/D3-graph-theory/03-factors/04-fctr-claw-free.md
-source_hash: "d8dd91e7"
+source_hash: "698cc1c0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Solda: $K_{1,3}$ pençesi. Sağda: $02$, $24$, $46$ ve $60$ kirişleriyle 8-dön
 
 ## Sumner teoremi
 
-::: theorem thm:fctr-sumner (Sumner, Las Vergnas)
+::: theorem thm:fctr-sumner (Sumner, Las Vergnas) {lean="none: Mathlib has no claw-free graphs; the proof is long"}
 Köşe sayısı çift olan her bağlantılı pençesiz çizgenin bir mükemmel eşlemesi vardır.
 :::
 

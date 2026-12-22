@@ -1,7 +1,7 @@
 ---
 title: Karmaşık spektral teorem
 source: content/A2-advanced-linear-algebra/09-spectral/03-spec-complex.md
-source_hash: "9c48a2fb"
+source_hash: "7db0b48e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ |t_{11}|^2 = \lVert Te_1 \rVert^2 = \lVert T^*e_1 \rVert^2 = |t_{11}|^2 + |t_
 Demek ki $t_{12} = \dots = t_{1n} = 0$. Şimdi $T$'nin 2. sütunu $t_{22}e_2$'dir ve aynı karşılaştırma $e_2$ için $t_{23} = \dots = t_{2n} = 0$ verir. Satır satır devam edin.
 :::
 
+::: lean lem:spec-triangular-normal
+:::
+
 ## Teorem
 
 ::: theorem thm:spec-complex (Karmaşık spektral teorem)
@@ -34,6 +37,9 @@ Matrisler için: $A$ ancak ve ancak $U$ üniter ve $D$ köşegen olmak üzere $A
 
 ::: proof
 Madde 2 ile madde 3 aynı şeyi söyler. Madde 3, @sec:spec-normal başındaki gibi madde 1'i verir: bir ortonormal tabanda $T^*$'nin matrisi eşlenik devrik $\overline{D}$'dir ve $\overline{D}D = D\overline{D}$. Şimdi $T$ normal olsun. Schur teoremi (@thm:spec-schur) gereğince $T$'nin bir ortonormal tabandaki matrisi $A$ üst üçgendir. Bir ortonormal tabanda $T^*$'nin matrisi $A^*$'dır, dolayısıyla $A^*A = AA^*$. @lem:spec-triangular-normal gereğince $A$ köşegendir.
+:::
+
+::: lean thm:spec-complex
 :::
 
 A1 bu teoremin gerçek biçimini ispatladı (@thm:spectral-real): bir gerçek matrisin ancak ve ancak simetrik ise özvektörlerden oluşan gerçek ortonormal bir tabanı vardır. Gerçek simetrik bir matris öz-eşlenik olduğundan özdeğerleri gerçektir. O zaman gerçek özuzaylar tam boyuttadır ve karmaşık teorem gerçek olanı verir.

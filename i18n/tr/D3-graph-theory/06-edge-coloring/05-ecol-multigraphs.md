@@ -1,7 +1,7 @@
 ---
 title: Çoklu çizgeler
 source: content/D3-graph-theory/06-edge-coloring/05-ecol-multigraphs.md
-source_hash: "c6366bd4"
+source_hash: "1f6a5607"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\Delta = 4$ olan Shannon üçgeni. Altı ayrıtın herhangi ikisinin ortak bir 
 
 Genel olarak, en büyük derecesi $\Delta$ olan Shannon üçgeninde üç köşe çifti arasında sırasıyla $\lfloor \Delta/2 \rfloor$, $\lfloor \Delta/2 \rfloor$ ve $\lceil \Delta/2 \rceil$ ayrıt vardır. Derecelerinin hepsi en çok $\Delta$'dır ve ikişer ikişer ortak ucu olan $\lfloor 3\Delta/2 \rfloor$ ayrıtı vardır. C. E. Shannon 1949'da hiçbir çoklu çizgenin bundan fazla renk istemediğini ispatladı [@shannon1949]. Sorusu, bir elektrik şebekesindeki tellerin boyanmasından doğmuştu.
 
-::: theorem thm:ecol-shannon (Shannon teoremi)
+::: theorem thm:ecol-shannon (Shannon teoremi) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 İlmeği olmayan her $G$ çoklu çizgesi için $\chi'(G) \le \lfloor 3\Delta(G)/2 \rfloor$ olur.
 :::
 
@@ -40,7 +40,7 @@ Bu, $2k \le 3\Delta - 2$ verir. Ama $k = \lfloor 3\Delta/2 \rfloor \ge (3\Delta 
 
 Bir çoklu çizgenin [katlılık]{.idx} değeri $\mu(G)$, iki köşeyi birleştiren en çok ayrıt sayısıdır. Vizing, 1964 tarihli aynı makalede ikinci bir sınır ispatladı [@vizing1964]. İspatı, paralel ayrıtlara dikkat ederek @sec:ecol-vizing içindeki gibi yelpazeler kullanır.
 
-::: theorem thm:ecol-vizing-multigraph (Çoklu çizgeler için Vizing teoremi)
+::: theorem thm:ecol-vizing-multigraph (Çoklu çizgeler için Vizing teoremi) {lean="none: Mathlib has no edge colorings of multigraphs; the proof is long"}
 İlmeği olmayan her $G$ çoklu çizgesi için $\chi'(G) \le \Delta(G) + \mu(G)$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/exercises.md
-source_hash: "bb410466"
+source_hash: "1d6e1120"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $A = \begin{bmatrix} 1 & 1 & 0 & 0 \\ -1 & 3 & 0 & 0 \\ 0 & 0 & 2 & 0 \\ 1 & 0 &
 
 ::: exercise exr:minp-lean {level=2 lean=true}
 Mathlib ile Lean'de, değişmeli bir halka üzerindeki kare $M$ matrisi için Cayley-Hamilton teoremi `Matrix.aeval_self_charpoly M` ile verilir ve `aeval M M.charpoly = 0` der. Bunu kullanarak $\mathbb{Q}$ üzerindeki $2 \times 2$ türünden her $A$ matrisinin $A^2 - (\operatorname{tr} A) A + (\det A) I = 0$ eşitliğini sağladığını gösterin. `Matrix.charpoly_fin_two` lemması, $2 \times 2$ bir matrisin karakteristik polinomunu verir.
+:::
+
+::: lean exr:minp-lean
 :::
 
 ::: exercise exr:minp-derivative {level=2}

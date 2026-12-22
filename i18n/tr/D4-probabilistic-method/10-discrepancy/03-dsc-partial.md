@@ -1,7 +1,7 @@
 ---
 title: "Kısmi boyama lemması"
 source: content/D4-probabilistic-method/10-discrepancy/03-dsc-partial.md
-source_hash: "b6976086"
+source_hash: "7cceb562"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Boyamaların çoğunun toplamları küçüktür, dolayısıyla birkaç kutu boya
 
 Sıradaki sınır, çok boyama içeren bir kutuyu, koordinatlarının değerlerine verilen ağırlıklardan bulur.
 
-::: proposition prop:dsc-box-count (Çok boyama içeren bir kutu)
+::: proposition prop:dsc-box-count (Çok boyama içeren bir kutu) {lean="none: an entropy argument with pigeonhole over boxes; the proof is long"}
 $n \ge 1$, $m \ge 1$ ve $c > 0$ olsun. $\chi$, $[n]$'nin düzgün dağılımlı rastgele bir boyaması ve $B_1, \dots, B_m$, $\chi$'ye bağlı tam sayılar olsun. Her $i$ için $w_i \colon \mathbb{Z} \to [0, 1]$, $\sum_{k \in \mathbb{Z}} w_i(k) \le 1$ ve her $\chi$ için $w_i(B_i) > 0$ olan bir fonksiyon olsun.
 $$ \sum_{i=1}^{m} \mathbb{E} \left[ \log_2 \frac{1}{w_i(B_i)} \right] \le \frac{c n}{2} , $$ {#eq:dsc-box-condition}
 ise en az $2^{(1 - c) n - 1}$ boyama için $B = b$ olacak biçimde bir $b \in \mathbb{Z}^m$ vardır.
@@ -75,7 +75,7 @@ $0 < \alpha \le 1/2$ ve $n = 10$, $40$, $160$ için $f_n(\alpha) = \frac{1}{n} \
 
 $\chi(S_i)$ toplamının standart sapması $\sqrt{\lvert S_i \rvert} \le \sqrt{n}$'dir. Bu yüzden $\Delta = \lambda \sqrt{n}$ ile, genişliği $2 \Delta$ olan kutular alırız. $\lambda$ büyük olduğunda Hoeffding eşitsizliği $B_i \ne 0$ olmasını seyrek kılar.
 
-::: lemma lem:dsc-partial-general (Kısmi boyama lemması)
+::: lemma lem:dsc-partial-general (Kısmi boyama lemması) {lean="none: rests on prop:dsc-box-count"}
 $n \ge 1$ ve $m \ge 1$ olsun, $\mathcal{S}$, $n$ noktalı bir $X$ kümesi üzerinde $m$ kümeden oluşan bir sistem olsun ve $\lambda \ge 2$ şunu sağlasın:
 $$ m \, e^{-\lambda^2/2} \left( \frac{\lambda^2}{\ln 2} + 6 \right) \le \frac{n}{5} . $$ {#eq:dsc-partial-condition}
 O zaman $X$'in, en az $n/10$ noktası boyalı olan ve her $i$ için $\lvert y(S_i) \rvert < \lambda \sqrt{n}$ eşitsizliğini sağlayan bir $y$ kısmi boyaması vardır.
@@ -101,7 +101,7 @@ $\chi_1$ bu kutudaki bir boyama olsun. $n \ge 8$ için $0.6 n - 1 > 0.469 n$'dir
 
 @eq:dsc-partial-condition koşulu, $m e^{-\lambda^2/2}$'nin $n$'nin küçük bir katı olmasını ister. Demek ki $m$, $n$'den çok daha büyük olduğunda $\lambda$ sayısı $\sqrt{\ln(m/n)}$ mertebesinde olmalıdır. $m \ge n$ için elverişli bir seçim sıradaki teoremi verir.
 
-::: theorem thm:dsc-partial-coloring (Kısmi boyamalar)
+::: theorem thm:dsc-partial-coloring (Kısmi boyamalar) {lean="none: rests on lem:dsc-partial-general"}
 $m \ge n \ge 1$ olsun ve $\mathcal{S}$, $n$ noktalı bir $X$ kümesi üzerinde $m$ kümeden oluşan bir sistem olsun. O zaman $X$'in, en az $n/10$ noktası boyalı olan ve şunu sağlayan bir $y$ kısmi boyaması vardır:
 $$ \lvert y(S_i) \rvert < 4 \sqrt{n \ln(2m/n)} \quad \text{şu değerlerin her biri için: } i . $$ {#eq:dsc-partial-bound}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Burnside lemması
 source: content/D2-combinatorics/10-polya/02-pol-burnside.md
-source_hash: "fc630490"
+source_hash: "ead0b44b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Yerlerin bir boyaması $n$ uzunluğunda bir kelimedir, bu yüzden bir kolye, D1 
 6 boncuklu bir kolyenin yerlerinin 6 çevirmesi. Her altıgende oklar $i$'yi $i + r$'ye bağlar ve $\rho^r$'nin her devrinin kendi rengi vardır. Her altıgenin altında devirlerin sayısı $\gcd(r, 6)$ ve $\rho^r$'nin sabitlediği ikili kelimelerin sayısı $2^{\gcd(r, 6)}$ yazılıdır. $64, 2, 4, 8, 4, 2$ sayılarının ortalaması $84/6 = 14$'tür.
 :::
 
-::: theorem thm:pol-necklaces (Kolyelerin sayılması)
+::: theorem thm:pol-necklaces (Kolyelerin sayılması) {lean="none: needs the count `k^gcd(r,n)` of colourings fixed by a rotation, which needs the cycles of rotations of `ZMod n`"}
 $n$ boncuklu ve $k$ renkli kolyelerin sayısı şudur:
 $$ N_k(n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, k^{n/d} . $$ {#eq:pol-necklaces}
 :::
@@ -103,7 +103,7 @@ Her bilezik ya tek bir kolyedir ya da birbirinin ayna görüntüsü olan iki kol
 $001011$ ve $001101$ kelimeleri farklı kolyelerdedir: hiçbir çevirme birini ötekine götürmez. Bir yansıma götürür, bu yüzden bunlar tek bir bileziktir. Sağdaki çember, soldakinin kesikli doğruya göre ayna görüntüsüdür ve her kelime, renkli işaretli boncuktan başlayarak saat yönünde okunur.
 :::
 
-::: theorem thm:pol-bracelets (Bileziklerin sayılması)
+::: theorem thm:pol-bracelets (Bileziklerin sayılması) {lean="none: rests on necklaces and the reflections"}
 $n$ boncuklu ve $k$ renkli bileziklerin sayısı şudur:
 $$ \frac{1}{2} N_k(n) + \begin{cases} \tfrac{1}{2} k^{(n+1)/2} & n \text{ tek} , \\ \tfrac{1}{4} \bigl( k^{n/2} + k^{n/2 + 1} \bigr) & n \text{ çift} . \end{cases} $$ {#eq:pol-bracelets}
 :::

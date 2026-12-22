@@ -1,7 +1,7 @@
 ---
 title: Koordinatsız rank
 source: content/A2-advanced-linear-algebra/03-duality/06-dual-rank.md
-source_hash: "906ff12a"
+source_hash: "eff90837"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Görüntü için: $\psi$, $W^{*}$ içinde ve $v$, $\ker T$ içinde ise $T'(\psi)
 
 ::: corollary cor:dual-row-rank (Satır rankı sütun rankına eşittir)
 Bir cisim üzerindeki her matris için satır uzayı ile sütun uzayının boyutları aynıdır.
+:::
+
+::: lean cor:dual-row-rank
 :::
 
 İspat basamak biçimi ve pivot kullanmaz. Bir alt uzayın ve sıfırlayanının boyutlarının birbirini tamamladığını ve $T'$'nin tam olarak $T$'nin görüntüsü üzerinde sıfır olan fonksiyonelleri sıfırladığını kullanır. Geri kalanı rank-sıfırlık teoremidir.

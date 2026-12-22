@@ -1,7 +1,7 @@
 ---
 title: "Doğruluk: değişmezler ve varyantlar"
 source: content/D12-algorithms/01-ram-amortized/02-amz-invariants.md
-source_hash: "82388262"
+source_hash: "8c6d7cd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Geçiş sayısı üzerinden tümevarımla, değişmez her geçişten sonra doğr
 Algoritmanın değişkenlerinin, değerleri $\mathbb{N}$ içinde olan ve döngüden her geçişin değerini küçülttüğü bir $V$ fonksiyonuna döngünün bir **döngü varyantı** (loop variant) denir.
 :::
 
+::: lean def:amz-variant
+:::
+
 $V$'nin ilk geçişten önceki değeri $V_0$ ise, $k$ geçişten sonra değeri en çok $V_0 - k$ olur. $V \geq 0$ olduğundan döngü en çok $V_0$ geçiş yapar. Bir doğal sayı sonsuza kadar azalamaz ve bütün argüman budur. Bir varyant çoğu zaman maliyet için de bir sınır verir. $V$'nin değeri her geçişte yarısına ya da daha azına inerse, döngü $V \geq 1$ iken en çok $\lfloor \log_2 V_0 \rfloor + 1$ geçiş yapar.
 
 Öklid algoritması (@alg:euclid), $b \neq 0$ iken $(a, b)$ ikilisini $(b, a \bmod b)$ ile değiştirir. Değişmezi, $(a_0, b_0)$ girdisi için $\gcd(a, b) = \gcd(a_0, b_0)$ eşitliğidir ve F1 bunu @thm:euclid-algorithm ile ispatlamıştı. Varyantı $b$'dir.
@@ -36,6 +39,9 @@ $a, b \in \mathbb{N}$ olsun. @alg:euclid içinde ikinci sayı $b$ bir döngü va
 
 ::: proof
 Bir geçiş $b$'yi $a \bmod b$ ile değiştirir ve $b \geq 1$ iken $a \bmod b < b$'dir. Yani $b$ bir varyanttır. Şimdi $r = a \bmod b \geq 1$ olmak üzere $(a, b)$'den $(b, r)$'ye, oradan $(r, b \bmod r)$'ye giden iki geçişe bakın. $b \geq r \geq 1$ olduğundan @prop:div-euclid-halving, $b \bmod r < b/2$ verir. Dolayısıyla döngü durmamışsa, $2k$ geçişten sonra ikinci sayı $b/2^k$'den küçüktür. $k = \lfloor \log_2 b \rfloor + 1$ alın. O zaman $b < 2^k$ olur, yani ikinci sayı 1'den küçüktür, dolayısıyla 0'dır. Döngü en çok $2k$ geçişten sonra durmuştur.
+:::
+
+::: lean prop:amz-euclid-variant
 :::
 
 $(89, 55)$ için döngü 9 geçiş yapar ve sınır $2 \cdot 5 + 2 = 12$'dir. @sec:amz-lean bu geçişleri Lean ile sayar.

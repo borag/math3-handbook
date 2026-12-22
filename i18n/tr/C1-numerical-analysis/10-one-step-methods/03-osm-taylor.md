@@ -1,7 +1,7 @@
 ---
 title: Taylor yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "af3d18a0"
+source_hash: "f95a1ae3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ O zaman tümevarım ve zincir kuralıyla $y^{(k + 1)}(t) = f^{[k]}(t, y(t))$ olu
 ::: definition def:osm-taylor (Taylor yöntemi)
 $p$. mertebeden **Taylor yöntemi** (Taylor method), artım fonksiyonu ve adımı şöyle olan tek adımlı yöntemdir:
 $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qquad y_{n + 1} = y_n + h f(t_n, y_n) + \frac{h^{2}}{2} f^{[1]}(t_n, y_n) + \dots + \frac{h^{p}}{p!} f^{[p - 1]}(t_n, y_n) . $$ {#eq:osm-taylor}
+:::
+
+::: lean def:osm-taylor
 :::
 
 ::: proposition prop:osm-taylor-order (Taylor yöntemlerinin mertebesi)

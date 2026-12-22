@@ -1,7 +1,7 @@
 ---
 title: Toplama ilkesi
 source: content/D1-discrete-mathematics/01-counting/02-sum-rule.md
-source_hash: "438f12b4"
+source_hash: "76e10ac4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $A$ sonlu bir küme ve $B \subseteq A$ olsun. O zaman $\lvert A \setminus B \rve
 
 ::: proof
 $B$ ve $A \setminus B$ kümeleri ayrıktır ve birleşimleri $A$'dır. @thm:sum-rule gereğince $\lvert A \rvert = \lvert B \rvert + \lvert A \setminus B \rvert$ olur.
+:::
+
+::: lean cor:cnt-complement
 :::
 
 İstediğiniz nesneler çok, diğerleri az olduğunda tümleyen işe yarar. $[100]$ içindeki tam sayılardan 5'in katları $5, 10, \dots, 100$ olup 20 sayıdır, dolayısıyla $[100]$ içindeki $100 - 20 = 80$ tam sayı 5'in katı değildir. Bir sonraki kısım, verilen bir basamağı içeren sayılar için tümleyeni kullanır.

@@ -1,7 +1,7 @@
 ---
 title: Cayley formülü yeniden
 source: content/D2-combinatorics/12-lagrange-inversion/04-lgi-cayley.md
-source_hash: "851155bc"
+source_hash: "1acc5078"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1, $[n]$ üzerinde $n^{n-2}$ ağaç olduğunu Prüfer kodu adlı bir eşlemeyle
 
 Köşe kümesi $[n]$ olan ve bir köşesi kök olarak işaretlenmiş bir ağaca $[n]$ üzerinde bir **köklü etiketli ağaç** (rooted labelled tree) denir. @thm:lbl-tree-equation gereğince bunların $T(x) = \sum_n t_n x^n/n!$ üstel üreteç fonksiyonu $T = x \, e^T$ denklemini sağlar, yani $\phi(w) = e^w$ olur. Bölüm 8'deki denklemin ispatı yalnızca küme yapısını kullandı.
 
-::: theorem thm:lgi-rooted-labelled (Köklü etiketli ağaçlar)
+::: theorem thm:lgi-rooted-labelled (Köklü etiketli ağaçlar) {lean="none: rests on Lagrange inversion"}
 $n \ge 1$ için $[n]$ üzerinde $n^{n-1}$ köklü etiketli ağaç vardır.
 :::
 
@@ -21,7 +21,7 @@ $\phi(w) = e^w$ ile @thm:lgi-lagrange-inversion gereğince şu bulunur:
 $$ \frac{t_n}{n!} = [x^n] \, T = \frac{1}{n} [w^{n-1}] \, e^{nw} = \frac{1}{n} \cdot \frac{n^{n-1}}{(n - 1)!} = \frac{n^{n-1}}{n!} . $$
 :::
 
-::: theorem thm:lgi-cayley (Cayley formülü)
+::: theorem thm:lgi-cayley (Cayley formülü) {lean="none: Mathlib has no Cayley formula; rests on the rooted count"}
 $n \ge 1$ için $[n]$ üzerinde $n^{n-2}$ ağaç vardır.
 :::
 
@@ -31,7 +31,7 @@ $[n]$ üzerindeki her ağacın kök için $n$ seçeneği vardır ve her seçim f
 
 $[n]$ üzerinde köklü bir orman, köşe kümeleri $[n]$ kümesinin bir bölüntüsünü oluşturan köklü etiketli ağaçlardan oluşan bir kümedir. Kökleri, ağaçlarının kökleridir.
 
-::: theorem thm:lgi-forests (Verilen köklere sahip ormanlar)
+::: theorem thm:lgi-forests (Verilen köklere sahip ormanlar) {lean="none: rests on Lagrange inversion"}
 $1 \le k \le n$ olsun. $[n]$ üzerinde $k$ ağaçlı köklü ormanların sayısı $\binom{n}{k} \, k \, n^{n-k-1}$ olur. Kökleri $1, 2, \dots, k$ olan, $[n]$ üzerindeki köklü ormanların sayısı $k \, n^{n-k-1}$ olur.
 :::
 
@@ -51,7 +51,7 @@ Kökleri 1 ve 2 olan, $\{1, 2, 3, 4\}$ üzerindeki $2 \cdot 4^{1} = 8$ köklü o
 
 Bir ağaçta bir köşenin derecesi, onun bütün komşularını sayar. $[n]$ üzerindeki bir ağacın $n - 1$ ayrıtı vardır, bu yüzden $d_1, \dots, d_n$ derecelerinin toplamı $2n - 2$ olur ve $n \ge 2$ için her $d_i \ge 1$ olur.
 
-::: theorem thm:lgi-labelled-degrees (Verilen derecelere sahip ağaçlar)
+::: theorem thm:lgi-labelled-degrees (Verilen derecelere sahip ağaçlar) {lean="none: needs Prüfer codes, long"}
 $n \ge 2$ olsun ve $d_1, \dots, d_n \ge 1$, toplamı $2n - 2$ olan tam sayılar olsun. Her $i$ için $i$ köşesinin derecesinin $d_i$ olduğu, $[n]$ üzerindeki ağaçların sayısı şudur:
 $$ \frac{(n - 2)!}{(d_1 - 1)! \, (d_2 - 1)! \cdots (d_n - 1)!} = \binom{n - 2}{d_1 - 1, \dots, d_n - 1} . $$ {#eq:lgi-labelled-degrees}
 :::

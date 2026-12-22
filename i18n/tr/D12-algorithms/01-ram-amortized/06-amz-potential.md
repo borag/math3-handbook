@@ -1,7 +1,7 @@
 ---
 title: Potansiyel yöntemi
 source: content/D12-algorithms/01-ram-amortized/06-amz-potential.md
-source_hash: "d77a99fe"
+source_hash: "a8a0a073"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir veri yapısının durumlarından gerçek sayılara giden ve $\Phi(D_0) = 0$ 
 $$ \hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1}) . $$
 :::
 
+::: lean def:amz-potential
+:::
+
 Potansiyeli artıran bir işlem maliyetinden fazlasını öder ve artış bir birikimdir. Potansiyeli azaltan bir işlemin maliyetinin bir kısmı bu düşüşle ödenir. Aşağıdaki teorem, bu amortize maliyetlerin @def:amz-amortized-cost anlamında amortize maliyet olduğunu söyler.
 
 ::: theorem thm:amz-potential-method (Potansiyel yöntemi)
@@ -24,6 +27,9 @@ $$ \sum_{i=1}^{m} c_i = \sum_{i=1}^{m} \hat{c}_i - \Phi(D_m) \le \sum_{i=1}^{m} 
 
 ::: proof
 $i = 1, \dots, m$ için $c_i = \hat{c}_i - \Phi(D_i) + \Phi(D_{i-1})$ eşitliklerini toplayın. Potansiyeller birbirini götürür ve $c_i$'lerin toplamı $\sum \hat{c}_i - \Phi(D_m) + \Phi(D_0)$ olur. Şimdi $\Phi(D_0) = 0$ ve $\Phi(D_m) \geq 0$ koşullarını kullanın.
+:::
+
+::: lean thm:amz-potential-method
 :::
 
 Dolayısıyla yöntemin işi $\Phi$'yi seçmektir. İyi bir potansiyel, yapı pahalı bir işleme yakınken büyüktür ve pahalı işlem onu azaltır.
@@ -57,6 +63,9 @@ $n$ ve $c$, işlemden önceki değerler olsun. Tek bir olgu kullanırız: $f$ en
 4. Yarıya indiren silme. Silmeden sonraki öğe sayısına $n' = n - 1$ deyin. O zaman $4n' < c$ ve maliyet $1 + n'$ olur. $c = 1$ ise $n' = 0$ olur, $\Phi$ 1'den 0'a düşer ve $\hat{c} = 0$. Aksi hâlde $c$, 2'nin $c \geq 2$ olan bir kuvvetidir ve $c \geq 2n' + 2$. Önce $\Phi = c/2 - n' - 1$'dir. Sonra kapasite $c/2 > 4n'/2$ olur, bu yüzden $\Phi = c/4 - n'$. O zaman $\hat{c} = 1 + n' + c/4 - n' - c/2 + n' + 1 = 2 + n' - c/4 < 2$, çünkü $4n' < c$.
 
 $3m$ sınırı @thm:amz-potential-method ile çıkar.
+:::
+
+::: lean prop:amz-shrinking-array
 :::
 
 @fig:amz-potential, 9 ekleme, 7 silme ve 7 eklemeden oluşan bir çalıştırmayı gösteriyor. Potansiyel her kopyalamadan önce yükselir, kopyalamada düşer ve amortize maliyetler hiçbir zaman 3'ü aşmaz. Silme işlemi Go'da şöyledir:

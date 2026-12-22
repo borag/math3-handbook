@@ -1,7 +1,7 @@
 ---
 title: Maliyet nasıl ölçülür
 source: content/D1-discrete-mathematics/16-asymptotics/01-measuring-cost.md
-source_hash: "1a2f8530"
+source_hash: "e0f0edcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Maliyet girdiye bağlıdır. Büyük girdiler daha pahalıdır; bu yüzden maliy
 ::: definition def:running-time (Çalışma süresi)
 $A$ bir algoritma olsun ve $A$'nın her girdisinin bir doğal sayı olan bir büyüklüğü olsun. $A$'nın **çalışma süresi** (running time), şu eşitliği sağlayan $T_A$ fonksiyonudur:
 $$ T_A(n) = \max \{ \text{adım sayısı: } A \text{ algoritması, girdi } x : x \text{ girdisinin büyüklüğü } n \} . $$
+:::
+
+::: lean def:running-time
 :::
 
 Bu, en kötü durumdaki çalışma süresidir. En kötü durum bir güvencedir: büyüklüğü $n$ olan hiçbir girdinin maliyeti daha fazla değildir. En iyi durumdaki maliyet, maksimum yerine minimumu kullanır ve nadiren işe yarar. Ortalama durumdaki maliyet, büyüklüğü $n$ olan girdiler üzerinde bir olasılık ister ve Bölüm 15'teki gibi adım sayısının beklenen değeridir. Kısım 4, eklemeli sıralama için böyle bir ortalama hesaplar.
@@ -47,6 +50,9 @@ Girdi: $a_0 \le a_1 \le \dots \le a_{n-1}$ sayıları ve bir $x$ sayısı.
 6. “bulunamadı” döndürün
 :::
 
+::: lean alg:binary-search
+:::
+
 $\mathit{lo} \le i < \mathit{hi}$ koşulunu sağlayan $i$ konumları, aranmaya kalan aralığı oluşturur. @fig:binary-search, 16 sayılık bir listede bir arama gösteriyor. `examples/D1/binsearch` içindeki `Search` fonksiyonu aynı adımları yapar ve turları sayar:
 
 ```go file=examples/D1/binsearch/binsearch.go region=search
@@ -73,6 +79,9 @@ Sıralı 16 sayılık bir listede $x = 37$ için ikili arama. Her satır, aranma
 
 ::: definition def:loop-invariant (Döngü değişmezi)
 Bir döngünün **döngü değişmezi** (loop invariant), algoritmanın değişkenleri hakkında, şu iki özelliği olan bir önermedir. Döngü başlarken doğrudur. Döngüden bir geçişten önce doğruysa, geçişten sonra da doğrudur.
+:::
+
+::: lean def:loop-invariant
 :::
 
 Geçiş sayısı üzerinde tümevarımla, bir döngü değişmezi her geçişten sonra doğrudur; bu yüzden döngü durduğunda da doğrudur. Bir döngünün doğru olduğunu ispatlamak için, döngüyü durduran koşulla birlikte istediğimiz sonucu veren bir değişmez seçeriz.

@@ -1,7 +1,7 @@
 ---
 title: İkinci dual
 source: content/A2-advanced-linear-algebra/03-duality/03-dual-double-dual.md
-source_hash: "23f4e523"
+source_hash: "901936aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ E \colon V \to V^{**}, \qquad E(v) = \operatorname{ev}_v $$
 dönüşümüne $V$'nin değerlendirme dönüşümü denir.
 :::
 
+::: lean def:dual-evaluation-map
+:::
+
 $V^{*}$ işlemleri $(\varphi + \psi)(v) = \varphi(v) + \psi(v)$ ve $(c\varphi)(v) = c\,\varphi(v)$ ile tanımlandığından her $\operatorname{ev}_v$, $\varphi$'ye göre doğrusaldır. Yani $\operatorname{ev}_v$, $V^{**}$ içindedir. Her $\varphi$ doğrusal olduğundan $E$ dönüşümü $v$'ye göre doğrusaldır: $\operatorname{ev}_{u + v}(\varphi) = \varphi(u) + \varphi(v)$ ve katlar için de aynısı geçerlidir.
 
 ::: proposition prop:dual-evaluation-injective (Değerlendirme dönüşümü birebirdir)
@@ -26,6 +29,9 @@ Boyutu ne olursa olsun her $V$ vektör uzayı için $E \colon V \to V^{**}$ değ
 
 ::: proof
 İki ifade aynı şeyi söyler, çünkü $E(v) = 0$, bütün $\varphi$ için $\varphi(v) = 0$ demektir. $v \neq 0$ olsun. $\{v\}$ kümesi bağımsızdır, bu yüzden @thm:fld-basis-exists gereğince $V$'nin bir tabanının parçasıdır. @thm:fld-free-on-basis gereğince, $v$ üzerinde değeri 1 ve tabanın diğer vektörleri üzerinde değeri 0 olan bir fonksiyonel vardır.
+:::
+
+::: lean prop:dual-evaluation-injective
 :::
 
 Sonsuz boyutta ispat, bir tabanın varlığı yoluyla Zorn lemmasını kullanır. $V = F[x]$ için seçim gerekmez: sıfırdan farklı bir polinomun sıfırdan farklı bir katsayısı vardır ve onu okuyan fonksiyonel işi görür.
@@ -67,6 +73,9 @@ $V$ sonsuz boyutluysa $E \colon V \to V^{**}$ değerlendirme dönüşümü örte
 $(b_i)_{i \in I}$, $V$'nin bir tabanı olsun, $I$ sonsuz olsun ve $\varphi_i$ koordinat fonksiyonelleri olsun. $\sigma$, bütün koordinatların toplamı olsun: $\sigma(v) = \sum_i \varphi_i(v)$. Her $v$'nin yalnızca sonlu sayıda sıfırdan farklı koordinatı vardır, bu yüzden toplam sonludur ve $\sigma$ bir fonksiyoneldir. $\sigma$, $\varphi_i$'lerin gerdiği $U$ içinde değildir. $\varphi_i$'lerin sonlu bir doğrusal bileşimi, sonlu bir kümenin dışındaki her $b_j$ üzerinde 0'dır, oysa $\sigma(b_j) = 1$.
 
 Böylece $(\varphi_i)_{i \in I}$ ailesi $\sigma$ ile birlikte $V^{*}$ içinde bağımsızdır. Onu $V^{*}$'nin bir tabanına genişletin (@thm:fld-basis-exists). @thm:fld-free-on-basis gereğince, bütün $i$ için $\theta(\varphi_i) = 0$ ve $\theta(\sigma) = 1$ olan bir $\theta \in V^{**}$ vardır. $\theta = \operatorname{ev}_v$ olduğunu varsayın. O zaman bütün $i$ için $\varphi_i(v) = 0$ olur, yani $v$'nin bütün koordinatları 0'dır ve $v = 0$ bulunur. Ama $\operatorname{ev}_0(\sigma) = 0 \neq 1$. Demek ki $\theta$, $E$'nin görüntüsünde değildir.
+:::
+
+::: lean prop:dual-double-dual-infinite
 :::
 
 $V = F[x]$ için $\sigma$ fonksiyoneli, @ex:dual-polys-not-basis içindeki $\operatorname{ev}_1$'dir. İspattaki $V^{**}$ elemanı $\theta$ açıkça yazılamaz: Zorn lemmasından gelir. Bu, saf cebirde sonsuz boyutlu uzayların dual uzaylarının tipik bir özelliğidir. Analiz daha küçük bir dual kullanır: normlu bir uzayın sürekli fonksiyonelleri. Analizin birçok uzayında bu dualin ikinci duali yine uzayın kendisidir, ama bu başka bir dual hakkında başka bir teoremdir.

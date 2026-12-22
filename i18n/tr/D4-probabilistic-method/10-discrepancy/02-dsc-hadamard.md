@@ -1,7 +1,7 @@
 ---
 title: "Alt sınırlar"
 source: content/D4-probabilistic-method/10-discrepancy/02-dsc-hadamard.md
-source_hash: "106703aa"
+source_hash: "416d9c89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sylvester matrisleri $H_1 = (1)$ ve 2'nin kuvveti olan her $k$ mertebesi için
 $$ H_{2k} = \begin{pmatrix} H_k & H_k \\ H_k & -H_k \end{pmatrix} . $$
 $H_{2k}^{\mathsf T} H_{2k}$ çarpımının köşegendeki blokları $2 H_k^{\mathsf T} H_k = 2k I$, köşegen dışındaki blokları $H_k^{\mathsf T} H_k - H_k^{\mathsf T} H_k = 0$'dır. Dolayısıyla $H_{2k}$ bir Hadamard matrisidir ve ilk sütunu yalnızca birlerden oluşur. $n \ge 2$ için bir Hadamard matrisinin ilk iki sütunu tam olarak $n/2$ yerde aynıdır, dolayısıyla $n$ çift sayıdır. $n \ge 3$ için, ilk üç sütunun aynı olduğu satırların sayımı, 4'ün $n$'yi böldüğünü gösterir. Hadamard sanısı, 4'ün her katı için bir Hadamard matrisi bulunduğunu söyler ve henüz çözülmemiştir.
 
-::: theorem thm:dsc-hadamard-lower (Hadamard kümeleri)
+::: theorem thm:dsc-hadamard-lower (Hadamard kümeleri) {lean="none: a linear algebra argument with the Hadamard matrix; the proof is long"}
 $H$, ilk sütunu yalnızca birlerden oluşan, $n$ mertebeli bir Hadamard matrisi olsun ve $i = 1, \dots, n$ için $S_i = \{j : H_{ij} = 1\}$ olsun. O zaman $[n]$ üzerindeki $\mathcal{S} = (S_1, \dots, S_n)$ sistemi için $\operatorname{disc}(\mathcal{S}) \ge \sqrt{n}/2$'dir.
 :::
 
@@ -48,7 +48,7 @@ $H_{16}$ Sylvester matrisi; $H_{ij} = 1$ olan hücreler gölgelidir. İlk kümen
 
 $n$ kümeden oluşan sistemlerin çoğunun da diskrepansı $\sqrt{n}$ mertebesindedir. İspat, bir binom dağılımının en büyük olasılığı üzerine bir sınır gerektirir.
 
-::: lemma lem:dsc-central (En büyük binom olasılığı)
+::: lemma lem:dsc-central (En büyük binom olasılığı) {lean="none: Mathlib has no upper bound of the central binomial coefficient by `2^n/√n`; the proof is long"}
 $n \ge 1$ olsun. O zaman her $k$ için $\binom{n}{k} 2^{-n} < 1/\sqrt{n}$'dir.
 :::
 
@@ -58,7 +58,7 @@ $$ P_m^2 < \prod_{k=1}^{m} \frac{2k - 1}{2k + 1} = \frac{1}{2m + 1} . $$
 $n = 2m$ için $\binom{n}{k} 2^{-n}$ sayılarının en büyüğü $P_m < 1/\sqrt{n + 1}$'dir. $n = 2m + 1$ için en büyüğü $\binom{2m+1}{m} 2^{-2m-1} = P_m (2m + 1)/(2m + 2)$'dir. Bu, $\sqrt{2m + 1}/(2m + 2) < 1/\sqrt{2m + 1}$'den küçüktür.
 :::
 
-::: proposition prop:dsc-random-lower (Rastgele kümeler)
+::: proposition prop:dsc-random-lower (Rastgele kümeler) {lean="none: rests on lem:dsc-central and a union bound over colorings"}
 $n \ge 64$ olsun ve $S_1, \dots, S_n$, $[n]$'nin bağımsız ve düzgün dağılımlı rastgele alt kümeleri olsun. O zaman
 $$ \mathbb{P} \left( \operatorname{disc}(\mathcal{S}) \le \frac{\sqrt{n}}{8} \right) \le \left( \frac{3}{4} \right)^n . $$
 :::

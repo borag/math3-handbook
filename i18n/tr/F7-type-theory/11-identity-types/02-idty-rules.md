@@ -1,7 +1,7 @@
 ---
 title: "Özdeşlik tipi"
 source: content/F7-type-theory/11-identity-types/02-idty-rules.md
-source_hash: "49c7c88f"
+source_hash: "75dd1918"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A}{\Gamma \vdash \mathrm{I
 $p : \mathrm{Id}_A(a, b)$ terimi, eşitliğin bir ispatıdır ya da $a$'dan $b$'ye bir yoldur. $\mathrm{refl}_a$ ise yansıma yoludur.
 :::
 
+::: lean def:idty-identity
+:::
+
 Eleme kuralı, bir yolun nasıl kullanılacağını söyler. Kuralın motifi, iki uç noktaya ve yola bağlı olabilen bir $C$ ailesidir.
 
 ::: definition def:idty-j (J eleyicisi)
@@ -21,6 +24,9 @@ $\Gamma, x : A, y : A, p : \mathrm{Id}_A(x, y) \vdash C : \mathrm{Type}$ olsun v
 $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A \quad \Gamma \vdash q : \mathrm{Id}_A(a, b)}{\Gamma \vdash \mathrm{J}_C(c, a, b, q) : C[x, y, p := a, b, q]}\ \mathrm{IdE} $$
 olur. Hesaplama kuralı $\mathrm{J}_C(c, a, a, \mathrm{refl}_a) \to c[x := a]$ biçimindedir. Tek bir sabit olarak,
 $$ \mathrm{J} : \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}).\,(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. $$
+:::
+
+::: lean def:idty-j
 :::
 
 Bir ispat kuralı olarak okunduğunda J şunu söyler: bütün $x$, $y$ ve $x$'ten $y$'ye giden bütün $p$ yolları için $C\,x\,y\,p$ önermesini ispatlamak için, her $x$ için $C\,x\,x\,\mathrm{refl}_x$ önermesini ispatlamak yeter. Bu kurala **yol tümevarımı** (path induction) denir. Tek durumlu doğal sayı tümevarımı ilkesine benzer ve hesaplama kuralı onun ι-adımıdır. @fig:idty-j içindeki resim fikri gösterir: serbest bir uç noktası olan bir yol, sabit yol olana kadar kendi üzerinden geri çekilebilir ve özellik de onunla birlikte taşınır.

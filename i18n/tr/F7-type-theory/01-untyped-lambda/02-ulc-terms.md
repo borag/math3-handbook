@@ -1,7 +1,7 @@
 ---
 title: Saf λ-terimleri
 source: content/F7-type-theory/01-untyped-lambda/02-ulc-terms.md
-source_hash: "77d6cf46"
+source_hash: "8a0a0f0f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Sonsuz bir değişken kümesi seçin: $x, y, z, x', y', \dots$. Şu kurallarla t
 3. $x$ bir değişken ve $M$ bir saf λ-terimiyse $(\lambda x.M)$ soyutlaması da bir saf λ-terimidir.
 
 Başka saf λ-terimi yoktur. Bu bölümde “terim”, saf λ-terimi demektir.
+:::
+
+::: lean def:ulc-term
 :::
 
 Parantezler üç anlaşmayla atlanır. Dıştaki parantezler yazılmaz. Uygulama soldan gruplanır, yani $M N P$ ifadesi $((M N) P)$ demektir. Bir $\lambda$'nın gövdesi sağa doğru gidebildiği kadar gider, yani $\lambda x.M N$ ifadesi $\lambda x.(M N)$ demektir, $(\lambda x.M) N$ değil. Ayrıca $\lambda x.\lambda y.M$ yerine $\lambda x y.M$ yazarız. Örneğin $\lambda x.x(\lambda y.yx)z$ ifadesi $(\lambda x.((x (\lambda y.(y x))) z))$ demektir.
@@ -38,6 +41,9 @@ $$ \operatorname{FV}(x) = \{ x \}, \qquad \operatorname{FV}(M N) = \operatorname
 $\operatorname{FV}(M) = \varnothing$ ise $M$ terimi kapalıdır.
 :::
 
+::: lean def:ulc-free-variables
+:::
+
 @fig:ulc-tree içindeki terim için $\operatorname{FV}(\lambda y.yx) = \{ x \}$ ve $\operatorname{FV}(\lambda x.x(\lambda y.yx)z) = \{ z \}$ olur. Bir değişken aynı terimde hem serbest hem bağlı bulunabilir: $x(\lambda x.x)$ teriminde ilk $x$ serbest, ikinci $x$ bağlıdır.
 
 ## Bağlı değişkenleri yeniden adlandırmak
@@ -52,6 +58,9 @@ $M =_\alpha N$ bağıntısı, $M$'nin boyutu üzerinde özyinelemeyle tanımlan�
 3. $M$ ve $N$'nin hiçbirinde bulunmayan bir $z$ değişkeni için $M\{z/x\} =_\alpha N\{z/y\}$ ise $\lambda x.M =_\alpha \lambda y.N$.
 
 $M =_\alpha N$ olan iki terim α-denktir.
+:::
+
+::: lean def:ulc-alpha
 :::
 
 3\. madde, iki bağlı değişken de yeni bir $z$ değişkeniyle yeniden adlandırıldıktan sonra gövdeleri karşılaştırır. Yeniden adlandırılmış gövdeler soyutlamalardan küçüktür, bu yüzden özyineleme sona erer. Böylece $\lambda x.x =_\alpha \lambda y.y$ ve $\lambda x.\lambda y.x y =_\alpha \lambda y.\lambda x.y x$ olur: önce $z$'ye, sonra $w$'ye yeniden adlandırın, iki taraf da $z w$ olur. Ama $\lambda x.x y \neq_\alpha \lambda y.y y$, çünkü yeniden adlandırılmış gövdeler $z y$ ve $z z$ farklıdır. 3. maddede $z$'nin seçimi önemli değildir: gövdeler bir yeni değişken için aynıysa, iki terimin hiçbirinde bulunmayan her değişken için de aynıdır. Bunu boyut üzerinde tümevarımla görürüz.

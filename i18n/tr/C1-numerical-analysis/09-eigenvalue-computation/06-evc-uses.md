@@ -1,7 +1,7 @@
 ---
 title: Kökler ve kuadratür düğümleri özdeğer olarak
 source: content/C1-numerical-analysis/09-eigenvalue-computation/06-evc-uses.md
-source_hash: "6c022b81"
+source_hash: "58e403da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $C$'nin karakteristik polinomu $p$'dir. $p$'nin her $r$ kökü için $w_r = (1, 
 
 ::: proof
 İlk iddia @thm:rcf-cyclic-companion teoremidir. İkincisi için, $C$'nin $j < n$ olan $j$. sütunu $e_{j + 1}$'dir, bu yüzden $w_r C$'nin $j$. elemanı $r^{j} = r \cdot r^{j - 1}$ olur. $n$. sütun $(-c_0, \dots, -c_{n - 1})^{\mathsf T}$'dir, bu yüzden $w_r C$'nin $n$. elemanı $-(c_0 + c_1 r + \dots + c_{n - 1} r^{n - 1}) = r^{n} - p(r) = r \cdot r^{n - 1}$ olur.
+:::
+
+::: lean prop:evc-companion
 :::
 
 Yani `Roots`, $C$ üzerinde `Eig` çağırır. Yöntem başlangıç değerlerine gerek duymaz ve karmaşık kökleri de bulur; bunun bedeli, $n$ sayıdan oluşan bir problem için $O(n^{3})$ flop ve $O(n^{2})$ bellektir. Önce dengeleme yapmak (satır ve sütun normlarını birbirine yaklaştıran bir köşegen benzerlik), katsayıların büyüklükleri çok farklı olduğunda doğruluğu artırır.

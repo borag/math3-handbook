@@ -1,7 +1,7 @@
 ---
 title: Binom katsayısının iki anlamı
 source: content/D1-discrete-mathematics/03-binomial/01-two-meanings.md
-source_hash: "7d677970"
+source_hash: "c4985675"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Bu, F1 Bölüm 7'deki faktöriyel formülünün tümevarım yerine sayımla yap�
 ::: corollary cor:bin-row-sum (Bir satırın toplamı)
 Her $n \ge 0$ için,
 $$ \sum_{k=0}^{n} \binom{n}{k} = 2^n . $$
+:::
+
+::: lean cor:bin-row-sum
 :::
 
 Böylece 4. satırın toplamı, girişte bulunduğu gibi 16'dır. Bu bölümdeki toplamlarda “bütün $k$” üzerinden değişen bir indis bütün tam sayılar üzerinden değişir ve $k < 0$ ile $k > n$ için $\binom{n}{k} = 0$ alırız. Bu anlaşmayla @eq:bin-pascal-rule Pascal kuralı bütün $k$ tam sayıları için geçerlidir ve birçok toplam sınır gerektirmez.

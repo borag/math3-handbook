@@ -1,14 +1,14 @@
 ---
 title: "Beck ve Fiala teoremi"
 source: content/D4-probabilistic-method/10-discrepancy/05-dsc-beck-fiala.md
-source_hash: "cac37cbb"
+source_hash: "c2ef6aa6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Şimdiye kadarki sınırlar nokta sayısına bağlıdır. Bazı sistemler seyrektir: kümeler büyük olabilse de her nokta yalnızca birkaç kümededir. Bir noktanın derecesi, onu içeren kümelerin sayısıdır. Beck ve Fiala, yalnızca en büyük derece $t$'ye bağlı bir sınır buldu. İspat, $[-1, 1]^n$ içindeki, bileşenleri gerçek sayı olan bir vektörü küpün bir köşesine taşır ve olasılık yerine doğrusal cebir kullanır.
 
-::: theorem thm:dsc-beck-fiala (Beck ve Fiala)
+::: theorem thm:dsc-beck-fiala (Beck ve Fiala) {lean="none: iterative rounding with linear algebra; the proof is long"}
 $t \ge 1$ ve $\mathcal{S} = (S_1, \dots, S_m)$, $[n]$ üzerinde, her noktanın en çok $t$ kümede bulunduğu bir küme sistemi olsun. O zaman $\operatorname{disc}(\mathcal{S}) \le 2t - 1$'dir.
 :::
 

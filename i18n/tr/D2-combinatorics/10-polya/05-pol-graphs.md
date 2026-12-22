@@ -1,7 +1,7 @@
 ---
 title: Çizgeler, izomorfizma farkıyla
 source: content/D2-combinatorics/10-polya/05-pol-graphs.md
-source_hash: "ab92b8e8"
+source_hash: "f31a122a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $X_n$, $[n]$ içindeki köşelerin $\binom{n}{2}$ tane $\{u, v\}$ ikilisinin kü
 
 $n \ge 3$ için $[n]$'nin farklı iki permütasyonu ikilileri farklı biçimde hareket ettirir. Bu yüzden ikili grubun $n!$ elemanı vardır ve devir indeksi $S_n$ üzerinden alınan bir ortalamadır. $\sigma$'nın ikililer üzerindeki devirleri, yalnızca $\sigma$'nın köşeler üzerindeki devirlerine bağlıdır.
 
-::: proposition prop:pol-pairs-cycle-index (İkili grubun devir indeksi)
+::: proposition prop:pol-pairs-cycle-index (İkili grubun devir indeksi) {lean="none: the cycles on pairs, long"}
 $\sigma \in S_n$ elemanının devir tipi $m$ olsun. O zaman $\sigma$ ikilileri şöyle hareket ettirir.
 
 1. $\sigma$'nın uzunluğu $j$ olan bir devri, $j$ tek sayı ise, kendi içindeki ikililer üzerinde uzunluğu $j$ olan $(j - 1)/2$ devir verir.
@@ -37,7 +37,7 @@ $$ Z(S_4^{(2)}) = \tfrac{1}{24} \bigl( p_1^6 + 9 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2 p
 
 ## Sayım
 
-::: theorem thm:pol-graph-count (Çizgeler, izomorfizma farkıyla)
+::: theorem thm:pol-graph-count (Çizgeler, izomorfizma farkıyla) {lean="none: rests on Pólya and the pair group"}
 $n$ köşeli çizgelerin izomorfizma farkıyla sayısı şudur:
 $$ g_n = \sum_m \frac{2^{c(m)}}{z_m} , $$ {#eq:pol-graph-count}
 burada toplam $S_n$'nin $m$ devir tipleri üzerinden alınır, $c(m)$ @eq:pol-pair-cycles eşitliğinden, $z_m$ de @lem:pol-cycle-type-count lemmasından gelir. $j$ ayrıtlı çizgelerin izomorfizma farkıyla sayısını, $S_n^{(2)}$'nin devir indeksinde $p_k = 1 + y^k$ alındığında $y^j$'nin katsayısı verir.

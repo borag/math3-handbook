@@ -1,7 +1,7 @@
 ---
 title: Altbölüntüler ve minörler
 source: content/D3-graph-theory/12-kuratowski/02-kur-minors.md
-source_hash: "c122c40d"
+source_hash: "c80acddc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bir $K_5$ minörünün beş dal kümesiyle Petersen çizgesi, her küme için bi
 
 Bir çizge ailesi, kendi çizgelerinin her minörünü içeriyorsa bu aileye **minör-kapalı** (minor-closed) denir.
 
-::: theorem thm:kur-minor-closed (Düzlemsel çizgeler minör-kapalıdır)
+::: theorem thm:kur-minor-closed (Düzlemsel çizgeler minör-kapalıdır) {lean="none: needs graph minors and planarity, which Mathlib does not have"}
 Düzlemsel bir çizgenin her minörü düzlemseldir.
 :::
 
@@ -54,7 +54,7 @@ $G$'nin bir çizimi, $G - v$ ve $G - e$ çizimlerini içerir. Bu yüzden @def:ku
 
 En büyük derecesi 3 olan iki çizge için iki kavram örtüşür. İspat, bağlantılı bir çizgede üç köşe hakkındaki şu lemmayı kullanır.
 
-::: lemma lem:kur-tripod (Bağlantılı bir çizgede üç köşe)
+::: lemma lem:kur-tripod (Bağlantılı bir çizgede üç köşe) {lean="none: Mathlib has no internally disjoint paths; the proof is long"}
 $D$ bağlantılı bir çizge ve $a, b, c$ de $D$'nin köşeleri olsun. O zaman $D$'nin bir $z$ köşesi ve $z$'den $a$, $b$ ve $c$'ye giden, yalnızca $z$'de buluşan üç yolu vardır. Bir yolun uzunluğu 0 olabilir.
 :::
 
@@ -62,7 +62,7 @@ $D$ bağlantılı bir çizge ve $a, b, c$ de $D$'nin köşeleri olsun. O zaman $
 $D$ içinde $a$'dan $b$'ye giden bir $P$ yolu ve $c$'den $P$'nin bir köşesine giden en kısa bir $Q$ yolu alın. $z$, $Q$'nun $P$ üzerindeki ucu olsun. $P$'nin $z$'den $a$'ya ve $b$'ye giden iki parçası ile $Q$'nun $z$'den $c$'ye giden parçası yalnızca $z$'de buluşur, çünkü $Q$'nun $P$ üzerinde yalnızca $z$ vardır.
 :::
 
-::: theorem thm:kur-k5-k33-minor (Kuratowski çizgelerinin minörleri ve altbölüntüleri)
+::: theorem thm:kur-k5-k33-minor (Kuratowski çizgelerinin minörleri ve altbölüntüleri) {lean="none: needs graph minors and subdivisions, which Mathlib does not have"}
 1. $K_{3,3}$, $G$'nin bir minörü ise $G$'nin $K_{3,3}$'ün bir altbölüntüsü vardır.
 2. $K_5$, $G$'nin bir minörü ise $G$'nin $K_5$'in ya da $K_{3,3}$'ün bir altbölüntüsü vardır.
 
@@ -79,7 +79,7 @@ Aksi hâlde bir $V_v$ yıldız değildir ve $y \ne z$ üç yoldan birinin, örne
 Son iddia, yukarıdaki açıklamalara göre bir Kuratowski alt çizgesi bir minör verdiği için çıkar.
 :::
 
-::: lemma lem:kur-contraction (Daraltma Kuratowski alt çizgelerini korur)
+::: lemma lem:kur-contraction (Daraltma Kuratowski alt çizgelerini korur) {lean="none: needs edge contraction and subdivisions, which Mathlib does not have"}
 $G/e$ çizgesinin bir Kuratowski alt çizgesi varsa $G$'nin de vardır.
 :::
 

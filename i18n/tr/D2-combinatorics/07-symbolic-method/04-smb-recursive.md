@@ -1,7 +1,7 @@
 ---
 title: Özyinelemeli sınıflar
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "13bbe41d"
+source_hash: "dec0d41a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $n$ uzunluğunda bir [Motzkin yolu]{.idx}, $(0, 0)$ noktasından $(n, 0)$ noktas
 4 uzunluğundaki 9 Motzkin yolu. $U$ ve $D$ adımları bir renkle, yatay $H$ adımları başka bir renkle gösterilmiştir. Yatay adımlar silinince bir Dyck yolu kalır. Bu yol bir durumda boş yoldur, altı durumda yarı uzunluğu 1 olan yoldur ve son iki durumda yarı uzunluğu 2 olan iki yolu verir.
 :::
 
-::: proposition prop:smb-motzkin (Motzkin sayıları)
+::: proposition prop:smb-motzkin (Motzkin sayıları) {lean="none: needs the class of Motzkin trees and the square root series"}
 $M(x) = \sum_n M_n x^n$ serisi $M = 1 + x M + x^2 M^2$ eşitliğini sağlar, dolayısıyla şu eşitlikler geçerlidir:
 $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0} \binom{n}{2k} C_k . $$ {#eq:smb-motzkin}
 İlk değerler $1, 1, 2, 4, 9, 21, 51, 127, 323, 835$ sayılarıdır.

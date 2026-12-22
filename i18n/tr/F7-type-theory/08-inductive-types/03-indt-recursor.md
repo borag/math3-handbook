@@ -1,7 +1,7 @@
 ---
 title: "Özyineleyici"
 source: content/F7-type-theory/08-inductive-types/03-indt-recursor.md
-source_hash: "bf17b7e9"
+source_hash: "1ffee150"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ burada $l_1 < \cdots < l_q$ özyinelemeli argümanlardır. $A_l = (\vec{y} : \ve
 $$ T.\mathrm{rec} : \{\vec{p}\} \to \{\mathrm{motive}\} \to M_{c_1} \to \cdots \to M_{c_n} \to (t : T\,\vec{p}) \to \mathrm{motive}\,t. $$
 $f_1, \dots, f_n$ durumları için $\vec{f}$ yazalım. $c_j$ için adım şudur:
 $$ T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}) \to f_j\,\vec{a}\,h_{l_1} \cdots h_{l_q}, \qquad h_l = \lambda \vec{y}.\,T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}). $$
+:::
+
+::: lean def:indt-recursor
 :::
 
 Bu adımlar $T$'nin ι-kurallarıdır. Hepsi birlikte, eleyicinin hesabı olan **ι-indirgeme** (ι-reduction) işlemini oluşturur. $r = 0$ için $h_l$ terimi $T.\mathrm{rec}\,\vec{f}\,a_l$ olur. T sisteminde $R_A\,a\,g\,n$, `Nat.rec (motive := fun _ => A) a g n` demektir ve @def:indt-system-t içindeki iki adımı `Nat`'ın ι-kurallarıdır. Herhangi bir motifle `Nat` için tanım, F4'teki @def:typ-recursor tanımını verir. ι-kuralları da @thm:typ-nat-rec içindeki iki denklemi verir. @fig:indt-recursor tarifi çizer.
@@ -68,6 +71,9 @@ Parametreler ve motif verilmiş olsun ve $T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}
 Sağ tarafta $f_j : M_{c_j}$, $a_1, \dots, a_m$ argümanlarına uygulanınca $H_{l_1} \to \cdots \to H_{l_q} \to \mathrm{motive}\,(c_j\,\vec{a})$ tipini alır. Verilen $\vec{a}$ her $H_l$ içine yerine konur. Hipotezler $M_{c_j}$ içinde bütün argümanlardan sonra geldiği için buna izin vardır. Geriye $h_l : H_l$ olduğunu göstermek kalır. $A_l = (\vec{y} : \vec{B}) \to T\,\vec{p}$ olsun. $\vec{y} : \vec{B}$ bağlayıcıları altında $a_l\,\vec{y}$ terimi $T\,\vec{p}$ tipindedir. Bu yüzden $T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y}) : \mathrm{motive}\,(a_l\,\vec{y})$ olur ve $\vec{y}$ üzerinden soyutlama $h_l : H_l$ verir. Böylece sağ tarafın tipi $\mathrm{motive}\,(c_j\,\vec{a})$ olur.
 :::
 
+::: lean thm:indt-recursor-type
+:::
+
 $H_l$ hipotezi, $h_l$ özyinelemeli çağrısının tipidir ve adım bundan fazlasını gerektirmez. Bu yüzden motif herhangi bir aile olabilir ve tek bir özyineleyici hem fonksiyonlara hem de ispatlara hizmet eder.
 
 ## Değerler üzerinde adımlar
@@ -103,6 +109,9 @@ Madde 1, $\mathrm{motive}\,t$ bir önerme olacak şekilde okunan @def:indt-recur
 Madde 2 için $g\,t = T.\mathrm{rec}\,\vec{f}\,t$ eşitliğini madde 1 ile, `fun t => g t = T.rec f⃗ t` motifiyle ispatlayın. $c_j\,\vec{a}$ noktasında hipotezler her $\vec{y}$ için $g\,(a_l\,\vec{y}) = T.\mathrm{rec}\,\vec{f}\,(a_l\,\vec{y})$ verir. Bu yüzden fonksiyon genişlemesi gereğince $\lambda \vec{y}.\,g\,(a_l\,\vec{y}) = h_l$ olur. $r = 0$ olduğunda buna gerek yoktur. Sonra şu olur:
 $$ g\,(c_j\,\vec{a}) = f_j\,\vec{a}\,(\lambda \vec{y}.\,g\,(a_l\,\vec{y}))_l = f_j\,\vec{a}\,(h_l)_l = T.\mathrm{rec}\,\vec{f}\,(c_j\,\vec{a}), $$
 burada ilk eşitlik $g$ için denklemden, son eşitlik ι-kuralından gelir.
+:::
+
+::: lean prop:indt-induction
 :::
 
 `Nat` için madde 2, @thm:typ-nat-rec içindeki tekliktir. Lean'de listeler üzerinde tümevarımla bir ispat, `Prop` içinde bir motifle `List.rec`'tir ve bir ι-adımı, `rfl`'nin ispatladığı bir tanımsal eşitliktir:

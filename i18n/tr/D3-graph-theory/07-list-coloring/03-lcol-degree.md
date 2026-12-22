@@ -1,7 +1,7 @@
 ---
 title: Dereceleri kadar uzun listeler
 source: content/D3-graph-theory/07-list-coloring/03-lcol-degree.md
-source_hash: "3d77051f"
+source_hash: "405553c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Açgözlü boyama, her $v$ köşesinde $d(v) + 1$ büyüklüğünde bir liste is
 
 Her $v$ için $|L(v)| \ge d(v)$ olan her $L$ liste ataması için $G$ çizgesi $L$-boyanabilirse, $G$ çizgesine [derece-seçilebilir]{.idx} denir. İlk sonuç, bir köşenin listesinin daha uzun olmasının yeterli olduğunu söyler.
 
-::: lemma lem:lcol-slack (Bir uzun liste yeter)
+::: lemma lem:lcol-slack (Bir uzun liste yeter) {lean="none: Mathlib has no list coloring; the induction is long"}
 $G$ bağlantılı bir çizge olsun. $L$ de, her $v$ için $|L(v)| \ge d(v)$ olan ve bir $r$ köşesi için $|L(r)| > d(r)$ olan bir liste ataması olsun. O zaman $G$, $L$-boyanabilir.
 :::
 
@@ -26,7 +26,7 @@ Bu, D1'deki @prop:col-brooks-nonregular ispatıdır, yalnız renkler yerine list
 
 İki tür çizge derece-seçilebilir değildir. $K_n$ tam çizgesinde $\{1, \dots, n - 1\}$ listelerinin büyüklüğü $d(v) = n - 1$'dir ve $K_n$'nin $n - 1$ renkle boyaması yoktur. Uzunluğu tek sayı olan bir döngüde $\{1, 2\}$ listelerinin büyüklüğü $d(v) = 2$'dir ve uzunluğu tek sayı olan bir döngü 2-boyanamaz. Bölüm 5'ten hatırlayın: Gallai ağacı, her bloğu ya tam çizge ya da uzunluğu tek sayı olan bir döngü olan bağlantılı bir çizgedir.
 
-::: theorem thm:lcol-degree-choosable (Derece-seçilebilir çizgeler)
+::: theorem thm:lcol-degree-choosable (Derece-seçilebilir çizgeler) {lean="none: needs Gallai trees and list coloring; the proof is long"}
 Bağlantılı bir çizge ancak ve ancak Gallai ağacı değilse derece-seçilebilirdir. Özel olarak, tam çizge de uzunluğu tek sayı olan bir döngü de olmayan 2-bağlantılı bir çizge derece-seçilebilirdir.
 :::
 
@@ -42,7 +42,7 @@ $G$ 2-bağlantılı olsun, ne tam çizge ne de uzunluğu tek sayı olan bir dön
 
 İspat listelere göre ikiye ayrılır. Bir ayrıt boyunca farklı olan listeler, fazladan yeri olan bir köşe verir. Her yerde aynı olan listeler tek bir paletten ibarettir ve Brooks teoremi devreye girer. Brooks teoreminin liste biçimi teoremden çıkar.
 
-::: corollary cor:lcol-list-brooks (Listeler için Brooks teoremi)
+::: corollary cor:lcol-list-brooks (Listeler için Brooks teoremi) {lean="none: rests on thm:lcol-degree-choosable"}
 $G$, tam çizge de uzunluğu tek sayı olan bir döngü de olmayan bağlantılı bir çizge olsun. O zaman $\operatorname{ch}(G) \le \Delta(G)$.
 :::
 

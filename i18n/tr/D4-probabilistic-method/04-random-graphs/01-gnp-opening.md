@@ -1,7 +1,7 @@
 ---
 title: "Rastgele çizgenin iki modeli"
 source: content/D4-probabilistic-method/04-random-graphs/01-gnp-opening.md
-source_hash: "84dbeb0c"
+source_hash: "8506a726"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Ayrıtların sayısı $e(G(n, p))$, beklenen değeri $p$ olan $N$ bağımsız g�
 $$ \mathbb{E}\, e(G(n, p)) = pN , \qquad \operatorname{Var} e(G(n, p)) = N p (1 - p) . $$ {#eq:gnp-edges}
 $pN$ büyük olduğunda standart sapma beklenen değerin yanında küçüktür ve $G(n, p)$, $m$ değeri $pN$'ye yakın olan $G(n, m)$'ye benzer.
 
-::: lemma lem:gnp-conditional (Ayrıt sayısı verildiğinde binom modeli)
+::: lemma lem:gnp-conditional (Ayrıt sayısı verildiğinde binom modeli) {lean="none: conditional laws of `G(n, p)`; Mathlib has no API for them"}
 $0 < p < 1$ ve $0 \le m \le N$ için, $e(G(n, p)) = m$ verildiğinde $G(n, p)$'nin dağılımı $G(n, m)$'nin dağılımıdır.
 :::
 
@@ -45,7 +45,7 @@ Teoremler, $p = p(n)$ ve $m = m(n)$ ile, $n \to \infty$ durumu hakkındadır. Bi
 
 Modeller uyuşmayabilir: “tam olarak $m$ ayrıt” özelliği $G(n, m)$'de 1 olasılıkla, $pN = m$ olan $G(n, p)$'de ise yaklaşık $1 / \sqrt{2 \pi m (1 - p)}$ olasılıkla sağlanır. Modeller, artan $Q$ özellikleri için uyuşur: $Q$ içindeki bir çizgeye ayrıt eklemek $Q$ içinde bir çizge verir.
 
-::: lemma lem:gnp-process (Bir ayrıt ekleme)
+::: lemma lem:gnp-process (Bir ayrıt ekleme) {lean="none: the random graph process is not modeled"}
 $0 \le m < N$ olsun ve $G'$, ayrıt olmayan $N - m$ ikiliden düzgün dağılımla seçilen bir ayrıt daha eklenmiş $G(n, m)$ olsun. O zaman $G'$'nün dağılımı $G(n, m + 1)$'in dağılımıdır. Dolayısıyla artan bir $Q$ özelliği için $\mathbb{P}(G(n, m) \in Q) \le \mathbb{P}(G(n, m + 1) \in Q)$ olur.
 :::
 
@@ -57,7 +57,7 @@ ve bu, her $F$ için aynıdır. $G'$, $G(n, m)$'yi içerdiğinden, artan $Q$ iç
 
 İspat, $G(n, m)$'yi aynı olasılık uzayında $G(n, m + 1)$'in içine koyar; bu bir [[coupling|bağlaşımdır]] (@def:coupling).
 
-::: proposition prop:gnp-models (Bir modelden ötekine)
+::: proposition prop:gnp-models (Bir modelden ötekine) {lean="none: asymptotic comparison of the two models; the proof is long"}
 $\omega = \omega(n) \to \infty$ ve $Q = (Q_n)$ bir özellikler dizisi olsun.
 
 1. $0 < p < 1$, $n$'ye bağlı olsun. $\lvert k - pN \rvert \le \omega \sqrt{pN}$ olan $k$ tam sayıları için düzgün olarak $\mathbb{P}(G(n, k) \in Q_n) \to 1$ ise $\mathbb{P}_p(Q_n) \to 1$ olur.

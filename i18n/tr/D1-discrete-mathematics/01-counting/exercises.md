@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/01-counting/exercises.md
-source_hash: "79e8ae41"
+source_hash: "0b763669"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ Mathlib ile Lean'de `Fintype.card α`, sonlu bir `α` tipinin eleman sayısıdı
 
 1. Üç sonlu tip `α`, `β`, `γ` için çarpma ilkesini ifade edin ve `Fintype.card_prod` teoremini iki kez kullanarak ispatlayın.
 2. `Fintype.card_fun` teoremi, fonksiyonların `α → β` tipinin `Fintype.card β ^ Fintype.card α` elemanı olduğunu söyler. Bunu kullanarak @thm:count-functions teoremini `Fin m → Fin n` için ifade edin ve `simp` ile ispatlayın.
+:::
+
+::: lean exr:cnt-product-rule-lean
 :::
 
 ::: exercise exr:cnt-permutation-matrices {level=4 source=anand1966}

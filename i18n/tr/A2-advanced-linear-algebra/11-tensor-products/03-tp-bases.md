@@ -1,7 +1,7 @@
 ---
 title: Tabanlar ve rank
 source: content/A2-advanced-linear-algebra/11-tensor-products/03-tp-bases.md
-source_hash: "9a67ad30"
+source_hash: "b0d8a014"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Yani her saf tensör $e_i \otimes f_j$ tensörlerinin bir doğrusal bileşimidir
 *Bağımsızlık.* $\varepsilon_1, \dots, \varepsilon_m$, $V^{*}$ uzayının dual tabanı ve $\varphi_1, \dots, \varphi_n$, $W^{*}$ uzayının dual tabanı olsun (@thm:dual-basis): $\varepsilon_k(v) = v_k$ ve $\varphi_l(w) = w_l$. Her $(k, l)$ çifti için $(v, w) \mapsto \varepsilon_k(v)\varphi_l(w)$ dönüşümü çift doğrusaldır, bu yüzden $c_{kl}(v \otimes w) = v_k w_l$ olacak şekilde doğrusal bir $c_{kl} : V \otimes W \to F$ dönüşümü vardır. Özel olarak $c_{kl}(e_i \otimes f_j)$, $(i, j) = (k, l)$ iken 1, aksi hâlde 0'dır. $\sum_{i, j} t_{ij}\, e_i \otimes f_j = 0$ ise $c_{kl}$ dönüşümünü uygulayın ve $t_{kl} = 0$ bulun. Bu, her $(k, l)$ için geçerlidir.
 :::
 
+::: lean thm:tp-basis
+:::
+
 Aynı ispat, $(e_i)_{i \in I}$ ve $(f_j)_{j \in J}$ tabanlarına sahip sonsuz boyutlu uzaylar için de işler: $e_i \otimes f_j$ tensörleri $V \otimes W$ uzayının bir tabanını oluşturur. Özel olarak $F[x] \otimes F[y]$ uzayının tabanı $x^a \otimes y^b$ tensörleridir ve bu uzay, $p \otimes q \mapsto p(x)q(y)$ ile iki değişkenli polinomların $F[x, y]$ uzayına izomorftur.
 
 ## Matrisler olarak tensörler
@@ -36,6 +39,9 @@ Tensör yalnızca $v$ ve $w$ vektörlerine bağlıdır; matris ise tabanlara da 
 
 ::: definition def:tp-tensor-rank (Bir tensörün rankı)
 $t \in V \otimes W$ tensörünün **tensör rankı** (tensor rank), $t$ tensörünü $r$ tane saf tensörün toplamı olarak yazmaya yeten en küçük $r$ sayısıdır. Sıfır tensörünün rankı 0'dır.
+:::
+
+::: lean def:tp-tensor-rank
 :::
 
 Sıfırdan farklı saf tensörler, rankı 1 olan tensörlerdir. İki çarpanlı bir tensör için rank tanıdık bir sayıdır.
@@ -64,6 +70,9 @@ $$ (V_1 \oplus V_2) \otimes W \to (V_1 \otimes W) \oplus (V_2 \otimes W), \qquad
 
 ::: proof
 Her dönüşüm, evrensel özellik gereğince bir çift doğrusal dönüşümden gelir; dönüşümün tekliğini de bu özellik verir. @thm:tp-basis gereğince dönüşüm bir tabanı bir tabana götürür. Birincisi için $(v, w) \mapsto w \otimes v$ çift doğrusaldır ve dönüşüm $e_i \otimes f_j$ tensörünü $f_j \otimes e_i$ tensörüne götürür. Üçüncüsünü @ex:tp-f-tensor-v örneğinde yaptık. İkincisi bir adım daha ister, çünkü $(U \otimes V) \otimes W$ uzayı $U \otimes V$ uzayından kurulur; bunu @exr:tp-associative alıştırması yapar, dördüncüsünü de @exr:tp-distributive alıştırması.
+:::
+
+::: lean thm:tp-isomorphisms
 :::
 
 Bu izomorfizmalar her boyuttaki uzaylar için de geçerlidir; ispatlar aynıdır ve tabanların yerine ters dönüşümler kullanılır [@roman2008, Bölüm 14]. İkincisi sayesinde $U \otimes V \otimes W$ ve $u \otimes v \otimes w$ ifadelerini parantezsiz yazarız.

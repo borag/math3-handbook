@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/exercises.md
-source_hash: "fc2d3920"
+source_hash: "cde5a8eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Lean'de Mathlib ile `Nat.totient n`, $\varphi(n)$'dir; `Nat.totient_prime_pow` d
 
 1. `Nat.totient 8 = 4` eşitliğini `Nat.totient_prime_pow` ve `Nat.prime_two` ile ispatlayın.
 2. @ex:ie-totient-values örneğindeki $\varphi(p^a) = p^a - p^{a-1}$ formülünü bir $p$ asalı ve $a \ge 1$ için Lean'de ifade edin ve `Nat.totient_prime_pow` ile ispatlayın.
+:::
+
+::: lean exr:ie-totient-lean
 :::
 
 ::: exercise exr:ie-exactly-k {level=3}

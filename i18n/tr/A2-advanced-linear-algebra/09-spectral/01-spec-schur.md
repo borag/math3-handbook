@@ -1,7 +1,7 @@
 ---
 title: Schur teoremi
 source: content/A2-advanced-linear-algebra/09-spectral/01-spec-schur.md
-source_hash: "f684a15e"
+source_hash: "62b7ed23"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $T$, sonlu boyutlu bir karmaşık iç çarpım uzayı $V$ üzerinde bir operatö
 
 ::: proof
 @thm:inv-triangularization gereğince $V$'nin, $T$'nin matrisinin üst üçgen olduğu bir $v_1, \dots, v_n$ tabanı vardır. Bu, her $V_j = \operatorname{span}(v_1, \dots, v_j)$ alt uzayının $T$ altında değişmez olduğu anlamına gelir. $v_1, \dots, v_n$ üzerine Gram-Schmidt yöntemini uygulayın (@alg:cip-gram-schmidt). Bu, her $j$ için $\operatorname{span}(e_1, \dots, e_j) = V_j$ olan ortonormal bir $e_1, \dots, e_n$ tabanı verir. O zaman $Te_j$, $TV_j \subseteq V_j$ içinde yer alır, yani $Te_j$, $e_1, \dots, e_j$ vektörlerinin bir doğrusal bileşimidir. Böylece $T$'nin $e$ tabanındaki matrisi üst üçgendir. Bir $A$ matrisi için $T$'yi $\mathbb{C}^n$ üzerindeki $x \mapsto Ax$ dönüşümü alın ve $Q$'nun sütunları $e_1, \dots, e_n$ olsun. O zaman $Q$ üniterdir ve $Q^*AQ$ üst üçgendir.
+:::
+
+::: lean thm:spec-schur
 :::
 
 İspat yalnızca @def:inv-flag içindeki $V_1 \subset \dots \subset V_n$ bayrağını kullanır. Gram-Schmidt bayrağın her alt uzayını korur ve değişmez bir bayrak, ona uyan her tabanda üçgen bir matris verir.

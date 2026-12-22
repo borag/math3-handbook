@@ -1,7 +1,7 @@
 ---
 title: 2-seçilebilir çizgeler
 source: content/D3-graph-theory/07-list-coloring/02-lcol-two-choosable.md
-source_hash: "267c16ab"
+source_hash: "e60f1a0e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Derecesi 1 olan bir köşenin tek bir komşusu vardır. Komşu hangi rengi alır
 $G$ bağlantılı bir çizge olsun. Derecesi 1 olan bir köşeyi çıkarın. Çizgede derecesi 1 olan bir köşe ve birden çok köşe olduğu sürece bunu tekrarlayın. $G$'den geriye kalan çizgeye [göbek]{.idx} denir.
 :::
 
+::: lean def:lcol-core
+:::
+
 Bir ağaç tek bir köşeye kadar küçülür, bu yüzden bir ağacın göbeği $K_1$'dir. $G$'nin bir döngüsü varsa göbek, $G$'nin her köşesinin derecesinin en az 2 olduğu en büyük alt çizgesidir. Böyle alt çizgelerin hepsinin birleşimi de bunlardan biridir ve derecesi 1 olan bir köşenin çıkarılması bu birleşimin hiçbir köşesine dokunmaz. Yani göbek, çıkarma sırasına bağlı değildir.
 
-::: lemma lem:lcol-core (Göbek karar verir)
+::: lemma lem:lcol-core (Göbek karar verir) {lean="none: Mathlib has no list coloring; the reduction to the core is long"}
 Bağlantılı bir çizge, ancak ve ancak göbeği 2-seçilebilir ise 2-seçilebilirdir.
 :::
 
@@ -30,13 +33,13 @@ Göbek bir alt çizgedir ve $G$'nin listelerden bir boyaması göbeği de boyar.
 
 $a, b, c \ge 1$ olsun ve bunlardan en çok biri 1'e eşit olsun. $\theta_{a,b,c}$ çizgesi, uzunlukları $a$, $b$ ve $c$ olan ve yalnızca uçlarını paylaşan üç yolla birleştirilmiş $x$ ve $y$ köşelerinden oluşur. Yani $\theta_{2,2,2}$, $K_{2,3}$'tür ve $\theta_{1,2,2}$, bir ayrıtı çıkarılmış $K_4$'tür.
 
-::: theorem thm:lcol-ert (2-seçilebilir çizgeler)
+::: theorem thm:lcol-ert (2-seçilebilir çizgeler) {lean="none: rests on lem:lcol-core and the list coloring of theta graphs; the proof is long"}
 Bağlantılı bir çizge, ancak ve ancak göbeği $K_1$, çift uzunlukta bir döngü $C_{2m+2}$ ya da bir $m \ge 1$ için $\theta_{2,2,2m}$ ise 2-seçilebilirdir.
 :::
 
 $K_1$, uzunluğu çift sayı olan döngüler ve $\theta_{2,2,2}$ çizgelerinin 2-seçilebilir olduğunu ispatlıyoruz. $K_1$ için bu açıktır. $m \ge 2$ için $\theta_{2,2,2m}$ ispatı ve başka hiçbir göbeğin 2-seçilebilir olmadığının ispatı [@erdos1979] içindedir. İkinci kısım, öbür her göbek üzerinde kötü listeler kurar. Uzunluğu tek sayı olan bir döngü 2-boyanabilir bile değildir. Bir köşede ya da bir yolla birleşen iki döngü kötü listeler kabul eder, $\theta_{2,2,2m}$ dışındaki teta çizgeleri de öyle.
 
-::: proposition prop:lcol-even-cycle (Çift uzunlukta döngüler 2-seçilebilirdir)
+::: proposition prop:lcol-even-cycle (Çift uzunlukta döngüler 2-seçilebilirdir) {lean="none: Mathlib has no list coloring; the proof for even cycles is long"}
 Uzunluğu çift olan her döngü 2-seçilebilirdir.
 :::
 
@@ -48,7 +51,7 @@ Aksi hâlde ardışık iki köşenin listeleri farklıdır. Döngüyü $L(v_1) \
 
 Uzunluğun çift ya da tek olması yalnızca bütün listeler eşit olduğunda devreye girer. Bu, uzunluğu tek sayı olan döngüleri açıklar: eşit listelerle başarısız olurlar ve yalnızca onlarla.
 
-::: proposition prop:lcol-k23 ($K_{2,3}$ 2-seçilebilirdir)
+::: proposition prop:lcol-k23 ($K_{2,3}$ 2-seçilebilirdir) {lean="none: Mathlib has no list coloring; the case analysis is long"}
 $\theta_{2,2,2} = K_{2,3}$ çizgesi 2-seçilebilirdir.
 :::
 

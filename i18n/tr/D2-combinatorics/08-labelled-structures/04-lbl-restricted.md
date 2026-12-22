@@ -1,7 +1,7 @@
 ---
 title: Kısıtlı yapılar
 source: content/D2-combinatorics/08-labelled-structures/04-lbl-restricted.md
-source_hash: "29c34cbd"
+source_hash: "a8e6d400"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Parçaların büyüklüklerine konan bir koşul, üstel formüldeki $\mathcal{C}
 
 ## Büyüklükleri kısıtlı parçalar
 
-::: proposition prop:lbl-restricted-blocks (Kısıtlı devirler ve bloklar)
+::: proposition prop:lbl-restricted-blocks (Kısıtlı devirler ve bloklar) {lean="none: rests on the exponential formula"}
 $R$, pozitif tam sayılardan oluşan bir küme olsun.
 
 1. $[n]$ kümesinin her devir uzunluğu $R$ içinde olan permütasyonlarının üstel üreteç fonksiyonu $\exp \bigl( \sum_{k \in R} x^k/k \bigr)$'dir.
@@ -23,7 +23,7 @@ $[k]$ üzerindeki $k$ uzunluklu devirler $(k - 1)!$ nesnedir ve serileri $x^k/k$
 
 Madde 1'de $R = \{1, 2\}$ için permütasyonların yalnızca sabit noktaları ve 2-devirleri vardır. Bunlar involüsyonlardır, yani $\sigma \circ \sigma$ birim permütasyon olan $\sigma$ permütasyonları.
 
-::: proposition prop:lbl-involutions (İnvolüsyonlar)
+::: proposition prop:lbl-involutions (İnvolüsyonlar) {lean="none: rests on the exponential formula; the recurrence needs a bijection on `Perm (Fin n)`"}
 $t_n$, $[n]$ kümesinin involüsyonlarının sayısı olsun. O zaman
 $$ \sum_{n \ge 0} t_n \frac{x^n}{n!} = \exp \Bigl( x + \frac{x^2}{2} \Bigr) , \qquad t_n = \sum_{j \ge 0} \frac{n!}{j! \, 2^j \, (n - 2j)!} , $$ {#eq:lbl-involutions}
 ve $n \ge 2$ için $t_n = t_{n-1} + (n - 1) t_{n-2}$.
@@ -49,7 +49,7 @@ Düzensiz sıralama, uzunluğu 1 olan hiçbir devri olmayan bir permütasyondur.
 
 Bu, D1'deki @eq:gf-derangement-egf serisidir; orada sabit noktalardan bulunmuştu, burada ise devirlerden gelir. Uzunluğu tek sayı olan devirler karekök içeren bir seri ve seriden daha kolay kullanılan bir indirgeme bağıntısı verir.
 
-::: proposition prop:lbl-odd-cycles (Uzunluğu tek sayı olan devirler)
+::: proposition prop:lbl-odd-cycles (Uzunluğu tek sayı olan devirler) {lean="none: rests on the exponential formula"}
 $a_n$, $[n]$ kümesinin bütün devirlerinin uzunluğu tek sayı olan permütasyonlarının sayısı olsun. Bunların serisi $A(x) = \exp \sum_{k \text{ tek}} x^k/k$, $A(x)^2 = \frac{1 + x}{1 - x}$ eşitliğini sağlar ve şu eşitlikler vardır:
 $$ a_{2m} = \bigl( 1 \cdot 3 \cdots (2m - 1) \bigr)^2 , \qquad a_{2m+1} = (2m + 1) \, a_{2m} . $$ {#eq:lbl-odd-cycles}
 :::
@@ -87,7 +87,7 @@ Son iddia D1'deki @eq:ptn-rising eşitliğidir ve ikinci serideki $u^k$ terimini
 
 $u = 1$ iken @eq:lbl-stirling-bgf içindeki ikinci seri $\exp(\exp x - 1)$'dir. $\exp$'i bir gerçek sayının fonksiyonu olarak ele alırsak $\exp(\exp x - 1) = e^{-1} \sum_m \exp(mx)/m!$ olur ve $\exp(mx)$ içindeki $x^n/n!$ teriminin katsayısı $m^n$'dir. Bu, $B_n$ için sonsuz bir toplam olarak bir formül akla getirir. İspat biraz özen ister, çünkü formal seri ile gerçek toplam farklı dünyalarda yaşar.
 
-::: theorem thm:lbl-dobinski (Dobiński formülü)
+::: theorem thm:lbl-dobinski (Dobiński formülü) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 Her $n \ge 0$ için şu eşitlik vardır:
 $$ B_n = \frac{1}{e} \sum_{m \ge 0} \frac{m^n}{m!} . $$ {#eq:lbl-dobinski}
 :::

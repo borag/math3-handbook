@@ -1,7 +1,7 @@
 ---
 title: Chebyshev polinomları
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "989b659a"
+source_hash: "6c80db07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cevap ikincisidir: ölçeklenmiş bir Chebyshev polinomu. N3 bu polinomlarla Wei
 ::: definition def:bap-chebyshev-t (Chebyshev polinomları)
 $n \ge 0$ için $T_n$ Chebyshev polinomu, $[-1, 1]$ üzerinde şu eşitlikle tanımlanan fonksiyondur:
 $$ T_n(\cos \theta) = \cos n\theta \qquad (0 \le \theta \le \pi) . $$ {#eq:bap-chebyshev-t}
+:::
+
+::: lean def:bap-chebyshev-t
 :::
 
 Buna göre $T_0 = 1$ ve $T_1 = x$. $\cos (n + 1)\theta + \cos (n - 1)\theta = 2 \cos \theta \cos n\theta$ özdeşliği şu indirgeme bağıntısını verir:

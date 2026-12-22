@@ -1,7 +1,7 @@
 ---
 title: Gallai-Edmonds yapı teoremi
 source: content/D3-graph-theory/02-general-matchings/05-gmat-gallai-edmonds.md
-source_hash: "af864e08"
+source_hash: "d53d5bae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $G$ bir çizge olsun. $D(G)$ kümesi, $G$'nin en az bir en büyük eşlemesinin 
 On bir köşeli bir çizgenin Gallai-Edmonds kümeleri. $D$ kümesi $d_1 d_2 d_3$ üçgenini ve tek başına duran $d_4$ ile $d_5$ köşelerini içerir. $A$ kümesi $\{a_1, a_2\}$'dir ve $C$, $c_1 c_2 c_3 c_4$ 4-döngüsüdür.
 :::
 
-::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds yapı teoremi)
+::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds yapı teoremi) {lean="none: rests on Gallai's lemma and the Tutte-Berge formula; the proof is long"}
 $G$, $n$ köşeli bir çizge ve $D$, $A$, $C$ onun Gallai-Edmonds kümeleri olsun.
 
 1. $G[D]$'nin her bileşeni faktör-kritiktir.
@@ -34,7 +34,7 @@ $G$, $n$ köşeli bir çizge ve $D$, $A$, $C$ onun Gallai-Edmonds kümeleri olsu
 
 Burada tek sayıda köşeli bir çizgenin yakın mükemmel eşlemesi, bir köşe dışında bütün köşeleri örter. İspat, $A$'nın köşelerini tek tek çıkarır. Sonraki lemma, bunun ne $D$'yi ne de $C$'yi değiştirdiğini söyler.
 
-::: lemma lem:gmat-stability (Kararlılık lemması)
+::: lemma lem:gmat-stability (Kararlılık lemması) {lean="none: needs the Gallai-Edmonds sets D, A and C, which are not in Mathlib"}
 $a \in A(G)$ olsun. O zaman $\nu(G - a) = \nu(G) - 1$ olur ve
 $$ D(G - a) = D(G), \qquad A(G - a) = A(G) - a, \qquad C(G - a) = C(G) . $$
 :::

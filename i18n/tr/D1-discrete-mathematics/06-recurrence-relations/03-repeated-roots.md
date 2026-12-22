@@ -1,7 +1,7 @@
 ---
 title: Katlı kökler
 source: content/D1-discrete-mathematics/06-recurrence-relations/03-repeated-roots.md
-source_hash: "b25256c8"
+source_hash: "de12843b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ p(x) = \sum_{i=0}^{k-1} g_i x^{i+1} - r \sum_{i=0}^{k-1} g_i x^i , $$
 bu yüzden $L_p a$ dizisinin $n$. terimi $\sum_i g_i a_{n+i+1} - r \sum_i g_i a_{n+i}$ olur. Bu, $L_{p_1} (\Delta_r a)$ dizisinin $n$. terimi olan $\sum_i g_i (\Delta_r a)_{n+i}$ sayısına eşittir. Aynı zamanda $\Delta_r (L_{p_1} a)$ dizisinin $n$. terimi olan $(L_{p_1} a)_{n+1} - r (L_{p_1} a)_n$ sayısına da eşittir.
 :::
 
+::: lean lem:rec-peel
+:::
+
 Şimdi $\Delta_r$'nin, bir $q$ polinomu ve bir $s \ne 0$ sayısı için $q(n) s^n$ dizisine ne yaptığını görelim. Tanım gereğince şu olur:
 $$ \Delta_r \bigl( q(n) s^n \bigr) = \bigl( s \, q(n+1) - r \, q(n) \bigr) s^n . $$ {#eq:rec-delta}
 
@@ -75,6 +78,9 @@ $q$'nun baş terimi $c n^d$ olsun. @eq:rec-delta gereğince $Q'(n) = s q(n+1) - 
 
 1. $s \ne r$ ise $Q'$ polinomunun baş terimi $(s - r) c n^d \ne 0$ olur, yani $\deg Q' = d$ olur. İkinci iddia için $d$ üzerinden güçlü tümevarım kullanırız. $Q$ polinomunun baş terimi $e n^d$ olsun ve $q_0(n) = \frac{e}{s - r} n^d$ alın. O zaman $\Delta_r (q_0(n) s^n) = Q_0(n) s^n$ olur ve $Q_0$ polinomunun baş terimi $Q$'nunkiyle aynıdır. Dolayısıyla $Q - Q_0$'ın derecesi $d$'den küçüktür ya da $Q - Q_0$ sıfırdır. Tümevarım hipotezi gereğince $(Q - Q_0)(n) s^n$ dizisi, $\deg q_1 < d$ olan bir $q_1(n) s^n$ dizisinin $\Delta_r$ altındaki görüntüsüdür. $\Delta_r$ toplamları koruduğundan $q = q_0 + q_1$ işe yarar.
 2. $s = r$ ise $Q'(n) = r \bigl( q(n+1) - q(n) \bigr)$ olur ve $c n^d$ terimleri birbirini götürür. Böylece $\deg Q' < d$ olur. İkinci iddia için $(n+1)^{d+1} - n^{d+1}$ polinomunun baş terimi $(d + 1) n^d$'dir. Bu yüzden $q_0(n) = \frac{e}{(d+1) r} n^{d+1}$, baş terimi $e n^d$ olan bir $Q_0$ verir ve tümevarım madde 1'deki gibi sürer.
+:::
+
+::: lean lem:rec-step
 :::
 
 ::: proof (Katlı kökler teoreminin ispatı)

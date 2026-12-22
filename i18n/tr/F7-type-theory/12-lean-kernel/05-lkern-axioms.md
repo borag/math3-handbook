@@ -1,7 +1,7 @@
 ---
 title: "Üç aksiyom"
 source: content/F7-type-theory/12-lean-kernel/05-lkern-axioms.md
-source_hash: "c9a6b38f"
+source_hash: "06bb3fa5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ {#eq:lkern-diaconescu-uv}
 Önce $p$'nin $u = v$'yi gerektirdiğini gösterelim. $p$'yi varsayalım. O zaman her $x$ için $U\,x$ ve $V\,x$'in ikisi de sağ tarafları sayesinde sağlanır. Bu yüzden $U\,x \leftrightarrow V\,x$ olur ve `propext` $U\,x = V\,x$ verir. Fonksiyon genişlemesi $U = V$ verir. Şimdi $\mathrm{choose}\,h_U$ teriminde $U$ yerine $V$ yazalım: terim $\mathrm{choose}\,h'$ olur ve $h'$, $\exists x,\ V\,x$ önermesinin bir ispatıdır. İspat ilgisizliği gereğince $h' \equiv h_V$ olur. Böylece $u = \mathrm{choose}\,h' = \mathrm{choose}\,h_V = v$ bulunur.
 
 Sonra $U\,u$ ve $V\,v$ olgularına bakalım. İkisinden birinin sağ tarafı sağlanıyorsa $p$ sağlanır ve $p \vee \neg p$ çıkar. Aksi hâlde $u = \mathrm{True}$ ve $v = \mathrm{False}$ olur. O zaman $u \neq v$ olur, çünkü $\mathrm{True} = \mathrm{False}$ olsaydı `True`'nun ispatı `False`'un ispatına dönüşürdü. İlk parça gereğince $p$ sağlansaydı $u = v$ olurdu. Demek ki $\neg p$ sağlanır ve $p \vee \neg p$ yine çıkar.
+:::
+
+::: lean thm:lkern-diaconescu
 :::
 
 İspat üç aksiyomun her birini kullanır: $u$ ve $v$ içinde `Classical.choice`, $U\,x = V\,x$ adımında `propext`, fonksiyon genişlemesinde de @thm:lkern-funext aracılığıyla `Quot.sound`. Ayrıca bir aksiyom olmayan, çekirdeğin bir kuralı olan ispat ilgisizliğini de kullanır. @fig:lkern-diaconescu iki durumu çizer. Seçim fonksiyonu hangi durumda olduğunu ayırt edemez ama iki cevabı bize bunu söyler. Bu teoreme **Diaconescu teoremi** (Diaconescu's theorem) denir. Diaconescu onu toposlar için ispatlamıştır [@diaconescu1975]. Orada seçim, toposun mantığını Boole mantığı yapar.

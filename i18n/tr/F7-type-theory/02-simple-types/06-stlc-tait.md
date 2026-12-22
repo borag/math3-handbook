@@ -1,7 +1,7 @@
 ---
 title: Tait yöntemi
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "750efe3b"
+source_hash: "bb954146"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Her $A$ tipi için, saf terimlerin bir $\mathrm{Red}_A$ kümesini $A$ üzerinde 
 2. $\mathrm{Red}_{A \to B}$, her $N \in \mathrm{Red}_A$ için $M N \in \mathrm{Red}_B$ olan $M$ terimlerinin kümesidir.
 
 $\mathrm{Red}_A$ içindeki bir terime $A$ tipinde **indirgenebilir terim** (reducible term) denir. Bir terim soyutlama değilse, yani değişken ya da uygulama ise nötrdür.
+:::
+
+::: lean def:stlc-reducible
 :::
 
 $\mathrm{Red}_A$ kümeleri, tipli olsun olmasın saf terimleri içerir. Nötr bir $M$ teriminin şu özelliği vardır: onu bir argümanın önüne koymak yeni bir redeks oluşturmaz. $M$ bir $\lambda$ olmadığından $M N$ teriminin redeksleri, $M$'nin ve $N$'nin redeksleridir.
@@ -75,6 +78,9 @@ CR2 için $M \in \mathrm{Red}_{A \to B}$, $M \to_\beta M'$ ve $N \in \mathrm{Red
 Fikri taşıyan CR3 için $M$ nötr olsun ve tüm tek adımlı indirgenmiş terimleri $\mathrm{Red}_{A \to B}$ içinde olsun. $N \in \mathrm{Red}_A$ olsun. $M N \in \mathrm{Red}_B$ olduğunu göstermeliyiz. $A$ için CR1 gereğince $N \in \mathrm{SN}$ ve iddiayı $\nu(N)$ üzerinde tümevarımla ispatlarız. $M N$ nötrdür, dolayısıyla $B$ için CR3 gereğince $M N$'nin her tek adımlı indirgenmiş teriminin $\mathrm{Red}_B$ içinde olduğunu göstermek yeter. $M$ bir soyutlama olmadığından $M N$ bir redeks değildir ve $M N$'nin bir adımı ya $M$'nin içinde ya da $N$'nin içinde bir adımdır. $M N \to_\beta M' N$ adımı, varsayım gereğince $M' \in \mathrm{Red}_{A \to B}$ verir, dolayısıyla $M' N \in \mathrm{Red}_B$. $M N \to_\beta M N'$ adımı, $A$ için CR2 gereğince $N' \in \mathrm{Red}_A$ verir ve $\nu(N') < \nu(N)$, dolayısıyla tümevarım hipotezi gereğince $M N' \in \mathrm{Red}_B$.
 :::
 
+::: lean prop:stlc-reducible-sn
+:::
+
 Nötr terimlere CR3'te ihtiyaç duyulur. $M$ bir $\lambda x.P$ soyutlaması olsaydı, $M N$'nin kökte $(\lambda x.P) N \to_\beta P[x := N]$ adımı olurdu. Bu adım $M$ ya da $N$ içinde bir adım değildir. $M$'nin indirgenmiş terimleri üzerindeki varsayım bu adım hakkında bir şey söylemezdi. 2. adım bu durumu ele alır.
 
 ## 2. adım: soyutlamalar
@@ -89,6 +95,9 @@ $P \to_\beta P'$ ise her $N$ terimi ve $x$ değişkeni için $P[x := N] \to_\bet
 $\to_\beta$ tanımı üzerinde tümevarımla. Kökteki bir adım için $P = (\lambda y.Q) R$ ve $P' = Q[y := R]$ olsun. Burada $y$, $y \ne x$ ve $y \notin \operatorname{FV}(N)$ olacak biçimde yeniden adlandırılmıştır. O zaman $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$ olur. Bu terim $Q[x := N][y := R[x := N]]$ terimine adım atar ve yerine koyma lemması @thm:ulc-substitution-lemma gereğince bu terim $Q[y := R][x := N] = P'[x := N]$'dir. $P$'nin bir parçası içindeki adım, tümevarım hipotezi gereğince $P[x := N]$'nin aynı parçası içinde bir adım olur.
 :::
 
+::: lean lem:stlc-subst-step
+:::
+
 ::: lemma lem:stlc-abstraction (İndirgenebilir soyutlamalar)
 Her $N \in \mathrm{Red}_A$ için $P[x := N] \in \mathrm{Red}_B$ ise $\lambda x.P \in \mathrm{Red}_{A \to B}$.
 :::
@@ -101,6 +110,9 @@ $(\lambda x.P) N$ terimi nötrdür, dolayısıyla $B$ için CR3 gereğince tek a
 1. Kökteki adım $P[x := N]$ verir. Bu terim, $P$'nin özelliği gereğince $\mathrm{Red}_B$ içindedir.
 2. $P$ içindeki bir adım, $P \to_\beta P'$ olmak üzere $(\lambda x.P') N$ verir. Her $N'' \in \mathrm{Red}_A$ için @lem:stlc-subst-step gereğince $P[x := N''] \to_\beta P'[x := N'']$, dolayısıyla CR2 gereğince $P'[x := N''] \in \mathrm{Red}_B$. Yani $P'$ lemmadaki özelliği taşır ve $\nu(P') < \nu(P)$. Tümevarım hipotezi $(\lambda x.P') N \in \mathrm{Red}_B$ verir.
 3. $N$ içindeki bir adım, $N \to_\beta N'$ olmak üzere $(\lambda x.P) N'$ verir. O zaman CR2 gereğince $N' \in \mathrm{Red}_A$ ve $\nu(N') < \nu(N)$, dolayısıyla tümevarım hipotezi $(\lambda x.P) N' \in \mathrm{Red}_B$ verir.
+:::
+
+::: lean lem:stlc-abstraction
 :::
 
 ## 3. adım: her tipli terim indirgenebilirdir
@@ -123,6 +135,9 @@ Son kural ${\to}\mathrm{E}$ ise $M = P Q$ olur ve $\Gamma \vdash P : C \to B$, $
 Son kural fikri taşıyan ${\to}\mathrm{I}$ ise $M = \lambda y.P$ ve $B = C \to D$ olur ve $\Gamma, y : C \vdash P : D$ sağlanır. @prop:stlc-weakening ispatındaki gibi $y$'yi terimde ve türetimde yeniden adlandırın. Böylece $y$ her $x_i$'den farklı olur ve hiçbir $N_i$ içinde serbest olmaz. O zaman $M[\vec{x} := \vec{N}] = \lambda y.P[\vec{x} := \vec{N}]$. $N \in \mathrm{Red}_C$ olsun. @eq:stlc-simultaneous eşitliğinden $P[\vec{x} := \vec{N}][y := N] = P[\vec{x} := \vec{N}, y := N]$ ve $\Gamma, y : C \vdash P : D$ türetimi için, $\vec{N}, N$ listesiyle tümevarım hipotezi, bu terimin $\mathrm{Red}_D$ içinde olduğunu söyler. Dolayısıyla @lem:stlc-abstraction gereğince $\lambda y.P[\vec{x} := \vec{N}] \in \mathrm{Red}_{C \to D}$.
 :::
 
+::: lean thm:stlc-tait
+:::
+
 Tümevarım türetim üzerindedir ve ifade tüm yerine koymalar için aynı anda geçerlidir. Yerine koymanın nedeni budur: yalın “$\Gamma \vdash M : B$ ise $M \in \mathrm{Red}_B$” ifadesiyle ${\to}\mathrm{I}$ durumu $P[y := N] \in \mathrm{Red}_D$ gerektirirdi. Bu, $P$'nin kendisi hakkında değildir ve tümevarım hipotezi uygulanamazdı.
 
 ## 4. adım: güçlü normalleşme
@@ -133,6 +148,9 @@ Basit tipli λ-hesabının, Church ya da Curry biçiminde, her tiplenebilir teri
 
 ::: proof
 $x_1 : A_1, \dots, x_n : A_n \vdash M : B$ olsun. @prop:stlc-reducible-sn gereğince her $x_i$ değişkeni $\mathrm{Red}_{A_i}$ içindedir. Dolayısıyla $N_i = x_i$ ile @thm:stlc-tait, $M = M[x_1 := x_1, \dots, x_n := x_n] \in \mathrm{Red}_B$ verir ve CR1 gereğince $M \in \mathrm{SN}$. Church biçimindeki bir terimin silmesi güçlü normalleşendir ve indirgemelerinin her biri aynı uzunlukta bir indirgemeye silinir, dolayısıyla terim de güçlü normalleşendir.
+:::
+
+::: lean thm:stlc-strong-normalization
 :::
 
 Zayıf normalleşme (@thm:stlc-weak-normalization) yeniden çıkar ve daha fazlası da çıkar: her strateji normal biçime ulaşır ve Bölüm 1'deki Church-Rosser teoremi gereğince bu aynı normal biçimdir. Dolayısıyla iki tipli terim, ancak ve ancak normal biçimleri aynıysa β-çevrilebilirdir ve bu, ikisini de normalleştirerek karara bağlanabilir. Lean, tanımsal eşitliğini benzer biçimde, daha fazla kuralla, indirgemeyle kontrol eder. Yine de bu kontrol genel olarak bir karar yöntemi değildir ve Bölüm 12 buna geri döner.

@@ -1,7 +1,7 @@
 ---
 title: İleri hata ve geri hata
 source: content/C1-numerical-analysis/01-floating-point/06-flp-stability.md
-source_hash: "905eb824"
+source_hash: "f9bdce40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir algoritma, $y = f(x)$ değerinin yaklaşığı olarak $\hat{y}$ değerini he
 $\hat{y}$ değerinin bağıl **ileri hata**sı (forward error) $\lvert \hat{y} - y \rvert / \lvert y \rvert$ sayısıdır. $\hat{y}$ değerinin bağıl **geri hata**sı (backward error) şudur:
 $$ \eta(\hat{y}) = \inf \Bigl\{ \frac{\lvert \Delta x \rvert}{\lvert x \rvert} : f(x + \Delta x) = \hat{y} \Bigr\} , $$ {#eq:flp-backward-error}
 Yani $\hat{y}$ değerini kesin sonuç yapan veri değişimlerinin en küçük bağıl büyüklüğüdür. Böyle bir değişim yoksa değeri $+\infty$ olur. Veriler ve sonuçlar $\mathbb{R}^n$ ve $\mathbb{R}^m$ içinde ise mutlak değerlerin yerini normlar alır.
+:::
+
+::: lean def:flp-forward-backward
 :::
 
 İleri hata, cevabın ne kadar yanlış olduğunu sorar. Geri hata ise cevabın hangi problem için doğru olduğunu sorar. Bütün veriler için geri hatası $u$'nun makul bir katını aşmayan bir algoritma, A2'deki [[backward-stability|geriye doğru kararlılık]] özelliğine sahiptir (@def:nla-backward-stable).
@@ -49,6 +52,9 @@ $$ \frac{\lvert \hat{y} - y \rvert}{\lvert y \rvert} \le \Bigl\lvert \frac{x f'(
 İlk çarpan @prop:flp-kappa-derivative gereğince $\kappa_f(x)$'tir ve $C = M x^2 / (2 \lvert f(x) \rvert)$ olur.
 :::
 
+::: lean thm:flp-forward-backward
+:::
+
 Demek ki geriye doğru kararlı bir algoritma yaklaşık $\kappa_f(x) \, u$ kadar bir ileri hata verir. Hiçbir algoritma bundan daha azını vaat edemez, çünkü veriler zaten yuvarlanmıştır. Büyük bir ileri hata, kötü koşullu bir problemden ya da büyük bir geri hatadan gelir ve teorem bu ikisini birbirinden ayırır. Bir toplam için teorem @eq:flp-sum-forward eşitsizliğini geri verir (@exr:flp-condition-examples). Bu, A2'nin @eq:nla-rule kuralının tek değişkenli hâlidir.
 
 ## Kararsız bir indirgeme bağıntısı
@@ -72,6 +78,9 @@ return in
 Kısmi integrasyon şunu verir:
 $$ I_n = \Bigl[ x^{n} e^{x - 1} \Bigr]_0^1 - n \int_0^1 x^{n - 1} e^{x - 1} \, dx = 1 - n I_{n - 1} , $$
 ve $I_0 = 1 - e^{-1}$ olur. $0 < x < 1$ için $x < e^{x - 1} < 1$ olur. Bunu $x^{n}$ ile çarpıp integral alınca sınır elde edilir. İleri indirgemenin $\varepsilon_n$ hataları $\varepsilon_n = -n \varepsilon_{n - 1}$ eşitliğini sağlar, bu yüzden $\varepsilon_n = (-1)^{n} n! \, \varepsilon_0$ olur. Geriye doğru ise $\varepsilon_{k - 1} = -\varepsilon_k / k$ eşitliğini sağlarlar, bu yüzden $\varepsilon_n = (-1)^{m - n} \varepsilon_m \, n!/m!$ olur.
+:::
+
+::: lean prop:flp-recurrence-unstable
 :::
 
 Saklanan $I_0$ değeri olması gerekenden $1.24 \cdot 10^{-17}$ kadar küçüktür ve $20!$ çarpı bu sayı $30.24$ eder. Bu, hesaplanan $I_{20}$ değerinin hatasıyla dört basamağa kadar aynıdır. İleri indirgeme kararsızdır: $I_0 \mapsto I_{20}$ dönüşümünün koşul sayısı $10^{19}$'un üzerindedir. Geriye doğru çarpan $n!/m!$ olduğu için $I_m = 0$ tahmini bile işe yarar:

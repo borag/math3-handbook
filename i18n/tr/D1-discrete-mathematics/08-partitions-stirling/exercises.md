@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/08-partitions-stirling/exercises.md
-source_hash: "7eaccc18"
+source_hash: "95df497a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,6 +74,9 @@ Mathlib'de sonlu bir `α` tipinin bir permütasyonu `σ : Equiv.Perm α` ile gö
 2. `(1 : Equiv.Perm (Fin 5)).cycleType = 0` eşitliğini `Equiv.Perm.cycleType_one` ile ispatlayın ve ne anlama geldiğini söyleyin.
 3. @thm:stirling-second-recurrence teoremini `Nat.stirlingSecond_succ_succ` ile Lean'de yazın ve `Nat.stirlingSecond 6 3 = 90` ile `Nat.stirlingFirst 5 2 = 50` eşitliklerini ispatlayın.
 4. `Equiv.Perm.isConj_iff_cycleType_eq` teoremi, $\sigma$ ve $\tau$ permütasyonlarının devir tipinin aynı olmasının, bir $\pi$ permütasyonu için $\tau = \pi \sigma \pi^{-1}$ olmasıyla denk olduğunu söyler. Bir yönü kâğıt üzerinde ispatlayın: $\tau = \pi \sigma \pi^{-1}$ ise ve $(a_1 \; \cdots \; a_\ell)$, $\sigma$'nın bir devri ise, $(\pi(a_1) \; \cdots \; \pi(a_\ell))$ da $\tau$'nun bir devridir.
+:::
+
+::: lean exr:ptn-lean
 :::
 
 ::: exercise exr:ptn-stirling-binomial {level=3}

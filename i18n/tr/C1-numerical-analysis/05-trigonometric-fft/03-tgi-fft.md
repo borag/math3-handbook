@@ -1,7 +1,7 @@
 ---
 title: Radix-2 algoritması
 source: content/C1-numerical-analysis/05-trigonometric-fft/03-tgi-fft.md
-source_hash: "1126d87c"
+source_hash: "118f70f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tek bir $\omega_N^{-k} O_k$ çarpımı iki çıktıya hizmet eder.
 
 ::: definition def:tgi-butterfly (Kelebek)
 $w$ döndürme çarpanlı **kelebek** (butterfly), $\mathbb{C}^{2}$ üzerinde $(a, b) \mapsto (a + wb, \; a - wb)$ dönüşümüdür. Bir karmaşık çarpmaya ve iki karmaşık toplamaya mal olur.
+:::
+
+::: lean def:tgi-butterfly
 :::
 
 Ad, birbirini kesen iki çizgiden oluşan diyagramının biçiminden gelir. Go dilindeki `FFTRecursive` fonksiyonu @eq:tgi-butterfly ile verilen formülü izler:
@@ -49,6 +52,9 @@ $N = 2^{p}$ olsun. 1 uzunluğundaki dönüşümlere kadar uygulanan @eq:tgi-butt
 1 uzunluğundaki dönüşüm $F_0 = f_0$'dır ve hiçbir işlem gerektirmez. $p \ge 1$ olmak üzere $N = 2^{p}$ için @eq:tgi-butterfly, @eq:tgi-split sayesinde doğrudur ve $N/2$ uzunluğunda iki dönüşüm ile $N/2$ kelebek kullanır. Bu yüzden kelebek sayısı $B(N)$ için $B(1) = 0$ ve $B(N) = 2B(N/2) + N/2$ sağlanır. Buradan $B(N)/N = B(N/2)/(N/2) + \frac{1}{2}$ olur, yani $B(N)/N = p/2$ ve $B(N) = \frac{N}{2} p$ bulunur.
 :::
 
+::: lean thm:tgi-fft-count
+:::
+
 Bu sayıma $w = 1$ olan kelebekler de dahildir. Bunlardan $N - 1$ tane vardır: özyinelemede uzunluğu en az 2 olan $N - 1$ dönüşümün her birinde bir tane. Bu yüzden önemsiz olmayan çarpma sayısı $\frac{N}{2} \log_2 N - N + 1$'dir. Bir karmaşık çarpma 4 gerçek çarpmaya ve 2 gerçek toplamaya mal olur, dolayısıyla FFT yaklaşık $5 N \log_2 N$ gerçek işlem ister. @fig:tgi-cost sayıları karşılaştırır.
 
 ::: figure fig:tgi-cost {fig=c1-tgi-cost width=0.95}
@@ -63,6 +69,9 @@ Bu sayıma $w = 1$ olan kelebekler de dahildir. Bunlardan $N - 1$ tane vardır: 
 
 ::: definition def:tgi-bit-reversal (Bit tersleme permütasyonu)
 $N = 2^{p}$ olsun ve $j = b_{p - 1} 2^{p - 1} + \dots + b_1 2 + b_0$ yazalım; burada $b_i \in \{0, 1\}$ bitlerdir. Bit terslemesi $r(j) = b_0 2^{p - 1} + b_1 2^{p - 2} + \dots + b_{p - 1}$'dir. $N$ uzunluğundaki bir vektörün **bit tersleme permütasyonu** (bit-reversal permutation), $j$ indisli elemanı $r(j)$ indisine taşır.
+:::
+
+::: lean def:tgi-bit-reversal
 :::
 
 $r(r(j)) = j$ olduğundan permütasyonun tersi kendisidir. Her $j < r(j)$ için $f_j$ ile $f_{r(j)}$'nin yerleri değiştirilir ve permütasyon böylece yerinde yapılır. @fig:tgi-bit-reversal bunu $N = 16$ için gösterir.

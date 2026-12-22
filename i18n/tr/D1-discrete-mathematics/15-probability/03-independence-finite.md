@@ -1,7 +1,7 @@
 ---
 title: Bağımsızlık
 source: content/D1-discrete-mathematics/15-probability/03-independence-finite.md
-source_hash: "6d93077c"
+source_hash: "8c10eaae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\mathbb{P}(B) > 0$ ise $\mathbb{P}(A \mid B) = \mathbb{P}(A)$ koşulu, $B$'nin 
 $\mathbb{P}(A \cap B) = \mathbb{P}(A) \, \mathbb{P}(B)$ olduğunda $A$ ve $B$ olaylarına **bağımsız** (independent) denir. $A_1, \dots, A_k$ olayları, $m \ge 2$ olmak üzere $i_1 < \dots < i_m$ olan her indis seçimi için aşağıdaki eşitlik sağlandığında bağımsızdır:
 $$ \mathbb{P}(A_{i_1} \cap \dots \cap A_{i_m}) = \mathbb{P}(A_{i_1}) \cdots \mathbb{P}(A_{i_m}) $$
 Bu eşitlik $m = 2$ için sağlandığında olaylar ikişer ikişer bağımsızdır.
+:::
+
+::: lean def:independent-events
 :::
 
 Bağımsızlık sayıların bir özelliğidir ve birbiriyle bağlantılı görünen olaylar için de geçerli olabilir. İki zar için $A$ “kırmızı zar 6 gelir” olayı, $S$ de “toplam 7'dir” olayı olsun. O zaman $A \cap S = \{(6, 1)\}$ olur; dolayısıyla $\mathbb{P}(A \cap S) = 1/36 = \frac{1}{6} \cdot \frac{1}{6}$'dır ve $A$ ile $S$ bağımsızdır. 7 yerine 12 toplamı için bağımsız değildirler: $\mathbb{P}(A \cap \{\text{toplam } 12\}) = 1/36$'dır, ama çarpım $\frac{1}{6} \cdot \frac{1}{36}$'dır.
@@ -44,6 +47,9 @@ $(\Omega_1, p_1), \dots, (\Omega_n, p_n)$ sonlu olasılık uzayları olsun. Bunl
 $$ p(\omega_1, \dots, \omega_n) = p_1(\omega_1) \, p_2(\omega_2) \cdots p_n(\omega_n) . $$
 :::
 
+::: lean def:dp-product-space
+:::
+
 Çarpımın ağırlıklarının toplamı 1'dir, çünkü çarpımların toplamı $\sum_{\omega_i} p_i(\omega_i) = 1$ toplamlarının çarpımıdır. Ağırlıkları $p(1) = q$ ve $p(0) = 1 - q$ olan $\{0, 1\}$ uzayının $n$ kopyasının çarpımı, her birinin başarı olasılığı $q$ olan $n$ bağımsız denemenin modelidir. Kısım 6 bu modeldeki başarıları sayar.
 
 ::: proposition prop:dp-product-independent (Farklı koordinatlar bağımsızdır)
@@ -54,6 +60,9 @@ $$ p(\omega_1, \dots, \omega_n) = p_1(\omega_1) \, p_2(\omega_2) \cdots p_n(\ome
 $i_1 < \dots < i_m$ indislerini alın ve öteki her $i$ indisi için $E_i = \Omega_i$ koyun. $A_{i_1} \cap \dots \cap A_{i_m}$ kesişimi $E_1 \times \dots \times E_n$ kutusudur. Bir kutu üzerinde çarpım ağırlıklarının toplamı, toplamların çarpımıdır:
 $$ \sum_{\omega_1 \in E_1} \cdots \sum_{\omega_n \in E_n} p_1(\omega_1) \cdots p_n(\omega_n) = \prod_{i=1}^{n} \mathbb{P}_i(E_i) . $$
 $E_i = \Omega_i$ olan çarpanlar 1'e eşittir. Bu, $m = 1$ için $\mathbb{P}(A_i) = \mathbb{P}_i(E_i)$ eşitliğini, genel durumda ise @def:independent-events tanımındaki çarpım formülünü verir.
+:::
+
+::: lean prop:dp-product-independent
 :::
 
 @fig:sample-space-dice içindeki resmin iki zarı, $\{1, \dots, 6\}$ üzerindeki iki düzgün uzayın çarpımıdır. Bu yüzden kırmızı zarla ilgili her olay, mavi zarla ilgili her olaydan bağımsızdır.

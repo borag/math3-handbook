@@ -1,7 +1,7 @@
 ---
 title: Eyer noktası yöntemi
 source: content/D2-combinatorics/11-coefficient-asymptotics/05-acf-saddle-point.md
-source_hash: "1e977540"
+source_hash: "80639cb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Eyer noktası sınırıyla karşılaştırıldığında bu tahmin, sınırı $\s
 
 Öngörü, tepe dar olduğunda ve çemberin geri kalanı çok az katkı yaptığında geçerlidir. W. K. Hayman koşulları 1956'da buldu [@hayman1956].
 
-::: theorem thm:acf-saddle-point (Hayman eyer noktası teoremi)
+::: theorem thm:acf-saddle-point (Hayman eyer noktası teoremi) {lean="none: Hayman's theorem, long"}
 $A(z) = \sum a_k z^k$ serisinin yakınsaklık yarıçapı $R$ olsun, öyle ki $0 < R \le \infty$ ve $R$'ye yakın $r$ için $A(r) > 0$ olsun. $r \to R$ iken aşağıdakileri sağlayan, $0 < \delta(r) < \pi$ koşuluna uyan bir $\delta(r)$ fonksiyonu bulunduğunu varsayın:
 
 1. $b(r) \to \infty$;

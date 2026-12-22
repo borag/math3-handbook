@@ -1,7 +1,7 @@
 ---
 title: Edmonds'ın çiçek algoritması
 source: content/D3-graph-theory/02-general-matchings/06-gmat-blossom.md
-source_hash: "90c4e9b2"
+source_hash: "8563f8aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Arama, ağaçları bütün serbest köşelerden aynı anda büyütür. Ağacın 
 
 ::: definition def:gmat-alternating-tree (Alterne orman)
 $M$, $G$'nin bir eşlemesi olsun. $M$ için bir **alterne orman** (alternating forest), $G$ içinde şu özelliklere sahip bir $F$ ormanıdır. $F$'nin her ağacı tek bir serbest köşe içerir ve bu köşe ağacın köküdür. Köke uzaklığı çift sayı olan köşeye çift köşe, köke uzaklığı tek sayı olan köşeye tek köşe denir. Her tek köşenin $F$ içinde tam iki komşusu vardır: ebeveyni ve tek çocuğu olan, $M$ içindeki eşi. $F$'nin bir ağacına **alterne ağaç** (alternating tree) denir.
+:::
+
+::: lean def:gmat-alternating-tree
 :::
 
 Bir alterne ağaçta kökten herhangi bir köşeye giden yol alternedir. Yol, $M$ dışındaki bir ayrıtla başlar ve kök dışındaki her çift köşeye $M$'nin bir ayrıtıyla ulaşır. @fig:gmat-alternating-tree iki ağaçlı bir orman gösteriyor.
@@ -46,7 +49,7 @@ Yukarıdaki son durumda uzunluğu tek sayı olan döngü, tabanı $b$ olan bir �
 $M = \{ub, c_1 c_2, c_3 c_4, hg\}$ ile $r$ ve $f$ serbest köşelerinden başlayan arama. $r$'nin ağacında $u$, $c_1$ ve $c_4$ tek köşeler, $b$, $c_2$ ve $c_3$ çift köşelerdir. $c_2 c_3$ ayrıtı, tabanı $b$ ve sapı $r\,u\,b$ olan gölgeli çiçeği kapatır.
 :::
 
-::: theorem thm:gmat-shrinking (Daraltma lemması)
+::: theorem thm:gmat-shrinking (Daraltma lemması) {lean="none: needs the contraction of a blossom and alternating paths; the proof is long"}
 $B$, tabanı $b$ serbest olan ya da $b$ köşesi $B$ ile yalnızca $b$'de kesişen çift uzunlukta alterne bir yolla bir serbest köşeye bağlanan, $M$ için bir çiçek olsun. O zaman $M$ ancak ve ancak $M/B$, $G/B$'nin bir en büyük eşlemesiyse $G$'nin bir en büyük eşlemesidir.
 :::
 
@@ -103,7 +106,7 @@ for len(s.queue) > 0 {
 
 `shrink` fonksiyonu tabanı, $u$ ve $v$'den köke giden yollardaki ilk ortak taban olarak bulur. Döngü boyunca ebeveyn işaretçilerini kaydeder, böylece `flip` daha sonra bir artırıcı yolu çiçekten yükseltebilir. @fig:gmat-blossom içinde kuyrukta önce $r$ ve $f$ bulunur. $b$ köşesi $c_1$ ve $c_4$'ü tek köşe yapar, sonra $c_2$ kendi ağacındaki $c_3$ çift köşesini bulur. Daraltmadan sonra $c_1$ çifttir ve $f$'nin ağacındaki $h$ çift köşesine giden ayrıtı, @fig:gmat-shrink içindeki yolu verir.
 
-::: theorem thm:gmat-blossom-correct (Çiçek algoritması doğrudur)
+::: theorem thm:gmat-blossom-correct (Çiçek algoritması doğrudur) {lean="none: a statement about the blossom algorithm, and Mathlib has no model of it"}
 @alg:gmat-blossom bir en büyük $M$ eşlemesi döndürür. Son ormanının tek köşelerinin $A$ kümesi bir engeldir.
 :::
 

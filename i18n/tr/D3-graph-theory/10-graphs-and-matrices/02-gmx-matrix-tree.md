@@ -1,7 +1,7 @@
 ---
 title: Matris-ağaç teoremi
 source: content/D3-graph-theory/10-graphs-and-matrices/02-gmx-matrix-tree.md
-source_hash: "322822d2"
+source_hash: "1619538f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1, bir çizgenin kapsayan ağaç sayısının Laplace matrisinin bir minörü o
 
 $M$ bir $k \times m$ matris, $N$ bir $m \times k$ matris olsun. O zaman $MN$, $k$ boyutlu bir kare matristir. $|S| = k$ olan bir $S \subseteq \{1, \dots, m\}$ kümesi için $M_S$, $M$'nin $S$ içindeki sütunlarından oluşan kare matris, $N^S$ ise $N$'nin $S$ içindeki satırlarından oluşan kare matris olsun. İkisinde de sıra artan sıradır. $\det(MN)$ değerini bu minörler üzerinden yazan formüle **Cauchy-Binet formülü** (Cauchy-Binet formula) denir.
 
-::: theorem thm:gmx-cauchy-binet (Cauchy-Binet formülü)
+::: theorem thm:gmx-cauchy-binet (Cauchy-Binet formülü) {lean="none: the Cauchy-Binet formula is not in Mathlib; the proof is long"}
 $M$ bir $k \times m$ matris, $N$ bir $m \times k$ matris olsun. O zaman
 $$ \det(MN) = \sum_{S} \det(M_S) \det(N^S) , $$ {#eq:gmx-cauchy-binet}
 burada toplam, boyutu $k$ olan $S \subseteq \{1, \dots, m\}$ kümeleri üzerinden alınır. $k > m$ ise toplam boştur ve $\det(MN) = 0$ olur.
@@ -30,7 +30,7 @@ $k = m$ için formül, $\det(MN) = \det M \det N$ çarpım kuralıdır (@thm:det
 
 Bu kısımda ve sonrakinde bir çizgenin çoklu ayrıtları olabilir, ama ilmek olamaz. O zaman $a_{ij}$, $i$ ile $j$'yi birleştiren ayrıtların sayısıdır ve A1'deki $L = B^{\mathsf T}B$ ispatı değişmeden çalışır. Her ayrıta bir yön verin ve $B$ geliş matrisi olsun. Bir $v$ köşesi için $B_v$, $B$'nin $v$ sütunu silinmiş hâli olsun. $n - 1$ ayrıttan oluşan bir $F$ kümesi için $B_v[F]$, $B_v$'nin $F$ içindeki satırlarından oluşan kare matris olsun.
 
-::: proposition prop:gmx-incidence-minors (Geliş matrisinin minörleri)
+::: proposition prop:gmx-incidence-minors (Geliş matrisinin minörleri) {lean="none: needs the minors of the incidence matrix and spanning trees; the proof is long"}
 $F$, $G$'nin $n - 1$ ayrıttan oluşan bir kümesi olsun. $F$ bir kapsayan ağacın ayrıt kümesiyse $\det B_v[F] = \pm 1$ olur. Aksi hâlde $\det B_v[F] = 0$ olur.
 :::
 
@@ -44,7 +44,7 @@ $F$'nin bir $T$ kapsayan ağacı olduğunu varsayalım. $n$ üzerinden tümevar�
 
 D1'de olduğu gibi, $G$'nin **kapsayan ağaç sayısı**nı (number of spanning trees) $\tau(G)$ ile gösteririz. $L_v$, $L$ Laplace matrisinin $v$ satırı ve sütunu silinmiş hâli olsun. Kirchhoff'un [@kirchhoff1847] **matris-ağaç teoremi** (matrix-tree theorem), $\det L_v = \tau(G)$ olduğunu söyler.
 
-::: theorem thm:gmx-matrix-tree (Matris-ağaç teoremi)
+::: theorem thm:gmx-matrix-tree (Matris-ağaç teoremi) {lean="none: the matrix-tree theorem is not in Mathlib, and it rests on the Cauchy-Binet formula"}
 $G$ çoklu ayrıtları olabilen bir çizge, $L$ de Laplace matrisi olsun.
 
 1. Her $v$ köşesi için $\tau(G) = \det L_v$.
@@ -66,7 +66,7 @@ $K_4$'ten $34$ ayrıtı çıkarılınca kalan çizgenin üç ayrıtlı on kümes
 
 $L$'nin özdeğerleri aynı sayıyı verir.
 
-::: theorem thm:gmx-laplacian-eigenvalues-trees (Laplace spektrumundan ağaçlar)
+::: theorem thm:gmx-laplacian-eigenvalues-trees (Laplace spektrumundan ağaçlar) {lean="none: rests on the matrix-tree theorem"}
 $G$'nin Laplace özdeğerleri $0 = \mu_1 \le \mu_2 \le \dots \le \mu_n$ olsun. O zaman
 $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 :::
@@ -75,7 +75,7 @@ $$ \tau(G) = \frac{1}{n}\, \mu_2 \mu_3 \cdots \mu_n . $$
 @prop:eig-charpoly-coefficients gereğince $\det(xI - L)$ içinde $x$'in katsayısı $(-1)^{n-1} s_{n-1}$'dir; burada $s_{n-1}$, boyutu $n - 1$ olan esas minörlerin toplamıdır. Bunlar $\det L_v$ olan $n$ sayıdır, dolayısıyla $s_{n-1} = n\,\tau(G)$. Öte yandan $\det(xI - L) = x(x - \mu_2) \cdots (x - \mu_n)$ ve $x$'in katsayısı $(-1)^{n-1} \mu_2 \cdots \mu_n$'dir.
 :::
 
-::: corollary cor:gmx-cayley-third (Cayley formülü yeniden)
+::: corollary cor:gmx-cayley-third (Cayley formülü yeniden) {lean="none: rests on the matrix-tree theorem"}
 $\tau(K_n) = n^{n-2}$.
 :::
 

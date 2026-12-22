@@ -1,7 +1,7 @@
 ---
 title: Tekrarlı seçimler
 source: content/D1-discrete-mathematics/02-permutations-combinations/03-selections-with-repetition.md
-source_hash: "12b5d591"
+source_hash: "190ac2a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir dükkân 4 çeşit donut satıyor, her çeşitten bol miktarda var ve biz 6 
 
 ::: definition def:multiset-selection (Tekrarlı seçim)
 $A$ sonlu bir küme ve $k \ge 0$ olsun. $\sum_{a \in A} m(a) = k$ olacak biçimdeki bir $m \colon A \to \{0, 1, 2, \dots\}$ fonksiyonuna $A$ üzerinde bir $k$-**çoklu küme** (multiset) ya da $A$'nın $k$ elemanının tekrarlı bir seçimi denir. $m(a)$ sayısı $a$'nın katlılığıdır.
+:::
+
+::: lean def:multiset-selection
 :::
 
 Bir donut kutusu, 4 çeşitten oluşan küme üzerinde bir 6-çoklu kümedir: $m(a)$, $a$ çeşidinden donutların sayısıdır. Bir çoklu kümeyi, elemanlarını artan sırada ve tekrarlı olarak yazarak gösteririz. Örneğin $\{1, 1, 3, 4, 4, 4\}$, $m(1) = 2$, $m(2) = 0$, $m(3) = 1$ ve $m(4) = 3$ demektir. $A = [n]$ ise $A$ üzerindeki $k$-çoklu kümeler,
@@ -56,6 +59,9 @@ $1 \le n \le k$ olsun. @eq:sel-solutions denkleminin $x_i \ge 1$ tam sayıların
 
 ::: proof
 $y_i = x_i - 1$ alın. O zaman $x_i \ge 1$ olması ile $y_i \ge 0$ olması aynı şeydir ve denklem $y_1 + \cdots + y_n = k - n$ olur. $(x_i) \mapsto (y_i)$ dönüşümü iki çözüm kümesi arasında birebir örten bir fonksiyondur ve tersi $y_i \mapsto y_i + 1$'dir. @thm:stars-and-bars gereğince $\binom{n + (k - n) - 1}{n - 1} = \binom{k - 1}{n - 1}$ çözüm vardır.
+:::
+
+::: lean cor:sel-positive
 :::
 
 Aynı yerine koyma, her türlü alt sınırı halleder. Bu sonucun ikinci bir ispatı da vardır: $k$ yıldızlık bir sırada $k - 1$ boşluk vardır ve bir pozitif çözüm, $n - 1$ çubuğu farklı boşluklara yerleştirir. Üst sınırlar daha zordur. @exr:sel-nonneg-solutions, bir üst sınırı bozan çözümleri tümleyen yoluyla çıkarır. Bölüm 5 ise birçok üst sınırı aynı anda ele alır.

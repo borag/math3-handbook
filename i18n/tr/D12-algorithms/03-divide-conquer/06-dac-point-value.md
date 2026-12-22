@@ -1,7 +1,7 @@
 ---
 title: Değerlerle polinomlar
 source: content/D12-algorithms/03-divide-conquer/06-dac-point-value.md
-source_hash: "0f29dc8f"
+source_hash: "14281a6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$
 A(x) = \sum_{i=0}^{n-1} y_i \prod_{j \ne i} \frac{x - x_j}{x_i - x_j}
 $$
 en çok $n - 1$ dereceli bir polinomdur. $i$ için olan çarpım $x_i$'de 1, diğer her $x_j$ noktasında 0'dır. Bu yüzden $A(x_i) = y_i$ olur. Teklik: $A$ ve $A'$ ikisi de koşulu sağlıyorsa, $A - A'$ polinomunun derecesi $n$'den küçüktür ve $x_0, \dots, x_{n-1}$ olmak üzere $n$ kökü vardır. Derecesi $d$ olan sıfırdan farklı bir polinomun en çok $d$ kökü vardır, bu yüzden $A - A' = 0$ olur.
+:::
+
+::: lean prop:dac-interpolation
 :::
 
 Değerlerden katsayıları bulmaya interpolasyon yapmak denir. Böylece değerlerle çarpımın üç adımı vardır: $A$ ve $B$'yi $2n - 1$ noktada hesaplamak, değerleri çarpmak ve $C$'yi interpolasyonla bulmak. Ortadaki adım $O(n)$ işlem ister. Her noktada Horner algoritmasını ve Lagrange formülünü kullanırsak ilk ve son adım $\Theta(n^2)$ işlem ister. Bu, evrişim formülünden daha iyi değildir. Kazanç, hesaplamayı ve interpolasyonu hızlı yapan bir nokta seçiminden gelmelidir. $\pm x$ noktaları yardım eder: $A(x) = A_e(x^2) + x A_o(x^2)$ olur. Burada $A_e$ ve $A_o$, $A$'nın çift ve tek indisli katsayılarından oluşan polinomlardır. Böylece $x$ ve $-x$ noktalarındaki değerler, $x^2$ noktasındaki $A_e$ ve $A_o$ işini paylaşır. Bu bölmeyi her düzeyde yinelemek için kareler de yine $\pm x^2$ çiftleri hâlinde gelmelidir. Birim kökler bu özelliğe sahiptir.

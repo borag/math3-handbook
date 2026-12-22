@@ -1,7 +1,7 @@
 ---
 title: Bölüntüler arasındaki eşlemeler
 source: content/D2-combinatorics/05-partition-identities/02-ptid-bijections.md
-source_hash: "d4b1dcb6"
+source_hash: "6142749c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Pay olan $(q^k; q^k)_\infty$, $k$'nin katları $m$ üzerinden $1 - q^m$ çarpanl
 
 Glaisher dönüşümü, bir parçanın kopya sayısını $k$ tabanında yazar. Her pozitif $b$ tam sayısı, $k \nmid a$ olan tek bir $a$ ve tek bir $i \ge 0$ için $a k^i$ biçimindedir: bölüm tam sayı olduğu sürece $b$'yi $k$'ye bölün. Her $c \ge 0$ sayısının, $0 \le c_i < k$ basamaklarıyla, tek bir $c = c_0 + c_1 k + c_2 k^2 + \dots$ açılımı vardır.
 
-::: theorem thm:ptid-glaisher (Glaisher eşlemesi)
+::: theorem thm:ptid-glaisher (Glaisher eşlemesi) {lean="none: Mathlib has the count, already tied as prop:ptid-k-regular. The map `G_k`, with base-`k` digits of the multiplicities, is long"}
 $k \ge 2$ olsun. $\lambda$, $n$'nin $k$'ye bölünen parçası olmayan bir bölüntüsü olsun ve $a$ parçası $0 \le c_i < k$ basamaklarıyla $c = c_0 + c_1 k + c_2 k^2 + \dots$ kez geçsin. Bu $c$ parçayı, her $i$ için $c_i$ tane $a k^i$ parçasıyla değiştirin. Bu, $n$'nin $k$'ye bölünen parçası olmayan bölüntülerinden $n$'nin hiçbir parçası $k$ ya da daha çok kez geçmeyen bölüntülerine bir $G_k$ eşlemesi verir.
 :::
 

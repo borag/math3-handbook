@@ -1,7 +1,7 @@
 ---
 title: Turnuvalar ve Hamilton yolları
 source: content/D3-graph-theory/09-directed-graphs/03-dig-tournaments.md
-source_hash: "e1afc820"
+source_hash: "c0a6d29e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $u \to v$ ve $v \to w$ olduğunda $u \to w$ olan bir turnuvaya **geçişli turnu
 
 Bir $v_1, \dots, v_n$ doğrusal sıralaması bir geçişli turnuva verir: $i < j$ iken $v_i \to v_j$. Aşağıdaki önerme, her geçişli turnuvanın bu yolla ortaya çıktığını söyler.
 
-::: proposition prop:dig-transitive (Geçişli turnuvalar)
+::: proposition prop:dig-transitive (Geçişli turnuvalar) {lean="none: Mathlib has no tournaments, and its Digraph library has no walks or cycles"}
 $n$ köşeli bir $T$ turnuvası için aşağıdakiler denktir:
 
 1. $T$ geçişlidir;
@@ -50,7 +50,7 @@ Yani izomorfizma farkıyla $n$ köşeli tek bir geçişli turnuva vardır ve $n$
 
 Yönlü bir çizgenin [Hamilton yolu]{.idx}, bütün köşelerinden geçen yönlü bir yoldur. Hamilton döngüsü ise bütün köşelerinden geçen yönlü bir döngüdür. Bölüm 4, bunları çizgelerde bulmanın ne kadar zor olduğunu gösterdi. Turnuvalarda yol her zaman vardır. L. Rédei bunu 1934'te ispatladı [@redei1934].
 
-::: theorem thm:dig-redei (Rédei teoremi)
+::: theorem thm:dig-redei (Rédei teoremi) {lean="none: Mathlib has no tournaments, and its Digraph library has no paths"}
 Her turnuvanın bir Hamilton yolu vardır.
 :::
 
@@ -96,13 +96,13 @@ for v := range n {
 
 Bir Hamilton döngüsü her köşeden geçer, bu yüzden böyle bir döngüsü olan turnuva güçlü bağlantılıdır. P. Camion bunun tersini 1959'da ispatladı [@camion1959].
 
-::: theorem thm:dig-camion (Camion teoremi)
+::: theorem thm:dig-camion (Camion teoremi) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 En az üç köşeli bir turnuvanın ancak ve ancak güçlü bağlantılı ise bir Hamilton döngüsü vardır.
 :::
 
 J. W. Moon 1966'da daha güçlü bir sonuç ispatladı [@moon1966]. $n$ köşeli yönlü bir çizgenin her köşesi $3, 4, \dots, n$ uzunluklarının her birinde bir yönlü döngü üzerinde yer alıyorsa bu çizgeye [köşe-pansiklik]{.idx} denir.
 
-::: theorem thm:dig-moon (Moon teoremi)
+::: theorem thm:dig-moon (Moon teoremi) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 En az üç köşeli her güçlü bağlantılı turnuva köşe-pansikliktir.
 :::
 

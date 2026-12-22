@@ -1,7 +1,7 @@
 ---
 title: Simetrik kuvvetler
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/07-wedge-symmetric.md
-source_hash: "0ce828d8"
+source_hash: "415b4794"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $k$-doğrusal bir $f : V^k \to W$ dönüşümü, her $\sigma$ permütasyonu içi
 
 ::: definition def:wedge-symmetric-power (Simetrik kuvvet)
 $V$, $F$ üzerinde bir vektör uzayı ve $k \ge 1$ olsun. $(v_1, \dots, v_k) \mapsto v_1 v_2 \cdots v_k$ biçiminde yazılan simetrik $k$-doğrusal bir $V^k \to S^k V$ dönüşümüyle birlikte verilen ve şu evrensel özelliği taşıyan bir $S^k V$ vektör uzayına **simetrik kuvvet** (symmetric power) denir: her $W$ vektör uzayı ve her simetrik $k$-doğrusal $f : V^k \to W$ dönüşümü için, her $v_1, \dots, v_k$ için $L(v_1 \cdots v_k) = f(v_1, \dots, v_k)$ olan tek bir $L : S^k V \to W$ doğrusal dönüşümü vardır. $S^0 V = F$ olarak tanımlarız.
+:::
+
+::: lean def:wedge-symmetric-power
 :::
 
 Kuruluş, @prop:wedge-construction önermesindekinin başka bir alt uzayla yapılanıdır: $S^k V$, $V^{\otimes k}$'nın $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$ farklarının gerdiği alt uzaya göre bölüm uzayıdır; burada noktalar iki tarafta da aynı vektörleri gösterir. İspat aynıdır; @exr:wedge-symmetric-construction alıştırması onu yazmanızı ister. $S^k V$ içinde çarpanlar değişmelidir, bu yüzden taban vektörlerinin bir çarpımı yalnızca her $e_i$'nin kaç kez geçtiğine bağlıdır. $a_i \ge 0$ olan $a = (a_1, \dots, a_n)$ için, $a_i$ tane $e_i$ çarpanı olan çarpımı $e^a = e_1^{a_1} \cdots e_n^{a_n}$ ile gösteririz.

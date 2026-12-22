@@ -1,7 +1,7 @@
 ---
 title: Alt uzay zincirleri ve q-sayma
 source: content/D2-combinatorics/04-q-analogues/06-qan-chains.md
-source_hash: "c901f0af"
+source_hash: "bd5324a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\mathbb{F}_2^3$ uzayının alt uzayları, kapsamaya göre sıralanmış hâlde.
 
 $[n]$ kümesinin alt kümelerinin, her sıralama için bir tane olmak üzere $n!$ maksimal zinciri vardır. Alt uzaylarda faktöriyel, $q$-faktöriyele dönüşür.
 
-::: theorem thm:qan-maximal-chains (Alt uzayların maksimal zincirleri)
+::: theorem thm:qan-maximal-chains (Alt uzayların maksimal zincirleri) {lean="none: rests on thm:qan-subspace-count"}
 $\mathbb{F}_p^n$ uzayının alt uzaylarının maksimal zincirlerinin sayısı $[n]_p!$'dir.
 :::
 
@@ -41,11 +41,14 @@ $k_1, \dots, k_r \ge 0$ sayılarının toplamı $n$ olsun. Şu orana **q-multino
 $$ \binom{n}{k_1, \dots, k_r}_q = \frac{[n]_q!}{[k_1]_q! \, [k_2]_q! \cdots [k_r]_q!} . $$ {#eq:qan-q-multinomial}
 :::
 
+::: lean def:qan-q-multinomial
+:::
+
 $r = 2$ için bu, $\binom{n}{k_1}_q$ Gauss binom katsayısıdır. Gauss binomlarının çarpımında faktöriyelleri sadeleştirin:
 $$ \binom{n}{k_1, \dots, k_r}_q = \binom{k_1 + k_2}{k_2}_q \binom{k_1 + k_2 + k_3}{k_3}_q \cdots \binom{n}{k_r}_q . $$ {#eq:qan-multinomial-product}
 Demek ki $q$-multinom katsayısı, negatif olmayan tam sayı katsayılı bir polinomdur ve $q = 1$ için değeri multinom katsayısıdır. Gauss binomunun iki anlamı buraya da geçer.
 
-::: proposition prop:qan-multinomial-meaning (q-multinomun iki anlamı)
+::: proposition prop:qan-multinomial-meaning (q-multinomun iki anlamı) {lean="none: rests on the words and the subspace counts with flags"}
 $k_1, \dots, k_r \ge 0$ sayılarının toplamı $n$ olsun.
 
 1. Her $j$ için $j$ harfinden $k_j$ tane içeren $u$ kelimeleri üzerinde $\sum_u q^{\operatorname{inv}(u)} = \binom{n}{k_1, \dots, k_r}_q$ olur.

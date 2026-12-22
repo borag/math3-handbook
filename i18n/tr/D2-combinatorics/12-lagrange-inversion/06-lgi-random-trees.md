@@ -1,7 +1,7 @@
 ---
 title: Rastgele ağaçlar
 source: content/D2-combinatorics/12-lagrange-inversion/06-lgi-random-trees.md
-source_hash: "1402af21"
+source_hash: "10df499d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Toplam döl $N = Z_0 + Z_1 + Z_2 + \dots$, ağacın düğüm sayısıdır ve $\i
 $$ \mathbb{E}\bigl[x^N ; N < \infty\bigr] = \sum_t \Bigl( \prod_v p_{c(v)} \Bigr) x^{\lvert t \rvert} . $$
 Bu, @sec:lgi-plane-trees kısmındaki ağaçlarla ispatın, ağırlıkları $\phi_k = p_k$ alınmış $S$ serisidir. Dolayısıyla bu seri, $T = x \, \phi(T)$ denkleminin çözümü olan $T$'dir.
 
-::: theorem thm:lgi-dwass (Dwass formülü)
+::: theorem thm:lgi-dwass (Dwass formülü) {lean="none: needs random walks; rests on Lagrange inversion"}
 $\xi_1, \xi_2, \dots$ döl dağılımına sahip bağımsız değişkenler olsun ve $S_n = \xi_1 + \dots + \xi_n$ olsun. Aile $k \ge 1$ üyeyle başlıyorsa $n \ge 1$ için şu eşitlik geçerlidir:
 $$ \mathbb{P}(N = n) = \frac{k}{n} \, \mathbb{P}(S_n = n - k) . $$ {#eq:lgi-dwass}
 :::

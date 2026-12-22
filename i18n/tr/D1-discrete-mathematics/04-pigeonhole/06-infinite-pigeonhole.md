@@ -1,7 +1,7 @@
 ---
 title: Sonsuz güvercin yuvası ilkesi
 source: content/D1-discrete-mathematics/04-pigeonhole/06-infinite-pigeonhole.md
-source_hash: "297ef882"
+source_hash: "545815db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $(a_n)_{n \ge 1}$ yalnızca sonlu sayıda değer alan bir dizi olsun. O zaman $(
 @thm:pigeonhole-infinite teoremini, pozitif tam sayılardan değerlerin sonlu kümesine giden $n \mapsto a_n$ dönüşümüne uygulayın. Bir $v$ değerinin sonsuz bir lifi vardır: $\{n_1 < n_2 < n_3 < \cdots\}$. O zaman $a_{n_1}, a_{n_2}, \dots$ bütün terimleri $v$'ye eşit olan bir alt dizidir.
 :::
 
+::: lean cor:pig-constant-subsequence
+:::
+
 ## Sonsuz monoton alt diziler
 
 Erdős-Szekeres teoreminin sonsuz bir biçimi vardır. İspatı @thm:pigeonhole-infinite teoremini tekrar tekrar kullanır ve bu tekrarlı kullanım, Bölüm 14'teki sonsuz Ramsey teoreminin örüntüsüdür.
@@ -47,6 +50,9 @@ $i < j$ indisleri için $a_i < a_j$ ise $(i, j)$ ikilisine *yukarı*, $a_i \ge a
 $S_0 = \{1, 2, 3, \dots\}$ ile başlayın. $k \ge 1$ adımında $i_k$, $S_{k-1}$ kümesinin en küçük elemanı olsun. $S_{k-1}$ içinde $j > i_k$ olan her $j$, $(i_k, j)$ ikilisini yukarı ya da aşağı yapar. Bu, sonsuz bir kümeden iki renkli bir kümeye giden bir dönüşümdür. @thm:pigeonhole-infinite gereğince bir rengin, buna $c_k$ deyin, lifi sonsuzdur ve $S_k$ kümesini bu lif olarak alırız. O zaman $S_k \subseteq S_{k-1}$ olur, $S_k$ içindeki bütün elemanlar $i_k$'den büyüktür ve her $j \in S_k$ için $(i_k, j)$ ikilisi $c_k$ rengindedir.
 
 $l > k$ için $i_l \in S_{l-1} \subseteq S_k$ olduğundan, $k < l$ olan her $(i_k, i_l)$ ikilisi $c_k$ rengindedir: renk yalnızca ilk indise bağlıdır. Şimdi @thm:pigeonhole-infinite teoremini bir kez daha, $k \mapsto c_k$ dönüşümüne uygulayın. Bir $c$ rengi sonsuz sayıda $k$ için $c_k$ rengidir, örneğin $k_1 < k_2 < \cdots$ için. $c$ yukarı ise $a_{i_{k_1}} < a_{i_{k_2}} < \cdots$ olur. $c$ aşağı ise $a_{i_{k_1}} \ge a_{i_{k_2}} \ge \cdots$ olur.
+:::
+
+::: lean prop:pig-infinite-monotone
 :::
 
 N1 Bölüm 3, aynı olguyu tepelerle, yani kendinden sonraki her terimden büyük ya da ona eşit olan terimlerle ispatlar ve onu Bolzano-Weierstrass teoremi için kullanır. Buradaki ispat, gerçek sayılar üzerinde iki terimin karşılaştırılmasından başka bir sıralama kullanmaz. Bu yüzden her ikiliye iki renkten birini veren herhangi bir kural için çalışır. Bu, ikililer için sonsuz Ramsey teoremidir ve Bölüm 14 onu aynı adımlarla ispatlar.

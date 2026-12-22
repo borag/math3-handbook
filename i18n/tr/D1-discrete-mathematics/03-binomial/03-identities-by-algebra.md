@@ -1,7 +1,7 @@
 ---
 title: Binom teoremiyle özdeşlikler
 source: content/D1-discrete-mathematics/03-binomial/03-identities-by-algebra.md
-source_hash: "57406d74"
+source_hash: "83338087"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $$ \sum_{k=0}^{m} (-1)^k \binom{n}{k} = \sum_{k=0}^{m} (-1)^k \binom{n-1}{k} - \
 $b_k = (-1)^k \binom{n-1}{k}$ alın. Terimler ikişer ikişer sadeleştiği ve $b_{-1} = 0$ olduğu için toplam $\sum_{k=0}^{m} (b_k - b_{k-1}) = b_m - b_{-1} = b_m$ olur.
 :::
 
+::: lean prop:bin-partial-alternating
+:::
+
 $n = 6$ ve $m = 2$ için: $1 - 6 + 15 = 10 = \binom{5}{2}$. $m \ge n$ için sağ taraf 0'dır; bu da yine @eq:bin-alternating özdeşliğidir. Bu türden toplamlar Bölüm 5'te geri gelir. Orada içerme ve dışlama ilkesinin terimlerinin işareti dönüşümlü olur ve kısmi toplamlar sınırlar verir.
 
 ## Türevler
@@ -62,6 +65,9 @@ $$ \sum_{k=0}^{n} k (k-1) \binom{n}{k} = n (n-1) \, 2^{n-2} . $$ {#eq:bin-second
 
 ::: proof
 @eq:bin-expansion özdeşliğinin türevi $n (1 + x)^{n-1} = \sum_k k \binom{n}{k} x^{k-1}$ olur. @eq:bin-first-moment için $x = 1$ koyun. Bir kez daha türev alınca $n(n-1)(1 + x)^{n-2} = \sum_k k(k-1) \binom{n}{k} x^{k-2}$ elde edilir ve $x = 1$ değeri @eq:bin-second-moment özdeşliğini verir.
+:::
+
+::: lean prop:bin-moments
 :::
 
 Bir sayım da @eq:bin-first-moment özdeşliğini ispatlar. İki taraf da $(S, c)$ ikililerini sayar; burada $S$, $[n]$ kümesinin bir alt kümesi ve $c \in S$ onun başkanıdır. $S$'nin eleman sayısı $k$'ye göre ayrılırsa $k \binom{n}{k}$ ikili vardır. Başkana göre ayrılırsa $n$ başkan vardır ve her birine katılacak, diğer elemanların $2^{n-1}$ alt kümesi vardır. Aynı biçimde @eq:bin-second-moment, bir başkanı ve bir sekreteri olan alt kümeleri sayar.

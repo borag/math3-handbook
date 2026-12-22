@@ -1,7 +1,7 @@
 ---
 title: "Paketli kategoriler"
 source: content/F6-category-theory/13-mathlib/02-ctml-bundled.md
-source_hash: "1d43c665"
+source_hash: "7b222b6d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ structure GrpCat.Hom (A B : GrpCat.{u}) where
 
 ::: definition def:ctml-bundled (Paketli kategori)
 Tipler üzerinde, gruplar, halkalar ya da topolojik uzaylar gibi bir yapı sınıfı, homomorfizmalarıyla birlikte verilsin. Nesneleri, bir tipi sınıfın bir örneğiyle birlikte paketleyen yapılar, morfizmaları ise sınıfın bir homomorfizmasını sarmalayan yapılar olan kategoriye bu sınıfın **paketli kategori**si (bundled category) denir.
+:::
+
+::: lean def:ctml-bundled
 :::
 
 `GrpCat.{u}` tipi `Type (u + 1)` içinde, morfizmaları ise `Type u` içinde yaşar, bu yüzden `GrpCat`, `Type u` gibi bir büyük kategoridir. Mathlib'de herhangi bir `c` sınıfı için, bir `α` tipi ve bir `str : c α` örneği olan genel bir `Bundled c` yapısı da vardır. Bu kısmın kategorileri bu örüntüyü, her biri kendi yapısıyla, tekrarlar. @fig:ctml-bundled içindeki resim `GrpCat`'in bir nesnesini ve bir morfizmasını çizer.

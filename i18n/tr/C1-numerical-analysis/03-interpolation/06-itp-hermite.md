@@ -1,7 +1,7 @@
 ---
 title: Hermite interpolasyonu
 source: content/C1-numerical-analysis/03-interpolation/06-itp-hermite.md
-source_hash: "7092e347"
+source_hash: "c8176453"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir araba iki direğin yanından geçiyor. Her direkte konumunu ve hızını bil
 ::: definition def:itp-hermite (Hermite interpolasyonu)
 $x_0, \dots, x_n$ birbirinden farklı olsun ve $f_j$ ile $f'_j$ verilmiş sayılar olsun. Bu durumda **Hermite interpolasyonu** (Hermite interpolation), şu koşulları sağlayan bir $p \in \mathcal{P}_{2n + 1}$ polinomunu arar:
 $$ p(x_j) = f_j \quad \text{ve} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n . $$ {#eq:itp-hermite}
+:::
+
+::: lean def:itp-hermite
 :::
 
 $2n + 2$ koşul var ve $\dim \mathcal{P}_{2n + 1} = 2n + 2$. Sonraki teorem varlığı, tekliği ve hatayı birlikte verir.

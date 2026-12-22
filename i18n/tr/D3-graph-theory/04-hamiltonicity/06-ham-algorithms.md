@@ -1,7 +1,7 @@
 ---
 title: Algoritmalar
 source: content/D3-graph-theory/04-hamiltonicity/06-ham-algorithms.md
-source_hash: "4db60608"
+source_hash: "6295a637"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir Hamilton döngüsü için bilinen verimli bir test yoktur. Problem NP-tamdı
 
 Köşelerin bütün sıraları üzerinden yapılan bir arama $n!$ ile orantılı zaman alır. Bellman ve aynı yıl Held ile Karp, kümelere dayanan bir yöntem verdi [@bellman1962; @held1962]. Bir köşeyi $0$ olarak sabitleyin. $0$'ı içeren bir $S$ kümesi ve bir $v \in S$ köşesi için, $0$'dan $v$'ye giden ve köşe kümesi tam olarak $S$ olan bir yol varsa $R(S, v)$ doğru olsun.
 
-::: theorem thm:ham-held-karp (Bellman, Held ve Karp)
+::: theorem thm:ham-held-karp (Bellman, Held ve Karp) {lean="none: a statement about the running time of an algorithm"}
 $R(\{0\}, 0)$ değeri doğrudur ve $\lvert S \rvert \ge 2$ ile $v \in S - \{0\}$ için,
 $$ R(S, v) = \bigvee_{w \in S - \{v\},\ wv \in E} R(S - \{v\}, w) . $$
 $n \ge 3$ olan $G$ çizgesi, ancak ve ancak $0$'ın bir $v$ komşusu için $R(V, v)$ doğruysa Hamilton çizgesidir. Test, $2^n n^2$ ile orantılı zaman alır.

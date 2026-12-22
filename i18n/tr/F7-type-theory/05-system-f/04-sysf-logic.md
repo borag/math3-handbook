@@ -1,7 +1,7 @@
 ---
 title: "Tipler olarak ikinci mertebeden mantık"
 source: content/F7-type-theory/05-system-f/04-sysf-logic.md
-source_hash: "bcfffe6b"
+source_hash: "047c180c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Bölüm 3'teki dolambaçlar $\beta$ ve $\beta\forall$ ile indirgenir. $\exists$ 
 Bağlı $X$'i $\Gamma$, $A$, $B$, $C$, $M$ ve $N$'de serbest olmayacak biçimde seçin. 1. maddede $\Gamma, k : A \to B \to X$ bağlamında $k\,M\,N : X$ olur. Sonra ${\to}\mathrm{I}$ ve ${\forall}\mathrm{I}$, $X \notin \operatorname{FTV}(\Gamma)$ olduğundan $A \wedge B$'yi verir. $P\,[A]$ örneğinin tipi $(A \to B \to A) \to A$'dır. 2. madde, $A \to X$ ve $B \to X$ ile aynıdır. $P\,[C]$ örneğinin tipi $(A \to C) \to (B \to C) \to C$'dir. 3. madde tek bir ${\forall}\mathrm{E}$ kullanır. 4. maddede $k\,[B] : A[Y := B] \to X$ olduğundan $k\,[B]\,M : X$ olur. Eleme için $\Gamma \vdash \lambda y{:}A.N : A \to C$ olur. $Y$, $\Gamma$'da serbest olmadığından ${\forall}\mathrm{I}$ uygulanır ve $Y$, $C$'de de serbest olmadığından $\Lambda Y.\lambda y{:}A.N : \forall Y.A \to C$ elde edilir. $P\,[C]$ örneğinin tipi $(\forall Y.A \to C) \to C$'dir.
 
 $\wedge$ ve $\vee$ indirgemeleri için @sec:sysf-encodings kısmına bakın. $\exists$ için $(\Lambda X.\lambda k.k\,[B]\,M)\,[C]\,(\Lambda Y.\lambda y{:}A.N)$ terimi, bir $\beta\forall$ adımı ve bir $\beta$ adımıyla $(\Lambda Y.\lambda y{:}A.N)\,[B]\,M$ terimine, sonra bir $\beta\forall$ adımı ve bir $\beta$ adımıyla $N[Y := B][y := M]$ terimine gider.
+:::
+
+::: lean prop:sysf-connectives
 :::
 
 Tanımlar, kuralları ve onların dolambaç indirgemelerini verir, ama bir çarpım tipinin sahip olabileceği eşitliklerin hepsini vermez. $A \wedge B$ tipinde bir $p$ değişkeni için, $\mathrm{fst}\,p$ ile $\mathrm{snd}\,p$ ikilisinin normal biçimi $\Lambda X.\lambda k.k\,(p\,[A]\,(\lambda a.\lambda b.a))\,(p\,[B]\,(\lambda a.\lambda b.b))$ olur. Burada $k$, $a$ ve $b$ değişkenlerinin tipleri yazılmamıştır. Bu terim $p$ değildir, bu yüzden @thm:sysf-church-rosser gereğince $p$'ye $\beta$-eşit değildir.

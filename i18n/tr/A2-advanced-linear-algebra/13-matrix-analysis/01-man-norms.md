@@ -1,7 +1,7 @@
 ---
 title: Matrislerin normları
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/01-man-norms.md
-source_hash: "500bf69f"
+source_hash: "65b62864"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $F$ üzerinde bir $V$ vektör uzayında norm, $V$'den $[0, \infty)$'a giden ve h
 1. $\lVert x \rVert = 0$ yalnızca $x = 0$ için geçerlidir;
 2. $\lVert c x \rVert = |c| \, \lVert x \rVert$;
 3. $\lVert x + y \rVert \le \lVert x \rVert + \lVert y \rVert$.
+:::
+
+::: lean def:man-norm
 :::
 
 $F^n$ üzerinde üç norm kullanırız:
@@ -36,6 +39,9 @@ $$ \lVert A \rVert = \max_{x \ne 0} \frac{\lVert A x \rVert}{\lVert x \rVert} = 
 @eq:man-p-norms içindeki üç normun operatör normlarını $\lVert A \rVert_1$, $\lVert A \rVert_2$ ve $\lVert A \rVert_\infty$ ile yazarız.
 :::
 
+::: lean def:man-operator-norm
+:::
+
 Maksimum vardır, çünkü $x \mapsto \lVert Ax \rVert$ sürekli bir fonksiyondur ve birim küre kapalı ve sınırlıdır. Operatör normu, $A$'nın bir vektörü uzatabildiği en büyük çarpandır. @fig:man-operator-norm bunu 2-norm ve maksimum normu için gösterir. 2-norm için bu, A1'deki spektral normdur.
 
 ::: figure fig:man-operator-norm {fig=a2-man-operator-norm width=0.95}
@@ -49,6 +55,9 @@ $$ \lVert A x \rVert \le \lVert A \rVert \, \lVert x \rVert , \qquad \lVert A B 
 
 ::: proof
 $\lVert A \rVert$ için bir normun üç kuralı, $\lVert A x \rVert$ için olanlardan maksimum alınarak çıkar. İlk eşitsizlik tanımın kendisidir. İkincisi için $\lVert ABx \rVert \le \lVert A \rVert \, \lVert Bx \rVert \le \lVert A \rVert \, \lVert B \rVert \, \lVert x \rVert$ yazarız. Son kural geçerlidir, çünkü $Ix = x$.
+:::
+
+::: lean prop:man-operator-norm-rules
 :::
 
 $\lVert AB \rVert \le \lVert A \rVert \, \lVert B \rVert$ sağlayan bir matris normuna alt çarpımsal denir. Frobenius normu bunlardan biridir ama bir operatör normu değildir, çünkü $\lVert I \rVert_F = \sqrt n$. @eq:man-p-norms içindeki üç operatör normunun formülleri vardır.

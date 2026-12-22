@@ -1,7 +1,7 @@
 ---
 title: "Kan genişlemesi olarak eşlenikler"
 source: content/F6-category-theory/11-kan-extensions/04-kan-adjoints.md
-source_hash: "9579f697"
+source_hash: "3f7dd0cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $(L, \eta)$, $F \colon \mathcal{C} \to \mathcal{E}$'nin $K \colon \mathcal{C} \t
 $B$, birimi $\nu$ ve kobirimi $\mu$ olmak üzere $A$'nın sağ eşleniği olsun. Bir $S \colon \mathcal{D} \to \mathcal{E}'$ funktörü için üç birebir örten fonksiyonun bileşkesini alın: önce $A L \Rightarrow S$'den $L \Rightarrow B S$'ye $\beta \mapsto B \beta \circ \nu L$, sonra $F \Rightarrow B S K$'ye $(L, \eta)$ için @eq:kan-left, sonra $A F \Rightarrow S K$'ye $\gamma \mapsto \mu S K \circ A \gamma$. Bileşke, $\mu$'nün doğallığı ve $\mu A \circ A \nu = 1$ üçgen özdeşliği gereğince, $\beta$'yı şuna gönderir:
 $$ \mu S K \circ A B \beta K \circ A \nu L K \circ A \eta = \beta K \circ \mu A L K \circ A \nu L K \circ A \eta = \beta K \circ A \eta , $$
 Demek ki $\beta \mapsto \beta K \circ A \eta$ birebir örten bir fonksiyondur; bu, $(A L, A \eta)$ için @eq:kan-left özelliğidir.
+:::
+
+::: lean prop:kan-preserve
 :::
 
 Üç örnek aşağıdadır.

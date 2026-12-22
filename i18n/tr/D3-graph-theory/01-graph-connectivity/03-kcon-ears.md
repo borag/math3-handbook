@@ -1,7 +1,7 @@
 ---
 title: 2-bağlantılı çizgeler ve kulaklar
 source: content/D3-graph-theory/01-graph-connectivity/03-kcon-ears.md
-source_hash: "95a4bb24"
+source_hash: "8d31e691"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Petersen çizgesinin bir kulak ayrışımı: dış döngü $P_0 = 0\,1\,2\,3\,4\
 
 ## Whitney teoremi
 
-::: theorem thm:kcon-whitney-two-connected (2-bağlantılı çizgeler üzerine Whitney teoremi)
+::: theorem thm:kcon-whitney-two-connected (2-bağlantılı çizgeler üzerine Whitney teoremi) {lean="none: Mathlib has no vertex connectivity and no ear decompositions; the proof is long"}
 En az üç köşesi olan bir $G$ çizgesi için aşağıdakiler denktir:
 
 1. $G$ 2-bağlantılıdır;
@@ -47,7 +47,7 @@ En az üç köşesi olan bir $G$ çizgesi için aşağıdakiler denktir:
 
 (1)'den (3)'ün çıktığını gösteren ispat, ayrışımın herhangi bir döngüyle başlayabileceğini de gösterir. @exr:kcon-closed-ears alıştırmasında görüleceği gibi, kapalı kulaklar ayrıtlar için aynı işi görür.
 
-::: theorem thm:kcon-closed-ears (Kapalı kulaklar)
+::: theorem thm:kcon-closed-ears (Kapalı kulaklar) {lean="none: Mathlib has no ear decompositions; the proof is long"}
 En az iki köşesi olan bir çizge, ancak ve ancak kapalı kulak ayrışımı varsa 2-ayrıt-bağlantılıdır.
 :::
 
@@ -81,7 +81,7 @@ for _, v := range order {
 }
 ```
 
-::: proposition prop:kcon-chains (Zincirler bir kulak ayrışımıdır)
+::: proposition prop:kcon-chains (Zincirler bir kulak ayrışımıdır) {lean="none: a statement about the output of the chain algorithm, and Mathlib has no model of it"}
 $G$ 2-bağlantılıysa @alg:kcon-ears algoritmasının zincirleri, çıktı sırasına göre, $G$'nin bir kulak ayrışımıdır. İlk zincir kökten geçen bir döngüdür ve sonraki her zincir bir kulaktır.
 :::
 

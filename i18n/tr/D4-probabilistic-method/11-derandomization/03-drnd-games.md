@@ -1,7 +1,7 @@
 ---
 title: "Erdős-Selfridge teoremi"
 source: content/D4-probabilistic-method/11-derandomization/03-drnd-games.md
-source_hash: "995614a7"
+source_hash: "c82b06af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir oyunda rakibin hamleleri rastgele değildir. Yine de P. Erdős ve J. Selfrid
 
 ## Yapan-Bozan oyunları
 
-::: definition def:drnd-maker-breaker (Yapan-Bozan oyunu)
+::: definition def:drnd-maker-breaker (Yapan-Bozan oyunu) {lean="none: games and strategies are not modeled"}
 $V$ sonlu bir nokta kümesi ve $\mathcal{F}$, $V$'nin alt kümelerinden oluşan bir aile, yani kazanma kümeleri olsun. $(V, \mathcal{F})$ üzerindeki **Yapan-Bozan oyunu**nda (Maker-Breaker game) iki oyuncu, Yapan ve Bozan, sırayla oynar ve ilk hamleyi Yapan yapar. Her hamlede bir oyuncu, henüz hiçbir oyuncunun almadığı bir noktayı alır. Yapan, bir kazanma kümesinin bütün noktalarını alırsa kazanır. Bütün noktalar alındığında Yapan'ın bir kazanma kümesi yoksa Bozan kazanır.
 :::
 
@@ -29,7 +29,7 @@ Serbest bir $y$ noktası için $w(y)$ ağırlığı, $y$'yi içeren canlı $A$ k
 2. ağırlığı en büyük olan bir serbest noktayı alın
 :::
 
-::: theorem thm:drnd-erdos-selfridge (Erdős ve Selfridge)
+::: theorem thm:drnd-erdos-selfridge (Erdős ve Selfridge) {lean="none: rests on def:drnd-maker-breaker"}
 $\mathcal{F}$, sonlu bir $V$ kümesi üzerinde, kazanma kümelerinden oluşan ve
 $$ \sum_{A \in \mathcal{F}} 2^{-\lvert A \rvert} < \frac12 . $$ {#eq:drnd-es-condition}
 eşitsizliğini sağlayan bir aile olsun. O zaman @alg:drnd-breaker algoritmasının stratejisi, $(V, \mathcal{F})$ üzerindeki Yapan-Bozan oyununu Bozan'a kazandırır.
@@ -90,7 +90,7 @@ $K_6$'nın 15 ayrıtı üzerinde, kazanma kümeleri 15 $K_4$ kopyasının ayrıt
 
 Noktalar $K_n$'nin ayrıtları, kazanma kümeleri de $K_k$ kopyalarının ayrıt kümeleri olsun. Yapan oyunu ayrıtların yaklaşık yarısıyla bitirir. Rastgele bir yarı, büyüklüğü $2 \log_2 n$'ye yakın bir klik içerirdi (@thm:smm-clique-two-point). Bozan bunu önleyebilir.
 
-::: proposition prop:drnd-ramsey-game (Ramsey oyunu)
+::: proposition prop:drnd-ramsey-game (Ramsey oyunu) {lean="none: rests on thm:drnd-erdos-selfridge"}
 $n \ge 1$ ve $k \ge 3$, $k \ge 2 \log_2 n$ olan tam sayılar olsun. $K_n$'nin ayrıtları üzerinde, kazanma kümeleri $K_k$ kopyaları olan Yapan-Bozan oyununda Bozan'ın kazandıran bir stratejisi vardır.
 :::
 

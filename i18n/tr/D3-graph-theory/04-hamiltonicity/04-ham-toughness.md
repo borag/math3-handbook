@@ -1,7 +1,7 @@
 ---
 title: Dayanıklılık
 source: content/D3-graph-theory/04-hamiltonicity/04-ham-toughness.md
-source_hash: "a69eca6e"
+source_hash: "2b06aad1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Chvátal, en az üç köşeli her $t_0$-dayanıklı çizgenin Hamilton çizgesi 
 
 Soru açıktır. Uzun yıllar boyunca $t_0 = 2$ doğal bir tahmindi. Bu değer yetmez.
 
-::: theorem thm:ham-bauer (Bauer, Broersma ve Veldman)
+::: theorem thm:ham-bauer (Bauer, Broersma ve Veldman) {lean="none: needs toughness and an explicit family of graphs; the proof is long"}
 Her $\varepsilon > 0$ için, dayanıklılığı en az $9/4 - \varepsilon$ olan ve Hamilton döngüsü olmayan bir çizge vardır.
 :::
 

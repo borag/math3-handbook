@@ -1,7 +1,7 @@
 ---
 title: Tümleyenler ve izdüşümler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "44b05d6d"
+source_hash: "e921e054"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $V = U \oplus W$ direkt toplamı her vektörü, $U$ içinde bir parçaya ve 
 
 ::: definition def:inv-complement (Tümleyen)
 $U$, $V$'nin bir alt uzayı olsun. $V = U \oplus W$ olduğunda, $V$'nin bir $W$ alt uzayına $U$'nun bir **tümleyen**i (complement) denir.
+:::
+
+::: lean def:inv-complement
 :::
 
 ::: theorem thm:inv-complement-exists (Tümleyenler vardır)
@@ -37,6 +40,9 @@ $V = U \oplus W$ olsun. Her vektör tek bir biçimde $v = u + w$ olarak ayrılı
 $P^2 = P$ olduğunda, $P \colon V \to V$ doğrusal dönüşümüne **izdüşüm** (projection) denir.
 :::
 
+::: lean def:inv-projection
+:::
+
 ::: theorem thm:inv-projection-correspondence (İzdüşümler ve tümleyenler)
 1. $V = U \oplus W$ olsun ve $P$, $W$ boyunca $U$ üzerine izdüşüm olsun. O zaman $P$ bir izdüşümdür; görüntüsü $U$, çekirdeği $W$'dir.
 2. $P$, $V$ üzerinde bir izdüşüm olsun. O zaman $V = \operatorname{im} P \oplus \ker P$ olur ve $P$, $\ker P$ boyunca $\operatorname{im} P$ üzerine izdüşümdür.
@@ -53,6 +59,9 @@ Böylece $V$ üzerindeki izdüşümler, $V = U \oplus W$ olan $(U, W)$ ikilileri
 3. $(I - P)^2 = I - 2P + P^2 = I - P$. Sonra, $\ker P$ içindeki $v$ için $(I - P)v = v$ olur ve madde 2 gereğince $(I - P)v = v - Pv$ vektörü $\ker P$ içindedir. Bu yüzden $I - P$'nin görüntüsü $\ker P$'dir. Son olarak, $(I - P)v = 0$ ancak ve ancak $Pv = v$ ise geçerlidir ve bu da ancak ve ancak $v$, $\operatorname{im} P$ içindeyse geçerlidir.
 
 Madde 1 ve madde 2, bir ikiliden bir izdüşüm, bir izdüşümden bir ikili kurar. Her kuruluş diğerini geri alır, bu yüzden eşleşme birebirdir.
+:::
+
+::: lean thm:inv-projection-correspondence
 :::
 
 @fig:inv-projection-pair içindeki resim iki izdüşümü gösteriyor: $v = Pv + (I - P)v$, $v$'nin $U \oplus W$ boyunca ayrışımıdır.

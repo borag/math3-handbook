@@ -1,7 +1,7 @@
 ---
 title: "Kötümser kestiriciler"
 source: content/D4-probabilistic-method/11-derandomization/04-drnd-pessimistic.md
-source_hash: "0e66accd"
+source_hash: "24ea34e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Yöntem her adımda kötü bir olayın koşullu olasılığını ister ve bunu h
 
 $a_1, \dots, a_n$, sonlu sayıda değer alan bağımsız rastgele seçimler ve $B$ kötü bir olay olsun. @sec:drnd-conditional kısmındaki gibi $A(a_1, \dots, a_j)$, ilk $j$ seçimin verilen değerleri alması olayıdır. Bu olayın olasılığı pozitifse $(a_1, \dots, a_j)$ önekine olanaklı deriz.
 
-::: definition def:drnd-pessimistic (Kötümser kestirici)
+::: definition def:drnd-pessimistic (Kötümser kestirici) {lean="none: conditional probabilities of prefixes in the method of conditional expectations, which is not modeled"}
 $B$ için bir **kötümser kestirici** (pessimistic estimator), $0 \le j \le n$ için olanaklı önekler üzerinde tanımlı olan ve iki özelliği bulunan bir $U_j(a_1, \dots, a_j)$ fonksiyonları ailesidir.
 
 1. Üst sınır: olanaklı her önek için $\mathbb{P}(B \mid A(a_1, \dots, a_j)) \le U_j(a_1, \dots, a_j)$ olur.
@@ -21,7 +21,7 @@ $B$ için bir **kötümser kestirici** (pessimistic estimator), $0 \le j \le n$ 
 
 $\mathbb{P}(B \mid A(a_1, \dots, a_j))$ koşullu olasılığı bir kötümser kestiricidir, çünkü @eq:drnd-average eşitliğindeki gibi, bir sonraki değerlerinin ağırlıklı ortalamasıdır. Bir kestirici, değerleri kolay hesaplanıyorsa işe yarar.
 
-::: proposition prop:drnd-estimator (Bir kestiricinin kullanımı)
+::: proposition prop:drnd-estimator (Bir kestiricinin kullanımı) {lean="none: rests on def:drnd-pessimistic"}
 $U$, $B$ için $U_0 < 1$ olan bir kötümser kestirici olsun. $a_1, \dots, a_n$'yi sırayla, her seferinde olanaklı bir önek veren ve $U$'yu artırmayan bir değer olarak seçin. O zaman $(a_1, \dots, a_n)$ sonucu $B$ içinde değildir.
 :::
 
@@ -35,7 +35,7 @@ Bu bölümün kestiricileri, $B$ üzerinde $Z \ge 1$ olan tek bir $Z \ge 0$ rast
 
 Bölüm 10 bir küme sistemini rastgele boyar ve Hoeffding eşitsizliği ile birleşim sınırı sayesinde küçük bir diskrepans elde eder (@thm:dsc-random). Bu iki adım bir kötümser kestirici verir.
 
-::: theorem thm:drnd-set-balancing (Deterministik küme dengeleme)
+::: theorem thm:drnd-set-balancing (Deterministik küme dengeleme) {lean="none: the statement is about an algorithm and its operation count, which are not modeled"}
 $n, m \ge 1$ olmak üzere $S_1, \dots, S_m$, $[n]$'nin alt kümeleri olsun ve $t = \sqrt{2 n \ln(2m)}$ olsun. Her $i$ için $\lvert \chi(S_i) \rvert < t$ olan bir $\chi \colon [n] \to \{-1, 1\}$ boyaması bulan deterministik bir algoritma vardır. Bu algoritma, gerçek sayılar üzerinde $O(nm)$ işlem kullanır.
 :::
 

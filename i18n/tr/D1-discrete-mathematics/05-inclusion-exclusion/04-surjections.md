@@ -1,7 +1,7 @@
 ---
 title: Örten fonksiyonlar
 source: content/D1-discrete-mathematics/05-inclusion-exclusion/04-surjections.md
-source_hash: "a19d3b06"
+source_hash: "365a9584"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $X$ kümesinden bir $Y$ kümesine giden örten fonksiyonların sayısı yaln
 
 ::: definition def:surjection-count (Örten fonksiyon sayısı)
 $n, k \ge 0$ tam sayıları için **örten fonksiyon sayısı** (surjection number) $\operatorname{Sur}(n, k)$, $[n]$ kümesinden $[k]$ kümesine giden örten fonksiyonların sayısıdır.
+:::
+
+::: lean def:surjection-count
 :::
 
 $[3]$ kümesinden $[2]$ kümesine giden bir fonksiyon sabit olmadıkça örtendir, bu yüzden $\operatorname{Sur}(3, 2) = 2^3 - 2 = 6$ olur. $n < k$ ise $[n]$ üzerinde tanımlı bir fonksiyon en çok $n$ değer alır, bu yüzden $\operatorname{Sur}(n, k) = 0$ olur. $[n]$ kümesinden $[n]$ kümesine giden örten bir fonksiyon birebir örtendir, bu yüzden $\operatorname{Sur}(n, n) = n!$ olur. Ayrıca boş fonksiyon sayesinde $\operatorname{Sur}(0, 0) = 1$, $n \ge 1$ için ise $\operatorname{Sur}(n, 0) = 0$ olur.
@@ -47,6 +50,9 @@ $k \ge 1$ ve $0 \le n < k$ tam sayıları için
 $$ \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n = 0 , \qquad \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^k = k! . $$
 :::
 
+::: lean cor:ie-surjection-identities
+:::
+
 $k = 3$ için ikinci özdeşlik $27 - 3 \cdot 8 + 3 \cdot 1 - 0 = 6$ olur.
 
 ## İkinci tür Stirling sayıları
@@ -60,6 +66,9 @@ $$ S(n, k) = \frac{1}{k!} \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k - j)^n . $$
 
 ::: proof
 Her örten $f$ fonksiyonunu $[n]$ kümesinin $\{ f^{-1}(1), \dots, f^{-1}(k) \}$ bölüntüsüne gönderin. Boş olmayan $k$ bloğa her bölüntü tam $k!$ örten fonksiyondan gelir: $k$ bloğa $1, \dots, k$ adlarını vermenin her yolu için bir tane (bloklar kümesinden $[k]$ kümesine birebir örten bir fonksiyon, @thm:count-permutations). Bölme kuralı (@prop:sel-division-rule) $\operatorname{Sur}(n, k) = k! \, S(n, k)$ verir. Sonra @eq:ie-surjections eşitliğini kullanın.
+:::
+
+::: lean prop:ie-stirling-formula
 :::
 
 $n = 4$, $k = 3$ durumunu @fig:ie-surjections içindeki resim gösterir: her biri $3! = 6$ yolla adlandırılan altı bölüntü 36 örten fonksiyonu verir.

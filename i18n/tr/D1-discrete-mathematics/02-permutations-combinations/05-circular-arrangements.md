@@ -1,7 +1,7 @@
 ---
 title: Dairesel sıralamalar
 source: content/D1-discrete-mathematics/02-permutations-combinations/05-circular-arrangements.md
-source_hash: "138dcab5"
+source_hash: "7c7afec1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Birbirinden bir döndürmeyle elde edilen iki düzen aynı sayılırsa $n \ge 1$
 
 ::: proof
 Bir $s$ düzenini sabitleyin. Onun $0, 1, \dots, n - 1$ yer döndürülmüş $n$ hâli farklı düzenlerdir, çünkü sabit bir kişiyi $n$ farklı koltuğa oturturlar. $n$ kez döndürmek hiç döndürmemekle aynıdır, bu yüzden başka döndürme yoktur ve $s$'nin sınıfının tam $n$ elemanı vardır. @prop:sel-division-rule gereğince $n! / n = (n - 1)!$ sınıf vardır.
+:::
+
+::: lean prop:sel-round-table
 :::
 
 İkinci bir ispat önce sabit bir kişiyi oturtur. Döndürmeler önemli olmadığı için masayı bu kişi 0 numaralı koltukta olacak şekilde döndürebiliriz. Diğer $n - 1$ kişi kalan koltukları $(n - 1)!$ yolla doldurur ve farklı doldurmalar birbirinin döndürülmüş hâli değildir.

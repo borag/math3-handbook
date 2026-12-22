@@ -1,7 +1,7 @@
 ---
 title: "Sanı ve kesirli biçimi"
 source: content/D4-probabilistic-method/12-thresholds/03-kkc-conjecture.md
-source_hash: "58339955"
+source_hash: "a39f7b35"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Onun $p$'deki bedeli $\sum_{T \subseteq X} g(T) \, p^{|T|}$'dir. $p$'de bedeli e
 
 Sabit bir zayıf örtünün bedeli $p$'ye göre azalmaz. Dolayısıyla $\mathcal{F}$ zayıf $p$-küçükse her $p' \le p$ için zayıf $p'$-küçüktür. Bir $\mathcal{G}$ örtüsünün göstergesi, yani $\mathcal{G}$ üzerinde $1$, öteki yerlerde $0$ olan fonksiyon, bedeli aynı olan bir zayıf örtüdür. Demek ki $p$-küçük olan her yukarı küme zayıf $p$-küçüktür.
 
-::: proposition prop:kkc-fractional (Kesirli eşik ikisinin arasındadır)
+::: proposition prop:kkc-fractional (Kesirli eşik ikisinin arasındadır) {lean="none: `q_f ≤ p_c` needs a duality argument; the proof is long"}
 Aşikâr olmayan her $\mathcal{F}$ yukarı kümesi için $q(\mathcal{F}) \le q_f(\mathcal{F}) \le p_c(\mathcal{F})$ olur.
 :::
 
@@ -56,7 +56,7 @@ eşitsizliğini sağlıyorsa ona $\tau$ parametreli bir **yayılmış ölçü** 
 
 $T = \emptyset$ için koşul $1 \le 1$ olur. Bir tek $x$ noktası için, rastgele bir üyenin $x$'i en çok $\tau$ olasılıkla içerdiğini söyler. Daha büyük $T$ için sınır $|T|$ ile birlikte düşer; noktaları birbirinden bağımsız olarak $\tau$ olasılıkla seçilen bir küme için de böyle olurdu.
 
-::: proposition prop:kkc-spread-bound (Yayılmış bir ölçü eşikleri sınırlar)
+::: proposition prop:kkc-spread-bound (Yayılmış bir ölçü eşikleri sınırlar) {lean="none: a double count with the spread measure; the proof is long"}
 $\mathcal{F}$, minimal elemanlarının $\mathcal{H}$ ailesi $\tau$-yayılmış bir ölçü taşıyan, aşikâr olmayan bir yukarı küme olsun. O zaman her $p \ge \tau$'da $\mathcal{F}$'nin her zayıf örtüsünün bedeli en az $1$'dir. Özel olarak $q_f(\mathcal{F}) \le \tau$ ve $q(\mathcal{F}) < \tau$ olur.
 :::
 

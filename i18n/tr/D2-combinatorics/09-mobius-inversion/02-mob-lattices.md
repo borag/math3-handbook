@@ -1,7 +1,7 @@
 ---
 title: Kafesler
 source: content/D2-combinatorics/09-mobius-inversion/02-mob-lattices.md
-source_hash: "0a5924b3"
+source_hash: "1870c4f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $\sigma$ ve $\tau$, $[n]$ kümesinin küme bölüntüleri olsun. $\sigma$'nın h
 
 $\Pi_n$'nin aralıkları daha küçük bölüntü kafeslerinin çarpımlarıdır. Bu olgu @sec:mob-computing kısmındaki hesapları yürütür.
 
-::: proposition prop:mob-partition-intervals (Bölüntü kafesinin aralıkları)
+::: proposition prop:mob-partition-intervals (Bölüntü kafesinin aralıkları) {lean="none: lattice isomorphisms of `Finpartition`, long"}
 $\Pi_n$'de $\sigma \le \tau$ olsun. $\tau$'nun $T_1, \dots, T_m$ blokları sırasıyla $\sigma$'nın $c_1, \dots, c_m$ bloğunu içersin. O zaman $[\sigma, \tau]$ aralığı $\Pi_{c_1} \times \dots \times \Pi_{c_m}$ ile izomorftur. Özel olarak $[\sigma, \hat{1}]$, $\Pi_k$ ile izomorftur. Burada $k$, $\sigma$'nın blok sayısıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Fark denklemleri ve sıfır kararlılık
 source: content/C1-numerical-analysis/11-multistep-methods/04-lmm-zero-stability.md
-source_hash: "30d34c09"
+source_hash: "f0705dd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,8 +42,14 @@ Mertebesi 2 olan üç fark denkleminin $x_0, \dots, x_{30}$ çözümleri: (a) $x
 Bir $\rho$ polinomunun bütün kökleri $\lvert \zeta \rvert \le 1$ kapalı birim diskinde yer alıyorsa ve $\lvert \zeta \rvert = 1$ çemberi üzerindeki kökler basitse, $\rho$ polinomu **kök koşulu**nu (root condition) sağlar denir.
 :::
 
+::: lean def:lmm-root-condition
+:::
+
 ::: definition def:lmm-zero-stable (Sıfır kararlı yöntem)
 Birinci karakteristik polinomu kök koşulunu sağlayan doğrusal çok adımlı bir yönteme **sıfır kararlı** (zero-stable) denir.
+:::
+
+::: lean def:lmm-zero-stable
 :::
 
 @thm:lmm-difference-equation gereğince sıfır kararlılık, $\sum_j \alpha_j y_{n + j} = 0$ denkleminin bütün çözümlerinin sınırlı olması demektir. Ad, $h = 0$ durumuna gönderme yapar: $h \to 0$ iken @eq:lmm-method denkleminin sağ tarafı kaybolur ve yöntem bu indirgeme bağıntısına yakınsar. Adams yöntemleri sıfır kararlıdır, çünkü $\zeta^{k - 1} (\zeta - 1)$ polinomunun kökleri 0 ve 1'dir. BDF2'nin kökleri 1 ve $\frac{1}{3}$'tür, Milne-Simpson yönteminin basit kökleri 1 ve $-1$'dir, dolayısıyla ikisi de sıfır kararlıdır. Tutarlı bir yöntemin her zaman 1 kökü vardır ve sıfır kararlılık bu kökü basit yapar, yani $\rho'(1) \ne 0$ olur. Program kökleri sayısal olarak bulur ve koşulu bir toleransla test eder. Bu bölümdeki yöntemlerde kökler ya çemberden yeterince uzaktadır ya da tam üzerindedir, bu yüzden bu yaklaşım güvenlidir.
@@ -74,6 +80,9 @@ $$ y_n = \frac{\varepsilon}{6} \big( 1 - (-5)^{n} \big) . $$
 
 ::: proof
 Mertebe ve $C_4 = \frac{1}{6}$ sabiti @sec:lmm-general kısmında hesaplandı ve $\sigma(1) = 6$'dır. $\rho(\zeta) = (\zeta - 1)(\zeta + 5)$ polinomunun kökleri 1 ve $-5$'tir. @thm:lmm-difference-equation gereğince $y_n = c_1 + c_2 (-5)^{n}$ olur ve $c_1 + c_2 = 0$, $c_1 - 5 c_2 = \varepsilon$ denklemleri $c_2 = -\varepsilon/6$ ve $c_1 = \varepsilon/6$ verir.
+:::
+
+::: lean prop:lmm-unstable-example
 :::
 
 $y_1$ içindeki $10^{-16}$ büyüklüğünde bir hata 40 adımda $5^{40}/6 \approx 1.5 \cdot 10^{27}$ çarpanıyla büyür. $y' = y$ üzerinde de aynısı olur: $h^{4}$ büyüklüğündeki her yerel hata, her adımda yaklaşık 5 çarpanıyla büyüyen bir çözüm başlatır. Daha küçük bir adım, $t = 1$'e kadar daha çok adım ve dolayısıyla daha çok büyüme demektir; @fig:lmm-opening içindeki resimde görülen budur. İndirgeme bağıntısı hataları büyütüyorsa, tek bir adımın mertebesi ve doğruluğu işe yaramaz.

@@ -1,7 +1,7 @@
 ---
 title: Üstel büyüme
 source: content/D2-combinatorics/11-coefficient-asymptotics/01-acf-exponential-growth.md
-source_hash: "d90b6ad5"
+source_hash: "bf483ba8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ a_N (K - \varepsilon)^{n - N} \le a_n \le a_N (K + \varepsilon)^{n - N} . $$
 $n$. dereceden kökleri alın. Her $c > 0$ sabiti için $c^{1/n} \to 1$ olduğundan iki tarafın $n$. dereceden kökleri $K - \varepsilon$ ve $K + \varepsilon$ değerlerine yakınsar. Yani yeterince büyük bütün $n$ için $K - 2\varepsilon \le a_n^{1/n} \le K + 2\varepsilon$ olur.
 :::
 
+::: lean lem:acf-ratio
+:::
+
 Lemmanın karşıtı geçersizdir. Çift $n$ için $a_n = 2^n$, tek $n$ için $a_n = 2^{n+1}$ olan dizide $a_n^{1/n} \to 2$ olur ama oranlar dönüşümlü olarak 4 ve 1'dir. @fig:acf-ratio içindeki resim bu kitaptaki üç dizinin oranlarını gösterir. Fibonacci sayılarının oranları $\varphi$'ye hızla ulaşır. Catalan sayılarının oranları $C_{n+1}/C_n = 2(2n + 1)/(n + 2) = 4 - 6/(n + 2)$ olur ve 4'e yalnızca $1/n$ hızıyla yaklaşır.
 
 ::: figure fig:acf-ratio {fig=d2-acf-ratio width=0.9}
@@ -60,7 +63,7 @@ Catalan sayıları için $4 - 6/(n + 2) = 4 (1 - \frac{3}{2n} + \dots)$ olduğun
 
 Bölüm 6, rasyonel üreteç fonksiyonlu bir dizinin büyümesini, paydanın mutlak değeri en küçük olan kökünden buldu (@eq:tfm-dominant). Aşağıdaki önerme, büyüme hızı için bu kuralın genel biçimidir.
 
-::: proposition prop:acf-rational-growth (Rasyonel bir fonksiyonun büyüme hızı)
+::: proposition prop:acf-rational-growth (Rasyonel bir fonksiyonun büyüme hızı) {lean="none: needs partial fractions over `ℂ`"}
 $A(x) = P(x)/Q(x)$ olsun. Burada $P$ ve $Q$ polinomlarının ortak kökü yoktur, $Q(0) \ne 0$ ve $Q$'nun bir kökü vardır. $\rho$, $Q$'nun karmaşık köklerinin en küçük mutlak değeri olsun. O zaman $A$'nın $a_n$ katsayılarının üstel büyüme hızı $1/\rho$'dur.
 :::
 

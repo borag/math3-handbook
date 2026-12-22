@@ -1,7 +1,7 @@
 ---
 title: "Yollar bir grupoit oluşturur"
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "4fc05634"
+source_hash: "295c140f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ olacak biçimde $\mathrm{
 $C\,x\,y\,p = \mathrm{Id}_A(y, x)$ motifiyle yol tümevarımı kullanırız. $C\,x\,x\,\mathrm{refl}_x = \mathrm{Id}_A(x, x)$ durumunun terimi $\mathrm{refl}_x$'tir. Böylece $\mathrm{sym}(p) = \mathrm{J}_C(\lambda x.\,\mathrm{refl}_x, x, y, p)$ olur ve J'nin hesaplama kuralı $\mathrm{sym}(\mathrm{refl}_x) \equiv \mathrm{refl}_x$ verir. ∎
 :::
 
+::: lean prop:idty-symm
+:::
+
 Burada ve aşağıda, uç noktalar yoldan okunabildiğinde onları yazmayız ve $\mathrm{sym}\,x\,y\,p$ yerine $\mathrm{sym}(p)$ yazarız.
 
 ::: proposition prop:idty-trans (Geçişkenlik)
@@ -24,6 +27,9 @@ Her $p : \mathrm{Id}_A(x, y)$ için $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p
 
 ::: proof
 $x$ ve $p : \mathrm{Id}_A(x, y)$ sabit olsun. İkinci yol $q$ üzerinde, $y$ taban noktası ve $C\,w\,q = \mathrm{Id}_A(x, w)$ motifiyle tabanlı yol tümevarımı kullanırız. $C\,y\,\mathrm{refl}_y = \mathrm{Id}_A(x, y)$ durumunun terimi $p$'dir. Böylece $\mathrm{trans}(p, q)$, $p$ ve $q$ üzerine uygulanan $\mathrm{Id.rec}$ olur ve hesaplama kuralı $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ verir. ∎
+:::
+
+::: lean prop:idty-trans
 :::
 
 Tanım, $q$ üzerinde bir tümevarım seçer. $p$ üzerinde bir tümevarım bunun yerine $\mathrm{trans}(\mathrm{refl}_x, q) \equiv q$ olan ikinci bir terim verir. İkisi üzerinde birden tümevarım, yalnızca iki yol da $\mathrm{refl}$ olduğunda hesaplanan üçüncü bir terim verir. Yol tümevarımı gereğince bu üçü bir yol farkıyla eşittir, ama $\equiv$ farkıyla eşit değildir. Bizim seçimimizle, $q$ bir değişken olduğunda $\mathrm{trans}(\mathrm{refl}_x, q)$ takılıp kalır ve çekirdek, $\mathrm{Id}(\mathrm{trans}(\mathrm{refl}_x, q), q)$ için $\mathrm{refl}$'i ispat olarak kabul etmez. Bu denklemin kendi ispatı gerekir.
@@ -49,6 +55,9 @@ Madde 2'nin denklemleri için, yasayı $p$ için ifade eden motifle $p$ üzerind
 Madde 4 için $p$ ve $q$ sabit olsun ve $r$ üzerinde $y$ taban noktasıyla tabanlı tümevarım kullanın. Başlangıç adımında sol taraf $\mathrm{trans}(p, \mathrm{trans}(q, \mathrm{refl}_y)) \equiv \mathrm{trans}(p, q)$, sağ taraf $\mathrm{trans}(\mathrm{trans}(p, q), \mathrm{refl}_y) \equiv \mathrm{trans}(p, q)$ olur. Böylece $\mathrm{refl}_{\mathrm{trans}(p, q)}$ onu ispatlar. ∎
 :::
 
+::: lean thm:idty-groupoid
+:::
+
 Bu yasalar bir grupoidin yasalarıdır: her okun bir tersi olduğu bir kategori. $A$'nın noktaları nesneler, yollar oklar, $\mathrm{trans}$ bileşke, $\mathrm{refl}$ birim ve $\mathrm{sym}$ terstir. @fig:idty-groupoid onları çizer. Ama yasalar terimlerin denklemleri olarak değil, yollar farkıyla geçerlidir ve bu yollar da bir sonraki düzeyin yolları farkıyla yasaları sağlar. Yollar arasındaki yollar ve bunlar arasındaki yollar, tepesi olmayan bir kule oluşturur. Bu yapı yüksek bir grupoittir, yani bir ∞-grupoittir. Lumsdaine ve ondan bağımsız olarak van den Berg ile Garner, Martin-Löf tip teorisinin her tipinin böyle bir yapı taşıdığını ispatladı [@lumsdaine2010; @vandenberg2011].
 
 ::: figure fig:idty-groupoid {fig=f7-idty-groupoid width=1.0}
@@ -65,12 +74,18 @@ $f : A \to B$ için $\mathrm{ap}_f(\mathrm{refl}_x) \equiv \mathrm{refl}_{f\,x}$
 Terim, $\mathrm{Id}_B(f\,x, f\,y)$ motifi ve $\mathrm{refl}_{f\,x}$ başlangıç adımıyla $\mathrm{J}$'dir. İlk yol için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın: başlangıç adımında iki taraf da $\mathrm{ap}_f(p)$'ye indirgenir, çünkü $\mathrm{trans}(p, \mathrm{refl}_y) \equiv p$ ve $\mathrm{ap}_f(\mathrm{refl}_y) \equiv \mathrm{refl}_{f\,y}$. İkincisi için $p$ üzerinde tümevarım kullanın: iki taraf da $\mathrm{refl}_{f\,x}$'e indirgenir. ∎
 :::
 
+::: lean prop:idty-ap
+:::
+
 Demek ki $f$ grupoitlerin bir funktörüdür ve $\mathrm{ap}_f$ için Lean'deki ad `congrArg f`'dir. Son işlem, bir terimi bir yol boyunca, bir ailenin bir noktası üzerindeki lifinden öbür nokta üzerindeki life taşır.
 
 ::: definition def:idty-transport (Taşıma)
 $P : A \to \mathrm{Type}$ bir aile olsun. Aşağıdaki terime **yol boyunca taşıma** (transport along a path) denir:
 $$ \mathrm{transport}^P : \Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to P\,x \to P\,y, $$
 Bu terim, sabit bir $u : P\,x$ için $\lambda y\,p.\,P\,y$ motifi ve $u$ başlangıç adımıyla tabanlı yol tümevarımı ile tanımlanır. Bunu $\mathrm{transport}^P(p, u)$ diye yazarız.
+:::
+
+::: lean def:idty-transport
 :::
 
 ::: proposition prop:idty-transport (Taşıma yasaları)
@@ -83,6 +98,9 @@ $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ ve $q : \mathrm{Id}_A(y, z)$ için:
 
 ::: proof
 Madde 1 hesaplama kuralıdır. Madde 2 için $p$ sabit olsun ve $q$ üzerinde tabanlı tümevarım kullanın; başlangıç adımında iki taraf da $\mathrm{transport}^P(p, u)$'ya indirgenir. Madde 3'ün her yolu için motifte $u$ ya da $v$ bulunacak biçimde $p$ üzerinde tümevarım kullanın; başlangıç adımında iki taraf da $u$'ya ya da $v$'ye indirgenir. ∎
+:::
+
+::: lean prop:idty-transport
 :::
 
 @fig:idty-transport, $A$ üzerindeki bir aileyi lifler sütunu olarak çizer. $x$ üzerindeki lifte bulunan $u$ noktası, $p$ boyunca $y$ üzerindeki life taşınır. Taşıma, eşit olanların yerine eşit olanların konabileceği Leibniz kuralının bir fonksiyon olarak ifadesidir: $x$'in $P$ özelliğine sahip olduğunun ispatı, $y$'nin de bu özelliğe sahip olduğunun ispatına dönüşür.

@@ -1,7 +1,7 @@
 ---
 title: Düzlem ağaçları
 source: content/D2-combinatorics/12-lagrange-inversion/03-lgi-plane-trees.md
-source_hash: "37e276a0"
+source_hash: "7dab18d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $n$ düğümlü bir ağacın $n - 1$ ayrıtı vardır ve her ayrıt bir düğüm
 Önsırayla numaralanmış dokuz düğümlü bir düzlem ağacı ve Łukasiewicz kelimesi $3\,0\,2\,0\,1\,0\,1\,1\,0$. Sağda, hâlâ okunması gereken alt ağaç sayılarının $p_0 = 1$'den $p_9 = 0$'a giden yolu görülür. Bir düğümün ve adımının rengi çocuk sayısını gösterir ve yol son adıma kadar 1 ya da daha yüksekte kalır.
 :::
 
-::: proposition prop:lgi-lukasiewicz (Ormanların kelimeleri)
+::: proposition prop:lgi-lukasiewicz (Ormanların kelimeleri) {lean="none: part 2 is the cycle lemma, long"}
 $c_1, \dots, c_N$, $c_i \ge 0$ olan tam sayılar, $k \ge 1$ ve $p_j = k + (c_1 - 1) + \dots + (c_j - 1)$ olsun.
 
 1. $c_1 \cdots c_N$ kelimesi, ancak ve ancak $j < N$ için $p_j > 0$ ve $p_N = 0$ ise $k$ düzlem ağacından oluşan bir dizinin Łukasiewicz kelimesidir. O zaman ağaç dizisi tektir.
@@ -46,7 +46,7 @@ Harflerinin toplamı 6 olan $0\,0\,2\,0\,1\,3\,0$ kelimesinin yedi döndürmesi.
 
 ## Verilen çocuk sayılarına sahip ağaçlar
 
-::: theorem thm:lgi-plane-trees-degrees (Verilen derecelere sahip düzlem ağaçları)
+::: theorem thm:lgi-plane-trees-degrees (Verilen derecelere sahip düzlem ağaçları) {lean="none: rests on the cycle lemma"}
 $n_0, n_1, n_2, \dots$, $n_i \ge 0$ olan tam sayılar olsun ve bunların yalnızca sonlu sayıda tanesi sıfırdan farklı olsun. $N = \sum_i n_i$ ve $\sum_i (1 - i) \, n_i = k \ge 1$ olsun. Her $i$ için $i$ çocuklu $n_i$ düğüm içeren $k$ düzlem ağacından oluşan dizilerin sayısı şudur:
 $$ \frac{k}{N} \binom{N}{n_0, n_1, n_2, \dots} = \frac{k}{N} \cdot \frac{N!}{n_0! \, n_1! \, n_2! \cdots} . $$ {#eq:lgi-degrees}
 $k = 1$ için bu sayı, $N$ düğümlü ve $i$ çocuklu $n_i$ düğüm içeren düzlem ağaçlarını sayar.
@@ -90,7 +90,7 @@ $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
 
 $m = 2$ için bunlar Catalan sayıları $C_n$'dir. $m = 3$ için $1, 1, 3, 12, 55, 273, \dots$ olurlar.
 
-::: theorem thm:lgi-fuss-catalan (m-li ağaçların sayımı)
+::: theorem thm:lgi-fuss-catalan (m-li ağaçların sayımı) {lean="none: rests on the plane tree count"}
 $n$ iç düğümlü $m$-li ağaçların sayısı $C^{(m)}_n$'dir.
 :::
 

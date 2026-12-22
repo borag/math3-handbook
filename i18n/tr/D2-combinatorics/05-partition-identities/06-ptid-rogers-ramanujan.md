@@ -1,7 +1,7 @@
 ---
 title: Rogers-Ramanujan özdeşlikleri
 source: content/D2-combinatorics/05-partition-identities/06-ptid-rogers-ramanujan.md
-source_hash: "65e7741d"
+source_hash: "1d136aa6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu bölümün şimdiye kadarki özdeşliklerinin ispatları, doğru eşleme ya d
 
 ## Özdeşliklerin iki biçimi
 
-::: theorem thm:ptid-rogers-ramanujan (Rogers-Ramanujan özdeşlikleri)
+::: theorem thm:ptid-rogers-ramanujan (Rogers-Ramanujan özdeşlikleri) {lean="none: a long proof"}
 $q$ değişkenli formal kuvvet serileri olarak,
 $$ \sum_{k \ge 0} \frac{q^{k^2}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+1})(1 - q^{5n+4})} , $$ {#eq:ptid-rr-first}
 $$ \sum_{k \ge 0} \frac{q^{k^2 + k}}{(q)_k} = \prod_{n \ge 0} \frac{1}{(1 - q^{5n+2})(1 - q^{5n+3})} . $$ {#eq:ptid-rr-second}
@@ -20,7 +20,7 @@ Bunlara **Rogers-Ramanujan özdeşlikleri** (Rogers-Ramanujan identities) denir.
 
 @eq:ptid-rr-first özdeşliğinin sağ tarafı, @sec:ptid-generating-functions kısmındaki gibi, 5 modülünde 1 ya da 4'e denk parçalardan oluşan bölüntüleri sayar. Sol taraf da bölüntüleri sayar. $\lambda_1 > \lambda_2 > \dots > \lambda_k$ biçiminde $k$ parçalı ve $\lambda_i - \lambda_{i+1} \ge 2$ olan bir bölüntü, $k^2$ hücreli $2k - 1, 2k - 3, \dots, 3, 1$ merdivenini içerir. Bu merdiveni çıkarın: $\lambda_i - (2k - 2i + 1)$ sayıları, sıfırlarla tamamlanmış, en çok $k$ parçalı bir bölüntü oluşturur. Bu bir eşlemedir, dolayısıyla @prop:ptid-at-most-k-parts gereğince $q^{k^2}/(q)_k$ terimi, parçaları arasındaki fark en az 2 olan $k$ parçalı bölüntüleri sayar. İkinci özdeşlik için merdiven $k^2 + k$ hücreli $2k, 2k - 2, \dots, 2$ merdivenidir ve en küçük parça en az 2'dir.
 
-::: corollary cor:ptid-rr-partitions (Özdeşlikler, bölüntüler üzerine önermeler olarak)
+::: corollary cor:ptid-rr-partitions (Özdeşlikler, bölüntüler üzerine önermeler olarak) {lean="none: rests on Rogers-Ramanujan"}
 Her $n \ge 0$ için:
 
 1. $n$'nin parçaları arasındaki fark en az 2 olan bölüntülerinin sayısı, $n$'nin parçaları 5 modülünde $\pm 1$'e denk olan bölüntülerinin sayısına eşittir;

@@ -1,14 +1,14 @@
 ---
 title: "Silmenin sınırları"
 source: content/D4-probabilistic-method/02-alterations/07-altr-limits.md
-source_hash: "58c7daa4"
+source_hash: "9ed35383"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $R(3, k)$ Ramsey sayısı, $n$ köşeli her çizgenin bir üçgeni ya da $k$ köşeli bir bağımsız kümesi olmasını sağlayan en küçük $n$'dir. $p$'si küçük olan rastgele bir çizgede az üçgen vardır ve silme yöntemi onları yok eder. Her büyük bağımsız kümeden de bir köşe çıkarabiliriz, ama böyle kümeler seyrek değilse bunun bedeli çok yüksektir. Bu yüzden $p$, üçgenler için küçük, bağımsız kümeler için büyük olmalıdır.
 
-::: proposition prop:altr-r3k ($R(3, k)$ için silme)
+::: proposition prop:altr-r3k ($R(3, k)$ için silme) {lean="none: an asymptotic random construction; the proof is long"}
 Her $k \ge 11$ için
 $$ R(3, k) > \frac{1}{300} \left( \frac{k}{\ln k} \right)^{3/2} . $$
 :::

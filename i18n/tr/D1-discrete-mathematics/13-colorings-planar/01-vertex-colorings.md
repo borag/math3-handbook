@@ -1,7 +1,7 @@
 ---
 title: Köşe boyamaları ve kromatik sayı
 source: content/D1-discrete-mathematics/13-colorings-planar/01-vertex-colorings.md
-source_hash: "5e78d419"
+source_hash: "4bd9622c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Her sınav için bir köşe ve her çatışma için bir ayrıt içeren bir çizg
 $G$, köşe kümesi $V$ olan bir çizge olsun ve $k \ge 1$ bir tam sayı olsun. $G$ çizgesinin $k$ renkli bir **boyama**sı (coloring), ya da $k$-boyaması, $G$'nin her $uv$ ayrıtı için $c(u) \ne c(v)$ olacak biçimde bir $c \colon V \to \{1, \dots, k\}$ fonksiyonudur. $G$ çizgesinin bir $k$-boyaması varsa $G$'ye $k$-boyanabilir denir. Her $i$ rengi için, $i$ renginde olan köşelerin $c^{-1}(i)$ kümesine bir renk sınıfı denir.
 :::
 
+::: lean def:coloring
+:::
+
 Bazı kitaplar bizim anlamımızdaki boyamaya uygun boyama der ve boyama olarak herhangi bir $V \to \{1, \dots, k\}$ fonksiyonuna izin verir. Bir $k$-boyaması $k$ rengin hepsini kullanmak zorunda değildir, bu yüzden $k$-boyanabilir bir çizge aynı zamanda $(k+1)$-boyanabilirdir.
 
 $n$ köşeli bir çizge $n$-boyanabilirdir, çünkü her köşeye kendine ait bir renk verebiliriz. Bu yüzden bir sonraki tanımdaki en küçük $k$ vardır.
 
 ::: definition def:chromatic-number (Kromatik sayı)
 En az bir köşesi olan bir $G$ çizgesinin $k$-boyanabilir olduğu en küçük $k$ sayısına $G$'nin **kromatik sayı**sı (chromatic number) denir ve bu sayı $\chi(G)$ ile gösterilir.
+:::
+
+::: lean def:chromatic-number
 :::
 
 $\chi(G) = k$ olduğunu ispatlamak için $k$ renkli bir boyama verirsiniz, bu $\chi(G) \le k$ olduğunu gösterir. Sonra $k - 1$ renkli hiçbir boyamanın olmadığını ispatlarsınız, bu da $\chi(G) \ge k$ olduğunu gösterir.
@@ -41,6 +47,9 @@ $C_4$ döngü çizgesinin köşelerini çevresinde $1, 2, 3, 4$ diye numaraland�
 
 ::: definition def:col-clique-independent (Klikler ve bağımsız kümeler)
 $G$ bir çizge olsun. Bir $S$ köşe kümesinin herhangi iki köşesi bir ayrıtla bağlıysa $S$'ye **klik** (clique) denir. $S$'nin hiçbir iki köşesi bir ayrıtla bağlı değilse $S$'ye **bağımsız küme** (independent set) denir. Bir kliğin en büyük eleman sayısına **klik sayısı** denir ve $\omega(G)$ ile gösterilir; bir bağımsız kümenin en büyük eleman sayısına **bağımsızlık sayısı** denir ve $\alpha(G)$ ile gösterilir.
+:::
+
+::: lean def:col-clique-independent
 :::
 
 Bir boyamanın her renk sınıfı bir bağımsız kümedir, çünkü bir sınıfın içindeki bir ayrıtın iki ucu aynı renkte olurdu. Yani $k$ renkli bir boyama, köşelerin $k$ bağımsız kümeye bölüntüsüdür; burada boş parçalara izin veriyoruz.

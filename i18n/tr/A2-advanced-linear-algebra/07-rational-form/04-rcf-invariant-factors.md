@@ -1,7 +1,7 @@
 ---
 title: Değişmez çarpanlar ve benzerlik
 source: content/A2-advanced-linear-algebra/07-rational-form/04-rcf-invariant-factors.md
-source_hash: "3364dca5"
+source_hash: "950c3f97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Smith biçimini, bir $A$ kare matrisinin $xI - A$ karakteristik matrisine uygula
 
 ::: definition def:rcf-invariant-factors (Değişmez çarpanlar)
 $A$, $F$ üzerinde $n \times n$ bir matris olsun ve $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$, $xI - A$ matrisinin Smith biçimi olsun; burada $\deg d_i \geq 1$. $d_1 \mid d_2 \mid \dots \mid d_s$ polinomlarına $A$'nın **değişmez çarpanlar**ı (invariant factors) denir. Bir $T$ operatörünün değişmez çarpanları, operatörün herhangi bir tabandaki matrisinin değişmez çarpanlarıdır.
+:::
+
+::: lean def:rcf-invariant-factors
 :::
 
 Son cümle için bir sonraki önermeye ihtiyaç var: taban değişimi değişmez çarpanları değiştirmez. $P(xI - A)Q$ içindeki $\det P$ ve $\det Q$ sıfırdan farklı sabitler olduğundan ve $d_i$ polinomları monik olduğundan şunları elde ederiz:

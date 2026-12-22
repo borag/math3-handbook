@@ -1,7 +1,7 @@
 ---
 title: Cisim değişimi
 source: content/A2-advanced-linear-algebra/01-vector-spaces/07-fld-change-of-field.md
-source_hash: "6d883ac0"
+source_hash: "e4dc4b4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathbb{C}$ üzerindeki bir uzay aynı zamanda $\mathbb{R}$ üzerinde de bir uz
 
 ::: definition def:fld-restriction-of-scalars (Skalerlerin kısıtlanması)
 $F$, $K$'nin bir alt cismi olsun ve $V$, $K$ üzerinde bir uzay olsun. Aynı $V$ kümesi, aynı toplamayla ve $cv$ katlarının yalnızca $c$ değeri $F$'de olduğunda alınmasıyla, $F$ üzerinde bir uzaydır. $K$-uzayından bu $F$-uzayına geçmeye **skalerlerin kısıtlanması** (restriction of scalars) denir.
+:::
+
+::: lean def:fld-restriction-of-scalars
 :::
 
 $F$ içindeki skalerler için uzay kuralları, $K$ içindeki skalerler için olan kuralların içindedir, bu yüzden ispat gerekmez. $K$ üzerindeki bir alt uzay, $F$ üzerinde de bir alt uzaydır ve $K$-doğrusal bir dönüşüm $F$-doğrusaldır. Karşıtı geçerli değildir: daha çok $F$-alt uzayı ve daha çok $F$-doğrusal dönüşüm vardır.
@@ -34,6 +37,9 @@ Aynısı $\mathbb{C}^n$ için de işler. $e_1, \dots, e_n$, $\mathbb{C}$ üzerin
 
 ::: definition def:fld-extension-degree (Cisim genişlemesinin derecesi)
 $F$, $K$'nin bir alt cismi olsun. $[K : F] = \dim_F K$ sayısına, yani $K$'nin $F$ üzerinde bir uzay olarak boyutuna, **genişlemenin derecesi** (degree of the extension) denir. Derecesi sonlu olan genişlemeye sonlu genişleme denir.
+:::
+
+::: lean def:fld-extension-degree
 :::
 
 Böylece $[\mathbb{C} : \mathbb{R}] = 2$, $[\mathbb{Q}(\sqrt{2}) : \mathbb{Q}] = 2$ ve @prop:fld-r-over-q gereğince $[\mathbb{R} : \mathbb{Q}]$ sonsuzdur. “Kule” sözcüğünün nedeni sıradaki teoremdir.
@@ -72,6 +78,9 @@ Sonlu bir $F$ cisminin $p^n$ elemanı vardır. Burada $p = \operatorname{char} F
 
 ::: proof
 Karakteristik 0 olsaydı $m = 1, 2, 3, \dots$ için $m \cdot 1$ katlarının hepsi farklı olurdu ve $F$ sonsuz olurdu. Dolayısıyla @prop:fld-char-prime gereğince karakteristik bir $p$ asalıdır ve $F$'nin asal cismi $\mathbb{F}_p$'nin bir kopyasıdır (@def:fld-prime-field). $F$'nin skalerlerini $\mathbb{F}_p$'nin bu kopyasına kısıtlayın. O zaman $F$, $\mathbb{F}_p$ üzerinde bir uzaydır. Sonlu olduğu için sonlu bir $a_1, \dots, a_n$ tabanı vardır ve elemanları, $c_i$ değerleri $\mathbb{F}_p$'de olmak üzere $c_1a_1 + \dots + c_na_n$ bileşimleridir; her biri bir kez elde edilir. Böyle $p^n$ bileşim vardır.
+:::
+
+::: lean prop:fld-finite-field-size
 :::
 
 Yani hiçbir cismin 6 ya da 10 elemanı yoktur. 4 elemanlı bir cisim vardır ama bu $\mathbb{Z}/4\mathbb{Z}$ değildir. @exr:fld-four-elements alıştırmasında bu cisim, $a^2 = a + 1$ olmak üzere $\{0, 1, a, a + 1\}$ kümesi olarak kurulur. Gerçekte her $p$ asalı ve her $n \ge 1$ için $p^n$ elemanlı bir cisim vardır ve izomorfizma farkıyla tektir. İspat için polinomlar gerekir; ispat A4 Halkalar'da ve [@lidl1997, Bölüm 2] içinde verilir. Böyle bir $\mathbb{F}_q$ cismi üzerinde @prop:fld-count-subspaces içindeki sayım, ispatı yalnızca $q$ eleman sayısını kullandığı için, aynen geçerlidir.

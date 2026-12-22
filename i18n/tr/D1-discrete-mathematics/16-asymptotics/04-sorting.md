@@ -1,7 +1,7 @@
 ---
 title: Sıralama
 source: content/D1-discrete-mathematics/16-asymptotics/04-sorting.md
-source_hash: "f0c839de"
+source_hash: "ad99f2ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Eklemeli sıralama, elemanları tek tek alır ve her birini kendisinden önceki 
 5. $\quad$ $a_j = x$ olsun
 :::
 
+::: lean alg:insertion-sort
+:::
+
 Satır 4 daha büyük bir elemanı bir yer sağa kaydırır, satır 5 ise $x$'i boşluğa koyar. @fig:insertion-sort-trace içindeki resim, $5, 2, 4, 6, 1, 3$ listesi üzerinde bir çalıştırmayı gösteriyor. `examples/D1/sorting` içindeki `InsertionSort` fonksiyonu, satır 3'te $a_{j-1}$ ile $x$ arasındaki karşılaştırmaları sayar.
 
 ::: figure fig:insertion-sort-trace {fig=d1-insertion-sort-trace width=0.9}
@@ -36,6 +39,9 @@ Eklemeli sıralama, listeyi aynı elemanlara sahip sıralı bir listeye dönüş
 Satır 1 ile 5 arasındaki döngünün şu değişmezi vardır. $i$ için geçişten önce $a_0, \dots, a_{i-1}$ elemanları, girdinin ilk $i$ elemanıdır ve artan sıradadır. $a_i, \dots, a_{n-1}$ ise hâlâ girdi elemanlarıdır ve yerlerindedir. Bu, $i = 1$ için doğrudur, çünkü tek elemanlı bir liste sıralıdır. $i$ için geçişte, satır 3 ve 4'teki iç döngü, $a_0, \dots, a_{i-1}$ içinde $x$'ten büyük olan elemanları bir yer sağa kaydırır. $j = 0$ olan ya da $a_{j-1} \le x$ olan ilk $j$ konumunda durur. @exr:asy-insertion-invariant bunu iç döngünün bir değişmeziyle ispatlar. Sonra satır 5, $x$'i $j$ konumuna koyar. $j$'den önceki bütün elemanlar en çok $x$'tir, $j$'den sonra $i$ konumuna kadar olan bütün elemanlar $x$'ten büyüktür ve iki kısım da hâlâ sıralıdır. Böylece $a_0, \dots, a_i$ sıralıdır ve girdinin ilk $i + 1$ elemanından oluşur. Döngü bittiğinde $i = n$ olur ve bütün liste sıralıdır.
 :::
 
+::: lean prop:asy-insertion-correct
+:::
+
 ## İnversiyonlarla sayma
 
 Eklemeli sıralama kaç karşılaştırma yapar? Bu, girdinin sıralı olmaktan ne kadar uzak olduğuna bağlıdır. Bir listenin bir [inversiyon]{.idx}u, $a_i > a_j$ olan bir $i < j$ konum çiftidir. Sıralı bir listede inversiyon yoktur. $n - 1, n - 2, \dots, 0$ listesinde ise bütün $\binom{n}{2}$ çift inversiyondur. @fig:insertion-sort-trace içindeki listenin 9 inversiyonu vardır: 5, 2'den, 4'ten, 1'den ve 3'ten önce gelir ve böyle sürer.
@@ -46,6 +52,9 @@ Girdinin $I$ inversiyonu olsun. O zaman eklemeli sıralama satır 4'te tam $I$ k
 
 ::: proof
 Satır 4'teki bir kaydırma $a_{j-1} > x$ olduğunda olur ve aslında bir inversiyon oluşturan iki komşunun yerini değiştirir. Böyle bir yer değiştirme bu tek inversiyonu kaldırır ve başka hiçbir çifti değiştirmez. Algoritma, inversiyonu olmayan sıralı bir listeyle durur. Bu yüzden tam $I$ kaydırma vardır. Satır 3'teki her karşılaştırmayı bir kaydırma izler; tek istisna, bir geçişin döngünün $a_{j-1} \le x$ ile durduğu son karşılaştırmasıdır. $n - 1$ geçiş vardır, bu yüzden karşılaştırma sayısı $I$ ile $I + n - 1$ arasındadır. Azalan sıradaki listede $I = \binom{n}{2}$ olur ve her geçişte her karşılaştırma bir kaydırmaya yol açar, bu yüzden $\binom{n}{2}$ karşılaştırma gerekir. Hiçbir girdi bundan fazlasını gerektirmez, çünkü her $i$ geçişi en çok $i$ karşılaştırma yapar ve $1 + 2 + \dots + (n-1) = \binom{n}{2}$.
+:::
+
+::: lean prop:asy-insertion-cost
 :::
 
 Demek ki eklemeli sıralamanın çalışma süresi $\Theta(n^2)$'dir. Sıralı bir listede yalnızca $n - 1$ karşılaştırma yapar ve az inversiyonlu bir listede hızlıdır. $n$ farklı sayının düzgün rastgele bir sıralamasında her çift, $1/2$ olasılıkla bir inversiyondur. Bu yüzden inversiyonların ortalama sayısı $n(n-1)/4$'tür ve ortalama süre yine $\Theta(n^2)$'dir.
@@ -65,6 +74,9 @@ Uzunluğu $n$ olan bir $a$ listesini sıralamak için:
 Sıralı $x_0 \le \dots \le x_{p-1}$ ve $y_0 \le \dots \le y_{q-1}$ listelerini birleştirmek için: $i = j = 0$ ve boş bir çıktıyla başlayın. $i < p$ ve $j < q$ olduğu sürece $x_i$ ile $y_j$'yi karşılaştırın, küçük olanı çıktının sonuna ekleyin (eşitlerse $x_i$'yi alın) ve onun ötesine geçin. Sonunda, tükenmemiş listenin kalanını çıktının sonuna ekleyin.
 :::
 
+::: lean alg:merge-sort
+:::
+
 `examples/D1/sorting` içindeki `MergeSort` ve `Merge` fonksiyonları bu adımları yapar ve karşılaştırmaları sayar.
 
 ::: lemma lem:asy-merge (Birleştirme)
@@ -73,6 +85,9 @@ Uzunlukları $p$ ve $q$ olan sıralı $x$ ve $y$ listelerinin birleştirmesi, $x
 
 ::: proof
 İspatı @exr:asy-merge-proof alıştırmasına bırakıyoruz.
+:::
+
+::: lean lem:asy-merge
 :::
 
 ::: theorem thm:merge-sort-correct (Birleştirmeli sıralama doğrudur)
@@ -99,6 +114,9 @@ $C(n)$, birleştirmeli sıralamanın uzunluğu $n$ olan bir listede yaptığı e
 ::: proof
 $n$ üzerinde güçlü tümevarımla. $n = 1$ için karşılaştırma yoktur. $n \ge 2$ ve $k = \lceil \log_2 n \rceil$ olsun, böylece $2^{k-1} < n \le 2^k$ olur. Yarıların uzunlukları $\lfloor n/2 \rfloor$ ve $\lceil n/2 \rceil$'dir, ikisi de en çok $2^{k-1}$'dir. Bu yüzden iki uzunluktan her biri $m$ için $\lceil \log_2 m \rceil \le k - 1$ olur. Tümevarım varsayımı ve @lem:asy-merge gereğince şu elde edilir:
 $$ C(n) \le \lfloor n/2 \rfloor (k - 1) + \lceil n/2 \rceil (k - 1) + (n - 1) = n(k - 1) + n - 1 < n k . $$
+:::
+
+::: lean prop:asy-merge-cost
 :::
 
 Kesin en kötü durum $C(n) = n \lceil \log_2 n \rceil - 2^{\lceil \log_2 n \rceil} + 1$ değeridir ve $n = 1, \dots, 8$ için $0, 1, 3, 5, 8, 11, 14, 17$ olur.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/03-binomial/exercises.md
-source_hash: "683e0d82"
+source_hash: "18f8a860"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,6 +90,9 @@ Mathlib ile Lean'de `Nat.choose n k`, $\binom{n}{k}$ sayısıdır ve `Nat.centra
 1. @thm:vandermonde teoremini Lean'de karşıköşegen toplamıyla ifade edin ve ispatlayın.
 2. $n > 0$ için $4^n \le 2n \binom{2n}{n}$ sınırını `(2 * n).choose n` ile ifade edin ve ispatlayın. (`Nat.centralBinom_eq_two_mul_choose` lemması, `n.centralBinom = (2 * n).choose n` olduğunu söyler.)
 3. Madde 2'deki sınır, @prop:central-binomial-bounds önermesindeki alt sınırdan daha mı güçlü, daha mı zayıf?
+:::
+
+::: lean exr:bin-lean
 :::
 
 ::: exercise exr:bin-ballot {level=3 source=feller1968}

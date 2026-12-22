@@ -1,7 +1,7 @@
 ---
 title: "Toplar, kutular ve küp"
 source: content/D4-probabilistic-method/07-exposure-martingales/04-expo-applications.md
-source_hash: "f4bd10b3"
+source_hash: "3d511d96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $m$ topu, her biri düzgün dağılımla ve ötekilerden bağımsız olarak, $n$
 
 Bağımsızlık sayısı $\alpha(G)$, $G$'nin bir bağımsız kümesinin en büyük büyüklüğüdür (D1, @def:col-clique-independent).
 
-::: proposition prop:expo-independence (Bağımsızlık sayısı beklenen değerine yakındır)
+::: proposition prop:expo-independence (Bağımsızlık sayısı beklenen değerine yakındır) {lean="none: rests on cor:expo-graph-lipschitz"}
 $n \ge 2$ ve $0 \le p \le 1$ ile $G = G(n, p)$ olsun. Her $\lambda > 0$ için
 $$ \mathbb{P}\big( |\alpha(G) - \mathbb{E}\alpha(G)| \ge \lambda \sqrt{n - 1} \big) \le 2 e^{-2\lambda^2} . $$
 :::
@@ -35,7 +35,7 @@ $G(100, 1/2)$'nin bağımsızlık sayısı $\alpha$'nın 400 örnekten elde edil
 
 Yöntem, olasılık uzaylarının her sonlu çarpımına uygulanır. $\Omega_k$ sonlu kümeleriyle $\Omega = \Omega_1 \times \cdots \times \Omega_N$ olsun ve $\xi = (\xi_1, \dots, \xi_N)$'nin koordinatları bağımsız olsun. Onun dağılımı, $\xi_k$'lerin dağılımlarının [[product-measure|çarpım ölçüsüdür]] (N6, @def:fub-product-measure). Hamming uzaklığı $d_H(x, y)$, $x$ ile $y$'nin farklı olduğu koordinatların sayısıdır (N3, @def:ms-hamming-distance). Boş olmayan bir $A \subseteq \Omega$ kümesi için $d_H(x, A) = \min_{y \in A} d_H(x, y)$ olsun.
 
-::: theorem thm:expo-cube (Noktaların çoğu büyük bir kümeye yakındır)
+::: theorem thm:expo-cube (Noktaların çoğu büyük bir kümeye yakındır) {lean="none: rests on thm:expo-bounded-differences"}
 $\Omega$ ve $\xi$ yukarıdaki gibi, $0 < \varepsilon < 1$ ve $A \subseteq \Omega$, $\mathbb{P}(\xi \in A) \ge \varepsilon$ olacak biçimde olsun. O zaman
 $$ \mathbb{P}\Big( d_H(\xi, A) \ge \sqrt{2 N \ln(1/\varepsilon)} \Big) \le \varepsilon . $$
 Özel olarak, $A \subseteq \{0, 1\}^n$'nin en az $\varepsilon 2^n$ noktası varsa küpün en az $(1 - \varepsilon) 2^n$ tane $x$ noktası $d_H(x, A) < \sqrt{2 n \ln(1/\varepsilon)}$ eşitsizliğini sağlar.

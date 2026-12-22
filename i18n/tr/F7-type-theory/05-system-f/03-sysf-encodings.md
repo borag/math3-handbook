@@ -1,7 +1,7 @@
 ---
 title: "F sisteminde veri"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "224afbee"
+source_hash: "3f698078"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Boolean değerlerin, doğal sayıların, çarpımların, toplamların, listeleri
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
 $$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
 burada $X$, $A$ ya da $B$ içinde serbest değildir. Kurucular, aşağıdaki kütüphanenin $\mathrm{true}$, $\mathrm{false}$ terimleri, $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$ sayı terimleri, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ ve $\mathrm{cons}$ terimleridir. Bunlara veri tiplerinin **impredikatif kodlama**ları (impredicative encodings) denir.
+:::
+
+::: lean def:sysf-encoding
 :::
 
 Denetleyici kütüphanedeki her tanımı tipler ve `sysf -defs` tipleri yazdırır. Örneğin $\mathrm{pair} : \forall A.\forall B.A \to B \to A \times B$ ve $\mathrm{map} : \forall A.\forall B.(A \to B) \to \mathrm{List}\,A \to \mathrm{List}\,B$:
@@ -68,6 +71,9 @@ Kapalı bir normal terim argümanlara uygulanmış bir değişken değildir, ç�
 2. $\mathrm{Nat}$ tipindeki kapalı bir normal terim, $f : X \to X \vdash N : X \to X$ olan $\Lambda X.\lambda f{:}X \to X.N$'dir. Ya $N = f$ ya da $f : X \to X, x : X \vdash N' : X$ olan $N = \lambda x{:}X.N'$ olur. İkinci durumda $N'$, argümanlara uygulanmış bir değişkendir. $N'$ üzerinde tümevarımla, o $x$ ya da böyle bir $N''$ için $f\,N''$'dür. Böylece bir $n$ için $N' = f^n x$ olur.
 :::
 
+::: lean prop:sysf-booleans
+:::
+
 Bölüm 6'daki Girard teoremi gereğince her kapalı terimin bir normal biçimi vardır ve @thm:sysf-church-rosser gereğince bu biçim tektir. Bu yüzden $\mathrm{Bool}$ tipindeki her kapalı terim, $\mathrm{true}$ ve $\mathrm{false}$'tan tam olarak birine indirgenir.
 
 ::: proposition prop:sysf-numerals (Sayı terimleri üzerinde aritmetik)
@@ -83,6 +89,9 @@ Her $A$ tipi, her $f : A \to A$ ve $a : A$ kapalı terimi ve her $m, n \ge 0$ i�
 3. 1\. madde gereğince $\mathrm{iszero}\,\overline{n} \twoheadrightarrow_\beta (\lambda b{:}\mathrm{Bool}.\mathrm{false})^n\,\mathrm{true}$ olur. Bu, $n = 0$ için $\mathrm{true}$'dur, aksi hâlde $\mathrm{false}$'a indirgenir.
 :::
 
+::: lean prop:sysf-numerals
+:::
+
 Bölüm 2'deki sayı terimleri, sabit bir $A$ için $N_A = (A \to A) \to A \to A$ tipindedir ve @prop:stlc-no-predecessor bunlar üzerinde öncelin tanımlanamadığını göstermişti. F sisteminde tek bir sayı terimi her tipte kullanılır ve $\mathrm{Nat}$ üzerindeki bir fonksiyon, $\mathrm{Nat}$'ın kendisinden kurulan bir tipte yineleme yapabilir. Öncel, ikililer üzerinde yineleme yapar: $(0, 0)$'dan başlayıp $(a, b) \mapsto (b, b + 1)$ adımını $n$ kez uygulamak, $n \ge 1$ için $(n - 1, n)$ verir ve cevap birinci bileşendir.
 
 ::: proposition prop:sysf-predecessor (Öncel)
@@ -91,6 +100,9 @@ $\mathrm{pred}\,\overline{0} \twoheadrightarrow_\beta \overline{0}$ ve her $n \g
 
 ::: proof
 $\mathrm{pair}\,[\mathrm{Nat}]\,[\mathrm{Nat}]\,a\,b$ yerine $\langle a, b \rangle$ yazalım. $\mathrm{snd}$ ve $\mathrm{fst}$ de kendi $\mathrm{Nat}$, $\mathrm{Nat}$ örneklerini göstersin. $p \twoheadrightarrow_\beta \langle \overline{a}, \overline{b} \rangle$ ise @prop:sysf-numerals gereğince $\mathrm{step}\,p \twoheadrightarrow_\beta \langle \mathrm{snd}\,p, \mathrm{succ}\,(\mathrm{snd}\,p) \rangle \twoheadrightarrow_\beta \langle \overline{b}, \overline{b + 1} \rangle$ olur. $k$ üzerinde tümevarımla, $\mathrm{step}^k \langle \overline{0}, \overline{0} \rangle$ terimi $k = 0$ için $\langle \overline{0}, \overline{0} \rangle$'a, $k \ge 1$ için $\langle \overline{k - 1}, \overline{k} \rangle$'a indirgenir. Şimdi @prop:sysf-numerals önermesinin 1. maddesi gereğince $\mathrm{pred}\,\overline{n} \twoheadrightarrow_\beta \mathrm{fst}\,(\overline{n}\,[\mathrm{Nat} \times \mathrm{Nat}]\,\mathrm{step}\,\langle \overline{0}, \overline{0} \rangle) \twoheadrightarrow_\beta \mathrm{fst}\,(\mathrm{step}^n \langle \overline{0}, \overline{0} \rangle)$ olur ve $\mathrm{fst}$ birinci bileşeni alır.
+:::
+
+::: lean prop:sysf-predecessor
 :::
 
 `sysf -norm "pred 3"` komutu terimi normal sırayla indirger ve şunu yazdırır:

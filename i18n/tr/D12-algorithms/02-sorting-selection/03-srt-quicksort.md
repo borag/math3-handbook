@@ -1,7 +1,7 @@
 ---
 title: Hızlı sıralama
 source: content/D12-algorithms/02-sorting-selection/03-srt-quicksort.md
-source_hash: "db748de3"
+source_hash: "74cf8356"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,6 +103,9 @@ $$
 \mathbb{E}[X] = \sum_{i < j} \frac{2}{j - i + 1} = \sum_{k=2}^{n} (n - k + 1) \frac{2}{k} = 2(n + 1) \sum_{k=2}^{n} \frac1k - 2(n - 1) = 2(n + 1) H_n - 4n ,
 $$
 çünkü her $k$ için $j - i + 1 = k$ olan $n - k + 1$ çift vardır. @prop:harmonic-log gereğince $H_n \le 1 + \ln n$ olur, bu yüzden $n \ge 1$ için $\mathbb{E}[X] \le 2n \ln n + 2 \ln n + 2 - 2n \le 2n \ln n$ bulunur.
+:::
+
+::: lean thm:srt-quicksort-expected
 :::
 
 İspat girdinin sırasını hiç kullanmadı, yalnızca rastgele pivotları kullandı, bu yüzden sınır her girdi için geçerlidir. @fig:srt-quicksort-pairs, $n = 10$ için olasılıkları gösteriyor. Sıralı düzende komşu olanlar her zaman karşılaştırılır. $z_1$ ile $z_{10}$ ise ancak ikisinden biri on anahtar arasında ilk pivot olursa karşılaştırılır.

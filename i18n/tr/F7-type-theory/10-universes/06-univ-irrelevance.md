@@ -1,7 +1,7 @@
 ---
 title: "İspat ilgisizliği ve alt tekil eleme"
 source: content/F7-type-theory/10-universes/06-univ-irrelevance.md
-source_hash: "0ef2353e"
+source_hash: "9396c9f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,12 +21,18 @@ Lean'in çevrim denetiminde tiplere bakan bir kural vardır: `p : Prop` ve `h₁
 Madde 1 için `rfl : h₁ = h₁` olur ve `h₁ = h₁` tipi, kural gereğince `h₁ = h₂` tipine tanımsal olarak eşittir. Bu yüzden çevrim kuralı `rfl : h₁ = h₂` verir. Madde 2 için `Subsingleton α` sınıfı tek bir alan taşır: `α` tipinin herhangi iki teriminin eşit olduğunun ispatı. `Subsingleton.elim` bu alanı döndürür. Bir `p` önermesi için bu alanı 1. madde verir.
 :::
 
+::: lean prop:univ-irrelevance
+:::
+
 `Eq` için kural, `a = a` eşitliğinin her ispatını `rfl`'ye eşit yapar ve bu ispat boyunca taşıma hiçbir şey yapmaz (@exr:univ-subsingleton-proof). Bölüm 11 bu kurala geri döner. Tip teorisi bu kurala K der.
 
 ## Hangi önermeler Type içine elenir
 
 ::: definition def:univ-subsingleton-elim (Alt tekil eleme)
 Karşılıklı bir bloğun parçası olmayan, `Prop` içindeki bir tümevarımsal bildirim (@def:indt-declaration), hiç kurucusu yoksa ya da bütün argümanları ispat veya indis olan tek bir kurucusu varsa **alt tekil eleme** (subsingleton elimination) yapabilir. Burada ispat, tipi bir önerme olan argümandır. İndis ise kurucunun sonuç tipinin indislerinden biridir. Lean böyle bir önermeye, her `u` düzeyi için `Sort u` içine giden bir motifi olan bir özyineleyici verir. Diğer her tümevarımsal önerme yalnızca `Prop` içine giden motifli bir özyineleyici alır.
+:::
+
+::: lean def:univ-subsingleton-elim
 :::
 
 Yani `False` (kurucusu yok), `True`, `And` (iki ispat), `Eq` (argümanı yok) ve `Acc` büyük elemeye izin verir. `Acc.intro (x : α) (h : ∀ y, r y x → Acc r y) : Acc r x` için `x` argümanı sonucun indisidir ve `h` bir ispattır. @prop:indt-acc, iyi temelli özyinelemeyle fonksiyon tanımlamak için bu büyük elemeyi kullandı. `Or`'un iki kurucusu vardır. `Exists.intro (w : α) (h : p w)` içinde `w` tanığı veridir ve indis değildir, çünkü `Exists p` tipinin indisi yoktur. @fig:univ-elimination tabloyu veriyor.
@@ -54,6 +60,9 @@ Girdi: bir tümevarımsal bildirim. Çıktı: bildirimin her sıraya elenip elen
 2. Hiç kurucusu yoksa evet cevabını verin. İki ya da daha fazla kurucusu varsa hayır cevabını verin.
 3. Tek kurucunun her argümanı için: tipi bir önermeyse devam edin. Sonucun indislerinden biriyse devam edin. Değilse hayır cevabını verin ve argümanın adını söyleyin.
 4. Evet cevabını verin.
+:::
+
+::: lean alg:univ-subsingleton
 :::
 
 Adım 3, `LargeElim` fonksiyonunun döngüsüdür. Bir argümanın tipinin başı `props` içindeyse argüman ispat sayılır: tipi `Prop` ile biten bir parametre, bildirilmekte olan tip, `True`, `False` veya `Eq`.
@@ -96,6 +105,9 @@ Lean her satırda aynı fikirdedir: `True.rec`, `False.rec`, `Eq.rec`, `And.rec`
 
 ::: proof
 `∃ x, p x` tipi bir önermedir, bu yüzden ilgisizlik gereğince `h₁ ≡ h₂` olur ve kongrüans gereğince `f h₁ ≡ f h₂` olur. `w` olsaydı, `a = w ⟨a, h_a⟩`, `w ⟨a, h_a⟩ ≡ w ⟨b, h_b⟩` ve `w ⟨b, h_b⟩ = b` olurdu, dolayısıyla `a = b` çıkardı.
+:::
+
+::: lean prop:univ-exists-truncated
 :::
 
 Yani `∃ x, p x` bir tanığın var olduğunu kaydeder ve Lean'in hiçbir terimi tanığı geri okuyamaz. Bu, `{x // p x}` alt tipinin bir önermeye budanmış hâlidir ve `Nonempty α`, `α` tipinin budanmış hâlidir. Bölüm 12'deki `Classical.choice : Nonempty α → α` aksiyomu, geri dönmenin tek yoludur.

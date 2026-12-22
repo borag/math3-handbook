@@ -1,7 +1,7 @@
 ---
 title: Bölüm uzayı
 source: content/A2-advanced-linear-algebra/02-quotients/02-quo-quotient-space.md
-source_hash: "5057041c"
+source_hash: "dbe8a320"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $u + W = u' + W$ ve $v + W = v' + W$ ise, $(u + v) + W = (u' + v') + W$ olur ve 
 @prop:quo-coset-equal gereğince $u - u'$ ve $v - v'$, $W$ içindedir. O zaman $(u + v) - (u' + v') = (u - u') + (v - v')$ vektörü $W$ içindedir, çünkü $W$ toplamlar altında kapalıdır. Ayrıca $cu - cu' = c(u - u')$ vektörü de $W$ içindedir, çünkü $W$ katlar altında kapalıdır. @prop:quo-coset-equal bir kez daha uygulanırsa yan kümelerin eşit olduğu görülür.
 :::
 
+::: lean prop:quo-well-defined
+:::
+
 @fig:quo-coset-sum içindeki resim ispatı düzlemdeki bir $W$ doğrusu için gösteriyor. İki farklı temsilci seçimi $u + v$ ve $u' + v'$ gibi iki farklı vektör verir, ama ikisi de aynı paralel doğru üzerindedir.
 
 ::: figure fig:quo-coset-sum {fig=a2-quo-coset-sum width=0.8}
@@ -32,10 +35,16 @@ $(1, 1)$ ile gerilen $W$ doğrusunun $u + W$ ve $v + W$ yan kümelerinin toplanm
 $W$'nin $V$ içindeki yan kümelerinin @eq:quo-operations işlemleriyle oluşturduğu kümeye **bölüm uzayı** (quotient space) denir ve $V/W$ ile gösterilir, “$V$ modulo $W$” diye okunur.
 :::
 
+::: lean def:quo-quotient-space
+:::
+
 Bir vektör uzayının sekiz kuralı (@def:vector-space) $V/W$ içinde de geçerlidir, çünkü $V$ içinde geçerlidir: yan kümeler için her kural, temsilciler için aynı kuraldır. $V/W$'nin sıfırı $0 + W = W$ yan kümesidir ve $v + W$'nin negatifi $-v + W$'dir. Şuna dikkat edin: ancak ve ancak $v$, $W$ içindeyse $v + W$ yan kümesi $V/W$'nin sıfırıdır.
 
 ::: definition def:quo-quotient-map (Bölüm dönüşümü)
 $v$'yi $v + W$'ye götüren $q \colon V \to V/W$ dönüşümüne **bölüm dönüşümü** (quotient map) denir.
+:::
+
+::: lean def:quo-quotient-map
 :::
 
 @eq:quo-operations gereğince $q(u + v) = q(u) + q(v)$ ve $q(cv) = c\,q(v)$ olur, yani $q$ doğrusaldır. $q$ örtendir, çünkü her $v + W$ yan kümesi $q(v)$'dir, ve çekirdeği $W$'dir. Bu, F1'deki (@def:quotient-set) $u - v \in W$ bağıntısı için bölüm dönüşümüdür, ama bu kez doğrusal bir dönüşümdür.

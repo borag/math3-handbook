@@ -1,7 +1,7 @@
 ---
 title: Tam diziler
 source: content/A2-advanced-linear-algebra/02-quotients/06-quo-exact-sequences.md
-source_hash: "db34a0aa"
+source_hash: "7a1709fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu bölümün teoremleri, dönüşüm zincirleri boyunca çekirdekleri ve görü
 Doğrusal dönüşümlerin
 $$ V_0 \xrightarrow{f_1} V_1 \xrightarrow{f_2} V_2 \to \cdots \xrightarrow{f_n} V_n $$
 dizisi için, 1'den $n - 1$'e kadar her $i$ için $\operatorname{im} f_i = \ker f_{i+1}$ ise bu diziye **tam dizi** (exact sequence) denir. $0 \to U \xrightarrow{f} V \xrightarrow{g} W \to 0$ biçimindeki bir tam diziye **kısa tam dizi** (short exact sequence) denir.
+:::
+
+::: lean def:quo-exact-sequence
 :::
 
 Kısa bir tam dizide etiketsiz dönüşümler sıfır dönüşümüdür. $U$ noktasındaki tamlık $\ker f = 0$ olduğunu söyler, yani $f$ birebirdir. $W$ noktasındaki tamlık $\operatorname{im} g = W$ olduğunu söyler, yani $g$ örtendir. $V$ noktasındaki tamlık $\operatorname{im} f = \ker g$ olduğunu söyler. Böylece $V$, $U$'nun bir kopyası olan $f(U)$'yu içerir ve @thm:quo-first-isomorphism gereğince $V/f(U)$ bölüm uzayı $W$'nin bir kopyasıdır.
@@ -47,6 +50,9 @@ $0 \to U \to V \to W \to 0$ tam ve $V$ sonlu boyutlu ise $\dim V = \dim U + \dim
 
 ::: proof
 @prop:quo-split gereğince $V = f(U) \oplus s(W)$ olur. $f$ ve $s$ birebir olduğundan boyutlar toplanır (@thm:dimension-of-sum).
+:::
+
+::: lean cor:quo-alternating-sum
 :::
 
 @fig:quo-exact-bars içindeki resim, sonucu 2, 5 ve 3 uzunluğunda çubuklarla gösterir. Sonlu boyutlu uzaylardan oluşan daha uzun bir $0 \to V_1 \to \cdots \to V_n \to 0$ tam dizisi için kural $\sum_i (-1)^i \dim V_i = 0$ olur (@exr:quo-alternating-proof). Rank-sıfırlık teoremi, $0 \to \ker T \to V \to \operatorname{im} T \to 0$ durumudur.

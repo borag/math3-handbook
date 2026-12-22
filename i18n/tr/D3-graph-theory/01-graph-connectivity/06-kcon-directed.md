@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgeler ve artırıcı yollar
 source: content/D3-graph-theory/01-graph-connectivity/06-kcon-directed.md
-source_hash: "9579030a"
+source_hash: "c849fcf7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Her yayın bir kuyruğu ve bir başı vardır, bu yüzden şu eşitlik geçerlid
 $$ \sum_{v} \deg^{+}(v) = \sum_{v} \deg^{-}(v) = \lvert A(D) \rvert , $$ {#eq:kcon-directed-handshake}
 Bu, el sıkışma lemmasının (@thm:handshake) yönlü biçimidir. $s$'den $t$'ye bir [yönlü yol]{.idx}, her $v_{i-1}v_i$'nin bir yay olduğu, farklı köşelerden oluşan $s = v_0, v_1, \dots, v_k = t$ dizisidir. Hiçbir yay iki yolun üzerinde birden bulunmuyorsa bu yönlü yollara [yay ayrık]{.idx} denir.
 
-::: theorem thm:kcon-menger-directed (Yönlü çizgeler için Menger teoremi)
+::: theorem thm:kcon-menger-directed (Yönlü çizgeler için Menger teoremi) {lean="none: needs directed paths and flows, and the Digraph library of Mathlib has no walks"}
 $s \ne t$, $D$ yönlü çizgesinin köşeleri olsun. $s$'den $t$'ye yay ayrık yönlü yolların en büyük sayısı, çıkarılınca $s$'den $t$'ye hiçbir yönlü yol bırakmayan yayların en küçük sayısına eşittir. Ayrıca bu en küçük sayıya, $s$'yi içeren ve $t$'yi içermeyen bir $X$ kümesi için, $X$'ten $V(D) \setminus X$'e giden bütün yayların kümesiyle ulaşılır.
 :::
 
@@ -31,7 +31,7 @@ Bir eşitsizlik Kısım 5'teki gibidir, öbürü bir algoritmadan gelir.
 
 Algoritma çalışırken bir yol bir yayını başka bir yola bırakabilir, bu yüzden algoritma yalnızca kullanılan yayların kümesini tutar. $s$'den $t$'ye bir [birim akış]{.idx}, $s$ ve $t$ dışındaki her köşede köşeye giren $F$ yaylarının sayısı ile köşeden çıkan $F$ yaylarının sayısı eşit olacak biçimde seçilmiş bir $F$ yay kümesidir. Akışın [değer]{.idx}i, $s$'den çıkan $F$ yaylarının sayısından $s$'ye giren $F$ yaylarının sayısının çıkarılmasıyla bulunur. $s$'den $t$'ye $k$ tane yay ayrık yolun birleşimi, değeri $k$ olan bir birim akıştır ve bunun karşıtı da doğrudur.
 
-::: lemma lem:kcon-flow-paths (Birim akış kendi yollarını içerir)
+::: lemma lem:kcon-flow-paths (Birim akış kendi yollarını içerir) {lean="none: needs network flows and their split into directed paths, which Mathlib does not have"}
 Değeri $k$ olan bir birim akış, $s$'den $t$'ye yay ayrık $k$ yönlü yol içerir.
 :::
 

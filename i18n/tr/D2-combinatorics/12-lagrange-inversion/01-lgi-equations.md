@@ -1,7 +1,7 @@
 ---
 title: T = x φ(T) biçimindeki denklemler
 source: content/D2-combinatorics/12-lagrange-inversion/01-lgi-equations.md
-source_hash: "cfd5988f"
+source_hash: "b45133d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Köklü etiketli ağaçlar $T e^{-T} = x$ denklemini sağlar. Demek ki $T$, $\ps
 @thm:lgi-unique-solution ispatı $t_n$ değerini önceki katsayılardan hesaplar ama her adımda $\phi(T)$ yeniden açılır. Daha basit bir yöntem denklemin kendisini yineler. $T_0 = 0$ olsun ve şunu alalım:
 $$ T_{j+1} = x \, \phi(T_j) \qquad (j \ge 0) . $$ {#eq:lgi-iteration}
 
-::: proposition prop:lgi-iteration (Yineleme)
+::: proposition prop:lgi-iteration (Yineleme) {lean="none: needs the solution `T` of `T = x φ(T)`, which is not stated yet (part 1 of thm:lgi-unique-solution)"}
 Her $j \ge 0$ için $T_j$ ve $T$ serilerinin $x^0, x^1, \dots, x^j$ katsayıları aynıdır.
 :::
 

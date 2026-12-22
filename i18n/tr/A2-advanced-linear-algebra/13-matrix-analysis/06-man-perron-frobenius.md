@@ -1,7 +1,7 @@
 ---
 title: Negatif olmayan matrisler
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/06-man-perron-frobenius.md
-source_hash: "5def3d39"
+source_hash: "95f319c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $A \ge 0$ olan bir kare matrise, her $i$ ve $j$ için, $i = j$ olduğunda da, ç
 
 ::: definition def:man-primitive (İlkel matris)
 $A \ge 0$ olan bir kare matrise, bir $m \ge 1$ için $A^m > 0$ ise **ilkel matris** (primitive matrix) deriz.
+:::
+
+::: lean def:man-primitive
 :::
 
 İlkel bir matris indirgenemezdir, çünkü $A^m > 0$ olması, herhangi iki köşe arasında uzunluğu $m$ olan bir yol verir. Karşıtı geçerli değildir. $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ devirli kaydırması indirgenemezdir, ama kuvvetleri $C$ ve $I$'dır ve her zaman sıfır içerirler. Özdeğerleri $1$ ve $-1$ aynı büyüklüktedir. Bir stokastik matris için ilkel olmak, @def:regular-chain anlamında düzenli olmak demektir.
@@ -56,6 +59,9 @@ $B = (I + A)^{n - 1}$ olsun. O zaman @lem:man-irreducible-positive gereğince $B
 *Adım 5: ilkel durum.* $A^m > 0$, $Aw = \lambda w$, $w \ne 0$ ve $|\lambda| = r$ olsun. Adım 3 $A|w| \ge r|w|$ verir, bu yüzden adım 2 gereğince $A|w| = r|w|$ olur ve $|w| = c x > 0$ bulunur. O zaman $|A^m w| = r^m |w| = A^m |w|$ olur. $i$. satırda bu, her $(A^m)_{ij} > 0$ olmak üzere $|\sum_j (A^m)_{ij} w_j| = \sum_j (A^m)_{ij} |w_j|$ demektir. Üçgen eşitsizliğinde eşitlik, bütün $w_j$'lerin aynı argümana sahip olmasını gerektirir, yani $w = e^{i\theta} |w|$. O zaman $\lambda w = e^{i\theta} A|w| = r w$ olur ve $\lambda = r$ çıkar.
 :::
 
+::: lean thm:man-perron-frobenius
+:::
+
 $r = \rho(A)$ sayısına $A$'nın **Perron kökü** (Perron root) deriz. Elemanlarının toplamı $1$ olan pozitif $x$ özvektörü, Perron vektörüdür. Adım 1, $r$'yi $r(x)$'in maksimumu olarak buldu ve adım 4'teki sol $u$ vektörü buna uyan bir üst sınır verir.
 
 ::: corollary cor:man-collatz-wielandt (Collatz ve Wielandt)
@@ -66,6 +72,9 @@ $$ \min_i \frac{(Ax)_i}{x_i} \le r \le \max_i \frac{(Ax)_i}{x_i} . $$
 
 ::: proof
 $m$ ve $M$ iki sınır olsun, yani $mx \le Ax \le Mx$. Adım 4'teki gibi $u > 0$ olan $u^{\mathsf T}$ ile çarpın: $m \, u^{\mathsf T} x \le r \, u^{\mathsf T} x \le M \, u^{\mathsf T} x$. $u^{\mathsf T} x > 0$ ile bölün. Satır toplamları için $x = (1, \dots, 1)$ alın.
+:::
+
+::: lean cor:man-collatz-wielandt
 :::
 
 @fig:man-perron-cone geometriyi gösteriyor. Pozitif bir matris, $x \ge 0$ vektörlerinin $Q$ konisini kendi içine gönderir ve kuvvetleri koniyi Perron vektörünün doğrusu üzerinde toplar. Bu sırada @cor:man-collatz-wielandt içindeki iki sınır $r$'ye yaklaşır.

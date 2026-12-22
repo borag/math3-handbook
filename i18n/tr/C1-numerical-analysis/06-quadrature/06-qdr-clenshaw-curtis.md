@@ -1,7 +1,7 @@
 ---
 title: Clenshaw-Curtis kuadratürü
 source: content/C1-numerical-analysis/06-quadrature/06-qdr-clenshaw-curtis.md
-source_hash: "72f5dc4d"
+source_hash: "c5af8f7d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \int_{-1}^{1} T_k(x) \, dx = \int_0^{\pi} \cos k\theta \, \sin \theta \, d\th
 $n \ge 1$ olsun ve $p_n = \sum_{k = 0}^{n} c_k T_k$, $f$ fonksiyonunun @def:itp-chebyshev-points içindeki $n + 1$ tane $x_j = \cos(j\pi/n)$ Chebyshev noktasındaki interpolasyon polinomu olsun. Clenshaw-Curtis kuralı şudur:
 $$ Q^{\mathrm{CC}}_{n}(f) = \int_{-1}^{1} p_n(x) \, dx = \sum_{\substack{k = 0 \\ k \text{ çift}}}^{n} \frac{2 \, c_k}{1 - k^{2}} . $$
 Bu kurallarla, başka aralıklarda ise doğrusal bir değişken değiştirmesinden sonra integral almaya **Clenshaw-Curtis kuadratürü** (Clenshaw-Curtis quadrature) denir.
+:::
+
+::: lean def:qdr-clenshaw-curtis
 :::
 
 $c_k$ katsayıları, @prop:tgi-chebyshev-dct gereğince, uzunluğu $2n$ olan tek bir FFT ile bulunur. Böylece kural, $f$'nin $n + 1$ değerinin dışında $O(n \log n)$ işleme mal olur. Go fonksiyonu `ClenshawCurtis`, Bölüm 5'teki `ChebCoeffsFFT` fonksiyonunu çağırır ve çift terimleri toplar. Kural $n + 1$ düğümlü, interpolasyona dayalı bir kuraldır, bu yüzden kesinlik derecesi en az $n$'dir. Çift $n$ için simetri nedeniyle $n + 1$'dir.

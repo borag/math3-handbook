@@ -1,7 +1,7 @@
 ---
 title: El sıkışma sayımı
 source: content/D1-discrete-mathematics/01-counting/06-handshake-count.md
-source_hash: "9a743290"
+source_hash: "e755e7c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Herhangi bir toplantıda, tek sayıda el sıkmış kişilerin sayısı çifttir.
 
 ::: proof
 @eq:cnt-handshake içindeki toplamı, $\deg(p)$ değeri çift olan kişiler ve $\deg(p)$ değeri tek olan kişiler diye ikiye ayırın. Toplam çifttir ve ilk parça çift sayıların toplamıdır, bu yüzden o da çifttir. O hâlde ikinci parça çifttir. Tek sayılardan oluşan bir toplam yalnızca terim sayısı çiftse çifttir.
+:::
+
+::: lean cor:cnt-odd-handshakes
 :::
 
 ::: example ex:cnt-nine-three (Olanaksız bir toplantı)

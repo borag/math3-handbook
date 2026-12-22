@@ -1,7 +1,7 @@
 ---
 title: Kök aralıkları
 source: content/C1-numerical-analysis/02-nonlinear-equations/01-nle-brackets.md
-source_hash: "954f753d"
+source_hash: "93f647d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $[2, 3]$ aralığında $f(x) = x^3 - 2x - 5$ fonksiyonunu alın. $f(2) = -1$ ve 
 $f$, $[a, b]$ üzerinde sürekli olsun ve $f(a) f(b) < 0$ sağlansın. Bu durumda **regula falsi**, $(a, f(a))$ ve $(b, f(b))$ noktalarından geçen kirişin sıfırını alır:
 $$ x = b - f(b) \frac{b - a}{f(b) - f(a)} = \frac{a f(b) - b f(a)}{f(b) - f(a)} , $$ {#eq:nle-chord}
 ve $f$'nin $f(x)$ ile aynı işarete sahip olduğu ucu $x$ ile değiştirir. $f(x) = 0$ olunca ya da aşağıdaki gibi bir test sağlanınca durur.
+:::
+
+::: lean def:nle-regula-falsi
 :::
 
 Yeni nokta $(a, b)$ içinde kalır, bu yüzden kök aralığı yine bir kök aralığıdır. Go'da:

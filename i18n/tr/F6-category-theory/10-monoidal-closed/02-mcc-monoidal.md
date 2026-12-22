@@ -1,7 +1,7 @@
 ---
 title: "Monoidal kategoriler"
 source: content/F6-category-theory/10-monoidal-closed/02-mcc-monoidal.md
-source_hash: "b13b4171"
+source_hash: "ec6aa0b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \alpha_{A, B, C} \colon (A \otimes B) \otimes C \to A \otimes (B \otimes C) ,
 $$ (1_A \otimes \alpha_{B, C, D}) \circ \alpha_{A, B \otimes C, D} \circ (\alpha_{A, B, C} \otimes 1_D) = \alpha_{A, B, C \otimes D} \circ \alpha_{A \otimes B, C, D} , $$ {#eq:mcc-pentagon}
 $$ (1_A \otimes \lambda_B) \circ \alpha_{A, I, B} = \rho_A \otimes 1_B . $$ {#eq:mcc-triangle}
 $\otimes$ funktörü monoidal çarpımdır, $I$ nesnesine **birim nesne** (unit object) denir, $\alpha$ birleştiricidir, $\lambda$ ve $\rho$ ise sol ve sağ birimleyicidir. $\alpha$, $\lambda$ ve $\rho$ birim morfizmalar olduğunda monoidal kategori katıdır.
+:::
+
+::: lean def:mcc-monoidal
 :::
 
 Birleştirici, @sec:mcc-opening kısmındaki gibi, üç değişkeninde aynı anda doğaldır. Beşgen, @fig:mcc-pentagon içindeki gibi, $((A \otimes B) \otimes C) \otimes D$ nesnesinin parantezlerini sağa taşımanın iki yolunu karşılaştırır. Üçgen, birleştiriciyi birimleyicilere bağlar.

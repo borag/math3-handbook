@@ -1,7 +1,7 @@
 ---
 title: Seyrek matrisler ve dolgu
 source: content/C1-numerical-analysis/07-direct-methods/06-dls-sparse.md
-source_hash: "99fb7ecb"
+source_hash: "e1399dbc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $Ax$ çarpımı $2 \operatorname{nnz}(A)$ flop tutar; burada $\operatorname{nnz}
 
 ::: definition def:dls-fill-in (Dolgu)
 $A = LU$ ayrışımı yok etmeyle hesaplansın. $a_{ij} = 0$ iken $l_{ij} \ne 0$ ya da $u_{ij} \ne 0$ olan bir $(i, j)$ elemanı bir **dolgu** (fill-in) elemanıdır. Ayrışımın dolgusu bu elemanların kümesidir.
+:::
+
+::: lean def:dls-fill-in
 :::
 
 Dolgu, bilinmeyenlerin sırasına güçlü biçimde bağlıdır. @fig:dls-arrow uç durumu gösterir.

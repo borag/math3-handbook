@@ -1,7 +1,7 @@
 ---
 title: Normal operatörler
 source: content/A2-advanced-linear-algebra/09-spectral/02-spec-normal.md
-source_hash: "00bcf460"
+source_hash: "c2d3f1b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $T$ operatörünün özvektörlerden oluşan bir ortonormal tabanı olsun. $
 
 ::: definition def:spec-normal (Normal operatör)
 Sonlu boyutlu bir iç çarpım uzayında $T^*T = TT^*$ koşulunu sağlayan bir $T$ operatörüne **normal operatör** (normal operator) denir. $A^*A = AA^*$ olan kare karmaşık bir $A$ matrisine **normal matris** denir.
+:::
+
+::: lean def:spec-normal
 :::
 
 Bölüm 8'deki operatörlerin çoğu normaldir:
@@ -54,6 +57,9 @@ $T$ normal olsun. O zaman:
 Madde 1 norm testinden çıkar: ancak ve ancak $T^*v = 0$ ise $Tv = 0$ olur. Madde 2 için, $T - \lambda I$ operatörü normaldir, çünkü eşleniği $T^* - \overline{\lambda}I$'dır ve bu ikisi değişmelidir. Ona madde 1'i uygulayın: $(T - \lambda I)v = 0$ olması $(T^* - \overline{\lambda}I)v = 0$ verir. Madde 3 için $\lambda \neq \mu$ olmak üzere $Tu = \lambda u$ ve $Tv = \mu v$ olsun. Madde 2 gereğince $T^*u = \overline{\lambda}u$ olur, bu yüzden
 $$ \lambda\langle u, v \rangle = \langle \overline{\lambda}u, v \rangle = \langle T^*u, v \rangle = \langle u, Tv \rangle = \mu\langle u, v \rangle . $$
 Böylece $(\lambda - \mu)\langle u, v \rangle = 0$ ve $\langle u, v \rangle = 0$ bulunur.
+:::
+
+::: lean prop:spec-normal-eigen
 :::
 
 Madde 3, normal bir operatörün özuzaylarını birbirinden dik açılarla ayırdığını söyler. @fig:spec-opening içindeki $M$ matrisi bunu sağlamaz: özvektörleri $(1, 0)$ ve $(1, 1)$ ortogonal değildir, bu yüzden $M$ normal değildir.

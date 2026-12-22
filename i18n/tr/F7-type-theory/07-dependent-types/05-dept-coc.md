@@ -1,7 +1,7 @@
 ---
 title: "Yapılar hesabı"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "ab576e57"
+source_hash: "da182540"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Küpün üst köşesi bağımlılığın üç biçimini de taşır. Coquand ve H
 
 ::: definition def:dept-coc (Yapılar hesabı)
 **Yapılar hesabı** (calculus of constructions) $\lambda C$, sıraları $*$ ve $\square$, aksiyomu $* : \square$, kuralları da $(*, *)$, $(\square, *)$, $(*, \square)$ ve $(\square, \square)$ olan saf tip sistemidir.
+:::
+
+::: lean def:dept-coc
 :::
 
 $\lambda C$ içinde $*$ sırası `Prop`'un rolünü oynar ve $\mathrm{Nat}$ gibi veri tipleri de $*$ içinde yaşar. $(\square, *)$ kuralı $*$'ı impredikatif yapar (@sec:sysf-impredicative): $\Pi P{:}*.\,P \to P$, kendisi de dahil olmak üzere bütün önermeler üzerinden niceleme yapar ve yine bir önermedir. Lean'in `Prop`'u, @fig:dept-pts içindeki $(s, \mathrm{Prop}, \mathrm{Prop})$ kuralıyla impredikatiftir ve `Type u` evrenleri predikatiftir. `examples/F7/dept` içindeki `LeanSorts` sıraları farkı gösterir:

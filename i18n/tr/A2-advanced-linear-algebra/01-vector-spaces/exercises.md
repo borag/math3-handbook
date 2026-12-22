@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/01-vector-spaces/exercises.md
-source_hash: "f976f8d5"
+source_hash: "7ff128cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,4 +103,7 @@ $n = 1, \dots, 6$ için $\mathbb{F}_2^n$ uzayının her boyuttaki alt uzay sayı
 
 ::: exercise exr:fld-lean-zmod5 {level=1 lean=true}
 Mathlib ile Lean'de `ZMod 5`, $\mathbb{F}_5$ cismidir ve `decide` taktiği, sonlu sayıdaki elemanı hakkındaki bir önermeyi hesaplayarak kontrol eder. `decide` ile şunları ispatlayın: `ZMod 5` içinde $3 \cdot 2 = 1$ ve $3 + 4 = 2$; `ZMod 5` içindeki sıfırdan farklı her elemanın tersi vardır; `ZMod 4` içinde tersi olmayan sıfırdan farklı bir eleman vardır; `ZMod 5` içindeki her $a$ için $a^5 = a$.
+:::
+
+::: lean exr:fld-lean-zmod5
 :::

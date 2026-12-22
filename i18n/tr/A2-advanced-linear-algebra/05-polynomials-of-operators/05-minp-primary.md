@@ -1,7 +1,7 @@
 ---
 title: Birincil ayrışım
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/05-minp-primary.md
-source_hash: "10472a95"
+source_hash: "6cbfbb28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ ve $\ker (pq)(T)$ üzerinde $(tq)(T)$ operatörü, $\ker q(T)$ boyunca $\ker p(T
 
 ::: proof
 $T$'yi özdeşliğin içine koyun: $s(T) p(T) + t(T) q(T) = I$. $E = (tq)(T)$ ve $E' = (sp)(T)$ olsun, yani $E + E' = I$. $W = \ker (pq)(T)$ olsun. @cor:minp-kernel-invariant gereğince hem $E$ hem $E'$, $W$'yi $W$'nin içine götürür. $W$ içindeki bir $w$ için $p(T) E w = t(T) (pq)(T) w = 0$ olur, yani $Ew$, $\ker p(T)$ içindedir. Aynı biçimde $E'w$, $\ker q(T)$ içindedir. Böylece $w = Ew + E'w$, $\ker p(T)$ içinden bir vektörle $\ker q(T)$ içinden bir vektörün toplamıdır. İki çekirdek de $W$ içinde yer alır. $w$ ikisinde de ise $w = t(T) q(T) w + s(T) p(T) w = 0$ olur. Demek ki toplam direkttir. Son olarak, $E' = s(T)p(T)$ orada $0$ olduğundan $E$, $\ker p(T)$ üzerinde $I$'dır ve $\ker q(T)$ üzerinde $0$'dır. Yani $E$, $\ker q(T)$ boyunca $\ker p(T)$ üzerine izdüşümdür.
+:::
+
+::: lean lem:minp-coprime-kernels
 :::
 
 ::: theorem thm:minp-primary-decomposition (Birincil ayrışım)

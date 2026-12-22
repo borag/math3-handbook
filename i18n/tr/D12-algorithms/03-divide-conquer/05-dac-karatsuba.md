@@ -1,7 +1,7 @@
 ---
 title: Tam sayıların hızlı çarpımı
 source: content/D12-algorithms/03-divide-conquer/05-dac-karatsuba.md
-source_hash: "2ad19c6c"
+source_hash: "da824d7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $s = 1$ iken @alg:dac-karatsuba, $n = 2^k$ için tam $3^k = n^{\log_2 3}$ basama
 
 ::: proof
 Algoritma, ortadaki terim özdeşliğinden $n$ üzerinde güçlü tümevarımla doğrudur. $n = 2^k$ için basamak çarpımı sayısına $K(n)$ deyin. O zaman $K(1) = 1$ ve $K(2^k) = 3K(2^{k-1})$ olur, bu yüzden $K(2^k) = 3^k$ ve $3^k = 2^{k \log_2 3} = n^{\log_2 3}$ bulunur. Her $n$ için adımlar $T(n) = T(\lfloor n/2 \rfloor) + 2T(\lceil n/2 \rceil) + \Theta(n)$ bağıntısını sağlar, çünkü toplamalar, çıkarmalar ve kaydırmalar $\Theta(n)$ adım alır. Bu, tavanlı bir Akra-Bazzi indirgeme bağıntısıdır ve $\sum_i a_i b_i^p = 3 \cdot 2^{-p}$ olur. Böylece $p = \log_2 3$ bulunur ve @thm:dac-akra-bazzi teoremindeki integral, @ex:dac-master-case içindeki gibi sınırlıdır.
+:::
+
+::: lean thm:dac-karatsuba
 :::
 
 @fig:dac-karatsuba iki sayımı karşılaştırıyor. $n = 1024$ için okul yöntemi 1 048 576 basamak çarpımı, Karatsuba yöntemi 59 049 basamak çarpımı yapar; bu, yaklaşık 18'de biridir. Her çağrı toplamalar da yapar ve bunlar gerçek maliyeti çarpım sayısından büyük kılar. $s = 32$ ile Go paketinde yöntem, $10^4$ tabanında yaklaşık 256 basamaktan sonra okul yöntemini geçer.

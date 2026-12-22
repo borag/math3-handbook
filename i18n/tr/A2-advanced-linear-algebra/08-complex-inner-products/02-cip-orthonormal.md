@@ -1,7 +1,7 @@
 ---
 title: Normlar ve ortonormal tabanlar
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/02-cip-orthonormal.md
-source_hash: "f27c8661"
+source_hash: "94a8a592"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \langle u, v \rangle = \frac14 \sum_{k=0}^{3} i^k\,\lVert i^k u + v \rVert^2 
 $a = \langle u, v \rangle$ alın. @eq:cip-expand ve @eq:cip-first-slot ile $\lVert i^k u + v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2 + i^{-k}a + i^k\overline{a}$ olur. $i^k$ ile çarpın ve $k = 0, 1, 2, 3$ üzerinden toplayın. $\sum_k i^k = 0$ ve $\sum_k i^{2k} = 0$ olduğundan yalnızca $\sum_k a = 4a$ kalır.
 :::
 
+::: lean prop:cip-polarization
+:::
+
 Bu özdeşliğin @sec:cip-unitary için gereken bir kullanımı vardır. $T$, her $v$ için $\lVert Tv \rVert = \lVert v \rVert$ olan doğrusal bir dönüşüm olsun. O zaman $\lVert T(i^k u + v) \rVert = \lVert i^k u + v \rVert$ olur, dolayısıyla kutuplama $\langle Tu, Tv \rangle = \langle u, v \rangle$ verir. Uzunlukları koruyan doğrusal bir dönüşüm iç çarpımları da korur.
 
 ## Ortonormal tabanlar ve koordinatlar
@@ -84,6 +87,9 @@ eşitlik ancak ve ancak $v$, $e_1, \dots, e_m$ vektörlerinin germesinde olduğu
 
 ::: proof
 $U$, listenin germesi olsun. Pisagor'a göre $\lVert v \rVert^2 = \lVert P_Uv \rVert^2 + \lVert v - P_Uv \rVert^2$ olur ve $U$ içinde @eq:cip-parseval ile $\lVert P_Uv \rVert^2 = \sum_k |\langle e_k, v \rangle|^2$ bulunur. Eşitlik ancak ve ancak $v = P_Uv$ olduğunda sağlanır.
+:::
+
+::: lean prop:cip-bessel
 :::
 
 Bessel eşitsizliği, @ex:cip-functions içindeki $e_k$ listesinin hiçbir sonlu parçasının taban olmadığı fonksiyon uzaylarında önem taşır. @sec:cip-fourier onu orada kullanır.

@@ -1,7 +1,7 @@
 ---
 title: "Ayrıtların ve köşelerin açığa çıkarılması"
 source: content/D4-probabilistic-method/07-exposure-martingales/02-expo-exposure.md
-source_hash: "19c65ca6"
+source_hash: "f1829c09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu kısım boyunca $[n]$'nin ikilileri
 $$ \{1, 2\}, \ \{1, 3\}, \ \{2, 3\}, \ \{1, 4\}, \ \{2, 4\}, \ \{3, 4\}, \ \{1, 5\}, \ \dots , $$
 sırasıyla gelir: önce büyük köşeye, sonra küçük köşeye göre. Bunlara $e_1, \dots, e_N$ diyelim. İlk $\binom{i}{2}$ ikili, $[i]$'nin içindeki ikililerdir. $[n]$ üzerindeki bir $G$ çizgesi için, $e_j$ $G$'nin bir ayrıtı ise $I_j(G)$ 1, değilse 0 olsun.
 
-::: definition def:expo-exposure (Açığa çıkarma martingalleri)
+::: definition def:expo-exposure (Açığa çıkarma martingalleri) {lean="none: the exposure filtrations of `G(n, p)` need the coordinates of `binomialRandom`, not in Mathlib"}
 $f$, köşe kümesi $[n]$ olan çizgeler üzerinde gerçek değerli bir fonksiyon ve $G = G(n, p)$ olsun.
 
 1. $0 \le i \le N$ için $\mathcal{F}_i = \sigma(I_1(G), \dots, I_i(G))$ ve $X_i = \mathbb{E}[f(G) \mid \mathcal{F}_i]$ olsun. $X_0, \dots, X_N$ dizisine $f$'nin **ayrıt açığa çıkarma martingali** (edge exposure martingale) denir.
@@ -25,7 +25,7 @@ Bunların her birine $f$'nin bir **açığa çıkarma martingali** (exposure mar
 $$ g_i(a) = \sum_{b \in \{0, 1\}^{N - i}} f(G_{a b}) \, p^{|b|} (1 - p)^{N - i - |b|} , $$ {#eq:expo-average}
 burada $G_{ab}$, göstergeleri $a_1, \dots, a_i, b_1, \dots, b_{N - i}$ olan çizge, $|b|$ ise $b$'deki birlerin sayısıdır. O zaman $X_i = g_i(I_1(G), \dots, I_i(G))$ ve $Y_i = X_{\binom{i}{2}}$ olur.
 
-::: proposition prop:expo-doob-exposure (Açığa çıkarma martingalleri Doob martingalleridir)
+::: proposition prop:expo-doob-exposure (Açığa çıkarma martingalleri Doob martingalleridir) {lean="none: rests on def:expo-exposure"}
 $f$ ve $G$, @def:expo-exposure tanımındaki gibi olsun.
 
 1. $(X_i)$, $(\mathcal{F}_i)$ filtrasyonu için bir martingaldir; $X_0 = \mathbb{E}[f(G)]$ ve $X_N = f(G)$'dir.
@@ -127,7 +127,7 @@ Bir ikili bir köşe içerdiğinden köşe Lipschitz fonksiyonu ayrıt Lipschitz
 
 Sonraki teorem bölümün ana aracıdır.
 
-::: theorem thm:expo-bounded-differences (Sınırlı farklar eşitsizliği)
+::: theorem thm:expo-bounded-differences (Sınırlı farklar eşitsizliği) {lean="none: McDiarmid's inequality is not in Mathlib; the martingale proof is long"}
 $\xi_1, \dots, \xi_N$ bağımsız rastgele değişkenler olsun; burada $\xi_k$, değerlerini sonlu bir $\Omega_k$ kümesinde alır. $f \colon \Omega_1 \times \cdots \times \Omega_N \to \mathbb{R}$ olsun ve $c_1, \dots, c_N \ge 0$, $x$ ile $x'$ yalnızca $k$ koordinatında farklı olduğunda hep $|f(x) - f(x')| \le c_k$ koşulunu sağlasın. $C = \sum_{k=1}^N c_k^2 > 0$ ve $Z = f(\xi_1, \dots, \xi_N)$ olsun. O zaman her $t > 0$ için
 $$ \mathbb{P}(Z - \mathbb{E}Z \ge t) \le e^{-2t^2/C} \qquad \text{ve} \qquad \mathbb{P}(Z - \mathbb{E}Z \le -t) \le e^{-2t^2/C} . $$ {#eq:expo-bounded-differences}
 :::
@@ -146,7 +146,7 @@ Sonlu sayıda değer alan $\xi_k \in [a_k, b_k]$ bağımsız değişkenlerinin b
 
 $G(n, p)$'nin bir fonksiyonu için koordinatların iki doğal seçimi vardır.
 
-::: corollary cor:expo-graph-lipschitz (Rastgele çizgelerin Lipschitz fonksiyonları)
+::: corollary cor:expo-graph-lipschitz (Rastgele çizgelerin Lipschitz fonksiyonları) {lean="none: rests on thm:expo-bounded-differences"}
 $n \ge 2$ ile $G = G(n, p)$, $N = \binom{n}{2}$ ve $\lambda > 0$ olsun.
 
 1. $f$ ayrıt Lipschitz ise $\mathbb{P}\big( f(G) - \mathbb{E}f(G) \ge \lambda \sqrt{N} \big) \le e^{-2\lambda^2}$.

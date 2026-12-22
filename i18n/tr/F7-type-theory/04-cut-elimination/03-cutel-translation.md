@@ -1,7 +1,7 @@
 ---
 title: Doğal çıkarım ve sekuentler
 source: content/F7-type-theory/04-cut-elimination/03-cutel-translation.md
-source_hash: "207ad9ff"
+source_hash: "4324b4cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Madde 2'yi türetim üzerinde tümevarımla, her kural için bir terim vererek i
 Türetimde kesme yoksa bu kurulumun yaptığı her eleme, ana kısmı bir $y$ değişkeni olan $\operatorname{fst} y$, $\operatorname{snd} y$, $y S$, $y$ üzerinde bir case ya da $y$'nin bir abortudur. Yerine koymalar da değişkenlerin yerine yalnızca $\operatorname{fst} y$, $\operatorname{snd} y$ ve $y S$ terimlerini koyar. Böylece $M$'nin her elemesinin ana kısmı bir değişken ya da ilk üç türden bir elemedir; hiçbir zaman bir giriş, bir case ya da bir abort değildir ve $M$'de dolambaç yoktur (@def:cuho-detour).
 
 Teoremin son cümlesi, 1. ve 2. maddelerden ve @thm:cuho-curry-howard teoreminden çıkar.
+:::
+
+::: lean thm:cutel-translation
 :::
 
 Madde 1, `FromTerm` fonksiyonudur; terimin tipini kontrol eder ve `fromTerm`'ü çağırır. `fromTerm`'ün yardımcı fonksiyonu `left`, ispattaki gibi bir eleme için sol kuralı kurar. Ana kısım değişken değilse önce onun tipi üzerinde bir kesme gelir ve `left`, diğer kısımların türetimlerini onunla zayıflatır:

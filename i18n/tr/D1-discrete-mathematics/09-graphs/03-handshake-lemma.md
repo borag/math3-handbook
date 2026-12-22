@@ -1,7 +1,7 @@
 ---
 title: El sıkışma lemması
 source: content/D1-discrete-mathematics/09-graphs/03-handshake-lemma.md
-source_hash: "60302cd2"
+source_hash: "1ad71d5f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Her çizgede derecesi tek sayı olan köşelerin sayısı çift sayıdır.
 @eq:graph-handshake toplamını, derecesi çift sayı olan köşeler ve derecesi tek sayı olan köşeler diye ikiye ayırın. Toplam çifttir ve çift derecelerin toplamı da çifttir, bu yüzden tek derecelerin toplamı çifttir. Tek sayıların toplamı ancak terim sayısı çift olduğunda çifttir.
 :::
 
+::: lean thm:odd-degree-even
+:::
+
 Bu iki sonuç, bir çizgenin var olmadığını gösteren hızlı sınamalar verir. Dereceleri $3, 3, 3, 3, 3, 3, 3$ olan bir çizgenin $21/2$ ayrıtı olurdu, bu yüzden 7 köşeli 3-düzenli çizge yoktur. Genel olarak, $n$ köşeli $k$-düzenli bir çizgenin $nk/2$ ayrıtı vardır, bu yüzden $nk$ çift olmalıdır.
 
 ::: corollary cor:graph-average-degree (Ortalama derece)
@@ -42,6 +45,9 @@ $n \ge 1$ köşeli ve $m$ ayrıtlı bir çizgenin ortalama derecesi $2m/n$'dir v
 
 ::: proof
 $n$ derecenin ortalaması toplamlarının $n$'ye bölümüdür, bu da @thm:handshake gereğince $2m/n$ eder. Bir ortalama, sayıların en küçüğü ile en büyüğü arasında yer alır.
+:::
+
+::: lean cor:graph-average-degree
 :::
 
 ::: example ex:graph-polyhedron-faces (Bir cismin köşeleri)
@@ -68,6 +74,9 @@ $A = N(v_i) \setminus \{v_j\}$ ve $B = N(v_j) \setminus \{v_i\}$ olsun. $v_i v_j
 Şimdi $v_1 v_j$ ve $v_i w$ ayrıtlarını kaldırın, $v_1 v_i$ ve $v_j w$ ayrıtlarını ekleyin. İki yeni ayrıt önceden ayrıt değildi, bu yüzden sonuç bir çizgedir. $v_1, v_i, v_j, w$ köşelerinin her biri bir ayrıt kaybeder ve bir ayrıt kazanır, bu yüzden bütün dereceler aynı kalır. Ama $v_1$'in artık $S$ içinde bir komşusu daha vardır. Bu, $G$'nin seçimiyle çelişir. Demek ki $N(v_1) = S$ olur ve $v_1$ ile ayrıtları atılarak elde edilen $G - v_1$ çizgesinin derece dizisi, sıralandıktan sonra $d'$ olur.
 :::
 
+::: lean thm:graph-havel-hakimi
+:::
+
 Teorem bir algoritmaya dönüşür. Listeyi sıralayın, ilk terimi, yani $k$'yi atın, sonraki $k$ terimin her birinden 1 çıkarın ve tekrarlayın. Sıfırlardan oluşan bir listeye ulaşırsak liste çizgeseldir. Bir terim negatif olursa ya da $k$ kalan terim sayısından büyük olursa çizgesel değildir.
 
 ::: algorithm alg:havel-hakimi (Bir liste çizgesel midir?)
@@ -76,6 +85,9 @@ Teorem bir algoritmaya dönüşür. Listeyi sıralayın, ilk terimi, yani $k$'yi
 3. $\quad$ liste boşsa ya da ilk terimi 0 ise durun: liste çizgeseldir
 4. $\quad$ ilk terimi, yani $k$'yi atın; $k$'den az terim kaldıysa durun: çizgesel değil
 5. $\quad$ ilk $k$ terimin her birinden 1 çıkarın; biri negatif olursa durun: çizgesel değil
+:::
+
+::: lean alg:havel-hakimi
 :::
 
 ```go file=examples/D1/havelhakimi/havelhakimi.go region=havel-hakimi

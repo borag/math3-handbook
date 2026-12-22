@@ -1,7 +1,7 @@
 ---
 title: Etiketsiz ağaçlar
 source: content/D2-combinatorics/07-symbolic-method/06-smb-trees.md
-source_hash: "40f206eb"
+source_hash: "7d727a5b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ D1, $[n]$ köşe kümesi üzerindeki ağaçları Cayley formülü $n^{n-2}$ ile 
 $\mathcal{H}$, etiketsiz köklü ağaçların sınıfı olsun ve bu sınıfta büyüklüğü $n$ olan $h_n$ ağaç bulunsun. Bir ağacın kökünü silin. Kökün çocuklarının alt ağaçları köklü ağaçlardır ve bunların türleri bir çoklu küme oluşturur. İki köklü ağaç, ancak ve ancak bu çoklu kümeler eşitse izomorftur. Gerçekten, bir izomorfizma bir kökün çocuklarını öbür kökün çocuklarına, her alt ağacı da izomorf bir alt ağaca götürür. Tersine, alt ağaçların eşleştirilmiş izomorfizmaları ağaçların bir izomorfizmasını verir. Böylece şu izomorfizma geçerlidir:
 $$ \mathcal{H} \cong \mathcal{Z} \times \operatorname{MSET}(\mathcal{H}) . $$ {#eq:smb-rooted-class}
 
-::: theorem thm:smb-rooted-trees (Köklü ağaçlar)
+::: theorem thm:smb-rooted-trees (Köklü ağaçlar) {lean="none: needs unlabelled rooted trees as multisets, and `exp`"}
 Etiketsiz köklü ağaçların $H(x) = \sum_n h_n x^n$ serisi şunu sağlar:
 $$ H(x) = x \prod_{n \ge 1} \frac{1}{(1 - x^n)^{h_n}} = x \exp \Bigl( \sum_{k \ge 1} \frac{H(x^k)}{k} \Bigr) . $$ {#eq:smb-rooted-trees}
 Dolayısıyla $h_1 = 1$ olur ve $c_k = \sum_{d \mid k} d \, h_d$ ile şu eşitlik geçerlidir:
@@ -71,7 +71,7 @@ Testi, $n \le 11$ için $h_n$ değerlerini, tüm ağaçları sıralı alt ağaç
 
 Kökü olmayan bir ağaca serbest ağaç denir. Etiketsiz sürümü izomorf ağaçlardan oluşan bir sınıftır ve $n$ köşeli bir ağaç, her köşesi bir kez kök alınarak en çok $n$ köklü ağaç verir; ağacın simetrileri varsa daha az verir. Otter kesin bağıntıyı 1948'de buldu [@otter1948].
 
-::: theorem thm:smb-otter (Otter formülü)
+::: theorem thm:smb-otter (Otter formülü) {lean="none: dissimilarity theorem, long"}
 Etiketsiz [serbest ağaç]{.idx}ların $F(x) = \sum_{n \ge 1} f_n x^n$ serisi şunu sağlar:
 $$ F(x) = H(x) - \frac{1}{2} \bigl( H(x)^2 - H(x^2) \bigr) . $$ {#eq:smb-otter}
 :::

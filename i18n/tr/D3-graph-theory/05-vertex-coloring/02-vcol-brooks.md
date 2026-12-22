@@ -1,7 +1,7 @@
 ---
 title: Brooks teoremi
 source: content/D3-graph-theory/05-vertex-coloring/02-vcol-brooks.md
-source_hash: "682e0520"
+source_hash: "0e895322"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ D1, Brooks teoremini (@thm:brooks) ifade etmişti: ne tam çizge ne de uzunluğu
 
 $\Delta$-düzenli bir çizgede, herhangi bir sıranın son köşesi $x$'in boyanmış $\Delta$ komşusu vardır, bu yüzden bunlardan ikisi aynı rengi paylaşmak zorundadır. Lovász'ın fikri, önce $x$'in birbirine komşu olmayan iki komşusu $y$ ve $z$'yi, ikisini de 1 rengiyle boyamaktır. Diğer köşeler, $G - y - z$ içinde $x$'e olan uzaklığın azalan sırasına göre gelir. Bu çizgenin bağlantılı olması gerekir.
 
-::: lemma lem:vcol-lovasz-triple (Lovász üçlüsü)
+::: lemma lem:vcol-lovasz-triple (Lovász üçlüsü) {lean="none: needs 2-connectivity and a long case split"}
 $G$, tam çizge olmayan, 2-bağlantılı ve $\Delta \ge 3$ olan $\Delta$-düzenli bir çizge olsun. O zaman $G$'nin öyle bir $x$ köşesi vardır ki $x$'in $y$ ve $z$ gibi iki komşusu birbirine komşu değildir ve $G - y - z$ bağlantılıdır.
 :::
 
@@ -24,7 +24,7 @@ $G$, tam çizge olmayan, 2-bağlantılı ve $\Delta \ge 3$ olan $\Delta$-düzenl
 $y$ ve $z$ komşu değildir, çünkü aralarındaki bir ayrıt $G - x$ çizgesinin tek bir bloğunda yer alırdı, oysa $y$ ve $z$ farklı bloklardadır ve kesim köşesi değildir. $B_1$ 2-bağlantılı olduğundan $B_1 - y$ bağlantılıdır ve $c_1$'i içerir. Aynı şekilde $B_2 - z$ bağlantılıdır ve $c_2$'yi içerir. Bu yüzden $G - x$ çizgesinden $y$ ve $z$ çıkarılınca bağlantılı bir çizge kalır. Son olarak $x$'in derecesi $\Delta \ge 3$'tür, yani $y$ ve $z$ dışında bir komşusu vardır ve $G - y - z$ bağlantılıdır.
 :::
 
-::: theorem thm:vcol-brooks (Brooks teoremi)
+::: theorem thm:vcol-brooks (Brooks teoremi) {lean="none: Brooks's theorem is not in Mathlib; the proof is long"}
 $G$, ne tam çizge ne de uzunluğu tek sayı olan bir döngü olan bağlantılı bir çizge olsun. O zaman $\chi(G) \le \Delta(G)$.
 :::
 

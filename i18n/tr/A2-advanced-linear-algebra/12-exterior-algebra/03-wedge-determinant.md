@@ -1,7 +1,7 @@
 ---
 title: Yeniden determinant
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/03-wedge-determinant.md
-source_hash: "440b9ad4"
+source_hash: "144a85dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $S : U \to V$ ve $T : V \to W$ doğrusal dönüşümleri için $\Lambda^k (T S) 
 $(v_1, \dots, v_k) \mapsto T v_1 \wedge \dots \wedge T v_k$ dönüşümü $k$-doğrusaldır, çünkü $T$ doğrusaldır ve kama çarpımı $k$-doğrusaldır; alternedir de, çünkü iki $v_i$ eşitse iki $T v_i$ de eşittir. @def:wedge-exterior-power içindeki evrensel özellik $\Lambda^k T$'yi verir. $\Lambda^k(TS) = \Lambda^k T \circ \Lambda^k S$ eşitliğinin iki tarafı da $u_1 \wedge \dots \wedge u_k$'yı $TSu_1 \wedge \dots \wedge TSu_k$'ya gönderir ve kama çarpımları $\Lambda^k U$'yu gerer, bu yüzden iki doğrusal dönüşüm eşittir. Aynı akıl yürütme $\Lambda^k \mathrm{id} = \mathrm{id}$ eşitliğini verir.
 :::
 
+::: lean prop:wedge-induced
+:::
+
 ## En üst kuvvet
 
 $\dim V = n$ olsun. @thm:wedge-basis gereğince $\Lambda^n V$ uzayının boyutu $\binom{n}{n} = 1$'dir. Bir doğrudan kendisine giden bir doğrusal dönüşüm, bir sayıyla çarpmadır. Bu yüzden $V$ üzerindeki bir $T$ operatörü için, her $\omega \in \Lambda^n V$ için $\Lambda^n T(\omega) = d\, \omega$ olacak biçimde tek bir $d$ sayısı vardır ve bu sayının tanımında hiçbir taban kullanılmaz.
@@ -30,6 +33,9 @@ Dolayısıyla yukarıdaki $d$ sayısı $\det A$'dır ve $\det A$, $T$'nin bütü
 
 ::: proof
 $A$'nın $j$. sütunu $T e_j$'nin koordinatlarını tutar. $k = n$ için @eq:wedge-coords eşitliğinde tek bir $S = \{1, \dots, n\}$ kümesi vardır ve $A_S = A$'dır, dolayısıyla $T e_1 \wedge \dots \wedge T e_n = \det A \; e_1 \wedge \dots \wedge e_n$ olur. $e_1 \wedge \dots \wedge e_n$ elemanı $\Lambda^n V$'yi gerdiği için $\Lambda^n T$ dönüşümü $\det A$ ile çarpmadır; bu da @eq:wedge-det-top eşitliğidir. $d$ sayısı bir taban kullanılmadan tanımlandı, bu yüzden her taban aynı $\det A$ değerini verir.
+:::
+
+::: lean thm:wedge-det-top
 :::
 
 Bir $T$ operatörünün $\det T$ determinantını bu sayı olarak tanımlarız. Böylece benzer matrislerin determinantları eşittir, çünkü determinant operatöre aittir. @fig:wedge-det-volume içindeki resim teoremi düzlemde gösteriyor: birim kare, işaretli alanı $\det T$ olan bir paralelkenara gider.
@@ -47,6 +53,9 @@ $S$ ve $T$, $\dim V = n$ olan bir $V$ üzerinde operatörler olsun.
 
 ::: proof
 @prop:wedge-induced gereğince $\Lambda^n(ST) = \Lambda^n S \circ \Lambda^n T$ olur. Sağ taraf önce $\det T$ ile, sonra $\det S$ ile çarpar, bu yüzden $\det(ST) = \det S \det T$ olur; $\Lambda^n \mathrm{id} = \mathrm{id}$ eşitliği de $\det \mathrm{id} = 1$ verir. $T$ tersinir ise $\det T \det T^{-1} = \det \mathrm{id} = 1$ olur, dolayısıyla $\det T \ne 0$'dır. $T$ tersinir değilse, bir $e_i$ tabanı için $T e_1, \dots, T e_n$ bağımlıdır, bu yüzden bunların kama çarpımı olan $\det T \; e_1 \wedge \dots \wedge e_n$, @prop:wedge-alternating-rules önermesinin 4. maddesi gereğince 0'dır.
+:::
+
+::: lean cor:wedge-det-rules
 :::
 
 A1'de @thm:det-product çarpım kuralı elemanter matrislere ve tekil matrisler için ayrı bir akıl yürütmeye ihtiyaç duyuyordu. Burada ise kural, $\Lambda^k(ST) = \Lambda^k S \circ \Lambda^k T$ eşitliğinin bir özel durumudur.

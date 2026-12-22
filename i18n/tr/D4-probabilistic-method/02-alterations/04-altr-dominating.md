@@ -1,7 +1,7 @@
 ---
 title: "Baskın kümeler"
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "fa7d6244"
+source_hash: "053b176e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $D$, bir $G$ çizgesinin köşelerinden oluşan bir küme olsun. $G$'nin her kö
 
 Bütün köşelerin kümesi baskındır, dolayısıyla $\gamma(G) \le n$. $\Delta$ en büyük derece olsun. Her köşe en çok $\Delta + 1$ köşeyi baskılar, dolayısıyla $\gamma(G) \ge n / (\Delta + 1)$. Köşelerin çok komşusu olduğunda rastgele bir küme köşelerin çoğunu baskılar ve bir onarım adımı onun kaçırdığı köşeleri ekler.
 
-::: theorem thm:altr-dominating (Rastgele bir kümeyle baskın kümeler)
+::: theorem thm:altr-dominating (Rastgele bir kümeyle baskın kümeler) {lean="none: a random set with a real probability and the estimate `(1 - p)^(δ + 1) ≤ exp(-p(δ + 1))`; the proof is long"}
 $G$, $n$ köşeli ve en küçük derecesi $\delta$ olan bir çizge olsun. O zaman
 $$ \gamma(G) \le \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} . $$ {#eq:altr-dominating}
 :::
@@ -116,7 +116,7 @@ for left > 0 {
 return d
 ```
 
-::: proposition prop:altr-greedy-dominating (Açgözlü sınır)
+::: proposition prop:altr-greedy-dominating (Açgözlü sınır) {lean="none: an algorithm and its analysis; algorithms are not modeled"}
 $G$'nin $n$ köşesi olsun ve en küçük derecesi $\delta$ olsun. @alg:altr-greedy-dominating, köşe sayısı
 $$ 1 + \frac{n \bigl( 1 + \ln(\delta + 1) \bigr)}{\delta + 1} $$
 sayısından küçük olan bir baskın küme döndürür.
@@ -138,7 +138,7 @@ $G(400, q)$ çizgelerinin baskın kümeleri, $n$'nin bir kesri olarak, en küç�
 
 Sabit bir $\delta$ için @thm:altr-dominating teoreminin sınırı bazı çizgeler için gerçek değere yakındır. N. Alon bunu rastgele bir inşayla ispatladı [@alon1990].
 
-::: proposition prop:altr-dominating-sharp (Alon)
+::: proposition prop:altr-dominating-sharp (Alon) {lean="none: a random construction with an asymptotic bound; the proof is long"}
 Her $\delta \ge 1$ için, en küçük derecesi $\delta$ olan ve köşe sayısı $n$ istediğimiz kadar büyük olan öyle $G$ çizgeleri vardır ki
 $$ \gamma(G) \ge (1 + o(1)) \frac{n \ln(\delta + 1)}{\delta + 1} , $$
 olur; burada $o(1)$, $\delta \to \infty$ iken 0'a yakınsar.

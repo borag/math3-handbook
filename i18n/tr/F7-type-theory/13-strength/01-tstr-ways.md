@@ -1,7 +1,7 @@
 ---
 title: "Tutarlılığı ispatlamanın iki yolu"
 source: content/F7-type-theory/13-strength/01-tstr-ways.md
-source_hash: "2f81ac2a"
+source_hash: "d78a856c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ O zaman hiçbir kapalı terim $\bot$ tipine sahip değildir.
 
 ::: proof
 $t$, $\bot$ tipinde kapalı bir terim olsun. 1. koşul gereğince $t$ bir $t'$ normal biçimine indirgenir ve indirgeme serbest değişken eklemediği için $t'$ kapalıdır. 2. koşul gereğince $t'$ terimi $\bot$ tipindedir. 3. koşul gereğince $t'$ teriminin başı $\bot$'nin bir kurucusudur. Böyle bir kurucu yoktur, dolayısıyla böyle bir $t$ de yoktur.
+:::
+
+::: lean thm:tstr-normalization-consistency
 :::
 
 İkinci yöntem bir model kullanır. Her tipi bir küme olarak, her kapalı terimi de tipinin kümesinin bir elemanı olarak yorumlar, öyle ki kurallar geçerli kalır. $\bot$'yi boş küme olarak yorumlar. O zaman $\bot$ tipinde kapalı bir terim, $\emptyset$ kümesinin bir elemanı olurdu. @sec:tstr-set-model böyle modelleri kurar.

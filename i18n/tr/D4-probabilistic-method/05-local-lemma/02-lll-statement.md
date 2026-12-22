@@ -1,7 +1,7 @@
 ---
 title: "Yerel lemma"
 source: content/D4-probabilistic-method/05-local-lemma/02-lll-statement.md
-source_hash: "e612d5ed"
+source_hash: "2a0af65b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lemma her $A_i$ olayına $[0, 1)$'de bir $x_i$ ağırlığı verir; bu, komşula
 
 Aşağıdaki teoreme **Lovász yerel lemması** (Lovász local lemma) denir.
 
-::: theorem thm:lll-general (Lovász yerel lemması)
+::: theorem thm:lll-general (Lovász yerel lemması) {lean="none: the local lemma is not in Mathlib; the induction on conditional probabilities is long"}
 $A_1, \dots, A_n$, olayların bağımlılık çizgesi $D$ olan olaylar olsun ve $\Gamma(i)$, $D$'de $i$'nin komşularının kümesi olsun. $[0, 1)$'de, şu koşulu sağlayan $x_1, \dots, x_n$ gerçek sayılarının var olduğunu varsayalım:
 $$ \mathbb{P}(A_i) \le x_i \prod_{j \in \Gamma(i)} (1 - x_j) \qquad \text{şu değerlerin her biri için: } i \in [n] . $$ {#eq:lll-general}
 O zaman
@@ -54,7 +54,7 @@ olur ve @thm:lll-general, $\mathbb{P}(\text{hiçbir ayrıt tek renkli değil}) \
 
 Bütün olaylar için aynı $p$ sınırı geçerliyse ve dereceler en çok $d$ ise, eşit ağırlıklar kısa bir koşul verir.
 
-::: corollary cor:lll-symmetric (Simetrik yerel lemma)
+::: corollary cor:lll-symmetric (Simetrik yerel lemma) {lean="none: rests on thm:lll-general"}
 $A_1, \dots, A_n$ olaylar olsun; bu olayların, her köşesinin derecesi en çok $d$ olan bir bağımlılık çizgesi bulunsun ve her $i$ için $\mathbb{P}(A_i) \le p$ olsun. Şu eşitsizlik geçerliyse:
 $$ e \, p \, (d + 1) \le 1 , $$ {#eq:lll-symmetric}
 $\mathbb{P}\big( \bigcap_{i} A_i^c \big) > 0$ olur.
@@ -84,7 +84,7 @@ $1 \le d \le 1000$ için, logaritmik ölçeklerde simetrik yerel lemma. Gölgeli
 
 Bazı kullanımlarda olaylar, komşuları olmayan olaylardan bağımsız değildir, ama komşuları olmayan olaylardan kaçınıldığında olasılıkları azalır. @thm:lll-general teoreminin ispatı bağımsızlığı yalnızca bir yerde, $\mathbb{P}(A_i \cap C_{S_2}) = \mathbb{P}(A_i) \, \mathbb{P}(C_{S_2})$ eşitliğinde kullandı. Orada $\le$ eşitsizliği yeterlidir ve bu, aşağıdaki biçimi verir [@erdosspencer1991].
 
-::: proposition prop:lll-lopsided (Dengesiz yerel lemma)
+::: proposition prop:lll-lopsided (Dengesiz yerel lemma) {lean="none: rests on the proof of thm:lll-general"}
 $A_1, \dots, A_n$ olaylar ve $D$, $[n]$ üzerinde, komşu kümeleri $\Gamma(i)$ olan bir çizge olsun. Her $i$ ve $\mathbb{P}\big( \bigcap_{j \in S} A_j^c \big) > 0$ olan her $S \subseteq [n] \setminus (\Gamma(i) \cup \{i\})$ için
 $$ \mathbb{P}\Big( A_i \;\Big|\; \bigcap_{j \in S} A_j^c \Big) \le \mathbb{P}(A_i) $$
 olduğunu varsayalım. $[0, 1)$'deki $x_1, \dots, x_n$ sayıları @eq:lll-general koşulunu sağlıyorsa @eq:lll-product geçerlidir.

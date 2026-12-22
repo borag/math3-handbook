@@ -1,14 +1,14 @@
 ---
 title: "Silmeyle Ramsey sayıları"
 source: content/D4-probabilistic-method/02-alterations/01-altr-opening.md
-source_hash: "ab5edc92"
+source_hash: "47b056e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $K_n$'nin her ayrıtını, öteki ayrıtlardan bağımsız olarak, her renk $1/2$ olasılıkla seçilmek üzere kırmızıya ya da maviye boyayın. Erdős'ün $k \ge 3$ için $R(k, k) > 2^{k/2}$ ispatı (@thm:erdos-lower-bound), [[monochromatic|tek renkli]] $K_k$ kopyalarının beklenen sayısının 1'den küçük olmasını ister. Şimdi daha büyük bir beklenen değere izin veriyor ve boyamayı onarıyoruz.
 
-::: theorem thm:altr-ramsey-deletion (Silmeyle Ramsey sayıları)
+::: theorem thm:altr-ramsey-deletion (Silmeyle Ramsey sayıları) {lean="none: Ramsey numbers are not in Mathlib; the deletion proof needs a mean over colorings and a deletion step"}
 Bütün $n \ge 1$ ve $k \ge 2$ tam sayıları için
 $$ R(k, k) > n - \binom{n}{k} 2^{1 - \binom{k}{2}} . $$ {#eq:altr-ramsey-deletion}
 :::
@@ -37,7 +37,7 @@ $k = 10$ için tek renkli $K_{10}$'ların beklenen sayısı $\binom{n}{10} 2^{-4
 
 Büyük $k$ için en iyi $n$, birinci moment yönteminin sınırının $\sqrt{2}$ katı olan bir sınır verir.
 
-::: corollary cor:altr-ramsey-asymptotic (Sınırın mertebesi)
+::: corollary cor:altr-ramsey-asymptotic (Sınırın mertebesi) {lean="none: an asymptotic bound that rests on thm:altr-ramsey-deletion"}
 $k \to \infty$ iken
 $$ R(k, k) > (1 + o(1)) \frac{k \, 2^{k/2}}{e} . $$
 :::

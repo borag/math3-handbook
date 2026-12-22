@@ -1,7 +1,7 @@
 ---
 title: "Tümevarımsal tipler"
 source: content/F7-type-theory/08-inductive-types/02-indt-declarations.md
-source_hash: "a0d8c784"
+source_hash: "82ea7c07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ T sisteminin kuralları içine yerleştirilmiş tek bir tümevarımsal tipi vard
 Bir tümevarımsal bildirim, bir $T$ adı, $(p_1 : P_1) \cdots (p_k : P_k)$ parametreleri, bir $s$ sırası ve bir kurucu listesi verir. $T\,p_1 \cdots p_k$ yerine $T\,\vec{p}$ yazın. Her kurucunun bir tipi vardır:
 $$ c : (a_1 : A_1) \to \cdots \to (a_m : A_m) \to T\,\vec{p}, $$
 burada her $A_l$, $\vec{p}$ ile $a_1, \dots, a_{l-1}$ değişkenlerini kullanabilir. $A_l$ içinde $T$ geçiyorsa $a_l$ argümanı özyinelemelidir. O zaman $A_l$ biçimi $(y_1 : B_1) \to \cdots \to (y_r : B_r) \to T\,\vec{p}$ olmalıdır; hiçbir $B_j$ içinde $T$ bulunmaz ve $r = 0$ olabilir.
+:::
+
+::: lean def:indt-declaration
 :::
 
 Özyinelemeli bir argüman üzerindeki koşul kesin pozitifliktir; bu, @sec:indt-positivity kısmının konusudur. Lean'de bildirim `inductive` ile yazılır: parametreler addan sonra, kurucular `|` işaretinden sonra gelir. Parametreler her kurucuda aynıdır, bu yüzden Lean onları kurucu tiplerinden çıkarır ve kurucuların örtük argümanları yapar. Mathlib'in kendi `Tree` tanımı vardır, bu yüzden Mathlib açıkken bu bloğu bir ad alanına koyun:

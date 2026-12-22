@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/16-asymptotics/exercises.md
-source_hash: "08f0ea38"
+source_hash: "04c8b800"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -141,6 +141,9 @@ example (l : List ℕ) :
 ```
 
 `List.sortedLE_mergeSort` ve `List.mergeSort_perm` kullanın. Sonra `#eval [5, 2, 4, 6, 1, 3].mergeSort (fun x y => decide (x ≤ y))` ifadesini değerlendirin. Kütüphanenin iki olgusundan her biri @thm:merge-sort-correct teoreminin hangi kısmını ifade eder?
+:::
+
+::: lean exr:asy-lean
 :::
 
 ::: exercise exr:asy-master-general {level=3}

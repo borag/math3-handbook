@@ -1,7 +1,7 @@
 ---
 title: Düzlemsel olmayan çizgeler
 source: content/D1-discrete-mathematics/13-colorings-planar/06-nonplanar-graphs.md
-source_hash: "f45a3b0b"
+source_hash: "eb0cc6ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $K_5$ ve $K_{3,3}$ çizgelerinin her biri birer kesişmeyle çizilmiştir, kesi�
 
 ## Düzlemsel çizgelerin ayrıt sayısı azdır
 
-::: proposition prop:planar-edge-bound (Düzlemsel çizgelerin ayrıt sayısı azdır)
+::: proposition prop:planar-edge-bound (Düzlemsel çizgelerin ayrıt sayısı azdır) {lean="none: rests on Euler's formula and the handshake for faces"}
 $G$, $v \ge 3$ köşeli ve $e$ ayrıtlı bağlantılı bir düzlemsel çizge olsun. O zaman şu eşitsizlik geçerlidir:
 $$ e \le 3v - 6 . $$ {#eq:col-planar-edges}
 $G$ üçgen içermiyorsa $e \le 2v - 4$ olur.
@@ -28,7 +28,7 @@ $G$ üçgen içermiyorsa uzunluğu 3 olan bir yüz, uzunluğu 3 olan bir döngü
 
 Bu sınıra, her yüzü üçgen olan düzlemsel çizgelerde ulaşılır. $6 = 3 \cdot 4 - 6$ ayrıtlı $K_4$ ile @fig:platonic-graphs içindeki sekizyüzlü ve yirmiyüzlü buna örnektir.
 
-::: corollary cor:col-k5-k33 ($K_5$ ve $K_{3,3}$ düzlemsel değildir)
+::: corollary cor:col-k5-k33 ($K_5$ ve $K_{3,3}$ düzlemsel değildir) {lean="none: rests on prop:planar-edge-bound"}
 $K_5$ tam çizgesi ve $K_{3,3}$ tam iki parçalı çizgesi düzlemsel değildir.
 :::
 
@@ -42,7 +42,7 @@ $K_5$ çizgesi bağlantılıdır ve onun için $v = 5$, $e = 10$ olur. Ama $3v -
 
 ## Derecesi küçük bir köşe
 
-::: corollary cor:col-degree-five (Derecesi en çok beş olan bir köşe)
+::: corollary cor:col-degree-five (Derecesi en çok beş olan bir köşe) {lean="none: rests on prop:planar-edge-bound"}
 En az bir köşesi olan her düzlemsel çizgenin derecesi en çok 5 olan bir köşesi vardır.
 :::
 
@@ -54,7 +54,7 @@ $H$, çizgenin bir bağlantılı bileşeni olsun. $H$'nin en çok 6 köşesi var
 
 Bir çizge düzlemselse alt çizgelerinin her biri de düzlemseldir, çünkü çizgenin bir çizimi alt çizgenin bir çizimini içerir. Bir $H$ çizgesinin bir altbölüntüsü, $H$'nin ayrıtlarını iç köşeleri yeni ve birbirinden farklı olan yollarla değiştirir. Bir altbölüntünün çizimi $H$'nin bir çizimini verir: her yolu tek bir yay olarak okuyun. Bu yüzden $K_5$ ya da $K_{3,3}$ çizgesini ya da bunlardan birinin bir altbölüntüsünü içeren çizge düzlemsel değildir. 1930'da K. Kuratowski bunların tek engel olduğunu ispatladı [@kuratowski1930].
 
-::: theorem thm:col-kuratowski (Kuratowski teoremi)
+::: theorem thm:col-kuratowski (Kuratowski teoremi) {lean="none: needs plane drawings and a long proof of both directions"}
 Bir çizge ancak ve ancak $K_5$ ya da $K_{3,3}$ çizgesinin bir altbölüntüsü olan bir alt çizgesi yoksa düzlemseldir.
 :::
 

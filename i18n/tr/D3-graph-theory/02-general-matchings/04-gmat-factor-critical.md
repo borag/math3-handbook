@@ -1,7 +1,7 @@
 ---
 title: Faktör-kritik çizgeler
 source: content/D3-graph-theory/02-general-matchings/04-gmat-factor-critical.md
-source_hash: "cead8956"
+source_hash: "178c6715"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $\ell$ ayrıtlı bir kulak $\ell - 1$ yeni köşe getirir, bu sayı çifttir. Bu
 Tek kulak ayrışımı örneği: $P_0 = w$, kapalı kulak $P_1 = w\,x\,y\,w$, kulak $P_2 = x\,p\,q\,y$, kapalı kulak $P_3 = w\,s\,t\,w$ ve kulak $P_4 = qs$. Her birinin ayrıt sayısı tek sayıdır.
 :::
 
-::: theorem thm:gmat-factor-critical-ears (Lovász kulak teoremi)
+::: theorem thm:gmat-factor-critical-ears (Lovász kulak teoremi) {lean="none: Mathlib has no odd ear decompositions; the proof is long"}
 Bir çizge ancak ve ancak tek kulak ayrışımı varsa faktör-kritiktir. O zaman her $w$ köşesi için $P_0 = w$ olan tek kulak ayrışımı da vardır.
 :::
 
@@ -56,7 +56,7 @@ O zaman $P = u\,v\,Q[v, z]$ yolunun ayrıt sayısı tek sayıdır, iç köşeler
 
 $G$'nin $v$ köşesini örtmeyen bir en büyük eşlemesi ancak ve ancak $\nu(G - v) = \nu(G)$ ise vardır. Faktör-kritik bir çizgede her köşe bu özelliğe sahiptir. Bağlantılı çizgeler için karşıtı da doğrudur. Gallai'nin bu lemması, tek tek köşelerden @sec:gmat-gallai-edmonds içindeki yapıya geçişin adımıdır.
 
-::: lemma lem:gmat-gallai (Gallai lemması)
+::: lemma lem:gmat-gallai (Gallai lemması) {lean="none: Mathlib has no matching number; the proof is long"}
 $G$ bağlantılı olsun ve $G$'nin her köşesi için o köşeyi örtmeyen bir en büyük eşleme bulunsun. O zaman $G$ faktör-kritiktir.
 :::
 

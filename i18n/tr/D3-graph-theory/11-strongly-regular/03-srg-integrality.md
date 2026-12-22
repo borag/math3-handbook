@@ -1,14 +1,14 @@
 ---
 title: Tam sayılık koşulu
 source: content/D3-graph-theory/11-strongly-regular/03-srg-integrality.md
-source_hash: "340025c2"
+source_hash: "85ddb829"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $f$ ve $g$ katlılıkları özvektörleri sayar, bu yüzden tam sayıdırlar. @eq:srg-multiplicities içinde bir karekök vardır ve bu, bir parametre kümesi için güçlü bir test verir.
 
-::: theorem thm:srg-integrality (Tam sayılık koşulu)
+::: theorem thm:srg-integrality (Tam sayılık koşulu) {lean="none: rests on the multiplicities of the eigenvalues"}
 $G$, $(n, k, a, c)$ parametreli, $k < n - 1$ olan, bağlantılı bir güçlü düzenli çizge olsun. O zaman şunlardan biri geçerlidir:
 
 1. $f = g$ ve parametreler $(4c + 1, 2c, c - 1, c)$'dir;
@@ -36,7 +36,7 @@ Bu koşul, @eq:srg-relation bağıntısını sağlayan pek çok parametre kümes
 
 Bazı parametre kümeleri iki testi de geçer, ama yine de bu parametreli bir çizge yoktur. Bu konudaki kitaplarda iki koşul daha vardır [@brouwer2012, Bölüm 9]. Bunları ispatsız veriyoruz.
 
-::: theorem thm:srg-krein (Krein koşulları ve mutlak sınır)
+::: theorem thm:srg-krein (Krein koşulları ve mutlak sınır) {lean="none: needs the Bose-Mesner algebra and its idempotents; the proof is long"}
 $G$, $(n, k, a, c)$ parametreli, $0 < c < k < n - 1$ olan ve özdeğerleri $r^f$ ile $s^g$ olan bir güçlü düzenli çizge olsun. O zaman şu eşitsizlikler sağlanır:
 $$ (r + 1)(k + r + 2rs) \le (k + r)(s + 1)^2 , \qquad (s + 1)(k + s + 2rs) \le (k + s)(r + 1)^2 , $$ {#eq:srg-krein}
 ayrıca $n \le \frac12 f(f + 3)$ ve $n \le \frac12 g(g + 3)$ olur.

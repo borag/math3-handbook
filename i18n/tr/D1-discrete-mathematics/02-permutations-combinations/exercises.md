@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/02-permutations-combinations/exercises.md
-source_hash: "8da8f29e"
+source_hash: "e28abe5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ Mathlib ile Lean'de `α ↪ β`, `α` tipinden `β` tipine birebir fonksiyonlar�
 
 1. `Fin 3` tipinden `Fin 8` tipine birebir fonksiyonların sayısının 336 olduğunu ispatlayın.
 2. @thm:count-injections teoremini `Fin k ↪ Fin n` için ifade edin ve ispatlayın.
+:::
+
+::: lean exr:sel-injections-lean
 :::
 
 ::: exercise exr:sel-burnside {level=4 source=burnside1897}

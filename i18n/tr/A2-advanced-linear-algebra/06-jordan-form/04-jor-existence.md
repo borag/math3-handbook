@@ -1,7 +1,7 @@
 ---
 title: Jordan biçiminin varlığı
 source: content/A2-advanced-linear-algebra/06-jordan-form/04-jor-existence.md
-source_hash: "a4421d71"
+source_hash: "28863722"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $k = 1$ için blok, $1 \times 1$ $[\lambda]$ matrisidir. $J_k(\lambda)$ bloğunu
 Şu biçimdeki blok köşegen matrise **Jordan matrisi** (Jordan matrix) denir:
 $$ J = \begin{bmatrix} J_{k_1}(\lambda_1) & & \\ & \ddots & \\ & & J_{k_s}(\lambda_s) \end{bmatrix} = J_{k_1}(\lambda_1) \oplus \cdots \oplus J_{k_s}(\lambda_s), $$
 burada $\lambda_i$'lerin farklı olması gerekmez. Bir $T$ operatörünün **Jordan biçimi** (Jordan form), $V$'nin bir tabanında $T$'nin matrisi olan bir Jordan matrisidir. Böyle bir taban, $T$ için bir Jordan tabanıdır. Bir $A$ kare matrisinin Jordan biçimi, $A$'ya benzer bir Jordan matrisidir.
+:::
+
+::: lean def:jor-form
 :::
 
 @fig:jor-block-shape içindeki resim örüntüyü gösterir. Köşegen dışındaki elemanlar yalnızca köşegenin hemen üstündeki birlerdir ve bunlar iki blok arasındaki her sınırda kesilir.

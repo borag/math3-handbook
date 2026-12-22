@@ -1,7 +1,7 @@
 ---
 title: Spektrumdan boyama ve bağımsızlık
 source: content/D3-graph-theory/10-graphs-and-matrices/06-gmx-bounds.md
-source_hash: "f7f2cd31"
+source_hash: "a0efd451"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kromatik sayı ve bağımsızlık sayısını hesaplamak zordur, ama özdeğerle
 
 Açgözlü algoritma her çizgeyi $\Delta + 1$ renkle boyar. H. S. Wilf, $\Delta$ yerine hiçbir zaman daha büyük olmayan $\lambda_1$'i koydu [@wilf1967].
 
-::: theorem thm:gmx-wilf (Wilf sınırı)
+::: theorem thm:gmx-wilf (Wilf sınırı) {lean="none: needs the Rayleigh quotient for the largest eigenvalue and critical subgraphs; the proof is long"}
 Her $G$ çizgesi için $\chi(G) \le 1 + \lambda_1(G)$ olur.
 :::
 
@@ -26,7 +26,7 @@ $K_n$ için ve uzunluğu tek sayı olan döngüler için sınır kesindir: $\lam
 
 $k$ renkle yapılan bir boyama $V$'yi $k$ bağımsız kümeye ayırır. A. J. Hoffman, özdeğerlerin bunun ne kadar iyi yapılabileceğini sınırladığını gösterdi [@hoffman1970].
 
-::: theorem thm:gmx-hoffman (Hoffman sınırı)
+::: theorem thm:gmx-hoffman (Hoffman sınırı) {lean="none: rests on the interlacing of eigenvalues, which is not in Mathlib"}
 En az bir ayrıtı olan her $G$ çizgesi şu eşitsizliği sağlar:
 $$ \chi(G) \ge 1 - \frac{\lambda_1}{\lambda_n} . $$
 :::
@@ -43,7 +43,7 @@ $-\lambda_n > 0$ ile bölün: $k \ge k' \ge 1 - \lambda_1/\lambda_n$.
 
 Düzenli bir çizge için kısa bir argüman bağımsızlık sayısını sınırlar. Bu, yine Hoffman'a ait olan **oran sınırı**dır (ratio bound).
 
-::: theorem thm:gmx-ratio-bound (Oran sınırı)
+::: theorem thm:gmx-ratio-bound (Oran sınırı) {lean="none: needs the Rayleigh quotient on the sorted eigenvalues of a graph; the proof is long"}
 $G$, $n$ köşeli ve $k$-düzenli bir çizge olsun ve en az bir ayrıtı olsun. O zaman
 $$ \alpha(G) \le \frac{n\,(-\lambda_n)}{k - \lambda_n} . $$ {#eq:gmx-ratio-bound}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/10-universes/exercises.md
-source_hash: "9c604ff5"
+source_hash: "b0eb4fcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,8 +59,14 @@ Her kısıta @alg:univ-levels ile karar verin. Sağlanmayan her kısıt için, k
 Lean'de `example : (∀ p : Prop, p → p) = (∀ p : Prop, p → p) := rfl` ve `#check (∀ α : Type, α → α)` ifadelerini kontrol edin. İlk ifadenin neden `Prop` terimleri arasında bir eşitlik olduğunu ve ikincideki tipin neden `Type` içinde olmadığını açıklayın.
 :::
 
+::: lean exr:univ-lean-prop
+:::
+
 ::: exercise exr:univ-lean-lift {level=2 lean=true}
 Lean'de `example (α : Type) : Type 1 := α` hata verir. Bunu `ULift` ile onarın ve `∀ (p : Prop) (h₁ h₂ : p), h₁ = h₂` ifadesini bir kez `proof_irrel` ile, bir kez `rfl` ile ispatlayın.
+:::
+
+::: lean exr:univ-lean-lift
 :::
 
 ::: exercise exr:univ-imax-prop-proof {level=3}

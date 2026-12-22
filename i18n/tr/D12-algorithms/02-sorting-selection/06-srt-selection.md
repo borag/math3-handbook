@@ -1,7 +1,7 @@
 ---
 title: Seçme
 source: content/D12-algorithms/02-sorting-selection/06-srt-selection.md
-source_hash: "7c09f448"
+source_hash: "890a36c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n$ anahtarın ortancasını bulmak için anahtarları sıralayıp ortadakini al
 
 ::: definition def:srt-order-statistic (Sıra istatistiği)
 $a_1, \dots, a_n$ anahtarlar olsun ve $b_1 \le b_2 \le \dots \le b_n$ aynı anahtarların sıralı hâli olsun. $1 \le k \le n$ için $b_k$ anahtarı, $k$ rankındaki **sıra istatistiği** (order statistic) ya da $k$. en küçük anahtardır. Minimumun rankı 1, maksimumun rankı $n$, alt ortancanın rankı $\lceil n/2 \rceil$'dir. Seçme problemi, anahtarlar ve $k$ verilince $b_k$'yı ister.
+:::
+
+::: lean def:srt-order-statistic
 :::
 
 ## Minimum ve maksimum

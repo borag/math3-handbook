@@ -1,7 +1,7 @@
 ---
 title: Merkezî binom katsayısı
 source: content/D1-discrete-mathematics/03-binomial/04-central-binomial.md
-source_hash: "bd250cfb"
+source_hash: "ce5a3c6e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Pascal üçgeninin $2n$. satırında tek sayıda, yani $2n + 1$ tane eleman vard
 
 ::: definition def:central-binomial (Merkezî binom katsayısı)
 $n \ge 0$ için **merkezî binom katsayısı** (central binomial coefficient) $\binom{2n}{n}$ sayısıdır.
+:::
+
+::: lean def:central-binomial
 :::
 
 $n = 0, 1, \dots, 8$ için ilk değerler şunlardır:
@@ -44,6 +47,9 @@ $$ \frac{4^n}{2n + 1} \le \binom{2n}{n} \le 4^n . $$
 
 ::: proof
 $2n$. satırda $2n + 1$ eleman vardır ve @cor:bin-row-sum ile bunların toplamı $2^{2n} = 4^n$ eder. Bütün elemanlar pozitiftir, bu yüzden bu elemanlardan biri olan $\binom{2n}{n}$ en çok $4^n$ toplamı kadardır. @prop:bin-unimodal gereğince $\binom{2n}{n}$, $2n + 1$ elemanın en büyüğüdür, dolayısıyla onların ortalaması olan $4^n / (2n + 1)$ değerinden küçük değildir.
+:::
+
+::: lean prop:central-binomial-bounds
 :::
 
 İspat yalnızca iki olguyu kullanır: satırın toplamını ve tepe noktasının yerini. @fig:central-binomial içindeki resim bunları 20. satırda gösterir: çubukların toplamı $2^{20}$ eder, ortalama yükseklikleri $2^{20}/21$ olur ve ortadaki çubuk ortalamanın üstünde durur.

@@ -1,7 +1,7 @@
 ---
 title: Zayıf normalleşme
 source: content/F7-type-theory/02-simple-types/05-stlc-weak.md
-source_hash: "1c976c83"
+source_hash: "22890ff3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımdaki ve sonraki kısımdaki terimler, tek tip kurucusu ok olan, $\Gamm
 
 ::: definition def:stlc-degree (Derece)
 $A$ tipinin $\delta(A)$ derecesi, onun bir ağaç olarak yüksekliğidir: bir atom için $\delta(A) = 1$ ve $\delta(A \to B) = 1 + \max(\delta(A), \delta(B))$. $(\lambda x{:}A.P) Q$ redeksinin derecesi, fonksiyonu $\lambda x{:}A.P$'nin $A \to B$ tipinin $\delta(A \to B)$ derecesidir. Bir terimin derecesi, redekslerinin en büyük derecesidir. Terimin redeksi yoksa derecesi $0$'dır.
+:::
+
+::: lean def:stlc-degree
 :::
 
 Yani $\delta(o \to o) = 2$ ve $\delta((o \to o) \to o \to o) = 3$ olur ve her redeksin derecesi en az $2$'dir. $N_A$ ile $(A \to A) \to A \to A$ tipini, $N$ ile $N_o$'yu, $2_A = \lambda f{:}A \to A.\lambda x{:}A.f(f x)$ ile de $A$ tipindeki $2$ Church sayısını yazalım. Bu terimin tipi $N_A$'dır. $2_{o \to o}\,2_o$ terimi, $N_{o \to o}$ tipindeki “iki kez uygula” fonksiyonunu, $N$ tipindeki aynı fonksiyona uygular. Fonksiyonunun tipi $N_{o \to o} = ((o \to o) \to o \to o) \to (o \to o) \to o \to o$ olup derecesi $4$'tür. Bu yüzden tek redeksinin derecesi $4$'tür.
@@ -46,6 +49,9 @@ Basit tipli λ-hesabının her teriminin bir normal biçimi vardır. En büyük 
 $M$ tipli bir terim olsun. Her terime $(d, n)$ çiftini verelim. Burada $d$ terimin derecesi, $n$ da derecesi $d$ olan redekslerinin sayısıdır. Normal bir terimin çifti $(0, 0)$'dır. $M$'nin çifti $(d, n)$ olsun ve $d > 0$ olsun. $R = (\lambda x{:}A.P) Q$, derecesi $d$ olan ve en sağdan başlayan redeks olsun. $R$'nin içindeki, yani $P$ ya da $Q$ içindeki her redeks, $R$'nin başlangıcının sağında başlar. Bu yüzden derecesi $d$'den küçüktür. $R$'yi indirgeyin ve yeni $M'$ terimindeki derecesi $d$ olan redekslere bakın. @lem:stlc-created gereğince bunlar, $M$'deki derecesi $d$ olan ve $R$ dışındaki redekslerin artıklarıdır. $R$ ortadan kalkmıştır. Bunların hiçbiri $Q$'nun içinde değildir, bu yüzden her birinin tek bir artığı vardır. Böylece $M'$ teriminin derecesi $d$ olan $n - 1$ redeksi vardır ve daha büyük dereceli redeksi yoktur. Çifti, $n > 1$ ise $(d, n - 1)$'dir. $n = 1$ ise $d' < d$ olan bir $(d', n')$ çiftidir.
 
 Demek ki çift, her adımda sözlük sırasında azalır. Bu sırada doğal sayı çiftlerinden oluşan sonsuz ve kesin azalan bir dizi yoktur. Birinci bileşen yalnızca sonlu kez azalabilir ve birinci bileşenin iki azalışı arasında ikinci bileşen her adımda azalır. Bu yüzden strateji sonlu adım sonra, çifti $(0, 0)$ olan bir terimde durur. Bu terim $M$'nin bir normal biçimidir.
+:::
+
+::: lean thm:stlc-weak-normalization
 :::
 
 Redeksin seçimi önemlidir. $Q$'nun içindeki derecesi $d$ olan bir redeks, adım tarafından $P$'deki her $x$ bulunuşu için bir kez kopyalanırdı ve $n$ sayısı artabilirdi. En büyük dereceli redekslerin en sağdakini seçmek bunu önler. İspat, bu stratejinin bir adımının en büyük dereceli bir redeksi ortadan kaldırdığını ve bu dereceden yeni bir redeks oluşturmadığını gösterir. İspat bir algoritma verir.

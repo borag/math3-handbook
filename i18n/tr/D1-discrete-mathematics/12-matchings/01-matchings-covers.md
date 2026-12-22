@@ -1,7 +1,7 @@
 ---
 title: Eşlemeler ve köşe örtüleri
 source: content/D1-discrete-mathematics/12-matchings/01-matchings-covers.md
-source_hash: "1cedafdc"
+source_hash: "0907d946"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Bir $G$ çizgesinde **eşleme** (matching), $G$'nin ayrıtlarından oluşan ve hiçbir iki ayrıtının ortak ucu olmayan bir $M$ kümesidir. Bir köşe, $M$'nin bir ayrıtının ucuysa $M$ tarafından [örtülür]{.idx}, değilse [serbesttir]{.idx}.
 :::
 
+::: lean def:matching
+:::
+
 Ayrıt sayısı en büyük olan eşleme bir [en büyük eşleme]{.idx}dir ve büyüklüğü $\nu(G)$ ile yazılır. Bir eşlemeye $G$'nin hiçbir ayrıtı eklenemiyorsa o eşleme [maksimal]{.idx}dir. Her en büyük eşleme maksimaldir, ama karşıtı doğru değildir: $(a, b, c, d)$ yolunda $\{bc\}$ eşlemesi maksimaldir, $\{ab, cd\}$ ise daha büyüktür.
 
 @fig:matching içindeki resimde taraflar $X = \{x_1, \dots, x_5\}$ ve $Y = \{y_1, \dots, y_5\}$'dir ve komşuluklar şöyledir:
@@ -20,6 +23,9 @@ $\{x_1 y_2, x_2 y_3, x_3 y_4, x_4 y_1\}$ eşlemesinin 4 ayrıtı vardır. Hiçbi
 
 ::: definition def:perfect-matching (Mükemmel eşleme)
 Bir $G$ çizgesinde bir $M$ eşlemesi, $G$'nin her köşesini örtüyorsa **mükemmel eşleme** (perfect matching) olur.
+:::
+
+::: lean def:perfect-matching
 :::
 
 $n$ köşeli bir çizgenin mükemmel eşlemesinin $n/2$ ayrıtı vardır, bu yüzden $n$ çift olmalıdır. Tarafları $X$ ve $Y$ olan bir iki parçalı çizgede çoğu zaman daha azını isteriz: $X$'i örten bir eşleme. Bu eşlemenin $\lvert X \rvert$ ayrıtı vardır ve $\lvert X \rvert = \lvert Y \rvert$ olduğunda mükemmeldir.
@@ -36,6 +42,9 @@ Bir eşlemenin en büyük olduğunu göstermek için bütün eşlemelerin listes
 
 ::: definition def:vertex-cover (Köşe örtüsü)
 Bir $G$ çizgesinin **köşe örtüsü** (vertex cover), $G$'nin köşelerinden oluşan ve $G$'nin her ayrıtının en az bir ucu içinde olan bir $C$ kümesidir.
+:::
+
+::: lean def:vertex-cover
 :::
 
 Bir köşe örtüsünün büyüklüğünün en küçük değeri $\beta(G)$ ile yazılır. Bütün köşelerin kümesi bir köşe örtüsüdür, bir köşe hariç bütün köşelerin kümesi de öyledir. @fig:matching içindeki resimde $\{x_1, x_3, y_1, y_3\}$ kümesi bir köşe örtüsüdür: $x_1$ ve $x_3$ köşelerindeki ayrıtların bir ucu bu kümededir, $x_2$, $x_4$ ve $x_5$ köşelerinin her birinin bütün komşuları $y_1$ ve $y_3$ arasındadır.

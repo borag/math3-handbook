@@ -1,7 +1,7 @@
 ---
 title: "Toplamsız alt kümeler"
 source: content/D4-probabilistic-method/01-first-moment/06-fmm-sum-free.md
-source_hash: "e8532412"
+source_hash: "4c1f8263"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $C$ kümesi, sıfırdan farklı $3k + 1$ kalan sınıfının $k + 1$ tanesini i�
 
 ## Teorem
 
-::: theorem thm:fmm-sum-free (Erdős)
+::: theorem thm:fmm-sum-free (Erdős) {lean="none: the proof embeds the set in `ℤ/p` for a prime `p ≡ 2 (mod 3)` and averages; the proof is long"}
 Sıfırdan farklı $n$ tam sayıdan oluşan her $B$ kümesi, $n/3$'ten çok elemanlı bir toplamsız alt küme içerir.
 :::
 

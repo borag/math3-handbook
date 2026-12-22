@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A2-advanced-linear-algebra/09-spectral/exercises.md
-source_hash: "196e4182"
+source_hash: "3e56256b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ $T$, sonlu boyutlu karmaşık bir iç çarpım uzayında normal bir operatör ol
 1. Karmaşık katsayılı her $p$ polinomu için $p(T)$'nin normal olduğunu gösterin.
 2. Bir $q$ polinomu için $T^* = q(T)$ olduğunu gösterin. İpucu: @eq:spec-decomposition bağıntısını ve her özdeğer için $q(\lambda_j) = \overline{\lambda_j}$ olan bir polinomu kullanın.
 3. $T$ ile değişmeli olan her operatörün $T^*$ ile de değişmeli olduğu sonucunu çıkarın.
+:::
+
+::: lean exr:spec-normal-poly
 :::
 
 ::: exercise exr:spec-schur-inequality {level=3 lean=true}

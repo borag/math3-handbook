@@ -1,7 +1,7 @@
 ---
 title: En küçük kapsayan ağaçlar
 source: content/D1-discrete-mathematics/11-trees/04-minimum-spanning-trees.md
-source_hash: "1cbff97e"
+source_hash: "eb5b28a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölümün başındaki kasabalara ve kablolara dönelim. Her olası kablonun bir
 
 ::: definition def:minimum-spanning-tree (En küçük kapsayan ağaç)
 $G$'nin bütün kapsayan ağaçları arasında $w(T)$ ağırlığı en küçük olan $T$ kapsayan ağacına, bağlantılı ve ağırlıklı $G$ çizgesinin bir **en küçük kapsayan ağaç**ı (minimum spanning tree) denir.
+:::
+
+::: lean def:minimum-spanning-tree
 :::
 
 Bağlantılı bir çizgenin sonlu sayıda kapsayan ağacı vardır, bu yüzden bir en küçük kapsayan ağaç mevcuttur. Ağırlıklar eşit olduğunda birden çok olabilir. Ağırlıklar negatif olabilir ve aşağıda hiçbir şey onların pozitif olmasını gerektirmez.
@@ -49,6 +52,9 @@ Kruskal algoritması ayrıtlara ağırlıklarının sırasıyla bakar ve bir ayr
 5. $F$'yi döndürün
 :::
 
+::: lean alg:kruskal
+:::
+
 @fig:kruskal-steps içindeki resim bir çalıştırmayı gösterir. Algoritma 1, 2, 3, 4 ve 5 ağırlıklı ayrıtları alır, $b$ ve $d$ zaten bağlı olduğu için 6'yı reddeder, 7'yi alır ve geri kalanların hepsini reddeder. Ağacın ağırlığı $1 + 2 + 3 + 4 + 5 + 7 = 22$'dir.
 
 ::: figure fig:kruskal-steps {fig=d1-kruskal-steps width=1.0}
@@ -65,6 +71,9 @@ Her adımdan sonra $F$'nin bir en küçük kapsayan ağaçta bulunduğunu göste
 Sonunda $F$, bir $T$ en küçük kapsayan ağacında bulunur. $F \ne T$ olduğunu varsayalım. O zaman $(V, F)$, $n - 1$'den az ayrıtı olan bir ormandır, dolayısıyla @prop:tree-forest-edges gereğince en az iki bileşeni vardır. $G$ bağlantılı olduğundan $G$'nin bir ayrıtı bunlardan ikisini birleştirir. Algoritma bu ayrıta baktığında ayrıtın uçları, şimdiki bileşenlerin içinde kalan daha küçük ve farklı bileşenlerdeydi, bu yüzden algoritma onu almıştır. Bu bir çelişkidir, dolayısıyla $F = T$.
 :::
 
+::: lean thm:kruskal-correct
+:::
+
 ## Birleştir-bul
 
 @alg:kruskal algoritmasının 3. adımı, iki köşenin o ana kadar kurulan ormanın aynı bileşeninde olup olmadığını sorar. Cevabın bir aramadan gelmesi gerekmez. Bir [birleştir-bul]{.idx} yapısı, $V$'nin bloklara bir bölüntüsünü iki işlemle tutar: $\mathrm{Find}(x)$, $x$'in bloğu için bir ad döndürür ve $\mathrm{Union}(x, y)$, $x$ ile $y$'nin bloklarını birleştirir. 3. adım $\mathrm{Find}(u) \ne \mathrm{Find}(v)$ olup olmadığını sorar ve 4. adım $\mathrm{Union}(u, v)$'yi çağırır.
@@ -73,6 +82,9 @@ Sonunda $F$, bir $T$ en küçük kapsayan ağacında bulunur. $F \ne T$ olduğun
 1. her blok köklü bir ağaçtır; her $x$ elemanı $\mathrm{parent}(x)$'i saklar ve kökte $\mathrm{parent}(r) = r$ olur
 2. $\mathrm{Find}(x)$: $x$'ten başlayıp ebeveynleri izleyerek $r$ köküne gidin; sonra yol üzerindeki her $y$ için $\mathrm{parent}(y) = r$ yapın; $r$'yi döndürün
 3. $\mathrm{Union}(x, y)$: $r$ ve $s$ köklerini bulun; $r \ne s$ ise küçük ağacın kökünü öbür kökün altına asın
+:::
+
+::: lean alg:union-find
 :::
 
 $x$'in bloğu, ağacının köküyle adlandırılır. 2. adımdaki ebeveynleri yeniden ayarlama, @fig:union-find içindeki resimde görülen [yol sıkıştırma]{.idx}dır. `examples/D1/mst` içindeki `Find` ve `Union` fonksiyonları bu adımları yapar:
@@ -121,6 +133,9 @@ Büyüklüğe göre birleştirmede, yüksekliği $h$ olan her ağacın en az $2^
 Birleştirme sayısı üzerinden tümevarım kullanıyoruz ve yol sıkıştırma yalnızca yükseklikleri düşürür. Başlangıçta her ağacın yüksekliği 0'dır ve 1 elemanı vardır. Bir birleştirme, büyüklüğü $b$ ve yüksekliği $h_s$ olan küçük ağacın $s$ kökünü, büyüklüğü $a \ge b$ olan bir ağacın $r$ kökünün altına asar. Yeni yükseklik en çok $h_r$ ile $h_s + 1$ değerlerinin büyüğü kadardır. Yeni ağacın $a + b \ge 2b \ge 2 \cdot 2^{h_s}$ elemanı vardır ve ayrıca en az $2^{h_r}$ elemanı vardır. Dolayısıyla yeni $h$ yüksekliği için en az $2^{h}$ elemanı vardır. Bir ağacın en çok $n$ elemanı vardır, yani $2^h \le n$.
 :::
 
+::: lean prop:tree-union-size
+:::
+
 Yol sıkıştırma da kullanıldığında Tarjan, $n$ eleman üzerindeki $k$ işlemin $k \, \alpha(n)$ ile orantılı bir sürede yapıldığını ispatladı. Burada $\alpha$ o kadar yavaş büyür ki bir bilgisayara sığan her $n$ için $\alpha(n) \le 4$'tür [@tarjan1975]. O zaman ayrıtları sıralamak geri kalan işlerden daha pahalıdır ve Kruskal algoritması $m \log m$ ile orantılı sürede çalışır. `examples/D1/mst` içindeki `Kruskal` fonksiyonu ayrıtları sıralar ve sonra şunu yapar:
 
 ```go file=examples/D1/mst/mst.go region=kruskal
@@ -145,6 +160,9 @@ Prim algoritması bir başlangıç köşesinden tek bir ağaç büyütür. Her a
 3. $\quad$ $e = uv$, $u \in S$ olacak biçimde $S$'nin kesimindeki en küçük ağırlıklı bir ayrıt olsun
 4. $\quad$ $e$'yi $F$'ye, $v$'yi $S$'ye ekleyin
 5. $F$'yi döndürün
+:::
+
+::: lean alg:prim
 :::
 
 Prim algoritması aynı argümanla doğrudur. Her adımdan önce $F$, köşe kümesi $S$ olan bir ağaçtır, dolayısıyla $F$'nin hiçbir ayrıtı $S$'nin kesiminde değildir ve @thm:cut-property seçilen ayrıta uygulanır. @fig:kruskal-steps içindeki çizgede $s = a$ ile başlayınca $ad$, $de$, $eg$, $ab$, $ac$ ve $cf$'yi alır; bu, başka bir sırayla aynı ağaçtır. Bir [yığın]{.idx}, ağaçtan çıkan ayrıtları tutar ve en hafif olanı hızlı verir. `Prim` fonksiyonu her ayrıtı, ilk ucu ağaca katıldığında yığına koyar. Yığından iki ucu da ağaçta olan bir ayrıt çıkarsa onu atlar:

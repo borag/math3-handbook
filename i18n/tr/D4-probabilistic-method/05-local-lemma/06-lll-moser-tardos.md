@@ -1,7 +1,7 @@
 ---
 title: "Moser ve Tardos algoritması"
 source: content/D4-probabilistic-method/05-local-lemma/06-lll-moser-tardos.md
-source_hash: "6d2acee3"
+source_hash: "a2814df9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Algoritma @lem:lll-variables lemmasının ortamında çalışır: olaylar bağımsız değişkenlere bağlıdır.
 
-::: definition def:lll-resampling (Yeniden örnekleme algoritmasının ortamı)
+::: definition def:lll-resampling (Yeniden örnekleme algoritmasının ortamı) {lean="none: the resampling algorithm is a random process, which is not modeled"}
 $X_1, \dots, X_m$, her biri sonlu sayıda değer alan bağımsız rastgele değişkenler olsun. Her $i \in [n]$ için $S_i \subseteq [m]$ boş olmasın ve $A_i$, $v \in S_i$ olan $X_v$'lerin belirlediği bir olay olsun. $\Gamma(i)$, $S_j \cap S_i \ne \emptyset$ olan $j \ne i$'lerin kümesi olsun. **Moser-Tardos algoritması** (Moser-Tardos algorithm), ya da yeniden örnekleme algoritması, aşağıdaki @alg:lll-resample algoritmasıdır. Onun 2. adımından her geçiş, seçilen olayın bir yeniden örneklemesidir.
 :::
 
@@ -59,7 +59,7 @@ $C_1 = x_1 \lor x_2 \lor \neg x_3$, $C_2 = \neg x_2 \lor x_3 \lor x_4$, $C_3 = x
 
 @fig:lll-resampling içindeki dört tümcenin hepsi $x_3$'ü içerir, bu yüzden $d = 3$ ve $e \cdot 2^{-3} \cdot 4 \approx 1.36 > 1$ olur. Aşağıdaki teorem uygulanmaz, ama çalıştırma yine de sona erer. Teorem, koşulun sağlandığı her çalıştırmanın beklenen uzunluğunu sınırlar.
 
-::: theorem thm:lll-moser-tardos (Moser ve Tardos)
+::: theorem thm:lll-moser-tardos (Moser ve Tardos) {lean="none: rests on def:lll-resampling"}
 @def:lll-resampling ortamında, $[0, 1)$'deki $x_1, \dots, x_n$ sayıları @eq:lll-general koşulunu sağlasın. O zaman her $i$ için $A_i$'nin yeniden örneklemelerinin beklenen sayısı en çok $x_i/(1 - x_i)$'dir. Demek ki bütün yeniden örneklemelerin beklenen sayısı en çok
 $$ \sum_{i=1}^{n} \frac{x_i}{1 - x_i} , $$ {#eq:lll-moser-tardos}
 değerindedir, algoritma 1 olasılıkla durur ve çıktısı bütün $A_i$ olaylarından kaçınır.
@@ -71,7 +71,7 @@ değerindedir, algoritma 1 olasılıkla durur ve çıktısı bütün $A_i$ olayl
 
 Algoritmayı çalıştırın ve $C(t)$, $t = 1, 2, \dots$ adımında yeniden örneklenen olay olsun. $C(1), C(2), \dots$ dizisi, çalıştırmanın günlüğüdür. $j \in \Gamma(i) \cup \{i\}$ olduğunda $A_i$ ve $A_j$'ye yakın deyin.
 
-::: definition def:lll-witness-tree (Tanık ağacı)
+::: definition def:lll-witness-tree (Tanık ağacı) {lean="none: rests on runs of the resampling algorithm"}
 $t$, bir çalıştırmanın bir adımı olsun. $\tau(t)$ tanık ağacı, köşeleri etiket olarak olaylar taşıyan bir [[rooted-tree|köklü ağaçtır]]. Etiketi $C(t)$ olan bir kökle başlar. Sonra sırayla $s = t - 1, t - 2, \dots, 1$ alın. Ağacın, etiketi $C(s)$'ye yakın olan bir köşesi varsa, böyle köşelerden derinliği en büyük olana (birden çoksa sabit bir sırada ilkine) $C(s)$ etiketli bir çocuk ekleyin. Yoksa $s$ adımını atlayın.
 :::
 
@@ -90,7 +90,7 @@ $t$, bir çalıştırmanın bir adımı olsun. $\tau(t)$ tanık ağacı, köşel
 
 2\. olgu gereğince bir köşenin çocuklarının etiketleri farklıdır, bu yüzden bir tanık ağacı, çocukların sırası farkıyla, etiketleriyle belirlenir. Etiketli bir köklü ağaca, her köşenin çocuklarının etiketleri birbirinden farklı ve hepsi o köşenin etiketine yakın olduğunda *uygun ağaç* deyin. Her tanık ağacı bir uygun ağaçtır. Bir $t$ için $\tau = \tau(t)$ olduğunda $\tau$ uygun ağacının günlükte ortaya çıktığını söyleriz.
 
-::: lemma lem:lll-witness-tree (Bir tanık ağacının olasılığı)
+::: lemma lem:lll-witness-tree (Bir tanık ağacının olasılığı) {lean="none: rests on def:lll-witness-tree"}
 Her $\tau$ uygun ağacı için
 $$ \mathbb{P}(\tau \text{ günlükte ortaya çıkar}) \le \prod_{u \in \tau} \mathbb{P}(A_{[u]}) , $$
 olur; burada $A_{[u]}$, $u$ köşesinin etiketidir.

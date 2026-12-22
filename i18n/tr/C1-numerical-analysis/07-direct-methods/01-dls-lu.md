@@ -1,7 +1,7 @@
 ---
 title: Yok etmenin bir ayrışım olarak yazılması
 source: content/C1-numerical-analysis/07-direct-methods/01-dls-lu.md
-source_hash: "465283d2"
+source_hash: "1b07127d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $A = LU$ ile $Ax = b$ sistemi iki üçgen sisteme dönüşür: önce $Ly = b$, s
 $L$, köşegeni sıfır olmayan bir alt üçgen matris olsun. $Ly = b$ sistemini yukarıdan aşağıya şöyle çözen yönteme **ileri yerine koyma** (forward substitution) denir:
 $$ y_i = \Bigl( b_i - \sum_{j < i} l_{ij} y_j \Bigr) \Big/ l_{ii} , \qquad i = 1, \dots, n . $$
 [[back-substitution|Geriye doğru yerine koyma]], üst üçgen bir $U$ için $Ux = y$ sistemini aynı yolla aşağıdan yukarıya çözer.
+:::
+
+::: lean def:dls-forward-substitution
 :::
 
 ```go file=examples/C1/linsys/linsys.go region=forward-sub
@@ -68,6 +71,9 @@ $n \times n$ bir matrisin LU ayrışımı $\frac{2}{3} n^{3} - \frac{1}{2} n^{2}
 $k$. adımda pivotun altında $m = n - k$ satır vardır. Her biri çarpanı için bir bölme, sağındaki $m$ elemanın her biri için de bir çarpma ve bir çıkarma ister. Böylece $k$. adım $2m^{2} + m$ tutar ve
 $$ \sum_{m = 1}^{n - 1} (2m^{2} + m) = \frac{(n - 1) n (2n - 1)}{3} + \frac{n(n - 1)}{2} = \frac{2}{3} n^{3} - \frac{1}{2} n^{2} - \frac{1}{6} n . $$
 Geriye doğru yerine koymanın $i$. satırı $n - i$ çarpma, $n - i$ çıkarma ve bir bölme tutar ve $\sum_{i = 1}^{n} (2(n - i) + 1) = n^{2}$ olur. Köşegen birimse bölmeler kalkar ve geriye $n^{2} - n$ kalır.
+:::
+
+::: lean prop:dls-flops
 :::
 
 @fig:dls-flops, Go programının süresini $n$'ye karşı gösterir. Noktalardan geçen doğrunun eğimi, sayımın öngördüğü gibi 3'e yakındır. Hız saniyede $5 \cdot 10^{8}$ ile $10^{9}$ flop arasındadır ve matris işlemcinin hızlı belleğine artık sığmadığında, büyük $n$ için daha düşüktür. Kütüphane programları döngüleri bloklar hâlinde yeniden sıralar ve aynı makinede, aynı yuvarlama hatalarıyla çok daha yüksek hızlara ulaşır.

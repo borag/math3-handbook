@@ -1,7 +1,7 @@
 ---
 title: Sonsuz Ramsey ve aritmetik diziler
 source: content/D1-discrete-mathematics/14-ramsey/06-infinite-ramsey.md
-source_hash: "f818ddf3"
+source_hash: "2a827098"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $v_1, v_2, \dots$ köşelerini, $c_1, c_2, \dots$ renklerini ve $X_0 \supseteq X
 $i \ge 1$ adımında $X_{i-1}$ kümesi sonsuzdur. $v_i$, bu kümenin en küçük elemanı olsun. $X_{i-1} \setminus \{v_i\}$ kümesinin her elemanı $v_i$'ye kırmızı ya da mavi bir ayrıtla bağlıdır. Bu, sonsuz $X_{i-1} \setminus \{v_i\}$ kümesini iki parçaya ayırır, bu yüzden @thm:pigeonhole-infinite gereğince parçalardan biri sonsuzdur. $X_i$ sonsuz bir parça olsun ve $c_i$ onun rengi olsun.
 
 Şimdi $i < j$ alın. O zaman $v_j \in X_{j-1} \subseteq X_i$ olur, dolayısıyla $\{v_i, v_j\}$ ayrıtı $c_i$ rengindedir. Bir ayrıtın rengi yalnızca önceki ucuna bağlıdır. $c_1, c_2, \dots$ dizisi iki değer alır, bu yüzden yine @thm:pigeonhole-infinite gereğince bir değer, örneğin kırmızı, sonsuz çoklukta $i$ için görülür. $H$, $c_i$ kırmızı olan $v_i$ köşelerinin kümesi olsun. $v_i$ köşeleri birbirinden farklıdır, bu yüzden $H$ sonsuzdur. $H$ içindeki her ayrıtın önceki ucu, $c_i$ kırmızı olan bir $v_i$ köşesidir, dolayısıyla ayrıt kırmızıdır.
+:::
+
+::: lean prop:ramsey-infinite-pairs
 :::
 
 @fig:infinite-ramsey ispatın ilk adımlarını gösteriyor. Seçilen her köşe, ayrımın sonsuz kalan tarafını alır ve o tarafın rengini üstlenir.

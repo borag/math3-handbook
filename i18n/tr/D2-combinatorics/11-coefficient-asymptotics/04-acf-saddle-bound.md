@@ -1,7 +1,7 @@
 ---
 title: Eyer noktası sınırı
 source: content/D2-combinatorics/11-coefficient-asymptotics/04-acf-saddle-bound.md
-source_hash: "ccb9333f"
+source_hash: "43088ec2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ a(r) = n , \qquad\text{burada}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf
 $a_n \ge 0$ olsun ve $A$ serisinin sıfırdan farklı en az iki katsayısı olsun. $A(r)/r^n$ ifadesinin [eyer noktası]{.idx}, varsa, @eq:acf-saddle-equation denkleminin $(0, R)$ aralığındaki $r = r_n$ çözümüdür. $a_n \le A(r_n)/r_n^n$ sınırına **eyer noktası sınırı** (saddle point bound) denir.
 :::
 
+::: lean def:acf-saddle-point
+:::
+
 Bu ad karmaşık düzlemden gelir: orada $r_n$, $\lvert A(z) / z^n \rvert$ yüzeyinin bir eyer noktasıdır. Bu yüzey @sec:acf-saddle-point kısmında gösterilir. Çözüm varsa tektir. $p_k = a_k r^k / A(r)$ yazın: bu sayılar negatif değildir ve toplamları 1'dir. $a(r) = \sum k \, p_k$ ise bu ağırlıklarla $k$'nin ortalamasıdır. Türevi şunu sağlar:
 $$ b(r) = r \, a'(r) = \sum_k k^2 p_k - \Bigl( \sum_k k \, p_k \Bigr)^2 , $$ {#eq:acf-saddle-variance}
 Bu, $k$'nin varyansıdır ve $a_k$ katsayılarından ikisi sıfırdan farklıysa pozitiftir. Demek ki $a(r)$ artandır ve $a(r) = n$ denkleminin en çok bir çözümü vardır. $b(r)$ fonksiyonu @sec:acf-saddle-point kısmında yeniden karşımıza çıkar.
@@ -41,7 +44,7 @@ $1/5! = 1/120$ için $e^r / r^5$ sınırının $r$'ye göre grafiği, logaritmik
 
 Eyer noktası sınırı bir tekillik gerektirmez, bu yüzden hızlı büyüyen sayımların üstel üreteç fonksiyonlarına uygulanabilir.
 
-::: proposition prop:acf-bell-bound (Bell sayıları için bir sınır)
+::: proposition prop:acf-bell-bound (Bell sayıları için bir sınır) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 $r_n$, $r e^r = n$ denkleminin pozitif çözümü olsun. O zaman şu eşitsizlik geçerlidir:
 $$ B_n \le n! \, \frac{e^{e^{r_n} - 1}}{r_n^n} = n! \, \frac{e^{n/r_n - 1}}{r_n^n} . $$
 Özel olarak $B_n / n!$ dizisinin büyüme hızı 0'dır.
@@ -59,7 +62,7 @@ Bölüntülerin üreteç fonksiyonu olan $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ (@
 $$ \log P(r) = \sum_{m \ge 1} \log \frac{1}{1 - r^m} = \sum_{m \ge 1} \sum_{k \ge 1} \frac{r^{mk}}{k} = \sum_{k \ge 1} \frac{1}{k} \, \frac{r^k}{1 - r^k} . $$ {#eq:acf-log-partitions}
 Çift toplamın terimleri negatif değildir, bu yüzden toplama sırasının önemi yoktur.
 
-::: proposition prop:acf-partition-bound (Bölüntüler için bir üst sınır)
+::: proposition prop:acf-partition-bound (Bölüntüler için bir üst sınır) {lean="none: needs the bound of `log` of the Euler product by `ζ(2)`, long"}
 Bütün $n \ge 1$ için,
 $$ p(n) \le e^{\pi \sqrt{2n/3}} . $$
 :::

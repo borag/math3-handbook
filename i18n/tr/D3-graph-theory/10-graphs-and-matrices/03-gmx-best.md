@@ -1,7 +1,7 @@
 ---
 title: Köklü yönlü ağaçlar ve Euler devreleri
 source: content/D3-graph-theory/10-graphs-and-matrices/03-gmx-best.md
-source_hash: "31550639"
+source_hash: "19e0bb09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $r$'den farklı her $v$ köşesinden başlayarak, $T$'nin yayları köşe tekrar
 
 $D$'nin çıkış derecesi Laplace matrisi $L^{+} = D^{+} - A$'dır. Burada $A$, $i \ne j$ için $i$'den $j$'ye giden yayları sayar ve $D^{+}$ çıkış derecelerinin köşegen matrisidir. İkisi de ilmekler olmadan alınır. $L^{+}$'nın her satırının toplamı 0'dır ama $L^{+}$ simetrik olmak zorunda değildir. $L^{+}_r$, $L^{+}$'dan $r$'nin satırı ve sütunu silinerek elde edilen matris olsun.
 
-::: theorem thm:gmx-directed-matrix-tree (Yönlü çizgeler için matris-ağaç teoremi)
+::: theorem thm:gmx-directed-matrix-tree (Yönlü çizgeler için matris-ağaç teoremi) {lean="none: the matrix-tree theorem for directed graphs is not in Mathlib; the proof is long"}
 Bir $D$ yönlü çizgesinin her $r$ köşesi için $\tau_r(D) = \det L^{+}_r$.
 :::
 
@@ -47,7 +47,7 @@ Solda: $r, 1, 2, 3$ üzerinde bir yönlü çizge ve satırları ile sütunları 
 
 $D$, altta yatan çizgesi bağlantılı olan ve her köşede $\deg^{+}(v) = \deg^{-}(v)$ sağlayan bir yönlü çizge olsun, tıpkı @thm:dig-euler-directed içindeki gibi. Burada bir ilmek iki dereceye de sayılır. $D$'nin Euler devrelerini yaylardan oluşan devirli diziler olarak sayarız. Yani biri diğerinin kaydırılmışı ise iki devre aynıdır. Bunların sayısı $\operatorname{ec}(D)$ olsun. Adını N. G. de Bruijn, T. van Aardenne-Ehrenfest, C. A. B. Smith ve W. T. Tutte'den alan teoreme **BEST teoremi** (BEST theorem) denir [@vanaardenne1951; @smith1941].
 
-::: theorem thm:gmx-best (BEST teoremi)
+::: theorem thm:gmx-best (BEST teoremi) {lean="none: the BEST theorem is not in Mathlib, and it needs Euler circuits of directed graphs"}
 $D$ yukarıdaki gibi bir yönlü çizge olsun. O zaman her $r$ köşesi için
 $$ \operatorname{ec}(D) = \tau_r(D) \prod_{v} \big(\deg^{+}(v) - 1\big)! . $$ {#eq:gmx-best}
 :::
@@ -72,7 +72,7 @@ $1, 2, 3$ üzerinde, herhangi iki köşe arasında iki yönde de yay bulunan tam
 
 @def:dig-de-bruijn-graph içindeki $B(k, n)$ de Bruijn çizgesinin bir Euler devresi bir de Bruijn dizisi verir ve her dizi tek bir devreden gelir. Bu yüzden de Bruijn dizilerinin sayısı, kaydırmalar farkıyla, $\operatorname{ec}(B(k, n))$'dir.
 
-::: proposition prop:gmx-de-bruijn-count (De Bruijn dizilerinin sayısı)
+::: proposition prop:gmx-de-bruijn-count (De Bruijn dizilerinin sayısı) {lean="none: rests on the BEST theorem"}
 $k \ge 2$ ve $n \ge 2$ için, $k$ ve $n$ değerlerine ait de Bruijn dizileri kaydırmalar farkıyla tam olarak $(k!)^{k^{n-1}}/k^n$ tanedir.
 :::
 

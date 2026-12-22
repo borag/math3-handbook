@@ -1,7 +1,7 @@
 ---
 title: Kafes yolları ve oy sayımı problemi
 source: content/D1-discrete-mathematics/03-binomial/05-lattice-paths.md
-source_hash: "731baad4"
+source_hash: "908899e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 2, $(0, 0)$ noktasından çıkan kafes yollarını E ve N harflerinden o
 
 ::: definition def:lattice-path (Kafes yolu)
 $(a, b)$ ve $(c, d)$, koordinatları tam sayı olan noktalar olsun ve $a \le c$, $b \le d$ olsun. $(a, b)$ noktasından $(c, d)$ noktasına bir **kafes yolu** (lattice path), $P_0 = (a, b), P_1, \dots, P_r = (c, d)$ noktalarından oluşan bir dizidir. Bu dizide her $P_i - P_{i-1}$ adımı ya $(1, 0)$ olan bir E adımıdır ya da $(0, 1)$ olan bir N adımıdır. Bir $P_i$ noktası $L$ doğrusu üzerindeyse yol $L$ doğrusuna değer.
+:::
+
+::: lean def:lattice-path
 :::
 
 Her adım bir koordinata 1 eklediği için adım sayısı $r = (c - a) + (d - b)$'dir. $(-a, -b)$ kadar bir kaydırma, $(a, b)$ noktasından $(c, d)$ noktasına giden yolları, $(0, 0)$ noktasından $(c - a, d - b)$ noktasına giden yollara birebir ve örten biçimde gönderir. Bu yüzden @prop:sel-lattice-paths gereğince $(a, b)$ noktasından $(c, d)$ noktasına giden kafes yollarının sayısı şudur:
@@ -54,6 +57,9 @@ $$ \binom{m+n}{n} - \binom{m+n}{n-1} = \frac{m - n + 1}{m + 1} \binom{m+n}{n} . 
 Koordinatları tam sayı olan bir noktada ancak ve ancak $y \ge x + 1$ ise $y > x$ olur. Böyle bir noktası olan yol, $L$: $y = x + 1$ doğrusuna değer. Bunun nedeni, $y - x$ değerinin başlangıçtaki 0 değerinden 1'er 1'er değişmesidir. Dolayısıyla istediğimiz yollar, bütün yollardan $L$'ye değenlerin çıkarılmasıyla elde edilir. $(0, 0)$ ve $(m, n)$ noktalarının ikisi de $L$'nin altındadır. @thm:reflection-principle gereğince $L$'ye değen yollar, $\sigma(0, 0) = (-1, 1)$ noktasından $(m, n)$ noktasına giden, $m + 1$ tane E adımı ve $n - 1$ tane N adımı olan yollarla eşleşir ve @eq:bin-paths-count bunları $\binom{m+n}{n-1}$ olarak sayar. İkinci biçim için, @eq:bin-factorial-formula gereğince $\binom{m+n}{n-1} = \frac{n}{m+1}\binom{m+n}{n}$ olur.
 :::
 
+::: lean cor:bin-paths-below
+:::
+
 $m = n$ için bu sonuç, $(0, 0)$ noktasından $(n, n)$ noktasına giden ve köşegenin üstüne hiç çıkmayan yolları sayar: bunlardan $\frac{1}{n+1}\binom{2n}{n}$ tane vardır. Bunlar $1, 1, 2, 5, 14, 42, \dots$ Catalan sayılarıdır; Bölüm 7 bu sayıları konu alır. @exr:bin-catalan-paths alıştırması $n = 3$ için beş yolu listeler.
 
 ## Oy sayımı problemi
@@ -70,6 +76,9 @@ Bir sayım sırası, $a$ tane A ve $b$ tane B harfinden oluşan, uzunluğu $a + 
 Böyle bir yol E ile, yani $(1, 0)$ noktasına giderek başlamalıdır. Bundan sonrası, $(1, 0)$ noktasından $(a, b)$ noktasına giden ve $L$'ye değmeyen bir yoldur. $b < a$ olduğu için iki nokta da $L$'nin altındadır. $t = 0$ ile @thm:reflection-principle gereğince, $(1, 0)$ noktasından $(a, b)$ noktasına giden ve $L$'ye değen yollar, $\sigma(1, 0) = (0, 1)$ noktasından $(a, b)$ noktasına giden bütün yollarla eşleşir. @eq:bin-paths-count gereğince istediğimiz sayı şudur:
 $$ \binom{a + b - 1}{a - 1} - \binom{a + b - 1}{a} = \frac{a}{a+b}\binom{a+b}{a} - \frac{b}{a+b}\binom{a+b}{a} = \frac{a - b}{a + b}\binom{a+b}{a} , $$
 burada ortadaki adımda @eq:bin-factorial-formula kullanılır.
+:::
+
+::: lean thm:ballot
 :::
 
 Bütün sayım sıraları eşit olasılıklı olduğunda, $A$'nın baştan sona önde olma olasılığı $(a - b)/(a + b)$'dir. Baştaki seçimde bu $2/10 = 1/5$ eder ve $\binom{10}{6} = 210$ sıranın 42'sinde $A$ önde kalır. Cevap yalnızca farkın toplam oylar içindeki payına bağlıdır: $\%60$'a karşı $\%40$, seçmen sayısı 10 da olsa on milyon da olsa $1/5$ verir. @fig:ballot-paths içindeki resim $a = 4$ ve $b = 2$ için beş iyi sırayı gösterir; burada $\frac{2}{6} \binom{6}{4} = 5$'tir.

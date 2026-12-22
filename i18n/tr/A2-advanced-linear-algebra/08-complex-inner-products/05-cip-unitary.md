@@ -1,7 +1,7 @@
 ---
 title: Üniter operatörler
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/05-cip-unitary.md
-source_hash: "d98149fc"
+source_hash: "effac30d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ A1'deki [[orthogonal-matrix|ortogonal matrisler]] uzunlukları ve açıları kor
 
 ::: definition def:cip-unitary (Üniter operatör)
 $V$ sonlu boyutlu karmaşık bir iç çarpım uzayı olsun. $V$ üzerindeki bir $U$ operatörü $V$'deki bütün $u$ ve $v$ için $\langle Uu, Uv \rangle = \langle u, v \rangle$ eşitliğini sağlıyorsa $U$'ya **üniter operatör** (unitary operator) denir. Kare bir karmaşık $U$ matrisi $U^*U = I$ eşitliğini sağlıyorsa $U$'ya **üniter matris** (unitary matrix) denir.
+:::
+
+::: lean def:cip-unitary
 :::
 
 Sonraki teorem gereğince bir operatör, ancak ve ancak bir ortonormal tabandaki matrisi üniter ise üniterdir.
@@ -41,6 +44,9 @@ Burada ilk eşitlik, $w = Uu$ alınarak @eq:cip-adjoint eşitliğinden gelir. Ya
 (5)'ten (6) çıkar: bir $e_1, \dots, e_n$ ortonormal tabanı seçin. $U$'nun matrisinin $k$. sütunu, $Ue_k$'nın koordinatlarını taşır. @eq:cip-parseval gereğince iki sütunun iç çarpımı, $Ue_j$ ve $Ue_k$ vektörlerinin iç çarpımına eşittir ve bu da 1 ya da 0'dır.
 
 (6)'dan (3) çıkar: $M$, $U$'nun bir ortonormal tabandaki matrisi olsun ve sütunları ortonormal olsun. $M^*M$'nin $(j, k)$ elemanı, $j$ ve $k$ sütunlarının iç çarpımıdır, dolayısıyla $M^*M = I$ olur. @sec:cip-adjoint kısmında gösterildiği gibi $U^*$'ın aynı tabandaki matrisi $M^*$'dır. Bu yüzden $U^*U$'nun matrisi $M^*M = I$ olur ve $U^*U = I$ çıkar.
+:::
+
+::: lean thm:cip-unitary-equivalent
 :::
 
 Bir matris için en kullanışlı test 6. testtir. 2. test, $U$'nun uzaklıkları koruduğunu söyler. 4. test ise tersi hiç hesap yapmadan verir.

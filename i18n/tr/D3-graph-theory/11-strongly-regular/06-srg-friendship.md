@@ -1,7 +1,7 @@
 ---
 title: Dostluk teoremi
 source: content/D3-graph-theory/11-strongly-regular/06-srg-friendship.md
-source_hash: "3294ddd0"
+source_hash: "461ca406"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,13 +21,13 @@ Her yel değirmeni bir dostluk çizgesidir (@fig:srg-windmill). Aynı kanadın i
 (a) 4 kanatlı yel değirmeni çizgesi. Farklı kanatlardaki $x$ ve $y$ köşelerinin tek ortak komşusu $w$ merkezidir. (b) Aynı çizgeden $w$ silindiğinde: kalan 8 köşe bir mükemmel eşleme oluşturur.
 :::
 
-::: theorem thm:srg-friendship (Dostluk teoremi)
+::: theorem thm:srg-friendship (Dostluk teoremi) {lean="none: proved only in the Archive of Mathlib as `Theorems100.friendship_theorem`, which math3-lean does not import; a copy is long"}
 Her sonlu dostluk çizgesi bir yel değirmeni çizgesidir.
 :::
 
 İspat iki adımdan oluşur. İlk adım bir sayma argümanıdır, ikinci adım ise özdeğerleri kullanır.
 
-::: proposition prop:srg-friendship-regular (Merkezi olmayan dostluk çizgeleri)
+::: proposition prop:srg-friendship-regular (Merkezi olmayan dostluk çizgeleri) {lean="none: proved only in the Archive of Mathlib, which math3-lean does not import; a copy is long"}
 $G$ sonlu bir dostluk çizgesi olsun. O zaman:
 
 1. $G$'nin 4-döngüsü yoktur;

@@ -1,7 +1,7 @@
 ---
 title: Paley çizgeleri
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "5257f13b"
+source_hash: "d8c22a67"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $p$, tek sayı olan bir asal olsun. O zaman:
 1. $x^2 \equiv y^2$ ise $p$, $(x - y)(x + y)$ çarpımını böler, dolayısıyla @thm:euclid-lemma gereğince $x \equiv y$ ya da $x \equiv -y$ olur. $p$ tek sayı olduğundan, $y \not\equiv 0$ için $y \not\equiv -y$ olur. Yani her karenin sıfırdan farklı kalanlar arasında tam iki karekökü vardır ve $(p - 1)/2$ kare vardır.
 2. Karelerin çarpımı, köklerin çarpımının karesidir. $q = y^2$ sıfırdan farklı bir kare olsun ve $y'$, $y$'nin tersi olsun (@prop:inverse-mod-n). $qt$ bir $z^2$ karesi ise $t = (y'z)^2$ bir karedir. Yani bir kare ile kare olmayan bir kalanın çarpımı kare değildir. Kare olmayan bir $t$ seçin. $x \mapsto tx$ dönüşümü birebirdir, bu yüzden $(p - 1)/2$ kareyi, kare olmayan $(p - 1)/2$ kalana örten biçimde gönderir. Dolayısıyla kare olmayan her kalan, $q$ bir kare olmak üzere $tq$ biçimindedir ve $(tq)(tq') = t^2qq'$ bir karedir.
 3. $1, \dots, p - 1$ içindeki her $x$'i $-x$ ile eşleştirin. O zaman $m = ((p - 1)/2)!$ olmak üzere $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ olur. $(p - 1)/2$ üssü çifttir. Wilson teoremi (@exr:pc-wilson) $(p - 1)! \equiv -1$ verir, yani $-1 \equiv m^2$.
+:::
+
+::: lean prop:srg-squares-mod-p
 :::
 
 $p = 13$ için kareler $1, 4, 9, 3, 12, 10$'dur, bunlar $1, \dots, 6$ sayılarının kareleridir. $p \equiv 3 \pmod 4$ için $-1$ bir kare değildir (@exr:srg-minus-one).
@@ -45,7 +48,10 @@ $t$, $p$ modülünde kare olmayan bir sayı olsun. $x \mapsto tx$ dönüşümü,
 $t$'nin tersi olduğundan dönüşüm birebirdir. $x \ne y$ için $tx - ty = t(x - y)$, @prop:srg-squares-mod-p gereğince, ancak ve ancak $x - y$ kare ise kare değildir. Yani komşu köşeler komşu olmayanlara, komşu olmayanlar da komşulara gider.
 :::
 
-::: theorem thm:srg-paley (Paley çizgeleri güçlü düzenlidir)
+::: lean prop:srg-paley-self-complementary
+:::
+
+::: theorem thm:srg-paley (Paley çizgeleri güçlü düzenlidir) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 $p$, $p \equiv 1 \pmod 4$ olan bir asal olsun. $P(p)$ Paley çizgesi, şu parametrelere sahip bir konferans çizgesidir:
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

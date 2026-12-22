@@ -1,7 +1,7 @@
 ---
 title: "İndirgenebilirlik adayları"
 source: content/F7-type-theory/06-girard-normalization/02-girsn-candidates.md
-source_hash: "b6497ea9"
+source_hash: "20e81ea7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Aday, Tait'in ispatının kullandığı üç özelliğe sahip bir terimler küme
 Bir soyutlama olmayan terime, yani bir değişkene ya da bir uygulamaya @def:stlc-reducible içindeki gibi **nötr terim** (neutral term) denir.
 :::
 
+::: lean def:girsn-neutral
+:::
+
 Nötr bir $M$ terimi bir argümanın önüne konduğunda yeni bir redeks oluşturmaz: $M N$ teriminin redeksleri $M$ ile $N$'nin redeksleridir. Aşağıdaki CR3 koşulunun nedeni budur; @prop:stlc-reducible-sn ispatında da böyledir.
 
 ::: definition def:girsn-candidate (İndirgenebilirlik adayı)
@@ -24,6 +27,9 @@ Nötr bir $M$ terimi bir argümanın önüne konduğunda yeni bir redeks oluştu
 3. (CR3) $M$ nötr ise ve $M \to_\beta M'$ olan her $M'$ terimi $R$ içindeyse $M \in R$.
 
 Bütün adayların kümesini $\mathcal{C}$ ile yazarız.
+:::
+
+::: lean def:girsn-candidate
 :::
 
 Normal biçimdeki nötr bir terimin indirgenmiş terimi yoktur, bu yüzden CR3 onu her adayın içine koyar. Özel olarak her aday her değişkeni içerir, dolayısıyla boş değildir.
@@ -42,6 +48,9 @@ SN kümesi bir adaydır ve her adayı kapsar.
 CR1 tanımdan gelir. CR2 için: $M'$ terimi için sonsuz bir indirgeme, başına $M \to_\beta M'$ adımı konarak $M$ için de sonsuz bir indirgeme verirdi. CR3 için: $M$ için sonsuz bir indirgeme bir $M'$ terimine giden bir adımla başlar ve $M'$ için sonsuz bir indirgeme olarak sürer. Böyle her $M'$ SN içindeyse sonsuz indirgeme yoktur. CR1 gereğince her aday SN'nin alt kümesidir.
 :::
 
+::: lean prop:girsn-sn-candidate
+:::
+
 ## Ok ve kesişim
 
 $R$ ve $S$ terim kümeleri için şu tanımı yapalım:
@@ -56,6 +65,9 @@ $R$ ve $S$ aday ise $R \to S$ de adaydır.
 @prop:stlc-reducible-sn ispatının $A \to B$ tipi için olan kısmı, $\mathrm{Red}_A$ ve $\mathrm{Red}_B$ için yalnızca CR1, CR2 ve CR3'ü kullanır. Onu $R$ ve $S$ ile yineleriz. CR1 için $M \in R \to S$ olsun. Bir $x$ değişkeni $R$ içindedir, dolayısıyla $M x \in S \subseteq \mathrm{SN}$ olur ve $M$ için sonsuz bir indirgeme $M x$ için de bir tane verirdi. CR2 için $M \in R \to S$ ve $M \to_\beta M'$ ise, $N \in R$ için $M N \in S$ ve $M N \to_\beta M' N$ olur; $S$ için CR2 gereğince $M' N \in S$ bulunur. CR3 için $M$ nötr olsun, tek adımlık bütün indirgenmiş terimleri $R \to S$ içinde olsun ve $N \in R$ olsun. $M N \in S$ olduğunu $\nu(N)$ üzerinde tümevarımla ispatlarız; $\nu(N)$, $R$ için CR1 gereğince vardır. $M N$ terimi nötrdür, bu yüzden $S$ için CR3 gereğince $M N$ teriminin tek adımlık her indirgenmiş teriminin $S$ içinde olması yeter. $M$ bir soyutlama olmadığından $M N$ bir redeks değildir, bu yüzden $M N$ teriminin bir adımı $M$'nin ya da $N$'nin bir adımıdır. $M' N$ terimine giden bir adımda $M' \in R \to S$ olur, dolayısıyla $M' N \in S$ bulunur. $M N'$ terimine giden bir adımda $R$ için CR2 gereğince $N' \in R$ ve $\nu(N') < \nu(N)$ olur, bu yüzden tümevarım hipotezi gereğince $M N' \in S$ bulunur.
 :::
 
+::: lean prop:girsn-arrow
+:::
+
 ::: proposition prop:girsn-forall (Adayların kesişimleri)
 1. Boş olmayan bir aday ailesinin kesişimi bir adaydır.
 2. $\mathrm{N}_0$, hiçbir indirgemesi bir soyutlamayla bitmeyen $M \in \mathrm{SN}$ terimlerinin kümesi olsun. O zaman $\mathrm{N}_0$ bir adaydır ve her adayın alt kümesidir. Yani $\mathrm{N}_0$, bütün adayların kesişimidir.
@@ -64,6 +76,9 @@ $R$ ve $S$ aday ise $R \to S$ de adaydır.
 ::: proof
 1. $R = \bigcap_i R_i$ olsun ve en az bir $i_0$ indisi bulunsun. O zaman $R \subseteq R_{i_0} \subseteq \mathrm{SN}$ olur. $M \in R$ ve $M \to_\beta M'$ ise her $i$ için, $R_i$ için CR2 gereğince $M' \in R_i$ olur. $M$ nötr ise ve indirgenmiş terimleri $R$ içindeyse, bunlar her $R_i$ içindedir; bu yüzden her $i$ için, $R_i$ için CR3 gereğince $M \in R_i$ olur.
 2. CR1 tanımdan gelir. CR2 için, $M$'nin bir $M'$ indirgenmiş teriminin indirgemeleri, $M$'nin indirgemelerinin parçalarıdır. CR3 için $M$ nötr olsun ve tek adımlık bütün indirgenmiş terimleri $\mathrm{N}_0$ içinde olsun. O zaman @prop:girsn-sn-candidate içindeki gibi $M \in \mathrm{SN}$ olur. $M$'nin bir indirgemesi ya boştur ve nötr $M$ ile biter, ya da bir indirgenmiş terime giden bir adımla başlar ve o zaman bir soyutlamayla bitmez. Dolayısıyla $M \in \mathrm{N}_0$ olur. Şimdi $R$ bir aday olsun. Her $M \in \mathrm{N}_0$ teriminin $R$ içinde olduğunu $\nu(M)$ üzerinde tümevarımla gösteririz. Boş indirgeme $M$ ile bittiği için $M$ nötrdür. Tek adımlık indirgenmiş terimleri CR2 gereğince $\mathrm{N}_0$ içindedir ve daha küçük bir $\nu$ değerine sahiptir, bu yüzden tümevarım hipotezi gereğince $R$ içindedir; $R$ için CR3 gereğince $M \in R$ olur.
+:::
+
+::: lean prop:girsn-forall
 :::
 
 Böylece adaylar, içerme ile sıralandığında, en küçük aday $\mathrm{N}_0$ ile en büyük aday SN arasında yer alır (@fig:girsn-lattice). Her aday ailesinin bir en büyük alt sınırı vardır: kesişimi, boş aile için ise SN. Her ailenin ayrıca bir en küçük üst sınırı vardır: bütün üyelerini kapsayan adayların kesişimi. Dolayısıyla $\mathcal{C}$ tam bir kafestir. @exr:girsn-reach iki uç arasında birçok aday verir.

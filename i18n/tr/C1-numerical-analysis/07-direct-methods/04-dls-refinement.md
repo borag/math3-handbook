@@ -1,7 +1,7 @@
 ---
 title: Yinelemeli iyileştirme
 source: content/C1-numerical-analysis/07-direct-methods/04-dls-refinement.md
-source_hash: "e49fc69f"
+source_hash: "73b1e860"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\hat{L} \hat{U} \approx PA$ hesaplanmış çarpanlar ve $x_0$, $Ax = b$ sistemi
 1. $r_k = b - A x_k$ artığını hesaplayın;
 2. $A d_k = r_k$ sistemini $\hat{L}$ ve $\hat{U}$ çarpanlarıyla çözün;
 3. $x_{k + 1} = x_k + d_k$ alın.
+:::
+
+::: lean def:dls-refinement
 :::
 
 Go fonksiyonu `Refine` içinde bir adım aşağıdaki döngüdür. `extra` bayrağı artığı seçer: `Residual` onu çalışma duyarlığında hesaplar, `Residual2` ise birleşik çarpma-toplama ve hatasız bir toplamla hesaplar, böylece çalışma duyarlığının yaklaşık iki katı kadar doğru olur.
@@ -49,6 +52,9 @@ $$ \lVert e_{k + 1} \rVert \le \frac{\eta}{1 - \eta} \lVert e_k \rVert + \frac{\
 $F = A^{-1} E_k$ alalım. $\lVert F \rVert < 1$ olduğundan, Neumann serisine göre $I + F$ matrisi tersinirdir ve $\lVert (I + F)^{-1} \rVert \le 1/(1 - \eta)$ olur. Ayrıca $A + E_k = A(I + F)$ eşitliği vardır. $r_k = -A e_k$ olduğundan,
 $$ e_{k + 1} = e_k + d_k = (A + E_k)^{-1} \bigl( (A + E_k) e_k - A e_k + f_k \bigr) = (I + F)^{-1} A^{-1} (E_k e_k + f_k) . $$
 Norm alalım: $\lVert e_{k + 1} \rVert \le (\eta \lVert e_k \rVert + \varphi)/(1 - \eta)$. $\eta < \frac{1}{2}$ olduğundan $c = \eta/(1 - \eta)$ çarpanı 1'den küçüktür. Tümevarımla $\lVert e_k \rVert \le c^{k} \lVert e_0 \rVert + \frac{\varphi}{1 - \eta}(1 + c + \dots + c^{k - 1})$ bulunur ve toplam $\frac{\varphi}{1 - \eta} \cdot \frac{1}{1 - c} = \frac{\varphi}{1 - 2\eta}$ değerine yaklaşır.
+:::
+
+::: lean thm:dls-refinement
 :::
 
 Şimdi büyüklükleri yerine koyalım. @thm:dls-wilkinson gereğince $E_k$, bir çözümün geri hatasıdır, dolayısıyla $\eta \approx \kappa(A) \gamma_{3n} n^{2} \rho_n$ olur. $\eta < \frac{1}{2}$ koşulu, $A$'nın duyarlık için fazla kötü koşullu olmamasını ister. $f_k$ terimi artığın hatasıdır.
