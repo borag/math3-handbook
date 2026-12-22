@@ -82,7 +82,7 @@ $F(x, y) = (x', y')$, $C^2$ sınıfından olsun ve $\partial x'/\partial y > 0$ 
 $\Gamma$, @def:apm-billiard tanımındaki bir masa olsun.
 
 1. $\Gamma$'ya içten çizilmiş, çevresi en büyük olan bir üçgenin, masanın çevresinde bir kez dolanan, periyodu $3$ olan bir yörünge olduğunu gösterin.
-2. Bu üçgenleri çember için ve bunlar boyunca $\alpha$ açısını bulun.
+2. Çember için bu üçgenleri ve bunlar boyunca $\alpha$ açısını bulun.
 :::
 
 ::: exercise exr:apm-greene-compute {level=3 compute=true}

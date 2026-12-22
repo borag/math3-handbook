@@ -44,7 +44,7 @@ Madde 2 için $v \notin C^s$ olduğunu varsayın, yani $\lVert v_u \rVert > \lVe
 Madde 1, $C^u$'nun bir değişmez koni olduğunu ve içindeki farkların $\mu$ çarpanıyla büyüdüğünü söyler. Madde 2 ise görüntüleri $C^s$ içinde olan farkların $\lambda + \delta$ çarpanıyla küçüldüğünü söyler. Bu yüzden geriye doğru izlendiklerinde büyürler (@fig:stm-cones).
 
 ::: figure fig:stm-cones {fig=n10-stm-cones panels=2 width=1.0}
-$E^s$ yatay, $E^u$ dikey olan $A = \operatorname{diag}(\frac12, 2)$ için koniler ve maksimum norm. (a) Kararsız koni $C^u$ (açık renk) ve onun $\lVert E \rVert \le 0.2$ olan on iki $A + E$ matrisi altındaki görüntüleri (koyu renk, kenarları ince çizili). Hepsi $C^u_{0.39}$ konisinin (kesik çizgi) içindedir. (b) Kararlı koni $C^s$ ve onun aynı matrislerin tersleri altındaki görüntüleri. Hepsi $C^s_{0.45}$ konisinin (kesik çizgi) içindedir.
+$E^s$ yatay, $E^u$ düşey olan $A = \operatorname{diag}(\frac12, 2)$ için koniler ve maksimum norm. (a) Kararsız koni $C^u$ (açık renk) ve onun $\lVert E \rVert \le 0.2$ olan on iki $A + E$ matrisi altındaki görüntüleri (koyu renk, kenarları ince çizili). Hepsi $C^u_{0.39}$ konisinin (kesik çizgi) içindedir. (b) Kararlı koni $C^s$ ve onun aynı matrislerin tersleri altındaki görüntüleri. Hepsi $C^s_{0.45}$ konisinin (kesik çizgi) içindedir.
 :::
 
 ## Grafik dönüşümü
@@ -60,7 +60,7 @@ dönüşümünün grafiği üzerine gönderir. Bu dönüşüm yine $\Sigma$ içi
 ::: proof
 $a + \sigma(a)$ ve $b + \sigma(b)$ noktalarının farkı, kararsız kısmı $a - b$ olan bir $C^u$ vektörüdür. Bu yüzden @prop:stm-cone-invariant önermesinin 1. maddesi $\lVert g(a) - g(b) \rVert \ge \mu \lVert a - b \rVert$ verir ve $g$ birebirdir. Verilen bir $c \in E^u$ için $g(a) = c$ denklemini çözmek üzere onu $a = A_u^{-1} \big( c - F_u(a + \sigma(a)) \big)$ biçiminde yazın. Sağ taraf $a$ bakımından $\lambda \delta < 1$ sabitli bir büzülmedir. Bu yüzden @thm:cmap-banach gereğince bir çözümü vardır ve $g$ örtendir. $f(\text{grafik } \sigma)$ kümesinin bir noktası $f(a + \sigma(a)) = g(a) + f_s(a + \sigma(a))$ olur. $c = g(a)$ ile bu nokta $c + \Gamma\sigma(c)$ olur ve $f(\text{grafik } \sigma)$, $\Gamma\sigma$'nın grafiğidir.
 
-@prop:stm-cone-invariant önermesinin 1. maddesi gereğince bu grafiğin iki noktası bir $C^u$ vektörü kadar farklıdır. Bu yüzden $\Gamma\sigma$'nın Lipschitz sabiti $1$'dir. $f(0) = 0$ olduğundan $g(0) = 0$ ve $\Gamma\sigma(0) = f_s(0) = 0$ olur. Son olarak $\lVert \Gamma\sigma(c) \rVert \le \lambda \sup \lVert \sigma \rVert + \sup \lVert F \rVert$ olduğundan $\Gamma\sigma$ sınırlıdır.
+@prop:stm-cone-invariant önermesinin 1. maddesi gereğince bu grafiğin herhangi iki noktasının farkı bir $C^u$ vektörüdür. Bu yüzden $\Gamma\sigma$'nın Lipschitz sabiti $1$'dir. $f(0) = 0$ olduğundan $g(0) = 0$ ve $\Gamma\sigma(0) = f_s(0) = 0$ olur. Son olarak $\lVert \Gamma\sigma(c) \rVert \le \lambda \sup \lVert \sigma \rVert + \sup \lVert F \rVert$ olduğundan $\Gamma\sigma$ sınırlıdır.
 :::
 
 ::: definition def:stm-graph-transform (Grafik dönüşümü)
@@ -101,10 +101,10 @@ $x \in W \cap B_r$ ise $\lVert \tilde f^{-k}(x) \rVert \le \mu^{-k} \lVert x \rV
 Kararlı küme için bunu $f^{-1}$'e uygulayın. Türevi $A^{-1}$ hiperboliktir, kararsız alt uzayı $E^s$, kararlı alt uzayı $E^u$'dur. Aynı uyarlanmış norm, aynı $\lambda$ ile bunun için de uygundur.
 :::
 
-İspat yapıcıdır: grafiği $E^u$ olan $\sigma_0 = 0$ ile başlayın ve $\Gamma$ uygulayın. $k$ adım sonra grafik, $W$'ya $(\lambda + 2\delta)^k \sup \lVert \sigma_1 \rVert$ kadar yakındır. Uygulamada $\Gamma\sigma$, $E^u$'nun tamamı üzerinde hesaplanmaz. Bunun yerine $E^u$'nun kısa bir parçası ileri doğru itilir; bu, aşağıdaki @alg:stm-unstable algoritmasıdır.
+İspat yapıcıdır: grafiği $E^u$ olan $\sigma_0 = 0$ ile başlayın ve $\Gamma$ uygulayın. $k$ adım sonra grafik, $W$'ya en çok $(\lambda + 2\delta)^k \sup \lVert \sigma_1 \rVert$ uzaklıktadır. Uygulamada $\Gamma\sigma$, $E^u$'nun tamamı üzerinde hesaplanmaz. Bunun yerine $E^u$'nun kısa bir parçası ileri doğru itilir; bu, aşağıdaki @alg:stm-unstable algoritmasıdır.
 
 ::: figure fig:stm-graph-transform {fig=n10-stm-graph-transform width=0.62}
-$f^{-1}(x, y) = (2x, \, \frac12 y + \frac72 x^2)$ dönüşümünün grafik dönüşümü. $0$ noktasındaki kararsız manifoldu, @prop:stm-parabola içindeki $y = x^2$ parabolüdür (vurgulu). $y = -x/2$ grafiği ve onun grafik dönüşümü altındaki görüntüleri, açıktan koyuya, $\sigma_{k+1}(x) = \frac12 \sigma_k(x/2) + \frac78 x^2$ olmak üzere $y = \sigma_k(x)$ grafikleridir. Oklar ilk grafiğin bir noktasını görüntülerine bağlar.
+$f^{-1}(x, y) = (2x, \, \frac12 y + \frac72 x^2)$ dönüşümünün grafik dönüşümü. $f^{-1}$'in $0$ noktasındaki kararsız manifoldu, @prop:stm-parabola içindeki $y = x^2$ parabolüdür (vurgulu). $y = -x/2$ grafiği ve onun grafik dönüşümü altındaki görüntüleri, açıktan koyuya, $\sigma_{k+1}(x) = \frac12 \sigma_k(x/2) + \frac78 x^2$ olmak üzere $y = \sigma_k(x)$ grafikleridir. Oklar ilk grafiğin bir noktasını görüntülerine bağlar.
 :::
 
 ::: check chk:stm-graph-transform

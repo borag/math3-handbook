@@ -83,7 +83,7 @@ Süperkararlı parametreler. (a) $n = 1, \ldots, 9$ için $s_n - s_{n-1}$ farkla
 
 ## Feigenbaum teoremi
 
-Resimde ikinci bir sayı görünür. $s_n$ değerinde kritik nokta $\frac12$, $2^n$ periyotlu çevrim üzerindedir. $d_n = f_{s_n}^{2^{n-1}}(\frac12) - \frac12$, $\frac12$ noktasının çevrimin yarım tur ötesindeki noktasına uzaklığı olsun. Değerler $0.30902$, $-0.11640$, $0.045975$, $-0.018326$, $0.0073184$'tür ve $d_n/d_{n+1}$ oranları $-2.6547$, $-2.5318$, $-2.5087$, $-2.5041$, $-2.5032$, $-2.5030$ ve $n = 7$'den sonra $-2.5029$'dur. Her adımda $\frac12$ civarındaki resim yaklaşık $2.5$ çarpanıyla küçülür ve ters döner.
+Resimde ikinci bir sayı görünür. $s_n$ değerinde kritik nokta $\frac12$, $2^n$ periyotlu çevrim üzerindedir. $d_n = f_{s_n}^{2^{n-1}}(\frac12) - \frac12$, $\frac12$ noktasının çevrimin yarım tur ötesindeki noktasına uzaklığı olsun. Değerler $0.30902$, $-0.11640$, $0.045975$, $-0.018326$, $0.0073184$'tür ve $d_n/d_{n+1}$ oranları $-2.6547$, $-2.5318$, $-2.5087$, $-2.5041$, $-2.5032$, $-2.5030$ ve $n = 7$'den başlayarak $-2.5029$'dur. Her adımda $\frac12$ civarındaki resim yaklaşık $2.5$ çarpanıyla küçülür ve ters döner.
 
 ::: theorem thm:logi-feigenbaum (Feigenbaum ölçeklenmesi)
 Öyle sabitler vardır ki
@@ -102,7 +102,7 @@ Bu özdeğer $\delta$'dır ve $\alpha = -1/g^*(1)$'dir. İki sayı da aileye ba�
 Lanford, bilgisayar yardımıyla $g^*$'nin var olduğunu ve türevin belirtilen özdeğerlere sahip olduğunu ispatladı [@lanford1982]. Bilgisayar kullanmayan ve teoremdeki her aile için geçerli bir ispat, 1990'larda Sullivan, McMullen ve Lyubich'in karmaşık analiz kullanan çalışmalarından geldi. Akışkan konveksiyonunda ve elektrik devrelerinde çağlayanların ölçümleri $\delta$'ya yakın oranlar verir.
 
 ::: figure fig:logi-self-similar {fig=n10-logi-self-similar panels=2 width=1.0}
-$\mu_\infty$ yakınında ölçeklenme. (a) $3 \le \mu \le \mu_\infty$ ve $0.2 \le x \le 0.95$ için çatallanma diyagramı. (b) $x = \frac12$ çevresinde $\mu_\infty - (\mu_\infty - 3)/\delta \le \mu \le \mu_\infty$ için diyagram; yatayda $\delta$, dikeyde $\alpha$ kadar gerilmiş ve ters çevrilmiş. İki resim neredeyse örtüşür.
+$\mu_\infty$ yakınında ölçeklenme. (a) $3 \le \mu \le \mu_\infty$ ve $0.2 \le x \le 0.95$ için çatallanma diyagramı. (b) $x = \frac12$ çevresinde $\mu_\infty - (\mu_\infty - 3)/\delta \le \mu \le \mu_\infty$ için diyagram; yatayda $\delta$, düşeyde $\alpha$ çarpanıyla gerilmiş ve ters çevrilmiş. İki resim neredeyse aynıdır.
 :::
 
 ::: check chk:logi-feigenbaum

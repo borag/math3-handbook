@@ -56,7 +56,7 @@ $b_k$ basamakları, yörüngenin her adımda $[0, c)$ ve $[c, 1)$ ters görünt�
 1. girdi: derecesi $2$ olan genişleyen bir dönüşümün $F(0) = 0$ koşulunu sağlayan artan bir $F$ yükseltmesi, bir $x \in [0, 1)$ noktası, bir $n$ basamak sayısı
 2. $F(c) = 1$ olan $c$'yi $[0, 1]$ üzerinde ikiye bölme yöntemiyle bulun
 3. $y = x$, $h = 0$, $w = \frac12$ olsun; şu adımı $n$ kez tekrarlayın: $y \ge c$ ise $h$'ye $w$ ekleyin; $y$ yerine $F(y) \bmod 1$, $w$ yerine $w/2$ koyun
-4. $h(x)$'e $2^{-n}$ kadar yakın olan $h$ değerini döndürün
+4. $h(x)$'e uzaklığı en çok $2^{-n}$ olan $h$ değerini döndürün
 :::
 
 ```go file=examples/N10/torus/torus.go region=conjugacy

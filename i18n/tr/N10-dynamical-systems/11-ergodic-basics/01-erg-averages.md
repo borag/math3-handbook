@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@fig:erg-opening içindeki her eğri, bir fonksiyonun bir yörünge boyunca aldığı kayan ortalamadır. Bu bölüm boyunca $X$ kompakt bir metrik uzaydır, $f \colon X \to X$ süreklidir ve $C(X)$, $X$ üzerindeki sürekli gerçek fonksiyonların uzayıdır. Bu uzayın normu $\|\varphi\| = \max_X |\varphi|$ ile verilir.
+@fig:erg-opening içindeki her eğri, bir fonksiyonun bir yörünge boyunca aldığı birikimli ortalamadır. Bu bölüm boyunca $X$ kompakt bir metrik uzaydır, $f \colon X \to X$ süreklidir ve $C(X)$, $X$ üzerindeki sürekli gerçek fonksiyonların uzayıdır. Bu uzayın normu $\|\varphi\| = \max_X |\varphi|$ ile verilir.
 
 ::: definition def:erg-birkhoff-average (Birkhoff ortalaması)
 $\varphi \in C(X)$, $x \in X$ ve $n \ge 1$ olsun. $\varphi$ fonksiyonunun $x$ noktasının yörüngesi boyunca **Birkhoff ortalaması** (Birkhoff average) şudur:

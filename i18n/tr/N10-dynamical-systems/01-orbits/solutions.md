@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:orb-periodic
 1. Noktalar $k = 1, \ldots, 6$ için $\frac{k}{7}$ sayılarıdır. Çevrimler $\{ \frac17, \frac27, \frac47 \}$ ve $\{ \frac37, \frac67, \frac57 \}$ kümeleridir.
 2. $7$ asal olduğundan $P_7 = 2^7 - 2 = 126$ olur ve $126 / 7 = 18$ çevrim vardır.
-3. $T(\frac25) = \frac45$ ve $T(\frac45) = 2 - \frac85 = \frac25$ olur ve iki nokta da sabit değildir.
+3. $T(\frac25) = \frac45$ ve $T(\frac45) = 2 - \frac85 = \frac25$ olur ve noktaların hiçbiri sabit değildir.
 :::
 
 ::: answer chk:orb-cobweb
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:orb-conjugacy
 1. $h(0) = 0$ ve $h(\frac23) = \sin^2(\pi/3) = \frac34$. Bunlar $L$'nin sabit noktalarıdır, yani $4x(1 - x) = x$ denkleminin çözümleridir.
 2. Hayır. $0$ sabit noktası $x \mapsto 2x$ için iter, $x \mapsto x/2$ için çeker ve bir eşleniklik, @thm:orb-conjugacy-keeps gereğince onu aynı türden bir sabit noktaya götürür.
-3. Hayır. @ex:orb-tent-factor örneğindeki $k$ yarı eşlenikliği, çember üzerinde tek sabit noktası $0$ olan $D$'den, iki sabit noktası $0$ ve $\frac23$ olan $T$'ye gider. Bir yarı eşleniklik sabit noktaları sabit noktalara götürür ama hepsine ulaşması gerekmez.
+3. Hayır. @ex:orb-tent-factor örneğindeki $k$ yarı eşlenikliği, çember üzerinde tek sabit noktası $0$ olan $D$'den, iki sabit noktası $0$ ve $\frac23$ olan $T$'ye gider. Bir yarı eşleniklik sabit noktaları sabit noktalara götürür ama hepsine ulaşmayabilir.
 :::
 
 ::: answer chk:orb-circle
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:orb-flows-maps
 1. $r = 1$ çevrimi, $\theta$ açısı $\pi$ zamanında $2\pi$ arttığından $\pi$ periyotludur. Her nokta $\pi$ zamanı sonra yarı doğruya döner.
 2. $P(0.5, 0.5) = (0.680, 0.267)$.
-3. Bir noktanın birim dönüşümün süspansiyonu, $1$ zamanında dolaşılan bir çemberdir. $x \mapsto -x$ için $\{ -1 \} \times [0, 1]$ ve $\{ 1 \} \times [0, 1]$ doğru parçaları uç uca yapıştırılarak, periyodu $2$ olan periyodik bir yörünge olan tek bir çember elde edilir.
+3. Bir noktanın birim dönüşümünün süspansiyonu, $1$ zamanında dolaşılan bir çemberdir. $x \mapsto -x$ için $\{ -1 \} \times [0, 1]$ ve $\{ 1 \} \times [0, 1]$ doğru parçaları uç uca yapıştırılarak, periyodu $2$ olan periyodik bir yörünge olan tek bir çember elde edilir.
 :::
 
 ## Alıştırmalar
@@ -76,7 +76,7 @@ $f^n(x) = x^{2^n}$ olur. $0$ ve $1$ noktaları sabittir, $-1$ ise sonunda sabitt
 
 ::: solution exr:orb-floyd
 1. $\frac1{10}$ noktasının yörüngesi $\frac1{10}, \frac15, \frac25, \frac45, \frac35, \frac15, \ldots$ biçimindedir. Adım 3'te $(s, r)$ ikilileri $(\frac15, \frac25)$, $(\frac25, \frac35)$, $(\frac45, \frac25)$ ve $(\frac35, \frac35)$ olur, dolayısıyla döngü $k = 4$ ile biter. Adım 4, $s$'yi $\frac1{10}$'den $\frac15$'e ve $r$'yi $\frac35$'ten $\frac15$'e taşır, dolayısıyla $\mu = 1$. Adım 5, $\lambda = 4$ sayar.
-2. $e \ge 1$ ise $p$ tektir ve $2p/q = p / (2^{e-1} q')$ en sade biçimdedir; bir tam sayı çıkarmak paydayı değiştirmez. $q$ tek ise $2p \bmod q$ sayısı $q$ ile aralarında asaldır, dolayısıyla payda $q$ olarak kalır. Böylece $D^j(x)$ sayısının paydası $j \le e$ için $2^{e - j} q'$, ondan sonra $q'$ olur. @prop:orb-doubling-periodic gereğince periyodik noktalar paydası tek olan kesirlerdir, dolayısıyla ön periyot $e$'dir.
+2. $e \ge 1$ ise $p$ tek sayıdır ve $2p/q = p / (2^{e-1} q')$ en sade biçimdedir; bir tam sayı çıkarmak paydayı değiştirmez. $q$ tek sayı ise $2p \bmod q$ sayısı $q$ ile aralarında asaldır, dolayısıyla payda $q$ olarak kalır. Böylece $D^j(x)$ sayısının paydası $j \le e$ için $2^{e - j} q'$, ondan sonra $q'$ olur. @prop:orb-doubling-periodic gereğince periyodik noktalar paydası tek sayı olan kesirlerdir, dolayısıyla ön periyot $e$'dir.
 3. $y = D^e(x) = r/q'$ olsun ve $r$, $q'$ ile aralarında asal olsun. O zaman $D^\lambda(y) = y$ koşulu $2^\lambda r \equiv r \pmod{q'}$ demektir; $r$, $q'$ modülünde tersinir olduğundan bu, ancak ve ancak $2^\lambda \equiv 1 \pmod{q'}$ ise sağlanır.
 :::
 
@@ -95,13 +95,13 @@ $f^n(x) = x^{2^n}$ olur. $0$ ve $1$ noktaları sabittir, $-1$ ise sonunda sabitt
 ::: solution exr:orb-degree-power
 1. $z = e^{2\pi i x}$ ile $z^d = e^{2\pi i d x}$ olur, dolayısıyla dönüşüm $x \mapsto dx \bmod 1$ biçimindedir; yükseltmesi $dx$, derecesi $d$'dir.
 2. $\bar z = e^{-2\pi i x}$ derece $-1$ verir ve $z^2 \bar z^5 = e^{2\pi i (2 - 5) x}$ derece $-3$ verir.
-3. $f$, $\pi(c)$ noktasını kaçırsın ve $F$ bir yükseltme olsun. O zaman $F(\mathbb{R})$, $c + \mathbb{Z}$ kümesinin hiçbir noktasını içermeyen bir aralıktır, dolayısıyla bir $(c + k, c + k + 1)$ aralığında yer alır. O zaman her $n$ için $|F(x + n) - F(x)| = |n \deg f| < 1$ olur, dolayısıyla $\deg f = 0$.
+3. $f$'nin görüntüsü $\pi(c)$ noktasını içermesin ve $F$ bir yükseltme olsun. O zaman $F(\mathbb{R})$, $c + \mathbb{Z}$ kümesinin hiçbir noktasını içermeyen bir aralıktır, dolayısıyla bir $(c + k, c + k + 1)$ aralığında yer alır. O zaman her $n$ için $|F(x + n) - F(x)| = |n \deg f| < 1$ olur, dolayısıyla $\deg f = 0$.
 :::
 
 ::: solution exr:orb-degree-minus-one
 1. $F$ bir yükseltme ve $G(x) = F(x) - x$ olsun. O zaman $G(x + 1) = G(x) - 2$ olur, dolayısıyla $[0, 1)$ üzerinde $G$, $(G(0) - 2, G(0)]$ içindeki her değeri alır. Bu aralık iki tam sayı içerir ve bunlar iki farklı noktada alınır; böyle her nokta sabittir. $x \mapsto -x$ için koşul $2x \in \mathbb{Z}$ olur ve bu $0$ ile $\frac12$'yi verir.
 2. $\alpha \notin \mathbb{Z}$ olan bir $R_\alpha$ dönmesinin derecesi $1$'dir ve sabit noktası yoktur. Birim dönüşümün derecesi $1$'dir ve her nokta sabittir.
-3. $\deg f^2 = (-1)^2 = 1$ olur ve madde 1'deki $f$'nin iki sabit noktası $f^2$ tarafından da sabitlenir.
+3. $\deg f^2 = (-1)^2 = 1$ olur ve $f$'nin madde 1'de bulunan iki sabit noktası $f^2$ tarafından da sabitlenir.
 :::
 
 ::: solution exr:orb-suspension
@@ -181,7 +181,7 @@ theorem zero_minimalPeriod :
 :::
 
 ::: solution exr:orb-poincare-torus
-1. Poincaré simiti, integral eğrilerinin ona değmeden kestiği kapalı bir eğri boyunca keser; onun sözleriyle temassız bir çevrim. Eğrinin bir noktasının görüntüsü, yani integral eğrisinin eğriyi bir sonraki kez kestiği yer, onun *conséquent*'idir.
+1. Poincaré simidi, integral eğrilerinin ona değmeden kestiği kapalı bir eğri boyunca keser; onun sözleriyle temassız bir çevrim. Eğrinin bir noktasının görüntüsü, yani integral eğrisinin eğriyi bir sonraki kez kestiği yer, onun *conséquent*'idir.
 2. Kesit üzerinde dairesel sırada üç nokta alın. Bu noktaların integral eğrilerinin dönüşe kadar taradığı simit şeritleri kesişemez, çünkü iki çözüm birbirini kesmez. Dolayısıyla dönüşler aynı dairesel sırada gelir ve dönüş dönüşümü, derecesi $1$ olan bir çember homeomorfizmasıdır.
-3. $R_\alpha$ için dönüş başına ortalama dönme, modulo $1$ olarak $\alpha$'dır. Poincaré, bu sayı rasyonel olduğunda kapalı integral eğrileri bulur, irrasyonel olduğunda hiç bulmaz. Bu, @thm:orb-irrational-rotation ile uyuşur: rasyonel $\alpha$ için dönüş dönüşümünün her yörüngesi periyodiktir, irrasyonel $\alpha$ için hiçbiri değildir. Bölüm 6 bu sayıyı her çember homeomorfizması için tanımlar.
+3. $R_\alpha$ için dönüş başına ortalama dönme, $1$ modülünde $\alpha$'dır. Poincaré, bu sayı rasyonel olduğunda kapalı integral eğrileri bulur, irrasyonel olduğunda hiç bulmaz. Bu, @thm:orb-irrational-rotation ile uyuşur: rasyonel $\alpha$ için dönüş dönüşümünün her yörüngesi periyodiktir, irrasyonel $\alpha$ için hiçbiri değildir. Bölüm 6 bu sayıyı her çember homeomorfizması için tanımlar.
 :::

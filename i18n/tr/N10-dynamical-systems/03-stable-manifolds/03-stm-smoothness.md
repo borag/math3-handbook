@@ -9,12 +9,12 @@ reviewed_by: ""
 @thm:stm-unstable-manifold içindeki grafik Lipschitz'tir, ama bir $C^1$ dönüşümün $C^1$ kararsız manifoldu olmalıdır ve bu manifold $p$ noktasında $E^u$'ya teğet olmalıdır. Bunu ispatlamak için $f$'nin noktaların yanında teğet düzlemlere de etki etmesini sağlarız. $Df(x)$ türevi, kararsız koni içindeki bir düzlemi aynı koni içindeki başka bir düzleme götürür ve bu etki de bir büzülmedir. Argüman, bir parametreye bağlı büzülmeler hakkında bir lemma ister.
 
 ::: theorem thm:stm-smooth (Pürüzsüz kararsız manifoldlar)
-@thm:stm-unstable-manifold içinde $\sigma$ dönüşümü $C^1$ sınıfındadır ve $D\sigma(0) = 0$ olur. Dolayısıyla yerel kararsız küme, $p$ noktasında $E^u$'ya teğet bir $C^1$ dairedir. $f$ dönüşümü $C^k$ sınıfındaysa, $1 \le k \le \infty$, $\sigma$ da $C^k$ sınıfındadır. Aynısı yerel kararlı küme için de geçerlidir: bu küme, $p$ noktasında $E^s$'ye teğet bir $C^k$ dairedir.
+@thm:stm-unstable-manifold içinde $\sigma$ dönüşümü $C^1$ sınıfındadır ve $D\sigma(0) = 0$ olur. Dolayısıyla yerel kararsız küme, $p$ noktasında $E^u$'ya teğet bir $C^1$ disktir. $f$ dönüşümü $C^k$ sınıfındaysa, $1 \le k \le \infty$, $\sigma$ da $C^k$ sınıfındadır. Aynısı yerel kararlı küme için de geçerlidir: bu küme, $p$ noktasında $E^s$'ye teğet bir $C^k$ disktir.
 :::
 
 $W^u_{B_r}(p)$ kümesine $p$'nin *yerel kararsız manifoldu* $W^u_{\mathrm{loc}}(p)$ denir ve $W^s_{\mathrm{loc}}(p) = W^s_{B_r}(p)$ kümesi onun yerel kararlı manifoldudur. @thm:stm-unstable-manifold gereğince $W^u_{\mathrm{loc}}(p)$ içindeki geri yörüngeler $p$'ye yakınsar, bu yüzden @prop:stm-global uygulanır ve
 $$ W^u(p) = \bigcup_{k \ge 0} f^k\big( W^u_{\mathrm{loc}}(p) \big) , \qquad W^s(p) = \bigcup_{k \ge 0} f^{-k}\big( W^s_{\mathrm{loc}}(p) \big) . $$ {#eq:stm-global-manifolds}
-Her $f^k(W^u_{\mathrm{loc}}(p))$, boyutu $E^u$'nun boyutuna eşit bir $C^k$ dairedir ve her biri bir öncekini içerir. Birleşim, N4'teki gibi, $p$'nin *kararsız manifoldu*dur. Bu manifold, $E^u$'nun, türevi birebir olan pürüzsüz bir dönüşüm altındaki birebir görüntüsüdür; ama kendine istendiği kadar yakın bir biçimde geri dönebilir, bu yüzden kapalı bir alt küme ya da bir grafik olmak zorunda değildir.
+Her $f^k(W^u_{\mathrm{loc}}(p))$, boyutu $E^u$'nun boyutuna eşit bir $C^k$ disktir ve her biri bir öncekini içerir. Birleşim, N4'teki gibi, $p$'nin *kararsız manifoldu*dur. Bu manifold, $E^u$'nun, türevi birebir olan pürüzsüz bir dönüşüm altındaki birebir görüntüsüdür; ama kendine istendiği kadar yakın bir biçimde geri dönebilir, bu yüzden kapalı bir alt küme ya da bir grafik olmak zorunda değildir.
 
 ## Lif büzülmeleri
 
@@ -28,14 +28,14 @@ $$ e_{k+1} \le d\big( S(x_k, y_k), S(x_k, y^*) \big) + d\big( S(x_k, y^*), y^* \
 Böylece $e_k \le e_0 + \sup_j \eta_j / (1 - \kappa)$ sınırlıdır. $e = \limsup e_k$ alındığında eşitsizlik $e \le \kappa e$ verir, yani $e = 0$ olur.
 :::
 
-Lemma, $\Phi$'nin $X \times Y$ üzerinde bir büzülme olmasını istemez. Zaten olması da gerekmez, çünkü $S$, $x$'e yalnızca sürekli olacak biçimde bağlı olabilir.
+Lemma, $\Phi$'nin $X \times Y$ üzerinde bir büzülme olmasını istemez. Zaten $\Phi$ bir büzülme olmayabilir, çünkü $S$, $x$'e yalnızca sürekli olacak biçimde bağlı olabilir.
 
 ## Pürüzsüzlüğün ispatı
 
 ::: proof (@thm:stm-smooth teoreminin $k = 1$ için ispatı)
 @thm:stm-unstable-manifold teoreminin ispatındaki $\tilde f = A + \tilde F$ dönüşümünü alın. @prop:hgr-cutoff ispatına göre $\tilde F$ dönüşümü $C^1$ sınıfındadır, $\lVert D\tilde F(x) \rVert \le \delta$ sağlanır ve $D\tilde F$ bir yuvarın dışında sıfır olur, bu yüzden düzgün süreklidir. $\sigma^*$ dönüşümünün $C^1$ olduğunu göstermek yeterlidir.
 
-*Düzlemler.* $L$, $\lVert P \rVert \le 1$ olan doğrusal $P \colon E^u \to E^s$ dönüşümlerinin kümesi olsun ve $E$, $\lVert E \rVert \le \delta$ olan doğrusal bir dönüşüm olsun. @lem:stm-graph-image ispatı $F$'nin sınırlılığını yalnızca son cümlesinde kullanır. $f$ yerine $A + E$ doğrusal dönüşümüne uygulandığında, $A + E$ dönüşümünün $P \in L$ dönüşümünün grafiğini doğrusal bir dönüşümün grafiği üzerine götürdüğünü gösterir. Bu dönüşümü $(A + E)_* P \in L$ ile yazarız. @prop:stm-global-graph ispatındaki tahmin, $E^u$'nun birim yuvarı üzerinde alındığında $\lVert (A + E)_* P - (A + E)_* Q \rVert \le (\lambda + 2\delta) \lVert P - Q \rVert$ verir.
+*Düzlemler.* $L$, $\lVert P \rVert \le 1$ olan doğrusal $P \colon E^u \to E^s$ dönüşümlerinin kümesi olsun ve $E$, $\lVert E \rVert \le \delta$ olan doğrusal bir dönüşüm olsun. @lem:stm-graph-image ispatı $F$'nin sınırlılığını yalnızca son cümlesinde kullanır. $f$ yerine $A + E$ doğrusal dönüşümüne uygulandığında, $A + E$ dönüşümünün $P \in L$ dönüşümünün grafiğini doğrusal bir dönüşümün grafiği üzerine götürdüğünü gösterir. Bu dönüşümü $(A + E)_* P \in L$ ile yazarız. @prop:stm-global-graph ispatındaki kestirim, $E^u$'nun birim yuvarı üzerinde alındığında $\lVert (A + E)_* P - (A + E)_* Q \rVert \le (\lambda + 2\delta) \lVert P - Q \rVert$ verir.
 
 *Lif büzülmesi.* $\Lambda$, $E^u$'dan $L$'ye giden sürekli dönüşümlerin düzgün uzaklıkla oluşturulan uzayı olsun. Bu uzay tamdır. $\sigma \in \Sigma$ ve $P \in \Lambda$ için şunu tanımlayın:
 $$ S(\sigma, P)(c) = D\tilde f(x)_* \, P(a) , \qquad a = g^{-1}(c) , \quad x = a + \sigma(a) , $$ {#eq:stm-plane-transform}

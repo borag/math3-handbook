@@ -20,7 +20,7 @@ Bu, iki yörüngenin ilk $n$ adım boyunca aldığı en büyük uzaklıktır. Bu
 $n \ge 1$ ve $\varepsilon > 0$ olsun. $E$ içindeki her $x \ne y$ için $d_n(x, y) \ge \varepsilon$ ise $E \subseteq X$ kümesine bir $(n, \varepsilon)$-**ayrılmış küme** (separated set) denir. Her $x \in X$ için $d_n(x, y) < \varepsilon$ olan bir $y \in F$ varsa $F \subseteq X$ kümesine bir $(n, \varepsilon)$-**geren küme** (spanning set) denir. $s(n, \varepsilon)$, bir $(n, \varepsilon)$-ayrılmış kümenin en büyük nokta sayısı, $r(n, \varepsilon)$ ise bir $(n, \varepsilon)$-geren kümenin en küçük nokta sayısı olsun.
 :::
 
-$X$, $d_n$ için kompakt olduğundan iki sayı da sonludur. Hiçbir nokta eklenemeyen bir ayrılmış küme geren kümedir ve bir ayrılmış kümenin iki noktası aynı noktaya $\frac\varepsilon2$'den yakın olamaz. Böylece şu eşitsizlikler geçerlidir:
+$X$, $d_n$ için kompakt olduğundan iki sayı da sonludur. Hiçbir nokta eklenemeyen bir ayrılmış küme geren kümedir ve bir ayrılmış kümenin herhangi iki noktası birden aynı noktaya $\frac\varepsilon2$'den yakın olamaz. Böylece şu eşitsizlikler geçerlidir:
 $$ r(n, \varepsilon) \le s(n, \varepsilon) \le r(n, \tfrac\varepsilon2) . $$ {#eq:chao-r-s}
 
 ::: definition def:chao-entropy (Topolojik entropi)
@@ -66,12 +66,12 @@ $A$, Perron kökü $\lambda$ olan, $0$ ve $1$'lerden oluşan indirgenemez bir $N
 :::
 
 ::: proof
-$W_m$, uzunluğu $m$ olan izinli kelimelerin sayısı olsun. $A$'nın her satırında bir $1$ vardır, bu yüzden her izinli kelime $\Sigma_A$'nın bir noktasına uzanır. $k \ge 1$ sabitleyin ve $\varepsilon = 2^{-(k-1)}$ olsun. @prop:symb-cylinders gereğince bir $i < k$ yerinde ayrılan noktalar için $d \ge \varepsilon$ olur, her $i \le k$ yerinde aynı olan noktalar için ise $d < \varepsilon$ olur.
+$W_m$, uzunluğu $m$ olan izinli kelimelerin sayısı olsun. $A$'nın her satırında bir $1$ vardır, bu yüzden her izinli kelime $\Sigma_A$'nın bir noktasına uzatılabilir. $k \ge 1$ sabitleyin ve $\varepsilon = 2^{-(k-1)}$ olsun. @prop:symb-cylinders gereğince bir $i < k$ yerinde ayrılan noktalar için $d \ge \varepsilon$ olur, her $i \le k$ yerinde aynı olan noktalar için ise $d < \varepsilon$ olur.
 
-Uzunluğu $n + k - 1$ olan her izinli silindirden $\Sigma_A$'nın bir noktasını seçin. Bunlardan ikisi bir $j < n + k - 1$ yerinde ayrılır ve $i = \max(0, j - k + 1) \le n - 1$ ile $\sigma^i(s)$ ve $\sigma^i(t)$ noktaları $j - i < k$ yerinde ayrılır. Böylece noktalar $(n, \varepsilon)$-ayrılmıştır ve $s(n, \varepsilon) \ge W_{n + k - 1}$ olur. Uzunluğu $n + k$ olan her izinli silindirden bir nokta almak, aynı biçimde bir $(n, \varepsilon)$-geren küme verir, yani $r(n, \varepsilon) \le W_{n + k}$ olur. @eq:symb-growth gereğince sabit her $m$ için $\frac1n \log W_{n + m} \to \log \lambda$ olur, dolayısıyla böyle her $\varepsilon$ için $h(\sigma, \varepsilon) = \log \lambda$ bulunur.
+Uzunluğu $n + k - 1$ olan her izinli silindirden $\Sigma_A$'nın bir noktasını seçin. Bunlardan herhangi ikisi bir $j < n + k - 1$ yerinde ayrılır ve $i = \max(0, j - k + 1) \le n - 1$ ile $\sigma^i(s)$ ve $\sigma^i(t)$ noktaları $j - i < k$ yerinde ayrılır. Böylece noktalar $(n, \varepsilon)$-ayrılmıştır ve $s(n, \varepsilon) \ge W_{n + k - 1}$ olur. Uzunluğu $n + k$ olan her izinli silindirden bir nokta almak, aynı biçimde bir $(n, \varepsilon)$-geren küme verir, yani $r(n, \varepsilon) \le W_{n + k}$ olur. @eq:symb-growth gereğince sabit her $m$ için $\frac1n \log W_{n + m} \to \log \lambda$ olur, dolayısıyla böyle her $\varepsilon$ için $h(\sigma, \varepsilon) = \log \lambda$ bulunur.
 :::
 
-@ex:symb-golden-mean içindeki altın oran kaydırması için entropi $\log \frac{1 + \sqrt5}{2} = 0.4812$'dir. $2$ sembollü tam kaydırmanın entropisi $\log 2$'dir ve ikili basamaklar, ondan ikiye katlama dönüşümü üzerine bir yarı eşleniklik verir. Bu, @ex:chao-doubling-entropy ve @thm:chao-entropy-conjugacy ile uyumludur. Aynı biçimde, bu bölümün kurmadığı kedi dönüşümünün bir Markov bölüntüsü, $\lambda = \frac{3 + \sqrt5}{2}$ ile $h(f_A) = \log \lambda = 0.9624$ verir [@adler1970].
+@ex:symb-golden-mean içindeki altın oran kaydırması için entropi $\log \frac{1 + \sqrt5}{2} = 0.4812$'dir. $2$ sembollü tam kaydırmanın entropisi $\log 2$'dir ve ikili basamaklar, ondan ikiye katlama dönüşümü üzerine bir yarı eşleniklik verir. Bu, @ex:chao-doubling-entropy ve @thm:chao-entropy-conjugacy ile uyumludur. Aynı biçimde, kedi dönüşümünün, bu bölümde kurulmayan bir Markov bölüntüsü, $\lambda = \frac{3 + \sqrt5}{2}$ ile $h(f_A) = \log \lambda = 0.9624$ verir [@adler1970].
 
 ::: check chk:chao-entropy
 1. $d_n(x, y) \le d_{n+1}(x, y)$ olduğunu gösterin ve $s(n, \varepsilon) \le s(n + 1, \varepsilon)$ sonucunu çıkarın.

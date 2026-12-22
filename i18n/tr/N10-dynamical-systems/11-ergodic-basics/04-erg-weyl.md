@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-@thm:erg-rotation içinde $x = 0$ alın. $n\alpha \bmod 1$ noktaları çemberi düzgün biçimde doldurur. @fig:erg-rotation bunu altın oranlı $\alpha$ için gösteriyor. On nokta çemberi $0.0557$, $0.0902$ ve $0.1459$ olmak üzere üç uzunlukta yaya böler ve en uzun yay, öbür ikisinin toplamıdır. İki yüz nokta ise $0.0031$, $0.0050$ ve $0.0081$ uzunluğunda yaylar bırakır. Hiçbir yay ötekilerden çok daha uzun değildir ve çemberin her yayı kendi payına düşen noktaları alır.
+@thm:erg-rotation içinde $x = 0$ alın. $n\alpha \bmod 1$ noktaları çemberi düzgün biçimde doldurur. @fig:erg-rotation bunu altın oranlı $\alpha$ için gösteriyor. On nokta çemberi $0.0557$, $0.0902$ ve $0.1459$ olmak üzere üç farklı uzunlukta yaylara böler ve en uzun yay, öbür ikisinin toplamıdır. İki yüz nokta ise $0.0031$, $0.0050$ ve $0.0081$ uzunluğunda yaylar bırakır. Hiçbir yay ötekilerden çok daha uzun değildir ve çemberin her yayı kendi payına düşen noktaları alır.
 
 ::: figure fig:erg-rotation {fig=n10-erg-rotation panels=2 width=1.0}
 Çember üzerinde $k\alpha \bmod 1$ noktaları, $\alpha = \frac{\sqrt5 - 1}{2}$. (a)~$k = 0, \ldots, 9$, noktalar $k$ ile etiketlenmiştir. Komşu noktalar arasındaki yaylar $0.0557$, $0.0902$ ve $0.1459$ olmak üzere üç uzunluktadır. (b)~$k = 0, \ldots, 199$. Yayların uzunlukları $0.0031$, $0.0050$ ve $0.0081$'dir.
@@ -61,7 +61,7 @@ for i, x := range s { // x is x_(i+1)
 return d
 ```
 
-Uzun bir boşluk büyük bir sapmaya yol açar. $x_{(i)}$ ile $x_{(i+1)}$ arasındaki $g$ uzunluğunda bir yayda hiç nokta yoksa, @eq:erg-discrepancy içindeki fark yay boyunca $g$ kadar değişir. Dolayısıyla uçlardan birinde en az $g/2$ olur. $0$'dan geçen yay da aynı sınırı verir, çünkü $D_N^* \ge \max(x_{(1)}, 1 - x_{(N)})$. Böylece $D_N^* \ge g_{\max}/2$ olur. Üç uzaklık teoremi (@prop:rotn-three-distance) gereğince, $k = 0, \ldots, N - 1$ için $k\alpha$ noktaları çemberi en çok üç uzunlukta yaya böler. Altın oranlı $\alpha$ ve $N \le 3000$ olan her $N$ için testler bu teoremi ve $D_N^* \ge g_{\max}/2$ eşitsizliğini kontrol eder. Testler ayrıca @eq:erg-sorted eşitliğini $\alpha = \sqrt2$ için tanımla karşılaştırır.
+Uzun bir boşluk büyük bir sapmaya yol açar. $x_{(i)}$ ile $x_{(i+1)}$ arasındaki $g$ uzunluğunda bir yayda hiç nokta yoksa, @eq:erg-discrepancy içindeki fark yay boyunca $g$ kadar değişir. Dolayısıyla uçlardan birinde en az $g/2$ olur. $0$'dan geçen yay da aynı sınırı verir, çünkü $D_N^* \ge \max(x_{(1)}, 1 - x_{(N)})$. Böylece $D_N^* \ge g_{\max}/2$ olur. Üç uzaklık teoremi (@prop:rotn-three-distance) gereğince, $k = 0, \ldots, N - 1$ için $k\alpha$ noktaları çemberi, uzunlukları en çok üç farklı değer alan yaylara böler. Altın oranlı $\alpha$ ve $N \le 3000$ olan her $N$ için testler bu teoremi ve $D_N^* \ge g_{\max}/2$ eşitsizliğini kontrol eder. Testler ayrıca @eq:erg-sorted eşitliğini $\alpha = \sqrt2$ için tanımla karşılaştırır.
 
 Altın oranlı $\alpha$ ve $k = 0, \ldots, N - 1$ için kod, $N = 10, 10^2, \ldots, 10^5$ değerlerinde $D_N^* = 0.10983$, $0.020776$, $0.0013475$, $0.00029076$ ve $0.000026133$ verir. $N D_N^* / \log N$ oranı $0.19$ ile $0.48$ arasında kalır. $\alpha = \sqrt2$ ve $N = 10^5$ için değer $0.000028207$'dir. @fig:erg-weyl içindeki resimde dizi $0$ yerine $n = 1$'den başlar. Bu durumda altın oranlı $\alpha$ için $N = 10^5$ değerinde $3.01 \times 10^{-5}$ bulunur. Sürekli kesrinin kısmi bölümleri sınırlı olan her $\alpha$ için $D_N^* \le C \log N / N$ sınırı geçerlidir [@kuipers1974, Bölüm 2].
 

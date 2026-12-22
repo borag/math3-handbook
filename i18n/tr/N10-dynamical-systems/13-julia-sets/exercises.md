@@ -22,7 +22,7 @@ $z \mapsto z^2 - 2$ dönüşümünün sabit noktalarını ve çarpanlarını bul
 1. $z \mapsto z^2 + az + b$ dönüşümünün $c = b + a/2 - a^2/4$ olmak üzere $z \mapsto z^2 + c$ dönüşümüne eşlenik olduğunu gösterin.
 2. @prop:jul-normal-form kullanarak $x \mapsto \mu x(1 - x)$ lojistik dönüşümünün, @eq:jul-logistic-parameter ile verildiği gibi, $c = \mu/2 - \mu^2/4$ olmak üzere $f_c$ dönüşümüne eşlenik olduğunu gösterin.
 3. Hangi $\mu$ değerleri için iki lojistik dönüşüm aynı $c$ değerini verir? Cevabı bir eşlenikliği kullanarak açıklayın.
-4. $\mu = 3.2$ için $c$ değerini bulun ve @sec:jul-mandelbrot kısmındaki $|c + 1| < 1/4$ dairesinin içinde olduğunu kontrol edin. Bu, $\mu = 3.2$ olan lojistik dönüşüm hakkında ne söyler?
+4. $\mu = 3.2$ için $c$ değerini bulun ve @sec:jul-mandelbrot kısmındaki $|c + 1| < 1/4$ diskinin içinde olduğunu kontrol edin. Bu, $\mu = 3.2$ olan lojistik dönüşüm hakkında ne söyler?
 :::
 
 ::: exercise exr:jul-period-two {level=2}
@@ -33,7 +33,7 @@ $z \mapsto z^2 - 2$ dönüşümünün sabit noktalarını ve çarpanlarını bul
 :::
 
 ::: exercise exr:jul-disc-boundary {level=2}
-$|c + 1| = 1/4$ çemberi üzerinde, $c = -1 + e^{i\theta}/4$ olduğunda periyodu $2$ olan çevrimin çarpanının $e^{i\theta}$ olduğunu gösterin. Çemberin hangi noktaları gerçek doğru üzerindedir ve orada çevrime ne olur?
+$|c + 1| = 1/4$ çemberi üzerinde, $c = -1 + e^{i\theta}/4$ olduğunda periyodu $2$ olan çevrimin çarpanının $e^{i\theta}$ olduğunu gösterin. Çemberin hangi noktaları gerçek sayı doğrusu üzerindedir ve orada çevrime ne olur?
 :::
 
 ::: exercise exr:jul-real-steps {level=2}
@@ -82,7 +82,7 @@ Mathlib ile Lean'de $\mathbb{C}$ üzerinde $g(z) = z^2 - 2$ fonksiyonunu tanıml
 :::
 
 ::: exercise exr:jul-dense-cycles {level=4 source=julia1918}
-Julia, $J_c$ kümesinin periyodik noktalarının kapanışı olduğunu ispatladı. Bunu üç adımda ispatlayın. $U$, $J_c$ ile kesişen, $c$ noktasını içermeyen ve $f^{-1}$'in $U$ üzerinde $g_1 \ne g_2$ olan iki sürekli dalının bulunacağı kadar küçük bir açık daire olsun.
+Julia, $J_c$ kümesinin periyodik noktalarının kapanışı olduğunu ispatladı. Bunu üç adımda ispatlayın. $U$, $J_c$ ile kesişen, $c$ noktasını içermeyen ve $f^{-1}$'in $U$ üzerinde $g_1 \ne g_2$ olan iki sürekli dalının bulunacağı kadar küçük bir açık disk olsun.
 
 1. Her $z \in U$ ve her $n \ge 1$ için $f^n(z) \ne g_1(z)$ ve $f^n(z) \ne g_2(z)$ olduğunu varsayın. $h_n = (f^n - g_1)/(g_2 - g_1)$ fonksiyonunun $U$ üzerinde $0$ ve $1$ değerlerini almadığını gösterin.
 2. Montel'in alınmayan değerler üzerine teoreminden (bölümün son kısmına bakın) $f^n$ ailesinin $U$ üzerinde normal olduğunu çıkarın. Bu yanlıştır.

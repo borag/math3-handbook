@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:apm-recurrence
-1. $f^n(U)$, yarıçapı $2^{-n} < \frac34$ olan dairenin içinde kalır, bu yüzden $U$'nun hiçbir noktası $U$'ya geri dönmez. Dönüşüm alanları $\frac14$ ile çarpar.
+1. $f^n(U)$, yarıçapı $2^{-n} < \frac34$ olan diskin içinde kalır, bu yüzden $U$'nun hiçbir noktası $U$'ya geri dönmez. Dönüşüm alanları $\frac14$ ile çarpar.
 2. $v(D) > 0$ olan hiçbir kompakt $D$ için $f(D) \subseteq D$ değildir, çünkü $f$, $D$ üzerindeki en büyük $x$ değerini $1$ artırır.
 3. $0$ noktası kendine yakın her noktayı çekiyorsa, doğrusallık gereğince her $\mathbf{x}$ için $A^n \mathbf{x} \to 0$ olur, yani $A^n \to 0$ bulunur. Ama $\det A^n = 1$'dir.
 :::
@@ -74,7 +74,7 @@ $DT_K(0, 0) = \begin{pmatrix} 1 + K & 1 \\ K & 1 \end{pmatrix}$ matrisinin izi $
 
 ::: solution exr:apm-pendulum
 1. $(v, -\sin\theta)$ alanının diverjansı $0$'dır, bu yüzden $\varphi_t$, @thm:dep-liouville gereğince alanı korur. Bu, $H = \frac12 v^2 - \cos\theta$ fonksiyonunun akışıdır.
-2. Bir sabit noktada $D\varphi_t = e^{tA}$ olur; burada $A$ doğrusal kısmın matrisidir (@thm:dep-differentiable). $(0, 0)$ noktasında $A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ ve $e^{tA} = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix}$ olur; $t \in \pi\mathbb{Z}$ değilse eliptiktir, $t \in \pi\mathbb{Z}$ ise $\pm I$ olur ve paraboliktir. $(\pi, 0)$ noktasında $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ ve $e^{tA} = \begin{pmatrix} \cosh t & \sinh t \\ \sinh t & \cosh t \end{pmatrix}$ olur; $t \ne 0$ için özdeğerleri $e^{\pm t}$ olan hiperboliktir.
+2. Bir sabit noktada $D\varphi_t = e^{tA}$ olur; burada $A$ doğrusal kısmın matrisidir (@thm:dep-differentiable). $(0, 0)$ noktasında $A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ ve $e^{tA} = \begin{pmatrix} \cos t & \sin t \\ -\sin t & \cos t \end{pmatrix}$ olur; $t \in \pi\mathbb{Z}$ değilse eliptiktir, $t \in \pi\mathbb{Z}$ ise $\pm I$ olur ve paraboliktir. $(\pi, 0)$ noktasında $A = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ ve $e^{tA} = \begin{pmatrix} \cosh t & \sinh t \\ \sinh t & \cosh t \end{pmatrix}$ olur; $t \ne 0$ için hiperboliktir ve özdeğerleri $e^{\pm t}$'dir.
 3. $\varphi_t$ düzlemin alan koruyan bir difeomorfizmasıdır, dolayısıyla @prop:apm-no-attractor uygulanır.
 :::
 
@@ -89,7 +89,7 @@ $\theta_0 = \pi + u$, $\theta_1 = \pi - u$ ve $\theta_{k+2} = \theta_k$ alın. @
 
 ::: solution exr:apm-ellipse-two
 1. $x$ noktasından çıkan periyodu $2$ olan bir kiriş $Ax$ normali boyunca $y = x + \tau Ax$ noktasına gider ve $y$'de de normal olmalıdır; yani $Ay = Ax + \tau A^2 x$, $Ax$'e paraleldir. Bu durumda $A^2 x = (x_1/a^4, x_2/b^4)$, $Ax = (x_1/a^2, x_2/b^2)$'ye paraleldir. Bu, $x_1 x_2 (a^{-2} b^{-4} - a^{-4} b^{-2}) = 0$ demektir; $a \ne b$ olduğundan $x_1 x_2 = 0$ olur ve $x$ bir eksen üzerindedir. İki eksen de uçlarında elipse diktir.
-2. Elips yarıçapı $a$ olan dairenin içindedir, bu yüzden uzunluğu $2a$ olan uzun eksen çaptır. $u$ yönündeki genişlik $2\sqrt{a^2 u_1^2 + b^2 u_2^2} \ge 2b$ olduğundan kısa eksen en dar kiriştir. @fig:apm-billiard-phase içindeki resimde kısa eksen eliptik, uzun eksen hiperboliktir.
+2. Elips yarıçapı $a$ olan diskin içindedir, bu yüzden uzunluğu $2a$ olan uzun eksen çaptır. $u$ yönündeki genişlik $2\sqrt{a^2 u_1^2 + b^2 u_2^2} \ge 2b$ olduğundan kısa eksen en dar kiriştir. @fig:apm-billiard-phase içindeki resimde kısa eksen eliptik, uzun eksen hiperboliktir.
 :::
 
 ::: solution exr:apm-ellipse-compute
@@ -121,13 +121,13 @@ theorem standard_jacobian_det (K θ : ℝ) :
 
 ::: solution exr:apm-recurrence-flow
 1. @thm:apm-recurrence teoreminin ispatı yalnızca $f$'nin birebir olduğunu ve Jordan ölçülebilir kümelerin içeriğini koruduğunu kullanır; bu, $\mathbb{R}^n$ içinde @thm:change-of-variables gereğince doğrudur.
-2. @thm:dep-liouville gereğince birim zaman dönüşümü $\varphi_1$ hacmi korur. $E$, $D$ içinde yörüngeleri $\varphi_1$ altında $\varepsilon$ içinde hiç geri dönmeyen noktaların kümesi olsun. $E$'nin çapı $\varepsilon$'dan küçük her kompakt Jordan ölçülebilir $U$ alt kümesi için 1. madde gereğince $v(U) = 0$ olur. Dolayısıyla her $\varepsilon$ için $E$'nin iç içeriği $0$'dır.
+2. @thm:dep-liouville gereğince birim zaman dönüşümü $\varphi_1$ hacmi korur. $E$, $D$ içinde yörüngeleri $\varphi_1$ altında $\varepsilon$'dan yakına hiç geri dönmeyen noktaların kümesi olsun. $E$'nin çapı $\varepsilon$'dan küçük her kompakt Jordan ölçülebilir $U$ alt kümesi için 1. madde gereğince $v(U) = 0$ olur. Dolayısıyla her $\varepsilon$ için $E$'nin iç içeriği $0$'dır.
 :::
 
 ::: solution exr:apm-generating-converse
 $F = (X, Z)$ yazın ve bir noktanın yakınında $y = Y(x, x')$, $y' = Y'(x, x')$ olsun.
 
-1. $\partial_1 h = -Y$ ve $\partial_2 h = Y'$ olmalıdır. Bir daire üzerinde böyle bir $h$ ancak ve ancak karışık kısmi türevler eşitse vardır: $\partial(-Y)/\partial x' = \partial Y'/\partial x$.
+1. $\partial_1 h = -Y$ ve $\partial_2 h = Y'$ olmalıdır. Bir disk üzerinde böyle bir $h$ ancak ve ancak karışık kısmi türevler eşitse vardır: $\partial(-Y)/\partial x' = \partial Y'/\partial x$.
 2. $X(x, Y(x, x')) = x'$ eşitliğinden $\partial Y/\partial x' = 1/X_y$ ve $\partial Y/\partial x = -X_x/X_y$ bulunur. $Y'(x, x') = Z(x, Y(x, x'))$ olduğundan $\partial Y'/\partial x = Z_x - Z_y X_x / X_y = -\det DF / X_y$ olur. Böylece 1. maddedeki koşul $-1/X_y = -\det DF / X_y$ olur, yani $\det DF = 1$.
 :::
 
@@ -141,7 +141,7 @@ $F = (X, Z)$ yazın ve bir noktanın yakınında $y = Y(x, x')$, $y' = Y'(x, x')
 :::
 
 ::: solution exr:apm-last-geometric
-1. @sec:apm-kam kısmındaki taslakta alan, $C$ ve $F(C)$ altındaki eşit alanlar yoluyla devreye girer; o olmadan $F(C)$ tümüyle $C$'nin üstünde kalabilirdi. Birkhoff alanı aynı biçimde kullanır: böyle bir dönüşüm kapalı bir eğriyi halkada kendisinin kesin olarak bir yanına itemez.
+1. @sec:apm-kam kısmındaki taslakta alan, $C$ ve $F(C)$ altındaki eşit alanlar yoluyla devreye girer; o olmadan $F(C)$ tümüyle $C$'nin üstünde kalabilirdi. Birkhoff alanı aynı biçimde kullanır: böyle bir dönüşüm dairesel halkayı dolanan kapalı bir eğriyi kesin olarak kendisinin bir yanına itemez.
 2. $F(\theta, r) = (\theta + r - \frac12, \ r + \frac18 r(1 - r))$. Bir sabit nokta için $r(1 - r) = 0$ gerekir, ama $r = 0$ ve $r = 1$ üzerinde dönüşüm $\mp\frac12$ döndürür. Alanı korumaz.
 :::
 

@@ -41,7 +41,7 @@ $\gamma > 0$ için $C^u_\gamma = \{ (v_u, v_s) : |v_s| \le \gamma |v_u| \}$ olsu
 $A$, satırları $(2, 0)$ ve $(1, \frac12)$ olan matris olsun.
 
 1. $A$'nın $y = s x$ doğrusunu $s' = \frac12 + \frac14 s$ için $y = s' x$ doğrusu üzerine gönderdiğini gösterin.
-2. $A^k$'nın $x$ eksenine uygulanmasıyla elde edilen eğimlerin $s_k$ limitini ve yakınsama hızını bulun. $A$'nın hangi özvektörünü buldunuz ve hız özdeğerlerle nasıl ilişkilidir?
+2. $A^k$'nin $x$ eksenine uygulanmasıyla elde edilen doğruların $s_k$ eğimlerinin limitini ve yakınsama hızını bulun. $A$'nın hangi özvektörünü buldunuz ve hız özdeğerlerle nasıl ilişkilidir?
 :::
 
 ::: exercise exr:stm-perron-flow {level=2}
@@ -51,7 +51,7 @@ $A$, satırları $(2, 0)$ ve $(1, \frac12)$ olan matris olsun.
 ::: exercise exr:stm-twisted {level=2}
 $J$, $\frac\pi2$ kadar dönme; $R(\phi)$, $\phi$ kadar dönme; $S(\theta)$ de satırları $(\cos\theta, \sin\theta)$ ve $(\sin\theta, -\cos\theta)$ olan yansıma olsun.
 
-1. $R(-\phi) \, S(\theta) \, R(\phi) = S(\theta - 2\phi)$ olduğunu ve $R(\phi)$'nin $J$ ile değiştiğini gösterin.
+1. $R(-\phi) \, S(\theta) \, R(\phi) = S(\theta - 2\phi)$ olduğunu ve $R(\phi)$'nin $J$ ile değişmeli olduğunu gösterin.
 2. $(\tilde u, \tilde z) = R(-\theta/2)(u, z)$ koordinatlarının @eq:stm-twisted denklemini $\tilde u' = -0.2 \tilde u$, $\tilde z' = 0.1 \tilde z$ denklemlerine dönüştürdüğünü gösterin.
 3. @eq:stm-twisted denkleminde $\frac12 J$ yerine $J$, $S(\theta)$ yerine $S(2\theta)$ yazın. Bu durumda çevrimin çarpanlarının pozitif olduğunu ve manifoldlarının dairesel halkalar olduğunu gösterin.
 :::
@@ -80,7 +80,7 @@ $\gamma, \delta \ge 0$ olmak üzere, $H(\theta, y) = \frac12 y^2 - \cos\theta$ i
 
 1. @exr:stm-pendulum-heteroclinic çözümünü ve @thm:stm-melnikov teoremini kullanarak $M(t_0) = -8\delta + 2\pi\gamma \operatorname{sech}\frac\pi2 \cos t_0$ olduğunu gösterin. $\int_{\mathbb{R}} \operatorname{sech} t \cos t \, dt = \pi \operatorname{sech}\frac\pi2$ eşitliğini kullanabilirsiniz.
 2. Buradan $\delta = 0$ ve her $\gamma > 0$ için, küçük $\varepsilon > 0$ değerlerinde manifoldların transversal olarak kesiştiğini çıkarın.
-3. $M$'nin basit sıfırlarının olduğu $\gamma/\delta$ eşiğini bulun.
+3. $\gamma/\delta$ için, üstünde $M$'nin basit sıfırlarının olduğu eşiği bulun.
 :::
 
 ::: exercise exr:stm-duffing-frequency {level=3}
@@ -106,7 +106,7 @@ $a = 1.4$ ve $b = 0.3$ olan Hénon dönüşümü için, `manifold` paketiyle ya 
 Hadamard'ın notu [@hadamard1901], düzlemin bir dönüşümünün eyerinin değişmez eğrilerini kurar.
 
 1. Hadamard'ın dönüşüme koyduğu varsayımları yazın ve bunları @thm:stm-unstable-manifold teoreminin varsayımlarıyla karşılaştırın.
-2. Bir eğriyi yinelediği adımı bulun ve bunun @def:stm-graph-transform tanımındaki grafik dönüşümü olduğunu açıklayın.
+2. Bir eğriyi yinelediği adımı bulun ve bunun nasıl @def:stm-graph-transform tanımındaki grafik dönüşümü olduğunu açıklayın.
 3. Hadamard daha yüksek boyutlardaki yüzeyleri de ele alır. Onlar hakkında ne söyler ve bu bölümün hangi kısmı bunu ispatlar?
 :::
 

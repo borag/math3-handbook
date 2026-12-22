@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Denjoy'nın örneği bir $C^1$ difeomorfizmadır ve gezgin aralıklar yörünge boyunca, türevin izleyebileceği bir hızla küçülür. Türev çok az değişirse aralıklar yeterince hızlı küçülemez. Bu kısım Denjoy teoremini ispatlar: dönme sayısı irrasyonel olan çemberin bir $C^2$ difeomorfizması, dönmeye eşleniktir.
+Denjoy'nın örneği bir $C^1$ difeomorfizmadır ve gezgin aralıklar yörünge boyunca, türevin izleyebileceği bir hızla küçülür. Türev çok az değişirse aralıklar yeterince hızlı küçülemez. Bu kısım Denjoy teoremini ispatlar: çemberin, dönme sayısı irrasyonel olan bir $C^2$ difeomorfizması dönmeye eşleniktir.
 
 ## En yakın dönüşler
 
@@ -19,9 +19,9 @@ $f$, dönme sayısı irrasyonel bir $\rho$ sayısı olan bir çember homeomorfiz
 :::
 
 ::: proof
-Önce $f = R_\rho$ ve $x = 0$ olsun. O zaman $J = J_0$, uç noktaları $0$ ve $-q\rho$ olan, uzunluğu $\| q\rho \|$ olan bir yaydır ve $R_\rho^i(J)$ aynı yayın $i\rho$ kadar kaydırılmış hâlidir. Uzunlukları aynı $\| q\rho \|$ olan iki yay çakışıyorsa karşılıklı uç noktaları arasındaki uzaklık $\| q\rho \|$'dan küçüktür. $0 \le i < k < q$ için $R_\rho^i(J)$ ve $R_\rho^k(J)$ yaylarının uç noktaları $1$ modülünde $(k - i)\rho$ kadar farklıdır ve $0 < k - i < q$ olduğundan $\| (k - i)\rho \| > \| q\rho \|$'dur. Yani yaylar ayrıktır.
+Önce $f = R_\rho$ ve $x = 0$ olsun. O zaman $J = J_0$, uç noktaları $0$ ve $-q\rho$ olan, uzunluğu $\| q\rho \|$ olan bir yaydır ve $R_\rho^i(J)$ aynı yayın $i\rho$ kadar kaydırılmış hâlidir. Uzunlukları aynı $\| q\rho \|$ olan iki yay örtüşüyorsa karşılıklı uç noktaları arasındaki uzaklık $\| q\rho \|$'dan küçüktür. $0 \le i < k < q$ için $R_\rho^i(J)$ ve $R_\rho^k(J)$ yaylarının uç noktaları $1$ modülünde $(k - i)\rho$ kadar farklıdır ve $0 < k - i < q$ olduğundan $\| (k - i)\rho \| > \| q\rho \|$'dur. Yani yaylar ayrıktır.
 
-Genel bir $f$ için $f^i(J)$ yaylarının uç noktaları $x$'in yörüngesinde, $i - q$ ve $i$ yerlerindedir. @prop:rotn-order gereğince $f^n(x)$ noktaları, $-q \le n < q$, çember üzerinde $n\rho$ noktalarıyla aynı döngüsel sırada bulunur. Uç noktaları bir yörüngede olan iki yayın çakışıp çakışmadığı yalnızca dört uç noktanın döngüsel sırasına ve yayların yönlerine bağlıdır. Dolayısıyla $R_\rho^i(J_0)$ yayları ayrık olduğu için $f^i(J)$ yayları da ayrıktır.
+Genel bir $f$ için $f^i(J)$ yaylarının uç noktaları $x$'in yörüngesinde, $i - q$ ve $i$ yerlerindedir. @prop:rotn-order gereğince $f^n(x)$ noktaları, $-q \le n < q$, çember üzerinde $n\rho$ noktalarıyla aynı dairesel sırada bulunur. Uç noktaları bir yörüngede olan iki yayın örtüşüp örtüşmediği yalnızca dört uç noktanın dairesel sırasına ve yayların yönlerine bağlıdır. Dolayısıyla $R_\rho^i(J_0)$ yayları ayrık olduğu için $f^i(J)$ yayları da ayrıktır.
 :::
 
 ## Teorem
@@ -49,9 +49,9 @@ buluruz. Bu, her en yakın dönüş zamanı $q$ için geçerlidir. Bunlardan son
 @def:rotn-wandering-interval tanımından sonraki tartışma gereği, @thm:rotn-poincare teoremindeki $\Omega$ kümesi bütün çemberdir, her yörünge yoğundur ve $f$, o teoremin 2. maddesi gereğince $R_\rho$'ya eşleniktir.
 :::
 
-Denjoy teoremindeki $h$ eşleme dönüşümü bir homeomorfizmadır ama pürüzsüz olması gerekmez. Arnold, $f$ bir dönmeye yakın analitik bir dönüşümse ve $\rho$ bir Diofant koşulunu sağlıyorsa $h$'nin analitik olduğunu gösterdi. Bu koşul, $\rho$'yu paydası küçük kesirlerden uzak tutar. Herman global bir sürüm ispatladı: hemen her $\rho$ için pürüzsüz bir $f$, $R_\rho$'ya pürüzsüz biçimde eşleniktir [@arnold1961; @herman1979]. Başka irrasyonel $\rho$ için eşleme dönüşümü pürüzsüz olmayabilir ve hatta mutlak sürekli bile olmayabilir.
+Denjoy teoremindeki $h$ eşlenikliği bir homeomorfizmadır ama pürüzsüz olmayabilir. Arnold, $f$ bir dönmeye yakın analitik bir dönüşümse ve $\rho$ bir Diofant koşulunu sağlıyorsa $h$'nin analitik olduğunu gösterdi. Bu koşul, $\rho$'yu paydası küçük kesirlerden uzak tutar. Herman global bir sürüm ispatladı: hemen her $\rho$ için pürüzsüz bir $f$, $R_\rho$'ya pürüzsüz biçimde eşleniktir [@arnold1961; @herman1979]. Öbür irrasyonel $\rho$ değerleri için eşleniklik pürüzsüz olmayabilir ve hatta mutlak sürekli bile olmayabilir.
 
-Denjoy teoreminin sonucu, bir noktada difeomorfizma olmayan $f_{\omega, 1}$ gibi Arnold dönüşümlerine de genişler. Yoccoz, kritik noktanın yakınındaki çarpıtmayı daha ince inceleyerek bunların da gezgin aralığı olmadığını ispatladı [@demelo1993]. Böylece $0 \le K \le 1$ için, dönme sayısı irrasyonel olan Arnold ailesinin her üyesi bir dönmeye eşleniktir ve her yörünge yoğundur.
+Denjoy teoreminin sonucu, bir noktada difeomorfizma olmayan $f_{\omega, 1}$ gibi Arnold dönüşümlerine de genişler. Yoccoz, kritik noktanın yakınındaki çarpıtmayı daha ince inceleyerek bunların da gezgin aralığı olmadığını ispatladı [@demelo1993]. Böylece $0 \le K \le 1$ için, Arnold ailesinin, dönme sayısı irrasyonel olan her üyesi bir dönmeye eşleniktir ve her yörünge yoğundur.
 
 ::: check chk:rotn-denjoy
 1. $K = \frac12$ olan $F_{\omega, K}$ Arnold dönüşümü için $\log F'$ fonksiyonunun $V$ değişimini hesaplayın.

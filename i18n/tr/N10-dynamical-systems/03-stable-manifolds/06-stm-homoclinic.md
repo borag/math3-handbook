@@ -20,7 +20,7 @@ Bir homoklinik noktanın yörüngesi zamanın her iki yönünde de $p$'ye yakın
 $\mathbb{R}^n$'nin iki $C^1$ altmanifoldu $M$ ve $N$, teğet uzayları $\mathbb{R}^n$'yi geriyorsa, yani $T_x M + T_x N = \mathbb{R}^n$ ise, $x \in M \cap N$ noktasında transversal olarak kesişir. $W^u(p)$ ve $W^s(p)$, $x$ noktasında transversal olarak kesişiyorsa $x$ homoklinik noktası *transversaldir*. Böyle bir noktaya iki manifoldun **transversal kesişim**i (transverse intersection) denir.
 :::
 
-Düzlemde, iki eğri söz konusu olduğunda, transversallik $x$ noktasındaki teğet doğruların farklı olması, yani eğrilerin bir açıyla kesişmesi demektir. Transversal bir kesişim küçük pertürbasyonlardan etkilenmez: kapalı fonksiyon teoremine göre, $M$ ve $N$'ye $C^1$ anlamında yakın eğriler $x$ yakınında yine kesişir. Bir teğetlik ise yok olabilir.
+Düzlemde, iki eğri söz konusu olduğunda, transversallik $x$ noktasındaki teğet doğruların farklı olması, yani eğrilerin bir açıyla kesişmesi demektir. Transversal bir kesişim küçük pertürbasyonlar altında varlığını korur: kapalı fonksiyon teoremine göre, $M$ ve $N$'ye $C^1$ anlamında yakın eğriler $x$ yakınında yine kesişir. Bir teğetlik ise yok olabilir.
 
 $\theta'' + \sin\theta = 0$ sarkacında, silindirin aynı noktası olan $(-\pi, 0)$ eyerinden $(\pi, 0)$ eyerine giden ayırıcı eğri, akışın bir homoklinik yörüngesidir. Bu yörünge boyunca $W^u$ ve $W^s$ çakışır. Bu yüzden ayırıcı eğrinin noktaları zaman-$2\pi$ dönüşümünün homoklinik noktalarıdır ama transversal değildir. Küçük bir periyodik kuvvet ayırıcı eğriyi ikiye ayırabilir ve o zaman Poincaré dönüşümünün iki manifoldu kesişir.
 
@@ -50,12 +50,12 @@ $$ M(t_0) = \int_{-\infty}^{\infty} f\big( q_0(t) \big) \wedge g\big( q_0(t), t 
 $T$ periyotludur. $M$ basit bir sıfıra sahipse, yani $M(t_0) = 0 \ne M'(t_0)$ ise, her küçük $\varepsilon \ne 0$ için $p_\varepsilon$'un $P_\varepsilon$ altındaki kararlı ve kararsız manifoldları $q_0$ döngüsü yakınında transversal olarak kesişir. $M$'nin sıfırı yoksa manifoldlar döngü yakınında kesişmez.
 :::
 
-Teoremi ispatlamıyoruz. [@guckenheimer1983, Bölüm 4.5] ve Melnikov'un makalesine [@melnikov1963] bakın. Fikir şudur: iki manifold arasındaki uzaklık, $q_0(-t_0)$ yakınında $f^\perp$ normali boyunca ölçülürse $\varepsilon M(t_0) / \lVert f(q_0(0)) \rVert + O(\varepsilon^2)$ olur. $f \wedge g = \nabla H \cdot g$ olduğundan integrand, kuvvetin $H$ enerjisini değiştirme hızıdır ve integral, pertürbe edilmemiş döngü boyunca enerjinin toplam değişimidir. $M$'nin basit bir sıfırı, uzaklığın işaret değiştirdiği bir noktadır ve bu yüzden eğriler kesişir.
+Teoremi ispatlamıyoruz. [@guckenheimer1983, Kısım 4.5] ve Melnikov'un makalesine [@melnikov1963] bakın. Fikir şudur: iki manifold arasındaki uzaklık, $q_0(-t_0)$ yakınında $f^\perp$ normali boyunca ölçülürse $\varepsilon M(t_0) / \lVert f(q_0(0)) \rVert + O(\varepsilon^2)$ olur. $f \wedge g = \nabla H \cdot g$ olduğundan integrand, kuvvetin $H$ enerjisini değiştirme hızıdır ve integral, pertürbe edilmemiş döngü boyunca enerjinin toplam değişimidir. $M$'nin basit bir sıfırı, uzaklığın işaret değiştirdiği bir noktadır ve bu yüzden eğriler kesişir.
 
 ::: example ex:stm-duffing (Zorlanmış Duffing denklemi)
 $x'' = x - x^3 + \varepsilon(\gamma \cos\omega t - \delta x')$ denklemi, $f(x, y) = (y, \, x - x^3)$, $H = \frac12 y^2 - \frac12 x^2 + \frac14 x^4$ ve $g = (0, \gamma\cos\omega t - \delta y)$ ile @eq:stm-forced biçimindedir. Eyer $0$ noktasıdır ve $q_0(t) = (\sqrt2 \operatorname{sech} t, \, -\sqrt2 \operatorname{sech} t \tanh t)$ bir homoklinik yörüngedir. Burada $f \wedge g = y(\gamma\cos\omega t - \delta y)$ olduğundan, $y_0(t) = -\sqrt2 \operatorname{sech} t \tanh t$ için
 $$ M(t_0) = \gamma \int y_0(t) \cos\omega(t + t_0) \, dt - \delta \int y_0(t)^2 \, dt . $$
-İkinci integral $2 \int \operatorname{sech}^2 t \tanh^2 t \, dt = \frac43$ eder. Birincide $y_0$ tek olduğundan kosinüsün yalnızca $-\sin\omega t \sin\omega t_0$ terimi kalır ve rezidülerle $\int \operatorname{sech} t \tanh t \sin\omega t \, dt = \pi\omega \operatorname{sech}(\pi\omega/2)$ bulunur. Böylece
+İkinci integral $2 \int \operatorname{sech}^2 t \tanh^2 t \, dt = \frac43$ eder. Birincide $y_0$ tek fonksiyon olduğundan kosinüsün yalnızca $-\sin\omega t \sin\omega t_0$ terimi kalır ve rezidülerle $\int \operatorname{sech} t \tanh t \sin\omega t \, dt = \pi\omega \operatorname{sech}(\pi\omega/2)$ bulunur. Böylece
 $$ M(t_0) = -\frac43 \delta + \sqrt2 \, \pi \gamma \omega \operatorname{sech}\frac{\pi\omega}{2} \, \sin\omega t_0 . $$ {#eq:stm-duffing-melnikov}
 Bu fonksiyonun basit sıfırları ancak ve ancak şu koşul sağlanırsa vardır:
 $$ \frac{\gamma}{\delta} > \frac{4 \cosh(\pi\omega/2)}{3\sqrt2 \, \pi\omega} , $$ {#eq:stm-duffing-threshold}

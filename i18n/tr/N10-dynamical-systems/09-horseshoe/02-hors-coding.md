@@ -17,7 +17,7 @@ $p \in \Lambda$ noktasının *kodu*, her $k \in \mathbb{Z}$ için $f^k(p) \in V_
 Kod iyi tanımlıdır, çünkü $f$ dönüşümü $\Lambda$ üzerinde birebirdir, $\Lambda$ kümesinin her noktası $V_0 \cup V_1$ içindedir ve $V_0$ ile $V_1$ ayrıktır. Kodun iki yarısı iki koordinattan gelir. $t \in C$ için $t \le \frac13$ iken $\tau(t) = 0$, $t \ge \frac23$ iken $\tau(t) = 1$ deyin ve $\tau(t)\,\tau(T(t))\,\tau(T^2(t)) \ldots$ dizisine $t$'nin $T$-güzergâhı deyin.
 
 ::: lemma lem:hors-tent-itinerary (Çadır dönüşümünün güzergâhları)
-$w_0 \ldots w_{n-1}$ sıfır ve birlerden oluşan her kelime için, $T$-güzergâhı $w_0 \ldots w_{n-1}$ ile başlayan $t \in C$ noktaları $C \cap I$ kümesini oluşturur. Burada $I$, $C_n$ kümesinin $2^n$ aralığından biridir. Farklı kelimeler farklı aralıklar verir. $t \in C$ noktasını $T$-güzergâhına gönderen dönüşüm, $C$ kümesinden $\Sigma_2$ üzerine bir homeomorfizmadır.
+Sıfır ve birlerden oluşan her $w_0 \ldots w_{n-1}$ kelimesi için, $T$-güzergâhı $w_0 \ldots w_{n-1}$ ile başlayan $t \in C$ noktaları $C \cap I$ kümesini oluşturur. Burada $I$, $C_n$ kümesinin $2^n$ aralığından biridir. Farklı kelimeler farklı aralıklar verir. $t \in C$ noktasını $T$-güzergâhına gönderen dönüşüm, $C$ kümesinden $\Sigma_2$ üzerine bir homeomorfizmadır.
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ Demek ki güzergâh dönüşümü birebirdir: aynı güzergâha sahip iki nokta 
 
 Güzergâh, üçlü tabandaki basamak dizisi değildir. $[\frac23, 1]$ üzerindeki kol sırayı tersine çevirir, bu yüzden $C_2$ kümesinin aralıkları soldan sağa $00$, $01$, $11$ ve $10$ kelimelerini taşır.
 
-$p = (x, y) \in \Lambda$ için $f^k(p)$ noktasının birinci koordinatı $k \ge 0$ iken $T^k(x)$ olur, yani $s_0 s_1 s_2 \ldots$ dizisi $x$'in $T$-güzergâhıdır. Geçmiş de aynı biçimde işler. $p$ noktası $f(V_{s_{-1}}) \cap S = H_{s_{-1}}$ kümesindedir ve @eq:hors-inverse gereğince $f^{-1}(p)$ noktasının ikinci koordinatı $T(y)$ olur. Dolayısıyla $s_{-1} s_{-2} s_{-3} \ldots$ dizisi, $s_{-1}$'den geriye doğru okunan $y$'nin $T$-güzergâhıdır. @fig:hors-nested sonucu gösteriyor: $s_{-n}, \ldots, s_{n-1}$ sembollerini sabitlemek, $\Lambda$ kümesinin kenarı $3^{-n}$ olan tek bir karedeki noktalarını seçer.
+$p = (x, y) \in \Lambda$ için $f^k(p)$ noktasının birinci koordinatı $k \ge 0$ iken $T^k(x)$ olur, yani $s_0 s_1 s_2 \ldots$ dizisi $x$'in $T$-güzergâhıdır. Geçmiş de aynı biçimde işler. $p$ noktası $f(V_{s_{-1}}) \cap S = H_{s_{-1}}$ kümesindedir ve @eq:hors-inverse gereğince $f^{-1}(p)$ noktasının ikinci koordinatı $T(y)$ olur. Dolayısıyla $s_{-1} s_{-2} s_{-3} \ldots$ dizisi, $s_{-1}$'den geriye doğru okunduğunda, $y$'nin $T$-güzergâhıdır. @fig:hors-nested sonucu gösteriyor: $s_{-n}, \ldots, s_{n-1}$ sembollerini sabitlemek, $\Lambda$ kümesinin kenarı $3^{-n}$ olan tek bir karedeki noktalarını seçer.
 
 ::: figure fig:hors-nested {fig=n10-hors-nested panels=2 width=1.0}
 $\Lambda$ kümesinin kareleri ve kodları. (a) $s_{-1} = j$ ve $s_0 = i$ olmak üzere $s_{-1} s_0$ ile etiketlenmiş dört $V_i \cap H_j$ karesi. (b) Sonraki aşamanın on altı karesi. Sütunlar soldan sağa $s_0 s_1$ değerlerini taşır: $00$, $01$, $11$ ve $10$. Satırlar alttan üste $s_{-2} s_{-1}$ değerlerini taşır: $00$, $10$, $11$ ve $01$.

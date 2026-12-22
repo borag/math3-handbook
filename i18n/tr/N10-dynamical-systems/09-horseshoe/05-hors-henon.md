@@ -26,10 +26,10 @@ $$ u_{k+1} = a - u_k^2 + b u_{k-1} \qquad (k \in \mathbb{Z}) . $$ {#eq:hors-heno
 
 $\beta = 1 + \lvert b \rvert$ olsun. $R > 0$, $R^2 = a + \beta R$ denkleminin çözümü olsun, yani $R = (\beta + \sqrt{\beta^2 + 4a})/2$. Ayrıca $Q = [-R, R]^2$ olsun. Bir yörüngenin tamamı $Q$ içinde kalıyorsa @eq:hors-henon-recurrence gereğince
 $$ u_k^2 = a - u_{k+1} + b u_{k-1} \ge a - \beta R = m^2 , \qquad m = \sqrt{a - \beta R} , $$ {#eq:hors-floor}
-olur (bu, $a > \beta R$ olduğunda geçerlidir). Böylece $Q$ içindeki hiçbir yörünge $u = 0$ doğrusuna yaklaşmaz ve $u_k$'nin işareti bir koddur. @fig:hors-henon-square, $a = 5$ ve $b = 0.3$ için bunun arkasındaki resmi gösterir; burada $R = 2.97863$ ve $m = 1.06197$'dir. Orada $F(Q)$, $Q$'yu iki yatay şeritte kesen bükülmüş bir banttır ve $F^{-1}(Q)$ onu iki dikey şeritte keser, tıpkı @fig:hors-opening içindeki gibi.
+olur (bu, $a > \beta R$ olduğunda geçerlidir). Böylece $Q$ içindeki hiçbir yörünge $u = 0$ doğrusuna yaklaşmaz ve $u_k$'nin işareti bir koddur. @fig:hors-henon-square, $a = 5$ ve $b = 0.3$ için bunun arkasındaki resmi gösterir; burada $R = 2.97863$ ve $m = 1.06197$'dir. Orada $F(Q)$, $Q$'yu iki yatay şeritte kesen bükülmüş bir banttır ve $F^{-1}(Q)$ onu iki düşey şeritte keser, tıpkı @fig:hors-opening içindeki gibi.
 
 ::: figure fig:hors-henon-square {fig=n10-hors-henon-square panels=2 width=1.0}
-@eq:hors-henon-f ile verilen $F$ dönüşümü, $a = 5$ ve $b = 0.3$ için, $R = 2.97863$ olan $Q = [-R, R]^2$ karesi üzerinde. (a) Kesikli çizgiyle $Q$ ve görüntüsü $F(Q)$, yani bir parabol gibi bükülmüş bir bant. (b) $F(Q) \cap Q$ yatay şeritleri, $F^{-1}(Q) \cap Q$ dikey şeritleri ve $F^8(z) = z$ olan $256$ tane $z$ noktası; bu noktalar dört kesişimde yer alır.
+@eq:hors-henon-f ile verilen $F$ dönüşümü, $a = 5$ ve $b = 0.3$ için, $R = 2.97863$ olan $Q = [-R, R]^2$ karesi üzerinde. (a) Kesikli çizgiyle $Q$ ve görüntüsü $F(Q)$, yani bir parabol gibi bükülmüş bir bant. (b) $F(Q) \cap Q$ yatay şeritleri, $F^{-1}(Q) \cap Q$ düşey şeritleri ve $F^8(z) = z$ olan $256$ tane $z$ noktası; bu noktalar dört kesişimde yer alır.
 :::
 
 ::: theorem thm:hors-henon (Hénon dönüşümünde bir at nalı)
@@ -166,7 +166,7 @@ Kökün içindeki sayı $[m'^2, R'^2]$ aralığındadır ve $\varphi$'nin türev
 
 ## $a = 1.4$ için çekici
 
-Hénon, $b = 0.3$ için $4.0020$ olan @eq:hors-threshold eşiğinin çok altında kalan $a = 1.4$ ve $b = 0.3$ değerlerini seçti [@henon1976]. Lorenz sisteminin (@eq:dep-lorenz) Poincaré dönüşümü için basit bir model istiyordu. @fig:hors-henon-attractor onun bulduğunu gösterir. $H$'nin kendi içine gönderdiği bir dörtgen $Q$ verdi; böylece $H^n(Q)$ iç içe geçmiş kompakt kümelerin bir dizisidir. $H$ alanları $0.3$ ile çarptığından $A = \bigcap_n H^n(Q)$ kümesinin alanı $0$'dır ve $Q$'da başlayan her yörünge $A$'ya yaklaşır. Büyütüldüğünde $A$, eğrilerden oluşan bir Cantor kümesine benzer; bu, at nalında görülen katlanmanın izidir.
+Hénon, $b = 0.3$ için $4.0020$ olan @eq:hors-threshold eşiğinin çok altında kalan $a = 1.4$ ve $b = 0.3$ değerlerini seçti [@henon1976]. Lorenz sisteminin (@eq:dep-lorenz) Poincaré dönüşümü için basit bir model istiyordu. @fig:hors-henon-attractor onun bulduğunu gösterir. $H$'nin kendi içine gönderdiği bir $Q$ dörtgeni verdi; böylece $H^n(Q)$ iç içe geçmiş kompakt kümelerin bir dizisidir. $H$ alanları $0.3$ ile çarptığından $A = \bigcap_n H^n(Q)$ kümesinin alanı $0$'dır ve $Q$'da başlayan her yörünge $A$'ya yaklaşır. Büyütüldüğünde $A$, eğrilerden oluşan bir Cantor kümesine benzer; bu, at nalında görülen katlanmanın izidir.
 
 ::: figure fig:hors-henon-attractor {fig=n10-hors-henon-attractor panels=2 width=1.0}
 $a = 1.4$ ve $b = 0.3$ için Hénon dönüşümü. (a) Kesikli çizgiyle Hénon'un $Q$ dörtgeni, gölgeli olarak $H(Q)$ görüntüsü ve bir yörüngenin $300000$ noktasından çizilmiş çekici; yörüngenin daha sık uğradığı yerler daha koyudur. (b) Dört milyon noktadan büyütülmüş $[0.60, 0.66] \times [0.17, 0.195]$ kutusu: eğriler birli, ikili ve üçlü gruplar hâlinde gelir ve @ex:hgr-henon içindeki $p = (0.6314, 0.1894)$ eyer sabit noktası bunlardan birinin üzerindedir.

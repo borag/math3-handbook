@@ -10,9 +10,9 @@ Akışlar için sorular dönüşümlerdekiyle aynıdır, ama “aynı dinamik”
 
 ## Akışların denkliği
 
-Akışların, @def:lzn-conjugate tanımındaki gibi ama bütün bölge üzerinde tanımlı bir eşlenikliği zamanı korur. $t$ anında $x$ noktasından geçen çözümü, $t$ anında $h(x)$ noktasından geçen çözüme götürür. Bu yüzden periyodik yörüngelerin periyotlarını korur. Bir vektör alanındaki küçük bir değişiklik bu periyotları değiştirir, dolayısıyla periyodik yörüngesi olan hiçbir akış, eşleniklik farkıyla kararlı olamaz. Doğru kavram zamanı unutur ve yörüngeleri yönleriyle birlikte korur. Birinci akışın her yörüngesini ikinci akışın bir yörüngesine, zamanın yönünü koruyarak götüren bir $h$ homeomorfizması varsa iki akışa *topolojik denk* denir.
+Akışların, @def:lzn-conjugate tanımındaki gibi ama bütün bölge üzerinde tanımlı bir eşlenikliği zamanı korur. $t$ anında $x$ noktasından geçen çözümü, $t$ anında $h(x)$ noktasından geçen çözüme götürür. Bu yüzden periyodik yörüngelerin periyotlarını korur. Bir vektör alanındaki küçük bir değişiklik bu periyotları değiştirir, dolayısıyla periyodik yörüngesi olan hiçbir akış, eşleniklik farkıyla kararlı olamaz. Doğru kavram zamanı unutur ve yörüngeleri yönleriyle birlikte korur. Birinci akışın her yörüngesini ikinci akışın bir yörüngesi üzerine, zamanın yönünü koruyarak götüren bir $h$ homeomorfizması varsa iki akışa *topolojik denk* denir.
 
-Bir denklik denge noktalarını denge noktalarına götürür, çünkü bunlar tek noktadan oluşan yörüngelerdir; periyodik yörüngeleri de periyodik yörüngelere götürür, çünkü bunlar kapalı eğri olan yörüngelerdir. @def:pbt-omega-limit tanımındaki limit kümelerini de korur: $h(\omega(x)) = \omega(h(x))$ ve $h(\alpha(x)) = \alpha(h(x))$ olur, çünkü $h$, bir yörüngenin ileri yarısını görüntü yörüngenin ileri yarısına götürür. $X$ ve $Y$ vektör alanları için $d_1(X, Y)$, @def:sst-c1-distance içindeki gibi, değerleri arasındaki ve türevleri arasındaki en büyük uzaklıktır. Kapalı bir yüzeyde bu uzaklık, yüzeyi örten sonlu sayıda haritada ölçülür. $X$, düzlemin kompakt bir bölgesinde ya da kapalı bir yüzeyde bir vektör alanı olsun. $d_1(X, Y) < \varepsilon$ koşulunu sağlayan her $C^1$ alan $Y$ için $Y$'nin akışı $X$'in akışına topolojik denk olacak biçimde bir $\varepsilon > 0$ varsa $X$ yapısal kararlıdır.
+Bir denklik denge noktalarını denge noktalarına götürür, çünkü bunlar tek noktadan oluşan yörüngelerdir; periyodik yörüngeleri de periyodik yörüngelere götürür, çünkü bunlar kapalı eğri olan yörüngelerdir. @def:pbt-omega-limit tanımındaki limit kümelerini de korur: $h(\omega(x)) = \omega(h(x))$ ve $h(\alpha(x)) = \alpha(h(x))$ olur, çünkü $h$, bir yörüngenin ileri yarısını görüntü yörüngenin ileri yarısı üzerine götürür. $X$ ve $Y$ vektör alanları için $d_1(X, Y)$, @def:sst-c1-distance içindeki gibi, değerleri arasındaki ve türevleri arasındaki en büyük uzaklıktır. Kapalı bir yüzeyde bu uzaklık, yüzeyi örten sonlu sayıda haritada ölçülür. $X$, düzlemin kompakt bir bölgesinde ya da kapalı bir yüzeyde bir vektör alanı olsun. $d_1(X, Y) < \varepsilon$ koşulunu sağlayan her $C^1$ alan $Y$ için $Y$'nin akışı $X$'in akışına topolojik denk olacak biçimde bir $\varepsilon > 0$ varsa $X$ yapısal kararlıdır.
 
 ## Eyer bağlantıları
 
@@ -45,11 +45,11 @@ $x = 0$ doğrusu üzerinde iki dal arasındaki açıklık $\pi\varepsilon$'dur; 
 ::: proposition prop:sst-center (Bir merkez kararlı değildir)
 $\varepsilon \in \mathbb{R}$ için şu sistem verilsin:
 $$ x' = -y + \varepsilon x , \qquad y' = x + \varepsilon y . $$ {#eq:sst-center-family}
-$\varepsilon = 0$ için $0$ dışındaki her yörünge bir çemberdir. $\varepsilon \ne 0$ için $0$ denge noktası dışında hiçbir yörünge kapalı değildir. Yarıçapı $R$ olan daire üzerinde, $\varepsilon$ ve $0$ için alanlar arasındaki $C^1$ uzaklığı $|\varepsilon|(R + 1)$'dir ve iki akış topolojik denk değildir.
+$\varepsilon = 0$ için $0$ dışındaki her yörünge bir çemberdir. $\varepsilon \ne 0$ için $0$ denge noktası dışında hiçbir yörünge kapalı değildir. Yarıçapı $R$ olan disk üzerinde, $\varepsilon$ ve $0$ için alanlar arasındaki $C^1$ uzaklığı $|\varepsilon|(R + 1)$'dir ve iki akış topolojik denk değildir.
 :::
 
 ::: proof
-Kutupsal koordinatlarda sistem $r' = \varepsilon r$, $\theta' = 1$ olur, buradan $r(t) = r_0 e^{\varepsilon t}$ bulunur. $\varepsilon = 0$ için yarıçap sabittir ve her yörünge bir çemberdir. $\varepsilon \ne 0$ için yarıçap, $0$ dışındaki her yörünge boyunca kesin monotondur, bu yüzden böyle bir yörünge başlangıç noktasına dönmez. Alanların farkı $\varepsilon(x, y)$'dir; bunun daire üzerindeki normu en çok $|\varepsilon| R$, türevi ise normu $|\varepsilon|$ olan $\varepsilon I$'dir. Bir denklik kapalı yörüngeleri kapalı yörüngelere götürür, bu yüzden akışlar denk değildir.
+Kutupsal koordinatlarda sistem $r' = \varepsilon r$, $\theta' = 1$ olur, buradan $r(t) = r_0 e^{\varepsilon t}$ bulunur. $\varepsilon = 0$ için yarıçap sabittir ve her yörünge bir çemberdir. $\varepsilon \ne 0$ için yarıçap, $0$ dışındaki her yörünge boyunca kesin monotondur, bu yüzden böyle bir yörünge başlangıç noktasına dönmez. Alanların farkı $\varepsilon(x, y)$'dir; bunun disk üzerindeki normu en çok $|\varepsilon| R$, türevi ise normu $|\varepsilon|$ olan $\varepsilon I$'dir. Bir denklik kapalı yörüngeleri kapalı yörüngelere götürür, bu yüzden akışlar denk değildir.
 :::
 
 @fig:sst-center içindeki resim üç portreyi gösterir.
@@ -65,7 +65,7 @@ Aynı şey doğrusal olmayan merkezlerde de olur: avlar arasına rekabet eklemek
 Düzlemsel bir akışın bir $\Gamma$ periyodik yörüngesinin çarpanı, yani Poincaré dönüşümünün bir transversal kesit üzerinde $\Gamma$'nın noktasındaki türevi $1$ değilse $\Gamma$ hiperboliktir (@prop:hgr-cycle-multipliers). Bir $x$ noktasının her $U$ komşuluğu ve her $T > 0$ için $\varphi_t(U) \cap U \ne \emptyset$ koşulunu sağlayan bir $t > T$ varsa $x$ noktasına *gezgin olmayan* nokta denir. Denge noktaları ve periyodik yörüngelerin noktaları gezgin olmayan noktalardır.
 
 ::: theorem thm:sst-peixoto (Yüzeylerde yapısal kararlı akışlar)
-$X$, kapalı yönlendirilebilir bir yüzey üzerinde ya da düzlemdeki kapalı bir daire üzerinde tanımlı bir $C^1$ vektör alanı olsun; ikinci durumda $X$ sınır çemberi üzerinde içeri doğru baksın. O zaman $X$ ancak ve ancak şu koşullar sağlanıyorsa yapısal kararlıdır:
+$X$, kapalı yönlendirilebilir bir yüzey üzerinde ya da düzlemdeki kapalı bir disk üzerinde tanımlı bir $C^1$ vektör alanı olsun; ikinci durumda $X$ sınır çemberi üzerinde içeri doğru baksın. O zaman $X$ ancak ve ancak şu koşullar sağlanıyorsa yapısal kararlıdır:
 
 1. denge noktaları hiperbolik ve periyodik yörüngeleri hiperboliktir;
 2. eyer bağlantısı yoktur;
@@ -74,7 +74,7 @@ $X$, kapalı yönlendirilebilir bir yüzey üzerinde ya da düzlemdeki kapalı b
 Yapısal kararlı alanlar, $C^1$ uzaklığında açık ve yoğun bir küme oluşturur.
 :::
 
-Daire için Andronov ve Pontryagin'e [@andronov1937], yüzeyler için Peixoto'ya [@peixoto1962] ait olan teorem burada ispatsız verilmiştir. Daire üzerinde, sonlu sayıda denge noktası olan bir alan için her limit kümesi bir denge noktası, bir periyodik yörünge ya da yörüngelerle birleştirilmiş denge noktalarıdır (@cor:pbt-general) ve 3. koşul 1. ve 2. koşullardan çıkar. Simit üzerinde çıkmaz: irrasyonel eğimli bir akışın denge noktası, periyodik yörüngesi ve eyer bağlantısı yoktur, ama her nokta gezgin olmayan bir noktadır ve her yörünge yoğundur.
+Disk için Andronov ve Pontryagin'e [@andronov1937], yüzeyler için Peixoto'ya [@peixoto1962] ait olan teorem burada ispatsız verilmiştir. Disk üzerinde, sonlu sayıda denge noktası olan bir alan için her limit kümesi bir denge noktası, bir periyodik yörünge ya da yörüngelerle birleştirilmiş denge noktalarıdır (@cor:pbt-general) ve 3. koşul 1. ve 2. koşullardan çıkar. Simit üzerinde çıkmaz: irrasyonel eğimli bir akışın denge noktası, periyodik yörüngesi ve eyer bağlantısı yoktur, ama her nokta gezgin olmayan bir noktadır ve her yörünge yoğundur.
 
 “Eğer” kısmının ispatı denkliği parça parça kurar: denge noktaları yakınında Hartman-Grobman teoremiyle, periyodik yörüngeler yakınında Poincaré dönüşümleriyle, aralarda ise yörüngeler boyunca. Yoğunluğun ispatı, @prop:sst-saddle-connection önermesindeki gibi, alanın küçük döndürmeleriyle eyer bağlantılarını ortadan kaldırır.
 

@@ -62,7 +62,7 @@ yani grafik $(0, p)$ üzerinde köşegenin üstünde, $p$'nin sağında ise alt�
 @fig:logi-cobwebs dört $\mu$ değeri için örümcek ağlarını gösteriyor. $\mu = 2.5$ iken yörünge, teoremin söylediği gibi $p_\mu = 0.6$ noktasına spiral çizerek yaklaşır. $\mu = 3.2$ ve $3.5$ iken sabit nokta iter ve yörünge $2$ ya da $4$ periyotlu bir çevrime yerleşir. $\mu = 3.9$ iken hiçbir şeye yerleşmez.
 
 ::: figure fig:logi-cobwebs {fig=n10-logi-cobwebs panels=4 width=1.0}
-$f_\mu$ dönüşümünün $x_0 = 0.2$ noktasından örümcek ağları ve köşegen (kesikli çizgi). İlk $30$ adım ince ve gridir, yörüngenin yerleştiği çevrim vurgu renginde çizilmiştir. (a) $\mu = 2.5$: sabit nokta $0.6$. (b) $\mu = 3.2$: $2$ periyotlu bir çevrim. (c) $\mu = 3.5$: $4$ periyotlu bir çevrim. (d) $\mu = 3.9$: hiçbir çevrim görünmez ve ilk $40$ adım çizilmiştir.
+$f_\mu$ dönüşümünün $x_0 = 0.2$ noktasından örümcek ağları ve köşegen (kesikli çizgi). İlk $30$ adım ince ve gridir, yörüngenin yerleştiği çevrim vurgulu çizilmiştir. (a) $\mu = 2.5$: sabit nokta $0.6$. (b) $\mu = 3.2$: $2$ periyotlu bir çevrim. (c) $\mu = 3.5$: $4$ periyotlu bir çevrim. (d) $\mu = 3.9$: hiçbir çevrim görünmez ve ilk $40$ adım çizilmiştir.
 :::
 
 $\mu = 3$ iken $p_\mu$'nün çarpanı $-1$'dir ve @thm:orb-attracting uygulanmaz, ama teorem yine de yakınsamayı verir. Yakınsama yavaştır: $p_\mu$'ye olan uzaklık yaklaşık $1/\sqrt{n}$ gibi azalır, tıpkı @ex:orb-neutral örneğindeki nötr sabit noktada olduğu gibi.

@@ -10,14 +10,14 @@ Bu kısım, @fig:hors-opening içindeki at nalını bir formül olarak yazar ve 
 
 ## Uzat, katla ve geri yatır
 
-@fig:hors-construction dönüşümü üç adımda kurar. Kare yatayda $3$ kat uzatılır ve dikeyde $3$ kat daraltılır. Sonra uzun dikdörtgen ortasından bükülür ve iki ucu karenin üzerine geri yatırılır, sağ uç baş aşağı olacak biçimde.
+@fig:hors-construction dönüşümü üç adımda kurar. Kare yatayda $3$ katına uzatılır ve düşeyde üçte birine daraltılır. Sonra uzun dikdörtgen ortasından bükülür ve iki ucu karenin üzerine geri yatırılır, sağ uç baş aşağı olacak biçimde.
 
 ::: figure fig:hors-construction {fig=n10-hors-construction panels=3 width=1.0}
-Üç adımda at nalı. (a) $V_0$, $M$ ve $V_1$ şeritleriyle $S$ karesi. (b) Yatayda $3$ kat uzatılmış ve dikeyde $3$ kat daraltılmış hâli, yani $[0, 3] \times [0, \frac13]$ dikdörtgeni. (c) Bükülmüş ve $S$ üzerine geri yatırılmış hâli: $V_0$, $H_0$ üzerine; $M$, büküm üzerine; $V_1$ ise baş aşağı olarak $H_1$ üzerine gider. $S$ karesinin $a = (0, 0)$ ve $b = (1, 0)$ köşeleri adımlar boyunca izlenir; $f(a) = a$ ve $f(b) = (0, 1)$.
+Üç adımda at nalı. (a) $V_0$, $M$ ve $V_1$ şeritleriyle $S$ karesi. (b) Yatayda $3$ katına uzatılmış ve düşeyde üçte birine daraltılmış hâli, yani $[0, 3] \times [0, \frac13]$ dikdörtgeni. (c) Bükülmüş ve $S$ üzerine geri yatırılmış hâli: $V_0$, $H_0$ üzerine; $M$, büküm üzerine; $V_1$ ise baş aşağı olarak $H_1$ üzerine gider. $S$ karesinin $a = (0, 0)$ ve $b = (1, 0)$ köşeleri adımlar boyunca izlenir; $f(a) = a$ ve $f(b) = (0, 1)$.
 :::
 
 ::: definition def:hors-horseshoe (At nalı dönüşümü)
-$S = [0, 1]^2$ olsun ve onu $V_0 = [0, \frac13] \times [0, 1]$, $M = (\frac13, \frac23) \times [0, 1]$ ve $V_1 = [\frac23, 1] \times [0, 1]$ dikey şeritlerine ayıralım. Şu $f \colon S \to \mathbb{R}^2$ dönüşümüne **at nalı dönüşümü** (horseshoe map) denir:
+$S = [0, 1]^2$ olsun ve onu $V_0 = [0, \frac13] \times [0, 1]$, $M = (\frac13, \frac23) \times [0, 1]$ ve $V_1 = [\frac23, 1] \times [0, 1]$ düşey şeritlerine ayıralım. Şu $f \colon S \to \mathbb{R}^2$ dönüşümüne **at nalı dönüşümü** (horseshoe map) denir:
 $$ f(x, y) = \begin{cases} \big( 3x, \ \frac13 y \big) & \text{şu küme üzerinde: } V_0 , \\ \big( 1 + r \cos\theta, \ \frac12 + r \sin\theta \big) , \quad \theta = 3\pi (x - \frac12) , \ r = \frac12 - \frac13 y , & \text{şu küme üzerinde: } M , \\ \big( 3 - 3x, \ 1 - \frac13 y \big) & \text{şu küme üzerinde: } V_1 . \end{cases} $$ {#eq:hors-map}
 Bu dönüşümün değişmez kümesi $\Lambda$, şu özelliğe sahip $p \in S$ noktalarının kümesidir: $S$'nin noktalarından oluşan, $p_0 = p$ olan ve her $k$ için $f(p_k) = p_{k+1}$ sağlayan bir $(p_k)_{k \in \mathbb{Z}}$ dizisi vardır.
 :::

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemsel bir dönüşümün sabit noktasının hiperbolikliği yitirmesinin üçüncü yolu, birim çemberi geçen $\lambda, \bar\lambda$ karmaşık çarpanı çiftidir. Bu, Hopf çatallanmasının dönüşümler için karşılığıdır, ancak bir farkla. Doğan şey değişmez bir kapalı eğridir ve dönüşümün bu eğri üzerindeki hâli, yörüngeleri periyodik ya da yoğun olabilen bir çember homeomorfizmasıdır. Dolayısıyla çatallanmadan sonraki dinamiği Bölüm 6'daki dönme sayısı belirler.
+Düzlemsel bir dönüşümün sabit noktasının hiperbolikliği yitirmesinin üçüncü yolu, birim çemberi geçen $\lambda, \bar\lambda$ karmaşık çarpan çiftidir. Bu, Hopf çatallanmasının dönüşümler için karşılığıdır, ancak bir farkla. Doğan şey değişmez bir kapalı eğridir ve dönüşümün bu eğri üzerindeki hâli, yörüngeleri periyodik ya da yoğun olabilen bir çember homeomorfizmasıdır. Dolayısıyla çatallanmadan sonraki dinamiği Bölüm 6'daki dönme sayısı belirler.
 
 ::: definition def:bif-neimark-sacker (Neimark-Sacker çatallanması)
 $f(x, \mu)$, $\mathbb{R}^2$'nin dönüşümlerinden oluşan bir aile olsun ve $p(\mu)$ sabit noktasının çarpanları $0 < \theta(\mu) < \pi$ için $\rho(\mu) e^{\pm i\theta(\mu)}$ olsun. $\rho(\mu_0) = 1$ ise ve şu koşul sağlanıyorsa aile $\mu_0$'da bir **Neimark-Sacker çatallanması** (Neimark-Sacker bifurcation) gösterir. $\mu_0$'ın bir yanında $p(\mu)$ çevresinde değişmez bir kapalı eğri vardır ve $\mu \to \mu_0$ iken bu eğri $p(\mu_0)$'a büzülür. Öbür yanda $p(\mu_0)$ yakınında böyle bir eğri yoktur.
@@ -41,7 +41,7 @@ Karakteristik polinomu $\lambda^2 - \lambda + (\mu - 1)$ biçimindedir. $\mu > \
 :::
 
 ::: figure fig:bif-neimark-sacker {fig=n10-bif-neimark-sacker panels=3 width=1.0}
-$(x, y) \mapsto (y, \mu y(1 - x))$ gecikmeli lojistik dönüşümü. (a) $\mu = 1.95$ için $(p, p)$ sabit noktasının (artı işareti) yakınındaki bir noktanın yörüngesi onun çevresinde döner ve ona yaklaşır. (b) $\mu = 2.1$ için $(p, p)$ yakınındaki bir noktanın ve daha uzaktaki bir noktanın (gri) yörüngeleri değişmez eğriye (vurgu rengi) içeriden ve dışarıdan yaklaşır. (c) Eğri üzerindeki hareketin dönme sayısı, $\mu$'ye göre, saat yönünde adım başına dönüş olarak: $\frac16$'dan azalır ve $2.19$ çevresindeki bir $\mu$ aralığında $\frac17$'de kalır.
+$(x, y) \mapsto (y, \mu y(1 - x))$ gecikmeli lojistik dönüşümü. (a) $\mu = 1.95$ için $(p, p)$ sabit noktasının (artı işareti) yakınındaki bir noktanın yörüngesi onun çevresinde döner ve ona yaklaşır. (b) $\mu = 2.1$ için $(p, p)$ yakınındaki bir noktanın ve daha uzaktaki bir noktanın (gri) yörüngeleri değişmez eğriye (vurgulu) içeriden ve dışarıdan yaklaşır. (c) Eğri üzerindeki hareketin dönme sayısı, $\mu$'ye göre, saat yönünde adım başına dönüş olarak: $\frac16$'dan azalır ve $2.19$ çevresindeki bir $\mu$ aralığında $\frac17$'de kalır.
 :::
 
 ::: check chk:bif-neimark-sacker

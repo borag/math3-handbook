@@ -11,9 +11,9 @@ $N$ sembollü tam kaydırmada $n$ uzunluğunda $N^n$ kelime vardır. Sonlu tipte
 ## Büyüme hızı
 
 ::: theorem thm:symb-growth (Kelimelerin büyümesi)
-$A$, $0$ ve $1$'lerden oluşan indirgenemez bir matris olsun ve $\lambda$ onun Perron kökü, yani @thm:man-perron-frobenius içindeki $r$ özdeğeri olsun. $\Sigma_A$ içinde $n$ uzunluğunda izin verilen kelimelerin sayısı $W_n$ olmak üzere, her $n \ge 1$ için
+$A$, $0$ ve $1$'lerden oluşan indirgenemez bir matris olsun ve $\lambda$ onun Perron kökü, yani @thm:man-perron-frobenius içindeki $r$ özdeğeri olsun. $\Sigma_A$ içinde $n$ uzunluğunda izin verilen kelimelerin sayısı $W_n$ olmak üzere, öyle $0 < c \le C$ sabitleri vardır ki her $n \ge 1$ için
 $$ c\, \lambda^n \le W_n \le C\, \lambda^n $$ {#eq:symb-growth}
-olacak şekilde $0 < c \le C$ sabitleri vardır. Özel olarak $\frac1n \log W_n \to \log \lambda$ olur. $A$ ilkel ise ayrıca $\operatorname{tr} A^n / \lambda^n \to 1$ olur.
+olur. Özel olarak $\frac1n \log W_n \to \log \lambda$ olur. $A$ ilkel ise ayrıca $\operatorname{tr} A^n / \lambda^n \to 1$ olur.
 :::
 
 ::: proof
@@ -37,10 +37,10 @@ Büyüme hızı eşleniklik altında değişmez. $h$, $\Sigma_A$ kaydırmasında
 Kaydırma $\Sigma_A$ içindeki noktaları ne kadar iyi karıştırır? Bir $X$ metrik uzayının sürekli bir $f$ dönüşümü için bunu iki özellik ölçer.
 
 ::: definition def:symb-transitive (Geçişli ve karıştırıcı dönüşümler)
-$X$ içindeki boş olmayan her iki $U$ ve $V$ açık kümesi için $f^n(U) \cap V \ne \emptyset$ olacak şekilde bir $n \ge 1$ varsa $f$ dönüşümüne **topolojik geçişli** (topologically transitive) denir. Boş olmayan her iki $U$ ve $V$ açık kümesi için, her $n \ge n_0$ için $f^n(U) \cap V \ne \emptyset$ olacak şekilde bir $n_0$ varsa $f$ dönüşümüne **topolojik karıştırıcı** (topologically mixing) denir.
+$X$ içindeki boş olmayan herhangi iki $U$ ve $V$ açık kümesi için $f^n(U) \cap V \ne \emptyset$ olacak şekilde bir $n \ge 1$ varsa $f$ dönüşümüne **topolojik geçişli** (topologically transitive) denir. Boş olmayan herhangi iki $U$ ve $V$ açık kümesi için, her $n \ge n_0$ için $f^n(U) \cap V \ne \emptyset$ olacak şekilde bir $n_0$ varsa $f$ dönüşümüne **topolojik karıştırıcı** (topologically mixing) denir.
 :::
 
-Karıştırıcı bir dönüşüm geçişlidir. Yalıtılmış noktası olmayan bir uzayda yoğun yörüngesi olan bir dönüşüm geçişlidir. Yoğun bir yörünge her açık $V$ kümesini sonsuz kez ziyaret eder, çünkü $V$ kümesinden yörüngenin ilk $k$ noktasını çıkarınca küme hâlâ açık ve boş değildir. Yani $x$ noktasının yörüngesi $U$ kümesine $k$ anında giriyorsa, $V$ kümesine daha sonraki bir $m > k$ anında girer ve $f^{m-k}(U) \cap V$ kümesi $f^m(x)$ noktasını içerir. Böylece tam kaydırma @prop:symb-dense-orbit gereğince geçişlidir. Aynı zamanda karıştırıcıdır: $U \supseteq [u]$ ve $V \supseteq [v]$ ise $u\, w\, v\, 000\ldots$ dizisi $U$ içindedir ve her $w$ kelimesi için $\sigma^{|u| + |w|}$ ile $V$ içine gider, dolayısıyla her $n \ge |u|$ işe yarar.
+Karıştırıcı bir dönüşüm geçişlidir. Yalıtılmış noktası olmayan bir uzayda yoğun yörüngesi olan bir dönüşüm geçişlidir. Böyle bir uzayda yoğun bir yörünge, boş olmayan her açık $V$ kümesini sonsuz kez ziyaret eder, çünkü $V$ kümesinden yörüngenin ilk $k$ noktasını çıkarınca küme hâlâ açık ve boş değildir. Yani $x$ noktasının yörüngesi $U$ kümesine $k$ anında giriyorsa, $V$ kümesine daha sonraki bir $m > k$ anında girer ve $f^{m-k}(U) \cap V$ kümesi $f^m(x)$ noktasını içerir. Böylece tam kaydırma @prop:symb-dense-orbit gereğince geçişlidir. Aynı zamanda karıştırıcıdır: $U \supseteq [u]$ ve $V \supseteq [v]$ ise $u\, w\, v\, 000\ldots$ dizisi $U$ içindedir ve her $w$ kelimesi için $\sigma^{|u| + |w|}$ ile $V$ içine gider, dolayısıyla her $n \ge |u|$ işe yarar.
 
 ::: theorem thm:symb-transitive (Geçişli ve karıştırıcı alt kaydırmalar)
 $A$, her satırında ve her sütununda bir $1$ bulunan, $0$ ve $1$'lerden oluşan bir matris olsun.

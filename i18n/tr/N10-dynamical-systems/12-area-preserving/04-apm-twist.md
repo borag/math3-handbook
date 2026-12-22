@@ -9,7 +9,7 @@ reviewed_by: ""
 $K = 0$ için $T_0(\theta, r) = (\theta + r, r)$ dönüşümü her $r = c$ çemberini korur ve onu $c$ açısı kadar döndürür. $r$ büyüdükçe çemberler daha hızlı döner, bu yüzden bir radyal doğru parçası her adımda daha çok eğilir. @fig:apm-twist bunu gösteriyor ve küçük bir $K$ değerinin görüntüleri bükse de eğilmenin yönünü değiştirmediğini de gösteriyor.
 
 ::: figure fig:apm-twist {fig=n10-apm-twist panels=2 width=1.0}
-$(1, 0.4)$ noktasından $(1, 2.4)$ noktasına giden $V$ doğru parçası ve düzlemdeki $T_K V$ ile $T_K^2 V$ görüntüleri. (a)~$K = 0$: görüntüler düzdür ve sağa yatar, ikincisi iki kat daha çok. (b)~$K = 0.97$: görüntüler eğridir, ama her birinde açı $r$ ile birlikte artmaya devam eder, bu yüzden her görüntü her dikey doğruyu en çok bir kez keser.
+$(1, 0.4)$ noktasından $(1, 2.4)$ noktasına giden $V$ doğru parçası ve düzlemdeki $T_K V$ ile $T_K^2 V$ görüntüleri. (a)~$K = 0$: görüntüler düzdür ve sağa yatar, ikincisi birincinin iki katı kadar. (b)~$K = 0.97$: görüntüler eğridir, ama her birinde açı $r$ ile birlikte artmaya devam eder, bu yüzden her görüntü her düşey doğruyu en çok bir kez keser.
 :::
 
 ::: definition def:apm-twist-map (Burulma dönüşümü)
@@ -61,7 +61,7 @@ Gerçekten de $h(\theta + 2\pi, \theta' + 2\pi) = h(\theta, \theta')$ olduğunda
 
 Her $\theta_k$ değeri $2\pi$ kadar arttığında $W$ değişmez ve $W \ge \frac12 \sum (\theta_{k+1} - \theta_k)^2 - q|K|$ olur. Bu yüzden açılar birbirinden uzaklaştığında $W$, $+\infty$'a ıraksar ve $W$ bir minimum değer alır. Standart dönüşümün her $p$ ve her $q \ge 1$ için $p/q$ tipinde bir periyodik yörüngesi vardır. $W$'nin eyer tipinden ikinci bir kritik noktası ikinci bir yörünge verir. $K = 0.8$ ve $1/3$ tipi için minimum, $\theta = 0$ noktasından geçen hiperbolik yörüngedir, eyer ise $\theta = \pi$ noktasından geçen eliptik yörüngedir (@fig:apm-birkhoff).
 
-`symplectic` paketinin `PeriodicOrbit` fonksiyonu, $c = 0$ ya da $c = \pi$ olmak üzere $c + 2\pi pk/q$ açılarından başlayarak @eq:apm-lagrange üzerinde Newton yöntemiyle bu yörüngeleri bulur. Matrisi $W$'nin Hesse matrisidir: köşeli üç köşegenlidir, köşegende $2 + K\cos\theta_k$, yanında $-1$ vardır.
+`symplectic` paketinin `PeriodicOrbit` fonksiyonu, $c = 0$ ya da $c = \pi$ olmak üzere $c + 2\pi pk/q$ açılarından başlayarak @eq:apm-lagrange üzerinde Newton yöntemiyle bu yörüngeleri bulur. Matrisi $W$'nin Hesse matrisidir: köşelerinde de eleman bulunan üç köşegenli bir matristir, köşegende $2 + K\cos\theta_k$, yanında $-1$ vardır.
 
 ::: algorithm alg:apm-standard-map (Standart dönüşümün yörüngeleri)
 1. girdi: $K$, bir başlangıç $(\theta, r)$ ve adım sayısı $n$

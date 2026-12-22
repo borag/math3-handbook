@@ -29,7 +29,7 @@ $$ Dh(a) \, \big( B_c a + g_c(a + h(a)) \big) = B_{su} h(a) + g_{su}\big( a + h(
 Bu denklemi kuvvet serisiyle çözeriz.
 
 ::: example ex:stm-center-reduction (Merkez manifolduna indirgeme)
-$x' = xy$, $y' = -y - x^2$ olsun. Başlangıç noktası, $B = \operatorname{diag}(0, -1)$ olan bir denge noktasıdır. Bu yüzden $E^c$, $x$ eksenidir ve $E^s$, $y$ eksenidir. Sistem $x \mapsto -x$ altında değişmez, bu yüzden çift bir $h(x) = c_2 x^2 + c_4 x^4 + O(x^6)$ deneriz. O zaman @eq:stm-center-equation denklemi $h'(x) \, x h(x) = -h(x) - x^2$ olur, yani
+$x' = xy$, $y' = -y - x^2$ olsun. Başlangıç noktası, $B = \operatorname{diag}(0, -1)$ olan bir denge noktasıdır. Bu yüzden $E^c$, $x$ eksenidir ve $E^s$, $y$ eksenidir. Sistem $x \mapsto -x$ altında değişmez, bu yüzden $h(x) = c_2 x^2 + c_4 x^4 + O(x^6)$ biçiminde çift bir fonksiyon deneriz. O zaman @eq:stm-center-equation denklemi $h'(x) \, x h(x) = -h(x) - x^2$ olur, yani
 $$ (2c_2 x + 4c_4 x^3)(c_2 x^3 + c_4 x^5) = -(c_2 + 1) x^2 - c_4 x^4 + O(x^6) . $$
 $x^2$ katsayısı $c_2 = -1$ verir, $x^4$ katsayısı $2c_2^2 = -c_4$ verir. Böylece $c_4 = -2$ ve $h(x) = -x^2 - 2x^4 + O(x^6)$ olur. İndirgenmiş denklem
 $$ x' = x \, h(x) = -x^3 - 2x^5 + O(x^7) , $$
@@ -52,7 +52,7 @@ eğrisi başlangıç noktasının bir $C^\infty$ merkez manifoldudur.
 $0$'daki özdeğerler $0$ ve $-1$'dir ve $E^c$, $x$ eksenidir. $x < 0$ için $k(x) = c e^{1/x}$ ve $k(0) = 0$ ile tanımlı fonksiyon $(-\infty, 0]$ üzerinde $C^\infty$'dur ve bütün türevleri $0$'da $0$'dır. Çünkü $e^{1/x}$'in her türevi, $1/x$'te bir polinom çarpı $e^{1/x}$'tir ve bu, $x \to 0^-$ iken $0$'a yakınsar. Dolayısıyla $M_c$, $\mathbb{R}$ üzerinde bir $C^\infty$ fonksiyonun grafiğidir ve $0$'da $x$ eksenine teğettir. $x < 0$ için bir çözüm boyunca $\frac{d}{dt} \big( c e^{1/x} \big) = -\frac{x'}{x^2} c e^{1/x} = -c e^{1/x}$ olur. Bu, $y = c e^{1/x}$ için $y'$'dür. Yani $M_c$ üzerinde $x < 0$ ile başlayan çözümler onun üzerinde kalır ve $x$'leri $0$'a doğru artar. $y = 0$, $x \ge 0$ yarı doğrusu da değişmezdir.
 :::
 
-Bütün $M_c$ manifoldları $x \ge 0$ için aynıdır. Burada çözümler merkez yönü boyunca $0$'dan uzaklaşır. $x < 0$ tarafında çözümler $0$'a o kadar yavaş yaklaşır ki kararlı yönün yakındaki her çözümü içeri çekmeye zamanı olur. Bu tarafta her $c$ için bir manifold vardır. Tekliğin olmaması indirgemeye zarar vermez: bütün merkez manifoldları kuvvet serisinin her mertebesine kadar aynı indirgenmiş denklemi taşır, burada bu denklem $x' = x^2$'dir. Bir $C^\infty$ sistemin merkez manifoldunun da $C^\infty$ olması gerekmez. Her $k$ için manifold, $k$ büyüdükçe daralabilen bir komşulukta $C^k$'dır [@carr1981].
+Bütün $M_c$ manifoldları $x \ge 0$ için aynıdır. Burada çözümler merkez yönü boyunca $0$'dan uzaklaşır. $x < 0$ tarafında çözümler $0$'a o kadar yavaş yaklaşır ki kararlı yönün yakındaki her çözümü içeri çekmeye zamanı olur. Bu tarafta her $c$ için bir manifold vardır. Tekliğin olmaması indirgemeye zarar vermez: bütün merkez manifoldları kuvvet serisinin her mertebesine kadar aynı indirgenmiş denklemi taşır, burada bu denklem $x' = x^2$'dir. Bir $C^\infty$ sistemin merkez manifoldu da $C^\infty$ olmayabilir. Her $k$ için manifold, $k$ büyüdükçe daralabilen bir komşulukta $C^k$'dir [@carr1981].
 
 ::: check chk:stm-center
 1. $x' = -x + y^2$, $y' = y^3$ sisteminin $0$ denge noktasının merkez alt uzayını ve bir merkez manifoldunun ilk terimini bulun.

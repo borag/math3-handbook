@@ -62,7 +62,7 @@ $[0, 1]$ aralığının açık orta yarısını silin, $[0, \frac14]$ ve $[\frac
 :::
 
 ::: exercise exr:chao-kaplan-yorke {level=2}
-1. @sec:chao-lyapunov içinde verilen kedi dönüşümünün, Hénon dönüşümünün ve Lorenz sisteminin üsleri için $D_{KY}$ değerini hesaplayın.
+1. Kedi dönüşümünün, Hénon dönüşümünün ve Lorenz sisteminin @sec:chao-lyapunov içinde verilen üsleri için $D_{KY}$ değerini hesaplayın.
 2. @eq:chao-kaplan-yorke içinde $j \le D_{KY} < j + 1$ olduğunu gösterin.
 3. Düzlemin bir dönüşümünün $\lambda_1 > 0 > \lambda_2$ ve $\lambda_1 + \lambda_2 < 0$ koşullarını sağlayan üsleri olsun. $1 < D_{KY} < 2$ olduğunu gösterin. $\lambda_1 + \lambda_2 < 0$ koşulu alanlar hakkında ne söyler?
 :::
@@ -103,7 +103,7 @@ Lean'de $\mathbb{R}$ üzerindeki $x \mapsto 2x$ dönüşümünü `def dbl (x : �
 $D$, çember üzerindeki ikiye katlama dönüşümü olsun.
 
 1. $(y_k)_{0 \le k \le N}$, $\delta < \frac18$ olan bir $\delta$-sözde yörünge olsun. $|e_k| \le \delta$ olmak üzere $\tilde y_{k+1} = 2 \tilde y_k + e_k$ yazın ve $u_k = \sum_{j \ge 0} 2^{-(j+1)} e_{k+j}$ ifadesinin, onu $\delta$-gölgeleyen $\tilde y_k + u_k$ gerçek yörüngesini verdiğini gösterin.
-2. Sonlu bir sözde yörünge için gölgeleyen yörüngenin neden tek olmak zorunda olmadığını, $\delta$ küçükken $k \ge 0$ ile dizinlenen bir sözde yörünge için ise neden tek olduğunu açıklayın.
+2. Sonlu bir sözde yörünge için gölgeleyen yörüngenin neden tek olmak zorunda olmadığını, $\delta$ küçükken $k \ge 0$ ile indislenen bir sözde yörünge için ise neden tek olduğunu açıklayın.
 3. Bir program $D$ dönüşümünü ikili kayan noktalı sayılarla hesaplıyor. Program neyi hesaplar ve onu hangi gerçek yörünge gölgeler?
 :::
 
@@ -114,7 +114,7 @@ $D$, çember üzerindeki ikiye katlama dönüşümü olsun.
 :::
 
 ::: exercise exr:chao-akm {level=4 source=adler1965}
-Adler, Konheim ve McAndrew entropiyi açık örtülerle tanımladılar. Kompakt bir $X$ uzayının sonlu bir $\mathcal{U}$ açık örtüsü için $N(\mathcal{U})$, $X$'i örten kümelerinin en az sayısı olsun ve $\mathcal{U}_n$, $U_i \in \mathcal{U}$ olmak üzere $U_0 \cap f^{-1}(U_1) \cap \cdots \cap f^{-(n-1)}(U_{n-1})$ kümelerinden oluşan örtü olsun.
+Adler, Konheim ve McAndrew entropiyi açık örtülerle tanımladılar. Kompakt bir $X$ uzayının sonlu bir $\mathcal{U}$ açık örtüsü için $N(\mathcal{U})$, $X$'i örten kümelerinin en küçük sayısı olsun ve $\mathcal{U}_n$, $U_i \in \mathcal{U}$ olmak üzere $U_0 \cap f^{-1}(U_1) \cap \cdots \cap f^{-(n-1)}(U_{n-1})$ kümelerinden oluşan örtü olsun.
 
 1. @exr:chao-entropy-power ile $\lim \frac1n \log N(\mathcal{U}_n)$ limitinin var olduğunu gösterin.
 2. $h_{AKM}(f)$, bu limitlerin bütün sonlu açık örtüler üzerindeki supremumu olsun. Yuvarlarla örtüleri ve bir Lebesgue sayısını kullanarak bunun kompakt bir metrik uzayda @def:chao-entropy ile aynı olduğunu gösterin.
@@ -124,7 +124,7 @@ Adler, Konheim ve McAndrew entropiyi açık örtülerle tanımladılar. Kompakt 
 ::: exercise exr:chao-lorenz-paper {level=4 source=lorenz1963}
 Lorenz'in 1963 tarihli makalesini okuyun.
 
-1. Lorenz, @fig:chao-lorenz-map içindeki gibi $z$ değerinin ardışık maksimumlarını çizdi. Türevlenebildiği her yerde $|g'| > 1$ olan ve sonlu sayıda köşesi bulunan bir aralığın sürekli bir $g$ dönüşümünün çeken bir çevrimi olmadığını gösterin. Bu, Lorenz sistemi hakkında ne düşündürür?
+1. Lorenz, @fig:chao-lorenz-map içindeki gibi $z$ değerinin ardışık maksimumlarını çizdi. Bir aralığın, türevlenebildiği her yerde $|g'| > 1$ olan ve sonlu sayıda köşesi bulunan sürekli bir $g$ dönüşümünün çeken bir çevrimi olmadığını gösterin. Bu, Lorenz sistemi hakkında ne düşündürür?
 2. Lorenz, ikinci mertebeden bir yöntemle $0.01$ adımıyla hesap yaptı. @fig:chao-opening içindeki resmi Euler yöntemi ve $0.01$ adımıyla yeniden çizin. Aynı başlangıçtan iki yöntem ne kadar süre birbirine uyar?
 3. Resimlerinin buna rağmen neden güvenilir olabileceğini @thm:chao-shadowing ile açıklayın ve teoremin neden Lorenz sistemine doğrudan uygulanmadığını söyleyin.
 :::

@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:erg-applications
 1. $2^{10} = 1024$ sayısının ilk basamağı $1$'dir ve $10 \log_{10} 2 = 3.0103$ olduğundan $0.0103$ kesir kısmı $[0, \log_{10} 2)$ içindedir.
 2. $3^n$ için evet, çünkü $\log_{10} 3$ irrasyoneldir ($3^q \ne 10^p$). $10^n$ için hayır: ilk basamağı her zaman $1$'dir.
-3. Lifler arasındaki yaylar ayrıktır, bu yüzden her $k \ge 1$ için bunlardan $1/k$'den uzun olanların sayısı $k + 1$'den azdır. Her yay bir $1/k$'den uzundur.
+3. Liflerden yay olanlar ayrıktır, bu yüzden her $k \ge 1$ için bunlardan $1/k$'den uzun olanların sayısı $k + 1$'den azdır. Her yay bir $1/k$'den uzundur.
 :::
 
 ::: answer chk:erg-recurrence
@@ -84,7 +84,7 @@ reviewed_by: ""
 
 ::: solution exr:erg-doubling-many
 1. Her periyodik yörünge @prop:erg-periodic-integral gereğince bir tane verir ve $D$'nin her periyotta periyodik yörüngesi vardır (@prop:orb-doubling-periodic).
-2. $D^k(x)$, en az $j$ sıfır kalmış bir sıfır bloğundayken $D^k(x) < 2^{-j}$ olur ve $\cos 2\pi D^k(x)$ değeri $1$'e yakındır. $j$ çifti kalmış bir $01$ bloğunun içinde $D^k(x)$, $\frac13$ ya da $\frac23$'den en çok $2^{-2j}$ uzaktadır ve orada kosinüs $-\frac12$'dir. $m_k = k!$ ile $k$-inci blok en az $k!$ basamaklıdır ve önceki bloklar toplamda en çok $2 \sum_{j<k} j! \le 4 (k-1)!$ basamaklıdır. Yani $n$ anında biten blok, ilk $n$ basamağın en az $k/(k + 4)$ oranındadır. Bu yüzden sıfır bloklarının sonundaki ortalamalar $1$'e, diğer blokların sonundakiler $-\frac12$'e yakınsar. $k$'lerin oranı sıfıra giden bir kısmı dışında $-\frac12 \le \cos 2\pi D^k(x) \le 1$ olduğundan bunlar alt ve üst limitlerdir.
+2. $D^k(x)$, en az $j$ sıfır kalmış bir sıfır bloğundayken $D^k(x) < 2^{-j}$ olur ve $\cos 2\pi D^k(x)$ değeri $1$'e yakındır. $j$ çifti kalmış bir $01$ bloğunun içinde $D^k(x)$, $\frac13$ ya da $\frac23$'den en çok $2^{-2j}$ uzaktadır ve orada kosinüs $-\frac12$'dir. $m_k = k!$ ile $k$-inci blok en az $k!$ basamaklıdır ve önceki bloklar toplamda en çok $2 \sum_{j<k} j! \le 4 (k-1)!$ basamaklıdır. Yani $n$ anında biten blok, ilk $n$ basamağın en az $k/(k + 4)$'lük bölümünü oluşturur. Bu yüzden sıfır bloklarının sonundaki ortalamalar $1$'e, diğer blokların sonundakiler $-\frac12$'e yakınsar. $k$'lerin oranı sıfıra giden bir kısmı dışında $-\frac12 \le \cos 2\pi D^k(x) \le 1$ olduğundan bunlar alt ve üst limitlerdir.
 :::
 
 ::: solution exr:erg-kac-two-state
@@ -100,7 +100,7 @@ reviewed_by: ""
 
 ::: solution exr:erg-compute
 1. Altın oran için $N D_N^* = 1.098, 2.078, 1.347, 2.908, 2.613$, $\sqrt2$ için $1.289, 1.893, 1.908, 2.511, 2.821$'dir. İkisi de yaklaşık $\log N$ gibi büyür ve altın oran için $N D_N^* / \log N$ değeri $\frac12$'in altında kalır. İki sayının da kısmi bölümleri sınırlıdır.
-2. İki tablo, @sec:erg-applications kısmındaki sayımlarla uyuşur. $4 \le n \le 10^5$ için en yakın yaklaşım $1.66 \times 10^{-6}$'dır.
+2. İki tablo birbiriyle uyuşur ve @sec:erg-applications kısmındaki sayımları verir. $4 \le n \le 10^5$ için en yakın yaklaşım $1.66 \times 10^{-6}$'dır.
 3. Sade toplam $10^6$'yı $1.61 \times 10^{-4}$ kadar ıskalar, telafili toplam ise son bite kadar $10^6$ verir.
 :::
 
@@ -135,7 +135,7 @@ Adımda $x$ noktasının her yinelemenin sabit noktası olduğu, yani `IsFixedPt
 :::
 
 ::: solution exr:erg-strictly-ergodic
-1. Bu, @thm:erg-unique-uniform ifadesinin maksimum açıkça yazılmış biçimidir. @thm:erg-krylov-bogolyubov ile çelişki yoluyla ispatlayın.
+1. Bu, @thm:erg-unique-uniform ifadesinin maksimum açıkça yazılmış biçimidir. @thm:erg-krylov-bogolyubov teoremini kullanarak çelişki yoluyla ispatlayın.
 2. $x \in X$ ve $U$ boş olmayan bir açık küme olsun. $U$ dışında sıfır olan ve özdeş olarak $0$ olmayan bir $\psi \ge 0$ seçin. O zaman $A_n \psi(x) \to J(\psi) > 0$, yani bir $k$ için $f^k(x) \in U$ olur. Her açık küme yörüngeyle kesişir.
 3. $\psi(x_0) = 2c > 0$ olan bir $\psi \ge 0$ ve $U = \{\psi > c\}$ alın. Her yörünge $U$ ile kesişir, bu yüzden $f^{-j}(U)$ açık kümeleri $X$'i örter ve kompaktlıktan $j \le N$ yeter. O zaman $\sum_{j \le N} \psi \circ f^j \ge c$ olur ve değişmezlik $(N + 1) J(\psi) \ge c$ verir. $x \mapsto x/2$ için $x > 0$ noktalarının yörüngeleri $(x, 1]$ aralığına uğramaz ve $\psi$ fonksiyonu $0$'da sıfırsa $J(\psi) = \psi(0) = 0$ olur.
 :::
@@ -153,7 +153,7 @@ Adımda $x$ noktasının her yinelemenin sabit noktası olduğu, yani `IsFixedPt
 :::
 
 ::: solution exr:erg-weyl-paper
-1. Weyl, bir aralığın gösterge fonksiyonunu alttan ve üstten sürekli fonksiyonlarla, bunları da trigonometrik polinomlarla yaklaşık olarak ifade eder. @thm:erg-weyl ispatındaki gibi, (3) (1)'i gerektirir. Adımlar aynıdır, yalnızca Riemann integrali dilindedir.
+1. Weyl, bir aralığın gösterge fonksiyonunu alttan ve üstten sürekli fonksiyonlarla, bunları da trigonometrik polinomlarla yaklaşık olarak ifade eder. @thm:erg-weyl ispatının (3)'ten (1)'i çıkaran kısmında da böyle yapılır. Adımlar aynıdır, yalnızca Riemann integrali dilindedir.
 2. $u_n = e^{2\pi i k n^2 \alpha}$ ve $1 \le H \le N$ olsun. $\sum_{n \le N} u_n$ toplamını $u_{n + h}$, $0 \le h < H$, kaymaları üzerinden bir ortalama olarak yazıp Cauchy-Schwarz eşitsizliğini uygulamak şunu verir:
 $$ \Bigl| \frac1N \sum_{n \le N} u_n \Bigr|^2 \le \frac{C}{H} + \frac{C}{H} \sum_{h = 1}^{H} \Bigl| \frac1N \sum_{n \le N} u_{n + h} \overline{u_n} \Bigr| + \frac{CH}{N} . $$
 Burada $u_{n + h} \overline{u_n} = e^{2\pi i k (2hn\alpha + h^2\alpha)}$ olup $n$ üzerinden ortalaması en çok $1/(N |\sin 2\pi h k \alpha|)$'dır. $H$ sabitken $N \to \infty$, sonra $H \to \infty$ alın.

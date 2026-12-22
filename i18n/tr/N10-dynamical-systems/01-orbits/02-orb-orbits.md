@@ -81,7 +81,7 @@ for fast = f(slow); slow != fast; fast = f(fast) {
 return mu, lambda, nil
 ```
 
-Paketin testleri `Floyd` fonksiyonunu, en sade biçimde yazılmış ve $q \le 200$ olan her $p/q$ rasyonel sayısı için ikiye katlama dönüşümü üzerinde çalıştırır. $q = 2^e q'$ yazın, burada $q'$ tektir. Ön periyot $e$'dir ve periyot, $2$'nin $q'$ modülündeki mertebesidir, yani $2^\lambda \equiv 1 \pmod{q'}$ olan en küçük $\lambda \ge 1$ sayısıdır. Örneğin $\frac{1}{12}$ sayısının ön periyodu $2$, periyodu $2$'dir: yörüngesi $\frac1{12}, \frac16, \frac13, \frac23, \frac13, \ldots$ olur. Çadır dönüşümü için testler, yörüngesi $\frac17, \frac27, \frac47, \frac67, \frac27, \ldots$ olan $\frac17$ sayısı için ön periyot $1$ ve periyot $3$ bulur.
+Paketin testleri `Floyd` fonksiyonunu, en sade biçimde yazılmış ve $q \le 200$ olan her $p/q$ rasyonel sayısı için ikiye katlama dönüşümü üzerinde çalıştırır. $q = 2^e q'$ yazın, burada $q'$ tek sayıdır. Ön periyot $e$'dir ve periyot, $2$'nin $q'$ modülündeki mertebesidir, yani $2^\lambda \equiv 1 \pmod{q'}$ olan en küçük $\lambda \ge 1$ sayısıdır. Örneğin $\frac{1}{12}$ sayısının ön periyodu $2$, periyodu $2$'dir: yörüngesi $\frac1{12}, \frac16, \frac13, \frac23, \frac13, \ldots$ olur. Çadır dönüşümü için testler, yörüngesi $\frac17, \frac27, \frac47, \frac67, \frac27, \ldots$ olan $\frac17$ sayısı için ön periyot $1$ ve periyot $3$ bulur.
 
 ::: check chk:orb-orbits
 1. $\frac15$ sayısının $D$ altındaki ve $T$ altındaki yörüngesini bulun. Her durumda ön periyot ve periyot kaçtır?

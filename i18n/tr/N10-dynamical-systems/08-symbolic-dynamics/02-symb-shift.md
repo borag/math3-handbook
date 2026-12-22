@@ -23,7 +23,7 @@ Bir dizi üzerinde ve Cantor kümesi üzerinde kaydırma. (a) $s = 10110010\ldot
 
 ::: theorem thm:symb-shift (Kaydırma)
 1. Her $s, t \in \Sigma_N$ için $d(\sigma(s), \sigma(t)) \le 2\, d(s, t)$. Özellikle $\sigma$ süreklidir.
-2. Kaydırma $\Sigma_N$ kümesini kendi üzerine örter ve her noktanın tam olarak $N$ ters görüntüsü vardır. $n \ge 2$ olmak üzere her $[w_0 w_1 \ldots w_{n-1}]$ silindirini $[w_1 \ldots w_{n-1}]$ üzerine, her $[w_0]$ silindirini $\Sigma_N$ üzerine götürür.
+2. Kaydırma $\Sigma_N$ kümesini kendi üzerine götürür ve her noktanın tam olarak $N$ ters görüntüsü vardır. $n \ge 2$ olmak üzere her $[w_0 w_1 \ldots w_{n-1}]$ silindirini $[w_1 \ldots w_{n-1}]$ üzerine, her $[w_0]$ silindirini $\Sigma_N$ üzerine götürür.
 3. Her $n \ge 1$ için $\sigma^n(s) = s$ koşulunu sağlayan tam olarak $N^n$ tane $s$ noktası vardır.
 4. $\sigma$ dönüşümünün periyodik noktaları $\Sigma_N$ içinde yoğundur.
 5. $s \ne t$ ise bir $n \ge 0$ için $d(\sigma^n(s), \sigma^n(t)) \ge 1$ olur.
@@ -57,7 +57,7 @@ Her kelime $s^*$ içinde, daha uzun kelimelerin bir parçası olarak sonsuz kez 
 
 ## İki yönlü kaydırma
 
-Kaydırma ilk sembolü siler, yani geçmişi unutur. Bütün $\mathbb{Z}$ ile indekslenen diziler ise geçmişi korur. $\Sigma_N^{\mathbb{Z}}$, $s = \ldots s_{-2} s_{-1} . s_0 s_1 s_2 \ldots$ biçimindeki iki yönlü dizilerin kümesi olsun. Buradaki nokta $0$ yerini işaretler. Uzaklık şudur:
+Kaydırma ilk sembolü siler, yani geçmişi unutur. Bütün $\mathbb{Z}$ ile indislenen diziler ise geçmişi korur. $\Sigma_N^{\mathbb{Z}}$, $s = \ldots s_{-2} s_{-1} . s_0 s_1 s_2 \ldots$ biçimindeki iki yönlü dizilerin kümesi olsun. Buradaki nokta $0$ yerini işaretler. Uzaklık şudur:
 $$ d(s, t) = \sum_{i \in \mathbb{Z}} \frac{\delta(s_i, t_i)}{2^{|i|}} . $$
 Silindirler artık $-n$ ile $n$ arasındaki yerlerin sembollerini sabitler. $\sigma(s)_i = s_{i+1}$ dönüşümüne **iki yönlü kaydırma** (two-sided shift) denir; bu dönüşüm noktayı bir yer sağa taşır.
 

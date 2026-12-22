@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Şimdiye kadarki çatallanmalar tek bir sabit nokta yakınında olur ve bu noktanın Taylor katsayılarından bulunur. Bir periyodik yörünge, türünü değiştiren hiçbir denge noktasından uzakta da ortaya çıkabilir ya da yok olabilir. O zaman denge noktalarındaki yerel analiz hiçbir şey görmez ve çatallanmaya **global** denir. Bu kısımda, bir düzlem akışının periyodik yörüngesini periyodunu sonsuz yaparak sona erdiren iki çatallanmayı ele alıyoruz: yörünge bir eyere çarpar ya da yörünge üzerinde bir eyer-düğüm ortaya çıkar.
+Şimdiye kadarki çatallanmalar tek bir sabit nokta yakınında olur ve bu noktanın Taylor katsayılarından bulunur. Bir periyodik yörünge, türü değişen bütün denge noktalarından uzakta da ortaya çıkabilir ya da yok olabilir. O zaman denge noktalarındaki yerel analiz hiçbir şey görmez ve çatallanmaya **global** denir. Bu kısımda, bir düzlem akışının periyodik yörüngesini periyodunu sonsuz yaparak sona erdiren iki çatallanmayı ele alıyoruz: yörünge bir eyere çarpar ya da yörünge üzerinde bir eyer-düğüm ortaya çıkar.
 
 ## Homoklinik bir halka
 
@@ -23,7 +23,7 @@ $\mu$ alttan $\mu_c$'ye yaklaşırken periyodik yörünge eyerin yakınında gid
 :::
 
 ::: figure fig:bif-homoclinic {fig=n10-bif-homoclinic panels=3 width=1.0}
-$(0, 0)$ noktasında eyeri ve $(1, 0)$ noktasında odağı olan @eq:bif-homoclinic sistemi. (a) $\mu = -0.92$: eyerin kararsız manifoldunun sağ dalı (mürekkep rengi) kararlı periyodik yörüngeye (vurgu rengi) sarılır. (b) $\mu = \mu_c = -0.86455$: dal, kararlı manifoldu boyunca eyere geri döner; bu bir homoklinik halkadır. (c) $\mu = -0.8$: dal dıştan geçer ve kaçar, periyodik yörünge yoktur.
+$(0, 0)$ noktasında eyeri ve $(1, 0)$ noktasında odağı olan @eq:bif-homoclinic sistemi. (a) $\mu = -0.92$: eyerin kararsız manifoldunun sağ dalı (mürekkep rengi) kararlı periyodik yörüngeye (vurgulu) sarılır. (b) $\mu = \mu_c = -0.86455$: dal, kararlı manifoldu boyunca eyere geri döner; bu bir homoklinik halkadır. (c) $\mu = -0.8$: dal dıştan geçer ve kaçar, periyodik yörünge yoktur.
 :::
 
 Halkaya doğru büyüyen yörünge çekendir, çünkü eyerde $\lambda_+ + \lambda_- = \mu_c < 0$'dır. Eyerin yakınında $e^{\lambda_- t}$ büzülmesi $e^{\lambda_+ t}$ genişlemesine baskın gelir ve yörünge zamanının çoğunu orada geçirir. $\lambda_+ + \lambda_- > 0$ olduğunda ise halkanın yakınındaki periyodik yörünge itendir [@kuznetsov2004, Kısım 6.2].
@@ -32,7 +32,7 @@ Halkaya doğru büyüyen yörünge çekendir, çünkü eyerde $\lambda_+ + \lamb
 
 İkinci global çatallanmada bir periyodik yörünge bir katlanma taşır. Model, çember üzerindeki şu denklemdir:
 $$ \theta' = \mu - \sin\theta $$ {#eq:bif-snic}
-Bu, [@strogatz2018, Kısım 4.3] içindeki düzgün olmayan osilatördür. Aynı denklem, sabit bir momentle sürülen aşırı sönümlü bir sarkacı da tanımlar. $|\mu| < 1$ için $\sin\theta = \mu$ koşulunu sağlayan iki denge noktası vardır: türevi $-\cos\theta$ negatif olan $\arcsin\mu$ noktası çeker, $\pi - \arcsin\mu$ ise iter. $\mu = 1$ değerinde ikisi $\theta = \pi/2$ noktasında bir katlanmada birleşir ve $\mu > 1$ için denge noktası kalmaz, her çözüm çemberin etrafında döner. Düzlemde, $r' = r(1 - r^2)$ sistemi @eq:bif-snic ile birlikte alındığında $r = 1$ değişmez çemberine sahiptir. $|\mu| < 1$ için bu çember bir düğüm ve bir eyer taşır. $\mu > 1$ için çember, çeken bir periyodik yörüngedir. Bu **değişmez çember üzerinde eyer-düğüm** (saddle-node on an invariant circle), bir periyodik yörüngenin periyodunun sonsuz olmasının ikinci yoludur.
+Bu, [@strogatz2018, Kısım 4.3] içindeki düzgün olmayan osilatördür. Aynı denklem, sabit bir momentle sürülen aşırı sönümlü bir sarkacı da betimler. $|\mu| < 1$ için $\sin\theta = \mu$ koşulunu sağlayan iki denge noktası vardır: türevi $-\cos\theta$ negatif olan $\arcsin\mu$ noktası çeker, $\pi - \arcsin\mu$ ise iter. $\mu = 1$ değerinde ikisi $\theta = \pi/2$ noktasında bir katlanmada birleşir ve $\mu > 1$ için denge noktası kalmaz, her çözüm çemberin etrafında döner. Düzlemde, $r' = r(1 - r^2)$ sistemi @eq:bif-snic ile birlikte alındığında $r = 1$ değişmez çemberine sahiptir. $|\mu| < 1$ için bu çember bir düğüm ve bir eyer taşır. $\mu > 1$ için çember, çeken bir periyodik yörüngedir. Bu **değişmez çember üzerinde eyer-düğüm** (saddle-node on an invariant circle), bir periyodik yörüngenin periyodunun sonsuz olmasının ikinci yoludur.
 
 ::: proposition prop:bif-snic-period (Çember üzerindeki eyer-düğümün yakınında periyot)
 $\mu > 1$ için @eq:bif-snic denkleminin her çözümü $2\pi$ modülünde periyodiktir ve periyodu şudur:
@@ -49,7 +49,7 @@ burada $\mu, k > 0$ için $\int_{\mathbb{R}} ds/(\mu s^2 + k) = \pi/\sqrt{\mu k}
 $1/\sqrt{\mu - 1}$ hızı her katlanmanın hızıdır. $\theta = \pi/2$ yakınında $\theta = \pi/2 + u$ yazın; o zaman $\theta' = (\mu - 1) + u^2/2 + O(u^4)$ olur ve darboğazı geçme süresi $\int_{\mathbb{R}} du/((\mu - 1) + u^2/2) = \sqrt2 \, \pi/\sqrt{\mu - 1}$ değerine yakındır. Çemberin geri kalanı sınırlı bir zaman alır. Aynı hesap, @sec:bif-saddle-node içinde bir dönüşümün katlanmasının geçiş süresini de vermişti. Periyot sonsuza giderken yörünge büyüklüğünü koruduğu için (@fig:bif-snic), buna **sonsuz periyotlu çatallanma** (infinite-period bifurcation) de denir [@strogatz2018, Kısım 8.4]. Homoklinik çatallanmada ise periyot yalnızca bir logaritma gibi büyür.
 
 ::: figure fig:bif-snic {fig=n10-bif-snic panels=2 width=1.0}
-Değişmez çember üzerinde eyer-düğüm: $r' = r(1 - r^2)$, $\theta' = \mu - \sin\theta$. (a) $\mu = 0.95$ için $r = 1$ çemberi bir düğüm (dolu nokta) ve bir eyer (boş nokta) taşır; içeriden ve dışarıdan başlayan çözümler düğüme yaklaşır. $\mu > 1$ için düğüm ve eyer kaybolur, çember periyodik bir yörünge olur. (b) $\mu$'ye göre $2\pi/\sqrt{\mu^2 - 1}$ periyodu (vurgu rengi), asimptotu $\sqrt2\,\pi/\sqrt{\mu - 1}$ (kesikli çizgi) ve @eq:bif-snic denklemini Runge-Kutta yöntemiyle integre ederek ölçülen periyotlar (noktalar).
+Değişmez çember üzerinde eyer-düğüm: $r' = r(1 - r^2)$, $\theta' = \mu - \sin\theta$. (a) $\mu = 0.95$ için $r = 1$ çemberi bir düğüm (dolu nokta) ve bir eyer (boş nokta) taşır; içeriden ve dışarıdan başlayan çözümler düğüme yaklaşır. $\mu > 1$ için düğüm ve eyer kaybolur, çember periyodik bir yörünge olur. (b) $\mu$'ye göre $2\pi/\sqrt{\mu^2 - 1}$ periyodu (vurgulu), asimptotu $\sqrt2\,\pi/\sqrt{\mu - 1}$ (kesikli çizgi) ve @eq:bif-snic denklemini Runge-Kutta yöntemiyle integre ederek ölçülen periyotlar (noktalar).
 :::
 
 ## Bir katalog
@@ -59,7 +59,7 @@ Tablo, bölümün tek parametreli çatallanmalarını toplar. İlk sütun, neyin
 | kritik parametrede | ad | ne olur | kısım |
 |:--|:--|:--|:--|
 | özdeğer $0$, çarpan $1$ | katlanma (eyer-düğüm) | iki sabit nokta birleşir ve kaybolur | @sec:bif-saddle-node |
-| aynısı, her $\mu$ için bir sabit nokta ile | transkritik | iki sabit nokta kararlılığını değiştirir | @sec:bif-families |
+| aynısı, her $\mu$ için bir sabit nokta ile | transkritik | iki sabit nokta kararlılıklarını değiş tokuş eder | @sec:bif-families |
 | aynısı, $x \mapsto -x$ simetrisi ile | dirgen | bir sabit nokta üçe ayrılır | @sec:bif-families |
 | özdeğerler $\pm i\omega$ | Hopf | yarıçapı $\sim \sqrt{\lvert\mu\rvert}$ olan bir periyodik yörünge | @sec:bif-hopf |
 | çarpan $-1$ | flip | periyodu $2$ olan bir çevrim | @sec:bif-flip |

@@ -50,7 +50,7 @@ $w$ fonksiyonu daha fazlasını yapar. $h(x, y) = (x, \, y - x^2)$ dönüşümü
 $f(x, y) = (x/2, \, 2y - \frac74 x^2)$ dönüşümünün yörüngeleri. $y = x^2$ parabolü üzerindeki noktalar (vurgulu) onun boyunca $0$'daki eyere gider. Parabolün üstündeki ve altındaki noktalar kararsız küme olan $y$ eksenine yaklaşır ve $y - x^2$ farkı her adımda iki katına çıkar.
 :::
 
-Bu örnekte kararlı küme, bir formülle verilen global pürüzsüz bir eğridir. Genel durumda bunların hiçbiri doğru değildir. Sonraki üç kısımda hiperbolik bir sabit noktanın yerel kararlı kümesinin, $E^s$'ye teğet pürüzsüz bir daire olduğunu ispatlayacağız. Global küme, bu dairenin ters görüntülerinin birleşimidir ve @sec:stm-homoclinic bu birleşimin ne kadar karmaşık olabileceğini gösterir.
+Bu örnekte kararlı küme, bir formülle verilen global pürüzsüz bir eğridir. Genel durumda bunların hiçbiri doğru değildir. Sonraki üç kısımda hiperbolik bir sabit noktanın yerel kararlı kümesinin, $E^s$'ye teğet pürüzsüz bir disk olduğunu ispatlayacağız. Global küme, bu diskin ters görüntülerinin birleşimidir ve @sec:stm-homoclinic bu birleşimin ne kadar karmaşık olabileceğini gösterir.
 
 ::: check chk:stm-stable-sets
 1. @eq:stm-parabola-map dönüşümü için $(2, 4)$ ve $(2, 3)$ noktalarının yörüngelerinin üç adımını ve bu yörüngeler boyunca $y - x^2$ değerlerini hesaplayın.

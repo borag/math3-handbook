@@ -44,7 +44,7 @@ $$ \int_0^1 \frac{\psi(x)}{\pi \sqrt{x(1 - x)}} \, dx = \int_0^1 \psi\bigl(h(y)\
 Ayrıca has olmayan integral yakınsar. $\psi = 1$ ile $J(1) = 1$ elde ederiz, ayrıca $J$ doğrusal ve pozitiftir. $\psi = \varphi \circ L$ ile $J(\varphi \circ L) = \int_0^1 \varphi(h(T y)) \, dy$ bulunur. $\int_0^1 dy$ integralinin $T$ altında değişmezliği gereğince bu, $\int_0^1 \varphi(h(y)) \, dy = J(\varphi)$ eder. $J(x) = \frac12$ değeri, $\rho$ yoğunluğunun $x \mapsto 1 - x$ simetrisinden çıkar. Kosinüs için $2 h(y) = 1 - \cos \pi y$ olduğundan @eq:erg-change şunu verir: $\int_0^1 \cos(\pi - \pi \cos \pi y) \, dy = -\frac1\pi \int_0^\pi \cos(\pi \cos t) \, dt = -J_0(\pi)$.
 :::
 
-Bu kısımdaki her dönüşümün bir değişmez integrali vardır. Krylov ve Bogolyubov, ortalamaların limitlerini alarak her dönüşümün bir tane olduğunu ispatladı.
+Bu kısımdaki her dönüşümün bir değişmez integrali vardır. Krylov ve Bogolyubov, ortalamaların limitlerini alarak her dönüşümün en az bir değişmez integrali olduğunu ispatladı.
 
 ::: theorem thm:erg-krylov-bogolyubov (Krylov ve Bogolyubov)
 $x_1, x_2, \ldots$, $X$'in noktaları olsun ve $n_i \to \infty$ olsun. Öyle bir $i_1 < i_2 < \cdots$ alt dizisi vardır ki her $\varphi \in C(X)$ için $J(\varphi) = \lim_{j \to \infty} A_{n_{i_j}} \varphi(x_{i_j})$ mevcuttur. Böyle her limit, $f$'nin bir değişmez integralidir. Özel olarak, kompakt bir metrik uzayın her sürekli dönüşümünün bir değişmez integrali vardır.

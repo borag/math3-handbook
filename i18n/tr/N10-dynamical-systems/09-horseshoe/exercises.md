@@ -33,7 +33,7 @@ $p = (0.1, 0.8)$ olsun ve $f$, @def:hors-horseshoe ile verilen at nalı dönüş
 :::
 
 ::: exercise exr:hors-linear-dimension {level=2}
-At nalını $4$ ile uzatacak ve $5$ ile büzecek biçimde değiştirin: $V_0 = [0, \frac14] \times [0, 1]$, $V_1 = [\frac34, 1] \times [0, 1]$ olsun ve $f(x, y)$, $V_0$ üzerinde $(4x, \frac15 y)$, $V_1$ üzerinde $(4 - 4x, 1 - \frac15 y)$ olsun.
+At nalını $4$ katına uzatacak ve beşte birine büzecek biçimde değiştirin: $V_0 = [0, \frac14] \times [0, 1]$, $V_1 = [\frac34, 1] \times [0, 1]$ olsun ve $f(x, y)$, $V_0$ üzerinde $(4x, \frac15 y)$, $V_1$ üzerinde $(4 - 4x, 1 - \frac15 y)$ olsun.
 
 1. $\Lambda = C' \times C''$ olduğunu gösterin. Burada $C'$, dıştaki dörtte birleri tutarak oluşturulan Cantor kümesi, $C''$ ise dıştaki beşte birleri tutarak oluşturulan Cantor kümesidir.
 2. Kendisinin $r$ ile ölçeklenmiş $2$ kopyasından oluşan bir Cantor kümesinin benzerlik boyutu $\log 2 / \log(1/r)$ değeridir. Bunu $C'$ ve $C''$ için ve toplamları için hesaplayın.
@@ -45,13 +45,13 @@ $A$ kedi dönüşümünün matrisi olsun ve $F_k$ Fibonacci sayıları olsun: $F
 
 1. $A^n$ matrisinin satırlarının $(F_{2n+1}, F_{2n})$ ve $(F_{2n}, F_{2n-1})$ olduğunu ve $C$ kadranı için $A^n C$ kümesinin kenarlarının eğimlerinin $S = (\sqrt5 - 1)/2$ değerine yakınsadığını gösterin.
 2. $\lvert v_1 \rvert + \lvert v_2 \rvert$ normuyla, $\{ v_1, v_2 \ge 0 \}$ kadranındaki $v$ için $\lVert A v \rVert \ge 2 \lVert v \rVert$ olduğunu ve $A^{-1}$ dönüşümünün $\{ v_1 \ge 0 \ge v_2 \}$ kadranını kendi içine, $\lVert A^{-1} v \rVert \ge 2 \lVert v \rVert$ koşuluyla gönderdiğini gösterin.
-3. 2\. maddenin, kedi dönüşümü için @prop:hors-cones gibi bir değişmez koni testi verdiğini açıklayın.
+3. 2\. maddenin, kedi dönüşümü için @prop:hors-cones gibi bir değişmez koni testini nasıl verdiğini açıklayın.
 :::
 
 ::: exercise exr:hors-jacobian {level=2}
 1. Her noktada $\det DH(x, y) = -b$ olduğunu ve $\det DF = -b$ olduğunu gösterin.
 2. @fig:hors-henon-attractor içindeki Hénon dörtgeni $Q$'nun alanını ayakkabı bağı formülüyle ve $H^5(Q)$ kümesinin alanını hesaplayın.
-3. Küçük bir karenin köşelerini izleyerek $H$ dönüşümünün $b > 0$ için yönlendirmeyi tersine çevirdiğini açıklayın.
+3. Küçük bir karenin köşelerini izleyerek $H$ dönüşümünün $b > 0$ için yönlendirmeyi neden tersine çevirdiğini açıklayın.
 :::
 
 ::: exercise exr:hors-henon-period-two {level=2}
@@ -111,7 +111,7 @@ $a$ değeri @eq:hors-threshold koşulunu sağlasın ve $u$ ile $u'$, $\Lambda_F$
 :::
 
 ::: exercise exr:hors-smale-source {level=4 source=smale1965}
-Smale'in çok sayıda periyodik noktası olan difeomorfizmalar hakkındaki makalesini okuyun. Onun at nalını @def:hors-horseshoe ile karşılaştırın. Bir kaydırmaya eşlenikliği nasıl elde ediyor ve transversal bir homoklinik noktası olan bir difeomorfizmanın periyodik noktaları hakkında ne çıkarıyor?
+Smale'in, çok sayıda periyodik noktası olan difeomorfizmalar hakkındaki makalesini okuyun. Onun at nalını @def:hors-horseshoe ile karşılaştırın. Bir kaydırmaya eşlenikliği nasıl elde ediyor ve transversal bir homoklinik noktası olan bir difeomorfizmanın periyodik noktaları hakkında ne çıkarıyor?
 :::
 
 ::: exercise exr:hors-henon-source {level=4 source=henon1976}

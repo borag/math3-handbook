@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:chao-entropy
 1. $i < n + 1$ üzerindeki maksimum, $i < n$ üzerindeki maksimumu içerir. Dolayısıyla bir $(n, \varepsilon)$-ayrılmış küme $(n + 1, \varepsilon)$-ayrılmıştır.
 2. $h(f) = 0$, çünkü $d(f(x), f(y)) \le d(x, y)$ eşitsizliği $d_n = d$ verir (@exr:chao-rotation-entropy).
-3. $\log 3$ ve $\log(1 + \sqrt3) = 1.005$. Bu, satırları $(1, 1, 1)$, $(1, 1, 1)$ ve $(1, 1, 0)$ olan matrisin Perron köküdür. Matrisin karakteristik polinomu $-x (x^2 - 2x - 2)$'dir.
+3. $\log 3$ ve $\log(1 + \sqrt3) = 1.005$. Burada $1 + \sqrt3$, satırları $(1, 1, 1)$, $(1, 1, 1)$ ve $(1, 1, 0)$ olan matrisin Perron köküdür. Matrisin karakteristik polinomu $-x (x^2 - 2x - 2)$'dir.
 :::
 
 ::: answer chk:chao-interval-entropy
@@ -162,8 +162,8 @@ Dosya Mathlib ile kontrol edildi. `HasDerivAt.iterate` bir sabit nokta ister, ç
 :::
 
 ::: solution exr:chao-doubling-shadowing
-1. @thm:chao-shadowing içindeki gibi yükseltmeleri seçin ve $k \ge N$ için $e_k = 0$ olsun. O zaman $2u_k - e_k = \sum_{j \ge 1} 2^{-j} e_{k+j} = u_{k+1}$, dolayısıyla $\tilde x_k = \tilde y_k + u_k$ eşitliği $\tilde x_{k+1} = 2 \tilde x_k$'yi sağlar ve $|u_k| \le \delta \sum_{j \ge 0} 2^{-(j+1)} = \delta$.
-2. Sonlu bir sözde yörünge için madde 1'deki gölgede $|u_k| \le (1 - 2^{k-N}) \delta$ olur, çünkü $j \ge N$ için $e_j = 0$. $x_0$'a $2^{-N} \delta$ kadar yakın bir nokta, $k \le N$ adımıyla $y_k$'den en çok $2^{k-N} \delta$ daha uzaklaşır. Dolayısıyla o da sözde yörüngeyi $\delta$-gölgeler ve gölgeleyen nokta tek değildir. $k \ge 0$ için iki gölgeleyen noktanın birbirine uzaklığı sonsuza dek en çok $2\delta < \frac14$ olur ve $D$ bu uzaklıkları ikiye katlar, bu yüzden noktalar çakışır.
+1. @thm:chao-shadowing içindeki gibi yükseltmeleri seçin ve $k \ge N$ için $e_k = 0$ olsun. O zaman $2u_k - e_k = \sum_{j \ge 1} 2^{-j} e_{k+j} = u_{k+1}$, dolayısıyla $\tilde x_k = \tilde y_k + u_k$ noktaları $\tilde x_{k+1} = 2 \tilde x_k$ eşitliğini sağlar ve $|u_k| \le \delta \sum_{j \ge 0} 2^{-(j+1)} = \delta$.
+2. Sonlu bir sözde yörünge için madde 1'deki gölgede $|u_k| \le (1 - 2^{k-N}) \delta$ olur, çünkü $j \ge N$ için $e_j = 0$. $x_0$'a $2^{-N} \delta$ kadar yakın bir nokta, $k \le N$ adımına gelindiğinde $y_k$'den en çok $2^{k-N} \delta$ daha uzaklaşır. Dolayısıyla o da sözde yörüngeyi $\delta$-gölgeler ve gölgeleyen nokta tek değildir. $k \ge 0$ için iki gölgeleyen noktanın birbirine uzaklığı sonsuza dek en çok $2\delta < \frac14$ olur ve $D$ bu uzaklıkları ikiye katlar, bu yüzden noktalar çakışır.
 3. İkili bir kayan noktalı sayıyı ikiye katlayıp tam kısmı atmak kesindir. Dolayısıyla program, saklanan sayının, yani diyadik bir rasyonel sayının gerçek yörüngesini hesaplar ve bu yörünge, ikili basamak sayısı kadar adım sonra $0$'a ulaşır. Bu yörünge kendini gölgeler ve tipik bir yörünge değildir.
 :::
 
@@ -175,12 +175,12 @@ Dosya Mathlib ile kontrol edildi. `HasDerivAt.iterate` bir sabit nokta ister, ç
 
 ::: solution exr:chao-akm
 1. $X$'in $\mathcal{U}_m$ kümeleriyle bir örtüsü ve $\mathcal{U}_n$ kümeleriyle bir örtüsü, $f^m$ ile geri çekilerek, $\mathcal{U}_{m+n}$ kümelerinden bir örtüye kesişir, dolayısıyla $N(\mathcal{U}_{m+n}) \le N(\mathcal{U}_m) N(\mathcal{U}_n)$. @exr:chao-entropy-power alıştırmasının madde 1'i $\log N(\mathcal{U}_n)$'ye uygulanır.
-2. $\mathcal{U}$, çapı $\varepsilon$'dan küçük açık kümelerden oluşan bir örtü olsun. Bir $(n, \varepsilon)$-ayrılmış kümenin iki noktası hiçbir zaman $\mathcal{U}_n$'nin tek bir kümesinde bulunmaz, dolayısıyla $s(n, \varepsilon) \le N(\mathcal{U}_n)$. Tersine, $\varepsilon$, $\mathcal{U}$'nun bir Lebesgue sayısı olsun. Bir $(n, \frac\varepsilon3)$-geren kümenin bir noktası etrafındaki $\frac\varepsilon3$ yarıçaplı her $d_n$-yuvarı $\mathcal{U}_n$'nin bir kümesinde yer alır, dolayısıyla $N(\mathcal{U}_n) \le r(n, \frac\varepsilon3)$. Limit almak $h(f) = h_{AKM}(f)$ verir.
+2. $\mathcal{U}$, çapı $\varepsilon$'dan küçük açık kümelerden oluşan bir örtü olsun. Bir $(n, \varepsilon)$-ayrılmış kümenin herhangi iki noktası hiçbir zaman $\mathcal{U}_n$'nin aynı kümesinde bulunmaz, dolayısıyla $s(n, \varepsilon) \le N(\mathcal{U}_n)$. Tersine, $\varepsilon$, $\mathcal{U}$'nun bir Lebesgue sayısı olsun. Bir $(n, \frac\varepsilon3)$-geren kümenin bir noktası etrafındaki $\frac\varepsilon3$ yarıçaplı her $d_n$-yuvarı $\mathcal{U}_n$'nin bir kümesinde yer alır, dolayısıyla $N(\mathcal{U}_n) \le r(n, \frac\varepsilon3)$. Limit almak $h(f) = h_{AKM}(f)$ verir.
 3. Bir $h$ eşlenikliği, $X$'in sonlu açık örtülerini $Y$'nin örtülerine gönderir ve $h(\mathcal{U}_n) = (h \mathcal{U})_n$.
 :::
 
 ::: solution exr:chao-lorenz-paper
 1. $x_0, \ldots, x_{p-1}$ bir çevrim olsun. Köşelerde tek taraflı türevlerle zincir kuralına göre, $x_0$'ın her iki yanında $|(g^p)'| > 1$, dolayısıyla yakındaki noktalar uzaklaşır ve çevrim iter. O zaman Lorenz dönüşümünün her çevrimi iter. Bu, Lorenz'in ileri sürdüğü gibi, çekicideki çözümlerin periyodik olmadığını düşündürür.
-2. $(1, 1, 1)$ noktasından, Euler çözümünün $x$ koordinatı, ilk hızlı salınımda, $t = 0.23$'te bile Runge-Kutta çözümününkinden $1$'den fazla farklıdır. Lorenz'inki gibi ikinci mertebeden olan Heun yöntemi $t = 10.5$'e kadar farkı $1$'in altında tutar. Her adım bir hata yapar ve hatalar, başlangıçtaki pertürbasyonlar gibi, $\lambda_1$ hızıyla büyür.
+2. $(1, 1, 1)$ noktasından, Euler çözümünün $x$ koordinatı, ilk hızlı salınımda, daha $t = 0.23$'te Runge-Kutta çözümününkinden $1$'den fazla farklıdır. Lorenz'inki gibi ikinci mertebeden olan Heun yöntemi $t = 10.5$'e kadar farkı $1$'in altında tutar. Her adım bir hata yapar ve hatalar, başlangıçtaki pertürbasyonlar gibi, $\lambda_1$ hızıyla büyür.
 3. Hesaplanmış bir çözüm, zaman-$0.01$ dönüşümünün küçük hatalı bir sözde yörüngesidir. Gölgeleme geçerli olsaydı, çözüm gerçek bir çözüme yakın olurdu ve çekicinin biçimi doğru çıkardı. Lorenz çekicisi orijindeki denge noktasını içerir ve hiperbolik bir küme değildir, bu yüzden @thm:chao-shadowing ve Bowen'in lemması doğrudan uygulanmaz.
 :::

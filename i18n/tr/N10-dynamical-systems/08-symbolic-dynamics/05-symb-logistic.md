@@ -35,7 +35,7 @@ $n$ üzerinden tümevarımla. $n = 1$ için $I_{w_0} = g_{w_0}([0, 1])$ aralığ
 @fig:symb-logistic-cantor içindeki resim, $\mu = 5$ için ilk dört aşamayı gösterir. $I_w$ aralıklarının doğru üzerindeki sırası $w$ ikili sayılarının sırası değildir, çünkü $g_1$ yönü tersine çevirir. $I_1$'in iki alt aralığından $I_{10}$ içinde olanı sağdadır.
 
 ::: figure fig:symb-logistic-cantor {fig=n10-symb-logistic-cantor panels=2 width=1.0}
-$\mu = 5$ için $\Lambda$ kümesi, $a = 0.2764$. (a) $f^2$'nin $\Lambda_1$ üzerindeki grafiği, $1$ yüksekliğinde kesilmiş: dört dik kol, her biri uzunluğu $2$ olan $w$ için bir $I_w$ aralığını $[0, 1]$ üzerine gönderir. (b) $n = 1, \ldots, 4$ için $\Lambda_n$ aşamaları, her birinde $2^n$ aralık. Burada $\Lambda_1$ üzerinde $|f'| \ge \sqrt5$ olur ve $\Lambda_n$ aralıklarının uzunlukları en çok $a \cdot 5^{-(n-1)/2}$ kadardır.
+$\mu = 5$ için $\Lambda$ kümesi, $a = 0.2764$. (a) $f^2$'nin $\Lambda_1$ üzerindeki grafiği, $1$ yüksekliğinde kesilmiş: dört dik dal, her biri uzunluğu $2$ olan $w$ için bir $I_w$ aralığını $[0, 1]$ üzerine gönderir. (b) $n = 1, \ldots, 4$ için $\Lambda_n$ aşamaları, her birinde $2^n$ aralık. Burada $\Lambda_1$ üzerinde $|f'| \ge \sqrt5$ olur ve $\Lambda_n$ aralıklarının uzunlukları en çok $a \cdot 5^{-(n-1)/2}$ kadardır.
 :::
 
 ## Kodlama teoremi
@@ -63,7 +63,7 @@ Kaydırma hakkında ispatlanan her şey artık $f$ için $\Lambda$ üzerinde ge�
 
 ## Güzergâhları hesaplamak
 
-Bir güzergâh, $f$ yinelenerek ve sonuç $\frac12$ ile karşılaştırılarak hesaplanır, çünkü $I_0$, $\frac12$'nin solunda ve $I_1$ sağındadır. Geri yol, yani bir kelimeden onun aralığına gitmek, @lem:symb-intervals ve şu ters kolları kullanır:
+Bir güzergâh, $f$ yinelenerek ve sonuç $\frac12$ ile karşılaştırılarak hesaplanır, çünkü $I_0$, $\frac12$'nin solunda ve $I_1$ sağındadır. Geri yol, yani bir kelimeden onun aralığına gitmek, @lem:symb-intervals ve şu ters dalları kullanır:
 $$ g_0(y) = \frac{1 - \sqrt{1 - 4y/\mu}}{2} , \qquad g_1(y) = \frac{1 + \sqrt{1 - 4y/\mu}}{2} . $$
 
 ::: algorithm alg:symb-itinerary (4'ün ötesinde lojistik dönüşümün güzergâhı ve noktası)
@@ -94,7 +94,7 @@ for k := len(s) - 1; k >= 0; k-- {
 return lo, hi
 ```
 
-Kayan noktalı sayılarla güzergâh hesabı yalnızca sınırlı sayıda adım için güvenilirdir. @eq:symb-expansion gereğince $f^k(x)$'in hatası $c^k$ gibi büyür. Bu yüzden çift duyarlıkta en çok yaklaşık $52 \log 2/\log c$ sembol doğrudur, $\mu = 4.5$ için bu sayı $89$ olur. $c$ yalnızca $|f'|$ için bir alt sınır olduğundan gerçek sayı daha küçüktür, $\mu = 4.5$ için yaklaşık $33$. Geri yolun böyle bir sınırı yoktur, çünkü $c > 1$ iken $g_j$ kolları büzülür.
+Kayan noktalı sayılarla güzergâh hesabı yalnızca sınırlı sayıda adım için güvenilirdir. @eq:symb-expansion gereğince $f^k(x)$'in hatası $c^k$ gibi büyür. Bu yüzden çift duyarlıkta en çok yaklaşık $52 \log 2/\log c$ sembol doğrudur, $\mu = 4.5$ için bu sayı $89$ olur. $c$ yalnızca $|f'|$ için bir alt sınır olduğundan gerçek sayı daha küçüktür, $\mu = 4.5$ için yaklaşık $33$. Geri yolun böyle bir sınırı yoktur, çünkü $c > 1$ iken $g_j$ dalları büzendir.
 
 ::: check chk:symb-logistic
 1. $\mu = 4.5$ için $a$'yı bulun ve $I_0 = [0, \frac13]$ ile $I_1 = [\frac23, 1]$ olduğunu kontrol edin.

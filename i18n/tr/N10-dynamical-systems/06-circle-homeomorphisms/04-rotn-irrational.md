@@ -42,7 +42,7 @@ $H$ azalmayan olduğundan yarı eşlenikliğin her $h^{-1}(t)$ lifi bir nokta ya
 Bir $f$ çember homeomorfizması için, $f^n(I)$ yayları, $n \in \mathbb{Z}$, ikişer ikişer ayrıksa, $I \subseteq \mathbb{S}$ açık yayına $f$ için **gezgin aralık** (wandering interval) denir.
 :::
 
-Yani yay olan her lifin içi bir gezgin aralıktır. Tersine, bir $I$ gezgin aralığı hiçbir yoğun yörüngeyle iki kez kesişmez. Bu yüzden noktalarının yoğun yörüngesi yoktur ve 3. maddedeki $\Omega$ kümesi, bütün gezgin aralıkların birleşiminin tümleyenidir. Ya gezgin aralık yoktur: o zaman her yörünge yoğundur ve $f$, $R_\rho$ ile eşleniktir. Ya da bir tane vardır: o zaman $\Omega$ bir Cantor kümesidir, hiçbir yörünge yoğun değildir ve $h$ her gezgin aralığı bir noktaya çökertir. İkinci durumda $\Omega$'nın noktalarının yörüngeleri $\Omega$ içinde yoğundur ve öbür yörüngeler boşluklardan geçerek $\Omega$'ya yaklaşır.
+Yani yay olan her lifin içi bir gezgin aralıktır. Tersine, bir $I$ gezgin aralığı hiçbir yoğun yörüngeyle iki kez kesişmez. Bu yüzden noktalarının yoğun yörüngesi yoktur ve 3. maddedeki $\Omega$ kümesi, bütün gezgin aralıkların birleşiminin tümleyenidir. Ya gezgin aralık yoktur: o zaman her yörünge yoğundur ve $f$, $R_\rho$ ile eşleniktir. Ya da en az bir gezgin aralık vardır: o zaman $\Omega$ bir Cantor kümesidir, hiçbir yörünge yoğun değildir ve $h$ her gezgin aralığı bir noktaya çökertir. İkinci durumda $\Omega$'nın noktalarının yörüngeleri $\Omega$ içinde yoğundur ve öbür yörüngeler boşluklardan geçerek $\Omega$'ya yaklaşır.
 
 Dönme sayısı rasyonel olan bir dönüşümde de çeken bir çevrim ile iten bir çevrim arasındaki yaylar gezgin aralık içerebilir. Kavram en çok $\rho$ irrasyonel olduğunda önem taşır.
 
@@ -57,7 +57,7 @@ Her irrasyonel $\alpha$ için, $\rho(f) = \alpha$ olan ve gezgin aralığı bulu
 ::: proof
 $\theta \in [0, 1)$ için
 $$ g(\theta) = (1 - L) \theta + \sum \{ \ell_n : 0 \le \{ n\alpha \} < \theta \} , $$
-olsun. Burada $\{ \cdot \}$ kesirli kısımdır. $g$ fonksiyonu kesin artandır ve $\theta = \{ n\alpha \}$ noktasında $\ell_n$ kadar sıçrar: $g(\theta^-)$ değerinden sağdan alınan $g(\theta^-) + \ell_n$ değerine geçer. $I_n$, bu iki değer arasındaki açık aralık olsun. $I_n$ yayları ayrıktır ve toplam uzunlukları $L$'dir. $f$'yi, $g$'nin görüntüsünün kapanışı olan $C$ üzerinde, argümanlar $1$ modülünde alınarak $f(g(\theta)) = g(\theta + \alpha)$ ile tanımlayın. Her $I_n$ üzerinde ise $f$, $I_n$'i $I_{n+1}$'e götüren artan afin dönüşüm olsun. $f$ artandır ve örtendir, dolayısıyla bir çember homeomorfizmasıdır. $f^k(I_n) = I_{n+k}$ olduğundan her $I_n$ bir gezgin aralıktır.
+olsun. Burada $\{ \cdot \}$ kesirli kısımdır. $g$ fonksiyonu kesin artandır ve $\theta = \{ n\alpha \}$ noktasında $\ell_n$ kadar sıçrar: $g(\theta^-)$ değerinden sağdan alınan $g(\theta^-) + \ell_n$ değerine geçer. $I_n$, bu iki değer arasındaki açık aralık olsun. $I_n$ yayları ayrıktır ve toplam uzunlukları $L$'dir. $f$'yi, $g$'nin görüntüsünün kapanışı olan $C$ üzerinde, argümanlar $1$ modülünde alınarak $f(g(\theta)) = g(\theta + \alpha)$ ile tanımlayın. Her $I_n$ üzerinde ise $f$, $I_n$'i $I_{n+1}$'in üzerine götüren artan afin dönüşüm olsun. $f$ artandır ve örtendir, dolayısıyla bir çember homeomorfizmasıdır. $f^k(I_n) = I_{n+k}$ olduğundan her $I_n$ bir gezgin aralıktır.
 
 $\theta \mapsto g(\theta)$ dönüşümünün tersi, her $\overline{I_n}$ üzerinde sabit olan, azalmayan sürekli bir $h$ dönüşümüdür ve $h \circ f = R_\alpha \circ h$ sağlanır. Böylece, derecesi $1$ olan ve yalnızca monoton olan bir dönüşüm için @prop:rotn-conjugacy ispatındaki argümanla (@exr:rotn-semiconjugate-rho) $\rho(f) = \rho(R_\alpha) = \alpha$ olur. $\Omega$ kümesi $I_n$'lerin birleşiminin tümleyenidir. $R_\alpha$ altında $0$ noktasının yörüngesi yoğun olduğundan bu kümenin içi yoktur. $C^1$ sürümü için $I_n$ üzerindeki afin dönüşümler, türevi iki uçta $1$ olan ve içeride $\ell_{n+1}/\ell_n$ değerine yakın olan difeomorfizmalarla değiştirilir. $\ell_{n+1}/\ell_n \to 1$ koşulu, türevi $\Omega$'nın noktalarında sürekli yapar. Ayrıntıları atlıyoruz, bunlar [@denjoy1932] içindedir.
 :::
@@ -69,7 +69,7 @@ $\alpha = (\sqrt5 - 1)/2$ için Denjoy yapısı. $\ell_n = c/((|n| + 2)(|n| + 3)
 :::
 
 ::: figure fig:rotn-semiconjugacy {fig=n10-rotn-semiconjugacy panels=1 width=0.6}
-@fig:rotn-denjoy içindeki Denjoy örneğinin $h \circ f = R_\alpha \circ h$ sağlayan $h$ yarı eşlenikliği. Her gezgin aralık $I_n$ üzerinde $\{ n\alpha \}$ değerinde sabittir ve yalnızca $\Omega$ Cantor kümesi üzerinde artar. Basamaklar $|n| \le 40$ için çizilmiştir ve $[0, 1]$ uzunluğunun $\frac12 - \frac{2c}{43} = 0.47$ kadarını kaplar.
+@fig:rotn-denjoy içindeki Denjoy örneğinin $h \circ f = R_\alpha \circ h$ eşitliğini sağlayan $h$ yarı eşlenikliği. Her gezgin aralık $I_n$ üzerinde $\{ n\alpha \}$ değerinde sabittir ve yalnızca $\Omega$ Cantor kümesi üzerinde artar. Basamaklar $|n| \le 40$ için çizilmiştir ve $[0, 1]$ uzunluğunun $\frac12 - \frac{2c}{43} = 0.47$ kadarını kaplar.
 :::
 
 Denjoy örneği çok daha fazla pürüzsüzleştirilemez. @sec:rotn-denjoy kısmında, dönme sayısı irrasyonel olan bir $C^2$ difeomorfizmasının gezgin aralığı olmadığı gösterilir.

@@ -14,7 +14,7 @@ $x$, $p$ periyotlu bir periyodik nokta olsun ve $J_x$, @prop:erg-periodic-integr
 :::
 
 ::: exercise exr:erg-identity-integrals {level=1}
-1. $\{1, \ldots, m\}$ sonlu kümesinin birim dönüşümün bütün değişmez integrallerini bulun.
+1. $\{1, \ldots, m\}$ sonlu kümesinin birim dönüşümünün bütün değişmez integrallerini bulun.
 2. Pozitif olan ve $J(1) = 1$ sağlayan her doğrusal $J \colon C(X) \to \mathbb{R}$ dönüşümünün, $X$ üzerindeki birim dönüşümün bir değişmez integrali olduğunu gösterin. Birim dönüşüm ne zaman tek türlü ergodiktir?
 :::
 

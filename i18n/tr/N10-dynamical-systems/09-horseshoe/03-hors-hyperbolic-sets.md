@@ -6,11 +6,11 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Hiperbolik bir sabit noktanın kararlı ve kararsız bir yönü vardır (@def:hgr-hyperbolic-fixed-point). At nalının $\Lambda$ kümesinin her noktasında böyle yönler vardır ve bunlar bütün noktalarda aynıdır: türev dikey vektörleri $3$ ile daraltır, yatay vektörleri $3$ ile uzatır. Bu kısım fikri bir değişmez küme için kesin hâle getirir, koniler ile bir test verir ve testi at nalına ve kedi dönüşümüne uygular.
+Hiperbolik bir sabit noktanın kararlı ve kararsız bir yönü vardır (@def:hgr-hyperbolic-fixed-point). At nalının $\Lambda$ kümesinin her noktasında böyle yönler vardır ve bunlar bütün noktalarda aynıdır: türev düşey vektörleri üçte birine daraltır, yatay vektörleri $3$ katına uzatır. Bu kısım fikri bir değişmez küme için kesin hâle getirir, koniler ile bir test verir ve testi at nalına ve kedi dönüşümüne uygular.
 
 ## Tanım
 
-$f$, $\mathbb{R}^n$ içindeki açık bir $U$ kümesinden açık bir kümeye bir difeomorfizma olsun, ya da türevi bir yükseltmenin türevi olan bir $T^2$ simit difeomorfizması olsun (@def:sst-cat-map). Her $n \in \mathbb{Z}$ için $Df^n(p)$, $f^n$'nin $p$'deki türevi olsun. Böylece $Df^{-n}(p)$, $f^{-n}$'nin $p$'deki türevidir.
+$f$, $\mathbb{R}^n$ içindeki açık bir $U$ kümesinden açık bir küme üzerine bir difeomorfizma olsun, ya da türevi bir yükseltmenin türevi olan bir $T^2$ simit difeomorfizması olsun (@def:sst-cat-map). Her $n \in \mathbb{Z}$ için $Df^n(p)$, $f^n$'nin $p$'deki türevi olsun. Böylece $Df^{-n}(p)$, $f^{-n}$'nin $p$'deki türevidir.
 
 ::: definition def:hors-hyperbolic-set (Hiperbolik küme)
 $f(\Lambda) = \Lambda$ olan kompakt bir $\Lambda \subset U$ kümesi verilsin. $C \ge 1$ ve $0 < \lambda < 1$ sabitleri ve her $p \in \Lambda$ için aşağıdakileri sağlayan bir $\mathbb{R}^n = E^s_p \oplus E^u_p$ ayrışımı varsa $\Lambda$ kümesine $f$'nin bir **hiperbolik küme**si (hyperbolic set) denir:
@@ -21,13 +21,13 @@ $f(\Lambda) = \Lambda$ olan kompakt bir $\Lambda \subset U$ kümesi verilsin. $C
 
 @thm:hgr-adapted-norm gereğince hiperbolik bir $p$ sabit noktası $\{ p \}$ hiperbolik kümesini verir. Bir dönüşümün hiperbolik periyodik noktasının yörüngesi de (@def:hgr-hyperbolic-fixed-point) aynı biçimde bir hiperbolik kümedir. $C$ sabiti norma bağlıdır. Koşul norma bağlı değildir, çünkü $\mathbb{R}^n$ üzerindeki bütün normlar denktir.
 
-At nalında $\Lambda$'nın her noktasındaki türev, elemanları $\pm 3$ ve $\pm \frac13$ olan köşegen matristir. Kısım 9.1'deki pürüzsüz bükümle $f$, $\Lambda$'nın yakınında, $V_0$ ve $V_1$'in komşuluklarında @eq:hors-map eşitliğindeki afin formüllerle verilen bir difeomorfizmadır. Böylece $\Lambda$ bir hiperbolik kümedir: $E^u_p$ yatay, $E^s_p$ dikey, $C = 1$ ve $\lambda = \frac13$'tür.
+At nalında $\Lambda$'nın her noktasındaki türev, elemanları $\pm 3$ ve $\pm \frac13$ olan köşegen matristir. Kısım 9.1'deki pürüzsüz bükümle $f$, $\Lambda$'nın yakınında, $V_0$ ve $V_1$'in komşuluklarında @eq:hors-map eşitliğindeki afin formüllerle verilen bir difeomorfizmadır. Böylece $\Lambda$ bir hiperbolik kümedir: $E^u_p$ yatay, $E^s_p$ düşey, $C = 1$ ve $\lambda = \frac13$'tür.
 
 ::: theorem thm:hors-hyperbolic (Hiperbolik kümenin ayrışımı)
 $\Lambda$, $f$'nin bir hiperbolik kümesi olsun.
 1. Her $p \in \Lambda$ için $E^s_p$, $n \to \infty$ iken $Df^n(p) v$'nin sınırlı kaldığı $v$ vektörlerinin kümesidir. $E^u_p$ ise $Df^{-n}(p) v$'nin sınırlı kaldığı vektörlerin kümesidir. Özel olarak ayrışım tektir.
 2. $E^s_p$ ve $E^u_p$ alt uzayları $p \in \Lambda$ noktasına sürekli olarak bağlıdır.
-3. $v = v_s + v_u$, $v_s \in E^s_p$, $v_u \in E^u_p$ ve $p \in \Lambda$ olduğunda $\lVert v_s \rVert \le K \lVert v \rVert$ ve $\lVert v_u \rVert \le K \lVert v \rVert$ olan bir $K$ sabiti vardır.
+3. Öyle bir $K$ sabiti vardır ki $v = v_s + v_u$, $v_s \in E^s_p$, $v_u \in E^u_p$ ve $p \in \Lambda$ olduğunda her zaman $\lVert v_s \rVert \le K \lVert v \rVert$ ve $\lVert v_u \rVert \le K \lVert v \rVert$ olur.
 :::
 
 ::: proof
@@ -56,7 +56,7 @@ O zaman $\Lambda$ bir hiperbolik kümedir; maksimum normunda $C = 1$ ve $\lambda
 :::
 
 ::: proof
-$p \in \Lambda$ ve $n \ge 0$ için $K_n(p) = Df^n(f^{-n}(p))\, C^u$ olsun. $f^{-n-1}(p)$ noktasındaki (U) koşulu $K_{n+1}(p) \subset K_n(p)$ verir ve $K_0(p) = C^u$'dur. Her $K_n(p)$, $0$'dan geçen doğruların kapalı bir birleşimidir ve $C^u$ içindeki böyle her doğru $\{ v_1 = 1 \}$ doğrusunu tek bir noktada keser. Bu yüzden $K_n(p) \cap \{ v_1 = 1 \}$ kümeleri kompakt, boş olmayan ve iç içedir. Dolayısıyla $E^u_p = \bigcap_n K_n(p)$ bir doğru içerir.
+$p \in \Lambda$ ve $n \ge 0$ için $K_n(p) = Df^n(f^{-n}(p))\, C^u$ olsun. $f^{-n-1}(p)$ noktasındaki (U) koşulu $K_{n+1}(p) \subset K_n(p)$ verir ve $K_0(p) = C^u$'dur. Her $K_n(p)$, $0$'dan geçen doğruların kapalı bir birleşimidir ve $C^u$ içindeki böyle her doğru $\{ v_1 = 1 \}$ doğrusunu tek bir noktada keser. Bu yüzden $K_n(p) \cap \{ v_1 = 1 \}$ kümeleri kompakttır, boş değildir ve iç içedir. Dolayısıyla $E^u_p = \bigcap_n K_n(p)$ bir doğru içerir.
 
 $v \in E^u_p$ olsun. Her $n$ için $Df^{-n}(p) v$ vektörü $C^u$ içindedir ve (U)'nun $n$ kez uygulanması $\lvert v_1 \rvert \ge \mu^n \lvert (Df^{-n}(p) v)_1 \rvert$ verir. $C^u$ içinde norm birinci koordinattır, bu yüzden
 $$ \lVert Df^{-n}(p) v \rVert \le \mu^{-n} \lVert v \rVert \qquad (v \in E^u_p , \ n \ge 0) . $$ {#eq:hors-cone-bound}

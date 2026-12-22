@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir model hiçbir zaman tam değildir ve ondan çıkarılan bir sonuç, ancak modelin küçük bir değişikliğine dayanıyorsa işe yarar. Bu kısım, dönüşümler için “küçük değişiklik” ve “dayanmak” kavramlarını kesinleştirir ve bir değişikliğin büyüklüğünün türevlerle ölçülmesi gerektiğini gösterir.
+Bir model hiçbir zaman tam değildir ve ondan çıkarılan bir sonuç, ancak modeldeki küçük bir değişiklikten sonra da geçerli kalıyorsa işe yarar. Bu kısım, dönüşümler için “küçük değişiklik” ve “geçerli kalmak” kavramlarını kesinleştirir ve bir değişikliğin büyüklüğünün türevlerle ölçülmesi gerektiğini gösterir.
 
 ## $C^1$ uzaklığı
 
@@ -46,7 +46,7 @@ $C^1$ uzaklığı böyle dönüşümleri engeller, çünkü türevdeki küçük 
 
 ## Bölümün planı
 
-@sec:sst-persistence, hiperbolik bir sabit noktanın dönüşümün küçük bir $C^1$ değişikliğine dayandığını gösterir ve bu, bir aralıkta yapısal kararlılık verir. Simidin kedi dönüşümü (@sec:sst-cat-map) ve çemberin genişleyen dönüşümleri (@sec:sst-expanding) sonsuz sayıda periyodik noktaya sahiptir ve buna rağmen kararlıdır. Son iki kısım, düzlemdeki ve yüzeylerdeki akışları (@sec:sst-peixoto) ve bütün boyutlardaki Morse-Smale sistemlerini (@sec:sst-morse-smale) ele alır.
+@sec:sst-persistence, hiperbolik bir sabit noktanın dönüşümün küçük bir $C^1$ değişikliğinde varlığını sürdürdüğünü gösterir ve bu, bir aralıkta yapısal kararlılık verir. Simidin kedi dönüşümü (@sec:sst-cat-map) ve çemberin genişleyen dönüşümleri (@sec:sst-expanding) sonsuz sayıda periyodik noktaya sahiptir ve buna rağmen kararlıdır. Son iki kısım, düzlemdeki ve yüzeylerdeki akışları (@sec:sst-peixoto) ve bütün boyutlardaki Morse-Smale sistemlerini (@sec:sst-morse-smale) ele alır.
 
 ::: check chk:sst-idea
 1. $[0, 1]$ üzerinde $f(x) = x^2$ ve $g(x) = x^2 + 0.1x$ için $d_1(f, g)$ değerini bulun.

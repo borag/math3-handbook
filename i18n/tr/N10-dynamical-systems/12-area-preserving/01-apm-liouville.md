@@ -12,10 +12,10 @@ A2'deki standart alterne form $\omega$'nın matrisidir. $m = 1$ için $(H_p, -H_
 
 @fig:apm-opening içindeki tekmelenen rotor, böyle sistemlerin bir limitidir. $K \sin\theta$ kuvveti, tam sayı zamanlarında kısa vuruşlar hâlinde etki eder. Periyot dönüşümü şudur:
 $$ T_K(\theta, r) = (\theta + r + K\sin\theta, \ r + K\sin\theta) . $$ {#eq:apm-standard}
-Bu dönüşüm, $(\theta, r) \mapsto (\theta, r + K\sin\theta)$ tekmesinin $(\theta, r) \mapsto (\theta + r, r)$ serbest hareketiyle bileşkesidir. Her biri Jacobi determinantı $1$ olan bir kaymadır, bu yüzden $T_K$'nin determinantı her yerde $1$'dir. @fig:apm-area, iki daireyi $T_{0.97}$ altında izler.
+Bu dönüşüm, $(\theta, r) \mapsto (\theta, r + K\sin\theta)$ tekmesinin $(\theta, r) \mapsto (\theta + r, r)$ serbest hareketiyle bileşkesidir. Her biri Jacobi determinantı $1$ olan bir kaymadır, bu yüzden $T_K$'nin determinantı her yerde $1$'dir. @fig:apm-area, iki diski $T_{0.97}$ altında izler.
 
 ::: figure fig:apm-area {fig=n10-apm-area panels=2 width=1.0}
-$K = 0.97$ için düzlemde daireler ve $T_K$ altındaki görüntüleri. (a)~$(\pi - 1, 0)$ merkezli $0.4$ yarıçaplı daire ve $T_K, \dots, T_K^5$ altındaki görüntüleri. Görüntüler $(\pi, 0)$ etrafında saat yönünde döner ve kayar. (b)~$(0.5, 0.2)$ merkezli $0.3$ yarıçaplı daire ve $T_K, T_K^2, T_K^3$ altındaki görüntüleri. Görüntüler $(0, 0)$ noktasından geçen bir eğri boyunca uzayarak, dairenin genişliğinin üç katından uzun bir iğneye dönüşür. Her görüntünün alanı, üç basamağa kadar, kendi dairesinin alanına eşittir.
+$K = 0.97$ için düzlemde diskler ve $T_K$ altındaki görüntüleri. (a)~$(\pi - 1, 0)$ merkezli $0.4$ yarıçaplı disk ve $T_K, \dots, T_K^5$ altındaki görüntüleri. Görüntüler $(\pi, 0)$ etrafında saat yönünde döner ve yamulur. (b)~$(0.5, 0.2)$ merkezli $0.3$ yarıçaplı disk ve $T_K, T_K^2, T_K^3$ altındaki görüntüleri. Görüntüler $(0, 0)$ noktasından geçen bir eğri boyunca uzayarak, diskin genişliğinin üç katından uzun bir iğneye dönüşür. Her görüntünün alanı, üç basamağa kadar, kendi diskinin alanına eşittir.
 :::
 
 ::: definition def:apm-area-preserving (Alan koruyan dönüşüm)
@@ -55,7 +55,7 @@ Bu eşitlik @lem:apm-flow-omega ve $\omega(\mathbf{F}, \mathbf{F}) = 0$ eşitli�
 ::: example ex:apm-oscillators (İki osilatör)
 $\nu_1, \nu_2 > 0$ için $H = \frac12 (p_1^2 + \nu_1^2 q_1^2) + \frac12 (p_2^2 + \nu_2^2 q_2^2)$ olsun. Her $(q_k, p_k)$ ikilisi, $\nu_k$ açısal hızıyla bir elips üzerinde döner ve bir yörünge, $2\pi/\nu_1$ süre sonra $p_1 > 0$ olarak $q_1 = 0$ kesitine döner. $\beta = 2\pi\nu_2/\nu_1$ olsun. O zaman $P$ şudur:
 $$ P(q_2, p_2) = \Big( q_2 \cos\beta + \frac{p_2}{\nu_2} \sin\beta , \ -\nu_2 q_2 \sin\beta + p_2 \cos\beta \Big) , $$
-ve determinantı $\cos^2\beta + \sin^2\beta = 1$'dir. Kesit, $\frac12 (p_2^2 + \nu_2^2 q_2^2) < E$ dairesidir ve $P$, her $p_2^2 + \nu_2^2 q_2^2 = c$ elipsini $\beta$ açısıyla döndürür. $\nu_2/\nu_1$ rasyonel ise $P$'nin her yörüngesi periyodiktir. Değilse her yörünge, @thm:orb-irrational-rotation içindeki dönmelerde olduğu gibi kendi elipsinde yoğundur.
+ve determinantı $\cos^2\beta + \sin^2\beta = 1$'dir. Kesit, $\frac12 (p_2^2 + \nu_2^2 q_2^2) < E$ diskidir ve $P$, her $p_2^2 + \nu_2^2 q_2^2 = c$ elipsini $\beta$ açısıyla döndürür. $\nu_2/\nu_1$ rasyonel ise $P$'nin her yörüngesi periyodiktir. Değilse her yörünge, @thm:orb-irrational-rotation içindeki dönmelerde olduğu gibi kendi elipsinde yoğundur.
 :::
 
 Bu osilatörler integrallenebilir bir sistemdir: ikinci bir ilk integral olan $\frac12 (p_2^2 + \nu_2^2 q_2^2)$, kesiti değişmez eğrilere ayırır. İki osilatörün küçük bir bağlaşımı bu integrali bozar. @sec:apm-chaos kısmı, böyle bağlaşık bir sistemin kesitini gösterir. Orada değişmez eğriler bazı yerlerde varlığını korur, başka yerlerde ise yerini kaotik bir denize bırakır.

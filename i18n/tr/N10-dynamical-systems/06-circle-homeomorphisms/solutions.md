@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:rotn-irrational
 1. Hayır. $\sqrt2 - 1$ sayısı irrasyonel bir sayıdır ve @thm:rotn-rational gereğince böyle bir dönüşümün periyodik noktası yoktur.
-2. $h \circ f = R_\rho \circ h$ olacak biçimde bir eşleniklik $h$, $x$'in yörüngesini $h(x)$'in yörüngesine gönderir ve bu yörünge @thm:orb-irrational-rotation gereğince yoğundur. $h^{-1}$ homeomorfizması yoğun bir kümeyi yoğun bir kümeye gönderir.
+2. $h \circ f = R_\rho \circ h$ olacak biçimde bir eşleniklik $h$, $x$'in yörüngesini $h(x)$'in yörüngesinin üzerine gönderir ve bu yörünge @thm:orb-irrational-rotation gereğince yoğundur. $h^{-1}$ homeomorfizması yoğun bir kümeyi yoğun bir kümenin üzerine gönderir.
 3. @thm:rotn-poincare gereğince $\omega(x) = \Omega$ olur. Bu küme, $I_n$ yayları çıkarılınca kalan Cantor kümesidir. $x$ noktasının kendisi bu kümede değildir.
 :::
 
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:rotn-rotation-of-rotation
 1. $F'(x) = 1 + 8\pi\varepsilon \cos 8\pi x \ge 1 - 8\pi\varepsilon \ge 0$ olur ve $[0, 1]$ aralığında en çok sonlu sayıda sıfırı vardır, bu yüzden $F$ artandır ve $F(x + 1) = F(x) + 1$. @lem:rotn-lift gereğince $F$ bir çember homeomorfizmasının yükseltmesidir. $\sin(8\pi x + 2\pi) = \sin 8\pi x$ olduğundan $F(x + \frac14) = x + \frac12 + \varepsilon \sin 8\pi x = F(x) + \frac14$ olur.
 2. $F(0) = \frac14$ ve birinci maddeden $F(\frac14) = \frac12$, $F(\frac12) = \frac34$ ve $F(\frac34) = 1$ bulunur. Böylece $F^4(0) = 1$, $F^{4n}(0) = n$ ve $\rho(F) = \frac14$ olur.
-3. $G(x) = F(x) - \frac14 = x + \varepsilon \sin 8\pi x$ olsun. Birinci maddeden $F$, $G$'nin ardından $\frac14$ kadar öteleme uygulanmış hâlidir ve bu öteleme  değişmelidir, bu yüzden $F^4(x) = G^4(x) + 1$ olur. $G$ dönüşümü $0$ ve $\frac18$ noktalarını sabit tutar, artandır ve $(0, \frac18)$ aralığında $G(x) > x$ sağlar. Dolayısıyla bu aralığı kendi içine gönderir ve $G^4(\frac{1}{16}) > \frac{1}{16}$ olur. Buradan $F^4(\frac{1}{16}) \ne \frac{1}{16} + 1$ bulunur ve @thm:rotn-rational gereğince bu nokta periyodik değildir. $R_{1/4}$ için her nokta periyodiktir ve bir eşleniklik periyodik noktaları periyodik noktalara gönderir (@thm:orb-conjugacy-keeps), bu yüzden $f$, $R_{1/4}$ ile eşlenik değildir.
+3. $G(x) = F(x) - \frac14 = x + \varepsilon \sin 8\pi x$ olsun. Birinci maddeden $F$, $G$'nin ardından $\frac14$ kadar öteleme uygulanmış hâlidir ve bu öteleme $G$ ile değişmelidir, bu yüzden $F^4(x) = G^4(x) + 1$ olur. $G$ dönüşümü $0$ ve $\frac18$ noktalarını sabit tutar, artandır ve $(0, \frac18)$ aralığında $G(x) > x$ sağlar. Dolayısıyla bu aralığı kendi içine gönderir ve $G^4(\frac{1}{16}) > \frac{1}{16}$ olur. Buradan $F^4(\frac{1}{16}) \ne \frac{1}{16} + 1$ bulunur ve @thm:rotn-rational gereğince bu nokta periyodik değildir. $R_{1/4}$ için her nokta periyodiktir ve bir eşleniklik periyodik noktaları periyodik noktalara gönderir (@thm:orb-conjugacy-keeps), bu yüzden $f$, $R_{1/4}$ ile eşlenik değildir.
 :::
 
 ::: solution exr:rotn-sine-lift
@@ -119,7 +119,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rotn-lean
-Mathlib, $\alpha$ kadar ötelemenin öteleme sayısının $\alpha$ olduğunu (`translationNumber_translate`), bir kuvvetin öteleme sayısının katı olduğunu (`translationNumber_pow`) ve tersinir bir elemanla eşlemenin öteleme sayısını değiştirmediğini (`translationNumber_conj_eq`) ispatlar. Sonuncusu, yükseltmeler için @prop:rotn-conjugacy önermesidir. Üç teorem yeniden yazmayla çıkar. Dosya Mathlib ile kontrol edildi.
+Mathlib, $\alpha$ kadar ötelemenin öteleme sayısının $\alpha$ olduğunu (`translationNumber_translate`), bir kuvvetin öteleme sayısının, öteleme sayısının o kadar katı olduğunu (`translationNumber_pow`) ve tersinir bir elemanla eşleniğe geçmenin öteleme sayısını değiştirmediğini (`translationNumber_conj_eq`) ispatlar. Sonuncusu, yükseltmeler için @prop:rotn-conjugacy önermesidir. Üç teorem yeniden yazmayla çıkar. Dosya Mathlib ile kontrol edildi.
 
 ```lean
 import Mathlib
@@ -152,7 +152,7 @@ theorem tau_conj_translate (h : CircleDeg1Liftˣ) (α : ℝ) :
 ::: solution exr:rotn-rational-alternate
 1. $f^q(x) = x$ ise $f^q \circ f = f \circ f^q$ eşitliğine $x$ noktasında zincir kuralı uygulanınca $(f^q)'(f(x)) f'(x) = f'(x) (f^q)'(x)$ elde edilir ve $f'(x) \ne 0$'dır. Bu, @prop:orb-cycle-derivative önermesidir.
 2. @thm:rotn-rational gereğince $\pi(x)$ noktası ancak ve ancak $F^q(x) = x + p$, yani $g(x) = 0$ ise periyodiktir. Bir sıfırda $g'(x) = (F^q)'(x) - 1 \ne 0$ olur, dolayısıyla sıfır basittir ve $g$ orada işaret değiştirir. Ardışık iki sıfır arasında $g$ tek işaretlidir, bu yüzden $g$ bir sıfırdan yukarı geçiyorsa bir sonrakinden aşağı geçer ve $g'$ türevinin işareti sırayla değişir.
-3. $(f^q)' > 0$ olduğundan bir periyodik nokta, $0 < (f^q)' < 1$ yani $g' < 0$ ise çekendir, $g' > 0$ ise itendir. İkinci maddeden iki tür çember boyunca sırayla art arda gelir. $g$ fonksiyonu $1$ periyotlu olduğundan $[0, 1)$ aralığındaki sıfır sayısı çifttir ve yarısı her türdendir. Birinci maddeden bir yörüngenin $q$ noktasının hepsi aynı türdendir, bu yüzden çeken yörünge sayısı iten yörünge sayısına eşittir. @fig:rotn-periodic içindeki resimde dolu beş nokta ile boş beş nokta sırayla art arda gelir.
+3. $(f^q)' > 0$ olduğundan bir periyodik nokta, $0 < (f^q)' < 1$ yani $g' < 0$ ise çekendir, $g' > 0$ ise itendir. İkinci maddeden iki tür çember boyunca sırayla art arda gelir. $g$ fonksiyonu $1$ periyotlu olduğundan $[0, 1)$ aralığındaki sıfır sayısı çifttir ve yarısı bir türden, yarısı öbür türdendir. Birinci maddeden bir yörüngenin $q$ noktasının hepsi aynı türdendir, bu yüzden çeken yörünge sayısı iten yörünge sayısına eşittir. @fig:rotn-periodic içindeki resimde dolu beş nokta ile boş beş nokta sırayla art arda gelir.
 :::
 
 ::: solution exr:rotn-order

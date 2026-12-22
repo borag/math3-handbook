@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir boyutta, çeken bir sabit noktada rezonans yoktur ve doğrusal kısma olan eşlenikliğin bir formülü vardır. Koenigs bu formülü 1884 yılında buldu [@koenigs1884]: $x$'in yörüngesini sabit noktaya doğru izleyin ve onu çarpanın kuvvetleriyle ölçekleyin.
 
 ::: theorem thm:hgr-koenigs (Koenigs doğrusallaştırması)
-$f$, $\mathbb{R}$ içinde $0$ yakınında tanımlı, $f(0) = 0$ ve $f'(0) = \lambda$ olan bir $C^2$ dönüşümü olsun; burada $0 < |\lambda| < 1$. O zaman bir $[-r, r]$ aralığında şu limit düzgün olarak vardır:
+$f$, $\mathbb{R}$ içinde $0$ yakınında tanımlı, $f(0) = 0$ ve $f'(0) = \lambda$ olan bir $C^2$ dönüşümü olsun; burada $0 < |\lambda| < 1$. O zaman bir $[-r, r]$ aralığında şu limit vardır ve yakınsama düzgündür:
 $$ \varphi(x) = \lim_{n \to \infty} \frac{f^n(x)}{\lambda^n} $$ {#eq:hgr-koenigs}
 Ayrıca $\varphi$ görüntüsü üzerine bir $C^1$ difeomorfizmasıdır, $\varphi(0) = 0$ ve $\varphi'(0) = 1$ olur ve şu eşitlik geçerlidir:
 $$ \varphi(f(x)) = \lambda \, \varphi(x) . $$ {#eq:hgr-schroeder}
@@ -57,10 +57,10 @@ dolayısıyla $a = 4$ ve $b = \frac{32}{3}$ olur. Her katsayı, baş çarpanı $
 $\varphi$ fonksiyonu teoremdeki aralığın ötesine uzanır. $\varphi(x) = \lambda^{-k} \varphi(f^k(x))$ formülü, $f^k(x)$'i $0$ yakınına getirecek kadar büyük bir $k$ ile, $\varphi$'yi $0$'ın bütün çekim havzasında tanımlar. Bu havza $(-1, \frac12)$ aralığıdır. $(-\frac14, \frac12)$ üzerinde $f$ artandır, $\varphi$ ise $(\varphi(-\frac14), \infty)$ üzerine bir difeomorfizmadır ve $\varphi(-\frac14) = -0.098227$ olur. $x$ iten $\frac12$ noktasına yakınsadıkça $x$'in yörüngesi $\frac12$ yakınında oyalanır ve $\varphi(x)$ değeri sonsuza ıraksar. $-\frac14$ kritik noktasında $\varphi'$ türevi sıfır olur, çünkü $f'(-\frac14) = 0$ ispattaki çarpımın bir çarpanıdır. @fig:hgr-koenigs içindeki resim $\varphi$'yi ve eşlenikliği çizer.
 
 ::: figure fig:hgr-koenigs {fig=n10-hgr-koenigs panels=2 width=1.0}
-$f(x) = x/2 + x^2$ için Koenigs fonksiyonu. (a) $\varphi$'nin $(-1, \frac12)$ havzası üzerindeki grafiği, $4$ yüksekliğinde kesilmiştir. $0$ yakınındaki kübik yaklaşımı $x + 4x^2 + \frac{32}{3} x^3$ kesik çizgiyle gösterilmiştir. $f(-\frac12 - x) = f(x)$ olduğundan grafik $-\frac14$ kritik noktasına göre simetriktir ve iki ucunda da sınırsız büyür. (b) $f$'nin $x_0 = 0.4$ noktasından başlayan yörüngesi (siyah) ve onun görüntüsü $\varphi(x_n) = \varphi(x_0)/2^n$ (vurgu rengi), $n$'ye karşı logaritmik ölçekte. Görüntü bir doğru üzerindedir. Yörünge ise $x_n$, $0$'a yakınsarken bu doğruya yaklaşır.
+$f(x) = x/2 + x^2$ için Koenigs fonksiyonu. (a) $\varphi$'nin $(-1, \frac12)$ havzası üzerindeki grafiği, $4$ yüksekliğinde kesilmiştir. $0$ yakınındaki kübik yaklaşımı $x + 4x^2 + \frac{32}{3} x^3$ kesik çizgiyle gösterilmiştir. $f(-\frac12 - x) = f(x)$ olduğundan grafik $-\frac14$ kritik noktasına göre simetriktir ve iki ucunda da sınırsız büyür. (b) $f$'nin $x_0 = 0.4$ noktasından başlayan yörüngesi (siyah) ve onun görüntüsü $\varphi(x_n) = \varphi(x_0)/2^n$ (vurgulu), $n$'ye karşı logaritmik ölçekte. Görüntü bir doğru üzerindedir. Yörünge ise $x_n$, $0$'a yakınsarken bu doğruya yaklaşır.
 :::
 
-Koenigs teoremi, $0 < |\lambda| < 1$ olan karmaşık düzlemin holomorf dönüşümleri için de aynı ispatla geçerlidir ve bu durumda $\varphi$ holomorf olur. Bu teorem, karmaşık dinamiğin yerel teorisinin başlangıç noktasıdır. Bu teoride $|\lambda| = 1$ durumu, $\lambda = e^{2\pi i \theta}$ içindeki $\theta$ sayısının kesirlerle ne kadar iyi yaklaşıldığına dair sayı teorisi sorularına götürür.
+Koenigs teoremi, karmaşık düzlemin $0 < |\lambda| < 1$ olan holomorf dönüşümleri için de aynı ispatla geçerlidir ve bu durumda $\varphi$ holomorf olur. Bu teorem, karmaşık dinamiğin yerel teorisinin başlangıç noktasıdır. Bu teoride $|\lambda| = 1$ durumu, $\lambda = e^{2\pi i \theta}$ içindeki $\theta$ sayısının kesirlerle ne kadar iyi yaklaşıldığına dair sayı teorisi sorularına götürür.
 
 ::: check chk:hgr-koenigs
 1. $0 < \lambda < 1$ için $f(x) = \lambda x / (1 + x)$ fonksiyonunun Koenigs fonksiyonunu bulun. (İpucu: $1/f(x)$ ifadesini düşünün.)

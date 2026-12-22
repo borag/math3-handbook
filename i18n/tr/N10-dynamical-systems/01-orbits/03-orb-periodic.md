@@ -26,7 +26,7 @@ $n = qk$ ise @eq:orb-iterates gereğince $f^n(x) = (f^k)^q(x) = x$ olur. Tersine
 
 Böylece asal periyodu $n$ olan noktaların sayısı, $n$'nin bölenleri $d$ için $|\operatorname{Per}_d(f)|$ sayılarından çıkar. $P_n$, asal periyodu $n$ olan noktaların sayısı ise lemma şunu verir:
 $$ |\operatorname{Per}_n(f)| = \sum_{d \mid n} P_d , $$ {#eq:orb-divisor-sum}
-ve $P_n$ için her seferinde bir $n$ olmak üzere çözebiliriz: $P_n$, $|\operatorname{Per}_n(f)|$ sayısından $d \mid n$, $d < n$ olan $P_d$ sayılarının çıkarılmasıyla bulunur. Sayı teorisindeki Möbius ters çevirme formülü çözümü tek bir toplam olarak yazar: $P_n = \sum_{d \mid n} \mu(n/d) |\operatorname{Per}_d(f)|$.
+ve $n$ değerlerini sırayla alarak $P_n$ sayılarını bulabiliriz: $P_n$, $|\operatorname{Per}_n(f)|$ sayısından $d \mid n$, $d < n$ olan $P_d$ sayılarının çıkarılmasıyla bulunur. Sayı teorisindeki Möbius ters çevirme formülü çözümü tek bir toplam olarak yazar: $P_n = \sum_{d \mid n} \mu(n/d) |\operatorname{Per}_d(f)|$.
 
 ## İkiye katlama dönüşümü
 
@@ -35,13 +35,13 @@ $D^n$ dönüşümünün grafiği periyodik noktalarını bir bakışta gösterir
 ::: proposition prop:orb-doubling-periodic (İkiye katlama dönüşümünün periyodik noktaları)
 $[0, 1)$ üzerindeki $D$ ikiye katlama dönüşümünün $n$ periyotlu tam olarak $2^n - 1$ periyodik noktası vardır; bunlar şu noktalardır:
 $$ \frac{k}{2^n - 1} , \qquad k = 0, 1, \ldots, 2^n - 2 . $$
-$D$ dönüşümünün periyodik noktaları, $[0, 1)$ içinde paydası tek olan rasyonel sayılardır ve $[0, 1)$ içinde yoğundurlar. Sonunda periyodik noktalar rasyonel sayılardır.
+$D$ dönüşümünün periyodik noktaları, $[0, 1)$ içinde paydası tek sayı olan rasyonel sayılardır ve $[0, 1)$ içinde yoğundurlar. Sonunda periyodik noktalar rasyonel sayılardır.
 :::
 
 ::: proof
 $D^n(x) = x$ ise bir $k$ tam sayısı için $2^n x - x = k$ olur, yani $x = k/(2^n - 1)$ ve $0 \le x < 1$ koşulu $0 \le k \le 2^n - 2$ verir. Böyle her $k$ bir periyodik nokta verir ve farklı $k$ değerleri farklı noktalar verir.
 
-Her $k/(2^n - 1)$ sayısının paydası tektir. Tersine, $q$ tek olmak üzere $x = p/q$ olsun. O zaman $2$ sayısı $q$ modülünde tersinirdir ve Euler teoremi gereğince $n = \varphi(q)$ için $2^n \equiv 1 \pmod q$ olur. Böylece $q$ sayısı $2^n - 1$ sayısını böler ve $x$ sayısı $k/(2^n - 1)$ biçimindedir. Sabit bir $n$ için $k/(2^n - 1)$ noktaları birbirinden $1/(2^n - 1)$ uzaklıktadır, bu yüzden periyodik noktalar yoğundur.
+Her $k/(2^n - 1)$ sayısının paydası tek sayıdır. Tersine, $q$ tek sayı olmak üzere $x = p/q$ olsun. O zaman $2$ sayısı $q$ modülünde tersinirdir ve Euler teoremi gereğince $n = \varphi(q)$ için $2^n \equiv 1 \pmod q$ olur. Böylece $q$ sayısı $2^n - 1$ sayısını böler ve $x$ sayısı $k/(2^n - 1)$ biçimindedir. Sabit bir $n$ için $k/(2^n - 1)$ noktaları birbirinden $1/(2^n - 1)$ uzaklıktadır, bu yüzden periyodik noktalar yoğundur.
 
 Rasyonel bir noktanın yörüngesi, paydası aynı olan kesirlerin sonlu kümesinde kalır, bu yüzden sonunda periyodiktir. Sonunda periyodik bir $x$ noktası için bir $m$ ve $j$ ile $D^m(x) = 2^m x - j$ rasyoneldir, dolayısıyla $x$ rasyoneldir.
 :::
@@ -95,7 +95,7 @@ for i := 0; i < n; i++ {
 return out, nil
 ```
 
-Çadır dönüşümü için testler, $n \le 10$ olmak üzere $T^n$ dönüşümünün $2^n$ parçası ve $n$ periyotlu $2^n$ periyodik noktası olduğunu, asal periyodu $1$'den $6$'ya olan noktaların sayılarının $2, 2, 6, 12, 30, 54$ olduğunu doğrular. Bunlar ikiye katlama dönüşümünün sayılarıdır; yalnızca $n = 1$ için $T$ dönüşümünün fazladan sabit noktası $\frac23$ görünür. Aynı sayılar, eğimleri $\pm\frac32$ ve yüksekliği $\frac34$ olan alt çadır $x \mapsto \frac32 \min(x, 1 - x)$ için de geçerlidir. Karesinin $4$ parçası ve $4$ sabit noktası vardır: $0, \frac{6}{13}, \frac35, \frac{9}{13}$. Bunlar $0$ ve $\frac35$ sabit noktaları ile $\{ \frac{6}{13}, \frac{9}{13} \}$ $2$-çevrimidir.
+Çadır dönüşümü için testler, $n \le 10$ olmak üzere $T^n$ dönüşümünün $2^n$ parçası ve $n$ periyotlu $2^n$ periyodik noktası olduğunu, asal periyodu $1$'den $6$'ya olan noktaların sayılarının $2, 2, 6, 12, 30, 54$ olduğunu doğrular. Bunlar ikiye katlama dönüşümünün sayılarıdır; yalnızca $n = 1$ için $T$ dönüşümünün fazladan sabit noktası $\frac23$ görünür. Testler, eğimleri $\pm\frac32$ ve yüksekliği $\frac34$ olan daha alçak çadırın, yani $x \mapsto \frac32 \min(x, 1 - x)$ dönüşümünün periyodik noktalarını da sayar. Karesinin $4$ parçası ve $4$ sabit noktası vardır: $0, \frac{6}{13}, \frac35, \frac{9}{13}$. Bunlar $0$ ve $\frac35$ sabit noktaları ile $\{ \frac{6}{13}, \frac{9}{13} \}$ $2$-çevrimidir.
 
 ::: check chk:orb-periodic
 1. $D$ dönüşümünün asal periyodu $3$ olan altı noktasını sıralayın ve çevrimlere ayırın.

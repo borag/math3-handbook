@@ -14,22 +14,22 @@ ve bu çarpım çevrimin her noktası için aynıdır. $\lambda$ sayısına çev
 
 Doğru üzerindeki tahminlerin aynıları (@thm:orb-attracting, @prop:orb-repelling) $\mathbb{C}$ içinde de geçerlidir, yalnız Taylor açılımının yerine bir polinom kullanılır. $g = f^n$ ve $g(z_0) = z_0$ olsun. $g(z) - z_0$, $z_0$ noktasında sıfır olan ve orada türevi $\lambda$ olan bir polinom olduğundan, bir $q$ polinomu için şu eşitlik sağlanır:
 $$ g(z) - z_0 = \lambda (z - z_0) + (z - z_0)^2 q(z) $$ {#eq:jul-local}
-$Q$, $|z - z_0| \le 1$ dairesinde $|q|$ için bir üst sınır olsun ve $0 < r \le 1$ alalım.
+$Q$, $|z - z_0| \le 1$ diskinde $|q|$ için bir üst sınır olsun ve $0 < r \le 1$ alalım.
 
-- $|\lambda| < 1$ ise $|\lambda| < k < 1$ olacak şekilde bir $k$ ve $|\lambda| + rQ \le k$ olacak şekilde bir $r$ seçin. $|z - z_0| \le r$ için @eq:jul-local eşitliğinden $|g(z) - z_0| \le k|z - z_0|$ bulunur. Böylece daire kendi içine gönderilir ve $g^m(z) \to z_0$ olur, yakınsama hızı $k^m$'dir.
-- $|\lambda| > 1$ ise $1 < k < |\lambda|$ olacak şekilde bir $k$ ve $|\lambda| - rQ \ge k$ olacak şekilde bir $r$ seçin. O zaman $|z - z_0| \le r$ için $|g(z) - z_0| \ge k|z - z_0|$ olur. Dairedeki her $z \ne z_0$ noktası, $g$ yinelenirken daireden çıkar. Çünkü nokta dairede kaldıkça $z_0$'a uzaklığı her adımda $k$ çarpanıyla büyür.
+- $|\lambda| < 1$ ise $|\lambda| < k < 1$ olacak şekilde bir $k$ ve $|\lambda| + rQ \le k$ olacak şekilde bir $r$ seçin. $|z - z_0| \le r$ için @eq:jul-local eşitliğinden $|g(z) - z_0| \le k|z - z_0|$ bulunur. Böylece disk kendi içine gönderilir ve $g^m(z) \to z_0$ olur, yakınsama hızı $k^m$'dir.
+- $|\lambda| > 1$ ise $1 < k < |\lambda|$ olacak şekilde bir $k$ ve $|\lambda| - rQ \ge k$ olacak şekilde bir $r$ seçin. O zaman $|z - z_0| \le r$ için $|g(z) - z_0| \ge k|z - z_0|$ olur. Diskteki her $z \ne z_0$ noktası, $g$ yinelenirken diskten çıkar. Çünkü nokta diskte kaldıkça $z_0$'a uzaklığı her adımda en az $k$ katına çıkar.
 
-$|\lambda| = 1$ ise @eq:jul-local hiçbir şeyi belirlemez ve davranış $q$'ya bağlıdır. En basit durum, çarpanı $1$ olan $\frac12$ sabit noktasıyla $c = 1/4$ durumudur. Gerçek doğruda $y = \frac12 - x$ için $y \mapsto y - y^2$ olur. Bu yüzden $0$'ın yörüngesi $\frac12$'ye doğru yükselir, ama yavaş yükselir. Go paketi $n = 10, 100, 10^3, 10^4$ için $n(\frac12 - f^n(0)) = 0.6945$, $0.9396$, $0.9914$ ve $0.9989$ değerlerini verir. Demek ki uzaklık $k^n$ gibi değil, $1/n$ gibi azalır. $c = -3/4$ için $-\frac12$ sabit noktasının çarpanı $-1$'dir. $z = -\frac12 + y$ ile dönüşüm $y \mapsto -y + y^2$ olur ve iki adım $y \mapsto y - 2y^3 + y^4$ verir. Böylece $0$'ın yörüngesi bir yandan öbür yana sıçrar ve daha da yavaş yaklaşır. Go paketi $n = 10^3, 10^4, 10^5$ için $\sqrt{2n}\,|f^n(0) + \frac12| = 1.0052$, $1.0028$ ve $1.0010$ değerlerini verir. İki yavaş yaklaşma da @pit:jul-slow içinde yeniden karşımıza çıkar.
+$|\lambda| = 1$ ise @eq:jul-local hiçbir şeyi belirlemez ve davranış $q$'ya bağlıdır. En basit durum, çarpanı $1$ olan $\frac12$ sabit noktasıyla $c = 1/4$ durumudur. Gerçek sayı doğrusunda $y = \frac12 - x$ için $y \mapsto y - y^2$ olur. Bu yüzden $0$'ın yörüngesi $\frac12$'ye doğru yükselir, ama yavaş yükselir. Go paketi $n = 10, 100, 10^3, 10^4$ için $n(\frac12 - f^n(0)) = 0.6945$, $0.9396$, $0.9914$ ve $0.9989$ değerlerini verir. Demek ki uzaklık $k^n$ gibi değil, $1/n$ gibi azalır. $c = -3/4$ için $-\frac12$ sabit noktasının çarpanı $-1$'dir. $z = -\frac12 + y$ ile dönüşüm $y \mapsto -y + y^2$ olur ve iki adım $y \mapsto y - 2y^3 + y^4$ verir. Böylece $0$'ın yörüngesi bir yandan öbür yana sıçrar ve daha da yavaş yaklaşır. Go paketi $n = 10^3, 10^4, 10^5$ için $\sqrt{2n}\,|f^n(0) + \frac12| = 1.0052$, $1.0028$ ve $1.0010$ değerlerini verir. İki yavaş yaklaşma da @pit:jul-slow içinde yeniden karşımıza çıkar.
 
 Çeken bir çevrimin çekim havzası, yörüngesi çevrime yakınsayan $z$ noktalarının kümesidir. Yani $m \to \infty$ iken $\min_j |f^m(z) - z_j| \to 0$ olur.
 
-Bir çevrimin havzası açıktır. $f^m(z)$, $z_j$ merkezli, $r$ yarıçaplı ve üzerinde $f^n$'nin büzdüğü açık dairede yer alıyorsa, $f^m$ sürekli olduğundan $z$'ye yakın her $w$ için $f^m(w)$ de bu dairede yer alır. Havzadaki yörüngeler sınırlıdır, bu yüzden açık bir havza $K_c$ içinde ve dolayısıyla $\operatorname{int} K_c$ içinde yer alır. Özellikle, çeken bir çevrim $J_c$ ile hiçbir zaman kesişmez.
+Bir çevrimin havzası açıktır. $f^m(z)$, $z_j$ merkezli, $r$ yarıçaplı ve üzerinde $f^n$'nin büzdüğü açık diskte yer alıyorsa, $f^m$ sürekli olduğundan $z$'ye yakın her $w$ için $f^m(w)$ de bu diskte yer alır. Havzadaki yörüngeler sınırlıdır, bu yüzden açık bir havza $K_c$ içinde ve dolayısıyla $\operatorname{int} K_c$ içinde yer alır. Özellikle, çeken bir çevrim $J_c$ ile hiçbir zaman kesişmez.
 
 $\infty$ noktası da çeker. @thm:jul-escape gereğince $K_c$ dışındaki her yörünge $\infty$'a ıraksar, bu yüzden sonsuzun havzası şu kümedir:
 $$ A(\infty) = \{ z : f^n(z) \to \infty \} = \mathbb{C} \setminus K_c . $$
 Bu küme açıktır ve $D_R$ dışındaki her şeyi içerir. Bir kümenin ve tümleyeninin sınırı aynı olduğundan şu eşitlik geçerlidir:
 $$ J_c = \partial K_c = \partial A(\infty) . $$ {#eq:jul-boundary}
-$c = 0$ için süperçeken $0$ sabit noktasının havzası açık birim dairedir, $A(\infty)$ ise $|z| > 1$ kümesidir ve ortak sınırları $J_0$ çemberidir. Genel olarak $J_c$, kaçan yörüngeleri sınırlı yörüngelerden ayırır. $J_c$'nin her noktası hem kaçan noktaların hem de yörüngesi sonsuza dek sınırlı kalan noktaların bir limitidir.
+$c = 0$ için süperçeken $0$ sabit noktasının havzası açık birim disktir, $A(\infty)$ ise $|z| > 1$ kümesidir ve ortak sınırları $J_0$ çemberidir. Genel olarak $J_c$, kaçan yörüngeleri sınırlı yörüngelerden ayırır. $J_c$'nin her noktası hem kaçan noktaların hem de yörüngesi sonsuza dek sınırlı kalan noktaların bir limitidir.
 
 ## Bazilika ve tavşan
 
@@ -41,7 +41,7 @@ $K_{-1}$ bazilikası, yani $|f^{40}(z)| = 2$ eğrisinin içi. Dolu noktalar: $0 
 
 Periyot $3$ için $f^3(0) = 0$ olmasını isteriz. $0$'ın yörüngesi $c$, $c^2 + c$, $(c^2 + c)^2 + c$ noktalarıdır ve şu eşitlik vardır:
 $$ (c^2 + c)^2 + c = c\,(c^3 + 2c^2 + c + 1) . $$
-$c = 0$ kökü bir sabit nokta verir. Üçüncü dereceden polinomun bir gerçek kökü ve birbirinin eşleniği iki karmaşık kökü vardır. Go paketi bunları Newton yöntemiyle $c = -0.1226 \pm 0.7449 i$ ve $c = -1.7549$ olarak bulur. İlk ikisi tavşanlardır, üçüncüsü ise @sec:jul-mandelbrot kısmında gerçek doğru üzerinde karşılaşacağımız uçaktır.
+$c = 0$ kökü bir sabit nokta verir. Üçüncü dereceden polinomun bir gerçek kökü ve birbirinin eşleniği iki karmaşık kökü vardır. Go paketi bunları Newton yöntemiyle $c = -0.1226 \pm 0.7449 i$ ve $c = -1.7549$ olarak bulur. İlk ikisi tavşanlardır, üçüncüsü ise @sec:jul-mandelbrot kısmında gerçek sayı doğrusu üzerinde karşılaşacağımız uçaktır.
 
 @fig:jul-rabbit içindeki resim, $\operatorname{Im} c > 0$ olan tavşanı gösterir. $0 \to c \to c^2 + c \to 0$ çevrimi süperçekendir ve baş ile iki kulak olmak üzere üç açık bölge şu sabit noktada buluşur:
 $$ \alpha = \tfrac12 - \sqrt{\tfrac14 - c} = -0.276338 + 0.479728 i . $$

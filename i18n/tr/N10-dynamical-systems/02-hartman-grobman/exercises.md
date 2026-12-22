@@ -42,7 +42,7 @@ Düzlemin $\operatorname{diag}(\frac12, 2)$ ve $\operatorname{diag}(\frac13, 5)$
 :::
 
 ::: exercise exr:hgr-power-conjugacy {level=2}
-$h(x/2) = h(x)/3$ koşulunu sağlayan, $\mathbb{R}$'nin bir $h$ homeomorfizmasını bulun. $h$'nin $0$ noktasında türevlenebilir olduğunu ve $h^{-1}$'in olmadığını gösterin. $k(x/2) = k(x)/3$ koşulunu sağlayan bir $k$ homeomorfizması, $k'(0) \ne 0$ olacak biçimde $0$ noktasında türevlenebilir olabilir mi?
+$h(x/2) = h(x)/3$ koşulunu sağlayan, $\mathbb{R}$'nin bir $h$ homeomorfizmasını bulun. $h$'nin $0$ noktasında türevlenebilir olduğunu, $h^{-1}$'in ise orada türevlenebilir olmadığını gösterin. $k(x/2) = k(x)/3$ koşulunu sağlayan bir $k$ homeomorfizması, $k'(0) \ne 0$ olacak biçimde $0$ noktasında türevlenebilir olabilir mi?
 :::
 
 ::: exercise exr:hgr-koenigs-second {level=2}

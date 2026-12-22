@@ -10,16 +10,16 @@ Açılış örneğindeki noktaların adları, sembollerden oluşan sonsuz dizile
 
 ## Sembol dizileri
 
-$N \ge 2$ tam sayısını ve $\{ 0, 1, \ldots, N - 1 \}$ alfabesini sabitleyin. $n$ uzunluğundaki bir kelime, sembollerden oluşan sonlu bir $w = w_0 w_1 \ldots w_{n-1}$ dizgisidir. Bir dizi ise sonsuz bir $s = s_0 s_1 s_2 \ldots$ dizgisidir ve indeksler $0$'dan başlar. $\delta(a, b)$, $a = b$ olduğunda $0$, değilse $1$ olsun.
+$N \ge 2$ tam sayısını ve $\{ 0, 1, \ldots, N - 1 \}$ alfabesini sabitleyin. $n$ uzunluğundaki bir kelime, sembollerden oluşan sonlu bir $w = w_0 w_1 \ldots w_{n-1}$ dizgisidir. Bir dizi ise sonsuz bir $s = s_0 s_1 s_2 \ldots$ dizgisidir ve indisler $0$'dan başlar. $\delta(a, b)$, $a = b$ olduğunda $0$, değilse $1$ olsun.
 
 ::: definition def:symb-sequence-space (Dizi uzayı)
 $\Sigma_N$ dizi uzayı, $s_i \in \{ 0, 1, \ldots, N - 1 \}$ olan bütün $s = s_0 s_1 s_2 \ldots$ dizilerinin kümesidir; uzaklık şudur:
 $$ d(s, t) = \sum_{i = 0}^{\infty} \frac{\delta(s_i, t_i)}{2^i} . $$ {#eq:symb-metric}
 :::
 
-Seri yakınsar ve $0 \le d(s, t) \le 2$ olur. Bir küme olarak $\Sigma_2$, @def:tych-cantor-cube içindeki $\{ 0, 1 \}^{\mathbb{N}}$ Cantor küpüdür. @eq:symb-metric uzaklığı, N3 içindeki @eq:cpt-product-metric çarpım metriğinin iki katıdır; bu çarpım metriği her çarpanın $\delta$ ayrık metriği üzerine kurulur ve indeksler bir kaydırılmıştır. Yani bu bir metriktir ve $\Sigma_N$ içindeki bir nokta dizisi ancak ve ancak her koordinat yakınsıyorsa yakınsar, yani her koordinat bir yerden itibaren sabitse. Örneğin önünde $k$ tane sıfır bulunan $t^{(k)} = 0^k 1 1 1 \ldots$ noktaları $000\ldots$ noktasına yakınsar, çünkü $d(t^{(k)}, 000\ldots) = 2^{1 - k}$.
+Seri yakınsar ve $0 \le d(s, t) \le 2$ olur. Bir küme olarak $\Sigma_2$, @def:tych-cantor-cube içindeki $\{ 0, 1 \}^{\mathbb{N}}$ Cantor küpüdür. @eq:symb-metric uzaklığı, N3 içindeki @eq:cpt-product-metric çarpım metriğinin iki katıdır; bu çarpım metriği her çarpanın $\delta$ ayrık metriği üzerine kurulur ve indisler bir kaydırılmıştır. Yani bu bir metriktir ve $\Sigma_N$ içindeki bir nokta dizisi ancak ve ancak her koordinat yakınsıyorsa yakınsar, yani her koordinat bir yerden itibaren sabitse. Örneğin önünde $k$ tane sıfır bulunan $t^{(k)} = 0^k 1 1 1 \ldots$ noktaları $000\ldots$ noktasına yakınsar, çünkü $d(t^{(k)}, 000\ldots) = 2^{1 - k}$.
 
-Metrik en çok ilk farkı sayar. $s$ ve $t$ ilk olarak $n$-inci yerde farklıysa şu olur:
+Metrikte en büyük ağırlığı ilk fark taşır. $s$ ve $t$ ilk olarak $n$-inci yerde farklıysa şu olur:
 $$ \frac{1}{2^n} \le d(s, t) \le \sum_{i \ge n} \frac{1}{2^i} = \frac{1}{2^{n-1}} . $$
 Yani iki dizinin ilk farklı olduğu yer, uzaklıklarını $2$ çarpanı kadar bir belirsizlikle belirler.
 
@@ -49,7 +49,7 @@ Madde 1 yukarıdaki tahmindir: ilk fark $m < n$ yerindeyse $d(s, t) \ge 2^{-m} \
 @fig:symb-cylinders içindeki resim, $\Sigma_2$ silindirlerini @thm:tych-cantor-cube içindeki dönüşüm aracılığıyla Cantor kümesinin parçaları olarak çizer.
 
 ::: figure fig:symb-cylinders {fig=n10-symb-cylinders panels=1 width=0.8}
-$\Sigma_2$ içinde $n = 1, 2, 3, 4$ uzunluğundaki silindirler, $h(s) = \sum_k 2 s_k 3^{-(k+1)}$ altındaki görüntüleri olarak çizilmiştir. $[w]$ silindiri, üçlü basamakları $2w$ olan, $3^{-n}$ uzunluğundaki aralıkta bulunan Cantor kümesi parçasına gider. $s = 01101001\ldots$ dizisini içeren silindirler vurgu renginde çizilmiştir. Bunlar iç içedir ve her satırda bir tane vardır. $n$ uzunluğundaki aynı silindirde bulunan iki dizinin @eq:symb-metric uzaklığı en çok $2^{-(n-1)}$ olur.
+$\Sigma_2$ içinde $n = 1, 2, 3, 4$ uzunluğundaki silindirler, $h(s) = \sum_k 2 s_k 3^{-(k+1)}$ altındaki görüntüleri olarak çizilmiştir. $[w]$ silindiri, üçlü basamakları $2w$ olan, $3^{-n}$ uzunluğundaki aralıkta bulunan Cantor kümesi parçasına gider. $s = 01101001\ldots$ dizisini içeren silindirler vurgulu çizilmiştir. Bunlar iç içedir ve her satırda bir tane vardır. $n$ uzunluğundaki aynı silindirde bulunan iki dizinin @eq:symb-metric uzaklığı en çok $2^{-(n-1)}$ olur.
 :::
 
 ## Dizi uzayı bir Cantor kümesidir

@@ -70,13 +70,13 @@ $D$, @eq:logi-doubling ile tanımlanan operatör olsun.
 
 1. $[0, 1]$ aralığının üç üçte biri üzerinde $D(\mathrm{id})$ ifadesini yazın. Sabit noktasını bulun ve $[0, \frac13]$ içindeki her noktanın asal periyodunun $2$ olduğunu gösterin.
 2. $g$ dönüşümünün, ölçek değişikliğinden sonra @exr:logi-period-five alıştırmasındaki dönüşümün yaptığı gibi, $5$'in kuyruğunun asal periyotlarına sahip olduğunu varsayın. $3$, $6$, $10$, $12$ ve $20$ sayılarından hangileri $D g$ dönüşümünün asal periyotlarıdır?
-3. @prop:logi-tails ispatından doğrudan, $D g$ dönüşümünün tek bir sabit noktası olduğunu ve başka tek asal periyodu olmadığını gösterin.
+3. @prop:logi-tails ispatından doğrudan, $D g$ dönüşümünün tek bir sabit noktası olduğunu ve tek sayı olan başka bir asal periyodu olmadığını gösterin.
 :::
 
 ::: exercise exr:logi-kneading-word {level=2}
 1. $\mu = s_2 = 3.4985617$ için $k = 1, \ldots, 4$ değerlerinde $f_\mu^k(\frac12)$ değerlerini hesaplayın ve yoğurma dizisini okuyun.
 2. $\mu$, $s_1$'in biraz altında ve biraz üstünde olduğunda yoğurma dizileri nelerdir?
-3. @eq:logi-doubling-word kuralındaki $W_n$ kelimesinin $2^n - 1$ harfi olduğunu ve $x$ harfinin tek $n$ için $L$, çift $n$ için $R$ olduğunu gösterin.
+3. @eq:logi-doubling-word kuralındaki $W_n$ kelimesinin $2^n - 1$ harfi olduğunu ve $x$ harfinin $n$ tek sayıyken $L$, çift sayıyken $R$ olduğunu gösterin.
 :::
 
 ::: exercise exr:logi-tent-periods {level=2}
@@ -129,14 +129,14 @@ $f$, bir aralıkta üç sürekli türevi olan ve $f' \ne 0$ olan bir fonksiyon o
 Sharkovskii'nin makalesi [@sharkovskii1964], @thm:logi-sharkovskii teoremini eksiksiz ispatlar.
 
 1. Asal periyodu $n \ge 2$ olan bir çevrimin asal periyodu $2$ olan bir çevrimi gerektirdiğini gösteren argümanı bulun. Bunu @prop:logi-covering önermesindeki örtme bağıntısıyla yazın ve verdiği noktanın sabit olmadığına dikkat edin.
-2. Ana hatlardaki tek durumu tamamlayın: örtme çizgesinin iddia ettiği döngüleri içerdiğini ve her döngünün belirtilen asal periyotlu bir nokta verdiğini gösterin.
+2. Ana hatlardaki tek sayı durumunu tamamlayın: örtme çizgesinin iddia ettiği döngüleri içerdiğini ve her döngünün belirtilen asal periyotlu bir nokta verdiğini gösterin.
 3. Genel durumdaki tümevarımı $b = a$ ve $m' > m$ için yapın.
 :::
 
 ::: exercise exr:logi-li-yorke-chaos {level=4 source=li1975}
 Li ve Yorke'un makalesini [@li1975] okuyun.
 
-1. Ana teoremlerinin varsayımını bulun: $f^3(a) \le a < f(a) < f^2(a)$ koşulunu ya da ters eşitsizlikleri sağlayan bir $a$ noktası. Bir $3$-çevriminin böyle bir nokta verdiğini ve böyle bir noktanın periyodik olması gerekmediğini gösterin.
+1. Ana teoremlerinin varsayımını bulun: $f^3(a) \le a < f(a) < f^2(a)$ koşulunu ya da ters eşitsizlikleri sağlayan bir $a$ noktası. Bir $3$-çevriminin böyle bir nokta verdiğini ve böyle bir noktanın periyodik olmayabileceğini gösterin.
 2. Aralıklarla ilgili lemmalarını bulun ve bunu @prop:logi-covering ile karşılaştırın.
 3. Karışık kümeyi nasıl kurduklarını izleyin. Hangi aralık dizilerini kullanıyorlar ve kümenin iki noktası @def:logi-scrambled tanımının her iki koşulunu neden sağlar?
 4. @thm:logi-li-yorke teoreminin son koşulunun, kümenin hiçbir noktasının bir çevrime yakınsamadığını gerektirdiğini gösterin.

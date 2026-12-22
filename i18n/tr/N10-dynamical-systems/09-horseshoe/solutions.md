@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:hors-hyperbolic-sets
 1. $(0, 0)$ noktasında türev, elemanları $3$ ve $\frac13$ olan köşegen matristir. $E^s$ olarak $y$-eksenini, $E^u$ olarak $x$-eksenini alın; $C = 1$ ve $\lambda = \frac13$ olur.
 2. Hayır. Türev her noktada elemanları $2$ ve $1$ olan köşegen matristir. $e_2 = (0, 1)$ vektörü her $Df^n$ tarafından sabit tutulur, bu yüzden 2. ve 3. koşullar onun için sağlanmaz. @thm:hors-hyperbolic teoreminin 1. maddesi $e_2$'yi hem $E^s_p$ hem de $E^u_p$ içine koyardı, dolayısıyla böyle bir ayrışım yoktur.
-3. $A(2, 1) = (5, 3)$ ve $A(1, 1) = (3, 2)$ olur. Doğrusal bir dönüşüm, iki vektörün gerdiği koniyi, bu vektörlerin görüntülerinin gerdiği koniye gönderir.
+3. $A(2, 1) = (5, 3)$ ve $A(1, 1) = (3, 2)$ olur. Doğrusal bir dönüşüm, iki vektörün gerdiği koniyi, bu vektörlerin görüntülerinin gerdiği koninin üzerine gönderir.
 :::
 
 ::: answer chk:hors-properties
@@ -55,7 +55,7 @@ reviewed_by: ""
 ::: solution exr:hors-itinerary
 1. $p \in V_0$ olduğundan $f(p) = (0.3, 0.26667)$ olur; bu nokta yine $V_0$ içindedir, bu yüzden $f^2(p) = (0.9, 0.08889)$ olur; bu nokta $V_1$ içindedir, bu yüzden $f^3(p) = (0.3, 0.97037)$ olur. $p$ noktası $H_1$ içinde yer alır, bu yüzden $f^{-1}(p) = (1 - \frac{0.1}{3}, 3 - 2.4) = (0.96667, 0.6)$ olur. İkinci koordinatı $0.6$ orta üçte birlik aralıktadır, yani $H_0 \cup H_1$ içinde değildir ve $S$ içinde ters görüntüsü yoktur.
 2. $x = 0.1 \in V_0$ ve $y = 0.8 \in H_1$ olduğundan $p$ noktası $10$ etiketli kutudadır. Semboller $s_{-1} = 1$, $s_0 = 0$, $s_1 = 0$, $s_2 = 1$ ve $s_3 = 0$ olur.
-3. Birinci koordinatlar $0.1, 0.3, 0.9, 0.3, 0.9, \ldots$ olur ve hepsi $[0, \frac13] \cup [\frac23, 1]$ içinde yer alır. $k = 1$'den itibaren $f^k(p)$ ile $f^{k-1}(\frac{3}{10}, \frac{9}{10})$ noktasının birinci koordinatları aynıdır ve aynı şeritlerde bulunurlar. Bu yüzden ikinci koordinatlarının uzaklığı her adımda $3$ çarpanıyla küçülür.
+3. Birinci koordinatlar $0.1, 0.3, 0.9, 0.3, 0.9, \ldots$ olur ve hepsi $[0, \frac13] \cup [\frac23, 1]$ içinde yer alır. $k = 1$'den itibaren $f^k(p)$ ile $f^{k-1}(\frac{3}{10}, \frac{9}{10})$ noktasının birinci koordinatları aynıdır ve aynı şeritlerde bulunurlar. Bu yüzden ikinci koordinatlarının uzaklığı her adımda üçte birine iner.
 :::
 
 ::: solution exr:hors-henon-inverse
@@ -114,7 +114,7 @@ reviewed_by: ""
 
 ::: solution exr:hors-compute
 1. `Orbit`, $0011$ için $(-2.74903, -1.70164, 1.27972, 2.85183)$, $0111$ için $(-2.04250, 1.65198, 1.65822, 2.74590)$ ve $0001$ için $(-2.85366, -2.32300, -1.25241, 2.73458)$ döndürür; artıklar $10^{-15}$'ten küçüktür.
-2. `Periodic`, $4096$'ya kadar her $n \le 12$ için $2^n$ döndürür; $b = -0.3$ için de $n \le 4$ iken $2^n$ döndürür.
+2. `Periodic`, her $n \le 12$ için $2^n$ döndürür ve bu değerler $4096$'ya kadar çıkar; $b = -0.3$ için de $n \le 4$ iken $2^n$ döndürür.
 3. $n = 1$ için $4$ kodlu $74847$ kutu, $n = 2$ için $16$ kodlu $6433$ kutu ve $n = 3$ için $64$ kodlu $1755$ kutu bulunur; karara bağlanamayan kutu yoktur. $4.0020$ eşiğinin altındaki $a = 4$ için `Orbit`, `ErrSmall` hatasını döndürür.
 :::
 

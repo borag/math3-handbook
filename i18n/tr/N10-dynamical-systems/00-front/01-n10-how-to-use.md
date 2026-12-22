@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir hesap makinesinin bir düğmesine tekrar tekrar basın. Kosinüs düğmesiyle sayılar 0.739085 değerine yerleşir. $x \mapsto 4x(1 - x)$ için bir düğmeyle sayılar sonsuza kadar oradan oraya sıçrar ve hiç tekrarlanmaz. On basamağa kadar aynı olan iki başlangıç değeri, kırk basıştan sonra birbirinden ayrılan sayılar verir. Bir dinamik sistem, bir durumu zamanda ileri taşıyan bir kuraldır; bu kitap kural çok kez uygulandığında ne olduğunu inceler. N4 Adi Diferansiyel Denklemler, diferansiyel denklemlerin akışlarını inceledi ve düzlemdeki sınırlı çözümlerin uysal olduğunu söyleyen Poincaré-Bendixson teoremini ispatladı. Bu kitap, uysal olmaları gerekmeyen dönüşümlere ve yüksek boyutlu akışlara geçer. @fig:n10-chapter-graph kitabın beş kesimini, her kesimdeki bölümleri ve kesimlerin birbirine nasıl dayandığını gösterir.
+Bir hesap makinesinin bir düğmesine tekrar tekrar basın. Kosinüs düğmesiyle sayılar 0.739085 değerine yerleşir. $x \mapsto 4x(1 - x)$ için bir düğmeyle sayılar sonsuza kadar oradan oraya sıçrar ve hiç tekrarlanmaz. On basamağa kadar aynı olan iki başlangıç değeri, kırk basıştan sonra birbirinden ayrılan sayılar verir. Bir dinamik sistem, bir durumu zamanda ileri taşıyan bir kuraldır; bu kitap kural çok kez uygulandığında ne olduğunu inceler. N4 Adi Diferansiyel Denklemler, diferansiyel denklemlerin akışlarını inceledi ve düzlemdeki sınırlı çözümlerin uysal olduğunu söyleyen Poincaré-Bendixson teoremini ispatladı. Bu kitap, sınırlı yörüngelerin uysal olmayabileceği dönüşümlere ve yüksek boyutlu akışlara geçer. @fig:n10-chapter-graph kitabın beş kesimini, her kesimdeki bölümleri ve kesimlerin birbirine nasıl dayandığını gösterir.
 
 ::: figure fig:n10-chapter-graph {fig=n10-front-chapter-graph width=0.95}
 Bu kitabın beş kesimi ve her kesimdeki bölümler. Bir kesimden başka bir kesime giden ok, ikinci kesimin birinciyi kullandığını söyler. Başka okların zincirinden çıkan bir ok çizilmemiştir, bu yüzden kesimler bir zincir oluşturur. Gölgeli Kesim I çekirdektir.
@@ -54,7 +54,7 @@ Her bölümün parçaları aynıdır.
 
 ## Nasıl okunur
 
-Önce resmi çizin. Doğrunun bir dönüşümü hakkında bir ispatı okumadan önce grafiğini ve köşegeni çizin ve bir yörüngeyi örümcek ağıyla izleyin. Düzlemin bir dönüşümü hakkında bir ispatı okumadan önce bir kare ve görüntüsünü çizin. Bu kitaptaki ispatların çoğu böyle bir resmi tahminlere çevirir.
+Önce resmi çizin. Doğrunun bir dönüşümü hakkında bir ispatı okumadan önce grafiğini ve köşegeni çizin ve bir yörüngeyi örümcek ağıyla izleyin. Düzlemin bir dönüşümü hakkında bir ispatı okumadan önce bir kare ve görüntüsünü çizin. Bu kitaptaki ispatların çoğu böyle bir resmi kestirimlere çevirir.
 
 Programları çalıştırın. Bir dinamik sistem, çok kez yinelenene kadar davranışını gizler ve bir bilgisayar bunu bir kalemden daha hızlı yapar. Bir ailenin parametresini değiştirin ve resmin değişmesini izleyin. Sonra neden değiştiğini sorun ve bunu söyleyen teoremi bulun.
 
@@ -77,6 +77,6 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1'den 3'e kadar olanlar çekirdektir v
 - N16 Ergodik Teori'ye: Bölüm 1, 6, 8, 10 ve 11, “Bağlantı” kısımlarıyla birlikte.
 - N41 Holomorf Dinamik'e: Bölüm 1, 7, 8 ve 13.
 - Bilim insanları ve mühendisler için: Bölüm 1, 2, 3, 5, 7, 10 ve 12.
-- Bir dönemlik ders: Bölüm 1'den 3'e, 5 ve 7'den 9'a.
+- Bir dönemlik ders: Bölüm 1-3, 5 ve 7-9.
 
 Bir bölümü bitiren bazı kısımların başlığında “Bağlantı” sözcüğü vardır. Bunlar bölümü, bu kitabın ön koşulu olmayan bir kitaba bağlar: N5 Karmaşık Analiz, N6 Ölçü veya T1 Temel Sayı Teorisi. Bunları atlayabilirsiniz; sonraki hiçbir bölüm onlara ihtiyaç duymaz.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$\mathbb{R}^2$ düzlemi, uzunluk olarak $|z| = \sqrt{x^2 + y^2}$ modülüyle, $z = x + iy$ biçimindeki karmaşık sayıların $\mathbb{C}$ kümesidir. Bu kısımda bütün işi $|zw| = |z|\,|w|$ ve $|z + w| \le |z| + |w|$ kuralları görür. $z$ ile $w$ arasındaki uzaklık $|z - w|$'dir. Bu yüzden $\mathbb{C}$'nin açık ve kapalı kümeleri, kompakt kümeleri ve sürekli dönüşümleri $\mathbb{R}^2$'ninkilerle aynıdır. $0$ merkezli, yarıçapı $R$ olan kapalı daireyi $D_R = \{ z : |z| \le R \}$ ile yazarız.
+$\mathbb{R}^2$ düzlemi, uzunluk olarak $|z| = \sqrt{x^2 + y^2}$ modülüyle, $z = x + iy$ biçimindeki karmaşık sayıların $\mathbb{C}$ kümesidir. Bu kısımda bütün işi $|zw| = |z|\,|w|$ ve $|z + w| \le |z| + |w|$ kuralları görür. $z$ ile $w$ arasındaki uzaklık $|z - w|$'dir. Bu yüzden $\mathbb{C}$'nin açık ve kapalı kümeleri, kompakt kümeleri ve sürekli dönüşümleri $\mathbb{R}^2$'ninkilerle aynıdır. $0$ merkezli, yarıçapı $R$ olan kapalı diski $D_R = \{ z : |z| \le R \}$ ile yazarız.
 
 ::: definition def:jul-quadratic-family (Kuadratik aile)
 $c \in \mathbb{C}$ için $f_c(z) = z^2 + c$ olsun. Bu, $\mathbb{C}$'den kendisine bir dönüşümdür. $c \in \mathbb{C}$ olmak üzere $f_c$ dönüşümleri **kuadratik aile**yi (quadratic family) oluşturur. $c$ sabit olduğunda $f_c$ yerine $f$ yazarız.
@@ -60,7 +60,7 @@ $|f^n(z)| \ge R$ ise $2^{n+1}$'e bölün ve bunu $f^n(z)$'ye uygulayın:
 $$ \bigl| 2^{-n-1} \log |f^{n+1}(z)| - 2^{-n} \log |f^n(z)| \bigr| \le 2^{-n-1} \log 2 . $$
 Sağ tarafların toplamı sonludur, bu yüzden yörüngesi $D_R$'den çıkan her $z$ için
 $$ G_c(z) = \lim_{n \to \infty} 2^{-n} \log |f^n(z)| $$ {#eq:jul-escape-rate}
-limiti vardır ve yakınsama $|z| \ge R$ üzerinde düzgündür. Yörüngesi sınırlı olan noktalarda $G_c = 0$ alın. O zaman $G_c(f(z)) = 2G_c(z)$ olur ve $G_c > 0$ olması tam olarak sınırlı yörüngeler kümesinin dışında geçerlidir. $|z| \ge R$ için toplam $|G_c(z) - \log |z|| \le \log 2$ verir, yani uzakta $G_c$, sınırlı bir hata farkıyla $\log |z|$'dir. $\{ G_c \le t \}$ kümeleri $t \to 0$ iken sınırlı yörüngeler kümesine daralır, büyük $t$ için ise yarıçapı $e^t$ olan dairelere yakındır. Bu bölümün resimleri $|f^n(z)| = 2$ eğrilerini çizer. $|c| \le 2$ olduğunda aynı sınırın $f^n(z)$'ye uygulanması bu eğriler üzerinde $0 \le G_c \le 2^{1-n} \log 2$ verir, bu yüzden $n$ büyüdükçe eğriler sınırlı yörüngeler kümesine yapışır.
+limiti vardır ve yakınsama $|z| \ge R$ üzerinde düzgündür. Yörüngesi sınırlı olan noktalarda $G_c = 0$ alın. O zaman $G_c(f(z)) = 2G_c(z)$ olur ve $G_c > 0$ olması tam olarak sınırlı yörüngeler kümesinin dışında geçerlidir. $|z| \ge R$ için toplam $|G_c(z) - \log |z|| \le \log 2$ verir, yani uzakta $G_c$, sınırlı bir hata farkıyla $\log |z|$'dir. $\{ G_c \le t \}$ kümeleri $t \to 0$ iken sınırlı yörüngeler kümesine daralır, büyük $t$ için ise yarıçapı $e^t$ olan disklere yakındır. Bu bölümün resimleri $|f^n(z)| = 2$ eğrilerini çizer. $|c| \le 2$ olduğunda aynı sınırın $f^n(z)$'ye uygulanması bu eğriler üzerinde $0 \le G_c \le 2^{1-n} \log 2$ verir, bu yüzden $n$ büyüdükçe eğriler sınırlı yörüngeler kümesine yapışır.
 
 ## Julia kümeleri
 
@@ -72,7 +72,7 @@ $f_c$'nin **dolu Julia kümesi** (filled Julia set), yörüngesi $z, f_c(z), f_c
 $f_c$'nin **Julia kümesi** (Julia set), $J_c = \partial K_c$ sınırıdır (@def:tsp-boundary).
 :::
 
-@thm:jul-escape gereğince $K_c$ kompakttır ve boş değildir. $K_c$ kapalı olduğundan $J_c = K_c \setminus \operatorname{int} K_c$ kümesi $K_c$ içinde yer alır. $J_c$ de boş değildir. Aksi hâlde $K_c$ kendi içine eşit olurdu ve hem açık hem kapalı olurdu. Ama $K_c$ ne boştur ne de bütün $\mathbb{C}$'dir, çünkü sınırlıdır, $\mathbb{C}$ ise bağlantılıdır (@def:tcon-connected). Bir $z$ noktası, ancak ve ancak $z$ merkezli her daire hem yörüngesi sınırlı noktaları hem de yörüngesi kaçan noktaları içeriyorsa $J_c$ içindedir. Yani $J_c$, bir yörüngenin kaderinin başlangıcındaki en küçük değişimle değiştiği yerdir.
+@thm:jul-escape gereğince $K_c$ kompakttır ve boş değildir. $K_c$ kapalı olduğundan $J_c = K_c \setminus \operatorname{int} K_c$ kümesi $K_c$ içinde yer alır. $J_c$ de boş değildir. Aksi hâlde $K_c$ kendi iç kümesine eşit olurdu ve hem açık hem kapalı olurdu. Ama $K_c$ ne boştur ne de bütün $\mathbb{C}$'dir, çünkü sınırlıdır, $\mathbb{C}$ ise bağlantılıdır (@def:tcon-connected). Bir $z$ noktası, ancak ve ancak $z$ merkezli her disk hem yörüngesi sınırlı noktaları hem de yörüngesi kaçan noktaları içeriyorsa $J_c$ içindedir. Yani $J_c$, bir yörüngenin kaderinin başlangıcındaki en küçük değişimle değiştiği yerdir.
 
 Teorem, Julia kümesi resimlerinin çoğunun arkasındaki algoritmayı verir. Bir ızgara noktası, yörüngesi $n_{\max}$ adım boyunca $D_R$ içinde kalıyorsa $K_c$ içinde sayılır. Yani resim $f^{-n_{\max}}(D_R)$ kümesini gösterir. Bu küme $K_c$'yi içerir ve $n_{\max}$ büyüdükçe ona daralır.
 
@@ -99,11 +99,11 @@ return nmax, false
 @fig:jul-escape içindeki resim, $c = -0.75 + 0.1i$ için $f^{-n}(D_2)$ bölgelerini gösterir. Kaçış zamanının her yeni adımı bir katmanı keser ve bölgeler $K_c$'ye doğru daralır.
 
 ::: figure fig:jul-escape {fig=n10-jul-escape panels=1 width=1.0}
-$c = -0.75 + 0.1i$ ve $n = 0, 1, 2, 3, 5, 10, 30$ için $f^{-n}(D_2) = \{ z : |f^n(z)| \le 2 \}$ bölgeleri; $n$ büyüdükçe daha koyu, ilki $D_2$ dairesidir. İç içedirler ve $K_c$ bunların kesişimidir.
+$c = -0.75 + 0.1i$ ve $n = 0, 1, 2, 3, 5, 10, 30$ için $f^{-n}(D_2) = \{ z : |f^n(z)| \le 2 \}$ bölgeleri; $n$ büyüdükçe daha koyu, ilki $D_2$ diskidir. İç içedirler ve $K_c$ bunların kesişimidir.
 :::
 
 ::: pitfall pit:jul-grid
-@fig:jul-escape içindeki en koyu bölge, bağlantılı lekelerden oluşan bir zincir gibi görünür. Oysa bu $c$ için $0$'ın yörüngesi $D_2$'den $33$. adımda çıkar, yani $c$, @sec:jul-mandelbrot kısmındaki Mandelbrot kümesinin dışındadır. @thm:jul-dichotomy gereğince $K_c$ bu durumda hiç içi olmayan bir Cantor kümesidir. $f^{-n}(D_2)$ bölgeleri yaklaşık $n = 33$'e kadar bağlantılı kalır, sonra bir ızgara hücresinden çok daha ince boyunlarda kopar. $f^{-n}(D_R)$ resmi, bağlantılı bir kümeyi ona yakın duran tozdan ayıramaz.
+@fig:jul-escape içindeki en koyu bölge, bağlantılı lekelerden oluşan bir zincir gibi görünür. Oysa bu $c$ için $0$'ın yörüngesi $D_2$'den $33$. adımda çıkar, yani $c$, @sec:jul-mandelbrot kısmındaki Mandelbrot kümesinin dışındadır. @thm:jul-dichotomy gereğince $K_c$ bu durumda hiç iç noktası olmayan bir Cantor kümesidir. $f^{-n}(D_2)$ bölgeleri yaklaşık $n = 33$'e kadar bağlantılı kalır, sonra bir ızgara hücresinden çok daha ince boyunlarda kopar. $f^{-n}(D_R)$ resmi, bağlantılı bir kümeyi ona yakın duran tozdan ayıramaz.
 :::
 
 ::: check chk:jul-quadratic

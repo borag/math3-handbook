@@ -21,7 +21,7 @@ $$ a = \tfrac{1}{16} \big( f_{xxx} + f_{xyy} + g_{xxy} + g_{yyy} \big) + \tfrac{
 
 Bu, @eq:bif-hopf-normal normal biçiminin kritik parametredeki $a = \operatorname{Re} c_1$ sayısıdır. İkinci dereceden terimleri yok eden değişken değişimini ve ardından geriye kalan üçüncü dereceden katsayıyı bulmak uzundur ama doğrudandır. Sonuç @eq:bif-lyapunov-coefficient formülüdür [@guckenheimer1983, Kısım 3.4]. $f$ ve $g$ ikinci dereceden terim içermiyorsa ikinci parantez sıfırdır ve @exr:bif-hopf-average, birinciyi $r'$ değerinin bir tur boyunca ortalamasını alarak türetir.
 
-$a$ değeri koordinatlara bağlıdır. @eq:bif-hopf-coordinates biçimini koruyan doğrusal bir değişim, bir dönme ve ardından bir $x \mapsto kx$ ölçeklemesidir ve ölçekleme $a$ değerini $k^{-2}$ ile çarpar. Bu yüzden sistemin bir özelliği yalnızca $a$ sayısının işaretidir. $a$'yı içeren periyodik yörüngenin yarıçapı aynı koordinatlarda ölçülür.
+$a$ değeri koordinatlara bağlıdır. @eq:bif-hopf-coordinates biçimini koruyan doğrusal bir değişim, bir dönme ve ardından bir $x \mapsto kx$ ölçeklemesidir ve ölçekleme $a$ değerini $k^{-2}$ ile çarpar. Bu yüzden sistemin bir özelliği yalnızca $a$ sayısının işaretidir. Periyodik yörüngenin, $a$'yı içeren yarıçapı aynı koordinatlarda ölçülür.
 
 ::: example ex:bif-van-der-pol (van der Pol denklemi)
 $x'' - (\mu - x^2) x' + x = 0$ denklemi, $x' = y$, $y' = -x + (\mu - x^2) y$ sistemidir. $0$'da $\left(\begin{smallmatrix} 0 & 1 \\ -1 & \mu \end{smallmatrix}\right)$ Jacobi matrisinin özdeğerleri $\frac{\mu}{2} \pm i\sqrt{1 - \mu^2/4}$ olur, yani $\alpha(\mu) = \mu/2$ ve $\omega(0) = 1$. $\mu = 0$ için dönme ters yöndedir ve $v = -y$ sistemi @eq:bif-hopf-coordinates biçimine getirir: $x' = -v$, $v' = x - x^2 v$. Yani $f = 0$ ve $g = -x^2 v$ olur. $g_{xxv} = -2$ ve @eq:bif-lyapunov-coefficient içindeki diğer bütün türevler sıfırdır. Dolayısıyla $a = -\frac18$ bulunur. Aşağıdaki @thm:bif-hopf gereğince $\mu$, $0$'ı geçerken kararlı bir periyodik yörünge doğar; baş mertebede yarıçapı şudur:
@@ -30,7 +30,7 @@ $$ \sqrt{\frac{\alpha'(0) \mu}{|a|}} = \sqrt{\tfrac12 \cdot 8 \mu} = 2\sqrt\mu $
 :::
 
 ::: figure fig:bif-hopf-super {fig=n10-bif-hopf-super panels=3 width=1.0}
-van der Pol denklemi $x' = y$, $y' = -x + (\mu - x^2)y$. (a) $\mu = -0.1$ için $(1, 0)$'dan başlayan çözüm kararlı odağa doğru spiral çizer. (b) $\mu = 0.2$ için $(0.1, 0)$ ve $(1.6, 0)$'dan başlayan çözümler periyodik yörüngeye (vurgu rengi) yaklaşır. Yörünge pozitif $x$ eksenini $0.8946$'da keser. Bu, $2\sqrt{0.2} = 0.8944$ tahminine yakındır. (c) Genlik, yani periyodik yörüngedeki en büyük $x$, $\mu$'ye göre (noktalar) ve $2\sqrt\mu$ eğrisi.
+van der Pol denklemi $x' = y$, $y' = -x + (\mu - x^2)y$. (a) $\mu = -0.1$ için $(1, 0)$'dan başlayan çözüm kararlı odağa doğru spiral çizer. (b) $\mu = 0.2$ için $(0.1, 0)$ ve $(1.6, 0)$'dan başlayan çözümler periyodik yörüngeye (vurgulu) yaklaşır. Yörünge pozitif $x$ eksenini $0.8946$'da keser. Bu, $2\sqrt{0.2} = 0.8944$ tahminine yakındır. (c) Genlik, yani periyodik yörüngedeki en büyük $x$, $\mu$'ye göre (noktalar) ve $2\sqrt\mu$ eğrisi.
 :::
 
 ::: example ex:bif-brusselator (Brusselator)
@@ -42,7 +42,7 @@ $B$ parametre alındığında, $B_c = 1 + A^2$ yakınında özdeğerler karmaş�
 $$ f = \Big( \frac1A - A \Big) X^2 - 2XY - X^3 - \frac1A X^2 Y . $$
 O zaman $f_{xx} = 2/A - 2A$, $f_{xy} = -2$, $f_{yy} = 0$, $f_{xxx} = -6$, $f_{xyy} = 0$ olur ve şu bulunur:
 $$ a = \frac{-6}{16} + \frac{-2(2/A - 2A)}{16A} = -\frac{A^2 + 2}{8A^2} . $$
-Yani her $A$ için $a < 0$ olur: $B$ değeri $1 + A^2$'yi geçerken denge noktası kararlılığını kaybeder ve kararlı bir salınım ortaya çıkar (@exr:bif-brusselator).
+Yani her $A$ için $a < 0$ olur: $B$ artarak $1 + A^2$'yi geçerken denge noktası kararlılığını kaybeder ve kararlı bir salınım ortaya çıkar (@exr:bif-brusselator).
 :::
 
 ::: algorithm alg:bif-lyapunov-coefficient (Birinci Lyapunov katsayısı)
@@ -73,11 +73,11 @@ $V(x, \mu)$, $\mathbb{R}^2$ üzerinde $V(0, \mu) = 0$ olan $C^\infty$ bir vektö
 ::: proof
 $\mu$'ye pürüzsüz biçimde bağlı doğrusal bir koordinat değişimi, $D_x V(0, \mu)$ matrisini $\left(\begin{smallmatrix} \alpha & -\omega \\ \omega & \alpha \end{smallmatrix}\right)$ biçimine getirir. @thm:bif-normal-form gereğince, $\mu$'ye pürüzsüz biçimde bağlı bir $x = y + h_2(y) + h_3(y) + h_4(y)$ değişimi daha, @eq:bif-hopf-polar kutupsal biçimini verir ve $a(0)$ birinci Lyapunov katsayısıdır. Kutupsal koordinatlar $0$'da tekildir, ama $x'$ ve $y'$ $0$'da sıfır olduğundan $r' = \cos\theta \, x' + \sin\theta \, y'$ ve $\theta' = (\cos\theta \, y' - \sin\theta \, x')/r$, $r \le 0$ için de $(r, \theta, \mu)$ değişkenlerinin pürüzsüz fonksiyonlarıdır. $r = 0$ yakınında $\theta' > \omega(0)/2 > 0$ olur, bu yüzden $\theta$'yı zaman olarak kullanabiliriz:
 $$ \frac{dr}{d\theta} = R(r, \theta, \mu) = \frac{\alpha(\mu) r + a(\mu) r^3 + O(r^4)}{\omega(\mu) + O(r)} . $$
-$r(\theta; r_0, \mu)$, $r(0) = r_0$ olan çözüm ve $P(r_0, \mu) = r(2\pi; r_0, \mu)$ olsun. Bu, pozitif $x$ ekseninin Poincaré dönüşümüdür (@thm:orb-poincare-map). Pürüzsüzdür ve $R(0, \theta, \mu) = 0$ olduğundan $P(0, \mu) = 0$ olur. Bu yüzden şu **yer değiştirme** (displacement) fonksiyonu da, $r_0 = 0$'da bile, pürüzsüzdür:
+$r(\theta; r_0, \mu)$, $r(0) = r_0$ olan çözüm ve $P(r_0, \mu) = r(2\pi; r_0, \mu)$ olsun. Bu, pozitif $x$ ekseninin Poincaré dönüşümüdür (@thm:orb-poincare-map). Pürüzsüzdür ve $R(0, \theta, \mu) = 0$ olduğundan $P(0, \mu) = 0$ olur. Bu yüzden şu **yer değiştirme** (displacement) fonksiyonu
 $$ D(r_0, \mu) = \frac{P(r_0, \mu) - r_0}{r_0} = \int_0^1 P_r(s r_0, \mu) \, ds - 1 $$
-de, $r_0 = 0$'da da, düzgündür.
+da pürüzsüzdür, $r_0 = 0$ noktasında bile.
 
-$0$ etrafında küçük bir dairedeki periyodik yörünge, $\theta$ arttığı için $0$ etrafında bir kez dolanır ve pozitif ekseni $P$'nin bir sabit noktasında keser. Tersine, $P$'nin bir $r_0 > 0$ sabit noktası bir periyodik yörünge verir. Eksenin birkaç turdan sonra geri dönen bir noktası zaten $P$'nin sabit noktasıdır, çünkü $P$, $r_0$'a göre artandır. Gerçekten de $r$ için skaler denklemin farklı çözümleri kesişemez. Böylece $0$ yakınındaki periyodik yörüngeler, $D$'nin $r_0 > 0$ olan sıfırlarına karşılık gelir.
+$0$ etrafında küçük bir diskteki periyodik yörünge, $\theta$ arttığı için $0$ etrafında bir kez dolanır ve pozitif ekseni $P$'nin bir sabit noktasında keser. Tersine, $P$'nin bir $r_0 > 0$ sabit noktası bir periyodik yörünge verir. Eksenin birkaç turdan sonra geri dönen bir noktası zaten $P$'nin sabit noktasıdır, çünkü $P$, $r_0$'a göre artandır. Gerçekten de $r$ için skaler denklemin farklı çözümleri kesişemez. Böylece $0$ yakınındaki periyodik yörüngeler, $D$'nin $r_0 > 0$ olan sıfırlarına karşılık gelir.
 
 $D$'nin üç değerine ihtiyaç vardır. $r = 0$ üzerinde $dr/d\theta = (\alpha/\omega) r$ doğrusal denklemi $P_r(0, \mu) = e^{2\pi\alpha(\mu)/\omega(\mu)}$ verir, yani şunlar geçerlidir:
 $$ D(0, \mu) = e^{2\pi\alpha(\mu)/\omega(\mu)} - 1 , \qquad D_\mu(0, 0) = \frac{2\pi\alpha'(0)}{\omega(0)} \ne 0 . $$
@@ -94,7 +94,7 @@ $$ P_r(r^*, \mu) = 1 - r^* D_\mu \, m'(r^*) = 1 + \frac{4\pi a}{\omega} r^{*2} (
 $a < 0$ ise bu değer $(0, 1)$ aralığındadır ve $r^*$, $P$'nin çeken bir sabit noktasıdır (@thm:orb-attracting): periyodik yörüngenin yakınından başlayan çözümler ona yaklaşır. $a > 0$ ise değer $1$'i aşar ve çözümler uzaklaşır. Periyot yörünge boyunca $\int_0^{2\pi} d\theta/\theta'$ değeridir ve $\theta' = \omega(\mu) + O(r^*)$ olur.
 :::
 
-Özgün koordinatlarda periyodik yörünge, $r^*$ yarıçaplı çemberin, $2$. mertebeye kadar özdeşlik olan bir değişken değişimi altındaki görüntüsüdür. Yani bir elipse $O(r^{*2})$ kadar yakın kapalı bir eğridir.
+Özgün koordinatlarda periyodik yörünge, $r^*$ yarıçaplı çemberin, $2$. mertebeden terimler farkıyla birim dönüşüm olan bir değişken değişimi altındaki görüntüsüdür. Yani bir elipse $O(r^{*2})$ kadar yakın kapalı bir eğridir.
 
 ## Süperkritik ve subkritik
 
@@ -104,11 +104,11 @@ $a$'nın iki işareti farklı resimler verir. $\alpha'(0) > 0$ alın. Böylece d
 - $a > 0$ ise çatallanma **subkritik** (subcritical) bir çatallanmadır. İten bir periyodik yörünge $\mu < 0$ için vardır ve kararlı denge noktasını çevreler. $\mu \to 0$ iken denge noktasına doğru küçülür.
 
 ::: proposition prop:bif-subcritical (Subkritik Hopf çatallanması)
-@thm:bif-hopf koşullarında $\alpha'(0) > 0$ ve $a > 0$ olsun ve @eq:bif-hopf-polar koordinatlarında çalışın. Öyle bir $\delta > 0$ vardır ki küçük $\mu > 0$ için $0 < r \le \delta$ dairesinde başlayan her çözüm daireyi terk eder. Küçük $\mu < 0$ için, @thm:bif-hopf içindeki periyodik yörüngenin içinde başlayan çözümler $0$'a yakınsar, yörünge ile $r = \delta$ çemberi arasında başlayanlar ise daireyi terk eder.
+@thm:bif-hopf koşullarında $\alpha'(0) > 0$ ve $a > 0$ olsun ve @eq:bif-hopf-polar koordinatlarında çalışın. Öyle bir $\delta > 0$ vardır ki küçük $\mu > 0$ için $0 < r \le \delta$ diskinde başlayan her çözüm diski terk eder. Küçük $\mu < 0$ için, @thm:bif-hopf içindeki periyodik yörüngenin içinde başlayan çözümler $0$'a yakınsar, yörünge ile $r = \delta$ çemberi arasında başlayanlar ise diski terk eder.
 :::
 
 ::: proof
-$\delta$'yı, @eq:bif-hopf-polar içinde $0 < r \le \delta$ ve bütün küçük $\mu$ için $a(\mu) r^3 + O(r^4) \ge \frac{a}{2} r^3$ olacak biçimde seçin; burada $a = a(0) > 0$'dır. $\mu > 0$ için $\alpha(\mu) > 0$ olur, dolayısıyla $0 < r \le \delta$ için $r' \ge \alpha r + \frac{a}{2} r^3 \ge \frac a2 r^3 > 0$ olur. O zaman $r$ artar ve sonsuza kadar en çok $\delta$ kalsaydı, $r' \ge \frac a2 r(0)^3$ onu her sınırın ötesine büyütürdü. $\mu < 0$ için ispattaki $P$ dönüşümünün $(0, \delta)$ içinde tek bir $r^*$ sabit noktası vardır ve $r_0 \to 0$ iken $D(r_0, \mu) \to e^{2\pi\alpha/\omega} - 1 < 0$ olduğundan $r_0 < r^*$ için $P(r_0) < r_0$ olur. Böylece eksenin yörüngenin içindeki noktaları, $r^*$'nin altında bir sabit noktaya doğru monoton olarak gider ve bu nokta yalnızca $0$ olabilir. Dışarıda $P(r_0) > r_0$ olur ve aynı argüman yörüngenin dairede kalamayacağını gösterir.
+$\delta$'yı, @eq:bif-hopf-polar içinde $0 < r \le \delta$ ve bütün küçük $\mu$ için $a(\mu) r^3 + O(r^4) \ge \frac{a}{2} r^3$ olacak biçimde seçin; burada $a = a(0) > 0$'dır. $\mu > 0$ için $\alpha(\mu) > 0$ olur, dolayısıyla $0 < r \le \delta$ için $r' \ge \alpha r + \frac{a}{2} r^3 \ge \frac a2 r^3 > 0$ olur. O zaman $r$ artar ve sonsuza kadar en çok $\delta$ kalsaydı, $r' \ge \frac a2 r(0)^3$ onu her sınırın ötesine büyütürdü. $\mu < 0$ için ispattaki $P$ dönüşümünün $(0, \delta)$ içinde tek bir $r^*$ sabit noktası vardır ve $r_0 \to 0$ iken $D(r_0, \mu) \to e^{2\pi\alpha/\omega} - 1 < 0$ olduğundan $r_0 < r^*$ için $P(r_0) < r_0$ olur. Böylece eksenin yörüngenin içindeki noktaları, $r^*$'nin altında bir sabit noktaya doğru monoton olarak gider ve bu nokta yalnızca $0$ olabilir. Dışarıda $P(r_0) > r_0$ olur ve aynı argüman yörüngenin diskte kalamayacağını gösterir.
 :::
 
 Yani subkritik bir çatallanmada, $\mu < 0$ için kararlı olan denge noktasının çekim havzasının büyüklüğü $\mu \to 0$ iken $0$'a küçülür. $\mu$, $0$'ı geçtiğinde çözümler uzakta onları çeken şey neyse ona sıçrar. Şu modelde $a = 1$'dir:
@@ -116,7 +116,7 @@ $$ r' = \mu r + r^3 - r^5 , \qquad \theta' = 1 $$ {#eq:bif-subcritical-model}
 Bu modelde $-r^5$ terimi uzak bir çekici sağlar. Periyodik yörüngeleri, $\mu + r^2 - r^4 = 0$ olan çemberlerdir, yani $r^2 = \frac12 \big( 1 \pm \sqrt{1 + 4\mu} \big)$. $-\frac14 < \mu < 0$ için iki tane vardır: @thm:bif-hopf içindeki küçük iten yörünge ve büyük bir çeken yörünge. Bunlar $\mu = -\frac14$, $r = 1/\sqrt2$ noktasında, periyodik yörüngelerin bir katlanmasında buluşur ve $\mu < -\frac14$ için ikisi de yoktur. $\mu < 0$ iken durgunlukta başlayıp $\mu$ değerini $0$'ın ötesine artırırsanız sistem yarıçapı yaklaşık $1$ olan büyük yörüngeye sıçrar. $\mu$ yeniden azaltıldığında sistem, $\mu = -\frac14$ olana kadar büyük yörüngede kalır ve ancak o zaman durgunluğa düşer. Buna **histerezis** (hysteresis) denir: $(-\frac14, 0)$ üzerinde durum geçmişe bağlıdır (@fig:bif-hopf-sub).
 
 ::: figure fig:bif-hopf-sub {fig=n10-bif-hopf-sub panels=2 width=1.0}
-@eq:bif-subcritical-model modeli. (a) $\mu = -0.15$ için kararlı denge noktası, yarıçapı $0.4287$ olan iten periyodik yörünge (kesik çizgili) ve yarıçapı $0.9035$ olan çeken yörünge (vurgu rengi). İki çözüm kesikli çemberin yakınından başlar ve onu iki yanda terk eder. (b) Periyodik yörüngelerin yarıçapları $\mu$'ye göre: çeken dal (vurgu rengi), $\mu = 0$'da $r = 0$'dan ayrılan iten dal (kesik çizgili), $\mu = -\frac14$'teki katlanma ve histerezis döngüsü (oklar).
+@eq:bif-subcritical-model modeli. (a) $\mu = -0.15$ için kararlı denge noktası, yarıçapı $0.4287$ olan iten periyodik yörünge (kesik çizgili) ve yarıçapı $0.9035$ olan çeken yörünge (vurgulu). İki çözüm kesikli çemberin yakınından başlar ve onu iki yanda terk eder. (b) Periyodik yörüngelerin yarıçapları $\mu$'ye göre: çeken dal (vurgulu), $\mu = 0$'da $r = 0$'dan ayrılan iten dal (kesik çizgili), $\mu = -\frac14$'teki katlanma ve histerezis döngüsü (oklar).
 :::
 
 ::: check chk:bif-hopf

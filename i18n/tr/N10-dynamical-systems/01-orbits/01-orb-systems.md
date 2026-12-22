@@ -28,7 +28,7 @@ $\alpha$ kadar **çember dönmesi** (rotation of the circle), $R_\alpha(x) = x +
 
 $[0, 1)$ üzerinde ya da çember üzerinde $D(x) = 2x \bmod 1$ ile verilen dönüşüme **ikiye katlama dönüşümü** (doubling map) denir. İkili düzende $D$, noktadan sonraki ilk basamağı siler:
 $$ D(0.b_1 b_2 b_3 \ldots) = 0.b_2 b_3 b_4 \ldots . $$ {#eq:orb-doubling-binary}
-Yani $x$'in yörüngesi, $x$'in ikili basamaklarını tek tek okur. İlk $40$ basamağı aynı olan iki nokta birbirine $2^{-40}$ kadar yakındır ve $40$ adım sonra herhangi bir yerde olabilirler. Bu, N4'teki hassas bağımlılığın en yalın hâlidir.
+Yani $x$'in yörüngesi, $x$'in ikili basamaklarını tek tek okur. İlk $40$ basamağı aynı olan iki nokta arasındaki uzaklık en çok $2^{-40}$'tır ve $40$ adım sonra herhangi bir yerde olabilirler. Bu, N4'teki hassas bağımlılığın en yalın hâlidir.
 
 $[0, 1]$ üzerinde $T(x) = 1 - |2x - 1|$ ile verilen dönüşüme **çadır dönüşümü** (tent map) denir; yani $x \le \frac12$ için $T(x) = 2x$, $x \ge \frac12$ için $T(x) = 2 - 2x$ olur. Grafiği yüksekliği $1$ olan bir çadırdır. $D$ gibi $2$ çarpanıyla uzatır ve $[0, 1]$ aralığını iki kez örter. $D$'den farklı olarak kesmek yerine katlar, bu yüzden aralık üzerinde süreklidir.
 
@@ -50,7 +50,7 @@ eşitliklerini, iki tarafın da tanımlı olduğu her yerde sağlar. Bütün ç�
 
 Bir akış dönüşümler verir: sabit her $\tau > 0$ için $\varphi_\tau$ dönüşümü bir kesikli dinamik sistemdir ve @eq:orb-flow-group gereğince yinelemeleri $\varphi_\tau^n = \varphi_{n\tau}$ olur. $\varphi_1$ dönüşümüne akışın **birim zaman dönüşümü** (time-one map) denir. Bir stroboskopun yaptığı gibi akışı tam sayı zamanlarda örnekler. $\theta'' = -\sin \theta$ sarkacı için birim zaman dönüşümü, $(\theta, \theta')$ durumunu bir birim zaman sonraki duruma gönderir. Akışla aynı denge noktalarına sahiptir ve akışın her kapalı yörüngesi dönüşümün bir değişmez eğrisidir.
 
-Her dönüşüm bir birim zaman dönüşümü değildir. Doğru üzerindeki bir akış her noktayı monoton biçimde hareket ettirir ve iki çözüm birbirini geçemez. Dolayısıyla $\mathbb{R}$ üzerindeki bir akışın birim zaman dönüşümü artandır. $x \mapsto -x/2$ dönüşümü $\mathbb{R}$'nin azalan bir homeomorfizmasıdır, bu yüzden hiçbir akışın birim zaman dönüşümü değildir. Çadır dönüşümü ve lojistik dönüşüm gibi birebir olmayan aralık dönüşümleri akışlardan daha da uzaktır: bir akışın yörüngesi başka bir yörüngeyle hiçbir zaman birleşmez. Bir boyutta dönüşümlerin kaotik olabilmesinin, akışların ise üç boyut gerektirmesinin nedenlerinden biri budur (N4, Bölüm 12).
+Her dönüşümün bir birim zaman dönüşümü olduğu doğru değildir. Doğru üzerindeki bir akış her noktayı monoton biçimde hareket ettirir ve iki çözüm birbirini geçemez. Dolayısıyla $\mathbb{R}$ üzerindeki bir akışın birim zaman dönüşümü artandır. $x \mapsto -x/2$ dönüşümü $\mathbb{R}$'nin azalan bir homeomorfizmasıdır, bu yüzden hiçbir akışın birim zaman dönüşümü değildir. Çadır dönüşümü ve lojistik dönüşüm gibi birebir olmayan aralık dönüşümleri akışlardan daha da uzaktır: bir akışın yörüngesi başka bir yörüngeyle hiçbir zaman birleşmez. Bir boyutta dönüşümlerin kaotik olabilmesinin, akışların ise üç boyut gerektirmesinin nedenlerinden biri budur (N4, Bölüm 12).
 
 | | kesikli zaman | sürekli zaman |
 | --- | --- | --- |

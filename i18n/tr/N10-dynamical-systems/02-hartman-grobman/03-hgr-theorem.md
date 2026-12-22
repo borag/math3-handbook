@@ -105,12 +105,12 @@ for k := 1; k <= n; k++ { // backward orbit: stable part
 return Vec{z[0] + u0, z[1] + u1}
 ```
 
-Kırpma hataları $|\lambda_u|^{-n}$ ve $|\lambda_s|^n$ mertebesindedir. $f(x, y) = (x/2, 2y + x^2)$ dönüşümü için seriler elle toplanabilir. $F$'nin yalnızca ikinci bileşeni sıfırdan farklıdır ve $f^k(x, y)$ dönüşümünün ilk bileşeni $x/2^k$'dır, bu yüzden şunu buluruz:
+Kırpma hataları $|\lambda_u|^{-n}$ ve $|\lambda_s|^n$ mertebesindedir. $f(x, y) = (x/2, 2y + x^2)$ dönüşümü için seriler elle toplanabilir. $F$'nin yalnızca ikinci bileşeni sıfırdan farklıdır ve $f^k(x, y)$ dönüşümünün ilk bileşeni $x/2^k$'dir, bu yüzden şunu buluruz:
 $$ u_u(x, y) = \sum_{k \ge 0} \frac{(x/2^k)^2}{2^{k+1}} = \frac{x^2}{2} \sum_{k \ge 0} 8^{-k} = \frac{4x^2}{7} , $$
 ve $h(x, y) = (x, y + \frac47 x^2)$ olur. Gerçekten de $h(f(x, y)) = (x/2, 2y + x^2 + \frac17 x^2) = (x/2, 2(y + \frac47 x^2))$. Burada $F$ sınırlı değildir ama seri yine de yakınsar ve `linearize` paketi bu durumu $10^{-12}$ duyarlılıkla kontrol eder. @fig:hgr-conjugacy-grid içindeki resim, sınırlı bir pertürbasyonu olan bir eyerin eşlenikliğini gösterir.
 
 ::: figure fig:hgr-conjugacy-grid {fig=n10-hgr-conjugacy-grid panels=2 width=1.0}
-$f(x, y) = (x/2, 3y) + 0.2 \, \chi(\lVert z \rVert_2) (y^2, x^2)$ için @alg:hgr-conjugacy algoritmasıyla bulunan eşleniklik. (a) Kare bir ızgara. (b) $h$ altındaki görüntüsü. Bir doğru, noktalarının yörüngeleri $2$ yarıçaplı daireden (kesik çizgi) geçtiği yerde bükülür; bu dairenin dışında $f$ doğrusaldır. Izgara üzerinde $h(f(z)) = A h(z)$ hatası $10^{-12}$'nin altındadır.
+$f(x, y) = (x/2, 3y) + 0.2 \, \chi(\lVert z \rVert_2) (y^2, x^2)$ için @alg:hgr-conjugacy algoritmasıyla bulunan eşleniklik. (a) Kare bir ızgara. (b) $h$ altındaki görüntüsü. Bir doğru, noktalarının yörüngeleri $2$ yarıçaplı diskten (kesik çizgi) geçtiği yerde bükülür; bu diskin dışında $f$ doğrusaldır. Izgara üzerinde $h(f(z)) = A h(z)$ hatası $10^{-12}$'nin altındadır.
 :::
 
 ::: check chk:hgr-theorem

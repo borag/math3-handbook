@@ -55,11 +55,11 @@ $m$ adım sonra ilk terim $A_u^{-m} (x_{k+m})_u$ olur. Sınırlı bir yörünge 
 ## Alıştırmalar
 
 ::: solution exr:stm-linear-sets
-$\operatorname{diag}(3, \frac13)$ için $W^u(0)$ $x$ eksenidir, $W^s(0)$ ise $y$ eksenidir. İkinci matrisin özdeğerleri $\frac{3 \pm \sqrt5}{2}$, yani $2.618$ ve $0.382$'dir. Özvektörleri $(1, \frac{\sqrt5 - 1}{2})$ ve $(1, -\frac{1 + \sqrt5}{2})$'dir. $W^u(0)$ birincinin, $W^s(0)$ ikincinin geçtiği doğrudur. Üçüncü matris bir çukurdur: $W^s(0) = \mathbb{R}^2$ ve $W^u(0) = \{ 0 \}$.
+$\operatorname{diag}(3, \frac13)$ için $W^u(0)$ $x$ eksenidir, $W^s(0)$ ise $y$ eksenidir. İkinci matrisin özdeğerleri $\frac{3 \pm \sqrt5}{2}$, yani $2.618$ ve $0.382$'dir. Özvektörleri $(1, \frac{\sqrt5 - 1}{2})$ ve $(1, -\frac{1 + \sqrt5}{2})$'dir. $W^u(0)$ birinci özvektörden, $W^s(0)$ ikinci özvektörden geçen doğrudur. Üçüncü matris bir çukurdur: $W^s(0) = \mathbb{R}^2$ ve $W^u(0) = \{ 0 \}$.
 :::
 
 ::: solution exr:stm-conjugate-sets
-1. $f^k(x) \to p$ ise $h$'nin sürekliliğinden $g^k(h(x)) = h(f^k(x)) \to h(p)$ olur. Karşıtı, $g$'yi $f$'ye eşleyen $h^{-1}$ ile elde edilir. Kararsız kümeler $h \circ f^{-1} = g^{-1} \circ h$ eşitliğinden çıkar.
+1. $f^k(x) \to p$ ise $h$'nin sürekliliğinden $g^k(h(x)) = h(f^k(x)) \to h(p)$ olur. Karşıtı, $g$'yi $f$'ye eşlenik kılan $h^{-1}$ ile elde edilir. Kararsız kümeler $h \circ f^{-1} = g^{-1} \circ h$ eşitliğinden çıkar.
 2. $h(f(x, y)) = (2x, \, \frac12 y + x^2 - 4c x^2)$ ve $A h(x, y) = (2x, \, \frac12 y - \frac c2 x^2)$ olur. Bunlar $1 - 4c = -\frac c2$ iken, yani $c = \frac27$ iken eşittir.
 3. $A$ için $W^s(0)$ $y$ eksenidir, $W^u(0)$ ise $x$ eksenidir. Bunların $h$ altındaki ters görüntüleri $W^s(0) = \{ x = 0 \}$ ve $W^u(0) = \{ y = \frac27 x^2 \}$ olur.
 :::
@@ -96,7 +96,7 @@ $x(\tau) = \xi e^{-\tau}$ ile integral $\xi^2 e^t \int_t^\infty e^{-3\tau} \, d\
 :::
 
 ::: solution exr:stm-twisted
-1. $S(\theta)$ yansıması $R(\theta) S(0)$ değerine eşittir ve $S(0) R(\phi) = R(-\phi) S(0)$ olur. Bu yüzden $R(-\phi) S(\theta) R(\phi) = R(\theta - \phi) R(-\phi) S(0) = S(\theta - 2\phi)$ bulunur. Dönmeler birbiriyle değişir ve $J = R(\frac\pi2)$ olur.
+1. $S(\theta)$ yansıması $R(\theta) S(0)$ değerine eşittir ve $S(0) R(\phi) = R(-\phi) S(0)$ olur. Bu yüzden $R(-\phi) S(\theta) R(\phi) = R(\theta - \phi) R(-\phi) S(0) = S(\theta - 2\phi)$ bulunur. Dönmeler birbiriyle değişmelidir ve $J = R(\frac\pi2)$ olur.
 2. $w = (u, z)$, $\tilde w = R(-\theta/2) w$ yazın ve @eq:stm-twisted içindeki matrise $M(\theta)$ deyin. $\theta' = 1$ olduğundan $\frac{d}{dt} R(\theta/2) = \frac12 J R(\theta/2)$ olur ve $w' = \frac12 J w + R(\theta/2) \tilde w'$ bulunur. Dolayısıyla madde 1 gereğince şu elde edilir:
 $$ \tilde w' = R(-\tfrac\theta2) M(\theta) R(\tfrac\theta2) \tilde w - \tfrac12 J \tilde w = \big( -0.05 \, I - 0.15 \, S(0) \big) \tilde w , $$
 ve $S(0) = \operatorname{diag}(1, -1)$ eşitliği $\tilde u' = -0.2 \tilde u$ ve $\tilde z' = 0.1 \tilde z$ verir.
@@ -104,7 +104,7 @@ ve $S(0) = \operatorname{diag}(1, -1)$ eşitliği $\tilde u' = -0.2 \tilde u$ ve
 :::
 
 ::: solution exr:stm-nonhyperbolic
-$x_0 < 0$ için $x(t) = x_0 / (1 - x_0 t)$ ifadesi $t \to \infty$ iken $0$'a yakınsar ve $y(t) = y_0 e^{-t} \to 0$ olur. $x_0 > 0$ için $x(t)$, $t = 1/x_0$ anında patlar. $x_0 = 0$ için çözüm $0$'a yakınsar. Bu yüzden $W^s(0)$, $x \le 0$ kapalı yarı düzlemidir. Bu kümede $0$'ın hiçbir komşuluğu açık bir aralığa ya da açık bir daireye homeomorf değildir, bu yüzden $0$ yakınında manifold değildir. $0$ noktasındaki türevin özdeğerleri $0$ ve $-1$'dir. Bu yüzden denge noktası hiperbolik değildir, oysa @thm:stm-stable-manifold-flows bunu varsayar.
+$x_0 < 0$ için $x(t) = x_0 / (1 - x_0 t)$ ifadesi $t \to \infty$ iken $0$'a yakınsar ve $y(t) = y_0 e^{-t} \to 0$ olur. $x_0 > 0$ için $x(t)$, $t = 1/x_0$ anında patlar. $x_0 = 0$ için çözüm $0$'a yakınsar. Bu yüzden $W^s(0)$, $x \le 0$ kapalı yarı düzlemidir. Bu kümede $0$'ın hiçbir komşuluğu açık bir aralığa ya da açık bir diske homeomorf değildir, bu yüzden $0$ yakınında manifold değildir. $0$ noktasındaki türevin özdeğerleri $0$ ve $-1$'dir. Bu yüzden denge noktası hiperbolik değildir, oysa @thm:stm-stable-manifold-flows bunu varsayar.
 :::
 
 ::: solution exr:stm-pendulum-heteroclinic
@@ -121,13 +121,13 @@ $x_0 < 0$ için $x(t) = x_0 / (1 - x_0 t)$ ifadesi $t \to \infty$ iken $0$'a yak
 ::: solution exr:stm-pendulum-melnikov
 1. Pertürbe edilmemiş alan $f = (y, -\sin\theta)$, pertürbasyon $g = (0, \gamma\cos t - \delta y)$ ve $f \wedge g = y \, (\gamma \cos t - \delta y)$ olur. Üst ayırıcı eğri $y = 2 \operatorname{sech} t$ boyunca şu elde edilir:
 $$ M(t_0) = 2\gamma \int_{\mathbb{R}} \operatorname{sech} t \cos(t + t_0) \, dt - 4\delta \int_{\mathbb{R}} \operatorname{sech}^2 t \, dt = 2\pi\gamma \operatorname{sech}\tfrac\pi2 \cos t_0 - 8\delta , $$
-çünkü $\sin t$ içeren kısım tektir ve $\int \operatorname{sech}^2 t \, dt = 2$ olur.
+çünkü $\sin t$ içeren kısım tek fonksiyondur ve $\int \operatorname{sech}^2 t \, dt = 2$ olur.
 2. $\delta = 0$ için $M(t_0) = 2\pi\gamma \operatorname{sech}\frac\pi2 \cos t_0 = 2.5041 \, \gamma \cos t_0$ ifadesinin her $\gamma > 0$ için $t_0 = \pm\frac\pi2$ basit sıfırları vardır. @thm:stm-melnikov gereğince küçük $\varepsilon > 0$ için manifoldlar transversal olarak kesişir. Alt ayırıcı eğri ters işaretle aynı sonucu verir.
 3. $2\pi\gamma \operatorname{sech}\frac\pi2 > 8\delta$ iken, yani $\gamma / \delta > \frac{4 \cosh(\pi/2)}{\pi} = 3.1948$ iken $M$'nin basit sıfırları vardır.
 :::
 
 ::: solution exr:stm-duffing-frequency
-1. Eşiği $R(\omega) = \frac{4}{3\sqrt2\,\pi} \cdot \frac{\cosh(\pi\omega/2)}{\omega}$ olarak yazın. $\omega \to 0$ iken $1/\omega$ çarpanı sonsuza ıraksar, $\omega \to \infty$ iken $\cosh(\pi\omega/2)$ çarpanı üstel olarak büyür. $M$'nin zorlama terimi $\int y_0(t) \cos\omega(t + t_0) \, dt$ ifadesidir. Yavaş bir kuvvet, döngü boyunca geçiş sırasında hemen hemen sabittir. $y_0$ tek olduğundan sabit kısım net iş yapmaz: giderken kazanılan enerji dönerken geri verilir. Hızlı bir kuvvet geçiş sırasında defalarca salınır ve işi ortalamada yok olur. Analitik döngü için integral $\omega$ cinsinden üstel olarak küçüktür.
+1. Eşiği $R(\omega) = \frac{4}{3\sqrt2\,\pi} \cdot \frac{\cosh(\pi\omega/2)}{\omega}$ olarak yazın. $\omega \to 0$ iken $1/\omega$ çarpanı sonsuza ıraksar, $\omega \to \infty$ iken $\cosh(\pi\omega/2)$ çarpanı üstel olarak büyür. $M$'nin zorlama terimi $\int y_0(t) \cos\omega(t + t_0) \, dt$ ifadesidir. Yavaş bir kuvvet, döngü boyunca geçiş sırasında hemen hemen sabittir. $y_0$ tek fonksiyon olduğundan sabit kısım net iş yapmaz: giderken kazanılan enerji dönerken geri verilir. Hızlı bir kuvvet geçiş sırasında defalarca salınır ve işi ortalamada yok olur. Analitik döngü için integral $\omega$ cinsinden üstel olarak küçüktür.
 2. $x = \pi\omega/2$ ile $R$, bir sabit çarpı $\cosh x / x$ olur. Bunun türevi $(x \sinh x - \cosh x)/x^2$, $x \tanh x = 1$ iken sıfırlanır. İkiye bölme yöntemi $x = 1.1997$ verir. Böylece $\omega = 2x/\pi = 0.7637$ olur ve en küçük eşik $R = 0.7113$'tür. Bu, $\omega = 1$ için $0.7530$ olan değerin biraz altındadır.
 :::
 

@@ -36,7 +36,7 @@ $P_n$, ikiye katlama dönüşümünün asal periyodu $n$ olan noktalarının say
 
 ::: exercise exr:orb-floyd {level=2}
 1. @alg:orb-orbit algoritmasını ikiye katlama dönüşümü ve $x_0 = \frac{1}{10}$ için elle çalıştırın. $k$, $\mu$ ve $\lambda$ değerlerini kaydedin.
-2. $x = p/q$ en sade biçimde olsun ve $q = 2^e q'$, $q'$ tek olsun. $D^e(x)$'in paydasının tek olduğunu, $j < e$ için $D^j(x)$'in paydasının tek olmadığını gösterin. $x$'in ön periyodunun $e$ olduğu sonucuna varın.
+2. $x = p/q$ en sade biçimde olsun ve $q = 2^e q'$, $q'$ tek sayı olsun. $D^e(x)$'in paydasının tek sayı olduğunu, $j < e$ için $D^j(x)$'in paydasının tek sayı olmadığını gösterin. $x$'in ön periyodunun $e$ olduğu sonucuna varın.
 3. $x$'in periyodunun, $2^\lambda \equiv 1 \pmod{q'}$ koşulunu sağlayan en küçük $\lambda \ge 1$ olduğunu gösterin.
 :::
 
@@ -121,7 +121,7 @@ $[-1, 1]$ üzerinde $C(x) = 2x^2 - 1$ olsun.
 ::: exercise exr:orb-newton-doubling {level=4 source=devaney2003}
 $g(x) = x^2 + 1$ için Newton yöntemi, $\mathbb{R} \setminus \{ 0 \}$ üzerinde $N(x) = \frac12 (x - 1/x)$ olur. Devaney'nin ders kitabı bunu bir dinamik sistem olarak ele alır [@devaney2003].
 
-1. $h(\theta) = \cot(\pi \theta)$ fonksiyonunun $(0, 1)$ aralığından $\mathbb{R}$'ye bir homeomorfizma olduğunu ve $2\theta \not\equiv 0$ olduğunda $N(h(\theta)) = h(2\theta \bmod 1)$ olduğunu gösterin.
+1. $h(\theta) = \cot(\pi \theta)$ fonksiyonunun $(0, 1)$ aralığından $\mathbb{R}$ üzerine bir homeomorfizma olduğunu ve $2\theta \not\equiv 0$ olduğunda $N(h(\theta)) = h(2\theta \bmod 1)$ olduğunu gösterin.
 2. $N$'yi $N(0) = N(\infty) = \infty$ ile $\mathbb{R} \cup \{ \infty \}$ kümesine genişletin ve çemberin ikiye katlama dönüşümüne eşlenik olduğunu gösterin.
 3. $N$'nin periyodik noktalarının $\mathbb{R}$'de yoğun olduğunu ve $N$'nin yoğun bir yörüngesi olduğunu çıkarın. $N$'nin bir $2$-çevrimini kapalı biçimde bulun.
 4. Devaney'nin Newton yöntemini ele alışını okuyun ve onun argümanını kendi argümanınızla karşılaştırın.

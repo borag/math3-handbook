@@ -22,7 +22,7 @@ Silindirin bir dönüşümünün **değişmez çember**i (invariant circle), sil
 $F$, her sınır çemberini kendi üzerine eşleyen, $\mathbb{S} \times [a, b]$ dairesel halkasının alan koruyan bir homeomorfizması olsun. Bir yükseltmenin $r = a$ üzerindeki noktaları $\theta$'nın azalma yönünde, $r = b$ üzerindeki noktaları $\theta$'nın artma yönünde hareket ettirdiğini varsayın. O zaman $F$'nin en az iki sabit noktası vardır.
 :::
 
-İspatı bir burulma dönüşümü için özetleyelim. Her $\theta = c$ radyal doğru parçası üzerinde $\theta' - \theta$ yer değiştirmesi $r$ ile birlikte negatif bir değerden pozitif bir değere büyür, bu yüzden tek bir $(c, g(c))$ noktasında sıfır olur. Bu noktaların oluşturduğu $C$ eğrisi halkayı dolanır ve $F$ onun her noktasını radyal olarak hareket ettirir. Yani $F(C)$ de bir $r = \tilde g(\theta)$ grafiğidir. $r = a$ ile $C$ arasındaki bölge, $r = a$ ile $F(C)$ arasındaki bölgeye aynı alanla gider. Bu yüzden $g - \tilde g$ fonksiyonunun bir tur üzerindeki integrali $0$'dır. Özdeş olarak sıfır değilse işaret değiştirir, dolayısıyla en az iki sıfırı vardır ve her sıfır bir sabit noktadır.
+İspatı bir burulma dönüşümü için özetleyelim. Her $\theta = c$ radyal doğru parçası üzerinde $\theta' - \theta$ yer değiştirmesi $r$ ile birlikte negatif bir değerden pozitif bir değere büyür, bu yüzden tek bir $(c, g(c))$ noktasında sıfır olur. Bu noktaların oluşturduğu $C$ eğrisi dairesel halkayı dolanır ve $F$ onun her noktasını radyal olarak hareket ettirir. Yani $F(C)$ de bir $r = \tilde g(\theta)$ grafiğidir. $r = a$ ile $C$ arasındaki bölge, $r = a$ ile $F(C)$ arasındaki bölgeye aynı alanla gider. Bu yüzden $g - \tilde g$ fonksiyonunun bir tur üzerindeki integrali $0$'dır. Özdeş olarak sıfır değilse işaret değiştirir, dolayısıyla en az iki sıfırı vardır ve her sıfır bir sabit noktadır.
 
 Teorem, $-2\pi p$ kadar kaydırılmış $F^q$'ya uygulanınca, dönme sayıları $p/q$'nun iki yanında olan değişmez çemberler arasındaki her bantta $p/q$ tipinde yörüngeler verir. Burulma dönüşümleri için Birkhoff en az iki yörünge buldu [@katok1995]. @fig:apm-birkhoff içindeki resimde bunlar, @sec:apm-twist kısmında $W$'nin bir minimumu ve bir eyeri olarak bulunan yörüngelerdir. Demek ki dönme sayısı rasyonel olan değişmez çemberler enderdir: adalardan oluşan zincirlere ayrılırlar. Dönme sayısı irrasyonel olan çemberler, bu sayı kesirlerle kötü yaklaşılıyorsa varlığını sürdürür.
 
@@ -57,6 +57,6 @@ Greene ölçütü şunu söyler: rezidüler $0$'a yakınsıyorsa çember vardır
 
 ::: check chk:apm-kam
 1. $T_0$'ın hangi değişmez çemberlerinin dönme sayısı $\frac13$'dir? Bu çemberler periyodik noktalardan mı oluşur?
-2. Hiçbir rasyonel sayının @eq:apm-diophantine koşulunu sağlamadığını açıklayın.
+2. Hiçbir rasyonel sayının @eq:apm-diophantine koşulunu neden sağlamadığını açıklayın.
 3. $T_K$'nin $(0, 0)$ sabit noktasının, $0/1$ tipinde bir yörünge olarak görüldüğünde, rezidüsünü bulun.
 :::

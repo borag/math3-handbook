@@ -48,9 +48,9 @@ $$ F_{\omega, K}(x) = x + \omega + \frac{K}{2\pi} \sin 2\pi x . $$ {#eq:rotn-arn
 olsun. Bu yükseltmelere sahip $f_{\omega, K}$ çember dönüşümleri **Arnold ailesi**ni (Arnold family) oluşturur.
 :::
 
-$F_{\omega, K}'(x) = 1 + K \cos 2\pi x$ türevi en az $1 - K \ge 0$'dır. Yalnızca $x \equiv \frac12$ noktalarında ve yalnızca $K = 1$ iken sıfırlanır. Böylece $F_{\omega, K}$ artandır ve @lem:rotn-lift gereğince her $f_{\omega, K}$ bir çember homeomorfizmasıdır. $K < 1$ için türev pozitiftir ve $f_{\omega, K}$ bir difeomorfizmadır. $K = 1$ için ters dönüşüm, $\frac12$'nin görüntüsünde sonsuz eğimli olduğundan türevlenebilir değildir ve $f_{\omega, 1}$ bir homeomorfizmadır, difeomorfizma değildir. $K > 1$ için yükseltme $\frac12$ yakınında azalır ve dönüşüm artık birebir olmaz. $\omega$ sayısı yalnızca modulo $1$ olarak etkili olur: $f_{\omega + 1, K} = f_{\omega, K}$, yükseltme ise $1$ artar. $K = 0$ için aile, dönmelerin ailesidir.
+$F_{\omega, K}'(x) = 1 + K \cos 2\pi x$ türevi en az $1 - K \ge 0$'dır. Yalnızca $x \equiv \frac12$ noktalarında ve yalnızca $K = 1$ iken sıfırlanır. Böylece $F_{\omega, K}$ artandır ve @lem:rotn-lift gereğince her $f_{\omega, K}$ bir çember homeomorfizmasıdır. $K < 1$ için türev pozitiftir ve $f_{\omega, K}$ bir difeomorfizmadır. $K = 1$ için ters dönüşüm, $\frac12$'nin görüntüsünde sonsuz eğimli olduğundan türevlenebilir değildir ve $f_{\omega, 1}$ bir homeomorfizmadır, difeomorfizma değildir. $K > 1$ için yükseltme $\frac12$ yakınında azalır ve dönüşüm artık birebir olmaz. $\omega$ sayısı yalnızca $1$ modülünde etkili olur: $f_{\omega + 1, K} = f_{\omega, K}$, yükseltme ise $1$ artar. $K = 0$ için aile, dönmelerin ailesidir.
 
-Osilatör vuruş başına ortalama kaç çevrim tamamlar? Vuruş yokken cevap $\omega$'dır. Vuruş varken cevap, @sec:rotn-rotation-number kısmındaki dönme sayısıdır. @sec:rotn-staircase kısmında bunun $\omega$'nın bütün aralıkları üzerinde rasyonel bir sayı olduğu gösterilir: osilatör vuruşların ritmine kilitlenir.
+Osilatör vuruş başına ortalama kaç çevrim tamamlar? Vuruş yokken cevap $\omega$'dır. Vuruş varken cevap, @sec:rotn-rotation-number kısmındaki dönme sayısıdır. @sec:rotn-staircase kısmında bunun, $\omega$'nın bazı aralıklarının tamamında rasyonel bir sayı olduğu gösterilir: osilatör vuruşların ritmine kilitlenir.
 
 ## Çember dönüşümü olarak Prüfer açısı
 
@@ -62,6 +62,6 @@ denklemini çözer (@eq:strm-pruefer). Bu denklemin sağ tarafının $\theta$'da
 
 ::: check chk:rotn-homeomorphisms
 1. $x + \frac12 \sin 2\pi x$, $x + \frac{1}{2\pi} \cos 2\pi x$ ve $2x$ yükseltmelerinden hangileri çember homeomorfizmalarına aittir?
-2. $F$, $F(0) = 0.3$ olan bir çember homeomorfizmasının yükseltmesi olsun. $F(2)$ ve $F^{-1}(1.3)$ kaçtır?
+2. $F$, bir çember homeomorfizmasının $F(0) = 0.3$ olan bir yükseltmesi olsun. $F(2)$ ve $F^{-1}(1.3)$ kaçtır?
 3. Arnold ailesinin $f_{\omega, 1}$ dönüşümü hangi $\omega$ için $0$'ı $0$'a gönderir?
 :::

@@ -39,7 +39,7 @@ $A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$ matrisi altın oran kaydırma
 $$ A = \begin{bmatrix} 0 & 1 & 1 \\ 1 & 0 & 0 \\ 1 & 0 & 0 \end{bmatrix} . $$
 
 1. $A$ matrisinin çizgesini çizin ve $A$ matrisinin indirgenemez olduğunu ama ilkel olmadığını gösterin.
-2. Tek $n$ için $\operatorname{tr} A^n = 0$ ve çift $n$ için $\operatorname{tr} A^n = 2^{n/2 + 1}$ olduğunu gösterin.
+2. $n$ tek sayıyken $\operatorname{tr} A^n = 0$ ve $n$ çift sayıyken $\operatorname{tr} A^n = 2^{n/2 + 1}$ olduğunu gösterin.
 3. Bütün tek $n$ sayıları için $\sigma^n(U) \cap V = \emptyset$ olacak şekilde $U$ ve $V$ açık kümelerini bularak $\Sigma_A$ kaydırmasının topolojik geçişli olduğunu ama topolojik karıştırıcı olmadığını gösterin.
 4. $\sigma^2$ dönüşümünün $\Sigma_A \cap [0]$ kümesini kendi içine gönderdiğini ve orada iki sembollü tam kaydırmaya eşlenik olduğunu gösterin.
 :::
@@ -104,7 +104,7 @@ Lean içinde altın oran kaydırmasının matrisini `Matrix (Fin 2) (Fin 2) ℕ`
 ::: exercise exr:symb-edge-shift {level=3}
 $M$, elemanları $\{ 0, 1, 2, \ldots \}$ içinde olan $m \times m$ bir matris ve $G$ çizgesinin matrisi olsun; $G$ çizgesinde $i$'den $j$'ye $M_{ij}$ ayrıt vardır. Çizgenin ayrıt kaydırması, her ayrıtın bir sonrakinin başladığı yerde bittiği $e_0 e_1 \ldots$ ayrıt dizilerinin $X_G$ kümesidir.
 
-1. $X_G = \Sigma_{A}$ olacak şekilde, ayrıtlarla indekslenen, elemanları $0$ ve $1$ olan bir $A$ matrisi olduğunu gösterin ve $A_{ef} = 1$ olması için gereken koşulu söyleyin.
+1. $X_G = \Sigma_{A}$ olacak şekilde, ayrıtlarla indislenen, elemanları $0$ ve $1$ olan bir $A$ matrisi olduğunu gösterin ve $A_{ef} = 1$ olması için gereken koşulu söyleyin.
 2. $X_G$ içinde $\sigma^n(s) = s$ olan noktaların sayısının $\operatorname{tr} M^n$ olduğunu ispatlayın; bu, @thm:symb-trace sonucunu genelleştirir.
 3. $\det(I - tA) = \det(I - tM)$ olduğunu gösterin. (İpucu: ikisinin de zeta fonksiyonu $X_G$ kümesinin zeta fonksiyonudur.)
 4. Bunu @sec:symb-markov içindeki kedi dönüşümünün $M = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$ matrisine uygulayın: $5 \times 5$ boyutlu $A$ matrisini ve $\operatorname{tr} A^n$ değerini bulun.

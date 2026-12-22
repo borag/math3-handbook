@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir aralık dönüşümü için entropi, yinelemelerin grafiklerinden okunabilir. $f$, $[0, 1]$ üzerinde sürekli olsun. $f$'nin her $[c_{i-1}, c_i]$ üzerinde kesin monoton olduğu $0 = c_0 < c_1 < \cdots < c_\ell = 1$ noktaları varsa $f$'ye parçalı monoton denir. Böyle en küçük $\ell$ sayısına **monoton parça sayısı** (lap number) denir ve $\ell(f)$ ile gösterilir. Bu aralıklar $f$'nin monoton parçalarıdır. @fig:chao-laps, $\mu = 3.83$ için lojistik dönüşümün yinelemelerini gösteriyor. Monoton parça sayıları $2, 4, 8, 14$'tür.
+Bir aralık dönüşümü için entropi, yinelemelerin grafiklerinden okunabilir. $f$, $[0, 1]$ üzerinde sürekli olsun. $f$'nin her $[c_{i-1}, c_i]$ üzerinde kesin monoton olduğu $0 = c_0 < c_1 < \cdots < c_\ell = 1$ noktaları varsa $f$'ye parçalı monoton denir. Böyle $\ell$ sayılarının en küçüğüne **monoton parça sayısı** (lap number) denir ve $\ell(f)$ ile gösterilir. Bu aralıklar $f$'nin monoton parçalarıdır. @fig:chao-laps, $\mu = 3.83$ için lojistik dönüşümün yinelemelerini gösteriyor. Monoton parça sayıları $2, 4, 8, 14$'tür.
 
 ::: figure fig:chao-laps {fig=n10-chao-laps panels=4 width=1.0}
 $[0, 1]$ üzerinde $f(x) = 3.83\, x(1 - x)$ için $f, f^2, f^3, f^4$ grafikleri (köşegen kesikli çizgiyle) ve monoton parça sayıları. $f^4$'ün tümseklerinin yükseklikleri eşit değildir. $f^3$'ün bazı parçalarının görüntüleri $\frac12$ dönüm noktasını içermez, bu yüzden $f^4$ onları katlamaz ve $16$ yerine $14$ parçası olur.
@@ -71,7 +71,7 @@ Lojistik aile için daha hızlı bir yöntem, @def:logi-kneading içindeki yoğu
 $3.4 \le \mu \le 4$ için $h(f_\mu)$ topolojik entropisi, $301$ parametrede yoğurma serisinin $400$ teriminden hesaplanmıştır. Çağlayanın limiti olan $\mu_\infty = 3.5699$ değerine kadar $0$'dır, sonra $\mu = 4$ için $\log 2$ değerine kadar büyür. $1 + \sqrt8$ noktasında açılan üç periyotlu pencere boyunca $\log \frac{1 + \sqrt5}{2}$ değerinde sabittir. $\mu = 3.7, 3.83, 3.9$ ve $4$ için monoton parça sayıları onunla $10^{-3}$ hassasiyetinde uyuşur.
 :::
 
-$\mu$ büyüdükçe entropi hiçbir zaman azalmaz. Yoğurma dizisi azalmaz (@thm:logi-monotone-kneading) ve entropi onun monoton bir fonksiyonudur [@milnor1988]. Entropi, periyotların $2$'nin kuvveti olduğu $\mu_\infty$ değerine kadar tam olarak $0$'dır. Bu, burada ispatsız verilen genel bir teoremin bir durumudur. Bir aralığın sürekli bir dönüşümünün entropisi, ancak ve ancak asal periyodu $2$'nin kuvveti olmayan bir periyodik noktası varsa pozitiftir [@demelo1993]. @thm:logi-sharkovskii gereğince böyle bir dönüşümün, yeterince büyük her $k$ için $2^k \cdot 3$ periyotlu noktaları vardır.
+$\mu$ büyüdükçe entropi hiçbir zaman azalmaz. Yoğurma dizisi azalmaz (@thm:logi-monotone-kneading) ve entropi onun monoton bir fonksiyonudur [@milnor1988]. Entropi tam olarak $\mu_\infty$ değerine kadar $0$'dır; oraya kadar periyotlar $2$'nin kuvvetleridir. Bu, burada ispatsız verilen genel bir teoremin bir durumudur. Bir aralığın sürekli bir dönüşümünün entropisi, ancak ve ancak asal periyodu $2$'nin kuvveti olmayan bir periyodik noktası varsa pozitiftir [@demelo1993]. @thm:logi-sharkovskii gereğince böyle bir dönüşümün, yeterince büyük her $k$ için $2^k \cdot 3$ periyotlu noktaları vardır.
 
 ::: check chk:chao-interval-entropy
 1. $[0, 1]$ üzerinde $f(x) = x^2$ ve $f(x) = 1 - x$ için $\ell(f^n)$ değerlerini ve her birinin entropisini bulun.

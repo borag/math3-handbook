@@ -30,7 +30,7 @@ $2^n = 10^{m + s}$ yazalım. Burada $m$ bir tam sayıdır ve $s = n \log_{10} 2 
 
 ::: algorithm alg:erg-benford (İkinin kuvvetlerinin ilk basamakları)
 1. girdi: bir $N$ sınırı
-2. kesin yöntem: $2^n$ sayısını $10^9$ tabanında basamaklar olarak tutun; $n = 1, \ldots, N$ için sayıyı eldelerle iki katına çıkarın ve ilk basamağı en üstteki basamaktan okuyun
+2. kesin yöntem: $2^n$ sayısını $10^9$ tabanında basamaklar olarak tutun; $n = 1, \ldots, N$ için sayıyı eldelerle iki katına çıkarın ve ilk ondalık basamağı $10^9$ tabanındaki en üst basamaktan okuyun
 3. logaritmayla: $n = 1, \ldots, N$ için $s \leftarrow n \log_{10} 2 \bmod 1$ olsun ve $\lfloor 10^s \rfloor$ basamağını sayın
 4. iki sayım tablosunu karşılaştırın
 :::
@@ -58,7 +58,7 @@ for n := 1; n <= N; n++ {
 return c
 ```
 
-$N = 10^5$ için sayımlar $30\,102$, $17\,611$, $12\,492$, $9692$, $7919$, $6695$, $5797$, $5116$ ve $4576$'dır; bunların karşılığı, yukarıdaki listeden gelen $10^5 \log_{10}(1 + 1/d)$ değerleridir. Test, $N = 2000$ için basamakları Go'nun `math/big` paketiyle, $N = 10^5$ için de iki yöntemi birbiriyle karşılaştırır. Logaritma yönteminin bir tuzağı vardır. $n = 1, 2, 3$ için $2^n$ sayısının kendisi bir basamaktır. Bu yüzden $s$ tam olarak $\log_{10} d$ olur ve yuvarlama $10^s$ değerini $d$'nin biraz altına düşürebilir. $4 \le n \le 10^5$ için kesir kısım hiçbir $\log_{10} d$ değerine $1.66 \times 10^{-6}$'dan fazla yaklaşmaz. Bu, yaklaşık $10^{-11}$ olan yuvarlama hatasından çok büyüktür.
+$N = 10^5$ için sayımlar $30\,102$, $17\,611$, $12\,492$, $9692$, $7919$, $6695$, $5797$, $5116$ ve $4576$'dır; bunların karşılığı, yukarıdaki listeden gelen $10^5 \log_{10}(1 + 1/d)$ değerleridir. Test, $N = 2000$ için $10^9$ tabanındaki basamakları Go'nun `math/big` paketiyle, $N = 10^5$ için de iki yöntemi birbiriyle karşılaştırır. Logaritma yönteminin bir tuzağı vardır. $n = 1, 2, 3$ için $2^n$ sayısının kendisi bir basamaktır. Bu yüzden $s$ tam olarak $\log_{10} d$ olur ve yuvarlama $10^s$ değerini $d$'nin biraz altına düşürebilir. $4 \le n \le 10^5$ için kesir kısım hiçbir $\log_{10} d$ değerine $1.66 \times 10^{-6}$'dan fazla yaklaşmaz. Bu, yaklaşık $10^{-11}$ olan yuvarlama hatasından çok büyüktür.
 
 Aynı düşünce daha fazlasını ispatlar. Dönme sayısı irrasyonel olan bir çember homeomorfizması (@def:rotn-circle-homeomorphism), Bölüm 6'daki Denjoy örneğinin gösterdiği gibi, bir dönmeye eşlenik olmak zorunda değildir. Yine de ortalamaları iyi davranır.
 

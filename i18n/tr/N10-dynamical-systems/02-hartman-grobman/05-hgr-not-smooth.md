@@ -1,5 +1,5 @@
 ---
-title: Eşlenikleme ne kadar pürüzsüz?
+title: Eşleniklik ne kadar pürüzsüz?
 source: content/N10-dynamical-systems/02-hartman-grobman/05-hgr-not-smooth.md
 source_hash: "39cdce14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
@@ -45,7 +45,7 @@ $$ L \begin{pmatrix} 0 \\ x^2 \end{pmatrix} + Q(2x, 4y) = A \, Q(x, y) . $$
 $Q$'nun ikinci bileşenini $\alpha x^2 + \beta x y + \gamma y^2$ diye yazın. Denklemin ikinci bileşeni $d x^2 + 4 \alpha x^2 + 8 \beta x y + 16 \gamma y^2 = 4 \alpha x^2 + 4 \beta x y + 4 \gamma y^2$ olur. $x^2$ katsayıları $d = 0$ verir ve bu bir çelişkidir.
 :::
 
-Madde 2, rezonansın nereye girdiğini gösterir. Koordinat değişiminin $\alpha$ katsayısı solda $Q(Ax)$ ile $2^2$ ile, sağda $AQ$ ile $4$ ile çarpılır. Bu iki sayı $4 = 2^2$ olduğu için eşittir, bu yüzden $\alpha$ sadeleşir ve $d x^2$ terimini yutamaz. Rezonans olmasaydı $\alpha$ için çözüm bulunabilirdi. @fig:hgr-resonance içindeki resim bu kısmın eşlenikliklerini çizer.
+Madde 2, rezonansın nereye girdiğini gösterir. Koordinat değişiminin $\alpha$ katsayısı solda $Q(Ax)$'ten gelen $2^2$ ile, sağda $AQ$'dan gelen $4$ ile çarpılır. Bu iki sayı $4 = 2^2$ olduğu için eşittir, bu yüzden $\alpha$ sadeleşir ve $d x^2$ terimini yutamaz. Rezonans olmasaydı $\alpha$ için çözüm bulunabilirdi. @fig:hgr-resonance içindeki resim bu kısmın eşlenikliklerini çizer.
 
 ::: figure fig:hgr-resonance {fig=n10-hgr-resonance panels=2 width=1.0}
 (a) $x/2$ dönüşümünü $x/4$ dönüşümüne götüren ve $0$'daki eğimi $0$ olan $h(x) = x|x|$ eşlenikliği. (b) Rezonant $f(x, y) = (2x, 4y + x^2)$ dönüşümü için, @prop:hgr-no-c2 içindeki $C^1$ eşlenikliğin $y = c$ doğrularına gönderdiği $y = c + x^2 \log_2|x| / 4$ eğrileri. Bu eğriler $0$'da $x^2 \log|x|$ gibi büküldüğü için orada ikinci türevleri yoktur.

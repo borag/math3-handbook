@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir top, sürtünmesiz bir masanın içinde yuvarlanır ve kenardan seker. Yansıma açısı geliş açısına eşittir. Yarıçapı $1$ olan yuvarlak bir masa alın. Top, yay uzunluğu $s$ olan noktadan teğetle $\alpha \in (0, \pi)$ açısı yaparak yola çıksın. İzlediği kiriş, uzunluğu $2\alpha$ olan bir yayı ayırır ve çemberle yeniden aynı açıda kesişir. Böylece sekmeler $(s, \alpha) \mapsto (s + 2\alpha, \alpha)$ dönüşümünü izler. Bu, her noktadan açısı sabit bir çemberin geçtiği, halkanın bir burulma dönüşümüdür.
+Bir top, bir masanın içinde sürtünmesiz yuvarlanır ve kenardan seker. Yansıma açısı geliş açısına eşittir. Yarıçapı $1$ olan yuvarlak bir masa alın. Top, yay uzunluğu $s$ olan noktadan teğetle $\alpha \in (0, \pi)$ açısı yaparak yola çıksın. İzlediği kiriş, uzunluğu $2\alpha$ olan bir yayı ayırır ve çemberle yeniden aynı açıda kesişir. Böylece sekmeler $(s, \alpha) \mapsto (s + 2\alpha, \alpha)$ dönüşümünü izler. Bu, her noktadan açısı sabit bir çemberin geçtiği, dairesel halkanın bir burulma dönüşümüdür.
 
 ::: definition def:apm-billiard (Bilardo dönüşümü)
 $\Gamma$, bir dışbükey küme sınırlayan, uzunluğu $\ell$ olan, $C^2$ sınıfından kapalı bir eğri olsun. Eğriliği her yerde pozitif olsun. $\gamma(s)$, eğrinin saat yönünün tersine ölçülen yay uzunluğu $s$ olan noktası olsun. $\alpha \in (0, \pi)$ olmak üzere $(s, \alpha)$ ikilisini $(s', \alpha')$ ikilisine götüren $B$ dönüşümüne **bilardo dönüşümü** (billiard map) denir. Burada $\gamma(s')$, $\gamma(s)$ noktasından $\gamma'(s)$ ile $\alpha$ açısı yapan ışın üzerinde $\Gamma$'nın bir sonraki noktasıdır. $\alpha'$ ise $\gamma'(s')$ ile yansıyan yön arasındaki açıdır. $\alpha$ yerine $p = -\cos\alpha \in (-1, 1)$ kullanırız.
@@ -107,7 +107,7 @@ return t2, 2*d*tx - vx, 2*d*ty - vy
 Stadyumun sınırı $C^1$ sınıfındandır ama $C^2$ değildir ve eğriliği doğru parçaları üzerinde $0$'dır. Bu yüzden @def:apm-billiard onu kapsamaz. Yine de Bounce çalışır. Bunimovich, stadyumun bilardo dönüşümünün $ds \, dp$ ölçüsü için ergodik olduğunu ispatladı [@bunimovich1979]: hemen hemen her yörünge, @fig:apm-stadium içinde olduğu gibi, bütün faz silindirine yayılır. Birbirinden $10^{-10}$ uzakta başlayan iki yörünge, $10$, $20$, $30$ ve $40$ sekmeden sonra sırasıyla $1.81 \times 10^{-6}$, $0.125$, $1.71$ ve $2.82$ kadar ayrılır. Tabachnikov'un kitabı bilardolar için bir rehberdir [@tabachnikov2005].
 
 ::: figure fig:apm-stadium {fig=n10-apm-stadium panels=2 width=1.0}
-Stadyum: uzunluğu $2$ olan doğru parçalarıyla birleştirilmiş, yarıçapı $1$ olan iki yarım daire. (a) $s = 0.5$ noktasından $1.0$ açısıyla çıkan bir yörüngenin ilk $30$ kirişi. (b) Aynı yörüngenin $20\,000$ sekmede uğradığı, faz silindiri üzerindeki $120$'ye $40$'lık bir ızgaranın hücreleri: hücrelerin $\%97$'sinden fazlası.
+Stadyum: uzunluğu $2$ olan doğru parçalarıyla birleştirilmiş, yarıçapı $1$ olan iki yarım çember. (a) $s = 0.5$ noktasından $1.0$ açısıyla çıkan bir yörüngenin ilk $30$ kirişi. (b) Aynı yörüngenin $20\,000$ sekmede uğradığı, faz silindiri üzerindeki $120$'ye $40$'lık bir ızgaranın hücreleri: hücrelerin $\%97$'sinden fazlası.
 :::
 
 ::: check chk:apm-billiards

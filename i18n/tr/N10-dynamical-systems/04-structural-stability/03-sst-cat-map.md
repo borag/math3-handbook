@@ -19,7 +19,7 @@ $$ A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix} , \qquad A^{-1} = \begin{pma
 
 $\det A = \pm 1$ olduğundan $A^{-1}$ matrisinin elemanları da tam sayıdır, bu yüzden $f_A$, simidin bir difeomorfizmasıdır ve tersi $f_{A^{-1}}$'dir. Yükseltmesi $A$ doğrusal dönüşümüdür ve her noktadaki türevi $A$'dır. Kedi dönüşümü için iz $3$, determinant $1$'dir, dolayısıyla özdeğerler şunlardır:
 $$ \lambda = \frac{3 + \sqrt5}{2} = 2.618 , \qquad \lambda^{-1} = \frac{3 - \sqrt5}{2} = 0.382 , $$
-özvektörler de $s = (\sqrt5 - 1)/2 = 0.618$ olmak üzere $e_u = (1, s)$ ve $e_s = (1, -1/s)$'dir. Yani her nokta, türevin $e_u$'yu $\lambda$ kadar genişletmesi ve $e_s$'yi $\lambda^{-1}$ kadar daraltması anlamında hiperboliktir. @fig:sst-cat-map içindeki resim, $A$'nın kare üzerinde nasıl etki ettiğini gösterir.
+özvektörler de $s = (\sqrt5 - 1)/2 = 0.618$ olmak üzere $e_u = (1, s)$ ve $e_s = (1, -1/s)$'dir. Yani her nokta, türevin $e_u$'yu $\lambda$ çarpanıyla genişletmesi ve $e_s$'yi $\lambda^{-1}$ çarpanıyla daraltması anlamında hiperboliktir. @fig:sst-cat-map içindeki resim, $A$'nın kare üzerinde nasıl etki ettiğini gösterir.
 
 ::: figure fig:sst-cat-map {fig=n10-sst-cat-map panels=2 width=1.0}
 Kedi dönüşümü. (a) Birim kare (gri) ve $A$ altındaki görüntüsü, köşeleri $(0, 0)$, $(2, 1)$, $(3, 2)$ ve $(1, 1)$ olan paralelkenar. (b) $x = 1$, $x = 2$ ve $y = 1$ doğruları paralelkenarı dört parçaya keser. Bu parçalar tam sayı vektörleriyle geri kaydırılınca kareyi yeniden döşer. Bu, $T^2$ üzerinde $f_A$'dır.
@@ -40,15 +40,15 @@ $$ \begin{pmatrix} a & 0 \\ c & d \end{pmatrix} , \qquad a, d > 0 . $$
 :::
 
 ::: proposition prop:sst-cat-periodic (Kedi dönüşümünün periyodik noktaları)
-Kedi dönüşümünün periyodik noktaları, $T^2$ içinde koordinatları rasyonel olan noktalardır, dolayısıyla yoğundur. $f_A^k$'nın sabit noktalarının sayısı şudur:
+Kedi dönüşümünün periyodik noktaları, $T^2$ içinde koordinatları rasyonel olan noktalardır, dolayısıyla yoğundur. $f_A^k$'nin sabit noktalarının sayısı şudur:
 $$ |\det(A^k - I)| = \lambda^k + \lambda^{-k} - 2 , $$ {#eq:sst-cat-count}
 bu sayı $k = 1, \ldots, 5$ için $1, 5, 16, 45, 121$'dir. Her periyodik nokta hiperboliktir.
 :::
 
 ::: proof
-$x = (a/N, b/N)$ olsun; burada $a, b$ tam sayı ve $N \ge 1$'dir. $T^2$'nin $(i/N, j/N)$ noktalarından oluşan sonlu $G_N$ kümesi, $f_A$ ve $f_A^{-1}$ tarafından kendi içine gönderilir, yani $f_A$ onu permüte eder. Birebir örten bir dönüşümün permüte ettiği sonlu kümenin her noktası periyodiktir. Tersine, $f_A^k(x) = x$ ise bir $m \in \mathbb{Z}^2$ için $(A^k - I)x = m$ olur. $A^k$'nın $\lambda^k$ ve $\lambda^{-k}$ özdeğerleri $1$'den farklıdır, dolayısıyla $A^k - I$ tersinir bir tam sayı matrisidir ve $x = (A^k - I)^{-1} m$ noktasının koordinatları Cramer kuralıyla rasyoneldir.
+$x = (a/N, b/N)$ olsun; burada $a, b$ tam sayı ve $N \ge 1$'dir. $T^2$'nin $(i/N, j/N)$ noktalarından oluşan sonlu $G_N$ kümesi, $f_A$ ve $f_A^{-1}$ tarafından kendi içine gönderilir, yani $f_A$ onu permüte eder. Birebir örten bir dönüşümün permüte ettiği sonlu kümenin her noktası periyodiktir. Tersine, $f_A^k(x) = x$ ise bir $m \in \mathbb{Z}^2$ için $(A^k - I)x = m$ olur. $A^k$'nin $\lambda^k$ ve $\lambda^{-k}$ özdeğerleri $1$'den farklıdır, dolayısıyla $A^k - I$ tersinir bir tam sayı matrisidir ve $x = (A^k - I)^{-1} m$ noktasının koordinatları Cramer kuralıyla rasyoneldir.
 
-@lem:sst-lattice-count, $B = A^k - I$ ile uygulanırsa $f_A^k$'nın sabit noktalarının sayısı $|\det(A^k - I)| = |(\lambda^k - 1)(\lambda^{-k} - 1)| = \lambda^k + \lambda^{-k} - 2$ olur. $A^k$'nın izi $t_k = \lambda^k + \lambda^{-k}$, $t_0 = 2$, $t_1 = 3$ ve $t_{k+1} = 3t_k - t_{k-1}$ eşitliklerini sağlar, çünkü $\lambda$ ve $\lambda^{-1}$ sayıları $z^2 = 3z - 1$ denkleminin kökleridir. Bundan $t_k = 3, 7, 18, 47, 123$ bulunur. $f_A^k$'nın türevi hiperbolik olan $A^k$ matrisidir.
+@lem:sst-lattice-count, $B = A^k - I$ ile uygulanırsa $f_A^k$'nin sabit noktalarının sayısı $|\det(A^k - I)| = |(\lambda^k - 1)(\lambda^{-k} - 1)| = \lambda^k + \lambda^{-k} - 2$ olur. $A^k$'nin izi $t_k = \lambda^k + \lambda^{-k}$, $t_0 = 2$, $t_1 = 3$ ve $t_{k+1} = 3t_k - t_{k-1}$ eşitliklerini sağlar, çünkü $\lambda$ ve $\lambda^{-1}$ sayıları $z^2 = 3z - 1$ denkleminin kökleridir. Bundan $t_k = 3, 7, 18, 47, 123$ bulunur. $f_A^k$'nin türevi hiperbolik olan $A^k$ matrisidir.
 :::
 
 $k = 1$ için tek sabit nokta $0$'dır. $k = 2$ için asal periyodu $2$ olan dört nokta iki yörünge oluşturur (@exr:sst-cat-period-two).
@@ -93,7 +93,7 @@ Kedi dönüşümünün $N \times N$ noktalık ızgaradaki periyodu, @alg:sst-cat
 
 ## Yoğun kararlı ve kararsız doğrular
 
-$0$'dan geçen ve $e_u$ yönünde olan doğru, $A$ tarafından kendi üzerine gönderilir ve $A$ onu $\lambda$ kadar uzatır. Simitteki görüntüsü, $f_A$ altındaki geri yörüngeleri $0$'a yaklaşan noktalardan oluşur, dolayısıyla $0$ sabit noktasının kararsız kümesi içindedir. Benzer biçimde $e_s$ yönündeki doğrunun görüntüsü kararlı kümenin içindedir. Bu doğruların eğimleri irrasyoneldir ve simit üzerinde kapanmadan dolanırlar (@fig:sst-cat-lines).
+$0$'dan geçen ve $e_u$ yönünde olan doğru, $A$ tarafından kendi üzerine gönderilir ve $A$ onu $\lambda$ çarpanıyla uzatır. Simitteki görüntüsü, $f_A$ altındaki geri yörüngeleri $0$'a yakınsayan noktalardan oluşur, dolayısıyla $0$ sabit noktasının kararsız kümesi içindedir. Benzer biçimde $e_s$ yönündeki doğrunun görüntüsü kararlı kümenin içindedir. Bu doğruların eğimleri irrasyoneldir ve simit üzerinde kapanmadan dolanırlar (@fig:sst-cat-lines).
 
 ::: proposition prop:sst-cat-dense-lines (Doğrular yoğundur)
 $\{ t e_u : t \ge 0 \}$ ve $\{ t e_s : t \ge 0 \}$ doğrularının $T^2$ içindeki görüntüleri $T^2$ içinde yoğundur.
@@ -130,7 +130,7 @@ Eşleniklik birim dönüşüme yakındır: $\kappa < 1$ büzülme sabiti olmak �
 Birim dönüşüme yakın bir eşleniklik tektir, çünkü kedi dönüşümü simidin farklı noktalarını ileri ya da geri zamanda birbirinden uzaklaştırır.
 
 ::: definition def:sst-expansive (Ekspansif dönüşüm)
-Kompakt bir $X$ metrik uzayının bir $f$ homeomorfizması için, $X$'in $x \ne y$ olan her iki noktası için $d(f^n(x), f^n(y)) > c$ koşulunu sağlayan bir $n \in \mathbb{Z}$ bulunacak biçimde bir $c > 0$ varsa $f$'ye **ekspansif dönüşüm** (expansive map) denir. $c$ sayısı $f$'nin bir ekspansiflik sabitidir.
+Kompakt bir $X$ metrik uzayının bir $f$ homeomorfizması için, $X$'in $x \ne y$ olan herhangi iki noktası için $d(f^n(x), f^n(y)) > c$ koşulunu sağlayan bir $n \in \mathbb{Z}$ bulunacak biçimde bir $c > 0$ varsa $f$'ye **ekspansif dönüşüm** (expansive map) denir. $c$ sayısı $f$'nin bir ekspansiflik sabitidir.
 :::
 
 ::: proposition prop:sst-expansive (Kedi dönüşümü ekspansiftir)

@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:jul-basins
 1. $f'(0) = 0$ ve $\lambda = f'(0) f'(-1) = 0$. İkisi de süperçekendir.
-2. Sabit noktalar $z^2 - z + c$ polinomunun köklerdir ve toplamları $1$'dir. Dolayısıyla $2z_1 + 2z_2 = 2$.
+2. Sabit noktalar $z^2 - z + c$ polinomunun kökleridir ve toplamları $1$'dir. Dolayısıyla $2z_1 + 2z_2 = 2$.
 3. Yörüngesi sabittir. Bu yüzden çeken bir çevrime ancak onun üzerindeyse yakınsar ve o zaman kendisi de çeken olurdu.
 :::
 
@@ -81,11 +81,11 @@ $z^2 - z - 2 = (z - 2)(z + 1)$. Çarpanlar $f'(2) = 4$ ve $f'(-1) = -2$'dir. İk
 :::
 
 ::: solution exr:jul-cardioid-third
-$\lambda = e^{2\pi i/3}$ ile $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. Tavşan bu noktanın üstünde, oradaki kardioide bağlı $M$ parçasındadır (@fig:jul-mandelbrot). Sabit noktası $\alpha$ kararlılığını yitirmiştir ama çarpanı hâlâ bir turun $0.333176$ kadarı döner, bu da $\frac13$'e yakındır. Bu, $K_c$'nin $\alpha$'da buluşan ve $f$'nin yerlerini değiştirdiği üç parçasına uyar.
+$\lambda = e^{2\pi i/3}$ ile $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\sqrt3}{8} i = -0.1250 + 0.6495 i$. Tavşan bu noktanın üstünde, $M$'nin kardioide orada bağlanan parçasındadır (@fig:jul-mandelbrot). Sabit noktası $\alpha$ kararlılığını yitirmiştir ama çarpanı hâlâ bir turun $0.333176$ kadarı döner, bu da $\frac13$'e yakındır. Bu, $K_c$'nin $\alpha$'da buluşan ve $f$'nin yerlerini değiştirdiği üç parçasına uyar.
 :::
 
 ::: solution exr:jul-misiurewicz
-@exr:jul-orbit-i gereğince $0$'ın yörüngesi $2$. adımda $-1 + i$'ye ulaşır, sonra $-i$ ile sırayla yer değiştirir. Bu çevrimin çarpanı $4(-1 + i)(-i) = 4(1 + i)$'dir. Modülü $4\sqrt2 = 5.657$ olduğundan çevrim iter. $f_i$'nin çeken bir çevrimi olsaydı @rem:jul-one-cycle gereğince $0$'ın yörüngesi ona yakınsardı. Oysa $0$'ın yörüngesi iten bir çevrimde kalır.
+@exr:jul-orbit-i gereğince $0$'ın yörüngesi $2$. adımda $-1 + i$'ye ulaşır, sonra bu nokta ile $-i$ arasında gidip gelir. Bu çevrimin çarpanı $4(-1 + i)(-i) = 4(1 + i)$'dir. Modülü $4\sqrt2 = 5.657$ olduğundan çevrim iter. $f_i$'nin çeken bir çevrimi olsaydı @rem:jul-one-cycle gereğince $0$'ın yörüngesi ona yakınsardı. Oysa $0$'ın yörüngesi iten bir çevrimde kalır.
 :::
 
 ::: solution exr:jul-escape-sharp
@@ -96,7 +96,7 @@ $\lambda = e^{2\pi i/3}$ ile $c = \lambda/2 - \lambda^2/4 = -\frac18 + \frac{3\s
 :::
 
 ::: solution exr:jul-chebyshev-cycles
-$z = 2\cos t$ ve $t \in [0, \pi]$ ile $f^n(z) = z$ olması $2^n t \equiv \pm t \pmod{2\pi}$ demektir. Dolayısıyla $t = 2\pi k/(2^n - 1)$ ya da $t = 2\pi k/(2^n + 1)$. $[0, \pi]$ içinde birinci türden $2^{n-1}$, ikinci türden $2^{n-1} + 1$ değer vardır ve yalnızca $t = 0$ her iki türdendir. Böylece $2^n$ nokta vardır. Bunlar, derecesi $2^n$ olan $f^n(z) - z$ polinomunun bütün köklerdir. $f^n(2\cos t) = 2\cos(2^n t)$ ifadesinin türevi, $\sin t \ne 0$ iken $(f^n)'(z) = 2^n \sin(2^n t)/\sin t = \pm 2^n$ verir. $z = -2$ noktası periyodik değildir ve $z = 2$'de türev $4^n$'dir. Dolayısıyla her çevrim iter ve $2\pi k/(2^n - 1)$ açıları $[0, \pi]$ içinde yoğundur.
+$z = 2\cos t$ ve $t \in [0, \pi]$ ile $f^n(z) = z$ olması $2^n t \equiv \pm t \pmod{2\pi}$ demektir. Dolayısıyla $t = 2\pi k/(2^n - 1)$ ya da $t = 2\pi k/(2^n + 1)$. $[0, \pi]$ içinde birinci türden $2^{n-1}$, ikinci türden $2^{n-1} + 1$ değer vardır ve yalnızca $t = 0$ her iki türdendir. Böylece $2^n$ nokta vardır. Bunlar, derecesi $2^n$ olan $f^n(z) - z$ polinomunun bütün kökleridir. $f^n(2\cos t) = 2\cos(2^n t)$ ifadesinin türevi, $\sin t \ne 0$ iken $(f^n)'(z) = 2^n \sin(2^n t)/\sin t = \pm 2^n$ verir. $z = -2$ noktası periyodik değildir ve $z = 2$'de türev $4^n$'dir. Dolayısıyla her çevrim iter ve $2\pi k/(2^n - 1)$ açıları $[0, \pi]$ içinde yoğundur.
 :::
 
 ::: solution exr:jul-circle-two
@@ -157,7 +157,7 @@ Yörünge $0, -2, 2, 2, \ldots$'dir. İki adımdan sonra sabit noktada durur ve 
 ::: solution exr:jul-dense-cycles
 1. $h_n(z) = 0$ demek $f^n(z) = g_1(z)$ demektir, $h_n(z) = 1$ demek ise $f^n(z) = g_2(z)$ demektir.
 2. $h_n$ fonksiyonları $U$ üzerinde holomorftur ve $0$ ile $1$ değerlerini almaz, dolayısıyla normal bir aile oluşturur. $f^n = g_1 + (g_2 - g_1) h_n$ ve $g_2 - g_1$ hiç $0$ olmadığından, $f^n$ dizisinin bir alt dizisi bir fonksiyona ya da $\infty$'a yerel düzgün yakınsar. Dolayısıyla $U \subseteq F_c$ olur ve bu, $U \cap J_c \ne \emptyset$ ile ve @prop:jul-fatou ile çelişir.
-3. Demek ki bir $z \in U$ ve $n \ge 1$ için $f^n(z) = g_i(z)$ olur ve o zaman $f^{n+1}(z) = f(g_i(z)) = z$. $J_c$ ile kesişen her açık küme, $J_c$ ile kesişen ve $c$'yi içermeyen daha küçük bir daire içerir, çünkü $J_c$'nin yalıtılmış noktası yoktur (olgu 1). Dolayısıyla periyodik noktalar $J_c$'nin her noktasına istenildiği kadar yaklaşır. Çeken çevrimler için @rem:jul-one-cycle gereğince, nötr çevrimler için de Fatou'nun ek bir argümanı gereğince [@milnor2006] yalnızca sonlu sayıda çevrim iten değildir. Dolayısıyla iten çevrimler de yoğundur.
+3. Demek ki bir $z \in U$ ve $n \ge 1$ için $f^n(z) = g_i(z)$ olur ve o zaman $f^{n+1}(z) = f(g_i(z)) = z$. $J_c$ ile kesişen her açık küme, $J_c$ ile kesişen ve $c$'yi içermeyen daha küçük bir disk içerir, çünkü $J_c$'nin yalıtılmış noktası yoktur (olgu 1). Dolayısıyla periyodik noktalar $J_c$'nin her noktasına istenildiği kadar yaklaşır. Çeken çevrimler için @rem:jul-one-cycle gereğince, nötr çevrimler için de Fatou'nun ek bir argümanı gereğince [@milnor2006] yalnızca sonlu sayıda çevrim iten değildir. Dolayısıyla iten çevrimler de yoğundur.
 :::
 
 ::: solution exr:jul-full

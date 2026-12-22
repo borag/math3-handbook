@@ -10,7 +10,7 @@ Bir aralığın dönüşümünün yörüngesi, tek bir sayı hesaplamadan dönü
 
 ## Örümcek ağı diyagramları
 
-$x_n$ noktasından $x_{n+1} = f(x_n)$ noktasına geçmek için köşegen üzerindeki $(x_n, x_n)$ noktasından grafik üzerindeki $(x_n, f(x_n))$ noktasına dikey olarak gidin. Sonra yatay olarak köşegene, $(x_{n+1}, x_{n+1})$ noktasına dönün. İki hareketi tekrarlamak, dikey ve yatay doğru parçalarından oluşan bir yol çizer. Bu yola yörüngenin **örümcek ağı diyagramı** (cobweb diagram) denir. Yolun köşegenle kesiştiği noktalar yörüngenin noktalarıdır. Sabit nokta, grafiğin köşegeni kestiği noktadır.
+$x_n$ noktasından $x_{n+1} = f(x_n)$ noktasına geçmek için köşegen üzerindeki $(x_n, x_n)$ noktasından grafik üzerindeki $(x_n, f(x_n))$ noktasına düşey olarak gidin. Sonra yatay olarak köşegene, $(x_{n+1}, x_{n+1})$ noktasına dönün. İki hareketi tekrarlamak, düşey ve yatay doğru parçalarından oluşan bir yol çizer. Bu yola yörüngenin **örümcek ağı diyagramı** (cobweb diagram) denir. Yolun köşegenle kesiştiği noktalar yörüngenin noktalarıdır. Sabit nokta, grafiğin köşegeni kestiği noktadır.
 
 ::: algorithm alg:orb-cobweb (Bir örümcek ağı diyagramının köşeleri)
 1. girdi: bir $f$ dönüşümü, bir $x_0$ noktası ve bir $n$ adım sayısı
@@ -77,7 +77,7 @@ Yani $|f'(p)| \ne 1$ olan bir sabit nokta, türevin değerine göre çeker ya da
 $\cos$ dönüşümü $[0, 1]$ aralığını $[\cos 1, 1] \subseteq [0, 1]$ aralığına gönderir ve orada tek bir sabit noktası vardır: $p = 0.7390851332\ldots$. Türevi $-\sin p = -0.6736$ olduğundan $p$ çeker ve yörüngeler onun çevresinde iki yan arasında gidip gelir. `iterate` paketinin testleri, $1$'in yörüngesini $p$ ile $15$ basamağa kadar uyuşana dek izler.
 :::
 
-@eq:orb-newton ile verilen Newton yöntemi, süperçeken sabit noktaları olan bir dönüşümdür. Türevi $N'(x) = g(x) g''(x)/g'(x)^2$ biçimindedir ve $g$'nin basit bir $r$ kökünde sıfır olur. $g(x) = x^2 - 2$ için dönüşüm $N(x) = \frac12 (x + 2/x)$ olur ve $3$'ün yörüngesi $3, \frac{11}{6}, 1.4621, 1.414998, 1.4142138$ olur. Bunlar $\sqrt2$'nin sırasıyla $0, 1, 2, 4$ ve $7$ doğru basamağıdır. @fig:orb-newton içindeki (a) resmi örümcek ağını gösterir.
+@eq:orb-newton ile verilen Newton yöntemi, süperçeken sabit noktaları olan bir dönüşümdür. Türevi $N'(x) = g(x) g''(x)/g'(x)^2$ biçimindedir ve $g$'nin basit bir $r$ kökünde sıfır olur. $g(x) = x^2 - 2$ için dönüşüm $N(x) = \frac12 (x + 2/x)$ olur ve $3$'ün yörüngesi $3, \frac{11}{6}, 1.4621, 1.414998, 1.4142138$ olur. Bu sayıların sırasıyla $0, 1, 2, 4$ ve $7$ basamağı $\sqrt2$'nin basamaklarıyla aynıdır. @fig:orb-newton içindeki (a) resmi örümcek ağını gösterir.
 
 ::: figure fig:orb-newton {fig=n10-orb-newton panels=2 width=1.0}
 Köşegenle (kesik çizgi) birlikte, bir dönüşüm olarak Newton yöntemi. (a) $x^2 - 2$ için $N(x) = \frac12 (x + 2/x)$: $N'(\sqrt2) = 0$ olduğundan $x_0 = 3$ noktasından başlayan örümcek ağı birkaç adımda $\sqrt2$'ye iner. (b) Gerçek kökü olmayan $x^2 + 1$ için $N(x) = \frac12 (x - 1/x)$: $x_0 = 1.3$ noktasından ilk $10$ adım $0$'ın iki yanında dolaşır ve hiçbir yerde durmaz.

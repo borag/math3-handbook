@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Dönüşümlerin periyodik noktaları
 
-$p$, bir $f$ dönüşümünün asal periyodu $k$ olan bir periyodik noktası olsun. @sec:hgr-hyperbolic kısmında, çevrimin $p_j = f^j(p)$ noktalarındaki $Df^k(p_j)$ türevlerinin aynı $Df(p_i)$ çarpanlarının farklı dairesel sıralarla çarpımı olduğu belirtilmişti. İki kare matrisin $XY$ ve $YX$ çarpımları aynı karakteristik polinoma sahiptir, bu yüzden bu türevlerin hepsi aynı özdeğerlere sahiptir ve hiperboliklik bütün çevrimin bir özelliğidir. Çarpanların kendilerinin aynı biçimde hiperbolik olması gerekmez. Bu kısmın sonundaki ilk soru bunu gösterir.
+$p$, bir $f$ dönüşümünün asal periyodu $k$ olan bir periyodik noktası olsun. @sec:hgr-hyperbolic kısmında, çevrimin $p_j = f^j(p)$ noktalarındaki $Df^k(p_j)$ türevlerinin aynı $Df(p_i)$ çarpanlarının farklı dairesel sıralarla çarpımı olduğu belirtilmişti. İki kare matrisin $XY$ ve $YX$ çarpımları aynı karakteristik polinoma sahiptir, bu yüzden bu türevlerin hepsi aynı özdeğerlere sahiptir ve hiperboliklik bütün çevrimin bir özelliğidir. Çarpanların kendileri aynı biçimde hiperbolik olmayabilir. Bu kısmın sonundaki ilk soru bunu gösterir.
 
 ## Akışların periyodik yörüngeleri
 
@@ -53,5 +53,5 @@ $r = 1$, $z = 0$ çemberi, periyodu $T = 2\pi$ olan bir periyodik yörüngedir. 
 ::: check chk:hgr-periodic-orbits
 1. Düzlemin bir dönüşümünün $\{p_0, p_1\}$ biçiminde bir $2$-çevrimi vardır ve $Df(p_0) = \operatorname{diag}(2, \frac14)$, $Df(p_1) = \operatorname{diag}(\frac13, 3)$. Çevrim hiperbolik midir?
 2. @eq:hgr-saddle-cycle sistemini $z' = -0.1 z$ olacak şekilde değiştirin. Çarpanlar nelerdir ve çevrim ne tür bir çevrimdir?
-3. Bir akışın periyodik yörüngesi neden her zaman $1$ çarpanına sahiptir, ama bir dönüşümün periyodik noktasının buna sahip olması gerekmez?
+3. Bir akışın periyodik yörüngesi neden her zaman $1$ çarpanına sahiptir, ama bir dönüşümün periyodik noktası buna neden sahip olmayabilir?
 :::

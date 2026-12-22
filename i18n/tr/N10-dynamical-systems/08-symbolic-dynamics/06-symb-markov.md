@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$4$'ün ötesindeki lojistik dönüşüm için kodlama bir eşleniklikti. İkiye katlama dönüşümü ve çadır dönüşümü gibi bütün aralığı koruyan dönüşümlerde ise kodlama yalnızca bir yarı eşlenikliktir: sayılabilir bir nokta kümesinin, yani ikili rasyonellerin, iki adı vardır. Bu kısım bir dönüşümü, parçaları parçaların birleşimleri üzerine gönderilen bir aralık bölüntüsüyle kodlar ve aynı fikri Bölüm 4'teki simit üzerindeki kedi dönüşümü için de gösterir.
+$4$'ün ötesindeki lojistik dönüşüm için kodlama bir eşleniklikti. İkiye katlama dönüşümü ve çadır dönüşümü gibi bütün aralığı koruyan dönüşümlerde ise kodlama yalnızca bir yarı eşlenikliktir: sayılabilir bir kümenin noktalarının, yani ikili rasyonellerin, ikişer adı vardır. Bu kısım bir dönüşümü, parçaları parçaların birleşimleri üzerine gönderilen bir aralık bölüntüsüyle kodlar ve aynı fikri Bölüm 4'teki simit üzerindeki kedi dönüşümü için de gösterir.
 
 ## İkiye katlama dönüşümü
 
@@ -44,7 +44,7 @@ $$ M = \begin{bmatrix} 1 & 1 & 1 \\ 0 & 0 & 1 \\ 1 & 1 & 0 \end{bmatrix} . $$ {#
 
 ## Kedi dönüşümü
 
-Bölüm 4'teki kedi dönüşümü, $A = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$ matrisiyle verilen, $\mathbb{R}^2/\mathbb{Z}^2$ simidi üzerindeki dönüşümdür. Özdeğerleri $\lambda = \varphi^2 = 2.618$ ve $\lambda^{-1}$, birim özvektörleri $u = (\varphi, 1)/\nu$ ve $v = (-1, \varphi)/\nu$ olur; burada $\nu = \sqrt{\varphi^2 + 1}$. Dönüşüm, $u$ boyunca $\lambda$ kadar uzatır ve $v$ boyunca $\lambda^{-1}$ kadar kısaltır. Adler ve Weiss, kenarları $u$ ve $v$ boyunca olan iki dikdörtgenden oluşan bir Markov bölüntüsü buldu [@adler1970]. $R_1$, köşesi $0$ ve kenarları $(\varphi/\nu) u$ ile $(\varphi/\nu) v$ olan kare olsun. $R_2$ ise köşesi $(\varphi/\nu) v$ ve kenarları $(1/\nu) u$ ile $(1/\nu) v$ olan kare olsun. Alanlarının toplamı $(\varphi^2 + 1)/\nu^2 = 1$ eder; bu kareler @fig:symb-cat-markov içindeki resimde çizilmiştir.
+Bölüm 4'teki kedi dönüşümü, $A = \begin{bmatrix} 2 & 1 \\ 1 & 1 \end{bmatrix}$ matrisiyle verilen, $\mathbb{R}^2/\mathbb{Z}^2$ simidi üzerindeki dönüşümdür. Özdeğerleri $\lambda = \varphi^2 = 2.618$ ve $\lambda^{-1}$, birim özvektörleri $u = (\varphi, 1)/\nu$ ve $v = (-1, \varphi)/\nu$ olur; burada $\nu = \sqrt{\varphi^2 + 1}$. Dönüşüm, $u$ boyunca $\lambda$ çarpanıyla uzatır ve $v$ boyunca $\lambda^{-1}$ çarpanıyla kısaltır. Adler ve Weiss, kenarları $u$ ve $v$ boyunca olan iki dikdörtgenden oluşan bir Markov bölüntüsü buldu [@adler1970]. $R_1$, köşesi $0$ ve kenarları $(\varphi/\nu) u$ ile $(\varphi/\nu) v$ olan kare olsun. $R_2$ ise köşesi $(\varphi/\nu) v$ ve kenarları $(1/\nu) u$ ile $(1/\nu) v$ olan kare olsun. Alanlarının toplamı $(\varphi^2 + 1)/\nu^2 = 1$ eder; bu kareler @fig:symb-cat-markov içindeki resimde çizilmiştir.
 
 ::: figure fig:symb-cat-markov {fig=n10-symb-cat-markov panels=2 width=1.0}
 Kedi dönüşümünün Markov bölüntüsü. (a) Kenarları kararsız yön $u$ ve kararlı yön $v$ boyunca olan $R_1$ ve $R_2$ kareleri, birim karenin yanında. İkisi birlikte $\mathbb{Z}^2$'nin bir temel bölgesini oluşturur. (b) $A(R_1)$ ve $A(R_2)$ görüntüleri, yani $u$ boyunca uzanan uzun ince dikdörtgenler, $R_1$ ve $R_2$'nin ötelemeleriyle yapılan düzlem döşemesinin üzerinde. $A(R_1)$ görüntüsü, $R_1$'in iki ötelemesini ve $R_2$'nin bir ötelemesini baştan başa keser. $A(R_2)$ ise her birinin birer ötelemesini keser.

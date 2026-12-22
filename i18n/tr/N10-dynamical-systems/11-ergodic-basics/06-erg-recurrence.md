@@ -27,9 +27,9 @@ $X$'in boş olmayan her kapalı değişmez $Y$ alt kümesi bir minimal küme iç
 :::
 
 ::: proof
-$\mathcal{F}$, $Y$'nin boş olmayan kapalı değişmez alt kümelerinin ters kapsama ile sıralanmış ailesi olsun. $\mathcal{F}$ içindeki bir $\mathcal{C}$ zinciri sonlu kesişim özelliğini sağlar, çünkü kümelerinden sonlu tanesi her zaman iç içedir. $X$ kompakt olduğundan $\mathcal{C}$'nin kesişimi boş değildir. Bu kesişim kapalı ve değişmezdir, dolayısıyla $\mathcal{F}$ içinde $\mathcal{C}$ için bir sınırdır. Zorn lemması (@thm:fld-zorn) gereğince $\mathcal{F}$'nin bu sıralamaya göre bir maksimal elemanı vardır ve bu eleman bir minimal kümedir.
+$\mathcal{F}$, $Y$'nin boş olmayan kapalı değişmez alt kümelerinin ters kapsama ile sıralanmış ailesi olsun. $\mathcal{F}$ içindeki bir $\mathcal{C}$ zinciri sonlu kesişim özelliğini sağlar, çünkü zincirin herhangi sonlu sayıda kümesi iç içedir. $X$ kompakt olduğundan $\mathcal{C}$'nin kesişimi boş değildir. Bu kesişim kapalı ve değişmezdir, dolayısıyla $\mathcal{F}$ içinde $\mathcal{C}$ için bir sınırdır. Zorn lemması (@thm:fld-zorn) gereğince $\mathcal{F}$'nin bu sıralamaya göre bir maksimal elemanı vardır ve bu eleman bir minimal kümedir.
 
-$x \in M$ olsun. $x$'in yörüngesi kapalı $M$ kümesinde kalır, bu yüzden $\omega(x) \subseteq M$ olur. @eq:orb-omega-intersection yanındaki gözleme göre $\omega(x)$ boş değil, kapalı ve değişmezdir. O hâlde $\omega(x) = M$ olur.
+$x \in M$ olsun. $x$'in yörüngesi kapalı $M$ kümesinde kalır, bu yüzden $\omega(x) \subseteq M$ olur. @eq:orb-omega-intersection yanındaki gözleme göre $\omega(x)$ boş değildir, kapalıdır ve değişmezdir. O hâlde $\omega(x) = M$ olur.
 :::
 
 ::: theorem thm:erg-birkhoff-recurrence (Birkhoff tekrarlama teoremi)
@@ -55,7 +55,7 @@ Teorem, bir dönüşün ne kadar süreceği hakkında bir şey söylemez: @fig:e
 
 Kaydırmanın sonsuz minimal kümeleri de vardır; örneğin irrasyonel $\alpha \in (0, 1)$ için $c_n = \lfloor (n + 1)\alpha \rfloor - \lfloor n\alpha \rfloor$ dizisinin yörünge kapanışı bunlardan biridir. Yoğun yörüngeli bir nokta tekrarlayandır, ama yörünge kapanışı olan uzayın tamamı minimal değildir.
 
-@fig:erg-minimal, dönme sayısı $\frac13$ olan bir çember homeomorfizmasını gösteriyor. Yükseltmesi $F(x) = x + \frac13 + 0.03 \sin 6\pi x$ için $F' \ge 1 - 0.18\pi = 0.4345$ olur. $\{0, \frac13, \frac23\}$ yörüngesinin çarpanı $(1 + 0.18\pi)^3 = 3.837$ olup iter, $\{\frac16, \frac12, \frac56\}$ yörüngesinin çarpanı ise $(1 - 0.18\pi)^3 = 0.0820$ olup çeker. $F^3 - 1$ grafiği köşegenle yalnızca bu altı noktada kesişir. Diğer her yörünge çeken çevrime yakınsar (@prop:rotn-rational-limit) ve $0.02$ noktasının yörüngesi $30$ adım sonra ona uzaklığı $10^{-6}$'dan azdır. Demek ki minimal kümeler iki çevrimdir ve tekrarlayan noktalar bunların altı noktasıdır.
+@fig:erg-minimal, dönme sayısı $\frac13$ olan bir çember homeomorfizmasını gösteriyor. Yükseltmesi $F(x) = x + \frac13 + 0.03 \sin 6\pi x$ için $F' \ge 1 - 0.18\pi = 0.4345$ olur. $\{0, \frac13, \frac23\}$ yörüngesinin çarpanı $(1 + 0.18\pi)^3 = 3.837$ olup iter, $\{\frac16, \frac12, \frac56\}$ yörüngesinin çarpanı ise $(1 - 0.18\pi)^3 = 0.0820$ olup çeker. $F^3 - 1$ grafiği köşegenle yalnızca bu altı noktada kesişir. Diğer her yörünge çeken çevrime yakınsar (@prop:rotn-rational-limit) ve $0.02$ noktasının yörüngesinin ona uzaklığı $30$ adım sonra $10^{-6}$'dan azdır. Demek ki minimal kümeler iki çevrimdir ve tekrarlayan noktalar bunların altı noktasıdır.
 
 ::: figure fig:erg-minimal {fig=n10-erg-minimal panels=2 width=1.0}
 $f(x) = x + \frac13 + 0.03 \sin 6\pi x \bmod 1$ çember homeomorfizması. (a)~$x$'e karşı $F^3(x) - 1$ ve köşegen; iki çevrimin altı noktasında kesişirler. (b)~İten $\{0, \frac13, \frac23\}$ çevrimi, çeken $\{\frac16, \frac12, \frac56\}$ çevrimi ve $0.02$ noktasının yörüngesi ile çember.

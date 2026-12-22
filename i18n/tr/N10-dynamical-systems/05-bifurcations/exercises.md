@@ -104,10 +104,10 @@ $\theta_0$ sabit olmak üzere $\mathbb{C}$ üzerinde $f_\mu(z) = e^{i\theta_0} z
 ::: exercise exr:bif-pitchfork-theorem {level=3}
 $f(x, \mu)$, $\mathbb{R}$ üzerinde $f(-x, \mu) = -f(x, \mu)$ özelliğini sağlayan $C^5$ bir aile olsun ve $f_x(0, 0) = 0$, $f_{x\mu}(0, 0) \ne 0$, $f_{xxx}(0, 0) \ne 0$ olsun.
 
-1. $h(x, \mu) = f(x, \mu)/x$ fonksiyonunun, $x$'te çift olan $C^4$ bir fonksiyona genişlediğini ve $h(0, 0) = 0$, $h_\mu(0, 0) = f_{x\mu}(0, 0)$, $h_{xx}(0, 0) = \frac13 f_{xxx}(0, 0)$ olduğunu gösterin.
+1. $h(x, \mu) = f(x, \mu)/x$ fonksiyonunun, $x$'e göre çift olan $C^4$ bir fonksiyona genişlediğini ve $h(0, 0) = 0$, $h_\mu(0, 0) = f_{x\mu}(0, 0)$, $h_{xx}(0, 0) = \frac13 f_{xxx}(0, 0)$ olduğunu gösterin.
 2. $(0, 0)$ yakınında $x' = f(x, \mu)$ denkleminin $0$ dışındaki denge noktalarının, şu eşitlikle verilen bir $\mu = m(x)$ eğrisi üzerinde bulunduğunu gösterin:
 $$ m(x) = -\frac{f_{xxx}(0, 0)}{6 f_{x\mu}(0, 0)} x^2 + O(x^4) . $$
-3. $\mu$'nün $0$'ın bir tarafında, $0$'a ek olarak $x(\mu)^2 = -6 f_{x\mu} \mu / f_{xxx} \, (1 + o(1))$ olan iki denge noktasının $\pm x(\mu)$ bulunduğunu, diğer tarafta hiç bulunmadığı sonucunu çıkarın. $f_{xxx}(0, 0) < 0$ ise bunların çeken olduğunu gösterin.
+3. $\mu$, $0$'ın bir tarafındayken $0$'a ek olarak $x(\mu)^2 = -6 f_{x\mu} \mu / f_{xxx} \, (1 + o(1))$ olan iki $\pm x(\mu)$ denge noktasının bulunduğu, diğer tarafta hiç bulunmadığı sonucunu çıkarın. $f_{xxx}(0, 0) < 0$ ise bunların çeken olduğunu gösterin.
 4. Bunu $x' = \mu \sin x - x^3$ denklemine uygulayın.
 :::
 

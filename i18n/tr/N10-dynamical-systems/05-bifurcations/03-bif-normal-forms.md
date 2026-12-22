@@ -13,7 +13,7 @@ reviewed_by: ""
 ::: definition def:bif-normal-form (Denk aileler, normal biçim)
 $f(x, \mu)$ ve $g(y, \nu)$, $(0, 0)$ yakınında $\mathbb{R}^n$ üzerinde iki dönüşüm ailesi olsun. $\mathbb{R}$ içinde $0$'ın komşulukları arasında $\varphi(0) = 0$ olan bir $\nu = \varphi(\mu)$ homeomorfizması ve $\mathbb{R}^n$ içinde $0$'ın komşulukları arasında, $\mu$'ye göre sürekli olan ve iki tarafın da tanımlı olduğu her yerde
 $$ h_\mu \circ f_\mu = g_{\varphi(\mu)} \circ h_\mu $$
-eşitliğini sağlayan $h_\mu$ homeomorfizmaları varsa bu iki aileye **yerel topolojik denk** (locally topologically equivalent) aileler denir. Akış aileleri için $h_\mu$ dönüşümünün, $f_\mu$ akışının yörüngelerini $g_{\varphi(\mu)}$ akışının yörüngelerine götürmesi ve zamanın yönünü koruması istenir. Bir **çatallanmanın normal biçimi** (normal form of a bifurcation), çatallanmanın koşullarını sağlayan her ailenin yerel topolojik denk olduğu polinom bir ailedir.
+eşitliğini sağlayan $h_\mu$ homeomorfizmaları varsa bu iki aileye **yerel topolojik denk** (locally topologically equivalent) aileler denir. Akış aileleri için $h_\mu$ dönüşümünün, $f_\mu$ akışının yörüngelerini $g_{\varphi(\mu)}$ akışının yörüngelerinin üzerine götürmesi ve zamanın yönünü koruması istenir. Bir **çatallanmanın normal biçimi** (normal form of a bifurcation), çatallanmanın koşullarını sağlayan her ailenin yerel topolojik denk olduğu polinom bir ailedir.
 :::
 
 Akışlar için tanım, akışların topolojik denkliğinde olduğu gibi (@sec:sst-peixoto) hızın değişmesine izin verir. Buna gerek vardır: bir katlanmanın yakınında darboğazı geçme süresi aileye bağlıdır ama yörüngeler bağlı değildir.
@@ -25,7 +25,7 @@ burada $x < \frac23$ için $k(y) > 0$'dır. $k$ çarpanı hızı değiştirir am
 :::
 
 ::: figure fig:bif-normal-form {fig=n10-bif-normal-form panels=2 width=1.0}
-(a) $x' = \mu - x^2 + x^3$ ailesinin $\mu = x^2 - x^3$ eğrisi üzerindeki denge noktaları: çeken (vurgu rengi) ve iten (kesik çizgili). Yatay doğrular, $y = x\sqrt{1 - x}$ değerinin $-0.6, -0.4, \ldots, 0.2$ olduğu $x$ değerlerindedir. (b) Aynı resim $y$ değişkeninde: eğri normal biçimin $\mu = y^2$ parabolüne dönüşür ve doğrular eşit aralıklıdır.
+(a) $x' = \mu - x^2 + x^3$ ailesinin $\mu = x^2 - x^3$ eğrisi üzerindeki denge noktaları: çeken (vurgulu) ve iten (kesik çizgili). Yatay doğrular, $y = x\sqrt{1 - x}$ değerinin $-0.6, -0.4, \ldots, 0.2$ olduğu $x$ değerlerindedir. (b) Aynı resim $y$ değişkeninde: eğri normal biçimin $\mu = y^2$ parabolüne dönüşür ve doğrular eşit aralıklıdır.
 :::
 
 Tablo, bu bölümdeki çatallanmaların normal biçimlerini listeler. Her biri için, çatallanmanın testini geçen her aile iki işaretten birine yerel topolojik denktir [@kuznetsov2004, Bölüm 3 ve 4]. Bu bölüm sabit noktalarla ve periyodik yörüngelerle ilgili kısımları ispatlar; $h_\mu$ homeomorfizmalarının varlığını Kuznetsov'dan alırız.

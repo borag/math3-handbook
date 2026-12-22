@@ -45,15 +45,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:symb-zeta
-1. $\Sigma_A$ kümesinin iki noktası vardır: $\overline{01}$ ve $\overline{10}$. Bu yüzden tek $n$ için $N_n = 0$, çift $n$ için $N_n = 2$. Tanım $\exp(\sum_k t^{2k}/k) = 1/(1 - t^2)$ verir ve $\det(I - tA) = 1 - t^2$.
+1. $\Sigma_A$ kümesinin iki noktası vardır: $\overline{01}$ ve $\overline{10}$. Bu yüzden $n$ tek sayıyken $N_n = 0$, çift sayıyken $N_n = 2$. Tanım $\exp(\sum_k t^{2k}/k) = 1/(1 - t^2)$ verir ve $\det(I - tA) = 1 - t^2$.
 2. Burada $N_n = 3^n$, yani $N_1 = 3$ ve $N_2 = 9$. Asal periyodu $2$ olan $9 - 3 = 6$ nokta vardır.
-3. Katsayılar $1, 1, 1$ değerleridir. $B$ kaydırmasının bir sabit noktası $\overline{0}$ vardır ve $N_2 = 1$ olduğundan uzunluğu $2$ olan yörünge yoktur. Bu yüzden yörünge uzunluklarının toplamları şunlardır: $t^0$ için boş toplam, $t^1$ için $\overline{0}$ ve $t^2$ için iki kez $\overline{0}$.
+3. Katsayılar $1, 1, 1$ değerleridir. $B$ kaydırmasının bir sabit noktası $\overline{0}$ vardır ve $N_2 = 1$ olduğundan uzunluğu $2$ olan yörünge yoktur. Bu yüzden yörünge uzunluklarının toplamları yalnızca şunlardır: $t^0$ için boş toplam, $t^1$ için $\overline{0}$ ve $t^2$ için iki kez $\overline{0}$.
 :::
 
 ## Alıştırmalar
 
 ::: solution exr:symb-distance
-1. $s = 0101\ldots$ ve $t$ tek yerlerde farklıdır, bu yüzden $d(s, t) = \frac12 + \frac18 + \cdots = \frac23$. $t$ ve $r$ dizileri her $i \ge 1$ yerinde farklıdır, bu yüzden $d(t, r) = 1$. $s$ ve $r$ dizileri çift $i \ge 2$ yerlerinde farklıdır, bu yüzden $d(s, r) = \frac14 + \frac1{16} + \cdots = \frac13$. $d(t, r) \le d(t, s) + d(s, r)$ üçgen eşitsizliği eşitlikle sağlanır, diğer ikisi kesindir.
+1. $s = 0101\ldots$ ve $t$ tek numaralı yerlerde farklıdır, bu yüzden $d(s, t) = \frac12 + \frac18 + \cdots = \frac23$. $t$ ve $r$ dizileri her $i \ge 1$ yerinde farklıdır, bu yüzden $d(t, r) = 1$. $s$ ve $r$ dizileri çift numaralı $i \ge 2$ yerlerinde farklıdır, bu yüzden $d(s, r) = \frac14 + \frac1{16} + \cdots = \frac13$. $d(t, r) \le d(t, s) + d(s, r)$ üçgen eşitsizliği eşitlikle sağlanır, diğer ikisi kesindir.
 2. $r$ ve $s$, $0$ ve $1$ numaralı yerlerde aynıdır, $2$ numaralı yerde farklıdır, yani $n = 2$. $2$ numaralı yerdeki ilk fark $\frac14 \le d(s, r) \le \frac12$ verir ve $\frac13$ bu aralıktadır.
 3. $\beta$ dönüşümü birebir örtendir ve tersi ikili basamakları ikişer ikişer okur. $s$ ve $t$ ilk $n$ sembolde aynıysa $\beta(s)$ ve $\beta(t)$ ilk $2n$ sembolde aynıdır. Tersine, $2n$ sembolde aynı olmak $n$ sembolde aynı olmayı verir. @prop:symb-cylinders gereğince hem $\beta$ hem $\beta^{-1}$ süreklidir.
 :::
@@ -77,9 +77,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:symb-not-mixing
-1. Çizgenin $0 \to 1$, $1 \to 0$, $0 \to 2$ ve $2 \to 0$ ayrıtları vardır. Her köşe, diğer her köşeye $0$ üzerinden ulaşır, bu yüzden $A$ indirgenemezdir. Her ayrıt $0$ köşesini $\{ 1, 2 \}$ kümesine bağlar, bu yüzden yürüyüşler $0$ ile $\{ 1, 2 \}$ arasında dönüşümlü gider. $0$'dan başlayan tek uzunluklu bir yürüyüş $\{ 1, 2 \}$ içinde biter, yani tek $n$ için $(A^n)_{00} = 0$ ve $A$'nın hiçbir kuvveti pozitif değildir.
+1. Çizgenin $0 \to 1$, $1 \to 0$, $0 \to 2$ ve $2 \to 0$ ayrıtları vardır. Her köşe, diğer her köşeye $0$ üzerinden ulaşır, bu yüzden $A$ indirgenemezdir. Her ayrıt $0$ köşesini $\{ 1, 2 \}$ kümesine bağlar, bu yüzden yürüyüşler $0$ ile $\{ 1, 2 \}$ arasında dönüşümlü gider. $0$'dan başlayan, uzunluğu tek sayı olan bir yürüyüş $\{ 1, 2 \}$ içinde biter, yani $n$ tek sayıyken $(A^n)_{00} = 0$ ve $A$'nın hiçbir kuvveti pozitif değildir.
 2. Madde 1'den, kapalı yürüyüşlerin uzunluğu çifttir. $A^2$ matrisinin blokları $2$ ve $\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ olduğundan $A^{2k}$ matrisinin blokları $2^k$ ve $2^{k-1} \begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$ olur ve izi $2^k + 2^k = 2^{k+1}$ eder.
-3. Geçişlilik @thm:symb-transitive teoreminden çıkar. $\Sigma_A$ kümesinin her noktasında $0$ sembolü ya bütün çift yerlerde ya da bütün tek yerlerde durur. $U = V = [0] \cap \Sigma_A$ olsun. $s \in U$ ise tek $n$ için $\sigma^n(s)$ dizisi $1$ ya da $2$ ile başlar, bu yüzden $\sigma^n(U) \cap V = \emptyset$.
+3. Geçişlilik @thm:symb-transitive teoreminden çıkar. $\Sigma_A$ kümesinin her noktasında $0$ sembolü ya bütün çift numaralı yerlerde ya da bütün tek numaralı yerlerde durur. $U = V = [0] \cap \Sigma_A$ olsun. $s \in U$ ise $n$ tek sayıyken $\sigma^n(s)$ dizisi $1$ ya da $2$ ile başlar, bu yüzden $\sigma^n(U) \cap V = \emptyset$.
 4. $\Sigma_A \cap [0]$ kümesinin bir noktası $0\, a_1\, 0\, a_2\, 0 \ldots$ biçimindedir, burada $a_k \in \{ 1, 2 \}$, ve $\sigma^2$ onu $0\, a_2\, 0\, a_3 \ldots$ noktasına gönderir. $1, 2$ sembolleri $0, 1$ diye yeniden adlandırılırsa $s \mapsto a_1 a_2 \ldots$ dönüşümü, $\Sigma_2$ üzerine bir homeomorfizmadır ve $\sigma^2$ dönüşümünü $\sigma$ dönüşümüne çevirir.
 :::
 
@@ -90,21 +90,21 @@ reviewed_by: ""
 :::
 
 ::: solution exr:symb-tent-third
-1. $[0, 1]$ içindeki bir nokta, ancak ve ancak $I_0 \cup I_1$ içindeyse $T_3$ altında $[0, 1]$ içinde kalır. $I_0$ üzerinde dönüşüm $x \mapsto 3x$, $I_1$ üzerinde $x \mapsto 1 - (3x - 2)$ dönüşümüdür. İkisi de $x$ sayısının üçlü basamaklarını bir yer sola kaydırır ve ikincisi $0$ ile $2$ basamaklarını da değiştirir. Bu yüzden yörünge, ancak ve ancak hiçbir üçlü basamak $1$ değilse, yani $x \in C$ ise $[0, 1]$ içinde kalır.
+1. $[0, 1]$ içindeki bir nokta, ancak ve ancak $I_0 \cup I_1$ içindeyse $T_3$ altında $[0, 1]$ içinde kalır. $I_0$ üzerinde dönüşüm $x \mapsto 3x$, $I_1$ üzerinde $x \mapsto 1 - (3x - 2)$ dönüşümüdür. İkisi de $x$ sayısının üçlü basamaklarını bir yer sola kaydırır ve ikincisi ayrıca $0$ ile $2$ basamaklarını değiş tokuş eder. Bu yüzden yörünge, ancak ve ancak hiçbir üçlü basamak $1$ değilse, yani $x \in C$ ise $[0, 1]$ içinde kalır.
 2. $\frac13 \in I_0$, $T_3(\frac13) = 1 \in I_1$ ve $T_3(1) = 0$ sabit noktadır: güzergâh $01\overline{0}$ dizisidir. $\frac14 \in I_0$ ve $T_3(\frac14) = \frac34$, $I_1$ içinde bir sabit noktadır: güzergâhlar $0\overline{1}$ ve $\overline{1}$ dizileridir.
-3. @thm:symb-logistic ispatı $c = 3$ ile işler: ters kollar $y \mapsto y/3$ ve $y \mapsto 1 - y/3$ dönüşümleri $\frac13$ oranında büzülür, bu yüzden uzunluğu $n$ olan kelimelerin aralıklarının uzunluğu $3^{-n}$ olur. $\overline{01}$ noktası $x \in I_0$ ve $3 - 9x = x$ koşullarını sağlar, yani $x = \frac{3}{10}$ ve yörüngesi $\{ \frac{3}{10}, \frac{9}{10} \}$ kümesidir.
+3. @thm:symb-logistic ispatı $c = 3$ ile işler: ters dallar $y \mapsto y/3$ ve $y \mapsto 1 - y/3$ dönüşümleri $\frac13$ oranında büzülür, bu yüzden uzunluğu $n$ olan kelimelerin aralıklarının uzunluğu $3^{-n}$ olur. Güzergâhı $\overline{01}$ olan nokta $x \in I_0$ ve $3 - 9x = x$ koşullarını sağlar, yani $x = \frac{3}{10}$ ve yörüngesi $\{ \frac{3}{10}, \frac{9}{10} \}$ kümesidir.
 :::
 
 ::: solution exr:symb-tent-markov
 1. $J_1 = [0, \frac13]$, $J_2 = [\frac13, \frac12]$, $J_3 = [\frac12, \frac23]$ ve $J_4 = [\frac23, 1]$ olsun. Çadır dönüşümü her birinde monotondur ve $0, \frac13, \frac12, \frac23, 1$ noktalarını $0, \frac23, 1, \frac23, 0$ noktalarına gönderir. Bu yüzden $T(J_1) = T(J_4) = J_1 \cup J_2 \cup J_3$ ve $T(J_2) = T(J_3) = J_4$, ve
 $$ M = \begin{bmatrix} 1 & 1 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 0 & 1 \\ 1 & 1 & 1 & 0 \end{bmatrix} . $$
 2. $\ell = (\frac13, \frac16, \frac16, \frac13)$ ile $M \ell = (\frac23, \frac13, \frac13, \frac23) = 2 \ell$.
-3. Karakteristik polinom $t^2 (t - 2)(t + 1)$ olduğundan $\operatorname{tr} M^n = 2^n + (-1)^n$ olur: $2, 4, 8$ yerine $1, 5, 7$. $0$ sabit noktasının tek bir kodu $\overline{1}$ vardır ve $\{ \frac25, \frac45 \}$, $\{ \frac29, \frac49, \frac89 \}$ ve $\{ \frac27, \frac47, \frac67 \}$ çevrimlerinin noktalarının birer kodu vardır, örneğin $\overline{24}$, $\overline{124}$ ve $\overline{134}$. $\frac23$ sabit noktası $J_3$ ve $J_4$ içindedir ve $M_{33} = M_{44} = 0$. Kodları $\overline{34}$ ve $\overline{43}$ dizileridir; çift $n$ için iki kez sayılır, tek $n$ için hiç sayılmaz.
+3. Karakteristik polinom $t^2 (t - 2)(t + 1)$ olduğundan $\operatorname{tr} M^n = 2^n + (-1)^n$ olur: $2, 4, 8$ sayılarına karşılık $1, 5, 7$. $0$ sabit noktasının tek bir kodu $\overline{1}$ vardır ve $\{ \frac25, \frac45 \}$, $\{ \frac29, \frac49, \frac89 \}$ ve $\{ \frac27, \frac47, \frac67 \}$ çevrimlerinin noktalarının birer kodu vardır, örneğin $\overline{24}$, $\overline{124}$ ve $\overline{134}$. $\frac23$ sabit noktası $J_3$ ve $J_4$ içindedir ve $M_{33} = M_{44} = 0$. Kodları $\overline{34}$ ve $\overline{43}$ dizileridir; $n$ çift sayıyken iki kez sayılır, tek sayıyken hiç sayılmaz.
 :::
 
 ::: solution exr:symb-invariants
 1. $\sigma^n(s) = s$ ise $\sigma^n(h(s)) = h(\sigma^n(s)) = h(s)$ ve aynısı $h^{-1}$ için de geçerlidir. Yani $h$, $\sigma^n = \mathrm{id}$ koşulunu sağlayan iki nokta kümesi arasında birebir örtendir ve @thm:symb-trace teoremi $\operatorname{tr} A^n = \operatorname{tr} A'^n$ verir.
-2. Sabit nokta sayıları $2$, $1$ ve $1$, periyodu $2$ olan nokta sayıları $4$, $3$ ve $\operatorname{tr} B^2 = 1$ değerleridir. Bu yüzden üç kaydırma ikişer ikişer eşlenik değildir.
+2. Sabit nokta sayıları $2$, $1$ ve $1$, periyodu $2$ olan nokta sayıları $4$, $3$ ve $\operatorname{tr} B^2 = 1$ değerleridir. Bu yüzden üç kaydırmanın hiçbir ikisi eşlenik değildir.
 3. $\operatorname{tr} (A^{\mathsf T})^n = \operatorname{tr} (A^n)^{\mathsf T} = \operatorname{tr} A^n$. İki yönlü bir $s$ dizisi, her $i$ için $A_{s_i s_{i+1}} = 1$ ise $\Sigma_A$ kümesindedir. $t = R(s)$ için bu, $(A^{\mathsf T})_{t_{i} t_{i+1}} = A_{s_{-i-1} s_{-i}} = 1$ biçiminde okunur, bu yüzden $R$, $\Sigma_A$ kümesini $\Sigma_{A^{\mathsf T}}$ üzerine gönderir ve $R^{-1} = R$. Son olarak $(R \sigma s)_i = s_{1-i} = (R s)_{i-1} = (\sigma^{-1} R s)_i$, yani $R \circ \sigma = \sigma^{-1} \circ R$.
 :::
 
@@ -161,7 +161,7 @@ ve $\operatorname{tr} A^n = \operatorname{tr} M^n = \lambda^n + \lambda^{-n}$, b
 
 ::: solution exr:symb-logistic-proof
 1. $a = (1 - \sqrt{1 - 4/4.1})/2 = 0.4219$ ve $|f'(a)| = \sqrt{4.1^2 - 4 \cdot 4.1} = \sqrt{0.41} = 0.640$. Yani iç uçlar $a$ ve $1 - a$ yakınında $|f'| < 1$.
-2. Uzunluğu $2$ olan her $w$ için $I_w$ aralığı $g_{w_0}(g_{w_1}([0, 1]))$ aralığıdır. $y$, $[0, 1]$ içinde eşit aralıklı olmak üzere $x = g_{w_0}(g_{w_1}(y))$ biçimindeki $20001$ noktada $|f'(x) f'(f(x))|$ değerini hesaplamak, dört aralık üzerinde minimum olarak $1.733$ verir. Izgara, $(f^2)''$ büyüklüğüne göre yeterince ince olduğundan, bütün aralıklar üzerindeki minimum $1.7$'nin üzerinde kalır.
+2. Uzunluğu $2$ olan her $w$ için $I_w$ aralığı $g_{w_0}(g_{w_1}([0, 1]))$ aralığıdır. $y$, $[0, 1]$ içinde eşit aralıklı olmak üzere $x = g_{w_0}(g_{w_1}(y))$ biçimindeki $20001$ noktada $|f'(x) f'(f(x))|$ değerini hesaplamak, dört aralık üzerinde minimum olarak $1.733$ verir. Izgara, $(f^2)''$ büyüklüğüne göre yeterince ince olduğundan, aralıkların tamamı üzerindeki minimum $1.7$'nin üzerinde kalır.
 3. $w$'nin uzunluğu $n$ olsun ve $x, y \in I_w$ olsun. $k \le n - 2$ için $f^k(x)$ ve $f^k(y)$ noktaları $\Lambda_2$ kümesinin aynı aralığındadır, bu yüzden bu adımlar için iki yörünge boyunca $|(f^2)'| \ge 1.7$. Zincir kuralına göre $I_w$ üzerinde $|(f^{n-1})'| \ge 0.64 \cdot 1.7^{(n-2)/2}$; arta kalan tek adım için $0.64$ çarpanı gelir. Ortalama değer teoremi $C = a \cdot 1.7 / 0.64$ ile $|I_w| \le C \cdot 1.7^{-n/2}$ verir.
 4. @thm:symb-logistic ispatı, @eq:symb-length yerine 3. maddedeki sınırla işler: iç içe aralıklar noktalara büzülür, $S$ bir homeomorfizmadır ve $\Lambda$ hiçbir aralık içermez.
 :::

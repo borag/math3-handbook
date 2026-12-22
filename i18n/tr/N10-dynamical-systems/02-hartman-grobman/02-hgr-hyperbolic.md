@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-$p$ sabit noktasının yakınında bir $C^1$ dönüşüm kendi türevine yakındır: $f(p + y) = p + Df(p) y + o(|y|)$. Bu kısım, türevin $p$ yakınındaki yörüngelerin ne yaptığını ne zaman belirlediğini sorar ve en basit durumda, yani türevin büzüldüğü durumda, yanıt verir.
+$p$ sabit noktasının yakınında bir $C^1$ dönüşüm kendi türevine yakındır: $f(p + y) = p + Df(p) y + o(|y|)$. Bu kısım, türevin $p$ yakınındaki yörüngelerin ne yaptığını ne zaman belirlediğini sorar ve en basit durumda, yani türevin büzen olduğu durumda, yanıt verir.
 
 ## Tanım
 
@@ -47,18 +47,18 @@ Birim zaman dönüşümü olmayan dönüşümler için karşıt yön geçerli de
 Uyarlanmış norm, doğrusal büzülmeyi $f$'nin $p$ yakınındaki bir büzülmesine dönüştürür.
 
 ::: proposition prop:hgr-sink (Çukurlar çeker)
-$p$, $C^1$ dönüşümü $f$'nin bir çukursu olsun; $\lambda < 1$ ve $\lVert \cdot \rVert$ normu, $A = Df(p)$ ve $E^s = \mathbb{R}^n$ için @thm:hgr-adapted-norm içindeki gibi olsun. $\lambda < \mu < 1$ koşulunu sağlayan her $\mu$ için öyle bir $r > 0$ vardır ki bu normda $p$ merkezli $r$ yarıçaplı $B$ yuvarı için $f(B) \subseteq B$ olur ve şu eşitsizlik sağlanır:
+$p$, $C^1$ dönüşümü $f$'nin bir çukuru olsun; $\lambda < 1$ ve $\lVert \cdot \rVert$ normu, $A = Df(p)$ ve $E^s = \mathbb{R}^n$ için @thm:hgr-adapted-norm içindeki gibi olsun. $\lambda < \mu < 1$ koşulunu sağlayan her $\mu$ için öyle bir $r > 0$ vardır ki bu normda $p$ merkezli $r$ yarıçaplı $B$ yuvarı için $f(B) \subseteq B$ olur ve şu eşitsizlik sağlanır:
 $$ \lVert f^k(x) - p \rVert \le \mu^k \lVert x - p \rVert \qquad (x \in B, \ k \ge 0) . $$
 :::
 
 ::: proof
-$f(p + y) = p + Ay + R(y)$ yazalım. O zaman $DR(0) = 0$ olur ve $DR$ sürekli olduğundan, $\lVert y \rVert \le r$ için $\lVert DR(y) \rVert \le \mu - \lambda$ olacak şekilde bir $r > 0$ vardır. Yuvar dışbükeydir, bu yüzden ortalama değer eşitsizliği (@thm:bder-mean-value) orada $\lVert R(y) \rVert \le (\mu - \lambda) \lVert y \rVert$ verir. Bu durumda $\lVert f(p + y) - p \rVert \le \lambda \lVert y \rVert + (\mu - \lambda) \lVert y \rVert = \mu \lVert y \rVert$ olur; bu da $f(B) \subseteq B$ olduğunu ispatlar ve tümevarım tahmini verir.
+$f(p + y) = p + Ay + R(y)$ yazalım. O zaman $DR(0) = 0$ olur ve $DR$ sürekli olduğundan, $\lVert y \rVert \le r$ için $\lVert DR(y) \rVert \le \mu - \lambda$ olacak şekilde bir $r > 0$ vardır. Yuvar dışbükeydir, bu yüzden ortalama değer eşitsizliği (@thm:bder-mean-value) orada $\lVert R(y) \rVert \le (\mu - \lambda) \lVert y \rVert$ verir. Bu durumda $\lVert f(p + y) - p \rVert \le \lambda \lVert y \rVert + (\mu - \lambda) \lVert y \rVert = \mu \lVert y \rVert$ olur; bu da $f(B) \subseteq B$ olduğunu ispatlar ve tümevarım istenen eşitsizliği verir.
 :::
 
-Bu önerme, N4'teki @thm:lzn-attracting teoreminin dönüşüm biçimidir ve bir boyutta @thm:orb-attracting teoremine dönüşür. Kaynak, $f^{-1}$'in bir çukursudur ve $f^{-1}$, ters fonksiyon teoremiyle (@thm:bder-inverse-function) $p$ yakınında vardır. Bu yüzden bir kaynağın yakınındaki, $p$'den farklı her nokta bir komşuluğu terk eder. Eyer daha zordur: bazı noktalar $p$'ye yakınsar, çoğu uzaklaşır ve sonraki kısım, resmin yine doğrusal dönüşümün resmi olduğunu gösterir.
+Bu önerme, N4'teki @thm:lzn-attracting teoreminin dönüşüm biçimidir ve bir boyutta @thm:orb-attracting teoremine dönüşür. Kaynak, $f^{-1}$'in bir çukurudur ve $f^{-1}$, ters fonksiyon teoremiyle (@thm:bder-inverse-function) $p$ yakınında vardır. Bu yüzden bir kaynağın yakınındaki, $p$'den farklı her nokta bir komşuluğu terk eder. Eyer daha zordur: bazı noktalar $p$'ye yakınsar, çoğu uzaklaşır ve sonraki kısım, resmin yine doğrusal dönüşümün resmi olduğunu gösterir.
 
 ::: check chk:hgr-hyperbolic
 1. $(x, y) \mapsto (x/2 + y^2, 3y + x^3)$ dönüşümünün $0$ sabit noktasını sınıflandırın.
 2. $a = 0$ ve $b = 0.3$ için Hénon dönüşümünün sabit noktalarını bulun ve sınıflandırın.
-3. $x' = -x$, $y' = -2y$ sisteminin birim zaman dönüşümü $(x, y) \mapsto (e^{-1} x, e^{-2} y)$'dir. Orijin bu dönüşümün bir çukursu mudur?
+3. $x' = -x$, $y' = -2y$ sisteminin birim zaman dönüşümü $(x, y) \mapsto (e^{-1} x, e^{-2} y)$'dir. Orijin bu dönüşümün bir çukuru mudur?
 :::

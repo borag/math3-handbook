@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Kendinizi sınayın
 
 ::: answer chk:hgr-linear-maps
-1. $\operatorname{diag}(2, 1)$ matrisinin özdeğeri $1$'dir ve hiperbolik değildir. $\operatorname{diag}(3, \frac13)$ hiperboliktir, $E^u$ $x$ ekseni, $E^s$ $y$ eksenidir. Satırları $(1, 1)$ ve $(1, 0)$ olan matrisin özdeğerleri $\phi = \frac{1 + \sqrt 5}{2}$ ve $-1/\phi$'dir, çünkü $\mu^2 - \mu - 1 = 0$. Bu matris hiperboliktir; $E^u$ alt uzayını $(\phi, 1)$, $E^s$ alt uzayını $(-1/\phi, 1)$ vektörü gerer.
+1. $\operatorname{diag}(2, 1)$ matrisinin özdeğerlerinden biri $1$'dir, bu yüzden matris hiperbolik değildir. $\operatorname{diag}(3, \frac13)$ hiperboliktir, $E^u$ $x$ ekseni, $E^s$ $y$ eksenidir. Satırları $(1, 1)$ ve $(1, 0)$ olan matrisin özdeğerleri $\phi = \frac{1 + \sqrt 5}{2}$ ve $-1/\phi$'dir, çünkü $\mu^2 - \mu - 1 = 0$. Bu matris hiperboliktir; $E^u$ alt uzayını $(\phi, 1)$, $E^s$ alt uzayını $(-1/\phi, 1)$ vektörü gerer.
 2. $\gamma = \log 4 / \log \frac12 = -2$. $(1, 1)$ noktasından geçen eğri $x > 0$ için $y = 1/x^2$'dir.
-3. Matrisi için $\mu^2 = -\frac14$ olur, bu yüzden özdeğerleri $\pm \frac i2$'dir ve modülleri $\frac12$'dir. $A^2 = -\frac14 I$ olduğundan her ikinci adım bir $z$ noktasını $-z/4$'e gönderir: yörünge orijin etrafında dönerken ortalama olarak $\frac12$ çarpanıyla küçülür.
+3. Matrisi için $\mu^2 = -\frac14$ olur, bu yüzden özdeğerleri $\pm \frac i2$'dir ve modülleri $\frac12$'dir. $A^2 = -\frac14 I$ olduğundan her iki adım birlikte bir $z$ noktasını $-z/4$'e gönderir: yörünge orijin etrafında dönerken ortalama olarak $\frac12$ çarpanıyla küçülür.
 :::
 
 ::: answer chk:hgr-hyperbolic
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:hgr-theorem
 1. $T(u)$'nun kararlı kısmı, $f^{-1}(x)$ noktasında hesaplanan $u_s$ ve $\Phi(u)_s$'dir. Bu yüzden $f^{-1}$'in bütün $\mathbb{R}^n$ üzerinde tanımlı olması gerekir. $T(u)$'nun sürekli olması için de $f^{-1}$ sürekli olmalıdır.
-2. Burada $F = (y^2, 0)$'dır, bu yüzden $u_u = 0$. $f^{-k}(x, y)$ noktasının ikinci koordinatı $y/2^k$'dır, dolayısıyla $u_s = -\sum_{k \ge 1} 2^{-(k-1)} y^2 4^{-k} = -\frac{y^2}{4} \cdot \frac87 = -\frac{2y^2}{7}$. Böylece $h(x, y) = (x - \frac27 y^2, \, y)$ olur ve $h(f(x, y)) = (\frac x2 + y^2 - \frac87 y^2, \, 2y) = (\frac12 (x - \frac27 y^2), \, 2y)$.
+2. Burada $F = (y^2, 0)$'dır, bu yüzden $u_u = 0$. $f^{-k}(x, y)$ noktasının ikinci koordinatı $y/2^k$'dir, dolayısıyla $u_s = -\sum_{k \ge 1} 2^{-(k-1)} y^2 4^{-k} = -\frac{y^2}{4} \cdot \frac87 = -\frac{2y^2}{7}$. Böylece $h(x, y) = (x - \frac27 y^2, \, y)$ olur ve $h(f(x, y)) = (\frac x2 + y^2 - \frac87 y^2, \, 2y) = (\frac12 (x - \frac27 y^2), \, 2y)$.
 3. Yalnızca $h = I$: @lem:hgr-unique gereğince $F = G = 0$ iken sınırlı tek çözüm $u = 0$'dır.
 :::
 
@@ -101,7 +101,7 @@ $\lambda = \frac12$ için bunlar $4$ ve $2 / \frac{3}{16} = \frac{32}{3}$ olur.
 :::
 
 ::: solution exr:hgr-saddle-unstable
-@thm:hgr-hartman-grobman gereğince $h(p) = 0$ olan ve $U \cap f^{-1}(U)$ üzerinde $h \circ f = A \circ h$ sağlayan bir $h \colon U \to V$ homeomorfizması vardır. $p$ civarında $U$ içinde kapalı bir $N$ yuvarı ve uyarlanmış normda $0$ civarında $D \subseteq h(N)$ olan bir $D$ yuvarı alın. $p$'nin her $W$ komşuluğu için $h(W \cap N)$ kümesi, $z_u \ne 0$ olan bir $z = (z_s, z_u)$ noktası içerir. $x = h^{-1}(z)$ için $f^k(x)$ bütün $k$ değerlerinde $N$ içinde kalsaydı, bütün $k$ için $h(f^k(x)) = A^k z$ olurdu ve $\lVert (A^k z)_u \rVert \ge \lambda^{-k} \lVert z_u \rVert \to \infty$. Ama $h(N)$ sınırlıdır, bu bir çelişkidir.
+@thm:hgr-hartman-grobman gereğince $h(p) = 0$ olan ve $U \cap f^{-1}(U)$ üzerinde $h \circ f = A \circ h$ sağlayan bir $h \colon U \to V$ homeomorfizması vardır. $p$ merkezli, $U$ içinde kalan kapalı bir $N$ yuvarı ve uyarlanmış normda $0$ merkezli, $D \subseteq h(N)$ olan bir $D$ yuvarı alın. $p$'nin her $W$ komşuluğu için $h(W \cap N)$ kümesi, $z_u \ne 0$ olan bir $z = (z_s, z_u)$ noktası içerir. $x = h^{-1}(z)$ için $f^k(x)$ bütün $k$ değerlerinde $N$ içinde kalsaydı, bütün $k$ için $h(f^k(x)) = A^k z$ olurdu ve $\lVert (A^k z)_u \rVert \ge \lambda^{-k} \lVert z_u \rVert \to \infty$. Ama $h(N)$ sınırlıdır, bu bir çelişkidir.
 :::
 
 ::: solution exr:hgr-adapted-necessary
@@ -128,7 +128,7 @@ $f'(0) \ne 0$ olduğundan ters fonksiyon teoremi, $0$ yakınında $g(0) = 0$ ve 
 
 ::: solution exr:hgr-compute-grid
 1. `linearize` paketiyle, ızgara üzerinde `Saddle{Ls: 0.5, Lu: 3, F: ...}` ve `Residual` en büyük hataları $n = 5$ için $5 \times 10^{-5}$, $n = 10$ için $9 \times 10^{-8}$ ve $n = 15$ için yaklaşık $10^{-15}$ olarak verir. Daha fazla terim hiçbir şeyi değiştirmez.
-2. Serinin terimleri $F(f^k(z)) / \lambda_u^{k+1}$ ve $\lambda_s^{k-1} F(f^{-k}(z))$'dır ve $F$ yarıçapı $2$ olan dairenin dışında sıfırdır. $0$'ın kararlı ve kararsız eğrileri üzerinde olmayan bir nokta için ileri ve geri yörüngeler sonunda kalıcı olarak dairenin dışına çıkar ve iki toplam da sonludur. $0$ dışındaki ızgara noktaları bu türdendir ve hataların gösterdiği gibi $15$ terim hepsini kapsar. İki eğrinin yakınında yörüngeler daha uzun kalır ve orada $|F(w)| \le 0.2 \lVert w \rVert^2$ çarpanı terimleri yine de iki hızdan küçük tutar.
+2. Serinin terimleri $F(f^k(z)) / \lambda_u^{k+1}$ ve $\lambda_s^{k-1} F(f^{-k}(z))$'dır ve $F$ yarıçapı $2$ olan diskin dışında sıfırdır. $0$'ın kararlı ve kararsız eğrileri üzerinde olmayan bir nokta için ileri ve geri yörüngeler sonunda kalıcı olarak diskin dışına çıkar ve iki toplam da sonludur. $0$ dışındaki ızgara noktaları bu türdendir ve hataların gösterdiği gibi $15$ terim hepsini kapsar. İki eğrinin yakınında yörüngeler daha uzun kalır ve orada $|F(w)| \le 0.2 \lVert w \rVert^2$ çarpanı terimleri yine de iki hızdan küçük tutar.
 3. Fark bölümleri, $0.2$ için $0.58$ ve $2$ için $5.8$ Lipschitz sabitlerini verir. İlki zaten $\frac12$'nin üstündedir ve yöntem yine de işe yarar, çünkü @lem:hgr-unique lemmasının varsayımı yeterlidir ama gerekli değildir. $2$ ile yöntem başarısız olur: `Inverse`, $441$ ızgara noktasının yaklaşık $190$'ında yakınsamaz ve $h(f(z)) = A h(z)$ eşitliğindeki en büyük hata yaklaşık $3$'tür.
 :::
 
@@ -158,7 +158,7 @@ theorem hgrA_roots :
 
 ::: solution exr:hgr-hartman
 1. Hartman'ın lemması, $A$ hiperbolik ve $F$ bütün $\mathbb{R}^n$ üzerinde küçük ve küçük Lipschitz sabitli olmak üzere $x \mapsto Ax + F(x)$ biçimindeki bir dönüşümle ilgilidir. Bu, @prop:hgr-cutoff önermesinin ürettiği ortamdır. Lemma, dönüşümü $A$'ya eşleyen, $u$ sınırlı olmak üzere $I + u$ biçiminde bir homeomorfizma olduğunu ileri sürer, tıpkı @lem:hgr-unique gibi.
-2. İki ispat da $u$'yu kararlı ve kararsız kısımlarına ayırır ve her birini ileri ya da geri yörüngeler boyunca çözer. @lem:hgr-unique lemmasında küçük Lipschitz sabiti operatörü bir büzülme yapar ve $f$'yi tersinir kılar. Okuyucu bunun Hartman'ın tahminlerinde nerede devreye girdiğini kontrol etmelidir.
+2. İki ispat da $u$'yu kararlı ve kararsız kısımlarına ayırır ve her birini ileri ya da geri yörüngeler boyunca çözer. @lem:hgr-unique lemmasında küçük Lipschitz sabiti operatörü bir büzülme yapar ve $f$'yi tersinir kılar. Okuyucu bunun Hartman'ın kestirimlerinde nerede devreye girdiğini kontrol etmelidir.
 3. Bu bölümde dönüşümlerden akışlara geçiş, @thm:hgr-flows teoremindeki gibi tekliğe dayanır. Hartman'ın bütün akışla değişmeli bir eşleniklik elde etme biçimiyle karşılaştırın.
 :::
 

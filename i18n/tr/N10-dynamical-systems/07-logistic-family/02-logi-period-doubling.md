@@ -13,7 +13,7 @@ $\mu = 3$ değerinde $p_\mu$ sabit noktası kararlılığını yitirir ve @fig:l
 @ex:orb-logistic-two-cycle, $f_\mu$ dönüşümünün $2$-çevrimini ve çarpanını bulmuştu. Bunun verdiklerini bir araya getiriyoruz.
 
 ::: proposition prop:logi-two-cycle (2-çevrimi)
-$\mu > 3$ için lojistik dönüşüm $f_\mu$, asal periyodu $2$ olan tek bir çevrimi vardır:
+$\mu > 3$ için $f_\mu$ lojistik dönüşümünün, asal periyodu $2$ olan tek bir çevrimi vardır:
 $$ q_{1,2} = \frac{(\mu + 1) \mp \sqrt{(\mu + 1)(\mu - 3)}}{2\mu} , $$
 ve $0 < q_1 < p_\mu < q_2 < 1$ sağlanır. Çarpanı $4 + 2\mu - \mu^2 = 5 - (\mu - 1)^2$ değeridir. Çevrim $3 < \mu < 1 + \sqrt6$ için çeker, $\mu > 1 + \sqrt6$ için iter ve $\mu \to 3$ iken $q_1, q_2 \to p_3 = \frac23$ olur.
 :::

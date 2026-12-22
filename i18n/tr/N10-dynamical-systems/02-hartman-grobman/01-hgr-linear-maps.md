@@ -47,7 +47,7 @@ $E^s$ için bir taban seçin ve $A_s$'yi gerçek bir $k \times k$ matris olarak 
 @eq:hgr-adapted koşulunu sağlayan bir norma $A$ için bir *uyarlanmış norm* denir. Bu normda $x \mapsto x_s$ ve $x \mapsto x_u$ izdüşümlerinin normu en çok $1$'dir. $\mathbb{R}^n$ üzerindeki bütün normlar denktir. Bu yüzden yakınsaklık ya da sınırlılık hakkındaki bir önerme normdan bağımsızdır, tek bir adım hakkındaki bir önerme ise bağımsız değildir. @fig:hgr-adapted-norm içindeki resim, bir Jordan bloğu olan bir matris için iki normun birim yuvarlarını gösterir. N4, @lem:lzn-adapted ile akışlar için uyarlanmış bir iç çarpım kurmuştu. Burada bir norm yeterlidir ve iki parçanın maksimumuyla çalışmak bir iç çarpımla çalışmaktan daha kolaydır.
 
 ::: figure fig:hgr-adapted-norm {fig=n10-hgr-adapted-norm panels=2 width=1.0}
-Satırları $(0.5, 1)$ ve $(0, 0.5)$ olan büzen matris. (a) Öklid birim dairesi ve görüntüsü olan, daireden dışarı taşan bir elips. (b) $\max(|x|/4, |y|)$ normunun birim yuvarı olan $|x| \le 4$, $|y| \le 1$ dikdörtgeni ve görüntüsü olan, $\lambda = 0.75$ çarpanıyla küçültülmüş dikdörtgenin içinde kalan bir paralelkenar (kesik çizgi).
+Satırları $(0.5, 1)$ ve $(0, 0.5)$ olan büzen matris. (a) Öklid birim diski ve görüntüsü olan, diskten dışarı taşan bir elips. (b) $\max(|x|/4, |y|)$ normunun birim yuvarı olan $|x| \le 4$, $|y| \le 1$ dikdörtgeni ve görüntüsü olan, $\lambda = 0.75$ çarpanıyla küçültülmüş dikdörtgenin (kesik çizgi) içinde kalan bir paralelkenar.
 :::
 
 ## Düzlemsel doğrusal dönüşümler
@@ -60,7 +60,7 @@ $$ |b| = C \, |a|^{\gamma}, \qquad \gamma = \frac{\log |\lambda_2|}{\log |\lambd
 Altı düzlemsel doğrusal dönüşümün yörüngeleri. Her noktadan görüntüsüne bir ok çizilmiştir ve @eq:hgr-invariant-curves eğrileri ((f) için bir sarmal) kesik çizgiyle çizilmiştir. (a) Bir çukur, $\operatorname{diag}(0.8, 0.5)$. (b) Bir kaynak, $\operatorname{diag}(1.25, 2)$. (c) Yörüngeleri hiperboller üzerinde olan bir eyer, $\operatorname{diag}(0.6, 1.5)$. (d) Yansımalı bir çukur, $\operatorname{diag}(-0.8, 0.5)$, yörüngeler bir yandan öbür yana sıçrar. (e) Yansımalı bir eyer, $\operatorname{diag}(0.6, -1.5)$. (f) Sarmal bir çukur, $\pi/6$ dönmesinin $0.9$ katı.
 :::
 
-Bir dönüşümün resmi eğrilerden değil, noktalardan oluşur. @eq:hgr-invariant-curves eğrileri yalnızca gözü yönlendirir. $A = e^{B}$ bir doğrusal akışın birim zaman dönüşümü ise dönüşümün yörüngesi, $x' = Bx$ çözümünün tam sayı zamanlarda geçtiği noktaların kümesidir. Negatif özdeğerli bir dönüşüm genel olarak böyle bir birim zaman dönüşümü değildir, çünkü $e^{B}$'nin katlılığı tek olan negatif bir gerçek özdeğeri yoktur. Bu, @sec:orb-systems kısmındaki akıl yürütmenin doğrusal biçimidir.
+Bir dönüşümün resmi eğrilerden değil, noktalardan oluşur. @eq:hgr-invariant-curves eğrileri yalnızca gözü yönlendirir. $A = e^{B}$ bir doğrusal akışın birim zaman dönüşümü ise dönüşümün yörüngesi, $x' = Bx$ çözümünün tam sayı zamanlarda geçtiği noktaların kümesidir. Negatif özdeğerli bir dönüşüm genel olarak böyle bir birim zaman dönüşümü değildir, çünkü $e^{B}$'nin katlılığı tek sayı olan negatif bir gerçek özdeğeri yoktur. Bu, @sec:orb-systems kısmındaki akıl yürütmenin doğrusal biçimidir.
 
 ::: check chk:hgr-linear-maps
 1. $\operatorname{diag}(2, 1)$, $\operatorname{diag}(3, \frac13)$ ve satırları $(1, 1)$ ile $(1, 0)$ olan matristen hangileri hiperboliktir? Hiperbolik olanlar için $E^s$ ve $E^u$'yu bulun.
