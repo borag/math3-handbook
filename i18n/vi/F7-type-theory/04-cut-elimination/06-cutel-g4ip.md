@@ -1,12 +1,12 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "b4108d88"
+source_hash: "be9ffcad"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép tìm kiếm trong LJ có thể chạy mãi mãi, và chứng minh của @prop:cutel-decidable chỉ dừng nó được bằng một cận tăng như $s \cdot 2^s$. Mục này đưa ra phép tính G4ip của Dyckhoff [@dyckhoff1992], cũng được Hudelmaier tìm ra [@hudelmaier1993], trong đó mọi tiền đề nhỏ hơn kết luận của nó. Một phép tìm kiếm trong phép tính này dừng trên mọi dãy suy diễn, không cần cận và không cần kiểm tra vòng lặp, và đó là phép tìm kiếm mà tactic `itauto` của Lean thực hiện.
+Một phép tìm kiếm trong LJ có thể chạy mãi mãi, và chứng minh của @prop:cutel-decidable chỉ dừng nó được bằng một cận tăng như $s \cdot 2^s$. Mục này đưa ra phép tính G4ip của Dyckhoff [@dyckhoff1992], cũng được Hudelmaier tìm ra [@hudelmaier1993], trong đó mọi tiền đề nhỏ hơn kết luận của nó. Một phép tìm kiếm trong phép tính này dừng trên mọi dãy suy diễn, không cần cận và không cần kiểm tra vòng lặp.
 
 ## Chỗ LJ lặp
 
@@ -26,7 +26,7 @@ $$ \dfrac{\Gamma, p, E \Rightarrow C}{\Gamma, p, p \to E \Rightarrow C}\ \mathrm
 $$ \dfrac{\Gamma, A \to E, B \to E \Rightarrow C}{\Gamma, (A \vee B) \to E \Rightarrow C}\ \mathrm{L}{\vee}{\to} \qquad \dfrac{\Gamma, B \to E \Rightarrow A \to B \qquad \Gamma, E \Rightarrow C}{\Gamma, (A \to B) \to E \Rightarrow C}\ \mathrm{L}{\to}{\to} $$
 :::
 
-Phép tính G4ip là một **phép tính dãy suy diễn không co**: không tiền đề nào của một quy tắc lại chứa công thức chính của nó, nên không quy tắc nào có một phép co ẩn. Một công thức $\bot \to E$ không có quy tắc nào; nó tương đương với $\top$, và nó nằm lại bên trái mà không được dùng. Mỗi quy tắc trong bốn quy tắc đều đúng đắn: các công thức trái mới của mỗi tiền đề suy ra được từ vế trái của kết luận trong LJ, nên kết luận suy ra được từ các tiền đề. Trong $\mathrm{L}0{\to}$, nguyên tử $p$ và $p \to E$ cho $E$; trong $\mathrm{L}{\wedge}{\to}$ và $\mathrm{L}{\vee}{\to}$, các công thức mới suy ra từ công thức cũ; và trong $\mathrm{L}{\to}{\to}$, công thức $B \to E$ suy ra từ $(A \to B) \to E$, và nếu $A \to B$ suy ra từ nó thì $E$ cũng vậy.
+Phép tính G4ip là một **phép tính dãy suy diễn không co**: không tiền đề nào của một quy tắc lại chứa công thức chính của nó, nên không quy tắc nào có một phép co ẩn. Một công thức $\bot \to E$ không có quy tắc nào; nó tương đương với $\top$, và nó nằm lại bên trái mà không được dùng. Mỗi quy tắc trong bốn quy tắc đều đúng đắn: các công thức trái mới của mỗi tiền đề suy ra được từ vế trái của kết luận trong LJ, nên kết luận suy ra được từ các tiền đề. Trong $\mathrm{L}0{\to}$, nguyên tử $p$ và $p \to E$ cho $E$; trong $\mathrm{L}{\wedge}{\to}$ và $\mathrm{L}{\vee}{\to}$, các công thức mới suy ra từ công thức cũ. Trong $\mathrm{L}{\to}{\to}$, công thức $B \to E$ suy ra từ $(A \to B) \to E$, và nếu $A \to B$ suy ra từ nó thì $E$ cũng vậy.
 
 Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói: để dùng $(A \to B) \to E$, hãy chứng minh $A \to B$, nhưng với công thức yếu hơn $B \to E$ thay cho $(A \to B) \to E$. Như vậy là đủ, vì giả thiết $(A \to B) \to E$ chỉ có ích trong một chứng minh của $A \to B$ khi đã có $A$ trong tay, và khi đó $A \to B$ cũng như $B$, nên $B \to E$ làm được cùng việc đó.
 
@@ -34,7 +34,7 @@ Quy tắc $\mathrm{L}{\to}{\to}$ là quy tắc loại bỏ vòng lặp. Nó nói
 
 Ta gán cho mỗi công thức một trọng số:
 $$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
-Với hai đa tập hữu hạn $M$ và $N$ gồm các số, ta viết $N \prec M$ nếu $N$ nhận được từ $M$ bằng cách bỏ đi ít nhất một phần tử, và thêm vào, với mỗi phần tử bị bỏ, hữu hạn phần tử nhỏ hơn nó. *Trọng số* của một dãy suy diễn $\Gamma \Rightarrow C$ là đa tập các trọng số của các công thức của $\Gamma$ và của $C$.
+Cho $M$ và $N$ là hai đa tập hữu hạn gồm các số. Ta viết $N \prec M$ nếu $N$ nhận được từ $M$ bằng cách bỏ đi ít nhất một phần tử, và thêm vào, với mỗi phần tử bị bỏ, hữu hạn phần tử nhỏ hơn nó. *Trọng số* của một dãy suy diễn $\Gamma \Rightarrow C$ là đa tập các trọng số của các công thức của $\Gamma$ và của $C$.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip dừng)
 Với mọi quy tắc của G4ip, trọng số của mỗi tiền đề nhỏ hơn trọng số của kết luận theo $\prec$. Vì vậy mọi nhánh của một phép suy dẫn trong G4ip, và mọi nhánh của một phép tìm kiếm phép suy dẫn, đều hữu hạn, và phép tìm kiếm một phép suy dẫn của một dãy suy diễn trong G4ip dừng.
@@ -45,7 +45,7 @@ Với mỗi quy tắc, ta gọi tên các công thức mà một tiền đề m�
 
 Các quy tắc phải mất $C$ và có thêm các phần của nó, còn $\mathrm{L}{\wedge}$ và $\mathrm{L}{\vee}$ mất công thức chính và có thêm các phần của nó. Mọi phần đều nhẹ hơn toàn thể. Quy tắc $\mathrm{L}0{\to}$ mất $p \to E$ và có thêm $E$. Quy tắc $\mathrm{L}{\wedge}{\to}$ mất $(A \wedge B) \to E$, có trọng số $w(A) + w(B) + w(E) + 3$, và có thêm $A \to (B \to E)$, có trọng số $w(A) + w(B) + w(E) + 2$; đây là chỗ cần số $2$ trong trọng số của $\wedge$. Quy tắc $\mathrm{L}{\vee}{\to}$ mất $(A \vee B) \to E$, có trọng số $w(A) + w(B) + w(E) + 2$, và có thêm $A \to E$ và $B \to E$, mỗi công thức đều nhẹ hơn. Tiền đề trái của $\mathrm{L}{\to}{\to}$ mất $(A \to B) \to E$, có trọng số $w(A) + w(B) + w(E) + 2$, và $C$, và có thêm $B \to E$ và $A \to B$, mỗi công thức đều nhẹ hơn $(A \to B) \to E$; tiền đề phải mất $(A \to B) \to E$ và có thêm $E$.
 
-Quan hệ $\prec$ bị chặn dưới tốt trên các trọng số của các dãy suy diễn. Mọi trọng số trong một phép tìm kiếm xuất phát từ một dãy suy diễn $S$ đều không vượt quá trọng số lớn nhất $n$ trong $S$, vì mỗi công thức có thêm nhẹ hơn một công thức mất đi. Ánh xạ một đa tập $M$ gồm các số trong $\{1, \ldots, n\}$ tới vectơ $(c_n, c_{n-1}, \ldots, c_1)$, trong đó $c_k$ là số bản sao của $k$ trong $M$. Nếu $N \prec M$ và $k$ là phần tử bị bỏ lớn nhất thì $N$ có ít bản sao của $k$ hơn $M$ và có cùng số bản sao của mỗi phần tử lớn hơn, nên vectơ của $N$ nhỏ hơn theo thứ tự từ điển. Thứ tự từ điển trên các vectơ gồm $n$ số tự nhiên không có dãy giảm vô hạn, bằng quy nạp theo $n$: trong một dãy như vậy, thành phần đầu không bao giờ tăng, nên từ một lúc nào đó nó giữ nguyên, và từ lúc đó các thành phần còn lại tạo thành một dãy giảm vô hạn gồm các vectơ $n - 1$ số. Vậy một nhánh không có dãy giảm vô hạn các trọng số.
+Quan hệ $\prec$ bị chặn dưới tốt trên các trọng số của các dãy suy diễn. Mọi trọng số trong một phép tìm kiếm xuất phát từ một dãy suy diễn $S$ đều không vượt quá trọng số lớn nhất $n$ trong $S$, vì mỗi công thức có thêm nhẹ hơn một công thức mất đi. Ánh xạ một đa tập $M$ gồm các số trong $\{1, \ldots, n\}$ tới vectơ $(c_n, c_{n-1}, \ldots, c_1)$, trong đó $c_k$ là số bản sao của $k$ trong $M$. Nếu $N \prec M$ và $k$ là phần tử bị bỏ lớn nhất thì $N$ có ít bản sao của $k$ hơn $M$ và có cùng số bản sao của mỗi phần tử lớn hơn. Do đó vectơ của $N$ nhỏ hơn theo thứ tự từ điển. Thứ tự từ điển trên các vectơ gồm $n$ số tự nhiên không có dãy giảm vô hạn, bằng quy nạp theo $n$. Trong một dãy như vậy, thành phần đầu không bao giờ tăng, nên từ một lúc nào đó nó không đổi. Từ lúc đó các thành phần còn lại tạo thành một dãy giảm vô hạn gồm các vectơ $n - 1$ số. Vậy một nhánh không có dãy giảm vô hạn các trọng số.
 
 Cây tìm kiếm của một dãy suy diễn phân nhánh hữu hạn: tại mỗi nút chỉ có hữu hạn quy tắc và công thức chính để thử. Mỗi nhánh đều hữu hạn, nên theo bổ đề König (@thm:psc-konig), cây là hữu hạn, và phép tìm kiếm dừng.
 :::
@@ -64,7 +64,7 @@ Hàm `ToLJ` là nửa đầu của chứng minh, và `Eliminate` sau đó tạo 
 
 ## Bộ chứng minh
 
-Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức. Một quy tắc là *khả nghịch* nếu các tiền đề của nó suy dẫn được mỗi khi kết luận của nó suy dẫn được; khi đó phép tìm kiếm có thể áp dụng nó và không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
+Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức: một quy tắc khả nghịch (@sec:cutel-structural) có thể được áp dụng mà không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
 
 ::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip)
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow C$. Đầu ra: một phép suy dẫn trong G4ip, hoặc một nhánh mà trên đó phép tìm kiếm thất bại.

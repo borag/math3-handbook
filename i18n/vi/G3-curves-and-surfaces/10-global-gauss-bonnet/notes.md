@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/notes.md
-source_hash: "b5d98e01"
+source_hash: "798ab39e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 
 Kết quả cổ nhất của chương là định lý Descartes rằng các khuyết góc của một khối đa diện lồi cộng lại bằng tám góc vuông, tức $4\pi$ theo đơn vị của ta (@thm:ggb-descartes). Nó nằm trong một bản thảo ngắn về các yếu tố của khối đặc, viết khoảng năm 1630. Bản thảo bị thất lạc, và được biết đến qua một bản chép tay mà Leibniz làm ở Paris năm 1676, được tìm thấy và in ra vào thế kỷ mười chín. Sách của Federico có văn bản, một bản dịch và một bình luận [@federico1982]. Descartes cũng có hệ thức giữa số góc, số mặt và số góc phẳng mà, nếu đọc cẩn thận, cho $V - E + F = 2$. Ông không gọi tên các cạnh, và ông không phát biểu công thức ở dạng này.
 
-Euler phát biểu công thức $V - E + F = 2$ trong một lá thư gửi Goldbach năm 1750, và ông công bố nó trong Elementa doctrinae solidorum [@euler1758]. Các cạnh là ý tưởng của riêng ông: ông gọi chúng là acies, và ông là người đầu tiên đếm chúng. Một bài báo thứ hai trong cùng tập cố gắng chứng minh công thức bằng cách cắt bỏ lần lượt từng góc của khối đa diện, và chứng minh này có lỗ hổng. Legendre đưa ra chứng minh đầy đủ đầu tiên trong Éléments de géométrie [@legendre1794]. Ông chiếu khối đa diện lên một mặt cầu từ một điểm trong và cộng diện tích của các đa giác cầu, như trong @thm:ggb-euler-polyhedra. Sách của Richeson kể câu chuyện dài của công thức và nhiều chứng minh của nó [@richeson2008].
+Euler phát biểu công thức $V - E + F = 2$ trong một lá thư gửi Goldbach năm 1750, và ông công bố nó trong Elementa doctrinae solidorum [@euler1758]. Các cạnh là ý tưởng của riêng ông: ông gọi chúng là acies, và ông là người đầu tiên đếm chúng. Một bài báo thứ hai trong cùng tập cố gắng chứng minh công thức bằng cách cắt bỏ lần lượt từng góc của khối đa diện, và chứng minh này có lỗ hổng. Legendre đưa ra chứng minh đầy đủ đầu tiên trong Éléments de géométrie [@legendre1794]. Ông chiếu khối đa diện lên một mặt cầu từ một điểm trong và cộng diện tích của các đa giác cầu, như trong @thm:ggb-euler-polyhedra.
 
-Năm 1827 Gauss chứng minh rằng các góc của một tam giác trắc địa cộng lại bằng $\pi$ cộng với độ cong tích phân của nó. Bonnet, trong công trình năm 1848 về lý thuyết tổng quát của các mặt, đưa ra độ cong trắc địa của một đường cong trên một mặt và mở rộng định lý cho mọi miền kiểu hình tròn [@bonnet1848]. Đây là định lý địa phương của chương trước. Dạng cho một mặt compact, @thm:ggb-gauss-bonnet, cần đặc trưng Euler của một mặt, và nó xuất hiện muộn hơn trong thế kỷ đó.
+Năm 1827 Gauss chứng minh rằng các góc của một tam giác trắc địa cộng lại bằng $\pi$ cộng với độ cong tích phân của nó. Trong công trình năm 1848 về lý thuyết tổng quát của các mặt, Bonnet đưa ra độ cong trắc địa của một đường cong trên một mặt. Ông mở rộng định lý cho mọi miền kiểu hình tròn [@bonnet1848]. Đây là định lý địa phương của chương trước. Dạng cho một mặt compact, @thm:ggb-gauss-bonnet, cần đặc trưng Euler của một mặt, và nó xuất hiện muộn hơn trong thế kỷ đó.
 
 Năm 1863 Möbius chỉ ra rằng mỗi mặt đóng định hướng được trong không gian có liên hệ, theo cái mà ông gọi là một quan hệ sơ cấp, với một mặt cầu có gắn quai [@mobius1863]. Các chứng minh của sự phân loại đạt chuẩn mực hiện đại dùng các phép tam giác phân, và năm 1925 Radó chứng minh rằng mỗi mặt đều có một phép tam giác phân [@rado1925].
 
@@ -20,7 +20,7 @@ Poincaré, trong phần thứ ba của công trình về các đường cong xá
 
 ## Hướng phát triển
 
-Cuốn G5 (Tôpô đại số) chứng minh rằng đặc trưng Euler của một mặt compact không phụ thuộc vào cấu trúc trơn, định nghĩa nó cho mọi phức ô hữu hạn, và chứng minh sự phân loại các mặt compact mà chương này phát biểu. Cuốn G8 (Hình học Riemann) chứng minh định lý Gauss-Bonnet cho các mặt compact với một mêtric Riemann bất kỳ, không chỉ cho các mặt trong $\mathbb{R}^3$, và dùng nó trong các định lý so sánh. Cuốn G11 (Các lớp đặc trưng) chứng minh định lý Chern-Gauss-Bonnet: trên một đa tạp Riemann định hướng compact có số chiều chẵn, tích phân của một đa thức theo độ cong là một bội của đặc trưng Euler. Cuốn D1, Chương 13, chứng minh công thức Euler cho đồ thị phẳng đã vẽ, và Cuốn D3, Chương 12, dùng đặc trưng Euler của một mặt để định nghĩa giống của một đồ thị. Trong xử lý hình học, định lý rời rạc của @sec:ggb-discrete được dùng để kiểm tra rằng một lưới là đóng và để tìm giống của nó.
+Cuốn G5 (Tôpô đại số) chứng minh rằng đặc trưng Euler của một mặt compact không phụ thuộc vào cấu trúc trơn, và định nghĩa nó cho mọi phức ô hữu hạn. Nó cũng chứng minh sự phân loại các mặt compact mà chương này phát biểu. Cuốn G8 (Hình học Riemann) chứng minh định lý Gauss-Bonnet cho các mặt compact với một mêtric Riemann bất kỳ, không chỉ cho các mặt trong $\mathbb{R}^3$, và dùng nó trong các định lý so sánh. Cuốn G11 (Các lớp đặc trưng) chứng minh định lý Chern-Gauss-Bonnet. Trên một đa tạp Riemann định hướng compact có số chiều chẵn, tích phân của một đa thức theo độ cong là một bội của đặc trưng Euler. Cuốn D1, Chương 13, chứng minh công thức Euler cho đồ thị phẳng đã vẽ, và Cuốn D3, Chương 12, dùng đặc trưng Euler của một mặt để định nghĩa giống của một đồ thị. Trong xử lý hình học, định lý rời rạc của @sec:ggb-discrete được dùng để kiểm tra rằng một lưới là đóng và để tìm giống của nó.
 
 ## Sách khác
 

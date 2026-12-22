@@ -3895,6 +3895,173 @@
     tr: [ADMM]
   home: C4/10-proximal-methods/06-prox-admm
   prerequisites: [proximal-operator, lagrangian-saddle-point]
+# C4 Chapter 11 Stochastic gradient methods
+- id: finite-sum-problem
+  term:
+    en: finite-sum problem
+    vi: bài toán tổng hữu hạn
+  forms:
+    en: [finite sum, finite sums, finite-sum problems]
+    vi: [tổng hữu hạn, các bài toán tổng hữu hạn]
+  home: C4/11-stochastic-gradient/01-sgd-finite-sums
+  prerequisites: [gradient, convex-function]
+- id: empirical-risk-minimization
+  term:
+    en: empirical risk minimization
+    vi: cực tiểu hóa rủi ro thực nghiệm
+  forms:
+    en: [empirical risk]
+    vi: [rủi ro thực nghiệm]
+  home: C4/11-stochastic-gradient/01-sgd-finite-sums
+  prerequisites: [finite-sum-problem]
+- id: stochastic-gradient
+  term:
+    en: stochastic gradient
+    vi: gradient ngẫu nhiên
+  forms:
+    en: [stochastic gradients]
+    vi: [các gradient ngẫu nhiên]
+  home: C4/11-stochastic-gradient/01-sgd-finite-sums
+  prerequisites: [finite-sum-problem, expected-value, random-variable-school]
+- id: logistic-loss
+  term:
+    en: logistic loss
+    vi: hàm mất mát logistic
+  forms:
+    en: [logistic regression]
+    vi: [hồi quy logistic]
+  home: C4/11-stochastic-gradient/01-sgd-finite-sums
+  prerequisites: [logistic-function, empirical-risk-minimization]
+- id: stochastic-gradient-descent
+  term:
+    en: stochastic gradient descent
+    vi: hạ gradient ngẫu nhiên
+  forms:
+    en: [SGD]
+    vi: [SGD]
+  home: C4/11-stochastic-gradient/02-sgd-method
+  prerequisites: [stochastic-gradient, gradient-descent, step-size]
+- id: robbins-monro-conditions
+  term:
+    en: Robbins-Monro conditions
+    vi: điều kiện Robbins-Monro
+  home: C4/11-stochastic-gradient/02-sgd-method
+  prerequisites: [stochastic-gradient-descent, step-size]
+- id: mini-batch
+  term:
+    en: mini-batch
+    vi: lô nhỏ
+  forms:
+    en: [mini-batches]
+    vi: [các lô nhỏ]
+  home: C4/11-stochastic-gradient/04-sgd-minibatch
+  prerequisites: [stochastic-gradient, variance-school]
+- id: iterate-averaging
+  term:
+    en: iterate averaging
+    vi: lấy trung bình các bước lặp
+  forms:
+    en: [Polyak-Ruppert averaging]
+    vi: [lấy trung bình Polyak-Ruppert]
+  home: C4/11-stochastic-gradient/04-sgd-minibatch
+  prerequisites: [stochastic-gradient-descent]
+- id: variance-reduction
+  term:
+    en: variance reduction
+    vi: giảm phương sai
+  home: C4/11-stochastic-gradient/05-sgd-variance-reduction
+  prerequisites: [stochastic-gradient, variance-school]
+- id: svrg
+  term:
+    en: SVRG
+    vi: SVRG
+  forms:
+    en: [stochastic variance reduced gradient]
+    vi: [gradient ngẫu nhiên giảm phương sai]
+  home: C4/11-stochastic-gradient/05-sgd-variance-reduction
+  prerequisites: [variance-reduction, stochastic-gradient-descent]
+- id: adagrad
+  term:
+    en: AdaGrad
+    vi: AdaGrad
+  home: C4/11-stochastic-gradient/06-sgd-adaptive
+  prerequisites: [stochastic-gradient-descent, step-size]
+- id: adam-method
+  term:
+    en: Adam
+    vi: Adam
+  home: C4/11-stochastic-gradient/06-sgd-adaptive
+  prerequisites: [adagrad, heavy-ball-method]
+# C4 Chapter 12 Nonconvex optimization
+- id: approximate-stationary-point
+  term:
+    en: ε-stationary point
+    vi: điểm ε-dừng
+  forms:
+    en: [ε-stationary points, approximate stationary point]
+    vi: [các điểm ε-dừng]
+  home: C4/12-nonconvex/01-ncvx-stationary
+  prerequisites: [critical-point-rn, gradient-descent]
+- id: polyak-lojasiewicz-inequality
+  term:
+    en: Polyak-Łojasiewicz inequality
+    vi: bất đẳng thức Polyak-Łojasiewicz
+  forms:
+    en: [PL inequality, Polyak-Łojasiewicz condition]
+    vi: [bất đẳng thức PL]
+  home: C4/12-nonconvex/02-ncvx-pl
+  prerequisites: [l-smooth-function, strongly-convex-function]
+- id: kurdyka-lojasiewicz-inequality
+  term:
+    en: Kurdyka-Łojasiewicz inequality
+    vi: bất đẳng thức Kurdyka-Łojasiewicz
+  forms:
+    en: [Łojasiewicz inequality, KL inequality]
+    vi: [bất đẳng thức Łojasiewicz]
+  home: C4/12-nonconvex/02-ncvx-pl
+  prerequisites: [polyak-lojasiewicz-inequality, analytic-function]
+- id: second-order-stationary-point
+  term:
+    en: second-order stationary point
+    vi: điểm dừng bậc hai
+  forms:
+    en: [second-order stationary points]
+    vi: [các điểm dừng bậc hai]
+  home: C4/12-nonconvex/03-ncvx-saddles
+  prerequisites: [approximate-stationary-point, hessian-matrix]
+- id: strict-saddle-point
+  term:
+    en: strict saddle point
+    vi: điểm yên ngựa chặt
+  forms:
+    en: [strict saddle points, strict saddle, strict saddles]
+    vi: [các điểm yên ngựa chặt]
+  home: C4/12-nonconvex/03-ncvx-saddles
+  prerequisites: [saddle-point, hessian-matrix]
+- id: piyavskii-algorithm
+  term:
+    en: Piyavskii's algorithm
+    vi: thuật toán Piyavskii
+  forms:
+    en: [Piyavskii-Shubert algorithm]
+    vi: [thuật toán Piyavskii-Shubert]
+  home: C4/12-nonconvex/05-ncvx-hard
+  prerequisites: [lipschitz-condition]
+- id: branch-and-bound
+  term:
+    en: branch and bound
+    vi: nhánh và cận
+  home: C4/12-nonconvex/05-ncvx-hard
+  prerequisites: [linear-program]
+- id: benign-function
+  term:
+    en: benign function
+    vi: hàm lành tính
+  forms:
+    en: [benign functions]
+    vi: [các hàm lành tính]
+  home: C4/12-nonconvex/06-ncvx-benign
+  prerequisites: [strict-saddle-point, local-minimum]
 # Chapter 2 Linear models in practice
 - id: basis-expansion
   term:
@@ -4282,6 +4449,12 @@
     tr: [alt Gauss]
   home: C5/10-random-projections/02-jll-subgaussian
   prerequisites: [moment-generating-function, random-variable, normal-distribution]
+- id: variance-proxy
+  term:
+    en: variance proxy
+    vi: phương sai đại diện
+  home: C5/10-random-projections/02-jll-subgaussian
+  prerequisites: [sub-gaussian-random-variable, moment-generating-function, variance]
 - id: johnson-lindenstrauss-lemma
   term:
     en: Johnson-Lindenstrauss lemma
@@ -4412,3 +4585,463 @@
     tr: rastgele Fourier öznitelikleri
   home: C5/11-kernel-methods/07-krn-random-features
   prerequisites: [gaussian-kernel, normal-distribution, uniform-distribution, expected-value]
+- id: matrix-completion
+  term:
+    en: matrix completion
+    vi: hoàn thiện ma trận
+  home: C5/12-matrix-completion/01-mcp-opening
+  prerequisites: [rank-of-matrix, missing-data]
+- id: nuclear-norm
+  term:
+    en: nuclear norm
+    vi: chuẩn hạt nhân
+  forms:
+    en: [trace norm, nuclear norms]
+    vi: [chuẩn vết]
+  home: C5/12-matrix-completion/02-mcp-nuclear
+  prerequisites: [schatten-norm, singular-value]
+- id: singular-value-thresholding
+  term:
+    en: singular value thresholding
+    vi: ngưỡng hóa giá trị kỳ dị
+  forms:
+    en: [SVT]
+    vi: [SVT]
+  home: C5/12-matrix-completion/03-mcp-svt
+  prerequisites: [nuclear-norm, proximal-operator, soft-thresholding]
+- id: sampling-operator
+  term:
+    en: sampling operator
+    vi: toán tử lấy mẫu
+  home: C5/12-matrix-completion/04-mcp-problem
+  prerequisites: [orthogonal-projection, matrix-completion]
+- id: incoherence
+  term:
+    en: incoherence
+    vi: tính phi kết hợp
+  forms:
+    en: [incoherent]
+    vi: [phi kết hợp]
+  home: C5/12-matrix-completion/04-mcp-problem
+  prerequisites: [orthogonal-projection, singular-value]
+- id: soft-impute
+  term:
+    en: soft-impute
+    vi: thuật toán soft-impute
+  home: C5/12-matrix-completion/05-mcp-soft-impute
+  prerequisites: [singular-value-thresholding, sampling-operator]
+- id: alternating-least-squares
+  term:
+    en: alternating least squares
+    vi: bình phương tối thiểu luân phiên
+  forms:
+    en: [ALS]
+    vi: [ALS]
+  home: C5/12-matrix-completion/06-mcp-als
+  prerequisites: [ridge-regression, sampling-operator]
+- id: robust-pca
+  term:
+    en: robust principal component analysis
+    vi: phân tích thành phần chính bền vững
+  forms:
+    en: [robust PCA]
+    vi: [PCA bền vững]
+  home: C5/12-matrix-completion/07-mcp-beyond
+  prerequisites: [nuclear-norm, principal-direction, admm]
+- id: effective-degrees-of-freedom
+  term:
+    en: effective degrees of freedom
+    vi: số bậc tự do hiệu dụng
+  home: C5/04-ridge-lasso/02-rgl-ridge
+  prerequisites: [ridge-regression, hat-matrix, trace, singular-value]
+- id: regularization-path
+  term:
+    en: regularization path
+    vi: đường chính quy hóa
+  forms:
+    en: [lasso path]
+    vi: [đường lasso]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [lasso, ridge-regression]
+- id: least-angle-regression
+  term:
+    en: least angle regression
+    vi: hồi quy góc nhỏ nhất
+  forms:
+    en: [LARS]
+    vi: [LARS]
+  home: C5/04-ridge-lasso/05-rgl-path
+  prerequisites: [regularization-path, lasso, subdifferential]
+- id: restricted-eigenvalue-condition
+  term:
+    en: restricted eigenvalue condition
+    vi: điều kiện giá trị riêng hạn chế
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, eigenvalue, positive-definite]
+- id: irrepresentable-condition
+  term:
+    en: irrepresentable condition
+    vi: điều kiện không biểu diễn được
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, least-squares-solution]
+- id: elastic-net
+  term:
+    en: elastic net
+    vi: lưới đàn hồi
+  home: C5/04-ridge-lasso/07-rgl-recovery
+  prerequisites: [lasso, ridge-regression, soft-thresholding]
+# C5 Data Analysis, Chapter 5
+- id: confusion-matrix
+  term:
+    en: confusion matrix
+    vi: ma trận nhầm lẫn
+  forms:
+    en: [confusion matrices]
+  home: C5/05-classification/01-clf-opening
+  prerequisites: [false-positive]
+- id: bayes-classifier
+  term:
+    en: Bayes classifier
+    vi: bộ phân loại Bayes
+  forms:
+    en: [Bayes error]
+    vi: [sai số Bayes]
+  home: C5/05-classification/02-clf-bayes
+  prerequisites: [conditional-probability, bayes-risk, loss-function]
+- id: linear-discriminant-analysis
+  term:
+    en: linear discriminant analysis
+    vi: phân tích biệt thức tuyến tính
+  forms:
+    en: [LDA]
+    vi: [LDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance, mahalanobis-distance]
+- id: quadratic-discriminant-analysis
+  term:
+    en: quadratic discriminant analysis
+    vi: phân tích biệt thức bậc hai
+  forms:
+    en: [QDA]
+    vi: [QDA]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [bayes-classifier, multivariate-normal-distribution, sample-covariance]
+- id: fisher-discriminant
+  term:
+    en: Fisher's linear discriminant
+    vi: biệt thức tuyến tính Fisher
+  forms:
+    en: [Fisher's discriminant, discriminant coordinates]
+  home: C5/05-classification/03-clf-lda
+  prerequisites: [rayleigh-quotient, cholesky-factorization, eigenvalue]
+- id: logistic-regression-model
+  term:
+    en: logistic regression model
+    vi: mô hình hồi quy logistic
+  forms:
+    en: [logistic regression models, logistic model]
+    vi: [mô hình logistic]
+  home: C5/05-classification/04-clf-logistic
+  prerequisites: [logistic-function, maximum-likelihood-estimator, log-likelihood, odds-school]
+- id: softmax-function
+  term:
+    en: softmax function
+    vi: hàm softmax
+  forms:
+    en: [softmax]
+    vi: [softmax]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [log-sum-exp]
+- id: multinomial-logistic-model
+  term:
+    en: multinomial logistic model
+    vi: mô hình logistic đa thức
+  forms:
+    en: [multinomial logistic regression]
+    vi: [hồi quy logistic đa thức]
+  home: C5/05-classification/05-clf-irls
+  prerequisites: [softmax-function, logistic-regression-model]
+- id: k-nearest-neighbour-classifier
+  term:
+    en: k-nearest neighbour classifier
+    vi: bộ phân loại k láng giềng gần nhất
+  forms:
+    en: [k-NN, nearest neighbour rule]
+    vi: [k-NN]
+  home: C5/05-classification/06-clf-knn
+  prerequisites: [euclidean-distance, bayes-classifier]
+- id: roc-curve
+  term:
+    en: ROC curve
+    vi: đường cong ROC
+  forms:
+    en: [ROC curves, AUC, area under the ROC curve]
+    vi: [AUC, diện tích dưới đường cong ROC]
+  home: C5/05-classification/07-clf-roc
+  prerequisites: [test-sensitivity, test-specificity, false-positive]
+- id: training-error
+  term:
+    en: training error
+    vi: sai số huấn luyện
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, estimator]
+- id: test-error
+  term:
+    en: test error
+    vi: sai số kiểm tra
+  forms:
+    en: [generalization error]
+    vi: [sai số tổng quát hóa]
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [mean-squared-error, expectation, training-error]
+- id: overfitting
+  term:
+    en: overfitting
+    vi: quá khớp
+  home: C5/06-model-selection/01-msel-opening
+  prerequisites: [training-error, test-error]
+- id: bias-variance-decomposition
+  term:
+    en: bias-variance decomposition
+    vi: phân tích độ chệch và phương sai
+  home: C5/06-model-selection/02-msel-bias-variance
+  prerequisites: [test-error, variance, expectation, mean-squared-error]
+- id: optimism-of-training-error
+  term:
+    en: optimism of the training error
+    vi: độ lạc quan của sai số huấn luyện
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [training-error, test-error, hat-matrix, trace]
+- id: mallows-cp
+  term:
+    en: Mallows's Cp
+    vi: tiêu chuẩn Cp của Mallows
+  forms:
+    en: [Cp]
+    vi: [Cp]
+  home: C5/06-model-selection/03-msel-optimism
+  prerequisites: [optimism-of-training-error, effective-degrees-of-freedom]
+- id: akaike-information-criterion
+  term:
+    en: Akaike information criterion
+    vi: tiêu chuẩn thông tin Akaike
+  forms:
+    en: [AIC]
+    vi: [AIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, kullback-leibler-divergence]
+- id: bayesian-information-criterion
+  term:
+    en: Bayesian information criterion
+    vi: tiêu chuẩn thông tin Bayes
+  forms:
+    en: [BIC, Schwarz criterion]
+    vi: [BIC]
+  home: C5/06-model-selection/04-msel-criteria
+  prerequisites: [log-likelihood, maximum-likelihood-estimator, akaike-information-criterion]
+- id: k-fold-cross-validation
+  term:
+    en: k-fold cross-validation
+    vi: kiểm định chéo k phần
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, test-error]
+- id: generalized-cross-validation
+  term:
+    en: generalized cross-validation
+    vi: kiểm định chéo tổng quát hóa
+  forms:
+    en: [GCV]
+    vi: [GCV]
+  home: C5/06-model-selection/05-msel-cv
+  prerequisites: [cross-validation, hat-matrix, trace, ridge-regression]
+- id: nested-cross-validation
+  term:
+    en: nested cross-validation
+    vi: kiểm định chéo lồng nhau
+  home: C5/06-model-selection/06-msel-pitfalls
+  prerequisites: [k-fold-cross-validation]
+- id: galilean-group
+  term:
+    en: Galilean group
+    vi: nhóm Galileo
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [affine-map, orthogonal-group, group]
+- id: inertial-frame
+  term:
+    en: inertial frame
+    vi: hệ quy chiếu quán tính
+  forms:
+    en: [inertial frames]
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [galilean-group]
+- id: newtons-equations
+  term:
+    en: Newton's equations
+    vi: phương trình Newton
+  home: C8/01-newton-two-body/01-nwtn-opening
+  prerequisites: [initial-value-problem, inertial-frame]
+- id: linear-momentum
+  term:
+    en: linear momentum
+    vi: động lượng
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [newtons-equations, centre-of-mass]
+- id: kinetic-energy
+  term:
+    en: kinetic energy
+    vi: động năng
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [newtons-equations]
+- id: total-energy
+  term:
+    en: total energy
+    vi: năng lượng toàn phần
+  forms:
+    en: [mechanical energy]
+    vi: [cơ năng]
+  home: C8/01-newton-two-body/02-nwtn-energy
+  prerequisites: [kinetic-energy, conservative-field, first-integral]
+- id: angular-momentum
+  term:
+    en: angular momentum
+    vi: mômen động lượng
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [cross-product, newtons-equations]
+- id: central-force
+  term:
+    en: central force
+    vi: lực xuyên tâm
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [newtons-equations, conservative-field]
+- id: effective-potential
+  term:
+    en: effective potential
+    vi: thế năng hiệu dụng
+  home: C8/01-newton-two-body/04-nwtn-central
+  prerequisites: [central-force, angular-momentum, conservative-system]
+- id: two-body-problem
+  term:
+    en: two-body problem
+    vi: bài toán hai vật
+  home: C8/01-newton-two-body/05-nwtn-two-body
+  prerequisites: [newtons-equations, centre-of-mass]
+- id: reduced-mass
+  term:
+    en: reduced mass
+    vi: khối lượng rút gọn
+  home: C8/01-newton-two-body/05-nwtn-two-body
+  prerequisites: [two-body-problem]
+- id: kepler-problem
+  term:
+    en: Kepler problem
+    vi: bài toán Kepler
+  home: C8/01-newton-two-body/06-nwtn-kepler
+  prerequisites: [central-force, two-body-problem]
+- id: kepler-laws
+  term:
+    en: Kepler's laws
+    vi: các định luật Kepler
+  home: C8/01-newton-two-body/06-nwtn-kepler
+  prerequisites: [kepler-problem, conic-section, eccentricity]
+- id: runge-lenz-vector
+  term:
+    en: Runge-Lenz vector
+    vi: vectơ Runge-Lenz
+  forms:
+    en: [Laplace-Runge-Lenz vector, eccentricity vector]
+    vi: [vectơ Laplace-Runge-Lenz, vectơ tâm sai]
+  home: C8/01-newton-two-body/07-nwtn-runge-lenz
+  prerequisites: [kepler-problem, angular-momentum, first-integral]
+- id: bertrand-theorem
+  term:
+    en: Bertrand's theorem
+    vi: định lý Bertrand
+  home: C8/01-newton-two-body/07-nwtn-runge-lenz
+  prerequisites: [central-force, effective-potential]
+- id: kepler-equation
+  term:
+    en: Kepler's equation
+    vi: phương trình Kepler
+  home: C8/01-newton-two-body/08-nwtn-kepler-equation
+  prerequisites: [kepler-problem, newton-method]
+- id: holonomic-constraint
+  term:
+    en: holonomic constraint
+    vi: ràng buộc holonom
+  forms:
+    en: [holonomic constraints]
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [regular-level-set, regular-value]
+- id: configuration-space
+  term:
+    en: configuration space
+    vi: không gian cấu hình
+  forms:
+    en: [configuration spaces]
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [holonomic-constraint, embedded-submanifold]
+- id: generalized-coordinates
+  term:
+    en: generalized coordinates
+    vi: tọa độ suy rộng
+  home: C8/02-lagrangian-mechanics/01-lagm-opening
+  prerequisites: [configuration-space, smooth-chart]
+- id: virtual-displacement
+  term:
+    en: virtual displacement
+    vi: dịch chuyển ảo
+  forms:
+    en: [virtual displacements]
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [configuration-space, tangent-vector-manifold]
+- id: constraint-force
+  term:
+    en: constraint force
+    vi: lực ràng buộc
+  forms:
+    en: [constraint forces, ideal constraint]
+    vi: [ràng buộc lý tưởng]
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [virtual-displacement, lagrange-multiplier]
+- id: dalembert-principle
+  term:
+    en: d'Alembert's principle
+    vi: nguyên lý d'Alembert
+  home: C8/02-lagrangian-mechanics/02-lagm-dalembert
+  prerequisites: [virtual-displacement, constraint-force]
+- id: lagrange-equations
+  term:
+    en: Lagrange's equations
+    vi: phương trình Lagrange
+  home: C8/02-lagrangian-mechanics/03-lagm-equations
+  prerequisites: [dalembert-principle, generalized-coordinates, conservative-field]
+- id: lagrangian-function
+  term:
+    en: Lagrangian
+    vi: Lagrangian
+  forms:
+    en: [Lagrangian function, Lagrangians]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [tangent-bundle]
+- id: lagrangian-system
+  term:
+    en: Lagrangian system
+    vi: hệ Lagrangian
+  forms:
+    en: [Lagrangian systems]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [lagrangian-function, lagrange-equations]
+- id: natural-mechanical-system
+  term:
+    en: natural mechanical system
+    vi: hệ cơ học tự nhiên
+  forms:
+    en: [natural mechanical systems]
+  home: C8/02-lagrangian-mechanics/04-lagm-tq
+  prerequisites: [lagrangian-system, riemannian-metric]
+- id: coriolis-force
+  term:
+    en: Coriolis force
+    vi: lực Coriolis
+  home: C8/02-lagrangian-mechanics/06-lagm-rotating
+  prerequisites: [lagrange-equations, cross-product]

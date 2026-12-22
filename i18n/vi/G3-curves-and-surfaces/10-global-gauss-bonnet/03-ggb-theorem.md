@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss-Bonnet toàn cục
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/03-ggb-theorem.md
-source_hash: "67732a93"
+source_hash: "9a5d4b02"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm tam giác của một phép tam giác phân quanh một đỉnh trong $\mat
 
 ## Định lý cho một miền
 
-Cho $R$ là một miền chính quy của mặt định hướng $S$, với các đường cong biên định hướng dương $C_1, \dots, C_n$. Ta viết $\int_{C_i} \kappa_g\,ds$ cho tổng các tích phân của độ cong trắc địa trên các cạnh của $C_i$, và $\theta_1, \dots, \theta_m$ cho các góc ngoài tại mọi đỉnh của mọi đường cong $C_i$.
+Trong định lý sau, $\int_{C_i} \kappa_g\,ds$ là tổng các tích phân của độ cong trắc địa trên các cạnh của $C_i$, và $\theta_1, \dots, \theta_m$ là các góc ngoài tại mọi đỉnh của mọi đường cong $C_i$.
 
 ::: theorem thm:ggb-gauss-bonnet-region (Định lý Gauss-Bonnet cho một miền)
 Cho $R$ là một miền chính quy của một mặt định hướng $S$, với các đường cong biên định hướng dương $C_1, \dots, C_n$ và các góc ngoài $\theta_1, \dots, \theta_m$ tại các đỉnh của chúng. Cho $\mathcal{T}$ là một phép tam giác phân của $R$. Khi đó
@@ -30,7 +30,7 @@ Các tích phân của $K$. Hai tam giác gặp nhau nhiều nhất tại một 
 
 Các tích phân của $\kappa_g$. Cho $e$ là một cạnh không nằm trên biên của $R$. Theo điều kiện 3 của @def:ggb-triangulation, nó là cạnh của đúng hai tam giác, và chúng chạy qua nó theo hai hướng ngược nhau (@sec:ggb-triangulations). Nếu $\boldsymbol{\alpha}(s)$ chạy qua $e$ với độ dài cung $s \in [0, \ell]$, thì $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ chạy ngược lại, với $\tilde{\boldsymbol{\alpha}}' = -\boldsymbol{\alpha}'$ và $\tilde{\boldsymbol{\alpha}}'' = \boldsymbol{\alpha}''$. Theo @eq:lgb-algebraic, độ cong trắc địa $\boldsymbol{\alpha}'' \cdot (\mathbf{N} \times \boldsymbol{\alpha}')$ đổi dấu. Vậy hai tích phân dọc theo $e$ triệt tiêu nhau. Một cạnh trên biên của $R$ là cạnh của đúng một tam giác. Tam giác này nằm trong $R$ và ở bên trái biên của nó, nên nó chạy qua cạnh theo hướng của biên định hướng dương của $R$. Các cạnh này tạo nên các đường cong $C_i$, nên tổng của mọi tích phân của $\kappa_g$ là $\sum_i \int_{C_i} \kappa_g\,ds$.
 
-Các góc. Cho $\iota_{jk} = \pi - \theta_{jk}$ là các góc trong của các tam giác, và xếp chúng theo các đỉnh. Gọi một đỉnh nằm bên trong $R$ là một đỉnh trong, và một đỉnh nằm trên một đường cong $C_i$ là một đỉnh biên. Cho $V_i$ và $V_b$ là số lượng của chúng. Tại một đỉnh trong $\mathbf{p}$, các tam giác có đỉnh $\mathbf{p}$ phủ một lân cận của $\mathbf{p}$, và các cạnh của chúng rời $\mathbf{p}$ theo các hướng khác nhau của $T_{\mathbf{p}}S$, nên các góc trong của chúng tại $\mathbf{p}$ cộng lại bằng $2\pi$. Tại một đỉnh biên, các tam giác lấp đầy góc giữa hai cạnh biên ở phía của $R$. Góc này là $\pi - \theta$, trong đó $\theta$ là góc ngoài của đường cong biên tại đó, và $\theta = 0$ nếu điểm đó không là một đỉnh của đường cong biên. Một đỉnh của một đường cong $C_i$ luôn là một đỉnh của $\mathcal{T}$, vì một cạnh của một tam giác thuộc lớp $C^2$ và không thể đi qua một góc nhọn. Vậy
+Các góc. Cho $\iota_{jk} = \pi - \theta_{jk}$ là các góc trong của các tam giác, và xếp chúng theo các đỉnh. Gọi một đỉnh nằm bên trong $R$ là một đỉnh trong, và một đỉnh nằm trên một đường cong $C_i$ là một đỉnh biên. Cho $V_i$ và $V_b$ là số lượng của chúng. Tại một đỉnh trong $\mathbf{p}$, các tam giác có đỉnh $\mathbf{p}$ phủ một lân cận của $\mathbf{p}$, và các cạnh của chúng rời $\mathbf{p}$ theo các hướng khác nhau của $T_{\mathbf{p}}S$. Vậy các góc trong của chúng tại $\mathbf{p}$ cộng lại bằng $2\pi$. Tại một đỉnh biên, các tam giác lấp đầy góc giữa hai cạnh biên ở phía của $R$. Góc này là $\pi - \theta$, trong đó $\theta$ là góc ngoài của đường cong biên tại đó, và $\theta = 0$ nếu điểm đó không là một đỉnh của đường cong biên. Một đỉnh của một đường cong $C_i$ luôn là một đỉnh của $\mathcal{T}$, vì một cạnh của một tam giác thuộc lớp $C^2$ và không thể đi qua một góc nhọn. Vậy
 $$ \sum_{j, k} \iota_{jk} = 2\pi V_i + \pi V_b - \sum_{l=1}^{m} \theta_l , \qquad \sum_{j, k} \theta_{jk} = 3\pi F - 2\pi V_i - \pi V_b + \sum_{l=1}^{m} \theta_l . $$
 Bây giờ đếm các cặp gồm một tam giác và một cạnh của nó. Có $3F$ cặp như vậy, và theo điều kiện 3 cũng có $2E_i + E_b$ cặp, trong đó $E_i$ và $E_b$ là số cạnh trong và số cạnh biên. Trên mỗi đường cong đóng $C_i$, các đỉnh và các cạnh xen kẽ nhau, nên $E_b = V_b$. Do đó
 $$ 3\pi F = 2\pi E_i + \pi E_b = 2\pi E - \pi E_b = 2\pi E - \pi V_b , $$
@@ -42,11 +42,9 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 chính là @eq:ggb-gauss-bonnet-region.
 :::
 
-Vế trái của @eq:ggb-gauss-bonnet-region không nhắc tới $\mathcal{T}$. @sec:ggb-consequences dùng nhận xét này nhiều lần. Nếu $R$ là một miền đơn, vế trái bằng $2\pi$ theo định lý địa phương, nên mọi phép tam giác phân của một miền đơn có $\chi = 1$.
+Vế trái của @eq:ggb-gauss-bonnet-region không nhắc tới $\mathcal{T}$. Nếu $R$ là một miền đơn, vế trái bằng $2\pi$ theo định lý địa phương, nên mọi phép tam giác phân của một miền đơn có $\chi = 1$.
 
 ## Định lý cho một mặt compact
-
-Một mặt compact $S$ là một miền chính quy của chính nó không có đường cong biên nào. Khi đó tổng đầu tiên và tổng cuối cùng trong @eq:ggb-gauss-bonnet-region là rỗng.
 
 ::: theorem thm:ggb-gauss-bonnet (Định lý Gauss-Bonnet toàn cục)
 Cho $S$ là một mặt định hướng compact, và cho $\mathcal{T}$ là một phép tam giác phân của $S$. Khi đó
@@ -57,7 +55,7 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 Đây là @thm:ggb-gauss-bonnet-region cho $R = S$, có $n = 0$ đường cong biên và $m = 0$ đỉnh trên chúng.
 :::
 
-Khẳng định @eq:ggb-gauss-bonnet là **định lý Gauss-Bonnet toàn cục**. Vế trái của nó là độ cong toàn phần của @def:gcv-total-curvature, một số tính từ hình dạng của $S$. Vế phải của nó là $2\pi$ nhân một số nguyên mà ta tìm được bằng cách đếm. Nếu ta uốn cong $S$, độ cong dịch chuyển từ chỗ này sang chỗ khác, nhưng tổng của nó vẫn giữ nguyên.
+Khẳng định @eq:ggb-gauss-bonnet là **định lý Gauss-Bonnet toàn cục**. Vế trái của nó là độ cong toàn phần của @def:gcv-total-curvature, một số tính từ hình dạng của $S$. Vế phải của nó là $2\pi$ nhân một số nguyên mà ta tìm được bằng cách đếm.
 
 ::: example ex:ggb-ellipsoid (Ellipsoid)
 Cho $S$ là ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. Phép chiếu xuyên tâm $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ ánh xạ $S$ lên mặt cầu đơn vị, và ánh xạ ngược của nó biến bốn tam giác của tứ diện trên $S^2$ thành bốn tam giác trên $S$ tạo thành một phép tam giác phân với $\chi = 2$. Vậy $\iint_S K\,dA = 4\pi$ với mọi $a, b, c > 0$. Một ellipsoid dài và mảnh có $K$ lớn gần hai đầu và $K$ nhỏ dọc phần giữa, và hai phần luôn cộng lại bằng $4\pi$.

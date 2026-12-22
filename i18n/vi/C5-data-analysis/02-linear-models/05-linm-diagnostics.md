@@ -1,7 +1,7 @@
 ---
 title: "Chẩn đoán trên dữ liệu thực"
 source: content/C5-data-analysis/02-linear-models/05-linm-diagnostics.md
-source_hash: "02bfd4b4"
+source_hash: "72044965"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Khớp mức tiết kiệm nhiên liệu bằng đường thẳng theo mã lực
 Các phần dư của đường thẳng của mức tiết kiệm nhiên liệu theo mã lực, vẽ theo các giá trị khớp, chạy từ 3.6 đến 32.7 dặm trên một galông. Các điểm phần lớn nằm trên 0 ở cả hai đầu và dưới 0 ở giữa. Đường cong màu nhấn là mô hình khớp bậc hai trừ đi đường thẳng. Nó giảm từ 11.1 ở đầu trái xuống $-2.35$ gần giá trị khớp 20.2 và tăng lên 5.4 ở đầu phải.
 :::
 
-Hình mẫu là một chữ U. Phần dư trung bình là $+2.82$ cho 85 xe dưới 75 mã lực, $-1.33$ cho 240 xe từ 75 đến 149, và $+1.17$ cho 67 xe từ 150 trở lên. Đây là chỗ uốn của @sec:linm-basis, ở đây dễ thấy hơn vì xu hướng đã bị loại bỏ.
+Hình mẫu là một chữ U. Phần dư trung bình là $+2.82$ cho 85 xe dưới 75 mã lực, $-1.33$ cho 240 xe từ 75 đến 149, và $+1.17$ cho 67 xe từ 150 trở lên.
 
 Có hai cách sửa. Một khai triển cơ sở thêm độ cong: mô hình bậc hai cho $R^2 = 0.688$ và spline của @fig:linm-spline-fit cho 0.702, so với 0.606 của đường thẳng. Một phép biến đổi biến dự báo cũng có ích: đường thẳng $\hat y = 108.70 - 18.582 \log \text{hp}$ có $R^2 = 0.668$, và mỗi lần mã lực tăng gấp đôi làm mất 12.9 dặm trên một galông.
 
 ## Một độ phân tán tăng dần
 
-@fig:linm-residuals cho thấy một hình mẫu thứ hai. Các phần dư phân tán nhiều hơn ở bên phải, nơi mức tiết kiệm nhiên liệu khớp được cao. Với đường thẳng theo khối lượng, sắp xếp các xe theo giá trị khớp và chia chúng thành ba phần gồm 131, 130 và 131 xe. Độ lệch chuẩn mẫu của các phần dư là 2.67, 4.34 và 5.35 từ phần ba thấp nhất đến cao nhất, và phép kiểm thử `TestThirds` kiểm tra chúng.
+@fig:linm-residuals cho thấy một hình mẫu thứ hai. Các phần dư phân tán nhiều hơn ở bên phải, nơi mức tiết kiệm nhiên liệu khớp được cao. Với đường thẳng theo khối lượng, sắp xếp các xe theo giá trị khớp và chia chúng thành ba phần gồm 131, 130 và 131 xe. Độ lệch chuẩn mẫu của các phần dư là 2.67, 4.34 và 5.35 từ phần ba thấp nhất đến cao nhất.
 
 Một độ phân tán tăng theo kỳ vọng vi phạm giả thiết phương sai bằng nhau. Ước lượng vẫn không chệch, nhưng các sai số chuẩn của nó lấy từ P2 là sai. [[weighted-least-squares|Bình phương tối thiểu có trọng số]] với các phương sai đã biết là một cách chữa (@def:nlm-gls). Một phép đổi thang của biến đáp ứng là một cách khác.
 
@@ -44,7 +44,7 @@ Các giá trị $R^2$ này đo những biến đáp ứng khác nhau. Khi đổi
 | $\log y$ | 0.141 | 0.178 | 0.172 | 1.3 |
 | $100/y$ | 0.591 | 0.777 | 0.916 | 1.5 |
 
-Mức tiêu thụ nhiên liệu đảo ngược hình mẫu: bây giờ các xe nặng phân tán nhiều nhất. Lôgarit cho độ phân tán đều nhất. Đường thẳng của nó là $\log y = 4.142 - 0.3505\, x$, với $x$ tính bằng 1000 pound, nên mỗi 1000 pound thêm vào làm mức tiết kiệm nhiên liệu giảm khoảng 29.6 phần trăm. Mức tiêu thụ nhiên liệu có đường thẳng $100/y = -0.380 + 1.734\, x$, với hệ số chặn gần 0, như vật lý gợi ý. Ta giữ chính $y$, vì các mô hình khớp vững và khớp phân vị xử lý một độ phân tán thay đổi theo cách riêng của chúng.
+Mức tiêu thụ nhiên liệu đảo ngược hình mẫu: bây giờ các xe nặng phân tán nhiều nhất. Lôgarit cho độ phân tán đều nhất. Đường thẳng của nó là $\log y = 4.142 - 0.3505\, x$, với $x$ tính bằng 1000 pound, nên mỗi 1000 pound thêm vào làm mức tiết kiệm nhiên liệu giảm khoảng 29.6 phần trăm. Mức tiêu thụ nhiên liệu có đường thẳng $100/y = -0.380 + 1.734\, x$, với hệ số chặn gần 0, như vật lý gợi ý. Ta giữ chính $y$, vì các mô hình khớp Huber và khớp phân vị xử lý một độ phân tán thay đổi theo cách riêng của chúng.
 
 ## Giá trị mũ và khoảng cách Cook
 

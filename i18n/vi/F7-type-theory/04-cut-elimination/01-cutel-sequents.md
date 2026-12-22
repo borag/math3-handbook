@@ -1,12 +1,12 @@
 ---
 title: Dãy suy diễn
 source: content/F7-type-theory/04-cut-elimination/01-cutel-sequents.md
-source_hash: "0097270c"
+source_hash: "82d0d3cc"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong suy diễn tự nhiên, một quy tắc tác động ở đáy của một phép suy dẫn, và một quy tắc loại bỏ tách một công thức ra từ phía trên: quy tắc ${\wedge}\mathrm{E}$ suy dẫn $A$ từ một phép suy dẫn của $A \wedge B$, mà phép suy dẫn này có thể lớn. Gentzen muốn một phép tính trong đó mọi quy tắc đều xây dựng một công thức và không quy tắc nào tách một công thức ra. Ông giữ nguyên các quy tắc đưa vào và biến các quy tắc loại bỏ thành các quy tắc đưa một phép nối vào một giả thiết. Để làm điều đó, một dòng của phép suy dẫn phải liệt kê các giả thiết của nó, và một dòng như vậy là một dãy suy diễn.
+Trong suy diễn tự nhiên, một quy tắc loại bỏ tách một công thức ra từ phía trên: quy tắc ${\wedge}\mathrm{E}$ suy dẫn $A$ từ một phép suy dẫn của $A \wedge B$, mà phép suy dẫn này có thể lớn. Gentzen muốn một phép tính trong đó mọi quy tắc đều xây dựng một công thức. Ông giữ các quy tắc đưa vào và biến các quy tắc loại bỏ thành các quy tắc đưa một phép nối vào một giả thiết. Vì vậy một dòng của phép suy dẫn phải liệt kê các giả thiết của nó, và một dòng như vậy là một dãy suy diễn.
 
 ## Dãy suy diễn và các quy tắc của LJ
 
@@ -24,12 +24,12 @@ $$ \dfrac{}{\Gamma, p \Rightarrow p}\ \mathrm{Ax} \qquad \dfrac{}{\Gamma, \bot \
 $$ \dfrac{\Gamma \Rightarrow A \quad \Gamma \Rightarrow B}{\Gamma \Rightarrow A \wedge B}\ \mathrm{R}{\wedge} \qquad \dfrac{\Gamma, A, B \Rightarrow C}{\Gamma, A \wedge B \Rightarrow C}\ \mathrm{L}{\wedge} $$
 $$ \dfrac{\Gamma \Rightarrow A}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_1 \qquad \dfrac{\Gamma \Rightarrow B}{\Gamma \Rightarrow A \vee B}\ \mathrm{R}{\vee}_2 \qquad \dfrac{\Gamma, A \Rightarrow C \quad \Gamma, B \Rightarrow C}{\Gamma, A \vee B \Rightarrow C}\ \mathrm{L}{\vee} $$
 $$ \dfrac{\Gamma, A \Rightarrow B}{\Gamma \Rightarrow A \to B}\ \mathrm{R}{\to} \qquad \dfrac{\Gamma, A \to B \Rightarrow A \quad \Gamma, B \Rightarrow C}{\Gamma, A \to B \Rightarrow C}\ \mathrm{L}{\to} $$
-Các dãy suy diễn phía trên vạch là các *tiền đề* và dãy suy diễn phía dưới là *kết luận*. Trong một quy tắc trái, công thức $A \wedge B$, $A \vee B$ hoặc $A \to B$ của kết luận là *công thức chính*, và quy tắc *tác động lên* nó; trong một quy tắc phải, vế phải của kết luận là công thức chính. Đa tập $\Gamma$ là *ngữ cảnh*. Một *phép suy dẫn* là một cây hữu hạn các dãy suy diễn, trong đó mỗi dãy suy diễn cùng với các dãy suy diễn ngay phía trên nó là một trường hợp của một quy tắc; nó là một phép suy dẫn của dãy suy diễn ở gốc, gọi là *dãy suy diễn cuối*. Một dãy suy diễn là *suy dẫn được trong LJ* nếu nó có một phép suy dẫn.
+Các dãy suy diễn phía trên vạch là các *tiền đề* và dãy suy diễn phía dưới là *kết luận*. Trong một quy tắc trái, công thức $A \wedge B$, $A \vee B$ hoặc $A \to B$ của kết luận là *công thức chính*, và quy tắc *tác động lên* nó; trong một quy tắc phải, vế phải của kết luận là công thức chính. Đa tập $\Gamma$ là *ngữ cảnh*. Một *phép suy dẫn* là một cây hữu hạn các dãy suy diễn, trong đó mỗi dãy suy diễn cùng với các dãy suy diễn ngay phía trên nó là một trường hợp của một quy tắc. Nó là một phép suy dẫn của dãy suy diễn ở gốc, gọi là *dãy suy diễn cuối*. Một dãy suy diễn là *suy dẫn được trong LJ* nếu nó có một phép suy dẫn.
 :::
 
-Các quy tắc phải là các quy tắc đưa vào của suy diễn tự nhiên, với các giả thiết được viết ở bên trái. Các quy tắc trái làm công việc của các quy tắc loại bỏ: $\mathrm{L}{\wedge}$ nói rằng điều gì suy ra từ $A$ và $B$ thì suy ra từ $A \wedge B$, và $\mathrm{L}{\to}$ nói rằng nếu $\Gamma$ cho ta $A$ thì có thể thay $A \to B$ bằng $B$. Tiền đề trái của $\mathrm{L}{\to}$ giữ lại $A \to B$, và không tiền đề nào khác giữ lại công thức chính của nó; @sec:cutel-g4ip cho thấy vì sao điều này quan trọng đối với việc tìm kiếm.
+Các quy tắc phải là các quy tắc đưa vào của suy diễn tự nhiên, với các giả thiết được viết ở bên trái. Các quy tắc trái làm công việc của các quy tắc loại bỏ. Quy tắc $\mathrm{L}{\wedge}$ nói rằng điều gì suy ra từ $A$ và $B$ thì suy ra từ $A \wedge B$, và $\mathrm{L}{\to}$ nói rằng nếu $\Gamma$ cho ta $A$ thì có thể thay $A \to B$ bằng $B$. Tiền đề trái của $\mathrm{L}{\to}$ giữ lại $A \to B$, và không tiền đề nào khác giữ lại công thức chính của nó; @sec:cutel-g4ip cho thấy vì sao điều này quan trọng đối với việc tìm kiếm.
 
-LJ nguyên bản của Gentzen có nhiều quy tắc hơn: các quy tắc thêm một công thức vào vế trái, bỏ đi một bản sao thứ hai của nó, hoặc đổi thứ tự các công thức [@gentzen1935]. Phép tính ở trên không có quy tắc nào như vậy. Thứ tự không còn nữa vì $\Gamma$ là một đa tập, và @sec:cutel-structural chỉ ra rằng hai việc còn lại có thể làm mà không cần quy tắc. Phép tính ở dạng này bắt nguồn từ phép tính G3 của Kleene [@kleene1952], và trong [@troelstra2000] nó được gọi là G3ip. Ta giữ tên LJ cho nó.
+LJ nguyên bản của Gentzen còn có các quy tắc thêm một công thức vào vế trái, bỏ đi một bản sao thứ hai của nó, hoặc đổi thứ tự các công thức [@gentzen1935]. Ở đây thứ tự không còn nữa vì $\Gamma$ là một đa tập, và @sec:cutel-structural chỉ ra rằng hai việc còn lại có thể làm mà không cần quy tắc. Phép tính ở dạng này bắt nguồn từ phép tính G3 của Kleene [@kleene1952], và trong [@troelstra2000] nó được gọi là G3ip. Ta giữ tên LJ cho nó.
 
 Đây là một phép suy dẫn của $p \wedge q \Rightarrow q \wedge p$:
 $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q \Rightarrow p}\ \mathrm{Ax}}{p, q \Rightarrow q \wedge p}\ \mathrm{R}{\wedge}}{p \wedge q \Rightarrow q \wedge p}\ \mathrm{L}{\wedge} $$
@@ -41,7 +41,7 @@ $$ \dfrac{\dfrac{\dfrac{}{p, q \Rightarrow q}\ \mathrm{Ax} \qquad \dfrac{}{p, q 
 
 Phép suy dẫn ở trên có chiều cao $3$ và kích thước $4$. Các chứng minh của chương này đi theo quy nạp trên chiều cao. Vì một tiền đề của một quy tắc có một phép suy dẫn với chiều cao nhỏ hơn kết luận của nó, đây là phép quy nạp trên phép suy dẫn của F2 (@lem:pnd-induction-derivations) dưới một dạng khác.
 
-Tiên đề cần một nguyên tử. Một dãy suy diễn $\Gamma, A \Rightarrow A$ với $A$ phức hợp vẫn suy dẫn được, và phép suy dẫn tách $A$ ra ở cả hai vế.
+Tiên đề cần một nguyên tử, nhưng $\Gamma, A \Rightarrow A$ với $A$ phức hợp vẫn suy dẫn được: phép suy dẫn tách $A$ ra ở cả hai vế.
 
 ::: lemma lem:cutel-identity (Đồng nhất)
 Với mọi đa tập $\Gamma$ và mọi công thức $A$, dãy suy diễn $\Gamma, A \Rightarrow A$ suy dẫn được trong LJ.
@@ -55,7 +55,7 @@ Hàm `Id` của gói xây dựng phép suy dẫn này.
 
 ## Một bộ kiểm tra phép suy dẫn
 
-Gói `examples/F7/seq` dùng các công thức của `examples/F7/cuho`. Một `Sequent` có một slice `Gamma` mà nó xem như một đa tập và một công thức `C`, và một `Deriv` có dãy suy diễn cuối của nó, tên quy tắc cuối cùng, công thức chính (công thức cắt đối với phép cắt của @sec:cutel-structural) và các phép suy dẫn của các tiền đề.
+Gói `examples/F7/seq` dùng các công thức của `examples/F7/cuho`. Một `Sequent` có một slice `Gamma` mà nó xem như một đa tập và một công thức `C`. Một `Deriv` có dãy suy diễn cuối của nó, tên quy tắc cuối cùng, công thức chính (công thức cắt đối với phép cắt của @sec:cutel-structural) và các phép suy dẫn của các tiền đề.
 
 ::: algorithm alg:cutel-lj (Kiểm tra một phép suy dẫn trong LJ)
 Đầu vào: một phép suy dẫn $d$. Đầu ra: không có gì nếu mọi bước của $d$ là một trường hợp của một quy tắc của LJ, và nếu không thì một bước không phải như vậy, cùng với lý do. Các tiền đề của một quy tắc được kiểm tra trước quy tắc, nên bước được báo cáo có các bước đúng phía trên nó.
@@ -100,7 +100,7 @@ L∧   p ∧ q ⇒ q ∧ p
 Ax at q ⇒ p: the right side is not an atom of the left side
 ```
 
-Lần kiểm tra thứ nhất không trả về lỗi, và Go in điều này thành `<nil>`. Lần thứ hai thất bại ở trên cùng, vì bộ kiểm tra kiểm tra các tiền đề trước. @sec:cutel-g4ip đưa ra bộ chứng minh tìm các phép suy dẫn, và lệnh `seq -prove` của nó in chúng theo cùng định dạng.
+Lần kiểm tra thứ nhất không trả về lỗi, và Go in điều này thành `<nil>`. Lần thứ hai thất bại ở trên cùng, vì bộ kiểm tra kiểm tra các tiền đề trước.
 
 ::: check chk:cutel-sequents
 1. Cho một phép suy dẫn của $\Rightarrow p \to (q \to p)$ trong LJ.

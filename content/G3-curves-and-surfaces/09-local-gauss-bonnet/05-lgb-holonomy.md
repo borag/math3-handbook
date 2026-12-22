@@ -14,10 +14,13 @@ Chapter 8 defines the parallel transport along a curve: for each tangent vector 
 
 A parallel field keeps its length, since $(\mathbf{w} \cdot \mathbf{w})' = 2\,\mathbf{w}' \cdot \mathbf{w} = 2\,\frac{D\mathbf{w}}{dt} \cdot \mathbf{w} = 0$, because $\mathbf{w}' - D\mathbf{w}/dt$ is normal to the surface. It also keeps angles: if $\mathbf{v}$ and $\mathbf{w}$ are unit parallel fields along a side and $\varphi$ is an angle from $\mathbf{v}$ to $\mathbf{w}$, then $\varphi' = 0$ by @thm:lgb-angle-derivative. Along a curvilinear polygon $\varphi$ is continuous, by @thm:gpc-lifting, and constant on each side, so it is constant.
 
-Now let $\boldsymbol{\alpha} \colon [0, \ell] \to S$ be a closed curvilinear polygon on an oriented surface, with $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. Let $\mathbf{v}$ be the parallel field along it with a unit vector $\mathbf{v}(0)$, and let $\Delta$ be an angle from $\mathbf{v}(0)$ to $\mathbf{v}(\ell)$ in the tangent plane $T_{\mathbf{p}}S$, so that $\mathbf{v}(\ell)$ is $\mathbf{v}(0)$ turned by $\Delta$. For a second unit parallel field $\mathbf{w}$, the angle from $\mathbf{v}$ to $\mathbf{w}$ is the same at $0$ and at $\ell$. So $\mathbf{w}(\ell)$ is $\mathbf{w}(0)$ turned by the same $\Delta$. Since parallel transport keeps lengths, this holds for every tangent vector at $\mathbf{p}$, whatever its length.
+Now let $\boldsymbol{\alpha} \colon [0, \ell] \to S$ be a closed curvilinear polygon on an oriented surface, with $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. Let $\mathbf{v}$ be the parallel field along it with a unit vector $\mathbf{v}(0)$. Let $\Delta$ be an angle from $\mathbf{v}(0)$ to $\mathbf{v}(\ell)$ in the tangent plane $T_{\mathbf{p}}S$, so that $\mathbf{v}(\ell)$ is $\mathbf{v}(0)$ turned by $\Delta$. For a second unit parallel field $\mathbf{w}$, the angle from $\mathbf{v}$ to $\mathbf{w}$ is the same at $0$ and at $\ell$. So $\mathbf{w}(\ell)$ is $\mathbf{w}(0)$ turned by the same $\Delta$. Since parallel transport keeps lengths, this holds for every tangent vector at $\mathbf{p}$, whatever its length.
 
 ::: definition def:lgb-holonomy (Holonomy angle)
-Let $\boldsymbol{\alpha}$ be a closed curvilinear polygon on an oriented surface, with $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. The **holonomy angle** of $\boldsymbol{\alpha}$ is the number $\Delta$, defined up to a multiple of $2\pi$, such that parallel transport along $\boldsymbol{\alpha}$ maps each tangent vector at $\mathbf{p}$ to the same vector turned by $\Delta$ in $T_{\mathbf{p}}S$.
+Let $\boldsymbol{\alpha}$ be a closed curvilinear polygon on an oriented surface, with $\boldsymbol{\alpha}(0) = \boldsymbol{\alpha}(\ell) = \mathbf{p}$. The **holonomy angle** of $\boldsymbol{\alpha}$ is the number $\Delta$ such that parallel transport along $\boldsymbol{\alpha}$ maps each tangent vector at $\mathbf{p}$ to the same vector turned by $\Delta$ in $T_{\mathbf{p}}S$. It is defined up to a multiple of $2\pi$.
+:::
+
+::: lean def:lgb-holonomy
 :::
 
 In the plane a parallel field is constant, so every closed curve has the holonomy angle $0$. On a surface the holonomy angle measures how far the surface is from a plane inside the curve.
@@ -69,6 +72,9 @@ Input: a chart $\mathbf{x}$, a closed curve given as pieces $t \mapsto (u(t), v(
 1. Start with $\mathbf{w} = \mathbf{x}_u/\lVert \mathbf{x}_u \rVert$ at the first point.
 2. On each piece, take $n$ steps of the classical Runge-Kutta method for @eq:lgb-transport-ode, with $\mathbf{N}'$ from central differences. After each step, take away the normal part of $\mathbf{w}$ at the new point and restore its length.
 3. Return the angle from the first vector $\mathbf{w}_0$ to the last vector $\mathbf{w}_1$, as $\operatorname{atan2}(\mathbf{N} \cdot (\mathbf{w}_0 \times \mathbf{w}_1), \ \mathbf{w}_0 \cdot \mathbf{w}_1)$.
+:::
+
+::: lean alg:lgb-holonomy
 :::
 
 ```go file=examples/G3/holonomy/holonomy.go region=transport

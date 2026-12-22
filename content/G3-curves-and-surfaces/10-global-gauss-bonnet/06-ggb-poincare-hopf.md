@@ -2,7 +2,7 @@
 title: Vector fields and the Poincaré-Hopf theorem
 ---
 
-At each moment the wind on the Earth has a direction and a speed at each place. Is there always a place with no wind? The answer is yes, and the reason is the number $\chi(S^2) = 2$. On a torus-shaped planet the wind could blow everywhere at once. This section explains why. The tool is the index of a zero of a vector field, a whole number that counts how the field turns around the zero, and the theorem says that these numbers add up to $\chi(S)$.
+At each moment the wind on the Earth has a direction and a speed at each place. Is there always a place with no wind? The answer is yes, and the reason is the number $\chi(S^2) = 2$. On a torus-shaped planet the wind could blow everywhere at once. The tool is the index of a zero of a vector field, a whole number that counts how the field turns around the zero, and the theorem says that these numbers add up to $\chi(S)$.
 
 ## Zeros in the plane
 
@@ -28,11 +28,11 @@ $$ \mathbf{c}(u, v) = \big( \mathbf{w} \cdot \mathbf{e}_1, \ \mathbf{w} \cdot \m
 from $U$ to $\mathbb{R}^2$, which is $\mathbf{0}$ exactly at the zeros of $\mathbf{w}$.
 
 ::: definition def:ggb-index (Index of a zero)
-Let $\mathbf{p}$ be an isolated zero of a vector field $\mathbf{w}$ on an oriented surface, let $\mathbf{x} \colon U \to S$ be a positive chart with $\mathbf{x}(\mathbf{q}) = \mathbf{p}$, and let $r > 0$ be so small that the closed disc of radius $r$ around $\mathbf{q}$ lies in $U$ and contains no other zero. Let $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ for $0 \le t \le 2\pi$. The **index** of $\mathbf{w}$ at $\mathbf{p}$ is the winding number
+Let $\mathbf{p}$ be an isolated zero of a vector field $\mathbf{w}$ on an oriented surface, and let $\mathbf{x} \colon U \to S$ be a positive chart with $\mathbf{x}(\mathbf{q}) = \mathbf{p}$. Let $r > 0$ be so small that the closed disc of radius $r$ around $\mathbf{q}$ lies in $U$ and contains no other zero. Let $\boldsymbol{\beta}_r(t) = \mathbf{q} + r(\cos t, \sin t)$ for $0 \le t \le 2\pi$. The **index** of $\mathbf{w}$ at $\mathbf{p}$ is the winding number
 $$ I_{\mathbf{p}}(\mathbf{w}) = w(\mathbf{c} \circ \boldsymbol{\beta}_r, \mathbf{0}) . $$ {#eq:ggb-index}
 :::
 
-It is an integer by @thm:winding-integer. It counts the turns of $\mathbf{w}$ against the frame as we go once around $\mathbf{p}$ counterclockwise. At a point $\mathbf{p}$ with $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$ the same number is $0$, since for small $r$ the curve $\mathbf{c} \circ \boldsymbol{\beta}_r$ stays near $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$, in an open half plane without $\mathbf{0}$ (@prop:li-winding-rules). The definition uses a chart, a frame and a radius. The next results show that the index does not depend on them.
+It is an integer by @thm:winding-integer. It counts the turns of $\mathbf{w}$ against the frame as we go once around $\mathbf{p}$ counterclockwise. At a point $\mathbf{p}$ with $\mathbf{w}(\mathbf{p}) \ne \mathbf{0}$ the same number is $0$, since for small $r$ the curve $\mathbf{c} \circ \boldsymbol{\beta}_r$ stays near $\mathbf{c}(\mathbf{q}) \ne \mathbf{0}$, in an open half plane without $\mathbf{0}$ (@prop:li-winding-rules).
 
 Write $\mathbf{c} = (c_1, c_2)$. Where $\mathbf{c} \ne \mathbf{0}$, put
 $$ P = \frac{c_1 \, \partial_u c_2 - c_2 \, \partial_u c_1}{c_1^2 + c_2^2} , \qquad Q = \frac{c_1 \, \partial_v c_2 - c_2 \, \partial_v c_1}{c_1^2 + c_2^2} . $$
@@ -83,7 +83,7 @@ $$ 2\pi \sum_{\mathbf{p}_j \in T_i} I_{\mathbf{p}_j}(\mathbf{w}) = \oint_{\parti
 for each $i$, with $\mathbf{u} = \mathbf{w}/\lVert \mathbf{w} \rVert$. Add these $F$ equations. Each zero lies in exactly one triangle, so the left sides add up to $2\pi$ times the sum of all indices. Each edge lies in two triangles, which run through it in opposite directions. If $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ and $\tilde{\mathbf{u}}(s) = \mathbf{u}(\ell - s)$, then $\tilde{\mathbf{u}}' = -\mathbf{u}'$ and @eq:lgb-algebraic gives $[D\tilde{\mathbf{u}}/ds] = -[D\mathbf{u}/ds]$. So the line integrals cancel in pairs. The integrals of $K$ add up to $\iint_S K\,dA$, which is $2\pi\chi(S)$ by @thm:ggb-gauss-bonnet.
 :::
 
-The proof shows how the two sides of the Gauss-Bonnet theorem meet. A vector field with no zeros on a triangle turns against the frame as the curvature inside dictates. The zeros are the places where the field is forced to make up the difference. For the plane the frame is constant, $K = 0$, and item 1 of @lem:ggb-index-region is the familiar rule that the winding number along a large curve is the sum of the indices inside.
+For the plane the frame is constant, $K = 0$, and item 1 of @lem:ggb-index-region is the familiar rule that the winding number along a large curve is the sum of the indices inside.
 
 The next theorem is called the **hairy ball theorem**: you cannot comb the hair on a ball flat without a crown, a point where the hair stands up.
 
@@ -95,7 +95,7 @@ Let $S$ be a compact oriented surface with $\chi(S) \ne 0$, for example a surfac
 If $\mathbf{w}$ had no zero, its zeros would be isolated, since there are none, and @eq:ggb-poincare-hopf would read $0 = \chi(S)$.
 :::
 
-So there is always a place on the Earth with no wind, and a ball covered with hair that is combed flat has a whorl somewhere. On a compact surface of genus $g \ge 2$ we have $\chi(S) < 0$. Every field on it has zeros too, and if they are isolated, at least one of them has a negative index.
+On a compact surface of genus $g \ge 2$ we have $\chi(S) < 0$. Every field on it has zeros too, and if they are isolated, at least one of them has a negative index.
 
 ## Examples
 

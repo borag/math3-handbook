@@ -8,9 +8,7 @@ In 1889 Joseph Bertrand asked a simple question [@bertrand1889]. Draw a chord of
 Three ways to draw a random chord of the unit circle, with 40 chords each. A chord is drawn dark when it is longer than the side $\sqrt3$ of the inscribed triangle. (a) Two endpoints, each uniform on the circle: the long chords have the fraction $\frac13$. (b) A uniform direction and a distance from the centre that is uniform on $[0, 1]$: the fraction is $\frac12$. (c) A midpoint that is uniform in the disc: the fraction is $\frac14$.
 :::
 
-There is no error in the proofs. The words "at random" do not describe one experiment. Each method of the figure takes two random numbers: two angles, or an angle and a distance, or the two coordinates of a point. The answer depends on how the two numbers are distributed together, and the three methods use three different joint laws. To speak about a random chord, we must say which joint law we mean.
-
-This chapter studies several random variables together. A pair $(X, Y)$ has a joint distribution, given by a joint pmf or a joint density, and from it we get back the laws of $X$ and $Y$, the marginals. For independent variables, the law of $X + Y$ is a convolution and the variances add. The covariance and the correlation measure how two variables move together. At the end we change variables in the plane, which settles Bertrand's answers, and we meet the bivariate normal law.
+The words "at random" do not describe one experiment. Each method of the figure takes two random numbers: two angles, or an angle and a distance, or the two coordinates of a point. The answer depends on how the two numbers are distributed together, and the three methods use three different joint laws. To speak about a random chord, we must say which joint law we mean.
 
 ## Goals
 
@@ -24,4 +22,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need the continuity of probability (@thm:continuity-of-probability), mutually independent events (@def:mutually-independent), random variables with their distribution functions, pmfs and densities (@def:random-variable, @def:distribution-function, @def:pmf, @def:density), and the expectation with its rules (@def:expectation-general, @thm:linearity-expectation, @thm:lotus, @def:variance). Chapters 5 and 6 give the named laws. Double integrals over simple regions come from N2, Chapter 10, and we say each time what we use.
+You need the continuity of probability (@thm:continuity-of-probability), mutually independent events (@def:mutually-independent), random variables with their distribution functions, pmfs and densities (@def:random-variable, @def:distribution-function, @def:pmf, @def:density), and the expectation with its rules (@def:expectation-general, @thm:linearity-expectation, @thm:lotus, @def:variance). Chapters 5 and 6 give the named laws. Two sections use results of N2, which is not a prerequisite of this book. @sec:jd-joint-densities introduces double integrals over simple regions, from N2, Chapter 10, and recalls all that the later sections need. @sec:jd-change-of-variables takes the change of variables formula from N2, Chapter 11.

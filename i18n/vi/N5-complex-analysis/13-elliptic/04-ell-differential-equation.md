@@ -1,12 +1,12 @@
 ---
 title: Phương trình vi phân
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "0a17e88a"
+source_hash: "f44c7614"
 translator: agent
 reviewed_by: ""
 ---
 
-Các hàm $\wp$ và $\wp'$ không độc lập với nhau. Bình phương của $\wp'$ là một đa thức bậc ba theo $\wp$, và mọi hàm eliptic là một biểu thức hữu tỉ theo hai hàm này. Mục này chứng minh cả hai sự kiện. Chúng biến giải tích của các hàm eliptic thành đại số của một phương trình bậc ba duy nhất.
+Các hàm $\wp$ và $\wp'$ không độc lập với nhau. Bình phương của $\wp'$ là một đa thức bậc ba theo $\wp$, và mọi hàm eliptic là một biểu thức hữu tỉ theo hai hàm này. Chúng biến giải tích của các hàm eliptic thành đại số của một phương trình bậc ba duy nhất.
 
 ## Phương trình
 
@@ -25,6 +25,9 @@ $$ \wp'(z)^2 = 4 z^{-6} - 24 G_4 z^{-2} - 80 G_6 + O(z^2) , \qquad \wp(z)^3 = z^
 Vậy
 $$ \wp'(z)^2 - 4 \wp(z)^3 = -60 G_4 z^{-2} - 140 G_6 + O(z^2) = -g_2 \wp(z) - g_3 + O(z^2) , $$
 vì $g_2 \wp(z) = 60 G_4 z^{-2} + O(z^2)$. Hàm $F = \wp'^2 - 4\wp^3 + g_2 \wp + g_3$ là hàm eliptic, và các cực điểm có thể có của nó chỉ là các điểm dàn. Tại $0$ nó là $O(z^2)$, nên kỳ dị khử được và $F(0) = 0$. Theo tính tuần hoàn, điều tương tự đúng tại mọi điểm dàn. Theo @thm:ell-liouville-constant, $F$ là hằng, và hằng số đó là $F(0) = 0$.
+:::
+
+::: lean thm:ell-differential-equation
 :::
 
 Cùng phương pháp này cho thêm nhiều hệ thức. Lấy đạo hàm @eq:ell-differential-equation và chia cho $2\wp'$, không phải hàm không:
@@ -49,6 +52,9 @@ Hàm $\wp - e_1$ triệt tiêu tại $\frac{\omega_1}{2}$, và đạo hàm $\wp'
 Theo @eq:ell-differential-equation, mỗi $e_j$ là một nghiệm của $4x^3 - g_2 x - g_3$, vì $\wp'$ triệt tiêu tại các nửa chu kỳ. Một đa thức bậc ba có ba nghiệm phân biệt $e_1, e_2, e_3$ và hệ số cao nhất $4$ chính là @eq:ell-roots. Hệ số của $x^2$ bằng $0$, nên $e_1 + e_2 + e_3 = 0$. Sai khác một thừa số dương, biệt thức của đa thức bậc ba là $\Delta$, và nó khác $0$ vì các nghiệm phân biệt.
 :::
 
+::: lean prop:ell-distinct-roots
+:::
+
 Với một dàn có $\bar\Lambda = \Lambda$, chẳng hạn một dàn chữ nhật $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ với $\omega_1 > 0$ và $\omega_2 \in i \mathbb{R}$, các bất biến $g_2$ và $g_3$ là số thực. Trong @fig:ell-wp-real, ba nghiệm là $e_1 > e_2 > e_3$, với $e_1$ là giá trị nhỏ nhất của $\wp$ trên trục thực.
 
 ## Mọi hàm eliptic đều đến từ ℘
@@ -69,7 +75,7 @@ Giờ ta gom các thừa số. Lấy một điểm $a$ từ mỗi cặp $\{ a, -
 Vậy $f/g$ là hàm eliptic, và các không điểm và cực điểm của nó chỉ có thể là các điểm dàn. Nếu nó không là hằng, nó sẽ có một cực điểm tại $0$ và, theo @thm:ell-zeros-poles, cũng có một không điểm trong hình bình hành cơ bản. Không điểm đó cũng phải nằm tại $0$, điều này không thể. Vậy $f/g$ là một hằng số $c$, và $f = c \, g$ là một hàm hữu tỉ của $\wp$.
 :::
 
-Chứng minh này có tính kiến thiết. Dữ liệu duy nhất nó cần là các không điểm và các cực điểm của $f$. Chẳng hạn, $\wp(2z)$ chẵn và là hàm eliptic, nên nó là một hàm hữu tỉ của $\wp(z)$; @exr:ell-duplication tìm ra hàm đó. Hàm lẻ $\wp'(z)^{-1}$ bằng $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, một dạng @eq:ell-rational-in-wp với $R_1 = 0$.
+Chứng minh này có tính kiến thiết: nó chỉ cần các không điểm và các cực điểm của $f$. Chẳng hạn, $\wp(2z)$ chẵn và là hàm eliptic, nên nó là một hàm hữu tỉ của $\wp(z)$; @exr:ell-duplication tìm ra hàm đó. Hàm lẻ $\wp'(z)^{-1}$ bằng $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, một dạng @eq:ell-rational-in-wp với $R_1 = 0$.
 
 ::: check chk:ell-differential-equation
 Với dàn vuông $\mathbb{Z} + \mathbb{Z} i$, ta đã tìm được $e_2 = 0$ và $e_3 = -e_1$. (a) Biểu diễn $g_2$ và $g_3$ theo $e_1$. (b) Với $e_1 \approx 6.8752$ từ @fig:ell-wp-real, tính $g_2$. (c) $\wp''$ tại nửa chu kỳ $\frac12$ bằng bao nhiêu?

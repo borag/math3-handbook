@@ -1,12 +1,12 @@
 ---
 title: Giống và sự phân loại các mặt
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/05-ggb-genus.md
-source_hash: "5927bdc6"
+source_hash: "a288b59f"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy một mặt cầu, khoét hai lỗ tròn nhỏ trên nó, và nối mép của hai lỗ bằng một ống. Kết quả trông giống một mặt xuyến. Mỗi ống như vậy là một quai. Một mặt cầu có hai quai trông giống một chiếc bánh quy xoắn có hai lỗ. Trong mục này ta đếm xem một quai làm gì với đặc trưng Euler, và ta phát biểu định lý rằng mọi mặt compact trong không gian là một mặt cầu có gắn quai.
+Lấy một mặt cầu, khoét hai lỗ tròn nhỏ trên nó, và nối mép của hai lỗ bằng một ống. Kết quả trông giống một mặt xuyến. Mỗi ống như vậy là một quai.
 
 ## Dán các miền
 
@@ -18,7 +18,7 @@ $$ \chi(R) = \chi(R_1) + \chi(R_2) . $$ {#eq:ggb-gluing}
 :::
 
 ::: proof
-Gần một đường cong chung $C$, miền $R_1$ nằm ở một phía của $C$ và $R_2$ ở phía kia, nên $C$ nằm bên trong $R$, và các đường cong biên của $R$ là các đường cong biên còn lại của $R_1$ và của $R_2$. Vậy $R$ là một miền chính quy. Cộng @eq:ggb-gauss-bonnet-region cho $R_1$ và cho $R_2$. Mỗi miền nằm bên trái biên định hướng dương của nó, nên hai miền chạy qua $C$ theo hai hướng ngược nhau, và các tích phân của $\kappa_g$ dọc theo $C$ triệt tiêu nhau, như trong chứng minh của @thm:ggb-gauss-bonnet-region. Một đường cong trơn không có góc ngoài nào khác $0$. Các tích phân của $K$ trên $R_1$ và $R_2$ cộng lại bằng tích phân trên $R$, vì $C$ có diện tích $0$. Phần còn lại là @eq:ggb-gauss-bonnet-region cho $R$, với $2\pi(\chi(R_1) + \chi(R_2))$ ở vế phải. Theo @thm:ggb-chi-invariant, đại lượng này bằng $2\pi\chi(R)$.
+Gần một đường cong chung $C$, miền $R_1$ nằm ở một phía của $C$ và $R_2$ ở phía kia. Vậy $C$ nằm bên trong $R$, và các đường cong biên của $R$ là các đường cong biên còn lại của $R_1$ và của $R_2$. Vậy $R$ là một miền chính quy. Cộng @eq:ggb-gauss-bonnet-region cho $R_1$ và cho $R_2$. Mỗi miền nằm bên trái biên định hướng dương của nó, nên hai miền chạy qua $C$ theo hai hướng ngược nhau. Vậy các tích phân của $\kappa_g$ dọc theo $C$ triệt tiêu nhau, như trong chứng minh của @thm:ggb-gauss-bonnet-region. Một đường cong trơn không có góc ngoài nào khác $0$. Các tích phân của $K$ trên $R_1$ và $R_2$ cộng lại bằng tích phân trên $R$, vì $C$ có diện tích $0$. Phần còn lại là @eq:ggb-gauss-bonnet-region cho $R$, với $2\pi(\chi(R_1) + \chi(R_2))$ ở vế phải. Theo @thm:ggb-chi-invariant, đại lượng này bằng $2\pi\chi(R)$.
 :::
 
 Chẳng hạn, mặt cầu đơn vị là một dải giữa hai vĩ tuyến được dán với hai chỏm. Bổ đề cho $2 = \chi(\text{band}) + 1 + 1$, nên một dải có $\chi = 0$, như ta đã tìm thấy trong @ex:ggb-region-worked. Tương tự, cho $P_k$ là mặt cầu đơn vị bỏ đi phần trong của $k$ chỏm rời nhau. Khi đó $S^2$ là $P_k$ được dán với $k$ chỏm, nên
@@ -27,10 +27,10 @@ $$ \chi(P_k) = 2 - k . $$ {#eq:ggb-holes}
 ## Quai và giống
 
 ::: definition def:ggb-genus (Quai và giống)
-Cho $S$ là một mặt compact liên thông. Một **quai** của $S$ là một miền chính quy $H \subseteq S$ có hai đường cong biên trơn, sao cho một vi phôi từ một lân cận của $H$ lên một lân cận của dải $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ của mặt trụ ánh xạ $H$ lên $Z$. Mặt $S$ có **giống** $g$ nếu nó chứa $g$ quai rời nhau $H_1, \dots, H_g$ sao cho $S$ bỏ đi phần trong của các quai vi phôi, theo cùng nghĩa đó, với mặt cầu có $2g$ lỗ $P_{2g}$.
+Cho $S$ là một mặt compact liên thông. Một **quai** của $S$ là một miền chính quy $H \subseteq S$ có hai đường cong biên trơn và có tính chất sau. Một vi phôi từ một lân cận của $H$ lên một lân cận của dải $Z = \{ x^2 + y^2 = 1, \ 0 \le z \le 1 \}$ của mặt trụ ánh xạ $H$ lên $Z$. Mặt $S$ có **giống** $g$ nếu nó chứa $g$ quai rời nhau $H_1, \dots, H_g$ có tính chất sau. Khi bỏ đi phần trong của các quai, $S$ vi phôi, theo cùng nghĩa đó, với mặt cầu có $2g$ lỗ $P_{2g}$.
 :::
 
-Mặt cầu có giống $0$, không có quai nào. Mặt xuyến tròn xoay có giống $1$: nửa trong $\cos v \le 0$ của nó là một quai, và nửa ngoài $\cos v \ge 0$ của nó là một dải, vi phôi với $P_2$. Một hình lập phương bị khoan một lỗ vuông xuyên qua, với các cạnh được bo tròn, có giống $1$. Một tập không phải là mặt compact thì không có giống theo nghĩa này. Hai mặt cầu tiếp xúc nhau tại một điểm không tạo thành một mặt, vì không có lân cận nào của điểm tiếp xúc là đồ thị của một hàm trên một mặt phẳng.
+Mặt cầu có giống $0$, không có quai nào. Mặt xuyến tròn xoay có giống $1$: nửa trong $\cos v \le 0$ của nó là một quai, và nửa ngoài $\cos v \ge 0$ của nó là một dải, vi phôi với $P_2$. Một hình lập phương bị khoan một lỗ vuông xuyên qua, với các cạnh được bo tròn, có giống $1$.
 
 Với mỗi $g \ge 1$ có một mặt $\Sigma_g$ giống $g$ trong $\mathbb{R}^3$. Lấy $g$ mặt xuyến tròn xoay có tâm trên trục $x$, mỗi mặt gần mặt kế tiếp tới mức chúng chồng lên nhau, và bo tròn các mép nơi chúng gặp nhau. @fig:ggb-genus cho thấy các mặt này với $g = 0, 1, 2, 3$. Thành trong của mỗi lỗ là một quai, và phần còn lại là một mặt cầu có $2g$ lỗ.
 
@@ -47,11 +47,14 @@ $$ \iint_S K\,dA = 4\pi(1 - g) . $$ {#eq:ggb-genus-total}
 Mỗi quai $H_i$ có $\chi(H_i) = \chi(Z) = 0$, theo @thm:ggb-chi-invariant và mục 4 của @ex:ggb-chi-values. Phần còn lại $P$ của $S$ có $\chi(P) = \chi(P_{2g}) = 2 - 2g$, theo @thm:ggb-chi-invariant và @eq:ggb-holes. Dán các quai vào $P$ lần lượt từng quai một. Mỗi quai gặp phần còn lại dọc theo hai đường cong biên của nó, vốn trơn. Theo @lem:ggb-gluing mỗi bước thêm $0$, nên $\chi(S) = 2 - 2g$. Khi đó $g = (2 - \chi(S))/2$ chỉ phụ thuộc vào $S$, và @thm:ggb-gauss-bonnet cho @eq:ggb-genus-total.
 :::
 
+::: lean prop:ggb-genus-chi
+:::
+
 Các phép đếm trên các mặt voxel trong @sec:ggb-discrete cho thấy cùng quy luật đó cho các lưới. Một phép đếm tam giác cho thấy vì sao một quai tốn $2$. Bỏ hai tam giác không chạm nhau khỏi một mặt đã được tam giác phân, và nối biên của chúng bằng một ống làm từ sáu tam giác, như trên mặt bên của một hình lăng trụ. Ống không thêm đỉnh nào, nó thêm $3$ cạnh dọc theo ống và $3$ đường chéo, và nó thêm $6$ tam giác trong khi $2$ tam giác bị bỏ đi. Vậy $V - E + F$ thay đổi $0 - 6 + 4 = -2$.
 
 ## Sự phân loại
 
-Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác, và các chứng minh đầy đủ đầu tiên của nó dùng các phép tam giác phân của Radó. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
+Có phải mọi mặt compact là một mặt cầu có gắn quai? Đúng vậy, và khẳng định này là **định lý phân loại mặt compact**. Nó được tìm ra vào thế kỷ mười chín, bởi Möbius [@mobius1863] cùng những người khác. Ta phát biểu nó, và chứng minh nằm trong Cuốn G5.
 
 ::: theorem thm:ggb-classification (Phân loại các mặt compact)
 Mọi mặt compact liên thông trong $\mathbb{R}^3$ có một giống $g \ge 0$. Hai mặt compact liên thông trong $\mathbb{R}^3$ vi phôi với nhau khi và chỉ khi chúng có cùng giống, hay tương đương, cùng đặc trưng Euler.

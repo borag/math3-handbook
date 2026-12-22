@@ -2,7 +2,7 @@
 title: Lattices and periods
 ---
 
-A function $f$ on $\mathbb{C}$ has the period $\omega$ if $f(z + \omega) = f(z)$ for all $z$. The exponential function has the period $2\pi i$, and all its periods are the multiples $2\pi i n$. This section describes the sets of periods that a function can have when the periods point in two directions, and the surface on which such a function lives.
+A function $f$ on $\mathbb{C}$ has the period $\omega$ if $f(z + \omega) = f(z)$ for all $z$. The exponential function has the period $2\pi i$, and all its periods are the multiples $2\pi i n$.
 
 ## Lattices
 
@@ -12,7 +12,10 @@ $$ \Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2 = \{ m \omega_1 + n \omeg
 The pair $(\omega_1, \omega_2)$ is a basis of $\Lambda$.
 :::
 
-A lattice is a subgroup of the additive group $\mathbb{C}$. The condition on $\omega_2 / \omega_1$ excludes sets like $\mathbb{Z} + \mathbb{Z} \sqrt2$, whose points lie on the real line and come arbitrarily close to $0$. The points of a lattice keep a distance from each other, and the next lemma makes this precise. We write
+::: lean def:ell-lattice
+:::
+
+A lattice is a subgroup of the additive group $\mathbb{C}$. The condition on $\omega_2 / \omega_1$ excludes sets like $\mathbb{Z} + \mathbb{Z} \sqrt2$, whose points lie on the real line and come arbitrarily close to $0$. We write
 $$ A = |\operatorname{Im}(\bar\omega_1 \omega_2)| , \qquad h = \frac{A}{\max(|\omega_1|, |\omega_2|)} . $$ {#eq:ell-height}
 The number $A$ is the area of the parallelogram with sides $\omega_1$ and $\omega_2$, and $A > 0$ by the independence.
 
@@ -36,6 +39,9 @@ Lattices are the only sets of periods in two directions. Let $f$ be a nonconstan
 Let $\Lambda$ be a lattice. An **elliptic function** for $\Lambda$ is a meromorphic function $f$ on $\mathbb{C}$ with $f(z + \omega) = f(z)$ for all $z \in \mathbb{C}$ and all $\omega \in \Lambda$.
 :::
 
+::: lean def:ell-elliptic-function
+:::
+
 It is enough to check the two periods $\omega_1$ and $\omega_2$ of a basis, since every lattice point is a sum of these and their negatives. Sums, products and quotients of elliptic functions for $\Lambda$ are elliptic for $\Lambda$, as long as the denominator is not the zero function. So the elliptic functions for $\Lambda$ form a field, which contains the constants. The derivative of an elliptic function is elliptic: differentiate $f(z + \omega) = f(z)$. The name elliptic function is also used for a [doubly periodic function]{.idx} in the same sense.
 
 A change of scale moves elliptic functions from one lattice to another. If $f$ is elliptic for $\Lambda$ and $c \ne 0$, then $g(z) = f(z / c)$ is elliptic for the lattice $c \Lambda$, since $g(z + c \omega) = f(z/c + \omega) = g(z)$.
@@ -47,6 +53,9 @@ Up to now we do not know a single nonconstant elliptic function. @sec:ell-liouvi
 ::: definition def:ell-fundamental-parallelogram (Fundamental parallelogram)
 Let $(\omega_1, \omega_2)$ be a basis of $\Lambda$ and $a \in \mathbb{C}$. The **fundamental parallelogram** with corner $a$ is
 $$ P_a = \{ a + s \omega_1 + t \omega_2 : 0 \le s < 1 , \ 0 \le t < 1 \} . $$ {#eq:ell-parallelogram}
+:::
+
+::: lean def:ell-fundamental-parallelogram
 :::
 
 @fig:ell-opening shows $P_0$ for a lattice with a slanted basis. Each point $z$ of the plane can be written as $z = a + s \omega_1 + t \omega_2$ with real $s, t$, since $\omega_1$ and $\omega_2$ form a basis of $\mathbb{C}$ over $\mathbb{R}$. With $m = \lfloor s \rfloor$ and $n = \lfloor t \rfloor$ the point $z - m \omega_1 - n \omega_2$ lies in $P_a$. It is the only point of $P_a$ that differs from $z$ by a lattice point, since two points of $P_a$ differ by $s \omega_1 + t \omega_2$ with $|s|, |t| < 1$. So the translates $P_a + \omega$, $\omega \in \Lambda$, cover the plane without overlaps.
@@ -61,13 +70,16 @@ Two points $z, w \in \mathbb{C}$ are congruent modulo $\Lambda$, written $z \equ
 The **complex torus** of the lattice $\Lambda$ is the set $\mathbb{C} / \Lambda$ of congruence classes $[z] = z + \Lambda$. We give it the metric $d([z], [w]) = \min_{\omega \in \Lambda} |z - w - \omega|$.
 :::
 
+::: lean def:ell-torus
+:::
+
 The minimum exists, since only finitely many $\omega$ come near $z - w$ by @lem:ell-lattice-bound. Each class meets $P_a$ in exactly one point, so the torus is the closed parallelogram $\bar P_a$ with opposite sides identified. The bottom side is glued to the top side by the translation by $\omega_2$, and the left side to the right side by the translation by $\omega_1$. @fig:ell-torus shows the gluing and the surface it gives.
 
 ::: figure fig:ell-torus {fig=n5-ell-torus width=1}
 Left: a fundamental parallelogram whose sides with equal arrows are identified. Right: the surface that the gluing gives. The bottom side becomes the outer circle, the left side becomes a small circle around the tube, and the four corners become one point.
 :::
 
-The projection $z \mapsto [z]$ is continuous, and it maps the compact set $\bar P_a$ onto the torus, so the torus is compact. An elliptic function $f$ for $\Lambda$ defines a function $[z] \mapsto f(z)$ on the torus, with values in $\mathbb{C} \cup \{ \infty \}$. Near each point the projection is a bijection from a small disc onto a neighbourhood in the torus. Through these discs the torus becomes a Riemann surface, and the elliptic functions for $\Lambda$ are the meromorphic functions on it. We do not need this language. We need its consequence: an elliptic function behaves like a function on a compact set.
+The projection $z \mapsto [z]$ is continuous, and it maps the compact set $\bar P_a$ onto the torus, so the torus is compact. An elliptic function $f$ for $\Lambda$ defines a function $[z] \mapsto f(z)$ on the torus, with values in $\mathbb{C} \cup \{ \infty \}$. Near each point the projection is a bijection from a small disc onto a neighbourhood in the torus. Through these discs the torus becomes a Riemann surface, and the elliptic functions for $\Lambda$ are the meromorphic functions on it.
 
 The arithmetic of the torus comes from $\mathbb{C}$. The sum $[z] + [w] = [z + w]$ does not depend on the choice of the points in the classes, so $\mathbb{C} / \Lambda$ is an abelian group. @sec:ell-curves finds this group law again on a cubic curve.
 

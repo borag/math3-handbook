@@ -10,7 +10,7 @@ Five triangles of a triangulation around an inner vertex $\mathbf{v}$, drawn fla
 
 ## The theorem for a region
 
-Let $R$ be a regular region of the oriented surface $S$, with the positively oriented boundary curves $C_1, \dots, C_n$. We write $\int_{C_i} \kappa_g\,ds$ for the sum of the integrals of the geodesic curvature over the sides of $C_i$, and $\theta_1, \dots, \theta_m$ for the exterior angles at all the vertices of all the curves $C_i$.
+In the next theorem, $\int_{C_i} \kappa_g\,ds$ is the sum of the integrals of the geodesic curvature over the sides of $C_i$, and $\theta_1, \dots, \theta_m$ are the exterior angles at all the vertices of all the curves $C_i$.
 
 ::: theorem thm:ggb-gauss-bonnet-region (The Gauss-Bonnet theorem for a region)
 Let $R$ be a regular region of an oriented surface $S$, with the positively oriented boundary curves $C_1, \dots, C_n$ and the exterior angles $\theta_1, \dots, \theta_m$ at their vertices. Let $\mathcal{T}$ be a triangulation of $R$. Then
@@ -26,7 +26,7 @@ The integrals of $K$. Two triangles meet at most in an edge, and an edge has are
 
 The integrals of $\kappa_g$. Let $e$ be an edge that does not lie on the boundary of $R$. By condition 3 of @def:ggb-triangulation it is an edge of exactly two triangles, and they run through it in opposite directions (@sec:ggb-triangulations). If $\boldsymbol{\alpha}(s)$ runs through $e$ with arc length $s \in [0, \ell]$, then $\tilde{\boldsymbol{\alpha}}(s) = \boldsymbol{\alpha}(\ell - s)$ runs back, with $\tilde{\boldsymbol{\alpha}}' = -\boldsymbol{\alpha}'$ and $\tilde{\boldsymbol{\alpha}}'' = \boldsymbol{\alpha}''$. By @eq:lgb-algebraic the geodesic curvature $\boldsymbol{\alpha}'' \cdot (\mathbf{N} \times \boldsymbol{\alpha}')$ changes its sign. So the two integrals along $e$ cancel. An edge on the boundary of $R$ is an edge of exactly one triangle. This triangle lies in $R$ and on the left of its boundary, so it runs through the edge in the direction of the positively oriented boundary of $R$. These edges make up the curves $C_i$, so the sum of all the integrals of $\kappa_g$ is $\sum_i \int_{C_i} \kappa_g\,ds$.
 
-The angles. Let $\iota_{jk} = \pi - \theta_{jk}$ be the interior angles of the triangles, and sort them by their vertices. Call a vertex inside $R$ an inner vertex, and a vertex on a curve $C_i$ a boundary vertex. Let $V_i$ and $V_b$ be their numbers. At an inner vertex $\mathbf{p}$ the triangles with the vertex $\mathbf{p}$ cover a neighbourhood of $\mathbf{p}$, and their edges leave $\mathbf{p}$ in different directions of $T_{\mathbf{p}}S$, so their interior angles at $\mathbf{p}$ add up to $2\pi$. At a boundary vertex the triangles fill the angle between the two boundary edges on the side of $R$. This angle is $\pi - \theta$, where $\theta$ is the exterior angle of the boundary curve there, and $\theta = 0$ if the point is not a vertex of the boundary curve. A vertex of a curve $C_i$ is always a vertex of $\mathcal{T}$, since a side of a triangle is of class $C^2$ and cannot pass through a corner. So
+The angles. Let $\iota_{jk} = \pi - \theta_{jk}$ be the interior angles of the triangles, and sort them by their vertices. Call a vertex inside $R$ an inner vertex, and a vertex on a curve $C_i$ a boundary vertex. Let $V_i$ and $V_b$ be their numbers. At an inner vertex $\mathbf{p}$ the triangles with the vertex $\mathbf{p}$ cover a neighbourhood of $\mathbf{p}$, and their edges leave $\mathbf{p}$ in different directions of $T_{\mathbf{p}}S$. So their interior angles at $\mathbf{p}$ add up to $2\pi$. At a boundary vertex the triangles fill the angle between the two boundary edges on the side of $R$. This angle is $\pi - \theta$, where $\theta$ is the exterior angle of the boundary curve there, and $\theta = 0$ if the point is not a vertex of the boundary curve. A vertex of a curve $C_i$ is always a vertex of $\mathcal{T}$, since a side of a triangle is of class $C^2$ and cannot pass through a corner. So
 $$ \sum_{j, k} \iota_{jk} = 2\pi V_i + \pi V_b - \sum_{l=1}^{m} \theta_l , \qquad \sum_{j, k} \theta_{jk} = 3\pi F - 2\pi V_i - \pi V_b + \sum_{l=1}^{m} \theta_l . $$
 Now count the pairs of a triangle and one of its edges. There are $3F$ of them, and by condition 3 also $2E_i + E_b$, where $E_i$ and $E_b$ are the numbers of inner edges and of boundary edges. On each closed curve $C_i$ the vertices and the edges alternate, so $E_b = V_b$. Hence
 $$ 3\pi F = 2\pi E_i + \pi E_b = 2\pi E - \pi E_b = 2\pi E - \pi V_b , $$
@@ -38,11 +38,9 @@ $$ \sum_{i=1}^{n} \int_{C_i} \kappa_g\,ds + \iint_R K\,dA + 2\pi E - 2\pi V + \s
 which is @eq:ggb-gauss-bonnet-region.
 :::
 
-The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. @sec:ggb-consequences uses this remark again and again. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
+The left side of @eq:ggb-gauss-bonnet-region does not mention $\mathcal{T}$. If $R$ is a simple region, the left side is $2\pi$ by the local theorem, so every triangulation of a simple region has $\chi = 1$.
 
 ## The theorem for a compact surface
-
-A compact surface $S$ is a regular region of itself with no boundary curves. Then the first and the last sums in @eq:ggb-gauss-bonnet-region are empty.
 
 ::: theorem thm:ggb-gauss-bonnet (The global Gauss-Bonnet theorem)
 Let $S$ be a compact oriented surface, and let $\mathcal{T}$ be a triangulation of $S$. Then
@@ -53,7 +51,7 @@ $$ \iint_S K\,dA = 2\pi\chi(\mathcal{T}) . $$ {#eq:ggb-gauss-bonnet}
 This is @thm:ggb-gauss-bonnet-region for $R = S$, which has $n = 0$ boundary curves and $m = 0$ vertices on them.
 :::
 
-The statement @eq:ggb-gauss-bonnet is the **global Gauss-Bonnet theorem**. Its left side is the total curvature of @def:gcv-total-curvature, a number computed from the shape of $S$. Its right side is $2\pi$ times an integer that we found by counting. If we bend $S$, the curvature moves from place to place, but its total stays the same.
+The statement @eq:ggb-gauss-bonnet is the **global Gauss-Bonnet theorem**. Its left side is the total curvature of @def:gcv-total-curvature, a number computed from the shape of $S$. Its right side is $2\pi$ times an integer that we found by counting.
 
 ::: example ex:ggb-ellipsoid (The ellipsoid)
 Let $S$ be the ellipsoid $x^2/a^2 + y^2/b^2 + z^2/c^2 = 1$. The radial projection $\mathbf{p} \mapsto \mathbf{p}/\lVert \mathbf{p} \rVert$ maps $S$ onto the unit sphere, and its inverse maps the four triangles of the tetrahedron on $S^2$ to four triangles on $S$ that form a triangulation with $\chi = 2$. So $\iint_S K\,dA = 4\pi$ for all $a, b, c > 0$. A long thin ellipsoid has a large $K$ near its two ends and a small $K$ along its middle, and the two parts always add up to $4\pi$.

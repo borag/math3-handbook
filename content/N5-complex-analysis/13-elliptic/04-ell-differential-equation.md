@@ -2,7 +2,7 @@
 title: The differential equation
 ---
 
-The functions $\wp$ and $\wp'$ are not independent. The square of $\wp'$ is a cubic polynomial in $\wp$, and every elliptic function is a rational expression in the two. This section proves both facts. They turn the analysis of elliptic functions into the algebra of one cubic equation.
+The functions $\wp$ and $\wp'$ are not independent. The square of $\wp'$ is a cubic polynomial in $\wp$, and every elliptic function is a rational expression in the two. They turn the analysis of elliptic functions into the algebra of one cubic equation.
 
 ## The equation
 
@@ -21,6 +21,9 @@ $$ \wp'(z)^2 = 4 z^{-6} - 24 G_4 z^{-2} - 80 G_6 + O(z^2) , \qquad \wp(z)^3 = z^
 So
 $$ \wp'(z)^2 - 4 \wp(z)^3 = -60 G_4 z^{-2} - 140 G_6 + O(z^2) = -g_2 \wp(z) - g_3 + O(z^2) , $$
 since $g_2 \wp(z) = 60 G_4 z^{-2} + O(z^2)$. The function $F = \wp'^2 - 4\wp^3 + g_2 \wp + g_3$ is elliptic, and its only possible poles are the lattice points. At $0$ it is $O(z^2)$, so the singularity is removable and $F(0) = 0$. By periodicity the same holds at every lattice point. By @thm:ell-liouville-constant $F$ is constant, and the constant is $F(0) = 0$.
+:::
+
+::: lean thm:ell-differential-equation
 :::
 
 The same method gives more relations. Differentiate @eq:ell-differential-equation and divide by $2\wp'$, which is not the zero function:
@@ -45,6 +48,9 @@ The function $\wp - e_1$ vanishes at $\frac{\omega_1}{2}$, and so does its deriv
 By @eq:ell-differential-equation each $e_j$ is a root of $4x^3 - g_2 x - g_3$, since $\wp'$ vanishes at the half periods. A cubic with three distinct roots $e_1, e_2, e_3$ and leading coefficient $4$ is @eq:ell-roots. The coefficient of $x^2$ is $0$, so $e_1 + e_2 + e_3 = 0$. Up to a positive factor, the discriminant of the cubic is $\Delta$, and it is not $0$ since the roots are distinct.
 :::
 
+::: lean prop:ell-distinct-roots
+:::
+
 For a lattice with $\bar\Lambda = \Lambda$, such as a rectangular lattice $\mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ with $\omega_1 > 0$ and $\omega_2 \in i \mathbb{R}$, the invariants $g_2$ and $g_3$ are real. In @fig:ell-wp-real the three roots are $e_1 > e_2 > e_3$, with $e_1$ the least value of $\wp$ on the real axis.
 
 ## Every elliptic function comes from ℘
@@ -65,7 +71,7 @@ Now collect the factors. Take one point $a$ from each pair $\{ a, -a \}$ of non-
 So $f/g$ is elliptic, and its zeros and poles can only be lattice points. If it were not constant, it would have a pole at $0$ and, by @thm:ell-zeros-poles, a zero in the fundamental parallelogram as well. That zero would have to be at $0$ too, which is impossible. So $f/g$ is a constant $c$, and $f = c \, g$ is a rational function of $\wp$.
 :::
 
-The proof is constructive. The only data it needs are the zeros and the poles of $f$. For example, $\wp(2z)$ is even and elliptic, so it is a rational function of $\wp(z)$; @exr:ell-duplication finds it. The odd function $\wp'(z)^{-1}$ equals $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, a form @eq:ell-rational-in-wp with $R_1 = 0$.
+The proof is constructive: it needs only the zeros and the poles of $f$. For example, $\wp(2z)$ is even and elliptic, so it is a rational function of $\wp(z)$; @exr:ell-duplication finds it. The odd function $\wp'(z)^{-1}$ equals $\wp' \cdot \frac{1}{\wp'^2} = \wp' \cdot \frac{1}{4\wp^3 - g_2\wp - g_3}$, a form @eq:ell-rational-in-wp with $R_1 = 0$.
 
 ::: check chk:ell-differential-equation
 For the square lattice $\mathbb{Z} + \mathbb{Z} i$ we found $e_2 = 0$ and $e_3 = -e_1$. (a) Express $g_2$ and $g_3$ in terms of $e_1$. (b) With $e_1 \approx 6.8752$ from @fig:ell-wp-real, compute $g_2$. (c) What is $\wp''$ at the half period $\frac12$?

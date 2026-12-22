@@ -5091,3 +5091,526 @@
     tr: [Rado çizgeleri, sayılabilir rastgele çizge]
   home: D4/04-random-graphs/07-gnp-beyond
   prerequisites: [graph-isomorphism, countable-set]
+# D4 Probabilistic Method, Chapter 5
+- id: event-dependency-graph
+  term:
+    en: dependency graph of events
+    vi: đồ thị phụ thuộc của các biến cố
+  forms:
+    en: [dependency graphs of events]
+    vi: [các đồ thị phụ thuộc của các biến cố]
+  home: D4/05-local-lemma/01-lll-opening
+  prerequisites: [mutually-independent, simple-graph]
+- id: lovasz-local-lemma
+  term:
+    en: Lovász local lemma
+    vi: bổ đề địa phương Lovász
+  forms:
+    en: [local lemma, the local lemma]
+    vi: [bổ đề địa phương]
+  home: D4/05-local-lemma/02-lll-statement
+  prerequisites: [event-dependency-graph, conditional-probability]
+- id: moser-tardos-algorithm
+  term:
+    en: Moser-Tardos algorithm
+    vi: thuật toán Moser-Tardos
+  forms:
+    en: [resampling algorithm, the resampling algorithm]
+    vi: [thuật toán lấy mẫu lại]
+  home: D4/05-local-lemma/06-lll-moser-tardos
+  prerequisites: [lovasz-local-lemma, independent-random-variables, expectation]
+# D4 Probabilistic Method, Chapter 6
+- id: dependent-random-choice
+  term:
+    en: dependent random choice
+    vi: lựa chọn ngẫu nhiên phụ thuộc
+  forms:
+    en: [dependent random choices]
+    vi: [các lựa chọn ngẫu nhiên phụ thuộc]
+  home: D4/06-dependent-random-choice/01-drch-opening
+  prerequisites: [neighbourhood, bipartite-graph, probabilistic-method]
+- id: graph-ramsey-number
+  term:
+    en: Ramsey number of a graph
+    vi: số Ramsey của đồ thị
+  forms:
+    en: [graph Ramsey number, graph Ramsey numbers, Ramsey numbers of graphs]
+    vi: [số Ramsey của các đồ thị]
+  home: D4/06-dependent-random-choice/04-drch-ramsey
+  prerequisites: [ramsey-number, edge-coloring, monochromatic, subgraph]
+# D4 Probabilistic Method, Chapter 7
+- id: exposure-martingale
+  term:
+    en: exposure martingale
+    vi: martingale phơi bày
+  forms:
+    en: [exposure martingales, edge exposure martingale, vertex exposure martingale]
+    vi: [các martingale phơi bày, martingale phơi bày cạnh, martingale phơi bày đỉnh]
+  home: D4/07-exposure-martingales/02-expo-exposure
+  prerequisites: [martingale, filtration, conditional-expectation, binomial-random-graph]
+- id: edge-lipschitz-function
+  term:
+    en: edge Lipschitz function
+    vi: hàm Lipschitz theo cạnh
+  forms:
+    en: [edge Lipschitz functions, vertex Lipschitz function, vertex Lipschitz functions]
+    vi: [các hàm Lipschitz theo cạnh, hàm Lipschitz theo đỉnh]
+  home: D4/07-exposure-martingales/02-expo-exposure
+  prerequisites: [lipschitz-map, binomial-random-graph]
+- id: convex-distance
+  term:
+    en: convex distance
+    vi: khoảng cách lồi
+  forms:
+    en: [Talagrand's convex distance]
+    vi: [khoảng cách lồi Talagrand]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [hamming-distance, product-measure]
+- id: talagrand-inequality
+  term:
+    en: Talagrand's inequality
+    vi: bất đẳng thức Talagrand
+  forms:
+    en: [the inequality of Talagrand]
+    vi: [bất đẳng thức của Talagrand]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [convex-distance, product-measure, holder-inequality]
+- id: certifiable-function
+  term:
+    en: certifiable function
+    vi: hàm có chứng nhận
+  forms:
+    en: [certifiable functions]
+    vi: [các hàm có chứng nhận]
+  home: D4/07-exposure-martingales/05-expo-talagrand
+  prerequisites: [talagrand-inequality, median]
+- id: up-set
+  term:
+    en: up-set
+    vi: tập trên
+  forms:
+    en: [up-sets, increasing family, increasing families, increasing event, increasing events]
+    vi: [họ tăng, biến cố tăng]
+  home: D4/08-correlation-inequalities/01-corr-opening
+  prerequisites: [power-set, partial-order]
+  mathlib: IsUpperSet
+- id: down-set
+  term:
+    en: down-set
+    vi: tập dưới
+  forms:
+    en: [down-sets, decreasing family, decreasing families, decreasing event, decreasing events]
+    vi: [họ giảm, biến cố giảm]
+  home: D4/08-correlation-inequalities/01-corr-opening
+  prerequisites: [power-set, partial-order]
+  mathlib: IsLowerSet
+- id: harris-inequality
+  term:
+    en: Harris's inequality
+    vi: bất đẳng thức Harris
+  forms:
+    en: [Harris-Kleitman inequality]
+    vi: [bất đẳng thức Harris-Kleitman]
+  home: D4/08-correlation-inequalities/02-corr-harris
+  prerequisites: [up-set, product-measure, covariance]
+  mathlib: IsLowerSet.le_card_inter_finset
+- id: log-supermodular-function
+  term:
+    en: log-supermodular function
+    vi: hàm log-siêu môđula
+  forms:
+    en: [log-supermodular functions, log-supermodular measure, log-supermodular measures]
+    vi: [độ đo log-siêu môđula]
+  home: D4/08-correlation-inequalities/03-corr-four-functions
+  prerequisites: [power-set]
+- id: four-functions-theorem
+  term:
+    en: four functions theorem
+    vi: định lý bốn hàm
+  forms:
+    en: [Ahlswede-Daykin inequality]
+    vi: [bất đẳng thức Ahlswede-Daykin]
+  home: D4/08-correlation-inequalities/03-corr-four-functions
+  prerequisites: [power-set, union, intersection]
+  mathlib: four_functions_theorem
+- id: fkg-inequality
+  term:
+    en: FKG inequality
+    vi: bất đẳng thức FKG
+  forms:
+    en: [Fortuin-Kasteleyn-Ginibre inequality]
+    vi: [bất đẳng thức Fortuin-Kasteleyn-Ginibre]
+  home: D4/08-correlation-inequalities/04-corr-fkg
+  prerequisites: [log-supermodular-function, four-functions-theorem, up-set, expectation]
+  mathlib: fkg
+# D4 Probabilistic Method, Chapter 9
+- id: janson-inequality
+  term:
+    en: Janson's inequality
+    vi: bất đẳng thức Janson
+  forms:
+    en: [extended Janson inequality, Janson inequality]
+    vi: [bất đẳng thức Janson mở rộng]
+  home: D4/09-janson/02-jsn-janson
+  prerequisites: [up-set, harris-inequality, independent-events]
+- id: poisson-paradigm
+  term:
+    en: Poisson paradigm
+    vi: nguyên lý Poisson
+  home: D4/09-janson/03-jsn-poisson
+  prerequisites: [poisson-distribution, inclusion-exclusion]
+# D4 Probabilistic Method, Chapter 10
+- id: discrepancy
+  term:
+    en: discrepancy
+    vi: độ lệch
+  forms:
+    en: [discrepancies, discrepancy of a set system]
+    vi: [độ lệch của hệ tập]
+  home: D4/10-discrepancy/01-dsc-opening
+  prerequisites: [hypergraph]
+- id: hadamard-matrix
+  term:
+    en: Hadamard matrix
+    vi: ma trận Hadamard
+  forms:
+    en: [Hadamard matrices]
+    vi: [các ma trận Hadamard]
+  home: D4/10-discrepancy/02-dsc-hadamard
+  prerequisites: [orthogonal-matrix]
+- id: partial-coloring
+  term:
+    en: partial coloring
+    vi: tô màu một phần
+  forms:
+    en: [partial colorings]
+    vi: [các tô màu một phần]
+  home: D4/10-discrepancy/03-dsc-partial
+  prerequisites: [discrepancy, hamming-distance]
+- id: hereditary-discrepancy
+  term:
+    en: hereditary discrepancy
+    vi: độ lệch di truyền
+  forms:
+    en: [linear discrepancy, hereditary discrepancies]
+    vi: [độ lệch tuyến tính]
+  home: D4/10-discrepancy/06-dsc-hereditary
+  prerequisites: [discrepancy]
+- id: max-cut
+  term:
+    en: maximum cut problem
+    vi: bài toán lát cắt cực đại
+  forms:
+    en: [maximum cut, maximum cuts, max-cut]
+    vi: [lát cắt cực đại, các lát cắt cực đại]
+  home: D4/11-derandomization/01-drnd-opening
+  prerequisites: [graph-cut]
+- id: method-of-conditional-expectations
+  term:
+    en: method of conditional expectations
+    vi: phương pháp kỳ vọng có điều kiện
+  forms:
+    en: [conditional expectations method]
+    vi: [phương pháp các kỳ vọng có điều kiện]
+  home: D4/11-derandomization/02-drnd-conditional
+  prerequisites: [conditional-expectation, first-moment-method]
+- id: maker-breaker-game
+  term:
+    en: Maker-Breaker game
+    vi: trò chơi Maker-Breaker
+  forms:
+    en: [Maker-Breaker games]
+    vi: [các trò chơi Maker-Breaker]
+  home: D4/11-derandomization/03-drnd-games
+  prerequisites: [hypergraph]
+- id: pessimistic-estimator
+  term:
+    en: pessimistic estimator
+    vi: hàm ước lượng bi quan
+  forms:
+    en: [pessimistic estimators]
+    vi: [các hàm ước lượng bi quan]
+  home: D4/11-derandomization/04-drnd-pessimistic
+  prerequisites: [method-of-conditional-expectations]
+- id: k-wise-independent
+  term:
+    en: k-wise independent
+    vi: độc lập k-bộ
+  forms:
+    en: [k-wise independence, k-wise independent variables]
+    vi: [tính độc lập k-bộ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [mutually-independent, pairwise-independent]
+- id: small-sample-space
+  term:
+    en: small sample space
+    vi: không gian mẫu nhỏ
+  forms:
+    en: [small sample spaces]
+    vi: [các không gian mẫu nhỏ]
+  home: D4/11-derandomization/05-drnd-kwise
+  prerequisites: [k-wise-independent, sample-space]
+# D4 Probabilistic Method, Chapter 12
+- id: critical-probability
+  term:
+    en: critical probability
+    vi: xác suất tới hạn
+  forms:
+    en: [critical probabilities]
+    vi: [các xác suất tới hạn]
+  home: D4/12-thresholds/01-kkc-opening
+  prerequisites: [up-set, product-measure]
+- id: expectation-threshold
+  term:
+    en: expectation threshold
+    vi: ngưỡng kỳ vọng
+  forms:
+    en: [expectation thresholds, p-small family, p-small families, p-small]
+    vi: [các ngưỡng kỳ vọng, họ p-nhỏ]
+  home: D4/12-thresholds/02-kkc-expectation
+  prerequisites: [up-set, critical-probability]
+- id: fractional-expectation-threshold
+  term:
+    en: fractional expectation threshold
+    vi: ngưỡng kỳ vọng phân số
+  forms:
+    en: [fractional expectation thresholds, weakly p-small]
+    vi: [các ngưỡng kỳ vọng phân số, p-nhỏ yếu]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [expectation-threshold]
+- id: spread-measure
+  term:
+    en: spread measure
+    vi: độ đo trải
+  forms:
+    en: [spread measures, spread family, spread families]
+    vi: [các độ đo trải, họ trải]
+  home: D4/12-thresholds/03-kkc-conjecture
+  prerequisites: [up-set, fractional-expectation-threshold]
+- id: park-pham-theorem
+  term:
+    en: Park-Pham theorem
+    vi: định lý Park-Pham
+  forms:
+    en: [theorem of Park and Pham]
+    vi: [định lý của Park và Phạm]
+  home: D4/12-thresholds/04-kkc-park-pham
+  prerequisites: [expectation-threshold, critical-probability]
+- id: sunflower
+  term:
+    en: sunflower
+    vi: hoa hướng dương
+  forms:
+    en: [sunflowers]
+    vi: [các hoa hướng dương]
+  home: D4/12-thresholds/06-kkc-sunflowers
+  prerequisites: [power-set]
+# D5 Coding Theory, Chapter 1
+- id: hamming-weight
+  term:
+    en: Hamming weight
+    vi: trọng số Hamming
+  forms:
+    en: [weight of a vector]
+    vi: [trọng số của vectơ]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [field, word]
+  mathlib: hammingNorm
+- id: hamming-ball
+  term:
+    en: Hamming ball
+    vi: quả cầu Hamming
+  forms:
+    en: [Hamming balls]
+    vi: [các quả cầu Hamming]
+  home: D5/01-codes-channel/02-chan-distance
+  prerequisites: [word, binomial-coefficient]
+- id: block-code
+  term:
+    en: block code
+    vi: mã khối
+  forms:
+    en: [block codes, q-ary code]
+    vi: [các mã khối, mã q-phân]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [word]
+- id: codeword
+  term:
+    en: codeword
+    vi: từ mã
+  forms:
+    en: [codewords]
+    vi: [các từ mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code]
+- id: minimum-distance
+  term:
+    en: minimum distance
+    vi: khoảng cách tối thiểu
+  forms:
+    en: [minimum distance of a code]
+    vi: [khoảng cách tối thiểu của mã]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, codeword]
+- id: code-rate
+  term:
+    en: rate of a code
+    vi: tốc độ của mã
+  forms:
+    en: [code rate, information rate]
+    vi: [tốc độ mã, tốc độ thông tin]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [block-code, logarithm]
+- id: relative-distance
+  term:
+    en: relative distance
+    vi: khoảng cách tương đối
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [minimum-distance]
+- id: nearest-codeword-decoding
+  term:
+    en: nearest codeword decoding
+    vi: giải mã theo từ mã gần nhất
+  forms:
+    en: [minimum distance decoding]
+    vi: [giải mã khoảng cách tối thiểu]
+  home: D5/01-codes-channel/03-chan-codes
+  prerequisites: [codeword]
+- id: binary-symmetric-channel
+  term:
+    en: binary symmetric channel
+    vi: kênh nhị phân đối xứng
+  forms:
+    en: [BSC]
+    vi: [kênh BSC]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-erasure-channel
+  term:
+    en: binary erasure channel
+    vi: kênh xóa nhị phân
+  forms:
+    en: [BEC, erasure]
+    vi: [kênh BEC, ký hiệu bị xóa]
+  home: D5/01-codes-channel/04-chan-channel
+  prerequisites: [finite-probability-space, word]
+- id: binary-entropy-function
+  term:
+    en: binary entropy function
+    vi: hàm entropy nhị phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [logarithm]
+  mathlib: Real.binEntropy
+- id: q-ary-entropy-function
+  term:
+    en: q-ary entropy function
+    vi: hàm entropy q-phân
+  home: D5/01-codes-channel/05-chan-entropy
+  prerequisites: [binary-entropy-function]
+  mathlib: Real.qaryEntropy
+# D5 Coding Theory, Chapter 2
+- id: linear-code
+  term:
+    en: linear code
+    vi: mã tuyến tính
+  forms:
+    en: [linear codes, '[n, k] code', '[n, k, d] code']
+    vi: [các mã tuyến tính, 'mã [n, k]', 'mã [n, k, d]']
+  home: D5/02-linear-codes/01-lcod-opening
+  prerequisites: [subspace, block-code]
+- id: generator-matrix
+  term:
+    en: generator matrix
+    vi: ma trận sinh
+  forms:
+    en: [generator matrices, systematic form]
+    vi: [các ma trận sinh, dạng hệ thống]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, basis]
+- id: information-set
+  term:
+    en: information set
+    vi: tập thông tin
+  forms:
+    en: [information sets]
+    vi: [các tập thông tin]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [generator-matrix]
+- id: equivalent-codes
+  term:
+    en: equivalent codes
+    vi: các mã tương đương
+  forms:
+    en: [equivalent code]
+    vi: [mã tương đương]
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: code-automorphism-group
+  term:
+    en: automorphism group of a code
+    vi: nhóm tự đẳng cấu của mã
+  home: D5/02-linear-codes/02-lcod-generator
+  prerequisites: [linear-code, permutation]
+- id: parity-check-matrix
+  term:
+    en: parity check matrix
+    vi: ma trận kiểm tra chẵn lẻ
+  forms:
+    en: [parity check matrices, check matrix]
+    vi: [các ma trận kiểm tra chẵn lẻ, ma trận kiểm tra]
+  home: D5/02-linear-codes/03-lcod-parity
+  prerequisites: [linear-code, null-space]
+- id: dual-code
+  term:
+    en: dual code
+    vi: mã đối ngẫu
+  forms:
+    en: [dual codes]
+    vi: [các mã đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [linear-code, dot-product]
+- id: self-orthogonal-code
+  term:
+    en: self-orthogonal code
+    vi: mã tự trực giao
+  forms:
+    en: [self-orthogonal codes, doubly even code]
+    vi: [các mã tự trực giao, mã chẵn kép]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code]
+- id: self-dual-code
+  term:
+    en: self-dual code
+    vi: mã tự đối ngẫu
+  forms:
+    en: [self-dual codes]
+    vi: [các mã tự đối ngẫu]
+  home: D5/02-linear-codes/04-lcod-dual
+  prerequisites: [dual-code, self-orthogonal-code]
+- id: syndrome
+  term:
+    en: syndrome
+    vi: hội chứng
+  forms:
+    en: [syndromes]
+    vi: [các hội chứng]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [parity-check-matrix]
+- id: coset-leader
+  term:
+    en: coset leader
+    vi: đại diện lớp kề
+  forms:
+    en: [coset leaders]
+    vi: [các đại diện lớp kề]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset, hamming-weight]
+- id: standard-array
+  term:
+    en: standard array
+    vi: bảng chuẩn
+  forms:
+    en: [standard arrays]
+    vi: [các bảng chuẩn]
+  home: D5/02-linear-codes/05-lcod-syndrome
+  prerequisites: [coset-leader]

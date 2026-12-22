@@ -37,10 +37,10 @@ Input: an intuitionistic derivation $D$ in the format of @alg:pnd-check. Output:
 4. For the other rules, use the term former that the table in @sec:cuho-connectives gives, in the same way.
 5. If $D$ uses RAA, fail: the derivation is not intuitionistic.
 
-The map back, from a proof term $M$ with $\Delta \vdash M : A$ to a derivation, gives the variables of $\Delta$ the labels $1, 2, \dots$ in order and each $\lambda$ the next free label, from the outside in, and reverses steps 1 to 4.
+The map back goes from a proof term $M$ with $\Delta \vdash M : A$ to a derivation. It gives the variables of $\Delta$ the labels $1, 2, \dots$ in order and each $\lambda$ the next free label, from the outside in, and it reverses steps 1 to 4.
 :::
 
-The function `Extract` of the package is the first map. It calls `TypeOf` at the end, which checks the term by the typing rules, so that a fault in the derivation that the steps miss would show as a type error.
+The function `Extract` of the package is the first map.
 
 ```go file=examples/F7/cuho/check.go region=cuho-extract
 // Extract turns an intuitionistic derivation of examples/F2/nd into a proof term. The assumption with the label n
@@ -125,7 +125,7 @@ func Extract(d *nd.Derivation) (*Term, Context, error) {
 }
 ```
 
-The function `Derive` is the map back, and `Show` prints a derivation with each premise one step further in than its conclusion, the rule and its label first. `ExampleExtract` runs both maps on a derivation of the contrapositive $(p \to q) \to (\neg q \to \neg p)$ in the format of F2. Its top part is the derivation of $\neg p$ from $p \to q$ and $\neg q$ in @sec:pnd-or-negation, and three rules ${\to}\mathrm{I}$ with the labels $1$, $2$, $3$ from the top discharge its assumptions:
+The function `Derive` is the map back. `ExampleExtract` runs both maps on a derivation of the contrapositive $(p \to q) \to (\neg q \to \neg p)$ in the format of F2. Its top part is the derivation of $\neg p$ from $p \to q$ and $\neg q$ in @sec:pnd-or-negation, and three rules ${\to}\mathrm{I}$ with the labels $1$, $2$, $3$ from the top discharge its assumptions:
 
 ```text
 (impI 3 {(p → q) → (¬q → ¬p)} (impI 2 {¬q → ¬p} (impI 1 {¬p}
@@ -146,7 +146,7 @@ The program prints the term with its type, and then the derivation that `Derive`
           [3]  p
 ```
 
-The term says the proof in one line: given $x_3 : p \to q$, $x_2 : \neg q$ and $x_1 : p$, apply $x_3$ to $x_1$ to get $q$, and $x_2$ to that to get $\bot$. The derivation that `Derive` builds is the input with the labels numbered from the bottom, and the checker of F2 accepts it with no open assumptions. The test `TestExtractDerive` takes 300 random formulas, and for each closed term that the search of @sec:cuho-inhabitation finds, it checks that `Extract` after `Derive` gives a term with the same derivation.
+The term says the proof in one line: given $x_3 : p \to q$, $x_2 : \neg q$ and $x_1 : p$, apply $x_3$ to $x_1$ to get $q$, and $x_2$ to that to get $\bot$. The derivation that `Derive` builds is the input with the labels numbered from the bottom, and the checker of F2 accepts it with no open assumptions.
 
 ## The correspondence
 
@@ -157,9 +157,9 @@ The term says the proof in one line: given $x_3 : p \to q$, $x_2 : \neg q$ and $
 :::
 
 ::: proof
-Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is an assumption of $B$, then $M$ is a variable that $\Delta$ gives the type $B$, and the rule var derives $\Delta \vdash M : B$. If $D$ ends with ${\to}\mathrm{I}^{n}$ with the conclusion $B \to C$, the premise derivation $D_1$ of $C$ has the term $M_1$ with $\Delta_1 \vdash M_1 : C$ by the induction hypothesis, where $\Delta_1$ lists the open assumptions of $D_1$. Its open assumptions with the label $n$ have the formula $B$ by the side condition of ${\to}\mathrm{I}$, so $\Delta_1$ is $\Delta$ with $x_n : B$ added (or $\Delta$ itself, if $D_1$ has no such assumption, and then weakening, @prop:stlc-weakening, adds it). The rule ${\to}\mathrm{I}$ gives $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. If $D$ ends with ${\to}\mathrm{E}$, the two premise derivations give $\Delta_1 \vdash M_1 : B \to C$ and $\Delta_2 \vdash M_2 : B$, both contexts are parts of $\Delta$, and weakening and ${\to}\mathrm{E}$ give $\Delta \vdash M_1 M_2 : C$. The step that gives two open assumptions of different formulas different variables keeps $\Delta$ a context.
+Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is an assumption of $B$, then $M$ is a variable that $\Delta$ gives the type $B$, and the rule var derives $\Delta \vdash M : B$. If $D$ ends with ${\to}\mathrm{I}^{n}$ with the conclusion $B \to C$, the premise derivation $D_1$ of $C$ has the term $M_1$ with $\Delta_1 \vdash M_1 : C$ by the induction hypothesis, where $\Delta_1$ lists the open assumptions of $D_1$. Its open assumptions with the label $n$ have the formula $B$ by the side condition of ${\to}\mathrm{I}$. Hence $\Delta_1$ is $\Delta$ with $x_n : B$ added (or $\Delta$ itself, if $D_1$ has no such assumption, and then weakening, @prop:stlc-weakening, adds it). The rule ${\to}\mathrm{I}$ gives $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. If $D$ ends with ${\to}\mathrm{E}$, the two premise derivations give $\Delta_1 \vdash M_1 : B \to C$ and $\Delta_2 \vdash M_2 : B$, both contexts are parts of $\Delta$, and weakening and ${\to}\mathrm{E}$ give $\Delta \vdash M_1 M_2 : C$. The step that gives two open assumptions of different formulas different variables keeps $\Delta$ a context.
 
-Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name: var a leaf with the label of the variable, ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ, and ${\to}\mathrm{E}$ the rule ${\to}\mathrm{E}$. Part 3 holds because each step of one map undoes one step of the other.
+Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name. The rule var becomes a leaf with the label of the variable, and ${\to}\mathrm{E}$ becomes the rule ${\to}\mathrm{E}$. The rule ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ becomes the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ. Part 3 holds because each step of one map undoes one step of the other.
 :::
 
 ::: theorem thm:cuho-curry-howard (Curry-Howard correspondence)
@@ -170,9 +170,7 @@ Let $\Gamma = B_1, \dots, B_k$ be formulas. Then $\Gamma \vdash_{\mathrm{i}} A$ 
 If $\Gamma \vdash_{\mathrm{i}} A$, take an intuitionistic derivation $D$ of $A$ with open assumptions in $\Gamma$. Part 1 of @prop:cuho-proof-to-term gives $\Delta \vdash M : A$ with the formulas of $\Delta$ in $\Gamma$. Replace each variable of $\Delta$ of the formula $B_i$ by $x_i$; two variables of the same formula become one, which keeps the type of $M$. Weakening adds the $x_i$ that do not occur. Conversely, part 2 turns a term into an intuitionistic derivation of $A$ whose open assumptions have formulas among $B_1, \dots, B_k$.
 :::
 
-The correspondence holds for each connective: @sec:cuho-connectives gives the cases of the proof for $\wedge$, $\vee$ and $\bot$. It is the **Curry-Howard correspondence**: formulas are types, intuitionistic derivations are proof terms, and the derivable formulas are the types that have closed terms. Curry saw in 1934 that the types of the combinators $K$ and $S$ are the axioms of the implicational logic of Hilbert [@curry1934], and Howard extended the match to natural deduction with all the connectives in a note of 1969 [@howard1980].
-
-The correspondence turns questions about proofs into questions about terms. @thm:stlc-strong-normalization becomes a theorem about derivations in @sec:cuho-normalization. The question "is $A$ derivable?" becomes "does the type $A$ have a closed term?", the inhabitation problem of @sec:cuho-inhabitation. And Lean, in which a proof of a proposition is a term of the proposition as a type (@def:typ-propositions-as-types), is a system in which this reading is the definition.
+The correspondence holds for each connective: @sec:cuho-connectives gives the cases of the proof for $\wedge$, $\vee$ and $\bot$. It is the **Curry-Howard correspondence**: formulas are types, intuitionistic derivations are proof terms, and the derivable formulas are the types that have closed terms.
 
 ::: check chk:cuho-correspondence
 1. Give the proof term of the derivation of $p \to (q \to p)$ in the format of F2: `(impI 1 {p → (q → p)} (impI 2 {q → p} (hyp 1 {p})))`.
