@@ -1,7 +1,7 @@
 ---
 title: "Monoton özellikler ve eşikler"
 source: content/D4-probabilistic-method/04-random-graphs/02-gnp-monotone.md
-source_hash: "168bfba0"
+source_hash: "3955eae4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $Q$, $[n]$ üzerindeki çizgelerin izomorfizma altında kapalı bir özelliği o
 4. $Q$, $[n]$ üzerindeki en az bir çizgeyi içeriyor ama hepsini içermiyorsa *aşikâr olmayan* bir özelliktir.
 
 Yeterince büyük her $n$ için $Q_n$ artan, azalan ya da aşikâr olmayan bir özellikse $Q = (Q_n)$ dizisine de sırasıyla artan, azalan ya da aşikâr olmayan denir.
+:::
+
+::: lean def:gnp-monotone
 :::
 
 Üçgen içermek ve bağlantılı olmak artandır; böyle bir özelliğe [artan çizge özelliği]{.idx} de denir. Üçgen içermemek ise azalandır. Aşikâr olmayan artan bir özellik $K_n$'yi içerir ama boş çizgeyi içermez.
@@ -59,6 +62,9 @@ $Q = (Q_n)$ aşikâr olmayan artan bir özellik olsun. Değerleri $(0, 1)$ için
 
 1. $p / p^* \to 0$ ise $\mathbb{P}_p(Q_n) \to 0$ olur;
 2. $p / p^* \to \infty$ ise $\mathbb{P}_p(Q_n) \to 1$ olur.
+:::
+
+::: lean def:gnp-threshold
 :::
 
 Bir eşik bir büyüklük mertebesidir: $p^*$ bir eşikse her $a > 0$ sabiti için $a p^*$ da bir eşiktir.

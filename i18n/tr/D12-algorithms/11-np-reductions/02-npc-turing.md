@@ -1,7 +1,7 @@
 ---
 title: Turing makineleri ve polinom zaman
 source: content/D12-algorithms/11-np-reductions/02-npc-turing.md
-source_hash: "d22bf58a"
+source_hash: "296d9f5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$
 \delta: (Q \setminus \{q_{\mathrm{acc}}, q_{\mathrm{rej}}\}) \times \Gamma \to Q \times \Gamma \times \{\mathrm{L}, \mathrm{R}\} .
 $$
 Şerit, $0, 1, 2, \dots$ numaralı hücrelerden oluşan bir sıradır. Başlangıçta $x$ girdisi $0, \dots, |x| - 1$ hücrelerindedir, diğer bütün hücrelerde $\sqcup$ vardır, kafa 0 numaralı hücrededir ve durum $q_0$'dır. $\delta(q, a) = (q', b, D)$ olan bir adımda, $a$ kafanın altındaki simge olmak üzere, makine $b$ yazar, kafayı bir hücre sola ya da sağa kaydırır ve $q'$ durumuna geçer. 0 numaralı hücrede sola hareket, kafayı 0 numaralı hücrede tutar. Makine $q_{\mathrm{acc}}$ ya da $q_{\mathrm{rej}}$ durumuna girdiğinde durur ve bunlardan ilkinde $x$'i kabul eder.
+:::
+
+::: lean def:npc-turing-machine
 :::
 
 Konfigürasyon; durumdan, şeridin içeriğinden ve kafanın yerinden oluşur. Her adım konfigürasyonu tek bir yerde değiştirir ve $x$ üzerindeki çalışma, başlangıçtan itibaren konfigürasyonların dizisidir. Makine deterministiktir: her konfigürasyonun en çok bir ardılı vardır. Bir makine her girdide durur, $L$'nin dizgilerini ve yalnızca onları kabul ederse $L$'ye karar verir. Makinenin $x$ üzerindeki süresi çalışmasındaki adım sayısıdır ve çalışma süresi şudur:
@@ -77,6 +80,9 @@ Kelime RAM de polinom bir kayıpla benzetilir. Taslak şöyledir: birkaç şerit
 
 ::: definition def:npc-class-p (Polinom zaman ve P sınıfı)
 Bir sabit $k$ için $t_M(n) = O(n^k)$ ise makine **polinom zaman**da (polynomial time) çalışır. Bir Turing makinesinin polinom zamanda karar verdiği karar problemlerinin kümesine **P sınıfı** (class P) denir.
+:::
+
+::: lean def:npc-class-p
 :::
 
 Yukarıdaki benzetimlere göre P, birden çok şeritli makineler için ve $O(\log n)$ bitlik kelimeli kelime RAM için aynı kalır. @prop:npc-encodings gereğince P, polinom ilişkili kodlamalar arasındaki seçime bağlı değildir. A. Cobham 1965'te polinom zamanda hesaplanabilen fonksiyonların uygulanabilir olanlar sayılmasını önerdi ve bu sınıfın modele bağlı olmadığını savundu [@cobham1965]. Aynı yıl J. Edmonds, süresi girdinin büyüklüğünün bir polinomuyla sınırlı olan bir algoritmaya iyi dedi ve genel çizgelerde eşlemeler için bu türden bir algoritma verdi [@edmonds1965]. Cobham ve Edmonds'ın tezi, uygulamada çözülebilen problemleri P ile özdeşleştirir.

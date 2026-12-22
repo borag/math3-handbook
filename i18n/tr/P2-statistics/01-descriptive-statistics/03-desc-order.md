@@ -1,7 +1,7 @@
 ---
 title: Sıra istatistikleri ve kantiller
 source: content/P2-statistics/01-descriptive-statistics/03-desc-order.md
-source_hash: "afe2d0c5"
+source_hash: "61a89a71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ortanca, kırpılmış ortalama, çeyrekler ve ortanca mutlak sapma hep sıralan
 
 ::: definition def:desc-order-statistics (Sıra istatistikleri)
 $X_1, \ldots, X_n$ bir örneklem olsun. Her $\omega$ sonucu için $X_1(\omega), \ldots, X_n(\omega)$ sayılarını tekrar eden değerleri koruyarak artan sırada dizin ve bunların $k$-inci olanına $X_{(k)}(\omega)$ deyin. $X_{(1)} \le X_{(2)} \le \cdots \le X_{(n)}$ rastgele değişkenlerinin her birine örneklemin bir **sıra istatistiği** (order statistic) denir.
+:::
+
+::: lean def:desc-order-statistics
 :::
 
 İlki minimum, sonuncusu maksimumdur: $X_{(1)} = \min_i X_i$ ve $X_{(n)} = \max_i X_i$. Her $X_{(k)}$ bir rastgele değişkendir, çünkü $\{X_{(k)} \le x\}$ olayı “$X_i$'lerden en az $k$ tanesi en çok $x$'tir” olayıdır; bu da $\{X_i \le x\}$ olaylarının ve tümleyenlerinin kesişimlerinin sonlu bir birleşimidir. Aynı betimleme $X_{(k)}$'nın dağılımını da verir.
@@ -46,6 +49,9 @@ $F$'nin $p$ mertebesinden bir kantili, dağılımın $p$ payının kendisinde ya
 
 ::: definition def:desc-sample-quantile (Örneklem kantili)
 $0 < p \le 1$ olsun. $p$ mertebesinden **örneklem kantili** (sample quantile), $k = \lceil np \rceil$ olmak üzere $X_{(k)}$ değeridir: örneklemin en az $p$ payının kendisinde ya da altında kaldığı en küçük örneklem değeridir.
+:::
+
+::: lean def:desc-sample-quantile
 :::
 
 İstatistik programları, sıra istatistikleri arasında aradeğerleme yapan başka kurallar kullanır. Rob Hyndman ve Yanan Fan kullanımda olan dokuz kural saydı [@hyndman1996]. Yaygın bir kural $x_{(k)}$ değerini $\frac{k - 1}{n - 1}$ mertebesine koyar ve bu noktaları doğru parçalarıyla birleştirir:

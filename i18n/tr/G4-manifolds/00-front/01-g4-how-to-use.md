@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/G4-manifolds/00-front/01-g4-how-to-use.md
-source_hash: "9a425418"
+source_hash: "4620674a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,5 +81,5 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Bir dönemlik çekirdek yol: Bölüm 1-5 ve 7-9, Kısım 10.1-10.4.
 - Dönüm noktasına giden kısa yol: Bölüm 1 ve 2, Kısım 3.1-3.5, 4.1-4.3, 7.1 ve 7.2, Bölüm 8-10.
 - G12 Lie Grupları'na ve fizik ciltlerine giden Lie grubu yolu: Bölüm 1-3, 5 ve 12, Kısım 7.3.
-- G8 Riemann Geometrisi'ne giden yol: Bölüm 1-7 ve Kısım 9.7.
+- G8 Riemann Geometrisi'ne giden yol: Bölüm 1-10, Kısım 11.1-11.4 ve Bölüm 12.
 - Hesaplama yolu: her bölümün Go programı içeren kısımları, her biri kendi bölümünde kendinden önceki kısımlardan sonra, Hesaplama alıştırmalarıyla birlikte.

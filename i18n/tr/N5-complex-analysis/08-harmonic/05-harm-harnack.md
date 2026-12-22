@@ -1,7 +1,7 @@
 ---
 title: Harnack eşitsizliği
 source: content/N5-complex-analysis/08-harmonic/05-harm-harnack.md
-source_hash: "d974c17e"
+source_hash: "0a4a6324"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ u(z) = \frac{1}{2\pi} \int_0^{2\pi} P_{r/\rho}(\theta - t) \, u(a + \rho e^{i
 @prop:harm-kernel-properties önermesinin 1. maddesi gereğince $\frac{\rho - r}{\rho + r} \le P_{r/\rho} \le \frac{\rho + r}{\rho - r}$ olur. $u$'nun değerleri negatif değildir, bu yüzden bu sınırları integralin içine koyabiliriz. $u$'nun çember üzerindeki ortalaması, @thm:harm-mean-value gereğince $u(a)$'dır. Böylece $\frac{\rho - r}{\rho + r} u(a) \le u(z) \le \frac{\rho + r}{\rho - r} u(a)$ bulunur. $\rho \to R$ yapın.
 :::
 
+::: lean thm:harm-harnack
+:::
+
 Bu eşitsizliğe **Harnack eşitsizliği** (Harnack's inequality) denir. Sınırlar keskindir. $z = re^{i\theta}$ için $u(z) = P_r(\theta)$ fonksiyonu, yani $\operatorname{Re} \frac{1 + z}{1 - z}$, $\mathbb{D}$ üzerinde pozitif ve harmoniktir ve $u(0) = 1$'dir. Pozitif gerçek eksende üst sınıra, negatif gerçek eksende alt sınıra ulaşır. @fig:harm-harnack sınırları gösteriyor.
 
 ::: figure fig:harm-harnack {fig=n5-harm-harnack width=0.6}
@@ -35,6 +38,9 @@ $\mathbb{C}$ üzerinde tanımlı ve alttan sınırlı bir harmonik fonksiyon sab
 
 ::: proof
 $u \ge -c$ olsun. O zaman $u + c \ge 0$ fonksiyonu her $D(0, R)$ diski üzerinde harmoniktir. $|z| = r$ olan sabit bir $z$ için @eq:harm-harnack, her $R > r$ için $\frac{R - r}{R + r}(u(0) + c) \le u(z) + c \le \frac{R + r}{R - r}(u(0) + c)$ verir. $R \to \infty$ iken iki sınır da $u(0) + c$ değerine yakınsar, dolayısıyla $u(z) = u(0)$ olur. Üstten sınırlı bir fonksiyon için bunu $-u$ üzerine uygulayın.
+:::
+
+::: lean cor:harm-liouville
 :::
 
 İkinci bir ispat daha vardır. $\mathbb{C}$ üzerinde bir tam $f$ için $u = \operatorname{Re} f$ yazılır (@thm:harm-conjugate-exists). $u \ge -c$ ise $|e^{-f}| = e^{-u} \le e^{c}$ olur, yani $e^{-f}$ sınırlı bir tam fonksiyondur. [[liouville-theorem]] gereğince sabittir ve o zaman $u$ da sabittir.

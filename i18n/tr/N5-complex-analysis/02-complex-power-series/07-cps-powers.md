@@ -1,7 +1,7 @@
 ---
 title: Kuvvetler ve kökler
 source: content/N5-complex-analysis/02-complex-power-series/07-cps-powers.md
-source_hash: "0a373ef5"
+source_hash: "a274cef3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Esas karekök, $\mathbb{C}^-$ yarıklı düzlemini $H = \{ w : \operatorname{Re}
 $\sqrt{z} \in H$ olduğunu ve $(\sqrt z)^2 = z$ eşitliğini gördük. $w \in H$ olsun ve $w = |w| e^{i\varphi}$ yazalım, burada $\varphi \in (-\pi/2, \pi/2)$. O zaman $w^2 = |w|^2 e^{2i\varphi}$ ve $2\varphi \in (-\pi, \pi)$ olur. Böylece $w^2 \in \mathbb{C}^-$, $\operatorname{Arg}(w^2) = 2\varphi$ ve $\sqrt{w^2} = |w| e^{i\varphi} = w$ elde edilir. Yani iki dönüşüm birbirinin tersidir. Türev, yukarıdaki kurala göre $\frac12 z^{-1/2} = 1/(2\sqrt z)$ olur.
 :::
 
+::: lean prop:cps-sqrt
+:::
+
 @fig:cps-sqrt, yarıklı düzlemin kutupsal ızgarasını ve görüntüsünü gösteriyor.
 
 ::: figure fig:cps-sqrt {fig=n5-cps-sqrt width=0.75}
@@ -74,6 +77,9 @@ $$ (n + 1) \binom{a}{n+1} + n \binom{a}{n} = a \binom{a}{n} , $$
 olur ve disk üzerinde $(1 + z) B' = a B$ elde edilir. $P(z) = (1 + z)^a$ esas kuvveti disk üzerinde holomorftur ve sıfırdan farklıdır, ayrıca $(1 + z) P' = a P$ sağlar. O zaman
 $$ \left( \frac{B}{P} \right)' = \frac{B' P - B P'}{P^2} = \frac{1}{P} \left( B' - \frac{a B}{1 + z} \right) = 0 , $$
 olur, yani $B/P$ disk üzerinde sabittir (@thm:hol-zero-derivative). $z = 0$ noktasında $B$ ve $P$ ikisi de $1$'dir, dolayısıyla $B = P$ olur.
+:::
+
+::: lean prop:cps-binomial
 :::
 
 $a = 1/2$ için önerme, esas karekökün serisini verir:

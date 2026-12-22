@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "fec5b1e7"
+source_hash: "acc37e6d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı olsun ve $z \in \hat{\mathbb{C}}$ o
 2. Üç farklı nokta $\hat{\mathbb{C}}$ içinde tek bir çember üzerinde bulunur ve $S$ bu $C$ çemberini $0$, $1$ ve $\infty$'dan geçen bir çembere dönüştürür (@thm:conf-circles). Bu çember $\mathbb{R} \cup \{\infty\}$ kümesidir. $S$ birebir örten olduğundan, ancak ve ancak $S(z) \in \mathbb{R} \cup \{\infty\}$ ise $z \in C$ olur.
 :::
 
+::: lean thm:conf-cross-ratio
+:::
+
 ## Simetrik noktalar
 
 Gerçek eksene göre yansıma $z$'yi $\bar z$'ye gönderir ve gerçek ekseni sabit bırakır. Çapraz oran bu yansımayı $\hat{\mathbb{C}}$ içindeki her çembere taşır.
@@ -87,6 +90,9 @@ $T$ bir Möbius dönüşümü olsun ve $z$ ile $z^*$, $\hat{\mathbb{C}}$ içinde
 
 ::: proof
 $T(C)$ çemberi $T z_1, T z_2, T z_3$ noktalarından geçer. @thm:conf-cross-ratio gereğince $(T z^*, T z_1, T z_2, T z_3) = (z^*, z_1, z_2, z_3)$ olur ve bu, $(z, z_1, z_2, z_3) = (T z, T z_1, T z_2, T z_3)$ değerinin eşleniğidir.
+:::
+
+::: lean thm:conf-symmetry
 :::
 
 Simetrik noktaların çapraz oranı kullanmayan bir resmi vardır. $C$ üzerinde olmayan iki $z \ne z^*$ noktası, ancak ve ancak $z$ ve $z^*$'dan geçen her çember $C$'yi dik keserse $C$'ye göre simetriktir (@exr:conf-symmetry-orthogonal). @fig:conf-symmetric birim çember için böyle çemberleri gösteriyor.

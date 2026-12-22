@@ -1,7 +1,7 @@
 ---
 title: Huffman kodları
 source: content/D12-algorithms/07-greedy/03-grd-huffman.md
-source_hash: "6a761253"
+source_hash: "8dd3e50a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir bilgisayar metni bit dizgileri olarak saklar. Sabit uzunluklu bir kod, $n$ h
 
 ::: definition def:grd-prefix-code (Önek kodu)
 İkili bir kod, bir alfabenin her harfine $\{0, 1\}$ üzerinde boş olmayan bir kelime verir. Bu kelime harfin kod kelimesidir. Hiçbir kod kelimesi başka bir kod kelimesinin öneki değilse bu koda **önek kodu** (prefix code) denir. Harflerin sıklıkları $f_1, \dots, f_n > 0$ ve kod kelimelerinin uzunlukları $\ell_1, \dots, \ell_n$ ise kodun maliyeti $\sum_i f_i \ell_i$ olur.
+:::
+
+::: lean def:grd-prefix-code
 :::
 
 Bir önek kodu bir ikili ağaçtır. Kökten başlayın, 0 için sol çocuğa, 1 için sağ çocuğa gidin. Her kod kelimesi bir düğüme götürür ve önek koşulu, hiçbir kod kelimesinin başka bir kod kelimesinin atasına götürmediğini söyler. Bu yüzden kod kelimelerini yapraklar olarak alabiliriz ve $\ell_i$ uzunluğu, $i$ yaprağının derinliğidir. Bir dizgiyi okumak için kökten aşağı yürüyün, her yaprakta bir harf yazın ve köke geri atlayın. Maliyet, $i$ harfinin $f_i$ kez geçtiği bir metnin bit sayısıdır.
@@ -30,6 +33,9 @@ Uzunlukları $\ell_1, \dots, \ell_n$ olan bir önek kodu $\sum_i 2^{-\ell_i} \le
 $\ell = \max_i \ell_i$ olsun. Uzunluğu $\ell_i$ olan bir kod kelimesi, uzunluğu $\ell$ olan tam olarak $2^{\ell - \ell_i}$ kelimenin önekidir. Bir önek kodunda bu kelime kümeleri ayrıktır, çünkü iki kod kelimesini önek olarak taşıyan uzunluğu $\ell$ olan bir kelime, kısa olanı uzun olanın öneki yapardı. Böylece $\sum_i 2^{\ell - \ell_i} \le 2^\ell$ olur ve eşitsizlik çıkar.
 
 Karşıtı için uzunlukları $\ell_1 \le \dots \le \ell_n$ olacak biçimde sıralayın ve $c_i = \sum_{k < i} 2^{-\ell_k}$ olsun. O zaman $c_i < 1$ olur ve $k < i$ için $\ell_k \le \ell_i$ olduğundan $c_i$, $2^{-\ell_i}$'nin bir katıdır. $i$ kod kelimesi, $c_i$'nin noktadan sonraki $\ell_i$ ikili basamağı olsun. Basamakları bu kelimeyle başlayan ikili kesirler $[c_i, c_i + 2^{-\ell_i})$ aralığını oluşturur. $c_{i+1} = c_i + 2^{-\ell_i}$ olduğundan bu aralıklar ayrıktır. $i$ kod kelimesi $j$ kod kelimesinin öneki olsaydı $c_j$, $i$'nin aralığında yer alırdı. Dolayısıyla kod bir önek kodudur.
+:::
+
+::: lean prop:grd-kraft
 :::
 
 “abracadabra” için $a = 0$, $b = 110$, $c = 100$, $d = 101$, $r = 111$ kodunun Kraft toplamı $\frac12 + 4 \cdot \frac18 = 1$ ve maliyeti $5 \cdot 1 + 6 \cdot 3 = 23$ bittir. Her dolu ağaç için toplam 1'dir, çünkü her iç düğüm ağırlığını iki çocuğuna aktarır.

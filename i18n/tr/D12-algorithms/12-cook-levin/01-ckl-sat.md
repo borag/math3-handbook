@@ -1,7 +1,7 @@
 ---
 title: Sağlanabilirlik
 source: content/D12-algorithms/12-cook-levin/01-ckl-sat.md
-source_hash: "6b48904e"
+source_hash: "0d1b74c3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir Boole değişkeni doğru ya da yanlış değerini alır. Bir literal ya bir 
 
 ::: definition def:ckl-cnf-sat (CNF-SAT)
 Şu karar problemine **CNF-SAT** denir: konjonktif normal biçimde bir $\varphi$ formülü verildiğinde, $\varphi$'yi sağlayan bir atama var mıdır? Böyle bir ataması olan formüle sağlanabilir denir.
+:::
+
+::: lean def:ckl-cnf-sat
 :::
 
 $\varphi$'nin büyüklüğü, bütün tümcelerde sayılan literallerinin sayısıdır. Bu büyüklük ile kodun bit sayısı arasındaki çarpan en çok $O(\log n)$'dir. Burada $n$ değişken sayısıdır. Boş tümcede doğru yapılacak bir literal yoktur, bu yüzden hiçbir atama onu sağlamaz. Boş formülde tümce yoktur ve her atama onu sağlar.

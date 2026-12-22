@@ -1,7 +1,7 @@
 ---
 title: Yakınsaklık diski
 source: content/N5-complex-analysis/02-complex-power-series/02-cps-disc.md
-source_hash: "12a4d383"
+source_hash: "e4c88fb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ |a_n z^n| \le \left( \frac{r}{s} \right)^n , $$
 ve $\sum (r/s)^n$ yakınsak bir geometrik seridir. @prop:cps-m-test ile verilen M-testini $n \ge N$ olan terimlere uygularsak, her noktada mutlak yakınsaklığı ve $|z| \le r$ üzerinde düzgün yakınsaklığı buluruz. $|z| < R$ olan her $z$ böyle bir diskin içindedir, dolayısıyla madde 1 ve 3 çıkar.
 
 $|z| > R$ olsun. O zaman $1/|z| < \rho$ olur, dolayısıyla sonsuz sayıda $n$ için $|a_n|^{1/n} > 1/|z|$ olur. Bu $n$ değerleri için $|a_n z^n| > 1$ olur. Yani terimler $0$'a yakınsamaz ve seri ıraksar.
+:::
+
+::: lean thm:cps-cauchy-hadamard
 :::
 
 ::: definition def:cps-disc-of-convergence (Yakınsaklık diski)

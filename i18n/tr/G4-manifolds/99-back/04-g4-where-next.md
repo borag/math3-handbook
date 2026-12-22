@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G4-manifolds/99-back/04-g4-where-next.md
-source_hash: "e053a2e1"
+source_hash: "c9a9b876"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ De Rham teoremi, de Rham gruplarının yalnızca topolojiye bağlı olan gerçek
 
 ## G8 Riemann Geometrisi
 
-Kısım 7.3'teki metrikler G8'in başlangıcıdır. G8; Levi-Civita koneksiyonunu, eğrilik tensörünü, jeodezikleri ve bir metriğin üstel dönüşümünü ekler. Kompakt bir Lie grubu üzerindeki değişmez bir metrik için bu dönüşüm, Bölüm 12'deki üstel dönüşümle örtüşür. Kısım 9.7'deki Riemann hacim formu ve Kısım 7.7'deki Killing alanları geri gelir; ikincisi eğrilik sınırları altında Bochner yönteminde kullanılır. G8 için G3 ve G4 gerekir.
+Kısım 7.3'teki metrikler G8'in başlangıcıdır. G8; Levi-Civita koneksiyonunu, eğrilik tensörünü, jeodezikleri ve bir metriğin üstel dönüşümünü ekler. Kompakt bir Lie grubu üzerindeki değişmez bir metrik için bu dönüşüm, Bölüm 12'deki üstel dönüşümle örtüşür. Kısım 9.7'deki Riemann hacim formu ve Kısım 7.7'deki Killing alanları geri gelir; ikincisi eğrilik sınırları altında Bochner yönteminde kullanılır. G8 için G3, G4 ve G5 gerekir.
 
 ## G9 Diferansiyel Topoloji
 

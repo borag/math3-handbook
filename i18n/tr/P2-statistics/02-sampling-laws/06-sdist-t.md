@@ -1,7 +1,7 @@
 ---
 title: Student t dağılımı
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "a32bb217"
+source_hash: "d16474f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Normal bir örneklem için $\frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ standart
 $Z$ ve $V$ bağımsız olsun, $Z \sim \mathcal{N}(0, 1)$ ve $V \sim \chi^2(k)$ olsun.
 $$ T = \frac{Z}{\sqrt{V / k}} $$
 rastgele değişkeninin dağılımına $k$ serbestlik dereceli **t dağılımı** (t distribution) denir. Buna Student $t$ dağılımı da denir. $T \sim t(k)$ yazarız.
+:::
+
+::: lean def:sdist-t
 :::
 
 $\sqrt{V/k}$ paydasının karesinin ortalaması $\mathbb{E}[\frac{V}{k}] = 1$'dir ve payda büyük bir $k$ için 1'e yakındır. Küçük bir $k$ için çoğu zaman küçüktür ve o zaman $T$ büyük olur.

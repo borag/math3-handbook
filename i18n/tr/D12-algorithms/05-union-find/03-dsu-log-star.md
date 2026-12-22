@@ -1,7 +1,7 @@
 ---
 title: Yol sıkıştırma ve log* n sınırı
 source: content/D12-algorithms/05-union-find/03-dsu-log-star.md
-source_hash: "75027202"
+source_hash: "9e241dc2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Yol sıkıştırma ile @sec:dsu-rank içindeki sınır hâlâ geçerlidir, çün
 $\log_2^{(i-1)} x > 0$ olduğu sürece $\log_2^{(0)} x = x$ ve $\log_2^{(i)} x = \log_2 \log_2^{(i-1)} x$ olsun. Bir $x \geq 1$ gerçek sayısının **yinelenen logaritma**sı (iterated logarithm) şudur:
 $$ \log^{*} x = \min \{ i \geq 0 : \log_2^{(i)} x \le 1 \} . $$
 Kule fonksiyonu $t(0) = 1$ ve $j \geq 1$ için $t(j) = 2^{t(j-1)}$ ile tanımlanır.
+:::
+
+::: lean def:dsu-log-star
 :::
 
 Yinelenen logaritma, $x$'i en çok 1'e indirmek için $\log_2$ fonksiyonunun kaç kez uygulanması gerektiğini sayar. Kule $1, 2, 4, 16, 65\,536, 2^{65536}$ diye başlar ve $t(5)$ sayısının onluk tabanda 19 729 basamağı vardır. İki fonksiyon şu anlamda birbirinin tersidir: ancak ve ancak $x \le t(j)$ ise $\log^{*} x \le j$ olur. Bunu görmek için $j$ üzerinde tümevarım kullanın. $j = 0$ durumu tanımın kendisidir. $x > 1$ için $\log^{*} x = 1 + \log^{*}(\log_2 x)$ olur ve ancak ve ancak $x \le t(j)$ ise $\log_2 x \le t(j - 1)$ olur.

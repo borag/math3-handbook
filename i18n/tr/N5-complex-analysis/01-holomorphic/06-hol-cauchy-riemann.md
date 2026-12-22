@@ -1,7 +1,7 @@
 ---
 title: Cauchy-Riemann denklemleri
 source: content/N5-complex-analysis/01-holomorphic/06-hol-cauchy-riemann.md
-source_hash: "3bb5ce00"
+source_hash: "4fc943f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $U$ açık kümesi üzerinde $f = u + iv$ olsun. $u_x$, $u_y$, $v_x$ ve $v_y$ va
 
 ::: proof
 Sürekli kısmi türevleri olan bir dönüşümün her noktada bir tam türevi vardır (@thm:c1-implies-differentiable). Her noktada @thm:hol-cauchy-riemann teoremini uygulayın.
+:::
+
+::: lean thm:hol-cr-sufficient
 :::
 
 ::: example ex:hol-exponential-cr (Bölüm 2'nin üstel fonksiyon dediği bir fonksiyon)

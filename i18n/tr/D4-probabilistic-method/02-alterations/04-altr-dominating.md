@@ -1,13 +1,16 @@
 ---
 title: "Baskın kümeler"
 source: content/D4-probabilistic-method/02-alterations/04-altr-dominating.md
-source_hash: "053b176e"
+source_hash: "b099c57e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:altr-dominating-set (Baskın küme)
 $D$, bir $G$ çizgesinin köşelerinden oluşan bir küme olsun. $G$'nin her köşesi $D$'deyse ya da $D$'de bir komşusu varsa $D$'ye **baskın küme** (dominating set) denir. $G$'nin [baskınlık sayısı]{.idx} $\gamma(G)$, $G$'nin bir baskın kümesinin alabileceği en küçük büyüklüktür.
+:::
+
+::: lean def:altr-dominating-set
 :::
 
 Bütün köşelerin kümesi baskındır, dolayısıyla $\gamma(G) \le n$. $\Delta$ en büyük derece olsun. Her köşe en çok $\Delta + 1$ köşeyi baskılar, dolayısıyla $\gamma(G) \ge n / (\Delta + 1)$. Köşelerin çok komşusu olduğunda rastgele bir küme köşelerin çoğunu baskılar ve bir onarım adımı onun kaçırdığı köşeleri ekler.

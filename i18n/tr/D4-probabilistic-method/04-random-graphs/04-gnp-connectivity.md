@@ -1,7 +1,7 @@
 ---
 title: "Yalıtılmış köşeler ve bağlantılılık"
 source: content/D4-probabilistic-method/04-random-graphs/04-gnp-connectivity.md
-source_hash: "0198f819"
+source_hash: "52ac20d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -83,6 +83,9 @@ $Q = (Q_n)$ aşikâr olmayan artan bir özellik olsun. Değerleri $(0, 1)$ için
 2. $p \ge (1 + \varepsilon) p^*$ ise $\mathbb{P}_p(Q_n) \to 1$ olur.
 
 Sabit bir çarpan farkıyla bile keskin eşik olmayan bir eşik fonksiyonuna [kaba eşik]{.idx} denir.
+:::
+
+::: lean def:gnp-sharp-threshold
 :::
 
 ::: corollary cor:gnp-connectivity-sharp (Bağlantılılığın keskin bir eşiği vardır) {lean="none: rests on thm:gnp-connectivity"}

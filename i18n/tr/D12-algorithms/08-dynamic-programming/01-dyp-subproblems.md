@@ -1,7 +1,7 @@
 ---
 title: Alt problemler ve bellekleme
 source: content/D12-algorithms/08-dynamic-programming/01-dyp-subproblems.md
-source_hash: "41109753"
+source_hash: "80ae2eb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ return a
 
 ::: definition def:dyp-subproblem-graph (Alt problem çizgesi)
 Bir indirgeme bağıntısının **alt problem çizgesi** (subproblem graph), her alt problem için bir köşesi olan ve $P$ için yazılan bağıntı $Q$'nun yanıtını doğrudan kullandığında $P$'den $Q$'ya bir yayı bulunan yönlü çizgedir.
+:::
+
+::: lean def:dyp-subproblem-graph
 :::
 
 Fibonacci özyinelemesinin alt problem çizgesinin köşeleri $0, \dots, n$'dir ve her $k \ge 2$ için $k$'den $k - 1$'e ve $k - 2$'ye giden yayları vardır. @fig:dyp-opening bu çizgeyi $n = 6$ için çağrı ağacının yanında çizer. Ağaç çizgeyi açar: çizgenin kökünden başlayan her yol ağacın bir düğümü olur. Küçük bir çizgenin üstel sayıda yolu olabilir ve düz özyineleme her yolun bedelini öder.

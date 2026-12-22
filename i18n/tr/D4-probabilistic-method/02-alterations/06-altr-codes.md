@@ -1,7 +1,7 @@
 ---
 title: "Silmeyle kodlar"
 source: content/D4-probabilistic-method/02-alterations/06-altr-codes.md
-source_hash: "5571cee6"
+source_hash: "998503bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ kelimesi olan bir ikili kod vardır.
 $V = V(n, d - 1)$ ve $q = 1/V$ olsun. $\{0, 1\}^n$'nin her kelimesini, öteki kelimelerden bağımsız olarak $q$ olasılıkla bir $S$ kümesine koyun. Birbirinden farklı kelimelerden oluşan bir $\{u, v\}$ ikilisine, $d_H(u, v) \le d - 1$ ise yakın deyin. Her kelime başka $V - 1$ kelimeye yakındır, dolayısıyla $2^n (V - 1)/2$ yakın ikili vardır. Bir yakın ikili $q^2$ olasılıkla $S$'dedir. $Y$, $S$'deki yakın ikililerin sayısı olsun. Beklenen değerin doğrusallığı gereğince
 $$ \mathbb{E} \bigl[ \lvert S \rvert - Y \bigr] = 2^n q - \frac{2^n (V - 1)}{2} q^2 \ge \frac{2^n}{V} - \frac{2^n}{2V} = \frac{2^{n - 1}}{V} . $$
 $\lvert S \rvert - Y$'nin en az bu beklenen değer kadar olduğu bir sonuç sabitleyin. $S$'deki her yakın ikilinin bir kelimesini çıkarın. En çok $Y$ kelime gider ve hiçbir yakın ikili kalmaz. Demek ki kalan kelimeler, en küçük uzaklığı en az $d$ olan ve en az $2^{n - 1}/V$ kelimesi olan bir kod oluşturur.
+:::
+
+::: lean thm:altr-codes
 :::
 
 İspat, @thm:altr-independent teoreminin başka bir çizgedeki ispatıdır. Kelimeler köşelerdir, yakın ikililer ayrıtlardır ve her köşenin derecesi $V - 1$'dir. Açgözlü bir seçim bunun 2 katını verir. Herhangi bir kelime alın, ona yakın bütün kelimeleri çıkarın ve bunu tekrarlayın. Her adım en çok $V$ kelime çıkarır, bu yüzden en az $2^n / V$ adım yapılır. Bu, Gilbert-Varshamov sınırıdır [@gilbert1952].

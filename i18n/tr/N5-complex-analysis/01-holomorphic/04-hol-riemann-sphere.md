@@ -1,7 +1,7 @@
 ---
 title: Riemann küresi
 source: content/N5-complex-analysis/01-holomorphic/04-hol-riemann-sphere.md
-source_hash: "516bc50f"
+source_hash: "43a8b6d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ $$ (a_3 - a_0)(x^2 + y^2) + 2a_1 x + 2a_2 y - (a_3 + a_0) = 0 . $$ {#eq:hol-circ
 ise $P(z) \in \Pi$ olur. $a_3 \neq a_0$ ise, yani $N \notin \Pi$ ise, bu bir çemberin, bir noktanın ya da boş kümenin denklemidir. $a_3 = a_0$ ise, yani $N \in \Pi$ ise, bu bir doğrunun denklemidir, çünkü bu durumda $(a_1, a_2) \neq 0$ olur (aksi halde $\Pi$, $S$'yi yalnızca $N$'de kesen $X_3 = 1$ düzlemi olurdu). Böylece $\Pi \cap S$ çemberinin $P^{-1}$ altındaki görüntüsü $\mathbb{C}$'nin bir çemberi ya da doğrusudur. Bu görüntü bir nokta ya da boş küme değildir, çünkü $P^{-1}$ birebir örtendir ve $\Pi \cap S$ sonsuzdur.
 
 Tersine, $c = c_1 + ic_2$ ve $\rho > 0$ olmak üzere $|z - c|^2 = \rho^2$ çemberinin denklemi $x^2 + y^2 - 2c_1 x - 2c_2 y + |c|^2 - \rho^2 = 0$ biçimindedir. Bu denklem, $a_1 = -c_1$, $a_2 = -c_2$ ve $a_3 - a_0 = 1$, $a_3 + a_0 = \rho^2 - |c|^2$ olacak şekilde seçilen $a_3, a_0$ için @eq:hol-circle-equation denklemidir. $2a_1 x + 2a_2 y = 2a_0$ doğrusu ise $a_3 = a_0$ ile @eq:hol-circle-equation denklemidir. Her iki durumda da $P$ eğriyi $\Pi \cap S$ içine gönderir ve ispatın birinci kısmına göre $P^{-1}(\Pi \cap S)$, aynı denkleme sahip bir çember ya da doğrudur. Dolayısıyla görüntü $\Pi \cap S$'nin tamamıdır.
+:::
+
+::: lean thm:hol-stereographic-circles
 :::
 
 Bölüm 9, çemberleri ve doğruları tek bir aile olarak ele almak için @thm:hol-stereographic-circles teoremini kullanır. Küre üzerinde $z \mapsto 1/z$ evirmesi, gerçek eksen etrafında $\pi$ açısıyla bir dönmedir (@exr:hol-inversion-sphere).

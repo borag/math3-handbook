@@ -1,7 +1,7 @@
 ---
 title: Momentler yöntemi
 source: content/P2-statistics/03-point-estimation/04-pest-moments.md
-source_hash: "9efdb9cd"
+source_hash: "2a190e21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\mu(\theta) = (\mu_1(\theta), \dots, \mu_k(\theta))$ dönüşümü modelin mome
 
 ::: definition def:pest-method-of-moments (Momentler yöntemi)
 $\mu$ moment dönüşümünün $\Theta$ üzerinde birebir olduğunu ve görüntüsünün $U \subseteq \mathbb{R}^k$ olduğunu varsayın. $\hat m = (\hat m_1, \dots, \hat m_k)$ vektörü $U$ içinde olduğunda, **momentler yöntemi** (method of moments) kestiricisi, $\mu(\hat\theta) = \hat m$ koşulunu sağlayan tek $\hat\theta \in \Theta$ değeridir, yani $\hat\theta = \mu^{-1}(\hat m)$. $\hat m$, $U$ dışında kaldığında kestirici $\Theta$ içinde önceden belirlenmiş bir değer alır.
+:::
+
+::: lean def:pest-method-of-moments
 :::
 
 $\mu_2, \dots, \mu_k$ yerine ortalamayı ve varyans gibi merkezî momentleri de eşleştirebiliriz. Bunlar aynı bilgiyi taşır, çünkü $E X^2 = \operatorname{Var} X + (E X)^2$ ve benzeri eşitlikler vardır; cevaplar da aynı çıkar. $\operatorname{Var}_\theta X$ ile eşleşen örneklem varyansı o zaman, $n$ böleniyle, $\hat\sigma_n^2 = \hat m_2 - \hat m_1^2$ olur.

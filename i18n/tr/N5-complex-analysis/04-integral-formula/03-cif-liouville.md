@@ -1,7 +1,7 @@
 ---
 title: Cauchy kestirimleri ve Liouville teoremi
 source: content/N5-complex-analysis/04-integral-formula/03-cif-liouville.md
-source_hash: "b5df766c"
+source_hash: "c88a650c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $f$ tam fonksiyon olsun ve her $z$ için $|f(z)| \le A + B |z|^N$ olacak biçimd
 
 ::: proof
 @thm:cif-analytic gereğince bütün $\mathbb{C}$ üzerinde $f(z) = \sum_n a_n z^n$ olur. $n > N$ için $C(0, R)$ üzerindeki kestirim $|a_n| \le (A + B R^N)/R^n$ verir ve bu, $R \to \infty$ iken $0$'a yakınsar. Böylece $n > N$ için $a_n = 0$ olur.
+:::
+
+::: lean prop:cif-polynomial-growth
 :::
 
 ## Cebirin temel teoremi

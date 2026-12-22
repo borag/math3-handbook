@@ -1,7 +1,7 @@
 ---
 title: Problemler ve kodlamalar
 source: content/D12-algorithms/11-np-reductions/01-npc-problems.md
-source_hash: "92ded277"
+source_hash: "a7130810"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir algoritma girdisini bir bit dizgisi olarak görür. $\{0, 1\}^*$, bütün so
 
 ::: definition def:npc-decision-problem (Karar problemi)
 Bir $L \subseteq \{0, 1\}^*$ kümesine **karar problemi** (decision problem) denir. $x \in L$ ise $x$ dizgisi $L$'nin bir evet örneğidir, değilse bir hayır örneğidir. Bir algoritma her $x$ girdisinde duruyor ve $x \in L$ olduğunda 1, $x \notin L$ olduğunda 0 çıktısı veriyorsa, bu algoritma $L$'ye karar verir.
+:::
+
+::: lean def:npc-decision-problem
 :::
 
 Bir dizgi kümesine dil de denir. Bu bölümün problemlerinin büyük harflerle yazılmış adları vardır. İşte ilk dördü.
@@ -33,6 +36,9 @@ Bir çizge bir bit dizgisi değildir. Önce bir bit dizgisi olarak yazılması g
 Birebir bir $e: I \to \{0, 1\}^*$ dönüşümüne, $I$ örnekler kümesinin bir **kodlama**sı (encoding) denir. Bir $i$ örneğinin $e$ altındaki büyüklüğü $|e(i)|$'dir. $I$'nın $e$ altındaki problemi, evet örnekleri $i$ için $e(i)$ dizgilerinin kümesidir.
 :::
 
+::: lean def:npc-encoding
+:::
+
 Köşeleri $0, \dots, n - 1$ olan bir çizgenin birkaç doğal kodlaması vardır. Komşuluk matrisi, satır satır yazılan $n^2$ bit verir. Bir ayrıt listesi önce $n$'yi yazar, sonra her ayrıtı ikili düzende bir sayı çifti olarak yazar; $m$ ayrıt için $O((m + 1) \log (n + 1))$ bit gerekir. Hiçbir örneğin kodu olmayan bir dizgiye de cevap verilmelidir. Anlaşmaya göre bu tür dizgiler hayır örnekleridir ve bir algoritma bunları biçim denetimiyle bulur.
 
 Bir sayının büyüklüğü daha önemlidir. $t \ge 1$ için $t$ sayısı ikili düzende $\lfloor \log_2 t \rfloor + 1$ bit, birli düzende ise $t$ simge tutar; birli düzendeki kod $1^t$ dizgisidir. Bölüm 8'de alt küme toplamı için tablo $O(nt)$ adım alır (@def:dyp-pseudo-polynomial). Birli düzendeki bir girdi için bu, büyüklüğe göre polinomdur, çünkü büyüklük en az $n + t$'dir. İkili düzendeki bir girdi için büyüklük yaklaşık $n \log_2 t$'dir. O zaman $N$ büyüklüğündeki bir girdi için $t$, $2^{\sqrt N}$ olabilir ve tablo üstel zaman alır. Bir adım sayısı, girdinin kodlamasını belirtmelidir.
@@ -43,6 +49,9 @@ Her kod diğerine hızla dönüştürülebiliyorsa iki kodlama birbirinin yerine
 
 ::: definition def:npc-related (Polinom ilişkili kodlamalar)
 $I$'nın $e$ ve $e'$ kodlamaları, $e(i)$'den $e'(i)$'yi ve $e'(i)$'den $e(i)$'yi girdilerinin uzunluğuna göre polinom zamanda hesaplayan algoritmalar varsa polinom ilişkili kodlamalardır.
+:::
+
+::: lean def:npc-related
 :::
 
 Komşuluk matrisi ile ayrıt listesi polinom ilişkilidir. Matristen, $n^2$ eleman üzerinde bir döngü listeyi yazar. Listeden, ayrıtlar üzerinde bir döngü matrisi $O(n^2 + m \log n)$ adımda doldurur. İkili ve birli düzenler polinom ilişkili değildir, çünkü $t$'nin birli kodunun uzunluğu $t$'dir ve bu, ikili kodun uzunluğuna göre üsteldir.

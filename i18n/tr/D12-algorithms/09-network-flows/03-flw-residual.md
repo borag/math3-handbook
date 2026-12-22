@@ -1,7 +1,7 @@
 ---
 title: Artık ağlar ve artırıcı yollar
 source: content/D12-algorithms/09-network-flows/03-flw-residual.md
-source_hash: "f169f169"
+source_hash: "94d94cc7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir akış kurmanın doğal yolu açgözlü yoldur: $s$'den $t$'ye yayları dolu
 $f$, $N$ içinde bir akış olsun. Bir köşe ikilisinin artık kapasitesi şudur:
 $$c_f(u, v) = c(u, v) - f(u, v) + f(v, u).$$
 Köşeleri $V$ olan ve $c_f(u, v) > 0$ olan her ikili için kapasitesi $c_f(u, v)$ olan bir $(u, v)$ yayı bulunan ağa **artık ağ** (residual network) denir ve $N_f$ ile gösterilir. $f$ için bir artırıcı yol, $N_f$ içinde $s$'den $t$'ye giden bir yoldur. Bu yolun $\delta$ artık kapasitesi, yaylarının artık kapasitelerinin en küçüğüdür.
+:::
+
+::: lean def:flw-residual
 :::
 
 Artık kapasitenin iki parçası vardır. $c(u, v) - f(u, v)$ parçası $(u, v)$ yayında kalan boşluktur, $f(v, u)$ ise ters yayda iptal edebileceğimiz akıştır. $N_f$ içindeki bir yay, $f(u, v) < c(u, v)$ olduğunda bir ileri yaydır, akışı pozitif olan bir yaya ters yönde gittiğinde ise bir geri yaydır. Hem $(u, v)$ hem $(v, u)$ yayı varsa iki parça toplanır. Artık ağın en çok $2m$ yayı vardır, çünkü $N$ içindeki her $(u, v)$ yayı en çok $(u, v)$ ve $(v, u)$ ikililerini verir.

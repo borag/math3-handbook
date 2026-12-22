@@ -1,7 +1,7 @@
 ---
 title: Güçlü bileşenler
 source: content/D12-algorithms/06-graph-algorithms/04-gra-strong.md
-source_hash: "477fe66c"
+source_hash: "d06b57ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:gra-strong-component (Güçlü bileşenler)
 Yönlü bir çizgenin $u$ ve $v$ köşeleri için $u$, $v$'ye ve $v$, $u$'ya ulaşıyorsa bu köşelere karşılıklı ulaşılabilir denir ve $u \leftrightarrow v$ yazılır. Çizgenin güçlü bileşenleri, $\leftrightarrow$ bağıntısının sınıflarıdır. Çizgenin yalnızca bir güçlü bileşeni varsa çizgeye güçlü bağlantılı denir.
+:::
+
+::: lean def:gra-strong-component
 :::
 
 $\leftrightarrow$ bağıntısı bir [[equivalence-relation|denklik bağıntısı]]dır (@def:equivalence-relation), bu yüzden sınıfları köşe kümesini parçalara ayırır. Bağıntı yansıyandır, çünkü uzunluğu 0 olan yürüyüş $u$'dan $u$'ya gider. Tanımı gereği simetriktir. Geçişkendir, çünkü $u$'dan $v$'ye bir yürüyüşün ardından $v$'den $w$'ye bir yürüyüş, $u$'dan $w$'ye bir yürüyüştür ve geri dönüş yolu için de aynısı geçerlidir. @sec:gra-lean bu ispatı Lean'de kontrol eder. $u \leftrightarrow v$ iken, $u$'dan $v$'ye giden bir yürüyüş üzerindeki her köşe $u$'nun sınıfındadır: o köşe $v$'ye ve dolayısıyla $u$'ya ulaşır, $u$ da ona ulaşır.
@@ -22,6 +25,9 @@ $G$ yönlü bir çizge olsun. Bileşen çizgesinin $G$'nin her güçlü bileşen
 Bileşen çizgesinde bir $C_1, \dots, C_k, C_1$ döngüsü olsaydı, $C_1$'in her köşesinden $C_2$'nin her köşesine ve geri yürüyüşler verirdi. O zaman $C_1$ ve $C_2$ tek bir sınıf olurdu, bu ise yanlıştır. Demek ki bileşen çizgesi döngüsüzdür.
 
 $(x, y)$, $G$'nin $x \in C$ ve $y \in C'$ olan bir yayı olsun. $z$, $C \cup C'$ içinde aramanın ilk keşfettiği köşe olsun. $z \in C$ ise $d(z)$ anında $C$ ve $C'$'nin bütün köşeleri beyazdır. Bunların her birine $z$'den, $C$ içindeki bir yolla ulaşılır; bu yolu belki $(x, y)$ yayı ve $C'$ içindeki bir yol izler. @thm:gra-white-path gereğince hepsi $z$'nin torunlarıdır, bu yüzden $f(z) = f(C)$, $C'$ içindeki her bitiş zamanından büyüktür. $z \in C'$ ise aynı argümanla $C'$'nin bütün köşeleri $z$'nin torunlarıdır ve $f(z) = f(C')$ olur. $C$'nin hiçbir köşesine $z$'den ulaşılamaz, çünkü ulaşılabilseydi $C'$ de $C$'ye ulaşırdı ve ikisi tek sınıf olurdu. Yani $C$'nin köşeleri $z$'nin torunları değildir ve $d(z)$ anında beyazdır. @lem:gra-parenthesis gereğince aralıkları $f(z)$'den sonra başlar, dolayısıyla $f(C) > f(z) = f(C')$ olur.
+:::
+
+::: lean prop:gra-component-graph
 :::
 
 ## Kosaraju ve Sharir algoritması

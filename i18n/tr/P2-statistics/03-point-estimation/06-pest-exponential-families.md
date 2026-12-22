@@ -1,7 +1,7 @@
 ---
 title: Üstel aileler
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "7ae89d0d"
+source_hash: "8b04abe8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ f(x; \theta) = h(x) \exp\Big( \sum_{j=1}^k \eta_j(\theta) \, T_j(x) - B(\thet
 $\eta = (\eta_1, \dots, \eta_k)$'nın kendisini parametre olarak kullandığımızda aile doğal biçimdedir:
 $$ f(x; \eta) = h(x) \exp\big( \eta \cdot T(x) - A(\eta) \big) , \qquad A(\eta) = \ln \int h(x) \, e^{\eta \cdot T(x)} \, dx , $$
 kütle fonksiyonlarında integralin yerine toplam yazılır. O zaman $\eta$ **doğal parametre** (natural parameter), $A$ ise **log-normalleştirici** (log-normalizer) olur. Doğal parametre uzayı, $A(\eta) < \infty$ olan $\eta$'ların kümesidir.
+:::
+
+::: lean def:pest-exponential-family
 :::
 
 $A$ fonksiyonu serbestçe seçilmez. $f$'yi bir kütle ya da yoğunluk fonksiyonu yapan sabitin logaritmasıdır, bu yüzden $h$ ve $T$ tarafından belirlenir. $h(x) > 0$ olan küme bütün parametreler için aynıdır. Bu güçlü bir kısıttır ve @pit:pest-expfam-support uyarısında ona döneceğiz.
@@ -44,6 +47,9 @@ ve toplamlar vektörü $\big( \sum_i T_1(X_i), \dots, \sum_i T_k(X_i) \big)$, $\
 
 ::: proof
 Üstellerin çarpımı toplamın üstelidir, bu da formülü verir. Formül, @thm:pest-factorization içindeki $g(t(x); \theta) \, h_n(x)$ biçimindedir. Burada $t(x)$ toplamlar vektörü, $h_n(x) = \prod_i h(x_i)$ ve $g(t; \theta) = \exp\big( \sum_j \eta_j(\theta) t_j - n B(\theta) \big)$'dır.
+:::
+
+::: lean prop:pest-expfam-sufficient
 :::
 
 Yani her $n$ için veri $k$ sayıya iner: Bernoulli, Poisson ve üstel modellerde $\sum_i X_i$, normal modelde $(\sum_i X_i, \sum_i X_i^2)$, gama modelinde $(\sum_i \ln X_i, \sum_i X_i)$.

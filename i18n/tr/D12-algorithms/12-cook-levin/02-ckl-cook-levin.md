@@ -1,7 +1,7 @@
 ---
 title: Cook-Levin teoremi
 source: content/D12-algorithms/12-cook-levin/02-ckl-cook-levin.md
-source_hash: "0ce19220"
+source_hash: "387ba8af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bölüm 11'e göre (@exr:npc-one-tape) bir doğrulayıcı tek şeritli bir Turin
 
 ::: definition def:ckl-tableau (Tablo)
 $M$ tek şeritli bir Turing makinesi, $w$ bir girdi ve $T \ge |w|$ adım sayısı olsun. Satırları $0, \dots, T$ ve her satırda hücreleri $0, \dots, T$ olan tabloya, $M$'nin $w$ üzerinde $T$ adımlık **tablo**su (tableau) denir. $i$. satır, $M$'nin $i$ adım sonraki konfigürasyonudur; $M$ $i$ adımdan daha az adımda durmuşsa son konfigürasyondur.
+:::
+
+::: lean def:ckl-tableau
 :::
 
 $T$ adımda kafa 0. hücreden en çok $T$ hücre uzaklaşır, bu yüzden bütün çalışmayı $T + 1$ hücre tutar. Durmuş bir makine son satırını tekrarlar, dolayısıyla tabloda tam $T + 1$ satır vardır. Çalışma ancak ve ancak $T$. satır $q_{\mathrm{acc}}$ durumunu tutuyorsa $T$ adım içinde kabul eder. @fig:ckl-tableau içindeki resim, tek sayıda 1 içeren dizgileri kabul eden bir makinenin tablosunu 10 girdisi üzerinde gösterir.
@@ -32,6 +35,9 @@ $i + 1$. satırın $j$. hücresi için **pencere** (window), $i$. satırın içe
 1. $b = (r, s)$ ise ve $r$ bir durma durumuysa $\nu = b$;
 2. $b = (r, s)$ ise ve $\delta(r, s) = (r', s', D)$ ise, kafa hareket edemiyorsa, yani 0. hücrede $D = \mathrm{L}$ ise $\nu = (r', s')$; aksi hâlde $\nu = s'$;
 3. $b$ bir şerit simgesiyse, kafa $j$. hücreye giriyorsa $\nu = (r', b)$; bu, $a = (r, s)$ olması ve $\delta(r, s)$'nin sağa gitmesi ya da $c = (r, s)$ olması ve $\delta(r, s)$'nin sola gitmesi demektir; aksi hâlde $\nu = b$.
+:::
+
+::: lean def:ckl-window
 :::
 
 ::: lemma lem:ckl-windows (Pencereler sonraki satırı belirler)

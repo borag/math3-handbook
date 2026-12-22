@@ -1,7 +1,7 @@
 ---
 title: Tutarlılık
 source: content/P2-statistics/03-point-estimation/03-pest-consistency.md
-source_hash: "f4f60779"
+source_hash: "50615a56"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \lim_{n \to \infty} P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) = 0 
 Her $\theta$ için $P_\theta$ altında hemen hemen kesin olarak $T_n \to g(\theta)$ oluyorsa diziye **güçlü tutarlı** (strongly consistent) denir (@def:almost-sure-convergence).
 :::
 
+::: lean def:pest-consistent
+:::
+
 Güçlü tutarlılık tutarlılığı gerektirir (@prop:as-implies-probability). Bu kitapta nitelemesiz “tutarlı” sözcüğü birinci türü anlatır. Koşul, yansızlıkta olduğu gibi her $\theta$ için sağlanmalıdır, çünkü hangi $\theta$'nın doğru olduğunu bilmiyoruz. Tutarlılık zayıf bir istektir: verilen bir $n$ için hatanın büyüklüğü hakkında hiçbir şey söylemez.
 
 ## Hata kareler ortalamasından tutarlılık
@@ -36,6 +39,9 @@ Her $\theta \in \Theta$ için $n \to \infty$ iken $\operatorname{MSE}_{T_n}(\the
 $\theta$ ve $\varepsilon > 0$ sabit olsun. Markov eşitsizliğini (@thm:markov-inequality) $(T_n - g(\theta))^2$ için uygularsak şunu elde ederiz:
 $$ P_\theta \big( |T_n - g(\theta)| > \varepsilon \big) \le P_\theta \big( (T_n - g(\theta))^2 \ge \varepsilon^2 \big) \le \frac{\operatorname{MSE}_{T_n}(\theta)}{\varepsilon^2} \to 0 . $$
 @thm:pest-bias-variance gereğince hata kareler ortalaması $\operatorname{Var}_\theta T_n \ge 0$ ve $b_{T_n}(\theta)^2 \ge 0$ terimlerinin toplamıdır. Negatif olmayan iki terimin toplamı ancak ve ancak iki terim de 0'a yakınsıyorsa 0'a yakınsar.
+:::
+
+::: lean prop:pest-mse-consistent
 :::
 
 ::: example ex:pest-mse-consistent-cases
@@ -60,6 +66,9 @@ $U_n$ ve $V_n$ rastgele değişkenler olsun ve $a$, $b$ sayıları için olasıl
 $\varepsilon > 0$ olsun. Süreklilik gereğince, $|u - a| < \delta$ ve $|v - b| < \delta$ olduğunda $|h(u, v) - h(a, b)| \le \varepsilon$ olacak şekilde bir $\delta > 0$ vardır. Bu yüzden $\{|h(U_n, V_n) - h(a, b)| > \varepsilon\}$ olayı $\{|U_n - a| \ge \delta\} \cup \{|V_n - b| \ge \delta\}$ olayının içindedir ve dolayısıyla şu geçerlidir:
 $$ \mathbb{P} \big( |h(U_n, V_n) - h(a, b)| > \varepsilon \big) \le \mathbb{P}(|U_n - a| \ge \delta) + \mathbb{P}(|V_n - b| \ge \delta) \to 0 . $$
 Hemen hemen kesin yakınsama için $U_n(\omega) \to a$ ve $V_n(\omega) \to b$ olan bir $\omega$ sonucunu sabitleyin. O zaman süreklilikten $h(U_n(\omega), V_n(\omega)) \to h(a, b)$ olur ve bu tür sonuçların olasılığı 1'dir. Daha çok dizi için birleşimde daha çok terim almak yeter.
+:::
+
+::: lean lem:pest-continuous-map
 :::
 
 ::: example ex:pest-variance-consistent

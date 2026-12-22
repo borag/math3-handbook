@@ -1,7 +1,7 @@
 ---
 title: coNP ve açık kalan problem
 source: content/D12-algorithms/11-np-reductions/06-npc-conp.md
-source_hash: "caa1f2cc"
+source_hash: "5d94dcdd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir sertifika, evet cevabını ispatlar. CLIQUE için bir hayır cevabının, ya
 
 ::: definition def:npc-class-conp (coNP sınıfı)
 $\overline L \in \mathrm{NP}$ olacak biçimdeki $L$ karar problemlerinin kümesine **coNP sınıfı** (class coNP) denir.
+:::
+
+::: lean def:npc-class-conp
 :::
 
 Yani $L \in \mathrm{coNP}$ olması, $L$'nin hayır örneklerinin, bir doğrulayıcının polinom zamanda kontrol ettiği sertifikaları olması demektir. Hamilton döngüsü içermeyen çizgeler coNP içinde bir problem oluşturur. Asal sayılar da öyledir, çünkü onların tümleyeni olan bileşik sayılar ve doğru biçimde bir sayı olmayan dizgiler NP içindedir. Bir problem coNP içindeyse ve coNP içindeki her problem ona indirgeniyorsa o probleme coNP-tam denir. $x \in A \iff f(x) \in B$ ifadesi $x \in \overline A \iff f(x) \in \overline B$ ifadesiyle aynı olduğundan, $A$'dan $B$'ye bir indirgeme aynı zamanda $\overline A$'dan $\overline B$'ye bir indirgemedir. Bu yüzden NP-tam bir problemin tümleyeni coNP-tamdır. Bölüm 12 HAM-CYCLE'ın NP-tam olduğunu gösterdikten sonra, Hamilton döngüsü içermeyen çizgeler buna bir örnek olur.

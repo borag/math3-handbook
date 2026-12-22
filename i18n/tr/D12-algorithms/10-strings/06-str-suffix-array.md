@@ -1,7 +1,7 @@
 ---
 title: Sonek dizileri
 source: content/D12-algorithms/10-strings/06-str-suffix-array.md
-source_hash: "f1ac2923"
+source_hash: "d63cab09"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sıra, bir sözlüğün sırasıdır. $u \ne v$ kelimeleri için, $u$ kelimesi $
 $s$, uzunluğu $n$ olan bir kelime olsun. $s$'nin **sonek dizisi** (suffix array), şu koşulu sağlayan $\{0, \dots, n - 1\}$ permütasyonu $\mathrm{sa}$'dır:
 $$ s[\mathrm{sa}[0]:] < s[\mathrm{sa}[1]:] < \dots < s[\mathrm{sa}[n-1]:] . $$
 Tersine rank denir: $\mathrm{sa}[r] = i$ olduğunda $\mathrm{rank}[i] = r$.
+:::
+
+::: lean def:str-suffix-array
 :::
 
 Sonekler birbirinden farklıdır, çünkü uzunlukları farklıdır. Bu yüzden sıra kesindir ve dizi tektir. $s = \text{banana}$ için sıralı sonekler a, ana, anana, banana, na, nana'dır ve $\mathrm{sa} = (5, 3, 1, 0, 4, 2)$ olur. @fig:str-suffix-array içindeki resim bunları sonraki kısmın lcp dizisiyle birlikte listeler. Dizi $n$ kelimelik bellek tutar. Hiç harf saklamaz, çünkü her sonek başlangıcıyla verilir.

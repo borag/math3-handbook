@@ -1,7 +1,7 @@
 ---
 title: İstatistikler ve dağılımları
 source: content/P2-statistics/02-sampling-laws/01-sdist-statistics.md
-source_hash: "af256b1d"
+source_hash: "6e87866e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Lan, büyük bir sevkiyattan 16 torba pirinci tartıyor ve ortalama ağırlığ�
 $X_1, \ldots, X_n$ bir örneklem olsun. $g$, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden ve bilinmeyen parametrelere bağlı olmayan sabit bir fonksiyon olmak üzere, $T = g(X_1, \ldots, X_n)$ rastgele değişkenine **istatistik** (statistic) denir.
 :::
 
+::: lean def:sdist-statistic
+:::
+
 İstatistik, veriyi gördüğümüzde hesaplayabileceğimiz bir sayı ya da sayı listesidir. Bölüm 1'deki örneklem ortalaması ve [[sample-variance|örneklem varyansı]] (@def:desc-sample-variance) istatistiklerdir:
 $$ \overline{X} = \frac1n \sum_{i=1}^n X_i , \qquad S^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X})^2 . $$ {#eq:sdist-mean-variance}
 En büyük değer $\max_i X_i$, ortanca ve $(\overline{X}, S^2)$ ikilisi de öyledir. Örneklem büyüklüğünü belirtmemiz gerektiğinde $\overline{X}_n$ ve $S_n^2$ yazarız. $g$ fonksiyonu ölçülebilir olmalıdır; bu kitaptaki bütün fonksiyonlar öyledir.
 
 ::: definition def:sdist-sampling-distribution (Örnekleme dağılımı)
 Bir $T$ istatistiğinin **örnekleme dağılımı** (sampling distribution), $T$'nin bir rastgele değişken olarak dağılımıdır: değer kümeleri $B$ için $\mathbb{P}(T \in B)$ olasılıkları.
+:::
+
+::: lean def:sdist-sampling-distribution
 :::
 
 Örnekleme dağılımı, örneklemin dağılımına ve $n$'ye bağlıdır. Sabit bir dağılım için $T$'nin bir örneklemden ötekine nasıl değiştiğini söyler.
@@ -44,6 +50,9 @@ Beklenen değer doğrusaldır, bu yüzden $\mathbb{E}[\overline{X}] = \frac1n \s
 $$ \operatorname{Var}(\overline{X}) = \frac{1}{n^2} \sum_{i=1}^n \operatorname{Var}(X_i) = \frac{n\sigma^2}{n^2} = \frac{\sigma^2}{n} . $$
 :::
 
+::: lean prop:sdist-mean-of-mean
+:::
+
 P1 bu sonuçla @ex:jd-sample-mean olarak karşılaşmıştı. $\overline{X}$'in standart sapması $\frac{\sigma}{\sqrt n}$'dir, yani ortalamanın standart hatasıdır. Standart hatayı yarıya indirmek için Lan'ın torba sayısını dört katına çıkarması gerekir.
 
 ::: proposition prop:sdist-unbiased-s2 (Örneklem varyansı yansızdır)
@@ -54,6 +63,9 @@ $X_1, \ldots, X_n$ b.a.d. olsun, varyansları $\sigma^2 < \infty$ olsun ve $n \g
 Ortalama $\mu$ olsun. $X_i - \mu = (X_i - \overline{X}) + (\overline{X} - \mu)$ yazın, karesini alın ve $i$ üzerinden toplayın. Çapraz terimlerin toplamı $2(\overline{X} - \mu) \sum_i (X_i - \overline{X}) = 0$ olur, çünkü $\sum_i (X_i - \overline{X}) = n\overline{X} - n\overline{X} = 0$. Böylece
 $$ \sum_{i=1}^n (X_i - \overline{X})^2 = \sum_{i=1}^n (X_i - \mu)^2 - n (\overline{X} - \mu)^2 . $$ {#eq:sdist-sum-squares}
 Beklenen değerleri alın. Her $\mathbb{E}[(X_i - \mu)^2]$ değeri $\sigma^2$'dir ve @prop:sdist-mean-of-mean gereğince $\mathbb{E}[(\overline{X} - \mu)^2] = \operatorname{Var}(\overline{X}) = \frac{\sigma^2}{n}$'dir. Sağ tarafın ortalaması $n\sigma^2 - \sigma^2 = (n - 1)\sigma^2$ olur. $n - 1$'e bölün.
+:::
+
+::: lean prop:sdist-unbiased-s2
 :::
 
 İspat, $n - 1$ bölenini açıklar. Verinin ortasında duran $\overline{X}$'ten sapmalar, ortalama olarak $\mu$'dan sapmalardan daha küçüktür. Kayıp, $n$ terimin her biri için $\overline{X}$'in bir varyansı kadardır, yani toplam $\sigma^2$. Bölüm 3, ortalaması doğru olan bir kestiriciye yansız der.

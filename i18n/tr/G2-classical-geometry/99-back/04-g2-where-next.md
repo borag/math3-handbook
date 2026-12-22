@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G2-classical-geometry/99-back/04-g2-where-next.md
-source_hash: "d93604df"
+source_hash: "377499b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G3, bir yüzeydeki eğriliği birinci ve ikinci temel formlarla ölçer. Bölüm
 
 ## G8 Riemann Geometrisi
 
-G8, herhangi bir boyuttaki bir manifold üzerinde uzunlukları, açıları ve eğriliği inceler. Sabit eğrilikli uzayları küre, Öklid uzayı ve hiperbolik uzaydır. Bunlar, her boyutta, dönüm noktasındaki üç geometridir ve Bölüm 10'daki hiperboloit, $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$ formuyla bunlara genişler. Karşılaştırma teoremleri bir manifoldu bu üç model uzayla kıyaslar. G8 için G3 ve G4 Manifoldlar gerekir.
+G8, herhangi bir boyuttaki bir manifold üzerinde uzunlukları, açıları ve eğriliği inceler. Sabit eğrilikli uzayları küre, Öklid uzayı ve hiperbolik uzaydır. Bunlar, her boyutta, dönüm noktasındaki üç geometridir ve Bölüm 10'daki hiperboloit, $x_1^2 + \cdots + x_n^2 - x_{n+1}^2$ formuyla bunlara genişler. Karşılaştırma teoremleri bir manifoldu bu üç model uzayla kıyaslar. G8 için G3, G4 Manifoldlar ve G5 Cebirsel Topoloji gerekir.
 
 ## N5 Karmaşık Analiz
 

@@ -1,7 +1,7 @@
 ---
 title: Her tümcede üç literal
 source: content/D12-algorithms/12-cook-levin/03-ckl-three-sat.md
-source_hash: "9c9103da"
+source_hash: "30f1846b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sonraki kısımlardaki indirgemeler, bütün tümceleri aynı küçük uzunlukta
 
 ::: definition def:ckl-three-sat (3-SAT)
 CNF-SAT'ın, her tümcesinde üç farklı değişken üzerinde tam üç literal bulunan formüllerle sınırlanmış hâline **3-SAT** denir.
+:::
+
+::: lean def:ckl-three-sat
 :::
 
 ::: theorem thm:ckl-three-sat (3-SAT NP-tamdır)

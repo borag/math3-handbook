@@ -1,7 +1,7 @@
 ---
 title: Merkez ve yayılım
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "c030a497"
+source_hash: "19edff8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Böylece $c$'ye göre kare sapmaların toplamı en küçük değerini $c = \bar{
 
 ::: proof
 $x_i - c = (x_i - \bar{x}) + (\bar{x} - c)$ yazın ve kareyi açın. Çapraz terimlerin toplamı $2 (\bar{x} - c) \sum_i (x_i - \bar{x})$ olur ve $\sum_i (x_i - \bar{x}) = n\bar{x} - n\bar{x} = 0$ eder. Son terim $n (\bar{x} - c)^2$, $c = \bar{x}$ olmadıkça pozitiftir.
+:::
+
+::: lean prop:desc-mean-minimizes
 :::
 
 ::: proposition prop:desc-median-minimizes (Bir ortanca mutlak sapmaları en küçük yapar)
@@ -44,6 +47,9 @@ Ortalama bütün değerleri eşit ağırlıkla kullanır, ortanca ise yalnızca 
 $0 \le \alpha < \frac12$ ve $g = \lfloor \alpha n \rfloor$ olsun. Şu sayıya verinin $\alpha$ düzeyindeki **kırpılmış ortalama** (trimmed mean) denir:
 $$ \bar{x}_\alpha = \frac{1}{n - 2g} \sum_{i = g + 1}^{n - g} x_{(i)} , $$
 yani en küçük $g$ ve en büyük $g$ değer çıkarıldıktan sonra kalan değerlerin ortalaması.
+:::
+
+::: lean def:desc-trimmed-mean
 :::
 
 $\alpha = 0$ için kırpılmış ortalama, ortalamanın kendisidir. $\alpha$, $\frac12$'ye yakın olduğunda yalnızca ortadaki bir ya da iki değeri tutar, yani ortanca olur. $\alpha = 0.1$ ve $\alpha = 0.2$ düzeyleri yaygındır. Atlama ve artistik paten hakemleri en yüksek ve en düşük puanları atarken aynı fikri kullanır. Kod veriyi sıralar ve ortadaki kısmı toplar:
@@ -73,6 +79,9 @@ $$ S_n^2 = \frac{1}{n - 1} \sum_{i=1}^n (X_i - \overline{X}_n)^2 , $$
 karekökü $S_n$ ise örneklem standart sapmasıdır. Aynı toplamın $n$'ye bölünmüş hâli $\hat{\sigma}_n^2$ diye yazılır, yani $\hat{\sigma}_n^2 = \frac{n - 1}{n} S_n^2$.
 :::
 
+::: lean def:desc-sample-variance
+:::
+
 Veri üzerinde $s^2$ ve $s$, $S_n^2$ ile $S_n$'nin değerleridir; $s$, S22'deki örneklem standart sapmasıdır. $n - 1$ böleninin bir nedeni vardır ve sonraki önerme bu nedeni verir.
 
 ::: proposition prop:desc-variance-identity (Varyans özdeşliği)
@@ -85,6 +94,9 @@ $X_1, \ldots, X_n$, varyansı $\sigma^2 < \infty$ olan bir dağılımdan alınm�
 İlk iddia, @prop:desc-mean-minimizes önermesinin $c = 0$ durumudur. İkincisi için $\mu$ dağılımın ortalaması olsun ve @prop:desc-mean-minimizes önermesini $c = \mu$ ile kullanın:
 $$ \sum_{i=1}^n (X_i - \mu)^2 = \sum_{i=1}^n (X_i - \overline{X}_n)^2 + n (\overline{X}_n - \mu)^2 . $$
 Beklenen değerleri alın. Sol tarafın beklenen değeri $n \sigma^2$'dir. @thm:variance-of-sum gereğince $\overline{X}_n$ ortalamasının varyansı $\frac{\sigma^2}{n}$'dir, bu yüzden son terimin beklenen değeri $\sigma^2$'dir. Böylece ortadaki toplamın beklenen değeri $(n - 1) \sigma^2$ olur ve $n - 1$'e bölmek $\mathbb{E}[S_n^2] = \sigma^2$ verir.
+:::
+
+::: lean prop:desc-variance-identity
 :::
 
 ## Varyansı hesaplamak
@@ -129,6 +141,9 @@ Yöntem hiçbir zaman büyük bir kare oluşturmaz. Güncel ortalamaya olan $d$ 
 
 ::: definition def:desc-mad (Ortanca mutlak sapma)
 $m$, $x_1, \ldots, x_n$ verisinin ortancası olsun. $\lvert x_1 - m \rvert, \ldots, \lvert x_n - m \rvert$ uzaklıklarının ortancasına **ortanca mutlak sapma** (median absolute deviation) denir. Bunu $\operatorname{MAD}$ diye yazarız.
+:::
+
+::: lean def:desc-mad
 :::
 
 Normal veri için MAD, standart sapmadan küçüktür. $X$, ortalaması $\mu$ ve standart sapması $\sigma$ olan normal bir değişkense $\lvert X - \mu \rvert$'nun ortancası $\sigma \, \Phi^{-1}(\frac34) \approx 0.6745 \, \sigma$ olur. Böylece normal veri için $1.4826 \cdot \operatorname{MAD}$, $\sigma$'yı kestirir ve paket bu çarpanı `MADNormal` sabiti olarak tutar.

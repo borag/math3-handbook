@@ -1,7 +1,7 @@
 ---
 title: "Farklı alt küme toplamları"
 source: content/D4-probabilistic-method/03-second-moment/04-smm-subset-sums.md
-source_hash: "8c0634fc"
+source_hash: "ead1ff2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\{1, 2, 4, \dots, 2^{k - 1}\}$ kümesinin hiçbir iki alt kümesinin toplamı a
 
 ::: definition def:smm-distinct-sums (Farklı alt küme toplamları)
 $k$ pozitif tam sayıdan oluşan bir $\{x_1, \dots, x_k\}$ kümesinin $2^k$ alt kümesinin $2^k$ farklı toplamı varsa bu kümeye **alt küme toplamları farklı küme** (set with distinct subset sums) denir. Burada boş alt kümenin toplamı 0'dır.
+:::
+
+::: lean def:smm-distinct-sums
 :::
 
 Örneğin $\{3, 5, 6, 7\}$'nin alt küme toplamları farklıdır, $\{1, 2, 3\}$'ünkiler ise farklı değildir, çünkü $1 + 2 = 3$'tür. $[n]$'nin, alt küme toplamları farklı olan $k$ tam sayılı bir küme içermesini sağlayan en küçük $n$ kaçtır? Buna $k$ için en büyük elemanın en küçük değeri deriz. 2'nin kuvvetleri, bunun en çok $2^{k - 1}$ olduğunu gösterir. @fig:smm-subset-sums, en büyük elemanları daha küçük olan kümeler gösteriyor.

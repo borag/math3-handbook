@@ -1,7 +1,7 @@
 ---
 title: "Küçük baskın kümesi olmayan turnuvalar"
 source: content/D4-probabilistic-method/01-first-moment/01-fmm-opening.md
-source_hash: "1b16ed46"
+source_hash: "6a6dafee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $n$ oyunculu bir [[tournament|turnuva]], lig usulü oynanan oyunların sonucunu 
 
 ::: definition def:fmm-property-sk ($S_k$ özelliği)
 $1 \le k < n$ olsun. $n$ oyunculu bir $T$ turnuvasında, $k$ oyunculu her $K$ kümesi için $K$'nin dışında olup $K$'nin her oyuncusunu yenen bir oyuncu varsa turnuvanın $S_k$ özelliği vardır denir. $S_k$ özelliğine sahip bir turnuvaya **k-paradoksal turnuva** (k-paradoxical tournament) denir.
+:::
+
+::: lean def:fmm-property-sk
 :::
 
 $0$'ın $1$'i, $1$'in $2$'yi, $2$'nin de $0$'ı yendiği üç oyunculu döngüsel turnuvanın $S_1$ özelliği vardır: her oyuncu bir oyun kaybeder. $S_k$ özelliği her $j < k$ için $S_j$ özelliğini verir, çünkü $j$ oyunculu bir kümeye, $k$ oyuncusu olana kadar oyuncu ekleyebiliriz.
@@ -134,6 +137,9 @@ $$
 g(n_0) = -(2 - \ln 2) k^2 + 2k \ln k + k \ln 2 + k 2^{-k} - \ln k!.
 $$
 Şimdi $\ln k \le k/e$, $\ln 2 < 0.694$, $2 - \ln 2 > 1.306$ ve $k 2^{-k} \le 1/2$'dir. Demek ki $g(n_0) \le -0.570 k^2 + 0.694 k + 0.5 - \ln k!$. Kuadratik kısım $k \ge 1$ için azalır ve $k = 2$'de değeri $-0.392$'dir, bu yüzden her $k \ge 2$ için $g(n_0) < 0$ olur. O zaman her $n \ge n_0$ için $g(n) < 0$'dır ve bu @eq:fmm-tournament-bound eşitsizliğini verir.
+:::
+
+::: lean thm:fmm-erdos-tournament
 :::
 
 Demek ki $S_k$ özelliği için $n = O(k^2 2^k)$ oyuncu yeter. @fig:fmm-union sınırı $k = 2, 3, 4$ için gösteriyor.

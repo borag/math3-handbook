@@ -1,7 +1,7 @@
 ---
 title: Kontur integralleri
 source: content/N5-complex-analysis/03-cauchy-theorem/02-cint-contour-integral.md
-source_hash: "569b843a"
+source_hash: "a13285d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $\gamma$, $\gamma_1$ ve $\gamma_2$ parçalı pürüzsüz eğriler olsun ve $f$ i
 
 ::: proof
 Madde 1, $[a, b]$ üzerindeki integral doğrusal olduğu için geçerlidir. Madde 2 ve 3, @eq:cint-real-parts ve @thm:line-integral-reparametrization sonuçlarından, ya da doğrudan $t = \varphi(s)$ değişken değiştirmesinden çıkar; madde 3 için $\varphi(s) = a + b - s$ alınır. Madde 4 geçerlidir, çünkü birleştirilmiş eğri bir aralıkta $\gamma_1$, sonraki aralıkta $\gamma_2$'nin kaydırılmış hâlidir.
+:::
+
+::: lean prop:cint-reparametrization
 :::
 
 ## Çemberler üzerinde kuvvetler
@@ -110,6 +113,9 @@ $\gamma$ parçalı pürüzsüz bir eğri olsun ve $f_n$, $\gamma^*$ üzerinde $f
 
 ::: proof
 $f$ limiti, @thm:nsp-uniform-limit gereğince süreklidir. $M_n = \max_{\gamma^*} |f_n - f|$ olsun; bu $0$'a yakınsar. Uzunluk kestirimine göre $|\int_\gamma f_n \, dz - \int_\gamma f \, dz| \le M_n L(\gamma) \to 0$ olur. Seri için bunu kısmi toplamlara uygulayın.
+:::
+
+::: lean prop:cint-uniform-limit
 :::
 
 ::: example ex:cint-coefficients (Bir kuvvet serisinin katsayıları)

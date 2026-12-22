@@ -1,7 +1,7 @@
 ---
 title: Ormanlar ve ranka göre birleştirme
 source: content/D12-algorithms/05-union-find/02-dsu-rank.md
-source_hash: "a0a34d2c"
+source_hash: "c1dc8bc8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Dikkatsiz yapılan bir bağlama bir yol oluşturabilir. $k = 1, \dots, n - 1$ i�
 
 ::: definition def:dsu-rank (Rank ve ranka göre birleştirme)
 Ayrık küme ormanının her $x$ düğümünün bir tam sayı $\mathrm{rank}(x)$ değeri vardır. $\mathrm{MakeSet}(x)$, $\mathrm{rank}(x) = 0$ yapar. İki kök $r$ ve $s$ için **ranka göre birleştirme** (union by rank) ile yapılan bir bağlama, rankı küçük olan kökü öbür kökün çocuğu yapar. $\mathrm{rank}(r) = \mathrm{rank}(s)$ ise $s$'yi $r$'nin çocuğu yapar ve $\mathrm{rank}(r)$'ye 1 ekler.
+:::
+
+::: lean def:dsu-rank
 :::
 
 Yol sıkıştırma olmadan, bir düğümün rankı alt ağacının yüksekliğidir. Yol sıkıştırma yükseklikleri düşürür ama rankları değiştirmez, bu yüzden sonradan rank yalnızca yüksekliğin bir üst sınırıdır.
@@ -69,6 +72,9 @@ Ranklar yalnızca @alg:dsu-union algoritmasının 5. adımında değişir ve bu 
 Özellik 3 için şuna dikkat edin: yol sıkıştırma hiçbir kümeyi değiştirmez, bu yüzden bir kökün ağacı o kökün kümesini tutar. Yeni bir kökün rankı 0'dır ve 1 düğümü vardır. Rankları $a > b$ olan köklerin bağlanması, $a$ rankını korur ve düğüm ekler. Rankı $r - 1$ olan iki kökün bağlanması $r$ rankını ve en az $2^{r-1} + 2^{r-1} = 2^r$ düğümü verir. Özellik 4 bundan çıkar, çünkü rankı $r$ olan bir düğümün kökken ağacında en az $2^r$ düğüm vardı ve $2^r \le n$ olur.
 :::
 
+::: lean prop:dsu-rank-properties
+:::
+
 Özellik 1, her bulma yolunun kesin artan ranklar boyunca yükselmesini sağlar ve özellik 4 rankları sınırlar. Bu yüzden sıkıştırmasız bir bulma işlemi en çok $\lfloor \log_2 n \rfloor + 1$ düğüm gezer ve $m$ işlemin maliyeti $O(m \log n)$ olur. @exr:dsu-log-path, bir bulma işleminin $\log_2 n + 1$ adım tuttuğu bir orman kurar, yani bu sınır sıkıştırma olmadan keskindir.
 
 Sonraki lemma her ranktaki düğümleri sayar. Yol sıkıştırmalı bütün sınırların temeli budur.
@@ -83,6 +89,9 @@ $F$ ormanını, aynı işlemlerin yol sıkıştırma olmadan kurduğu $F'$ orman
 $F'$ içinde bir düğüm alt ağacını yalnızca kök olduğu sürece değiştirir ve alt ağaç yalnızca büyür. Bir $x$ düğümü $r$ rankını aldığında, özellik 3 gereğince en az $2^r$ düğümlü bir köktür. Bu yüzden sonraki her anda $x$'in $F'$ içindeki alt ağacında en az $2^r$ düğüm vardır.
 
 Belirli bir anda rankı $r$ olan iki farklı $x$ ve $y$ düğümü alın. $F'$ içinde hiçbiri ötekinin atası değildir, çünkü ranklar her yol boyunca kesin artar. Bu yüzden $F'$ içindeki alt ağaçları ayrıktır. Toplam $n$ düğüm vardır, bu yüzden en az $2^r$ düğümlü en çok $n / 2^r$ alt ağaç ayrık olabilir.
+:::
+
+::: lean lem:dsu-rank-count
 :::
 
 ::: check chk:dsu-rank

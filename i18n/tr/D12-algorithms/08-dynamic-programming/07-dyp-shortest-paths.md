@@ -1,7 +1,7 @@
 ---
 title: Dinamik program olarak en kısa yollar
 source: content/D12-algorithms/08-dynamic-programming/07-dyp-shortest-paths.md
-source_hash: "9af318df"
+source_hash: "9a1afe34"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $G$, yay ağırlıkları olan ve negatif ağırlıklı döngüsü bulunmayan yö
 
 ::: proof
 $P$'yi $P_1 P_2 P_3$ olarak yazın; $P_2$, $u$'dan $v$'ye olan parça olsun. $u$'dan $v$'ye giden bir $Q$ yolunun ağırlığı $P_2$'ninkinden küçük olsaydı, $P_1 Q P_3$ yürüyüşünün ağırlığı $P$'ninkinden küçük olurdu. Bir köşeyi tekrar eden $s$'den $t$'ye bir yürüyüş bir döngü içerir ve hiçbir döngü negatif olmadığından döngüyü çıkarmak ağırlığı artırmaz. Yürüyüş bir yol olana kadar bunu yineleyin. Bu, $s$'den $t$'ye $P$'den daha hafif bir yol verir ve bu yanlıştır.
+:::
+
+::: lean prop:dyp-optimality
 :::
 
 İlke, en uzun basit yol için geçersizdir; bu, hiçbir köşesi tekrar etmeyen ve yay sayısı en büyük olan yoldur. $s$'den $t$'ye giden en uzun bir basit yol, $u$'dan $v$'ye giden en uzun yol olmayan bir $u$-$v$ parçası içerebilir. Ayrıca iki en uzun parça bir köşeyi paylaşabileceğinden basit bir yol oluşturacak biçimde birleşmeyebilir (@exr:dyp-longest-path). Alt problemler artık bağımsız değildir: $u$'dan $v$'ye en iyi güzergâh, yolun geri kalanının kullandığı köşelere bağlıdır. Bu köşeleri hatırlamak için durum, @thm:dyp-held-karp içindeki gibi bir küme tutmalıdır ve tablo üstel büyüklüğe ulaşır. Döngüsüz bir çizgede hiçbir yol bir köşeyi tekrar edemez, ilke yeniden geçerli olur ve en uzun yol $O(n + m)$ adım alır.

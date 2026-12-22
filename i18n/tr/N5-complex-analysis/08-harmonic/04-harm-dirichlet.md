@@ -1,7 +1,7 @@
 ---
 title: Disk içinde Dirichlet problemi
 source: content/N5-complex-analysis/08-harmonic/04-harm-dirichlet.md
-source_hash: "70478b64"
+source_hash: "e95075a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ f(z) = \frac{1}{2\pi} \int_0^{2\pi} \frac{e^{it} + z}{e^{it} - z} \, u(e^{it}
 
 ::: proof
 İki taraf da $\mathbb{D}$ üzerinde holomorftur. @thm:harm-poisson-formula ve @eq:harm-herglotz gereğince aynı $u$ gerçek kısmına sahiptirler. Farklarının gerçek kısmı $0$'dır, bu yüzden @prop:hol-modulus-constant gereğince fark sanal bir sabittir. $z = 0$ noktasında integral $u$'nun ortalamasıdır, bu da $\operatorname{Re} f(0)$'dır. Böylece fark $z = 0$'da $0$'dır.
+:::
+
+::: lean prop:harm-schwarz-formula
 :::
 
 Örneğin $u(e^{it}) = \cos t$ olsun. $\frac{e^{it} + z}{e^{it} - z} = 1 + 2 \sum_{n \ge 1} z^n e^{-int}$ açılımını yazın ve $\cos t$ ile terim terim integral alın. Yalnızca $n = 1$ terimi kalır ve integral $z$ olur. Demek ki çember üzerinde gerçek kısmı $\cos t$ olan holomorf fonksiyonlar, $c$ gerçek olmak üzere $z + ic$ biçimindedir.

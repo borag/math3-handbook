@@ -1,7 +1,7 @@
 ---
 title: Holomorf fonksiyonlar
 source: content/N5-complex-analysis/01-holomorphic/07-hol-holomorphic.md
-source_hash: "6c45dc01"
+source_hash: "9cb3dbd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ u u_x - v u_y = 0, \qquad v u_x + u u_y = 0 . $$
 Bu, determinantı $u^2 + v^2 = c \neq 0$ olan, $(u_x, u_y)$ için bir doğrusal denklem sistemidir. Böylece $U$ üzerinde $u_x = u_y = 0$ olur ve $u$, ilk durumdaki gibi @thm:hol-zero-derivative uygulanarak sabit bulunur.
 :::
 
+::: lean prop:hol-modulus-constant
+:::
+
 Dolayısıyla bir bölgede değerleri bir çember üzerinde olan holomorf fonksiyon sabittir. @exr:hol-line-constant aynı sonucu bir doğru üzerindeki değerler için gösterir. Bir bölgede gerçek değerli bir holomorf fonksiyon sabittir. Holomorf fonksiyonlar, gerçek türevlenebilir fonksiyonların olmadığı bir biçimde katıdır.
 
 ## Harmonik gerçek ve sanal kısımlar
@@ -63,6 +66,9 @@ $v$'nin karışık kısmi türevleri Schwarz teoremi (@thm:schwarz) gereğince e
 
 ::: corollary cor:hol-harmonic-parts (Gerçek ve sanal kısımlar harmoniktir)
 $f = u + iv \in H(U)$ olsun ve $u$ ile $v$'nin sürekli ikinci kısmi türevleri olduğunu varsayalım. O zaman $u$ ve $v$, $U$ üzerinde harmoniktir: her biri, N2'deki anlamda (@def:harmonic) $\Delta u = \Delta v = 0$ olan bir [[harmonic-function|harmonik fonksiyondur]].
+:::
+
+::: lean cor:hol-harmonic-parts
 :::
 
 Bölüm 4, ikinci türevlerle ilgili varsayımın her holomorf fonksiyon için geçerli olduğunu gösterir: bir holomorf fonksiyonun her mertebeden türevi vardır. O zaman her holomorf fonksiyonun gerçek kısmı harmoniktir. Bölüm 8 ters yöne gider ve bir disk üzerinde harmonik bir $u$ için, $u + iv$ holomorf olacak şekilde harmonik bir $v$ bulur.

@@ -1,7 +1,7 @@
 ---
 title: Kesimler
 source: content/D12-algorithms/09-network-flows/02-flw-cuts.md
-source_hash: "c3ea09fc"
+source_hash: "fca8fc81"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir kesim, köşeleri kaynağı içeren bir tarafa ve kuyuyu içeren bir tarafa 
 $s \in S$ ve $t \in T$ olacak şekilde $V$'nin bir $(S, T)$ bölüntüsüne $N$'nin bir **s-t kesimi** (s-t cut) denir. Kesimin kapasitesi şudur:
 $$c(S, T) = \sum_{u \in S} \sum_{v \in T} c(u, v),$$
 yani $S$'den $T$'ye giden yayların kapasitelerinin toplamı. Bu yaylar kesimin ileri yaylarıdır, $T$'den $S$'ye giden yaylar ise geri yaylarıdır. En küçük kesim, kapasitesi en küçük olan kesimdir.
+:::
+
+::: lean def:flw-cut
 :::
 
 Bir $s$-$t$ kesimi için çoğu zaman yalnızca “kesim” deriz. Kesimi $S$ tarafı belirler, çünkü $T = V \setminus S$. $V \setminus \{s, t\}$'nin her alt kümesi için bir tane olmak üzere $2^{n-2}$ kesim vardır, bu yüzden bir en küçük kesim vardır. Geri yaylar akışı $s$'ye doğru geri taşır ve bir sonraki lemma onu çıkarır.
@@ -25,6 +28,9 @@ $$|f| = f(S, T) - f(T, S).$$
 Bir $u$ köşesi için $f(u, V) - f(V, u)$ farkı, korunumdan dolayı $u = s$ olduğunda $|f|$'dir ve $u \in S \setminus \{s\}$ olduğunda 0'dır, çünkü $t \notin S$. $u \in S$ üzerinden toplayalım:
 $$|f| = \sum_{u \in S} \sum_{v \in V} \bigl( f(u, v) - f(v, u) \bigr).$$
 İç toplamı $v \in S$ ve $v \in T$ olarak ayıralım. $v \in S$ olan kısım $f(S, S) - f(S, S) = 0$'dır, çünkü $S$'nin her ikilisi her işaretle bir kez görünür. $v \in T$ olan kısım $f(S, T) - f(T, S)$'dir.
+:::
+
+::: lean lem:flw-cut-flow
 :::
 
 @fig:flw-cut içindeki resim, @fig:flw-opening içindeki akışı ve $S = \{s, a, c\}$ olan kesimi gösteriyor. Üç ileri yay $S$'den dışarı $7 + 3 + 7 = 17$ birim taşır ve iki geri yay $1 + 3 = 4$ birimi geri getirir. Net akış $17 - 4 = 13$'tür. Bu, lemmanın dediği gibi akışın değeridir. Bu kesimin kapasitesi $8 + 6 + 9 = 23$'tür ve 13'ün çok üstündedir.
@@ -43,6 +49,9 @@ Her $f$ akışı ve her $(S, T)$ kesimi için $|f| \le c(S, T)$. $|f| = c(S, T)$
 @lem:flw-cut-flow ve kapasite koşulundan
 $$|f| = f(S, T) - f(T, S) \le f(S, T) \le c(S, T).$$
 $|f| = c(S, T)$ ise her $f'$ akışı için $|f'| \le c(S, T) = |f|$ olur ve her $(S', T')$ kesimi için $c(S', T') \ge |f| = c(S, T)$ olur. Zincirin iki adımında da eşitlik geçerlidir. İkinci adım, ileri yaylar üzerindeki $c(u, v) - f(u, v) \ge 0$ terimlerinin toplamıdır, bu yüzden her terim 0'dır. Birinci adım, geri yaylardaki akışların $f(T, S) \ge 0$ toplamıdır, bu yüzden bu akışların her biri 0'dır.
+:::
+
+::: lean prop:flw-weak-duality
 :::
 
 Önerme bir dualite biçimidir. Her akış, en büyük değer için bir alt sınır verir ve her kesim bir üst sınır verir. @fig:flw-opening içinde iki sınır 13'te buluşur. Bu yüzden gölgelenmiş kesim akışın bir en büyük akış olduğunu ispatlar, akış da kesimin bir en küçük kesim olduğunu ispatlar. $ac$, $dc$ ve $df$ yayları doludur ve gölgelenmiş tarafa hiçbir yay girmez.

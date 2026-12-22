@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell ve Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "0f37936e"
+source_hash: "f766652f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \operatorname{Var}_\theta \delta = E_\theta \operatorname{Var}_\theta(\delta 
 $\delta$ ve $\delta^*$'nın yanlılığı aynı olduğundan @thm:pest-bias-variance bu varyans özdeşliğini madde 2'deki hata kareler ortalaması özdeşliğine çevirir. $\operatorname{Var}_\theta(\delta \mid T) = E_\theta\big( (\delta - \delta^*)^2 \mid T \big)$ terimi negatif değildir (@def:conditional-variance), bu yüzden eşitsizlik doğrudur. Eşitlik $E_\theta(\delta - \delta^*)^2 = 0$ demektir, yani 1 olasılıkla $\delta = \delta^*$ olur.
 :::
 
+::: lean thm:pest-rao-blackwell
+:::
+
 Bu, C. R. Rao (1945) ve David Blackwell (1947) adına **Rao-Blackwell teoremi** (Rao-Blackwell theorem) olarak anılır.
 
 ::: example ex:pest-poisson-rao-blackwell
@@ -51,6 +54,9 @@ Rao-Blackwell teoremi bir kestiriciyi iyileştirir, ama farklı başlangıç nok
 ::: definition def:pest-complete (Tam istatistik)
 Her $\theta$ için $E_\theta |\phi(T)| < \infty$ koşulunu sağlayan her $\phi$ fonksiyonu için şu gerektirme doğruysa, $T$ istatistiğine model için tam ya da bir **tam istatistik** (complete statistic) denir:
 $$ E_\theta \phi(T) = 0 \ \text{ şu değerlerin her biri için: } \theta \in \Theta \quad \text{ise} \quad P_\theta\big( \phi(T) = 0 \big) = 1 \ \text{ şu değerlerin her biri için: } \theta \in \Theta . $$
+:::
+
+::: lean def:pest-complete
 :::
 
 Yani $T$'nin 0'dan başka hiçbir fonksiyonu 0 için yansız bir kestirici değildir. Buna denk olarak, aynı $g(\theta)$ için yansız olan $T$'nin iki fonksiyonu 1 olasılıkla eşittir, çünkü farkları 0 için yansızdır.

@@ -1,7 +1,7 @@
 ---
 title: Veri bir örneklem olarak
 source: content/P2-statistics/01-descriptive-statistics/01-desc-samples.md
-source_hash: "e2ed20ce"
+source_hash: "b4228c20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Her $x_i$ sayısını bir $X_i$ rastgele değişkeninin değeri olarak alırız.
 
 ::: definition def:desc-iid-sample (b.a.d. örneklem)
 $F$ bir dağılım fonksiyonu ve $n \ge 1$ olsun. Tek bir olasılık uzayı üzerinde tanımlı, bağımsız ve her birinin dağılım fonksiyonu $F$ olan $X_1, \ldots, X_n$ rastgele değişkenlerinin listesine $F$'den alınmış $n$ büyüklüğünde bir **b.a.d. örneklem** (i.i.d. sample) denir. Harfler “bağımsız ve aynı dağılımlı” sözlerinin kısaltmasıdır. $x_1, \ldots, x_n$ verileri, bir $\omega$ sonucu için $X_1(\omega), \ldots, X_n(\omega)$ değerleridir.
+:::
+
+::: lean def:desc-iid-sample
 :::
 
 Kitap harfler için bir kurala uyar. $X_i$ ve $\overline{X}_n$ gibi büyük harfler rastgele değişkenlerdir. $x_i$ ve $\bar{x}$ gibi küçük harfler sayılardır: veriler ya da verilerden hesaplanan bir özet. İstatistik, $T = t(X_1, \ldots, X_n)$ gibi, örneklemin bir fonksiyonudur ve verilerdeki değeri $t(x_1, \ldots, x_n)$ sayısıdır. Şu ortalama

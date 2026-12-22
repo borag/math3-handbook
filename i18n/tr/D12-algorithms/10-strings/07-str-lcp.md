@@ -1,7 +1,7 @@
 ---
 title: lcp dizisi
 source: content/D12-algorithms/10-strings/07-str-lcp.md
-source_hash: "19b2eb7e"
+source_hash: "40c5a2f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Sonek dizisinde komşu olan sonekler uzun önekleri paylaşır. $u$ ve $v$ kelim
 ::: definition def:str-lcp (lcp dizisi)
 $\mathrm{sa}$, $n$ uzunluğundaki bir $s$ kelimesinin sonek dizisi olsun. $s$'nin **lcp dizisi** (lcp array) $\mathrm{lcp}[0] = 0$ ve şu eşitlikle verilir:
 $$ \mathrm{lcp}[i] = \operatorname{lcp}\bigl(s[\mathrm{sa}[i-1]:], \, s[\mathrm{sa}[i]:]\bigr) \quad \text{şu değerler için: } 1 \le i < n . $$
+:::
+
+::: lean def:str-lcp
 :::
 
 banana için dizi, @fig:str-suffix-array içinde olduğu gibi $(0, 1, 3, 0, 0, 2)$ olur. En büyük eleman olan 3, ana ve anana soneklerine aittir ve ana, banana kelimesinde iki kez geçen en uzun faktördür. Bu genel olarak doğrudur. $i$ ve $j$ gibi iki konumda geçen bir faktör, $s[i:]$ ve $s[j:]$ sonekleri için ortak bir önektir. Sıralamada bu ikisinin arasında kalan her sonek bu öneki paylaşır, dolayısıyla iki komşu da paylaşır. Böylece $s$'nin tekrarlanan en uzun faktörünün uzunluğu $\max_i \mathrm{lcp}[i]$ olur ve bu faktör, maksimumun elde edildiği bir $i$ için $\mathrm{sa}[i]$ konumunda başlar.

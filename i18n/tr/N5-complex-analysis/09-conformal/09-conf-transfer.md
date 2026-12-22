@@ -1,7 +1,7 @@
 ---
 title: Problemlerin aktarılması
 source: content/N5-complex-analysis/09-conformal/09-conf-transfer.md
-source_hash: "556ffa79"
+source_hash: "e7e4811b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \frac{\partial}{\partial z} (u \circ f) = \Big( \frac{\partial u}{\partial w}
 Şimdi $\frac{\partial}{\partial \bar z}$ uygulayalım. $f'$ çarpanı holomorftur, bu yüzden $\frac{\partial f'}{\partial \bar z} = 0$ olur ve zincir kuralı $\frac{\partial}{\partial \bar z} \big( \frac{\partial u}{\partial w} \circ f \big) = \big( \frac{\partial^2 u}{\partial w \, \partial \bar w} \circ f \big) \overline{f'}$ verir. $4$ ile çarpın.
 :::
 
+::: lean prop:conf-harmonic-composition
+:::
+
 [[laplacian]], $|f'|^2$ çarpanını alır; bu çarpan, $f$ fonksiyonunun Jacobi matrisinin [[determinant|determinantıdır]]. Harmonik fonksiyonlar bu çarpana ihtiyaç duymaz: Laplace operatörleri önce de sonra da $0$'dır.
 
 ## Dirichlet problemi
@@ -34,6 +37,9 @@ $f$, $U$ bölgesini $V$ bölgesi üzerine gönderen ve $\overline U$ kümesini $
 
 ::: proof
 $u \circ f$ fonksiyonu @prop:conf-harmonic-composition gereğince $U$ üzerinde harmoniktir, $\overline U$ üzerinde süreklidir ve $f$, $\partial U$ kümesini $\partial V$ kümesi üzerine gönderdiği için $\partial U$ üzerinde $\varphi \circ f$ fonksiyonuna eşittir.
+:::
+
+::: lean cor:conf-dirichlet-transfer
 :::
 
 Aynı yöntem sınırsız bölgeler için ve sıçramalı sınır değerleri için de işler; bunun için $u$ fonksiyonunun sınırlı olmasını ve sıçrama noktaları dışında sınıra kadar sürekli olmasını isteriz. Örnekler $\mathbb{H}$ üzerindeki üç basit çözümle başlar. $\operatorname{Im} w$ fonksiyonu harmoniktir; $\mathbb{H}$ üzerinde $\arg w = \operatorname{Im} \operatorname{Log} w$ fonksiyonu da öyledir ve değerleri $(0, \pi)$ aralığındadır. $\frac{1}{\pi} \arg w$ fonksiyonu pozitif gerçek eksende $0$, negatif gerçek eksende $1$'dir.

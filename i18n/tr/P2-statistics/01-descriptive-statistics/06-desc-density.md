@@ -1,7 +1,7 @@
 ---
 title: Histogramlar ve çekirdek yoğunluk kestirimleri
 source: content/P2-statistics/01-descriptive-statistics/06-desc-density.md
-source_hash: "0937c890"
+source_hash: "8c63edfc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $K$, $\mathbb{R}$ üzerinde bir olasılık yoğunluğu ve $h > 0$ olsun. Şu fon
 $$ \hat{f}_h(x) = \frac{1}{nh} \sum_{i=1}^n K\Bigl( \frac{x - X_i}{h} \Bigr) , \qquad x \in \mathbb{R} . $$
 :::
 
+::: lean def:desc-kde
+:::
+
 Olağan çekirdek, standart normal yoğunluk $K(u) = \frac{1}{\sqrt{2\pi}} e^{-u^2/2}$'dir. O zaman her tümsek, ortalaması $X_i$ ve standart sapması $h$ olan bir normal yoğunluktur ve kestirim bunların ortalamasıdır. Murray Rosenblatt ve Emanuel Parzen bu kestirimleri ortaya koydu ve ilk özelliklerini ispatladı [@rosenblatt1956; @parzen1962].
 
 ::: proposition prop:desc-kde-density (Çekirdek kestirimi bir yoğunluktur)
@@ -46,6 +49,9 @@ $$ \mathbb{E}[\hat{f}_h(x)] = \int_{\mathbb{R}} K(u) \, f(x - hu) \, du . $$
 Her terim en az 0'dır, bu yüzden $\hat{f}_h \ge 0$. Tek bir terim için $u = \frac{x - X_i}{h}$, $dx = h \, du$ değişken değiştirmesi $\int \frac1h K(\frac{x - X_i}{h}) \, dx = \int K(u) \, du = 1$ verir. Böyle $n$ integralin ortalaması 1'dir. Beklenen değer için, bütün terimlerin dağılımı aynıdır, bu yüzden
 $$ \mathbb{E}[\hat{f}_h(x)] = \frac1h \int K\Bigl(\frac{x - y}{h}\Bigr) f(y) \, dy = \int K(u) \, f(x - hu) \, du , $$
 burada $y = x - hu$ değişken değiştirmesi kullanılmıştır.
+:::
+
+::: lean prop:desc-kde-density
 :::
 
 Beklenen değer, $f$'nin $x$ yakınındaki, yaklaşık $h$ genişliğindeki bir pencere üzerinde ağırlıklı ortalamasıdır. Dolayısıyla çekirdek kestiriminde de histogramdaki ödünleşim vardır. $K$ simetrik olsun ve normal çekirdekte olduğu gibi $\int u^2 K(u) \, du = 1$ olsun; $f$'nin de sınırlı bir ikinci türevi olsun. $f(x - hu)$'nun ikinci mertebeye kadar Taylor açılımı yaklaşık $\frac{h^2}{2} f''(x)$ kadar bir yanlılık verir; birinci mertebe terimi, $K$ simetrik olduğu için sadeleşir. Varyans yaklaşık $\frac{f(x)}{nh} \int K^2$'dir. Hata kareler ortalaması yaklaşık $C_1 h^4 + \frac{C_2}{nh}$'dir ve $h$, $n^{-1/5}$ mertebesinde olduğunda en küçük olur.

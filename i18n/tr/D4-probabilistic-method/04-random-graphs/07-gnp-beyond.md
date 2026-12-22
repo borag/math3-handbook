@@ -1,7 +1,7 @@
 ---
 title: "İlk eşiklerin ötesi"
 source: content/D4-probabilistic-method/04-random-graphs/07-gnp-beyond.md
-source_hash: "36b6a8af"
+source_hash: "c6c2ba2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $0 < p < 1$ olsun. $\mathbb{N} = \{0, 1, 2, \dots\}$'nin ikililerini $e_1, e_2, 
 
 ::: definition def:gnp-rado (Genişleme özelliği ve Rado çizgesi)
 Sayılabilir bir $R$ çizgesi şunu sağladığında *genişleme özelliğine* sahiptir. Köşelerden oluşan, ayrık ve sonlu her $U$ ve $W$ kümesi için, $U$'nun her köşesine komşu olan ve $W$'nin hiçbir köşesine komşu olmayan bir $z \notin U \cup W$ köşesi vardır. Genişleme özelliğine sahip sayılabilir bir çizgeye **Rado çizgesi** (Rado graph) denir.
+:::
+
+::: lean def:gnp-rado
 :::
 
 Tanım boş değildir: @ex:gnp-bit bir Rado çizgesi verir; @prop:gnp-rado da rastgele bir sayılabilir çizgenin 1 olasılıkla bir Rado çizgesi olduğunu gösterir.

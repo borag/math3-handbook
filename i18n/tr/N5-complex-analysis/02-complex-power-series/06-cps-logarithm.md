@@ -1,7 +1,7 @@
 ---
 title: Logaritmalar
 source: content/N5-complex-analysis/02-complex-power-series/06-cps-logarithm.md
-source_hash: "b8c09a21"
+source_hash: "00c7a793"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $|z| = 1$ birim çemberi üzerinde $e^{L(z)} = z$ koşulunu sağlayan sürekli b
 Böyle bir $L$ fonksiyonu olduğunu varsayın. Gerçek $t$ için $L(e^{it})$ ve $it$ sayılarının ikisi de $e^{it}$'nin logaritmalarıdır. @thm:cps-exp-periodic gereğince, bir $k(t)$ tam sayısı için
 $$ L(e^{it}) = it + 2\pi i \, k(t) $$
 olur. $k(t) = (L(e^{it}) - it)/(2\pi i)$ fonksiyonu $[0, 2\pi]$ aralığında süreklidir ve tam sayı değerlidir, bu yüzden @prop:mcon-constant gereğince sabittir. Ama $e^{i \cdot 0} = e^{2\pi i}$ olduğundan $L(e^{i \cdot 0}) = L(e^{2\pi i})$, yani $2\pi i \, k(0) = 2\pi i + 2\pi i \, k(2\pi)$ olur. Bu $k(0) = 1 + k(2\pi)$ verir ve bir çelişkidir.
+:::
+
+::: lean prop:cps-no-global-log
 :::
 
 Bölüm 3, $0$'ı içermeyen ve deliği olmayan her bölgede bir dalın var olduğunu gösterir.

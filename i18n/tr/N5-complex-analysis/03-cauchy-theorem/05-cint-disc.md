@@ -1,7 +1,7 @@
 ---
 title: Disk içinde Cauchy teoremi
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "3cd7b4a4"
+source_hash: "1aa7f040"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $f$ holomorf ise integral $0$'dır.
 $f = u + iv$ yazın. @eq:cint-real-parts ve Green teoremi şunu verir:
 $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D \big( u_x - v_y \big) \, dA . $$
 Sağ taraftaki integrand $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$ olur. Bu, $2i \, \partial f / \partial \bar z$ ifadesidir. Holomorf bir $f$ için $u_x = v_y$ ve $u_y = -v_x$ Cauchy-Riemann denklemleri geçerlidir (@thm:hol-cauchy-riemann), bu yüzden $\partial f / \partial \bar z = 0$ olur.
+:::
+
+::: lean prop:cint-green
 :::
 
 $f(z) = \bar z$ için $\partial f / \partial \bar z = 1$ olur ve @eq:cint-green, $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$ sonucunu verir. Birim disk için bu, @ex:cint-path-dependence içindeki $2\pi i$ değeridir.

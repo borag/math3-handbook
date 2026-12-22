@@ -1,7 +1,7 @@
 ---
 title: Doğrulayıcılar ve NP
 source: content/D12-algorithms/11-np-reductions/03-npc-np.md
-source_hash: "695e6de1"
+source_hash: "34a2d433"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,10 +18,16 @@ $$
 $V(x, y) = 1$ olan bir $y$ dizgisi, $x$ için bir sertifikadır.
 :::
 
+::: lean def:npc-verifier
+:::
+
 İki yön de önemlidir. Bir evet örneğinin en az bir sertifikası vardır. Bir hayır örneğinin hiç sertifikası yoktur, bu yüzden hiçbir dizgi doğrulayıcıyı kandıramaz. Tanım, bir sertifikanın nasıl bulunacağı hakkında hiçbir şey söylemez.
 
 ::: definition def:npc-class-np (NP sınıfı)
 Bir doğrulayıcısı olan karar problemlerinin kümesine **NP sınıfı** (class NP) denir.
+:::
+
+::: lean def:npc-class-np
 :::
 
 Ad, İngilizce “nondeterministic polynomial time” (deterministik olmayan polinom zaman) sözünden gelir. Deterministik olmayan bir Turing makinesinin bir konfigürasyonda birkaç hareketi olabilir ve çalışmalarından biri kabul ederse makine $x$'i kabul eder. Bir problem, ancak ve ancak deterministik olmayan bir makine ona polinom zamanda karar veriyorsa NP içindedir. Sertifika, kabul eden bir çalışmanın seçimlerinin kaydıdır. Bu bölüm, yeni bir makine türü gerektirmeyen doğrulayıcıları kullanır.

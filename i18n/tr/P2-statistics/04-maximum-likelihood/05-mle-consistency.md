@@ -1,7 +1,7 @@
 ---
 title: Tutarlılık
 source: content/P2-statistics/04-maximum-likelihood/05-mle-consistency.md
-source_hash: "a417a7bd"
+source_hash: "3554fc89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ D(f \,\|\, g) = E_f \Big[ \ln \frac{f(X)}{g(X)} \Big] = \int f(x) \ln \frac{f
 burada $X$'in dağılımı $f$'dir, integral $f > 0$ olan küme üzerinden alınır ve $g$, $f$-olasılığı pozitif olan bir kümede $0$ ise $D(f \,\|\, g) = \infty$ olur.
 :::
 
+::: lean def:mle-kl
+:::
+
 Iraksama, geometrideki anlamıyla bir uzaklık değildir. Genel olarak $D(f \,\|\, g) \neq D(g \,\|\, f)$ olur ve üçgen eşitsizliği sağlanmaz. Solomon Kullback ve Richard Leibler bunu 1951'de “On information and sufficiency” başlıklı bir makalede incelediler [@kullback1951]. İlk özelliği, ihtiyacımız olan özelliktir.
 
 ::: theorem thm:mle-gibbs (Gibbs eşitsizliği)
@@ -28,6 +31,9 @@ $$ E_f Y = \int_{\{f > 0\}} f(x) \frac{g(x)}{f(x)} \, dx = \int_{\{f > 0\}} g(x)
 Logaritma içbükey olduğundan Jensen eşitsizliği (@thm:jensen) şunu verir:
 $$ -D(f \,\|\, g) = E_f \ln Y \le \ln E_f Y \le \ln 1 = 0 . $$
 Logaritma kesin içbükey olduğundan birinci eşitsizlik yalnızca $Y$ sabitse, yani olasılık 1 ile $Y = c$ ise eşitliğe dönüşür. İkincisi yalnızca $E_f Y = 1$ ise eşitliğe dönüşür ve bu $c = 1$ olmasını zorlar. Böylece $D = 0$ ise, $f$-olasılığı 0 olan bir küme dışında, $f > 0$ olan yerlerde $g = f$ olur. Karşıtı açıktır.
+:::
+
+::: lean thm:mle-gibbs
 :::
 
 ::: example ex:mle-kl-exponential

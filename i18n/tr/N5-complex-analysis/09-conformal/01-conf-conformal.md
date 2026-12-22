@@ -1,7 +1,7 @@
 ---
 title: Konform dönüşümler
 source: content/N5-complex-analysis/09-conformal/01-conf-conformal.md
-source_hash: "962cfe21"
+source_hash: "ef92f85f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $f \colon U \to V$, $U$'nun $V$ üzerine bir konform dönüşümü olsun. O zama
 
 ::: proof
 $b = f(a)$ olsun. $f'$ türevi süreklidir (@cor:cif-smooth), bu yüzden $f$, $\mathbb{R}^2$'nin bir dönüşümü olarak $C^1$ sınıfındandır ve $Df(a)$, tersinir olan $f'(a) \ne 0$ ile çarpmadır. Ters fonksiyon teoremine (@thm:inverse-function) göre $f$'nin $b$ yakınında $C^1$ bir tersi vardır. $f$ birebir olduğundan bu ters $f^{-1}$'dir. Onun $b$ noktasındaki türevi, $Df(a)$'nın tersidir, yani $\frac{1}{f'(a)}$ ile çarpmadır. Bir karmaşık sayı ile çarpma olan gerçek bir doğrusal dönüşüm Cauchy-Riemann denklemlerini sağlar, bu yüzden $f^{-1}$, $b$ noktasında karmaşık türevlenebilirdir ve türevi $\frac{1}{f'(a)}$'dir.
+:::
+
+::: lean prop:conf-inverse
 :::
 
 ::: example ex:conf-plane-disc (Düzlem ve disk)

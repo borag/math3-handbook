@@ -1,7 +1,7 @@
 ---
 title: Kestiriciler
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "2bebf8a1"
+source_hash: "5bee5716"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Bir fabrika makinelerini yaptığı sırayla $1, 2, \dots, N$ diye numaralandır
 $\{P_\theta : \theta \in \Theta\}$, $X$ verisi için bir model olsun ve $g(\theta)$ bilmek istediğimiz sayı olsun. $g(\theta)$ için bir **kestirici** (estimator), $g(\theta)$'yı kestirmek için kullanılan bir $T = t(X)$ istatistiğidir. Burada $t$, örnek uzay üzerinde bilinen bir fonksiyondur ve $\theta$'ya bağlı değildir. Gözlenen verideki $t(x)$ değerine kestirim denir.
 :::
 
+::: lean def:pest-estimator
+:::
+
 Tanım çok az şey ister: $T = 7$ sabiti de bir kestiricidir. Bir kestiricinin kalitesi tanımda yoktur. Kalite, $T$'nin her $P_\theta$ altındaki dağılımından gelir. Bölüm 2 bu dağılıma $T$'nin [[sampling-distribution|örnekleme dağılımı]] der (@def:sdist-sampling-distribution). $\theta$ için bir kestirici çoğunlukla $\hat\theta$ diye yazılır, örneklem büyüklüğü $n$'yi göstermek istediğimizde $\hat\theta_n$ yazılır.
 
 ::: definition def:pest-bias (Yanlılık ve yansız kestiriciler)
 $T$, her $\theta$ için $E_\theta |T| < \infty$ olan, $g(\theta)$ için bir kestirici olsun. $T$'nin **yanlılığı** (bias) şu fonksiyondur:
 $$ b_T(\theta) = E_\theta T - g(\theta) , \qquad \theta \in \Theta . $$
 Her $\theta \in \Theta$ için $b_T(\theta) = 0$ ise kestiriciye **yansız** (unbiased) denir.
+:::
+
+::: lean def:pest-bias
 :::
 
 ::: example ex:pest-mean-variance-bias
@@ -49,6 +55,9 @@ $g(\theta)$ için bir $T$ kestiricisinin **hata kareler ortalaması** (mean squa
 $$ \operatorname{MSE}_T(\theta) = E_\theta \big( T - g(\theta) \big)^2 , \qquad \theta \in \Theta . $$
 :::
 
+::: lean def:pest-mse
+:::
+
 $T$'nin varyansının karekökü, $T$'nin [[standard-error|standart hatası]]dır. Aşağıdaki teorem hata kareler ortalamasını, yanlılıktan gelen bir parçaya ve varyanstan gelen bir parçaya ayırır.
 
 ::: theorem thm:pest-bias-variance (Yanlılık ve varyans)
@@ -60,6 +69,9 @@ $$ \operatorname{MSE}_T(\theta) = \operatorname{Var}_\theta T + b_T(\theta)^2 . 
 $\theta$'yı sabitleyin ve $m = E_\theta T$ alın. O zaman $T - g(\theta) = (T - m) + b_T(\theta)$ olur ve $b_T(\theta) = m - g(\theta)$ bir sayıdır. Karesini alın ve ortalamasını alın:
 $$ E_\theta (T - g(\theta))^2 = E_\theta (T - m)^2 + 2 b_T(\theta) \, E_\theta (T - m) + b_T(\theta)^2 . $$
 $E_\theta(T - m) = 0$ olduğundan ortadaki terim 0'dır. İlk terim $\operatorname{Var}_\theta T$'dir (@def:variance).
+:::
+
+::: lean thm:pest-bias-variance
 :::
 
 Demek ki bir kestirici iki yolla başarısız olabilir. Değerleri hedeften uzakta toplanabilir ya da merkezlerinin çevresinde geniş biçimde yayılabilir. @fig:pest-bias-variance içindeki resim dört durumu gösterir. Yansız bir kestiricide hata kareler ortalaması varyansa eşittir.
