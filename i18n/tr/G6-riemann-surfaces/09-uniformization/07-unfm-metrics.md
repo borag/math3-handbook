@@ -1,7 +1,7 @@
 ---
 title: "Konform metrikler ve eğrilik"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "3e163b27"
+source_hash: "f737469b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Eğrilik her haritada aynıdır ve $F^* m$'nin eğriliği $K \circ F$'dir. Gerç
 
 ## Modellerin metrikleri
 
-::: proposition prop:unfm-hyperbolic-metric (Hiperbolik metrik)
+::: proposition prop:unfm-hyperbolic-metric (Hiperbolik metrik) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no curvature of a conformal metric"}
 $\mathbb{D}$ üzerinde $m_{\mathbb{D}} = \frac{2 |dz|}{1 - |z|^2}$ ve $H$ üzerinde $m_H = \frac{|dz|}{\operatorname{Im} z}$ olsun.
 1. $H$'den $\mathbb{D}$'ye giden $C(z) = \frac{z - i}{z + i}$ dönüşümü $C^* m_{\mathbb{D}} = m_H$'yi sağlar. İki metriğin de eğriliği $-1$'dir.
 2. $\mathbb{D}$'nin ve $H$'nin otomorfizmaları bu metriklerin izometrileridir. Her holomorf $f \colon \mathbb{D} \to \mathbb{D}$ ve her $\gamma$ yolu için $f \circ \gamma$'nın uzunluğu en çok $\gamma$'nınki kadardır.
@@ -72,7 +72,7 @@ func Distance(z, w complex128) float64 {
 $f(z) = z^2$ için Schwarz-Pick lemması. (a) $z = 0.2 + 0.3i$ ve $w = -0.5 + 0.4i$ noktaları ile aralarındaki jeodezik; $d(z, w) = 1.744$'tür. (b) Görüntüler; $d(f(z), f(w)) = 1.130$'dur. Düz çizgili eğri görüntüler arasındaki jeodeziktir. Kesikli eğri (a)'daki jeodeziğin görüntüsüdür. Onun uzunluğu da en çok $1.744$'tür.
 :::
 
-::: proposition prop:unfm-area (Hiperbolik alan)
+::: proposition prop:unfm-area (Hiperbolik alan) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no hyperbolic area measure"}
 $m_{\mathbb{D}}$'nin ve $m_H$'nin alan elemanları şunlardır:
 $$ \frac{4 \, dx \, dy}{(1 - x^2 - y^2)^2} \quad \text{ve} \quad \frac{dx \, dy}{y^2} . $$ {#eq:unfm-area}
 $\mathbb{D}$'nin ve $H$'nin otomorfizmaları her kümenin alanını korur. Hiperbolik yarıçapı $R$ olan bir diskin alanı $2 \pi (\cosh R - 1)$'dir.
@@ -87,7 +87,7 @@ Düzlemde alan $\pi R^2$'dir. Hiperbolik alan daha büyüktür ve $\pi e^R$ gibi
 
 ## Her yüzey üzerinde bir metrik
 
-::: theorem thm:unfm-curvature-metric (Sabit eğrilikli metrikler)
+::: theorem thm:unfm-curvature-metric (Sabit eğrilikli metrikler) {lean="none: the proof uses the uniformization theorem and the curvature of the hyperbolic metric, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi ve $\pi \colon M \to X$ onun bir modelle örtülmesi olsun.
 1. $X$'in, sabit $K$ eğrilikli bir konform metriği vardır; $M = \mathbb{P}^1$ ise $K = 1$, $M = \mathbb{C}$ ise $K = 0$ ve $M = \mathbb{D}$ ise $K = -1$'dir.
 2. $X$ hiperbolikse $X$ üzerinde $\pi^* m = m_{\mathbb{D}}$ olan yalnız bir $m$ konform metriği vardır. Bu metrik $\pi$'nin seçimine bağlı değildir ve $X$'in her otomorfizması onun bir izometrisidir.
@@ -104,7 +104,7 @@ Madde 2'nin metriğine $X$'in *hiperbolik metriği* denir. Demek ki cinsi $g \ge
 
 ## Picard teoremi
 
-::: theorem thm:unfm-picard (Picard'ın küçük teoremi)
+::: theorem thm:unfm-picard (Picard'ın küçük teoremi) {lean="none: Mathlib has no little theorem of Picard, and the proof in the book uses the uniformization theorem"}
 $f \colon \mathbb{C} \to \mathbb{C}$ bir tam fonksiyon ve $a \neq b$, $f$'nin almadığı iki sayı olsun. O zaman $f$ sabittir.
 :::
 

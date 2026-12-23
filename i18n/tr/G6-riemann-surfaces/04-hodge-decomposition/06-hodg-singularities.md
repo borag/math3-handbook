@@ -1,7 +1,7 @@
 ---
 title: "Tekillikleri verilen diferansiyeller"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/06-hodg-singularities.md
-source_hash: "85f5460b"
+source_hash: "408706a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Kare simit üzerinde $n = 1$ için, $p$'nin $0.12$ üstündeki yatay bir doğru 
 
 ## Rezidüsü olmayan kutuplar
 
-::: theorem thm:hodg-singularities (Tekillikleri verilen diferansiyeller)
+::: theorem thm:hodg-singularities (Tekillikleri verilen diferansiyeller) {lean="none: the proof needs the Hodge decomposition on a surface and the lemma on the logarithmic potential, which Mathlib does not have"}
 $X$, kompakt olan ya da olmayan bir Riemann yüzeyi olsun.
 
 1. $p \in X$ olsun, $z$, $p$'de $z(p) = 0$ olan bir harita olsun ve $n \ge 1$ olsun. $X \setminus \{ p \}$ üzerinde öyle bir pürüzsüz $v$ fonksiyonu vardır ki $\tau = dv$ harmonik bir diferansiyeldir, $\tau - d(z^{-n})$, $p$ yakınında harmonik bir diferansiyele genişler ve $\tau$'nun $p$'nin her komşuluğunun dışındaki normu sonludur.

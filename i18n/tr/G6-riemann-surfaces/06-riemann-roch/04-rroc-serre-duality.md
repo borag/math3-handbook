@@ -1,7 +1,7 @@
 ---
 title: "Serre dualitesi ve teorem"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "7442630a"
+source_hash: "e91d2241"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $D = 0$ için $y^2 = x^5 - 1$ üzerinde $\operatorname{Res}_\infty(v^{-n} \omega
 
 ## Serre dualitesi
 
-::: theorem thm:rroc-serre-duality (Serre dualitesi)
+::: theorem thm:rroc-serre-duality (Serre dualitesi) {lean="none: the proof needs the residue theorem on a compact surface for the residue pairing, which Mathlib does not have"}
 $D$, kompakt bir $X$ Riemann yüzeyi üzerinde bir bölen olsun. Rezidü eşleşmesi, $\Omega(D)$'den $H^1(D)$'nin dual uzayına bir izomorfizma verir. Özel olarak
 $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 :::
@@ -46,7 +46,7 @@ Bu, kompakt bir Riemann yüzeyi üzerindeki bölenler için **Serre dualitesi**d
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 olsun. $f \in L(A)$ ve $r \in \mathcal{R}(D - A)$ ise $f r \in \mathcal{R}(D)$'dir, çünkü $-A(p) - (D(p) - A(p)) = -D(p)$'dir. Demek ki $f \varphi$, $\mathcal{R}(D - A)$ üzerinde ve $\mathcal{M}(X)$ üzerinde $0$'dır: $H^1(D - A)$ üzerinde bir fonksiyoneldir. Bir diferansiyelin $\varphi_\omega(r) = \langle r, \omega \rangle$ fonksiyoneli için $f \varphi_\omega = \varphi_{f \omega}$'dır.
 
-::: lemma lem:rroc-functionals (İki fonksiyonel bir fonksiyon kadar farklıdır)
+::: lemma lem:rroc-functionals (İki fonksiyonel bir fonksiyon kadar farklıdır) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
 $\varphi_1$ ve $\varphi_2$, $H^1(D)$ üzerinde sıfırdan farklı fonksiyoneller olsun. $f_1 \varphi_1 = f_2 \varphi_2$ olan, sıfırdan farklı $f_1, f_2 \in \mathcal{M}(X)$ vardır.
 :::
 
@@ -75,7 +75,7 @@ Adım 1 kolay yarıdır. $l(K - D) \leq h^1(D)$'yi verir. Öteki yarı, bir fonk
 
 ## Teorem
 
-::: theorem thm:rroc-riemann-roch (Riemann-Roch teoremi)
+::: theorem thm:rroc-riemann-roch (Riemann-Roch teoremi) {lean="none: Mathlib has no Riemann-Roch theorem for compact Riemann surfaces"}
 $D$ bir bölen ve $K$ bir kanonik bölen olsun; ikisi de cinsi $g$ olan kompakt bir $X$ Riemann yüzeyi üzerinde olsun. O zaman
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:rroc-riemann-roch}
 :::

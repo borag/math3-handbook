@@ -1,7 +1,7 @@
 ---
 title: "Holomorf ve meromorf diferansiyeller"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/03-sdf-holomorphic.md
-source_hash: "945043be"
+source_hash: "403c3507"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $\omega$, $0$ olmayan bir meromorf diferansiyel olsun ve $p$'deki bir $z$ harita
 
 Başka bir haritada $g = f / w'$'dür ve $w'$ holomorftur ve $p$'de $0$ değildir. Demek ki mertebe haritaya bağlı değildir. Mertebe sonludur: $f$, $p$ yakınında $0$ olsaydı, yakınında $\omega$'nın $0$ olduğu noktaların kümesi açık olur ve boş olmazdı. Haritalarda @prop:rsurf-identity gereğince bu küme kapalı da olurdu ve $\omega$, bağlantılı $X$ yüzeyi üzerinde $0$ olurdu. Aynı biçimde $\omega$'nın sıfırlarının yığılma noktası yoktur. Demek ki kompakt bir $X$ üzerinde sonlu sayıda sıfır ve kutup vardır.
 
-::: proposition prop:sdf-quotient (İki diferansiyelin oranı)
+::: proposition prop:sdf-quotient (İki diferansiyelin oranı) {lean="none: the proof that the quotient of two differentials does not depend on the chart and is meromorphic on the whole surface is long and is not in Mathlib"}
 $\omega$ ve $\eta$, $\eta \neq 0$ olmak üzere $X$ üzerinde meromorf diferansiyeller olsun. $X$ üzerinde $\omega = \varphi \, \eta$ olan yalnız bir $\varphi$ meromorf fonksiyonu vardır. $\omega \neq 0$ ise her noktada $\operatorname{ord}_p \omega = \operatorname{ord}_p \varphi + \operatorname{ord}_p \eta$ olur.
 :::
 
@@ -48,7 +48,7 @@ $h$, $g \geq 1$ olmak üzere derecesi $2g + 1$ ya da $2g + 2$ olan, kökleri bir
 $$ y^2 = h(x) , \qquad v^2 = k(u) = u^{2g + 2} \, h(1/u) , \qquad u = \frac{1}{x} , \quad v = \frac{y}{x^{g + 1}} . $$ {#eq:sdf-hyperelliptic-charts}
 $k$ polinomunun kökleri de birbirinden farklıdır ve $X$'in cinsi $g$'dir (@prop:brc-hyperelliptic-genus).
 
-::: proposition prop:sdf-hyperelliptic-differentials ($y^2 = h(x)$ üzerinde diferansiyeller)
+::: proposition prop:sdf-hyperelliptic-differentials ($y^2 = h(x)$ üzerinde diferansiyeller) {lean="none: the proof needs the charts of y² = h(x) and the genus, which Mathlib does not have"}
 $X$ üzerindeki
 $$ \frac{dx}{y} , \quad \frac{x \, dx}{y} , \quad \dots , \quad \frac{x^{g - 1} \, dx}{y} $$ {#eq:sdf-hyperelliptic-differentials}
 diferansiyelleri holomorftur ve doğrusal bağımsızdır. $j \geq g$ için $x^j \, dx/y$ diferansiyelinin $x = \infty$'un üzerinde bir kutbu vardır.
@@ -66,7 +66,7 @@ $C \subset \mathbb{P}^2$, derecesi $d$ olan ve $F(X, Y, Z)$ ile verilen pürüzs
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
 olur. Bir $P(x, y)$ polinomu için $\omega_P$, afin kısım üzerinde, $f_y \neq 0$ olduğu yerde $P \, dx/f_y$ ve $f_x \neq 0$ olduğu yerde $- P \, dy/f_x$ olan diferansiyel olsun. Pürüzsüzlük gereğince bu iki küme afin kısmı örter. $d \geq 2$ olduğunda ne $f_x$ ne de $f_y$ bütün $C$ üzerinde $0$'dır. Örneğin $f_y$ öyle olsaydı, indirgenemez $F$, derecesi daha küçük olan $F_Y$'yi bölerdi, dolayısıyla $F_Y = 0$ olurdu. O zaman $F$, $X$ ve $Z$'nin bir polinomu olurdu ve $(0 : 1 : 0)$, $C$'nin tekil bir noktası olurdu.
 
-::: theorem thm:sdf-plane-curve-differentials (Pürüzsüz bir düzlem eğrisi üzerinde diferansiyeller)
+::: theorem thm:sdf-plane-curve-differentials (Pürüzsüz bir düzlem eğrisi üzerinde diferansiyeller) {lean="none: the proof needs the complex manifold structure on a smooth plane curve, which Mathlib does not have"}
 $C$, derecesi $d \geq 3$ olan pürüzsüz bir projektif düzlem eğrisi olsun. Derecesi en çok $d - 3$ olan her $P(x, y)$ polinomu için $\omega_P$, $C$ üzerinde holomorf bir diferansiyele genişler. $P \neq 0$ ise $\omega_P \neq 0$'dır. Demek ki $\omega_P$'ler $\Omega(C)$ içinde boyutu $(d - 1)(d - 2)/2$ olan bir vektör uzayı oluşturur.
 :::
 

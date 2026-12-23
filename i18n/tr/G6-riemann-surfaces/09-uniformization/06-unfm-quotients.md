@@ -1,7 +1,7 @@
 ---
 title: "Üç modelin bölüm uzayları"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "3878cd5a"
+source_hash: "4ecf7a6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Basit bağlantılı olmayan bir Riemann yüzeyinin basit bağlantılı bir ört�
 
 ## Bir modelle örtme
 
-::: lemma lem:unfm-cover (Riemann yüzeylerinin örtüleri)
+::: lemma lem:unfm-cover (Riemann yüzeylerinin örtüleri) {lean="none: Mathlib has covering maps but does not lift a complex manifold structure along them"}
 $X$ bir Riemann yüzeyi ve $\pi \colon Y \to X$, $Y$ bağlantılı olmak üzere, bir örtü dönüşümü olsun. O zaman $Y$'nin, $\pi$'yi holomorf yapan yalnız bir karmaşık yapısı vardır. Bu yapıyla $Y$ bir Riemann yüzeyidir, $\pi$ yerel olarak biholomorftur ve $X$'e giden holomorf bir dönüşümün $Y$'ye her sürekli yükseltmesi holomorftur.
 :::
 
@@ -20,7 +20,7 @@ $U_1, U_2, \dots$, $X$'i örten, düzgün örtülen sayılabilir sayıda koordin
 $X$ Hausdorff olduğundan $Y$'nin görüntüleri farklı olan iki noktasının ayrık komşulukları vardır; görüntüsü aynı olan iki nokta ise ayrık yapraklardadır. Geriye sayılabilir bir taban bulmak kalır. Her yaprağın böyle bir tabanı vardır, dolayısıyla yalnızca sayılabilir sayıda yaprak olması yeter. Verilen bir $V$ yaprağı $U_m$'nin üzerindeki en çok sayılabilir sayıda yaprakla kesişir, çünkü bunlar $V$'den ayrık açık kümeler keser. Demek ki bir yapraktan, komşuları kesişen sonlu bir zincirle ulaşılabilen yapraklar sayılabilir sayıdadır. Bunların birleşimi açıktır, öteki yaprakların birleşimi de açıktır. $Y$ bağlantılı olduğundan başka yaprak yoktur.
 :::
 
-::: theorem thm:unfm-quotients (Bölüm uzayı olarak Riemann yüzeyleri)
+::: theorem thm:unfm-quotients (Bölüm uzayı olarak Riemann yüzeyleri) {lean="none: the proof uses the uniformization theorem and the lifted structure on a covering, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi olsun.
 1. $M$, $\mathbb{P}^1$, $\mathbb{C}$ ve $\mathbb{D}$'den biri olmak üzere, bir $\pi \colon M \to X$ holomorf örtü dönüşümü vardır. $M$ modelini $X$ belirler.
 2. $\Gamma$, $M$'nin $\pi \circ g = \pi$ olan $g$ otomorfizmalarının grubu olsun. Bir örtü uzayı etkisiyle etki eder, dolayısıyla $\Gamma$'daki hiçbir $g \neq 1$'in sabit noktası yoktur. $\pi$ dönüşümü bir $M/\Gamma \to X$ homeomorfizması verir ve $\Gamma \cong \pi_1(X)$'tir.
@@ -39,7 +39,7 @@ Basit bağlantılı örtü uzayı $\mathbb{D}$'ye biholomorf olan bir Riemann y�
 
 ## Liste
 
-::: proposition prop:unfm-list (Riemann yüzeylerinin listesi)
+::: proposition prop:unfm-list (Riemann yüzeylerinin listesi) {lean="none: the proof uses that each Riemann surface is a quotient of its universal cover, which rests on the uniformization theorem that Mathlib does not have"}
 $X$ bir Riemann yüzeyi olsun.
 1. $X$ hiperbolik değilse $\mathbb{P}^1$'e, $\mathbb{C}$'ye, $\mathbb{C} \setminus \{ 0 \}$'a ya da bir $\mathbb{C}/\Lambda$ simidine biholomorftur.
 2. $X$ hiperbolik ve $\pi_1(X)$ değişmeli ise $\pi_1(X)$ aşikârdır ya da sonsuz devirlidir.

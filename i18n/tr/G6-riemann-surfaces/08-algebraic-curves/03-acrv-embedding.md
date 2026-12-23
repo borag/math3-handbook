@@ -1,20 +1,20 @@
 ---
 title: "Büyük dereceli bölenlerle gömmeler"
 source: content/G6-riemann-surfaces/08-algebraic-curves/03-acrv-embedding.md
-source_hash: "bb963575"
+source_hash: "f31aca42"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:divl-linear-system-map gereğince $l(D) = n + 1 \geq 1$ olan bir $D$ böleni bir $\varphi_D \colon X \to \mathbb{P}^n$ holomorf dönüşümü verir ve 3. madde gereğince, sistemin taban noktası yoksa, bir hiperdüzlem $|D|$'deki bir bölene geri çekilir. Demek ki $\varphi_D$'nin geometrisi boyutlardan okunabilir.
 
-::: definition def:acrv-very-ample (Çok bol bölen)
+::: definition def:acrv-very-ample (Çok bol bölen) {lean="none: a holomorphic embedding into projective space needs a complex manifold structure on projective space, which Mathlib does not have"}
 Kompakt bir Riemann yüzeyi üzerindeki bir $D$ böleni için $l(D) \geq 1$ ise, $|D|$ taban noktasızsa ve $\varphi_D$ bir gömmeyse $D$'ye **çok bol bölen** (very ample divisor) denir.
 :::
 
 Taban noktaları üzerindeki koşul dışarıda bırakılamaz. $p$, $|D|$'nin bir taban noktasıysa $\varphi_D = \varphi_{D - p}$'dir, dolayısıyla hiperdüzlemler $|D|$'deki bölenleri kesmezken $\varphi_D$ bir gömme olabilir.
 
-::: proposition prop:acrv-separate (Noktaları ve teğetleri ayırmak)
+::: proposition prop:acrv-separate (Noktaları ve teğetleri ayırmak) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 $D$, kompakt bir $X$ Riemann yüzeyi üzerinde $l(D) \geq 1$ olan bir bölen olsun. O zaman $D$ ancak ve ancak şu koşul sağlanırsa çok boldur:
 $$ l(D - p - q) = l(D) - 2 \quad \text{şu noktaların hepsi için: } p, q \in X, \text{ burada } p = q \text{ olabilir} . $$ {#eq:acrv-separate}
 :::
@@ -33,7 +33,7 @@ $f_0, \dots, f_n$, $L(D)$'nin bir tabanı olsun. Bir nokta çıkarmak $l$'yi $0$
 Düzlemdeki bir eğri için, hiperdüzlem olarak kesikli bir doğruyla, @prop:acrv-separate önermesinin iki koşulu. (a) $\varphi(q)$'dan geçen ve $\varphi(p)$'den geçmeyen bir doğru, $L(D - q)$'da olup $L(D - p - q)$'nun dışında olan bir fonksiyondan gelir. (b) Eğriyi $\varphi(p)$'de kesip geçen bir doğru, $L(D - p)$'de olup $L(D - 2p)$'nin dışında olan bir fonksiyondan gelir. Noktalı doğru teğettir.
 :::
 
-::: theorem thm:acrv-very-ample (Derecesi en az 2g + 1 olan bölenler)
+::: theorem thm:acrv-very-ample (Derecesi en az 2g + 1 olan bölenler) {lean="none: the proof uses the Riemann-Roch theorem and embeddings into projective space, which Mathlib does not have"}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi ve $D$, $\deg D \geq 2g + 1$ olan bir bölen olsun. O zaman $D$ çok boldur ve $\varphi_D$, $n = \deg D - g$ ile, $X$'i $\mathbb{P}^n$'ye gömer. Özel olarak $X$'in $\mathbb{P}^{g + 1}$'e bir gömmesi vardır.
 :::
 
@@ -45,7 +45,7 @@ $\varphi_D$ dönüşümü sürekli ve birebirdir ve $X$ kompakttır. Demek ki $\
 
 $2g + 1$ sınırı, yalnızca dereceye bağlı olan en iyi sınırdır. $g \geq 1$ ve $D = K + p + q$ olsun; derecesi $2g$'dir. O zaman @prop:rroc-canonical gereğince $l(D) = g + 1$ ve $l(D - p - q) = l(K) = g$'dir, dolayısıyla $D$ çok bol değildir. $\varphi_D$ dönüşümü $p$ ve $q$'yu aynı noktaya götürür ya da $p = q$ ise $p$'deki türevi $0$'dır.
 
-::: proposition prop:acrv-genus-two-space (Uzayda cins 2)
+::: proposition prop:acrv-genus-two-space (Uzayda cins 2) {lean="none: the proof uses the theorem that a divisor of degree at least 2g + 1 is very ample, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 $X$, cinsi $2$ olan kompakt bir Riemann yüzeyi ve $\deg D = 5$ olsun. O zaman $\varphi_D$, $X$'i $\mathbb{P}^3$'e gömer. Görüntü hiçbir düzlemde değildir ve her düzlem onunla, @eq:divl-hyperplane-divisor böleninin katlılıklarıyla sayıldığında, $5$ noktada karşılaşır.
 :::
 

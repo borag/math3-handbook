@@ -1,7 +1,7 @@
 ---
 title: "Bir doğru demetinin derecesi"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/05-divl-degree.md
-source_hash: "c5b535fe"
+source_hash: "3c595e09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir doğru demetinin derecesi, bir kesitin sıfırlarının sayısından kutupla
 
 ## Derece
 
-::: definition def:divl-bundle-degree (Bir doğru demetinin derecesi)
+::: definition def:divl-bundle-degree (Bir doğru demetinin derecesi) {lean="none: the definition needs a meromorphic section of the bundle, and Mathlib has no theorem that one exists"}
 $L$, kompakt bir $X$ Riemann yüzeyi üzerinde holomorf bir doğru demeti ve $s$, $L$'nin sıfırdan farklı meromorf bir kesiti olsun. $\deg L = \deg(\operatorname{div} s)$ sayısına $L$ **doğru demetinin derecesi** (degree of a line bundle) denir.
 :::
 
@@ -28,7 +28,7 @@ Metriğin eğriliği şu $2$-formdur:
 $$ \Theta = \bar{\partial} \partial \log h_i . $$ {#eq:divl-curvature}
 Bu, $i$'ye bağlı değildir. $g = g_{ij}$, sıfırı olmayan holomorf bir fonksiyon olsun. Yerel olarak $\log |g|^2 = \log g + \log \bar{g}$'dir, dolayısıyla $\partial \log |g|^2 = dg/g$ holomorftur ve onun $\bar{\partial}$'si $0$'dır. O hâlde kesişimde $\bar{\partial} \partial \log h_j = \bar{\partial} \partial \log h_i$'dir ve $\Theta$, bütün $X$ üzerinde pürüzsüz bir $2$-formdur. Bir $z = x + iy$ haritasında @eq:sdf-laplace ve $\bar{\partial} \partial = - \partial \bar{\partial}$, $\Theta = \frac{i}{2} (\Delta \log h_i) \, dx \wedge dy$ verir.
 
-::: theorem thm:divl-degree-curvature (Bir integral olarak derece)
+::: theorem thm:divl-degree-curvature (Bir integral olarak derece) {lean="none: Mathlib has no curvature forms and no integration of forms over a surface"}
 $L$, kompakt bir $X$ Riemann yüzeyi üzerinde Hermitsel metriği olan ve sıfırdan farklı meromorf bir kesiti bulunan holomorf bir doğru demeti olsun. O zaman
 $$ \deg L = \frac{i}{2 \pi} \int_X \Theta . $$ {#eq:divl-degree-curvature}
 Özel olarak integral, $L$ üzerindeki bütün metrikler için aynı tam sayıdır.

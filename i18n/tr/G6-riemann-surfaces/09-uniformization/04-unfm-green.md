@@ -1,7 +1,7 @@
 ---
 title: "Green fonksiyonu"
 source: content/G6-riemann-surfaces/09-uniformization/04-unfm-green.md
-source_hash: "ca5ecfba"
+source_hash: "744f1016"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir $X$ **Riemann yüzeyinin Green fonksiyonu** (Green's function of a Riemann s
 
 Böyle en çok bir fonksiyon vardır ve hiç olmayabilir. Tanım gereğince biholomorf bir $F \colon X \to Y$ dönüşümü bir Green fonksiyonunu ötekine taşır: $G_{F(p)} \circ F = G_p$.
 
-::: proposition prop:unfm-green-disc (Diskin Green fonksiyonu)
+::: proposition prop:unfm-green-disc (Diskin Green fonksiyonu) {lean="none: Mathlib has no Green function of a domain or of a Riemann surface"}
 $a \in \mathbb{D}$ olsun. $\mathbb{D}$'nin $a$ kutuplu Green fonksiyonu şudur:
 $$ G_a(z) = - \log \left| \frac{z - a}{1 - \bar{a} z} \right| . $$ {#eq:unfm-green-disc}
 :::
@@ -39,7 +39,7 @@ $G_p$'nin var olup olmadığını görmek için bir fonksiyonu düşük bir mali
 
 $t \leq \frac{1}{8}$ için $\beta(t) = 0$ ve $t \geq \frac{1}{2}$ için $\beta(t) = 1$ olan pürüzsüz ve artan bir $\beta \colon \mathbb{R} \to [0, 1]$ fonksiyonunu sabit tutalım (@lem:pou-step) ve $c$, $\beta'$'nün maksimumu olsun.
 
-::: proposition prop:unfm-compact-no-green (Sonlu sayıda noktası çıkarılmış kompakt yüzeyler)
+::: proposition prop:unfm-compact-no-green (Sonlu sayıda noktası çıkarılmış kompakt yüzeyler) {lean="none: the proof needs cutoff functions with small Dirichlet energy around each removed point, and Mathlib has no Dirichlet energy on a surface"}
 $Y$ kompakt bir Riemann yüzeyi ve $E \subset Y$, boş da olabilen sonlu bir küme olsun. O zaman $Y \setminus E$'nin küçük kesme fonksiyonları vardır.
 :::
 
@@ -53,7 +53,7 @@ olur ve bu, $\delta \to 0$ iken $0$'a yakınsar.
 
 Demek ki $\mathbb{P}^1$'in, $\mathbb{C}$'nin, $\mathbb{C} \setminus \{ 0, 1 \}$'in ve her simidin küçük kesme fonksiyonları vardır.
 
-::: lemma lem:unfm-liouville (Sınırlı fonksiyonlar sabittir)
+::: lemma lem:unfm-liouville (Sınırlı fonksiyonlar sabittir) {lean="none: the proof integrates by parts with cutoff functions on the surface, and Mathlib has no integration by parts on a manifold"}
 $X$'in küçük kesme fonksiyonları olsun. $S$, $X$ üzerinde, her haritada $\Delta S \geq 0$ olan sınırlı ve pürüzsüz bir gerçek fonksiyon olsun. O zaman $S$ sabittir. Özel olarak, $X$ üzerindeki her sınırlı holomorf fonksiyon sabittir.
 :::
 
@@ -67,7 +67,7 @@ $K$ kompakt olsun. $K$ üzerinde $\chi = 1$ ve $\| d\chi \| < \varepsilon$ ile, 
 
 ## Teorem
 
-::: theorem thm:unfm-green (Green fonksiyonunun varlığı)
+::: theorem thm:unfm-green (Green fonksiyonunun varlığı) {lean="none: the proof uses the method of Perron, the potentials of discs and the lemma that bounded harmonic functions are constant, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi ve $p \in X$ olsun. O zaman $X$'in $p$ kutuplu bir Green fonksiyonu ancak ve ancak $X$'in küçük kesme fonksiyonları yoksa vardır. Demek ki Green fonksiyonu bir kutup için varsa her kutup için vardır. $\mathcal{F}_p$, $X \setminus \{ p \}$ üzerinde, $X$'in kompakt bir alt kümesinin dışında $0$ olan ve $p$ yakınında $v + \log |z|$'si üstten sınırlı olan bütün $v \geq 0$ alt harmonik fonksiyonlarının kümesi olsun. Bu bir Perron ailesidir ve $G_p$ varsa $\mathcal{F}_p$'nin zarfıdır.
 :::
 

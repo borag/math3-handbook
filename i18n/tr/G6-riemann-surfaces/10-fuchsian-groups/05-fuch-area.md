@@ -1,7 +1,7 @@
 ---
 title: "Alan ve imza"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "a09f13c2"
+source_hash: "f1863219"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\Gamma$'nın bir *temel çokgeni*, sonsuzda köşeleri olabilen, bir temel böl
 
 $P$'ye sonsuzdaki köşelerini ekleyin ve kenarları yapıştırın. @prop:cw-word-surface gereğince sonuç kapalı bir yüzeydir. Her $g_s$, $P$'nin çevresinde dolandığımız yönü ters çevirir, dolayısıyla $P$'nin kelimesinde her harf her üsle birer kez geçer. Demek ki @thm:cw-classification gereğince yüzey $S^2$ ya da bir $M_g$'dir ve bir $g$ cinsi vardır. $v \in H$, $P$'nin, devri $v_1, \dots, v_n$ olan bir köşesi ve $m = |\Gamma_v|$ olsun. Kısım 10.4'teki gibi, kenarları geçerek $v$'nin çevresinde dolanırsak yalnızca, bir $k$ için $h v_k = v$ olan $hP$ çokgenleriyle karşılaşırız. Bunlar $v$'nin çevresindeki bir diski bir kez doldurur, dolayısıyla başka hiçbir $hP$, $v$'yi içermez. Her $k$ için böyle $m$ tane $h$ vardır. Demek ki devrin açı toplamı $\frac{2 \pi}{m}$'dir.
 
-::: definition def:fuch-signature (İmza)
+::: definition def:fuch-signature (İmza) {lean="none: the definition uses the genus of the quotient surface, which Mathlib does not have"}
 $\Gamma$'nın bir $P$ temel çokgeni olsun. $\Gamma$ **Fuchs grubunun imzası** (signature of the Fuchsian group) $(g; m_1, \dots, m_r; s)$'dir; burada $g$, yukarıdaki kapalı yüzeyin cinsidir. $m_i$'ler, $H$'deki köşe devirleri için $|\Gamma_v| \geq 2$ sayılarıdır; $s$ ise sonsuzdaki köşelerin devirlerinin sayısıdır. $s = 0$ ise $(g; m_1, \dots, m_r)$ yazarız.
 :::
 
@@ -26,7 +26,7 @@ $m_i$'ler, $H/\Gamma$'daki eliptik noktaların mertebeleridir. $P$ kompakt ise k
 
 ## Alan
 
-::: theorem thm:fuch-area (Bir Fuchs grubunun alanı)
+::: theorem thm:fuch-area (Bir Fuchs grubunun alanı) {lean="none: Mathlib has no hyperbolic area of a fundamental domain"}
 $\Gamma$ bir Fuchs grubu olsun.
 1. $\Gamma$'nın, sınırlarının alanı $0$ olan iki temel bölgesinin alanı aynıdır. $\Gamma$'nın sonlu $n$ indeksli bir alt grubu için bu alan, bunun $n$ katıdır.
 2. $\Gamma$'nın bir temel çokgeni ve $(g; m_1, \dots, m_r; s)$ imzası varsa bu alan şudur:
@@ -44,7 +44,7 @@ ve $k - 1 - V = 2g - 2 + s$'dir.
 
 Bu, Kısım 9.7'nin duyurduğu formülü ispatlar. Modüler grup için $F$'nin açıları $0$, $\frac{\pi}{3}$, $\frac{\pi}{3}$ ve $i$'de $\pi$'dir. Alanı $2 \pi - \frac{5 \pi}{3} = \frac{\pi}{3}$'tür. Devirler $\{ \infty \}$, $\{ i \}$ ve $\{ \rho, \rho + 1 \}$'dir, dolayısıyla $k = 2$, $g = 0$'dır ve imza $(0; 2, 3; 1)$'dir. Bir Fuchs grubunun temel çokgeni olmayabilir; örneğin aşikâr grubun yoktur. Siegel, alanı sonlu olan bir Dirichlet bölgesinin sonlu sayıda kenarı olduğunu ispatladı [@siegel1945]. Bunu kullanmıyoruz.
 
-::: proposition prop:fuch-least-area (En küçük alan)
+::: proposition prop:fuch-least-area (En küçük alan) {lean="none: the proof uses the area formula for a Fuchsian group, which needs hyperbolic area that Mathlib does not have"}
 $\Gamma$'nın, alanı $A$ olan bir temel çokgeni olsun. O zaman $A \geq \frac{\pi}{21}$'dir; eşitlik ancak ve ancak imza $(0; 2, 3, 7)$ ise vardır ve $\Delta(2, 3, 7)$'nin imzası budur. $s \geq 1$ ise $A \geq \frac{\pi}{3}$'tür; eşitlik ancak ve ancak imza, modüler grubun $(0; 2, 3; 1)$ imzası ise vardır.
 :::
 
@@ -58,7 +58,7 @@ $s \geq 1$ olsun. $g \geq 1$ ya da $s \geq 3$ ise $\frac{A}{2 \pi} \geq 1$'dir. 
 
 Kısım 2.7, cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyinin sonlu bir otomorfizmalar grubunun en çok $84(g - 1)$ elemanı olduğunu ispatladı. Şimdi bütün otomorfizmaların grubunun her zaman sonlu olduğunu, dolayısıyla sınırın onun için de geçerli olduğunu gösteriyoruz.
 
-::: proposition prop:fuch-hurwitz-area (Kompakt bir hiperbolik yüzeyin otomorfizmaları)
+::: proposition prop:fuch-hurwitz-area (Kompakt bir hiperbolik yüzeyin otomorfizmaları) {lean="none: the proof uses the Hurwitz bound and the area of a Fuchsian group, which Mathlib does not have"}
 $X$, cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyi olsun. O zaman $\operatorname{Aut}(X)$ sonludur ve en çok $84(g - 1)$ elemanı vardır.
 :::
 

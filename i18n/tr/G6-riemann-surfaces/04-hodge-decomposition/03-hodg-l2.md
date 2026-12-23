@@ -1,7 +1,7 @@
 ---
 title: "Kare integrallenebilir formlar"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/03-hodg-l2.md
-source_hash: "c06cf0cc"
+source_hash: "4af0477d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $X$, kompakt olan ya da olmayan bir Riemann yüzeyi olsun. $X$ üzerindeki kompa
 
 ## Tamlama
 
-::: definition def:hodg-square-integrable (Kare integrallenebilir 1-formlar)
+::: definition def:hodg-square-integrable (Kare integrallenebilir 1-formlar) {lean="none: Mathlib has no space of square integrable 1-forms on a surface"}
 $L^2(X)$ uzayı, $A^1_c(X)$'in $\| \omega - \eta \|$ metriğine göre tamlamasıdır (@def:cmpl-completion). Elemanlarına $X$ üzerinde **kare integrallenebilir 1-formlar** (square integrable 1-forms) denir.
 :::
 
@@ -34,7 +34,7 @@ $$ \| \omega \|^2 = \sup_\chi \int_X \chi \; \omega \wedge \star \bar\omega \in 
 
 koyun. $\omega \in A^1_c(X)$ için bu eski normdur.
 
-::: lemma lem:hodg-embed (Normu sonlu olan pürüzsüz formlar)
+::: lemma lem:hodg-embed (Normu sonlu olan pürüzsüz formlar) {lean="none: the statement uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 $\omega$, $X$ üzerinde $\| \omega \| < \infty$ olan pürüzsüz bir $1$-form olsun. Şu eşitliği sağlayan tek bir $\xi \in L^2(X)$ vardır:
 
 $$ \langle \xi, \varphi \rangle = \int_X \omega \wedge \star \bar\varphi \qquad \text{şunların hepsi için: } \varphi \in A^1_c(X) . $$ {#eq:hodg-represents}
@@ -88,13 +88,13 @@ Tamlık bir kez, $(k_n)$'nin limiti için kullanılır; Riemann'ın akıl yürü
 
 Kompakt destekli pürüzsüz $f \colon X \to \mathbb{C}$ fonksiyonları için $C^\infty_c(X)$ yazın.
 
-::: definition def:hodg-exact-closure (E ve E⋆ uzayları)
+::: definition def:hodg-exact-closure (E ve E⋆ uzayları) {lean="none: the definition uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 $E \subseteq L^2(X)$ uzayı $\{ df : f \in C^\infty_c(X) \}$'in kapanışı, $E^\star$ ise $\{ \star df : f \in C^\infty_c(X) \}$'in kapanışıdır.
 :::
 
 İkisi de kapalı alt uzaylardır ve $\star E = E^\star$, $\star E^\star = E$'dir. Sonraki formüller, pürüzsüz bir formun bunlara ortogonal olmasının ne demek olduğunu söyler.
 
-::: proposition prop:hodg-orthogonal (Ortogonallik)
+::: proposition prop:hodg-orthogonal (Ortogonallik) {lean="none: the statement uses closures of spaces of exact forms among the square integrable 1-forms on a surface, which Mathlib does not have"}
 1. $E$ ve $E^\star$ ortogonaldir.
 2. $\omega$, bir $U \subseteq X$ açık kümesi üzerinde pürüzsüz bir $1$-form ve $f \in C^\infty_c(U)$ olsun. O zaman
 $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega , \qquad \int_U \omega \wedge \star \overline{\star df} = - \int_U \bar f \, d\omega . $$ {#eq:hodg-by-parts}

@@ -1,7 +1,7 @@
 ---
 title: "Holomorf doğru demetleri"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/04-divl-bundles.md
-source_hash: "7f9ddefe"
+source_hash: "0df16ffe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ O zaman $s_i' = \lambda_i s_i$, kesitleri mertebeleri aynı olan kesitlere taş�
 
 $D$, kompakt $X$ yüzeyi üzerinde bir bölen olsun. $D$'nin bir $U$ açık kümesi üzerindeki bir yerel denklemi, $U$ üzerinde, her $p \in U$ için $\operatorname{ord}_p f_U = D(p)$ olan meromorf bir $f_U \neq 0$ fonksiyonudur. $D \neq 0$ olan başka nokta içermeyen, $p$ merkezli bir harita diski üzerinde $z^{D(p)}$ böyle bir denklemdir. Demek ki $X$'in, $f_i$ yerel denklemleri olan $U_i$ açık kümelerinden oluşan bir örtüsü vardır.
 
-::: definition def:divl-bundle-of-divisor (O(D) doğru demeti)
+::: definition def:divl-bundle-of-divisor (O(D) doğru demeti) {lean="none: Mathlib has no line bundle of a divisor on a Riemann surface"}
 Bir örtünün $U_i$ kümeleri üzerinde $D$'nin $f_i$ yerel denklemleri için, geçiş fonksiyonları
 $$ g_{ij} = \frac{f_i}{f_j} $$ {#eq:divl-bundle-of-divisor}
 olan $O(D)$ doğru demetine $D$ **bölenin doğru demeti** (line bundle of a divisor) denir.
@@ -46,7 +46,7 @@ olan $O(D)$ doğru demetine $D$ **bölenin doğru demeti** (line bundle of a div
 
 $f_i/f_j$ oranının $U_i \cap U_j$ üzerinde her yerde mertebesi $0$'dır, dolayısıyla holomorftur ve sıfırı yoktur; @eq:divl-cocycle geçerlidir. Aynı örtü üzerindeki başka yerel denklemler, $\lambda_i$ holomorf ve sıfırsız olmak üzere $f_i' = \lambda_i f_i$'dir ve @eq:divl-isomorphic, demetin izomorfizma farkıyla aynı olduğunu gösterir. İki örtünün ortak daha ince bir örtüsü vardır. Demek ki $O(D)$'nin sınıfı yalnızca $D$'ye bağlıdır. Bölenler toplandığında yerel denklemler çarpılır, dolayısıyla $O(D) \otimes O(E) \cong O(D + E)$ ve $O(D)^{-1} \cong O(-D)$'dir.
 
-::: theorem thm:divl-bundle-divisor (Bölenler ve demetleri)
+::: theorem thm:divl-bundle-divisor (Bölenler ve demetleri) {lean="none: the statement uses the line bundle of a divisor, which Mathlib does not have"}
 $D$ ve $E$, kompakt $X$ Riemann yüzeyi üzerinde bölenler olsun.
 
 1. Meromorf bir $f$ fonksiyonunu $s_i = f f_i$ kesitine gönderen dönüşüm, $X$ üzerindeki meromorf fonksiyonlardan $O(D)$'nin meromorf kesitlerine bir doğrusal izomorfizmadır. $f \neq 0$ için kesitin böleni $\operatorname{div} f + D$'dir. Demek ki $O(D)$'nin holomorf kesitleri $L(D)$'ye karşılık gelir.
@@ -62,7 +62,7 @@ $D$ ve $E$, kompakt $X$ Riemann yüzeyi üzerinde bölenler olsun.
 
 $f = 1$ fonksiyonu, koordinatları $f_i$ ve böleni $D$ olan kesiti verir. Demek ki her bölen bir kesitin bölenidir ve her esas bölen aşikâr demetin bir kesitinin bölenidir. $X$ üzerindeki her holomorf doğru demeti bu yolla ortaya çıkar:
 
-::: theorem thm:divl-meromorphic-section (Meromorf kesitler vardır)
+::: theorem thm:divl-meromorphic-section (Meromorf kesitler vardır) {lean="none: Mathlib has no theorem that each holomorphic line bundle on a compact surface has a meromorphic section"}
 Kompakt bir Riemann yüzeyi üzerindeki her holomorf doğru demetinin $0$ olmayan bir meromorf kesiti vardır.
 :::
 
@@ -74,7 +74,7 @@ $(U_i, z_i)$, $X$'in bir atlasının haritaları olsun. $(1, 0)$ tipinde bir $\o
 $$ g_{ij} = \frac{dz_j}{dz_i} . $$ {#eq:divl-canonical-bundle}
 Bunlar holomorftur, sıfırları yoktur ve zincir kuralı @eq:divl-cocycle kuralıdır. $K_X$'in $p$'deki lifi, $p$'deki $(1, 0)$ tipinde kovektörlerin uzayıdır.
 
-::: proposition prop:divl-canonical-bundle (Kanonik demetin kesitleri)
+::: proposition prop:divl-canonical-bundle (Kanonik demetin kesitleri) {lean="none: the statement uses the line bundle of a divisor, which Mathlib does not have"}
 $K_X$'in holomorf kesitleri $X$ üzerindeki holomorf diferansiyellerdir ve meromorf kesitleri meromorf diferansiyellerdir. $X$ kompakt ise ve sıfırdan farklı meromorf bir $\omega$ diferansiyeli için $K = \operatorname{div} \omega$ ise $K_X \cong O(K)$ ve $\dim \Omega(X) = l(K)$'dir.
 :::
 

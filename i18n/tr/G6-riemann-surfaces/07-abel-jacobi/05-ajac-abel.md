@@ -1,7 +1,7 @@
 ---
 title: "Abel teoremi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/05-ajac-abel.md
-source_hash: "18bbe9ac"
+source_hash: "21ea0880"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $f$, $X$ üzerinde, derecesi $d$ olan sabit olmayan bir meromorf fonksiyon, yani
 Bir kare simit üzerinde, derecesi $3$ olan $f = \wp'$ fonksiyonu için $f^*[t]$ bölenleri. (a) $t$ değerleri düzlemde bir yol üzerinde, noktadan oka doğru ilerler. (b) $f^*[t]$'nin üç noktası simit üzerinde, her biri tek bir eğri boyunca, hareket eder. Kesikli eğri kareden sağda çıkar ve solda geri gelir. Simidin grubundaki toplamları her an $0$'dır.
 :::
 
-::: proposition prop:ajac-trace (Bir lif üzerinden toplam sabittir)
+::: proposition prop:ajac-trace (Bir lif üzerinden toplam sabittir) {lean="none: the proof uses the Abel-Jacobi map and the degree of a holomorphic map, which Mathlib does not have"}
 $X$ üzerindeki, sabit olmayan bir $f$ meromorf fonksiyonu için $A(f^*[t]) \in \operatorname{Jac} X$ noktası bütün $t \in \mathbb{P}^1$ için aynıdır.
 :::
 
@@ -36,7 +36,7 @@ Demek ki $A(\operatorname{div} f) = A(f^*[0]) - A(f^*[\infty]) = 0$'dır. İnteg
 
 Öteki yön için önce sıfırları ve kutupları doğru olan pürüzsüz bir fonksiyon kurar, sonra onu düzeltiriz. Bu, Forster'ın yoludur [@forster1981].
 
-::: lemma lem:ajac-weak-solution (Bir yol için pürüzsüz bir fonksiyon)
+::: lemma lem:ajac-weak-solution (Bir yol için pürüzsüz bir fonksiyon) {lean="none: the proof builds a smooth function with given logarithmic jumps along a path from cutoff functions in charts, and Mathlib has no such construction"}
 $\gamma$, $X$ üzerinde $q$'dan $p$'ye bir yol olsun. Şu özellikleri olan pürüzsüz bir $\psi \colon X \setminus \{p, q\} \to \mathbb{C} \setminus \{0\}$ fonksiyonu vardır.
 
 1. $p \neq q$ ise ve $z$, $p$'de ya da $q$'da, oradaki değeri $0$ olan bir haritaysa, $p$ yakınında $\psi = z u$ ve $q$ yakınında $\psi = z^{-1} u$'dur; burada $u$ pürüzsüzdür ve $0$ değildir. $p = q$ ise $\psi$, $X$ üzerinde sıfırı olmayan pürüzsüz bir fonksiyona genişler.
@@ -56,7 +56,7 @@ $F$ holomorf olmak üzere $U$ üzerinde $\omega = dF$ olsun. İki çarpanın da 
 
 ## Teorem
 
-::: theorem thm:ajac-abel (Abel teoremi)
+::: theorem thm:ajac-abel (Abel teoremi) {lean="none: the proof needs the Abel-Jacobi map and the Hodge decomposition, which Mathlib does not have"}
 $D$, kompakt bir $X$ Riemann yüzeyi üzerinde derecesi $0$ olan bir bölen olsun. $X$ üzerinde $\operatorname{div} f = D$ olan bir $f$ meromorf fonksiyonu ancak ve ancak $\operatorname{Jac} X$'te $A(D) = 0$ ise vardır.
 :::
 
@@ -85,7 +85,7 @@ Kafes Adım 1'de işe karışır: $\gamma_0$ yolu, böleni değiştirmeden $\psi
 
 ## Gömme
 
-::: theorem thm:ajac-embedding (Abel-Jacobi gömmesi)
+::: theorem thm:ajac-embedding (Abel-Jacobi gömmesi) {lean="none: the proof uses the theorem of Abel on compact surfaces, which Mathlib does not have"}
 $X$, cinsi $g \geq 1$ olan kompakt bir Riemann yüzeyi olsun. $A \colon X \to \operatorname{Jac} X$ Abel-Jacobi dönüşümü birebir bir holomorf daldırmadır ve görüntüsü üzerine bir homeomorfizmadır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Riemann-Hurwitz formülü"
 source: content/G6-riemann-surfaces/02-branched-coverings/04-brc-riemann-hurwitz.md
-source_hash: "a1d4d35e"
+source_hash: "2dfe7714"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $n$ yapraklı bir örtü dönüşümü Euler karakteristiğini $n$ ile çarpar (
 
 ## Formül
 
-::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz)
+::: theorem thm:brc-riemann-hurwitz (Riemann-Hurwitz) {lean="none: Mathlib has no genus or Euler characteristic of a surface and no degree of a holomorphic map"}
 $f \colon X \to Y$, derecesi $n$ olan dallanmış bir örtü olsun; $X$'in cinsi $g$, $Y$'nin cinsi $h$ olsun. O zaman **Riemann-Hurwitz formülü**
 $$ 2g - 2 = n (2h - 2) + \sum_{p \in X} (e_p - 1) $$ {#eq:brc-riemann-hurwitz}
 geçerlidir. Toplam sonludur, çünkü yalnızca dallanma noktalarının katkısı vardır.
@@ -80,13 +80,13 @@ Simit ve $\wp$ için @prop:brc-wp-degree, $n = 2$, $h = 0$ ve $e = 2$ olan dört
 
 ## Hipereliptik yüzeyler
 
-::: definition def:brc-hyperelliptic (Hipereliptik yüzey)
+::: definition def:brc-hyperelliptic (Hipereliptik yüzey) {lean="none: the definition uses the genus of a compact surface, which Mathlib does not have"}
 Cinsi $g \ge 2$ olan kompakt bir Riemann yüzeyine, $\mathbb{P}^1$'e giden, derecesi $2$ olan dallanmış bir örtüsü varsa **hipereliptik Riemann yüzeyi** (hyperelliptic Riemann surface) denir.
 :::
 
 $h \in \mathbb{C}[x]$'in derecesi $N \ge 1$ ve birbirinden farklı $N$ kökü olsun ve $m = \lceil N/2 \rceil$ olsun. $X$, $y^2 = h(x)$ afin eğrisinin, $k(u) = u^{2m} h(1/u)$ olmak üzere $v^2 = k(u)$ afin eğrisine, $x \ne 0$, $u \ne 0$ boyunca $u = 1/x$ ve $v = y/x^m$ ile yapıştırılmasıyla elde edilsin. Bu, $x^5 - 1$ için @eq:rsurf-second-chart içindeki inşadır.
 
-::: proposition prop:brc-hyperelliptic-genus ($y^2 = h(x)$'in cinsi)
+::: proposition prop:brc-hyperelliptic-genus ($y^2 = h(x)$'in cinsi) {lean="none: the proof needs the Riemann-Hurwitz formula and the charts of the curve y² = h(x), and Mathlib has neither"}
 $X$ yüzeyi kompakttır, $x$ fonksiyonu $2m$ dal noktası olan, derecesi $2$ olan dallanmış bir $X \to \mathbb{P}^1$ örtüsüdür ve $X$'in cinsi $m - 1$'dir. Demek ki $g \ge 2$ olmak üzere $N = 2g + 1$ ya da $N = 2g + 2$ için $X$, cinsi $g$ olan hipereliptik bir yüzeydir.
 :::
 

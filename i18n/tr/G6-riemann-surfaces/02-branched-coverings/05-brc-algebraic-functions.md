@@ -1,7 +1,7 @@
 ---
 title: "Cebirsel bir fonksiyonun Riemann yüzeyi"
 source: content/G6-riemann-surfaces/02-branched-coverings/05-brc-algebraic-functions.md
-source_hash: "8b71e909"
+source_hash: "cf4f4068"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $S$'nin bir noktasının ya da $\infty$'un çevresindeki küçük bir delinmiş 
 
 $D^\ast = \{ 0 < |w| < \delta \}$ delinmiş diskinin temel grubu $\mathbb{Z}$'dir ve $\mathbb{Z}$'nin indeksi $k$ olan yalnız bir alt grubu vardır: $k \mathbb{Z}$. $\{ 0 < |t| < \delta^{1/k} \}$'dan $D^\ast$'a giden $t \mapsto t^k$ dönüşümü, @ex:covr-sheets-examples örneğindeki gibi, $k$ yapraklı bağlantılı bir örtüdür. @thm:covr-classification gereğince $D^\ast$'ın $k$ yapraklı her bağlantılı örtüsü buna izomorftur. Örtü holomorf bir yerel homeomorfizmaysa $t$ izomorfizması holomorftur, çünkü yerel olarak $t$, $w^{1/k}$'nin bir dalı ile örtü dönüşümünün bileşkesidir.
 
-::: theorem thm:brc-algebraic-function (Cebirsel bir fonksiyonun yüzeyi)
+::: theorem thm:brc-algebraic-function (Cebirsel bir fonksiyonun yüzeyi) {lean="none: Mathlib does not build a compact Riemann surface by gluing discs over the branch points and over infinity"}
 $F$, @eq:brc-algebraic içindeki gibi ve indirgenemez olsun. $X_0$'ı tümleyeni sonlu bir açık küme olarak içeren kompakt bir $X$ Riemann yüzeyi vardır; öyle ki $x$ ve $y$, $X$ üzerinde, $F(x, y) = 0$ olan meromorf fonksiyonlara genişler. $x \colon X \to \mathbb{P}^1$ fonksiyonunun derecesi $n$'dir ve dal noktaları $S \cup \{ \infty \}$ içindedir.
 :::
 
@@ -40,7 +40,7 @@ $F$, @eq:brc-algebraic içindeki gibi ve indirgenemez olsun. $X_0$'ı tümleyeni
 *Fonksiyonlar.* Yeni bir noktadaki $t$ haritasında $x = s + t^{k_i}$'dir ya da $s = \infty$ ise $x = t^{-k_i}$'dir, bu yüzden $x$, $e = k_i$ ile meromorftur. Köklerin sınırı, $t = 0$ yakınında bazı $C$ ve $M$ için $|y| \le C |t|^{-M}$ verir, bu yüzden $t^M y$ sınırlıdır ve $y$'nin $t = 0$'da en fazla bir kutbu vardır (@thm:laur-riemann-removable). $F(x, y)$ meromorf fonksiyonu yoğun $X_0$ kümesi üzerinde sıfır olur, bu yüzden $0$'dır. $\mathbb{C} \setminus S$ üzerinde $x$'in liflerinin $e = 1$ olan $n$ noktası vardır, dolayısıyla $\deg x = n$'dir.
 :::
 
-::: definition def:brc-algebraic-function (Cebirsel bir fonksiyonun Riemann yüzeyi)
+::: definition def:brc-algebraic-function (Cebirsel bir fonksiyonun Riemann yüzeyi) {lean="none: the definition uses the surface that the theorem on algebraic functions builds, which Mathlib does not have"}
 @thm:brc-algebraic-function teoremindeki $X$ yüzeyine, $x$ ve $y$ fonksiyonlarıyla birlikte, $F(x, y) = 0$ ile tanımlanan, $x$'in fonksiyonu $y$'nin Riemann yüzeyi, yani bir **cebirsel fonksiyonun Riemann yüzeyi** (Riemann surface of an algebraic function) denir.
 :::
 
@@ -62,7 +62,7 @@ $y = x^{2/3}$'ün $|x| = 1$ çemberinin üzerindeki üç dalı: üç değerin, $
 
 ## Düzlem eğrileri
 
-::: proposition prop:brc-plane-curve-genus (Bir düzlem eğrisinin cinsi)
+::: proposition prop:brc-plane-curve-genus (Bir düzlem eğrisinin cinsi) {lean="none: the proof needs the Riemann-Hurwitz formula and the genus of a compact surface, which Mathlib does not have"}
 Derecesi $d \ge 1$ olan pürüzsüz bir $C \subset \mathbb{P}^2$ düzlem eğrisi bağlantılıdır ve cinsi $(d - 1)(d - 2)/2$'dir.
 :::
 

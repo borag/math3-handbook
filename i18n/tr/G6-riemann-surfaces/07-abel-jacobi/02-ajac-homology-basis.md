@@ -1,7 +1,7 @@
 ---
 title: "Kanonik bir homoloji tabanı"
 source: content/G6-riemann-surfaces/07-abel-jacobi/02-ajac-homology-basis.md
-source_hash: "7f2f0005"
+source_hash: "d21fdbd9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\eta_c$, $\xi_c$'nin $H^1(X; \mathbb{R})$'deki sınıfında kapalı gerçek bir
 $$ \int_c \theta = \int_X \eta_c \wedge \theta , \qquad \text{dolayısıyla} \qquad a \cdot b = \int_X \eta_a \wedge \eta_b = \int_a \eta_b . $$ {#eq:ajac-dual-form}
 Birinci formül $\eta_c$'yi, @prop:drc-poincare-duality gereğince, tam bir form farkıyla belirler. Doğrusallık gereği formül karmaşık kapalı $\theta$'lar için de geçerlidir.
 
-::: proposition prop:ajac-intersection (Kesişim sayıları)
+::: proposition prop:ajac-intersection (Kesişim sayıları) {lean="none: Mathlib has singular homology but no intersection pairing on the first homology of a surface"}
 $X$, cinsi $g \geq 1$ olan kompakt bir Riemann yüzeyi olsun.
 
 1. $a \cdot b$ sayısı $a, b \in H_1(X, \mathbb{Z})$'ye göre bilineerdir ve $b \cdot a = - a \cdot b$'dir.
@@ -38,7 +38,7 @@ olur. $\varphi_*[X] = - [M_g]$ ise aynısı, her $i$ için $a_i$ ile $b_i$'nin y
 3. $\alpha_i, \beta_i \in H^1(X; \mathbb{Z})$, $a_i, b_i$ sınıflarına dual olsun. Önce $\varphi_*[X] = [M_g]$ olduğunu varsayın. @prop:cup-surfaces gereğince $\langle \alpha_i \smile \beta_j, [X] \rangle = \delta_{ij} = - \langle \beta_j \smile \alpha_i, [X] \rangle$'dir ve iki $\alpha$'nın ya da iki $\beta$'nın çarpımları $0$'dır. Demek ki $\langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$ ve $\langle - \beta_i \smile \beta_j, [X] \rangle = 0$'dır. Bu, $\alpha_j$ ve $\beta_j$'nin $- \beta_i \frown [X]$ üzerindeki değerlerinin $\delta_{ij}$ ve $0$ olduğunu söyler, dolayısıyla bu sınıf $a_i$'dir ve $\xi_{a_i} = - \beta_i$'dir. Aynı biçimde $\xi_{b_i} = \alpha_i$'dir. Şimdi $a_i \cdot b_j = \langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$'dir ve öteki çarpımlar $0$'dır. $\varphi_*[X] = - [M_g]$ ise bütün sayılar işaret değiştirir, dolayısıyla $b_i \cdot a_j = \delta_{ij}$'dir ve yer değiştirme tabloyu verir.
 :::
 
-::: definition def:ajac-canonical-basis (Kanonik homoloji tabanı)
+::: definition def:ajac-canonical-basis (Kanonik homoloji tabanı) {lean="none: the definition uses the intersection pairing and the genus of a surface, which Mathlib does not have"}
 Cinsi $g$ olan kompakt bir $X$ Riemann yüzeyinin bir **kanonik homoloji tabanı** (canonical homology basis), $H_1(X, \mathbb{Z})$'nin, kesişim sayıları @eq:ajac-canonical-table ile verilen bir $a_1, b_1, \dots, a_g, b_g$ tabanıdır.
 :::
 
@@ -56,7 +56,7 @@ Uzayda, cinsi $2$ olan bir yüzey üzerinde bir kanonik taban için eğriler. $a
 
 Kesişim sayıları kesişmeleri sayar. Yalnızca en basit duruma ihtiyacımız var. $\psi \colon \{ 1/R < |w| < R \} \to N$, bir dairesel halkadan bir $N \subset X$ açık kümesi üzerine yön koruyan bir difeomorfizma olsun ve $c$, $0 \leq \varphi \leq 2 \pi$ ile $\psi(e^{i \varphi})$ kapalı yolu olsun. $N$'nin $|w| < 1$ kısmı $c$'nin solunda, $|w| > 1$ kısmı ise sağındadır.
 
-::: lemma lem:ajac-crossing (Tek bir kesişme)
+::: lemma lem:ajac-crossing (Tek bir kesişme) {lean="none: Mathlib has singular homology but no intersection pairing on the first homology of a surface"}
 $c'$, $X$ üzerinde kapalı bir yol olsun. $c'$, $c$ ile karşılaşmıyorsa $c' \cdot c = 0$'dır. $c'$, $c$ ile yalnız bir kez karşılaşıyor ve orada $c$'nin sol tarafından sağ tarafına geçiyorsa $c' \cdot c = 1$'dir.
 :::
 
@@ -76,7 +76,7 @@ $m_k = \frac{1}{2}(e_k + e_{k+1})$, $r_k = \frac{1}{2}(e_{k+1} - e_k)$ ve $h(x) 
 $$ c_k \colon \quad x = m_k + r_k \cos \varphi , \qquad y = i \, r_k \sin \varphi \; s_k(x) , \qquad 0 \leq \varphi \leq 2 \pi . $$ {#eq:ajac-circle}
 $(x - e_k)(x - e_{k+1}) = r_k^2 (\cos^2 \varphi - 1)$ olduğundan bu yol $X$ üzerindedir. $e_{k+1}$'den $e_k$'ye doğru parçasının üzerinden bir yaprakta gider ve ötekinde geri döner.
 
-::: proposition prop:ajac-hyperelliptic-basis ($y^2 = h(x)$ üzerinde bir kanonik taban)
+::: proposition prop:ajac-hyperelliptic-basis ($y^2 = h(x)$ üzerinde bir kanonik taban) {lean="none: the statement uses a canonical homology basis and the charts of y² = h(x), which Mathlib does not have"}
 $s_1, \dots, s_{2g}$ köklerinin işaretleri, $1 \leq k < 2g$ için $c_k \cdot c_{k+1} = 1$ olacak biçimde seçilebilir. O zaman $1 \leq j \leq g$ olan $a_j = c_1 + c_3 + \dots + c_{2j - 1}$ ve $b_j = c_{2j}$ sınıfları $X$'in bir kanonik homoloji tabanını oluşturur.
 :::
 

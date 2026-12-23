@@ -1,7 +1,7 @@
 ---
 title: "Dallanmış örtüler ve monodromi"
 source: content/G6-riemann-surfaces/02-branched-coverings/03-brc-coverings.md
-source_hash: "33d8b226"
+source_hash: "b0ba5b86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $X$ ve $Y$ kompakt Riemann yüzeyleri olsun. Sabit olmayan bir $f \colon X \to Y
 
 $B$ sonlu olduğundan ve $X$ ile $Y$ bağlantılı yüzeyler olduğundan, $Y \setminus B$ ve $X \setminus f^{-1}(B)$ kümeleri bağlantılı ve açıktır.
 
-::: proposition prop:brc-covering-off-branch (Dal noktalarının dışında bir örtü)
+::: proposition prop:brc-covering-off-branch (Dal noktalarının dışında bir örtü) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
 $f \colon X \to Y$, derecesi $n$ ve dal kümesi $B$ olan dallanmış bir örtü olsun. O zaman $f$'nin kısıtlaması, @def:covr-covering anlamında, $n$ yapraklı bir $X \setminus f^{-1}(B) \to Y \setminus B$ örtü dönüşümüdür.
 :::
 
@@ -42,7 +42,7 @@ Bunun görüntüsüne $f$'nin **monodromi grubu** (monodromy group) denir.
 
 Şimdi $Y = \mathbb{P}^1$ ve $B = \{ b_1, \dots, b_m \}$ olsun. $b_i$'lerin çevresinde ayrık kapalı $D_i$ diskleri ve $y_0$'dan $\partial D_i$ çemberinin bir noktasına giden $c_i$ yayları seçin. Yaylar yalnızca $y_0$'da kesişir, $y_0$'dan saatin tersi yönünde $c_1, \dots, c_m$ sırasıyla çıkar ve disklerle yalnızca uçlarında kesişir. $\gamma_i$, $c_i$ boyunca giden, $\partial D_i$'nin çevresinde saatin tersi yönünde bir kez dönen ve $c_i$ boyunca geri gelen ilmek olsun. Bunlar $B$ için standart ilmeklerdir (@fig:brc-monodromy). $b_i$'deki yerel monodromi $\sigma_i = \rho[\gamma_i]$'dir.
 
-::: proposition prop:brc-monodromy-product (Yerel monodromi)
+::: proposition prop:brc-monodromy-product (Yerel monodromi) {lean="none: Mathlib does not make the Riemann sphere a complex manifold and has no generators of the fundamental group of a punctured sphere"}
 $f \colon X \to \mathbb{P}^1$, derecesi $n$ olan ve dal kümesi $B = \{ b_1, \dots, b_m \}$ içinde olan dallanmış bir örtü, $\sigma_1, \dots, \sigma_m$ de yerel monodromileri olsun.
 
 1. $\sigma_i$ permütasyonunun, $b_i$'nin üzerindeki her $p$ noktası için uzunluğu $e_p$ olan yalnız bir devri vardır.
@@ -74,7 +74,7 @@ $C_d$ Fermat eğrisi için $x = 0$'ın üzerindeki lif, $\omega = e^{2 \pi i / d
 
 Go paketi `monodromy`, bu permütasyonları, $F(x, y) = 0$'ın $y$ köklerini $\gamma_i$ ilmekleri boyunca @alg:rsurf-continue algoritmasının devamıyla izleyerek hesaplar.
 
-::: algorithm alg:brc-monodromy (Devamla monodromi)
+::: algorithm alg:brc-monodromy (Devamla monodromi) {lean="none: the proof that the method is correct needs bounds on the distance between the roots along the path, which Mathlib does not have"}
 Girdi: $y$'ye göre derecesi $n$ olan bir $F(x, y)$ polinomu, bir $x_0$ taban noktası ve $x_0$'da, dal değerlerinden kaçınan çokgensel bir $\gamma$ ilmeği.
 
 1. $F(x_0, y) = 0$'ın $n$ kökünü, $y_1, \dots, y_n$'yi hesaplayın ve $Y_j = y_j$ alın.

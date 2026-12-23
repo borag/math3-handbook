@@ -1,14 +1,14 @@
 ---
 title: "Pürüzsüz kübikler"
 source: content/G6-riemann-surfaces/08-algebraic-curves/07-acrv-cubics.md
-source_hash: "3fb71cd1"
+source_hash: "e069a85c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Cins $1$'de kompakt bir yüzey bir simit, bir düzlem kübiği ve değişmeli bir gruptur.
 
-::: proposition prop:acrv-cubic (Cins 1 ve pürüzsüz kübikler)
+::: proposition prop:acrv-cubic (Cins 1 ve pürüzsüz kübikler) {lean="none: the proof uses the theorem that a surface of genus 1 is a torus and the cubic model from the Riemann-Roch theorem, which Mathlib does not have"}
 Kompakt bir Riemann yüzeyinin cinsi ancak ve ancak yüzey, derecesi $3$ olan pürüzsüz bir projektif düzlem eğrisine biholomorfsa $1$'dir. Bu durumda yüzey bir $\mathbb{C}/\Lambda$ simidine biholomorftur.
 :::
 
@@ -22,7 +22,7 @@ Demek ki pürüzsüz bir $C$ düzlem kübiğinin rasyonel fonksiyonlarla bir par
 
 $C$ pürüzsüz bir düzlem kübiği olsun. @prop:acrv-plane-genus gereğince bir doğrunun $C$ üzerindeki böleninin derecesi $3$'tür. Bir doğrunun böleni $P + Q + R$ ise doğrunun $C$ ile $P, Q, R$'de karşılaştığını söyleriz. Doğru bir teğetse noktalardan ikisi eşittir. *Büküm*, $3O$ bir doğrunun böleni olacak biçimde bir $O$ noktasıdır.
 
-::: proposition prop:acrv-group-law (Bir doğru üzerindeki üç nokta)
+::: proposition prop:acrv-group-law (Bir doğru üzerindeki üç nokta) {lean="none: the proof uses the theorem of Abel and the theorem that a surface of genus 1 is a torus, which Mathlib does not have"}
 $C$ pürüzsüz bir düzlem kübiği, $O \in C$ olsun ve $A \colon C \to \mathbb{C}/\Lambda$, @thm:ajac-genus-one teoremindeki, başlangıç noktası $O$ olan biholomorf dönüşüm olsun. Bütün $P, Q, R \in C$ için
 $$ P + Q + R \text{ bir doğrunun bölenidir} \iff A(P) + A(Q) + A(R) = s . $$ {#eq:acrv-group-law}
 olacak biçimde bir $s \in \mathbb{C}/\Lambda$ vardır. $s = 0$ ancak ve ancak $O$ bir bükümse doğrudur. $C$ kübiğinin tam olarak $9$ bükümü vardır.

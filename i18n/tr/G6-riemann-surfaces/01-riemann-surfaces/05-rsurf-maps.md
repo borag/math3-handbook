@@ -1,7 +1,7 @@
 ---
 title: "Holomorf dönüşümler"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/05-rsurf-maps.md
-source_hash: "dce78fd7"
+source_hash: "4c6fe07c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $F(X)$ görüntüsü @thm:rsurf-open-mapping gereğince açıktır. Kompakttır,
 
 $\mathbb{C}$ kompakt olmadığından bu önerme @thm:rsurf-compact-constant teoremini yeniden verir. $\mathbb{P}^1$'den ya da bir simitten giden sabit olmayan bir holomorf dönüşümün yalnızca kompakt bir yüzeye gidebileceğini de gösterir.
 
-::: proposition prop:rsurf-meromorphic-maps (Meromorf fonksiyonlar küreye giden dönüşümlerdir)
+::: proposition prop:rsurf-meromorphic-maps (Meromorf fonksiyonlar küreye giden dönüşümlerdir) {lean="none: the statement is about maps to the Riemann sphere, which Mathlib does not make a complex manifold"}
 $X$ bir Riemann yüzeyi olsun. $f$'nin kutuplarında $F(p) = \infty$ almak, $X$ üzerindeki $f$ meromorf fonksiyonlarından, $\infty$ sabiti olmayan $F \colon X \to \mathbb{P}^1$ holomorf dönüşümlerine birebir örten bir eşleme verir.
 :::
 
@@ -68,7 +68,7 @@ Demek ki @prop:rsurf-onto gereğince, kompakt bir $X$ yüzeyi üzerindeki meromo
 
 ## Otomorfizmalar
 
-::: theorem thm:rsurf-automorphisms (En basit yüzeylerin otomorfizmaları)
+::: theorem thm:rsurf-automorphisms (En basit yüzeylerin otomorfizmaları) {lean="none: part 1 needs the Riemann sphere as a complex manifold, which Mathlib does not have, and Mathlib does not describe all the automorphisms of the plane and of the disc"}
 1. $\mathbb{P}^1$'in otomorfizmaları, $ad - bc \neq 0$ olmak üzere $z \mapsto (az + b)/(cz + d)$ [[mobius-transformation|Möbius dönüşümleridir]].
 2. $\mathbb{C}$'nin otomorfizmaları, $a \neq 0$ olmak üzere $z \mapsto az + b$ dönüşümleridir.
 3. $\mathbb{D}$'nin otomorfizmaları, $a \in \mathbb{D}$ ve $\theta \in \mathbb{R}$ olmak üzere $e^{i \theta} (z - a)/(1 - \bar{a} z)$ dönüşümleridir; $H$'ninkiler ise $a, b, c, d$ gerçek ve $ad - bc = 1$ olmak üzere $(az + b)/(cz + d)$ dönüşümleridir.

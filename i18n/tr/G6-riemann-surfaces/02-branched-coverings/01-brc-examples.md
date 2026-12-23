@@ -1,7 +1,7 @@
 ---
 title: "Dört dönüşüm"
 source: content/G6-riemann-surfaces/02-branched-coverings/01-brc-examples.md
-source_hash: "89c01d19"
+source_hash: "c6392866"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\zeta = e^{2 \pi i / 5}$ olsun. $x_0^5 \ne 1$ olan bir $x_0 \in \mathbb{C}$ de�
 
 $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ bir kafes (@def:ell-lattice) ve $\wp$ onun Weierstrass fonksiyonu (@def:ell-wp) olsun. Eliptiktir, bu yüzden $\mathbb{C}/\Lambda$ simidi (@def:ell-torus) üzerinde bir fonksiyon verir. Kutupları yalnızca $\Lambda$'nın noktalarıdır ve orada esas kısmı $1/z^2$'dir. Demek ki $\wp(0) = \infty$ olan bir $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$ holomorf dönüşümüdür.
 
-::: proposition prop:brc-wp-degree (Simit üzerinde $\wp$ fonksiyonu)
+::: proposition prop:brc-wp-degree (Simit üzerinde $\wp$ fonksiyonu) {lean="none: Mathlib has no theorem that an elliptic function has as many zeros as poles"}
 $\wp$, her $c \in \mathbb{P}^1$ değerini $\mathbb{C}/\Lambda$'nın, katlılıklarıyla sayıldığında, iki noktasında alır. $\wp(z)$'nin ters görüntüleri $z$ ve $-z$'dir. Bunlar ancak ve ancak $2z \in \Lambda$ olan dört noktada çakışır; bu noktalar
 $$ 0 , \quad \tfrac{1}{2} \omega_1 , \quad \tfrac{1}{2} \omega_2 , \quad \tfrac{1}{2} (\omega_1 + \omega_2) , $$ {#eq:brc-half-periods}
 noktalarıdır ve buradaki değerler, her biri $2$ katlılığıyla alınan, @prop:ell-distinct-roots içindeki $\infty$, $e_1$, $e_3$ ve $e_2$'dir.

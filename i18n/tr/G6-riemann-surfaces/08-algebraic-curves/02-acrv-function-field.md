@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyon cismi"
 source: content/G6-riemann-surfaces/08-algebraic-curves/02-acrv-function-field.md
-source_hash: "b3344073"
+source_hash: "7fa22fab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $f$ fonksiyonu, bir $n$ derecesi olan bir $X \to \mathbb{P}^1$ holomorf dönüş
 Derecesi $3$ olan bir $f$ fonksiyonu. $t$'nin üzerindeki üç nokta $p_1, p_2, p_3$ yukarıdaki yüzey üzerinde işaretlidir ve $h$'nin bunların her birinde bir değeri vardır. Üç değerin toplamı ve öteki simetrik fonksiyonları yalnızca $t$'ye bağlıdır. $t_0$ dal noktasında iki yaprak birleşir.
 :::
 
-::: lemma lem:acrv-symmetric (Bir lifin simetrik fonksiyonları)
+::: lemma lem:acrv-symmetric (Bir lifin simetrik fonksiyonları) {lean="none: the proof uses the fibres of a holomorphic map of degree n, and Mathlib has no degree of such a map"}
 $X$ kompakt bir Riemann yüzeyi, $f \in \mathcal{M}(X)$, derecesi $n \geq 1$ olan bir fonksiyon ve $h \in \mathcal{M}(X)$ olsun. Sonlu bir küme dışındaki $t \in \mathbb{C}$ için $c_j(t)$, $f^{-1}(t)$'nin noktalarındaki $h(p_1), \dots, h(p_n)$ değerlerinin $j$. temel simetrik fonksiyonu olsun.
 
 1. Her $c_j$, $t$'nin bir rasyonel fonksiyonudur ve $\mathcal{M}(X)$'te
@@ -42,7 +42,7 @@ $B \subset \mathbb{P}^1$, $\infty$'dan, $f$'nin dal noktalarından ve $h$'nin ku
 
 Demek ki her $h$, $\mathbb{C}(f)$ üzerinde, derecesi $n$ olan bir polinom denklemini sağlar. Bu henüz $\mathcal{M}(X)$'in $\mathbb{C}(f)$ üzerindeki boyutunu sınırlamaz, çünkü tek bir $h$'nin kuvvetleri cismi germeyebilir. Bunun için bir lif üzerinde $n$ farklı değer alan bir fonksiyona ihtiyacımız var.
 
-::: lemma lem:acrv-values (Verilen noktalarda farklı değerler)
+::: lemma lem:acrv-values (Verilen noktalarda farklı değerler) {lean="none: the proof needs meromorphic functions that separate points, which come from the Hodge decomposition that Mathlib does not have"}
 $p_1, \dots, p_m$, kompakt bir $X$ Riemann yüzeyinin farklı noktaları olsun. Bütün $p_i$'lerde holomorf olan ve oralarda $m$ farklı değer alan bir $w \in \mathcal{M}(X)$ vardır.
 :::
 
@@ -54,7 +54,7 @@ Son adımı yeniden kullanacağız: $\mathbb{C}$ üzerinde sonlu boyutlu bir vek
 
 ## Genişlemenin derecesi
 
-::: theorem thm:acrv-finite-extension (Fonksiyon cismi sonlu bir genişlemedir)
+::: theorem thm:acrv-finite-extension (Fonksiyon cismi sonlu bir genişlemedir) {lean="none: the proof uses the degree of a holomorphic map and functions that separate points, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi olsun ve $f \in \mathcal{M}(X)$'in derecesi $n \geq 1$ olsun. O zaman $[\mathcal{M}(X) : \mathbb{C}(f)] = n$'dir. $w \in \mathcal{M}(X)$, $t_1 \in \mathbb{C}$ olan bir $f^{-1}(t_1)$ lifinin noktalarında $n$ farklı sonlu değer alıyorsa $1, w, \dots, w^{n - 1}$ bir tabandır. Böyle bir $w$ vardır.
 :::
 
@@ -72,7 +72,7 @@ Matris, $V = (w(p_i)^k)$ ile, $V^T V$'dir. Demek ki determinantı bir Vandermond
 
 Burada derece, @def:fld-extension-degree içindeki boyuttur. Demek ki $f$'nin yapraklarının sayısı bir cisim derecesidir.
 
-::: theorem thm:acrv-primitive (İki fonksiyon ve bir denklem)
+::: theorem thm:acrv-primitive (İki fonksiyon ve bir denklem) {lean="none: the proof uses that the function field is a finite extension, which rests on the degree of a holomorphic map that Mathlib does not have"}
 $f$, $n$ ve $w$, @thm:acrv-finite-extension teoremindeki gibi olsun. O zaman $\mathcal{M}(X) = \mathbb{C}(f, w)$'dir. $P(f, w) = 0$ olan, sabit çarpan farkıyla biricik olan, indirgenemez bir $P \in \mathbb{C}[x, y]$ polinomu vardır. $y$'ye göre derecesi $n$'dir. $R(f, w) = 0$ olan her $R \in \mathbb{C}[x, y]$, $P$'nin bir katıdır ve $x \mapsto f$, $y \mapsto w$ şu izomorfizmayı verir:
 $$ \mathbb{C}(x)[y]/(P) \cong \mathcal{M}(X) . $$ {#eq:acrv-field-quotient}
 :::
@@ -93,7 +93,7 @@ $w$ fonksiyonu bir lifin noktalarını ayırmalıdır. $y^2 = x^5 - 1$ üzerinde
 
 $f$ ve $w$'nin kutupları tek bir noktadaysa denklem, Kısım 8.1'in ilk iki örneğindeki gibi, doğrusal cebirle bulunabilir.
 
-::: algorithm alg:acrv-relation (Tek kutuplu iki fonksiyonun bağıntıları)
+::: algorithm alg:acrv-relation (Tek kutuplu iki fonksiyonun bağıntıları) {lean="none: the proof that the method is correct is a long argument on the pole orders of truncated Laurent expansions, and it is not in Mathlib"}
 Girdi: bir $N \geq 0$ tam sayısı ve kompakt bir Riemann yüzeyi üzerinde, $p$'de mertebeleri $a, b \geq 1$ olan kutupları olan ve başka kutbu olmayan $f$ ve $w$ fonksiyonları. Bunlar, $p$ merkezli bir haritadaki Laurent serilerinin, $z^{-a}$ ve $z^{-b}$'den başlayan ilk $N + 1$ katsayısıyla verilir.
 
 Çıktı: $a i + b j \leq N$ olan $f^i w^j$ tek terimlileri ve bunlar arasındaki doğrusal bağıntıların bir tabanı.

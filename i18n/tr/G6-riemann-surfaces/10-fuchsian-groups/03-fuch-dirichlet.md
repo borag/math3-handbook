@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet bölgeleri"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "5f176cef"
+source_hash: "6afad90c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ şu elemanların her biri iç
 
 Böyle $p$ noktaları vardır. @thm:fuch-discrete gereğince her kompakt kümede yalnızca sonlu sayıda eliptik nokta bulunur. $p \neq q$ için $d(z, p) = d(z, q)$ olan noktalar, $p$ ile $q$'nun *orta dikmesini* oluşturur.
 
-::: lemma lem:fuch-bisector (Orta dikmeler)
+::: lemma lem:fuch-bisector (Orta dikmeler) {lean="none: a bisector is a geodesic, and Mathlib has no geodesics in the upper half-plane"}
 $H$'nin iki $p \neq q$ noktasının orta dikmesi bir jeodeziktir. $d(z, p) \leq d(z, q)$ olan $z$ noktalarının kümesi onun iki tarafından biridir ve dışbükeydir.
 :::
 
@@ -27,7 +27,7 @@ $H$'nin iki $p \neq q$ noktasının orta dikmesi bir jeodeziktir. $d(z, p) \leq 
 Bir otomorfizma, $p$ ve $q$'dan geçen jeodeziği birim çembere, aralarındaki orta noktayı da $i$'ye taşır. O zaman $q = - \bar{p}$'dir ve $\operatorname{Re} p > 0$ olduğunu varsayabiliriz. @eq:unfm-cosh gereğince $d(z, p) \leq d(z, q)$, $|z - p| \leq |z + \bar{p}|$, yani $\operatorname{Re} z \geq 0$ demektir. Sınır, $\operatorname{Re} z = 0$ jeodeziğidir. Bir yarım çember ya da düşey bir doğru üzerinde $\operatorname{Re} z$ monotondur. Demek ki iki ucu $\operatorname{Re} z \geq 0$'da olan bir jeodezik parçası orada kalır.
 :::
 
-::: theorem thm:fuch-dirichlet (Dirichlet bölgeleri)
+::: theorem thm:fuch-dirichlet (Dirichlet bölgeleri) {lean="none: the sides of a Dirichlet domain are bisectors, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 $\Gamma$ bir Fuchs grubu ve $D = D_p$ bir Dirichlet bölgesi olsun.
 1. $D$ kapalı ve dışbükeydir. $p$'nin çevresindeki her kapalı diskte, $p$ ile $gp$ noktalarının sonlu sayıda orta dikmesiyle sınırlanır.
 2. $D$, $\Gamma$'nın bir temel bölgesidir ve her kompakt küme $gD$ kümelerinden yalnızca sonlu sayıdasıyla kesişir.
@@ -52,13 +52,13 @@ $g \neq 1$ olsun. $D \cap gD$ kümesi $p$ ile $gp$'nin orta dikmesi üzerindedir
 
 $s = D \cap gD$ bir kenarsa $g^{-1} s = g^{-1} D \cap D$ de bir kenardır. $g_s = g^{-1}$ dönüşümü $s$'yi bir $s'$ kenarına taşır ve $g_{s'} = g = g_s^{-1}$'dir. $s' = s$ olabilir. O zaman $s$, $p, gp$'nin ve $p, g^{-1} p$'nin orta dikmeleri üzerindedir. Demek ki $gp = g^{-1} p$ ve $g^2 = 1$'dir. $z \in s$ için $z$ ile $gz$'nin orta noktası $s$'dedir ve $g$ onu sabit bırakır. Demek ki $g$, mertebesi $2$ olan bir eliptik elemandır ve $s$'nin orta noktasını sabit bırakır. Bu durumda orta noktayı, açısı $\pi$ olan bir köşe olarak ekleriz ve $g_s$ iki yarının yerini değiştirir. Bundan sonra hiçbir kenar kendisiyle eşleşmez.
 
-::: definition def:fuch-side-pairing (Kenar eşleştirmesi)
+::: definition def:fuch-side-pairing (Kenar eşleştirmesi) {lean="none: the definition uses the sides of a Dirichlet domain, which are geodesics, and Mathlib has no geodesics in the upper half-plane"}
 $P$ bir jeodezik çokgen olsun. $P$'nin bir **kenar eşleştirmesi** (side pairing), her $s$ kenarına bir $s' \neq s$ kenarı ve $H$'nin $g_s(s) = s'$ olan bir $g_s$ otomorfizmasını verir, öyle ki $s'' = s$, $g_{s'} = g_s^{-1}$'dir ve $P$ ile $g_s P$, $s'$'nün farklı taraflarındadır.
 :::
 
 Demek ki bir jeodezik çokgen olan bir Dirichlet bölgesinin, $\Gamma$'nın elemanlarıyla bir kenar eşleştirmesi vardır. Bu elemanlar yeterlidir.
 
-::: proposition prop:fuch-pairings-generate (Eşleştirmeler grubu üretir)
+::: proposition prop:fuch-pairings-generate (Eşleştirmeler grubu üretir) {lean="none: the statement uses the side pairings of a Dirichlet domain, which need geodesics that Mathlib does not have"}
 $D$, $\Gamma$'nın bir Dirichlet bölgesi olsun. $D$'nin $s$ kenarları için $g_s$ elemanları $\Gamma$'yı üretir.
 :::
 

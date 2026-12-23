@@ -1,7 +1,7 @@
 ---
 title: "(1, 0) ve (0, 1) tipinde formlar"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/02-sdf-forms.md
-source_hash: "4103d517"
+source_hash: "1b2299e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $w$ başka bir harita olsun. Kesişimde $w$, $z$'nin holomorf bir fonksiyonudur,
 $$ dw = w' \, dz , \qquad d\bar{w} = \overline{w'} \, d\bar{z} , \qquad dw \wedge d\bar{w} = |w'|^2 \, dz \wedge d\bar{z} . $$ {#eq:sdf-chart-change}
 Demek ki $dz$'nin bir katı $dw$'nin bir katıdır ve $d\bar{z}$'nin bir katı $d\bar{w}$'nin bir katıdır.
 
-::: definition def:sdf-type (Bir 1-formun tipi)
+::: definition def:sdf-type (Bir 1-formun tipi) {lean="none: Mathlib has no differential forms on a manifold, so it has no forms of type (1, 0) and (0, 1)"}
 $X$ üzerindeki bir $\omega$ $1$-formu, her haritada pürüzsüz bir $f$ fonksiyonuyla $f \, dz$ ise ona **(1, 0) tipinde form** (form of type (1, 0)) denir. Her haritada $f \, d\bar{z}$ ise ona **(0, 1) tipinde form** (form of type (0, 1)) denir. $\omega$'nın tipinin $(1, 0)$ ya da $(0, 1)$ olduğunu da söyleriz. @eq:sdf-chart-change gereğince bir atlasın haritalarını kontrol etmek yeter.
 :::
 
@@ -38,7 +38,7 @@ $\alpha = 1.2 \, dx + 0.8 \, dy$ gerçek kovektörü ve iki parçası, $v = e^{i
 $f$, $X$ üzerinde pürüzsüz bir fonksiyon olsun. $df$'nin iki parçasını bir haritada [[wirtinger-derivatives|Wirtinger türevleri]] (@def:hol-wirtinger) verir: $P = f_x$ ve $Q = f_y$ ile @eq:sdf-type-split şöyle okunur:
 $$ df = \frac{\partial f}{\partial z} \, dz + \frac{\partial f}{\partial \bar{z}} \, d\bar{z} . $$ {#eq:sdf-df-split}
 
-::: definition def:sdf-dolbeault ($\partial$ ve $\bar{\partial}$ operatörleri)
+::: definition def:sdf-dolbeault ($\partial$ ve $\bar{\partial}$ operatörleri) {lean="none: Mathlib has no differential forms on a manifold and no exterior derivative of such forms"}
 $X$ üzerindeki bir $f$ fonksiyonu için $\partial f$, $df$'nin $(1, 0)$ tipindeki parçası, $\bar{\partial} f$ ise $(0, 1)$ tipindeki parçasıdır. Bir $\omega$ $1$-formu için şunları koyun:
 $$ \partial \omega = d(\omega^{0,1}) , \qquad \bar{\partial} \omega = d(\omega^{1,0}) . $$ {#eq:sdf-dolbeault}
 $\bar{\partial}$ operatörüne $X$'in **Dolbeault operatörü** (Dolbeault operator) denir.
@@ -48,7 +48,7 @@ Demek ki fonksiyonlar ve $1$-formlar üzerinde $d = \partial + \bar{\partial}$'d
 $$ \partial \bar{\partial} f = \frac{\partial^2 f}{\partial z \, \partial \bar{z}} \, dz \wedge d\bar{z} = - \frac{i}{2} \Big( \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} \Big) \, dx \wedge dy , $$ {#eq:sdf-laplace}
 çünkü $4 \, \partial^2 f/\partial z \, \partial \bar{z}$, $\Delta f = f_{xx} + f_{yy}$ Laplasyenidir. $\Delta f$ fonksiyonu haritaya bağlıdır, ama $\partial \bar{\partial} f$ formu bağlı değildir. Demek ki bir Riemann yüzeyi üzerinde harmonik fonksiyonlardan söz edilebilir.
 
-::: proposition prop:sdf-holomorphic-dbar (Holomorf fonksiyonlar)
+::: proposition prop:sdf-holomorphic-dbar (Holomorf fonksiyonlar) {lean="none: the statement uses the Dolbeault operators on forms on a surface, which Mathlib does not have"}
 $f$, bir $X$ Riemann yüzeyi üzerinde pürüzsüz bir fonksiyon olsun. O zaman $f$ ancak ve ancak $\bar{\partial} f = 0$ ise holomorftur ve bu durumda $df = \partial f$'dir.
 :::
 

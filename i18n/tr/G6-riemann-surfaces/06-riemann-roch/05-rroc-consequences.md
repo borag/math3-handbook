@@ -1,7 +1,7 @@
 ---
 title: "Sonuçlar"
 source: content/G6-riemann-surfaces/06-riemann-roch/05-rroc-consequences.md
-source_hash: "a681a282"
+source_hash: "d30ccef3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Riemann-Roch teoreminde iki bilinmeyen terim vardır. Birçok durumda bunlardan 
 
 ## Kanonik bölenler ve büyük derece
 
-::: proposition prop:rroc-canonical (Kanonik bölen)
+::: proposition prop:rroc-canonical (Kanonik bölen) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 $K$, $X$ üzerinde bir kanonik bölen olsun. O zaman $l(K) = g$ ve $\deg K = 2g - 2$'dir. $g \geq 1$ ise $|K|$ taban noktasızdır. Demek ki her $p \in X$ için, $p$'de $0$ olmayan bir holomorf diferansiyel vardır.
 :::
 
@@ -18,7 +18,7 @@ $K$, $X$ üzerinde bir kanonik bölen olsun. O zaman $l(K) = g$ ve $\deg K = 2g 
 Birinci iddia, @thm:rroc-riemann-roch teoreminden sonraki iki kontrolü bir araya getirir. $g \geq 1$ ve $p \in X$ olsun. $L(p)$'deki sabit olmayan bir fonksiyonun, mertebesi $1$ olan yalnız bir kutbu olurdu ve o zaman @cor:brc-simple-pole gereğince $X$, $\mathbb{P}^1$ olurdu. Demek ki $l(p) = 1$'dir. $D = p$ için teorem $1 - l(K - p) = 2 - g$ verir, dolayısıyla $l(K - p) = g - 1 = l(K) - 1$'dir. Bu, @eq:divl-base-point-free koşuludur. @eq:rroc-omega-dimension gereğince bu, $\Omega(p) \neq \Omega(0)$ demektir.
 :::
 
-::: proposition prop:rroc-large-degree (Büyük derece)
+::: proposition prop:rroc-large-degree (Büyük derece) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 $D$, $X$ üzerinde bir bölen olsun.
 
 1. $\deg D > 2g - 2$ ise $l(D) = \deg D + 1 - g$'dir.
@@ -36,7 +36,7 @@ Demek ki Kısım 6.2'nin $l(np) - (n + 1 - g)$ dizisi, her $p$ noktası için, $
 
 ## Cins 0
 
-::: theorem thm:rroc-genus-zero (Cinsi 0 olan yüzeyler)
+::: theorem thm:rroc-genus-zero (Cinsi 0 olan yüzeyler) {lean="none: the proof uses the Riemann-Roch theorem and the Riemann sphere as a complex manifold, which Mathlib does not have"}
 Kompakt bir $X$ Riemann yüzeyi için şu ifadeler denktir.
 
 1. $X$'in cinsi $0$'dır.
@@ -55,7 +55,7 @@ Demek ki kürenin, biholomorf dönüşümler farkıyla, yalnız bir karmaşık y
 
 Cinsi $1$ olan bir yüzey üzerinde, @prop:rroc-large-degree önermesinin 1. maddesi, bir simit üzerindeki gibi, $\deg D \geq 1$ için $l(D) = \deg D$ olduğunu söyler. Bu, kafes ve $\wp$ fonksiyonu olmadan bir kübik denklem bulmaya yeter.
 
-::: proposition prop:rroc-genus-one-cubic (Cins 1 ve düzlem kübikleri)
+::: proposition prop:rroc-genus-one-cubic (Cins 1 ve düzlem kübikleri) {lean="none: the proof uses the Riemann-Roch theorem and the map of a linear system to projective space, which Mathlib does not have"}
 $X$, cinsi $1$ olan kompakt bir Riemann yüzeyi ve $p \in X$ olsun. $p$'deki kutuplarının mertebeleri $2$ ve $3$ olan $x \in L(2p)$ ve $y \in L(3p)$ ile
 $$ y^2 = x^3 + A x + B , $$ {#eq:rroc-cubic}
 olan $A, B \in \mathbb{C}$ sayıları vardır; burada sağdaki polinomun kökleri birbirinden farklıdır. $x, y, 1$ fonksiyonları $L(3p)$'nin bir tabanını oluşturur ve $\varphi = (x : y : 1)$, $X$'in $\mathbb{P}^2$'ye bir gömmesidir. Görüntüsü, denklemi $Y^2 Z = X^3 + A X Z^2 + B Z^3$ olan $C$ pürüzsüz projektif düzlem eğrisidir ve $\varphi \colon X \to C$ biholomorftur.
@@ -85,7 +85,7 @@ Kare simit için, $p = 0$ ile, @prop:rroc-genus-one-cubic önermesindeki $\varph
 
 ## Düzlem eğrileri
 
-::: proposition prop:rroc-cubic-genus (Düzlem kübikleri küre değildir)
+::: proposition prop:rroc-cubic-genus (Düzlem kübikleri küre değildir) {lean="none: the proof uses the description of the surfaces of genus 0, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 Her pürüzsüz projektif düzlem kübiğinin cinsi $1$'dir. $C$, derecesi $d \geq 3$ olan pürüzsüz bir projektif düzlem eğrisi olsun. O zaman $C$, $\mathbb{P}^1$'e biholomorf değildir ve her $\mathbb{P}^1 \to C$ holomorf dönüşümü sabittir.
 :::
 
@@ -93,7 +93,7 @@ Her pürüzsüz projektif düzlem kübiğinin cinsi $1$'dir. $C$, derecesi $d \g
 @prop:brc-plane-curve-genus gereğince $C$'nin cinsi $g = (d - 1)(d - 2)/2$'dir. $d = 3$ için bu $1$'dir, $d \geq 3$ için ise en az $1$'dir. $f \colon \mathbb{P}^1 \to C$'nin holomorf olduğunu, sabit olmadığını ve derecesinin $n \geq 1$ olduğunu varsayın. @eq:brc-riemann-hurwitz ile verilen Riemann-Hurwitz formülü, $b \geq 0$ ile, $-2 = n(2g - 2) + b$ olduğunu söyler. Sağ taraf en az $0$'dır, bu bir çelişkidir. Biholomorf bir dönüşüm böyle bir $f$ olurdu.
 :::
 
-::: proposition prop:rroc-plane-differentials (Bir düzlem eğrisi üzerindeki bütün diferansiyeller)
+::: proposition prop:rroc-plane-differentials (Bir düzlem eğrisi üzerindeki bütün diferansiyeller) {lean="none: the proof uses the differentials on a smooth plane curve and the Riemann-Roch theorem, which Mathlib does not have"}
 $C$, derecesi $d \geq 3$ ve afin denklemi $f(x, y) = 0$ olan pürüzsüz bir projektif düzlem eğrisi olsun. $C$ üzerindeki her holomorf diferansiyel, derecesi en çok $d - 3$ olan yalnız bir $P(x, y)$ polinomu için $P \, dx/f_y$'dir.
 :::
 
@@ -105,7 +105,7 @@ $C$, derecesi $d \geq 3$ ve afin denklemi $f(x, y) = 0$ olan pürüzsüz bir pro
 
 $0 \leq \deg D \leq 2g - 2$ aralığında $l(D)$ ve $l(K - D)$ terimlerinin ikisi de pozitif olabilir. Teorem yalnızca farklarını verir. Her biri için bir sınır, fonksiyonların çarpımlarından gelir.
 
-::: lemma lem:rroc-products (Çarpımlar)
+::: lemma lem:rroc-products (Çarpımlar) {lean="none: the proof needs that l(D) is finite, which rests on the degree of a holomorphic map that Mathlib does not have"}
 $A$ ve $B$, $X$ üzerinde $l(A) > 0$ ve $l(B) > 0$ olan bölenler olsun. O zaman $l(A) + l(B) \leq l(A + B) + 1$'dir.
 :::
 
@@ -115,7 +115,7 @@ $$ a_1 + b_1 < a_1 + b_2 < \dots < a_1 + b_t < a_2 + b_t < \dots < a_s + b_t , $
 bulunur ve bunlar $s + t - 1$ farklı sayıdır. Mertebeleri farklı olan fonksiyonlar bağımsızdır, dolayısıyla $l(A + B) \geq s + t - 1$'dir.
 :::
 
-::: proposition prop:rroc-clifford (Clifford teoremi)
+::: proposition prop:rroc-clifford (Clifford teoremi) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 $D$, $X$ üzerinde $l(D) > 0$ ve $l(K - D) > 0$ olan bir bölen olsun. O zaman
 $$ 2 (l(D) - 1) \leq \deg D . $$ {#eq:rroc-clifford}
 :::

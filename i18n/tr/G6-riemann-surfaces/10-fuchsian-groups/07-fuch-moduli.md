@@ -1,7 +1,7 @@
 ---
 title: "Modül uzayları"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/07-fuch-moduli.md
-source_hash: "415bbebf"
+source_hash: "9d2fab76"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cinsi $g \geq 1$ olan kompakt bir yüzey $g$ ile belirlenmez. Bu kısım, cinsi 
 
 ## Simitler
 
-::: proposition prop:fuch-moduli-tori (Simitlerin uzayı)
+::: proposition prop:fuch-moduli-tori (Simitlerin uzayı) {lean="none: the proof lifts a biholomorphic map between tori to an affine map of the plane, and Mathlib has no such lifting"}
 $\tau \mapsto \mathbb{C}/\Lambda_\tau$ dönüşümü, $H/\operatorname{PSL}(2, \mathbb{Z})$'den, biholomorf dönüşümler farkıyla simitlerin kümesi üzerine birebir örten bir dönüşüm verir. Demek ki $j$, bu kümeden $\mathbb{C}$ üzerine birebir örten bir dönüşüm verir.
 :::
 
@@ -24,7 +24,7 @@ Demek ki simitler tek bir karmaşık parametreye bağlıdır. Kare simit ve alt�
 
 $\mathcal{M}_g$, biholomorf dönüşümler farkıyla, cinsi $g$ olan kompakt Riemann yüzeylerinin kümesi, yani cinsi $g$ olan **Riemann yüzeylerinin modül uzayı** (moduli space of Riemann surfaces) olsun. Riemann, cinsi $g \geq 2$ olan bir yüzeyin $3g - 3$ karmaşık parametreye bağlı olduğunu buldu. Bu sayı Riemann-Roch'tan da gelir. Bir *holomorf kuadratik diferansiyel* yerel olarak, $f$ holomorf olmak üzere, $f(z) \, dz^2$'dir. Bunlar, $K = (\omega)$ olan bir $\omega \neq 0$ holomorf diferansiyeli için, $\omega^2$'ye bölündükten sonra $L(2K)$'deki fonksiyonlardır.
 
-::: proposition prop:fuch-moduli-count (Kuadratik diferansiyeller)
+::: proposition prop:fuch-moduli-count (Kuadratik diferansiyeller) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyi üzerinde holomorf kuadratik diferansiyeller, boyutu $l(2K) = 3g - 3$ olan bir vektör uzayı oluşturur.
 :::
 

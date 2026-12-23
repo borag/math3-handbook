@@ -1,7 +1,7 @@
 ---
 title: "Poincaré çokgen teoremi"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/04-fuch-polygon.md
-source_hash: "b176efaa"
+source_hash: "5fe03f57"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ O zaman $h_k v_k = v_0$'dır. $h_k P$ ve $h_{k+1} P$ çokgenlerinin $h_k s_k$ ke
 
 ## Teorem
 
-::: theorem thm:fuch-poincare-polygon (Poincaré çokgen teoremi, kompakt durum)
+::: theorem thm:fuch-poincare-polygon (Poincaré çokgen teoremi, kompakt durum) {lean="none: the proof needs a covering argument for the tiling by the images of the polygon, which Mathlib does not have"}
 $P$, $s \mapsto g_s$ kenar eşleştirmesi olan kompakt bir jeodezik çokgen olsun. Her köşe devri için açı toplamı, bir $m \geq 1$ tam sayısıyla $\frac{2 \pi}{m}$ olsun. $\Gamma$, $g_s$'lerin ürettiği grup olsun.
 1. $\Gamma$ bir Fuchs grubudur, $P$ onun bir temel bölgesidir ve $H/\Gamma$, her $s$ için $s$'yi $g_s$ ile $s'$'ye yapıştırarak $P$'den elde edilen uzaydır.
 2. Bir $v$ köşesinin $\Gamma_v$ sabitleyeninin $m$ elemanı vardır; burada $\frac{2 \pi}{m}$, $v$'nin devrinin açı toplamıdır. $P$'nin köşe olmayan her noktasının sabitleyeni aşikârdır.
@@ -57,7 +57,7 @@ Aynı yolla, $4g$ kenarlı ve açıları $\frac{2 \pi}{4g}$ olan düzgün çokge
 
 ## Üçgen grupları
 
-::: proposition prop:fuch-triangle-groups (Üçgen grupları)
+::: proposition prop:fuch-triangle-groups (Üçgen grupları) {lean="none: the proof uses the polygon theorem of Poincaré and hyperbolic area, which Mathlib does not have"}
 $p, q, r \geq 2$, $\frac{1}{p} + \frac{1}{q} + \frac{1}{r} < 1$ olan tam sayılar olsun. $A$, $B$, $C$'deki açıları $\frac{\pi}{p}$, $\frac{\pi}{q}$, $\frac{\pi}{r}$ olan bir $ABC$ jeodezik üçgeni vardır. $x$ ve $y$, $A$ ve $B$ çevresinde $\frac{2 \pi}{p}$ ve $\frac{2 \pi}{q}$ kadar, ikisi de saat yönünün tersine olan dönmeler olsun. $x$ ve $y$ tarafından üretilen $\Delta(p, q, r)$ grubu bir Fuchs grubudur; bağıntıları $x^p = y^q = (xy)^r = 1$'dir ve öteki bütün bağıntılar bunlardan çıkar. Üçgen ile $AB$'ye göre ayna görüntüsü birlikte, alanı $2 \pi \big( 1 - \frac{1}{p} - \frac{1}{q} - \frac{1}{r} \big)$ olan bir temel bölge oluşturur.
 :::
 

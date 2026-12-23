@@ -1,7 +1,7 @@
 ---
 title: "Hodge ayrışımı"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/05-hodg-decomposition.md
-source_hash: "9f6b3833"
+source_hash: "58f28591"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Tam formlar
 
-::: lemma lem:hodg-exact (E'nin pürüzsüz elemanları tamdır)
+::: lemma lem:hodg-exact (E'nin pürüzsüz elemanları tamdır) {lean="none: the proof needs the square integrable forms and the periods of closed forms on a surface, which Mathlib does not have"}
 $X$, kompakt olan ya da olmayan bir Riemann yüzeyi ve $e \in E$, $X$ üzerinde pürüzsüz bir form olsun. O zaman $X$ üzerinde pürüzsüz bir $F$ fonksiyonu için $e = dF$'dir.
 :::
 
@@ -32,7 +32,7 @@ $W$, kapanışı $S_i \cap S_j$ içinde olan küçük bir disk olsun. Orada iki 
 
 ## Teorem
 
-::: theorem thm:hodg-decomposition (Hodge ayrışımı)
+::: theorem thm:hodg-decomposition (Hodge ayrışımı) {lean="none: the proof needs the lemma of Weyl and the square integrable forms on a surface, which Mathlib does not have"}
 $X$ bir Riemann yüzeyi ve $\mathcal{H}(X)$, $X$ üzerinde normu sonlu olan harmonik diferansiyellerin uzayı olsun.
 
 1. $L^2(X) = E \oplus E^\star \oplus \mathcal{H}(X)$'tir ve üç kapalı alt uzay birbirine ortogonaldir.
@@ -50,7 +50,7 @@ $h$, $df$ ve $\star dg$ formları biriciktir ve $\| \omega \|^2 = \| h \|^2 + \|
 
 Kompakt bir yüzey üzerinde her pürüzsüz formun normu sonludur ve $C^\infty_c(X)$ bütün pürüzsüz fonksiyonların uzayıdır. O zaman bütün pürüzsüz $1$-formların @eq:hodg-decomposition ayrışması, **kompakt yüzeyde Hodge ayrışımı**dır (Hodge decomposition on a compact surface).
 
-::: proposition prop:hodg-closed-split (Kapalı formlar)
+::: proposition prop:hodg-closed-split (Kapalı formlar) {lean="none: the proof uses the Hodge decomposition on a surface, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi ve $\omega$, $X$ üzerinde kapalı bir $1$-form olsun. $\omega - h$'nin tam olduğu tek bir $h$ harmonik diferansiyeli vardır. $f$ pürüzsüz olmak üzere bütün $\omega + df$ formları arasında normu en küçük olan $h$'dir.
 :::
 
@@ -66,7 +66,7 @@ Biriciklik için kompaktlık gerekir. $\mathbb{D}$ birim diski üzerinde $dz$ fo
 
 ## Boyut
 
-::: theorem thm:hodg-dimension (Harmonik diferansiyeller ve cins)
+::: theorem thm:hodg-dimension (Harmonik diferansiyeller ve cins) {lean="none: the proof needs the Hodge decomposition and the genus of a surface, which Mathlib does not have"}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi olsun.
 
 1. $H^1(X; \mathbb{C})$'deki her sınıf tek bir harmonik diferansiyel içerir ve $\dim_{\mathbb{C}} \mathcal{H}(X) = 2g$'dir.
@@ -84,7 +84,7 @@ G4, de Rham teoremini ispatsız ifade eder. Onu $H^1(X)$'in boyutu için ve peri
 
 Demek ki $X$'in topolojisi holomorf diferansiyellerin sayısını belirler. Cins $0$, $\Omega(\mathbb{P}^1) = 0$ verir ve bir simit için $\Omega = \mathbb{C} \, dz$'dir. @ex:hodg-l-shape örneğindeki $X_{a, b}$ yüzeyinin, $dz$'nin bir katı olmayan holomorf bir diferansiyeli vardır. Hipereliptik bir yüzey üzerinde $0 \le k \le g - 1$ olan $g$ tane $x^k \, dx/y$ diferansiyeli bir tabandır, çünkü bağımsızdırlar (@prop:sdf-hyperelliptic-differentials). $y^2 = x^5 - 1$ için bunlar $dx/y$ ve $x \, dx/y$'dir.
 
-::: corollary cor:hodg-dbar (Bir form ne zaman ∂̄f'dir)
+::: corollary cor:hodg-dbar (Bir form ne zaman ∂̄f'dir) {lean="none: the proof needs the Hodge decomposition and the Dolbeault operators on a surface, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi ve $\eta$, $X$ üzerinde $(0, 1)$ tipinde pürüzsüz bir form olsun. O zaman $X$ üzerinde pürüzsüz bir $f$ fonksiyonu için $\eta = \bar\partial f$ olması, ancak ve ancak bütün $\omega \in \Omega(X)$ için $\int_X \eta \wedge \omega = 0$ ise sağlanır.
 :::
 

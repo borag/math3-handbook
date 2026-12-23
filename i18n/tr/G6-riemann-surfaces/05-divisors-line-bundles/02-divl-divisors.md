@@ -1,7 +1,7 @@
 ---
 title: "Bölenler ve sınıfları"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/02-divl-divisors.md
-source_hash: "eb349bf4"
+source_hash: "a8ff0956"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Toplam sonludur, çünkü @prop:rsurf-identity gereğince $f$'nin sıfırların�
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = - \operatorname{div} f . $$ {#eq:divl-div-product}
 Demek ki esas bölenler $\operatorname{Div}(X)$'in bir alt grubunu oluşturur.
 
-::: theorem thm:divl-principal-degree (Esas bölenlerin derecesi 0'dır)
+::: theorem thm:divl-principal-degree (Esas bölenlerin derecesi 0'dır) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
 $f$ ve $g$, kompakt $X$ Riemann yüzeyi üzerinde sıfırdan farklı meromorf fonksiyonlar olsun.
 
 1. $\deg(\operatorname{div} f) = 0$'dır.
@@ -66,7 +66,7 @@ $X$ üzerinde sıfırdan farklı bir $\omega$ meromorf diferansiyelinin böleni 
 
 ## Küre üzerindeki sınıflar
 
-::: proposition prop:divl-sphere-classes (Küre üzerinde bölen sınıfları)
+::: proposition prop:divl-sphere-classes (Küre üzerinde bölen sınıfları) {lean="none: divisors on the Riemann sphere need the sphere as a complex manifold, which Mathlib does not have"}
 $\mathbb{P}^1$ üzerindeki iki bölen ancak ve ancak dereceleri aynı ise doğrusal denktir. Demek ki derece bir $\operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$ izomorfizmasıdır.
 :::
 
@@ -80,7 +80,7 @@ Demek ki $\mathbb{P}^1$ üzerinde derecesi $d$ olan her bölen $d \, \infty$'a d
 
 $X = \mathbb{C}/\Lambda$ üzerinde noktalar toplanabilir. Bir $D = \sum_a n_a \, [a]$ böleninin toplamı, $\mathbb{C}/\Lambda$'nın $S(D) = \sum_a n_a a$ noktasıdır.
 
-::: proposition prop:divl-torus-classes (Bir simit üzerinde bölen sınıfları)
+::: proposition prop:divl-torus-classes (Bir simit üzerinde bölen sınıfları) {lean="none: the proof needs the sum of the zeros minus the poles of an elliptic function, which Mathlib does not have"}
 $\mathbb{C}/\Lambda$ üzerindeki bir $D$ böleni ancak ve ancak $\deg D = 0$ ve $\mathbb{C}/\Lambda$ içinde $S(D) = 0$ ise esastır. Her $a$ noktasını $[a] - [0]$ böleninin sınıfına gönderen
 $$ \mathbb{C}/\Lambda \to \operatorname{Cl}^0(\mathbb{C}/\Lambda) , \qquad a \mapsto \text{sınıf: } [a] - [0] , $$ {#eq:divl-torus-classes}
 dönüşümü bir grup izomorfizmasıdır.

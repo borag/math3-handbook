@@ -1,7 +1,7 @@
 ---
 title: "L(D) uzayı"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "b9814928"
+source_hash: "209d49b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Karmaşık vektör uzayı olarak boyutu $l(D)$ ile gösterilir.
 
 $D = \sum_p n_p \, p$ olsun. Bir $f \neq 0$ fonksiyonu, her $p$ için $\operatorname{ord}_p f \geq - n_p$ ise $L(D)$ içindedir. $n_p > 0$ olduğu yerde mertebesi en çok $n_p$ olan bir kutba izin verilir. $n_p < 0$ olduğu yerde mertebesi en az $- n_p$ olan bir sıfır gerekir. Öteki bütün noktalarda $f$ holomorf olmalıdır. $f$, $g$ ve $f + g$ sıfırdan farklı olduğunda $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ olduğundan $L(D)$ bir vektör uzayıdır. $D \leq E$ ise $L(D) \subseteq L(E)$'dir. $D = 0$ için holomorf fonksiyonlardan oluşur, dolayısıyla $L(0) = \mathbb{C}$ ve $l(0) = 1$'dir.
 
-::: theorem thm:divl-dimension-bound (l(D) için ilk sınırlar)
+::: theorem thm:divl-dimension-bound (l(D) için ilk sınırlar) {lean="none: the proof needs that a principal divisor has degree 0, which rests on the degree of a holomorphic map that Mathlib does not have"}
 $D$ ve $E$, kompakt $X$ Riemann yüzeyi üzerinde bölenler olsun.
 
 1. $D \sim E$ ise $l(D) = l(E)$'dir.
@@ -38,7 +38,7 @@ Demek ki $l(D)$ yalnızca $D$'nin sınıfına bağlıdır. Madde 4'teki sınıra
 
 ## Küre
 
-::: proposition prop:divl-sphere-spaces (Küre üzerindeki uzaylar)
+::: proposition prop:divl-sphere-spaces (Küre üzerindeki uzaylar) {lean="none: the spaces L(D) on the Riemann sphere need the sphere as a complex manifold, which Mathlib does not have"}
 $n \geq 0$ için $\mathbb{P}^1$ üzerindeki $L(n \infty)$ uzayı, derecesi en çok $n$ olan polinomlardan oluşur. $\mathbb{P}^1$ üzerinde derecesi $d \geq 0$ olan her $D$ böleni için $l(D) = d + 1$'dir.
 :::
 
@@ -48,7 +48,7 @@ $L(n \infty)$'daki bir fonksiyon, $\mathbb{C}$'de kutbu olmayan rasyonel bir fon
 
 ## Simit
 
-::: proposition prop:divl-torus-spaces (Bir simit üzerindeki uzaylar)
+::: proposition prop:divl-torus-spaces (Bir simit üzerindeki uzaylar) {lean="none: the proof needs the count of the zeros and the poles of an elliptic function, which Mathlib does not have"}
 $X = \mathbb{C}/\Lambda$ olsun.
 
 1. $L(0) = L([0]) = \mathbb{C}$'dir. $n \geq 2$ için $1, \wp, \wp', \dots, \wp^{(n - 2)}$ fonksiyonları $L(n [0])$'ın bir tabanını oluşturur. Demek ki $n \geq 1$ için $l(n [0]) = n$'dir.
@@ -67,7 +67,7 @@ Simit üzerinde pozitif derece için $l(D) = \deg D$'dir; bu, küredekinden bir 
 $h$, $g \geq 1$ olmak üzere, derecesi $2g + 1$ olan ve kökleri birbirinden farklı olan bir polinom ve $X$, cinsi $g$ olan kompakt $y^2 = h(x)$ yüzeyi olsun. Bunun $x = \infty$'un üzerinde tek bir $\infty$ noktası vardır. @eq:sdf-hyperelliptic-charts haritalarında $v$ fonksiyonu orada bir haritadır, $u = 1/x$'in mertebesi $2$ ve $y = v/u^{g + 1}$'in mertebesi $1 - 2(g + 1)$'dir. Demek ki
 $$ \operatorname{ord}_\infty x = -2 , \qquad \operatorname{ord}_\infty y = -(2g + 1) . $$ {#eq:divl-hyperelliptic-orders}
 
-::: proposition prop:divl-hyperelliptic-basis (Kutupları yalnızca sonsuzda olan fonksiyonlar)
+::: proposition prop:divl-hyperelliptic-basis (Kutupları yalnızca sonsuzda olan fonksiyonlar) {lean="none: the proof needs the orders of x and y at the points of y² = h(x), read in charts that Mathlib does not have"}
 $X$, $\deg h = 2g + 1$ olan $y^2 = h(x)$ yüzeyi olsun. $X$ üzerinde $\infty$'un dışında kutbu olmayan meromorf fonksiyonlar, $a$ ve $b$ polinom olmak üzere $a(x) + b(x) \, y$ fonksiyonlarıdır. $n \geq 0$ için
 $$ x^i y^j , \qquad i \geq 0 , \quad j \in \{ 0, 1 \} , \quad 2i + (2g + 1) j \leq n , $$ {#eq:divl-hyperelliptic-basis}
 fonksiyonları $L(n \infty)$'un bir tabanını oluşturur.

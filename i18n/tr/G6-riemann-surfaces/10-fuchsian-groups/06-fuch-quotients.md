@@ -1,7 +1,7 @@
 ---
 title: "Bölüm uzayları ve modüler eğriler"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "05c98aed"
+source_hash: "7e98f131"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ sonlu indeksli bir alt grup olsun. @prop:fuch-trace-types önermesinin ispatındaki ikinci derece denklem gereğince $\operatorname{PSL}(2, \mathbb{Z})$'nin parabolik elemanları $\mathbb{P}^1(\mathbb{Q}) = \mathbb{Q} \cup \{ \infty \}$'un noktalarını sabit bırakır. Böyle her nokta, $\sigma \in \operatorname{PSL}(2, \mathbb{Z})$ olmak üzere $\sigma \infty$'dur, çünkü en sade biçimdeki $\frac{a}{c}$, birinci sütunu $(a, c)$ olan bir matris altında $\infty$'un görüntüsüdür. $\sigma T \sigma^{-1}$'in bir kuvveti $\Gamma$'dadır. Demek ki $\mathbb{P}^1(\mathbb{Q})$, $\Gamma$'nın sivri uçlarının kümesidir. $\sigma T^h \sigma^{-1} \in \Gamma$ olan en küçük $h \geq 1$, $\sigma \infty$ sivri ucunun *genişliğidir*. $X(\Gamma) = (H \cup \mathbb{P}^1(\mathbb{Q}))/\Gamma$ olsun. $U_A = \{ \operatorname{Im} z > A \}$ ile, $A \geq 1$ olan $\sigma(U_A) \cup \{ \sigma \infty \}$ kümeleri $\sigma \infty$'un $H \cup \mathbb{P}^1(\mathbb{Q})$'daki temel komşuluklarıdır ve $X(\Gamma)$ bölüm topolojisini taşır.
 
-::: theorem thm:fuch-quotient (Yarı düzlemin bölüm uzayları)
+::: theorem thm:fuch-quotient (Yarı düzlemin bölüm uzayları) {lean="none: Mathlib has no complex structure on a quotient of the upper half-plane at the elliptic points and at the cusps"}
 1. $\Gamma$ bir Fuchs grubu olsun. O zaman $H/\Gamma$ bir Riemann yüzeyidir ve $q \colon H \to H/\Gamma$ holomorftur. $|\Gamma_p| = m$ ise ve $w$, $w(p) = 0$ olan bir disk koordinatıysa $w^m$, $q(p)$'de bir haritadır ve $q$'nun $p$'deki dallanma indeksi $m$'dir.
 2. $\Gamma$'nın $\operatorname{PSL}(2, \mathbb{Z})$'deki indeksi sonlu olsun. O zaman $X(\Gamma)$, $H/\Gamma$'yı içeren kompakt bir Riemann yüzeyidir. Genişliği $h$ olan bir $\sigma \infty$ sivri ucunda $e^{2 \pi i \sigma^{-1}(z)/h}$ fonksiyonu bir haritadır.
 :::
@@ -29,11 +29,11 @@ Demek ki $M \infty = \infty$ olmadıkça $M U_1 \cap U_1 = \varnothing$'dir; $M 
 
 Demek ki eliptik elemanı olmayan Fuchs grupları, Kısım 10.2'nin söz verdiği gibi, bütün hiperbolik yüzeyleri verir.
 
-::: definition def:fuch-modular-curve (Modüler eğri)
+::: definition def:fuch-modular-curve (Modüler eğri) {lean="none: the definition uses the complex structure on a quotient of the upper half-plane at the elliptic points and at the cusps, which Mathlib does not have"}
 $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$, bir $N$ için $\Gamma(N)$'nin görüntüsünü içeren bir alt grup olsun. $X(\Gamma)$ kompakt Riemann yüzeyine $\Gamma$'nın **modüler eğri**si (modular curve) denir. $\Gamma(1)$, $\Gamma_0(N)$ ve $\Gamma(N)$ için $X(1)$, $X_0(N)$ ve $X(N)$ yazarız.
 :::
 
-::: proposition prop:fuch-j-invariant ($X(1)$ eğrisi)
+::: proposition prop:fuch-j-invariant ($X(1)$ eğrisi) {lean="none: the statement uses the modular curve and the Riemann sphere as complex manifolds, which Mathlib does not have"}
 @def:ell-j-invariant tanımının $j$ fonksiyonu, $j(i) = 1728$, $j(\rho) = 0$ ve $j(\infty) = \infty$ olan biholomorf bir $X(1) \to \mathbb{P}^1$ dönüşümü verir.
 :::
 
@@ -49,7 +49,7 @@ Bu, @thm:ell-uniformization teoreminin ispatsız ifade ettiği şeyi, yani $j$'n
 
 ## Cins
 
-::: theorem thm:fuch-genus-formula (Bir modüler eğrinin cinsi)
+::: theorem thm:fuch-genus-formula (Bir modüler eğrinin cinsi) {lean="none: the proof uses the Riemann-Hurwitz formula and the modular curve as a surface, which Mathlib does not have"}
 $\Gamma$'nın $\operatorname{PSL}(2, \mathbb{Z})$'deki indeksi sonlu $\mu$ olsun. $\nu_2$ ve $\nu_3$, $H/\Gamma$'nın, mertebesi $2$ ve $3$ olan eliptik noktalardan gelen noktalarının sayıları, $\nu_\infty$ ise $X(\Gamma)$'nın sivri uçlardan gelen noktalarının sayısı olsun. $X(\Gamma)$'nın cinsi şudur:
 $$ g = 1 + \frac{\mu}{12} - \frac{\nu_2}{4} - \frac{\nu_3}{3} - \frac{\nu_\infty}{2} . $$ {#eq:fuch-genus}
 :::
@@ -65,7 +65,7 @@ $\Gamma(7)$ için $\mu = 168$'dir ve eliptik nokta yoktur. Grup normaldir ve anc
 
 $\Gamma_0(N)$ için sayılar sonlu bir kümede sayılabilir. $\mathbb{P}^1(\mathbb{Z}/N)$, $\gcd(c, d, N) = 1$ olan $c, d \in \mathbb{Z}/N$ ikililerinin $(c : d)$ sınıflarının kümesi olsun; burada $\mathbb{Z}/N$'nin $u$ tersinir elemanları için $(uc : ud) = (c : d)$'dir.
 
-::: proposition prop:fuch-x011 ($X_0(N)$ eğrileri)
+::: proposition prop:fuch-x011 ($X_0(N)$ eğrileri) {lean="none: the statement uses the modular curves X0(N) as compact surfaces, which Mathlib does not have"}
 1. $M$'yi ikinci satırı $(c : d)$'ye gönderen dönüşüm, $\Gamma_0(N) M$ yan kümelerinden $\mathbb{P}^1(\mathbb{Z}/N)$ üzerine birebir örten bir dönüşüm verir. $\nu_2$ sayısı $(d : -c) = (c : d)$ olan noktaların, $\nu_3$ ise $(d : d - c) = (c : d)$ olan noktaların sayısıdır. $\nu_\infty$ sayısı, $(c : d) \mapsto (c : c + d)$'nin devirlerinin sayısıdır; bu devirlerin uzunlukları genişliklerdir.
 2. $N = p$ asal olsun. O zaman $\mu = p + 1$ ve $\nu_\infty = 2$'dir; sivri uçlar, genişliği $1$ olan $\infty$ ve genişliği $p$ olan $0$'dır. $\nu_2$ ve $\nu_3$ sayıları $x^2 + 1 = 0$'ın ve $x^2 - x + 1 = 0$'ın $\mathbb{F}_p$'deki çözümlerinin sayılarıdır.
 3. $X_0(11)$ için $\mu = 12$, $\nu_2 = \nu_3 = 0$, $\nu_\infty = 2$ ve cins $1$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Rezidüler"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/06-sdf-residues.md
-source_hash: "ffe31b23"
+source_hash: "c9484c16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
 $p$ bir esas tekillik olduğunda da aynı tanımı kullanırız.
 :::
 
-::: proposition prop:sdf-residue-chart (Rezidü haritaya bağlı değildir)
+::: proposition prop:sdf-residue-chart (Rezidü haritaya bağlı değildir) {lean="none: Mathlib has no rule for the change of Laurent coefficients under a holomorphic change of coordinate"}
 Her küçük $\rho > 0$ için $\operatorname{Res}_p \omega = \frac{1}{2 \pi i} \int_{|z| = \rho} \omega$'dır; burada çember saat yönünün tersine dolaşılır. $\operatorname{Res}_p \omega$ sayısı $p$ merkezli her harita için aynıdır.
 :::
 
@@ -31,7 +31,7 @@ $$ \operatorname{Res}_p \frac{df}{f} = \operatorname{ord}_p f . $$ {#eq:sdf-resi
 
 ## Rezidü teoremi
 
-::: theorem thm:sdf-residue-theorem (Kompakt bir yüzey üzerinde rezidü teoremi)
+::: theorem thm:sdf-residue-theorem (Kompakt bir yüzey üzerinde rezidü teoremi) {lean="none: Mathlib has no integration of forms on a compact surface and no theorem of Stokes on a manifold"}
 $X$ kompakt bir Riemann yüzeyi, $S \subset X$ sonlu bir küme ve $\omega$, $X \setminus S$ üzerinde holomorf bir diferansiyel olsun. O zaman
 $$ \sum_{p \in S} \operatorname{Res}_p \omega = 0 . $$ {#eq:sdf-residue-theorem}
 Özel olarak, $X$ üzerindeki meromorf bir diferansiyelin rezidülerinin toplamı $0$'dır.
@@ -56,7 +56,7 @@ $$ \int_{\partial D} \omega = 2 \pi i \sum_{p \in D} \operatorname{Res}_p \omega
 
 *Simit.* $\mathbb{C}/\Lambda$ üzerindeki meromorf bir fonksiyon eliptik bir $f$ fonksiyonudur ve $\operatorname{Res}_{[a]} (f \, dz) = \operatorname{Res}(f, a)$'dır. Bu, @thm:ell-residue-sum teoremini verir.
 
-::: proposition prop:sdf-elliptic-residue (Yalnız bir basit kutup olamaz)
+::: proposition prop:sdf-elliptic-residue (Yalnız bir basit kutup olamaz) {lean="none: the proof needs the residue theorem on a parallelogram, which Mathlib does not have"}
 $f$, $\mathbb{C}/\Lambda$ üzerinde meromorf bir fonksiyon olsun. $f \, dz$'nin rezidülerinin toplamı $0$'dır. Demek ki $f$'nin yalnız bir kutbu olup bu kutbun basit olması mümkün değildir.
 :::
 

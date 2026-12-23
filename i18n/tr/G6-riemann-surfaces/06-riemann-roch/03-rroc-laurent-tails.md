@@ -1,7 +1,7 @@
 ---
 title: "Laurent kuyrukları ve birinci biçim"
 source: content/G6-riemann-surfaces/06-riemann-roch/03-rroc-laurent-tails.md
-source_hash: "6486b622"
+source_hash: "7f0fb791"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $X = \mathbb{P}^1$ olsun. $r \in \mathcal{R}$ olsun. $\mathbb{C}$'nin noktaları
 
 ## İki bölen
 
-::: lemma lem:rroc-add-point (İki böleni karşılaştırmak)
+::: lemma lem:rroc-add-point (İki böleni karşılaştırmak) {lean="none: the proof needs that l(D) is finite, which rests on the degree of a holomorphic map that Mathlib does not have"}
 $D \leq E$, $X$ üzerinde bölenler olsun. $H^1(D) \to H^1(E)$ doğal dönüşümü örtendir ve çekirdeğinin boyutu
 $$ (\deg E - \deg D) - (l(E) - l(D)) . $$ {#eq:rroc-kernel}
 sayısıdır. Demek ki $h^1(D)$ ancak ve ancak $h^1(E)$ sonluysa sonludur ve o zaman
@@ -73,7 +73,7 @@ Lemma, herhangi bir $h^1(D)$'nin sonlu olduğunu söylemez. Bunun için, $h^1$'i
 
 $r \in \mathcal{R}$ ve $\omega \in \Omega(X)$ için $\operatorname{Res}_p(r_p \omega)$ rezidüsü, $r_p$'nin holomorf olduğu her $p$'de $0$'dır. Demek ki bu rezidülerin $X$ üzerinden toplamı sonludur.
 
-::: proposition prop:rroc-h1-zero (0'ın birinci kohomolojisi)
+::: proposition prop:rroc-h1-zero (0'ın birinci kohomolojisi) {lean="none: the proof needs the residue theorem on a compact surface and differentials with given singularities, which Mathlib does not have"}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi ve $r \in \mathcal{R}$ olsun. $r$'nin $H^1(0)$'daki sınıfı ancak ve ancak şu koşul sağlanırsa $0$'dır:
 $$ \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) = 0 \qquad \text{şu formların her biri için: } \omega \in \Omega(X) . $$ {#eq:rroc-mittag-leffler}
 $H^1(0)$ uzayı bu eşleşmeyle $\Omega(X)$'in dualidir ve $h^1(0) = g$'dir.
@@ -97,7 +97,7 @@ olur; burada üçüncü terimdeki çemberler saat yönünün tersine döner.
 
 Bu, esas kısımlar için Mittag-Leffler problemini çözer ve Kısım 3.6'nın bir sözünü yerine getirir.
 
-::: corollary cor:rroc-mittag-leffler (Kompakt bir yüzey üzerinde esas kısımlar)
+::: corollary cor:rroc-mittag-leffler (Kompakt bir yüzey üzerinde esas kısımlar) {lean="none: the proof uses that the first cohomology of the divisor 0 is zero, which needs the residue theorem on a compact surface that Mathlib does not have"}
 $X$'in sonlu sayıdaki $p_1, \dots, p_k$ noktalarında esas kısımlar $r_1, \dots, r_k$ filizleriyle verilmiş olsun. $X$ üzerinde esas kısımları bunlar olan ve başka kutbu olmayan bir meromorf fonksiyon, ancak ve ancak her $\omega \in \Omega(X)$ için $\sum_i \operatorname{Res}_{p_i}(r_i \, \omega) = 0$ ise vardır. Bu fonksiyon bir toplamsal sabit farkıyla biriciktir.
 :::
 
@@ -109,7 +109,7 @@ Demek ki esas kısımlar üzerindeki $g$ doğrusal koşul gerekli ve yeterlidir.
 
 ## Birinci biçim
 
-::: theorem thm:rroc-first-form (Riemann-Roch, birinci biçim)
+::: theorem thm:rroc-first-form (Riemann-Roch, birinci biçim) {lean="none: the proof uses that the first cohomology of the divisor 0 is zero, which needs the residue theorem on a compact surface that Mathlib does not have"}
 $D$, cinsi $g$ olan kompakt bir $X$ Riemann yüzeyi üzerinde bir bölen olsun. O zaman $h^1(D)$ sonludur ve
 $$ l(D) - h^1(D) = \deg D + 1 - g . $$ {#eq:rroc-first-form}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Harmonik diferansiyeller"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/02-hodg-harmonic.md
-source_hash: "38631ea3"
+source_hash: "080568da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısmın gösterdiği gibi, kompakt bir yüzey üzerinde harmonik bir fonksiy
 
 ## Tanım
 
-::: definition def:hodg-harmonic-differential (Harmonik diferansiyel)
+::: definition def:hodg-harmonic-differential (Harmonik diferansiyel) {lean="none: Mathlib has no differential forms on a manifold, and no exterior derivative or star operator on them"}
 $X$ bir Riemann yüzeyi olsun. $X$ üzerinde şunları sağlayan pürüzsüz bir $\omega$ $1$-formuna $X$ üzerinde **harmonik diferansiyel** (harmonic differential) denir:
 
 $$ d\omega = 0 \qquad \text{ve} \qquad d \star \omega = 0 . $$ {#eq:hodg-harmonic}
@@ -22,7 +22,7 @@ $$ P_y = Q_x \qquad \text{ve} \qquad P_x = - Q_y . $$ {#eq:hodg-harmonic-chart}
 
 $P$ ve $Q$ gerçek olduğunda bunlar $P - iQ$ için Cauchy-Riemann denklemleridir. Harmonik bir diferansiyel $P_{xx} + P_{yy} = - Q_{yx} + Q_{xy} = 0$'ı da sağlar ve aynı biçimde $Q$ harmoniktir.
 
-::: proposition prop:hodg-harmonic-local (Yerel biçim)
+::: proposition prop:hodg-harmonic-local (Yerel biçim) {lean="none: the statement uses harmonic differentials on a surface, which Mathlib does not have"}
 $X$ üzerindeki pürüzsüz bir $\omega$ $1$-formu ancak ve ancak $X$'in her noktasının bir $U$ komşuluğu ve $U$'da tanımlı, $U$ üzerinde $\omega = du$ olan karmaşık harmonik bir $u$ fonksiyonu varsa harmoniktir.
 :::
 
@@ -48,7 +48,7 @@ Demek ki kompakt bir yüzey üzerinde, global bir $f$ fonksiyonu için $df$ olan
 
 $$ \omega^{1, 0} = \tfrac{1}{2} (\omega + i \star \omega) , \qquad \omega^{0, 1} = \tfrac{1}{2} (\omega - i \star \omega) . $$ {#eq:hodg-parts-star}
 
-::: proposition prop:hodg-harmonic-split (Harmonik, holomorf artı antiholomorftur)
+::: proposition prop:hodg-harmonic-split (Harmonik, holomorf artı antiholomorftur) {lean="none: the statement uses harmonic differentials and the star operator on a surface, which Mathlib does not have"}
 $X$ üzerindeki pürüzsüz bir $\omega$ $1$-formu ancak ve ancak $\alpha, \beta \in \Omega(X)$ olmak üzere $\omega = \alpha + \bar\beta$ ise harmoniktir. $\alpha$ ve $\beta$ formları biriciktir. $\omega$ harmonik ise $\star \omega$ ve $\bar\omega$ da harmoniktir.
 :::
 
@@ -60,7 +60,7 @@ Tersine, $\alpha \in \Omega(X)$ olsun. O zaman aynı teorem gereğince $d\alpha 
 
 Örneğin $\mathbb{P}^1$'in $0$'dan başka holomorf diferansiyeli yoktur (@prop:sdf-sphere-dz). Demek ki $0$'dan başka harmonik diferansiyeli de yoktur. @ex:hodg-l-shape örneğindeki $X_{a, b}$ yüzeyinin $dz$ ve $d\bar z$, dolayısıyla da $dx$ ve $dy$ harmonik diferansiyelleri vardır. Bunların iki boyutu daha olduğunu göreceğiz.
 
-::: proposition prop:hodg-torus (Bir simit üzerinde harmonik diferansiyeller)
+::: proposition prop:hodg-torus (Bir simit üzerinde harmonik diferansiyeller) {lean="none: Mathlib has no de Rham cohomology and no differential forms on a manifold"}
 $X = \mathbb{C}/\Lambda$ üzerindeki harmonik diferansiyeller, $a, b \in \mathbb{C}$ olmak üzere $a \, dx + b \, dy$ formlarıdır. $H^1(X; \mathbb{C})$'deki her sınıf bunlardan tek birini içerir.
 :::
 

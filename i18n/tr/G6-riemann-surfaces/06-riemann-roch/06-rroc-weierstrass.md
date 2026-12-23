@@ -1,7 +1,7 @@
 ---
 title: "Weierstrass noktaları"
 source: content/G6-riemann-surfaces/06-riemann-roch/06-rroc-weierstrass.md
-source_hash: "4b39e819"
+source_hash: "6a2bc554"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $p$'deki kutuplarının mertebeleri $m$ ve $n$ olan fonksiyonların çarpımın�
 $y^2 = x^5 - 1$ üzerindeki, başka kutbu olmayan fonksiyonların $\infty$'daki kutup mertebeleri. Dolu noktalar, her biri için bir fonksiyonla birlikte, ortaya çıkan mertebelerdir. İçi boş iki nokta $1$ ve $3$ boşluklarıdır.
 :::
 
-::: proposition prop:rroc-gaps (Boşluklar ve diferansiyeller)
+::: proposition prop:rroc-gaps (Boşluklar ve diferansiyeller) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 $p \in X$ olsun.
 
 1. Bir $n \geq 1$ tam sayısı ancak ve ancak $X$ üzerinde $p$'deki mertebesi $n - 1$ olan bir holomorf diferansiyel varsa $p$'de bir boşluktur.
@@ -38,7 +38,7 @@ $$ \big( l(np) - l((n - 1)p) \big) + \big( l(K - (n - 1)p) - l(K - np) \big) = 1
 
 Beklenen boşluk listesi $1, 2, \dots, g$'dir.
 
-::: definition def:rroc-weierstrass-point (Weierstrass noktası)
+::: definition def:rroc-weierstrass-point (Weierstrass noktası) {lean="none: the definition compares the gaps with the numbers 1 to g, where g is the genus, which Mathlib does not have"}
 Boşlukları $1, 2, \dots, g$ sayıları olmayan bir $p \in X$ noktasına **Weierstrass noktası** (Weierstrass point) denir.
 :::
 
@@ -51,7 +51,7 @@ $n_i \geq i$ olduğundan $w(p) \geq 0$'dır ve $w(p) > 0$ ancak ve ancak $p$ bir
 
 ## Toplam ağırlık
 
-::: theorem thm:rroc-weierstrass-weight (Weierstrass noktalarının toplam ağırlığı)
+::: theorem thm:rroc-weierstrass-weight (Weierstrass noktalarının toplam ağırlığı) {lean="none: the proof uses the Riemann-Roch theorem and a Wronskian of holomorphic differentials, which Mathlib does not have"}
 Cinsi $g$ olan kompakt bir $X$ Riemann yüzeyi üzerinde yalnızca sonlu sayıda nokta Weierstrass noktasıdır ve
 $$ \sum_{p \in X} w(p) = g^3 - g . $$ {#eq:rroc-total-weight}
 Özel olarak, cinsi $g \geq 2$ olan her yüzeyin bir Weierstrass noktası vardır.
@@ -82,7 +82,7 @@ Bölüm 5'in diliyle $W$, derecesi $N(2g - 2)$ olan $O(NK)$ doğru demetinin hol
 
 ## Hipereliptik yüzeyler
 
-::: proposition prop:rroc-genus-two (Cins 2)
+::: proposition prop:rroc-genus-two (Cins 2) {lean="none: the proof uses the Riemann-Roch theorem and the hyperelliptic equation of a surface of genus 2, which Mathlib does not have"}
 $X$, cinsi $2$ olan kompakt bir Riemann yüzeyi ve $\omega_1, \omega_2$, $\Omega(X)$'in bir tabanı olsun. $f = \omega_1/\omega_2$ meromorf fonksiyonu, derecesi $2$ olan bir $X \to \mathbb{P}^1$ holomorf dönüşümüdür. Demek ki $X$ hipereliptiktir. $f$ dönüşümünün altı dallanma noktası vardır. Bunlar $X$'in Weierstrass noktalarıdır, her birinin boşlukları $1, 3$ ve ağırlığı $1$'dir ve $f$ bunlarda altı farklı değer, yani dal noktalarını alır.
 :::
 
@@ -96,7 +96,7 @@ $K = \operatorname{div} \omega_2$ olsun. @prop:rroc-canonical gereğince $\omega
 Cinsi $2$ olan bir yüzeyden $\mathbb{P}^1$'e giden $f = \omega_1/\omega_2$ dönüşümü. Dönüşüm, kesikli eksen çevresindeki yarım dönüşün yerlerini değiştirdiği noktaları özdeşleştirir. Eksen üzerindeki altı sabit nokta (yukarıda) $f$'nin dallanma noktalarıdır ve bunlar Weierstrass noktalarıdır. Görüntüleri (aşağıda) altı dal noktasıdır.
 :::
 
-::: proposition prop:rroc-hyperelliptic-weierstrass (Hipereliptik bir yüzeyin Weierstrass noktaları)
+::: proposition prop:rroc-hyperelliptic-weierstrass (Hipereliptik bir yüzeyin Weierstrass noktaları) {lean="none: the proof uses the Riemann-Roch theorem and the basis of the functions on y² = h(x) with poles only at infinity, which Mathlib does not have"}
 $f \colon X \to \mathbb{P}^1$, cinsi $g \geq 2$ olan bir yüzeyden çıkan ve derecesi $2$ olan bir holomorf dönüşüm olsun. $X$'in Weierstrass noktaları, $f$'nin $2g + 2$ dallanma noktasıdır. Bunların her birinde boşluklar $1, 3, 5, \dots, 2g - 1$ ve ağırlık $g(g - 1)/2$'dir.
 :::
 

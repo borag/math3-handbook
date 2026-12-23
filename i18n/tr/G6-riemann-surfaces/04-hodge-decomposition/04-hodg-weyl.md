@@ -1,14 +1,14 @@
 ---
 title: "Weyl lemması"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/04-hodg-weyl.md
-source_hash: "39ac4f30"
+source_hash: "b2a86fcc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $L^2(X)$'in bir $\xi$ elemanının değerleri yoktur, ama her $\varphi \in A^1_c(X)$ ile bir $\langle \xi, \varphi \rangle$ eşleşmesi vardır. $\varphi$ bir noktanın yakınında bir tümsek formu ise eşleşme, $\xi$'nin bu nokta yakınında ağırlıklı bir ortalamasıdır. $\xi \in \mathcal{H}(X)$ için bu ortalamaların harmonik bir diferansiyel oluşturduğunu ve bu diferansiyelin $\xi$ olduğunu gösteririz.
 
-::: theorem thm:hodg-weyl (Weyl lemması)
+::: theorem thm:hodg-weyl (Weyl lemması) {lean="none: Mathlib has no lemma of Weyl that a weakly harmonic function is smooth"}
 $X$ bir Riemann yüzeyi, $U \subseteq X$ açık ve $\xi \in L^2(X)$ olsun ve şunlar sağlansın:
 
 $$ \langle \xi, df \rangle = 0 \quad \text{ve} \quad \langle \xi, \star df \rangle = 0 \qquad \text{şunların hepsi için: } f \in C^\infty_c(U) . $$ {#eq:hodg-weak}
@@ -69,7 +69,7 @@ Demek ki $\mathcal{H}(X)$, normu sonlu olan harmonik diferansiyellerin uzayıdı
 
 Pürüzsüz bir formun $E$ ve $E^\star$ üzerine izdüşümleri de pürüzsüzdür. Bunun için bir haritada, $\Delta u = u_{xx} + u_{yy}$ olmak üzere $\Delta u = \kappa$ denklemini çözeriz.
 
-::: lemma lem:hodg-poisson (Logaritmik potansiyel)
+::: lemma lem:hodg-poisson (Logaritmik potansiyel) {lean="none: Mathlib has no theorem on the Laplacian of the logarithmic potential and no identity of Green in the plane"}
 $\kappa \colon \mathbb{C} \to \mathbb{C}$ kompakt destekli pürüzsüz bir fonksiyon olsun. O zaman
 
 $$ u(z) = \frac{1}{2 \pi} \int_{\mathbb{C}} \log |w| \; \kappa(z + w) \, dA(w) $$ {#eq:hodg-log-potential}
@@ -85,7 +85,7 @@ $$ \Delta u(z) = \int_0^\infty \log s \; (s m'(s))' \, ds = \Big[ s \log s \; m'
 Burada $m$ büyük $s$ için $0$'dır ve $m'$, $0$ yakınında sınırlıdır.
 :::
 
-::: proposition prop:hodg-smooth-parts (Pürüzsüz bir formun parçaları)
+::: proposition prop:hodg-smooth-parts (Pürüzsüz bir formun parçaları) {lean="none: the proof needs the lemma of Weyl and the square integrable forms on a surface, which Mathlib does not have"}
 $\xi \in L^2(X)$'in parçaları $e \in E$, $e^\star \in E^\star$ ve $h \in \mathcal{H}(X)$ olsun. $\xi$ bir $U$ açık kümesi üzerinde pürüzsüz bir $\omega$ formu ise $e$ ve $e^\star$, $U$ üzerinde pürüzsüzdür. Orada $de = 0$, $d \star e^\star = 0$, $d \star e = d \star \omega$ ve $d e^\star = d\omega$'dır.
 :::
 
