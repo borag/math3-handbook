@@ -144,7 +144,7 @@ Galvin teoremi, iki parçalı çizgeler için $\operatorname{ch}'(G) = \chi'(G)$
 Her $G$ çoklu çizgesi için $\operatorname{ch}'(G) = \chi'(G)$ olur.
 :::
 
-Sanı açıktır. Vizing teoremiyle (@thm:ecol-vizing) birlikte, her basit çizge için $\operatorname{ch}'(G) \le \Delta(G) + 1$ verirdi ve bu daha zayıf sınır bile ispatlanmış değildir. Köşeler için fark büyük olabilir (@thm:lcol-bipartite-not-choosable), ama ayrıt çizgeleri için bilinen bir fark yoktur.
+Sanı hâlâ çözülmemiştir. Vizing teoremiyle (@thm:ecol-vizing) birlikte, her basit çizge için $\operatorname{ch}'(G) \le \Delta(G) + 1$ verirdi ve bu daha zayıf sınır bile ispatlanmış değildir. Köşeler için fark büyük olabilir (@thm:lcol-bipartite-not-choosable), ama ayrıt çizgeleri için bilinen bir fark yoktur.
 
 ::: check chk:lcol-galvin
 1. $1 \to 2 \to 3 \to 4$ yönlü yolunun bir çekirdeğini bulun. Tek midir?

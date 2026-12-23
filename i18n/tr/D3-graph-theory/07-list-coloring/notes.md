@@ -14,7 +14,7 @@ N. Alon ve M. Tarsi teoremlerini 1992'de polinomlar üzerine kurulu bir yönteml
 
 ## Buradan nereye
 
-Liste boyama sanısı açıktır. J. Kahn, D4 Olasılıksal Yöntem kitabındaki olasılıksal yöntemlerle $\operatorname{ch}'(G) = (1 + o(1)) \Delta(G)$ olduğunu ispatladı. Bölüm 9 turnuvaları ve onların çekirdeklerini inceler. Bölüm 12 ise @sec:lcol-thomassen ile verilen ispatın kullandığı düzlem üçgenlemeleri ve döndürme sistemleri üzerine olguları ispatlar.
+Liste boyama sanısı hâlâ çözülmemiştir. J. Kahn, D4 Olasılıksal Yöntem kitabındaki olasılıksal yöntemlerle $\operatorname{ch}'(G) = (1 + o(1)) \Delta(G)$ olduğunu ispatladı. Bölüm 9 turnuvaları ve onların çekirdeklerini inceler. Bölüm 12 ise @sec:lcol-thomassen ile verilen ispatın kullandığı düzlem üçgenlemeleri ve döndürme sistemleri üzerine olguları ispatlar.
 
 ## Başka kitaplar
 

@@ -11728,7 +11728,7 @@
   term:
     en: infinitesimal lifting criterion
     vi: tiêu chuẩn nâng vô cùng bé
-    tr: sonsuz küçük yükseltme ölçütü
+    tr: sonsuz küçük kaldırma ölçütü
   forms:
     en: [infinitesimal lifting criteria]
     vi: [các tiêu chuẩn nâng vô cùng bé]
@@ -11864,6 +11864,7 @@
   forms:
     en: [form of a scheme, forms of a scheme]
     vi: [dạng của một lược đồ, các dạng của một lược đồ]
+    tr: [şemanın formu]
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
   mathlib: none

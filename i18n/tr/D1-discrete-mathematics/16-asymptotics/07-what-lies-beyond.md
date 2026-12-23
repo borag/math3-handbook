@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Birleştirmeli sıralama $O(n \log n)$ karşılaştırma yapar. Daha akıllıca bir yöntem bundan daha iyisini yapabilir mi? Böyle bir soruyu yanıtlamak için bütün algoritmalardan aynı anda söz etmemiz gerekir; henüz kimsenin bulmadığı algoritmalar da buna dâhildir. Karşılaştırmayla sıralama için bu mümkündür ve cevap hayırdır. Başka birçok problemde soru açıktır.
+Birleştirmeli sıralama $O(n \log n)$ karşılaştırma yapar. Daha akıllıca bir yöntem bundan daha iyisini yapabilir mi? Böyle bir soruyu yanıtlamak için bütün algoritmalardan aynı anda söz etmemiz gerekir; henüz kimsenin bulmadığı algoritmalar da buna dâhildir. Karşılaştırmayla sıralama için bu mümkündür ve cevap hayırdır. Başka birçok problemde soru hâlâ çözülmemiştir.
 
 ## Karar ağaçları
 

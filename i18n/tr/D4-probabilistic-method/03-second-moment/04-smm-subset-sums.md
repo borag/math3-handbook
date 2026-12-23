@@ -41,7 +41,7 @@ $1 - 1/\lambda^2 = 2/3$ olsun diye $\lambda = \sqrt{3}$ alın. O zaman $2^{k + 1
 
 $k = 1, \dots, 7$ için, en büyük elemanın en küçük değeri üzerindeki @eq:smm-subset-bound sınırı sırasıyla $0.19$, $0.68$, $1.44$, $2.79$, $5.25$, $9.82$ ve $18.40$'tır. Gerçek değerler 1, 2, 4, 7, 13, 24 ve 44'tür. Sınır $2^k / \sqrt{k}$ gibi büyür, gerçek değerin $2^k$'ye oranı ise $1/2$'den $0.34$'e yavaşça iner.
 
-Erdős, en büyük elemanın en küçük değerinin bir $c > 0$ sabiti için en az $c \, 2^k$ olduğu sanısını ortaya attı; bu sanı açıktır. Conway ve Guy'ın kümelerinin en büyük elemanları 1, 2, 4, 7, 13, 24, 44, 84, 161, 309 diye gider ve $8 \le k \le 14$ için $2^k/3$'ten küçüktür.
+Erdős, en büyük elemanın en küçük değerinin bir $c > 0$ sabiti için en az $c \, 2^k$ olduğu sanısını ortaya attı; bu sanı hâlâ çözülmemiştir. Conway ve Guy'ın kümelerinin en büyük elemanları 1, 2, 4, 7, 13, 24, 44, 84, 161, 309 diye gider ve $8 \le k \le 14$ için $2^k/3$'ten küçüktür.
 
 ## En büyük elemanın en küçük değerini arama
 

@@ -77,7 +77,7 @@ Sembol $(-i)^2 \frac{\xi_1 \xi_2}{|\xi|^2} = -\frac{\xi_1 \xi_2}{|\xi|^2}$'dir. 
 :::
 
 ::: solution exr:hcz-scaling
-$T_\varepsilon$ içinde $y = \frac{y'}{r}$ yerine koyması, $f_r(x) = f(rx)$ için $T(f_r) = (Tf)_r$ verir. $\lVert f_r \rVert_p = r^{-n/p} \lVert f \rVert_p$ olduğundan $f_r$ için sınır, bütün $r > 0$ için $\lVert Tf \rVert_q \le C r^{n/q - n/p} \lVert f \rVert_p$ olduğunu söyler. $p \ne q$ ise $r \to 0$ ya da $r \to \infty$'u, sağ taraf $0$'a yakınsayacak biçimde alın. O zaman bütün bu $f$'ler için $Tf = 0$'dır ve bunlar $L^2$'de yoğundur.
+$T_\varepsilon$ içinde $y = \frac{y'}{r}$ değişken değiştirmesi, $f_r(x) = f(rx)$ için $T(f_r) = (Tf)_r$ verir. $\lVert f_r \rVert_p = r^{-n/p} \lVert f \rVert_p$ olduğundan $f_r$ için sınır, bütün $r > 0$ için $\lVert Tf \rVert_q \le C r^{n/q - n/p} \lVert f \rVert_p$ olduğunu söyler. $p \ne q$ ise $r \to 0$ ya da $r \to \infty$'u, sağ taraf $0$'a yakınsayacak biçimde alın. O zaman bütün bu $f$'ler için $Tf = 0$'dır ve bunlar $L^2$'de yoğundur.
 :::
 
 ::: solution exr:hcz-gradient

@@ -11,7 +11,7 @@ reviewed_by: ""
 - Hamming: $t = \lfloor (d - 1)/2 \rfloor$ ile $A_q(n, d) \, V_q(n, t) \le q^n$. Eşitliği sağlayan kodlar mükemmel kodlardır.
 - Plotkin: $d > \theta n$ için $A_q(n, d) \le d/(d - \theta n)$. Kısaltma yoluyla daha küçük $d$ için de oranı sınırlar.
 - Gilbert-Varshamov: açgözlü bir seçimle $A_q(n, d) \ge q^n/V_q(n, d - 1)$. $H$'nin sütunlarının seçimi ve rastgele bir doğrusal kod, neredeyse aynı büyüklükte doğrusal kodlar verir.
-- $0 < \delta < \theta$ için uzun kodların en iyi oranı, $1 - h_q(\delta)$ ile $1 - \delta$, $1 - h_q(\delta/2)$ ve $1 - \delta/\theta$ sayılarının en küçüğü arasındadır. Daha iyi üst sınırlar bilinir ve ikili kodlar için gerçek değer açıktır.
+- $0 < \delta < \theta$ için uzun kodların en iyi oranı, $1 - h_q(\delta)$ ile $1 - \delta$, $1 - h_q(\delta/2)$ ve $1 - \delta/\theta$ sayılarının en küçüğü arasındadır. Daha iyi üst sınırlar bilinir ve ikili kodlar için gerçek değer hâlâ açık bir sorudur.
 - Rastgele doğrusal kodlar asimptotik olarak iyidir. Hamming kodları ve simpleks kodları değildir.
 
 ## Semboller

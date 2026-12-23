@@ -18,7 +18,7 @@ E. Sperner antizincirler üzerindeki sınırını 1928'de ispatladı [@sperner19
 
 ## Buradan nereye
 
-Bölüm 9, çizgelerdeki dereceleri, üçgenleri ve yolları sayar, Mantel'in sınırına ve turnuvalara geri döner. D3 Bölüm 8, Mantel sınırının genel biçimi olan Turán teoremini ispatlar; D7 Bölüm 3 ise Zarankiewicz'in problemini ve Kővári, Sós ve Turán sınırını inceler. Bu sınırdaki $2 - 1/t$ üssünün $t = 2$ ve $t = 3$ için keskin olduğu bilinir, $t = 4$ durumu ise açıktır. D7 Bölüm 6, antizincirleri, LYM eşitsizliğini ve Erdős-Ko-Rado teoremini küme aileleri teorisinin bir parçası olarak ele alır.
+Bölüm 9, çizgelerdeki dereceleri, üçgenleri ve yolları sayar, Mantel'in sınırına ve turnuvalara geri döner. D3 Bölüm 8, Mantel sınırının genel biçimi olan Turán teoremini ispatlar; D7 Bölüm 3 ise Zarankiewicz'in problemini ve Kővári, Sós ve Turán sınırını inceler. Bu sınırdaki $2 - 1/t$ üssünün $t = 2$ ve $t = 3$ için keskin olduğu bilinir, $t = 4$ durumu ise hâlâ çözülmemiştir. D7 Bölüm 6, antizincirleri, LYM eşitsizliğini ve Erdős-Ko-Rado teoremini küme aileleri teorisinin bir parçası olarak ele alır.
 
 İki yoldan bir sayımı beklenen değer olarak okumak, D1 Bölüm 15'teki [[probabilistic-method|olasılıksal yöntemin]] ilk adımıdır. Bir ailenin rastgele bir zincir ya da rastgele bir çember üzerinde yer alan kümelerinin sayımı bir ortalamadır ve bir ortalama, niceliğin en çok ortalama kadar olduğu bir küme verir. Kısım 1'deki düzenli küme sistemleri blok tasarımlarıdır. Bölünebilirlik sınamalarını geçen bütün büyük $n$ için bunların varlığını P. Keevash 2014'te ispatladı.
 

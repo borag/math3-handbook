@@ -50,7 +50,7 @@ Chvátal, biraz daha fazla dayanıklılığın yeterli olup olmadığını sordu
 Chvátal, en az üç köşeli her $t_0$-dayanıklı çizgenin Hamilton çizgesi olmasını sağlayan bir $t_0$ sayısının var olduğu sanısını ortaya attı.
 :::
 
-Soru açıktır. Uzun yıllar boyunca $t_0 = 2$ doğal bir tahmindi. Bu değer yetmez.
+Soru hâlâ çözülmemiştir. Uzun yıllar boyunca $t_0 = 2$ doğal bir tahmindi. Bu değer yetmez.
 
 ::: theorem thm:ham-bauer (Bauer, Broersma ve Veldman) {lean="none: needs toughness and an explicit family of graphs; the proof is long"}
 Her $\varepsilon > 0$ için, dayanıklılığı en az $9/4 - \varepsilon$ olan ve Hamilton döngüsü olmayan bir çizge vardır.

@@ -6,7 +6,7 @@ translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Sanı açıktır, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler.
+Sanı hâlâ çözülmemiştir, ama bazı parçaları teoremdir. Bunlar modülerlik teoremini ya da, karmaşık çarpımlı eğriler için, daha eski olan Hecke karakterleri teorisini gerektirir. Bu kısım onları ispatsız listeler.
 
 ## Analitik rank 0 ve 1
 

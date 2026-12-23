@@ -12,7 +12,7 @@ reviewed_by: ""
 İyi indirgemeli asallar üzerinden $\prod_{p \le X} N_p/p$ çarpımının logaritması, $10$ ile $10^6$ arasındaki 21 sınır $X = 10^{k/4}$ için, $\log\log X$'e karşı. Dört eğrinin kondüktörleri 11, 37, 389 ve 5077, rankları 0, 1, 2 ve 3'tür. Eğimleri 0, 1, 2 ve 3 olan kesikli doğrular her eğrinin son noktasından geçirilmiştir.
 :::
 
-Çarpım, biçimsel olarak, eğrinin L-fonksiyonunun $s = 1$ noktasındaki değeridir. Birch ve Swinnerton-Dyer, $L(E, s)$ fonksiyonunun $s = 1$ noktasındaki sıfırının mertebesinin rank olduğunu sanı olarak ileri sürdü ve baş katsayıyı öngördü. Sanı açıktır ve Clay Enstitüsü'nün Milenyum Problemlerinden biridir.
+Çarpım, biçimsel olarak, eğrinin L-fonksiyonunun $s = 1$ noktasındaki değeridir. Birch ve Swinnerton-Dyer, $L(E, s)$ fonksiyonunun $s = 1$ noktasındaki sıfırının mertebesinin rank olduğunu sanı olarak ileri sürdü ve baş katsayıyı öngördü. Sanı hâlâ çözülmemiştir ve Clay Enstitüsü'nün Milenyum Problemlerinden biridir.
 
 L-fonksiyonunun $s = 1$ noktasında bir anlamı vardır, çünkü $\mathbb{Q}$ üzerindeki eliptik eğriler modülerdir: L-fonksiyonları, ağırlığı 2 olan sivri formların L-fonksiyonlarıdır. Wiles, Taylor, Breuil, Conrad ve Diamond bunu 1995 ile 2001 arasında ispatladı ve yarı kararlı durum Fermat'nın son teoremini ispatladı. Bu bölüm iki sonucu da ifade eder, onları kondüktörü 11 ve 37 olan eğriler üzerinde kontrol eder ve Fermat'nın son teoreminin ispatını ana hatlarıyla verir.
 

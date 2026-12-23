@@ -28,7 +28,7 @@ $\mathbb{Q}$ için $G_{\mathbb{Q}} = \operatorname{Gal}(\overline{\mathbb{Q}}/\m
 - $\operatorname{Gal}(\mathbb{Q}(\zeta_{p^\infty})/\mathbb{Q}) \cong \mathbb{Z}_p^\times$, birincinin bir bölüm grubu;
 - @prop:igal-square-roots önermesindeki $(\mathbb{Z}/2)^{\mathbb{N}}$ grubu, o da birincinin bir bölüm grubudur, çünkü $\sqrt p \in \mathbb{Q}^{\mathrm{ab}}$.
 
-$G_{\mathbb{Q}}$'nun komütatör alt grubunun kapanışı, Kronecker-Weber teoremi gereğince $\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}^{\mathrm{ab}})$ olur. Dolayısıyla $G_{\mathbb{Q}}$'nun kapalı bir normal alt gruba göre en büyük değişmeli bölüm grubu $\widehat{\mathbb{Z}}^\times$'tir. Değişmeli olmayan bölüm grupları işin zor kısmıdır. Ters Galois problemi, her sonlu grubun $G_{\mathbb{Q}}$'nun bir bölüm grubu olup olmadığını, yani $\mathbb{Q}$'nun bir sonlu genişlemesinin Galois grubu olup olmadığını sorar. Shafarevich bunu çözülebilir gruplar için ispatladı. Birçok basit grup için bilinmektedir, genel durumda ise açıktır.
+$G_{\mathbb{Q}}$'nun komütatör alt grubunun kapanışı, Kronecker-Weber teoremi gereğince $\operatorname{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}^{\mathrm{ab}})$ olur. Dolayısıyla $G_{\mathbb{Q}}$'nun kapalı bir normal alt gruba göre en büyük değişmeli bölüm grubu $\widehat{\mathbb{Z}}^\times$'tir. Değişmeli olmayan bölüm grupları işin zor kısmıdır. Ters Galois problemi, her sonlu grubun $G_{\mathbb{Q}}$'nun bir bölüm grubu olup olmadığını, yani $\mathbb{Q}$'nun bir sonlu genişlemesinin Galois grubu olup olmadığını sorar. Shafarevich bunu çözülebilir gruplar için ispatladı. Birçok basit grup için bilinmektedir, genel durumda ise hâlâ çözülmemiştir.
 
 ## Mutlak Galois grubu nereye gider
 

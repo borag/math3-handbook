@@ -67,7 +67,7 @@ Bunu ispatlamıyoruz. 1. madde, fonksiyonel denklemle yapılan bir hesaptır [@k
 
 Bölüm 5'teki tablo, $n \leq 50$ için 2. maddeyi kontrol eder. $n \equiv 5, 6, 7 \pmod 8$ olan 17 karesiz $n \leq 50$ sayısının hepsinde $s = 1$ olur. Öteki 14 sayıda $s = 0$ olur; yalnız $n = 17$, 34 ve 41 için $s = 2$ olur. `TestTunnellDescent` testi, `examples/T4/descent` paketiyle, $s$ sayısının paritesini ve $s = 0$ olduğunda Tunnell ölçütünün sağlanmadığını kontrol eder.
 
-Demek ki Ш grubunun sonlu olduğu kabul edilirse $n \equiv 5, 6, 7 \pmod 8$ olan her karesiz $n$ kongrüenttir. Bu varsayım olmadan sonuç çoğu $n$ için açıktır ve @sec:cnum-known kısmı ispatlanmış olanları listeler. $n \equiv 1, 2, 3 \pmod 8$ için parite, 0 ya da 2 ya da daha büyük olabilen çift bir rank öngörür: $n = 41$ kongrüenttir, $n = 1$ ise değildir.
+Demek ki Ш grubunun sonlu olduğu kabul edilirse $n \equiv 5, 6, 7 \pmod 8$ olan her karesiz $n$ kongrüenttir. Bu varsayım olmadan sonuç çoğu $n$ için hâlâ çözülmemiş bir sorudur ve @sec:cnum-known kısmı ispatlanmış olanları listeler. $n \equiv 1, 2, 3 \pmod 8$ için parite, 0 ya da 2 ya da daha büyük olabilen çift bir rank öngörür: $n = 41$ kongrüenttir, $n = 1$ ise değildir.
 
 ::: check chk:cnum-twists
 1. $E_{10}$ eğrisini $E_1$ eğrisinin bir burgusu olarak yazın ve iki eğrinin hangi cisim üzerinde izomorf hâle geldiğini söyleyin.

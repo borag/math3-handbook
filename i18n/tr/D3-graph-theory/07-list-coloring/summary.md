@@ -13,7 +13,7 @@ reviewed_by: ""
 - Thomassen teoremi: dış köşelerden ikisi komşu ve önceden boyalı olan bir yakın üçgenlemede, dış döngüde boyutu 3, içeride boyutu 5 olan listeler yeter. Tümevarım çizgeyi bir kiriş boyunca ayırır ya da bir dış köşeyi kaldırıp onun iki rengini yedekte tutar. Böylece her düzlemsel çizge 5-seçilebilirdir.
 - Bazı düzlemsel çizgeler 4-seçilebilir değildir (Voigt): bir düzeneğin kopyaları, bir ayrıtta kötü bir renk ikilisini zorlar. Üçgensiz düzlemsel çizgeler 4-seçilebilirdir ve düzlemsel iki parçalı çizgeler yönlendirmeler üzerine Alon-Tarsi teoremiyle 3-seçilebilirdir.
 - Bir yönlü çizgenin çekirdeği, diğer her köşeden bir yay alan bağımsız bir kümedir. Bir yönlendirme çekirdek-mükemmelse, çıkış derecelerinden uzun listeler yeter.
-- Galvin teoremi: iki parçalı çizgelerde $\operatorname{ch}' = \Delta$ olur. Kararlı eşlemeler, ayrıt çizgesinin çıkış dereceleri en çok $\Delta - 1$ olan bir yönlendirmesinin çekirdeklerini verir. Tüm çoklu çizgeler için $\operatorname{ch}' = \chi'$ olduğunu söyleyen liste boyama sanısı açıktır.
+- Galvin teoremi: iki parçalı çizgelerde $\operatorname{ch}' = \Delta$ olur. Kararlı eşlemeler, ayrıt çizgesinin çıkış dereceleri en çok $\Delta - 1$ olan bir yönlendirmesinin çekirdeklerini verir. Tüm çoklu çizgeler için $\operatorname{ch}' = \chi'$ olduğunu söyleyen liste boyama sanısı hâlâ çözülmemiştir.
 
 ## Semboller
 
