@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.88pt" height="162.03pt" viewBox="0 0 360.88 162.03">
 <!-- figure g3-geo-shooting from figs/G3/g3-geo-shooting.py, function shooting; fig:geo-shooting -->
-<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "3fb9409e9d7d4a1c1885a6be45c4058727a5b5722e50f5eae6e34fe8285b35d9", "alt": "Two panels. Left: a doughnut-shaped surface with two marked points and several grey curves that start at the first point and miss the second; one coloured curve runs from the first point to the second. Right: a graph of the miss against the step number, falling slowly at first and then very fast, from about 1 to below one part in a million million."}</metadata>
+<metadata id="m3-figure">{"name": "g3-geo-shooting", "source": "figs/G3/g3-geo-shooting.py", "function": "shooting", "labels": ["fig:geo-shooting"], "sha256": "c1e87e79b8d99ecc094fa3bc6d12a33eef431c038318462723dbeca98060f748", "alt": "(a) A torus with dots p and q; grey trial curves, some dashed, leave p, a few winding round the tube, and a bold one reaches q. (b) The miss on a log scale with ticks 1, 10 to the minus 4, minus 8 and minus 12, against step 0 to 7: near 1 for steps 0 to 3, with a bump at step 1, then falling ever faster to about 10 to the minus 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
