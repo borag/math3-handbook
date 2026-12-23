@@ -1,7 +1,7 @@
 ---
 title: Bir eğrinin indisi
 source: content/N5-complex-analysis/03-cauchy-theorem/06-cint-index.md
-source_hash: "d7c6fc27"
+source_hash: "b3fedf39"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ burada $w$, @def:winding-number içindeki dolanım sayısıdır ve indis @thm:wi
 
 ## Üç özellik
 
-::: theorem thm:cint-index-integer (İndisin özellikleri)
+::: theorem thm:cint-index-integer (İndisin özellikleri) {lean="none: Mathlib has no winding number of a closed curve in the plane"}
 $\gamma$ kapalı ve parçalı pürüzsüz bir eğri olsun.
 
 1. Her $a \notin \gamma^*$ için $n(\gamma, a)$ indisi bir tam sayıdır.

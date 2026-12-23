@@ -1,7 +1,7 @@
 ---
 title: Analitik devam
 source: content/N5-complex-analysis/12-gamma-zeta/01-gz-continuation.md
-source_hash: "70419fb4"
+source_hash: "f1901842"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $z_0 = 0$ noktasından $z_5 = 4$ noktasına giden $\gamma(s) = 4s + 1.2 i \sin(\
 
 Aynı yol boyunca iki zincir farklı diskler ve farklı $s_j$ noktaları kullanabilir. Sıradaki teorem, son sonucun bu seçimlere bağlı olmadığını söyler.
 
-::: theorem thm:gz-uniqueness (Yol boyunca devamın tekliği)
+::: theorem thm:gz-uniqueness (Yol boyunca devamın tekliği) {lean="none: needs a common subdivision of two continuations along a path; the proof is long"}
 $s_j$ noktalarıyla $(f_0, D_0), \dots, (f_n, D_n)$ ve $t_k$ noktalarıyla $(g_0, E_0), \dots, (g_m, E_m)$, aynı $\gamma$ yolu boyunca iki devam olsun. $\gamma(0)$ yakınında $f_0 = g_0$ ise $D_n \cap E_m$ üzerinde $f_n = g_m$ olur.
 :::
 

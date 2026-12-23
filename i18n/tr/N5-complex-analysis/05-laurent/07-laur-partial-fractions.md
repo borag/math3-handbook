@@ -1,7 +1,7 @@
 ---
 title: Basit kesirler
 source: content/N5-complex-analysis/05-laurent/07-laur-partial-fractions.md
-source_hash: "22c08046"
+source_hash: "2ab1b103"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N1, rasyonel fonksiyonların integralini basit kesirlerle aldı (@thm:partial-fr
 
 ## Ayrışım
 
-::: corollary cor:laur-partial-fractions (Basit kesirler)
+::: corollary cor:laur-partial-fractions (Basit kesirler) {lean="none: Mathlib has only the algebraic form for coprime factors; the step to the principal parts at the zeros is long"}
 $P$ ve $Q$, ortak sıfırı olmayan polinomlar olsun ve $Q$ sabit olmasın. $a_1, \dots, a_k$, $Q$'nun birbirinden farklı bütün sıfırları olsun ve mertebeleri $m_1, \dots, m_k$ olsun. O zaman şu eşitliği sağlayan bir $S$ polinomu ve $A_{jn}$ sayıları vardır:
 $$ \frac{P(z)}{Q(z)} = S(z) + \sum_{j = 1}^{k} \sum_{n = 1}^{m_j} \frac{A_{jn}}{(z - a_j)^n} . $$ {#eq:laur-partial-fractions}
 Burada $S$, $P$'nin $Q$'ya bölünmesindeki bölümdür ve $\sum_n A_{jn} (z - a_j)^{-n}$, $P/Q$'nun $a_j$ noktasındaki esas kısmıdır. Ayrışım tektir.

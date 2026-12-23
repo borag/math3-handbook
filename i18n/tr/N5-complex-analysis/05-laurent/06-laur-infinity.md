@@ -1,7 +1,7 @@
 ---
 title: Sonsuzdaki nokta
 source: content/N5-complex-analysis/05-laurent/06-laur-infinity.md
-source_hash: "717e20c5"
+source_hash: "8debc0d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$, $|z| > R$ üzerinde Laurent serisi ise
 
 Bir tam fonksiyonun $f(z) = \sum_{n \ge 0} a_n z^n$ Taylor serisi bütün düzlemde yakınsar (@thm:cif-analytic). Bu seri aynı zamanda $|z| > 0$ üzerinde Laurent serisidir. Yani $f$'nin $\infty$ noktasındaki esas kısmı $\sum_{n \ge 1} a_n z^n$ olur ve üç tür aşağıdaki teoremi hemen verir.
 
-::: theorem thm:laur-entire-polynomial (Tam fonksiyonların sonsuzdaki davranışı)
+::: theorem thm:laur-entire-polynomial (Tam fonksiyonların sonsuzdaki davranışı) {lean="none: needs the growth of an entire function at infinity from its order at the inverse point; the proof is long"}
 $f$ tam fonksiyon olsun.
 
 1. $\infty$ noktası, ancak ve ancak $f$ sabitse $f$'nin kaldırılabilir bir tekil noktasıdır.
@@ -47,7 +47,7 @@ Madde 1, @thm:laur-riemann-removable ile birlikte yeniden [[liouville-theorem|Li
 
 Bir $f$ fonksiyonu $\mathbb{C}$ üzerinde meromorf, bir $\{ |z| > R \}$ kümesinde holomorf ve $\infty$ noktasında kaldırılabilir bir tekil noktası ya da kutbu varsa $\hat{\mathbb{C}}$ üzerinde meromorftur. $P/Q$ rasyonel fonksiyonu bu türdendir. Onun $\mathbb{C}$ içindeki kutupları $Q$'nun sıfırları arasındadır. $\infty$ noktasında ise $\deg P - \deg Q$ pozitifse bu mertebeden bir kutbu, değilse kaldırılabilir bir tekil noktası vardır. Karşıtı bu kısmın ana sonucudur.
 
-::: theorem thm:laur-rational (Küre üzerinde meromorf fonksiyonlar rasyoneldir)
+::: theorem thm:laur-rational (Küre üzerinde meromorf fonksiyonlar rasyoneldir) {lean="none: rests on thm:laur-entire-polynomial"}
 $f$, $\hat{\mathbb{C}}$ üzerinde meromorf olsun. O zaman $f$ bir rasyonel fonksiyondur. Daha açık söylersek, $a_1, \dots, a_k$, $f$'nin $\mathbb{C}$ içindeki kutupları, $P_j$, $f$'nin $a_j$ noktasındaki esas kısmı ve $P_\infty$, $f$'nin $\infty$ noktasındaki esas kısmı olsun. O zaman öyle bir $c$ sabiti vardır ki
 $$ f(z) = c + P_\infty(z) + \sum_{j = 1}^{k} P_j(z) . $$ {#eq:laur-rational}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Siklotomik yan kümeler ve x^n - 1'in çarpanları"
 source: content/D5-coding-theory/05-finite-fields-coding/03-ffc-cyclotomic.md
-source_hash: "bef6a6a0"
+source_hash: "ff19a6f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bir çember üzerinde 15 modülündeki (solda) ve 23 modülündeki (sağda) kala
 
 $q$'nun $n$ modülündeki mertebesi, $q^m \equiv 1 \pmod n$ olan en küçük $m \ge 1$'dir. $n = 1$ için 1'dir.
 
-::: proposition prop:ffc-xn-splits (Polinomun parçalandığı yer)
+::: proposition prop:ffc-xn-splits (Polinomun parçalandığı yer) {lean="none: needs an element of order n in the extension field and the subfields of a finite field for the order of q modulo n; the proof is long"}
 $\gcd(n, q) = 1$ olsun ve $m$, $q$'nun $n$ modülündeki mertebesi olsun. $k \ge 1$ için $x^n - 1$, ancak ve ancak $m$, $k$'yi bölüyorsa $\mathbb{F}_{q^k}$ üzerinde doğrusal çarpanların bir çarpımıdır. Bu durumda $\mathbb{F}_{q^k}$'nin, mertebesi $n$ olan bir $\alpha$ elemanı vardır ve
 $$ x^n - 1 = \prod_{i=0}^{n-1} (x - \alpha^i) . $$ {#eq:ffc-xn-linear}
 :::
@@ -54,7 +54,7 @@ Tersine, $x^n - 1$, $\mathbb{F}_{q^k}$ üzerinde parçalansın. $n x^{n-1}$ tür
 
 $\mathbb{F}_{q^m}$'de mertebesi $n$ olan bir $\alpha$ elemanını sabitleyin ve $M_s$, $\alpha^s$'nin $\mathbb{F}_q$ üzerindeki minimal polinomu olsun.
 
-::: proposition prop:ffc-coset-degree (Derece, yan kümenin büyüklüğüdür)
+::: proposition prop:ffc-coset-degree (Derece, yan kümenin büyüklüğüdür) {lean="none: needs the minimal polynomials of the powers of an element of order n and their conjugates under the Frobenius map; the proof is long"}
 $M_s$'nin kökleri, her biri bir kez olmak üzere, $i \in K_s$ olan $\alpha^i$'lerdir. Demek ki $\deg M_s = |K_s|$'dir. Bu sayı, $q$'nun $n/\gcd(n, s)$ modülündeki mertebesidir ve $m$'yi böler.
 :::
 
@@ -62,7 +62,7 @@ $M_s$'nin kökleri, her biri bir kez olmak üzere, $i \in K_s$ olan $\alpha^i$'l
 $\alpha^s$'nin $\mathbb{F}_q$ üzerindeki eşlenikleri $\alpha^{s}, \alpha^{qs}, \alpha^{q^2 s}, \dots$'dir. $\alpha$'nın mertebesi $n$ olduğu için bunların ikisi, ancak ve ancak üsleri $n$ modülünde aynıysa eşittir. Demek ki ilk iddia @eq:ffc-minpoly eşitliğidir. $K_s$'nin büyüklüğü, $s(q^d - 1) \equiv 0 \pmod n$ olan en küçük $d \ge 1$'dir. Bu denklik, $n/\gcd(n, s)$'nin $q^d - 1$'i böldüğünü söyler. $d = m$ için sağlanır, dolayısıyla en küçük $d$, $m$'yi böler.
 :::
 
-::: theorem thm:ffc-xn-factor (x^n - 1'in çarpanlara ayrılışı)
+::: theorem thm:ffc-xn-factor (x^n - 1'in çarpanlara ayrılışı) {lean="none: rests on prop:ffc-coset-degree"}
 $S$, $q$'nun $n$ modülündeki her siklotomik yan kümesinden birer eleman içersin. O zaman
 $$ x^n - 1 = \prod_{s \in S} M_s , $$
 ve $M_s$'ler $\mathbb{F}_q$ üzerinde birbirinden farklı monik indirgenemez polinomlardır. Demek ki indirgenemez çarpanların sayısı yan kümelerin sayısıdır.

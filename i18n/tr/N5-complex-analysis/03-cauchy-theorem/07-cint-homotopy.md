@@ -1,7 +1,7 @@
 ---
 title: Homotopi
 source: content/N5-complex-analysis/03-cauchy-theorem/07-cint-homotopy.md
-source_hash: "7a1b0072"
+source_hash: "8f3ff67e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $\mathbb{C} \setminus \{0\}$ içinde, $\gamma_0(s) = (1 + 0.4 \cos 6\pi s) e^{2\
 
 ## Homotopik eğriler aynı integrali verir
 
-::: theorem thm:cint-homotopy (Homotopik eğriler için Cauchy teoremi)
+::: theorem thm:cint-homotopy (Homotopik eğriler için Cauchy teoremi) {lean="none: Mathlib has no homotopy form of the theorem of Cauchy"}
 $U$ açık ve $f$, $U$ üzerinde holomorf olsun. $\gamma_0$ ve $\gamma_1$, $U$ içinde homotopik olan kapalı parçalı pürüzsüz eğriler olsun. O zaman şu eşitlik geçerlidir:
 $$ \oint_{\gamma_0} f(z) \, dz = \oint_{\gamma_1} f(z) \, dz . $$ {#eq:cint-homotopy}
 :::
@@ -72,7 +72,7 @@ $U$ içindeki her kapalı eğri $U$ içinde sıfır-homotopik ise $U$ bölgesine
 
 Her yıldız biçimli bölge basit bağlantılıdır. $U$, $c$ noktasına göre yıldız biçimliyse ve $\gamma$, $U$ içinde kapalı bir eğriyse, $H(s, t) = (1 - t) \gamma(s) + t c$ noktası $\gamma(s)$ ile $c$ arasındaki doğru parçası üzerindedir, dolayısıyla $U$ içindedir. Bu; diskleri, yarı düzlemleri, dışbükey bölgeleri ve yarıklı düzlem $\mathbb{C} \setminus (-\infty, 0]$'yı kapsar. Basit bağlantılı bir bölgenin, sürekli ve sürekli tersi olan bir dönüşümle görüntüsü yine basit bağlantılıdır: homotopiyi dönüşümle bileştirin.
 
-::: theorem thm:cint-simply-connected (Basit bağlantılı bölgeler için Cauchy teoremi)
+::: theorem thm:cint-simply-connected (Basit bağlantılı bölgeler için Cauchy teoremi) {lean="none: rests on thm:cint-homotopy"}
 $U$ basit bağlantılı bir bölge ve $f$, $U$ üzerinde holomorf olsun. O zaman $U$ içindeki her kapalı parçalı pürüzsüz $\gamma$ eğrisi için $\oint_\gamma f(z) \, dz = 0$ olur ve $f$'nin $U$ üzerinde bir ilkeli vardır.
 :::
 

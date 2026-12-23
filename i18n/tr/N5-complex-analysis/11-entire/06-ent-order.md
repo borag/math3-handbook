@@ -1,7 +1,7 @@
 ---
 title: Tam fonksiyonun mertebesi
 source: content/N5-complex-analysis/11-entire/06-ent-order.md
-source_hash: "302b7a01"
+source_hash: "6ec974f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Sabit olmayan bir $f$ için [[liouville-theorem]] gereğince $M(r) \to \infty$ o
 $$ \rho = \limsup_{r \to \infty} \frac{\log \log M(r)}{\log r} . $$ {#eq:ent-order-limsup}
 Gerçekten, $M(r) \le e^{r^{\lambda}}$ koşulu $\log \log M(r) \le \lambda \log r$ demektir. Yani mertebe, büyük $r$ için $\log \log M(r)$ değerinin $\log r$'ye göre eğimidir. @fig:ent-order içindeki resim bunu gösteriyor.
 
-::: proposition prop:ent-order-examples (Bazı tam fonksiyonların mertebeleri)
+::: proposition prop:ent-order-examples (Bazı tam fonksiyonların mertebeleri) {lean="none: needs a separate growth estimate for each of the functions; the proof is long"}
 1. Bir polinomun mertebesi $0$'dır.
 2. Her $k \ge 1$ tam sayısı için $e^{z^k}$ fonksiyonunun mertebesi $k$'dir. $\sin z$ ve $\cos z$ fonksiyonlarının mertebesi $1$'dir.
 3. $\cos \sqrt{z} = \sum_{n \ge 0} \frac{(-1)^n z^n}{(2n)!}$ bir tam fonksiyondur ve mertebesi $\frac{1}{2}$'dir.
@@ -59,7 +59,7 @@ $|a_n| \to \infty$ olacak şekilde $a_1, a_2, \dots$ sıfırdan farklı karmaş�
 
 $\sin z$ fonksiyonunun sıfırlarının, yani $k \ne 0$ için $k\pi$ noktalarının yakınsaklık üssü $1$'dir. $\cos \sqrt{z}$ fonksiyonunun $((k + \frac{1}{2})\pi)^2$ sıfırlarının üssü $\frac{1}{2}$'dir, çünkü $\sum k^{-2s}$ serisi ancak ve ancak $s > \frac{1}{2}$ ise yakınsar. $\log n$ sayılarının üssü $\infty$'dur.
 
-::: proposition prop:ent-zero-count (Sonlu mertebeli fonksiyonların sıfırları)
+::: proposition prop:ent-zero-count (Sonlu mertebeli fonksiyonların sıfırları) {lean="none: needs a count of the zeros by the formula of Jensen and a sum by parts; the proof is long"}
 $f$, $f(0) \ne 0$ olan, sonlu $\rho$ mertebesinde bir tam fonksiyon olsun. $a_1, a_2, \dots$ da onun sıfırları olsun ve her sıfır mertebesi kadar tekrarlansın. $\varepsilon > 0$ olsun. O zaman:
 
 1. Büyük her $r$ için $n(r) \le r^{\rho + \varepsilon}$;

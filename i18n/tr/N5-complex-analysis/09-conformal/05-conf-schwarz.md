@@ -1,7 +1,7 @@
 ---
 title: Schwarz lemması
 source: content/N5-complex-analysis/09-conformal/05-conf-schwarz.md
-source_hash: "e2754a35"
+source_hash: "9bb693a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $|z| = 0.3, 0.6, 0.9$ çemberleri (kesikli) ve bunların $f(z) = z \frac{z + 0.5
 
 ## Diskin otomorfizmaları
 
-::: theorem thm:conf-disc-automorphisms (Diskin otomorfizmaları)
+::: theorem thm:conf-disc-automorphisms (Diskin otomorfizmaları) {lean="none: needs the lemma of Schwarz for a map and for its inverse and the case of equality; the proof is long"}
 $\mathbb{D}$'nin otomorfizmaları şu dönüşümlerdir:
 $$ f(z) = e^{i\theta} \frac{z - a}{1 - \bar a z} , \qquad a \in \mathbb{D}, \quad \theta \in \mathbb{R} . $$ {#eq:conf-disc-automorphisms}
 Özel olarak $\mathbb{D}$'nin her otomorfizması bir Möbius dönüşümüdür ve $0$'ı sabit tutan bir otomorfizma bir dönmedir.

@@ -1,7 +1,7 @@
 ---
 title: "Uygulamada çizgeler üzerindeki kodlar"
 source: content/D5-coding-theory/12-expander-codes/07-expc-limits.md
-source_hash: "6c6ac535"
+source_hash: "f83d389a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bu bölümün genişletici kodlarının doğrusal bir çözücüsü vardır, ama onları bir matrisle, ikinci dereceden bir maliyetle kodlarız. D. A. Spielman bu boşluğu kapattı. Çizgeleri katmanlar halinde birleştirdi; böylece bir katmanın denetim harfleri başka bir katmanınkileri korur.
 
-::: proposition prop:expc-spielman (İki yön için de doğrusal zaman, ispatsız)
+::: proposition prop:expc-spielman (İki yön için de doğrusal zaman, ispatsız) {lean="none: the codes of Spielman are not in Mathlib; the book gives no proof"}
 Oranı $1/4$ olan ve uzunlukları sonsuza ıraksayan, şu özellikleri taşıyan bir ikili doğrusal kod ailesi vardır. Kodlar polinom zamanda kurulabilir. Kodlama ve çözme $O(n)$ işlem gerektirir ve çözücü, sabit bir $\varepsilon > 0$ için, en çok $\varepsilon n$ hatadan oluşan her örüntüyü düzeltir.
 :::
 

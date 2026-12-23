@@ -1,7 +1,7 @@
 ---
 title: "Genişlemeden uzaklık"
 source: content/D5-coding-theory/12-expander-codes/04-expc-distance.md
-source_hash: "09abe406"
+source_hash: "a396b338"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $d$ sınırı çözücü için önemlidir: bir denetimdeki işi sınırlar. Uzak
 
 @thm:expc-random teoreminin rastgele çizgesinde bir denetimin derecesi büyük olabilir. Böyle denetimleri böleriz.
 
-::: proposition prop:expc-good (Genişletici kodlar asimptotik olarak iyidir)
+::: proposition prop:expc-good (Genişletici kodlar asimptotik olarak iyidir) {lean="none: rests on thm:expc-random"}
 $0 < R < 1$ olsun. Şu özelliği taşıyan bir $\gamma > 0$ ve bir $d$ vardır. Yeterince büyük her $n$ için, $n$ konumlu ve denetimlerinin derecesi en çok $d$ olan bir $G$ $(5, \gamma, 3/4)$ iki parçalı genişleticisi vardır ve $C(G)$'nin oranı en az $R$'dir. Bu kodlar asimptotik olarak iyi bir aile oluşturur.
 :::
 

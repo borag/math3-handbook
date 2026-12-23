@@ -1,14 +1,14 @@
 ---
 title: "Başka mükemmel kod yoktur"
 source: content/D5-coding-theory/03-hamming-golay/07-hgol-perfect.md
-source_hash: "eb0dec38"
+source_hash: "1b71bbda"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 İki ailemiz ve iki istisnamız var. Alfabenin büyüklüğü bir asal kuvveti olduğunda, daha fazlasını arama işi tamamlanmıştır.
 
-::: theorem thm:hgol-perfect-classification (Mükemmel kodların parametreleri)
+::: theorem thm:hgol-perfect-classification (Mükemmel kodların parametreleri) {lean="none: the theorem of Tietavainen and van Lint is not in Mathlib; the proof is long"}
 $q$ bir asal kuvveti ve $C$, $q$ harfli bir alfabe üzerinde, uzunluğu $n$ olan bir mükemmel kod olsun. $C$'nin aşikâr olmadığını varsayın: en az iki kelimesi vardır, bütün uzay değildir ve, denklik farkıyla, uzunluğu tek sayı olan bir ikili tekrar kodu değildir. O zaman uzunluğu, kelime sayısı ve en küçük uzaklığı $(n, M, d)$ şunlardan birininkidir:
 
 1. bir Hamming kodu: $r \ge 2$ ile $n = (q^r - 1)/(q - 1)$, $M = q^{n-r}$ ve $d = 3$;

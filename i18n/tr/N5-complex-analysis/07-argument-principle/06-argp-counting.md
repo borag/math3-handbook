@@ -1,7 +1,7 @@
 ---
 title: Sayma ve sıfırları bulma
 source: content/N5-complex-analysis/07-argument-principle/06-argp-counting.md
-source_hash: "1629280a"
+source_hash: "789bb7de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Argüman ilkesi, sıfırların sayısını bir integrale ya da bir eğri boyunca
 
 ## Sıfırların kuvvet toplamları
 
-::: theorem thm:argp-power-sums (Sıfırlar üzerinden toplamlar)
+::: theorem thm:argp-power-sums (Sıfırlar üzerinden toplamlar) {lean="none: rests on thm:argp-argument-principle"}
 $f$ ve $g$, $U$ açık kümesinde holomorf olsun. $\gamma$, $\bar D \subseteq U$ olacak biçimde sınırlı bir $D$ bölgesinin çevresinde bir kez dolanan kapalı bir eğri olsun. $f$'nin $\gamma^*$ üzerinde sıfırı olmadığını varsayalım ve $z_1, \dots, z_N$, $f$'nin $D$ içindeki sıfırları olsun; sıfırlar mertebelerine göre tekrarlanır. O zaman
 $$ \frac{1}{2\pi i} \oint_\gamma g(z) \, \frac{f'(z)}{f(z)} \, dz = \sum_{j = 1}^{N} g(z_j) . $$ {#eq:argp-sums}
 Özel olarak, $s_p = z_1^p + \dots + z_N^p$ kuvvet toplamları için $s_p = \frac{1}{2\pi i} \oint_\gamma z^p f'(z)/f(z) \, dz$ olur ve $s_0 = N$'dir.

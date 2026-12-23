@@ -1,7 +1,7 @@
 ---
 title: "Reed-Muller kodları neler yapabilir"
 source: content/D5-coding-theory/09-reed-muller/07-rmc-limits.md
-source_hash: "f84a166a"
+source_hash: "0623b481"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ En küçük uzaklık en kötü örüntü hakkındadır. Rastgele hataları olan 
 
 @def:chan-bsc içindeki ikili silinti kanalını alın; bu kanal her harfi $p$ olasılıkla siler. Kod doğrusaldır, dolayısıyla alıcı, silinen harfler için doğrusal denklemler çözer (@exr:chan-bec-linear). Çözme yalnızca denklemlerin birden çok çözümü varsa başarısız olur. @exr:chan-shannon-bec gereğince $1 - p$'nin altındaki her oran için, başarısızlık olasılığı 0'a yakınsayan kodlar vardır. Reed-Muller kodları da bunu yapar.
 
-::: proposition prop:rmc-capacity (Silinti kanalında Reed-Muller kodları)
+::: proposition prop:rmc-capacity (Silinti kanalında Reed-Muller kodları) {lean="none: the theorem of Kudekar and others uses sharp thresholds of monotone sets, which Mathlib does not have"}
 $0 \le p < 1$ olsun. Her $m \ge 1$ için, $\operatorname{RM}(r_m, m)$ kodlarının oranları bir $R < 1 - p$ sayısına yakınsayacak biçimde, $0 \le r_m \le m$ olan bir $r_m$ mertebesi seçin. $\operatorname{RM}(r_m, m)$'nin bir kelimesini, silinti olasılığı $p$ olan ikili silinti kanalından gönderin. O zaman, ulaşan harflerin kelimeyi belirlememesi olasılığı $m \to \infty$ için 0'a yakınsar.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Dal kesimleri
 source: content/N5-complex-analysis/06-residues/06-res-branch.md
-source_hash: "73fdbe28"
+source_hash: "42fd60bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \lim_{y \to 0^+} (x + iy)^{a-1} = x^{a-1} , \qquad \lim_{y \to 0^-} (x + iy)^
 $\varepsilon = 0.35$, $R = 2$ ve $[0, \infty)$ kesimi çevresinde $2\delta = 0.16$ genişliğinde bir aralıkla anahtar deliği konturu ve $\frac{z^{a-1}}{1 + z}$ fonksiyonunun $-1$ kutbu. Üst kenarda $z^{a-1}$, $x^{a-1}$'e yakındır. Alt kenarda ise $x^{a-1} e^{2\pi i a}$'ya yakındır.
 :::
 
-::: proposition prop:res-keyhole (Bir beta integrali)
+::: proposition prop:res-keyhole (Bir beta integrali) {lean="none: needs a change of variables in an improper integral from the beta function of Mathlib; the proof is long"}
 $0 < a < 1$ için
 $$ \int_0^\infty \frac{x^{a-1}}{1 + x} \, dx = \frac{\pi}{\sin \pi a} . $$ {#eq:res-keyhole}
 :::

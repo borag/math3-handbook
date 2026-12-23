@@ -1,7 +1,7 @@
 ---
 title: Düzlemde fizik
 source: content/N5-complex-analysis/08-harmonic/07-harm-physics.md
-source_hash: "1bde637d"
+source_hash: "3b8999ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$ Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2} = \frac{1}{\pi} \operatorname{Im} 
 Üst yarı düzlemin $Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2}$ Poisson çekirdeği, $-3 \le x \le 3$ ve $y = 0.25$, $0.5$, $1$ yükseklikleri için. Tepe değerleri $1/(\pi y) \approx 1.27$, $0.64$ ve $0.32$'dir. Her eğrinin $\mathbb{R}$ üzerindeki integrali $1$'dir.
 :::
 
-::: proposition prop:harm-half-plane (Yarı düzlemde Dirichlet problemi)
+::: proposition prop:harm-half-plane (Yarı düzlemde Dirichlet problemi) {lean="none: the Poisson integral of the half plane is not in Mathlib; the proof is long"}
 $g$, $\mathbb{R}$ üzerinde sürekli ve sınırlı olsun. O zaman
 $$ u(x + iy) = \int_{-\infty}^{\infty} Q_y(x - t) \, g(t) \, dt = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{y \, g(t)}{(x - t)^2 + y^2} \, dt $$
 fonksiyonu $\mathbb{H}$ üzerinde harmoniktir, $|u| \le \sup |g|$ olur ve $z$, $\mathbb{H}$ içinden $x_0 \in \mathbb{R}$'ye yaklaşırken $u(z) \to g(x_0)$ olur.

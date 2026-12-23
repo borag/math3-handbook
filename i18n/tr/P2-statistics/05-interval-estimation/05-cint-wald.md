@@ -1,14 +1,14 @@
 ---
 title: Olabilirlikten büyük örneklem aralıkları
 source: content/P2-statistics/05-interval-estimation/05-cint-wald.md
-source_hash: "c4b3dd8a"
+source_hash: "5bdb88fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Kesin bir dağılıma sahip pivotlar nadirdir. Bölüm 4, her düzenli modelde yaklaşık bir pivot verir: [[maximum-likelihood-estimator|en çok olabilirlik kestiricisi]] $\hat\theta_n$ yaklaşık olarak normaldir ve varyansı $\frac{1}{n I(\theta)}$'dir (@thm:mle-asymptotic-normal). Bu kısım bu olguyu aralıklara dönüştürür ve parametre değişiminin aralıkları nasıl iyileştirebileceğini gösterir.
 
-::: theorem thm:cint-wald-asymptotic (Wald aralığı)
+::: theorem thm:cint-wald-asymptotic (Wald aralığı) {lean="none: rests on thm:mle-asymptotic-normal"}
 @thm:mle-asymptotic-normal içindeki koşulların geçerli olduğunu varsayın ve [[fisher-information|Fisher bilgisi]] $I$, $\Theta$ üzerinde sürekli ve pozitif olsun. O zaman her $\theta \in \Theta$ için,
 $$ P_\theta\Bigl( \hat\theta_n - \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \le \theta \le \hat\theta_n + \frac{z_{\alpha/2}}{\sqrt{n I(\hat\theta_n)}} \Bigr) \to 1 - \alpha \quad (n \to \infty) . $$
 Olasılıkta $\frac{J_n(\hat\theta_n)}{n} \to I(\theta)$ ise, $n I(\hat\theta_n)$ yerine gözlenen bilgi $J_n(\hat\theta_n)$ konduğunda da aynı sonuç geçerlidir.

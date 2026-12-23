@@ -1,7 +1,7 @@
 ---
 title: "İlkel polinomlar ve logaritmalar"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "83980a83"
+source_hash: "af7cd25e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ $\mathbb{F}_8$'de $g^3 = g + 1$ olsun. O zaman $Z(1), \dots, Z(6)$ sırasıyla $
 
 A5, $\mathbb{F}_2$ üzerindeki bir polinomun yazmacını tanımladı. $\mathbb{F}_q$ üzerinde $f = x^m + f_{m-1} x^{m-1} + \dots + f_0$'ın yazmacında, $\mathbb{F}_q$'nun elemanlarını tutan $m$ hücre vardır. @def:ffld-lfsr tanımındaki gibi, bir $(s_0, \dots, s_{m-1})$ durumu, $s_0 + s_1 x + \dots + s_{m-1} x^{m-1}$'in $f$ modülündeki sınıfıdır. Bir adım onu $x$ ile çarpar. Demek ki yeni $0$. hücre $-f_0 s_{m-1}$, yeni $i \ge 1$ hücresi $s_{i-1} - f_i s_{m-1}$'dir. Bir durumun periyodu, onu geri getiren ve en az 1 olan en küçük adım sayısıdır. @fig:ffc-lfsr bir yazmacı ve onun en uzun döngüsünü gösterir.
 
-::: theorem thm:ffc-lfsr-primitive (Periyodu en uzun olan yazmaçlar)
+::: theorem thm:ffc-lfsr-primitive (Periyodu en uzun olan yazmaçlar) {lean="none: needs the order of a polynomial as the period of every state of its register; the proof is long"}
 $f \in \mathbb{F}_q[x]$, derecesi $m \ge 1$ olan ve $f(0) \ne 0$ olan monik bir polinom olsun. Şunlar denktir:
 
 1. $f$ ilkeldir;

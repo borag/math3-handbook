@@ -1,7 +1,7 @@
 ---
 title: "Nitel öngörücüler ve etkileşimler"
 source: content/C5-data-analysis/02-linear-models/04-linm-categorical.md
-source_hash: "01d693a3"
+source_hash: "d1984f15"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Serbestlik dereceleri $(2, 386)$, p-değeri 0.044'tür. Farklı eğimler için k
 
 ## Bir modelin hiyerarşisi
 
-::: proposition prop:linm-interaction (Nitel bir öngörücüyle etkileşimler)
+::: proposition prop:linm-interaction (Nitel bir öngörücüyle etkileşimler) {lean="none: Mathlib has orthogonal projections, but not design matrices built from indicators and interactions, nor the least squares fit of a line to each level"}
 Nitel bir öngörücünün, göstergeleri $d_1, \ldots, d_G$ olan $G$ düzeyi olsun ve $x$ öngörücüsü her düzeyde en az iki değer alsın.
 
 1. $[\mathbf{1} \ d_2 \cdots d_G \ x \ x d_2 \cdots x d_G]$ tasarımının sütun uzayı, $[d_1 \cdots d_G \ x d_1 \cdots x d_G]$ tasarımınınkiyle aynıdır. En küçük kareler uyumu, her düzeyin yalnızca o düzeyin verisine uydurulmuş en küçük kareler doğrusudur.

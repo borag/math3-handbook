@@ -1,7 +1,7 @@
 ---
 title: Argüman ilkesi
 source: content/N5-complex-analysis/07-argument-principle/02-argp-principle.md
-source_hash: "360892a0"
+source_hash: "8f28dc9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $f'/f$ fonksiyonunun rezidüsü, bir sıfırda sıfırın mertebesine, bir kutup
 
 ## Teorem
 
-::: theorem thm:argp-argument-principle (Argüman ilkesi)
+::: theorem thm:argp-argument-principle (Argüman ilkesi) {lean="none: rests on thm:res-residue-theorem"}
 $U$ açık olsun. $f$, $U$ üzerinde meromorf olsun ve $U$'nun hiçbir bileşeninde özdeş olarak $0$ olmasın. $\Gamma$, $U$ içinde, $f$'nin hiçbir sıfırından ve hiçbir kutbundan geçmeyen bir döngü olsun ve her $w \notin U$ için $n(\Gamma, w) = 0$ olsun. O zaman $f$'nin $n(\Gamma, c) \ne 0$ olan yalnızca sonlu sayıda sıfırı ve kutbu $c$ vardır ve
 $$ \frac{1}{2\pi i} \oint_\Gamma \frac{f'(z)}{f(z)} \, dz = \sum_{a} n(\Gamma, a) \, m_a - \sum_{b} n(\Gamma, b) \, m_b , $$ {#eq:argp-principle}
 olur. Burada $a$, $f$'nin sıfırları üzerinden, $b$ ise kutupları üzerinden değişir; $m_a$ ve $m_b$ bunların mertebeleridir.

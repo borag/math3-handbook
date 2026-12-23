@@ -1,7 +1,7 @@
 ---
 title: Glivenko-Cantelli teoremi
 source: content/P2-statistics/01-descriptive-statistics/05-desc-glivenko.md
-source_hash: "2f874052"
+source_hash: "f382362b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Adım 3: limit. $\varepsilon_n$ sayısı, her biri sabit bir noktadaki en çok $
 
 İspat bir hız vermez. @prop:desc-ecdf-moments, tek bir noktada hatanın $\frac{1}{\sqrt n}$ mertebesinde olduğunu söyler. Supremum için bilinmeyen bir sabitle bir sınır 1956'da Aryeh Dvoretzky, Jack Kiefer ve Jacob Wolfowitz'den geldi [@dvoretzky1956]. Pascal Massart en iyi sabiti 1990'da buldu [@massart1990].
 
-::: theorem thm:desc-dkw (Dvoretzky, Kiefer ve Wolfowitz eşitsizliği)
+::: theorem thm:desc-dkw (Dvoretzky, Kiefer ve Wolfowitz eşitsizliği) {lean="none: Mathlib has no inequality of Dvoretzky, Kiefer and Wolfowitz and no empirical process; the proof is long"}
 $X_1, \ldots, X_n$, herhangi bir $F$ dağılım fonksiyonundan alınmış b.a.d. bir örneklem olsun. Her $\varepsilon > 0$ için
 $$ \mathbb{P}\Bigl( \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert > \varepsilon \Bigr) \le 2 e^{-2 n \varepsilon^2} . $$
 :::

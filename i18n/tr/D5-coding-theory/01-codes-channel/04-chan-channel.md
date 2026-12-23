@@ -1,7 +1,7 @@
 ---
 title: "İkili simetrik kanal"
 source: content/D5-coding-theory/01-codes-channel/04-chan-channel.md
-source_hash: "f8c5103d"
+source_hash: "fb3f1804"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Uzunluğu 3 olan tekrar kodu, ancak ve ancak 2 ya da 3 bit çevrilirse başarıs
 
 Daha uzun tekrar kodları daha seyrek başarısız olur (@fig:chan-repetition).
 
-::: proposition prop:chan-repetition (Tekrar, başarısızlığı 0'a götürür)
+::: proposition prop:chan-repetition (Tekrar, başarısızlığı 0'a götürür) {lean="none: the bound for the binomial tail and its limit are not in the module; the proof is long"}
 $0 < p < 1/2$ ve $n = 2m + 1$ olsun. Uzunluğu $n$ olan tekrar kodu, çoğunluk oyuyla şu olasılıkla başarısız olur:
 $$ P_n = \sum_{i=m+1}^{n} \binom{n}{i} p^i (1 - p)^{n - i} \le p \, \bigl(4p(1 - p)\bigr)^m , $$
 ve $m \to \infty$ iken $P_n \to 0$ olur.

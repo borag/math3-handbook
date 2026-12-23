@@ -1,14 +1,14 @@
 ---
 title: "Listeyle çözme kapasitesi"
 source: content/D5-coding-theory/13-list-decoding/03-ldec-capacity.md
-source_hash: "d01dc9ae"
+source_hash: "080c3ef1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Johnson sınırı, uzaklığı verilmiş her kod için geçerlidir ve bazı kodlar çok daha iyisini yapar. Oranı $R$ olan bir kodun kısa listelerinin olabileceği en büyük $\rho$ kesri nedir?
 
-::: theorem thm:ldec-capacity (Rastgele kodların listeleri kısadır)
+::: theorem thm:ldec-capacity (Rastgele kodların listeleri kısadır) {lean="none: rests on thm:chan-ball-entropy"}
 $A$'nın $q \ge 2$ harfi olsun, $0 < \rho < \theta$ ve $0 < \varepsilon < 1 - h_q(\rho)$ olsun. $L = \lceil 1/\varepsilon \rceil$ ve $M = \lceil q^{(1 - h_q(\rho) - \varepsilon)n} \rceil$ yazın. $X_1, \dots, X_M \in A^n$ kelimelerini bağımsız olarak, her birini $A^n$'de düzgün dağılımla seçin. En az $1 - 2q^{-\varepsilon n}$ olasılıkla, yarıçapı $\lfloor \rho n \rfloor$ olan her yuvar $X_i$'yi en çok $L$ tane $i$ indisi için içerir. Bu durumda $\{X_1, \dots, X_M\}$, en az $M/L$ kelimesi olan, $(\rho, L)$-listeyle çözülebilir bir koddur.
 :::
 
@@ -22,7 +22,7 @@ $L \ge 1$ olduğu için kesir en çok 2'dir. $L \ge 1/\varepsilon$ olduğu için
 
 Demek ki büyük $n$ için seçimlerin neredeyse hepsi, oranı en az $1 - h_q(\rho) - \varepsilon - (\log_q L)/n$ olan bir kod verir. Açık bir kod elde etmeyiz. Sonraki önerme, daha yüksek bir oranın olanaksız olduğunu söyler.
 
-::: proposition prop:ldec-capacity-converse (Kapasitenin üstünde bazı listeler uzundur)
+::: proposition prop:ldec-capacity-converse (Kapasitenin üstünde bazı listeler uzundur) {lean="none: rests on thm:chan-ball-entropy"}
 $0 < \rho < \theta$ ve $0 < \varepsilon \le h_q(\rho)$ olsun. Öyle bir $n_0$ vardır ki $n \ge n_0$ için şu geçerlidir. $C \subseteq A^n$'nin en az $q^{(1 - h_q(\rho) + \varepsilon)n}$ kelimesi varsa, yarıçapı $\lfloor \rho n \rfloor$ olan en az bir yuvar en az $q^{\varepsilon n/2}$ kod kelimesi içerir.
 :::
 

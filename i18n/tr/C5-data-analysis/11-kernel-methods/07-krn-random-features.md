@@ -1,7 +1,7 @@
 ---
 title: "Rastgele öznitelikler"
 source: content/C5-data-analysis/11-kernel-methods/07-krn-random-features.md
-source_hash: "47ff9c56"
+source_hash: "89164fd2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kesin bir çekirdek yöntemi, $n = 10^5$ için $10^{10}$ elemanı olan $n \times
 
 $\mathbb{R}^p$ üzerindeki bir çekirdek, Gauss çekirdeği gibi, bir $\kappa$ fonksiyonu için $k(x, y) = \kappa(x - y)$ ise kaydırma altında değişmezdir. Böyle çekirdekler kosinüslerin ortalamalarıdır.
 
-::: proposition prop:krn-bochner (Bochner)
+::: proposition prop:krn-bochner (Bochner) {lean="none: Mathlib has the characteristic functions of measures, but not the theorem of Bochner that every continuous positive definite function is one"}
 $\kappa \colon \mathbb{R}^p \to \mathbb{R}$, $\kappa(0) = 1$ olan sürekli bir çift fonksiyon olsun. O zaman $k(x, y) = \kappa(x - y)$, ancak ve ancak $w \sim P$ için $\kappa(\delta) = \mathbb{E} \cos \langle w, \delta \rangle$ olan, $\mathbb{R}^p$ üzerinde bir $P$ olasılık dağılımı varsa pozitif tanımlı bir çekirdektir.
 :::
 

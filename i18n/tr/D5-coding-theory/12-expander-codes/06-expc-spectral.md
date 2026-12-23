@@ -1,7 +1,7 @@
 ---
 title: "Özdeğerlerden genişleme"
 source: content/D5-coding-theory/12-expander-codes/06-expc-spectral.md
-source_hash: "ea110d29"
+source_hash: "2393d592"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $G$, $N \ge 2$ köşe üzerinde, ilmeksiz ve çoklu ayrıtsız, $d$-düzenli bir
 $$ \lambda = \max(|\lambda_2|, |\lambda_N|) . $$ {#eq:expc-lambda}
 $S$ ve $T$ köşe kümeleri için $e(S, T)$, $s \in S$, $t \in T$ olan ve $st$'nin bir ayrıt olduğu $(s, t)$ ikililerinin sayısı olsun. Demek ki $e(S, S)$, $S$'nin içindeki ayrıtların sayısının iki katıdır.
 
-::: lemma lem:expc-mixing (İki küme arasındaki ayrıtlar)
+::: lemma lem:expc-mixing (İki küme arasındaki ayrıtlar) {lean="none: needs an orthonormal basis of eigenvectors of the adjacency matrix and the second largest absolute eigenvalue; the proof is long"}
 $G$, $N \ge 2$ köşe üzerinde $d$-düzenli bir çizge ve $\lambda$, @eq:expc-lambda eşitliğindeki gibi olsun. Bütün $S$ ve $T$ köşe kümeleri için
 $$ \Bigl| \, e(S, T) - \frac{d|S||T|}{N} \, \Bigr| \le \lambda \sqrt{|S||T|} . $$ {#eq:expc-mixing}
 :::
@@ -60,7 +60,7 @@ for _, check := range inner {
 }
 ```
 
-::: theorem thm:expc-tanner-distance (Ayrıtlar üzerindeki bir kodun oranı ve uzaklığı)
+::: theorem thm:expc-tanner-distance (Ayrıtlar üzerindeki bir kodun oranı ve uzaklığı) {lean="none: rests on lem:expc-mixing"}
 $G$, $d \ge 1$ olmak üzere $N \ge 2$ köşe üzerinde $d$-düzenli bir çizge, $\lambda$ da @eq:expc-lambda eşitliğindeki gibi olsun. İç kodun oranı $r_0 = k_0/d$, göreli uzaklığı $\delta_0 = d_0/d$ ve $n = Nd/2$ olsun. O zaman Tanner kodunun oranı en az $2r_0 - 1$'dir ve sıfırdan farklı her kod kelimesinin ağırlığı en az şudur:
 $$ n \, \delta_0 \Bigl( \delta_0 - \frac{\lambda}{d} \Bigr) . $$ {#eq:expc-tanner-distance}
 :::
@@ -89,7 +89,7 @@ $d$-düzenli bir çizgeye, $d$ ve $-d$ dışındaki her özdeğerinin mutlak de�
 
 G. Zémor bu kodların çözücüsünü iyileştirdi. İki parçalı bir çizge aldı; böylece sol köşelerdeki ayrıtlar ayrıktır, sağ köşelerdekiler de öyle. Bir tur, iç kodu bütün sol köşelerde çözer, sonraki tur bütün sağ köşelerde çözer ve böyle sürer.
 
-::: proposition prop:expc-zemor (Zémor'un çözücüsü, ispatsız)
+::: proposition prop:expc-zemor (Zémor'un çözücüsü, ispatsız) {lean="none: the decoder of Zemor is not in Mathlib; the book gives no proof"}
 $G$, her tarafında $N$ köşe bulunan iki parçalı $d$-düzenli bir çizge ve $\lambda$ onun ikinci en büyük özdeğeri olsun. İç kod ikili ve en küçük uzaklığı $d_0 = \delta_0 d > 3\lambda$ olsun, $0 < \beta < 1$ de sabit olsun. O zaman turları dönüşümlü olan çözücü, $n = Nd$ olmak üzere, hata sayısı en çok aşağıdaki sayı olan her örüntüyü $O(\log n)$ turda düzeltir:
 $$ \beta \, \frac{\delta_0}{2} \Bigl( \frac{\delta_0}{2} - \frac{\lambda}{d} \Bigr) n $$
 Sabit $d$ için bütün turlar birlikte $O(n)$ işlemle yapılabilir.

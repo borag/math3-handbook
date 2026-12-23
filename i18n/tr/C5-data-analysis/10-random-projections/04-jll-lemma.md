@@ -1,7 +1,7 @@
 ---
 title: "Johnson ve Lindenstrauss'un lemması"
 source: content/C5-data-analysis/10-random-projections/04-jll-lemma.md
-source_hash: "7396094d"
+source_hash: "b16b4034"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Lemma
 
-::: theorem thm:jll-lemma (Johnson ve Lindenstrauss)
+::: theorem thm:jll-lemma (Johnson ve Lindenstrauss) {lean="none: the proof rests on the tail bound thm:jll-chi-squared, and Mathlib has no chi-squared law"}
 $0 < \varepsilon < 1$ ve $n \ge 2$ olsun, $x_1, \dots, x_n \in \mathbb{R}^d$ olsun ve $k$ şu koşulu sağlayan bir tam sayı olsun:
 $$ k \ge \frac{4 \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$ {#eq:jll-bound}
 $f$, $k$ satırlı Gauss türünde bir rastgele izdüşüm olsun. O zaman $f$ dönüşümü, en az $1/n$ olasılıkla, her $i$ ve $j$ için @eq:jll-keep koşulunu sağlar. Özel olarak, $\mathbb{R}^d$'den $\mathbb{R}^k$'ye giden ve $n$ noktanın bütün uzaklık karelerini $1 - \varepsilon$ ve $1 + \varepsilon$ çarpanları içinde koruyan en az bir doğrusal dönüşüm vardır.
@@ -40,7 +40,7 @@ Lemma $1/n$ olasılığını vaat eder; bu, bit eşlemler için $1/1797$'dir. On
 
 Noktalara bakan ve doğrusal olması gerekmeyen bir dönüşüm daha az satır kullanabilir miydi? K. Larsen ve J. Nelson, sabit bir çarpan farkıyla, kullanamayacağını ispatladı [@larsen2017].
 
-::: proposition prop:jll-lower-bound (Larsen ve Nelson)
+::: proposition prop:jll-lower-bound (Larsen ve Nelson) {lean="none: the proof of Larsen and Nelson is an encoding argument over a large family of point sets, and Mathlib has no lower bounds of this kind for embeddings"}
 Şu özelliği taşıyan bir $c > 0$ sabiti vardır. $n, d \ge 2$ tam sayılar olsun ve $\min\{n, d\}^{-0.4999} < \varepsilon < 1$ olsun. O zaman $\mathbb{R}^d$'de $n$ noktadan oluşan öyle bir küme vardır ki, bu kümeden $\mathbb{R}^m$'ye giden ve @eq:jll-keep koşulunu sağlayan her $f$ dönüşümü için $m \ge c \, \varepsilon^{-2} \ln n$ olur.
 :::
 

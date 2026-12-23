@@ -1,14 +1,14 @@
 ---
 title: "İkili simetrik kanal için Shannon teoremi"
 source: content/D5-coding-theory/01-codes-channel/06-chan-shannon.md
-source_hash: "145548b0"
+source_hash: "7b6dab1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Tekrar, başarısızlığı ve oranı birlikte küçültür. Shannon 1948'de bu takasın zorunlu olmadığını gösterdi [@shannon1948].
 
-::: theorem thm:chan-shannon-bsc (BSC için Shannon teoremi)
+::: theorem thm:chan-shannon-bsc (BSC için Shannon teoremi) {lean="none: a random code with a concentration bound; Mathlib has no channel coding theorem and the proof is long"}
 $0 \le p < 1/2$ ve $0 < R < 1 - h(p)$ olsun, $\varepsilon > 0$ olsun. Yeterince büyük her $n$ için, uzunluğu $n$ olan, $2^{\lceil Rn \rceil}$ kod kelimeli bir $C$ ikili kodu ve şu özelliğe sahip bir çözücü vardır. Çapraz geçiş olasılığı $p$ olan ikili simetrik kanaldan gönderilen her $c \in C$ kod kelimesi için çözücü $\varepsilon$'dan küçük bir olasılıkla başarısız olur.
 :::
 
@@ -34,7 +34,7 @@ Kodun oranı en az $R$'dir ve başarısızlık olasılığı yalnızca ortalamad
 
 $1 - h(p)$ sınırı aşılamaz. Karşıtı ispatsız veriyoruz; ispatı P5'in (Bilgi Teorisi) karşılıklı bilgisini ve Fano eşitsizliğini kullanır.
 
-::: proposition prop:chan-shannon-converse (Karşıt, ispatsız)
+::: proposition prop:chan-shannon-converse (Karşıt, ispatsız) {lean="none: Mathlib has no mutual information of random variables and no inequality of Fano"}
 $0 \le p \le 1/2$ olsun. $C$, uzunluğu $n$ olan, $R > 0$ olmak üzere $2^{Rn}$ kod kelimeli bir ikili kod olsun; çapraz geçiş olasılığı $p$ olan ikili simetrik kanalda herhangi bir çözücüyle kullanılsın ve bütün kod kelimeleri eşit olasılıklı olsun. O zaman çözücünün başarısız olma olasılığı en az şudur:
 $$ 1 - \frac{1 - h(p)}{R} - \frac{1}{nR} . $$
 :::

@@ -1,7 +1,7 @@
 ---
-title: "T*Q üzerinde Hamilton mekaniği"
+title: "$T^*Q$ üzerinde Hamilton mekaniği"
 source: content/C8-classical-mechanics/07-hamiltonian-mechanics/index.md
-source_hash: "070861c3"
+source_hash: "32c00b4a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "(u | u + v) kuruluşu"
 source: content/D5-coding-theory/09-reed-muller/03-rmc-plotkin.md
-source_hash: "c18262de"
+source_hash: "fbf82570"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Kodlardan biri $\{0\}$ ise uzaklığının anlamı yoktur. $C_2 = \{0\}$ ve $C_1
 
 ## Özyineleme
 
-::: proposition prop:rmc-recursion (Daha kısa olanlardan Reed-Muller kodları)
+::: proposition prop:rmc-recursion (Daha kısa olanlardan Reed-Muller kodları) {lean="none: needs the split of a Boolean polynomial by its last variable and a new numbering of the points of the cube; the proof is long"}
 $1 \le r \le m - 1$ olsun. O zaman $\operatorname{RM}(r, m)$, $C_1 = \operatorname{RM}(r, m - 1)$ ve $C_2 = \operatorname{RM}(r - 1, m - 1)$ için @eq:rmc-uuv kodudur.
 :::
 
@@ -45,7 +45,7 @@ burada $g$ ve $h$, $x_1, \dots, x_{m-1}$ değişkenlerinin polinomlarıdır. O z
 $m \le 5$ için $\operatorname{RM}(r, m)$ kodları. Üçgenin içindeki her kod, üstündeki iki kodun $(u \mid u + v)$ kodudur; $u$ sağdakinden, $v$ soldakinden gelir. Sol kenarda tekrar kodları, sağ kenarda uzayların tamamı vardır.
 :::
 
-::: theorem thm:rmc-distance (En küçük uzaklık)
+::: theorem thm:rmc-distance (En küçük uzaklık) {lean="none: rests on prop:rmc-recursion"}
 $0 \le r \le m$ için $\operatorname{RM}(r, m)$'nin en küçük uzaklığı $2^{m-r}$'dir.
 :::
 
@@ -69,7 +69,7 @@ $f$ ve $g$, $\deg f \le r$ ve $\deg g \le m - r - 1$ olan indirgenmiş polinomla
 
 $m = 2r + 1$ için $m - r - 1 = r$'dir, dolayısıyla $\operatorname{RM}(r, 2r + 1)$ kodu öz-dualdir (@def:lcod-self-dual). $\operatorname{RM}(1, 3)$ ve $\operatorname{RM}(2, 5)$ buna örnektir.
 
-::: proposition prop:rmc-extended-hamming (Genişletilmiş Hamming kodları)
+::: proposition prop:rmc-extended-hamming (Genişletilmiş Hamming kodları) {lean="none: rests on prop:hgol-modify"}
 $m \ge 2$ olsun. O zaman $\operatorname{RM}(m - 2, m)$, ikili $\operatorname{Ham}(m, 2)$ Hamming kodunun genişletilmiş kodudur. Parite biti, 0 noktasındaki harftir.
 :::
 

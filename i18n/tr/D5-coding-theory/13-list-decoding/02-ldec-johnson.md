@@ -1,7 +1,7 @@
 ---
 title: "Johnson sınırı"
 source: content/D5-coding-theory/13-list-decoding/02-ldec-johnson.md
-source_hash: "f8e918fe"
+source_hash: "5488befd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\delta > \theta$ için karekök yoktur. Orada Plotkin sınırı (@thm:cbd-plotk
 $y$ etrafındaki yuvarın yarıçapı en küçük uzaklığın yarısından büyüktür. Birbirinden uzak olan birkaç kod kelimesi içerir. Küçük çemberlerin yarıçapı $d/2$'dir.
 :::
 
-::: theorem thm:ldec-johnson (Johnson sınırı)
+::: theorem thm:ldec-johnson (Johnson sınırı) {lean="none: needs the embedding of the words in a real space and a bound for the sum of the inner products; the proof is long"}
 $C \subseteq A^n$ olsun ve $C$'nin farklı herhangi iki kelimesinin uzaklığının, $1 \le d \le \theta n$ olmak üzere, en az $d$ olduğunu varsayalım. $e \ge 0$, $e/n < J_q(d/n)$ olan bir tam sayı olsun. O zaman her $y \in A^n$ için
 $$ |C \cap B(y, e)| \le \frac{d}{d - 2e + e^2/(\theta n)} \le qdn . $$ {#eq:ldec-johnson}
 :::
@@ -61,7 +61,7 @@ Demek ki en çok $qdn$ kod kelimelik bir liste her zaman uzaklığın yarısınd
 İkili kodlar için Johnson sınırının $J_2(\delta)$ göreli yarıçapı. $\delta/2$ ile $\delta$ arasındadır.
 :::
 
-::: proposition prop:ldec-rs-johnson (Reed-Solomon kodları için yarıçap)
+::: proposition prop:ldec-rs-johnson (Reed-Solomon kodları için yarıçap) {lean="none: rests on thm:ldec-johnson"}
 1. $0 \le \delta \le \theta$ ise $1 - \sqrt{1 - \delta} \le J_q(\delta)$'dır.
 2. $k \ge 2$ olsun. Her $e < n - \sqrt{n(k - 1)}$ için, yarıçapı $e$ olan her yuvar, $d = n - k + 1$ olmak üzere, $\operatorname{RS}_q[n, k]$'nin en çok $qdn$ kod kelimesini içerir.
 :::
@@ -78,7 +78,7 @@ $1 - \sqrt{1 - \delta}$ biçimi $q$'ya bağlı değildir. Oranı $R = k/n$ olan 
 
 Bir kod büyükse en az bir yuvar çok sayıda kod kelimesi içerir ve @thm:ldec-johnson gereğince bu olamaz. Demek ki Bölüm 4'teki @prop:cbd-elias önermesini ispatlayabiliriz.
 
-::: proposition prop:ldec-elias-bassalygo (Elias-Bassalygo sınırı, ispatlı)
+::: proposition prop:ldec-elias-bassalygo (Elias-Bassalygo sınırı, ispatlı) {lean="none: rests on thm:ldec-johnson"}
 $q \ge 2$ ve $0 < \delta < \theta$ olsun. O zaman, @eq:cbd-alpha eşitliğindeki $\alpha_q(\delta)$ ile, $\alpha_q(\delta) \le 1 - h_q(J_q(\delta))$'dır.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Basit bağlantılı bölgeler
 source: content/N5-complex-analysis/10-riemann-mapping/06-rmt-simply-connected.md
-source_hash: "79808c8c"
+source_hash: "4b600382"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bölüm 3, basit bağlantılı bir bölgeyi homotopiyle tanımladı: her kapalı eğri bir noktaya büzülebilir (@def:cint-simply-connected). Başka kitaplarda başka koşullar görülür: dolanım sayıları, ilkeller, logaritmalar. Dönüşüm teoremi bir gerektirmeler döngüsünü tamamlar ve bütün bu koşulların denk olduğunu gösterir.
 
-::: theorem thm:rmt-simply-connected (Basit bağlantılı bölgeler)
+::: theorem thm:rmt-simply-connected (Basit bağlantılı bölgeler) {lean="none: rests on thm:rmt-riemann-mapping"}
 $U \subseteq \mathbb{C}$ bölgesi için aşağıdakiler denktir.
 
 1. $U$ basit bağlantılıdır: $U$ içindeki her kapalı eğri, $U$ içinde sıfır-homotopiktir.

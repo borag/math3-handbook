@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodların sıfırları"
 source: content/D5-coding-theory/06-cyclic-codes/04-cycc-zeros.md
-source_hash: "5a2f8a29"
+source_hash: "71e810bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve üreteç polinomu $g$ olan devirl
 
 $i \in T$ olan $\alpha^i$ elemanlarına $C$'nin sıfırları denir.
 
-::: theorem thm:cycc-zeros (Sıfırlarından kodlar)
+::: theorem thm:cycc-zeros (Sıfırlarından kodlar) {lean="none: rests on prop:ffc-coset-degree"}
 $\gcd(n, q) = 1$ olsun ve $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve tanımlayıcı kümesi $T$ olan devirli bir kod olsun.
 
 1. $T$ kümesi, $q$'nun $n$ modülündeki siklotomik yan kümelerinin bir birleşimidir, $g = \prod_{i \in T} (x - \alpha^i)$ ve $\dim C = n - \lvert T \rvert$'dir.
@@ -34,7 +34,7 @@ Tanımlayıcı küme $\alpha$'ya bağlıdır. $\gcd(u, n) = 1$ olmak üzere $\al
 
 ## Hamming kodları
 
-::: proposition prop:cycc-hamming-cyclic (İkili Hamming kodları devirlidir)
+::: proposition prop:cycc-hamming-cyclic (İkili Hamming kodları devirlidir) {lean="none: rests on thm:cycc-zeros"}
 $m \ge 2$, $n = 2^m - 1$ olsun ve $\alpha$, $\mathbb{F}_{2^m}^\times$ grubunun bir üreteci olsun. Uzunluğu $n$ ve tanımlayıcı kümesi $K_1 = \{1, 2, 4, \dots, 2^{m-1}\}$ olan ikili devirli kod $\operatorname{Ham}(m, 2)$ koduna denktir.
 :::
 
@@ -54,7 +54,7 @@ $\alpha$ bu $g$'nin bir kökü olsun. O zaman kodun tanımlayıcı kümesi $K_1 
 $x^{15} - 1$'in (solda) ve $x^{23} - 1$'in (sağda) $\alpha^i$ köklerinin $i$ üsleri. Dolu noktalar, uzunluğu 15 olan Hamming kodunun ve devirli Golay kodunun tanımlayıcı kümesini oluşturur. Kapalı yol 2 ile çarpar.
 :::
 
-::: proposition prop:cycc-golay-cyclic (İkili Golay kodu devirlidir)
+::: proposition prop:cycc-golay-cyclic (İkili Golay kodu devirlidir) {lean="none: needs an explicit permutation of the 23 positions that maps one code onto the other; it is not in the module"}
 Uzunluğu 23 ve üreteç polinomu @eq:cycc-golay-g içindeki polinom olan ikili devirli kod, @def:hgol-golay tanımındaki $\mathcal{G}_{23}$ Golay koduna denktir.
 :::
 

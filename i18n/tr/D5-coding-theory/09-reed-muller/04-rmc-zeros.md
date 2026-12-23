@@ -1,7 +1,7 @@
 ---
 title: "Polinomların sıfırları"
 source: content/D5-coding-theory/09-reed-muller/04-rmc-zeros.md
-source_hash: "71345f79"
+source_hash: "db62d6d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $2^{m-r}$ uzaklığı polinomlar hakkında bir olgudur: derecesi küçük, sıf�
 
 ## Koordinatları 0 ve 1 olan noktalar
 
-::: proposition prop:rmc-zeros (Küp üzerinde sıfırdan farklı değerler)
+::: proposition prop:rmc-zeros (Küp üzerinde sıfırdan farklı değerler) {lean="none: an induction on the number of the variables of a polynomial that is multilinear; the proof is long"}
 $0 \le r \le m$ ve $F$ bir cisim olsun. $f \ne 0$, $F$ üzerinde $m$ değişkenli, her değişkende derecesi en çok 1 ve toplam derecesi en çok $r$ olan bir polinom olsun. O zaman $f$, $\{0, 1\}^m$'nin $2^{m-r}$ ya da daha çok noktasında sıfırdan farklıdır.
 :::
 
@@ -48,7 +48,7 @@ $m = 4$ ve toplam derece 2 olmak üzere $f = x_1 x_2 + x_3 x_4$ olsun. @prop:rmc
 
 $\operatorname{RM}(r, m)$'nin tanımı $\mathbb{F}_q$ üzerinde de anlamlıdır. Her $x \in \mathbb{F}_q$ için $x^q = x$'tir, dolayısıyla her üssü en çok $q - 1$'e indirgeyebiliriz. Farklı indirgenmiş polinomlar farklı fonksiyonlar verir (@exr:rmc-dim-q). Mertebesi $r$ olan genelleştirilmiş Reed-Muller kodu, toplam derecesi en çok $r$ olan bütün $f$ polinomları için $(f(x))_{x \in \mathbb{F}_q^m}$ kelimelerinden oluşur. Uzunluğu $q^m$'dir. $q = 2$ için $\operatorname{RM}(r, m)$'dir. $m = 1$ ve $r \le q - 1$ için, Bölüm 7'nin $\operatorname{RS}_q[q, r + 1]$ Reed-Solomon kodudur.
 
-::: proposition prop:rmc-grm (Genelleştirilmiş kodların uzaklığı)
+::: proposition prop:rmc-grm (Genelleştirilmiş kodların uzaklığı) {lean="none: the theorem of Kasami, Lin and Peterson on the generalized codes is not in Mathlib; the proof is long"}
 $m \ge 1$ ve $0 \le r < m(q - 1)$ olsun. $a \ge 0$ ve $0 \le b < q - 1$ tam sayılarıyla $r = a(q - 1) + b$ yazın. O zaman $\mathbb{F}_q$ üzerinde $m$ değişkenli, mertebesi $r$ olan genelleştirilmiş Reed-Muller kodunun en küçük uzaklığı şudur:
 $$ d = (q - b) \, q^{m - a - 1} . $$ {#eq:rmc-grm}
 :::

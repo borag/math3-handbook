@@ -1,7 +1,7 @@
 ---
 title: Rezidüler
 source: content/N5-complex-analysis/06-residues/01-res-residues.md
-source_hash: "2837f6f6"
+source_hash: "dd854699"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $g(z) = \pi \cos \pi z$ ve $h(z) = \sin \pi z$ olsun. $h$'nin sıfırları $n$ t
 
 ## Yüksek mertebeden kutuplar
 
-::: proposition prop:res-higher-pole (Mertebesi $m$ olan kutuplarda rezidüler)
+::: proposition prop:res-higher-pole (Mertebesi $m$ olan kutuplarda rezidüler) {lean="none: needs the iterated derivatives of a removable extension and the limit of these derivatives; the proof is long"}
 $f$'nin $a$ noktasında mertebesi $m$ olan bir kutbu varsa,
 $$ \operatorname{Res}(f, a) = \frac{1}{(m - 1)!} \lim_{z \to a} \frac{d^{m-1}}{dz^{m-1}} \big( (z - a)^m f(z) \big) . $$ {#eq:res-higher-pole}
 :::

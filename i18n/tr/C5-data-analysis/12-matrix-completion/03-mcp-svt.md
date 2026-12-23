@@ -1,7 +1,7 @@
 ---
 title: "Tekil değerleri eşiklemek"
 source: content/C5-data-analysis/12-matrix-completion/03-mcp-svt.md
-source_hash: "5d31f0fc"
+source_hash: "7eeda694"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ \mathcal{D}_\lambda(A) = U \operatorname{diag}\big( S_\lambda(\sigma_1), \dot
 
 $\sigma_i = \sigma_{i+1}$ ise tekil değer ayrışımı tek değildir, ama iki değer de aynı miktarda hareket eder, dolayısıyla $\mathcal{D}_\lambda(A)$ seçime bağlı değildir. Rankı, $\lambda$'nın üstündeki $\sigma_i$'lerin sayısıdır ve $\lambda \ge \lVert A \rVert_2$ olduğunda $\mathcal{D}_\lambda(A) = 0$'dır.
 
-::: theorem thm:mcp-svt (Nükleer normun proksimal operatörü)
+::: theorem thm:mcp-svt (Nükleer normun proksimal operatörü) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no singular value thresholding and no nuclear norm"}
 $A \in \mathbb{R}^{m \times n}$ ve $\lambda > 0$ olsun. O zaman $\mathcal{D}_\lambda(A)$,
 $$ \tfrac12 \lVert A - Z \rVert_F^2 + \lambda \lVert Z \rVert_* $$ {#eq:mcp-prox}
 ifadesinin $Z \in \mathbb{R}^{m \times n}$ üzerindeki tek minimum noktasıdır. Demek ki $\mathcal{D}_\lambda = \operatorname{prox}_{\lambda \lVert \cdot \rVert_*}$'dır.

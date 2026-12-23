@@ -1,7 +1,7 @@
 ---
 title: "İzdüşürülmüş bir vektörün uzunluğu"
 source: content/C5-data-analysis/10-random-projections/03-jll-norm.md
-source_hash: "9ffd1ad4"
+source_hash: "2385e8f8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ Q = \frac{\lVert Gx \rVert^2}{\lVert x \rVert^2} = \sum_{i=1}^k \Big( \frac{g
 
 ## Ki-kare ortalamasının kuyruğu
 
-::: theorem thm:jll-chi-squared (Ki-kare ortalamasının kuyrukları)
+::: theorem thm:jll-chi-squared (Ki-kare ortalamasının kuyrukları) {lean="none: Mathlib has moment generating functions and Chernoff bounds, but not the chi-squared law or the moment generating function of the square of a normal variable"}
 $Q \sim \chi^2(k)$ ve $0 < \varepsilon < 1$ olsun. O zaman
 $$ P\big( Q \ge (1 + \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , \qquad P\big( Q \le (1 - \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , $$
 ve dolayısıyla
@@ -66,7 +66,7 @@ Sınır fazla büyüktür ve kesin kuyruğa oranı $k$ ile büyür, ama kesin h�
 
 $R$, bağımsız rastgele işaretlerden oluşan bir $k \times d$ matris olsun. $R$'nin bir $r$ satırı için $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$'dir ve çapraz terimlerin beklenen değeri 0'dır, dolayısıyla $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$ olur. D. Achlioptas, $(r^{\mathsf T} x)^2$'nin moment üreten fonksiyonunun en çok Gauss durumundaki kadar olduğunu ispatladı; bu, aynı üst kuyruğu verir [@achlioptas2003]. Alt kuyruk ayrı bir akıl yürütme gerektirir (@exr:jll-achlioptas, madde 3 ve 4).
 
-::: proposition prop:jll-signs (İşaret matrisleri)
+::: proposition prop:jll-signs (İşaret matrisleri) {lean="none: Mathlib has sub-Gaussian sums, but not the bound on the moments of the squared norm of R x for sign entries by those of a chi-squared variable"}
 $x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ ve $\beta > 0$ olsun ve
 $$ k \ge \frac{(4 + 2\beta) \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$
 olsun. $R$, elemanları bağımsız olan bir $k \times d$ matris olsun. Ya her eleman rastgele bir işarettir ya da her eleman, $1$, $0$ ve $-1$ değerlerini $\frac16$, $\frac23$ ve $\frac16$ olasılıklarıyla alan bir değişkenin $\sqrt{3}$ katıdır. O zaman $x \mapsto Rx/\sqrt{k}$ dönüşümü, en az $1 - n^{-\beta}$ olasılıkla, her $i$ ve $j$ için @eq:jll-keep koşulunu sağlar.

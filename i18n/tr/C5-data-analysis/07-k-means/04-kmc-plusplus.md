@@ -1,7 +1,7 @@
 ---
 title: "k-ortalamalar++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "e10d1785"
+source_hash: "a4d56c4a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ for len(M) < k {
 
 ## Güvence
 
-::: theorem thm:kmc-plusplus (Arthur ve Vassilvitskii)
+::: theorem thm:kmc-plusplus (Arthur ve Vassilvitskii) {lean="none: Mathlib has no model of the k-means++ seeding as a random sequence of centres, over which the proof runs its induction; lem:kmc-uncovered-cluster is stated for one step"}
 $M$, k-ortalamalar++ tohumlamasının $k$ merkezi olsun. O zaman
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::

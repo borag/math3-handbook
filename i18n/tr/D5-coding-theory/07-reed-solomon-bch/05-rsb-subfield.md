@@ -1,7 +1,7 @@
 ---
 title: "Alt cisim alt kodları ve iz"
 source: content/D5-coding-theory/07-reed-solomon-bch/05-rsb-subfield.md
-source_hash: "1f842146"
+source_hash: "7a7f0207"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ C|_{\mathbb{F}_q} = C \cap \mathbb{F}_q^n . $$
 
 Bu, $\mathbb{F}_q$ üzerinde doğrusal bir koddur. $\{0\}$ değilse en küçük uzaklığı en az $C$'ninki kadardır. Ne kadar büyüktür?
 
-::: proposition prop:rsb-subfield-dimension (Bir alt cisim alt kodunun boyutu)
+::: proposition prop:rsb-subfield-dimension (Bir alt cisim alt kodunun boyutu) {lean="none: needs a check matrix that is expanded over the subfield and a rank bound over two fields; the proof is long"}
 $C$, $\mathbb{F}_{q^m}$ üzerinde bir $[n, k]$ kodu olsun. O zaman
 $$ n - m(n - k) \le \dim_{\mathbb{F}_q} C|_{\mathbb{F}_q} \le k . $$ {#eq:rsb-subfield-dimension}
 :::
@@ -28,7 +28,7 @@ $H$, $C$'nin $n - k$ satırlı bir parite denetim matrisi, $\beta_1, \dots, \bet
 Üst sınır için $\mathbb{F}_q^n$'de, $\mathbb{F}_q$ üzerinde bağımsız olan kelimeler alın. Tam büyüklükteki kare alt matrislerden en az birinin determinantı sıfırdan farklıdır ve bu, daha büyük cisimde değişmez. Demek ki kelimeler $C$'de bağımsızdır ve en çok $k$ tanedir.
 :::
 
-::: proposition prop:rsb-bch-subfield (Reed-Solomon kodlarının içindeki BCH kodları)
+::: proposition prop:rsb-bch-subfield (Reed-Solomon kodlarının içindeki BCH kodları) {lean="none: rests on thm:rsb-cyclic-rs"}
 $n = q^m - 1 \ge 2$ olsun, $\alpha$, $\mathbb{F}_{q^m}^\times$ grubunu üretsin ve $2 \le \delta \le n$ olsun. $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve tasarlanan uzaklığı $\delta$ olan BCH kodu, noktaları $1, \alpha, \dots, \alpha^{n-1}$ olan $\operatorname{RS}_{q^m}[n, n - \delta + 1]$'in alt cisim alt kodudur.
 :::
 
@@ -48,7 +48,7 @@ $k = 11$ için $\delta = 5$'tir ve ikili alt kod $[15, 7, 5]$ kodudur. $n - m(n 
 
 $\mathbb{F}_{q^m}$ üzerindeki bir $y = (y_1, \dots, y_n)$ kelimesi için, $\mathbb{F}_{q^m}$'den $\mathbb{F}_q$'ya @eq:ffc-trace içindeki izle, $\operatorname{Tr}(y) = (\operatorname{Tr}(y_1), \dots, \operatorname{Tr}(y_n))$ olsun. $\mathbb{F}_{q^m}$ üzerindeki doğrusal bir $D$ kodu için $\operatorname{Tr}(D) = \{\operatorname{Tr}(y) : y \in D\}$ kümesi $\mathbb{F}_q$ üzerinde doğrusal bir koddur.
 
-::: theorem thm:rsb-delsarte (Delsarte teoremi)
+::: theorem thm:rsb-delsarte (Delsarte teoremi) {lean="none: needs the trace form between the two fields and a dual space argument over both fields; the proof is long"}
 $C$, $\mathbb{F}_{q^m}$ üzerinde uzunluğu $n$ olan doğrusal bir kod olsun. O zaman
 $$ \bigl( C|_{\mathbb{F}_q} \bigr)^{\perp} = \operatorname{Tr}(C^{\perp}) . $$ {#eq:rsb-delsarte}
 Soldaki dual $\mathbb{F}_q^n$'de, sağdaki dual $\mathbb{F}_{q^m}^n$'de alınır.

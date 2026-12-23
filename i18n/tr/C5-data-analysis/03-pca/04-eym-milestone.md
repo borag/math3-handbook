@@ -1,7 +1,7 @@
 ---
 title: "Eckart-Young-Mirsky teoremi"
 source: content/C5-data-analysis/03-pca/04-eym-milestone.md
-source_hash: "510721c4"
+source_hash: "e5483a1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Mirsky'nin pertürbasyon sonucu olan @thm:svdc-mirsky, sınırı tek satırda ve
 
 ## İki sonuç
 
-::: corollary cor:eym-ky-fan (Ky Fan normları)
+::: corollary cor:eym-ky-fan (Ky Fan normları) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no Ky Fan norms and no Eckart-Young theorem"}
 $1 \le j \le \nu$ ve $0 \le k < \nu$ için
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{(j)} = \sigma_{k+1} + \sigma_{k+2} + \dots + \sigma_{k+j} , $$
 burada $i > \nu$ için $\sigma_i = 0$'dır.
@@ -96,7 +96,7 @@ burada $i > \nu$ için $\sigma_i = 0$'dır.
 Ky Fan $j$-normu, $\Phi(x)$ en büyük $j$ tane $\lvert x_i \rvert$'nin toplamı olmak üzere $\Phi(\sigma(A))$'dır. Bu $\Phi$ simetrik bir ayar fonksiyonudur ve @thm:eym-mirsky-approximation uygulanır. $(\sigma_{k+1}, \dots, \sigma_\nu, 0, \dots, 0)$'ın en büyük $j$ elemanı $\sigma_{k+1}, \dots, \sigma_{k+j}$'dir.
 :::
 
-::: corollary cor:eym-nuclear (Nükleer norm ve Schatten normları)
+::: corollary cor:eym-nuclear (Nükleer norm ve Schatten normları) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear or Schatten norms"}
 $0 \le k < \nu$ ve $1 \le p < \infty$ için
 $$ \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_* = \sum_{j > k} \sigma_j , \qquad \min_{\operatorname{rank} B \le k} \lVert A - B \rVert_{S_p} = \Bigl( \sum_{j > k} \sigma_j^p \Bigr)^{1/p} . $$ {#eq:eym-nuclear}
 :::
@@ -109,7 +109,7 @@ Schatten $p$-normu $\sigma(A)$'nın $p$-normudur, yani simetrik bir ayar fonksiy
 
 Minimum noktası tek olmayabilir. $A = \operatorname{diag}(2, 1)$ ve $k = 1$ için, $1 \le b \le 3$ olan her $B = \operatorname{diag}(b, 0)$ matrisinde $\lVert A - B \rVert_2 = 1$'dir ve bu en küçük değerdir (@exr:eym-two-norm-unique). $\sigma_k = \sigma_{k+1}$ ise kesik tekil değer ayrışımının kendisi tek değildir. Frobenius normunda teklik yalnızca bu durumda bozulur.
 
-::: theorem thm:eym-frobenius-unique (Frobenius normunda teklik)
+::: theorem thm:eym-frobenius-unique (Frobenius normunda teklik) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no truncation A_k and no Eckart-Young theorem"}
 $1 \le k < \nu$ ve $\sigma_k > \sigma_{k+1}$ olsun. $\operatorname{rank} B \le k$ ve $\lVert A - B \rVert_F = \lVert A - A_k \rVert_F$ ise $B = A_k$'dir.
 :::
 

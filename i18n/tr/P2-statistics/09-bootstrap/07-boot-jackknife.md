@@ -1,7 +1,7 @@
 ---
 title: Jackknife
 source: content/P2-statistics/09-bootstrap/07-boot-jackknife.md
-source_hash: "51ed4dcc"
+source_hash: "f2ac792a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Uyku verisinin birini dışarıda bırakan kestirimleri. Üstte: $\bar x = 1.58$
 
 @fig:boot-jackknife sorunu gösteriyor. Uyku verisinde birini dışarıda bırakan her ortanca 1.3'tür, dolayısıyla $v_J = 0$ olur; bootstrap standart hatası ise 0.229'dur. Nedeni geneldir.
 
-::: proposition prop:boot-jackknife-median (Ortancanın jackknife'ı)
+::: proposition prop:boot-jackknife-median (Ortancanın jackknife'ı) {lean="none: needs the law of the difference of two order statistics of a uniform sample; Mathlib does not have it"}
 $n = 2m$ olsun, $\hat\theta$ ortanca olsun ve $D = X_{(m+1)} - X_{(m)}$ olsun. O zaman $v_J = \frac{n-1}{4} D^2$'dir. $X_i$ değerleri $(0, 1)$ üzerinde düzgün ise $0 \le d \le 1$ için $P(D > d) = (1 - d)^n$ olur ve $n v_J$, ortalaması 1 olan üstel bir $E$ için $\frac{E^2}{4}$'e dağılımda yakınsar. Doğru değer, $\sqrt n (\hat\theta - \frac12)$'nin limit dağılımının varyansı olan $\frac14$ sabitidir.
 :::
 

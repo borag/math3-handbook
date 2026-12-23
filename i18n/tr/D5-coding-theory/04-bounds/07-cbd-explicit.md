@@ -1,14 +1,14 @@
 ---
 title: "Yazılabilen iyi kodlar"
 source: content/D5-coding-theory/04-bounds/07-cbd-explicit.md
-source_hash: "a0e56899"
+source_hash: "d3966c89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Doğrusal kodların büyük bölümü iyidir, ama kısa bir formülle yazabildiğimiz aileler çoğu zaman başarısız olur. Bu kısım önce ilk ailelere, sonra daha iyileri hakkında bilinenlere bakar.
 
-::: proposition prop:cbd-hamming-not-good (Hamming kodları iyi değildir)
+::: proposition prop:cbd-hamming-not-good (Hamming kodları iyi değildir) {lean="none: rests on thm:hgol-hamming-perfect"}
 $q$ bir asal kuvveti olsun. $r \ge 2$ için $H_r$, sütunları $\mathbb{F}_q^r$'de 0'dan geçen her doğrudan alınmış, sıfırdan farklı birer vektör olan bir matris olsun.
 
 1. Denetim matrisleri $H_r$ olan kodlar $q$'lu Hamming kodlarıdır. Bunlarda $n = (q^r - 1)/(q - 1)$, $k = n - r$ ve $d = 3$'tür. Oranları 1'e, göreli uzaklıkları 0'a yakınsar.

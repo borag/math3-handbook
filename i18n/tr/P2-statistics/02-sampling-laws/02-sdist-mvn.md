@@ -1,7 +1,7 @@
 ---
 title: Çok değişkenli normal dağılım
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "f85f3c37"
+source_hash: "99bb2db1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Dolayısıyla $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Ph
 
 $\Sigma$ tekilse $\mathbf{X}$, $\mathbb{R}^p$'nin has bir afin alt uzayında yaşar ve yoğunluğu yoktur. $\Sigma$ pozitif tanımlıysa yoğunluk vardır.
 
-::: proposition prop:sdist-mvn-density (Bir normal vektörün yoğunluğu)
+::: proposition prop:sdist-mvn-density (Bir normal vektörün yoğunluğu) {lean="none: Mathlib has no density of the multivariate Gaussian law; the change of variables by a square root of the covariance matrix is long"}
 $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ olsun ve $\Sigma$ pozitif tanımlı olsun. O zaman $\mathbf{X}$'in yoğunluğu şudur:
 $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})\Big) , \qquad \mathbf{x} \in \mathbb{R}^p . $$ {#eq:sdist-mvn-density}
 :::

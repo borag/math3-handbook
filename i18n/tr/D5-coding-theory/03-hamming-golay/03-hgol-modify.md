@@ -1,7 +1,7 @@
 ---
 title: "Eski kodlardan yeni kodlar"
 source: content/D5-coding-theory/03-hamming-golay/03-hgol-modify.md
-source_hash: "e37be2f9"
+source_hash: "42243b74"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $n \ge 2$ ve $1 \le i \le n$ olsun. $C$'nin $i$ konumundaki **kısaltılmış ko
 Üreteç matrisi sistematik biçimde olan $[7, 4, 3]$ kodu ve üç işlem. Genişletme, her satır toplamını 0 yapan sütunu ekler. 7. konumda delme bir sütunu siler. 1. konumda kısaltma, birinci sütunu ve bu sütunda 1 bulunan tek satırı siler. Silinen hücreler gridir.
 :::
 
-::: proposition prop:hgol-modify (Yeni kodların parametreleri)
+::: proposition prop:hgol-modify (Yeni kodların parametreleri) {lean="none: the parameters of three new codes with several cases for the dimension and the distance; the proof is long"}
 $C$, $k \ge 1$ olan bir $[n, k, d]_q$ kodu ve $1 \le i \le n$ olsun.
 
 1. Genişletilmiş kod, $\widehat{d} = d$ ya da $\widehat{d} = d + 1$ olmak üzere, bir $[n + 1, k, \widehat{d}\,]_q$ kodudur.

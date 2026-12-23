@@ -1,7 +1,7 @@
 ---
 title: "Klasik çok boyutlu ölçekleme"
 source: content/C5-data-analysis/03-pca/06-eym-mds.md
-source_hash: "5adbe296"
+source_hash: "fcfde2fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ Y_k = Q_k \Lambda_k^{1/2} \in \mathbb{R}^{n \times k} . $$ {#eq:eym-mds}
 
 Yönteme klasik ölçekleme ya da klasik MDS de denir. Optimal olması, @thm:eym-mirsky-approximation teoreminin $B$ matrisi için bir durumudur.
 
-::: theorem thm:eym-mds-optimal (Klasik ölçekleme optimaldir)
+::: theorem thm:eym-mds-optimal (Klasik ölçekleme optimaldir) {lean="none: Mathlib has no Eckart-Young theorem for the best approximation of low rank in the Frobenius norm, on which classical scaling rests"}
 @def:eym-classical-mds tanımının koşullarında, rankı en çok $k$ olan bütün simetrik pozitif yarı tanımlı $n \times n$ matrisler $G$ arasında $\lVert B - G \rVert_F$'yi en küçük yapan matris $G = Y_k Y_k^{\mathsf T}$'dir ve
 $$ \min_G \lVert B - G \rVert_F^2 = \sum_{j > k} \lambda_j^2 . $$ {#eq:eym-mds-optimal}
 $D$, bir $X$ veri matrisinin satırlarının uzaklıklarının karelerini tutuyorsa $B = X_c X_c^{\mathsf T}$'dir ve $Y_k$, $U_k \Sigma_k = X_c V_k$ temel skorlarını verir. $\sigma_1 > \dots > \sigma_k > \sigma_{k+1}$ ise ikisi, sütunların işaretleri farkıyla aynıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal programlama sınırı"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "d683ffe8"
+source_hash: "4f2bd8dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = 
 
 Demek ki bilinmeyen $A_d, \dots, A_n$ sayıları doğrusal eşitsizlikler sağlar. Bir doğrusal program, doğrusal eşitsizlikler altında doğrusal bir fonksiyonun, burada bu sayıların toplamının, maksimumunu bulur.
 
-::: theorem thm:macw-lp (Delsarte'ın doğrusal programlama sınırı)
+::: theorem thm:macw-lp (Delsarte'ın doğrusal programlama sınırı) {lean="none: rests on prop:macw-orthogonality"}
 $q \ge 2$ ve $1 \le d \le n$ olsun.
 
 1. $A_q(n, d)$, şu eşitsizlikleri sağlayan bütün $x_i \ge 0$ gerçek sayıları üzerinden $1 + x_d + \dots + x_n$'nin en büyük değerinden büyük değildir:
@@ -90,7 +90,7 @@ $(24, 8)$ için sınır $\mathcal{G}_{24}$'ün büyüklüğüdür, dolayısıyla
 
 Her $n$ için bir $\beta$ seçimi bir eğri verir. R. J. McEliece ve ortak yazarları $q = 2$ için iki tane buldu. Birincisi @prop:cbd-mrrw önermesindedir, ikincisi en az onun kadar iyidir.
 
-::: proposition prop:macw-mrrw (McEliece, Rodemich, Rumsey ve Welch'in ikinci sınırı, ispatsız)
+::: proposition prop:macw-mrrw (McEliece, Rodemich, Rumsey ve Welch'in ikinci sınırı, ispatsız) {lean="none: the second linear programming bound of McEliece, Rodemich, Rumsey and Welch is not in Mathlib; the book gives no proof"}
 $h$ ikili entropi fonksiyonu olmak üzere, $0 \le s \le 1$ için $g(s) = h\bigl( \frac{1}{2} (1 - \sqrt{1 - s}) \bigr)$ olsun. $0 < \delta < 1/2$ için
 $$ \alpha_2(\delta) \le \min_{0 \le u \le 1 - 2\delta} \bigl( 1 + g(u^2) - g(u^2 + 2\delta u + 2\delta) \bigr) . $$ {#eq:macw-mrrw}
 :::

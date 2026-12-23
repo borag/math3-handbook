@@ -1,7 +1,7 @@
 ---
 title: Rezidü teoremi
 source: content/N5-complex-analysis/06-residues/02-res-theorem.md
-source_hash: "d909797f"
+source_hash: "0e54b035"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cauchy teoreminin genel biçimi (@thm:cint-general), bir holomorf fonksiyonun bi
 
 ## Teorem
 
-::: theorem thm:res-residue-theorem (Rezidü teoremi)
+::: theorem thm:res-residue-theorem (Rezidü teoremi) {lean="none: Mathlib has no residue theorem for cycles"}
 $U \subseteq \mathbb{C}$ açık olsun, $S = \{a_1, \dots, a_k\}$ kümesi $U$'nun sonlu bir alt kümesi olsun ve $f$ fonksiyonu $U \setminus S$ üzerinde holomorf olsun. $\Gamma$, $U \setminus S$ içinde bir döngü olsun ve her $w \notin U$ için $n(\Gamma, w) = 0$ olsun. O zaman
 $$ \oint_\Gamma f(z) \, dz = 2\pi i \sum_{j=1}^{k} n(\Gamma, a_j) \operatorname{Res}(f, a_j) . $$ {#eq:res-residue-theorem}
 :::
@@ -34,7 +34,7 @@ Bölüm 4'teki integral formülü özel bir durumdur. $f$ fonksiyonu $U$ üzerin
 
 ## Küre üzerinde rezidüler
 
-::: theorem thm:res-sphere-sum (Bütün rezidülerin toplamı)
+::: theorem thm:res-sphere-sum (Bütün rezidülerin toplamı) {lean="none: rests on thm:res-residue-theorem"}
 $f$ fonksiyonu, $a_1, \dots, a_k$ noktaları dışında $\mathbb{C}$ üzerinde holomorf olsun. O zaman
 $$ \sum_{j=1}^{k} \operatorname{Res}(f, a_j) + \operatorname{Res}(f, \infty) = 0 . $$ {#eq:res-sphere-sum}
 :::

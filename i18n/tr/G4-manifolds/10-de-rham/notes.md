@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/G4-manifolds/10-de-rham/notes.md
-source_hash: "17285a56"
+source_hash: "e3cf85bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Weil, 1952'de de Rham teoreminin iyi örtüyle ispatını verdi [@weil1952]. Bun
 
 ## Buradan nereye
 
-Bölüm 11, kapalı formların yeniden ortaya çıktığı distribüsyonları ve yapraklanmaları ele alır: bir $\ker\theta$ düzlem alanı, $\theta \wedge d\theta = 0$ olduğunda integrallenebilirdir. Bölüm 12, Cartan'ın bulduğu gibi, kompakt bağlantılı bir Lie grubunun de Rham gruplarının değişmez formlarından geldiğini söyler ve bu grupları $T^n$ ile $S^3$ için hesaplar. Riemann geometrisi hakkındaki G8, Hodge teoremini ispatlar: kompakt ve yönlendirilmiş bir Riemann manifoldunun her sınıfında tek bir harmonik form vardır. G11, eğrilik formlarının de Rham sınıflarını, yani karakteristik sınıfları ve @eq:drc-gauss-bonnet-class eşitliğinin bütün çift boyutlara genellemesini kullanır.
+Bölüm 11, kapalı formların yeniden ortaya çıktığı distribüsyonları ve yapraklanmaları ele alır: bir $\ker\theta$ düzlem alanı, $\theta \wedge d\theta = 0$ olduğunda integrallenebilirdir. Bölüm 12, Cartan'ın bulduğu gibi, kompakt bağlantılı bir Lie grubunun de Rham gruplarının değişmez formlarından geldiğini söyler ve bu grupları $T^n$ ile $S^3$ için hesaplar. Hodge teoremi, kompakt bir Riemann manifoldunun her sınıfında tam olarak bir harmonik form bulunduğunu söyler. Riemann geometrisi hakkındaki G8 bu teoremi ifade eder ve her sınıfta en çok bir harmonik form bulunduğunu ispatlar. Geri kalanını, planlanan G15 cildi ispatlar. G11, eğrilik formlarının de Rham sınıflarını, yani karakteristik sınıfları ve @eq:drc-gauss-bonnet-class eşitliğinin bütün çift boyutlara genellemesini kullanır.
 
 ## Başka kitaplar
 

@@ -1,7 +1,7 @@
 ---
 title: Kararlılık
 source: content/N5-complex-analysis/07-argument-principle/07-argp-stability.md
-source_hash: "be2208fa"
+source_hash: "87661906"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $y''' + a y'' + b y' + c y = 0$ doğrusal diferansiyel denkleminin, $p(z) = z^3 
 
 ## Sanal eksen boyunca argüman değişimi
 
-::: proposition prop:argp-imaginary-axis (Sanal eksen boyunca argüman)
+::: proposition prop:argp-imaginary-axis (Sanal eksen boyunca argüman) {lean="none: needs a continuous argument along the axis and a sum over the zeros; the proof is long"}
 $p$, sanal eksen üzerinde sıfırı olmayan, derecesi $n$ olan bir polinom olsun. Sol yarı düzlemde $L$, sağ yarı düzlemde $R$ sıfırı bulunsun (mertebeleriyle sayılarak). $y$, $-\infty$'dan $\infty$'a giderken $p(iy)$'nin sürekli bir argümanı $\pi (L - R)$ kadar artar.
 :::
 
@@ -35,7 +35,7 @@ Kararlı üçüncü derece polinomda, $1 - 2y^2$ gerçek kısmının ve $2y - y^
 $a_0 > 0$ olan gerçek katsayılı $p(z) = a_0 z^n + a_1 z^{n - 1} + \dots + a_n$ polinomu için Hurwitz matrisi, elemanları $h_{ij} = a_{2j - i}$ olan $n \times n$ boyutlu $H$ matrisidir. Burada $k < 0$ ve $k > n$ için $a_k = 0$ alınır. $n = 3$ için,
 $$ H = \begin{pmatrix} a_1 & a_3 & 0 \\ a_0 & a_2 & 0 \\ 0 & a_1 & a_3 \end{pmatrix} . $$
 
-::: theorem thm:argp-routh-hurwitz (Routh-Hurwitz ölçütü, ispatsız)
+::: theorem thm:argp-routh-hurwitz (Routh-Hurwitz ölçütü, ispatsız) {lean="none: the criterion of Routh and Hurwitz is not in Mathlib; the book gives no proof"}
 $a_0 > 0$ olan gerçek katsayılı $p(z) = a_0 z^n + \dots + a_n$ polinomunun bütün sıfırları, ancak ve ancak Hurwitz matrisinin $\Delta_1, \dots, \Delta_n$ baş minörlerinin hepsi pozitif ise sol yarı düzlemdedir.
 :::
 
@@ -45,7 +45,7 @@ $a_0 > 0$ olan gerçek katsayılı $p(z) = a_0 z^n + \dots + a_n$ polinomunun b�
 
 Bir geri besleme döngüsünde, kazancı $G(s)$ rasyonel fonksiyonu olan bir yükselteç, çıktısını girdisine geri besler. $1 + G$'nin kapalı sağ yarı düzlemde sıfırı yoksa döngü kararlıdır. Büyük yarım diskler üzerindeki argüman ilkesi bunu bir resme indirger.
 
-::: theorem thm:argp-nyquist (Nyquist ölçütü, ispatsız)
+::: theorem thm:argp-nyquist (Nyquist ölçütü, ispatsız) {lean="none: the criterion of Nyquist is not in Mathlib; the book gives no proof"}
 $G$, $\operatorname{Re} s \ge 0$ bölgesinde kutbu olmayan ve $\infty$'da $-1$'den farklı sonlu bir limiti olan bir rasyonel fonksiyon olsun. O zaman $1 + G$'nin $\operatorname{Re} s \ge 0$ bölgesinde, ancak ve ancak $-\infty \le y \le \infty$ için $G(iy)$ kapalı eğrisi $-1$'den geçmiyor ve $-1$ çevresinde dolanmıyorsa, sıfırı yoktur.
 :::
 

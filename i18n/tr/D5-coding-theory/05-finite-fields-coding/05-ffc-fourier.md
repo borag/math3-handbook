@@ -1,7 +1,7 @@
 ---
 title: "Sonlu bir cisim üzerinde Fourier dönüşümü"
 source: content/D5-coding-theory/05-finite-fields-coding/05-ffc-fourier.md
-source_hash: "40031683"
+source_hash: "fca3f5dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $\mathbb{F}_2$ üzerinde uzunluğu 15 olan bir kelime (üstte) ve $\mathbb{F}_{1
 
 Dönüşüm ağırlığı da ölçer. $V$'yi, bütün $j$ tam sayıları için $V_{j+n} = V_j$ olan periyodik bir diziye uzatın. Bu dizinin doğrusal karmaşıklığı, $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ eşitliğini bütün $j$ tam sayıları için sağlayan $c_1, \dots, c_L \in F$ sabitlerinin bulunduğu en küçük $L \ge 0$'dır.
 
-::: proposition prop:ffc-blahut (Blahut teoremi)
+::: proposition prop:ffc-blahut (Blahut teoremi) {lean="none: needs the theory of the shortest register of a periodic sequence, which the module does not have; the proof is long"}
 $V$, $v \in F^n$'nin dönüşümü olsun. $\operatorname{wt}(v)$ ağırlığı, periyodik $V$ dizisinin doğrusal karmaşıklığıdır.
 :::
 

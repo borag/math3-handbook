@@ -1,7 +1,7 @@
 ---
 title: "Eksik değerler"
 source: content/C5-data-analysis/01-data-as-matrices/05-dmx-missing.md
-source_hash: "8963cecd"
+source_hash: "094caea4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Gerçek tablolarda boşluklar vardır. Auto MPG'nin 398 otomobilinden 6'sının 
 
 $R \in \{0, 1\}^{n \times p}$ boşlukları kaydetsin; $x_{ij}$ gözlenmişse $r_{ij} = 1$ olsun. $X$'in ve $R$'nin satırlarını rastgele olarak düşünün. $X$'i gözlenen $X_{\mathrm{obs}}$ parçasına ve eksik $X_{\mathrm{mis}}$ parçasına ayırın.
 
-::: definition def:dmx-missing-mechanisms (Eksik verinin mekanizmaları)
+::: definition def:dmx-missing-mechanisms (Eksik verinin mekanizmaları) {lean="none: MAR asks for the law of R given the part X_obs of the data that R itself selects, and Mathlib has no conditional law given such a random part of a vector"}
 **Eksik veri** (missing data) içeren bir tabloda gözlenmemiş elemanlar vardır; bunları $R$ kaydeder. Değerler
 
 1. $R$'nin dağılımı $X$'e bağlı değilse tamamen rastgele eksiktir (MCAR);

@@ -1,7 +1,7 @@
 ---
 title: "Bit çevirerek çözme"
 source: content/D5-coding-theory/12-expander-codes/05-expc-flipping.md
-source_hash: "c18c1c49"
+source_hash: "c294406a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ for ; len(queue) > 0; queue = queue[1:] {
 }
 ```
 
-::: theorem thm:expc-flipping (Çevirme, konumların sabit bir kesrine kadar hatayı düzeltir)
+::: theorem thm:expc-flipping (Çevirme, konumların sabit bir kesrine kadar hatayı düzeltir) {lean="none: an invariant of the number of the unsatisfied checks for every order of the flips; the proof is long"}
 $G$, $\alpha \ge 3/4$ olan bir $(c, \gamma, \alpha)$ iki parçalı genişletici olsun. $y$, bir $x \in C(G)$ kod kelimesinden en çok $\gamma n/2$ konumda farklı olsun. O zaman bit çevirme algoritması, hazır konumların her seçimi için, $x$ ile biter.
 :::
 
@@ -79,7 +79,7 @@ Demek ki @ex:expc-lines örneğindeki çizge 3 hatadan oluşan her örüntüyü 
 
 ## Doğrusal zaman
 
-::: proposition prop:expc-linear-time (Çevirmenin maliyeti)
+::: proposition prop:expc-linear-time (Çevirmenin maliyeti) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
 $G$, her birinin derecesi $c \ge 1$ olan $n$ konumlu ve her birinin derecesi en çok $d$ olan $m$ denetimli bir Tanner çizgesi olsun. Her $y$ kelimesi için @alg:expc-flip en çok $m$ çevirme yapar. $O(cn + cdm)$ işlem gerektirir. Sabit $c$ ve $d$ ve $m \le cn$ için bu $O(n)$'dir.
 :::
 

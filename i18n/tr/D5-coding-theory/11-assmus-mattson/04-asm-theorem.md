@@ -1,7 +1,7 @@
 ---
 title: "Assmus-Mattson teoremi"
 source: content/D5-coding-theory/11-assmus-mattson/04-asm-theorem.md
-source_hash: "3a5e2fde"
+source_hash: "689df067"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ (C^T)^{\perp} = D_T . $$ {#eq:asm-puncture-dual}
 
 ## Teorem
 
-::: theorem thm:asm-assmus-mattson (Assmus-Mattson teoremi)
+::: theorem thm:asm-assmus-mattson (Assmus-Mattson teoremi) {lean="none: needs the identities of MacWilliams for shortened codes and the solution of a Vandermonde system; the proof is long"}
 $C$, $k \ge 1$ olan bir $[n, k, d]_q$ kodu ve $1 \le t < d$ olsun. $s$, $C^{\perp}$'in sıfırdan farklı ve en çok $n - t$ olan farklı ağırlıklarının sayısı olsun. $s \le d - t$ olduğunu varsayın.
 
 1. Her $w \ge 1$ için, $C$'nin ağırlığı $w$ olan ve $T$'nin tamamında sıfırdan farklı olan kod kelimelerinin sayısı, $t$ konumlu bütün $T$ kümeleri için aynıdır.
@@ -67,7 +67,7 @@ $[8, 4, 4]$ genişletilmiş kodu öz-dualdir ve ağırlıkları 4 ve 8'dir. $t =
 
 $q > 2$ için teorem kelimeleri sayar, ama bir tasarım destekleri sayar. Destekleri aynı olan kelimeler birbirinin katıysa bu iki sayı bir çarpan farkıyla aynıdır.
 
-::: proposition prop:asm-qary (Daha büyük cisimler üzerindeki kodlardan tasarımlar)
+::: proposition prop:asm-qary (Daha büyük cisimler üzerindeki kodlardan tasarımlar) {lean="none: rests on thm:asm-assmus-mattson"}
 $C$, $d$, $t$ ve $s \le d - t$, @thm:asm-assmus-mattson teoremindeki gibi olsun. $v_0$, şu eşitsizliği sağlayan en büyük $w \le n$ tam sayısı olsun:
 $$ w - \Bigl\lfloor \frac{w + q - 2}{q - 1} \Bigr\rfloor < d . $$ {#eq:asm-v0}
 O zaman $C$'nin $d \le w \le v_0$ olan her $w$ ağırlığı için, ağırlığı $w$ olan kelimelerinin destekleri bir $t$-tasarımı oluşturur. Aynısı $C^{\perp}$ için ve onun, $d$ yerine $C^{\perp}$'in en küçük uzaklığıyla @eq:asm-v0 eşitsizliğini sağlayan ve $t \le w \le n - t$ olan her $w$ ağırlığı için geçerlidir.

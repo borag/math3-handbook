@@ -1,7 +1,7 @@
 ---
 title: "Golay kodlarından tasarımlar"
 source: content/D5-coding-theory/11-assmus-mattson/05-asm-golay.md
-source_hash: "afcc538a"
+source_hash: "e90f26e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\mathcal{G}_{24}$'ün ağırlığı 8 olan 759 kelimesinin destekleri bir $S(5,
 
 Ağırlığı 8 olan kelimelerin desteklerine oktad, ağırlığı 12 olanlarınkilere dodekad denir. Oktadlar için Kısım 3.7'deki @eq:hgol-octads sayımı daha kısa bir ispattır, çünkü iki oktadın beş ortak konumu olamaz. Dodekadlar için böyle bir argüman yoktur: ikisinin 8'e kadar ortak konumu olabilir.
 
-::: proposition prop:asm-dodecads (Dodekadlar)
+::: proposition prop:asm-dodecads (Dodekadlar) {lean="none: rests on thm:asm-assmus-mattson"}
 $\mathcal{G}_{24}$'ün ağırlığı 12 olan 2576 kelimesinin destekleri bir $5$-$(24, 12, 48)$ tasarımı oluşturur. Bu tasarım için $(\lambda_0, \dots, \lambda_5) = (2576, 1288, 616, 280, 120, 48)$'dir.
 :::
 

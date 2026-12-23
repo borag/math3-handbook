@@ -4713,6 +4713,7 @@
     tr: Weierstrass çarpanlara ayırma teoremi
   forms:
     en: [Weierstrass product theorem]
+    vi: [định lý tích Weierstrass]
     tr: [Weierstrass çarpım teoremi]
   home: N5/11-entire/03-ent-weierstrass
   prerequisites: [weierstrass-elementary-factor, entire-function, order-of-zero]
@@ -4767,7 +4768,7 @@
     tr: Blaschke çarpımı
   forms:
     en: [Blaschke products, finite Blaschke product]
-    vi: [các tích Blaschke]
+    vi: [các tích Blaschke, tích Blaschke hữu hạn]
     tr: [sonlu Blaschke çarpımı]
   home: N5/11-entire/08-ent-blaschke
   prerequisites: [disc-automorphism, infinite-product]
@@ -4789,7 +4790,7 @@
     tr: analitik devam
   forms:
     en: [direct analytic continuation, continuation, continued analytically]
-    vi: [thác triển]
+    vi: [thác triển, thác triển giải tích trực tiếp]
     tr: [doğrudan analitik devam]
   home: N5/12-gamma-zeta/01-gz-continuation
   prerequisites: [function-element, identity-theorem]
@@ -6885,7 +6886,7 @@
 - id: golden-mean-shift
   term:
     en: golden mean shift
-    vi: phép dịch tỉ lệ vàng
+    vi: phép dịch tỉ số vàng
     tr: altın oran kaydırması
   forms:
     en: [golden mean shifts]
@@ -12290,11 +12291,11 @@
 - id: stopping-cubes
   term:
     en: stopping cubes
-    vi: các khối lập phương dừng
+    vi: các hình lập phương dừng
     tr: durma küpleri
   forms:
     en: [stopping cube, stopping intervals]
-    vi: [khối lập phương dừng, các khoảng dừng]
+    vi: [hình lập phương dừng, các khoảng dừng]
   home: N11/07-lp-estimates/02-ecz-cubes
   prerequisites: [lebesgue-point]
   mathlib: none
@@ -13541,11 +13542,11 @@
 - id: commutator-with-function
   term:
     en: commutator with the function
-    vi: giao hoán tử với hàm
+    vi: hoán tử với hàm
     tr: fonksiyonla komütatör
   forms:
     en: [commutator with a function, commutators with a function]
-    vi: [các giao hoán tử với hàm]
+    vi: [các hoán tử với hàm]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [calderon-zygmund-operator, bmo-space]
   mathlib: none

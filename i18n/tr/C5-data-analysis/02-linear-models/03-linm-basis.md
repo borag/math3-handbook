@@ -1,7 +1,7 @@
 ---
 title: "Taban açılımları"
 source: content/C5-data-analysis/02-linear-models/03-linm-basis.md
-source_hash: "174bb77c"
+source_hash: "17fff7df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Dereceyi 2'ye çıkarmak artık kareler toplamının beşte birini giderir; sonr
 Polinom tasarımının koşul sayısı, $d$ derecesine karşı, onun kuvvetleri ölçeğinde. Beygir gücünün ham kuvvetleri, $d = 1$'de 322'den $d = 10$'da $7.0 \cdot 10^{26}$'ya kadar düz bir doğru boyunca yükselir ve $1/u = 2^{53} \approx 9.0 \cdot 10^{15}$ değerini (kesikli) $d = 6$ ile $d = 7$ arasında geçer. Beygir gücü $[-1, 1]$ üzerine taşındığında koşul sayısı yavaş yükselir, 2.77'den yaklaşık 4100'e.
 :::
 
-::: proposition prop:linm-vandermonde (Bir Vandermonde tasarımının koşul sayısı)
+::: proposition prop:linm-vandermonde (Bir Vandermonde tasarımının koşul sayısı) {lean="none: Mathlib has the Vandermonde determinant, but not the singular values or the condition number kappa_2 of a rectangular matrix"}
 $V \in \mathbb{R}^{n \times (d + 1)}$ matrisinin elemanları, $n \ge d + 1$ farklı $x_i$ noktasında, $j = 0, \ldots, d$ için $v_{ij} = x_i^{\,j}$ olsun.
 
 1. Her $i$ için $\lvert x_i \rvert \ge m \ge 1$ ise $\kappa_2(V) \ge m^d$ olur.
@@ -75,7 +75,7 @@ $a < \xi_1 < \cdots < \xi_K < b$ düğümler olsun, $\xi_0 = a$ ve $\xi_{K+1} = 
 
 $k = 3$ için bunlar C1'in, her veri noktasına bir düğüm koyan [[cubic-spline|kübik spline'larıdır]] (@def:itp-spline). Bir regresyon spline'ının düğümleri azdır.
 
-::: proposition prop:linm-spline-dimension (Bir spline uzayının boyutu)
+::: proposition prop:linm-spline-dimension (Bir spline uzayının boyutu) {lean="none: Mathlib has no splines, the piecewise polynomials with k - 1 continuous derivatives at the knots, and no truncated power basis"}
 Düğümleri $(a, b)$ içindeki $\xi_1 < \cdots < \xi_K$ olan $k$. dereceden spline'lar, boyutu $k + 1 + K$ olan bir vektör uzayı oluşturur. Şu fonksiyonlar
 $$ 1, \ x, \ \ldots, \ x^k, \ (x - \xi_1)_+^k, \ \ldots, \ (x - \xi_K)_+^k $$ {#eq:linm-truncated-power}
 bir tabandır; buna kesik kuvvet tabanı denir.

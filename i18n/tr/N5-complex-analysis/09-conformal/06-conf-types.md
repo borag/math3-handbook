@@ -1,7 +1,7 @@
 ---
 title: Sabit noktalar ve türler
 source: content/N5-complex-analysis/09-conformal/06-conf-types.md
-source_hash: "eba9a10e"
+source_hash: "ab763a98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir sabit nokta $\infty$ ise bu dönüşümlerin yerine $S(z) = z - p$ kullanır
 $$ \tau^2 = \Big( \sqrt k + \frac{1}{\sqrt k} \Big)^2 = k + 2 + \frac1k . $$ {#eq:conf-trace-multiplier}
 Bu denklemin $k$ için iki çözümü $k$ ve $\frac1k$'dır. Bunlar $p$ ve $q$ noktalarındaki çarpanlardır.
 
-::: theorem thm:conf-types (Möbius dönüşümlerinin türleri)
+::: theorem thm:conf-types (Möbius dönüşümlerinin türleri) {lean="none: Mathlib has the types of matrices but not the normal forms up to conjugation"}
 $T$, determinantı $1$ ve izi $\tau$ olan bir matrisle verilen, birim dönüşümden farklı bir Möbius dönüşümü olsun. O zaman $T$ aşağıdaki türlerden tam olarak birindendir.
 
 1. Parabolik: $\tau^2 = 4$. O zaman $T$'nin tek bir sabit noktası vardır ve $T$ bir ötelemeyle eşleniktir.

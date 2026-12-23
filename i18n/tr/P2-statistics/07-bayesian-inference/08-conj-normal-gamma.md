@@ -1,7 +1,7 @@
 ---
 title: "Ortalaması ve varyansı bilinmeyen normal model"
 source: content/P2-statistics/07-bayesian-inference/08-conj-normal-gamma.md
-source_hash: "c684d5ed"
+source_hash: "7946efa5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Uygulamada normal verilerin varyansı nadiren bilinir. İki bilinmeyen parametre
 $\kappa_0, a_0, b_0 > 0$ olmak üzere, $\tau \sim \operatorname{Gamma}(a_0, b_0)$ ise ve $\tau$ verildiğinde $\mu \sim \operatorname{N}(\mu_0, \frac{1}{\kappa_0 \tau})$ ise $(\mu, \tau)$ çiftinin $\operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$ normal-gama dağılımına sahip olduğunu söyleriz. Böylece $\mu$'nün önsel varyansı, verinin varyansının bir katıdır: $\kappa_0$, $\mu_0$'ın arkasındaki önceki gözlem sayısı gibi davranır. Ortak yoğunluk şudur:
 $$ \pi(\mu, \tau) \propto \tau^{a_0 - 1} e^{-b_0 \tau} \cdot \tau^{1/2} \exp\Big( -\frac{\kappa_0 \tau (\mu - \mu_0)^2}{2} \Big) . $$
 
-::: theorem thm:conj-normal-gamma (Normal-gama sonsal dağılımı)
+::: theorem thm:conj-normal-gamma (Normal-gama sonsal dağılımı) {lean="none: needs a posterior law in two variables and the Student law as a mixture of normal laws; the proof is long"}
 $(\mu, \tau) \sim \operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$ olsun ve $X_1, \dots, X_n$, $(\mu, \tau)$ verildiğinde bağımsız ve $\operatorname{N}(\mu, \frac1\tau)$ dağılımlı olsun. $q = \sum_i (x_i - \bar x)^2$ yazalım. O zaman:
 
 1. Veri verildiğinde $(\mu, \tau) \sim \operatorname{NG}(\mu_n, \kappa_n, a_n, b_n)$ olur; burada
@@ -69,7 +69,7 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 
 $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$ uygun olmayan önselini alın. Bu önsel $\mu$'de ve $\ln \sigma$'da düzdür. $\tau$ cinsinden $\pi(\mu, \tau) \propto \frac1\tau$ olur, çünkü mutlak değerce $d\sigma^2 = \tau^{-2} d\tau$'dur.
 
-::: corollary cor:conj-flat-t (İnanılır aralık $t$ aralığıdır)
+::: corollary cor:conj-flat-t (İnanılır aralık $t$ aralığıdır) {lean="none: rests on thm:conj-normal-gamma"}
 $\pi(\mu, \tau) \propto \frac1\tau$ önseliyle ve $n \ge 2$ için, veri verildiğinde
 $$ \frac{\mu - \bar x}{s / \sqrt n} \sim t(n - 1) , \qquad s^2 = \frac{q}{n - 1} . $$
 Böylece $\mu$ için $1 - \alpha$ düzeyindeki eşit kuyruklu inanılır aralık $\bar x \pm t_{n-1, \alpha/2} \frac{s}{\sqrt n}$ olur. Bu, @thm:cint-t-interval teoremindeki $t$ aralığıdır.

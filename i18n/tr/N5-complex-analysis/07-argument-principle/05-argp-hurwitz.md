@@ -1,7 +1,7 @@
 ---
 title: Hurwitz teoremi
 source: content/N5-complex-analysis/07-argument-principle/05-argp-hurwitz.md
-source_hash: "7c34c65a"
+source_hash: "08911af2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $f_n(z) = z^2 + 1/n$ fonksiyonlarının $\pm i/\sqrt n$ biçiminde iki basit sı
 
 ## Yalınkat fonksiyonların limitleri
 
-::: corollary cor:argp-univalent-limits (Yalınkat fonksiyonların limitleri)
+::: corollary cor:argp-univalent-limits (Yalınkat fonksiyonların limitleri) {lean="none: needs the theorem of Hurwitz on a region without one point and the connectedness of that region, which Mathlib does not have"}
 $U$ bir bölge olsun ve $f_n$ fonksiyonları $U$ üzerinde yalınkat olsun. $U$ üzerinde $f_n \to f$ yerel düzgün yakınsasın. O zaman $f$ yalınkattır ya da sabittir.
 :::
 

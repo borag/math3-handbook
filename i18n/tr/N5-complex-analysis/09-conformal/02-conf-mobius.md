@@ -1,7 +1,7 @@
 ---
 title: Möbius dönüşümleri
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "18f047e4"
+source_hash: "8ccb1608"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $\hat{\mathbb{C}}$ içinde bir *çember* derken, $\mathbb{C}$ içindeki bir çem
 $$ A z \bar z + \bar\beta z + \beta \bar z + D = 0 , \qquad A, D \in \mathbb{R}, \quad \beta \in \mathbb{C}, \quad |\beta|^2 > AD . $$ {#eq:conf-circle}
 $A \ne 0$ için bu, merkezi $-\beta/A$ ve yarıçapı $\sqrt{|\beta|^2 - AD}/|A|$ olan çemberdir. $A = 0$ için bir doğrudur. Bu, @eq:hol-circle-equation denkleminin karmaşık biçimidir.
 
-::: theorem thm:conf-circles (Çemberler çemberlere gider)
+::: theorem thm:conf-circles (Çemberler çemberlere gider) {lean="none: needs the circles of the extended plane and a split of a map into simple maps; the proof is long"}
 Bir Möbius dönüşümü, $\hat{\mathbb{C}}$ içindeki her çemberi $\hat{\mathbb{C}}$ içindeki bir çemberin üzerine götürür.
 :::
 

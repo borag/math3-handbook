@@ -1,7 +1,7 @@
 ---
 title: "Lasso gerçeği ne zaman bulur"
 source: content/C5-data-analysis/04-ridge-lasso/07-rgl-recovery.md
-source_hash: "f41bdb3f"
+source_hash: "b6d399d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ \max_{j \notin S} \big\lVert (X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j \
 
 $(X_S^{\mathsf T} X_S)^{-1} X_S^{\mathsf T} x_j$ vektörü, $j$ sütununun $S$'nin sütunları üzerindeki en küçük kareler katsayılarını tutar. Koşul, bu vektörlerin her birinin 1-normunun 1'in altında olmasını ister.
 
-::: theorem thm:rgl-support (Desteğin bulunması)
+::: theorem thm:rgl-support (Desteğin bulunması) {lean="none: Mathlib has sub-Gaussian tails, but not the lasso, its optimality conditions or the primal-dual witness argument of the proof"}
 $\varepsilon \sim N(0, \sigma^2 I)$ olmak üzere $y = X\beta^* + \varepsilon$ olsun ve her $j$ için $\lVert x_j \rVert^2 \le n$ olsun. $X_S^{\mathsf T} X_S / n$'nin en küçük özdeğeri en az $c > 0$ olsun ve $X$, $S$ üzerinde $\gamma$ sabitiyle temsil edilemezlik koşulunu sağlasın. $\lambda \ge (8\sigma/\gamma) \sqrt{\ln p / n}$ olsun. Öyle $c_1, c_2 > 0$ sabitleri vardır ki en az $1 - c_1 e^{-c_2 n \lambda^2}$ olasılıkla lassonun tek bir minimum noktası vardır, bu noktanın desteği $S$'nin içindedir ve
 $$ \max_{j \in S} \lvert \hat\beta_{\lambda, j} - \beta^*_j \rvert \le \lambda \Big( \frac{4\sigma}{\sqrt{c}} + \big\lVert (X_S^{\mathsf T} X_S / n)^{-1} \big\rVert_\infty \Big) . $$
 $j \in S$ olan her $\lvert \beta^*_j \rvert$ bu sınırdan büyükse $\hat\beta_\lambda$'nın desteği, $\beta^*$'ın işaretleriyle, $S$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Çözme genel olarak zordur"
 source: content/D5-coding-theory/02-linear-codes/07-lcod-hard.md
-source_hash: "83d8d848"
+source_hash: "227f7e17"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ return 0, limit, false
 
 `Agree` fonksiyonu $I$'deki sütunlar üzerinde Gauss yok etmesi yapar, dolayısıyla bir tahminin maliyeti $\mathbb{F}_q$'da yaklaşık $k^2 n$ işlemdir.
 
-::: proposition prop:lcod-information-set-decoding (Bilgi kümesiyle çözme)
+::: proposition prop:lcod-information-set-decoding (Bilgi kümesiyle çözme) {lean="none: the expected number of tries over random information sets; there is no probability model of the algorithm in the module"}
 $C$, $d \ge 2t + 1$ olan bir $[n, k, d]_q$ kodu, $c \in C$ ve $w = \operatorname{wt}(e) \le t$ olmak üzere $y = c + e$ olsun.
 
 1. @alg:lcod-isd bir kelime döndürürse bu kelime $c$'dir. Bir $I$ tahmini ancak ve ancak $I$ bir bilgi kümesiyse ve $e$, $I$ üzerinde sıfırsa $c$'yi döndürür.
@@ -73,7 +73,7 @@ $n = 100$ ve $k = 50$ için, 100 konumdan 50'sinin rastgele bir kümesinin $e$ h
 
 Her “evet” yanıtının polinom zamanda kontrol edilebilen bir ispatı olduğunda bir karar problemi NP sınıfındadır. Bir problem için polinom zamanlı bir algoritma, NP'deki her problem için de böyle bir algoritma verecekse, o problem NP-zordur. Hiçbir NP-zor problem için böyle bir algoritma bilinmemektedir [@garey1979].
 
-::: proposition prop:lcod-hard (Çözme NP-zordur)
+::: proposition prop:lcod-hard (Çözme NP-zordur) {lean="none: Mathlib has no NP-hardness"}
 Şu karar problemi NP-zordur. $\mathbb{F}_2$ üzerinde $r \times n$ boyutlu bir $H$ matrisi, bir $s \in \mathbb{F}_2^r$ sütunu ve bir $w \ge 0$ tam sayısı verildiğinde, $H e^{\mathsf T} = s$ ve $\operatorname{wt}(e) \le w$ olan bir $e \in \mathbb{F}_2^n$ kelimesi var mıdır?
 :::
 

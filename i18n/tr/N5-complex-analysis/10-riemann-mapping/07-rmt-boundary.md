@@ -1,7 +1,7 @@
 ---
 title: Sınır davranışı ve Koebe fonksiyonu
 source: content/N5-complex-analysis/10-riemann-mapping/07-rmt-boundary.md
-source_hash: "bedafa38"
+source_hash: "37cf7706"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Dönüşüm teoremi sınır hakkında hiçbir şey söylemez. Bu kısım, sını
 
 $J$ bir Jordan eğrisi olsun. Jordan eğri teoremi (@thm:jordan-curve) gereğince tümleyeni iki bileşenden oluşur: sınırlı bir iç $U$ ve sınırsız bir dış. $J$ bunların her birinin sınırıdır. $U$'nun tümleyeni, $J$ ile dışın birleşimidir. Bu küme kapalı, bağlantılı ve sınırsızdır, bu yüzden @ex:rmt-complement örneğinde gösterildiği gibi $U$ basit bağlantılıdır. Demek ki bir Jordan eğrisinin içinin bir Riemann dönüşümü vardır.
 
-::: theorem thm:rmt-caratheodory (Carathéodory)
+::: theorem thm:rmt-caratheodory (Carathéodory) {lean="none: the theorem of Caratheodory on the boundary is not in Mathlib; the proof is long"}
 $U$, bir $J$ Jordan eğrisinin içi olsun ve $f \colon U \to \mathbb{D}$ konform olsun. O zaman $f$, $\bar U = U \cup J$ kümesinden kapalı disk $\bar{\mathbb{D}}$ üzerine bir homeomorfizmaya genişletilebilir.
 :::
 
@@ -55,13 +55,13 @@ Koebe fonksiyonu, birim diskin $|z| = 0.2, 0.4, 0.6, 0.8$ çemberlerini ve on ik
 
 Demek ki Koebe fonksiyonu, görüntüsü $D(0, \frac14)$ diskini içeren ve $0$ merkezli daha büyük hiçbir diski içermeyen, normalleştirilmiş yalınkat bir dönüşümdür. Sıradaki teorem, bunun en kötü durum olduğunu söyler.
 
-::: theorem thm:rmt-koebe-quarter (Koebe çeyrek teoremi)
+::: theorem thm:rmt-koebe-quarter (Koebe çeyrek teoremi) {lean="none: the area theorem and the bound of Bieberbach are not in Mathlib; the proof is long"}
 $f$, $\mathbb{D}$ üzerinde yalınkat olsun ve $f(0) = 0$, $f'(0) = 1$ olsun. O zaman $f(\mathbb{D}) \supseteq D(0, \frac14)$ olur. Koebe fonksiyonu, $\frac14$ sabitinin daha büyük yapılamayacağını gösterir.
 :::
 
 @thm:rmt-koebe-quarter ile verilen teoreme **Koebe çeyrek teoremi** (Koebe quarter theorem) denir. Koebe, bir sabitin işe yaradığını ispatladı; $\frac14$ değerini Bieberbach buldu. İspat, yalınkat dönüşümlerin katsayıları için bir alan kestirimi kullanır; @exr:rmt-quarter alıştırmasında ispat adım adım yapılıyor. Teoremi yalnızca sıradaki sonuçta kullanıyoruz.
 
-::: corollary cor:rmt-conformal-radius (Konform yarıçap ve uzaklık)
+::: corollary cor:rmt-conformal-radius (Konform yarıçap ve uzaklık) {lean="none: rests on thm:rmt-koebe-quarter"}
 $U \ne \mathbb{C}$ basit bağlantılı olsun, $a \in U$ olsun, $d$ de $a$'dan $\mathbb{C} \setminus U$ kümesine olan uzaklık olsun ve $f$, $U$'nun taban noktası $a$ olan Riemann dönüşümü olsun. O zaman şu eşitsizlikler geçerlidir:
 $$ \frac{1}{4d} \le f'(a) \le \frac{1}{d}. $$ {#eq:rmt-conformal-radius}
 Böylece $R = 1/f'(a)$ konform yarıçapı $d \le R \le 4d$ eşitsizliğini sağlar.

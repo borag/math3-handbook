@@ -1,7 +1,7 @@
 ---
 title: "En yakın komşular"
 source: content/C5-data-analysis/05-classification/06-clf-knn.md
-source_hash: "ae1bc0e5"
+source_hash: "77ec6575"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Simüle veriler üzerinde (tohum 20260504) $k = 1$, 5 ve 25 için (soldan sağa)
 
 Küçük bir $k$ eğitim kümesinin gürültüsünü izler, büyük bir $k$ ise $p(x)$'in değiştiği bölgeler üzerinden ortalama alır. $k = n$ uç durumunda kural her noktaya çoğunluk sınıfını atar. Cover ve Hart'ın gösterdiği gibi $k = 1$ bile umutsuz değildir.
 
-::: proposition prop:clf-cover-hart (Cover ve Hart)
+::: proposition prop:clf-cover-hart (Cover ve Hart) {lean="none: Mathlib has no convergence of the nearest neighbour in a sample to the query point, on which the limit of the 1-NN error rests"}
 Eğitim ikilileri $(X, Y)$'nin bağımsız kopyaları olsun; iki sınıf, $p(x)$ sonsalı ve $X$'in $\mathbb{R}^p$ üzerinde herhangi bir dağılımı olsun. $n \to \infty$ iken 1-NN sınıflandırıcısının beklenen hata oranı $R_{\mathrm{NN}} = E[2 p(X) (1 - p(X))]$'e yakınsar ve
 $$ R^* \le R_{\mathrm{NN}} \le 2 R^* (1 - R^*) \le 2 R^* . $$
 :::

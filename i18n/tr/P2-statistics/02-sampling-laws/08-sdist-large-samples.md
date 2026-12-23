@@ -1,7 +1,7 @@
 ---
 title: Büyük örneklemler
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "da142175"
+source_hash: "fed150a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ $n = 50$ bekleme süresi ve 4 dakikalık ortalamayla kestirim dakikada 0.25 otob
 
 Aynı fikir, büyük bir örneklem için örneklem kantilinin dağılımını verir. $F$ dağılımın dağılım fonksiyonu olsun ve $\xi_p = F^{-1}(p)$ onun $p$ mertebesindeki kantili olsun (@def:quantile-function). Örneklem kantili $\hat\xi_p$, $X_{(\lceil np \rceil)}$ sıra istatistiğidir (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (Örneklem kantili yaklaşık olarak normaldir)
+::: proposition prop:sdist-quantile-asymptotic (Örneklem kantili yaklaşık olarak normaldir) {lean="none: Mathlib has no limit law of the sample quantile; needs the central limit theorem for binomial laws whose parameter changes with n"}
 $X_1, X_2, \ldots$ dağılım fonksiyonu $F$ olan b.a.d. değişkenler olsun, $0 < p < 1$ olsun ve $F$'nin $\xi_p$ noktasında sürekli ve pozitif bir $f$ yoğunluğu bulunsun. O zaman
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

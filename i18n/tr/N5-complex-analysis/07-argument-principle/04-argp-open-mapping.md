@@ -1,7 +1,7 @@
 ---
 title: Yerel görünüm ve açık dönüşüm teoremi
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "6fb61d7b"
+source_hash: "2e933fc6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Bir $U$ açık kümesi üzerinde **yalınkat fonksiyon** (univalent function), b
 ::: lean def:argp-univalent
 :::
 
-::: proposition prop:argp-univalent-derivative (Yalınkat bir fonksiyonun türevi)
+::: proposition prop:argp-univalent-derivative (Yalınkat bir fonksiyonun türevi) {lean="none: needs the exact number of the preimages near a zero of the derivative; the proof is long"}
 $f$, $U$ üzerinde yalınkat ise her $z \in U$ için $f'(z) \ne 0$ olur.
 :::
 
@@ -72,7 +72,7 @@ $a \in U$ olsun. $f$ birebir olduğu için $a$ yakınında sabit değildir. $f'(
 
 $x^3$ gerçek fonksiyonu birebirdir ve $0$'da $(x^3)' = 0$ olur, bu yüzden önermenin gerçek sayılarda bir benzeri yoktur. Karşıtı geçerli değildir: $(e^z)' \ne 0$ olsa da $e^z$ yalnızca $|\operatorname{Im} z| < \pi$ şeridi gibi daha küçük kümelerde yalınkattır.
 
-::: theorem thm:argp-inverse (Yalınkat bir fonksiyonun tersi)
+::: theorem thm:argp-inverse (Yalınkat bir fonksiyonun tersi) {lean="none: rests on prop:argp-univalent-derivative"}
 $f$, bir $U$ açık kümesi üzerinde yalınkat olsun. O zaman $V = f(U)$ açıktır ve $f^{-1} \colon V \to U$ ters fonksiyonu holomorftur; ayrıca
 $$ (f^{-1})'(w) = \frac{1}{f'(f^{-1}(w))} . $$ {#eq:argp-inverse-derivative}
 :::

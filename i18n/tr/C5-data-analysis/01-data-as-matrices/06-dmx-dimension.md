@@ -1,7 +1,7 @@
 ---
 title: "Boyut laneti"
 source: content/C5-data-analysis/01-data-as-matrices/06-dmx-dimension.md
-source_hash: "d8894be0"
+source_hash: "3274ce01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ burada $\Gamma$ [[gamma-function|gama fonksiyonu]]dur. $[-1, 1]^d$ küpünün yu
 
 İkinci yüz, rastgele noktalar arasındaki uzaklıklarla ilgilidir. Yüksek boyutlarda bunların hepsi neredeyse eşittir.
 
-::: theorem thm:dmx-distance-concentration (Uzaklıkların yoğunlaşması)
+::: theorem thm:dmx-distance-concentration (Uzaklıkların yoğunlaşması) {lean="none: Mathlib has the laws of large numbers for one sequence, but not the limit in the dimension of the ratio of the largest and the smallest of n distances, with new coordinates for each d"}
 $\xi$, varyansı $\sigma^2 > 0$ olan ve $\operatorname{E} \xi^4 < \infty$ koşulunu sağlayan bir rastgele değişken olsun. Her $d$ için $q$ ve $x_1, \ldots, x_n$, $\mathbb{R}^d$ içinde bağımsız rastgele vektörler olsun ve bunların $(n + 1)d$ koordinatı $\xi$'nin bağımsız kopyaları olsun. $D_{\max}$ ve $D_{\min}$, $\lVert x_i - q \rVert_2$ uzaklıklarının en büyüğü ve en küçüğü olsun. O zaman sabit $n$ ve her $\varepsilon > 0$ için
 $$ \lim_{d \to \infty} P\Big( \frac{D_{\max}}{D_{\min}} > 1 + \varepsilon \Big) = 0 . $$
 :::

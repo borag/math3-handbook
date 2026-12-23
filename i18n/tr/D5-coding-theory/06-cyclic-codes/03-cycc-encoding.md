@@ -1,7 +1,7 @@
 ---
 title: "Bölmeyle kodlama"
 source: content/D5-coding-theory/06-cyclic-codes/03-cycc-encoding.md
-source_hash: "4389ac9a"
+source_hash: "81f952ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Konumlar $n - 1$'den 0'a geçtiğinde buna devirli hata patlaması da deriz (@fi
 Uzunluğu 15 olan ve 13, 14 ve 2 konumlarında sıfırdan farklı harfleri bulunan bir kelime. Bu, 13, 14, 0, 1, 2 konumlarında uzunluğu 5 olan bir patlamadır. $g = 1 + x + x^4$ olan ikili kod, uzunluğu en çok 4 olan her patlamayı saptar.
 :::
 
-::: proposition prop:cycc-burst (Devirli kodlar patlamaları saptar)
+::: proposition prop:cycc-burst (Devirli kodlar patlamaları saptar) {lean="none: needs the cyclic shifts that move a burst to the front together with the degree of the generator polynomial; the proof is long"}
 $C$ devirli bir $[n, k]_q$ kodu olsun. Sıfırdan farklı hiçbir kod kelimesi, uzunluğu en çok $n - k$ olan bir patlama değildir. Demek ki $C$, uzunluğu en çok $n - k$ olan her hata patlamasını saptar. $1 \le k < n$ ise bir kod kelimesi, uzunluğu $n - k + 1$ olan bir patlamadır.
 :::
 

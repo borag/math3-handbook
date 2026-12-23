@@ -1111,6 +1111,7 @@
     tr: tutarlı kestirici
   forms:
     en: [consistent estimators, strongly consistent, consistency of an estimator]
+    vi: [vững mạnh]
     tr: [güçlü tutarlı]
   home: P2/03-point-estimation/03-pest-consistency
   prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
@@ -1140,6 +1141,7 @@
     tr: üstel aile
   forms:
     en: [exponential families, natural parameter, log-normalizer]
+    vi: [tham số tự nhiên, lôgarit hằng số chuẩn hóa]
     tr: [doğal parametre, log-normalleştirici]
   home: P2/03-point-estimation/06-pest-exponential-families
   prerequisites: [statistical-model, density, sufficient-statistic]
@@ -2887,6 +2889,7 @@
     tr: üstel eğme
   forms:
     en: [tilted law, tilted laws, tilted measure]
+    vi: [phân phối nghiêng]
     tr: [eğilmiş dağılım, eğilmiş dağılımlar, eğilmiş ölçü]
   home: P3/08-large-deviations/04-ldev-tilting
   prerequisites: [change-of-probability, cumulant-generating-function]

@@ -1,7 +1,7 @@
 ---
 title: "Asimptotik görünüm"
 source: content/D5-coding-theory/04-bounds/06-cbd-asymptotic.md
-source_hash: "fda8fc55"
+source_hash: "594727ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ \alpha_q(\delta) = \limsup_{n \to \infty} \frac{1}{n} \log_q A_q(n, \lceil \delta n \rceil) . $$ {#eq:cbd-alpha}
 Bu, göreli uzaklığı en az $\delta$ olan, istenildiği kadar uzun kodların yaklaşabildiği en iyi orandır. Önceki gibi $\theta = 1 - 1/q$'dur ve $h_q$, $q$'lu entropi fonksiyonudur (@def:chan-entropy).
 
-::: theorem thm:cbd-asymptotic (Uzun kodlar için sınırlar)
+::: theorem thm:cbd-asymptotic (Uzun kodlar için sınırlar) {lean="none: rests on thm:chan-ball-entropy"}
 $q \ge 2$ ve $0 < \delta < \theta$ olsun.
 
 1. Her $n \ge 1$ için $A_q(n, \lceil \delta n \rceil) \ge q^{(1 - h_q(\delta)) n}$'dir. $q$ bir asal kuvveti ve $\delta n > 1$ ise $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan bir doğrusal kodun göreli uzaklığı en az $\delta$, oranı en az $1 - h_q(\delta)$'dır.
@@ -54,7 +54,7 @@ $q = 2$ için Hamming sınırı küçük $\delta$'larda Plotkin sınırından iy
 
 Resimde iki üst sınır daha çizilmiştir. Birincisi, Hamming sınırını her $\delta$ için iyileştirir. P. Elias ve L. A. Bassalygo onu birbirinden bağımsız olarak buldu.
 
-::: proposition prop:cbd-elias (Elias-Bassalygo sınırı, ispatsız)
+::: proposition prop:cbd-elias (Elias-Bassalygo sınırı, ispatsız) {lean="none: rests on prop:ldec-elias-bassalygo"}
 $q \ge 2$ ve $0 < \delta < \theta$ olsun. O zaman
 $$ \alpha_q(\delta) \le 1 - h_q\bigl( \theta - \sqrt{\theta (\theta - \delta)} \bigr) . $$ {#eq:cbd-elias}
 $q = 2$ için parantez içindeki sayı $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$'dır.
@@ -62,7 +62,7 @@ $q = 2$ için parantez içindeki sayı $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$'d�
 
 Bölüm 13 bunu, bir yuvardaki kod kelimelerinin sayısı için, listeyle çözmeyi de sınırlayan bir sınırdan ispatlar.
 
-::: proposition prop:cbd-mrrw (McEliece, Rodemich, Rumsey ve Welch sınırı, ispatsız)
+::: proposition prop:cbd-mrrw (McEliece, Rodemich, Rumsey ve Welch sınırı, ispatsız) {lean="none: needs the asymptotic behaviour of the zeros of the Krawtchouk polynomials, which Mathlib does not have"}
 $0 < \delta < 1/2$ için
 $$ \alpha_2(\delta) \le h\Bigl( \frac{1}{2} - \sqrt{\delta (1 - \delta)} \Bigr) . $$ {#eq:cbd-mrrw}
 :::
@@ -110,7 +110,7 @@ $C_1, C_2, \dots$, sabit bir alfabe üzerinde, uzunlukları sonsuza ıraksayan k
 
 Böyle kodlar her uzunlukta sembollerinin sabit bir kesrinde ileti taşır ve konumların sabit bir kesrine kadar hatayı düzeltir. @thm:cbd-asymptotic gereğince her $q$ için vardırlar. Daha fazlasını söyleyebiliriz: doğrusal kodların büyük bölümü böyle aileler oluşturur.
 
-::: proposition prop:cbd-random-good (Rastgele doğrusal kodlar iyidir)
+::: proposition prop:cbd-random-good (Rastgele doğrusal kodlar iyidir) {lean="none: rests on prop:cbd-random-linear"}
 $q$ bir asal kuvveti, $0 < \delta < \theta$ ve $0 < \varepsilon < 1 - h_q(\delta)$ olsun. $n$, $k = \lfloor (1 - h_q(\delta) - \varepsilon) n \rfloor \ge 1$ olacak kadar büyük olsun. O zaman düzgün dağılımlı rastgele bir $[n, k]_q$ kodunun göreli uzaklığı en az $1 - q^{-\varepsilon n}$ olasılıkla en az $\delta$'dır.
 :::
 

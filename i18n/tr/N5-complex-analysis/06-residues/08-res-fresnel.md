@@ -1,7 +1,7 @@
 ---
 title: Fresnel integralleri
 source: content/N5-complex-analysis/06-residues/08-res-fresnel.md
-source_hash: "0fe019cd"
+source_hash: "5bdfb706"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $R > 0$ olsun. Dilim konturu önce $[0, R]$ boyunca, sonra $0 \le \theta \le \fr
 $R = 2$ için dilim konturu: $[0, R]$ doğru parçası, $R$'den $R e^{i\pi/4}$'e giden yay ve $0$'a dönen ışın. Yay üzerinde $|e^{-z^2}| = e^{-R^2 \cos 2\theta}$ olur. Bu değer $\theta = 0$ için $e^{-4} \approx 0.018$'dir ve $\theta = \frac{\pi}{4}$ için $1$'e çıkar. Işın üzerinde $e^{-z^2}$ ifadesinin modülü $1$'dir.
 :::
 
-::: proposition prop:res-fresnel (Fresnel integralleri)
+::: proposition prop:res-fresnel (Fresnel integralleri) {lean="none: the Fresnel integrals are not in Mathlib; the proof is long"}
 $$ \int_0^\infty \cos(x^2) \, dx = \int_0^\infty \sin(x^2) \, dx = \frac12 \sqrt{\frac{\pi}{2}} = \sqrt{\frac{\pi}{8}} \approx 0.6267 . $$
 :::
 

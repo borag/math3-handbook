@@ -1,7 +1,7 @@
 ---
 title: İspat
 source: content/N5-complex-analysis/10-riemann-mapping/05-rmt-proof.md
-source_hash: "eaef5949"
+source_hash: "cc44ebee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ fonksiyonu $U$ üzerinde holomorf ve birebirdir ve $|g_0| \le 1$ olur. Sabit de�
 
 ## En büyük türev
 
-::: proposition prop:rmt-extremal (Ekstremal dönüşüm)
+::: proposition prop:rmt-extremal (Ekstremal dönüşüm) {lean="none: rests on thm:rmt-injective-limit"}
 $M = \sup \{ |g'(a)| : g \in \mathcal{S}_a \}$ olsun. O zaman $0 < M < \infty$ olur ve $|f'(a)| = M$ olan bir $f \in \mathcal{S}_a$ vardır.
 :::
 
@@ -37,7 +37,7 @@ $|g_n'(a)| \to M$ olacak şekilde $g_n \in \mathcal{S}_a$ seçin. $\mathcal{S}_a
 
 ## Ekstremal dönüşüm örtendir
 
-::: proposition prop:rmt-onto (Ekstremal dönüşüm örtendir)
+::: proposition prop:rmt-onto (Ekstremal dönüşüm örtendir) {lean="none: needs the square root trick of Koebe with a computation of the derivative; the proof is long"}
 $f \in \mathcal{S}_a$ ve $|f'(a)| = M$ olsun. O zaman $f(U) = \mathbb{D}$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Ölçekleme farkıyla kafesler ve modüler grup
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "ebb61faf"
+source_hash: "5c1c4f8c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \
 Sanal kısım formülü, $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ eşitliğinden ve $ad - bc = 1$ koşulundan çıkar. Böylece $g$, $\mathbb{H}$'yi kendi içine dönüştürür ve @thm:conf-mobius-group gereğince etki çarpımlara uyar. $\pm I$ matrisleri birim dönüşüm olarak etki eder. İki eleman özel bir rol oynar:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
-::: proposition prop:ell-similar-lattices (Benzer kafesler)
+::: proposition prop:ell-similar-lattices (Benzer kafesler) {lean="none: needs a change between the bases of two lattices with the sign of the determinant; the proof is long"}
 $\tau, \tau' \in \mathbb{H}$ için $\Lambda_\tau$ ve $\Lambda_{\tau'}$ kafesleri, ancak ve ancak bir $g \in \mathrm{SL}_2(\mathbb{Z})$ için $\tau' = g\tau$ ise benzerdir.
 :::
 
@@ -77,7 +77,7 @@ Payda, @prop:ell-distinct-roots gereğince $0$ değildir. Böylece $j(c\Lambda) 
 
 İki değer simetriden çıkar. Kare kafes $i \Lambda_i = \Lambda_i$ eşitliğini sağlar, bu yüzden $G_6(i) = i^{-6} G_6(i) = -G_6(i)$ olur ve $g_3 = 0$ çıkar. Dolayısıyla $j(i) = 1728$. $\rho = e^{2\pi i/3}$ için $\rho \Lambda_\rho = \Lambda_\rho$ olur, yani $G_4(\rho) = \rho^{-4} G_4(\rho)$ ve $\rho^{-4} = \rho^2 \ne 1$ olduğundan $g_2 = 0$ çıkar. Dolayısıyla $j(\rho) = 0$.
 
-::: theorem thm:ell-uniformization (Her eliptik eğri bir kafesten gelir)
+::: theorem thm:ell-uniformization (Her eliptik eğri bir kafesten gelir) {lean="none: the surjectivity of the modular function j is not in Mathlib; the proof is long"}
 $j$ fonksiyonu $\mathbb{H}$'yi $\mathbb{C}$'nin üzerine dönüştürür ve $j(\tau) = j(\tau')$ eşitliği ancak ve ancak bir $g \in \mathrm{SL}_2(\mathbb{Z})$ için $\tau' = g\tau$ ise sağlanır. $g_2^3 - 27 g_3^2 \ne 0$ olan her $g_2, g_3 \in \mathbb{C}$ için, değişmezleri $g_2$ ve $g_3$ olan bir kafes vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Karekökler ve birebir dönüşümlerin limitleri
 source: content/N5-complex-analysis/10-riemann-mapping/03-rmt-roots.md
-source_hash: "19e8ca3c"
+source_hash: "c396e8e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $U$ bir bölge ve $a \in U$ bir nokta olsun. Şunu tanımlayalım:
 $$ \mathcal{S}_a = \{ g \in H(U) : g \text{ birebir}, \ g(U) \subseteq \mathbb{D}, \ g(a) = 0 \} . $$ {#eq:rmt-family}
 Dönüşüm teoreminin ispatı, dönüşümünü bu ailede arar. Üyeleri $1$ ile sınırlı olduğu için aile, Montel teoremi gereğince normaldir. Sıradaki teorem bu ailenin limitlerini bulur.
 
-::: theorem thm:rmt-injective-limit (Ailedeki limitler)
+::: theorem thm:rmt-injective-limit (Ailedeki limitler) {lean="none: rests on cor:argp-univalent-limits"}
 $U$ bir bölge, $a \in U$ olsun ve $g_n \in \mathcal{S}_a$ dizisi $g$'ye yerel düzgün yakınsasın. O zaman ya $g \in \mathcal{S}_a$ ya da $g$ sabit $0$ fonksiyonudur. Dolayısıyla $\mathcal{S}_a$'nın $H(U)$ içindeki kapanışı $\mathcal{S}_a \cup \{ 0 \}$ kümesidir.
 :::
 

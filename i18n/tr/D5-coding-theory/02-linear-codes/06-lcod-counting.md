@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal kodları saymak"
 source: content/D5-coding-theory/02-linear-codes/06-lcod-counting.md
-source_hash: "c4aa28fa"
+source_hash: "87f353e0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Verilen bir kelimeyi kaç $[n, k]_q$ kodunun içerdiğini bilirsek, bir kodu ras
 
 Uzunluğu $n$ ve boyutu $k$ olan bir doğrusal kod bir alt uzaydır ve D2 alt uzayları saydı. D2 bu sayımı, $p$ asal olmak üzere $\mathbb{F}_p$ cismi için ifade etti (@thm:qan-subspace-count).
 
-::: theorem thm:lcod-count (Doğrusal kodların sayısı)
+::: theorem thm:lcod-count (Doğrusal kodların sayısı) {lean="none: Mathlib has no Gaussian binomial coefficient and no count of the subspaces of a given dimension"}
 $0 \le k \le n$ için $[n, k]_q$ kodlarının sayısı şu Gauss binom katsayısıdır:
 $$ \binom{n}{k}_q = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k-1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k-1})} . $$ {#eq:lcod-count}
 :::
@@ -33,7 +33,7 @@ Uzunluğu 6 olan ikili doğrusal kodların her $k$ boyutu için sayısı.
 
 $\binom{n}{k}_q$ koddan birini, her biri aynı olasılıkla olmak üzere, rastgele alın. Bu, noktaları kodlar olan bir [[finite-probability-space|sonlu olasılık uzayıdır]].
 
-::: proposition prop:lcod-random-contains (Rastgele bir kodda verilen bir kelime)
+::: proposition prop:lcod-random-contains (Rastgele bir kodda verilen bir kelime) {lean="none: rests on thm:lcod-count"}
 $1 \le k \le n$ olsun ve $C$, düzgün dağılımlı rastgele bir $[n, k]_q$ kodu olsun. Sıfırdan farklı her $v \in \mathbb{F}_q^n$ için
 $$ \mathbb{P}(v \in C) = \frac{q^k - 1}{q^n - 1} . $$ {#eq:lcod-random-contains}
 :::

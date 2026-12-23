@@ -1,7 +1,7 @@
 ---
 title: "Tamamlamanın ötesi"
 source: content/C5-data-analysis/12-matrix-completion/07-mcp-beyond.md
-source_hash: "4d217232"
+source_hash: "59745296"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ burada $\lVert S \rVert_1 = \sum_{ij} |S_{ij}|$'dir. İki norm, rankın ve sıf�
 
 Problem tamamlamadan fazlasını ister: tamamlama hangi elemanların eksik olduğunu bilir, burada ise yanlış elemanlar bilinmez. $e_1 e_1^{\mathsf T}$ gibi hem düşük ranklı hem seyrek olan bir matris iki yolla ayrılabilir, dolayısıyla eşevresizlik yine gerekir. Sıradaki sonuç Candès, Li, Ma ve Wright'a aittir. Onu ispatsız veriyoruz.
 
-::: proposition prop:mcp-rpca (Temel bileşen takibiyle tam geri kazanma)
+::: proposition prop:mcp-rpca (Temel bileşen takibiyle tam geri kazanma) {lean="none: the proof of Candes, Li, Ma and Wright builds a dual certificate by golfing with concentration inequalities for random matrices, which Mathlib does not have"}
 $L_0 \in \mathbb{R}^{n \times n}$'nin rankı $r$, indirgenmiş tekil değer ayrışımı $U \Sigma V^{\mathsf T}$ olsun; sütun ve satır uzaylarının eşevreliliği en çok $\mu$ ve $\lVert U V^{\mathsf T} \rVert_\infty \le \sqrt{\mu r} / n$ olsun. $S_0$'ın desteği, $s$ konumluk kümeler arasından düzgün dağılımla seçilsin; işaretleri önceden sabitlenmiş ya da rastgele olsun. Öyle $c, \rho_r, \rho_s > 0$ sabitleri vardır ki $r \le \rho_r n \mu^{-1} (\log n)^{-2}$ ve $s \le \rho_s n^2$ ise en az $1 - c n^{-10}$ olasılıkla @eq:mcp-pcp probleminin $\lambda = 1 / \sqrt n$ ile tek çözümü $(L_0, S_0)$'dır [@candes2011].
 :::
 

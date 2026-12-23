@@ -1,7 +1,7 @@
 ---
 title: Genel biçim
 source: content/N5-complex-analysis/03-cauchy-theorem/08-cint-general.md
-source_hash: "6ba39346"
+source_hash: "743dca75"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir çevrim, kapalı parçalı pürüzsüz $\gamma_1, \dots, \gamma_m$ eğrileri
 $$ \oint_\Gamma f(z) \, dz = \sum_{k = 1}^{m} \oint_{\gamma_k} f(z) \, dz , \qquad n(\Gamma, a) = \sum_{k = 1}^{m} n(\gamma_k, a) \quad (a \notin \Gamma^*) . $$ {#eq:cint-cycle}
 İzi $U$ içinde olan bir çevrimin $U$ içinde olduğu söylenir. @thm:cint-index-integer gereğince $n(\Gamma, a)$ indisi bir tam sayıdır, $\mathbb{C} \setminus \Gamma^*$ kümesinin her bileşeninde sabittir ve sınırsız bileşende $0$'dır.
 
-::: theorem thm:cint-general (Cauchy teoremi, genel biçim)
+::: theorem thm:cint-general (Cauchy teoremi, genel biçim) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the theorem of Cauchy"}
 $U$ açık olsun ve $f$, $U$ üzerinde holomorf olsun. $\Gamma$, $U$ içinde bir çevrim olsun ve $U$ dışındaki her $a$ noktası için $n(\Gamma, a) = 0$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \oint_\Gamma f(z) \, dz = 0 . $$ {#eq:cint-general}
 :::

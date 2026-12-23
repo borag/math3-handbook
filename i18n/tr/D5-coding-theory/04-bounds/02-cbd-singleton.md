@@ -1,7 +1,7 @@
 ---
 title: "Singleton sınırı"
 source: content/D5-coding-theory/04-bounds/02-cbd-singleton.md
-source_hash: "36d5f104"
+source_hash: "448b7662"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $M = q^{n - d + 1}$ olan bir $(n, M, d)_q$ koduna **en büyük uzaklıklı ayrı
 
 $d = 1$ ile bütün $\mathbb{F}_q^n$ uzayı bir MDS kodudur. $[n, 1, n]_q$ tekrar kodu da öyledir. $n \ge 2$ için koordinatlarının toplamı 0 olan kelimeler bir $[n, n - 1, 2]_q$ MDS kodu oluşturur. Bu üç aile her $q$ için vardır ve onlara aşikâr MDS kodları deriz. Tetrakod başka bir örnektir. Bölüm 7'de Reed-Solomon kodları, her boyut için, uzunluğu $q$'ya kadar olan MDS kodları verir.
 
-::: proposition prop:cbd-mds-columns (MDS kodları ve sütunlar)
+::: proposition prop:cbd-mds-columns (MDS kodları ve sütunlar) {lean="none: the four conditions on columns, information sets and the check matrix need a long chain of equivalences"}
 $C$, $1 \le k \le n$ olan bir $[n, k]_q$ kodu ve $G$ onun bir üreteç matrisi olsun. Aşağıdakiler denktir.
 
 1. $C$ bir MDS kodudur.
@@ -54,7 +54,7 @@ Singleton sınırı gereğince $C$, ancak ve ancak $d \ge n - k + 1$ ise bir MDS
 
 Demek ki bir MDS kodunun bir kod kelimesinin herhangi $k$ sembolü öteki $n - k$ sembolü belirler. Hangi konumlarda olursa olsun $n - k$ sembol silinirse onları yeniden hesaplayabiliriz. Depolama sistemleri bu özelliği kullanır.
 
-::: proposition prop:cbd-mds-dual (Bir MDS kodunun duali)
+::: proposition prop:cbd-mds-dual (Bir MDS kodunun duali) {lean="none: rests on prop:cbd-mds-columns"}
 $1 \le k \le n - 1$ olsun. Bir $[n, k]_q$ kodu $C$, ancak ve ancak $C^{\perp}$ bir MDS koduysa bir MDS kodudur.
 :::
 
@@ -64,7 +64,7 @@ Dual bir $[n, n - k]_q$ kodudur ve $1 \le n - k \le n - 1$'dir. $C$'nin bir $H$ 
 
 $k$ üzerindeki koşul gereklidir, çünkü $k = n$ için dual $\{0\}$'dır ve onun en küçük uzaklığı yoktur.
 
-::: proposition prop:cbd-binary-mds (İkili MDS kodları)
+::: proposition prop:cbd-binary-mds (İkili MDS kodları) {lean="none: rests on thm:lcod-systematic"}
 $n \ge 1$ olsun. Uzunluğu $n$ olan ikili doğrusal MDS kodları, $[n, 1, n]$ tekrar kodu, bütün $[n, n, 1]$ uzayı ve $n \ge 2$ için $[n, n - 1, 2]$ çift ağırlık kodudur.
 :::
 
@@ -80,7 +80,7 @@ $n = 2$ için tekrar kodu ile çift ağırlık kodu aynı $\{00, 11\}$ kodudur.
 
 Sabit bir $q$ ve $k$ için bir MDS kodunun uzunluğu sınırlıdır. MDS sanısı, B. Segre'nin 1955'teki bir sorusuna dayanır. Sanı, $2 \le k \le q$ olmak üzere $\mathbb{F}_q$ üzerindeki doğrusal bir MDS kodunun uzunluğunun, $q$'nun çift sayı ve $k = 3$ ya da $k = q - 1$ olduğu durum dışında, en çok $q + 1$ olduğunu söyler. İstisnai durumlarda uzunluk en çok $q + 2$'dir. $k = 1$ için, tekrar kodları yüzünden, bir sınır yoktur. Sanının büyük bir parçası S. Ball'un bir teoremidir.
 
-::: proposition prop:cbd-ball-mds (Ball teoremi, ispatsız)
+::: proposition prop:cbd-ball-mds (Ball teoremi, ispatsız) {lean="none: the theorem of Ball on MDS codes is not in Mathlib; the proof is long"}
 $p$ asal ve $h \ge 1$ olmak üzere $q = p^h$ ve $2 \le k \le p$ olsun. $\mathbb{F}_q$ üzerinde boyutu $k$ olan her doğrusal MDS kodunun uzunluğu en çok $q + 1$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik oranı testleri
 source: content/P2-statistics/06-hypothesis-tests/06-hyt-likelihood-ratio.md
-source_hash: "2bddb44e"
+source_hash: "dc99e438"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Demek ki Student'in kendi istatistiğinin dağılımından bulduğu t testi, gen
 
 t testinde $\Lambda_n$'nin dağılımı kesindir. Çoğu modelde öyle değildir, ama büyük $n$ için $H_0$ altında $-2 \ln \Lambda_n$'nin dağılımı modele bağlı değildir.
 
-::: theorem thm:hyt-wilks (Wilks)
+::: theorem thm:hyt-wilks (Wilks) {lean="none: rests on thm:mle-asymptotic-normal"}
 1. $\Theta \subseteq \mathbb R$ açık bir aralık olsun, model @thm:mle-asymptotic-normal teoremindeki koşulları sağlasın ve $H_0 : \theta = \theta_0$ olsun. $\theta_0$ altında $-2 \ln \Lambda_n$, dağılımda $\chi^2(1)$'e yakınsar.
 2. $\Theta \subseteq \mathbb R^k$ açık olsun ve $\Theta_0$, $\theta$'nın $r$ tane pürüzsüz fonksiyonunun sıfır olduğu küme olsun ve bu fonksiyonların gradyanları bağımsız olsun. Düzenlilik koşulları altında ve $\theta_0 \in \Theta_0$ için, $\theta_0$ altında $-2 \ln \Lambda_n$ dağılımda $\chi^2(r)$'ye yakınsar.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Hadamard çarpanlara ayırma teoremi
 source: content/N5-complex-analysis/11-entire/07-ent-hadamard.md
-source_hash: "c5d8bf97"
+source_hash: "6bd61e50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tüm $p_n = p$ alınarak @thm:ent-weierstrass uygulanırsa kanonik çarpım yak�
 
 ## Teorem
 
-::: theorem thm:ent-hadamard (Hadamard çarpanlara ayırma teoremi)
+::: theorem thm:ent-hadamard (Hadamard çarpanlara ayırma teoremi) {lean="none: the factorization theorem of Hadamard is not in Mathlib; the proof is long"}
 $f$, sonlu $\rho$ mertebeli bir tam fonksiyon olsun. $0$'da mertebesi $m \ge 0$ olan bir sıfırı olsun ve diğer sıfırları, mertebelerine göre tekrarlanarak, $a_1, a_2, \dots$ olsun. $p$, $p \le \rho < p + 1$ olan tam sayı olsun. O zaman $\sum_n |a_n|^{-(p + 1)} < \infty$ ve
 $$ f(z) = z^m e^{g(z)} \prod_{n} E_p \Big( \frac{z}{a_n} \Big) $$ {#eq:ent-hadamard}
 olur; burada $g$, derecesi en çok $p$ olan bir polinomdur.
@@ -63,7 +63,7 @@ $-3 \le x \le 130$ için $\cos \sqrt{x}$ fonksiyonu; mertebesi $\frac{1}{2}$ ola
 
 Derecesi $d$ olan bir $g$ polinomu, mertebesi $d$ olan bir $e^{g}$ verir; bu bir tam sayıdır. Demek ki sonlu mertebeli ve sonlu sayıda sıfırı olan bir fonksiyonun mertebesi tam sayıdır. Bu şu sonucu verir.
 
-::: corollary cor:ent-noninteger-order (Mertebesi tam sayı olmayan fonksiyonlar)
+::: corollary cor:ent-noninteger-order (Mertebesi tam sayı olmayan fonksiyonlar) {lean="none: rests on thm:ent-hadamard"}
 Bir tam fonksiyonun $\rho$ mertebesi sonluysa ve tam sayı değilse, bu fonksiyonun sonsuz sayıda sıfırı vardır. Her $w \in \mathbb{C}$ değerini sonsuz kez alır.
 :::
 

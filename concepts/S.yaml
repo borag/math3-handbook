@@ -5537,6 +5537,7 @@
     tr: tabakalı örneklem
   forms:
     en: [stratified samples, stratum, strata, proportional allocation]
+    vi: [tầng, phân bổ theo tỉ lệ]
     tr: [tabaka, orantılı dağıtım]
   home: S22/01-studies-experiments/02-sty-random
   prerequisites: [simple-random-sample]
@@ -5554,6 +5555,7 @@
     tr: yanıtsızlık yanlılığı
   forms:
     en: [response rate]
+    vi: [tỉ lệ trả lời]
     tr: [yanıt oranı]
   home: S22/01-studies-experiments/03-sty-bias
   prerequisites: [biased-sample]
@@ -5564,6 +5566,7 @@
     tr: gözlemsel çalışma
   forms:
     en: [observational studies, treatment group, control group]
+    vi: [nhóm can thiệp, nhóm đối chứng]
     tr: [gözlemsel çalışmalar, deney grubu, kontrol grubu]
   home: S22/01-studies-experiments/04-sty-observational
   prerequisites: [population]
@@ -5584,6 +5587,7 @@
     tr: rastgele kontrollü deney
   forms:
     en: [randomized controlled experiments, experiment, randomized experiment]
+    vi: [thí nghiệm]
     tr: [deney, rastgele deney]
   home: S22/01-studies-experiments/05-sty-experiments
   prerequisites: [observational-study, simple-random-sample]

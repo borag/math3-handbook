@@ -1,7 +1,7 @@
 ---
 title: Genel formül
 source: content/N5-complex-analysis/04-integral-formula/07-cif-general.md
-source_hash: "9c7c9da9"
+source_hash: "ea962528"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bölüm 3, Cauchy teoremini çevrimler için verdi (@thm:cint-general) ve ispat�
 $U$ bölgesi, $|z| < 2.5$ diskinden (kesikli çizgi), gri çizilen, yarıçapı $0.3$ olan iki kapalı diskin çıkarılmasıyla elde edilir. $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ çevrimi büyük çember boyunca saat yönünün tersine, iki küçük çember boyunca saat yönünde dolanır. İndisi gölgeli kümede $1$'dir, küçük çemberlerin içinde ve büyük çemberin dışında $0$'dır. Bu yüzden $U$ dışındaki her noktada $0$'dır.
 :::
 
-::: theorem thm:cif-general-formula (Çevrimler için Cauchy teoremi ve formülü)
+::: theorem thm:cif-general-formula (Çevrimler için Cauchy teoremi ve formülü) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the formula of Cauchy"}
 $U$ açık olsun ve $\Gamma$, $U$ içinde bir çevrim olsun. Her $a \notin U$ için $n(\Gamma, a) = 0$ olsun. O zaman $U$ üzerinde holomorf her $f$ için
 $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta \quad (z \in U \setminus \Gamma^*), \qquad \oint_\Gamma f(\zeta) \, d\zeta = 0 . $$ {#eq:cif-general}
 :::

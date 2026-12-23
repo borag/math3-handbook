@@ -1,7 +1,7 @@
 ---
 title: "Entropi fonksiyonu ve bir yuvarın hacmi"
 source: content/D5-coding-theory/01-codes-channel/05-chan-entropy.md
-source_hash: "42cc245f"
+source_hash: "57815352"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $[0, 1]$ üzerinde $h_2 = h$, $h_3$ ve $h_4$ entropi fonksiyonları. Her biri $x
 
 ## Bir yuvarın hacmi
 
-::: theorem thm:chan-ball-entropy (Yuvarlar ve entropi)
+::: theorem thm:chan-ball-entropy (Yuvarlar ve entropi) {lean="none: Mathlib has no estimate of the sums of binomial coefficients by the entropy function; the proof is long"}
 $q \ge 2$ ve $n \ge 1$ olsun; $r$, $0 \le r \le (1 - 1/q) n$ olan bir tam sayı olsun. $x = r/n$ yazın. O zaman
 $$ \frac{1}{n + 1} \, q^{h_q(x) n} \le V_q(n, r) \le q^{h_q(x) n} . $$ {#eq:chan-ball-entropy}
 :::

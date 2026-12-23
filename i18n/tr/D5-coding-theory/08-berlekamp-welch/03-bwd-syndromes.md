@@ -1,7 +1,7 @@
 ---
 title: "Sendromlar ve anahtar denklem"
 source: content/D5-coding-theory/08-berlekamp-welch/03-bwd-syndromes.md
-source_hash: "fd927b5d"
+source_hash: "311ef740"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $S$ için **anahtar denklem** (key equation), $\mathbb{F}_q$ üzerinde şu koşu
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
 :::
 
-::: theorem thm:bwd-key-equation (Anahtar denklem sağlanır)
+::: theorem thm:bwd-key-equation (Anahtar denklem sağlanır) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}
 Her $e$ hatası için $\Lambda S \equiv \Omega \pmod{x^{2t}}$ ve $\gcd(\Lambda, \Omega) = 1$'dir. $w \le t$ ise $(\Lambda, \Omega)$ anahtar denklemin bir çözümüdür.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Sugiyama'nın Öklid algoritması"
 source: content/D5-coding-theory/08-berlekamp-welch/05-bwd-sugiyama.md
-source_hash: "d1280513"
+source_hash: "3ff0ad81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $a$ ve $b$ üzerinde Öklid algoritması, $r_i \equiv t_i b \pmod a$ olan küçük $r_i$ ve $t_i$ polinomları üretir (@prop:ffc-euclid-degrees). $a = x^{2t}$ ve $b = S$ için bu, dereceler yeterince küçük olunca, anahtar denklemin bir çözümüdür.
 
-::: proposition prop:bwd-sugiyama-unique (Anahtar denklemin bütün çözümleri)
+::: proposition prop:bwd-sugiyama-unique (Anahtar denklemin bütün çözümleri) {lean="none: rests on thm:bwd-key-equation"}
 $w \le t$ olsun. @eq:bwd-key anahtar denkleminin çözümleri şu ikililerdir:
 $$ (A, B) = (h\Lambda, h\Omega) , \qquad h \in \mathbb{F}_q[x] , \quad h \ne 0 , \quad \deg h \le t - w . $$
 Demek ki $\deg A$'sı en küçük olan çözümler, $(\Lambda, \Omega)$'nın sabit katlarıdır.
@@ -18,7 +18,7 @@ Demek ki $\deg A$'sı en küçük olan çözümler, $(\Lambda, \Omega)$'nın sab
 $\deg(h\Lambda) \le t$ ve $\deg(h\Omega) < t$ olduğu için bu ikililer çözümdür. Tersine, $(A, B)$ bir çözüm olsun. O zaman $A\Omega \equiv A \Lambda S \equiv \Lambda B \pmod{x^{2t}}$'dir. $A\Omega$'nın da $\Lambda B$'nin de derecesi $t + w \le 2t$'den küçüktür, dolayısıyla $A\Omega = \Lambda B$'dir. @thm:bwd-key-equation gereğince $\Lambda$ ile $\Omega$ aralarında asaldır, dolayısıyla $\Lambda$, $A$'yı böler. $A = h\Lambda$ yazın. O zaman $B = h\Omega$ ve $\deg h = \deg A - w \le t - w$'dir.
 :::
 
-::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa ve Namekawa)
+::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa ve Namekawa) {lean="none: rests on prop:ffc-euclid-degrees"}
 $w \le t$ ve $S \ne 0$ olsun. @eq:ffc-euclid Öklid algoritmasını $r_0 = x^{2t}$ ve $r_1 = S$ üzerinde çalıştırın ve $\deg r_i < t$ olan ilk $i$ indisinde durun. O zaman bir $h \ne 0$ sabiti için $t_i = h\Lambda$ ve $r_i = h\Omega$'dır.
 :::
 

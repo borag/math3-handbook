@@ -1,7 +1,7 @@
 ---
 title: "Krawtchouk polinomları"
 source: content/D5-coding-theory/10-macwilliams/04-macw-krawtchouk.md
-source_hash: "84ee4e9a"
+source_hash: "97cb9ef5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $K_0 = 1$, $K_1(X) = (q - 1)n - qX$ ve $K_k(0) = \binom{n}{k} (q - 1)^k$'dir.
 $k = 1$ için tanım $(q - 1)(n - X) - X$ verir. $X = 0$ için yalnızca $j = 0$ terimi 0 değildir.
 :::
 
-::: proposition prop:macw-orthogonality (Ortogonallik ve indirgeme bağıntısı)
+::: proposition prop:macw-orthogonality (Ortogonallik ve indirgeme bağıntısı) {lean="none: needs the generating function of the Krawtchouk polynomials in two variables; the proof is long"}
 1. $0 \le k, l \le n$ için
 $$ \sum_{i=0}^{n} \binom{n}{i} (q - 1)^i K_k(i) K_l(i) = \begin{cases} q^n \binom{n}{k} (q - 1)^k & \text{eğer } k = l , \\ 0 & \text{eğer } k \ne l . \end{cases} $$ {#eq:macw-orthogonality}
 2. $1 \le k \le n - 1$ ve $0 \le i \le n$ için
@@ -93,7 +93,7 @@ Kısım 3.7, mükemmel kodları dışlamak için S. P. Lloyd'un bir polinomunu k
 
 $n$, $k$ ve $q$ parametreleri bir MDS kodunun bütün ağırlıklarını belirler.
 
-::: theorem thm:macw-mds-weights (Bir MDS kodunun ağırlıkları)
+::: theorem thm:macw-mds-weights (Bir MDS kodunun ağırlıkları) {lean="none: needs the number of codewords that vanish on each set of positions and an inversion of the binomial sums; the proof is long"}
 $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve boyutu $k \ge 1$ olan doğrusal bir MDS kodu ve $d = n - k + 1$ olsun. $d \le w \le n$ için
 $$ A_w = \binom{n}{w} \sum_{j=0}^{w-d} (-1)^j \binom{w}{j} \bigl( q^{w-d+1-j} - 1 \bigr) . $$ {#eq:macw-mds}
 :::
@@ -120,7 +120,7 @@ $\operatorname{RS}_{16}[15, 5]$'in ağırlık dağılımı. Noktalar, uzunluğu 
 
 Küçük $r$ için $\sum_i i^r A_i$ toplamı, dual kodun yalnızca birkaç kelimesine bağlıdır.
 
-::: proposition prop:macw-pless (Kuvvet momentleri)
+::: proposition prop:macw-pless (Kuvvet momentleri) {lean="none: needs an exchange of binomial sums of both weight distributions; the proof is long"}
 $C$, $(A_i)$ ve $(A'_j)$, @thm:macw-krawtchouk teoremindeki gibi olsun. $0 \le r \le n$ için
 $$ \sum_{i=0}^{n} \binom{i}{r} A_i = \frac{|C|}{q^r} \sum_{j=0}^{r} (-1)^j \binom{n - j}{r - j} (q - 1)^{r-j} A'_j . $$ {#eq:macw-binomial-moments}
 Özel olarak $n \ge 2$ için

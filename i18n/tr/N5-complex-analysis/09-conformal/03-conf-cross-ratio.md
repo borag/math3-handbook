@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "acc37e6d"
+source_hash: "bc5c8c0d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ farklı noktalar olsun. O zaman
 $$ S(z) = \frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)} $$ {#eq:conf-to-zero-one-inf}
 dönüşümü, $S(z_1) = 0$, $S(z_2) = 1$ ve $S(z_3) = \infty$ olan bir Möbius dönüşümüdür. Determinantı $(z_2 - z_3)(z_2 - z_1)(z_1 - z_3) \ne 0$ olur. Noktalardan biri $\infty$ ise, onu içeren iki çarpanı atarız: $z_3 = \infty$ için dönüşüm $S(z) = \frac{z - z_1}{z_2 - z_1}$, $z_1 = \infty$ için $S(z) = \frac{z_2 - z_3}{z - z_3}$ olur.
 
-::: proposition prop:conf-three-points (Üç nokta bir Möbius dönüşümünü belirler)
+::: proposition prop:conf-three-points (Üç nokta bir Möbius dönüşümünü belirler) {lean="none: needs a matrix for each triple of points of the extended plane with several cases for infinity; the proof is long"}
 $z_1, z_2, z_3$ noktaları $\hat{\mathbb{C}}$ içinde farklı, $w_1, w_2, w_3$ noktaları da $\hat{\mathbb{C}}$ içinde farklı olsun. $j = 1, 2, 3$ için $T(z_j) = w_j$ olan tek bir $T$ Möbius dönüşümü vardır.
 :::
 

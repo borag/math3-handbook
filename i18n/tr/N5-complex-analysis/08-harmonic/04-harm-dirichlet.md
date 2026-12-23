@@ -1,7 +1,7 @@
 ---
 title: Disk içinde Dirichlet problemi
 source: content/N5-complex-analysis/08-harmonic/04-harm-dirichlet.md
-source_hash: "e95075a5"
+source_hash: "604a0845"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Diskte varlık
 
-::: theorem thm:harm-dirichlet-disc (Diskte Dirichlet probleminin çözümü)
+::: theorem thm:harm-dirichlet-disc (Diskte Dirichlet probleminin çözümü) {lean="none: Mathlib does not have the limit of the Poisson integral at the boundary; the proof is long"}
 $g$, $\mathbb{R}$ üzerinde sürekli ve periyodu $2\pi$ olan bir fonksiyon olsun. $\mathbb{D}$ üzerinde $u = P[g]$ ve çember üzerinde $u(e^{i\theta}) = g(\theta)$ alın. O zaman $u$, $\mathbb{D}$ üzerinde harmonik ve $\bar{\mathbb{D}}$ üzerinde süreklidir. $u$, bu sınır değerleriyle $\mathbb{D}$ için Dirichlet probleminin tek çözümüdür.
 :::
 

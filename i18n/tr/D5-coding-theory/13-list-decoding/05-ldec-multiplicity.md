@@ -1,7 +1,7 @@
 ---
 title: "Katlılığı yüksek sıfırlar"
 source: content/D5-coding-theory/13-list-decoding/05-ldec-multiplicity.md
-source_hash: "413ea2a4"
+source_hash: "91e664a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bir tek terimlinin bir polinomdaki katsayısı 0 değilse, bu tek terimli o poli
 Bir noktada katlılığın en az 3 olması. Dolu noktalar olarak çizilen, $u + v \le 2$ olan altı $Q^{[u,v]}$ Hasse türevi orada sıfır olmalıdır. Ötekiler serbesttir.
 :::
 
-::: proposition prop:ldec-hasse-conditions (r katlılığı için koşullar)
+::: proposition prop:ldec-hasse-conditions (r katlılığı için koşullar) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 $Q \ne 0$ ve $r \ge 1$ olsun. $Q$'nun $(a, b)$'deki katlılığı, $Q^{[u,v]}(a, b) \ne 0$ olan en küçük $u + v$'dir. Bu katlılık, ancak ve ancak $u + v < r$ olan bütün $u, v \ge 0$ için $Q^{[u,v]}(a, b) = 0$ ise en az $r$'dir. Bunlar $Q$'nun katsayıları üzerinde $r(r + 1)/2$ doğrusal koşuldur.
 :::
 

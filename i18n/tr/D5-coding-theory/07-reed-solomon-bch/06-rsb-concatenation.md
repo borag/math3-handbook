@@ -1,7 +1,7 @@
 ---
 title: "Zincirleme kodlar"
 source: content/D5-coding-theory/07-reed-solomon-bch/06-rsb-concatenation.md
-source_hash: "8204fa1e"
+source_hash: "189c32b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ G. D. Forney zincirlemeyi şu problemi düşünerek tanıttı: oranı kapasiteye
 
 Aynı plan, uzaklığı iyi olan uzun kodlar verir.
 
-::: proposition prop:rsb-zyablov (Zyablov sınırı)
+::: proposition prop:rsb-zyablov (Zyablov sınırı) {lean="none: rests on thm:cbd-varshamov"}
 $q$ bir asal kuvveti, $\theta = 1 - 1/q$ ve $0 < \delta < \theta$ olsun. $h_q^{-1}$, $h_q$'nun $[0, \theta]$ üzerindeki tersi olsun. $0 < r < 1 - h_q(\delta)$ olan her $r$ ve her $\varepsilon > 0$ için, $\mathbb{F}_q$ üzerinde, uzunluğu keyfî büyük, göreli uzaklığı en az $\delta - \varepsilon$ ve oranı en az aşağıdaki sayı olan zincirleme kodlar vardır:
 $$ r \Bigl( 1 - \frac{\delta}{h_q^{-1}(1 - r)} \Bigr) - \varepsilon . $$ {#eq:rsb-zyablov}
 :::
@@ -71,7 +71,7 @@ $q = 2$ ve $\delta = 0.1$ için en iyi değer, $r$ yaklaşık $0.318$ iken $0.14
 
 İç kod için tablo araması bir formül değildir. 1972'de J. Justesen aramadan kaçındı. Her konum için, çoğu iyi olan bir kod listesinden, farklı bir iç kod aldı [@justesen1972].
 
-::: proposition prop:rsb-justesen (Justesen kodları)
+::: proposition prop:rsb-justesen (Justesen kodları) {lean="none: needs the ensemble of inner codes of Justesen and entropy estimates for binomial sums; the proof is long"}
 $0 < R < 1/2$ olsun. Açık formüllerle verilen, uzunlukları sonsuza ıraksayan ve oranları $R$'ye yakınsayan ikili doğrusal $C_1, C_2, \dots$ kodları vardır. Her $\varepsilon > 0$ için, sonlu sayıda kod dışında hepsinin göreli uzaklığı en az şudur:
 $$ (1 - 2R) \, h^{-1}(1/2) - \varepsilon , \qquad h^{-1}(1/2) = 0.1100\ldots $$ {#eq:rsb-justesen}
 Demek ki bu kodlar, bir indisten itibaren, [[asymptotically-good-codes|asimptotik olarak iyi bir aile]] oluşturur.

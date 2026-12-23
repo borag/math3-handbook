@@ -1,7 +1,7 @@
 ---
 title: Birkaç grup ve rank korelasyonu
 source: content/P2-statistics/08-rank-permutation-tests/06-perm-kruskal.md
-source_hash: "9a598724"
+source_hash: "4600fc81"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ H = \frac{12}{N(N+1)} \sum_{i=1}^k n_i \Bigl(\bar R_i - \frac{N+1}{2}\Bigr)^2
 
 $k = 2$ için $H$, standartlaştırılmış rank toplamının karesidir: $\frac{(W - E W)^2}{\operatorname{Var} W}$. Genel olarak $H$ bir rank istatistiğidir; bu yüzden sıfır dağılımı her sürekli dağılım için aynıdır ve bir program onu rankları permüte ederek hesaplayabilir. Ortalaması ve limiti basittir.
 
-::: proposition prop:perm-kruskal-wallis-limit ($H$'nin ortalaması ve limiti)
+::: proposition prop:perm-kruskal-wallis-limit ($H$'nin ortalaması ve limiti) {lean="none: needs the central limit theorem for samples without replacement; Mathlib does not have it"}
 $H_0$ altında, eşitlik yoksa, $E H = k - 1$ olur. Her $n_i \to \infty$ iken $H$, $\chi^2(k - 1)$ [[chi-squared-distribution|ki-kare dağılımına]] dağılımda yakınsar.
 :::
 

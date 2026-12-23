@@ -1,7 +1,7 @@
 ---
 title: Monodromi teoremi
 source: content/N5-complex-analysis/12-gamma-zeta/02-gz-monodromy.md
-source_hash: "6248c4c0"
+source_hash: "0923f3c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $a$ noktasından $b$ noktasına giden $\gamma_0, \gamma_1 \colon [0, 1] \to U$ yolları, $H(s, 0) = \gamma_0(s)$, $H(s, 1) = \gamma_1(s)$, $H(0, t) = a$ ve $H(1, t) = b$ olacak biçimde sürekli bir $H \colon [0, 1] \times [0, 1] \to U$ dönüşümü varsa $U$ içinde *uçları sabit homotopiktir*. Bu durumda her $\gamma_t = H(\cdot, t)$, $U$ içinde $a$'dan $b$'ye giden bir yoldur. @def:cint-homotopy içindeki kapalı eğriler başlangıç noktalarını oynatır, bu yollar ise oynatmaz. Basit bağlantılı bir bölgede (@def:cint-simply-connected) uçları aynı olan herhangi iki yol, uçları sabit homotopiktir. $\gamma_0$ yolunun ardından $\gamma_1$ yolunun tersi bir kapalı eğridir ve bu eğrinin sabit bir eğriye homotopisi, böyle bir $H$ dönüşümüne çevrilebilir.
 
-::: theorem thm:gz-monodromy (Monodromi teoremi)
+::: theorem thm:gz-monodromy (Monodromi teoremi) {lean="none: rests on thm:gz-uniqueness"}
 $U$ bir bölge olsun ve $(f, D)$, merkezi $U$ içindeki $a$ noktası olan bir fonksiyon elemanı olsun. $(f, D)$ elemanının, $U$ içinde $a$'dan başlayan her yol boyunca devam ettirilebildiğini varsayın.
 
 1. $\gamma_0$ ve $\gamma_1$, $U$ içinde $a$'dan $b$'ye giden ve $U$ içinde uçları sabit homotopik olan yollar olsun. O zaman $(f, D)$ elemanının $\gamma_0$ boyunca ve $\gamma_1$ boyunca devamları, $b$ yakınında birbiriyle uyuşan elemanlarla biter.

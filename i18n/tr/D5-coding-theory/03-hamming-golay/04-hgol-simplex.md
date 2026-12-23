@@ -1,7 +1,7 @@
 ---
 title: "Simpleks kodları"
 source: content/D5-coding-theory/03-hamming-golay/04-hgol-simplex.md
-source_hash: "61c6f46b"
+source_hash: "04ca8580"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $r \ge 2$ olsun. $\operatorname{Ham}(r, q)$ kodunun dual koduna, $\mathbb{F}_q$ 
 
 @thm:lcod-dual-dimension gereğince Hamming kodunun $H$ denetim matrisi, simpleks kodunun bir üreteç matrisidir. Demek ki kod kelimeleri, $a \in \mathbb{F}_q^r$ olmak üzere $aH = (a \cdot h_1, \dots, a \cdot h_n)$ kelimeleridir. Orantılı vektörlerin her sınıfı için bir harf vardır.
 
-::: theorem thm:hgol-simplex-weights (Bütün ağırlıklar eşittir)
+::: theorem thm:hgol-simplex-weights (Bütün ağırlıklar eşittir) {lean="none: needs a count of the projective points outside a hyperplane for the row space; the proof is long"}
 $r \ge 2$ için, $\mathbb{F}_q$ üzerinde boyutu $r$ olan simpleks kodu, $n = (q^r - 1)/(q - 1)$ olmak üzere, bir $[n, r, q^{r-1}]_q$ kodudur. Sıfırdan farklı her kod kelimesinin ağırlığı $q^{r-1}$'dir ve farklı herhangi iki kod kelimesinin uzaklığı $q^{r-1}$'dir.
 :::
 

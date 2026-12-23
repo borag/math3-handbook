@@ -1,7 +1,7 @@
 ---
 title: "Reed-Solomon kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/02-rsb-rs.md
-source_hash: "f1c4a8b0"
+source_hash: "cd3a2aff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg 
 
 Bu kod, @def:lcod-equivalent anlamında $\operatorname{RS}_q[n, k]$'ye denktir. Demek ki o da bir $[n, k, n - k + 1]_q$ kodudur.
 
-::: theorem thm:rsb-grs-dual (Bir GRS kodunun duali)
+::: theorem thm:rsb-grs-dual (Bir GRS kodunun duali) {lean="none: needs the sum of the values of a polynomial over the nodes with the Lagrange weights and a count of dimensions; the proof is long"}
 $1 \le k < n$ olsun. Noktaları $\alpha_i$, çarpanları $v_i$ ve boyutu $k$ olan GRS kodunun duali, noktaları aynı, boyutu $n - k$ ve çarpanları aşağıdaki sayılar olan GRS kodudur:
 $$ u_i = \Bigl( v_i \prod_{j \ne i} (\alpha_i - \alpha_j) \Bigr)^{-1} \qquad (1 \le i \le n) . $$ {#eq:rsb-dual-multipliers}
 :::

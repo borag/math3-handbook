@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/N2-multivariable-calculus/99-back/02-n2-where-next.md
-source_hash: "03cca619"
+source_hash: "02e8042e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bölüm 10, kutular üzerinde ve sınırının içeriği sıfır olan kümeler �
 
 İki kitap da bu kitabın yanında A2 İleri Doğrusal Cebir'i gerektirir; G4 ayrıca G1 Topoloji'yi de gerektirir.
 
-G3, Bölüm 3'ün eğrilerinden, Kısım 3.5'in Frenet çatısıyla başlar. Bu kitabın bir açıklamada ifade ettiği eğrilerin temel teoremini ve bu kitabın bir alıştırmaya bıraktığı, dışbükey eğriler için dört tepe noktası teoremini ispatlar. Regüler yüzeyleri, Kısım 8.3 ve 8.5'in ters fonksiyon ve kapalı fonksiyon teoremlerini ve Kısım 14.5'in yönlendirmesini kullanır. Gauss'un Theorema Egregium'unun ispatında Kısım 6.2'nin Schwarz teoremini kullanır. Dönüm noktası, Green teoremini ve dolanım sayısını kullanan Gauss-Bonnet teoremidir. G3 bu kitaptan Bölüm 2, 3, 6-9 ve 11-14'ü kullanır. G8 Riemann Geometrisi, G3'ten ve G4'ten başlayacaktır ve henüz yazılmamıştır.
+G3, Bölüm 3'ün eğrilerinden, Kısım 3.5'in Frenet çatısıyla başlar. Bu kitabın bir açıklamada ifade ettiği eğrilerin temel teoremini ve bu kitabın bir alıştırmaya bıraktığı, dışbükey eğriler için dört tepe noktası teoremini ispatlar. Regüler yüzeyleri, Kısım 8.3 ve 8.5'in ters fonksiyon ve kapalı fonksiyon teoremlerini ve Kısım 14.5'in yönlendirmesini kullanır. Gauss'un Theorema Egregium'unun ispatında Kısım 6.2'nin Schwarz teoremini kullanır. Dönüm noktası, Green teoremini ve dolanım sayısını kullanan Gauss-Bonnet teoremidir. G3 bu kitaptan Bölüm 2, 3, 6-9 ve 11-14'ü kullanır. G8 Riemann Geometrisi, G3'ten, G4 Manifoldlar'dan ve G5 Cebirsel Topoloji'den başlar ve her boyuttan manifoldlar üzerindeki metrikleri inceler.
 
 G4 bu kitabın analizini eğri uzaylarda yapar. Bir manifold her noktasının yakınında $\mathbb{R}^n$'nin açık bir kümesine benzer ve Kısım 8.3'ün ters fonksiyon teoremi onun altmanifoldlarını verir. G4 formları ve geri çekmeleri bir manifold üzerinde, Kısım 16.3 ile 16.5 arasında olduğu gibi tanımlar. Kısım 16.6'nın küpler için Stokes teoremini, sınırı olan, kompakt ve yönlendirilmiş her manifolda genişletir. Kısım 16.7'nin Poincaré lemmasını her $k$ için ispatlar ve tam olmayan kapalı formları ölçen de Rham kohomolojisini hesaplar. G4 bu kitaptan Bölüm 4 ile 6 arasını, 8'i ve 10 ile 16 arasını kullanır. G9 Diferansiyel Topoloji, G12 Lie Grupları ve G16 Simplektik Geometri gibi on bir kitap G4'ten başlayacaktır ve hiçbiri henüz yazılmamıştır.
 

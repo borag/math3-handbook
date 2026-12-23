@@ -1,14 +1,14 @@
 ---
 title: "Devirli kod olarak Reed-Solomon kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/03-rsb-cyclic.md
-source_hash: "bd7cdb05"
+source_hash: "fdba8e82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $q \ge 3$, $n = q - 1$'dir ve $\alpha$, $\mathbb{F}_q^\times$ grubunun bir üretecidir. Noktalar $\alpha_i = \alpha^{i-1}$'dir, dolayısıyla sıfırdan farklı bütün elemanlar geçer. Bölüm 6'daki gibi konumları 0'dan başlayarak numaralarız ve bir $f$ iletisinin kod kelimesi, $0 \le i < n$ için $c_i = f(\alpha^i)$'dir. Bu, $f$'nin kendisinin dönüşümüdür (@def:ffc-fourier). İkinci bir dönüşüm katsayıları ters sırada geri getirir.
 
-::: theorem thm:rsb-cyclic-rs (Reed-Solomon kodları devirlidir)
+::: theorem thm:rsb-cyclic-rs (Reed-Solomon kodları devirlidir) {lean="none: needs the zeros of the codeword polynomials at the powers of a primitive element and a count of dimensions; the proof is long"}
 $q \ge 3$, $n = q - 1$ ve $1 \le k < n$ olsun. Noktaları $1, \alpha, \dots, \alpha^{n-1}$ olan $\operatorname{RS}_q[n, k]$ kodu, üreteç polinomu aşağıdaki polinom olan devirli koddur:
 $$ g(x) = \prod_{j=1}^{n-k} (x - \alpha^j) . $$ {#eq:rsb-cyclic-g}
 :::

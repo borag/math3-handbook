@@ -1,7 +1,7 @@
 ---
 title: Kontrastlar ve çoklu karşılaştırmalar
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "a53d0c77"
+source_hash: "0fddddf8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Kestirimler $\hat\psi = 4$, 1 ve 0 kg'dır ve her birinin standart hatası $\sqr
 
 *Tukey.* Grup büyüklükleri eşit ve $n$ iken ortalamaların tüm $\binom{k}{2}$ farkı için studentlaştırılmış açıklık dağılımı kullanılır. $Z_1, \ldots, Z_k$ bağımsız $\mathcal{N}(0, 1)$ olsun ve $V \sim \chi^2(\nu)$ bunlardan bağımsız olsun. $Q = \frac{\max_i Z_i - \min_i Z_i}{\sqrt{V/\nu}}$ değişkeninin dağılımı $k$ ve $\nu$ parametreli studentlaştırılmış açıklık dağılımıdır ve $q_{k,\nu,\alpha}$ onun üst $\alpha$ noktasıdır.
 
-::: proposition prop:anova-tukey (Tukey aralıkları)
+::: proposition prop:anova-tukey (Tukey aralıkları) {lean="none: the quantile of the studentized range is defined by this law; the module has no law of the studentized range"}
 Normal model altında, her biri $n$ birimlik $k$ grup için, $s^2 = \operatorname{MSW}$ ve $\nu = k(n - 1)$ ile şu eşitlik geçerlidir:
 $$ \mathbb{P}\Big(|(\overline{Y}_{i\cdot} - \overline{Y}_{j\cdot}) - (\mu_i - \mu_j)| \le q_{k,\nu,\alpha}\frac{s}{\sqrt n} \text{ şu değerlerin her biri için: } i < j\Big) = 1 - \alpha . $$
 :::

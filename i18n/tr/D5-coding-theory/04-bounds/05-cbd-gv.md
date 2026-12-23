@@ -1,7 +1,7 @@
 ---
 title: "Gilbert-Varshamov sınırı"
 source: content/D5-coding-theory/04-bounds/05-cbd-gv.md
-source_hash: "a875610d"
+source_hash: "fa6b1836"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $n = 10$ ve $d = 5$ için $V_2(10, 4) = 386$'dır, dolayısıyla alt sınır $10
 
 İspattaki açgözlü kod genel olarak doğrusal değildir. Varshamov'un yöntemi doğrusal bir kod verir. Bu yöntem bir denetim matrisinin sütunlarını seçer ve @thm:lcod-columns hangi seçimlere izin verildiğini söyler.
 
-::: theorem thm:cbd-varshamov (Varshamov sınırı)
+::: theorem thm:cbd-varshamov (Varshamov sınırı) {lean="none: a construction column by column with a count of the sums of few columns; the proof is long"}
 $q$ bir asal kuvveti, $1 \le k \le n - 1$ ve $2 \le d \le n$ olsun.
 $$ V_q(n - 1, d - 2) < q^{n - k} , $$ {#eq:cbd-varshamov}
 ise en küçük uzaklığı en az $d$ olan bir $[n, k]_q$ kodu vardır.
@@ -95,7 +95,7 @@ Tablonun $p^r$ elemanı vardır ve her yeni sütun yaklaşık $p^{r+1}$ adım tu
 
 Üçüncü bir ispat rastgele bir kod alır. Varshamov sınırından biraz azını verir, ama doğrusal kodların büyük bölümünün bu kadar iyi olduğunu gösterir.
 
-::: proposition prop:cbd-random-linear (Rastgele doğrusal kodlar)
+::: proposition prop:cbd-random-linear (Rastgele doğrusal kodlar) {lean="none: rests on prop:lcod-random-contains"}
 $q$ bir asal kuvveti, $1 \le k \le n$ ve $1 \le d_0 \le n$ olsun ve $C$ düzgün dağılımlı rastgele bir $[n, k]_q$ kodu olsun. O zaman
 $$ \mathbb{P}(C \text{ kodunun en küçük uzaklığı şundan küçük: } d_0) \le \frac{(q^k - 1)(V_q(n, d_0 - 1) - 1)}{q^n - 1} . $$ {#eq:cbd-random-linear}
 Demek ki $(q^k - 1)(V_q(n, d_0 - 1) - 1) < q^n - 1$ ise en küçük uzaklığı en az $d_0$ olan bir $[n, k]_q$ kodu vardır.

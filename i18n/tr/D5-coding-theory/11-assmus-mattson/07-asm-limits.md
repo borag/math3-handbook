@@ -1,7 +1,7 @@
 ---
 title: "Kodlar ve tasarımların varlığı"
 source: content/D5-coding-theory/11-assmus-mattson/07-asm-limits.md
-source_hash: "6e17b82a"
+source_hash: "4de34f8c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bu olgular geriye üç bilinmeyen sayı bırakır. MacWilliams özdeşliği gere
 Mertebesi 10 olan bir projektif düzlemin kodunda her $i \le 55$ ağırlığından bulunacak kelimelerin sayısı, logaritmik bir ölçekle. Böyle bir düzlem yoktur, dolayısıyla kod da yoktur. Çelişkiyi 19 ağırlığı verdi.
 :::
 
-::: proposition prop:asm-lam (Lam, Thiel ve Swiercz)
+::: proposition prop:asm-lam (Lam, Thiel ve Swiercz) {lean="none: a computer search of many hours by Lam, Thiel and Swiercz; there is no proof in Lean"}
 $S(2, 11, 111)$ Steiner sistemi yoktur. Demek ki mertebesi 10 olan bir projektif düzlem yoktur.
 :::
 

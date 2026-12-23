@@ -1,7 +1,7 @@
 ---
 title: Asimptotik normallik
 source: content/P2-statistics/04-maximum-likelihood/06-mle-asymptotic.md
-source_hash: "cdeb23fc"
+source_hash: "eaba792d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Varyansı $\sigma^2$ olan bir dağılımın örneklem ortalaması, merkezî limi
 
 ## Teorem
 
-::: theorem thm:mle-asymptotic-normal (En çok olabilirlik kestiricisinin asimptotik normalliği)
+::: theorem thm:mle-asymptotic-normal (En çok olabilirlik kestiricisinin asimptotik normalliği) {lean="none: Mathlib has no asymptotic theory of the likelihood; the proof is long"}
 @sec:mle-information içindeki düzenlilik koşullarını ve $0 < I(\theta_0) < \infty$ varsayımını kabul edin. Ayrıca $\frac{\partial^3}{\partial\theta^3} \ln f(x; \theta)$ üçüncü türevinin var olduğunu ve $E_{\theta_0} K(X) < \infty$ ile aşağıdaki eşitsizliği sağlayan bir $\delta > 0$ ve bir $K$ fonksiyonunun bulunduğunu varsayın:
 $$ \Big| \frac{\partial^3}{\partial\theta^3} \ln f(x; \theta) \Big| \le K(x) \qquad \text{şu değerlerin her biri için: } x \text{ ve } |\theta - \theta_0| < \delta . $$
 $\hat\theta_n$, olasılıkta $\hat\theta_n \to \theta_0$ ve $P_{\theta_0}(S_n(\hat\theta_n) = 0) \to 1$ koşullarını sağlayan kestiriciler olsun. O zaman şu geçerlidir:

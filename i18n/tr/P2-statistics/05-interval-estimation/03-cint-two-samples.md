@@ -1,7 +1,7 @@
 ---
 title: İki örneklem
 source: content/P2-statistics/05-interval-estimation/03-cint-two-samples.md
-source_hash: "603f054a"
+source_hash: "7d025b07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Ana'nın verileri için $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.71
 
 $\sigma_1 \ne \sigma_2$ ise birleştirilmiş varyans iki farklı şeyi karıştırır ve kesin pivot kaybolur. Bu, Behrens-Fisher problemidir ve basit bir kesin aralık yoktur. Standart yaklaşık yanıt Welch'indir.
 
-::: proposition prop:cint-welch (Welch aralığı)
+::: proposition prop:cint-welch (Welch aralığı) {lean="none: the statement says that a law is close to a t law and gives no bound of the error, so it has no exact form"}
 İki örneklem normal olsun ve varyansları $\sigma_1^2$ ile $\sigma_2^2$ olsun. $W^2 = \frac{S_1^2}{m} + \frac{S_2^2}{n}$ ve şu sayı tanımlansın:
 $$ \nu = \frac{W^4}{\frac{(S_1^2/m)^2}{m - 1} + \frac{(S_2^2/n)^2}{n - 1}} . $$
 $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{W}$ değişkeninin dağılımı $t(\nu)$'ye yakındır ve $\bar X - \bar Y \pm t_{\nu, \alpha/2} W$ aralığının düzeyi $1 - \alpha$'ya yakındır.

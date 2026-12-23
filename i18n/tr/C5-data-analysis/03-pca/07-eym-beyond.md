@@ -1,7 +1,7 @@
 ---
 title: "Temel bileşenlerin ötesi"
 source: content/C5-data-analysis/03-pca/07-eym-beyond.md
-source_hash: "fabb730c"
+source_hash: "984d3588"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ burada $\mu \in \mathbb{R}^p$, $W \in \mathbb{R}^{p \times q}$, $y \sim N(0, I_q
 
 Bu ad çoğu zaman olasılıksal PCA olarak kısaltılır. Modelde $x$, $C = W W^{\mathsf T} + \sigma^2 I_p$ ile $N(\mu, C)$ [[multivariate-normal-distribution|çok değişkenli normal dağılımına]] sahiptir. Burada $C$, P2'deki gibi, satırların dağılımının kovaryans matrisidir. $y$ vektörü $q$ gizli faktörü tutar ve $\varepsilon$ gürültüsünün varyansı her doğrultuda aynıdır. Ortogonal bir $R$ için $W$'nin yerine $W R$ koymak $C$'yi değiştirmez, dolayısıyla yalnızca $W$'nin sütun uzayı kestirilebilir.
 
-::: theorem thm:eym-ppca (Tipping ve Bishop)
+::: theorem thm:eym-ppca (Tipping ve Bishop) {lean="none: Mathlib has no maximum likelihood theory for the normal model with the covariance W W^T + sigma^2 I"}
 $x_1, \dots, x_n$, @eq:eym-ppca modelinden bağımsız çekilmiş olsun. $S_n = X_c^{\mathsf T} X_c / n$'nin özdeğerleri $\lambda_1 \ge \dots \ge \lambda_p$, ortonormal özvektörleri $v_1, \dots, v_p$ olsun; $\lambda_q > \lambda_{q+1}$ ve $\lambda_{q+1} + \dots + \lambda_p > 0$ olsun, böylece aşağıda $\hat \sigma^2 > 0$ olur. O zaman $(\mu, W, \sigma^2)$'nin bir [[maximum-likelihood-estimator|en çok olabilirlik kestirimi]] şudur:
 $$ \hat \mu = \bar x , \qquad \hat \sigma^2 = \frac{\lambda_{q+1} + \dots + \lambda_p}{p - q} , \qquad \hat W = V_q \bigl( \Lambda_q - \hat \sigma^2 I_q \bigr)^{1/2} R , $$ {#eq:eym-ppca-mle}
 burada $\Lambda_q = \operatorname{diag}(\lambda_1, \dots, \lambda_q)$'dur ve $R \in \mathbb{R}^{q \times q}$ herhangi bir ortogonal matristir. Her en çok olabilirlik kestirimi bu biçimdedir.

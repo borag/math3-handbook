@@ -1,7 +1,7 @@
 ---
 title: Harnack eşitsizliği
 source: content/N5-complex-analysis/08-harmonic/05-harm-harnack.md
-source_hash: "0a4a6324"
+source_hash: "0b1df593"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $u \ge -c$ olsun. O zaman $u + c \ge 0$ fonksiyonu her $D(0, R)$ diski üzerinde
 
 Harnack eşitsizliği, harmonik fonksiyonların artan dizilerini denetler.
 
-::: theorem thm:harm-harnack-principle (Harnack ilkesi)
+::: theorem thm:harm-harnack-principle (Harnack ilkesi) {lean="none: Mathlib has no theorem on locally uniform limits of harmonic functions; the proof is long"}
 $U$ bir bölge ve $u_1 \le u_2 \le \cdots$, $U$ üzerinde harmonik fonksiyonlar olsun. O zaman ya $u_n$, $U$ üzerinde yerel düzgün olarak $\infty$'a ıraksar ya da $u_n$, $U$ üzerinde yerel düzgün olarak harmonik bir fonksiyona yakınsar.
 :::
 

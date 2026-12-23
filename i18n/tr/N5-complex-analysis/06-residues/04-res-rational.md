@@ -1,7 +1,7 @@
 ---
 title: Doğru üzerinde rasyonel fonksiyonlar
 source: content/N5-complex-analysis/06-residues/04-res-rational.md
-source_hash: "951834fb"
+source_hash: "dc3073ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $f(z) = \frac{1}{1 + z^4}$ için, $1.5 \le R \le 6$ aralığında logaritmik öl
 
 ## Rasyonel fonksiyonlar
 
-::: proposition prop:res-rational (Rasyonel fonksiyonların integralleri)
+::: proposition prop:res-rational (Rasyonel fonksiyonların integralleri) {lean="none: rests on thm:res-residue-theorem"}
 $P$ ve $Q$ polinomlar olsun, $\deg Q \ge \deg P + 2$ olsun ve $Q$'nun gerçek sıfırı olmasın. O zaman
 $$ \int_{-\infty}^{\infty} \frac{P(x)}{Q(x)} \, dx = 2\pi i \sum_{\operatorname{Im} a > 0} \operatorname{Res}\Big( \frac{P}{Q}, a \Big) , $$ {#eq:res-rational}
 olur. Toplam, $Q$'nun üst yarı düzlemdeki sıfırları üzerinden alınır.

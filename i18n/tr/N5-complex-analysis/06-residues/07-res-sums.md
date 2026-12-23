@@ -1,7 +1,7 @@
 ---
 title: Serilerin toplamları
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "b54b1941"
+source_hash: "84e7a146"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Düşey kenarlarda $z = \pm (N + \frac12) + iy$ olur. Kotanjantın periyodu $\pi
 
 ## Rasyonel fonksiyonların toplamları
 
-::: theorem thm:res-series-sum (Rezidülerle toplamlar)
+::: theorem thm:res-series-sum (Rezidülerle toplamlar) {lean="none: rests on thm:res-residue-theorem"}
 $f = P/Q$, $\deg Q \ge \deg P + 2$ olan bir rasyonel fonksiyon ve $a_1, \dots, a_k$ onun kutupları olsun. O zaman
 $$ \sum_{n \in \mathbb{Z}, \, n \ne a_j} f(n) = -\sum_{j=1}^{k} \operatorname{Res}\big( \pi \cot(\pi z) f(z), a_j \big) , $$ {#eq:res-series-sum}
 olur. Burada soldaki toplam, $f$'nin kutbu olmayan tam sayılar üzerinden alınır ve mutlak yakınsaktır.

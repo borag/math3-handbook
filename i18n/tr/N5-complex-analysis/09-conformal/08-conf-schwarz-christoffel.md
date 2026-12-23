@@ -1,7 +1,7 @@
 ---
 title: Schwarz-Christoffel formülü
 source: content/N5-complex-analysis/09-conformal/08-conf-schwarz-christoffel.md
-source_hash: "e25860a3"
+source_hash: "5680b493"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $z \mapsto z^{\alpha}$ dönüşümü, $0$ noktasındaki açıyı açar ya da kap
 
 $P$, köşeleri saat yönünün tersi sırayla $w_1, \dots, w_n$ olan sınırlı bir çokgen olsun. $w_k$ köşesindeki iç açı $(1 - \alpha_k)\pi$ olsun ve $-1 < \alpha_k < 1$ olsun. Yani $\alpha_k \pi$, sınırın $w_k$ köşesinde döndüğü açıdır. Sınır bir kez tam dönüş yaptığı için $\sum_k \alpha_k = 2$ olur.
 
-::: theorem thm:conf-schwarz-christoffel (Schwarz-Christoffel formülü)
+::: theorem thm:conf-schwarz-christoffel (Schwarz-Christoffel formülü) {lean="none: the formula of Schwarz and Christoffel is not in Mathlib; the proof is long"}
 $f$, $\mathbb{H}$ kümesini $P$ çokgeninin iç bölgesinin üzerine götüren ve gerçek eksene sürekli olarak genişleyen bir konform dönüşüm olsun. $x_1 < x_2 < \dots < x_n$ gerçek noktalarında $f(x_k) = w_k$ olsun ve $f(\infty)$, $P$'nin bir kenarı üzerinde olsun. O zaman şu eşitliği sağlayan $A \ne 0$ ve $B$ sabitleri vardır:
 $$ f(z) = A \int_0^z \prod_{k=1}^n (\zeta - x_k)^{-\alpha_k} \, d\zeta + B , $$ {#eq:conf-schwarz-christoffel}
 Burada her kuvvet, $\mathbb{H}$ üzerinde $\zeta - x_k$ argümanının $(0, \pi)$ içinde olduğu daldır.

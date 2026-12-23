@@ -1,7 +1,7 @@
 ---
 title: Fourier integralleri
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "42df1900"
+source_hash: "ed79a0e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $c$ yakınında $f(z) = \frac{b}{z - c} + g(z)$ yazılır ve $g$ holomorftur; do
 
 Yarım çember, rezidünün yarısını toplar. @exr:res-small-arc başka açılı yayları ele alır.
 
-::: proposition prop:res-dirichlet-integral (Dirichlet integrali)
+::: proposition prop:res-dirichlet-integral (Dirichlet integrali) {lean="none: the Dirichlet integral is not in Mathlib; the proof with an indented contour is long"}
 $$ \int_0^\infty \frac{\sin x}{x} \, dx = \lim_{R \to \infty} \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} . $$
 :::
 

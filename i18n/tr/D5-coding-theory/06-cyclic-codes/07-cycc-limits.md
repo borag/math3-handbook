@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodların simetrileri"
 source: content/D5-coding-theory/06-cyclic-codes/07-cycc-limits.md
-source_hash: "eb948663"
+source_hash: "cd178ca4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bölüm 2 otomorfizma grubunu ikili kodlar için tanımladı (@def:lcod-automorp
 
 $\gcd(u, n) = 1$ olan $u$ için $\mu_u$, $i$ konumundaki harfi $ui$ konumuna taşıyan permütasyon olsun.
 
-::: proposition prop:cycc-multiplier (Çarpan permütasyonları)
+::: proposition prop:cycc-multiplier (Çarpan permütasyonları) {lean="none: rests on thm:cycc-zeros"}
 $\gcd(n, q) = 1$ olsun ve $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve tanımlayıcı kümesi $T$ olan devirli bir kod olsun.
 
 1. $\gcd(u, n) = 1$ için $\mu_u$, $C$'yi tanımlayıcı kümesi $u^{-1} T$ olan devirli kodun üzerine gönderir.
@@ -32,13 +32,13 @@ Polinomlar cinsinden $\mu_q$, $c(x) \mapsto c(x^q)$ dönüşümüdür. Devirli s
 
 Genişletilmiş bir karesel kalan kodunun daha çok simetrisi vardır. Eklenen konuma $\infty$ deyin. Orada öteki harflerin toplamı durur, dolayısıyla genişletilmiş kodun her kelimesinin ağırlığı çift sayıdır. Konumlar artık $\mathbb{Z}/p\mathbb{Z} \cup \{\infty\}$'dur.
 
-::: proposition prop:cycc-gleason-prange (Gleason ve Prange)
+::: proposition prop:cycc-gleason-prange (Gleason ve Prange) {lean="none: the action of the projective special linear group on the extended quadratic residue codes is not in Mathlib; the proof is long"}
 $C$, uzunluğu bir $p$ asalı olan ikili bir karesel kalan kodu olsun ve $a, b, c, d \in \mathbb{Z}/p\mathbb{Z}$, $ad - bc = 1$ koşulunu sağlasın. O zaman konumların $i \mapsto (a i + b)/(c i + d)$ permütasyonu, genişletilmiş $\widehat{C}$ kodunun bir otomorfizmasıdır. Burada $\infty$, $a/c$'ye gider, $ci + d = 0$ olan bir $i$ konumu $\infty$'a gider ve $c = 0$ için $\infty$ konumu sabit kalır.
 :::
 
 Bunu ispatlamıyoruz. Bir ispat [@macwilliams1977, Bölüm 16] içindedir. $c = 0$ için dönüşümler $i \mapsto a^2 i + ab$'dir ve bunlar kaydırmadan ve $u = a^2 \in Q$ olan $\mu_u$'dan gelir. Yeni olan $i \mapsto -1/i$'dir. Kısım 6.6'daki tablonun on iki kodu için `TestResidue` onu bir tabana uygular ve sonucu doğrular.
 
-::: corollary cor:cycc-odd-distance (En küçük uzaklık tek sayıdır)
+::: corollary cor:cycc-odd-distance (En küçük uzaklık tek sayıdır) {lean="none: rests on prop:cycc-gleason-prange"}
 İkili bir karesel kalan kodunun en küçük uzaklığı tek sayıdır. Demek ki @thm:cycc-square-root, $d$ en küçük uzaklık olduğunda da geçerlidir.
 :::
 

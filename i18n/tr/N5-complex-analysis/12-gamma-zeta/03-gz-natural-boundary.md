@@ -1,7 +1,7 @@
 ---
 title: Doğal sınırlar
 source: content/N5-complex-analysis/12-gamma-zeta/03-gz-natural-boundary.md
-source_hash: "5171e9e4"
+source_hash: "e26f7e67"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $f(z) = \sum a_n (z - c)^n$ serisinin yakınsaklık yarıçapı $R$ olsun, $0 < 
 
 ## Boşluklu bir seri
 
-::: proposition prop:gz-lacunary (Devam ettirilemeyen bir seri)
+::: proposition prop:gz-lacunary (Devam ettirilemeyen bir seri) {lean="none: needs the growth of the series on the radii to all roots of unity of order a power of 2; the proof is long"}
 $f(z) = \sum_{n \ge 0} z^{2^n}$ serisinin yarıçapı $1$'dir ve birim çember onun doğal sınırıdır.
 :::
 
@@ -43,7 +43,7 @@ $f(z) = \sum z^{2^n}$ fonksiyonunun, $w = 1$, $w = i$ (kesikli) ve $w = e^{i\pi/
 
 İspat yalnızca üslerin arasındaki büyük boşlukları kullanır. Hadamard, büyük boşlukların her zaman yeterli olduğunu ispatlamıştır [@hadamard1892].
 
-::: theorem thm:gz-gap (Hadamard boşluk teoremi)
+::: theorem thm:gz-gap (Hadamard boşluk teoremi) {lean="none: the gap theorem of Hadamard is not in Mathlib; the proof is long"}
 $f(z) = \sum_{k \ge 0} a_k z^{n_k}$ serisinin yarıçapı $1$ olsun ve üsler, sabit bir $\lambda > 1$ ile her $k$ için $n_{k+1} \ge \lambda n_k$ koşulunu sağlasın. O zaman birim çember $f$'nin doğal sınırıdır.
 :::
 

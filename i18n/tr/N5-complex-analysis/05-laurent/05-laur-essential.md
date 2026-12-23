@@ -1,7 +1,7 @@
 ---
 title: Esaslı tekil noktalar
 source: content/N5-complex-analysis/05-laurent/05-laur-essential.md
-source_hash: "a86d34d3"
+source_hash: "f8ed4da5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $1 \le |k| \le 8$ için $e^{1/z_k} = 2i$ olan $z_k$ noktaları (dolu noktalar) v
 
 1879 ve 1880 yıllarında Émile Picard, $e^{1/z}$ örneğinin genel durumu gösterdiğini ispatladı. Teoremini ispatsız veriyoruz. İspatlar, bu kitabın kurmadığı araçlar gerektirir. Modüler fonksiyon ya da Bloch ve Montel teoremleri bunlara örnektir.
 
-::: theorem thm:laur-picard (Picard'ın büyük teoremi)
+::: theorem thm:laur-picard (Picard'ın büyük teoremi) {lean="none: the great theorem of Picard is not in Mathlib"}
 $f$ fonksiyonunun $a$ noktasında bir esaslı tekil noktası olsun. O zaman $a$ merkezli ve $f$ fonksiyonunun holomorf olduğu her delinmiş diskte $f$, en çok bir istisna dışında her karmaşık değeri sonsuz kez alır.
 :::
 

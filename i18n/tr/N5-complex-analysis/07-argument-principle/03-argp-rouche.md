@@ -1,7 +1,7 @@
 ---
 title: Rouché teoremi
 source: content/N5-complex-analysis/07-argument-principle/03-argp-rouche.md
-source_hash: "4ced2435"
+source_hash: "1ca0fb97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $f$ fonksiyonunun bir eğrinin içindeki sıfırlarını saymak için $f$ ile, s
 
 ## Teorem
 
-::: theorem thm:argp-rouche (Rouché teoremi)
+::: theorem thm:argp-rouche (Rouché teoremi) {lean="none: rests on thm:argp-argument-principle"}
 $U$ açık olsun ve $f$ ile $g$, $U$ üzerinde holomorf olsun. $\Gamma$, $U$ içinde bir döngü olsun ve her $w \notin U$ için $n(\Gamma, w) = 0$ olsun. Eğer
 $$ |f(z) - g(z)| < |f(z)| \qquad \text{şu değerlerin her biri için: } z \in \Gamma^* , $$ {#eq:argp-rouche}
 ise $\sum_a n(\Gamma, a) \, m_a(f) = \sum_a n(\Gamma, a) \, m_a(g)$ olur. Burada $m_a(f)$ ve $m_a(g)$, $f$ ve $g$ fonksiyonlarının $a$ noktasındaki sıfırlarının mertebeleridir. Özel olarak, $\gamma$ eğrisi $\bar D \subseteq U$ olan sınırlı bir $D$ bölgesinin çevresinde bir kez dolanıyorsa, $f$ ve $g$ fonksiyonlarının $D$ içindeki sıfır sayıları aynıdır.
@@ -48,7 +48,7 @@ $z^5 + 3z + 1$ fonksiyonunun sıfırları ve Rouché sayımının $|z| = 1$ ve $
 
 ## Sıfırlar katsayılara sürekli olarak bağlıdır
 
-::: corollary cor:argp-roots-continuous (Kökler sürekli hareket eder)
+::: corollary cor:argp-roots-continuous (Kökler sürekli hareket eder) {lean="none: rests on thm:argp-rouche"}
 $p$, derecesi $n$ olan ve $a$ noktasında mertebesi $m$ olan bir sıfırı bulunan bir polinom olsun ve $\varepsilon > 0$, $a$'dan $p$'nin diğer sıfırlarına olan uzaklıktan küçük olsun. O zaman öyle bir $\eta > 0$ vardır ki, katsayıları $p$'nin katsayılarından $\eta$'dan az farklı olan ve derecesi en fazla $n$ olan her $q$ polinomunun $D(a, \varepsilon)$ içinde tam olarak $m$ sıfırı vardır.
 :::
 

@@ -2686,6 +2686,7 @@
     tr: çift permütasyon
   forms:
     en: [even permutations, odd permutation, odd permutations]
+    vi: [hoán vị lẻ]
     tr: [tek permütasyon]
   home: A3/06-symmetric-alternating/03-alt-sign
   prerequisites: [permutation-sign, transposition]
@@ -3325,6 +3326,7 @@
     tr: halka izomorfizması
   forms:
     en: [ring isomorphisms, isomorphic rings]
+    vi: [các vành đẳng cấu]
   home: A4/01-rings-ideals/05-rng-homomorphisms
   prerequisites: [ring-homomorphism]
   mathlib: RingEquiv
@@ -3343,7 +3345,7 @@
     tr: ideal
   forms:
     en: [ideals, two-sided ideal, left ideal, right ideal]
-    vi: [iđêan hai phía]
+    vi: [iđêan hai phía, iđêan trái, iđêan phải]
     tr: [iki yanlı ideal, sol ideal, sağ ideal]
   home: A4/01-rings-ideals/06-rng-ideals
   prerequisites: [ring, subgroup]

@@ -1,7 +1,7 @@
 ---
 title: "Çoğunluk oyuyla çözme"
 source: content/D5-coding-theory/09-reed-muller/05-rmc-majority.md
-source_hash: "97656768"
+source_hash: "b2fc871a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\operatorname{RM}(r, m)$'nin bir kelimesi gönderilir ve bazı harfler yanlış
 $$ Q_S(b) = \{ x \in \mathbb{F}_2^m : x_i = b_i \text{, şu değerlerin her biri için: } i \notin S \} . $$ {#eq:rmc-subcube}
 olsun. $S$'deki koordinatlar serbesttir, dolayısıyla $Q_S(b)$'nin $2^{|S|}$ noktası vardır. $b$ için $2^{m - |S|}$ seçim vardır. Bu $b$'ler için $Q_S(b)$ kümeleri ayrıktır ve bütün noktaları örter.
 
-::: proposition prop:rmc-votes (Oylar)
+::: proposition prop:rmc-votes (Oylar) {lean="none: needs the sums of monomials over the subcubes; the proof is long"}
 $c$, $\sum_T a_T x_T$ indirgenmiş polinomunun kelimesi olsun. $S$, $S$'yi içeren ve $S$'den büyük olan her $T$ için $a_T = 0$ olacak biçimde bir küme olsun. O zaman $2^{m - |S|}$ tane $b$ noktasının her biri için
 $$ \sum_{x \in Q_S(b)} c(x) = a_S . $$ {#eq:rmc-votes}
 :::
@@ -63,7 +63,7 @@ for s := r; s >= 0; s-- {
 }
 ```
 
-::: theorem thm:rmc-majority (Reed algoritması uzaklığın yarısına kadar düzeltir)
+::: theorem thm:rmc-majority (Reed algoritması uzaklığın yarısına kadar düzeltir) {lean="none: rests on prop:rmc-votes"}
 $0 \le r < m$ ve $c \in \operatorname{RM}(r, m)$ olsun. $y$, $c$'den en çok $2^{m-r-1} - 1$ konumda farklıysa @alg:rmc-majority $c$'nin katsayılarını döndürür.
 :::
 

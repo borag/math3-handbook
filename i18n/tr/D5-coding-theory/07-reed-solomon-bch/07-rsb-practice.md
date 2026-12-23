@@ -1,7 +1,7 @@
 ---
 title: "İş başında Reed-Solomon kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/07-rsb-practice.md
-source_hash: "634fe994"
+source_hash: "c7a87651"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $C$ bir $[n, k]_q$ kodu ve $I \ge 1$ olsun. $C$'nin $I$ tane kod kelimesini, $c^
 
 Demek ki $0 \le i < I$ ve $0 \le j < n$ için, $i$ numaralı kod kelimesinin $j$ harfi $jI + i$ konumuna gider.
 
-::: proposition prop:rsb-interleave (Patlamalar ve serpiştirme)
+::: proposition prop:rsb-interleave (Patlamalar ve serpiştirme) {lean="none: needs the interleaving map on words with its dimension, distance and action on cyclic bursts; the proof is long"}
 $C$, $k \ge 1$ olan bir $[n, k, d]_q$ kodu ve $I \ge 1$ olsun. Derinliği $I$ olan serpiştirilmiş kod bir $[In, Ik, d]_q$ kodudur. $1 \le b \le n$ olsun. O zaman uzunluğu en çok $Ib$ olan devirli bir patlama (@def:cycc-burst), $I$ kod kelimesinin her birinde en çok $b$ harfi değiştirir.
 :::
 

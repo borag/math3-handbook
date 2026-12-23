@@ -1,7 +1,7 @@
 ---
 title: Bootstrap neden işe yarar
 source: content/P2-statistics/09-bootstrap/05-boot-consistency.md
-source_hash: "5f887e30"
+source_hash: "9ea509b5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $H_n(x) = P\big( \sqrt n (\bar X_n - \mu) \le x \big)$, ortalamanın ölçeklenm
 $$ \hat H_n(x) = P^*\big( \sqrt n (\bar X_n^* - \bar X_n) \le x \big) , $$
 Bu, $X_1, \dots, X_n$ verisine bağlı olduğu için rastgele bir fonksiyondur. İki fonksiyon arasındaki en büyük uzaklığın 0'a yakınsadığını gösteriyoruz.
 
-::: theorem thm:boot-mean-consistent (Ortalamanın bootstrap'i tutarlıdır)
+::: theorem thm:boot-mean-consistent (Ortalamanın bootstrap'i tutarlıdır) {lean="none: Mathlib has no theorem of Berry and Esseen"}
 $X_1, X_2, \dots$ b.a.d. olsun; ortalaması $\mu$, varyansı $\sigma^2 > 0$ ve $\rho = E|X_1 - \mu|^3 < \infty$ olsun. O zaman hemen hemen kesin olarak
 $$ \sup_{x \in \mathbb{R}} \big| \hat H_n(x) - H_n(x) \big| \to 0 . $$
 :::

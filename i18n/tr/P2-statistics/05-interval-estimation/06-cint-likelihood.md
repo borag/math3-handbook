@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik aralıkları
 source: content/P2-statistics/05-interval-estimation/06-cint-likelihood.md
-source_hash: "0c78e05b"
+source_hash: "502745d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $\alpha = 0.05$ için $\chi^2_{1, 0.05} = 3.841 = 1.96^2$ olur, bu yüzden küme
 
 $\ell_n$ içbükey ise, üstel ailede olduğu gibi (Bölüm 3), küme bir aralıktır. Genel durumda aralıkların birleşimi olabilir ve “aralık” adı yalnızca alışkanlıktan kullanılır.
 
-::: proposition prop:cint-likelihood-asymptotic (Olabilirlik aralığı asimptotik düzeye sahiptir)
+::: proposition prop:cint-likelihood-asymptotic (Olabilirlik aralığı asimptotik düzeye sahiptir) {lean="none: rests on thm:mle-asymptotic-normal"}
 @thm:mle-asymptotic-normal koşulları altında, $\theta_0$ gerçek değer olmak üzere,
 $$ P_{\theta_0}\Bigl( 2\bigl(\ell_n(\hat\theta_n) - \ell_n(\theta_0)\bigr) \le \chi^2_{1,\alpha} \Bigr) \to 1 - \alpha . $$
 :::

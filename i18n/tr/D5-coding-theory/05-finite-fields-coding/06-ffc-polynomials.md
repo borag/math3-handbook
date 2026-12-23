@@ -1,7 +1,7 @@
 ---
 title: "Uygulamada polinomlar"
 source: content/D5-coding-theory/05-finite-fields-coding/06-ffc-polynomials.md
-source_hash: "a25e3d1b"
+source_hash: "9d782723"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Burada $r_{i+1} = 0$ ya da $\deg r_{i+1} < \deg r_i$'dir. Algoritma, bir $h \ge 
 6. | satırları döndürün
 :::
 
-::: proposition prop:ffc-euclid-degrees (Öklid algoritmasında dereceler)
+::: proposition prop:ffc-euclid-degrees (Öklid algoritmasında dereceler) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
 $b \ne 0$ olsun. O zaman $0 \le i \le h + 1$ için $r_i = s_i a + t_i b$'dir. Ayrıca $a \ne 0$ ve $\deg a \ge \deg b$ ise
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{şu değerler için: } 1 \le i \le h + 1 . $$
 :::

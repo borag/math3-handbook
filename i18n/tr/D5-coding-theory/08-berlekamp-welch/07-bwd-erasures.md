@@ -1,7 +1,7 @@
 ---
 title: "Silintiler ve tek türlü çözmenin sınırları"
 source: content/D5-coding-theory/08-berlekamp-welch/07-bwd-erasures.md
-source_hash: "cbfcb72f"
+source_hash: "ea7d79ac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Daha kısa olan kod genel olarak devirli değildir. Sendromlu çözücüleri kul
 
 $\mathbb{F}_q$ üzerindeki bir BCH kodunun sıfırları bir genişleme cismindedir, sendromları da öyle.
 
-::: proposition prop:bwd-bch-decode (BCH kodlarını çözme)
+::: proposition prop:bwd-bch-decode (BCH kodlarını çözme) {lean="none: rests on thm:bwd-pgz, thm:bwd-sugiyama and thm:bwd-massey"}
 $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$, tasarlanan uzaklığı $\delta \ge 3$ ve başlangıcı $b = 1$ olan BCH kodu olsun, $\alpha$ onun tanımındaki, mertebesi $n$ olan eleman olsun ve $t = \lfloor (\delta - 1)/2 \rfloor$ olsun. $c \in C$ ve $\operatorname{wt}(e) \le t$ olmak üzere $y = c + e$ ise, Kısım 8.4-8.6'nın çözücüleri $e$'yi $1 \le j \le 2t$ için $S_j = y(\alpha^j)$'den bulur.
 :::
 

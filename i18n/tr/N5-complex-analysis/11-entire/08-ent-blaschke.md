@@ -1,7 +1,7 @@
 ---
 title: Blaschke çarpımları
 source: content/N5-complex-analysis/11-entire/08-ent-blaschke.md
-source_hash: "472e94ca"
+source_hash: "3cdc478a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Sıfırları $0.5$, $-0.4 + 0.4i$ ve $-0.2 - 0.6i$ (noktalar) olan üçüncü de
 
 Bu türden fonksiyonlar yalnızca sonlu Blaschke çarpımlarıdır.
 
-::: corollary cor:ent-finite-blaschke (Çember üzerinde modülü 1 olan disk dönüşümleri)
+::: corollary cor:ent-finite-blaschke (Çember üzerinde modülü 1 olan disk dönüşümleri) {lean="none: needs a product over the zeros in the disc and a count of the solutions; the proof is long"}
 $f$, $\bar{\mathbb{D}}$ üzerinde sürekli, $\mathbb{D}$ üzerinde holomorf olsun ve $|z| = 1$ için $|f(z)| = 1$ olsun. O zaman $f$, modülü $1$ olan bir sabittir ya da sonlu bir Blaschke çarpımıdır. $n$ dereceli bir sonlu Blaschke çarpımı, her $w \in \mathbb{D}$ değerini $\mathbb{D}$ içinde mertebeleri sayarak tam $n$ kez alır.
 :::
 
@@ -47,7 +47,7 @@ Demek ki sonlu Blaschke çarpımları, $\mathbb{D}$'yi $\mathbb{D}$ üzerine gö
 
 $\mathbb{D}$ üzerinde sınırlı bir holomorf fonksiyonun sonsuz sayıda sıfırı olabilir, ama bu sıfırlar çembere çok yavaş yaklaşamaz. Jensen formülü kesin koşulu verir.
 
-::: theorem thm:ent-blaschke-condition (Blaschke koşulu)
+::: theorem thm:ent-blaschke-condition (Blaschke koşulu) {lean="none: infinite Blaschke products are not in Mathlib; the proof is long"}
 1. $f$, $\mathbb{D}$ üzerinde holomorf ve sınırlı olsun, her yerde $0$ olmasın ve $a_1, a_2, \dots$ da mertebeleri kadar tekrarlanan sıfırları olsun. O zaman $\sum_n (1 - |a_n|) < \infty$'dir.
 2. $a_n \in \mathbb{D} \setminus \{0\}$ ve $\sum_n (1 - |a_n|) < \infty$ olsun. O zaman @eq:ent-blaschke-infinite çarpımı $\mathbb{D}$ üzerinde yerel düzgün yakınsar. $B$'nin sıfırları, mertebesi $m$ olan $0$ noktası ve $a_n$ noktalarıdır ve $\mathbb{D}$ üzerinde $|B| < 1$'dir.
 :::

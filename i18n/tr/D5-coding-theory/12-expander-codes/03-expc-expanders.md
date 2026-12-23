@@ -1,7 +1,7 @@
 ---
 title: "İki parçalı genişleticiler"
 source: content/D5-coding-theory/12-expander-codes/03-expc-expanders.md
-source_hash: "c9c6dee7"
+source_hash: "61ed1bb9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ $n = 1000$ olan üç rastgele $(c, 2c)$-düzenli çizgede, aynı büyüklükteki
 
 $G_{1000}$'deki ikilinin gösterdiği gibi, küçük kümelerin şansı kötü olabilir. Büyük $n$ ve $c \ge 5$ için bu, $\alpha = 3/4$ iken bile küçük bir olasılıkla olur.
 
-::: theorem thm:expc-random (Rastgele çizgeler genişleticidir)
+::: theorem thm:expc-random (Rastgele çizgeler genişleticidir) {lean="none: a union bound over all sets of positions in a random bipartite graph with limits; the proof is long"}
 $c \ge 2$, $\beta > 0$ ve $0 < \alpha < 1 - 1/c$ olsun. Şu özelliği taşıyan bir $\gamma \in (0, 1]$ vardır. $m = \lceil \beta n \rceil$ olsun ve $n$ konumun her birini, $m$ denetim arasından düzgün dağılımla ve bağımsız olarak seçilen $c$ farklı denetime bağlayın. $n \to \infty$ iken bu çizgenin bir $(c, \gamma, \alpha)$ iki parçalı genişletici olması olasılığı 1'e yakınsar.
 :::
 
@@ -116,7 +116,7 @@ $\alpha < 1 - 1/c$ koşulu, en azından düzenli çizgeler için gereklidir (@ex
 
 Teorem belirli bir çizge vermez ve @eq:expc-expansion özelliği için hızlı bir test içermez. Açık olarak verilen çizgeler bilinir. Sonraki ifade, M. Capalbo, O. Reingold, S. Vadhan ve A. Wigderson'ın, ispatlamadığımız bir teoremidir.
 
-::: proposition prop:expc-capalbo (Açık genişleticiler, ispatsız)
+::: proposition prop:expc-capalbo (Açık genişleticiler, ispatsız) {lean="none: the construction of Capalbo, Reingold, Vadhan and Wigderson is not in Mathlib; the book gives no proof"}
 $0 < \varepsilon < 1$ ve $0 < \beta \le 1$ olsun. Öyle bir $c$, bir $\gamma > 0$ ve bir algoritma vardır ki, algoritma sonsuz çoklukta $n$ için, $n$ konumlu ve en çok $\beta n$ denetimli bir $(c, \gamma, 1 - \varepsilon)$ iki parçalı genişletici kurar. Algoritmanın çalışma zamanı $n$'ye göre polinomdur.
 :::
 

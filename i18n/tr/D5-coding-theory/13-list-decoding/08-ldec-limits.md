@@ -1,7 +1,7 @@
 ---
 title: "Kapasiteye doğru"
 source: content/D5-coding-theory/13-list-decoding/08-ldec-limits.md
-source_hash: "47c0f11a"
+source_hash: "72aea341"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Daha iyi iki aile
 
-::: proposition prop:ldec-parvaresh-vardy (Parvaresh ve Vardy, ispatsız)
+::: proposition prop:ldec-parvaresh-vardy (Parvaresh ve Vardy, ispatsız) {lean="none: the codes of Parvaresh and Vardy are not in Mathlib; the book gives no proof"}
 Her $m \ge 1$ tam sayısı için, büyüyen alfabeler üzerinde, $0 < R < 1/m$ olmak üzere oranı $R$ olan ve konumların, şu sayının altındaki her kesrine kadar hata için polinom zamanda listeyle çözülen kod aileleri vardır:
 $$ 1 - (mR)^{m/(m+1)} . $$ {#eq:ldec-parvaresh-vardy}
 :::
@@ -27,7 +27,7 @@ $\mathbb{F}_{17}$ üzerinde $m = 4$ ve $n = 16$ ile katlama. Ardışık dört de
 
 Oran değişmez. Bir çözücü, aynı sütundaki değerlerin birbiriyle ilişkili olmasını kullanabilir: bunlar $f(x), f(\gamma x), f(\gamma^2 x), \dots$'in aynı noktadaki değerleridir.
 
-::: proposition prop:ldec-folded (Guruswami ve Rudra, ispatsız)
+::: proposition prop:ldec-folded (Guruswami ve Rudra, ispatsız) {lean="none: the theorem of Guruswami and Rudra on folded codes is not in Mathlib; the book gives no proof"}
 $0 < R < 1$ ve $\varepsilon > 0$ olsun. Oranı en az $R$ olan ve konumların $1 - R - \varepsilon$ kesrine kadar hatadan listeyle çözülen bir katlanmış Reed-Solomon kodları ailesi vardır. Süre, listenin büyüklüğü ve alfabenin büyüklüğü uzunluğa göre polinomdur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "BCH kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/04-rsb-bch.md
-source_hash: "0bf93560"
+source_hash: "a8c7c6c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bir başlangıç belirtmezsek $b = 1$'dir. Bu durumda $0 \notin T$'dir, çünkü
 
 $q - 1 = n$ için her yan kümenin tek bir elemanı vardır ve $q \ge 3$ için, @thm:rsb-cyclic-rs gereğince, tasarlanan uzaklığı $\delta$ olan BCH kodu $\operatorname{RS}_q[n, n - \delta + 1]$'dir.
 
-::: proposition prop:rsb-bch-dimension (Bir BCH kodunun boyutu)
+::: proposition prop:rsb-bch-dimension (Bir BCH kodunun boyutu) {lean="none: rests on thm:cycc-zeros"}
 $m$, $q$'nun $n$ modülündeki mertebesi olsun. Tasarlanan uzaklığı $\delta$ olan bir BCH kodunun boyutu en az $n - m(\delta - 1)$'dir. $q = 2$, $b = 1$ ve $\delta = 2t + 1 \le n$ için boyut en az $n - mt$'dir.
 :::
 
@@ -91,7 +91,7 @@ $$ g = 1 + x^4 + x^6 + x^7 + x^8 . $$
 Sınır $d \ge 5$ verir ve $g$, ağırlığı 5 olan bir kod kelimesidir. Demek ki bu bir $[15, 7, 5]$ kodudur. $\delta = 7$ için $K_5$'i ekleriz. Boyut 5'tir ve $g = 1 + x + x^2 + x^4 + x^5 + x^8 + x^{10}$'un ağırlığı 7'dir. Demek ki bu bir $[15, 5, 7]$ kodudur. Uzunluk 15 ve $d = 5$ için Hamming sınırı en çok 270 kelimeye izin verir, birinci kodun ise 128 kelimesi vardır.
 :::
 
-::: proposition prop:rsb-hamming-bch (Hamming kodları BCH kodlarıdır)
+::: proposition prop:rsb-hamming-bch (Hamming kodları BCH kodlarıdır) {lean="none: rests on prop:cycc-hamming-cyclic"}
 $m \ge 2$ ve $n = 2^m - 1$ olsun ve $\alpha$, $\mathbb{F}_{2^m}^\times$ grubunu üretsin. Uzunluğu $n$ ve tasarlanan uzaklığı 3 olan ikili BCH kodu $\operatorname{Ham}(m, 2)$ koduna denktir.
 :::
 

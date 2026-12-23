@@ -1,7 +1,7 @@
 ---
 title: "Karesel kalan kodları"
 source: content/D5-coding-theory/06-cyclic-codes/06-cycc-qr.md
-source_hash: "85991084"
+source_hash: "f21cbfb4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $p$, tek sayı olan bir asal olsun. $Q$, $p$ modülünde sıfırdan farklı kare
 $p \equiv \pm 1 \pmod 8$ bir asal olsun ve $\alpha$'nın $\mathbb{F}_2$'nin bir genişlemesindeki mertebesi $p$ olsun. Uzunluğu $p$ olan bir ikili **karesel kalan kodu** (quadratic residue code), uzunluğu $p$ olan ve $\alpha$'ya göre tanımlayıcı kümesi $Q$ ya da $N$ olan bir ikili devirli koddur.
 :::
 
-::: proposition prop:cycc-qr-dimension (Boyut ve denklik)
+::: proposition prop:cycc-qr-dimension (Boyut ve denklik) {lean="none: rests on thm:cycc-zeros"}
 $p \equiv \pm 1 \pmod 8$ bir asal olsun. $Q$ ve $N$ kümeleri, 2'nin $p$ modülündeki siklotomik yan kümelerinin birleşimleridir. Uzunluğu $p$ olan iki karesel kalan kodunun boyutu $(p + 1)/2$'dir; bunlar denktir ve $11 \dots 1$ kelimesini içerir. $\alpha$'nın başka bir seçimi aynı iki kodu verir.
 :::
 
@@ -48,7 +48,7 @@ Bir çember üzerinde 23 modülündeki kalanlar. Dolu noktalar sıfırdan farkl�
 
 İki kodda da ağırlığı tek sayı olan kelimeler vardır, çünkü $11 \dots 1$'in ağırlığı $p$'dir.
 
-::: theorem thm:cycc-square-root (Karekök sınırı)
+::: theorem thm:cycc-square-root (Karekök sınırı) {lean="none: rests on prop:cycc-qr-dimension"}
 $C$, uzunluğu bir $p$ asalı olan ikili bir karesel kalan kodu olsun ve $d$, kod kelimelerinin tek sayı olan ağırlıklarının en küçüğü olsun. O zaman $d^2 \ge p$'dir. $p \equiv 3 \pmod 4$ ise ayrıca $d^2 - d + 1 \ge p$'dir.
 :::
 

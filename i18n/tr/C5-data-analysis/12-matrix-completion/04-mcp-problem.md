@@ -1,7 +1,7 @@
 ---
 title: "Tamamlama problemi"
 source: content/C5-data-analysis/12-matrix-completion/04-mcp-problem.md
-source_hash: "04dd2598"
+source_hash: "68c7bb5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $\sum_i \lVert P_{\mathcal U} e_i \rVert^2 = \operatorname{tr} P_{\mathcal U} = 
 
 Sıradaki teorem, Candès ve Recht'in sonucunun Recht'in verdiği biçimidir. Onu ispatsız veriyoruz. Teoremde $M$'nin indirgenmiş tekil değer ayrışımı $U \Sigma V^{\mathsf T}$'dir ve $\lVert A \rVert_\infty$ en büyük $|A_{ij}|$'dir.
 
-::: theorem thm:mcp-recovery (Tam geri kazanma)
+::: theorem thm:mcp-recovery (Tam geri kazanma) {lean="none: the proof uses the noncommutative Bernstein inequality and the golfing scheme, and Mathlib has no concentration inequalities for random matrices"}
 $n_1 \le n_2$ olmak üzere $M \in \mathbb{R}^{n_1 \times n_2}$'nin rankı $r$ olsun. Sütun uzayının ve satır uzayının eşevreliliğinin en çok $\mu_0$ olduğunu ve $\lVert U V^{\mathsf T} \rVert_\infty \le \mu_1 \sqrt{r / (n_1 n_2)}$ olduğunu varsayalım. $\Omega$, düzgün dağılımla rastgele seçilen $m$ konum içersin. Bir $\beta > 1$ için
 $$ m \ge 32 \max(\mu_1^2, \mu_0) \, r (n_1 + n_2) \, \beta \log^2 (2 n_2) , $$
 ise en az $1 - 6 \log(n_2) (n_1 + n_2)^{2 - 2\beta} - n_2^{2 - 2\sqrt\beta}$ olasılıkla $M$, @eq:mcp-nuclear-min probleminin tek çözümüdür [@recht2011].

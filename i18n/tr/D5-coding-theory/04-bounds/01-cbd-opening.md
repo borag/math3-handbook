@@ -1,7 +1,7 @@
 ---
 title: "Bir kod ne kadar büyük olabilir?"
 source: content/D5-coding-theory/04-bounds/01-cbd-opening.md
-source_hash: "68eaea7a"
+source_hash: "ab4f2907"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $n = 7$ için 16 kelimelik kod A1'in Hamming kodudur. $n = 8$ için çizgenin 21
 
 $2^n$ kelimenin alt kümeleri üzerinde bir arama, büyük $n$ için umutsuzdur. $q = 2$ tablosunda bile kısa sürede boşluklar olur. Bu yüzden sınırlar ararız. Uzunluğun üç basit değişimi işe yarar.
 
-::: lemma lem:cbd-change-length (Uzunluğu değiştirmek)
+::: lemma lem:cbd-change-length (Uzunluğu değiştirmek) {lean="none: several inequalities from shortened and punctured codes with case splits; the proof is long"}
 $q \ge 2$ ve $n \ge 2$ olsun.
 
 1. $2 \le d \le n$ ise $A_q(n, d) \le A_q(n - 1, d - 1)$.

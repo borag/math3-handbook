@@ -1,7 +1,7 @@
 ---
 title: "AIC ve BIC"
 source: content/C5-data-analysis/06-model-selection/04-msel-criteria.md
-source_hash: "23856416"
+source_hash: "c9f97eba"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $Y_1, \dots, Y_n$ verisi bağımsız ve yoğunluğu $g$ olsun, model de $f_\thet
 $$ T(\hat\theta) = -2 n \, E_{Z}\big[\log f_{\hat\theta}(Z)\big] , $$
 burada $Z$, $g$'den gelen ve veriden bağımsız olan yeni bir çekiliştir. $-2\ell(\hat\theta)$ değeri $T(\hat\theta)$'yı, $\hat\theta$'yı seçmiş olan aynı veriyle kestirir; bu yüzden, eğitim hatasında olduğu gibi, fazla küçüktür.
 
-::: theorem thm:msel-aic (AIC beklenen ıraksamayı kestirir)
+::: theorem thm:msel-aic (AIC beklenen ıraksamayı kestirir) {lean="none: Mathlib has no asymptotic normality of maximum likelihood estimators and no convergence in law of the likelihood ratio, which the expansion of AIC needs"}
 $p$ boyutlu bir parametre kümesinin bir $\theta_0$ iç noktası için $g = f_{\theta_0}$ olsun ve @thm:mle-asymptotic-normal teoreminin @sec:mle-asymptotic kısmındaki çok parametreli biçiminin koşulları sağlansın. Ayrıca $2\ell(\hat\theta) - 2\ell(\theta_0)$ ile $T(\hat\theta) - T(\theta_0)$'ın beklenen değerlerinin sonlu olduğunu ve bu beklenen değerlerin limit dağılımlarının beklenen değerlerine yakınsadığını varsayın. O zaman
 $$ E\,T(\hat\theta) - E\big[-2\ell(\hat\theta)\big] \to 2p \qquad (n \to \infty) . $$
 :::
@@ -55,7 +55,7 @@ Bayesçi bir bakışta her $M$ modelinin parametreleri üzerinde bir $\pi$ önse
 $$ -2 \log m(y) = -2\ell(\hat\theta) + p \log n + O(1) . $$
 Demek ki BIC, sınırlı bir terim farkıyla, log marjinal olabilirliğin eksi iki katıdır ve eşit önsel ağırlıklarla, BIC'si en küçük olan modelin sonsal olasılığı yaklaşık olarak en büyüktür.
 
-::: theorem thm:msel-bic-consistent (BIC gerçek modeli bulur)
+::: theorem thm:msel-bic-consistent (BIC gerçek modeli bulur) {lean="none: Mathlib has no asymptotics of the likelihood ratio of nested models, the Wilks theorem on which the limits for BIC and AIC rest"}
 $M_1 \subset M_2 \subset \cdots \subset M_K$, parametre sayıları $p_1 < \cdots < p_K$ olan iç içe modeller olsun ve her biri @thm:mle-asymptotic-normal teoreminin çok parametreli biçiminin koşullarını sağlasın. Veri, $M_{d}$ içinde olan ama $M_{d-1}$ içinde olmayan bir dağılımdan bağımsız çekilişler olsun. O zaman $n \to \infty$ iken BIC'nin $M_d$'yi seçme olasılığı 1'e yakınsar. $d < K$ ise AIC'nin $M_d$'den büyük bir model seçme olasılığı pozitif bir limite yakınsar.
 :::
 

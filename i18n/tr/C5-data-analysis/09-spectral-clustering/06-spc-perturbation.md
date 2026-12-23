@@ -1,7 +1,7 @@
 ---
 title: "İdeal durumun yakınında"
 source: content/C5-data-analysis/09-spectral-clustering/06-spc-perturbation.md
-source_hash: "1e865b5c"
+source_hash: "550e72c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $V$'nin $A_1, \dots, A_k$ gruplarına bir bölüntüsünü sabitleyin. Ağırlı
 $$ d_{\mathrm{out}} = \max_i \sum_{j \text{ başka bir grupta}} w_{ij} $$
 bir köşenin başka gruplara gönderdiği en büyük ağırlık olsun.
 
-::: theorem thm:spc-perturbation (İdeal durumun yakınında özvektörler)
+::: theorem thm:spc-perturbation (İdeal durumun yakınında özvektörler) {lean="none: Mathlib has the Laplacian matrix of a simple graph, but not the canonical angles between two subspaces or the Davis-Kahan theorem"}
 Bu koşullarda her grup $W_0$'da bağlantılı olsun ve $Z$'nin sütunları $\mathbf{1}_{A_j} / \sqrt{\lvert A_j \rvert}$ olsun. $\hat U$, ortonormal sütunları $L$'nin $\lambda_1(L), \dots, \lambda_k(L)$ için özvektörleri olan $n \times k$ boyutlu bir matris olsun. O zaman $\lVert E \rVert \le 2 d_{\mathrm{out}}$ ve $\lambda_k(L) \le \lVert E \rVert$'dir. Eğer
 $$ \delta = \lambda_{k + 1}(L_0) - \lambda_k(L) > 0, $$
 ise $Z$'nin ve $\hat U$'nun sütun uzayları arasındaki kanonik açılar şunu sağlar:

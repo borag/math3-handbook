@@ -1,7 +1,7 @@
 ---
 title: Laurent serisi
 source: content/N5-complex-analysis/05-laurent/01-laur-annulus.md
-source_hash: "51d0e413"
+source_hash: "a97080ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bunun karşıtı, bu kısmın ana teoremidir. Bir dairesel halka üzerinde holom
 $r = 1$ ve $R = 3$ olan $A(a; r, R)$ halkası, $\rho_1 = 1.5$ ve $\rho_2 = 2.5$ olan $C(a, \rho_1)$ ve $C(a, \rho_2)$ çemberleri ve aralarında $|z - a| = 2$ olan bir $z$ noktası. Dış çemberde $|z - a| / |\zeta - a| = 0.8$, iç çemberde $|\zeta - a| / |z - a| = 0.75$'tir. İki oran da $1$'den küçüktür, bu yüzden iki geometrik seri de yakınsar.
 :::
 
-::: theorem thm:laur-laurent (Laurent teoremi)
+::: theorem thm:laur-laurent (Laurent teoremi) {lean="none: Mathlib has no Laurent expansion on an annulus"}
 $f$, $A = A(a; r, R)$ dairesel halkasında holomorf olsun. O zaman şu eşitlikler geçerlidir:
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (z \in A), \qquad c_n = \frac{1}{2\pi i} \oint_{C(a, \rho)} \frac{f(\zeta)}{(\zeta - a)^{n + 1}} \, d\zeta , $$ {#eq:laur-coefficients}
 Burada $\rho$, $r < \rho < R$ koşulunu sağlayan herhangi bir yarıçaptır. Katsayılar $\rho$'ya bağlı değildir. Seri $A$ üzerinde mutlak yakınsar ve $r < \rho_1 \le \rho_2 < R$ olmak üzere her kapalı $\rho_1 \le |z - a| \le \rho_2$ halkasında düzgün yakınsar.
@@ -73,7 +73,7 @@ $n \ge 0$ için @eq:laur-coefficients formülü, Taylor katsayıları için olan
 
 ## Teklik ve katsayıların büyüklüğü
 
-::: proposition prop:laur-uniqueness (Laurent serisinin tekliği)
+::: proposition prop:laur-uniqueness (Laurent serisinin tekliği) {lean="none: needs the uniform convergence of a Laurent series on circles and an integration term by term; the proof is long"}
 $\sum_{n \in \mathbb{Z}} b_n (z - a)^n$ serisi, $A(a; r, R)$ halkasının her noktasında $f(z)$'ye yakınsasın. O zaman bütün $n$ için $b_n = c_n$'dir; $c_n$, @eq:laur-coefficients içindeki gibidir.
 :::
 

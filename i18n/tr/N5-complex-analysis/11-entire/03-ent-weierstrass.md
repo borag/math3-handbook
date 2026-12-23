@@ -1,7 +1,7 @@
 ---
 title: Weierstrass çarpanlara ayırma teoremi
 source: content/N5-complex-analysis/11-entire/03-ent-weierstrass.md
-source_hash: "5b97aaab"
+source_hash: "14115956"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdot
 
 Her $E_p$ fonksiyonunun yalnızca bir sıfırı vardır: $w = 1$ noktasında, basit bir sıfır. $w = 0$ yakınında $E_p(w)$ ile $1$ arasındaki fark $p + 1$ mertebesindedir; bunu ifade eden sınır kapalı diskin tamamında geçerlidir.
 
-::: proposition prop:ent-elementary-bound (Temel çarpanlar için sınır)
+::: proposition prop:ent-elementary-bound (Temel çarpanlar için sınır) {lean="none: needs the signs of the Taylor coefficients of an elementary factor; the proof is long"}
 $p \ge 0$ ve $|w| \le 1$ için şu eşitsizlik geçerlidir:
 $$ |1 - E_p(w)| \le |w|^{p + 1} . $$ {#eq:ent-elementary-bound}
 :::
@@ -42,7 +42,7 @@ $p = 0$, $1$ ve $2$ için ve $-1 \le x \le 1$ aralığında $|1 - E_p(x)|$ değe
 
 ## Verilen sıfırlara sahip tam fonksiyonlar
 
-::: theorem thm:ent-weierstrass (Weierstrass çarpanlara ayırma teoremi)
+::: theorem thm:ent-weierstrass (Weierstrass çarpanlara ayırma teoremi) {lean="none: rests on prop:ent-elementary-bound"}
 1. $a_1, a_2, \dots$ sıfırdan farklı karmaşık sayılar olsun, $|a_n| \to \infty$ olsun, bir sayı birden fazla kez görünebilsin ve $m \ge 0$ olsun. $p_n \ge 0$ olan ve şu koşulu sağlayan $p_1, p_2, \dots$ tam sayıları olsun:
 $$ \sum_{n} \Big( \frac{r}{|a_n|} \Big)^{p_n + 1} < \infty \qquad \text{şu değerlerin her biri için: } r > 0 . $$ {#eq:ent-weierstrass-condition}
 O zaman şu çarpım $\mathbb{C}$ üzerinde yerel düzgün yakınsar:

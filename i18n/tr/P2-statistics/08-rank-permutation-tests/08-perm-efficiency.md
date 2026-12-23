@@ -1,7 +1,7 @@
 ---
 title: Etkinlik
 source: content/P2-statistics/08-rank-permutation-tests/08-perm-efficiency.md
-source_hash: "a6d13b6d"
+source_hash: "30174042"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,13 +12,13 @@ Bir rank testi her sürekli dağılım için düzeyini tutar. Veri normal olduğ
 
 Yoğunluğu $f(x - \theta)$ olan bir tek örneklem problemi alın; burada $f$, 0 etrafında simetriktir ve varyansı $\sigma^2$'dir. $H_0 : \theta = 0$ hipotezini $\theta > 0$ karşısında test edin. $\alpha$ düzeyindeki iki test, aynı alternatifte aynı [[power-function|güç]] için gereksindikleri örneklem büyüklükleriyle karşılaştırılabilir. Sabit bir alternatif için iki güç de 1'e yakınsar; bu yüzden karşılaştırma, $n$ büyüdükçe $H_0$'a yaklaşan alternatifleri kullanır.
 
-::: definition def:perm-are (Asimptotik göreli etkinlik)
+::: definition def:perm-are (Asimptotik göreli etkinlik) {lean="none: a limit of the least sample sizes over all levels, powers and sequences of alternatives; the module has no families of tests with their power functions"}
 $\alpha$'yı ve bir $\beta \in (\alpha, 1)$ gücünü sabitleyin. $\theta_\nu \to 0$ alternatifleri için, $\alpha$ düzeyindeki 1. ve 2. testlerin $\theta_\nu$ noktasında $\beta$ gücüne ulaştığı en küçük örneklem büyüklükleri $n_1(\nu)$ ve $n_2(\nu)$ olsun. $\frac{n_1(\nu)}{n_2(\nu)}$ oranının limiti varsa ve $\alpha$'ya, $\beta$'ya ve $\theta_\nu$ dizisine bağlı değilse bu limite 2. testin 1. teste göre **asimptotik göreli etkinlik** (asymptotic relative efficiency) değeri denir.
 :::
 
 0.9'luk bir etkinlik, 2. testin 1. testin yaklaşık $\frac{1}{0.9} = 1.11$ katı gözleme ihtiyaç duyduğu anlamına gelir. Pitman'ın yöntemi onu istatistiklerin ortalamalarından ve varyanslarından hesaplar [@vandervaart1998, Bölüm 14]. Bir testin büyük $T_n$ değerlerinde reddettiğini ve $\theta = 0$ yakınında, $\mu$ türevlenebilir ve $\tau$ sürekli olmak üzere, $\sqrt n \, (T_n - \mu(\theta))/\tau(\theta)$'nın $\theta$'ya göre yeterince düzgün biçimde standart normal dağılıma yakınsadığını varsayın. Testin etkililiği $e = \frac{\mu'(0)^2}{\tau(0)^2}$'dir ve 2. testin 1. teste göre etkinliği $\frac{e_2}{e_1}$'dir. Bu sonucu ispatsız kullanıyoruz.
 
-::: proposition prop:perm-are-sign (İşaret testinin etkinliği)
+::: proposition prop:perm-are-sign (İşaret testinin etkinliği) {lean="none: rests on def:perm-are"}
 $f$, 0'da sürekli ve $f(0) > 0$ olsun. İşaret testinin [[t-test|$t$ testine]] (@prop:hyt-t-test) göre etkinliği $4 \sigma^2 f(0)^2$'dir. Normal dağılım için bu değer $\frac{2}{\pi} = 0.637$'dir.
 :::
 

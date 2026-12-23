@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodlar ideallerdir"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "8056db7b"
+source_hash: "6b2f87bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $C$, uzunluğu $n$ ve üreteç polinomu $g$ olan devirli bir kod olsun. $C$'nin 
 
 Bu polinom moniktir ve derecesi $n - \deg g = \dim C$'dir. Bir $c$ kelimesi ancak ve ancak $R_n$'de $c(x) h(x) = 0$ ise $C$'dedir. Çünkü bu eşitlik, $\mathbb{F}_q[x]$'te $gh$'nin $ch$'yi böldüğünü, dolayısıyla $g$'nin $c$'yi böldüğünü söyler.
 
-::: theorem thm:cycc-dual (Devirli bir kodun duali)
+::: theorem thm:cycc-dual (Devirli bir kodun duali) {lean="none: needs the reversed check polynomial and the products of its shifts with all codewords; the proof is long"}
 $C$, uzunluğu $n$, boyutu $k$ ve denetim polinomu $h = h_0 + h_1 x + \dots + h_k x^k$ olan devirli bir kod olsun. Şunu tanımlayın:
 $$ h^*(x) = x^k h(1/x) = h_k + h_{k-1} x + \dots + h_0 x^k . $$
 O zaman $h_0 \ne 0$'dır ve $C^{\perp}$ dual kodu, üreteç polinomu $h_0^{-1} h^*(x)$ olan devirli bir koddur. $k < n$ için $h^*, x h^*, \dots, x^{n-k-1} h^*$ kelimeleri $C$'nin bir parite denetim matrisinin satırlarıdır.
@@ -81,7 +81,7 @@ $g = 1 + x + x^3$ için $h = (x + 1)(x^3 + x^2 + 1) = 1 + x + x^2 + x^4$'tür. D
 
 ## Bir uzunluktaki bütün devirli kodlar
 
-::: proposition prop:cycc-count (Devirli kodların sayısı)
+::: proposition prop:cycc-count (Devirli kodların sayısı) {lean="none: rests on thm:ffc-xn-factor"}
 $\gcd(n, q) = 1$ olsun ve $s$, $q$'nun $n$ modülündeki siklotomik yan kümelerinin sayısı olsun. O zaman $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan $2^s$ devirli kod vardır.
 :::
 

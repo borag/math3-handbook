@@ -1,7 +1,7 @@
 ---
 title: Formülle hesaplama
 source: content/N5-complex-analysis/04-integral-formula/08-cif-computing.md
-source_hash: "c33a572c"
+source_hash: "48a0062c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Doğrudan toplamlar yaklaşık $N (m + 1)$ işlem ister. Hızlı Fourier dönü�
 
 @eq:cif-discrete formülünün hatası için kesin bir ifade vardır. $a_n$ katsayısı, $N$ örnek noktasını $a_{n + N}, a_{n + 2N}, \dots$ katsayılarıyla paylaşır ve toplam bunları birbirinden ayıramaz. Buna [örtüşme]{.idx} denir.
 
-::: proposition prop:cif-trapezoid-error (Ayrık formülün hatası)
+::: proposition prop:cif-trapezoid-error (Ayrık formülün hatası) {lean="none: needs the exchange of a power series with the sums over the roots of unity; the proof is long"}
 $f$, $D(a, R)$ üzerinde holomorf olsun, $0 < r < \rho < R$ olsun ve $M = \max_{C(a, \rho)} |f|$ olsun. $f(z) = \sum_m a_m (z - a)^m$ olsun. O zaman $0 \le n < N$ için
 $$ \tilde a_n = \sum_{j = 0}^{\infty} a_{n + jN} \, r^{jN}, \qquad |\tilde a_n - a_n| \le \frac{M}{\rho^n} \, \frac{q^N}{1 - q^N}, \quad q = \frac{r}{\rho} . $$ {#eq:cif-aliasing}
 :::

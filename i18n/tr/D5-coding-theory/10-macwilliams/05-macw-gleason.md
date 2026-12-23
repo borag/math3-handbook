@@ -1,14 +1,14 @@
 ---
 title: "Öz-dual kodlar ve Gleason teoremi"
 source: content/D5-coding-theory/10-macwilliams/05-macw-gleason.md
-source_hash: "9ab977e6"
+source_hash: "b4344384"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $C$, uzunluğu $n$ olan ikili bir öz-dual koddur ve bütün ağırlıkları 4'e bölünür. Örnekler $\mathcal{G}_{24}$, ağırlık sayacı $x^8 + 14x^4y^4 + y^8$ olan $[8, 4, 4]$ genişletilmiş Hamming kodu ve $p \equiv 7 \pmod 8$ olan bir $p$ asalı için uzunluğu $p + 1$ olan genişletilmiş karesel kalan kodlarıdır (@exr:cycc-qr-self-dual). @thm:lcod-dual-dimension gereğince $n$ çift sayıdır ve $|C| = 2^{n/2}$'dir.
 
-::: proposition prop:macw-invariant (İki değişken değişimi)
+::: proposition prop:macw-invariant (İki değişken değişimi) {lean="none: the order 192 of the group of substitutions needs a list of its elements over the complex numbers; the proof is long"}
 $W_C(x, y)$ ağırlık sayacı şu değişken değişimleri altında değişmez:
 $$ \sigma \colon (x, y) \mapsto \Bigl( \frac{x + y}{\sqrt 2}, \frac{x - y}{\sqrt 2} \Bigr) , \qquad \tau \colon (x, y) \mapsto (x, iy) , $$ {#eq:macw-substitutions}
 burada $i^2 = -1$'dir. Bunlar 192 doğrusal değişken değişiminden oluşan bir $G$ grubu üretir.
@@ -24,7 +24,7 @@ $$ \left( \frac{1}{\sqrt 2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} \begin
 Demek ki 8 skalerin hepsi ortaya çıkar ve $|G| = 24 \cdot 8 = 192$'dir.
 :::
 
-::: proposition prop:macw-doubly-even-length (Uzunluk 8'e bölünür)
+::: proposition prop:macw-doubly-even-length (Uzunluk 8'e bölünür) {lean="none: rests on prop:macw-invariant"}
 Bütün ağırlıkları 4'e bölünen ikili bir öz-dual kodun uzunluğu 8'e bölünür.
 :::
 
@@ -34,7 +34,7 @@ Bütün ağırlıkları 4'e bölünen ikili bir öz-dual kodun uzunluğu 8'e bö
 
 Sıradaki teorem, $G$ altında değişmez olan polinomları betimler. Onu ispatsız ifade ediyoruz.
 
-::: theorem thm:macw-gleason (Gleason teoremi)
+::: theorem thm:macw-gleason (Gleason teoremi) {lean="none: the ring of the invariants of this group is not in Mathlib; the proof is long"}
 $\varphi = x^8 + 14x^4y^4 + y^8$ ve $\xi = x^4y^4(x^4 - y^4)^4$ olsun. $C$, uzunluğu $n$ olan ve bütün ağırlıkları 4'e bölünen ikili bir öz-dual kod olsun. O zaman $m = \lfloor n/24 \rfloor$ olmak üzere, $c_0 = 1$ olan ve şu eşitliği sağlayan $c_0, \dots, c_m$ tam sayıları vardır ve bunlar tek türlü belirlidir:
 $$ W_C(x, y) = \sum_{j=0}^{m} c_j \, \varphi^{n/8 - 3j} \, \xi^j . $$ {#eq:macw-gleason}
 :::
@@ -51,7 +51,7 @@ $\varphi^3$'ün, $-42\xi$'nin ve bunların toplamının, yani $\mathcal{G}_{24}$
 
 ## En küçük uzaklık
 
-::: theorem thm:macw-mallows-sloane (Mallows ve Sloane sınırı)
+::: theorem thm:macw-mallows-sloane (Mallows ve Sloane sınırı) {lean="none: rests on thm:macw-gleason"}
 $C$, uzunluğu $n$ olan ve bütün ağırlıkları 4'e bölünen ikili bir öz-dual kod olsun. En küçük uzaklığı şu eşitsizliği sağlar:
 $$ d \le 4 \Bigl\lfloor \frac{n}{24} \Bigr\rfloor + 4 . $$ {#eq:macw-mallows}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Student t dağılımı
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "d16474f2"
+source_hash: "e751d722"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ rastgele değişkeninin dağılımına $k$ serbestlik dereceli **t dağılımı*
 
 $\sqrt{V/k}$ paydasının karesinin ortalaması $\mathbb{E}[\frac{V}{k}] = 1$'dir ve payda büyük bir $k$ için 1'e yakındır. Küçük bir $k$ için çoğu zaman küçüktür ve o zaman $T$ büyük olur.
 
-::: proposition prop:sdist-t-density ($t$ dağılımının yoğunluğu)
+::: proposition prop:sdist-t-density ($t$ dağılımının yoğunluğu) {lean="none: Mathlib has no Student law and no density of a quotient of independent variables; the proof is long"}
 $t(k)$ dağılımının yoğunluğu şudur:
 $$ f_k(t) = \frac{\Gamma\big(\frac{k + 1}{2}\big)}{\sqrt{k\pi} \, \Gamma\big(\frac{k}{2}\big)} \Big(1 + \frac{t^2}{k}\Big)^{-(k+1)/2} , \qquad t \in \mathbb{R} . $$ {#eq:sdist-t-density}
 :::

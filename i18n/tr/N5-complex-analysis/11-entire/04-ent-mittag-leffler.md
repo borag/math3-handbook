@@ -1,7 +1,7 @@
 ---
 title: Mittag-Leffler teoremi
 source: content/N5-complex-analysis/11-entire/04-ent-mittag-leffler.md
-source_hash: "5e1574ca"
+source_hash: "aefb4647"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Weierstrass teoreminde sıfırlar önceden verilir. Aynı soru kutuplar için so
 
 Bir $b$ noktasındaki [[principal-part]], $\sum_{k=1}^{m} c_k (z - b)^{-k}$ biçiminde sonlu bir toplamdır. Bu, $\frac{1}{z - b}$ cinsinden sabit terimsiz bir polinomdur.
 
-::: theorem thm:ent-mittag-leffler (Mittag-Leffler teoremi)
+::: theorem thm:ent-mittag-leffler (Mittag-Leffler teoremi) {lean="none: the theorem of Mittag-Leffler for meromorphic functions is not in Mathlib; the proof is long"}
 $b_1, b_2, \dots$ birbirinden farklı noktalar olsun ve $|b_n| \to \infty$ olsun. Her $n$ için $h_n(z)$, $b_n$ noktasında bir esas kısım olsun. O zaman öyle $q_n$ polinomları vardır ki
 $$ f(z) = \sum_{n=1}^{\infty} \big( h_n(z) - q_n(z) \big) $$ {#eq:ent-mittag-leffler}
 serisi, $\mathbb{C}$'den $b_n$ noktaları çıkarılarak elde edilen kümede yerel düzgün yakınsar. $f$ fonksiyonu $\mathbb{C}$ üzerinde meromorftur, kutupları $b_n$ noktalarıdır ve $b_n$ noktasındaki esas kısmı $h_n$ olur. Bu kutuplara ve esas kısımlara sahip $\mathbb{C}$ üzerindeki her meromorf fonksiyon, $\varphi$ tam fonksiyon olmak üzere $f + \varphi$ biçimindedir.
@@ -58,7 +58,7 @@ Sonra, $g$ sınırlıdır. $0 \le x \le 1$ olmak üzere $z = x + iy$ olsun. O za
 
 $\mathbb{C}$ üzerindeki bir meromorf fonksiyonun, $\pi \cot \pi z$ gibi, sonsuz sayıda kutbu olabilir. Yine de iki tam fonksiyonun oranıdır.
 
-::: theorem thm:ent-quotient (Meromorf fonksiyonlar tam fonksiyonların oranıdır)
+::: theorem thm:ent-quotient (Meromorf fonksiyonlar tam fonksiyonların oranıdır) {lean="none: rests on thm:ent-weierstrass"}
 $f$, $\mathbb{C}$ üzerinde meromorf olsun. O zaman $g$ ve $h$ tam fonksiyon olmak üzere $f = g/h$ yazılır ve $h$, sıfırları tam da $f$'nin kutupları olacak ve mertebeleri aynı olacak biçimde seçilebilir.
 :::
 

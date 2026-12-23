@@ -1,7 +1,7 @@
 ---
 title: Karşıt teorem ve yansıma
 source: content/N5-complex-analysis/08-harmonic/06-harm-reflection.md
-source_hash: "03bb1fba"
+source_hash: "5ec70e9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Harmonik fonksiyonlar ortalama değer özelliğine sahiptir. Bu kısım bunun ka
 
 ## Ortalama değerler fonksiyonu harmonik yapar
 
-::: theorem thm:harm-mean-value-converse (Ortalama değer teoreminin karşıtı)
+::: theorem thm:harm-mean-value-converse (Ortalama değer teoreminin karşıtı) {lean="none: rests on thm:harm-dirichlet-disc"}
 $u$, $U$ açık kümesinde sürekli olsun ve ortalama değer özelliğine sahip olsun. O zaman $u$, $U$ üzerinde harmoniktir.
 :::
 
@@ -30,7 +30,7 @@ $U$, gerçek eksene göre simetrik bir bölge olsun: $z \in U$ ancak ve ancak $\
 Gerçek eksene göre simetrik bir $U$ bölgesi. Üst kısım $U^+$ ve alt kısım $U^-$ birbirinin ayna görüntüsüdür ve gerçek eksenin kalın çizilmiş $I$ parçası boyunca buluşurlar. $z \in U^+$ noktası ve ayna noktası $\bar z \in U^-$ işaretlenmiştir. Yansıtılmış fonksiyon $\bar z$ noktasında, harmonik bir $v$ için $-v(z)$, holomorf bir $f$ için $\overline{f(z)}$ değerini alır.
 :::
 
-::: theorem thm:harm-schwarz-reflection (Schwarz yansıma ilkesi)
+::: theorem thm:harm-schwarz-reflection (Schwarz yansıma ilkesi) {lean="none: rests on thm:harm-mean-value-converse"}
 $U$, $U^+$, $U^-$ ve $I$ yukarıdaki gibi olsun.
 
 1. $v$, $U^+ \cup I$ üzerinde sürekli, $U^+$ üzerinde harmonik ve $I$ üzerinde $0$ olsun. O zaman $U^+ \cup I$ üzerinde $V = v$ ve $U^-$ üzerinde $V(z) = -v(\bar z)$ ile tanımlanan $V$, $U$ üzerinde harmoniktir.

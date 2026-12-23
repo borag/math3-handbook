@@ -1,7 +1,7 @@
 ---
 title: Ters türevler
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "959beeaa"
+source_hash: "5f8a5d57"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $f$, $z$'de sürekli olduğundan sağ taraf $h \to 0$ iken $0$'a yakınsar.
 ::: lean lem:cint-derivative-integral
 :::
 
-::: theorem thm:cint-primitive-exists (İlkellerin varlığı)
+::: theorem thm:cint-primitive-exists (İlkellerin varlığı) {lean="none: needs a primitive defined by integrals along polygons in a region; Mathlib has primitives only on discs"}
 $U$ bir bölge olsun ve $f \colon U \to \mathbb{C}$ sürekli olsun. Aşağıdakiler denktir.
 
 1. $f$'nin $U$ üzerinde bir ilkeli vardır.

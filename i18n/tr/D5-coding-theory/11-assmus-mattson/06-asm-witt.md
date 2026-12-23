@@ -1,14 +1,14 @@
 ---
 title: "Witt tasarımları ve grupları"
 source: content/D5-coding-theory/11-assmus-mattson/06-asm-witt.md
-source_hash: "8ff62a15"
+source_hash: "1a401d4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Parametreleri aynı olan iki tasarım, noktaların adlarından daha fazlasında farklı olabilir. Tasarımların bir izomorfizması, iki nokta kümesi arasında, birincinin bloklarının kümesini ikincininkinin üzerine gönderen birebir örten bir fonksiyondur. Bir otomorfizma, bir tasarımın kendisiyle bir izomorfizmasıdır.
 
-::: theorem thm:asm-witt (Witt tasarımlarının tekliği)
+::: theorem thm:asm-witt (Witt tasarımlarının tekliği) {lean="none: the uniqueness of the Witt designs is not in Mathlib; the proof is long"}
 Herhangi iki $S(5, 8, 24)$ Steiner sistemi izomorftur, herhangi iki $S(5, 6, 12)$ Steiner sistemi de izomorftur. Aynısı $S(4, 7, 23)$ için ve $S(4, 5, 11)$ için geçerlidir.
 :::
 

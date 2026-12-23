@@ -1,7 +1,7 @@
 ---
 title: H(U) uzayı
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "844dbc7c"
+source_hash: "e8f891a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Bir tükeniş her kompakt kümeyi yakalar. $K \subseteq U$ kompaktsa, $K_n$ küm
 
 ## Metrik
 
-::: proposition prop:rmt-metric (Yerel düzgün yakınsaklığın metriği)
+::: proposition prop:rmt-metric (Yerel düzgün yakınsaklığın metriği) {lean="none: needs the comparison of the metric of an exhaustion with locally uniform convergence; the proof is long"}
 $(K_n)$, $U$'nun bir tükenişi olsun. $f, g \in C(U)$ için şunu yazın:
 $$ \rho(f, g) = \sum_{n = 1}^{\infty} 2^{-n} \min \big( 1, \lVert f - g \rVert_{K_n} \big) . $$ {#eq:rmt-metric}
 Bu durumda $\rho$, $C(U)$ üzerinde bir metriktir ve ancak ve ancak $U$ üzerinde $f_k \to f$ yerel düzgün yakınsaması varsa $\rho(f_k, f) \to 0$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Hiyerarşik kümeleme"
 source: content/C5-data-analysis/07-k-means/05-kmc-hierarchical.md
-source_hash: "d93569f2"
+source_hash: "c090c5f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ Her biri 50 noktalı iki şerit ve 25 noktalı yuvarlak bir grup, tek bağlantı
 
 İki kümenin tek bağlantı benzemezliği, noktalar üzerindeki, ağırlıkları $e_{il}$ uzaklıkları olan tam çizgede aralarındaki en kısa ayrıttır. Kruskal algoritması da her adımda iki bileşen arasındaki en kısa ayrıtı ekler (@alg:kruskal). Gower ve Ross iki yöntemin aynı olduğunu gördü [@gower1969].
 
-::: theorem thm:kmc-single-mst (Gower ve Ross)
+::: theorem thm:kmc-single-mst (Gower ve Ross) {lean="none: Mathlib has no minimum spanning trees and no Kruskal algorithm, so no comparison with the merges of single linkage"}
 Nokta çiftlerinin $e_{il}$ uzaklıkları birbirinden farklı olsun. $e_1, \dots, e_{n-1}$, Kruskal algoritmasının noktalar üzerindeki $e_{il}$ ağırlıklı tam çizgede, bu sırayla eklediği ayrıtlar olsun. @thm:kruskal-correct gereğince bunlar bir $F_{n-1}$ en küçük kapsayan ağacı oluşturur. O zaman tek bağlantının $t$ numaralı birleştirmesi, $e_t$'nin birleştirdiği iki kümeyi, $e_t$'nin uzunluğuna eşit yükseklikte birleştirir. Demek ki tek bağlantının $k$ kümesi, $F_{n-1}$'in en uzun $k - 1$ ayrıtı çıkarıldıktan sonraki bileşenleridir.
 :::
 

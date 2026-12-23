@@ -1,7 +1,7 @@
 ---
 title: Liouville teoremleri
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "c0c2675b"
+source_hash: "3bb9ffe1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $g$, $\partial P_a$ üzerinde sürekli olsun ve $\partial P_a$ yakınında tanı
 ::: lean lem:ell-opposite-sides
 :::
 
-::: theorem thm:ell-residue-sum (Liouville'in ikinci teoremi)
+::: theorem thm:ell-residue-sum (Liouville'in ikinci teoremi) {lean="none: rests on thm:res-residue-theorem"}
 $f$ eliptik olsun ve $f$'nin hiçbir kutbu $\partial P_a$ üzerinde bulunmasın. O zaman $f$'nin $P_a$ içindeki kutuplarındaki rezidülerin toplamı $0$'dır.
 :::
 
@@ -59,7 +59,7 @@ $f$ eliptik olsun ve $f$'nin hiçbir kutbu $\partial P_a$ üzerinde bulunmasın.
 Rezidü teoremi (@thm:res-residue-theorem) gereğince, içerideki rezidülerin toplamının $2\pi i$ katı $\int_{\partial P_a} f(z) \, dz$ ifadesine eşittir ve bu integral @lem:ell-opposite-sides gereğince $0$'dır.
 :::
 
-::: corollary cor:ell-no-order-one (Tek bir basit kutup olamaz)
+::: corollary cor:ell-no-order-one (Tek bir basit kutup olamaz) {lean="none: rests on thm:ell-residue-sum"}
 Hiçbir eliptik fonksiyonun $P_a$ içindeki kutupları tek bir basit kutuptan ibaret olamaz.
 :::
 
@@ -80,7 +80,7 @@ Bir $P_a$ temel paralelkenarı içindeki kutupların, her biri kendi mertebesiyl
 
 Rezidüler için kullanılan akıl yürütme gereğince mertebe de $a$'ya bağlı değildir. Bir sabitin mertebesi $0$'dır ve @thm:ell-liouville-constant gereğince mertebesi $0$ olan tek eliptik fonksiyon türü sabitlerdir. @cor:ell-no-order-one gereğince mertebesi $1$ olan eliptik fonksiyon yoktur. Yani sabit olmayan bir eliptik fonksiyonun mertebesi en az $2$'dir.
 
-::: theorem thm:ell-zeros-poles (Liouville'in üçüncü teoremi)
+::: theorem thm:ell-zeros-poles (Liouville'in üçüncü teoremi) {lean="none: rests on thm:argp-argument-principle"}
 $f$, mertebesi $n$ olan sabit olmayan bir eliptik fonksiyon olsun ve $c \in \mathbb{C}$ olsun. O zaman $f(z) = c$ denkleminin $P_a$ içinde, katlılıklarıyla sayılarak, tam $n$ çözümü vardır.
 :::
 
@@ -92,7 +92,7 @@ burada $Z$, $P_a$ içindeki sıfırların ve $N = n$, kutupların katlılıklar�
 
 ## Abel bağıntısı
 
-::: theorem thm:ell-abel (Abel bağıntısı)
+::: theorem thm:ell-abel (Abel bağıntısı) {lean="none: rests on thm:argp-argument-principle"}
 $f$, sabit olmayan bir eliptik fonksiyon olsun. $a_1, \dots, a_n$ onun $P_a$ içindeki sıfırları ve $b_1, \dots, b_n$ kutupları olsun; her biri katlılığı kadar sayılsın ve hiçbiri $\partial P_a$ üzerinde olmasın. O zaman şu bağıntı geçerlidir:
 $$ a_1 + \dots + a_n - (b_1 + \dots + b_n) \in \Lambda . $$ {#eq:ell-abel}
 :::

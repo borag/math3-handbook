@@ -1,7 +1,7 @@
 ---
 title: "Yeniden üreten çekirdekli Hilbert uzayları"
 source: content/C5-data-analysis/11-kernel-methods/03-krn-rkhs.md
-source_hash: "8ba94a20"
+source_hash: "f3573273"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Teorem @sec:krn-opening kısmının sorusunu cevaplar. Bir $k$ fonksiyonu, ancak
 
 Kompakt bir aralıkta sürekli bir çekirdeğin, özfonksiyonlardan yapılmış bir öznitelik dönüşümü vardır; tıpkı bir Gram matrisinin, spektral teorem gereğince, özvektörlerden yapılmış bir öznitelik dönüşümü olması gibi.
 
-::: theorem thm:krn-mercer (Mercer)
+::: theorem thm:krn-mercer (Mercer) {lean="none: Mathlib has no spectral theorem for a compact self-adjoint integral operator on L^2 with continuous eigenfunctions, on which the series of Mercer rests"}
 $k$, $[a, b]$ üzerinde sürekli ve pozitif tanımlı bir çekirdek olsun; sürekli $f$ için $T f(x) = \int_a^b k(x, y) f(y) \, dy$ olsun. $T e_j = \mu_j e_j$ olan ve $j = l$ ise $\int_a^b e_j e_l = 1$, değilse bu integrali $0$ olan $\mu_1 \ge \mu_2 \ge \dots \ge 0$ sayıları ve sürekli $e_1, e_2, \dots$ fonksiyonları vardır; öyle ki
 $$ k(x, y) = \sum_j \mu_j \, e_j(x) \, e_j(y) , $$
 olur ve seri $[a, b] \times [a, b]$ üzerinde mutlak ve düzgün yakınsar.

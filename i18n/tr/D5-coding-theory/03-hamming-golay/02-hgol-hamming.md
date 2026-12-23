@@ -1,7 +1,7 @@
 ---
 title: "Hamming kodları"
 source: content/D5-coding-theory/03-hamming-golay/02-hgol-hamming.md
-source_hash: "d16e47dd"
+source_hash: "98cf5fac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $r \ge 2$ olsun. $H$, sütunları $\mathbb{F}_q^r$'nin sıfırdan farklı orant�
 
 Tanım bir seçim bırakır: sütunların sırası ve her sınıftaki vektör. Başka bir seçim, konumların sırasını değiştirir ve onları sıfırdan farklı skalerlerle çarpar, dolayısıyla denk bir kod verir (@def:lcod-equivalent). $r = 1$ için matris $n = 1$ ile $[\, a \,]$, kod da $\{0\}$ olurdu. Bu durumu dışarıda bırakıyoruz.
 
-::: theorem thm:hgol-hamming-perfect (Hamming kodları mükemmeldir)
+::: theorem thm:hgol-hamming-perfect (Hamming kodları mükemmeldir) {lean="none: the dimension, the distance and the ball count of a check matrix with one column for each projective point; the proof is long"}
 $r \ge 2$ ve $n = (q^r - 1)/(q - 1)$ olsun. $\operatorname{Ham}(r, q)$ kodu bir $[n, n - r, 3]_q$ kodudur ve 1 yarıçapıyla mükemmeldir.
 :::
 

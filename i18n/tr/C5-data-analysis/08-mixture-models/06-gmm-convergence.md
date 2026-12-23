@@ -1,7 +1,7 @@
 ---
 title: "Yakınsama ve bileşenlerin sayısı"
 source: content/C5-data-analysis/08-mixture-models/06-gmm-convergence.md
-source_hash: "bea15e43"
+source_hash: "e71f92e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 C. F. J. Wu, EM'nin limitlerinin hangi koşullar altında $\ell$'nin kritik noktaları olduğunu buldu [@wu1983].
 
-::: theorem thm:gmm-wu (Wu'nun yakınsaklık teoremi)
+::: theorem thm:gmm-wu (Wu'nun yakınsaklık teoremi) {lean="none: Mathlib has no EM algorithm and no theory of the limit points of the iterates of a point-to-set map, the Zangwill theorem of the proof"}
 Parametreler açık bir $\Theta \subseteq \mathbb{R}^d$ kümesinde değişsin, $f(x, z; \theta)$ her $z$ için $\theta$'ya göre türevlenebilir olsun ve $Q(\theta \mid \theta')$ iki değişkenine göre birlikte sürekli olsun. Her $\theta' \in \Theta$ için M adımının, $Q(\cdot \mid \theta')$'nün $\Theta$ içinde bir maksimum noktası olduğunu ve $\{\theta \in \Theta : \ell(\theta) \ge \ell(\theta_0)\}$ kümesinin kompakt olduğunu varsayalım. O zaman bir $\theta_0, \theta_1, \dots$ EM dizisinin her $\theta^*$ yığılma noktası $\ell$'nin bir [[critical-point|kritik noktası]]dır ve $\ell(\theta_t)$ artarak $\ell(\theta^*)$'a yakınsar.
 :::
 

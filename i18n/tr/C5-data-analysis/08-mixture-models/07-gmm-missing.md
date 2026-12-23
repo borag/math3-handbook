@@ -1,7 +1,7 @@
 ---
 title: "EM ile eksik değerler"
 source: content/C5-data-analysis/08-mixture-models/07-gmm-missing.md
-source_hash: "35647c70"
+source_hash: "cd441595"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ next := Normal2{Mx: mx, My: my, Sxx: sxx/n - mx*mx, Sxy: sxy/n - mx*my, Syy: syy
 
 $\bar x$, $n$ tane $x_i$ değerinin hepsinin ortalaması olmak üzere $d_i = x_i - \bar x$ yazın. $\hat a + \hat b \, d$, $y$'nin $d$ üzerine, yalnızca $O$ içindeki indislere uydurulan en küçük kareler doğrusu, $\mathrm{RSS}_O$ da onun [[residual|artık]]larının kareleri toplamı olsun.
 
-::: theorem thm:gmm-missing-normal (Eksik değerli normal bir ikili için EM)
+::: theorem thm:gmm-missing-normal (Eksik değerli normal bir ikili için EM) {lean="none: the theorem is about the iterates of EM for a normal pair, and Mathlib has no EM algorithm and no conditional moments of a bivariate normal law, which define its steps"}
 $i \in O$ olan $x_i$'lerin hepsinin eşit olmadığını varsayalım ve EM'yi $\tau^2 \ge 0$ ile başlatalım.
 
 1. İlk adımdan sonra $\mu_x = \bar x$ ve $\sigma_{xx} = \frac1n \sum_i d_i^2$ olur ve bunlar sabit kalır.

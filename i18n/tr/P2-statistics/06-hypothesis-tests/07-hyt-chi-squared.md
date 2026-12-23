@@ -1,7 +1,7 @@
 ---
 title: Ki-kare testleri
 source: content/P2-statistics/06-hypothesis-tests/07-hyt-chi-squared.md
-source_hash: "c3bf0bfc"
+source_hash: "f97f0a29"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Verilen bir $p^0$ vektörü için $H_0 : p = p^0$ hipotezini test etmek için $E
 $$ G = -2 \ln \Lambda_n = 2 \sum_{i=1}^k O_i \ln \frac{O_i}{E_i} , $$
 burada $0 \ln 0 = 0$'dır.
 
-::: proposition prop:hyt-pearson-lr (Pearson istatistiği olabilirlik oranına yaklaşır)
+::: proposition prop:hyt-pearson-lr (Pearson istatistiği olabilirlik oranına yaklaşır) {lean="none: needs the limit law of the multinomial counts in several dimensions and the second order expansion of the logarithm; the proof is long"}
 Bütün $p_i^0 > 0$ olsun. $H_0$ altında, olasılıkta $G - X^2 \to 0$ olur ve hem $G$ hem $X^2$ dağılımda $\chi^2(k-1)$'e yakınsar.
 :::
 
@@ -34,7 +34,7 @@ $X^2 > \chi^2_{k-1, \alpha}$ olduğunda reddeden test, Pearson'ın **uyum iyili�
 
 Çoğu model tek bir dağılım değil, bir ailedir. Bir zar hilesiz olabilir. At tekmesi sayıları, ortalaması bilinmeyen bir Poisson dağılımına uyabilir. O zaman $H_0$, $\mathbb R^d$ içindeki bir açık kümede bir $\theta$ için $p = p(\theta)$ der; burada $d < k - 1$'dir.
 
-::: proposition prop:hyt-pearson-df (Kestirilen parametrelerle serbestlik derecesi)
+::: proposition prop:hyt-pearson-df (Kestirilen parametrelerle serbestlik derecesi) {lean="none: the regularity conditions are not listed in the statement; Mathlib has no limit law of the maximum likelihood estimate of a multinomial model"}
 $\hat\theta$, $\theta$'nın $O_1, \ldots, O_k$ sayımlarından elde edilen en çok olabilirlik kestirimi olsun ve $E_i = n p_i(\hat\theta)$ alın. $H_0$ ve düzenlilik koşulları altında $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$ dağılımda $\chi^2(k-1-d)$'ye yakınsar.
 :::
 
@@ -61,7 +61,7 @@ Buna göre $X^2 = 0.324$ ve serbestlik derecesi $4 - 1 - 1 = 2$'dir. p-değeri $
 
 $n$ birimlik bir örneklem, $r$ ve $c$ düzeyli iki faktöre göre sınıflandırılır. $O_{ij}$ sayımı, birinci faktörün $i$ düzeyinde ve ikinci faktörün $j$ düzeyinde olan birimlerin sayısıdır. $R_i$ ve $C_j$ satır ve sütun toplamları olsun. Sıfır hipotezi, iki faktörün bağımsız olduğudur: bazı $a_i$ satır olasılıkları ve $b_j$ sütun olasılıkları için $p_{ij} = a_i b_j$.
 
-::: proposition prop:hyt-independence-test (Bağımsızlık testi)
+::: proposition prop:hyt-independence-test (Bağımsızlık testi) {lean="none: rests on prop:hyt-pearson-df"}
 Bağımsızlık altında ve bütün $a_i, b_j > 0$ iken,
 $$ X^2 = \sum_{i=1}^r \sum_{j=1}^c \frac{(O_{ij} - E_{ij})^2}{E_{ij}} , \qquad E_{ij} = \frac{R_i C_j}{n} , $$
 istatistiği dağılımda $\chi^2((r-1)(c-1))$'e yakınsar.

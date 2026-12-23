@@ -1,7 +1,7 @@
 ---
 title: Riemann dönüşüm teoremi
 source: content/N5-complex-analysis/10-riemann-mapping/04-rmt-theorem.md
-source_hash: "526aa96d"
+source_hash: "35b00841"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Riemann teoremi 1851 tarihli doktora tezinde ifade etti ve sonradan bir boşluğ
 
 ## İfade
 
-::: theorem thm:rmt-riemann-mapping (Riemann dönüşüm teoremi)
+::: theorem thm:rmt-riemann-mapping (Riemann dönüşüm teoremi) {lean="none: rests on prop:rmt-extremal and prop:rmt-onto"}
 $U \ne \mathbb{C}$ basit bağlantılı bir bölge olsun ve $a \in U$ olsun. O zaman $f(a) = 0$ ve $f'(a) > 0$ koşullarını sağlayan, $U$'yu $\mathbb{D}$ üzerine gönderen tek bir konform $f$ dönüşümü vardır.
 :::
 
@@ -37,7 +37,7 @@ olur. Bu yüzden $e^{i\theta} = 1$ ve $f_2 = T \circ f_1 = f_1$ bulunur.
 
 Teorem, basit bağlantılı bölgeleri sınıflara ayırır. Konform denklik bir denklik bağıntısıdır (@def:conf-equivalent, @prop:conf-inverse). Teorem, $\mathbb{C}$ dışındaki her basit bağlantılı bölgeyi $\mathbb{D}$'nin sınıfına koyar.
 
-::: corollary cor:rmt-two-classes (İki sınıf)
+::: corollary cor:rmt-two-classes (İki sınıf) {lean="none: rests on thm:rmt-riemann-mapping"}
 $\mathbb{C}$ dışındaki herhangi iki basit bağlantılı bölge konform denktir. Konform denklik farkıyla tam iki basit bağlantılı bölge vardır: $\mathbb{C}$ ve $\mathbb{D}$.
 :::
 

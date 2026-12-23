@@ -1,7 +1,7 @@
 ---
 title: "Üreteç matrisleri"
 source: content/D5-coding-theory/02-linear-codes/02-lcod-generator.md
-source_hash: "9e3e4320"
+source_hash: "d8d4daf9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Demek ki $C$, $G$'nin [[row-space|satır uzayıdır]] (@def:row-space) ve $G$'ni
 
 Bir kodun, her sıralı taban için bir tane olmak üzere, birçok üreteç matrisi vardır. Satır işlemleri tabanı değiştirir, kodu değiştirmez.
 
-::: theorem thm:lcod-systematic (Sistematik biçim)
+::: theorem thm:lcod-systematic (Sistematik biçim) {lean="none: needs a permutation of the positions that brings an information set to the front; the proof with block matrices is long"}
 $C$, $k \ge 1$ olan bir $[n, k]_q$ kodu olsun. $n$ konumun uygun bir permütasyonundan sonra $C$'nin, $A$ bir $k \times (n - k)$ matris olmak üzere, $[\, I_k \mid A \,]$ biçiminde bir üreteç matrisi vardır.
 :::
 

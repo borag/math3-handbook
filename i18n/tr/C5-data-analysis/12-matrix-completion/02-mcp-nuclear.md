@@ -1,7 +1,7 @@
 ---
 title: "Nükleer norm"
 source: content/C5-data-analysis/12-matrix-completion/02-mcp-nuclear.md
-source_hash: "6bc71309"
+source_hash: "e54ef7d2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ olur ve nükleer norm, spektral normun dual normudur (@def:cond-dual-norm). Pozi
 
 Sıradaki sonuç, spektral birim yuvar üzerinde, rankın altında kalan hiçbir dışbükey fonksiyonun nükleer normdan büyük olmadığını söyler. Onu ispatsız veriyoruz.
 
-::: proposition prop:mcp-fazel (Rankın dışbükey zarfı)
+::: proposition prop:mcp-fazel (Rankın dışbükey zarfı) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm and no spectral norm"}
 $\mathcal{B} = \{ A \in \mathbb{R}^{m \times n} : \lVert A \rVert_2 \le 1 \}$ olsun. $g \colon \mathcal{B} \to \mathbb{R}$ dışbükeyse ve her $A \in \mathcal{B}$ için $g(A) \le \operatorname{rank} A$ ise her $A \in \mathcal{B}$ için $g(A) \le \lVert A \rVert_*$'dır [@fazel2002].
 :::
 
@@ -42,7 +42,7 @@ Simetrik $2 \times 2$ matrisler üzerinde nükleer normun (tonlanmış), Frobeni
 
 Nükleer norm, düşük ranklı bir matriste, $|x|$'in 0'da türevlenemediği gibi türevlenemez. Alt diferansiyeli (@def:cvxf-subgradient) bir kümedir.
 
-::: theorem thm:mcp-subdifferential (Nükleer normun alt diferansiyeli)
+::: theorem thm:mcp-subdifferential (Nükleer normun alt diferansiyeli) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear and spectral norms, from which the subdifferential is built"}
 $A \in \mathbb{R}^{m \times n}$'nin rankı $r$ ve indirgenmiş tekil değer ayrışımı $A = U_r \Sigma_r V_r^{\mathsf T}$ olsun; burada $U_r \in \mathbb{R}^{m \times r}$ ve $V_r \in \mathbb{R}^{n \times r}$'dir. O zaman şu geçerlidir:
 $$ \partial \lVert A \rVert_* = \{ G : \lVert G \rVert_2 \le 1 , \ \langle G, A \rangle = \lVert A \rVert_* \} = \{ U_r V_r^{\mathsf T} + W : U_r^{\mathsf T} W = 0 , \ W V_r = 0 , \ \lVert W \rVert_2 \le 1 \} . $$
 :::
@@ -61,7 +61,7 @@ $A = 0$'da alt diferansiyel, spektral birim yuvardır. Rankı tam, yani $\nu$ ol
 
 Rankı en çok $k$ olan bir matris, çarpanlarının her birinde $k$ sütun bulunan bir $U V^{\mathsf T}$ çarpımıdır. Nükleer norm böyle bir çarpımın en küçük maliyetidir.
 
-::: theorem thm:mcp-variational (Nükleer normun varyasyonel biçimi)
+::: theorem thm:mcp-variational (Nükleer normun varyasyonel biçimi) {lean="none: Mathlib has no singular value decomposition of a rectangular matrix, so no nuclear norm"}
 $Z \in \mathbb{R}^{m \times n}$ ve $k \ge \operatorname{rank} Z$ olsun. O zaman şu geçerlidir:
 $$ \lVert Z \rVert_* = \min \Big\{ \tfrac12 \big( \lVert U \rVert_F^2 + \lVert V \rVert_F^2 \big) : U \in \mathbb{R}^{m \times k} , \ V \in \mathbb{R}^{n \times k} , \ U V^{\mathsf T} = Z \Big\} . $$ {#eq:mcp-variational}
 :::

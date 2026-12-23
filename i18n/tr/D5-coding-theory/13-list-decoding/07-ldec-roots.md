@@ -1,7 +1,7 @@
 ---
 title: "Çarpanları bulma"
 source: content/D5-coding-theory/13-list-decoding/07-ldec-roots.md
-source_hash: "1c198163"
+source_hash: "479d026e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ visit(q, nil)
 
 Burada `divideX` 4. adımdır, `atZero` $P(0, y)$'yi, `substitute` $P(x, xy + \gamma)$'yı döndürür, `nodes` ise çağrıları sayar.
 
-::: theorem thm:ldec-roth-ruckenstein (Roth ve Ruckenstein)
+::: theorem thm:ldec-roth-ruckenstein (Roth ve Ruckenstein) {lean="none: needs an invariant of the recursion over the coefficients of the roots and a count of its calls; the proof is long"}
 $Q \ne 0$ olan bir $Q \in \mathbb{F}_q[x, y]$ alın ve $k \ge 1$ olsun. @alg:ldec-roth-ruckenstein, $\deg f < k$ olan ve $y - f(x)$'in $Q$'yu böldüğü $f$ polinomlarının hepsini, her birini bir kez döndürür, başka hiçbir şey döndürmez. $1 \le s \le k$ olan her $s$ için, $s$ katsayılı en çok $\deg_y Q$ çağrı vardır.
 :::
 
@@ -68,7 +68,7 @@ $\mathbb{F}_7$ üzerinde $k = 3$ için $Q = (y - 1 - 2x - 3x^2)(y - 1 - 2x)(y - 
 
 ## Maliyet
 
-::: proposition prop:ldec-cost (Guruswami-Sudan algoritmasının maliyeti)
+::: proposition prop:ldec-cost (Guruswami-Sudan algoritmasının maliyeti) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
 $2 \le k \le n \le q$ ve $r \ge 1$ olsun, $D$, @alg:ldec-parameters ile bulunan sayı ve $\ell = \lfloor D/(k - 1) \rfloor$ olsun. Algoritma $\mathbb{F}_q$'da interpolasyon için $O(n^3 r^6)$, çarpanları arama için $O(k\ell^2(\ell D + q))$ ve son test için $O(\ell n k)$ işlem gerektirir. Burada $D < rn$'dir, dolayısıyla $r \le n(k - 1)$ için toplam en çok, $n$ ve $q$'nun bir polinomudur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Trigonometrik integraller
 source: content/N5-complex-analysis/06-residues/03-res-trigonometric.md
-source_hash: "f8d04e7e"
+source_hash: "c818646c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $\cos \theta$ ve $\sin \theta$ içeren bir rasyonel fonksiyonun tam bir periyot üzerindeki integrali, aslında birim çember üzerinde alınan bir kontur integralidir. $z = e^{i\theta}$ çemberi üzerinde,
 $$ \cos \theta = \frac12 \Big( z + \frac1z \Big) , \qquad \sin \theta = \frac{1}{2i} \Big( z - \frac1z \Big) , \qquad d\theta = \frac{dz}{iz} . $$ {#eq:res-circle-substitution}
 
-::: proposition prop:res-trigonometric (Trigonometrik integraller)
+::: proposition prop:res-trigonometric (Trigonometrik integraller) {lean="none: rests on thm:res-residue-theorem"}
 $R(x, y)$, iki değişkenli bir rasyonel fonksiyon olsun ve $x^2 + y^2 = 1$ çemberi üzerinde kutbu bulunmasın. Şunu tanımlayın:
 $$ F(z) = \frac1z R\Big( \frac12 \Big( z + \frac1z \Big), \frac{1}{2i} \Big( z - \frac1z \Big) \Big) . $$
 O zaman

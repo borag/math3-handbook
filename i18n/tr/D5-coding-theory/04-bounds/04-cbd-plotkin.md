@@ -1,7 +1,7 @@
 ---
 title: "Plotkin sınırı"
 source: content/D5-coding-theory/04-bounds/04-cbd-plotkin.md
-source_hash: "97218aeb"
+source_hash: "c217fcf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Resimdeki kod için $n/2 = 3$'tür ve sınır $4/(4 - 3) = 4$'tür. Demek ki kod
 $n = 9$ ve $d = 5$ için teorem $5/(5 - 4.5) = 10$ verir. @lem:cbd-change-length gereğince $A_2(9, 5) = A_2(10, 6)$'dır ve teorem şimdi $6/(6 - 5) = 6$ verir. Bu gerçek değerdir. $n = 10$ ve $d = 5$ için teorem uygulanamaz, çünkü $d = n/2$'dir. Sonraki önerme bu durumu kapsar ve 18 yerine $A_2(10, 5) \le 12$ verir; 12 gerçek değerdir.
 :::
 
-::: proposition prop:cbd-plotkin-2d (Uzunluğun yarısı olan uzaklık)
+::: proposition prop:cbd-plotkin-2d (Uzunluğun yarısı olan uzaklık) {lean="none: rests on lem:cbd-change-length"}
 Her $d \ge 1$ için $A_2(2d, d) \le 4d$'dir. $d$ tek sayıysa $A_2(2d, d) \le 2d + 2$'dir.
 :::
 
@@ -56,7 +56,7 @@ Bölüm 3'ün simpleks kodunun uzunluğu $n = (q^r - 1)/(q - 1)$'dir, $q^r$ keli
 
 $d \le \theta n$ için teorem kodun bütünü hakkında hiçbir şey söylemez. Ama bazı koordinatları sabitleyebilir ve teoremi daha kısa bir koda uygulayabiliriz.
 
-::: proposition prop:cbd-plotkin-asymptotic (Uzun kodlar için Plotkin sınırı)
+::: proposition prop:cbd-plotkin-asymptotic (Uzun kodlar için Plotkin sınırı) {lean="none: rests on lem:cbd-change-length"}
 $(d - 1)/\theta \le n$ koşuluyla $1 \le d \le n$ olsun ve $m = \lfloor (d - 1)/\theta \rfloor$ yazın. O zaman
 $$ A_q(n, d) \le d \, q^{n - m} . $$ {#eq:cbd-plotkin-short}
 Demek ki uzunluğu $n$ ve göreli uzaklığı $\delta \le \theta$ olan bir kodun oranı şu eşitsizliği sağlar:

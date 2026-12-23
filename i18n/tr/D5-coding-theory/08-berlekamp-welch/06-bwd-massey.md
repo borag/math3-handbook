@@ -1,7 +1,7 @@
 ---
 title: "Berlekamp-Massey algoritması"
 source: content/D5-coding-theory/08-berlekamp-welch/06-bwd-massey.md
-source_hash: "d473c2c7"
+source_hash: "e6e7c9e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $C = \prod_l (1 - X_l x)$ için sağ taraf her $j$ için 0'dır, dolayısıyla k
 
 ## Karmaşıklık nasıl büyür
 
-::: proposition prop:bwd-massey-length (Bozulan bir yazmaç)
+::: proposition prop:bwd-massey-length (Bozulan bir yazmaç) {lean="none: the module has no theory of the linear complexity of a finite sequence; the proof with two registers is long"}
 Uzunluğu $L$ olan bir yazmacın $s_0, \dots, s_{M-1}$'i ürettiğini, ama $s_0, \dots, s_M$'yi üretmediğini varsayın. O zaman $s_0, \dots, s_M$'yi üreten her yazmacın uzunluğu en az $M + 1 - L$'dir.
 :::
 
@@ -48,7 +48,7 @@ $$ s_M = -\sum_{l=1}^{L'} c'_l s_{M-l} = \sum_{l=1}^{L'} \sum_{m=1}^{L} c'_l c_m
 Demek ki birinci yazmaç $M$'de bozulmaz; bu bir çelişkidir.
 :::
 
-::: proposition prop:bwd-lc-determined (Teklik)
+::: proposition prop:bwd-lc-determined (Teklik) {lean="none: rests on prop:bwd-massey-length"}
 1. $s_0, \dots, s_{M-1}$'in doğrusal karmaşıklığı $L$ ve $2L \le M$ olsun. O zaman diziyi, uzunluğu $L$ olan yalnızca bir yazmaç üretir.
 2. Uzunluğu aynı olan iki dizinin doğrusal karmaşıklığı en çok $L$ ise ve ilk $2L$ terimleri uyuşuyorsa diziler eşittir.
 :::
@@ -76,7 +76,7 @@ Terimleri birer birer okuyan ve yazmacı bozulduğunda onaran algoritmaya **Berl
 8. $L$ ve $C$ çıktısını verin
 :::
 
-::: theorem thm:bwd-massey (Berlekamp ve Massey)
+::: theorem thm:bwd-massey (Berlekamp ve Massey) {lean="none: rests on prop:bwd-massey-length"}
 1. @alg:bwd-massey algoritmasının her $j$ adımından sonra, uzunluğu $L$ ve polinomu $C$ olan yazmaç, $s_0, \dots, s_j$ için en kısa bir yazmaçtır.
 2. $s$, $w \le t$ hatalı bir kelimenin $S_1, \dots, S_{2t}$ sendromlarının dizisiyse, çıktı $L = w$ ve $C = \Lambda$'dır.
 :::

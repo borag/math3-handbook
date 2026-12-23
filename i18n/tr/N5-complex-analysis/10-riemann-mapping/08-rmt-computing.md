@@ -1,7 +1,7 @@
 ---
 title: Dönüşümün hesaplanması
 source: content/N5-complex-analysis/10-riemann-mapping/08-rmt-computing.md
-source_hash: "c44ba4fe"
+source_hash: "c34ad439"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $U \ne \mathbb{C}$ basit bağlantılı olsun ve $a \in U$ olsun. $F_0(a) = 0$ ol
 
 $c_n$ noktası vardır, çünkü $\mathbb{D} \setminus U_n$ kümesi $\mathbb{D}$ içinde kapalıdır ve boş değildir ($U_n = \mathbb{D}$ ise dururuz). $s_n$ karekökü @prop:rmt-square-root gereğince vardır: $\varphi_{c_n}$ dönüşümü $U_n$ üzerinde birebirdir ve orada sıfırı yoktur, çünkü tek sıfırı olan $c_n$ noktası $U_n$ içinde değildir.
 
-::: lemma lem:rmt-koebe-step (Bir adım)
+::: lemma lem:rmt-koebe-step (Bir adım) {lean="none: needs the square root branches of the iteration of Koebe, which are not in the module"}
 $T_n = \varphi_{w_n} \circ s_n$ adım dönüşümü $U_n$ üzerinde birebirdir, $U_n$'yi $\mathbb{D}$ içine gönderir, $0$'ı sabit tutar ve şu eşitlik sağlanır:
 $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \sqrt{r_n}}. $$ {#eq:rmt-koebe-step}
 :::
@@ -34,7 +34,7 @@ $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \s
 
 Demek ki her adım $a$ noktasındaki türevi $1$'den büyük bir çarpanla çarpar ve çarpan yalnızca $r_n$, $1$'e yakın olduğunda $1$'e yakındır. Schwarz lemması, aranan türev için her adımda iki yönlü sınırlar verir.
 
-::: proposition prop:rmt-koebe-bracket (Türev için bir aralık)
+::: proposition prop:rmt-koebe-bracket (Türev için bir aralık) {lean="none: rests on lem:rmt-koebe-step"}
 $f$, $U$ bölgesinin taban noktası $a$ olan Riemann dönüşümü olsun. O zaman her $n$ için şu eşitsizlikler geçerlidir:
 $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 :::
@@ -43,7 +43,7 @@ $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 $F_n \circ f^{-1}$ dönüşümü $\mathbb{D}$'yi $\mathbb{D}$ içine, $0$'ı $0$'a gönderir. Schwarz lemması (@thm:conf-schwarz-lemma) gereğince $0$'daki türevi olan $F_n'(a)/f'(a)$ sayısının modülü en çok $1$'dir. Bu, soldaki eşitsizliktir. $D(0, r_n)$ diski $U_n$ içinde yer alır, bu yüzden $z \mapsto f(F_n^{-1}(r_n z))$ dönüşümü $\mathbb{D}$'yi $\mathbb{D}$ içine, $0$'ı $0$'a gönderir. $0$'daki türevi $r_n f'(a) / F_n'(a)$ olur ve Schwarz lemması sağdaki eşitsizliği verir.
 :::
 
-::: theorem thm:rmt-koebe-converges (Koebe yinelemesi yakınsar)
+::: theorem thm:rmt-koebe-converges (Koebe yinelemesi yakınsar) {lean="none: rests on prop:rmt-koebe-bracket"}
 @alg:rmt-koebe içinde $r_n \to 1$ olur. $\theta_n$, $F_n'(a)$ sayısının bir argümanı olsun. O zaman $U$ üzerinde $e^{-i\theta_n} F_n \to f$ yerel düzgün yakınsar; burada $f$, taban noktası $a$ olan Riemann dönüşümüdür.
 :::
 

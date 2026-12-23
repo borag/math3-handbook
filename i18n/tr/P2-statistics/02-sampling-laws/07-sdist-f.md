@@ -1,7 +1,7 @@
 ---
 title: Snedecor F dağılımı
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "d03e7fd9"
+source_hash: "d41d6fb0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ değişkeninin dağılımına $m$ ve $n$ serbestlik dereceli **F dağılımı** 
 
 $m$ ile $n$'nin sırası önemlidir: $m$ paya, $n$ paydaya aittir. $\frac Um$ ve $\frac Vn$ değişkenlerinin her birinin ortalaması 1'dir, bu yüzden $m$ ve $n$ büyükken $F$, 1'e yakındır.
 
-::: proposition prop:sdist-f-density ($F$ dağılımının yoğunluğu ve beta dağılımıyla bağı)
+::: proposition prop:sdist-f-density ($F$ dağılımının yoğunluğu ve beta dağılımıyla bağı) {lean="none: Mathlib has no F law and no density of a quotient of independent variables; the proof is long"}
 $F \sim F(m, n)$ olsun. O zaman $F$'nin yoğunluğu şudur:
 $$ f_{m,n}(x) = \frac{(m/n)^{m/2}}{\mathrm{B}(\frac m2, \frac n2)} \, x^{m/2 - 1} \Big(1 + \frac{m}{n}x\Big)^{-(m+n)/2} , \qquad x > 0 , $$ {#eq:sdist-f-density}
 ayrıca $Y = \frac{mF}{mF + n}$ değişkeni $\operatorname{Beta}(\frac m2, \frac n2)$ dağılımına sahiptir.

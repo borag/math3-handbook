@@ -1,7 +1,7 @@
 ---
 title: Varsayımlar sağlanmadığında
 source: content/P2-statistics/12-normal-linear-model/09-nlm-robustness.md
-source_hash: "86c51acf"
+source_hash: "f027e3b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gauss ve Markov teoremi ile @thm:ols-moments içindeki momentler yalnızca ilk i
 
 Büyük örneklemlerde kesin dağılım bir limit olarak geri gelir. $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = G X^{\mathsf T}\boldsymbol{\varepsilon}$ kestiricisi, bağımsız hataların ağırlıklı bir toplamıdır. Hiçbir ağırlık baskın olmadığında bir merkezî limit teoremi onu normale yaklaştırır. Ağırlıklar [[hat-value|şapka değerleri]] $h_{ii}$ ile ölçülür.
 
-::: proposition prop:nlm-large-sample (Büyük örneklemlerde F testi)
+::: proposition prop:nlm-large-sample (Büyük örneklemlerde F testi) {lean="none: needs the central limit theorem for triangular arrays in several dimensions; Mathlib does not have it"}
 Hatalar bağımsız ve aynı dağılımlı olsun, ortalamaları 0 ve varyansları sonlu bir $\sigma^2$ olsun. Tasarım $n$ ile öyle değişsin ki $p$ ve $C$ sabitken $n \to \infty$ için $\max_i h_{ii} \to 0$ olsun. O zaman $H_0 : C\boldsymbol{\beta} = \mathbf{0}$ altında $qF$ istatistiği dağılımda $\chi^2(q)$'ye yakınsar ve $\alpha$ düzeyindeki $F$ testinin ret olasılığı $\alpha$'ya yakınsar.
 :::
 

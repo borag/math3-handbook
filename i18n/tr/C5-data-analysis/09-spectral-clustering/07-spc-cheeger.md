@@ -1,7 +1,7 @@
 ---
 title: "Cheeger eşitsizliği"
 source: content/C5-data-analysis/09-spectral-clustering/07-spc-cheeger.md
-source_hash: "2fc1bacf"
+source_hash: "92b383ca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Her $S$ için @thm:spc-ncut-relaxation $\lambda_2(L_{\mathrm{sym}}) \le \operato
 
 Zor yarı, bir vektörü bir eşikle bir kümeye yuvarlar. Bir $y$ vektörü ve bir $t$ sayısı $\{ i : y_i > t \}$ düzey kümesini verir. $t$ azaldıkça düzey kümeleri, elemanların sırasıyla, her seferinde bir köşe büyür.
 
-::: proposition prop:spc-sweep (İyi bir düzey kümesi)
+::: proposition prop:spc-sweep (İyi bir düzey kümesi) {lean="none: Mathlib has no volume or conductance of a vertex set of a weighted graph, and no sweep over the level sets of a vector"}
 $y \in \mathbb{R}^n$ için $y \ge 0$, $y \ne 0$ ve $\operatorname{vol} \{ i : y_i > 0 \} \le \operatorname{vol} V / 2$ olsun. O zaman $0 \le t < \max_i y_i^2$ olan bir $S_t = \{ i : y_i^2 > t \}$ düzey kümesi için $\varphi(S_t) \le \sqrt{2 R(y)}$ olur; burada $R$, @eq:spc-lambda2 içindeki Rayleigh bölümüdür.
 :::
 

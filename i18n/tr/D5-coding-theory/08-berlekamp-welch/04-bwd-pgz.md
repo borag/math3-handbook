@@ -1,7 +1,7 @@
 ---
 title: "Peterson, Gorenstein ve Zierler"
 source: content/D5-coding-theory/08-berlekamp-welch/04-bwd-pgz.md
-source_hash: "c3e80ad0"
+source_hash: "55d39785"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $1 \le \nu \le t$ için $H_\nu$, $i$. satır ile $j$. sütundaki elemanı $S_{i+
 $$ H_w \, (\Lambda_w, \dots, \Lambda_1)^{\mathsf T} = -(S_{w+1}, \dots, S_{2w})^{\mathsf T} . $$ {#eq:bwd-pgz}
 $w$'yi bilmeyiz, ama matrisler onu bize söyler.
 
-::: theorem thm:bwd-pgz (Hataların sayısı)
+::: theorem thm:bwd-pgz (Hataların sayısı) {lean="none: needs the factorization of the Hankel matrix of the syndromes by Vandermonde matrices; the proof is long"}
 $w \le t$ olsun. $w \ge 1$ ise $H_w$ tersinirdir. $w < \nu \le t$ için $H_\nu$ matrisi tekildir.
 :::
 

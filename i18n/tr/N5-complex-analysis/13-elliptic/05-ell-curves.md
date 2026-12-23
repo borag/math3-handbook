@@ -1,7 +1,7 @@
 ---
 title: Eliptik eğriler ve toplama yasası
 source: content/N5-complex-analysis/13-elliptic/05-ell-curves.md
-source_hash: "248eeaec"
+source_hash: "7949fb31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Gerçek $g_2$ ve $g_3$ için gerçek noktaları çizebiliriz. @fig:ell-cubic iç
 İki eliptik eğrinin gerçek noktaları. Solda: $y^2 = 4x^3 - 4x$ eğrisinin kökleri $-1, 0, 1$'dir ve gerçek noktaları bir oval ile bir dal oluşturur. Sağda: $y^2 = 4x^3 + 4x$ eğrisinin tek gerçek kökü vardır ve gerçek noktaları tek parça oluşturur. İki durumda da eğri $y \mapsto -y$ dönüşümüne göre simetriktir.
 :::
 
-::: proposition prop:ell-torus-curve (Tor bir eğridir)
+::: proposition prop:ell-torus-curve (Tor bir eğridir) {lean="none: rests on thm:ell-zeros-poles"}
 $E$, $\Lambda$ kafesinin $g_2, g_3$ değişmezlerine sahip eliptik eğrisi olsun. Şu dönüşüm $\mathbb{C}/\Lambda$ üzerinde iyi tanımlıdır ve $\mathbb{C}/\Lambda$ kümesinden $E$ üzerine birebir örten bir dönüşümdür:
 $$ \Phi(z) = (\wp(z), \wp'(z)) \quad (z \notin \Lambda), \qquad \Phi(0) = O $$ {#eq:ell-phi}
 :::
@@ -46,7 +46,7 @@ $\omega_1 > 0$ ve $\omega_2 \in i\mathbb{R}$ olan dikdörtgen bir kafes için @f
 
 $\Phi$ dönüşümü tor üzerindeki toplamayı eğriye taşır. Sonraki teorem, $\Phi(z + w)$ noktasının koordinatlarını $\Phi(z)$ ve $\Phi(w)$ noktalarının koordinatları cinsinden verir.
 
-::: theorem thm:ell-addition (Toplama teoremi)
+::: theorem thm:ell-addition (Toplama teoremi) {lean="none: the addition theorem of the Weierstrass function is not in Mathlib; the proof is long"}
 $z, w, z + w \notin \Lambda$ ve $\wp(z) \ne \wp(w)$ olan $z, w \in \mathbb{C}$ için şu eşitlik geçerlidir:
 $$ \wp(z + w) = -\wp(z) - \wp(w) + \frac14 \left( \frac{\wp'(z) - \wp'(w)}{\wp(z) - \wp(w)} \right)^2 . $$ {#eq:ell-addition}
 :::

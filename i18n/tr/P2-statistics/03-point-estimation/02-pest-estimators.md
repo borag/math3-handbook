@@ -1,7 +1,7 @@
 ---
 title: Kestiriciler
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "5bee5716"
+source_hash: "3bd7ada2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Büyüklüğü $n = 2, \dots, 20$ olan normal örneklemlerde $\sigma^2 = 1$ içi
 
 Sara'nın makinelerine dönelim. Seri numarası modelinde $n$ numara, $1, \dots, N$ içinden geri koymadan çekilir. $M$ görülen en büyük numara, $\bar X$ numaraların ortalaması olsun.
 
-::: proposition prop:pest-uniform-max (Maksimumdan elde edilen kestiriciler)
+::: proposition prop:pest-uniform-max (Maksimumdan elde edilen kestiriciler) {lean="none: needs the law of the maximum of a sample and of a sample without replacement; the proof is long"}
 1. $(0, \theta)$ üzerindeki düzgün modelde $\frac{n+1}{n} M_n$ kestiricisi yansızdır ve hata kareler ortalaması $\frac{\theta^2}{n(n+2)}$'dir. $2 \bar X_n$ yansızdır ve hata kareler ortalaması $\frac{\theta^2}{3n}$'dir.
 2. Seri numarası modelinde $(1 + \frac1n) M - 1$ ve $2 \bar X - 1$, $N$ için yansız kestiricilerdir; varyansları şunlardır:
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{ve} \qquad \frac{(N - n)(N + 1)}{3n} . $$

@@ -1,7 +1,7 @@
 ---
 title: "Hadamard kodları ve hızlı dönüşüm"
 source: content/D5-coding-theory/09-reed-muller/06-rmc-hadamard.md
-source_hash: "7154873e"
+source_hash: "eff70496"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ for h := 1; h < len(F); h *= 2 {
 }
 ```
 
-::: theorem thm:rmc-fht (Hızlı dönüşüm)
+::: theorem thm:rmc-fht (Hızlı dönüşüm) {lean="none: needs an invariant of the rounds of the fast transform and a count of its operations; the proof is long"}
 $2^m$ sayılık bir $F$ listesi için @alg:rmc-fht $\widehat{F}$'yi döndürür. $m 2^m$ toplama ve çıkarma kullanır.
 :::
 

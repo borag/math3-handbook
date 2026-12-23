@@ -1,7 +1,7 @@
 ---
 title: Diferansiyel denklem
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "f44c7614"
+source_hash: "7ae3a417"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $\bar\Lambda = \Lambda$ olan bir kafes için, örneğin $\omega_1 > 0$ ve $\omeg
 
 ## Her eliptik fonksiyon ℘'den gelir
 
-::: theorem thm:ell-rational-in-wp (Eliptik fonksiyonlar ℘ ve ℘′ cinsinden rasyoneldir)
+::: theorem thm:ell-rational-in-wp (Eliptik fonksiyonlar ℘ ve ℘′ cinsinden rasyoneldir) {lean="none: needs the zeros and poles of the Weierstrass function with their orders; the proof is long"}
 $\Lambda$ için her eliptik $f$ fonksiyonu, $R_1$ ve $R_2$ rasyonel fonksiyonlar olmak üzere şu biçimde yazılabilir:
 $$ f = R_1(\wp) + \wp' \, R_2(\wp) $$ {#eq:ell-rational-in-wp}
 $f$ çift ise $f = R_1(\wp)$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Temel bileşenlerin kararlılığı"
 source: content/C5-data-analysis/03-pca/05-eym-stability.md
-source_hash: "f5f1b986"
+source_hash: "80cabe58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\lambda_j(\Sigma)$ ve $\lambda_j(S)$ azalan sırada özdeğerler olsun. $\Gamma
 
 C3, aynı boyutlu iki alt uzay arasındaki uzaklığı $\theta_1, \dots, \theta_k$ [[canonical-angles|kanonik açılarıyla]] ölçer (@def:ept-canonical-angles). $\sin \Theta$ matrisi, elemanları $\sin \theta_i$ olan köşegen matristir ve $\lVert \sin \Theta(\Gamma_k, V_k) \rVert_2 = \sin \theta_{\max}$'tır (@eq:ept-sin-theta). $k = 1$ için bu açı, $\gamma_1$ ve $v_1$'in doğruları arasındaki, $[0, \pi/2]$ içindeki açıdır. Vektörler değil doğrular karşılaştırılır, çünkü bir yükün işareti keyfîdir.
 
-::: theorem thm:eym-direction-stability (Temel alt uzayın kararlılığı)
+::: theorem thm:eym-direction-stability (Temel alt uzayın kararlılığı) {lean="none: Mathlib has the eigenvalues of a Hermitian matrix, but not the canonical angles between two subspaces or the Davis-Kahan bound"}
 $\Sigma$ ve $S$ simetrik $p \times p$ matrisler, $1 \le k < p$ olsun ve şu geçerli olsun:
 $$ \delta = \lambda_k(S) - \lambda_{k+1}(\Sigma) > 0 . $$
 O zaman

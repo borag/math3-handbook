@@ -1,7 +1,7 @@
 ---
 title: "Guruswami-Sudan algoritması"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "2213ff14"
+source_hash: "d7e42e23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Demek ki $D \le rn - 1$ ve $t \le n$'dir.
 
 @prop:ldec-hasse-conditions gereğince $nr(r + 1)/2$ denklem vardır ve bilinmeyenler daha çoktur. Demek ki @thm:rank-nullity-maps gereğince bir $Q \ne 0$ çözümü vardır.
 
-::: definition def:ldec-gs (Guruswami-Sudan algoritması)
+::: definition def:ldec-gs (Guruswami-Sudan algoritması) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 $2 \le k \le n$ ve $r \ge 1$ olsun. $\operatorname{RS}_q[n, k]$ için $r$ katlılığıyla **Guruswami-Sudan algoritması** (Guruswami-Sudan algorithm), @alg:ldec-gs algoritmasıdır.
 :::
 
@@ -53,7 +53,7 @@ $a = k - 1$ yazın. $t^2 - na$ tam sayısı en az 1'dir, dolayısıyla $1 \le r 
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
-::: theorem thm:ldec-guruswami-sudan (Guruswami ve Sudan)
+::: theorem thm:ldec-guruswami-sudan (Guruswami ve Sudan) {lean="none: rests on prop:ldec-hasse-conditions"}
 $2 \le k \le n \le q$ olsun.
 
 1. Her $r \ge 1$ ve $y \in \mathbb{F}_q^n$ için Guruswami-Sudan algoritması, derecesi $k$'den küçük olan ve en çok $n - t$ tane $i$ indisi için $f(\alpha_i) \ne y_i$ olan $f$ polinomlarının hepsini döndürür, başka hiçbir şey döndürmez. Bunların sayısı en çok $\deg_y Q \le D/(k - 1)$'dir.
