@@ -13876,6 +13876,7 @@
   term:
     en: oscillatory integral
     vi: tích phân dao động
+    tr: salınımlı integral
   forms:
     en: [oscillatory integrals]
     vi: [các tích phân dao động]
@@ -13886,6 +13887,7 @@
   term:
     en: nonstationary phase
     vi: phương pháp pha không dừng
+    tr: durağan olmayan faz
   forms:
     en: [method of nonstationary phase]
     vi: [pha không dừng]
@@ -13896,6 +13898,7 @@
   term:
     en: van der Corput lemma
     vi: bổ đề van der Corput
+    tr: van der Corput lemması
   forms:
     en: [van der Corput's lemma]
     vi: []
@@ -13906,6 +13909,7 @@
   term:
     en: stationary phase
     vi: phương pháp pha dừng
+    tr: durağan faz
   forms:
     en: [method of stationary phase]
     vi: [pha dừng]
@@ -13916,6 +13920,7 @@
   term:
     en: spherical maximal function
     vi: hàm cực đại mặt cầu
+    tr: küresel maksimal fonksiyon
   forms:
     en: [spherical maximal functions]
     vi: [các hàm cực đại mặt cầu]
@@ -13926,6 +13931,7 @@
   term:
     en: restriction problem for the Fourier transform
     vi: bài toán hạn chế biến đổi Fourier
+    tr: Fourier dönüşümü için kısıtlama problemi
   forms:
     en: [restriction problem]
     vi: [bài toán hạn chế]
@@ -13936,6 +13942,7 @@
   term:
     en: extension operator of a surface
     vi: toán tử thác triển của một mặt
+    tr: yüzeyin genişletme operatörü
   forms:
     en: [extension operators of surfaces]
     vi: [các toán tử thác triển của các mặt]
@@ -13946,6 +13953,7 @@
   term:
     en: $TT^*$ method
     vi: phương pháp $TT^*$
+    tr: "$TT^*$ yöntemi"
   forms:
     en: [$TT^*$ methods]
     vi: [các phương pháp $TT^*$]
@@ -13956,6 +13964,7 @@
   term:
     en: Knapp example
     vi: ví dụ Knapp
+    tr: Knapp örneği
   forms:
     en: [Knapp examples]
     vi: [các ví dụ Knapp]
@@ -13966,6 +13975,7 @@
   term:
     en: Stein-Tomas theorem
     vi: định lý Stein-Tomas
+    tr: Stein-Tomas teoremi
   forms:
     en: [theorem of Stein and Tomas]
     vi: [định lý của Stein và Tomas]
@@ -13976,6 +13986,7 @@
   term:
     en: Bochner-Riesz mean
     vi: trung bình Bochner-Riesz
+    tr: Bochner-Riesz ortalaması
   forms:
     en: [Bochner-Riesz means]
     vi: [các trung bình Bochner-Riesz]
@@ -13986,6 +13997,7 @@
   term:
     en: Kakeya needle problem
     vi: bài toán cây kim Kakeya
+    tr: Kakeya iğne problemi
   forms:
     en: [needle problem of Kakeya]
     vi: [bài toán cây kim]
@@ -13996,6 +14008,7 @@
   term:
     en: Besicovitch set
     vi: tập Besicovitch
+    tr: Besicovitch kümesi
   forms:
     en: [Besicovitch sets]
     vi: [các tập Besicovitch]
@@ -14006,6 +14019,7 @@
   term:
     en: Perron tree
     vi: cây Perron
+    tr: Perron ağacı
   forms:
     en: [Perron trees]
     vi: [các cây Perron]
@@ -14016,6 +14030,7 @@
   term:
     en: Nikodym set
     vi: tập Nikodym
+    tr: Nikodym kümesi
   forms:
     en: [Nikodym sets]
     vi: [các tập Nikodym]
@@ -14026,6 +14041,7 @@
   term:
     en: Kakeya maximal function
     vi: hàm cực đại Kakeya
+    tr: Kakeya maksimal fonksiyonu
   forms:
     en: [Kakeya maximal functions]
     vi: [các hàm cực đại Kakeya]
@@ -14036,6 +14052,7 @@
   term:
     en: ball multiplier theorem
     vi: định lý nhân tử hình cầu
+    tr: yuvar çarpanı teoremi
   forms:
     en: [Fefferman's ball multiplier theorem]
     vi: [định lý Fefferman về nhân tử hình cầu]
@@ -14046,6 +14063,7 @@
   term:
     en: Kakeya set conjecture
     vi: giả thuyết tập Kakeya
+    tr: Kakeya kümesi sanısı
   forms:
     en: [Kakeya conjecture]
     vi: [giả thuyết Kakeya]

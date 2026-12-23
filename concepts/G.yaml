@@ -10158,6 +10158,7 @@
   term:
     en: Sturm comparison along a geodesic
     vi: so sánh Sturm dọc theo một đường trắc địa
+    tr: jeodezik boyunca Sturm karşılaştırması
   home: G8/09-comparison-theorems/02-rtop-hessian
   prerequisites: [jacobi-field]
   mathlib: none
@@ -10165,6 +10166,7 @@
   term:
     en: Hessian comparison theorem
     vi: định lý so sánh dạng Hesse
+    tr: Hesse karşılaştırma teoremi
   home: G8/09-comparison-theorems/02-rtop-hessian
   prerequisites: [riemannian-hessian, sturm-comparison-geodesic, radial-curvature-equation]
   mathlib: none
@@ -10172,6 +10174,7 @@
   term:
     en: Rauch comparison theorem
     vi: định lý so sánh Rauch
+    tr: Rauch karşılaştırma teoremi
   forms:
     en: ["Rauch's theorem"]
     vi: [định lý Rauch]
@@ -10182,6 +10185,7 @@
   term:
     en: geodesic hinge
     vi: bản lề trắc địa
+    tr: jeodezik menteşe
   forms:
     en: [geodesic hinges]
     vi: [các bản lề trắc địa]
@@ -10192,6 +10196,7 @@
   term:
     en: "Toponogov's theorem"
     vi: định lý Toponogov
+    tr: Toponogov teoremi
   forms:
     en: [theorem of Toponogov]
     vi: [định lý của Toponogov]
@@ -10202,6 +10207,7 @@
   term:
     en: pinched curvature
     vi: độ cong bị kẹp
+    tr: kıstırılmış eğrilik
   home: G8/09-comparison-theorems/07-rtop-sphere
   prerequisites: [sectional-curvature]
   mathlib: none
@@ -10209,6 +10215,7 @@
   term:
     en: critical point of a distance function
     vi: điểm tới hạn của một hàm khoảng cách
+    tr: uzaklık fonksiyonunun kritik noktası
   forms:
     en: [critical points of distance functions]
     vi: [các điểm tới hạn của các hàm khoảng cách]
@@ -10219,6 +10226,7 @@
   term:
     en: sphere theorem
     vi: định lý mặt cầu
+    tr: küre teoremi
   forms:
     en: [sphere theorems]
     vi: [các định lý mặt cầu]
@@ -10229,6 +10237,7 @@
   term:
     en: short generators
     vi: các phần tử sinh ngắn
+    tr: kısa üreteçler
   home: G8/09-comparison-theorems/08-rtop-nonnegative
   prerequisites: [toponogov-theorem]
   mathlib: none
@@ -10237,6 +10246,7 @@
   term:
     en: space form
     vi: dạng không gian
+    tr: uzay formu
   forms:
     en: [space forms]
     vi: [các dạng không gian]
@@ -10247,6 +10257,7 @@
   term:
     en: Killing-Hopf theorem
     vi: định lý Killing-Hopf
+    tr: Killing-Hopf teoremi
   forms:
     en: [theorem of Killing and Hopf]
     vi: [định lý của Killing và Hopf]
@@ -10257,6 +10268,7 @@
   term:
     en: spherical space form
     vi: dạng không gian cầu
+    tr: küresel uzay formu
   forms:
     en: [spherical space forms]
     vi: [các dạng không gian cầu]
@@ -10267,6 +10279,7 @@
   term:
     en: Poincaré sphere
     vi: mặt cầu Poincaré
+    tr: Poincaré küresi
   forms:
     en: [sphere of Poincaré]
     vi: [mặt cầu của Poincaré]
@@ -10277,6 +10290,7 @@
   term:
     en: flat Riemannian manifold
     vi: đa tạp Riemann phẳng
+    tr: düz Riemann manifoldu
   forms:
     en: [flat Riemannian manifolds, flat manifold, flat manifolds]
     vi: [các đa tạp Riemann phẳng, đa tạp phẳng]
@@ -10287,6 +10301,7 @@
   term:
     en: "Bieberbach's first theorem"
     vi: định lý Bieberbach thứ nhất
+    tr: birinci Bieberbach teoremi
   forms:
     en: [first theorem of Bieberbach]
     vi: [định lý thứ nhất của Bieberbach]
@@ -10297,6 +10312,7 @@
   term:
     en: Hantzsche-Wendt manifold
     vi: đa tạp Hantzsche-Wendt
+    tr: Hantzsche-Wendt manifoldu
   forms:
     en: [manifold of Hantzsche and Wendt]
     vi: [đa tạp của Hantzsche và Wendt]
@@ -10307,6 +10323,7 @@
   term:
     en: Seifert-Weber space
     vi: không gian Seifert-Weber
+    tr: Seifert-Weber uzayı
   forms:
     en: [space of Seifert and Weber]
     vi: [không gian của Seifert và Weber]
@@ -11387,6 +11404,7 @@
   term:
     en: invertible sheaf
     vi: bó khả nghịch
+    tr: tersinir demet
   forms:
     en: [invertible sheaf, invertible sheaves]
     vi: [bó khả nghịch, các bó khả nghịch]
@@ -11397,6 +11415,7 @@
   term:
     en: Picard group of a scheme
     vi: nhóm Picard của một lược đồ
+    tr: şemanın Picard grubu
   forms:
     en: [Picard group of a scheme, Picard groups of schemes]
     vi: [nhóm Picard của một lược đồ, các nhóm Picard của các lược đồ]
@@ -11407,6 +11426,7 @@
   term:
     en: prime divisor on a scheme
     vi: ước nguyên tố trên một lược đồ
+    tr: şema üzerinde asal bölen
   forms:
     en: [prime divisor on a scheme, prime divisors on a scheme]
     vi: [ước nguyên tố trên một lược đồ, các ước nguyên tố trên một lược đồ]
@@ -11417,6 +11437,7 @@
   term:
     en: Weil divisor
     vi: ước Weil
+    tr: Weil böleni
   forms:
     en: [Weil divisor, Weil divisors]
     vi: [ước Weil, các ước Weil]
@@ -11427,6 +11448,7 @@
   term:
     en: Weil divisor class group
     vi: nhóm lớp ước Weil
+    tr: Weil bölen sınıfları grubu
   forms:
     en: [Weil divisor class group, Weil divisor class groups]
     vi: [nhóm lớp ước Weil, các nhóm lớp ước Weil]
@@ -11437,6 +11459,7 @@
   term:
     en: Cartier divisor
     vi: ước Cartier
+    tr: Cartier böleni
   forms:
     en: [Cartier divisor, Cartier divisors]
     vi: [ước Cartier, các ước Cartier]
@@ -11447,6 +11470,7 @@
   term:
     en: sheaf of a Cartier divisor
     vi: bó của một ước Cartier
+    tr: Cartier böleninin demeti
   forms:
     en: [sheaf of a Cartier divisor, sheaves of Cartier divisors]
     vi: [bó của một ước Cartier, các bó của các ước Cartier]
@@ -11457,6 +11481,7 @@
   term:
     en: effective Cartier divisor
     vi: ước Cartier hữu hiệu
+    tr: efektif Cartier böleni
   forms:
     en: [effective Cartier divisor, effective Cartier divisors]
     vi: [ước Cartier hữu hiệu, các ước Cartier hữu hiệu]
@@ -11467,6 +11492,7 @@
   term:
     en: locally factorial scheme
     vi: lược đồ phân tích duy nhất địa phương
+    tr: yerel faktöriyel şema
   forms:
     en: [locally factorial scheme, locally factorial schemes]
     vi: [lược đồ phân tích duy nhất địa phương, các lược đồ phân tích duy nhất địa phương]
@@ -11477,6 +11503,7 @@
   term:
     en: linear system on a scheme
     vi: hệ tuyến tính trên một lược đồ
+    tr: şema üzerinde doğrusal sistem
   forms:
     en: [linear system on a scheme, linear systems on a scheme]
     vi: [hệ tuyến tính trên một lược đồ, các hệ tuyến tính trên một lược đồ]
@@ -11487,6 +11514,7 @@
   term:
     en: very ample invertible sheaf
     vi: bó khả nghịch rất dồi dào
+    tr: çok bol tersinir demet
   forms:
     en: [very ample invertible sheaf, very ample invertible sheaves]
     vi: [bó khả nghịch rất dồi dào, các bó khả nghịch rất dồi dào]
@@ -11497,6 +11525,7 @@
   term:
     en: ample invertible sheaf
     vi: bó khả nghịch dồi dào
+    tr: bol tersinir demet
   forms:
     en: [ample invertible sheaf, ample invertible sheaves]
     vi: [bó khả nghịch dồi dào, các bó khả nghịch dồi dào]
@@ -11507,12 +11536,14 @@
   term:
     en: universal property of the blow-up
     vi: tính chất phổ dụng của phép nổ
+    tr: patlatmanın evrensel özelliği
   home: G13/09-line-bundles-and-divisors/09-lbd-blow-up
   prerequisites: [blow-up-of-subscheme, effective-cartier-divisor]
 - id: kaehler-differentials
   term:
     en: module of Kähler differentials
     vi: môđun các vi phân Kähler
+    tr: Kähler diferansiyelleri modülü
   forms:
     en: [Kähler differentials, Kähler differential, modules of Kähler differentials]
     vi: [vi phân Kähler, các vi phân Kähler]
@@ -11523,6 +11554,7 @@
   term:
     en: conormal sheaf
     vi: bó đối pháp
+    tr: konormal demet
   forms:
     en: [conormal sheaves]
     vi: [các bó đối pháp]
@@ -11533,6 +11565,7 @@
   term:
     en: sheaf of differentials
     vi: bó các vi phân
+    tr: diferansiyeller demeti
   forms:
     en: [sheaves of differentials]
   home: G13/10-smooth-morphisms/05-smo-sheaf
@@ -11542,6 +11575,7 @@
   term:
     en: Euler sequence
     vi: dãy Euler
+    tr: Euler dizisi
   forms:
     en: [Euler sequences]
     vi: [các dãy Euler]
@@ -11552,6 +11586,7 @@
   term:
     en: smooth morphism of schemes
     vi: cấu xạ trơn các lược đồ
+    tr: şemaların pürüzsüz morfizması
   forms:
     en: [smooth morphism, smooth morphisms, smooth morphisms of schemes]
     vi: [cấu xạ trơn, các cấu xạ trơn]
@@ -11562,6 +11597,7 @@
   term:
     en: relative dimension
     vi: số chiều tương đối
+    tr: göreli boyut
   forms:
     en: [relative dimensions]
     vi: [các số chiều tương đối]
@@ -11572,6 +11608,7 @@
   term:
     en: regular scheme
     vi: lược đồ chính quy
+    tr: düzenli şema
   forms:
     en: [regular schemes]
     vi: [các lược đồ chính quy]
@@ -11582,6 +11619,7 @@
   term:
     en: étale morphism
     vi: cấu xạ étale
+    tr: étale morfizma
   forms:
     en: [étale morphisms]
     vi: [các cấu xạ étale]
@@ -11592,6 +11630,7 @@
   term:
     en: unramified morphism of schemes
     vi: cấu xạ không phân nhánh các lược đồ
+    tr: şemaların dallanmamış morfizması
   forms:
     en: [unramified morphism, unramified morphisms]
     vi: [cấu xạ không phân nhánh, các cấu xạ không phân nhánh]
@@ -11602,6 +11641,7 @@
   term:
     en: infinitesimal lifting criterion
     vi: tiêu chuẩn nâng vô cùng bé
+    tr: sonsuz küçük yükseltme ölçütü
   forms:
     en: [infinitesimal lifting criteria]
     vi: [các tiêu chuẩn nâng vô cùng bé]
@@ -11612,6 +11652,7 @@
   term:
     en: canonical sheaf
     vi: bó chính tắc
+    tr: kanonik demet
   forms:
     en: [canonical sheaves]
     vi: [các bó chính tắc]
@@ -11622,6 +11663,7 @@
   term:
     en: adjunction formula for schemes
     vi: công thức liên hợp cho các lược đồ
+    tr: şemalar için adjunksiyon formülü
   forms:
     en: [adjunction formula]
     vi: [công thức liên hợp]
@@ -11632,6 +11674,7 @@
   term:
     en: flat morphism
     vi: cấu xạ phẳng
+    tr: düz morfizma
   forms:
     en: [flat morphisms]
     vi: [các cấu xạ phẳng]
@@ -11642,6 +11685,7 @@
   term:
     en: flat family
     vi: họ phẳng
+    tr: düz aile
   forms:
     en: [flat families]
     vi: [các họ phẳng]
@@ -11652,6 +11696,7 @@
   term:
     en: faithfully flat morphism
     vi: cấu xạ phẳng trung thành
+    tr: sadık düz morfizma
   forms:
     en: [faithfully flat morphisms]
     vi: [các cấu xạ phẳng trung thành]
@@ -11662,6 +11707,7 @@
   term:
     en: generic freeness
     vi: tính tự do tổng quát
+    tr: jenerik serbestlik
   forms:
     en: []
     vi: []
@@ -11672,6 +11718,7 @@
   term:
     en: flat limit
     vi: giới hạn phẳng
+    tr: düz limit
   forms:
     en: [flat limits]
     vi: [các giới hạn phẳng]
@@ -11682,6 +11729,7 @@
   term:
     en: Amitsur complex
     vi: phức Amitsur
+    tr: Amitsur kompleksi
   forms:
     en: [Amitsur complexes]
     vi: [các phức Amitsur]
@@ -11692,6 +11740,7 @@
   term:
     en: descent datum
     vi: dữ liệu hạ xuống
+    tr: iniş verisi
   forms:
     en: [descent data]
     vi: [các dữ liệu hạ xuống]
@@ -11702,6 +11751,7 @@
   term:
     en: faithfully flat descent
     vi: phép hạ xuống phẳng trung thành
+    tr: sadık düz iniş
   forms:
     en: []
     vi: []
@@ -11712,6 +11762,7 @@
   term:
     en: Galois descent
     vi: phép hạ xuống Galois
+    tr: Galois inişi
   forms:
     en: []
     vi: []
@@ -11722,6 +11773,7 @@
   term:
     en: form of a scheme over a field extension
     vi: dạng của một lược đồ trên một mở rộng trường
+    tr: şemanın bir cisim genişlemesi üzerindeki formu
   forms:
     en: [form of a scheme, forms of a scheme]
     vi: [dạng của một lược đồ, các dạng của một lược đồ]
