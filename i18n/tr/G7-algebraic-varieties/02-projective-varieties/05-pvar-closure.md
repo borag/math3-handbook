@@ -1,7 +1,7 @@
 ---
 title: "Projektif kapanış"
 source: content/G7-algebraic-varieties/02-projective-varieties/05-pvar-closure.md
-source_hash: "2288d2b6"
+source_hash: "20a3996b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $F(1, x_1, \dots, x_n)$ polinomuna bir $F \in S$ formunun **homojenlikten çıka
 
 Uygulamada $f$'nin her tek terimlisi, $x_0$'ın, derecesini $d$'ye çıkaran kuvvetini alır. $f = x_2 - x_1^2$ için $f^{\mathrm{h}} = x_0x_2 - x_1^2$ elde ederiz. $x, y, z$ harfleriyle yazılan düzlemde fazladan değişken $z$'dir ve $y^2 - x^3 + x$'in homojenleştirmesi $y^2z - x^3 + xz^2$'dir.
 
-::: lemma lem:pvar-homogenization (Homojenleştirme kuralları)
+::: lemma lem:pvar-homogenization (Homojenleştirme kuralları) {lean="none: the rules for homogenization and dehomogenization need the degrees of the terms of products of multivariate polynomials, which Mathlib does not give as a short proof"}
 $f$ ve $g$, $k[x_1, \dots, x_n]$'de sıfırdan farklı polinomlar ve $F \ne 0$, $S$'de bir form olsun.
 
 1. $f^{\mathrm{h}}$'nin homojenlikten çıkarması $f$'dir ve $x_0$, $f^{\mathrm{h}}$'yi bölmez.
@@ -39,7 +39,7 @@ $f$ ve $g$, $k[x_1, \dots, x_n]$'de sıfırdan farklı polinomlar ve $F \ne 0$, 
 $X \subseteq \mathbb{A}^n$ bir afin varyete olsun. $\mathbb{A}^n = U_0 \subseteq \mathbb{P}^n$ olmak üzere, $X$'in $\mathbb{P}^n$'deki kapanışına $X$'in $\overline{X}$ **projektif kapanış**ı (projective closure) denir. $\overline{X}$'in $x_0 = 0$ olan noktaları $X$'in *sonsuzdaki noktalarıdır*.
 :::
 
-::: theorem thm:pvar-closure (Kapanışın denklemleri)
+::: theorem thm:pvar-closure (Kapanışın denklemleri) {lean="none: Mathlib has no projective closure of an affine variety and no homogenization of an ideal, so the equations of the closure have no statement there"}
 $X \subseteq \mathbb{A}^n$ bir afin varyete ve $J \subseteq S$, $f \in I(X)$, $f \ne 0$ olan bütün $f^{\mathrm{h}}$'lerin ürettiği ideal olsun. O zaman $I(\overline{X}) = J$ ve $\overline{X} = V(J)$'dir. Ayrıca $\overline{X} \cap \mathbb{A}^n = X$'tir.
 :::
 
@@ -53,7 +53,7 @@ Son olarak $a \in \mathbb{A}^n$, $V(J)$'de olsun. O zaman her $f \in I(X)$ için
 
 Tek bir denklem için hiçbir şey ters gitmez ve sonsuzdaki noktalar en yüksek dereceli terimlerden gelir.
 
-::: corollary cor:pvar-hypersurface-closure (Bir hiperyüzeyin kapanışı)
+::: corollary cor:pvar-hypersurface-closure (Bir hiperyüzeyin kapanışı) {lean="none: Mathlib has no projective closure of an affine variety, so the closure of a hypersurface and its points at infinity have no statement there"}
 $f \in k[x_1, \dots, x_n]$'nin derecesi $d \ge 1$ ve $f_d$, onun derecesi $d$ olan homojen parçası olsun. $V(f)$'nin projektif kapanışı $V(f^{\mathrm{h}})$'dir. Sonsuzdaki noktaları, $f_d(a_1, \dots, a_n) = 0$ olan $[0 : a_1 : \dots : a_n]$ noktalarıdır.
 :::
 

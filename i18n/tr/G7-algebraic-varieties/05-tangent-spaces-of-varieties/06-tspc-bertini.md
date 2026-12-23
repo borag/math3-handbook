@@ -1,7 +1,7 @@
 ---
 title: "Projektif teğet uzaylar ve Bertini teoremi"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/06-tspc-bertini.md
-source_hash: "cdd07df8"
+source_hash: "b16c3870"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $p$ için başka bir $a$ vektörü her denklemi bir sabitle çarpar. Önceki gib
 $$ \sum_{j = 0}^n x_j \frac{\partial F}{\partial x_j} = d \cdot F . $$ {#eq:tspc-euler}
 Bir tek terimli için sol taraf onun değişkenlerini sayar ve bunlardan $d$ tane vardır.
 
-::: lemma lem:tspc-chart (Bir haritada teğet uzay)
+::: lemma lem:tspc-chart (Bir haritada teğet uzay) {lean="none: Mathlib has no projective closure of an affine subspace, so the comparison of the projective and affine tangent spaces has no statement there"}
 $p \in X \cap U_0$ olsun. O zaman $\mathbb{T}_pX$, $U_0 = \mathbb{A}^n$ içindeki $p + T_p(X \cap U_0)$ afin uzayının projektif kapanışıdır. Özel olarak $\dim \mathbb{T}_pX = \dim T_pX$ olur.
 :::
 
@@ -31,7 +31,7 @@ $v_0 = 1$ için bunlar $p + T_p(X \cap U_0)$'ın denklemleridir. Denklemler $\ma
 
 Demek ki $X$, ancak ve ancak $\dim \mathbb{T}_pX = \dim_p X$ ise $p$'de pürüzsüzdür ve bunu homojen koordinatlarla test edebiliriz. Tek bir denklem için bu, aşağıdakini verir. $x_0, \dots, x_n$ değişkenli, derecesi $d \ge 1$ olan bir $F$ formuna, $F$'nin ve bütün kısmi türevlerinin $\mathbb{P}^n$ içinde ortak sıfırı yoksa *pürüzsüz form* deriz. Aksi hâlde bir *tekil formdur*.
 
-::: proposition prop:tspc-smooth-form (Pürüzsüz formlar)
+::: proposition prop:tspc-smooth-form (Pürüzsüz formlar) {lean="none: Mathlib has no Jacobian criterion for hypersurfaces and no smooth hypersurfaces in P^n, so this criterion has no statement there"}
 $n \ge 1$ ve $F$, derecesi $d \ge 1$ olan bir form olsun. O zaman $F$, ancak ve ancak katlı çarpanı yoksa ve $V(F)$ hiperyüzeyi pürüzsüz bir varyete ise bir pürüzsüz formdur. Pürüzsüz bir form için $I(V(F)) = (F)$'dir ve $V(F)$'nin saf boyutu $n - 1$'dir.
 :::
 
@@ -59,7 +59,7 @@ $\mathbb{P}^n$'nin bir $c_0x_0 + \dots + c_nx_n = 0$ hiperdüzlemi, $\mathbb{P}^
 $x^2 + y^2 - z^2 = 1$ kuadriğinin düzlem kesitleri. Solda: genel bir düzlem onu pürüzsüz bir konikte keser. Sağda: $p$'deki teğet düzlem onu $p$'de kesişen iki doğruda keser.
 :::
 
-::: theorem thm:tspc-bertini (Bertini teoremi)
+::: theorem thm:tspc-bertini (Bertini teoremi) {lean="none: Mathlib has no theorem on the dimension of fibres and no incidence varieties of hyperplanes, which Bertini's theorem needs"}
 $X \subseteq \mathbb{P}^n$, boyutu $r \ge 1$ olan pürüzsüz, indirgenemez bir projektif varyete olsun. Her $H \in U$ hiperdüzlemi için $X \cap H$ varyetesinin boş olmadığı, pürüzsüz olduğu ve saf boyutunun $r - 1$ olduğu, boş olmayan bir $U \subseteq \check{\mathbb{P}}^n$ açık kümesi vardır.
 :::
 
@@ -85,7 +85,7 @@ $X$ üzerinde derecesi $d$ olan formlar, Veronese gömmesinden sonra doğrusal f
 
 $x_0, \dots, x_n$ değişkenli, derecesi $d$ olan formlar, sabit çarpan farkıyla, $N = \binom{n + d}{d} - 1$ olmak üzere bir $\mathbb{P}^N$ projektif uzayının noktalarıdır. Bunların kaçı tekildir?
 
-::: proposition prop:tspc-general-hypersurface (Pürüzsüz formlar geneldir)
+::: proposition prop:tspc-general-hypersurface (Pürüzsüz formlar geneldir) {lean="none: Mathlib has no discriminant of forms of degree d and no incidence variety of singular forms, so this statement is not there"}
 $n \ge 1$ ve $d \ge 1$ olsun. Pürüzsüz formlar $\mathbb{P}^N$'nin boş olmayan bir açık alt kümesidir. $d \ge 2$ ise tekil formlar, boyutu $N - 1$ olan indirgenemez kapalı bir alt kümedir ve katsayıların tek bir polinomunun sıfır kümesidir.
 :::
 

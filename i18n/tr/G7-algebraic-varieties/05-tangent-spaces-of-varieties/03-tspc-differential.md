@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyel"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/03-tspc-differential.md
-source_hash: "b25eab81"
+source_hash: "3e6c0ede"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Koordinatlarda bildik matrisi elde ederiz. $X \subseteq \mathbb{A}^m$ ve $Y \sub
 $$ d_p\varphi(v) = \big( d_p\varphi_1(v), \dots, d_p\varphi_n(v) \big) = \left( \frac{\partial \varphi_j}{\partial x_i}(p) \right) v . $$ {#eq:tspc-jacobian}
 Tanım, bu vektörün $T_{\varphi(p)}Y$'nin içinde olduğunu ve $\varphi_j$ polinomlarının başka bir seçiminin $T_pX$ üzerinde aynı dönüşümü verdiğini gösterir. $Y = \mathbb{A}^1$ ve bir $f$ polinomu için yine @eq:tspc-linear-part içindeki $d_pf$'yi elde ederiz.
 
-::: proposition prop:tspc-chain (Zincir kuralı)
+::: proposition prop:tspc-chain (Zincir kuralı) {lean="none: the Lean files define the differential of a list of polynomials, but Mathlib has no differential of a morphism of varieties on tangent spaces, which the chain rule needs"}
 $\varphi : X \to Y$ ve $\psi : Y \to Z$ morfizmalar ve $p \in X$ olsun. O zaman şu geçerlidir:
 $$ d_p(\psi \circ \varphi) = d_{\varphi(p)}\psi \circ d_p\varphi . $$
 $X$'in birim dönüşümünün diferansiyeli $T_pX$'in birim dönüşümüdür. $\varphi$ bir izomorfizma ise $d_p\varphi$ bir izomorfizmadır. Sabit bir dönüşümün diferansiyeli $0$'dır.
@@ -26,7 +26,7 @@ $X$'in birim dönüşümünün diferansiyeli $T_pX$'in birim dönüşümüdür. 
 
 İspat kısadır ve @exr:tspc-chain alıştırmasıdır. Kapalı bir alt kümenin içerme dönüşümü için diferansiyel, önceki kısımdaki $T_pY \subseteq T_pX$ içerme dönüşümüdür.
 
-::: proposition prop:tspc-product (Bir çarpımın teğet uzayı)
+::: proposition prop:tspc-product (Bir çarpımın teğet uzayı) {lean="none: Mathlib has no product of affine varieties with its ideal, so the tangent space of a product has no statement there"}
 $p \in X$ ve $q \in Y$ olsun. İki izdüşümün diferansiyelleri şu izomorfizmayı verir:
 $$ T_{(p,q)}(X \times Y) \cong T_pX \times T_qY . $$
 :::
@@ -37,7 +37,7 @@ $X \subseteq \mathbb{A}^m$ ve $Y \subseteq \mathbb{A}^n$ için bu izomorfizma, $
 
 $F = \varphi^{-1}(q)$, $p$'den geçen lif olsun. $F$ üzerinde dönüşüm sabittir. Diferansiyeli $T_pF$'ye ne yapar?
 
-::: proposition prop:tspc-fibre (Bir lifin teğet uzayı)
+::: proposition prop:tspc-fibre (Bir lifin teğet uzayı) {lean="none: Mathlib has no differential of a morphism of varieties and no ideal of a fibre, so this inclusion has no statement there"}
 $\varphi : X \to Y$ bir morfizma, $p \in X$ ve $F = \varphi^{-1}(\varphi(p))$ olsun. O zaman $T_pF \subseteq \ker d_p\varphi$ olur.
 :::
 

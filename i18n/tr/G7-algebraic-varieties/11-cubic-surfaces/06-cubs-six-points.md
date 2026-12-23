@@ -1,7 +1,7 @@
 ---
 title: "Düzlemin altı noktası"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/06-cubs-six-points.md
-source_hash: "236d5a85"
+source_hash: "96da164a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $S$'nin iki aykırı $l$ ve $m$ doğrusunu, @sec:cubs-rational kısmındaki koordinatları ve $P$ ve $R$ formlarını koruyoruz. $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ morfizması, $l$ ile $m$'nin her $n_i$ transversalini tek bir $q_i$ noktasına gönderir. Başka hiçbir şey büzülmez.
 
-::: proposition prop:cubs-contraction (Kuadriğe dönüşüm bir patlatmadır)
+::: proposition prop:cubs-contraction (Kuadriğe dönüşüm bir patlatmadır) {lean="none: Mathlib has no blow-up of P^1 x P^1 at points, so the map from the cubic surface to the quadric has no statement there"}
 1. $q_1, \dots, q_5$ noktaları $P$ ve $R$'nin ortak sıfırlarıdır. Bunların hiçbir ikisinin birinci bileşeni ya da ikinci bileşeni aynı değildir.
 2. Her $q_i$'nin yakınında, iki çarpanın afin koordinatlarında, $P$ ve $R$, $q_i$'de yerel parametrelerdir.
 3. $\varphi$, $\mathbb{P}^1 \times \mathbb{P}^1$'in $q_1, \dots, q_5$'te patlatılmasıdır; istisnai eğrileri $n_1, \dots, n_5$'tir.
@@ -40,7 +40,7 @@ $\mathbb{P}^2$'nin altı farklı noktasının hiçbir üçü bir doğru üzerind
 
 @fig:cubs-six-points bir örnek gösterir. $u_0, u_1, u_2$'deki kübik formların $10$ katsayısı vardır. Her nokta tek bir doğrusal koşul verir.
 
-::: lemma lem:cubs-dimension (Altı noktadan geçen kübikler)
+::: lemma lem:cubs-dimension (Altı noktadan geçen kübikler) {lean="none: Mathlib does not count the conditions that six points in general position put on cubic forms, which needs the linear algebra of the space of cubic forms in three variables"}
 $p_1, \dots, p_6$ kübikler için genel konumda altı nokta olsun. Altı noktanın hepsinde sıfır olan kübik formlar, boyutu $4$ olan bir $W$ vektör uzayı oluşturur.
 :::
 
@@ -50,7 +50,7 @@ $i \ne j$ olan beş $p_i$ noktasından geçen konik $p_j$'yi içermez (@prop:pva
 
 $W$'nin bir $G_0, \dots, G_3$ tabanı bir $\mathbb{P}^2 \dashrightarrow \mathbb{P}^3$, $u \mapsto [G_0(u) : \dots : G_3(u)]$ rasyonel dönüşümü verir. Başka bir taban onu $\mathbb{P}^3$'ün bir projektif dönüşümüyle değiştirir.
 
-::: theorem thm:cubs-six-points (Kübik yüzeyler ve altı nokta)
+::: theorem thm:cubs-six-points (Kübik yüzeyler ve altı nokta) {lean="none: Mathlib has no blow-up of P^2 at six points and no rational maps given by cubics, so this theorem has no statement there"}
 1. $S$ pürüzsüz bir kübik yüzey olsun. $\mathbb{P}^2$'nin kübikler için genel konumda öyle altı noktası vardır ki $S$, $\mathbb{P}^2$'nin bu noktalarda patlatılmasına izomorftur. $\mathbb{P}^2 \dashrightarrow S$ rasyonel dönüşümü, bunlardan geçen kübiklerin $W$ uzayının bir tabanıyla verilir.
 2. Tersine, $p_1, \dots, p_6$ kübikler için genel konumda altı nokta olsun. O zaman $W$'nin bir tabanı, $\mathbb{P}^2$'nin $p_1, \dots, p_6$'da patlatılmasından pürüzsüz bir kübik yüzeye bir izomorfizma tanımlar.
 3. $27$ doğru üç tür eğrinin görüntüleridir. $p_i$'lerin üzerindeki $6$ istisnai eğri $a_i$ ve $p_i$ ile $p_j$'den geçen $15$ doğrunun öz dönüşükleri $c_{ij}$ vardır. Bir de $i \ne j$ olan beş $p_i$ noktasından geçen $6$ koniğin öz dönüşükleri $b_j$ vardır.

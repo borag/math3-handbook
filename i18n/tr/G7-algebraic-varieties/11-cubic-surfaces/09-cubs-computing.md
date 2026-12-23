@@ -1,7 +1,7 @@
 ---
 title: "Doğruları bulmak"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/09-cubs-computing.md
-source_hash: "bcc69b52"
+source_hash: "fccf5242"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ func (F Cubic) Contains(f Field, L Line) bool {
 
 Tablo doğruların cisme nasıl bağlı olduğunu gösterir. Fermat yüzeyi $1$'in küpköklerini gerektirir. Bunlar $\mathbb{F}_4$ ve $\mathbb{F}_7$ içindedir, ama $\mathbb{F}_5$ yalnızca $1$ kökünü içerir. Clebsch yüzeyi $\rho^2 + \rho = 1$'in bir kökünü gerektirir. Bu, $\rho = 3$ olmak üzere $\mathbb{F}_{11}$ içindedir, ama $\mathbb{F}_7$ içinde değildir. $27$ doğrulu satırlarda noktaların sayısı bir kurala uyar.
 
-::: proposition prop:cubs-points (27 doğrusu cisim üzerinde olan bir yüzeyin noktaları)
+::: proposition prop:cubs-points (27 doğrusu cisim üzerinde olan bir yüzeyin noktaları) {lean="none: Mathlib has no lines over F_q on cubic surfaces and no count of the points of a blown-up plane, so this count has no statement there"}
 $S$'nin $27$ doğrusunun hepsi $\mathbb{F}_q$ üzerinde doğrular ise $S$'nin $\mathbb{F}_q$ üzerinde tam $q^2 + 7q + 1$ noktası vardır.
 :::
 

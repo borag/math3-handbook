@@ -1,7 +1,7 @@
 ---
 title: "Esas açık kümeler"
 source: content/G7-algebraic-varieties/01-affine-varieties/07-avar-principal.md
-source_hash: "3fb6c562"
+source_hash: "e3ad8147"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ X_f = \{ (p, s) \in X \times \mathbb{A}^1 : s\,f(p) = 1 \} \subseteq \mathbb{
 $xs = 1$ hiperbolünün gerçek noktaları, doğrunun üst tarafına çizilmiş. Doğrunun her $x \neq 0$ noktasının üstünde ya da altında, $s = 1/x$ yüksekliğinde, eğrinin tek bir noktası vardır. $0$'ın üzerinde eğrinin hiçbir noktası yoktur.
 :::
 
-::: proposition prop:avar-principal (Bir esas açık küme bir afin varyetedir)
+::: proposition prop:avar-principal (Bir esas açık küme bir afin varyetedir) {lean="none: Mathlib has no affine variety X_f in k^(n + 1) for a principal open set, nor the isomorphism of its coordinate ring with the localization"}
 $X$ bir afin varyete ve $f \in k[X]$ olsun. $X_f$ kümesi bir afin varyetedir ve $\pi : X_f \to X$, $(p, s) \mapsto p$ izdüşümü, $X_f$'den $D(f)$ üzerine bir homeomorfizmadır. $k[X_f]$ koordinat halkası $k[X]_f$ yerelleştirmesine izomorftur.
 :::
 

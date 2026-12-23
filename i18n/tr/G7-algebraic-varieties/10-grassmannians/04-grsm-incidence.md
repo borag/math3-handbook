@@ -1,7 +1,7 @@
 ---
 title: "Üzerinde bulunma varyeteleri"
 source: content/G7-algebraic-varieties/10-grassmannians/04-grsm-incidence.md
-source_hash: "8d97b6f4"
+source_hash: "5c0ece93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Varyetelerin bir çarpımının, noktaları birbirine göre verilen bir konumda 
 
 $d \ge 1$ için $S_d$, $S = k[x_0, \dots, x_{n - 1}]$ içindeki $d$ dereceli formların uzayı olsun. $\mathbb{P}^{n - 1}$ içindeki $d$ dereceli hiperyüzeyler, boyutu $\binom{n - 1 + d}{d} - 1$ olan $\mathbb{P}(S_d)$ projektif uzayının $[F]$ noktalarıyla verilir. Sıfırdan farklı bütün formlara, katlı çarpanları olanlara da izin veririz.
 
-::: proposition prop:grsm-incidence (İki üzerinde bulunma varyetesi)
+::: proposition prop:grsm-incidence (İki üzerinde bulunma varyetesi) {lean="none: Mathlib has no products of Grassmannians with projective spaces as varieties and no theorem on the dimension of fibres, so these incidence varieties have no statement there"}
 $0 < r < n$ ve $d \ge 1$ olsun.
 
 1. $\{ (x, W) \in \mathbb{P}^{n - 1} \times \mathrm{Gr}(r, n) : x \in W \}$ kümesi kapalıdır ve indirgenemezdir, boyutu $r(n - r) + r - 1$'dir.
@@ -42,7 +42,7 @@ $x = [w]$ olsun ve $\omega$, $W$'nin bir tabanının kama çarpımı olsun. O za
 
 ## Bir varyeteyi kesen doğrular
 
-::: proposition prop:grsm-meeting (Bir varyeteyi kesen doğrular)
+::: proposition prop:grsm-meeting (Bir varyeteyi kesen doğrular) {lean="none: Mathlib has no Grassmannian as a variety and no theorem on the dimension of fibres, so the variety of lines that meet X has no statement there"}
 $X \subsetneq \mathbb{P}^{n - 1}$, boyutu $m$ olan indirgenemez bir projektif varyete ve $n \ge 3$ olsun. $X$'i kesen doğruların kümesi, $\mathrm{Gr}(2, n)$'nin boyutu $m + n - 2$ olan kapalı, indirgenemez bir alt kümesidir.
 :::
 

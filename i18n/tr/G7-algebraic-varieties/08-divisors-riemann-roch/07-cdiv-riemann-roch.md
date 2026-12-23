@@ -1,14 +1,14 @@
 ---
 title: "Riemann-Roch teoremi"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/07-cdiv-riemann-roch.md
-source_hash: "3fea2adb"
+source_hash: "b32e6c33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Teorem
 
-::: theorem thm:cdiv-riemann-roch (Riemann-Roch teoremi)
+::: theorem thm:cdiv-riemann-roch (Riemann-Roch teoremi) {lean="none: Mathlib has no Riemann-Roch theorem for curves, which needs the duality of repartitions that is not there either"}
 $C$, cinsi $g$ olan pürüzsüz bir projektif eğri ve $K$ bir kanonik bölen olsun. $C$ üzerindeki her $D$ böleni için
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:cdiv-riemann-roch}
 :::
@@ -21,7 +21,7 @@ olur. Demek ki $f \mapsto f\omega$ bir $L(K - D) \to \Omega(D)$ izomorfizmasıd�
 
 Bu, **eğriler için Riemann-Roch teoremi**dir (Riemann-Roch theorem for curves). $i(D)$ sayısı esas kısımlar üzerindeki koşulların bir boyutuydu. Şimdi aynı eğri üzerindeki fonksiyonların bir uzayının boyutudur. Denklem simetriktir: $D$'nin yerine $K - D$ koyarsak iki taraf da işaret değiştirir.
 
-::: corollary cor:cdiv-canonical-degree ($K$'nin derecesi ve kesin sınır)
+::: corollary cor:cdiv-canonical-degree ($K$'nin derecesi ve kesin sınır) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so the degree of the canonical divisor has no statement there"}
 1. $l(K) = g$ ve $\deg K = 2g - 2$'dir.
 2. $\deg D \ge 2g - 1$ ise $l(D) = \deg D + 1 - g$'dir.
 :::
@@ -37,7 +37,7 @@ $2g - 1$ sınırı iyileştirilemez, çünkü $l(K) = g$, $\deg K + 1 - g = g - 
 $g = 4$ cinsi için derece ekseni. $D \mapsto K - D$ dönüşümü $g - 1$'e göre yansımadır. $l(D) = 0$ olan $\deg D < 0$ aralığı ile $l(K - D) = 0$ olan $\deg D > 2g - 2$ aralığının yerlerini değiştirir.
 :::
 
-::: lemma lem:cdiv-canonical-test (Kanonik bölenler için bir test)
+::: lemma lem:cdiv-canonical-test (Kanonik bölenler için bir test) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so this test for canonical divisors has no statement there"}
 $\deg D = 2g - 2$ ve $l(D) \ge g$ olan bir $D$ böleni bir kanonik bölendir.
 :::
 
@@ -51,7 +51,7 @@ $\operatorname{char} k \ne 2$ olsun, $\deg h = 2m + 1$ ve $h$'nin bütün kökle
 
 ## Büyük dereceli bölenlerden dönüşümler
 
-::: proposition prop:cdiv-large-degree (Taban noktaları ve gömmeler)
+::: proposition prop:cdiv-large-degree (Taban noktaları ve gömmeler) {lean="none: Mathlib has no Riemann-Roch theorem and no maps phi_D of curves to projective space, so this statement is not there"}
 $D$, cinsi $g$ olan bir eğri üzerinde bir bölen olsun.
 
 1. $\deg D \ge 2g$ ise $|D|$'nin taban noktası yoktur.
@@ -65,7 +65,7 @@ $D$, cinsi $g$ olan bir eğri üzerinde bir bölen olsun.
 
 Demek ki cinsi $g$ olan her pürüzsüz projektif eğri, $\mathbb{P}^{g + 1}$ içinde derecesi $2g + 1$ olan bir eğriye izomorftur. Cins $0$ için bu, $\mathbb{P}^1$ içindeki bir doğrudur. Cins $1$ için düzlemdeki bir kübiktir.
 
-::: corollary cor:cdiv-affine (Tek bir noktası çıkarılmış bir eğri afindir)
+::: corollary cor:cdiv-affine (Tek bir noktası çıkarılmış bir eğri afindir) {lean="none: Mathlib has no Riemann-Roch theorem and no affine varieties among quasi-projective ones, so this corollary has no statement there"}
 $p \in C$ olsun. O zaman $C \setminus \{ p \}$ bir afin varyetedir.
 :::
 
@@ -75,7 +75,7 @@ $n = 2g + 1$ olsun. $np \in |np|$ olduğundan $np$ böleni, $\varphi_{np}$ gömm
 
 ## Cins sıfır ve cins bir
 
-::: proposition prop:cdiv-low-genus (Küçük cinsli eğriler)
+::: proposition prop:cdiv-low-genus (Küçük cinsli eğriler) {lean="none: Mathlib has no Riemann-Roch theorem for curves, so the curves of genus 0 and 1 have no statement there"}
 $C$, cinsi $g$ olan pürüzsüz bir projektif eğri olsun.
 
 1. Ancak ve ancak $C \cong \mathbb{P}^1$ ise $g = 0$'dır.

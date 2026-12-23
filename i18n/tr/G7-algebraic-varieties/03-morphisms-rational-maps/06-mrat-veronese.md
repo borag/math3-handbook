@@ -1,7 +1,7 @@
 ---
 title: "Veronese gömmesi"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/06-mrat-veronese.md
-source_hash: "58749c17"
+source_hash: "d8b191e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir hiperdüzlem kesitini anlamak, derecesi $d$ olan bir hiperyüzeyle alınan b
 
 Bir $\alpha = (\alpha_0, \dots, \alpha_n)$ üs vektörü için $x^\alpha = x_0^{\alpha_0} \cdots x_n^{\alpha_n}$ yazın ve $|\alpha|$, elemanlarının toplamı olsun. $|\alpha| = d$ olan $\binom{n + d}{n}$ tek terimli vardır. $N = \binom{n + d}{n} - 1$ olsun ve $\mathbb{P}^N$'nin $z_\alpha$ koordinatlarının indisleri $|\alpha| = d$ olan vektörler olsun.
 
-::: proposition prop:mrat-veronese (Veronese gömmesi)
+::: proposition prop:mrat-veronese (Veronese gömmesi) {lean="none: Mathlib has no Veronese map of projective spaces, and the isomorphism onto its image needs morphisms of quasi-projective varieties that Mathlib does not have"}
 $d \ge 1$ olsun. Şu dönüşümü alın:
 $$ \nu_d : \mathbb{P}^n \to \mathbb{P}^N , \qquad \nu_d([x]) = [x^\alpha]_{|\alpha| = d} $$ {#eq:mrat-veronese}
 Bu, $\mathbb{P}^n$'den, denklemleri aşağıdakiler olan $V$ projektif varyetesinin üzerine bir izomorfizmadır:

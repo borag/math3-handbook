@@ -1,7 +1,7 @@
 ---
 title: "Rasyonel dönüşümler"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/07-mrat-rational.md
-source_hash: "34a8087e"
+source_hash: "43879bd3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 $[x : y : z] \mapsto [x : y]$ izdüşümü $[0 : 0 : 1]$'de tanımlı değildir ve orada başka hiçbir formül yardım etmez. Yine de onunla çalışmak isteriz. İndirgenemez bir varyete üzerinde bunun zararı yoktur: boş olmayan iki açık küme her zaman kesişir ve bir morfizma, boş olmayan bir açık küme üzerindeki değerleriyle belirlenir.
 
-::: definition def:mrat-rational-map (Rasyonel dönüşüm)
+::: definition def:mrat-rational-map (Rasyonel dönüşüm) {lean="none: Mathlib has no rational maps of quasi-projective varieties as classes of morphisms on open sets"}
 $X$ indirgenemez bir kuazi projektif varyete ve $Y$ herhangi bir kuazi projektif varyete olsun. Boş olmayan bir $U \subseteq X$ açık kümesi ile bir $\varphi : U \to Y$ morfizmasından oluşan $(U, \varphi)$ ikililerini ele alın. $U \cap V$ üzerinde $\varphi = \psi$ ise iki $(U, \varphi)$ ve $(V, \psi)$ ikilisi denktir. Böyle ikililerin bir denklik sınıfına $X \dashrightarrow Y$ **rasyonel dönüşüm**ü (rational map) denir. $X$ üzerinde bir *rasyonel fonksiyon*, bir $X \dashrightarrow \mathbb{A}^1$ rasyonel dönüşümüdür.
 :::
 
 Bağıntı geçişkendir. $U \cap V$ üzerinde $\varphi = \psi$ ve $V \cap W$ üzerinde $\psi = \chi$ ise $U \cap V \cap W$ üzerinde $\varphi = \chi$ olur. Bu küme $U \cap W$ içinde yoğundur, dolayısıyla @prop:mrat-graph gereğince $U \cap W$ üzerinde $\varphi = \chi$ olur.
 
-::: definition def:mrat-domain (Tanım bölgesi)
+::: definition def:mrat-domain (Tanım bölgesi) {lean="none: Mathlib has no rational maps of quasi-projective varieties, so their domains of definition have no statement there"}
 Bir $\varphi : X \dashrightarrow Y$ rasyonel dönüşümünün sınıfındaki *bütün* $(U, \varphi_U)$ ikililerinin $U$ açık kümelerinin birleşimine bu dönüşümün **tanım bölgesi** (domain of definition) denir. $\operatorname{dom} \varphi$ yazarız.
 :::
 
@@ -28,13 +28,13 @@ $X = V(xw - yz) \subseteq \mathbb{A}^4$ olsun; bu, indirgenemezdir: $xw - yz$ po
 
 ## Fonksiyon cismi
 
-::: definition def:mrat-function-field (Fonksiyon cismi)
+::: definition def:mrat-function-field (Fonksiyon cismi) {lean="none: Mathlib has no rational functions on a quasi-projective variety, so the function field as a set of classes of functions is not there"}
 $X$ indirgenemez bir kuazi projektif varyete olsun. $X$ üzerindeki rasyonel fonksiyonların, fonksiyonların toplamı ve çarpımıyla alınan $k(X)$ kümesine $X$ **varyetenin fonksiyon cismi** (function field of a variety) denir.
 :::
 
 Bu bir cisimdir: $f \ne 0$ ise $1/f$, $f$'nin regüler olduğu ve $0$ olmadığı, boş olmayan açık küme üzerinde regülerdir. Sonraki önermenin 3. maddesi gereğince $k(X)$'i afin bir açık küme üzerinde hesaplayabiliriz.
 
-::: proposition prop:mrat-function-field (Fonksiyon cismini hesaplamak)
+::: proposition prop:mrat-function-field (Fonksiyon cismini hesaplamak) {lean="none: Mathlib has no function field of a quasi-projective variety, so its identification with the field of fractions of k[X] has no statement there"}
 1. $X$ afin ve indirgenemez ise $k(X)$, $k[X]$'in kesirler cismidir.
 2. $X \subseteq \mathbb{P}^n$ indirgenemez ve projektif ise $k(X)$, $H \notin I(X)$ olmak üzere aynı dereceden formların $G/H$ oranlarının kümesidir; burada $GH' - G'H \in I(X)$ ise $G/H = G'/H'$'dür.
 3. $X$ indirgenemez ve kuazi projektif, $U \subseteq X$ açık ve boş değil ise $k(U) = k(X)$ olur.
@@ -52,13 +52,13 @@ Demek ki $k(\mathbb{A}^n) = k(\mathbb{P}^n) = k(x_1, \dots, x_n)$ olur; $\mathbb
 
 Rasyonel dönüşümlerin bileşkesi her zaman alınamaz, çünkü birincinin görüntüsü ikincinin tanım bölgesinin dışında kalabilir. Görüntüsü yoğun olan bir dönüşümde böyle bir sorun yoktur.
 
-::: definition def:mrat-dominant (Baskın rasyonel dönüşüm)
+::: definition def:mrat-dominant (Baskın rasyonel dönüşüm) {lean="none: Mathlib has no rational maps of quasi-projective varieties, so dominant rational maps have no statement there"}
 $\operatorname{dom} \varphi$'nin görüntüsü $Y$ içinde yoğun ise $\varphi : X \dashrightarrow Y$ rasyonel dönüşümüne **baskın rasyonel dönüşüm** (dominant rational map) denir.
 :::
 
 $X$ indirgenemez ve $\varphi$ baskın ise $Y$, indirgenemez bir kümenin kapanışı olarak indirgenemezdir. Bir $\psi : Y \dashrightarrow Z$ rasyonel dönüşümü için $\varphi$'nin görüntüsü $\operatorname{dom} \psi$ ile kesişir. Demek ki $\psi \circ \varphi$ bileşkesi, $X$'in boş olmayan bir açık alt kümesi üzerinde tanımlıdır. $\psi$ de baskınsa $\psi \circ \varphi$ de baskındır. Bunun nedeni, $\varphi$'nin görüntüsünün $\operatorname{dom} \psi$ açık kümesiyle yoğun bir alt kümede kesişmesi ve sürekli $\psi$ dönüşümünün bunu $Z$'nin yoğun bir alt kümesine götürmesidir. Özel olarak $Y$ üzerindeki bir $g$ rasyonel fonksiyonunun $k(X)$ içinde bir $\varphi^*g = g \circ \varphi$ geri çekmesi vardır. Bu, $k$-cebirlerinin bir $\varphi^* : k(Y) \to k(X)$ homomorfizmasını verir. $k(Y)$ bir cisim olduğundan bu homomorfizma birebirdir.
 
-::: theorem thm:mrat-function-fields (Rasyonel dönüşümler ve fonksiyon cisimleri)
+::: theorem thm:mrat-function-fields (Rasyonel dönüşümler ve fonksiyon cisimleri) {lean="none: Mathlib has no rational maps and no function fields of quasi-projective varieties, so the bijection with homomorphisms of fields has no statement there"}
 $X$ ve $Y$ indirgenemez kuazi projektif varyeteler olsun. $\varphi \mapsto \varphi^*$ eşlemesi, $X \dashrightarrow Y$ baskın rasyonel dönüşümlerinden $k$-cebirlerinin $k(Y) \to k(X)$ homomorfizmalarına bir birebir eşlemedir. $(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$ eşitliğini sağlar.
 :::
 
@@ -82,11 +82,11 @@ $X \dashrightarrow Y \dashrightarrow Z$ baskın rasyonel dönüşümleri ve fonk
 
 ## Birasyonel varyeteler
 
-::: definition def:mrat-birational (Birasyonel denklik)
+::: definition def:mrat-birational (Birasyonel denklik) {lean="none: Mathlib has no rational maps of quasi-projective varieties and no composition of them, so birational equivalences have no statement there"}
 $X$ ve $Y$ indirgenemez kuazi projektif varyeteler olsun. Rasyonel dönüşümler olarak $\psi \circ \varphi = \mathrm{id}_X$ ve $\varphi \circ \psi = \mathrm{id}_Y$ olacak biçimde bir $\psi : Y \dashrightarrow X$ baskın rasyonel dönüşümü bulunan bir $\varphi : X \dashrightarrow Y$ baskın rasyonel dönüşümüne **birasyonel denklik** (birational equivalence) denir. Böyle bir dönüşüm varsa $X$ ile $Y$ *birasyoneldir*.
 :::
 
-::: corollary cor:mrat-birational (Birasyonel olmanın üç yolu)
+::: corollary cor:mrat-birational (Birasyonel olmanın üç yolu) {lean="none: Mathlib has no rational maps and no function fields of quasi-projective varieties, so the three conditions have no statement there"}
 İndirgenemez kuazi projektif $X$ ve $Y$ varyeteleri için aşağıdakiler denktir.
 
 1. $X$ ile $Y$ birasyoneldir.

@@ -1,7 +1,7 @@
 ---
 title: "Fermat kübiğinin doğruları"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/01-cubs-opening.md
-source_hash: "d5ca2a24"
+source_hash: "45caf225"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bunlar $3 \cdot 3 = 9$ doğrudur. Öteki iki eşlemenin her biri $9$ doğru veri
 Dört değişkeni eşlemenin üç yolu ve her biri için dokuz doğru. Bir hücre, verilen $\omega$ ve $\omega'$ için olan doğruyu temsil eder; burada $\zeta$, $1$'in $1$'den farklı bir küpköküdür. İşaretlenmiş üç hücre gerçek doğrulardır.
 :::
 
-::: proposition prop:cubs-fermat (Fermat kübiğinin doğruları)
+::: proposition prop:cubs-fermat (Fermat kübiğinin doğruları) {lean="none: the 27 lines of the Fermat cubic need the solution of the equations of a line in the surface over k with char k not 3, a computation that Mathlib does not give as a short proof"}
 $\operatorname{char} k \ne 3$ olsun. $x^3 + y^3 + z^3 + w^3 = 0$ yüzeyi tam $27$ doğru içerir: @eq:cubs-fermat-lines doğruları ve öteki iki eşlemenin doğruları.
 :::
 

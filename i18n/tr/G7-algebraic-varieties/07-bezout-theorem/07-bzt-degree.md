@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzayda derece"
 source: content/G7-algebraic-varieties/07-bezout-theorem/07-bzt-degree.md
-source_hash: "22d8bae4"
+source_hash: "999c0cf1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $S = k[x_0, \dots, x_n]$ olsun ve $X \subseteq \mathbb{P}^n$ boş olmayan, belki
 $P_X$ polinomuna, $X \subseteq \mathbb{P}^n$ için **projektif varyetenin Hilbert polinomu** (Hilbert polynomial of a projective variety) denir.
 :::
 
-::: proposition prop:bzt-hilbert-dimension (Boyut ve başkatsayı)
+::: proposition prop:bzt-hilbert-dimension (Boyut ve başkatsayı) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
 $X \subseteq \mathbb{P}^n$, boyutu $r$ olan boş olmayan bir projektif varyete olsun. O zaman $P_X$'in derecesi $r$'dir ve başkatsayısı, bir $\delta \ge 1$ tam sayısıyla $\delta/r!$'dir.
 :::
 
@@ -51,7 +51,7 @@ $X$'i bir hiperyüzeyle kesersek kesitin bir $Z$ bileşeni birkaç kez sayılabi
 
 İşte küçük bir durum. Koordinatları $x, y, z, w$ olan $\mathbb{P}^3$'te $xy = z^2$ konisini $x = 0$ düzlemiyle keseriz. Kesitin halkası $S/(x, z^2)$'dir ve sıfır kümesi, ideali $P = (x, z)$ olan doğrudur. $z$'nin sınıfı, $(S/P)(-1)$'e izomorf bir alt modül üretir ve ona göre bölüm modülü $S/P$'dir. Demek ki iki parça vardır ve doğru iki kez sayılır.
 
-::: lemma lem:bzt-filtration (Dereceli alt modüllerin bir zinciri)
+::: lemma lem:bzt-filtration (Dereceli alt modüllerin bir zinciri) {lean="none: Mathlib has no filtrations of graded modules with quotients (S/P)(-a) by homogeneous prime ideals"}
 $I \subset S$, $\mathbb{P}^n$'de $Y = V(I) \ne \emptyset$ olan homojen bir ideal ve $r = \dim Y$ olsun. $Y$'nin bir $Z$ bileşeni için $\mu_Z$, $(S/I)_{I(Z)}$ yerelleştirmesinin $S_{I(Z)}$ üzerindeki uzunluğu olsun.
 
 1. $P_i \supseteq I$ homojen bir asal ideal olmak üzere, $M_i/M_{i - 1} \cong (S/P_i)(-a_i)$ olan $0 = M_0 \subset M_1 \subset \dots \subset M_l = S/I$ dereceli alt modülleri vardır.
@@ -79,7 +79,7 @@ burada $\mathfrak{m}$, $\mathcal{O}_{\mathbb{P}^n, p}$'nin maksimal idealidir. �
 
 Düzlemde, $F_1$ indirgenemez olmak üzere $X = V(F_1)$ ve $Z = \{ p \}$ olsun. $S_{I(p)}$'de $F_1$ ve $G$ formları, $p$'nin yakınındaki fonksiyonlardan yalnızca $L$ tersinir elemanının kuvvetleriyle ayrılır ve bu fonksiyonlar $(F_1, G)_p$'yi üretir. $\mathcal{O}_p/(F_1, G)_p$ halkasının, $k$'ye izomorf $i_p(F_1, G)$ tane bölüm modülü olan bir idealler zinciri vardır. $\mathcal{O}_p[L]$, $\mathcal{O}_p$ üzerinde serbest olduğundan bunların her biri $\mathcal{O}_p[L]/(F_1, G)_p$'de $k[L]$ olur. Katsayıları $k$'de olan, sıfırdan farklı hiçbir polinom asal idealin içinde değildir. Demek ki bunların hepsi tersinir olur ve her bölüm modülü, uzunluğu $1$ olan $k(L)$ cismi olur. Bu nedenle $i_Z(X, G) = i_p(F_1, G)$'dir ve yeni sayı eskisini genişletir.
 
-::: theorem thm:bzt-hypersurface (Bir hiperyüzeyle kesmek)
+::: theorem thm:bzt-hypersurface (Bir hiperyüzeyle kesmek) {lean="none: Mathlib has no Hilbert polynomial of a projective variety with its degree, so the degree of a hypersurface section has no statement there"}
 $X \subseteq \mathbb{P}^n$, boyutu $r \ge 1$ olan indirgenemez bir projektif varyete ve $F$, derecesi $e \ge 1$ olan ve $X$ üzerinde özdeş olarak $0$ olmayan bir form olsun. O zaman $X \cap V(F)$'nin her $Z$ bileşeninin boyutu $r - 1$'dir ve
 $$ \sum_Z i_Z(X, F) \deg Z = e \cdot \deg X . $$
 :::
@@ -98,7 +98,7 @@ $\mathbb{P}^2$'deki indirgenemez bir $X$ eğrisi için bu, yine @thm:bzt-bezout 
 
 Bir özellik, $W = (k^{n + 1})^r$ afin uzayının boş olmayan açık bir alt kümesinin bütün $(L_1, \dots, L_r)$ noktaları için geçerliyse, *genel* $L_1, \dots, L_r$ doğrusal formları için geçerlidir.
 
-::: proposition prop:bzt-linear-section (Genel doğrusal kesitler)
+::: proposition prop:bzt-linear-section (Genel doğrusal kesitler) {lean="none: Mathlib has no degree of a projective variety and no general linear sections, so this statement is not there"}
 $X \subseteq \mathbb{P}^n$, boyutu $r \ge 1$ olan indirgenemez bir projektif varyete olsun. Genel $L_1, \dots, L_r$ doğrusal formları için $X \cap V(L_1, \dots, L_r)$ kümesi tam $\deg X$ noktadan oluşur. Bu, her karakteristikte geçerlidir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Dual eğri ve jenerik pürüzsüzlük"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/07-tspc-dual.md
-source_hash: "0da03cd1"
+source_hash: "a45b0a45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $X \subsetneq \mathbb{P}^n$ indirgenemez bir projektif varyete olsun. $X$'in en 
 
 @thm:tspc-bertini teoreminin ispatındaki kötü hiperdüzlemler $X^*$'ın noktalarıdır. Bir konik için $X^*$'ı bir matrisle bulabiliriz. Karakteristik $2$ değilken kuadratik formu simetrik bir $A$ matrisiyle $v^{\mathsf{T}}Av$ olarak yazın. Formun $v$'deki türevleri $2Av$'nin elemanlarıdır. Bunlar $0$ ise $v^{\mathsf{T}}Av = 0$ da olur. Demek ki form ancak ve ancak $A$ tersinir ise pürüzsüzdür ve o zaman konik indirgenemezdir (@thm:pvar-quadrics).
 
-::: proposition prop:tspc-dual-conic (Bir koniğin duali)
+::: proposition prop:tspc-dual-conic (Bir koniğin duali) {lean="none: the dual of a conic needs the tangent lines of a conic and the closure in the dual plane, a computation with Projectivization that Mathlib does not give as a short proof"}
 $\operatorname{char} k \ne 2$ ve $C = \{ [v] \in \mathbb{P}^2 : v^{\mathsf{T}}Av = 0 \}$ olsun; burada $A$ tersinir simetrik bir matristir. O zaman şu geçerlidir:
 $$ C^* = \{ [w] \in \check{\mathbb{P}}^2 : w^{\mathsf{T}}A^{-1}w = 0 \} , $$
 ve $C^{**} = C$ olur.
@@ -78,7 +78,7 @@ $\varphi : \mathbb{A}^2 \to \mathbb{A}^1$, $\varphi(x, y) = y^2 - x^3$ olsun. $t
 Demek ki $2$ ve $3$ karakteristiklerinde, düzlem pürüzsüz olduğu hâlde her lif tekildir.
 :::
 
-::: lemma lem:tspc-generic-surjective (Genel bir noktada örten)
+::: lemma lem:tspc-generic-surjective (Genel bir noktada örten) {lean="none: Mathlib has no separable function fields of varieties and no differentials of morphisms of varieties, so this lemma has no statement there"}
 $\operatorname{char} k = 0$ ve $\varphi : X \to Y$, indirgenemez kuazi projektif varyetelerin baskın bir morfizması olsun. $X$'in, $\varphi(p)$'nin $Y$'nin pürüzsüz bir noktası ve $d_p\varphi$'nin örten olduğu $p$ pürüzsüz noktalarından oluşan, boş olmayan bir açık küme vardır.
 :::
 
@@ -90,7 +90,7 @@ Bütün $j$'ler için $e_j(p) \ne 0$ olan $p \in X$ noktaları boş olmayan bir 
 
 Karakteristik $0$ tek bir yerde kullanılır: $\partial P_j/\partial U$ türevi $0$ değildir. $x \mapsto t = x^p$ Frobenius dönüşümü için bağıntı $P(T, U) = U^p - T$'dir ve $\partial P/\partial U = 0$'dır.
 
-::: theorem thm:tspc-generic-smooth (Jenerik pürüzsüzlük)
+::: theorem thm:tspc-generic-smooth (Jenerik pürüzsüzlük) {lean="none: Mathlib has no morphisms of varieties with differentials and no theorem on the dimension of fibres, so generic smoothness has no statement there"}
 $\operatorname{char} k = 0$ olsun. $\varphi : X \to Y$, $X$ pürüzsüz olmak üzere, indirgenemez kuazi projektif varyetelerin baskın bir morfizması ve $r = \dim X$, $s = \dim Y$ olsun. $Y$'nin pürüzsüz noktalarından oluşan, boş olmayan öyle bir $V \subseteq Y$ açık kümesi vardır ki her $q \in V$ için $\varphi^{-1}(q)$ lifi boş değildir, pürüzsüzdür ve saf boyutu $r - s$'dir. Böyle bir lifin her $p$ noktasında $d_p\varphi$ örtendir ve çekirdeği $T_p\varphi^{-1}(q)$'dur.
 :::
 

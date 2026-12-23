@@ -1,7 +1,7 @@
 ---
 title: "n boyutlu projektif uzay"
 source: content/G7-algebraic-varieties/02-projective-varieties/02-pvar-space.md
-source_hash: "4d557c49"
+source_hash: "04ff9562"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $x$, $y$ ve $z$'yi $\lambda$ ile çarptığımızda $x^2 = yz$ denkleminin doğr
 
 $k^{n + 1}$'in boyutu $r + 1$ olan bir $W$ alt uzayı için, $\mathbb{P}^n$'nin $W$'de olan noktaları, $\mathbb{P}^n$'nin boyutu $r$ olan bir *doğrusal alt uzayını* oluşturur. Onu $\mathbb{P}(W)$ ile yazarız. $\mathbb{P}^r$'nin bir kopyasıdır: $W$'nin bir tabanı homojen koordinatlar verir. $r = 0, 1, 2$ için bir nokta, bir doğru ve bir düzlemdir, $r = n - 1$ için ise bir hiperdüzlem, yani sıfırdan farklı tek bir doğrusal formun sıfır kümesidir. Boş küme, boyutu $-1$ olan $\mathbb{P}(0)$'dır. İki farklı $[a]$ ve $[b]$ noktası yalnız bir doğrunun, $\mathbb{P}(\operatorname{span}(a, b))$ doğrusunun üzerindedir. Onun noktaları, $(s, t) \ne (0, 0)$ olmak üzere $[sa + tb]$'dir.
 
-::: proposition prop:pvar-linear (Doğrusal alt uzaylar kesişir)
+::: proposition prop:pvar-linear (Doğrusal alt uzaylar kesişir) {lean="none: Mathlib has the dimension formula for subspaces, but no linear subspaces of P^n with the projective dimension and the line through a point that meets two of them"}
 $L$ ve $M$, $\mathbb{P}^n$'nin boyutları $r$ ve $s$ olan doğrusal alt uzayları olsun.
 
 1. $r + s \ge n$ ise $L \cap M$, boyutu en az $r + s - n$ olan bir doğrusal alt uzaydır. Özel olarak boş değildir.

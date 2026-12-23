@@ -1,14 +1,14 @@
 ---
 title: "Denklemsiz afin varyeteler"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/03-vspc-affine.md
-source_hash: "14259e69"
+source_hash: "b1ef0033"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{A}^n$'nin kapalı bir alt kümesi ile bir koordinat değişikliği altındaki görüntüsü farklı kümelerdir, ama aynı fonksiyonlu uzaydır. Bundan sonra bir *afin varyete*, bir $\mathbb{A}^n$'nin, regüler fonksiyonlarıyla birlikte, kapalı bir alt kümesine izomorf olan bir fonksiyonlu uzaydır. Halkası $k[X] = \mathcal{O}_X(X)$'tir. Artık halkadan başlayabiliriz.
 
-::: theorem thm:vspc-affine (Afin varyeteler ve halkaları)
+::: theorem thm:vspc-affine (Afin varyeteler ve halkaları) {lean="none: Mathlib has no affine variety of a reduced affine algebra as a set of points with its coordinate ring, so this theorem has no statement there"}
 $A$, $k$ üzerinde $0$ dışında nilpotent elemanı olmayan bir [[affine-algebra|afin cebir]] olsun.
 
 1. $k$-cebirlerinin bir $\alpha : A \to k[X]$ izomorfizması olan bir $X$ afin varyetesi vardır.
@@ -28,7 +28,7 @@ Demek ki “halkası $A$ olan afin varyete” diyebiliriz. Noktaları $A$'nın m
 
 Bir afin varyetenin açık bir alt kümesi bir fonksiyonlu uzaydır ve yine afin olabilir. $f \in k[X]$ için $D(f)$ kümesi, halkası $k[X]_f$ olan bir afin varyetedir (@prop:mrat-affine-basis). Herhangi bir uzay için bir test vardır.
 
-::: proposition prop:vspc-affine-test (Afin uzaylar için bir test)
+::: proposition prop:vspc-affine-test (Afin uzaylar için bir test) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine variety of an affine algebra with its morphism epsilon, so this test has no statement there"}
 $U$, $A = \mathcal{O}_U(U)$ bir afin cebir olan bir fonksiyonlu uzay olsun. $Y$, halkası $A$ olan afin varyete ve $\varepsilon : U \to Y$, @prop:vspc-to-affine gereğince $A \to \mathcal{O}_U(U)$ birim dönüşümüne ait morfizma olsun. O zaman $U$ ancak ve ancak $\varepsilon$ bir izomorfizma ise afindir.
 :::
 

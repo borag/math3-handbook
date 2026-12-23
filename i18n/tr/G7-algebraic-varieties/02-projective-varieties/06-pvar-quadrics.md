@@ -1,7 +1,7 @@
 ---
 title: "Koordinat değişiklikleri ve kuadrikler"
 source: content/G7-algebraic-varieties/02-projective-varieties/06-pvar-quadrics.md
-source_hash: "793de9a6"
+source_hash: "89befd87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Boyutu $n + 1$ olan tersinir bir $A$ matrisi $0$'dan geçen doğruları $0$'dan geçen doğrulara taşır. Demek ki $\mathbb{P}^n$'nin bir $[a] \mapsto [Aa]$ birebir eşlemesini verir ve buna bir *projektif dönüşüm* ya da bir *koordinat değişikliği* deriz.
 
-::: lemma lem:pvar-pgl (Eşit projektif dönüşümler)
+::: lemma lem:pvar-pgl (Eşit projektif dönüşümler) {lean="none: Mathlib has the projective linear group as a quotient of GL by the scalars, but not the action of a matrix on Projectivization with this criterion"}
 İki tersinir $A$ ve $B$ matrisi, ancak ve ancak $k$'deki bir $\lambda \ne 0$ için $B = \lambda A$ ise $\mathbb{P}^n$'nin aynı projektif dönüşümünü verir.
 :::
 
@@ -28,7 +28,7 @@ $[x : y : z] \mapsto [y : z : x]$ projektif dönüşümü $x^2 = yz$ eğrisini $
 
 $\operatorname{char} k \ne 2$ olsun. $x_0, \dots, x_n$'nin derecesi $2$ olan bir $Q$ formu, yalnız bir $M$ simetrik matrisi için $Q(x) = x^{\mathsf T}Mx$'tir: $m_{ii}$ elemanı $x_i^2$'nin katsayısı, $m_{ij}$ ise $x_ix_j$'nin katsayısının yarısıdır (A2, @thm:form-polarization). $Q$'nun *rankı*, $M$'nin rankıdır. Bir koordinat değişikliği $M$'nin yerine [[congruent-matrices|kongrüent bir matris]] olan $P^{\mathsf T}MP$'yi koyar, dolayısıyla rankı değiştirmez.
 
-::: theorem thm:pvar-quadrics (Ranklarına göre kuadrikler)
+::: theorem thm:pvar-quadrics (Ranklarına göre kuadrikler) {lean="none: Mathlib has the diagonalization of quadratic forms, but not the normal form x_0^2 + ... + x_(r-1)^2 over an algebraically closed field with the classes of quadrics in P^n"}
 $k$, $\operatorname{char} k \ne 2$ olan cebirsel kapalı bir cisim olsun. $n \ge 1$ olsun ve $Q$, $\mathbb{P}^n$ üzerinde derecesi $2$, rankı $r$ olan sıfırdan farklı bir form olsun.
 
 1. $Q(Px) = x_0^2 + x_1^2 + \dots + x_{r - 1}^2$ olan tersinir bir $P$ matrisi vardır.
@@ -58,7 +58,7 @@ $Q = x^2 + 2xy + 4yz - 4z^2$ olsun. Tam kareye tamamlayın: $Q = (x + y)^2 - y^2
 
 @thm:pvar-quadrics gereğince $\operatorname{char} k \ne 2$ olduğunda rankı $3$ olan bütün konikler projektif denktir. Bu, Kısım 1'in sorusunu cevaplar. Bir elipsin, bir parabolün ve bir hiperbolün $\mathbb{C}$ üzerindeki kapanışları, üç parçada görülen tek bir eğridir. Onun için iyi bir denklem $xz = y^2$'dir, çünkü bu denklem bütün noktalarının bir listesiyle birlikte gelir.
 
-::: proposition prop:pvar-conic-line (Bir doğru olarak konik)
+::: proposition prop:pvar-conic-line (Bir doğru olarak konik) {lean="none: the bijection from P^1 to the conic xz = y^2 is a computation with representatives in Projectivization that Mathlib does not give as a short proof"}
 $[s : t] \mapsto [s^2 : st : t^2]$ dönüşümü, $\mathbb{P}^1$'den $\mathbb{P}^2$'deki $V(xz - y^2)$ koniğine bir birebir eşlemedir. Bu, her cisim üzerinde geçerlidir.
 :::
 

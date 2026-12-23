@@ -1,7 +1,7 @@
 ---
 title: "Çift katlı noktalar"
 source: content/G7-algebraic-varieties/06-plane-curves/05-pcrv-double.md
-source_hash: "23034faa"
+source_hash: "d726cd10"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Formal koordinat değişikliklerinin bileşkesi ve tersi alınabildiğinden bu b
 
 $\operatorname{char} k \ne 2$ ve $f$'nin orijindeki katlılığı $2$ olsun. $y^2 + by + c$'de $y = u - b/2$ yerine koyması doğrusal terimi yok eder ve $-b/2$ türevin sıfırıdır. Aynısını $k[[x]]$ içindeki katsayılarla yaparız.
 
-::: lemma lem:pcrv-square (Tam kareye tamamlama)
+::: lemma lem:pcrv-square (Tam kareye tamamlama) {lean="none: the solution a of f_y(x, a(x)) = 0 needs the implicit function theorem for formal power series, which Mathlib does not have"}
 $\operatorname{char} k \ne 2$ olsun ve $f \in k[x, y]$'nin orijindeki katlılığı $2$ olsun ve $f$, $c \ne 0$ olan bir $cy^2$ terimi içersin. $f_y = \partial f/\partial y$ olmak üzere $a(0) = 0$ ve $f_y(x, a(x)) = 0$ olan tek bir $a \in k[[x]]$ vardır. Bu $a$ ile
 $$ f(x, a(x) + u) = g(x) + e(x, u)\,u^2 , \qquad g(x) = f(x, a(x)) , $$ {#eq:pcrv-square}
 eşitliği geçerlidir; burada $g \in k[[x]]$, $0$'dır ya da mertebesi en az $2$'dir ve $e$, $k[[x, u]]$'nun bir tersinir elemanıdır.
@@ -34,7 +34,7 @@ $A = k[[x]]$ halkası, maksimal ideali $(x)$ olan tam bir yerel halkadır (@prop
 $f(x, a + u) \in A[u]$ polinomunu $u$'nun kuvvetlerine göre açın. Sabit terim $g = f(x, a)$'dır ve $u$'nun katsayısı $f_y(x, a) = 0$'dır. Demek ki @eq:pcrv-square bir $e \in A[u]$ ile geçerlidir. $f$'nin bütün terimlerinin derecesi en az $2$'dir ve $a \in (x)$'tir, dolayısıyla $g \in (x^2)$'dir. $x$ modülünde $a = 0$'dır, dolayısıyla $f(0, u) = g(0) + e(0, u)u^2$'dir ve $u^2$'nin katsayısı $e(0, 0) = c$ verir. Demek ki $e$ bir tersinir elemandır.
 :::
 
-::: theorem thm:pcrv-double-points (Çift katlı noktalar)
+::: theorem thm:pcrv-double-points (Çift katlı noktalar) {lean="none: Mathlib has no formal implicit function theorem and no Weierstrass preparation in two variables, which the normal forms of double points need"}
 $\operatorname{char} k \ne 2$, $f \in k[x, y]$ sıfırdan farklı ve $p$, $m_p(f) = 2$ olan bir nokta olsun.
 
 1. $f$'nin hiçbir katlı çarpanı $p$'de sıfır olmuyorsa, $p$'nin $y^2 = x^{n + 1}$ üzerindeki orijine formal denk olduğu tek bir $n \ge 1$ vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Sözlük"
 source: content/G7-algebraic-varieties/01-affine-varieties/03-avar-dictionary.md
-source_hash: "124d1e79"
+source_hash: "da2147e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ $Z \neq V(f)$, indirgenemez bir $V(f)$ eğrisinin kapalı bir alt kümesi olsun.
 
 A7 her $A$ halkasına, asal ideallerinin $\operatorname{Spec} A$ uzayını bağladı. Bu uzayın kapalı noktaları maksimal ideallerdir (A7, @sec:prsp-correspondence). Demek ki $A = k[X]$ için kapalı noktalar $X$'in noktalarıdır. Topolojiler de eşleşir.
 
-::: proposition prop:avar-closed-points (Bir spektrumun kapalı noktaları olarak bir varyete)
+::: proposition prop:avar-closed-points (Bir spektrumun kapalı noktaları olarak bir varyete) {lean="none: Mathlib has the closed points of PrimeSpectrum, but not the homeomorphism from an affine variety as a set of points onto them"}
 $X$ bir afin varyete olsun. $\mu : X \to \operatorname{Spec} k[X]$, $p \mapsto \mathfrak{m}_p$ dönüşümü, $X$'ten $\operatorname{Spec} k[X]$'in kapalı noktalarının alt uzayı üzerine bir homeomorfizmadır. $Z \mapsto \mu^{-1}(Z)$ dönüşümü, $\operatorname{Spec} k[X]$'in kapalı alt kümelerinden $X$'in kapalı alt kümelerine bir birebir eşlemedir.
 :::
 

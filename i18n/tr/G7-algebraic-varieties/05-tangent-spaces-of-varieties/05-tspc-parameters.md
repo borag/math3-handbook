@@ -1,7 +1,7 @@
 ---
 title: "Yerel parametreler ve kuvvet serileri"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/05-tspc-parameters.md
-source_hash: "24c48196"
+source_hash: "1f4307a1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bu, $\mathcal{O}_{X,p}$ halkasının bir [[regular-system-of-parameters|düzenli
 
 Şimdi $f \in \mathcal{O}_{X,p}$ olsun. $f - f(p)$ farkı $\mathfrak{m}_p$'nin içindedir, dolayısıyla $c_i \in k$ olmak üzere, $\mathfrak{m}_p^2$'nin bir elemanı farkıyla $\sum_i c_iu_i$'dir. O eleman, $\mathfrak{m}_p^3$'ün bir elemanı farkıyla, $u_i$'lerin sabit katsayılı bir kuadratik formudur. Bu biçimde sürdürürüz.
 
-::: proposition prop:tspc-power-series (Pürüzsüz bir noktada Taylor serisi)
+::: proposition prop:tspc-power-series (Pürüzsüz bir noktada Taylor serisi) {lean="none: Mathlib has no local ring of a variety at a smooth point, so the Taylor series in local parameters has no statement there"}
 $u_1, \dots, u_r$, $X$'in $p$ pürüzsüz noktasında yerel parametreler olsun. Her $f \in \mathcal{O}_{X,p}$ için şu koşulu sağlayan biricik bir $T(f) \in k[[U_1, \dots, U_r]]$ formal kuvvet serisi vardır:
 $$ f - T_m(f)(u_1, \dots, u_r) \in \mathfrak{m}_p^{m + 1} \qquad \text{şu değerlerin her biri için: } m \ge 0 , $$ {#eq:tspc-taylor}
 burada $T_m(f)$, $T(f)$'nin derecesi en çok $m$ olan terimlerinin toplamıdır. $f \mapsto T(f)$ dönüşümü $k$-cebirlerinin birebir bir homomorfizmasıdır.
@@ -52,7 +52,7 @@ A7, @exr:rlr-completion gereğince $k[[U_1, \dots, U_r]]$ halkası $\mathcal{O}_
 $X$ ve $Y$, $\mathbb{A}^n$'nin ya da $\mathbb{P}^n$'nin açık alt kümelerinin kapalı alt kümeleri ve $p \in X \cap Y$ olsun. $p$ hem $X$'in hem $Y$'nin pürüzsüz bir noktasıysa ve $T_pX + T_pY$, $T_p\mathbb{A}^n$ ya da $T_p\mathbb{P}^n$ teğet uzayının tamamıysa $X$ ve $Y$ varyeteleri $p$'de *transversal* kesişir. Her ortak noktada transversal olan bir kesişime **varyetelerin transversal kesişimi** (transversal intersection of varieties) denir.
 :::
 
-::: proposition prop:tspc-transversal (Transversal kesişimler pürüzsüzdür)
+::: proposition prop:tspc-transversal (Transversal kesişimler pürüzsüzdür) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}
 $r = \dim_p X$ ve $s = \dim_p Y$ olmak üzere $X$ ve $Y$, $p$'de transversal kesişsin. O zaman $p$, $X \cap Y$'nin pürüzsüz bir noktasıdır, $\dim_p(X \cap Y) = r + s - n$ ve $T_p(X \cap Y) = T_pX \cap T_pY$ olur.
 :::
 

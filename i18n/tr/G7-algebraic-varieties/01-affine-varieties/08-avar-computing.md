@@ -1,7 +1,7 @@
 ---
 title: "Başka cisimler ve hesaplama"
 source: content/G7-algebraic-varieties/01-affine-varieties/08-avar-computing.md
-source_hash: "c719b635"
+source_hash: "1413048f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Formüllerin kısa ispatları vardır. Hiperbolün her $x \neq 0$ için yalnız 
 
 $u, v \in k[t]$, en az biri sabit olmayan polinomlar olsun. $t \mapsto (u(t), v(t))$ dönüşümü doğruyu düzleme gönderir. Görüntüsünün denklemi nedir? $u(t) - a$ ve $v(t) - b$ polinomlarının ortak bir kökü olması için $(a, b)$ üzerindeki koşula ihtiyacımız var. A5, @def:splf-resultant tanımındaki resültant bunu test eder.
 
-::: proposition prop:avar-implicit (Kapalı denklem)
+::: proposition prop:avar-implicit (Kapalı denklem) {lean="none: Mathlib has the resultant of two polynomials, but not that its zero set is the image of a parametrized curve"}
 $u, v \in k[t]$ sabit olmasın ve şu alınsın:
 $$ R(x, y) = \operatorname{Res}_t(u(t) - x, \, v(t) - y) \in k[x, y] . $$ {#eq:avar-implicit}
 O zaman $V(R)$, $\varphi(t) = (u(t), v(t))$ dönüşümünün görüntüsüdür. Demek ki görüntü kapalıdır. $R = cF^e$ olan indirgenemez bir $F$ polinomu, bir $c \neq 0$ sabiti ve bir $e \geq 1$ vardır ve $I(\varphi(\mathbb{A}^1)) = (F)$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Noether teoremi"
 source: content/G7-algebraic-varieties/07-bezout-theorem/06-bzt-noether.md
-source_hash: "4d5fb42c"
+source_hash: "8ec54cd0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $F$ ve $G$, ortak bileşeni olmayan iki eğri olsun. Her $AF + BG$ formu onların ortak noktalarında sıfırdır. Hangi $H$ formları bu biçimde yazılabilir? $H$'nin ortak noktalarda sıfır olması yetmez: $F = y$ ve $G = x^2 - yz$ için $x$ formu bunu sağlar, ama $x \notin (F, G)$'dir. Koşul katlılıkları görmelidir. Sonraki sonuç **Noether'in temel teoremi**dir (Noether's fundamental theorem).
 
-::: theorem thm:bzt-noether (Max Noether)
+::: theorem thm:bzt-noether (Max Noether) {lean="none: Mathlib has no local conditions of Max Noether with the local rings at the common points of two curves, so this theorem has no statement there"}
 $F, G \in k[x, y, z]$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan formlar ve $H$, derecesi $h$ olan, sıfırdan farklı bir form olsun. Katlı çarpanlara izin verilir ve karakteristik keyfîdir. Aşağıdakiler denktir.
 
 1. $H = AF + BG$'dir; burada $A$ ve $B$'nin her biri $0$ ya da bir formdur, dereceleri sırasıyla $h - d$ ve $h - e$'dir.
@@ -27,7 +27,7 @@ $F, G \in k[x, y, z]$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan f
 
 Her ortak nokta $F$ üzerinde pürüzsüzse koşul, sayılar arasında bir eşitsizliktir. $G$ eğrisi orada tekil olabilir.
 
-::: corollary cor:bzt-noether-smooth (Pürüzsüz noktalarda Noether teoremi)
+::: corollary cor:bzt-noether-smooth (Pürüzsüz noktalarda Noether teoremi) {lean="none: Mathlib has no Max Noether theorem and no local rings of plane curves at smooth points, so this corollary has no statement there"}
 $F, G$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan formlar olsun ve $F$ ve $G$'nin her ortak noktası $F$'nin pürüzsüz bir noktası olsun. $H$, derecesi $h$ olan, sıfırdan farklı ve şunu sağlayan bir form olsun:
 $$ i_p(F, H) \ge i_p(F, G) \quad \text{şu ortak noktaların her birinde: } p \text{, eğriler: } F \text{ ve } G . $$
 O zaman $H = AF + BG$'dir; burada $A$ ve $B$'nin her biri $0$ ya da bir formdur, dereceleri sırasıyla $h - d$ ve $h - e$'dir.
@@ -45,7 +45,7 @@ $F$ pürüzsüz bir eğriyse ortak noktalar hakkındaki koşul her $G$ için ge�
 
 @ex:pcrv-grid örneğinde, bir ızgaranın dokuz noktasından geçen kübikler, tek bir kübik beklediğimiz hâlde, bir eğri demeti oluşturur. Aşağıdaki ifade **kübikler için Cayley-Bacharach teoremi**dir (Cayley-Bacharach theorem for cubics).
 
-::: theorem thm:bzt-cayley-bacharach (Cayley ve Bacharach)
+::: theorem thm:bzt-cayley-bacharach (Cayley ve Bacharach) {lean="none: Mathlib has no Bezout's theorem and no Max Noether theorem, which the theorem of Cayley and Bacharach needs"}
 $F$ ve $G$, tam dokuz farklı $p_1, \dots, p_9$ noktasında kesişen kübikler olsun. O zaman $p_1, \dots, p_8$'den geçen her $H$ kübiği, $a, b \in k$ ile $H = aF + bG$'dir. Özel olarak $p_9$'dan geçer.
 :::
 
@@ -73,7 +73,7 @@ Dokuz nokta farklı olmalıdır. Aksi hâlde, biri dışında bütün ortak nokt
 
 Pascal'ın 1640'ta bastırdığı bir teorem özel bir durumdur (@fig:bzt-pascal). Onda iki kübik doğruların çarpımlarıdır.
 
-::: corollary cor:bzt-pascal (Pascal teoremi)
+::: corollary cor:bzt-pascal (Pascal teoremi) {lean="none: Mathlib has no Cayley-Bacharach theorem for cubics, and the lines and points of P^2 in Pascal's configuration are not there either"}
 $Q$ pürüzsüz bir konik ve $q_1, \dots, q_6$, $Q$'nun altı farklı noktası olsun. $q_7 = q_1$ olmak üzere $L_i$, $q_i$ ve $q_{i + 1}$'den geçen doğru olsun. O zaman şu üç kesişim noktası
 $$ r_1 = L_1 \cap L_4 , \qquad r_2 = L_2 \cap L_5 , \qquad r_3 = L_3 \cap L_6 $$
 farklıdır, $Q$ üzerinde değildir ve aynı doğru üzerindedir.

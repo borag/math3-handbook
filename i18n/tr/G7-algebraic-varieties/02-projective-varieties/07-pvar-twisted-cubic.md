@@ -1,7 +1,7 @@
 ---
 title: "Burulmuş kübik ve genel konumda noktalar"
 source: content/G7-algebraic-varieties/02-projective-varieties/07-pvar-twisted-cubic.md
-source_hash: "c3d0473c"
+source_hash: "e8b2c3a9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Burulmuş kübiğin $x_0 = 1$ parçasındaki gerçek noktaları: bir kutunun iç
 $C$'nin noktaları derecesi $2$ olan üç denklemi sağlar:
 $$ Q_1 = x_0x_2 - x_1^2 , \qquad Q_2 = x_0x_3 - x_1x_2 , \qquad Q_3 = x_1x_3 - x_2^2 . $$ {#eq:pvar-three-quadrics}
 
-::: proposition prop:pvar-twisted-cubic (Burulmuş kübiğin denklemleri)
+::: proposition prop:pvar-twisted-cubic (Burulmuş kübiğin denklemleri) {lean="none: Mathlib has no projective closure, and the ideal of the twisted cubic needs a computation with polynomial ideals that Mathlib does not give"}
 1. $C = V(Q_1, Q_2, Q_3)$'tür, dolayısıyla $C$ bir projektif varyetedir.
 2. $C$, $\{ (t, t^2, t^3) : t \in k \}$ afin eğrisinin projektif kapanışıdır.
 3. $I(C) = (Q_1, Q_2, Q_3)$.
@@ -43,7 +43,7 @@ Bir $c_0x_0 + c_1x_1 + c_2x_2 + c_3x_3 = 0$ düzlemi $C$'yi $c_0s^3 + c_1s^2t + 
 
 $\mathbb{P}^3$'te bir doğruyu iki denklem kesip çıkarır. Ama üç kuadriğimizin hiçbir ikisi yetmez ve @fig:pvar-two-quadrics, birinci ile üçüncünün ortak neyi olduğunu gösterir.
 
-::: proposition prop:pvar-two-quadrics (Üç kuadriğin ikisi)
+::: proposition prop:pvar-two-quadrics (Üç kuadriğin ikisi) {lean="none: the zero sets of two of the three quadrics are a computation with points of P^3 that Mathlib does not give as a short proof"}
 $$ V(Q_1, Q_2) = C \cup \{ x_0 = x_1 = 0 \} , \quad V(Q_1, Q_3) = C \cup \{ x_1 = x_2 = 0 \} , \quad V(Q_2, Q_3) = C \cup \{ x_2 = x_3 = 0 \} . $$
 Üç doğrunun hiçbiri $C$'nin içinde değildir.
 :::
@@ -70,7 +70,7 @@ $n \ge 1$ olsun. $\mathbb{P}^n$'nin $m \ge n + 1$ noktasından oluşan sonlu bir
 
 $\mathbb{P}^1$ üzerinde bu, noktaların farklı olduğunu söyler. $\mathbb{P}^2$'de, bunların hiçbir üçünün bir doğru üzerinde olmadığını söyler. @ex:pvar-planes-cubic gereğince burulmuş kübiğin en az dört noktasından oluşan her küme $\mathbb{P}^3$'te genel doğrusal konumdadır.
 
-::: proposition prop:pvar-frames (Noktaları taşımak)
+::: proposition prop:pvar-frames (Noktaları taşımak) {lean="none: Mathlib has no projective maps of P^n, so the unique map that moves n + 2 points in general position has no statement there"}
 $n \ge 1$ olsun ve $p_0, \dots, p_{n + 1}$ ile $q_0, \dots, q_{n + 1}$, $\mathbb{P}^n$'nin genel doğrusal konumda $n + 2$ noktasının iki listesi olsun. Her $i$ için $T(p_i) = q_i$ olan yalnız bir $T$ projektif dönüşümü vardır.
 :::
 
@@ -86,7 +86,7 @@ $\mathbb{P}^1$ üzerinde önerme, herhangi üç farklı noktanın herhangi başk
 
 $x, y, z$'nin derecesi $2$ olan bir formunun altı katsayısı vardır ve bir $Q(p) = 0$ koşulu, bunlar için bir doğrusal denklemdir. Demek ki beş nokta bir koniği belirlemelidir. Bir istisnayla, belirler.
 
-::: proposition prop:pvar-five-points (Beş noktadan geçen konik)
+::: proposition prop:pvar-five-points (Beş noktadan geçen konik) {lean="none: Mathlib has no count of the conditions that five points put on a conic, which needs the linear algebra of the space of quadratic forms in three variables"}
 $p_1, \dots, p_5$, $\mathbb{P}^2$'nin hiçbir dördü bir doğru üzerinde olmayan beş farklı noktası olsun. O zaman beş noktadan yalnız bir konik geçer: sabit bir çarpan farkıyla, her $i$ için $Q(p_i) = 0$ olan, derecesi $2$ olan sıfırdan farklı yalnız bir $Q$ formu vardır. Noktaların hiçbir üçü bir doğru üzerinde değilse $Q$ indirgenemezdir.
 :::
 

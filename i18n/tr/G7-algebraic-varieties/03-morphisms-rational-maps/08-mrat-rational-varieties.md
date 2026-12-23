@@ -1,14 +1,14 @@
 ---
 title: "Rasyonel varyeteler"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/08-mrat-rational-varieties.md
-source_hash: "eda78f17"
+source_hash: "59ffe803"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{P}^n$'nin noktalarını listelemek kolaydır. Bir varyete $\mathbb{P}^n$ ile birasyonel ise, çemberde olduğu gibi, hemen hemen bütün noktaları $n$ serbest parametreyle listelenebilir.
 
-::: definition def:mrat-rational-variety (Rasyonel varyete)
+::: definition def:mrat-rational-variety (Rasyonel varyete) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so rational varieties have no statement there"}
 Bir $n \ge 0$ için $\mathbb{P}^n$ ile birasyonel olan indirgenemez bir kuazi projektif $X$ varyetesine **rasyonel varyete** (rational variety) denir. @cor:mrat-birational gereğince bu, $k(X)$'in $k$'nin bir $k(t_1, \dots, t_n)$ saf aşkın genişlemesi olduğu anlamına gelir.
 :::
 
@@ -16,7 +16,7 @@ Bir $n \ge 0$ için $\mathbb{P}^n$ ile birasyonel olan indirgenemez bir kuazi pr
 
 Bir çemberin bir noktasından geçen doğrular öteki bütün noktaları bulur. Uzaydaki bir kuadrik için aynısını yaparız (@fig:mrat-projection).
 
-::: proposition prop:mrat-quadric (İndirgenemez kuadrikler rasyoneldir)
+::: proposition prop:mrat-quadric (İndirgenemez kuadrikler rasyoneldir) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so the rationality of a quadric has no statement there"}
 $\operatorname{char} k \ne 2$ ve $X \subseteq \mathbb{P}^n$, rankı $r \ge 3$ olan bir kuadrik olsun. O zaman $X$ indirgenemezdir ve $\mathbb{P}^{n - 1}$ ile birasyoneldir.
 :::
 
@@ -116,7 +116,7 @@ $\mathbb{P}^n$ için yanıt tanım bölgesini belirler: $S$ içinde tek türlü 
 
 Bir $n$ için $\mathbb{P}^n \dashrightarrow X$ baskın rasyonel dönüşümü varsa $X$ varyetesi *ünirasyoneldir*. $n = 1$ için bu, rasyonel olmaktan daha genel değildir.
 
-::: corollary cor:mrat-luroth (Kaynağı doğru olan bir dönüşümü bulunan eğriler)
+::: corollary cor:mrat-luroth (Kaynağı doğru olan bir dönüşümü bulunan eğriler) {lean="none: Mathlib has Luroth's theorem only for fields, not for rational maps from P^1 to a variety"}
 $X$, bir nokta olmayan indirgenemez bir kuazi projektif varyete olsun. Bir $\mathbb{P}^1 \dashrightarrow X$ baskın rasyonel dönüşümü varsa $X$, $\mathbb{P}^1$ ile birasyoneldir.
 :::
 
@@ -128,13 +128,13 @@ $X$, bir nokta olmayan indirgenemez bir kuazi projektif varyete olsun. Bir $\mat
 
 $y^2 = x^3 + x^2$ düğümlü kübiğinin $(t^2 - 1, t^3 - t)$ parametrizasyonu vardır (@prop:avar-node-points). $y^2 = x^3 - x$ eğrisi benzer görünür, ama parametrizasyonu yoktur.
 
-::: proposition prop:mrat-cubic-not-rational (Rasyonel olmayan bir kübik)
+::: proposition prop:mrat-cubic-not-rational (Rasyonel olmayan bir kübik) {lean="none: Mathlib has no rational maps to a curve, and the proof needs the four squares lemma for polynomials, which is not there either"}
 $\operatorname{char} k \ne 2$ olsun. $X = V(y^2 - x^3 + x) \subseteq \mathbb{A}^2$ eğrisi indirgenemezdir ve rasyonel değildir.
 :::
 
 İspat Fermat'nın inişidir. Bir denklemin büyük çözümlerinden daha küçük çözümler üretir; burada tam sayıların yerinde polinomlar vardır. Büyüklüğü derece ölçer.
 
-::: lemma lem:mrat-four-squares (Bir demette dört kare)
+::: lemma lem:mrat-four-squares (Bir demette dört kare) {lean="none: the descent argument with square roots in k[t] and the degrees of p and q is a long proof that Mathlib does not give"}
 $\operatorname{char} k \ne 2$ ve $p, q \in k[t]$ aralarında asal olsun. Dört farklı $[\lambda : \mu] \in \mathbb{P}^1$ noktası için $\lambda p + \mu q$'nun $k[t]$ içinde bir kare olduğunu varsayın. O zaman $p$ ve $q$ sabittir.
 :::
 

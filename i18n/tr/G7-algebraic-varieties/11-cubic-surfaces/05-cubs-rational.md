@@ -1,7 +1,7 @@
 ---
 title: "İki aykırı doğru"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/05-cubs-rational.md
-source_hash: "f97a6305"
+source_hash: "5346229e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $l$ ve $m$, pürüzsüz bir $S$ kübik yüzeyi üzerinde iki aykırı doğru olsun. Böyle doğrular @cor:cubs-skew gereğince vardır. İkisini de kesen bir doğruya $l$ ile $m$'nin bir *transversali* deriz.
 
-::: proposition prop:cubs-transversals (İki aykırı doğruyu kesen doğrular)
+::: proposition prop:cubs-transversals (İki aykırı doğruyu kesen doğrular) {lean="none: the Lean files state the configuration of the 27 lines, but the lines of a smooth cubic surface that meet two skew lines need the five planes theorem, which is not there"}
 $S$'nin tam beş doğrusu hem $l$'yi hem $m$'yi keser. Bu beş doğrunun hiçbir ikisi birbiriyle kesişmez.
 :::
 
@@ -36,7 +36,7 @@ $\mathbb{P}^1 \times \mathbb{P}^1$'in bir $q = ([x : y], [z : w])$ noktası içi
 $$ F(\sigma x, \sigma y, \tau z, \tau w) = \sigma\tau \, \big( \sigma P(x, y, z, w) + \tau R(x, y, z, w) \big) . $$ {#eq:cubs-third-point}
 $\tau = 0$ ve $\sigma = 0$ sıfırları, $l$ ve $m$ üzerindeki noktalardır. Üçüncü sıfır $[\sigma : \tau] = [R : -P]$'dir.
 
-::: theorem thm:cubs-rational (Pürüzsüz kübik yüzeyler rasyoneldir)
+::: theorem thm:cubs-rational (Pürüzsüz kübik yüzeyler rasyoneldir) {lean="none: Mathlib has no morphisms of a cubic surface to P^1 x P^1 and no birational equivalence of varieties, so this theorem has no statement there"}
 $S$, yukarıdaki koordinatlarda iki aykırı $l$, $m$ doğrusu olan pürüzsüz bir kübik yüzey olsun.
 
 1. $l$ ve $m$'nin dışında $\varphi([x : y : z : w]) = ([x : y], [z : w])$ olan bir $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ morfizması vardır.

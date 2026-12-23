@@ -1,7 +1,7 @@
 ---
 title: "Yedi kural"
 source: content/G7-algebraic-varieties/07-bezout-theorem/03-bzt-rules.md
-source_hash: "0eb59741"
+source_hash: "8088b3ad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ i_0(y^2 - x^3, x^2y) = 4 + i_0(x^3, y) = 4 + 3 = 7 . $$
 
 $F$'nin pürüzsüz bir noktasında sayı, bildiğimiz bir mertebedir.
 
-::: proposition prop:bzt-order (Pürüzsüz bir noktadaki sayı)
+::: proposition prop:bzt-order (Pürüzsüz bir noktadaki sayı) {lean="none: Mathlib has no local ring of a plane curve at a smooth point as a discrete valuation ring, so the comparison of i_p(F, G) with the order of G has no statement there"}
 $F$ ve $G$ sıfırdan farklı formlar, $p$, $F$ eğrisinin pürüzsüz bir noktası ve $F_1$, $F$'nin $p$'den geçen bileşeni olsun.
 
 1. $F_1$, $G$'yi bölmüyorsa $i_p(F, G) = \operatorname{ord}_p(G)$, yani $G$ formunun $V(F_1)$ üzerinde $p$'deki mertebesidir.
@@ -66,7 +66,7 @@ Madde 2, @prop:bzt-finite önermesinin içindedir. Madde 1 için bir afin parça
 
 $p$ iki eğri üzerinde de tekilse katlılıklar bir alt sınır verir.
 
-::: proposition prop:bzt-multiplicities (Katlılıklar ve kesişim sayısı)
+::: proposition prop:bzt-multiplicities (Katlılıklar ve kesişim sayısı) {lean="none: Mathlib has no multiplicities of plane curves together with intersection numbers in the local ring, so this inequality and its case of equality have no statement there"}
 $F$ ve $G$ sıfırdan farklı formlar ve $p \in \mathbb{P}^2$ olsun. O zaman
 $$ i_p(F, G) \ge m_p(F)\,m_p(G) . $$
 Eşitlik ancak ve ancak $F$ ve $G$'nin $p$'de ortak teğet doğrusu yoksa geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyonlu uzaylar"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/02-vspc-spaces.md
-source_hash: "573a425b"
+source_hash: "7e55cfc0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $a$'sı çıkarılmış doğru, $b$'si çıkarılmış doğru ve iki açık küm
 - *Kuazi projektif varyeteler.* $X$, regüler fonksiyonlarıyla birlikte kuazi projektif olsun (@def:mrat-regular). Tanım noktaların komşuluklarından söz ettiğinden 1. ve 2. koşullar sağlanır. Bir açık küme üzerinde $f = G/H$ ise $G \ne 0$ olan yerde $1/f = H/G$'dir ve @lem:mrat-continuous ile birlikte bu, 3. koşulu verir.
 - *Alt kümeler.* $X$ bir fonksiyonlu uzay ve $Z \subseteq X$, alt uzay topolojisiyle, herhangi bir alt küme olsun. $\mathcal{O}_Z(W)$, $W$ üzerindeki, $W$'nin her noktasının yakınında $X$'in açık kümeleri üzerindeki regüler fonksiyonların kısıtlamaları olan fonksiyonların kümesi olsun. O zaman $Z$ bir fonksiyonlu uzaydır. Bir $T \to Z$ dönüşümü ancak ve ancak $X$'e bir morfizma ise bir morfizmadır, çünkü $Z$ üzerindeki fonksiyonlar yerel olarak kısıtlamalardır. Açık $Z$ için $\mathcal{O}_Z(W) = \mathcal{O}_X(W)$'dir. Her açık ve her kapalı alt küme üzerinde kullandığımız yapı budur.
 
-::: proposition prop:vspc-same-morphisms (Eski morfizmalar)
+::: proposition prop:vspc-same-morphisms (Eski morfizmalar) {lean="none: the Lean files define spaces with functions, but Mathlib has no structure of one on a quasi-projective variety to compare the two kinds of morphisms"}
 $X$ ve $Y$ kuazi projektif varyeteler ve $\varphi : X \to Y$ bir dönüşüm olsun. Aşağıdakiler denktir.
 
 1. $\varphi$, @def:mrat-morphism anlamında varyetelerin bir morfizmasıdır.
@@ -47,7 +47,7 @@ $X$ ve $Y$ kuazi projektif varyeteler ve $\varphi : X \to Y$ bir dönüşüm ols
 
 Bu kısımda bir $Y$ afin varyetesi, regüler fonksiyonlarıyla birlikte bir $\mathbb{A}^n$'nin kapalı bir alt kümesidir. Sonraki önerme, @prop:mrat-to-affine önermesinin bütün fonksiyonlu uzaylara genişletilmesidir. 3. koşulun nedeni budur.
 
-::: proposition prop:vspc-to-affine (Bir afin varyeteye dönüşümler)
+::: proposition prop:vspc-to-affine (Bir afin varyeteye dönüşümler) {lean="none: the Lean files define spaces with functions, but Mathlib has no morphisms of them to affine varieties as sets of points, so this bijection has no statement there"}
 $X$ bir fonksiyonlu uzay ve $Y \subseteq \mathbb{A}^n$ bir afin varyete olsun.
 
 1. Bir $\varphi = (\varphi_1, \dots, \varphi_n) : X \to Y$ dönüşümü ancak ve ancak $\varphi_1, \dots, \varphi_n \in \mathcal{O}_X(X)$ ise bir morfizmadır.

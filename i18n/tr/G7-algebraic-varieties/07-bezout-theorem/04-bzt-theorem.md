@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/G7-algebraic-varieties/07-bezout-theorem/04-bzt-theorem.md
-source_hash: "4de050ab"
+source_hash: "f23320d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $i_p(F, G)$ sayıları yerel halkalardan gelir. Toplamları, bütün düzlem için tek bir halkadan, $S = k[x, y, z]$ olmak üzere $S/(F, G)$ dereceli halkasından gelir. Derecesi $m$ olan formlar için, $0$ ile birlikte, $S_m$ yazarız ve $m < 0$ için $S_m = 0$ yazarız.
 
-::: lemma lem:bzt-graded (İki eğrinin dereceli halkası)
+::: lemma lem:bzt-graded (İki eğrinin dereceli halkası) {lean="none: the dimensions of the graded pieces of S/(F, G) need the Koszul exact sequence of two forms without a common factor, which Mathlib does not give for graded pieces"}
 $F, G \in S$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan formlar ve $A = S/(F, G)$ olsun.
 
 1. Bütün $m \ge d + e - 2$ için $\dim_k A_m = de$'dir.
@@ -35,7 +35,7 @@ Bu ifadede $D$'nin sabit ve doğrusal kısımları birbirini götürür. $\frac{
 
 Bu bölümün ana sonucu **projektif düzlem eğrileri için Bézout teoremi**dir (Bézout's theorem for projective plane curves).
 
-::: theorem thm:bzt-bezout (Bézout)
+::: theorem thm:bzt-bezout (Bézout) {lean="none: Mathlib has no intersection numbers of plane curves with their sum over the points of P^2, so Bezout's theorem has no statement there"}
 $F, G \in k[x, y, z]$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan formlar olsun. Katlı çarpanlara izin verilir ve karakteristik keyfîdir. O zaman $F$ ve $G$'nin $\mathbb{P}^2$'de yalnızca sonlu sayıda ortak noktası vardır ve
 $$ \sum_{p \in \mathbb{P}^2} i_p(F, G) = de . $$
 :::
@@ -70,7 +70,7 @@ Daha eski ispatlar bir değişkeni yok eder ve noktaların nasıl bulunacağın�
 $$ F = \alpha y^d + a_1y^{d - 1} + \dots + a_d , \qquad G = \beta y^e + b_1y^{e - 1} + \dots + b_e , $$
 ve burada $\alpha, \beta \in k$ sıfırdan farklıdır, $a_i, b_i \in k[x, z]$ derecesi $i$ olan formlardır ya da $0$'dır. $R(x, z) = \operatorname{Res}_y(F, G)$, $y$'ye göre resültant olsun (A5, @def:splf-resultant). Bu, Sylvester matrisinin determinantıdır (A5, @exr:splf-sylvester), dolayısıyla $a_i$ ve $b_i$ katsayılarının bir polinomudur. $[0 : 1 : 0]$'dan geçen doğrular $[a : c] \in \mathbb{P}^1$ olan $cx = az$ doğrularıdır.
 
-::: proposition prop:bzt-resultant (Resültantın kökleri)
+::: proposition prop:bzt-resultant (Resültantın kökleri) {lean="none: Mathlib has the resultant of two polynomials, but not its homogeneous form in two variables with the orders of its zeros as sums of intersection numbers"}
 $F, G \in k[x, y, z]$, dereceleri $d, e \ge 1$ olan ve ortak çarpanı olmayan formlar olsun ve $[0 : 1 : 0]$ hiçbirinin üzerinde olmasın. O zaman $R = \operatorname{Res}_y(F, G)$, $x$ ve $z$'nin derecesi $de$ olan, sıfırdan farklı bir formudur. $[a : c]$'deki sıfırının mertebesi, $p$, $cx = az$ doğrusunun noktalarını dolaşmak üzere, $\sum_p i_p(F, G)$'dir.
 :::
 

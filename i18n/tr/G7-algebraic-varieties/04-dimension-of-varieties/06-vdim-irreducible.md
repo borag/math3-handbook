@@ -1,7 +1,7 @@
 ---
 title: "Bir indirgenemezlik testi"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/06-vdim-irreducible.md
-source_hash: "3dd134c4"
+source_hash: "cd0418dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ I = \{ (x, a) \in \mathbb{P}^n \times \mathbb{P}^n : a_0x_0 + \dots + a_nx_n 
 İkinci izdüşümün $a$ üzerindeki lifi hiperdüzlemin kendisidir, yani bir $\mathbb{P}^{n - 1}$'dir. Demek ki $I$'nın indirgenemez olmasını ve boyutunun $n + (n - 1) = 2n - 1$ olmasını bekleriz. $n = 1$ için bu doğrudur: $I$, $[a_0 : a_1] \mapsto [-a_1 : a_0]$'ın grafiğidir, yani $\mathbb{P}^1$'e izomorf bir eğridir.
 :::
 
-::: theorem thm:vdim-irreducible (Lifleriyle indirgenemez)
+::: theorem thm:vdim-irreducible (Lifleriyle indirgenemez) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so this criterion for irreducibility has no statement there"}
 $\varphi : X \to Y$, kuazi projektif varyetelerin, kapalı kümeleri kapalı kümelere götüren örten bir morfizması olsun; örneğin $X$ projektif olsun (@cor:mrat-image). $Y$'nin indirgenemez olduğunu ve $\varphi$'nin bütün liflerinin indirgenemez olup aynı $e$ boyutunda olduğunu varsayın. O zaman $X$ indirgenemezdir ve $\dim X = \dim Y + e$ olur.
 :::
 
@@ -48,7 +48,7 @@ Rankı $1$ olan $2 \times 3$ boyunda bir matrisin kaç parametresi vardır? Bu, 
 Ranklarına göre $2 \times 3$ matrisler, bir taslak olarak. Sıfır matrisi bir noktadır, rankı en çok $1$ olan matrisler boyutu $4$ olan bir varyete oluşturur, bütün matrisler ise $\mathbb{A}^6$'yı oluşturur.
 :::
 
-::: proposition prop:vdim-determinantal (Determinant varyetelerinin boyutu)
+::: proposition prop:vdim-determinantal (Determinant varyetelerinin boyutu) {lean="none: Mathlib has the variety of matrices of rank at most r only as a set, without its irreducibility and the dimension r(m + n - r)"}
 $0 \le r \le \min(m, n)$ olsun. $M_r \subseteq \mathbb{A}^{mn}$ varyetesi indirgenemezdir ve şu geçerlidir:
 $$ \dim M_r = r(m + n - r) , \qquad mn - \dim M_r = (m - r)(n - r) . $$ {#eq:vdim-determinantal}
 :::

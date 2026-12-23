@@ -1,7 +1,7 @@
 ---
 title: "Beş düzlem"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/03-cubs-planes.md
-source_hash: "dec2b906"
+source_hash: "41ecbb87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ ve $[x : y : s]$, $l$ doğrusu $s = 0$ olmak üzere, $H_{[\lambda : \mu]}$ için
 $$ F(x, y, \lambda s, \mu s) = s \, (ax^2 + bxy + cy^2 + dxs + eys + fs^2) , $$ {#eq:cubs-section}
 burada $a, \dots, f$ artık $(\lambda, \mu)$'deki değerleri gösterir. Parantez içindeki çarpan, $H_{[\lambda : \mu]}$'nün *artık koniğidir*.
 
-::: lemma lem:cubs-conic (Bir konik ne zaman bir doğru çiftidir?)
+::: lemma lem:cubs-conic (Bir konik ne zaman bir doğru çiftidir?) {lean="none: Mathlib does not have the criterion that a ternary quadratic form is a product of two linear forms exactly when this determinant vanishes, in every characteristic"}
 $q = ax^2 + bxy + cy^2 + dxs + eys + fs^2$, katsayıları $k$ içinde olan bir form olsun ve şunu koyalım:
 $$ \Delta(q) = 4acf + bde - ae^2 - cd^2 - fb^2 . $$ {#eq:cubs-delta}
 O zaman ancak ve ancak $q$ iki doğrusal formun çarpımı ise $\Delta(q) = 0$'dır. Bu her karakteristikte geçerlidir.
@@ -48,7 +48,7 @@ Pürüzsüz bir $S$ kübik yüzeyini üç doğruda kesen bir düzleme $S$'nin bi
 
 Üç doğru aynı noktadan geçmiyorsa düzlem, bunların ikisinin kesiştiği üç noktada teğet düzlemdir. Adın nedeni budur.
 
-::: theorem thm:cubs-five-planes (Bir doğrudan geçen beş düzlem)
+::: theorem thm:cubs-five-planes (Bir doğrudan geçen beş düzlem) {lean="none: Mathlib has no tritangent planes of a smooth cubic surface with their parameters as zeros of a quintic, so this theorem has no statement there"}
 $l$, pürüzsüz bir $S$ kübik yüzeyi üzerinde bir doğru olsun.
 
 1. Tam beş tane üç teğetli düzlem, $H_1, \dots, H_5$, $l$'yi içerir. Bunların parametreleri $\Delta$'nın sıfırlarıdır ve her sıfır basittir.

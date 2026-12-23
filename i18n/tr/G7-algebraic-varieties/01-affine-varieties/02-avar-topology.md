@@ -1,7 +1,7 @@
 ---
 title: "Kapalı kümeler"
 source: content/G7-algebraic-varieties/01-affine-varieties/02-avar-topology.md
-source_hash: "5cb1af14"
+source_hash: "7029fd34"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $V(J) \subseteq \mathbb{A}^1$ olsun. $k[x]$'in $J$ ideali tek bir $f$ polinomu t
 
 Düzlemde sonlu kümelerin yanında eğriler de vardır, başka bir şey ise yoktur (@fig:avar-closed-sets).
 
-::: proposition prop:avar-plane-closed (Düzlemin kapalı kümeleri)
+::: proposition prop:avar-plane-closed (Düzlemin kapalı kümeleri) {lean="none: Mathlib has no finiteness of V(f, g) for coprime f, g in k[x, y], which needs resultants or Bezout for plane curves"}
 1. $f, g \in k[x, y]$'nin sabitler dışında ortak çarpanı olmasın. O zaman $V(f, g)$ sonlu bir kümedir.
 2. $\mathbb{A}^2$'nin, $\mathbb{A}^2$'den farklı her kapalı kümesi, sonlu bir küme ile, $d \in k[x, y]$, $d \neq 0$ olmak üzere bir $V(d)$ kümesinin birleşimidir.
 :::
@@ -59,7 +59,7 @@ Bir $X$ afin varyetesi indirgenemez bir topolojik uzaysa, yani $X \neq \emptyset
 
 Bu, Zariski topolojisi için A7, @def:prsp-irreducible tanımıdır. Bir doğru indirgenemezdir, $V(xy) = V(x) \cup V(y)$ iki ekseni ise indirgenemez değildir.
 
-::: proposition prop:avar-dense (Açık kümeler yoğundur)
+::: proposition prop:avar-dense (Açık kümeler yoğundur) {lean="none: the Lean files state the Zariski topology, but Mathlib has no irreducibility of k^n in it as a set of points, nor the density of open sets in an irreducible variety in this form"}
 1. Her $n \geq 0$ için $\mathbb{A}^n$ indirgenemezdir.
 2. $X$ indirgenemez bir varyete, $U \subseteq X$ ise açık olsun ve boş olmasın. O zaman $U$, $X$'te yoğundur ve $U$ indirgenemezdir. $X$'in boş olmayan herhangi iki açık alt kümesi kesişir.
 3. $X$ ve $U$, 2. maddedeki gibi olsun. $U$ üzerinde sıfır olan bir polinom $X$ üzerinde de sıfır olur.

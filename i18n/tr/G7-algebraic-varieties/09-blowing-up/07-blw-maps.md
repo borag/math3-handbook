@@ -1,7 +1,7 @@
 ---
 title: "Rasyonel dönüşümler ve patlatmalar"
 source: content/G7-algebraic-varieties/09-blowing-up/07-blw-maps.md
-source_hash: "fbab6cd0"
+source_hash: "0cf73d5a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\mathbb{A}^2 \dashrightarrow \mathbb{P}^1$, $(x, y) \mapsto [x : y]$ rasyonel d
 
 Bir yüzeyin birkaç noktasını birbiri ardına patlatabiliriz. Her patlatma yüzeyi yalnızca kendi noktasının üzerinde değiştirir, dolayısıyla sıra önemli değildir.
 
-::: proposition prop:blw-cremona (Patlatmalarla Cremona dönüşümü)
+::: proposition prop:blw-cremona (Patlatmalarla Cremona dönüşümü) {lean="none: Mathlib has no blow-up of P^2 at points, so the Cremona transformation by blow-ups has no statement there"}
 Şöyle olsun:
 $$ G = \{ ([x : y : z], [x' : y' : z']) \in \mathbb{P}^2 \times \mathbb{P}^2 : xx' = yy' = zz' \} , $$ {#eq:blw-cremona}
 ve iki izdüşümü $\sigma, \tau : G \to \mathbb{P}^2$ olsun.
@@ -40,7 +40,7 @@ Koordinat doğrularının üçgeni, patlatılmış düzlem üzerindeki altıgen 
 
 Pürüzsüz bir kuadriğin noktalarından birinden izdüşümü, düzleme giden birasyonel bir dönüşümdür. Koordinatları $[a : b]$ ve $[c : d]$ olan, @prop:mrat-segre önermesindeki $\mathbb{P}^1 \times \mathbb{P}^1$ modelini kullanırız.
 
-::: proposition prop:blw-quadric (Bir kuadrik ve bir düzlem)
+::: proposition prop:blw-quadric (Bir kuadrik ve bir düzlem) {lean="none: Mathlib has no blow-ups of P^2 and of P^1 x P^1 at points, so this statement is not there"}
 Şöyle olsun:
 $$ B_2 = \{ ([X : Y : Z], [a : b], [c : d]) \in \mathbb{P}^2 \times \mathbb{P}^1 \times \mathbb{P}^1 : Xb = Za , \ Xd = Yc \} . $$ {#eq:blw-quadric}
 Birinci çarpana izdüşüm, $\mathbb{P}^2$'nin $p_2 = [0 : 1 : 0]$ ve $p_3 = [0 : 0 : 1]$ noktalarındaki patlatmasıdır. Öteki iki çarpana izdüşüm, $\mathbb{P}^1 \times \mathbb{P}^1$'in $o = ([0 : 1], [0 : 1])$ noktasındaki patlatmasıdır. Onun istisnai eğrisi, $p_2$ ve $p_3$'ten geçen $X = 0$ doğrusunun öz dönüşüğüdür. Kuadriğin $o$'dan geçen $a = 0$ ve $c = 0$ iki doğrusunun öz dönüşükleri, $p_3$ ve $p_2$'nin üzerindeki istisnai eğrilerdir.

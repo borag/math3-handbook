@@ -1,7 +1,7 @@
 ---
 title: "Tek bir konik"
 source: content/G7-algebraic-varieties/02-projective-varieties/01-pvar-opening.md
-source_hash: "50a84152"
+source_hash: "9e8827c8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 
 Şimdi bir eğrinin her noktasını $0$ ile birleştirin. Koninin bir doğrusunu elde ederiz.
 
-::: proposition prop:pvar-three-views (Tek bir koninin üç görünüşü)
+::: proposition prop:pvar-three-views (Tek bir koninin üç görünüşü) {lean="none: the bijections from the circle, the parabola and the hyperbola onto the lines of the real cone are a computation in R^3 that Mathlib does not state"}
 $\mathcal{L}$, gerçek $x^2 + y^2 = z^2$ konisi üzerinde $0$'dan geçen doğruların kümesi olsun.
 
 1. Bir noktayı $0$ ile birleştirmek, çemberden $\mathcal{L}$'ye bir birebir eşlemedir.

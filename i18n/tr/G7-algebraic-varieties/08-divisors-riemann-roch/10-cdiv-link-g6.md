@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: kompakt Riemann yüzeyleri"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/10-cdiv-link-g6.md
-source_hash: "1117fe16"
+source_hash: "01dd399f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $k = \mathbb{C}$ olsun. G6 Riemann Yüzeyleri'nde aynı teorem aynı harflerle v
 
 $C \subseteq \mathbb{P}^n$, $\mathbb{C}$ üzerinde pürüzsüz bir projektif eğri olsun. Kapalı fonksiyon teoremi gereğince her noktanın yakınında bir yerel üreteç karmaşık bir koordinattır. Demek ki $C$, bağlantılıysa, bir kompakt Riemann yüzeyidir. Bağlantılılık için cismi kullanırız. G6, @thm:acrv-equivalence gereğince $\mathcal{M}(X)$ cismi $\mathbb{C}$ üzerinde $\mathbb{C}(C)$'ye izomorf olan bir $X$ kompakt Riemann yüzeyi vardır. G6, @thm:acrv-algebraic gereğince $X$'i bir $\mathbb{P}^m$ içinde pürüzsüz bir cebirsel eğri olarak alabiliriz. $X$ bağlantılıdır ve G6, @cor:acrv-rational-functions gereğince meromorf fonksiyonları rasyonel olanlardır. Bu fonksiyonlar bir cisim oluşturduğundan indirgenemezdir. Demek ki $X$, bizim anlamımızda, fonksiyon cismi $C$'ninki olan pürüzsüz bir projektif eğridir ve @cor:cdiv-fields gereğince $C \cong X$'tir. Bir izomorfizma alışılmış topolojide de bir homeomorfizmadır. Demek ki $C$ bağlantılıdır.
 
-::: proposition prop:cdiv-link (Aynı bölenler ve aynı cins)
+::: proposition prop:cdiv-link (Aynı bölenler ve aynı cins) {lean="none: Mathlib has no compact Riemann surface of a complex smooth projective curve and no comparison of the two theories"}
 $C$, $\mathbb{C}$ üzerinde, bir kompakt Riemann yüzeyi olarak ele alınan pürüzsüz bir projektif eğri olsun. Meromorf fonksiyonları rasyonel fonksiyonlarıdır. Mertebeler, bölenler, $L(D)$ uzayları ve kanonik sınıf iki teoride de aynıdır ve cins kulpların sayısıdır.
 :::
 

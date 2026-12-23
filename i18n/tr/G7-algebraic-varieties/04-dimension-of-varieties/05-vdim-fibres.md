@@ -1,7 +1,7 @@
 ---
 title: "Liflerin boyutu"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/05-vdim-fibres.md
-source_hash: "42e318f1"
+source_hash: "30660c63"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $(x, y) \mapsto (u, v) = (x, xy)$ dönüşümü. Yatay $y = c$ doğruları oriji
 
 Liflerin çoğunun boyutu $0 = 2 - 2$'dir. Bazı özel lifler daha büyüktür. Boş olmayan hiçbir lif daha küçük değildir, çünkü bu negatif bir boyut gerektirirdi. Bu ifadeler genel olarak geçerlidir.
 
-::: theorem thm:vdim-fibres (Liflerin boyutu teoremi)
+::: theorem thm:vdim-fibres (Liflerin boyutu teoremi) {lean="none: Mathlib has no morphisms of quasi-projective varieties as maps with the Zariski topology, so the dimension of fibres has no statement there"}
 $\varphi : X \to Y$, indirgenemez kuazi projektif varyetelerin baskın bir morfizması ve $r = \dim X$, $s = \dim Y$ olsun. O zaman $s \le r$ olur.
 
 1. Her $q \in \varphi(X)$ için $\varphi^{-1}(q)$'nun her bileşeninin boyutu en az $r - s$'dir.
@@ -57,7 +57,7 @@ Kuazi projektif bir $X$ varyetesinin bir $C$ alt kümesi, $U$ açık ve $Z$ kapa
 
 @ex:vdim-crush içindeki görüntü inşa edilebilirdir: $a \ne 0$ açık kümesi ile $\{ (0, 0) \}$ kapalı kümesinin birleşimidir. Sonraki sonuç, hiçbir görüntünün bundan kötü olamayacağını söyler.
 
-::: proposition prop:vdim-image (Görüntüler inşa edilebilirdir)
+::: proposition prop:vdim-image (Görüntüler inşa edilebilirdir) {lean="none: Mathlib has Chevalley's theorem for finitely presented morphisms of schemes, not for morphisms of quasi-projective varieties as sets of points"}
 $\varphi : X \to Y$, kuazi projektif varyetelerin bir morfizması olsun. $C \subseteq X$ inşa edilebilir ise $\varphi(C)$, $Y$ içinde inşa edilebilirdir. $X$ ve $Y$ indirgenemez ve $\varphi$ baskın ise $\varphi(X)$, $Y$'nin boş olmayan bir açık alt kümesini içerir.
 :::
 
@@ -69,7 +69,7 @@ Kapalı $\varphi^{-1}(Y' \setminus V)$ kümesinin her bileşeninin görüntüsü
 
 ## Lifler yalnızca yukarı sıçrayabilir
 
-::: corollary cor:vdim-semicontinuous (Lif boyutunun sıçramaları)
+::: corollary cor:vdim-semicontinuous (Lif boyutunun sıçramaları) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so the semicontinuity of the fibre dimension has no statement there"}
 $\varphi : X \to Y$, kuazi projektif varyetelerin bir morfizması olsun. $p \in X$ için $e(p)$, $\varphi^{-1}(\varphi(p))$ lifinin $p$'yi içeren bileşenlerinin boyutlarının en büyüğü olsun. $m \ge 0$ olsun.
 
 1. $\{ p \in X : e(p) \ge m \}$ kümesi $X$ içinde kapalıdır.

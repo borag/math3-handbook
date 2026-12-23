@@ -1,7 +1,7 @@
 ---
 title: "Sonlu morfizmalar"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/03-vdim-finite.md
-source_hash: "6a89f556"
+source_hash: "7ef6c0c3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,13 +19,13 @@ $xy = 1$ hiperbolünden bir doğruya iki dönüşüm. Solda: $x + y = t$ doğrul
 
 Fark cebirdedir. $x$ fonksiyonu $k[t]$ üzerinde, başkatsayısı $1$ olan $x^2 - tx + 1 = 0$ denklemini sağlar. Demek ki $k[X] = k[x, 1/x]$, $k[t]$ üzerinde bir modül olarak $1$ ve $x$ ile üretilir. $k[x]$ üzerinde bir modül olarak ise bütün $1/x, 1/x^2, \dots$ kuvvetlerini gerektirir ve sonlu üreteçli değildir.
 
-::: definition def:vdim-finite (Sonlu morfizma)
+::: definition def:vdim-finite (Sonlu morfizma) {lean="none: Mathlib has no affine open neighbourhoods of points of quasi-projective varieties, so finite morphisms of varieties have no statement there"}
 $\varphi : X \to Y$, kuazi projektif varyetelerin bir morfizması olsun. $Y$'nin her noktasının iki özelliği olan bir $V$ afin açık komşuluğu varsa $\varphi$'ye **sonlu morfizma** (finite morphism) denir. $\varphi^{-1}(V)$ kümesi afindir ve $k[\varphi^{-1}(V)]$ halkası, $\varphi^*$ homomorfizmasıyla $k[V]$ üzerinde bir [[finite-algebra|sonlu cebirdir]].
 :::
 
 Sonlu bir cebirin, *modül olarak* sonlu üreteçli bir cebir olduğunu anımsayın (A7, @def:intx-finite-algebra). $V$ tanımdaki gibiyse ve $g \in k[V]$ ise $D(g) \subseteq V$ de böyle bir komşuluktur. Orada $\varphi^{-1}(D(g)) = D(\varphi^*g)$'dir ve modülün $k[V]$ üzerindeki üreteçleri, $g$ paydasına izin verdikten sonra da onu üretir. $k[V]$'nin bir bölüm halkası $1$ ile üretildiğinden izomorfizmalar ve kapalı alt kümelerin içerme dönüşümleri sonludur. Sonlu cebirler ardı ardına konabilir. Sonlu sayıda $b_i$ elemanı $B$'yi $A$ üzerinde bir modül olarak ve sonlu sayıda $c_j$ elemanı $C$'yi $B$ üzerinde bir modül olarak üretiyorsa $b_ic_j$ çarpımları $C$'yi $A$ üzerinde üretir.
 
-::: proposition prop:vdim-finite (Sonlu morfizmaların özellikleri)
+::: proposition prop:vdim-finite (Sonlu morfizmaların özellikleri) {lean="none: Mathlib has finite algebras and going up, but no finite morphisms of quasi-projective varieties, so their fibres and images have no statement there"}
 $\varphi : X \to Y$ sonlu bir morfizma ve $Z \subseteq X$ kapalı bir alt küme olsun.
 
 1. $\varphi$'nin bütün lifleri sonludur.
@@ -47,13 +47,13 @@ Hiperbolün $x$ eksenine izdüşümünün lifleri sonludur, ama $x \ne 0$ olan g
 
 ## İzdüşümler
 
-::: definition def:vdim-projection (Bir noktadan izdüşüm)
+::: definition def:vdim-projection (Bir noktadan izdüşüm) {lean="none: Mathlib has no morphisms from open subsets of P^n to P^(n - 1), so the projection from a point has no statement there"}
 $p \in \mathbb{P}^n$ olsun ve $p$'de sıfır olan doğrusal formların uzayının bir tabanı olan $L_0, \dots, L_{n - 1}$ doğrusal formlarını seçin. $\pi_p : \mathbb{P}^n \setminus \{ p \} \to \mathbb{P}^{n - 1}$, $x \mapsto [L_0(x) : \dots : L_{n - 1}(x)]$ morfizmasına $p$ noktası için **bir noktadan izdüşüm** (projection from a point) denir.
 :::
 
 $p = [0 : \dots : 0 : 1]$ için bu dönüşüm son koordinatı unutur. Görüntüsü $x$'inkiyle aynı olan noktalar, $p$ ve $x$'ten geçen doğrunun $p$ dışındaki noktalarıdır. Başka bir taban alınırsa $\pi_p$, $\mathbb{P}^{n - 1}$'in bir projektif dönüşümüyle bileşkesine dönüşür.
 
-::: theorem thm:vdim-projection (İzdüşümler sonludur)
+::: theorem thm:vdim-projection (İzdüşümler sonludur) {lean="none: Mathlib has no projection from a point and no finite morphisms of varieties, so the projective Noether normalization has no statement there"}
 $X \subseteq \mathbb{P}^n$ projektif bir varyete olsun.
 
 1. $p \notin X$ ise $\pi_p : X \to \mathbb{P}^{n - 1}$ sonlu bir morfizmadır ve görüntüsü, boyutu $X$'inkiyle aynı olan bir projektif varyetedir.
@@ -80,7 +80,7 @@ Teoremin afin biçimi [[noether-normalization|Noether normalleştirmesidir]]: bo
 
 Bir projektif varyetenin sonsuzda eksik noktası yoktur. Orada her morfizma için sonlu lifler yeter.
 
-::: proposition prop:vdim-finite-fibres (Bir projektif varyete üzerinde sonlu lifler)
+::: proposition prop:vdim-finite-fibres (Bir projektif varyete üzerinde sonlu lifler) {lean="none: Mathlib has no finite morphisms of quasi-projective varieties, so a criterion by finite fibres has no statement there"}
 $X$ projektif bir varyete ve $\varphi : X \to Y$, kuazi projektif bir varyeteye giden, bütün lifleri sonlu olan bir morfizma olsun. O zaman $\varphi$ sonlu bir morfizmadır.
 :::
 

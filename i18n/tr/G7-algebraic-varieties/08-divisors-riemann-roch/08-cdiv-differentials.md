@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyeller"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/08-cdiv-differentials.md
-source_hash: "54c1f91f"
+source_hash: "5a171f2f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Verilen bir eğri üzerinde kanonik sınıfı bulmak istiyoruz. $\mathbb{P}^1$ �
 
 $k(C)$'nin bir *türetmesi*, $\delta(fg) = f\delta(g) + g\delta(f)$ olan $k$-doğrusal bir $\delta : k(C) \to k(C)$ dönüşümüdür. Doğru üzerinde bir örnek $d/dt$'dir. Türetmeler $k(C)$ üzerinde bir vektör uzayı oluşturur.
 
-::: lemma lem:cdiv-derivations (Fonksiyon cisminin türetmeleri)
+::: lemma lem:cdiv-derivations (Fonksiyon cisminin türetmeleri) {lean="none: Mathlib has derivations, but not that the derivations of a function field of transcendence degree 1 form a space of dimension 1, which needs a separating transcendental element"}
 $k(C)$'nin türetmelerinin uzayının $k(C)$ üzerindeki boyutu $1$'dir.
 :::
 
@@ -28,7 +28,7 @@ $C$ üzerinde bir **rasyonel diferansiyel** (rational differential), $k(C)$'nin 
 
 Lemma gereğince rasyonel diferansiyeller $k(C)$ üzerinde, boyutu $1$ olan bir vektör uzayı oluşturur. $d(fg) = f \, dg + g \, df$'dir ve $c \in k$ için $dc = 0$'dır. $dx \ne 0$ ise her rasyonel diferansiyel, yalnız bir $f \in k(C)$ ile $f \, dx$'tir. Karakteristik $0$'da, sabit olmayan her $x$ için $dx \ne 0$'dır, çünkü $k(C)$, $k(x)$ üzerinde ayrılabilirdir. Karakteristik $p > 0$'da $d(x^p) = px^{p - 1}dx = 0$'dır.
 
-::: lemma lem:cdiv-uniformizer-differential (Bir noktadaki diferansiyeller)
+::: lemma lem:cdiv-uniformizer-differential (Bir noktadaki diferansiyeller) {lean="none: Mathlib has no Taylor series in a uniformizer at a point of a curve, so the differential of f in terms of dt has no statement there"}
 $t$, $p \in C$'de bir yerel üreteç olsun.
 
 1. $dt \ne 0$'dır.
@@ -59,7 +59,7 @@ $p$'de $\omega = h \, dt$ olsun. $h$'nin $p$'de mertebesi $N$ olan bir kutbu var
 $\operatorname{char} k = 0$ olsun. Bir $\omega = h \, dt$ için, $p$'deki **rasyonel diferansiyelin rezidüsü** (residue of a rational differential) $\operatorname{Res}_p\omega = a_{-1}$'dir, yani $h$'nin $p$'deki bir $t$ yerel üretecine göre Laurent serisindeki $t^{-1}$'in katsayısıdır.
 :::
 
-::: lemma lem:cdiv-residue (Rezidü $t$'ye bağlı değildir)
+::: lemma lem:cdiv-residue (Rezidü $t$'ye bağlı değildir) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}
 $\operatorname{char} k = 0$ olsun. $c_1 \ne 0$ ile $s = c_1t + c_2t^2 + \dots \in k[[t]]$ olsun ve $s'$ onun türevi olsun. $h = \sum a_nt^n$ ve $\sum b_ns^n$ Laurent serileri $h = s' \sum b_ns^n$ eşitliğini sağlarsa $a_{-1} = b_{-1}$'dir.
 :::
 
@@ -69,7 +69,7 @@ $t$'ye göre bir Laurent serisinin türevinde $t^{-1}$ terimi yoktur. $n \ne -1$
 
 $s$, $\mathcal{O}_{C,p}$'de başka bir yerel üreteç olsun. @lem:cdiv-uniformizer-differential gereğince $ds = s'dt$'dir, dolayısıyla lemma $\operatorname{Res}_p\omega$'nın iyi tanımlı olduğunu gösterir. $\omega$, $p$'de regüler ise rezidü $0$'dır. Lemma, $C$ üzerinde bir fonksiyon olmayan bir $s$ serisine de izin verir. Buna bir sonraki ispatta ihtiyacımız var.
 
-::: proposition prop:cdiv-residues (Rezidü teoremi)
+::: proposition prop:cdiv-residues (Rezidü teoremi) {lean="none: Mathlib has no residues of rational differentials at the points of a curve, so the residue theorem has no statement there"}
 $\operatorname{char} k = 0$ olsun. Pürüzsüz bir projektif $C$ eğrisi üzerindeki her $\omega$ rasyonel diferansiyeli için $\sum_{p \in C}\operatorname{Res}_p\omega = 0$'dır.
 :::
 
@@ -87,7 +87,7 @@ $$ \operatorname{Tr}(h) = \sum_{p \in x^{-1}(q)} \ \sum_i e_p \, b_{ie_p}^{(p)}s
 *Bitiş.* @eq:cdiv-trace-residue eşitliğinin sağ tarafı, @eq:cdiv-trace-series içindeki $s^{-1}$'in katsayısı, yani $e_pb_{-e_p}^{(p)}$ sayılarının toplamıdır. Solda $ds = e\tau^{e - 1}\tau'dt$'dir. Demek ki $h \, ds$, $\tau$'nun $\sum_jeb_j\tau^{j + e - 1}$ serisine aittir ve @lem:cdiv-residue gereğince rezidüsü $j = -e$ olan katsayıdır. Bu, $eb_{-e}$'dir.
 :::
 
-::: proposition prop:cdiv-canonical (Diferansiyeller kanonik sınıfı verir)
+::: proposition prop:cdiv-canonical (Diferansiyeller kanonik sınıfı verir) {lean="none: Mathlib has no residues of rational differentials at the points of a curve and no duality of repartitions, so this statement is not there"}
 $\operatorname{char} k = 0$ olsun ve $\omega \ne 0$, $C$ üzerinde bir rasyonel diferansiyel olsun. Şu dönüşüm
 $$ r \mapsto \sum_{p \in C}\operatorname{Res}_p(r_p \, \omega) $$ {#eq:cdiv-residue-pairing}
 $\Omega$'nın sıfırdan farklı bir elemanıdır ve @lem:cdiv-form-divisor anlamındaki böleni $\operatorname{div}\omega$'dır. Demek ki $\operatorname{div}\omega$ bir kanonik bölendir ve her kanonik bölen bu biçimdedir.
@@ -107,7 +107,7 @@ $\operatorname{char} k = p > 0$ ise ne bozulur? @lem:cdiv-residue içinde $n + 1
 
 Bir sonraki teorem her karakteristikte geçerlidir ve ispatı diferansiyelleri kullanmaz.
 
-::: theorem thm:cdiv-plane-genus (Pürüzsüz bir düzlem eğrisinin cinsi)
+::: theorem thm:cdiv-plane-genus (Pürüzsüz bir düzlem eğrisinin cinsi) {lean="none: Mathlib has no Riemann-Roch theorem and no differentials on plane curves with their divisors, so the genus formula has no statement there"}
 $F$, üç değişkenli, derecesi $d \ge 1$ olan pürüzsüz bir form, $C = V(F) \subseteq \mathbb{P}^2$ ve $H$, $C$'nin bir doğru kesiti olsun. $C$'nin cinsi
 $$ g = \frac{(d - 1)(d - 2)}{2} , $$ {#eq:cdiv-plane-genus}
 sayısıdır ve $(d - 3)H$ bir kanonik bölendir.
@@ -135,7 +135,7 @@ Derecesi $d$ olan pürüzsüz bir düzlem eğrisinin cinsi, $i + j \le d - 3$ ol
 
 $\operatorname{char} k \ne 2, 5$ iken $y^2 = x^5 - 1$ eğrisinin cinsi $2$'dir. Demek ki pürüzsüz bir düzlem eğrisine izomorf değildir.
 
-::: proposition prop:cdiv-plane-differentials (Bir düzlem eğrisi üzerindeki diferansiyeller)
+::: proposition prop:cdiv-plane-differentials (Bir düzlem eğrisi üzerindeki diferansiyeller) {lean="none: Mathlib has no differentials on plane curves with their divisors, so the differential dx/f_y has no statement there"}
 $C = V(F)$, @thm:cdiv-plane-genus içindeki gibi olsun ve $z$'nin $F$'yi bölmediğini varsayın. $f(x, y) = F(x, y, 1)$ ve $H_\infty = \operatorname{div} z$ olsun. O zaman $C$ üzerinde $f_x \, dx = -f_y \, dy$'dir ve
 $$ \omega = \frac{dx}{f_y} = -\frac{dy}{f_x} $$ {#eq:cdiv-plane-differential}
 diferansiyelinin böleni $(d - 3)H_\infty$'dur. Kutbu olmayan diferansiyeller, $h$, $x$ ve $y$'nin derecesi en çok $d - 3$ olan bir polinomu olmak üzere, $h\omega$'lardır.

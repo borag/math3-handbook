@@ -1,7 +1,7 @@
 ---
 title: "Bölenler ve derece"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/03-cdiv-degree.md
-source_hash: "118b1682"
+source_hash: "263d543c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Başka sıfır yoktur, çünkü yalnızca $(0, 0)$'da $x = 0$'dır ve yalnızca 
 
 $\varphi : C \to C'$, eğrilerin sabit olmayan bir morfizması olsun. Örtendir ve $\varphi^*$, $k(C)$'yi $k(C')$'nin bir genişlemesi yapar (@cor:cdiv-fields). İki cisim de $k$ üzerinde sonlu üreteçlidir ve aşkınlık dereceleri $1$'dir, dolayısıyla bu genişleme sonludur.
 
-::: definition def:cdiv-morphism-degree (Derece ve dallanma indeksi)
+::: definition def:cdiv-morphism-degree (Derece ve dallanma indeksi) {lean="none: Mathlib has no morphisms of smooth projective curves with pullbacks of functions, so their degree and ramification indices have no statement there"}
 Sabit olmayan bir $\varphi : C \to C'$ için **eğrilerin morfizmasının derecesi** (degree of a morphism of curves) $\deg \varphi = [k(C) : \varphi^*k(C')]$ sayısıdır. $\varphi$'nin $p \in C$'deki *dallanma indeksi*, $u$, $\varphi(p)$'de bir yerel üreteç olmak üzere, $e_p = \operatorname{ord}_p(\varphi^*u)$'dur. $e_p > 1$ ise $\varphi$, $p$'de *dallanmıştır* ve $\varphi(p)$ bir *dal noktasıdır*.
 :::
 
@@ -43,7 +43,7 @@ $$ \operatorname{ord}_p(\varphi^*f) = e_p \cdot \operatorname{ord}_{\varphi(p)} 
 $\operatorname{char} k \ne 2, 3$ ile $\varphi(t) = t^3 - 3t$'nin dört lifi. Büyük sayılar dallanma indeksleri, küçük sayılar $t$'nin değerleridir. Örneğin $t^3 - 3t - 2 = (t + 1)^2(t - 2)$'dir. Her lifin toplamı $3$'tür.
 :::
 
-::: theorem thm:cdiv-degree (Liflerdeki noktalar)
+::: theorem thm:cdiv-degree (Liflerdeki noktalar) {lean="none: Mathlib has the fundamental identity for Dedekind domains, but not for morphisms of smooth projective curves with the points of a fibre"}
 $\varphi : C \to C'$, pürüzsüz projektif eğrilerin sabit olmayan bir morfizması olsun. Her $q \in C'$ için
 $$ \sum_{p \in \varphi^{-1}(q)} e_p = \deg \varphi . $$ {#eq:cdiv-fibre-sum}
 :::
@@ -65,7 +65,7 @@ Teoremde $k(C)$'nin $k(C')$ üzerinde ayrılabilir olması gerekmez.
 $\operatorname{char} k = p > 0$ ve $\varphi : \mathbb{P}^1 \to \mathbb{P}^1$, $t \mapsto t^p$ olsun. O zaman $\varphi^*k(t) = k(t^p)$ ve $\deg\varphi = p$'dir. $k$'nin bir elemanının tek bir $p$. kökü vardır, dolayısıyla $\varphi$ birebir örtendir. $t^p - a^p = (t - a)^p$ olduğundan her dallanma indeksi $p$'dir. Demek ki her lif, $p$ kez sayılan tek bir noktadır. $\varphi$ dönüşümü, izomorfizma olmayan birebir örten bir morfizmadır.
 :::
 
-::: corollary cor:cdiv-degree-zero (Kutuplar kadar sıfır)
+::: corollary cor:cdiv-degree-zero (Kutuplar kadar sıfır) {lean="none: Mathlib has no morphism to P^1 from a function on a curve, so the count of zeros and poles by [k(C) : k(f)] has no statement there"}
 $f \in k(C)$ sabit olmasın. Mertebeleriyle sayıldığında $f$'nin sıfırlarının sayısı ve $f$'nin kutuplarının sayısı, ikisi de, $[k(C) : k(f)]$'ye eşittir. Sıfırdan farklı her $f \in k(C)$ için $\deg \operatorname{div} f = 0$'dır.
 :::
 
@@ -73,7 +73,7 @@ $f \in k(C)$ sabit olmasın. Mertebeleriyle sayıldığında $f$'nin sıfırlar�
 $f$'yi bir $C \to \mathbb{P}^1$ morfizması olarak ele alın (@prop:cdiv-extend). Derecesi $[k(C) : k(f)]$'dir. Doğrunun $t$ koordinatı $0$'da bir yerel üreteçtir ve geri çekmesi $f$'dir. Demek ki $f$'nin bir $p$ sıfırında $e_p = \operatorname{ord}_p f$'dir. Bir kutupta $e_p = \operatorname{ord}_p(1/f) = -\operatorname{ord}_p f$'dir. @thm:cdiv-degree teoremini $0$'ın ve $\infty$'un liflerine uygularız.
 :::
 
-::: corollary cor:cdiv-one-pole (Tek bir basit kutup)
+::: corollary cor:cdiv-one-pole (Tek bir basit kutup) {lean="none: Mathlib has no morphism to P^1 from a function on a curve and no degree of morphisms of curves, so this corollary has no statement there"}
 Bir $f \in k(C)$'nin tek bir kutbu varsa ve bu kutbun mertebesi $1$ ise $f : C \to \mathbb{P}^1$ bir izomorfizmadır.
 :::
 
@@ -104,7 +104,7 @@ $C$ üzerindeki $D$ ve $E$ bölenleri, $D - E$ esas ise *doğrusal denktir* ve $
 
 @cor:cdiv-degree-zero gereğince denk bölenlerin derecesi aynıdır. Demek ki derece, çekirdeği $\operatorname{Cl}^0(C)$ olan örten bir $\operatorname{Cl}(C) \to \mathbb{Z}$ homomorfizmasıdır. @eq:cdiv-form-quotient gereğince $C \subseteq \mathbb{P}^n$'nin bütün hiperdüzlem kesitleri aynı sınıftadır ve derecesi $e$ olan bir form için $\operatorname{div} G \sim eH$'dir.
 
-::: proposition prop:cdiv-line-classes (Doğru üzerindeki sınıflar)
+::: proposition prop:cdiv-line-classes (Doğru üzerindeki sınıflar) {lean="none: Mathlib has no isomorphisms of smooth projective curves with P^1 and no degree map on the class group of P^1 as a curve"}
 Pürüzsüz bir projektif $C$ eğrisi için ancak ve ancak $C \cong \mathbb{P}^1$ ise $\operatorname{Cl}^0(C) = 0$'dır. Demek ki $\deg : \operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$ bir izomorfizmadır.
 :::
 

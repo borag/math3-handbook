@@ -1,7 +1,7 @@
 ---
 title: "Noktalarda patlatılmış düzlem üzerindeki eğriler"
 source: content/G7-algebraic-varieties/09-blowing-up/08-blw-classes.md
-source_hash: "c10f939c"
+source_hash: "ac8c9a83"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $p_1, \dots, p_r$, $\mathbb{P}^2$'nin farklı noktaları olsun ve $\sigma : S \to \mathbb{P}^2$, istisnai eğrileri $E_1, \dots, E_r$ olan, bu noktalardaki patlatma olsun. $S$ üzerindeki indirgenemez bir eğri, $E_i$'lerden biridir ya da indirgenemez bir düzlem eğrisinin öz dönüşüğüdür. Düzlem eğrilerinde olduğu gibi katlılıklara izin veririz. Demek ki *$S$ üzerinde bir eğri*, hepsi birden $0$ olmayan $\ge 0$ katsayılarla indirgenemez eğrilerin sonlu bir toplamıdır. Bir $F$ formunun öz dönüşüğü, indirgenemez çarpanlarının, her biri ortaya çıktığı kadar alınan, öz dönüşüklerinin toplamıdır.
 
-::: definition def:blw-class (Bir eğrinin sınıfı)
+::: definition def:blw-class (Bir eğrinin sınıfı) {lean="none: Mathlib has no strict transforms of plane curves on a blown-up plane, so their classes in Z^(r + 1) have no statement there"}
 $F$, derecesi $d$ ve katlılıkları $m_i = m_{p_i}(F)$ olan bir düzlem eğrisi olsun. $F$'nin öz dönüşüğü için **patlatılmış düzlem üzerinde sınıf** (class on a blown-up plane) $(d; m_1, \dots, m_r) \in \mathbb{Z}^{r + 1}$'dir. $E_i$'nin sınıfı, $i$ yerinde $-1$ olmak üzere, $(0; 0, \dots, -1, \dots, 0)$'dır. Eğrilerin bir toplamının sınıfı, sınıfların toplamıdır. İki sınıf için şöyle koyarız:
 $$ (d; m_1, \dots, m_r) \cdot (d'; m_1', \dots, m_r') = dd' - \sum_{i = 1}^r m_im_i' . $$ {#eq:blw-form}
 Bir eğrinin *öz kesişim sayısı*, eğrinin sınıfının kendisiyle bu çarpımının değeridir.
@@ -21,7 +21,7 @@ $$ (d; m_1, \dots, m_r) + \sum_i m_i(0; 0, \dots, -1, \dots, 0) = (d; 0, \dots, 
 
 $S$'nin her $q$ noktasının yakınında, $S$ üzerindeki bir $C$ eğrisinin, bir düzlemin yerel koordinatlarında bir $f$ denklemi vardır (@cor:blw-smooth-surface). $q$ yakınındaki denklemleri $f$ ve $g$ olan iki $C$ ve $D$ eğrisi için, düzlemdeki gibi, $i_q(C, D) = \dim_k \mathcal{O}_{S, q}/(f, g)$ koyarız.
 
-::: theorem thm:blw-classes (Ortak noktalar ve sınıflar)
+::: theorem thm:blw-classes (Ortak noktalar ve sınıflar) {lean="none: Mathlib has no curves on a blown-up plane with their intersection numbers, so the formula with the classes has no statement there"}
 $C$ ve $D$, $S$ üzerinde ortak bileşeni olmayan eğriler olsun. O zaman
 $$ \sum_{q \in S}i_q(C, D) = [C] \cdot [D] , $$ {#eq:blw-classes}
 olur; burada $[C]$ ve $[D]$ sınıflardır. Özel olarak $[C] \cdot [D] \ge 0$'dır ve ancak ve ancak $C$ ve $D$ ayrıksa $0$'dır.
@@ -42,7 +42,7 @@ $$ \sum_{q \in S}i_q(C, D) = \sum_{p \in \mathbb{P}^2}i_p(F, G) - \sum_i m_im_i'
 
 $E_i$ eğrisinin öz kesişim sayısı $-1$'dir.
 
-::: corollary cor:blw-negative (Hareket edemeyen eğriler)
+::: corollary cor:blw-negative (Hareket edemeyen eğriler) {lean="none: Mathlib has no curves on a blown-up plane with their classes, so this corollary has no statement there"}
 $C$, $S$ üzerinde $[C] \cdot [C] < 0$ olan indirgenemez bir eğri olsun. O zaman $C$, $S$ üzerinde sınıfı $[C]$ olan biricik eğridir.
 :::
 

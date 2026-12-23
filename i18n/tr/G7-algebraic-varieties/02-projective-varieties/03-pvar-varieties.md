@@ -1,7 +1,7 @@
 ---
 title: "Projektif varyeteler"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "539ff07f"
+source_hash: "be5b3b93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $z = 1$ düzlemindeki $y^2 = x^3 - x$ eğrisi ve onun noktalarını $0$ ile birl
 
 Koniler, $\mathbb{P}^n$ hakkındaki bir soruyu $\mathbb{A}^{n + 1}$ hakkındaki bir soruya dönüştürür ve bunu @thm:avar-dictionary cevaplayabilir.
 
-::: proposition prop:pvar-cone (İdealler ve koniler)
+::: proposition prop:pvar-cone (İdealler ve koniler) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. $J \ne S$ homojen bir idealse $V_{\mathrm{aff}}(J) = C(V(J))$'dir.
 2. $X$ boş olmayan bir projektif varyeteyse $I(X)$, $C(X)$ afin varyetesinin idealidir.
 :::
@@ -76,7 +76,7 @@ Bu kümeler kapalı kümelerin kurallarını sağlar. $V(1) = \emptyset$ ve $V(0
 
 Şimdi her $U_i$ parçasının iki topolojisi vardır: $\mathbb{P}^n$'nin bir alt kümesi olarak topolojisi ve $\varphi_i$ yoluyla $\mathbb{A}^n$'nin topolojisi. Bunlar aynıdır.
 
-::: proposition prop:pvar-pieces (Parçalar afin uzaydır)
+::: proposition prop:pvar-pieces (Parçalar afin uzaydır) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 $U_i$ standart afin parçası $\mathbb{P}^n$'de açıktır ve $\varphi_i : U_i \to \mathbb{A}^n$, Zariski topolojileri için bir homeomorfizmadır.
 :::
 

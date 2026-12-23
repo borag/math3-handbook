@@ -1,7 +1,7 @@
 ---
 title: "Bir varyetenin boyutu"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/02-vdim-definition.md
-source_hash: "8ebe2ffb"
+source_hash: "abaeedad"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $\mathbb{A}^1$ üzerinde kapalı kümeler doğru ve sonlu kümelerdir. Demek ki 
 
 $X$ afin ise $X$'in indirgenemez kapalı alt kümeleri $k[X]$'in asal ideallerine karşılık gelir ve sıra tersine döner (@thm:avar-dictionary). Demek ki $\dim X$, $k[X]$ halkasının [[krull-dimension|Krull boyutudur]].
 
-::: theorem thm:vdim-trdeg (Boyut ve fonksiyon cismi)
+::: theorem thm:vdim-trdeg (Boyut ve fonksiyon cismi) {lean="none: Mathlib has the Krull dimension and the transcendence degree, but no function field of a quasi-projective variety that would connect them, and no catenary property of these chains"}
 $X$ indirgenemez bir kuazi projektif varyete olsun.
 
 1. $X$'in boyutu, fonksiyon cisminin aşkınlık derecesidir: $\dim X = \operatorname{trdeg}_k k(X)$.
@@ -66,7 +66,7 @@ $X$ indirgenemez ve $Y \subsetneq X$ kapalı ise $\dim Y < \dim X$ olur (@exr:vd
 
 ## Çarpımlar ve koniler
 
-::: proposition prop:vdim-product (Bir çarpımın boyutu)
+::: proposition prop:vdim-product (Bir çarpımın boyutu) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, so the dimension of a product has no statement there"}
 $X$ ve $Y$ boş olmayan kuazi projektif varyeteler olsun. O zaman $\dim(X \times Y) = \dim X + \dim Y$ olur. $X$ ve $Y$ indirgenemez ise $X \times Y$ indirgenemezdir.
 :::
 
@@ -74,7 +74,7 @@ $X$ ve $Y$ boş olmayan kuazi projektif varyeteler olsun. O zaman $\dim(X \times
 $X$ ve $Y$ indirgenemez olsun ve $W, W' \subseteq X \times Y$ açık olsun ve boş olmasın. O zaman bazı $U, U' \subseteq X$ ve $V, V' \subseteq Y$ afin açık kümeleri için $W$, $U \times V$ ile, $W'$ de $U' \times V'$ ile kesişir. $P = (U \cap U') \times (V \cap V')$ kümesi boş değildir ve $U \times V$ ile $U' \times V'$ kümelerinin ikisi içinde de açıktır. Bunlar @thm:avar-product gereğince indirgenemezdir. Demek ki $W \cap P$ ve $W' \cap P$, indirgenemez $P$ kümesinin boş olmayan açık alt kümeleridir ve kesişirler. Bu nedenle $X \times Y$ indirgenemezdir. Boyut formülü @exr:vdim-product alıştırmasıdır.
 :::
 
-::: lemma lem:vdim-cone (Koninin boyutu)
+::: lemma lem:vdim-cone (Koninin boyutu) {lean="none: Mathlib does not compare the Krull dimension of the Zariski topology on P^n with that of the affine cone in k^(n + 1)"}
 $X \subseteq \mathbb{P}^n$ projektif bir varyete ve $C(X) \subseteq \mathbb{A}^{n + 1}$ onun afin konisi, yani $\{ 0 \}$ ile $X$'in noktalarına ait doğruların birleşimi olsun. O zaman $\dim C(X) = \dim X + 1$ olur.
 :::
 

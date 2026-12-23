@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz noktalar"
 source: content/G7-algebraic-varieties/06-plane-curves/04-pcrv-order.md
-source_hash: "ffd8dcd6"
+source_hash: "0972e683"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\operatorname{char} k \ne 2$ için $x^2 + y^2 = 1$ çemberini $(1, 0)$ noktasının yakınında ele alın. $y$ ve $x - 1$ fonksiyonlarının ikisi de orada sıfırdır. Çember üzerinde $(x - 1)(x + 1) = -y^2$'dir. Demek ki $x - 1$, $y^2$ ile yerel halkanın $-1/(x + 1)$ tersinir elemanının çarpımıdır ve sıfır kümesi teğet doğrudur. Pürüzsüz bir noktada her fonksiyon bu yolla tek bir fonksiyonla karşılaştırılabilir.
 
-::: theorem thm:pcrv-dvr (Pürüzsüz bir noktadaki yerel halka)
+::: theorem thm:pcrv-dvr (Pürüzsüz bir noktadaki yerel halka) {lean="none: Mathlib has discrete valuation rings, but no local ring of a plane curve at a smooth point to compare with them"}
 $F$, $k[x, y, z]$ içinde sabit olmayan bir form ya da $f$, $k[x, y]$ içinde sabit olmayan bir polinom olsun ve katlı çarpanı olmasın. $C$, $V(F)$ ya da $V(f)$ varyetesi ve $p$, $C$'nin pürüzsüz bir noktası olsun. O zaman $\mathcal{O}_{C, p}$ yerel halkası bir ayrık değerleme halkasıdır. $p$'den geçen, teğet doğru dışındaki her doğrunun denklemi bir yerel üreteçtir.
 :::
 
@@ -24,7 +24,7 @@ $\ell = \alpha x + \beta y$, $f_1 = 0$ teğeti olmayan bir doğrunun denklemi ol
 
 $\operatorname{ord}_p$, $\mathcal{O}_{C, p}$'nin değerlemesi olsun ve $\operatorname{ord}_p(0) = \infty$ koyun. $t$ bir yerel üreteçse $\operatorname{ord}_p(g) = n$, $u(p) \ne 0$ olmak üzere $g = ut^n$ demektir. $\operatorname{ord}_p(g)$'ye $g$'nin $p$'deki *mertebesi* deriz. Bir çarpımda mertebeler toplanır. Bir form $C$ üzerinde bir fonksiyon değildir, ama onun da bir mertebesi vardır.
 
-::: definition def:pcrv-order (Bir formun mertebesi)
+::: definition def:pcrv-order (Bir formun mertebesi) {lean="none: Mathlib has no local ring of a plane curve at a smooth point as a discrete valuation ring, so the order of a form has no statement there"}
 $F$, katlı çarpanı olmayan bir eğri ve $p$, $C = V(F)$'nin pürüzsüz bir noktası olsun. $G \in k[x, y, z]$, $0$ ya da derecesi $e$ olan bir form olsun. $G$'nin $p$'deki *mertebesi*, $L$ doğrusal formu $L(p) \ne 0$ sağlamak üzere, $\operatorname{ord}_p(G) = \operatorname{ord}_p(G/L^e)$'dir.
 :::
 
@@ -40,7 +40,7 @@ $\operatorname{char} k \ne 2$ ve $F = y^2z - x^3 + xz^2$, yani $y^2 = x^3 - x$'i
 
 Her noktada, tekil bir noktada da, denklemi bir doğruya kısıtlayabiliriz.
 
-::: proposition prop:pcrv-lines (Bir noktadan geçen doğrular)
+::: proposition prop:pcrv-lines (Bir noktadan geçen doğrular) {lean="none: Mathlib has no restriction of a form to a line of P^2 with the order of its zero, so the comparison with the multiplicity has no statement there"}
 $F$, derecesi $d$ olan bir eğri, $p \in \mathbb{P}^2$ ve $L$, $p$'den geçen bir doğru olsun. $L$, $F$'nin bir bileşeni değilse $r$, $F|_L$ formunun $p$'deki sıfırının mertebesi olsun, $F(p) \neq 0$ ise $r = 0$ olsun.
 
 1. $L$, $F$'nin bir bileşeni değilse $m_p(F) \le r \le d$'dir. Ancak ve ancak $L$, $F$'nin $p$'deki bir teğet doğrusu değilse $r = m_p(F)$ olur.

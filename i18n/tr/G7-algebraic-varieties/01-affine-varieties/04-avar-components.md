@@ -1,7 +1,7 @@
 ---
 title: "Bileşenler"
 source: content/G7-algebraic-varieties/01-affine-varieties/04-avar-components.md
-source_hash: "385b045f"
+source_hash: "62951c18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\mathbb{A}^n$ içinde, sabit olmayan bir $f \in k[x_1, \dots, x_n]$ polinomu i�
 
 $k[x_1, \dots, x_n]$ halkası bir tek türlü çarpanlama bölgesidir (A4, @cor:pring-z-ufd). Demek ki bir $c \neq 0$ sabiti, $e_i \geq 1$ üsleri ve hiçbir ikisi sabit bir çarpan farkıyla aynı olmayan indirgenemez $f_i$ polinomları için $f = c\,f_1^{e_1} \cdots f_r^{e_r}$'dir.
 
-::: proposition prop:avar-hypersurface (Bir hiperyüzeyin bileşenleri)
+::: proposition prop:avar-hypersurface (Bir hiperyüzeyin bileşenleri) {lean="none: the components of a hypersurface from the factorization of f need the Nullstellensatz for principal ideals and unique factorization in k[x_1, ..., x_n], which Mathlib does not combine"}
 $f = c\,f_1^{e_1} \cdots f_r^{e_r}$ yukarıdaki gibi olsun.
 
 1. $V(f)$'nin bileşenleri $V(f_1), \dots, V(f_r)$'dir. Bunlar birbirinden farklıdır ve $I(V(f_i)) = (f_i)$'dir.

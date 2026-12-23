@@ -1,7 +1,7 @@
 ---
 title: "Schubert varyeteleri"
 source: content/G7-algebraic-varieties/10-grassmannians/06-grsm-schubert.md
-source_hash: "4be09378"
+source_hash: "dd226817"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bu bayrağı sabit tutalım. $W \in \mathrm{Gr}(r, n)$ için $\dim (W \cap E_i)$
 $0 < r < n$ olsun ve $I \subset \{ 0, \dots, n - 1 \}$'in $r$ elemanı olsun. $W \cap E_i \ne W \cap E_{i + 1}$ olan $i$ sayılarının $I$'nın elemanları olduğu bütün $W \in \mathrm{Gr}(r, n)$'lerin $C_I$ kümesine **Schubert hücresi** (Schubert cell) denir. $C_I$'nın $\mathrm{Gr}(r, n)$ içindeki $X_I$ kapanışına bir **Schubert varyetesi** (Schubert variety) denir.
 :::
 
-::: theorem thm:grsm-cells (Grassmann varyetesinin hücreleri)
+::: theorem thm:grsm-cells (Grassmann varyetesinin hücreleri) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}
 $0 < r < n$ olsun ve $I = \{ i_1 < \dots < i_r \}$, $\{ 0, \dots, n - 1 \}$'in bir alt kümesi olsun.
 
 1. $W \in C_I$ ancak ve ancak $W$'nin indirgenmiş basamak matrisinin pivotları $I$ sütunlarında ise doğrudur. $C_I$ hücresi $G_I$ haritasının kapalı bir alt kümesidir. $d(I)$, $i \in I$, $j \notin I$ ve $i < j$ olan $(i, j)$ ikililerinin sayısı olmak üzere $\mathbb{A}^{d(I)}$'ya izomorftur.
@@ -74,7 +74,7 @@ Bir $L$ doğrusunun hücresi, $L$'nin bu bayrağa göre nasıl durduğunu söyle
 
 Son sütun için kapanışlar gerekir. İki kümenin elemanları da artan sırada olmak üzere, bütün $l$'ler için $j_l \ge i_l$ ise $J \ge I$ yazın. $\{ 0, 1, 2, 3 \}$'ün iki elemanlı alt kümeleri için bu, büyük kümeler aşağıda olmak üzere, @fig:grsm-cells içindeki sıralamadır.
 
-::: proposition prop:grsm-closure (Hücrelerin kapanışları)
+::: proposition prop:grsm-closure (Hücrelerin kapanışları) {lean="none: Mathlib has no Zariski topology on the Grassmannian, so the closures of the Schubert cells have no statement there"}
 1. Her $I$ kümesi için $J \ge I$ olan $C_J$ hücrelerinin birleşimi $\mathrm{Gr}(r, n)$ içinde kapalıdır. Bu birleşim, $J \ge I$'yı sağlamayan bütün $J$'ler için $p_J = 0$ olan noktalardan oluşur. $X_I$'yı içerir.
 2. $\mathrm{Gr}(2, 4)$ için bu birleşim $X_I$'ya eşittir.
 :::
