@@ -29,7 +29,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, N1 Analiz kitabını bitirmiş ikinci sınıf üniversite öğrencileri içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı analizi öğrenmek isteyen yetişkinler için de yazılmıştır. İkinci yılın ilk kitabıdır. N4 Adi Diferansiyel Denklemler, N5 Karmaşık Analiz ve G1 Topoloji bu kitaptan başlar. N6 Ölçü ve İntegral ile N7 Fonksiyonel Analiz ise onu sürekli kullanır.
+Kitap, N1 Analiz kitabını bitirmiş ikinci sınıf üniversite öğrencileri içindir. Kendi başına öğrenen ve matematiğin geri kalanının kullandığı analizi öğrenmek isteyen yetişkinler için de yazılmıştır. İkinci yılın ilk kitabıdır. N4 Adi Diferansiyel Denklemler, N5 Karmaşık Analiz ve G1 Topoloji bu kitaptan başlar. N6 Ölçü ile N7 Fonksiyonel Analiz ise onu sürekli kullanır.
 
 N1'in tamamına ve F1 İspatlar kitabındaki şu konulara ihtiyacınız var: niceleyiciler, kümeler ve fonksiyonlar, denklik bağıntıları ve sayılabilir kümeler. Çoğu okuyucu N2 Çok Değişkenli Analiz ve A1 Doğrusal Cebir kitaplarını de bilir. Bunlar yardımcı olur ama kitap onlara gerek duymaz. Başlığında N2 ya da A1 adı geçen bir kısım iki kitabı birbirine bağlar ve onu atlayabilirsiniz. Bu kısımların dışında metin, neyi kullandığını sade sözlerle söyler. Örneğin vektör uzayı, bir toplama ve gerçek sayılarla bir ölçeklemesi olan ve olağan kurallara uyan bir kümedir. Önce @sec:n3-are-you-ready kısmındaki testi çözün. Yaklaşık 40 dakika sürer. Her cevap, o becerinin öğretildiği N1 ya da F1 kısmının adını verir. Böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler.
 
@@ -73,5 +73,5 @@ Kitabı sırayla okuyabilirsiniz. Bölüm 1 ile 7 arası çekirdektir ve her yol
 - N4 Adi Diferansiyel Denklemler kitabına: çekirdek, sonra Bölüm 8, 10 ve 11.
 - N5 Karmaşık Analiz kitabına: çekirdek, sonra Bölüm 10 ve 14.
 - G1 Topoloji kitabına: çekirdek, sonra Bölüm 9, 10 ve 14.
-- N6 Ölçü ve İntegral ile N7 Fonksiyonel Analiz kitaplarına: çekirdek, sonra Bölüm 8, 9, 12 ve 13.
+- N6 Ölçü ile N7 Fonksiyonel Analiz kitaplarına: çekirdek, sonra Bölüm 8, 9, 12 ve 13.
 - Bir dönemlik ders: Bölüm 1 ile 8 arası, 10 ve 14.

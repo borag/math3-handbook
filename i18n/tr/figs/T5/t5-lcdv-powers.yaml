@@ -1,0 +1,6 @@
+# The labels of figs/T5/t5-lcdv-powers.py in Turkish.
+'$v\text{ even}$': '$v\text{ çift}$'
+'$v\text{ odd}$': '$v\text{ tek}$'
+'$\text{level }1$': '$\text{düzey }1$'
+'$\text{level }2$': '$\text{düzey }2$'
+'$\text{level} \geq 3$': '$\text{düzey} \geq 3$'

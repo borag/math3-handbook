@@ -1,0 +1,7 @@
+# The labels of figs/T5/t5-lhmk-induction.py in Turkish.
+'rank $n$': 'rank $n$'
+'rank $n - 1$': 'rank $n - 1$'
+'the places $v \in S$': '$v \in S$ yerleri'
+'all other places': 'öteki bütün yerler'
+'$g$ represents $c_v$, and $c \in c_v\mathbb{Q}_v^{\times 2}$': '$g$, $c_v$''yi temsil eder ve $c \in c_v\mathbb{Q}_v^{\times 2}$'
+'$g$ has a zero, and $c$ is free': '$g$''nin bir sıfırı var, $c$ serbest'

@@ -1,0 +1,13 @@
+# The labels of figs/T5/t5-lhmk-decision.py in Turkish.
+'Do all $a_i$ have the same sign?': 'Bütün $a_i$ aynı işaretli mi?'
+'yes': 'evet'
+'no zero at $v = \infty$': '$v = \infty$ için sıfır yok'
+'no': 'hayır'
+'at each prime': 'her asalda'
+'$-d(Q)$ is a square': '$-d(Q)$ bir kare'
+'zero exactly if true': 'doğruysa sıfır, değilse yok'
+'one place is free': 'bir yer serbest'
+'$d(Q) \neq 1$ or $\varepsilon_p = (-1, -1)_p$': '$d(Q) \neq 1$ ya da $\varepsilon_p = (-1, -1)_p$'
+'no condition': 'koşul yok'
+'always a zero': 'her zaman sıfır var'
+'check $p = 2$ and the primes $p \mid a_1 \cdots a_n$': '$p = 2$ ve $p \mid a_1 \cdots a_n$ asallarını kontrol edin'

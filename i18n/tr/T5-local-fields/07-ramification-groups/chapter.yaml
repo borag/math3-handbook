@@ -1,0 +1,9 @@
+title: "Dallanma grupları"
+budget: 40
+concepts: [ramification-group, wild-inertia-group, ramification-break, herbrand-function, upper-numbering, hasse-arf-theorem]
+figures: [t5-lrmg-opening, t5-lrmg-chain, t5-lrmg-orders, t5-lrmg-herbrand, t5-lrmg-subquotient, t5-lrmg-cyclotomic, t5-lrmg-s3, t5-lrmg-norm, t5-lrmg-polygon]
+sources: [serre1979, neukirch1999, hilbert1894a, herbrand1931, hasse1930, arf1940, abbessaito2002, mathlib2026]
+source: content/T5-local-fields/07-ramification-groups/chapter.yaml
+source_hash: "26e58db0"
+translator: agent:tr-claude-opus-5-6-2026-12
+reviewed_by: ""

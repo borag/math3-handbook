@@ -38,8 +38,8 @@ Beş kitap, her biri kendi sırası ve zevkiyle, bu kitabın konularının büy�
 
 - D. A. Marcus, *Number Fields*, bu kitaba en yakın olanıdır. Fermat'nın son teoreminden başlar ve birçok alıştırması sizi küçük adımlarla bütün teorilerin içinden geçirir.
 - I. Stewart ve D. Tall, *Algebraic Number Theory and Fermat's Last Theorem*, daha az cebir ister. Kummer teoremini ispatlar, sonra Wiles'ın ispatının hikâyesini anlatır.
-- J. Neukirch, *Algebraic Number Theory*, bütün bu teoriyi değerlemelerle, daha yüksek bir noktadan yeniden ele alır ve sınıf cisimleri teorisine ve L-fonksiyonlarına geçer.
-- D. A. Cox, *Primes of the Form* $x^2 + ny^2$, Bölüm 8'i önce daha fazla cins teorisiyle, sonra da sınıf cisimleri teorisi ve karmaşık çarpımla sürdürür.
+- J. Neukirch, *Algebraic Number Theory*, bütün bu teoriyi değerlemelerle, daha yüksek bir noktadan yeniden ele alır ve sınıf cismi teorisine ve L-fonksiyonlarına geçer.
+- D. A. Cox, *Primes of the Form* $x^2 + ny^2$, Bölüm 8'i önce daha fazla cins teorisiyle, sonra da sınıf cismi teorisi ve karmaşık çarpımla sürdürür.
 - L. C. Washington, *Introduction to Cyclotomic Fields*, Bölüm 9'u Kummer ölçütü, $p$-adik L-fonksiyonları ve siklotomik cisimlerin sınıf gruplarıyla sürdürür.
 
 Kendi notlarınızı, aklınızda bir soruyla yeniden okuyun. Her teorem $\mathbb{Z}$'nin hangi olgusunu genişletir ve olgu geçersiz olduğunda onun yerini ne alır? Sayılar artık tek bir biçimde asalların çarpımı değildir, ama idealler öyledir. Birimler artık yalnızca $1$ ve $-1$ değildir, ama logaritmaları bir kafes oluşturur.
