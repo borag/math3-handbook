@@ -1,7 +1,7 @@
 ---
 title: "Kesişim sayısı"
 source: content/G7-algebraic-varieties/07-bezout-theorem/02-bzt-number.md
-source_hash: "3309aa22"
+source_hash: "450f503c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir doğru için sayıyı zaten biliyoruz. $f = y$ ve $p = (a, 0)$ olsun. O zama
 $$ i_{(a, 0)}(y, g) = \text{şu polinomun sıfırının mertebesi: } g(x, 0) \text{, şu noktada: } x = a , $$ {#eq:bzt-line}
 ve $g(x, 0) = 0$ ise bu, $\infty$'dur. Bir koordinat değişikliğinden sonra bu, keyfî bir doğru için @prop:pcrv-lines önermesindeki sayıdır.
 
-::: proposition prop:bzt-finite (Sayının ne zaman sıfır ya da sonsuz olduğu)
+::: proposition prop:bzt-finite (Sayının ne zaman sıfır ya da sonsuz olduğu) {lean="none: the Lean files define the intersection number as a dimension over k, but its finiteness needs the Nullstellensatz for the ideal (f, g) in the local ring, which Mathlib does not give as a short proof"}
 $F$ ve $G$, $k[x, y, z]$ içinde sıfırdan farklı formlar ve $p \in \mathbb{P}^2$ olsun.
 
 1. Ancak ve ancak $F(p) \ne 0$ ya da $G(p) \ne 0$ ise $i_p(F, G) = 0$ olur.

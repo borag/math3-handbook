@@ -1,7 +1,7 @@
 ---
 title: "Örtüler"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/09-cdiv-hurwitz.md
-source_hash: "c615357f"
+source_hash: "18177296"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\varphi : C \to C'$, eğrilerin sabit olmayan bir morfizması olsun. İki cinsi
 
 Bu kısımda $\operatorname{char} k = 0$'dır. $\omega = f \, ds$, $C'$ üzerinde bir rasyonel diferansiyel olsun. $\varphi^*\omega = \varphi^*f \cdot d(\varphi^*s)$ koyarız. Bu, $f$ ve $s$'ye bağlı değildir. Bunu görmek için $k(C')$'yi $k(C)$'nin bir alt cismi olarak ele alın. $s \in k(C')$ sabit değilse ve $g \in k(C')$ ise $g$, $k(s)$ üzerinde cebirseldir. $g$'nin minimal polinomu, $h \in k(C')$ olmak üzere $dg = h \, ds$ verir ve bu, $C'$ üzerinde de $C$ üzerinde de aynı hesaptır.
 
-::: lemma lem:cdiv-pullback-order (Bir geri çekmenin mertebesi)
+::: lemma lem:cdiv-pullback-order (Bir geri çekmenin mertebesi) {lean="none: Mathlib has no pullbacks of rational differentials along morphisms of curves, so this formula for the order has no statement there"}
 $\operatorname{char} k = 0$ olsun ve $\varphi : C \to C'$, eğrilerin sabit olmayan bir morfizması olsun. $p \in C$, $q = \varphi(p)$ olsun ve $\omega \ne 0$, $C'$ üzerinde bir rasyonel diferansiyel olsun. O zaman
 $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega + e_p - 1 . $$ {#eq:cdiv-pullback-order}
 :::
@@ -21,7 +21,7 @@ $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega 
 $s$, $q$'da bir yerel üreteç ve $\omega = f \, ds$ olsun. $t$, $p$'de bir yerel üreteç ve $e = e_p$ olsun. O zaman $c \ne 0$ ile $\varphi^*s = ct^e + \dots$'dır ve @lem:cdiv-uniformizer-differential gereğince $d(\varphi^*s) = (ect^{e - 1} + \dots)dt$'dir. $k$'de $e \ne 0$ olduğundan bu diferansiyelin mertebesi $e - 1$'dir. @eq:cdiv-order-pullback gereğince de $\operatorname{ord}_p\varphi^*f = e \operatorname{ord}_qf$'dir.
 :::
 
-::: theorem thm:cdiv-hurwitz (Hurwitz formülü)
+::: theorem thm:cdiv-hurwitz (Hurwitz formülü) {lean="none: Mathlib has no ramification of morphisms of smooth projective curves and no degree of canonical divisors, so the Hurwitz formula has no statement there"}
 $\operatorname{char} k = 0$ olsun ve $\varphi : C \to C'$, pürüzsüz projektif eğrilerin, derecesi $n$ olan, sabit olmayan bir morfizması olsun. O zaman $\varphi$ yalnızca sonlu sayıda noktada dallanmıştır ve
 $$ 2g(C) - 2 = n \, (2g(C') - 2) + \sum_{p \in C}(e_p - 1) . $$ {#eq:cdiv-hurwitz}
 :::

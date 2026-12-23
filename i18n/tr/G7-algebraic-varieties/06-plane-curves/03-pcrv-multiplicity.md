@@ -1,7 +1,7 @@
 ---
 title: "Katlılık ve teğetler"
 source: content/G7-algebraic-varieties/06-plane-curves/03-pcrv-multiplicity.md
-source_hash: "749745a0"
+source_hash: "8d1bd535"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $(x^2 + y^2)^2 + 3x^2y = y^3$ eğrisi ve üç katlı noktadaki üç teğet doğr
 
 ## Koordinatlardan bağımsızlık
 
-::: proposition prop:pcrv-invariant (Katlılık ve koordinatlar)
+::: proposition prop:pcrv-invariant (Katlılık ve koordinatlar) {lean="none: the Lean files state the multiplicity in one affine piece, but the independence of the piece and of the coordinates needs the multiplicity under linear changes of variables, which Mathlib does not have"}
 $F \in S$ sıfırdan farklı bir form ve $p \in \mathbb{P}^2$ olsun.
 
 1. $m_p(F)$ sayısı ve $p$'deki teğet doğrular, katlılıklarıyla birlikte, onları hesaplamak için kullanılan afin parçaya bağlı değildir.
@@ -70,7 +70,7 @@ Son adım $F(sa + w) = \sum_j s^{d - j} f_j(w)$ eşitliğini kullanır. Bu, $F$ 
 
 Yerel halka, katlılığın koordinatlara bağlı olmadığının ikinci bir ispatını verir.
 
-::: proposition prop:pcrv-local-ring (Yerel halkanın katlılığı)
+::: proposition prop:pcrv-local-ring (Yerel halkanın katlılığı) {lean="none: Mathlib has no Hilbert-Samuel multiplicity of a local ring, so the multiplicity e(A) has no statement there"}
 $f \in k[x, y]$ sıfırdan farklı ve $f(p) = 0$ olsun. O zaman $m_p(f)$, $A = \mathcal{O}_{\mathbb{A}^2, p}/(f)$ yerel halkasının $e(A)$ katlılığıdır. $f$'nin katlı çarpanı yoksa $A$, $V(f)$ varyetesinin $p$'deki yerel halkasıdır.
 :::
 
@@ -80,7 +80,7 @@ $p$'yi orijine taşıyın. @prop:mrat-local-ring gereğince $\mathcal{O}_{\mathb
 
 @lem:hsam-lowest-form gereğince $A$'nın ilişkili dereceli halkası $k[x, y]/(f_m)$'dir. Demek ki yerel halka teğet doğruları da bilir.
 
-::: proposition prop:pcrv-simple (Basit ve pürüzsüz noktalar)
+::: proposition prop:pcrv-simple (Basit ve pürüzsüz noktalar) {lean="none: Mathlib has no local ring of a plane curve at a point and no components through a point, so the equivalence of the three conditions has no statement there"}
 $F$, derecesi $d$ olan bir eğri ve $p \in V(F)$ olsun. Aşağıdakiler denktir.
 
 1. $m_p(F) = 1$.

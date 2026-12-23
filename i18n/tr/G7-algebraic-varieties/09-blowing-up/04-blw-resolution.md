@@ -1,7 +1,7 @@
 ---
 title: "Düzlem eğrilerinin çözülmesi"
 source: content/G7-algebraic-varieties/09-blowing-up/04-blw-resolution.md
-source_hash: "054cfa2f"
+source_hash: "92d65d72"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Burada $x$, $f$'yi bölmez, dolayısıyla $x$, $\mathcal{O}$'da bir sıfır böl
 $$ \mathcal{O}_q = k[x, y_1]_{(x, y_1 - c)}/(f_1) $$
 $f_1$ öz dönüşüğünün $q$'daki yerel halkası olsun.
 
-::: lemma lem:blw-ring (Öz dönüşüğün halkası)
+::: lemma lem:blw-ring (Öz dönüşüğün halkası) {lean="none: Mathlib has no local ring of a plane curve at a point with the ring of its strict transform, so these dimensions have no statement there"}
 1. $\mathcal{O}$ üzerindeki $\mathcal{O}_1$ modülünü $1, y_1, \dots, y_1^{m - 1}$ üretir.
 2. Öz dönüşüğün orijinin üzerindeki bütün noktaları birinci haritadadır. $\mathcal{O}_1$'in maksimal ideallerindeki yerelleştirmeleri, bu $q$ noktalarının $\mathcal{O}_q$ halkalarıdır.
 3. $\dim_k \mathcal{O}_1/\mathcal{O} = m(m - 1)/2$ ve $\dim_k \mathcal{O}_1/x\mathcal{O}_1 = m$'dir.
@@ -47,7 +47,7 @@ $\mathcal{O}$, katlı çarpanı olmayan bir düzlem eğrisinin $p$'deki yerel ha
 
 Sayı yalnızca $\mathcal{O}$ halkasına bağlıdır. $p$ pürüzsüz bir nokta ise $\mathcal{O}$ bir ayrık değerleme halkasıdır (@thm:pcrv-dvr) ve $\delta(p) = 0$'dır.
 
-::: lemma lem:blw-delta-finite (Sayı sonludur)
+::: lemma lem:blw-delta-finite (Sayı sonludur) {lean="none: Mathlib has the finiteness of the integral closure only for some classes of rings, not for the local ring of a plane curve at a point"}
 $\mathcal{O}$ üzerindeki $\mathcal{O}'$ modülü sonlu üreteçlidir ve $\delta(p)$ sonludur.
 :::
 
@@ -58,7 +58,7 @@ $\mathcal{O}'$ halkası, $R/(g_i)$ halkalarının $k(C_i)$ cisimleri içindeki t
 $$ \dim \mathcal{O}'/\mathcal{O} = \dim h\mathcal{O}'/h\mathcal{O} \le \dim \mathcal{O}/h\mathcal{O} < \infty . $$
 :::
 
-::: proposition prop:blw-delta (Bir patlatma $\delta$'yı azaltır)
+::: proposition prop:blw-delta (Bir patlatma $\delta$'yı azaltır) {lean="none: Mathlib has no strict transform of a plane curve with the delta invariants of its points, so this formula has no statement there"}
 $p$, katlı çarpanı olmayan bir düzlem eğrisi üzerinde katlılığı $m$ olan bir nokta olsun. O zaman
 $$ \delta(p) = \frac{m(m - 1)}{2} + \sum_q \delta(q) , $$ {#eq:blw-delta}
 olur; burada $q$, öz dönüşüğün $p$'nin üzerindeki noktalarını dolaşır. Özel olarak $\delta(p) = 0$ ancak ve ancak $p$ pürüzsüz bir nokta ise geçerlidir.
@@ -70,13 +70,13 @@ olur; burada $q$, öz dönüşüğün $p$'nin üzerindeki noktalarını dolaşı
 
 ## Süreç durur
 
-::: definition def:blw-resolution (Çözülme)
+::: definition def:blw-resolution (Çözülme) {lean="none: Mathlib has no finite morphisms of projective curves and no smooth points of curves as varieties, so resolutions have no statement there"}
 $C$ ve $C'$, saf boyutu $1$ olan projektif varyeteler ve $C'$ pürüzsüz olsun. Sonlu bir $\nu : C' \to C$ morfizması, $C$'nin pürüzsüz noktalarının kümesi üzerinde bir izomorfizmaysa ona $C$ **eğrinin tekilliklerinin çözülmesi** (resolution of singularities of a curve) denir.
 :::
 
 $F$, $\mathbb{P}^2$ içinde katlı çarpanı olmayan bir eğri olsun. $S_0 = \mathbb{P}^2$ ve $C^{(0)} = V(F)$ koyun. $C^{(i)} \subseteq S_i$'nin bir $p_i$ tekil noktası olduğu sürece, $S_{i + 1}$, $S_i$'nin $p_i$'deki patlatması ve $C^{(i + 1)}$, $C^{(i)}$'nin öz dönüşüğü olsun. @cor:blw-smooth-surface gereğince $S_i$'nin her noktasının, bir düzlemin açık bir alt kümesi olan bir komşuluğu vardır. Demek ki $C^{(i)}$'nin bir noktasının katlılığı ve $\delta$'sı anlamlıdır. İkisi de yalnızca $C^{(i)}$'nin o noktadaki yerel halkasına bağlıdır (@prop:pcrv-local-ring).
 
-::: theorem thm:blw-resolution (Düzlem eğrilerinin çözülmesi)
+::: theorem thm:blw-resolution (Düzlem eğrilerinin çözülmesi) {lean="none: Mathlib has no blow-ups of plane curves and no delta invariant of their points, so the resolution of plane curves has no statement there"}
 $F$, herhangi bir karakteristikteki cebirsel kapalı bir cisim üzerinde, $\mathbb{P}^2$ içinde katlı çarpanı olmayan bir eğri olsun.
 
 1. Süreç durur: bir $N$ için $C^{(N)}$ eğrisi pürüzsüzdür.
@@ -98,7 +98,7 @@ $F$ indirgenemezse $C^{(N)}$, fonksiyon cismi $V(F)$'ninkiyle aynı olan, indirg
 
 ## Çift katlı noktalar
 
-::: proposition prop:blw-double ($A_n$ tipi $A_{n - 2}$ olur)
+::: proposition prop:blw-double ($A_n$ tipi $A_{n - 2}$ olur) {lean="none: Mathlib has no strict transforms of plane curves and no types A_n of double points, so this statement is not there"}
 $\operatorname{char} k \ne 2$ olsun ve $p$, bir düzlem eğrisinin $A_n$ tipinde bir noktası olsun. $p$'nin üzerinde öz dönüşüğün, $n = 1$ ise iki noktası, $n \ge 2$ ise tek bir noktası vardır. $n \le 2$ ise bu noktalar pürüzsüzdür. $n \ge 3$ ise noktanın tipi $A_{n - 2}$'dir. $\delta(p)$ sayısı $(n + 1)/2$'nin tam kısmıdır ve bu, $p$'nin üzerindeki patlatmaların sayısıdır da.
 :::
 

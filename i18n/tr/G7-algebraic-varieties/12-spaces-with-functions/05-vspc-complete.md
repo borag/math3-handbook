@@ -1,7 +1,7 @@
 ---
 title: "Tamlık"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/05-vspc-complete.md
-source_hash: "fa75287d"
+source_hash: "00a151d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bölüm 3'ün tanımı yalnızca çarpımları gerektirir, dolayısıyla her varyete için geçerlidir. Her $Y$ varyetesi için $X \times Y \to Y$ izdüşümü kapalı kümeleri kapalı kümelere gönderiyorsa $X$ varyetesi *tamdır*. $Y$ afin varyetelerini test etmek yeter: $Y$'nin bir alt kümesinin, bir afin açık örtünün her kümesiyle kesişimi o kümede kapalı ise alt küme kapalıdır. Demek ki kuazi projektif $X$ için bu eski tanımdır ve projektif varyeteler tamdır (@thm:mrat-complete).
 
-::: proposition prop:vspc-complete (Tam varyetelerin görüntüleri)
+::: proposition prop:vspc-complete (Tam varyetelerin görüntüleri) {lean="none: Mathlib has no complete varieties as spaces with functions, so their closed subsets and images have no statement there"}
 $X$ bir tam varyete olsun.
 
 1. $X$'in her kapalı alt kümesi tamdır.
@@ -34,7 +34,7 @@ Heisuke Hironaka, boyutu $3$ olan, tam ve pürüzsüz, projektif olmayan varyete
 
 Pürüzsüz eğriler için hiçbir fark yoktur.
 
-::: proposition prop:vspc-curves (Tam ve pürüzsüz eğriler projektiftir)
+::: proposition prop:vspc-curves (Tam ve pürüzsüz eğriler projektiftir) {lean="none: Mathlib has no complete varieties as spaces with functions and no smooth projective curves as such varieties, so this statement is not there"}
 $C$, boyutu $1$ olan, indirgenemez, pürüzsüz bir tam varyete olsun. O zaman $C$ pürüzsüz bir projektif eğriye izomorftur.
 :::
 

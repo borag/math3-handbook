@@ -1,7 +1,7 @@
 ---
 title: "Regüler fonksiyonlar"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/02-mrat-regular.md
-source_hash: "1a7d09b7"
+source_hash: "b08f3b95"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Regüler fonksiyonların toplamları ve çarpımları regülerdir, dolayısıyla
 
 $\mathbb{A}^n = U_0$'ın bir alt kümesi üzerinde formların yerine polinomları kullanabiliriz. Orada $G/H$'nin değeri, $G(1, x_1, \dots, x_n)/H(1, x_1, \dots, x_n)$ oranının değeridir. Tersine, homojenleştirip $x_0$'ın bir kuvvetiyle çarptığımızda polinomların bir $g/h$ oranı, aynı dereceden formların bir oranı olur. Aynısı öteki $U_i$ parçalarında da geçerlidir.
 
-::: lemma lem:mrat-continuous (Regüler fonksiyonların sıfırları ve eşitliği)
+::: lemma lem:mrat-continuous (Regüler fonksiyonların sıfırları ve eşitliği) {lean="none: Mathlib has no regular functions on quasi-projective varieties, so their zero sets and their equality on dense sets have no statement there"}
 $X$ kuazi projektif bir varyete ve $f, g \in \mathcal{O}_X(X)$ olsun. $f$'nin sıfır kümesi $X$ içinde kapalıdır. $X$'in yoğun bir alt kümesi üzerinde $f = g$ ise $f = g$ olur.
 :::
 
@@ -38,7 +38,7 @@ $X$'in bir alt kümesi, bir açık örtünün her kümesiyle kesişimi orada kap
 
 Artık bir $X$ afin varyetesi için iki tür fonksiyonumuz var: Bölüm 1'in, $k[X]$'i oluşturan polinom fonksiyonları ve regüler fonksiyonlar. Regüler fonksiyon tanımı birçok farklı orana izin verir. Sonraki teorem, bunların toplamda yeni bir şey getirmediğini söyler.
 
-::: theorem thm:mrat-affine-regular (Bir afin varyete üzerindeki regüler fonksiyonlar)
+::: theorem thm:mrat-affine-regular (Bir afin varyete üzerindeki regüler fonksiyonlar) {lean="none: Mathlib has no regular functions on a principal open set of an affine variety as sets of points, so their description by b/a^m is not there"}
 $X \subseteq \mathbb{A}^n$ bir afin varyete ve $a \in k[X]$ olsun. $D(a)$ esas açık kümesi üzerindeki bir fonksiyon, ancak ve ancak $b \in k[X]$ ve $m \ge 0$ olmak üzere $b/a^m$ biçimindeyse regülerdir. Demek ki $\mathcal{O}_X(D(a)) = k[X]_a$ ve özel olarak $\mathcal{O}_X(X) = k[X]$ olur.
 :::
 
@@ -80,7 +80,7 @@ $g, h \in k[X]$ olmak üzere tek başına hiçbir $g/h$ oranı $f$'yi $U$'nun ta
 
 Bazen yalnızca bir noktanın yakınındaki davranış önemlidir. Her biri $p$'nin bir açık komşuluğu üzerinde verilen iki regüler fonksiyon, $p$'nin bir komşuluğu üzerinde çakışıyorsa *$p$'nin yakınında eşittir*. $p$'nin yakınındaki fonksiyonların sınıfları bir $\mathcal{O}_{X,p}$ halkası oluşturur. $p$'deki değeri $0$ olan sınıflar bir $\mathfrak{m}_p$ ideali oluşturur. $\mathfrak{m}_p$'nin dışındaki her sınıf tersinirdir, çünkü $f \ne 0$ olan yerde $1/f$ regülerdir. Demek ki $\mathcal{O}_{X,p}$, maksimal ideali $\mathfrak{m}_p$ olan bir [[local-ring|yerel halkadır]] ve $p$'deki değeri almak $\mathcal{O}_{X,p}/\mathfrak{m}_p \cong k$ verir. Buna $X$'in $p$'deki *yerel halkası* deriz. $X$'in yerine $p$'nin bir açık komşuluğunu koyduğumuzda değişmez.
 
-::: proposition prop:mrat-local-ring (Bir afin varyetenin yerel halkası)
+::: proposition prop:mrat-local-ring (Bir afin varyetenin yerel halkası) {lean="none: Mathlib has no local ring of a variety at a point as germs of regular functions, so its identification with the localization is not there"}
 $X$ bir afin varyete, $p \in X$ ve $M \subseteq k[X]$, $p$'de sıfır olan fonksiyonların maksimal ideali olsun. O zaman $\mathcal{O}_{X,p}$, A7, @def:lclz-at-prime tanımındaki $k[X]_M$ yerelleştirmesidir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Gerçek doğrular ve özel yüzeyler"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/08-cubs-real.md
-source_hash: "7985059e"
+source_hash: "8fd57ab6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $F$, $\mathbb{C}$ üzerinde pürüzsüz olan, gerçek katsayılı, $3$ dereceli bir form olsun. Yüzeyin $27$ karmaşık doğrusu vardır. Bunların kaçının gerçek denklemleri vardır?
 
-::: theorem thm:cubs-real (Gerçek doğrular)
+::: theorem thm:cubs-real (Gerçek doğrular) {lean="none: Mathlib has no real lines on real cubic surfaces with the topology of the space of these surfaces, so this count has no statement there"}
 Gerçek katsayılı pürüzsüz bir kübik yüzeyin $27$, $15$, $7$ ya da $3$ gerçek doğrusu vardır. Dört sayının her biri ortaya çıkar.
 :::
 
@@ -38,7 +38,7 @@ $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^
 
 Birinci denklem bir $\mathbb{P}^3$ betimler, dolayısıyla bu bir kübik yüzeydir. Pürüzsüzdür: bir tekil noktada ikinci denklemin $3x_i^2$ türevlerinin hepsi eşittir, dolayısıyla ölçekledikten sonra $x_i = \pm 1$ olur. Beş işaretin toplamı $\pm 1$, $\pm 3$ ya da $\pm 5$'tir ve $k$ içinde $0$ değildir. Karakteristik $5$'te $[1 : 1 : 1 : 1 : 1]$ noktası tekildir, karakteristik $3$'te ise ikinci denklem birincinin küpüdür.
 
-::: proposition prop:cubs-clebsch (Clebsch yüzeyinin doğruları)
+::: proposition prop:cubs-clebsch (Clebsch yüzeyinin doğruları) {lean="none: the 27 lines of the Clebsch surface need the solution of the equations of a line in the surface, a computation that Mathlib does not give as a short proof"}
 $\rho \in k$ ve $\rho^2 + \rho = 1$ olsun. Clebsch köşegen yüzeyinin $27$ doğrusu şunlardır:
 
 - $i, j, k, l, m$ bir sırada beş indis olmak üzere $x_i + x_j = x_k + x_l = x_m = 0$ olan $15$ doğru;
@@ -55,7 +55,7 @@ Bir permütasyon beş indisi bir çembere başka bir sırada yerleştirir. Dönm
 
 ## Eckardt noktaları
 
-::: proposition prop:cubs-eckardt (İki yüzeyin Eckardt noktaları)
+::: proposition prop:cubs-eckardt (İki yüzeyin Eckardt noktaları) {lean="none: the Eckardt points of the Fermat and the Clebsch surfaces need all lines of these surfaces, a computation that Mathlib does not give as a short proof"}
 $\operatorname{char} k \ne 2, 3$ ise Fermat yüzeyinin $18$, $\operatorname{char} k = 2$ ise $45$ Eckardt noktası vardır. $\operatorname{char} k \ne 2, 3, 5$ ise Clebsch köşegen yüzeyinin $10$ Eckardt noktası vardır: koordinatları bir sırada $1, -1, 0, 0, 0$ olan noktalar.
 :::
 

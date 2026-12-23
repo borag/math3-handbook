@@ -1,7 +1,7 @@
 ---
 title: "Bir noktadan geçen doğrular"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/02-cubs-points.md
-source_hash: "1cdff03c"
+source_hash: "9339f6d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Dört değişkenli, $3$ dereceli bir $F \ne 0$ formu ile verilen bir $S = V(F) \
 
 $S$ üzerinde doğrular bulmak için $S$'yi düzlemlerle keseriz. $H$ bir düzlem olsun. $x, y, z, w$ koordinatlarını, $H$, $w = 0$ olacak biçimde seçelim. O zaman $F_H(x, y, z) = F(x, y, z, 0)$, $0$'dır ya da $H = \mathbb{P}^2$ üzerinde $3$ dereceli bir formdur ve $S \cap H$ onun sıfır kümesidir. $F_H$'ye $S$'nin $H$ ile *kesiti* deriz.
 
-::: proposition prop:cubs-plane-sections (Düzlem kesitleri)
+::: proposition prop:cubs-plane-sections (Düzlem kesitleri) {lean="none: Mathlib has no smooth cubic surfaces with their tangent planes and no factorization of plane cubics, so the plane sections have no statement there"}
 $S = V(F)$ pürüzsüz bir kübik yüzey ve $H$ bir düzlem olsun.
 
 1. $F_H \ne 0$'dır ve $F_H$'nin katlı çarpanı yoktur.
@@ -37,7 +37,7 @@ $S = V(F)$ pürüzsüz bir kübik yüzey ve $H$ bir düzlem olsun.
 
 ## En çok üç doğru
 
-::: proposition prop:cubs-three-lines (Bir noktadan geçen doğrular)
+::: proposition prop:cubs-three-lines (Bir noktadan geçen doğrular) {lean="none: Mathlib has no tangent planes of a cubic surface with the lines through a point, so this statement is not there"}
 $p$, pürüzsüz bir $S = V(F)$ kübik yüzeyinin bir noktası olsun.
 
 1. $p$'den geçen ve $S$ içinde bulunan bütün doğrular $H = \mathbb{T}_pS$ teğet düzlemindedir.

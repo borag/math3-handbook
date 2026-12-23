@@ -1,7 +1,7 @@
 ---
 title: "L(D) uzayları"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/04-cdiv-spaces.md
-source_hash: "050fe2e5"
+source_hash: "656f2a7a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Her $D$ böleni ve her $p$ noktası için $L(D) \subseteq L(D + p)$ ve $l(D) \le
 $n = n_p(D)$ olsun ve $t$, $p$'de bir yerel üreteç olsun. $f \in L(D + p)$ için $t^{n + 1}f$ fonksiyonu $p$'de regülerdir. $L(D + p)$'den $k$'ye giden $f \mapsto (t^{n + 1}f)(p)$ dönüşümü doğrusaldır. Çekirdeği $\operatorname{ord}_p f \ge -n$ olan $f$'lerden oluşur, dolayısıyla $L(D)$'dir.
 :::
 
-::: proposition prop:cdiv-bound (Bir üst sınır)
+::: proposition prop:cdiv-bound (Bir üst sınır) {lean="none: the Lean files state the step from D to D + p for L(D), but the bound by deg D + 1 needs the dimension of L(D + p)/L(D) at most 1, which needs the residue field at p equal to k"}
 $\deg D \ge -1$ ise $l(D) \le \deg D + 1$'dir. Özel olarak $l(D)$ her $D$ böleni için sonludur.
 :::
 
@@ -103,7 +103,7 @@ $\mathbb{P}^1$ üzerinde $D = d[\infty]$ ve $d \ge 1$ için dönüşüm $t \maps
 
 $\varphi_D$ ne zaman görüntüsü üzerine bir izomorfizmadır? İki şey ters gidebilir. İki noktanın görüntüsü aynı olabilir ya da $0$'da $t \mapsto (t^2, t^3)$ gibi, dönüşümün bir noktada türevi $0$ olabilir.
 
-::: lemma lem:cdiv-closed-embedding (Bir gömme için test)
+::: lemma lem:cdiv-closed-embedding (Bir gömme için test) {lean="none: Mathlib has no morphisms from a smooth projective curve to P^r and no criterion for isomorphisms of curves, so this test has no statement there"}
 $\varphi : C \to \mathbb{P}^r$ birebir bir morfizma olsun. Her $p \in C$ için, $\mathbb{P}^r$ üzerinde, $\varphi(p)$'de regüler olan ve $\operatorname{ord}_p(\varphi^*g) = 1$ olan bir $g$ rasyonel fonksiyonu bulunduğunu varsayın. O zaman $C' = \varphi(C)$ pürüzsüz bir projektif eğridir ve $\varphi : C \to C'$ bir izomorfizmadır.
 :::
 
@@ -115,7 +115,7 @@ $q \in V$ olsun, $\mathfrak{m}$ onun $A$ içindeki maksimal ideali olsun ve $p$,
 Demek ki $B/A$ modülü $A$'nın her maksimal idealindeki yerelleştirmeden sonra $0$'dır ve kendisi de $0$'dır (A7, @prop:lclz-exact-local). O zaman $\varphi : \varphi^{-1}(V) \to V$ bir izomorfizmadır. Bu $V$ kümeleri $C'$'yi örter ve $\varphi$ birebir örtendir, dolayısıyla $\varphi^{-1}$ bir morfizmadır. $C'$ eğrisi, $C$'ye izomorf olduğundan pürüzsüzdür ve boyutu $1$'dir.
 :::
 
-::: proposition prop:cdiv-embedding ($|D|$ ile gömmeler)
+::: proposition prop:cdiv-embedding ($|D|$ ile gömmeler) {lean="none: Mathlib has no maps phi_D of a curve to projective space given by L(D), so the embedding by a linear system has no statement there"}
 $D$, $C$ üzerinde şu koşulu sağlayan bir bölen olsun:
 $$ l(D - p - q) = l(D) - 2 \qquad \text{şu noktaların hepsi için: } p, q \in C , \text{ şu durumda da: } p = q . $$ {#eq:cdiv-embedding}
 O zaman $|D|$'nin taban noktası yoktur ve $\varphi_D$, $C$'den, $r = l(D) - 1$ olmak üzere $\mathbb{P}^r$ içindeki pürüzsüz bir projektif eğri üzerine bir izomorfizmadır. Bu eğrinin hiperdüzlem kesitlerinin derecesi $\deg D$'dir.

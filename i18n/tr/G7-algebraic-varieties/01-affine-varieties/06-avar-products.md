@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlar"
 source: content/G7-algebraic-varieties/01-affine-varieties/06-avar-products.md
-source_hash: "428604ab"
+source_hash: "ef52de21"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathbb{A}^n$'nin koordinatları $x_1, \dots, x_n$, $\mathbb{A}^m$'ninkiler $y_
 
 $X \times Y$ üzerinde hangi fonksiyonlar yaşar? $f \in k[X]$ ve $g \in k[Y]$'den $(p, q) \mapsto f(p)g(q)$ fonksiyonunu elde ederiz. Böyle fonksiyonların toplamları bütün polinom fonksiyonlarını verir, çünkü $x_i$ ve $y_j$'lerin bir tek terimlisi, $x_i$'lerin bir tek terimlisi ile $y_j$'lerin bir tek terimlisinin çarpımıdır. Bu toplamlar tensör çarpımını oluşturur.
 
-::: proposition prop:avar-product-ring (Bir çarpımın koordinat halkası)
+::: proposition prop:avar-product-ring (Bir çarpımın koordinat halkası) {lean="none: Mathlib has no coordinate ring of a product of affine varieties as sets of points, so the isomorphism with the tensor product has no statement there"}
 $X$ ve $Y$ afin varyeteler olsun. $k$-cebirlerinin şu izomorfizması vardır:
 $$ \tau : k[X] \otimes_k k[Y] \to k[X \times Y] , \qquad \tau(f \otimes g)(p, q) = f(p)\,g(q) . $$ {#eq:avar-product-ring}
 :::
@@ -31,7 +31,7 @@ Demek ki $k[X] \otimes_k k[Y]$ bir fonksiyonlar halkasıdır ve $0$ dışında n
 
 ## İndirgenemez çarpımlar
 
-::: theorem thm:avar-product (İndirgenemez varyetelerin çarpımları)
+::: theorem thm:avar-product (İndirgenemez varyetelerin çarpımları) {lean="none: Mathlib has no irreducibility of a product of affine varieties in the Zariski topology of k^(n + m), which is not the product topology"}
 $X$ ve $Y$ indirgenemez afin varyeteler olsun. O zaman $X \times Y$ indirgenemezdir.
 :::
 
@@ -45,7 +45,7 @@ $p$'yi sabit tutalım; $Y \to X \times Y$, $q \mapsto (p, q)$ dönüşümü sür
 3. *Bir tür yeter.* 1\. adım gereğince $Y = Y_1 \cup Y_2$'dir. $Y$ indirgenemez olduğundan bir $i$ için $Y = Y_i$'dir. O zaman $X \times Y \subseteq Z_i$'dir.
 :::
 
-::: corollary cor:avar-tensor-domain (Tamlık bölgelerinin tensör çarpımları)
+::: corollary cor:avar-tensor-domain (Tamlık bölgelerinin tensör çarpımları) {lean="none: Mathlib does not have that the tensor product of two finitely generated domains over an algebraically closed field is a domain"}
 $k$ cebirsel kapalı olmak üzere $A$ ve $B$, tamlık bölgesi olan sonlu üreteçli $k$-cebirleri olsun. O zaman $A \otimes_k B$ bir tamlık bölgesidir.
 :::
 
@@ -69,7 +69,7 @@ Solda: $x = y$ köşegeni ve onun dışında bir $p$ noktası. Sağda: çarpım 
 
 Köşegen her $X \subseteq \mathbb{A}^n$ varyetesi için yararlıdır. $\Delta_X = \{(p, p)\} \subseteq X \times X$ kümesi, $x_i = y_i$ denklemleriyle, kapalıdır. Bir topolojik uzay ancak ve ancak köşegeni çarpım topolojisinde kapalıysa Hausdorff'tur (G1, @exr:spq-hausdorff-product). Burada $X$ nadiren Hausdorff'tur, ama köşegeni daha ince topolojide kapalıdır.
 
-::: proposition prop:avar-agree (Yoğun bir küme üzerinde aynı olan dönüşümler)
+::: proposition prop:avar-agree (Yoğun bir küme üzerinde aynı olan dönüşümler) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points with the Zariski topology, so the closed set where two maps agree has no statement there"}
 $\varphi, \psi : X \to Y$ polinom dönüşümleri olsun. $\varphi(p) = \psi(p)$ olan $p \in X$ noktalarının kümesi $X$'te kapalıdır. Demek ki $\varphi$ ile $\psi$, $X$'in yoğun bir alt kümesi üzerinde aynıysa $\varphi = \psi$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Repartisyonlar"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/06-cdiv-repartitions.md
-source_hash: "6a75fc33"
+source_hash: "55c40026"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $C$'nin cinsi $g$ olsun. Bir $D$ böleninin **özel olma indeksi** (index of spe
 
 Riemann teoremi gereğince bütün $D$'ler için $i(D) \ge 0$'dır ve $\deg D$ büyükse $i(D) = 0$'dır. $i(D) > 0$ olan bir bölene *özel* denir.
 
-::: lemma lem:cdiv-index-step (İki bölen)
+::: lemma lem:cdiv-index-step (İki bölen) {lean="none: Mathlib has no finiteness of the quotients of repartitions, so the dimension formula for two divisors has no statement there"}
 $D \le E$ ise
 $$ \dim_k \frac{\mathcal{R}(E) + k(C)}{\mathcal{R}(D) + k(C)} = i(D) - i(E) . $$ {#eq:cdiv-index-step}
 :::
@@ -45,7 +45,7 @@ $\mathcal{R}(E)/\mathcal{R}(D)$'den @eq:cdiv-index-step içindeki bölüm uzayı
 $$ (\deg E - \deg D) - (l(E) - l(D)) = i(D) - i(E) . $$
 :::
 
-::: proposition prop:cdiv-index (İndeks bir boyuttur)
+::: proposition prop:cdiv-index (İndeks bir boyuttur) {lean="none: Mathlib has no finiteness of l(D) and of the quotients of repartitions, so the index as a dimension has no statement there"}
 $C$ üzerindeki her $D$ böleni için
 $$ \dim_k \mathcal{R}/(\mathcal{R}(D) + k(C)) = i(D) . $$ {#eq:cdiv-index}
 :::
@@ -72,7 +72,7 @@ $\omega \in \Omega(D)$ ve $f \ne 0$ ise $f\omega \in \Omega(D + \operatorname{di
 $C = \mathbb{P}^1$ ve $u = 1/t$ olsun. Bir $r$ repartisyonu için, her $a \ne \infty$'da $r_a - f$ regüler olacak biçimde bir $f \in k(t)$ vardır. Bir polinom ekleme farkıyla biriciktir. $u$'nun yüksek mertebeli terimleri farkıyla $r_\infty - f = \sum_j c_ju^j$ yazın ve $\omega(r) = c_1$ koyun. $t = u^{-1}$'in bir polinomu $c_1$'i değiştirmez, dolayısıyla $\omega$ iyi tanımlıdır. $k(t)$ üzerinde ve $\mathcal{R}(-2[\infty])$ üzerinde $0$'dır. $0$ değildir, çünkü $\infty$'daki bileşeni $u$, başka yerlerdeki bileşenleri $0$ olan repartisyon için $\omega(r) = 1$'dir. Demek ki $\omega \in \Omega(-2[\infty])$'dur.
 :::
 
-::: proposition prop:cdiv-dual (Boyut bir)
+::: proposition prop:cdiv-dual (Boyut bir) {lean="none: Mathlib has no space of the linear forms on repartitions that vanish on some R(D) + k(C), so its dimension over k(C) has no statement there"}
 $k(C)$ üzerindeki $\Omega$ vektör uzayının boyutu $1$'dir.
 :::
 
@@ -88,7 +88,7 @@ olur. $n$ büyükse bu yanlıştır.
 
 ## Kanonik sınıf
 
-::: lemma lem:cdiv-form-divisor (Bir formun en büyük böleni)
+::: lemma lem:cdiv-form-divisor (Bir formun en büyük böleni) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so the largest divisor of a form has no statement there"}
 $\omega \in \Omega$ ve $\omega \ne 0$ olsun. $\omega \in \Omega(D)$ olan $D$ bölenleri arasında bir en büyüğü vardır. Ona $\operatorname{div} \omega$ deriz. $f \ne 0$ olan $f \in k(C)$ için $\operatorname{div}(f\omega) = \operatorname{div} f + \operatorname{div} \omega$'dır.
 :::
 
@@ -98,7 +98,7 @@ $\omega \in \Omega(D)$ ise $i(D) \ge 1$'dir, dolayısıyla @thm:cdiv-riemann ger
 Yukarıda $f\omega \in \Omega(\operatorname{div}\omega + \operatorname{div} f)$ olduğunu gördük. Demek ki $\operatorname{div}(f\omega) \ge \operatorname{div} f + \operatorname{div}\omega$'dır. $1/f$ ve $f\omega$ formu için aynı eşitsizlik öteki yönü verir.
 :::
 
-::: definition def:cdiv-canonical (Kanonik bölen)
+::: definition def:cdiv-canonical (Kanonik bölen) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so canonical divisors have no statement there"}
 Sıfırdan farklı bir $\omega \in \Omega$ ile $K = \operatorname{div}\omega$ olan bir bölen, $C$'nin bir *kanonik bölenidir*. @prop:cdiv-dual ve @lem:cdiv-form-divisor gereğince kanonik bölenler $\operatorname{Cl}(C)$'de tam olarak bir sınıf oluşturur. Bu sınıfa **eğrinin kanonik sınıfı** (canonical class of a curve) denir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Teorem"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/04-cubs-theorem.md
-source_hash: "051d8d72"
+source_hash: "79774697"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Artık $27$ sayısı kısa bir sayımdır. Tek bir düzleme bakmak yeter (@fig:cubs-count).
 
-::: theorem thm:cubs-27 (27 doğru)
+::: theorem thm:cubs-27 (27 doğru) {lean="none: Mathlib has no lines on smooth cubic surfaces with their count; the Lean files only check the configuration of the 27 lines"}
 Cebirsel kapalı bir cisim üzerinde $\mathbb{P}^3$ içindeki her pürüzsüz kübik yüzey tam $27$ doğru içerir. Bu her karakteristikte geçerlidir.
 :::
 
@@ -31,7 +31,7 @@ $$ 3 + 8 + 8 + 8 = 27 . $$ {#eq:cubs-count}
 
 Yüzey pürüzsüz olmalıdır. $xyz = w^3$ yüzeyinin üç doğrusu (@ex:grsm-three-lines), @sec:cubs-real kısmındaki Cayley yüzeyinin ise dokuz doğrusu vardır. Bir kübik eğri üzerindeki bir koni sonsuz çoklukta doğru içerir. Cisim cebirsel kapalı olmalıdır: $\mathbb{R}$ üzerinde Fermat yüzeyinin üç doğrusu vardır.
 
-::: corollary cor:cubs-skew (Aykırı doğrular)
+::: corollary cor:cubs-skew (Aykırı doğrular) {lean="none: the Lean files state the configuration of the 27 lines, but its identification with the lines of a smooth cubic surface needs the 27 lines theorem, which is not there"}
 $l$, pürüzsüz bir $S$ kübik yüzeyi üzerinde bir doğru olsun. $S$'nin tam $16$ doğrusu $l$ ile kesişmez. Özel olarak $S$ iki aykırı doğru içerir.
 :::
 

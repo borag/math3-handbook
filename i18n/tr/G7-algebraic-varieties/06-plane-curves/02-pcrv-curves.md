@@ -1,7 +1,7 @@
 ---
 title: "Katlılıklı eğriler"
 source: content/G7-algebraic-varieties/06-plane-curves/02-pcrv-curves.md
-source_hash: "42176490"
+source_hash: "8bfe0fe0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $V(F)$ kümesi eğriyi ne zaman belirler? $\mathbb{A}^3$ içinde afin koniye uyg
 $$ I(V(F)) = (F_1F_2 \cdots F_r) . $$ {#eq:pcrv-ideal}
 Demek ki katlı çarpanı olmayan bir eğri noktalarıyla belirlenir ve $V(F)$'nin bileşenleri $V(F_1), \dots, V(F_r)$'dir. Bunların her birinin boyutu $1$'dir (@thm:vdim-hypersurface).
 
-::: proposition prop:pcrv-finite-singular (Az sayıda tekil nokta)
+::: proposition prop:pcrv-finite-singular (Az sayıda tekil nokta) {lean="none: Mathlib has no finiteness of the common zeros of two coprime plane curves, which needs resultants or Bezout's theorem"}
 $F$, katlı çarpanı olmayan bir eğri olsun. O zaman $V(F)$'nin yalnızca sonlu sayıda tekil noktası vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Yüzeyler üzerindeki doğrular"
 source: content/G7-algebraic-varieties/10-grassmannians/05-grsm-lines.md
-source_hash: "11c45d09"
+source_hash: "b89281a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $xyz = w^3$ yüzeyinin üç doğrusu, $w = 0$ düzlemindeki bir üçgenin kenarl
 
 ## Her kübik yüzey bir doğru içerir
 
-::: theorem thm:grsm-lines-surfaces (Yüzeyler üzerindeki doğrular)
+::: theorem thm:grsm-lines-surfaces (Yüzeyler üzerindeki doğrular) {lean="none: Mathlib has no incidence variety of lines and surfaces and no theorem on the dimension of fibres, so the lines on surfaces have no statement there"}
 $S_d$, $k$ üzerinde dört değişkenli $d$ dereceli formların uzayı olsun.
 
 1. $3$ dereceli her $F \ne 0$ formu için $V(F) \subset \mathbb{P}^3$ yüzeyi bir doğru içerir.

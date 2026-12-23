@@ -1,7 +1,7 @@
 ---
 title: "Bir eğri ve fonksiyonları"
 source: content/G7-algebraic-varieties/01-affine-varieties/01-avar-opening.md
-source_hash: "96fcc928"
+source_hash: "48857319"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $\mathbb{C}$ üzerinde $t = i$ değeri, gerçek resmin göstermediği $(-2, -2i)
 
 Bir $f \in k[x, y]$ polinomu bir $C \to k$ fonksiyonu verir. Hangi polinomlar $0$ fonksiyonunu verir? $F = y^2 - x^3 - x^2$'nin katları verir. Başkasının olmadığını gösterir ve bütün bu fonksiyonların halkasını buluruz.
 
-::: proposition prop:avar-node-ring (Düğümlü kübik üzerindeki fonksiyonlar)
+::: proposition prop:avar-node-ring (Düğümlü kübik üzerindeki fonksiyonlar) {lean="none: the ideal of the nodal cubic and the image ring k[t^2 - 1, t^3 - t] need a computation with polynomial ideals and subrings that Mathlib does not give as a short proof"}
 1. $C$ üzerinde sıfır olan bütün polinomların ideali $(F)$'dir.
 2. $f \mapsto f(t^2 - 1, t^3 - t)$ dönüşümü, $k[x, y]/(F)$'den $k[t]$'nin $R = k[t^2 - 1, \, t^3 - t]$ alt halkasına bir izomorfizma indükler.
 3. $R$, $u, w \in k[z]$ ve $w(1) = 0$ olmak üzere $u(t^2) + t\,w(t^2)$ polinomlarından oluşur.

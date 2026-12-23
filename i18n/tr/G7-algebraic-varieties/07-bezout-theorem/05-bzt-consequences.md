@@ -1,7 +1,7 @@
 ---
 title: "İlk sonuçlar"
 source: content/G7-algebraic-varieties/07-bezout-theorem/05-bzt-consequences.md
-source_hash: "956a1460"
+source_hash: "b06f3040"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bölüm 6 sonraki sonucu boyutla ispatlar (@exr:pcrv-product).
 
-::: corollary cor:bzt-smooth-irreducible (Pürüzsüz eğriler indirgenemezdir)
+::: corollary cor:bzt-smooth-irreducible (Pürüzsüz eğriler indirgenemezdir) {lean="none: Mathlib has no Bezout's theorem for plane curves, which shows that two components meet in a singular point"}
 $F$, derecesi en az $1$ olan ve $V(F)$'nin her $p$ noktasında $m_p(F) = 1$ sağlayan bir form olsun. O zaman $F$ formu indirgenemezdir ve $V(F)$ varyetesi de öyledir. Karakteristik keyfîdir.
 :::
 
@@ -24,7 +24,7 @@ Afin düzlemde bu yanlıştır: $y(y - 1) = 0$ eğrisi pürüzsüzdür ve iki do
 
 Bir $p$ noktasının değeri $\frac{1}{2}m_p(m_p - 1)$'dir: bu, çift katlı bir nokta için $1$, üç katlı bir nokta için $3$'tür.
 
-::: proposition prop:bzt-singular-bound (Tekil noktalar için sınır)
+::: proposition prop:bzt-singular-bound (Tekil noktalar için sınır) {lean="none: Mathlib has no Bezout's theorem and no count of the conditions of multiple points, which this bound needs"}
 $F$, herhangi bir karakteristikte, derecesi $d$ olan indirgenemez bir eğri olsun ve $m_p = m_p(F)$ yazın. O zaman
 $$ \sum_{p \in V(F)} \tfrac{1}{2}m_p(m_p - 1) \;\le\; \tfrac{1}{2}(d - 1)(d - 2) . $$
 :::
@@ -48,7 +48,7 @@ Bu nedenle $N \le d(d - 1) - \frac{1}{2}(d - 1)(d + 2) = \frac{1}{2}(d - 1)(d - 
 
 Bölüm 6 gereğince büküm noktaları, bir eğri ile onun Hesse eğrisinin ortak noktalarıdır. Demek ki onları sayabiliriz.
 
-::: corollary cor:bzt-flexes (Büküm noktalarının sayısı)
+::: corollary cor:bzt-flexes (Büküm noktalarının sayısı) {lean="none: Mathlib has no Bezout's theorem and no intersection numbers of a curve with its Hessian, so the count of flexes has no statement there"}
 $\operatorname{char} k = 0$ ve $F$, derecesi $d \ge 2$ olan pürüzsüz bir eğri olsun. $p \in V(F)$ için $T_p$ teğet doğru olsun. O zaman her $p \in V(F)$ için $i_p(F, h_F) = i_p(F, T_p) - 2$'dir ve
 $$ \sum_{p \in V(F)} \bigl(i_p(F, T_p) - 2\bigr) = 3d(d - 2) . $$
 Demek ki bir $p$ büküm noktası $i_p(F, T_p) - 2$ kez sayılırsa $F$'nin $3d(d - 2)$ büküm noktası vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Doğru demetleri"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/08-vspc-line-bundles.md
-source_hash: "3a7b5b65"
+source_hash: "2ed67157"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $d$ dereceli bir form $\mathbb{P}^n$ üzerinde bir fonksiyon değildir, çünkü
 
 ## Geçiş fonksiyonları
 
-::: definition def:vspc-line-bundle (Doğru demeti)
+::: definition def:vspc-line-bundle (Doğru demeti) {lean="none: Mathlib has no varieties as spaces with functions with morphisms between them, so algebraic line bundles have no statement there"}
 $X$ bir varyete olsun. $X$ üzerinde bir **cebirsel doğru demeti** (algebraic line bundle), her $\mathcal{L}_p = \pi^{-1}(p)$ lifi $k$ üzerinde boyutu $1$ olan bir vektör uzayı olan bir $\pi : \mathcal{L} \to X$ morfizmasıyla birlikte bir $\mathcal{L}$ varyetesidir. Bunun yanında $X$'in boş olmayan $U_i$ açık kümelerinden oluşan sonlu bir örtüsü ve her $\mathcal{L}_p$'yi doğrusal olarak $\{ p \} \times k$ üzerine gönderen $\Phi_i : \pi^{-1}(U_i) \to U_i \times \mathbb{A}^1$ izomorfizmaları bulunmalıdır.
 
 $\mathcal{L}$'nin bir *kesiti*, $\pi \circ s = \mathrm{id}_X$ olan bir $s : X \to \mathcal{L}$ morfizmasıdır. $X$ üzerindeki doğru demetlerinin bir izomorfizması, her $p$ için $\mathcal{L}_p$'yi doğrusal olarak $\mathcal{L}'_p$ üzerine gönderen bir varyete izomorfizmasıdır.
@@ -24,7 +24,7 @@ Bir $s$ kesiti $U_i$ üzerinde, $\Phi_i(s(p)) = (p, s_i(p))$ olan bir $s_i$ reg�
 $$ s_i = g_{ij} \, s_j \quad \text{, şunun üzerinde: } U_i \cap U_j . $$ {#eq:vspc-section}
 Bunlar $k$ üzerinde bir vektör uzayı oluşturur. *Aşikâr* $X \times \mathbb{A}^1$ demetinde bütün $g_{ij} = 1$'dir ve kesitleri $X$ üzerindeki regüler fonksiyonlardır.
 
-::: proposition prop:vspc-transition (Geçiş fonksiyonlarından demetler)
+::: proposition prop:vspc-transition (Geçiş fonksiyonlarından demetler) {lean="none: Mathlib has no algebraic line bundles on varieties, so bundles from transition functions have no statement there"}
 $U_1, \dots, U_r$, $X$ varyetesinin boş olmayan açık kümelerle bir örtüsü olsun.
 
 1. $U_i \cap U_j$ üzerinde sıfırı olmayan ve @eq:vspc-cocycle koşulunu sağlayan $g_{ij}$ regüler fonksiyonları bir doğru demetinin geçiş fonksiyonlarıdır.
@@ -89,7 +89,7 @@ $C$ pürüzsüz bir projektif eğri ve $D$, $C$ üzerinde bir bölen olsun. $u$,
 $$ g_{ij} = \frac{f_i}{f_j} . $$ {#eq:vspc-divisor-bundle}
 Kesitleri Bölüm 8'deki $L(D)$ uzayıdır. Gerçekten $s_i = g_{ij}s_j$, $f = s_i/f_i$'nin bütün $i$'ler için $k(C)$'nin aynı elemanı olduğu anlamına gelir ve $s_i = ff_i$ ancak ve ancak $U_i$ üzerinde $\operatorname{div} f + D \ge 0$ ise $U_i$ üzerinde regülerdir.
 
-::: theorem thm:vspc-picard (Doğru demetleri bölen sınıflarıdır)
+::: theorem thm:vspc-picard (Doğru demetleri bölen sınıflarıdır) {lean="none: Mathlib has no algebraic line bundles on smooth projective curves and no map from divisors to them, so this isomorphism has no statement there"}
 $C$ pürüzsüz bir projektif eğri olsun. $D \mapsto \mathcal{O}(D)$ dönüşümü grupların bir $\operatorname{Cl}(C) \to \operatorname{Pic}(C)$ izomorfizmasını verir.
 :::
 

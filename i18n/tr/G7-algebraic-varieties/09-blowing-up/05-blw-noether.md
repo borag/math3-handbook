@@ -1,14 +1,14 @@
 ---
 title: "Sonsuz yakın noktalar"
 source: content/G7-algebraic-varieties/09-blowing-up/05-blw-noether.md
-source_hash: "bc7450a7"
+source_hash: "e3399e58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Bir noktanın üzerindeki noktalar
 
-::: definition def:blw-near (Sonsuz yakın noktalar)
+::: definition def:blw-near (Sonsuz yakın noktalar) {lean="none: Mathlib has no blow-ups of surfaces at points with their exceptional curves, so infinitely near points have no statement there"}
 $p$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun. $p$ için bir **sonsuz yakın nokta** (infinitely near point), bir $q_0 = p, q_1, \dots, q_n$ zincirinin sonundaki, $n \ge 1$ olan bir $q_n$ noktasıdır. Burada $S_0 = S$'dir, $S_{i + 1}$ yüzeyi $S_i$'nin $q_i$'deki patlatmasıdır ve $q_{i + 1}$, bu patlatmanın istisnai eğrisinin bir noktasıdır.
 :::
 
@@ -18,7 +18,7 @@ $F$, katlı çarpanlara izin verilen, sıfırdan farklı bir form olsun. $F$'nin
 
 @prop:bzt-multiplicities gereğince $i_p(F, G)$ en az $m_p(F)m_p(G)$'dir. Sonsuz yakın noktalar kesin farkı verir.
 
-::: theorem thm:blw-noether (Noether formülü)
+::: theorem thm:blw-noether (Noether formülü) {lean="none: Mathlib has no infinitely near points and no Bezout's theorem, so Noether's formula has no statement there"}
 $F$ ve $G$, $k[x, y, z]$'de sıfırdan farklı formlar olsun ve $p \in \mathbb{P}^2$, bunların ortak bir bileşeninin geçmediği bir nokta olsun. O zaman
 $$ i_p(F, G) = \sum_q m_q(F)\,m_q(G) , $$ {#eq:blw-noether}
 olur; burada $q$, $p$'yi ve ona sonsuz yakın noktaları dolaşır. Yalnızca sonlu sayıda terim $0$ değildir.

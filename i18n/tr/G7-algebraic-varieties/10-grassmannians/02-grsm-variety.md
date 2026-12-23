@@ -1,7 +1,7 @@
 ---
 title: "Grassmann varyetesi"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "041a64fa"
+source_hash: "13fc732d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Demek ki $a, b, c, d$, $p_{01} \ne 0$ kümesi üzerinde koordinatlardır ve $\ma
 $\mathrm{Gr}(2, 4)$'ün $p_{01} \ne 0$ ve $p_{13} \ne 0$ haritaları. Boyalı sütunlarda birim matris vardır, öteki dört eleman ise serbesttir. $p_{01}$ ve $p_{13}$ minörlerinin ikisi de $0$'dan farklı olan bir doğrunun her iki biçimde de bir matrisi vardır.
 :::
 
-::: proposition prop:grsm-charts (Grassmann varyetesinin haritaları)
+::: proposition prop:grsm-charts (Grassmann varyetesinin haritaları) {lean="none: Mathlib has no Grassmannian as a projective variety with its charts, so the isomorphism of G_I with affine space has no statement there"}
 $0 < r < n$ olsun. $r$ elemanlı bir $I \subset \{ 0, \dots, n - 1 \}$ kümesi için $G_I$, $p_I(W) \ne 0$ olan bütün $W \in \mathrm{Gr}(r, n)$'lerin kümesi olsun.
 
 1. $G_I$ kümeleri açıktır ve $\mathrm{Gr}(r, n)$'yi örter ve her $G_I$, $\mathbb{A}^{r(n - r)}$'ye izomorftur.

@@ -1,7 +1,7 @@
 ---
 title: "Tekil bir eğrinin cinsi"
 source: content/G7-algebraic-varieties/09-blowing-up/06-blw-genus.md
-source_hash: "4dd4941f"
+source_hash: "632c91c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Derecesi $d$ olan pürüzsüz bir düzlem eğrisinin cinsi $(d - 1)(d - 2)/2$'dir (@thm:cdiv-plane-genus).
 
-::: definition def:blw-genus (Geometrik cins)
+::: definition def:blw-genus (Geometrik cins) {lean="none: Mathlib has no smooth projective model of a plane curve with its genus, so the geometric genus has no statement there"}
 İndirgenemez bir **düzlem eğrisinin geometrik cinsi** (geometric genus of a plane curve), pürüzsüz projektif modelinin cinsidir.
 :::
 
 Her tekil nokta cinsi, sonsuz yakın noktaların belirlediği bir miktar kadar azaltır.
 
-::: theorem thm:blw-genus (Tekil bir düzlem eğrisinin cinsi)
+::: theorem thm:blw-genus (Tekil bir düzlem eğrisinin cinsi) {lean="none: Mathlib has no geometric genus of a plane curve and no infinitely near points, so this genus formula has no statement there"}
 $\operatorname{char} k = 0$ olsun ve $F$, $\mathbb{P}^2$ içinde derecesi $d$ olan indirgenemez bir eğri olsun. Geometrik cinsi
 $$ g = \frac{(d - 1)(d - 2)}{2} - \sum_q \frac{m_q(m_q - 1)}{2} , $$ {#eq:blw-genus}
 sayısıdır; burada $q$, $F$'nin tekil noktalarını ve bunlara sonsuz yakın noktaları dolaşır ve $m_q = m_q(F)$'dir.

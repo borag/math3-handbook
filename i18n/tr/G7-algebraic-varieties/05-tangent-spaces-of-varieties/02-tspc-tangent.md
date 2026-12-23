@@ -1,7 +1,7 @@
 ---
 title: "Teğet uzay"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/02-tspc-tangent.md
-source_hash: "04219a16"
+source_hash: "713aaa24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Düzlemdeki bir $X$ eğrisi üzerinde $p$'nin yakınında seviye çizgileri. Sol
 
 *$p$'de bir türetme*, $D(fg) = f(p)D(g) + g(p)D(f)$ olan $k$-doğrusal bir $D : \mathcal{O}_{X,p} \to k$ dönüşümüdür. $p$'deki türetmeler bir vektör uzayı oluşturur. Bir örnek, bir $v$ yönündeki türevdir.
 
-::: theorem thm:tspc-cotangent (Koordinatsız teğet vektörler)
+::: theorem thm:tspc-cotangent (Koordinatsız teğet vektörler) {lean="none: Mathlib has the cotangent space of a local ring, but no local ring of a variety at a point to compare with the tangent space of the Lean files"}
 $X \subseteq \mathbb{A}^n$ afin bir varyete, $p \in X$ ve $\mathfrak{m}_p$, $\mathcal{O}_{X,p}$'nin maksimal ideali olsun.
 
 1. Doğrusal kısımlar bir $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$ izomorfizması tanımlar. Özel olarak $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$ olur; bu, A7'deki $\operatorname{edim} \mathcal{O}_{X,p}$ gömme boyutudur (@def:rlr-edim).

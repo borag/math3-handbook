@@ -1,7 +1,7 @@
 ---
 title: "Normalleştirme"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/06-vspc-normal.md
-source_hash: "11ea11dc"
+source_hash: "847dc543"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $y^2 = x^3$ sivri noktalı eğrisinin, orijinde regüler olmayan bir $t = y/x$ fonksiyonu vardır. Ama $t^2 = x$'tir, dolayısıyla $t$, eğrinin halkası üzerinde başkatsayısı $1$ olan bir denklemi sağlar. Bu türden her rasyonel fonksiyonun regüler olduğu varyetelere normal denir.
 
-::: definition def:vspc-normal (Normal varyete)
+::: definition def:vspc-normal (Normal varyete) {lean="none: Mathlib has no local rings of a variety as a space with functions, so normal varieties have no statement there"}
 İndirgenemez bir $X$ varyetesi, her $p \in X$ için $\mathcal{O}_{X,p}$ yerel halkası $k(X)$ kesirler cismi içinde [[integrally-closed-domain|tam kapalı]] ise bir **normal varyete**dir (normal variety).
 :::
 
@@ -24,7 +24,7 @@ $x \mapsto s^2$, $y \mapsto st$, $z \mapsto t^2$ olan $k[x, y, z] \to k[s, t]$ d
 
 $A$, kesirler cismi $K$ olan bir afin bölge olsun. Bir fonksiyonlar halkası olabilmesi için $A$'nın $K$ içindeki tam kapanışının sonlu üreteçli olması gerekir. A7 bunu ayrılabilir genişlemeler için ispatlar (@thm:intx-finite-closure) ve sonraki lemma ayrılabilirliği sağlar.
 
-::: lemma lem:vspc-separable (Ayrılabilir bir Noether normalleştirmesi)
+::: lemma lem:vspc-separable (Ayrılabilir bir Noether normalleştirmesi) {lean="none: Mathlib has Noether normalization, but not one with a separable extension of fields of fractions"}
 $A = k[a_1, \dots, a_n]$, kesirler cismi $K$ olan bir afin bölge olsun. Öyle cebirsel bağımsız $y_1, \dots, y_d \in A$ elemanları vardır ki $A$, $k[y_1, \dots, y_d]$ üzerinde sonlu bir cebirdir ve $K$, $k(y_1, \dots, y_d)$'nin sonlu ayrılabilir bir genişlemesidir.
 :::
 
@@ -38,7 +38,7 @@ $e$, $G$'nin derecesi ve $G_e$ onun $e$ dereceli kısmı olsun. $g$'de $T^e$'nin
 Bu $c$ için $a_n$ elemanı $A'$ üzerinde tamdır ve $g$'nin basit bir sıfırıdır. Demek ki $A$, $A'$ üzerinde sonludur ve $K$, $A'$'nün kesirler cismi üzerinde sonlu ve ayrılabilirdir. Tümevarım gereğince lemma $A'$ için geçerlidir ve $A'$ için olan $y_j$'ler $A$ için de iş görür. Sonlu cebirlerin bileşkesi alınabilir (@prop:intx-tower), ayrılabilir genişlemelerinki de öyle (A5, @cor:sepn-separable-tower).
 :::
 
-::: proposition prop:vspc-finite (Bir afin bölgenin tam kapanışı)
+::: proposition prop:vspc-finite (Bir afin bölgenin tam kapanışı) {lean="none: Mathlib has the finiteness of integral closures for separable extensions of Dedekind domains, but not for affine domains over a field in general"}
 $A$, $k$ üzerinde kesirler cismi $K$ olan bir afin bölge olsun. $A$'nın $K$ içindeki $\overline{A}$ tam kapanışı sonlu üreteçli bir $A$-modülüdür. Demek ki $\overline{A}$ bir afin bölgedir.
 :::
 
@@ -50,7 +50,7 @@ $A$, $k$ üzerinde kesirler cismi $K$ olan bir afin bölge olsun. $A$'nın $K$ i
 
 $X$'in her noktasının, $\nu^{-1}(V)$ afin ve halkası $k[V]$ üzerinde sonlu bir cebir olan bir $V$ afin açık komşuluğu varsa, varyetelerin bir $\nu : X' \to X$ morfizması, Bölüm 4'teki gibi, *sonludur*. Görüntüsü yoğun olan bir morfizma *baskındır*.
 
-::: theorem thm:vspc-normalization (Normalleştirme)
+::: theorem thm:vspc-normalization (Normalleştirme) {lean="none: Mathlib has no normal varieties as spaces with functions and no finite morphisms of them, so the normalization has no statement there"}
 $X$ indirgenemez bir varyete olsun. Bir $\tilde{X}$ normal varyetesi ve $X$'in boş olmayan açık bir alt kümesi üzerinde bir izomorfizma olan, şu özellikte sonlu bir $\nu : \tilde{X} \to X$ morfizması vardır. Bir $Z$ normal varyetesinden her baskın $\varphi : Z \to X$ morfizması için $\varphi = \nu \circ \psi$ olan tam olarak bir $\psi : Z \to \tilde{X}$ morfizması vardır. $(\tilde{X}, \nu)$ ikilisi, $X$ üzerinde tam olarak bir izomorfizma farkıyla biriciktir.
 :::
 
@@ -88,7 +88,7 @@ Gerçek noktalarla $x^2 = y^2z$ Whitney şemsiyesi ve onun üzerindeki düzlem. 
 
 Bir normal varyetenin tekil noktaları olabilir, ama çok fazla değil.
 
-::: proposition prop:vspc-codimension-two (Bir normal varyetenin tekil noktaları)
+::: proposition prop:vspc-codimension-two (Bir normal varyetenin tekil noktaları) {lean="none: Mathlib has Serre's criterion only in parts, and no singular locus of a normal variety with its dimension"}
 $X$, boyutu $n$ olan bir normal varyete olsun. O zaman $\dim \operatorname{Sing} X \le n - 2$ ya da $\operatorname{Sing} X = \emptyset$'dir. Özel olarak normal bir eğri pürüzsüzdür.
 :::
 

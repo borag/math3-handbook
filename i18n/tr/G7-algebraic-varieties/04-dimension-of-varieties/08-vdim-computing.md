@@ -1,7 +1,7 @@
 ---
 title: "Tam kesişimler ve sayma"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/08-vdim-computing.md
-source_hash: "e9ccb002"
+source_hash: "a39e4f1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Birinci özellik ikincisini gerektirir. Küme olarak tam kesişimin saf boyutu, 
 $x = 1$ haritasında $xz = y^2$ kuadrik konisi ve $xw^2 - 2yzw + z^3 = 0$ kübik yüzeyi. Kübik yüzey koniye burulmuş kübik boyunca değer ve başka ortak noktaları yoktur. Her yüzeyin eğri boyunca bir şeridini görürsünüz.
 :::
 
-::: proposition prop:vdim-twisted-cubic (Burulmuş kübik için iki denklem)
+::: proposition prop:vdim-twisted-cubic (Burulmuş kübik için iki denklem) {lean="none: the zero set of the two equations is a computation with points of P^3, and that the twisted cubic is not a complete intersection needs the minimal number of generators of its ideal, which Mathlib does not give"}
 $C = \{ [s^3 : s^2t : st^2 : t^3] \} \subseteq \mathbb{P}^3$, karakteristiği ne olursa olsun bir $k$ cismi üzerinde, burulmuş kübik olsun.
 
 1. $C = V(xz - y^2, \ xw^2 - 2yzw + z^3)$. Demek ki $C$ küme olarak tam kesişimdir.

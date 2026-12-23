@@ -1,7 +1,7 @@
 ---
 title: "Öz dönüşük ve teğet koni"
 source: content/G7-algebraic-varieties/09-blowing-up/03-blw-strict.md
-source_hash: "71edaf18"
+source_hash: "0e1f97f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Düzlemdeki bir eğri için öz dönüşüğü bir bölmeyle buluruz. $f \in k[x
 $$ f(x, xy_1) = x^mf_1(x, y_1) , \qquad f_1 = f_m(1, y_1) + xf_{m + 1}(1, y_1) + x^2f_{m + 2}(1, y_1) + \cdots . $$ {#eq:blw-strict}
 $f_1$ polinomuna $f$'nin birinci haritadaki öz dönüşüğü deriz. İkinci haritada aynı yolla $f(x_1y, y)$'yi $y^m$'ye böleriz.
 
-::: proposition prop:blw-strict (Öz dönüşüğün denklemi)
+::: proposition prop:blw-strict (Öz dönüşüğün denklemi) {lean="none: the strict transform in the first chart needs the factor x^m of f(x, xy) and the irreducibility of f_1, which Mathlib does not give as a short proof"}
 $f \in k[x, y]$ sıfırdan farklı olsun, orijindeki katlılığı $m$ ve en düşük dereceli kısmı $f_m$ olsun.
 
 1. $f$ indirgenemezse ve $x$'e bölünmüyorsa $f_1$ indirgenemezdir. Sıfırdan farklı her $g$ için $(fg)_1 = f_1g_1$'dir. $f$'nin katlı çarpanı yoksa $f_1$'in de yoktur.
@@ -58,7 +58,7 @@ Başka bir $p \in X$ noktası için $p$'yi orijine öteleriz.
 
 $C_0X$ kümesi $0$'ı ve $v$ ile birlikte $v$'nin bütün katlarını içerir. $T_0X$ teğet uzayının içindedir, çünkü $d_0f \ne 0$ ise $f_* = d_0f$'dir. Katlı çarpanı olmayan bir $f$ düzlem eğrisi için $I(X)$'in bütün elemanları $gf$ çarpımlarıdır ve $(gf)_* = g_*f_*$'dir. Demek ki $C_0X$, $f$'nin orijindeki teğet doğrularının birleşimidir.
 
-::: theorem thm:blw-tangent-cone (İstisnai küme teğet konidir)
+::: theorem thm:blw-tangent-cone (İstisnai küme teğet konidir) {lean="none: Mathlib has no blow-up of a variety with its exceptional set, so its comparison with the tangent cone has no statement there"}
 $X \subseteq \mathbb{A}^n$ kapalı ve $0 \in X$ olsun ve $E \subseteq \{ 0 \} \times \mathbb{P}^{n - 1}$, $X$'in $0$'daki patlatmasının istisnai kümesi olsun.
 
 1. $E = \{ (0, [v]) : v \in C_0X, \ v \ne 0 \}$.

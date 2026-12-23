@@ -1,7 +1,7 @@
 ---
 title: "Projektif Nullstellensatz"
 source: content/G7-algebraic-varieties/02-projective-varieties/04-pvar-nullstellensatz.md
-source_hash: "b85f3f74"
+source_hash: "df2ebca9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cebirsel kapalı $k$ cismi üzerindeki afin uzayda bir denklem sisteminin çözümünün olmaması, yalnızca ideal $1$'i içerdiğinde olur. $\mathbb{P}^1$'de $x^2$ ve $y^2$ formlarının ortak sıfırı yoktur ve $(x^2, y^2)$, $1$'i içermez. Afin uzaydaki tek ortak sıfırları orijindir ve o, $\mathbb{P}^1$'in bir noktası değildir. Sıradaki teorem, çözümün olmamasının tek yeni yolunun bu olduğunu söyler.
 
-::: theorem thm:pvar-nullstellensatz (Projektif Nullstellensatz)
+::: theorem thm:pvar-nullstellensatz (Projektif Nullstellensatz) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal and homogeneous ideals"}
 $k$ cebirsel kapalı olmak üzere $J$, $S = k[x_0, \dots, x_n]$'nin homojen bir ideali olsun.
 
 1. $V(J) = \emptyset$ olması için gerek ve yeter koşul, bir $d \ge 0$ için $S_d \subseteq J$ olmasıdır. O zaman her $e \ge d$ için $S_e \subseteq J$'dir.
@@ -26,7 +26,7 @@ $J = S$ ise $V(J) = \emptyset$ ve $S_0 \subseteq J$'dir, dolayısıyla $J \ne S$
 
 Bu teoreme **projektif Nullstellensatz** (projective Nullstellensatz) denir. $\mathfrak{m} = (x_0, \dots, x_n)$ idealinin sıfır kümesi $\emptyset$'dir ve hiçbir $X$ projektif varyetesi için $I(X) = \mathfrak{m}$ değildir, çünkü $I(\emptyset) = S$'dir. Bu nedenle bazı kitaplar $\mathfrak{m}$'ye *ilgisiz ideal* der.
 
-::: corollary cor:pvar-dictionary (Projektif varyeteler ve idealler)
+::: corollary cor:pvar-dictionary (Projektif varyeteler ve idealler) {lean="none: Mathlib has the affine Nullstellensatz, but not the projective form with the irrelevant ideal, so the bijection with homogeneous radical ideals is not there"}
 $X \mapsto I(X)$ ve $J \mapsto V(J)$ dönüşümleri, $\mathbb{P}^n$'deki projektif varyeteler ile $S$'nin $\mathfrak{m}$'den farklı homojen radikal idealleri arasında birbirinin tersi olan birebir eşlemelerdir. Kapsamaları ters çevirirler ve indirgenemez varyeteler bunların arasındaki asal ideallerle eşleşir.
 :::
 
@@ -40,7 +40,7 @@ Cisim cebirsel kapalı olmalıdır. $\mathbb{R}$ üzerinde $x^2 + y^2 + z^2$ for
 
 İşte cebirin temel teoreminin projektif biçimi. Sonsuzdaki noktalarla birlikte istisnası yoktur.
 
-::: proposition prop:pvar-line-hypersurface (Doğrular hiperyüzeyleri keser)
+::: proposition prop:pvar-line-hypersurface (Doğrular hiperyüzeyleri keser) {lean="none: Mathlib has no factorization of a binary form over an algebraically closed field into linear forms, nor the zeros of a form on a line of P^n"}
 1. $k$ üzerinde, iki değişkenli, derecesi $d \ge 1$ olan sıfırdan farklı bir $F(s, t)$ formu $d$ tane doğrusal formun çarpımıdır. Demek ki $F$'nin $\mathbb{P}^1$'de en az bir ve en çok $d$ sıfırı, her doğrusal çarpanı saydığımızda ise tam $d$ sıfırı vardır.
 2. $F$, $\mathbb{P}^n$ üzerinde derecesi $d \ge 1$ olan bir form ve $L$, $\mathbb{P}^n$'de bir doğru olsun. O zaman ya $L \subseteq V(F)$'dir ya da $L$, $V(F)$'yi en az bir ve en çok $d$ noktada keser.
 :::

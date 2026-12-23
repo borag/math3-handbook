@@ -1,20 +1,20 @@
 ---
 title: "Yapıştırma"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/04-vspc-gluing.md
-source_hash: "59dfb8de"
+source_hash: "66f9e9e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Ön varyeteler
 
-::: definition def:vspc-prevariety (Ön varyete)
+::: definition def:vspc-prevariety (Ön varyete) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine open subsets of them as affine varieties, so prevarieties have no statement there"}
 Bir **ön varyete** (prevariety), sonlu sayıda afin açık alt kümenin birleşimi olan bir fonksiyonlu uzaydır.
 :::
 
 Bir açık alt küme, uzayın tamamının fonksiyonlarıyla bir afin varyete ise ona afin denir. Her kuazi projektif varyete bir ön varyetedir: afin açık kümelerden oluşan sonlu bir örtüsü vardır.
 
-::: lemma lem:vspc-prevariety (İlk özellikler)
+::: lemma lem:vspc-prevariety (İlk özellikler) {lean="none: Mathlib has no prevarieties as spaces with functions, so these first properties have no statement there"}
 $X$ bir ön varyete olsun.
 
 1. Afin açık kümeler $X$'in topolojisinin bir tabanıdır ve noktalar kapalıdır.
@@ -41,7 +41,7 @@ $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{ve} \quad \
 
 @eq:vspc-triple koşulu, $i$ sayfasından $l$ sayfasına $j$ sayfası üzerinden giden yolun, doğrudan yolla aynı noktayı verdiğini söyler. Bu veriler boyunca **varyetelerin yapıştırılması** (gluing of varieties), sonraki teoremin ön varyetesidir.
 
-::: theorem thm:vspc-gluing (Yapıştırma)
+::: theorem thm:vspc-gluing (Yapıştırma) {lean="none: Mathlib has gluing of schemes, but not of prevarieties as spaces with functions with the data of the book"}
 @eq:vspc-inverse ve @eq:vspc-triple koşullarını sağlayan yapıştırma verileri verilsin.
 
 1. Bir $X$ ön varyetesi ve şu özelliklerdeki $\psi_i : X_i \to X$ dönüşümleri vardır: her $\psi_i$, $X$'in açık bir alt kümesi üzerine bir izomorfizmadır, $\psi_i(X_i)$ kümeleri $X$'i örter, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$'dir ve $U_{ij}$ üzerinde $\psi_i = \psi_j \circ \varphi_{ij}$'dir.
@@ -75,7 +75,7 @@ $\mathbb{P}^2$'nin gerçek noktalarla çizilmiş üç sayfası. Her sayfada düz
 
 Afin varyetelerin bir çarpımı bir afin varyetedir ve kapalı kümeleri, kapalı kümelerin çarpımlarından daha fazladır. Ön varyeteler için afin parçaların çarpımlarını yapıştırırız.
 
-::: proposition prop:vspc-products (Ön varyetelerin çarpımları)
+::: proposition prop:vspc-products (Ön varyetelerin çarpımları) {lean="none: Mathlib has products of schemes, but not of prevarieties as spaces with functions with the universal property of the book"}
 $X$ ve $Y$ ön varyeteler olsun. İkililerin $X \times Y$ kümesi üzerinde şu özelliği taşıyan tam olarak bir ön varyete yapısı vardır. $X$'e ve $Y$'ye izdüşümler morfizmalardır ve bir $T$ fonksiyonlu uzayının herhangi $\alpha : T \to X$ ve $\beta : T \to Y$ morfizmaları için $(\alpha, \beta) : T \to X \times Y$ dönüşümü bir morfizmadır. $U \subseteq X$ ve $V \subseteq Y$ afin açık kümeler ise $U \times V$, halkası $k[U] \otimes_k k[V]$ olan bir afin açık alt kümedir. $X$ ve $Y$ indirgenemez ise $X \times Y$ indirgenemezdir.
 :::
 
@@ -93,11 +93,11 @@ Kuazi projektif $X$ ve $Y$ için bu, Bölüm 3'ün çarpımıdır. O $P$ çarpı
 
 İki orijinli doğru üzerinde $\mathbb{A}^1$'in iki kapsama dönüşümü $t = 0$ dışında çakışır, ama $0$'da çakışmaz. Demek ki iki morfizma yoğun bir küme üzerinde çakışıp yine de farklı olabilir. Sonraki tanım bunu dışarıda bırakır.
 
-::: definition def:vspc-variety (Varyete)
+::: definition def:vspc-variety (Varyete) {lean="none: Mathlib has no products of prevarieties as spaces with functions, which separated prevarieties need"}
 $\Delta_X = \{ (p, p) : p \in X \}$ köşegeni $X \times X$'in kapalı bir alt kümesi ise $X$ ön varyetesi bir **ayrılmış ön varyete**dir (separated prevariety). Bir **soyut varyete** (abstract variety) ya da kısaca bir varyete, ayrılmış bir ön varyetedir.
 :::
 
-::: proposition prop:vspc-separated (Ayrılmışlık ne verir?)
+::: proposition prop:vspc-separated (Ayrılmışlık ne verir?) {lean="none: Mathlib has no products of prevarieties and no separated prevarieties, so these statements have no statement there"}
 1. $X$ bir varyete, $T$ bir fonksiyonlu uzay ve $\alpha, \beta : T \to X$ morfizmalar olsun. $\alpha = \beta$ olan küme $T$ içinde kapalıdır. $T$ bir ön varyete ise $\alpha$'nın grafiği $T \times X$ içinde kapalıdır.
 2. $X$, $X_1, \dots, X_r$'nin yapıştırılması olsun. O zaman $X$ ancak ve ancak bütün $i, j$ için şu küme
 $$ \Gamma_{ij} = \{ (p, \varphi_{ij}(p)) : p \in U_{ij} \} $$ {#eq:vspc-graph}

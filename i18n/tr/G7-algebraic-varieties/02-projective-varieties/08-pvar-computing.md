@@ -1,7 +1,7 @@
 ---
 title: "Noktaları saymak"
 source: content/G7-algebraic-varieties/02-projective-varieties/08-pvar-computing.md
-source_hash: "993fcc17"
+source_hash: "cf65c92d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Resme *Fano düzlemi* denir. Çember, $x + y + z = 0$ doğrusudur.
 
 $\mathbb{F}_q$ üzerinde bir koniğin kaç noktası vardır? $xz = y^2$ koniğinin $q + 1$ noktası vardır, çünkü @prop:pvar-conic-line her cisim üzerinde geçerlidir. @thm:pvar-quadrics bu sayıyı $\mathbb{F}_q$ üzerinde rankı $3$ olan öteki koniklere taşımaz, çünkü ispatı karekökler alır.
 
-::: proposition prop:pvar-count-conic (Rankı 3 olan bir koniğin noktaları)
+::: proposition prop:pvar-count-conic (Rankı 3 olan bir koniğin noktaları) {lean="none: Mathlib has the number of solutions of quadratic equations over finite fields only through Gauss sums, not the q + 1 points of a conic in P^2"}
 $q$ tek sayı olsun ve $Q(x, y, z)$, $\mathbb{F}_q$ üzerinde derecesi $2$ ve rankı $3$ olan bir form olsun. O zaman $Q = 0$ koniğinin $\mathbb{P}^2(\mathbb{F}_q)$'da tam $q + 1$ noktası vardır.
 :::
 

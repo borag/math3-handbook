@@ -1,7 +1,7 @@
 ---
 title: "Sonlu gruplara göre bölümler"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/07-vspc-quotients.md
-source_hash: "dd0d6b6e"
+source_hash: "6beb0063"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Düzlemden $xz = y^2$ konisine $(s, t) \mapsto (s^2, st, t^2)$ dönüşümü, ge
 
 $X$ bir afin varyete ve $G$, $X$ üzerinde varyetenin otomorfizmalarıyla etki eden sonlu bir grup olsun. O zaman $G$, $A = k[X]$ üzerinde $(gf)(p) = f(g^{-1}p)$ ile etki eder. *Değişmezler*, $A^G = \{ f \in A : gf = f \text{, şu elemanların her biri için: } g \in G \}$ alt cebirinin elemanları, yani her yörünge üzerinde sabit olan fonksiyonlardır.
 
-::: theorem thm:vspc-quotient (Sonlu bir gruba göre bölüm)
+::: theorem thm:vspc-quotient (Sonlu bir gruba göre bölüm) {lean="none: Mathlib has invariant rings, but not their finite generation for a finite group acting on an affine algebra, nor the quotient variety"}
 Sonlu bir $G$ grubu $X$ afin varyetesi üzerinde etki etsin ve $A = k[X]$ olsun.
 
 1. $A^G$ halkası bir afin cebirdir ve $A$ onun üzerinde sonlu bir cebirdir.
@@ -46,7 +46,7 @@ $n = 2$ için bu, konidir. $n = 3$ için başka denklem olmadığının ispatı 
 
 Sonlu bir değişmeli grup $\mathbb{A}^n$ üzerinde doğrusal etki etsin ve $\operatorname{char} k$ mertebesini bölmesin. Uygun koordinatlarda köşegen matrislerle etki eder ve değişmezleri üsleri sayarak buluruz. Grubu $\mathbb{Z}/n_1 \times \dots \times \mathbb{Z}/n_r$ olarak yazalım ve $i$ çarpanının üreteci $x_j$'yi $\omega_i^{w_{ij}}$ ile çarpsın; burada $\omega_i$, $1$'in ilkel bir $n_i$'inci köküdür. $x^a$ tek terimlisi, bütün $i$'ler için $\sum_j w_{ij}a_j \equiv 0 \pmod{n_i}$ olduğunda değişmezdir.
 
-::: proposition prop:vspc-noether-bound (Üreteçlerin dereceleri)
+::: proposition prop:vspc-noether-bound (Üreteçlerin dereceleri) {lean="none: Mathlib has no bound by the group order on the degrees of generators of invariant rings, so Noether's bound has no statement there"}
 Mertebesi $N$ olan bir grubun böyle bir etkisi için değişmezlerin halkası, derecesi en çok $N$ olan değişmez tek terimliler tarafından üretilir.
 :::
 

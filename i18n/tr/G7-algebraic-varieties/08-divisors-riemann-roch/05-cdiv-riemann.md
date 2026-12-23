@@ -1,7 +1,7 @@
 ---
 title: "Riemann teoremi"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/05-cdiv-riemann.md
-source_hash: "0c83c227"
+source_hash: "d8001bb6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $$ s(D) = \deg D + 1 - l(D) . $$ {#eq:cdiv-defect}
 $\deg h = 2m + 1$ ve $\operatorname{char} k \ne 2$ olmak üzere $y^2 = h(x)$ üzerinde @eq:cdiv-hyperelliptic-count, bütün büyük $n$'ler için $s(nO) = m$ verir. $m = 1$ ve $n = 0, 1, 2, 3$ için değerler $0, 1, 1, 1$'dir. Riemann teoremi, her eğri üzerinde eksikliğin, bütün bölenler için birden, sınırlı olduğunu söyler.
 
-::: lemma lem:cdiv-defect (Üç kural)
+::: lemma lem:cdiv-defect (Üç kural) {lean="none: the rules for s(D) = deg D + 1 - l(D) need the finiteness of l(D), which Mathlib does not have for the spaces L(D) of the Lean files"}
 1. $s(0) = 0$.
 2. $D \sim E$ ise $s(D) = s(E)$'dir.
 3. $D \le E$ ise $s(D) \le s(E)$'dir.
@@ -22,7 +22,7 @@ $\deg h = 2m + 1$ ve $\operatorname{char} k \ne 2$ olmak üzere $y^2 = h(x)$ üz
 Kural 1, $l(0) = 1$'dir. Denk bölenlerin derecesi ve $l$ değeri aynıdır. Kural 3 için $D$'den $E$'ye, her seferinde bir nokta ekleyerek gideriz. Her adımda derece $1$ artar, $l$ ise en çok $1$ artar (@lem:cdiv-one-step).
 :::
 
-::: theorem thm:cdiv-riemann (Riemann teoremi)
+::: theorem thm:cdiv-riemann (Riemann teoremi) {lean="none: Mathlib has no finiteness of l(D) and no bound by the degree, which Riemann's theorem needs"}
 $C$ pürüzsüz bir projektif eğri olsun.
 
 1. $C$ üzerindeki her $D$ böleni için $l(D) \ge \deg D + 1 - g$ olacak biçimde en küçük bir $g \ge 0$ tam sayısı vardır.

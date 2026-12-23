@@ -1,7 +1,7 @@
 ---
 title: "Morfizmalar"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/03-mrat-morphisms.md
-source_hash: "8c9f45de"
+source_hash: "a87c78e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Birim dönüşüm ve morfizmaların bileşkeleri morfizmadır. Bir alt varyeteni
 
 Hedef $\mathbb{A}^m$'nin kapalı bir alt kümesi ise koordinatları test etmek yeter.
 
-::: proposition prop:mrat-to-affine (Bir afin varyeteye giden dönüşümler)
+::: proposition prop:mrat-to-affine (Bir afin varyeteye giden dönüşümler) {lean="none: the Lean files define morphisms of quasi-projective varieties, but Mathlib has no regular functions on them that would give the bijection with homomorphisms of rings"}
 $X$ kuazi projektif bir varyete, $Y \subseteq \mathbb{A}^m$ kapalı ve $\varphi : X \to Y$, koordinatları $\varphi_1, \dots, \varphi_m : X \to k$ olan bir dönüşüm olsun.
 
 1. $\varphi$ ancak ve ancak bütün $\varphi_i$'ler $X$ üzerinde regüler fonksiyonlar ise bir morfizmadır.
@@ -29,7 +29,7 @@ $X$ kuazi projektif bir varyete, $Y \subseteq \mathbb{A}^m$ kapalı ve $\varphi 
 
 “Bir $\mathbb{A}^n$ içinde kapalı” olma özelliği gömmeye bağlıdır. Bundan sonra kuazi projektif bir varyeteye, bir $\mathbb{A}^n$'nin kapalı bir alt kümesine izomorfsa *afin* deriz. Böyle bir $X$ için $k[X] = \mathcal{O}_X(X)$ yazarız.
 
-::: proposition prop:mrat-affine-basis (Afin açık kümeler)
+::: proposition prop:mrat-affine-basis (Afin açık kümeler) {lean="none: Mathlib has no affine open subsets of quasi-projective varieties, so the basis of the topology has no statement there"}
 1. $X$ afin ve $f \in k[X]$ olsun. O zaman $D(f)$ açık kümesi afindir.
 2. Her kuazi projektif varyetede afin açık kümeler topolojinin bir tabanını oluşturur.
 :::
@@ -41,7 +41,7 @@ $X$ kuazi projektif bir varyete, $Y \subseteq \mathbb{A}^m$ kapalı ve $\varphi 
 
 ## Formlarla verilen dönüşümler
 
-::: proposition prop:mrat-forms (Projektif uzaya giden morfizmalar)
+::: proposition prop:mrat-forms (Projektif uzaya giden morfizmalar) {lean="none: Mathlib has no morphisms of quasi-projective varieties given by forms, so the local description of a morphism to P^m has no statement there"}
 $X \subseteq \mathbb{P}^n$ kuazi projektif bir varyete olsun.
 
 1. $F_0, \dots, F_m$, $X$ içinde ortak sıfırı olmayan, aynı dereceden formlar olsun. O zaman $p \mapsto [F_0(p) : \dots : F_m(p)]$ bir $X \to \mathbb{P}^m$ morfizmasıdır.
@@ -69,7 +69,7 @@ $\mathbb{A}^1$'den sivri noktalı kübiğe giden $t \mapsto (t^2, t^3)$ dönüş
 
 $\mathbb{A}^1$ içinde bir noktanın tümleyeni afindir. Düzlemde bu yanlıştır.
 
-::: proposition prop:mrat-punctured (Delinmiş düzlem)
+::: proposition prop:mrat-punctured (Delinmiş düzlem) {lean="none: the regular functions on the punctured plane need Hartogs-type extension over the ring k[x, y], which Mathlib does not have for varieties"}
 $U = \mathbb{A}^2 \setminus \{ (0, 0) \}$ olsun. $U$ üzerindeki her regüler fonksiyon, $k[x, y]$'deki bir polinomun kısıtlamasıdır. $U$ varyetesi afin değildir.
 :::
 

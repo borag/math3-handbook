@@ -1,7 +1,7 @@
 ---
 title: "Noktaları önceden verilen eğriler"
 source: content/G7-algebraic-varieties/06-plane-curves/08-pcrv-systems.md
-source_hash: "cb4a4d2d"
+source_hash: "0fdbcead"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $W \subseteq S_d$, $W \ne 0$ olan bir doğrusal alt uzay olsun. $W$'nin sıfırd
 
 Bir eğri demeti, $F$ ve $G$ onun iki farklı eğrisi olmak üzere, $[s : t] \in \mathbb{P}^1$ olan $sF + tG$ eğrilerinden oluşur. Taban noktaları $F$ ve $G$'nin ortak noktalarıdır. Başka herhangi bir $p$ noktasından eğri demetinin tek bir eğrisi geçer, çünkü $sF(p) + tG(p) = 0$'ın tek bir $[s : t]$ çözümü vardır.
 
-::: proposition prop:pcrv-conditions (Katlı noktalardan gelen koşullar)
+::: proposition prop:pcrv-conditions (Katlı noktalardan gelen koşullar) {lean="none: Mathlib has the homogeneous components of polynomials, but not the count of the linear conditions that a multiple point puts on forms of degree d"}
 $p_1, \dots, p_r$, $\mathbb{P}^2$'nin farklı noktaları, $m_1, \dots, m_r \ge 0$ ve $d \ge 1$ tam sayılar olsun. $W \subseteq S_d$, $0$'dan ve bütün $i$'ler için $m_{p_i}(F) \ge m_i$ olan bütün $F$ formlarından oluşsun.
 
 1. $W$, $S_d$'nin bir doğrusal alt uzayıdır ve koboyutu en çok $\sum_i \frac{1}{2}m_i(m_i + 1)$'dir.
@@ -59,7 +59,7 @@ Bölüm 7'de daha fazlasını gösteririz: bu noktaların sekizinden geçen her 
 
 Derecesi $d \ge 2$ olan indirgenemez bir eğrinin katlılığı $d$ olan noktası yoktur, çünkü iki değişkenli, derecesi $d$ olan bir form doğruların bir çarpımıdır. $d - 1$ katlılığı mümkündür: $d = 3$ için @thm:pcrv-cubics teoreminin tekil kübiklerini elde ederiz.
 
-::: proposition prop:pcrv-monoid (Katlılığı dereceden bir eksik olan bir nokta)
+::: proposition prop:pcrv-monoid (Katlılığı dereceden bir eksik olan bir nokta) {lean="none: Mathlib has no rational curves in P^2 and no lines through a point of multiplicity d - 1 as a parametrization"}
 $F$, derecesi $d \ge 2$ olan ve katlılığı $d - 1$ olan bir $p$ noktası bulunan indirgenemez bir eğri olsun. O zaman $V(F)$ rasyonel bir eğridir.
 :::
 

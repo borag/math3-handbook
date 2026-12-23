@@ -1,7 +1,7 @@
 ---
 title: "Dört doğru"
 source: content/G7-algebraic-varieties/10-grassmannians/07-grsm-four-lines.md
-source_hash: "00691d63"
+source_hash: "c227e261"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $b_{ij} = B(p_i, p_j)$ sayıları, dört doğrudan hangilerinin birbiriyle kesi�
 $$ x = b_{12}b_{34} , \quad y = b_{13}b_{24} , \quad z = b_{14}b_{23} , \qquad \Delta = x^2 + y^2 + z^2 - 2xy - 2yz - 2zx . $$ {#eq:grsm-delta}
 $p_i$ vektörlerinden birini $c \in k^*$ ile çarparsak $x$, $y$ ve $z$, $c$ ile, $\Delta$ ise $c^2$ ile çarpılır. Demek ki $\Delta \ne 0$ koşulu yalnızca doğrulara bağlıdır.
 
-::: theorem thm:grsm-four-lines (Dört doğru)
+::: theorem thm:grsm-four-lines (Dört doğru) {lean="none: Mathlib has no Grassmannian G(2, 4) as a variety, so the two lines that meet four general lines have no statement there"}
 $k$, karakteristiği ne olursa olsun, cebirsel kapalı bir cisim olsun.
 
 1. $\Delta \ne 0$ ise $L_1, \dots, L_4$ doğrularının dördünü de $\mathbb{P}^3$ içinde tam iki doğru keser. $\Delta \ne 0$ koşulu, indirgenemez $\mathrm{Gr}(2, 4)^4$ varyetesinin boş olmayan açık bir alt kümesi üzerinde sağlanır.
@@ -61,7 +61,7 @@ Herhangi ikisi aykırı olan üç doğru tek bir kuadrik yüzeyin üzerindedir v
 
 İki sayısını bulmanın daha eski bir yolu vardır: doğruları, yanıtı görebileceğimiz özel bir konuma taşımak.
 
-::: proposition prop:grsm-rules (Uzaydaki doğrular üzerindeki koşullar)
+::: proposition prop:grsm-rules (Uzaydaki doğrular üzerindeki koşullar) {lean="none: Mathlib has no lines and planes of P^3 with the incidence of lines, so these conditions on lines in space have no statement there"}
 $\mathbb{P}^3$ içinde $M, M'$ doğrular, $P, P'$ noktalar ve $H, H'$ düzlemler olsun.
 
 1. $M$ ve $M'$ yalnız bir $P$ noktasında kesişiyorsa ve $H$ düzleminde bulunuyorsa, ikisini de kesen doğrular $P$'den geçen doğrular ile $H$ içindeki doğrulardır.
@@ -91,7 +91,7 @@ Demek ki @eq:grsm-sigma-four, bu özel konumdaki dört doğru hakkında doğru b
 
 Başka problemler için bu adım daha zordur. Schubert'in zamanında, sonlu kaldığı sürece sayının aynı kaldığı varsayılıyordu. Hilbert'in on beşinci problemi bir ispat ister [@hilbert1902b]. Aşağıdaki teorem yanıtın bir biçimidir. Onu ispatsız ifade ediyoruz. $k^n$ içinde bir *tam bayrak* $E$, @eq:grsm-flag içindeki gibi bir alt uzay zinciridir ve $X_I(E)$, standart bayrağın yerine $E$ bayrağı için Schubert varyetesidir. Bunun $\mathrm{Gr}(r, n)$ içindeki koboyutu $r(n - r) - d(I)$'dır.
 
-::: theorem thm:grsm-schubert (Schubert hesabı, ispatsız)
+::: theorem thm:grsm-schubert (Schubert hesabı, ispatsız) {lean="none: Mathlib has no Schubert varieties with their intersections and no cohomology of Grassmannians, so Schubert calculus has no statement there"}
 $k$, karakteristiği $0$ olan cebirsel kapalı bir cisim ve $0 < r < n$ olsun.
 
 1. $X_{I_1}, \dots, X_{I_m}$'nin koboyutlarının toplamı $r(n - r)$ olsun. Tam bayrakların $(E^1, \dots, E^m)$ listelerinin, içindeki listeler için $X_{I_1}(E^1) \cap \dots \cap X_{I_m}(E^m)$'nin sonlu bir küme olduğu, boş olmayan açık bir kümesi vardır. Bunun noktalarının $N(I_1, \dots, I_m)$ sayısı bu açık kümedeki bütün listeler için aynıdır.

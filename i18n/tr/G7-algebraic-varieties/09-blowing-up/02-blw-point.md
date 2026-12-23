@@ -1,7 +1,7 @@
 ---
 title: "Düzlemin bir noktasının patlatılması"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "7dc51772"
+source_hash: "e262ce51"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Düzlemin bir noktada gerçek patlatması. Noktadan geçen her doğru, yönüne 
 
 $B$'nin $q \ne 0$ olan ikilileri, $q \mapsto [x(q) : y(q)]$ dönüşümünün, yani orijinden izdüşümün grafiğidir. Bu, her varyete için işler.
 
-::: definition def:blw-variety (Bir varyetenin bir noktada patlatılması)
+::: definition def:blw-variety (Bir varyetenin bir noktada patlatılması) {lean="none: Mathlib has no projection from a point and no products of quasi-projective varieties, so the blow-up of a variety at a point has no statement there"}
 $X \subseteq \mathbb{P}^n$ bir kuazi projektif varyete, $p \in X$ ve $\pi_p$, $p$'den izdüşüm (@def:vdim-projection) olsun. *$X$'in $p$'deki patlatması*,
 $$ \{ (q, \pi_p(q)) : q \in X, \ q \ne p \} \subseteq X \times \mathbb{P}^{n - 1} $$
 grafiğinin $X \times \mathbb{P}^{n - 1}$ içindeki $\widetilde{X}$ kapanışıdır; onunla birlikte $\sigma : \widetilde{X} \to X$ birinci izdüşümü alınır. $E = \sigma^{-1}(p)$ kümesi *istisnai kümedir* ve bir eğriyse istisnai eğridir.
@@ -56,7 +56,7 @@ $X$ projektifse $\widetilde{X}$, $X \times \mathbb{P}^{n - 1}$'in kapalı bir al
 
 Tanım $X$'in gömmesini kullanır. Pürüzsüz bir yüzey üzerinde yalnızca iki fonksiyon önemlidir ve yerel parametrelerin her seçimi aynı sonucu verir.
 
-::: proposition prop:blw-local (Bir yüzeyin pürüzsüz bir noktasının patlatılması)
+::: proposition prop:blw-local (Bir yüzeyin pürüzsüz bir noktasının patlatılması) {lean="none: Mathlib has no local parameters at a point of a variety as regular functions, so the local form of the blow-up has no statement there"}
 $X$ bir kuazi projektif varyete ve $p$, $X$'in $\dim_p X = 2$ olan pürüzsüz bir noktası olsun. $s, t$, $p$'de yerel parametreler olsun. O zaman $p$'nin öyle bir $U$ açık komşuluğu vardır ki $s$ ve $t$ onun üzerinde regülerdir, biricik ortak sıfırları $p$'dir ve $U$ üzerinde şu izomorfizma vardır:
 $$ \sigma^{-1}(U) \;\cong\; U_{s, t} = \{ (q, [a : b]) \in U \times \mathbb{P}^1 : s(q)\,b = t(q)\,a \} . $$ {#eq:blw-local}
 Demek ki $E$, $\mathbb{P}^1$'e izomorftur. $E$'nin bütün noktaları $\widetilde{X}$ üzerinde pürüzsüzdür. $(p, [1 : c])$ noktasında $s$ ve $t/s - c$ fonksiyonları yerel parametrelerdir ve orada $E$'nin denklemi $s = 0$'dır.
@@ -78,7 +78,7 @@ Birincisi, $A(q)$'nun rankı $2$ olduğundan, $U_{s, t}$ üzerinde bir morfizmad
 
 Demek ki $E$ yakınında patlatma, $x$ ve $y$ yerine $s$ ve $t$ ile, düzlemin patlatması gibi görünür. Yüzeylerin $p$ yakınındaki bir izomorfizması, patlatmaların $E$ yakınındaki bir izomorfizmasını verir. $E$'nin bir noktasına $p$'de bir *yön* deriz.
 
-::: corollary cor:blw-smooth-surface (Patlatmalar yinelenebilir)
+::: corollary cor:blw-smooth-surface (Patlatmalar yinelenebilir) {lean="none: Mathlib has no blow-up of a variety and no smooth projective surfaces, so this corollary has no statement there"}
 $X$ pürüzsüz ve indirgenemez bir projektif yüzey ve $p \in X$ olsun. O zaman $\widetilde{X}$ pürüzsüz ve indirgenemez bir projektif yüzeydir. $X$'in her noktasının, $\mathbb{A}^2$'nin açık bir alt kümesine izomorf olan bir komşuluğu varsa $\widetilde{X}$'in de bu özelliği vardır.
 :::
 

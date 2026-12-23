@@ -1,7 +1,7 @@
 ---
 title: "Projektif varyeteler tamdır"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/05-mrat-complete.md
-source_hash: "b537f08b"
+source_hash: "e74ddf85"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Zariski topolojisinde her varyete, $\mathbb{A}^1$ bile, açık örtüler anlamında kompakttır. Demek ki bu kavram $\mathbb{A}^1$'i $\mathbb{P}^1$'den ayırmaz. Topolojide kompakt uzayların başka bir betimlemesi vardır: $K$, ancak ve ancak her $Y$ uzayı için $K \times Y \to Y$ izdüşümü kapalı kümeleri kapalı kümelere gönderiyorsa kompakttır. Bu, varyeteler için işler.
 
-::: definition def:mrat-complete (Tam varyete)
+::: definition def:mrat-complete (Tam varyete) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which the definition of a complete variety needs"}
 Her kuazi projektif $Y$ varyetesi için $X \times Y \to Y$ izdüşümü kapalı kümeleri kapalı kümelere gönderiyorsa kuazi projektif $X$ varyetesine **tam varyete** (complete variety) denir.
 :::
 
@@ -22,7 +22,7 @@ $y$ koordinatlı doğru üzerindeki iki kapalı küme ve bunların doğru üzeri
 
 ## Teorem
 
-::: theorem thm:mrat-complete (Projektif varyeteler tamdır)
+::: theorem thm:mrat-complete (Projektif varyeteler tamdır) {lean="none: Mathlib has no product of quasi-projective varieties and no elimination theory, which the main theorem of elimination needs"}
 $X$ projektif bir varyete ve $Y$ kuazi projektif bir varyete olsun. $Z \subseteq X \times Y$ kapalı ise $X \times Y \to Y$ izdüşümü altındaki görüntüsü $Y$ içinde kapalıdır.
 :::
 
@@ -48,7 +48,7 @@ Demek ki $W_1$, $y^2 \ne 1$ açık kümesidir. $y = \pm 1$ için formların $[1 
 
 ## Sonuçlar
 
-::: corollary cor:mrat-image (Bir projektif varyetenin görüntüsü)
+::: corollary cor:mrat-image (Bir projektif varyetenin görüntüsü) {lean="none: Mathlib has no completeness of projective varieties, so the closed image of a projective variety has no statement there"}
 $X$ projektif bir varyete ve $\varphi : X \to Y$, kuazi projektif bir varyeteye giden bir morfizma olsun. O zaman $\varphi(X)$, $Y$ içinde kapalıdır.
 :::
 
@@ -56,7 +56,7 @@ $X$ projektif bir varyete ve $\varphi : X \to Y$, kuazi projektif bir varyeteye 
 @prop:mrat-graph gereğince $\varphi$'nin grafiği $X \times Y$ içinde kapalıdır ve $\varphi(X)$ bunun $Y$ içindeki görüntüsüdür.
 :::
 
-::: corollary cor:mrat-constant (Bir projektif varyete üzerindeki regüler fonksiyonlar)
+::: corollary cor:mrat-constant (Bir projektif varyete üzerindeki regüler fonksiyonlar) {lean="none: Mathlib has no regular functions on projective varieties and no completeness theorem, so their constancy has no statement there"}
 $X$ projektif bir varyete ve $f \in \mathcal{O}_X(X)$ olsun. $X$ indirgenemezse, hatta yalnızca bağlantılıysa, $f$ sabittir. Genel olarak $f$, $X$'in her bağlantılı bileşeni üzerinde sabittir.
 :::
 
@@ -64,7 +64,7 @@ $X$ projektif bir varyete ve $f \in \mathcal{O}_X(X)$ olsun. $X$ indirgenemezse,
 $f$'yi bir $X \to \mathbb{A}^1 \subseteq \mathbb{P}^1$ morfizması olarak görün. @cor:mrat-image gereğince görüntü $\mathbb{P}^1$ içinde kapalıdır ve sonsuzdaki noktayı içermez. $\mathbb{P}^1$'in, $\mathbb{P}^1$ dışındaki kapalı alt kümeleri sonludur, dolayısıyla görüntü sonludur. $X$ bağlantılı ise görüntü bağlantılıdır, dolayısıyla tek bir noktadır. İndirgenemez bir uzay bağlantılıdır. Son ifade için bunu bağlantılı bileşenlere uygulayın. Her biri, sonlu sayıdaki indirgenemez bileşenden bazılarının birleşimidir, dolayısıyla $X$ içinde kapalıdır ve projektiftir.
 :::
 
-::: corollary cor:mrat-affine-projective (Afin ve projektif)
+::: corollary cor:mrat-affine-projective (Afin ve projektif) {lean="none: Mathlib has no completeness of projective varieties and no morphisms to affine varieties as sets of points, so this corollary has no statement there"}
 İndirgenemez bir projektif varyeteden bir afin varyeteye giden bir morfizma sabittir. Hem projektif hem afin olan kuazi projektif bir varyete sonlu bir kümedir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlar"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/04-mrat-products.md
-source_hash: "986b91f3"
+source_hash: "c648b568"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Uzunluğu $n + 1$ olan bir $a \ne 0$ sütun vektörü ile uzunluğu $m + 1$ olan bir $b \ne 0$ satır vektörünün bir çarpımı vardır: rankı $1$ olan $(a_ib_j)$ matrisi. Bunun elemanları iki noktayı da kullanır ve hiçbir şey kaybolmaz.
 
-::: proposition prop:mrat-segre (Segre gömmesi)
+::: proposition prop:mrat-segre (Segre gömmesi) {lean="none: Mathlib has no Segre map of projective spaces, and its image with the equations z_ij z_kl = z_il z_kj needs a computation that Mathlib does not give"}
 $N = (n + 1)(m + 1) - 1$ olsun ve $0 \le i \le n$ ve $0 \le j \le m$ olmak üzere $z_{ij}$'ler $\mathbb{P}^N$'nin koordinatları olsun. Şu dönüşüm birebirdir:
 $$ \sigma : \mathbb{P}^n \times \mathbb{P}^m \to \mathbb{P}^N , \qquad \sigma([a], [b]) = [a_ib_j]_{i, j} $$ {#eq:mrat-segre}
 Görüntüsü, denklemleri $z_{ij}z_{kl} = z_{il}z_{kj}$ olan $\Sigma_{n, m}$ projektif varyetesidir.
@@ -24,7 +24,7 @@ $a$'nın $\lambda$ ve $b$'nin $\mu$ çarpanları matrisin $\lambda\mu$ çarpanı
 
 $\sigma$ dönüşümüne **Segre gömmesi** (Segre embedding) denir. Onu $\mathbb{P}^n \times \mathbb{P}^m$'yi bir projektif varyete yapmak için kullanırız: kapalı kümeleri ve regüler fonksiyonları $\Sigma_{n, m}$'ninkilerdir. Sonraki önerme, bunun iki çarpanın koordinatlarında ne demek olduğunu söyler. $x_0, \dots, x_n, y_0, \dots, y_m$ değişkenli bir $F$ polinomuna, tek terimlilerinin her birinin $x_i$'lere göre derecesi $d$ ve $y_j$'lere göre derecesi $e$ ise, $(d, e)$ dereceli *bihomojen* polinom deyin. O zaman $F = 0$ denkleminin $\mathbb{P}^n \times \mathbb{P}^m$'nin noktalarında bir anlamı vardır.
 
-::: proposition prop:mrat-product (Projektif uzayların çarpımları)
+::: proposition prop:mrat-product (Projektif uzayların çarpımları) {lean="none: Mathlib has no product of projective varieties with its Zariski topology and its bihomogeneous equations"}
 1. $\mathbb{P}^n \times \mathbb{P}^m$'nin kapalı alt kümeleri, bihomojen polinomların ortak sıfır kümeleridir.
 2. $U_i \times U_j$ açık kümesi $\mathbb{A}^n \times \mathbb{A}^m = \mathbb{A}^{n + m}$'ye izomorftur.
 3. İki izdüşüm morfizmadır. Kuazi projektif bir $Z$ varyetesinden $\mathbb{P}^n \times \mathbb{P}^m$'ye giden bir $\varphi$ dönüşümü, ancak ve ancak $Z \to \mathbb{P}^n$ ve $Z \to \mathbb{P}^m$ bileşenlerinin ikisi de morfizma ise bir morfizmadır.
@@ -54,7 +54,7 @@ Rankı $4$ olan bir kuadrik; gerçek $\mathbb{A}^3$ uzayında $x^2 + y^2 = z^2 +
 
 Topolojide bir uzay, ancak ve ancak köşegeni çarpım içinde kapalı ise Hausdorff uzayıdır. Zariski topolojisi hemen hemen hiçbir zaman Hausdorff değildir. Ama $X \times X$'in topolojisi çarpım topolojisinden daha incedir ve köşegen yine de kapalıdır.
 
-::: proposition prop:mrat-graph (Köşegen ve grafik)
+::: proposition prop:mrat-graph (Köşegen ve grafik) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which is not the product topology, so the diagonal and the graph have no statement there"}
 $X$ ve $Y$ kuazi projektif varyeteler ve $\varphi, \psi : X \to Y$ morfizmalar olsun.
 
 1. $\Delta_Y = \{ (q, q) : q \in Y \}$ köşegeni $Y \times Y$ içinde kapalıdır.

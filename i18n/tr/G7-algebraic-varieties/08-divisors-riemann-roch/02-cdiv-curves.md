@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz projektif eğriler ve cisimleri"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/02-cdiv-curves.md
-source_hash: "aea351a7"
+source_hash: "ccbee528"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Doğru üzerinde $t - a$, $a$'da, $1/t$ ise $\infty$'da bir yerel üreteçtir, d
 $\operatorname{char} k \ne 2$ ve sonsuzdaki noktası $O$ olmak üzere $C : y^2 = x^3 - x$ olsun. $O$'daki teğet doğru $z = 0$'dır, dolayısıyla $w = x/y$ orada bir yerel üreteçtir. @eq:cdiv-cubic-infinity ve @eq:cdiv-cubic-orders gereğince $\operatorname{ord}_O x = -2$ ve $\operatorname{ord}_O y = -3$'tür. $(0, 0)$ noktasında teğet doğru $x = 0$'dır. Demek ki $y$ bir yerel üreteçtir ve $x = y^2/(x^2 - 1)$'in mertebesi $2$'dir. Aynı biçimde $x - 1$ ve $x + 1$'in sırasıyla $(1, 0)$ ve $(-1, 0)$'daki mertebeleri $2$'dir. $b \ne 0$ olan bir $(a, b)$ noktasında teğet doğru düşey değildir ve $x - a$ bir yerel üreteçtir.
 :::
 
-::: lemma lem:cdiv-finite (Sonlu sayıda sıfır ve kutup)
+::: lemma lem:cdiv-finite (Sonlu sayıda sıfır ve kutup) {lean="none: Mathlib has no function field of a smooth projective curve with its orders at points, so the finiteness of zeros and poles has no statement there"}
 Sıfırdan farklı bir $f \in k(C)$ fonksiyonunun yalnızca sonlu sayıda sıfırı ve kutbu vardır.
 :::
 
@@ -46,7 +46,7 @@ Düzlemin $(x, y) \mapsto [x : y]$ dönüşümünün $(0, 0)$'da değeri yoktur 
 $y^2 = x^3 - x$'in gerçek noktaları ve $p = (0, 0)$ ile eğrinin ikinci bir $q$ noktasından geçen bazı doğrular. $q$'yu doğrusuna gönderen rasyonel dönüşümün başta $p$'de değeri yoktur. $q$, $p$'ye doğru ilerlerken doğrular $x = 0$ teğet doğrusuna döner ve $p$'deki değer budur.
 :::
 
-::: proposition prop:cdiv-extend (Pürüzsüz bir eğriden rasyonel dönüşümler)
+::: proposition prop:cdiv-extend (Pürüzsüz bir eğriden rasyonel dönüşümler) {lean="none: Mathlib has no rational maps from curves to projective varieties, so their extension at smooth points has no statement there"}
 $U$, boyutu $1$ olan ve bütün noktaları pürüzsüz olan indirgenemez bir kuazi projektif varyete, $Y$ ise bir projektif varyete olsun. Her $\varphi : U \dashrightarrow Y$ rasyonel dönüşümü bir morfizmadır: tanım bölgesi $U$'dur.
 :::
 
@@ -56,7 +56,7 @@ $Y \subseteq \mathbb{P}^n$ ve $p \in U$ olsun. Dönüşüm, hepsi birden $0$ olm
 
 Varsayımların her biri gereklidir. Düzlemin boyutu $2$'dir. $\operatorname{char} k \ne 2$ için $y^2 = x^2 + x^3$ düğümlü eğrisi pürüzsüz değildir ve $[x : y]$ dönüşümünün onun çift katlı noktasında iki limiti vardır. $Y$ projektif değilse ve $\mathbb{A}^1$ ise $1/t$'nin $t = 0$'da değeri yoktur. $Y = \mathbb{P}^1$ ile değeri $\infty$'dur. Böylece sabit olmayan her $f \in k(C)$ bir $f : C \to \mathbb{P}^1$ morfizmasıdır ve kutupları $\infty$'un üzerindeki noktalardır.
 
-::: corollary cor:cdiv-fields (Eğriler ve cisimler)
+::: corollary cor:cdiv-fields (Eğriler ve cisimler) {lean="none: Mathlib has no morphisms of smooth projective curves and no function fields of them, so the equivalence with fields has no statement there"}
 $C$ ve $C'$ pürüzsüz projektif eğriler olsun.
 
 1. Bir $\varphi : C \to C'$ morfizması sabit ya da örtendir.
@@ -74,7 +74,7 @@ Demek ki pürüzsüz projektif eğrilerin birasyonel bir dönüşümü bir izomo
 
 ## Noktalar değerleme halkalarıdır
 
-::: proposition prop:cdiv-points (Noktalar ve ayrık değerleme halkaları)
+::: proposition prop:cdiv-points (Noktalar ve ayrık değerleme halkaları) {lean="none: Mathlib has no local rings of a smooth projective curve at its points, so the bijection with discrete valuation rings of k(C) has no statement there"}
 $p \mapsto \mathcal{O}_{C,p}$ eşlemesi, $C$'nin noktalarından, $k \subseteq V$ olan ve kesirler cismi $k(C)$ olan $V$ ayrık değerleme halkalarına birebir örten bir eşlemedir.
 :::
 
@@ -92,7 +92,7 @@ $k(t)$ için bu, onun $k$ üzerindeki ayrık değerleme halkalarının $a \in k$
 
 $M$, $k$'nin aşkınlık derecesi $1$ olan, sonlu üreteçli bir genişleme cismi olsun. Fonksiyon cismi bu olan bir eğri arıyoruz. @thm:vdim-hypersurface-model gereğince bir düzlem eğrisi vardır, ama onun tekil noktaları olabilir. Tam kapanış bunları ortadan kaldırır.
 
-::: theorem thm:cdiv-model (Pürüzsüz projektif model)
+::: theorem thm:cdiv-model (Pürüzsüz projektif model) {lean="none: Mathlib has no smooth projective model of a function field of transcendence degree 1, which needs the normalization of curves"}
 $M$, $k$'nin $\operatorname{trdeg}_k M = 1$ olan sonlu üreteçli bir genişleme cismi olsun. $k$-cebirleri olarak $k(C) \cong M$ olan pürüzsüz bir projektif $C$ eğrisi vardır ve böyle herhangi iki eğri izomorftur. $C$'nin noktaları, $k \subseteq V$ olan ve kesirler cismi $M$ olan $V$ ayrık değerleme halkalarına karşılık gelir.
 :::
 

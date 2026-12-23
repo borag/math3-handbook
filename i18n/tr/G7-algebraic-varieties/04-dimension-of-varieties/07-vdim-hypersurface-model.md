@@ -1,7 +1,7 @@
 ---
 title: "Hiperyüzeyler yeter"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/07-vdim-hypersurface-model.md
-source_hash: "1c13d5e2"
+source_hash: "57a50f87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Demek ki hiçbir bilgi kaybolmaz: uzay eğrisi @eq:vdim-plane-model düzlem eğr
 
 İspat ilkel eleman teoremini kullanır ve bu, ayrılabilir bir genişleme gerektirir. Karakteristik $p$'de neyin ters gidebileceğinin bir örneği şudur. Fonksiyon cismi $k(y)$ olan doğruyu alın ve $x = y^p$ olsun. O zaman $x$, $k(y)$'nin $k$ üzerinde bir aşkınlık tabanıdır, ama $k(y)$, $k(x)$ üzerinde ayrılabilir değildir. Öteki seçim olan $y$ iyidir. İyi bir seçim her zaman vardır.
 
-::: lemma lem:vdim-separating (Ayıran bir aşkınlık tabanı)
+::: lemma lem:vdim-separating (Ayıran bir aşkınlık tabanı) {lean="none: Mathlib has separable extensions and transcendence bases, but not a separating transcendence basis chosen among the generators over a perfect field"}
 $k$ mükemmel bir cisim ve $K = k(a_1, \dots, a_m)$ sonlu üreteçli bir genişleme cismi olsun. O zaman $a_i$ elemanlarından bazıları, $K$'nin $k$ üzerinde, şu özelliği taşıyan bir aşkınlık tabanını oluşturur: $K$, onların $k$ üzerinde ürettiği cismin sonlu ayrılabilir bir genişlemesidir.
 :::
 
@@ -32,7 +32,7 @@ $\partial G/\partial T_i \ne 0$ olsun ve $L$, $j \ne i$ olan bütün $a_j$'lerin
 
 Cebirsel kapalı bir cisim mükemmeldir (A5, @def:sepn-perfect), dolayısıyla lemma bizim $k$ cismimiz için geçerlidir.
 
-::: theorem thm:vdim-hypersurface-model (Her varyete bir hiperyüzeyle birasyoneldir)
+::: theorem thm:vdim-hypersurface-model (Her varyete bir hiperyüzeyle birasyoneldir) {lean="none: Mathlib has no birational equivalence of varieties and no primitive element theorem combined with a separating transcendence basis"}
 $X$, boyutu $r$ olan indirgenemez bir kuazi projektif varyete olsun. O zaman $X$, $\mathbb{A}^{r + 1}$ içindeki indirgenemez bir hiperyüzeyle ve $\mathbb{P}^{r + 1}$ içindeki indirgenemez bir hiperyüzeyle birasyoneldir.
 :::
 

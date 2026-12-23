@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz noktalar"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/04-tspc-smooth.md
-source_hash: "1a887b53"
+source_hash: "9d337605"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Yüzeylerin tekil noktalardan oluşan eğrileri olabilir (@fig:tspc-singular).
 
 İki bileşenin kesiştiği bir noktada gereğinden çok yön vardır. Bu bir teoremdir (@fig:tspc-singular, ortada).
 
-::: proposition prop:tspc-one-component (Tek bir bileşen)
+::: proposition prop:tspc-one-component (Tek bir bileşen) {lean="none: Mathlib has no regular local rings of varieties at points and no components through a point, so this statement is not there"}
 $X$'in pürüzsüz bir noktası $X$'in yalnızca bir bileşeni üzerindedir.
 :::
 
@@ -49,7 +49,7 @@ Karşıtı yanlıştır. $y^2 = x^3$ sivri noktalı eğrisi indirgenemezdir ve o
 
 ## Noktaların çoğu pürüzsüzdür
 
-::: theorem thm:tspc-smooth-dense (Pürüzsüz noktalar yoğundur)
+::: theorem thm:tspc-smooth-dense (Pürüzsüz noktalar yoğundur) {lean="none: Mathlib has no Jacobian criterion over a variety, so the openness and density of the smooth points have no statement there"}
 $X$ boş olmayan bir kuazi projektif varyete olsun. $X$'in pürüzsüz noktalarının kümesi $X$ içinde açık ve yoğundur. Özel olarak $\operatorname{Sing} X$ kapalı bir kümedir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bir hiperyüzeyle kesmek"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/04-vdim-cutting.md
-source_hash: "1b8e15b7"
+source_hash: "bce11e53"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $x^2 + y^2 + z^2 = 1$ küresini bir düzlemle, derecesi $2$ olan bir yüzeyle ve
 Dereceleri $1$, $2$ ve $3$ olan yüzeylerle kesilen $x^2 + y^2 + z^2 = 1$ küresi: $z = \tfrac{3}{10}$, $z^2 = \tfrac14$ ve $4z^3 - 3z = \tfrac12(4x^3 - 3x)$. Gerçek bir resimde $z = 2$ düzlemi küreye değmez. $\mathbb{C}$ üzerinde ise ondan $x^2 + y^2 = -3$ eğrisini keser.
 :::
 
-::: theorem thm:vdim-hypersurface (Bir hiperyüzeyle kesmek)
+::: theorem thm:vdim-hypersurface (Bir hiperyüzeyle kesmek) {lean="none: Mathlib has Krull's principal ideal theorem, but not its form for the components of V(f) in an irreducible variety with their dimension r - 1"}
 1. $X$, boyutu $r$ olan indirgenemez bir kuazi projektif varyete ve $f \in \mathcal{O}_X(X)$, $f \ne 0$ olsun. O zaman $V(f) = \{ p \in X : f(p) = 0 \}$'ın her bileşeninin boyutu $r - 1$'dir. $X$ afin ise $V(f)$ yalnızca $f$, $k[X]$'in bir tersinir elemanı ise boştur.
 2. $X \subseteq \mathbb{P}^n$, boyutu $r$ olan indirgenemez bir projektif varyete ve $F$, derecesi en az $1$ olan ve $X$ üzerinde özdeş olarak $0$ olmayan bir form olsun. $r \ge 1$ ise $X \cap V(F)$ boş değildir ve saf boyutu $r - 1$'dir. $r = 0$ ise boştur.
 :::
@@ -29,7 +29,7 @@ Dereceleri $1$, $2$ ve $3$ olan yüzeylerle kesilen $x^2 + y^2 + z^2 = 1$ küres
 
 1\. maddenin ispatı, $k[X]$ içindeki bütün maksimal asal ideal zincirlerinin aynı uzunlukta olmasını gerektirir. Esas ideal teoremi, $W$'nin $X$'in altında olabildiğince *büyük* olduğunu söyler. Bunu $\dim W$ sayısına ancak zincirlerin eşit uzunluğu dönüştürür.
 
-::: corollary cor:vdim-many-equations (Birkaç denklem)
+::: corollary cor:vdim-many-equations (Birkaç denklem) {lean="none: Mathlib has the height bound of Krull, but not its form for the components of V(f_1, ..., f_m) in an irreducible variety"}
 $X$ indirgenemez ve boyutu $r$ olsun.
 
 1. $X$ kuazi projektif ve $f_1, \dots, f_m \in \mathcal{O}_X(X)$ ise $V(f_1, \dots, f_m) \subseteq X$'in her bileşeninin boyutu en az $r - m$'dir.
@@ -50,7 +50,7 @@ Doğrusal cebirde $k^n$ içindeki, boyutları $r$ ve $s$ olan iki alt uzayın ke
 Bir doğrunun, iki eksenin $X$ ve $Y$ alt kümeleri olarak çizilmiş iki sonlu alt kümesi. $X \times Y$'nin köşegen üzerindeki noktaları $X \cap Y$'nin noktalarına aittir.
 :::
 
-::: theorem thm:vdim-intersection (Bir kesişimin boyutu)
+::: theorem thm:vdim-intersection (Bir kesişimin boyutu) {lean="none: Mathlib has no reduction to the diagonal for varieties and no dimension of a product, so the dimension of an intersection has no statement there"}
 $X$ ve $Y$, $\mathbb{A}^n$'nin ya da $\mathbb{P}^n$'nin indirgenemez kapalı alt kümeleri ve $\dim X = r$, $\dim Y = s$ olsun.
 
 1. $X \cap Y$'nin her bileşeninin boyutu en az $r + s - n$'dir.

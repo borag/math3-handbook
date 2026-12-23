@@ -1,7 +1,7 @@
 ---
 title: "Büküm noktaları ve Hesse eğrisi"
 source: content/G7-algebraic-varieties/06-plane-curves/06-pcrv-hessian.md
-source_hash: "0cc9b03e"
+source_hash: "a04868f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Bir $A$ koordinat değişikliğinde zincir kuralı $H(F \circ A) = A^{\mathsf{T}
 $$ h_{F \circ A} = (\det A)^2 \; h_F \circ A , $$ {#eq:pcrv-hessian-change}
 ve Hesse eğrisi $F$ ile birlikte taşınır.
 
-::: theorem thm:pcrv-hessian (Büküm noktaları ve Hesse determinantı)
+::: theorem thm:pcrv-hessian (Büküm noktaları ve Hesse determinantı) {lean="none: Mathlib has the Euler identity, but not the flexes of a plane curve as points where the tangent meets with order at least 3, so their relation to the Hessian has no statement there"}
 $F$, derecesi $d \ge 2$ olan bir eğri olsun ve $k$'de $2(d - 1) \ne 0$ olsun. Bu, $\operatorname{char} k = 0$ ya da $\operatorname{char} k > d$ ise geçerlidir.
 
 1. $F$'nin pürüzsüz bir $p$ noktası ancak ve ancak $h_F(p) = 0$ ise bir büküm noktasıdır.
@@ -46,7 +46,7 @@ $$ F(a + tv_0) = F(a) + t\,\nabla F \cdot v_0 + \tfrac{1}{2}t^2\,v_0^{\mathsf{T}
 Bu nedenle $\gamma = 0$, $F$'nin teğet doğru üzerinde $p$'de en az $3$ mertebesiyle ya da özdeş olarak sıfır olması demektir.
 :::
 
-::: corollary cor:pcrv-flex (Büküm noktalarının varlığı)
+::: corollary cor:pcrv-flex (Büküm noktalarının varlığı) {lean="none: Mathlib has no flexes of plane curves and no Bezout's theorem, which the existence of a flex needs"}
 $F$, derecesi $d \ge 3$ olan pürüzsüz bir eğri olsun ve $k$'de $2(d - 1) \ne 0$ olsun. O zaman $F$'nin bir büküm noktası vardır.
 :::
 

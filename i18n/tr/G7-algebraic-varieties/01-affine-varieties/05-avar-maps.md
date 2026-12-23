@@ -1,7 +1,7 @@
 ---
 title: "Polinom dönüşümleri"
 source: content/G7-algebraic-varieties/01-affine-varieties/05-avar-maps.md
-source_hash: "03e705cc"
+source_hash: "ee7d2cbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bunun bir sonucu olarak, $X$ indirgenemez olduğunda $\varphi(X)$'in kapanışı
 
 ## Dönüşümler homomorfizmalardır
 
-::: theorem thm:avar-pullback (Polinom dönüşümleri ve homomorfizmalar)
+::: theorem thm:avar-pullback (Polinom dönüşümleri ve homomorfizmalar) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the bijection with the homomorphisms of coordinate rings has no statement there"}
 $X$ ve $Y$ afin varyeteler olsun. $\varphi \mapsto \varphi^*$ dönüşümü, $X \to Y$ polinom dönüşümlerinden $k$-cebirlerinin $k[Y] \to k[X]$ homomorfizmalarına bir birebir eşlemedir. Bir $\varphi$ polinom dönüşümü ancak ve ancak $\varphi^*$ bir izomorfizmaysa bir izomorfizmadır.
 :::
 
@@ -61,7 +61,7 @@ Demek ki izomorf varyetelerin koordinat halkaları, afin uzaylardaki bütün gö
 
 Bir $\varphi : X \to Y$ polinom dönüşümüne, $\varphi(X)$, $Y$'de yoğunsa baskın denir. Hiperbolden doğruya izdüşüm baskındır, örten değildir.
 
-::: proposition prop:avar-pullback-properties (Birebir ve örten geri çekmeler)
+::: proposition prop:avar-pullback-properties (Birebir ve örten geri çekmeler) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the closure of the image and closed embeddings have no statement there"}
 $\varphi : X \to Y$, afin varyetelerin bir polinom dönüşümü olsun.
 
 1. $\varphi(X)$'in $Y$'deki kapanışı $V(\ker \varphi^*)$'dır. Demek ki $\varphi$ ancak ve ancak $\varphi^*$ birebirse baskındır.
