@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal sistemler ve projektif uzaya dönüşümler"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/06-divl-linear-systems.md
-source_hash: "ef6920aa"
+source_hash: "ee7b3852"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ l(D) \geq 1 \quad \text{ve} \quad l(D - p) = l(D) - 1 \text{, her nokta için
 
 $\mathbb{P}^n$ uzayı, homojen koordinatları $(X_0 : \dots : X_n)$ olan, $\mathbb{C}^{n + 1}$'de $0$'dan geçen doğruların kümesidir. Bu, G5'in $\mathbb{C}P^n$'sidir. Bir $\varphi \colon X \to \mathbb{P}^n$ dönüşümü, her noktanın yakınında, ortak sıfırı olmayan holomorf $F_j$ fonksiyonlarıyla $(F_0 : \dots : F_n)$ ise holomorftur. $F_k(p) \neq 0$ olan bir $k$ indisi için $F_j/F_k$ oranlarından birinin bir haritada $p$'de sıfırdan farklı bir türevi varsa $p$'de bir daldırmadır. Birebir ve her yerde daldırma olan holomorf bir dönüşüm bir gömmedir.
 
-::: theorem thm:divl-linear-system-map (Bir doğrusal sistemin dönüşümü)
+::: theorem thm:divl-linear-system-map (Bir doğrusal sistemin dönüşümü) {lean="none: Mathlib has no complex manifold structure on projective space"}
 $D$, kompakt $X$ Riemann yüzeyi üzerinde $l(D) = n + 1 \geq 1$ olan bir bölen ve $f_0, \dots, f_n$, $L(D)$'nin bir tabanı olsun.
 
 1. Hiçbir $f_j$'nin kutbu ve $f_j$'lerin ortak sıfırı olmayan her $p$ noktasında $\varphi_D(p) = (f_0(p) : \dots : f_n(p))$ olan tam olarak bir holomorf $\varphi_D \colon X \to \mathbb{P}^n$ dönüşümü vardır.

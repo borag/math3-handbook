@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyonlar vardır"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/07-hodg-functions.md
-source_hash: "609384bd"
+source_hash: "6caa8962"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Meromorf bir diferansiyel, bütün periyotları $0$ olduğunda meromorf bir $f$ 
 
 ## Parametreleri saymak
 
-::: theorem thm:hodg-functions-exist (Meromorf fonksiyonların varlığı)
+::: theorem thm:hodg-functions-exist (Meromorf fonksiyonların varlığı) {lean="none: the proof needs differentials with given singularities and the count of harmonic differentials by the genus, which Mathlib does not have"}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi, $p_1, \dots, p_k$, $X$'in birbirinden farklı noktaları ve $n_1, \dots, n_k \ge 1$ olsun. $V$, $X$ üzerinde $p_1, \dots, p_k$ dışında holomorf olan ve her $p_i$'de mertebesi en çok $n_i$ olan bir kutbu bulunan ya da kutbu olmayan meromorf fonksiyonların uzayı olsun. O zaman
 
 $$ \dim_{\mathbb{C}} V \ge n_1 + \dots + n_k + 1 - g . $$ {#eq:hodg-riemann-inequality}
@@ -38,7 +38,7 @@ $g = 0$ için fonksiyonun tek bir basit kutbu vardır, dolayısıyla biholomorf 
 
 ## Noktalar ve haritalar
 
-::: proposition prop:hodg-separate (Fonksiyonlar noktaları ayırır ve haritalar verir)
+::: proposition prop:hodg-separate (Fonksiyonlar noktaları ayırır ve haritalar verir) {lean="none: the proof needs differentials with given singularities on a surface, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi olsun.
 
 1. $X$ içindeki $p \ne q$ için, $X$ üzerinde $\mathbb{P}^1$ içinde $f(p) \ne f(q)$ olan meromorf bir $f$ fonksiyonu vardır.
@@ -60,7 +60,7 @@ $u$, $\bar{\mathbb{D}}$ üzerinde pürüzsüz gerçek bir fonksiyon, yani daha b
 
 Enerji, biholomorf bir koordinat değişikliğinde değişmez, çünkü $\star$ değişmez. $E(u)$ sayısı $E$ uzayıyla karıştırılmamalıdır.
 
-::: proposition prop:hodg-dirichlet-principle (Diskte Dirichlet ilkesi)
+::: proposition prop:hodg-dirichlet-principle (Diskte Dirichlet ilkesi) {lean="none: the proof needs the formula of Green on the disc, and Mathlib has the divergence theorem only on rectangular boxes"}
 $g$, birim çember üzerinde pürüzsüz gerçek bir fonksiyon ve $u$, $\mathbb{D}$'de sınır değerleri $g$ olan Dirichlet probleminin çözümü olsun. $u$, @def:hodg-energy tanımındaki anlamda $\bar{\mathbb{D}}$ üzerinde pürüzsüz ise $\bar{\mathbb{D}}$ üzerinde pürüzsüz, gerçek ve çember üzerinde $v = g$ olan her $v$ için
 
 $$ E(v) = E(u) + E(v - u) \ge E(u) , $$ {#eq:hodg-dirichlet-principle}
@@ -88,7 +88,7 @@ Disk üzerinde sınır değerleri $\cos 2 \theta$ olan fonksiyonların enerjisi.
 
 İzdüşüm teoremi bir yüzey üzerinde aynı ilkedir: $\omega$ kapalı olduğunda @thm:hodg-decomposition teoremindeki $h$, normu en küçük olan $\omega - df$'dir. Bir ızgara üzerinde en küçük enerjiye kolay bir nedenle ulaşılır, çünkü yalnızca sonlu sayıda sayı bilinmemektedir.
 
-::: algorithm alg:hodg-relax (Ortalama alarak ayrık Dirichlet problemi)
+::: algorithm alg:hodg-relax (Ortalama alarak ayrık Dirichlet problemi) {lean="none: the proof that the averaging converges needs a discrete maximum principle and a contraction bound, which Mathlib does not have"}
 Girdi: karelerden oluşan bir ızgaranın sınır noktalarındaki değerler ve bir tolerans. Çıktı: ızgara üzerinde, her iç noktadaki değeri dört komşusunun ortalamasına yakın olan bir fonksiyon.
 
 1. Her iç noktada $0$ değeriyle başlayın.

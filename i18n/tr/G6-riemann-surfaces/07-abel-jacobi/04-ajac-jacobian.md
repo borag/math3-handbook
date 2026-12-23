@@ -1,7 +1,7 @@
 ---
 title: "Jacobi varyetesi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/04-ajac-jacobian.md
-source_hash: "0bad924a"
+source_hash: "b598b2c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım periyot vektörlerinin bir kafes oluşturduğunu gösterir ve yüzeyi
 
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi ve $\omega_1, \dots, \omega_g$, $\Omega(X)$'in bir tabanı olsun. Bir $c \in H_1(X, \mathbb{Z})$ sınıfı için $\Pi(c) = \big( \int_c \omega_1, \dots, \int_c \omega_g \big) \in \mathbb{C}^g$ olsun. $\Lambda = \{ \Pi(c) : c \in H_1(X, \mathbb{Z}) \}$ kümesi $\mathbb{C}^g$'nin bir alt grubudur. $\mathbb{C}^g$'de bir *kafes*, $v_1, \dots, v_{2g}$'nin $\mathbb{R}$ üzerinde doğrusal bağımsız olduğu bir $\mathbb{Z} v_1 + \dots + \mathbb{Z} v_{2g}$ alt grubudur.
 
-::: theorem thm:ajac-lattice (Periyot kafesi)
+::: theorem thm:ajac-lattice (Periyot kafesi) {lean="none: the proof uses the period matrix and the bilinear relations of Riemann, which Mathlib does not have"}
 $\Lambda$ kümesi $\mathbb{C}^g$'de bir kafestir ve $\Pi \colon H_1(X, \mathbb{Z}) \to \Lambda$ bir izomorfizmadır. $\omega_1, \dots, \omega_g$, periyot matrisi $Z$ olan bir kanonik homoloji tabanının normalleştirilmiş tabanı ise $\Lambda = \mathbb{Z}^g + Z \mathbb{Z}^g$'dir.
 :::
 
@@ -24,13 +24,13 @@ Normalleştirilmiş tabanda $\Pi(a_k) = (\delta_{k1}, \dots, \delta_{kg})$ bir b
 
 ## Jacobi varyetesi ve ona giden dönüşüm
 
-::: definition def:ajac-jacobian (Jacobi varyetesi)
+::: definition def:ajac-jacobian (Jacobi varyetesi) {lean="none: the definition uses the lattice of the periods of holomorphic differentials, which Mathlib does not have"}
 Kompakt bir $X$ Riemann yüzeyi için **kompakt Riemann yüzeyinin Jacobi varyetesi** (Jacobian of a compact Riemann surface), $\operatorname{Jac} X = \mathbb{C}^g / \Lambda$ bölüm grubudur. Buna $X$'in Jacobi varyetesi (Jacobian variety) de denir.
 :::
 
 Gerçek bir Lie grubu olarak $\operatorname{Jac} X \cong \mathbb{R}^{2g}/\mathbb{Z}^{2g}$ kompakt ve bağlantılıdır. $\mathbb{C}^g$'deki küçük yuvarlar $\operatorname{Jac} X$'e birebir olarak gider ve ters dönüşümleri, geçiş dönüşümleri $\Lambda$'nın elemanlarıyla ötelemeler olan haritalardır. Demek ki $\operatorname{Jac} X$, boyutu $g$ olan karmaşık bir manifolddur ve grup işlemleri holomorftur. $\mathbb{C}^g \to \operatorname{Jac} X$ bölüm dönüşümü bir örtü dönüşümüdür. $\Omega(X)$'in başka bir tabanı $\mathbb{C}^g$'yi, eski kafesi yenisine götüren tersinir bir doğrusal dönüşümle değiştirir, dolayısıyla iki taban için Jacobi varyeteleri karmaşık Lie grupları olarak izomorftur. $g = 0$ için Jacobi varyetesi tek bir noktadır.
 
-::: definition def:ajac-abel-jacobi (Abel-Jacobi dönüşümü)
+::: definition def:ajac-abel-jacobi (Abel-Jacobi dönüşümü) {lean="none: the definition integrates holomorphic differentials along paths on the surface, and Mathlib has no differential forms on a manifold"}
 $p_0 \in X$ olsun. Bir $X$ yüzeyi için, $p_0$ başlangıç noktalı **Riemann yüzeyinin Abel-Jacobi dönüşümü** (Abel-Jacobi map of a Riemann surface)
 $$ A \colon X \to \operatorname{Jac} X , \qquad A(p) = \Big( \int_{p_0}^p \omega_1 , \dots , \int_{p_0}^p \omega_g \Big) \bmod \Lambda , $$ {#eq:ajac-abel-jacobi}
 dönüşümüdür; burada $g$ integralin hepsi aynı yolu kullanır. $X$ üzerindeki bir $D = \sum_p n_p \, p$ böleni için $A(D) = \sum_p n_p A(p)$ olsun.
@@ -45,7 +45,7 @@ $p$ çevresindeki bir disk üzerinde bir $z$ haritasında $\omega_j = h_j(z) \, 
 $$ \big( h_1(p), \dots, h_g(p) \big) . $$ {#eq:ajac-derivative}
 $g \geq 1$ ise $p$'de $0$ olmayan bir holomorf diferansiyel vardır (@prop:rroc-canonical), dolayısıyla bu vektör $0$ değildir. Bir Riemann yüzeyinden karmaşık bir manifolda giden holomorf bir dönüşüme, türevi hiçbir yerde $0$ değilse *daldırma* denir. Demek ki $g \geq 1$ için Abel-Jacobi dönüşümü bir daldırmadır.
 
-::: proposition prop:ajac-torus-period (Simit)
+::: proposition prop:ajac-torus-period (Simit) {lean="none: the statement uses a canonical homology basis and the Abel-Jacobi map, which Mathlib does not have"}
 $\operatorname{Im} \tau > 0$ olsun, $X = \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$ olsun ve $a$ ile $b$, $0 \leq t \leq 1$ olan $t \mapsto [t]$ ve $t \mapsto [t\tau]$ yollarının sınıfları olsun. O zaman $a, b$ bir kanonik homoloji tabanıdır, $dz$, $\Omega(X)$'in normalleştirilmiş tabanıdır ve $Z = (\tau)$'dur. $X$'in Jacobi varyetesi $X$'tir ve $A(p) = p - p_0$'dır.
 :::
 

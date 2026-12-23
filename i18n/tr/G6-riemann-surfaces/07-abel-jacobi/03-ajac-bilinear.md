@@ -1,7 +1,7 @@
 ---
 title: "Bilineer bağıntılar"
 source: content/G6-riemann-surfaces/07-abel-jacobi/03-ajac-bilinear.md
-source_hash: "912d7f82"
+source_hash: "45841a09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım $\int_X \theta \wedge \eta$'yı $\theta$ ve $\eta$'nın periyotların
 
 $X$, cinsi $g$ olan ve $a_1, b_1, \dots, a_g, b_g$ kanonik homoloji tabanı verilmiş kompakt bir Riemann yüzeyi olsun. Kapalı bir $\theta$ $1$-formu için $A_i(\theta) = \int_{a_i} \theta$ ve $B_i(\theta) = \int_{b_i} \theta$ yazın. Bunlar $\theta$'nın *A-periyotları* ve *B-periyotlarıdır*.
 
-::: theorem thm:ajac-bilinear (Riemann'ın bilineer bağıntıları)
+::: theorem thm:ajac-bilinear (Riemann'ın bilineer bağıntıları) {lean="none: the proof integrates differentials over a canonical basis and uses the theorem of Stokes on the cut surface, and Mathlib has no differential forms on a manifold"}
 1. $X$ üzerindeki $\theta$ ve $\eta$ kapalı karmaşık $1$-formları için
 $$ \int_X \theta \wedge \eta = \sum_{i=1}^g \big( A_i(\theta) B_i(\eta) - B_i(\theta) A_i(\eta) \big) . $$ {#eq:ajac-bilinear}
 2. $\omega, \omega' \in \Omega(X)$ için $\sum_i \big( A_i(\omega) B_i(\omega') - B_i(\omega) A_i(\omega') \big)$ toplamı $0$'dır.
@@ -46,7 +46,7 @@ Kesilmiş $P$ yüzeyinin sınırının, $a_i$, $b_i$, $a_i^{-1}$, $b_i^{-1}$ ken
 
 ## Periyot matrisi
 
-::: proposition prop:ajac-normalized (Normalleştirilmiş taban)
+::: proposition prop:ajac-normalized (Normalleştirilmiş taban) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 $\omega \mapsto (A_1(\omega), \dots, A_g(\omega))$ ile verilen $\Omega(X) \to \mathbb{C}^g$ dönüşümü bir izomorfizmadır. Demek ki $\Omega(X)$'in, şu koşulu sağlayan yalnız bir $\omega_1, \dots, \omega_g$ tabanı vardır:
 $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 :::
@@ -55,13 +55,13 @@ $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 Bütün $A_i(\omega)$'lar $0$ ise @eq:ajac-positivity eşitliğinin sol tarafı $0$'dır, dolayısıyla $\omega = 0$'dır. Demek ki dönüşüm birebirdir ve iki uzayın da boyutu $g$'dir (@thm:hodg-dimension).
 :::
 
-::: definition def:ajac-period-matrix (Periyot matrisi)
+::: definition def:ajac-period-matrix (Periyot matrisi) {lean="none: the definition uses the periods of holomorphic differentials over a canonical basis, which Mathlib does not have"}
 $\omega_1, \dots, \omega_g$, $X$'in bir kanonik homoloji tabanı için @eq:ajac-normalized ile verilen normalleştirilmiş taban olsun. $X$'in bu homoloji tabanı için **periyot matrisi** (period matrix), elemanları $Z_{kj} = B_k(\omega_j) = \int_{b_k} \omega_j$ olan $g \times g$ $Z$ matrisidir.
 :::
 
 Birinci indis çevrim, ikincisi diferansiyeldir. Uygulamada $\Omega(X)$'in herhangi bir $\omega'_1, \dots, \omega'_g$ tabanıyla başlar ve $\mathcal{A} = (A_k(\omega'_j))$ ve $\mathcal{B} = (B_k(\omega'_j))$ matrislerini hesaplarız. $\omega_j = \sum_i \omega'_i M_{ij}$ normalleştirilmiş taban ise $\mathcal{A} M = I$'dır, dolayısıyla $M = \mathcal{A}^{-1}$ ve $Z = \mathcal{B} \mathcal{A}^{-1}$'dir.
 
-::: proposition prop:ajac-symmetric (Simetri)
+::: proposition prop:ajac-symmetric (Simetri) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 Periyot matrisi simetriktir: $Z_{kj} = Z_{jk}$.
 :::
 
@@ -69,7 +69,7 @@ Periyot matrisi simetriktir: $Z_{kj} = Z_{jk}$.
 @thm:ajac-bilinear teoreminin 2. maddesi, $\omega_k$ ve $\omega_j$ için, $0 = \sum_i (\delta_{ik} Z_{ij} - Z_{ik} \delta_{ij}) = Z_{kj} - Z_{jk}$ olduğunu söyler.
 :::
 
-::: proposition prop:ajac-positive (Pozitif sanal kısım)
+::: proposition prop:ajac-positive (Pozitif sanal kısım) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 $\operatorname{Im} Z$ gerçek simetrik matrisi pozitif tanımlıdır.
 :::
 
@@ -95,7 +95,7 @@ Bu matris simetriktir. Sanal kısmın izi pozitif $2.12663$ sayısı, determinan
 $$ \int_{c_k} \frac{x^{j-1} \, dx}{y} = i \int_0^{2\pi} \frac{x^{j-1}}{s_k(x)} \, d\varphi , \qquad x = m_k + r_k \cos \varphi . $$ {#eq:ajac-circle-period}
 İntegrali alınan fonksiyon, $w = e^{i \varphi}$'nin, birim çemberin çevresindeki bir dairesel halkada holomorf bir fonksiyonudur. Böyle fonksiyonlar için $n$ eşit adımlı yamuk kuralının hatası $n$ ile geometrik olarak düşer.
 
-::: algorithm alg:ajac-periods ($y^2 = h(x)$'in periyot matrisi)
+::: algorithm alg:ajac-periods ($y^2 = h(x)$'in periyot matrisi) {lean="none: the proof that the method is correct needs error bounds for the quadrature along the cycles, which Mathlib does not have"}
 Girdi: $N = 2g + 1$ ya da $2g + 2$ olmak üzere, $h$'nin Kısım 7.2'deki gibi numaralanmış, birbirinden farklı $e_1, \dots, e_N$ kökleri ve çift sayı olan bir $n$ düğüm sayısı. Bu sayı, adım 1'deki seçimin sürekli $s_k$ kökünü izleyeceği kadar büyüktür.
 
 Çıktı: $x^{j-1} dx/y$ diferansiyelleri için $\mathcal{A}$ ve $\mathcal{B}$ matrisleri ve $Z$.

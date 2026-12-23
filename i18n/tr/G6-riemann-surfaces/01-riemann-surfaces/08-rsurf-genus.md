@@ -1,7 +1,7 @@
 ---
 title: "Cins"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/08-rsurf-genus.md
-source_hash: "d4a4d4ae"
+source_hash: "558ae052"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $X$ kompakt bir Riemann yüzeyi olsun. Bağlantılıdır ve Hausdorff'tur, harit
 
 $N_h$ yüzeyleri ortaya çıkmaz. @prop:rsurf-orientable gereğince $X$'in yönlendirilmiş bir atlası vardır. G5, Kısım 11.7'nin gösterdiği gibi, pürüzsüz bir manifold üzerinde yönlendirilmiş bir atlas homolojik bir yönlendirme verir, bu yüzden $X$, G5, Bölüm 11 anlamında yönlendirilebilirdir. @thm:pdual-top-homology gereğince $H_2(X) \cong \mathbb{Z}$ olur. $N_h$ yönlendirilebilir olmadığından aynı teorem $H_2(N_h) = 0$ verir. Homoloji topolojik bir değişmezdir, bu yüzden $X$ hiçbir $N_h$'ye homeomorf değildir. Bu, sıradaki tanımın ilk yarısını ispatlar.
 
-::: definition def:rsurf-genus (Cins)
+::: definition def:rsurf-genus (Cins) {lean="none: the definition needs the classification of compact surfaces, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi olsun. O zaman $X$, $S^2$'ye ya da $g \ge 1$ olan yalnız bir $M_g$ yüzeyine homeomorftur. $X$ **kompakt Riemann yüzeyinin cinsi** (genus of a compact Riemann surface), birinci durumda $g(X) = 0$, ikinci durumda $g(X) = g$'dir.
 :::
 

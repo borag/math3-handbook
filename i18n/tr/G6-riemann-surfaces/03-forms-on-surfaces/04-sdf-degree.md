@@ -1,7 +1,7 @@
 ---
 title: "Bir diferansiyelin derecesi"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/04-sdf-degree.md
-source_hash: "37a3fe37"
+source_hash: "d64813b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Kompakt bir yüzey üzerinde sıfırdan farklı bir meromorf fonksiyonun sıfır
 $X$ kompakt bir Riemann yüzeyi, $\omega \neq 0$ onun üzerinde meromorf bir diferansiyel olsun. Kısım 3.3 gereğince $\omega$'nın sonlu sayıda sıfırı ve kutbu vardır. $\omega$'nın *derecesi*, mertebeleriyle sayıldığında, sıfırlarının sayısı eksi kutuplarının sayısıdır:
 $$ \deg \omega = \sum_{p \in X} \operatorname{ord}_p \omega . $$ {#eq:sdf-degree-def}
 
-::: theorem thm:sdf-degree (Bir diferansiyelin derecesi)
+::: theorem thm:sdf-degree (Bir diferansiyelin derecesi) {lean="none: the proof needs the genus and the Riemann-Hurwitz formula, which Mathlib does not have"}
 $X$, cinsi $g$ olan ve üzerinde sabit olmayan bir meromorf fonksiyon bulunan kompakt bir Riemann yüzeyi olsun. O zaman $X$ üzerinde sıfırdan farklı her $\omega$ meromorf diferansiyeli için
 $$ \deg \omega = 2g - 2 . $$ {#eq:sdf-degree}
 :::

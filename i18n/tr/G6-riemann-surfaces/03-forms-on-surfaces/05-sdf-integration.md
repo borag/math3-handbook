@@ -1,7 +1,7 @@
 ---
 title: "İntegral ve periyotlar"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/05-sdf-integration.md
-source_hash: "6e3a0955"
+source_hash: "8049dbd6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Yalnızca sürekli olduğunu söylemedikçe burada bir $\gamma \colon [a, b] \to
 $$ \int_{\partial D} \omega = \int_D d\omega , $$ {#eq:sdf-stokes}
 $\partial D$ sınırı, $D$ solunda kalacak biçimde, sınır yönlendirmesini taşır. $D$ üzerinde $d\omega = 0$ ise $\partial D$ üzerindeki integral $0$'dır.
 
-::: theorem thm:sdf-closed (Holomorf diferansiyeller kapalıdır)
+::: theorem thm:sdf-closed (Holomorf diferansiyeller kapalıdır) {lean="none: Mathlib has no differential forms on a manifold and no exterior derivative of such forms"}
 $\omega$, bir Riemann yüzeyi üzerinde $(1, 0)$ tipinde bir $1$-form olsun. O zaman $d\omega = 0$ ancak ve ancak $\omega$ holomorf bir diferansiyel ise sağlanır. Bu durumda her noktanın, üzerinde holomorf bir $F$ fonksiyonuyla $\omega = dF$ olan bir komşuluğu vardır.
 :::
 
@@ -30,7 +30,7 @@ Yerel ilkeller, kapalı bir $\omega$ formuna yalnızca sürekli olan bir $\gamma
 $$ \int_\gamma \omega = \sum_{j=1}^{n} \big( F_j(\gamma(t_j)) - F_j(\gamma(t_{j-1})) \big) . $$ {#eq:sdf-continuous-path}
 Toplam disklere bağlı değildir. $\gamma([t_{j-1}, t_j])$ iki diskte birden kalıyorsa iki ilkelin farkı bu bağlantılı küme üzerinde bir sabittir. Alt bölüntünün inceltilmesi toplamı değiştirmez. Parçalı pürüzsüz bir yol için bu, yukarıdaki integraldir.
 
-::: lemma lem:sdf-homotopy (Homotopi değişmezliği)
+::: lemma lem:sdf-homotopy (Homotopi değişmezliği) {lean="none: Mathlib has no differential forms on a manifold and no line integrals along paths in a manifold"}
 $\omega$, $X$ üzerinde kapalı bir $1$-form olsun. Uçları aynı olan sürekli iki $\gamma_0$ ve $\gamma_1$ yolu uçları sabit tutarak homotop ise $\int_{\gamma_0} \omega = \int_{\gamma_1} \omega$ olur.
 :::
 
@@ -38,7 +38,7 @@ $\omega$, $X$ üzerinde kapalı bir $1$-form olsun. Uçları aynı olan sürekli
 $H \colon [0, 1]^2 \to X$ bir homotopi olsun. Lebesgue sayısı lemması (@thm:cpt-lebesgue-number) gereğince kareyi, her birini $H$'nin bir harita diskinin içine gönderdiği $N^2$ eşit kareye kesin. Her küçük karede tek bir ilkel alın. O zaman $\omega$'nın karenin sınırının görüntüsü boyunca integrali, dört köşedeki değerlerin birbirini götüren farklarının bir toplamıdır, dolayısıyla $0$'dır. Bu eşitlikleri bütün küçük kareler üzerinden toplayın. Bir iç kenar, zıt yönlerde olmak üzere, iki kez geçer ve sadeleşir. Geriye $[0, 1]^2$'nin sınırının görüntüsü boyunca integral kalır. $H$'nin sabit olduğu iki kenarın katkısı $0$'dır, öteki ikisinin katkısı ise $\int_{\gamma_0} \omega - \int_{\gamma_1} \omega$'dır.
 :::
 
-::: theorem thm:sdf-period-map (Kapalı bir formun periyot dönüşümü)
+::: theorem thm:sdf-period-map (Kapalı bir formun periyot dönüşümü) {lean="none: the statement integrates closed forms over the first homology of the surface, and Mathlib has no differential forms or line integrals on a manifold"}
 $X$ bir Riemann yüzeyi ve $\omega$, $X$ üzerinde kapalı bir $1$-form olsun. Şu özelliği olan tek bir homomorfizma vardır:
 $$ \operatorname{per}_\omega \colon H_1(X, \mathbb{Z}) \to \mathbb{C} \quad \text{öyle ki} \quad \operatorname{per}_\omega([\gamma]) = \int_\gamma \omega $$ {#eq:sdf-period-map}
 burada eşitlik her $\gamma$ kapalı yolu için sağlanır. Bu homomorfizma ancak ve ancak $X$ üzerinde pürüzsüz bir $F$ fonksiyonu için $\omega = dF$ ise $0$'dır. $\omega$ holomorf bir diferansiyel ise böyle bir $F$ holomorftur.
@@ -50,7 +50,7 @@ Bir $x_0 \in X$ seçip sabit tutun. @lem:sdf-homotopy gereğince $[\gamma] \maps
 $\omega = dF$ ise kapalı yollar boyunca bütün integraller $0$'dır. Tersine, bunların hepsi $0$ olsun. O zaman $F(x) = \int_{x_0}^x \omega$ yola bağlı değildir. Her noktanın yakınında $F$'nin yerel bir ilkelden farkı bir sabittir, dolayısıyla $F$ pürüzsüzdür ve $dF = \omega$'dır. $\omega$'nın tipi $(1, 0)$ ise $\bar{\partial} F = 0$'dır ve @prop:sdf-holomorphic-dbar gereğince $F$ holomorftur.
 :::
 
-::: definition def:sdf-period (Periyot)
+::: definition def:sdf-period (Periyot) {lean="none: the definition uses the period map of closed forms, which needs line integrals on a manifold that Mathlib does not have"}
 $\omega$, $X$ üzerinde kapalı bir $1$-form ve $c \in H_1(X, \mathbb{Z})$ olsun. $\operatorname{per}_\omega(c)$ sayısına $\omega$'nın $c$ boyunca periyodu, yani **kapalı 1-formun periyodu** (period of a closed 1-form) denir ve bu sayı $\int_c \omega$ ile gösterilir.
 :::
 
@@ -75,7 +75,7 @@ $y^2 = x^3 - x$ için kökler $1, 0, -1$'dir ve integral $\pi/M(\sqrt{2}, 1)$'di
 (a) $y^2 = x^3 - x$'in gerçek noktaları. $x \geq 1$'in üzerindeki dal $\infty$'da kapanır ve $dx/y$'nin onun boyunca integrali gerçek periyottur. (b) $a_0 = \sqrt{2}$ ve $b_0 = 1$'den başlayan $a_n$ ve $b_n$ ortalamaları. (c) Logaritmik ölçekte $a_n - b_n$ farkı. Doğru basamakların sayısı her adımda yaklaşık iki katına çıkar.
 :::
 
-::: algorithm alg:sdf-agm (Üç gerçek kökü olan bir kübiğin periyotları)
+::: algorithm alg:sdf-agm (Üç gerçek kökü olan bir kübiğin periyotları) {lean="none: Mathlib has no arithmetic-geometric mean and no link between it and elliptic integrals"}
 Girdi: $e_1 > e_2 > e_3$ gerçek sayıları ve bir $\varepsilon > 0$ toleransı.
 
 1. $a = \sqrt{e_1 - e_3}$ ve $b = \sqrt{e_1 - e_2}$ koyun.
@@ -110,7 +110,7 @@ $y^2 = h(x)$ üzerinde, $x$-düzleminde $h$'nin iki kökünün çevresinde döne
 $x$-düzleminde, her biri $x^5 - 1$'in ardışık iki kökünün çevresinde dönen dört $c_1, \dots, c_4$ ilmeği. $x \mapsto e^{2 \pi i/5} x$ dönmesi her ilmeği bir sonrakine götürür ve $dx/y$'nin periyodunu, yükseltmenin seçiminin verdiği işaret farkıyla, $e^{2 \pi i/5}$ ile çarpar.
 :::
 
-::: algorithm alg:sdf-loop-integral (Kapalı bir çokgen boyunca integral)
+::: algorithm alg:sdf-loop-integral (Kapalı bir çokgen boyunca integral) {lean="none: the proof that the method is correct needs error bounds for the quadrature and for following the branch of the square root, which Mathlib does not have"}
 Girdi: bir $h$ polinomu ve bir $f(x, y)$ fonksiyonu; $h$'nin köklerinden ve $f$'nin kutuplarından kaçınan kapalı bir çokgenin $c_0, \dots, c_{m - 1}$ köşeleri; $y_0^2 = h(c_0)$ olan bir $y_0$ değeri; bir $N$ parça sayısı.
 
 1. $S = 0$ ve $y = y_0$ koyun. $c_m = c_0$ olmak üzere $[c_i, c_{i + 1}]$ kenarlarını sırayla alın ve her birini $N$ eşit parçaya kesin.

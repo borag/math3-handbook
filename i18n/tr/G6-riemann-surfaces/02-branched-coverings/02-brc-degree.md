@@ -1,7 +1,7 @@
 ---
 title: "Derece"
 source: content/G6-riemann-surfaces/02-branched-coverings/02-brc-degree.md
-source_hash: "e3695b5b"
+source_hash: "d8bdb0db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $w = z^k$ normal biçiminde $k z^{k-1}$ türevi $z \ne 0$ için $0$ değildir, b
 
 ## Derece
 
-::: theorem thm:brc-degree (Derece)
+::: theorem thm:brc-degree (Derece) {lean="none: Mathlib has no local normal form of a holomorphic map between Riemann surfaces and no degree of such a map"}
 $X$ ve $Y$ kompakt Riemann yüzeyleri ve $f \colon X \to Y$ sabit olmayan bir holomorf dönüşüm olsun.
 
 1. Her $q \in Y$ için $f^{-1}(q)$ lifi sonludur ve
@@ -59,7 +59,7 @@ $X$, $Y$'nin üstünde çizilmiş olarak, derecesi $3$ olan bir dönüşüm. $Y$
 
 Kısım 2.1'in dönüşümlerinin dereceleri $n$, $2$, $2$ ve $d$'dir; dallanma noktaları da orada bulunanlardır.
 
-::: corollary cor:brc-simple-pole (Tek bir basit kutup)
+::: corollary cor:brc-simple-pole (Tek bir basit kutup) {lean="none: the statement is about a map to the Riemann sphere, which Mathlib does not make a complex manifold"}
 $X$, yalnız bir kutbu olan ve bu kutbunun mertebesi $1$ olan bir $f$ meromorf fonksiyonu taşıyan kompakt bir Riemann yüzeyi olsun. O zaman $f \colon X \to \mathbb{P}^1$ biholomorf bir dönüşümdür.
 :::
 
@@ -73,7 +73,7 @@ Demek ki cinsi $g \ge 1$ olan kompakt bir yüzeyin, yalnız bir basit kutbu olan
 
 @prop:rsurf-sphere-functions gereğince $\mathbb{P}^1$ üzerindeki meromorf fonksiyonlar rasyonel fonksiyonlardır. $p$ ve $q$, ortak kökü olmayan polinomlar ve $q \ne 0$ olmak üzere $f = p/q$ yazarız.
 
-::: proposition prop:brc-rational-degree (Rasyonel bir fonksiyonun derecesi)
+::: proposition prop:brc-rational-degree (Rasyonel bir fonksiyonun derecesi) {lean="none: a rational function is a map of the Riemann sphere to itself, and Mathlib does not make the sphere a complex manifold"}
 $f = p/q$, sadeleştirilmiş biçimde, sabit olmayan bir rasyonel fonksiyon olsun. O zaman $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ dönüşümünün derecesi $\max(\deg p, \deg q)$'dur.
 :::
 

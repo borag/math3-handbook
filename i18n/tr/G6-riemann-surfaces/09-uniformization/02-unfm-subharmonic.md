@@ -1,7 +1,7 @@
 ---
 title: "Alt harmonik fonksiyonlar"
 source: content/G6-riemann-surfaces/09-uniformization/02-unfm-subharmonic.md
-source_hash: "6be79249"
+source_hash: "8038f2a8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $W \subseteq X$ açık olsun. Her $B \subset W$ kapalı koordinat diski için $B
 
 Harmonik bir $u$ fonksiyonu $u_B = u$'yu sağlar, dolayısıyla alt harmoniktir; bir $u$ fonksiyonu da ancak ve ancak $u$ ve $-u$ alt harmonik ise harmoniktir. Tanım belirli bir haritadan söz etmez. Bir sonraki sonuç, onu test etmek için her noktada tek bir haritanın yettiğini gösterir.
 
-::: proposition prop:unfm-maximum (Yerel test ve maksimum ilkesi)
+::: proposition prop:unfm-maximum (Yerel test ve maksimum ilkesi) {lean="none: the proof compares the function with Poisson integrals on each disc by a maximum principle, a long argument that is not in Mathlib"}
 $u$, bir $W \subseteq X$ açık kümesi üzerinde sürekli bir gerçek fonksiyon olsun. Her $p \in W$ için $z(p) = 0$ olan öyle bir $z$ haritası bulunsun ki bütün küçük $\rho > 0$'lar için şu sağlansın:
 $$ u(p) \leq \frac{1}{2 \pi} \int_0^{2 \pi} u(\rho e^{it}) \, dt . $$ {#eq:unfm-local-test}
 
@@ -51,7 +51,7 @@ Yerel testi kullanırız. $p \in W$ olsun ve diyelim ki $\max(u, v)(p) = u(p)$ o
 
 Demek ki $\max(x, -x) = |x|$, $\mathbb{C}$ üzerinde alt harmoniktir; $\max(0, \log(R/|z|))$ da $\mathbb{C} \setminus \{ 0 \}$ üzerinde öyledir. İki alt harmonik fonksiyonun minimumu alt harmonik olmayabilir: $\min(x, -x) = - |x|$'in $0$'daki değeri $0$'dır ve $0$'ın çevresindeki her çember üzerindeki ortalaması negatiftir.
 
-::: proposition prop:unfm-poisson-modification (Poisson modifikasyonu)
+::: proposition prop:unfm-poisson-modification (Poisson modifikasyonu) {lean="none: the proof needs that the Poisson integral of continuous boundary values is harmonic and continuous up to the circle, which Mathlib does not have"}
 $u$, $W$ üzerinde alt harmonik ve $B \subset W$ kapalı bir koordinat diski olsun. $u_B$'yi, $B$'nin dışında $u_B = u$ alarak $W$'ye genişletin. O zaman $u_B$, $W$ üzerinde alt harmonik, $\operatorname{int} B$ üzerinde harmoniktir ve $u_B \geq u$'dur. $v$ de $W$ üzerinde alt harmonikse ve $u \leq v$ ise $u_B \leq v_B$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Jacobi ters çevirmesi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "76320cf5"
+source_hash: "d62b1b21"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $D = m_1 p_1 + \dots + m_r p_r$, farklı $p_i$ noktalarıyla ve $m_i \geq 1$ ile
 $$ P_i(T) = \prod_{k=1}^{m_i} \big( T - z_i(x_k) \big) = T^{m_i} - s_{i1} T^{m_i - 1} + \dots + (-1)^{m_i} s_{i m_i} . $$ {#eq:ajac-symmetric-chart}
 olsun. $s_{i1}, \dots, s_{i m_i}$ sayıları koordinatların temel simetrik fonksiyonlarıdır. Bütün $i$'ler için birlikte bunlar $d$ sayıdır.
 
-::: proposition prop:ajac-symmetric-power (Simetrik kuvvet bir manifolddur)
+::: proposition prop:ajac-symmetric-power (Simetrik kuvvet bir manifolddur) {lean="none: Mathlib has no manifold structure on the quotient of a manifold by a finite group with fixed points"}
 1. $\operatorname{Sym}^d X$ kompakt, bağlantılı bir Hausdorff uzayıdır. $\mathcal{U}$ kümelerinin $E \mapsto (s_{ik})$ dönüşümleri, onu $d$ boyutlu karmaşık bir manifold yapan haritalardır. $X^d \to \operatorname{Sym}^d X$ bölüm dönüşümü holomorftur.
 2. $A_d(p_1 + \dots + p_d) = A(p_1) + \dots + A(p_d)$ ile verilen $A_d \colon \operatorname{Sym}^d X \to \operatorname{Jac} X$ dönüşümü holomorftur.
 :::
@@ -47,7 +47,7 @@ Simetrik kare. (a) Bir eğrinin kendisiyle çarpımı, gerçek koordinatlı bir 
 
 ## Teorem
 
-::: theorem thm:ajac-inversion (Jacobi ters çevirme teoremi)
+::: theorem thm:ajac-inversion (Jacobi ters çevirme teoremi) {lean="none: the proof uses the symmetric power as a manifold and the theorem of Abel, which Mathlib does not have"}
 $X$, cinsi $g \geq 1$ olan kompakt bir Riemann yüzeyi olsun. $A_g \colon \operatorname{Sym}^g X \to \operatorname{Jac} X$ dönüşümü örtendir. Demek ki her $x \in \operatorname{Jac} X$ için şu eşitliği sağlayan $p_1, \dots, p_g \in X$ noktaları vardır:
 $$ A(p_1) + \dots + A(p_g) = x . $$ {#eq:ajac-inversion}
 :::
@@ -62,7 +62,7 @@ Bu, **Jacobi ters çevirme teoremi**dir (Jacobi inversion theorem).
 *Adım 3. Bütün noktalar.* $x \in \operatorname{Jac} X$, $v \in \mathbb{C}^g$'nin sınıfı olsun. Büyük bir $N$ tam sayısı için $A_g(D_0) + (v/N \bmod \Lambda)$ noktası $W$'dedir. Demek ki bu nokta, derecesi $g$ olan bir $D_1$ efektif böleni için $A_g(D_1)$'dir. $E = N (D_1 - D_0) + g \, p_0$ böleninin derecesi $g$'dir ve $A(p_0) = 0$ olduğundan $A(E) = N \cdot (v/N \bmod \Lambda) = x$'tir. @thm:rroc-riemann-roch gereğince $l(E) \geq g + 1 - g = 1$'dir. Sıfırdan farklı bir $f \in L(E)$, derecesi $g$ olan $D = E + \operatorname{div} f$ efektif bölenini verir. @thm:ajac-abel gereğince $A(\operatorname{div} f) = 0$'dır, dolayısıyla $A_g(D) = A(E) = x$'tir.
 :::
 
-::: proposition prop:ajac-classes (Bölen sınıfları ve Jacobi varyetesi)
+::: proposition prop:ajac-classes (Bölen sınıfları ve Jacobi varyetesi) {lean="none: the proof uses the theorem of Abel and the Jacobi inversion theorem, which Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi olsun. $A$ dönüşümü bir $\operatorname{Cl}^0(X) \cong \operatorname{Jac} X$ grup izomorfizması doğurur. $g \geq 1$ ve derecesi $g$ olan bir $D$ efektif böleni için $A_g$'nin $D$'den geçen lifi $|D|$ doğrusal sistemidir. Bu lifin birden fazla noktası, ancak ve ancak sıfırdan farklı bir $\omega \in \Omega(X)$, $D$ üzerinde sıfır oluyorsa, yani $\operatorname{div} \omega \geq D$ ise vardır.
 :::
 
@@ -74,7 +74,7 @@ $A_g$ dönüşümü birebir olmayabilir. $g = 2$ için efektif kanonik bölenler
 
 ## Cins 1
 
-::: theorem thm:ajac-genus-one (Cinsi 1 olan yüzeyler simittir)
+::: theorem thm:ajac-genus-one (Cinsi 1 olan yüzeyler simittir) {lean="none: the proof uses the theorem of Abel and the Jacobi inversion theorem, which Mathlib does not have"}
 $X$, cinsi $1$ olan kompakt bir Riemann yüzeyi olsun; sıfırdan farklı bir $\omega \in \Omega(X)$ ve bunun $\Lambda$ periyot kafesi verilsin. $A \colon X \to \mathbb{C}/\Lambda$ Abel-Jacobi dönüşümü biholomorftur.
 :::
 

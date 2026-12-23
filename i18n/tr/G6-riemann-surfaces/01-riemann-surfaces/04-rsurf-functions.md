@@ -1,7 +1,7 @@
 ---
 title: "Bir Riemann yüzeyi üzerindeki fonksiyonlar"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/04-rsurf-functions.md
-source_hash: "4d60719c"
+source_hash: "1841abce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Kompakt bir $X$ yüzeyi üzerindeki meromorf bir fonksiyonun sonlu sayıda kutbu
 
 ## Küre ve simitler
 
-::: proposition prop:rsurf-sphere-functions (Küre üzerindeki meromorf fonksiyonlar)
+::: proposition prop:rsurf-sphere-functions (Küre üzerindeki meromorf fonksiyonlar) {lean="none: Mathlib does not make the Riemann sphere a complex manifold"}
 $\mathbb{P}^1$ üzerindeki meromorf fonksiyonlar rasyonel fonksiyonlardır. $p \ne 0$ ve $q$, ortak sıfırı olmayan polinomlar olmak üzere $f = p/q$ ise şu eşitlikler geçerlidir:
 $$ \operatorname{ord}_\infty f = \deg q - \deg p , \qquad \sum_{x \in \mathbb{P}^1} \operatorname{ord}_x f = 0 . $$ {#eq:rsurf-sphere-orders}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Riemann eşitsizliği"
 source: content/G6-riemann-surfaces/06-riemann-roch/02-rroc-inequality.md
-source_hash: "b24e9a8e"
+source_hash: "d992b23d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $D = \sum_{i} n_i \, p_i$, farklı $p_i$ noktaları ve $n_i \geq 1$ ile, $X$ üz
 
 Her $\sigma \in W(D)$'nin $H^1(X; \mathbb{C})$'de bir sınıfı vardır. @eq:hodg-smooth-representative içindeki gibi, $G_i$, $\sigma$'nın $p_i$ yakınındaki bir ilkeli ve $\chi_i$, $p_i$ yakınında $1$ olan bir kesme fonksiyonu olsun. O zaman $\tilde\sigma = \sigma - \sum_i d(\chi_i G_i)$, $X$ üzerinde pürüzsüz ve kapalıdır ve $[\tilde\sigma]$ sınıfı yalnızca $\sigma$'ya bağlıdır. Periyotları, $\sigma$'nın $p_i$'lerden geçmeyen çevrimler boyunca integralleridir.
 
-::: lemma lem:rroc-second-kind (Diferansiyelleri saymak)
+::: lemma lem:rroc-second-kind (Diferansiyelleri saymak) {lean="none: the proof needs differentials with given singularities and the count of harmonic differentials, which Mathlib does not have"}
 $D \geq 0$ olsun.
 
 1. $\dim W(D) = \deg D + g$.
@@ -26,7 +26,7 @@ $D \geq 0$ olsun.
 2. $d$'nin çekirdeği sabitlerden oluşur. $f \in L(D)$ ile $\sigma = df$ ise $p_i$ yakınında $G_i = f$ alabiliriz. O zaman $\tilde\sigma = d(f - \sum_i \chi_i G_i)$'dir ve parantez içindeki fonksiyon, her $p_i$ yakınında $0$ olduğundan $X$ üzerinde pürüzsüzdür. Demek ki $[\tilde\sigma] = 0$'dır. Tersine, $[\tilde\sigma] = 0$ ise, @thm:hodg-functions-exist teoreminin ispatındaki son adım gereğince, bir $f \in L(D)$ ile $\sigma = df$'dir.
 :::
 
-::: theorem thm:rroc-riemann-inequality (Riemann eşitsizliği)
+::: theorem thm:rroc-riemann-inequality (Riemann eşitsizliği) {lean="none: the proof needs the meromorphic functions that the Hodge decomposition gives, and the genus, and Mathlib has neither"}
 $D$, cinsi $g$ olan kompakt bir $X$ Riemann yüzeyi üzerinde efektif bir bölen olsun. O zaman **Riemann eşitsizliği** (Riemann's inequality)
 $$ l(D) \geq \deg D + 1 - g $$ {#eq:rroc-riemann-inequality}
 geçerlidir. Daha kesin olarak, $r(D)$, $W(D) \to H^1(X; \mathbb{C})$ dönüşümünün rankı ise

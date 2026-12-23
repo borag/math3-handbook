@@ -1,7 +1,7 @@
 ---
 title: "Haritalar ve karmaşık yapılar"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/02-rsurf-charts.md
-source_hash: "ffc9b917"
+source_hash: "de759e46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\{ \mathrm{id} \}$ atlasıyla $\mathbb{C}$ düzlemi bir Riemann yüzeyidir. İ�
 
 Hausdorff koşulu kendiliğinden sağlanmaz. $\mathbb{C}$'nin iki kopyasını alın ve onları $\mathbb{C} \setminus \{ 0 \}$ üzerinde birim dönüşümle yapıştırın. Bölüm uzayının, ayrık komşulukları olmayan iki orijini vardır ve $\mathbb{C}$'nin iki kopyası holomorf bir atlas verir. Bağlantılılık bir uzlaşım konusudur. Karmaşık yapısı olan bir uzay, açık bağlantılı bileşenlerin bir birleşimidir ve bunların her biri, sayılabilir bir tabanı olan bir Hausdorff uzayıysa bir Riemann yüzeyidir.
 
-::: proposition prop:rsurf-orientable (Riemann yüzeyleri yönlendirilebilir yüzeylerdir)
+::: proposition prop:rsurf-orientable (Riemann yüzeyleri yönlendirilebilir yüzeylerdir) {lean="none: Mathlib has orientations of vector spaces only, not of manifolds"}
 $X$ bir Riemann yüzeyi olsun. Her karmaşık haritayı $\mathbb{R}^2$'ye giden bir dönüşüm olarak okuyun. O zaman $X$'in haritaları pürüzsüz bir atlas oluşturur, dolayısıyla $X$ pürüzsüz bir $2$-manifolddur. Her geçiş dönüşümünün Jacobi determinantı pozitiftir, dolayısıyla atlas bir [[oriented-atlas|yönlendirilmiş atlastır]] ve $X$ yönlendirilebilirdir.
 :::
 

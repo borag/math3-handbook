@@ -1,7 +1,7 @@
 ---
 title: "Perron yöntemi"
 source: content/G6-riemann-surfaces/09-uniformization/03-unfm-perron.md
-source_hash: "0192a413"
+source_hash: "f90f96b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $W$, bir Riemann yüzeyinin bağlantılı bir açık alt kümesi olsun. $W$ üze
 *Zarfı*, $x$'teki değeri $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ olan $\sup \mathcal{F}$ fonksiyonudur.
 :::
 
-::: theorem thm:unfm-perron (Perron yöntemi)
+::: theorem thm:unfm-perron (Perron yöntemi) {lean="none: the proof needs the Poisson modification and the principle of Harnack, which Mathlib does not have"}
 $\mathcal{F}$, $W$ üzerinde bir Perron ailesi olsun. O zaman $\sup \mathcal{F}$ zarfı ya $W$ üzerinde harmoniktir ya da $W$'nin her noktasında $\infty$'dur.
 :::
 
@@ -43,7 +43,7 @@ Bu, *Perron yöntemidir*. Verilen bir özelliği olan bir harmonik fonksiyon bul
 
 Yöntemi önce bir sınır değer problemi için kullanıyoruz. $X$ kompakt olmayan bir Riemann yüzeyi olsun ve $D$, görüntüsü $R > r$ ile $\{ |z| \leq R \}$'yi içeren bir haritanın $\{ |z| \leq r \}$ kapalı koordinat diski olsun. $\partial D$ üzerinde $1$, uzakta $0$ olan bir harmonik fonksiyon arıyoruz. Uzaktaki sınır uysal olmalıdır, bu yüzden onu iyi seçeriz.
 
-::: lemma lem:unfm-domains (Sınırı iyi olan bölgeler)
+::: lemma lem:unfm-domains (Sınırı iyi olan bölgeler) {lean="none: the proof builds an exhaustion of the surface by domains bounded by coordinate discs, a covering construction that Mathlib does not have"}
 $X$ kompakt olmayan bir Riemann yüzeyi ve $K \subset X$ kompakt olsun. Kapanışı kompakt olan bağlantılı bir $\Omega \supseteq K$ açık kümesi ve $\Omega$ ile kesişmeyen $B_1, \dots, B_k$ kapalı koordinat diskleri vardır, öyle ki $\varnothing \neq \partial \Omega \subseteq \partial B_1 \cup \dots \cup \partial B_k$'dir.
 :::
 
@@ -53,7 +53,7 @@ $K$'yi sonlu sayıda kapalı koordinat diskiyle örtün ve bunları yollarla bir
 Kapanışı kompakttır. $X$ bağlantılı olduğundan ve kompakt olmadığından $\Omega \neq X$'in bir sınır noktası vardır. $x \in \partial \Omega$ olsun. $\Omega$'nın hiçbir noktası $\operatorname{int} B_i$ açık kümesinde değildir, dolayısıyla her $i$ için $x \notin \operatorname{int} B_i$'dir. Demek ki $x \notin \partial V$ ve $x \in V$'dir. $x \in O$ ise $O$'nun $x$'i içeren bileşeni açıktır ve $\Omega$ ile kesişir, dolayısıyla $\Omega$'dır; bu ise $x \notin \Omega$ olduğundan yanlıştır. Demek ki bir $i$ için $x \in B_i \setminus \operatorname{int} B_i$'dir.
 :::
 
-::: lemma lem:unfm-potential (Bir diskin potansiyeli)
+::: lemma lem:unfm-potential (Bir diskin potansiyeli) {lean="none: the proof uses the method of Perron and the exhaustion by good domains, which Mathlib does not have"}
 $X$, $D$ ve $R$ yukarıdaki gibi olsun ve $\Omega$, $\{ |z| \leq R \}$'yi içeren bir kompakt küme için @lem:unfm-domains içindeki gibi olsun. $\bar{\Omega} \setminus \operatorname{int} D$ üzerinde, $\Omega \setminus D$'de harmonik, $\partial D$ üzerinde $1$ ve $\partial \Omega$ üzerinde $0$ olan yalnız bir sürekli $\omega_\Omega$ fonksiyonu vardır. $\Omega \setminus D$ üzerinde değerleri $0$ ile $1$ arasındadır. $\Omega'$ böyle ikinci bir küme ve $\Omega \subseteq \Omega'$ ise $\Omega \setminus D$ üzerinde $\omega_\Omega \leq \omega_{\Omega'}$'dür.
 :::
 
@@ -85,7 +85,7 @@ $X \setminus D$ üzerinde harmoniktir ve $0 < \omega \leq 1$'dir. $\omega_{\Omeg
 
 Yöntem bir algoritma olarak da işler. Sınırlı bir düzlem bölgesinin üzerine karelerden oluşan bir ızgara koyun ve dış noktalarda $0$ değerini alın. Kutbu bir $c$ ızgara noktasında olan Green fonksiyonu için, $c$ dışındaki her iç noktadaki değeri dört komşunun ortalaması olan bir $g$ fonksiyonu istiyoruz. $- \log |z|$ gibi bir kutbun çevresinde, kapalı bir eğriden geçen akı $2 \pi$'dir, dolayısıyla ızgara üzerinde dört $g(c) - g(\text{komşu})$ farkının toplamı $2 \pi$ olmalıdır. Yani $g(c)$, komşularının ortalaması artı $\frac{\pi}{2}$'dir.
 
-::: algorithm alg:unfm-discrete-perron (Green fonksiyonu için ayrık Perron yöntemi)
+::: algorithm alg:unfm-discrete-perron (Green fonksiyonu için ayrık Perron yöntemi) {lean="none: the proof that the grid iteration converges to the Green function needs a discrete maximum principle, which Mathlib does not have"}
 Girdi: bir $n$ çift sayısı, $[-1, 1]^2$ karesinin hangi noktalarının bölgede olduğunu söyleyen bir test ve bir tolerans. Bölge $0$'ı içerir. Bir ızgara noktası, bölgedeyse ve karenin kenarında değilse iç noktadır. Çıktı: adımı $2/n$ olan ızgaranın noktalarında, $0$ kutuplu Green fonksiyonunun yaklaşık değerleri ve taramaların sayısı.
 
 1. Her noktada $0$ değeriyle başlayın.

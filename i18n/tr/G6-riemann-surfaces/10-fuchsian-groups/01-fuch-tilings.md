@@ -1,7 +1,7 @@
 ---
 title: "Diskin döşemeleri"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/01-fuch-tilings.md
-source_hash: "1148864d"
+source_hash: "5beb4b2c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kısım 9.6 gereğince cinsi $g \geq 2$ olan her kompakt Riemann yüzeyi, $\math
 
 Diski ve yarı düzlemi @prop:unfm-hyperbolic-metric içindeki metriklerle kullanıyoruz. *Sonsuzdaki noktalar*, birim çemberin noktaları ya da $H$ için $\mathbb{R} \cup \{ \infty \}$'un noktalarıdır. Bir küme, herhangi iki noktası arasındaki jeodezik parçasını içeriyorsa *dışbükeydir*. $n$ köşeli bir *jeodezik çokgen*, sırayla $n$ köşede buluşan $n$ jeodezik kenarla sınırlanan kapalı dışbükey bir kümedir. Bir köşe sonsuzdaki bir nokta olabilir ve o zaman açısı $0$'dır, çünkü iki kenar da orada sınıra diktir. Düz bir kenarın içinde, açısı $\pi$ olan bir köşeye de izin veririz. Bir *jeodezik üçgenin*, aynı jeodezik üzerinde olmayan üç köşesi vardır.
 
-::: proposition prop:fuch-triangle-area (Bir üçgenin alanı)
+::: proposition prop:fuch-triangle-area (Bir üçgenin alanı) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no hyperbolic area and no geodesic triangles"}
 Açıları $\alpha$, $\beta$, $\gamma$ olan bir jeodezik üçgenin alanı $\pi - \alpha - \beta - \gamma$'dır. Açısı $0$ olan, sonsuzdaki köşelere izin verilir.
 :::
 
@@ -23,7 +23,7 @@ $$ \int_{- \cos \alpha}^{\cos \beta} \int_{\sqrt{1 - x^2}}^\infty \frac{dy \, dx
 $$ (\pi - \alpha - \gamma - \delta) - (\pi - (\pi - \beta) - \delta) = \pi - \alpha - \beta - \gamma . $$
 :::
 
-::: corollary cor:fuch-polygon-area (Bir çokgenin alanı)
+::: corollary cor:fuch-polygon-area (Bir çokgenin alanı) {lean="none: the proof uses the area of a hyperbolic triangle, and Mathlib has no hyperbolic area"}
 $n \geq 3$ köşeli ve açıları $\alpha_1, \dots, \alpha_n$ olan bir jeodezik çokgenin alanı $(n - 2) \pi - (\alpha_1 + \dots + \alpha_n)$'dir.
 :::
 

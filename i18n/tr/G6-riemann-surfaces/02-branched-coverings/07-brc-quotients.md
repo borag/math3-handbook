@@ -1,7 +1,7 @@
 ---
 title: "Sonlu gruplara göre bölüm uzayları"
 source: content/G6-riemann-surfaces/02-branched-coverings/07-brc-quotients.md
-source_hash: "77b5e42c"
+source_hash: "fae88570"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım kompakt bir $X$ Riemann yüzeyini otomorfizmaların sonlu bir grubuna
 
 $G$, kompakt bir $X$ Riemann yüzeyinin otomorfizmalarının sonlu bir grubu olsun ve $p \in X$ için $G_p$, $p$'nin sabitleyeni olsun. $h \circ k$ için $hk$ yazarız.
 
-::: lemma lem:brc-stabilizer-cyclic (Sabitleyenler devirlidir)
+::: lemma lem:brc-stabilizer-cyclic (Sabitleyenler devirlidir) {lean="none: the proof needs a chart that the stabilizer keeps, made by an average over the stabilizer, and Mathlib has no such construction"}
 $p \in X$ ve $m = |G_p|$ olsun. $p$'de, $w(p) = 0$ olan, tanım kümesi $G_p$'nin kendisi üzerine gönderdiği bir $|w| < \varepsilon$ diski olan bir $w$ haritası ve $G_p$'nin $w \circ h_0 = e^{2 \pi i / m} w$ olan bir $h_0$ üreteci vardır. Özel olarak $G_p$ devirlidir ve $G_p \ne 1$ olan bir $p$ noktası, $h \ne 1$ olan her $h \in G_p$'nin yalıtılmış bir sabit noktasıdır.
 :::
 
@@ -26,7 +26,7 @@ Demek ki sabitleyeni aşikâr olmayan noktalar, kompakt $X$'in ayrık topolojili
 
 ## Bölüm yüzeyi
 
-::: theorem thm:brc-quotient (Sonlu bir gruba göre bölüm uzayı)
+::: theorem thm:brc-quotient (Sonlu bir gruba göre bölüm uzayı) {lean="none: Mathlib has no complex structure on the quotient of a surface by a finite group with fixed points, and no Riemann-Hurwitz formula"}
 $X$, cinsi $g$ olan kompakt bir Riemann yüzeyi, $G$, $X$'in otomorfizmalarının sonlu bir grubu ve $q \colon X \to Y = X / G$, yörünge uzayına (@def:spq-orbit-space) giden dönüşüm olsun. O zaman $Y$ kompakt bir Riemann yüzeyidir, $q$ holomorftur ve derecesi $|G|$'dir, her $p \in X$ için de $e_p = |G_p|$ olur. $Y$'nin cinsi $h$ ise ve $y_1, \dots, y_r$, $q$'nun dal noktalarıysa, $y_i$'nin üzerindeki $p$ için $m_i = |G_p|$ olmak üzere
 $$ 2g - 2 = |G| \Big( 2h - 2 + \sum_{i=1}^{r} \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:brc-quotient-rh}
 :::
@@ -53,7 +53,7 @@ Bir simidin $z \mapsto -z$'ye göre bölüm uzayı. Solda, dört sabit noktayla,
 
 ## Hurwitz sınırı
 
-::: theorem thm:brc-hurwitz-bound (Hurwitz otomorfizma teoremi)
+::: theorem thm:brc-hurwitz-bound (Hurwitz otomorfizma teoremi) {lean="none: the proof needs quotients of surfaces by finite groups and the Riemann-Hurwitz formula, which Mathlib does not have"}
 $X$, cinsi $g \ge 2$ olan kompakt bir Riemann yüzeyi ve $G$, $X$'in otomorfizmalarının sonlu bir grubu olsun. O zaman $|G| \le 84 (g - 1)$ olur. Eşitlik ancak ve ancak $X / G$'nin cinsi $0$ ve imza $(0; 2, 3, 7)$ ise sağlanır.
 :::
 

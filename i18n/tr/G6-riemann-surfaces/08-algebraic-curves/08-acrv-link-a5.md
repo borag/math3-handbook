@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: aşkınlık derecesi"
 source: content/G6-riemann-surfaces/08-algebraic-curves/08-acrv-link-a5.md
-source_hash: "ed6432e4"
+source_hash: "fc1f69e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım A5 okurları içindir. Cildin geri kalanı onu kullanmaz.
 
 Hangi cisimler kompakt Riemann yüzeylerinin fonksiyon cisimleridir? A5'in sözleriyle, @thm:acrv-finite-extension, $\mathcal{M}(X)$'in $\mathbb{C}(f)$'nin sonlu bir genişlemesi olduğunu söyler (@def:fext-finite) ve $f$, $\mathbb{C}$ üzerinde aşkındır (@def:fext-algebraic). Demek ki $\{ f \}$, $\mathcal{M}(X)$'in $\mathbb{C}$ üzerindeki bir aşkınlık tabanıdır (@def:aclo-basis) ve aşkınlık derecesi $1$'dir. Karşıtı da geçerlidir.
 
-::: proposition prop:acrv-transcendence (Aşkınlık derecesi 1 olan cisimler)
+::: proposition prop:acrv-transcendence (Aşkınlık derecesi 1 olan cisimler) {lean="none: Mathlib does not build a compact Riemann surface from a function field of transcendence degree 1"}
 $L/\mathbb{C}$, sonlu sayıda elemanla üretilen ve aşkınlık derecesi $1$ olan bir cisim genişlemesi olsun. O zaman $L$, biholomorf dönüşümler farkıyla biricik olan bir $X$ kompakt Riemann yüzeyi için $\mathcal{M}(X)$'e $\mathbb{C}$ üzerinde izomorftur.
 :::
 

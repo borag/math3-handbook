@@ -1,14 +1,14 @@
 ---
 title: "Yüzeyler ve fonksiyon cisimleri"
 source: content/G6-riemann-surfaces/08-algebraic-curves/05-acrv-equivalence.md
-source_hash: "3b5dc941"
+source_hash: "fea8ffbc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Yüzeyler arasındaki holomorf bir dönüşüm fonksiyonları geriye taşır. Bu, yüzeyler hakkındaki soruları cisimler hakkındaki sorulara dönüştürür. Bu kısımda fonksiyon cisimleri arasındaki homomorfizmalar *$\mathbb{C}$ üzerindedir*: her sabiti kendisine götürürler. Cisimlerin bütün homomorfizmaları gibi birebirdirler.
 
-::: proposition prop:acrv-field-maps (Yüzeylerin dönüşümleri ve cisimlerin dönüşümleri)
+::: proposition prop:acrv-field-maps (Yüzeylerin dönüşümleri ve cisimlerin dönüşümleri) {lean="none: the proof uses that the function field is a finite extension, which rests on the degree of a holomorphic map that Mathlib does not have"}
 $X$ ve $Y$ kompakt Riemann yüzeyleri olsun.
 
 1. Sabit olmayan bir $F \colon X \to Y$ holomorf dönüşümü, $\mathbb{C}$ üzerinde, $F^* h = h \circ F$ ile verilen bir $F^* \colon \mathcal{M}(Y) \to \mathcal{M}(X)$ homomorfizması verir. $E \colon Y \to Z$ böyle başka bir dönüşümse $(E \circ F)^* = F^* E^*$'dır.
@@ -30,7 +30,7 @@ $X$ ve $Y$ kompakt Riemann yüzeyleri olsun.
 Cinsi $2$ olan $X$: $y^2 = x^6 - 1$ ve cinsi $1$ olan $Y$: $v^2 = u^3 - 1$ üzerinde $\alpha(u) = x^2$ ve $\alpha(v) = y$ alın. $Y$'nin denklemi $X$'in denklemine gider, dolayısıyla $\alpha$ cisimlerin bir homomorfizmasıdır. $F(x, y) = (x^2, y)$ dönüşümüne aittir. $1, x$ elemanları $\mathcal{M}(X)$'in $\mathbb{C}(x^2, y)$ üzerindeki bir tabanını oluşturur, dolayısıyla $\deg F = 2$'dir. @eq:brc-riemann-hurwitz gereğince, $2 = 2 \cdot 0 + 2$ olduğundan, $F$'nin $2$ dallanma noktası vardır. Bunlar $(0, \pm i)$ noktalarıdır.
 :::
 
-::: theorem thm:acrv-equivalence (Yüzeyler ve cisimleri)
+::: theorem thm:acrv-equivalence (Yüzeyler ve cisimleri) {lean="none: the proof uses the maps of surfaces and of fields and the construction of a surface from a field of transcendence degree 1, which Mathlib does not have"}
 1. $X$ ve $Y$ kompakt Riemann yüzeyleri ancak ve ancak $\mathcal{M}(X)$ ve $\mathcal{M}(Y)$, $\mathbb{C}$ üzerinde izomorfsa biholomorftur. $F \mapsto F^*$ dönüşümü, $X \to Y$ biholomorf dönüşümlerinden $\mathbb{C}$ üzerindeki $\mathcal{M}(Y) \to \mathcal{M}(X)$ izomorfizmalarına birebir ve örten bir dönüşümdür.
 2. $P \in \mathbb{C}[x, y]$, indirgenemez ve $y$'ye göre derecesi $n \geq 1$ olan bir polinom olsun ve $X_P$, @thm:brc-algebraic-function teoreminin verdiği yüzeyi olsun. O zaman $\mathcal{M}(X_P) \cong \mathbb{C}(x)[y]/(P)$'dir.
 3. Her kompakt Riemann yüzeyi bir $X_P$ yüzeyine biholomorftur.
@@ -52,7 +52,7 @@ Solda yüzeyler, sağda fonksiyon cisimleri. $X$'ten $Y$'ye giden, derecesi $n$ 
 
 Bölüm 2 ayrıca her hipereliptik yüzeyin bilinen biçimde bir denklemi olduğuna söz vermişti.
 
-::: proposition prop:acrv-hyperelliptic-equation (Derecesi 2 olan bir fonksiyonu olan yüzeyler)
+::: proposition prop:acrv-hyperelliptic-equation (Derecesi 2 olan bir fonksiyonu olan yüzeyler) {lean="none: the proof uses the function field of a compact surface and the genus, which Mathlib does not have"}
 $X$, cinsi $g$ olan ve derecesi $2$ olan bir $f$ fonksiyonu bulunan kompakt bir Riemann yüzeyi olsun. O zaman $X$, kökleri birbirinden farklı ve derecesi $2g + 1$ ya da $2g + 2$ olan bir $h$ polinomu için @prop:brc-hyperelliptic-genus içindeki $y^2 = h(x)$ yüzeyine biholomorftur. Biholomorf dönüşüm $f$'yi $x$'e götürür.
 :::
 

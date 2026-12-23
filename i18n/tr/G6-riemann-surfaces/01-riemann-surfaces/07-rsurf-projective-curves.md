@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz projektif düzlem eğrileri"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/07-rsurf-projective-curves.md
-source_hash: "be4147de"
+source_hash: "b4c02682"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $F(x, y, z)$, derecesi $d \ge 1$ olan homojen bir polinom ve $C$, onun $\mathbb{
 
 @eq:rsurf-euler gereğince üç kısmi türevin ortak bir sıfırı $F$'nin de bir sıfırıdır. Demek ki koşul, $C$'nin tekil noktası olmadığını söyler.
 
-::: theorem thm:rsurf-projective-curve (Pürüzsüz projektif eğrilerin bileşenleri kompakt Riemann yüzeyleridir)
+::: theorem thm:rsurf-projective-curve (Pürüzsüz projektif eğrilerin bileşenleri kompakt Riemann yüzeyleridir) {lean="none: Mathlib has no complex manifold structure on projective space or on a smooth curve in it"}
 $C$, derecesi $d$ olan $F$ ile verilen pürüzsüz bir projektif düzlem eğrisi olsun.
 
 1. $U_z$'nin $(x, y)$ afin koordinatlarında $C \cap U_z$ kümesi, $f(x, y) = F(x, y, 1)$'in sıfır kümesidir. Bu, pürüzsüz bir afin düzlem eğrisidir ya da $f$ sabitse boştur. Aynısı $U_x$ ve $U_y$ için de geçerlidir.

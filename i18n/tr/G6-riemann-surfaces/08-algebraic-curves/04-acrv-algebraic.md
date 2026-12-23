@@ -1,7 +1,7 @@
 ---
 title: "Görüntü cebirseldir"
 source: content/G6-riemann-surfaces/08-algebraic-curves/04-acrv-algebraic.md
-source_hash: "256b829a"
+source_hash: "d4af03bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $n \geq 1$ olsun. $\mathbb{P}^n$'de bir **pürüzsüz projektif cebirsel eğri**
 
 $n = 1$ için ikinci koşul boştur ve $C = \mathbb{P}^1$ biricik durumdur. @def:rsurf-projective-curve içindeki bir pürüzsüz projektif düzlem eğrisi, @prop:brc-plane-curve-genus gereğince bağlantılı olduğundan, $n = 2$ için bir örnektir.
 
-::: lemma lem:acrv-curve-surface (Pürüzsüz bir eğri bir yüzeydir)
+::: lemma lem:acrv-curve-surface (Pürüzsüz bir eğri bir yüzeydir) {lean="none: the proof needs charts on a smooth projective curve by the implicit function theorem, and Mathlib has no complex manifold structure on projective space"}
 Pürüzsüz bir $C$ projektif cebirsel eğrisi, üzerinde her noktanın yakınında koordinatların bir $X_j/X_k$ oranının bir harita olduğu kompakt bir Riemann yüzeyidir. $C \to \mathbb{P}^n$ içermesi bir gömmedir.
 :::
 
@@ -35,7 +35,7 @@ $q \in C$ olsun ve $X_k(q) \neq 0$ olan bir $k$ seçin. $j \neq k$ olan $x_j = X
 
 $\varphi \colon X \to \mathbb{P}^n$ holomorf olsun ve sabit olmasın, $C = \varphi(X)$ olsun ve $L_0, L_1$, $X_j$'lerin iki doğrusal formu olsun. $L_0$, $C$'nin tamamı üzerinde sıfır değilse $L_1/L_0$ oranı $X$ üzerinde bir $f = (L_1/L_0) \circ \varphi$ meromorf fonksiyonu verir. Bu, $C$'nin $L_0 = L_1 = 0$ alt uzayından $\mathbb{P}^1$'e izdüşümüdür. $C$ bu alt uzayla karşılaşmıyorsa izdüşüm, derecesi mümkün olanın en iyisi olan bir denklemi sağlar.
 
-::: lemma lem:acrv-projection (Bir izdüşümün denklemi)
+::: lemma lem:acrv-projection (Bir izdüşümün denklemi) {lean="none: the proof uses the degree of a holomorphic map and the symmetric functions of a fibre, which Mathlib does not have"}
 $\varphi$, $C$, $L_0$, $L_1$ yukarıdaki gibi olsun ve $L_0$'ın $C$'nin tamamı üzerinde $0$ olmadığını, $L_0$ ile $L_1$'in $C$ üzerinde ortak sıfırının bulunmadığını varsayın. O zaman $f$ sabit değildir. $d$ onun derecesi olsun. Her $M$ doğrusal formu için, $c_j$'ler iki değişkenli ve $j$. dereceden homojen olmak üzere, $C$ üzerinde sıfır olan homojen bir
 $$ G = M^d + c_1(L_0, L_1) \, M^{d - 1} + \dots + c_d(L_0, L_1) , $$ {#eq:acrv-projection}
 polinomu vardır. Bir $q \in \mathbb{P}^n$ noktası için $L_0(q) \neq 0$ ise ve $p_1, \dots, p_d$, $t = (L_1/L_0)(q)$'nun üzerindeki $f^{-1}(t)$ lifinin, katlılıklarıyla tekrarlanan noktalarıysa
@@ -56,7 +56,7 @@ Bir izdüşüm tekil noktalar yaratabilir. (a) $|s| \leq 1.35$ için $(s, s^2, s
 
 ## Teorem
 
-::: theorem thm:acrv-algebraic (Kompakt Riemann yüzeyleri cebirsel eğrilerdir)
+::: theorem thm:acrv-algebraic (Kompakt Riemann yüzeyleri cebirsel eğrilerdir) {lean="none: the proof uses embeddings into projective space by very ample divisors, which rest on the Riemann-Roch theorem that Mathlib does not have"}
 $X$ kompakt bir Riemann yüzeyi olsun.
 
 1. Sabit olmayan her $\varphi \colon X \to \mathbb{P}^n$ holomorf dönüşümü için $\varphi(X)$, üzerinde sıfır olan homojen polinomların ortak sıfırlarının kümesidir.
@@ -86,7 +86,7 @@ $f$ sabit olmadığından $L_0, L_1$ formları bağımsızdır. @eq:acrv-good-fo
 
 İspat, afin bir sıfır kümesinin kapanışını hiç almaz. $C$ bir hiperdüzlemde bulunduğunda da geçerlidir. $n = 1$ için 2. maddede seçilecek bir şey yoktur.
 
-::: corollary cor:acrv-rational-functions (Eğri üzerindeki fonksiyonlar)
+::: corollary cor:acrv-rational-functions (Eğri üzerindeki fonksiyonlar) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve, which Mathlib does not have"}
 $X$, $\mathbb{P}^n$'ye $C$ olarak gömülmüş olsun. $C$ üzerindeki her meromorf fonksiyon, $S$, $C$'nin tamamı üzerinde $0$ olmamak üzere, aynı dereceden iki homojen polinomun bir $R/S$ oranının kısıtlamasıdır.
 :::
 
@@ -96,7 +96,7 @@ $L_0$, $L_1$, $f$ ve $d$, bir nokta için 2. maddenin ispatındaki gibi olsun. $
 
 $n = 2$ için denklem açık olarak yazılabilir.
 
-::: lemma lem:acrv-plane-image (Düzleme gömmeler)
+::: lemma lem:acrv-plane-image (Düzleme gömmeler) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve and the equation of a projection, which Mathlib does not have"}
 $\varphi \colon X \to \mathbb{P}^2$, kompakt bir Riemann yüzeyinin bir gömmesi olsun ve $L_0, L_1$ ile $d$, @lem:acrv-projection lemmasındaki gibi olsun. O zaman $\varphi(X)$, derecesi $d$ olan pürüzsüz bir projektif düzlem eğrisidir.
 :::
 

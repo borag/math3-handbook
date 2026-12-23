@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz afin düzlem eğrileri"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/06-rsurf-affine-curves.md
-source_hash: "72bc56b2"
+source_hash: "944265a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $F \in \mathbb{C}[x, y]$ sabit olmayan bir polinom ve $C = \{ (x, y) \in \mathbb
 
 $y = x^2$ parabolü ve $x^2 + y^2 = 1$ çemberi pürüzsüzdür. $y^2 = x^3$ eğrisinin $(0, 0)$'da bir tekil noktası, bir sivri noktası vardır; $y^2 = x^2 (x + 1)$'in ise $(0, 0)$'da bir tekil noktası, bir düğümü vardır. Bir eğri boş değildir: $F$'nin $y$'ye göre derecesi $m \ge 1$ ise $x$'in çoğu değeri için $F(x, y)$ polinomunun bir $y$ kökü vardır. $m = 0$ ise $x$ ile $y$'nin yerini değiştirin.
 
-::: theorem thm:rsurf-affine-curve (Pürüzsüz afin eğrilerin bileşenleri Riemann yüzeyleridir)
+::: theorem thm:rsurf-affine-curve (Pürüzsüz afin eğrilerin bileşenleri Riemann yüzeyleridir) {lean="none: Mathlib has no complex manifold structure on a smooth affine plane curve, and its charts by the implicit function theorem are a long construction"}
 $C$, $F$ ile verilen pürüzsüz bir afin düzlem eğrisi ve $(a, b) \in C$ olsun.
 
 1. $F_y(a, b) \neq 0$ ise $a$'nın çevresinde bir $D$ diski, $\mathbb{C}^2$ içinde $(a, b)$'nin bir $W$ komşuluğu ve holomorf bir $g \colon D \to \mathbb{C}$ vardır ki $C \cap W$, $g$'nin grafiğidir ve grafik üzerinde $g' = -F_x / F_y$ olur. $(x, y) \mapsto x$ dönüşümü $C \cap W$ üzerinde bir karmaşık haritadır.
@@ -40,7 +40,7 @@ Hiçbir pürüzsüz afin düzlem eğrisi kompakt değildir. Gerçekten de kompak
 
 $h$, kökleri birbirinden farklı $a_1, \dots, a_n$ olan, derecesi $n \ge 1$ olan bir polinom ve $C$, $y^2 = h(x)$ eğrisi olsun. Kök olmayan bir $x$ noktasının üzerinde $C$'nin iki noktası, $(x, \pm y)$, yani $\sqrt{h(x)}$'in iki değeri vardır. Bir $a_j$ kökünün üzerinde yalnız bir noktası, $(a_j, 0)$ vardır.
 
-::: proposition prop:rsurf-hyperelliptic-chart (y² = h(x)'in haritaları)
+::: proposition prop:rsurf-hyperelliptic-chart (y² = h(x)'in haritaları) {lean="none: the charts are those of a smooth affine plane curve, and Mathlib has no complex manifold structure on such a curve"}
 $C$ eğrisi pürüzsüz bir afin düzlem eğrisidir ve bir Riemann yüzeyidir. $y \neq 0$ olan bir noktanın yakınında $x$ fonksiyonu bir haritadır. $(a_j, 0)$ yakınında $y$ fonksiyonu bir haritadır ve bu haritada
 $$ x = a_j + \frac{y^2}{h'(a_j)} + O(y^4) . $$ {#eq:rsurf-branch-chart}
 olur. Demek ki $(x, y) \mapsto x$ dönüşümünün katlılığı $(a_j, 0)$'da $2$, öteki yerlerde $1$'dir.
@@ -62,7 +62,7 @@ Ana örnek, kökleri beş tane beşinci dereceden birim kök olan $y^2 = x^5 - 1
 
 $x$-düzlemindeki bir yolun üzerinde $y$'nin değerleri sayısal olarak izlenebilir. Fikir, $x$'i küçük adımlarla hareket ettirmek ve her adımda $y$'yi, $g' = -F_x/F_y$ türeviyle yapılan bir tahminden başlayarak, $y$'ye göre Newton yöntemiyle düzeltmektir. Adım, $y$'nin $F(x, \cdot)$'in öteki köklerine uzaklığına göre küçük olmalıdır. Bu yüzden yol, iki kökün buluştuğu noktalardan, yani $F_y$'nin $C$ üzerindeki sıfırlarından uzak durmalıdır.
 
-::: algorithm alg:rsurf-continue (Bir kökün bir yol boyunca devamı)
+::: algorithm alg:rsurf-continue (Bir kökün bir yol boyunca devamı) {lean="none: the proof that the method is correct needs error bounds for Newton steps along a path, which Mathlib does not have"}
 1. girdi: bir $F(x, y)$ polinomu, $0 \le t \le 1$ için bir $x(t)$ yolu, $F(x(0), y)$'nin $F_y(x(0), y_0) \ne 0$ olan bir $y_0$ kökü, bir $h$ ilk adımı ve bir $\tau$ toleransı.
 2. $t = 0$ ve $y = y_0$ alın.
 3. $t < 1$ olduğu sürece $s = \min(t + h, 1)$ alın. $(t, y)$'den $s$'ye bir adım $Y = y - (F_x/F_y)(x(t), y) \, (x(s) - x(t))$ tahminini yapar, sonra $|F(x(s), Y)| < \tau$ olana kadar en çok $20$ kez $Y$'nin yerine $Y - F(x(s), Y)/F_y(x(s), Y)$ koyar.

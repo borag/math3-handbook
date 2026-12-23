@@ -1,7 +1,7 @@
 ---
 title: "Kanonik eğriler ve düzlem eğrileri"
 source: content/G6-riemann-surfaces/08-algebraic-curves/06-acrv-canonical.md
-source_hash: "0b199f0b"
+source_hash: "c79db1cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Buraya kadarki gömmeler bir bölene bağlıdır. Cinsi $g \geq 2$ olan bir yüz
 
 ## Kanonik dönüşüm
 
-::: definition def:acrv-canonical-map (Kanonik dönüşüm)
+::: definition def:acrv-canonical-map (Kanonik dönüşüm) {lean="none: the definition needs that the canonical system has no base points, which rests on the Riemann-Roch theorem, and maps to projective space, and Mathlib has neither"}
 $X$, cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyi ve $\omega_1, \dots, \omega_g$, $\Omega(X)$'in bir tabanı olsun. $X$ için **Riemann yüzeyinin kanonik dönüşümü** (canonical map of a Riemann surface)
 $$ \varphi_K \colon X \to \mathbb{P}^{g - 1} , \qquad \varphi_K(p) = (\omega_1(p) : \dots : \omega_g(p)) , $$ {#eq:acrv-canonical-map}
 holomorf dönüşümüdür; burada $p$ yakınındaki bir $z$ haritasında $\omega_j = F_j \, dz$ diferansiyelinin yerine $F_j$ konur. $\varphi_K$ bir gömmeyse görüntüsüne *kanonik eğri* denir.
@@ -18,7 +18,7 @@ holomorf dönüşümüdür; burada $p$ yakınındaki bir $z$ haritasında $\omeg
 
 Başka bir harita bütün $F_j$'leri aynı çarpanla çarpar ve @prop:rroc-canonical gereğince $F_j$'lerin ortak sıfırı yoktur. Sıfırdan farklı bir $\omega \in \Omega(X)$ için $K = \operatorname{div} \omega$ olsun. O zaman $f \mapsto f \omega$, $L(K)$'den $\Omega(X)$'e bir izomorfizmadır, dolayısıyla $\varphi_K$, Kısım 5.6'daki anlamda $|K|$ sisteminin dönüşümüdür. Sistem taban noktasızdır. Başka bir taban $\varphi_K$'yi bir doğrusal dönüşümle değiştirir.
 
-::: theorem thm:acrv-canonical (Kanonik dönüşüm)
+::: theorem thm:acrv-canonical (Kanonik dönüşüm) {lean="none: the proof uses the canonical map and the Riemann-Roch theorem, which Mathlib does not have"}
 $X$, cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyi olsun. Kanonik dönüşüm ancak ve ancak $X$ hipereliptik değilse bir gömmedir.
 :::
 
@@ -26,7 +26,7 @@ $X$, cinsi $g \geq 2$ olan kompakt bir Riemann yüzeyi olsun. Kanonik dönüşü
 $|K|$ taban noktasız olduğundan $\varphi_K$, ancak ve ancak bütün $p, q \in X$ için $l(K - p - q) = g - 2$ ise bir gömmedir (@prop:acrv-separate). @thm:rroc-riemann-roch gereğince $l(p + q) - l(K - p - q) = 3 - g$'dir. Demek ki koşul, bütün $p, q$ için $l(p + q) = 1$ olduğunu söyler. Koşul bozulursa $L(p + q)$'da sabit olmayan bir $f$ fonksiyonu vardır. Derecesi $1$ ya da $2$'dir ve $g \neq 0$ olduğundan @cor:brc-simple-pole gereğince $1$ değildir. Demek ki $X$ hipereliptiktir. Tersine, $f$'nin derecesi $2$ ve kutupları $p, q$ ise $1, f \in L(p + q)$ ve $l(p + q) \geq 2$'dir.
 :::
 
-::: proposition prop:acrv-hyperelliptic-canonical (Hipereliptik durum)
+::: proposition prop:acrv-hyperelliptic-canonical (Hipereliptik durum) {lean="none: the proof uses the theorem on the canonical map, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 $X$, cinsi $g \geq 2$ olan hipereliptik bir yüzey ve $f$, $X$ üzerinde derecesi $2$ olan bir fonksiyon olsun. $\Omega(X)$'in uygun bir tabanında
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
 olur. Demek ki $\varphi_K$, $f$ ve ardından $\mathbb{P}^1$'in, derecesi $g - 1$ olan rasyonel normal eğri olarak gömülmesidir. $X$ üzerinde derecesi $2$ olan öteki her fonksiyon, $ae - bc \neq 0$ ile, $(af + b)/(cf + e)$'dir.
@@ -44,7 +44,7 @@ $g = 2$ için hedef $\mathbb{P}^1$'dir ve $\varphi_K$, derecesi $2$ olan bir fon
 Cinsi $3$ olan $y^2 = - (x^2 - 1)(x^2 - 4)(x^2 - 9)(x^2 - 16)$'nın kanonik dönüşümü, gerçek noktalar için çizilmiştir. Yukarıda, dört ovaliyle gerçek eğri; $y$ ekseni sıkıştırılmıştır. Aşağıda, bir konik olan $(1 : x : x^2)$ görüntüsü. $x$ değeri aynı olan iki nokta koniğin tek bir noktasına gider. Kalın yaylar ovallerin görüntüleridir.
 :::
 
-::: proposition prop:acrv-genus-three (Cins 3)
+::: proposition prop:acrv-genus-three (Cins 3) {lean="none: the proof uses the theorem on the canonical map, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 $X$, cinsi $3$ olan ve hipereliptik olmayan kompakt bir Riemann yüzeyi olsun. Kanonik dönüşümü, derecesi $4$ olan pürüzsüz bir projektif düzlem eğrisi üzerine biholomorf bir dönüşümdür.
 :::
 
@@ -56,7 +56,7 @@ $X$, cinsi $3$ olan ve hipereliptik olmayan kompakt bir Riemann yüzeyi olsun. K
 
 Bölüm 2, pürüzsüz bir düzlem eğrisinin cinsini dal noktalarını sayarak buldu. Kanonik bölen ikinci bir bakış verir. $C$, homojen koordinatları $(x : y : z)$ olan, derecesi $d$ olan pürüzsüz bir $F = 0$ projektif düzlem eğrisi olsun. $L = 0$, $L$, $C$'nin tamamı üzerinde $0$ olmamak üzere, bir doğru olsun. Bunun $C$ üzerindeki $H$ böleninin her noktadaki değeri $L/L'$'nin sıfırının mertebesidir; burada $L'$, orada $0$ olmayan bir doğrusal formdur.
 
-::: proposition prop:acrv-plane-genus (Bir düzlem eğrisinin kanonik böleni)
+::: proposition prop:acrv-plane-genus (Bir düzlem eğrisinin kanonik böleni) {lean="none: the proof uses the differentials on a plane curve and the normalization of a plane curve, which Mathlib does not have"}
 $C$, derecesi $d$ olan pürüzsüz bir projektif düzlem eğrisi ve $H$ bir doğrunun böleni olsun. O zaman $\deg H = d$'dir ve $(d - 3) H$ bir kanonik bölendir. Demek ki $C$'nin $g$ cinsi $2g - 2 = d(d - 3)$'ü sağlar, yani
 $$ g = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:acrv-plane-genus}
 :::
@@ -71,7 +71,7 @@ $$ g = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:acrv-plane-genus}
 
 Bu, **düzlem eğrileri için cins formülü**dür (genus formula for plane curves). $d = 1, 2, 3, 4, 5, 6$ için değerler $0, 0, 1, 3, 6, 10$'dur.
 
-::: proposition prop:acrv-not-plane (Cins 2 düzlemsel değildir)
+::: proposition prop:acrv-not-plane (Cins 2 düzlemsel değildir) {lean="none: the proof uses the genus of a smooth plane curve, which Mathlib does not have"}
 Cinsi $2$ olan hiçbir kompakt Riemann yüzeyi pürüzsüz bir projektif düzlem eğrisine biholomorf değildir.
 :::
 
@@ -89,7 +89,7 @@ $f = x^3 y + y^3 + x$ için holomorf diferansiyeller $\deg P \leq 1$ olan $P \, 
 
 $F$, $x, y, z$ değişkenli, derecesi $d$ olan indirgenemez homojen bir polinom ve $C$, onun $\mathbb{P}^2$'deki sıfır kümesi olsun. $C$'nin bir noktası, orada $\nabla F = 0$ ise tekildir. $f(x, y) = F(x, y, 1)$'in $y$'ye göre derecesinin pozitif olduğunu varsayıyoruz; bu, doğrusal bir koordinat değişikliğinden sonra geçerlidir. $X$, $f$'nin @thm:brc-algebraic-function teoreminin verdiği kompakt yüzeyi olsun ve $\nu = (x : y : 1) \colon X \to \mathbb{P}^2$ olsun. $X$ ve $\nu$ ikilisine $C$'nin *normalleştirmesi* denir.
 
-::: lemma lem:acrv-normalization (Normalleştirme)
+::: lemma lem:acrv-normalization (Normalleştirme) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve, which Mathlib does not have"}
 $\nu$'nün görüntüsü $C$'dir ve $\nu$, sonlu bir küme dışında birebirdir. Tekil olmayan bir $q \in C$ noktasının üzerinde $X$'in tek bir noktası vardır ve $\nu$, onun bir komşuluğunu $q$'nun $C$'deki bir komşuluğu üzerine biholomorf olarak gönderir.
 :::
 
@@ -101,14 +101,14 @@ Tekil olmayan bir $q$ noktasının yakınında $C$, afin bir haritada uygulanan 
 
 $\mathcal{M}(X)$ cismini koordinatların oranları üretir, dolayısıyla başka koordinatlar @thm:acrv-equivalence gereğince biholomorf bir yüzey verir. Bir $y^2 = h(x)$ eğrisinin kapanışı, tekil noktaların cinsi $(d - 1)(d - 2)/2$'nin altına düşürebileceğini gösterir. Kaybı ölçmek için, tekil bir noktanın yakınındaki iki fonksiyon halkasını karşılaştırırız.
 
-::: definition def:acrv-delta (Bir noktanın δ sayısı)
+::: definition def:acrv-delta (Bir noktanın δ sayısı) {lean="none: the definition counts the points of the normalization over a singular point, and Mathlib has no normalization of a plane curve as a Riemann surface"}
 $q \in C$ olsun, $p_1, \dots, p_r$, $X$'in $q$'nun üzerindeki noktaları olsun ve $a, b$, $\mathbb{P}^2$'nin $q$ merkezli afin koordinatları olsun. $\tilde{\mathcal{O}}$, $h_i$'nin $X$ üzerindeki holomorf bir fonksiyonun $p_i$'deki bir filizi olduğu $(h_1, \dots, h_r)$ $r$-lilerinin halkası olsun. $\mathcal{O} \subseteq \tilde{\mathcal{O}}$, iki değişkenli bütün yakınsak $H$ kuvvet serileri için, $H(a, b) \circ \nu$'nün $p_i$'lerdeki filizlerinin oluşturduğu $r$-lilerin alt halkası olsun. O zaman
 $$ \delta_q = \dim_{\mathbb{C}} \tilde{\mathcal{O}}/\mathcal{O} . $$ {#eq:acrv-delta}
 :::
 
 Tekil olmayan bir noktada $a$ ya da $b$, biricik $p_1$ noktasında bir haritadır, dolayısıyla $\delta_q = 0$'dır. *Düğüm*, üzerinde $X$'in iki noktası $p_1, p_2$ bulunan, $\nu$'nün ikisinde de bir daldırma olduğu ve iki teğet doğrunun farklı olduğu bir $q$ noktasıdır.
 
-::: proposition prop:acrv-nodes (Düğümler)
+::: proposition prop:acrv-nodes (Düğümler) {lean="none: the proof uses the number delta of a point and the genus of a plane curve, which Mathlib does not have"}
 Bir düğüm için $\delta_q = 1$'dir. $C$'nin bütün tekil noktaları düğümse ve bunlar $k$ taneyse $X$'in cinsi $(d - 1)(d - 2)/2 - k$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Riemann varlık teoremi"
 source: content/G6-riemann-surfaces/02-branched-coverings/06-brc-existence.md
-source_hash: "24d48ac4"
+source_hash: "52fe828d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kısım 2.3, $\mathbb{P}^1$'in dallanmış bir örtüsünden bir permütasyon li
 
 $B = \{ b_1, \dots, b_m \}$, $\mathbb{P}^1$'in sonlu bir alt kümesi olsun; Kısım 2.3'teki gibi $y_0 \notin B$'yi ve $\gamma_1, \dots, \gamma_m$ standart ilmeklerini sabitleyin. $\pi_1(\mathbb{P}^1 \setminus B, y_0)$, $\gamma_1, \dots, \gamma_{m-1}$ üzerinde serbest olduğundan, ondan $S_n$'ye giden bir $\rho$ homomorfizması, $\sigma_i = \rho[\gamma_i]$ olmak üzere, $\sigma_1 \cdots \sigma_m = 1$ olan bir $\sigma_1, \dots, \sigma_m$ permütasyon listesiyle aynı şeydir.
 
-::: theorem thm:brc-existence (Riemann varlık teoremi)
+::: theorem thm:brc-existence (Riemann varlık teoremi) {lean="none: Mathlib has no Riemann existence theorem, which builds a compact surface from permutations"}
 $\rho \colon \pi_1(\mathbb{P}^1 \setminus B, y_0) \to S_n$, görüntüsü $\{ 1, \dots, n \}$ üzerinde geçişli olan bir homomorfizma olsun. Derecesi $n$ olan ve dal kümesi $B$ içinde olan dallanmış bir $f \colon X \to \mathbb{P}^1$ örtüsüyle birlikte kompakt bir $X$ Riemann yüzeyi ve $f^{-1}(y_0)$'ın, $f$'nin monodromisini $\rho$ yapan bir numaralanması vardır. $f' \colon X' \to \mathbb{P}^1$ başka biriyse, $f' \circ \varphi = f$ olan biholomorf bir $\varphi \colon X \to X'$ dönüşümü vardır.
 :::
 

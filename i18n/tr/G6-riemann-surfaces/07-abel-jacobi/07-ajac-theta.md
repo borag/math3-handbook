@@ -1,7 +1,7 @@
 ---
 title: "Riemann teta fonksiyonu"
 source: content/G6-riemann-surfaces/07-abel-jacobi/07-ajac-theta.md
-source_hash: "294fcff8"
+source_hash: "be017050"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $\lambda > 0$, $\operatorname{Im} Z$'nin en küçük özdeğeri olsun ve bütün
 $$ 2 g \, T \Big( 1 + 2 \sum_{m=1}^N t(m) + 2T \Big)^{g-1} , \qquad T = \frac{t(N+1)}{1 - r} , \quad r = \frac{t(N+2)}{t(N+1)} , $$ {#eq:ajac-theta-tail}
 sayısıdır. Gerçekten, $t(m+1)/t(m)$ oranları azalır, dolayısıyla $\sum_{m > N} t(m) \leq T$'dir. $|n_i| > N$ olan bir $i$ indisi için $g$ seçim vardır ve $2$ çarpanı $n_i$'nin iki işaretini sayar.
 
-::: algorithm alg:ajac-theta (Kesilmiş teta serisi)
+::: algorithm alg:ajac-theta (Kesilmiş teta serisi) {lean="none: the error bound for the truncated sum needs a Gaussian tail bound in terms of the least eigenvalue of the imaginary part of the period matrix, which Mathlib does not have"}
 Girdi: @eq:ajac-theta içindeki gibi $Z$ ve $z$, $\operatorname{Im} Z$'nin en küçük özdeğerinden büyük olmayan bir $\lambda > 0$ sayısı ve $N \geq 0$.
 
 Çıktı: $|n_i| \leq N$ üzerinden toplam ve bunun $\theta(z, Z)$'ye uzaklığı için bir sınır ya da $N$ bu sınır için fazla küçükse $\infty$.
@@ -57,7 +57,7 @@ Birinci formül için $n$'nin yerine $-n$ koyun. İkincisi, $e^{2 \pi i \, n^{\m
 
 ## Cins 1
 
-::: proposition prop:ajac-theta-zero (Cins 1'de sıfır)
+::: proposition prop:ajac-theta-zero (Cins 1'de sıfır) {lean="none: the proof needs the argument principle on a period parallelogram, which Mathlib does not have"}
 $\operatorname{Im} \tau > 0$ olsun. $\theta(z, \tau)$'nun sıfırları $\frac{1}{2}(1 + \tau) + \mathbb{Z} + \tau\mathbb{Z}$'nin noktalarıdır ve basittir.
 :::
 

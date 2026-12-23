@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G4-manifolds/99-back/04-g4-where-next.md
-source_hash: "c9a9b876"
+source_hash: "8a780e8b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Kısım 6.7'deki, $TS^2$'nin yapıştırma fonksiyonu iki kez döner ve $\chi(S^
 
 ## G12 Lie Grupları
 
-Bölüm 12, bir Lie grubunun Lie cebirini, üstel dönüşümü, kapalı alt grupları ve $SU(2) \to SO(3)$ çift örtüsünü buldu. G12 kompakt Lie gruplarını, onların maksimal torlarını ve köklerini, ayrıca temsillerini inceler. G12 için G4 ve A9 Lie Cebirleri gerekir.
+Bölüm 12, bir Lie grubunun Lie cebirini, üstel dönüşümü, kapalı alt grupları ve $SU(2) \to SO(3)$ çift örtüsünü buldu. G12 kompakt Lie gruplarını, onların maksimal torlarını ve köklerini, ayrıca temsillerini inceler. G12 için G4, G5, A9 Lie Cebirleri ve N7 Fonksiyonel Analiz gerekir.
 
 ## G16 Simplektik Geometri
 
@@ -46,4 +46,4 @@ G6 Riemann Yüzeyleri, karmaşık yapılı yüzeyleri inceler. N27 Pürüzsüz D
 
 ## Nereden başlamalı
 
-De Rham gruplarını sevdiyseniz G5'i, sonra G9'u ya da G11'i okuyun. Eğrilik istiyorsanız G8'i, sonra G11'i okuyun. Bölüm 12'yi sevdiyseniz A9'u, sonra G12'yi okuyun. Akışları ve kanonik formları sevdiyseniz C8'i, sonra G16'yı okuyun.
+De Rham gruplarını sevdiyseniz G5'i, sonra G9'u ya da G11'i okuyun. Eğrilik istiyorsanız G8'i, sonra G11'i okuyun. Bölüm 12'yi sevdiyseniz G5'i, A9'u ve N7'yi, sonra G12'yi okuyun. Akışları ve kanonik formları sevdiyseniz C8'i, sonra G16'yı okuyun.
