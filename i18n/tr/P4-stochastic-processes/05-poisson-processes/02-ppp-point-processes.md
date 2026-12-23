@@ -35,7 +35,7 @@ Bu durumda, her ölçülebilir $f \ge 0$ için $\int f \, dN$ ile $\int f \, dN'
 :::
 
 ::: proof
-*1'den 3'e ve son iddia.* $f = \sum_j a_j \mathbf{1}_{A_j}$ basit ise $\int f \, dN = \sum_j a_j N(A_j)$, sonlu sayıda sayının bir fonksiyonudur, dolayısıyla dağılımı $N'$ için aynıdır. Genel bir $f$ için $f_n \uparrow f$ olan basit fonksiyonlar alın (@thm:mfn-simple-approx). Her $\omega$ için monoton yakınsaklık gereğince (@thm:mct-monotone) $\int f_n \, dN \uparrow \int f \, dN$'dir. Demek ki her gerçel $t$ için $\{\int f_n \, dN > t\}$ olayları $\{\int f \, dN > t\}$'ye artar ve $\mathbb{P}(\int f \, dN > t)$, $N'$ için aynıdır. İntegrallerin dağılımları aynıdır ve dolayısıyla $L_N$ ile $L_{N'}$'nin değerleri de aynıdır.
+*1'den 3'e ve son iddia.* $f = \sum_j a_j \mathbf{1}_{A_j}$ basit ise $\int f \, dN = \sum_j a_j N(A_j)$, sonlu sayıda sayının bir fonksiyonudur, dolayısıyla dağılımı $N'$ için aynıdır. Genel bir $f$ için $f_n \uparrow f$ olan basit fonksiyonlar alın (@thm:mfn-simple-approx). Her $\omega$ için monoton yakınsaklık gereğince (@thm:mct-monotone) $\int f_n \, dN \uparrow \int f \, dN$'dir. Demek ki her gerçek $t$ için $\{\int f_n \, dN > t\}$ olayları $\{\int f \, dN > t\}$'ye artar ve $\mathbb{P}(\int f \, dN > t)$, $N'$ için aynıdır. İntegrallerin dağılımları aynıdır ve dolayısıyla $L_N$ ile $L_{N'}$'nin değerleri de aynıdır.
 
 *3'ten 2'ye.* $A_1, \ldots, A_k$ ayrık, $s_1, \ldots, s_k \in (0, 1)$ olsun ve $f = \sum_j (-\ln s_j) \mathbf{1}_{A_j}$ alın. O zaman
 $$ L_N(f) = \mathbb{E}\big[s_1^{N(A_1)} \cdots s_k^{N(A_k)}\big] = \sum_{n_1, \ldots, n_k} \mathbb{P}(N(A_1) = n_1, \ldots, N(A_k) = n_k) \, s_1^{n_1} \cdots s_k^{n_k} , $$

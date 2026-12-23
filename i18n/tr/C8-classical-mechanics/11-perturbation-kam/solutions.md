@@ -62,7 +62,7 @@ matrisidir ve determinantı $1$'dir. Dönüşüm, $(q, p) \mapsto (q, p + K\sin 
 :::
 
 ::: solution exr:kam-fixed-points
-Silindir üzerinde bir sabit nokta $K\sin q = 0$ ve $p' = p \in 2\pi\mathbb{Z}$ gerektirir. Demek ki $q \in \{0, \pi\}$ ve $p \in 2\pi\mathbb{Z}$'dir. Determinant $1$'dir ve özdeğerler, $s$ iz olmak üzere, $\lambda^2 - s\lambda + 1 = 0$'ı çözer. $q = 0$'da $s = 2 + K > 2$'dir. Demek ki $\lambda = 1 + \frac K2 \pm \sqrt{K + \frac{K^2}4}$ gerçel, pozitif ve $1$'den farklıdır ve nokta bir eyer noktasıdır. $q = \pi$'de $s = 2 - K$ ve $\lambda = 1 - \frac K2 \pm \sqrt{\frac{K^2}4 - K}$'dir. $0 < K < 4$ için özdeğerler gerçel değildir ve modülleri $1$'dir, dolayısıyla nokta eliptiktir. $K > 4$ için gerçel ve negatiftirler, çarpımları $1$'dir, dolayısıyla nokta bir eyer noktasıdır. $K = 4$ için katlı bir $-1$ özdeğeri vardır ve matris köşegenleştirilebilir değildir.
+Silindir üzerinde bir sabit nokta $K\sin q = 0$ ve $p' = p \in 2\pi\mathbb{Z}$ gerektirir. Demek ki $q \in \{0, \pi\}$ ve $p \in 2\pi\mathbb{Z}$'dir. Determinant $1$'dir ve özdeğerler, $s$ iz olmak üzere, $\lambda^2 - s\lambda + 1 = 0$'ı çözer. $q = 0$'da $s = 2 + K > 2$'dir. Demek ki $\lambda = 1 + \frac K2 \pm \sqrt{K + \frac{K^2}4}$ gerçek, pozitif ve $1$'den farklıdır ve nokta bir eyer noktasıdır. $q = \pi$'de $s = 2 - K$ ve $\lambda = 1 - \frac K2 \pm \sqrt{\frac{K^2}4 - K}$'dir. $0 < K < 4$ için özdeğerler gerçek değildir ve modülleri $1$'dir, dolayısıyla nokta eliptiktir. $K > 4$ için gerçek ve negatiftirler, çarpımları $1$'dir, dolayısıyla nokta bir eyer noktasıdır. $K = 4$ için katlı bir $-1$ özdeğeri vardır ve matris köşegenleştirilebilir değildir.
 :::
 
 ::: solution exr:kam-accelerator

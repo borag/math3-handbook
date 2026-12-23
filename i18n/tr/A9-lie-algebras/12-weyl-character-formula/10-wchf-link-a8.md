@@ -30,7 +30,7 @@ $L(1, 1)$'in karakteri, $SU(3)$'ün $\operatorname{diag}(e^{iu}, e^{iv}, e^{-i(u
 
 Sonlu gruplar için bütün grup elemanları üzerinden ortalama alınır. Kompakt bir grup üzerinde de bir ortalama değer vardır: ötelemeler altında değişmez olan biricik olasılık ölçüsüne göre integral. Weyl integral formülü onu köşegen matrislere indirger. Formülü ispatsız veriyoruz.
 
-$K$ kompakt bağlantılı bir Lie grubu, $T$ onun bir maksimal toru, yani maksimal bir bağlantılı değişmeli kapalı alt grubu olsun. $W$, $(K, T)$'nin Weyl grubu ve $f$, $K$ üzerinde sürekli bir sınıf fonksiyonu olsun. O zaman, iki tarafta da değişmez olasılık ölçüleriyle [@etingof2022, Önerme 44.21],
+$K$ kompakt bağlantılı bir Lie grubu, $T$ onun bir maksimal simidi, yani maksimal bir bağlantılı değişmeli kapalı alt grubu olsun. $W$, $(K, T)$'nin Weyl grubu ve $f$, $K$ üzerinde sürekli bir sınıf fonksiyonu olsun. O zaman, iki tarafta da değişmez olasılık ölçüleriyle [@etingof2022, Önerme 44.21],
 $$ \int_K f(k)\,dk = \frac1{\lvert W\rvert}\int_T f(t)\prod_{\alpha \in \Phi} (1 - e^\alpha(t))\,dt . $$ {#eq:wchf-integration}
 Burada $\Phi$, köklerin, yani $T$'nin $K$'nin karmaşık Lie cebiri üzerindeki sıfırdan farklı ağırlıklarının kümesidir. $e^\alpha(t)$ sayısı, $\alpha$ ağırlığı için $t$'nin etki ettiği sayıdır.
 

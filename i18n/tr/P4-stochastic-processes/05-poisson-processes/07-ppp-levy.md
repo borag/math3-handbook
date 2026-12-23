@@ -9,14 +9,14 @@ reviewed_by: ""
 Hasarlar bir sigortacıya, bir Poisson sürecinin $T_1 < T_2 < \cdots$ varış zamanlarında ulaşır ve $T_i$'deki hasarın miktarı $\xi_i$'dir. $t$'ye kadarki hasarların toplamı, rastgele miktarlarda sıçrayan bir süreçtir.
 
 ::: definition def:ppp-compound (Bileşik Poisson süreci)
-$(N_t)$, hızı $\lambda > 0$ olan bir Poisson süreci ve $\xi_1, \xi_2, \ldots$, ortak bir $\rho$ dağılımlı, $(N_t)$'den bağımsız, bağımsız gerçel değişkenler olsun. $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, süreci, hızı $\lambda$ ve sıçrama dağılımı $\rho$ olan bir **bileşik Poisson süreci**dir (compound Poisson process).
+$(N_t)$, hızı $\lambda > 0$ olan bir Poisson süreci ve $\xi_1, \xi_2, \ldots$, ortak bir $\rho$ dağılımlı, $(N_t)$'den bağımsız, bağımsız gerçek değişkenler olsun. $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, süreci, hızı $\lambda$ ve sıçrama dağılımı $\rho$ olan bir **bileşik Poisson süreci**dir (compound Poisson process).
 :::
 
 ::: proposition prop:ppp-compound (Artımlar ve karakteristik fonksiyon) {lean="none: the law of the compound sum needs conditioning on the count, which is not in Lean yet"}
 $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$ olsun. Bir $(X_t)$ bileşik Poisson süreci için:
 
 1. ayrık aralıklar üzerindeki artımlar bağımsızdır ve $s < t$ için $X_t - X_s$'nin dağılımı $X_{t-s}$'ninkidir;
-2. her gerçel $u$ için $\mathbb{E}[e^{iuX_t}] = \exp(t \lambda (\varphi(u) - 1))$'dir;
+2. her gerçek $u$ için $\mathbb{E}[e^{iuX_t}] = \exp(t \lambda (\varphi(u) - 1))$'dir;
 3. $\mathbb{E}[\xi_1^2] < \infty$ ise $\mathbb{E}[X_t] = \lambda t \, \mathbb{E}[\xi_1]$ ve $\operatorname{Var}(X_t) = \lambda t \, \mathbb{E}[\xi_1^2]$'dir.
 :::
 
@@ -31,7 +31,7 @@ $2$ hızı, $t = 10$ ve ortalaması $1$ olan üstel hasarlar için ortalama $20$
 ## Lévy süreçlerine ilk bakış
 
 ::: definition def:ppp-levy (Lévy süreci)
-Gerçel bir $(X_t)_{t \ge 0}$ süreci şunları sağlıyorsa bir **Lévy süreci**dir (Lévy process):
+Gerçek bir $(X_t)_{t \ge 0}$ süreci şunları sağlıyorsa bir **Lévy süreci**dir (Lévy process):
 
 1. hemen hemen kesin olarak $X_0 = 0$'dır;
 2. $0 \le t_0 < t_1 < \cdots < t_k$ için $X_{t_1} - X_{t_0}, \ldots, X_{t_k} - X_{t_{k-1}}$ artımları bağımsızdır;
