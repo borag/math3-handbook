@@ -1,7 +1,7 @@
 ---
 title: "Kökler"
 source: content/T5-local-fields/03-hensels-lemma/04-lhen-roots.md
-source_hash: "e1b34325"
+source_hash: "2523cbaf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $P(x)$ için $0$, $1$ ve $2$ başlangıçlarından Newton adımlarının doğru 
 
 ## Birim kökler
 
-::: proposition prop:lhen-roots-of-unity (Mertebesi $p$ ile aralarında asal olan birim kökler)
+::: proposition prop:lhen-roots-of-unity (Mertebesi $p$ ile aralarında asal olan birim kökler) {lean="none: the proof needs Hensel's lemma over a general local field, which this library has not stated yet"}
 $K$, kalan sınıfı cisminin $q$ elemanı olan ve kalan sınıfı cisminin karakteristiği $p$ olan bir yerel cisim olsun. $x^{q - 1} = 1$ denkleminin $K$'de $q - 1$ çözümü vardır ve $\mathfrak{m}$ modülündeki sıfırdan farklı her sınıfta bunların biri bulunur. Bunlar, $K$'deki, mertebesi $p$ ile aralarında asal olan bütün birim köklerdir.
 :::
 

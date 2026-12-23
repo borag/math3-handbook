@@ -1,7 +1,7 @@
 ---
 title: Wilcoxon işaretli rank testi
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "bbb3f721"
+source_hash: "3768ef27"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Simetrik bir dağılımın $\theta$ merkezinin **Hodges-Lehmann kestiricisi** (H
 ::: lean def:perm-hodges-lehmann
 :::
 
-Darwin'in verisinde 120 Walsh ortalamasının ortancası inçin sekizde biri cinsinden 25'tir, yani 3.1 inçtir (@fig:perm-walsh). Ortalama 20.9, ortanca 24'tür. Kestirici ikisinin arasında kalır: ortanca gibi birkaç aşırı değere dayanıklıdır, ortalama gibi bütün veriyi kullanır. Hodges ve Lehmann onu 1963'te önerdi [@hodges1963].
+Darwin'in verisinde 120 Walsh ortalamasının ortancası inçin sekizde biri cinsinden 25'tir, yani 3.1 inçtir (@fig:perm-walsh). Ortalama 20.9, ortanca 24'tür. 25 kestirimi ikisinin de biraz üstündedir. Kestirici, ortanca gibi birkaç aşırı değere dayanıklıdır, ortalama gibi bütün veriyi kullanır. Hodges ve Lehmann onu 1963'te önerdi [@hodges1963].
 
 ::: figure fig:perm-walsh {fig=p2-perm-walsh width=0.82}
 Darwin'in 15 farkı (üst satır) ve 120 Walsh ortalaması (aşağıdaki noktalar, genişliği 4 olan aralıklarda üst üste). Kesikli çizgi Walsh ortalamalarının ortancası olan 25'tir, yani Hodges-Lehmann kestirimi.

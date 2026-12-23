@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A9-lie-algebras/09-dynkin-classification/exercises.md
-source_hash: "562e4b6f"
+source_hash: "baea1051"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $\Phi_l$, @prop:dynk-exceptional-roots önermesinin 1. maddesindeki $24$ uzun ve
 :::
 
 ::: exercise exr:dynk-e8 {level=3}
-Koordinatlarının toplamı $0$ olan vektörlerin $E \subset \mathbb{R}^9$ uzayında $h = \tfrac13(1, \dots, 1)$ olsun ve şu kümeyi alalım:
+$\mathbb{R}^9$ içinde $E$, koordinatlarının toplamı $0$ olan vektörlerin uzayı olsun, $h = \tfrac13(1, \dots, 1)$ olsun ve şu kümeyi alalım:
 $$ \Psi = \{\varepsilon_i - \varepsilon_j : i \neq j\} \cup \{\pm(h - \varepsilon_i - \varepsilon_j - \varepsilon_k) : i < j < k\} . $$
 
 1. $\Psi$'nin $240$ elemanı olduğunu ve bir kök sistemi olduğunu gösterin. Onu, toplama altında kapalı bir kümedeki, uzunluğu $\sqrt2$ olan bütün vektörlerin kümesi olarak betimleyin.

@@ -1,7 +1,7 @@
 ---
 title: Poincaré lemması
 source: content/N2-multivariable-calculus/16-differential-forms/07-df-poincare.md
-source_hash: "53e90d4c"
+source_hash: "43d33c31"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $k = 1$ için $K\omega(\mathbf{x}) = \int_0^1 \omega(t\mathbf{x})(\mathbf{x}) \,
 Orijine göre yıldız biçimli bir küme, içindeki bir $s$ eğrisi ve $s$ üzerindeki, orijinden $s$'nin noktalarına giden doğru parçalarıyla dolu $C(t, u) = t \, s(u)$ konisi. @eq:df-cone içindeki $K$ operatörü, bir 2-form $\omega$'yı, $s$ boyunca integrali $\omega$'nın koni üzerindeki integrali olan 1-forma dönüştürür.
 :::
 
-::: theorem thm:poincare-lemma-forms (Poincaré lemması)
+::: theorem thm:poincare-lemma-forms (Poincaré lemması) {lean="none: the proof needs differentiation under the integral sign for the operator K, and it is long"}
 $U \subseteq \mathbb{R}^n$ açık ve $\mathbf{0}$'a göre yıldız biçimli olsun ve $k \ge 1$ olmak üzere $\omega$, $U$ üzerinde bir $k$-form olsun. O zaman
 $$ \omega = d(K\omega) + K(d\omega) . $$ {#eq:df-homotopy-formula}
 Özel olarak, $U$ üzerindeki her kapalı $k$-form tamdır: $\omega = d(K\omega)$.

@@ -1,7 +1,7 @@
 ---
 title: Büyüklük mertebeleri
 source: content/S18-exponentials-and-logarithms/11-log-scales/01-lsc-orders.md
-source_hash: "808af1e1"
+source_hash: "4f3bcb4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Büyüklük mertebesi 3 olan sayılar, $10^{2.5} \approx 316$ ile $10^{3.5} \app
 ::: example ex:lsc-heartbeats (Kalp atışı tahmini)
 Bir kalp dakikada yaklaşık 70 kez atar. 80 yıllık bir ömürde yaklaşık kaç kez atar?
 
-Çarparız: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. $\log(2.9 \cdot 10^9) \approx 9.47$ olduğundan büyüklük mertebesi 9'dur. 60 ya da 95 yıllık bir ömür logaritmayı 0.1'den azıyla kaydırır, bu yüzden 9 mertebesi güvenli bir cevaptır.
+Çarparız: $70 \cdot 60 \cdot 24 \cdot 365 \cdot 80 \approx 2.9 \cdot 10^9$. $\log(2.9 \cdot 10^9) \approx 9.47$ olduğundan büyüklük mertebesi 9'dur. 60 yıllık bir ömür $9.34$ logaritmasını ve aynı mertebeyi verir. Ama $9.47$, $9.5$'teki sınıra yakındır: 95 yıllık bir ömür $9.54$ verir ve büyüklük mertebesi 10 olur. Üç sayının hepsi 2 milyar ile 4 milyar arasındadır, bu yüzden bir sınırın yakınında sayının kendisi, mertebesinden daha çok şey söyler.
 :::
 
 ## Logaritmik ölçeğin ortası

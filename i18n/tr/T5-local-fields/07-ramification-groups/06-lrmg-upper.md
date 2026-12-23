@@ -1,7 +1,7 @@
 ---
 title: "Üst numaralama"
 source: content/T5-local-fields/07-ramification-groups/06-lrmg-upper.md
-source_hash: "c450af58"
+source_hash: "6449a50f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir $v$ sayısı, bütün $\varepsilon > 0$ için $G^v \neq G^{v + \varepsilon}$
 
 Bu, başka etiketlerle aynı gruplar zinciridir. $G^{-1} = G$ ve $G^0 = G_0$'dır. Üst numaralamadaki sıçramalar, alt numaralamadaki $t$ sıçramaları için $\varphi_{L/K}(t)$ sayılarıdır. $\mathbb{Q}_2(\zeta_8)$ için bunlar $1$ ve $2$'dir, $\mathbb{Q}_3(\zeta_9)$ için $0$ ve $\frac{3 + 3}6 = 1$'dir.
 
-::: theorem thm:lrmg-upper (Üst numaralama bölüm gruplarına geçer)
+::: theorem thm:lrmg-upper (Üst numaralama bölüm gruplarına geçer) {lean="none: the proof needs Herbrand's theorem, which this library has not stated yet"}
 $H$, $G$'nin bir normal alt grubu olsun. Bütün $v \geq -1$'ler için
 $$ (G/H)^v = G^vH/H . $$ {#eq:lrmg-upper-quotient}
 :::
@@ -38,7 +38,7 @@ $L = \mathbb{Q}_2(\zeta_8)$ cismi $\mathbb{Q}_2(i)$, $\mathbb{Q}_2(\sqrt2)$ ve $
 Şimdi $L$'nin zincirini, $L$'de hiçbir işlem yapmadan bulabiliriz. @thm:lrmg-upper gereğince $G^v$ grubu ancak ve ancak $v > 1$ ise $\mathbb{Q}_2(i)$ üzerinde aşikârdır ve ancak ve ancak $v > 2$ ise öteki iki cisim üzerinde aşikârdır. Demek ki $v \leq 1$ için $G^v = G$'dir. $1 < v \leq 2$ için $\mathbb{Q}_2(i)$ üzerinde aşikâr olan ve $\mathbb{Q}_2(\sqrt2)$ üzerinde aşikâr olmayan bir alt gruptur, dolayısıyla $\{1, \sigma_5\}$'tir. $v > 2$ için aşikârdır. Ters fonksiyonun eğimi $1$'e kadar $1$, sonra $2$'dir. Demek ki $\psi(1) = 1$ ve $\psi(2) = 3$'tür ve bunlar @ex:lrmg-zeta-eight örneğindeki alt sıçramalardır.
 :::
 
-::: corollary cor:lrmg-infinite (Sonsuz genişlemeler)
+::: corollary cor:lrmg-infinite (Sonsuz genişlemeler) {lean="none: the statement uses infinite Galois groups with the upper numbering, which this library has not stated yet"}
 $\Omega/K$, $K$'nin $\Omega$ içindeki her sonlu Galois genişlemesinin kalan sınıfı cismi genişlemesi ayrılabilir olan sonsuz bir Galois genişlemesi olsun ve $G = \operatorname{Gal}(\Omega/K)$ olsun. $v \geq -1$ için $G^v$, $K$'nin $\Omega$ içindeki her sonlu $L$ Galois genişlemesi için $\operatorname{Gal}(L/K)$'deki görüntüsü $\operatorname{Gal}(L/K)^v$'de olan $\sigma \in G$'lerin kümesi olsun. O zaman $G^v$, $G$'nin kapalı bir normal alt grubudur ve böyle her $L$ için $\operatorname{Gal}(L/K)$'deki görüntüsü $\operatorname{Gal}(L/K)^v$'dir.
 :::
 
@@ -54,7 +54,7 @@ Demek ki bir yerel cismin mutlak Galois grubunun, bütün sonlu Galois genişlem
 
 $\varphi_{L/K}(t)$ sayıları, paydası $\lvert G_0 \rvert$'ı bölen kesirlerdir. Grupları değişmeli olan örneklerde tam sayılar bulduk. Bu bir rastlantı değildir.
 
-::: theorem thm:lrmg-hasse-arf (Hasse ve Arf teoremi)
+::: theorem thm:lrmg-hasse-arf (Hasse ve Arf teoremi) {lean="none: the book states this result without a proof"}
 $L/K$, grubu değişmeli olan sonlu bir Galois genişlemesi olsun. O zaman üst numaralamadaki bütün sıçramalar tam sayıdır.
 :::
 

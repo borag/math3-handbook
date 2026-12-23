@@ -1,7 +1,7 @@
 ---
 title: Determinantlar
 source: content/A1-linear-algebra/07-determinants/index.md
-source_hash: "d7fde061"
+source_hash: "e31ce754"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bir matris düzlemi hareket ettirir. Birim kareyi bir paralelkenara, ızgaranın her diğer karesini de bu paralelkenarın bir kopyasına gönderir. Böylece dönüşüm bütün alanları aynı sayıyla çarpar: birim karenin görüntüsünün alanıyla. @fig:determinants-opening içindeki $\begin{bmatrix} 3 & 1 \\ 1 & 2 \end{bmatrix}$ matrisi için bu sayı $3 \cdot 2 - 1 \cdot 1 = 5$'tir. Sayının bir de işareti vardır. Dönüşüm düzlemi bir ayna gibi ters çevirdiğinde sayı negatiftir. Bu işaretli sayı, matrisin determinantıdır.
 
 ::: figure fig:determinants-opening {fig=a1-determinants-opening width=0.95}
-Alan olarak determinant. (a) Birim kare, $A$ matrisinin $(3, 1)$ ve $(1, 2)$ sütunları üzerindeki paralelkenara gider ve bu paralelkenarın alanı $\det A = 5$'tir. Kenarların sırası saat yönünün tersinde kalır. (b) Sütunları $(1, 2)$ ve $(2, 1)$ olan $B$ matrisi düzlemi ters çevirir: $\mathbf{e}_1$'in görüntüsü, saat yönü sıralamasında $\mathbf{e}_2$'nin görüntüsünden sonra gelir ve $\det B = -3$'tür.
+Alan olarak determinant. (a) Birim kare, $A$ matrisinin $(3, 1)$ ve $(1, 2)$ sütunları üzerindeki paralelkenara gider ve bu paralelkenarın alanı $\det A = 5$'tir. Kenarların sırası saat yönünün tersinde kalır. (b) Sütunları $(1, 2)$ ve $(2, 1)$ olan $B$ matrisi düzlemi ters çevirir: $\mathbf{e}_1$'in görüntüsünden $\mathbf{e}_2$'nin görüntüsüne dönüş saat yönündedir ve $\det B = -3$'tür.
 :::
 
 Determinant, her kare matris için tek bir sayıdır ve birkaç soruyu aynı anda yanıtlar. Matris tersinir mi? Ancak ve ancak determinantı sıfırdan farklıysa. Dönüşüm hacimleri hangi çarpanla değiştirir? Determinantın mutlak değeriyle. Yönelimi korur mu, tersine çevirir mi? İşaret söyler. Determinantı hesaplamanın dört yolunu göreceğiz: satırlarla ilgili üç kural, yok etme, permütasyonlar üzerinden bir toplam ve daha küçük determinantlarla yapılan bir açılım. Önce kurallar gelir, çünkü diğer üç yolu onlar açıklar. Sonra $\det AB = \det A \det B$ çarpım kuralını ispatlarız, $A^{-1}$ için ve $A\mathbf{x} = \mathbf{b}$ çözümü için formüller buluruz ve en sonda hacme döneriz.

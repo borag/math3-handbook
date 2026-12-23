@@ -1,7 +1,7 @@
 ---
 title: "Hilbert sembolü"
 source: content/T5-local-fields/11-hilbert-symbol/04-lqfm-symbol.md
-source_hash: "c2e46ded"
+source_hash: "c7f142c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $\mathbb{C}$ üzerinde sembol her zaman $1$'dir. $\mathbb{R}$ üzerinde, $a$ ve 
 
 $a$ bir kare değilse $z^2 - ax^2$, $z + x\sqrt a$'nın $K(\sqrt a)$ cisminden normudur.
 
-::: proposition prop:lqfm-norm (Bir norm koşulu olarak sembol)
+::: proposition prop:lqfm-norm (Bir norm koşulu olarak sembol) {lean="none: the proof is long and is left to a later pass"}
 $K$, karakteristiği $2$ olmayan bir cisim ve $a, b \in K^\times$ olsun. $z^2 = ax^2 + by^2$ denkleminin ancak ve ancak $b$, $K(\sqrt a)^\times$'in bir elemanının normuysa $K$'de aşikâr olmayan bir çözümü vardır. $a$ bir kareyse $K(\sqrt a) = K$'dir, norm birim dönüşümdür ve iki önerme de her $b$ için doğrudur.
 :::
 
@@ -39,7 +39,7 @@ Son kural, $b = a$ alınan ikinci kuraldır, çünkü $-a^2$ ve $-1$ aynı sın�
 
 $N_a$ grubu bütün $c^2 = N(c)$ karelerini içerir. Bir $K$ yerel cismi için büyüklüğü bilinir.
 
-::: theorem thm:lqfm-symbol (Hilbert sembolü çift çarpımsaldır ve dejenere değildir)
+::: theorem thm:lqfm-symbol (Hilbert sembolü çift çarpımsaldır ve dejenere değildir) {lean="none: the proof needs the index of the squares and the norm groups of quadratic extensions, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim olsun. Bütün $a, a', b, b' \in K^\times$ için şu geçerlidir:
 $$ (a, bb') = (a, b)(a, b') , \qquad (aa', b) = (a, b)(a', b) . $$ {#eq:lqfm-bimultiplicative}
 $a$ bir kare değilse $(a, b) = -1$ olan bir $b \in K^\times$ vardır. Bu durumda $N_a$, $K^\times$'in indeksi $2$ olan bir alt grubudur.
@@ -57,7 +57,7 @@ $\mathbb{Q}$ üzerinde bir işareti @eq:lqfm-symbol ile tanımlarsak bu işaret 
 
 $K^\times/K^{\times 2}$ grubu $\mathbb{F}_2$ üzerinde bir vektör uzayıdır. Boyutu, $q$ tek sayıysa $2$, $K$, $\mathbb{Q}_2$'nin derecesi $d$ olan bir genişlemesiyse $d + 2$'dir (@cor:lcdv-square-classes, $\mathbb{Q}_p$ için ise @prop:padl-squares). $1$ ve $-1$ değerlerini $\mathbb{F}_2$'de $0$ ve $1$ olarak yazarsak sembol bu uzay üzerinde simetrik bir çift doğrusal formdur ve teorem onun dejenere olmadığını söyler. O zaman doğrusal cebir, sonra kullanacağımız iki olgu verir.
 
-::: corollary cor:lqfm-duality (Önceden verilen semboller)
+::: corollary cor:lqfm-duality (Önceden verilen semboller) {lean="none: the proof needs the nondegeneracy of the Hilbert symbol, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim olsun.
 
 1. $a, a' \in K^\times$, $a$, $a'$ ve $aa'$'nün hiçbiri kare olmayacak biçimde verilsin. O zaman bütün $s, s' \in \{1, -1\}$ işaretleri için $(a, x) = s$ ve $(a', x) = s'$ olan bir $x \in K^\times$ vardır.

@@ -1,14 +1,14 @@
 ---
 title: "Yerelden globale"
 source: content/T5-local-fields/08-different-discriminant/06-ldif-local-global.md
-source_hash: "330c514b"
+source_hash: "e055fe67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Şimdi $E/F$ sayı cisimlerinin bir genişlemesi olsun. $E$'nin, $F$'nin $\mathfrak{p}$ asalının üstündeki bir $\mathfrak{P}$ asalı için $E_\mathfrak{P}$ ve $F_\mathfrak{p}$, tam sayılar halkaları $\mathcal{O}_\mathfrak{P}$ ve $\mathcal{O}_\mathfrak{p}$ olan tamlamalar olsun. T2, $\mathfrak{D}_{E/F}$ diferentini $E/F$'nin izleriyle tanımladı (@def:ramk-different). Onun $\mathfrak{P}$'deki üssünün yalnızca $E_\mathfrak{P}/F_\mathfrak{p}$ genişlemesine bağlı olduğunu gösteriyoruz.
 
-::: theorem thm:ldif-local-global (Diferent yereldir)
+::: theorem thm:ldif-local-global (Diferent yereldir) {lean="none: Mathlib has the different, but not its compatibility with completion"}
 1. $E$'nin her $\mathfrak{P}$ asalı için $\mathfrak{P}$'nin $\mathfrak{D}_{E/F}$'deki üssü $d(E_\mathfrak{P}/F_\mathfrak{p})$'dir. Yani $\mathfrak{D}_{E/F}\mathcal{O}_\mathfrak{P} = \mathfrak{D}_{E_\mathfrak{P}/F_\mathfrak{p}}$'dir.
 2. $F = \mathbb{Q}$ için
 $$ \lvert d_E \rvert = \prod_p p^{s_p} , \qquad s_p = \sum_{\mathfrak{P} \mid p} f(\mathfrak{P}/p)\,d(E_\mathfrak{P}/\mathbb{Q}_p) = \sum_{\mathfrak{P} \mid p} v_p(\mathfrak{d}_{E_\mathfrak{P}/\mathbb{Q}_p}) . $$ {#eq:ldif-local-global}
@@ -30,7 +30,7 @@ Teorem, tam cisimler üzerine her sonucu sayı cisimleri üzerine bir sonuca dö
 
 Teoremi kullanmak için tamlamalara ihtiyacımız vardır. $E = \mathbb{Q}(a)$ ve $h(x)$, $a$'nın minimal polinomu ise bunlar $h(x)$'in $\mathbb{Q}_p$ üzerindeki çarpanlarından gelir. Polinom, üs için bir üst sınır da verir.
 
-::: corollary cor:ldif-factors (Polinomun çarpanları)
+::: corollary cor:ldif-factors (Polinomun çarpanları) {lean="none: the proof needs the local form of the different, which Mathlib does not have"}
 $E = \mathbb{Q}(a)$ olmak üzere $a \in \mathcal{O}_E$ olsun ve $h = h_1 \cdots h_g$, minimal polinomunun $\mathbb{Q}_p$ üzerinde monik indirgenemez polinomlara ayrılışı olsun. $L_j = \mathbb{Q}_p[x]/(h_j)$ olsun. O zaman
 $$ v_p(d_E) = \sum_{j = 1}^g v_p(\mathfrak{d}_{L_j/\mathbb{Q}_p}) , \qquad v_p(\operatorname{disc}h) = \sum_{j = 1}^g v_p(\operatorname{disc}h_j) + 2\sum_{i < j} v_p(\operatorname{Res}(h_i, h_j)) . $$ {#eq:ldif-factors}
 Burada $\operatorname{Res}(h_i, h_j)$, iki polinomun [[resultant|resültantıdır]].

@@ -1,14 +1,14 @@
 ---
 title: "Mükemmel halkalar"
 source: content/T5-local-fields/09-witt-vectors/05-lwit-perfect.md
-source_hash: "9b5eca1e"
+source_hash: "a2781c29"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Karakteristiği $p$ olan bir $A$ halkasına, $a \mapsto a^p$ Frobenius dönüşümü $A$ üzerinde birebir örten ise *mükemmel* denir. O zaman her $a \in A$'nın $A$'da tam olarak bir $p^n$-inci kökü vardır ve bu, $a^{1/p^n}$ ile yazılır. Karakteristiği $p$ olan mükemmel cisimler bu anlamda mükemmeldir. $\mathbb{F}_p$ üzerinde $t$, $t^{1/p}$, $t^{1/p^2}, \ldots$'nin bütün polinomlarının halkası da öyledir. Böyle halkalar için $W(A)$ iyi bildiğimiz bir halkadır.
 
-::: theorem thm:lwit-perfect (Mükemmel bir halkanın Witt vektörleri)
+::: theorem thm:lwit-perfect (Mükemmel bir halkanın Witt vektörleri) {lean="none: Mathlib has the Witt vectors of a perfect field as a discrete valuation ring, but not the case of a perfect ring"}
 $A$, karakteristiği $p$ olan mükemmel bir halka olsun.
 
 1. $p$, $W(A)$'da bir sıfır bölen değildir.
@@ -26,13 +26,13 @@ $$ x \equiv \sum_{i = 0}^{n - 1} [x_i^{1/p^i}]\,p^i \pmod{p^nW(A)} . $$ {#eq:lwi
 
 Limitte $x = \sum_{i \geq 0} [x_i^{1/p^i}]p^i$ olur. Bunlar @eq:lwit-coordinates eşitliğinin koordinatlarıdır. $W(A)$'nın üç özelliğine bir ad veriyoruz.
 
-::: definition def:lwit-strict (Kesin p-halkası)
+::: definition def:lwit-strict (Kesin p-halkası) {lean="none: this library has no strict p-rings yet"}
 $p$, $B$'de bir sıfır bölen değilse, $B \to \varprojlim B/p^nB$ dönüşümü birebir örtense ve $B/pB$, karakteristiği $p$ olan mükemmel bir halkaysa $B$ halkasına bir **kesin p-halkası** (strict p-ring) denir.
 :::
 
 Demek ki $W(A)$, karakteristiği $p$ olan her mükemmel $A$ halkası için bir kesin $p$-halkasıdır. Başkalarının bulunmadığını ve dönüşümlerin yükseldiğini göstereceğiz. Daha sonra kullanmak üzere, hedef halka için daha genel bir filtrasyona izin veriyoruz.
 
-::: theorem thm:lwit-universal (Dönüşümler Witt vektörlerine yükselir)
+::: theorem thm:lwit-universal (Dönüşümler Witt vektörlerine yükselir) {lean="none: Mathlib has no universal property of the Witt vectors of a perfect ring"}
 $A$, karakteristiği $p$ olan mükemmel bir halka olsun. $B$ bir halka, $J$ de onun, $p \in J$ olan ve $B \to \varprojlim B/J^n$ dönüşümü birebir örten olan bir ideali olsun. $h: A \to B/J$ bir halka homomorfizması olsun.
 
 1. Şu koşulu sağlayan tam olarak bir $H: W(A) \to B$ halka homomorfizması vardır: bütün $x \in W(A)$ için $H(x)$, $J$ modülünde $h(x_0)$ sınıfındadır.

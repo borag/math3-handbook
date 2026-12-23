@@ -1,7 +1,7 @@
 ---
 title: Zincirler ve arama ağaçları
 source: content/D12-algorithms/08-dynamic-programming/05-dyp-chains.md
-source_hash: "7990ea55"
+source_hash: "486361ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir $p \times q$ matrisle bir $q \times r$ matrisin okul yöntemiyle çarpımı 
 
 Toplam maliyeti en küçük olan bir parantez yerleşimini soran probleme **matris zinciri sırası** (matrix chain order) problemi denir. Bir parantez yerleşimi, yaprakları sırayla $A_1, \dots, A_n$ olan tam bir ikili ağaçtır. D1'e göre böyle $C_{n-1}$ ağaç vardır. Burada $C_k$ bir Catalan sayısıdır (@def:catalan-number, @thm:catalan-formula). $C_{n-1}$ yaklaşık $4^n / n^{3/2}$ gibi büyüdüğü için, bütün ağaçları taramak büyük $n$ için umutsuzdur. Ağacın kökü son çarpımdır: bir $k$ için $(A_1 \cdots A_k)(A_{k+1} \cdots A_n)$. İki alt ağaç, iki parçanın sıralarıdır. Bu, Catalan sayılarının indirgeme bağıntısını veren bölünmenin aynısıdır ve burada alt problemler $i \le j$ olan aralıklardır.
 
-::: proposition prop:dyp-matrix-chain (Matris zincirleri için indirgeme bağıntısı)
+::: proposition prop:dyp-matrix-chain (Matris zincirleri için indirgeme bağıntısı) {lean="none: this library has not stated the cost of a parenthesization of a matrix chain yet"}
 $m(i, j)$, $A_i \cdots A_j$ çarpımının en küçük maliyeti olsun. O zaman $m(i, i) = 0$ ve $i < j$ için
 $$
 m(i, j) = \min_{i \le k < j} \bigl(m(i, k) + m(k + 1, j) + d_{i-1} d_k d_j\bigr).
@@ -64,7 +64,7 @@ Maliyeti en küçük olan ikili arama ağacına $p_1, \dots, p_n$ için bir **op
 
 Alt problemler yine aralıklardır. $e(i, j)$, $i, \dots, j$ anahtarları ve $p_i, \dots, p_j$ ağırlıkları için bir ağacın en küçük maliyeti olsun. Boş ağaç için $e(i, i - 1) = 0$ olsun ve $w(i, j) = p_i + \dots + p_j$ olsun.
 
-::: theorem thm:dyp-optimal-bst (Optimal ikili arama ağaçları)
+::: theorem thm:dyp-optimal-bst (Optimal ikili arama ağaçları) {lean="none: this library has not stated the expected cost of a search in a binary search tree yet"}
 $1 \le i \le j \le n$ için
 $$
 e(i, j) = w(i, j) + \min_{i \le r \le j} \bigl(e(i, r - 1) + e(r + 1, j)\bigr).

@@ -1,14 +1,14 @@
 ---
 title: "Kaç cisim vardır?"
 source: content/T5-local-fields/08-different-discriminant/08-ldif-finite.md
-source_hash: "7347e88d"
+source_hash: "1bb44680"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir $p$ asalı ve bir $n$ derecesi için $\mathbb{Q}_p$'nin derecesi $n$ olan sonlu sayıda genişlemesi vardır (@thm:lunr-finitely-many). $\mathbb{Q}$ için bu yanlıştır: sonsuz sayıda kuadratik cisim vardır. Ama dallanabilecek asalları sabit tutarsak diferent için yerel sınır, diskriminant için bir sınır verir.
 
-::: theorem thm:ldif-finite (Dallanan asalları verilen cisimler)
+::: theorem thm:ldif-finite (Dallanan asalları verilen cisimler) {lean="none: Mathlib has the finiteness of number fields with bounded discriminant, but not the bound from the ramified primes"}
 $S$ sonlu bir asallar kümesi ve $n \geq 1$ olsun. Derecesi $n$ olan ve $S$'nin dışında dallanmayan her $E$ sayı cismi için
 $$ \lvert d_E \rvert \leq \prod_{p \in S} p^{\,n(1 + \lfloor \log_p n \rfloor) - 1} . $$ {#eq:ldif-finite}
 Demek ki derecesi $n$ olan ve $S$'nin dışında dallanmayan yalnızca sonlu sayıda $E \subset \mathbb{C}$ sayı cismi vardır.

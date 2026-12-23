@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "0a82300f"
+source_hash: "bd865b32"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısımda klasik minimal yüzeyler bir araya getirilir: düzlem, katenoit, he
 
 ## Düzlem
 
-Bir düzlemde $N$ sabittir, dolayısıyla her noktada $dN_p = 0$ ve $H = 0$ olur. Her yerde $k_1 = k_2 = 0$ olan bağlantılı bir yüzey, @thm:gmap-umbilical gereğince bir düzlem parçasıdır. Demek ki düzlem, bütün noktaları [[planar-point|düzlemsel nokta]] olan tek minimal yüzeydir.
+Bir düzlemde $N$ sabittir, dolayısıyla her noktada $dN_p = 0$ ve $H = 0$ olur. Her yerde $k_1 = k_2 = 0$ olan bağlantılı bir yüzey, @thm:gmap-umbilical gereğince bir düzlem parçasıdır. Demek ki bütün noktaları [[planar-point|düzlemsel nokta]] olan bağlantılı minimal yüzeyler yalnızca düzlemlerin bağlantılı açık parçalarıdır.
 
 ## Katenoit
 

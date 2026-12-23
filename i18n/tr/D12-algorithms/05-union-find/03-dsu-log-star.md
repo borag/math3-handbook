@@ -1,7 +1,7 @@
 ---
 title: Yol sıkıştırma ve log* n sınırı
 source: content/D12-algorithms/05-union-find/03-dsu-log-star.md
-source_hash: "9e241dc2"
+source_hash: "bc2967ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Hopcroft ve Ullman rankları bloklara böler. $r \geq 1$ için $r$ rankı $B(r) 
 @prop:dsu-rank-properties gereğince her rank en çok $\log_2 n$ olur. $n \geq 2$ için en büyük blok en çok $\log^{*}(\log_2 n) = \log^{*} n - 1$ olur, yani ranklar en çok $\log^{*} n$ blok kullanır. $j \ge 1$ bloğu, @lem:dsu-rank-count gereğince az sayıda düğüm içerir:
 $$ \sum_{r = t(j-1)+1}^{t(j)} \frac{n}{2^r} < \frac{n}{2^{t(j-1)}} = \frac{n}{t(j)} . $$
 
-::: theorem thm:dsu-log-star (Hopcroft ve Ullman)
+::: theorem thm:dsu-log-star (Hopcroft ve Ullman) {lean="none: the proof needs the cost of path compression over a sequence of operations, which this library has not stated yet"}
 $n \geq 2$ eleman üzerinde ranka göre birleştirme ve yol sıkıştırma kullanın. O zaman $m$ işlem, bulma yollarında en çok $2m(\log^{*} n + 1) + n \log^{*} n$ düğüm ziyaret eder, dolayısıyla $O(m \log^{*} n)$ adıma mal olur.
 :::
 

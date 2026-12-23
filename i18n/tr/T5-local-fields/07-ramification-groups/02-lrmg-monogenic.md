@@ -1,14 +1,14 @@
 ---
 title: "Tam sayılar için tek bir üreteç"
 source: content/T5-local-fields/07-ramification-groups/02-lrmg-monogenic.md
-source_hash: "ad947fb6"
+source_hash: "d0f331b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Açılışta tek bir elemana bakmak yetti, çünkü $\mathcal{O}_L = \mathbb{Z}_2[\Pi]$'dir. Şimdi genel olarak tek bir elemanın yettiğini gösteriyoruz.
 
-::: theorem thm:lrmg-monogenic (Tek bir üreteç)
+::: theorem thm:lrmg-monogenic (Tek bir üreteç) {lean="none: the proof needs the largest unramified subfield and Eisenstein generators, which Mathlib does not have"}
 $K$, ayrık değerlemeli bir tam cisim ve $L/K$, $\ell/k$ kalan sınıfı cismi genişlemesi ayrılabilir olan sonlu bir genişleme olsun. O zaman $\mathcal{O}_L = \mathcal{O}_K[x]$ olan bir $x \in \mathcal{O}_L$ elemanı vardır.
 :::
 
@@ -46,7 +46,7 @@ Bir yerel cisim için kalan sınıfı cismi sonludur ve onun her sonlu genişlem
 
 Bundan sonra otomorfizmaları ölçmek için tek bir üreteç kullanıyoruz.
 
-::: lemma lem:lrmg-one-element (Tek bir eleman ölçmeye yeter)
+::: lemma lem:lrmg-one-element (Tek bir eleman ölçmeye yeter) {lean="none: the proof is long and is left to a later pass"}
 $L/K$, grubu $G$ olan sonlu bir Galois genişlemesi olsun ve $\mathcal{O}_L = \mathcal{O}_K[x]$ olsun. O zaman $\sigma \in G$ ve $y \in \mathcal{O}_L$ için şu geçerlidir:
 $$ v_L(\sigma(y) - y) \geq v_L(\sigma(x) - x) . $$ {#eq:lrmg-one-element}
 :::

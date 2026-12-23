@@ -1,7 +1,7 @@
 ---
 title: Ayrık küme problemi
 source: content/D12-algorithms/05-union-find/01-dsu-problem.md
-source_hash: "429f57ca"
+source_hash: "4351cb1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:dsu-lists (Kısa listesi yeniden adlandırılan listeler)
+::: proposition prop:dsu-lists (Kısa listesi yeniden adlandırılan listeler) {lean="none: this library has not stated the linked lists with the smaller list relabelled as a program with a count of its steps"}
 Bağlı listelerle ve kısa listenin yeniden adlandırılması kuralıyla, $n$ MakeSet işlemi içeren $m$ işlemlik bir dizi $O(m + n \log n)$ adıma mal olur.
 :::
 

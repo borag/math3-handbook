@@ -1,7 +1,7 @@
 ---
 title: "Elde nedir?"
 source: content/T5-local-fields/09-witt-vectors/01-lwit-opening.md
-source_hash: "58124452"
+source_hash: "e71e443f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $K$ bir ayrık değerleme için tam, karakteristiği $0$ ve kalan sınıfı cism
 $$ [a] + [b] = [a + b] + p[c] + p^2[d] + \cdots $$ {#eq:lwit-first-carry}
 burada $c, d, \ldots \in k$'dir. $c$ nedir?
 
-::: proposition prop:lwit-carry (İlk elde)
+::: proposition prop:lwit-carry (İlk elde) {lean="none: the statement uses the first carry of the opening, which this library has not stated yet"}
 $\alpha, \beta \in k$, $a$ ve $b$'nin $p$-inci kökleri olsun. O zaman @eq:lwit-first-carry içindeki $c$ elemanı şudur:
 $$ c = - \sum_{i = 1}^{p - 1} \frac1p\binom pi\, \alpha^i\beta^{p - i} . $$ {#eq:lwit-carry}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Tam dallanan genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/05-lunr-eisenstein.md
-source_hash: "4d0146e6"
+source_hash: "a3b8e505"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Demek ki $g(x)$, $\Pi$'nin minimal polinomudur ve $e(L/K) = n$'dir. Değer grubu
 
 Önceki kısımla birlikte bu, kalan sınıfı cismi genişlemesi ayrılabilir olan her sonlu genişlemeyi betimler.
 
-::: corollary cor:lunr-structure (İki adım)
+::: corollary cor:lunr-structure (İki adım) {lean="none: the proof needs the largest unramified subfield, which Mathlib does not have"}
 $L/K$, kalan sınıfı cismi genişlemesi ayrılabilir olan sonlu bir genişleme olsun. O zaman $L = K(a, \Pi)$'dir; burada $a \in \mathcal{O}_L$, $L_0 = K(a)$'yı üretir, sınıfı $\ell$'yi $k$ üzerinde üretir ve $\Pi$, $L_0$ üzerinde $e(L/K)$ dereceli bir Eisenstein polinomunun bir köküdür. $\mathcal{O}_L = \mathcal{O}_K[a, \Pi]$'dir.
 :::
 

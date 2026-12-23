@@ -1,14 +1,14 @@
 ---
 title: "Kaç genişleme vardır?"
 source: content/T5-local-fields/06-unramified-ramified/07-lunr-finite.md
-source_hash: "f6e7e121"
+source_hash: "11171d6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{Q}$'nun sonsuz sayıda kuadratik genişlemesi vardır, $\mathbb{Q}_2$'nin ise yedi. Bu kısımda, karakteristiğe bölünmeyen her derece için böyle bir sayının sonlu olduğunu gösteriyor ve genişlemeleri tartıyoruz.
 
-::: theorem thm:lunr-finitely-many (Verilmiş bir dereceden sonlu sayıda genişleme)
+::: theorem thm:lunr-finitely-many (Verilmiş bir dereceden sonlu sayıda genişleme) {lean="none: the proof needs Krasner's lemma for families of Eisenstein polynomials and the compactness of their coefficients, which this library has not stated yet"}
 $K$ bir yerel cisim olsun ve $n \geq 1$, $K$'nin karakteristiğine bölünmesin. O zaman $\bar K$, $K$'nin $n$ dereceli yalnızca sonlu sayıda genişlemesini içerir.
 :::
 
@@ -28,7 +28,7 @@ $n$ üzerindeki koşul gereklidir. $p$ karakteristiğinde, Bölüm 10'daki @thm:
 
 $n = 2$ için sayıyı biliyoruz.
 
-::: proposition prop:lunr-quadratic (Kuadratik genişlemeler)
+::: proposition prop:lunr-quadratic (Kuadratik genişlemeler) {lean="none: the proof needs the square classes of a local field, which this library has not stated yet"}
 $K$, kalan sınıfı cisminde $q$ eleman olan bir yerel cisim olsun ve karakteristiğin $2$ olmadığını varsayın.
 
 1. $q$ tek sayı ise $K$'nin üç kuadratik genişlemesi vardır. $\varepsilon$, sınıfı bir kare olmayan bir birim olmak üzere, $K(\sqrt\varepsilon)$ dallanmamıştır. $K(\sqrt\pi)$ ve $K(\sqrt{\varepsilon\pi})$ dallanmıştır.
@@ -45,7 +45,7 @@ Daha ince bir sayım her cisme bir ağırlık verir. Bu sayım, bir genişlemeni
 $$ d(L) = v_K(\operatorname{disc} g) = v_L(g'(\Pi)) . $$ {#eq:lunr-d}
 İki değer eşittir, çünkü $\operatorname{disc} g = \pm N_{L/K}(g'(\Pi))$ ve $f(L/K) = 1$'dir (@thm:lext-ef).
 
-::: lemma lem:lunr-discriminant ($d(L)$ sayısı yalnızca $L$'ye bağlıdır)
+::: lemma lem:lunr-discriminant ($d(L)$ sayısı yalnızca $L$'ye bağlıdır) {lean="none: the proof is long and is left to a later pass"}
 $d(L)$ sayısı, $L$'nin bütün $\Pi$ yerel üreteçleri için aynıdır. $g(x)$'in katsayıları, $a_n = 1$ olmak üzere, $a_i$ ise şu geçerlidir:
 $$ d(L) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:lunr-d-formula}
 Demek ki $d(L) \geq n - 1$'dir ve eşitlik ancak ve ancak $L/K$ uysal ise geçerlidir.
@@ -83,7 +83,7 @@ Bunu ispatlamıyoruz. Düşünce şöyledir. $L$'nin her yerel üretecini minima
 
 $L$'nin sınıfı $\bar K$'nin $n/\lvert \operatorname{Aut}(L/K) \rvert$ alt cisminden oluşur. Bütün payların toplamı $1$'dir. Demek ki $q^{-(d(L) - n + 1)}$'in, $\bar K$'nin bütün bu $L$ alt cisimleri üzerinden toplamı $n$'dir.
 
-::: theorem thm:lunr-mass (Serre kütle formülü, ispatsız ifade edilmiştir)
+::: theorem thm:lunr-mass (Serre kütle formülü, ispatsız ifade edilmiştir) {lean="none: the book states this result without a proof"}
 $K$, kalan sınıfı cisminde $q$ eleman olan bir yerel cisim ve $n \geq 1$ olsun. O zaman
 $$ \sum_{L} q^{-(d(L) - n + 1)} = n , $$ {#eq:lunr-mass}
 olur; burada $L$, $K$'nin $\bar K$'deki $n$ dereceli tam dallanan ayrılabilir genişlemelerini dolaşır.

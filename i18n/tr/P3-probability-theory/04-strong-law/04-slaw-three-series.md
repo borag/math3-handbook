@@ -1,12 +1,12 @@
 ---
 title: Üç seri teoremi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "198d5f2f"
+source_hash: "c84f33c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bir serinin terimlerinin varyansları sonsuz olsa da seri yakınsayabilir. @chk:slaw-random-series içinde $X_k$ terimi $2^{-k}$ olasılıkla $\pm 2^k$, aksi hâlde $0$ değerini alır. O zaman $\operatorname{Var}(X_k) = 2^k$ olur, ama $\sum_k \mathbb{P}(X_k \ne 0) = 1$ olduğundan Borel ve Cantelli'nin birinci lemmasına göre yalnızca sonlu sayıda terim $0$'dan farklıdır ve seri yakınsar. Büyük değerler nadirdir ve önemli değildir. Yöntem, onları kesmektir.
+Bir serinin terimlerinin varyanslarının toplamı sonsuz olsa da seri yakınsayabilir. @chk:slaw-random-series içinde $X_k$ terimi $2^{-k}$ olasılıkla $\pm 2^k$, aksi hâlde $0$ değerini alır. O zaman $\operatorname{Var}(X_k) = 2^k$ olur, ama $\sum_k \mathbb{P}(X_k \ne 0) = 1$ olduğundan Borel ve Cantelli'nin birinci lemmasına göre yalnızca sonlu sayıda terim $0$'dan farklıdır ve seri yakınsar. Büyük değerler nadirdir ve önemli değildir. Yöntem, onları kesmektir.
 
 ::: definition def:slaw-truncation (Kesme)
 $X$ bir rastgele değişken ve $c > 0$ olsun. $X$'in $c$ düzeyindeki kesmesi $Y = X \mathbf{1}\{|X| \le c\}$ ile tanımlanır. $Y$, $c$ ile sınırlıdır, bu yüzden bütün momentlere sahiptir ve $\{|X| \le c\}$ olayında $Y = X$ olur.

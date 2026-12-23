@@ -1,7 +1,7 @@
 ---
 title: Topolojik sıralama
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "e4add89c"
+source_hash: "158fade7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ func (g *Digraph) Kahn() ([]int, bool) {
 }
 ```
 
-::: proposition prop:gra-kahn (Kahn algoritması doğrudur)
+::: proposition prop:gra-kahn (Kahn algoritması doğrudur) {lean="none: this library has topological orders, but not Kahn's algorithm"}
 @alg:gra-kahn, $O(n + m)$ adımda çalışır. Çizge döngüsüzse $n$ köşenin hepsini bir topolojik sırada çıktı olarak verir. Çizgenin bir döngüsü varsa döngünün hiçbir köşesi çıktıya girmez ve algoritma bir döngü bildirir.
 :::
 

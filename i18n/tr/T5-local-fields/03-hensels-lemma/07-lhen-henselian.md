@@ -1,7 +1,7 @@
 ---
 title: "Hensel halkaları"
 source: content/T5-local-fields/03-hensels-lemma/07-lhen-henselian.md
-source_hash: "86eb8849"
+source_hash: "82cdc3db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Yükseltilen kök her yerel halkada biriciktir. $h \in \mathfrak{m}$ ile $b$ ve 
 
 A7'deki @prop:acmp-hensel gereğince her tam yerel halka bir Hensel halkasıdır. Tam bir cismin değerleme halkası, yoğun bir değer grubu için de, @prop:lhen-newton gereğince bir Hensel halkasıdır. $\mathbb{Z}_{(p)}$ halkası bir Hensel halkası değildir. $x^2 + x + p$ polinomunun $p$ modülünde $0$ ve $-1$ basit kökleri vardır. Rasyonel kökü ise yoktur, çünkü $1 - 4p$ diskriminantı negatiftir.
 
-::: theorem thm:lhen-henselian (Hensel özelliğinin biçimleri)
+::: theorem thm:lhen-henselian (Hensel özelliğinin biçimleri) {lean="none: Mathlib has henselian local rings with the form for simple roots, but not the other forms of the theorem"}
 $K$, Arşimetçi olmayan bir mutlak değeri ve $\mathcal{O}$ değerleme halkası olan bir cisim olsun. Aşağıdakiler denktir.
 
 1. $\mathcal{O}$ bir Hensel halkasıdır.
@@ -57,7 +57,7 @@ Demek ki bu bölümün, bir bilinmeyen için Newton'ın koşulundan çıkan her 
 
 ## Tam olmayan bir Hensel halkası
 
-::: proposition prop:lhen-algebraic (Cebirsel $p$-adik tam sayılar)
+::: proposition prop:lhen-algebraic (Cebirsel $p$-adik tam sayılar) {lean="none: the proof is long and is left to a later pass"}
 $A$, $\mathbb{Z}_p$'nin $\mathbb{Q}$ üzerinde cebirsel olan bütün elemanlarının kümesi olsun. O zaman $A$, maksimal ideali $pA$ ve kalan sınıfı cismi $\mathbb{F}_p$ olan bir ayrık değerleme halkası ve Hensel halkasıdır ve $A$ tam değildir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Akışlarla eşleme
 source: content/D12-algorithms/09-network-flows/06-flw-matching.md
-source_hash: "211f9ac0"
+source_hash: "ef628789"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $G$, parçaları $U$ ve $W$, ayrıt kümesi $E$ olan iki parçalı bir çizge ol
 Parçaları $\{u_1, \dots, u_5\}$ ve $\{v_1, \dots, v_5\}$ olan ve dokuz ayrıtı bulunan iki parçalı bir çizgenin ağı. Bütün yayların kapasitesi 1'dir. Vurgu renginde gösterilen $u_1 v_2$, $u_2 v_1$, $u_3 v_3$, $u_5 v_4$ ayrıtları en büyük bir eşleme oluşturur ve akışı 1 olan yaylar aynı renktedir. $u_2$ ve $u_4$ köşelerinin tek komşusu $v_1$'dir, bu yüzden hiçbir eşleme ikisini birden örtmez.
 :::
 
-::: theorem thm:flw-bipartite-matching (Eşlemeler tam değerli akışlardır)
+::: theorem thm:flw-bipartite-matching (Eşlemeler tam değerli akışlardır) {lean="none: the proof needs integral maximum flows, which this library has not stated yet"}
 $G$'nin en büyük bir [[matching|eşlemesinin]] büyüklüğü, $N_G$ içindeki bir en büyük akışın değerine eşittir. $f$ tam değerli bir en büyük akışsa, $f(u, w) = 1$ olan $uw$ ayrıtları en büyük bir eşleme oluşturur. $G$'nin köşe sayısı $n$, ayrıt sayısı $m$ olmak üzere, Ford-Fulkerson yöntemi böyle bir eşlemeyi $O(n(n + m))$ adımda bulur.
 :::
 
@@ -75,7 +75,7 @@ $N_f$ içindeki bir artırıcı yol, D1 anlamında eşleme için de bir artırı
 
 $N_G$'nin bir en küçük kesimi, en küçük bir [[vertex-cover|köşe örtüsü]] verir (@def:vertex-cover). $(u, w)$ yaylarının kapasitesi $|U|$'dan büyük, örneğin $n + 1$ olursa ispat daha temiz olur. Bu, @thm:flw-bipartite-matching ispatındaki hiçbir akışı değiştirmez, çünkü bir $u$ köşesi yine en çok 1 alır ve akışlar aynı kalır.
 
-::: proposition prop:flw-konig (Kőnig teoremi)
+::: proposition prop:flw-konig (Kőnig teoremi) {lean="none: the proof needs integral maximum flows, which this library has not stated yet"}
 İki parçalı bir çizgede en büyük bir eşlemenin büyüklüğü, en küçük bir köşe örtüsünün büyüklüğüne eşittir.
 :::
 

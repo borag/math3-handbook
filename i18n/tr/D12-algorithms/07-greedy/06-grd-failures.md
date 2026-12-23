@@ -1,7 +1,7 @@
 ---
 title: Açgözlü algoritmanın başarısız olduğu yerler
 source: content/D12-algorithms/07-greedy/06-grd-failures.md
-source_hash: "5669da07"
+source_hash: "ccfb3bd1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Bir hırsız $W$ ağırlığını taşıyabilir. $i$ eşyasının değeri $v_i \
 
 Kesirli sırt çantası probleminde hırsız, $i$ eşyasının herhangi bir $x_i \in [0, 1]$ kadar kısmını alabilir. Bunun ağırlığı $x_i w_i$, değeri $x_i v_i$'dir. Şimdi aynı açgözlü kural optimaldir. Eşyaları $v_i / w_i$ değerinin azalan sırasıyla alır, her birini sığdığı sürece bütün olarak alır, sonra çantayı dolduran kadarını bir sonraki eşyadan alır.
 
-::: proposition prop:grd-fractional-knapsack (Kesirli sırt çantası)
+::: proposition prop:grd-fractional-knapsack (Kesirli sırt çantası) {lean="none: the proof is an exchange argument on fractions of items, and it is long"}
 $v_i / w_i$ değerinin azalan sırasına göre çalışan açgözlü kural, $0 \le x_i \le 1$ ve $\sum_i x_i w_i \le W$ kısıtları altında en büyük $\sum_i x_i v_i$ değerini verir. $O(n \log n)$ adımda çalışır.
 :::
 

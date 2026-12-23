@@ -1,7 +1,7 @@
 ---
 title: Bütün çiftler
 source: content/D12-algorithms/06-graph-algorithms/06-gra-all-pairs.md
-source_hash: "63a84258"
+source_hash: "fbf6b7e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ func (g *Digraph) FloydWarshall() ([][]int, bool) {
 }
 ```
 
-::: theorem thm:gra-floyd-warshall (Floyd-Warshall algoritması doğrudur)
+::: theorem thm:gra-floyd-warshall (Floyd-Warshall algoritması doğrudur) {lean="none: this library has not stated the Floyd-Warshall algorithm yet"}
 @alg:gra-floyd-warshall $O(n^3)$ adım sürer. Çizgede negatif döngü yoksa bütün çiftler için $D(i, j) = \delta(i, j)$ döndürür. Çizgede negatif döngü varsa sonda bir $D(i, i) < 0$ olur ve algoritma bunu bildirir.
 :::
 

@@ -10947,6 +10947,7 @@
   term:
     en: derivative of the exponential map
     vi: đạo hàm của ánh xạ mũ
+    tr: üstel dönüşümün türevi
   forms:
     en: [derivatives of the exponential map, derivative of exp]
     vi: [đạo hàm của exp]
@@ -10957,6 +10958,7 @@
   term:
     en: Baker-Campbell-Hausdorff formula
     vi: công thức Baker-Campbell-Hausdorff
+    tr: Baker-Campbell-Hausdorff formülü
   forms:
     en: [Campbell-Hausdorff formula, Baker-Campbell-Hausdorff series]
     vi: [chuỗi Baker-Campbell-Hausdorff]
@@ -10967,6 +10969,7 @@
   term:
     en: locally isomorphic groups
     vi: các nhóm đẳng cấu địa phương
+    tr: yerel olarak izomorf gruplar
   forms:
     en: [locally isomorphic group, locally isomorphic Lie groups]
     vi: [nhóm đẳng cấu địa phương]
@@ -10977,6 +10980,7 @@
   term:
     en: coordinates of the first kind
     vi: tọa độ loại một
+    tr: birinci tür koordinatlar
   forms:
     en: [exponential coordinates, canonical coordinates of the first kind]
     vi: [tọa độ mũ]
@@ -10987,6 +10991,7 @@
   term:
     en: coordinates of the second kind
     vi: tọa độ loại hai
+    tr: ikinci tür koordinatlar
   forms:
     en: [canonical coordinates of the second kind]
     vi: [tọa độ chính tắc loại hai]
@@ -10997,6 +11002,7 @@
   term:
     en: group with no small subgroups
     vi: nhóm không có nhóm con nhỏ
+    tr: küçük alt grubu olmayan grup
   forms:
     en: [groups with no small subgroups, no small subgroups]
     vi: [các nhóm không có nhóm con nhỏ]
@@ -11006,6 +11012,7 @@
   term:
     en: compact symplectic group
     vi: nhóm symplectic compact
+    tr: kompakt simplektik grup
   forms:
     en: [compact symplectic groups]
     vi: [các nhóm symplectic compact]
@@ -11016,6 +11023,7 @@
   term:
     en: identity component
     vi: thành phần đơn vị
+    tr: birim bileşen
   forms:
     en: [identity components]
     vi: [các thành phần đơn vị]
@@ -11026,6 +11034,7 @@
   term:
     en: semidirect product of Lie groups
     vi: tích nửa trực tiếp của các nhóm Lie
+    tr: Lie gruplarının yarı direkt çarpımı
   forms:
     en: [semidirect products of Lie groups]
     vi: [các tích nửa trực tiếp của các nhóm Lie]
@@ -11036,6 +11045,7 @@
   term:
     en: Heisenberg group
     vi: nhóm Heisenberg
+    tr: Heisenberg grubu
   forms:
     en: [Heisenberg groups]
     vi: [các nhóm Heisenberg]
@@ -11046,6 +11056,7 @@
   term:
     en: Poincaré group
     vi: nhóm Poincaré
+    tr: Poincaré grubu
   forms:
     en: [Poincaré groups]
     vi: [các nhóm Poincaré]
@@ -11056,6 +11067,7 @@
   term:
     en: adjoint representation of a Lie group
     vi: biểu diễn phụ hợp của nhóm Lie
+    tr: Lie grubunun adjoint temsili
   forms:
     en: [adjoint representations of Lie groups]
     vi: [các biểu diễn phụ hợp của nhóm Lie]
@@ -11066,6 +11078,7 @@
   term:
     en: complex Lie group
     vi: nhóm Lie phức
+    tr: karmaşık Lie grubu
   forms:
     en: [complex Lie groups]
     vi: [các nhóm Lie phức]
@@ -11076,6 +11089,7 @@
   term:
     en: real form
     vi: dạng thực
+    tr: gerçel form
   forms:
     en: [real forms]
     vi: [các dạng thực]
@@ -11085,6 +11099,7 @@
   term:
     en: Lie correspondence
     vi: tương ứng Lie
+    tr: Lie eşlemesi
   home: G12/04-lie-correspondence/01-lcor-opening
   prerequisites: [lie-algebra-of-group, lie-group-homomorphism, simply-connected-space]
   mathlib: none
@@ -11092,6 +11107,7 @@
   term:
     en: universal covering group
     vi: nhóm phủ phổ dụng
+    tr: evrensel örtü grubu
   forms:
     en: [universal covering groups]
     vi: [các nhóm phủ phổ dụng]
@@ -11102,6 +11118,7 @@
   term:
     en: integration of a Lie algebra homomorphism
     vi: tích phân của đồng cấu đại số Lie
+    tr: Lie cebiri homomorfizmasının integrallenmesi
   home: G12/04-lie-correspondence/04-lcor-integrate
   prerequisites: [lie-algebra-homomorphism, lie-group-homomorphism, simply-connected-space]
   mathlib: none
@@ -11109,6 +11126,7 @@
   term:
     en: "Lie's third theorem"
     vi: định lý thứ ba của Lie
+    tr: "Lie'nin üçüncü teoremi"
   home: G12/04-lie-correspondence/05-lcor-third
   prerequisites: [lie-algebra-of-group, simply-connected-space, solvable-lie-algebra, semidirect-product-lie-group]
   mathlib: none
@@ -11116,6 +11134,7 @@
   term:
     en: spin group
     vi: nhóm spin
+    tr: spin grubu
   forms:
     en: [spin groups]
     vi: [các nhóm spin]
@@ -11593,6 +11612,7 @@
   term:
     en: Lie subgroup
     vi: nhóm con Lie
+    tr: Lie alt grubu
   forms:
     en: [Lie subgroups]
     vi: [các nhóm con Lie]
@@ -11603,6 +11623,7 @@
   term:
     en: coset space of a Lie group
     vi: không gian lớp kề của nhóm Lie
+    tr: Lie grubunun yan küme uzayı
   forms:
     en: [coset spaces of Lie groups]
     vi: [các không gian lớp kề của nhóm Lie]
@@ -11613,6 +11634,7 @@
   term:
     en: Stiefel manifold
     vi: đa tạp Stiefel
+    tr: Stiefel manifoldu
   forms:
     en: [Stiefel manifolds]
     vi: [các đa tạp Stiefel]
@@ -11623,6 +11645,7 @@
   term:
     en: flag manifold
     vi: đa tạp cờ
+    tr: bayrak manifoldu
   forms:
     en: [flag manifolds]
     vi: [các đa tạp cờ]
@@ -11633,6 +11656,7 @@
   term:
     en: principal bundle
     vi: phân thớ chính
+    tr: asli demet
   forms:
     en: [principal bundles]
     vi: [các phân thớ chính]
@@ -11643,6 +11667,7 @@
   term:
     en: polar decomposition of a matrix group
     vi: phân tích cực của nhóm ma trận
+    tr: matris grubunun kutupsal ayrışımı
   forms:
     en: [polar decompositions of matrix groups]
     vi: [các phân tích cực của nhóm ma trận]
@@ -11653,6 +11678,7 @@
   term:
     en: left Haar measure
     vi: độ đo Haar trái
+    tr: sol Haar ölçüsü
   forms:
     en: [left Haar measures]
     vi: [các độ đo Haar trái]
@@ -11663,6 +11689,7 @@
   term:
     en: modular function
     vi: hàm modula
+    tr: modüler fonksiyon
   forms:
     en: [modular functions]
     vi: [các hàm modula]
@@ -11673,6 +11700,7 @@
   term:
     en: unimodular group
     vi: nhóm đơn modula
+    tr: unimodüler grup
   forms:
     en: [unimodular groups]
     vi: [các nhóm đơn modula]
@@ -11683,6 +11711,7 @@
   term:
     en: Weil's integration formula
     vi: công thức tích phân Weil
+    tr: Weil integral formülü
   home: G12/05-haar-measure/05-lhaa-quotients
   prerequisites: [left-haar-measure, quotient-manifold-lie]
   mathlib: none
@@ -11690,6 +11719,7 @@
   term:
     en: compact Lie algebra
     vi: đại số Lie compact
+    tr: kompakt Lie cebiri
   forms:
     en: [compact Lie algebras]
     vi: [các đại số Lie compact]
@@ -12080,6 +12110,7 @@
   term:
     en: matrix coefficient of a representation
     vi: hệ số ma trận của một biểu diễn
+    tr: temsilin matris katsayısı
   forms:
     en: [matrix coefficient, matrix coefficients, matrix coefficients of a representation]
     vi: [hệ số ma trận, các hệ số ma trận]
@@ -12090,6 +12121,7 @@
   term:
     en: representative function
     vi: hàm biểu diễn
+    tr: temsil fonksiyonu
   forms:
     en: [representative functions]
     vi: [các hàm biểu diễn]
@@ -12100,6 +12132,7 @@
   term:
     en: convolution on a compact group
     vi: tích chập trên một nhóm compact
+    tr: kompakt grup üzerinde evrişim
   forms:
     en: [convolutions on a compact group]
     vi: [các tích chập trên một nhóm compact]
@@ -12110,6 +12143,7 @@
   term:
     en: regular representation on $L^2(G)$
     vi: biểu diễn chính quy trên $L^2(G)$
+    tr: "$L^2(G)$ üzerinde düzenli temsil"
   forms:
     en: []
     vi: []
@@ -12120,6 +12154,7 @@
   term:
     en: Peter-Weyl theorem
     vi: định lý Peter-Weyl
+    tr: Peter-Weyl teoremi
   forms:
     en: [theorem of Peter and Weyl]
     vi: []
@@ -12130,6 +12165,7 @@
   term:
     en: faithful representation of a compact group
     vi: biểu diễn trung thành của một nhóm compact
+    tr: kompakt grubun sadık temsili
   forms:
     en: [faithful representations of a compact group]
     vi: [các biểu diễn trung thành của một nhóm compact]
@@ -12140,6 +12176,7 @@
   term:
     en: induced representation of a compact group
     vi: biểu diễn cảm sinh của một nhóm compact
+    tr: kompakt grubun indüklenmiş temsili
   forms:
     en: [induced representations of a compact group]
     vi: [các biểu diễn cảm sinh của một nhóm compact]
@@ -12149,6 +12186,7 @@
   term:
     en: continuous representation
     vi: biểu diễn liên tục
+    tr: sürekli temsil
   forms:
     en: [continuous representations]
     vi: [các biểu diễn liên tục]
@@ -12159,6 +12197,7 @@
   term:
     en: character of a continuous representation
     vi: đặc trưng của biểu diễn liên tục
+    tr: sürekli temsilin karakteri
   forms:
     en: [characters of continuous representations]
     vi: [các đặc trưng của biểu diễn liên tục]
@@ -12169,6 +12208,7 @@
   term:
     en: harmonic polynomial
     vi: đa thức điều hòa
+    tr: harmonik polinom
   forms:
     en: [harmonic polynomials]
     vi: [các đa thức điều hòa]
@@ -12179,6 +12219,7 @@
   term:
     en: Wigner matrix
     vi: ma trận Wigner
+    tr: Wigner matrisi
   forms:
     en: [Wigner matrices]
     vi: [các ma trận Wigner]
@@ -12189,6 +12230,7 @@
   term:
     en: type of a self-dual representation
     vi: kiểu của biểu diễn tự đối ngẫu
+    tr: öz-dual temsilin tipi
   forms:
     en: [types of self-dual representations]
     vi: [các kiểu của biểu diễn tự đối ngẫu]
@@ -12199,6 +12241,7 @@
   term:
     en: topological generator
     vi: phần tử sinh tôpô
+    tr: topolojik üreteç
   forms:
     en: [topological generators]
     vi: [các phần tử sinh tôpô]
@@ -12209,6 +12252,7 @@
   term:
     en: maximal torus of a compact group
     vi: xuyến tối đại của nhóm compact
+    tr: kompakt grubun maksimal simidi
   forms:
     en: [maximal tori of a compact group]
     vi: [các xuyến tối đại của nhóm compact]
@@ -12219,6 +12263,7 @@
   term:
     en: Weyl group of a maximal torus
     vi: nhóm Weyl của xuyến tối đại
+    tr: maksimal simidin Weyl grubu
   forms:
     en: [Weyl groups of maximal tori]
     vi: [các nhóm Weyl của xuyến tối đại]
@@ -12229,6 +12274,7 @@
   term:
     en: rank of a compact Lie group
     vi: hạng của nhóm Lie compact
+    tr: kompakt Lie grubunun rankı
   forms:
     en: [ranks of compact Lie groups]
     vi: [các hạng của nhóm Lie compact]
@@ -12239,6 +12285,7 @@
   term:
     en: root of a compact Lie group
     vi: nghiệm của nhóm Lie compact
+    tr: kompakt Lie grubunun kökü
   forms:
     en: [roots of a compact Lie group]
     vi: [các nghiệm của nhóm Lie compact]
@@ -12249,6 +12296,7 @@
   term:
     en: regular element of a compact group
     vi: phần tử chính quy của nhóm compact
+    tr: kompakt grubun düzenli elemanı
   forms:
     en: [regular elements of a compact group]
     vi: [các phần tử chính quy của nhóm compact]
@@ -12368,6 +12416,7 @@
   term:
     en: Weyl integration formula
     vi: công thức tích phân Weyl
+    tr: Weyl integral formülü
   forms:
     en: []
     vi: []
@@ -12378,6 +12427,7 @@
   term:
     en: cocharacter lattice
     vi: dàn đối đặc trưng
+    tr: eş karakter kafesi
   forms:
     en: [cocharacter lattices]
     vi: [các dàn đối đặc trưng]
@@ -12388,6 +12438,7 @@
   term:
     en: analytically integral weight
     vi: trọng nguyên giải tích
+    tr: analitik olarak tam ağırlık
   forms:
     en: [analytically integral weights]
     vi: [các trọng nguyên giải tích]
@@ -12398,6 +12449,7 @@
   term:
     en: Gelfand-Tsetlin pattern
     vi: mẫu Gelfand-Tsetlin
+    tr: Gelfand-Tsetlin deseni
   forms:
     en: [Gelfand-Tsetlin patterns]
     vi: [các mẫu Gelfand-Tsetlin]
@@ -12407,6 +12459,7 @@
   term:
     en: lattice in a Lie group
     vi: dàn trong nhóm Lie
+    tr: Lie grubunda kafes
   forms:
     en: [lattices in a Lie group, lattices in Lie groups, lattice in $G$, lattices in $G$]
     vi: [các dàn trong nhóm Lie]
@@ -12417,6 +12470,7 @@
   term:
     en: covolume of a discrete subgroup
     vi: đối thể tích của nhóm con rời rạc
+    tr: ayrık alt grubun eş hacmi
   forms:
     en: [covolumes of discrete subgroups]
     vi: [các đối thể tích của nhóm con rời rạc]
@@ -12427,6 +12481,7 @@
   term:
     en: Siegel set
     vi: tập Siegel
+    tr: Siegel kümesi
   forms:
     en: [Siegel sets]
     vi: [các tập Siegel]
@@ -12437,6 +12492,7 @@
   term:
     en: space of unimodular lattices
     vi: không gian các dàn đơn modula
+    tr: unimodüler kafeslerin uzayı
   forms:
     en: [spaces of unimodular lattices]
     vi: [các không gian dàn đơn modula]
@@ -12447,11 +12503,144 @@
   term:
     en: Mahler's compactness criterion
     vi: tiêu chuẩn compact Mahler
+    tr: Mahler kompaktlık ölçütü
   forms:
     en: [criterion of Mahler, Mahler's criterion]
     vi: [tiêu chuẩn Mahler]
   home: G12/12-lattices/05-mahl-criterion
   prerequisites: [space-of-lattices, siegel-set]
+  mathlib: none
+- id: cartan-involution
+  term:
+    en: Cartan involution
+    vi: phép đối hợp Cartan
+    tr: Cartan involüsyonu
+  forms:
+    en: [Cartan involutions]
+    vi: [các phép đối hợp Cartan]
+  home: G12/11-noncompact-groups/02-ncss-involution
+  prerequisites: [killing-form]
+  mathlib: none
+- id: cartan-decomposition
+  term:
+    en: Cartan decomposition
+    vi: phân tích Cartan
+    tr: Cartan ayrışımı
+  forms:
+    en: [Cartan decompositions]
+    vi: [các phân tích Cartan]
+  home: G12/11-noncompact-groups/03-ncss-cartan
+  prerequisites: [cartan-involution]
+  mathlib: none
+- id: restricted-root
+  term:
+    en: restricted root
+    vi: nghiệm hạn chế
+    tr: kısıtlanmış kök
+  forms:
+    en: [restricted roots]
+    vi: [các nghiệm hạn chế]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [cartan-involution, root-system]
+  mathlib: none
+- id: real-rank
+  term:
+    en: real rank
+    vi: hạng thực
+    tr: gerçel rank
+  forms:
+    en: [real ranks]
+    vi: [các hạng thực]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [restricted-root]
+  mathlib: none
+- id: iwasawa-decomposition
+  term:
+    en: Iwasawa decomposition
+    vi: phân tích Iwasawa
+    tr: Iwasawa ayrışımı
+  forms:
+    en: [Iwasawa decompositions]
+    vi: [các phân tích Iwasawa]
+  home: G12/11-noncompact-groups/05-ncss-iwasawa
+  prerequisites: [cartan-decomposition, restricted-root]
+  mathlib: none
+- id: real-parabolic-subgroup
+  term:
+    en: standard real parabolic subgroup
+    vi: nhóm con parabolic thực chuẩn
+    tr: standart gerçel parabolik alt grup
+  forms:
+    en: [standard real parabolic subgroups]
+    vi: [các nhóm con parabolic thực chuẩn]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [iwasawa-decomposition]
+  mathlib: none
+- id: bruhat-decomposition-real
+  term:
+    en: Bruhat decomposition of a real group
+    vi: phân tích Bruhat của một nhóm thực
+    tr: gerçel grubun Bruhat ayrışımı
+  forms:
+    en: [Bruhat decompositions of a real group]
+    vi: [các phân tích Bruhat của một nhóm thực]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [real-parabolic-subgroup]
+  mathlib: none
+- id: compact-real-form
+  term:
+    en: compact real form
+    vi: dạng thực compact
+    tr: kompakt gerçel form
+  forms:
+    en: [compact real forms]
+    vi: [các dạng thực compact]
+  home: G12/10-compact-classification/04-ccls-compact-form
+  prerequisites: [real-form]
+  mathlib: none
+- id: compact-root-datum
+  term:
+    en: root datum of a compact group
+    vi: dữ liệu nghiệm của nhóm compact
+    tr: kompakt grubun kök verisi
+  forms:
+    en: [root data of compact groups]
+    vi: [các dữ liệu nghiệm của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [root-of-compact-group]
+  mathlib: none
+- id: dual-root-datum-compact
+  term:
+    en: dual datum of a compact group
+    vi: dữ liệu nghiệm đối ngẫu của nhóm compact
+    tr: kompakt grubun dual verisi
+  forms:
+    en: [dual data of compact groups]
+    vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: simple-compact-group
+  term:
+    en: simple compact Lie group
+    vi: nhóm Lie compact đơn
+    tr: basit kompakt Lie grubu
+  forms:
+    en: [simple compact Lie groups]
+    vi: [các nhóm Lie compact đơn]
+  home: G12/10-compact-classification/07-ccls-table
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: octonions
+  term:
+    en: octonions
+    vi: các số octonion
+    tr: oktonyonlar
+  forms:
+    en: [octonion]
+    vi: [số octonion]
+  home: G12/10-compact-classification/08-ccls-g2
+  prerequisites: []
   mathlib: none
 # G9 Differential Topology, Chapter 1: Sard's theorem.
 - id: flat-decomposition-lemma
@@ -12475,3 +12664,70 @@
     vi: [các phép nhúng Whitney đóng]
   home: G9/01-sard-theorem/07-msrd-whitney
   prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]
+# G9 Differential Topology, Chapter 2: transversality.
+- id: whitney-approximation-theorem
+  term:
+    en: Whitney approximation theorem
+    vi: định lý xấp xỉ Whitney
+  home: G9/02-transversality/03-trnv-approximation
+  prerequisites: [smooth-retraction, smooth-partition-of-unity, tubular-neighbourhood]
+- id: transversality-homotopy-theorem
+  term:
+    en: transversality homotopy theorem
+    vi: định lý đồng luân về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transverse-maps, smooth-homotopy, sard-theorem]
+- id: transversality-extension-theorem
+  term:
+    en: transversality extension theorem
+    vi: định lý mở rộng về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transversality-homotopy-theorem]
+- id: stable-class-of-maps
+  term:
+    en: stable class of maps
+    vi: lớp ánh xạ ổn định
+  forms:
+    en: [stable classes of maps, stable class]
+    vi: [các lớp ánh xạ ổn định, lớp ổn định]
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [smooth-map-of-manifolds]
+- id: strong-c1-topology
+  term:
+    en: strong $C^1$ topology
+    vi: tôpô $C^1$ mạnh
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [stable-class-of-maps]
+- id: jet-of-map
+  term:
+    en: jet of a map
+    vi: jet của một ánh xạ
+  forms:
+    en: [jets of maps, jet, jets]
+    vi: [các jet của ánh xạ, jet]
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [smooth-map-of-manifolds]
+- id: jet-transversality-theorem
+  term:
+    en: jet transversality theorem
+    vi: định lý hoành cho jet
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [jet-of-map, transverse-maps, sard-theorem]
+- id: fold-point
+  term:
+    en: fold point
+    vi: điểm gấp
+  forms:
+    en: [fold points, fold, folds]
+    vi: [các điểm gấp]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [jet-of-map, critical-point-smooth-map]
+- id: cusp-point
+  term:
+    en: cusp point
+    vi: điểm lùi
+  forms:
+    en: [cusp points]
+    vi: [các điểm lùi]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [fold-point]

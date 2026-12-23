@@ -1,12 +1,12 @@
 ---
 title: "Teorem"
 source: content/T5-local-fields/12-hasse-minkowski/04-lhmk-theorem.md
-source_hash: "3508d812"
+source_hash: "e3cb154f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-::: theorem thm:lhmk-hasse-minkowski (Hasse ve Minkowski)
+::: theorem thm:lhmk-hasse-minkowski (Hasse ve Minkowski) {lean="none: Mathlib has no Hasse-Minkowski theorem"}
 $Q$, $\mathbb{Q}$ üzerinde $n \geq 1$ değişkenli bir kuadratik form olsun. $x \neq 0$ ve $Q(x) = 0$ olan bir $x \in \mathbb{Q}^n$, ancak ve ancak $\mathbb{Q}$'nun her $v$ yeri için $x_v \neq 0$ ve $Q(x_v) = 0$ olan bir $x_v \in \mathbb{Q}_v^n$ varsa vardır.
 :::
 

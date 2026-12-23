@@ -1,7 +1,7 @@
 ---
 title: "18 değişkenli bir form"
 source: content/T5-local-fields/10-positive-characteristic/08-lpos-terjanian.md
-source_hash: "47cf0059"
+source_hash: "a569ff48"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Emil Artin $\mathbb{Q}_p$'nin bir $C_2$ cismi olduğunu bekliyordu. Belirtiler i
 Üç değişkenli, derecesi $4$ olan bir formla başlıyoruz:
 $$ h(x, y, z) = x^2yz + xy^2z + xyz^2 + x^2y^2 + y^2z^2 + z^2x^2 - x^4 - y^4 - z^4 . $$ {#eq:lpos-terjanian-block}
 
-::: lemma lem:lpos-terjanian (Bloğun kalanları)
+::: lemma lem:lpos-terjanian (Bloğun kalanları) {lean="none: the proof is long and is left to a later pass"}
 $x, y, z \in \mathbb{Z}_2$ olsun. Bunların en az biri tek sayıysa $h(x, y, z) \equiv 3 \pmod 4$'tür. Üçü de çift sayıysa $h(x, y, z) \equiv 0 \pmod{16}$'dır.
 :::
 
@@ -28,7 +28,7 @@ $x, y, z \in \mathbb{Z}_2$ olsun. Bunların en az biri tek sayıysa $h(x, y, z) 
 Üç blok dokuz değişkenli bir form verir ve bunun, çarpanları $1$ ve $4$ olan iki kopyası $18$ değişken verir (@fig:lpos-terjanian):
 $$ \begin{aligned} f(x_1, \dots, x_9) &= h(x_1, x_2, x_3) + h(x_4, x_5, x_6) + h(x_7, x_8, x_9) , \\ F(x_1, \dots, x_{18}) &= f(x_1, \dots, x_9) + 4f(x_{10}, \dots, x_{18}) . \end{aligned} $$ {#eq:lpos-terjanian}
 
-::: theorem thm:lpos-terjanian (Terjanian'ın formu)
+::: theorem thm:lpos-terjanian (Terjanian'ın formu) {lean="none: the proof needs the lemma on the residues of the block, which this library has not stated yet"}
 $18$ değişkenli, derecesi $4$ olan $F$ formunun $\mathbb{Q}_2$'de yalnızca aşikâr sıfırı vardır. Demek ki $\mathbb{Q}_2$ bir $C_2$ cismi değildir.
 :::
 
@@ -52,7 +52,7 @@ Dört blokla $f$'nin, tek sayı olan elemanları bulunan bir noktada $4 \cdot 3 
 
 Artin'in sanısı yanlıştır, ama doğrudan uzak değildir.
 
-::: theorem thm:lpos-ax-kochen (Ax ve Kochen teoremi, ispatsız ifade edildi)
+::: theorem thm:lpos-ax-kochen (Ax ve Kochen teoremi, ispatsız ifade edildi) {lean="none: the book states this result without a proof"}
 Her $d \geq 1$ için asal sayıların, şu özelliği taşıyan sonlu bir $S_d$ kümesi vardır. $p \notin S_d$ ise $\mathbb{Q}_p$ üzerinde derecesi $d$ olan ve $d^2$'den çok değişkeni olan her formun $\mathbb{Q}_p$'de aşikâr olmayan bir sıfırı vardır.
 :::
 
@@ -74,7 +74,7 @@ Demek ki iki halka izomorftur. $n = 0$ için bu yalnızca kalan sınıfı cisiml
 
 Limitte ortak parça bütün sonlu genişlemeleri belirler.
 
-::: theorem thm:lpos-fontaine-wintenberger (Fontaine ve Wintenberger teoremi, ispatsız ifade edildi)
+::: theorem thm:lpos-fontaine-wintenberger (Fontaine ve Wintenberger teoremi, ispatsız ifade edildi) {lean="none: the book states this result without a proof"}
 $K_\infty$ ve $E_\infty$'un mutlak Galois grupları topolojik gruplar olarak izomorftur.
 :::
 

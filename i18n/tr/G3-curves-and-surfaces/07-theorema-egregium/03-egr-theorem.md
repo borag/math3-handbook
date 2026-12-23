@@ -1,7 +1,7 @@
 ---
 title: Theorema Egregium
 source: content/G3-curves-and-surfaces/07-theorema-egregium/03-egr-theorem.md
-source_hash: "17be80e3"
+source_hash: "d6c82e37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rv
 $\langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \frac12 E_v$ ifadesinin $v$'ye göre türevi $\langle \mathbf{x}_{uuv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle = F_{uv} - \frac12 E_{vv}$ olur. $\langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle = \frac12 G_u$ ifadesinin $u$'ya göre türevi $\langle \mathbf{x}_{uvu}, \mathbf{x}_v \rangle + \lvert \mathbf{x}_{uv} \rvert^2 = \frac12 G_{uu}$ olur. @thm:schwarz ile $\mathbf{x}_{uuv} = \mathbf{x}_{uvu}$ olduğundan iki denklemin farkı istenen eşitliktir.
 :::
 
-Bu sonuca **Brioschi formülü** (Brioschi's formula) denir. Uzundur, ama altı fonksiyondan ve $3 \times 3$ [[determinant|determinant]] kurallarından başka bir şeye ihtiyaç duymaz. Ortogonal koordinatlarda çok daha kısa olur.
+Bu sonuca **Brioschi formülü** (Brioschi's formula) denir. Uzundur, ama $E$, $F$, $G$ ile bunların birinci ve ikinci türevlerinden ve $3 \times 3$ [[determinant|determinant]] kurallarından başka bir şeye ihtiyaç duymaz. Ortogonal koordinatlarda çok daha kısa olur.
 
 ::: theorem thm:egr-orthogonal (Ortogonal koordinatlarda K)
 $F = 0$ ise

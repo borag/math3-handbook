@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/D12-algorithms/05-union-find/07-dsu-applications.md
-source_hash: "37e24ef8"
+source_hash: "8a7518d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ for _, i := range ask[u] {
 }
 ```
 
-::: theorem thm:dsu-lca (Çevrimdışı en küçük ortak atalar)
+::: theorem thm:dsu-lca (Çevrimdışı en küçük ortak atalar) {lean="none: this library has not stated the offline algorithm of Tarjan for least common ancestors yet"}
 @alg:dsu-offline-lca, listedeki her çiftin en küçük ortak atasını verir. $n$ düğümlü bir ağaç ve $q$ çift için $O((n + q) \, \alpha(n))$ adım sürer.
 :::
 

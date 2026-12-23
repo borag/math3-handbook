@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/A8-representations-of-finite-groups/04-character-tables/summary.md
-source_hash: "0d1a69df"
+source_hash: "9d6cf253"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Sütunlar da ortogonaldir: $\sum_\chi \chi(g)\overline{\chi(h)}$, $g$ ile $h$ eşlenik ise $|C_G(g)|$, değilse $0$'dır. Demek ki tablo sınıf büyüklüklerini verir ve eksik bir satır ötekilerden çıkar (@thm:ctab-column-orthogonality).
 - $\ker\chi = \{g : \chi(g) = \chi(1)\}$ çekirdeği satırdan okunur ve normal alt gruplar çekirdeklerin kesişimleridir. Tablo, $G$'nin basit olup olmadığını gösterir (@prop:ctab-kernel, @thm:ctab-normal-subgroups, @cor:ctab-simple).
 - Merkez, her $\chi$ için $|\chi(g)| = \chi(1)$ olan $g$'lerin kümesidir ve $G'$, doğrusal karakterlerin çekirdeklerinin kesişimidir (@prop:ctab-centre, @prop:ctab-derived).
-- $G/N$'nin karakterleri, $G$'nin, çekirdeği $N$'yi içeren karakterlerinin yükseltmeleridir (@prop:ctab-lift).
+- $G$'nin, çekirdeği $N$'yi içeren karakterleri, $G/N$'nin karakterlerinin yükseltmeleridir (@prop:ctab-lift).
 - $G \times H$'nin tablosu, iki grubun tablolarının çarpımıdır; $D_4$ ile $Q_8$'in tablosu aynıdır (@prop:ctab-direct-product, @prop:ctab-d4-q8).
 - $A_5$'in tablosunda $\varphi = (1 + \sqrt{5})/2$ ve $1 - \varphi$ elemanları vardır ve tablo $A_5$'in basit olduğunu yeniden gösterir (@thm:ctab-a5).
 - $a_{ijk}$ sınıf sabitleri, $xy = g_k$'nin iki sınıftaki çözümlerini sayar ve tablo bunları verir. Birbiriyle değişmeli $k|G|$ ikili vardır (@thm:ctab-class-constants, @prop:ctab-commuting-pairs).

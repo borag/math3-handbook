@@ -1,7 +1,7 @@
 ---
 title: "Teichmüller temsilcileri"
 source: content/T5-local-fields/04-complete-dvrs/03-lcdv-teichmuller.md
-source_hash: "406e1473"
+source_hash: "baa2fd6b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $[a]$ elemanına $a$'nın **Teichmüller temsilcisi** (Teichmüller representati
 $$ x = \sum_{i \geq 0} [a_i]\pi^i , \qquad a_i \in k , $$ {#eq:lcdv-teichmuller-digits}
 ve böyle tam olarak bir $a_0, a_1, a_2, \ldots$ dizisi vardır.
 
-::: corollary cor:lcdv-teichmuller-finite (Sonlu kalan sınıfı cisimleri)
+::: corollary cor:lcdv-teichmuller-finite (Sonlu kalan sınıfı cisimleri) {lean="none: the proof needs the limit of the powers x to the q to the n, which this library has not stated yet"}
 $k$, $q$ elemanlı sonlu bir cisim olsun. O zaman $a \neq 0$ olan $[a]$'lar, $K$'deki, mertebesi $p$ ile aralarında asal olan $q - 1$ birim köktür. $a$ sınıfındaki her $x \in \mathcal{O}_K$ için $[a] = \lim x^{q^n}$ olur.
 :::
 

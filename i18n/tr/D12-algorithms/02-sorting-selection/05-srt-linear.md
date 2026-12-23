@@ -1,7 +1,7 @@
 ---
 title: Doğrusal zamanda sıralama
 source: content/D12-algorithms/02-sorting-selection/05-srt-linear.md
-source_hash: "32c5ce2a"
+source_hash: "be488d2f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $b$ tabanında $d$ basamaklı bir anahtar, $0 \le x_t < b$ basamaklarıyla $x = 
 3. | kayıtları $k = b$ ile sayarak sıralamayla (@alg:srt-counting-sort) $x_t$ basamağına göre sıralayın
 :::
 
-::: proposition prop:srt-radix-correct (Taban sıralaması doğrudur)
+::: proposition prop:srt-radix-correct (Taban sıralaması doğrudur) {lean="none: the proof needs radix sort as a sequence of stable sorts on the digits, which this library has not stated yet"}
 @alg:srt-radix-sort algoritmasının $t$. geçişinden sonra kayıtlar son $t + 1$ basamaklarına, yani $x \bmod b^{t+1}$ değerine göre sıralıdır. Böylece $d$ geçişten sonra sıralıdırlar. Yöntem $O(d(n + b))$ adımda çalışır.
 :::
 
@@ -119,7 +119,7 @@ func BucketSort(a []float64) ([]float64, []int) {
 }
 ```
 
-::: proposition prop:srt-bucket-expected (Kova sıralamasının beklenen maliyeti)
+::: proposition prop:srt-bucket-expected (Kova sıralamasının beklenen maliyeti) {lean="none: this library has no bucket sort yet, and the proof needs the mean of the square of a binomial count"}
 $n$ anahtar $[0, 1)$ üzerinde bağımsız ve düzgün olsun ve $n_i$, $i$ kovasındaki anahtarların sayısı olsun. O zaman her $i$ için $\mathbb{E}[n_i^2] = 2 - 1/n$ olur. Böylece kova sıralaması ortalama olarak en çok $(n - 1)/2$ karşılaştırma yapar ve $O(n)$ beklenen adımda çalışır.
 :::
 

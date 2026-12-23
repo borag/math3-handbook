@@ -1,7 +1,7 @@
 ---
 title: Temel bölgeler
 source: content/N2-multivariable-calculus/13-green/02-green-elementary.md
-source_hash: "420f2b51"
+source_hash: "da6070b4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Bir disk, bir üçgen, bir dikdörtgen ve $0 \le x \le 1$ için $y = x^2$ ile $y
 $0 \le x \le 1$ için $y = x^2$ ile $y = x$ arasındaki $D$ bölgesi, iki biçimde tarif edilmiş. Solda bölge, $\varphi_1(x) = x^2$ ve $\varphi_2(x) = x$ grafikleri arasındadır ve düşey şeritlerle kesilmiştir. Sağda bölge, $y$ ekseni üzerindeki $\psi_1(y) = y$ ve $\psi_2(y) = \sqrt{y}$ grafikleri arasındadır ve yatay şeritlerle kesilmiştir. İki resimde de sınır saat yönünün tersine gider.
 :::
 
-::: theorem thm:green-elementary (Temel bölge için Green teoremi)
+::: theorem thm:green-elementary (Temel bölge için Green teoremi) {lean="none: the proof needs line integrals over the graphs that bound an elementary region, and it is long"}
 $D$ bir temel bölge olsun, $U$ da $D$'yi içeren bir açık küme olsun ve $\mathbf{F} = (P, Q)$, $U$ üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::

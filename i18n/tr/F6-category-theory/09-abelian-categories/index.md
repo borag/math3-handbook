@@ -1,7 +1,7 @@
 ---
 title: "Toplamsal kategoriler ve Abel kategorileri"
 source: content/F6-category-theory/09-abelian-categories/index.md
-source_hash: "5e47e8de"
+source_hash: "796b1902"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 - sıfır nesnelerini ve sıfır morfizmalarını tanımlamak, onları noktalı kümelerde, gruplarda ve modüllerde bulmak;
 - ön toplamsal ve toplamsal kategorileri ve biçarpımları tanımlamak, biçarpımlar arasındaki morfizmalarla matris olarak hesap yapmak;
 - çekirdekleri ve koçekirdekleri evrensel özelliklerle tanımlamak, onları tam sayı matrisleri için Smith normal biçimiyle hesaplamak ve monomorfizmaları çekirdeklerle test etmek;
-- Abel kategorilerini tanımlamak, çekirdekleri ve koçekirdekleri olan bir kategorinin ancak ve ancak koimgeler ile görüntüler uyuşuyorsa bir Abel kategorisi olduğunu ispatlamak ve bazı toplamsal kategorilerin Abel kategorisi olmadığını göstermek;
+- Abel kategorilerini tanımlamak, çekirdekleri ve koçekirdekleri olan toplamsal bir kategorinin ancak ve ancak koimgeler ile görüntüler uyuşuyorsa bir Abel kategorisi olduğunu ispatlamak ve bazı toplamsal kategorilerin Abel kategorisi olmadığını göstermek;
 - soldan tam, sağdan tam ve iki yandan tam funktörleri tanımlamak, hom-funktörlerinin soldan tam olduğunu ve eşleniklerin tamlığı bir yanda koruduğunu ispatlamak;
 - beş lemmasını, yılan lemmasını ve üçe üç lemmasını diyagram takipleriyle ispatlamak;
 - Freyd-Mitchell gömme teoremini ifade etmek ve modüllerdeki takiplerin lemmaları neden her Abel kategorisinde ispatladığını açıklamak.

@@ -1,7 +1,7 @@
 ---
 title: "Logaritma ve üstel fonksiyon"
 source: content/T5-local-fields/04-complete-dvrs/06-lcdv-logarithm.md
-source_hash: "d3ba2716"
+source_hash: "de8de9dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ yakınsar ve tanımladığı fonksiyona **p-adik üstel fonksiyon** (p-adic expo
 $x^n/n$ terimlerinin $n\,v(x) - v(n)$ değerlemeleri, $n$'ye karşı. Solda: $v(x) = 1$ ile $\mathbb{Q}_5$. Birinci terimin değerlemesi en küçüktür ve başka hiçbir terim ona ulaşmaz. Sağda: $v(x) = 1$ ile $\mathbb{Q}_2$. $n = 1$ ve $n = 2$ terimlerinin ikisinin de değerlemesi $1$'dir ve birbirlerini götürebilirler.
 :::
 
-::: theorem thm:lcdv-log-exp (Logaritma ve üstel fonksiyon)
+::: theorem thm:lcdv-log-exp (Logaritma ve üstel fonksiyon) {lean="none: Mathlib has no p-adic logarithm and no p-adic exponential"}
 1. $\log: U_K^{(1)} \to K$ sürekli bir homomorfizmadır: $\log(uw) = \log u + \log w$.
 2. Her $n > \frac e{p - 1}$ tam sayısı için logaritma, topolojik grupların bir $U_K^{(n)} \to \mathfrak{m}_K^n$ izomorfizmasıdır ve tersi $\exp$'tir. $u \in U_K^{(n)}$ için $v(\log u) = v(u - 1)$'dir.
 3. $\log$'un $U_K^{(1)}$ üzerindeki çekirdeği, $K$'deki, mertebesi $p$'nin bir kuvveti olan birim köklerin grubudur.

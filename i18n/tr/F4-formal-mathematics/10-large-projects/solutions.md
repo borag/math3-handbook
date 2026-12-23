@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F4-formal-mathematics/10-large-projects/solutions.md
-source_hash: "28c167ba"
+source_hash: "9db94a44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ theorem exists_ready {α : Type} [Finite α] (uses : α → α → Prop)
   exact hmin a ha hab
 ```
 
-`Relation.TransGen uses` bağıntısı geçişkendir ve `acyclic` onun yansımasız olduğunu söyler. Sonlu bir tipte böyle bir bağıntı `Finite.wellFounded_of_trans_of_irrefl` ile iyi temellidir ve `WellFounded.mono` bunu, onun içinde kalan `uses` bağıntısına geçirir. Sonra `WellFounded.has_min`, `done` dışında bir `b` düğümü verir ve `done` dışındaki hiçbir düğüm onu kullanmaz. Bu, kâğıt üzerindeki ispatın yürüyüşüdür ve Mathlib'in zaten yaptığı bir biçimdedir.
+`Relation.TransGen uses` bağıntısı geçişkendir ve `acyclic` onun yansımasız olduğunu söyler. Sonlu bir tipte böyle bir bağıntı `Finite.wellFounded_of_trans_of_irrefl` ile iyi temellidir ve `WellFounded.mono` bunu, onun içinde kalan `uses` bağıntısına geçirir. Sonra `WellFounded.has_min`, `done` dışında bir `b` düğümü verir ve bu `b`, `done` dışındaki hiçbir düğümü kullanmaz. Bu, kâğıt üzerindeki ispatın yürüyüşüdür ve Mathlib'in zaten yaptığı bir biçimdedir.
 :::
 
 ::: solution exr:blue-two-nodes

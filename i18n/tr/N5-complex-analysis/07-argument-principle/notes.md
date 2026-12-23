@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/N5-complex-analysis/07-argument-principle/notes.md
-source_hash: "1b5dcb56"
+source_hash: "9c6594ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cauchy, 1830'lu yıllarda rezidü hesabı ve indis hesabı ile bir denklemin kapalı bir eğri içindeki köklerini saydı. $f'/f$ integraliyle yapılan sayım, @thm:argp-argument-principle içindeki biçimiyle aynı düşüncedir.
 
-Eugène Rouché aynı soruyu Lagrange serileri için inceledi. Bu seri, $z = a + t \varphi(z)$ denkleminin bir kökünü $t$ cinsinden bir kuvvet serisi olarak yazar. 1862 tarihli makalesinde, kapalı bir eğri üzerinde $|g| < |f|$ olan iki fonksiyonun eğrinin içinde aynı sayıda sıfıra sahip olduğunu ispatladı [@rouche1862]. Serinin denklemin hangi kökünü verdiğine karar vermek için buna ihtiyaç duydu.
+Eugène Rouché aynı soruyu Lagrange serileri için inceledi. Bu seri, $z = a + t \varphi(z)$ denkleminin bir kökünü $t$ cinsinden bir kuvvet serisi olarak yazar. 1862 tarihli makalesinde, kapalı bir eğri üzerinde $|g| < |f|$ ise $f$ ile $f + g$'nin eğrinin içinde aynı sayıda sıfıra sahip olduğunu ispatladı [@rouche1862]. Serinin denklemin hangi kökünü verdiğine karar vermek için buna ihtiyaç duydu.
 
 Adolf Hurwitz teoremini 1889'da, Bessel fonksiyonlarının sıfırları üzerine yazdığı bir makalede ispatladı [@hurwitz1889]. Bessel fonksiyonlarının sıfırlarını, onlara yakınsayan polinomların sıfırlarının limitleri olarak buldu. 1895'te mühendis Aurel Stodola ona, gerçek katsayılı bir polinomun bütün köklerinin ne zaman negatif gerçek kısma sahip olduğunu sordu. Bu soru türbinlerin denetiminden geliyordu. Hurwitz, @thm:argp-routh-hurwitz içindeki determinantlarla yanıt verdi [@hurwitz1895]. Edward Routh, 1877'de Sturm dizileriyle sayarak denk bir kural bulmuştu.
 

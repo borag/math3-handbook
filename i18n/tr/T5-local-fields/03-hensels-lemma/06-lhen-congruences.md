@@ -1,7 +1,7 @@
 ---
 title: "Denklikler ve çözümler"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "009ea8db"
+source_hash: "de66b526"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ noktası, $\max \lvert a_i \rvert 
 
 Bir formun $K^n$'deki sıfırdan farklı her sıfırı, mutlak değeri en büyük olan bir koordinata bölününce ilkel olur.
 
-::: proposition prop:lhen-compactness (Denklikler belirler)
+::: proposition prop:lhen-compactness (Denklikler belirler) {lean="none: the proof is long and is left to a later pass"}
 $K$ bir yerel cisim ve $f_1, f_2, \dots$, $\mathcal{O}[x_1, \dots, x_n]$'de sonlu ya da sonsuz sayıda polinom olsun.
 
 1. Bunların $\mathcal{O}^n$'de ortak bir sıfırı ancak ve ancak her $m \geq 1$ için $\pi^m$ modülünde ortak bir sıfırları varsa vardır.
@@ -29,7 +29,7 @@ Madde 2 için $\mathcal{O}^n$ yerine ilkel noktaların kümesini koyun. Bu küme
 
 Önerme $m$'nin ne kadar büyük olması gerektiğini söylemez. Öteki yönde, $\pi$ modülünde tek bir çözüm, pürüzsüzse, yeterlidir.
 
-::: proposition prop:lhen-smooth (Pürüzsüz sıfırlar yükselir)
+::: proposition prop:lhen-smooth (Pürüzsüz sıfırlar yükselir) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 $K$ bir yerel cisim ve $f \in \mathcal{O}[x_1, \dots, x_n]$ olsun. $f$'nin $\pi^m$ modülündeki bir $a$ sıfırına, bir $j$ için $\partial f/\partial x_j(a) \not\equiv 0 \pmod \pi$ ise pürüzsüz diyelim.
 
 1. $\pi$ modülündeki her pürüzsüz sıfır, $\mathcal{O}^n$'deki bir sıfırın indirgemesidir.

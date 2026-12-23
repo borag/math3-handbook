@@ -1,14 +1,14 @@
 ---
 title: Parçalara kesilen bölgeler
 source: content/N2-multivariable-calculus/13-green/03-green-pieces.md
-source_hash: "63ef66cd"
+source_hash: "0c0a098b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Birçok bölge temel bölge değildir ama onları sonlu sayıda temel parçaya kesebiliriz. L biçimli bir bölge iki dikdörtgenin birleşimidir, bir dairesel halka da dört çeyreğin birleşimidir.
 
-::: proposition prop:green-pieces (Parçalara kesilen bir bölge için Green teoremi)
+::: proposition prop:green-pieces (Parçalara kesilen bir bölge için Green teoremi) {lean="none: the proof needs Green's theorem for an elementary region, which this library has not stated yet"}
 $D$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. $D = D_1 \cup \dots \cup D_k$ olsun. Burada her $D_i$ bir temel bölgedir ve herhangi iki parça en çok sınırlarının sonlu sayıda parçalı $C^1$ eğrisinde kesişir. $\mathbf{F} = (P, Q)$, $D$'yi içeren açık bir kümede $C^1$ sınıfından olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::

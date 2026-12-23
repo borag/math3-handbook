@@ -1,7 +1,7 @@
 ---
 title: "Talagrand eşitsizliği"
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "2c3adea6"
+source_hash: "4ff903b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ ve $x = (3, 3)$ o
 (a) Her birinin 5 noktası olan iki uzayın çarpımı, $A = \{(1, 3), (3, 1), (5, 5)\}$ kümesi ve $x = (3, 3)$ noktası. (b) $A$'nın noktalarının $x$'ten farklı olduğu koordinatların $(1, 0)$, $(0, 1)$, $(1, 1)$ vektörleri, bunların dışbükey örtüsü ve 0'dan bu örtüye giden, uzunluğu $1/\sqrt{2} \approx 0.7071$ olan en kısa doğru parçası. $x$'in $A$'ya Hamming uzaklığı 1'dir.
 :::
 
-Koordinatlar üzerindeki her ağırlık seçimi $x$'i $A$'dan uzak bıraktığında dışbükey uzaklık büyüktür. Sonraki lemma bunun bir yönünü ispatlar.
+Dışbükey uzaklık, ancak ve ancak koordinatlar üzerindeki en az bir ağırlık seçimi, yani uzunluğu 1 olan bir vektör, $x$'i $A$'dan uzak bırakıyorsa büyüktür. Sonraki lemma bunun bir yönünü ispatlar.
 
 ::: lemma lem:expo-weights (Ağırlıklar alt sınırlar verir) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 $A \subseteq \Omega$ boş olmayan bir küme, $x \in \Omega$ olsun ve $a \in \mathbb{R}^N$ için her $i$'de $a_i \ge 0$ ve $|a| = 1$ olsun. O zaman

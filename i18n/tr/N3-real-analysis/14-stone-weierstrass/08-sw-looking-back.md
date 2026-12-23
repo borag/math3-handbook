@@ -1,7 +1,7 @@
 ---
 title: Geriye bakış
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "dc58041d"
+source_hash: "509563ab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kitap iki nokta arasındaki bir uzaklıkla başladı ve kompakt bir metrik uz
 
 ## C(K) uzayında kompakt kümeler ve yoğun kümeler
 
-Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli), $C(K)$ uzayının hangi alt kümelerinin küçük olduğunu söyler: kapalı bir küme, ancak ve ancak sınırlı ve eş sürekli ise kompakttır. $C(K)$ sonsuz boyutlu olduğu için $C(K)$ uzayının kompakt bir kümesinin iç noktası yoktur. Stone-Weierstrass teoremi hangi alt cebirlerin büyük olduğunu söyler: bir alt cebir, ancak ve ancak noktaları ayırıyorsa ve hiçbir noktada sıfır olmuyorsa yoğundur. İki teorem de sonsuz sayıda fonksiyon hakkındaki bir soruyu, sonlu sayıda noktayla ya da bütün fonksiyonlar için tek bir $\delta$ ile kontrol ettiğimiz bir koşula indirger.
+Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli), $C(K)$ uzayının hangi alt kümelerinin küçük olduğunu söyler: kapalı bir küme, ancak ve ancak sınırlı ve eş sürekli ise kompakttır. $K$ sonsuz olduğunda $C(K)$ uzayının kompakt bir kümesinin iç noktası yoktur, çünkü o zaman $C(K)$ sonsuz boyutludur. Stone-Weierstrass teoremi hangi alt cebirlerin büyük olduğunu söyler: bir alt cebir, ancak ve ancak noktaları ayırıyorsa ve hiçbir noktada sıfır olmuyorsa yoğundur. İki teorem de sonsuz sayıda fonksiyon hakkındaki bir soruyu, sonlu sayıda noktayla ya da bütün fonksiyonlar için tek bir $\delta$ ile kontrol ettiğimiz bir koşula indirger.
 
 İki teorem birlikte de çalışır. Peano teoremi (@sec:asc-peano) yaklaşık çözümlerden oluşan kompakt bir aileye ihtiyaç duydu. Sonraki kitaplardaki pek çok ispat, sürekli bir fonksiyona bir polinomla ya da bir trigonometrik polinomla yaklaşır, bir önermeyi bu yaklaşım için açık bir hesapla ispatlar ve düzgün bir sınırla limite geçer. @prop:sw-moments bu örüntünün ilk örneğidir.
 

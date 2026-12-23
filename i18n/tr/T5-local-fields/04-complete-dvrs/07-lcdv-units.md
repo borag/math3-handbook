@@ -1,7 +1,7 @@
 ---
 title: "Birimlerin yapısı"
 source: content/T5-local-fields/04-complete-dvrs/07-lcdv-units.md
-source_hash: "a488013a"
+source_hash: "0c331fc7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ burada $\pi^{\mathbb{Z}}$, $\pi$'nin kuvvetlerinin grubu ve $\mu_{q - 1}$, merte
 
 ## Üssü p-adik olan kuvvetler
 
-::: lemma lem:lcdv-zp-powers (Bir $\mathbb{Z}_p$-modül olarak esas birimler)
+::: lemma lem:lcdv-zp-powers (Bir $\mathbb{Z}_p$-modül olarak esas birimler) {lean="none: Mathlib has no powers of units near 1 with p-adic exponents"}
 $k$'nin karakteristiği $p > 0$ olsun, $u \in U_K^{(1)}$ ve $a \in \mathbb{Z}_p$ olsun. $a_j$ tam sayıları $\mathbb{Z}_p$'de $a$'ya yakınsıyorsa $u^{a_j}$, yalnızca $u$ ve $a$'ya bağlı olan bir $u^a \in U_K^{(1)}$ elemanına yakınsar. Bu işlemle $U_K^{(1)}$, çarpımsal yazılan bir $\mathbb{Z}_p$-modüldür ve her $U_K^{(n)}$ bir alt modüldür. $K$'nin karakteristiği $0$ ise $\log(u^a) = a\log u$'dur.
 :::
 
@@ -26,7 +26,7 @@ $p$ tek sayı ve $\mathbb{Q}_p$'de $u = 1 + p$ için $a \mapsto (1 + p)^a$ dön�
 
 ## Karakteristik 0
 
-::: theorem thm:lcdv-units-zero (Karakteristik 0'da birimler)
+::: theorem thm:lcdv-units-zero (Karakteristik 0'da birimler) {lean="none: the proof needs the p-adic logarithm, which Mathlib does not have"}
 $K$, karakteristiği $0$ olan ve $\mathbb{Q}_p$ üzerindeki derecesi $d$ olan bir yerel cisim olsun. $K$'deki, mertebesi $p$'nin bir kuvveti olan birim kökler sonlu, devirli bir $\mu_{p^r}$ grubu oluşturur ve şu geçerlidir:
 $$ U_K^{(1)} \cong \mu_{p^r} \times \mathbb{Z}_p^d , \qquad K^\times \cong \mathbb{Z} \times \mathbb{Z}/(q - 1) \times \mathbb{Z}/p^r \times \mathbb{Z}_p^d . $$ {#eq:lcdv-units-zero}
 Birincisi bir $\mathbb{Z}_p$-modül izomorfizmasıdır ve ikisi de topolojik grupların izomorfizmasıdır.
@@ -40,7 +40,7 @@ $U_K^{(1)}/U_K^{(n)}$ grubu sonludur. Demek ki $U_K^{(1)}$ sonlu üreteçli bir 
 $T$'nin elemanları, bir $N$ için $u^{p^N} = 1$ olan $u \in U_K^{(1)}$'lerdir. @thm:lcdv-log-exp teoreminin 3. maddesi gereğince bunlar $K$'deki, mertebesi $p$'nin bir kuvveti olan birim köklerdir. $K^\times$'in sonlu bir alt grubu devirlidir (@prop:fab-field-cyclic). $\mathbb{Z}_p$-doğrusal bir $\mathbb{Z}_p^d \times T \to U_K^{(1)}$ dönüşümü süreklidir ve kompakt bir uzaydan bir Hausdorff uzayına birebir örten sürekli bir dönüşümün tersi süreklidir. @eq:lcdv-three-parts ile $K^\times$ üzerine iddia çıkar.
 :::
 
-::: corollary cor:lcdv-units-qp ($\mathbb{Q}_p$'nin birimleri)
+::: corollary cor:lcdv-units-qp ($\mathbb{Q}_p$'nin birimleri) {lean="none: the proof needs the p-adic logarithm, which Mathlib does not have"}
 Tek sayı olan $p$ için $\mathbb{Q}_p^\times \cong \mathbb{Z} \times \mathbb{Z}/(p - 1) \times \mathbb{Z}_p$'dir ve her birim, tam olarak bir $\zeta \in \mu_{p - 1}$ ve tam olarak bir $a \in \mathbb{Z}_p$ ile $\zeta(1 + p)^a$'dır. $p = 2$ için $\mathbb{Q}_2^\times \cong \mathbb{Z} \times \mathbb{Z}/2 \times \mathbb{Z}_2$'dir ve her birim, tam olarak bir işaret ve tam olarak bir $a \in \mathbb{Z}_2$ ile $\pm 5^a$'dır.
 :::
 
@@ -60,7 +60,7 @@ $\mathbb{Q}_5^\times$'in üç parçası. Bir $5^m\zeta(1 + 5)^a$ elemanının bi
 
 ## Karakteristik p
 
-::: theorem thm:lcdv-units-p (Karakteristik $p$'de birimler)
+::: theorem thm:lcdv-units-p (Karakteristik $p$'de birimler) {lean="none: the proof is long and is left to a later pass"}
 $q = p^f$ ile $K = \mathbb{F}_q((t))$ olsun ve $w_1, \dots, w_f$, $\mathbb{F}_q$'nun $\mathbb{F}_p$ üzerinde bir tabanı olsun. $I$, $n \geq 1$ sayısının $p$ ile aralarında asal olduğu ve $1 \leq i \leq f$ olan $(n, i)$ çiftlerinin kümesi olsun. Şu dönüşüm
 $$ \prod_{(n, i) \in I} \mathbb{Z}_p \to U_K^{(1)} , \qquad (a_{n, i}) \mapsto \prod_{(n, i) \in I} (1 + w_it^n)^{a_{n, i}} , $$ {#eq:lcdv-units-p}
 topolojik grupların ve $\mathbb{Z}_p$-modüllerin bir izomorfizmasıdır. Demek ki $U_K^{(1)}$, $\mathbb{Z}_p$'nin sayılabilir çoklukta kopyasının bir çarpımıdır.

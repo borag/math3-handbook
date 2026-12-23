@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonların noktasal limitleri
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "6cc1abcf"
+source_hash: "9cd77572"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $f$, açık bir $I$ aralığında türevlenebilir olsun. O zaman $f'$, $I$'nın 
 2. Dirichlet fonksiyonu $\mathbf{1}_{\mathbb{Q}}$ hiçbir noktada sürekli değildir (@prop:cont-dirichlet). @thm:baire-class-one gereğince $\mathbb{R}$ üzerinde birinci Baire sınıfından değildir. Yani sürekli fonksiyonların noktasal limiti değildir ve @cor:baire-derivative gereğince $\mathbb{R}$ üzerindeki bir fonksiyonun türevi de değildir.
 :::
 
-Darboux teoremi türevlerin başka bir özelliğini verir: bir türev, aldığı iki değer arasındaki bütün değerleri alır (@prop:darboux). Dirichlet fonksiyonu bu testi de geçemez. Bu kısmın sonucu ise türevin birçok noktada sıçramasına izin verir, ama yalnızca birinci kategoriden bir kümenin noktalarında.
+Darboux teoremi türevlerin başka bir özelliğini verir: bir türev, aldığı iki değer arasındaki bütün değerleri alır (@prop:darboux). Dirichlet fonksiyonu bu testi de geçemez. Bu kısmın sonucu ise türevin birçok noktada süreksiz olmasına izin verir, ama yalnızca birinci kategoriden bir kümenin noktalarında.
 
 Dirichlet fonksiyonu, sürekli fonksiyonların limitlerinin bir limitidir. Her $x$ için şu geçerlidir:
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

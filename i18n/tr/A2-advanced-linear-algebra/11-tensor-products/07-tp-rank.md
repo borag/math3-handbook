@@ -1,7 +1,7 @@
 ---
 title: Tensör rankı ve hızlı matris çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "ec3581bf"
+source_hash: "1faafc65"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Strassen'in yedi çarpımı. $k$ satırı, $A$'nın, $B$'nin ve $C$'nin bloklar�
 
 $n = 2^k$ ve $c = 1$ kesme boyutu için işlemleri sayın. $T(n)$, sayılar üzerindeki toplama, çıkarma ve çarpmaların sayısı olsun. 5. adım 10, 6. adım 8 blok toplamı yapar ve her biri $(n/2)^2$ elemanlıdır, dolayısıyla
 $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
-Çözüm $T(n) = 7 n^{\log_2 7} - 6 n^2$'dir. $\log_2 7 \approx 2.807$ olduğundan bu $O(n^{2.81})$'dir; okul yöntemi için ise $2n^3 - n^2$ vardır. Fazladan toplamalar yüzünden Strassen'in sayısı yalnızca $n = 1024$'ün üzerinde daha küçüktür. Bu yüzden daha iyi bir plan, bir kesme boyutunda durmaktır. Altında okul yöntemi olan Strassen yönteminin bir adımı $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ işlem alır; bu sayı $n > 15$ olur olmaz $2n^3 - n^2$'den küçüktür.
+Çözüm $T(n) = 7 n^{\log_2 7} - 6 n^2$'dir. $\log_2 7 \approx 2.807$ olduğundan bu $O(n^{2.81})$'dir; okul yöntemi için ise $2n^3 - n^2$ vardır. Fazladan toplamalar yüzünden Strassen'in sayısı yalnızca $n = 1024$'ten başlayarak daha küçüktür. Bu yüzden daha iyi bir plan, bir kesme boyutunda durmaktır. Altında okul yöntemi olan Strassen yönteminin bir adımı $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ işlem alır; bu sayı $n > 15$ olur olmaz $2n^3 - n^2$'den küçüktür.
 
 İşlem sayısı süre değildir. @fig:tp-strassen-speed içindeki resim, iki Go fonksiyonunun tek çekirdekteki sürelerini, kesme boyutu 64 ile gösterir. Strassen çarpımı $n = 1536$'dan itibaren daha hızlıdır ve $n = 2048$'de 1.51 kat hızlıdır; çarpma sayısı ise $(8/7)^5 \approx 1.95$ öngörür. `Strassen` içindeki her blok toplamı yeni bir matris ayırır ve yöntemi kullanan kütüphaneler toplamaları yerinde yapar.
 

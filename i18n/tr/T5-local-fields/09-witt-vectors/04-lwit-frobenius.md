@@ -1,7 +1,7 @@
 ---
 title: "Frobenius ve Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "70872b2d"
+source_hash: "d3f04d96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Sözcük Almancadır ve “kaydırma” demektir. Şunlar geçerlidir:
 $$ w_0(Vx) = 0 , \qquad w_n(Vx) = \sum_{i = 1}^{n} p^ix_{i - 1}^{p^{n - i}} = p\,w_{n - 1}(x) \quad (n \geq 1) . $$ {#eq:lwit-ghost-v}
 Sola kaydırma için $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1})$ olan $f_n$ polinomları gerekir.
 
-::: lemma lem:lwit-frobenius (Frobenius'un polinomları)
+::: lemma lem:lwit-frobenius (Frobenius'un polinomları) {lean="none: Mathlib has the Frobenius polynomials, but not their uniqueness and their first terms"}
 Şunu sağlayan tam olarak bir $f_n \in \mathbb{Z}[X_0, \dots, X_{n + 1}]$, $n \geq 0$, polinom dizisi vardır:
 $$ w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1}) \qquad \text{bütün değerler için: } n \geq 0 . $$ {#eq:lwit-frobenius-polynomials}
 $f_0 = X_0^p + pX_1$'dir ve bütün $n$'ler için $f_n \equiv X_n^p \pmod p$'dir.

@@ -1,7 +1,7 @@
 ---
 title: O(m α(n)) sınırı
 source: content/D12-algorithms/05-union-find/05-dsu-alpha.md
-source_hash: "d01d86a4"
+source_hash: "1f90128d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $\Phi$ da bütün düğümler üzerinden $\phi(x)$ değerlerinin toplamı olsun.
 $$ 0 \le \phi(x) \le \alpha \cdot \mathrm{rank}(x) - 1 . $$
 Demek ki $\Phi \geq 0$ olur. Başlangıçta düğüm yoktur ve $\Phi = 0$'dır, bu yüzden $\Phi$, @def:amz-potential anlamında bir potansiyeldir. Bir işlemin maliyeti, MakeSet ya da bağlama için 1, bulma için yoldaki düğüm sayısıdır.
 
-::: lemma lem:dsu-potential-drop (Kök olmayan bir düğümün potansiyeli)
+::: lemma lem:dsu-potential-drop (Kök olmayan bir düğümün potansiyeli) {lean="none: the statement uses the potential of a node under path compression, which this library has not stated yet"}
 $x$, bir bağlama ya da bulma işleminden önce ve sonra kök olmayan bir düğüm olsun. O zaman $\phi(x)$ büyümez. $\mathrm{rank}(x) \geq 1$ ise ve işlem $\mathrm{level}(x)$ ya da $\mathrm{iter}(x)$ değerini değiştirirse, $\phi(x)$ en az 1 küçülür.
 :::
 
@@ -68,7 +68,7 @@ Bulmadan sonra $x$'in ebeveyni köktür ve rankı en az $\mathrm{rank}(p(y))$'di
 
 Böylece $s > \alpha + 2$ olduğunda $\Phi$ en az $s - (\alpha + 2)$ düşer, aksi hâlde büyümez. Bir bulmanın amortize maliyeti en çok $s - (s - \alpha - 2) = \alpha + 2$'dir.
 
-::: theorem thm:dsu-alpha (Tarjan)
+::: theorem thm:dsu-alpha (Tarjan) {lean="none: the proof needs the potential of a non-root, which this library has not stated yet"}
 Ranka göre birleştirme ve yol sıkıştırma kullanın ve $n$ tane MakeSet işlemi içeren $m$ tane MakeSet, Find ve Union işlemi yapın. Her MakeSet ve her bağlama için 1, her bulma için yoldaki düğüm sayısını sayın. O zaman işlemlerin maliyeti en çok $(3\alpha(n) + 5) \, m$'dir, dolayısıyla $O(m \, \alpha(n))$ adım sürerler.
 :::
 

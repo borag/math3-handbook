@@ -1,7 +1,7 @@
 ---
 title: Kestiricileri karşılaştırmak
 source: content/P2-statistics/03-point-estimation/08-pest-comparison.md
-source_hash: "fb86adf1"
+source_hash: "490440b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

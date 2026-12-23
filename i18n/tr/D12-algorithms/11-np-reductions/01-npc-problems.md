@@ -1,7 +1,7 @@
 ---
 title: Problemler ve kodlamalar
 source: content/D12-algorithms/11-np-reductions/01-npc-problems.md
-source_hash: "a7130810"
+source_hash: "ac0a357b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $I$'nın $e$ ve $e'$ kodlamaları, $e(i)$'den $e'(i)$'yi ve $e'(i)$'den $e(i)$'y
 
 Komşuluk matrisi ile ayrıt listesi polinom ilişkilidir. Matristen, $n^2$ eleman üzerinde bir döngü listeyi yazar. Listeden, ayrıtlar üzerinde bir döngü matrisi $O(n^2 + m \log n)$ adımda doldurur. İkili ve birli düzenler polinom ilişkili değildir, çünkü $t$'nin birli kodunun uzunluğu $t$'dir ve bu, ikili kodun uzunluğuna göre üsteldir.
 
-::: proposition prop:npc-encodings (Kodlamalar polinom zamanı değiştirmez)
+::: proposition prop:npc-encodings (Kodlamalar polinom zamanı değiştirmez) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 $e$ ve $e'$, $I$'nın polinom ilişkili kodlamaları olsun. Bir algoritma probleme $e'$ altında polinom zamanda karar veriyorsa, bir algoritma ona $e$ altında da polinom zamanda karar verir.
 :::
 

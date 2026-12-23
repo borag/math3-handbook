@@ -1,7 +1,7 @@
 ---
 title: "Çarpımsal grup"
 source: content/T5-local-fields/02-completions/07-lcmp-units.md
-source_hash: "9008cdb6"
+source_hash: "e9cc5948"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu kümeler $U_K$'nin alt gruplarıdır: $\lvert x - 1 \rvert \leq \lvert \pi \r
 $$ \bigl\lvert x^{-1} - y^{-1} \bigr\rvert = \frac{\lvert x - y \rvert}{\lvert x \rvert \lvert y \rvert} $$ {#eq:lcmp-inverse-distance}
 eşitliği tersin sürekli olduğunu gösterir. $U_K^{(n)}$ diskleri, 1'in komşuluklarının bir tabanıdır.
 
-::: proposition prop:lcmp-units ($K^\times$'in yapısı)
+::: proposition prop:lcmp-units ($K^\times$'in yapısı) {lean="none: the proof is long and is left to a later pass"}
 $K$'nin, yerel üreteci $\pi$ olan bir ayrık değerlemesi olsun.
 
 1. $\mathbb{Z} \times U_K \to K^\times$, $(n, u) \mapsto \pi^nu$ dönüşümü, $\mathbb{Z}$ ayrık olmak üzere, topolojik grupların bir izomorfizmasıdır.

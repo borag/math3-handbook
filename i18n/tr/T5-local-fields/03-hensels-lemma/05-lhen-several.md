@@ -1,14 +1,14 @@
 ---
 title: "Birkaç bilinmeyen"
 source: content/T5-local-fields/03-hensels-lemma/05-lhen-several.md
-source_hash: "438b1c5e"
+source_hash: "7f024ec4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Newton yöntemi bir denklem sistemi için de işe yarar. Türev bir matrise dönüşür ve onun determinantı $f'(a)$'nın yerini alır. Bir $z = (z_1, \dots, z_n) \in K^n$ vektörünün normu $\lVert z \rVert = \max \lvert z_i \rvert$'dir.
 
-::: theorem thm:lhen-several (Birkaç bilinmeyenli Hensel lemması)
+::: theorem thm:lhen-several (Birkaç bilinmeyenli Hensel lemması) {lean="none: Mathlib has Hensel's lemma only for one unknown"}
 $K$ tam olsun ve $F = (f_1, \dots, f_n)$, $\mathcal{O}[x_1, \dots, x_n]$'de polinomlar olsun. $M(x)$, $\partial f_i/\partial x_j$ türevlerinin matrisi ve $J(x) = \det M(x)$ olsun. $a \in \mathcal{O}^n$ için şu geçerli olsun:
 $$ \lVert F(a) \rVert < \lvert J(a) \rvert^2 . $$ {#eq:lhen-several}
 O zaman $F(\xi) = 0$ ve $\lVert \xi - a \rVert < \lvert J(a) \rvert$ olan tam olarak bir $\xi \in \mathcal{O}^n$ vardır. Bu nokta şunları sağlar:
@@ -38,7 +38,7 @@ $n = 1$ için bu, @prop:lhen-newton önermesidir; şu farkla ki orada uzaklık k
 
 Bir $f = gh$ çarpanlara ayrılışı, $g$ ve $h$'nin katsayılarının bir denklem sistemidir. Ona hangi determinant karşılık gelir?
 
-::: corollary cor:lhen-resultant (Resültantla yükseltme)
+::: corollary cor:lhen-resultant (Resültantla yükseltme) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 $K$ tam olsun ve $g_0$ monik ve $\deg(f - g_0h_0) < \deg f$ olmak üzere $f, g_0, h_0 \in \mathcal{O}[x]$ olsun. Şunun geçerli olduğunu varsayalım:
 $$ \lVert f - g_0h_0 \rVert < \lvert \operatorname{Res}(g_0, h_0) \rvert^2 . $$ {#eq:lhen-resultant-condition}
 O zaman $f = gh$ olan $g, h \in \mathcal{O}[x]$ vardır; burada $g$ moniktir ve derecesi $g_0$'ınkidir, $\deg h = \deg h_0$'dır ve şu geçerlidir:

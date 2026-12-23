@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/D4-probabilistic-method/00-front/01-d4-how-to-use.md
-source_hash: "2b4b4061"
+source_hash: "993cfe12"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -95,6 +95,6 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 - Her okur için çekirdek: Bölüm 1-4.
 - Dönüm noktasına giden yol: Bölüm 1, 3 ve 4, Kısım 8.1 ve 8.2 ve Bölüm 12.
 - Rastgele çizgelere giden yol (D18): Bölüm 1-4, 7, 8 ve 9.
-- Ekstremal kombinatoriğe giden yol (D7): Bölüm 1, 2, 5 ve 6 ile Kısım 12.6 ve 12.7.
+- Ekstremal kombinatoriğe giden yol (D7): Bölüm 1, 2, 3, 4, 6, 7 ve 12 ile Kısım 8.1 ve 8.2.
 - Algoritmalara giden yol (D14 ve D15): Bölüm 1, 5, 10 ve 11.
 - Bir dönemlik ders: Bölüm 1-5, 7, 8 ve 9.

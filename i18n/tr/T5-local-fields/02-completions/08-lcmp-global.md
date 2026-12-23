@@ -1,7 +1,7 @@
 ---
 title: "Yerel cisimler nereden gelir"
 source: content/T5-local-fields/02-completions/08-lcmp-global.md
-source_hash: "15b72c27"
+source_hash: "73e792e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $L$, $K$'nin derecesi $n$ olan sonlu bir genişlemesi olsun, Arşimetçi olmayan bir mutlak değeri olsun ve $K$'ye bunun kısıtlamasını verin. İki sayı bu cisimleri karşılaştırır. Birincisi, $\lvert K^\times \rvert$'in $\lvert L^\times \rvert$'teki indeksi olan $e$'dir. $K$'nin $k$ kalan sınıfı cismi, $L$'nin $\ell$ kalan sınıfı cisminin bir alt cismidir ve ikinci sayı, $\ell$'nin $k$ üzerindeki derecesi olan $f$'dir. Bu noktada ikisi de sonsuz olabilir.
 
-::: lemma lem:lcmp-ef-bound ($ef \leq n$ sınırı)
+::: lemma lem:lcmp-ef-bound ($ef \leq n$ sınırı) {lean="none: the proof is long and is left to a later pass"}
 $L$, $K$'nin derecesi $n$ olan, Arşimetçi olmayan bir mutlak değeri olan sonlu bir genişlemesi olsun ve $e$ ile $f$ yukarıdaki gibi olsun. O zaman $ef \leq n$ olur. Özel olarak $e$ ve $f$ sonludur.
 :::
 
@@ -24,7 +24,7 @@ $x_1, \ldots, x_r \in \mathcal{O}_L$'nin $\ell$'deki kalan sınıfları $k$ üze
 
 $K = \mathbb{Q}$ ve bir $L$ sayı cismi için $e$ ve $f$, bir asalın [[ramification-index-prime|dallanma indeksi]] ve [[residue-degree|kalan sınıfı derecesidir]]. Bu sınırda eşitsizlik kesin olabilir: $\mathbb{Q}(i)$ ve 5'in üstündeki bir yer için $e = f = 1$ ve $n = 2$'dir. 5'in üstündeki iki yer dereceyi paylaşır. Bölüm 5, $L$'nin her zaman $K$'ninkini genişleten en az bir mutlak değeri olduğunu gösterir ve bunları sayar.
 
-::: corollary cor:lcmp-discrete-extension (Ayrık değerlemeler ve sonlu kalan sınıfı cisimleri)
+::: corollary cor:lcmp-discrete-extension (Ayrık değerlemeler ve sonlu kalan sınıfı cisimleri) {lean="none: the proof needs the bound ef at most n, which this library has not stated yet"}
 $L$ ve $K$ lemmadaki gibi olsun. $K$'nin bir ayrık değerlemesi varsa $L$'nin de vardır. $K$'nin kalan sınıfı cismi sonluysa $L$'ninki de sonludur.
 :::
 
@@ -38,7 +38,7 @@ $c < 1$, $\lvert K^\times \rvert$'i üretsin. $y \in L^\times$ için $\lvert y \
 Bir sayı cismine ya da bir $\mathbb{F}_q$ sonlu cismi için $\mathbb{F}_q(t)$ cisminin sonlu bir genişlemesine **global cisim** (global field) denir.
 :::
 
-::: proposition prop:lcmp-global (Global cisimlerin tamlamaları)
+::: proposition prop:lcmp-global (Global cisimlerin tamlamaları) {lean="none: the proof needs the finiteness of the residue fields of a global field, which this library has not stated yet"}
 $F$, aşikâr olmayan ve Arşimetçi olmayan bir mutlak değeri olan bir global cisim olsun. O zaman $F$'nin tamlaması bir yerel cisimdir.
 :::
 

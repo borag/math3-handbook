@@ -1,7 +1,7 @@
 ---
 title: Artık ağlar ve artırıcı yollar
 source: content/D12-algorithms/09-network-flows/03-flw-residual.md
-source_hash: "94d94cc7"
+source_hash: "4ef56f47"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Solda: $s, a, b, t$ boyunca değeri 2 olan akışı taşıyan bir ağ, akış/ka
 
 $f$ akışını $N_f$ içindeki bir $P$ yolu boyunca $0 < \delta' \le \delta$ kadar artırmak için $P$'nin her $(u, v)$ yayını sırayla ele alın. $a = \min(\delta', f(v, u))$ olsun. $f(v, u)$ değerini $a$ kadar azaltın ve $f(u, v)$ değerini $\delta' - a$ kadar artırın. Yani yol önce ters yaydaki akışı iptal eder, geri kalanı için $(u, v)$ üzerindeki boşluğu kullanır. İki durumda da $u$'dan $v$'ye giden $f(u, v) - f(v, u)$ net akışı tam $\delta'$ kadar artar.
 
-::: proposition prop:flw-augment (Artırma değeri yükseltir)
+::: proposition prop:flw-augment (Artırma değeri yükseltir) {lean="none: this library has augmenting paths, but not the flow after an augmentation"}
 $P$, $f$ için artık kapasitesi $\delta$ olan bir artırıcı yol ve $0 < \delta' \le \delta$ olsun. $f$ akışını $P$ boyunca $\delta'$ kadar artırmak, $|f'| = |f| + \delta'$ olan bir $f'$ akışı verir. Bu akışın artık kapasiteleri, $P$'nin her $(u, v)$ yayı için $c_{f'}(u, v) = c_f(u, v) - \delta'$ ve $c_{f'}(v, u) = c_f(v, u) + \delta'$ olur, öteki ikililerde değişmez.
 :::
 
@@ -63,7 +63,7 @@ Girdi: kaynağı $s$, kuyusu $t$ olan bir $N$ akış ağı.
 
 $N_f$ içinde $s$'den başlayan derinlik öncelikli ya da genişlik öncelikli bir arama, $O(n + m)$ adımda bir yol bulur ya da yol olmadığını bildirir. @prop:flw-augment gereğince döngünün her adımı $f$'yi bir akış olarak korur ve değerini yükseltir. Tam sayı kapasiteler için bu, döngünün durduğunu ispatlar.
 
-::: proposition prop:flw-ford-fulkerson-integer (Tam sayı kapasiteler)
+::: proposition prop:flw-ford-fulkerson-integer (Tam sayı kapasiteler) {lean="none: the proof needs the augmentation along a path, which this library has not stated yet"}
 Bütün kapasiteler tam sayıysa @alg:flw-ford-fulkerson durur. Hesapladığı bütün akışlar tam sayı değerler alır. $f^*$ döndürdüğü akış ise yöntem en çok $|f^*|$ artırma yapar ve $O((n + m) |f^*|)$ adımda biter.
 :::
 

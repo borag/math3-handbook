@@ -1,7 +1,7 @@
 ---
 title: "Birim köklerin cisimleri"
 source: content/T5-local-fields/07-ramification-groups/07-lrmg-cyclotomic.md
-source_hash: "6bba5bf7"
+source_hash: "4d81092d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $p$ bir asal, $\zeta$, $n \geq 1$ olmak üzere mertebesi $p^n$ olan bir birim k�
 $$ G(m) = \{a \in (\mathbb{Z}/p^n)^\times : a \equiv 1 \pmod{p^m}\} . $$ {#eq:lrmg-congruence-group}
 Demek ki $G(0) = G$ ve $G(n) = 1$'dir. $m > n$ için de $G(m) = 1$ koyuyoruz.
 
-::: proposition prop:lrmg-cyclotomic (Siklotomik cisimlerin dallanma grupları)
+::: proposition prop:lrmg-cyclotomic (Siklotomik cisimlerin dallanma grupları) {lean="none: Mathlib has no p-adic cyclotomic fields"}
 1. $a \not\equiv 1 \pmod{p^n}$ olsun ve $p^m$, $p$'nin $a - 1$'i bölen en büyük kuvveti olsun. O zaman $i_G(\sigma_a) = p^m$'dir.
 2. $-1 \leq u \leq 0$ için $G_u = G$'dir. $1 \leq m \leq n$ ve $p^{m - 1} - 1 < u \leq p^m - 1$ için $G_u = G(m)$'dir.
 3. $0 \leq m \leq n$ için $\varphi_{L/\mathbb{Q}_p}(p^m - 1) = m$'dir.

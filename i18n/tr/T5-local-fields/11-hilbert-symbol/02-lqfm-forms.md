@@ -1,7 +1,7 @@
 ---
 title: "Bir cisim üzerinde kuadratik formlar"
 source: content/T5-local-fields/11-hilbert-symbol/02-lqfm-forms.md
-source_hash: "04e8ee3d"
+source_hash: "5e028318"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $Q$, $V$ üzerinde dejenere olmayan bir kuadratik form olsun.
 
 $H$ formunun matrisinde köşegende $0$, öteki iki konumda $\frac12$ vardır. Demek ki $d(H) = -\frac14 = -1$'dir. $xy = \bigl(\frac{x + y}2\bigr)^2 - \bigl(\frac{x - y}2\bigr)^2$ eşitliğinden $H \cong \langle 1, -1 \rangle$ olduğunu görürüz.
 
-::: proposition prop:lqfm-isotropic (Bir sıfır, hiperbolik bir kısım verir)
+::: proposition prop:lqfm-isotropic (Bir sıfır, hiperbolik bir kısım verir) {lean="none: Mathlib has isotropic and anisotropic forms, but not the splitting of a hyperbolic plane"}
 $Q$, karakteristiği $2$ olmayan bir $K$ cismi üzerinde dejenere olmayan bir kuadratik form olsun.
 
 1. $Q$ izotropsa, rankı $n - 2$ olan bir $Q'$ formu için $Q \cong H \perp Q'$'dür ve $Q$ evrenseldir.
@@ -47,7 +47,7 @@ $Q$, karakteristiği $2$ olmayan bir $K$ cismi üzerinde dejenere olmayan bir ku
 $H = xy$ formunun, koordinatları $-3$'ten $3$'e kadar tam sayılar olan $(x, y)$ noktalarındaki değerleri. Form iki doğru üzerinde $0$'dır ve başka hiçbir yerde $0$ değildir. Eğriler $xy = 2$ ve $xy = -2$'dir. Her $a \neq 0$ değeri alınır, örneğin $(a, 1)$'de.
 :::
 
-::: corollary cor:lqfm-represents (Değerler, bir değişken daha eklenince sıfırlardır)
+::: corollary cor:lqfm-represents (Değerler, bir değişken daha eklenince sıfırlardır) {lean="none: the proof needs the splitting of a hyperbolic plane, which Mathlib does not have"}
 $Q$ dejenere olmayan bir form ve $a \in K^\times$ olsun. O zaman $Q$, ancak ve ancak $Q \perp \langle -a \rangle$ izotropsa $a$'yı temsil eder.
 :::
 
@@ -63,7 +63,7 @@ $\mathbb{F}_3$ üzerindeki $x^2 + y^2$ formu $1 = 1 + 0$ ve $2 = 1 + 1$ değerle
 
 Denk iki formdan aynı kısmı çıkarabilir miyiz? Tam sayılar için bu geçersizdir (@exr:lqfm-cancellation-integers). Witt 1937'de, bir cisim üzerinde buna izin olduğunu ispatladı [@witt1937]. A2'de bu bir alıştırmadır (@exr:form-witt-cancellation) ve burada onu ispatlıyoruz.
 
-::: theorem thm:lqfm-cancellation (Witt sadeleştirme teoremi)
+::: theorem thm:lqfm-cancellation (Witt sadeleştirme teoremi) {lean="none: Mathlib has no Witt cancellation theorem"}
 $K$, karakteristiği $2$ olmayan bir cisim ve $Q$, $Q_1$, $Q_2$, $K$ üzerinde dejenere olmayan kuadratik formlar olsun. $Q_1 \perp Q \cong Q_2 \perp Q$ ise $Q_1 \cong Q_2$'dir.
 :::
 
@@ -85,7 +85,7 @@ $F(v - w) \neq 0$ ise $u = v - w$ alın. $F(u) = 2a - 2B(v, w) = 2B(v, u)$'dur. 
 $F(v + w) \neq 0$ ise $u = v + w$ alın. Şimdi $F(u) = 2a + 2B(v, w) = 2B(v, u)$'dur. Demek ki $s_u(v) = v - u = -w$'dir ve $\sigma = -s_u$ istenen özelliği taşır.
 :::
 
-::: theorem thm:lqfm-decomposition (Witt ayrışımı)
+::: theorem thm:lqfm-decomposition (Witt ayrışımı) {lean="none: Mathlib has no Witt decomposition"}
 $Q$, karakteristiği $2$ olmayan bir $K$ cismi üzerinde dejenere olmayan bir kuadratik form olsun. O zaman, bir $m \geq 0$ sayısı ve rankı $0$ olabilen anizotrop bir $Q_0$ formu ile
 $$ Q \cong H^m \perp Q_0 $$ {#eq:lqfm-decomposition}
 olur. $m$ sayısını ve $Q_0$'ın sınıfını $Q$ belirler. $m$ sayısı, $V$'nin, üzerinde $Q$'nun $0$ olduğu bir alt uzayının en büyük boyutudur.
@@ -123,7 +123,7 @@ Bir formun birçok köşegen biçimi vardır. Bunlar birbirine nasıl bağlanır
 $$ \langle a, b \rangle \cong \langle c, abc \rangle . $$ {#eq:lqfm-two-entries}
 Daha yüksek rankta, tekrar tekrar kullanılan bu kural yeter.
 
-::: lemma lem:lqfm-chain (Zincir lemması)
+::: lemma lem:lqfm-chain (Zincir lemması) {lean="none: the proof is long and is left to a later pass"}
 Karakteristiği $2$ olmayan bir cisim üzerinde $\langle a_1, \dots, a_n \rangle \cong \langle b_1, \dots, b_n \rangle$ olsun. O zaman köşegen formların, birincisiyle başlayan ve ikincisiyle biten öyle bir zinciri vardır ki her adım, en çok iki $c_i, c_j$ elemanının yerine $\langle c_i, c_j \rangle \cong \langle c_i', c_j' \rangle$ olan $c_i', c_j'$ elemanlarını koyar. Bir elemanlı bir adımda $c_i$ bir kareyle çarpılır.
 :::
 

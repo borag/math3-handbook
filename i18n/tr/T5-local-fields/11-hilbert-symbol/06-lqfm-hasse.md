@@ -1,7 +1,7 @@
 ---
 title: "Hasse değişmezi"
 source: content/T5-local-fields/11-hilbert-symbol/06-lqfm-hasse.md
-source_hash: "63087b43"
+source_hash: "be1669f8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\mathbb{Q}_2$ üzerinde rank ve diskriminant bir formun sınıfını belirlemez
 
 Bundan sonra $K$, karakteristiği $2$ olmayan bir yerel cisimdir.
 
-::: theorem thm:lqfm-hasse-invariant (Sembollerin çarpımı)
+::: theorem thm:lqfm-hasse-invariant (Sembollerin çarpımı) {lean="none: the proof needs the chain lemma, which this library has not stated yet"}
 $\langle a_1, \dots, a_n \rangle$ ve $\langle b_1, \dots, b_n \rangle$, karakteristiği $2$ olmayan bir $K$ yerel cismi üzerinde denk formlar olsun. O zaman
 $$ \prod_{i < j}(a_i, a_j) = \prod_{i < j}(b_i, b_j) . $$ {#eq:lqfm-hasse}
 :::
@@ -42,7 +42,7 @@ Ortadaki çarpan çift çarpımsal kuralı gerektirir. @pit:lqfm-any-field için
 
 Bir ortogonal toplamın değişmezi, değişmezlerin çarpımı değildir. Diskriminantlardan gelen bir düzeltme vardır.
 
-::: proposition prop:lqfm-hasse-rules (Toplamlar ve katlar)
+::: proposition prop:lqfm-hasse-rules (Toplamlar ve katlar) {lean="none: the proof needs the invariance of the Hasse invariant, which this library has not stated yet"}
 $Q$ ve $Q'$, $K$ üzerinde dejenere olmayan formlar, $Q$'nun rankı $n$ ve $c \in K^\times$ olsun. O zaman
 $$ \varepsilon(Q \perp Q') = \varepsilon(Q)\,\varepsilon(Q')\,\bigl( d(Q), d(Q') \bigr) , $$ {#eq:lqfm-hasse-sum}
 $$ d(cQ) = c^n d(Q) , \qquad \varepsilon(cQ) = \varepsilon(Q) \cdot (c, -1)^{\frac{n(n - 1)}2} \cdot \bigl( c, d(Q) \bigr)^{n - 1} . $$ {#eq:lqfm-hasse-scale}

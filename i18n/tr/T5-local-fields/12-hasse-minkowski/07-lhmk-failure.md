@@ -1,14 +1,14 @@
 ---
 title: "İlkenin geçersiz olduğu yer"
 source: content/T5-local-fields/12-hasse-minkowski/07-lhmk-failure.md
-source_hash: "aceb248f"
+source_hash: "edf43f49"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Kuadratik formlar için bütün yerlerdeki sıfırlar rasyonel bir sıfır verir. Bu, başka denklemler için doğru mudur? Derecede bir adım daha atmak fazla gelir. İlk örneği 1940'ta Lind ve 1942'de Reichardt buldu.
 
-::: theorem thm:lhmk-lind-reichardt (Lind ve Reichardt)
+::: theorem thm:lhmk-lind-reichardt (Lind ve Reichardt) {lean="none: the proof is long and is left to a later pass"}
 Şu denklemin
 $$ 2y^2 = x^4 - 17z^4 $$ {#eq:lhmk-lind}
 $\mathbb{R}$'de ve her $p$ asalı için $\mathbb{Q}_p$'de $(0, 0, 0)$'dan farklı bir çözümü vardır. $\mathbb{Q}$'da böyle hiçbir çözümü yoktur.

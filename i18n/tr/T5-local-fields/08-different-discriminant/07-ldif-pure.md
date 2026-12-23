@@ -1,14 +1,14 @@
 ---
 title: "Derecesi asal olan saf cisimler"
 source: content/T5-local-fields/08-different-discriminant/07-ldif-pure.md
-source_hash: "c3f6a7c9"
+source_hash: "ad1656d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 T2, $\mathbb{Q}(\sqrt[3]m)$'nin tam sayılarını biraz çabayla buldu. $\sqrt[5]m$ ya da $\sqrt[7]m$ için bir tam taban uzun bir hesaptır. Diskriminant ise artık kolaydır, üstelik 2'den farklı bütün asallar için aynı anda.
 
-::: theorem thm:ldif-pure (Derecesi asal olan saf cisimlerin diskriminantları)
+::: theorem thm:ldif-pure (Derecesi asal olan saf cisimlerin diskriminantları) {lean="none: the proof is long and is left to a later pass"}
 $p$, 2'den farklı bir asal ve $m > 1$, hiçbir asalın $p$-inci kuvvetine bölünmeyen bir tam sayı olsun. $E = \mathbb{Q}(\sqrt[p]m)$ olsun. O zaman $[E : \mathbb{Q}] = p$'dir ve
 $$ d_E = (-1)^{\frac{p - 1}2}\, p^s \prod_{q \mid m,\ q \neq p} q^{p - 1} , \qquad s = \begin{cases} 2p - 1 & \text{eğer } p \mid m , \\ p - 2 & \text{eğer } p \nmid m \text{ ve } m^{p - 1} \equiv 1 \pmod{p^2} , \\ p & \text{öteki durumlarda.} \end{cases} $$ {#eq:ldif-pure}
 :::

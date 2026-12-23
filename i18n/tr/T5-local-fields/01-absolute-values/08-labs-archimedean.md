@@ -1,7 +1,7 @@
 ---
 title: "Arşimetçi bir mutlak değeri olan tam cisimler"
 source: content/T5-local-fields/01-absolute-values/08-labs-archimedean.md
-source_hash: "696407c6"
+source_hash: "a6fac460"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Üçgen eşitsizliğinin ne kadarına ihtiyacımız vardır? Cevap bir sonraki lemmadadır.
 
-::: lemma lem:labs-factor-two (İki çarpanı)
+::: lemma lem:labs-factor-two (İki çarpanı) {lean="none: the proof is long and is left to a later pass"}
 $K$ bir cisim olsun. $x \mapsto \lvert x \rvert$, $K$'den $\geq 0$ olan gerçek sayılara, ancak ve ancak $x = 0$ için $\lvert x \rvert = 0$ olan, $\lvert xy \rvert = \lvert x \rvert \lvert y \rvert$ olan ve bütün $x, y \in K$ için
 $$ \lvert x + y \rvert \leq 2\max(\lvert x \rvert, \lvert y \rvert) $$ {#eq:labs-factor-two}
 olan bir fonksiyon olsun. O zaman bütün $x, y$ için $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$ olur. Demek ki fonksiyon bir mutlak değerdir.
@@ -28,7 +28,7 @@ Tersine, her mutlak değer @eq:labs-factor-two eşitsizliğini sağlar. Demek ki
 
 ## Ostrowski'nin ikinci teoremi
 
-::: theorem thm:labs-archimedean (Tam cisimler üzerine Ostrowski teoremi)
+::: theorem thm:labs-archimedean (Tam cisimler üzerine Ostrowski teoremi) {lean="none: Mathlib has Ostrowski's theorem only for normed fields that are algebras over the real numbers"}
 $K$, Arşimetçi bir mutlak değeri olan bir tam değerlemeli cisim olsun. O zaman $K$'den $\mathbb{R}$ üzerine ya da $\mathbb{C}$ üzerine bir $\sigma$ cisim izomorfizması ve $0 < s \leq 1$ olan bir $s$ sayısı vardır; bunlar için şu geçerlidir:
 $$ \lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s \quad \text{bütün elemanlar için: } x \in K . $$ {#eq:labs-archimedean}
 :::
@@ -67,7 +67,7 @@ $n \to \infty$ için sağ taraf $1$'e yakınsar. Demek ki $f(z_1) \leq m$ olur, 
 
 Demek ki Arşimetçi bir tam cisim $\mathbb{C}$'den büyük olamaz. Örneğin $\mathbb{C}(t)$ üzerindeki hiçbir mutlak değer $\mathbb{C}$'nin alışılmış mutlak değerini genişletmez. Adım 3 gereğince tamlaması $\mathbb{R}$ üzerinde cebirsel olurdu, ama $t$ aşkındır.
 
-::: corollary cor:labs-archimedean-embedding (Arşimetçi yerler gömmelerdir)
+::: corollary cor:labs-archimedean-embedding (Arşimetçi yerler gömmelerdir) {lean="none: the proof needs Ostrowski's theorem on complete fields, which Mathlib does not have"}
 $\lvert x \rvert$, bir $K$ cismi üzerinde Arşimetçi bir mutlak değer olsun. O zaman bir $\sigma \colon K \to \mathbb{C}$ gömmesi ve $0 < s \leq 1$ olan bir $s$ vardır; bunlarla bütün $x \in K$ için $\lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s$ olur.
 :::
 

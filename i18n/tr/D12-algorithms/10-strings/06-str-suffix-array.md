@@ -1,7 +1,7 @@
 ---
 title: Sonek dizileri
 source: content/D12-algorithms/10-strings/06-str-suffix-array.md
-source_hash: "d63cab09"
+source_hash: "754a4de2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Bir karşılaştırmalı sıralama, sonekleri $O(n \log n)$ karşılaştırmayla
 
 Önek ikiye katlama yöntemi, sonekleri ilk $k$ harfine göre, $k = 1, 2, 4, \dots$ için, bütün sonekler birbirinden ayrılana kadar sıralar. $r_k(i)$, $s[i:i+k]$ kelimesinin $s[j:j+k]$ kelimeleri arasındaki rankı olsun; en küçüğün rankı 1'dir ve eşit kelimeler eşit rank alır. Burada $i + k > n$ olduğunda $s[i:i+k]$, $k$'den kısa bir kelime olan $s[i:]$ anlamına gelir. $i \ge n$ için $r_k(i) = 0$ olsun; bu, boş kelimeyi öbür bütün kelimelerin altına yerleştirir.
 
-::: theorem thm:str-prefix-doubling (Uzunluğu ikiye katlamak)
+::: theorem thm:str-prefix-doubling (Uzunluğu ikiye katlamak) {lean="none: this library has suffix arrays, but not the ranks of the factors whose length is a power of two"}
 $s$'nin $i$ ve $j$ konumları ve $k \ge 1$ için, ancak ve ancak $(r_k(i), r_k(i+k))$ çifti sözlük sırasında $(r_k(j), r_k(j+k))$ çiftinden küçükse $s[i:i+2k] < s[j:j+2k]$ olur. Kelimeler ancak ve ancak çiftler eşitse eşittir.
 :::
 
@@ -130,7 +130,7 @@ for lo < hi { // the first suffix that does not start with p
 }
 ```
 
-::: proposition prop:str-sa-search (Aramanın maliyeti)
+::: proposition prop:str-sa-search (Aramanın maliyeti) {lean="none: the statement counts the comparisons of a binary search in a suffix array, and this library has not stated this search yet"}
 @alg:str-sa-search algoritması, $p$'nin $s$ içindeki $k$ geçişini $O(m \log n)$ harf karşılaştırmasıyla bulur ve bunları $O(m \log n + k)$ adımda listeler.
 :::
 

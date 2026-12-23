@@ -1,7 +1,7 @@
 ---
 title: Üstel dönüşüm
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "1670fc9c"
+source_hash: "a0b0ce96"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -126,7 +126,7 @@ func Exp(a Mat) Mat {
 }
 ```
 
-Testler, bileşenleri $[-6, 6]$ aralığında olan $200$ rastgele $\mathbf{w}$ için $\hat{\mathbf{w}}$'nin `Exp` değerini @eq:lgp-rodrigues ile karşılaştırır ve $10^{-11}$ düzeyinde uyum bulur. Sonuçların ortogonal ve determinantı $1$ olduğunu kontrol ederler, böylece $\exp$'in $\mathfrak{so}(3)$'ü $SO(3)$ içine götürdüğü görülür. $500$ rastgele $X \in \mathfrak{sl}(2, \mathbb{R})$ için, @prop:lgp-sl2-not-onto ile söylendiği gibi, $-I$ olmayan hiçbir $e^X$'in izinin $-2$'nin altında olmadığını doğrularlar. Ayrıca değişmeli iki matris için $e^{A + B} = e^A e^B$ eşitliğini, değişmeli olmayan $E$ ve $F$ için ise bu eşitliğin bozulduğunu kontrol ederler.
+Testler, bileşenleri $[-6, 6]$ aralığında olan $200$ rastgele $\mathbf{w}$ için $\hat{\mathbf{w}}$'nin `Exp` değerini @eq:lgp-rodrigues ile karşılaştırır ve $10^{-11}$ düzeyinde uyum bulur. Sonuçların ortogonal ve determinantı $1$ olduğunu kontrol ederler, böylece $\exp$'in $\mathfrak{so}(3)$'ü $SO(3)$ içine götürdüğü görülür. $500$ rastgele $X \in \mathfrak{sl}(2, \mathbb{R})$ için, @prop:lgp-sl2-not-onto ile söylendiği gibi, $-I$ olmayan hiçbir $e^X$'in izinin $-2$ ya da daha küçük olmadığını doğrularlar. Ayrıca değişmeli iki matris için $e^{A + B} = e^A e^B$ eşitliğini, değişmeli olmayan $E$ ve $F$ için ise bu eşitliğin bozulduğunu kontrol ederler.
 
 ::: check chk:lgp-exponential
 1. $SL(2, \mathbb{R})$ içinde $\begin{pmatrix} t & 0 \\ 0 & -t \end{pmatrix}$ ve $\begin{pmatrix} 0 & t \\ 0 & 0 \end{pmatrix}$ matrislerinin $\exp$ değerini hesaplayın.

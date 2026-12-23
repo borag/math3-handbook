@@ -1,7 +1,7 @@
 ---
 title: Değiştirme argümanları
 source: content/D12-algorithms/07-greedy/02-grd-exchange.md
-source_hash: "59c9b9da"
+source_hash: "fd3fdea9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Girdi: $[s_1, f_1), \dots, [s_n, f_n)$ aralıkları.
 5. odaları döndürün
 :::
 
-::: proposition prop:grd-interval-partitioning (Oda sayısı derinliğe eşittir)
+::: proposition prop:grd-interval-partitioning (Oda sayısı derinliğe eşittir) {lean="none: the proof follows the greedy assignment of rooms in the order of the start times, and it is long"}
 @alg:grd-interval-partitioning algoritması her aralığa, her odadaki aralıklar ikişer ikişer uyumlu olacak biçimde bir oda verir. Oda sayısı, olabilecek en küçük sayı olan $d$ derinliğine eşittir. Algoritma $O(n \log n)$ adımda çalışır.
 :::
 
@@ -83,7 +83,7 @@ slices.SortStableFunc(order, func(a, b int) int { return jobs[a].D - jobs[b].D }
 
 EDF'nin optimal olduğunun ispatı yeni bir yöntem kullanır. Herhangi bir optimal çizelge alın. Onu adım adım açgözlü çizelgeye dönüştürün. Her adım iki işin yerini değiştirir ve hiçbir adım çizelgeyi kötüleştirmez. Sonunda açgözlü çizelge optimal olan kadar iyidir. Bu biçimdeki bir ispata **değiştirme argümanı** (exchange argument) denir.
 
-::: theorem thm:grd-lateness (Önce en erken son teslim zamanı kuralı optimaldir)
+::: theorem thm:grd-lateness (Önce en erken son teslim zamanı kuralı optimaldir) {lean="none: this library has lateness and inversions, but not the exchange argument that removes the inversions"}
 Bütün çizelgeler arasında, @alg:grd-edf algoritmasının çizelgesinden daha küçük bir en büyük gecikmesi olan çizelge yoktur.
 :::
 
@@ -105,7 +105,7 @@ $a$, $x$ ve $y$ işlerinin süreleri $1, 3, 2$ ve son teslim zamanları $2, 6, 4
 
 Şimdi her işin bir $w_j > 0$ ağırlığı var ve amaç, bitiş zamanlarının ağırlıklı toplamı $\sum_j w_j C_j$'yi en küçük yapmaktır. Bütün ağırlıklar 1 ise bu, bir işin sonucunu beklediği ortalama süredir ve en kısa iş önce çalışmalıdır. Genel durumda $p_j / w_j$ oranı belirleyicidir.
 
-::: proposition prop:grd-smith (Smith kuralı)
+::: proposition prop:grd-smith (Smith kuralı) {lean="none: the proof needs an exchange argument on schedules with weights, which this library has not stated yet"}
 Bir çizelgenin $\sum_j w_j C_j$ ağırlıklı toplamı ancak ve ancak çizelge işleri $p_j / w_j$ oranının artan sırasıyla çalıştırıyorsa en küçüktür; oranı eşit olan işler kendi aralarında herhangi bir sırada olabilir.
 :::
 

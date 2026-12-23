@@ -1,7 +1,7 @@
 ---
 title: Tensör demetleri
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "78323eb8"
+source_hash: "baeaa613"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $k = 2$ için bu $\tilde{A} = J^{\mathsf T} A J$ olur. Burada $J$, elemanları $
 Haritaların rolleri birbiriyle yer değiştirdiğinde, @prop:tgt-change-of-coordinates gereğince $\partial/\partial \tilde{x}^j|_p = \sum_i (\partial x^i/\partial \tilde{x}^j)(p) \, \partial/\partial x^i|_p$ olur. Böylece @eq:tlie-tensor-change içindeki $P$ matrisinin elemanları $P^i_j = \partial x^i/\partial \tilde{x}^j(p)$ olur ve bu $J$'dir.
 :::
 
-$k = 1$ için bu, kovektörler için @eq:tgt-covector-change kuralının öbür taraftan okunuşudur. $J$'nin elemanları $p$'nin pürüzsüz fonksiyonlarıdır ve $J$ tersinirdir, tersi $(\partial \tilde{x}^j/\partial x^i)$ matrisidir. Yani bileşenlerin değişimi, $\mathbb{R}^{n^k}$'nin tersinir doğrusal dönüşümlerinden oluşan pürüzsüz bir ailedir: $T^*M$'nin geçiş fonksiyonunun $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ tensör kuvvetidir. Bu dönüşümler koçevrim koşulunu sağlar. Bu nedenle @thm:vbd-cocycle ve @sec:vbd-constructions gereğince $T^kT^*M$, rankı $n^k$ olan bir vektör demetidir, yani $T^*M \otimes \dots \otimes T^*M$ tensör kuvvetidir. Bileşenlerin değişimi simetriyi koruduğundan, simetrik tensörler rankı $n(n + 1)/2$ olan bir altdemet oluşturur.
+$k = 1$ için bu, kovektörler için @eq:tgt-covector-change kuralının öbür taraftan okunuşudur. $J$'nin elemanları $p$'nin pürüzsüz fonksiyonlarıdır ve $J$ tersinirdir, tersi $(\partial \tilde{x}^j/\partial x^i)$ matrisidir. Yani bileşenlerin değişimi, $\mathbb{R}^{n^k}$'nin tersinir doğrusal dönüşümlerinden oluşan pürüzsüz bir ailedir: $T^*M$'nin geçiş fonksiyonunun $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ tensör kuvvetidir. Bu dönüşümler koçevrim koşulunu sağlar. Bu nedenle @thm:vbd-cocycle ve @sec:vbd-constructions gereğince $T^kT^*M$, rankı $n^k$ olan bir vektör demetidir, yani $T^*M \otimes \dots \otimes T^*M$ tensör kuvvetidir. Bileşenlerin değişimi simetriyi koruduğundan, simetrik tensörler bir altdemet oluşturur. Bu altdemetin rankı $\binom{n + k - 1}{k}$'dir; $k = 2$ için bu, $n(n + 1)/2$'dir.
 
 ::: definition def:tlie-tensor-field (Tensör alanı)
 $M$ üzerinde $k$. mertebeden bir kovaryant **tensör alanı** (tensor field), $T^kT^*M$ demetinin bir $A$ kesitidir: her $p$ noktasına, $T_pM$ üzerinde bir $k$-tensör $A_p$ karşılık getirir. $M \to T^kT^*M$ dönüşümü olarak pürüzsüzse pürüzsüzdür ve her $A_p$ simetrikse simetriktir.

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/04-covering-spaces/solutions.md
-source_hash: "d29bc46d"
+source_hash: "1c3afcc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ $x \in X$ olsun. $p = p' \circ r$ olduğundan $p^{-1}(x)$ lifi, $x' \in p'^{-1}(
 ::: solution exr:covr-warsaw
 1. Yay, eğrinin $(1, \sin 1)$ ucunu doğru parçasına birleştirir. Bu yüzden her nokta $(0, -1)$'e giden bir yol üzerindedir ve $Y$ yol bağlantılıdır. $(0, y)$ doğru parçasının bir noktası olsun. Çevresindeki küçük bir disk $Y$ ile, eğrinin diskin içinde doğru parçasına birleşmeyen parçalarında kesişir. Demek ki $Y$ orada yerel yol bağlantılı değildir.
 2. $h$, $Y$'de bir ilmek olsun. Kapalı sinüs eğrisindeki hiçbir yol eğriden doğru parçasına gitmez, bu yüzden $h$ eğriye yalnızca $(1, \sin 1)$'de girer ve eğriden yalnızca orada çıkar. $h$'nin eğriye yaptığı ve $x < \frac12$'ye ulaşan her ziyaret en az $\frac12$ uzunluğunda bir mesafe kateder, bu yüzden düzgün süreklilik gereğince böyle sonlu sayıda ziyaret vardır. Her ziyaretin eğri içindeki görüntüsü kompakttır. Demek ki bir $\varepsilon > 0$ için $h$; doğru parçasının, yayın ve eğrinin $x \ge \varepsilon$ olan kısmının $A$ birleşimi içindedir. Bu küme kapalı bir aralığa homeomorftur, bu yüzden $h$, $A$'da ve böylece $Y$'de sıfıra homotoptur.
-3. Doğru parçasını bir $z_0$ noktasına çökertin. Bölüm uzayı, basit bir kapalı eğridir, bu yüzden bölüm dönüşümü bir $f \colon Y \to S^1$ dönüşümüdür. $\pi_1(Y)$ aşikâr olduğundan @eq:covr-criterion sağlanır. $f$'nin bir $\tilde{f}$ yükseltmesi olduğunu varsayın. Bu, bağlantılı doğru parçasını $z_0$'ın üzerindeki ayrık topolojili lifin içine gönderir, bu yüzden orada sabit bir $c$ değeri alır. $\gamma \colon [0, 1) \to Y$, $(0, -1)$'den yay boyunca, sonra $x \to 0$ olacak biçimde eğri boyunca gitsin. O zaman $f \circ \gamma$ çemberin çevresinde bir kez dolanır ve $z_0$'a yakınsar, bu yüzden $\tilde{f} \circ \gamma$, $c + 1$'e ya da $c - 1$'e yakınsar. Ama $\gamma$, doğru parçasının, $\tilde{f}$'nin yakınında $c$'ye yakın olduğu her noktasının yakınına gelir; bu bir çelişkidir. İspatın süreklilik adımı geçersizdir, çünkü doğru parçasının bir noktasının yol bağlantılı bir komşuluğu yoktur.
+3. Doğru parçasını bir $z_0$ noktasına çökertin. Bölüm uzayı, basit bir kapalı eğridir, bu yüzden bölüm dönüşümü bir $f \colon Y \to S^1$ dönüşümüdür. $\pi_1(Y)$ aşikâr olduğundan @eq:covr-criterion sağlanır. $f$'nin bir $\tilde{f}$ yükseltmesi olduğunu varsayın. Bu, bağlantılı doğru parçasını $z_0$'ın üzerindeki ayrık topolojili lifin içine gönderir, bu yüzden orada sabit bir $c$ değeri alır. $\gamma \colon [0, 1) \to Y$, $(0, -1)$'den yay boyunca, sonra $x \to 0$ olacak biçimde eğri boyunca gitsin. O zaman $f \circ \gamma$ çemberin çevresinde bir kez dolanır ve $z_0$'a yakınsar, bu yüzden $\tilde{f} \circ \gamma$, $c + 1$'e ya da $c - 1$'e yakınsar. Ama $\gamma$, doğru parçasının, $\tilde{f}$'nin yakınında $c$'ye yakın olduğu her noktasının yakınına gelir; bu bir çelişkidir. İspatın süreklilik adımı geçersizdir, çünkü doğru parçasının bir noktasının yol bağlantılı küçük bir komşuluğu yoktur.
 :::
 
 ::: solution exr:covr-orbit-plane

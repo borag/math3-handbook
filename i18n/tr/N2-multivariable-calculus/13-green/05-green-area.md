@@ -1,7 +1,7 @@
 ---
 title: Eğrisel integralle alan
 source: content/N2-multivariable-calculus/13-green/05-green-area.md
-source_hash: "a4368463"
+source_hash: "abec0b9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $a = b = r$ için bu, bir diskin alanı olan $\pi r^2$'dir.
 
 Bir çokgen için eğrisel integral sonlu bir toplama dönüşür. Bir çokgenin köşeleri saat yönünün tersi sırasıyla $\mathbf{p}_1 = (x_1, y_1), \dots, \mathbf{p}_n = (x_n, y_n)$ olsun ve $\mathbf{p}_{n+1} = \mathbf{p}_1$ alın.
 
-::: proposition prop:shoelace (Ayakkabı bağı formülü)
+::: proposition prop:shoelace (Ayakkabı bağı formülü) {lean="none: the proof needs Green's theorem in general for a polygon, which this library has not stated yet"}
 Çokgenin sınırı basit kapalı bir eğri ise alanı şudur:
 $$ \operatorname{area} = \frac{1}{2} \sum_{i=1}^{n} \big( x_i \, y_{i+1} - x_{i+1} \, y_i \big) . $$ {#eq:green-shoelace}
 :::

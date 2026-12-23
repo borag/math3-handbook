@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D2-combinatorics/02-lgv/solutions.md
-source_hash: "c6003d89"
+source_hash: "ea1390bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Matris $\begin{pmatrix} \binom{n+1}{2} & 1 \\ \binom{n+2}{3} & n \end{pmatrix}$ 
 :::
 
 ::: hint exr:lgv-binomial-determinants
-Kaynaklar olarak $(0, -a_i)$, hedefler olarak $(b_j, -b_j)$ noktalarını alın. Aralarındaki bir yolda $b_j$ tane E ve $a_i - b_j$ tane N adımı vardır. İki liste de güneydoğu sırasındadır. Her $i$ için $b_i \le a_i$ ise, önce kuzeye sonra doğuya giden yolların ailesi kesişmez.
+Kaynaklar olarak $(0, -a_i)$, hedefler olarak $(b_j, -b_j)$ noktalarını alın. Aralarındaki bir yolda $b_j$ tane E ve $a_i - b_j$ tane N adımı vardır. İki liste de güneydoğu sırasındadır. Her $i$ için $b_i \le a_i$ ise, önce doğuya sonra kuzeye giden yolların ailesi kesişmez.
 :::
 
 ::: hint exr:lgv-calissons

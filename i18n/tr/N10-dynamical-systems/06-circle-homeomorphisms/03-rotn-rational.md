@@ -1,7 +1,7 @@
 ---
 title: Rasyonel dönme sayıları
 source: content/N10-dynamical-systems/06-circle-homeomorphisms/03-rotn-rational.md
-source_hash: "7989c1c1"
+source_hash: "94c28ddc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $F^q(x) \ge x + p$ olsun. $F^q$ artan olduğu ve tam sayı ötelemeleriyle deği
 ::: theorem thm:rotn-rational (Rasyonel dönme sayıları)
 $f$ bir çember homeomorfizması ve $p/q$ en sade biçimde bir kesir olsun.
 
-1. Ancak ve ancak $f$'nin asal periyodu $q$ olan bir periyodik noktası varsa $1$ modülünde $\rho(f) = p/q$ olur. Bu durumda, $\rho(F) = p/q$ olan $F$ yükseltmesi için $x$ noktası ancak ve ancak $F^q(x) = x + p$ ise periyodiktir.
+1. $1$ modülünde $\rho(f) = p/q$ ise $f$'nin asal periyodu $q$ olan bir periyodik noktası vardır ve $\rho(F) = p/q$ olan $F$ yükseltmesi için $x$ noktası ancak ve ancak $F^q(x) = x + p$ ise periyodiktir. Tersine, $f$'nin asal periyodu $q$ olan bir periyodik noktası varsa, $q$ ile aralarında asal bir $k$ tam sayısı için $1$ modülünde $\rho(f) = k/q$ olur.
 2. $\rho(f) = p/q$ ise $f$'nin her periyodik noktasının asal periyodu $q$'dur.
 3. $\rho(f)$ irrasyonel ise $f$'nin periyodik noktası yoktur.
 :::

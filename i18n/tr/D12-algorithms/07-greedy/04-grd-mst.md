@@ -1,7 +1,7 @@
 ---
 title: Yeniden en küçük kapsayan ağaçlar
 source: content/D12-algorithms/07-greedy/04-grd-mst.md
-source_hash: "fca684c4"
+source_hash: "06d0303d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 D1, $n$ köşeli ve $m$ ayrıtlı bağlantılı ve ağırlıklı bir $G = (V, E)$ çizgesinin [[minimum-spanning-tree|en küçük kapsayan ağacını]] iki açgözlü yolla buldu. Kruskal algoritması (@alg:kruskal) ayrıtları en hafiften başlayarak alır ve hiçbir döngü kapatmayan her ayrıtı tutar. Prim algoritması (@alg:prim) bir köşeden tek bir ağaç büyütür ve ağaçtan çıkan en hafif ayrıtı ekler. İkisi de kesim özelliğine (@thm:cut-property) dayanır. Bir en küçük kapsayan ağaçta bulunan ve bir $S$ kümesinin kesimindeki hiçbir ayrıtı içermeyen bir ayrıt kümesi alın. O zaman kesimdeki en hafif ayrıtlardan biri bu kümeye eklenebilir. D1'deki kesim özelliğinin ispatı bir değiştirme argümanıdır. İkinci bir özellik onun ayna görüntüsüdür. Hangi ayrıtlara hiçbir zaman gerek olmadığını söyler.
 
-::: proposition prop:grd-cycle-property (Döngü özelliği)
+::: proposition prop:grd-cycle-property (Döngü özelliği) {lean="none: this library has no minimum spanning trees yet"}
 $C$, $G$'nin bir döngüsü olsun ve $e$, $C$'nin diğer her ayrıtından daha ağır olan bir ayrıtı olsun. O zaman hiçbir en küçük kapsayan ağaç $e$'yi içermez.
 :::
 
@@ -20,7 +20,7 @@ $T$, $e = uv$ ayrıtını içeren bir kapsayan ağaç olsun. $e$'yi $T$'den çı
 
 Döngü özelliği, Kruskal'ınkinin tersi olan üçüncü bir açgözlü algoritma verir: ayrıtları en ağırdan başlayarak alın ve çizgeyi bağlantısız yapmayan her ayrıtı çıkarın. Ağırlıklar birbirinden farklı olduğunda, iki özellik ağacın tek olduğunu da gösterir.
 
-::: proposition prop:grd-mst-unique (Farklı ağırlıklar tek bir ağaç verir)
+::: proposition prop:grd-mst-unique (Farklı ağırlıklar tek bir ağaç verir) {lean="none: this library has no minimum spanning trees yet"}
 $G$'nin ayrıtlarının ağırlıkları ikişer ikişer farklıysa, $G$'nin tek bir en küçük kapsayan ağacı vardır.
 :::
 
@@ -78,7 +78,7 @@ for {
 }
 ```
 
-::: theorem thm:grd-boruvka (Borůvka algoritması)
+::: theorem thm:grd-boruvka (Borůvka algoritması) {lean="none: the proof needs minimum spanning trees and the cut property, which this library has not stated yet"}
 Ağırlıkları farklı bağlantılı bir çizge için @alg:grd-boruvka algoritması en küçük kapsayan ağacı döndürür. Her evre bileşen sayısını yarısına ya da daha azına indirir, bu yüzden en çok $\lfloor \log_2 n \rfloor$ evre vardır ve algoritma $O(m \log n)$ adımda çalışır.
 :::
 

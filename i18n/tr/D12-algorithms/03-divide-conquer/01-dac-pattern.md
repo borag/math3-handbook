@@ -1,7 +1,7 @@
 ---
 title: Örüntü ve özyineleme ağacı
 source: content/D12-algorithms/03-divide-conquer/01-dac-pattern.md
-source_hash: "a4b1a918"
+source_hash: "ebee2307"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ func CountInversions(a []int) int {
 }
 ```
 
-::: proposition prop:dac-inversions (Birleştirmeli sıralamayla inversiyonlar)
+::: proposition prop:dac-inversions (Birleştirmeli sıralamayla inversiyonlar) {lean="none: this library has not stated merge sort with a count of the inversions as a program with a count of its steps"}
 @alg:dac-count-inversions girdisinin inversiyon sayısını döndürür ve girdiyi $O(n \log n)$ adımda sıralar.
 :::
 

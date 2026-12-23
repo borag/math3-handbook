@@ -1,7 +1,7 @@
 ---
 title: "Çarpım formülü"
 source: content/T5-local-fields/12-hasse-minkowski/02-lhmk-product-formula.md
-source_hash: "8c85dc60"
+source_hash: "59679871"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $a, b \in \mathbb{Q}^\times$ için her $v$ yerinde bir $(a, b)_v$ işareti vard�
 Sekiz çift için $(a, b)_v$ sembolleri. Dolu bir kutu $-1$ değeridir. Bu çiftler için başka hiçbir yerde $-1$ değeri yoktur. Her satırdaki dolu kutuların sayısı çift sayıdır.
 :::
 
-::: theorem thm:lhmk-product-formula (Çarpım formülü)
+::: theorem thm:lhmk-product-formula (Çarpım formülü) {lean="none: the proof needs the formulas for the Hilbert symbol together with quadratic reciprocity, which this library has not stated yet"}
 $a, b \in \mathbb{Q}^\times$ olsun. O zaman sonlu sayıda yer dışında bütün $v$ yerleri için $(a, b)_v = 1$'dir ve
 $$ \prod_v (a, b)_v = 1 . $$ {#eq:lhmk-product-formula}
 Çarpım bütün asallar ve $v = \infty$ üzerindendir.
@@ -45,7 +45,7 @@ Her durumda bütün yerler üzerinden çarpım $1$'dir.
 2. $(-1, -21)$ çifti. $\infty$, $2$, $3$ ve $7$'deki dört işaret $-1$'dir. Demek ki $x^2 + z^2 = -21y^2$'nin dört yerde hiçbir sıfırı yoktur.
 :::
 
-::: corollary cor:lhmk-one-place (Bir yer serbesttir)
+::: corollary cor:lhmk-one-place (Bir yer serbesttir) {lean="none: the proof needs the product formula for the Hilbert symbol, which this library has not stated yet"}
 $Q$, $\mathbb{Q}$ üzerinde rankı $3$ olan bir form olsun. $Q$'nun $\mathbb{Q}_v$'de hiçbir sıfırının olmadığı $v$ yerlerinin sayısı sonludur ve çift sayıdır. $Q$'nun, belki biri dışında bütün $v$ yerleri için $\mathbb{Q}_v$'de bir sıfırı varsa bu yerde de bir sıfırı vardır.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Bir yerel cismin dallanmamış genişlemeleri"
 source: content/T5-local-fields/06-unramified-ramified/03-lunr-local.md
-source_hash: "dd0e6f17"
+source_hash: "d07b2f48"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $K$ bir yerel cisimdir ve $k = \mathbb{F}_q$'dur. Sonlu bir cismin her dereceden tek bir genişlemesi vardır ve onu birim kökler üretir. Önceki kısmın teoremi bunu $K$'ye taşır.
 
-::: corollary cor:lunr-each-degree (Her dereceden yalnız bir dallanmamış genişleme)
+::: corollary cor:lunr-each-degree (Her dereceden yalnız bir dallanmamış genişleme) {lean="none: the proof needs the correspondence between unramified extensions and residue extensions, which Mathlib does not have"}
 $n \geq 1$ olsun.
 
 1. $K$'nin $\bar K$'de $n$ dereceli yalnız bir $K_n$ dallanmamış genişlemesi vardır. Mertebesi $q^n - 1$ olan her $\zeta$ birim kökü için $K_n = K(\zeta)$'dır.
@@ -57,7 +57,7 @@ polinomudur ve indirgemesi $x^3 + x + 1$'dir. $x^3 + x + 1$ polinomunun kendisin
 
 $L = K_n$ olsun. $L$'nin bir biriminin normu $K$'nin bir birimidir. Her birim bir norm mudur? Dallanmış bir genişlemede bu yanlıştır: $\mathbb{Q}_3(\sqrt3)$'ün normları $a^2 - 3b^2$'dir ve bu biçimdeki bir birim $3$ modülünde $1$'dir. Dallanmamış bir genişlemede ise, filtrasyonun her düzeyinde, doğrudur.
 
-::: proposition prop:lunr-norm-units (Dallanmamış durumda birimlerin normları)
+::: proposition prop:lunr-norm-units (Dallanmamış durumda birimlerin normları) {lean="none: the proof is long and is left to a later pass"}
 $K$ bir yerel cisim ve $L = K_n$ olsun. O zaman şu geçerlidir:
 $$ N_{L/K}(U_L^{(i)}) = U_K^{(i)} \quad \text{şunların her biri için: } i \geq 0 . $$ {#eq:lunr-norm-units}
 Bir $x \in K^\times$ elemanı ancak ve ancak $n$, $v_K(x)$'i bölerse $L^\times$'ten bir normdur. Demek ki norm grubunun $K^\times$'teki indeksi $n$'dir.

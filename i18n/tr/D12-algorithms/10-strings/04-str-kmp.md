@@ -1,7 +1,7 @@
 ---
 title: Knuth-Morris-Pratt algoritması
 source: content/D12-algorithms/10-strings/04-str-kmp.md
-source_hash: "c341b9b3"
+source_hash: "c392b893"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Go döngüsü bir örüntü harfinin bir metin harfiyle her karşılaştırması
 
 Bir $x$ kelimesi için $\sigma(x)$, $p$'nin $x$'in soneki olan ve $p$'den kısa olan en uzun önekinin uzunluğu olsun. Eşleyici $q = \sigma(t[0:i])$ değerini tutar.
 
-::: theorem thm:str-kmp (Eşleyicinin doğruluğu ve maliyeti)
+::: theorem thm:str-kmp (Eşleyicinin doğruluğu ve maliyeti) {lean="none: this library has not stated the matcher of Knuth, Morris and Pratt as a program yet"}
 @alg:str-kmp algoritmasındaki döngünün her $i$ turunun başında $q = \sigma(t[0:i])$ olur. Algoritma $p$'nin $t$ içindeki geçişlerini bildirir ve yalnızca onları bildirir; en çok $2n$ harf karşılaştırması yapar. Önek fonksiyonuyla birlikte $O(n + m)$ adımda çalışır.
 :::
 

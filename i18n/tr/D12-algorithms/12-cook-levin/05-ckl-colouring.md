@@ -1,7 +1,7 @@
 ---
 title: Üç renkle boyama
 source: content/D12-algorithms/12-cook-levin/05-ckl-colouring.md
-source_hash: "a9c4e1f4"
+source_hash: "4a0f2cf5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $T$, $F$ ve $B$'nin üç rengiyle bir boyama alın.
 
 ## İndirgeme
 
-::: theorem thm:ckl-colouring (Üç renkle boyama NP-tamdır)
+::: theorem thm:ckl-colouring (Üç renkle boyama NP-tamdır) {lean="none: the proof needs the NP-completeness of 3-SAT, which this library has not stated yet"}
 3-COLOURING NP-tamdır ve her $k \ge 3$ için $k$-COLOURING de NP-tamdır.
 :::
 

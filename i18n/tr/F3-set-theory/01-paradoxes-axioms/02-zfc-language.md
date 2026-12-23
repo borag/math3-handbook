@@ -1,7 +1,7 @@
 ---
 title: Küme teorisinin dili
 source: content/F3-set-theory/01-paradoxes-axioms/02-zfc-language.md
-source_hash: "4c70a851"
+source_hash: "db08d8e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Sınıf bir konuşma biçimidir. “$a$, $C$ sınıfındadır” dediğimizde, $
 ::: example ex:zfc-classes (Sınıflar)
 1. Bütün kümelerin sınıfı $\mathbf{V} = \{x : x = x\}$.
 2. Russell sınıfı $\{x : x \notin x\}$.
-3. $\{x : x = \{y, z\}$ olacak şekilde $y$ ve $z$ vardır$\}$ sınıfı, yani en çok iki elemanlı bütün kümelerin sınıfı.
+3. $\{x : x = \{y, z\}$ olacak şekilde $y$ ve $z$ vardır$\}$ sınıfı, yani bir ya da iki elemanlı bütün kümelerin sınıfı.
 4. Bir $A$ kümesi için $\{x : x \in A \wedge x \notin x\}$ sınıfı. Bu, Kısım 1.3'teki ayırma aksiyomu gereğince bir kümedir.
 :::
 

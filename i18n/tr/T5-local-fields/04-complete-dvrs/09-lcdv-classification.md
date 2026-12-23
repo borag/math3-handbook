@@ -1,14 +1,14 @@
 ---
 title: "Bütün yerel cisimler"
 source: content/T5-local-fields/04-complete-dvrs/09-lcdv-classification.md
-source_hash: "94a79118"
+source_hash: "ea8b0532"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 İki yerel cisim ailesiyle karşılaştık: sonlu genişlemeleriyle birlikte $\mathbb{Q}_p$ ve $\mathbb{F}_q((t))$. Başkası yoktur.
 
-::: theorem thm:lcdv-classification (Yerel cisimlerin sınıflandırılması)
+::: theorem thm:lcdv-classification (Yerel cisimlerin sınıflandırılması) {lean="none: Mathlib has local fields, but not their classification"}
 $K$, karakteristiği $p$ olan $\mathbb{F}_q$ kalan sınıfı cismiyle bir yerel cisim olsun.
 
 1. $K$'nin karakteristiği $0$ ise $K$, $\mathbb{Q}_p$'nin sonlu bir genişlemesidir. Derecesi, $q = p^f$ ile, $e_Kf$'dir.

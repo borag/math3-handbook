@@ -1,7 +1,7 @@
 ---
 title: Doğrulayıcılar ve NP
 source: content/D12-algorithms/11-np-reductions/03-npc-np.md
-source_hash: "34a2d433"
+source_hash: "fdc5ee73"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Dördüncü problem COMPOSITE'tir: ikili düzende yazılmış, $x \ge 4$ olan bi
 
 ## P, NP ve EXP
 
-::: theorem thm:npc-p-in-np (P, NP içindedir)
+::: theorem thm:npc-p-in-np (P, NP içindedir) {lean="none: the proof turns a decider into a verifier that ignores the certificate, and Mathlib has no composition of machines with several stacks"}
 $\mathrm{P} \subseteq \mathrm{NP}$.
 :::
 
@@ -135,7 +135,7 @@ Bir $M$ makinesi $L$'ye polinom zamanda karar versin. $V(x, y)$, $M$'yi $x$ üze
 
 EXP, bir makinenin bir $k$ sabiti için $O(2^{n^k})$ zamanda karar verdiği problemlerin kümesi olsun. Sertifikalar, NP için bir sınır verir.
 
-::: theorem thm:npc-np-in-exp (NP, EXP içindedir)
+::: theorem thm:npc-np-in-exp (NP, EXP içindedir) {lean="none: the proof runs the verifier on every certificate, and Mathlib has no composition of machines with several stacks"}
 $\mathrm{NP} \subseteq \mathrm{EXP}$.
 :::
 

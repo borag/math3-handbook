@@ -1,7 +1,7 @@
 ---
 title: "Dallanma indeksi ve kalan sınıfı derecesi"
 source: content/T5-local-fields/05-extensions/04-lext-ef.md
-source_hash: "f4295cc5"
+source_hash: "8ee2125a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $L$, Arşimetçi olmayan değerlemeli bir $K$ cisminin, $K$'ninkini genişleten 
 
 $K$ tam ve $L/K$ sonlu ise $L$'nin mutlak değeri biriciktir, dolayısıyla $e$ ve $f$ yalnızca cisimlere bağlıdır. İki değerleme de ayrık ve yerel üreteçleri $\pi$ ve $\Pi$ ise $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$'dir ve $x \in K$ için $v_L(x) = e\,v_K(x)$'tir. Demek ki $e$, T2'deki gibi, $\mathfrak{m}_L$ asalının $\mathfrak{m}_K$ üzerindeki dallanma indeksidir. Derecesi $n$ olan sonlu bir genişleme için $ef \leq n$ olduğunu biliyoruz (@lem:lcmp-ef-bound).
 
-::: theorem thm:lext-ef (Derece $ef$'dir)
+::: theorem thm:lext-ef (Derece $ef$'dir) {lean="none: the proof needs the expansion in a uniformizer, which this library has not stated yet"}
 $K$ ayrık bir değerlemeyle tam olsun ve $L$, $K$'nin sonlu $n$ dereceli bir genişlemesi olsun; $e = e(L/K)$ ve $f = f(L/K)$ olsun.
 
 1. $L$'nin değerlemesi ayrıktır ve $n = ef$'dir.
@@ -28,7 +28,7 @@ $e$ ve $f$ sayıları sonludur ve $L$'nin değerlemesi ayrıktır (@cor:lcmp-dis
 
 A7'de bir ayrık değerleme halkasının sonlu bir genişlemedeki tam kapanışı, genişleme ayrılabilirse sonlu üreteçli bir modüldür (@thm:intx-finite-closure). Burada bu varsayıma gerek duymadık, çünkü $K$ tamdır.
 
-::: corollary cor:lext-normalized (Normalleştirilmiş mutlak değerler)
+::: corollary cor:lext-normalized (Normalleştirilmiş mutlak değerler) {lean="none: the proof needs the formula n equal to ef for complete fields, which this library has not stated yet"}
 $K$ bir yerel cisim ve $L$, $K$'nin sonlu bir genişlemesi olsun. O zaman $L$ bir yerel cisimdir ve normalleştirilmiş mutlak değerler şunu sağlar:
 $$ \lvert y \rvert_L = \lvert N_{L/K}(y) \rvert_K \quad \text{şunların her biri için: } y \in L . $$ {#eq:lext-normalized}
 $x \in K$ için bu, $\lvert x \rvert_L = \lvert x \rvert_K^n$ verir.
@@ -40,7 +40,7 @@ $L$ cismi ayrık bir değerlemeyle tamdır ve $\ell$'nin $q^f$ elemanı vardır.
 
 Demek ki bir $K$ yerel cisminin sonlu bir $L$ genişlemesinin iki doğal mutlak değeri vardır. Biri $K$ üzerindeki değerleri korur, öteki ise çarpmanın Haar ölçüsünü değiştirdiği çarpandır (@prop:lcmp-haar). Aralarındaki fark $n$ üssüdür.
 
-::: proposition prop:lext-tower (Kuleler)
+::: proposition prop:lext-tower (Kuleler) {lean="none: Mathlib has the tower rules for ideals of Dedekind domains, but not for extensions of valued fields"}
 $K \subseteq L \subseteq M$, her biri $M$'nin mutlak değerinin kısıtlamasıyla, Arşimetçi olmayan değerlemeli cisimler olsun. $M/K$ için $e$ ve $f$ sonlu ise $e(M/K) = e(M/L)e(L/K)$ ve $f(M/K) = f(M/L)f(L/K)$'dir.
 :::
 

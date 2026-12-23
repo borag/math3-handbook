@@ -1,7 +1,7 @@
 ---
 title: "Rasyonel fonksiyonlar cisminin yerleri"
 source: content/T5-local-fields/10-positive-characteristic/02-lpos-places.md
-source_hash: "a54aaef3"
+source_hash: "a02ae382"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bütün yerler aynı türdendir. $t \mapsto \frac1t$ yerine koyması $F$'nin bir
 
 Şimdi, tek sayı olan $q$ için kuadratik genişlemelere bakıyoruz. Bunların her biri, karesiz bir $g \in A$ polinomuyla $F(\sqrt g)$'dir, çünkü $g$'yi karelerle çarpabiliriz. Her yerin üstünde ne olduğunu bilmek istiyoruz. $\mathbb{Q}(\sqrt m)$ için cevabın $2$ asalında özel bir durumu vardır. Burada böyle bir durum yoktur.
 
-::: proposition prop:lpos-quadratic (Bir kuadratik genişlemede yerler)
+::: proposition prop:lpos-quadratic (Bir kuadratik genişlemede yerler) {lean="none: Mathlib has no places of a quadratic extension of a rational function field"}
 $q$ tek sayı olsun ve $g \in A$, derecesi $n \geq 1$ ve başkatsayısı $c$ olan karesiz bir polinom olsun. $L = F(\sqrt g)$ olsun.
 
 1. $P \mid g$ ise $L$'nin, $P$'nin üstünde yalnız bir yeri vardır. Bu yer $e = 2$ ile dallanır.

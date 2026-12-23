@@ -1,7 +1,7 @@
 ---
 title: Seçme
 source: content/D12-algorithms/02-sorting-selection/06-srt-selection.md
-source_hash: "890a36c6"
+source_hash: "dec5b06c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ func MinMax(a []int) (lo, hi, c int) {
 }
 ```
 
-::: proposition prop:srt-min-max (Minimum ve maksimum)
+::: proposition prop:srt-min-max (Minimum ve maksimum) {lean="none: the lower bound is an adversary argument on the comparisons of an algorithm, and this library has no model of such algorithms yet"}
 $n \ge 2$ anahtarın minimumu ve maksimumu birlikte $\lceil 3n/2 \rceil - 2$ karşılaştırmayla bulunabilir ve hiçbir karşılaştırma yöntemi en kötü durumda bundan azıyla bulamaz.
 :::
 
@@ -94,7 +94,7 @@ func RandomizedSelect(a []int, k int, rnd *rand.Rand) (int, int) {
 }
 ```
 
-::: theorem thm:srt-randomized-select (Rastgele seçme ortalamada doğrusaldır)
+::: theorem thm:srt-randomized-select (Rastgele seçme ortalamada doğrusaldır) {lean="none: the proof needs a bound on the expected cost of a recursion with a random pivot, and it is long"}
 $n$ anahtarlı her girdi ve her $k$ rankı için @alg:srt-randomized-select, beklenen değerde $8n$'den az karşılaştırma yapar.
 :::
 
@@ -173,7 +173,7 @@ func Select(a []int, k int) (int, int) {
 Dokuz beşli grupta kırk beş anahtar. Her sütun sıralı bir gruptur ve sütunlar, orta satırı oluşturan ortancalarının sırasına dizilmiştir. Ortancaların ortancası $x$ ortadadır. Sol alt bloktaki anahtarlar en çok $x$'tir, sağ üst bloktaki anahtarlar en az $x$'tir.
 :::
 
-::: theorem thm:srt-linear-select (Doğrusal zamanda seçme)
+::: theorem thm:srt-linear-select (Doğrusal zamanda seçme) {lean="none: this library has not stated the median of medians algorithm as a program with a count of its comparisons"}
 @alg:srt-select, $k$ rankındaki anahtarı döndürür ve en kötü durumda $O(n)$ karşılaştırma yapar.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Normal fonksiyonlar ve sabit noktalar
 source: content/F3-set-theory/04-transfinite-recursion/05-tfr-normal.md
-source_hash: "c25ebba6"
+source_hash: "9df2aa53"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Teoremin 2. maddesi, sabit noktalardan oluşan bir kümenin supremumunu kullanı
 
 $f(\alpha) = \omega + \alpha$ olsun; @ex:tfr-normal-examples gereğince bu bir normal fonksiyondur. @thm:tfr-fixed-point gereğince en küçük sabit noktası $\beta = \sup_n f^n(0)$'dır. Yinelemeler şunlardır:
 $$ 0 , \quad \omega , \quad \omega + \omega = \omega \cdot 2 , \quad \omega + \omega \cdot 2 = \omega \cdot 3 , \quad \dots $$
-Burada $\omega \cdot k$, Bölüm 3'teki gibi, $\omega$'nın art arda dizilmiş $k$ kopyasının sıra tipidir ve $\omega + \omega \cdot k = \omega \cdot (k + 1)$, öne eklenen bir kopya daha demektir. Yani $\beta = \sup_k \omega \cdot k$. @fig:wo-lex-plane düzlem resminde $\omega \cdot k$, ilk $k$ sütunun noktalarından oluşan kümedir ve supremum, sözlük sıralamasındaki $\omega \times \omega$'nın tamamıdır, yani $\omega^2$ ordinalidir.
+Burada $\omega \cdot k$, Bölüm 3'teki gibi, $\omega$'nın art arda dizilmiş $k$ kopyasının sıra tipidir ve $\omega + \omega \cdot k = \omega \cdot (k + 1)$, öne eklenen bir kopya daha demektir. Yani $\beta = \sup_k \omega \cdot k$. @fig:wo-lex-plane düzlem resminde $\omega \cdot k$, ilk $k$ satırın noktalarından oluşan kümedir ve supremum, sözlük sıralamasındaki $\omega \times \omega$'nın tamamıdır, yani $\omega^2$ ordinalidir.
 
 Demek ki $\omega + \beta = \beta$ olan en küçük ordinal $\beta = \omega^2$'dir. Daha küçük hiçbir ordinal sabit nokta değildir. $\gamma < \omega^2$ olsun ve $k$, $\gamma < \omega \cdot (k + 1)$ olan en küçük sayı olsun. O zaman $\omega \cdot k \le \gamma$ olur ve $f$ artan olduğundan $f(\gamma) \ge f(\omega \cdot k) = \omega \cdot (k + 1) > \gamma$ bulunur. Bölüm 5'teki aritmetikle $f$'nin sabit noktalarının tam olarak $\beta \ge \omega^2$ olan ordinaller olduğunu gösterebilirsiniz.
 

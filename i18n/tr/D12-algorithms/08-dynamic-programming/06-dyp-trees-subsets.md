@@ -1,7 +1,7 @@
 ---
 title: Ağaçlar ve alt kümeler
 source: content/D12-algorithms/08-dynamic-programming/06-dyp-trees-subsets.md
-source_hash: "e322edd6"
+source_hash: "be32881d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir çizgenin bağımsız kümesi, hiçbir iki köşesi arasında ayrıt bulunma
 
 Ağacı bir $r$ köşesinden köklendirin. Her $v$ köşesi için $T_v$, $v$ köşesinin ve soyundan gelen köşelerin alt ağacı olsun. $T_v$'nin en iyi bir bağımsız kümesi ya $v$ köşesini içerir ya da içermez. Bu iki durum çocuklardan farklı şeyler ister. $\operatorname{in}(v)$, $T_v$'nin $v$ köşesini içeren bir bağımsız kümesinin alabileceği en büyük eleman sayısı olsun. $\operatorname{out}(v)$ ise $v$ köşesini içermeyen bir bağımsız kümenin alabileceği en büyük eleman sayısı olsun.
 
-::: proposition prop:dyp-tree-independent (Bir ağacın bağımsız kümeleri)
+::: proposition prop:dyp-tree-independent (Bir ağacın bağımsız kümeleri) {lean="none: the statement uses rooted trees with their subtrees, which this library has not stated yet"}
 Çocukları $u_1, \dots, u_k$ olan bir $v$ köşesi için şunlar geçerlidir:
 $$
 \operatorname{in}(v) = 1 + \sum_{t=1}^{k} \operatorname{out}(u_t), \qquad \operatorname{out}(v) = \sum_{t=1}^{k} \max\bigl(\operatorname{in}(u_t), \operatorname{out}(u_t)\bigr),
@@ -51,7 +51,7 @@ Aşağıdaki probleme **gezgin satıcı problemi** (travelling salesman problem)
 
 Bellman ile Held ve Karp'ın alt problemleri, ziyaret edilen şehirler kümesini ve yolun şu anda bulunduğu şehri hatırlar ama ziyaretlerin sırasını hatırlamaz [@bellman1962; @held1962]. Bir $S \subseteq \{1, \dots, n - 1\}$ kümesi ve bir $j \in S$ şehri için $C(S, j)$, 0'dan başlayan, $S$ içindeki şehirleri birer kez ziyaret eden ve $j$ şehrinde biten bir yolun en küçük uzunluğu olsun.
 
-::: theorem thm:dyp-held-karp (Bellman-Held-Karp algoritması)
+::: theorem thm:dyp-held-karp (Bellman-Held-Karp algoritması) {lean="none: this library has not stated the travelling salesman problem and its table over the subsets yet"}
 $C(\{j\}, j) = d(0, j)$'dir ve $|S| \ge 2$ ile $j \in S$ için şu eşitlik geçerlidir:
 $$
 C(S, j) = \min_{i \in S \setminus \{j\}} \bigl(C(S \setminus \{j\}, i) + d(i, j)\bigr).

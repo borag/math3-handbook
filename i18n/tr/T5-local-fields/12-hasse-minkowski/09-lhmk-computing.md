@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/T5-local-fields/12-hasse-minkowski/09-lhmk-computing.md
-source_hash: "431f7788"
+source_hash: "be36574c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Girdi: $0$ olmayan karesiz $a$ ve $b$ tam sayıları. Çıktı: @eq:lhmk-normal-
 6. $x = z_1 + tx_1$, $y = b_1my_1$, $z = tz_1 + ax_1$ döndürün.
 :::
 
-::: proposition prop:lhmk-conic (İniş doğrudur)
+::: proposition prop:lhmk-conic (İniş doğrudur) {lean="none: this library has no descent on conics yet"}
 @alg:lhmk-conic sonlu sayıda adımdan sonra durur. Bir üçlü döndürürse bu, $z^2 = ax^2 + by^2$'nin bir sıfırıdır. “Yok” döndürürse $(a, b)_v = -1$ olan bir $v$ yeri vardır.
 :::
 
@@ -138,7 +138,7 @@ Algoritma karesiz sayılar gerektirir. $a = 3$ ve $b = 9$ olsun. $z^2 = 3x^2 + 9
 
 Hasse ve Minkowski'nin teoremi daha çok cisim için doğrudur. Bir *sayı cismi*, $\mathbb{Q}$'nun sonlu bir genişlemesidir. Yerleri, @def:labs-place tanımındaki gibi, mutlak değerlerinin sınıflarıdır ve her yerin bir tamlaması vardır.
 
-::: theorem thm:lhmk-global-fields (Hasse)
+::: theorem thm:lhmk-global-fields (Hasse) {lean="none: the book states this result without a proof"}
 $K$, bir sayı cismi ya da, $q$ tek sayı olmak üzere, $\mathbb{F}_q(t)$'nin sonlu bir genişlemesi olsun. $K$ üzerindeki bir kuadratik formun, ancak ve ancak $K$'nin her $v$ yeri için $K_v$ tamlaması üzerinde bir sıfırı varsa $K$ üzerinde bir sıfırı vardır.
 :::
 

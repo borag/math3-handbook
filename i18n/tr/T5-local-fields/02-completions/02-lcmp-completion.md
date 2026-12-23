@@ -1,7 +1,7 @@
 ---
 title: "Tamlamanın korudukları"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "938ec080"
+source_hash: "133615b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $K$, bir mutlak değeri olan bir cisim ve $\hat K$ onun [[completion|tamlaması]
 
 Bir tamlama çok şeyi değiştirebilir. Alışılmış mutlak değerle $\mathbb{Q}$'nun değer grubu, pozitif rasyonel sayıların sayılabilir grubudur, onun $\mathbb{R}$ tamlamasınınki ise bütün pozitif sayıların grubudur. Arşimetçi olmayan durumda yeni bir değer ortaya çıkmaz, yeni bir kalan sınıfı da çıkmaz.
 
-::: proposition prop:lcmp-invariants (Tamlamanın değer grubu ve kalan sınıfı cismi)
+::: proposition prop:lcmp-invariants (Tamlamanın değer grubu ve kalan sınıfı cismi) {lean="none: Mathlib has the completion of a valued field, but not its value group and its residue field"}
 $K$'nin mutlak değeri Arşimetçi olmasın.
 
 1. $\hat K$'nin değer grubu $K$'ninkiyle aynıdır: $x \neq 0$ olan her $x \in \hat K$ ve $\lvert x - a \rvert < \lvert x \rvert$ olan her $a \in K$ için $\lvert a \rvert = \lvert x \rvert$'dir.
@@ -54,7 +54,7 @@ $a_n \to x$ ve $b_n \to y$ olsun. O zaman $a_n + b_n \to x + y$ ve $a_nb_n \to x
 Görüntü, kuruluşu gereğince $\sigma(K)$'nin kapanışının içindedir. $\hat\sigma$ uzaklıkları koruduğundan görüntü tam bir uzaydır, dolayısıyla $L$'de kapalıdır. $\sigma(K)$'yi içerir, dolayısıyla kapanışın tamamıdır.
 :::
 
-::: corollary cor:lcmp-recognize (Bir tamlama nasıl tanınır)
+::: corollary cor:lcmp-recognize (Bir tamlama nasıl tanınır) {lean="none: the proof is long and is left to a later pass"}
 $L$ bir tam cisim ve $K$, $L$'nin mutlak değeriyle, yoğun bir alt cisim olsun. O zaman içerme, mutlak değeri koruyan bir $\hat K \cong L$ izomorfizmasına genişler.
 :::
 

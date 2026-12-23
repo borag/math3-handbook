@@ -1,7 +1,7 @@
 ---
 title: Bağımsız kümeler, klikler ve örtüler
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "7f9fda8b"
+source_hash: "0e40b210"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return g, m
 
 Düzenek iki işi aynı anda görür. Üçgen her tümceden bir köşeye izin verir, zıt literaller arasındaki ayrıtlar ise seçimlerin uyuşmasını zorlar. Bu kuruluş R. M. Karp'ın 1972 tarihli makalesinden gelir [@karp1972]. Orada sağlanabilirlik, bu çizgenin tümleyeniyle CLIQUE'e indirgenir.
 
-::: corollary cor:ckl-clique-cover (Klik ve köşe örtüsü)
+::: corollary cor:ckl-clique-cover (Klik ve köşe örtüsü) {lean="none: the proof needs the NP-completeness of 3-SAT, which this library has not stated yet"}
 CLIQUE ve VERTEX-COVER NP-tamdır.
 :::
 

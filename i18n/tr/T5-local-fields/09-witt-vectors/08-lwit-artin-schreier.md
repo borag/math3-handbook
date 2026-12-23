@@ -1,7 +1,7 @@
 ---
 title: "Derecesi p^n olan devirli genişlemeler"
 source: content/T5-local-fields/09-witt-vectors/08-lwit-artin-schreier.md
-source_hash: "3feb34c6"
+source_hash: "5a91946a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu, toplamsal grupların bir homomorfizmasıdır. $n = 1$ için $y \mapsto y^p -
 
 ## Hilbert 90 teoreminin toplamsal biçimi
 
-::: lemma lem:lwit-hilbert90 (Witt vektörleri için Hilbert 90)
+::: lemma lem:lwit-hilbert90 (Witt vektörleri için Hilbert 90) {lean="none: Mathlib has Hilbert 90 for the multiplicative group, but not for Witt vectors"}
 $L/K$, karakteristiği $p$ olan cisimlerin bir Galois genişlemesi, grubu da mertebesi $m$ ve üreteci $\sigma$ olan devirli bir grup olsun. $y \in W_n(L)$ için $\operatorname{Tr}(y) = \sum_{j = 0}^{m - 1} \sigma^j(y)$ olsun.
 
 1. $\operatorname{Tr}$, $W_n(L)$'yi $W_n(K)$'nin üzerine götürür.
@@ -31,7 +31,7 @@ Demek ki $z = -z'$ istenen özelliği taşır.
 
 ## Teorem
 
-::: theorem thm:lwit-artin-schreier (Derecesi $p^n$ olan devirli genişlemeler)
+::: theorem thm:lwit-artin-schreier (Derecesi $p^n$ olan devirli genişlemeler) {lean="none: Mathlib has no Artin-Schreier-Witt theory"}
 $K$, karakteristiği $p$ olan bir cisim, $n \geq 1$ ve $a \in W_n(K)$ olsun.
 
 1. $\wp(y) = a$ denkleminin bir $y \in W_n(K_s)$ çözümü vardır. Bütün çözümler, $u \in \mathbb{Z}/p^n$ ile $y + u$'dur. $K(y) = K(y_0, \dots, y_{n - 1})$ cismi $K$ üzerinde Galois'dır ve $y$'nin seçimine bağlı değildir. $\sigma \mapsto \sigma(y) - y$ dönüşümü, birebir bir $\operatorname{Gal}(K(y)/K) \to \mathbb{Z}/p^n$ homomorfizmasıdır. Demek ki $K(y)/K$ devirlidir ve derecesi $p^n$'yi böler.

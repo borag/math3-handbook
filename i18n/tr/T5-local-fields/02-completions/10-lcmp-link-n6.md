@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: bir kümenin büyüklüğü"
 source: content/T5-local-fields/02-completions/10-lcmp-link-n6.md
-source_hash: "fcfa163e"
+source_hash: "7c30d3df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $K$, kalan sınıfı cisminde $q$ eleman olan bir yerel cisim olsun. Toplamsal g
 
 $\mathcal{O}_K$ halkası, $\pi^n\mathcal{O}_K$'nin $q^n$ ötelemesinin ayrık birleşimidir (@exr:lcmp-index). Bunların ölçüsü aynıdır, dolayısıyla $\mu(\pi^n\mathcal{O}_K) = q^{-n}$ olur. $\mathbb{Q}_p$'nin, yarıçapı $p^{-n}$ olan bir diskinin ölçüsü $p^{-n}$'dir. Birimlerin ölçüsü $\mu(U_K) = \mu(\mathcal{O}_K) - \mu(\pi\mathcal{O}_K) = 1 - \frac1q$'dur.
 
-::: proposition prop:lcmp-haar (Bir çarpan olarak normalleştirilmiş mutlak değer)
+::: proposition prop:lcmp-haar (Bir çarpan olarak normalleştirilmiş mutlak değer) {lean="none: Mathlib has the Haar character of a field, but not its equality with the normalized absolute value"}
 $x \in K^\times$ ve her $E \subseteq K$ Borel kümesi için $\mu(xE) = \lvert x \rvert_K \, \mu(E)$ olur.
 :::
 

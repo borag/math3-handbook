@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C1-numerical-analysis/08-iterative-methods/solutions.md
-source_hash: "198914bc"
+source_hash: "30b11525"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ $A = (1 - a) I + a J$, burada $J$ birlerden oluşan matristir ve özdeğerleri 3
 ::: solution exr:itm-gs-1d
 1. $(D - L)^{-1} = \begin{pmatrix} \frac{1}{2} & 0 & 0 \\ \frac{1}{4} & \frac{1}{2} & 0 \\ \frac{1}{8} & \frac{1}{4} & \frac{1}{2} \end{pmatrix}$ ve $G_{GS} = \begin{pmatrix} 0 & \frac{1}{2} & 0 \\ 0 & \frac{1}{4} & \frac{1}{2} \\ 0 & \frac{1}{8} & \frac{1}{4} \end{pmatrix}$.
 2. İlk sütun boyunca açarsak özdeğerler 0 ve $\begin{pmatrix} \frac{1}{4} & \frac{1}{2} \\ \frac{1}{8} & \frac{1}{4} \end{pmatrix}$ matrisinin özdeğerleridir. Bu matrisin izi $\frac{1}{2}$, determinantı 0'dır. Yani özdeğerler 0, 0 ve $\frac{1}{2}$'dir. $G_J$'nin özdeğerleri $\frac{\sqrt{2}}{2}$, 0 ve $-\frac{\sqrt{2}}{2}$'dir ve $(\pm\frac{\sqrt{2}}{2})^{2} = \frac{1}{2}$.
-3. Bağıntı yalnızca sıfırdan farklı $\lambda$ için geçerlidir ve $\mu = 0$ olsaydı $\lambda = 0$ çıkardı. $G_{GS}$'nin 0 özdeğerinin katlılığı 2'dir: ilk sütun sıfırdır, çünkü $x_1$'in eski değeri hiç kullanılmaz ve $G_{GS}$'nin rankı 2'dir.
+3. Bağıntı yalnızca sıfırdan farklı $\lambda$ için geçerlidir ve $\mu = 0$ olsaydı $\lambda = 0$ çıkardı. $G_{GS}$'nin 0 özdeğerinin cebirsel katlılığı, 2. madde gereğince 2'dir. Sıfırlardan biri, $x_1$'in eski değeri hiç kullanılmadığı için sıfır olan ilk sütundan, öbürü ise determinantı 0 olan $2 \times 2$ bloktan gelir. $G_{GS}$'nin rankı 2'dir, bu yüzden 0'ın özuzayının boyutu yalnızca 1'dir.
 :::
 
 ::: solution exr:itm-sor-two

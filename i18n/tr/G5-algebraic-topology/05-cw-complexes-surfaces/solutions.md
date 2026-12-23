@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/solutions.md
-source_hash: "0bf5fbf5"
+source_hash: "51ce4dca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -147,7 +147,7 @@ Madde 1 ve 2. Önce $T^2 \# N_h \cong T^2 \# \mathbb{R}P^2 \# N_{h-1}$ olur. @pr
 ::: solution exr:cw-dehn1907
 1. $x x$, $x x y y$ ve $H_g$'nin tek bir sınıfı olduğundan $x x H_g$ ve $x x y y H_g$ kelimelerinin her birinin tek bir köşe sınıfı vardır. Demek ki $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ ve $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$ olur. İki kelime de yönlendirilebilir değildir. @thm:cw-classification gereğince bunlar $N_{2g+1}$ ve $N_{2g+2}$'dir. Demek ki tek sayı olan bir $h$ sayısı $g = (h - 1)/2$ ile birinci biçimi, çift sayı olan bir $h$ sayısı $g = (h - 2)/2$ ile ikinci biçimi gerektirir. Biçimlerin $\chi$'leri farklı olduğundan başka hiçbir biçim $N_h$ vermez.
 2. Her kelimenin tek bir köşesi vardır, bu yüzden bütün harfler üreteçtir. Gruplar $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ ve $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$'dir. Değişmelileştirmede komütatörler sıfır olur ve bağıntılar $2x = 0$ ve $2(x + y) = 0$ olur. $x + y$, $y$, $c_i$, $d_i$ tabanıyla değişmelileştirmeler, @prop:cw-surface-groups önermesinin söylediği gibi, $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ ve $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$'dir.
-3. @prop:cw-sum-words gereğince $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$ olur. @lem:cw-twisted gereğince, @fig:cw-normal-form ile ilgili açıklamadaki gibi, $X_{x x y y} \cong K$ olur. Demek ki yüzey $K \# M_g$'dir.
+3. @prop:cw-sum-words gereğince $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$ olur. @lem:cw-twisted gereğince, @fig:cw-normal-form içindeki resimden önceki paragraftaki gibi, $X_{x x y y} \cong K$ olur. Demek ki yüzey $K \# M_g$'dir.
 :::
 
 ::: solution exr:cw-brahana1921

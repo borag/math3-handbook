@@ -1,7 +1,7 @@
 ---
 title: "Formal Laurent serileri"
 source: content/T5-local-fields/02-completions/05-lcmp-laurent.md
-source_hash: "6e0a58b0"
+source_hash: "bff7fa79"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Demek ki $K$, $\mathbb{F}_3(\iota) = \mathbb{F}_9$ cismini içerir. Bu cismin do
 
 Bir rasyonel sayının basamakları bir konumdan sonra periyodiktir (@prop:padl-periodic). Sonlu bir cisim üzerindeki seriler için aynısı geçerlidir ve ispat daha kısadır.
 
-::: proposition prop:lcmp-rational (Rasyonel seriler)
+::: proposition prop:lcmp-rational (Rasyonel seriler) {lean="none: Mathlib has no criterion for rational power series by linear recurrences"}
 $k$ bir cisim ve $x = \sum_{i \geq 0} a_it^i \in k[[t]]$ olsun.
 
 1. Ancak ve ancak şu koşulu sağlayan $d \geq 1$, $c_1, \ldots, c_d \in k$ ve $N \geq d$ varsa $x \in k(t)$ olur:

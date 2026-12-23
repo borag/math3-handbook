@@ -1,7 +1,7 @@
 ---
 title: Jacobi sembolü
 source: content/T1-elementary-number-theory/04-reciprocity/06-rcp-jacobi.md
-source_hash: "425c923f"
+source_hash: "e9a30906"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Adım 4, $\left(\frac{2}{n}\right)$ sembolünü, adım 5 @thm:rcp-jacobi-recipro
 ```
 
 ::: example ex:rcp-jacobi-1001
-9907 asal ve $1001 = 7 \cdot 11 \cdot 13$ olmak üzere $\left(\frac{1001}{9907}\right)$ değerini hesaplayın. Bu çarpanlara ayırmayı hiç kullanmayız. $1001 \equiv 1 \pmod 4$ olduğu için çevirin: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Sonra $898 = 2 \cdot 449$ ve $1001 \equiv 1 \pmod 8$ olduğundan bu, $\left(\frac{449}{1001}\right)$ olur. Çevirmeler $449$, $103$, $37$ ve $29$ ile sürer. Hepsi $\equiv 1 \pmod 4$ olduğu için işaret değişmez:
+9907 asal ve $1001 = 7 \cdot 11 \cdot 13$ olmak üzere $\left(\frac{1001}{9907}\right)$ değerini hesaplayın. Bu çarpanlara ayırmayı hiç kullanmayız. $1001 \equiv 1 \pmod 4$ olduğu için çevirin: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Sonra $898 = 2 \cdot 449$ ve $1001 \equiv 1 \pmod 8$ olduğundan bu, $\left(\frac{449}{1001}\right)$ olur. Sonraki çevirmeler önce $449$ ile $1001$'in, sonra $103$ ile $449$'un, sonra $37$ ile $103$'ün, sonra $29$ ile $37$'nin yerini değiştirir. Her çiftte sayılardan en az biri $\equiv 1 \pmod 4$ olduğu için işaret değişmez:
 $$
 \left(\frac{449}{1001}\right) = \left(\frac{103}{449}\right) = \left(\frac{37}{103}\right) = \left(\frac{29}{37}\right) = \left(\frac{8}{29}\right) = \left(\frac{2}{29}\right)^3 = -1,
 $$

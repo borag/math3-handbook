@@ -1,7 +1,7 @@
 ---
 title: Yüksek dereceli formlar
 source: content/N2-multivariable-calculus/16-differential-forms/03-df-k-forms.md
-source_hash: "a592f3ad"
+source_hash: "620c310e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,13 +35,13 @@ Uzunluğu $k$ olan $\binom{n}{k}$ tane artan liste vardır. Bu yüzden $\mathbb{
 
 $dx \wedge dy$ içindeki $\wedge$ simgesi formların bir çarpımıdır. Herhangi bir sırada $j_1, \dots, j_k$ indisleri için $dx_{j_1} \wedge \dots \wedge dx_{j_k}$ formu, @eq:df-dx-list ile $j_1, \dots, j_k$ satırları bu sırada alınarak tanımlanır. İki indis eşitse matrisin iki satırı eşittir ve form 0 olur. Değilse satırları artan sıraya dizin. İki satırın her yer değişimi işareti değiştirir. Böylece $dx_{j_1} \wedge \dots \wedge dx_{j_k} = \pm dx_I$ olur. Burada $I$, sıralanmış listedir.
 
-::: definition def:wedge-product (Kama çarpımı)
+::: definition def:wedge-product (Kama çarpımı) {lean="none: Mathlib has the wedge product only for alternating maps without a topology, not for continuous alternating maps"}
 $\alpha = \sum_I a_I \, dx_I$ bir $k$-form ve $\beta = \sum_J b_J \, dx_J$, $U$ üzerinde bir $l$-form olsun. Bunların **kama çarpımı** (wedge product) şu $(k + l)$-formdur:
 $$ \alpha \wedge \beta = \sum_{I} \sum_{J} a_I b_J \; dx_{i_1} \wedge \dots \wedge dx_{i_k} \wedge dx_{j_1} \wedge \dots \wedge dx_{j_l} . $$ {#eq:df-wedge}
 Bir $f$ fonksiyonu için $f \wedge \beta = f \beta$ olur.
 :::
 
-::: proposition prop:df-wedge-rules (Kama çarpımının kuralları)
+::: proposition prop:df-wedge-rules (Kama çarpımının kuralları) {lean="none: the statement uses the wedge product of forms, which this library has not defined yet"}
 $\alpha$ bir $k$-form, $\beta$ bir $l$-form ve $\gamma$ bir $m$-form olsun. Üçü de $U$ üzerindedir.
 
 1. Çarpım her çarpanda doğrusaldır ve $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$ olur.

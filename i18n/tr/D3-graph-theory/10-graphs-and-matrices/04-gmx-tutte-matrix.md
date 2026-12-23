@@ -1,7 +1,7 @@
 ---
 title: Tutte matrisi
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "09f2b8e3"
+source_hash: "1fd812ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Yalnızca alt sınırı ispatlıyoruz. $M$ bir en büyük eşleme olsun ve $U$, 
 
 Bir domino, bir tahtanın iki komşu karesini örter. Bir $m \times n$ tahtanın dominolarla döşemesi, $P_m \square P_n$ ızgara çizgesinin bir mükemmel eşlemesidir: her domino, iki kare arasındaki bir ayrıttır. $m = 2$ için sol sütunda bir düşey domino ya da iki yatay domino bulunur. Bu yüzden $f(n)$ döşeme sayısı $f(n) = f(n - 1) + f(n - 2)$ bağıntısını sağlar, burada $f(1) = 1$ ve $f(2) = 2$. Bunlar Fibonacci sayılarıdır ve $f(5) = 8$'dir. @fig:gmx-dominoes sekiz döşemeyi gösteriyor.
 
-Daha geniş tahtalar için böyle kısa bir yineleme bilinmiyor. P. W. Kasteleyn ile ondan bağımsız olarak H. N. V. Temperley ve M. E. Fisher bir çarpım formülü buldu [@kasteleyn1961; @temperley1961].
+Her sabit $m$ için bu sayılar $n$'ye göre doğrusal bir yineleme sağlar, örneğin $m = 3$ için $f(n) = 4f(n - 2) - f(n - 4)$, ama $m$ büyüdükçe yinelemeler uzar. P. W. Kasteleyn ile ondan bağımsız olarak H. N. V. Temperley ve M. E. Fisher bütün $m$ ve $n$ için geçerli bir çarpım formülü buldu [@kasteleyn1961; @temperley1961].
 
 ::: theorem thm:gmx-kasteleyn (Kasteleyn formülü) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 Bir $m \times n$ tahtanın domino döşemesi sayısı

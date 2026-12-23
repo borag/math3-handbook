@@ -1,7 +1,7 @@
 ---
 title: Alt diziler ve hizalamalar
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "069e92b4"
+source_hash: "8379aa2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Girdi: $a_1, \dots, a_n$ sayı dizisi.
 
 $T$ dizisi, @alg:patience-sorting algoritmasındaki destelerin üstündeki kartları tutar. Aşağıdaki önerme bunları bir dinamik programın tablosu olarak okur.
 
-::: proposition prop:dyp-lis-patience (Üstteki kartlar en küçük sonlardır)
+::: proposition prop:dyp-lis-patience (Üstteki kartlar en küçük sonlardır) {lean="none: this library has not stated patience sorting yet"}
 @alg:dyp-lis algoritmasının $j$. adımından sonra, her $k \le L$ için $T[k]$ elemanı, $a_1, \dots, a_j$ içindeki $k$ uzunluğundaki artan alt dizilerin en küçük son terimidir ve $L + 1$ uzunluğunda artan alt dizi yoktur. Dolayısıyla $T[1] < T[2] < \dots < T[L]$ olur ve çıktı $L$, bir en uzun artan alt dizinin uzunluğudur.
 :::
 

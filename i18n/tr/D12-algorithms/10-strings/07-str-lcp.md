@@ -1,7 +1,7 @@
 ---
 title: lcp dizisi
 source: content/D12-algorithms/10-strings/07-str-lcp.md
-source_hash: "40c5a2f1"
+source_hash: "d1b84d04"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Komşuları harf harf karşılaştırmak, $s = a^n$ örneğinde olduğu gibi, en
 
 $\mathrm{rank}[i] > 0$ olan her $i$ konumu için $h(i) = \mathrm{lcp}[\mathrm{rank}[i]]$ olsun. Bu, $s[i:]$ sonekiyle sıralamada hemen ondan önce gelen sonekin lcp değeridir. $\mathrm{rank}[i] = 0$ olduğunda $h(i) = 0$ olsun.
 
-::: theorem thm:str-kasai (lcp en çok bir azalır)
+::: theorem thm:str-kasai (lcp en çok bir azalır) {lean="none: this library has the lcp array, but not the bound that the lcp drops by at most one along the text"}
 $0 \le i < n - 1$ için $h(i + 1) \ge h(i) - 1$ olur. Bu yüzden aşağıdaki @alg:str-kasai algoritması lcp dizisini en çok $3n$ harf karşılaştırmasıyla, $O(n)$ adımda hesaplar.
 :::
 
@@ -70,7 +70,7 @@ Go testi, sonucu rastgele kelimeler üzerinde doğrudan bir hesapla karşılaşt
 
 lcp dizisi, bir kelimenin farklı faktörlerini sayar. Kaba kuvvetle sayım, $n(n + 1)/2$ faktörün hepsini bir kümeye koyar.
 
-::: proposition prop:str-distinct-substrings (Farklı alt dizgiler)
+::: proposition prop:str-distinct-substrings (Farklı alt dizgiler) {lean="none: the proof needs a bijection between the distinct substrings and the prefixes of the suffixes longer than the lcp, and it is long"}
 $n$ uzunluğundaki bir $s$ kelimesinin tam olarak $n(n + 1)/2 - \sum_{i} \mathrm{lcp}[i]$ tane farklı boş olmayan faktörü vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Galois genişlemeleri"
 source: content/T5-local-fields/05-extensions/08-lext-galois.md
-source_hash: "83397232"
+source_hash: "2f9da500"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $K$ ve $v$ önceki kısımdaki gibi olsun ve $L/K$, grubu $G$ olan sonlu bir Gal
 $$ \lvert x \rvert_{\sigma w} = \lvert \sigma^{-1}(x) \rvert_w . $$ {#eq:lext-action}
 Demek ki $\lvert \sigma(x) \rvert_{\sigma w} = \lvert x \rvert_w$'dir ve $\sigma$, $K_v$ üzerinde bir $L_w \to L_{\sigma w}$ izomorfizmasına genişler. $w$'nin [[decomposition-group|ayrışma grubu]] $D_w = \{\sigma \in G : \sigma w = w\}$'dir. Bir sayı cisminin bir asal ideali için bu, T2'deki gruptur (@def:ramk-decomposition).
 
-::: theorem thm:lext-decomposition (Galois grubu ve yerler)
+::: theorem thm:lext-decomposition (Galois grubu ve yerler) {lean="none: Mathlib has the transitive action on the primes over a prime, but not the action on places and the decomposition groups of completions"}
 $L/K$, grubu $G$ olan sonlu bir Galois genişlemesi ve $v$, $K$'nin aşikâr olmayan bir yeri olsun.
 
 1. $G$ grubu $v$'nin üstündeki yerleri geçişli olarak permüte eder.

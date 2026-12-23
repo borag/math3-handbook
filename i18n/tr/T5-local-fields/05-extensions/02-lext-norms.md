@@ -1,7 +1,7 @@
 ---
 title: "Bir vektör uzayı üzerindeki normlar"
 source: content/T5-local-fields/05-extensions/02-lext-norms.md
-source_hash: "12fa9820"
+source_hash: "4b02e9dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ \lVert (x, y) \rVert' = \max(\lvert x \rvert, 3\lvert x - y \rvert) , \qquad 
 $3$ modülündeki sınıfların $81$ kareye böldüğü $\frac13\mathbb{Z}_3 \times \frac13\mathbb{Z}_3$ karesi. Maksimum normunun birim yuvarı $\mathbb{Z}_3 \times \mathbb{Z}_3$'tür ve $9$ karesi vardır. $\lVert (x, y) \rVert'$ normunun birim yuvarı, $x \in \mathbb{Z}_3$ ve $x \equiv y \pmod 3$ olan $3$ kareden oluşur. Bu yuvar, maksimum normunun $3\mathbb{Z}_3 \times 3\mathbb{Z}_3$ yuvarını (sol alttaki kareyi) içerir.
 :::
 
-::: corollary cor:lext-unique (En çok bir genişleme)
+::: corollary cor:lext-unique (En çok bir genişleme) {lean="none: Mathlib has the uniqueness of the spectral norm among power-multiplicative norms, but not the form of the corollary for absolute values on any extension"}
 $K$ değerlemeli tam bir cisim ve $L$, $K$'nin sonlu bir genişlemesi olsun.
 
 1. $L$ üzerinde $K$'ninkini genişleten en çok bir mutlak değer vardır ve $L$ onun için tamdır.

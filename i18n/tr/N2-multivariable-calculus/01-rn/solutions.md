@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/01-rn/solutions.md
-source_hash: "2453efed"
+source_hash: "db0ada45"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rn-lines-planes
-1. Yön $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$ olur, bu yüzden doğru $(1 + t, 2 - 2t, 3 + t)$ noktalarının kümesidir. İlk düzlemde her $t$ için $(1 + t) + (2 - 2t) + (3 + t) = 6$ olur ve bu hiçbir zaman 3 değildir. Demek ki doğru düzlemi kesmez: yönü $(1, 1, 1)$ normal vektörüne ortogonaldir ve doğru $x + y + z = 6$ düzlemine paraleldir. İkinci düzlemde $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$ olur ve bu $t = -4$ için 3'tür. Böylece doğru ikinci düzlemi $(-3, 10, -1)$ noktasında keser.
+1. Yön $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$ olur, bu yüzden doğru $(1 + t, 2 - 2t, 3 + t)$ noktalarının kümesidir. İlk düzlemde her $t$ için $(1 + t) + (2 - 2t) + (3 + t) = 6$ olur ve bu hiçbir zaman 3 değildir. Demek ki doğru düzlemi kesmez: yönü $(1, 1, 1)$ normal vektörüne ortogonaldir ve doğru, paralel $x + y + z = 6$ düzleminin içindedir. İkinci düzlemde $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$ olur ve bu $t = -4$ için 3'tür. Böylece doğru ikinci düzlemi $(-3, 10, -1)$ noktasında keser.
 2. Düzlemdeki iki yön $(0, 1, 1) - (1, 1, 0) = (-1, 0, 1)$ ve $(1, 0, 1) - (1, 1, 0) = (0, -1, 1)$ olur. Bunların vektörel çarpımı $(1, 1, 1)$ olur ve $(1, 1, 0)$ noktası $1 + 1 + 0 = 2$ verir. Demek ki düzlem $x + y + z = 2$ olur ve üç nokta da bunu sağlar.
 3. Burada $\mathbf{a} = (1, -1, 2, -3, 1)$ ve $\lVert \mathbf{a} \rVert^2 = 16$ olur. Uzaklık $|0 - 8|/4 = 2$ olur ve dikmenin ayak noktası $\mathbf{0} + \tfrac{8}{16}\mathbf{a} = (\tfrac12, -\tfrac12, 1, -\tfrac32, \tfrac12)$ olur.
 :::

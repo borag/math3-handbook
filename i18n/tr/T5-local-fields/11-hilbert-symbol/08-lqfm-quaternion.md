@@ -1,7 +1,7 @@
 ---
 title: "Kuaterniyon cebirleri"
 source: content/T5-local-fields/11-hilbert-symbol/08-lqfm-quaternion.md
-source_hash: "413d8a56"
+source_hash: "0fc7fa24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Norm çarpımsaldır: $N(xy) = N(x)N(y)$ (@prop:csa-quaternion-norm). @prop:csa-
 
 $v = x_1i + x_2j + x_3ij$ olmak üzere bir $x_0 + v$ kuaterniyonunun *saf kısmı* $v$'dir. $x_0 = 0$ ise kuaterniyon *saftır*. Saf $v$ için $N(v) = -v^2$'dir.
 
-::: lemma lem:lqfm-quaternion-norm (Norm cebiri belirler)
+::: lemma lem:lqfm-quaternion-norm (Norm cebiri belirler) {lean="none: Mathlib has quaternion algebras, but not the link between their isomorphism and their norm forms"}
 $K$, karakteristiği $2$ olmayan bir cisim olsun. $K$ üzerindeki iki kuaterniyon cebiri, ancak ve ancak normları denk kuadratik formlarsa izomorftur.
 :::
 
@@ -22,7 +22,7 @@ $K$, karakteristiği $2$ olmayan bir cisim olsun. $K$ üzerindeki iki kuaterniyo
 *Normdan cebire.* $\mathsf A = \mathsf A_{a, b}$ ve $\mathsf A'$'nün normları denk olsun. $N_0$ ve $N_0'$, saf kuaterniyonların $V$ ve $V'$ uzayları üzerindeki normlar olsun. O zaman $N \cong \langle 1 \rangle \perp N_0$ ve $N' \cong \langle 1 \rangle \perp N_0'$'dür. @thm:lqfm-cancellation gereğince $N_0 \cong N_0'$'dür. Demek ki $N_0'(f(v)) = N_0(v)$ olan, birebir örten ve doğrusal bir $f : V \to V'$ dönüşümü vardır. $u = f(i)$ ve $w = f(j)$ koyun. O zaman $u^2 = -N_0'(u) = -N_0(i) = a$ ve aynı biçimde $w^2 = b$'dir. Şimdi $i$ ve $j$, $N_0$ için ortogonaldir, dolayısıyla $u$ ve $w$, $N_0'$ için ortogonaldir. Demek ki $N_0'(u + w) = N_0'(u) + N_0'(w)$, yani $(u + w)^2 = u^2 + w^2$'dir. Bu, $uw + wu = 0$ olduğunu söyler. @lem:csa-quaternion-maps gereğince $\varphi(i) = u$ ve $\varphi(j) = w$ olan bir $\varphi : \mathsf A_{a, b} \to \mathsf A'$ homomorfizması vardır. Çekirdeği bir idealdir ve $1$'i içermez. $\mathsf A_{a, b}$ basit olduğundan $\varphi$ birebirdir. İki cebirin de boyutu $4$'tür, dolayısıyla $\varphi$ bir izomorfizmadır.
 :::
 
-::: theorem thm:lqfm-quaternion (Bir yerel cisim üzerinde kuaterniyon cebirleri)
+::: theorem thm:lqfm-quaternion (Bir yerel cisim üzerinde kuaterniyon cebirleri) {lean="none: the proof needs the Hilbert symbol as a norm condition and the norm forms of quaternion algebras, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim olsun.
 
 1. $a, b \in K^\times$ için ancak ve ancak $(a, b) = 1$ ise $\mathsf A_{a, b} \cong M_2(K)$'dir.
@@ -53,7 +53,7 @@ $\mathbb{Q}_2$ üzerinde $(5, 2) = -1$ de geçerlidir. Demek ki $\mathsf A_{5, 2
 $D$ bölme cebirinin, derecesi $4$ olan bir cisim genişlemesi gibi, bir değerlemesi vardır. Onu görmek için iyi bir taban alıyoruz. $L = K(\sqrt\eta)$, uygun bir $\eta$ birimi için, dallanmamış kuadratik genişleme olsun. $K = \mathbb{Q}_2$ için $\eta = 5$ alıyoruz. @prop:lunr-norm-units gereğince $(\eta, \pi) = -1$'dir. Demek ki $D \cong \mathsf A_{\eta, \pi}$'dir. $x_0 + x_1i$ elemanları $L$'nin bir kopyasını oluşturur ve her $x \in D$, $\alpha, \beta \in L$ ile $x = \alpha + \beta j$'dir. Burada $\bar\alpha$ eşlenik olmak üzere $j\alpha = \bar\alpha j$ ve $j^2 = \pi$'dir. O zaman @eq:lqfm-quaternion-norm şöyle okunur:
 $$ N(\alpha + \beta j) = N_{L/K}(\alpha) - \pi N_{L/K}(\beta) . $$ {#eq:lqfm-norm-pair}
 
-::: proposition prop:lqfm-quaternion-valuation (Bölme cebirinin değerlemesi)
+::: proposition prop:lqfm-quaternion-valuation (Bölme cebirinin değerlemesi) {lean="none: the proof is long and is left to a later pass"}
 $D = \mathsf A_{\eta, \pi}$ yukarıdaki gibi olsun ve $x \in D$ için $w(0) = \infty$ olmak üzere $w(x) = v_K(N(x))$ olsun. O zaman
 $$ w(\alpha + \beta j) = \min\bigl( 2v_L(\alpha),\ 2v_L(\beta) + 1 \bigr) , $$ {#eq:lqfm-quaternion-valuation}
 ve bütün $x, y \in D$ için $w(xy) = w(x) + w(y)$ ve $w(x + y) \geq \min( w(x), w(y) )$'dir. $\mathcal{O}_D = \{ x : w(x) \geq 0 \}$ kümesi $\mathcal{O}_L \oplus \mathcal{O}_Lj$ halkasıdır. $w(x) \geq 1$ olan elemanlar $j\mathcal{O}_D$ idealidir ve $\mathcal{O}_D/j\mathcal{O}_D$, $q^2$ elemanlı cisimdir.
@@ -77,7 +77,7 @@ $\mathsf A_{5, 2}$'de $1, i, j, ij$'nin normları $1, -5, -2, 10$'dur. Demek ki,
 
 Bölüm 6'nın diliyle, $D$'nin $K$ üzerinde kalan sınıfı derecesi $2$, dallanma indeksi $2$'dir ve $2 \cdot 2 = 4$ onun boyutudur. $D$'de yeni olan $j\alpha = \bar\alpha j$ bağıntısıdır: $j$ ile eşleme, kalan sınıfı cismi üzerinde $c \mapsto c^q$ Frobenius dönüşümü olarak etki eder. Bir cisimde bu, birim dönüşümdür.
 
-::: corollary cor:lqfm-quaternion-fields (Bütün kuadratik genişlemeler tek bir cebirde)
+::: corollary cor:lqfm-quaternion-fields (Bütün kuadratik genişlemeler tek bir cebirde) {lean="none: the proof needs the uniqueness of the quaternion division algebra, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim, $D$ onun bölme cebiri olan kuaterniyon cebiri ve $c \in K^\times$ kare olmayan bir eleman olsun. O zaman $u^2 = c$ olan bir $u \in D$ vardır. Demek ki $D$, $K$'nin her kuadratik genişlemesinin bir kopyasını içerir.
 :::
 

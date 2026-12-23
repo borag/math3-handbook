@@ -1,14 +1,14 @@
 ---
 title: "İki uçtaki katsayılar"
 source: content/T5-local-fields/03-hensels-lemma/03-lhen-ends.md
-source_hash: "d4af5e9d"
+source_hash: "d1ef59ed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Tam bir cisim üzerinde, ortası büyük olan bir polinom çarpanlara ayrılmak zorundadır. Bu, @thm:lhen-factorization teoreminin doğrudan bir sonucudur ve Bölüm 5 mutlak değerlerin genişlemesini bunun üzerine kurar.
 
-::: corollary cor:lhen-ends (En büyük katsayı bir uçtadır)
+::: corollary cor:lhen-ends (En büyük katsayı bir uçtadır) {lean="none: the proof needs Hensel's lemma for factorizations, which Mathlib does not have"}
 $K$ tam olsun ve $f(x) = a_nx^n + \dots + a_1x + a_0 \in K[x]$ indirgenemez ve derecesi $n \geq 1$ olsun.
 
 1. $\lVert f \rVert = \max(\lvert a_0 \rvert, \lvert a_n \rvert)$.

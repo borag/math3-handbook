@@ -1,7 +1,7 @@
 ---
 title: Edmonds-Karp algoritması
 source: content/D12-algorithms/09-network-flows/05-flw-edmonds-karp.md
-source_hash: "387e8abe"
+source_hash: "d49d393b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ return d
 
 $d_f(v)$, $N_f$ içinde $s$'den $v$'ye olan uzaklık, yani bir yolun en az yay sayısı olsun. $s$, $v$'ye ulaşmıyorsa $d_f(v) = \infty$ olsun. Analiz tek bir lemmaya dayanır.
 
-::: lemma lem:flw-distances (Uzaklıklar hiçbir zaman azalmaz)
+::: lemma lem:flw-distances (Uzaklıklar hiçbir zaman azalmaz) {lean="none: the statement uses the shortest augmenting paths of the Edmonds-Karp algorithm, which this library has not stated yet"}
 $f'$, @alg:flw-edmonds-karp algoritmasının $f$ akışından yaptığı bir artırmadan sonraki akış olsun. O zaman her $v$ köşesi için $d_{f'}(v) \ge d_f(v)$ olur.
 :::
 
@@ -91,7 +91,7 @@ Sekiz köşeli ve on beş yaylı bir ağda, @alg:flw-edmonds-karp algoritmasın�
 
 Bir $P$ yolunun $(u, v)$ yayı, artık kapasitesi $P$'nin artık kapasitesi $\delta$'ya eşitse kritiktir. Her artırıcı yolun en az bir kritik yayı vardır ve artırmadan sonra kritik yaylarının artık kapasitesi, @prop:flw-augment gereğince 0 olur. Yani bunlar artık ağdan çıkar.
 
-::: theorem thm:flw-edmonds-karp (Edmonds ve Karp)
+::: theorem thm:flw-edmonds-karp (Edmonds ve Karp) {lean="none: the proof needs the distances in the residual network, which this library has not stated yet"}
 Kapasiteler hangi gerçek sayılar olursa olsun @alg:flw-edmonds-karp en çok $nm$ artırmadan sonra durur ve bir en büyük akış döndürür. Her köşe bir yay üzerindeyse $O(nm^2)$ adımda çalışır.
 :::
 

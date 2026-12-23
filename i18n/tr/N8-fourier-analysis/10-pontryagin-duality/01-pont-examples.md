@@ -1,7 +1,7 @@
 ---
 title: "Dört dönüşüm, ortak bir kalıp"
 source: content/N8-fourier-analysis/10-pontryagin-duality/01-pont-examples.md
-source_hash: "4f98641e"
+source_hash: "01882add"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Her dönüşüm, $f$'nin bir dalganın eşleniğiyle çarpımının integralini 
 | $\mathbb{Z}$ | $n$ | $e^{in\theta}$, $\theta$ çemberde | $\sum_{n} f(n) e^{-in\theta}$ |
 | $\mathbb{Z}/N\mathbb{Z}$ | $j$ | $e^{2\pi i jk/N}$, $k \in \mathbb{Z}/N\mathbb{Z}$ | $\sum_{j} f(j) e^{-2\pi i jk/N}$ |
 
-Son sütundaki integral ya da toplam, $f$ yerine bir $f(\cdot - h)$ ötelemesi konunca değişmez. Öndeki çarpan bir seçimdir. $\frac{1}{2\pi}$ ile bütün çemberin ölçüsü $1$ olur. Son satırda noktaları sayarız, Bölüm 9 ise ortalama alır.
+Her grupta $f$'nin integrali ya da toplamı, $f$ yerine bir $f(\cdot - h)$ ötelemesi konunca değişmez. Öndeki çarpan bir seçimdir. $\frac{1}{2\pi}$ ile bütün çemberin ölçüsü $1$ olur. Son satırda noktaları sayarız, Bölüm 9 ise ortalama alır.
 
 ::: example ex:pont-decay (Dört grup üzerinde bir fonksiyon)
 $0$'da bir tepesi olan bir fonksiyon alın.

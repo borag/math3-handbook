@@ -1,7 +1,7 @@
 ---
 title: Küpler için Stokes teoremi
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "0feab0e4"
+source_hash: "a8ac92b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $I^2$ birim karesi ve dört yüzü. $(i, \alpha)$ yüzü $t_i$ koordinatını $\
 
 ## Teorem
 
-::: theorem thm:stokes-cube (Küpler için Stokes teoremi)
+::: theorem thm:stokes-cube (Küpler için Stokes teoremi) {lean="none: the statement uses the boundary of a singular cube, which this library has not defined yet"}
 $k \ge 1$ olsun, $\omega$, $U$ üzerinde $C^1$ sınıfından bir $(k - 1)$-form olsun ve $c$, $U$ içinde tekil bir $k$-küp olsun. O zaman
 $$ \int_c d\omega = \int_{\partial c} \omega . $$ {#eq:df-stokes-cube}
 :::

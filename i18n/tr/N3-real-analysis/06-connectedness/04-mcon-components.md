@@ -1,7 +1,7 @@
 ---
 title: Bileşenler
 source: content/N3-real-analysis/06-connectedness/04-mcon-components.md
-source_hash: "c27c34d1"
+source_hash: "4f0978e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ $\varepsilon > 0$ olsun. Bir $X$ metrik uzayının her ε-bileşeni hem açık h
 $E$, $x$'in ε-bileşeni olsun. $y \in E$ ve $d(y, z) < \varepsilon$ ise, $x$'ten $y$'ye bir zincirin ardına $z$'yi eklemek $x$'ten $z$'ye bir zincir verir. Bu yüzden $B(y, \varepsilon) \subseteq E$ olur ve $E$ açıktır. $E$'nin tümleyeni diğer ε-bileşenlerin birleşimidir, bu yüzden açıktır ve $E$ kapalıdır. $X$ bağlantılıysa @prop:mcon-two-values gereğince $E = X$ olur.
 :::
 
-@thm:mcon-components teoreminin 3. maddesi gereğince her bileşen tek bir ε-bileşen içinde yer alır. Önermenin karşıtı geçersizdir. $\mathbb{Q}$'nun herhangi iki noktasını, her $\varepsilon$ için, uzunluğu $\varepsilon$'dan küçük rasyonel adımlarla bir ε-zinciri birleştirir, ama $\mathbb{Q}$ bağlantılı değildir. Kompakt uzaylar için karşıt geçerlidir (@exr:mcon-epsilon-chains).
+@thm:mcon-components teoreminin 1. maddesi gereğince her bileşen bağlantılıdır, bu yüzden önerme gereğince tek bir ε-bileşen içinde yer alır. Önermenin karşıtı geçersizdir. $\mathbb{Q}$'nun herhangi iki noktasını, her $\varepsilon$ için, uzunluğu $\varepsilon$'dan küçük rasyonel adımlarla bir ε-zinciri birleştirir, ama $\mathbb{Q}$ bağlantılı değildir. Kompakt uzaylar için karşıt geçerlidir (@exr:mcon-epsilon-chains).
 
 Bir program, sonlu bir nokta kümesinin ε-bileşenlerini hesaplayabilir. Küme, uzaklığı $\varepsilon$'dan küçük olan iki noktanın komşu olduğu bir çizgedir ve ε-bileşenler bu çizgenin bağlantılı parçalarıdır. Bir birleştir-bul ormanı, şimdiye kadar bulunan sınıfları tutar. Her sınıf bir ağaçtır ve kökü onu adlandırır.
 

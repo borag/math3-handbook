@@ -1,7 +1,7 @@
 ---
 title: "Bilgisayarla çarpanlara ayırma"
 source: content/T5-local-fields/03-hensels-lemma/08-lhen-computing.md
-source_hash: "700dfe3b"
+source_hash: "f5a60f86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $f \in \mathbb{Z}[x]$, çok katlı çarpanı olmayan monik bir polinom olsun. On
 $$ f = g_1g_2 \cdots g_r \qquad \text{şurada: } \mathbb{Z}_p[x] , $$ {#eq:lhen-local-factors}
 burada her $g_i$ indirgenemezdir. $\mathbb{Q}_p[x]$'te tek türlü çarpanlama gereğince $\mathbb{Z}$ üzerindeki her monik çarpan, bazı $g_i$'lerin çarpımıdır. $g_i$'leri $p^n$ modülünde biliyoruz. Bu, bir tam sayı katsayıyı bilmek için ne zaman yeterlidir?
 
-::: lemma lem:lhen-coefficient-bound (Bir çarpanın katsayılarının büyüklüğü)
+::: lemma lem:lhen-coefficient-bound (Bir çarpanın katsayılarının büyüklüğü) {lean="none: the proof needs bounds for the roots of a polynomial, which this library has not stated yet"}
 $f(x) = x^d + a_{d - 1}x^{d - 1} + \dots + a_0 \in \mathbb{Z}[x]$ ve $M = \max \lvert a_i \rvert$ olsun. O zaman $f$'nin $\mathbb{Z}$ üzerindeki her monik çarpanının her katsayısının mutlak değeri, çarpanın derecesi en az $1$ ise, $(M + 2)^d$'den küçüktür.
 :::
 

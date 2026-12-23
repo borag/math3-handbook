@@ -1,7 +1,7 @@
 ---
 title: "Uysal genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "6584e386"
+source_hash: "f54bf6ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $K$ ayrık bir değerlemeyle tam olsun ve kalan sınıfı cisminin karakteristi�
 
 Kısaca *uysal* deriz. Her dallanmamış genişleme uysaldır. Uysal olmayan bir genişlemeye *vahşi* denir ve Bölüm 7 onun ne kadar vahşi olduğunu ölçer.
 
-::: theorem thm:lunr-tame (Tam dallanan uysal genişlemeler)
+::: theorem thm:lunr-tame (Tam dallanan uysal genişlemeler) {lean="none: the proof is long and is left to a later pass"}
 $K$ ayrık bir değerlemeyle tam olsun ve $e \geq 1$, kalan sınıfı cisminin karakteristiğine bölünmesin.
 
 1. $K$'nin her $\pi'$ yerel üreteci ve $x^e - \pi'$'nün her $\Pi$ kökü için $K(\Pi)$ cismi $K$ üzerinde $e$ dereceli tam dallanan bir genişlemedir.
@@ -28,7 +28,7 @@ $$ L = K(\Pi) , \qquad \Pi^e = \pi' . $$ {#eq:lunr-tame}
 
 Sözle: yerel üreteci, $e$-inci kuvveti $K$'de oluncaya kadar bir esas birim çarpanıyla değiştiriyoruz. Bu işe yarar, çünkü her esas birimin bir $e$-inci kökü vardır. $p \mid e$ için bu yanlıştır ve bu yüzden teorem de orada yanlıştır: $\mathbb{Q}_2(\sqrt3)$'ü bir yerel üretecin karekökü üretmez.
 
-::: corollary cor:lunr-tame-count (Uysal genişlemelerin sayısı)
+::: corollary cor:lunr-tame-count (Uysal genişlemelerin sayısı) {lean="none: the proof needs the description of the tame extensions by roots of uniformizers, which this library has not stated yet"}
 $K$, $k = \mathbb{F}_q$ olan bir yerel cisim ve $e$, $q$ ile aralarında asal olsun. $g = \gcd(e, q - 1)$ koyun. $e$ dereceli tam dallanan genişlemeler, $K$ üzerinde izomorfizmaya göre $g$ sınıf oluşturur. Her sınıf $\bar K$'nin $\frac eg$ alt cisminden oluşur, dolayısıyla toplam $e$ alt cisim vardır.
 :::
 
@@ -44,7 +44,7 @@ Burada $e = 3$, $q = 2$ ve $g = 1$'dir. Demek ki $\mathbb{Q}_2$'nin bütün tam 
 
 ## Galois grubu
 
-::: proposition prop:lunr-tame-group (İki üreteç ve bir bağıntı)
+::: proposition prop:lunr-tame-group (İki üreteç ve bir bağıntı) {lean="none: the proof needs the description of the tame extensions by roots of uniformizers, which this library has not stated yet"}
 $K$, $k = \mathbb{F}_q$ olan bir yerel cisim ve $L/K$, $e = e(L/K)$ ve $f = f(L/K)$ olan sonlu uysal bir Galois genişlemesi olsun. $I = \operatorname{Gal}(L/L_0)$ ve $\Pi$, $L$'nin bir yerel üreteci olsun.
 
 1. $\frac{\sigma(\Pi)}\Pi$'nin $\ell^\times$'teki sınıfı bütün $\Pi$ yerel üreteçleri için aynıdır. Bu sınıf birebir bir $\theta \colon I \to \ell^\times$ homomorfizması verir. Demek ki $I$, mertebesi $e$ olan devirli bir gruptur ve $e$, $q^f - 1$'i böler.
@@ -82,7 +82,7 @@ $p \equiv 3 \pmod 4$ ise $\mathbb{Q}_p(i)$, $2$ dereceli dallanmamış bir geni�
 
 Sonlu uysal genişlemelerin de ortak bir birleşimi vardır.
 
-::: proposition prop:lunr-maximal-tame (Maksimal uysal genişleme)
+::: proposition prop:lunr-maximal-tame (Maksimal uysal genişleme) {lean="none: the proof needs the description of the tame extensions by roots of uniformizers, which this library has not stated yet"}
 $K$, bir $\pi$ yerel üreteci olan bir yerel cisim olsun. $K$'nin $\bar K$'deki her sonlu uysal genişlemesi, $p \nmid m$ ve $m \mid q^r - 1$ olan bir $K_r(\sqrt[m]\pi)$ cisminin içindedir. Bu cisimler $K$ üzerinde uysal ve Galois'dır. Demek ki bütün sonlu uysal genişlemelerin birleşimi şu cisimdir:
 $$ K^{ur}(\sqrt[m]\pi \text{, şu koşulu sağlayan bütün } m \text{ için: } p \nmid m) . $$ {#eq:lunr-maximal-tame}
 :::

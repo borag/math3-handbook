@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F3-set-theory/05-ordinal-arithmetic/solutions.md
-source_hash: "410e2ec5"
+source_hash: "4fa8cec3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:oar-addition
 1. $2 + \omega = \omega$, $\omega + 2$ zaten normal biçimdedir ve $(\omega + 2) + \omega = \omega + (2 + \omega) = \omega \cdot 2$.
 2. Örneğin $\alpha = \omega + 1$ ve $\beta = \omega + 2$: hem $\alpha + \omega$ hem $\beta + \omega$, $\omega \cdot 2$ olur. $n \ge 1$ olmak üzere birbirinden farklı herhangi iki $\omega \cdot n + k$ ve $\omega \cdot n + k'$ ordinali aynı biçimde işe yarar.
-3. $\omega$'nın ilk kopyasını $[0, \tfrac{1}{2})$ içinde $1 - \tfrac{1}{n + 1}$ noktalarına, ikincisini $[\tfrac{1}{2}, 1)$ içine çizin. İkinci kopyanın ilk noktası olan $(1, 0)$ noktasının altında ilk kopyanın tamamı vardır ve hemen altında hiçbir nokta yoktur. Bu nokta $\omega$ ordinalini gösterir.
+3. $\omega$'nın ilk kopyasını $[0, \tfrac{1}{2})$ içinde $\tfrac{1}{2} \bigl( 1 - \tfrac{1}{n + 1} \bigr)$ noktalarına, ikincisini $[\tfrac{1}{2}, 1)$ içine çizin. İkinci kopyanın ilk noktası olan $(1, 0)$ noktasının altında ilk kopyanın tamamı vardır ve hemen altında hiçbir nokta yoktur. Bu nokta $\omega$ ordinalini gösterir.
 :::
 
 ::: answer chk:oar-multiplication

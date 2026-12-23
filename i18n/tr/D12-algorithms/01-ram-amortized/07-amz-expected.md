@@ -1,7 +1,7 @@
 ---
 title: Beklenen maliyet
 source: content/D12-algorithms/01-ram-amortized/07-amz-expected.md
-source_hash: "440fb0df"
+source_hash: "7982340a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Bu bölümdeki amortize sınırlar her işlem dizisi için geçerlidir. Beklenen
 
 Farklı sayılardan oluşan $a_1, \dots, a_n$ dizisinin bir rekoru, $a_1, \dots, a_{k-1}$ terimlerinin hepsinden büyük olan bir $a_k$ terimidir. $a_1$ terimi her zaman bir rekordur. 3 1 4 5 2 dizisinin rekorları 3, 4 ve 5'tir. Sayım tek bir olguya dayanır: $a_k$ terimi, ancak ve ancak ilk $k$ terimin en büyüğüyse bir rekordur.
 
-::: theorem thm:amz-records (Rastgele bir permütasyonun rekorları)
+::: theorem thm:amz-records (Rastgele bir permütasyonun rekorları) {lean="none: the proof needs the probability that the k-th entry of a random permutation is a record, which this library has not stated yet"}
 $a_1, \dots, a_n$, $n$ farklı sayının düzgün rastgele bir sıralaması olsun. Beklenen rekor sayısı $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$ harmonik sayısıdır ve bu yüzden $\ln(n+1)$ ile $1 + \ln n$ arasındadır.
 :::
 

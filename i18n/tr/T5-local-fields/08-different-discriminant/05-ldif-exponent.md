@@ -1,14 +1,14 @@
 ---
 title: "Hangi üsler olabilir?"
 source: content/T5-local-fields/08-different-discriminant/05-ldif-exponent.md
-source_hash: "d54dcb26"
+source_hash: "e4a81bf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bundan sonra $\ell/k$ ayrılabilir olsun. $e$ verilmişse $d(L/K)$ üssü serbest değildir. Her şeyin bir polinomun katsayılarından okunabildiği tam dallanan durumla başlıyoruz.
 
-::: proposition prop:ldif-eisenstein (Bir Eisenstein polinomundan üs)
+::: proposition prop:ldif-eisenstein (Bir Eisenstein polinomundan üs) {lean="none: the proof is long and is left to a later pass"}
 $L/K$, derecesi $n$ olan, tam dallanan ayrılabilir bir genişleme olsun ve $a_n = 1$ olmak üzere $g(x) = \sum_{i = 0}^n a_ix^i$, bir $\Pi$ yerel üretecinin minimal polinomu olsun. O zaman
 $$ d(L/K) = \min_{1 \leq i \leq n} v_L(ia_i\Pi^{i - 1}) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:ldif-eisenstein}
 :::

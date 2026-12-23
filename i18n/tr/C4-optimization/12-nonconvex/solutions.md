@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C4-optimization/12-nonconvex/solutions.md
-source_hash: "a8b21254"
+source_hash: "7f4c1eaa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Dönüşüm $g(x, y) = (x - \frac18 x, y - \frac18 (y^3 - y))$'dir ve $Dg = I - 
 :::
 
 ::: answer chk:ncvx-hard
-Birinci matris her $x$ için $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ verir, dolayısıyla pozitif yarı tanımlıdır ve kopozitiftir. İkincisi $x_1^2 - 6x_1x_2 + x_2^2$ verir; bu, $x = (1, 1)$'de $-4$'tür, dolayısıyla kopozitif değildir. Piyavskii algoritması için $f(0) = f(1) = \frac12$'dir ve iki değerlendirmeden sonraki testere dişi $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$'tir. @eq:ncvx-sawtooth-min gereğince en alçak noktası $x = \frac12$'dir ve orada $\ell_2 = \frac12 - 1 = -\frac12$'dir. Üçüncü nokta, $f = 0$ olan $\frac12$'dir. Şimdi @eq:ncvx-sawtooth-min gereğince iki aralığın da en küçük değeri $0 - \frac12 = -\frac14$'tür ve $0 - (-\frac14)$ farkı her küçük $\varepsilon$ için $\varepsilon$'dan büyüktür. Yöntem, minimum noktasını bulmuş olduğu hâlde sürer: $f$'nin eğiminin iki katı olan $L = 2$ ile koniler grafiğin altında kalır.
+Birinci matris her $x$ için $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ verir, dolayısıyla pozitif yarı tanımlıdır ve kopozitiftir. İkincisi $x_1^2 - 6x_1x_2 + x_2^2$ verir; bu, $x = (1, 1)$'de $-4$'tür, dolayısıyla kopozitif değildir. Piyavskii algoritması için $f(0) = f(1) = \frac12$'dir ve iki değerlendirmeden sonraki testere dişi $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$'tir. @eq:ncvx-sawtooth-min gereğince en alçak noktası $x = \frac12$'dir ve orada $\ell_2 = \frac12 - 1 = -\frac12$'dir. Üçüncü nokta, $f = 0$ olan $\frac12$'dir. Şimdi @eq:ncvx-sawtooth-min gereğince iki aralığın da en küçük değeri $\frac14 - \frac12 = -\frac14$'tür ve $0 - (-\frac14)$ farkı her küçük $\varepsilon$ için $\varepsilon$'dan büyüktür. Yöntem, minimum noktasını bulmuş olduğu hâlde sürer: $f$'nin eğiminin iki katı olan $L = 2$ ile koniler grafiğin altında kalır.
 :::
 
 ::: answer chk:ncvx-benign

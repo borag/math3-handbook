@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: cinsi bir olan eğriler"
 source: content/T5-local-fields/12-hasse-minkowski/10-lhmk-link-t4.md
-source_hash: "5c51509b"
+source_hash: "dcbed37d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Pürüzsüz projektif modeli [[genus-one-curve|cinsi bir olan bir eğridir]]. T4
 
 T4 böyle eğrilerle, bir eliptik eğrinin rasyonel noktalarını hesaplarken karşılaşır. $C$'ye ait olan eliptik eğriyi görmenin doğrudan bir yolu vardır.
 
-::: proposition prop:lhmk-covering (Bir eliptik eğriye bir dönüşüm)
+::: proposition prop:lhmk-covering (Bir eliptik eğriye bir dönüşüm) {lean="none: Mathlib has elliptic curves, but not the map from this curve to the elliptic curve"}
 $E$, $Y^2 = X^3 - 68X$ eliptik eğrisi olsun. $X = 2x^2$, $Y = 4xy$ formülleri $C$'den $E$'ye bir dönüşüm tanımlar. $K$, karakteristiği $0$ olan bir cisim ve $X \neq 0$ ile $(X, Y) \in E(K)$ olsun. Bu nokta, ancak ve ancak $X$, $K$'deki bir karenin iki katıysa $C(K)$'nin bir noktasının görüntüsüdür.
 :::
 

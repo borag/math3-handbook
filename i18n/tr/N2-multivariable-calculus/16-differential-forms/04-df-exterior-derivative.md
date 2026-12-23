@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "eb184933"
+source_hash: "59f8e2e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $\mathbb{R}^3$ üzerinde her dereceden formlar (üst satır) ve bunlara karşıl
 
 ## İki kural
 
-::: proposition prop:df-d-product (Çarpım kuralı)
+::: proposition prop:df-d-product (Çarpım kuralı) {lean="none: the statement uses the wedge product of forms, which this library has not defined yet"}
 $\alpha$ bir $k$-form ve $\beta$ bir $l$-form olsun; ikisi de $U$ üzerinde $C^1$ sınıfından olsun. O zaman
 $$ d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^k \, \alpha \wedge d\beta . $$ {#eq:df-d-product}
 :::

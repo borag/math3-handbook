@@ -1,7 +1,7 @@
 ---
 title: NP-zor ve NP-tam problemler
 source: content/D12-algorithms/11-np-reductions/05-npc-complete.md
-source_hash: "f4e36777"
+source_hash: "6ffa1cd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ for v := range h {
 return c
 ```
 
-::: theorem thm:npc-search-decision (Klik için arama karar problemine indirgenir)
+::: theorem thm:npc-search-decision (Klik için arama karar problemine indirgenir) {lean="none: the statement counts the calls to a decision procedure, and this library has no model of such calls yet"}
 @alg:npc-search-clique en çok $n + 1$ kez $D$'yi çağırır. $G$ çizgesi $k$ köşeli bir klik içeriyorsa algoritma bir tane döndürür. Dolayısıyla CLIQUE P içindeyse $k$ köşeli bir klik polinom zamanda bulunabilir.
 :::
 

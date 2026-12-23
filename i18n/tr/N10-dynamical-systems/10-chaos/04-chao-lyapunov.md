@@ -1,7 +1,7 @@
 ---
 title: Lyapunov üsleri
 source: content/N10-dynamical-systems/10-chaos/04-chao-lyapunov.md
-source_hash: "d945622d"
+source_hash: "a05b7df3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Testler fonksiyonu üç dönüşüm üzerinde kontrol eder. Kedi dönüşümünd
 
 Bir akış için $DF$ yerine akışın türevi alınır. Bu türev, N4'teki varyasyonel denklemi çözüm boyunca sağlar. `LyapunovFlow` sistemi ve varyasyonel denklemini Runge-Kutta yöntemiyle birlikte integre eder ve her $\tau$ adımda bir QR adımı atar. $h = 0.005$ ve $4000$ zamanı için Lorenz sisteminin üsleri şunlardır:
 $$ \lambda_1 = 0.908 , \qquad \lambda_2 = -0.0001 , \qquad \lambda_3 = -14.5745 . $$
-Daha kısa çalıştırmalar ya da daha büyük bir adım $\lambda_1$'i $0.90$ ile $0.91$ arasında oynatır, bu yüzden yalnızca ilk iki ondalık basamağı kesindir. Ortadaki üs akışın yönüne aittir. Bu yön boyunca aynı çözümün iki noktası ne yaklaşır ne uzaklaşır, bu yüzden üs $0$'dır. Toplam $-13.6667$'dir. Bu, Liouville formülünün gerektirdiği gibi, vektör alanının diverjansı $-(\sigma + 1 + \beta) = -\frac{41}{3}$ değeridir. Birinci üse göre $10^{-8}$'lik bir hata yaklaşık $\log(10^8)/0.908 = 20$ zaman biriminde $1$'e ulaşmalıdır. @fig:chao-opening içindeki resimde bu süre $32$'dir: üs uzun bir ortalamadır ve bir çözümün kısa bir parçası boyunca uzatma ondan çok farklı olabilir.
+Daha kısa çalıştırmalar ya da daha büyük bir adım $\lambda_1$'i $0.90$ ile $0.91$ arasında oynatır, bu yüzden yalnızca ilk ondalık basamağı kesindir. Ortadaki üs akışın yönüne aittir. Bu yön boyunca aynı çözümün iki noktası ne yaklaşır ne uzaklaşır, bu yüzden üs $0$'dır. Toplam $-13.6667$'dir. Bu, Liouville formülünün gerektirdiği gibi, vektör alanının diverjansı $-(\sigma + 1 + \beta) = -\frac{41}{3}$ değeridir. Birinci üse göre $10^{-8}$'lik bir hata yaklaşık $\log(10^8)/0.908 = 20$ zaman biriminde $1$'e ulaşmalıdır. @fig:chao-opening içindeki resimde bu süre $32$'dir: üs uzun bir ortalamadır ve bir çözümün kısa bir parçası boyunca uzatma ondan çok farklı olabilir.
 
 ::: check chk:chao-lyapunov
 1. $f_\mu$'nün $p_\mu = 1 - 1/\mu$ sabit noktasının üssünü ve bu üssün $0$ olduğu parametreleri bulun.

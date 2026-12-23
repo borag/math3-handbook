@@ -1,14 +1,14 @@
 ---
 title: "Hilbert formülü"
 source: content/T5-local-fields/08-different-discriminant/04-ldif-hilbert.md
-source_hash: "bd91fcdc"
+source_hash: "36d959ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $L/K$, grubu $G$ olan bir Galois genişlemesidir ve $\ell/k$ ayrılabilirdir. O zaman $\mathcal{O}_L$'nin bir $x$ üretecinin eşlenikleri $\sigma(x)$ elemanlarıdır ve Bölüm 7'de $\sigma(x) - x$'in değerlemesinin bir adı vardır: bu, $i_G(\sigma)$ sayısıdır.
 
-::: theorem thm:ldif-hilbert (Hilbert formülü)
+::: theorem thm:ldif-hilbert (Hilbert formülü) {lean="none: the proof needs one generator for the ring of integers, which this library has not stated yet"}
 $L/K$, kalan sınıfı cismi genişlemesi ayrılabilir olan sonlu bir Galois genişlemesi olsun. O zaman
 $$ d(L/K) = \sum_{\sigma \neq 1} i_G(\sigma) = \sum_{i = 0}^\infty \bigl( \lvert G_i \rvert - 1 \bigr) . $$ {#eq:ldif-hilbert}
 :::
@@ -36,7 +36,7 @@ $\mathbb{Q}_3(\zeta_9)$ için ve $x^3 - 3$'ün $\mathbb{Q}_3$ üzerindeki parça
 
 Galois olmayan bir cismin dallanma grupları yoktur. Ama bir Galois genişlemesinin içindeyse formül yine de yardımcı olur.
 
-::: corollary cor:ldif-subfield (Alt cisimler)
+::: corollary cor:ldif-subfield (Alt cisimler) {lean="none: the proof needs Hilbert's formula, which this library has not stated yet"}
 $H$, $G$'nin sabit cismi $M$ olan bir alt grubu olsun. O zaman
 $$ d(L/M) = \sum_{\sigma \in H,\, \sigma \neq 1} i_G(\sigma) , \qquad e(L/M)\,d(M/K) = \sum_{\sigma \notin H} i_G(\sigma) . $$ {#eq:ldif-subfield}
 :::
@@ -53,7 +53,7 @@ $L$, $x^3 - 2$'nin $\mathbb{Q}_3$ üzerindeki parçalanma cismi ve $M = \mathbb{
 
 $L$'yi büyütürsek $d(L/K)$ sayısı büyür; $v_L$'nin değişmesi bile buna yeter. $e$'ye bölüyoruz: $v_K$, $L$ üzerinde $K$'ninkini genişleten değerleme olsun. $\mathfrak{D}_{L/K}$'nin üreteçlerinin değerlemesi $v_K(\mathfrak{D}_{L/K}) = \frac{d(L/K)}e$'dir.
 
-::: corollary cor:ldif-upper (Üst numaralamada Hilbert formülü)
+::: corollary cor:ldif-upper (Üst numaralamada Hilbert formülü) {lean="none: the proof needs Hilbert's formula and Herbrand's theorem, which this library has not stated yet"}
 Şu geçerlidir:
 $$ v_K(\mathfrak{D}_{L/K}) = \int_{-1}^\infty \Bigl( 1 - \frac1{\lvert G^v \rvert} \Bigr) dv . $$ {#eq:ldif-upper}
 :::

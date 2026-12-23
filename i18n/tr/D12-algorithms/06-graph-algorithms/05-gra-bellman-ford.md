@@ -1,7 +1,7 @@
 ---
 title: En kısa yollar ve negatif yaylar
 source: content/D12-algorithms/06-graph-algorithms/05-gra-bellman-ford.md
-source_hash: "c65332d7"
+source_hash: "ba55f81a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ func (g *Digraph) BellmanFord(s int) (dist, parent []int, ok bool) {
 }
 ```
 
-::: theorem thm:gra-bellman-ford (Bellman-Ford algoritması doğrudur)
+::: theorem thm:gra-bellman-ford (Bellman-Ford algoritması doğrudur) {lean="none: this library has relaxation, but not the passes of the Bellman-Ford algorithm"}
 $G$ çizgesinin $n$ köşesi, $m$ yayı ve ağırlıkları olsun ve $s$ bir köşe olsun. $s$'den hiçbir negatif döngüye ulaşılamıyorsa @alg:gra-bellman-ford her $v$ köşesi için $D(v) = \delta(s, v)$ döndürür ve ebeveynler en kısa yolları verir. $s$'den negatif bir döngüye ulaşılabiliyorsa algoritma bunu bildirir. Algoritma $O(n(n + m))$ adım sürer.
 :::
 

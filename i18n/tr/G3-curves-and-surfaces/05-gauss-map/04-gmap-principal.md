@@ -1,7 +1,7 @@
 ---
 title: Asli eğrilikler
 source: content/G3-curves-and-surfaces/05-gauss-map/04-gmap-principal.md
-source_hash: "ecb88886"
+source_hash: "3f8ad42a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $S$ yüzeyinin bir $\mathbf{p}$ noktası, $k_1 = k_2$ olduğunda bir **göbek no
 ::: lean def:gmap-umbilical
 :::
 
-Bir düzlemin bütün noktaları $k = 0$ ile göbek noktasıdır. $r$ yarıçaplı bir kürenin bütün noktaları $k = \pm 1/r$ ile göbek noktasıdır. Silindirin göbek noktası yoktur. Üç ekseni farklı bir elipsoidin tam dört göbek noktası vardır (@exr:gmap-ellipsoid-umbilics); bir sonraki kısımda @fig:gmap-lines-curvature içindeki resim onları gösterir. Göbek noktasından başka noktası olmayan bağlantılı yüzeyler yalnızca düzlem ve küredir.
+Bir düzlemin bütün noktaları $k = 0$ ile göbek noktasıdır. $r$ yarıçaplı bir kürenin bütün noktaları $k = \pm 1/r$ ile göbek noktasıdır. Silindirin göbek noktası yoktur. Üç ekseni farklı bir elipsoidin tam dört göbek noktası vardır (@exr:gmap-ellipsoid-umbilics); bir sonraki kısımda @fig:gmap-lines-curvature içindeki resim onları gösterir. Göbek noktasından başka noktası olmayan bağlantılı yüzeyler yalnızca düzlemlerin ve kürelerin bağlantılı açık parçalarıdır.
 
 ::: theorem thm:gmap-umbilical (Göbek noktalarından oluşan yüzeyler)
 Bağlantılı bir regüler $S$ yüzeyinin bütün noktaları göbek noktasıysa $S$ bir düzlemin ya da bir kürenin içinde kalır.

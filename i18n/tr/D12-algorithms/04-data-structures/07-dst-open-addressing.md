@@ -1,7 +1,7 @@
 ---
 title: Açık adresleme
 source: content/D12-algorithms/04-data-structures/07-dst-open-addressing.md
-source_hash: "b94ca6f0"
+source_hash: "ef3d3eb8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ func (t *ProbeTable) Delete(k uint64) bool {
 
 Analiz bir model kullanır, tıpkı zincirlemenin basit düzgün özetlemeyi kullanması gibi. [Düzgün özetleme]{.idx} altında her anahtarın yoklama dizisi, gözlerin düzgün rastgele bir permütasyonudur ve diğer anahtarların dizilerinden bağımsızdır. @fig:dst-probes içindeki simülasyonlarda çift özetleme bu modeli izler, doğrusal yoklama izlemez.
 
-::: theorem thm:dst-open-addressing (Açık adreslemede beklenen yoklamalar)
+::: theorem thm:dst-open-addressing (Açık adreslemede beklenen yoklamalar) {lean="none: the statement uses uniform hashing on the probe sequences, which this library has not stated yet"}
 Düzgün özetleme altında, $m$ gözlü bir tablo $n$ anahtar tutsun, $\alpha = n/m < 1$ olsun ve işaret bulunmasın. Tabloda olmayan bir anahtarın araması beklenen değerde en çok $1/(1 - \alpha)$ yoklama yapar. Yeni bir anahtarın eklenmesi de öyle.
 :::
 

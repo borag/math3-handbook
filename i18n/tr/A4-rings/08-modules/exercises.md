@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/A4-rings/08-modules/exercises.md
-source_hash: "d0b0e9b0"
+source_hash: "46eb8093"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -122,6 +122,6 @@ Her $0 \to N \to M \to P \to 0$ kısa tam dizisi parçalanıyorsa $R$-modül $P$
 ## Konuşalım
 
 - Bir vektör uzayının tabanı vardır ve alt uzaylarının tümleyenleri vardır. $\mathbb{Z}$ üzerinde bir modülün ikisi de olmayabilir. Bir arkadaşınızla, A1'deki hangi ispatların sıfırdan farklı bir skalere bölmeyi kullandığını ve hangilerinin $\mathbb{Z}$ üzerinde de işlediğini tartışın.
-- Rank teoremi $R$'den bir $R/\mathfrak{m}$ cismine geçer. Aynı fikrin $\mathbb{Z}/4$ ile $\mathbb{Z}/2 \oplus \mathbb{Z}/2$'yi $2\mathbb{Z}$ modülünde neden ayırt edemediğini ve bunu başka hangi aracın yapabildiğini bir arkadaşınıza açıklayın.
+- Rank teoremi $R$'den bir $R/\mathfrak{m}$ cismine geçer. Aynı fikrin $\mathbb{Z}/4$ ile $\mathbb{Z}/2$'yi $2\mathbb{Z}$ modülünde neden ayırt edemediğini ve bunu başka hangi aracın yapabildiğini bir arkadaşınıza açıklayın.
 - Benzer matrisler izomorf modüller verir: $V_A \cong V_B$. Bunun “$A$ ve $B$ benzer mi?” sorusunu modüllerle ilgili bir soruya nasıl dönüştürdüğünü konuşun.
 - Küçük bir proje: $30$'a kadar her $n$ için $\mathbb{Z}/n \oplus \mathbb{Z}/n$'nin alt modüllerini bir taramayla sayın ve sayıları $n$'nin bölenlerinin sayısıyla karşılaştırın.

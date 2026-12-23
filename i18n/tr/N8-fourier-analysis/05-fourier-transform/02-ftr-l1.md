@@ -1,12 +1,12 @@
 ---
 title: "İntegrallenebilir bir fonksiyonun dönüşümü"
 source: content/N8-fourier-analysis/05-fourier-transform/02-ftr-l1.md
-source_hash: "53569f7f"
+source_hash: "c57bf9be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-Çember üzerinde integrallenebilir bir fonksiyonun katsayıları, ortalamasıyla sınırlıdır ve $0$'a yakınsar (@thm:fser-riemann-lebesgue). $\mathbb{R}^n$ üzerinde de aynısı geçerlidir; bir dizinin yerini burada düzgün süreklilik alır. $\lVert f \rVert_1 = \int_{\mathbb{R}^n} |f|$ yazarız.
+Çember üzerinde integrallenebilir bir fonksiyonun katsayıları, mutlak değerinin ortalamasıyla sınırlıdır ve $0$'a yakınsar (@thm:fser-riemann-lebesgue). $\mathbb{R}^n$ üzerinde de aynısı geçerlidir; bir dizinin yerini burada düzgün süreklilik alır. $\lVert f \rVert_1 = \int_{\mathbb{R}^n} |f|$ yazarız.
 
 ::: theorem thm:ftr-riemann-lebesgue (Riemann-Lebesgue lemması)
 $f \in L^1(\mathbb{R}^n)$ olsun. O zaman her $\xi$ için $|\hat f(\xi)| \le \lVert f \rVert_1$ olur, $\hat f$ fonksiyonu $\mathbb{R}^n$ üzerinde düzgün süreklidir ve $|\xi| \to \infty$ iken $\hat f(\xi) \to 0$ olur.

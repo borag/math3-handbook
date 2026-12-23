@@ -1,7 +1,7 @@
 ---
 title: Ortalamalar
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/02-php-averages.md
-source_hash: "49032ce5"
+source_hash: "f3871cc5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Bir hücrede bir problem vardır ve bu problem hem erkek-ağır hem erkek-hafif 
 @prop:php-common-problem ispatındaki 21 kız ve 21 erkeğin tablosu. Gölgeli bir hücre, en az üç erkeğin çözdüğü bir problemi tutar. Her satırın en az 11 gölgeli hücreye ihtiyacı vardır ve bu durumda bir sütunda ortalama yalnızca 10 beyaz hücre vardır. Her sütunun, üç kızın çözdüğü problemlerin bulunduğu en az 11 hücreye ihtiyacı vardır ve bunlar beyaz olmalıdır.
 :::
 
-Resim sayımı gösteriyor. Satırların sayımı tablonun yarısından fazlasının gölgeli olduğunu, sütunların sayımı yarısından fazlasının beyaz olduğunu gösterir. 21 sayısı tam yetecek kadar büyüktür, hiç payı yoktur: bir satırın hafif problemlerine $2 \cdot 6 = 12$ hücre ayrılınca en az $21 - 10 = 11$ hücre kalır ve $11 > 21/2$ olur.
+Resim sayımı gösteriyor. Satırların sayımı tablonun yarısından fazlasının gölgeli olduğunu, sütunların sayımı yarısından fazlasının beyaz olduğunu gösterir. 21 sayısı tam yetecek kadar büyüktür, hiç payı yoktur: bir satırın hafif problemlerine en çok $5 \cdot 2 = 10$ hücre ayrılınca en az $21 - 10 = 11$ hücre kalır ve $11 > 21/2$ olur.
 
 İspat doğrudan ortalama almadı. Her satırda küçük bir güvercin yuvası adımıyla bir alt sınır buldu: ikişer erkeği kapsayan altı problem yalnızca on iki erkeği kapsar. Sonra sınırları satırlar üzerinden topladı. Yerel bir sayımın toplanması biçimindeki bu yapı, Bölüm 6'daki iki yoldan saymada geri döner.
 

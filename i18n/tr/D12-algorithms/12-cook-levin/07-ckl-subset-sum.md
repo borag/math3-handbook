@@ -1,7 +1,7 @@
 ---
 title: Alt küme toplamı, sırt çantası ve parçalama
 source: content/D12-algorithms/12-cook-levin/07-ckl-subset-sum.md
-source_hash: "eaf29f5c"
+source_hash: "f87bbf33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Diğer bütün basamaklar 0'dır. Her basamakta en çok beş sayının basamağ�
 $C_1 = (x_1 \vee \neg x_2 \vee x_3)$ ve $C_2 = (\neg x_1 \vee x_2 \vee x_3)$ için sayılar; her değişken ve her tümce için bir basamak. $x_1 = x_2 = 1$ ve $x_3 = 0$ için vurgulanan satırlar, dört aylak sayıyla birlikte, 11133 hedefini verecek biçimde toplanır.
 :::
 
-::: theorem thm:ckl-subset-sum (Alt küme toplamı NP-tamdır)
+::: theorem thm:ckl-subset-sum (Alt küme toplamı NP-tamdır) {lean="none: the proof is a reduction from 3-SAT with numbers written digit by digit, and it is long"}
 $\varphi$ ancak ve ancak yukarıdaki sayıların bazılarının toplamı $t$ ise sağlanabilirdir. Dolayısıyla SUBSET-SUM NP-tamdır.
 :::
 
@@ -75,7 +75,7 @@ Bu bölümdeki diğer problemler, içlerindeki bütün sayılar küçükken de N
 
 $a_1, \dots, a_k$ pozitif tam sayılarının toplamları eşit olan iki kümeye ayrılıp ayrılamayacağını soran probleme **parçalama problemi** (partition problem) denir.
 
-::: corollary cor:ckl-knapsack-partition (Sırt çantası ve parçalama)
+::: corollary cor:ckl-knapsack-partition (Sırt çantası ve parçalama) {lean="none: the proof needs the NP-completeness of subset sum, which this library has not stated yet"}
 [[knapsack-problem|Sırt çantası probleminin]] (@def:dyp-knapsack) karar biçimi, yani “değeri en az $V$ olan uygun bir küme var mı?” sorusu, ve PARTITION NP-tamdır.
 :::
 

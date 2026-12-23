@@ -1,7 +1,7 @@
 ---
 title: Yığınlar ve yığın sıralaması
 source: content/D12-algorithms/02-sorting-selection/02-srt-heapsort.md
-source_hash: "31dc695b"
+source_hash: "a52f2585"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ func SiftDown(a []int, i, n int) int {
 
 Bir yaprak kendi başına bir yığındır ve $\lfloor n/2 \rfloor, \dots, n - 1$ konumları yapraktır, çünkü orada $2i + 1 \ge n$'dir. $\lfloor n/2 \rfloor - 1, \dots, 1, 0$ konumlarında bu sırayla aşağı kaydırma yapmak her diziyi bir yığına çevirir. $i$ konumundaki çağrıdan önce, $i$'den büyük bütün konumların alt ağaçları yığındır ve bunlar $i$'nin çocuklarını da içerir. 0 konumundaki çağrıdan sonra bütün dizi bir yığındır. Alttan yukarıya doğru bu yöntem Floyd'a [@floyd1964] aittir ve büyüyen bir yığına $n$ ekleme yapmaktan daha hızlıdır.
 
-::: proposition prop:srt-build-heap (Doğrusal zamanda yığın kurmak)
+::: proposition prop:srt-build-heap (Doğrusal zamanda yığın kurmak) {lean="none: this library has heaps as a property of an array, but not the program that builds a heap with a count of its comparisons"}
 Alttan yukarıya kurma, $n$ anahtarlı bir diziyi en çok $2(n - 1)$ karşılaştırmayla bir ikili yığına çevirir.
 :::
 
@@ -131,7 +131,7 @@ func Heapsort(a []int) int {
 }
 ```
 
-::: theorem thm:srt-heapsort (Yığın sıralaması)
+::: theorem thm:srt-heapsort (Yığın sıralaması) {lean="none: this library has not stated heapsort as a program with a count of its comparisons"}
 Yığın sıralaması $n$ anahtarı yerinde, en çok $2(n - 1)(\lfloor \log_2 n \rfloor + 1)$ karşılaştırmayla sıralar. Yani en kötü durumda $O(n \log n)$ adımda çalışır.
 :::
 

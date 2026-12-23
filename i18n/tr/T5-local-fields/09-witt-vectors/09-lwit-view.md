@@ -1,7 +1,7 @@
 ---
 title: "Bir bakış: p-adik sayılardan p karakteristiği"
 source: content/T5-local-fields/09-witt-vectors/09-lwit-view.md
-source_hash: "9eb129a5"
+source_hash: "81cf3842"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $W$, $p$ karakteristiğinden $0$ karakteristiğine götürür. Bir geri dönüş
 $$ x = (x^{(0)}, x^{(1)}, x^{(2)}, \ldots) , \qquad x^{(m)} \in \mathcal{O} , \quad (x^{(m + 1)})^p = x^{(m)} . $$ {#eq:lwit-tilt}
 Demek ki $x$, bir $x^{(0)}$ elemanıdır; onunla birlikte bir $p$-inci kökü, bu kökün bir $p$-inci kökü seçilmiştir ve bu böyle devam eder.
 
-::: proposition prop:lwit-tilt ($\mathbb{C}_p$'den mükemmel bir halka)
+::: proposition prop:lwit-tilt ($\mathbb{C}_p$'den mükemmel bir halka) {lean="none: Mathlib has the tilt of a ring with its valuation, but not its identification with the ring of the book for the complex p-adic numbers"}
 Şu işlemlerle
 $$ (xy)^{(m)} = x^{(m)}y^{(m)} , \qquad (x + y)^{(m)} = \lim_{j \to \infty} (x^{(m + j)} + y^{(m + j)})^{p^j} $$ {#eq:lwit-tilt-sum}
 $R$ bir tamlık bölgesi ve karakteristiği $p$ olan mükemmel bir halkadır. $\lvert x \rvert = \lvert x^{(0)} \rvert$ fonksiyonu $\lvert xy \rvert = \lvert x \rvert\lvert y \rvert$ ve $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$'yi sağlar. $R \to \mathcal{O}/p\mathcal{O}$, $x \mapsto x^{(0)} + p\mathcal{O}$ dönüşümü örten bir halka homomorfizmasıdır.

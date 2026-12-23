@@ -1,7 +1,7 @@
 ---
 title: Yamalardan oluşan yüzeyler
 source: content/N2-multivariable-calculus/15-stokes-gauss/03-sg-stokes-surface.md
-source_hash: "260e4547"
+source_hash: "5a2f755f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Dört yamaya bölünmüş bir yüzey. Her yamanın sınır eğrisi, yamanın bir
 
 Götürme olabilmesi için yamaların yönlendirmeleri birbirine uymalıdır. Bunun için yönlendirilmiş bir yüzeye ve kenarında yönlendirmeye uyan bir yöne ihtiyaç vardır.
 
-::: definition def:sg-induced-orientation (Sınırın indüklenmiş yönlendirmesi)
+::: definition def:sg-induced-orientation (Sınırın indüklenmiş yönlendirmesi) {lean="none: the definition uses a vector that points into a curved surface, which this library has not defined yet"}
 $S$, $\mathbf{n}$ yönlendirmesine sahip bir yüzey olsun. Kenarı $\partial S$, sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olsun. Eğrinin $\mathbf{v} \ne \mathbf{0}$ hız vektörüne sahip olduğu $\partial S$ üzerindeki her $\mathbf{p}$ noktasında $\mathbf{n}(\mathbf{p}) \times \mathbf{v}$ vektörü $S$'nin içine bakıyorsa, bu eğriler üzerindeki yöne **indüklenmiş yönlendirme** (induced orientation) denir. Bu yönle birlikte kenarı $\partial S$ ile gösteririz.
 :::
 
 $\mathbf{n} = \mathbf{e}_3$ olan $xy$-düzlemi için $\mathbf{e}_3 \times \mathbf{v} = (-v_2, v_1, 0)$ vektörü, $\mathbf{v}$'nin saat yönünün tersine çeyrek tur döndürülmüşüdür. Bu durumda tanım, @def:positively-oriented-boundary ile aynıdır. Bir dikdörtgen üzerindeki ve $\mathbf{n} = \mathbf{N}/\lVert \mathbf{N} \rVert$ olan bir yama için indüklenmiş yönlendirme, @sec:sg-stokes-patch kısmındaki sınır eğrisinin yönüdür. Sözle: başınız $\mathbf{n}$ yönünde olacak biçimde $\partial S$ boyunca yürüyün, yüzey solunuzda kalır. $\mathbf{n}$ yerine $-\mathbf{n}$ alırsak $\partial S$'nin yönü de değişir ve Stokes formülünün iki tarafının da işareti değişir.
 
-::: theorem thm:stokes-surface (Stokes teoremi)
+::: theorem thm:stokes-surface (Stokes teoremi) {lean="none: the statement uses surfaces made of several patches and the induced orientation, which this library has not defined yet"}
 $S$, yalnızca kenarları boyunca buluşan sonlu sayıda $C^2$ sınıfından regüler yamadan oluşan, $\mathbf{n}$ yönlendirmesine sahip kompakt ve yönlendirilmiş bir yüzey olsun. Kenarı $\partial S$, indüklenmiş yönlendirmeyle, sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olsun. $\mathbf{F}$, $S$'yi içeren bir açık küme üzerinde $C^1$ sınıfından olsun. O zaman şu eşitlik geçerlidir:
 $$ \oint_{\partial S} \mathbf{F} \cdot d\mathbf{r} = \iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} . $$ {#eq:sg-stokes}
 :::

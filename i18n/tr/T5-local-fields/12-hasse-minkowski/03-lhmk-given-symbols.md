@@ -1,14 +1,14 @@
 ---
 title: "Sembolleri verilen bir sayı"
 source: content/T5-local-fields/12-hasse-minkowski/03-lhmk-given-symbols.md
-source_hash: "3721cbed"
+source_hash: "93cd3f14"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Teoremin dört değişken için olan ispatında, sabit tutulan bazı sayılarla sembolü her yerde verilmiş olan bir $x$ rasyonel sayısı gerekecektir. $\mathbb{Q}_v$ yerel cismi, $v$'de hangi işaretleri istediğimizi söyler. Bütün yerler için aynı anda geçerli olan ortak bir $x$ var mıdır? Çarpım formülü bir engeldir. Bunun biricik engel olduğu ortaya çıkar.
 
-::: theorem thm:lhmk-given-symbols (Verilen semboller)
+::: theorem thm:lhmk-given-symbols (Verilen semboller) {lean="none: the proof needs the product formula for the Hilbert symbol, which this library has not stated yet"}
 $a_1, \dots, a_m \in \mathbb{Q}^\times$ olsun ve her $i = 1, \dots, m$ ve her $v$ yeri için $s_{i,v} \in \{1, -1\}$ bir işaret olsun. Şu eşitlikleri sağlayan bir $x \in \mathbb{Q}^\times$,
 $$ (a_i, x)_v = s_{i,v} \qquad \text{şunların hepsi için: } i \text{ ve } v $$ {#eq:lhmk-given-symbols}
 ancak ve ancak şu üç koşul geçerliyse vardır:
@@ -50,7 +50,7 @@ $m = 1$ ve $a_1 = 3$ olsun. Ancak ve ancak $v = 5$ ve $v = 7$ için $(3, x)_v = 
 Demek ki $3X^2 + 385Y^2 = Z^2$'nin, $\mathbb{Q}_5$ ve $\mathbb{Q}_7$ dışında bütün $\mathbb{Q}_v$ cisimlerinde bir sıfırı vardır.
 :::
 
-::: corollary cor:lhmk-even-sets (Eleman sayısı çift sayı olan her küme ortaya çıkar)
+::: corollary cor:lhmk-even-sets (Eleman sayısı çift sayı olan her küme ortaya çıkar) {lean="none: the proof needs the theorem on given symbols, which this library has not stated yet"}
 $B$, $\mathbb{Q}$'nun yerlerinin, eleman sayısı çift sayı olan sonlu bir kümesi olsun. $\mathbb{Q}$ üzerinde rankı $3$ olan, $v \in B$ için $\mathbb{Q}_v$'de hiçbir sıfırı olmayan ve öteki bütün $v$'ler için bir sıfırı olan bir form vardır.
 :::
 

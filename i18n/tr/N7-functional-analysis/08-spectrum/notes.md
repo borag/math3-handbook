@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N7-functional-analysis/08-spectrum/notes.md
-source_hash: "4fdaadc6"
+source_hash: "b41f55aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ Bölüm 9, kompakt bir operatörün spektrumunun sayılabilir olduğunu, $0$'dan
 
 ## Başka kitaplar
 
-[@brezis2011, Bölüm 6] sınırlı bir operatörün spektrumunu, öz-eşlenik bir operatörün, kuadratik formunun en küçük değeri ile en büyük değeri arasındaki spektrumunu ve kompakt öz-eşlenik operatörler için spektral teoremi işler.
+[@brezis2011, Bölüm 6] sınırlı bir operatörün spektrumunu, öz-eşlenik bir operatörün, kuadratik formunun infimumu ile supremumu arasındaki spektrumunu ve kompakt öz-eşlenik operatörler için spektral teoremi işler.
 
 Mathlib'de Hilbert uzayları arasındaki sınırlı bir operatörün eşleniği `ContinuousLinearMap.adjoint`'tir [@mathlib2026]. Bir cebirin bir elemanının spektrumu `spectrum`'dur; `resolventSet` ve `resolvent` de vardır. Spektrum `spectrum.isCompact` gereğince kompakttır ve `spectrum.subset_closedBall_norm` gereğince $\lVert a \rVert$ yarıçaplı kapalı diskin içindedir. Rezolventin türevi `spectrum.hasDerivAt_resolvent_const_left`'tir. Karmaşık bir Banach cebirinde spektrum, Kısım 8.7'deki gibi Liouville teoremiyle ispatlanan `spectrum.nonempty` gereğince boş değildir. Spektral yarıçap `spectralRadius`, Gelfand formülü ise `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`'tur. Bir Hilbert uzayı üzerindeki öz-eşlenik bir operatör gibi, bir C*-cebirinin öz-eşlenik bir elemanı için `IsSelfAdjoint.mem_spectrum_eq_re`, spektrumun noktalarının gerçek olduğunu söyler.

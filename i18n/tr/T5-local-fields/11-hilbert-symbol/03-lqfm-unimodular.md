@@ -1,14 +1,14 @@
 ---
 title: "Sonlu cisimler ve birim formlar"
 source: content/T5-local-fields/11-hilbert-symbol/03-lqfm-unimodular.md
-source_hash: "5d3b06f3"
+source_hash: "766f3e3e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{R}$ ve $\mathbb{C}$'den sonra en kolay cisimlerle başlıyoruz. $k$, $q$ elemanlı sonlu bir cisim ve $q$ tek sayı olsun. Kareler, $k^\times$'in indeksi $2$ olan bir alt grubunu oluşturur. Demek ki $k^\times/k^{\times 2}$'nin iki sınıfı vardır.
 
-::: proposition prop:lqfm-finite (Sonlu bir cisim üzerinde kuadratik formlar)
+::: proposition prop:lqfm-finite (Sonlu bir cisim üzerinde kuadratik formlar) {lean="none: Mathlib has no classification of quadratic forms over a finite field"}
 $k$, eleman sayısı $q$ tek sayı olan sonlu bir cisim olsun.
 
 1. Rankı en az $2$ olan, dejenere olmayan her form evrenseldir.
@@ -32,7 +32,7 @@ $K$, $k$ kalan sınıfı cisminin eleman sayısı $q$ tek sayı olan bir yerel c
 $$ Q(x) = \sum_{i, j} s_{ij}x_ix_j , \qquad s_{ij} = s_{ji} \in \mathcal{O}_K , \qquad \det(s_{ij}) \in U_K . $$ {#eq:lqfm-unit-form}
 Kitaplar böyle bir forma *unimodüler* der. $P$, elemanları $\mathcal{O}_K$'de ve determinantı bir birim olan bir matris olmak üzere $Q'(x) = Q(Px)$ ise iki $Q$ ve $Q'$ birim formunun $\mathcal{O}_K$ *üzerinde* denk olduğunu söylüyoruz. O zaman $\det(s_{ij}') = \det(P)^2\det(s_{ij})$'dir. Demek ki determinantın $U_K/U_K^2$'deki sınıfı bir değişmezdir. Ona yine $d(Q)$ diyoruz. Katsayıları $\pi$ modülünde indirgersek $k$ üzerinde dejenere olmayan bir $\bar Q$ formu elde ederiz.
 
-::: proposition prop:lqfm-unimodular (Birim formlar)
+::: proposition prop:lqfm-unimodular (Birim formlar) {lean="none: the proof needs Hensel's lemma for forms over the ring of integers, which this library has not stated yet"}
 $K$, kalan sınıfı cisminin eleman sayısı tek sayı olan bir yerel cisim ve $Q$, rankı $n \geq 1$ olan bir birim form olsun.
 
 1. $Q$, $\mathcal{O}_K$ üzerinde, $d(Q)$ sınıfındaki bir $d$ birimi ile $\langle 1, \dots, 1, d \rangle$'ye denktir. İki birim form $\mathcal{O}_K$ üzerinde ancak ve ancak rankları ve diskriminantları aynıysa denktir. Her rank için iki sınıf vardır.
@@ -57,7 +57,7 @@ Madde 4, hiçbir sıfırın olmadığı $n = 1$ için ve iki tarafta da bir sıf
 
 $K$ üzerindeki köşegen bir formun elemanları, $u$'lar birim olmak üzere $\pi^mu$'dur ve $\pi^m$'deki kareler çıkarılabilir. Demek ki $K$ üzerindeki her form iki birim formdan oluşur.
 
-::: corollary cor:lqfm-two-parts (İki birim form belirler)
+::: corollary cor:lqfm-two-parts (İki birim form belirler) {lean="none: the proof needs the unit forms, which this library has not stated yet"}
 $K$, kalan sınıfı cisminin eleman sayısı tek sayı olan bir yerel cisim olsun. $K$ üzerinde dejenere olmayan her form, köşegen $Q_0$ ve $Q_1$ birim formlarıyla $Q_0 \perp \pi Q_1$'e denktir. Bu form ancak ve ancak $\bar Q_0$ ya da $\bar Q_1$, $k$ üzerinde izotropsa izotroptur. Demek ki rankı en az $5$ olan her form izotroptur.
 :::
 

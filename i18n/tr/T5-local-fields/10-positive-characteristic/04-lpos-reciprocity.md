@@ -1,7 +1,7 @@
 ---
 title: "Polinomlar için karşılıklılık"
 source: content/T5-local-fields/10-positive-characteristic/04-lpos-reciprocity.md
-source_hash: "cc09fbf2"
+source_hash: "1c35801e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \left(\frac cb\right) = \chi(c)^{\deg b} \qquad (c \in \mathbb{F}_q^\times) ,
 
 ## Yasa
 
-::: theorem thm:lpos-reciprocity (Polinomlar için karşılıklılık yasası)
+::: theorem thm:lpos-reciprocity (Polinomlar için karşılıklılık yasası) {lean="none: Mathlib has quadratic reciprocity only for the integers"}
 $q$ tek sayı olsun ve $P$ ve $Q$, $\mathbb{F}_q[t]$'deki farklı monik indirgenemez polinomlar olsun. O zaman şu geçerlidir:
 $$ \left(\frac PQ\right)\left(\frac QP\right) = (-1)^{\frac{q - 1}2\deg P\deg Q} . $$ {#eq:lpos-reciprocity}
 :::
@@ -42,7 +42,7 @@ Demek ki iki sembol $(-1)^{\frac{q - 1}2\deg P\deg Q}$ çarpanıyla ayrılır. B
 
 Buna **polinomlar için karşılıklılık yasası** (reciprocity law for polynomials) denir. $\mathbb{Z}$'de işaret $(-1)^{\frac{p - 1}2 \cdot \frac{\ell - 1}2}$'dir (@thm:rcp-reciprocity). $\frac{p - 1}2$ sayısının yerini $\frac{q - 1}2\deg P$ alır ve $2$ modülünde bu, $\frac{\lvert P \rvert - 1}2$'dir. Demek ki iki yasa aynı biçimdedir, ama $\mathbb{Z}$ için ispatların hiçbiri bu kadar kısa değildir.
 
-::: corollary cor:lpos-jacobi (Bütün monik polinomlar için karşılıklılık)
+::: corollary cor:lpos-jacobi (Bütün monik polinomlar için karşılıklılık) {lean="none: the proof needs the reciprocity law for polynomials, which this library has not stated yet"}
 $a, b \in A$ monik ve ortak çarpansız olsun. O zaman $\left(\frac ab\right)\left(\frac ba\right) = (-1)^{\frac{q - 1}2\deg a\deg b}$'dir.
 :::
 

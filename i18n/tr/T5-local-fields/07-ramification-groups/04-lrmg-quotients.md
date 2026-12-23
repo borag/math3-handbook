@@ -1,14 +1,14 @@
 ---
 title: "Bölüm grupları"
 source: content/T5-local-fields/07-ramification-groups/04-lrmg-quotients.md
-source_hash: "72a0b1fd"
+source_hash: "01572f1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Dallanma gruplarının zinciri, $L$'nin birimlerinin filtrasyonunun bir parçasının bir kopyasıdır. Dönüşüm $\sigma \mapsto \frac{\sigma(\Pi)}\Pi$'dir. @prop:lunr-tame-group önermesinde onu uysal genişlemeler için kullandık ve orada $\Pi$ modülündeki sınıfa bakmak yetti. Şimdi bütün düzeylerden geçiyoruz. $U_L^{(0)} = U_L$, $U_L/U_L^{(1)} \cong \ell^\times$ ve $i \geq 1$ için $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ olduğunu hatırlayın (@prop:lcdv-filtration).
 
-::: theorem thm:lrmg-quotients (Zincirin bölüm grupları)
+::: theorem thm:lrmg-quotients (Zincirin bölüm grupları) {lean="none: the proof is long and is left to a later pass"}
 Her $i \geq 0$ için
 $$ \theta_i \colon G_i/G_{i + 1} \to U_L^{(i)}/U_L^{(i + 1)} , \qquad \sigma \mapsto \frac{\sigma(\Pi)}\Pi , $$ {#eq:lrmg-theta}
 dönüşümü birebir bir homomorfizmadır. $\Pi$ yerel üretecinin seçimine bağlı değildir. Demek ki $G_0/G_1$, $\ell^\times$'in bir alt grubuna izomorftur ve $i \geq 1$ için $G_i/G_{i + 1}$ grubu, toplamsal $\ell$ grubunun bir alt grubuna izomorftur.
@@ -28,7 +28,7 @@ $\tau(\Pi)$ elemanı bir yerel üreteçtir. Demek ki birinci çarpanın sınıf�
 
 $i \geq 1$ için $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ izomorfizması $1 + a\Pi^i$'nin sınıfını $a$'nın sınıfına gönderir. Bu, $\Pi$'ye bağlıdır. $\theta_i(\sigma) \in \ell$ yazdığımızda bir yerel üreteç seçmiş oluruz.
 
-::: corollary cor:lrmg-structure (Mertebeler)
+::: corollary cor:lrmg-structure (Mertebeler) {lean="none: the proof needs the injections of the quotients of the chain into the unit groups, which this library has not stated yet"}
 $p$, $k$'nin karakteristiği olsun.
 
 1. $p = 0$ ise $G_1 = 1$'dir ve $G_0$ devirlidir.
@@ -46,7 +46,7 @@ $p = 0$ ise toplamsal $\ell$ grubunun $0$'dan başka sonlu alt grubu yoktur. Dem
 
 O hâlde $G_0/G_1$'in mertebesi $e$'nin $p$ ile aralarında asal olan kısmıdır, $G_1$'in mertebesi ise $e$'deki $p$ kuvvetidir.
 
-::: corollary cor:lrmg-solvable (Bir yerel cisim üzerindeki Galois grupları çözülebilirdir)
+::: corollary cor:lrmg-solvable (Bir yerel cisim üzerindeki Galois grupları çözülebilirdir) {lean="none: the proof needs the structure of the ramification groups, which this library has not stated yet"}
 $K$ bir yerel cisim olsun. O zaman $K$'nin her sonlu Galois genişlemesinin Galois grubu bir [[solvable-group|çözülebilir gruptur]].
 :::
 

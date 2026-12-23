@@ -1,7 +1,7 @@
 ---
 title: "Formüller"
 source: content/T5-local-fields/11-hilbert-symbol/05-lqfm-formulas.md
-source_hash: "3caef909"
+source_hash: "ab286569"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bunlar yalnızca $u$'nun $8$ modülündeki sınıfına bağlıdır:
 
 $e$'nin değeri $\{1, 5\}$ alt grubu üzerinde $0$, onun dışında $1$'dir. $o$'nun değeri $\{1, 7\}$ alt grubu üzerinde $0$, onun dışında $1$'dir. İki alt grubun da indeksi $2$'dir. Demek ki $2$ modülünde $e(uw) = e(u) + e(w)$ ve $o(uw) = o(u) + o(w)$'dir.
 
-::: theorem thm:lqfm-formulas (Hilbert sembolü için formüller)
+::: theorem thm:lqfm-formulas (Hilbert sembolü için formüller) {lean="none: the proof needs the square classes of a local field, which this library has not stated yet"}
 1. $K$, kalan sınıfı cisminin eleman sayısı $q$ tek sayı olan bir yerel cisim olsun. $\alpha, \beta \in \mathbb{Z}$ ve $u, w$ birimleriyle $a = \pi^\alpha u$ ve $b = \pi^\beta w$ olsun. O zaman
 $$ (a, b) = (-1)^{\alpha\beta\frac{q - 1}2} \left( \frac u\pi \right)^\beta \left( \frac w\pi \right)^\alpha . $$ {#eq:lqfm-odd}
 2. $K = \mathbb{Q}_2$ olsun ve $u, w \in \mathbb{Z}_2^\times$ birimleriyle $a = 2^\alpha u$ ve $b = 2^\beta w$ olsun. O zaman
@@ -85,7 +85,7 @@ Genel olarak $(a, a)$, $1$ değildir. Doğru kurallar $(a, -a) = 1$ ve $(a, a) =
 
 $\mathbb{Q}_p$ için Bölüm 7'nin teoremi gerekmez. Formüller karelerden bulunabilir ve sembolün çarpımsal olduğunu gösterirler.
 
-::: proposition prop:lqfm-direct ($\mathbb{Q}_p$ için doğrudan bir ispat)
+::: proposition prop:lqfm-direct ($\mathbb{Q}_p$ için doğrudan bir ispat) {lean="none: the proof needs the unit forms and the squares of the p-adic numbers, which this library has not stated yet"}
 $q$'su tek sayı olan bir yerel cisim için @eq:lqfm-odd formülü ve $\mathbb{Q}_2$ için @eq:lqfm-two formülü, @prop:lqfm-norm, @prop:lqfm-unimodular ve karelerin betimlemesinden çıkar. $\mathbb{Q}_p$ için bu betimleme @prop:padl-squares önermesidir. Formüller, bu cisimler için @thm:lqfm-symbol teoreminin iddiasını gerektirir.
 :::
 

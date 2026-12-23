@@ -1,7 +1,7 @@
 ---
 title: Kutu ve temel cisimler için Gauss teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "03f05097"
+source_hash: "e48fdda7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Kutular, dört yüzlüler, yuvarlar ve dolu silindirler temel cisimlerdir. $a$ y
 $xy$-düzleminin bir $D$ diski üzerinde, aşağıda $\varphi$'nin grafiği ile yukarıda $\psi$'nin grafiği arasında kalan bir cisim. Dış normal üstte yukarı, altta aşağı, düşey yan duvarda yana doğrudur. Düşey bir doğru parçası cisme alttan girer, üstten çıkar.
 :::
 
-::: theorem thm:gauss-elementary (Temel cisim için Gauss teoremi)
+::: theorem thm:gauss-elementary (Temel cisim için Gauss teoremi) {lean="none: the proof needs flux integrals over the curved faces of an elementary solid, and it is long"}
 $E$ bir temel cisim olsun ve $\mathbf{F}$, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{\partial E} \mathbf{F} \cdot d\mathbf{S} = \iiint_E \operatorname{div} \mathbf{F} \, dV , $$ {#eq:sg-gauss}
 burada $\partial E$ üzerinde dış normal alınır.

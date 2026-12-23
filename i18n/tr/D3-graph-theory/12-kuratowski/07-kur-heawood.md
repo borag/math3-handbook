@@ -1,12 +1,12 @@
 ---
 title: Yüzeyler üzerindeki çizgeler
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "632faf6b"
+source_hash: "da0fccab"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Düzlemsel olmayan bir çizge, simit gibi başka bir yüzeyde yine de kesişmesiz çizilebilir. Bu tür yüzeylerdeki boyamalar için P. J. Heawood 1890'da bir sınır buldu [@heawood1890] ve küre dışındaki her yüzeyde bu sınır kesin cevaptır. Bu kısım yüzeyler üzerindeki çizimleri kombinatoryal bir nesneyle, döndürme sistemiyle anlatır. Tanımların ötesinde topoloji gerektirmez.
+Düzlemsel olmayan bir çizge, simit gibi başka bir yüzeyde yine de kesişmesiz çizilebilir. Bu tür yüzeylerdeki boyamalar için P. J. Heawood 1890'da bir sınır buldu [@heawood1890]. Klein şişesi dışındaki her kapalı yüzeyde bu sınır kesin cevaptır; Klein şişesinde sınır 7 verir, ama 6 renk yeter. Küre için sınır dört renk teoremidir ve Heawood'un argümanı bu teoremi ispatlamaz. Bu kısım yüzeyler üzerindeki çizimleri kombinatoryal bir nesneyle, döndürme sistemiyle anlatır. Tanımların ötesinde topoloji gerektirmez.
 
 ## Döndürme sistemleri
 
@@ -100,7 +100,7 @@ $$ (h - 1)\, n \le 2m \le 6n - 12 + 12 g , \qquad \text{yani} \qquad h - 7 \le \
 Buradan $h^2 - 7h + 12 \le 12 g$, yani $(h - 3)(h - 4) \le 12 g$ ve $h \le H(g)$ çıkar.
 :::
 
-$g = 0$ için son adım bozulur, çünkü $12 g - 12 < 0$'dır ve $H(0) = 4$ sınırı dört renk teoremidir. Yani küre, Heawood'un argümanının gerçeğe ulaşmadığı tek yüzeydir.
+$g = 0$ için son adım bozulur, çünkü $12 g - 12 < 0$'dır ve $H(0) = 4$ sınırı dört renk teoremidir. Yani $g$ kulplu küreler arasında, Heawood'un argümanının gerçeğe ulaşmadığı tek durum $g = 0$ durumudur.
 
 ::: corollary cor:kur-k7-torus (Simitte yedi renk) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Simit üzerindeki çizgeler 7-boyanabilirdir ve $K_7$ simit üzerinde durur.

@@ -1,7 +1,7 @@
 ---
 title: Akışlara daha fazla indirgeme
 source: content/D12-algorithms/09-network-flows/07-flw-applications.md
-source_hash: "3b83dbaf"
+source_hash: "b4d55d33"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Akışlardan hiç söz etmeyen birçok problem, küçük bir kurgudan sonra bir 
 
 Yönlü bir çizgede $s$'den $t$'ye, hiçbir yayı ortak olmayan kaç yol vardır? Ve hiç yol kalmaması için kaç yayın bozulması gerekir? K. Menger 1927'de bu iki sayının eşit olduğunu, teoremin köşeler için olan biçiminde ispatladı [@menger1927]. D3, Bölüm 1 teoremi ayrıt sayısı üzerinden tümevarımla ispatlar. Burada teorem, birim kapasiteli akışlardan çıkar.
 
-::: theorem thm:flw-menger-arcs (Yaylar için Menger teoremi)
+::: theorem thm:flw-menger-arcs (Yaylar için Menger teoremi) {lean="none: the proof needs integral flows and their decomposition into paths, which this library has not stated yet"}
 $s$ ve $t$, yönlü bir $G$ çizgesinin iki farklı köşesi olsun. $s$'den $t$'ye giden ve ikişer ikişer hiçbir yayı ortak olmayan yolların en büyük sayısı, kaldırıldıklarında $s$'den $t$'ye hiç yol bırakmayan yayların en küçük sayısına eşittir.
 :::
 
@@ -65,7 +65,7 @@ Bir firma, kârları $10, 7, 1, 3$ olan dört proje, $P_1, \dots, P_4$ yürüteb
 
 Kaynağı $s$, her proje ve her araç için birer köşesi ve kuyusu $t$ olan bir ağ kurun. Ağın, kapasitesi $p_i$ kârı olan bir $(s, P_i)$ yayı, kapasitesi $c_j$ maliyeti olan bir $(T_j, t)$ yayı ve $P_i$ projesi $T_j$ aracına ihtiyaç duyduğunda kapasitesi $\infty$ olan bir $(P_i, T_j)$ yayı vardır. Uygulamada $\infty$, $\sum_i p_i$'den büyük herhangi bir sayıdır.
 
-::: proposition prop:flw-project-selection (Bir en küçük kesimle proje seçimi)
+::: proposition prop:flw-project-selection (Bir en küçük kesimle proje seçimi) {lean="none: the statement uses the network of a project selection problem, which this library has not stated yet"}
 $P = \sum_i p_i$ olsun. Bir proje kümesinin net kârının en büyük değeri, bir en küçük $(S, T)$ kesimi için $P - c(S, T)$'ye eşittir ve $S$ içindeki projeler en iyi bir küme oluşturur.
 :::
 

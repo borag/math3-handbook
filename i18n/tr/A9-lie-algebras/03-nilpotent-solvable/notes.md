@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/A9-lie-algebras/03-nilpotent-solvable/notes.md
-source_hash: "4c27a2d7"
+source_hash: "db6a09e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Jacobson, Engel teoremine, nilpotent dönüşümlerden oluşan zayıf kapalı k�
 
 ## Buradan nereye
 
-Bölüm 4, çözülebilirliği ve yarı basitliği $\operatorname{tr}(xy)$ iz formuyla test eden Cartan ölçütlerini verir. Bunlardan biri, karakteristik $0$ iken $L$'nin ancak ve ancak Killing formu dejenere değilse yarı basit olduğunu söyler ve ispat @prop:nsol-no-abelian önermesini kullanır. Bölüm 5, her yarı basit cebirin basit ideallerin bir direkt toplamı olduğunu gösterir, tam indirgenebilirlik üzerine Weyl teoremini ispatlar ve Levi teoremine geri döner. Bölüm 6 Cartan alt cebirlerini kurar. Bunlar nilpotent alt cebirlerdir, dolayısıyla Engel teoremi ve Lie teoreminin ağırlık uzayları orada işe karışır.
+Bölüm 4, çözülebilirliği ve yarı basitliği $\operatorname{tr}(xy)$ iz formuyla test eden Cartan ölçütlerini verir. Bunlardan biri, karakteristik $0$ iken $L$'nin ancak ve ancak Killing formu dejenere değilse yarı basit olduğunu söyler ve ispat @prop:nsol-no-abelian önermesini kullanır. Bölüm 4 ayrıca her yarı basit cebirin basit ideallerin bir direkt toplamı olduğunu gösterir. Bölüm 5, tam indirgenebilirlik üzerine Weyl teoremini ispatlar ve Levi teoremine geri döner. Bölüm 6 Cartan alt cebirlerini kurar. Bunlar nilpotent alt cebirlerdir, dolayısıyla Engel teoremi ve Lie teoreminin ağırlık uzayları orada işe karışır.
 
-Mathlib'de [@mathlib2026] iki seri `LieAlgebra.derivedSeries` ve `LieModule.lowerCentralSeries`'tir. Çözülebilir ve nilpotent cebirler `LieAlgebra.IsSolvable` ve `LieRing.IsNilpotent`, radikal ise `LieAlgebra.radical`'dır. @lem:nsol-ad-of-nilpotent, `LieAlgebra.isNilpotent_ad_of_isNilpotent` teoremidir; @thm:nsol-engel, `LieAlgebra.isNilpotent_iff_forall` teoremidir. @thm:nsol-lie, `LieModule.exists_nontrivial_weightSpace_of_isSolvable` teoremidir. Bu bölümdeki anlamıyla yarı basit cebirler `LieAlgebra.HasTrivialRadical`'dır; `LieAlgebra.IsSemisimple` ise Bölüm 5'teki biçim, yani basit ideallerin bir toplamıdır. Ayrıca @prop:nsol-no-abelian, `LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals` teoremidir. @prop:nsol-char-p ve @prop:nsol-dim-three henüz Mathlib'de yoktur.
+Mathlib'de [@mathlib2026] iki seri `LieAlgebra.derivedSeries` ve `LieModule.lowerCentralSeries`'tir. Çözülebilir ve nilpotent cebirler `LieAlgebra.IsSolvable` ve `LieRing.IsNilpotent`, radikal ise `LieAlgebra.radical`'dır. @lem:nsol-ad-of-nilpotent, `LieAlgebra.isNilpotent_ad_of_isNilpotent` teoremidir; @thm:nsol-engel, `LieAlgebra.isNilpotent_iff_forall` teoremidir. @thm:nsol-lie, `LieModule.exists_nontrivial_weightSpace_of_isSolvable` teoremidir. Bu bölümdeki anlamıyla yarı basit cebirler `LieAlgebra.HasTrivialRadical`'dır; `LieAlgebra.IsSemisimple` ise Bölüm 4'teki biçim, yani basit ideallerin bir toplamıdır. Ayrıca @prop:nsol-no-abelian, `LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals` teoremidir. @prop:nsol-char-p ve @prop:nsol-dim-three henüz Mathlib'de yoktur.
 
 ## Başka kitaplar
 

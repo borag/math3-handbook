@@ -1,14 +1,14 @@
 ---
 title: "Karma karakteristikli tam halkalar"
 source: content/T5-local-fields/09-witt-vectors/06-lwit-mixed.md
-source_hash: "6c52f2e9"
+source_hash: "fef438b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Eşit karakteristikte @thm:lcdv-equal-characteristic gereğince $K \cong k((t))$'dir: $\mathcal{O}_K$ halkası $k$'nin bir kopyasını içerir. Karma karakteristikte $k$'yi içeremez, çünkü $\mathcal{O}_K$'de $p \neq 0$'dır. Ama $W(k)$'nin bir kopyasını içerir ve onun yerine geçebilecek en iyi şey budur. Önceki gibi, $e_K = v_K(p)$ mutlak dallanma indeksidir.
 
-::: theorem thm:lwit-mixed (Kalan sınıfı cismi mükemmel olan karma karakteristik)
+::: theorem thm:lwit-mixed (Kalan sınıfı cismi mükemmel olan karma karakteristik) {lean="none: the proof needs the universal property of the Witt vectors, which Mathlib does not have"}
 $K$, karakteristiği $0$ olan, bir ayrık değerleme için tam ve kalan sınıfı cismi, karakteristiği $p$ olan mükemmel bir $k$ cismi olan bir cisim olsun. $e = e_K$ olsun.
 
 1. Şu koşulu sağlayan tam olarak bir $\iota: W(k) \to \mathcal{O}_K$ halka homomorfizması vardır: bütün $x \in W(k)$ için $\iota(x)$, $x_0$ sınıfındadır. $\iota$ birebirdir ve $\mathcal{O}_K$'deki Teichmüller temsilcileriyle $\iota(x) = \sum_{i \geq 0} [x_i^{1/p^i}]\,p^i$'dir.

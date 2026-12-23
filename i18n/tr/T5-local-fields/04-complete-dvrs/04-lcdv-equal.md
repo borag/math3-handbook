@@ -1,7 +1,7 @@
 ---
 title: "Eşit karakteristik"
 source: content/T5-local-fields/04-complete-dvrs/04-lcdv-equal.md
-source_hash: "f4ca3874"
+source_hash: "c6294723"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $K$'nin karakteristiği $p > 0$ ise $\mathcal{O}_K$'de ve $k$'de $p = 0$'dır. D
 
 Karma karakteristikte hiçbir $k_0 \subset \mathcal{O}_K$ cismi $k$'yi temsil edemez. $k_0$ cismi $\mathbb{Q}$'yu içerirdi, ama $\frac1p \notin \mathcal{O}_K$'dir. Eşit karakteristikte böyle bir cisim vardır.
 
-::: theorem thm:lcdv-equal-characteristic (Eşit karakteristik)
+::: theorem thm:lcdv-equal-characteristic (Eşit karakteristik) {lean="none: Mathlib has no coefficient fields of complete discrete valuation rings"}
 $K$ ile $k$'nin karakteristikleri aynı olsun ve $k$ mükemmel olsun.
 
 1. $\mathcal{O}_K$ halkası, indirgemenin $k$'ye izomorf olarak gönderdiği bir $k_0$ cismi içerir.

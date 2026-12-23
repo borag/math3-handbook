@@ -1,7 +1,7 @@
 ---
 title: "Dallanmamış genişlemeler"
 source: content/T5-local-fields/06-unramified-ramified/02-lunr-unramified.md
-source_hash: "7f2c74c0"
+source_hash: "88f317fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $k$ mükemmel ise, örneğin sonlu ise, ikinci koşul her zaman geçerlidir. @th
 
 Böyle bir genişlemeyi kurmak kolaydır. $k$ üzerinde ayrılabilir indirgenemez bir polinom alın ve katsayılarını $\mathcal{O}_K$'ye herhangi bir biçimde yükseltin. Şaşırtıcı olan, yükseltmenin seçiminin cisim üzerinde hiçbir etkisinin olmamasıdır.
 
-::: theorem thm:lunr-unramified (Dallanmamış genişlemeler ve kalan sınıfı cisimleri)
+::: theorem thm:lunr-unramified (Dallanmamış genişlemeler ve kalan sınıfı cisimleri) {lean="none: Mathlib has unramified algebras, but not the lift of a residue extension to an unramified extension"}
 $K$ ayrık bir değerlemeyle tam ve kalan sınıfı cismi $k$ olsun.
 
 1. Her sonlu ayrılabilir $\ell/k$ genişlemesi için, kalan sınıfı cismi $k$ üzerinde $\ell$'ye izomorf olan dallanmamış bir $L/K$ genişlemesi vardır.
@@ -36,7 +36,7 @@ $K$ üzerindeki bir $\sigma \colon L \to M$ homomorfizmasını $g(x)$'in $M$'dek
 
 Teorem, $K$'nin dallanmamış genişlemeleri ile $k$'nin ayrılabilir genişlemelerinin, bütün homomorfizmalarıyla birlikte, aynı olduğunu söyler. En çok kullandığımız sonuçlar şunlardır.
 
-::: corollary cor:lunr-galois (Biriciklik ve otomorfizmalar)
+::: corollary cor:lunr-galois (Biriciklik ve otomorfizmalar) {lean="none: the proof needs the correspondence between unramified extensions and residue extensions, which Mathlib does not have"}
 $L$ ve $L'$, $K$'nin, kalan sınıfı cisimleri $\ell$ ve $\ell'$ olan sonlu dallanmamış genişlemeleri olsun.
 
 1. $L$ ve $L'$ ancak ve ancak $\ell$ ve $\ell'$, $k$ üzerinde izomorf ise $K$ üzerinde izomorftur.

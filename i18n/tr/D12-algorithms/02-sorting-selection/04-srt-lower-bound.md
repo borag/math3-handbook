@@ -1,7 +1,7 @@
 ---
 title: Karşılaştırmalı sıralamalar için alt sınırlar
 source: content/D12-algorithms/02-sorting-selection/04-srt-lower-bound.md
-source_hash: "d2651e0a"
+source_hash: "c8e1926f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Her yeni anahtarın yerini ikili aramayla bulan (@alg:binary-search) ikili eklem
 
 Her biri $n$ anahtarlı iki sıralı listeyi birleştirmek, sıralamaktan kolaydır. D1'in birleştirmesi (@lem:asy-merge) en çok $2n - 1$ karşılaştırma yapar, çünkü her karşılaştırma bir anahtar çıkarır ve son anahtar için karşılaştırma gerekmez. Sayma argümanı burada daha zayıf bir alt sınır verir. Çıktıyı, birinci listenin çıktıda aldığı konumların kümesi belirler, yani $\binom{2n}{n}$ olası çıktı vardır. $\binom{2n}{n} \le 4^n$ olduğundan karar ağacının yalnızca $\log_2 \binom{2n}{n} \le 2n$ yüksekliğe ihtiyacı vardır. $\log_2 \binom{2n}{n}$ sınırı $2n - O(\log n)$ olup $2n - 1$'den biraz azdır. Bir rakip argümanı bu aralığı kapatır. Algoritma sorularını sorar, rakip de girdiyi önceden belirlemeden bu soruları en kötü girdinin yanıtlayacağı gibi yanıtlar.
 
-::: proposition prop:srt-merge-lower-bound (Birleştirme 2n − 1 karşılaştırma ister)
+::: proposition prop:srt-merge-lower-bound (Birleştirme 2n − 1 karşılaştırma ister) {lean="none: the proof is an adversary argument on the comparisons of a merging algorithm, and this library has no model of such algorithms yet"}
 Farklı anahtarlardan oluşan $a_1 < \dots < a_n$ ve $b_1 < \dots < b_n$ sıralı listelerini birleştiren her karşılaştırmalı yöntem, en az bir girdide en az $2n - 1$ karşılaştırma yapar.
 :::
 

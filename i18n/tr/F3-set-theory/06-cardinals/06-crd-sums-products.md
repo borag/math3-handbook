@@ -1,7 +1,7 @@
 ---
 title: Ailelerin birleşimleri ve çarpımları
 source: content/F3-set-theory/06-cardinals/06-crd-sums-products.md
-source_hash: "c5635364"
+source_hash: "2f97fcda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Sayılabilir çoklukta sayılabilir kümenin birleşimi, bir ızgara olarak. $n$
 
 $\aleph_0 < \aleph_1 < \aleph_2 < \dots$ alefleri, @def:crd-aleph içindeki 3. durum gereğince $\aleph_\omega$ supremumuna sahiptir. Bir küme olarak $\omega_\omega$, $n < \omega$ için $\omega_n$ kümelerinin birleşimidir. Yani büyüklüğü $\aleph_\omega$ olan bir küme, sayılabilir çoklukta daha küçük kümenin birleşimidir.
 
-@prop:crd-sum-sup gereğince $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$ olur. Sonlu $n$ için hiçbir $\aleph_n$ bu özelliğe sahip değildir. $\aleph_{n + 1}$, büyüklüğü en çok $\aleph_n$ olan sayılabilir çoklukta kümenin birleşimi olsaydı, birleşim sınırı büyüklüğü en çok $\aleph_0 \cdot \aleph_n = \aleph_n$ verirdi ve bu yanlıştır. Bölüm 8 bu farkı adlandırır. $\aleph_{n + 1}$ kardinalleri düzenlidir, $\aleph_\omega$ ise kofinalitesi $\aleph_0$ olan tekil bir kardinaldir.
+@prop:crd-sum-sup gereğince $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$ olur. Sonlu $n \ge 1$ için hiçbir $\aleph_n$ bu özelliğe sahip değildir. $\aleph_{n + 1}$, büyüklüğü en çok $\aleph_n$ olan sayılabilir çoklukta kümenin birleşimi olsaydı, birleşim sınırı büyüklüğü en çok $\aleph_0 \cdot \aleph_n = \aleph_n$ verirdi ve bu yanlıştır. Bölüm 8 bu farkı adlandırır. $\aleph_{n + 1}$ kardinalleri düzenlidir, $\aleph_\omega$ ise kofinalitesi $\aleph_0$ olan tekil bir kardinaldir.
 
 ::: example ex:crd-product-naturals (Doğal sayıların bir çarpımı)
 $\prod_{n \ge 1} n = 1 \cdot 2 \cdot 3 \cdots$ çarpımı, $a_n < n$ olan $(a_1, a_2, \dots)$ dizilerinin kümesinin büyüklüğüdür. $n = 2$'den itibaren her çarpan en az $2$'dir, bu yüzden çarpım en az $\prod_{n \ge 2} 2 = 2^{\aleph_0}$ olur. Her çarpan en çok $\aleph_0$'dır, bu yüzden çarpım en çok $\aleph_0^{\aleph_0} = 2^{\aleph_0}$ olur. Dolayısıyla çarpım $\mathfrak{c}$'dir.

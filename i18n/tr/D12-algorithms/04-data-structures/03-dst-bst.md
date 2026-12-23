@@ -1,7 +1,7 @@
 ---
 title: İkili arama ağaçları
 source: content/D12-algorithms/04-data-structures/03-dst-bst.md
-source_hash: "7f07ae1b"
+source_hash: "64bf9f08"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Search, Insert, Delete, Min ve Successor, kökten başlayan tek bir yol boyunca 
 
 $n$ farklı anahtarı, $n!$ sıranın hepsi eşit olasılıklı olacak biçimde rastgele bir sırayla ekleyin. Bir düğümün derinliği, kökten ona giden ayrıtların sayısıdır ve ağaçta bir anahtarın aranması derinliğinin bir fazlası kadar düğüm ziyaret eder.
 
-::: proposition prop:dst-random-bst-depth (Rastgele bir arama ağacının derinliği)
+::: proposition prop:dst-random-bst-depth (Rastgele bir arama ağacının derinliği) {lean="none: the statement uses search trees built from a random order of insertion, which this library has not stated yet"}
 $1, \dots, n$ anahtarları rastgele bir sırayla eklensin. Düğümlerin derinlikleri toplamının beklenen değeri $2(n + 1)H_n - 4n$'dir. Yani bir düğümün ortalama derinliği $2(1 + 1/n)H_n - 4 = 2 \ln n + O(1)$'dir.
 :::
 

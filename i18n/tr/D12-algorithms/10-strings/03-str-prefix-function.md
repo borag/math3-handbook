@@ -1,7 +1,7 @@
 ---
 title: Kenarlıklar ve önek fonksiyonu
 source: content/D12-algorithms/10-strings/03-str-prefix-function.md
-source_hash: "238d08ec"
+source_hash: "b9dd393e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ $q$ için döngünün başında $k$ değişkeni $\pi(q - 1)$ değerini, yani $p[
 
 İç döngü tek bir $q$ için çok kez çalışabilir. $p = a^{m-1}b$ için, a harflerinden oluşan uzun bir bloktan sonra b harfi eklendiğinde, $q = m$ için $m - 2$ kez çalışır. Yine de bütün $q$ değerleri üzerindeki toplam küçüktür.
 
-::: proposition prop:str-prefix-function-linear (Doğrusal zamanda önek fonksiyonu)
+::: proposition prop:str-prefix-function-linear (Doğrusal zamanda önek fonksiyonu) {lean="none: this library has the prefix function, but not the program that computes it with a count of its steps"}
 @alg:str-prefix-function algoritması, 3. satırın döngüsünü toplamda en çok $m - 1$ kez çalıştırır. Bu yüzden $\pi$'yi $O(m)$ adımda hesaplar.
 :::
 

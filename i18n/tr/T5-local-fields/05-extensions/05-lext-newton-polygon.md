@@ -1,7 +1,7 @@
 ---
 title: "Newton çokgenleri"
 source: content/T5-local-fields/05-extensions/05-lext-newton-polygon.md
-source_hash: "bda5ec70"
+source_hash: "8b141b27"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $a_i \neq 0$ olan $(i, v(a_i))$ noktalarının dışbükey örtüsünün alt sı
 
 Eğimler soldan sağa artar ve uzunlukların toplamı $n$'dir. Kenarların uç noktalarına *köşe* denir. Her köşe, $(i, v(a_i))$ noktalarından biridir.
 
-::: theorem thm:lext-newton-polygon (Kenarlar ve kökler)
+::: theorem thm:lext-newton-polygon (Kenarlar ve kökler) {lean="none: the proof needs the slopes of the Newton polygon, which Mathlib does not have"}
 $L$, $K$'nin, $g(x)$'in doğrusal çarpanların bir çarpımı olduğu ve $K$'ninkini genişleten bir mutlak değeri olan bir genişlemesi olsun. $g(x)$'in Newton çokgeninin eğimi $-m$ ve uzunluğu $l$ olan bir kenarı varsa $g(x)$'in $L$'deki köklerinden, katlılıklarıyla sayıldığında, tam olarak $l$ tanesinin değerlemesi $m$'dir. Bütün köklerin değerlemesi bu türdendir.
 :::
 
@@ -30,7 +30,7 @@ $h$, $[0, n]$ üzerinde $h(n - i) = s_i$ olan ve tam sayılar arasında doğrusa
 
 Teorem tam bir cisim gerektirmez. $K$ tam ise çokgen, $g(x)$'in $K$ üzerinde nasıl çarpanlarına ayrıldığını da söyler.
 
-::: corollary cor:lext-slopes (Her eğim için bir çarpan)
+::: corollary cor:lext-slopes (Her eğim için bir çarpan) {lean="none: the proof needs the theorem on sides and roots, which this library has not stated yet"}
 $K$ tam olsun ve $g(x)$'in çokgeninin kenarlarının eğimleri $-m_1, \dots, -m_r$ ve uzunlukları $l_1, \dots, l_r$ olsun. O zaman $l_j$ dereceli monik $g_j \in K[x]$ polinomlarıyla $g = a_n g_1 \cdots g_r$'dir ve $g_j(x)$'in bütün köklerinin değerlemesi $m_j$'dir. Özel olarak, indirgenemez bir polinomun çokgeninin yalnızca bir kenarı vardır.
 :::
 
@@ -50,7 +50,7 @@ $x^3 + 2x^2 + 2x + 8$'in $\mathbb{Q}_2$ üzerindeki Newton çokgeni. Eğimi $-2$
 $x^2 - 1$'in $\mathbb{Q}_p$ üzerindeki çokgeninin eğimi $0$ olan yalnız bir kenarı vardır ve polinom indirgenebilirdir. Çokgen, köklerin yalnızca değerlemelerini görür. Sıradaki önerme onların kalan sınıflarına da bakar.
 :::
 
-::: corollary cor:lext-product (Bir çarpımın çokgeni)
+::: corollary cor:lext-product (Bir çarpımın çokgeni) {lean="none: the statement uses the sides of a Newton polygon, which Mathlib does not have"}
 $g, h \in K[x]$ ve $g(0)h(0) \neq 0$ olsun. $g(x)h(x)$'in Newton çokgeninin kenarları, iki çokgenin, eğimlerine göre sıralanmış kenarlarıdır. Eğimi aynı olan iki kenar tek bir kenar olarak birleştirilir.
 :::
 
@@ -75,7 +75,7 @@ $K$'nin değerlemesi $v = v_K$ ile ayrık olsun ve $S$, eğimi $-m$, sol ucu $(i
 $$ r(y) = \sum_{j = 0}^{l/e} \overline{\pi^{jh - v(a_{i_0})}a_{i_0 + je}} \; y^j \in k[y] . $$ {#eq:lext-residual}
 $\pi^{jh - v(a_{i_0})}a_{i_0 + je}$'nin sınıfı ancak ve ancak $a_{i_0 + je}$'nin noktası $S$ üzerinde ise $0$ değildir. Demek ki $r(y)$'nin derecesi $l/e$'dir ve $r(0) \neq 0$'dır.
 
-::: proposition prop:lext-residual (Bir kenar üzerindeki kökler)
+::: proposition prop:lext-residual (Bir kenar üzerindeki kökler) {lean="none: the statement uses the sides of a Newton polygon, which Mathlib does not have"}
 $K$ ayrık bir değerlemeyle tam olsun ve $\alpha_1, \dots, \alpha_l$, $g(x)$'in değerlemesi $m = \frac he$ olan kökleri olsun. $\beta_i \in \bar k$, $\alpha_i^e/\pi^h$'nin $\bar K$'nin kalan sınıfı cismindeki sınıfı olsun.
 
 1. Bir $c \in k^\times$ sabitiyle $\prod_{i = 1}^{l}(y - \beta_i) = c\,r(y)^e$'dir.

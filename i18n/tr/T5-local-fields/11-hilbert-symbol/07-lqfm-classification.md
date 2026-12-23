@@ -1,14 +1,14 @@
 ---
 title: "Sıfırlar ve sınıflar"
 source: content/T5-local-fields/11-hilbert-symbol/07-lqfm-classification.md
-source_hash: "5afcb7e3"
+source_hash: "620ea63f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Rank, diskriminant ve Hasse değişmezi bir formun bir sıfırı olup olmadığını belirler ve sınıfını belirler. Rankı $2$ olan bir formun değerleriyle başlıyoruz.
 
-::: lemma lem:lqfm-binary-values (Bir ikili formun değerleri)
+::: lemma lem:lqfm-binary-values (Bir ikili formun değerleri) {lean="none: the proof needs the symbol as a norm condition, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim, $Q$, $K$ üzerinde rankı $2$ olan, dejenere olmayan bir form ve $x \in K^\times$ olsun. O zaman
 $$ Q \text{ şunu temsil eder: } x \quad \text{ancak ve ancak şu durumda:} \quad \bigl( x, -d(Q) \bigr) = \varepsilon(Q) . $$ {#eq:lqfm-binary-values}
 $d(Q) \neq -1$ ise $Q$'nun temsil ettiği $x$ sayıları, kare sınıflarının tam olarak yarısının birleşimidir.
@@ -18,7 +18,7 @@ $d(Q) \neq -1$ ise $Q$'nun temsil ettiği $x$ sayıları, kare sınıflarının 
 $Q = \langle a, b \rangle$ olsun. $ax_1^2 + bx_2^2 = x$ denkleminin ancak ve ancak $\langle xa, xb \rangle$, $x^2$'yi ya da, aynı şey demek olan, $1$'i temsil ediyorsa bir çözümü vardır. Demek ki koşul $(xa, xb) = 1$'dir. Sembolün kuralları gereğince $(xa, xb) = (x, x)(x, ab)(a, b) = (x, -ab)(a, b)$'dir. Bu, birinci iddiayı ispatlar. $-ab$ bir kare değilse @thm:lqfm-symbol gereğince $x \mapsto (x, -ab)$, $K^\times/K^{\times 2}$ üzerinde iki değeri de eşit sayıda alır.
 :::
 
-::: theorem thm:lqfm-isotropy (Bir formun ne zaman bir sıfırı vardır?)
+::: theorem thm:lqfm-isotropy (Bir formun ne zaman bir sıfırı vardır?) {lean="none: the proof needs the values of binary forms and Witt cancellation, which this library has not stated yet"}
 $Q$, karakteristiği $2$ olmayan bir $K$ yerel cismi üzerinde rankı $n \geq 1$ olan, dejenere olmayan bir kuadratik form, $d = d(Q)$ ve $\varepsilon = \varepsilon(Q)$ olsun. O zaman $Q$ tam olarak şu durumlarda izotroptur:
 
 - $n = 2$ ve $d = -1$;
@@ -65,7 +65,7 @@ $\mathbb{Q}_p$ üzerinde $Q_n = x_1^2 + \dots + x_n^2$ olsun. O zaman $d = 1$ ve
 $\mathbb{R}$ üzerinde hiçbir $Q_n$'nin bir sıfırı yoktur. Demek ki teoremin son durumu $\mathbb{R}$ için yanlıştır.
 :::
 
-::: corollary cor:lqfm-values (Hangi sayılar temsil edilir?)
+::: corollary cor:lqfm-values (Hangi sayılar temsil edilir?) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 $Q$ teoremdeki gibi ve $a \in K^\times$ olsun. O zaman $Q$, $a$'yı tam olarak şu durumlarda temsil eder:
 
 - $n = 1$ ve $a = d$;
@@ -92,7 +92,7 @@ $2, 3, 5, 7$ ve $\infty$ yerlerinde $a$ kare sınıfları. Dolu bir kutu, $x^2 +
 
 ## Sınıflandırma
 
-::: theorem thm:lqfm-classification (Rank, diskriminant ve Hasse değişmezi)
+::: theorem thm:lqfm-classification (Rank, diskriminant ve Hasse değişmezi) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 Karakteristiği $2$ olmayan bir $K$ yerel cismi üzerinde dejenere olmayan iki kuadratik form, ancak ve ancak rankları, diskriminantları ve Hasse değişmezleri aynıysa denktir.
 :::
 
@@ -102,7 +102,7 @@ Karakteristiği $2$ olmayan bir $K$ yerel cismi üzerinde dejenere olmayan iki k
 $n \geq 2$ olsun. @cor:lqfm-values gereğince bir formun temsil ettiği sayılar yalnızca $n$, $d$ ve $\varepsilon$'a bağlıdır. Demek ki iki formun da temsil ettiği bir $a \in K^\times$ vardır. @eq:lqfm-split gereğince $Q \cong \langle a \rangle \perp Q_1$ ve $Q' \cong \langle a \rangle \perp Q_1'$'dür. $Q_1$ ve $Q_1'$'nün ikisinin de rankı $n - 1$, diskriminantı $ad$ ve @eq:lqfm-remove-one gereğince Hasse değişmezi aynı $\varepsilon \cdot (a, ad)$'dir. Tümevarım varsayımı gereğince $Q_1 \cong Q_1'$'dür. Demek ki $Q \cong Q'$'dür.
 :::
 
-::: proposition prop:lqfm-existence (Hangi değişmezler ortaya çıkar)
+::: proposition prop:lqfm-existence (Hangi değişmezler ortaya çıkar) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 $K$, karakteristiği $2$ olmayan bir yerel cisim olsun. $n \geq 1$, $d \in K^\times/K^{\times 2}$ ve $\varepsilon \in \{1, -1\}$ için, iki durum dışında, değişmezleri bunlar olan, rankı $n$ olan bir form vardır:
 
 - $n = 1$ ve $\varepsilon = -1$;
@@ -131,7 +131,7 @@ Tek sayı olan $p$ için $N = 4$'tür. Demek ki rankı $1$, $2$, $3$ ve $4$ olan
 $\mathbb{Q}_5$ üzerindeki kuadratik formların ranka, $d$ diskriminantına ve $\varepsilon$ Hasse değişmezine göre sınıfları ve her sınıf için bir köşegen form. Dolu kutular anizotrop sınıflardır. Çarpı işaretli kutular, ortaya çıkmayan değerlerdir. Rank $1$'de bu $\varepsilon = -1$, rank $2$'de ise $\varepsilon = -1$ ile $d = -1 = 1$'dir.
 :::
 
-::: corollary cor:lqfm-anisotropic (Anizotrop formlar)
+::: corollary cor:lqfm-anisotropic (Anizotrop formlar) {lean="none: the proof needs the classification by rank, discriminant and Hasse invariant, which this library has not stated yet"}
 $K$ yukarıdaki gibi olsun ve $K^\times/K^{\times 2}$'nin $N$ elemanı olsun. Denklik farkıyla, rankı $1$ olan $N$, rankı $2$ olan $2(N - 1)$, rankı $3$ olan $N$ ve rankı $4$ olan tam olarak bir anizotrop form vardır; rankı $5$ ya da daha büyük olan hiç yoktur. Rankı $4$ olan için $d = 1$ ve $\varepsilon = -(-1, -1)$'dir.
 :::
 

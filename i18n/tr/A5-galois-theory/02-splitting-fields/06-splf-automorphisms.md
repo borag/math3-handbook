@@ -1,7 +1,7 @@
 ---
 title: Bir genişlemenin otomorfizmaları
 source: content/A5-galois-theory/02-splitting-fields/06-splf-automorphisms.md
-source_hash: "ccff3be8"
+source_hash: "58dee522"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $\mathbb{Q}(\sqrt 2, \sqrt 3)$ cisminin $\mathbb{Q}$ üzerindeki dört otomorfiz
 :::
 
 ::: example ex:splf-cbrt2-trivial (Birim dönüşümden başka otomorfizması olmayan bir cisim)
-$\theta = \sqrt[3]{2}$ olmak üzere $L = \mathbb{Q}(\theta)$ olsun. Bir $\mathbb{Q}$-otomorfizma, $\theta$'yı 2'nin $L$'deki bir küpköküne götürür. $L$ cismi $\mathbb{R}$ içindedir ve $\theta$, 2'nin tek gerçek küpköküdür. Yani $\sigma(\theta) = \theta$ olur ve $[L : \mathbb{Q}] = 3$ olmasına rağmen $\operatorname{Aut}(L/\mathbb{Q})$ aşikârdır. @thm:splf-aut-bound içindeki sınır burada bozulur, çünkü $L$ bir parçalanma cismi değildir.
+$\theta = \sqrt[3]{2}$ olmak üzere $L = \mathbb{Q}(\theta)$ olsun. Bir $\mathbb{Q}$-otomorfizma, $\theta$'yı 2'nin $L$'deki bir küpköküne götürür. $L$ cismi $\mathbb{R}$ içindedir ve $\theta$, 2'nin tek gerçek küpköküdür. Yani $\sigma(\theta) = \theta$ olur ve $[L : \mathbb{Q}] = 3$ olmasına rağmen $\operatorname{Aut}(L/\mathbb{Q})$ aşikârdır. @thm:splf-aut-bound içindeki eşitlik burada bozulur, çünkü $L$ bir parçalanma cismi değildir.
 :::
 
 ::: proposition prop:splf-cbrt2-s3 (Q(∛2, ω) için otomorfizmalar)

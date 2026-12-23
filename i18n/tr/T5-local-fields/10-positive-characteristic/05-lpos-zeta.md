@@ -1,7 +1,7 @@
 ---
 title: "Kesir olan bir zeta fonksiyonu"
 source: content/T5-local-fields/10-positive-characteristic/05-lpos-zeta.md
-source_hash: "de49acdc"
+source_hash: "7033c083"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $n = 2$ için $N_2 = \frac{q^2 - q}2$ elde ederiz. Genel olarak, en çok $\frac{
 $q$ tek sayı olsun ve $g \in A$, derecesi $n \geq 1$ ve başkatsayısı $c$ olan karesiz bir polinom olsun. Yerlerin $F(\sqrt g)$'deki parçalanması tek bir fonksiyonun içindedir:
 $$ L(u, g) = \sum_{a \text{ monik}} \left(\frac ga\right)u^{\deg a} = \prod_P \frac1{1 - \left(\frac gP\right)u^{\deg P}} . $$ {#eq:lpos-l}
 
-::: proposition prop:lpos-zeta (L-fonksiyonu bir polinomdur)
+::: proposition prop:lpos-zeta (L-fonksiyonu bir polinomdur) {lean="none: Mathlib has no L-functions of characters of polynomial rings"}
 1. $L(u, g)$, $u$'nun, katsayıları tam sayı ve derecesi en çok $n - 1$ olan bir polinomudur.
 2. $n$ çift sayıysa $1 - \chi(c)u$, $L(u, g)$'yi böler.
 :::

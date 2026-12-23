@@ -1,7 +1,7 @@
 ---
 title: Teklik
 source: content/A4-rings/09-pid-modules/07-snf-uniqueness.md
-source_hash: "de0b7c1f"
+source_hash: "8a90ea83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bir modülün $p^3, p^2, p^2, p$ elemanter bölenleri, $3$, $2$, $2$ ve $1$ kutu
 :::
 
 ::: pitfall pit:snf-matrix-not-module (Bir matris bir modül değildir)
-Aynı modülün iki sunum matrisi denk olmak zorunda değildir. Boyutları farklı olabilir ve $(2)$ ile $\operatorname{diag}(1, 2)$ gibi, tersinir olan köşegen elemanlarıyla birbirinden farklı olabilirler. @thm:snf-uniqueness şunu söyler: tersinir olmayan köşegen elemanları ve matrisi kare yapmak için eklenen sıfır sütunlarının sayısı hepsinde aynıdır.
+Aynı modülün iki sunum matrisi denk olmak zorunda değildir. Boyutları farklı olabilir ve $(2)$ ile $\operatorname{diag}(1, 2)$ gibi, tersinir olan köşegen elemanlarıyla birbirinden farklı olabilirler. @thm:snf-uniqueness bunların Smith normal biçimleri hakkında şunu söyler: tersinir olmayan, sıfırdan farklı köşegen elemanları, her biri bir tersinir çarpan farkıyla, hepsinde aynıdır; satır sayısından rank çıkarılınca bulunan sayı da hepsinde aynıdır.
 :::
 
 ::: check chk:snf-uniqueness

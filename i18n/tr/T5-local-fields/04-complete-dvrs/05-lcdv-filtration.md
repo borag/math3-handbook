@@ -1,7 +1,7 @@
 ---
 title: "Birimlerin filtrasyonu"
 source: content/T5-local-fields/04-complete-dvrs/05-lcdv-filtration.md
-source_hash: "29fa28db"
+source_hash: "88af8ad0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $U_K \supset U_K^{(1)} \supset U_K^{(2)} \supset \cdots$ zinciri, bölüm grupla
 
 $k$'nin karakteristiği $p$ olsun. $U_K^{(1)}$'in yüksek birim gruplarına göre bütün bölüm grupları, $p$'nin $0$ olduğu $k$'nin kopyalarından kurulur. Demek ki $u \mapsto u^p$ her esas birimin düzeyini yükseltmek zorundadır. Ne kadar?
 
-::: lemma lem:lcdv-p-power (Düzeyler üzerinde $p$-inci kuvvet)
+::: lemma lem:lcdv-p-power (Düzeyler üzerinde $p$-inci kuvvet) {lean="none: the proof is long and is left to a later pass"}
 $k$'nin karakteristiği $p > 0$, $e = e_K$ ve $n \geq 1$ bir tam sayı olsun.
 
 1. $u \in U_K$'nin düzeyi $n$ ise $v_K(u^p - 1) \geq \min(pn, n + e)$'dir ve $pn \neq n + e$ ise eşitlik geçerlidir.
@@ -66,7 +66,7 @@ bu, @eq:lcdv-p-power içindeki ilk terimden çıkar ve her $m \geq n$ için bire
 $p = 3$ ve $e_K = 4$ için $u$'nun $n$ düzeyine karşı $u^p$'nin düzeyi. Noktalar $\min(3n, n + 4)$'tür. İki doğru $n = e_K/(p - 1) = 2$ kritik düzeyinde kesişir. Orada $u^3$'ün düzeyi $6$'dan büyük olabilir ve ok bunu gösterir.
 :::
 
-::: corollary cor:lcdv-p-roots (Mertebesi $p$ olan birim kökler)
+::: corollary cor:lcdv-p-roots (Mertebesi $p$ olan birim kökler) {lean="none: the proof needs the rule for the p-th power on the levels, which this library has not stated yet"}
 $K$, $k$'nin karakteristiği $p$ olmak üzere, karma karakteristikli olsun ve $e = e_K$ olsun.
 
 1. $K^\times$'te mertebesi $p$ olan bir $\zeta \in K$ elemanının düzeyi $\frac e{p - 1}$'dir. $n > \frac e{p - 1}$ için $U_K^{(n)}$ grubunun $1$'den başka sonlu mertebeli elemanı yoktur.

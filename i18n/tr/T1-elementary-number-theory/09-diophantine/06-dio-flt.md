@@ -1,7 +1,7 @@
 ---
 title: Fermat'nın son teoremi
 source: content/T1-elementary-number-theory/09-diophantine/06-dio-flt.md
-source_hash: "e13b13bd"
+source_hash: "2f53e405"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Euler, $n = 3$ durumunu 1770 tarihli Cebir kitabında ele aldı [@euler1770]. İ
 
 ## Kummer ve siklotomik tam sayılar
 
-$p$ tek sayı olan bir asal ve $\zeta$, karmaşık bir $p$. dereceden birim kök olsun. O zaman
+$p$ tek sayı olan bir asal ve $\zeta \neq 1$, karmaşık bir $p$. dereceden birim kök olsun. O zaman
 $$
 x^p + y^p = (x + y)(x + \zeta y)(x + \zeta^2 y) \cdots (x + \zeta^{p - 1} y) .
 $$

@@ -1,7 +1,7 @@
 ---
 title: "Derecesi p olan genişlemeler"
 source: content/T5-local-fields/10-positive-characteristic/03-lpos-artin-schreier.md
-source_hash: "2b2f03c5"
+source_hash: "d764ff28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bu kısımda $q = p^f$ ile $K = \mathbb{F}_q((t))$'dir. $p$ ile aralarında asal
 
 ## Ayrılamaz genişleme
 
-::: proposition prop:lpos-inseparable (Tek bir ayrılamaz genişleme)
+::: proposition prop:lpos-inseparable (Tek bir ayrılamaz genişleme) {lean="none: the proof is long and is left to a later pass"}
 $K$ cisminin $\bar K$'de derecesi $p$ olan tam olarak bir ayrılamaz genişlemesi vardır. Bu, $K(\sqrt[p]t) = \mathbb{F}_q((\sqrt[p]t))$'dir ve $K$'nin bütün elemanlarının $p$-inci köklerinden oluşur.
 :::
 
@@ -30,7 +30,7 @@ $\operatorname{Tr}_{\mathbb{F}_q/\mathbb{F}_p}(c_0) = 1$ olan bir $c_0 \in \math
 $$ a = jc_0 + \sum_{m > 0,\ p \nmid m} a_mt^{-m} , \qquad 0 \leq j < p , \quad a_m \in \mathbb{F}_q , $$ {#eq:lpos-reduced}
 burada sonlu sayıda $a_m \neq 0$ vardır.
 
-::: theorem thm:lpos-artin-schreier (Derecesi $p$ olan devirli genişlemeler)
+::: theorem thm:lpos-artin-schreier (Derecesi $p$ olan devirli genişlemeler) {lean="none: Mathlib has no Artin-Schreier theory for Laurent series fields"}
 $K = \mathbb{F}_q((t))$ olsun.
 
 1. $K/\wp(K)$'nin her sınıfı tam olarak bir indirgenmiş eleman içerir.
@@ -69,7 +69,7 @@ $a = t^{-6} + t^{-4} + t^{-1} + 1$'in $\mathbb{F}_2$ üzerinde indirgenmesi. Her
 $a$'nın kutbunun mertebesi yalnızca $p$ ile aralarında asalsa sıçramadır. $a = t^{-p^2}$ için indirgenmiş eleman $t^{-1}$ ve sıçrama $1$'dir. Mükemmel olmayan bir kalan sınıfı cismi üzerinde $a_{-pm}$ katsayısının $p$-inci kökü olmayabilir. O zaman indirgeme daha erken durur ve teorem yanlıştır.
 :::
 
-::: corollary cor:lpos-infinitely-many (Sonsuz sayıda genişleme)
+::: corollary cor:lpos-infinitely-many (Sonsuz sayıda genişleme) {lean="none: the proof needs the classification of Artin-Schreier extensions, which this library has not stated yet"}
 $K$ cisminin $\bar K$'de, derecesi $p$ olan sonsuz sayıda devirli genişlemesi vardır. $p \nmid m$ olan her $m \geq 1$ için, sıçraması $m$ olan bir tane vardır.
 :::
 

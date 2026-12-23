@@ -1,7 +1,7 @@
 ---
 title: Varlık ve teklik
 source: content/N1-calculus/17-differential-equations/06-ode-picard.md
-source_hash: "785b86a8"
+source_hash: "3337c029"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ fonksiyonu da bir çözümdür: iki parça da denklemi sağlar ve $x = c$ noktas
 :::
 
 ::: figure fig:ode-non-uniqueness {fig=n1-non-uniqueness width=0.8}
-$y(0) = 0$ koşuluyla $y' = 3y^{2/3}$ denkleminin çözümleri: sıfır fonksiyonu ve $c = 0, \tfrac12, 1, \tfrac32$ için $y_c$ fonksiyonları. Bunlar $c$'ye kadar 0'da kalır, sonra $(x - c)^3$ eğrisini izler. $x < 0$ için $x^3$ eğrisi de çizilmiştir. Pozitif $x$ ekseninin her noktasından iki çözüm geçer: biri eksende kalır, biri ekseni terk eder.
+$y(0) = 0$ koşuluyla $y' = 3y^{2/3}$ denkleminin çözümleri: sıfır fonksiyonu ve $c = 0, \tfrac12, 1, \tfrac32$ için $y_c$ fonksiyonları. Bunlar $c$'ye kadar 0'da kalır, sonra $(x - c)^3$ eğrisini izler. $x < 0$ için $x^3$ eğrisi de çizilmiştir. $p > 0$ olan her $(p, 0)$ noktasından sonsuz sayıda çözüm geçer: eksende kalan sıfır fonksiyonu ve $c \ge p$ olan her $y_c$; bu $y_c$ ekseni $c$'de terk eder.
 :::
 
 $3y^{2/3}$ sağ tarafı süreklidir, ama $y = 0$ yakınında $y$'nin fonksiyonu olarak çok hızlı büyür: $y \to 0^+$ için $3y^{2/3}/y = 3y^{-1/3} \to \infty$. Aşağıdaki koşul bunu dışarıda bırakır.

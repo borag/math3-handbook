@@ -1,7 +1,7 @@
 ---
 title: Düzlemde doğrusal sistemler
 source: content/N4-ordinary-differential-equations/02-linear-systems/04-lsys-planar.md
-source_hash: "cd78113e"
+source_hash: "b320d081"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ $A$, $T = \operatorname{tr} A$ ve $D = \det A \ne 0$ olan gerçek bir $2 \times 
 İz-determinant düzlemi. $D = 0$ ekseninin altında eyerler bulunur. Üstünde, $D = T^2/4$ parabolü (vurgulu) düğümleri (dışarıda) odaklardan (içeride) ayırır ve $T = 0$, $D > 0$ yarı ekseni merkezleri taşır. Sol yarı kararlı, sağ yarı kararsızdır. Her bölgede küçük bir portre vardır.
 :::
 
-Düzlemin açık bölgelerindeki bir nokta, $A$'nın elemanları biraz değiştiğinde kendi bölgesinde kalır, çünkü $T$ ve $D$ elemanlara sürekli olarak bağlıdır. Yani eyerler, farklı özdeğerli düğümler ve odaklar küçük değişikliklerde türlerini korur. Merkez korumaz: $A$'daki küçük bir değişiklik $T \ne 0$ yapar ve kapalı yörüngeler spirallere açılır. Parabol üzerindeki yıldız ve dejenere düğümler de korumaz. Bölüm 10 bu noktaya geri döner, çünkü doğrusal olmayan bir sistemin bir denge noktası yakınında doğrusal kısmına ne zaman benzediğini bu nokta belirler.
+Düzlemin açık bölgelerindeki bir nokta, $A$'nın elemanları biraz değiştiğinde kendi bölgesinde kalır, çünkü $T$ ve $D$ elemanlara sürekli olarak bağlıdır. Yani eyerler, farklı özdeğerli düğümler ve odaklar küçük değişikliklerde türlerini korur. Merkez korumaz: $A$'daki küçük bir değişiklik $T \ne 0$ yapar ve kapalı yörüngeler spirallere açılır. Parabol üzerindeki yıldız ve dejenere düğümler de korumaz. Bölüm 9 bu noktaya geri döner, çünkü doğrusal olmayan bir sistemin bir denge noktası yakınında doğrusal kısmına ne zaman benzediğini bu nokta belirler.
 
 ## Dejenere durumlar
 

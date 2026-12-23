@@ -1,7 +1,7 @@
 ---
 title: Öncelik kuyrukları
 source: content/D12-algorithms/04-data-structures/02-dst-priority-queues.md
-source_hash: "910822df"
+source_hash: "2e0575ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ func (q *Heap) DecreaseKey(v, k int) {
 }
 ```
 
-::: proposition prop:dst-heap-ops (İkili en küçük yığının maliyetleri)
+::: proposition prop:dst-heap-ops (İkili en küçük yığının maliyetleri) {lean="none: this library has not stated the operations of a binary heap as programs with a count of their steps"}
 $n$ öğeli bir ikili en küçük yığın, Min işlemini $O(1)$ adımda yapar. Insert ve DecreaseKey işlemlerini en çok $\lfloor \log_2 n \rfloor$ anahtar karşılaştırmasıyla, ExtractMin işlemini ise en çok $2 \lfloor \log_2 n \rfloor$ karşılaştırmayla yapar. Her işlem yığın sırasını ve $\mathrm{pos}$ dizisini doğru tutar.
 :::
 
@@ -68,7 +68,7 @@ $n$ anahtarlı bir **binom yığını** (binomial heap), her $k$ için en çok b
 
 $B_k$'nin yığın sıralı iki kopyası tek bir karşılaştırmayla bir $B_{k+1}$ olarak bağlanır: anahtarı büyük olan kök, öbür kökün en soldaki çocuğu olur. İki binom yığınının birleşimi, iki sayının 2 tabanında toplanması gibi $k = 0, 1, 2, \dots$ mertebelerinden geçer. $k$ mertebesinde sıfırdan üçe kadar ağaç vardır: her yığından bir ağaç ve $k - 1$ mertebesinden gelen bir elde. İki ya da üç ağaç varsa, ikisi $k + 1$ mertebesi için bir elde olarak bağlanır ve varsa kalan ağaç $k$ mertebesinde kalır.
 
-::: proposition prop:dst-binomial-union (Binom yığınlarının birleşimi)
+::: proposition prop:dst-binomial-union (Binom yığınlarının birleşimi) {lean="none: this library has no binomial heaps yet"}
 $n_1$ ve $n_2$ anahtarlı iki binom yığınının birleşimi, $n_1 + n_2$ anahtarlı bir binom yığınını $O(\log(n_1 + n_2))$ adımda verir. Böylece bir binom yığını Insert, Min ve ExtractMin işlemlerini $O(\log n)$ adımda yapar.
 :::
 

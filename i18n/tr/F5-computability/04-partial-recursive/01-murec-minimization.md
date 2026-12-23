@@ -1,12 +1,12 @@
 ---
 title: "Sınırsız arama"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "c692e897"
+source_hash: "cc7fc2eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Bölüm 3'teki sınırlı minimizasyon, bir özelliği sağlayan en küçük $y \le z$ sayısını arar ve böyle bir $y$ yoksa $z + 1$ değerini verir. Her zaman durur. Matematikteki pek çok arama, önceden bilinen bir sınırla gelmez: $y^2 > x$ olan en küçük $y$'nin sınırı $x$'tir ama bir sanıya karşı en küçük karşı örneğin hiçbir sınırı yoktur. Sınırı kaldırırsanız arama sonsuza kadar sürebilir.
+Bölüm 3'teki sınırlı minimizasyon, bir özelliği sağlayan en küçük $y \le z$ sayısını arar ve böyle bir $y$ yoksa $z + 1$ değerini verir. Her zaman durur. Matematikteki pek çok arama, önceden bilinen bir sınırla gelmez: $y^2 > x$ olan en küçük $y$'nin sınırı $x + 1$'dir ama bir sanıya karşı en küçük karşı örneğin hiçbir sınırı yoktur. Sınırı kaldırırsanız arama sonsuza kadar sürebilir.
 
 ::: definition def:murec-minimization (Minimizasyon)
 $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ bir kısmi fonksiyon olsun. $f$'nin **minimizasyon**u (minimization), $\mathbb{N}^k \rightharpoonup \mathbb{N}$ türünden şu kısmi fonksiyondur:

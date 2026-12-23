@@ -1,7 +1,7 @@
 ---
 title: Runge olayı ve Chebyshev noktaları
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "c1785bd7"
+source_hash: "63f611fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \ell'(x) = 2^{1 - n} \, \frac{\cos \theta \, \sin n \theta + n \sin \theta \c
 $0 < j < n$ için $\theta_j = j \pi/n$ noktasında $\sin n \theta_j = 0$ ve $\cos n \theta_j = (-1)^{j}$ olur, bu yüzden $\ell'(x_j) = 2^{1 - n} n (-1)^{j}$ olur. $\theta \to 0$ iken kesir $2n$'ye, $\theta \to \pi$ iken $2n (-1)^{n}$'ye yakınsar. $w_j = 1/\ell'(x_j)$ olduğundan bütün ağırlıklar, $(-1)^{j} \delta_j$ ile $2^{n - 1}/n$ çarpanının çarpımıdır.
 :::
 
-Ortak çarpan, ikinci barisentrik formül @eq:itp-bary içinde sadeleşir. Bu yüzden $(-1)^{j} \delta_j$ ağırlıklarını hesaplamak hiçbir maliyet getirmez ve taşma olmaz. $2^{1 - n}$ sınırı, @fig:itp-node-polynomial içindeki yayların yüksekliğidir. Program noktaları 1'den $-1$'e doğru üretir; `ChebyshevWeights` $(-1)^{j} \delta_j$ değerlerini döndürür.
+Ortak çarpan, ikinci barisentrik formül @eq:itp-bary içinde sadeleşir. Bu yüzden $(-1)^{j} \delta_j$ ağırlıklarını hesaplamak hiçbir maliyet getirmez ve taşma olmaz. $2^{1 - n}$ sınırı, @fig:itp-node-polynomial içindeki en yüksek Chebyshev yayının yüksekliğidir. Program noktaları 1'den $-1$'e doğru üretir; `ChebyshevWeights` $(-1)^{j} \delta_j$ değerlerini döndürür.
 
 ```go file=examples/C1/interp/interp.go region=chebyshev-points
 x := make([]float64, n+1)

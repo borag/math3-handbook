@@ -1,7 +1,7 @@
 ---
 title: "Eşlenikler ve sınırlı bir operatörün spektrumu"
 source: content/N7-functional-analysis/08-spectrum/index.md
-source_hash: "5729d704"
+source_hash: "6d659210"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir $A$ kare matrisi, ancak ve ancak $A x = 0$ yalnızca $x = 0$ için sağlanı
 Bölüm 3'ün dört operatörünün karmaşık düzlemdeki spektrumları; birim çember kılavuz olarak çizilmiştir. $\ell^2$ üzerindeki $S$ sağa kaydırması: kapalı birim disk. $L^2[0, 1]$ üzerindeki $M$ çarpma operatörü: $[0, 1]$ doğru parçası. $V$ Volterra operatörü: $0$ noktası. Telin $K$ operatörü: $n = 1, 2, \ldots$ için $1/(n^2 \pi^2)$ noktaları ve bunların limiti olan $0$.
 :::
 
-$S$, $M$ ve $V$ operatörlerinin üçünün de özdeğeri yoktur, ama her birinin boş olmayan bir spektrumu vardır. Karmaşık bir $X \ne \{0\}$ Banach uzayı üzerindeki sınırlı bir operatörün spektrumu boş olmayan kompakt bir kümedir ve en büyük modülü $\lVert T^n \rVert^{1/n}$'nin limitidir. Bir Hilbert uzayında $T^*$ eşleniği daha çok yapı katar. Öz-eşlenik bir operatörün spektrumu gerçektir ve $\langle x, T x \rangle$'in birim küre üzerindeki en küçük değeri ile en büyük değeri arasındadır.
+$S$, $M$ ve $V$ operatörlerinin üçünün de özdeğeri yoktur, ama her birinin boş olmayan bir spektrumu vardır. Karmaşık bir $X \ne \{0\}$ Banach uzayı üzerindeki sınırlı bir operatörün spektrumu boş olmayan kompakt bir kümedir ve en büyük modülü $\lVert T^n \rVert^{1/n}$'nin limitidir. Bir Hilbert uzayında $T^*$ eşleniği daha çok yapı katar. Öz-eşlenik bir operatörün spektrumu gerçektir ve $\langle x, T x \rangle$'in birim küre üzerindeki infimumu ile supremumu arasındadır.
 
 ## Hedefler
 

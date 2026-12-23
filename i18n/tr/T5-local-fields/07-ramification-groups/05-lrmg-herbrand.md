@@ -1,7 +1,7 @@
 ---
 title: "Bölüm grupları ve Herbrand fonksiyonu"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "99cd50a4"
+source_hash: "d85eca82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $L = \mathbb{Q}_2(\zeta_8)$ ve $\sqrt2 = \zeta + \zeta^{-1}$ ile $M = \mathbb{Q}
 
 $3$'ü $2$ yapan kuralı arıyoruz. İlk adım, $M/K$'nin $i_{G/H}$ fonksiyonu için bir formüldür.
 
-::: proposition prop:lrmg-quotient-function (Bölüm grubunun fonksiyonu)
+::: proposition prop:lrmg-quotient-function (Bölüm grubunun fonksiyonu) {lean="none: the proof needs one generator for the ring of integers, which this library has not stated yet"}
 Her $s \in G/H$ için
 $$ i_{G/H}(s) = \frac1{e(L/M)} \sum_{\sigma \mapsto s} i_G(\sigma) , $$ {#eq:lrmg-quotient-sum}
 geçerlidir; burada $\sigma$, $G$'nin görüntüsü $s$ olan elemanlarını dolaşır.
@@ -53,7 +53,7 @@ $G_1, G_2, G_3, G_4$'ün mertebeleri $4, 2, 2, 1$'dir. Demek ki $\varphi_{L/K}(1
 $\mathbb{Q}_2(\zeta_8)/\mathbb{Q}_2$'nin Herbrand fonksiyonu. Eğim $\frac1{[G_0 : G_u]}$'dur. $u = 1$ ve $u = 3$ sıçramalarında değişir. Oradaki değerler $1$ ve $2$'dir.
 :::
 
-::: lemma lem:lrmg-herbrand-sum (Bir toplam olarak fonksiyon)
+::: lemma lem:lrmg-herbrand-sum (Bir toplam olarak fonksiyon) {lean="none: the proof is long and is left to a later pass"}
 Bütün $u \geq -1$'ler için
 $$ \varphi_{L/K}(u) + 1 = \frac1{\lvert G_0 \rvert} \sum_{\sigma \in G} \min\bigl( i_G(\sigma), u + 1 \bigr) . $$ {#eq:lrmg-min-sum}
 :::
@@ -64,7 +64,7 @@ $$ \varphi_{L/K}(u) + 1 = \frac1{\lvert G_0 \rvert} \sum_{\sigma \in G} \min\big
 
 ## Herbrand teoremi
 
-::: theorem thm:lrmg-herbrand (Herbrand teoremi)
+::: theorem thm:lrmg-herbrand (Herbrand teoremi) {lean="none: the proof needs the function of the quotient, which this library has not stated yet"}
 $H$, $G$'nin sabit cismi $M$ olan bir normal alt grubu olsun. Bütün $u \geq -1$'ler için $G_u$'nun $G/H$'deki görüntüsü şudur:
 $$ G_uH/H = (G/H)_{\varphi_{L/M}(u)} . $$ {#eq:lrmg-herbrand-theorem}
 :::
@@ -80,7 +80,7 @@ Gerisi denk ifadelerin bir zinciridir. $s$ elemanı ancak ve ancak $m(s) \geq u 
 
 Örnekte $\varphi_{L/M}$, sıçraması $1$ olan $H = \{1, \sigma_7\}$ grubunun fonksiyonudur. Demek ki $\varphi_{L/M}(3) = 1 + \frac12(3 - 1) = 2$'dir. Bu, $3$'ten $2$'ye değişimdir.
 
-::: proposition prop:lrmg-tower (Kuleler)
+::: proposition prop:lrmg-tower (Kuleler) {lean="none: the proof needs Herbrand's theorem, which this library has not stated yet"}
 $H$, $G$'nin sabit cismi $M$ olan bir normal alt grubu olsun. O zaman
 $$ \varphi_{L/K} = \varphi_{M/K} \circ \varphi_{L/M} , \qquad \psi_{L/K} = \psi_{L/M} \circ \psi_{M/K} . $$ {#eq:lrmg-tower}
 :::

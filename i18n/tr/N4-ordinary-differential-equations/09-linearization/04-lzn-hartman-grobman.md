@@ -1,7 +1,7 @@
 ---
 title: Hartman-Grobman teoremi
 source: content/N4-ordinary-differential-equations/09-linearization/04-lzn-hartman-grobman.md
-source_hash: "a99fe6e6"
+source_hash: "8c6790c4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Bir eşleniklik, $\mathbf{p}$'ye yakınsayan bir çözümü $\mathbf{0}$'a yakı
 1. Yakındaki bütün çözümlerin $\mathbf{p}$'ye yakınsayıp yakınsamadığına (bütün gerçek kısımlar negatif), hepsinin uzaklaşıp uzaklaşmadığına (hepsi pozitif) ya da bazılarının yakınsayıp bazılarının uzaklaştığına (iki işaret de var),
 2. Çözümleri $t \to \infty$ ya da $t \to -\infty$ iken $\mathbf{p}$'ye yakınsayan noktalar kümelerinin boyutlarına. Bunlar $E^s$ ve $E^u$'nun bir homeomorfizma altındaki görüntüleridir, dolayısıyla $\dim E^s$ ve $\dim E^u$ boyutlarında topolojik manifoldlardır.
 
-Eşleniklik, bir homeomorfizmanın bükebileceği her şeyi unutur. Kararlı bir düğüm ile kararlı bir odak topolojik eşleniktir: her çemberi yarıçapa bağlı bir açıyla döndüren $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$ dönüşümü spirallerin sarmalını açabilir ve @exr:lzn-sinks-conjugate bunu uygular. Yaklaşma hızları da kaybolur. Bir boyutta $x' = -x$ ve $x' = -2x$ denklemleri $h(x) = x |x|$ ile eşleniktir, çünkü $h(e^{-t} x) = e^{-2t} h(x)$ olur. $h$'nin tersi $0$'da türevlenebilir değildir ve hiçbir eşleniklik, tersi de türevlenebilir olacak biçimde türevlenebilir olamaz, çünkü $0$'daki türevi $-1$ hızını $-2$ hızına taşımak zorunda kalırdı. İki pürüzsüz sistem arasında, türevlenebilir hiçbir eşleniklik yokken türevlenebilir olmayan bir eşleniklik bulunabilir, bu yüzden teorem genel olarak pürüzsüz bir eşlenikliğe iyileştirilemez.
+Eşleniklik, bir homeomorfizmanın bükebileceği her şeyi unutur. Kararlı bir düğüm ile kararlı bir odak topolojik eşleniktir: her çemberi yarıçapa bağlı bir açıyla döndüren $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$ dönüşümü spirallerin sarmalını açabilir ve @exr:lzn-sinks-conjugate bunu uygular. Yaklaşma hızları da kaybolur. Bir boyutta $x' = -x$ ve $x' = -2x$ denklemleri $h(x) = x |x|$ ile eşleniktir, çünkü $h(e^{-t} x) = e^{-2t} h(x)$ olur. $h$'nin tersi $0$'da türevlenebilir değildir ve hiçbir eşleniklik, tersi de türevlenebilir olacak biçimde türevlenebilir olamaz, çünkü $0$'daki türevi $-1$ hızını $-2$ hızına taşımak zorunda kalırdı. İki pürüzsüz sistem yalnızca difeomorfizma olmayan homeomorfizmalarla eşlenik olabilir, bu yüzden teorem genel olarak pürüzsüz bir eşlenikliğe iyileştirilemez.
 
 ## Bir örnek
 

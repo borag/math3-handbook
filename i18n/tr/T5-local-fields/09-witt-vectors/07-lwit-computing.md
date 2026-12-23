@@ -1,7 +1,7 @@
 ---
 title: "Witt vektörleriyle hesap"
 source: content/T5-local-fields/09-witt-vectors/07-lwit-computing.md
-source_hash: "927b598c"
+source_hash: "1ec621f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ func Structure(p, size int, phi func(x, y Poly) Poly) ([]Poly, error) {
 
 Burada `Ghost(p, n, f)`, $w_n(f_0, \dots, f_n)$'dir ve eksik bir $f_n$, $0$ sayılır. Sonuçlar ne kadar büyüktür? $X_i$ ve $Y_i$ değişkenlerine $p^i$ ağırlığını verin. Bir tek terimlinin ağırlığı, çarpanlarının ağırlıklarının toplamıdır.
 
-::: proposition prop:lwit-weight ($S_n$'nin ağırlığı ve derecesi)
+::: proposition prop:lwit-weight ($S_n$'nin ağırlığı ve derecesi) {lean="none: the proof is long and is left to a later pass"}
 $S_n$'nin bütün tek terimlilerinin ağırlığı $p^n$'dir. $n \geq 1$ için $S_n$'de $X_0^{p^n - 1}Y_0$'ın katsayısı $-1$'dir. Demek ki $S_n$'nin derecesi $p^n$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Zsigmondy teoremi
 source: content/T1-elementary-number-theory/12-olympiad-methods/04-oly-zsigmondy.md
-source_hash: "82540eff"
+source_hash: "478fc3fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $2 \leq n \leq 24$ için $2^n - 1$ sayısının ilkel asal bölenleri $p$, $\log
 
 ## $a \geq 3$ için bir ispat
 
-$b = 1$ ve $a \geq 3$ durumunu, @def:cheb-cyclotomic tanımındaki siklotomik polinomlarla ispatlıyoruz. $a^n - 1$ sayısının ilkel asal bölenleri $\Phi_n(a)$'yı böler, çünkü $x^n - 1$, $\Phi_n(x)$ ile $n$'nin has bölenleri $k$ için $x^k - 1$ polinomlarının çarpımıdır. @prop:cheb-cyclotomic-divisors gereğince, $\Phi_n(a)$'nın $q \nmid n$ olan bir asal çarpanı $q$ ilkeldir. Öbür asal çarpanlar azdır.
+$b = 1$ ve $a \geq 3$ durumunu, @def:cheb-cyclotomic tanımındaki siklotomik polinomlarla ispatlıyoruz. $a^n - 1$ sayısının ilkel asal bölenleri $\Phi_n(a)$'yı böler. Gerçekten $x^n - 1$, $n$'nin bölenleri $k$ için $\Phi_k(x)$ polinomlarının çarpımıdır. Bir $k$ has böleni için $\Phi_k(a)$ sayısı $a^k - 1$'i böler; ilkel bir asal bölen ise $a^k - 1$'i bölmez. @prop:cheb-cyclotomic-divisors gereğince, $\Phi_n(a)$'nın $q \nmid n$ olan bir asal çarpanı $q$ ilkeldir. Öbür asal çarpanlar azdır.
 
 ::: proposition prop:oly-zsigmondy-weak ($\Phi_n(a)$'nın ilkel olmayan asal çarpanları)
 $a \geq 2$ ve $n \geq 3$ olsun ve $q$, $\Phi_n(a)$'nın $a^n - 1$ sayısının ilkel asal böleni olmayan bir asal çarpanı olsun. O zaman $q$, $n$'nin en büyük asal çarpanıdır ve $q^2 \nmid \Phi_n(a)$ olur. $a \geq 3$ ise $a^n - 1$ sayısının bir ilkel asal böleni vardır.

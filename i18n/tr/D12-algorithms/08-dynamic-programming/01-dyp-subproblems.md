@@ -1,7 +1,7 @@
 ---
 title: Alt problemler ve bellekleme
 source: content/D12-algorithms/08-dynamic-programming/01-dyp-subproblems.md
-source_hash: "80ae2eb0"
+source_hash: "4d135935"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Fibonacci özyinelemesinin alt problem çizgesinin köşeleri $0, \dots, n$'dir 
 
 Çizge döngüsüz olmalıdır. Bir $P \to \dots \to P$ döngüsü, $P$'nin yanıtının kendisine bağlı olduğu anlamına gelirdi ve özyineleme durmazdı. Bellekleme, çizgeyi en üstteki problemden başlayan derinlik öncelikli aramanın sırasıyla gezer ve bir alt problem, kullandığı bütün alt problemlerden sonra biter. Aşağıdan doldurma, her alt problemin kullandığı alt problemlerden sonra geldiği bir sıra ister. Bu, ters çevrilmiş çizgenin bir topolojik sırasıdır (@def:gra-topological). Çoğu problemde sıra doğaldır: artan $k$, artan önekler ya da artan aralık uzunlukları.
 
-::: proposition prop:dyp-memo-cost (Bir dinamik programın maliyeti)
+::: proposition prop:dyp-memo-cost (Bir dinamik programın maliyeti) {lean="none: the statement counts the calls of a recursion with memoization, and this library has no model of memoization yet"}
 Bir indirgeme bağıntısının alt problem kümesi $V$ olsun ve her $P \in V$ için, $P$'nin kullandığı yanıtlar bilindikten sonra $P$'nin yanıtı $w(P)$ adımda bulunsun. Her tablo bakışı $O(1)$ adım alıyorsa, bellekleme ve topolojik sırayla aşağıdan doldurma ikisi de $O\bigl(\sum_{P \in V} (1 + w(P))\bigr)$ adım alır.
 :::
 

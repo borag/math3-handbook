@@ -1,7 +1,7 @@
 ---
 title: Dizgiler ve saf eşleyici
 source: content/D12-algorithms/10-strings/01-str-naive.md
-source_hash: "416e9881"
+source_hash: "c13ffd5a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Bu örnekte israf açıktır. 0 kaydırması son harfinde başarısız olduktan 
 
 Çoğu metinde saf eşleyici hızlıdır. Uyuşmazlık çoğunlukla ilk ya da ikinci harfte gelir ve o zaman bir kaydırma bir ya da iki karşılaştırmaya mal olur.
 
-::: proposition prop:str-naive-expected (Rastgele bir metinde saf eşleyici)
+::: proposition prop:str-naive-expected (Rastgele bir metinde saf eşleyici) {lean="none: the statement uses a random text with independent uniform letters, which this library has not stated yet"}
 $|\Sigma| = \sigma \ge 2$ olsun, $p$ uzunluğu $m$ olan herhangi bir örüntü olsun ve $t$'nin $n$ harfi bağımsız ve $\Sigma$ üzerinde düzgün dağılımlı olsun. O zaman @alg:str-naive algoritmasının beklenen karşılaştırma sayısı en çok $\frac{\sigma}{\sigma - 1}(n - m + 1) \le 2(n - m + 1)$ olur.
 :::
 

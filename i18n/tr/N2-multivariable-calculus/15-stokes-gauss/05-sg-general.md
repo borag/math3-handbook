@@ -1,14 +1,14 @@
 ---
 title: Genel teoremler ve varsayımları
 source: content/N2-multivariable-calculus/15-stokes-gauss/05-sg-general.md
-source_hash: "63f5888f"
+source_hash: "6f2eeb51"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Gauss teoremini temel cisimler için ispatladık. Karşılaştığımız cisimlerin çoğu sonlu sayıda temel cisme kesilebilir, tıpkı Bölüm 13'te düzlem bölgelerini temel bölgelere kestiğimiz gibi (@prop:green-pieces). O zaman teorem bütün cisim için geçerlidir. Her iç yüz iki parçaya aittir ve orada iki dış normal birbirinin tersidir, bu yüzden iç yüzlerden geçen akılar birbirini götürür. Geriye bütün cismin sınırından geçen akı kalır.
 
-::: theorem thm:gauss-general (Gauss teoremi ya da diverjans teoremi)
+::: theorem thm:gauss-general (Gauss teoremi ya da diverjans teoremi) {lean="none: the statement uses closed surfaces made of several patches with the outward normal, which this library has not defined yet"}
 $E \subseteq \mathbb{R}^3$, sınırı $\partial E$ her biri sonlu sayıda regüler yüzey yamasından oluşan sonlu sayıda kapalı yüzeyin birleşimi olan kompakt bir küme olsun ve $\partial E$ üzerinde $\mathbf{n}$ dış normali alınsın. $\mathbf{F}$, $E$'yi içeren bir açık küme üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{\partial E} \mathbf{F} \cdot \mathbf{n} \, dS = \iiint_E \operatorname{div} \mathbf{F} \, dV . $$ {#eq:sg-gauss-general}
 :::

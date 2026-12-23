@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N8-fourier-analysis/04-series-at-work/solutions.md
-source_hash: "d1f0648d"
+source_hash: "11e039ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ Demek ki $z$'nin katsayıları toplanabilirdir ve @thm:fser-absolute-convergence
 :::
 
 ::: solution exr:fwrk-counts-compute
-1. Bulunan sayılar $501$ ve $500\,002$'dir. Kısım 4.4'teki tam sayı testi, $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ çift sayı olan $n$'leri kesin bir tam sayı karekökü ile sayar ve aynı sayıları verir.
+1. Bulunan sayılar $501$ ve $500\,002$'dir. Tam sayı testi, $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ çift sayı olan $n$'leri kesin bir tam sayı karekökü ile sayar ve aynı sayıları verir.
 2. Sapmalar $0.0147186$, $0.0016944$, $0.000264698$, $3.17697 \cdot 10^{-5}$ ve $3.76123 \cdot 10^{-6}$'dır. $N D_N / \log N$ değerleri $0.3196$, $0.2453$, $0.2874$, $0.2759$ ve $0.2722$'dir. Bunlar sınırlı kalır: sürekli kesri $[1; 2, 2, \dots]$ olan $\sqrt2$ için sapma $\log N / N$ mertebesindedir [@kuipers1974, Bölüm 2].
 :::
 

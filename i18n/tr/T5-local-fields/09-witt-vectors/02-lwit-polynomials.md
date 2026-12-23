@@ -1,7 +1,7 @@
 ---
 title: "Witt polinomları"
 source: content/T5-local-fields/09-witt-vectors/02-lwit-polynomials.md
-source_hash: "d627607a"
+source_hash: "70a5b637"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Toplamdaki binom katsayıları $p \in J$'ye bölünür ve $z^i \in J^m$'dir. Dem
 
 Hangi $u_0, u_1, \ldots$ dizileri, $w_0, w_1, \ldots$ polinomlarının aynı bir $x_0, x_1, \ldots$ dizisindeki değerleridir? $p$'ye bölmemize izin varsa her dizi böyledir. Sıradaki lemma soruyu, bölmemize izin olmayan bir halkada cevaplar. Lemma Dwork'a aittir.
 
-::: lemma lem:lwit-dwork (Hangi diziler değerdir?)
+::: lemma lem:lwit-dwork (Hangi diziler değerdir?) {lean="none: Mathlib has no Dwork lemma for ghost components"}
 $R$, $p$'nin bir sıfır bölen olmadığı bir halka olsun. $\varphi: R \to R$, bütün $x \in R$ için $\varphi(x) \equiv x^p \pmod{pR}$ olan bir halka homomorfizması olsun. $R$'deki bir $u_0, u_1, \ldots$ dizisi, ancak ve ancak şu geçerliyse $x_i \in R$ ile $u_n = w_n(x_0, \dots, x_n)$ biçimindedir:
 $$ u_n \equiv \varphi(u_{n - 1}) \pmod{p^nR} \qquad \text{bütün değerler için: } n \geq 1 . $$ {#eq:lwit-dwork}
 Bu durumda $x_0, x_1, \ldots$ dizisi biriciktir.

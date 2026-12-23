@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A3-groups/11-free-groups/solutions.md
-source_hash: "50f3d1b9"
+source_hash: "71bd1209"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Her birinin rankı 3'tür. @eq:pres-schreier-rank, $n = 2$ ve $k = 2$ için bunu
    - $A_4$: $a = (1\ 2)(3\ 4)$ ve $b = (1\ 2\ 3)$, çarpımlarının mertebesi 3'tür.
    - $S_4$: $a = (1\ 2)$ ve $b = (2\ 3\ 4)$, çarpımları bir 4-devirdir. Mertebesi 3 ve 4 olan elemanlar ile tek permütasyon olan bir eleman içeren bir alt grup üretirler, bu da $S_4$'tür.
    - $A_5$: $a = (1\ 2)(3\ 4)$ ve $b = (1\ 3\ 5)$, çarpımları bir 5-devirdir. Mertebesi 2, 3 ve 5'e bölünen bir $A_5$ alt grubunu üretirler. Mertebesi 30 olan bir alt grubun indeksi 2 olurdu ve bu alt grup normal olurdu, ama $A_5$ basittir. Yani alt grup $A_5$'tir.
-2. $\alpha$ ve $\beta$ dönüşümleri $\mathbb{C}$'nin birebir örten dönüşümleridir ve $\alpha^2 = \beta^3 = \mathrm{id}$ sağlarlar. İki sıradaki çarpımları da $z \mapsto c - \omega z$ biçimindedir ve $-\omega$ altıncı dereceden ilkel bir birim köktür. $\mu \neq 1$ olan bir $z \mapsto \mu z + c$ dönüşümü $z_0 = c/(1 - \mu)$ noktasını sabit bırakır ve $z - z_0 \mapsto \mu (z - z_0)$ olarak etki eder. Yani mertebesi $\mu$'nün mertebesidir, burada 6'dır. Böylece $a \mapsto \alpha$, $b \mapsto \beta$ dönüşümü $G_6$'nın bağıntılarına uyar. Görüntü $\beta \alpha \beta^{-1} : z \mapsto \omega - z$ dönüşümünü içerir, sonra da $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$ dönüşümünü içerir. Bu öteleme sonsuz mertebelidir, dolayısıyla $G_6$ sonsuzdur. $G_6$'nın görüntüleri, düzlemin eşkenar üçgenlerle döşemesinin, köşelerinin her renk sınıfını koruyan simetrileri olarak etki eder.
+2. $\alpha$ ve $\beta$ dönüşümleri $\mathbb{C}$'nin birebir örten dönüşümleridir ve $\alpha^2 = \beta^3 = \mathrm{id}$ sağlarlar. İki sıradaki çarpımları da $z \mapsto c - \omega z$ biçimindedir ve $-\omega$ altıncı dereceden ilkel bir birim köktür. $\mu \neq 1$ olan bir $z \mapsto \mu z + c$ dönüşümü $z_0 = c/(1 - \mu)$ noktasını sabit bırakır ve $z - z_0 \mapsto \mu (z - z_0)$ olarak etki eder. Yani mertebesi $\mu$'nün mertebesidir, burada 6'dır. Böylece $a \mapsto \alpha$, $b \mapsto \beta$ dönüşümü $G_6$'nın bağıntılarına uyar. Görüntü $\beta \alpha \beta^{-1} : z \mapsto \omega - z$ dönüşümünü içerir, sonra da $\alpha \circ \beta \alpha \beta^{-1} : z \mapsto z + 1 - \omega$ dönüşümünü içerir. Bu öteleme sonsuz mertebelidir, dolayısıyla $G_6$ sonsuzdur. Düzlemin eşkenar üçgenlerle döşemesinin $\mathbb{Z}[\omega]$ köşelerini, komşu köşelerin renkleri farklı olacak biçimde üç renkle boyayın. O zaman $G_6$, döşemenin, $\alpha \circ \beta$'nın merkezi olan $-\omega$'nın renk sınıfını koruyan dönmelerinin ve ötelemelerinin grubu olarak etki eder. $\alpha$ dönüşümü öbür iki sınıfın yerini değiştirir.
 :::
 
 ::: solution exr:pres-schreier-transversal

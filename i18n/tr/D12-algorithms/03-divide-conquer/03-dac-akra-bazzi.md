@@ -1,7 +1,7 @@
 ---
 title: Akra-Bazzi teoremi
 source: content/D12-algorithms/03-divide-conquer/03-dac-akra-bazzi.md
-source_hash: "5a46648f"
+source_hash: "3b17022f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $\varphi(p) = \sum_i a_i b_i^p$ fonksiyonu süreklidir ve her $b_i < 1$ olduğu 
 
 Tek parça için $a b^p = 1$ eşitliği $p = \log_{1/b} a$ verir. Bu, ana teoremdeki yaprakların üssüdür. Genel durumda $x^p$, özyineleme ağacının yapraklarının ağırlıklı bir sayımıdır ve aşağıdaki integral bütün düzeylerin $g$ işini toplar.
 
-::: theorem thm:dac-akra-bazzi (Akra-Bazzi teoremi)
+::: theorem thm:dac-akra-bazzi (Akra-Bazzi teoremi) {lean="none: Mathlib has the Akra-Bazzi theorem only for recurrences on the natural numbers, with a sum in place of the integral"}
 $T$, $g$ fonksiyonu polinom büyümeye sahip (@def:dac-polynomial-growth) bir Akra-Bazzi indirgeme bağıntısını (@def:dac-akra-bazzi-recurrence) sağlasın. $p$, $\sum_i a_i b_i^p = 1$ olan gerçek sayı olsun. O zaman
 $$
 T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \Bigr) .

@@ -1,7 +1,7 @@
 ---
 title: Polinom zamanlı indirgemeler
 source: content/D12-algorithms/11-np-reductions/04-npc-reductions.md
-source_hash: "22c5c677"
+source_hash: "623d2aa1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $A$'dan $B$'ye bir $f$ indirgemesi. $A$'nın her evet örneğini $B$'nin bir eve
 
 $A \le_p B$, $A$'nın bir polinom farkıyla $B$'den daha zor olmadığını söyler. Aşağıdaki iki kural bunu kesinleştirir.
 
-::: theorem thm:npc-reduction-transitive (İndirgemelerin bileşkesi)
+::: theorem thm:npc-reduction-transitive (İndirgemelerin bileşkesi) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 $A \le_p B$ ve $B \le_p C$ ise $A \le_p C$ olur.
 :::
 
@@ -37,7 +37,7 @@ $A \le_p B$ ve $B \le_p C$ ise $A \le_p C$ olur.
 $f$ ve $g$ indirgemeler olsun. Uzunluğu $n$ olan girdilerde en çok $p(n)$ ve $q(n)$ adımda hesaplansınlar. Burada $p$ ve $q$ negatif olmayan katsayılı polinomlardır. Bir makine her adımda en çok bir simge yazar, bu yüzden $|f(x)| \le |x| + p(|x|)$ olur. $g(f(x))$'i, önce birinci makineyi sonra ikinci makineyi çalıştırarak hesaplayın. Bu en çok $p(n) + q(n + p(n))$ adım alır ve bu, $n = |x|$'e göre bir polinomdur. Ayrıca $x \in A \iff f(x) \in B \iff g(f(x)) \in C$ olur.
 :::
 
-::: proposition prop:npc-p-closed (P ve NP indirgemeler altında kapalıdır)
+::: proposition prop:npc-p-closed (P ve NP indirgemeler altında kapalıdır) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 $A \le_p B$ olsun. $B \in \mathrm{P}$ ise $A \in \mathrm{P}$ olur. $B \in \mathrm{NP}$ ise $A \in \mathrm{NP}$ olur.
 :::
 
@@ -91,7 +91,7 @@ Testler her iki önermeyi de, bütün alt kümeler üzerinde bir arama ile, en �
 
 $G$'nin bir Hamilton yolu, her köşeden bir kez geçen bir yoldur. HAM-PATH, böyle bir yolu olan çizgelerin kümesi olsun. Bir yol, kapanış ayrıtı olmayan bir döngüdür, bu yüzden yeni bir köşe onu kapatabilir.
 
-::: proposition prop:npc-path-cycle (Hamilton yolu ve döngüsü)
+::: proposition prop:npc-path-cycle (Hamilton yolu ve döngüsü) {lean="none: the proof turns a Hamiltonian path into a cycle through the new vertex and back, and it is long"}
 $n \ge 2$ köşeli bir $G$ çizgesi için $G^+$, $G$'ye $G$'nin bütün köşelerine bağlanan yeni bir $z$ köşesi eklenerek elde edilen çizge olsun. O zaman $G$'nin bir Hamilton yolu, ancak ve ancak $G^+$'nın bir Hamilton döngüsü varsa vardır. Yani HAM-PATH $\le_p$ HAM-CYCLE.
 :::
 

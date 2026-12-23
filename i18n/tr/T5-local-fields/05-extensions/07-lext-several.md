@@ -1,7 +1,7 @@
 ---
 title: "Birden çok genişlemesi olan bir cisim"
 source: content/T5-local-fields/05-extensions/07-lext-several.md
-source_hash: "1e293bb7"
+source_hash: "d8d84f13"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $$ h(x) = h_1(x) \cdots h_g(x) , $$ {#eq:lext-local-factors}
 biçiminde indirgenebilir olabilir. Bunlar birbirinden farklıdır, çünkü $h(x)$ ayrılabilirdir.
 
-::: theorem thm:lext-tensor ($v$'nin üstündeki yerler)
+::: theorem thm:lext-tensor ($v$'nin üstündeki yerler) {lean="none: Mathlib has the places of a number field and their completions, but not the decomposition of the tensor product"}
 $K$, $v$ ve $L = K(a)$ yukarıdaki gibi olsun.
 
 1. Her $j$ için $L$'nin $v$'nin üstünde, şu özelliği olan yalnız bir $w_j$ yeri vardır: $K_v$ üzerinde, $x$'i $a$'ya gönderen bir $K_v[x]/(h_j) \cong L_{w_j}$ izomorfizması vardır. $w_1, \dots, w_g$ yerleri birbirinden farklıdır ve $L$'nin $v$'nin üstündeki bütün yerleridir.
@@ -33,7 +33,7 @@ $$ L \otimes_K K_v \cong \prod_{w \mid v} L_w . $$ {#eq:lext-tensor}
 
 $K = \mathbb{Q}$ ve $v = p$ için bu, @thm:padl-factors teoremidir. Burada, bir mutlak değeri olan bütün cisimler için geçerlidir. $K = \mathbb{Q}$ ve $v = \infty$ için $h_j(x)$ çarpanlarının derecesi $1$ ya da $2$'dir ve bir sayı cisminin gerçek yerlerini ve karmaşık yerlerini elde ederiz.
 
-::: corollary cor:lext-local-norm (Yerel dereceler, normlar ve izler)
+::: corollary cor:lext-local-norm (Yerel dereceler, normlar ve izler) {lean="none: the proof needs the decomposition of the tensor product into completions, which Mathlib does not have"}
 $y \in L$ olsun.
 
 1. Norm ve iz $N_{L/K}(y) = \prod_{w \mid v} N_{L_w/K_v}(y)$ ve $\operatorname{Tr}_{L/K}(y) = \sum_{w \mid v} \operatorname{Tr}_{L_w/K_v}(y)$'dir.

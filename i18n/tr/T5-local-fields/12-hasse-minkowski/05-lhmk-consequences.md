@@ -1,14 +1,14 @@
 ---
 title: "Sonuçlar"
 source: content/T5-local-fields/12-hasse-minkowski/05-lhmk-consequences.md
-source_hash: "6bd3c471"
+source_hash: "22424d14"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Sıfırlar üzerine bir teorem, değerler ve denklik üzerine de bir teoremdir. Şimdi bu sonuçları $\mathbb{Q}$ için çıkarıyoruz. Bu kısımda bütün formlar dejenere olmayan formlardır.
 
-::: corollary cor:lhmk-meyer (Meyer teoremi)
+::: corollary cor:lhmk-meyer (Meyer teoremi) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 $Q$, $\mathbb{Q}$ üzerinde rankı $n \geq 5$ olan, pozitif ve negatif değerler alan bir kuadratik form olsun. O zaman $Q$'nun $\mathbb{Q}$ üzerinde bir sıfırı vardır.
 :::
 
@@ -18,7 +18,7 @@ $Q$ belirsiz işaretli olduğundan $\mathbb{R}$ üzerinde bir sıfır vardır. H
 
 Bu sonuca **Meyer teoremi** (Meyer's theorem) denir ve o, Hasse ve Minkowski'nin teoreminden önce biliniyordu. Beş değişkenden itibaren sonlu yerlerin hiçbir zarar vermediğini söyler. $5$ sınırı en iyisidir: @ex:lhmk-one-bad-place gereğince $x^2 + y^2 + z^2 - 7w^2$ belirsiz işaretlidir ve hiçbir sıfırı yoktur.
 
-::: corollary cor:lhmk-represents (Değerler)
+::: corollary cor:lhmk-represents (Değerler) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 $Q$, $\mathbb{Q}$ üzerinde bir form ve $a \in \mathbb{Q}^\times$ olsun. O zaman $Q$, ancak ve ancak her $v$ yeri için $\mathbb{Q}_v$ üzerinde $a$'yı temsil ediyorsa $\mathbb{Q}$ üzerinde $a$'yı temsil eder.
 :::
 
@@ -28,7 +28,7 @@ $Q$, $\mathbb{Q}$ üzerinde bir form ve $a \in \mathbb{Q}^\times$ olsun. O zaman
 
 ## Denklik
 
-::: theorem thm:lhmk-equivalence (Bütün yerlerde denklik)
+::: theorem thm:lhmk-equivalence (Bütün yerlerde denklik) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 $Q$ ve $Q'$, $\mathbb{Q}$ üzerinde rankları aynı olan formlar olsun. Bunlar ancak ve ancak her $v$ yeri için $\mathbb{Q}_v$ üzerinde denkse $\mathbb{Q}$ üzerinde denktir.
 :::
 
@@ -51,7 +51,7 @@ $d(Q)$'yu $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$'de bilmek yeterlidir, çünk
 
 Değişmezler arasında bağıntılar vardır. $\varepsilon_v$ işaretlerinin çarpımı $1$'dir, çünkü bunlar sembollerin çarpımlarıdır. Sonraki teorem, farklı yerler arasındaki biricik bağıntının bu olduğunu söyler.
 
-::: theorem thm:lhmk-existence (Değişmezleri verilen formlar)
+::: theorem thm:lhmk-existence (Değişmezleri verilen formlar) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 $n \geq 1$, $d \in \mathbb{Q}^\times$, $r + s = n$ olan $r, s \geq 0$ ve her $v$ yeri için $\varepsilon_v \in \{1, -1\}$ olsun. $\mathbb{Q}$ üzerinde rankı $n$, diskriminantı $d$, imzası $(r, s)$ ve Hasse değişmezleri $\varepsilon_v$ olan bir form, ancak ve ancak şu koşullar geçerliyse vardır:
 
 1. $\varepsilon_v$'lerin sonlu sayıda yer dışında hepsi $1$'dir ve $\prod_v \varepsilon_v = 1$'dir;

@@ -1,7 +1,7 @@
 ---
 title: "Dışbükey olmayan optimizasyon: neler garanti edilebilir"
 source: content/C4-optimization/12-nonconvex/index.md
-source_hash: "1847b3e6"
+source_hash: "d4ff2cd3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$ olsun. Gradyanı $(x, y^3 - 
 $f(x, y) = \frac12 x^2 - \frac12 y^2 + \frac14 y^4$ üzerinde $\frac18$ adımlı gradyan inişi, $[-1, 1]^2$ içindeki on iki rastgele başlangıç noktasından, $12$ tohumuyla. İnce eğriler $f$'nin $-0.2$, $-0.1$, $0$, $0.25$ ve $0.6$ düzey eğrileridir. $0$ düzeyi orijindeki kesin eyer noktasından geçer. Her yol, $(0, 1)$ ya da $(0, -1)$ minimum noktalarından başlangıcının tarafında olanında biter ve $y = 0$ doğrusunun yakınından başlayan yollar önce eyer noktasının yakınından geçer.
 :::
 
-Fonksiyon dışbükey değildir ve Bölüm 6 ile 10 arasındaki hiçbir şey ona bu hâliyle uygulanamaz. İstatistiğin, sinyal işlemenin ve makine öğrenmesinin çoğu problemi bu türdendir. Bu bölüm, yine de neyin ispatlanabileceğini sorar. Bazı garantiler tümüyle ayakta kalır: gradyan inişi, Bölüm 6'daki hızla, gradyanı küçük olan bir nokta bulur ve dışbükeylikten zayıf bir eşitsizlik altında global bir minimum noktasına doğrusal olarak yakınsar. Bazıları daha zayıf bir biçimde ayakta kalır: rastgele bir başlangıçtan gradyan inişi kesin eyer noktalarından kaçınır ve pertürbasyonlu bir sürümü onlardan sınırlı bir sürede kaçar. Bazıları ise tümüyle geçersiz olur: bir noktanın yerel minimum noktası olup olmadığına karar vermek NP-zordur ve $n$ değişkenli bir Lipschitz fonksiyonunun global minimumu, $n$'ye göre üstel sayıda değerlendirme gerektirir.
+Fonksiyon dışbükey değildir ve Bölüm 6 ile 10 arasındaki hiçbir şey ona bu hâliyle uygulanamaz. İstatistiğin, sinyal işlemenin ve makine öğrenmesinin çoğu problemi bu türdendir. Bu bölüm, yine de neyin ispatlanabileceğini sorar. Bazı garantiler tümüyle ayakta kalır: gradyan inişi, Bölüm 6'daki hızla, gradyanı küçük olan bir nokta bulur ve kuvvetli dışbükeylikten daha zayıf bir eşitsizlik altında global bir minimum noktasına doğrusal olarak yakınsar. Bazıları daha zayıf bir biçimde ayakta kalır: rastgele bir başlangıçtan gradyan inişi kesin eyer noktalarından kaçınır ve pertürbasyonlu bir sürümü onlardan sınırlı bir sürede kaçar. Bazıları ise tümüyle geçersiz olur: bir noktanın yerel minimum noktası olup olmadığına karar vermek NP-zordur ve $n$ değişkenli bir Lipschitz fonksiyonunun global minimumu, $n$'ye göre üstel sayıda değerlendirme gerektirir.
 
 @sec:ncvx-stationary ve @sec:ncvx-pl hızları verir, @sec:ncvx-saddles ve @sec:ncvx-escape eyer noktalarını ele alır, @sec:ncvx-hard alt sınırları ve iki global yöntemi, @sec:ncvx-benign ise iyi huylu problemleri verir. Programlar `examples/C4/nonconvex/` içindedir.
 

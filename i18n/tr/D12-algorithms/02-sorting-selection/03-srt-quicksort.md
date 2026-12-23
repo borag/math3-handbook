@@ -1,7 +1,7 @@
 ---
 title: Hızlı sıralama
 source: content/D12-algorithms/02-sorting-selection/03-srt-quicksort.md
-source_hash: "74cf8356"
+source_hash: "d24860a6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Birleştirmeli sıralama diziyi anahtarlara bakmadan ortadan böler, yarıları 
 5. $a_{i+1}$ ile $a_{hi}$ anahtarlarının yerini değiştirin ve $q = i + 1$ değerini döndürün
 :::
 
-::: lemma lem:srt-partition (Bölüntüleme)
+::: lemma lem:srt-partition (Bölüntüleme) {lean="none: this library has not stated the partition step as a program on an array with a count of its comparisons"}
 @alg:srt-partition, $a_{lo}, \dots, a_{hi}$ dizisini tam $hi - lo$ karşılaştırmayla permüte eder ve şu koşulları sağlayan bir $q$ konumu döndürür:
 $$
 a_k \le a_q \text{ şu değerler için: } lo \le k < q, \qquad a_q = x, \qquad a_k > a_q \text{ şu değerler için: } q < k \le hi .

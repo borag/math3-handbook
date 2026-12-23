@@ -1,7 +1,7 @@
 ---
 title: Rastgele ağaçlar
 source: content/D2-combinatorics/12-lagrange-inversion/06-lgi-random-trees.md
-source_hash: "10df499d"
+source_hash: "53cc4b6c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bu dağılıma [Borel dağılımı]{.idx} denir. $\lambda = 1$ için değer $n^{
 
 ## Kritik durum
 
-P1, ortalama $\mu$ en çok 1 olduğunda ailenin 1 olasılıkla tükendiğini ispatladı. $\mu = 1$ olan kritik durumda ağaç sonludur ama büyüklüğünün kuyruğu ağırdır. $\lambda = 1$ olan Poisson dağılımı için, Bölüm 11'deki Stirling formülü şunu verir:
+$p_1 < 1$ olsun. P1, bu durumda, ortalama $\mu$ en çok 1 olduğunda ailenin 1 olasılıkla tükendiğini ispatladı. $\mu = 1$ olan kritik durumda ağaç sonludur ama büyüklüğünün kuyruğu ağırdır. $\lambda = 1$ olan Poisson dağılımı için, Bölüm 11'deki Stirling formülü şunu verir:
 $$ \mathbb{P}(N = n) = \frac{n^{n-1} e^{-n}}{n!} \sim \frac{n^{n-1} e^{-n}}{\sqrt{2\pi n} \, (n/e)^n} = \frac{1}{\sqrt{2\pi}} \, n^{-3/2} . $$
 @fig:lgi-progeny içindeki resim, kesin değerleri ve bu biçimi gösterir. Aynı $n^{-3/2}$, varyansı sonlu $\sigma^2 > 0$ olan ve $d > 1$ için $d\mathbb{Z}$ kafesinde yoğunlaşmamış her kritik dağılım için ortaya çıkar. Bir yerel limit teoremi gereğince $\mathbb{P}(S_n = n - 1)$, ortalamadaki normal yoğunluğa, yani $1/(\sigma \sqrt{2\pi n})$ değerine yakındır ve @eq:lgi-dwass onu $n$'ye böler:
 $$ \mathbb{P}(N = n) \sim \frac{1}{\sigma \sqrt{2\pi}} \, n^{-3/2} . $$ {#eq:lgi-critical}

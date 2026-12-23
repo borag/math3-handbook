@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A10-homological-algebra/02-long-exact-sequences/solutions.md
-source_hash: "ddfc3f04"
+source_hash: "180e58f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 ::: answer chk:lexh-ses-cone
 1. $0$'dır. $B/f(A)$ bölüm kompleksi $\operatorname{cone}(f)$'ye kuazi izomorftur ve bu asikliktir.
 2. $\theta = rds = rsd = 0$'dır, dolayısıyla Abel kategorisi durumunda $\delta = 0$'dır.
-3. $A = 0$ için silindir $B$'dir. $B = 0$ için, işaretler farkıyla, $\operatorname{cone}(1_A)[-1]$'dir: terimler $A^i \oplus A^{i+1}$ ve $d(a, a') = (da - a',\ -da')$'dür. $B = 0$'a homotopi denk olduğundan büzülebilirdir.
+3. $A = 0$ için silindir $B$'dir. $B = 0$ için, terimlerin sırası ve bir işaret farkıyla, $\operatorname{cone}(1_A)$'dır: terimler $A^i \oplus A^{i+1}$ ve $d(a, a') = (da - a',\ -da')$'dür. $B = 0$'a homotopi denk olduğundan büzülebilirdir.
 :::
 
 ::: answer chk:lexh-rotation

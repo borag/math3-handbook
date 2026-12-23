@@ -1,7 +1,7 @@
 ---
 title: Güçlü bileşenler
 source: content/D12-algorithms/06-graph-algorithms/04-gra-strong.md
-source_hash: "d06b57ff"
+source_hash: "5130039e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ func (g *Digraph) Kosaraju() (comp []int, k int) {
 }
 ```
 
-::: theorem thm:gra-kosaraju-sharir (Kosaraju ve Sharir)
+::: theorem thm:gra-kosaraju-sharir (Kosaraju ve Sharir) {lean="none: the proof needs the finish times of a depth-first search, which this library has not stated yet"}
 Satır 4'teki aramalar tam olarak $G$'nin güçlü bileşenlerini bulur. Satır 5'in verdiği $0, 1, \dots, k - 1$ numaraları bileşen çizgesinin bir topolojik sırasıdır: $G$'nin iki bileşen arasındaki her yayı daha büyük bir numaraya gider. Algoritma $O(n + m)$ adım sürer.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/N8-fourier-analysis/02-convergence-summability/solutions.md
-source_hash: "d2112a8d"
+source_hash: "d88feae4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:fejr-good-kernels
 1. $K_n \ge 0$ ve $\frac{1}{2\pi} (n + 1) \frac{2\pi}{n + 1} = 1$'dir, dolayısıyla 1. ve 2. özellikler $A = 1$ ile sağlanır. Verilen bir $\delta$ için, $\frac{2\pi}{n + 1} < \delta$ olduğu andan başlayarak $\delta \le |t| \le \pi$ üzerinde $K_n = 0$'dır. $K_n * f(\theta)$ evrişimi, $f$'nin $[\theta - \frac{2\pi}{n+1}, \theta]$ üzerindeki ortalamasıdır; bu, genel olarak bir trigonometrik polinom değildir.
 2. $K_n \ge 0$ ise $|K_n| = K_n$'dir ve $|K_n|$'nin ortalaması $1$'dir.
-3. Sağlanmayan, 3. özelliktir. $|1 + 2 \cos nt|$'nin $\delta \le |t| \le \pi$ üzerindeki ortalaması $0$'a yakınsamaz: $u = nt$ ile, $|1 + 2 \cos u|$'nun bir periyot üzerindeki ortalamasının $\frac{\pi - \delta}{\pi}$ katına yakınsar.
+3. Sağlanmayan, 3. özelliktir. $|1 + 2 \cos nt|$'nin $\delta \le |t| \le \pi$ üzerindeki integrali $0$'a yakınsamaz: $u = nt$ ile, $|1 + 2 \cos u|$'nun bir periyot üzerindeki ortalamasının $2(\pi - \delta)$ katına yakınsar.
 :::
 
 ::: answer chk:fejr-fejer

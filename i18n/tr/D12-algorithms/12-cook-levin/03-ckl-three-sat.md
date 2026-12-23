@@ -1,7 +1,7 @@
 ---
 title: Her tümcede üç literal
 source: content/D12-algorithms/12-cook-levin/03-ckl-three-sat.md
-source_hash: "30f1846b"
+source_hash: "4c558fe0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ CNF-SAT'ın, her tümcesinde üç farklı değişken üzerinde tam üç literal 
 ::: lean def:ckl-three-sat
 :::
 
-::: theorem thm:ckl-three-sat (3-SAT NP-tamdır)
+::: theorem thm:ckl-three-sat (3-SAT NP-tamdır) {lean="none: the proof needs the theorem of Cook and Levin, which this library has not stated yet"}
 3-SAT NP-tamdır.
 :::
 
@@ -48,7 +48,7 @@ Paketin `ToThreeSAT` fonksiyonu ispatı durum durum izler. Testler onu, 0 ile 6 
 
 Her tümcede iki literal olduğunda problem P içindedir. 2-SAT, CNF-SAT'ın en çok iki literalli tümcelerle sınırlanmış hâlidir.
 
-::: proposition prop:ckl-two-sat (2-SAT P içindedir)
+::: proposition prop:ckl-two-sat (2-SAT P içindedir) {lean="none: the proof needs the implication graph of a formula and its strong components, which this library has not stated yet"}
 2-SAT problemine, $n$ değişken ve $m$ tümce için $O(n + m)$ adımda karar verilir.
 :::
 

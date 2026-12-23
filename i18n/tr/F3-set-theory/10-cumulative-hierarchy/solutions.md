@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F3-set-theory/10-cumulative-hierarchy/solutions.md
-source_hash: "789b6144"
+source_hash: "b82aa0ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Her kümenin $\mathrm{WF}$ içinde olduğunu varsayın ve $x$ boş olmayan bir k
 :::
 
 ::: solution exr:cum-omega-one
-$R \subseteq \omega \times \omega$ olan her $R$ bağıntısının rankı en çok $\omega + 1$'dir, bu yüzden $R \in V_{\omega + 2}$ olur ve $\omega$'nın iyi sıralamalarının $W$ kümesi $V_{\omega + 2}$ içindedir. Her sayılabilir $\beta$ ordinali, bir $R \in W$ elemanının sıra tipidir ve $R \in W$ olan her $R$'nin sıra tipi sayılabilirdir. $R$'nin Mostowski çöküşü $\beta$'nın üzerine bir izomorfizmadır; rankı $\omega_1$'in altında olan ikililerden oluşan bir kümedir, bu yüzden $V_{\omega_1}$ içindedir. Böylece “$\beta$, $R$'nin sıra tipidir” formülü $V_{\omega_1}$'de $V$'dekiyle aynı anlama gelir. $V_{\omega_1}$'de değiştirme aksiyom şeması, bu dönüşümün görüntü kümesi olan $\omega_1$'i $V_{\omega_1}$'in bir elemanı yapardı, ama $\operatorname{rank}(\omega_1) = \omega_1$'dir.
+$R \subseteq \omega \times \omega$ olan her $R$ bağıntısının rankı en çok $\omega$'dır, bu yüzden $R \in V_{\omega + 1}$ olur ve $\omega$'nın iyi sıralamalarının $W$ kümesi $V_{\omega + 2}$ içindedir. Her sonsuz sayılabilir $\beta$ ordinali, bir $R \in W$ elemanının sıra tipidir ve $R \in W$ olan her $R$'nin sıra tipi sonsuz ve sayılabilirdir. $R$'nin Mostowski çöküşü $\beta$'nın üzerine bir izomorfizmadır; rankı $\omega_1$'in altında olan ikililerden oluşan bir kümedir, bu yüzden $V_{\omega_1}$ içindedir. Böylece “$\beta$, $R$'nin sıra tipidir” formülü $V_{\omega_1}$'de $V$'dekiyle aynı anlama gelir. $V_{\omega_1}$'de değiştirme aksiyom şeması, bu dönüşümün görüntü kümesi olan $\omega_1 \setminus \omega$'yı $V_{\omega_1}$'in bir elemanı yapardı, ama bu görüntü kümesinin rankı $\omega_1$'dir.
 :::
 
 ::: solution exr:cum-inaccessible-model

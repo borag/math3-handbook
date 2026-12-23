@@ -1,7 +1,7 @@
 ---
 title: Francis çift kaydırması
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md
-source_hash: "7d30fb32"
+source_hash: "65ef643d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Kaydırmalar döngüye girebilir. Alt köşegeninde ve $(1, n)$ köşesinde birl
 
 Mevcut blokta 10 ya da 20 adımdan sonra hiçbir eleman deflasyona uğramadıysa, **istisnai kaydırma** (exceptional shift) döngüyü kırar. $w = \lvert h_{m, m - 1} \rvert + \lvert h_{m - 1, m - 2} \rvert$ ve $h = h_{mm} + 0.75 w$ olmak üzere
 $$ s = 2 h , \qquad t = h^{2} + 0.4375 \, w^{2} , $$ {#eq:qra-exceptional}
-değerleri alınır; yani kaydırmalar, satırları $(h, -0.4375 w)$ ve $(w, h)$ olan matrisin özdeğerleridir. Sabitler EISPACK'ten gelir ve deneyime dayanır. Bunlarla bile yakınsamanın bir ispatı bilinmiyor, ama başarısızlıklar nadirdir.
+değerleri alınır; bunlar, satırları $(h, -0.4375 w)$ ve $(w, h)$ olan matrisin izi ve determinantıdır. Sabitler EISPACK'ten gelir ve deneyime dayanır. Bunlarla bile yakınsamanın bir ispatı bilinmiyor, ama başarısızlıklar nadirdir.
 
 ## Algoritma
 

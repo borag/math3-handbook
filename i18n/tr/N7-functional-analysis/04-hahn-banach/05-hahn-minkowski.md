@@ -1,7 +1,7 @@
 ---
 title: "Minkowski fonksiyoneli"
 source: content/N7-functional-analysis/04-hahn-banach/05-hahn-minkowski.md
-source_hash: "cfe848aa"
+source_hash: "6d8ca9a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $C$, gerçek bir $X$ vektör uzayının bir alt kümesi olsun. Her $x \in X$ iç
 
 $x = 0$ durumu gereğince yutucu bir küme $0$'ı içerir. $C$ dışbükey ve yutucu olsun. $x \in t C$ ve $s \ge t$ ise $x/s = (t/s)(x/t) + (1 - t/s) \, 0$, $C$'nin iki noktasının dışbükey bir bileşimidir, dolayısıyla $x \in s C$ olur. Buradan, $x \in t C$ olan $t > 0$ sayılarının kümesinin $\infty$'a kadar uzanan bir aralık olduğu çıkar. $0 \in C$ olan dışbükey bir küme, ancak ve ancak $C = -C$ ise dengelidir.
 
-Bir normlu uzayda, bir $B(0, r)$ yuvarını içeren her $C$ kümesi yutucudur, çünkü $t > \lVert x \rVert/r$ için $x \in t C$ olur. Bir normun birim yuvarı dışbükey, yutucu ve dengelidir. $\mathbb{R}^2$ içinde, içinde $0$ bulunan bir üçgen dışbükey ve yutucudur, ama dengeli değildir. $\mathbb{R}^2$ içinde $0$'dan geçen bir doğru parçası dışbükey ve dengelidir, ama yutucu değildir.
+Bir normlu uzayda, bir $B(0, r)$ yuvarını içeren her $C$ kümesi yutucudur, çünkü $t > \lVert x \rVert/r$ için $x \in t C$ olur. Bir normun birim yuvarı dışbükey, yutucu ve dengelidir. $\mathbb{R}^2$ içinde, içinde $0$ bulunan bir üçgen dışbükey ve yutucudur, ama dengeli değildir. $\mathbb{R}^2$ içinde orta noktası $0$ olan bir doğru parçası dışbükey ve dengelidir, ama yutucu değildir.
 
 ## Minkowski fonksiyoneli
 

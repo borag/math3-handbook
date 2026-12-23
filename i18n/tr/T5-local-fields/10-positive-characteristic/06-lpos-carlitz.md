@@ -1,7 +1,7 @@
 ---
 title: "Carlitz modülü"
 source: content/T5-local-fields/10-positive-characteristic/06-lpos-carlitz.md
-source_hash: "4610ecef"
+source_hash: "348d8c05"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Carlitz böyle bir etkiyi 1935'te buldu. Grup şimdi, $F = \mathbb{F}_q(t)$'nin 
 $C_t(x) = tx + x^q$ koyuyoruz. $A$'daki $a = a_0 + a_1t + \dots + a_nt^n$ için şu olsun:
 $$ C_a(x) = a_0x + a_1C_t(x) + a_2C_t(C_t(x)) + \dots + a_n\underbrace{C_t(\cdots C_t}_{n}(x)\cdots) . $$ {#eq:lpos-carlitz-definition}
 
-::: lemma lem:lpos-carlitz ($C_a$ için kurallar)
+::: lemma lem:lpos-carlitz ($C_a$ için kurallar) {lean="none: Mathlib has no Carlitz module"}
 $a, b \in A$ ve $c \in \mathbb{F}_q$ olsun.
 
 1. $C_{a + b} = C_a + C_b$, $C_{ab}(x) = C_a(C_b(x))$ ve $C_c(x) = cx$'tir.
@@ -49,7 +49,7 @@ $q = 2$ ve $P = t^2 + t + 1$ için $C_P(x)$'in sıfırları. $t$ elemanı $0$'ı
 
 ## Sıfırların cismi
 
-::: theorem thm:lpos-carlitz (Carlitz'in genişlemeleri)
+::: theorem thm:lpos-carlitz (Carlitz'in genişlemeleri) {lean="none: Mathlib has no Carlitz module"}
 $P$ monik, indirgenemez ve derecesi $d$ olsun ve $\Lambda_P \subseteq \bar F$, $C_P(x)$'in sıfırlarının kümesi olsun.
 
 1. $\Lambda_P$, $A/(P)$ cismi üzerinde boyutu $1$ olan bir vektör uzayıdır.

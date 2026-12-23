@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/T5-local-fields/11-hilbert-symbol/09-lqfm-computing.md
-source_hash: "ddfd3998"
+source_hash: "b7eea727"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ func Isotropic(a []int64, p int64) bool {
 
 $\mathbb{Q}_p$'deki bir sıfırın sonsuz sayıda basamağı vardır, bu yüzden ilk basamakları soruyoruz. Bir denkliğin bir çözümü ne zaman yeterince iyidir?
 
-::: proposition prop:lqfm-lifting (Bir denklikten bir sıfıra)
+::: proposition prop:lqfm-lifting (Bir denklikten bir sıfıra) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 $a_1, \dots, a_n \in \mathbb{Z}_p$'nin değerlemesi $0$ ya da $1$, $Q = \langle a_1, \dots, a_n \rangle$ olsun ve $p$ tek sayıysa $m = 3$, $p = 2$ ise $m = 5$ koyun. $x \in \mathbb{Z}_p^n$, $Q(x) \equiv 0 \pmod{p^m}$ koşulunu sağlasın ve $x_j$ bir birim olsun. O zaman $\xi \equiv x_j \pmod{p^{m - 2}}$ olan öyle bir $\xi \in \mathbb{Z}_p$ vardır ki $x_j$ yerine $\xi$ koyarsak $Q$, $0$ olur.
 
 Demek ki $Q$, ancak ve ancak $Q(x) \equiv 0 \pmod{p^m}$ denkliğinin bir koordinatı birim olan bir çözümü varsa $\mathbb{Q}_p$ üzerinde izotroptur.

@@ -1,7 +1,7 @@
 ---
 title: Gauss yasası ve korunum yasaları
 source: content/N2-multivariable-calculus/15-stokes-gauss/06-sg-applications.md
-source_hash: "0ec32043"
+source_hash: "d53218a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Bu, Coulomb yasasıdır. SI birimlerinde fazladan sabit bir çarpan bulunur. Bir
 İçinde bir $q_1$ yükü, dışında bir $q_2$ yükü bulunan $\partial W$ kapalı yüzeyinin bir kesiti ve her yükün alan çizgileri. $q_1$'in her alan çizgisi $\partial W$'yi dışa doğru keser. $q_2$'nin $\partial W$ ile karşılaşan her alan çizgisi $W$'ye girer ve ondan yeniden çıkar. Kesikli çember, $q_1$ çevresindeki küçük bir küredir ve @prop:sg-gauss-law ispatında kullanılır.
 :::
 
-::: proposition prop:sg-gauss-law (Gauss yasası)
+::: proposition prop:sg-gauss-law (Gauss yasası) {lean="none: the proof needs Gauss's theorem in general, which this library has not stated yet"}
 $W$, @thm:gauss-general içindeki gibi bir cisim olsun. $\mathbf{p}_1, \dots, \mathbf{p}_k$, $\partial W$ üzerinde olmayan ve yükleri $q_1, \dots, q_k$ olan noktalar olsun, $\mathbf{E}$ de bunların alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \iint_{\partial W} \mathbf{E} \cdot \mathbf{n} \, dS = 4\pi \sum_{\mathbf{p}_i \in W} q_i . $$ {#eq:sg-gauss-law}
 :::

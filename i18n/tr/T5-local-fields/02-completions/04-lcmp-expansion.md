@@ -1,7 +1,7 @@
 ---
 title: "Yerel üretece göre açılımlar"
 source: content/T5-local-fields/02-completions/04-lcmp-expansion.md
-source_hash: "cbe7432b"
+source_hash: "74279921"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $K$'nin, yerel üreteci $\pi$ olan bir ayrık değerlemesi olsun. Bir *temsilciler kümesi*, $k = \mathcal{O}_K/\mathfrak{m}_K$'deki her kalan sınıfının tam olarak bir elemanını içeren bir $S \subseteq \mathcal{O}_K$ kümesidir. Her zaman $0 \in S$ alırız. $\mathbb{Q}_p$ için alışılmış seçim $S = \{0, 1, \ldots, p - 1\}$'dir. $p = 5$ için $-2, -1, 0, 1, 2$ basamakları da kullanılabilir.
 
-::: theorem thm:lcmp-expansion (Yerel üretece göre açılım)
+::: theorem thm:lcmp-expansion (Yerel üretece göre açılım) {lean="none: Mathlib has no expansion in a uniformizer for a complete field with a discrete valuation"}
 $K$ bir ayrık değerlemeyle tam olsun, $\pi$ bir yerel üreteç olsun ve $S$, $0 \in S$ olan bir temsilciler kümesi olsun.
 
 1. Her $m \in \mathbb{Z}$ ve bütün $s_i \in S$'ler için $\sum_{i \geq m} s_i\pi^i$ serisi $K$'de yakınsar.
@@ -56,7 +56,7 @@ Bu basamaklar çarpma altında kapalı değildir, çünkü $t \cdot t = -1 + P$'
 
 $x \in \mathcal{O}_K$'nin ilk $n$ basamağı, onun $\pi^n$ modülündeki sınıfını belirler ve karşıtı da doğrudur. Demek ki $\mathcal{O}_K$'nin bir elemanı, birbirine uyan sınıfların bir dizisiyle aynı şeydir. $\mathcal{O}_K/\pi^n\mathcal{O}_K$ halkalarının [[inverse-limit|ters limiti]] bunu kesinleştirir. Elemanları, $x_n \in \mathcal{O}_K/\pi^n\mathcal{O}_K$ ve $x_{n + 1} \mapsto x_n$ olan $(x_n)$ dizileridir. Topolojisi, ayrık topolojili her $\mathcal{O}_K/\pi^n\mathcal{O}_K$ halkasına izdüşümün sürekli olduğu en kaba topolojidir.
 
-::: proposition prop:lcmp-limit (Bir ters limit olarak $\mathcal{O}_K$)
+::: proposition prop:lcmp-limit (Bir ters limit olarak $\mathcal{O}_K$) {lean="none: Mathlib has the adic completion of a ring, but not its link with the topology of the absolute value"}
 $K$'nin, yerel üreteci $\pi$ olan bir ayrık değerlemesi olsun.
 
 1. $K$ tamsa

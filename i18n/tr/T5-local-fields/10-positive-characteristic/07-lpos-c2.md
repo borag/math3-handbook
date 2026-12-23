@@ -1,7 +1,7 @@
 ---
 title: "Yeterince değişken"
 source: content/T5-local-fields/10-positive-characteristic/07-lpos-c2.md
-source_hash: "9cc8c1c4"
+source_hash: "a96d95ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Demek ki $\mathbb{F}_q$ üzerinde üç değişkenli her kuadratik formun aşikâ
 
 ## Sonlu bir cisim üzerindeki Laurent serileri
 
-::: theorem thm:lpos-lang (Laurent serileri için Lang teoremi)
+::: theorem thm:lpos-lang (Laurent serileri için Lang teoremi) {lean="none: Mathlib has the Chevalley-Warning theorem, but not Lang's theorem for Laurent series fields"}
 $K = \mathbb{F}_q((t))$ bir $C_2$ cismidir: $K$ üzerinde $n > d^2$ değişkenli, derecesi $d$ olan her formun $K$'de aşikâr olmayan bir sıfırı vardır.
 :::
 
@@ -84,7 +84,7 @@ $\mathbb{F}_q((t))$'de yalnızca aşikâr sıfırı vardır. Çünkü $x^2 - uy^
 Aynı kuruluş, derecesi $d$ olan dallanmamış genişlemenin norm formu ve çarpan olarak $1, \pi, \dots, \pi^{d - 1}$ ile, her yerel cisim ve her $d$ derecesi için işe yarar. $\mathbb{Q}_p$ ve $d = 3$ için bu, @exr:lpos-nine alıştırmasıdır.
 :::
 
-::: corollary cor:lpos-five (Beş değişkenli kuadratik formlar)
+::: corollary cor:lpos-five (Beş değişkenli kuadratik formlar) {lean="none: the proof needs Lang's theorem, which Mathlib does not have"}
 $\mathbb{F}_q((t))$ üzerinde en az beş değişkenli her kuadratik formun aşikâr olmayan bir sıfırı vardır. Bu, çift sayı olan $q$'yu da kapsar.
 :::
 

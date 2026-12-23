@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/exercises.md
-source_hash: "eafd9319"
+source_hash: "2b8227f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $W$, $H$'nin, $V$ ise $G$'nin bir temsili olsun. $g \otimes (w \otimes v) \mapst
 :::
 
 ::: exercise exr:indr-rank-reciprocity {level=2}
-$G$, $X$ ve $Y$ üzerinde geçişli olarak etki etsin, permütasyon karakterleri $\pi_X$ ve $\pi_Y$ olsun ve $H$, $X$'in bir noktasını sabit bıraksın. $\langle \pi_X, \pi_Y \rangle$'nin, $G$'nin $X \times Y$ üzerindeki yörüngelerinin sayısı ve aynı zamanda $H$'nin $Y$ üzerindeki yörüngelerinin sayısı olduğunu gösterin. Bunu $S_4$'ün noktalar ve ayrıtlar üzerindeki etkileri için hesaplayın.
+$G$, $X$ ve $Y$ üzerinde geçişli olarak etki etsin, permütasyon karakterleri $\pi_X$ ve $\pi_Y$ olsun ve $H$, $X$'in bir noktasının stabilizeri olsun. $\langle \pi_X, \pi_Y \rangle$'nin, $G$'nin $X \times Y$ üzerindeki yörüngelerinin sayısı ve aynı zamanda $H$'nin $Y$ üzerindeki yörüngelerinin sayısı olduğunu gösterin. Bunu $S_4$'ün noktalar ve ayrıtlar üzerindeki etkileri için hesaplayın.
 :::
 
 ::: exercise exr:indr-dihedral {level=2}

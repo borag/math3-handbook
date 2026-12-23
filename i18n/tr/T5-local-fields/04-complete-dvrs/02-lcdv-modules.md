@@ -1,14 +1,14 @@
 ---
 title: "Tam bir halka üzerindeki modüller"
 source: content/T5-local-fields/04-complete-dvrs/02-lcdv-modules.md
-source_hash: "3f755ffd"
+source_hash: "8cbc1bbf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathcal{O}_K$ halkası bir [[discrete-valuation-ring|ayrık değerleme halkasıdır]]: idealleri $0$ ve $\pi^n\mathcal{O}_K$ kuvvetleridir (@thm:dede-dvr). Özel olarak bir esas ideal bölgesidir. Bu türden tam bir halka üzerinde modüller hakkındaki bir soru çoğu zaman $\pi$ modülünde cevaplanabilir.
 
-::: lemma lem:lcdv-generators (Üreteçleri yükseltmek)
+::: lemma lem:lcdv-generators (Üreteçleri yükseltmek) {lean="none: Mathlib has Nakayama's lemma only for finitely generated modules"}
 $M$, $\bigcap_n \pi^nM = 0$ olan bir $\mathcal{O}_K$-modül olsun. $m_1, \dots, m_r \in M$, sınıfları $M/\pi M$'yi $k$ üzerinde üreten elemanlar olsun. O zaman $m_1, \dots, m_r$, $M$'yi üretir. Sınıflar $M/\pi M$'nin bir tabanıysa ve $\pi m = 0$ yalnızca $m = 0$ için geçerliyse $m_1, \dots, m_r$, $M$'nin bir tabanıdır.
 :::
 
@@ -32,7 +32,7 @@ $M = K$ olsun. O zaman $\pi M = M$'dir, dolayısıyla $M/\pi M = 0$ boş küme t
 
 İlk uygulamamız $\mathcal{O}_K$ halkasının kendisi üzerinedir.
 
-::: proposition prop:lcdv-over-qp ($\mathbb{Q}_p$'yi içeren yerel cisimler)
+::: proposition prop:lcdv-over-qp ($\mathbb{Q}_p$'yi içeren yerel cisimler) {lean="none: the proof needs the closure of the rationals in a local field and its module structure over the p-adic integers, which this library has not stated yet"}
 $K$, karakteristiği $0$ olan bir yerel cisim olsun ve $k$'nin $q = p^f$ elemanı olsun. O zaman $\mathbb{Q}$'nun $K$'deki kapanışı $\mathbb{Q}_p$'dir ve $\mathcal{O}_K$, rankı $e_Kf$ olan bir serbest $\mathbb{Z}_p$-modüldür. Özel olarak $K$, $\mathbb{Q}_p$'nin derecesi $d = e_Kf$ olan sonlu bir genişlemesidir.
 :::
 
@@ -48,7 +48,7 @@ $K$'nin her elemanı, $\mathcal{O}_K$'nin bir elemanının $p$'nin bir kuvvetine
 
 $B$, $\mathcal{O}_K$'yi içeren ve $\pi$'yi bölen bir $\Pi$ elemanı olan bir halka olsun. Basamaklarla $\Pi$'nin kuvvetlerinin çarpımları $B$'yi ne zaman betimler?
 
-::: proposition prop:lcdv-larger-ring (Basamaklardan ve kuvvetlerden bir taban)
+::: proposition prop:lcdv-larger-ring (Basamaklardan ve kuvvetlerden bir taban) {lean="none: the proof needs the lemma on lifting generators, which this library has not stated yet"}
 $B$, $\mathcal{O}_K$'yi içeren bir değişmeli halka olsun; $\pi$, $B$'de bir sıfır bölen olmasın ve $\bigcap_n \pi^nB = 0$ olsun. $\Pi \in B$, bir $e \geq 1$ tam sayısı için $\Pi^eB = \pi B$ koşulunu sağlasın. $w_1, \dots, w_f \in B$'nin $B/\Pi B$'nin $k$ üzerinde bir tabanını verdiğini varsayalım. O zaman şu $ef$ eleman
 $$ w_i\Pi^j , \qquad 1 \leq i \leq f , \quad 0 \leq j < e , $$ {#eq:lcdv-basis}
 $B$'nin $\mathcal{O}_K$ üzerinde bir tabanıdır.

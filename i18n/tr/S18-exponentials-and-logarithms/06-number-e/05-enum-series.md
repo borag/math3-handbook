@@ -1,7 +1,7 @@
 ---
 title: e'ye hızlı bir yol
 source: content/S18-exponentials-and-logarithms/06-number-e/05-enum-series.md
-source_hash: "db05351a"
+source_hash: "441f387b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \left(1 - \frac1n\right)\cdots\left(1 - \frac{k-1}{n}\right) \ge 1 - \frac{1 
 Böylece $k \le j$ için @prop:enum-expand önermesindeki terimler en az $\left(1 - \frac{j^2}{n}\right)\frac{1}{k!}$'dir ve $s_j < 3$ olduğundan $e > a_n \ge \left(1 - \frac{j^2}{n}\right) s_j > s_j - \frac{3j^2}{n}$ olur. Aynısı $j$ yerine $j + 1$ için de geçerlidir. $e$, $s_{j+1}$'den küçük olsaydı, büyük bir $n$ için $\frac{3(j+1)^2}{n} < s_{j+1} - e$ olurdu ve bu imkânsızdır. Demek ki $e \ge s_{j+1} > s_j$ olur.
 :::
 
-$\frac{1}{j! \, j}$ sınırı hızla küçülür. $j = 10$ için $0.000\,000\,03$'ten küçüktür, bu yüzden on terim $e$'yi yedi ondalık basamağa kadar verir. Bunu, altı ondalık basamak için $n$'nin bir milyona yakın olmasını gerektiren $a_n$ sırasıyla karşılaştırın (@fig:enum-race).
+$\frac{1}{j! \, j}$ sınırı hızla küçülür. $j = 10$ için $0.000\,000\,03$'ten küçüktür, bu yüzden $\frac{1}{0!}$'den $\frac{1}{10!}$'e kadar olan on bir terim $e$'yi yedi ondalık basamağa kadar verir. Bunu, altı ondalık basamak için $n$'nin birkaç milyon olmasını gerektiren $a_n$ sırasıyla karşılaştırın (@fig:enum-race).
 
 | $j$ | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|

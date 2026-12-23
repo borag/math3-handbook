@@ -1,7 +1,7 @@
 ---
 title: En yakın nokta çifti
 source: content/D12-algorithms/03-divide-conquer/02-dac-closest-pair.md
-source_hash: "cf3db030"
+source_hash: "159c9c6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bir çağrının $n$ noktası $x$'e göre sıralı olsun. İlk $m = \lfloor n/2 
 
 En kötü durumda şerit bütün $n$ noktayı içerir, bu yüzden şeritteki bütün çiftleri denemek yine $\Theta(n^2)$ adım sürer. Sonraki önerme bu denemelerin çoğunu ortadan kaldırır.
 
-::: proposition prop:dac-strip (Şeritte yedi nokta)
+::: proposition prop:dac-strip (Şeritte yedi nokta) {lean="none: the proof packs points into squares of the strip, and it is long"}
 Şeritteki noktalar $y$'ye göre sıralı olsun ve $p$ bunlardan biri olsun. Bu sırada $p$'den sonra gelen ve $y$ değeri $y_p + \delta$'dan küçük olan en çok yedi nokta vardır.
 :::
 
@@ -89,7 +89,7 @@ func closest(p []Point) float64 {
 }
 ```
 
-::: theorem thm:dac-closest-pair ($O(n \log n)$ adımda en yakın nokta çifti)
+::: theorem thm:dac-closest-pair ($O(n \log n)$ adımda en yakın nokta çifti) {lean="none: the proof needs the bound on the points in the strip, which this library has not stated yet"}
 @alg:dac-closest-pair, $x$'e göre sıralamadan sonra, $n \ge 2$ noktanın en küçük uzaklığını $O(n \log n)$ adımda döndürür.
 :::
 

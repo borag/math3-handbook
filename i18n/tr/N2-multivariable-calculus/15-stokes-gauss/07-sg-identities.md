@@ -1,7 +1,7 @@
 ---
 title: Gradyan, rotasyonel ve diverjans
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "51bd23f3"
+source_hash: "69ebeb5e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bu iki özdeşlik integral teoremleriyle uyum içindedir. $\mathbf{F} = \nabla f
 
 Rotasyoneli sıfır olan her alan bir gradyan mıdır? Diverjansı sıfır olan her alan bir rotasyonel midir? Dışbükey bir kümede iki cevap da evettir. Rotasyonel için cevabı Bölüm 12'deki @thm:poincare-lemma verir: dışbükey bir küme gibi yıldız biçimli bir açık küme üzerinde $\operatorname{curl} \mathbf{F} = \mathbf{0}$ olan $C^1$ sınıfından bir alan bir gradyandır. Diverjans için bunu bir kutu üzerinde ispatlarız. $\operatorname{curl} \mathbf{A} = \mathbf{G}$ olan bir $\mathbf{A}$ alanına, $\mathbf{G}$'nin **vektör potansiyeli** (vector potential) denir.
 
-::: proposition prop:sg-vector-potential (Bir kutu üzerinde vektör potansiyeli)
+::: proposition prop:sg-vector-potential (Bir kutu üzerinde vektör potansiyeli) {lean="none: the proof needs differentiation under the integral sign in each coordinate, and it is long"}
 $U$ açık bir kutu olsun, $\mathbf{G} = (G_1, G_2, G_3)$, $U$ üzerinde $C^2$ sınıfından ve $\operatorname{div} \mathbf{G} = 0$ olsun, $(x_0, y_0, z_0)$ da $U$'nun bir noktası olsun. $\mathbf{A} = (A_1, A_2, 0)$ alanını şöyle tanımlayın:
 $$ A_1 = \int_{z_0}^{z} G_2(x, y, t) \, dt - \int_{y_0}^{y} G_3(x, s, z_0) \, ds , \qquad A_2 = -\int_{z_0}^{z} G_1(x, y, t) \, dt . $$
 O zaman $U$ üzerinde $\operatorname{curl} \mathbf{A} = \mathbf{G}$ olur.

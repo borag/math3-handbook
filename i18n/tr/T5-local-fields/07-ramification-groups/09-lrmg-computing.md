@@ -1,7 +1,7 @@
 ---
 title: "Sıçramaları bir polinomdan okumak"
 source: content/T5-local-fields/07-ramification-groups/09-lrmg-computing.md
-source_hash: "757e4c20"
+source_hash: "83341cb9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $L/K$, derecesi $n$ olan tam dallanan bir genişleme olsun ve $g(x) = \sum_i a_i
 $$ h(x) = \frac{g(\Pi x + \Pi)}{\Pi^n} = \sum_{j = 1}^n c_jx^j . $$ {#eq:lrmg-shifted}
 Bunun kökleri, $\Pi$'nin $\Pi'$ eşlenikleri için $\frac{\Pi'}\Pi - 1$ sayılarıdır. Demek ki $0$ bir köktür ve $L/K$ ayrılabilir ise basit bir köktür. $1 \leq j \leq n$ olmak üzere $(j, v_L(c_j))$ noktalarının Newton çokgeni, $g(x)$'in *dallanma çokgeni*dir.
 
-::: proposition prop:lrmg-ramification-polygon (Dallanma çokgeni)
+::: proposition prop:lrmg-ramification-polygon (Dallanma çokgeni) {lean="none: the statement uses the ramification polygon, which this library has not stated yet"}
 $L/K$, derecesi $n$ olan, tam dallanan ayrılabilir bir genişleme olsun.
 
 1. $1 \leq j \leq n$ için

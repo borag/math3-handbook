@@ -1,7 +1,7 @@
 ---
 title: Cook-Levin teoremi
 source: content/D12-algorithms/12-cook-levin/02-ckl-cook-levin.md
-source_hash: "387ba8af"
+source_hash: "051264e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $i + 1$. satırın $j$. hücresi için **pencere** (window), $i$. satırın içe
 ::: lean def:ckl-window
 :::
 
-::: lemma lem:ckl-windows (Pencereler sonraki satırı belirler)
+::: lemma lem:ckl-windows (Pencereler sonraki satırı belirler) {lean="none: the proof checks each window against the step of the machine, and it is long"}
 $i$. satır, kafası $h \le T - 1$ hücresinde olan bir $M$ konfigürasyonu olsun. $T + 1$ simgeli bir satır, ancak ve ancak $i$. satırla birlikte bütün pencereleri yasalsa $i$. satırın ardıl konfigürasyonudur.
 :::
 
@@ -58,7 +58,7 @@ Go paketinde `next` fonksiyonu, $\nu(a, b, c)$ değerini makinenin kurallarında
 
 ## Teorem
 
-::: theorem thm:ckl-cook-levin (Cook-Levin)
+::: theorem thm:ckl-cook-levin (Cook-Levin) {lean="none: the proof needs the lemma that the windows fix the next row, which this library has not stated yet"}
 CNF-SAT, NP-tamdır.
 :::
 

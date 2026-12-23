@@ -1,7 +1,7 @@
 ---
 title: "Bir çarpanlara ayrılışı yükseltmek"
 source: content/T5-local-fields/03-hensels-lemma/02-lhen-factorization.md
-source_hash: "0abef4bd"
+source_hash: "7a4edbec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $x^4 + 1$'in $\mathbb{Z}_5$ üzerindeki iki çarpanının sabit terimleri, her a
 
 $K$'nin değer grubu yoğunsa ne bir yerel üreteç ne de bir sonraki basamak vardır. Aşağıdaki ispat, $\pi$ yerine ilk hatanın bir katsayısını kullanır. Bu düşünce, değer grubunun ayrık olmasını gereksiz kılar.
 
-::: theorem thm:lhen-factorization (Çarpanlara ayırma için Hensel lemması)
+::: theorem thm:lhen-factorization (Çarpanlara ayırma için Hensel lemması) {lean="none: Mathlib has Hensel's lemma for roots, but not for factorizations"}
 $K$ tam olsun ve $\bar f \neq 0$ olmak üzere $f \in \mathcal{O}[x]$ olsun. Aralarında asal $g_1, h_1$ polinomlarıyla $k[x]$'te $\bar f = g_1h_1$ olsun. O zaman şunları sağlayan $g, h \in \mathcal{O}[x]$ vardır:
 $$ f = gh , \qquad \bar g = g_1 , \qquad \bar h = h_1 , \qquad \deg g = \deg g_1 . $$ {#eq:lhen-factorization}
 $g_1$ monikse $g$'nin monik olduğu tam olarak bir böyle çift vardır.
@@ -58,7 +58,7 @@ Teoremdeki çarpanlar $K$ üzerinde aralarında asal olmaktan fazlasını sağla
 $$ \operatorname{Res}(g, h) = \det\bigl( A[x]/(g) \to A[x]/(g) , \; r \mapsto hr \bigr) . $$ {#eq:lhen-resultant}
 $A = K$ ve bir cebirsel kapanış üzerinde $g = \prod(x - \alpha_i)$ için bu, $\prod h(\alpha_i)$'dir, çünkü $h(\alpha_i)$'ler, katlılıklarıyla birlikte, dönüşümün özdeğerleridir. Demek ki @def:splf-resultant ile uyuşur. $m = 0$ için determinant $1$'dir.
 
-::: lemma lem:lhen-coprime (Aralarında asal indirgemeler)
+::: lemma lem:lhen-coprime (Aralarında asal indirgemeler) {lean="none: Mathlib has the resultant, but not its link with coprime reductions over a local ring"}
 $A$, maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $k$ olan bir değişmeli yerel halka olsun. $g$ monik olmak üzere $g, h \in A[x]$ olsun. $\bar g, \bar h$ indirgemeleri ancak ve ancak $\operatorname{Res}(g, h)$, $A$'nın bir birimiyse $k[x]$'te aralarında asaldır. Bu durumda $ag + bh = 1$ olan $a, b \in A[x]$ vardır.
 :::
 
@@ -66,7 +66,7 @@ $A$, maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $k$ olan bir deği�
 $\operatorname{Res}(g, h)$'nin indirgemesi $\operatorname{Res}(\bar g, \bar h)$'dir. Bu, ancak ve ancak $\bar h$ ile çarpma $k[x]/(\bar g)$ üzerinde birebir örtense, yani $\bar h$, $\bar g$ modülünde bir birimse $0$ değildir. $A$'nın bir elemanı ancak ve ancak indirgemesi $0$ değilse bir birimdir. Determinant bir birimse $A[x]/(g)$ üzerinde $h$ ile çarpma birebir örtendir, dolayısıyla bu halkada bir $b$ için $bh = 1$'dir.
 :::
 
-::: corollary cor:lhen-unique-factors (Yalnız bir yükseltme)
+::: corollary cor:lhen-unique-factors (Yalnız bir yükseltme) {lean="none: the proof needs the lemma on coprime reductions, which this library has not stated yet"}
 $A$ bir değişmeli yerel halka olsun ve $g, g'$ monik olmak üzere $A[x]$'te $f = gh = g'h'$ olsun. $\bar g = \bar g'$ ve $\bar h = \bar h'$ ise ve $\bar g, \bar h$ aralarında asalsa $g = g'$ ve $h = h'$ olur.
 :::
 

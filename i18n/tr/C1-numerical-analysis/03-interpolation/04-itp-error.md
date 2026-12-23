@@ -1,7 +1,7 @@
 ---
 title: İnterpolasyonun hatası
 source: content/C1-numerical-analysis/03-interpolation/04-itp-error.md
-source_hash: "51610548"
+source_hash: "42f077e5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,12 +41,12 @@ $[0, 1]$ üzerinde $e^{x}$ için, $n = 4$ iken @eq:itp-error-bound ve önerme $e
 @prop:itp-ell-equispaced içindeki sınır uçlardaki aralıklardan gelir. Ortada $\lvert \ell \rvert$ çok daha küçüktür. @fig:itp-node-polynomial içindeki resim bunu 12 düğüm için gösterir.
 
 ::: figure fig:itp-node-polynomial {fig=c1-itp-node-polynomial width=0.9}
-$[-1, 1]$ üzerinde düğüm polinomunun $\lvert \ell(x) \rvert$ büyüklüğü, 10'un kuvvetleriyle ölçeklenmiş eksende: 12 eşit aralıklı düğüm (siyah) ve 12 Chebyshev noktası (vurgulu) için. Eşit aralıklı yaylar ortada $3 \cdot 10^{-5}$ değerinden uç aralıklarda $6 \cdot 10^{-3}$ değerine çıkar. Chebyshev yaylarının hepsi $2^{-10} \approx 10^{-3}$ değerine ulaşır.
+$[-1, 1]$ üzerinde düğüm polinomunun $\lvert \ell(x) \rvert$ büyüklüğü, 10'un kuvvetleriyle ölçeklenmiş eksende: 12 eşit aralıklı düğüm (siyah) ve 12 Chebyshev noktası (vurgulu) için. Eşit aralıklı yaylar ortada $3 \cdot 10^{-5}$ değerinden uç aralıklarda $6 \cdot 10^{-3}$ değerine çıkar. Ortadaki en yüksek Chebyshev yayı $2^{-10} \approx 10^{-3}$ değerine ulaşır ve yaylar uçlara doğru alçalır.
 :::
 
 Potansiyel teorisi bunu kesin hâle getirir [@trefethen2019, Bölüm 12]. $[-1, 1]$ içinde $n + 1$ eşit aralıklı düğüm ve düğümler arasında bir $x$ için $\lvert \ell(x) \rvert$, $e^{n \phi(x)}$ gibi davranır. Burada
 $$ \phi(x) = \frac{1}{2} \int_{-1}^{1} \log \lvert x - t \rvert \, dt = \frac{(1 + x) \log(1 + x) + (1 - x) \log(1 - x)}{2} - 1 . $$
-Böylece $\phi(0) = -1$ ve $\phi(\pm 1) = \log 2 - 1$ olur: uç aralıklar ortayı yaklaşık $2^{n}$ çarpanıyla geçer. Aynı formül karmaşık $x$ için, $f$'nin analitik olması gereken bölgeyi verir. Eşit aralıklı düğümlerde interpolasyon, $f$ fonksiyonu $x$'ten geçen $\phi$ seviye eğrisinin içinde analitikse $x$ noktasında yakınsar. Runge fonksiyonunun $\pm i/5$ noktalarında kutupları vardır ve $\phi(i/5) = \phi(0.7267)$ olur. Bu yüzden interpolasyon polinomları $\lvert x \rvert < 0.7267$ için yakınsar, ötesinde ıraksar. Chebyshev noktaları için ilgili potansiyel $[-1, 1]$ üzerinde sabittir ve bütün yayların yüksekliği aynıdır.
+Böylece $\phi(0) = -1$ ve $\phi(\pm 1) = \log 2 - 1$ olur: uç aralıklar ortayı yaklaşık $2^{n}$ çarpanıyla geçer. Aynı formül karmaşık $x$ için, $f$'nin analitik olması gereken bölgeyi verir. Eşit aralıklı düğümlerde interpolasyon, $f$ fonksiyonu $x$'ten geçen $\phi$ seviye eğrisinin içinde analitikse $x$ noktasında yakınsar. Runge fonksiyonunun $\pm i/5$ noktalarında kutupları vardır ve $\phi(i/5) = \phi(0.7267)$ olur. Bu yüzden interpolasyon polinomları $\lvert x \rvert < 0.7267$ için yakınsar, ötesinde ıraksar. Chebyshev noktaları için ilgili potansiyel $[-1, 1]$ üzerinde sabittir. Bu yüzden hiçbir yay bir başkasını $n$ ile üstel olarak büyüyen bir çarpanla geçmez ve her yerde $\lvert \ell(x) \rvert \le 2^{1 - n}$ olur.
 
 ::: pitfall pit:itp-error-unknown
 @eq:itp-error-bound sınırı, çoğu zaman bilinmeyen $\lVert f^{(n + 1)} \rVert_\infty$ değerini ister. Küçük bir $\lVert \ell \rVert_\infty$ değerini küçük bir hata sanmayın: $n + 1$. mertebeden türevler, Runge fonksiyonunda olduğu gibi, $(n + 1)!$ değerinden daha hızlı büyüyebilir.

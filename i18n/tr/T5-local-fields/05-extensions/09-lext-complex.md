@@ -1,14 +1,14 @@
 ---
 title: "Cebirsel kapanış tam değildir"
 source: content/T5-local-fields/05-extensions/09-lext-complex.md
-source_hash: "bd756acf"
+source_hash: "2d5fe501"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{Q}_p$'nin mutlak değeri $\bar{\mathbb{Q}}_p$'ye tek bir biçimde genişler. $\bar{\mathbb{Q}}_p$'deki her sonlu genişleme tamdır. Birleşimleri ise tam değildir.
 
-::: proposition prop:lext-not-complete (Limiti olmayan bir seri)
+::: proposition prop:lext-not-complete (Limiti olmayan bir seri) {lean="none: the proof needs the roots of unity of order prime to p in finite extensions of the p-adic numbers, which this library has not stated yet"}
 $n \geq 1$ için $a_n \in \bar{\mathbb{Q}}_p$, mertebesi $p^{n!} - 1$ olan bir birim kök olsun. $\sum_{n \geq 1} a_np^n$ serisinin $\bar{\mathbb{Q}}_p$'de limiti yoktur. Demek ki $\bar{\mathbb{Q}}_p$ tam değildir.
 :::
 

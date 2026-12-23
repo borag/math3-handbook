@@ -1,7 +1,7 @@
 ---
 title: Varyantlar ve alt sınırlar
 source: content/D12-algorithms/05-union-find/06-dsu-lower-bounds.md
-source_hash: "7f58be8c"
+source_hash: "50396d41"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $\alpha(n)$ çarpanı gerekli midir, yoksa daha iyi bir analiz onu kaldırabilir
 
 Bir işaretçi algoritması, kümeleri başka düğümlere işaret eden düğümlerde tutar. Her elemanın bir düğümü vardır ve bir bulma işlemi, elemanın düğümünden kümesinin adının düğümüne kadar işaretçileri izlemek zorundadır. Bu bölümdeki ormanlar işaretçi algoritmalarıdır. Tarjan'ın teoremi, ayrılabilirlik denen bir koşul ister. Bu koşul kabaca, farklı kümelerin düğümlerinin birbirine işaret etmediğini söyler. Bu bölümdeki bütün ormanlar bu koşulu sağlar.
 
-::: theorem thm:dsu-lower-bound (Ayrık kümeler için alt sınırlar)
+::: theorem thm:dsu-lower-bound (Ayrık kümeler için alt sınırlar) {lean="none: this library has no separable pointer algorithms and no cell probe model yet"}
 1. Ayrık küme problemi için ayrılabilir her işaretçi algoritması, $n$ eleman üzerinde $n - 1$ birleştirme ve $m \geq n$ bulma işleminden oluşan en az bir dizi için $\Omega(m \, \alpha(m, n))$ adım ister [@tarjan1979].
 2. $\log_2 n$ bitlik hücrelerin olduğu hücre sorgusu modelinde, her ayrık küme yapısı $n$ eleman üzerinde $m \geq n$ işlemden oluşan en az bir dizi için $\Omega(m \, \alpha(m, n))$ hücre sorgusu ister [@fredman1989].
 :::

@@ -1,7 +1,7 @@
 ---
 title: En büyük akış en küçük kesim teoremi
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "fc4c537e"
+source_hash: "b142574c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ return side
 
 Kapasiteler tam sayı olduğunda Ford-Fulkerson yöntemi, @prop:flw-ford-fulkerson-integer gereğince tam değerli bir akışta durur ve teorem bu akışın en büyük olduğunu gösterir. Bu sonuca **tam değerlilik teoremi** (integrality theorem) denir. Akışların eşlemeler ve yollar gibi tam nesnelerle ilgili problemleri çözmesinin nedeni budur.
 
-::: theorem thm:flw-integrality (Tam değerlilik)
+::: theorem thm:flw-integrality (Tam değerlilik) {lean="none: the proof needs the integer case of the Ford-Fulkerson method, which this library has not stated yet"}
 $N$'nin bütün kapasiteleri tam sayı ise, $N$'nin her $f(u, v)$ değeri tam sayı olan bir en büyük akışı vardır ve en büyük değer bir tam sayıdır. Ford-Fulkerson yöntemi, artırıcı yolların nasıl seçildiğinden bağımsız olarak böyle bir akış bulur.
 :::
 

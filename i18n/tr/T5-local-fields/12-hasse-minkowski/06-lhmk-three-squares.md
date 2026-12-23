@@ -1,7 +1,7 @@
 ---
 title: "Üç kare"
 source: content/T5-local-fields/12-hasse-minkowski/06-lhmk-three-squares.md
-source_hash: "37867882"
+source_hash: "ebe685e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $n \geq 1$ bir tam sayı olsun. O zaman $n = x^2 + y^2 + z^2$'nin, ancak ve anca
 
 Bu, [[three-square-theorem|üç kare teoremidir]]. T1 onu ifade etti (@prop:sqs-three-squares) ve koşulun gerekli olduğunu ispatladı (@prop:sqs-three-squares-obstruction). Şimdi zor yönü ispatlayabiliriz. Hasse ve Minkowski'nin teoremi $x, y, z$ rasyonel sayılarını verir. Sonraki lemma onları tam sayı yapar.
 
-::: lemma lem:lhmk-davenport-cassels (Davenport ve Cassels)
+::: lemma lem:lhmk-davenport-cassels (Davenport ve Cassels) {lean="none: the proof is long and is left to a later pass"}
 $Q$, $\mathbb{Q}$ üzerinde $k$ değişkenli, pozitif tanımlı ve bütün $x \in \mathbb{Z}^k$ için $Q(x) \in \mathbb{Z}$ olan bir kuadratik form olsun. Her $x \in \mathbb{Q}^k$ için şunu sağlayan bir $y \in \mathbb{Z}^k$ olduğunu varsayın:
 $$ Q(x - y) < 1 . $$ {#eq:lhmk-near}
 $Q$, $\mathbb{Q}$ üzerinde bir $n \geq 1$ tam sayısını temsil ediyorsa $n$'yi $\mathbb{Z}$ üzerinde temsil eder.
@@ -66,7 +66,7 @@ ve $x' = -(43, 15, 15) + 14(4, 1, 1) = (13, -1, -1)$'dir. Gerçekten $169 + 1 + 
 Şimdi @lem:lhmk-davenport-cassels kullanıyoruz. $Q$ formu pozitif tanımlıdır ve $\mathbb{Z}^3$ üzerindeki değerleri tam sayıdır. $x \in \mathbb{Q}^3$ için, her $i$ için $\lvert x_i - y_i \rvert \leq \frac12$ olan bir $y \in \mathbb{Z}^3$ seçin. O zaman $Q(x - y) \leq \frac34 < 1$'dir. Demek ki $Q$, $\mathbb{Z}$ üzerinde $n$'yi temsil eder.
 :::
 
-::: corollary cor:lhmk-triangular (Üç üçgensel sayı)
+::: corollary cor:lhmk-triangular (Üç üçgensel sayı) {lean="none: the proof needs the theorem of three squares, which this library has not stated yet"}
 Her $n \geq 0$ tam sayısı, $m \geq 0$ olan $\frac{m(m + 1)}2$ üçgensel sayılarından üçünün toplamıdır.
 :::
 

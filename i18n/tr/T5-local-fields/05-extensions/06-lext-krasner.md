@@ -1,14 +1,14 @@
 ---
 title: "Krasner lemması"
 source: content/T5-local-fields/05-extensions/06-lext-krasner.md
-source_hash: "8a6efb06"
+source_hash: "f87f193d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{Q}_p$ üzerindeki bir polinomun bir katsayısı yalnızca küçük bir hatayla bilinir. Katsayıları biraz değiştirirsek köklere ve bir kökün ürettiği cisme ne olur? Kökler için cevap bir kestirimdir. Bölüm 3'teki gibi, $\lVert g \rVert$, $g(x)$'in katsayılarının mutlak değerlerinin en büyüğüdür.
 
-::: lemma lem:lext-continuity (Kökler katsayılara sürekli olarak bağlıdır)
+::: lemma lem:lext-continuity (Kökler katsayılara sürekli olarak bağlıdır) {lean="none: the proof is long and is left to a later pass"}
 $M$ Arşimetçi olmayan değerlemeli bir cisim olsun. $g, h \in M[x]$, $n$ dereceli monik polinomlar olsun ve $h(x)$'in $M$ üzerinde doğrusal çarpanların bir çarpımı olduğunu varsayın. $g(x)$'in her $\alpha \in M$ kökü için $h(x)$'in şunu sağlayan bir $\beta$ kökü vardır:
 $$ \lvert \alpha - \beta \rvert \leq \bigl( \lVert g - h \rVert \cdot \max(1, \lvert \alpha \rvert)^{n - 1} \bigr)^{1/n} . $$ {#eq:lext-continuity}
 :::
@@ -41,7 +41,7 @@ O zaman $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \rv
 $a = \sqrt[3]2$'nin $\mathbb{Q}_2$ üzerindeki $a$, $a'$, $a''$ eşlenikleri. Herhangi ikisinin uzaklığı $2^{-1/3}$'tür. $a$ çevresindeki, yarıçapı bu olan açık disk başka eşlenik içermez. Bu diskteki her cebirsel $b$ için $K(b)$ cismi $K(a)$'yı içerir. Üçü arasında $K(b)$'nin içermek zorunda olduğu biricik eleman $a$'dır.
 :::
 
-::: proposition prop:lext-near-polynomials (Yakın polinomlar aynı cisimleri verir)
+::: proposition prop:lext-near-polynomials (Yakın polinomlar aynı cisimleri verir) {lean="none: the proof needs the continuity of the roots, which this library has not stated yet"}
 $K$ tam olsun ve Arşimetçi olmasın; $g \in K[x]$, derecesi $n \geq 2$ olan monik, indirgenemez ve ayrılabilir bir polinom olsun. $a$, $g(x)$'in $\bar K$'deki bir kökü, $\rho$, $a$'nın başka bir köke en küçük uzaklığı ve $R = \max(1, \lvert a \rvert)$ olsun. $h \in K[x]$, $n$ dereceli monik bir polinom olsun ve şunu sağlasın:
 $$ \lVert g - h \rVert < \frac{\rho^n}{R^{n - 1}} . $$ {#eq:lext-krasner-bound}
 O zaman $h(x)$ indirgenemez ve ayrılabilirdir ve $\lvert a - b \rvert < \rho$ ve $K(b) = K(a)$ olan bir $b$ kökü vardır.
@@ -61,7 +61,7 @@ $\mathbb{Q}_2$ üzerinde $g(x) = x^3 - 2$ olsun. Kökler, $\zeta^2 + \zeta + 1 =
 Sınır yeterlidir ama gerekli değildir. @sec:lunr-tame kısmında, Newton çokgeninin eğimi $-\frac13$ olan yalnız bir kenarı bulunan her kübik polinomun aynı cismi verdiğini gösteriyoruz; örneğin $x^3 + 2x + 2$.
 :::
 
-::: corollary cor:lext-number-field (Yerel cisimler sayı cisimlerinden gelir)
+::: corollary cor:lext-number-field (Yerel cisimler sayı cisimlerinden gelir) {lean="none: the proof needs the proposition on near polynomials, which this library has not stated yet"}
 $E$, $\mathbb{Q}_p$'nin sonlu $n$ dereceli bir genişlemesi olsun. $\mathbb{Q}$ üzerindeki derecesi $n$ olan ve $E$'de yoğun olan bir $F \subseteq E$ sayı cismi vardır. Demek ki $E$, $F$'nin $p$'nin üstündeki bir yerdeki tamlamasıdır.
 :::
 

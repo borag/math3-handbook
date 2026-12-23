@@ -1,7 +1,7 @@
 ---
 title: Huffman kodları
 source: content/D12-algorithms/07-greedy/03-grd-huffman.md
-source_hash: "8dd3e50a"
+source_hash: "dbe79cc9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Eşitlik durumunda seçim herhangi bir biçimde yapılabilir. Farklı seçimler 
 
 İspat, @sec:grd-greedy kısmındaki iki parçadan oluşur. Bir değiştirme argümanı ilk birleştirmenin güvenli olduğunu gösterir. Geri kalanı aynı türden daha küçük bir problemdir.
 
-::: lemma lem:grd-siblings (İki seyrek harf kardeştir)
+::: lemma lem:grd-siblings (İki seyrek harf kardeştir) {lean="none: the statement uses optimal prefix codes as binary trees, which this library has not stated yet"}
 $x$ ve $y$, sıklığı en düşük olan iki harf olsun. $x$ ve $y$'nin kod kelimelerinin, ağacın en büyük derinliğinde aynı ebeveyne sahip iki yaprak olduğu bir optimal önek kodu vardır.
 :::
 
@@ -86,7 +86,7 @@ $x$ ve $y$, sıklığı en düşük olan iki harf olsun. $x$ ve $y$'nin kod keli
 Optimal bir $T$ ağacı alın. Yukarıda gösterdiğimiz gibi bu ağaç doludur. $a$, en büyük derinlikteki bir yaprak olsun. Ebeveyninin ikinci bir çocuğu $b$ vardır ve $b$ bir yapraktır, çünkü $b$'nin bir çocuğu $a$'dan daha derin olurdu. Gerekirse $a$ ve $b$ adlarını birbiriyle değiştirerek $y \ne a$ varsayabiliriz. $x$ ile $a$'nın yerlerini değiştirin. Maliyet $(f_a - f_x)(\ell_x - \ell_a)$ kadar değişir; burada $\ell$, $T$ içindeki derinliktir. $f_x$ en küçük olduğundan ilk çarpan en az 0'dır, $a$ en derin olduğundan ikinci çarpan en çok 0'dır. Yani maliyet artmaz. $y$ ile $b$'nin yerlerini aynı biçimde değiştirin. Yeni ağaç optimaldir ve $x$ ile $y$ en büyük derinlikte kardeştir.
 :::
 
-::: theorem thm:grd-huffman (Huffman kodları optimaldir)
+::: theorem thm:grd-huffman (Huffman kodları optimaldir) {lean="none: the proof needs the two rare letters of an optimal code, which this library has not stated yet"}
 $n \ge 2$ harf için @alg:grd-huffman algoritması en küçük maliyetli bir önek kodu verir.
 :::
 

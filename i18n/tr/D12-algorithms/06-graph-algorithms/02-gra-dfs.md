@@ -1,7 +1,7 @@
 ---
 title: Yönlü çizgelerde derinlik öncelikli arama
 source: content/D12-algorithms/06-graph-algorithms/02-gra-dfs.md
-source_hash: "3e0bcd8f"
+source_hash: "122a795c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Girdi: çıkış komşu listeleri olan yönlü bir çizge.
 6. $\quad$ $t = t + 1$ ve $f(u) = t$ yapın, $u$'yu siyaha boyayın
 :::
 
-::: definition def:gra-dfs-times (Keşif ve bitiş zamanları)
+::: definition def:gra-dfs-times (Keşif ve bitiş zamanları) {lean="none: this library has no depth-first search yet"}
 @alg:gra-dfs-times algoritmasının bir çalışmasında keşif zamanı $d(u)$ ve bitiş zamanı $f(u)$, satır 4 ve 6'da atanan değerlerdir. $u$'nun aralığı $[d(u), f(u)]$ aralığıdır. Ebeveyn bağlantıları arama ormanını oluşturur ve bu ormanın kökleri satır 2'deki köşelerdir. $v$'den ebeveyn bağlantılarıyla giden yol $u$'dan geçiyorsa $v$ köşesi $u$'nun torunudur ve bu durumda $u$, $v$'nin atasıdır. Her köşe kendisinin de torunudur.
 :::
 
@@ -69,7 +69,7 @@ $$
 Süregelen örneğin derinlik öncelikli aramasındaki $[d(v), f(v)]$ aralıkları, 1'den 16'ya bir zaman ekseninde. Her köşenin aralığı ebeveyninin aralığının içinde kalır ve iki aralık ya iç içedir ya da kesişmez. Arama ormanının iki ağacının kökleri $a$ ve $g$'dir.
 :::
 
-::: lemma lem:gra-parenthesis (Parantez lemması)
+::: lemma lem:gra-parenthesis (Parantez lemması) {lean="none: the statement uses the discovery and finish times of a depth-first search, which this library has not stated yet"}
 Bir derinlik öncelikli aramada herhangi iki $[d(u), f(u)]$ ve $[d(v), f(v)]$ aralığı ya kesişmez ya da biri öbürünü içerir. $v$'nin aralığı ancak ve ancak $v$, $u$'nun torunu ise $u$'nun aralığının içinde kalır.
 :::
 
@@ -79,7 +79,7 @@ $d(u) < d(v)$ olsun. $d(v) < f(u)$ ise $v$, $u$ griyken, yani $\mathrm{visit}(u)
 
 Ad, $d(u)$ anında “$(u$”, $f(u)$ anında “$u)$” yazmaktan gelir: sonuçta düzgün biçimli bir parantez ifadesi çıkar. Sonraki teorem, $d(u)$ anındaki renklere bakarak hangi köşelerin $u$'nun altında kalacağını söyler.
 
-::: theorem thm:gra-white-path (Beyaz yol teoremi)
+::: theorem thm:gra-white-path (Beyaz yol teoremi) {lean="none: the statement uses the discovery and finish times of a depth-first search, which this library has not stated yet"}
 Yönlü bir çizgenin derinlik öncelikli aramasını düşünün. $v$ köşesi ancak ve ancak $d(u)$ anında $u$'dan $v$'ye giden ve $u$ dışındaki bütün köşeleri beyaz olan bir yol varsa $u$'nun torunudur.
 :::
 
@@ -106,7 +106,7 @@ Süregelen örnekte ağaç yayları $ab, bc, bd, de, ef, gh$, geri yaylar $ca, f
 Süregelen örneğin iki ağaçlı arama ormanı. Ağaç yayları düz ve siyahtır. $ca$, $fd$ ve $hg$ geri yayları kesikli ve vurgu renklidir, $ac$ ileri yayı noktalıdır, $he$ çapraz yayı gridir. Her köşe $d/f$ aralığını taşır.
 :::
 
-::: proposition prop:gra-back-arc (Döngüler ve geri yaylar)
+::: proposition prop:gra-back-arc (Döngüler ve geri yaylar) {lean="none: the statement uses the back arcs of a depth-first search, which this library has not stated yet"}
 Yönlü bir çizgede ancak ve ancak çizgenin bir derinlik öncelikli araması bir geri yay bulursa bir döngü vardır. Bu, köşelerin ve listelerin her sırası için geçerlidir.
 :::
 

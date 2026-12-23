@@ -1,7 +1,7 @@
 ---
 title: Erişilemez kardinaller
 source: content/F3-set-theory/10-cumulative-hierarchy/05-cum-inaccessible.md
-source_hash: "224a545c"
+source_hash: "6d8ddf1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Bir $\kappa$ kardinali, sayılamaz, düzenli (@def:cof-regular) ve güçlü limi
 ::: lean def:cum-inaccessible
 :::
 
-$\aleph_0$ kardinali düzenlidir ve güçlü limittir, ama sayılabilirdir. Tanım daha fazlasını ister. Genelleştirilmiş süreklilik hipotezi altında $2^\mu = \mu^+$ olur, bu yüzden güçlü limit bir limit kardinaldir. Bu hipotez olmadan, düzenli ve limit olan ama belki güçlü limit olmayan bir kardinale *zayıf erişilemez* denir.
+$\aleph_0$ kardinali düzenlidir ve güçlü limittir, ama sayılabilirdir. Tanım daha fazlasını ister. Genelleştirilmiş süreklilik hipotezi altında her sonsuz $\mu$ için $2^\mu = \mu^+$ olur, bu yüzden her limit kardinal güçlü limittir. Bu hipotez olmadan, düzenli ve limit olan ama belki güçlü limit olmayan, sayılamaz bir kardinale *zayıf erişilemez* denir.
 
 *Bir erişilemezin altındaki aşamalar küçüktür.* $\kappa$ erişilemez olsun. Her $\alpha < \kappa$ için $|V_\alpha| < \kappa$ olduğunu $\alpha$ üzerinde tümevarımla gösteririz. $\alpha = 0$ için aşama boştur. $|V_\alpha| = \mu < \kappa$ ise $\kappa$ güçlü limit olduğundan $|V_{\alpha + 1}| = 2^\mu < \kappa$ olur. $\alpha < \kappa$ bir limit ise $V_\alpha$, her birinin büyüklüğü $\kappa$'dan küçük olan $|\alpha| < \kappa$ tane kümenin birleşimidir. Büyüklüklerin $\kappa$'nın altında bir en küçük üst sınırı vardır (@lem:cof-bounded), bu yüzden @thm:crd-union-bound gereğince birleşimin büyüklüğü $\kappa$'dan küçüktür. Her $x \in V_\kappa$ elemanı, $\alpha < \kappa$ olan bir $V_\alpha$ içindedir. Bu yüzden $x \subseteq V_\alpha$ ve $|x| < \kappa$ olur. Son olarak $V_\kappa$, büyüklüğü $\kappa$'dan küçük $\kappa$ tane kümenin birleşimidir ve $\kappa$'yı kapsar, bu yüzden $|V_\kappa| = \kappa$ olur.
 

@@ -1,7 +1,7 @@
 ---
 title: Genel teorem
 source: content/N2-multivariable-calculus/13-green/04-green-general.md
-source_hash: "427b3145"
+source_hash: "75d0ea63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ olan ve $[a, b)$ üzerinde bir
 
 Basit kapalı bir eğrinin düzlemi bir içe ve bir dışa ayırdığı açık görünür. Genel bir sürekli eğri için bu zor bir teoremdir.
 
-::: theorem thm:jordan-curve (Jordan eğri teoremi)
+::: theorem thm:jordan-curve (Jordan eğri teoremi) {lean="none: Mathlib has no Jordan curve theorem"}
 $C$, $\mathbb{R}^2$ içinde basit kapalı bir eğrinin izi olsun. O zaman $\mathbb{R}^2 \setminus C$, yol bağlantılı olan iki ayrık açık kümenin birleşimidir: $C$'nin sınırlı olan [iç]{.idx}i ve $C$'nin sınırlı olmayan [dış]{.idx}ı. $C$ eğrisi bunların her birinin sınırıdır.
 :::
 
@@ -27,7 +27,7 @@ Biz **Jordan eğri teoremi**ni (Jordan curve theorem) ispatlamıyoruz.
 
 Green teoreminin genel biçiminde $D$ bölgesi, bir eğrinin içi ile eğrinin birleşimidir ve $\partial D$, $D$ solunda kalacak biçimde dolaşılan eğridir. Buna denk olarak, $\partial D$'nin içteki her noktanın etrafındaki dolanım sayısı $+1$'dir (@def:winding-number). Bir bölgenin delikleri de olabilir ve her delik başka bir basit kapalı eğrinin içidir.
 
-::: theorem thm:green-general (Green teoremi)
+::: theorem thm:green-general (Green teoremi) {lean="none: the proof needs the Jordan curve theorem and Green's theorem for an elementary region, which this library has not stated yet"}
 $C_0, C_1, \dots, C_k$, birbiriyle kesişmeyen parçalı $C^1$ basit kapalı eğriler olsun. $C_1, \dots, C_k$ eğrileri $C_0$'ın içinde olsun ve $i \ge 1$ olan her $C_i$, $j \ge 1$ olan diğer $C_j$ eğrilerinin dışında kalsın. $D$, $C_0$ üzerinde ya da içinde olan ve $i \ge 1$ olan hiçbir $C_i$'nin içinde olmayan noktaların kümesi olsun. $\mathbf{F} = (P, Q)$, $D$'yi içeren bir açık küme üzerinde $C^1$ sınıfından olsun. O zaman şu eşitlik sağlanır:
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA , $$
 burada $\partial D$, saat yönünün tersine dolaşılan $C_0$ ile saat yönünde dolaşılan $C_1, \dots, C_k$ eğrilerinden oluşur.
@@ -43,7 +43,7 @@ Kısa bir hesap şunu verir:
 $$ \frac{\partial}{\partial x} \frac{x}{x^2 + y^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial}{\partial y} \frac{-y}{x^2 + y^2} , $$
 yani $\operatorname{curl} \mathbf{A} = 0$ olur. Yarıçapı $r$ olan $C_r$ çemberi üzerinde, saat yönünün tersine $(r\cos t, r\sin t)$ olarak dolaşıldığında $\mathbf{A} \cdot d\mathbf{r} = (\sin^2 t + \cos^2 t) \, dt$ elde ederiz, dolayısıyla $\int_{C_r} \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur. Bu, disk için Green teoremiyle çelişmez, çünkü $\mathbf{A}$ merkezde tanımlı değildir. $\mathbf{A}$'nın bir gradyan alanı olmamasının nedeni budur (@prop:angle-form-not-exact).
 
-::: proposition prop:green-angle-field (Açı alanının eğrisel integralleri)
+::: proposition prop:green-angle-field (Açı alanının eğrisel integralleri) {lean="none: the proof needs Green's theorem in general and the Jordan curve theorem, which this library has not stated yet"}
 $C$, orijinden geçmeyen ve saat yönünün tersine dolaşılan parçalı $C^1$ basit kapalı bir eğri olsun. O zaman orijin $C$'nin dışındaysa $\int_C \mathbf{A} \cdot d\mathbf{r} = 0$, orijin $C$'nin içindeyse $\int_C \mathbf{A} \cdot d\mathbf{r} = 2\pi$ olur.
 :::
 

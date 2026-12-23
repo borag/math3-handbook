@@ -1,14 +1,14 @@
 ---
 title: "Norm grubunun indeksi"
 source: content/T5-local-fields/07-ramification-groups/08-lrmg-norm-index.md
-source_hash: "cf0c11d4"
+source_hash: "87912f06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $L/K$, yerel cisimlerin sonlu bir genişlemesi olsun. $L^\times$'in elemanlarının normları $K^\times$'in bir $N_{L/K}(L^\times)$ alt grubunu, yani norm grubunu oluşturur. Bu grup ne kadar büyüktür? Derecesi $n$ olan dallanmamış bir genişleme için indeks $n$'dir (@prop:lunr-norm-units). İspat, birimlerin düzeylerinden geçiyordu. Şimdi bunu derecesi asal olan bütün devirli genişlemeler için yapıyoruz.
 
-::: theorem thm:lrmg-norm-index (Asal derecede norm indeksi)
+::: theorem thm:lrmg-norm-index (Asal derecede norm indeksi) {lean="none: the proof is long and is left to a later pass"}
 $L/K$, yerel cisimlerin, derecesi bir $r$ asalı olan bir Galois genişlemesi olsun. O zaman
 $$ [K^\times : N_{L/K}(L^\times)] = r . $$ {#eq:lrmg-norm-index}
 $L/K$, sıçraması $t \geq 0$ olmak üzere tam dallanıyorsa $N_{L/K}(L^\times)$, $U_K^{(t + 1)}$'i içerir ve $U_K^{(t)}$'yi içermez.
@@ -23,7 +23,7 @@ $$ [K^\times : N(L^\times)] = [U_K : N(U_L)] . $$ {#eq:lrmg-units-index}
 
 Şimdi $r = p$ olsun. $G$ grubu bir $p$-gruptur, dolayısıyla $G = G_1$ ve $t \geq 1$'dir. Bütün $\sigma \neq 1$'ler için $i_G(\sigma) = t + 1$'dir. İzin ne kadar büyük olduğunu bilmemiz gerekir.
 
-::: lemma lem:lrmg-trace ($\Pi^m\mathcal{O}_L$'nin izi)
+::: lemma lem:lrmg-trace ($\Pi^m\mathcal{O}_L$'nin izi) {lean="none: the proof needs the different of a totally ramified extension of degree p, which this library has not stated yet"}
 $m \geq 0$ için $\operatorname{Tr}(\Pi^m\mathcal{O}_L) = \pi^{s(m)}\mathcal{O}_K$'dir; burada
 $$ s(m) = \Bigl\lfloor \frac{m + (p - 1)(t + 1)}p \Bigr\rfloor = t + \Bigl\lceil \frac{m - t}p \Bigr\rceil . $$ {#eq:lrmg-trace}
 :::
@@ -44,7 +44,7 @@ Gereken değerler şunlardır: $m < t$ için $s(m) > m$, sonra $s(t) = t$ ve $m 
 $\psi = \psi_{L/K}$ olsun. $\varphi_{L/K}$ fonksiyonunun eğimi $t$'ye kadar $1$, sonra $\frac1p$'dir. Demek ki $m$ tam sayıları için
 $$ \psi(m) = m \quad (0 \leq m \leq t) , \qquad \psi(m) = t + p(m - t) \quad (m \geq t) . $$ {#eq:lrmg-psi-prime}
 
-::: lemma lem:lrmg-norm-filtration (Düzeylerde norm)
+::: lemma lem:lrmg-norm-filtration (Düzeylerde norm) {lean="none: the proof needs the trace of the powers of the maximal ideal, which this library has not stated yet"}
 $L/K$, derecesi $p$ ve sıçraması $t$ olan, tam dallanan devirli bir genişleme ve $\pi = N(\Pi)$ olsun. Her $m \geq 0$ için norm, $U_L^{(\psi(m))}$'yi $U_K^{(m)}$'nin içine ve $U_L^{(\psi(m) + 1)}$'i $U_K^{(m + 1)}$'in içine gönderir. Demek ki bölüm gruplarının bir $N_m$ homomorfizmasını verir. $m = 0$ için bu, $k^\times$ üzerindeki $x \mapsto x^p$ dönüşümüdür. $m \geq 1$ için $1 + a\Pi^{\psi(m)}$'nin sınıfını ve $1 + a\pi^m$'nin sınıfını $\bar a \in k$ ile özdeşleştiriyoruz. O zaman şu geçerlidir:
 $$ N_m(x) = \begin{cases} x^p & \text{şunun için: } 1 \leq m < t , \\ x^p - \beta x & \text{şunun için: } m = t , \\ \beta_mx & \text{şunun için: } m > t , \end{cases} $$ {#eq:lrmg-norm-levels}
 burada $\beta, \beta_m \in k^\times$'dir. $N_m$ dönüşümü $m \neq t$ için birebir ve örtendir. $m = t$ için çekirdeğinin ve koçekirdeğinin $p$'şer elemanı vardır.

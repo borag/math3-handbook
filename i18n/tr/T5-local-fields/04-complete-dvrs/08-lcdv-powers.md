@@ -1,14 +1,14 @@
 ---
 title: "Kuvvetlerin indeksi"
 source: content/T5-local-fields/04-complete-dvrs/08-lcdv-powers.md
-source_hash: "d9fc2709"
+source_hash: "3695d637"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 T2, $\mathbb{Q}_p^\times$'in kareler modülünde, tek sayı olan $p$ için $4$, $p = 2$ için $8$ elemanı olduğunu gösterdi (@prop:padl-squares). $K^\times$'in yapısıyla, her $m$ için $m$-inci kuvvetler modülündeki sınıfları sayabiliriz. $\mu_m(K)$, $x^m = 1$ olan bütün $x \in K$'lerin grubu olsun. $\lvert x \rvert_K = q^{-v_K(x)}$ [[normalized-absolute-value|normalleştirilmiş mutlak değerini]] kullanıyoruz.
 
-::: theorem thm:lcdv-power-index ($m$-inci kuvvetlerin indeksi)
+::: theorem thm:lcdv-power-index ($m$-inci kuvvetlerin indeksi) {lean="none: the proof needs the structure of the units of a local field, which this library has not stated yet"}
 $K$ bir yerel cisim ve $m \geq 1$, $K$'nin karakteristiğine bölünmeyen bir tam sayı olsun. O zaman şu geçerlidir:
 $$ [K^\times : K^{\times m}] = \frac{m \cdot \lvert \mu_m(K) \rvert}{\lvert m \rvert_K} , \qquad [U_K : U_K^m] = \frac{\lvert \mu_m(K) \rvert}{\lvert m \rvert_K} . $$ {#eq:lcdv-power-index}
 Burada $U_K^m$, birimlerin $m$-inci kuvvetlerinin grubudur. $K$'nin karakteristiği $p$ ise ve $p$, $m$'yi bölüyorsa $K^{\times m}$'nin indeksi sonsuzdur.
@@ -30,7 +30,7 @@ $K^\times[m]$ grubu, $U_K$'nin içinde olan $\mu_m(K)$'dir. Bu, iki formülü de
 **Karakteristik $p$, $p \mid m$ ile.** O zaman $K^{\times m} \subseteq K^{\times p}$'dir. $K$ cismi @thm:lcdv-equal-characteristic gereğince $\mathbb{F}_q((t))$'ye izomorftur, dolayısıyla @thm:lcdv-units-p uygulanır. $U_K^{(1)}$'in $p$-inci kuvvetlere göre bölüm grubu, $\mathbb{Z}_p/p\mathbb{Z}_p$'nin sonsuz sayıda kopyasının bir çarpımıdır. Demek ki $p$-inci kuvvetlerin $U_K^{(1)}$'deki indeksi sonsuzdur. @eq:lcdv-three-parts gereğince $K^\times/K^{\times p}$ grubu da sonsuzdur.
 :::
 
-::: corollary cor:lcdv-square-classes (Kare sınıfları)
+::: corollary cor:lcdv-square-classes (Kare sınıfları) {lean="none: the proof needs the index of the m-th powers, which this library has not stated yet"}
 $K$, kalan sınıfı cisminde $q$ eleman bulunan bir yerel cisim olsun.
 
 1. $q$ tek sayıysa $K^\times/K^{\times 2}$'nin $4$ elemanı vardır. Bunlar, $\varepsilon$, $k$'deki sınıfı bir kare olmayan bir birim olmak üzere, $1, \varepsilon, \pi, \varepsilon\pi$'nin sınıflarıdır.
@@ -58,7 +58,7 @@ $$ 1, 2, 4, \quad 3, 6, 12, \quad 9, 18, 36 . $$
 $K = \mathbb{Q}_3(\sqrt{-3})$ için $\mu_3(K)$'nin üç elemanı vardır ve $\lvert 3 \rvert_K = \frac19$'dur, dolayısıyla indeks $3 \cdot 3 \cdot 9 = 81$'dir.
 :::
 
-::: corollary cor:lcdv-power-open ($m$-inci kuvvetler ne zaman açıktır)
+::: corollary cor:lcdv-power-open ($m$-inci kuvvetler ne zaman açıktır) {lean="none: the proof needs the index of the m-th powers, which this library has not stated yet"}
 $K$ bir yerel cisim ve $m \geq 1$ olsun. O zaman $K^{\times m}$, ancak ve ancak $K$'nin karakteristiği $m$'yi bölmüyorsa $K^\times$'te açıktır. Bu durumda indeksi sonludur.
 :::
 

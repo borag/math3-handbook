@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/N8-fourier-analysis/04-series-at-work/exercises.md
-source_hash: "9a5fc374"
+source_hash: "265c6ee2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -113,7 +113,7 @@ Hurwitz ispatını gerçek serilerle yazdı. Uzunluğu $L$ olan, $A$ alanını �
 ::: exercise exr:fwrk-counts-compute {level=2 compute=true}
 @alg:fwrk-equidistribution programını $\alpha = \sqrt2$ ile kullanın.
 
-1. $N = 1000$ ve $N = 10^6$ için, $n \le N$ olmak üzere $n\sqrt2$'nin kesir kısımlarından $[0, \frac12)$ içinde olanları sayın. $501$ ve $500\,002$ sayılarını, Kısım 4.4'te açıklandığı gibi tam sayılarla kontrol edin.
+1. $N = 1000$ ve $N = 10^6$ için, $n \le N$ olmak üzere $n\sqrt2$'nin kesir kısımlarından $[0, \frac12)$ içinde olanları sayın. $501$ ve $500\,002$ sayılarını tam sayılarla kontrol edin: $n\sqrt2$'nin kesir kısmı, ancak ve ancak $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ çift sayı ise $[0, \frac12)$ içindedir.
 2. Kesir kısımlarını $x_{(1)} \le \dots \le x_{(N)}$ olarak sıralayın ve $N = 10^2, 10^3, \dots, 10^6$ için $D_N = \max_i \max\big( \frac iN - x_{(i)}, x_{(i)} - \frac{i - 1}{N} \big)$'yi hesaplayın. Bu, $[0, t)$ aralıkları üzerindeki sayımların en büyük hatasıdır. $N D_N / \log N$ için bir tablo yapın.
 :::
 

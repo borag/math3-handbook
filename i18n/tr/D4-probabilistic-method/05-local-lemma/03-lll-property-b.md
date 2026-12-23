@@ -1,7 +1,7 @@
 ---
 title: "Hiperçizgeler ve k-SAT"
 source: content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md
-source_hash: "acb653a3"
+source_hash: "73b70df8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ ise formül sağlanabilirdir.
 :::
 
 ::: proof
-Her değişkene 0 ya da 1 değerini, bağımsız olarak ve düzgün dağılımla verin. Bir $C$ tümcesi için $A_C$, $C$'nin ihlal edilmesi olayı olsun. $C$'nin $k$ değişkeninin yalnızca bir ataması onu ihlal eder, bu yüzden $\mathbb{P}(A_C) = 2^{-k}$ olur. @lem:lll-variables gereğince, ortak değişkeni olmayan tümcelerin olayları, olayların, derecesi en çok $d$ olan bir bağımlılık çizgesini oluşturur ve @eq:lll-ksat, $p = 2^{-k}$ ile @eq:lll-symmetric koşuludur. @cor:lll-symmetric gereğince hiçbir tümceyi ihlal etmeyen bir atama vardır.
+Her değişkene 0 ya da 1 değerini, bağımsız olarak ve düzgün dağılımla verin. Bir $C$ tümcesi için $A_C$, $C$'nin ihlal edilmesi olayı olsun. $C$'nin $k$ değişkeninin yalnızca bir ataması onu ihlal eder, bu yüzden $\mathbb{P}(A_C) = 2^{-k}$ olur. $A_C$ olayını $C$'nin değişkenleri belirler. @lem:lll-variables gereğince, tümceleri ortak bir değişken içeren iki olayı birleştiren çizge, olayların bir bağımlılık çizgesidir. Bu çizgenin dereceleri en çok $d$'dir ve @eq:lll-ksat, $p = 2^{-k}$ ile @eq:lll-symmetric koşuludur. @cor:lll-symmetric gereğince hiçbir tümceyi ihlal etmeyen bir atama vardır.
 :::
 
 $m < 2^k$ tümceli bir formül birleşim sınırı gereğince sağlanabilirdir, çünkü ihlal edilen tümcelerin beklenen sayısı $m 2^{-k} < 1$'dir. @thm:lll-ksat herhangi bir sayıda tümceye izin verir. Onun koşulu, her değişken en çok $2^k/(ek)$ tümcede bulunduğunda sağlanır (@exr:lll-ksat-variable-degree).

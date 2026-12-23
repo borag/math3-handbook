@@ -1,7 +1,7 @@
 ---
 title: Sağlanabilirlik
 source: content/D12-algorithms/12-cook-levin/01-ckl-sat.md
-source_hash: "0d1b74c3"
+source_hash: "3563976e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $x_1 = x_2 = 1$, $x_3 = 0$ ataması formülü sağlar: $C_1$'de $x_1$, $C_2$'de 
 
 $n$ değişkenli her Boole fonksiyonunun bir CNF formülü vardır: fonksiyonun yanlış olduğu her atama için bir tümce alın ve bu tümcenin literallerini, o atamanın yanlış yaptığı literaller olarak seçin. Bu formül $2^n$ tümce içerebilir. Küçük formüller yine de pek çok koşulu ifade eder ve sağlanabilirliğin yararlı bir ilk problem olmasının nedeni budur.
 
-::: proposition prop:ckl-sat-in-np (CNF-SAT, NP içindedir)
+::: proposition prop:ckl-sat-in-np (CNF-SAT, NP içindedir) {lean="none: the proof needs a verifier for CNF formulas as a machine with several stacks, and it is long"}
 CNF-SAT, NP içindedir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Yerel cisimler"
 source: content/T5-local-fields/02-completions/06-lcmp-local-fields.md
-source_hash: "dbd76e93"
+source_hash: "77a12f0f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Aşikâr mutlak değerle $\mathbb{Q}$ ayrık bir uzaydır: $x$ merkezli, yarıç
 
 Kompaktlık sonsuz sayıda denkliği tek bir denkleme dönüştürür.
 
-::: corollary cor:lcmp-congruences (Bütün kuvvetler modülünde çözümler)
+::: corollary cor:lcmp-congruences (Bütün kuvvetler modülünde çözümler) {lean="none: the proof is long and is left to a later pass"}
 $K$ bir yerel cisim ve $g_1, \ldots, g_r$, katsayıları $\mathcal{O}_K$'de olan $m$ değişkenli polinomlar olsun. Bunların $\mathcal{O}_K^m$'de bir ortak sıfırı ancak ve ancak her $n \geq 1$ için $(\mathcal{O}_K/\pi^n\mathcal{O}_K)^m$'de bir ortak sıfırları varsa vardır.
 :::
 

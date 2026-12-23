@@ -1,7 +1,7 @@
 ---
 title: Chebyshev polinomları
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "beb2596b"
+source_hash: "25777257"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Teorem, $2^{1 - n} T_n$ polinomunun normu en küçük olan bir monik polinom old
 
 Düğüm polinomu için teorem, $[-1, 1]$ içindeki herhangi $n + 1$ düğüm için $\lVert \ell \rVert_\infty \ge 2^{-n}$ verir. Eşitlik $T_{n + 1}$ polinomunun sıfırları için sağlanır, bu durumda $\ell = 2^{-n} T_{n + 1}$ olur. Bu düğümlerle @thm:itp-error şunu verir:
 $$ \lVert f - p_n \rVert_\infty \le \frac{\lVert f^{(n + 1)} \rVert_\infty}{2^{n} (n + 1)!} , $$ {#eq:bap-chebyshev-nodes}
-bu biçimdeki en iyi sınır budur. Bölüm 3'ün ekstrem noktaları $\eta_j$, $\lVert \ell \rVert_\infty = 2^{1 - n}$ verir. Bu, en küçük değerin 2 katıdır ve bir bitten azına mal olur. Eşit aralıklı düğümlerde $\lVert \ell \rVert_\infty$, en küçük değerin, $n$ ile üstel olarak büyüyen bir katıdır. $n = 4$ için bu oran şimdiden $0.1135/0.0625 = 1.8$'dir. Bir karşı örnek: teorem yalnızca maksimum normu hakkındadır. $w = 1$ ile $[-1, 1]$ üzerinde 2-normunda normu en küçük olan monik polinom, @prop:bap-unique-2-norm gereğince Legendre polinomu $P_n$'nin bir katıdır.
+bu biçimdeki en iyi sınır budur. Bölüm 3'ün ekstrem noktaları $\eta_j$, $\lVert \ell \rVert_\infty \le 2^{1 - n}$ verir. Bu, en küçük değerin en çok 2 katıdır ve en çok bir bite mal olur. Eşit aralıklı düğümlerde $\lVert \ell \rVert_\infty$, en küçük değerin, $n$ ile üstel olarak büyüyen bir katıdır. $n = 4$ için bu oran şimdiden $0.1135/0.0625 = 1.8$'dir. Bir karşı örnek: teorem yalnızca maksimum normu hakkındadır. $w = 1$ ile $[-1, 1]$ üzerinde 2-normunda normu en küçük olan monik polinom, @prop:bap-unique-2-norm gereğince Legendre polinomu $P_n$'nin bir katıdır.
 
 ::: pitfall pit:bap-chebyshev-leading
 $T_n$ polinomunun kendisi monik değildir: baş katsayısı $2^{n - 1}$'dir. “$T_n$, $[-1, 1]$ üzerindeki en küçük polinomdur” iddiası bu hâliyle yanlıştır, çünkü $\lVert T_n \rVert_\infty = 1$ ve sıfır polinomu daha küçüktür. En küçüklük özelliği monik polinomları, ya da aynı anlama gelmek üzere baş katsayısı aynı olan polinomları karşılaştırır.

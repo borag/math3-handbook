@@ -1,7 +1,7 @@
 ---
 title: Bir yama için Stokes teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/02-sg-stokes-patch.md
-source_hash: "ef8446f5"
+source_hash: "d0fb4424"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ bu da $\mathbf{c} \times \mathbf{w}$ vektörünün ilk koordinatıdır. Diğer i
 ::: lean lem:sg-curl-antisymmetric
 :::
 
-::: theorem thm:stokes-patch (Bir yama için Stokes teoremi)
+::: theorem thm:stokes-patch (Bir yama için Stokes teoremi) {lean="none: the proof needs the line integral pulled back to the rectangle and the symmetry of the second derivatives of r, and it is long"}
 $R = [a, b] \times [c, d]$ olsun ve $\mathbf{r}$, $R$'yi içeren bir açık kümeden $\mathbb{R}^3$'e giden $C^2$ sınıfından bir dönüşüm olsun. $\mathbf{F}$, $\mathbf{r}(R)$'yi içeren bir $U$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanı olsun. O zaman şu eşitlik geçerlidir:
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \iint_R \operatorname{curl} \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, du \, dv . $$ {#eq:sg-stokes-patch}
 $\mathbf{r}$, $R$ üzerinde görüntüsü $S$ olan bir regüler yüzey yamasıysa sağ taraf, @def:flux-integral içindeki $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S}$ akısıdır.
@@ -70,7 +70,7 @@ $\cos\theta$ ve $\sin\theta$ içeren terimlerin $[0, 2\pi]$ üzerindeki integral
 Şimdi @eq:sg-curl-limit formülünü ispatlayabiliriz. $\mathbf{n}$ bir birim vektör olsun ve $\mathbf{a}$, $\mathbf{b}$, $\mathbf{n}$ ortonormal olacak ve $\mathbf{a} \times \mathbf{b} = \mathbf{n}$ olacak biçimde $\mathbf{a}$ ile $\mathbf{b}$ birim vektörlerini seçin. $\mathbf{p}$ çevresinde, $\mathbf{n}$'ye ortogonal düzlemdeki $\rho$ yarıçaplı $D_\rho$ diski, $[0, \rho] \times [0, 2\pi]$ dikdörtgeninin şu dönüşüm altındaki görüntüsüdür:
 $$ \mathbf{r}(s, \theta) = \mathbf{p} + s \cos\theta \, \mathbf{a} + s \sin\theta \, \mathbf{b} . $$
 
-::: proposition prop:sg-curl-circulation (Dolaşım yoğunluğu olarak rotasyonel)
+::: proposition prop:sg-curl-circulation (Dolaşım yoğunluğu olarak rotasyonel) {lean="none: the proof needs Stokes's theorem for a patch, which this library has not stated yet"}
 $\mathbf{F}$, $\mathbf{p}$ noktasını içeren bir $U$ açık kümesi üzerinde $C^1$ sınıfından olsun ve $\mathbf{n}$, $D_\rho$ ile $\mathbf{r}$ yukarıdaki gibi olsun. $C_\rho$, $D_\rho$'nun $\theta \mapsto \mathbf{r}(\rho, \theta)$ ile dolaşılan sınır çemberi olsun. O zaman @eq:sg-curl-limit geçerlidir.
 :::
 

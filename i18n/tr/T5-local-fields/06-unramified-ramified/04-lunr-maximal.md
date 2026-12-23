@@ -1,7 +1,7 @@
 ---
 title: "Maksimal dallanmamış genişleme"
 source: content/T5-local-fields/06-unramified-ramified/04-lunr-maximal.md
-source_hash: "0865b157"
+source_hash: "62e0e026"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $K$ ayrık bir değerlemeyle tam olsun ve bütün cisimler $K$'nin $\bar K$'deki
 
 Demek ki verilmiş bir cisimdeki dallanmamış genişlemelerin bir en büyüğü vardır.
 
-::: corollary cor:lunr-inertia-field (En büyük dallanmamış parça)
+::: corollary cor:lunr-inertia-field (En büyük dallanmamış parça) {lean="none: Mathlib has the inertia group of a prime, but not the largest unramified subfield of an extension of complete fields"}
 $L/K$, $\ell/k$ kalan sınıfı cismi genişlemesi ayrılabilir olan sonlu bir genişleme olsun. $K$ üzerinde dallanmamış olan ve $K$'nin $L$'deki her dallanmamış genişlemesini içeren, $K \subseteq L_0 \subseteq L$ olan bir $L_0$ cismi vardır. Kalan sınıfı cismi $\ell$'dir ve şu geçerlidir:
 $$ [L_0 : K] = f(L/K) , \qquad [L : L_0] = e(L/K) = e(L/L_0) , \qquad f(L/L_0) = 1 . $$ {#eq:lunr-two-steps}
 :::
@@ -39,13 +39,13 @@ $E \subseteq L$, $K$ üzerinde dallanmamış olsun. O zaman önerme gereğince $
 $L = \mathbb{Q}_2(\sqrt2, \sqrt{10})$ olsun. $\sqrt5$'i içerir, dolayısıyla $e = f = 2$ ile $L_0 = \mathbb{Q}_2(\sqrt5)$'tir. $\mathbb{Q}_2(\sqrt2)$ ve $\mathbb{Q}_2(\sqrt{10})$ cisimleri için $e = 2$ ve $f = 1$'dir, ama yine de bileşik cisimleri için $f = 2$'dir. Demek ki önermenin 3. maddesinin $f = 1$ için bir benzeri yoktur. $f = 1$ olan en büyük bir alt cisim de yoktur ve $L$, $L_0$ ile bu ikisinin her birinin bileşik cismidir.
 :::
 
-::: definition def:lunr-maximal (Maksimal dallanmamış genişleme)
+::: definition def:lunr-maximal (Maksimal dallanmamış genişleme) {lean="none: the definition uses the unramified extensions of a complete field inside an algebraic closure, which this library has not stated yet"}
 $K$'nin $\bar K$'deki bütün sonlu dallanmamış genişlemelerinin birleşimi olan $K^{ur}$ cismine, $K$ için **maksimal dallanmamış genişleme** (maximal unramified extension) denir.
 :::
 
 Önermenin 3. maddesi gereğince $K^{ur}$'nin herhangi iki elemanı ortak bir sonlu dallanmamış genişlemededir. Demek ki $K^{ur}$ bir cisimdir ve $K$'nin $\bar K$'deki bir genişlemesi ancak ve ancak $K^{ur}$'nin içindeyse dallanmamıştır.
 
-::: theorem thm:lunr-maximal (Kalan sınıfı cismi ve Galois grubu)
+::: theorem thm:lunr-maximal (Kalan sınıfı cismi ve Galois grubu) {lean="none: the statement uses the maximal unramified extension, which this library has not stated yet"}
 $K$ ayrık bir değerlemeyle tam olsun. $\bar k$, $\bar K$'nin kalan sınıfı cismi ve $k_s$, $\bar k$'nin $k$ üzerinde ayrılabilir olan elemanlarının kümesi olsun.
 
 1. $K^{ur}/K$ Galois'dır. $K^{ur}$'nin değer grubu $K$'nin değer grubudur ve kalan sınıfı cismi $k_s$'dir.

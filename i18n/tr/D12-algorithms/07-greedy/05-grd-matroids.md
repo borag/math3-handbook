@@ -1,7 +1,7 @@
 ---
 title: Matroidler
 source: content/D12-algorithms/07-greedy/05-grd-matroids.md
-source_hash: "8f126516"
+source_hash: "43a9b703"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $G = (V, E)$ çizgesinin **çizgesel matroid**i (graphic matroid) $M(G)$'nin tem
 ::: lean def:grd-graphic-matroid
 :::
 
-::: proposition prop:grd-graphic-is-matroid (Ormanlar bir matroid oluşturur)
+::: proposition prop:grd-graphic-is-matroid (Ormanlar bir matroid oluşturur) {lean="none: the exchange axiom for forests needs a count of the components of a forest, and the proof is long"}
 Her $G$ çizgesi için çizgesel matroid $M(G)$ bir matroiddir.
 :::
 
@@ -86,7 +86,7 @@ Go dilindeki `MatroidGreedy` fonksiyonu bağımsızlık testini bir fonksiyon ol
 
 Sonraki teorem, değiştirme aksiyomunun açgözlü algoritmanın tam olarak ihtiyaç duyduğu şey olduğunu söyler.
 
-::: theorem thm:grd-rado-edmonds (Rado ve Edmonds)
+::: theorem thm:grd-rado-edmonds (Rado ve Edmonds) {lean="none: this library has matroids, but not the greedy algorithm on a set system with weights"}
 $(E, \mathcal{I})$ bir bağımsızlık sistemi olsun. @alg:grd-matroid-greedy algoritması ancak ve ancak $(E, \mathcal{I})$ bir matroid ise her $w \ge 0$ ağırlık seçimi için en büyük ağırlıklı bir bağımsız küme döndürür.
 :::
 

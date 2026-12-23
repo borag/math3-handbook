@@ -1,7 +1,7 @@
 ---
 title: "Birim kökler"
 source: content/T5-local-fields/06-unramified-ramified/08-lunr-cyclotomic.md
-source_hash: "2289ab4c"
+source_hash: "28e6fa3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $L$, $\zeta$'nın bütün kuvvetlerini içerir, dolayısıyla Galois'dır. $\sig
 
 $\mathbb{Q}$ için bütün siklotomik polinomların indirgenemezliğine (A5, @thm:cycl-irreducible) gerek duymuştuk. $\mathbb{Q}_p$ üzerinde $\Phi_m(x)$ polinomu yalnızca özel $m$'ler için indirgenemezdir. Sıradaki sonuç çarpanlarının derecelerini söyler.
 
-::: corollary cor:lunr-cyclotomic (Bütün birim kökler)
+::: corollary cor:lunr-cyclotomic (Bütün birim kökler) {lean="none: Mathlib has no p-adic cyclotomic fields with their ramification index and residue degree"}
 $p \nmid m'$ ve $n \geq 0$ ile $m = p^nm'$ olsun ve $\zeta_m \in \bar{\mathbb{Q}}_p$, mertebesi $m$ olan bir birim kök olsun. $r$, $p$'nin $(\mathbb{Z}/m')^\times$'teki mertebesi olsun. O zaman $L = \mathbb{Q}_p(\zeta_m)$ için şu geçerlidir:
 $$ e(L/\mathbb{Q}_p) = \varphi(p^n) , \qquad f(L/\mathbb{Q}_p) = r , \qquad \mathcal{O}_L = \mathbb{Z}_p[\zeta_m] . $$ {#eq:lunr-cyclotomic}
 $L$, dallanmamış $\mathbb{Q}_p(\zeta_{m'})$ cismi ile tam dallanan $\mathbb{Q}_p(\zeta_{p^n})$ cisminin bileşik cismidir.
@@ -64,7 +64,7 @@ Her satır, $\varphi(m)$ dereceli tek bir $\mathbb{Q}(\zeta_m)$ cismine aittir v
 
 $p$-inci birim köklerin cismi uysaldır ve derecesi $p - 1$'dir. Demek ki @thm:lunr-tame gereğince onu $\mathbb{Q}_p$'nin bir yerel üretecinin bir kökü üretir. Bu hangi yerel üreteçtir?
 
-::: proposition prop:lunr-zeta-p ($p$-inci birim köklerin cismi)
+::: proposition prop:lunr-zeta-p ($p$-inci birim köklerin cismi) {lean="none: Mathlib has no p-adic cyclotomic fields"}
 $\zeta$, mertebesi $p$ olan bir birim kök olsun. O zaman şu geçerlidir:
 $$ \mathbb{Q}_p(\zeta) = \mathbb{Q}_p(\sqrt[p - 1]{-p}) . $$ {#eq:lunr-zeta-p}
 :::

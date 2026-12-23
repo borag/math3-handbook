@@ -1,7 +1,7 @@
 ---
 title: Bir uzaylar tablosu
 source: content/G1-topology/06-countability-separation/05-sax-table.md
-source_hash: "a076bcb1"
+source_hash: "bb880b16"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Tablodaki elemanların çoğu bu cildin sonuçlarından çıkar. Bir satırdan f
 - $\mathbb{R}$ üzerindeki sonlu tümleyenler topolojisi birinci sayılabilir değildir. $B_1, B_2, \dots$, $x$ noktasının komşulukları olsun. Her biri yalnızca sonlu sayıda noktayı dışarıda bırakır, bu yüzden bir $y \ne x$ noktası hepsinin içindedir ve $\mathbb{R} \setminus \{ y \}$ komşuluğu hiçbir $B_n$'yi içermez. Her sonsuz küme yoğundur ve her alt küme kompakttır.
 - $\mathbb{R}$ üzerindeki sayılabilir tümleyenler topolojisi, @thm:sax-sequence-lemma teoreminden sonraki açıklama gereğince birinci sayılabilir değildir. Lindelöf uzayıdır: bir örtünün boş olmayan bir açık kümesi sayılabilir çoklukta nokta dışarıda bırakır ve sayılabilir çoklukta küme daha bunları örter. Sayılabilir bir küme kapalı olduğundan ayrılabilir değildir. Kompakt değildir: $x_1, x_2, \dots$ farklı noktalarsa $\mathbb{R} \setminus \{ x_n, x_{n+1}, \dots \}$ açık kümeleri $n$ ile büyür ve $\mathbb{R}$'yi örter, ama sonlu sayıda tanesi örtmez.
 - İki orijinli doğru ikinci sayılabilirdir: $\mathbb{R}$'nin sayılabilir bir tabanının, doğrunun her kopyası için bir tane olmak üzere iki kopyası sayılabilir bir taban verir.
-- $[0, \omega_1)$ ve $[0, \omega_1]$ için sayılabilir bir kümenin sayılabilir bir $\gamma$ supremumu vardır ve $\gamma$'nın üstündeki noktaların açık kümesi bu kümeyi dışarıda bırakır, bu yüzden iki uzay da ayrılabilir değildir. @exr:sax-well-ordered-1c alıştırması, $[0, \omega_1)$'in birinci sayılabilir, $[0, \omega_1]$'in ise birinci sayılabilir olmadığını gösterir.
+- $[0, \omega_1)$ ve $[0, \omega_1]$ için, $\gamma < \omega_1$, sayılabilir bir kümedeki sayılabilir ordinallerin supremumu olsun. $(\gamma, \omega_1)$ açık kümesi boş değildir ve sayılabilir kümeyle kesişmez, bu yüzden iki uzay da ayrılabilir değildir. @exr:sax-well-ordered-1c alıştırması, $[0, \omega_1)$'in birinci sayılabilir, $[0, \omega_1]$'in ise birinci sayılabilir olmadığını gösterir.
 - @ex:tsp-ordered-square örneğindeki sıralı karenin sayılamaz çoklukta ayrık açık kümesi $\{ s \} \times (0, 1)$ vardır, bu yüzden ayrılabilir değildir. Kompakttır: @exr:tcpt-omega-one-closed alıştırmasının ispatı en küçük elemanlar yerine en küçük üst sınırlarla çalışır. @thm:sax-compact-normal gereğince normaldir.
 
 ::: example ex:sax-table-reading (Tabloyu okumak)
