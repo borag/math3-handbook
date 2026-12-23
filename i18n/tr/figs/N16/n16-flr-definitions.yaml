@@ -1,0 +1,11 @@
+# The labels of figs/N16/n16-flr-definitions.py in Turkish.
+'1 Følner sequence': '1 Følner dizisi'
+'3 Invariant mean': '3 Değişmez ortalama'
+'4 Reiter''s condition': '4 Reiter koşulu'
+'$\|s \cdot p - p\|_1 \le \varepsilon$ for $s \in K$': '$s \in K$ için $\|s \cdot p - p\|_1 \le \varepsilon$'
+'2 Finite sets': '2 Sonlu kümeler'
+'$|sF \triangle F| \le \varepsilon |F|$ for $s \in K$': '$s \in K$ için $|sF \triangle F| \le \varepsilon |F|$'
+'Banach limit': 'Banach limiti'
+'separation': 'ayırma'
+'the sets $\{p > t\}$': '$\{p > t\}$ kümeleri'
+'larger and larger $K$': 'gitgide büyüyen $K$'

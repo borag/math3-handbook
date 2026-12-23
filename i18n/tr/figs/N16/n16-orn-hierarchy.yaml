@@ -1,0 +1,11 @@
+# The labels of figs/N16/n16-orn-hierarchy.py in Turkish.
+'ergodic': 'ergodik'
+'weakly mixing': 'zayıf karıştırıcı'
+'mixing': 'karıştırıcı'
+'Kolmogorov': 'Kolmogorov'
+'Bernoulli': 'Bernoulli'
+'irrational rotation': 'irrasyonel dönme'
+"Chacon's map": 'Chacon dönüşümü'
+'horocycle flow, time 1': 'horosikl akışı, zaman 1'
+'random walk, random scenery': 'rastgele yürüyüş ve manzara'
+'coin, cat map': 'para, kedi dönüşümü'
