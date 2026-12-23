@@ -6,7 +6,7 @@ translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-Blaise Pascal, Temmuz 1654 tarihli bir mektubunda Pierre de Fermat'ya kumarbaz Chevalier de Méré'nin iki bahsini anlattı [@fermat1679, p. 181]. Birinci bahis, bir zarın 4 atışında en az bir altı gelmesi üzerinedir. İkinci bahis, iki zarın 24 atışında en az bir çift altı gelmesi üzerinedir. De Méré iki bahsin eşit derecede iyi olması gerektiğini düşündü: bir zarın 6 yüzü, iki zarın 36 yüzü vardır ve $4 : 6 = 24 : 36$. Ama birinci bahsin kaybettirdiğinden daha sık kazandırdığını, ikinci bahsin ise kazandırdığından daha sık kaybettirdiğini biliyordu. Kim haklı, orantı mı, zarlar mı?
+Blaise Pascal, Temmuz 1654 tarihli bir mektubunda Pierre de Fermat'ya kumarbaz Chevalier de Méré'nin iki bahsini anlattı [@fermat1679, s. 181]. Birinci bahis, bir zarın 4 atışında en az bir altı gelmesi üzerinedir. İkinci bahis, iki zarın 24 atışında en az bir çift altı gelmesi üzerinedir. De Méré iki bahsin eşit derecede iyi olması gerektiğini düşündü: bir zarın 6 yüzü, iki zarın 36 yüzü vardır ve $4 : 6 = 24 : 36$. Ama birinci bahsin kaybettirdiğinden daha sık kazandırdığını, ikinci bahsin ise kazandırdığından daha sık kaybettirdiğini biliyordu. Kim haklı, orantı mı, zarlar mı?
 
 ::: figure fig:idp-opening {fig=s21-idp-opening width=0.9}
 Bir zarın $n$ atışında en az bir altı gelme olasılığı ve iki zarın $n$ atışında en az bir çift altı gelme olasılığı, $n = 1$ ile 30 arasında. Birincisi $n = 4$ iken yaklaşık 0.518 ile $\frac{1}{2}$'yi geçer. İkincisi $n = 24$ iken yaklaşık 0.491 ile hâlâ $\frac{1}{2}$'nin altındadır ve $n = 25$ iken onu geçer.

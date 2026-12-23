@@ -12,7 +12,7 @@ Christiaan Huygens, 1657'de olasılık üzerine basılmış ilk kitabı yazdı [
 
 Sözcükler geç geldi. Jeff Miller, “random variables” sözcüklerini İngilizcede 1914 tarihli bir Biometrika makalesinde bulur. Francesco Paolo Cantelli 1916'da “variabile casuale” yazdı. Andrey Kolmogorov ise 1933 tarihli kitabında bir Almanca terim kullandı [@miller2026r]. Bu kitap, @def:rvr-variable tanımındaki gibi, rastgele değişkeni örnek uzay üzerinde bir fonksiyon yaptı [@kolmogorov1933]. Terim daha belirgin biçimde Harald Cramér'in 1937 tarihli kitabında görünür. Bazı yazarlar “chance variable” sözcüklerini yeğledi. Joseph Doob, kendisinin ve William Feller'in kitaplarında aynı adı kullanmak zorunda kaldıklarını, bu yüzden yazı tura attıklarını ve Feller'in kazandığını anımsadı [@miller2026r].
 
-Karl Pearson, standart sapmaya adını 1893'te bir derste, basılı olarak da 1894'te verdi: “Then σ will be termed its standard-deviation” [@pearson1894; @miller2026s]. Ronald Fisher, varyansı 1918 tarihli bir makalede adlandırdı: “We shall term this quantity the Variance” [@fisher1918, p. 399; @miller2026v].
+Karl Pearson, standart sapmaya adını 1893'te bir derste, basılı olarak da 1894'te verdi: “Then σ will be termed its standard-deviation” [@pearson1894; @miller2026s]. Ronald Fisher, varyansı 1918 tarihli bir makalede adlandırdı: “We shall term this quantity the Variance” [@fisher1918, s. 399; @miller2026v].
 
 ## Buradan nereye
 
