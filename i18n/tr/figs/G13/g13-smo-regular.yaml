@@ -1,0 +1,12 @@
+# The labels of figs/G13/g13-smo-regular.py in Turkish.
+'scheme': 'şema'
+'over': 'taban'
+'regular': 'düzenli'
+'smooth': 'pürüzsüz'
+'over the closure': 'kapanış üzerinde'
+'yes': 'evet'
+'no': 'hayır'
+'$\text{smooth}$': '$\text{pürüzsüz}$'
+'$\text{singular at } (0, 0)$': '$(0, 0)\text{ noktasında tekil}$'
+'$(x - s)^p = 0,\ \text{not reduced}$': '$(x - s)^p = 0,\ \text{indirgenmiş değil}$'
+'$y^2 = (x - s)^p,\ \text{singular}$': '$y^2 = (x - s)^p,\ \text{tekil}$'

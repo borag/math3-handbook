@@ -11922,6 +11922,7 @@
   term:
     en: functor of points
     vi: hàm tử điểm
+    tr: noktalar funktörü
   forms:
     en: [functors of points]
     vi: [các hàm tử điểm]
@@ -11932,6 +11933,7 @@
   term:
     en: Zariski sheaf
     vi: bó Zariski
+    tr: Zariski demeti
   forms:
     en: [Zariski sheaves]
     vi: [các bó Zariski]
@@ -11942,6 +11944,7 @@
   term:
     en: open subfunctor
     vi: hàm tử con mở
+    tr: açık alt funktör
   forms:
     en: [open subfunctors]
     vi: [các hàm tử con mở]
@@ -11952,6 +11955,7 @@
   term:
     en: Grassmannian scheme
     vi: lược đồ Grassmann
+    tr: Grassmann şeması
   forms:
     en: [Grassmannian schemes]
     vi: [các lược đồ Grassmann]
@@ -11962,6 +11966,7 @@
   term:
     en: projective bundle
     vi: phân thớ xạ ảnh
+    tr: projektif lif demeti
   forms:
     en: [projective bundles]
     vi: [các phân thớ xạ ảnh]
@@ -11972,6 +11977,7 @@
   term:
     en: tangent space of a functor
     vi: không gian tiếp xúc của một hàm tử
+    tr: funktörün teğet uzayı
   forms:
     en: [tangent spaces of functors]
     vi: [các không gian tiếp xúc của hàm tử]
@@ -11982,6 +11988,7 @@
   term:
     en: group scheme
     vi: lược đồ nhóm
+    tr: grup şeması
   forms:
     en: [group schemes]
     vi: [các lược đồ nhóm]
@@ -11992,6 +11999,7 @@
   term:
     en: scheme of n-th roots of unity
     vi: lược đồ các căn bậc n của đơn vị
+    tr: "$n$. dereceden birim kökler şeması"
   forms:
     en: [schemes of n-th roots of unity]
     vi: [các lược đồ căn bậc n của đơn vị]
@@ -12002,6 +12010,7 @@
   term:
     en: Hilbert functor
     vi: hàm tử Hilbert
+    tr: Hilbert funktörü
   forms:
     en: [Hilbert functors]
     vi: [các hàm tử Hilbert]
@@ -12012,6 +12021,7 @@
   term:
     en: fine moduli space
     vi: không gian moduli mịn
+    tr: ince modül uzayı
   forms:
     en: [fine moduli spaces]
     vi: [các không gian moduli mịn]

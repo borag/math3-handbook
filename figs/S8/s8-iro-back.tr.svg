@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.11pt" height="160.99pt" viewBox="0 0 347.11 160.99">
 <!-- figure s8-iro-back from figs/S8/s8-iro-rules.py, function back; fig:iro-back -->
-<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Top row, forwards: 10 goes into a times 3 machine, 30 comes out into a +1 machine, and 31 comes out. Bottom row, backwards, with dashed machines and arrows going right to left: 31 goes into a minus 1 machine, 30 comes out into a divide by 3 machine, and 10 comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

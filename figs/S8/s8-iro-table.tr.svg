@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.15pt" height="204.64pt" viewBox="0 0 357.15 204.64">
 <!-- figure s8-iro-table from figs/S8/s8-iro-machines.py, function table; fig:iro-table -->
-<metadata id="m3-figure">{"name": "s8-iro-table", "source": "figs/S8/s8-iro-machines.py", "function": "table", "labels": ["fig:iro-table"], "sha256": "f30089c393e1ef4ca3b8657dfe7623e194a7f833202e6e486dddc948433841af"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-table", "source": "figs/S8/s8-iro-machines.py", "function": "table", "labels": ["fig:iro-table"], "sha256": "850cffc1ff3a6cef474136ddf940fd50f920697d7d840b8f5e4b6c39b8aaaea7", "alt": "Top: two machines in a row, times 3 then +1; 1 goes in, 3 passes between them, and 4 comes out. Below: a table with input 1, 2, 3, 4, 5 and output 4, 7, 10, 13, 16 under them. The column with 1 and 4 is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

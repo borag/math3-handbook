@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.22pt" height="140.68pt" viewBox="0 0 363.22 140.68">
 <!-- figure a1-planes-meet from figs/A1/a1-planes-meet.py, function planes; fig:planes-meet -->
-<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "e4fa8b14cc1be59f274b010ccb1eb77414ef7662356d66ac57f2ee088c44d3b9"}</metadata>
+<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "b29a313a61d9447c4990418c26adc1bd403706f54f0cf4e92fdfbd32e437cae4", "alt": "Three boxes of three planes, one tinted. (a) The planes cross in lines that meet at one dot. (b) A level tinted plane, an upright plane and a slanted plane share one bold line. (c) The slanted plane is moved; the planes meet in pairs along three parallel lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="161.66pt" viewBox="0 0 378.1 161.66">
 <!-- figure a1-determinants-opening from figs/A1/a1-determinants-opening.py, function opening; fig:determinants-opening -->
-<metadata id="m3-figure">{"name": "a1-determinants-opening", "source": "figs/A1/a1-determinants-opening.py", "function": "opening", "labels": ["fig:determinants-opening"], "sha256": "5cee5b61971dc91bd0f5bffca02736fbb72feaf903b3045c77009109ed6dd71e"}</metadata>
+<metadata id="m3-figure">{"name": "a1-determinants-opening", "source": "figs/A1/a1-determinants-opening.py", "function": "opening", "labels": ["fig:determinants-opening"], "sha256": "72a708321a1992405844d5d3217c24d3db5368d89a3d76a344c32abbd0bce295", "alt": "Two slanted grids. (a) A shaded parallelogram on arrows A e1, the flatter, and A e2, marked 5; a curved arrow turns counterclockwise from A e1 to A e2. (b) A parallelogram on B e1, the steeper, and B e2, marked minus 3; a curved arrow turns clockwise from B e1 to B e2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
