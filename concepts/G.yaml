@@ -11089,7 +11089,7 @@
   term:
     en: real form
     vi: dạng thực
-    tr: gerçel form
+    tr: gerçek form
   forms:
     en: [real forms]
     vi: [các dạng thực]
@@ -12547,7 +12547,7 @@
   term:
     en: real rank
     vi: hạng thực
-    tr: gerçel rank
+    tr: gerçek rank
   forms:
     en: [real ranks]
     vi: [các hạng thực]
@@ -12569,7 +12569,7 @@
   term:
     en: standard real parabolic subgroup
     vi: nhóm con parabolic thực chuẩn
-    tr: standart gerçel parabolik alt grup
+    tr: standart gerçek parabolik alt grup
   forms:
     en: [standard real parabolic subgroups]
     vi: [các nhóm con parabolic thực chuẩn]
@@ -12580,7 +12580,7 @@
   term:
     en: Bruhat decomposition of a real group
     vi: phân tích Bruhat của một nhóm thực
-    tr: gerçel grubun Bruhat ayrışımı
+    tr: gerçek grubun Bruhat ayrışımı
   forms:
     en: [Bruhat decompositions of a real group]
     vi: [các phân tích Bruhat của một nhóm thực]
@@ -12591,7 +12591,7 @@
   term:
     en: compact real form
     vi: dạng thực compact
-    tr: kompakt gerçel form
+    tr: kompakt gerçek form
   forms:
     en: [compact real forms]
     vi: [các dạng thực compact]
@@ -12731,3 +12731,36 @@
     vi: [các điểm lùi]
   home: G9/02-transversality/08-trnv-generic
   prerequisites: [fold-point]
+- id: mod-2-intersection-number
+  term:
+    en: intersection number modulo 2
+    vi: số giao modulo 2
+  forms:
+    en: [intersection numbers modulo 2]
+    vi: [các số giao modulo 2]
+  home: G9/03-intersection-mod-2/02-mint-number
+  prerequisites: [transverse-maps, smooth-homotopy, mod-2-degree]
+- id: one-sided-curve
+  term:
+    en: one-sided curve
+    vi: đường cong một phía
+  forms:
+    en: [one-sided curves]
+    vi: [các đường cong một phía]
+  home: G9/03-intersection-mod-2/04-mint-self
+  prerequisites: [mod-2-intersection-number, normal-bundle]
+- id: mod-2-winding-number
+  term:
+    en: winding number modulo 2
+    vi: số vòng quấn modulo 2
+  forms:
+    en: [winding numbers modulo 2]
+    vi: [các số vòng quấn modulo 2]
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, mod-2-degree]
+- id: separation-theorem-for-hypersurfaces
+  term:
+    en: separation theorem for hypersurfaces
+    vi: định lý tách cho siêu mặt
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, jordan-brouwer-separation, simply-connected-space]

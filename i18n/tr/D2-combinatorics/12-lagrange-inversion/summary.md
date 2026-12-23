@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D2-combinatorics/12-lagrange-inversion/summary.md
-source_hash: "2b704c16"
+source_hash: "54f8692a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - $n$ iç düğümü olan $m$-li ağaçların sayısı $C^{(m)}_n = \frac{1}{(m - 1)n + 1}\binom{mn}{n}$ ile verilir; bunlar Fuss-Catalan sayılarıdır. Düzgün rastgele bir düzlem ağacı, düzgün bir kelimeden ve onun iyi döndürmesinden elde edilir.
 - $T = x \, e^T$ denkleminden şunlar çıkar: $[n]$ üzerinde $n^{n-1}$ köklü etiketli ağaç, $n^{n-2}$ ağaç, kökleri $1, \dots, k$ olan $k \, n^{n-k-1}$ orman ve dereceleri $d_i$ olan $\binom{n-2}{d_1 - 1, \dots, d_n - 1}$ ağaç vardır.
 - Lagrange-Bürmann formülü: $[x^n] \, H(T) = \frac{1}{n}[w^{n-1}] \, H'(w)\phi(w)^n$ ve $[x^n] \, H(T)/(1 - x\phi'(T)) = [w^n] \, H(w)\phi(w)^n$. Bu formül $n^n$ dönüşümü, bağlantılı dönüşümleri, Abel özdeşliğini ve Lambert W fonksiyonunun $W(x) = \sum_n (-n)^{n-1} x^n/n!$ serisini verir.
-- Bir Galton-Watson ağacının $N$ büyüklüğünün olasılık üreten fonksiyonu $T = x \, \phi(T)$ denklemini sağlar ve Dwass formülü $\mathbb{P}(N = n) = \frac{k}{n}\mathbb{P}(S_n = n - k)$, Lagrange formülünün kendisidir. Kritik durumda $\mathbb{P}(N = n) \sim n^{-3/2}/(\sigma\sqrt{2\pi})$ olur ve $N = n$ koşulu altında geometrik dağılım düzgün bir düzlem ağacı verir.
+- Bir Galton-Watson ağacının $N$ büyüklüğünün olasılık üreten fonksiyonu $T = x \, \phi(T)$ denklemini sağlar ve Dwass formülü $\mathbb{P}(N = n) = \frac{k}{n}\mathbb{P}(S_n = n - k)$, Lagrange formülünün kendisidir. Sonlu bir $\sigma^2 > 0$ varyansı olan ve $d > 1$ olmak üzere bir $d\mathbb{Z}$ kafesi üzerinde yoğunlaşmamış kritik bir dağılım için $\mathbb{P}(N = n) \sim n^{-3/2}/(\sigma\sqrt{2\pi})$ olur. $N = n$ koşulu altında geometrik dağılım düzgün bir düzlem ağacı verir.
 
 ## Semboller
 

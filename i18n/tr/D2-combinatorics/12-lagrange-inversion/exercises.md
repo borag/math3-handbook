@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D2-combinatorics/12-lagrange-inversion/exercises.md
-source_hash: "9d2d8edf"
+source_hash: "7d173702"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -110,5 +110,5 @@ R. M. Corless ve ortak yazarları Lambert W fonksiyonunu adlandırdı ve kullan�
 :::
 
 ::: exercise exr:lgi-progeny {level=4 source=dwass1969}
-Dwass'ın makalesini ve Otter'ın 1949 tarihli makalesini [@otter1949] okuyun. Sonlu varyanslı kritik bir yavru dağılımı için @eq:lgi-critical eşitliğini yerel limit teoreminden ispatlayın. Sonra, tükenme koşuluna bağlı kritik üstü bir sürecin, yavru olasılık üreten fonksiyonu $\phi(qw)/q$ olan kritik altı bir süreç olduğunu gösterin. Burada $q$ tükenme olasılığıdır.
+Dwass'ın makalesini ve Otter'ın 1949 tarihli makalesini [@otter1949] okuyun. Sonlu bir $\sigma^2 > 0$ varyansı olan ve $d > 1$ olmak üzere bir $d\mathbb{Z}$ kafesi üzerinde yoğunlaşmamış kritik bir yavru dağılımı için @eq:lgi-critical eşitliğini yerel limit teoreminden ispatlayın. Sonra, tükenme koşuluna bağlı, $p_0 > 0$ olan kritik üstü bir sürecin, yavru olasılık üreten fonksiyonu $\phi(qw)/q$ olan kritik altı bir süreç olduğunu gösterin. Burada $q$ tükenme olasılığıdır.
 :::

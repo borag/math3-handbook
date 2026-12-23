@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/P1-probability/09-generating-functions-and-transforms/exercises.md
-source_hash: "e0e59479"
+source_hash: "43ac7472"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Yavru dağılımının ortalaması $\mu$, varyansı $\sigma^2$ olsun ve $v_n = \
 
 1. $G_{n+1} = G_n \circ G$ eşitliğinin iki kez türevini alın ve $v_{n+1} = \mu^2 v_n + \mu^n \sigma^2$ olduğunu gösterin.
 2. Buradan $\mu \ne 1$ için $v_n = \sigma^2 \mu^{n-1} (\mu^n - 1)/(\mu - 1)$ ve $\mu = 1$ için $v_n = n \sigma^2$ olduğunu çıkarın.
-3. $\mu = 1$ için ortalama 1 kalır ve varyans büyür. Bunun $q = 1$ ile nasıl bağdaştığını açıklayın.
+3. $p_1 < 1$ olsun. $\mu = 1$ için ortalama 1 kalır ve varyans büyür. Bunun $q = 1$ ile nasıl bağdaştığını açıklayın.
 :::
 
 ::: exercise exr:gf-loaded-dice-impossible {level=3}
@@ -132,6 +132,6 @@ Bir zarın yüzleri 1, 2, 2, 3, 3, 4, bir başka zarın yüzleri 1, 3, 4, 5, 6, 
 ## Konuşalım
 
 - Bir polinomun bir olasılık dağılımını nasıl taşıyabildiğini ve iki polinomu çarpmanın neden iki bağımsız sayımı topladığını bir arkadaşınıza açıklayın.
-- Bir arkadaşınızla tartışın: üye başına ortalama tam olarak 1 çocuğu olan bir nüfus, her kuşakta ortalama büyüklüğünü 1 olarak korur ama 1 olasılıkla tükenir. İkisi birden nasıl doğru olabilir?
+- Bir arkadaşınızla tartışın: üye başına ortalama tam olarak 1 çocuğu olan bir nüfus, her kuşakta ortalama büyüklüğünü 1 olarak korur ama $p_1 < 1$ ise 1 olasılıkla tükenir. İkisi birden nasıl doğru olabilir?
 - Bir grupta, ülkenizde hangi soyadlarının yaygın, hangilerinin nadir olduğunu tartışın. @thm:extinction-probability, birkaç soyadının neden yaygın hâle geldiğini açıklıyor mu?
 - Küçük proje: seçtiğiniz bir yavru dağılımı için dallanma simülasyonunu çalıştırın, $G$ eğrisini ve @fig:gf-extinction-fixed-point içindeki örümcek ağını elle çizin ve ikisini de başkalarına gösterin.
