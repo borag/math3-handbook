@@ -10335,6 +10335,7 @@
   term:
     en: symmetric space
     vi: không gian đối xứng
+    tr: simetrik uzay
   forms:
     en: [symmetric spaces]
     vi: [các không gian đối xứng]
@@ -10345,6 +10346,7 @@
   term:
     en: transvection of a symmetric space
     vi: phép tịnh tiến trắc địa của một không gian đối xứng
+    tr: simetrik uzayın transveksiyonu
   forms:
     en: [transvections of a symmetric space]
     vi: [các phép tịnh tiến trắc địa của một không gian đối xứng]
@@ -10355,6 +10357,7 @@
   term:
     en: locally symmetric space
     vi: không gian đối xứng địa phương
+    tr: yerel simetrik uzay
   forms:
     en: [locally symmetric spaces, locally symmetric]
     vi: [các không gian đối xứng địa phương, đối xứng địa phương]
@@ -10365,6 +10368,7 @@
   term:
     en: symmetric pair
     vi: cặp đối xứng
+    tr: simetrik çift
   forms:
     en: [symmetric pairs]
     vi: [các cặp đối xứng]
@@ -10375,6 +10379,7 @@
   term:
     en: Lie triple system
     vi: hệ bộ ba Lie
+    tr: Lie üçlü sistemi
   forms:
     en: [Lie triple systems]
     vi: [các hệ bộ ba Lie]
@@ -10385,6 +10390,7 @@
   term:
     en: duality of symmetric spaces
     vi: đối ngẫu của các không gian đối xứng
+    tr: simetrik uzayların dualitesi
   forms:
     en: [dual symmetric space, dual symmetric spaces]
     vi: [không gian đối xứng đối ngẫu, các không gian đối xứng đối ngẫu]
@@ -10395,6 +10401,7 @@
   term:
     en: affine-invariant metric
     vi: mêtric bất biến afin
+    tr: afin değişmez metrik
   forms:
     en: [affine-invariant metrics]
     vi: [các mêtric bất biến afin]
@@ -10405,6 +10412,7 @@
   term:
     en: rank of a symmetric space
     vi: hạng của một không gian đối xứng
+    tr: simetrik uzayın rankı
   forms:
     en: [ranks of symmetric spaces]
     vi: [hạng của các không gian đối xứng]
@@ -10415,6 +10423,7 @@
   term:
     en: maximal flat
     vi: không gian con phẳng tối đại
+    tr: maksimal düz altmanifold
   forms:
     en: [maximal flats]
     vi: [các không gian con phẳng tối đại]
@@ -10425,6 +10434,7 @@
   term:
     en: Riemannian centre of mass
     vi: khối tâm Riemann
+    tr: Riemann kütle merkezi
   forms:
     en: [Riemannian centres of mass]
     vi: [các khối tâm Riemann]
@@ -10436,6 +10446,7 @@
   term:
     en: codifferential
     vi: đối vi phân
+    tr: kodiferansiyel
   forms:
     en: [codifferentials]
     vi: [các đối vi phân, toán tử đối vi phân]
@@ -10446,6 +10457,7 @@
   term:
     en: Hodge Laplacian
     vi: toán tử Laplace-Hodge
+    tr: Hodge Laplasyeni
   forms:
     en: [Laplacian of Hodge]
     vi: [toán tử Laplace của Hodge]
@@ -10456,6 +10468,7 @@
   term:
     en: harmonic form on a Riemannian manifold
     vi: dạng điều hòa trên một đa tạp Riemann
+    tr: Riemann manifoldu üzerinde harmonik form
   forms:
     en: [harmonic forms on a Riemannian manifold, harmonic forms on Riemannian manifolds]
     vi: [các dạng điều hòa trên một đa tạp Riemann]
@@ -10466,6 +10479,7 @@
   term:
     en: rough Laplacian
     vi: toán tử Laplace thô
+    tr: kaba Laplasyen
   home: G8/12-bochner-method/03-boch-weitzenbock
   prerequisites: [levi-civita-connection, riemannian-hessian]
   mathlib: none
@@ -10473,6 +10487,7 @@
   term:
     en: Weitzenböck formula
     vi: công thức Weitzenböck
+    tr: Weitzenböck formülü
   forms:
     en: [formula of Weitzenböck]
     vi: [công thức của Weitzenböck]
@@ -10483,6 +10498,7 @@
   term:
     en: Bochner formula
     vi: công thức Bochner
+    tr: Bochner formülü
   forms:
     en: [formula of Bochner]
     vi: [công thức của Bochner]
@@ -10493,6 +10509,7 @@
   term:
     en: "Bochner's vanishing theorem"
     vi: định lý triệt tiêu Bochner
+    tr: Bochner sıfırlanma teoremi
   forms:
     en: [vanishing theorem of Bochner]
     vi: [định lý triệt tiêu của Bochner]
@@ -10503,6 +10520,7 @@
   term:
     en: Lichnerowicz estimate
     vi: ước lượng Lichnerowicz
+    tr: Lichnerowicz kestirimi
   forms:
     en: [estimate of Lichnerowicz]
     vi: [ước lượng của Lichnerowicz]
@@ -10513,6 +10531,7 @@
   term:
     en: "Obata's theorem"
     vi: định lý Obata
+    tr: Obata teoremi
   forms:
     en: [theorem of Obata]
     vi: [định lý của Obata]
