@@ -1,14 +1,14 @@
 ---
 title: "Iwasawa ayrışımı"
 source: content/G12-lie-groups/11-noncompact-groups/05-ncss-iwasawa.md
-source_hash: "848275c8"
+source_hash: "cd0ebdd6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Gram-Schmidt yöntemi, $SL(n, \mathbb{R})$'nin bir matrisini $k$ ortogonal, $a$ köşegen ve pozitif, $n$ de köşegeninde birler olan üst üçgen matris olmak üzere $kan$ olarak yazar (@lem:mahl-kan). Üç grubun her $G$'de bir anlamı vardır. $\theta$, $\mathfrak{a}$ ve $\mathfrak{a}^+$ için Kısım 11.4'teki seçimi koruyoruz ve $A = \exp\mathfrak{a}$ ve $N = \exp\mathfrak{n}$ olsun.
 
-::: lemma lem:ncss-triangular (Uyarlanmış bir taban)
+::: lemma lem:ncss-triangular (Uyarlanmış bir taban) {lean="none: the proof is long and is left to a later pass"}
 $\mathfrak{g}$'nin, $\kappa_\theta$'ya göre ortonormal olan öyle bir tabanı vardır ki bu tabanda $\operatorname{ad} U$, $U \in \mathfrak{k}$ için çarpık simetrik, $\operatorname{ad} H$, $H \in \mathfrak{a}$ için köşegen ve $\operatorname{ad} X$, $X \in \mathfrak{n}$ için kesin üst üçgendir.
 :::
 
@@ -16,7 +16,7 @@ $\mathfrak{g}$'nin, $\kappa_\theta$'ya göre ortonormal olan öyle bir tabanı v
 $H_0 \in \mathfrak{a}^+$'yı sabit tutun. $\beta \in \Phi \cup \{0\}$ olan $\mathfrak{g}_\beta$ uzaylarının ortonormal tabanlarını alın ve bütün vektörleri, $\beta(H_0)$ sayıları artmayacak biçimde sıralayın. $\alpha \in \Phi^+$ ile $X \in \mathfrak{g}_\alpha$ ise $\operatorname{ad} X$, $\mathfrak{g}_\beta$'yı $\mathfrak{g}_{\alpha + \beta}$'ya götürür ve $(\alpha + \beta)(H_0) > \beta(H_0)$'dır. Demek ki $\operatorname{ad} X$, tabanın her vektörünü daha önceki vektörlerin bir bileşimine götürür. Gerisi @lem:ncss-brackets lemmasıdır.
 :::
 
-::: theorem thm:ncss-iwasawa (Iwasawa ayrışımı)
+::: theorem thm:ncss-iwasawa (Iwasawa ayrışımı) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $G$, yarı basit $\mathfrak{g} \ne 0$ Lie cebiri olan bağlantılı bir Lie grubu olsun.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{a} \oplus \mathfrak{n}$'dir.
@@ -56,7 +56,7 @@ $K$, $A$ ve $N$'nin üst yarı düzlemdeki yörüngeleri. $K$, $i$ çevresinde d
 $kan$'nin tersi $n^{-1}a^{-1}k^{-1}$'dir, dolayısıyla başka çarpanlarla $G = NAK$ de geçerlidir. $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ için köşegen çarpan, $kan$ için $\operatorname{diag}(2.2361, 0.4472)$ ve $nak$ için $\operatorname{diag}(0.7071, 1.4142)$'dir. İkincisi $g(i) = \frac{3 + i}{2}$ ve @eq:ncss-half-plane eşitliğinden çıkar. Bu bölüm $kan$'yi kullanır. Kitaplar burada birbirinden ayrılır.
 :::
 
-::: corollary cor:ncss-kak ($K\overline{A^+}K$ ayrışımı)
+::: corollary cor:ncss-kak ($K\overline{A^+}K$ ayrışımı) {lean="none: the proof needs the Cartan decomposition of a group, which this library has not stated yet"}
 Her $g \in G$, $k_1, k_2 \in K$ ve $H \in \overline{\mathfrak{a}^+}$ ile $k_1\exp(H)k_2$'dir. $H$ elemanı biriciktir.
 :::
 

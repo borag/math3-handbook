@@ -1,7 +1,7 @@
 ---
 title: "Üstel dönüşümün türevi"
 source: content/G12-lie-groups/02-exponential-map/03-gexp-derivative.md
-source_hash: "d0baeacf"
+source_hash: "1df36bff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Matrislerden oluşan bir eğri için zincir kuralı $\frac{d}{dt} e^{X(t)} = e^{
 
 $G$ içindeki bir eğrinin $g'(t)$ hızı $g(t)$'deki teğet uzayındadır. Onu bir sol ötelemeyle $e$'ye geri taşırız. $g$'nin [sol hız]{.idx}ı, $\mathfrak{g}$ içindeki $g^{-1} g' = d(L_{g(t)^{-1}}) \, g'(t)$ eğrisidir. Bir matris grubu için bu, $g(t)^{-1}$ ve $g'(t)$ matrislerinin çarpımıdır.
 
-::: lemma lem:gexp-left-velocity (Sol hız için kurallar)
+::: lemma lem:gexp-left-velocity (Sol hız için kurallar) {lean="none: the statement uses the left velocity of a curve in a Lie group, which this library has not defined yet"}
 $g$ ve $h$, $G$ içinde aynı aralıkta tanımlı pürüzsüz eğriler olsun.
 
 1. $gh$'nin sol hızı $\operatorname{Ad}(h^{-1})(g^{-1} g') + h^{-1} h'$'dür.
@@ -32,7 +32,7 @@ $\beta$ şu kuvvet serisi olsun:
 $$ \beta(z) = \frac{1 - e^{-z}}{z} = \sum_{k \ge 0} \frac{(-1)^k z^k}{(k + 1)!} = 1 - \frac{z}{2} + \frac{z^2}{6} - \frac{z^3}{24} + \cdots . $$ {#eq:gexp-beta}
 Bu seri bütün $z \in \mathbb{C}$ için yakınsar ve $\beta(0) = 1$'dir. Bir $A \colon \mathfrak{g} \to \mathfrak{g}$ doğrusal dönüşümü için serinin $A$'daki toplamını $\beta(A)$ ile gösteririz. $(1 - e^{-A})/A$ oranı onun bir adıdır ve $A$'nın tersinir olması gerekmez.
 
-::: theorem thm:gexp-derivative (Üstel dönüşümün türevi)
+::: theorem thm:gexp-derivative (Üstel dönüşümün türevi) {lean="none: Mathlib has no exponential map of a Lie group"}
 $X(t)$, $\mathfrak{g}$ içinde pürüzsüz bir eğri olsun. $\exp X(t)$'nin sol hızı şudur:
 $$ \beta(\operatorname{ad} X) \, X' = X' - \tfrac{1}{2} [X, X'] + \tfrac{1}{6} [X, [X, X']] - \cdots . $$ {#eq:gexp-derivative}
 Demek ki $X \in \mathfrak{g}$'deki **üstel dönüşümün türevi** (derivative of the exponential map) $d\exp_X = d(L_{\exp X}) \circ \beta(\operatorname{ad} X)$'tir.
@@ -60,7 +60,7 @@ $x \mapsto ax + b$ dönüşümlerinin Lie cebirinde bir eğri (solda) ve $\exp$ 
 
 ## Üstel dönüşümün yerel difeomorfizma olmadığı yerler
 
-::: corollary cor:gexp-regular (Üstel dönüşümün regüler noktaları)
+::: corollary cor:gexp-regular (Üstel dönüşümün regüler noktaları) {lean="none: Mathlib has no exponential map of a Lie group"}
 $X \in \mathfrak{g}$ olsun. $\exp$ dönüşümü, ancak ve ancak $\operatorname{ad} X$'in $\mathfrak{g} \otimes \mathbb{C}$ üzerindeki hiçbir özdeğeri, $k \ne 0$ bir tam sayı olmak üzere $2\pi i k$ değilse $X$'te yerel difeomorfizmadır.
 :::
 

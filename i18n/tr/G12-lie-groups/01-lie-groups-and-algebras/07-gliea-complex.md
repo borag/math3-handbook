@@ -1,7 +1,7 @@
 ---
 title: "Karmaşık gruplar ve gerçek formlar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "ffc026e6"
+source_hash: "885b4398"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ O zaman $X + iY \mapsto X + iY$, $\mathfrak{g}_{\mathbb{C}}$ [[complexification|
 $$ X = \tfrac12 (X - X^*) + i \cdot \tfrac{1}{2i} (X + X^*) , $$ {#eq:gliea-skew-hermitian}
 ve hem $X - X^*$ hem $\frac1i(X + X^*)$ çarpık Hermitseldir. $\mathfrak{gl}(n, \mathbb{R})$ aynı cebirin başka bir gerçek formudur.
 
-::: proposition prop:gliea-two-real-forms ($\mathfrak{sl}(2, \mathbb{C})$'nin iki gerçek formu)
+::: proposition prop:gliea-two-real-forms ($\mathfrak{sl}(2, \mathbb{C})$'nin iki gerçek formu) {lean="none: this library has the definition of a real form, but not this result"}
 $\mathfrak{su}(2)$ ve $\mathfrak{sl}(2, \mathbb{R})$, $\mathfrak{sl}(2, \mathbb{C})$'nin gerçek formlarıdır ve izomorf değildir. Killing formlarının imzaları $(0, 3)$ ve $(2, 1)$'dir.
 :::
 
@@ -44,7 +44,7 @@ $$ X = \begin{pmatrix} ix & y + iz \\ -y + iz & -ix \end{pmatrix} , \; \kappa(X,
 
 @exr:gliea-sl2-real-forms, izomorfizma farkıyla başka gerçek form olmadığını gösterir. Gruplar da aynı biçimde birbirinden farklıdır: $SU(2)$ kompakttır, $SL(2, \mathbb{R})$ değildir. Kompakt bir gerçek form Bölüm 10'un ana aracı olacaktır.
 
-::: proposition prop:gliea-compact-complex (Kompakt karmaşık gruplar değişmelidir)
+::: proposition prop:gliea-compact-complex (Kompakt karmaşık gruplar değişmelidir) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 Bağlantılı kompakt karmaşık bir Lie grubu değişmelidir.
 :::
 

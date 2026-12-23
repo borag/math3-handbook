@@ -1,7 +1,7 @@
 ---
 title: "Tensör çarpımları"
 source: content/G12-lie-groups/06-representations-su2/05-sutw-clebsch-gordan.md
-source_hash: "c1d4a186"
+source_hash: "bb77fb73"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $V_m \otimes V_n$ nasıl parçalanır? Açık dönüşümlerle yanıtlarız. $p \otimes q$ tensörü, dört $z_1, z_2, w_1, w_2$ değişkeninin $p(z)q(w)$ polinomudur. Demek ki $V_m \otimes V_n$, $z$'ye göre $m$ dereceli homojen, $w$'ye göre $n$ dereceli homojen olan $P(z, w)$ polinomlarının uzayıdır ve $(gP)(z, w) = P(g^{-1}z, g^{-1}w)$'dir. Şu verilsin:
 $$ \Omega = \frac{\partial}{\partial z_1}\frac{\partial}{\partial w_2} - \frac{\partial}{\partial z_2}\frac{\partial}{\partial w_1} . $$ {#eq:sutw-omega}
 
-::: lemma lem:sutw-omega (Operatör grupla değişmelidir)
+::: lemma lem:sutw-omega (Operatör grupla değişmelidir) {lean="none: the statement uses the operator Omega on polynomials in z and w, which this library has not defined yet"}
 Bütün $g \in SL(2, \mathbb{C})$ ve bütün $P(z, w)$ polinomları için $\Omega(gP) = g(\Omega P)$'dir.
 :::
 
@@ -23,7 +23,7 @@ $0 \le r \le \min(m, n)$ için $\Omega$'yı $P$'ye tam $r$ kez uygular, sonra $w
 $$ T_r \colon V_m \otimes V_n \to V_{m+n-2r} , \qquad (T_rP)(z) = (\Omega^rP)(z, z) . $$ {#eq:sutw-transvectant}
 Lemma gereğince $T_r$, $SU(2)$'nin temsillerinin bir dönüşümüdür. $T_0(p \otimes q) = pq$ çarpımdır, $T_1(p \otimes q)$ ise $p$ ve $q$'nun Jacobi determinantıdır.
 
-::: theorem thm:sutw-clebsch-gordan (Tensör çarpımları)
+::: theorem thm:sutw-clebsch-gordan (Tensör çarpımları) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 $k = \min(m, n)$ olmak üzere $P \mapsto (T_0P, T_1P, \dots, T_kP)$ dönüşümü, $SU(2)$'nin temsillerinin bir izomorfizmasıdır:
 $$ V_m \otimes V_n \cong V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|} . $$ {#eq:sutw-clebsch-gordan}
 :::

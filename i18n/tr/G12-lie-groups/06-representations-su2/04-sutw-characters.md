@@ -1,7 +1,7 @@
 ---
 title: "SU(2)'nin karakterleri"
 source: content/G12-lie-groups/06-representations-su2/04-sutw-characters.md
-source_hash: "276e9408"
+source_hash: "fe94655e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Boyutu $7$ olan $V_6$ uzayı üzerinde $\theta = 90^\circ$ açılı dönme için
 
 ## Bir sınıf fonksiyonunun integrali
 
-::: theorem thm:sutw-integration (Sınıf fonksiyonlarının integrali)
+::: theorem thm:sutw-integration (Sınıf fonksiyonlarının integrali) {lean="none: the proof needs the Haar measure of SU(2) in coordinates, which this library has not stated yet"}
 $SU(2)$'nin her elemanı yalnız bir $t \in [0, \pi]$ için $d(t)$'ye eşleniktir. $F$, $SU(2)$ üzerinde sürekli bir sınıf fonksiyonu ve $f(t) = F(d(t))$ olsun. O zaman
 $$ \int_{SU(2)} F(g) \, dg = \frac2\pi \int_0^\pi f(t)\sin^2 t \, dt . $$ {#eq:sutw-integration}
 :::
@@ -36,7 +36,7 @@ $SO(3)$ üzerindeki bir sınıf fonksiyonu için $t = \theta/2$ ve $t = \pi - \t
 
 ## Ortonormal ve tam
 
-::: theorem thm:sutw-complete ($SU(2)$'nin karakterleri)
+::: theorem thm:sutw-complete ($SU(2)$'nin karakterleri) {lean="none: the statement uses the characters of the representations V_m, which this library has not defined yet"}
 1. $m = n$ ise $\displaystyle\int_{SU(2)} \chi_m\chi_n \, dg = 1$'dir, $m \ne n$ ise $0$'dır.
 2. $F$, $SU(2)$ üzerinde, bütün $m \ge 0$ için $\displaystyle\int_{SU(2)} F\chi_m \, dg = 0$ olan sürekli bir sınıf fonksiyonu olsun. O zaman $F = 0$'dır.
 :::
@@ -49,7 +49,7 @@ $F = \chi_n$ için bu $\frac2\pi\int_0^\pi \sin((n + 1)t)\sin((m + 1)t) \, dt$'d
 2\. madde için $f(t) = F(d(t))$'yi bütün gerçek $t$'ler için tanımlayın. Bu fonksiyon süreklidir ve periyodu $2\pi$'dir. $d(t)$ ve $d(-t)$ matrisleri $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ ile eşleniktir, dolayısıyla $f$ çift fonksiyondur. O zaman $h(t) = f(t)\sin t$ tek fonksiyondur ve bütün $k \ge 0$ için $\cos kt$ ile çarpımının bir periyot üzerindeki integrali $0$'dır. $\sin kt$ ile çarpımının integrali, $[0, \pi]$ üzerindeki integralin iki katıdır. @eq:sutw-sine-coefficient gereğince bu, bütün $k \ge 1$ için $0$'dır. Demek ki her $q$ trigonometrik polinomu için $\int_{-\pi}^\pi h\,q \, dt = 0$'dır. @cor:sw-trigonometric gereğince $\bar h$'ye düzgün yakınsayan böyle $q$'lar vardır. O hâlde $\int_{-\pi}^\pi |h|^2 dt = 0$ ve $h = 0$'dır. Demek ki $\sin t \ne 0$ ise $f(t) = 0$'dır, süreklilikle de her yerde $0$'dır. Her eleman bir $d(t)$'ye eşleniktir, dolayısıyla $F = 0$'dır.
 :::
 
-::: corollary cor:sutw-multiplicity (Karakter temsili bilir)
+::: corollary cor:sutw-multiplicity (Karakter temsili bilir) {lean="none: the statement uses the characters of the representations V_m, which this library has not defined yet"}
 $V \cong \bigoplus_m a_mV_m$, $SU(2)$'nin sonlu boyutlu bir temsili olsun. O zaman
 $$ a_m = \int_{SU(2)} \chi_V\chi_m \, dg , \qquad \int_{SU(2)} |\chi_V|^2 dg = \sum_m a_m^2 . $$ {#eq:sutw-multiplicity}
 Demek ki karakterleri aynı olan iki temsil izomorftur ve $V$ ancak ve ancak ikinci integral $1$ ise indirgenemezdir.

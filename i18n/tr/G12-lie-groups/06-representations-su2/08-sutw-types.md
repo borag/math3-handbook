@@ -1,7 +1,7 @@
 ---
 title: "Gerçek ve kuaterniyonik temsiller"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "3f124162"
+source_hash: "7a768688"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Değişmez bir $b \ne 0$ çift doğrusal formu yoksa $V$ öz-dual değildir ve t
 
 Burada $b$, $b(gv, gw) = b(v, w)$ ise değişmezdir. Değişmez bir $b$, bir $V \to V^*$, $v \mapsto b(v, \cdot)$ $G$-dönüşümüyle aynı şeydir. $V^*$ duali de indirgenemezdir. @prop:sutw-schur gereğince bir $b \ne 0$ dönüşümü birebir örtendir, dolayısıyla $V \cong V^*$ [öz-dual]{.idx}dir ve $b$ bir çarpan farkıyla biriciktir. $b'(v, w) = b(w, v)$ formu da değişmezdir, dolayısıyla $b' = cb$'dir ve $b'' = b$, $c = \pm1$ verir. O hâlde her $V$'nin yalnız bir tipi vardır.
 
-::: proposition prop:sutw-structure (Tipler ne anlama gelir)
+::: proposition prop:sutw-structure (Tipler ne anlama gelir) {lean="none: the proof is long and is left to a later pass"}
 $G$ kompakt bir Lie grubu ve $V$ indirgenemez olsun.
 
 1. $V$ ancak ve ancak, bütün $g$'lerin gerçek matris olduğu bir tabanı varsa gerçek tiplidir.
@@ -38,7 +38,7 @@ $\varepsilon = -1$ ise $J$, 2. maddedeki dönüşümdür. Tersine, $J^2 = -1$ ol
 
 2\. maddede $V$, $J$, $j$ ile çarpma olmak üzere, kuaterniyonlar üzerinde bir vektör uzayıdır.
 
-::: proposition prop:sutw-types ($SU(2)$ ve $SO(3)$)
+::: proposition prop:sutw-types ($SU(2)$ ve $SO(3)$) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 $V_m$, $m$ çift sayıysa gerçek tipli, $m$ tek sayıysa kuaterniyonik tiplidir. Demek ki $SO(3)$'ün bütün indirgenemez temsilleri gerçek tiplidir.
 :::
 
@@ -50,7 +50,7 @@ $m = 2l$ için $V_{2l}$ uzayı $\mathcal{H}_l$'dir ve gerçek harmonik polinomla
 
 ## Gösterge
 
-::: theorem thm:sutw-indicator ($\chi(g^2)$'nin integrali)
+::: theorem thm:sutw-indicator ($\chi(g^2)$'nin integrali) {lean="none: the proof needs the orthogonality of characters for compact groups, which Mathlib does not have"}
 $G$, toplam kütlesi $1$ olan $dg$ ölçüsüyle kompakt bir Lie grubu, $V$ de sonlu boyutlu bir indirgenemez karmaşık temsil olsun. O zaman
 $$ \int_G \chi_V(g^2) \, dg = \begin{cases} 1 & \text{gerçek tip için,} \\ 0 & \text{karmaşık tip için,} \\ -1 & \text{kuaterniyonik tip için.} \end{cases} $$ {#eq:sutw-indicator}
 :::

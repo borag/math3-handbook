@@ -1,7 +1,7 @@
 ---
 title: "Evrensel örtü grubu"
 source: content/G12-lie-groups/04-lie-correspondence/03-lcor-universal-cover.md
-source_hash: "9671c202"
+source_hash: "e87e040a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\rho \colon SU(2) \to SO(3)$ dönüşümü bir [[covering-map|örtü dönüşü
 
 ## Örtü olan homomorfizmalar
 
-::: lemma lem:lcor-covering-hom (Diferansiyeli birebir örten homomorfizmalar)
+::: lemma lem:lcor-covering-hom (Diferansiyeli birebir örten homomorfizmalar) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $G$ ve $H$ bağlantılı Lie grupları olsun ve $F \colon G \to H$, $dF_e \colon \mathfrak{g} \to \mathfrak{h}$ birebir örten olacak biçimde bir Lie grubu homomorfizması olsun.
 
 1. $F$ örtendir ve $\ker F$, $G$'nin merkezinin ayrık bir alt grubudur.
@@ -32,7 +32,7 @@ Bu açık kümeler ayrıktır: $nxw = n'xw'$ ise $w^{-1}w' = n(n')^{-1} \in N$'d
 
 $G$ bağlantılı bir Lie grubu olsun. Bir manifold olarak yol bağlantılı, yerel yol bağlantılı ve [[semilocally-simply-connected|yarı yerel basit bağlantılıdır]]. Demek ki @thm:covr-universal gereğince bir $p \colon \widetilde G \to G$ evrensel örtüsü, yani $\widetilde G$ basit bağlantılı olmak üzere bir örtü dönüşümü vardır.
 
-::: theorem thm:lcor-universal-cover-group (Evrensel örtü grubu)
+::: theorem thm:lcor-universal-cover-group (Evrensel örtü grubu) {lean="none: Mathlib has no universal cover of a space"}
 $G$ bağlantılı bir Lie grubu, $p \colon \widetilde G \to G$ onun evrensel örtüsü ve $\tilde e$, $\widetilde G$'nin $p(\tilde e) = e$ olan bir noktası olsun.
 
 1. $\widetilde G$ topolojik uzayının, birim elemanı $\tilde e$ olan ve $p$'yi bir homomorfizma ve yerel bir difeomorfizma yapan yalnız bir Lie grubu yapısı vardır. Demek ki $dp_{\tilde e}$ bir Lie cebiri izomorfizmasıdır.
@@ -67,7 +67,7 @@ Bu yapıyla $p$ yerel bir difeomorfizmadır. Her noktanın yakınında $\tilde m
 (a) Çemberin $p(t) = e^{it}$ evrensel örtüsü; $\mathbb{R}$, çemberin üzerinde bir helis olarak çizilmiştir. $1$'in üzerindeki noktalar $2\pi\mathbb{Z}$ çekirdeğidir. (b) Aynı çekirdek doğru üzerinde. Çemberin çevresinde $k$ kez dolanan bir ilmek, $0$'dan $2\pi k$'ye bir yola yükselir. $k = 2$ olan $\gamma$ ve $k = -1$ olan $\delta$ ilmeklerinden sonra yükseltme $4\pi - 2\pi = 2\pi$'dedir.
 :::
 
-::: proposition prop:lcor-pi1-abelian (Lie gruplarının temel grupları)
+::: proposition prop:lcor-pi1-abelian (Lie gruplarının temel grupları) {lean="none: Mathlib has the fundamental group of a space, but not the result that it is abelian for a topological group"}
 $G$ bağlantılı bir Lie grubu olsun. O zaman $\pi_1(G, e)$ değişmelidir. $e$'deki iki $\gamma$ ve $\delta$ ilmeği için $t \mapsto \gamma(t)\delta(t)$ ilmeği $[\gamma][\delta]$ sınıfındadır.
 :::
 

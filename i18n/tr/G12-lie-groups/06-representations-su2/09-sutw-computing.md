@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/G12-lie-groups/06-representations-su2/09-sutw-computing.md
-source_hash: "b6889a0b"
+source_hash: "10422380"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @eq:sutw-wigner-formula içinde terimlerin hem pozitif hem negatif olanları vardır ve büyük $m$ için terimler toplamdan çok daha büyüktür. $m = 40$ ve $\beta = 90^\circ$ için ortadaki eleman $P_{20}(0) \approx 0.176$'dır, ama toplamının en büyük terimi $\binom{20}{10}^2/2^{20} \approx 32553$'tür. Demek ki basamaklar kaybolur. Dereceye göre bir özyineleme bunu önler.
 
-::: proposition prop:sutw-recursion ($m - 1$. dereceden $m$. dereceye)
+::: proposition prop:sutw-recursion ($m - 1$. dereceden $m$. dereceye) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 $m \ge 1$ için
 $$ Wp_k = \sqrt{\tfrac{m-k}{m}} \; p_k \otimes p_0 + \sqrt{\tfrac km} \; p_{k-1} \otimes p_1 $$ {#eq:sutw-lift}
 ile verilen $W \colon V_m \to V_{m-1} \otimes V_1$ doğrusal dönüşümü, iç çarpımı koruyan bir $G$-dönüşümüdür. Demek ki $D^m(g) = W^*\big( D^{m-1}(g) \otimes g \big)W$'dir.

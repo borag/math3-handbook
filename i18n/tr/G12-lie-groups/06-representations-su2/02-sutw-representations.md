@@ -1,7 +1,7 @@
 ---
 title: "Temsiller ve karakterler"
 source: content/G12-lie-groups/06-representations-su2/02-sutw-representations.md
-source_hash: "fb30cd3b"
+source_hash: "1cb9c52e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $A$'nın çekirdeği ve görüntüsü değişmezdir. $A \ne 0$ ise çekirdek $0$
 
 Bu, gruplar için [[schur-lemma|Schur lemmasıdır]]. $V_i$'ler indirgenemez olmak üzere $V = V_1 \oplus \dots \oplus V_r$ ve $W$ indirgenemez ise, $W \to V$ $G$-dönüşümleri bir uzay oluşturur ve bu uzayın boyutu, $V_i$'lerden $W$'ye izomorf olanların sayısıdır. Demek ki bu sayı yalnızca $V$'ye bağlıdır. Buna $W$'nin $V$'deki katlılığı deriz.
 
-::: lemma lem:sutw-orthogonal (Ortogonal parçalar)
+::: lemma lem:sutw-orthogonal (Ortogonal parçalar) {lean="none: this library has not stated it yet"}
 $U$ ve $W$, değişmez iç çarpımlı bir $V$ temsilinin indirgenemez alt uzayları olsun; burada $V$ bir Hilbert uzayı olabilir, $U$ ve $W$ ise sonlu boyutludur. $U$ ve $W$ izomorf değilse $U \perp W$'dir.
 :::
 

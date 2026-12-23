@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bir grup üzerinde Fourier serileri"
 source: content/G12-lie-groups/07-peter-weyl-theorem/06-pewe-plancherel.md
-source_hash: "7099f8fe"
+source_hash: "4a8e49c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ \hat f(V) = \int_G f(g)\,g^{-1}|_V \, dg \colon V \to V . $$ {#eq:pewe-fourie
 $\operatorname{tr}\big( x^{-1}g|_V \big) = \chi_V(x^{-1}g)$ olduğundan bu katsayı, karakterle evrişimi verir:
 $$ (f * \chi_V)(g) = \int_G f(x)\,\chi_V(x^{-1}g) \, dx = \operatorname{tr}\big( \hat f(V)\,g|_V \big) . $$ {#eq:pewe-part}
 
-::: theorem thm:pewe-plancherel (Fourier serisi ve norm)
+::: theorem thm:pewe-plancherel (Fourier serisi ve norm) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $G$ kompakt bir grup olsun.
 
 1. Bütün $V \in \widehat G$ ve her $V$'nin bir $(e_i)$ ortonormal tabanı için $\sqrt{d_V}\,\langle e_i, ge_j \rangle$ fonksiyonları, $L^2(G)$'nin bir tam ortonormal sistemidir. $\widehat G$ kümesi sonlu ya da sayılabilirdir.
@@ -37,7 +37,7 @@ $$ \int_G\int_G f(x)\,h(x^{-1}g)\,g^{-1}|_V \, dx \, dg = \int_G\int_G f(x)\,h(y
 
 ## Sınıf fonksiyonları
 
-::: corollary cor:pewe-class-functions (Karakterler sınıf fonksiyonlarının bir tabanıdır)
+::: corollary cor:pewe-class-functions (Karakterler sınıf fonksiyonlarının bir tabanıdır) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $f \in L^2(G)$ bir sınıf fonksiyonu olsun: her $x \in G$ için, hemen hemen her $g$ için $f(xgx^{-1}) = f(g)$'dir. O zaman $L^2(G)$'de
 $$ f = \sum_{V \in \widehat G} \langle \chi_V, f \rangle\,\chi_V , \qquad \lVert f \rVert^2 = \sum_{V \in \widehat G} |\langle \chi_V, f \rangle|^2 . $$ {#eq:pewe-class-series}
 Demek ki $V \in \widehat G$ olan $\chi_V$ karakterleri, $L^2(G)$'deki sınıf fonksiyonlarının uzayının bir tam ortonormal sistemidir.
@@ -57,7 +57,7 @@ $c_0$ katsayısı ortalama açıdır: $2.2074$ radyan, yani $126.48^\circ$. Norm
 
 $L^2(G)$'de yakınsaklık tek tek noktalar hakkında hiçbir şey söylemez. Bir Lie grubu üzerindeki pürüzsüz fonksiyonlar için daha fazlasını elde ederiz.
 
-::: proposition prop:pewe-smooth-series (Düzgün yakınsaklık)
+::: proposition prop:pewe-smooth-series (Düzgün yakınsaklık) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $G$ kompakt bir Lie grubu ve $f \in C^\infty(G)$ olsun. O zaman @eq:pewe-series serisi $f$'ye düzgün yakınsar: her $\varepsilon > 0$ için öyle bir sonlu $F_0 \subseteq \widehat G$ kümesi vardır ki $S_Ff = \sum_{V \in F} d_V \, f * \chi_V$ ve her sonlu $F \supseteq F_0$ için $\lVert f - S_Ff \rVert_\infty \le \varepsilon$'dur. Aynısı, $X_1, \dots, X_m$ sol değişmez alanlar olmak üzere bütün $X_1 \cdots X_mf$ türevleri için geçerlidir.
 :::
 

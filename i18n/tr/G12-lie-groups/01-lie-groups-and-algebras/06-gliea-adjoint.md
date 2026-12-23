@@ -1,7 +1,7 @@
 ---
 title: "Adjoint temsil"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/06-gliea-adjoint.md
-source_hash: "dab65c27"
+source_hash: "d68484fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A9'da bir Lie cebirinin $\operatorname{ad} X = [X, \cdot\,]$ dönüşümü vard�
 
 $g \in G$ için $C_g(h) = ghg^{-1}$ olsun. Bu, $G$'nin bir otomorfizmasıdır ve $e$'yi sabit bırakır.
 
-::: definition def:gliea-adjoint (Bir Lie grubunun adjoint temsili)
+::: definition def:gliea-adjoint (Bir Lie grubunun adjoint temsili) {lean="none: Mathlib has the Lie algebra of a Lie group, but not the adjoint representation"}
 $\operatorname{Ad}(g) = d(C_g)_e$ olan $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$ dönüşümüne $G$ **Lie grubunun adjoint temsili** (adjoint representation of a Lie group) denir.
 :::
 
@@ -24,7 +24,7 @@ $R \in SO(3)$ ve $\mathbf{w} \in \mathbb{R}^3$ olsun. $R$ vektörel çarpımı k
 $SO(3)$'ün adjoint temsili. (a) $\mathbf{w}$ vektörü ve $\mathbf{w}$ çevresindeki dönmelerin noktaları üzerinde hareket ettirdiği bir çember. (b) Düşey eksen çevresindeki $70^\circ$'lik $R$ dönmesinden sonra aynısı. Vektör $R\mathbf{w}$'dir ve onun çevresindeki dönmeler $R \, e^{t\hat{\mathbf{w}}} R^{-1}$'dir.
 :::
 
-::: theorem thm:gliea-ad (Ad'nin türevi ad'dir)
+::: theorem thm:gliea-ad (Ad'nin türevi ad'dir) {lean="none: Mathlib has no adjoint representation of a Lie group"}
 $G$ bir Lie grubu olsun.
 
 1. $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$, Lie gruplarının bir homomorfizmasıdır ve her $\operatorname{Ad}(g)$, $\mathfrak{g}$ Lie cebirinin bir otomorfizmasıdır.
@@ -44,7 +44,7 @@ $p = e$ için @prop:vff-lie-derivative gereğince, sol tarafın $t = 0$'daki tü
 
 Matrisler için 2. madde, $e^{tX}Ye^{-tX}$'in türevidir ve bu $XY - YX$'tir. $\mathfrak{z}(\mathfrak{g}) = \{ X : [X, Y] = 0 \text{, şu elemanların her biri için: } Y \}$, $\mathfrak{g}$'nin merkezi olsun.
 
-::: corollary cor:gliea-center (Merkez ve Lie cebiri)
+::: corollary cor:gliea-center (Merkez ve Lie cebiri) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 $G$ bağlantılı bir Lie grubu olsun.
 
 1. $\ker \operatorname{Ad} = Z(G)$'dir. Demek ki $Z(G)$ kapalı gömülü bir altmanifolddur ve Lie cebiri $\mathfrak{z}(\mathfrak{g})$ olan bir Lie grubudur.

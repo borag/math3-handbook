@@ -1,7 +1,7 @@
 ---
 title: "Gerçek formlar ve üniter temsiller"
 source: content/G12-lie-groups/11-noncompact-groups/08-ncss-real-forms.md
-source_hash: "74e7ac7b"
+source_hash: "0665abd6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $\mathbb{F}$, $\mathbb{R}$, $\mathbb{C}$ ya da $\mathbb{H}$ olsun ve $d = \dim_{
 - $\mathfrak{sp}(2n, \mathbb{R})$: blokları $n$ boyutlu olan $S = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ için $X^TS + SX = 0$ olan $X$'ler.
 - $\mathfrak{so}^*(2n)$: $S = j \cdot 1$ için $X^*S + SX = 0$ olan, $\mathbb{H}$ üzerindeki $n \times n$ matrisler $X$.
 
-::: proposition prop:ncss-real-forms (Klasik grupların kısıtlanmış kökleri)
+::: proposition prop:ncss-real-forms (Klasik grupların kısıtlanmış kökleri) {lean="none: the proof is long and is left to a later pass"}
 Tablodaki her cebir yarı basittir ve $\theta X = -X^*$ bir Cartan involüsyonudur. Tablo, bağlantılı matris grubu için $K$'yi, gerçek rankı ve kısıtlanmış kökleri gösterir. Burada $i < j$'dir, bütün işaretler ortaya çıkar ve katlılık iki noktadan sonra yazılıdır. Katlılığı $0$ olan bir kök bulunmaz.
 
 | $\mathfrak{g}$ | $K$ | rank | kısıtlanmış kökler |
@@ -70,7 +70,7 @@ $SL(2, \mathbb{R})$'nin eşlenik sınıfları. Bir $g$ matrisi, açık birim dis
 
 Bölüm 5 gereğince kompakt bir grubun her temsili bir iç çarpıma göre üniterdir. Kompakt olmayan basit bir grup için bunun zıddı geçerlidir.
 
-::: proposition prop:ncss-no-unitary (Sonlu boyutlu üniter temsil yoktur)
+::: proposition prop:ncss-no-unitary (Sonlu boyutlu üniter temsil yoktur) {lean="none: the proof needs the differential of a continuous homomorphism of Lie groups, which Mathlib does not have"}
 $G$ bağlantılı, $\mathfrak{g}$ basit ve kompakt olmayan olsun. O zaman her sürekli $\pi \colon G \to U(n)$ homomorfizması aşikârdır.
 :::
 

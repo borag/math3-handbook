@@ -1,7 +1,7 @@
 ---
 title: "V_m temsilleri"
 source: content/G12-lie-groups/06-representations-su2/03-sutw-irreducible.md
-source_hash: "8e91871d"
+source_hash: "2f7dfb04"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ burada $p_{-1} = p_{m+1} = 0$'dır (@fig:sutw-weights). @eq:sutw-basis içindeki
 $V_4$'ün ağırlıkları bir doğru üzerinde. $E$ iki adım yukarı, $F$ iki adım aşağı gider. Sayılar @eq:sutw-ladder içindeki çarpanlardır.
 :::
 
-::: proposition prop:sutw-scalar-product (İç çarpım)
+::: proposition prop:sutw-scalar-product (İç çarpım) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 $V_m$ üzerinde, $p_0, \dots, p_m$'yi bir ortonormal taban yapan iç çarpım $SU(2)$ altında değişmezdir.
 :::
 
@@ -39,7 +39,7 @@ $V_m$ üzerinde, $p_0, \dots, p_m$'yi bir ortonormal taban yapan iç çarpım $S
 
 ## Sınıflandırma
 
-::: theorem thm:sutw-irreducible (İndirgenemez temsiller)
+::: theorem thm:sutw-irreducible (İndirgenemez temsiller) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 1. Her $V_m$, $SU(2)$'nin indirgenemez bir temsilidir.
 2. $SU(2)$'nin sonlu boyutlu her indirgenemez karmaşık temsili yalnız bir $V_m$'ye izomorftur.
 3. $V_m$ temsili ancak ve ancak $m$ çift sayıysa $SO(3)$'ün bir temsilinden gelir. $l \ge 0$ olmak üzere boyutu $2l + 1$ olan $V_{2l}$ uzayları, $SO(3)$'ün sonlu boyutlu bütün indirgenemez karmaşık temsilleridir.

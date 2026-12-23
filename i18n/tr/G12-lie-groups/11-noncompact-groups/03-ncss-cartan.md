@@ -1,14 +1,14 @@
 ---
 title: "Cartan ayrışımı"
 source: content/G12-lie-groups/11-noncompact-groups/03-ncss-cartan.md
-source_hash: "c41b3395"
+source_hash: "d57c0631"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $\mathfrak{k}$ ve $\mathfrak{p}$ uzaylarıyla birlikte bir $\theta$ Cartan involüsyonunu sabit tutuyoruz. $K$, $G$'nin Lie cebiri $\mathfrak{k}$ olan bağlantılı Lie alt grubu olsun (@thm:lcor-subgroup).
 
-::: theorem thm:ncss-cartan (Bir grubun Cartan ayrışımı)
+::: theorem thm:ncss-cartan (Bir grubun Cartan ayrışımı) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $G$, $\mathfrak{g} \ne 0$ Lie cebiri yarı basit olan bağlantılı bir Lie grubu olsun.
 
 1. $K$ kapalıdır, $Z(G)$ merkezini içerir ve $K \times \mathfrak{p} \to G$, $(k, X) \mapsto k\exp X$ dönüşümü bir difeomorfizmadır.
@@ -45,7 +45,7 @@ Demek ki $G$, $K \times \mathbb{R}^{\dim\mathfrak{p}}$'ye difeomorftur ve $G$'ni
 
 Kompakt bir $C$ matris grubu, bir iç çarpımın ortalamasını korur. Bu, $C$'yi eşlemeyle ortogonal grubun içine taşır, ama eşlemeyi yapan matris $G$'de olmayabilir. Grubun içinde kalan bir ortalamaya ihtiyacımız vardır.
 
-::: theorem thm:ncss-maximal-compact (Kompakt alt gruplar)
+::: theorem thm:ncss-maximal-compact (Kompakt alt gruplar) {lean="none: the proof needs the Cartan decomposition of a group, which this library has not stated yet"}
 $C$, $G$'nin kompakt bir alt grubu olsun. $g^{-1}Cg \subseteq K$ olan bir $g \in G$ vardır. $Z(G)$ sonluysa $G$'nin maksimal kompakt alt grupları tam olarak $gKg^{-1}$ gruplarıdır.
 :::
 

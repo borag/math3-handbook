@@ -1,14 +1,14 @@
 ---
 title: "Eşleniklik teoremi"
 source: content/G12-lie-groups/08-maximal-tori/04-mtor-conjugacy.md
-source_hash: "2b434d33"
+source_hash: "d2e21d99"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bundan böyle $G$ kompakt bağlantılı bir Lie grubu, $T$ de $G$'nin, Weyl grubu $W$ olan bir maksimal simididir.
 
-::: theorem thm:mtor-conjugacy (Maksimal simitler eşleniktir)
+::: theorem thm:mtor-conjugacy (Maksimal simitler eşleniktir) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $G$ kompakt bağlantılı bir Lie grubu ve $T$, $G$'nin bir maksimal simidi olsun.
 
 1. $G$'nin her elemanı $T$'nin bir elemanına eşleniktir.
@@ -61,7 +61,7 @@ $q \colon S^2 \times S^1 \to S^3$ dönüşümü. Solda: $S^2$'nin bir $u$ noktas
 
 ## İlk sonuçlar
 
-::: corollary cor:mtor-exp-onto (Üstel dönüşüm örtendir)
+::: corollary cor:mtor-exp-onto (Üstel dönüşüm örtendir) {lean="none: Mathlib has no exponential map of a Lie group"}
 $G$ kompakt bağlantılı bir Lie grubu olsun. O zaman $\exp \colon \mathfrak{g} \to G$ örtendir.
 :::
 
@@ -69,7 +69,7 @@ $G$ kompakt bağlantılı bir Lie grubu olsun. O zaman $\exp \colon \mathfrak{g}
 $t \in T$ ile $x = gtg^{-1}$ olsun. @thm:gexp-abelian gereğince $H \in \mathfrak{t}$ ile $t = \exp H$'dir. Demek ki $x = \exp(\operatorname{Ad}(g)H)$'dir.
 :::
 
-::: corollary cor:mtor-center (Merkez)
+::: corollary cor:mtor-center (Merkez) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $G$ kompakt bağlantılı bir Lie grubu olsun. $Z(G)$ [[center-of-group|merkezi]], $G$'nin bütün maksimal simitlerinin kesişimidir.
 :::
 

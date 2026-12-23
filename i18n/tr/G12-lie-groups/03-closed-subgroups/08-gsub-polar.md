@@ -1,14 +1,14 @@
 ---
 title: "Bir matris grubunun kutupsal ayrışımı"
 source: content/G12-lie-groups/03-closed-subgroups/08-gsub-polar.md
-source_hash: "29d8220b"
+source_hash: "c6540009"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 A2 her tersinir matrisi, $U$ üniter ve $P$ pozitif tanımlı olmak üzere, yalnız bir biçimde $A = UP$ olarak yazar (@thm:spec-polar). Birçok matris grubu için iki çarpan da grupta kalır. O zaman grubun topolojisi kompakt bir grubun topolojisidir.
 
-::: theorem thm:gsub-polar (Bir matris grubunun kutupsal ayrışımı)
+::: theorem thm:gsub-polar (Bir matris grubunun kutupsal ayrışımı) {lean="none: Mathlib has no polar decomposition of matrices"}
 $S$, bir $n \times n$ matrisin elemanlarının gerçek ve sanal kısımlarının gerçek katsayılı polinomlarından oluşan bir küme olsun. $G = \{ A \in GL(n, \mathbb{C}) : p(A) = 0 \text{, şu polinomların her biri için: } p \in S \}$'nin bir grup olduğunu ve her $A \in G$ için $A^* \in G$ olduğunu varsayın. Şunları alalım:
 $$ K = G \cap U(n) , \qquad \mathfrak{p} = \{ X \in \mathfrak{g} : X^* = X \} . $$ {#eq:gsub-kp}
 
@@ -50,7 +50,7 @@ $x \in \mathbb{R}$ olmak üzere $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$ m
 | $SL(n, \mathbb{R})$ | $SO(n)$ | $n(n + 1)/2 - 1$ |
 | $O(p, q)$ | $O(p) \times O(q)$ | $pq$ |
 
-::: corollary cor:gsub-components (Bileşenler ve temel gruplar)
+::: corollary cor:gsub-components (Bileşenler ve temel gruplar) {lean="none: the proof needs the polar decomposition of a matrix group, which Mathlib does not have"}
 1. $p, q \ge 1$ olsun. O zaman $O(p, q)$'nun $4$ bileşeni, $SO(p, q)$'nun $2$ bileşeni vardır.
 2. $SL(2, \mathbb{R})$, $S^1 \times \mathbb{R}^2$'ye difeomorftur ve $\pi_1(SL(2, \mathbb{R})) \cong \mathbb{Z}$'dir.
 :::

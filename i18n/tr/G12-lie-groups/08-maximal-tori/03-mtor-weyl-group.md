@@ -1,7 +1,7 @@
 ---
 title: "Weyl grubu"
 source: content/G12-lie-groups/08-maximal-tori/03-mtor-weyl-group.md
-source_hash: "b779e8be"
+source_hash: "a21a76e0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $T$, kompakt bir $G$ Lie grubunun bir maksimal simidi olsun. $W = N(T)/T$ bölü
 $w = nT \in W$ olsun. $T$ değişmeli olduğundan $ntn^{-1}$ yalnızca $w$'ye bağlıdır, $n$'nin seçimine bağlı değildir. Demek ki $W$, $T$'ye $wt = ntn^{-1}$ ile, $\mathfrak{t}$ ve $i\mathfrak{t}$'ye $wH = \operatorname{Ad}(n)H$ ile, ağırlıklara da $(w\lambda)(H) = \lambda(w^{-1}H)$ ile etki eder. Bu etkiler birbiriyle uyumludur:
 $$ w\exp H = \exp(wH) , \qquad wX_*(T) = X_*(T) , \qquad wX^*(T) = X^*(T) , \qquad e^{w\lambda}(wt) = e^\lambda(t) . $$ {#eq:mtor-weyl-action}
 
-::: proposition prop:mtor-weyl-finite (Weyl grubu sonludur)
+::: proposition prop:mtor-weyl-finite (Weyl grubu sonludur) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 $T$, kompakt bir $G$ Lie grubunun bir maksimal simidi olsun. O zaman $N(T)$'nin Lie cebiri $\mathfrak{t}$'dir ve $W$ sonlu bir gruptur.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Lie alt grupları"
 source: content/G12-lie-groups/03-closed-subgroups/03-gsub-lie-subgroups.md
-source_hash: "85d5fdd1"
+source_hash: "1a7feb14"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Yoğun $L_{\sqrt 2}$ doğrusu kapalı değildir, ama karmakarışık bir alt küme olmaktan da uzaktır. $\mathbb{R}$ Lie grubunun birebir bir homomorfizma altındaki görüntüsüdür. Böyle alt gruplarla sık karşılaşılır, çünkü her alt cebir bunlardan birine aittir (Bölüm 4). Kendilerine ait bir ada ihtiyaçları vardır.
 
-::: definition def:gsub-lie-subgroup (Lie alt grubu)
+::: definition def:gsub-lie-subgroup (Lie alt grubu) {lean="none: the definition uses immersed submanifolds, which Mathlib does not have"}
 Bir $G$ Lie grubunun **Lie alt grubu** (Lie subgroup), $H$'yi bir Lie grubu ve $H \to G$ içerme dönüşümünü bir [[immersion|daldırma]] yapan bir topolojisi ve bir pürüzsüz yapısı olan bir $H$ alt grubudur.
 :::
 
@@ -16,7 +16,7 @@ $H$'nin topolojisi alt uzay topolojisi olmayabilir. Daha çok açık kümesi ola
 
 $F \colon K \to G$, Lie gruplarının herhangi bir birebir homomorfizması ise $F$ bir daldırmadır (@prop:gliea-constant-rank). Demek ki $F(K)$, $K$'nin pürüzsüz yapısıyla bir Lie alt grubudur.
 
-::: proposition prop:gsub-embedded-closed (Gömülü olmak kapalı olmak demektir)
+::: proposition prop:gsub-embedded-closed (Gömülü olmak kapalı olmak demektir) {lean="none: the statement uses Lie subgroups, which this library has not defined yet"}
 $H$, $G$'nin bir Lie alt grubu olsun ve $H$'nin topolojisinin sayılabilir bir tabanı olsun. O zaman $H$, ancak ve ancak $G$'nin kapalı bir alt kümesi ise $G$'nin gömülü bir altmanifoldudur.
 :::
 

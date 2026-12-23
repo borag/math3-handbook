@@ -1,7 +1,7 @@
 ---
 title: "Bire ve beşe ayrılan altı sayı"
 source: content/G12-lie-groups/06-representations-su2/01-sutw-opening.md
-source_hash: "6b026201"
+source_hash: "3265fac9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\mathbb{R}^3$ üzerindeki bir kuadratik formu, gerçek simetrik bir $3 \times 3
 $$ R S R^{\mathsf{T}} . $$ {#eq:sutw-turn-form}
 Simetrik matrisler, boyutu $6$ olan bir uzay oluşturur. Bu uzay, her dönmenin koruduğu iki alt uzay içerir: $cI$ matrislerinin doğrusu ve izi $0$ olan simetrik matrislerin, boyutu $5$ olan $S_0$ uzayı. Her $S$, böyle iki matrisin, $\frac13(\operatorname{tr} S)I$ ile $S - \frac13(\operatorname{tr} S)I$'nın, toplamı olarak biricik biçimde yazılır.
 
-::: proposition prop:sutw-five (Beş sayı ayrılmaz)
+::: proposition prop:sutw-five (Beş sayı ayrılmaz) {lean="none: the proof is long and is left to a later pass"}
 $S_0$'ın bütün dönmelerin koruduğu alt uzayları yalnızca $0$ ve $S_0$'dır.
 :::
 

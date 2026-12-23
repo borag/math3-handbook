@@ -1,14 +1,14 @@
 ---
 title: "Merkezleyenler ve eşlenik sınıfları"
 source: content/G12-lie-groups/08-maximal-tori/05-mtor-centralizers.md
-source_hash: "d780e970"
+source_hash: "f074a688"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Verilmiş bir $S \subseteq G$ simidiyle hangi elemanlar değişmelidir? Bunlar, kapalı bir alt grup olan $Z_G(S)$ merkezleyenini oluşturur. Sıradaki ispatta bir simit ve bir eleman daha, bir maksimal simidin içinde bir araya getirilir.
 
-::: theorem thm:mtor-centralizer (Simitlerin merkezleyenleri)
+::: theorem thm:mtor-centralizer (Simitlerin merkezleyenleri) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $G$ kompakt bağlantılı bir Lie grubu ve $S \subseteq G$ bir simit olsun.
 
 1. $x \in G$, $S$'nin her elemanıyla değişmeli ise $G$'nin bir maksimal simidi $S$'yi ve $x$'i içerir.
@@ -34,7 +34,7 @@ $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, $z$ ekseni çevresinde $180^\cir
 
 ## Simidin eşlenik elemanları
 
-::: proposition prop:mtor-conjugate-in-t (Bir maksimal simidin içinde eşleme)
+::: proposition prop:mtor-conjugate-in-t (Bir maksimal simidin içinde eşleme) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $s, t \in T$, $G$'de eşlenik olsun. O zaman $t = ws$ olan bir $w \in W$ vardır.
 :::
 
@@ -46,7 +46,7 @@ $n = gh^{-1}$ koyun. @eq:mtor-two-tori eşitliğinden $nTn^{-1} = g(h^{-1}Th)g^{
 
 İspat, $s$'nin yerinde bir $M \subseteq T$ kümesi için de işler: $gMg^{-1} \subseteq T$ ise öyle bir $n \in N(T)$ vardır ki bütün $m \in M$ için $nmn^{-1} = gmg^{-1}$'dir. Burada $K$, $Z_G(M)$'nin birim bileşenidir.
 
-::: corollary cor:mtor-classes (Eşlenik sınıflarının uzayı)
+::: corollary cor:mtor-classes (Eşlenik sınıflarının uzayı) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $G$'nin her eşlenik sınıfının $T$ ile kesişimi $W$'nin tek bir yörüngesidir. $Wt$ yörüngesini $t$'nin sınıfına götüren dönüşüm, $T/W$'den $G$'nin [[conjugacy-class|eşlenik sınıflarının]] uzayı üzerine bir homeomorfizmadır.
 :::
 

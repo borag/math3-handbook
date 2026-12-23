@@ -1,7 +1,7 @@
 ---
 title: Özet
 source: content/D1-discrete-mathematics/15-probability/summary.md
-source_hash: "c8a3b249"
+source_hash: "0e11bc62"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $\Omega$ | örnek uzay, bütün sonuçların kümesi | @sec:finite-spaces |
-| $\mathbb{P}(A)$ | A olayının olasılığı, sonuçlarının ağırlıklarının toplamı; çubukla, \mathbb{P}(A \mid B) biçiminde, B verildiğinde A'nın koşullu olasılığı | @sec:finite-spaces |
+| $\mathbb{P}(A)$ | $A$ olayının olasılığı, sonuçlarının ağırlıklarının toplamı; çubukla yazılan $\mathbb{P}(A \mid B)$, $B$ verildiğinde $A$'nın koşullu olasılığıdır | @sec:finite-spaces |
 | $\chi_{A}$ | bir alt kümenin gösterge fonksiyonu, alt kümede 1, dışında 0 değerini alır | @sec:expectation-finite |
 | $\mathbb{E}[X]$ | X rastgele değişkeninin beklenen değeri | @sec:expectation-finite |
 | $\operatorname{Var}(X)$ | X rastgele değişkeninin varyansı | @sec:variance-chebyshev |

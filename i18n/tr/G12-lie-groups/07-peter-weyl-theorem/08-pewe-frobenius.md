@@ -1,7 +1,7 @@
 ---
 title: "$G/H$ üzerindeki fonksiyonlar"
 source: content/G12-lie-groups/07-peter-weyl-theorem/08-pewe-frobenius.md
-source_hash: "747d87e7"
+source_hash: "2a792da0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Küre bir örnektir: $SO(2)$ $z$ ekseni çevresindeki dönmelerin grubu olmak ü
 
 ## İndüklenmiş temsiller
 
-::: definition def:pewe-induced (İndüklenmiş temsil)
+::: definition def:pewe-induced (İndüklenmiş temsil) {lean="none: Mathlib has the L2 space of vector-valued functions, but not the induced representation"}
 $E$, $H$'nin sonlu boyutlu ve değişmez iç çarpımlı bir uzay üzerindeki bir temsili olsun. $E$'den elde edilen **kompakt grubun indüklenmiş temsili** (induced representation of a compact group), buradaki grup $G$ olmak üzere, şu uzaydır:
 $$ \operatorname{Ind}_H^G E = \{ F \in L^2(G; E) : F(gh) = h^{-1}F(g) \text{, şunlar için: her } h \in H \text{ ve hemen hemen her } g \} $$ {#eq:pewe-induced}
 Etki $(L_aF)(g) = F(a^{-1}g)$'dir. Aşikâr $E = \mathbb{C}$ temsili için bu, $L^2(G/H)$'dir.
@@ -22,7 +22,7 @@ Bu, ayrılabilir bir Hilbert uzayı üzerinde üniter bir temsildir, dolayısıy
 
 Bir $G$ Lie grubu için $\operatorname{Ind}_H^G E$'deki fonksiyonlar bir [[vector-bundle|vektör demetinin]] kesitleridir. $G \times E$'de, bütün $h \in H$ için $(gh, w)$'yi $(g, hw)$ ile özdeşleştirin ve $[g, w]$ sınıf olsun. $gH$ yan kümesinin üzerindeki sınıflar $E$'nin bir kopyasıdır, çünkü her birinin ilk bileşeni $g$ olan tam olarak bir temsilcisi vardır. @thm:gsub-bundle gereğince $G \to G/H$ bir asli demettir, dolayısıyla bu kopyalar $G/H$ üzerinde bir vektör demeti oluşturur. $F$ fonksiyonu $gH \mapsto [g, F(g)]$ kesitini verir. Bu kesit iyi tanımlıdır: $[gh, F(gh)] = [gh, h^{-1}F(g)] = [g, F(g)]$.
 
-::: theorem thm:pewe-frobenius (Frobenius karşılıklılığı)
+::: theorem thm:pewe-frobenius (Frobenius karşılıklılığı) {lean="none: the statement uses induced representations of compact groups, which this library has not defined yet"}
 $H$ kompakt bir $G$ grubunun kapalı bir alt grubu, $V$ $G$'nin indirgenemez bir temsili ve $E$ $H$'nin sonlu boyutlu bir temsili olsun. Bir $\ell \colon V \to E$ $H$-dönüşümü için şunu koyun:
 $$ (S_\ell v)(g) = \ell(g^{-1}v) . $$ {#eq:pewe-frobenius}
 O zaman $\ell \mapsto S_\ell$, $\operatorname{Hom}_H(V, E)$'den $\operatorname{Hom}_G(V, \operatorname{Ind}_H^G E)$'ye doğrusal, birebir örten bir dönüşümdür. Demek ki $V$'nin $\operatorname{Ind}_H^G E$'deki katlılığı $\dim\operatorname{Hom}_H(V, E)$'dir. Özel olarak $V$, $V^H$ $H$'nin sabit bıraktığı vektörlerin uzayı olmak üzere, $L^2(G/H)$'de tam olarak $\dim V^H$ kez bulunur.

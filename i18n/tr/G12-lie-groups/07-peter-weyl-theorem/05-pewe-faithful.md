@@ -1,7 +1,7 @@
 ---
 title: "Sadık bir temsil"
 source: content/G12-lie-groups/07-peter-weyl-theorem/05-pewe-faithful.md
-source_hash: "497bfb37"
+source_hash: "36e30e12"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Kompakt bir $G$ grubunun, yalnızca $e$'nin birim dönüşüm olarak etki ettiğ
 
 Bir temsilin çekirdeği kapalı bir normal alt gruptur. $K_1$ ve $K_2$, $V_1$ ve $V_2$'nin çekirdekleri ise $K_1 \cap K_2$, $V_1 \oplus V_2$'nin çekirdeğidir. Bu yüzden çekirdek istediğimiz kadar küçük oluncaya kadar temsil ekleriz.
 
-::: lemma lem:pewe-small-kernel (Küçük çekirdekler)
+::: lemma lem:pewe-small-kernel (Küçük çekirdekler) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $U$, kompakt bir $G$ grubunda $e$'nin bir komşuluğu olsun. O zaman $G$'nin, çekirdeği $U$'nun içinde kalan bir temsili vardır.
 :::
 
@@ -24,7 +24,7 @@ $U$'yu açık alabiliriz. Her $x \in G \setminus U$ için, $x$'in üzerinde biri
 
 Bir Lie grubu için $\{e\}$ çekirdeğine ulaşabiliriz, çünkü azalan bir alt grup zinciri durur.
 
-::: lemma lem:pewe-chain (Azalan zincirler)
+::: lemma lem:pewe-chain (Azalan zincirler) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$, kompakt bir Lie grubunun kapalı alt grupları olsun. O zaman bütün büyük $j$'ler için $H_j = H_{j+1}$'dir.
 :::
 
@@ -32,7 +32,7 @@ $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$, kompakt bir Lie grubunun kap
 Her $H_j$ kompakt bir Lie grubudur (@thm:gsub-closed-subgroup). Bir boyutu ve sonlu sayıda bileşeni vardır. Boyutlar artmaz, dolayısıyla $j \ge j_0$ için sabittir. O zaman @eq:gsub-algebra gereğince bu $H_j$'lerin Lie cebirleri eşittir. Üstellerin ürettiği (@lem:lgp-generated) $e$ bileşenleri de öyledir. $H^\circ$ bu ortak bileşen olsun. $j \ge j_0$ için $H_j$'nin bileşenleri, $H^\circ$'nin $H_j$'deki yan kümeleridir ve sayıları artmaz. Bu sayı sabit olduğunda gruplar eşittir.
 :::
 
-::: corollary cor:pewe-faithful (Kompakt Lie grupları matris gruplarıdır)
+::: corollary cor:pewe-faithful (Kompakt Lie grupları matris gruplarıdır) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Her kompakt $G$ Lie grubunun sadık bir temsili vardır. Demek ki $G$, bir $U(n)$'nin kapalı bir alt grubuna izomorftur.
 :::
 
@@ -54,7 +54,7 @@ $U(1) \times U(1)$ simidi üzerinde @eq:pewe-chain zinciri; simit, karşılıkl�
 
 “Lie” sözcüğü olmadan sonuç yanlıştır. $\mathbb{Z}_p$'de her temsilin çekirdeği $\ne \{0\}$'dır (@ex:pewe-p-adic). Sorun, $\mathbb{Z}_p$'nin $0$'ın her komşuluğunda aşikâr olmayan alt gruplarının bulunmasıdır. Bölüm 2'deki gibi, $e$'nin bir komşuluğu $\{e\}$'den başka hiçbir alt grup içermiyorsa $G$'nin küçük alt grubu yoktur deriz.
 
-::: corollary cor:pewe-compact-lie (Küçük alt grubu olmayan kompakt gruplar)
+::: corollary cor:pewe-compact-lie (Küçük alt grubu olmayan kompakt gruplar) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $G$, küçük alt grubu olmayan kompakt bir grup olsun. O zaman $G$, topolojik grup olarak, bir $U(n)$'nin kapalı bir alt grubuna izomorftur. Demek ki $G$ bir Lie grubudur.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Bir dönmenin açıları"
 source: content/G12-lie-groups/08-maximal-tori/01-mtor-opening.md
-source_hash: "ca9adbf2"
+source_hash: "5cb93a24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$ olsun. $\theta_1, \dots, \theta_n$ açıları için $R(\theta_1, \dots, \theta_n)$, köşegen boyunca $R(\theta_1), \dots, R(\theta_n)$ blokları olan matris olsun. Büyüklük tek sayı ise sonda bir blok daha, $1$ sayısı, vardır. Demek ki $R(\theta_1, \dots, \theta_n)$, $SO(2n)$'de ya da $SO(2n + 1)$'dedir. Hangisi olduğunu bağlam söyler.
 
-::: proposition prop:mtor-angles (Bir dönmenin açıları)
+::: proposition prop:mtor-angles (Bir dönmenin açıları) {lean="none: the proof is long and is left to a later pass"}
 1. $m = 2n$ ya da $m = 2n + 1$ olsun. Her $Q \in SO(m)$ için $P^{-1}QP = R(\theta_1, \dots, \theta_n)$ olan $P \in SO(m)$ ve açılar vardır.
 2. $m = 2n + 1$ olsun. O zaman $R(\theta_1, \dots, \theta_n)$ ve $R(\theta'_1, \dots, \theta'_n)$, ancak ve ancak açılar, sıraları, işaretleri ve $2\pi$'nin katları farkıyla, aynı ise $SO(m)$'de eşleniktir.
 :::

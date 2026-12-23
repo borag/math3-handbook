@@ -1,7 +1,7 @@
 ---
 title: "Simitler"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "24285084"
+source_hash: "e44281d7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $T$, $U(n)$'deki köşegen matrislerin grubu olsun. O zaman $i\mathfrak{t}$ ger�
 Bir $T$ simidinin bir $t$ elemanının $t^n$, $n \in \mathbb{Z}$, kuvvetlerinin kümesi $T$'de yoğun ise $t$'ye $T$'nin bir **topolojik üreteç**i (topological generator) denir.
 :::
 
-::: theorem thm:mtor-kronecker (Kronecker teoremi)
+::: theorem thm:mtor-kronecker (Kronecker teoremi) {lean="none: Mathlib has no Kronecker theorem for tori"}
 $T$ boyutu $r$ olan bir simit ve $x \in \mathbb{R}^r$ olmak üzere $t = \exp(2\pi i\sum_j x_jH_j)$ olsun.
 
 1. $t$ elemanı, ancak ve ancak $X^*(T)$'deki her $\lambda \ne 0$ için $e^\lambda(t) \ne 1$ ise $T$'nin bir topolojik üretecidir. Bu, ancak ve ancak $1, x_1, \dots, x_r$ sayıları $\mathbb{Q}$ üzerinde doğrusal bağımsız ise geçerlidir.
@@ -61,7 +61,7 @@ $G$ kompakt bir Lie grubu olsun. $G$'deki bir simit, $G$'nin simit olan kapalı 
 $T \subseteq G$ bir simit olsun ve $G$'de, $T$'den başka $T$'yi içeren hiçbir simit bulunmasın. Böyle bir $T$ simidine **kompakt grubun maksimal simidi** (maximal torus of a compact group) denir; buradaki grup $G$'dir.
 :::
 
-::: proposition prop:mtor-maximal (Maksimal simitler ve maksimal değişmeli alt cebirler)
+::: proposition prop:mtor-maximal (Maksimal simitler ve maksimal değişmeli alt cebirler) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $G$ kompakt bir Lie grubu olsun.
 
 1. $\mathfrak{a}$, $\mathfrak{g}$'nin maksimal değişmeli bir alt cebiri ise $\exp\mathfrak{a}$, $G$'nin, Lie cebiri $\mathfrak{a}$ olan bir maksimal simididir.

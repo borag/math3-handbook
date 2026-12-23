@@ -1,7 +1,7 @@
 ---
 title: "Weyl karakter formülü"
 source: content/G12-lie-groups/09-weyl-formulas/04-wint-character.md
-source_hash: "3827f020"
+source_hash: "00ef4865"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ fonksiyonları yalnızca $X^*(T)$'deki ağırlıkları içerir, çünkü $w\rho 
 $$ e^{-\rho}A_\rho = \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) , \qquad |A_\rho|^2 = J . $$ {#eq:wint-a-rho}
 Demek ki $A_\rho$, düzenli elemanlarda $0$ değildir. $H \in \mathfrak{t}$ ve $w \in W$ için $A_\nu(wH) = \det(w)A_\nu(H)$'dir. Bu özelliği taşıyan bir fonksiyona alterne deriz.
 
-::: lemma lem:wint-alternating (Ortogonal alterne toplamlar)
+::: lemma lem:wint-alternating (Ortogonal alterne toplamlar) {lean="none: the statement uses the alternating sums over the Weyl group, which this library has not defined yet"}
 $\nu, \nu' \in \rho + X^*(T)$'nin bütün $\alpha_i^\vee$'ler üzerindeki değerleri pozitif olsun.
 
 1. $A_\nu\overline{A_{\nu'}}$'nün $T$ üzerindeki ortalaması $\nu = \nu'$ ise $|W|$, değilse $0$'dır.
@@ -33,7 +33,7 @@ $\nu, \nu' \in \rho + X^*(T)$'nin bütün $\alpha_i^\vee$'ler üzerindeki değer
 
 ## Formül
 
-::: theorem thm:wint-character-formula (Weyl karakter formülü)
+::: theorem thm:wint-character-formula (Weyl karakter formülü) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
 $V$, bir $G$ kompakt bağlantılı Lie grubunun indirgenemez bir temsili olsun. $V$'nin tam olarak bir $\lambda$ ağırlığı şu özelliği taşır: $V$'nin bütün $\mu$ ağırlıkları için $\mu \le \lambda$'dır. Bu ağırlık baskındır ve katlılığı $1$'dir. $T$'nin düzenli elemanları üzerinde
 $$ \chi_V = \frac{A_{\lambda + \rho}}{A_\rho} = \frac{\sum_{w \in W} \det(w)\, e^{w(\lambda + \rho)}}{\sum_{w \in W} \det(w)\, e^{w\rho}} . $$ {#eq:wint-character-formula}
 :::

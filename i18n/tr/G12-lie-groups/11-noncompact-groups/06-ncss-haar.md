@@ -1,7 +1,7 @@
 ---
 title: "Haar ölçüsü"
 source: content/G12-lie-groups/11-noncompact-groups/06-ncss-haar.md
-source_hash: "bc9cd3de"
+source_hash: "64d3f9f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $G$ grubu unimodülerdir (@prop:lhaa-unimodular), dolayısıyla pozitif bir çar
 
 $dk$, $K$'nin bir sol Haar ölçüsü olsun. $da$ ve $dH$, $\mathfrak{a}$'nın $\exp$ ile $A$'ya taşınan Lebesgue ölçüsü olsun. $dn$, kendisi de unimodüler olan nilpotent $N$ grubunun bir Haar ölçüsü olsun.
 
-::: theorem thm:ncss-haar (Çarpanlar cinsinden Haar ölçüsü)
+::: theorem thm:ncss-haar (Çarpanlar cinsinden Haar ölçüsü) {lean="none: the proof needs the Iwasawa decomposition, which this library has not stated yet"}
 1. $G$'nin bir Haar ölçüsü şununla verilir:
 $$ \int_G f \, d\mu_G = \int_K \int_A \int_N f(kan) \, e^{2\rho(\log a)} \, dn \, da \, dk $$ {#eq:ncss-haar-kan}
 Eşitlik, bütün $f \ge 0$ Borel fonksiyonları ve bütün integrallenebilir $f$'ler için geçerlidir.

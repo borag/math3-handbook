@@ -1,7 +1,7 @@
 ---
 title: "Sınıflandırma teoremi"
 source: content/G12-lie-groups/10-compact-classification/06-ccls-theorem.md
-source_hash: "f700d021"
+source_hash: "d57a0c06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Teklik
 
-::: theorem thm:ccls-uniqueness (Kök verisi grubu belirler)
+::: theorem thm:ccls-uniqueness (Kök verisi grubu belirler) {lean="none: the proof is long and is left to a later pass"}
 $G$ ve $G_1$, maksimal simitleri $T$ ve $T_1$ olan kompakt bağlantılı Lie grupları, $f \colon X_*(T) \to X_*(T_1)$ de kök verilerinin bir izomorfizması olsun.
 
 1. $\phi(T) = T_1$ olan ve $i\mathfrak{t}$ üzerindeki türevi $f$ olan bir $\phi \colon G \to G_1$ izomorfizması vardır.
@@ -31,7 +31,7 @@ Aynısı $q_1$ için de geçerlidir. $f$, $X_*(T)$'yi $X_*(T_1)$ üzerine götü
 *Madde 2.* $G$'nin $\chi = \phi^{-1} \circ \phi'$ otomorfizması $T$ üzerinde birim dönüşümdür. Demek ki $d\chi$ her kök uzayını kendisine götürür ve bir $c_i \in \mathbb{C}$ ile $d\chi(E_i) = c_iE_i$'dir. $d\chi$, $\sigma$ ile değişmeli olduğundan $d\chi(F_i) = \bar c_iF_i$'dir. $\alpha_i^\vee$ parantezi sabit kalır, dolayısıyla $|c_i| = 1$'dir. $\alpha_i$'ler $i\mathfrak{t}$ üzerinde doğrusal bağımsızdır, dolayısıyla bütün $i$'ler için $e^{i\alpha_i(H)} = c_i$ olan bir $H \in i\mathfrak{t}$ vardır. $t = \exp(iH)$ için $\operatorname{Ad}(t)$ ve $d\chi$ dönüşümleri $\mathfrak{t}$ üzerinde, $E_i$'ler üzerinde ve $F_i$'ler üzerinde aynıdır. Bunlar $\mathfrak{g}_{\mathbb{C}}$'yi üretir, dolayısıyla $\chi(x) = txt^{-1}$'dir.
 :::
 
-::: corollary cor:ccls-isomorphic (İzomorf gruplar)
+::: corollary cor:ccls-isomorphic (İzomorf gruplar) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
 İki kompakt bağlantılı Lie grubu ancak ve ancak kök verileri izomorf ise izomorftur.
 :::
 
@@ -41,7 +41,7 @@ $\phi \colon G \to G_1$ bir izomorfizma ise $\phi(T)$, $G_1$'in bir maksimal sim
 
 Teorem $G$'nin otomorfizmalarını da betimler. $\operatorname{Inn}(G)$, $x \mapsto gxg^{-1}$ iç otomorfizmalarının grubu, $\operatorname{Aut}(R)$ ise $G$'nin $R$ kök verisinin otomorfizmalarının grubu olsun. $\operatorname{Aut}(R)$, $W$'yi içerir.
 
-::: corollary cor:ccls-automorphisms (Dış otomorfizmalar)
+::: corollary cor:ccls-automorphisms (Dış otomorfizmalar) {lean="none: the proof needs the uniqueness theorem for root data, which this library has not stated yet"}
 $G$, kök verisi $R$ olan bir kompakt bağlantılı Lie grubu, $B$ de köklerin bir tabanı olsun. O zaman
 $$ \operatorname{Aut}(G)/\operatorname{Inn}(G) \cong \operatorname{Aut}(R)/W \cong \{ f \in \operatorname{Aut}(R) : f_*(B) = B \} . $$ {#eq:ccls-outer}
 :::
@@ -54,7 +54,7 @@ $f \in \operatorname{Aut}(R)$ için $\phi_f$, $G$'nin, $i\mathfrak{t}$ üzerinde
 
 İlk adım yarı basit bir karmaşık Lie cebirini kompakt bir gruba götürür.
 
-::: corollary cor:ccls-compact-group (Her cebir için kompakt bir grup)
+::: corollary cor:ccls-compact-group (Her cebir için kompakt bir grup) {lean="none: the proof needs the compact real form of a complex Lie algebra, which this library has not stated yet"}
 $L$, $H$, $\mathfrak{u}$ ve $\mathfrak{t}$'si @thm:ccls-compact-form teoremindeki gibi olan yarı basit bir karmaşık Lie cebiri olsun. Lie cebiri $\mathfrak{u}$ olan, dolayısıyla $\mathfrak{g}_{\mathbb{C}} \cong L$ olan kompakt, basit bağlantılı bir $G$ Lie grubu vardır. $G$'nin, Lie cebiri $\mathfrak{t}$ olan simide göre kökleri, $L$'nin $H$'ye göre kökleridir.
 :::
 
@@ -62,7 +62,7 @@ $L$, $H$, $\mathfrak{u}$ ve $\mathfrak{t}$'si @thm:ccls-compact-form teoremindek
 @thm:lhaa-compact-algebra gereğince Lie cebiri $\mathfrak{u}$ olan bir kompakt Lie grubu vardır; $\mathfrak{u}$'nun merkezi $0$'dır. Birim bileşeninin kompakt bir $G$ evrensel örtü grubu vardır (@thm:ccls-weyl-finite). Kökler @prop:mtor-roots-a9 gereğince aynıdır.
 :::
 
-::: theorem thm:ccls-existence (Her kök verisi bir gruba aittir)
+::: theorem thm:ccls-existence (Her kök verisi bir gruba aittir) {lean="none: the proof is long and is left to a later pass"}
 Her $(X, \Phi, X^\vee, \Phi^\vee)$ kök verisi için, kök verisi ona izomorf olan bir kompakt bağlantılı Lie grubu vardır. ($\Phi$'nin $E_6$, $E_7$, $E_8$ ya da $F_4$ tipinde bir parçası varsa ispat, A9'un ispatsız verdiği Serre teoremini kullanır.)
 :::
 
@@ -78,7 +78,7 @@ $\Phi = \emptyset$ ise $\Phi^\vee = \emptyset$'dir ve $V = X^\vee \otimes \mathb
 *Grup.* $G = \widehat G/\Gamma$ olsun. Bu, Lie cebiri $iV_0 \oplus \mathfrak{s}$ olan bağlantılı bir Lie grubudur. $iV$'nin görüntüsü olan $T$, $iV/2\pi iX^\vee$'ye izomorftur, dolayısıyla bir simittir. $G$, ikisi de kompakt olan $T$ ile $\widetilde S$'nin görüntüsünün çarpımıdır. Demek ki $G$ kompakttır ve $T$ bir maksimal simittir. $H \in V$ için $G$'de $\exp(2\pi iH) = e$ ancak ve ancak $\widehat{\exp}(2\pi iH) \in \Gamma$ ise geçerlidir. Bu, $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$ demektir. Demek ki $X_*(T) = X^\vee$ ve $X^*(T) = X$'tir. $G$'nin kökleri $\widetilde S$'ninkilerdir, $V_0$ üzerinde $0$ olarak genişletilmiştir. Bunlar $\Phi$'nin elemanlarıdır ve eş kökler $\Phi^\vee$'ninkilerdir.
 :::
 
-::: theorem thm:ccls-classification (Kompakt bağlantılı Lie gruplarının sınıflandırılması)
+::: theorem thm:ccls-classification (Kompakt bağlantılı Lie gruplarının sınıflandırılması) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
 Kök verisi, kompakt bağlantılı Lie gruplarının izomorfizma sınıflarından kök verilerinin izomorfizma sınıflarına birebir örten bir dönüşüm verir. $G$'nin kök verisi $(X, \Phi, X^\vee, \Phi^\vee)$ olsun. O zaman:
 
 1. $\dim G$, $X$'in rankı artı $|\Phi|$'dir.
@@ -96,7 +96,7 @@ Tek bir adım, bu el kitabının ispatlamadığı bir teoreme dayanır. $E_6$, $
 
 Örnek olarak $\mathfrak{s} \cong \mathfrak{su}(2)$ olan bütün kompakt bağlantılı grupları buluruz. Demek ki $\Phi = \{\pm\alpha\}$'dır.
 
-::: proposition prop:ccls-one-root (Tek bir kök çifti)
+::: proposition prop:ccls-one-root (Tek bir kök çifti) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 $k \ge 1$ olsun. Lie cebiri $\mathfrak{su}(2) \oplus \mathbb{R}^k$ olan bir kompakt bağlantılı grup şunlardan tam olarak birine izomorftur:
 $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k - 1} . $$
 :::

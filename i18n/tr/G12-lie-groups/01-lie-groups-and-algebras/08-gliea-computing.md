@@ -1,7 +1,7 @@
 ---
 title: "Bir Lie cebirini hesaplama"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/08-gliea-computing.md
-source_hash: "47cc16cc"
+source_hash: "911f0a07"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A9, bir tabanla verilen bir Lie cebiriyle hesap yapar (@alg:lalg-structure-const
 
 $S_1, \dots, S_r$ gerçek $n \times n$ matrisler olsun ve $G$, bütün $i$'ler için $A^{\mathsf{T}} S_i A = S_i$ olan bütün $A \in GL(n, \mathbb{R})$'lerin grubu olsun. Hiçbir $S_i$'nin tersinir olması gerekmez. $G$ kapalı bir alt gruptur, dolayısıyla bir matris Lie grubudur (@thm:lgp-closed-subgroup).
 
-::: proposition prop:gliea-null-space (Lie cebiri bir sıfır uzayıdır)
+::: proposition prop:gliea-null-space (Lie cebiri bir sıfır uzayıdır) {lean="none: the statement uses the Lie algebra of a matrix group, which this library has not defined yet"}
 $G$'nin Lie cebiri $\mathfrak{g} = \{ X \in M(n, \mathbb{R}) : X^{\mathsf{T}} S_i + S_i X = 0 \text{, şu değerler için: } i = 1, \dots, r \}$'dir.
 :::
 

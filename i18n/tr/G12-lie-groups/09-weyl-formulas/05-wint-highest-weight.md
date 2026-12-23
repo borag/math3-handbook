@@ -1,7 +1,7 @@
 ---
 title: "En yüksek ağırlık teoremi"
 source: content/G12-lie-groups/09-weyl-formulas/05-wint-highest-weight.md
-source_hash: "b3b26a02"
+source_hash: "90d0c645"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hangi ağırlıklar en yüksek ağırlıktır ve en yüksek ağırlık temsili b
 
 ## İndirgenemez temsillerin listesi
 
-::: theorem thm:wint-highest-weight (En yüksek ağırlık teoremi)
+::: theorem thm:wint-highest-weight (En yüksek ağırlık teoremi) {lean="none: the proof needs the Weyl character formula and the Peter-Weyl theorem, which this library has not stated yet"}
 $G$, $T$ maksimal simidi olan bir kompakt bağlantılı Lie grubu olsun ve pozitif kökleri sabit tutalım. $V$'yi en yüksek ağırlığına götüren dönüşüm, izomorfizma farkıyla indirgenemez temsillerin $\widehat G$ kümesinden $X^*(T)$'deki baskın ağırlıkların kümesine birebir örten bir dönüşümdür.
 :::
 

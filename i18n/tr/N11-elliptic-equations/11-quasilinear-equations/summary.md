@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/11-quasilinear-equations/summary.md
-source_hash: "a24a5766"
+source_hash: "dbc27117"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Sembol | Anlam | Kısım |
 | --- | --- | --- |
 | $W$ | eğimi s olan bir grafik için sqrt(1 + s^2) sayısı, birim alan başına alanı | @sec:eql-opening |
-| $\mathcal{A}(u)$ | bir u fonksiyonunun grafiğinin alanı, \mathcal{A}(u) olarak | @eq:eql-area |
+| $\mathcal{A}(u)$ | bir $u$ fonksiyonunun grafiğinin alanı | @eq:eql-area |
 | $c$ | iki halka arasındaki bir zarın sayısı, düşey çekmesinin 2 pi'ye bölünmüşü | @eq:eql-first-integral |
 | $\operatorname{arcosh} x$ | cosh'un, değerleri >= 0 olan tersi; x >= 1 için log(x + sqrt(x^2 - 1))'e eşittir | @eq:eql-catenoid |
 | $Q$ | katsayıları gradyana bağlı olan kuazi doğrusal bir eliptik operatör, Qu olarak | @def:eql-quasilinear |

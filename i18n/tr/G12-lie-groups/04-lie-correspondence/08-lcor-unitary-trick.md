@@ -1,7 +1,7 @@
 ---
 title: "Weyl'in hilesi"
 source: content/G12-lie-groups/04-lie-correspondence/08-lcor-unitary-trick.md
-source_hash: "cbace5a8"
+source_hash: "23604005"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Son ispattaki, $\mathfrak{sl}(2, \mathbb{R})$'den $\mathfrak{sl}(2, \mathbb{C})$
 
 $SL(n, \mathbb{C})$'nin, sonlu boyutlu bir karmaşık uzay üzerindeki bir $\Phi \colon SL(n, \mathbb{C}) \to GL(V)$ temsili, $\Phi(g)$'nin elemanları, @def:gliea-complex-lie-group anlamında, $g$'nin elemanlarının holomorf fonksiyonları ise holomorftur. Bu, ancak ve ancak $d\Phi_I$ karmaşık doğrusal ise geçerlidir: $g$'deki diferansiyel $gZ \mapsto \Phi(g) \, d\Phi_I(Z)$'dir.
 
-::: proposition prop:lcor-unitary-trick ($SU(n)$'nin ve $SL(n, \mathbb{C})$'nin temsilleri)
+::: proposition prop:lcor-unitary-trick ($SU(n)$'nin ve $SL(n, \mathbb{C})$'nin temsilleri) {lean="none: the proof needs the integration of homomorphisms of Lie algebras, which this library has not stated yet"}
 $n \ge 2$ olsun ve $V$ sonlu boyutlu bir karmaşık vektör uzayı olsun. Kısıtlama ve diferansiyel, şunlar arasında birebir eşlemeler verir:
 
 - $SL(n, \mathbb{C})$'nin $V$ üzerindeki holomorf temsilleri;

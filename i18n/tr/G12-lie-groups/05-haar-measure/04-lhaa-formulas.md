@@ -1,7 +1,7 @@
 ---
 title: "Koordinatlarda formüller"
 source: content/G12-lie-groups/05-haar-measure/04-lhaa-formulas.md
-source_hash: "ad9cbc0c"
+source_hash: "a244cacf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Euler açılarında $SO(3)$'ün Haar ölçüsü. (a) $\beta$ açısının $\frac
 
 $\mathfrak{g}$'nin bir tabanını seçin, $dX$ onun koordinatlarındaki Lebesgue ölçüsü ve $\omega$, bu tabandaki değeri $1$ olan sol değişmez $n$-form olsun.
 
-::: proposition prop:lhaa-exp-density (Birinci tür koordinatlarda Haar ölçüsü)
+::: proposition prop:lhaa-exp-density (Birinci tür koordinatlarda Haar ölçüsü) {lean="none: the statement uses the exponential map of a Lie group, which Mathlib does not have"}
 $V \subseteq \mathfrak{g}$, üzerinde $\exp$'in birebir olduğu ve $X \in V$ için $\operatorname{ad} X$'in hiçbir özdeğerinin $k \ne 0$ bir tam sayı olmak üzere $2\pi ik$ olmadığı bir açık küme olsun. O zaman $\exp$, $V$'den açık bir küme üzerine bir difeomorfizmadır ve her $f \ge 0$ Borel fonksiyonu için
 $$ \int_{\exp V} f \, d|\omega| = \int_V f(\exp X) \, j(X) \, dX , \qquad j(X) = \Big| \det\frac{1 - e^{-\operatorname{ad} X}}{\operatorname{ad} X} \Big| = \prod_\lambda \Big| \frac{1 - e^{-\lambda}}{\lambda} \Big| . $$ {#eq:lhaa-exp-density}
 Çarpım, $\operatorname{ad} X$'in $\mathfrak{g} \otimes \mathbb{C}$ üzerindeki $\lambda$ özdeğerlerini katlılıklarıyla birlikte dolaşır ve $\lambda = 0$ olan bir çarpan $1$'dir. $e$'deki yoğunluğu aynı olan sağ Haar ölçüsü için yoğunluk $j(-X)$'tir. $G$ bağlantılı ve unimodüler ise

@@ -1,7 +1,7 @@
 ---
 title: "Kök verisi"
 source: content/G12-lie-groups/10-compact-classification/05-ccls-root-datum.md
-source_hash: "68be46de"
+source_hash: "5285c0cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $T$, bir $G$ kompakt bağlantılı Lie grubunun maksimal simidi olsun. $G$ için
 
 $(X, \Phi, X^\vee, \Phi^\vee)$'den $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$'ye bir izomorfizma, şu özelliği taşıyan bir $f \colon X^\vee \to X_1^\vee$ grup izomorfizmasıdır. $f_* \colon X \to X_1$, $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$ olan dönüşüm olsun. O zaman $f_*\Phi = \Phi_1$'dir ve her $\alpha \in \Phi$ için $f(\alpha^\vee) = (f_*\alpha)^\vee$'dir.
 
-::: proposition prop:ccls-datum-of-group (Bir grubun verisi)
+::: proposition prop:ccls-datum-of-group (Bir grubun verisi) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $G$ ve $G_1$, maksimal simitleri $T$ ve $T_1$ olan kompakt bağlantılı Lie grupları olsun.
 
 1. $(X^*(T), \Phi, X_*(T), \Phi^\vee)$ bir kök verisidir.
@@ -35,7 +35,7 @@ $G$ ve $G_1$, maksimal simitleri $T$ ve $T_1$ olan kompakt bağlantılı Lie gru
 
 Soyut kök verileri hakkında tek bir olguya ihtiyacımız vardır.
 
-::: lemma lem:ccls-datum-space (Bir kök verisindeki kökler)
+::: lemma lem:ccls-datum-space (Bir kök verisindeki kökler) {lean="none: the proof is long and is left to a later pass"}
 $(X, \Phi, X^\vee, \Phi^\vee)$, $\Phi \ne \emptyset$ olan bir kök verisi olsun. O zaman $\Phi$, kendi gerçek germesi olan $E$'de bir kök sistemidir ve $\langle\beta, \alpha^\vee\rangle$'ler onun tam sayılarıdır. $V = X^\vee \otimes \mathbb{R}$ uzayı, $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ şunların her biri için: } \alpha \in \Phi\}$ ile $\Phi^\vee$'nin germesi olan $V_1$'in direkt toplamıdır.
 :::
 
@@ -73,7 +73,7 @@ Demek ki $Sp(n)$'nin verisi $SO(2n + 1)$'in verisinin dualidir. $U(n)$ ve $SO(2n
 $\mathbb{Z}^2$'nin bütün kafes noktalarıyla, düzlemde kök verileri. Solda: $SO(5)$'in kökleri ve eş kökleri. Sağda: $Sp(2)$'nin kökleri ve eş kökleri. Bir grubun kökleri ötekinin eş kökleridir.
 :::
 
-::: proposition prop:ccls-dual-invariants (Dualite merkez ile temel grubun yerlerini değiştirir)
+::: proposition prop:ccls-dual-invariants (Dualite merkez ile temel grubun yerlerini değiştirir) {lean="none: the proof needs the center and the fundamental group from the roots, which this library has not stated yet"}
 $G$ ve $G^\vee$, kök verileri birbirinin duali olan kompakt bağlantılı Lie grupları olsun. O zaman $Z(G^\vee) \cong \operatorname{Hom}(\pi_1(G), U(1))$ ve $Z(G) \cong \operatorname{Hom}(\pi_1(G^\vee), U(1))$'dir. Demek ki $G$ ancak ve ancak $G^\vee$'nin merkezi aşikâr ise basit bağlantılıdır.
 :::
 

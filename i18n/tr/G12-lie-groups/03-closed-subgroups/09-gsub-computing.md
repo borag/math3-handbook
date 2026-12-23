@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/G12-lie-groups/03-closed-subgroups/09-gsub-computing.md
-source_hash: "c7ce3450"
+source_hash: "40fdaec2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ A2, tersinir bir $A$ matrisinin üniter çarpanını Newton yinelemesiyle hesapl
 $$ X_0 = A , \qquad X_{k+1} = \tfrac12\big( X_k + (X_k^*)^{-1} \big) , $$ {#eq:gsub-newton}
 ve neden yakınsadığını taslak olarak anlatır (@alg:spec-polar-newton). Burada kesin hatayı ve ne zaman durulacağına ilişkin bir test buluyoruz. $s_1, \dots, s_n > 0$, $A$'nın [[singular-value|tekil değerleri]] olsun. Bir $M$ matrisi için $\lVert M \rVert$ operatör normu olsun.
 
-::: proposition prop:gsub-newton (Newton yinelemesinin hatası)
+::: proposition prop:gsub-newton (Newton yinelemesinin hatası) {lean="none: the statement uses the polar decomposition of a matrix, which Mathlib does not have"}
 $A$, $U$ üniter ve $P$ pozitif tanımlı olmak üzere $A = UP$ olan tersinir bir karmaşık $n \times n$ matris olsun. O zaman @eq:gsub-newton ile verilen bütün $X_k$'ler tersinirdir ve $X_k \to U$ olur. $\tau = \max_i |s_i - 1|/(s_i + 1) < 1$ olmak üzere
 $$ \lVert X_k - U \rVert = \frac{2\tau^{2^k}}{1 - \tau^{2^k}} \quad (k \ge 1) , \qquad \lVert X_{k+1} - U \rVert \le \lVert X_{k+1} - X_k \rVert^2 \quad (k \ge 0) . $$ {#eq:gsub-newton-error}
 :::

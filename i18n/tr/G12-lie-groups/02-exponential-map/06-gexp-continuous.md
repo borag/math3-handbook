@@ -1,14 +1,14 @@
 ---
 title: "Sürekli homomorfizmalar"
 source: content/G12-lie-groups/02-exponential-map/06-gexp-continuous.md
-source_hash: "156a5f58"
+source_hash: "0cd85c6b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Sürekli bir $f \colon \mathbb{R} \to \mathbb{R}$ dönüşümünün hiçbir noktada türevi olmayabilir. Ayrıca $f(s + t) = f(s) + f(t)$ ise $f(t) = f(1) t$'dir: bu önce rasyonel $t$ için, sonra süreklilikten bütün $t$ için geçerlidir. Aynısı bütün Lie gruplarında olur. Çarpım, sürekliliği pürüzsüzlüğe çevirir.
 
-::: theorem thm:gexp-continuous-smooth (Sürekli homomorfizmalar pürüzsüzdür)
+::: theorem thm:gexp-continuous-smooth (Sürekli homomorfizmalar pürüzsüzdür) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $F \colon G \to H$, Lie gruplarının sürekli bir homomorfizması olsun. O zaman $F$ pürüzsüzdür.
 :::
 
@@ -26,7 +26,7 @@ Sağ taraf $x$'e göre pürüzsüzdür. @prop:gexp-coordinates gereğince $x_i$'
 $F \colon S^1 \to S^1$ sürekli bir homomorfizma olsun. O zaman $t \mapsto F(e^{it})$ sürekli bir $\mathbb{R} \to S^1$ homomorfizmasıdır, dolayısıyla bir $c \in \mathbb{R}$ için $e^{ict}$'dir. $2\pi$'deki değeri $1$'dir, dolayısıyla $c \in \mathbb{Z}$'dir. Sürekli $S^1 \to S^1$ homomorfizmaları, $c \in \mathbb{Z}$ olan $z \mapsto z^c$ kuvvetleridir.
 :::
 
-::: corollary cor:gexp-unique-smooth (Tek bir pürüzsüz yapı)
+::: corollary cor:gexp-unique-smooth (Tek bir pürüzsüz yapı) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Bir [[topological-group|topolojik grubun]], onu verilen topolojiyle bir Lie grubu yapan en çok bir pürüzsüz yapısı vardır.
 :::
 

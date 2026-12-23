@@ -1,7 +1,7 @@
 ---
 title: "Üniter grup"
 source: content/G12-lie-groups/09-weyl-formulas/07-wint-unitary.md
-source_hash: "d47c4433"
+source_hash: "9f8f97d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $U(n)$ için karakterler simetrik polinomlardır ve her ağırlık uzayı, geriy
 
 $\lambda = (\lambda_1, \dots, \lambda_n)$ için $|\lambda| = \lambda_1 + \dots + \lambda_n$ yazarız. Bu toplam negatif olabilir.
 
-::: proposition prop:wint-schur ($U(n)$'nin karakterleri)
+::: proposition prop:wint-schur ($U(n)$'nin karakterleri) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 $\lambda_1 \ge \dots \ge \lambda_n$ tam sayılar olsun.
 
 1. $z_1, \dots, z_n \in U(1)$ birbirinden farklı ise
@@ -36,7 +36,7 @@ $$ \chi_{(2,1,0)} = z_1^2z_2 + z_1^2z_3 + z_2^2z_1 + z_2^2z_3 + z_3^2z_1 + z_3^2
 
 $n \ge 2$ olsun ve $U(n - 1)$, $U(n)$'deki $\operatorname{diag}(h, 1)$ matrislerinin alt grubu olsun.
 
-::: theorem thm:wint-branching (Dallanma kuralı)
+::: theorem thm:wint-branching (Dallanma kuralı) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 $U(n)$'nin $V(\lambda)$ temsili, $U(n - 1)$ altında, şu koşulu sağlayan $V(\mu)$'lerin direkt toplamıdır:
 $$ \lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \dots \ge \mu_{n-1} \ge \lambda_n , $$ {#eq:wint-interlace}
 Bunların her biri bir kez geçer.

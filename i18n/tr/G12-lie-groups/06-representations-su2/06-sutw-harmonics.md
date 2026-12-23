@@ -1,7 +1,7 @@
 ---
 title: "Küre üzerindeki fonksiyonlar"
 source: content/G12-lie-groups/06-representations-su2/06-sutw-harmonics.md
-source_hash: "854df384"
+source_hash: "9a51919f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Küre üzerinde harmonik polinomlar, her $l = 0, 1, 2, 3$ derecesi için bir sat
 
 ## Ayrışım
 
-::: theorem thm:sutw-harmonics (Harmonik polinomlar)
+::: theorem thm:sutw-harmonics (Harmonik polinomlar) {lean="none: this library has harmonic polynomials, but not this decomposition"}
 1. $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus |v|^4\mathcal{H}_{l-4} \oplus \cdots$'dir; burada son terim $|v|^l\mathcal{H}_0$ ya da $|v|^{l-1}\mathcal{H}_1$'dir.
 2. $\dim\mathcal{H}_l = 2l + 1$'dir ve $\mathcal{H}_l$, $SO(3)$ altında indirgenemezdir ve $V_{2l}$'ye izomorftur.
 3. $\mathcal{H}_l$'nin $S^2$'ye kısıtlanması birebirdir. $k \ne l$ için $\mathcal{H}_k$ ve $\mathcal{H}_l$'nin kısıtlamaları $L^2(S^2)$'de ortogonaldir. Bütün $l$'ler üzerinden toplamları yoğundur, dolayısıyla her $f \in L^2(S^2)$'nin, $f_l \in \mathcal{H}_l$ olan ve $L^2$'de yakınsayan biricik bir $f = \sum_l f_l$ açılımı vardır.
@@ -56,7 +56,7 @@ $X_1, X_2, X_3 \in \mathfrak{su}(2)$, $\exp(\theta X_k)$ üstelleri $x$, $y$ ve 
 $$ X_1 = \tfrac{i}{2}(E + F) , \qquad X_2 = \tfrac12(F - E) , \qquad X_3 = \tfrac{i}{2}H . $$ {#eq:sutw-generators}
 Bir temsilde $C = X_1^2 + X_2^2 + X_3^2$'yi oluştururuz. $X_1, X_2, X_3$, $\beta$ için ortonormal olduğundan bu, $\beta(X, Y) = -2\operatorname{tr}(XY)$ değişmez formu için @def:ssla-casimir tanımındaki [[casimir-element|Casimir elemanıdır]]. Demek ki $C$ cebirle değişmelidir (@prop:ssla-casimir-commutes) ve $V_m$ üzerinde bir sayıyla etki eder.
 
-::: proposition prop:sutw-casimir (Casimir elemanı ve küre)
+::: proposition prop:sutw-casimir (Casimir elemanı ve küre) {lean="none: the statement uses the Casimir element and the Laplace operator of the sphere, which Mathlib does not have"}
 1. $C$, $V_m$ üzerinde $-\frac14m(m + 2)$ ile, dolayısıyla $V_{2l}$ üzerinde $-l(l + 1)$ ile etki eder.
 2. $S^2$ üzerindeki her pürüzsüz $f$ fonksiyonu için, $L_S$, $\mathbb{R}^3$'ün metriğiyle $S^2$'nin [[laplace-beltrami|Laplace-Beltrami operatörü]] olmak üzere $Cf = L_Sf$'dir. Özel olarak $f \in \mathcal{H}_l$ için $L_Sf = -l(l + 1)f$'dir.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "İzomorfizmalar ve kompakt gerçek form"
 source: content/G12-lie-groups/10-compact-classification/04-ccls-compact-form.md
-source_hash: "2e69dbc2"
+source_hash: "300029bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu kısımda $L$, maksimal toral alt cebiri $H$, kök sistemi $\Phi$ ve bir taba
 
 A9 sonraki teoremi ifade eder ve onu, ispatlamadığı Serre teoreminden çıkarır (@thm:dynk-isomorphism). Biz Serre teoremini kullanmayan bir ispat veririz.
 
-::: theorem thm:ccls-isomorphism (İzomorfizma teoremi)
+::: theorem thm:ccls-isomorphism (İzomorfizma teoremi) {lean="none: Mathlib has semisimple Lie algebras and root systems, but not the isomorphism theorem"}
 $L'$, $H'$ ve $\Phi'$ ile ikinci bir yarı basit karmaşık Lie cebiri, $\varphi \colon \Phi \to \Phi'$ de kök sistemlerinin bir izomorfizması olsun. O zaman $\alpha'_i = \varphi(\alpha_i)$, $\Phi'$'nün bir tabanıdır. Bunun için $e'_i$, $f'_i$ ve $h'_i$'yi aynı biçimde seçin. O zaman bütün $i$'ler için $g(e_i) = e'_i$ ve $g(f_i) = f'_i$ olan tam olarak bir $g \colon L \to L'$ izomorfizması vardır. Bu izomorfizma $g(h_i) = h'_i$'yi, $g(H) = H'$'yü ve her $\beta \in \Phi$ için $g(L_\beta) = L'_{\varphi(\beta)}$'yı sağlar.
 :::
 
@@ -44,7 +44,7 @@ $L$ sonlu boyutlu bir karmaşık Lie cebiri olsun. $L$'nin, bir kompakt Lie cebi
 
 Demek ki $\mathfrak{su}(n)$, $\mathfrak{sl}(n, \mathbb{C})$'nin bir kompakt gerçek formudur. Onda $\sigma X = -X^*$ dönüşümü birim dönüşümdür. $\mathfrak{sl}(n, \mathbb{C})$ üzerinde bu dönüşüm eşlenik doğrusaldır, gerçek Lie cebirinin bir otomorfizmasıdır ve $E_{jk}$ kök vektörünü $-E_{kj}$'ye götürür. Genel durumda böyle bir dönüşüm ararız.
 
-::: theorem thm:ccls-compact-form (Kompakt gerçek form)
+::: theorem thm:ccls-compact-form (Kompakt gerçek form) {lean="none: Mathlib has no compact real form of a semisimple complex Lie algebra"}
 $L$, yukarıdaki gibi $H$, $\Phi$ ve $e_i, f_i, h_i$ ile ve $\kappa$ Killing formuyla yarı basit bir karmaşık Lie cebiri olsun.
 
 1. Bütün $x, y$ için $\sigma[x, y] = [\sigma x, \sigma y]$ olan ve şunu sağlayan tam olarak bir eşlenik doğrusal $\sigma \colon L \to L$ dönüşümü vardır:

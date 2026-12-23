@@ -1,7 +1,7 @@
 ---
 title: "Bileşenler ve merkezler"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/03-gliea-components.md
-source_hash: "38644581"
+source_hash: "751c9b9d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $e$'nin bir $U$ komşuluğunun $k$ elemanının çarpımları. (a) Çember grubu
 
 ## Hangi klasik gruplar bağlantılıdır
 
-::: proposition prop:gliea-connected (Bağlantılı klasik gruplar)
+::: proposition prop:gliea-connected (Bağlantılı klasik gruplar) {lean="none: the proof needs the connectedness of matrix groups, which Mathlib does not have"}
 $n \ge 1$ için $U(n)$, $SU(n)$, $SO(n)$, $Sp(n)$, $SL(n, \mathbb{R})$ ve $SL(n, \mathbb{C})$ grupları bağlantılıdır.
 :::
 

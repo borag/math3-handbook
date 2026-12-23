@@ -1,7 +1,7 @@
 ---
 title: "Üniter temsiller"
 source: content/G12-lie-groups/07-peter-weyl-theorem/07-pewe-unitary.md
-source_hash: "08acf239"
+source_hash: "d89bbacd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Operatör normunda süreklilik istemek fazla olurdu. Çemberin düzenli temsilin
 
 $H_1, H_2, \dots$ kapalı alt uzayları ikişer ikişer ortogonal ise ve elemanlarının sonlu toplamları $H$'de yoğun ise $H$ bunların ortogonal toplamıdır. O zaman her $v \in H$, $v_j$ $v$'nin $H_j$ üzerine ortogonal izdüşümü olmak üzere, yakınsak bir $\sum_j v_j$ toplamıdır.
 
-::: lemma lem:pewe-subspace (Sonlu boyutlu alt uzaylar)
+::: lemma lem:pewe-subspace (Sonlu boyutlu alt uzaylar) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 $H \ne \{0\}$, kompakt bir $G$ grubunun üniter bir temsili olsun. O zaman $H$'nin $\{0\}$'dan farklı, sonlu boyutlu, değişmez bir alt uzayı vardır.
 :::
 
@@ -30,7 +30,7 @@ $\lVert v \rVert = 1$ olan bir $v$'yi sabit tutun. $e$'nin, üzerinde $\operator
 $p, q$ bir $U$ temsilinde olmak üzere $\varphi(g) = \langle p, gq \rangle$ yazın. O zaman $L_a\varphi$, $g \mapsto \langle ap, gq \rangle$'dur. Demek ki $p' \in U$ ile $\psi(g) = \langle p', gq \rangle$ olmak üzere $\pi(\psi)v$ vektörleri, $H$'nin değişmez bir alt uzayını oluşturur. Boyutu en çok $\dim U$'dur ve $\pi(\varphi)v \ne 0$'ı içerir.
 :::
 
-::: theorem thm:pewe-unitary (Kompakt grupların üniter temsilleri)
+::: theorem thm:pewe-unitary (Kompakt grupların üniter temsilleri) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 $H$, kompakt bir $G$ grubunun ayrılabilir bir Hilbert uzayı üzerindeki üniter bir temsili olsun.
 
 1. $H$, sonlu ya da sayılabilir sonsuz sayıda, sonlu boyutlu, indirgenemez değişmez alt uzayın ortogonal toplamıdır.

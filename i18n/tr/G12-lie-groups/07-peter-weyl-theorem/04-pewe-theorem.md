@@ -1,14 +1,14 @@
 ---
 title: "Peter-Weyl teoremi"
 source: content/G12-lie-groups/07-peter-weyl-theorem/04-pewe-theorem.md
-source_hash: "0d5b5e60"
+source_hash: "d9bfeed0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Şimdiye kadar, kompakt bir grubun aşikâr temsilden başka indirgenemez bir temsili olup olmadığını bilmiyoruz. $T_k$ operatörlerinin özuzayları bunlardan yeterince verecektir. Önce böyle bir özuzaydaki her fonksiyonun bir matris katsayısı olduğunu gösteririz.
 
-::: lemma lem:pewe-finite (Sonlu boyutlu fonksiyon uzayları)
+::: lemma lem:pewe-finite (Sonlu boyutlu fonksiyon uzayları) {lean="none: this library has not stated it yet"}
 $F$, $G$ üzerindeki sürekli fonksiyonların, bütün $a \in G$ için $R_aF \subseteq F$ olan sonlu boyutlu bir uzayı olsun. O zaman her $f \in F$, $G$'nin $F$ üzerindeki bir temsilinin bir matris katsayısıdır.
 :::
 
@@ -19,7 +19,7 @@ $$ f(g) = (R_gf)(e) = \langle v, R_gf \rangle . $$ {#eq:pewe-evaluation}
 
 Kompakt bir grup için **Peter-Weyl teoremi** (Peter-Weyl theorem) üç maddeden oluşur.
 
-::: theorem thm:pewe-peter-weyl (Peter ve Weyl)
+::: theorem thm:pewe-peter-weyl (Peter ve Weyl) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 $G$ kompakt bir grup olsun.
 
 1. $\mathcal{R}(G)$, maksimum normu için $C(G)$'de yoğundur.

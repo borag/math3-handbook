@@ -1,14 +1,14 @@
 ---
 title: "Modüler grup"
 source: content/G12-lie-groups/12-lattices/03-mahl-modular.md
-source_hash: "e8b7f026"
+source_hash: "93280875"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $G = SL(n, \mathbb{R})$ ve $\Gamma = SL(n, \mathbb{Z})$ olsun. Bu kısım $n = 2$ için $G/\Gamma$'yı betimler ve eş hacmi hesaplar. Önce $G$ üzerinde Haar ölçüsünün kolay olduğu koordinatlara ihtiyacımız vardır ve onları bütün $n$'ler için bir kerede alıyoruz. $K = SO(n)$ olsun, $A$, $a_i > 0$ ve $\det a = 1$ olan $a = \operatorname{diag}(a_1, \dots, a_n)$ köşegen matrislerinin grubu olsun ve $N$, köşegeninde $1$'ler olan üst üçgen matrislerin grubu olsun.
 
-::: lemma lem:mahl-kan ($KAN$ koordinatlarında Haar ölçüsü)
+::: lemma lem:mahl-kan ($KAN$ koordinatlarında Haar ölçüsü) {lean="none: the proof is long and is left to a later pass"}
 Her $g \in SL(n, \mathbb{R})$, $k \in K$, $a \in A$, $n \in N$ ile tek bir biçimde $g = kan$'dir. $(k, a, n) \mapsto kan$ dönüşümü, $K \times A \times N$'den $G$'ye bir homeomorfizmadır. $G$'nin bir Haar ölçüsü şudur:
 $$ d\mu_G(kan) = \rho(a) \, dk \, da \, dn , \qquad \rho(a) = \prod_{i < j} \frac{a_i}{a_j} , $$ {#eq:mahl-kan}
 burada $dk$ ve $da$, $K$ ve $A$'nın Haar ölçüleridir ve $dn = \prod_{i < j} dn_{ij}$'dir.

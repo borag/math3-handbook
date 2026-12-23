@@ -1,7 +1,7 @@
 ---
 title: "İki Weyl grubu"
 source: content/G12-lie-groups/08-maximal-tori/07-mtor-weyl-roots.md
-source_hash: "043ab69d"
+source_hash: "9e383438"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\{ H \in i\mathfrak{t} : \alpha(H) = 0 \}$ aynaları $i\mathfrak{t}$'yi parçalara böler. $\{ H : \alpha(H) \ne 0 \text{, şu köklerin her biri için: } \alpha \in \Phi \}$ kümesinin bağlantılı bileşenleri, $i\mathfrak{t}$'nin [[weyl-chamber|odalarıdır]]. Her birini $\alpha(H)$ sayılarının işaretleri verir, dolayısıyla her oda konvekstir. $G$ bir simit ise ayna yoktur ve tek oda $i\mathfrak{t}$'dir.
 
-::: theorem thm:mtor-weyl-roots (İki Weyl grubu çakışır)
+::: theorem thm:mtor-weyl-roots (İki Weyl grubu çakışır) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $T$, kompakt bağlantılı bir $G$ Lie grubunun bir maksimal simidi olsun.
 
 1. $W$'yi, $\alpha \in \Phi$ olan $s_\alpha$ yansımaları üretir.

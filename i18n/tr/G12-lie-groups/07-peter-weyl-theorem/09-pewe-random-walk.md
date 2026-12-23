@@ -1,7 +1,7 @@
 ---
 title: "Yeniden rastgele yürüyüş"
 source: content/G12-lie-groups/07-peter-weyl-theorem/09-pewe-random-walk.md
-source_hash: "84a376a4"
+source_hash: "c944e1d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mu$, açısı sabit olan ve ekseni rastgele olan durumdaki gibi, eşleme altı
 $$ r_V = \frac{1}{d_V}\int_G \chi_V \, d\mu , \qquad |r_V| \le 1 . $$ {#eq:pewe-factor}
 Bağımsız matrislerin çarpımının ortalaması, ortalamaların çarpımıdır. Demek ki $g_n \cdots g_1$'in $V$ üzerindeki ortalaması $r_V^n$'dir.
 
-::: theorem thm:pewe-random-walk (Haar ölçüsüne uzaklık)
+::: theorem thm:pewe-random-walk (Haar ölçüsüne uzaklık) {lean="none: the proof needs the Plancherel formula for compact groups, which this library has not stated yet"}
 $\mu$, kompakt bir $G$ grubu üzerinde eşleme altında değişmez bir olasılık ölçüsü ve $n \ge 1$ olsun.
 
 1. Toplam aşikâr olmayan $V \in \widehat G$'ler üzerinden alınmak üzere $\displaystyle B_n = \sum_{V \ne 1} d_V^2\,|r_V|^{2n} < \infty$ ise $\mu_n$'nin yoğunluğu şudur:

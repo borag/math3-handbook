@@ -1,19 +1,19 @@
 ---
 title: "Dönmelerin matrisleri"
 source: content/G12-lie-groups/06-representations-su2/07-sutw-wigner.md
-source_hash: "b6dc7560"
+source_hash: "7023337d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
-::: definition def:sutw-wigner (Wigner matrisi)
+::: definition def:sutw-wigner (Wigner matrisi) {lean="none: the definition uses the representations V_m of SU(2), which this library has not defined yet"}
 $D^m(g)$ **Wigner matrisi** (Wigner matrix), $g \in SU(2)$'nin $V_m$ üzerinde, @eq:sutw-basis içindeki $p_0, \dots, p_m$ tabanındaki matrisidir; satırlar ve sütunlar $0$'dan başlayarak numaralanır:
 $$ gp_k = \sum_{j=0}^m D^m_{jk}(g) \, p_j . $$ {#eq:sutw-wigner}
 :::
 
 Demek ki $D^m(gh) = D^m(g)D^m(h)$'dir ve $D^m(g)$ üniterdir (@prop:sutw-scalar-product). @ex:sutw-small gereğince $D^1(g) = g$'dir. @eq:sutw-torus-action gereğince $D^m(d(t))$, elemanları $e^{i(m-2j)t}$ olan köşegen bir matristir. $d(\alpha/2)\,r(\beta)\,d(\gamma/2)$ çarpımı için $a = e^{i(\alpha+\gamma)/2}\cos\frac\beta2$ ve $b = -e^{i(\alpha-\gamma)/2}\sin\frac\beta2$'dir. Demek ki her $g$, $0 \le \beta \le \pi$ ve gerçek $\alpha$ ve $\gamma$ ile bu biçimdedir. Bunlar $\rho(g)$'nin Euler açılarıdır (@ex:lhaa-euler ile karşılaştırın). O hâlde $D^m_{jk}(g) = e^{i(m-2j)\alpha/2}\,D^m_{jk}(r(\beta))\,e^{i(m-2k)\gamma/2}$'dir ve yalnızca $y$ ekseni çevresindeki $r(\beta)$ dönmeleri iş gerektirir.
 
-::: theorem thm:sutw-wigner-formula (Elemanlar)
+::: theorem thm:sutw-wigner-formula (Elemanlar) {lean="none: the statement uses Wigner matrices, which this library has not defined yet"}
 @eq:sutw-element içindeki $g$ için
 $$ D^m_{jk}(g) = \sqrt{(m-j)!\,j!\,(m-k)!\,k!} \; \sum_s \frac{a^{m-k-s}\,(-\bar b)^s\,\bar a^{\,j-s}\,b^{k-j+s}}{(m-k-s)!\;s!\;(j-s)!\;(k-j+s)!} , $$ {#eq:sutw-wigner-formula}
 burada $s$, hiçbir faktöriyelin argümanının negatif olmadığı tam sayıları dolaşır. $r(\beta)$ için $a = \cos\frac\beta2$ ve $b = -\sin\frac\beta2$ koyun.
@@ -32,7 +32,7 @@ $$ D^4\big( r(\tfrac\pi2) \big) = \begin{pmatrix} \frac14 & -\frac12 & \frac{\sq
 
 $l$ dereceli Legendre polinomu $P_l(x) = \frac{1}{2^l\,l!}\,\frac{d^l}{dx^l}(x^2 - 1)^l$'dir. Demek ki $P_0 = 1$, $P_1 = x$ ve $P_2 = \frac12(3x^2 - 1)$'dir.
 
-::: proposition prop:sutw-middle (Ortadaki elemanlar)
+::: proposition prop:sutw-middle (Ortadaki elemanlar) {lean="none: the statement uses Wigner matrices, which this library has not defined yet"}
 1. $D^{2l}_{ll}(r(\beta)) = P_l(\cos\beta)$'dır.
 2. $S^2$ üzerindeki $P_l(z)$ fonksiyonu $\mathcal{H}_l$'dedir ve bir çarpan farkıyla, $\mathcal{H}_l$'nin $z$ ekseni çevresindeki bütün dönmelerin koruduğu biricik elemanıdır.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Değişmeli gruplar"
 source: content/G12-lie-groups/02-exponential-map/02-gexp-abelian.md
-source_hash: "4b98124e"
+source_hash: "74984dc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $\mathbb{R}^2$'nin ayrık bir alt grubu. $0$ dışında hiçbir eleman, en kısa
 
 ## Bağlantılı değişmeli gruplar
 
-::: theorem thm:gexp-abelian (Bağlantılı değişmeli Lie grupları)
+::: theorem thm:gexp-abelian (Bağlantılı değişmeli Lie grupları) {lean="none: Mathlib has no exponential map of a Lie group"}
 $G$, boyutu $n$ olan bağlantılı değişmeli bir Lie grubu olsun.
 
 1. $\exp \colon \mathfrak{g} \to G$ dönüşümü $G$ üzerine örten bir homomorfizmadır, her noktada yerel difeomorfizmadır ve $\Gamma$ çekirdeği ayrıktır.

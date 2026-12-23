@@ -1,7 +1,7 @@
 ---
 title: "Basit kompakt gruplar"
 source: content/G12-lie-groups/10-compact-classification/07-ccls-table.md
-source_hash: "ef5f5403"
+source_hash: "667206a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Lie cebiri değişmeli olmayan ve $0$ ile kendisi dışında ideali olmayan bir 
 
 Böyle bir grubun normal alt grupları olabilir. Örneğin $SU(n)$'nin merkezi $\mathbb{Z}/n$'dir. Ama bunların hepsi küçüktür.
 
-::: proposition prop:ccls-simple (Basit gruplar ve kökleri)
+::: proposition prop:ccls-simple (Basit gruplar ve kökleri) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Bir $G \ne \{e\}$ kompakt bağlantılı Lie grubu için şunlar denktir:
 
 1. $G$ bir basit kompakt Lie grubudur;
@@ -32,7 +32,7 @@ Bu durumda böyle her $N$, $Z(G)$'nin içindedir.
 *3'ten 2'ye.* $G$'nin merkezi sonludur, dolayısıyla $G$ @cor:ccls-semisimple gereğince yarı basittir. $\Phi$'nin indirgenemez olmadığını varsayalım. O zaman $\mathfrak{g}_{\mathbb{C}}$, sıfırdan farklı iki idealin toplamıdır; bunların her biri $\Phi$'nin bir parçası için $\alpha^\vee$'lerle ve $\mathfrak{g}_\alpha$'larla gerilir. $\sigma\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$ olduğundan bunlar, $\mathfrak{g} = \mathfrak{a} \oplus \mathfrak{b}$ olan iki $\mathfrak{a}$ ve $\mathfrak{b}$ idealinin karmaşıklaştırmalarıdır. Cebiri $\mathfrak{a}$ olan basit bağlantılı grup kompakttır. $G$'deki görüntüsü, ne sonlu ne de $G$ olan kapalı bir normal alt gruptur. Bu bir çelişkidir.
 :::
 
-::: proposition prop:ccls-table (Basit kompakt grupların tablosu)
+::: proposition prop:ccls-table (Basit kompakt grupların tablosu) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 Her basit kompakt Lie grubu $\widetilde S/\Gamma$'ya izomorftur; burada $\widetilde S$, aşağıdaki tablonun tam olarak bir grubudur ve $\Gamma$, $Z(\widetilde S)$'nin bir alt grubudur. Son sütun bu bölüm gruplarının izomorfizma farkıyla sayısını verir.
 
 | Tip | $\widetilde S$ | $\dim$ | $\lvert W\rvert$ | $Z(\widetilde S)$ | Bölüm grupları |
@@ -73,7 +73,7 @@ $\mathrm{Spin}(8)$'in merkezinin beş alt grubu vardır, ama yalnızca üç grup
 
 Genel bir kompakt bağlantılı grup artık bir çarpımın bölüm grubudur.
 
-::: corollary cor:ccls-product (Bütün kompakt bağlantılı gruplar)
+::: corollary cor:ccls-product (Bütün kompakt bağlantılı gruplar) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 Her kompakt bağlantılı Lie grubu, bir $A$ simidi, tablodan alınan $S_j$ grupları ve sonlu bir merkezî $\Gamma$ alt grubuyla $(A \times S_1 \times \dots \times S_m)/\Gamma$'ya izomorftur.
 :::
 

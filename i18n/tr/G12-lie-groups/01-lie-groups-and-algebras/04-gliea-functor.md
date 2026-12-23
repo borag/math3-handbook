@@ -1,7 +1,7 @@
 ---
 title: "Bir funktör olarak Lie cebiri"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/04-gliea-functor.md
-source_hash: "371eb19d"
+source_hash: "4f4b0dae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ G4, Lie gruplarının bir $F$ [[lie-group-homomorphism|homomorfizmasının]] Lie
 
 $\det \colon U(n) \to U(1)$'i alın. Bunun $I$'daki diferansiyeli $\operatorname{tr} \colon \mathfrak{u}(n) \to i\mathbb{R}$'dir. $\det$'in çekirdeği $SU(n)$, $\operatorname{tr}$'nin çekirdeği $\mathfrak{su}(n)$'dir. Bu bir rastlantı değildir. Bir homomorfizma her noktanın yakınında, $e$'nin yakınında göründüğü gibi görünür.
 
-::: proposition prop:gliea-constant-rank (Homomorfizmaların rankı sabittir)
+::: proposition prop:gliea-constant-rank (Homomorfizmaların rankı sabittir) {lean="none: the proof needs the constant rank theorem for manifolds, which Mathlib does not have"}
 $F \colon G \to H$, Lie gruplarının bir homomorfizması olsun ve $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$ olsun.
 
 1. $F$'nin $G$'nin her noktasındaki rankı $\varphi$'nin rankıdır.
@@ -28,7 +28,7 @@ $$ dF_g \circ d(L_g)_e = d(L_{F(g)})_e \circ \varphi . $$ {#eq:gliea-equivariant
 
 $\det \colon GL(n, \mathbb{R}) \to \mathbb{R}^\times$ durumu yine $SL(n, \mathbb{R})$'yi verir; bu kez $I$'dan başka noktalarda hiçbir hesap gerekmez.
 
-::: corollary cor:gliea-bijective (Birebir örten homomorfizmalar)
+::: corollary cor:gliea-bijective (Birebir örten homomorfizmalar) {lean="none: the proof needs the constant rank theorem for manifolds, which Mathlib does not have"}
 $F \colon G \to H$, Lie gruplarının birebir örten bir homomorfizması olsun ve $G$'nin topolojisinin sayılabilir bir tabanı olsun. O zaman $F$, Lie gruplarının bir izomorfizmasıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Modüler fonksiyon"
 source: content/G12-lie-groups/05-haar-measure/03-lhaa-modular.md
-source_hash: "7520d729"
+source_hash: "bf43b111"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ olan $\Delta_G \colon G \to (0, \infty)$ fonksiyonudur. $\Delta_G = 1$ ise, yani
 $A$'nın gösterge fonksiyonu için $1_A(xg^{-1}) = 1_{Ag}(x)$'tir. Demek ki her $f \ge 0$ Borel fonksiyonu için
 $$ \int_G f(xg) \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G f(x) \, d\mu_G(x) . $$ {#eq:lhaa-right-translate}
 
-::: proposition prop:lhaa-modular (Modüler fonksiyon ve adjoint temsil)
+::: proposition prop:lhaa-modular (Modüler fonksiyon ve adjoint temsil) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
 $G$ bir Lie grubu olsun.
 
 1. $\Delta_G$ pürüzsüz bir homomorfizmadır ve $\Delta_G(g) = |\det\operatorname{Ad}(g^{-1})|$'dir.

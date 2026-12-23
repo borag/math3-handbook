@@ -1,7 +1,7 @@
 ---
 title: "Siegel kümeleri"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "2225f155"
+source_hash: "6a803c1c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $j \ge 2$ için $p(v_j) = v_j'$ olan $v_j \in \Lambda$ seçin. $\Lambda$'nın, $
 Tabanın yönlendirmesi yanlışsa $v_n$'nin yerine $-v_n$ koyun. O zaman yalnızca $k_n$ ve $n_{in}$'lerin işaretleri değişir. Eş hacim $1$ ise sütunları bunlar olan $g$ matrisi $SL(n, \mathbb{R})$'de ve $\mathfrak{S}$'dedir.
 :::
 
-::: corollary cor:mahl-hermite (Hermite sınırı)
+::: corollary cor:mahl-hermite (Hermite sınırı) {lean="none: the proof needs the reduction to a Siegel set, which this library has not stated yet"}
 $\mathbb{R}^n$'de eş hacmi $1$ olan her kafesin, uzunluğu en çok $(4/3)^{(n - 1)/4}$ olan sıfırdan farklı bir vektörü vardır.
 :::
 

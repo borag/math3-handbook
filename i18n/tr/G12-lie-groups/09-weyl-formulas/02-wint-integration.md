@@ -1,7 +1,7 @@
 ---
 title: "Weyl integral formülü"
 source: content/G12-lie-groups/09-weyl-formulas/02-wint-integration.md
-source_hash: "9c5d6930"
+source_hash: "ac8c7a1f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $t \in T$ için şöyle koyalım:
 $$ J(t) = \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 = \prod_{\alpha \in \Phi} (1 - e^{\alpha}(t)) . $$ {#eq:wint-density}
 $\overline{e^\alpha(t)} = e^{-\alpha}(t)$ olduğundan iki çarpım aynıdır. @lem:mtor-regular gereğince $J(t) = 0$ ancak ve ancak $t$ tekil ise geçerlidir. $J$'nin toplam kütlesine ve bunun için A9'un payda özdeşliğine ihtiyacımız vardır.
 
-::: lemma lem:wint-denominator (Simit üzerinde payda)
+::: lemma lem:wint-denominator (Simit üzerinde payda) {lean="none: the statement uses the Weyl denominator, which this library has not defined yet"}
 $w \in W$ için $\det(w) = \pm1$, $w$'nin $i\mathfrak{t}$ üzerindeki determinantı olsun. O zaman $w\rho - \rho$ köklerin bir toplamıdır, dolayısıyla $X^*(T)$'dedir ve
 $$ \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) = \sum_{w \in W} \det(w)\, e^{w\rho - \rho} \quad \text{şunun üzerinde: } T , \qquad \int_T J(t) \, dt = |W| . $$ {#eq:wint-denominator}
 :::
@@ -34,7 +34,7 @@ $H_\rho \in i\mathfrak{t}$, @eq:mtor-form iç çarpımı için $(H_\rho, H) = \r
 $G$ grubu $G/T$ üzerinde etki eder. $d(gT)$, $G/T$ üzerinde, $dg$'nin $G \to G/T$ altındaki görüntüsü olan ölçü olsun. Bu ölçü değişmezdir, toplam kütlesi $1$'dir ve
 $$ \int_{G/T} F(gT) \, d(gT) = \int_G F(gT) \, dg . $$ {#eq:wint-quotient}
 
-::: theorem thm:wint-integration (Weyl integral formülü)
+::: theorem thm:wint-integration (Weyl integral formülü) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $G$, $T$ maksimal simidi olan bir kompakt bağlantılı Lie grubu olsun. Her sürekli $f \colon G \to \mathbb{C}$ fonksiyonu için
 $$ \int_G f(x) \, dx = \frac{1}{|W|}\int_T \Big( \int_{G/T} f(gtg^{-1}) \, d(gT) \Big) \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 \, dt . $$ {#eq:wint-integration}
 Formül her $f \ge 0$ Borel fonksiyonu ve her $f \in L^1(G)$ için de geçerlidir. $f$ bir sınıf fonksiyonu ise
@@ -70,7 +70,7 @@ $$ \int_{SO(3)} f = \frac12 \int_{-\pi}^{\pi} f(R(\theta))\,(2 - 2\cos\theta) \,
 
 ## Rastgele bir üniter matrisin özdeğerleri
 
-::: corollary cor:wint-eigenvalues (Rastgele bir üniter matrisin özdeğerleri)
+::: corollary cor:wint-eigenvalues (Rastgele bir üniter matrisin özdeğerleri) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
 $f$, $U(1)^n$ üzerinde, değişkenleri permüte edildiğinde değişmeyen sürekli bir fonksiyon olsun. $g \in U(n)$ için $f(g)$, $f$'nin, $g$'nin katlılıklarıyla alınan özdeğerlerindeki değeri olsun. O zaman
 $$ \int_{U(n)} f(g) \, dg = \frac{1}{n!\,(2\pi)^n}\int_{[0, 2\pi]^n} f(e^{i\theta_1}, \dots, e^{i\theta_n}) \prod_{j<k} |e^{i\theta_j} - e^{i\theta_k}|^2 \, d\theta_1 \cdots d\theta_n . $$ {#eq:wint-eigenvalues}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Parabolik alt gruplar ve Bruhat ayrışımı"
 source: content/G12-lie-groups/11-noncompact-groups/07-ncss-bruhat.md
-source_hash: "cf91e721"
+source_hash: "1e5436b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Bir matrisi, bir satırı daha yukarıdaki bir satıra ve bir sütunu daha sonra
 
 $M = Z_K(\mathfrak{a})$ ve $B = MAN$ olsun. $SL(n, \mathbb{R})$ için $M$ grubu, elemanları $\pm1$ olan köşegen matrislerden oluşur ve $B$, determinantı $1$ olan bütün üst üçgen matrislerin grubudur.
 
-::: definition def:ncss-parabolic (Standart parabolik alt gruplar)
+::: definition def:ncss-parabolic (Standart parabolik alt gruplar) {lean="none: the definition uses a base of the restricted root system, which this library has not defined yet"}
 $I$, $\{\alpha_1, \dots, \alpha_r\}$ tabanının bir alt kümesi ve $\Phi_I$, $I$'nın gerdiği uzaydaki kısıtlanmış köklerin kümesi olsun. Şunlar tanımlansın:
 $$ \mathfrak{q}_I = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi^+ \cup \Phi_I} \mathfrak{g}_\alpha , \qquad P_I = \{ g \in G : \operatorname{Ad}(g)\mathfrak{q}_I = \mathfrak{q}_I \} . $$ {#eq:ncss-parabolic}
 $P_I$ gruplarının her birine $G$'nin bir **standart gerçek parabolik alt grup**u (standard real parabolic subgroup) ya da kısaca standart parabolik alt grubu denir.
 :::
 
-::: proposition prop:ncss-parabolic (En küçük ve en büyük)
+::: proposition prop:ncss-parabolic (En küçük ve en büyük) {lean="none: the statement uses standard parabolic subgroups, which this library has not defined yet"}
 $P_I$, Lie cebiri $\mathfrak{q}_I$ olan kapalı bir alt gruptur. Boş küme için $B = MAN$, tabanın tamamı için $G$'dir.
 :::
 
@@ -32,7 +32,7 @@ $SL(n, \mathbb{R})$ için $I$ kümesi, komşu $t_i, t_{i + 1}$'lerden hangilerin
 
 $\mathbb{F}$, $\mathbb{R}$ ya da $\mathbb{C}$ olsun, $G = SL(n, \mathbb{F})$ olsun ve $B$, $G$'deki bütün üst üçgen matrislerin grubu olsun. $1, \dots, n$'nin bir $w$ permütasyonu için $\dot we_j = \pm e_{w(j)}$ olan bir $\dot w \in G$ matrisi seçin. $BwB = B\dot wB$ kümesi işaretlere bağlı değildir. $w$'nin bir *inversiyon*u, $w(i) > w(j)$ olan bir $i < j$ ikilisidir ve $\ell(w)$ inversiyonların sayısıdır. Bir $g$ matrisi için $r_{ij}(g)$, satırları $i, \dots, n$ ve sütunları $1, \dots, j$ olan *sol alt* köşesinin rankı olsun. $i = n + 1$ için ve $j = 0$ için $0$'dır.
 
-::: theorem thm:ncss-bruhat ($SL(n)$'nin Bruhat ayrışımı)
+::: theorem thm:ncss-bruhat ($SL(n)$'nin Bruhat ayrışımı) {lean="none: the proof is long and is left to a later pass"}
 1. $SL(n, \mathbb{F})$, $n!$ tane $w$ permütasyonu üzerinden $BwB$ kümelerinin ayrık birleşimidir.
 2. Bir $g$ matrisi tam olarak şu $w$ için $BwB$'dedir: $w(j) = i$ ancak ve ancak şu geçerliyse doğrudur:
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}

@@ -1,7 +1,7 @@
 ---
 title: "İki küçük dönme"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/01-gliea-opening.md
-source_hash: "adc289c5"
+source_hash: "2dd93133"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bir masanın üzerine bir kutu koyun. Onu $x$ ekseni çevresinde bir $t$ açıs�
 $X = \hat{e}_1$, $Y = \hat{e}_2$ ve $Z = \hat{e}_3$, $\mathfrak{so}(3)$'ün üç eksene karşılık gelen matrisleri olsun. @prop:lgp-so3-cross gereğince $[X, Y] = Z$'dir. $x$ ve $y$ çevresinde $t$ ile yapılan dönmeler $R_x(t) = e^{tX}$ ve $R_y(t) = e^{tY}$'dir (@prop:lgp-rodrigues). İlk dönme sağda durur, dolayısıyla dört dönme birlikte şudur:
 $$ P(t) = R_y(-t) \, R_x(-t) \, R_y(t) \, R_x(t) . $$ {#eq:gliea-four-turns}
 
-::: proposition prop:gliea-four-turns (Dört dönmenin açısı)
+::: proposition prop:gliea-four-turns (Dört dönmenin açısı) {lean="none: the statement uses the angle of a rotation of space, which this library has not defined yet"}
 $0 \le t \le \pi$ için $P(t)$, bir eksen çevresinde
 $$ \theta(t) = 4 \arcsin\big( \sin^2 \tfrac{t}{2} \big) $$ {#eq:gliea-angle}
 açısıyla yapılan bir dönmedir ve $S(t)$, $0 \le t \le 1$ için sınırlı olmak üzere $P(t) = I - t^2 [X, Y] + t^3 S(t)$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Rastgele matrisler"
 source: content/G12-lie-groups/05-haar-measure/07-lhaa-random.md
-source_hash: "5452e0b8"
+source_hash: "ca0ae08b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Standart normal bir sayının $\mathbb{R}$ üzerindeki yoğunluğu $\frac{1}{\sq
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
 Bu yalnızca $M$'nin $\mathbb{R}^{n^2}$'deki uzunluğuna bağlıdır. Tersinir bir matrisin, $Q \in O(n)$ ve $R$, köşegeni *pozitif* olan bir üst üçgen matris olmak üzere $M = QR$ [[qr-factorization|ayrışımı]], sütunlara uygulanan [[gram-schmidt|Gram-Schmidt yönteminin]] sonucudur.
 
-::: proposition prop:lhaa-qr (Normal elemanlar üzerinde Gram-Schmidt)
+::: proposition prop:lhaa-qr (Normal elemanlar üzerinde Gram-Schmidt) {lean="none: Mathlib has the Gram-Schmidt process, but not the law of the factor Q of a random matrix"}
 $M$, elemanları bağımsız standart normal olan rastgele bir $n \times n$ matris olsun. O zaman $M$, $1$ olasılıkla tersinirdir ve $R$, köşegeni pozitif olan bir üst üçgen matris olmak üzere $M = QR$'nin $Q$ çarpanının dağılımı $\mu_{O(n)}$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Laplace operatörü ve bayrak manifoldu"
 source: content/G12-lie-groups/09-weyl-formulas/08-wint-laplacian.md
-source_hash: "fe301643"
+source_hash: "6cbc4a18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mathfrak{g}$ üzerinde $\operatorname{Ad}(G)$'nin koruduğu bir iç çarpım v
 $$ \Omega f = \sum_{k=1}^d X_k(X_kf) . $$ {#eq:wint-omega}
 Bu operatör tabana bağlı değildir, çünkü bir ortonormal tabandan ötekine geçiş matrisi ortogonaldir. Metriğin [[laplace-beltrami|Laplace-Beltrami operatörüdür]]: $X_k$'nin akışı, Haar ölçüsünü koruyan sağ ötelemelerden oluşur, dolayısıyla $\operatorname{div} X_k = 0$'dır ve @prop:sutw-casimir önermesinin ispatı geçerlidir. İç çarpım, @eq:mtor-form ile birlikte, $i\mathfrak{t}$ ve $i\mathfrak{t}^*$ üzerinde iç çarpımlar verir. Bu kısımda $|\mu|^2 = (\mu, \mu)$ yazarız.
 
-::: proposition prop:wint-laplacian (Laplace operatörünün özdeğerleri)
+::: proposition prop:wint-laplacian (Laplace operatörünün özdeğerleri) {lean="none: the statement uses the Laplace operator of a compact Lie group, which Mathlib does not have"}
 $V(\lambda)$'nın her $\varphi$ matris katsayısı şunu sağlar:
 $$ -\Omega\varphi = c_\lambda\varphi , \qquad c_\lambda = |\lambda + \rho|^2 - |\rho|^2 = |\lambda|^2 + 2(\lambda, \rho) . $$ {#eq:wint-casimir}
 Ayrıca $\lambda \ne 0$ için $c_\lambda > 0$'dır.
@@ -44,7 +44,7 @@ $\lambda \in X^*(T)$ için $\Gamma(\lambda)$, şunları sağlayan pürüzsüz $f
 $$ f(gt) = e^{-\lambda}(t)f(g) \;\; (t \in T) , \qquad Zf = 0 \;\; (Z \in \mathfrak{g}_{-\alpha}, \; \alpha \in \Phi^+) . $$ {#eq:wint-sections}
 Burada $(X + iY)f = Xf + i(Yf)$'dir. Grup $(af)(g) = f(a^{-1}g)$ ile etki eder.
 
-::: theorem thm:wint-borel-weil (Borel-Weil teoremi)
+::: theorem thm:wint-borel-weil (Borel-Weil teoremi) {lean="none: the statement uses holomorphic sections of line bundles on the flag manifold, which Mathlib does not have"}
 $\lambda$ baskın ise $\Gamma(\lambda) \cong V(\lambda)$'dır. $\lambda$ baskın değilse $\Gamma(\lambda) = 0$'dır.
 :::
 

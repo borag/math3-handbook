@@ -1,7 +1,7 @@
 ---
 title: "Kapalı alt grup teoremi"
 source: content/G12-lie-groups/03-closed-subgroups/02-gsub-closed.md
-source_hash: "906d8429"
+source_hash: "270b13ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ \mathfrak{h} = \{ X \in \mathfrak{g} : \exp(tX) \in H \text{, şu değerlerin
 
 ## Yönlerin limitleri
 
-::: lemma lem:gsub-limit (Yönlerin limitleri)
+::: lemma lem:gsub-limit (Yönlerin limitleri) {lean="none: Mathlib has no exponential map of a Lie group"}
 $H$, $G$'nin kapalı bir alt grubu olsun. $X_k \in \mathfrak{g}$ olsun; her $k$ için $X_k \ne 0$ ve $\exp X_k \in H$, ayrıca $X_k \to 0$ olsun. $X_k/|X_k| \to X$ ise $X \in \mathfrak{h}$'dir.
 :::
 
@@ -31,7 +31,7 @@ Limit lemması. (a) $H$'nin elemanlarının $X_k$ logaritmaları ve bunların, y
 
 ## Teorem
 
-::: theorem thm:gsub-closed-subgroup (Kapalı alt gruplar Lie gruplarıdır)
+::: theorem thm:gsub-closed-subgroup (Kapalı alt gruplar Lie gruplarıdır) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $H$, bir $G$ Lie grubunun kapalı bir alt grubu olsun. O zaman $H$, $G$'nin bir [[embedded-submanifold|gömülü altmanifoldudur]] ve bu pürüzsüz yapıyla bir Lie grubudur. Lie cebiri, @eq:gsub-algebra ile verilen $\mathfrak{h}$ alt cebiridir.
 :::
 
@@ -60,7 +60,7 @@ $G = T^2$ ve $H = L_{2/3}$ için $e$'nin bir $W$ komşuluğu. (a) Simit üzerind
 
 Sürekli fonksiyonlar arasındaki denklemlerle tanımlanan bir alt grup kapalıdır. Demek ki bir Lie grubudur ve geriye yalnızca Lie cebirini bulmak kalır.
 
-::: corollary cor:gsub-centralizer (Merkezleyenler, normalleyenler ve sabitleyenler)
+::: corollary cor:gsub-centralizer (Merkezleyenler, normalleyenler ve sabitleyenler) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 $G$ bir Lie grubu olsun.
 
 1. $G$'nin bir $S$ alt kümesi için $Z_G(S) = \{ g : gs = sg \text{, şu elemanların her biri için: } s \in S \}$ [[centralizer|merkezleyeni]] kapalı bir alt gruptur. Lie cebiri $\{ X : \operatorname{Ad}(s)X = X \text{, şu elemanların her biri için: } s \in S \}$'dir.

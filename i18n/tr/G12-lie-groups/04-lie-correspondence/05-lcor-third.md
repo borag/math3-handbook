@@ -1,7 +1,7 @@
 ---
 title: "Lie'nin üçüncü teoremi"
 source: content/G12-lie-groups/04-lie-correspondence/05-lcor-third.md
-source_hash: "0b8ba740"
+source_hash: "7591be39"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Her Lie cebiri bir Lie grubundan gelir mi? $\mathfrak{gl}(n, \mathbb{R})$'nin bi
 
 $N$ ve $H$ Lie grupları, cebirleri de $\mathfrak{n}$ ve $\mathfrak{h}$ olsun. $H$, $N$ üzerinde $\alpha_h$ otomorfizmalarıyla pürüzsüz olarak etki ediyorsa $H$, $\mathfrak{n}$ üzerinde $d(\alpha_h)_e$ ile etki eder ve $\mathfrak{h}$, $\mathfrak{n}$ üzerinde $\delta(A)$ türetmeleriyle etki eder. Bunlar @prop:gliea-semidirect-algebra önermesinin verileridir. Şimdi $\delta$'dan başlıyoruz.
 
-::: lemma lem:lcor-semidirect (Türetmelerle bir etkinin integrallenmesi)
+::: lemma lem:lcor-semidirect (Türetmelerle bir etkinin integrallenmesi) {lean="none: the proof needs the integration of homomorphisms of Lie algebras, which this library has not stated yet"}
 $N$ ve $H$ basit bağlantılı Lie grupları olsun ve $\delta \colon \mathfrak{h} \to \operatorname{Der}(\mathfrak{n})$ bir Lie cebiri homomorfizması olsun. Lie cebiri, @eq:gliea-semidirect-bracket paranteziyle $\mathfrak{n} \oplus \mathfrak{h}$ olan bir $N \rtimes H$ yarı direkt çarpımı vardır. Bu çarpım basit bağlantılıdır.
 :::
 
@@ -30,7 +30,7 @@ Her çarpan, $H \times n_0W$ üzerinde $(h, n)$'nin pürüzsüz bir fonksiyonudu
 
 ## Teorem
 
-::: theorem thm:lcor-lie-third (Lie'nin üçüncü teoremi)
+::: theorem thm:lcor-lie-third (Lie'nin üçüncü teoremi) {lean="none: the proof needs the theorem of Ado, which Mathlib does not have"}
 $\mathfrak{g}$ sonlu boyutlu bir gerçek Lie cebiri olsun. Lie cebiri $\mathfrak{g}$'ye izomorf olan basit bağlantılı bir Lie grubu vardır ve bu grup izomorfizma farkıyla biriciktir.
 :::
 
@@ -54,7 +54,7 @@ Ado teoremi her *cebiri* bir matris cebiri yapar. Basit bağlantılı *grubu* bi
 
 ## Cebiri aynı olan bütün bağlantılı gruplar
 
-::: corollary cor:lcor-equivalence (Cebiri verilen gruplar)
+::: corollary cor:lcor-equivalence (Cebiri verilen gruplar) {lean="none: the statement uses the universal covering group, which Mathlib does not have"}
 $G$, Lie cebiri $\mathfrak{g}$ olan basit bağlantılı bir Lie grubu olsun.
 
 1. $\Gamma$, $G$'nin merkezinin ayrık bir alt grubu ise $G/\Gamma$, Lie cebiri $\mathfrak{g}$'ye izomorf olan bağlantılı bir Lie grubudur ve $\pi_1(G/\Gamma) \cong \Gamma$'dır. Lie cebiri $\mathfrak{g}$'ye izomorf olan her bağlantılı Lie grubu bunlardan birine izomorftur.

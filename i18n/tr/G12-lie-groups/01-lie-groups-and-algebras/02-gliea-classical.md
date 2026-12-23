@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "19a6f5e8"
+source_hash: "52f16a22"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mathbb{H}$ kuaterniyonların cebiri olsun. $\mathbb{H}^n$'nin vektörlerini sk
 $$ J(z, w) = (-\bar w, \bar z) , \qquad J^2 = -I . $$ {#eq:gliea-j}
 Bu dönüşüm eşlenik doğrusaldır: $\lambda \in \mathbb{C}$ için $J(\lambda v) = \bar\lambda J(v)$'dir.
 
-::: proposition prop:gliea-quaternionic (Karmaşık matrisler olarak kuaterniyonik matrisler)
+::: proposition prop:gliea-quaternionic (Karmaşık matrisler olarak kuaterniyonik matrisler) {lean="none: this library has not stated it yet"}
 $M(n, \mathbb{H})$ gerçek cebiri, $BJ = JB$ olan $B \in M(2n, \mathbb{C})$ matrislerinin cebirine izomorftur. $P, Q \in M(n, \mathbb{C})$ olmak üzere $A = P + jQ$ matrisine şu matris karşılık gelir:
 $$ B = \begin{pmatrix} P & -\bar Q \\ Q & \bar P \end{pmatrix} , $$ {#eq:gliea-quaternionic}
 $A^*$'a da $B^*$ karşılık gelir.
@@ -42,7 +42,7 @@ Adlar birbirine benzer, gruplar benzemez. $Sp(n)$ kompakttır ve sayısı kuater
 
 $I_{p,q}$, köşegeninde $p$ tane $1$, ardından $q$ tane $-1$ bulunan köşegen matris olsun. $O(p, q)$ grubu $\mathbb{R}$ üzerinde $A^{\mathsf{T}} I_{p,q} A = I_{p,q}$ olan matrislerden, $U(p, q)$ grubu $\mathbb{C}$ üzerinde $A^* I_{p,q} A = I_{p,q}$ olan matrislerden oluşur. Bir addaki $S$, $\det A = 1$ koşulunu ekler.
 
-::: proposition prop:gliea-classical-dimensions (Klasik gruplar)
+::: proposition prop:gliea-classical-dimensions (Klasik gruplar) {lean="none: Mathlib has the classical matrix groups, but not their structure as Lie groups"}
 $n \ge 1$ ve $m = p + q \ge 1$ olsun. Tablodaki her grup, gösterilen boyut ve Lie cebiriyle bir [[matrix-lie-group|matris Lie grubudur]]. Son sütun grubun ne zaman kompakt olduğunu söyler.
 
 | grup | boyut | Lie cebiri | kompakt |

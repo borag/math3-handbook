@@ -1,7 +1,7 @@
 ---
 title: "Klasik gruplar ve tekil küme"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "4c228df4"
+source_hash: "fe518d0b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $i\mathfrak{t}$ üzerinde, @ex:mtor-classical-tori örneğindeki simitlerin $j$ numaralı açısını veren doğrusal fonksiyon için de $\theta_j$ yazarız. Demek ki $e^{\theta_j}(t) = e^{i\theta_j}$'dir.
 
-::: proposition prop:mtor-classical (Klasik grupların kökleri ve Weyl grupları)
+::: proposition prop:mtor-classical (Klasik grupların kökleri ve Weyl grupları) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $n \ge 1$ ve $T$, @ex:mtor-classical-tori örneğindeki gibi olsun. $j, k$ indisleri $1$ ile $n$ arasındadır.
 
 | $G$ | $\dim T$ | Kökler, $j < k$ ile | $\lvert\Phi\rvert$ | $\lvert W\rvert$ | Merkez |
@@ -44,7 +44,7 @@ $SO(2n+1)$ ve $Sp(n)$ gruplarının boyutları aynı, rankları aynı ve Weyl gr
 $G$, bağlantılı bir Lie grubu olan kompakt bir grup olmak üzere, $G$'nin tam olarak bir maksimal simidinde bulunan bir elemana **kompakt grubun düzenli elemanı** (regular element of a compact group) denir. Öteki elemanlara [tekil]{.idx} denir.
 :::
 
-::: lemma lem:mtor-regular (Bir simidin düzenli elemanları)
+::: lemma lem:mtor-regular (Bir simidin düzenli elemanları) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $x \in T$ için şunlar denktir: $x$ düzenlidir; bütün $\alpha \in \Phi$ için $e^\alpha(x) \ne 1$'dir; $Z_G(x)$'in birim bileşeni $T$'dir.
 :::
 
@@ -56,7 +56,7 @@ $K$, $Z_G(x)$'in birim bileşeni olsun. @cor:gsub-centralizer gereğince $Z_G(x)
 $SO(3)$'te $z$ ekseni çevresinde $180^\circ$'lik dönme düzenlidir, çünkü yalnız bir maksimal simidin içindedir. Merkezleyeninin iki bileşeni vardır (@ex:mtor-centralizer-so3). Genel olarak $W$'nin, $T$'nin düzenli bir $x$ elemanını sabit bırakan $w \ne e$ elemanları olabilir. Ama @thm:mtor-weyl-roots teoreminin ispatı gereğince, bütün $\alpha$'lar için $\alpha(H) \ne 0$ olan bir $H \in i\mathfrak{t}$ vektörünü hiçbir $w \ne e$ sabit bırakmaz.
 :::
 
-::: proposition prop:mtor-singular-codimension (Tekil kümenin koboyutu en az 3'tür)
+::: proposition prop:mtor-singular-codimension (Tekil kümenin koboyutu en az 3'tür) {lean="none: the proof is long and is left to a later pass"}
 $G$ kompakt bağlantılı bir Lie grubu olsun. Tekil elemanların kümesi, boyutu $\dim G - 3$ olan kompakt manifoldların pürüzsüz dönüşümler altındaki görüntülerinin sonlu bir birleşimidir. Demek ki kapalıdır ve ölçüsü $0$'dır. $G$ bir simit ise bu küme boştur.
 :::
 

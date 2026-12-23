@@ -1,14 +1,14 @@
 ---
 title: "Kökler"
 source: content/G12-lie-groups/08-maximal-tori/06-mtor-roots.md
-source_hash: "c9a60248"
+source_hash: "40c3ef3a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir $T$ maksimal simidi, $G$'nin Lie cebirine $\operatorname{Ad}$ ile etki eder. Bu etkinin ağırlıkları köklerdir. A9 onları cebirle bulur, burada ise gruptan gelirler.
 
-::: definition def:mtor-roots (Kök)
+::: definition def:mtor-roots (Kök) {lean="none: the definition uses the adjoint representation of a Lie group, which Mathlib does not have"}
 $T$, kompakt bağlantılı bir $G$ Lie grubunun bir maksimal simidi olsun. $\lambda \in X^*(T)$ için $\mathfrak{g}_\lambda$, bütün $t \in T$ için $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ olan $Z \in \mathfrak{g}_{\mathbb{C}}$'lerin uzayı olsun. $\mathfrak{g}_\alpha \ne 0$ olan bir $\alpha \ne 0$ ağırlığına, $T$'ye göre bir **kompakt Lie grubunun kökü** (root of a compact Lie group) denir; buradaki grup $G$'dir. Köklerin kümesi $\Phi$'dir.
 :::
 
@@ -33,7 +33,7 @@ A9 yarı basit karmaşık Lie cebirlerini inceler. Kompakt bir grubun, $U(n)$'de
 $$ \mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s} , \qquad \mathfrak{s} = [\mathfrak{g}, \mathfrak{g}] , $$ {#eq:mtor-split}
 burada $\mathfrak{z}$, $\mathfrak{g}$'nin merkezidir ve $\mathfrak{s}$ idealinin Killing formu negatif tanımlıdır.
 
-::: proposition prop:mtor-roots-a9 (A9'un kökleriyle karşılaştırma)
+::: proposition prop:mtor-roots-a9 (A9'un kökleriyle karşılaştırma) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $G$, $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ @eq:mtor-split içindeki gibi olmak üzere, kompakt bağlantılı bir Lie grubu olsun.
 
 1. $G$, ancak ve ancak $\mathfrak{s} = 0$ ise ve ancak ve ancak $\Phi$ boş ise bir simittir.
@@ -61,7 +61,7 @@ kullanırız; bu bir iç çarpımdır ve $W$ onu korur. $\alpha \in \Phi$ için 
 $$ \alpha^\vee = \frac{2H_\alpha}{(H_\alpha, H_\alpha)} , \qquad s_\alpha(H) = H - \alpha(H)\alpha^\vee . $$ {#eq:mtor-coroot}
 Demek ki $\alpha(\alpha^\vee) = 2$'dir ve $s_\alpha$, $\alpha = 0$ hiperdüzlemine göre ortogonal yansımadır.
 
-::: theorem thm:mtor-su2-root (Bir kökün $SU(2) \to G$ homomorfizması)
+::: theorem thm:mtor-su2-root (Bir kökün $SU(2) \to G$ homomorfizması) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $\alpha \in \Phi$ olsun.
 
 1. Öyle bir $E \in \mathfrak{g}_\alpha$ vardır ki $F = -\sigma E$, $[E, F] = \alpha^\vee$ eşitliğini sağlar. Demek ki $[\alpha^\vee, E] = 2E$ ve $[\alpha^\vee, F] = -2F$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve kafesler"
 source: content/G12-lie-groups/09-weyl-formulas/03-wint-weights.md
-source_hash: "642448f2"
+source_hash: "274b062d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bunlar @eq:mtor-lattices içindeki kafeslerdir ve ikisinin de rankı $\dim T$'di
 $$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ şunların her biri için: } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
 $G$ yarı basit ise bu, A9'un [[weight-lattice|ağırlık kafesidir]]. Yalnızca Lie cebirine bağlıdır. $X^*(T)$ kafesi ise gruba bağlıdır.
 
-::: proposition prop:wint-lattices (Üç kafes)
+::: proposition prop:wint-lattices (Üç kafes) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $G$ yarı basit olsun. O zaman $\mathbb{Z}\Phi \subseteq X^*(T) \subseteq P$'dir, üçü de $i\mathfrak{t}^*$'da rankı $\dim T$ olan kafeslerdir ve her birinin bir sonrakindeki indeksi sonludur.
 :::
 
@@ -60,7 +60,7 @@ $$ \chi_V|_T = \sum_{\mu} (\dim V_\mu)\, e^\mu , \qquad \dim V_{w\mu} = \dim V_\
 
 $\mu, \lambda \in i\mathfrak{t}^*$ için, $k_i \ge 0$ tam sayılarıyla $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ ise $\mu \le \lambda$ yazarız. Bu, A9'un kısmi sıralamasıdır. $U(n)$'nin $\mu, \lambda \in X^*(T)$ ağırlıkları için bu, bütün bileşenlerin toplamlarının eşit olması ve her $j$ için $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ olması demektir. $G$ bir simit ise $\mu \le \lambda$ yalnızca $\mu = \lambda$ için geçerlidir.
 
-::: lemma lem:wint-dominant (Baskın ağırlıklar ve yörüngeler)
+::: lemma lem:wint-dominant (Baskın ağırlıklar ve yörüngeler) {lean="none: the statement uses dominant weights, which this library has not defined yet"}
 1. $W$'nin $X^*(T)$'deki her yörüngesi tam olarak bir baskın ağırlık içerir.
 2. $\lambda \in X^*(T)$ baskın ise her $w \in W$ için $w\lambda \le \lambda$'dır.
 3. $\lambda \in X^*(T)$ ancak ve ancak her $i$ için $(\lambda + \rho)(\alpha_i^\vee) > 0$ ise baskındır. Bu durumda $w \in W$ olan $w(\lambda + \rho)$'lar $|W|$ farklı noktadır.

@@ -1,7 +1,7 @@
 ---
 title: "Cartan involüsyonları"
 source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
-source_hash: "2ec64b62"
+source_hash: "6d71e4c0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ simetrik formunu pozitif tanımlı yapan bir $\theta$ otomorfizmasına $\mathfra
 
 $\kappa_\theta$ formu simetriktir, çünkü otomorfizmalar $\kappa$'yı korur (@prop:kill-iso). Birim dönüşüm ancak ve ancak $\kappa$ negatif tanımlı ise bir Cartan involüsyonudur. O zaman $\mathfrak{p} = 0$'dır. @thm:lhaa-compact-algebra gereğince bu, kompakt bir Lie cebiri durumudur.
 
-::: lemma lem:ncss-brackets (İki kısım)
+::: lemma lem:ncss-brackets (İki kısım) {lean="none: the proof is long and is left to a later pass"}
 $\theta$, $\mathfrak{g}$'nin bir Cartan involüsyonu olsun.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$'dir ve $[\mathfrak{k}, \mathfrak{k}] \subseteq \mathfrak{k}$, $[\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p}$ ve $[\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{k}$ geçerlidir.
@@ -37,7 +37,7 @@ $\theta$, $\mathfrak{g}$'nin bir Cartan involüsyonu olsun.
 
 Matrisler için $\theta$'nın bir formülü vardır.
 
-::: proposition prop:ncss-star (Matris cebirleri)
+::: proposition prop:ncss-star (Matris cebirleri) {lean="none: the proof is long and is left to a later pass"}
 $\mathfrak{g} \ne 0$, merkezi $0$ olan ve her $X$ ile birlikte $X^*$'ı da içeren, karmaşık $n \times n$ matrislerden oluşan gerçek bir Lie cebiri olsun. O zaman $\mathfrak{g}$ yarı basittir ve $\theta X = -X^*$ bir Cartan involüsyonudur.
 :::
 
@@ -60,7 +60,7 @@ $\mathfrak{sl}(2, \mathbb{R})$ cebiri, @eq:ncss-kappa-sl2 koordinatlarında, $\k
 
 $\mathfrak{g}$'nin karmaşıklaştırmasının bir [[compact-real-form|kompakt gerçek formu]] vardır (@thm:ccls-compact-form). Bu formu $\mathfrak{g}$'ye uyana kadar döndürüyoruz.
 
-::: theorem thm:ncss-exists (Cartan involüsyonları vardır)
+::: theorem thm:ncss-exists (Cartan involüsyonları vardır) {lean="none: the proof needs the compact real form of a complex Lie algebra, which this library has not stated yet"}
 Her gerçek yarı basit $\mathfrak{g} \ne 0$ Lie cebirinin bir Cartan involüsyonu vardır.
 :::
 
@@ -82,7 +82,7 @@ Her gerçek yarı basit $\mathfrak{g} \ne 0$ Lie cebirinin bir Cartan involüsyo
 
 Aynı hüner, bu kez $\mathfrak{g}$'nin içinde, iki Cartan involüsyonunu karşılaştırır.
 
-::: theorem thm:ncss-conjugate (Cartan involüsyonları eşleniktir)
+::: theorem thm:ncss-conjugate (Cartan involüsyonları eşleniktir) {lean="none: the proof is long and is left to a later pass"}
 $\theta$ ve $\theta'$, $\mathfrak{g}$'nin Cartan involüsyonları olsun. $\varphi = e^{\operatorname{ad} X}$ için $\theta' = \varphi\theta\varphi^{-1}$ olan bir $X \in \mathfrak{g}$ vardır.
 :::
 
@@ -96,7 +96,7 @@ $\theta$ ve $\theta'$, $\mathfrak{g}$'nin Cartan involüsyonları olsun. $\varph
 
 Demek ki $\dim\mathfrak{k}$ ve $\dim\mathfrak{p}$ sayıları yalnızca $\mathfrak{g}$'ye bağlıdır ve @lem:ncss-brackets gereğince $\kappa$'nın imzasıdır.
 
-::: corollary cor:ncss-compact-forms (Kompakt gerçek formlar eşleniktir)
+::: corollary cor:ncss-compact-forms (Kompakt gerçek formlar eşleniktir) {lean="none: the proof needs the conjugacy of Cartan involutions, which this library has not stated yet"}
 $\mathfrak{u}_1$ ve $\mathfrak{u}_2$, karmaşık yarı basit bir $\mathfrak{l} \ne 0$ Lie cebirinin kompakt gerçek formları olsun. $e^{\operatorname{ad} x}\mathfrak{u}_1 = \mathfrak{u}_2$ olan bir $x \in \mathfrak{l}$ vardır.
 :::
 

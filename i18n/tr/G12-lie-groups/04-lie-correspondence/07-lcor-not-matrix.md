@@ -1,7 +1,7 @@
 ---
 title: "Matris grubu olmayan bir grup"
 source: content/G12-lie-groups/04-lie-correspondence/07-lcor-not-matrix.md
-source_hash: "a075791d"
+source_hash: "7b484020"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Kutupsal ayrışım (@thm:gsub-polar) gereğince her $g \in SL(2, \mathbb{R})$, 
 (a) Açık bir dolu simit olarak $SL(2, \mathbb{R})$. Ortadaki çember dönmelerin grubudur. (b) Evrensel örtü grubunun bir parçası, sonsuz bir dolu silindir olarak. Eksen üzerindeki işaretli noktalar $I$'nın üzerindedir. Bunlar örtünün çekirdeğidir ve simidin çevresinde bir tur, bir adım yukarı çıkar.
 :::
 
-::: theorem thm:lcor-not-matrix ($SL(2, \mathbb{R})$'nin evrensel örtü grubu bir matris grubu değildir)
+::: theorem thm:lcor-not-matrix ($SL(2, \mathbb{R})$'nin evrensel örtü grubu bir matris grubu değildir) {lean="none: the statement uses the universal covering group, which Mathlib does not have"}
 $p \colon \widetilde G \to SL(2, \mathbb{R})$ evrensel örtü olsun ve herhangi bir $n \ge 1$ için $F \colon \widetilde G \to GL(n, \mathbb{C})$ sürekli bir homomorfizma olsun. O zaman $F$, $\ker p \cong \mathbb{Z}$ üzerinde aşikârdır. Demek ki $F$ birebir değildir ve $\widetilde G$, hiçbir $n$ için, bir Lie grubu olarak $GL(n, \mathbb{C})$'nin bir Lie alt grubuna izomorf değildir.
 :::
 

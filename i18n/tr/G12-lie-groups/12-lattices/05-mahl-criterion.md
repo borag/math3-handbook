@@ -1,7 +1,7 @@
 ---
 title: "Mahler ölçütü"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "f3b21779"
+source_hash: "0061341f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $t = 1$, $1.5$ ve $2.5$ için $\operatorname{diag}(1/t, t)\mathbb{Z}^2$ kafesler
 Ölçüt, eş hacmi sabit olan kafesler hakkındadır. $t \ge 1$ için $t\mathbb{Z}^n$ kafeslerinin kısa vektörleri yoktur, ama hiçbir kompakt matris kümesi onların hepsini vermez. Eş hacmi herhangi bir sayı olan kafesler için iki sınır gerekir: $\ell(\Lambda) \ge r$ ve eş hacim için bir üst sınır.
 :::
 
-::: corollary cor:mahl-systole (En iyi kafesler vardır)
+::: corollary cor:mahl-systole (En iyi kafesler vardır) {lean="none: the statement uses the length of a shortest nonzero vector of a lattice, which this library has not defined yet"}
 $\ell$ fonksiyonunun $X_n$ üzerinde bir maksimumu vardır ve $1 \le \max\ell \le (4/3)^{(n - 1)/4}$'tür. $n = 2$ için maksimum $(4/3)^{1/4} \approx 1.0746$'dır ve onu yalnızca altıgen kafesin döndürülmüş kopyaları alır.
 :::
 

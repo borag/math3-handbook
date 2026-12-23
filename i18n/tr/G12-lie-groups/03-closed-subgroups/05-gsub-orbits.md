@@ -1,14 +1,14 @@
 ---
 title: "Yörüngeler"
 source: content/G12-lie-groups/03-closed-subgroups/05-gsub-orbits.md
-source_hash: "3cba7794"
+source_hash: "5f4b3203"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 G4, geçişli bir etkisi olan bir manifoldun grubun bir bölüm uzayı olduğunun ispatını taslak olarak vermişti (@thm:lgp-homogeneous). @thm:gsub-quotient ile her pürüzsüz etkinin her [[orbit|yörüngesini]] ele alabilir ve o ispatı tamamlayabiliriz.
 
-::: proposition prop:gsub-orbit (Yörüngeler bölüm uzaylarıdır)
+::: proposition prop:gsub-orbit (Yörüngeler bölüm uzaylarıdır) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 Bir $G$ Lie grubu bir $M$ manifoldu üzerinde pürüzsüz olarak etki etsin. $x \in M$'nin yörüngesi $Gx$ ve sabitleyeni $G_x$ olsun ve şunu alalım:
 $$ j \colon G/G_x \to M , \qquad j(gG_x) = gx . $$ {#eq:gsub-orbit-map}
 
@@ -55,7 +55,7 @@ $\mathbb{C}^3$ içindeki bayraklar, boyutu $9 - 3 = 6$ olan bir manifold oluştu
 $\mathbb{R}^3$ içinde bir tam bayrak. (a) Bir $E_2$ düzlemi içinde bir $E_1$ doğrusu. (b) $z = 1$ düzlemiyle kesit, projektif düzlemin bir $\ell$ doğrusu üzerinde bir $p$ noktası verir.
 :::
 
-::: proposition prop:gsub-flag (İki grup, tek bir bayrak manifoldu)
+::: proposition prop:gsub-flag (İki grup, tek bir bayrak manifoldu) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 $B$, $GL(n, \mathbb{C})$ içindeki tersinir üst üçgen matrislerin grubu olsun. $U(n)/T^n \to GL(n, \mathbb{C})/B$, $gT^n \mapsto gB$ dönüşümü bir difeomorfizmadır.
 :::
 

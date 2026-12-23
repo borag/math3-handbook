@@ -1,7 +1,7 @@
 ---
 title: "Baker, Campbell ve Hausdorff'un formülü"
 source: content/G12-lie-groups/02-exponential-map/04-gexp-bch.md
-source_hash: "d0b2b1fa"
+source_hash: "dfe36b1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $|w - 1| < 1$ için yakınsar. $|z| < \ln 2$ için $|e^z - 1| \le e^{|z|} - 1 < 
 $$ \ell(e^z) \cdot \frac{e^z - 1}{z} = 1 . $$ {#eq:gexp-inverse-series}
 Bu, $z$'ye göre yakınsak kuvvet serilerinin bir özdeşliğidir, dolayısıyla normu $\ln 2$'den küçük ise $z$'nin yerindeki bir doğrusal dönüşüm için de geçerlidir. Aynı biçimde $|A| < \ln 2$ ise $\log(e^A) = A$ ve $|W - 1| < 1$ ise $e^{\log W} = W$'dir.
 
-::: theorem thm:gexp-bch-integral (Bir integral olarak çarpım)
+::: theorem thm:gexp-bch-integral (Bir integral olarak çarpım) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 $X, Y \in \mathfrak{g}$ ve $C(|X| + |Y|) < \ln 2$ olsun ve $W(s) = e^{s \operatorname{ad} X} e^{s \operatorname{ad} Y}$ olsun. O zaman $0 \le s \le 1$ için $|W(s) - 1| < 1$'dir ve $\mathfrak{g}$'nin
 $$ X * Y = \int_0^1 \ell\big( W(s) \big) \big( X + e^{s \operatorname{ad} X} Y \big) \, ds $$ {#eq:gexp-bch-integral}
 elemanı $\exp(X * Y) = \exp X \exp Y$ eşitliğini sağlar.
@@ -57,7 +57,7 @@ Metnin yakınsaklığı ispatladığı $(|X|, |Y|)$ normları: $C = 1$ olan bir 
 
 $X$ ve $Y$ harflerinden oluşan bir kelime için, kelimenin parantezi sağa doğru iç içe olsun. Demek ki $[XYX] = [X, [Y, X]]$'tir, tek harfli bir kelime kendi parantezidir ve $[X^p Y^q]$, $p$ tane $X$ harfi ve ardından $q$ tane $Y$ harfi olan kelimeyi temsil eder.
 
-::: theorem thm:gexp-dynkin (Dynkin serisi)
+::: theorem thm:gexp-dynkin (Dynkin serisi) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 $r = C(|X| + |Y|) < \ln 2$ olsun. O zaman
 $$ X * Y = \sum_{k \ge 1} \frac{(-1)^{k - 1}}{k} \sum \frac{[X^{p_1} Y^{q_1} X^{p_2} Y^{q_2} \cdots X^{p_k} Y^{q_k}]}{(p_1 + q_1 + \dots + p_k + q_k) \; p_1! \, q_1! \cdots p_k! \, q_k!} , $$ {#eq:gexp-dynkin}
 burada iç toplam, $p_i + q_i \ge 1$ olan $p_i, q_i \ge 0$ tam sayıları üzerindendir. Seri mutlak yakınsar. $Z_n$, serinin $n$ harfli terimlerinin toplamı olsun. O zaman
@@ -90,7 +90,7 @@ $X * Y$'nin kısmi toplamlarının dereceye göre hatası, logaritmik ölçekte.
 
 Uzun parantezler sıfırsa $\ln 2$ sınırı gerekmez. Bölüm 11 bu durumu kullanır.
 
-::: proposition prop:gexp-nilpotent (Nilpotent Lie cebirleri)
+::: proposition prop:gexp-nilpotent (Nilpotent Lie cebirleri) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 $\mathfrak{g}$ [[nilpotent-lie-algebra|nilpotent bir Lie cebiri]] olsun ve $c + 1$ elemanın bütün $[X_1, [X_2, \dots, [X_c, X_{c + 1}] \dots ]]$ parantezleri $0$ olsun.
 
 1. $n > c$ için $Z_n = 0$'dır, dolayısıyla $X * Y = Z_1 + \dots + Z_c$ polinom bir dönüşümdür ve bütün $X, Y \in \mathfrak{g}$ için $\exp(X * Y) = \exp X \exp Y$'dir.
@@ -110,7 +110,7 @@ Heisenberg cebiri için (@eq:gliea-heisenberg) $c = 2$'dir ve tam olarak $X * Y 
 $G$ ve $H$ iki Lie grubu olsun. $e$'nin $G$ ve $H$ içindeki komşulukları arasında, $gh \in U$ olan bütün $g, h \in U$ için $f(gh) = f(g) f(h)$ koşulunu sağlayan bir $f \colon U \to V$ difeomorfizması varsa $G$ ve $H$'ye **yerel olarak izomorf gruplar** (locally isomorphic groups) denir.
 :::
 
-::: corollary cor:gexp-local-group (Yerel izomorfizma)
+::: corollary cor:gexp-local-group (Yerel izomorfizma) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}
 İki Lie grubu, ancak ve ancak Lie cebirleri izomorf ise yerel olarak izomorftur.
 :::
 

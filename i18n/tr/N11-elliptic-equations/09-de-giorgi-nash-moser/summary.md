@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/09-de-giorgi-nash-moser/summary.md
-source_hash: "91826263"
+source_hash: "90ca7cd7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,5 +31,5 @@ reviewed_by: ""
 | $\operatorname{cap}_A(E)$ | kompakt E kümesinin A matrisi için kapasitesi, E üzerinde en az 1 olan bir fonksiyonun en küçük enerjisi | @sec:edg-green |
 | $p_t(x, y)$ | div(A grad u) operatörünün ısı çekirdeği, p_t(x, y) olarak | @sec:edg-green |
 | $H_{\mathrm{per}}^1$ | her değişkende periyodu 1 olan ve her yuvarın H^1'inde olan fonksiyonlar | @sec:edg-homogenization |
-| $\chi_e$ | bir karışımın bir hücresinde e . y doğrusal fonksiyonunun periyodik düzeltmesi, \chi_e olarak | @sec:edg-homogenization |
+| $\chi_e$ | bir karışımın bir hücresinde $e \cdot y$ doğrusal fonksiyonunun periyodik düzeltmesi | @sec:edg-homogenization |
 | $\bar A$ | periyodik bir A matrisinin homojenleştirilmiş katsayısı | @sec:edg-homogenization |

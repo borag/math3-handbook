@@ -1,7 +1,7 @@
 ---
 title: "Yan küme uzayları"
 source: content/G12-lie-groups/03-closed-subgroups/04-gsub-quotients.md
-source_hash: "3544206b"
+source_hash: "9081ac02"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $G = \mathbb{R}$ ve $H = \mathbb{Q}$ olsun. $\mathbb{R}/\mathbb{Q}$'nun boş olm
 
 ## Teorem
 
-::: theorem thm:gsub-quotient (Bölüm manifoldu)
+::: theorem thm:gsub-quotient (Bölüm manifoldu) {lean="none: Mathlib has no smooth structure on the quotient G/H"}
 $H$, bir $G$ Lie grubunun kapalı bir alt grubu olsun.
 
 1. $G/H$ bir Hausdorff uzayıdır ve $\pi \colon G \to G/H$'yi bir [[submersion|batırma]] yapan yalnız bir pürüzsüz yapısı vardır. Boyutu $\dim G - \dim H$'dir.
@@ -48,7 +48,7 @@ $G = T^2$ ve $H = L_{2/3}$ için bir dilim. (a) $\exp V$ dilimi kalın doğru pa
 
 ## Bölüm grupları
 
-::: corollary cor:gsub-quotient-group (Bölüm grupları ve homomorfizmalar)
+::: corollary cor:gsub-quotient-group (Bölüm grupları ve homomorfizmalar) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 $G$ bir Lie grubu ve $N$ kapalı bir normal alt grup olsun.
 
 1. $G/N$ bir Lie grubudur. $N$'nin $\mathfrak{n}$ Lie cebiri $\mathfrak{g}$'nin bir idealidir ve $G/N$'nin Lie cebiri $\mathfrak{g}/\mathfrak{n}$'dir.

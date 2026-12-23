@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlanmış kökler"
 source: content/G12-lie-groups/11-noncompact-groups/04-ncss-restricted.md
-source_hash: "1c47b638"
+source_hash: "08b8b35b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\mathfrak{a}$, $\mathfrak{p}$'nin maksimal değişmeli bir alt uzayı olsun. $\
 Burada $\mathfrak{a}$, izi $0$ olan $H = \operatorname{diag}(t_1, \dots, t_n)$ köşegen matrislerinin uzayıdır. $[H, E_{ij}] = (t_i - t_j)E_{ij}$ olduğundan kısıtlanmış kökler, $i \ne j$ için, hepsinin katlılığı $1$ olan $t_i - t_j$'lerdir. $A_{n - 1}$ sistemini oluştururlar. $SL(n, \mathbb{C})$ için $\mathfrak{a}$ uzayı aynıdır, ama $E_{ij}$ ve $iE_{ij}$, $\mathfrak{g}_\alpha$'yı $\mathbb{R}$ üzerinde gerer, dolayısıyla $m_\alpha = 2$'dir.
 :::
 
-::: lemma lem:ncss-root-spaces (Ayrışım)
+::: lemma lem:ncss-root-spaces (Ayrışım) {lean="none: the proof is long and is left to a later pass"}
 1. $\mathfrak{g} = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha$, $\kappa_\theta$'ya göre ortogonal bir toplamdır ve $\Phi$ sonludur ve $\mathfrak{a}^*$'ı gerer.
 2. $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] \subseteq \mathfrak{g}_{\alpha + \beta}$ ve $\theta\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$'dır.
 3. $\mathfrak{g}_0 = \mathfrak{m} \oplus \mathfrak{a}$'dır; burada $\mathfrak{m} = \{U \in \mathfrak{k} : [U, \mathfrak{a}] = 0\}$'dır.
@@ -37,7 +37,7 @@ Burada $\mathfrak{a}$, izi $0$ olan $H = \operatorname{diag}(t_1, \dots, t_n)$ k
 
 Simetrik bir matris bir dönmeyle köşegenleştirilebilir. Böyle bir dönmeyi bir maksimumla buluyoruz. Lemmadaki sabit tutulan $Z$ elemanı ileride bize yardım edecektir.
 
-::: lemma lem:ncss-maximum (Bir uzayı ötekine taşımak)
+::: lemma lem:ncss-maximum (Bir uzayı ötekine taşımak) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $\mathfrak{a}$ ve $\mathfrak{b}$, $\mathfrak{p}$'nin maksimal değişmeli alt uzayları ve $Z \in \mathfrak{a} \cap \mathfrak{b}$ olsun. $\operatorname{Ad}(k)Z = Z$ ve $\operatorname{Ad}(k)\mathfrak{b} = \mathfrak{a}$ olan bir $k \in K$ vardır.
 :::
 
@@ -45,7 +45,7 @@ $\mathfrak{a}$ ve $\mathfrak{b}$, $\mathfrak{p}$'nin maksimal değişmeli alt uz
 $H \in \mathfrak{a}$ ve $B \in \mathfrak{b}$ düzenli olsun. $\operatorname{Ad}(K) = K_1$ kompakt olduğundan $L = \{l \in \operatorname{Ad}(K) : lZ = Z\}$ grubu kompakttır. $l$, $l \mapsto \kappa(lB, H)$'nin $L$ üzerindeki maksimumunu aldığı bir nokta ve $Y = lB \in \mathfrak{p}$ olsun. $[U, Z] = 0$ olan $U \in \mathfrak{k}$ için $\kappa(e^{t\operatorname{ad} U}Y, H)$'nin $t = 0$'daki türevi $\kappa([U, Y], H) = \kappa(U, [Y, H]) = 0$'dır. Şimdi $[Y, H]$, $\mathfrak{k}$'dedir. $Y$ ve $H$, $Z$ ile değişmeli olduğundan $[Y, H]$ de $Z$ ile değişmelidir. Demek ki $U = [Y, H]$ alabiliriz ve $\kappa$, $\mathfrak{k}$ üzerinde negatif tanımlı olduğundan $U = 0$'dır. @lem:ncss-root-spaces gereğince $Y \in \mathfrak{a}$'dır. $\mathfrak{p}$'nin $Y$ ile değişmeli olan elemanları $l\mathfrak{b}$'nin elemanlarıdır, dolayısıyla $\mathfrak{a} \subseteq l\mathfrak{b}$'dir. $\mathfrak{a}$ maksimal olduğundan $\mathfrak{a} = l\mathfrak{b}$'dir.
 :::
 
-::: theorem thm:ncss-a-conjugate (Maksimal değişmeli alt uzaylar eşleniktir)
+::: theorem thm:ncss-a-conjugate (Maksimal değişmeli alt uzaylar eşleniktir) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 1. $\mathfrak{a}$ ve $\mathfrak{b}$, $\mathfrak{p}$'nin maksimal değişmeli alt uzayları ise bir $k \in K$ için $\mathfrak{a} = \operatorname{Ad}(k)\mathfrak{b}$'dir.
 2. Her $X \in \mathfrak{p}$ için $\operatorname{Ad}(k)X \in \mathfrak{a}$ olan bir $k \in K$ vardır.
 :::
@@ -64,7 +64,7 @@ $\dim\mathfrak{a}$ sayısına $\mathfrak{g}$'nin ve $G$'nin **gerçek rank**ı (
 
 $\kappa$ formu $\mathfrak{a}$ üzerinde bir iç çarpımdır. $\alpha \in \mathfrak{a}^*$ için $H_\alpha \in \mathfrak{a}$, $\kappa(H, H_\alpha) = \alpha(H)$ olan vektör ve $(\alpha, \beta) = \kappa(H_\alpha, H_\beta)$ olsun. $s_\alpha$ yansıması $\mathfrak{a}$ üzerinde $s_\alpha(H) = H - \alpha(H)\frac{2H_\alpha}{(\alpha, \alpha)}$'dır ve $\mathfrak{a}^*$ üzerinde de aynı biçimde etki eder. $W$, $\alpha \in \Phi$ olan $s_\alpha$'ların ürettiği grup olsun. $N_K(\mathfrak{a})$ ve $Z_K(\mathfrak{a})$, sırasıyla, $\operatorname{Ad}(k)$'si $\mathfrak{a}$ uzayını koruyan ve $\mathfrak{a}$'nın her noktasını sabit bırakan $k \in K$'lerin grupları olsun.
 
-::: theorem thm:ncss-restricted-system (Kısıtlanmış kök sistemi)
+::: theorem thm:ncss-restricted-system (Kısıtlanmış kök sistemi) {lean="none: Mathlib has root systems, but not the restricted root system of a real semisimple Lie algebra"}
 $\mathfrak{a} \ne 0$ olsun.
 
 1. $\alpha, \beta \in \Phi$ için $2(\beta, \alpha)/(\alpha, \alpha)$ sayısı bir tam sayıdır, $s_\alpha\Phi = \Phi$ ve $m_{s_\alpha\beta} = m_\beta$'dır. Bir $c$ sayısı için $c\alpha \in \Phi$ ise $c \in \{\pm\frac12, \pm1, \pm2\}$'dir.
@@ -86,7 +86,7 @@ $\mathfrak{a} \ne 0$ olsun.
 *Simit.* $\mathfrak{u} = \mathfrak{k} \oplus i\mathfrak{p}$ uzayı, $\mathfrak{g}_{\mathbb{C}}$'de gerçek bir Lie cebiridir ve $\kappa$ onun üzerinde negatif tanımlıdır. $U$, $\operatorname{Aut}(\mathfrak{u})$'nun birim bileşeni olsun. Bir ortogonal grubun kapalı bir alt grubudur, dolayısıyla kompakttır ve Lie cebiri $\operatorname{ad}\mathfrak{u}$'dur. Bağlantılı $\operatorname{Ad}(K)$ grubu $\mathfrak{g}_{\mathbb{C}}$ üzerinde etki eder ve $\mathfrak{u}$'yu korur, dolayısıyla $\mathfrak{u}$ üzerinde $U$'nun elemanlarıyla etki eder. $\{e^{t\operatorname{ad} iH_0}\}$ grubunun $U$'daki $S$ kapanışı bir simittir ve $\operatorname{Ad}(k)$ onunla değişmelidir. @thm:mtor-centralizer gereğince $Z_U(S)$ merkezleyeni bağlantılıdır. Lie cebiri, $[H_0, X] = 0$ olan bütün $X \in \mathfrak{u}$'ların uzayının $\operatorname{ad}$ altındaki görüntüsüdür. $H_0$ düzenli olduğundan bu uzay $\mathfrak{m} \oplus i\mathfrak{a}$'dır ve $\mathfrak{a}$ ile değişmelidir. Demek ki $Z_U(S)$'nin her elemanı $i\mathfrak{a}$'nın her noktasını sabit bırakır. Özel olarak $w = 1$'dir.
 :::
 
-::: corollary cor:ncss-orbits ($\mathfrak{a}$'da yörüngeler)
+::: corollary cor:ncss-orbits ($\mathfrak{a}$'da yörüngeler) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
 $H, H' \in \mathfrak{a}$ ve $k \in K$ ile $H' = \operatorname{Ad}(k)H$ ise bir $w \in W$ için $H' = wH$'dir.
 :::
 

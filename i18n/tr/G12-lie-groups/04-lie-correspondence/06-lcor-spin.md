@@ -1,7 +1,7 @@
 ---
 title: "Spin grupları ve küçük boyutlu gruplar"
 source: content/G12-lie-groups/04-lie-correspondence/06-lcor-spin.md
-source_hash: "06c049bb"
+source_hash: "8f8651d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $n \ge 3$ olsun. $\mathrm{Spin}(n)$ **spin grubu** (spin group), $SO(n)$'nin evr
 
 Bu grup kompakttır, çünkü düzgün örtülen her kompakt kümenin iki kopyasıyla örtülür ve böyle sonlu sayıda küme $SO(n)$'yi örter. Boyutu $n(n - 1)/2$'dir ve $SO(n)$ üzerinde izomorfizma farkıyla biriciktir. $\mathrm{Spin}(n) \to SO(n)$'nin çekirdeği iki elemanlı bir merkezî alt gruptur. $n \le 6$ için spin grubu Bölüm 1'in klasik gruplarından biridir, $n = 4$ için ise ikisinin çarpımıdır.
 
-::: theorem thm:lcor-low-rank (Küçük boyutta örtüler)
+::: theorem thm:lcor-low-rank (Küçük boyutta örtüler) {lean="none: the proof is long and is left to a later pass"}
 Aşağıdaki dönüşümler, sağdaki grup üzerine Lie grubu homomorfizmalarıdır ve her çekirdeğin iki elemanı vardır.
 
 1. $SU(2) \to SO(3)$; burada $q$, sanal kuaterniyonlar üzerinde $v \mapsto qv\bar q$ ile etki eder.

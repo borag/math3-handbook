@@ -1,14 +1,14 @@
 ---
 title: "Koordinatlar"
 source: content/G12-lie-groups/02-exponential-map/05-gexp-coordinates.md
-source_hash: "ce3ad34c"
+source_hash: "8b1a1357"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Üstel dönüşüm, $G$'nin çarpıma uyan haritalarını verir. $\mathfrak{g}$'nin bir $E_1, \dots, E_n$ tabanında $(x_1, \dots, x_n)$ sayılarına, $\exp(x_1 E_1 + \dots + x_n E_n)$'nin **birinci tür koordinatlar**ı (coordinates of the first kind) ve $\exp(x_1 E_1) \exp(x_2 E_2) \cdots \exp(x_n E_n)$'nin **ikinci tür koordinatlar**ı (coordinates of the second kind) denir. Genel olarak ikisi de yalnızca $e$'nin yakınında koordinattır.
 
-::: proposition prop:gexp-coordinates (Birinci ve ikinci tür koordinatlar)
+::: proposition prop:gexp-coordinates (Birinci ve ikinci tür koordinatlar) {lean="none: Mathlib has no exponential map of a Lie group"}
 Vektör uzayı olarak $\mathfrak{g} = V_1 \oplus \dots \oplus V_k$ olsun. O zaman $X_i \in V_i$ olmak üzere $\Psi(X_1 + \dots + X_k) = \exp X_1 \exp X_2 \cdots \exp X_k$ dönüşümü, $0$'ın bir komşuluğundan $e$'nin bir komşuluğu üzerine bir difeomorfizmadır. $k = 1$ durumu birinci tür koordinatları, $k = n$ ikinci tür olanları verir.
 :::
 
@@ -27,7 +27,7 @@ $$ \exp(xX) \exp(yY) \exp(zZ) = \exp\big( xX + yY + (z + \tfrac{1}{2} xy) Z \big
 
 $\mathbb{R}^m$ ve $\mathbb{R}^n$'nin açık kümeleri arasındaki bir dönüşüm, her noktanın yakınında bileşenleri koordinatlara göre yakınsak kuvvet serileri ise gerçek [[analytic-function|analitiktir]]. Analitik dönüşümlerin toplamları, çarpımları ve bileşkeleri analitiktir; ters fonksiyon teoremindeki yerel ters de öyledir. $(X, Y) \mapsto X * Y$ dönüşümü $(0, 0)$'ın yakınında analitiktir. Bunu görmek için, bütün yapı sabitlerinin yerine mutlak değerleri konmuş parantezler için $C = 1$ işe yarayacak kadar büyük bir $K$ ile $|\sum x_i E_i| = K \sum |x_i|$ normunu alın. O zaman @thm:gexp-dynkin ispatı, $X$ ve $Y$'nin koordinatlarındaki bütün tek terimlilerin mutlak değerlerinin toplamını da sınırlar.
 
-::: proposition prop:gexp-analytic (Analitik yapı)
+::: proposition prop:gexp-analytic (Analitik yapı) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}
 $\mathfrak{g}$ içinde $0$ çevresinde öyle bir $B$ yuvarı vardır ki, $g \in G$ olmak üzere $g \exp B$ kümeleri üzerindeki $g \exp X \mapsto X$ haritalarının harita değişimleri analitiktir. Bu haritalarda $G$'nin çarpımı ve tersi analitiktir, Lie gruplarının her homomorfizması da öyledir.
 :::
 

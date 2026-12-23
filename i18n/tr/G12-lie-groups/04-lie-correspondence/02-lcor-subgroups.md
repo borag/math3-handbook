@@ -1,7 +1,7 @@
 ---
 title: "Alt cebirler ve bağlantılı alt gruplar"
 source: content/G12-lie-groups/04-lie-correspondence/02-lcor-subgroups.md
-source_hash: "405457b5"
+source_hash: "51bfcd63"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir integral manifoldu, yoğun doğrunun yaptığı gibi, bir noktanın yakını
 (a) İntegral manifoldlarının yatay olduğu bir harita. $S \cap U$ kümesi, farklı yüksekliklerdeki sayılabilir çoklukta parçadan oluşur. Değerleri $S$ içinde olan sürekli bir eğri bir tek parçada kalır, çünkü yüksekliği yalnızca sayılabilir çoklukta değer alır. (b) Sekiz şekli daldırılmış bir doğrudur, ama bir distribüsyonun integral manifoldu değildir: kesişme noktasındaki iki dalın teğetleri farklıdır. Kesikli yol düzlemde pürüzsüzdür. Doğruda ise sağ uçtan dışarı çıkar, bir an için $0$'da olur ve sol uçtan geri gelir.
 :::
 
-::: lemma lem:lcor-leaf (Bir integral manifoldunun içine dönüşümler)
+::: lemma lem:lcor-leaf (Bir integral manifoldunun içine dönüşümler) {lean="none: Mathlib has no integral manifolds of a distribution"}
 $M$ bir manifold, $\mathcal{D}$, $M$ üzerinde involütif bir distribüsyon ve $S$, $\mathcal{D}$'nin bir integral manifoldu olsun. $f \colon P \to M$, bir $P$ manifoldundan, $f(P) \subseteq S$ olan pürüzsüz bir dönüşüm olsun. O zaman $f$, $P$'den $S$'ye bir dönüşüm olarak pürüzsüzdür.
 :::
 
@@ -38,7 +38,7 @@ Lemma genel olarak daldırılmış altmanifoldlar için yanlıştır. @fig:lcor-
 
 ## Bir alt cebirin alt grubu
 
-::: theorem thm:lcor-subgroup (Alt cebirler ve bağlantılı Lie alt grupları)
+::: theorem thm:lcor-subgroup (Alt cebirler ve bağlantılı Lie alt grupları) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 $G$, Lie cebiri $\mathfrak{g}$ olan bir Lie grubu, $\mathfrak{h} \subseteq \mathfrak{g}$ bir alt cebir ve $H$, $G$'nin $\exp \mathfrak{h}$ ile üretilen alt grubu olsun.
 
 1. $H$'nin, onu $G$'nin, Lie cebiri $\mathfrak{h}$ olan bağlantılı bir Lie alt grubu yapan bir topolojisi ve bir pürüzsüz yapısı vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Sol Haar ölçüsü"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "e59d9270"
+source_hash: "a1fe573f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $ax + b$ dönüşümlerinin yarı düzleminde $Q$ kutusunun sol ötelemeleri. He
 
 $n$ dereceli, sıfırı olmayan bir form, yönlendirilmiş bir manifold üzerinde de yönlendirmesi olmayan bir manifold üzerinde de pozitif bir ölçü verir.
 
-::: lemma lem:lhaa-density (Bir formun ölçüsü)
+::: lemma lem:lhaa-density (Bir formun ölçüsü) {lean="none: Mathlib has no measure of a differential form on a manifold"}
 $M$, boyutu $n$ olan bir manifold ve $\omega$, $M$ üzerinde hiçbir yerde $0$ olmayan bir $n$-form olsun.
 
 1. $M$ üzerinde öyle yalnız bir $|\omega|$ Borel ölçüsü vardır ki $\omega = h \, dx^1 \wedge \dots \wedge dx^n$ olan her $x \colon U \to \mathbb{R}^n$ haritası ve her $A \subseteq U$ Borel kümesi için şu geçerlidir:

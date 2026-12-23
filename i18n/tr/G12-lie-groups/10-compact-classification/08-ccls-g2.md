@@ -1,7 +1,7 @@
 ---
 title: "Oktonyonlar ve G2 grubu"
 source: content/G12-lie-groups/10-compact-classification/08-ccls-g2.md
-source_hash: "fb2a4445"
+source_hash: "3e68d9a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Ortogonal sanal $x$ ve $y$ için bu $x(yz) = -y(xz)$'dir ve $z = 1$, $xy = -yx$ 
 
 $\mathbb{O}$'nun bir otomorfizması, $g(xy) = g(x)g(y)$ olan birebir örten gerçek doğrusal bir $g$ dönüşümüdür. Bunlardan kaç tane vardır? Ortonormal sanal $u$, $v$, $w$ oktonyonları, $w$ ayrıca $uv$'ye de ortogonalse bir temel üçlü oluşturur. Örneğin $(e_1, e_2, e_4)$ böyle bir üçlüdür.
 
-::: lemma lem:ccls-basic-triples (Temel üçlüler)
+::: lemma lem:ccls-basic-triples (Temel üçlüler) {lean="none: the proof is long and is left to a later pass"}
 Her $(u, v, w)$ temel üçlüsü için $\mathbb{O}$'nun $g(e_1) = u$, $g(e_2) = v$ ve $g(e_4) = w$ olan tam olarak bir $g$ otomorfizması vardır.
 :::
 
@@ -62,7 +62,7 @@ $e_1, e_2, e_4$'ün çarpımları bütün birimleri verir, dolayısıyla en çok
 
 Demek ki grup, temel üçlülerin kümesi kadar büyüktür. Boyutunu sayabiliriz: $u$ bir $S^6$ küresinde, sonra $v$ bir $S^5$ küresinde ve $w$ bir $S^3$ küresinde bulunur. Bu, $6 + 5 + 3 = 14$ verir.
 
-::: theorem thm:ccls-g2 ($G_2$ grubu)
+::: theorem thm:ccls-g2 ($G_2$ grubu) {lean="none: the statement uses the Lie group structure of the automorphism group of the octonions, which this library has not defined yet"}
 $\operatorname{Aut}(\mathbb{O})$ grubu, boyutu $14$ ve merkezi aşikâr olan kompakt, bağlantılı ve basit bağlantılı bir Lie grubudur. Kök sisteminin tipi $G_2$'dir. Sanal oktonyonların $S^6$ birim küresi üzerinde geçişli olarak etki eder ve $S^6$'nın bir noktasını sabit bırakan alt grup $SU(3)$'e izomorftur.
 :::
 

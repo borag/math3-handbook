@@ -1,7 +1,7 @@
 ---
 title: "Bir yükseltmenin hesaplanması"
 source: content/G12-lie-groups/04-lie-correspondence/09-lcor-computing.md
-source_hash: "60cf0fe6"
+source_hash: "238f061a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Girdi: her $A_{k-1}^TA_k$'nin izi $-1$'den büyük olacak biçimde $A_0 = I, A_1
 3. $q_0, \dots, q_m$'yi döndürün.
 :::
 
-::: proposition prop:lcor-lift-correct (Algoritma yükseltmeyi verir)
+::: proposition prop:lcor-lift-correct (Algoritma yükseltmeyi verir) {lean="none: the statement uses the covering map from SU(2) onto SO(3), which this library has not defined yet"}
 $A \colon [0, 1] \to SO(3)$, $A(0) = I$ olan sürekli bir yol olsun ve $\tilde A$, onun $1$'den başlayan, $SU(2)$'ye yükseltmesi olsun. $0 = t_0 < \dots < t_m = 1$, $t_{k-1} \le t \le t_k$ ve her $k$ için $\operatorname{tr}(A(t_{k-1})^TA(t)) > -1$ olacak biçimde olsun. O zaman $A_k = A(t_k)$ ile @alg:lcor-lift, $q_k = \tilde A(t_k)$ verir. Her yol için böyle bir alt bölüntü vardır.
 :::
 

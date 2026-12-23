@@ -1,7 +1,7 @@
 ---
 title: "Matris katsayıları"
 source: content/G12-lie-groups/07-peter-weyl-theorem/02-pewe-orthogonality.md
-source_hash: "07113394"
+source_hash: "733ee2e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ fonksiyonuna bir **temsilin matris katsayısı** (matrix coefficient of a repres
 
 $e_1, \dots, e_d$, $V$'nin bir ortonormal tabanı ise $\varphi_{e_i, e_j}(g) = \langle e_i, ge_j \rangle$, $g$'nin matrisinin $(i, j)$ elemanıdır. Bu $d^2$ eleman $\mathcal{M}(V)$'yi gerer. Aynı biçimde $\mathcal{M}(V)$, $\ell$ doğrusal form olmak üzere $g \mapsto \ell(gw)$ fonksiyonlarının germesidir. Demek ki iç çarpıma bağlı değildir ve $V \cong V'$ ise $\mathcal{M}(V) = \mathcal{M}(V')$'dür.
 
-::: proposition prop:pewe-algebra (Temsil fonksiyonları)
+::: proposition prop:pewe-algebra (Temsil fonksiyonları) {lean="none: this library has matrix coefficients, but not the algebra that they span"}
 $\mathcal{R}(G)$, sürekli fonksiyonların bir cebiridir. Sabitleri içerir ve $f$ ile birlikte $\bar f$'yi, $a \in G$ için $f(ag)$ ve $f(ga)$'yı ve $f(g^{-1})$'i içerir. Her $f \in \mathcal{R}(G)$, tek bir temsilin tek bir $\langle v, gw \rangle$ matris katsayısıdır.
 :::
 
@@ -46,7 +46,7 @@ $S^1$ değişmelidir, dolayısıyla Schur lemması gereğince her $g$, indirgene
 
 $L^2(G)$ üzerinde $\langle f, h \rangle = \int_G \overline{f(g)}\,h(g) \, dg$ iç çarpımını, $\lVert f \rVert$ normuyla birlikte kullanırız. Sürekli bir fonksiyonun maksimum normu $\lVert f \rVert_\infty$'dur ve $\lVert f \rVert \le \lVert f \rVert_\infty$'dur.
 
-::: theorem thm:pewe-orthogonality (Matris katsayılarının ortogonalliği)
+::: theorem thm:pewe-orthogonality (Matris katsayılarının ortogonalliği) {lean="none: this library has matrix coefficients, but not their orthogonality"}
 $V$ ve $V'$, kompakt bir $G$ grubunun indirgenemez temsilleri olsun.
 
 1. $V \not\cong V'$ ise $\mathcal{M}(V)$ ve $\mathcal{M}(V')$, $L^2(G)$'de ortogonaldir.
@@ -72,7 +72,7 @@ $V$'nin karakteri, @def:sutw-character tanımındaki gibi, $\chi_V(g) = \operato
 
 $\widehat G$, $G$'nin indirgenemez temsillerinin izomorfizma sınıflarının kümesi olsun. Her sınıftan bir temsil seçeriz. $V \in \widehat G$ üzerinden bir toplam, bu temsiller üzerinden bir toplamdır.
 
-::: corollary cor:pewe-characters (Karakterler)
+::: corollary cor:pewe-characters (Karakterler) {lean="none: Mathlib has the orthogonality of characters only for finite groups"}
 $G$ kompakt bir grup olsun.
 
 1. $\widehat G$'de $\langle \chi_V, \chi_{V'} \rangle$, $V = V'$ için $1$, $V \ne V'$ için $0$'dır.

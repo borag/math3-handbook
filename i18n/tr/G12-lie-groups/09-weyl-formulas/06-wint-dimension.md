@@ -1,14 +1,14 @@
 ---
 title: "Weyl boyut formülü"
 source: content/G12-lie-groups/09-weyl-formulas/06-wint-dimension.md
-source_hash: "8365a79d"
+source_hash: "3e6a3452"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $V(\lambda)$'nın boyutu $\chi_\lambda(e)$'dir. Ama $e$'de karakter formülündeki oran $\frac00$'dır. Bu nedenle $e$'ye düzenli elemanlardan oluşan bir eğri boyunca gideriz.
 
-::: corollary cor:wint-dimension (Weyl boyut formülü)
+::: corollary cor:wint-dimension (Weyl boyut formülü) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 $\lambda \in X^*(T)$ baskın olsun. $i\mathfrak{t}^*$ üzerinde $W$'nin koruduğu her iç çarpım için
 $$ d_{V(\lambda)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho, \alpha)}{(\rho, \alpha)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho)(\alpha^\vee)}{\rho(\alpha^\vee)} . $$ {#eq:wint-dimension}
 :::

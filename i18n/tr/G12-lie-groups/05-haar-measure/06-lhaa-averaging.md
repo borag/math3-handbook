@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bir grup üzerinde ortalamalar"
 source: content/G12-lie-groups/05-haar-measure/06-lhaa-averaging.md
-source_hash: "46b21fc0"
+source_hash: "6bc8b7f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Kompakt bir grubun toplam kütlesi $1$ olan bir Haar ölçüsü vardır ve bu ö
 
 $V$ sonlu boyutlu bir gerçek ya da karmaşık vektör uzayı, $\rho \colon G \to GL(V)$ de sürekli bir homomorfizma olsun. @thm:gexp-continuous-smooth gereğince pürüzsüzdür. Buna $G$'nin $V$ üzerinde bir temsili deriz. Bir $W$ alt uzayı, bütün $g \in G$ için $\rho(g)W \subseteq W$ ise değişmezdir. Değerleri $V$'de olan sürekli bir fonksiyonun integrali her koordinatta ayrı alınır. Karmaşık durumda bir iç çarpım Hermitseldir.
 
-::: theorem thm:lhaa-averaging (Değişmez iç çarpım)
+::: theorem thm:lhaa-averaging (Değişmez iç çarpım) {lean="none: the proof is long and is left to a later pass"}
 $\rho$, kompakt bir $G$ Lie grubunun $V$ üzerinde bir temsili olsun. O zaman $V$ üzerinde şunu sağlayan bir [[inner-product|iç çarpım]] vardır:
 $$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{şunların hepsi için: } g \in G , \; v, w \in V . $$
 :::
@@ -21,7 +21,7 @@ $$ \langle v, w \rangle = \int_G \big( \rho(x)v, \rho(x)w \big) \, dx . $$ {#eq:
 İntegrali alınan fonksiyon, kompakt $G$ kümesi üzerinde süreklidir. İntegral $(\ ,\ )$ ile aynı yerlerde doğrusaldır ve $v \ne 0$ için $\langle v, v \rangle$'nin integrali alınan fonksiyonu her yerde pozitiftir, dolayısıyla $\langle v, v \rangle > 0$'dır. $v, w$ yerine $\rho(g)v, \rho(g)w$ koyarsak $\rho(x)$ yerine $\rho(xg)$ gelir. $\mu_G$ sağ değişmez olduğundan integral aynı kalır.
 :::
 
-::: corollary cor:lhaa-complete-reducibility (Tam indirgenebilirlik)
+::: corollary cor:lhaa-complete-reducibility (Tam indirgenebilirlik) {lean="none: the proof needs the invariant scalar product, which this library has not stated yet"}
 $\rho$, kompakt bir Lie grubunun $V$ üzerinde bir temsili olsun. Her $W$ değişmez alt uzayının değişmez bir tümleyeni vardır. Demek ki $V$, indirgenemez değişmez alt uzayların bir direkt toplamıdır; indirgenemez olmaları, $0$ olmamaları ve $0$ ile kendileri dışında hiçbir değişmez alt uzay içermemeleri demektir.
 :::
 
@@ -31,7 +31,7 @@ $W^\perp$, değişmez bir iç çarpıma göre dik tümleyen olsun. $w' \in W^\pe
 
 Kompakt olmayan $\mathbb{R}$ grubu için bu yanlıştır. $t \mapsto \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$ temsilinde $\mathbb{R}\mathbf{e}_1$ doğrusu değişmezdir ve değişmez bir tümleyeni yoktur.
 
-::: proposition prop:lhaa-orthogonal (Kompakt matris grupları)
+::: proposition prop:lhaa-orthogonal (Kompakt matris grupları) {lean="none: the proof needs the invariant scalar product, which this library has not stated yet"}
 $K$, $GL(n, \mathbb{R})$'nin kompakt bir alt grubu olsun. O zaman $AKA^{-1} \subseteq O(n)$ olan bir $A \in GL(n, \mathbb{R})$ vardır. $GL(n, \mathbb{C})$'nin kompakt bir alt grubu, $U(n)$'nin bir alt grubuna eşleniktir.
 :::
 
@@ -63,7 +63,7 @@ $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{şunları
 
 Böyle bir iç çarpıma, @def:kill-invariant tanımında olduğu gibi, değişmez denir. Koşul, her $\operatorname{ad} X$'in çarpık simetrik olduğunu söyler.
 
-::: theorem thm:lhaa-compact-algebra (Kompakt Lie cebirleri)
+::: theorem thm:lhaa-compact-algebra (Kompakt Lie cebirleri) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 $\mathfrak{g}$ sonlu boyutlu bir gerçek Lie cebiri olsun. Şunlar denktir:
 
 1. $\mathfrak{g}$ kompakt bir Lie cebiridir.

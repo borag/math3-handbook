@@ -1,7 +1,7 @@
 ---
 title: "Temel grup ve merkez"
 source: content/G12-lie-groups/10-compact-classification/03-ccls-pi1-center.md
-source_hash: "467dcba4"
+source_hash: "52376010"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir eş kökün ilmeği neden büzülür. Solda: $i\mathfrak{t}$'de $0$'dan $\al
 
 ## Basit bağlantılı bir grubun eş kök kafesi
 
-::: lemma lem:ccls-simply-connected-lattice (Basit bağlantılı bir grubun eş karakterleri)
+::: lemma lem:ccls-simply-connected-lattice (Basit bağlantılı bir grubun eş karakterleri) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 $\widetilde S$, $T$ maksimal simidi olan kompakt, basit bağlantılı bir Lie grubu, $\{\alpha_1, \dots, \alpha_\ell\}$ de $\Phi$'nin bir tabanı olsun. O zaman $X_*(T) = \mathbb{Z}\Phi^\vee$'dir ve $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ bu kafesin bir tabanıdır.
 :::
 
@@ -26,7 +26,7 @@ $\mathfrak{s}$, $\widetilde S$'nin Lie cebiri olsun. Grup @cor:ccls-semisimple g
 
 ## Temel grup
 
-::: theorem thm:ccls-fundamental-group (Eş köklerden temel grup)
+::: theorem thm:ccls-fundamental-group (Eş köklerden temel grup) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 $T$, bir $G$ kompakt bağlantılı Lie grubunun maksimal simidi olsun. $H \mapsto [\ell_H]$ dönüşümü $X_*(T)$'den $\pi_1(G, e)$ üzerine bir homomorfizmadır ve çekirdeği $\mathbb{Z}\Phi^\vee$'dir. Demek ki
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee . $$ {#eq:ccls-pi1}
 :::
@@ -41,7 +41,7 @@ $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ olsun ve $p \colon \widetilde 
 *Örtenlik.* $\ker q$'nun bir elemanı $\widehat G$'de merkezîdir. $\widehat G$'nin merkezi $\mathfrak{z} \times Z(\widetilde S)$'dir ve @cor:mtor-center gereğince $Z(\widetilde S) \subseteq T_S$'dir. Demek ki $\ker q$'nun her elemanı, bir $H \in i\mathfrak{t}$ ile $\widehat{\exp}(2\pi iH)$'dir. $q$ onu $e$'ye götürdüğünden $G$'de $\exp(2\pi iH) = e$'dir, dolayısıyla $H \in X_*(T)$'dir.
 :::
 
-::: corollary cor:ccls-simply-connected (Basit bağlantılı gruplar)
+::: corollary cor:ccls-simply-connected (Basit bağlantılı gruplar) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 Bir $G$ kompakt bağlantılı Lie grubu, ancak ve ancak $X_*(T) = \mathbb{Z}\Phi^\vee$ ise basit bağlantılıdır; ayrıca ancak ve ancak $G$ yarı basit ve $X^*(T) = P$ ise basit bağlantılıdır.
 :::
 
@@ -65,7 +65,7 @@ Bunlar, @thm:gsub-pi1-classical teoreminin, kürelerden ve tam dizilerden gelen 
 
 $P^\vee = \{H \in i\mathfrak{t} : \alpha(H) \in \mathbb{Z} \text{ şunların her biri için: } \alpha \in \Phi\}$ olsun. $G$ yarı basit ise bu, $\mathbb{Z}\Phi$'nin dual kafesidir.
 
-::: theorem thm:ccls-center (Köklerden merkez)
+::: theorem thm:ccls-center (Köklerden merkez) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $T$, bir $G$ kompakt bağlantılı Lie grubunun maksimal simidi olsun.
 
 1. $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$'dir ve $H \mapsto \exp(2\pi iH)$ bir $P^\vee/X_*(T) \cong Z(G)$ izomorfizması verir.
@@ -83,7 +83,7 @@ $T$, bir $G$ kompakt bağlantılı Lie grubunun maksimal simidi olsun.
 
 En büyük kafes olan $L = P$, $\widetilde S$'yi, en küçük kafes olan $L = \mathbb{Z}\Phi$ ise merkezi aşikâr olan $\widetilde S/Z(\widetilde S)$'yi verir. @prop:ccls-four-groups önermesinin gösterdiği gibi, farklı kafesler izomorf gruplar verebilir.
 
-::: proposition prop:ccls-centers (Basit bağlantılı grupların merkezleri)
+::: proposition prop:ccls-centers (Basit bağlantılı grupların merkezleri) {lean="none: the proof is long and is left to a later pass"}
 $\Phi$ indirgenemez olsun. $P/\mathbb{Z}\Phi$ grubu $A_n$ tipi için mertebesi $n + 1$ olan devirli gruptur, $B_n$ ve $C_n$ için mertebesi $2$'dir. $D_n$ için, $n$ tek sayı ise $\mathbb{Z}/4$, $n$ çift sayı ise $\mathbb{Z}/2 \times \mathbb{Z}/2$'dir. Mertebesi $E_6$ için $3$, $E_7$ için $2$'dir; $E_8$, $F_4$ ve $G_2$ için grup aşikârdır.
 :::
 

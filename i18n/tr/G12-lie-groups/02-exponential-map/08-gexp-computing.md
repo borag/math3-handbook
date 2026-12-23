@@ -1,14 +1,14 @@
 ---
 title: "Parantezlerle hesaplama"
 source: content/G12-lie-groups/02-exponential-map/08-gexp-computing.md
-source_hash: "a5c1682c"
+source_hash: "709700fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Dynkin serisindeki kelimelerin sayısı dereceyle birlikte hızla büyür. Derece üzerinde bir özyineleme çok daha az parantez gerektirir.
 
-::: proposition prop:gexp-recursion (Kısımlar için bir özyineleme)
+::: proposition prop:gexp-recursion (Kısımlar için bir özyineleme) {lean="none: the statement uses the parts of the Baker, Campbell and Hausdorff series, which this library has not defined yet"}
 $\kappa(z) = \frac{z}{2} \coth \frac{z}{2} = \sum_{p \ge 0} b_{2p} z^{2p} = 1 + \frac{z^2}{12} - \frac{z^4}{720} + \frac{z^6}{30240} - \cdots$ olsun. $Z(s) = (sX) * (sY)$ eğrisi, küçük $s$ için şu denklemi çözer:
 $$ Z' = \kappa(\operatorname{ad} Z)(X + Y) + \tfrac{1}{2} [X - Y, Z] , \qquad Z(0) = 0 . $$ {#eq:gexp-ode}
 Demek ki $Z_1 = X + Y$'dir ve $n \ge 1$ için
@@ -77,7 +77,7 @@ $A, B \in \mathfrak{g}$ olsun. $\exp(tA)$ ve $\exp(tB)$'nin kapalı biçimleri o
 $$ P_h = \exp(hA) \exp(hB) , \qquad S_h = \exp(\tfrac{h}{2} A) \exp(hB) \exp(\tfrac{h}{2} A) $$ {#eq:gexp-splitting}
 $P_h^n$ kuvvetleri $\exp(A + B)$'ye yakınsar. Matrisler için bu, [[lie-product-formula|Lie çarpım formülüdür]] (@eq:lgp-lie-product). Sıradaki önerme onu her Lie grubu için ispatlar ve hızı verir.
 
-::: proposition prop:gexp-splitting (Bir ayırma yönteminin hatası)
+::: proposition prop:gexp-splitting (Bir ayırma yönteminin hatası) {lean="none: the statement uses the logarithm of a matrix, which Mathlib does not have"}
 $h = \frac{1}{n}$ ve $n \to \infty$ için
 $$ \log P_h^n = A + B + \tfrac{h}{2} [A, B] + O(h^2) , \qquad \log S_h^n = A + B - \tfrac{h^2}{24} [A, [A, B]] - \tfrac{h^2}{12} [B, [A, B]] + O(h^4) , $$
 burada $\log$, $\exp$ altındaki görüntüsü kuvvet olan $n \log P_h$ ya da $n \log S_h$ vektörüdür.

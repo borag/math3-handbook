@@ -1,7 +1,7 @@
 ---
 title: "Bölüm uzaylarında ölçüler"
 source: content/G12-lie-groups/05-haar-measure/05-lhaa-quotients.md
-source_hash: "b73cf3f1"
+source_hash: "9b329304"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $f \in C_c(G)$ için $gH$ yan kümesi üzerinde integral alırız:
 $$ f^H(gH) = \int_H f(gh) \, d\mu_H(h) . $$ {#eq:lhaa-fiber}
 Yan kümenin başka bir $gh'$ elemanı aynı değeri verir, çünkü $\mu_H$ sol değişmezdir.
 
-::: lemma lem:lhaa-fiber (Yan kümeler üzerinde integraller)
+::: lemma lem:lhaa-fiber (Yan kümeler üzerinde integraller) {lean="none: the proof is long and is left to a later pass"}
 $f \mapsto f^H$ dönüşümü, $C_c(G)$'den $C_c(G/H)$ üzerine bir doğrusal dönüşümdür. $C_c(G/H)$'deki her $F \ge 0$, bir $f \ge 0$ için $f^H$'dir.
 :::
 
@@ -28,7 +28,7 @@ $F \in C_c(G/H)$'nin desteği $L$ olsun. $G$'nin, kapanışı kompakt olan açı
 
 ## Teorem
 
-::: theorem thm:lhaa-quotient-measure (Bölüm uzaylarında değişmez ölçüler)
+::: theorem thm:lhaa-quotient-measure (Bölüm uzaylarında değişmez ölçüler) {lean="none: the proof is long and is left to a later pass"}
 $H$, bir $G$ Lie grubunun kapalı bir alt grubu olsun. $G/H$ üzerinde $G$-değişmez bir $\lambda \ne 0$ Radon ölçüsü ancak ve ancak şu geçerliyse vardır:
 $$ \Delta_G(h) = \Delta_H(h) \qquad \text{şunların her biri için: } h \in H . $$ {#eq:lhaa-quotient-condition}
 O zaman bu ölçü pozitif bir çarpan farkıyla biriciktir. Uygun bir çarpanla, bütün $f \in C_c(G)$ ve $G$ üzerindeki bütün $f \ge 0$ Borel fonksiyonları için

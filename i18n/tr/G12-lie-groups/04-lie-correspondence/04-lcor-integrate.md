@@ -1,7 +1,7 @@
 ---
 title: "Bir homomorfizmanın integrallenmesi"
 source: content/G12-lie-groups/04-lie-correspondence/04-lcor-integrate.md
-source_hash: "62e87a34"
+source_hash: "52c534f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $G$ ve $H$ Lie grupları olsun ve $\varphi \colon \mathfrak{g} \to \mathfrak{h}$
 $\mathbb{R} \times U(1)$ ve $U(1) \times U(1)$ içinde grafikler; açılar tam tur birimiyle çizilmiştir. (a) $c = 3/2$ olmak üzere $t \mapsto e^{2\pi ict}$'nin grafiği, her $t \in \mathbb{R}$ üzerinde yalnız bir noktası olan bir $K$ alt grubudur. (b) Çember üzerinde aynı alt cebir, her $e^{2\pi it}$ üzerinde iki noktası olan kapalı bir eğri verir. Demek ki bu, çemberden çıkan bir dönüşümün grafiği değildir.
 :::
 
-::: theorem thm:lcor-integrate (Homomorfizmaların integrallenmesi)
+::: theorem thm:lcor-integrate (Homomorfizmaların integrallenmesi) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 $G$ basit bağlantılı bir Lie grubu ve $H$ bir Lie grubu olsun, Lie cebirleri de $\mathfrak{g}$ ve $\mathfrak{h}$ olsun. Her $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ Lie cebiri homomorfizması için $dF_e = \varphi$ olan yalnız bir $F \colon G \to H$ Lie grubu homomorfizması vardır.
 :::
 
@@ -28,7 +28,7 @@ $K$, $G \times H$'nin, cebiri $\mathfrak{k}$ olan bağlantılı Lie alt grubu ol
 
 @fig:lcor-graph, basit bağlantılı bir $G$ gerektiren adımı gösterir. $\pi_G$ örtüsü her zaman vardır, ama bir çember üzerinde birden çok yaprağı olabilir.
 
-::: corollary cor:lcor-simply-connected-iso (Cebirleri aynı olan basit bağlantılı gruplar)
+::: corollary cor:lcor-simply-connected-iso (Cebirleri aynı olan basit bağlantılı gruplar) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 $G$ ve $H$ basit bağlantılı Lie grupları olsun. Her $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ izomorfizması bir $F \colon G \to H$ izomorfizmasına integrallenir.
 :::
 
@@ -46,7 +46,7 @@ $\varphi$, $F$'ye ve $\varphi^{-1}$, $F' \colon H \to G$'ye integrallensin. O za
 
 $G$ bağlantılı olsun, evrensel örtü grubu da $p \colon \widetilde G \to G$ olsun. $\widetilde G$'nin cebirini $dp$ ile $\mathfrak{g}$ ile özdeşleştiriyoruz. O zaman her $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ bir $\widetilde F \colon \widetilde G \to H$ homomorfizmasına integrallenir ve soru, $\widetilde F$'nin $G$'den gelip gelmediğidir.
 
-::: corollary cor:lcor-descend (Bir homomorfizma ne zaman iner)
+::: corollary cor:lcor-descend (Bir homomorfizma ne zaman iner) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 $G$ bağlantılı bir Lie grubu, $H$ bir Lie grubu ve $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ bir Lie cebiri homomorfizması olsun. $\widetilde F \colon \widetilde G \to H$ bunun integrali olsun. $dF_e = \varphi$ olan bir $F \colon G \to H$ homomorfizması, ancak ve ancak $\ker p \cong \pi_1(G, e)$'nin bir üreteç kümesindeki her $z$ için $\widetilde F(z) = e$ ise vardır. O zaman $F$ biriciktir ve $F \circ p = \widetilde F$'dir.
 :::
 

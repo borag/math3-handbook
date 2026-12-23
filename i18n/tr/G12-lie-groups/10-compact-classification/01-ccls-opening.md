@@ -1,14 +1,14 @@
 ---
 title: "Tek bir Lie cebiri olan dört grup"
 source: content/G12-lie-groups/10-compact-classification/01-ccls-opening.md
-source_hash: "0de1492c"
+source_hash: "b9cb95df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $G_0 = SU(2) \times SU(2)$ olsun; $T_0$ maksimal simidi $(d(s), d(t))$ çiftlerinden oluşsun, burada $d(t) = \operatorname{diag}(e^{it}, e^{-it})$'dir. Merkez $\{(\pm1, \pm1)\}$'dir ve $\mathbb{Z}/2 \times \mathbb{Z}/2$'ye izomorftur. Alt grupları aşikâr alt grup, mertebesi $2$ olan üç alt grup ve merkezin tamamıdır. Lie cebiri $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ olan bağlantılı bir grup, $\Gamma$ ayrık bir merkezî alt grup olmak üzere $G_0/\Gamma$'dır, çünkü $G_0$ basit bağlantılıdır (@thm:lcor-universal-cover-group). Demek ki $\Gamma$ bu beşinden biridir.
 
-::: proposition prop:ccls-four-groups ($\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ cebirli gruplar)
+::: proposition prop:ccls-four-groups ($\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ cebirli gruplar) {lean="none: the proof needs the universal covering group, which Mathlib does not have"}
 Lie cebiri $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$'ye izomorf olan her bağlantılı Lie grubu şunlardan tam olarak birine izomorftur:
 $$ SU(2) \times SU(2) , \quad SO(3) \times SU(2) , \quad SO(4) , \quad SO(3) \times SO(3) . $$
 :::

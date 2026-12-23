@@ -1,7 +1,7 @@
 ---
 title: "Evrişim operatörleri"
 source: content/G12-lie-groups/07-peter-weyl-theorem/03-pewe-convolution.md
-source_hash: "0da92491"
+source_hash: "1718a3ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . 
 
 İkinci biçim $x = gy^{-1}$'den gelir ve bu değişken değiştirme $\mu_G$'yi korur. $f, h \ge 0$, $G$'nin bağımsız iki rastgele elemanı olan $g_2$ ve $g_1$'in yoğunlukları ise $f * h$, $g_2g_1$'in yoğunluğudur.
 
-::: proposition prop:pewe-convolution (Evrişim kuralları)
+::: proposition prop:pewe-convolution (Evrişim kuralları) {lean="none: this library has the convolution, but not these rules"}
 $f, h, k \in L^2(G)$ olsun.
 
 1. İntegral her $g$ için vardır, $f * h$ fonksiyonu süreklidir ve $\lVert f * h \rVert_\infty \le \lVert f \rVert\,\lVert h \rVert$'dir.
@@ -60,7 +60,7 @@ $k \ge 0$'ın integrali $1$ ise $(k * h)(g)$, $h$'nin değerlerinin bir ortalama
 Çember üzerinde evrişim. Solda: $e$'nin iki yanındaki $30^\circ$'lik yayların dışında $0$ olan, integrali $1$ olan bir $k \ge 0$ fonksiyonu. Sağda: bir $h$ basamağı (kesikli) ve sürekli $k * h$ fonksiyonu. İkisi yalnızca basamağın sıçramalarının yakınında farklıdır.
 :::
 
-::: lemma lem:pewe-narrow (Dar fonksiyonlar)
+::: lemma lem:pewe-narrow (Dar fonksiyonlar) {lean="none: the proof is long and is left to a later pass"}
 $h \in C(G)$ ve $\varepsilon > 0$ için, $\int_G k \, dg = 1$ ve $k(g^{-1}) = k(g)$ olan sürekli bir $k \ge 0$ vardır ki $\lVert k * h - h \rVert_\infty \le \varepsilon$'dur.
 :::
 
@@ -72,7 +72,7 @@ $x \mapsto L_xh$ dönüşümü maksimum normu için süreklidir. Demek ki öyle 
 
 $k \in C(G)$ için $T_k \colon L^2(G) \to L^2(G)$, $T_kh = k * h$ operatörü olsun. Bir [[compact-operator|kompakt operatör]] her sınırlı diziyi, yakınsak bir alt dizisi olan bir diziye götürür.
 
-::: lemma lem:pewe-compact (Evrişim operatörleri kompakttır)
+::: lemma lem:pewe-compact (Evrişim operatörleri kompakttır) {lean="none: Mathlib has compact operators, but not the compactness of convolution operators on a compact group"}
 $k \in C(G)$ olsun. O zaman $T_k$'nin değerleri sürekli fonksiyonlardır, bütün $a \in G$ için $T_kR_a = R_aT_k$'dir ve $T_k$ kompakt bir operatördür. $k(g^{-1}) = \overline{k(g)}$ ise $T_k$ öz-eşleniktir.
 :::
 

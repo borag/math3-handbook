@@ -1,7 +1,7 @@
 ---
 title: "Kafesler"
 source: content/G12-lie-groups/12-lattices/02-mahl-lattices.md
-source_hash: "5917c733"
+source_hash: "c555108c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $G/\Gamma$'nın, $0 < \lambda(G/\Gamma) < \infty$ olan $G$-değişmez bir $\lamb
 
 Sözle: bir [[lattice-in-lie-group|Lie grubunda kafes]], bölüm uzayının hacmi sonlu olan ayrık bir alt gruptur.
 
-::: proposition prop:mahl-unimodular (Kafesi olan bir grup unimodülerdir)
+::: proposition prop:mahl-unimodular (Kafesi olan bir grup unimodülerdir) {lean="none: Mathlib has the modular function, but not this result for groups with a lattice"}
 $G$'nin bir kafesi varsa $\Delta_G = 1$'dir.
 :::
 
@@ -26,7 +26,7 @@ Bu yüzden $G$, $\mu_G$ Haar ölçüsüyle, unimodüler olsun. Ayrık bir $\Gamm
 $$ \int_G f \, d\mu_G = \int_{G/\Gamma} \Big( \sum_{\gamma \in \Gamma} f(g\gamma) \Big) d\lambda(g\Gamma) . $$ {#eq:mahl-unfold}
 $\operatorname{covol}(\Gamma) = \lambda(G/\Gamma) \in (0, \infty]$ sayısına, $\Gamma$ için, **ayrık alt grubun eş hacmi** (covolume of a discrete subgroup) denir. $\mu_G$'nin seçimine bağlıdır. $\Gamma$ alt grubu ancak ve ancak eş hacmi sonlu ise bir kafestir.
 
-::: lemma lem:mahl-count (Bir temsilciler kümesinin hacmi)
+::: lemma lem:mahl-count (Bir temsilciler kümesinin hacmi) {lean="none: the proof is long and is left to a later pass"}
 $\Gamma$, unimodüler bir $G$ Lie grubunun ayrık bir alt grubu ve $F \subseteq G$ bir Borel kümesi olsun.
 
 1. $\mu_G(F) = \int_{G/\Gamma} n_F \, d\lambda$'dır; burada $n_F(g\Gamma)$, $g\Gamma \cap F$'nin eleman sayısıdır.

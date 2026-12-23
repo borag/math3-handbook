@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bağlantılı grupların yapısı"
 source: content/G12-lie-groups/10-compact-classification/02-ccls-structure.md
-source_hash: "f91124ee"
+source_hash: "fcec9e8c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $U(2)$ grubu bir simit ile $SU(2)$'nin çarpımı değildir, ama hemen hemen öy
 
 ## İki lemma
 
-::: lemma lem:ccls-pi1-generated (Sonlu üreteçli temel gruplar)
+::: lemma lem:ccls-pi1-generated (Sonlu üreteçli temel gruplar) {lean="none: Mathlib has the fundamental group of a space, but not this result for compact manifolds"}
 $M$ bir kompakt bağlantılı manifold olsun. O zaman $\pi_1(M)$ grubu sonlu üreteçlidir.
 :::
 
@@ -26,7 +26,7 @@ $p \colon \widetilde M \to M$ evrensel örtü, $\Gamma \cong \pi_1(M)$ de onun g
 $$ P = \{ \lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ şunların her biri için: } \alpha \in \Phi \} . $$ {#eq:ccls-weight-lattice}
 $\mathfrak{g}$'nin merkezi $0$ ise $\Phi$, $\mathfrak{g}_{\mathbb{C}}$'nin kök sistemidir (@prop:mtor-roots-a9) ve $P$ onun ağırlık kafesidir (@def:hwm-weight-lattice).
 
-::: lemma lem:ccls-center-bound (Merkez ve kafesler)
+::: lemma lem:ccls-center-bound (Merkez ve kafesler) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 $G$, $T$ maksimal simidi olan bir kompakt bağlantılı Lie grubu olsun.
 
 1. $Z(G)$, $\operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$ grubuna izomorftur.
@@ -41,7 +41,7 @@ $G$, $T$ maksimal simidi olan bir kompakt bağlantılı Lie grubu olsun.
 
 ## Sonlu örtüler üzerine Weyl teoremi
 
-::: theorem thm:ccls-weyl-finite (Evrensel örtü üzerine Weyl teoremi)
+::: theorem thm:ccls-weyl-finite (Evrensel örtü üzerine Weyl teoremi) {lean="none: the proof needs the universal covering group, which Mathlib does not have"}
 $G$, Lie cebirinin merkezi $0$ olan bir kompakt bağlantılı Lie grubu olsun. O zaman $\pi_1(G)$ ve $Z(G)$ sonludur ve $\widetilde G$ evrensel örtü grubu kompakttır.
 :::
 
@@ -57,7 +57,7 @@ $U(1)$ için teorem geçersizdir: evrensel örtü grubu $\mathbb{R}$'dir. Demek 
 
 ## Yapı teoremi
 
-::: theorem thm:ccls-structure (Kompakt bağlantılı grupların yapısı)
+::: theorem thm:ccls-structure (Kompakt bağlantılı grupların yapısı) {lean="none: the proof needs the universal covering group, which Mathlib does not have"}
 $G$ bir kompakt bağlantılı Lie grubu olsun ve @eq:mtor-split içindeki gibi $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ olsun. $A$, $Z(G)$'nin birim bileşeni, $\widetilde S$ ise Lie cebiri $\mathfrak{s}$ olan basit bağlantılı Lie grubu olsun.
 
 1. $A$, Lie cebiri $\mathfrak{z}$ olan bir simittir ve $\widetilde S$ kompakttır.
@@ -74,7 +74,7 @@ $$ G \cong (A \times \widetilde S)/\Gamma . $$ {#eq:ccls-structure}
 *Madde 3.* $K = p(\widetilde S)$ olsun. Kompakttır, dolayısıyla kapalıdır ve Lie cebiri $\mathfrak{s}$'dir. 2. maddeye göre, $A$ merkezî olmak üzere $G = AK$'dır, dolayısıyla $[G, G] = [K, K] \subseteq K$'dır. Öteki kapsama için $K$'nin komütatörlerle üretildiğini gösteririz. $\alpha \in \Phi$ olan $\varphi_\alpha(SU(2))$ görüntüleri (@thm:mtor-su2-root) $K$'dedir. Lie cebirleri $\mathfrak{s}$'yi gerer, çünkü eş kökler $\mathfrak{t}_{\mathfrak{s}}$'yi $i\mathbb{R}$ üzerinde gerer ve kök uzayları gerisini verir. $X_1, \dots, X_d$, $\mathfrak{s}$'nin bu cebirlerden alınmış bir tabanı olsun. $(t_1, \dots, t_d) \mapsto \exp(t_1X_1) \cdots \exp(t_dX_d)$ dönüşümünün $0$'daki türevi birebir örtendir, dolayısıyla görüntüsü $e$'nin $K$'deki bir komşuluğunu içerir. $K$ bağlantılı olduğundan $\varphi_\alpha(SU(2))$ alt grupları $K$'yi üretir. $SU(2)$'nin bir elemanı bir $d(2t)$'ye eşleniktir. @eq:mtor-j içindeki $J$ matrisi ile $Jd(t)^{-1}J^{-1} = d(t)$'dir, dolayısıyla $d(2t) = d(t)Jd(t)^{-1}J^{-1}$ bir komütatördür. Demek ki $K \subseteq [G, G]$'dir.
 :::
 
-::: corollary cor:ccls-semisimple (Kompakt yarı basit gruplar)
+::: corollary cor:ccls-semisimple (Kompakt yarı basit gruplar) {lean="none: the proof needs the theorem of Weyl on the universal covering, which this library has not stated yet"}
 Bir $G$ kompakt bağlantılı Lie grubu için şunlar denktir: $\mathfrak{g}$'nin merkezi $0$'dır; $Z(G)$ sonludur; $\pi_1(G)$ sonludur; $G = [G, G]$'dir. Böyle bir gruba yarı basit denir.
 :::
 

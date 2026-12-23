@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/summary.md
-source_hash: "5916475b"
+source_hash: "60ab1def"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ reviewed_by: ""
 | $\rho$ | bir zarın yoğunluğu, iki pozitif sınır arasında bir fonksiyon | @sec:eei-opening |
 | $a(u, v)$ | bir eliptik operatörün çift doğrusal biçimi, a(u, v) olarak | @sec:eei-symmetric |
 | $\langle u, v \rangle_\rho$ | iki fonksiyonun çarpımının rho yoğunluğuyla integrali | @sec:eei-symmetric |
-| $\lambda_k$ | simetrik bir eliptik operatörün, artan sırada ve yinelemeyle, k numaralı özdeğeri, \lambda_k olarak | @sec:eei-symmetric |
-| $\varphi_k$ | k numaralı özdeğer için bir özfonksiyon, \varphi_k olarak | @sec:eei-symmetric |
-| $\mu_k$ | artan sırada ve yinelemeyle, k numaralı Neumann özdeğeri, \mu_k olarak | @sec:eei-neumann |
-| $\psi_k$ | k numaralı Neumann özdeğeri için bir özfonksiyon, \psi_k olarak | @sec:eei-neumann |
-| $\lambda_1(L)$ | bir L eliptik operatörünün esas özdeğeri, \lambda_1(L) olarak | @sec:eei-principal |
+| $\lambda_k$ | simetrik bir eliptik operatörün, artan sırada ve yinelemeyle, $k$ numaralı özdeğeri | @sec:eei-symmetric |
+| $\varphi_k$ | $k$ numaralı özdeğer için bir özfonksiyon | @sec:eei-symmetric |
+| $\mu_k$ | artan sırada ve yinelemeyle, $k$ numaralı Neumann özdeğeri | @sec:eei-neumann |
+| $\psi_k$ | $k$ numaralı Neumann özdeğeri için bir özfonksiyon | @sec:eei-neumann |
+| $\lambda_1(L)$ | bir $L$ eliptik operatörünün esas özdeğeri | @sec:eei-principal |
 | $\Phi_t$ | her x noktasını x + tV(x)'e götüren dönüşüm | @sec:eei-shape |
 | $U_t$ | U bölgesinin, her x noktasını x + tV(x)'e götüren dönüşüm altındaki görüntüsü | @sec:eei-shape |
 | $2^*$ | 2 üssünün Sobolev üssü 2n/(n - 2), n en çok 2 ise sonsuz | @sec:eei-ground-state |

@@ -1,7 +1,7 @@
 ---
 title: "Yarı direkt çarpımlar"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/05-gliea-semidirect.md
-source_hash: "bb9b07f1"
+source_hash: "44bb6eae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $(b, R)$ ikilileri olarak düzlemin iki hareketi ve bunların çarpımı. Orijin
 
 $a_h = d(\alpha_h)_e$ diferansiyelleri $N$'nin $\mathfrak{n}$ Lie cebirinin otomorfizmalarıdır ve $a_{hh'} = a_h a_{h'}$'dür. $h \mapsto a_hY$ dönüşümü pürüzsüzdür: $a_hY$, $(h, n) \mapsto \alpha_h(n)$'nin diferansiyelinin, $(h, e)$ üzerindeki $(0, Y)$ vektöründe aldığı değerdir (@prop:tgt-global-differential). Demek ki $a \colon H \to GL(\mathfrak{n})$, Lie gruplarının bir homomorfizmasıdır. $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$ olsun.
 
-::: proposition prop:gliea-semidirect-algebra (Bir yarı direkt çarpımın Lie cebiri)
+::: proposition prop:gliea-semidirect-algebra (Bir yarı direkt çarpımın Lie cebiri) {lean="none: Mathlib has no semidirect product of Lie algebras"}
 Her $\delta(A)$, $\mathfrak{n}$'nin bir [[lie-derivation|türetmesidir]]. $N \rtimes H$'nin Lie cebiri, aşağıdaki parantezle birlikte $\mathfrak{n} \oplus \mathfrak{h}$'dir:
 $$ [(X, A), (Y, B)] = \big( [X, Y] + \delta(A)Y - \delta(B)X, \; [A, B] \big) . $$ {#eq:gliea-semidirect-bracket}
 :::

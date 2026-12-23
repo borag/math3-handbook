@@ -1,14 +1,14 @@
 ---
 title: "Küçük alt gruplar yoktur"
 source: content/G12-lie-groups/02-exponential-map/07-gexp-small.md
-source_hash: "24127f24"
+source_hash: "78bfd9d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Çemberin birçok sonlu alt grubu vardır, ama yalnızca $\{1\}$, $1$'in yakınında kalır. $0 < |\theta| < 120^\circ$ olmak üzere $z = e^{i\theta}$ ise açıyı en az $120^\circ$ olana kadar ikiye katlarız. O anda açı $240^\circ$'den küçüktür, dolayısıyla $z$'nin kuvveti $|\theta| < 120^\circ$ yayının dışındadır. Bu argüman her Lie grubunda işler. $e$'nin bir komşuluğu $\{e\}$ dışında hiçbir alt grup içermiyorsa, bir topolojik gruba **küçük alt grubu olmayan grup** (group with no small subgroups) denir.
 
-::: proposition prop:gexp-no-small-subgroups (Lie gruplarının küçük alt grupları yoktur)
+::: proposition prop:gexp-no-small-subgroups (Lie gruplarının küçük alt grupları yoktur) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Her Lie grubu, küçük alt grubu olmayan bir gruptur.
 :::
 
@@ -31,7 +31,7 @@ Demek ki iki grubun hiçbiri Lie grubu değildir. Bu küçük alt gruplara göre
 
 Hilbert 1900'de, Lie'nin dönüşüm grupları teorisinin, fonksiyonların türevlenebilir olduğu varsayılmadan ne kadar kurulabileceğini sordu [@hilbert1902b]. Kendisi üzerinde etki eden bir grup için soru şudur: hangi topolojik gruplar Lie grubudur?
 
-::: theorem thm:gexp-gleason-yamabe (Gleason ve Yamabe)
+::: theorem thm:gexp-gleason-yamabe (Gleason ve Yamabe) {lean="none: the proof needs the structure theory of locally compact groups, which Mathlib does not have"}
 $G$ yerel kompakt bir Hausdorff topolojik grup olsun.
 
 1. $e$'nin her $U$ komşuluğu için, $G$'nin açık bir $G'$ alt grubu ve $G'$'nün kompakt normal bir $K \subseteq U$ alt grubu vardır, öyle ki $G'/K$ bir Lie grubudur.

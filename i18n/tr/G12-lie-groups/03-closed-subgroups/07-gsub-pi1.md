@@ -1,14 +1,14 @@
 ---
 title: "Kompakt klasik grupların temel grupları"
 source: content/G12-lie-groups/03-closed-subgroups/07-gsub-pi1.md
-source_hash: "3bc25d77"
+source_hash: "a5c330dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Küreler $SU(n)$, $Sp(n)$ ve $SO(n)$'nin bölüm uzaylarıdır. Tam dizi, küreler hakkında bildiklerimizi, birbiri ardına her büyüklükte gruplara taşır.
 
-::: lemma lem:gsub-sphere-maps (2-kürenin kürelere dönüşümleri)
+::: lemma lem:gsub-sphere-maps (2-kürenin kürelere dönüşümleri) {lean="none: the proof needs smooth approximation of continuous maps, which Mathlib does not have"}
 $m \ge 3$ olsun. Her sürekli $S^2 \to S^m$ dönüşümü bir sabit dönüşüme homotoptur.
 :::
 
@@ -16,7 +16,7 @@ $m \ge 3$ olsun. Her sürekli $S^2 \to S^m$ dönüşümü bir sabit dönüşüme
 Dönüşüm pürüzsüz bir $f$ dönüşümüne homotoptur (@prop:pou-approximation; G4 bunu ispatsız ifade eder). $2 < m$ olduğundan, [[sard-theorem|Sard teoreminin]] kolay durumu olan @prop:pou-mini-sard gereğince $f(S^2)$ görüntüsünün $S^m$ içindeki ölçüsü sıfırdır. Demek ki bir $q \in S^m$ noktası görüntüde değildir. $S^m \setminus \{q\}$ uzayı stereografik izdüşümle $\mathbb{R}^m$'ye homeomorftur. $\mathbb{R}^m$ içinde her dönüşüm, $(x, s) \mapsto (1 - s)f(x)$ ile bir sabit dönüşüme homotoptur.
 :::
 
-::: theorem thm:gsub-pi1-classical (Kompakt klasik grupların temel grupları)
+::: theorem thm:gsub-pi1-classical (Kompakt klasik grupların temel grupları) {lean="none: the proof needs the long exact sequence of a fibration, which Mathlib does not have"}
 1. $n \ge 1$ için $SU(n)$ ve $Sp(n)$ [[simply-connected-space|basit bağlantılıdır]].
 2. $n \ge 1$ için $\pi_1(U(n)) \cong \mathbb{Z}$'dir ve $\det \colon U(n) \to U(1)$ temel grupların bir izomorfizmasını indükler.
 3. $\pi_1(SO(2)) \cong \mathbb{Z}$'dir. $n \ge 3$ için $\pi_1(SO(n)) \cong \mathbb{Z}/2$'dir ve bir koordinat düzlemindeki tam tur, sınıfı aşikâr olmayan bir ilmektir.

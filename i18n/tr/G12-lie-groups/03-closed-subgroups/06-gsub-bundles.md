@@ -1,21 +1,21 @@
 ---
 title: "Demetler ve tam dizi"
 source: content/G12-lie-groups/03-closed-subgroups/06-gsub-bundles.md
-source_hash: "e1e25dff"
+source_hash: "bf8c8927"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @eq:gsub-tube ile verilen $\Psi$ dönüşümü, $G/H$'nin bir manifold olduğundan fazlasını söyler. Yan kümelerin küçük bir kümesi üzerinde $G$ grubu, bu küme ile $H$'nin bir çarpımıdır.
 
-::: definition def:gsub-principal-bundle (Asli demet)
+::: definition def:gsub-principal-bundle (Asli demet) {lean="none: Mathlib has fiber bundles, but not principal bundles"}
 $H$ bir Lie grubu olsun. $H$ gruplu bir **asli demet** (principal bundle), $H$'nin $P$ üzerinde pürüzsüz bir sağ etkisiyle birlikte pürüzsüz bir $p \colon P \to M$ dönüşümüdür; burada $M$, üzerlerinde şu difeomorfizmaların bulunduğu $N$ açık kümeleriyle örtülür:
 $$ \Psi \colon N \times H \to p^{-1}(N) , \qquad p(\Psi(m, h)) = m , \quad \Psi(m, h)h' = \Psi(m, hh') . $$ {#eq:gsub-local-trivial}
 :::
 
 Demek ki her $p^{-1}(m)$ lifi $H$'nin bir tek yörüngesidir ve $P$ üzerinde yalnızca $e \in H$'nin bir sabit noktası vardır. Tanımdaki gibi bir $\Psi$ dönüşümü bir [[local-trivialization|yerel aşikârlaştırmadır]].
 
-::: theorem thm:gsub-bundle (Bölüm uzayı üzerinde bir demet olarak grup)
+::: theorem thm:gsub-bundle (Bölüm uzayı üzerinde bir demet olarak grup) {lean="none: the statement uses principal bundles, which Mathlib does not have"}
 $H$, bir $G$ Lie grubunun kapalı bir alt grubu olsun. O zaman $\pi \colon G \to G/H$, $G$ üzerinde $(g, h) \mapsto gh$ ile etki eden $H$ gruplu bir asli demettir.
 :::
 
@@ -35,7 +35,7 @@ Bir enlem çemberi üzerinde $SO(3) \to S^2$ demeti. (a) Çemberin her $p$ nokta
 
 $I = [0, 1]$ olsun ve $\Pi_n = (I^n \times \{0\}) \cup (\partial I^n \times I)$, $I^{n+1}$ küpünün tabanı ile yan yüzleri olsun. $n = 0$ için bu, $I$'nın $0$ noktasıdır.
 
-::: lemma lem:gsub-homotopy-lifting (Homotopilerin yükseltilmesi)
+::: lemma lem:gsub-homotopy-lifting (Homotopilerin yükseltilmesi) {lean="none: Mathlib has the lifting of homotopies only for covering maps"}
 $p \colon P \to M$ bir asli demet olsun. $F \colon I^n \times I \to M$ sürekli olsun ve $f \colon \Pi_n \to P$, $\Pi_n$ üzerinde $p \circ f = F$ olan sürekli bir dönüşüm olsun. O zaman $p \circ \tilde F = F$ olan ve $\Pi_n$ üzerinde $\tilde F = f$ olan sürekli bir $\tilde F \colon I^n \times I \to P$ vardır.
 :::
 
@@ -54,7 +54,7 @@ $e \in G$ ve $e \in H$ taban noktalarını ve $o = eH \in G/H$'yi sabitleyin. $i
 $\gamma$, $G/H$ içinde $o$'da bir ilmek olsun. $n = 0$ için @lem:gsub-homotopy-lifting gereğince $G$ içinde $g(0) = e$ ve $\pi \circ g = \gamma$ olan bir $g$ yolu vardır. O zaman $g(1) \in H$'dir ve şunu tanımlarız:
 $$ \partial \colon \pi_1(G/H, o) \to \pi_0(H) , \qquad \partial[\gamma] = \text{şu elemanın bileşeni: } g(1)^{-1} . $$ {#eq:gsub-boundary}
 
-::: theorem thm:gsub-exact-sequence (Bir bölüm uzayının tam dizisi)
+::: theorem thm:gsub-exact-sequence (Bir bölüm uzayının tam dizisi) {lean="none: Mathlib has homotopy groups, but not the long exact sequence of a fibration"}
 $H$, bir $G$ Lie grubunun kapalı bir alt grubu olsun. $G$'nin ya da $H$'nin bağlantılı olmasını istemiyoruz. Şu dizi
 $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarrow{\partial} \pi_0(H) \xrightarrow{i_*} \pi_0(G) \xrightarrow{\pi_*} \pi_0(G/H) $$ {#eq:gsub-sequence}
 tamdır ve son dönüşüm örtendir. İlk dört dönüşüm grup homomorfizmasıdır. Her sürekli $S^2 \to G/H$ dönüşümü bir sabit dönüşüme homotop ise $i_* \colon \pi_1(H) \to \pi_1(G)$ birebirdir.

@@ -1,7 +1,7 @@
 ---
 title: "Hesaplama"
 source: content/G12-lie-groups/08-maximal-tori/09-mtor-computing.md
-source_hash: "57f278ef"
+source_hash: "9350f717"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $U \in SU(n)$ için özvektörlerden oluşan bir ortonormal taban açıları ver
 
 Şimdi $G$ yalnızca Lie cebirinin bir tabanıyla verilmiş olsun. @prop:mtor-maximal gereğince her $X \in \mathfrak{g}$, maksimal değişmeli bir $\mathfrak{t}$ alt cebirindedir. @eq:mtor-root-spaces gereğince, $X$'te hiçbir kök $0$ değilse $\operatorname{ad} X$'in sıfır uzayı $\mathfrak{t}$'dir. Hemen hemen her elemanın bu özelliği vardır.
 
-::: proposition prop:mtor-random (Rastgele bir eleman simidi bulur)
+::: proposition prop:mtor-random (Rastgele bir eleman simidi bulur) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 $G$ kompakt bağlantılı bir Lie grubu olsun. Ölçüsü $0$ olan bir kümenin dışındaki bütün $X \in \mathfrak{g}$'ler için şunlar geçerlidir. $\operatorname{ad} X$'in $\mathfrak{t}$ sıfır uzayı maksimal değişmeli bir alt cebirdir ve $\mathfrak{t}$'ye göre kökler $\alpha(X) \ne 0$ koşulunu ve $\beta \ne \pm\alpha$ için $\alpha(X) \ne \pm\beta(X)$ koşulunu sağlar.
 :::
 
