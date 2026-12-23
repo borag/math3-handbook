@@ -1,7 +1,7 @@
 ---
 title: "Kök dizileri"
 source: content/A9-lie-algebras/06-root-space-decomposition/07-rtsp-strings.md
-source_hash: "4bcfacfb"
+source_hash: "eb9edc76"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Son ispat, tek bir $\alpha$ kökünün katlarını kullandı. Şimdi ikinci bir 
 
 ::: definition def:rtsp-string (Kök dizileri)
 $\alpha, \beta \in \Phi$ ve $\beta \neq \pm\alpha$ olsun. $i \in \mathbb{Z}$ olmak üzere $\beta + i\alpha$ biçimindeki köklerin kümesine $\beta$'nın $\alpha$ boyunca **kök dizisi** (root string) denir.
+:::
+
+::: lean def:rtsp-string
 :::
 
 $\beta$, $\alpha$'nın bir katı olmadığından, @thm:rtsp-dim-one gereğince hiçbir $\beta + i\alpha$, $0$ değildir.
@@ -34,6 +37,9 @@ $K$, $i \in \mathbb{Z}$ olan $L_{\beta + i\alpha}$ uzaylarının toplamı olsun.
 3. $h$'nin $V(m)$ üzerinde $m$'den farklı bir özdeğerini alın. @eq:sltw-action eşitliğinden $e$ elemanı bunun özuzayını bir sonraki daha büyük özdeğerin özuzayı üzerine götürür, çünkü oradaki çarpan $0$ değildir. $\alpha + \beta$ bir kök ise $L_\beta$'nın özdeğeri en büyük özdeğer değildir. Demek ki $\operatorname{ad} e_\alpha$, $L_\beta$'yı $L_{\alpha + \beta}$ üzerine götürür.
 :::
 
+::: lean prop:rtsp-string
+:::
+
 Dizideki köklerin sayısı $r + q + 1 = m + 1$'dir. $\alpha = \varepsilon_1 - \varepsilon_2$ ve $\beta = \varepsilon_2 - \varepsilon_3$ olan $\mathfrak{sl}_3$ için dizi $\beta, \alpha + \beta$'dır. Demek ki $r = 0$, $q = 1$ ve $\beta(h_\alpha) = -1$'dir; bu, $h_2 - h_3$'ün $\operatorname{diag}(1, -1, 0)$'daki değeridir.
 
 @fig:rtsp-string içindeki resim daha uzun bir dizi gösterir. Bu dizi, $G_2$ denilen, boyutu $14$ olan bir Lie cebirinde bulunur. Kök resminde, $\alpha_2$'nin $\alpha_1$ boyunca dizisinde dört kök olacak biçimde iki $\alpha_1$ ve $\alpha_2$ kökü vardır.
@@ -48,6 +54,9 @@ $\alpha, \beta \in \Phi$ olsun. O zaman $\beta(h_\alpha) \in \mathbb{Z}$ ve $\be
 
 ::: proof
 $\beta = \pm\alpha$ için sayı $\pm2$'dir ve $\beta - \beta(h_\alpha)\alpha = -\beta$ bir köktür. $\beta \neq \pm\alpha$ için sayı $r - q$'dur ve $-r \leq q - r \leq q$ olduğundan $\beta - (r - q)\alpha$ dizidedir.
+:::
+
+::: lean cor:rtsp-reflection-closed
 :::
 
 Dizide $\beta + i\alpha$ kökü $\beta + (q - r - i)\alpha$'ya gider. Demek ki $\gamma \mapsto \gamma - \gamma(h_\alpha)\alpha$ dönüşümü her diziyi ters çevirir. $V(m)$'de bu, $k$ ve $-k$ özdeğerleri arasındaki simetridir.

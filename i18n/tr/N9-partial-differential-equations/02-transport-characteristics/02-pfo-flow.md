@@ -1,7 +1,7 @@
 ---
 title: "Değişen bir hız vektörü"
 source: content/N9-partial-differential-equations/02-transport-characteristics/02-pfo-flow.md
-source_hash: "6297d03d"
+source_hash: "58dedc82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ dolayısıyla $u$ yine her parçacığın yolu boyunca sabittir.
 
 ::: definition def:pfo-characteristic (Karakteristik eğri)
 $\mathbb{R}^n \times \mathbb{R}$'de $x'(t) = b(x(t))$ olan bir $t \mapsto (x(t), t)$ eğrisine @eq:pfo-transport denkleminin bir **karakteristik eğri**si (characteristic curve) denir. Birinci mertebeden bir denklemi böyle eğriler boyunca bir adi diferansiyel denklemle çözmeye **karakteristikler yöntemi** (method of characteristics) denir.
+:::
+
+::: lean def:pfo-characteristic
 :::
 
 $\varphi_t$, $b$'nin [[ode-flow|akışı]] olsun; böylece $\varphi_t(\xi)$, $\xi$'den başlayan parçacığın $t$ anındaki yeridir.

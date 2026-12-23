@@ -1,14 +1,14 @@
 ---
 title: Evirtim grubu
 source: content/G2-classical-geometry/11-disc-half-plane/02-pdh-inversive-group.md
-source_hash: "0fc83d38"
+source_hash: "9e7b3154"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 İki doğruya göre yansıma bir dönme ya da bir öteleme verir (@prop:ipl-two-reflections). Bu kısımda iki evirtimin ne verdiğini soruyoruz ve evirtimlerin ürettiği bütün dönüşümleri buluyoruz.
 
-::: definition def:pdh-inversive-group (Evirtim grubu)
+::: definition def:pdh-inversive-group (Evirtim grubu) {lean="none: the definition uses inversions of the extended complex plane, which this library has not defined yet"}
 Bütün genelleştirilmiş çemberlere göre evirtimlerin ürettiği, $\mathbb{C} \cup \{ \infty \}$'un birebir örten dönüşümlerinden oluşan gruba **evirtim grubu** (inversive group) denir; burada doğrulara göre evirtimler, doğrulara göre yansımalardır (@def:cos-generated).
 :::
 
@@ -22,7 +22,7 @@ Dolayısıyla grup bütün benzerlik dönüşümlerini içerir.
 $$M(w) = \frac{a w + b}{c w + d}, \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} -B & -C \\ A & \overline{B} \end{pmatrix}.$$
 Bu matrisin determinantı $AC - |B|^2 < 0$'dır. Karmaşık katsayılı ve $ad - bc \ne 0$ olan bir $z \mapsto (az + b)/(cz + d)$ dönüşümüne Möbius dönüşümü denir. Biri ötekinin bir katı olan iki matris aynı dönüşümü verir ve iki Möbius dönüşümünün bileşkesi, matrislerin çarpımının Möbius dönüşümüdür. Böylece Möbius dönüşümleri $\mathbb{C} \cup \{ \infty \}$ üzerinde, $\mathrm{PGL}_2(\mathbb{C})$ projektif grubunun $\mathbf{P}^1(\mathbb{C})$ projektif doğrusu üzerinde etki ettiği gibi etki eder (@def:pmap-pgl); burada $z$, $[z : 1]$ noktasıdır ve $\infty = [1 : 0]$'dır. $M$ bir Möbius dönüşümü olmak üzere $z \mapsto M(\overline{z})$ dönüşümüne anti-Möbius dönüşümü denir.
 
-::: theorem thm:pdh-inversive-mobius (Evirtim grubu)
+::: theorem thm:pdh-inversive-mobius (Evirtim grubu) {lean="none: the statement uses the inversive group, which this library has not defined yet"}
 Evirtim grubu, Möbius dönüşümlerinden ve anti-Möbius dönüşümlerinden oluşur. Möbius dönüşümleri, çift sayıda evirtimin çarpımlarıdır ve yönü korurlar.
 :::
 
@@ -44,7 +44,7 @@ Grubun her dönüşümü genelleştirilmiş çemberleri genelleştirilmiş çemb
 
 ## Üç nokta ve çapraz oran
 
-::: proposition prop:pdh-three-points (Üç nokta bir Möbius dönüşümünü belirler)
+::: proposition prop:pdh-three-points (Üç nokta bir Möbius dönüşümünü belirler) {lean="none: the statement uses Möbius maps of the extended complex plane, which this library has not defined yet"}
 $\mathbb{C} \cup \{ \infty \}$'un farklı noktalarından oluşan iki $(z_1, z_2, z_3)$ ve $(w_1, w_2, w_3)$ üçlüsü için $T(z_i) = w_i$ olan tek bir $T$ Möbius dönüşümü vardır. Farklı dört nokta, ancak ve ancak çapraz oranları gerçek ise aynı bir genelleştirilmiş çember üzerindedir.
 :::
 

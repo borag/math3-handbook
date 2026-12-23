@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/02-open-sets-continuity/exercises.md
-source_hash: "d62c0711"
+source_hash: "78405610"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ $g \colon \mathbb{R} \to \mathbb{R}$ sürekli olsun.
 
 ::: exercise exr:top-compact-lean {level=2 lean=true}
 Mathlib'de $\overline{B}(\mathbf{a}, r)$ kapalı yuvarı `Metric.closedBall a r` ile yazılır ve bir `K` kümesi `IsCompact K` sağlandığında kompakttır. Lean'de `EuclideanSpace ℝ (Fin 2)` uzayının her kapalı yuvarının kompakt olduğunu ispatlayın. Sonra, @thm:heine-borel teoremindeki gibi, bu uzayın her kapalı ve sınırlı kümesinin kompakt olduğunu ispatlayın.
+:::
+
+::: lean exr:top-compact-lean
 :::
 
 ::: exercise exr:top-image-compact {level=3}

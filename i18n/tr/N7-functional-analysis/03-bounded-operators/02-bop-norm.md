@@ -1,7 +1,7 @@
 ---
 title: "Operatör normu"
 source: content/N7-functional-analysis/03-bounded-operators/02-bop-norm.md
-source_hash: "ea5d9458"
+source_hash: "ef37c423"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $X$ ve $Y$ normlu uzaylar olsun.
 Madde 1, @thm:nsp-bounded-continuous teoreminin 3. maddesidir. Madde 2 için $\varphi(x_0) = 1$ olan bir $x_0 \in X$ seçin. $y \in Y$ için $T_y x = \varphi(x) \, y$ olsun. O zaman $T_y \in B(X, Y)$ ve $\lVert T_y \rVert = \lVert \varphi \rVert \, \lVert y \rVert$ olur. $(y_n)$, $Y$ içinde bir Cauchy dizisi olsun. O zaman $\lVert T_{y_n} - T_{y_m} \rVert = \lVert \varphi \rVert \, \lVert y_n - y_m \rVert$ olur, dolayısıyla $(T_{y_n})$, $B(X, Y)$ içinde bir Cauchy dizisidir. Bu dizi bir $T$'ye yakınsar. O zaman $\lVert T_{y_n} x_0 - T x_0 \rVert \le \lVert T_{y_n} - T \rVert \, \lVert x_0 \rVert$ olduğundan $y_n = T_{y_n} x_0 \to T x_0$ olur.
 :::
 
+::: lean thm:bop-complete
+:::
+
 Bu kitabın bütün uzaylarında bir $\varphi \ne 0$ fonksiyoneli yazabiliriz; örneğin $\ell^p$ üzerinde $x \mapsto x_1$ ya da $L^2[0, 1]$ üzerinde $f \mapsto \int_0^1 f$. Bölüm 4, Hahn-Banach teoremiyle, her $X \ne \{0\}$ normlu uzayının böyle bir fonksiyoneli olduğunu ispatlar. Demek ki $B(X, Y)$, ancak ve ancak $Y$ tam ise tamdır.
 
 ## Kaydırmalar ve çarpmalar
@@ -47,6 +50,9 @@ $g \in L^\infty[0, 1]$ için $\lVert M_g \rVert = \lVert g \rVert_\infty$ olur.
 
 ::: proof
 Kısım 3.1 $\lVert M_g \rVert \le \lVert g \rVert_\infty$ verdi. $0 < c < \lVert g \rVert_\infty$ olsun. @def:lsp-ess-sup gereğince $A = \{ x : |g(x)| > c \}$ kümesinin ölçüsü $m(A) > 0$'dır. $f = \mathbb{1}_A$ olsun. O zaman $\lVert M_g f \rVert^2 = \int_A g^2 \ge c^2 m(A) = c^2 \lVert f \rVert^2$ olur. Demek ki böyle her $c$ için $\lVert M_g \rVert \ge c$ olur.
+:::
+
+::: lean prop:bop-mult-norm
 :::
 
 $M$ için norm $1$'dir, ama hiçbir $f \ne 0$ için $\lVert M f \rVert = \lVert f \rVert$ olmaz. Gerçekten, $0 < x < 1$ ve $f(x) \ne 0$ olan her yerde $x^2 f(x)^2 < f(x)^2$ olur, dolayısıyla $\lVert M f \rVert < \lVert f \rVert$'dir. $f_n = \sqrt{n} \, \mathbb{1}_{[1 - 1/n, 1]}$ fonksiyonları için $\lVert f_n \rVert = 1$ ve $\lVert M f_n \rVert \ge 1 - 1/n$ olur. Bunlar kütlelerini, $x$'in en büyük olduğu $x = 1$ yakınına koyar.
@@ -64,6 +70,9 @@ $$ \lVert T_k \rVert \le \lVert k \rVert_{L^2} = \Big( \int_0^1 \!\! \int_0^1 k(
 
 ::: proof
 $f \in L^2[0, 1]$ olsun. Karedeki Cauchy-Schwarz eşitsizliği gereğince $\iint |k(x, y) f(y)| \, dy \, dx \le \lVert k \rVert_{L^2} \lVert f \rVert$ olur. Demek ki $k(x, y) f(y)$ karede integrallenebilirdir ve Fubini teoremi gereğince $T_k f(x)$ hemen her $x$ için tanımlı ve $x$'e göre ölçülebilirdir. Tonelli teoremi gereğince $\int_0^1 k(x, y)^2 \, dy$ hemen her $x$ için sonludur. Böyle $x$'ler için Cauchy-Schwarz eşitsizliği $|T_k f(x)|^2 \le \int_0^1 k(x, y)^2 \, dy \, \lVert f \rVert^2$ verir. $x$ üzerinden integral alın.
+:::
+
+::: lean prop:bop-kernel-bound
 :::
 
 $V$ için sınır yine $1/\sqrt2$'dir. $K$ için daha iyidir: $\lVert k \rVert_{L^2}^2 = \frac1{90}$, dolayısıyla $\lVert K \rVert \le 1/\sqrt{90} \approx 0.1054$ olur. Bu, $1/\pi^2 \approx 0.1013$ gerçek değerine yakındır.
@@ -84,6 +93,9 @@ $$ \Big( \int_B k(x, y) |f(y)| \, d\nu(y) \Big)^2 \le \alpha \, p(x) \int_B k(x,
 $x$ üzerinden integral alın. Tonelli teoremi gereğince sağda önce $x$ üzerinden integral alabiliriz:
 $$ \int_A \Big( \int_B k |f| \, d\nu \Big)^2 d\mu \le \alpha \int_B \frac{f(y)^2}{q(y)} \Big( \int_A k(x, y) \, p(x) \, d\mu(x) \Big) d\nu(y) \le \alpha \beta \lVert f \rVert^2 . $$
 Demek ki $T f(x)$'i tanımlayan integral hemen her $x$ için mutlak yakınsar ve $\lVert T f \rVert^2 \le \alpha \beta \lVert f \rVert^2$ olur.
+:::
+
+::: lean prop:bop-schur
 :::
 
 Ağırlıklar, $T$'nin en çok uzattığı fonksiyonlara yakın olmalıdır. $V$ için yukarıdaki hesap $p(x) = \sin(\pi x/2)$ ve $q(y) = \cos(\pi y/2)$ fonksiyonlarını akla getirir. İkisi de $(0, 1)$ üzerinde pozitiftir.
@@ -111,6 +123,9 @@ $$ \sum_{j \ge 1} h_{ij} \, q_j = \sum_{j \ge 1} u\big(j - \tfrac12\big) , \qqua
 $y^{-1/2}$ ve $1/(y + c)$ fonksiyonları $(0, \infty)$ üzerinde pozitif, azalan ve dışbükeydir. $(v w)'' = v'' w + 2 v' w' + v w'' \ge 0$ olduğundan çarpımları $u$ da dışbükeydir. Dışbükey bir $u$ için $[j - 1, j]$ aralığının orta noktasındaki teğet, grafiğin altında kalır. Teğetin aralık üzerinden integralini almak $u(j - \frac12) \le \int_{j-1}^j u$ verir. $j$ üzerinden toplayın ve $y = c t^2$ koyun:
 $$ \sum_{j \ge 1} u\big(j - \tfrac12\big) \le \int_0^\infty \frac{y^{-1/2}}{y + c} \, dy = \frac{2}{\sqrt{c}} \int_0^\infty \frac{dt}{1 + t^2} = \frac{\pi}{\sqrt{c}} = \pi \, p_i . $$
 Demek ki $\alpha = \beta = \pi$ ve $\lVert H \rVert \le \pi$ olur. Çift toplamın sınırı $|\langle H a, b \rangle| \le \lVert H a \rVert_2 \lVert b \rVert_2$ eşitsizliğinden çıkar.
+:::
+
+::: lean thm:bop-hilbert-inequality
 :::
 
 $\pi$ sabiti en iyisidir (@exr:bop-schur-1911). $H$'nin $n \times n$ kesitlerinin normları $\pi$'ye doğru yavaşça yükselir ve $n = 1000$'de norm hâlâ $2.45$'in altındadır (@exr:bop-compute).

@@ -1,7 +1,7 @@
 ---
 title: "Dışbükey kümeler ve Mazur lemması"
 source: content/N7-functional-analysis/07-weak-topologies/03-wtop-mazur.md
-source_hash: "66ab82ad"
+source_hash: "fd83688b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Zayıf topoloji daha kaba olduğundan, zayıf kapalı bir küme normda kapalıd�
 
 ::: definition def:wtop-closed-convex-hull (Kapalı dışbükey örtü)
 $A$, bir $X$ normlu uzayının bir alt kümesi olsun. $\operatorname{conv} A$ dışbükey örtüsü, $a_i \in A$, $t_i \ge 0$ ve $\sum_i t_i = 1$ olan $\sum_{i=1}^n t_i a_i$ dışbükey bileşimlerinin kümesidir. $\operatorname{conv} A$'nın normdaki kapanışı olan $\overline{\operatorname{conv}}\, A$ kümesine $A$'nın **kapalı dışbükey örtü**sü (closed convex hull) denir.
+:::
+
+::: lean def:wtop-closed-convex-hull
 :::
 
 Dışbükey bir kümenin kapanışı dışbükeydir: $y_k, z_k$ kümede olmak üzere $y_k \to y$ ve $z_k \to z$ ise $(1 - t) y_k + t z_k \to (1 - t) y + t z$ olur. Demek ki $\overline{\operatorname{conv}}\, A$, $A$'yı içeren kapalı dışbükey bir kümedir. $A$'yı içeren her kapalı dışbükey küme $\operatorname{conv} A$'yı ve onun kapanışını içerir. Demek ki $\overline{\operatorname{conv}}\, A$, $A$'yı içeren en küçük kapalı dışbükey kümedir.
@@ -23,6 +26,9 @@ $X$ bir normlu uzay olsun.
 
 ::: proof
 1\. madde için $A$ dışbükey ve normda kapalı olsun ve $x_0 \notin A$ olsun. @cor:hahn-closed-convex gereğince $c = \sup_A f < f(x_0)$ olan bir $f \in X^*$ vardır. $\{ x : f(x) > c \}$ kümesi zayıf açıktır, $x_0$'ı içerir ve $A$ ile kesişmez. Demek ki $A$'nın tümleyeni zayıf açıktır. Karşıtı her küme için geçerlidir. @exr:wtop-mazur, 2. maddeyi 1. maddeden çıkarmanızı ister.
+:::
+
+::: lean thm:wtop-mazur
 :::
 
 2\. madde **Mazur lemması**dır (Mazur's lemma). Bir zayıf limit, dizinin ortalamalarının normda bir limitidir. $\ell^2$ içinde $e_n \rightharpoonup 0$ için, $y_n = \frac1n (e_1 + \dots + e_n)$ ortalamalarında $\lVert y_n \rVert = 1/\sqrt{n} \to 0$ olur. @fig:wtop-mazur içindeki resim onları gösteriyor. $c_0$ içinde $e_1, \dots, e_n$'nin ortalamasının normu $1/n$'dir.
@@ -67,6 +73,9 @@ $A$, bir $X$ normlu uzayının kapalı dışbükey bir alt kümesi olsun ve $\va
 
 ::: proof
 1\. maddedeki küme, $\varphi$ dışbükey olduğundan dışbükeydir; $\varphi$ sürekli ve $A$ kapalı olduğundan normda kapalıdır. Demek ki @thm:wtop-mazur gereğince zayıf kapalıdır. 2\. madde için, $A$ zayıf kapalıdır, dolayısıyla $x \in A$ olur. $L = \liminf_n \varphi(x_n)$ olsun ve $\varphi(x) > L$ olduğunu varsayın. $L < c < \varphi(x)$ olan bir $c$ seçin. Sonsuz çoklukta $x_n$, zayıf kapalı $\{ \varphi \le c \}$ kümesindedir ve bu $x_n$'ler $x$'e zayıf yakınsayan bir alt dizi oluşturur. Demek ki $\varphi(x) \le c$ olur; bu yanlıştır. Norm, $A = X$ üzerinde dışbükey ve süreklidir.
+:::
+
+::: lean cor:wtop-lower-semicontinuous
 :::
 
 Eşitsizlik kesin olabilir: $\ell^2$ içinde $e_n \rightharpoonup 0$ ve $\lVert 0 \rVert = 0 < 1$'dir. Bir zayıf limit norm kaybedebilir ve hiç norm kazanamaz. Bir Hilbert uzayında bu kayıp, normda yakınsamaya karar verir: $x_n \rightharpoonup x$ ve $\lVert x_n \rVert \to \lVert x \rVert$ ise $\lVert x_n - x \rVert \to 0$ olur. @exr:wtop-norms bunu ispatlar ve $c_0$ içinde bozulduğunu gösterir.

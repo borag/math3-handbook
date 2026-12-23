@@ -1,7 +1,7 @@
 ---
 title: Yol bağlantılı kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/06-top-connected.md
-source_hash: "c994e7ee"
+source_hash: "52d954cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N1'in ara değer teoremi (@thm:intermediate-value), bir aralıkta sürekli olan 
 
 ::: definition def:path-connected (Yol ve yol bağlantılı küme)
 Sürekli bir $\boldsymbol{\gamma} \colon [0, 1] \to A$ dönüşümüne $A \subseteq \mathbb{R}^n$ kümesinde bir **yol** (path) denir. Yol, $\boldsymbol{\gamma}(0)$ başlangıç noktasını $\boldsymbol{\gamma}(1)$ bitiş noktasına birleştirir. $A$'nın herhangi iki noktası $A$ içinde bir yolla birleştiriliyorsa $A$ kümesine **yol bağlantılı** (path-connected) denir.
+:::
+
+::: lean def:path-connected
 :::
 
 $\mathbf{a}$ noktasından $\mathbf{b}$ noktasına giden doğru parçası $\boldsymbol{\gamma}(t) = (1 - t)\mathbf{a} + t\mathbf{b}$ yoludur ve bu yol @prop:top-continuity-rules gereğince süreklidir. Herhangi iki noktası arasındaki doğru parçasını içeren bir $A$ kümesine **dışbükey küme** (convex set) denir. Dışbükey kümeler yol bağlantılıdır. Her yuvar dışbükeydir: $\mathbf{a}, \mathbf{b} \in B(\mathbf{c}, r)$ ve $0 \le t \le 1$ ise şu geçerlidir:

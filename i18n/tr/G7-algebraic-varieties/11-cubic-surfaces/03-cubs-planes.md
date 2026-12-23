@@ -1,7 +1,7 @@
 ---
 title: "Beş düzlem"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/03-cubs-planes.md
-source_hash: "41ecbb87"
+source_hash: "ffc48d97"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Artık konikler için $\Delta$, düzlemin bir fonksiyonudur. $a, \dots, f$'nin d
 
 ::: definition def:cubs-tritangent (Üç teğetli düzlem)
 Pürüzsüz bir $S$ kübik yüzeyini üç doğruda kesen bir düzleme $S$'nin bir **üç teğetli düzlem**i (tritangent plane) denir.
+:::
+
+::: lean def:cubs-tritangent
 :::
 
 Üç doğru aynı noktadan geçmiyorsa düzlem, bunların ikisinin kesiştiği üç noktada teğet düzlemdir. Adın nedeni budur.

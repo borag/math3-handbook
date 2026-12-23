@@ -1,7 +1,7 @@
 ---
 title: "Étale ve dallanmamış morfizmalar"
 source: content/G13-schemes/10-smooth-morphisms/08-smo-etale.md
-source_hash: "3831e8bc"
+source_hash: "b3606d3c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir $f : X \to S$ morfizması, $x$'te göreli boyutu $0$ olan pürüzsüz bir mo
 
 Demek ki étale, $X$'in yerel olarak $n$ bilinmeyenli $n$ denklemle, tersinir bir Jacobi determinantıyla verildiği anlamına gelir. @prop:smo-locally-free gereğince bir étale morfizma dallanmamıştır. Stacks Project “dallanmamış” için, bizim gibi, “yerel olarak sonlu tipli” olmasını ister [@stacksproject2026], [@grothendieck1967] ise “yerel olarak sonlu sunumlu” olmasını ister. Yerel olarak Noether olan bir taban üzerinde bu aynıdır.
 
-::: proposition prop:smo-unramified (Bir noktada dallanmamış)
+::: proposition prop:smo-unramified (Bir noktada dallanmamış) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to S$ yerel olarak sonlu tipli, $x \in X$ ve $s = f(x)$ olsun. O zaman $f$, ancak ve ancak $\mathfrak{m}_x = \mathfrak{m}_s\mathcal{O}_{X,x}$ ve $\kappa(x)$, $\kappa(s)$'nin sonlu ayrılabilir bir genişlemesi ise $x$'te dallanmamıştır. $S$ bir cismin spektrumu ise $x$'te dallanmamış ve $x$'te étale aynı şeydir.
 :::
 
@@ -44,7 +44,7 @@ $\Omega = 0$ olduğundan bir kapalı daldırma dallanmamıştır. Yalnızca her 
 
 Pürüzsüz bir manifoldun yerel koordinatları vardır. Pürüzsüz bir şema üzerinde bu özelliği taşıyan fonksiyonlarımız vardır, ama tanımladıkları dönüşüm étaledir ve birebir olmak zorunda değildir.
 
-::: theorem thm:smo-etale-local (Étale koordinatlar)
+::: theorem thm:smo-etale-local (Étale koordinatlar) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to S$ bir morfizma ve $x \in X$ olsun.
 
 1. $f$, $x$'te göreli boyutu $d$ olan pürüzsüz bir morfizma ve $g_1, \dots, g_d$, $x$'in bir komşuluğunda, $dg_1, \dots, dg_d$'nin $\Omega_{X/S} \otimes \kappa(x)$'in bir tabanı olduğu fonksiyonlar olsun. O zaman $x$'in, üzerinde $g = (g_1, \dots, g_d) : U \to \mathbb{A}^d_S$'nin étale olduğu bir $U$ açık komşuluğu vardır.

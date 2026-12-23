@@ -1,7 +1,7 @@
 ---
 title: "Ağırlık kafesi"
 source: content/A9-lie-algebras/11-highest-weight-modules/02-hwm-weights.md
-source_hash: "e99e0e3f"
+source_hash: "07f2cb94"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $\lambda \in H^*$ ve $\alpha \in \Phi$ için $\langle\lambda, \alpha\rangle = \l
 $\Lambda = \{\lambda \in H^* : \langle\lambda, \alpha\rangle \in \mathbb{Z} \text{, şu köklerin her biri için: } \alpha \in \Phi\}$ kümesine $\Phi$'nin **ağırlık kafesi** (weight lattice) denir.
 :::
 
+::: lean def:hwm-weight-lattice
+:::
+
 $\Lambda$, $H^*$'ın bir alt grubudur. $Q$ [[root-lattice|kök kafesini]] içerir (@thm:rtsp-euclidean).
 
 Basit köklerin $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ eş kökleri $H$'nin bir tabanını oluşturur. Çünkü Killing formunun $H \cong H^*$ izomorfizması $h_{\alpha_i}$'yi $2\alpha_i/(\alpha_i, \alpha_i)$'ye götürür ve $\Delta$, $H^*$'ın bir tabanıdır. Demek ki dual taban vardır.
 
 ::: definition def:hwm-fundamental-weight (Temel ağırlıklar)
 $1 \leq i, j \leq \ell$ için $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ olan $\omega_1, \dots, \omega_\ell \in H^*$ elemanlarına **temel ağırlıklar** (fundamental weights) denir.
+:::
+
+::: lean def:hwm-fundamental-weight
 :::
 
 ::: proposition prop:hwm-lattice-basis (Ağırlık kafesinin bir tabanı) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
@@ -78,6 +84,9 @@ $S_\alpha$, @eq:rtsp-triple ile verilen $e_\alpha, h_\alpha, f_\alpha$ üçlüs�
 
 ::: definition def:hwm-dominant (Baskın ağırlıklar)
 $1 \leq i \leq \ell$ için $\langle\lambda, \alpha_i\rangle \geq 0$ olan bir $\lambda \in \Lambda$'ya **baskın ağırlık** (dominant weight) denir; baskın tam ağırlık da denir. Baskın ağırlıkların kümesi $\Lambda^+$'dır.
+:::
+
+::: lean def:hwm-dominant
 :::
 
 Demek ki baskın ağırlıklar, $\Lambda$'nın, @eq:wgrp-closed-chamber ile verilen $\overline{C}$ kapalı [[weyl-chamber|temel odasındaki]] noktalarıdır.

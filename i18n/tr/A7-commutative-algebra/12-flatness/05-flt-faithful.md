@@ -1,7 +1,7 @@
 ---
 title: "Sadık düzlük"
 source: content/A7-commutative-algebra/12-flatness/05-flt-faithful.md
-source_hash: "4c6608b4"
+source_hash: "db1dbbb2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,10 +32,16 @@ $\varphi : A \to B$ bir halka homomorfizması olsun.
 3. $B \to B_{\mathfrak{q}}$ yerelleştirmesi düzdür, dolayısıyla 2. madde gereğince $B_{\mathfrak{q}}$ düz bir $A$-modülüdür. 1. madde gereğince $A_{\mathfrak{p}} \otimes_A B_{\mathfrak{q}}$, $A_{\mathfrak{p}}$ üzerinde düzdür. Bu, $B_{\mathfrak{q}}$'nun, $A \setminus \mathfrak{p}$'nin görüntüsünde yerelleştirilmişidir; o görüntünün elemanları $B_{\mathfrak{q}}$'nun zaten tersinir elemanlarıdır, dolayısıyla bu, $B_{\mathfrak{q}}$'dur.
 :::
 
+::: lean prop:flt-base-change
+:::
+
 ## Sadık düz modüller
 
 ::: definition def:flt-faithfully-flat (Sadık düz modül)
 $M$ $A$-modülü düz ise ve her $N \ne 0$ $A$-modülü için $N \otimes_A M \neq 0$ ise $M$'ye **sadık düz modül** (faithfully flat module) denir. $B$ sadık düz bir $A$-modülü ise $A \to B$ halka homomorfizması sadık düzdür.
+:::
+
+::: lean def:flt-faithfully-flat
 :::
 
 $J \ne \emptyset$ olmak üzere serbest bir $A^{(J)}$ modülü sadık düzdür, çünkü $N \otimes_A A^{(J)} \cong N^{(J)}$'dir. Demek ki $A \to A[x]$ sadık düzdür. Sıfır modülü her halka üzerinde düzdür ve yalnızca sıfır halkası üzerinde sadık düzdür.
@@ -58,6 +64,9 @@ Düz bir $M$ $A$-modülü için aşağıdakiler denktir.
 *3, 1'i gerektirir.* $N \otimes_A M = 0$ ise $0 \to N \to 0$, $M$ ile tensörlendikten sonra tam olur. Demek ki kendisi tamdır ve $N = 0$ olur.
 :::
 
+::: lean prop:flt-faithful-module
+:::
+
 Halka homomorfizmaları için sadık düzlük, spektrumların dönüşümünün bir özelliğidir.
 
 ::: theorem thm:flt-faithful (Sadık düz halka homomorfizmaları)
@@ -76,12 +85,18 @@ Düz bir $\varphi : A \to B$ halka homomorfizması için aşağıdakiler denktir
 *3, 2'yi gerektirir.* $\mathfrak{q}$, $B$'nin $\mathfrak{m}$'nin üstünde bulunan bir asalı olsun. O zaman $\mathfrak{m}B \subseteq \mathfrak{q} \neq B$ olur.
 :::
 
+::: lean thm:flt-faithful
+:::
+
 ::: corollary cor:flt-local-faithful (Düz yerel homomorfizmalar)
 Yerel halkaların düz bir $A \to B$ yerel homomorfizması sadık düzdür, dolayısıyla $\operatorname{Spec} B \to \operatorname{Spec} A$ örtendir.
 :::
 
 ::: proof
 $\mathfrak{m}$ ve $\mathfrak{n}$ maksimal idealler olsun. O zaman $\mathfrak{m}B \subseteq \mathfrak{n} \neq B$'dir ve $\mathfrak{m}$, $A$'nın biricik maksimal idealidir. Demek ki @thm:flt-faithful teoreminin 2. maddesi geçerlidir.
+:::
+
+::: lean cor:flt-local-faithful
 :::
 
 Sonuç aşağı inmeyi verecektir. Karşıtı @exr:flt-local-faithful alıştırmasındadır.

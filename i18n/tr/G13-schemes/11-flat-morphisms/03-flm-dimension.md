@@ -1,7 +1,7 @@
 ---
 title: "Boyut"
 source: content/G13-schemes/11-flat-morphisms/03-flm-dimension.md
-source_hash: "520abc97"
+source_hash: "ea1f4ba7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Düzlemin patlatmasının fazla büyük olan tek bir lifi vardır. Bu kısmın teoremi “fazla büyük” sözünü bir sayıya dönüştürür.
 
-::: theorem thm:flm-dimension (Düz bir ailede boyutlar)
+::: theorem thm:flm-dimension (Düz bir ailede boyutlar) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to S$ yerel Noether şemalarının düz bir morfizması, $x \in X$ ve $s = f(x)$ olsun. O zaman şu geçerlidir:
 $$ \dim\mathcal{O}_{X,x} = \dim\mathcal{O}_{S,s} + \dim\mathcal{O}_{X_s,x} . $$ {#eq:flm-dimension}
 :::
@@ -37,7 +37,7 @@ Yerel Noether şemalarının herhangi bir morfizması için @eq:flm-dimension e�
 
 Bir cisim üzerindeki şemalar için yerel halkaları ifadeden çıkarabiliriz. $\dim_x X$'in, $x$'ten geçen bileşenlerin boyutlarının en büyüğü olduğunu hatırlayın (@eq:mph-local-dimension).
 
-::: corollary cor:flm-equal-dimension (Bütün liflerin boyutu aynıdır)
+::: corollary cor:flm-equal-dimension (Bütün liflerin boyutu aynıdır) {lean="none: the proof is long and is left to a later pass"}
 $X$ ve $S$, bir $k$ cismi üzerinde sonlu tipli indirgenemez şemalar ve $f : X \to S$ düz bir $k$-morfizması olsun. O zaman şu geçerlidir:
 $$ \dim_x X_{f(x)} = \dim X - \dim S \quad\text{şu noktaların her biri için: } x \in X . $$ {#eq:flm-equal-dimension}
 Demek ki boş olmayan her lifin her bileşeninin boyutu $\dim X - \dim S$'dir.

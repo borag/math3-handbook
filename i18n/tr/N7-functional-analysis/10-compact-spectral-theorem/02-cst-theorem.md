@@ -1,7 +1,7 @@
 ---
 title: "Spektral teorem"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/02-cst-theorem.md
-source_hash: "eac983a2"
+source_hash: "158eb145"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ \lVert T x_n - \mu x_n \rVert^2 = \lVert T x_n \rVert^2 - 2 \mu \langle x_n, 
 $T$ kompakt ve $(x_n)$ sınırlı olduğundan, bunun bir alt dizisi için $T x_{n_k} \to y$ olur. O zaman $\mu x_{n_k} \to y$ de olur, dolayısıyla $\lVert y \rVert = |\mu| > 0$'dır. Süreklilik gereğince $T y = \lim T(\mu x_{n_k}) = \mu y$ olur. Demek ki $\mu$, özvektörü $y$ olan bir özdeğerdir.
 :::
 
+::: lean prop:cst-norm-eigenvalue
+:::
+
 $K$ için önerme, @exr:bop-k-norm alıştırmasındaki $\lVert K \rVert = 1/\pi^2$ özdeğerini verir. Karmaşık skalerler için ikinci bir yol vardır. @thm:sptr-self-adjoint gereğince $W(T)$'nin uç noktaları $\sigma(T)$ içindedir ve @prop:sptr-numerical-norm gereğince modülü daha büyük olanı $\lVert T \rVert$ ya da $-\lVert T \rVert$'dir. $T \ne 0$ için @thm:fred-spectrum teoreminin 1. maddesi onu bir özdeğer yapar.
 
 ## Adım 2: değişmez tümleyenler
@@ -40,6 +43,9 @@ $T \in B(H)$ öz-eşlenik ve $E \subseteq H$, $T(E) \subseteq E$ olan bir alt uz
 
 ::: proof
 $y \in E^\perp$ ve $x \in E$ olsun. O zaman $T x \in E$'dir, dolayısıyla $\langle x, T y \rangle = \langle T x, y \rangle = 0$ olur. Böylece $T y \in E^\perp$ olur. $T$'nin $E^\perp$'e kısıtlaması olan $S$, $x, y \in E^\perp$ için $\langle x, S y \rangle = \langle S x, y \rangle$ eşitliğini sağlar, dolayısıyla öz-eşleniktir. $E^\perp$'in birim yuvarı $H$'nin birim yuvarının içindedir, dolayısıyla onun $S$ altındaki görüntüsü $H$ içinde göreli kompakttır. $E^\perp$ kapalı olduğundan bu görüntünün kapanışı $E^\perp$ içindedir ve orada kompakttır.
+:::
+
+::: lean prop:cst-invariant
 :::
 
 ## Adım 3: özvektörlerin bir dizisi
@@ -76,6 +82,9 @@ Madde 3 için $P x = \sum_n \langle e_n, x \rangle e_n$, $e_n$'lerin kapalı $E$
 Madde 4 için $\mu \ne 0$ ile $T x = \mu x$ olsun. O zaman @eq:cst-expansion gereğince $x = T x / \mu$, $E$ içindedir ve @eq:cst-expansion eşitliğinin $e_m$ ile iç çarpımı $(\mu_m - \mu) \langle e_m, x \rangle = 0$ verir. Demek ki $x$, $\mu_m = \mu$ olan sonlu sayıda $e_m$'nin bir bileşimidir.
 :::
 
+::: lean thm:cst-spectral
+:::
+
 Buna **kompakt öz-eşlenik operatörler için spektral teorem** (spectral theorem for compact self-adjoint operators) denir. $H$'nin ayrılabilir olduğu varsayılmadan geçerlidir. $(\mu_n)$ dizisi, sıfırdan farklı her özdeğeri, özuzayının sonlu olan boyutu kadar sayıda listeler. Bu, yine @thm:fred-spectrum teoreminin 1. ve 2. maddeleridir; bu kez ispat gerçek skalerler için de geçerlidir. @fig:cst-steps içindeki resim dört adımı $\mathbb{R}^3$'te gösteriyor.
 
 ::: figure fig:cst-steps {fig=n7-cst-steps width=0.5}
@@ -88,6 +97,9 @@ $H$ ayrılabilir ve $T \in B(H)$ kompakt ve öz-eşlenik olsun. O zaman $H$'nin,
 
 ::: proof
 Kapalı $\ker T$ alt uzayı ayrılabilirdir, dolayısıyla @thm:hilb-separable gereğince sayılabilir bir tam ortonormal sistemi vardır. Bu sistemin vektörleri $0$ için özvektörlerdir. $e_n$'lerle birlikte ortonormal bir sistem oluştururlar ve bu sistem @thm:cst-spectral teoreminin 3. maddesi gereğince tamdır.
+:::
+
+::: lean cor:cst-eigenbasis
 :::
 
 ## Yeniden sinüsler

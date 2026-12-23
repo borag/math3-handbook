@@ -1,7 +1,7 @@
 ---
 title: Kararlılık
 source: content/D3-graph-theory/08-turan/04-tur-stability.md
-source_hash: "97e5c7b5"
+source_hash: "fefb5a84"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ $$ \delta(G) > \frac{3r - 4}{3r - 1}\, n $$
 $r = 2$ için sabit $2/5$'tir. $C_5$'in, parçaları $a$ köşeli olan şişirilmesini ve $T_{r-2}(3a(r-2))$ çizgesini alın, birinin her köşesini ötekinin her köşesine bağlayın. Bu çizge $(3r-1)a$ köşe üzerinde $(3r-4)a$ dereceli düzenlidir, $K_{r+1}$ içermez ve $r + 1$ renk gerektirir. Dolayısıyla sabit keskindir.
 :::
 
-İkinci bir kararlılık türü dereceleri değil ayrıtları sayar. Erdős ve Simonovits, $K_{r+1}$ içermeyen ve $t_r(n) - o(n^2)$ ayrıtlı bir çizgenin, $o(n^2)$ ayrıt eklenip çıkarılarak $T_r(n)$'e dönüştürülebileceğini ispatladı. Yani ekstremale yakın çizgeler, ekstremal çizgeye yakındır. D7 Ekstremal Kombinatorik bunu düzenlilik lemmasıyla ispatlar.
+İkinci bir kararlılık türü dereceleri değil ayrıtları sayar. Erdős ve Simonovits, $K_{r+1}$ içermeyen ve $t_r(n) - o(n^2)$ ayrıtlı bir çizgenin, $o(n^2)$ ayrıt eklenip çıkarılarak $T_r(n)$'e dönüştürülebileceğini ispatladı. Yani ekstremale yakın çizgeler, ekstremal çizgeye yakındır. D7 Ekstremal Kombinatorik, Bölüm 1 bunu, değişikliklerin sayısı için açık bir sınırla ispatlar.
 
 ::: check chk:tur-stability
 1. @thm:tur-andrasfai ispatı neden uzunluğu tek sayı olan herhangi bir döngüye değil, bunların en kısasına ihtiyaç duyar?

@@ -1,7 +1,7 @@
 ---
 title: "Regüler fonksiyonlar"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/02-mrat-regular.md
-source_hash: "b08f3b95"
+source_hash: "ab69f502"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Afin doğru, projektif doğru ve orijini çıkarılmış düzlem aynı teoriye a
 Bir $Z \subseteq \mathbb{P}^n$ projektif varyetesinin bir $X$ açık alt kümesine, $\mathbb{P}^n$'nin bir alt kümesi olarak taşıdığı Zariski topolojisiyle birlikte, **kuazi projektif varyete** (quasi-projective variety) denir.
 :::
 
+::: lean def:mrat-quasi-projective
+:::
+
 Projektif varyeteler kuazi projektiftir. $\mathbb{A}^n$'yi $\mathbb{P}^n$'nin $U_0$ standart afin parçası olarak görürüz. O zaman bir $X \subseteq \mathbb{A}^n$ varyetesi, projektif kapanışının $\overline{X} \cap U_0$ açık alt kümesidir, dolayısıyla kuazi projektiftir. Kuazi projektif bir varyetenin açık bir alt kümesi kuazi projektiftir, kapalı bir alt kümesi de öyledir. Bölüm 1'deki gibi varyeteler indirgenebilir olabilir. Bir ifade indirgenemez bir varyete gerektirdiğinde bunu söyleriz.
 
 Aynı dereceden iki formun $G/H$ oranının, $H(a) \ne 0$ olan her $p = [a]$ noktasında bir değeri vardır, çünkü koordinatlardaki bir $\lambda$ çarpanı sadeleşir. Her noktanın yakınında izin verdiğimiz fonksiyonlar bunlardır.
 
 ::: definition def:mrat-regular (Regüler fonksiyon)
 $X \subseteq \mathbb{P}^n$ kuazi projektif bir varyete olsun. Bir $f : X \to k$ fonksiyonuna, her $p \in X$ için şu koşul sağlanıyorsa **regüler fonksiyon** (regular function) denir. $p$'nin öyle bir $U \subseteq X$ açık komşuluğu ve aynı dereceden öyle iki $G$ ve $H$ formu vardır ki $H$'nin $U$ içinde sıfırı yoktur ve $U$ üzerinde $f = G/H$ olur. Bir $U \subseteq X$ açık kümesi üzerindeki regüler fonksiyonlar $\mathcal{O}_X(U)$ kümesini oluşturur.
+:::
+
+::: lean def:mrat-regular
 :::
 
 Regüler fonksiyonların toplamları ve çarpımları regülerdir, dolayısıyla $\mathcal{O}_X(U)$ bir $k$-cebiridir. Regüler bir $f$ fonksiyonunun sıfırı yoksa $1/f = H/G$ regülerdir. Tanım yereldir: bir fonksiyon, $U$'nun bir açık örtüsünün her kümesi üzerinde regüler olduğu anda $U$ üzerinde regülerdir.

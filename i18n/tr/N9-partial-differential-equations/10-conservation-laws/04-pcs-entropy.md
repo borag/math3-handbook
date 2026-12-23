@@ -1,7 +1,7 @@
 ---
 title: "Kruzkov'un entropi çözümleri"
 source: content/N9-partial-differential-equations/10-conservation-laws/04-pcs-entropy.md
-source_hash: "08a6965d"
+source_hash: "2511a498"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $f \in C^1(\mathbb{R})$ olsun ve $g$, $\mathbb{R}$ üzerinde sınırlı ve ölç
 1. her $k \in \mathbb{R}$ ve $\mathbb{R} \times (0, \infty)$ üzerindeki her $\psi \ge 0$ test fonksiyonu için
 $$ \iint \big( |u - k| \, \psi_t + Q(u, k) \, \psi_x \big) \, dx \, dt \ge 0 ; $$ {#eq:pcs-entropy}
 2. her $R > 0$ için, hemen her $t$ için, $t \to 0$ iken $\int_{-R}^R |u(x, t) - g(x)| \, dx \to 0$.
+:::
+
+::: lean def:pcs-entropy-solution
 :::
 
 2\. madde verilerin hangi anlamda alındığını söyler. 1. madde denklemi içerir. $|u| \le B$ ve $k = B$ ise $|u - k| = B - u$ ve $Q(u, k) = f(B) - f(u)$'dur. Sabitlerin integrali $0$'dır ve @eq:pcs-entropy, $\iint (u\psi_t + f(u)\psi_x) \le 0$ olur. $k = -B$ için $\ge 0$ elde ederiz. Demek ki $\psi \ge 0$ için eşitlik sağlanır. Her test fonksiyonu böyle iki fonksiyonun farkıdır: $0 \le \omega \in C^1$ kompakt destekli ve $\omega \ge |\psi|$ ise $\psi = (\psi + \omega) - \omega$'dır. @lem:pcs-start gereğince her entropi çözümü bir integral çözümüdür.

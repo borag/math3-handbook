@@ -1,7 +1,7 @@
 ---
 title: "Kare integrallenebilir formlar"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/03-hodg-l2.md
-source_hash: "4af0477d"
+source_hash: "782b72e7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Demek ki $(k_n)$ bir Cauchy dizisidir. $V$ tam olduğundan bunun bir $k$ limiti 
 2. $z = x - k$ ve $k' \ne 0$ olmak üzere $k' \in K$ olsun, ayrıca $c = \langle z, k' \rangle / \| k' \|^2$ olsun. O zaman
 $$ \delta^2 \le \| z - c k' \|^2 = \| z \|^2 - \frac{| \langle z, k' \rangle |^2}{\| k' \|^2} = \delta^2 - \frac{| \langle z, k' \rangle |^2}{\| k' \|^2} , $$
 dolayısıyla $\langle z, k' \rangle = 0$'dır. Böylece $z \in K^\perp$ olmak üzere $x = k + z$ olur. Bu türden $x = k_1 + z_1$ de sağlanıyorsa $k - k_1 = z_1 - z$, $K$'nin de $K^\perp$'in de içindedir. Demek ki kendisine ortogonaldir ve $0$'dır.
+:::
+
+::: lean thm:hodg-projection
 :::
 
 ::: figure fig:hodg-projection {fig=g6-hodg-projection width=0.9}

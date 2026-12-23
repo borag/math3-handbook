@@ -1,7 +1,7 @@
 ---
 title: Hiperboloit modeli
 source: content/G2-classical-geometry/10-hyperboloid/02-hyb-model.md
-source_hash: "0375eea9"
+source_hash: "49cab0d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $W$, $0$'dan geçen bir düzlem olmak üzere boş olmayan bir $\mathbf{H}^2 \cap
 
 $0$'dan geçen bir düzlem, bir $a \ne 0$ için $\{ x : a \cdot x = 0 \}$ kümesidir. $n = J a$ ile bu düzlem $n^{\perp}$ olur ve $n$ vektörüne $\mathbf{H}^2 \cap n^{\perp}$ doğrusunun bir normali deriz.
 
-::: proposition prop:hyb-line-normal (Doğruların normalleri)
+::: proposition prop:hyb-line-normal (Doğruların normalleri) {lean="none: this library has not stated it yet"}
 $n \ne 0$ olsun. $n^{\perp}$ düzlemi $\mathbf{H}^2$ ile ancak ve ancak $n$ uzay benzeri ise kesişir.
 :::
 
@@ -61,7 +61,7 @@ $p$, $L_n$ üzerinde olsun. @lem:hyb-complement gereğince $n^{\perp} \cap p^{\p
 $$L_n = \{ \gamma(t) = \cosh t \, p + \sinh t \, u : t \in \mathbb{R} \},$$
 ve @ex:hyb-distance örneğindeki gibi $d(\gamma(s), \gamma(t)) = |t - s|$ olur. Her doğru, $\mathbb{R}$'nin bir kopyasıdır.
 
-::: proposition prop:hyb-unique-line (İki noktadan geçen doğru)
+::: proposition prop:hyb-unique-line (İki noktadan geçen doğru) {lean="none: this library has not stated it yet"}
 $\mathbf{H}^2$'nin iki farklı $x$ ve $y$ noktasından tek bir hiperbolik doğru geçer. $\langle n, n \rangle = 1$ olacak biçimde ölçeklenmiş $J(x \times y)$ vektörü bu doğrunun bir normalidir.
 :::
 
@@ -79,7 +79,7 @@ $y^{\perp}$ üzerinde form bir iç çarpımdır.
 $x$ ve $z$, $y$'den farklı noktalar olsun; $y$'den bu noktalara doğru yönler $u$ ve $v$ olsun. $y$ noktasında $x$'e ve $z$'ye giden doğru parçaları arasındaki açı, $[0, \pi]$ aralığında $\cos \theta = \langle u, v \rangle$ olan $\theta$ sayısıdır.
 :::
 
-::: theorem thm:hyb-triangle-inequality (Üçgen eşitsizliği)
+::: theorem thm:hyb-triangle-inequality (Üçgen eşitsizliği) {lean="none: the proof is long and is left to a later pass"}
 $\mathbf{H}^2$'nin $x$, $y$, $z$ noktaları için $a = d(y, x)$, $b = d(y, z)$ ve $y$ noktasındaki açı $\theta$ ise şu eşitlik geçerlidir:
 $$\cosh d(x, z) = \cosh a \cosh b - \sinh a \sinh b \cos \theta.$$
 Dolayısıyla $d(x, z) \le d(x, y) + d(y, z)$ olur; eşitlik ancak ve ancak $y$, $x$ ile $z$'den geçen doğru üzerinde ve bu iki noktanın arasında ise sağlanır.

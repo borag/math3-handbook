@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet karakterleri"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/04-fagr-dirichlet.md
-source_hash: "d89a7e8a"
+source_hash: "226d9a04"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $q \ge 1$ olsun. $q$ modülünde $\gcd(a, q) = 1$ olan $a$ sınıfları, çarpma
 $\chi$, $(\mathbb{Z}/q\mathbb{Z})^\times$'nin bir karakteri olsun. $\mathbb{Z}$ üzerinde, yine $\chi$ diye yazılan
 $$ \chi(n) = \begin{cases} \chi(n \bmod q) & \text{eğer } \gcd(n, q) = 1 , \\ 0 & \text{diğer durumlarda} \end{cases} $$ {#eq:fagr-dirichlet-character}
 fonksiyonuna $q$ modülünde bir **Dirichlet karakteri** (Dirichlet character) denir.
+:::
+
+::: lean def:fagr-dirichlet-character
 :::
 
 Bir [[dirichlet-character|Dirichlet karakterinin]] periyodu $q$'dur ve bütün $m, n$ tam sayıları için $\chi(mn) = \chi(m)\chi(n)$ olur: bunlardan birinin $q$ ile ortak bir çarpanı varsa $mn$'nin de vardır ve iki taraf da $0$'dır. @eq:fagr-dual-size gereğince $q$ modülünde $\varphi(q)$ tane Dirichlet karakteri vardır. Aşikâr karakterden gelen, $\chi_0$'dır. Değeri, $\gcd(n, q) = 1$ olan $n$'lerde $1$, öbürlerinde $0$'dır.
@@ -43,6 +46,9 @@ burada $\chi$, $q$ modülündeki $\varphi(q)$ Dirichlet karakterinin hepsini dol
 
 ::: proof
 $\gcd(n, q) = 1$ ise bu, $G = (\mathbb{Z}/q\mathbb{Z})^\times$ grubu üzerinde, $a$ ve $n$'nin sınıfları için @eq:fagr-dual-orthogonality eşitliğidir. $\gcd(n, q) > 1$ ise bütün $\chi(n)$'ler $0$'dır ve $\gcd(a, q) = 1$ olduğundan $n \equiv a$ olanaksızdır.
+:::
+
+::: lean prop:fagr-progression
 :::
 
 $q = 5$ ve $a = 2$ için $\overline{\chi_k(2)}$ değerleri $1, -i, -1, i$'dir. $n = 2$'de toplam $\frac14(1 + 1 + 1 + 1) = 1$, $n = 3$'te $\frac14(1 - 1 + 1 - 1) = 0$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlar"
 source: content/G7-algebraic-varieties/01-affine-varieties/06-avar-products.md
-source_hash: "ef52de21"
+source_hash: "931fae87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Düzlem iki doğrunun çarpımıdır. $X \subseteq \mathbb{A}^n$ ve $Y \subseteq
 
 ::: definition def:avar-product (Varyetelerin çarpımı)
 $X \subseteq \mathbb{A}^n$ ve $Y \subseteq \mathbb{A}^m$ afin varyeteler olsun. $p \in X$ ve $q \in Y$ olan $(p, q) \in \mathbb{A}^{n + m}$ noktalarının, $\mathbb{A}^{n + m}$'nin Zariski topolojisiyle birlikte, $X \times Y$ kümesine **varyetelerin çarpımı** (product of varieties) denir.
+:::
+
+::: lean def:avar-product
 :::
 
 $\mathbb{A}^n$'nin koordinatları $x_1, \dots, x_n$, $\mathbb{A}^m$'ninkiler $y_1, \dots, y_m$ olsun. $X \times Y$ kümesi $\mathbb{A}^{n + m}$'de kapalıdır: $I(X)$'in $x_i$'lere göre yazılan polinomlarının ve $I(Y)$'nin $y_j$'lere göre yazılan polinomlarının sıfır kümesidir. $X$'e ve $Y$'ye izdüşümler polinom dönüşümleridir. Bir $Z$ varyetesinden $X \times Y$'ye bir polinom dönüşümü, bir $Z \to X$ ve $Z \to Y$ polinom dönüşümleri çiftiyle aynı şeydir, çünkü koordinatları bu iki dönüşümün koordinatlarıdır.

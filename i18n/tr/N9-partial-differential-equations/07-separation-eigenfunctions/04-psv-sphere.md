@@ -1,7 +1,7 @@
 ---
 title: "Küre ve yuvar"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/04-psv-sphere.md
-source_hash: "b0854b61"
+source_hash: "00532b19"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $S$, $\mathbb{R}^3$'ün birim küresi ve $r = |x|$ olsun. Düzlemde $r^m \cos m\
 
 ::: definition def:psv-spherical-harmonic (Küresel harmonik)
 $l$ dereceli bir **küresel harmonik** (spherical harmonic), bir $p \in \mathcal{H}_l$ polinomunun $S$'ye kısıtlamasıdır.
+:::
+
+::: lean def:psv-spherical-harmonic
 :::
 
 $p(x) = r^l p(x/r)$ olduğundan polinom ve kısıtlaması birbirini belirler. $l = 2$ için bağımsız beş tane vardır (@ex:plp-degree-two).

@@ -1,7 +1,7 @@
 ---
 title: "Zayıf-yıldız topolojisi"
 source: content/N7-functional-analysis/07-weak-topologies/04-wtop-weak-star.md
-source_hash: "8876fbf7"
+source_hash: "642d4ce7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir normlu uzayın $X^*$ duali bir normlu uzaydır, dolayısıyla kendi zayıf t
 
 ::: definition def:wtop-weak-star (Zayıf-yıldız topolojisi)
 $X$ bir normlu uzay olsun. $x \in X$ olmak üzere $f \mapsto f(x)$ dönüşümlerinin başlangıç topolojisine $X^*$'ın **zayıf-yıldız topolojisi** (weak-star topology) denir. $X^*$ içindeki bir $(f_\alpha)$ ağı, her $x \in X$ için $f_\alpha(x) \to f(x)$ ise $f$'ye zayıf-yıldız yakınsar.
+:::
+
+::: lean def:wtop-weak-star
 :::
 
 Kısım 7.2'deki gibi, $x_1, \dots, x_n \in X$ ve $\varepsilon > 0$ olmak üzere
@@ -39,6 +42,9 @@ $t_\alpha \to t$, $K$ içinde yakınsak bir ağ olsun. Her $u \in C(K)$ için $\
 2\. madde için, $|u(s) - u(t)| \le 2 \lVert u \rVert_\infty$ olduğundan $\lVert \delta_s - \delta_t \rVert \le 2$'dir. Urysohn lemması (@thm:ury-urysohn), $u(s) = 1$ ve $u(t) = -1$ olan sürekli bir $u \colon K \to [-1, 1]$ verir. O zaman $(\delta_s - \delta_t)(u) = 2$ olur.
 :::
 
+::: lean prop:wtop-dirac
+:::
+
 Demek ki $C[0, 1]^*$ içinde $\delta_{1/n}$ nokta kütleleri $\delta_0$'a zayıf-yıldız yakınsar, oysa her $n$ için $\lVert \delta_{1/n} - \delta_0 \rVert = 2$'dir. @fig:wtop-dirac içindeki resim bir $u$ fonksiyonunu ve $u(1/n)$ değerlerini gösteriyor.
 
 ::: figure fig:wtop-dirac {fig=n7-wtop-dirac width=0.95}
@@ -50,6 +56,9 @@ $[0, 1]$ üzerinde sürekli bir $u$ fonksiyonu ve $n = 1, \dots, 8$ için $1/n$'
 ::: definition def:wtop-polar (Kutupsal küme)
 $A$, bir $X$ normlu uzayının bir alt kümesi olsun. $A$'nın **kutupsal küme**si (polar set) şudur:
 $$ A^\circ = \{ f \in X^* : |f(x)| \le 1 \text{ şu noktaların her biri için: } x \in A \} . $$
+:::
+
+::: lean def:wtop-polar
 :::
 
 Kutupsal küme, $x \in A$ için $\{ f : |f(x)| \le 1 \}$ kümelerinin kesişimidir. Bunların her biri zayıf-yıldız kapalı ve dışbükeydir, dolayısıyla $A^\circ$ zayıf-yıldız kapalı ve dışbükeydir. Daha büyük bir kümenin kutupsal kümesi daha küçüktür. Kapalı birim yuvarın kutupsal kümesi, $X^*$'ın normunun tanımı gereğince $\overline{B}_X^\circ = \overline{B}_{X^*}$'dır. $\{ \lVert x \rVert \le r \}$ yuvarının kutupsal kümesi $\{ \lVert f \rVert \le 1/r \}$ yuvarıdır.

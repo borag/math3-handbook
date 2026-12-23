@@ -1,7 +1,7 @@
 ---
 title: "Türetmeler"
 source: content/A9-lie-algebras/01-lie-algebras/06-lalg-derivations.md
-source_hash: "a01963b7"
+source_hash: "32f3b257"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısım 1.2, $z \mapsto [x, z]$ dönüşümü için $(fg)' = f'g + fg'$ çarpım
 
 ::: definition def:lalg-derivation (Türetme)
 Bir $L$ Lie cebiri için, bütün $x, y \in L$ için $D[x, y] = [Dx, y] + [x, Dy]$ olan bir $D : L \to L$ doğrusal dönüşümüne $L$ **Lie cebirinin türetmesi** (derivation of a Lie algebra) denir. $L$'nin türetmelerinin kümesine $\operatorname{Der} L$ yazarız.
+:::
+
+::: lean def:lalg-derivation
 :::
 
 $\operatorname{Der} L$, $\mathfrak{gl}(L)$'nin bir alt uzayıdır. $(fg)'' = f''g + 2f'g' + fg''$ eşitliğinin gösterdiği gibi bileşke altında kapalı değildir, ama parantez fazla terimi yok eder.
@@ -26,10 +29,16 @@ $$ DD'[x, y] = D([D'x, y] + [x, D'y]) = [DD'x, y] + [D'x, Dy] + [Dx, D'y] + [x, 
 $D$ ile $D'$'nün yerlerini değiştirin ve çıkarın. Ortadaki iki terim her iki açılımda da bulunur ve birbirini götürür; geriye $(DD' - D'D)[x, y] = [(DD' - D'D)x, y] + [x, (DD' - D'D)y]$ kalır. Demek ki $[D, D'] = DD' - D'D$ bir türetmedir.
 :::
 
+::: lean prop:lalg-der-subalgebra
+:::
+
 $x \in L$ için, $L \to L$, $y \mapsto [x, y]$ doğrusal dönüşümüne $\operatorname{ad} x$ yazarız. Jacobi özdeşliğinin @eq:lalg-jacobi-leibniz biçimi $\operatorname{ad} x \, [y, z] = [\operatorname{ad} x \, y, z] + [y, \operatorname{ad} x \, z]$ olduğunu söyler. Demek ki $\operatorname{ad} x$ bir türetmedir.
 
 ::: definition def:lalg-inner-derivation (İç türetme)
 $L$'nin bir türetmesi bir $x \in L$ için $\operatorname{ad} x$'e eşitse, ona **iç türetme** (inner derivation) denir.
+:::
+
+::: lean def:lalg-inner-derivation
 :::
 
 İç türetmeler, çekirdeği $Z(L)$ merkezi olan $\operatorname{ad} : L \to \operatorname{Der} L$ dönüşümünün görüntüsünü oluşturur. Demek ki boyutları $\dim L - \dim Z(L)$'dir. $\operatorname{Der} L$'nin bir idealini oluştururlar. $D \in \operatorname{Der} L$ ve $x, y \in L$ için $[D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y)$'dir, dolayısıyla $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ yine bir iç türetmedir.

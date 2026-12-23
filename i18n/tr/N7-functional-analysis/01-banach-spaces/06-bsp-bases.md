@@ -1,7 +1,7 @@
 ---
 title: Ayrılabilirlik ve tabanlar
 source: content/N7-functional-analysis/01-banach-spaces/06-bsp-bases.md
-source_hash: "6a0bd751"
+source_hash: "1e8da29c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,10 +28,16 @@ $\ell^\infty$ ve $L^\infty[0, 1]$ uzayları ayrılabilir değildir.
 $\ell^\infty$ durumu @thm:mtop-linf-not-separable teoremidir. $L^\infty[0, 1]$ içinde, $0 < t \le 1$ için $f_t = \mathbf{1}_{[0, t]}$ fonksiyonlarını alın. $s < t$ için, pozitif ölçülü $(s, t]$ aralığında $|f_t - f_s| = 1$ olur, dolayısıyla $\lVert f_t - f_s \rVert_\infty = 1$ bulunur. Bu yüzden $f_t$ merkezli, yarıçapı $\frac12$ olan açık yuvarlar ayrıktır. Yoğun bir kümenin, sayılamaz çoklukta olan bu yuvarların her birinde bir noktası vardır, dolayısıyla bu küme sayılabilir değildir.
 :::
 
+::: lean prop:bsp-ellinfty-nonseparable
+:::
+
 ## Schauder tabanları
 
 ::: definition def:bsp-schauder-basis (Schauder tabanı)
 Bir $X$ Banach uzayındaki bir $(e_n)_{n \ge 1}$ dizisi için her $x \in X$ elemanının, $a_n$ sayıları gerçek ve serisi normda yakınsak olan tek bir $x = \sum_{n = 1}^\infty a_n e_n$ açılımı varsa bu diziye **Schauder tabanı** (Schauder basis) denir.
+:::
+
+::: lean def:bsp-schauder-basis
 :::
 
 Seri mutlak yakınsak olmak zorunda olmadığından terimlerin sırası önemlidir. $e_n$ birim vektörleri, $p < \infty$ için $\ell^p$ uzayının ve $c_0$ uzayının bir Schauder tabanıdır. $\sum_{n \le N} x_n e_n$ kısmi toplamı ile $x$ arasındaki fark, $x$'in $0$'a yakınsayan kuyruğudur. Katsayılar tektir, çünkü normda yakınsayan bir $\sum a_n e_n$ toplamının $k$-inci terimi $a_k$'dir. $\ell^\infty$ içinde birim vektörler bir taban değildir: onların her sonlu bileşimi $\mathbf{1} = (1, 1, \ldots)$ vektöründen en az $1$ uzaktadır.
@@ -70,6 +76,9 @@ Faber-Schauder sistemi $C[0, 1]$ uzayının bir Schauder tabanıdır. $f$'nin ka
 3. Teklik için, sistemin sırasıyla yazılmış $b_0 + b_1 x + \sum b_{j,k} h_{j,k}$ serisi $0$'a düzgün yakınsasın. Bütün şapkalar $0$ ve $1$'de sıfırdır, dolayısıyla $b_0 = 0$ ve $b_0 + b_1 = 0$ olur. $h_{j,k}$'nin $t = (2k + 1) 2^{-j-1}$ orta noktasında sonraki her şapka sıfırdır. $k' > k$ için $h_{j,k'}$ şapkası $[k' 2^{-j}, (k' + 1) 2^{-j}]$ dışında $0$'dır ve bu aralık $t$'yi içermez. $j' > j$ düzeyindeki bir şapka $t$'de $0$'dır, çünkü $t$, $2^{-j'}$'nin bir katıdır. Böylece serinin $t$'deki değeri, $b_{j,k}$ ile önceki terimlerin toplamıdır. Sıra boyunca tümevarımla her katsayının $0$ olduğu çıkar. Bunu $f$'nin iki açılımının farkına uygulayın.
 :::
 
+::: lean thm:bsp-faber-schauder
+:::
+
 Algoritma, $n$ düzeyinin altındaki düzeylerin katsayılarını $f(m/2^n)$ biçimindeki $2^n + 1$ değerden hesaplar.
 
 ::: algorithm alg:bsp-faber (Faber-Schauder katsayıları)
@@ -106,6 +115,9 @@ Schauder tabanı olan bir Banach uzayı ayrılabilirdir.
 
 ::: proof
 $(e_n)$, $X$'in bir Schauder tabanı olsun. $q_n$ rasyonel olmak üzere $\sum_{n \le N} q_n e_n$ sonlu toplamları sayılabilir bir $D$ kümesi oluşturur. $x = \sum a_n e_n$ ve $\varepsilon > 0$ verilsin. $\lVert x - \sum_{n \le N} a_n e_n \rVert < \varepsilon/2$ olacak biçimde $N$'yi seçin. Sonra $n \le N$ için $|a_n - q_n| \, \lVert e_n \rVert < \varepsilon/(2N)$ olacak biçimde rasyonel $q_n$ sayılarını seçin. Üçgen eşitsizliği $\lVert x - \sum_{n \le N} q_n e_n \rVert < \varepsilon$ verir, dolayısıyla $D$ yoğundur.
+:::
+
+::: lean thm:bsp-basis-separable
 :::
 
 Demek ki $\ell^\infty$ ve $L^\infty[0, 1]$ uzaylarının Schauder tabanı yoktur. Banach, 1932 tarihli kitabında her ayrılabilir Banach uzayının bir Schauder tabanı olup olmadığını sordu [@banach1932]. Enflo 1973'te hayır yanıtını verdi [@enflo1973]. Aşağıdaki daha zayıf özelliği taşımayan, ayrılabilir bir Banach uzayı kurdu. Bir $X$ Banach uzayı, her $K \subseteq X$ kompakt kümesi ve her $\varepsilon > 0$ için şu özelliği taşıyorsa $X$'in **yaklaşım özelliği** (approximation property) vardır: $X$ üzerinde, görüntü kümesi sonlu boyutlu olan ve her $x \in K$ için $\lVert T x - x \rVert < \varepsilon$ sağlayan sınırlı bir $T$ operatörü vardır. Schauder tabanı olan bir uzay yaklaşım özelliğine sahiptir. İspat, kısmi toplam dönüşümlerini Bölüm 5'teki açık dönüşüm teoremi ve düzgün sınırlılık ilkesi ile sınırlar; burada yalnızca sonucu veriyoruz.

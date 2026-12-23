@@ -1,14 +1,14 @@
 ---
 title: Düzlem geometrilerinin hiyerarşisi
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "7eb6d1e3"
+source_hash: "d38c52ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @sec:erl-program kısmındaki tablonun ilk dört satırındaki gruplar birbirini içerir. Klein'ın ikinci fikri, grupların bu sıralamasının bir geometriler sıralaması olduğu ve teoremlerin bu sıralamada tek yönde taşındığıdır.
 
-::: theorem thm:erl-hierarchy (Grupların zinciri)
+::: theorem thm:erl-hierarchy (Grupların zinciri) {lean="none: the proof is long and is left to a later pass"}
 $\mathbb{R}^2$'yi $\mathbb{RP}^2$'nin $z \ne 0$ afin haritasıyla (@def:rpp-affine-chart), bir $x \mapsto Mx + t$ afin dönüşümünü de satırları $(M, t)$ ve $(0, 1)$ olan blok matrisin sınıfıyla özdeşleştirin. O zaman
 $$\mathrm{E}(2) \subset \mathrm{Sim}(2) \subset \mathrm{AGL}_2(\mathbb{R}) \subset \mathrm{PGL}_3(\mathbb{R}),$$
 olur, her içerme öz içermedir ve $\mathrm{AGL}_2(\mathbb{R})$, $z = 0$ doğrusunu kendi üzerine götüren projektif dönüşümlerin alt grubudur. Haritanın şekilleri üzerinde, daha büyük bir grubun her değişmezi daha küçük her grubun da değişmezidir.

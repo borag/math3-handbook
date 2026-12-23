@@ -1,7 +1,7 @@
 ---
 title: "İki değişkende ikinci mertebeden denklemler"
 source: content/N9-partial-differential-equations/01-examples-classification/03-pcl-two-variables.md
-source_hash: "ccce82bc"
+source_hash: "12b4a109"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $U$'nun bir noktasında @eq:pcl-second-order denklemine
 3. $b^2 - ac < 0$ ise **eliptik denklem** (elliptic equation) denir.
 
 $U$'nun her noktasında bu tipteyse, denklem $U$ üzerinde bu tiptedir.
+:::
+
+::: lean def:pcl-types
 :::
 
 $y = t$ ile $c^2 u_{xx} - u_{tt} = 0$ dalga denkleminde $b^2 - ac = c^2 > 0$'dır: denklem hiperboliktir. $k u_{xx} - u_t = 0$ ısı denkleminde $b = c = 0$'dır: denklem paraboliktir. Laplace denkleminde $b^2 - ac = -1$'dir: denklem eliptiktir.
@@ -44,6 +47,9 @@ Demek ki $A = Q(\nabla \xi)$ ve $C = Q(\nabla \eta)$'dır.
 
 ::: proof
 $M$, @eq:pcl-form içindeki $Q$'nun matrisi olsun. $J$'nin satırları $\nabla \xi$ ve $\nabla \eta$'dır, dolayısıyla @eq:pcl-new-coefficients yeni matrisin $J M J^{\mathsf T}$ olduğunu söyler. Determinantı $AC - B^2 = (\det J)^2 (ac - b^2)$'dir ve $(\det J)^2 > 0$'dır.
+:::
+
+::: lean prop:pcl-invariant
 :::
 
 @exr:pcl-invariant matrissiz ikinci bir ispat ister.

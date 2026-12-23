@@ -1,7 +1,7 @@
 ---
 title: Dikdörtgen için Green teoremi
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "e797133c"
+source_hash: "67d7a582"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\
 
 ::: definition def:positively-oriented-boundary (Pozitif yönlendirilmiş sınır)
 $D \subseteq \mathbb{R}^2$, sınırı birbiriyle kesişmeyen sonlu sayıda parçalı $C^1$ kapalı eğrinin birleşimi olan, kapalı ve sınırlı bir küme olsun. Bu eğrilerin her birinin üzerinde seçilen yönlere, $D$ her eğrinin solunda kalıyorsa $D$'nin **pozitif yönlendirilmiş sınır**ı (positively oriented boundary) denir. Yani bir eğrinin, $\mathbf{v}$ hızının var olduğu ve $\mathbf{0}$ olmadığı her $\mathbf{p}$ noktasında, yeterince küçük her $s > 0$ için $\mathbf{p} + s(-v_2, v_1)$ noktaları $D$ içindedir. Bu yönle sınırı $\partial D$ ile, eğrileri üzerindeki eğrisel integrallerin toplamını $\int_{\partial D}$ ile göstereriz.
+:::
+
+::: lean def:positively-oriented-boundary
 :::
 
 $(-v_2, v_1)$ vektörü, $\mathbf{v}$'nin saat yönünün tersine çeyrek tur döndürülmüş hâlidir. Dolayısıyla pozitif yönlendirilmiş bir sınır boyunca yürürseniz bölge sol elinizin tarafında kalır. Bir disk için bu, çemberin saat yönünün tersine dolaşılması demektir. Bir dairesel halka için dış çember saat yönünün tersine, iç çember saat yönünde dolaşılır. Bunu @sec:green-pieces kısmında göreceğiz.
@@ -30,6 +33,9 @@ $R = [a, b] \times [c, d]$ dikdörtgeninin pozitif yönlendirilmiş sınırını
 ::: definition def:scalar-curl (Skaler rotasyonel)
 $\mathbf{F} = (P, Q)$, $U \subseteq \mathbb{R}^2$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanı olsun. $\mathbf{F}$'nin **skaler rotasyonel**i (scalar curl) şu fonksiyondur:
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{şu küme üzerinde: } U . $$
+:::
+
+::: lean def:scalar-curl
 :::
 
 $\mathbf{F} = (-y, x)$ için $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$ buluruz. $f$, $C^2$ sınıfından olmak üzere $\mathbf{F} = \nabla f$ gradyan alanı için, ikinci türevlerin simetrisinden $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ buluruz. @sec:green-flux kısmında skaler rotasyonelin, vektör alanının her noktanın çevresinde ne kadar döndüğünü ölçtüğünü göreceğiz.

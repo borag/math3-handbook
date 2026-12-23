@@ -1,7 +1,7 @@
 ---
 title: "Hilbert-Samuel fonksiyonu"
 source: content/A7-commutative-algebra/09-hilbert-samuel/04-hsam-samuel.md
-source_hash: "87dd0d86"
+source_hash: "f16046c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Buradan bölümün sonuna kadar $(A, \mathfrak{m}, k)$ bir yerel Noether halkas�
 
 ::: definition def:hsam-ideal-of-definition (Tanım ideali)
 Bir $N \ge 1$ için $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$ olan bir $\mathfrak{q}$ idealine $(A, \mathfrak{m}, k)$'nin bir **tanım ideali** (ideal of definition) denir.
+:::
+
+::: lean def:hsam-ideal-of-definition
 :::
 
 Bir $\mathfrak{q} \subseteq \mathfrak{m}$ ideali için aşağıdakiler denktir.
@@ -36,8 +39,14 @@ $$ \ell(M/\mathfrak{q}^nM) = \sum_{i = 0}^{n - 1} \ell(\mathfrak{q}^iM/\mathfrak
 Demek ki bu uzunluk sonludur ve $n$'den $n + 1$'e farkı $H(n)$'dir. @lem:hsam-difference gereğince büyük $n$ için derecesi en çok $r$ olan bir polinomdur.
 :::
 
+::: lean thm:hsam-samuel
+:::
+
 ::: definition def:hsam-samuel-function (Hilbert-Samuel fonksiyonu)
 @thm:hsam-samuel teoremindeki durumda $n \mapsto \ell(M/\mathfrak{q}^nM)$ fonksiyonuna $M$'nin $\mathfrak{q}$'ya göre **Hilbert-Samuel fonksiyonu** (Hilbert-Samuel function), $\chi_{\mathfrak{q}, M}$'ye ise **Hilbert-Samuel polinomu** (Hilbert-Samuel polynomial) denir. $M = A$ ve $\mathfrak{q} = \mathfrak{m}$ için $A$'nın fonksiyonundan ve polinomundan söz ederiz.
+:::
+
+::: lean def:hsam-samuel-function
 :::
 
 Şimdi ortada iki fonksiyon vardır. $\operatorname{gr}_{\mathfrak{m}}(A)$'nın Hilbert fonksiyonu her katmanın büyüklüğünü verir. Hilbert-Samuel fonksiyonu katmanları toplar, dolayısıyla katmanlar büyük $n$ için sıfır olmadığında derecesi bir fazladır. Büyük $n$ için geçerli bir polinom özdeşliği, uzunluğun her zaman $0$ olduğu $n = 0$'da geçerli olmayabilir.
@@ -50,6 +59,9 @@ $M$ sonlu üreteçli bir $A$-modülü olsun. $\chi_{\mathfrak{q}, M}$'nin derece
 $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$ olsun. O zaman her $n$ için $\mathfrak{m}^{Nn}M \subseteq \mathfrak{q}^nM \subseteq \mathfrak{m}^nM$ olur, dolayısıyla büyük $n$ için şu geçerlidir:
 $$ \chi_{\mathfrak{m}, M}(n) \le \chi_{\mathfrak{q}, M}(n) \le \chi_{\mathfrak{m}, M}(Nn) . $$
 Dıştaki polinomların dereceleri aynıdır ve üçünden hiçbiri büyük $n$ için negatif değer almaz. Demek ki ortadakinin derecesi de budur. $M \ne 0$ ise Nakayama lemması gereğince (A6, @thm:jrad-nakayama) $M \ne \mathfrak{q}M$ olur. Demek ki uzunluklar $n \ge 1$ için en az $1$'dir ve polinom sıfır değildir.
+:::
+
+::: lean prop:hsam-independent
 :::
 
 Bu dereceyi $d(M)$ ile gösteriyoruz. Demek ki $M \ne 0$ için $d(M) \ge 0$ ve $d(0) = -\infty$ olur.
@@ -66,6 +78,9 @@ $k$ bir cisim ve $r \ge 1$ olsun.
 ::: proof
 1. @eq:hsam-gr-regular gereğince $\mathfrak{M}^i/\mathfrak{M}^{i + 1}$ katmanının boyutu $\binom{i + r - 1}{r - 1}$'dir. $i < n$ üzerinden toplam, Pascal kuralı ve tümevarım gereğince $\binom{n + r - 1}{r}$'dir.
 2. @lem:hsam-lowest-form gereğince $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$ katmanı, $k[x_1, \dots, x_r]/(f_s)$'nin $i$ dereceli parçasıdır. Boyutu, derecesi $i$ olan formların sayısı eksi derecesi $i - s$ olan formların sayısıdır. 1. maddedeki gibi $i < n$ üzerinden toplayın.
+:::
+
+::: lean prop:hsam-hypersurface-lengths
 :::
 
 Bir düzlem eğrisi için $r = 2$ ve $\binom{n + 1}{2} - \binom{n - s + 1}{2} = sn - \binom{s}{2}$'dir. Demek ki şu olur:

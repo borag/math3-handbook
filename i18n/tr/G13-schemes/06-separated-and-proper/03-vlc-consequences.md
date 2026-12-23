@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmışlığın verdikleri"
 source: content/G13-schemes/06-separated-and-proper/03-vlc-consequences.md
-source_hash: "dbaccf9e"
+source_hash: "41c61630"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 İki orijinli düzlemde iki afin açık küme delinmiş düzlemde kesişir ve bu afin değildir. Ayrılmış bir şemada bu olamaz.
 
-::: proposition prop:vlc-affine-intersection (Afin açık kümeler afin açık kümelerde kesişir)
+::: proposition prop:vlc-affine-intersection (Afin açık kümeler afin açık kümelerde kesişir) {lean="none: the proof is long and is left to a later pass"}
 $S = \operatorname{Spec} R$ ve $X$, $S$ üzerinde ayrılmış olsun. $U$ ve $V$, $X$'in afin açık kümeleri ise $U \cap V$ afindir. $\mathcal{O}_X(U \cap V)$ halkası, $\mathcal{O}_X(U)$ ve $\mathcal{O}_X(V)$'nin görüntüleriyle üretilir.
 :::
 
@@ -32,7 +32,7 @@ $X$ ve $Y$, $S$ üzerinde şemalar olsun. Bir $u : X \to Y$ $S$-morfizmasının 
 $X = \mathbb{A}^1$ doğrusu üzerinde iki grafik. Solda: $x \mapsto x^2$'nin doğruyla çarpımdaki grafiği kapalıdır. Sağda: $X$'in iki orijinli doğruya kapsamasının grafiği. Çarpımın, sıfırların ikilisi üzerinde iki noktası vardır ve grafik yalnızca alttakini içerir. İçi boş çember grafiğin kapanışındadır.
 :::
 
-::: proposition prop:vlc-graph (Grafikler ve eşitleyiciler kapalıdır)
+::: proposition prop:vlc-graph (Grafikler ve eşitleyiciler kapalıdır) {lean="none: the proof is long and is left to a later pass"}
 $X$ ve $Y$, $S$ üzerinde şemalar, $Y$ ise $S$ üzerinde ayrılmış olsun ve $u, v : X \to Y$ $S$-morfizmaları olsun.
 
 1. $\Gamma_u : X \to X \times_S Y$ grafiği bir kapalı daldırmadır.
@@ -54,7 +54,7 @@ bileşkesidir.
 
 Bir Hausdorff uzayına giden ve yoğun bir kümede uyuşan iki sürekli dönüşüm eşittir. Şemalar için biçimi şudur.
 
-::: proposition prop:vlc-agree (Yoğun bir kümede eşit)
+::: proposition prop:vlc-agree (Yoğun bir kümede eşit) {lean="none: the proof is long and is left to a later pass"}
 $T$, $S$ üzerinde bir indirgenmiş şema, $Y$, $S$ üzerinde ayrılmış ve $u, v : T \to Y$ $S$-morfizmaları olsun.
 
 1. $u$ ve $v$, $T$'nin yoğun bir açık alt şeması üzerinde uyuşuyorsa $u = v$'dir.

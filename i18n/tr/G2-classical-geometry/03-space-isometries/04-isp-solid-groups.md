@@ -1,7 +1,7 @@
 ---
 title: Cisimlerin grupları
 source: content/G2-classical-geometry/03-space-isometries/04-isp-solid-groups.md
-source_hash: "6ebbd352"
+source_hash: "b1179f43"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir küp kutusuna $24$ farklı biçimde geri konabilir. Bu kısımda her Platon 
 
 $P$ dışbükey bir çokyüzlü olsun. Simetri grubu $\operatorname{Sym}(P)$, @def:grp-symmetry tanımındaki gibi, $g(P) = P$ olan $g$ izometrilerinin grubudur. Dönme grubu $\operatorname{Rot}(P)$ ise bunlardan yön koruyanların alt grubudur. Bir simetri köşeleri köşelere taşır, çünkü köşeler $P$'nin, $P$'nin başka iki noktası arasında olmayan noktalarıdır. Bu yüzden simetri, köşelerin ağırlık merkezini sabit bırakır. @thm:isp-five-solids içindeki modeller için bu ağırlık merkezi $0$'dır. Dolayısıyla her simetri $O(3)$ içinde bir matristir ve her dönme $SO(3)$ içinde bir matristir.
 
-::: lemma lem:isp-conjugate (Eşlenik dönmeler)
+::: lemma lem:isp-conjugate (Eşlenik dönmeler) {lean="none: this library has not stated it yet"}
 $g$, $SO(3)$ içindeyse $g R_{\mathbf{u}, \theta} g^{-1} = R_{g\mathbf{u}, \theta}$ olur.
 :::
 
@@ -24,7 +24,7 @@ Demek ki eşlenik dönmelerin açısı aynıdır. Bir dönmenin eşlenikleri, on
 
 $P$'nin yönlü ayrıtı, birinci ucu seçilmiş bir ayrıttır. $E$ ayrıtlı bir çokyüzlünün $2E$ yönlü ayrıtı vardır ve $P$'nin bir dönmesi yönlü ayrıtları yönlü ayrıtlara taşır.
 
-::: proposition prop:isp-order (Bir dönme grubunun mertebesi)
+::: proposition prop:isp-order (Bir dönme grubunun mertebesi) {lean="none: the statement uses the edges of a convex polyhedron, which this library has not defined yet"}
 $P$, $E$ ayrıtlı ve içinde $0$ bulunan dışbükey bir çokyüzlü olsun. $P$'nin dönmelerinden oluşan bir $G$ grubu herhangi bir yönlü ayrıtı herhangi başka bir yönlü ayrıta taşıyorsa $G = \operatorname{Rot}(P)$ ve $|G| = 2E$ olur.
 :::
 
@@ -34,7 +34,7 @@ $\operatorname{Rot}(P)$ içindeki $g$, $v$'den $w$'ye giden yönlü ayrıtı sab
 
 $P$'nin dönmelerinden oluşan bir $G$ grubu, iki özelliğe sahipse herhangi bir yönlü ayrıtı herhangi başka bir yönlü ayrıta taşır. Birincisi, herhangi bir köşeyi herhangi başka bir köşeye taşır. İkincisi, $q$ ayrıtı olan bir $v$ köşesi için, $v$'den geçen eksen etrafında $v$'deki $q$ ayrıtı döngüsel olarak birbirine taşıyan bir dönmeye sahiptir. $(v, w)$ yönlü ayrıtını $(v', w')$ yönlü ayrıtına taşımak için önce $v$ noktasını $v'$ noktasına taşıyın, sonra $w$'nin görüntüsü $w'$ olana kadar $v'$ etrafında dönün.
 
-::: proposition prop:isp-dual-group (Bir cisim ve duali)
+::: proposition prop:isp-dual-group (Bir cisim ve duali) {lean="none: the statement uses regular polyhedra, which this library has not defined yet"}
 $P$, merkezi $0$ olan ve duali $P^*$ olan düzgün bir çokyüzlü olsun. $P$'nin bir dönmesi $P^*$'nin de bir dönmesidir. $P$'nin dönmelerinden oluşan bir $G$ grubu $P$'nin herhangi bir yönlü ayrıtını herhangi başka bir yönlü ayrıta taşıyorsa, $G$ aynısını $P^*$ için de yapar ve $\operatorname{Rot}(P) = \operatorname{Rot}(P^*)$ olur.
 :::
 
@@ -44,7 +44,7 @@ $P$'nin bir $g$ dönmesi yüzleri yüzlere taşır ve uzunlukları korur, bu yü
 
 ## Dörtyüzlü grubu
 
-::: theorem thm:isp-tetrahedral (Dörtyüzlünün dönmeleri)
+::: theorem thm:isp-tetrahedral (Dörtyüzlünün dönmeleri) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 Dörtyüzlünün dönme grubunun $12$ elemanı vardır ve $A_4$'e izomorftur. Bu grup **dörtyüzlü grubu** (tetrahedral group) $\mathcal{T}$'dir.
 :::
 
@@ -62,7 +62,7 @@ Dörtyüzlü grubunun eksenleri. (a) Bir köşeden ve karşısındaki yüzün me
 
 ## Sekizyüzlü grubu
 
-::: theorem thm:isp-octahedral (Küpün dönmeleri)
+::: theorem thm:isp-octahedral (Küpün dönmeleri) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 Küpün dönme grubunun $24$ elemanı vardır ve $S_4$'e izomorftur. Bu aynı zamanda sekizyüzlünün de dönme grubudur. Bu grup **sekizyüzlü grubu** (octahedral group) $\mathcal{O}$'dur.
 :::
 
@@ -84,7 +84,7 @@ Küpün dört köşegeni; $v_i$'den geçen köşegen $i$ ile işaretlenmiştir. 
 
 @thm:isp-five-solids içindeki onikiyüzlü, $(\pm 1, \pm 1, \pm 1)$ küpünü içerir, çünkü bu sekiz nokta onun köşeleri arasındadır. Bu küpün her ayrıtı, bir beşgen yüzün köşegenidir. @fig:isp-icosahedron-cubes içindeki resim bu yolla bulduğumuz beş küpü gösterir.
 
-::: theorem thm:isp-icosahedral (Yirmiyüzlünün dönmeleri)
+::: theorem thm:isp-icosahedral (Yirmiyüzlünün dönmeleri) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 Yirmiyüzlünün dönme grubunun $60$ elemanı vardır ve $A_5$'e izomorftur. Bu aynı zamanda onikiyüzlünün de dönme grubudur. Bu grup **yirmiyüzlü grubu** (icosahedral group) $\mathcal{I}$'dır.
 :::
 

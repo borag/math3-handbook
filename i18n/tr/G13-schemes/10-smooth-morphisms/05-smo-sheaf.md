@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyeller demeti"
 source: content/G13-schemes/10-smooth-morphisms/05-smo-sheaf.md
-source_hash: "ebe7cd91"
+source_hash: "07c17686"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,19 +10,19 @@ reviewed_by: ""
 
 Bir şema üzerinde ikinci kuruluşu, köşegenle yapılanı kullanırız. Yapıştırma gerektirmez. Önce $J/J^2$ bölüm modülüne bir ad veriyoruz.
 
-::: definition def:smo-conormal (Konormal demet)
+::: definition def:smo-conormal (Konormal demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 $i : Y \to X$ şemaların bir daldırması olsun. Demek ki $i$, $X$'in bir $O$ açık alt şemasına bir kapalı daldırmadır. $\mathcal{I} \subseteq \mathcal{O}_O$ onun kuazi koherent ideal demeti olsun (@thm:qcoh-closed). $Y$'nin $X$ içindeki **konormal demet**i (conormal sheaf), $Y$ üzerindeki $i^\ast\mathcal{I}$ kuazi koherent demetidir. Onu $\mathcal{I}/\mathcal{I}^2$ olarak yazarız, çünkü $\operatorname{Spec} B/J \subseteq \operatorname{Spec} B$ üzerinde $J/J^2$ modülüdür.
 :::
 
 $i(Y) \subseteq O'$ olan daha küçük bir $O'$ açık kümesi aynı demeti verir, çünkü geri çekme yalnızca $Y$'nin noktalarındaki sapları kullanır. Demek ki $O$'nun iki seçimi için kesişimleri üzerinde karşılaştırırız. Bir $X \to S$ morfizması için $\Delta : X \to X \times_S X$ köşegeni bir daldırmadır (@prop:vlc-diagonal).
 
-::: definition def:smo-sheaf (Diferansiyeller demeti)
+::: definition def:smo-sheaf (Diferansiyeller demeti) {lean="none: Mathlib has no the sheaf of differentials of a morphism of schemes"}
 $X \to S$ şemaların bir morfizması olsun. $\Omega_{X/S}$ **diferansiyeller demeti** (sheaf of differentials), $\Delta : X \to X \times_S X$ köşegeninin konormal demetidir. Bir $b \in \mathcal{O}_X(U)$ fonksiyonu için $db \in \Omega_{X/S}(U)$, $q^\flat(b) - p^\flat(b)$'nin sınıfı olsun; burada $p$ ve $q$, $X \times_S X$'in iki izdüşümüdür.
 :::
 
 $S = \operatorname{Spec} A$ için $\Omega_{X/A}$ yazarız. Bir sonraki önerme, demetin Kısım 10.2'nin modüllerinden yapıştırıldığını söyler. Demek ki yapıştırmayla yapılan bir tanım aynı demeti verir.
 
-::: proposition prop:smo-affine-sheaf (Afin kümeler üzerinde diferansiyeller)
+::: proposition prop:smo-affine-sheaf (Afin kümeler üzerinde diferansiyeller) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 $f : X \to S$ bir morfizma, $U = \operatorname{Spec} B \subseteq X$ ve $V = \operatorname{Spec} A \subseteq S$, $f(U) \subseteq V$ olan afin açık kümeler olsun. O zaman $\Omega_{X/S}|_U$, $\Omega_{B/A}$ $B$-modülünün demetidir ve $d$ evrensel türetmedir. $f(U') \subseteq V'$ olan daha küçük $U' \subseteq U$ ve $V' \subseteq V$ afin kümeleri için $\Omega_{B/A} \to \Omega_{B'/A'}$ kısıtlaması $db$'yi $d(b|_{U'})$'ne gönderir.
 :::
 
@@ -30,7 +30,7 @@ $f : X \to S$ bir morfizma, $U = \operatorname{Spec} B \subseteq X$ ve $V = \ope
 $U \times_V U = \operatorname{Spec}(B \otimes_A B)$ lif çarpımı $X \times_S X$'in bir açık alt şemasıdır (@lem:fpr-open) ve $\Delta^{-1}(U \times_V U) = U$'dur (@prop:vlc-diagonal). Onun üzerinde $\Delta$, $B \otimes_A B \to B$ çarpmasının kapalı daldırmasıdır. Demek ki $\Omega_{X/S}|_U$, $I/I^2$'nin demetidir. Şimdi @prop:smo-diagonal önermesini kullanın. $q^\flat(b) - p^\flat(b)$'nin sınıfı, $1 \otimes b - b \otimes 1$'in sınıfıdır. $db$'nin bu betimlemesi $U$ ve $V$'ye bağlı değildir; bu da son iddiayı verir.
 :::
 
-::: proposition prop:smo-sheaf-rules (Diferansiyeller demeti için kurallar)
+::: proposition prop:smo-sheaf-rules (Diferansiyeller demeti için kurallar) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 $f : X \to Y$, $S$ üzerindeki şemaların bir morfizması olsun.
 
 1. $f^\ast\Omega_{Y/S} \to \Omega_{X/S} \to \Omega_{X/Y} \to 0$ dizisi tamdır; burada birinci dönüşümde $db \mapsto d(f^\flat(b))$'dir.
@@ -53,7 +53,7 @@ Daha yüksek boyutta böyle tek bir koordinat kuvveti yoktur. $\mathbb{P}^n$ üz
 Projektif doğru üzerinde, orijini çıkarılmış düzlem. Orijinden geçen doğrular liflerdir. Bir noktadaki $(x_0, x_1)$ vektörü lif boyunca olan yöndür ve $\mathbb{P}^1$'den gelen bir diferansiyel onun üzerinde $0$'dır.
 :::
 
-::: theorem thm:smo-euler (Euler dizisi)
+::: theorem thm:smo-euler (Euler dizisi) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 $A$ bir halka, $n \ge 0$ ve $P = \mathbb{P}^n_A$ olsun. $\mathcal{O}_P$-modüllerinin şu tam dizisi vardır:
 $$ 0 \to \Omega_{P/A} \xrightarrow{\ \theta\ } \mathcal{O}(-1)^{n + 1} \xrightarrow{\ \varphi\ } \mathcal{O} \to 0, \qquad \varphi(g_0, \dots, g_n) = \sum_j x_jg_j, \qquad \theta(dg) = \Bigl(\frac{\partial g}{\partial x_0}, \dots, \frac{\partial g}{\partial x_n}\Bigr) , $$ {#eq:smo-euler}
 Bu, **Euler dizisi**dir (Euler sequence). Her $U_i = D_+(x_i)$ üzerinde üç terimin hepsi serbesttir ve dizi parçalanır.

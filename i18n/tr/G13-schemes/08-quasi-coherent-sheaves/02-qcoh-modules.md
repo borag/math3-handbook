@@ -1,7 +1,7 @@
 ---
 title: "Modül demetleri"
 source: content/G13-schemes/08-quasi-coherent-sheaves/02-qcoh-modules.md
-source_hash: "09696eb9"
+source_hash: "c39fe584"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bir $s \in \Gamma(X, \mathcal{F})$ kesiti, $a \mapsto as$ ile, bir $\mathcal{O}_
 
 ## Tensör çarpımları ve homomorfizma demetleri
 
-::: definition def:qcoh-tensor (Tensör çarpımı ve homomorfizma demeti)
+::: definition def:qcoh-tensor (Tensör çarpımı ve homomorfizma demeti) {lean="none: the definition is left to a later pass, with the results that use it"}
 $\mathcal{F}$ ve $\mathcal{G}$, $\mathcal{O}_X$-modülleri olsun.
 
 1. $\mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{G}$, yani **modül demetlerinin tensör çarpımı** (tensor product of sheaves of modules), $U \mapsto \mathcal{F}(U) \otimes_{\mathcal{O}_X(U)} \mathcal{G}(U)$ ön demetinin demetleştirmesidir.
@@ -47,7 +47,7 @@ Gerçekten, demetleştirme sapları değiştirmez. $s_x \otimes t_x \mapsto (s \
 
 ## Yerel serbest demetler
 
-::: definition def:qcoh-locally-free (Yerel serbest demet)
+::: definition def:qcoh-locally-free (Yerel serbest demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $\mathcal{O}_X$-modülü, bir $I$ kümesi için $\mathcal{O}_X^{(I)}$'ye izomorf ise *serbesttir*. $X$'in, her $\mathcal{F}|_U$ serbest olacak biçimde $U$ kümeleriyle bir açık örtüsü varsa bir **yerel serbest demet**tir (locally free sheaf). Bir açık örtünün $U$ kümeleri için her $\mathcal{F}|_U$, $\mathcal{O}_U^r$'ye izomorf ise *rankı $r$ olan yerel serbest* demettir.
 :::
 

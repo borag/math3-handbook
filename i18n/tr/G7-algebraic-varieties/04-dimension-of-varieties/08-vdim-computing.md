@@ -1,7 +1,7 @@
 ---
 title: "Tam kesişimler ve sayma"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/08-vdim-computing.md
-source_hash: "a39e4f1b"
+source_hash: "63f5aeb8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $X \subseteq \mathbb{P}^n$, boyutu $r$ olan, boş olmayan bir projektif varyete 
 
 1. $I(X)$ ideali $n - r$ formla üretiliyorsa $X$'e **tam kesişim** (complete intersection) denir.
 2. Bazı $F_1, \dots, F_{n - r}$ formları için $X = V(F_1, \dots, F_{n - r})$ ise $X$ bir *küme olarak tam kesişimdir*.
+:::
+
+::: lean def:vdim-complete-intersection
 :::
 
 Birinci özellik ikincisini gerektirir. Küme olarak tam kesişimin saf boyutu, @cor:vdim-many-equations gereğince, $r$'dir. Burulmuş kübik ikisinin farklı olduğunu gösterir (@fig:vdim-twisted).

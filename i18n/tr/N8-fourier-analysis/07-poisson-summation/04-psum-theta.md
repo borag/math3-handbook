@@ -1,7 +1,7 @@
 ---
 title: "Teta fonksiyonu"
 source: content/N8-fourier-analysis/07-poisson-summation/04-psum-theta.md
-source_hash: "50ca0bde"
+source_hash: "bbbb8be1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}
 
 ::: proof
 $f(x) = e^{-\pi x^2/t}$ olsun; bu bir Schwartz fonksiyonudur. $\delta = \frac1t$ ile @thm:ftr-gaussian gereğince $\hat f(\xi) = \sqrt t \, e^{-\pi t \xi^2}$'dir. @eq:psum-poisson-zero formülü $\sum_n e^{-\pi n^2/t} = \sqrt t \, \sum_k e^{-\pi t k^2}$ olduğunu söyler.
+:::
+
+::: lean thm:psum-theta
 :::
 
 Bu, @prop:gz-theta önermesini ispatlar. @exr:gz-theta-proof alıştırmasındaki ispat, bu akıl yürütmenin tek bir fonksiyon için yapılmış hâliydi.
@@ -77,6 +80,9 @@ Gerçek bir $x$'i sabitleyin. İki taraf da $\operatorname{Re} z > 0$ yarı düz
 Şimdi $z$'yi sabitleyin. İki taraf da $x$'in tam fonksiyonudur ve gerçek $x$ için çakışırlar. Özdeşlik teoremi gereğince her $x \in \mathbb{C}$ için çakışırlar.
 
 @eq:psum-theta-shift eşitliğinin sağ tarafı $z^{-1/2} \vartheta(x, \frac1z)$'dir. Solda $(x + n)^2 = x^2 + 2nx + n^2$ ve $-2\pi z n x = 2\pi i n (izx)$'tir. Demek ki sol taraf $e^{-\pi z x^2} \vartheta(izx, z)$'dir.
+:::
+
+::: lean prop:psum-theta-two
 :::
 
 Gerçek $x$ ve $z = \frac{\pi}{t}$ için @eq:psum-theta-shift yine @eq:psum-heat eşitliğidir. Fonksiyon $x$'te $1$ periyotludur. $iz$ kadar öteleme, $-\pi n^2 z - 2\pi n z = -\pi (n + 1)^2 z + \pi z$ olduğundan $\vartheta(x + iz, z) = e^{\pi z - 2\pi i x} \vartheta(x, z)$ verir. Jacobi, N5, Bölüm 13'ün eliptik fonksiyonlarını böyle fonksiyonlardan kurdu.

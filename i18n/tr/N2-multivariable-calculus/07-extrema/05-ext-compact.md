@@ -1,7 +1,7 @@
 ---
 title: Kompakt kümelerde global ekstremumlar
 source: content/N2-multivariable-calculus/07-extrema/05-ext-compact.md
-source_hash: "645c78ba"
+source_hash: "c319deb2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,12 +55,18 @@ Sınırlı olmayan bir kümede minimum olmayabilir: $e^x$ fonksiyonunun $\mathbb
 $\lVert \mathbf{x} \rVert \to \infty$ iken $f(\mathbf{x}) \to \infty$ oluyorsa $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonuna **koersif** (coercive) denir. Yani her $M$ için, $\lVert \mathbf{x} \rVert > R$ olan bütün $\mathbf{x}$ için $f(\mathbf{x}) > M$ olacak şekilde bir $R$ vardır.
 :::
 
+::: lean def:coercive
+:::
+
 ::: proposition prop:ext-coercive-min (Koersif bir fonksiyonun minimumu vardır)
 $f \colon \mathbb{R}^n \to \mathbb{R}$ sürekli ve koersif olsun. O zaman $f$'nin bir global minimumu vardır. $f$ türevlenebilirse, minimumun her noktası bir kritik noktadır.
 :::
 
 ::: proof
 Herhangi bir $\mathbf{p}$ noktası alın ve $M = f(\mathbf{p})$ olsun. $\lVert \mathbf{x} \rVert > R$ için $f(\mathbf{x}) > M$ olacak şekilde bir $R$ seçin. O zaman $\lVert \mathbf{p} \rVert \le R$ olur. $\overline{B}(\mathbf{0}, R)$ kapalı yuvarı kompakttır, bu yüzden $f$ onun üzerinde bir $\mathbf{q}$ noktasında en küçük değerini alır (@thm:extreme-value-rn). O zaman $f(\mathbf{q}) \le f(\mathbf{p}) = M$ olur ve yuvarın dışında $f > M \ge f(\mathbf{q})$ olur. Yani $f(\mathbf{q})$, $f$'nin $\mathbb{R}^n$ üzerindeki en küçük değeridir. Global bir minimum, $\mathbb{R}^n$ açık kümesinde yerel bir minimumdur, bu yüzden @thm:fermat-rn gereğince bir kritik noktadır.
+:::
+
+::: lean prop:ext-coercive-min
 :::
 
 Demek ki koersif ve türevlenebilir bir fonksiyonda global minimum, değeri en küçük olan kritik noktadır ve kontrol edilecek bir sınır yoktur.

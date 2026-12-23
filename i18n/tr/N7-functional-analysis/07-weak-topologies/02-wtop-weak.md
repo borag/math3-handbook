@@ -1,7 +1,7 @@
 ---
 title: "Zayıf topoloji"
 source: content/N7-functional-analysis/07-weak-topologies/02-wtop-weak.md
-source_hash: "f374d302"
+source_hash: "9e4629c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $X$ normlu uzayının norm topolojisi her $f \in X^*$ fonksiyonelini sürekl
 
 ::: definition def:wtop-weak (Zayıf topoloji)
 $X$ bir normlu uzay olsun. Bütün $f \in X^*$ fonksiyonellerinin ailesinin $X$ üzerindeki başlangıç topolojisine (@def:tmap-initial), $X$ üzerindeki **zayıf topoloji** (weak topology) denir. Bu, her $f \in X^*$'ın sürekli olduğu, $X$ üzerindeki en küçük topolojidir. Bir küme zayıf topolojide açık, kapalı ya da kompakt ise ona sırasıyla **zayıf açık** (weakly open), **zayıf kapalı** (weakly closed) ya da **zayıf kompakt** (weakly compact) denir. Bir $(x_n)$ dizisi zayıf topolojide $x \in X$'e yakınsıyorsa ona $x$'e **zayıf yakınsak** (weakly convergent) denir ve $x_n \rightharpoonup x$ yazılır.
+:::
+
+::: lean def:wtop-weak
 :::
 
 $f \in X^*$ ve $V$, $\mathbb{R}$ içinde açık olmak üzere $f^{-1}(V)$ kümeleri bir alt taban oluşturur, dolayısıyla bu kümelerin sonlu kesişimleri bir taban oluşturur. Demek ki bir $x_0$ noktasının zayıf bir komşuluğu, $f_1, \dots, f_n \in X^*$ ve $\varepsilon > 0$ olmak üzere şu biçimde bir küme içerir:
@@ -33,6 +36,9 @@ $$ |f_n(x_n) - f(x)| \le |f_n(x_n) - f(x_n)| + |f(x_n) - f(x)| \le M \lVert f_n 
 ve iki terim de $0$'a yakınsar.
 :::
 
+::: lean prop:wtop-bounded
+:::
+
 2\. madde $(f_n)$'nin normda yakınsamasını gerektirir. $\ell^2$ içinde $e_n \rightharpoonup 0$'dır ve $f_n(x) = \langle e_n, x \rangle$ fonksiyonelleri @prop:wtop-orthonormal gereğince her noktada $0$'a yakınsar. Ama her $n$ için $f_n(e_n) = 1$'dir.
 
 ## Sonlu ve sonsuz boyut
@@ -45,6 +51,9 @@ $X$ sonlu boyutlu bir normlu uzay ise $X$'in zayıf topolojisi onun norm topoloj
 $u_1, \dots, u_m$, $X$'in bir tabanı ve $f_i$, $x = \sum_i f_i(x) u_i$ olan koordinat fonksiyonelleri olsun. Bunlar doğrusaldır, dolayısıyla @cor:nsp-finite-dim gereğince sınırlıdır ve $f_i \in X^*$ olur. $C = \sum_i \lVert u_i \rVert$ olsun. O zaman $\lVert x - x_0 \rVert \le C \max_i |f_i(x) - f_i(x_0)|$ olur. Demek ki $x_0$ çevresindeki $\varepsilon$ yarıçaplı norm yuvarı, @eq:wtop-basic içindeki $U(x_0; f_1, \dots, f_m; \varepsilon/C)$ kümesini içerir. Buradan, normda açık olan her kümenin zayıf açık olduğu çıkar. Karşıtı her normlu uzayda geçerlidir.
 :::
 
+::: lean prop:wtop-finite-dim
+:::
+
 Sonsuz boyutta iki topoloji farklıdır ve zayıf komşuluklar büyüktür. $U = U(0; f_1, \dots, f_n; \varepsilon)$ olsun. $X$'ten $\mathbb{R}^n$'ye $Q x = (f_1(x), \dots, f_n(x))$ dönüşümü doğrusaldır. $\dim X > n$ ise $N$ çekirdeği $\{0\}$ değildir ve $N \subseteq U$ olur. Demek ki $U$, $0$'dan geçen bir doğru içerir ve sınırlı değildir. @fig:wtop-neighbourhood içindeki resim, $\mathbb{R}^3$ üzerindeki iki fonksiyonel için $U$'yu çizer.
 
 ::: figure fig:wtop-neighbourhood {fig=n7-wtop-neighbourhood width=0.55}
@@ -53,6 +62,9 @@ Sonsuz boyutta iki topoloji farklıdır ve zayıf komşuluklar büyüktür. $U =
 
 ::: proposition prop:wtop-sphere-dense (Küre yuvarda zayıf yoğundur)
 $X$ sonsuz boyutlu bir normlu uzay ve $S = \{ x \in X : \lVert x \rVert = 1 \}$ olsun. $S$'nin zayıf kapanışı $\overline{B}_X$'tir. Özel olarak $B_X$ açık birim yuvarı zayıf açık değildir.
+:::
+
+::: lean prop:wtop-sphere-dense
 :::
 
 @exr:wtop-sphere-l2, temel komşuluklardaki doğrularla ispatı ister. Alıştırma ayrıca $\ell^2$ içinde, $S$'de olup yuvarın noktalarına zayıf yakınsayan diziler bulur.

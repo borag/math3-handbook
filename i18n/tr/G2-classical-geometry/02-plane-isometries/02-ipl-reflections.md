@@ -1,7 +1,7 @@
 ---
 title: Yansımalar üretir
 source: content/G2-classical-geometry/02-plane-isometries/02-ipl-reflections.md
-source_hash: "296956ef"
+source_hash: "712ef024"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $x$ noktası ancak ve ancak $(x - P) \cdot \mathbf{n} = 0$ ise, yani $x$, $\ell$
 
 Yansımalar, bütün izometrilerin yapı taşlarıdır. Dönüşümlerin çarpımını sağdan sola yazarız: $\sigma_m \sigma_\ell$ önce $\sigma_\ell$'yi uygular.
 
-::: theorem thm:ipl-three-reflections (Üç yansıma teoremi)
+::: theorem thm:ipl-three-reflections (Üç yansıma teoremi) {lean="none: the proof is long and is left to a later pass"}
 Düzlemin her izometrisi en çok üç yansımanın çarpımıdır. Özellikle her izometri birebir örtendir ve tersi de bir izometridir.
 :::
 
@@ -58,7 +58,7 @@ Adım 3. $g_2(C) = C$ ise $r_3 = \mathrm{id}$ olsun. Değilse $r_3$, $g_2(C)$ il
 Üç yansıma, $ABC$ üçgenini eş $A'B'C'$ üçgenine taşır. Birinci ayna $m_1$, $AA'$'nın orta dikmesidir. İkinci ayna $m_2$, $A'$'dan geçer ve $B$'nin görüntüsünü $B'$'ye taşır. Üçüncü ayna $m_3$, $A'B'$ doğrusudur ve $C$'nin görüntüsünü $C'$'ye taşır.
 :::
 
-::: corollary cor:ipl-triangles (Eş üçgenler)
+::: corollary cor:ipl-triangles (Eş üçgenler) {lean="none: the proof needs the three reflections theorem, which this library has not stated yet"}
 $ABC$ ve $A'B'C'$ üçgenleri için $|AB| = |A'B'|$, $|BC| = |B'C'|$ ve $|CA| = |C'A'|$ olsun. O zaman $f(A) = A'$, $f(B) = B'$ ve $f(C) = C'$ olan tek bir $f$ izometrisi vardır.
 :::
 

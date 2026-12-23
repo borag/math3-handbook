@@ -1,7 +1,7 @@
 ---
 title: "Karakterler"
 source: content/N7-functional-analysis/11-banach-algebras/03-gelf-characters.md
-source_hash: "b46364bf"
+source_hash: "6b742842"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $K$'nin bir $s$ noktasındaki $f \mapsto f(s)$ değerlendirmesi, $C(K)$ üzerind
 Bütün $a, b \in A$ için $\varphi(a b) = \varphi(a) \varphi(b)$ olan ve özdeş olarak $0$ olmayan doğrusal bir $\varphi \colon A \to \mathbb{C}$ dönüşümüne $A$'nın bir **karakter**i (character) denir.
 :::
 
+::: lean def:gelf-character
+:::
+
 $\ell^1(\mathbb{Z})$ üzerinde $\varphi(x) = \sum_n x_n$ dönüşümü bir karakterdir, çünkü @eq:gelf-convolution evrişiminin toplamı, toplamların çarpımıdır. $W$ dilinde bu, $t = 0$'daki değerlendirmedir. Sonraki sonuç, karakterlerin, hiçbir süreklilik varsayımı olmadan, sınırlı olduğunu gösterir.
 
 ::: lemma lem:gelf-character-norm (Karakterlerin normu 1'dir)
@@ -20,6 +23,9 @@ $\varphi$, $A$'nın bir karakteri olsun. O zaman $\varphi(1) = 1$ olur, her $a \
 
 ::: proof
 $\varphi(a) \ne 0$ olan bir $a$ alın. $\varphi(a) = \varphi(a 1) = \varphi(a) \varphi(1)$ eşitliğinden $\varphi(1) = 1$ elde edilir. $b$ tersinir ise $1 = \varphi(b) \varphi(b^{-1})$, dolayısıyla $\varphi(b) \ne 0$ olur. Şimdi $\varphi(\varphi(a) - a) = \varphi(a) - \varphi(a) = 0$'dır, dolayısıyla $\varphi(a) - a$ tersinir değildir ve $\varphi(a) \in \sigma(a)$ olur. @prop:gelf-spectrum gereğince $|\varphi(a)| \le \lVert a \rVert$'dir. Demek ki $\lVert \varphi \rVert \le 1$ olur ve $\varphi(1) = 1 = \lVert 1 \rVert$ eşitliği verir.
+:::
+
+::: lean lem:gelf-character-norm
 :::
 
 ## İdealler
@@ -43,10 +49,16 @@ $a \notin J$ olsun. $J + a A$ kümesi $J$'den büyük bir idealdir, dolayısıyl
 Madde 2 için $J_0$ bir has ideal olsun. $J_0$'ı içeren has ideallerin kapsama ile sıralanmış kümesinde her zincirin bir üst sınırı, yani birleşimi vardır. Birleşim $1$'i içermediğinden bir has idealdir. Zorn lemması maksimal bir eleman verir; bu bir maksimal idealdir. $a$ tersinir değilse $a A$, $1$'i içermeyen bir idealdir. Bir $\ker \varphi$ maksimal idealinin içindedir, dolayısıyla $\varphi(a) = 0$ olur. Tersine, $a$ tersinir ise @lem:gelf-character-norm lemmasının ispatı gereğince $\varphi(a) \ne 0$ olur.
 :::
 
+::: lean prop:gelf-maximal
+:::
+
 ## Karakter uzayı
 
 ::: definition def:gelf-character-space (Karakter uzayı)
 $A$'nın karakterlerinin $\Delta(A)$ kümesine, $A^*$'ın zayıf-yıldız topolojisiyle (@def:wtop-weak-star), $A$'nın **karakter uzayı** (character space) denir. @prop:gelf-maximal gereğince bu küme, maksimal ideallerin kümesiyle birebir eşleşir ve ona $A$'nın **maksimal idealler uzayı** (maximal ideal space) da denir.
+:::
+
+::: lean def:gelf-character-space
 :::
 
 Karakterlerin bir $(\varphi_\alpha)$ ağı $\Delta(A)$ içinde $\varphi$'ye, ancak ve ancak her $a \in A$ için $\varphi_\alpha(a) \to \varphi(a)$ ise yakınsar. Bu, değişmeli bir Banach cebirinin karakterlerinin kümesine zayıf-yıldız topolojisini verir ve Banach-Alaoglu teoremi onu kompakt bir uzay yapar.
@@ -59,6 +71,9 @@ $\Delta(A)$ karakter uzayı, boş olmayan kompakt bir Hausdorff uzayıdır.
 @lem:gelf-character-norm gereğince $\Delta(A)$, $A^*$'ın kapalı birim yuvarının içindedir. Bu yuvar @thm:wtop-alaoglu gereğince zayıf-yıldız kompakttır; bu teoremin karmaşık skalerler için ispatı aralıkların yerine diskleri kullanır. $\psi$, $\Delta(A)$'nın zayıf-yıldız kapanışında olsun. Sabit $a, b$ için $\varphi \mapsto \varphi(a b) - \varphi(a) \varphi(b)$ ve $\varphi \mapsto \varphi(1)$ dönüşümleri $A^*$ üzerinde zayıf-yıldız süreklidir. $\Delta(A)$ üzerinde $0$ ve $1$ değerlerini alırlar, dolayısıyla $\psi$'de de aynı değerleri alırlar. Böylece $\psi$ çarpımsaldır ve $\psi(1) = 1$'dir, dolayısıyla $\psi \in \Delta(A)$ olur. Demek ki $\Delta(A)$ kompakt bir uzayın kapalı bir alt kümesidir ve kompakttır. Zayıf-yıldız topolojisi Hausdorff'tur (Kısım 7.4). $\{0\}$ ideali bir has idealdir, dolayısıyla @prop:gelf-maximal gereğince bir maksimal idealin içindedir ve bir karakter vardır.
 :::
 
+::: lean thm:gelf-compact-space
+:::
+
 ## C(K)'nin karakterleri
 
 $s \in K$ için $C(K)$ üzerinde $\delta_s(f) = f(s)$ olsun. Her $\delta_s$ bir karakterdir. Başkası yoktur.
@@ -69,6 +84,9 @@ $K$ kompakt bir Hausdorff uzayı olsun. $C(K)$'nin karakterleri $s \in K$ için 
 
 ::: proof
 $\varphi$ bir karakter ve $J = \ker \varphi$ olsun. Her $s \in K$ için $f_s(s) \ne 0$ olan bir $f_s \in J$ bulunduğunu varsayalım. $\{ f_s \ne 0 \}$ açık kümeleri $K$'yi örter, dolayısıyla $s_1, \dots, s_m$'ye ait sonlu tanesi onu örter. $g = \sum_i \overline{f_{s_i}} \, f_{s_i} = \sum_i |f_{s_i}|^2$ fonksiyonu $J$'dedir ve $K$ üzerinde pozitiftir. Demek ki $g$, $C(K)$ içinde tersinirdir; bu ise bir has idealde olanaksızdır. Buradan, öyle bir $s$ vardır ki her $f \in J$ için $f(s) = 0$ olur, dolayısıyla $J \subseteq \ker \delta_s$ olur. İki ideal de maksimaldir, dolayısıyla @prop:gelf-maximal gereğince $J = \ker \delta_s$ ve $\varphi = \delta_s$ olur. $s \mapsto \delta_s$ dönüşümü, @prop:wtop-dirac gereğince görüntüsü üzerine bir homeomorfizmadır ve görüntüsü $\Delta(C(K))$'nin tamamıdır.
+:::
+
+::: lean prop:gelf-ck-characters
 :::
 
 Demek ki $K$ uzayı $C(K)$ cebirinden okunabilir. @fig:gelf-characters içindeki resim, $K = [0, 1]$'in dualin içindeki kopyasını gösteriyor. Her $\varphi$ fonksiyoneli, $u_1(s) = s$ ve $u_2(s) = s^2$ olmak üzere, $(\varphi(u_1), \varphi(u_2))$ noktası olarak çizilmiştir.

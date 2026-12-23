@@ -1,7 +1,7 @@
 ---
 title: Notlar
 source: content/D3-graph-theory/08-turan/notes.md
-source_hash: "f2277635"
+source_hash: "918fe609"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ T. Kővári, V. T. Sós ve P. Turán, sınırlarını 1954'te K. Zarankiewicz'in
 
 ## Buradan nereye
 
-D7 Ekstremal Kombinatorik, Erdős-Stone teoremini ve kararlılık teoremini düzenlilik lemmasıyla ispatlar. Ayrıca Zarankiewicz problemini ve hiperçizge Turán problemlerini inceler. Orada dört köşeli tam 3-düzgün hiperçizgenin $\pi$ değeri bile bilinmiyor. Bölüm 10, Turán teoreminin spektral biçimini verir. D23, 4-döngü içermeyen çizgeleri sınırlamak ve kurmak için geliş geometrisini kullanır. D11, Bölüm 9, olimpiyat problemlerinde Mantel ve Turán teoremlerini kullanır. D1, Bölüm 14'teki Ramsey teoremi bir klik ya da bir bağımsız küme ister. Turán teoremi ise kaç ayrıtın bir klik doğurduğunu sorar.
+D7 Ekstremal Kombinatorik, ilk iki bölümünde kararlılık teoremini ve Erdős-Stone teoremini ispatlar. Ayrıca Zarankiewicz problemini ve hiperçizge Turán problemlerini inceler. Orada dört köşeli tam 3-düzgün hiperçizgenin $\pi$ değeri bile bilinmiyor. Bölüm 10, Turán teoreminin spektral biçimini verir. D23, 4-döngü içermeyen çizgeleri sınırlamak ve kurmak için geliş geometrisini kullanır. D11, Bölüm 9, olimpiyat problemlerinde Mantel ve Turán teoremlerini kullanır. D1, Bölüm 14'teki Ramsey teoremi bir klik ya da bir bağımsız küme ister. Turán teoremi ise kaç ayrıtın bir klik doğurduğunu sorar.
 
 ## Başka kitaplar
 

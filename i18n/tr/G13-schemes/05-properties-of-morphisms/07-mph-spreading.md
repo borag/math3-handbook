@@ -1,7 +1,7 @@
 ---
 title: "Yayma"
 source: content/G13-schemes/05-properties-of-morphisms/07-mph-spreading.md
-source_hash: "4c6e0f1a"
+source_hash: "40f71f4e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Jenerik lif hakkında, sonlu sayıda polinom kullanan bir ifade, sonlu sayıda p
 
 $S$, jenerik noktası $\eta$ ve fonksiyon cismi $K = \kappa(\eta)$ olan bir tamlık şeması olsun. Bir $X$ $S$-şeması ve bir $V \subseteq S$ açık kümesi için $X_V$, $V$'nin ters görüntüsü olsun. Bir $f : X \to Y$ $S$-morfizması için $f_\eta : X_\eta \to Y_\eta$ ve $f_V : X_V \to Y_V$ yazarız.
 
-::: proposition prop:mph-spreading (Yayma)
+::: proposition prop:mph-spreading (Yayma) {lean="none: the proof is long and is left to a later pass"}
 $S$ bir Noether tamlık şeması, $X$ ve $Y$, $S$ üzerinde sonlu tipli şemalar ve $f : X \to Y$ bir $S$-morfizması olsun. $f_\eta$ şu özelliklerden birini taşıyorsa, $f_V$ aynı özelliği taşıyacak biçimde, boş olmayan bir $V \subseteq S$ açık kümesi vardır:
 
 1. örten;

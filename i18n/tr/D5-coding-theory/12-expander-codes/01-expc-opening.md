@@ -1,7 +1,7 @@
 ---
 title: "Seyrek çizgelerden kodlar"
 source: content/D5-coding-theory/12-expander-codes/01-expc-opening.md
-source_hash: "a57e0450"
+source_hash: "87e2a522"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu bölümün yanıtı evettir. Hem uzaklık hem çözücü, bir çizgenin bir t
 
 ::: definition def:expc-tanner (Tanner çizgesi)
 $H = (h_{ji})$, $\mathbb{F}_q$ üzerinde $m \times n$ boyutlu bir matris ve $C = \{x \in \mathbb{F}_q^n : Hx^{\mathsf T} = 0\}$ olsun. $H$'nin **Tanner çizgesi** (Tanner graph), solda $n$ konumun, sağda $H$'nin denetim denen $m$ satırının bulunduğu [[bipartite-graph|iki parçalı çizgedir]]. $i$ konumu ile $j$ denetimi, ancak ve ancak $h_{ji} \ne 0$ ise bir ayrıtla bağlıdır. Buna $C$ kodunun bir Tanner çizgesi de deriz.
+:::
+
+::: lean def:expc-tanner
 :::
 
 Burada $H$'nin satırları bağımlı olabilir, dolayısıyla $H$'nin @def:lcod-parity-check anlamında bir parite denetim matrisi olması gerekmez. $q = 2$ için çizge $H$'yi, dolayısıyla kodu belirler. $G$ çizgesinin ikili kodu için $C(G)$ yazarız. Bir kelime, ancak ve ancak her denetimde o denetime bağlı konumların harflerinin toplamı 0 ise $C(G)$'dedir. $q > 2$ için her ayrıta $h_{ji}$ elemanını da yazmak gerekir.

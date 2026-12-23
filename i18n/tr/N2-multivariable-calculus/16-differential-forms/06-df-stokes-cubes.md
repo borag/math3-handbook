@@ -1,7 +1,7 @@
 ---
 title: Küpler için Stokes teoremi
 source: content/N2-multivariable-calculus/16-differential-forms/06-df-stokes-cubes.md
-source_hash: "a8ac92b9"
+source_hash: "23ca99ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Tekil sözcüğü, $c$'nin birebir olmak zorunda olmadığını söyler: görün
 $k \ge 1$ olsun, $\omega$, $U$ üzerinde sürekli bir $k$-form olsun ve $c$, $U$ içinde tekil bir $k$-küp olsun. $c^{*} \omega$ geri çekmesi, $[0, 1]^k$ üzerinde $k$ dereceli bir formdur ve $\omega$'nın $c$ üzerindeki integrali şudur:
 $$ \int_c \omega = \int_{[0, 1]^k} c^{*} \omega , $$ {#eq:df-integral-cube}
 burada sağ taraf @eq:df-integral-top içindeki gibidir. Tekil bir 0-küp, yani bir $\mathbf{p}$ noktası, ve bir $f$ fonksiyonu için integral $f(\mathbf{p})$'dir. Bir zincir üzerinde $\int_{m_1 c_1 + \dots + m_r c_r} \omega = m_1 \int_{c_1} \omega + \dots + m_r \int_{c_r} \omega$ olur.
+:::
+
+::: lean def:integral-form-cube
 :::
 
 $k = 1$ için bu, $c$ eğrisi boyunca @eq:df-line-integral içindeki eğrisel integraldir. $\mathbb{R}^3$ içinde $k = 2$ için $\omega$, $\mathbf{F}$'nin akı formu olsun. @eq:df-pullback-value ve @eq:df-two-form-flux gereğince $c^{*} \omega = \mathbf{F}(c) \cdot (c_u \times c_v) \, du \wedge dv$ olur. Yani $\int_c \omega$, @def:flux-integral içindeki gibi, $\mathbf{F}$'nin $c_u \times c_v$ normaliyle $c$ yamasından geçen akısıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Yapıştırma"
 source: content/G13-schemes/03-schemes-and-gluing/04-schm-gluing.md
-source_hash: "099a2757"
+source_hash: "71259f31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ L = A[x_0^{\pm 1}, \dots, x_n^{\pm 1}] , \qquad A_i = A\Bigl[ \frac{x_0}{x_i}
 $j \ne i$ olan $n$ tane $x_j/x_i$ oranı $A$ üzerinde cebirsel bağımsızdır, dolayısıyla $A_i$, $n$ değişkenli bir polinom halkasıdır. $i \ne j$ için $x_l/x_j = (x_l/x_i)(x_j/x_i)^{-1}$'dir. Demek ki
 $$ A_i\Bigl[\Bigl( \frac{x_j}{x_i} \Bigr)^{-1}\Bigr] = A_j\Bigl[\Bigl( \frac{x_i}{x_j} \Bigr)^{-1}\Bigr] =: A_{ij} \qquad \text{şunun alt halkaları olarak: } L . $$ {#eq:schm-overlap}
 
-::: definition def:schm-projective-space (Bir halka üzerinde projektif uzay)
+::: definition def:schm-projective-space (Bir halka üzerinde projektif uzay) {lean="none: Mathlib has no projective space over a ring as a scheme"}
 $A$ bir halka ve $n \ge 0$ olsun. $i = 0, \dots, n$ için $U_i = \operatorname{Spec} A_i$, $U_{ij} = D(x_j/x_i) = \operatorname{Spec} A_{ij} \subseteq U_i$ ve $\varphi_{ij} : U_{ij} \to U_{ji}$, $A_{ij}$'nin birim dönüşümünün morfizması olsun. Bu veriden yapıştırılan $\mathbb{P}^n_A$ şemasına, $A$ için **halka üzerinde n boyutlu projektif uzay** (projective n-space over a ring) denir. Bir $\mathbb{P}^n_A \to \operatorname{Spec} A$ morfizması vardır.
 :::
 
@@ -64,7 +64,7 @@ $A$ bir halka ve $n \ge 0$ olsun. $i = 0, \dots, n$ için $U_i = \operatorname{S
 
 $A = k$ bir cisim ise, $\operatorname{Spec} k \to \mathbb{P}^n_k$ $k$-morfizmalarının $\mathbb{P}^n_k(k)$ kümesi G7'nin projektif uzayıdır. $A = 0$ ise bütün $U_i$'ler boştur ve $\mathbb{P}^n_0 = \varnothing$'dir. $n = 0$ için yalnız bir parça, $\operatorname{Spec} A$, vardır. Bir $A \to B$ homomorfizması, $\operatorname{Spec} B_i \to \operatorname{Spec} A_i$ morfizmalarından yapıştırılan bir $\mathbb{P}^n_B \to \mathbb{P}^n_A$ morfizması verir.
 
-::: proposition prop:schm-projective-functions (Projektif uzay üzerindeki fonksiyonlar)
+::: proposition prop:schm-projective-functions (Projektif uzay üzerindeki fonksiyonlar) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $A$ bir halka ve $n \ge 0$ olsun. O zaman $\Gamma(\mathbb{P}^n_A, \mathcal{O}) = A$'dır. $n \ge 1$ ve $A \ne 0$ ise $\mathbb{P}^n_A$ afin değildir.
 :::
 

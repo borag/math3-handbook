@@ -1,7 +1,7 @@
 ---
 title: Kutu ve temel cisimler için Gauss teoremi
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "e48fdda7"
+source_hash: "79945134"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Aynı ispat, $\mathbb{R}^n$ içindeki $2n$ yüzlü bir kutu için de geçerlidir
 Üç koordinatın her biri için aşağıdaki biçimde olan bir $E \subseteq \mathbb{R}^3$ kümesine **temel cisim** (elementary solid) denir. $z$ koordinatı için bu biçim şudur:
 $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 burada $D$, $xy$-düzleminin bir temel bölgesidir ve $\varphi \le \psi$, $D$ üzerinde sürekli, $D$'nin içinde $C^1$ sınıfından fonksiyonlardır. $x$ ve $y$ koordinatları için de harflerin rolleri değiştirilerek aynısı geçerlidir. Ayrıca $E$'nin sınırı sonlu sayıda regüler yüzey yamasından oluşur.
+:::
+
+::: lean def:elementary-solid
 :::
 
 Kutular, dört yüzlüler, yuvarlar ve dolu silindirler temel cisimlerdir. $a$ yarıçaplı yuvar için $D$ bölgesi $a$ yarıçaplı disktir ve $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$'dir. Bu fonksiyonun $x^2 + y^2 = a^2$ çemberinde türevi yoktur ve tanımın türevi yalnızca $D$'nin içinde istemesinin nedeni budur. Dolu bir koni temel cisim değildir, çünkü ucu $D$'nin içinde bir noktadır ve orada $\varphi$'nin türevi yoktur. Bir temel cismin sınırının üç parçası vardır; @fig:sg-gauss-elementary içindeki resme bakın. Bunlar üst yüz, yani $\psi$'nin grafiği; alt yüz, yani $\varphi$'nin grafiği; ve yan duvardır. Yan duvar, $(x, y)$'nin $\partial D$ üzerinde ve $\varphi \le z \le \psi$ olduğu $(x, y, z)$ noktalarının kümesidir. Yan duvar düşeydir ve boş olabilir.

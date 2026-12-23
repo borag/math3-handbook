@@ -1,7 +1,7 @@
 ---
 title: "Üzerinde bulunma varyeteleri"
 source: content/G7-algebraic-varieties/10-grassmannians/04-grsm-incidence.md
-source_hash: "5c0ece93"
+source_hash: "7ef50028"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Bir düzlemdeki bir doğrunun üzerindeki bir nokta, $\mathbb{P}^3$ içinde bir 
 $0 < r_1 < r_2 < \dots < r_m < n$ olsun. $\mathrm{Fl}(r_1, \dots, r_m; n)$ **bayrak varyetesi** (flag variety), şu zincirlerin
 $$ W_1 \subset W_2 \subset \dots \subset W_m \subset k^n , \qquad \dim W_i = r_i , $$
 $\mathrm{Gr}(r_1, n) \times \dots \times \mathrm{Gr}(r_m, n)$'nin bir alt kümesi olarak alınan kümesidir.
+:::
+
+::: lean def:grsm-flag
 :::
 
 Bu küme kapalıdır, dolayısıyla bir projektif varyetedir. Bunu görmek için $\omega$, $W_2$'nin bir tabanının kama çarpımı olsun. $W_1 \subset W_2$ koşulu, $W_1$'in $w$ taban vektörleri için $w \wedge \omega = 0$ olduğunu söyler. $\mathrm{Gr}(r_1, n)$'nin bir $G_I$ haritası üzerinde bu vektörler, @prop:grsm-charts önermesindeki $X$ matrisinin satırlarıdır. Demek ki koşul, haritanın koordinatları ile $\omega$'da, $\omega$'ya göre doğrusal olan polinomlarla verilir. @prop:mrat-product gereğince bu, her haritanın üzerinde kapalı bir kümedir. Haritalar bir açık örtüdür, dolayısıyla koşul kapalıdır. Öteki adımların koşulları da aynıdır.

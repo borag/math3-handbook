@@ -1,7 +1,7 @@
 ---
 title: Üç geometride üç yansıma
 source: content/G2-classical-geometry/12-erlangen/05-erl-three-reflections.md
-source_hash: "6bf8bf4a"
+source_hash: "92d0e225"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $v = x - y$ olsun. O zaman $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) 
 
 ## Tek tip ispat
 
-::: theorem thm:erl-three-reflections (Üç geometride üç yansıma)
+::: theorem thm:erl-three-reflections (Üç geometride üç yansıma) {lean="none: the proof needs the theorem of Cartan and Dieudonné, which Mathlib does not have"}
 $B$, $\mathbb{R}^3$ üzerinde imzası $(3, 0)$ ya da $(2, 1)$ olan, dejenere olmayan simetrik bir çift doğrusal form olsun. $\mathrm{O}(B)$'nin her elemanı, $B$'nin en çok üç yansımasının çarpımıdır.
 :::
 

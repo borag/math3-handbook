@@ -1,7 +1,7 @@
 ---
 title: "Zamanda geriye doğru"
 source: content/N9-partial-differential-equations/08-energy-methods/07-pne-backward.md
-source_hash: "4c44d80a"
+source_hash: "df3065a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Sıcaklığı her yerde $0$ olan bir cisim buluyorsunuz. Yüzeyi hep $0$'da tutu
 
 ::: definition def:pne-backward (Geriye doğru teklik)
 Bir evrim probleminin, $T$ anında uyuşan $[0, T]$ üzerindeki herhangi iki çözümü bütün $0 \le t \le T$ anlarında uyuşuyorsa, problem **geriye doğru teklik** (backward uniqueness) özelliğini taşır.
+:::
+
+::: lean def:pne-backward
 :::
 
 ::: theorem thm:pne-backward (Isı için geriye doğru teklik) {lean="none: needs the log-convexity of the L2 norm along the heat flow on a bounded domain with the Green identity, which Mathlib does not have"}

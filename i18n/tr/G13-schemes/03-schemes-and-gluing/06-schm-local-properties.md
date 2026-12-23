@@ -1,7 +1,7 @@
 ---
 title: "Afin parçalar üzerindeki özellikler"
 source: content/G13-schemes/03-schemes-and-gluing/06-schm-local-properties.md
-source_hash: "a30d5378"
+source_hash: "4411daf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Bu $V_f$ kümeleri $V$'yi örter ve $V$ kuazi kompakttır (@prop:prsp-quasi-comp
 İki adım. Solda: özellik $U_i$ kümelerinden, bir $U_i$'de ve $V$'de temel olan küçük kümelere iner. Sağda: sonlu sayıda küçük küme $V$'yi örter ve özellik $V$'ye çıkar.
 :::
 
-::: lemma lem:schm-examples (Üç özellik)
+::: lemma lem:schm-examples (Üç özellik) {lean="none: the proof is long and is left to a later pass"}
 @lem:schm-communication koşulları bir $A$ halkasının şu özellikleri için sağlanır:
 
 1. $A$ bir Noether halkasıdır;

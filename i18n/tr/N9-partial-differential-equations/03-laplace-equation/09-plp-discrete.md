@@ -1,7 +1,7 @@
 ---
 title: "Ayrık Laplace denklemi"
 source: content/N9-partial-differential-equations/03-laplace-equation/09-plp-discrete.md
-source_hash: "7feb0c08"
+source_hash: "e429cebd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bütün iç noktalarda $\Delta_h W \ge 0$ olsun. O zaman $W$'nin iç noktalar ve
 
 ::: proof
 $M$ maksimum olsun ve ona bir $P$ iç noktasında ulaşılsın. O zaman $M = W(P)$ en çok dört komşudaki değerlerin ortalamasıdır ve bu değerlerin hiçbiri $M$'yi aşmaz. Demek ki dördü de $M$'ye eşittir. $P$'den batıya gidin ve akıl yürütmeyi yineleyin. En çok $N - 1$ adımdan sonra, değeri $M$ olan bir sınır noktasına varırız.
+:::
+
+::: lean lem:plp-discrete-maximum
 :::
 
 $Q$ üzerinde $-\Delta u = f$, $\partial Q$ üzerinde $u = g$ için beş noktalı denklemler şunlardır:

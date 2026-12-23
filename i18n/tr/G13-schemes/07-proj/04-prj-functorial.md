@@ -1,7 +1,7 @@
 ---
 title: "Dönüşümler ve taban değişimi"
 source: content/G13-schemes/07-proj/04-prj-functorial.md
-source_hash: "d54e891d"
+source_hash: "8b46c79c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $U$ kümesi, bir morfizmanın var olduğu kümeden küçük olabilir. $k[x, y]$ 
 
 Bir $A \to S_0$ halka homomorfizması $S_\bullet$'yi bir dereceli $A$-cebiri yapar. O zaman her $S_n$ bir $A$-modülüdür. $S_0$ halkası $A$'dan farklı olabilir.
 
-::: proposition prop:prj-base-change (Proj taban değişimiyle değişmelidir)
+::: proposition prop:prj-base-change (Proj taban değişimiyle değişmelidir) {lean="none: the proof is long and is left to a later pass"}
 $S_\bullet$ bir dereceli $A$-cebiri ve $A \to B$ halkaların bir homomorfizması olsun. $S_\bullet \otimes_A B$'ye, $n$ derecesinde $S_n \otimes_A B$ parçasını verin. O zaman
 $$ \operatorname{Proj}(S_\bullet \otimes_A B) \cong \operatorname{Proj} S_\bullet \times_{\operatorname{Spec} A} \operatorname{Spec} B , $$ {#eq:prj-base-change}
 ve pozitif dereceli her homojen $f$ için $D_+(f \otimes 1)$, $D_+(f)$'nin ters görüntüsüdür.

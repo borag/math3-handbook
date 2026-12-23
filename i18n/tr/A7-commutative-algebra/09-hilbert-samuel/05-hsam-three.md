@@ -1,7 +1,7 @@
 ---
 title: "Üç sayı"
 source: content/A7-commutative-algebra/09-hilbert-samuel/05-hsam-three.md
-source_hash: "6359bfd9"
+source_hash: "1add63f8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Bir $A$ yerel Noether halkası için $d(A) \le \delta(A)$ olur.
 $\mathfrak{q}$, $r = \delta(A)$ üreteci olan bir tanım ideali olsun. @thm:hsam-samuel gereğince $\chi_{\mathfrak{q}, A}$'nın derecesi en çok $r$'dir ve bu derece $d(A)$'dır.
 :::
 
+::: lean prop:hsam-d-le-delta
+:::
+
 ## Tam dizilerde büyüme
 
 İkinci eşitsizlik için her seferinde bir elemana böleriz ve büyümenin düştüğünü görmemiz gerekir. $N \subseteq M$ sonlu üreteçli modüller ve $\mathfrak{q}$ bir tanım ideali olsun. $M/\mathfrak{q}^nM \to (M/N)/\mathfrak{q}^n(M/N)$ dönüşümünün çekirdeği $N/\mathfrak{q}^nN$ değil, $N/(N \cap \mathfrak{q}^nM)$'dir. Artin-Rees lemması (@thm:acmp-artin-rees), $N$'nin bu iki filtrasyonunun yakın olduğunu söyler. Şu koşulu sağlayan bir $c \ge 0$ tam sayısı vardır:
@@ -45,12 +48,18 @@ $$ \mathfrak{q}^nN \subseteq N \cap \mathfrak{q}^nM \subseteq \mathfrak{q}^{n - 
 olur; sonuncusu büyük $n$ için geçerlidir. Dıştaki polinomların dereceleri ve baş katsayıları aynıdır. Demek ki $\lambda$'nınkiler de bunlardır ve $\rho = \chi_{\mathfrak{q}, N} - \lambda$'nın derecesi $d(N)$'den küçüktür. Son iddia da çıkar, çünkü bütün baş katsayılar pozitiftir ve birbirini götüremez.
 :::
 
+::: lean lem:hsam-additive
+:::
+
 ::: corollary cor:hsam-drop (Sıfır bölen olmayan bir elemana bölmek)
 $M \ne 0$ sonlu üreteçli bir $A$-modülü olsun ve $x \in \mathfrak{m}$, $u \in M$ ile $xu = 0$ eşitliği $u = 0$ gerektirecek biçimde bir eleman olsun. O zaman $d(M/xM) \le d(M) - 1$ olur.
 :::
 
 ::: proof
 $x$ ile çarpma, $M$'den $N = xM$'ye bir izomorfizmadır, dolayısıyla $\chi_{\mathfrak{q}, N} = \chi_{\mathfrak{q}, M}$ olur. $L = M/xM$ ile @lem:hsam-additive içinde bu iki terim birbirini götürür ve $\chi_{\mathfrak{q}, L} = \rho$'nun derecesi $d(M)$'den küçüktür.
+:::
+
+::: lean cor:hsam-drop
 :::
 
 ## Zincirleri büyüme sınırlar
@@ -67,6 +76,9 @@ $d(A) \ge 0$ üzerinde tümevarım yapıyoruz. $d(A) = 0$ ise $\ell(A/\mathfrak{
 $d(A) \ge 1$ ve $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_l$ bir asal zinciri olsun. $l \le d(A)$ olduğunu göstermeliyiz ve $l \ge 1$ olduğunu varsayabiliriz. $B = A/\mathfrak{p}_0$ tamlık bölgesi bir yerel Noether halkasıdır. $B$'nin maksimal ideali $\mathfrak{m}$'nin görüntüsüdür, dolayısıyla $B/\mathfrak{m}^nB$, $A/\mathfrak{m}^n$'nin bir bölüm halkasıdır. O hâlde $d(B) \le d(A)$ olur.
 
 $\mathfrak{p}_1$ içinde, $\mathfrak{p}_0$'ın dışında bir $x$ seçin. $B$ tamlık bölgesindeki görüntüsü sıfır değildir, dolayısıyla sıfır bölen olmayan bir elemandır ve tersinir değildir. $C = B/xB$ koyun; bu, sıfırdan farklı bir yerel Noether halkasıdır. @cor:hsam-drop gereğince $d(C) \le d(B) - 1 \le d(A) - 1$ olur. Tümevarım gereğince $\dim C \le d(C)$'dir. $\mathfrak{p}_1, \dots, \mathfrak{p}_l$ asallarının hepsi $\mathfrak{p}_0$'ı ve $x$'i içerir, dolayısıyla $C$'de uzunluğu $l - 1$ olan bir zincir verirler. Bu yüzden $l - 1 \le \dim C \le d(A) - 1$ olur.
+:::
+
+::: lean prop:hsam-dim-le-d
 :::
 
 ::: check chk:hsam-three

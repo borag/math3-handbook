@@ -1,7 +1,7 @@
 ---
 title: "Tasarımlar"
 source: content/D5-coding-theory/11-assmus-mattson/02-asm-designs.md
-source_hash: "a9fb4932"
+source_hash: "f3126a64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,10 +10,16 @@ reviewed_by: ""
 $0 \le t \le k \le v$ ve $\lambda \ge 1$ tam sayılar, $X$ de elemanlarına nokta denen $v$ elemanlı bir küme olsun. $X$'in $k$ elemanlı alt kümelerinden oluşan ve elemanlarına blok denen bir küme, $X$'in $t$ elemanlı her alt kümesi tam olarak $\lambda$ blokta bulunduğunda bir $t$-$(v, k, \lambda)$ tasarımıdır. Ona **t-tasarımı** (t-design) da deriz.
 :::
 
+::: lean def:asm-design
+:::
+
 Bloklar bir küme oluşturur, dolayısıyla hiçbir blok yinelenmez. $b$ harfi blokların sayısını gösterir. Bir kod için $X$, $n$ konumun kümesidir.
 
 ::: definition def:asm-steiner (Steiner sistemi)
 Bir $t$-$(v, k, 1)$ tasarımına $S(t, k, v)$ **Steiner sistemi** (Steiner system) denir.
+:::
+
+::: lean def:asm-steiner
 :::
 
 ::: example ex:asm-first (İlk tasarımlar)
@@ -36,6 +42,9 @@ $$ m \binom{k - s}{t - s} = \lambda \binom{v - s}{t - s} . $$ {#eq:asm-double}
 $s \le t \le k$ olduğu için soldaki binom katsayısı 0 değildir. Demek ki her $S$ için $m = \lambda_s$'dir.
 :::
 
+::: lean thm:asm-lambda-s
+:::
+
 Özel olarak $b = \lambda_0$'dır ve her nokta $\lambda_1 = bk/v$ blokta bulunur. İspat, blokların farklı olduğunu kullanmaz. Demek ki teorem, $k$ elemanlı alt kümelerin yinelenen üyeleri olan bir listesi için ve $\lambda = 0$ için de geçerlidir. Buna Kısım 11.4'te ihtiyacımız var.
 
 ::: example ex:asm-octad-numbers (S(5, 8, 24)'ün sayıları)
@@ -52,6 +61,9 @@ Bir $t$-$(v, k, \lambda)$ tasarımı varsa, $0 \le s \le t$ için $\binom{k-s}{t
 
 ::: proof
 @thm:asm-lambda-s gereğince bölme işleminin sonucu $\lambda_s$'dir; bu blokları sayar, dolayısıyla bir tam sayıdır.
+:::
+
+::: lean prop:asm-divisibility
 :::
 
 $v \ge 3$ olan bir $S(2, 3, v)$ için $\lambda_1 = (v - 1)/2$ ve $b = v(v - 1)/6$ sayıları tam sayı olmalıdır. Demek ki $v$ tek sayıdır. $v$'nin 6 ile bölümünden kalan 5 olsaydı 3, $v(v - 1)$'i bölmezdi. Demek ki $v$'nin kalanı 1 ya da 3'tür. T. P. Kirkman bu koşulların aynı zamanda yeterli olduğunu 1847'de ispatladı [@havlicek2001]. Genel olarak, Kısım 11.7'nin gösterdiği gibi, yeterli değildirler.
@@ -96,6 +108,9 @@ Buna **Fisher eşitsizliği** (Fisher's inequality) denir [@fisher1940]. $k = v$
 1. girdi: $\{1, \dots, v\}$'nin $k$ elemanlı alt kümelerinden oluşan bir küme ve $t \le k$
 2. $t$ elemanlı her $T$ alt kümesi için: $T$'yi içeren blokları sayın
 3. bütün sayımlar aynı $\lambda \ge 1$ sayısıysa $\lambda$'yı verin; değilse blokların bir $t$-tasarımı oluşturmadığını bildirin
+:::
+
+::: lean alg:asm-check-design
 :::
 
 ```go file=examples/D5/designs/designs.go region=lambda

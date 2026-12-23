@@ -1,7 +1,7 @@
 ---
 title: "İdeal sınıf grubu"
 source: content/A7-commutative-algebra/10-valuations-dedekind/06-dede-class-group.md
-source_hash: "7effd6fa"
+source_hash: "bc85e6a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sıfırdan farklı her sayı bir esas ideal verir ve $\mathbb{Z}[\sqrt{-5}]$'in 
 $A$, kesirler cismi $K$ olan bir Dedekind bölgesi olsun. $\operatorname{Cl}(A)$ **ideal sınıf grubu** (ideal class group), $A$'nın sıfırdan farklı kesirli ideallerinin grubunun, $\alpha \in K^\times$ ile esas olan $\alpha A$'ların alt grubuna göre bölüm grubudur. $I$'nın sınıfını $[I]$ ile gösteriyoruz.
 :::
 
+::: lean def:dede-class-group
+:::
+
 Demek ki ancak ve ancak bir $\alpha \in K^\times$ için $J = \alpha I$ ise $[I] = [J]$ olur. Bir ortak paydayla çarpmak, her sınıfın $A$'nın bir idealini içerdiğini gösterir.
 
 ::: proposition prop:dede-class-trivial (Aşikâr sınıf grubu)
@@ -20,6 +23,9 @@ Bir $A$ Dedekind bölgesi için aşağıdakiler denktir: $\operatorname{Cl}(A)$ 
 
 ::: proof
 İlk ikisi çakışır, çünkü sıfırdan farklı ideallerin hepsi ancak ve ancak sıfırdan farklı kesirli ideallerin hepsi esas ise esastır. Bir esas ideal bölgesi, bir tek türlü çarpanlama bölgesidir (A4, @thm:ufd-pid-ufd). $A$ bir tek türlü çarpanlama bölgesi ve $\mathfrak{p}$ sıfırdan farklı bir asal olsun. $\mathfrak{p}$'nin sıfırdan farklı bir elemanı asal elemanların bir çarpımıdır, dolayısıyla bunlardan biri, $\pi$, $\mathfrak{p}$ içindedir. $(\pi)$ ideali sıfırdan farklı bir asaldır, dolayısıyla maksimaldir ve $\mathfrak{p} = (\pi)$ olur. @thm:dede-factorization gereğince sıfırdan farklı her ideal esas ideallerin bir çarpımıdır.
+:::
+
+::: lean prop:dede-class-trivial
 :::
 
 Bir cismin, $\mathbb{Z}$'nin, $\mathbb{Z}[i]$'nin, $k[x]$'in ve her DVR'nin sınıf grubu aşikârdır. Sıradaki amaç $\mathbb{Z}[\sqrt{-5}]$'in sınıf grubudur.
@@ -38,6 +44,9 @@ Bir $A$ Dedekind bölgesinin sıfırdan farklı bir $I$ ideali için $N(I)$, $A/
 2. $\alpha = a + b\sqrt d$ için $1$, $\sqrt d$ taban elemanları $\alpha$ ile çarpma altında $a + b\sqrt d$'ye ve $bd + a\sqrt d$'ye gider. Determinant $a^2 - db^2 = N(\alpha)$'dır. Tam sayı elemanlı bir matrisin görüntüsünün indeksi, $0$ olmadığında, Smith normal biçimi gereğince (A4, @thm:snf-smith) determinantının mutlak değeridir.
 :::
 
+::: lean lem:dede-norm
+:::
+
 $N(I) = n$ ise $A/I$ içinde $n \cdot 1 = 0$, dolayısıyla $n \in I$ olur ve $I$, $(n)$'yi böler. Demek ki normu küçük olan idealleri bulmak için asal sayıları çarpanlara ayırırız.
 
 ::: proposition prop:dede-quadratic-primes ($\mathbb{Z}[\sqrt d]$ içinde asal sayılar)
@@ -52,6 +61,9 @@ $d \ne 0, 1$, $d \equiv 2, 3 \pmod 4$ olan karesiz bir tam sayı, $A = \mathbb{Z
 
 1. $\sqrt d$'yi $r$'ye göndermek, çekirdeği $\mathfrak{p}$ olan bir $A \to \mathbb{F}_p$ halka homomorfizması tanımlar, dolayısıyla $\mathfrak{p}$, normu $p$ olan bir asaldır. Aynısı $-r$ ile $\mathfrak{p}'$ için geçerlidir. $\mathfrak{p}\mathfrak{p}'$ çarpımı, hepsi $(p)$ içinde olan $p^2$, $p(\sqrt d + r)$, $p(\sqrt d - r)$ ve $d - r^2$ ile üretilir. $\mathfrak{p}\mathfrak{p}'$'nün de $(p)$'nin de normu $p^2$'dir, dolayısıyla bunlar eşittir. $\mathfrak{p} = \mathfrak{p}'$ ise $2r \in \mathfrak{p} \cap \mathbb{Z} = p\mathbb{Z}$ olur. $p \mid 2r$ ise $\sqrt d + r = (\sqrt d - r) + 2r \in \mathfrak{p}$ olur ve idealler çakışır.
 2. $x^2 - d$ polinomu $\mathbb{F}_p$ üzerinde indirgenemezdir, dolayısıyla $A/(p)$, $p^2$ elemanlı bir cisimdir.
+:::
+
+::: lean prop:dede-quadratic-primes
 :::
 
 ::: algorithm alg:dede-factor ($\mathbb{Z}[\sqrt d]$ içinde $(p)$'nin asal çarpanları)
@@ -88,6 +100,9 @@ $$ |\alpha|^2 \le |\beta|^2 \le \tfrac14|\alpha|^2 + h^2 , $$
 olur, dolayısıyla $h \ge \frac{\sqrt 3}{2}|\alpha|$ ve $\Delta = |\alpha|h \ge \frac{\sqrt 3}{2}|\alpha|^2$ olur.
 :::
 
+::: lean lem:dede-short-vector
+:::
+
 Demek ki $\mathbb{Z}[\sqrt{-5}]$'in sıfırdan farklı her $I$ ideali, şu koşulu sağlayan, sıfırdan farklı bir $\alpha$ içerir:
 $$ N(\alpha) \le \frac{2}{\sqrt 3}\sqrt 5\,N(I) < 3N(I) , $$ {#eq:dede-short-bound}
 çünkü $2\sqrt 5/\sqrt 3 = \sqrt{20/3} < 3$'tür. @fig:dede-lattice-bound, $I = Q$ durumunu gösterir.
@@ -104,6 +119,9 @@ $\mathbb{Z}[\sqrt{-5}]$'in sınıf grubunun mertebesi $2$'dir. Grup, $P = (2, 1 
 $A = \mathbb{Z}[\sqrt{-5}]$ olsun ve bir sınıf alın. $I$, $A$'nın ters sınıftaki bir ideali olsun. $\alpha \in I$'yı @eq:dede-short-bound içindeki gibi seçin ve $J = \alpha I^{-1}$ koyun. $\alpha A \subseteq I$ olduğundan bu, $A$'nın bir idealidir ve verilen sınıftadır. $IJ = \alpha A$ eşitliğinden ve @lem:dede-norm lemmasından $N(J) = N(\alpha)/N(I) < 3$ buluruz. $N(J) = 1$ ise $J = A$'dır. $N(J) = 2$ ise $J$, $(2) = P^2$'yi böler, dolayısıyla $J = P$ olur. Demek ki her sınıf $[A]$ ya da $[P]$'dir.
 
 Bu ikisi farklıdır. $P$'nin bir üretecinin normu $2$ olurdu, oysa $a^2 + 5b^2 = 2$'nin tam sayılarda çözümü yoktur.
+:::
+
+::: lean prop:dede-class-z-sqrt-5
 :::
 
 İspat bir yöntemdir: @fig:dede-class-group, normu küçük olan idealleri bununla sınıflara ayırır. $I$ ve $J$'nin hiçbiri esas değilse $IJ$ esastır. @eq:dede-four-products içinde her esas idealin, $P$'nin sınıfından çift sayıda çarpanı vardır. $\mathbb{Z}[\sqrt{-5}]$'in indirgenemez bir sayısı ya esas bir asal ideal ya da esas olmayan iki asalın bir çarpımını verir.

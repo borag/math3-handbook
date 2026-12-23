@@ -1,7 +1,7 @@
 ---
 title: "Zaman ve frekans"
 source: content/N8-fourier-analysis/11-uncertainty/07-uncp-gabor.md
-source_hash: "340ed27b"
+source_hash: "61071583"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir ezginin dönüşümü bütün notalarını içerir, ama her birinin ne zaman
 ::: definition def:uncp-stft (Kısa zamanlı Fourier dönüşümü)
 $f, g \in L^2(\mathbb{R})$ olsun. $\mathbb{R}^2$ üzerindeki şu fonksiyona, $f$'nin $g$ pencereli **kısa zamanlı Fourier dönüşümü** (short-time Fourier transform) denir:
 $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t \xi} \, dt . $$ {#eq:uncp-stft}
+:::
+
+::: lean def:uncp-stft
 :::
 
 İntegrali alınan fonksiyon $L^2(\mathbb{R})$'deki iki fonksiyonun bir çarpımıdır, dolayısıyla integral yakınsar. $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ ile $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$ olur. $g_{x, \xi}$ fonksiyonuna *zaman-frekans atomu* denir. $g$'nin ortalamaları $\mu(g) = \mu(\hat g) = 0$ ise $g_{x, \xi}$'nin ortalaması $x$, dönüşümünün ortalaması $\xi$'dir ve yayılımları $g$'ninkilerdir. $|V_g f|^2$ fonksiyonuna $f$'nin *spektrogramı* denir. Bu kısımda, aksini söylemedikçe, $g(t) = 2^{1/4} e^{-\pi t^2}$'dir. Normu $1$'dir ve @prop:uncp-equality gereğince yayılımlarının çarpımı en iyi değerdedir.

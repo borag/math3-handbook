@@ -1,7 +1,7 @@
 ---
 title: "Karakterler"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/02-fagr-characters.md
-source_hash: "ef779381"
+source_hash: "beeeb9e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bir $G$ **sonlu değişmeli grubun karakteri** (character of a finite abelian gr
 $$ \chi(x + y) = \chi(x) \chi(y) \quad \text{şu elemanların her biri için: } x, y \in G . $$ {#eq:fagr-character}
 :::
 
+::: lean def:fagr-character
+:::
+
 Demek ki bir [[finite-abelian-character|karakter]], $G$'den, çarpma altında modülü $1$ olan sayılara bir homomorfizmadır. @eq:fagr-character eşitliğinden $\chi(0) = \chi(0)^2$, dolayısıyla $\chi(0) = 1$ ve sonra $\chi(-x) = \chi(x)^{-1} = \overline{\chi(x)}$ elde ederiz. Her yerde değeri $1$ olan fonksiyon bir karakterdir. Onu $\chi_0$ diye yazar ve ona aşikâr deriz.
 
 $x \in G$ için $x, 2x, 3x, \dots$ toplamlarının hepsi birbirinden farklı olamaz. $j < l$ ile $jx = lx$ ise $(l - j)x = 0$ olur. $mx = 0$ olan en küçük $m \ge 1$, $x$'in mertebesidir. O zaman $\chi(x)^m = \chi(mx) = 1$ olur, dolayısıyla bir karakterin değerleri birim köklerdir (@def:uni-root-of-unity).
@@ -33,6 +36,9 @@ fonksiyonu $\mathbb{Z}/N\mathbb{Z}$'nin bir karakteridir. Bu $N$ karakter birbir
 $j$ ya da $k$, $N$'nin bir katı kadar değiştiğinde $e^{2\pi i jk/N}$ değeri değişmez, dolayısıyla $\chi_k$, $\mathbb{Z}/N\mathbb{Z}$ üzerinde yalnızca $k$'nin sınıfına bağlı bir fonksiyondur. Üs kuralı @eq:fagr-character eşitliğini ve $\chi_k \chi_l = \chi_{k+l}$'yi verir. $k = 0, \dots, N - 1$ için $\chi_k(1) = e^{2\pi i k/N}$ değerleri birbirinden farklıdır, dolayısıyla karakterler de birbirinden farklıdır.
 
 $\chi$ herhangi bir karakter ve $z = \chi(1)$ olsun. O zaman $z^N = \chi(N) = \chi(0) = 1$ olur. $N$. dereceden birim kökler $e^{2\pi i k/N}$ sayılarıdır, dolayısıyla bir $k$ için $z = e^{2\pi i k/N}$ ve $\chi(j) = \chi(1)^j = e^{2\pi i jk/N} = \chi_k(j)$ olur.
+:::
+
+::: lean prop:fagr-cyclic-characters
 :::
 
 $\mathbb{Z}/16\mathbb{Z}$'nin dört karakterinin gerçek kısımları @fig:fagr-characters içinde çizilmiştir. $k$'si büyük olan bir karakter hızlı bir dalga değildir: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$'tür ve $j$ noktalarında gerçek kısmı $\chi_3$'ünküdür. En hızlı dalga $\chi_8(j) = (-1)^j$'dir.
@@ -79,6 +85,9 @@ $$ S = \sum_x \chi(x + a) = \chi(a) \sum_x \chi(x) = \chi(a) S , $$
 ve $(1 - \chi(a)) S = 0$ eşitliği $S = 0$ verir.
 
 İki $\chi$ ve $\psi$ karakteri için $\overline{\chi} \psi$ fonksiyonu bir karakterdir ve $\langle \chi, \psi \rangle$ onun ortalamasıdır. Bu karakter ancak ve ancak her $x$ için $\psi(x) = \overline{\chi(x)}^{-1} = \chi(x)$ ise aşikârdır.
+:::
+
+::: lean thm:fagr-orthogonality
 :::
 
 $G = \mathbb{Z}/N\mathbb{Z}$ ve $\chi = \chi_m$ için @eq:fagr-sum-rule toplam kuralı şunu söyler: $\omega = e^{2\pi i/N}$ olmak üzere $\sum_j \omega^{jm}$, $N$ sayısı $m$'yi bölüyorsa $N$'ye, bölmüyorsa $0$'a eşittir. Bu, S23'ün kuvvetler toplamıdır (@prop:uni-power-sums); $m = 1$ durumu, $N \ge 2$ için, $N$. dereceden birim köklerin toplamının sıfır olduğunu söyler (@thm:uni-sum-zero). S23, Bölüm 10 bu kuralın ayrık dönüşümün temeli olduğunu söylemişti. Sıradaki kısım nedenini gösterir.

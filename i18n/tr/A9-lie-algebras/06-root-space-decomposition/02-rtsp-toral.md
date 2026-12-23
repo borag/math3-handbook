@@ -1,7 +1,7 @@
 ---
 title: "Toral alt cebirler"
 source: content/A9-lie-algebras/06-root-space-decomposition/02-rtsp-toral.md
-source_hash: "c70ad73e"
+source_hash: "9f67a003"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathfrak{sl}_3$'teki köşegen matrisler birbiriyle değişmelidir ve her biri
 
 ::: definition def:rtsp-toral (Toral alt cebir)
 $L$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri olsun. $T$, $L$'nin bir alt cebiri olsun ve $T$'nin her elemanı $L$'nin bir [[semisimple-element-lie|yarı basit elemanı]] olsun. O zaman $T$'ye $L$'nin bir **toral alt cebir**i (toral subalgebra) denir. Maksimal toral alt cebir, daha büyük hiçbir toral alt cebirin içinde bulunmayan bir toral alt cebirdir.
+:::
+
+::: lean def:rtsp-toral
 :::
 
 Demek ki her $x \in T$ için $\operatorname{ad} x : L \to L$ köşegenleştirilebilirdir. Ad, tersinir köşegen matrislere tor denilen matris gruplarından gelir.

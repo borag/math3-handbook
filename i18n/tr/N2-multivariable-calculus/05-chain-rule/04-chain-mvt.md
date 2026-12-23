@@ -1,7 +1,7 @@
 ---
 title: Ortalama değer eşitsizliği
 source: content/N2-multivariable-calculus/05-chain-rule/04-chain-mvt.md
-source_hash: "f6d37e54"
+source_hash: "d4d8816c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ f(\mathbf{b}) - f(\mathbf{a}) = \nabla f(\mathbf{c}) \cdot (\mathbf{b} - \mat
 
 ::: proof
 $t \in [0, 1]$ için $\varphi(t) = f(\mathbf{a} + t(\mathbf{b} - \mathbf{a}))$ olsun. $t \mapsto \mathbf{a} + t(\mathbf{b} - \mathbf{a})$ dönüşümü, hız vektörü $\mathbf{b} - \mathbf{a}$ olan afin bir dönüşümdür. Bu yüzden @eq:chain-along-curve gereğince $\varphi$ türevlenebilirdir ve $\varphi'(t) = \nabla f(\mathbf{a} + t(\mathbf{b} - \mathbf{a})) \cdot (\mathbf{b} - \mathbf{a})$ olur. @thm:mean-value gereğince $\varphi(1) - \varphi(0) = \varphi'(\tau)$ olacak şekilde bir $\tau \in (0, 1)$ vardır. $\mathbf{c} = \mathbf{a} + \tau(\mathbf{b} - \mathbf{a})$ alın.
+:::
+
+::: lean prop:chain-mvt-scalar
 :::
 
 @fig:chain-mvt-segment içindeki resim, dışbükey bir kümedeki doğru parçasını gösteriyor. Değerleri $\mathbb{R}^m$ içinde olan bir $\mathbf{f}$ dönüşümü için önermeyi her bileşene uygulayabiliriz, ama her bileşenin kendi $\mathbf{c}_i$ noktası olur. Bütün bileşenler için tek bir nokta genel olarak yoktur.
@@ -55,6 +58,9 @@ $U$ dışbükey ise $U$'nun iki noktası arasındaki her doğru parçası $U$ i�
 $U \subseteq \mathbb{R}^n$ açık ve dışbükey olsun ve $\mathbf{f} \colon U \to \mathbb{R}^m$, her $\mathbf{x} \in U$ için $\lVert D\mathbf{f}(\mathbf{x}) \rVert \le M$ koşulunu sağlayan türevlenebilir bir dönüşüm olsun. O zaman her $\mathbf{x}, \mathbf{y} \in U$ için $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le M \lVert \mathbf{x} - \mathbf{y} \rVert$ olur.
 :::
 
+::: lean cor:chain-convex-lipschitz
+:::
+
 Dışbükeylik önemlidir. @fig:chain-mvt-failure içindeki resim, dışbükey olmayan bir açık kümeyi ve bu küme üzerinde türevi küçük ama sıçraması büyük olan bir fonksiyonu gösteriyor.
 
 ::: example ex:chain-angle-jump (Yarıklı dairesel halkada açı)
@@ -77,6 +83,9 @@ $U \subseteq \mathbb{R}^n$ açık ve yol bağlantılı olsun ve $\mathbf{f} \col
 Önce, her $B \subseteq U$ yuvarı üzerinde $\mathbf{f}$ sabittir: yuvar dışbükeydir ve $M = 0$ ile @cor:chain-convex-lipschitz gereğince $\mathbf{x}, \mathbf{y} \in B$ için $\mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{y})$ olur.
 
 Şimdi $\mathbf{a}, \mathbf{b} \in U$ olsun ve $\boldsymbol{\gamma} \colon [0, 1] \to U$, $\boldsymbol{\gamma}(0) = \mathbf{a}$ ve $\boldsymbol{\gamma}(1) = \mathbf{b}$ olan sürekli bir yol olsun. $T$, her $u \in [0, t]$ için $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ olacak şekildeki $t \in [0, 1]$ sayılarının kümesi olsun ve $s = \sup T$ olsun; $T$ kümesi 0'ı içerir. $B = B(\boldsymbol{\gamma}(s), r) \subseteq U$ olacak şekilde bir yuvar seçin. $\boldsymbol{\gamma}$, $s$ noktasında sürekli olduğundan, $|u - s| < \delta$ olan her $u \in [0, 1]$ için $\boldsymbol{\gamma}(u) \in B$ olacak şekilde bir $\delta > 0$ vardır. $s$'nin tanımı gereğince $t > s - \delta$ olan bir $t \in T$ vardır ve $\boldsymbol{\gamma}(t) \in B$ olur. $B$ üzerinde $\mathbf{f}$ tek bir değer alır ve bu değer $\boldsymbol{\gamma}(t)$ noktasında $\mathbf{f}(\mathbf{a})$'dır. Dolayısıyla $u < s + \delta$ olan her $u \in [0, 1]$ için $\mathbf{f}(\boldsymbol{\gamma}(u)) = \mathbf{f}(\mathbf{a})$ olur. Böylece $\min(s + \delta/2, 1) \in T$ olur. $T$'nin her sayısı en çok $s$'dir, bu yüzden bu minimum $s + \delta/2$ olamaz. O hâlde 1'dir ve $1 \in T$ olur, bu da $\mathbf{f}(\mathbf{b}) = \mathbf{f}(\mathbf{a})$ verir.
+:::
+
+::: lean prop:zero-derivative-constant-rn
 :::
 
 Küme yol bağlantılı olmalıdır. Ayrık iki açık diskin birleşiminde, bir diskte 0, ötekinde 1 olan fonksiyonun türevi her yerde sıfırdır ve bu fonksiyon sabit değildir.

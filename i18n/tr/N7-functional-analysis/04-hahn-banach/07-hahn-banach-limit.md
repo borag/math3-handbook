@@ -1,7 +1,7 @@
 ---
 title: "Banach limitleri"
 source: content/N7-functional-analysis/04-hahn-banach/07-hahn-banach-limit.md
-source_hash: "6d58a2a9"
+source_hash: "3e302729"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\ell^\infty$ üzerinde şu üç özelliği olan doğrusal bir $L$ fonksiyonelin
 1. her $x \in \ell^\infty$ için $L(S^* x) = L(x)$;
 2. her $x \ge 0$ için $L(x) \ge 0$;
 3. $L(\mathbf{1}) = 1$.
+:::
+
+::: lean def:hahn-banach-limit
 :::
 
 Bilinen limitin $c$ üzerinde bu üç özelliği vardır. 1\. özellik, ilk terimin önemli olmadığını söyler. 2\. özellik, her $k$ için $x_k \le y_k$ iken $L(x) \le L(y)$ verir.
@@ -42,6 +45,9 @@ ve bu $0$'a yakınsar. Demek ki $p(S^* x - x) = 0$ ve $p(x - S^* x) = 0$ olur ve
 Şimdi $L$ herhangi bir Banach limiti, $x \in \ell^\infty$ ve $s > \limsup_k x_k$ olsun. O zaman bir $N$ için, her $k > N$ iken $x_k \le s$ olur. $(S^*)^N x$ dizisinin terimleri $x_{N+1}, x_{N+2}, \ldots$'dir, dolayısıyla $s \mathbf{1} - (S^*)^N x \ge 0$ olur. 1, 2 ve 3 numaralı özellikler gereğince $L(x) = L((S^*)^N x) \le s$ olur. Demek ki $L(x) \le \limsup_k x_k$'dir. $-x$ için aynı sınır $L(x) \ge \liminf_k x_k$ verir. $x \in c$ için iki sınır da $\lim_k x_k$'ye eşittir. Bu sınırlar ayrıca $|L(x)| \le \lVert x \rVert_\infty$ verir ve $L(\mathbf{1}) = 1$'dir, dolayısıyla $\lVert L \rVert = 1$ olur.
 :::
 
+::: lean thm:hahn-banach-limit-exists
+:::
+
 $L \le p$ olduğundan, ispattaki Banach limiti için daha güçlü $\liminf_n A_n x \le L(x) \le \limsup_n A_n x$ sınırı geçerlidir. Demek ki bu limit, ortalamaları yakınsayan her diziye $\lim_n A_n x$ ortalama değerini verir. Örneğin, @fig:hahn-banach-limit içindeki resmin gösterdiği gibi, $x = (1, 0, 1, 0, \ldots)$ dizisinin ortalamaları $\frac12$'ye yakınsar, dolayısıyla $L(x) = \frac12$ olur. Gerçekte her Banach limiti bu $x$'te $\frac12$ değerini alır (@exr:hahn-banach-limit-alternating).
 
 ::: figure fig:hahn-banach-limit {fig=n7-hahn-banach-limit width=0.95}
@@ -64,6 +70,9 @@ Hiçbir Banach limiti, $b \in \ell^1$ olmak üzere $\varphi_b(x) = \sum_k b_k x_
 
 ::: proof
 $L$ bir Banach limiti olsun. Her $e_k$, limiti $0$ olmak üzere $c$ içindedir, dolayısıyla @thm:hahn-banach-limit-exists gereğince $L(e_k) = 0$ olur. $L = \varphi_b$ ise her $k$ için $b_k = \varphi_b(e_k) = 0$, dolayısıyla $L = 0$ olur. $L(\mathbf{1}) = 1$ olduğundan bu yanlıştır.
+:::
+
+::: lean cor:hahn-ellinfty-dual
 :::
 
 Aynı ispat, Kısım 4.1'deki gibi, limitin $c$'den $\ell^\infty$'a her genişlemesine uygulanır. Bir Banach limiti için hiçbir formül bilinmez ve $\ell^\infty$ ayrılabilir olmadığından ispatımız Zorn lemmasını kullanır.

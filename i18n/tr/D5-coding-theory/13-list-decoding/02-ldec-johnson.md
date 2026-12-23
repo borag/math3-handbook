@@ -1,7 +1,7 @@
 ---
 title: "Johnson sınırı"
 source: content/D5-coding-theory/13-list-decoding/02-ldec-johnson.md
-source_hash: "5488befd"
+source_hash: "98efd3ca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $0 < \delta \le \theta$ olsun. O zaman $\delta/2 < J_q(\delta) \le \delta$'dır 
 
 ::: proof
 $s = \delta/\theta$ yazın; böylece $0 < s \le 1$'dir. $1 - s < (1 - s/2)^2$'den $\sqrt{1 - s} < 1 - s/2$ elde ederiz. $0 \le 1 - s < 1$ olduğu için $\sqrt{1 - s} \ge 1 - s$'dir ve eşitlik yalnızca $s = 1$ için geçerlidir. Demek ki $s/2 < 1 - \sqrt{1 - s} \le s$'dir. $\theta$ ile çarpın.
+:::
+
+::: lean prop:ldec-johnson-range
 :::
 
 Demek ki en çok $qdn$ kod kelimelik bir liste her zaman uzaklığın yarısından çok hatayı kapsar (@fig:ldec-johnson).

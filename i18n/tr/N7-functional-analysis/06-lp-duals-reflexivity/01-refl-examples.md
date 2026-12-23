@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyonlarla verilen fonksiyoneller"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/01-refl-examples.md
-source_hash: "b998f9b0"
+source_hash: "c38dbeb9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \varphi_g(f) = \int f g \, d\mu . $$
 $1 < p < \infty$ olsun ve $f \ne 0$ olmak üzere $f \in L^p(\mu)$ olsun. $f$'nin normlayan fonksiyonu şudur:
 $$ u_f = \frac{|f|^{p - 1} \operatorname{sgn} f}{\lVert f \rVert_p^{p - 1}} , $$
 burada $\operatorname{sgn} f$; $f$'nin pozitif, sıfır ya da negatif olduğu noktalarda sırasıyla $1$, $0$ ya da $-1$'dir.
+:::
+
+::: lean def:refl-norming
 :::
 
 $(p - 1) q = p$ olduğundan $|u_f|^q = |f|^p / \lVert f \rVert_p^p$ ve $f u_f = |f|^p / \lVert f \rVert_p^{p - 1}$ olur. İntegral alırız ve şunu elde ederiz:
@@ -44,6 +47,9 @@ $1 < p < \infty$ olsun. O zaman $\lVert u_g \rVert_p = 1$ ve $\varphi_g(u_g) = \
 $p = \infty$ ve $q = 1$ olsun. O zaman $f = \operatorname{sgn} g$ için $\lVert f \rVert_\infty \le 1$ ve $\varphi_g(f) = \int |g| \, d\mu = \lVert g \rVert_1$ olur.
 
 $p = 1$, $q = \infty$ ve $0 < c < \lVert g \rVert_\infty$ olsun. $A = \{ |g| > c \}$ kümesi için $\mu(A) > 0$'dır. $\mu$ $\sigma$-sonlu olduğundan $A$'nın, $0 < \mu(B) < \infty$ olan bir $B$ alt kümesi vardır. $f = \mu(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$ olsun. O zaman $\lVert f \rVert_1 = 1$ ve $\varphi_g(f) = \mu(B)^{-1} \int_B |g| \, d\mu \ge c$ olur. Demek ki her $c < \lVert g \rVert_\infty$ için $\lVert \varphi_g \rVert \ge c$'dir.
+:::
+
+::: lean prop:refl-holder-norm
 :::
 
 Demek ki $g \mapsto \varphi_g$ normları korur ve birebirdir. $p = 1$ için $\mu$ üzerindeki varsayım gereklidir ve norma ulaşılmayabilir (@exr:refl-l1-not-attained).

@@ -1,7 +1,7 @@
 ---
 title: "Uzaklığın yarısından çok hata"
 source: content/D5-coding-theory/13-list-decoding/01-ldec-opening.md
-source_hash: "a678dbfb"
+source_hash: "3b820a9d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ burada $j$, uyuşan harfleri sayar. Demek ki uzaklığı en çok 20 olan bütün
 $C \subseteq A^n$ bir kod olsun. Bir çözücü her $y \in A^n$ kelimesini kod kelimelerinin sonlu bir kümesine göndersin; burada boş küme bir başarısızlıktır. Çözücünün **çözme yarıçapı** (decoding radius), şu özelliği taşıyan en büyük $e \le n$'dir: $d(y, c) \le e$ olan bütün $c \in C$ ve bütün $y$ için, $y$'nin yanıtı $c$'yi içerir.
 :::
 
+::: lean def:ldec-radius
+:::
+
 Yarıçapı $t < n$ olan sınırlı uzaklıkla çözmenin çözme yarıçapı $t$'dir. Yanıtlarının en çok bir elemanı olan bir çözücü, tek türlü çözme yarıçapını aşamaz.
 
 ::: definition def:ldec-list-decodable (Listeyle çözme)
 Bir $C$ kodunun $e$ yarıçapıyla **listeyle çözme**si (list decoding), bir $y$ kelimesini, $B(y, e)$ yuvarındaki bütün kod kelimelerinin listesine gönderir. $0 \le \rho \le 1$ olsun ve $L \ge 1$ bir tam sayı olsun. Bir $C \subseteq A^n$ koduna, şu koşul sağlanıyorsa $(\rho, L)$-**listeyle çözülebilir kod** (list decodable code) denir:
 $$ |C \cap B(y, \lfloor \rho n \rfloor)| \le L \qquad \text{şu değerlerin her biri için: } y \in A^n . $$ {#eq:ldec-list-decodable}
+:::
+
+::: lean def:ldec-list-decodable
 :::
 
 $L = 1$ için bu, $\lfloor \rho n \rfloor$ hatanın tek türlü çözülmesidir. Her kod $(1, |C|)$-listeyle çözülebilirdir, dolayısıyla tanım yalnızca $L$ küçük olduğunda yararlıdır.

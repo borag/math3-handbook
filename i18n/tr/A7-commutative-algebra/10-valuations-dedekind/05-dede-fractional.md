@@ -1,7 +1,7 @@
 ---
 title: "Kesirli idealler ve çarpanlara ayırma"
 source: content/A7-commutative-algebra/10-valuations-dedekind/05-dede-fractional.md
-source_hash: "0c1dfcb3"
+source_hash: "e58afde0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Sıfırdan farklı bir $a \in A$ için $aI \subseteq A$ olan, $K$'nin bir $A$-alt modülü $I$'ya $A$'nın bir **kesirli ideal**i (fractional ideal) denir. Bir $\alpha \in K$ için $I = \alpha A$ olduğunda bu ideal esastır.
 :::
 
+::: lean def:dede-fractional
+:::
+
 $A$'nın bir ideali, $a = 1$ ile bir kesirli idealdir. $K$'nin sonlu üreteçli bir alt modülü bir kesirli idealdir: bir ortak payda alın. $A$ Noether halkası ise karşıtı da doğrudur, çünkü $I \cong aI$, $A$'nın bir idealidir. $IJ$ çarpımı, $\alpha \in I$ ve $\beta \in J$ ile $\alpha\beta$ çarpımlarının sonlu toplamlarının kümesidir. Kesirli ideallerin çarpımları, toplamları ve kesişimleri yine kesirli ideallerdir.
 
 ::: definition def:dede-invertible (Tersinir ideal)
 $IJ = A$ olan bir $J$ kesirli ideali olduğunda $I$ kesirli idealine **tersinir ideal** (invertible ideal) denir.
+:::
+
+::: lean def:dede-invertible
 :::
 
 Sıfırdan farklı bir $I$ kesirli ideali için şunu koyun:
@@ -28,6 +34,9 @@ $I$, $A$'nın bir tersinir kesirli ideali olsun. O zaman $I$ sonlu üreteçli bi
 
 ::: proof
 $1 \in II^{-1}$ olduğundan $\alpha_1\beta_1 + \dots + \alpha_n\beta_n = 1$ olan $\alpha_i \in I$ ve $\beta_i \in I^{-1}$ vardır. $\alpha \in I$ için $\alpha\beta_i \in A$ ile $\alpha = \sum_i (\alpha\beta_i)\alpha_i$ olur. Demek ki $\alpha_i$'ler $I$'yı üretir. $\alpha \mapsto (\alpha\beta_i)_i$ ile verilen $I \to A^n$ ve $(c_i)_i \mapsto \sum_i c_i\alpha_i$ ile verilen $A^n \to I$ dönüşümlerinin bileşkesi $I$'nın birim dönüşümüdür. Demek ki $I$, $A^n$'nin bir direkt toplam terimidir ve projektiftir (A6, @thm:proj-equivalent).
+:::
+
+::: lean lem:dede-invertible
 :::
 
 Tersine, sıfırdan farklı projektif bir $I$ kesirli ideali tersinirdir. Her $f \colon I \to A$ homomorfizması, $I^{-1}$'in bir elemanıyla çarpmadır, çünkü $f(\alpha)/\alpha$, sıfırdan farklı bütün $\alpha \in I$ için aynıdır. Demek ki bir dual taban (A6, @exr:proj-dual-basis), $\sum_i \alpha_i\beta_i = 1$ olan $\alpha_i \in I$ ve $\beta_i \in I^{-1}$ verir.
@@ -46,6 +55,9 @@ $\alpha \in K$, $A$ üzerinde tam olsun. O zaman $I = A[\alpha]$ sonlu üreteçl
 $\mathfrak{p}$ sıfırdan farklı bir asal ve $\mathfrak{m} \supseteq \mathfrak{p}$ bir maksimal ideal olsun. O zaman $J = \mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{m}^{-1}\mathfrak{m} = A$ bir idealdir ve $\mathfrak{p} = \mathfrak{m}J$ olur. $\mathfrak{p}$ asal olduğundan $\mathfrak{m} \subseteq \mathfrak{p}$ ya da $J \subseteq \mathfrak{p}$ olur. İkinci durumda $\mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{p}$'dir ve $\mathfrak{p}^{-1}$ ile çarpmak $\mathfrak{m}^{-1} \subseteq A$ verir. O zaman $A = \mathfrak{m}\mathfrak{m}^{-1} \subseteq \mathfrak{m}$ olur; bu yanlıştır. Demek ki $\mathfrak{p} = \mathfrak{m}$ maksimaldir ve $\dim A \le 1$ olur.
 :::
 
+::: lean thm:dede-invertible
+:::
+
 Demek ki bir Dedekind bölgesinin sıfırdan farklı kesirli idealleri çarpma altında bir değişmeli grup oluşturur. Bu grupta içermek bölmektir: sıfırdan farklı $I \subseteq J$ idealleri için, $C = J^{-1}I \subseteq A$ ideali ile $I = JC$ olur.
 
 ## İdeallerin çarpanlara tek türlü ayrılışı
@@ -56,6 +68,9 @@ $A$ bir Dedekind bölgesi olsun.
 1. $A$'nın sıfırdan farklı her ideali, $r \ge 0$ ile sıfırdan farklı asalların bir $\mathfrak{p}_1 \cdots \mathfrak{p}_r$ çarpımıdır ve çarpanlar sıra farkıyla biriciktir.
 2. Sıfırdan farklı her kesirli ideal, sıfırdan farklı asallar üzerinden $I = \prod_{\mathfrak{p}} \mathfrak{p}^{n_{\mathfrak{p}}}$'dir; burada $n_{\mathfrak{p}} \in \mathbb{Z}$'ler biriciktir ve sonlu sayıdakiler dışında hepsi $0$'dır. Burada $n_{\mathfrak{p}} = v_{\mathfrak{p}}(I)$'dır ve şu tanım geçerlidir:
 $$ v_{\mathfrak{p}}(I) = \min\{v_{\mathfrak{p}}(\alpha) : \alpha \in I, \ \alpha \ne 0\} . $$ {#eq:dede-ideal-valuation}
+:::
+
+::: lean thm:dede-factorization
 :::
 
 Boş çarpım $A$'dır. Bir cisim için $A$ sıfırdan farklı biricik kesirli idealdir ve teorem bundan fazlasını söylemez.
@@ -92,12 +107,18 @@ $A$ bir Dedekind bölgesi ve $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ sıfırdan 
 2. $I$'yı $A$'nın sıfırdan farklı bir elemanıyla çarptıktan sonra $I \subseteq A$ olduğunu varsayabiliriz. Listeye $I$'yı bölen asalları ekleyin ve $n_i = v_{\mathfrak{p}_i}(I)$ koyun. Liste boş ise $I = A$'dır ve $\alpha = 1$ işe yarar. Değilse $a_i \notin \mathfrak{p}_i^{n_i + 1}$ olan $a_i \in \mathfrak{p}_i^{n_i}$ seçin. Bu olanaklıdır, çünkü çarpanlara tek türlü ayrılış gereğince iki kuvvet farklıdır. 1. madde gereğince öyle bir $\alpha \in A$ vardır ki her $i$ için $\alpha \equiv a_i \pmod{\mathfrak{p}_i^{n_i + 1}}$ olur. O zaman $\alpha$, $\mathfrak{p}_i^{n_i}$ içindedir ve $\mathfrak{p}_i^{n_i + 1}$ içinde değildir, dolayısıyla $\alpha \ne 0$ ve $v_{\mathfrak{p}_i}(\alpha) = n_i$ olur. Öteki her asalda $v_{\mathfrak{p}}(\alpha) \ge 0 = v_{\mathfrak{p}}(I)$'dır. Demek ki $\alpha A \subseteq I$ olur.
 :::
 
+::: lean prop:dede-crt
+:::
+
 ::: proposition prop:dede-two-generators (İki üreteç)
 $A$ bir Dedekind bölgesi, $I$ sıfırdan farklı bir kesirli ideal ve $\alpha \in I$ sıfırdan farklı olsun. O zaman $I = \alpha A + \beta A$ olan bir $\beta \in I$ vardır.
 :::
 
 ::: proof
 Yalnızca sonlu sayıda $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\alpha) \ne v_{\mathfrak{p}}(I)$'dır. @prop:dede-crt gereğince, bunların her birinde $v_{\mathfrak{p}}(\beta) = v_{\mathfrak{p}}(I)$ olan bir $\beta \in I$ vardır. @eq:dede-exponents gereğince sıfırdan farklı her $\mathfrak{p}$ asalında $v_{\mathfrak{p}}(\alpha A + \beta A) = \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta)) = v_{\mathfrak{p}}(I)$ olur. Demek ki iki ideal eşittir.
+:::
+
+::: lean prop:dede-two-generators
 :::
 
 Birinci üreteç serbestçe seçilebilir. @fig:dede-two-generators içinde bu, $3 \in Q$'dur.

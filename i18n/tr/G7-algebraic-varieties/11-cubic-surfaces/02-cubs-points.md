@@ -1,7 +1,7 @@
 ---
 title: "Bir noktadan geçen doğrular"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/02-cubs-points.md
-source_hash: "9339f6d4"
+source_hash: "8a0c3d2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:cubs-surface (Kübik yüzey)
 Dört değişkenli, $3$ dereceli bir $F \ne 0$ formu ile verilen bir $S = V(F) \subset \mathbb{P}^3$ varyetesine **kübik yüzey** (cubic surface) denir. $F$ pürüzsüz bir form ise, yani $F$'nin ve dört kısmi türevinin $\mathbb{P}^3$ içinde ortak sıfırı yoksa, ona *pürüzsüz kübik yüzey* denir.
+:::
+
+::: lean def:cubs-surface
 :::
 
 @prop:tspc-smooth-form gereğince o zaman $S$ varyetesi pürüzsüzdür, boyutu $2$'dir ve $I(S) = (F)$ olur. Demek ki $S$'nin bir $p = [a]$ noktasındaki $\mathbb{T}_pS$ teğet düzleminin denklemi $\sum_j \frac{\partial F}{\partial x_j}(a) \, x_j = 0$'dır. $x^3 = 0$ düzlemi, yalnızca pürüzsüz bir varyete değil, pürüzsüz bir form istemenin daha iyi olduğunu gösterir.
@@ -59,6 +62,9 @@ Aynı noktadan geçen üç doğru bir istisnadır ve bunun olduğu noktaların b
 
 ::: definition def:cubs-eckardt (Eckardt noktası)
 Pürüzsüz bir $S$ kübik yüzeyinin bir $p$ noktasından $S$'nin üç doğrusu geçiyorsa $p$'ye $S$'nin bir **Eckardt noktası** (Eckardt point) denir.
+:::
+
+::: lean def:cubs-eckardt
 :::
 
 ::: example ex:cubs-eckardt-fermat (Fermat yüzeyinin Eckardt noktaları)

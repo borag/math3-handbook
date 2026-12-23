@@ -1,7 +1,7 @@
 ---
 title: Bir eğri üzerinde ekstremumlar
 source: content/N2-multivariable-calculus/09-lagrange/01-lag-curve.md
-source_hash: "40b31682"
+source_hash: "aea8a36b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 7, bir fonksiyonun açık bir küme üzerindeki en büyük ve en küçü
 
 ::: definition def:constrained-extremum (Kısıtlı ekstremum)
 $S$, $\mathbb{R}^n$'nin bir alt kümesi olsun, $f$, $S$'yi içeren bir kümede tanımlı gerçek değerli bir fonksiyon olsun ve $\mathbf{a}$, $S$'nin bir noktası olsun. $S \cap B(\mathbf{a}, r)$ içindeki bütün $\mathbf{x}$ için $f(\mathbf{x}) \le f(\mathbf{a})$ olacak biçimde bir $r > 0$ varsa, $f$'nin $\mathbf{a}$ noktasında $S$ üzerinde yerel maksimumu vardır. $S$ üzerinde yerel minimumda bunun yerine $f(\mathbf{x}) \ge f(\mathbf{a})$ olur. İkisine de **kısıtlı ekstremum** (constrained extremum) denir. $S$ kümesi $\{\mathbf{x} : g(\mathbf{x}) = c\}$ ise $g(\mathbf{x}) = c$ eşitliğine kısıt diyoruz.
+:::
+
+::: lean def:constrained-extremum
 :::
 
 Yerel ve global sözcükleri Bölüm 7'deki anlamlarını korur. $S$ üzerinde global maksimumda $S$'nin bütün $\mathbf{x}$ noktaları için $f(\mathbf{x}) \le f(\mathbf{a})$ olur ve bu nokta $S$ üzerinde aynı zamanda bir yerel maksimumdur.

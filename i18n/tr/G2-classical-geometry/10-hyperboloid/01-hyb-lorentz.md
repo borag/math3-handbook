@@ -1,7 +1,7 @@
 ---
 title: Lorentz formu
 source: content/G2-classical-geometry/10-hyperboloid/01-hyb-lorentz.md
-source_hash: "132768c5"
+source_hash: "cdefe4dd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Demek ki $x^{\perp}$ düzleminde Lorentz formu bir iç çarpımdır ve uzunlukla
 
 ## Ters dönen eşitsizlik
 
-::: theorem thm:hyb-reverse-cauchy-schwarz (Ters Cauchy-Schwarz eşitsizliği)
+::: theorem thm:hyb-reverse-cauchy-schwarz (Ters Cauchy-Schwarz eşitsizliği) {lean="none: this library has not stated it yet"}
 $x$ zaman benzeri, $y$ herhangi bir vektör olsun.
 
 1. $\langle x, y \rangle^2 \ge \langle x, x \rangle \langle y, y \rangle$ olur; eşitlik ancak ve ancak $y$, $x$'in bir katı ise geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: "Weil bölenleri"
 source: content/G13-schemes/09-line-bundles-and-divisors/04-lbd-weil.md
-source_hash: "79d843b7"
+source_hash: "9d8c5146"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir $X$ şeması için **şema üzerinde asal bölen** (prime divisor on a schem
 
 Tamlık şeması olan bir kapalı alt şemayı jenerik noktası belirler. Demek ki asal bölenler, $\dim\mathcal{O}_{X, y} = 1$ olan $y$ noktalarına karşılık gelir. Böyle bir yerel halka Noether'dir ve tam kapalıdır. Demek ki, bir $v_Y : K^\times \to \mathbb{Z}$ değerlemesiyle, bir ayrık değerleme halkasıdır (@thm:dede-dvr). $v_Y(f)$'ye $f$'nin $Y$ boyunca *mertebesi* deriz. Pozitif ise $f$'nin $Y$ boyunca bir sıfırı, negatif ise bir kutbu vardır.
 
-::: lemma lem:lbd-finite (Sonlu sayıda sıfır ve kutup)
+::: lemma lem:lbd-finite (Sonlu sayıda sıfır ve kutup) {lean="none: the proof is long and is left to a later pass"}
 $f \in K^\times$ için yalnızca sonlu sayıda $Y$ asal böleni için $v_Y(f) \neq 0$'dır.
 :::
 
@@ -28,7 +28,7 @@ Demek ki *$f$ fonksiyonunun böleni* tanımlıdır:
 $$ \operatorname{div} f = \sum_Y v_Y(f)\,Y . $$ {#eq:lbd-div}
 $v_Y(fg) = v_Y(f) + v_Y(g)$ olduğundan fonksiyonların bölenleri bir alt grup oluşturur. Bunlara *esas* denir.
 
-::: definition def:lbd-class-group (Sınıf grubu)
+::: definition def:lbd-class-group (Sınıf grubu) {lean="none: the definition is left to a later pass, with the results that use it"}
 $X$'in **Weil bölen sınıfları grubu** (Weil divisor class group), $\operatorname{Div}(X)$'in esas bölenlere göre $\operatorname{Cl}(X)$ bölüm grubudur. $D - E$ esas ise iki bölen *doğrusal denktir*, $D \sim E$.
 :::
 
@@ -44,7 +44,7 @@ olur. $V_+(z)$'deki katsayı $D_+(x)$ üzerinde hesaplanır: orada $f = (1 - (y/
 Düzlem üzerindeki $f = z(xy - z^2)/(x + y)^3$ fonksiyonu, $x/z$ ve $y/z$ koordinatlarında çizilmiştir. $xy = z^2$ hiperbolü, mertebesi $1$ olan bir sıfırdır. $x + y = 0$ doğrusu, mertebesi $3$ olan bir kutuptur. Sonsuzdaki $z = 0$ doğrusu resimde değildir ve $f$'nin orada mertebesi $1$ olan bir sıfırı vardır. İşaretler $f$'nin nerede pozitif, nerede negatif olduğunu gösterir.
 :::
 
-::: proposition prop:lbd-factorial-ring (Sınıf grubu sıfır)
+::: proposition prop:lbd-factorial-ring (Sınıf grubu sıfır) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $A$ tam kapalı bir Noether tamlık bölgesi olsun. O zaman, ancak ve ancak $A$ bir tek türlü çarpanlama bölgesi ise $\operatorname{Cl}(\operatorname{Spec} A) = 0$'dır. Bu durumda asal bölenler, $f$ asal elemanları için $V(f)$'lerdir ve $\operatorname{div} f = V(f)$'dir.
 :::
 
@@ -56,7 +56,7 @@ Demek ki her $k$ cismi için $\operatorname{Cl}(\mathbb{A}^n_k) = 0$ ve $\operat
 
 ## Kapalı bir alt kümeyi çıkarmak
 
-::: proposition prop:lbd-open (Bir açık alt kümenin sınıf grubu)
+::: proposition prop:lbd-open (Bir açık alt kümenin sınıf grubu) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $Z$, $X$'in $Z \neq X$ olan kapalı bir alt kümesi ve $U = X \setminus Z$ olsun. $Z_1, \dots, Z_r$, $Z$'nin $X$'teki koboyutu $1$ olan indirgenemez bileşenleri olsun. O zaman
 $$ \mathbb{Z}^r \xrightarrow{\ (n_i) \mapsto \sum n_i[Z_i]\ } \operatorname{Cl}(X) \xrightarrow{\ Y \mapsto Y \cap U\ } \operatorname{Cl}(U) \to 0 $$ {#eq:lbd-open}
 dizisi tamdır. Burada $Y \cap U$ boş ise $0$ sayılır. Özel olarak $Z$'nin her bileşeninin koboyutu en az $2$ ise $\operatorname{Cl}(X) \cong \operatorname{Cl}(U)$'dur.
@@ -68,7 +68,7 @@ $U$'nun koboyutu bir olan noktaları, $X$'inkilerden $U$'da olanlardır ve yerel
 $D \in \operatorname{Div}(X)$, $\operatorname{div}_U f$'ye kısıtlansın. O zaman $D - \operatorname{div}_X f$'de yalnızca $Y \subseteq Z$ olan asal bölenler geçer. Böyle bir $Y$, $Z$'nin bir $Z'$ indirgenemez bileşeninin içindedir ve $Z' \neq X$'tir. $Y$'nin koboyutu $1$ olduğundan $Y = Z'$ elde ederiz. Demek ki $Y$, $Z_i$'lerden biridir.
 :::
 
-::: theorem thm:lbd-class-pn (Projektif uzayın sınıf grubu)
+::: theorem thm:lbd-class-pn (Projektif uzayın sınıf grubu) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $k$ bir cisim ve $n \geq 1$ olsun. $\mathbb{P}^n_k$'nin asal bölenleri, $F$ indirgenemez formları için $V_+(F)$'lerdir ve $F$, $k^\times$'te bir çarpan farkıyla biriciktir. $V_+(F) \mapsto \deg F$ kuralı şu izomorfizmayı verir:
 $$ \deg : \operatorname{Cl}(\mathbb{P}^n_k) \to \mathbb{Z} . $$ {#eq:lbd-class-pn}
 :::
@@ -87,7 +87,7 @@ Tersine, $Y \neq H$ bir asal bölen olsun. $U_0$ ile kesişir, çünkü $H$'nin 
 
 Bu, son önermeyle birlikte, bir eğrisi çıkarılmış düzlemin sınıf grubunu verir (@fig:lbd-complement).
 
-::: corollary cor:lbd-complement (Bir eğrisi çıkarılmış düzlem)
+::: corollary cor:lbd-complement (Bir eğrisi çıkarılmış düzlem) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $F$, $k$ üzerinde üç değişkenli, derecesi $d$ olan indirgenemez bir form olsun. $\mathbb{P}^2_k \setminus V_+(F)$'nin sınıf grubu $\mathbb{Z}/d$'dir.
 :::
 

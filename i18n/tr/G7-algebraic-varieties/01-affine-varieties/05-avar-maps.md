@@ -1,7 +1,7 @@
 ---
 title: "Polinom dönüşümleri"
 source: content/G7-algebraic-varieties/01-affine-varieties/05-avar-maps.md
-source_hash: "ee7d2cbd"
+source_hash: "123fd248"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $X \subseteq \mathbb{A}^n$ ve $Y \subseteq \mathbb{A}^m$ afin varyeteler olsun. Her $p \in X$ için $\varphi(p) \in Y$ olan ve
 $$ \varphi(p) = (f_1(p), \dots, f_m(p)) , \qquad f_1, \dots, f_m \in k[X] , $$
 biçiminde yazılan bir $\varphi : X \to Y$ dönüşümüne bir **varyetelerin polinom dönüşümü** (polynomial map of varieties) denir. $g \in k[Y]$ için $X$ üzerindeki $\varphi^*g = g \circ \varphi$ fonksiyonuna $\varphi$ boyunca **fonksiyonların geri çekmesi** (pullback of functions) denir. Bir polinom dönüşümünün, kendisi de polinom dönüşümü olan bir ters dönüşümü varsa bu dönüşüm bir izomorfizmadır.
+:::
+
+::: lean def:avar-polynomial-map
 :::
 
 $\varphi^*g$ fonksiyonu $p \mapsto g(f_1(p), \dots, f_m(p))$'dir; bu, $f_i$'lerin bir polinomudur, dolayısıyla $k[X]$'tedir. $\varphi^* : k[Y] \to k[X]$ dönüşümü $k$-cebirlerinin bir homomorfizmasıdır, çünkü fonksiyonların toplamları ve çarpımları her noktada ayrı ayrı alınır. Ters yönde gider (@fig:avar-pullback): $\varphi$ dönüşümü noktaları $X$'ten $Y$'ye taşır, $\varphi^*$ ise fonksiyonları $Y$'den $X$'e taşır. $Y$'nin $y_1, \dots, y_m$ koordinat fonksiyonlarının geri çekmeleri $\varphi^*y_i = f_i$'dir. İkinci bir $\psi : Y \to Z$ polinom dönüşümü için

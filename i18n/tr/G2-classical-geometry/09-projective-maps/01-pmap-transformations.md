@@ -1,7 +1,7 @@
 ---
 title: Projektif dönüşümler
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: "68ef4d56"
+source_hash: "fb5fbbb8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $[x : y : 1]$ noktasını $[x : y : x + 1]$ noktasına götürür. $z \ne 0$ har
 
 Bölüm 5'teki afin dönüşümler (@def:afg-affine-map), sonsuzdaki doğruyu koruyan projektif dönüşümlerdir.
 
-::: proposition prop:pmap-affine-maps (Projektif dönüşüm olarak afin dönüşümler)
+::: proposition prop:pmap-affine-maps (Projektif dönüşüm olarak afin dönüşümler) {lean="none: this library has not stated it yet"}
 $\mathbf{P}^2(F)$'nin bir $f_A$ projektif dönüşümü, ancak ve ancak $A$ şu biçimdeki bir matrisin sıfırdan farklı bir katı ise $z = 0$ doğrusunu kendi üzerine götürür:
 $$\begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix}$$
 Burada $M \in \mathrm{GL}_2(F)$ ve $t \in F^2$'dir. $z \ne 0$ haritasında bu dönüşüm, $x \mapsto Mx + t$ afin dönüşümüdür.
@@ -38,7 +38,7 @@ $z = 0$ doğrusu, $e_1$ ve $e_2$'nin gerdiği alt uzaydır. $A$ bu alt uzayı an
 
 Farklı matrisler aynı dönüşümü verebilir. $\lambda \ne 0$ olmak üzere $\lambda I$ matrisi $v$'yi $\lambda v$'ye götürür, dolayısıyla $f_{\lambda I}$ birim dönüşümdür.
 
-::: proposition prop:pmap-pgl-kernel (Aynı dönüşümü veren matrisler)
+::: proposition prop:pmap-pgl-kernel (Aynı dönüşümü veren matrisler) {lean="none: this library has the centre of the general linear group, but not this statement"}
 $\dim V \ge 2$ olsun. O zaman ancak ve ancak $F$'de sıfırdan farklı bir $\lambda$ için $B = \lambda A$ ise $f_A = f_B$ olur.
 :::
 

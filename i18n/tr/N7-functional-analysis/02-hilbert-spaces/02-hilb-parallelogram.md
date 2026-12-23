@@ -1,7 +1,7 @@
 ---
 title: "Paralelkenar yasası"
 source: content/N7-functional-analysis/02-hilbert-spaces/02-hilb-parallelogram.md
-source_hash: "8d781c88"
+source_hash: "b1353b11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Kenarları $x = (2, 0)$ ve $y = (1, \frac32)$ olan paralelkenar ve $x + y$ ile $
 ::: definition def:hilb-parallelogram-law (Paralelkenar yasası)
 $X$, $\mathbb{K}$ üzerinde bir normlu uzay olsun. Aşağıdaki eşitlik geçerliyse $X$'in normu **paralelkenar yasası**nı (parallelogram law) sağlar:
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 \qquad \text{şu elemanların her biri için: } x, y \in X . $$
+:::
+
+::: lean def:hilb-parallelogram-law
 :::
 
 Norm bir iç çarpımdan geliyorsa $\lVert x \pm y \rVert^2 = \lVert x \rVert^2 \pm 2 \operatorname{Re} \langle x, y \rangle + \lVert y \rVert^2$ olur. İki işaret için toplayın; $\operatorname{Re} \langle x, y \rangle$ içeren terimler sadeleşir. Demek ki her iç çarpım uzayının normu, gerçek ya da karmaşık skalerlerle, bu yasayı sağlar. Köşeleri $0$, $x$ ve $y$ olan üçgende yasa, $0$'dan çıkan kenarortayın uzunluğunu verir:
@@ -45,6 +48,9 @@ Bir iç çarpım normunun yasayı sağladığını yukarıda gösterdik. $\mathb
 $\mathbb{K} = \mathbb{C}$ olsun. Yalnızca gerçek skalerlerle $X$, normu yasayı sağlayan gerçek bir normlu uzaydır, dolayısıyla gerçek durum $s$ formunu verir. $\lVert i z \rVert = \lVert z \rVert$ olduğundan $s$'nin formülü $s(i x, i y) = s(x, y)$ verir. O zaman $s(x, i y) = s(i (-i x), i y) = s(-i x, y) = -s(i x, y)$ ve $s(i x, x) = -s(x, i x) = -s(i x, x)$, dolayısıyla $s(i x, x) = 0$ olur. Şunu tanımlayın:
 $$ \langle x, y \rangle = s(x, y) + i \, s(i x, y) . $$
 $s$ öyle olduğundan bu ifade $y$'ye göre toplamsaldır ve gerçek skalerlerle doğrusaldır. Ayrıca $\langle x, i y \rangle = -s(i x, y) + i \, s(x, y) = i \langle x, y \rangle$ olur, dolayısıyla ifade $y$'ye göre karmaşık doğrusaldır. Sonra $\langle y, x \rangle = s(x, y) + i \, s(x, i y) = s(x, y) - i \, s(i x, y) = \overline{\langle x, y \rangle}$ olur, dolayısıyla ifade $x$'e göre eşlenik doğrusaldır. Son olarak $\langle x, x \rangle = s(x, x) = \lVert x \rVert^2$ olur ve bu, $x \ne 0$ için pozitiftir.
+:::
+
+::: lean thm:hilb-jordan-von-neumann
 :::
 
 Teoremin bir resmi vardır. Gerçek bir düzlemde bir iç çarpım normunun birim küresi bir elipstir. Demek ki gerçek bir normlu uzay, ancak ve ancak $0$'dan geçen her düzlemin birim küresi bir elips ise bir iç çarpım uzayıdır.

@@ -1,7 +1,7 @@
 ---
 title: "$L^2$ üzerinde dönüşüm"
 source: content/N8-fourier-analysis/06-plancherel/03-plch-extension.md
-source_hash: "6d84475c"
+source_hash: "46c3c7d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathcal{S}(\mathbb{R}^n)$'den $L^2(\mathbb{R}^n)$'ye $f \mapsto \hat f$ dönü
 
 ::: definition def:plch-transform-l2 (Fourier-Plancherel dönüşümü)
 **Fourier-Plancherel dönüşümü** (Fourier-Plancherel transform), $f \in \mathcal{S}(\mathbb{R}^n)$ için $\mathcal{F} f = \hat f$ olan sürekli $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ dönüşümüdür. $f_k \in \mathcal{S}(\mathbb{R}^n)$ ve $\lVert f_k - f \rVert_2 \to 0$ ise $\mathcal{F} f$, $\hat f_k$'lerin $L^2$'deki limitidir.
+:::
+
+::: lean def:plch-transform-l2
 :::
 
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
@@ -31,6 +34,9 @@ Aynı biçimde $g \mapsto \check g$, $L^2(\mathbb{R}^n)$'nin sürekli bir doğru
 Madde 2. $f \in L^1 \cap L^2$ olsun. Baskın yakınsaklık (@thm:mct-dominated) gereğince, uygun bir $R_k$ için $g_k = f \, \mathbf{1}_{\{|x| \le R_k\}}$ fonksiyonu $\lVert f - g_k \rVert_1 < \frac1k$ ve $\lVert f - g_k \rVert_2 < \frac1k$ koşullarını sağlar. $\varphi$ bir yumuşatıcı olsun (@def:lsp-mollifier). $p = 1$ ve $p = 2$ için @prop:lsp-mollify gereğince, bir $r_k > 0$ için $f_k = g_k * \varphi_{r_k}$'nin $g_k$'ye uzaklığı iki normda da $\frac1k$'den küçüktür. $f_k$ fonksiyonunun desteği kompakttır ve, @prop:ftr-schwartz-dense önermesinin ispatındaki gibi, @thm:mct-parameter-derivative gereğince her mertebeden türevi vardır. Demek ki $f_k \in \mathcal{S}(\mathbb{R}^n)$'dir ve hem $L^1$'de hem $L^2$'de $f_k \to f$ olur.
 
 Şimdi her $\xi$ için $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$'dir, dolayısıyla her noktada $\hat f_k \to \hat f$ olur. Ayrıca $L^2$'de $\hat f_k \to \mathcal{F} f$ olur. @prop:lsp-modes ve @prop:lsp-riesz-subsequence gereğince $(\hat f_k)$'nin bir alt dizisi hemen her yerde $\mathcal{F} f$'ye yakınsar. Demek ki hemen her yerde $\mathcal{F} f = \hat f$'dir.
+:::
+
+::: lean thm:plch-plancherel
 :::
 
 Bu, **Plancherel teoremi** (Plancherel's theorem) adını taşır. 1\. madde gereğince $\mathcal{F}$, A2'deki anlamda bir [[unitary-operator|üniter operatör]] olur, ama artık sonsuz boyutlu bir uzaydadır. 1\. madde, N7'de verilen, bunu N8'in ispatlayacağı sözünü yerine getirir. 2\. madde gereğince $\mathcal{F} f$ yerine karışıklığa yol açmadan $\hat f$ yazabiliriz ve sık sık böyle yaparız.

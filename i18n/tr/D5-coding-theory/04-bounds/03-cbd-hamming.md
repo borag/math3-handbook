@@ -1,7 +1,7 @@
 ---
 title: "Hamming sınırı"
 source: content/D5-coding-theory/04-bounds/03-cbd-hamming.md
-source_hash: "b18e55fa"
+source_hash: "603b6a59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Buna **Hamming sınırı** (Hamming bound) ya da küre paketleme sınırı denir
 
 ::: proof
 $C$, $M = A_q(n, d)$ kelimeli ve bütün uzaklıkları en az $d$ olan bir kod olsun. Bir $y$ kelimesinin, farklı iki $c$ ve $c'$ kod kelimesinin etrafındaki $t$ yarıçaplı yuvarların ikisinde de olduğunu varsayın. O zaman üçgen eşitsizliği gereğince $d(c, c') \le d(c, y) + d(y, c') \le 2t \le d - 1$ olur, bu ise olanaksızdır. Demek ki $M$ yuvar, @fig:cbd-hamming içindeki gibi ayrıktır. Her birinde $V_q(n, t)$ kelime vardır ve hepsinde birlikte en çok $q^n$ kelime vardır.
+:::
+
+::: lean thm:cbd-hamming
 :::
 
 ::: figure fig:cbd-hamming {fig=d5-cbd-hamming width=0.7}

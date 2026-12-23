@@ -1,7 +1,7 @@
 ---
 title: Geri çekme
 source: content/N2-multivariable-calculus/16-differential-forms/05-df-pullback.md
-source_hash: "e16a76f0"
+source_hash: "a7a9fbbd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $U \subseteq \mathbb{R}^m$ ve $V \subseteq \mathbb{R}^n$ açık olsun. $U$ üzer
 $V$ üzerindeki bir $\omega = \sum_I a_I \, dy_I$ $k$-formunun $\boldsymbol{\varphi}$ ile **geri çekme**si (pullback), $U$ üzerindeki şu $k$-formdur:
 $$ \boldsymbol{\varphi}^{*} \omega = \sum_I (a_I \circ \boldsymbol{\varphi}) \; d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k} , \qquad d\varphi_i = \sum_{j=1}^{m} \frac{\partial \varphi_i}{\partial x_j} \, dx_j . $$ {#eq:df-pullback}
 $V$ üzerindeki bir $f$ fonksiyonu için $\boldsymbol{\varphi}^{*} f = f \circ \boldsymbol{\varphi}$ olur.
+:::
+
+::: lean def:pullback-form
 :::
 
 Yani katsayılarda $\mathbf{y} = \boldsymbol{\varphi}(\mathbf{x})$ yazarız ve $dy_i$ yerine $d\varphi_i$ koyarız. $d\varphi_i$'nin bir $\mathbf{v}$ vektöründeki değeri, $D\boldsymbol{\varphi}(\mathbf{x}) \, \mathbf{v}$ vektörünün $i$. koordinatıdır. @prop:df-wedge-rules önermesinin 3. maddesiyle bu, geri çekmenin anlamını verir:

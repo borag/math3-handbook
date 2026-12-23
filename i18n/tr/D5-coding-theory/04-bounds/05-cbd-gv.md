@@ -1,7 +1,7 @@
 ---
 title: "Gilbert-Varshamov sınırı"
 source: content/D5-coding-theory/04-bounds/05-cbd-gv.md
-source_hash: "fa6b1836"
+source_hash: "4120ca17"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Buna **Gilbert-Varshamov sınırı** (Gilbert-Varshamov bound) denir.
 $c_1, c_2, \dots$ kelimelerini, her yeni kelimenin bütün öncekilere uzaklığı en az $d$ olacak biçimde, böyle bir kelime var olduğu sürece seçin. Uzay sonludur, dolayısıyla seçim $M$ kelimelik bir kümeyle durur. O zaman uzayın her kelimesinin bir $c_i$'ye uzaklığı en çok $d - 1$'dir. Demek ki $d - 1$ yarıçaplı $M$ yuvar uzayı örter (@fig:cbd-greedy). Her yuvarda $V_q(n, d - 1)$ kelime vardır, dolayısıyla $M \, V_q(n, d - 1) \ge q^n$.
 :::
 
+::: lean thm:cbd-gv
+:::
+
 ::: figure fig:cbd-greedy {fig=d5-cbd-greedy width=1}
 Düzlemde çizilmiş açgözlü seçim. Her kod kelimesi, etrafındaki $d - 1$ yarıçaplı yuvarı kapatır. Yuvarlar örtüşebilir ve seçim ancak yuvarlar bütün kelimeleri örttüğünde durur.
 :::
@@ -31,6 +34,9 @@ Girdi: $n \ge 1$ ve $1 \le d \le n$. Çıktı: uzunluğu $n$ olan ve bütün uza
 2. İkilik tabanda, uzunluğu $n$ olan kelimeler olarak okunan $x = 0, 1, \dots, 2^n - 1$ için:
    | $C$'deki her $c$ için $d(x, c) \ge d$ ise $x$'i $C$'ye ekleyin.
 3. $C$'yi döndürün.
+:::
+
+::: lean alg:cbd-lexicode
 :::
 
 ```go file=examples/D5/bounds/bounds.go region=lexicode

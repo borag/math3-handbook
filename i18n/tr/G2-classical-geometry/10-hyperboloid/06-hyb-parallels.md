@@ -1,7 +1,7 @@
 ---
 title: Paralel doğrular
 source: content/G2-classical-geometry/10-hyperboloid/06-hyb-parallels.md
-source_hash: "07ca0d7d"
+source_hash: "cebd0b9e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $\mathbf{H}^2$'nin farklı iki doğrusu kesişmiyor ve ortak bir ideal noktalar�
 $\mathbf{H}^2$'nin iki doğrusu kesişmiyor ve ortak bir ideal noktaları yoksa bu doğrulara **ultraparalel doğrular** (ultraparallel lines) denir.
 :::
 
-::: proposition prop:hyb-two-reflections (İki doğru ve iki yansıma)
+::: proposition prop:hyb-two-reflections (İki doğru ve iki yansıma) {lean="none: the proof is long and is left to a later pass"}
 $m \ne \pm n$ birim normaller olsun ve $c = \langle m, n \rangle$ olsun. O zaman $\operatorname{tr}(r_m r_n) = 4 c^2 - 1$ olur ve şunlar geçerlidir:
 
 1. $|c| < 1$ ise $L_m$ ve $L_n$ doğruları $\cos \theta = |c|$ olan $\theta$ açısıyla kesişir ve $r_m r_n$, ortak nokta etrafında $2 \theta$ kadar bir dönmedir.
@@ -42,7 +42,7 @@ $(I - 2 m m^{\mathsf{T}} J)(I - 2 n n^{\mathsf{T}} J)$ çarpımını açın ve $
 
 Üçüncü durumda normali $J(m \times n)$ olan doğru iki doğruya da diktir ve $\delta$, bu doğru boyunca ölçülen, iki doğru arasındaki uzaklıktır (@exr:hyb-ultraparallel-distance).
 
-::: proposition prop:hyb-distance-to-line (Doğruya uzaklık)
+::: proposition prop:hyb-distance-to-line (Doğruya uzaklık) {lean="none: this library has not stated it yet"}
 Bir $p$ noktasından $L_n$'nin en yakın noktasına olan $d$ uzaklığı $\sinh d = |\langle p, n \rangle|$ eşitliğini sağlar.
 :::
 
@@ -54,7 +54,7 @@ Bu değer en küçük değerini $q' = q$ iken alır; orada $\cosh d = \sqrt{1 + 
 
 ## Çok sayıda paralel
 
-::: proposition prop:hyb-many-parallels (Çok sayıda paralel)
+::: proposition prop:hyb-many-parallels (Çok sayıda paralel) {lean="none: the proof is long and is left to a later pass"}
 $p$ noktası bir $L$ doğrusundan $d > 0$ uzaklığında olsun. $p$'den $L$'ye limit paralel olan tam iki doğru ve $L$'ye ultraparalel olan sonsuz sayıda doğru geçer.
 :::
 
@@ -68,11 +68,11 @@ $\phi = 0$ doğrusu, $e_3$'ten $L$'ye inen dikmedir. @fig:hyb-parallels içindek
 Bir $L$ doğrusundan $0.9$ uzaklıktaki bir $p$ noktası, merkezî izdüşümle çizilmiştir. $d$ dikmesi $L$'yi dik açıyla keser. İki limit paralel $L$'nin uçlarında biter ve $p$'den dikmeyle $\Pi$ açısı yaparak çıkar. Aralarındaki gri doğrular $L$'ye ultraparaleldir.
 :::
 
-::: definition def:hyb-angle-of-parallelism (Paralellik açısı)
+::: definition def:hyb-angle-of-parallelism (Paralellik açısı) {lean="none: the definition uses the distance from a point to a line, which this library has not defined yet"}
 $p$ noktası bir $L$ doğrusundan $d > 0$ uzaklığında olsun. $p$ noktasında $L$'ye inen dikme ile $L$'ye limit paralel bir doğru arasındaki açıya **paralellik açısı** (angle of parallelism) denir ve bu açı $\Pi(d)$ ile gösterilir.
 :::
 
-::: theorem thm:hyb-angle-of-parallelism (Lobaçevski formülü)
+::: theorem thm:hyb-angle-of-parallelism (Lobaçevski formülü) {lean="none: the statement uses the angle of parallelism, which this library has not defined yet"}
 Her $d > 0$ için $\sin \Pi(d) = 1 / \cosh d$ olur. Denk olarak $\tan(\Pi(d) / 2) = e^{-d}$ olur.
 :::
 
@@ -85,7 +85,7 @@ Lobaçevski ikinci biçimi 1840'ta buldu [@lobachevsky1840]. $d \to 0$ iken aç�
 
 ## Paralellik aksiyomunun bağımsızlığı
 
-::: theorem thm:hyb-independence (Playfair aksiyomu olmayan bir Hilbert düzlemi)
+::: theorem thm:hyb-independence (Playfair aksiyomu olmayan bir Hilbert düzlemi) {lean="none: the proof needs a check of each axiom of a Hilbert plane, and it is long"}
 $\mathbf{H}^2$'nin noktalarını ve doğrularını alın. Üç nokta farklıysa ve $d(x, y) + d(y, z) = d(x, z)$ ise $y$, $x$ ile $z$ arasında sayılsın. Doğru parçaları uzunlukları eşitse, açılar da ölçüleri eşitse eş sayılsın. Bu, Playfair aksiyomunun geçersiz olduğu bir Hilbert düzlemidir.
 :::
 

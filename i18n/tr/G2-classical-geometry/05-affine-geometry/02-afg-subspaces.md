@@ -1,7 +1,7 @@
 ---
 title: Afin alt uzaylar
 source: content/G2-classical-geometry/05-affine-geometry/02-afg-subspaces.md
-source_hash: "62eccb61"
+source_hash: "d6891b11"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $D = W + U + F (Q - P)$ olsun. $S \vee T = P + D$ olduğunu gösterelim. $P + D$
 Böylece $\dim(S \vee T) = \dim D$ olur. Bu değer, $Q - P \in W + U$ ise $\dim (W + U)$, değilse $\dim(W + U) + 1$ olur.
 :::
 
-::: corollary cor:afg-lines-planes (Doğrular ve düzlemler)
+::: corollary cor:afg-lines-planes (Doğrular ve düzlemler) {lean="none: this library has not stated it yet"}
 1. Bir afin düzlemdeki iki doğru eşittir, paraleldir ya da tek bir noktada kesişir.
 2. Boyutu $3$ olan bir afin uzaydaki iki düzlem eşittir, paraleldir ya da bir doğruda kesişir.
 3. Boyutu $3$ olan bir afin uzayda, kesişmeyen ve paralel olmayan iki doğru bütün uzayı gerer.

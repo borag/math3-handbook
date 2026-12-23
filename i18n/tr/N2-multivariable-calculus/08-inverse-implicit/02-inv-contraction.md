@@ -1,7 +1,7 @@
 ---
 title: $\mathbb{R}^n$ içinde büzülme ilkesi
 source: content/N2-multivariable-calculus/08-inverse-implicit/02-inv-contraction.md
-source_hash: "0dcc4398"
+source_hash: "3387fe21"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ O zaman $\mathbf{g}$, $\bar B$'yi $\bar B$'ye gönderir ve $\bar B$ üzerinde $L
 $\bar B$ içindeki $\mathbf{x}, \mathbf{y}$ için $[\mathbf{x}, \mathbf{y}]$ doğru parçası $\bar B$ içindedir, çünkü yuvar dışbükeydir. Ortalama değer eşitsizliği $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ verir. $\bar B$ içindeki $\mathbf{x}$ için
 $$ \lVert \mathbf{g}(\mathbf{x}) - \mathbf{c} \rVert \le \lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{c}) \rVert + \lVert \mathbf{g}(\mathbf{c}) - \mathbf{c} \rVert \le L r + (1 - L) r = r . $$
 Yani $\mathbf{g}(\mathbf{x})$, $\bar B$ içindedir. Kapalı bir yuvar kapalı bir kümedir ve @thm:contraction-rn sabit noktayı verir.
+:::
+
+::: lean prop:inv-derivative-contraction
 :::
 
 İkinci koşul, $\mathbf{g}$'nin merkezi çok uzağa taşımadığını söyler. $\mathbf{g}$ merkezi $(1 - L)r$'den fazla kaydırırsa yuvar, sabit noktayı içine alamayacak kadar küçük kalabilir.

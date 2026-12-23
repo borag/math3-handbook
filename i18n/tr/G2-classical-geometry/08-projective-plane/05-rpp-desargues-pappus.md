@@ -1,7 +1,7 @@
 ---
 title: Desargues ve Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "7053ce4e"
+source_hash: "762b159c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Burada $AB \cap A'B'$, iki doğrunun ortak noktasıdır. Üçgen, doğrusal olma
 
 ## Desargues teoremi
 
-::: theorem thm:rpp-desargues (Desargues teoremi)
+::: theorem thm:rpp-desargues (Desargues teoremi) {lean="none: the proof is long and is left to a later pass"}
 $ABC$ ve $A'B'C'$, $\mathbf{P}^2(F)$ içinde $O$ noktasından perspektif olan üçgenler olsun. $AA'$, $BB'$, $CC'$ doğrularının farklı olduğunu ve $O$ noktasının altı köşeden de farklı olduğunu varsayın. O zaman üçgenler bir doğrudan perspektiftir.
 :::
 
@@ -36,7 +36,7 @@ Desargues teoremi. $ABC$ ve $A'B'C'$ üçgenleri $O$ noktasından perspektiftir.
 
 Teoremin, bir boyut yukarıda yalnızca geliş ilişkilerini kullanan ikinci bir ispatı vardır. $\mathbf{P}^3(F)$ projektif uzayının noktaları $F^4$ içindeki $1$ boyutlu alt uzaylar, doğruları $2$ boyutlu olanlar, düzlemleri $3$ boyutlu olanlardır.
 
-::: proposition prop:rpp-desargues-space (Uzayda Desargues)
+::: proposition prop:rpp-desargues-space (Uzayda Desargues) {lean="none: the proof is long and is left to a later pass"}
 $ABC$ ve $A'B'C'$, $\mathbf{P}^3(F)$ içinde $O$ noktasından perspektif olan üçgenler olsun ve @thm:rpp-desargues teoremindeki koşullar sağlansın. $ABC$'nin düzlemi $\pi$ ile $A'B'C'$'nin düzlemi $\pi'$ farklıysa üçgenler bir doğrudan perspektiftir; bu doğru $\pi \cap \pi'$ doğrusudur.
 :::
 
@@ -46,7 +46,7 @@ $AA'$ ve $BB'$ doğruları $O$ noktasında kesişir, bu yüzden bir düzlem gere
 
 Düzlemdeki teoremi bu yolla ispatlamak için üçgenlerden birini düzlemin dışına kaldırın, önermeyi uygulayın ve geri izdüşürün. Bu, @exr:rpp-desargues-lift alıştırmasının konusudur. Desargues teoreminin duali, kendi karşıtıdır.
 
-::: corollary cor:rpp-dual-desargues (Desargues teoreminin karşıtı)
+::: corollary cor:rpp-dual-desargues (Desargues teoreminin karşıtı) {lean="none: the proof needs the theorem of Desargues, which this library has not stated yet"}
 $\mathbf{P}^2(F)$ içinde iki üçgen bir doğrudan perspektifse, dual koşullar altında bir noktadan perspektiftir.
 :::
 
@@ -60,7 +60,7 @@ Bir projektif düzlemde @thm:rpp-desargues önermesi her üçgen çifti için ge
 
 @thm:rpp-desargues önermesinin başka bir düzlemde geçerli olup olmadığını sorduğumuzda da bu önermeye **Desargues teoremi** (Desargues's theorem) deriz. @ex:rpp-moulton-plane örneğindeki Moulton düzlemi, bu önermenin aksiyomlardan çıkmadığını gösterir.
 
-::: theorem thm:rpp-moulton (Moulton düzlemi Desargues düzlemi değildir)
+::: theorem thm:rpp-moulton (Moulton düzlemi Desargues düzlemi değildir) {lean="none: the statement uses the Moulton plane, which this library has not defined yet"}
 Genişletilmiş Moulton düzlemi, Desargues teoreminin geçerli olmadığı bir projektif düzlemdir. Bu yüzden hiçbir $F$ cismi için $\mathbf{P}^2(F)$ ile izomorf değildir.
 :::
 
@@ -74,7 +74,7 @@ Moulton düzleminde Desargues teoreminin bozulduğu bir konfigürasyon. Üçgenl
 
 İkinci teorem, her birinde üç nokta bulunan iki doğruyu alır ve @fig:rpp-pappus içindeki resimde olduğu gibi noktaları çapraz biçimde birleştirir.
 
-::: theorem thm:rpp-pappus (Pappus teoremi)
+::: theorem thm:rpp-pappus (Pappus teoremi) {lean="none: the proof is long and is left to a later pass"}
 $\ell \ne m$, $\mathbf{P}^2(F)$ içinde $O$ noktasında kesişen doğrular olsun. $A_1$, $A_2$, $A_3$, $\ell$ üzerinde farklı noktalar, $B_1$, $B_2$, $B_3$ de $m$ üzerinde farklı noktalar olsun ve hepsi $O$'dan farklı olsun. $i \ne j$ için $C_{ij}$, $A_i B_j$ ile $A_j B_i$ doğrularının ortak noktası olsun. O zaman $C_{12}$, $C_{13}$, $C_{23}$ bir doğru üzerindedir.
 :::
 
@@ -98,7 +98,7 @@ Hesap, ayrı satırda gösterilen özdeşliğin ortasında $s_i t_j = t_j s_i$ e
 Bir projektif düzlemde @thm:rpp-pappus önermesi bütün $\ell \ne m$ doğruları ve bu tür bütün noktalar için geçerliyse düzleme Pappus düzlemi denir.
 :::
 
-::: theorem thm:rpp-hessenberg (Hessenberg teoremi)
+::: theorem thm:rpp-hessenberg (Hessenberg teoremi) {lean="none: the proof is long and is left to a later pass"}
 Her projektif Pappus düzlemi bir Desargues düzlemidir.
 :::
 
@@ -112,7 +112,7 @@ Bunlar, $ij \ne ji$ olan bir bölme halkası oluşturur.
 
 Bir $D$ bölme halkası için $\mathbf{P}^2(D)$ düzleminin noktaları, $D^3$ içindeki sıfır olmayan $v$ sütunları için $\{ v\lambda : \lambda \in D \}$ kümeleridir; skaler sağdadır. Doğruları, sıfır olmayan bir $(a, b, c)$ satırı için $ax + by + cz = 0$ olan $[x : y : z]$ noktalarının kümeleridir; katsayılar soldadır. Skalerler hep aynı yanda kaldıkça doğrusal cebir $D$ üzerinde de bir cisimdeki gibi işler ve P1'den P3'e kadar aksiyomlar sağlanır. Bunu kabul ediyoruz. @thm:rpp-desargues teoreminin ispatı hiçbir yerde iki çarpanın yerini değiştirmez, bu yüzden $\mathbf{P}^2(D)$ bir Desargues düzlemidir. $z = 1$ haritasında doğrular $x = k$ ve $y = mx + k$ biçimindedir; $m$, $x$'in solundadır.
 
-::: theorem thm:rpp-pappus-commutative (Pappus ve değişmelilik)
+::: theorem thm:rpp-pappus-commutative (Pappus ve değişmelilik) {lean="none: the proof is long and is left to a later pass"}
 $D$ bir bölme halkası olsun. Pappus teoremi $\mathbf{P}^2(D)$ içinde ancak ve ancak $D$ değişmeliyse geçerlidir.
 :::
 

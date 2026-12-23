@@ -1,7 +1,7 @@
 ---
 title: "Bölüm uzayları ve modüler eğriler"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/06-fuch-quotients.md
-source_hash: "7e98f131"
+source_hash: "0c2ed965"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ Girdi: bir $N \geq 1$ tam sayısı.
 2. $\nu_2$ ve $\nu_3$, $(d : -c) = (c : d)$ olan ve $(d : d - c) = (c : d)$ olan noktaların sayıları olsun.
 3. $\nu_\infty$, $(c : d) \mapsto (c : c + d)$'nin devirlerinin sayısı olsun.
 4. Bu sayıları ve @eq:fuch-genus ile bulunan $g$'yi döndürün.
+:::
+
+::: lean alg:fuch-genus
 :::
 
 Algoritma, $N = 1$'den $10$'a kadar ve $12$, $13$, $16$, $18$, $25$ için cinsi $0$; $N = 11$, $14$, $15$, $17$, $19$, $20$, $21$, $24$, $27$, $32$, $36$ ve $49$ için cinsi $1$ bulur. Öteki bütün $N \leq 100$'ler için cins en az $2$'dir; örneğin $N = 37$ için $2$'dir. Sayıların $\mu = N \prod_{p \mid N} (1 + \frac{1}{p})$ gibi kapalı biçimleri vardır [@diamond2005, Bölüm 3]. Testler bunları $N \leq 100$ için programla karşılaştırır.

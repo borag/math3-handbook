@@ -1,7 +1,7 @@
 ---
 title: "Rüzgâr yönlü şema"
 source: content/N9-partial-differential-equations/02-transport-characteristics/08-pfo-upwind.md
-source_hash: "ced6149a"
+source_hash: "e3d2b1af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \frac{U_j^{k+1} - U_j^k}{\tau} + b \, \frac{U_j^k - U_{j-1}^k}{h} = 0 . $$
 ::: definition def:pfo-upwind (Rüzgâr yönlü şema)
 $\lambda = \frac{b\tau}{h}$ sayısına **Courant sayısı** (Courant number) denir. $b > 0$ ile $u_t + bu_x = 0$ için **rüzgâr yönlü şema** (upwind scheme) şudur:
 $$ U_j^{k+1} = (1 - \lambda) U_j^k + \lambda U_{j-1}^k , \qquad U_j^0 = g(jh) \qquad (j \in \mathbb{Z}, \; k \ge 0) . $$ {#eq:pfo-upwind}
+:::
+
+::: lean def:pfo-upwind
 :::
 
 Courant sayısı, rüzgârın bir zaman adımında aldığı, $h$ uzunluğundaki hücrelerle ölçülen yoldur. $0 \le \lambda \le 1$ için yeni değer, iki eski değerin $1 - \lambda$ ve $\lambda$ ağırlıklarıyla bir ortalamasıdır. Bunun geometrik bir nedeni vardır. Kesin çözüm, $jh$'deki değeri eski zamanın $jh - b\tau = (j - \lambda)h$ noktasından alır. $0 \le \lambda \le 1$ için bu nokta iki ızgara noktasının arasındadır ve şema oradaki değeri doğrusal interpolasyonla okur.
@@ -41,6 +44,9 @@ $$ \big| (1 - \lambda) u_j^k + \lambda u_{j-1}^k - u_j^{k+1} \big| \le \tfrac12 
 Adım 3, toplam. $E_j^k = U_j^k - u_j^k$ hatası, $r = \frac12 \lambda(1 - \lambda)h^2 M$ ile Adım 1'in indirgeme bağıntısını sağlar ve $E_j^0 = 0$'dır. @eq:pfo-stability gereğince $\sup_j |E_j^k| \le kr$ olur. $k\lambda h = kb\tau = bt_k$ olduğundan bu, @eq:pfo-upwind-error eşitsizliğidir. $1 - \lambda \le 1$ ve $h \le \tau + h$ olduğundan $C$'li sınır çıkar.
 :::
 
+::: lean thm:pfo-upwind
+:::
+
 İspatın, bir ızgara yöntemi için her yakınsaklık ispatında geri gelen iki parçası vardır. Şema kesin çözüm için neredeyse sağlanır (Adım 2) ve hataları büyütmez (Adım 1). İkinci parça şemanın kararlılığıdır ve $\lambda \le 1$ orada kullanılmıştır.
 
 Kararlılık $\lambda > 1$ için bozulur. $U_j^0 = (-1)^j \varepsilon$ alın. O zaman $U_{j-1}^0 = -U_j^0$ olur ve her adım $1 - 2\lambda < -1$ ile çarpar. Büyüklüğü $\varepsilon$ olan bir hata $(2\lambda - 1)^k \varepsilon$ gibi büyür. $\lambda = 1.5$ ve $50$ adımla çarpan $2^{50} \approx 10^{15}$'tir, dolayısıyla yuvarlama hataları sonucu yok eder.
@@ -58,6 +64,9 @@ $U_j^0 = \cos \frac{j\pi}{2}$ sınırlı verileri için değerler $\sup_j |U_j^k
 
 ::: proof
 $U_j = e^{ij\theta}$ için $U_{j+1} - U_{j-1} = (e^{i\theta} - e^{-i\theta}) U_j = 2i \sin \theta \, U_j$ olur. Demek ki bir adım $1 - i\lambda \sin \theta$ ile çarpar ve bunun modülü $(1 + \lambda^2 \sin^2 \theta)^{1/2}$'dir. Şema gerçek katsayılı ve doğrusaldır, dolayısıyla $\theta = \frac\pi2$ ile gerçek kısımlar için $U_j^k = \operatorname{Re} \big( (1 - i\lambda)^k i^j \big)$ elde ederiz. $j = 0$ ve $j = 1$ için bu, işaret farkıyla, $(1 - i\lambda)^k$'nin gerçek ve sanal kısmıdır. İkisinden büyük olanı en az $\frac{1}{\sqrt2} |1 - i\lambda|^k$'dir.
+:::
+
+::: lean prop:pfo-centered
 :::
 
 Demek ki hiçbir sabit Courant sayısı işe yaramaz: $\sin \theta \ne 0$ olan her dalga büyür ve sabit bir zaman için adımların $k = \frac{t}{\tau}$ sayısı, $h \to 0$ iken sonsuza ıraksar. Türevin daha iyi bir yaklaşımı işe yaramaz bir şema verdi. @fig:pfo-upwind içindeki resim iki şemayı da bir basamak üzerinde gösteriyor.

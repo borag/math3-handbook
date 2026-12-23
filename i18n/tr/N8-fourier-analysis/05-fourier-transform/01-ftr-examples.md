@@ -1,7 +1,7 @@
 ---
 title: "Serilerden integrallere"
 source: content/N8-fourier-analysis/05-fourier-transform/01-ftr-examples.md
-source_hash: "53f2f92f"
+source_hash: "28151866"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ bu, $1 - (-1)^n e^{-L/2}$ çarpanı farkıyla @fig:ftr-opening içindeki eğridi
 $f \in L^1(\mathbb{R}^n)$ olsun. $\mathbb{R}^n$ üzerindeki şu fonksiyona $f$'nin **Fourier dönüşümü** (Fourier transform) denir:
 $$ \hat f(\xi) = \int_{\mathbb{R}^n} f(x) \, e^{-2\pi i x \cdot \xi} \, dx , \qquad \xi \in \mathbb{R}^n , $$ {#eq:ftr-transform}
 burada $x \cdot \xi = x_1 \xi_1 + \dots + x_n \xi_n$'dir.
+:::
+
+::: lean def:ftr-fourier-transform
 :::
 
 $|e^{-2\pi i x \cdot \xi}| = 1$ olduğundan integral her $\xi$ için mutlak yakınsar. $\xi$ değişkeni frekanstır ve $\hat f(\xi)$, $f$ fonksiyonunun $e^{2\pi i x \cdot \xi}$ dalgasından ne kadar içerdiğini ölçer. Hemen her yerde eşit olan fonksiyonların dönüşümleri aynıdır. Bir $A$ kümesinin gösterge fonksiyonunu $\mathbf{1}_A$ ile gösteririz.

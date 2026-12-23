@@ -1,7 +1,7 @@
 ---
 title: Tam türev
 source: content/N2-multivariable-calculus/04-total-derivative/03-tot-derivative.md
-source_hash: "66de6a9d"
+source_hash: "bef4e80d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ bunu @prop:linear-approximation söyler. $h \mapsto f'(a)h$ dönüşümü doğru
 $\mathbf{f} \colon U \to \mathbb{R}^m$ ve $\mathbf{a} \in U$ olsun. Bir $T \colon \mathbb{R}^n \to \mathbb{R}^m$ doğrusal dönüşümü için şu eşitlik sağlanıyorsa $\mathbf{f}$, $\mathbf{a}$ noktasında türevlenebilirdir:
 $$ \lim_{\mathbf{h} \to \mathbf{0}} \frac{\lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h} \rVert}{\lVert \mathbf{h} \rVert} = 0 . $$ {#eq:tot-derivative}
 O zaman $T$, $\mathbf{f}$ dönüşümünün $\mathbf{a}$ noktasındaki **tam türev**i (total derivative) olur ve $D\mathbf{f}(\mathbf{a}) = T$ yazarız. $\mathbf{f}$, $U$ kümesinin her noktasında türevlenebilirse $U$ üzerinde türevlenebilirdir denir.
+:::
+
+::: lean def:total-derivative
 :::
 
 Bu limit, @def:top-function-limit anlamında $\mathbf{h}$ değişkenli bir fonksiyonun limitidir. Limit, $\mathbf{a} + \mathbf{h} \in U$ olan $\mathbf{h} \ne \mathbf{0}$ vektörleri üzerinden alınır. Bu $\mathbf{h}$ vektörleri, $\mathbf{0}$ etrafında merkezi çıkarılmış küçük bir yuvarı doldurur. N1'deki gibi @eq:tot-derivative şunu söyler:
@@ -63,6 +66,9 @@ $$ \Big\lVert \frac{\mathbf{f}(\mathbf{a} + t\mathbf{u}) - \mathbf{f}(\mathbf{a}
 $t \to 0$ iken $\mathbf{h} \to \mathbf{0}$ olur ve sağ taraf @eq:tot-derivative gereğince 0'a yakınsar.
 :::
 
+::: lean prop:tot-directional-linear
+:::
+
 Artık @sec:tot-not-enough kısmındaki örnekler sonuçlanmış olur. @ex:tot-bad-function örneğindeki $f$ fonksiyonu orijinde türevlenebilir değildir, çünkü yönlü türevlerinin çoğu orada yoktur. @ex:tot-all-directions örneğindeki $g$ fonksiyonu da orijinde türevlenebilir değildir, çünkü $\mathbf{u} \mapsto D_{\mathbf{u}} g(0, 0)$ doğrusal değildir. Sıradaki sonuç ikisi için de üçüncü bir neden verir.
 
 ::: proposition prop:differentiable-continuous-rn (Türevlenebilir dönüşümler süreklidir)
@@ -73,6 +79,9 @@ $\mathbf{f}$, $\mathbf{a}$ noktasında türevlenebilirse $\mathbf{f}$, $\mathbf{
 @eq:tot-remainder eşitliğinden ve @def:operator-norm tanımındaki operatör normundan şu çıkar:
 $$ \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) \rVert \le \lVert D\mathbf{f}(\mathbf{a})\mathbf{h} \rVert + \lVert \mathbf{h} \rVert \, \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \le \big( \lVert D\mathbf{f}(\mathbf{a}) \rVert + \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \big) \lVert \mathbf{h} \rVert , $$
 ve sağ taraf $\mathbf{h} \to \mathbf{0}$ iken 0'a yakınsar.
+:::
+
+::: lean prop:differentiable-continuous-rn
 :::
 
 ## Kurallar
@@ -87,6 +96,9 @@ $\mathbf{f} = (f_1, \dots, f_m)$ dönüşümü, ancak ve ancak her $f_i$ fonksiy
 
 ::: proof
 Bir $T \colon \mathbb{R}^n \to \mathbb{R}^m$ doğrusal dönüşümünün $T_1, \dots, T_m$ koordinatları doğrusaldır. Doğrusal $T_i \colon \mathbb{R}^n \to \mathbb{R}$ dönüşümlerinin her listesi de böyle bir $T$ verir. Bir $\mathbf{y} \in \mathbb{R}^m$ vektörü için $|y_i| \le \lVert \mathbf{y} \rVert \le |y_1| + \dots + |y_m|$ olur. Bunu, koordinatları $y_i = f_i(\mathbf{a} + \mathbf{h}) - f_i(\mathbf{a}) - T_i\mathbf{h}$ olan $\mathbf{y} = \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h}$ vektörüne uygularız. Böylece @eq:tot-derivative içindeki oran, ancak ve ancak her koordinat için aynı oran 0'a yakınsıyorsa 0'a yakınsar.
+:::
+
+::: lean prop:tot-coordinates
 :::
 
 ::: remark rem:tot-names (Başka adlar)

@@ -1,7 +1,7 @@
 ---
 title: "Fredholm operatörleri ve indeks"
 source: content/N7-functional-analysis/09-compact-fredholm/07-fred-index.md
-source_hash: "095dfaf1"
+source_hash: "04d4c478"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,9 +18,15 @@ Solda: $S$ sağa kaydırması $e_n$'yi $e_{n+1}$'e gönderir. Çekirdeği $\{0\}
 $X$ ve $Y$ Banach uzayları olsun. Bir $F \in B(X, Y)$ operatörünün $\ker F$ çekirdeği sonlu boyutlu ve $\operatorname{ran} F$ görüntü kümesinin $Y$ içindeki koboyutu sonlu ise $F$'ye **Fredholm operatörü** (Fredholm operator) denir.
 :::
 
+::: lean def:fred-operator
+:::
+
 ::: definition def:fred-index (İndeks)
 $F \in B(X, Y)$'nin koçekirdeği $\operatorname{coker} F = Y / \operatorname{ran} F$ bölüm uzayıdır. $F$ ile verilen **Fredholm operatörünün indeksi** (index of a Fredholm operator) şudur:
 $$ \operatorname{ind} F = \dim \ker F - \dim \operatorname{coker} F . $$
+:::
+
+::: lean def:fred-index
 :::
 
 Tanımdaki koboyut, koçekirdeğin, topolojisiz bir vektör uzayı olarak boyutudur. Sıradaki lemma, görüntü kümesinin o zaman kapalı olduğunu gösterir.
@@ -31,6 +37,9 @@ $X$ ve $Y$ Banach uzayları olsun ve $F \in B(X, Y)$'nin görüntü kümesinin k
 
 ::: proof
 Sınıfları $Y / \operatorname{ran} F$'nin bir tabanını oluşturan $y_1, \dots, y_c \in Y$ alın. $F$'nin çekirdeği kapalıdır, dolayısıyla $X / \ker F$ bir Banach uzayıdır (@thm:bsp-quotient-banach) ve $F$ onun üzerinde, $\tilde F(x + \ker F) = F x$ olan birebir sınırlı bir $\tilde F$ operatörü belirler. $\Phi \colon (X / \ker F) \times \mathbb{K}^c \to Y$ dönüşümünü, çarpım üzerinde $\lVert \xi \rVert + \sum_i |a_i|$ normuyla, $\Phi(\xi, a) = \tilde F \xi + \sum_i a_i y_i$ olarak tanımlayın. $\Phi$ sınırlı, doğrusal ve birebir örtendir. @thm:omap-bounded-inverse gereğince tersi sınırlıdır. Demek ki $\operatorname{ran} F = \Phi \big( (X / \ker F) \times \{0\} \big)$, kapalı bir kümenin sınırlı $\Phi^{-1}$ dönüşümü altındaki ters görüntüsüdür ve kapalıdır.
+:::
+
+::: lean lem:fred-closed-range
 :::
 
 Demek ki bir Fredholm operatörünün koçekirdeği sonlu boyutlu normlu bir uzaydır. İlk örnekler şunlardır.
@@ -47,6 +56,9 @@ $1 \le p \le \infty$ olmak üzere $\ell^p$ üzerinde $S$ sağa kaydırması $\op
 $S$ birebirdir ve görüntü kümesi $x_1 = 0$ olan $x$'lerin kümesidir. Bu görüntü kümesi $x \mapsto x_1$'in çekirdeğidir, dolayısıyla koboyutu $1$'dir. $S^* S = I$ olduğundan $S^*$ örtendir ve çekirdeği, $k \ge 2$ için $x_k = 0$ olan $x$'lerin, $e_1$ ile gerilen kümesidir.
 :::
 
+::: lean prop:fred-shift-index
+:::
+
 ## Çarpım ve küçük değişiklikler
 
 ::: proposition prop:fred-index-product (Bir çarpımın indeksi)
@@ -59,12 +71,18 @@ $$ \dim \operatorname{coker} (G F) = \dim \operatorname{coker} G + \dim \operato
 İki boyut da sonludur ve fark $\operatorname{ind} F + \operatorname{ind} G$'dir.
 :::
 
+::: lean prop:fred-index-product
+:::
+
 ::: proposition prop:fred-open (Fredholm operatörleri açık bir küme oluşturur)
 $X$ ve $Y$ Banach uzayları ve $F \in B(X, Y)$ bir Fredholm operatörü olsun. Öyle bir $\delta > 0$ vardır ki $\lVert G - F \rVert < \delta$ olan her $G \in B(X, Y)$, $\operatorname{ind} G = \operatorname{ind} F$ olan bir Fredholm operatörüdür.
 :::
 
 ::: proof
 $X_1$ kapalı olmak üzere $X = \ker F \oplus X_1$ (@prop:hahn-finite-complemented) ve $\dim Y_1 = \dim \operatorname{coker} F$ olmak üzere $Y = \operatorname{ran} F \oplus Y_1$ yazın. $G \in B(X, Y)$ için $\Phi_G \colon X_1 \times Y_1 \to Y$ dönüşümünü $\Phi_G(x, y) = G x + y$ olarak tanımlayın. $\Phi_F$ dönüşümü sınırlı ve birebir örtendir, dolayısıyla @thm:omap-bounded-inverse gereğince sınırlı bir tersi vardır. Ayrıca $\lVert \Phi_G - \Phi_F \rVert \le \lVert G - F \rVert$ olur. @cor:cmap-invertible-open sonucunun ispatındaki gibi, $\lVert G - F \rVert < \delta = 1 / \lVert \Phi_F^{-1} \rVert$ ise $\Phi_G = \Phi_F \big( I - \Phi_F^{-1} (\Phi_F - \Phi_G) \big)$ tersinirdir. Böyle bir $G$'yi sabitleyin ve $\iota$, $X_1$'in $X$'e içerme dönüşümü olsun. O zaman $G \iota$ birebirdir ve $G(X_1) = \Phi_G(X_1 \times \{0\})$ görüntü kümesinin tümleyeni $Y_1$'dir. Demek ki $G \iota$, indeksi $-\dim Y_1 = -\dim \operatorname{coker} F$ olan bir Fredholm operatörüdür. $G$'nin görüntü kümesi $G(X_1)$'i içerir, dolayısıyla koboyutu sonludur. $G$'nin çekirdeği $X_1$ ile yalnızca $0$'da kesişir, dolayısıyla $\dim \ker G \le \dim \ker F$ olur. Böylece $G$ bir Fredholm operatörüdür. Yukarıdaki 3. madde gereğince $\iota$'nın indeksi $-\dim \ker F$'dir. @prop:fred-index-product gereğince $\operatorname{ind} G = \operatorname{ind} (G \iota) - \operatorname{ind} \iota = \operatorname{ind} F$ olur.
+:::
+
+::: lean prop:fred-open
 :::
 
 ::: theorem thm:fred-index-stable (Kompakt pertürbasyonlar indeksi korur)
@@ -77,6 +95,9 @@ $$ G F = I - P_1 , \qquad F G = I - P_2 , $$
 burada $P_1$, $X$'in $X_1$ boyunca $\ker F$ üzerine izdüşümüdür ve $P_2 = I - Q$'dur. İkisi de sonlu ranklıdır. Demek ki $T_1 = P_1 - G T$ ve $T_2 = P_2 - T G$ kompakt olmak üzere (@prop:fred-ideal) $G (F + T) = I - T_1$ ve $(F + T) G = I - T_2$ olur. Şimdi $\ker (F + T) \subseteq \ker (I - T_1)$'dir ve bu, @thm:fred-riesz gereğince sonlu boyutludur. $\operatorname{ran} (F + T) \supseteq \operatorname{ran} (I - T_2)$'dir ve bunun koboyutu @prop:fred-solvability gereğince sonludur. Demek ki $F + T$ bir Fredholm operatörüdür.
 
 Aynısı $0 \le t \le 1$ için $F + t T$ hakkında geçerlidir. $\lVert (F + s T) - (F + t T) \rVert = |s - t| \lVert T \rVert$ olduğundan, @prop:fred-open gereğince $t \mapsto \operatorname{ind} (F + t T)$ fonksiyonu $[0, 1]$ üzerinde yerel sabittir. O zaman bu fonksiyonun $\operatorname{ind} F$ değerini aldığı $t$'lerin kümesi $[0, 1]$ içinde açık ve kapalıdır ve $0$'ı içerir. $[0, 1]$ bağlantılı olduğundan bu küme $[0, 1]$'in tamamıdır.
+:::
+
+::: lean thm:fred-index-stable
 :::
 
 İspat, Atkinson teoreminin iki yarısını da içerir: bir $F \in B(X, Y)$ operatörü, ancak ve ancak $G F - I$ ve $F G - I$ kompakt olacak biçimde bir $G \in B(Y, X)$ varsa bir Fredholm operatörüdür. Birinci paragraf bir $F$ Fredholm operatörü için $G$'yi kurar, sonra da $T = 0$ ile, böyle bir $G$'nin $F$'yi Fredholm olmaya zorladığını gösterir. Teorem $F = I$ ile, $I - T$'nin indeksinin $0$ olduğunu yeniden verir.

@@ -1,7 +1,7 @@
 ---
 title: "Sendromlar ve anahtar denklem"
 source: content/D5-coding-theory/08-berlekamp-welch/03-bwd-syndromes.md
-source_hash: "311ef740"
+source_hash: "09df1221"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Alıcı sol tarafı bilir ve $X_l$'leri ve $Y_l$'leri ister. Denklemler $X_l$'le
 $e$'nin **hata yeri polinomu** (error locator polynomial) $\Lambda(x) = \prod_{l=1}^{w} (1 - X_l x) = 1 + \Lambda_1 x + \dots + \Lambda_w x^w$'dir.
 :::
 
+::: lean def:bwd-error-locator
+:::
+
 Sıfırları $X_l^{-1}$ tersleridir ve her biri basit bir sıfırdır. $w = 0$ için $\Lambda = 1$'dir.
 
 ::: definition def:bwd-error-evaluator (Hata değeri polinomu)
 $e$'nin **hata değeri polinomu** (error evaluator polynomial) $\Omega(x) = \sum_{l=1}^{w} Y_l X_l \prod_{m \ne l} (1 - X_m x)$'tir.
+:::
+
+::: lean def:bwd-error-evaluator
 :::
 
 Derecesi $w$'den küçüktür ve $w = 0$ için $\Omega = 0$'dır. Sendromlar $S(x) = S_1 + S_2 x + \dots + S_{2t} x^{2t - 1}$'in katsayılarıdır.
@@ -31,6 +37,9 @@ Derecesi $w$'den küçüktür ve $w = 0$ için $\Omega = 0$'dır. Sendromlar $S(
 ::: definition def:bwd-key-equation (Anahtar denklem)
 $S$ için **anahtar denklem** (key equation), $\mathbb{F}_q$ üzerinde şu koşulları sağlayan $A \ne 0$ ve $B$ polinomlarını ister:
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
+:::
+
+::: lean def:bwd-key-equation
 :::
 
 ::: theorem thm:bwd-key-equation (Anahtar denklem sağlanır) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}

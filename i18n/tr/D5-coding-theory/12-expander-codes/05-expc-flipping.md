@@ -1,7 +1,7 @@
 ---
 title: "Bit çevirerek çözme"
 source: content/D5-coding-theory/12-expander-codes/05-expc-flipping.md
-source_hash: "c294406a"
+source_hash: "6ad856ed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir $y$ ikili kelimesi ulaşıyor. Konumlarının harflerinin toplamı 1 olan bi
 
 ::: definition def:expc-flipping (Bit çevirme algoritması)
 $G$ bir Tanner çizgesi, $y$ bir ikili kelime olsun. **Bit çevirme algoritması** (bit flipping algorithm) bir adımı yineler: sağlanmayan denetimlerinin sayısı sağlanan denetimlerinin sayısından büyük olan bir konum seçin ve $y$'nin oradaki harfini değiştirin. Hiçbir konumda bu özellik bulunmadığında durur.
+:::
+
+::: lean def:expc-flipping
 :::
 
 Sağlanmayan denetimleri sağlanan denetimlerinden çok olan bir konuma hazır deriz. Tanım, hangi hazır konumun seçileceğini söylemez. Program bir kuyruk tutar.

@@ -1,14 +1,14 @@
 ---
 title: "Küplerden yuvarlara"
 source: content/N13-harmonic-analysis/01-maximal-function/04-hmx-comparison.md
-source_hash: "a55bac6b"
+source_hash: "6550a446"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $M_d$ için en iyi zayıf sınırı biliyoruz. Onu merkezli ortalamalara taşımak için kümeleri karşılaştırırız, çünkü fonksiyonları her noktada karşılaştıramayız. Bir $Q$ küpü için $2Q$, merkezi aynı ve kenarı iki katı olan küp olsun. $M_c f(x)$, $|f|$'nin, merkezi $x$ ve kenarları eksenlere paralel olan küpler üzerindeki ortalamalarının supremumu olsun. $\{M_c f > \alpha\}$ kümesi, yuvarlar için olduğu gibi, açıktır.
 
-::: proposition prop:hmx-compare (Merkezli küpler ve dyadik küpler)
+::: proposition prop:hmx-compare (Merkezli küpler ve dyadik küpler) {lean="none: Mathlib has no centred maximal function on cubes"}
 $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ ve $\alpha > 0$ olsun. $Q_1, Q_2, \dots$, $|f|$'nin ortalamasının $\alpha$'nın üstünde olduğu maksimal dyadik küpler olsun. O zaman
 $$ \{M_c f > 4^n \alpha\} \subseteq \bigcup_j 2Q_j , \qquad |\{M_c f > 4^n \alpha\}| \le 2^n |\{M_d f > \alpha\}| . $$ {#eq:hmx-compare}
 :::
@@ -35,7 +35,7 @@ Küçük bir küp, her büyüklükten dyadik küplere ait olan bir yüzün iki y
 
 $\tau \in \{0, \frac13\}^n$ için $\mathcal{D}^\tau_k$, $j \in \mathbb{Z}^n$ ile $2^{-k} \big( j + (-1)^k \tau + [0, 1)^n \big)$ küplerinin kümesi, $\mathcal{D}^\tau$ de bunların bütün $k \in \mathbb{Z}$ üzerinden birleşimi olsun. O zaman $\mathcal{D}^0 = \mathcal{D}$'dir.
 
-::: lemma lem:hmx-shifted-grids (Kaydırılmış ızgaralar)
+::: lemma lem:hmx-shifted-grids (Kaydırılmış ızgaralar) {lean="none: this library has the dyadic cubes, but not the shifted grids"}
 1. Her $\tau$ için $\mathcal{D}^\tau$'nun küpleri, @prop:hmx-dyadic-cubes önermesinin 1-4 özelliklerini taşır.
 2. Her $Q$ küpü için $Q \subseteq Q'$ ve $\ell(Q') \le 6 \, \ell(Q)$ olan bir $\tau \in \{0, \frac13\}^n$ ve bir $Q' \in \mathcal{D}^\tau$ vardır.
 :::
@@ -56,7 +56,7 @@ $0$ kaymalı (üstte) ve $\frac13$ kaymalı (altta) ızgaraların dört kuşak i
 
 Doğru üzerinde yalnızca sağa da bakabiliriz. $M_+ f(x)$, $|f|$'nin $h > 0$ ile $(x, x + h)$ aralıkları üzerindeki ortalamalarının supremumu olsun ve $M_- f$, $(x - h, x)$ aralıklarıyla aynısı olsun. F. Riesz, $M_+$ için zayıf sınırın bir eşitlik olduğunu buldu. $F(x) = \int_0^x |f| \, dy - \alpha x$ olsun. $(x, x + h)$ üzerindeki ortalamanın $\alpha$'nın üstünde olması, ancak ve ancak $F(x + h) > F(x)$ ise geçerlidir. $F$'nin grafiğini, güneşin en sağda, uzakta olduğu bir sıradağ olarak düşünün. Daha sonraki bir nokta daha yüksekteyse bir $x$ noktası gölgededir. Demek ki $\{M_+ f > \alpha\}$, gölgedeki kümedir.
 
-::: lemma lem:hmx-rising-sun (Doğan güneş lemması)
+::: lemma lem:hmx-rising-sun (Doğan güneş lemması) {lean="none: Mathlib has no one-sided maximal function"}
 $f \in L^1(\mathbb{R})$ ve $\alpha > 0$ olsun. $E = \{M_+ f > \alpha\}$ kümesi açıktır ve şunu sağlayan ayrık, sınırlı $(a_j, b_j)$ açık aralıklarının sayılabilir bir birleşimidir:
 $$ \int_{a_j}^{b_j} |f| \, dy = \alpha (b_j - a_j) . $$ {#eq:hmx-rising-interval}
 Özellikle

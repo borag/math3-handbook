@@ -1,7 +1,7 @@
 ---
 title: "Bir Riemann yüzeyi üzerindeki fonksiyonlar"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/04-rsurf-functions.md
-source_hash: "1841abce"
+source_hash: "e798a091"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir harita, Riemann yüzeyinin bir parçası üzerindeki bir fonksiyonu $\mathbb
 
 ::: definition def:rsurf-meromorphic (Holomorf ve meromorf fonksiyonlar)
 $X$ bir Riemann yüzeyi ve $W \subseteq X$ bir açık küme olsun. Bir $f \colon W \to \mathbb{C}$ fonksiyonu, $X$'in her $\varphi \colon U \to V$ haritası için $f \circ \varphi^{-1}$, $\varphi(U \cap W)$ üzerinde holomorf ise *holomorftur*. $P \subseteq X$, $X$ içinde yığılma noktası olmayan bir küme olsun. $X \setminus P$ üzerinde holomorf olan bir $f$ fonksiyonuna, her $p \in P$ ve $p$'deki her $\varphi$ haritası için $f \circ \varphi^{-1}$'in $\varphi(p)$'de bir kutbu varsa, $X$ **Riemann yüzeyi üzerinde meromorf fonksiyon** (meromorphic function on a Riemann surface) denir. $P$'nin noktaları $f$'nin kutuplarıdır.
+:::
+
+::: lean def:rsurf-meromorphic
 :::
 
 Tek bir atlasın haritalarını kontrol etmek yeter. $\psi$ başka bir haritaysa her noktanın yakınında $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ olur ve geçiş dönüşümü holomorftur. Aynı nedenle, bir haritada kutup olan nokta her haritada kutuptur. Bir $f$ fonksiyonu, ancak ve ancak her noktanın, $f$'nin N5 anlamında (@def:laur-meromorphic) bir [[meromorphic-function|meromorf fonksiyon]] olduğu bir haritası varsa meromorftur. @thm:laur-pole-order gereğince kutup, $x \to p$ iken $|f(x)| \to \infty$ olan bir noktadır.
@@ -30,6 +33,9 @@ $X$ bir Riemann yüzeyi olsun ve $f$ ile $g$, $X$ üzerinde holomorf olsun. $X$ 
 $A$, bir komşuluğu üzerinde $f = g$ olan $x \in X$ noktalarının kümesi olsun. Tanımı gereğince açıktır. $a$, $E$'nin bir yığılma noktası olsun ve $a$'da, bir disk üzerine giden bir $\varphi \colon U \to D$ haritası alın. $f \circ \varphi^{-1}$ ve $g \circ \varphi^{-1}$ fonksiyonları, $\varphi(a)$ yığılma noktası olan $\varphi(E \cap U)$ üzerinde uyuşur. Demek ki @thm:cif-identity gereğince $D$ üzerinde uyuşurlar ve $a \in A$'dır. $x$, $A$'nın kapanışında olsun ve $x$'te, bir disk üzerine giden bir $\psi \colon U' \to D'$ haritası alın. $A \cap U'$ kümesi açıktır ve boş değildir, bu yüzden iki fonksiyon $D'$'nin bir açık kümesi üzerinde, @thm:cif-identity gereğince de $D'$'nin tamamı üzerinde uyuşur. Demek ki $x \in A$'dır ve $A$ kapalıdır. $X$ bağlantılı olduğundan ve $A$ boş olmadığından $A = X$ olur.
 :::
 
+::: lean prop:rsurf-identity
+:::
+
 Demek ki $0$ olmayan bir holomorf fonksiyonun sıfırlarının $X$ içinde yığılma noktası yoktur. Aynısı, $X$'ten kutupları çıkarılarak elde edilen ve kutuplar yalıtılmış olduğu için bağlantılı olan küme üzerinde uygulanınca, bir meromorf fonksiyon için de geçerlidir. Demek ki $f$ meromorf ise ve $0$ değilse $1/f$ meromorftur ve kutupları $f$'nin sıfırlarındadır. $X$ üzerindeki meromorf fonksiyonlar, holomorf fonksiyonları içeren bir cisim oluşturur.
 
 ::: theorem thm:rsurf-compact-constant (Kompakt bir yüzey üzerindeki holomorf fonksiyonlar)
@@ -38,6 +44,9 @@ $X$ kompakt bir Riemann yüzeyi olsun. $X$ üzerindeki her holomorf fonksiyon sa
 
 ::: proof
 $f$, $X$ üzerinde holomorf olsun. Sürekli $|f|$ fonksiyonunun kompakt $X$ uzayı üzerinde, bir $p$ noktasında maksimumu vardır. $p$'de, bir disk üzerine giden bir $\varphi \colon U \to D$ haritası alın. O zaman $|f \circ \varphi^{-1}|$'in $\varphi(p)$'de maksimumu vardır, bu yüzden [[maximum-modulus-principle|maksimum modül ilkesi]] (@thm:cif-maximum-modulus) gereğince $f \circ \varphi^{-1}$, $D$ üzerinde sabittir. Demek ki $U$ açık kümesi üzerinde $f = f(p)$ ve @prop:rsurf-identity gereğince $X$ üzerinde $f = f(p)$ olur.
+:::
+
+::: lean thm:rsurf-compact-constant
 :::
 
 Kompakt bir $X$ yüzeyi üzerindeki meromorf bir fonksiyonun sonlu sayıda kutbu vardır, çünkü kompakt bir uzayda yığılma noktası olmayan bir küme sonludur. @thm:rsurf-compact-constant gereğince kutbu olmayan bir meromorf fonksiyon sabittir. Demek ki kutupları aynı olan ve bazı haritalarda esas kısımları aynı olan iki meromorf fonksiyon bir sabit kadar farklıdır. Kompakt bir yüzeyin sabit olmayan herhangi bir meromorf fonksiyonu olup olmadığı zor bir sorudur. Kesim II bunu yanıtlar.

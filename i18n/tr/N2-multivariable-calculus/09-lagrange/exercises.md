@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/09-lagrange/exercises.md
-source_hash: "9fd739d6"
+source_hash: "ed19f425"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ $f(x, y) = x^2 + y^2$ ve $g(x, y) = (x - 1)^3 - y^2$ olsun.
 
 ::: exercise exr:lag-lean {level=3 lean=true}
 Mathlib, Lagrange kuralını @exr:lag-degenerate alıştırmasındaki zayıf biçimde ifade eder. Tek bir kısıt için bu `IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt_1d` teoremidir. `f` fonksiyonunun `a` noktasında `{x | g x = g a}` kümesi üzerinde yerel bir ekstremumu olsun ve `f` ile `g` fonksiyonlarının `a` noktasında `f'` ve `g'` türevleri bulunsun. O zaman ikisi birden 0 olmayan `μ` ve `ν` sayıları vardır ve `μ • g' + ν • f' = 0` olur. Burada `f'` ve `g'` gradyan değil, `E` uzayından `ℝ`'ye giden doğrusal dönüşümlerdir; `HasStrictFDerivAt` ise her $C^1$ fonksiyonun sahip olduğu güçlü bir türevlenebilirlik biçimidir. @thm:lagrange-one-constraint teoremindeki biçimi Lean'de ispatlayın: ayrıca `g' ≠ 0` ise bir `c` gerçek sayısı için `f' = c • g'` olur.
+:::
+
+::: lean exr:lag-lean
 :::
 
 ::: exercise exr:lag-second-order {level=3}

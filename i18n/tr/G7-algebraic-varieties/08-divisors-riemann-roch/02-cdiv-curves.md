@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz projektif eğriler ve cisimleri"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/02-cdiv-curves.md
-source_hash: "ccbee528"
+source_hash: "44fbcb54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ reviewed_by: ""
 İndirgenemez, pürüzsüz ve boyutu $1$ olan bir [[projective-variety|projektif varyeteye]] **pürüzsüz projektif eğri** (smooth projective curve) denir.
 :::
 
+::: lean def:cdiv-curve
+:::
+
 Bu bölümde *eğri* sözcüğü ve $C$ harfi, aksini söylemedikçe, pürüzsüz bir projektif eğri anlamına gelir. $\mathbb{P}^1$ doğrusu bir eğridir. @cor:bzt-smooth-irreducible gereğince, derecesi $d \ge 1$ olan pürüzsüz bir $F$ formunun $V(F) \subseteq \mathbb{P}^2$ sıfır kümesi bir eğridir ve ona derecesi $d$ olan *pürüzsüz düzlem eğrisi* deriz. İki olguyu tekrar tekrar kullanırız. $C$'nin, $C$ olmayan kapalı bir alt kümesi, boyutun tanımı gereğince sonludur. $C$ indirgenemez olduğundan, $C$'nin boş olmayan iki açık alt kümesi kesişir.
 
 $p \in C$ olsun. $\mathcal{O}_{C,p}$ yerel halkası, $k(C)$'nin $p$'de regüler olan fonksiyonlarından oluşur. Kesirler cismi $k(C)$, Krull boyutu $1$'dir. $p$ pürüzsüz bir nokta olduğundan $\mathcal{O}_{C,p}$ bir [[regular-local-ring|düzenli yerel halkadır]] (@thm:tspc-cotangent). Boyutu $1$ olan düzenli bir yerel halka bir [[discrete-valuation-ring|ayrık değerleme halkasıdır]] (A7, @prop:rlr-dimension-one). Demek ki $\mathfrak{m}_p$ maksimal idealini üreten bir $t \in \mathcal{O}_{C,p}$ fonksiyonu vardır. Sıfırdan farklı her $f \in k(C)$, yalnız bir $n$ tam sayısı ve $\mathcal{O}_{C,p}$'nin yalnız bir $u$ tersinir elemanıyla $f = t^n u$'dur. $f \in \mathcal{O}_{C,p}$ için bu, A7, @lem:dede-powers lemmasıdır ve genel olarak $f$, böyle iki fonksiyonun bir oranıdır.
 
 ::: definition def:cdiv-order (Bir noktadaki mertebe)
 Bu $n$ sayısına, sıfırdan farklı $f \in k(C)$ fonksiyonu için **bir noktadaki mertebe** (order at a point) denir; burada nokta $p \in C$'dir ve sayı $\operatorname{ord}_p f$ yazılır. $\operatorname{ord}_p 0 = \infty$ koyarız. $\operatorname{ord}_p t = 1$ olan bir $t$ fonksiyonu $p$'de bir [[uniformizer|yerel üreteçtir]]. $n > 0$ ise $p$, $f$'nin mertebesi $n$ olan bir *sıfırıdır*. $n < 0$ ise $p$, $f$'nin mertebesi $-n$ olan bir *kutbudur*.
+:::
+
+::: lean def:cdiv-order
 :::
 
 Mertebe bir [[discrete-valuation|ayrık değerlemedir]], dolayısıyla

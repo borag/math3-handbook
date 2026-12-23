@@ -1,7 +1,7 @@
 ---
 title: Sürekli fonksiyonlar integrallenebilirdir
 source: content/N2-multivariable-calculus/10-multiple-integrals/02-mult-continuous.md
-source_hash: "6766c6cf"
+source_hash: "e3146630"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $f$ ve $g$, $Q$ kutusu üzerinde integrallenebilir olsun ve $c$ bir gerçek say�
 1'den 3'e kadar olan maddelerin ispatları, aralıklar yerine alt kutular alınarak @thm:integral-properties teoremindeki ispatlardır. 4. madde, 2. maddeden ve @chk:mult-boxes içindeki 2. maddeden çıkar. 5. madde için $\varepsilon > 0$ olsun ve $U(f, P') - L(f, P') < \varepsilon$ olan bir $P'$ bölüntüsü seçin. @lem:mult-refinement gereğince $P'$ yerine onun $P$ ile ortak inceltmesini alabiliriz, yani $P'$ bölüntüsünü $P$'nin bir inceltmesi olarak alabiliriz. $P'$ bölüntüsünün, $P$'nin bir $R$ alt kutusu içinde kalan alt kutuları, $R$'nin bir $P'_R$ bölüntüsünü oluşturur ve
 $$ L(f, P') = \sum_R L(f, P'_R) , \qquad U(f, P') = \sum_R U(f, P'_R) . $$
 Her $U(f, P'_R) - L(f, P'_R)$ terimi en az 0'dır ve bu terimlerin toplamı $\varepsilon$'dan küçüktür, bu yüzden her terim $\varepsilon$'dan küçüktür ve $f$, $R$ üzerinde integrallenebilirdir. $\int_Q f$ ve $\sum_R \int_R f$ sayılarının ikisi de $L(f, P')$ ile $U(f, P')$ arasında yer alır, bu yüzden aralarındaki fark $\varepsilon$'dan küçüktür. $\varepsilon$ keyfî olduğundan bu sayılar eşittir.
+:::
+
+::: lean thm:mult-integral-properties
 :::
 
 ::: pitfall pit:mult-bounded-needed

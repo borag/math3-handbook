@@ -1,14 +1,14 @@
 ---
 title: "Cisimlerin diferansiyelleri"
 source: content/G13-schemes/10-smooth-morphisms/04-smo-fields.md
-source_hash: "adad79c6"
+source_hash: "932303a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir noktanın kalan sınıfı cismi, taban cismin sonlu üreteçli bir genişlemesidir ve daha sonra onun diferansiyellerini şemanınkilerle karşılaştırırız. $\Omega_{K/k}$, $K$'nin bağımsız parametrelerinin sayısını ne zaman ölçer? $p$ karakteristiğinde bu dikkat ister: $x^p - t$'nin türevi $0$'dır.
 
-::: proposition prop:smo-fields (Bir cisim genişlemesinin diferansiyelleri)
+::: proposition prop:smo-fields (Bir cisim genişlemesinin diferansiyelleri) {lean="none: the proof is long and is left to a later pass"}
 $K/k$ cisimlerin sonlu üreteçli bir genişlemesi olsun.
 
 1. $K/L$ sonlu ve ayrılabilir olmak üzere $k \subseteq L \subseteq K$ olsun. O zaman $K \otimes_L \Omega_{L/k} \to \Omega_{K/k}$ bir izomorfizmadır. Özel olarak $\Omega_{K/L} = 0$'dır.

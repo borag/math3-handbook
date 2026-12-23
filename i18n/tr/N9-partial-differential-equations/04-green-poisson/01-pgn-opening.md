@@ -1,7 +1,7 @@
 ---
 title: "Bir nokta yük"
 source: content/N9-partial-differential-equations/04-green-poisson/01-pgn-opening.md
-source_hash: "02ed9a2b"
+source_hash: "a96c6cbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir integral alma, $\varphi$'yi bir sabit farkıyla verir. $n \ge 3$ için sabit
 ::: definition def:pgn-phi (Laplace operatörünün temel çözümü)
 $x \in \mathbb{R}^n$, $x \ne 0$ için şunu alın:
 $$ \Phi(x) = -\frac{1}{2\pi} \log |x| \ \ (n = 2) , \qquad \Phi(x) = \frac{1}{n(n - 2)\omega_n} \, |x|^{2 - n} \ \ (n \ge 3) . $$ {#eq:pgn-phi}
+:::
+
+::: lean def:pgn-phi
 :::
 
 $\mathbb{R}^3$'te $\omega_3 = \frac{4\pi}{3}$ ve $\Phi(x) = \frac{1}{4\pi|x|}$'tir. Düzlemde $\Phi$, $|x| > 1$ için negatiftir. Fonksiyon @prop:plp-radial gereğince $x \ne 0$ için harmoniktir. Birinci türevleri şöyledir:
@@ -40,6 +43,9 @@ $f$ yoğunluğuyla yayılmış bir yük, $y$ noktalarındaki küçük $f(y) \, d
 ::: definition def:pgn-newtonian (Newton potansiyeli)
 $f$, $\mathbb{R}^n$ üzerinde sürekli olsun ve bir yuvarın dışında $f = 0$ olsun. $f$'nin **Newton potansiyeli** (Newtonian potential) şudur:
 $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(z) f(x - z) \, dz . $$ {#eq:pgn-newtonian}
+:::
+
+::: lean def:pgn-newtonian
 :::
 
 İntegraller yakınsar, çünkü $\Phi$ yerel integrallenebilirdir, $f$ ise sınırlıdır ve uzakta sıfırdır. $-\Delta u = f$ denklemine **Poisson denklemi** (Poisson's equation) denir.

@@ -1,7 +1,7 @@
 ---
 title: Gerçek projektif düzlemin topolojisi
 source: content/G2-classical-geometry/08-projective-plane/06-rpp-topology.md
-source_hash: "e49abe60"
+source_hash: "c57e486f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bu resimde $z = 0$ doğrusu, karşıt noktaların yapıştırıldığı sınır 
 
 $\mathbb{R}^2$ içinde bir doğru düzlemi iki tarafa ayırır. $\mathbb{RP}^2$ içinde ayırmaz.
 
-::: proposition prop:rpp-line-not-separating (Bir doğru projektif düzlemi ayırmaz)
+::: proposition prop:rpp-line-not-separating (Bir doğru projektif düzlemi ayırmaz) {lean="none: the proof needs paths in the real projective plane, and it is long"}
 $\ell$, $\mathbb{RP}^2$'nin bir doğrusu olsun. $\ell$ üzerinde olmayan herhangi iki nokta, $\mathbb{RP}^2$ içinde $\ell$ ile kesişmeyen bir yolla birleştirilebilir.
 :::
 

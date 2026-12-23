@@ -1,7 +1,7 @@
 ---
 title: "Silintiler ve tek türlü çözmenin sınırları"
 source: content/D5-coding-theory/08-berlekamp-welch/07-bwd-erasures.md
-source_hash: "ea7d79ac"
+source_hash: "7e4b2a0f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $\operatorname{RS}_q[n, k]$'nin bir kod kelimesi gönderilsin, $s$ harf silinsin
 Silinen konumlar olmadan, gönderilen kelime, noktaları geriye kalanlar olan $\operatorname{RS}_q[n - s, k]$'nin bir kod kelimesidir. $n - s \ge k + 2e \ge k$'dir, dolayısıyla bu bir Reed-Solomon kodudur. $n - s$ harfte $e \le (n - s - k)/2$ hata vardır ve @thm:bwd-welch uygulanır.
 :::
 
+::: lean prop:bwd-erasures
+:::
+
 ::: algorithm alg:bwd-erasures (Hatalar ve silintiler)
 1. girdi: noktalar, $k$, bir $y$ kelimesi ve silinen konumların kümesi
 2. silinen konumları noktalardan ve $y$'den çıkarın; $k$'den az harf kaldıysa başarısızlık bildirin
 3. geri kalanlar üzerinde @alg:bwd-welch algoritmasını çalıştırın ve döndürdüğü polinomun $n$ değerini hesaplayın
+:::
+
+::: lean alg:bwd-erasures
 :::
 
 Bu, herhangi bir kod için olan sayımla uyuşur (@prop:chan-erasures). $s = n - k$ için hiçbir hataya izin yoktur ve algoritma $k$ harften interpolasyondur (@fig:bwd-erasures).

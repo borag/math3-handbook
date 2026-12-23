@@ -1,7 +1,7 @@
 ---
 title: "Düz limitler"
 source: content/G13-schemes/11-flat-morphisms/06-flm-limits.md
-source_hash: "bff5ce9c"
+source_hash: "d7a2fe95"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ne yapacağımızı düzlük söyler. @prop:flm-curve gereğince, yapabildiğimi
 
 ## Varlık ve biriciklik
 
-::: theorem thm:flm-limit (Düz limitler vardır ve biriciktir)
+::: theorem thm:flm-limit (Düz limitler vardır ve biriciktir) {lean="none: the proof is long and is left to a later pass"}
 $C$, boyutu $1$ olan düzenli bir Noether tamlık şeması, $o \in C$ bir kapalı nokta ve $C^\ast = C \setminus \{o\}$ olsun. $X$, $C$ üzerinde bir şema ve $Z^\ast$, $X^\ast = X \times_C C^\ast$'ın, $C^\ast$ üzerinde düz olan bir kapalı alt şeması olsun. O zaman $X$'in, $C$ üzerinde düz olan ve $Z \cap X^\ast = Z^\ast$'ı sağlayan yalnız bir $Z$ kapalı alt şeması vardır.
 :::
 
@@ -34,13 +34,13 @@ $A$ halkası bir Dedekind bölgesidir, dolayısıyla düz olmak burulmasız olma
 
 @eq:flm-closure-ideal gereğince bir fonksiyon, $Z^\ast$ üzerinde $0$ olduğunda $Z$'nin idealindedir. $C^\ast \to C$ kuazi kompakt olduğundan $Z^\ast \to X$ morfizması kuazi kompakttır. Demek ki $Z$ onun şema anlamında görüntüsüdür (@prop:fpr-image) ve $Z$'nin noktalarının kümesi $Z^\ast$'ın $X$'teki kapanışıdır.
 
-::: definition def:flm-limit (Düz limit)
+::: definition def:flm-limit (Düz limit) {lean="none: the definition is left to a later pass, with the results that use it"}
 Teoremin durumunda, $Z$'nin $o$ üzerindeki $Z_o \subseteq X_o$ lifine $Z^\ast$'ın $o$'daki **düz limit**i (flat limit) denir.
 :::
 
 Düz limitin ideali $J^{\mathrm{c}}$'nin $R/\pi R$'deki görüntüsüdür. Projektif uzay için homojen ideallerle çalışabiliriz.
 
-::: corollary cor:flm-limit-ideal (Projektif uzayda bir limitin ideali)
+::: corollary cor:flm-limit-ideal (Projektif uzayda bir limitin ideali) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $C = \operatorname{Spec} A$ olsun, $o$, $(\pi)$ idealiyle verilsin ve $Z^\ast \subseteq \mathbb{P}^n_{A_\pi}$, $A_\pi$ üzerinde düz olsun ve $A[x_0, \dots, x_n]$'nin bir homojen $I$ idealiyle tanımlansın. Şunu koyun:
 $$ J = (I : \pi^\infty) = \{ F \in A[x_0, \dots, x_n] : \pi^NF \in I \text{, şu üslerden biri için: } N \ge 0 \} . $$ {#eq:flm-saturation}
 O zaman $J$, $\mathbb{P}^n_A$'nın teoremdeki $Z$ kapalı alt şemasını tanımlar. Düz limiti $J$'nin $\kappa(o)[x_0, \dots, x_n]$'deki $J_o$ görüntüsü tanımlar.

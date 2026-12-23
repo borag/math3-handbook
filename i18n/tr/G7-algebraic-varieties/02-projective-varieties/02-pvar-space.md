@@ -1,7 +1,7 @@
 ---
 title: "n boyutlu projektif uzay"
 source: content/G7-algebraic-varieties/02-projective-varieties/02-pvar-space.md
-source_hash: "04ff9562"
+source_hash: "9f04546a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısım 1'deki $0$'dan geçen doğrular her boyutta ve her cisim üzerinde anlam
 
 ::: definition def:pvar-space (Projektif uzay)
 $k^{n + 1}$'in bir boyutlu alt uzaylarının $\mathbb{P}^n$ kümesine $k$ üzerinde **$n$ boyutlu projektif uzay** (projective n-space) denir. $k^{n + 1}$'deki $a = (a_0, \dots, a_n) \ne 0$ için, $a$'nın gerdiği doğruyu $[a]$ ya da $[a_0 : \dots : a_n]$ ile yazarız. $a_0, \dots, a_n$ sayıları $[a]$ noktasının homojen koordinatlarıdır.
+:::
+
+::: lean def:pvar-space
 :::
 
 Demek ki bir noktanın birçok koordinat vektörü vardır. Tanım gereğince
@@ -26,6 +29,9 @@ Bir $i$ indisini sabit tutun. $a_i \ne 0$ ise ona bölün. O zaman $[a]$ noktas�
 $i = 0, \dots, n$ için, $a_i \ne 0$ olan $[a] \in \mathbb{P}^n$ noktalarının $U_i$ kümesine **standart afin parça** (standard affine piece) denir.
 $$ \varphi_i : U_i \to \mathbb{A}^n , \qquad [a_0 : \dots : a_n] \longmapsto \left( \frac{a_0}{a_i}, \dots, \frac{a_{i - 1}}{a_i}, \frac{a_{i + 1}}{a_i}, \dots, \frac{a_n}{a_i} \right) , $$
 dönüşümü bir birebir eşlemedir. Tersi, $i$ yerine $1$ sayısını koyar.
+:::
+
+::: lean def:pvar-piece
 :::
 
 Her noktanın sıfırdan farklı en az bir koordinatı vardır, dolayısıyla $\mathbb{P}^n = U_0 \cup \dots \cup U_n$'dir. Tek bir parça neyi kaçırır? $a_i = 0$ olan noktaları. Bunlar, $n$ boyutlu bir uzayda $0$'dan geçen doğrulardır, dolayısıyla $\mathbb{P}^{n - 1}$'in bir kopyasını oluştururlar. Başka bir şey söylemedikçe $\mathbb{A}^n$'yi $U_0$ ile şöyle özdeşleştiririz:

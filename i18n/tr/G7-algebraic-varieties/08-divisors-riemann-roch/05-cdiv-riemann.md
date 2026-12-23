@@ -1,7 +1,7 @@
 ---
 title: "Riemann teoremi"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/05-cdiv-riemann.md
-source_hash: "d8001bb6"
+source_hash: "a2ac5eae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Sağ taraf $m$'ye bağlı değildir. Ona $c$ deriz. Kural 3 gereğince $s(mP) \l
 
 ::: definition def:cdiv-genus (Cins)
 @thm:cdiv-riemann içindeki $g$ sayısına $C$ **pürüzsüz projektif eğrinin cinsi** (genus of a smooth projective curve) denir. $g(C)$ de yazarız.
+:::
+
+::: lean def:cdiv-genus
 :::
 
 Demek ki cins, büyük dereceli bölenler için, eğrinin doğruya göre yitirdiği boyutların sayısıdır. $k$ üzerindeki $k(C)$ cismiyle tanımlıdır, çünkü noktalar ve mertebeler öyledir (@prop:cdiv-points). İzomorf eğrilerin cinsi aynıdır. Ne koordinatlar ne de topoloji kullanılır.

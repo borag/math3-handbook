@@ -1,7 +1,7 @@
 ---
 title: "Noktalar"
 source: content/G13-schemes/03-schemes-and-gluing/03-schm-points.md
-source_hash: "7c2edecb"
+source_hash: "85561527"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 G7'de bir nokta, bir fonksiyonun $k$'de bir değer aldığı yerdir. Bir şemada $f(x)$ değeri, $x$'e bağlı olan $\kappa(x)$ kalan sınıfı cismindedir. Bunu, tek noktalı $\operatorname{Spec}\kappa(x)$ şemasından çıkan bir morfizmaya dönüştürüyoruz. $\mathcal{O}_{X,x}$ yerel halkası ikinci ve daha büyük bir test şeması verir.
 
-::: proposition prop:schm-points (Bir noktanın iki kanonik dönüşümü)
+::: proposition prop:schm-points (Bir noktanın iki kanonik dönüşümü) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema ve $x \in X$ olsun. $U = \operatorname{Spec} A$, $x$'i içeren bir afin açık küme ve $\mathfrak{p} \subseteq A$, $x$'in asal ideali olsun.
 
 1. $A \to A_{\mathfrak{p}} = \mathcal{O}_{X,x}$ homomorfizması bir $j_x : \operatorname{Spec}\mathcal{O}_{X,x} \to X$ morfizması verir. Bu morfizma $U$'ya bağlı değildir. $x \in \overline{\{y\}}$ olan $y \in X$ noktalarının, alt küme topolojisiyle alınan kümesinin üzerine bir homeomorfizmadır ve saplar üzerinde bir izomorfizmadır.

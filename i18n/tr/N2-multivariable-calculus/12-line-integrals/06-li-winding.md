@@ -1,7 +1,7 @@
 ---
 title: Açı alanı ve dolanım sayısı
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "98002096"
+source_hash: "272d7257"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $\mathbf{p} \in \mathbb{R}^2$ noktası için, $\mathbf{A}_{\mathbf{p}}(\mathbf{x
 ::: definition def:winding-number (Dolanım sayısı)
 $\boldsymbol{\gamma}$, $\mathbb{R}^2$ içinde kapalı ve parçalı pürüzsüz bir eğri olsun, $\mathbf{p}$ de izi üzerinde olmayan bir nokta olsun. $\boldsymbol{\gamma}$ eğrisinin $\mathbf{p}$ etrafındaki **dolanım sayısı** (winding number) şudur:
 $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \mathbf{A}_{\mathbf{p}} \cdot d\mathbf{r} = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma}} \frac{-(y - p_2) \, dx + (x - p_1) \, dy}{(x - p_1)^2 + (y - p_2)^2} . $$ {#eq:li-winding}
+:::
+
+::: lean def:winding-number
 :::
 
 @eq:li-angle-circle gereğince, $\mathbf{p}$ merkezli bir çember saat yönünün tersine bir kez dolaşıldığında $\mathbf{p}$ etrafında dolanım sayısı 1 olur. $n$ kez dolaşılırsa dolanım sayısı $n$ olur. Saat yönünde dolaşılırsa, @thm:line-integral-reparametrization gereğince $-1$ olur. @fig:li-winding-number, üç farklı dolanım sayısı olan bir eğriyi gösteriyor.

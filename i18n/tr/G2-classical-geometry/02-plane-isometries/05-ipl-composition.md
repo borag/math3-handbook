@@ -1,14 +1,14 @@
 ---
 title: Bileşke ve eşleme
 source: content/G2-classical-geometry/02-plane-isometries/05-ipl-composition.md
-source_hash: "4043a1b2"
+source_hash: "e5afd1ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @prop:ipl-two-reflections içindeki serbestlik, izometrilerin çarpımlarını doğrularla oynanan bir oyuna dönüştürür. İlk örnek, farklı noktalar etrafındaki iki dönmenin çarpımıdır.
 
-::: proposition prop:ipl-rotation-product (İki dönmenin çarpımı)
+::: proposition prop:ipl-rotation-product (İki dönmenin çarpımı) {lean="none: the proof is long and is left to a later pass"}
 $P \ne Q$ olsun ve $\alpha$ ile $\beta$, $0$ ile $2\pi$ arasında ve ikisinden de farklı açılar olsun.
 
 1. $\alpha + \beta$ sayısı $2\pi$ değilse, $\rho_{Q, \beta} \rho_{P, \alpha}$ bir $R$ noktası etrafında $\alpha + \beta$ kadar dönmedir. $\alpha + \beta < 2\pi$ ise $R$, $P$ ve $Q$ köşelerindeki açıları $\alpha/2$ ve $\beta/2$ olan bir $PQR$ üçgeninin üçüncü köşesidir.
@@ -27,7 +27,7 @@ $m$ ve $n$ doğruları, @fig:ipl-rotations içindeki resimde olduğu gibi $\ell$
 
 Şimdi eşleme yapalım. Bir grupta $h$'nin $g$ ile eşleniği $g h g^{-1}$'dir. İzometriler için bu, $h$'nin $g$ üzerinden görülmüş hâlidir: $h$'nin $P$'de yaptığını $g(P)$'de yapar.
 
-::: proposition prop:ipl-conjugation (İzometrilerin eşlenikleri)
+::: proposition prop:ipl-conjugation (İzometrilerin eşlenikleri) {lean="none: this library has not stated it yet"}
 $g(x) = Ax + b$ bir izometri olsun.
 
 1. $g \tau_{\mathbf{v}} g^{-1} = \tau_{A\mathbf{v}}$.
@@ -51,7 +51,7 @@ $g(x) = Ax + b$ bir izometri olsun.
 Şimdi $E(2)$'nin sonlu alt gruplarını bulalım. Bir çiçek ya da bir binanın planı gibi sınırlı bir şeklin simetri grubu hiç öteleme içermez ve çoğu zaman sonludur. Her nokta, sonlu sayıda noktanın ağırlık merkezidir ve izometriler ağırlık merkezlerini korur, çünkü afindirler: toplamı $1$ olan $\lambda_i$ ağırlıkları için
 $$g\Big(\sum_i \lambda_i x_i\Big) = A \sum_i \lambda_i x_i + b = \sum_i \lambda_i (A x_i + b) = \sum_i \lambda_i\, g(x_i).$$
 
-::: theorem thm:ipl-leonardo (İzometrilerin sonlu grupları)
+::: theorem thm:ipl-leonardo (İzometrilerin sonlu grupları) {lean="none: the proof is long and is left to a later pass"}
 $G$, $E(2)$'nin $n$ elemanlı sonlu bir alt grubu olsun. O zaman $G$'nin bütün elemanları bir $c$ noktasını sabit bırakır ve şunlardan biri geçerlidir:
 
 1. $G$, $c$ etrafında $2\pi/n$'nin katları kadar dönmelerden oluşan devirli gruptur;

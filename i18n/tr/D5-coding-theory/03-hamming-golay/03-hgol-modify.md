@@ -1,7 +1,7 @@
 ---
 title: "Eski kodlardan yeni kodlar"
 source: content/D5-coding-theory/03-hamming-golay/03-hgol-modify.md
-source_hash: "42243b74"
+source_hash: "91f9e65b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,14 +15,23 @@ Bir $C \subseteq \mathbb{F}_q^n$ doğrusal kodunun **genişletilmiş kod**u (ext
 $$ \widehat{C} = \{ (c_1, \dots, c_n, c_{n+1}) : c \in C, \ c_1 + \dots + c_n + c_{n+1} = 0 \} . $$
 :::
 
+::: lean def:hgol-extended
+:::
+
 Yeni harf $c_{n+1} = -(c_1 + \dots + c_n)$'dir. $q = 2$ için bu, $c$'nin parite bitidir.
 
 ::: definition def:hgol-punctured (Delinmiş kod)
 $n \ge 2$ ve $1 \le i \le n$ olsun. $C$'nin $i$ konumundaki **delinmiş kod**u (punctured code), $C$'nin, $i$ konumundaki harfi silinmiş kod kelimelerinden oluşur.
 :::
 
+::: lean def:hgol-punctured
+:::
+
 ::: definition def:hgol-shortened (Kısaltılmış kod)
 $n \ge 2$ ve $1 \le i \le n$ olsun. $C$'nin $i$ konumundaki **kısaltılmış kod**u (shortened code), $c_i = 0$ olan $c \in C$ kod kelimelerinin, $i$ konumundaki harfi silinmiş hâllerinden oluşur.
+:::
+
+::: lean def:hgol-shortened
 :::
 
 Üç kod da doğrusaldır. $n + 1$ konumunda delmek, genişletmeyi geri alır. @fig:hgol-modify, işlemleri bir üreteç matrisi üzerinde gösterir.
@@ -65,6 +74,9 @@ $C$, $k \ge 1$ olan bir ikili $[n, k, d]$ kodu olsun. $\widehat{C}$'nin bütün 
 
 ::: proof
 $\widehat{C}$'nin bir kelimesinin harflerinin toplamı $\mathbb{F}_2$'de 0'dır, dolayısıyla 1'lerin sayısı çift sayıdır. Demek ki $\widehat{d}$ çift sayıdır. @prop:hgol-modify gereğince $d$ ya da $d + 1$'dir ve ikisinden çift sayı olanıdır.
+:::
+
+::: lean prop:hgol-extend-odd
 :::
 
 $d$ tek sayı olmak üzere bir $[n, k, d]$ kodu ile bir $[n + 1, k, d + 1]$ kodu aynı $(d - 1)/2$ sayıda hatayı düzeltir. Uzun olan ayrıca her durumda $(d + 1)/2$ hatayı saptar. Genişletilmiş Hamming kodunda bir hata, kelimedeki 1'lerin sayısını tek sayı yapar; iki hata ise bu sayıyı, sıfırdan farklı bir sendromla birlikte, çift sayı yapar. Demek ki bir çözücü bir hatayı her zaman düzeltebilir ve iki hatayı her zaman bildirebilir; mükemmel kod bunu yapamaz (@pit:hgol-two-errors).

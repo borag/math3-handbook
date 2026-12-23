@@ -1,7 +1,7 @@
 ---
 title: Kritik noktalar
 source: content/N2-multivariable-calculus/07-extrema/01-ext-critical.md
-source_hash: "035ce7aa"
+source_hash: "6ac7c12e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Teorem, yerel ekstremumlar için kısa bir aday listesi verir. N1'deki gibi bu n
 
 ::: definition def:critical-point (Kritik nokta)
 $U \subseteq \mathbb{R}^n$ açık bir küme olsun ve $f \colon U \to \mathbb{R}$ fonksiyonu $\mathbf{a} \in U$ noktasında türevlenebilir olsun. $\nabla f(\mathbf{a}) = \mathbf{0}$ ise $\mathbf{a}$ noktasına $f$ fonksiyonunun bir **kritik nokta**sı (critical point) denir. O zaman $f(\mathbf{a})$ değerine $f$ fonksiyonunun bir kritik değeri denir.
+:::
+
+::: lean def:critical-point
 :::
 
 Kritik noktaları bulmak için $n$ bilinmeyenli $n$ denklemden oluşan $\partial_1 f = 0, \dots, \partial_n f = 0$ sistemini çözersiniz. Sistem çoğu zaman doğrusal değildir ve genel bir yöntem yoktur. Yapabildiğiniz yerde çarpanlara ayırın ve bir denklemi kullanarak diğerlerinden bir bilinmeyeni yok edin.

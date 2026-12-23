@@ -1,7 +1,7 @@
 ---
 title: "Eğimi taşıyan karakteristikler"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/02-phj-characteristics.md
-source_hash: "8e9f12a3"
+source_hash: "e5a25307"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \frac{d}{ds} F(p, z, x) = D_pF \cdot (-D_xF - pF_z) + F_z \, p \cdot D_pF + D
 
 ::: definition def:phj-strip (Karakteristik şerit)
 @eq:phj-system sisteminin $F(p(s), z(s), x(s)) = 0$ olan bir $(x(s), z(s), p(s))$ çözümüne @eq:phj-general denkleminin bir **karakteristik şerit**i (characteristic strip) denir.
+:::
+
+::: lean def:phj-strip
 :::
 
 $(x(s), z(s))$ noktası $\mathbb{R}^{n+1}$'de bir eğri boyunca ilerler ve $p(s)$, bu noktadan geçen küçük bir düzlem parçasının eğimidir. $z' = p \cdot x'$ denklemi, eğrinin bu düzlemlere teğet olduğunu söyler. Demek ki parçalar, @fig:phj-strip içindeki resimde olduğu gibi, bir yüzeyin dar bir şeridi olacak biçimde birbirine uyar.

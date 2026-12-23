@@ -1,7 +1,7 @@
 ---
 title: "Ortonormal tabanlar"
 source: content/N7-functional-analysis/02-hilbert-spaces/05-hilb-orthonormal.md
-source_hash: "6eeaf337"
+source_hash: "4ad3919e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Demek ki $\langle e_i, x \rangle$ sayılarının en çok sayılabilir sayıda ol
 Her sonlu $F \subseteq I$ kümesi için $(e_i)_{i \in F}$ listesi ortonormaldir ve @prop:cip-bessel, $\sum_{i \in F} |\langle e_i, x \rangle|^2 \le \lVert x \rVert^2$ verir. @prop:cip-bessel ispatı gerçek skalerler için de geçerlidir. $F$ üzerinden supremum alın.
 :::
 
+::: lean prop:hilb-bessel
+:::
+
 Şimdi bir Hilbert uzayında $\sum c_k e_k$ serisinin toplamını inceliyoruz.
 
 ::: lemma lem:hilb-series (Ortogonal seriler)
@@ -36,12 +39,18 @@ $S_n = \sum_{k \le n} c_k e_k$ olsun. Pisagor teoremi gereğince $m < n$ için $
 $s$ ve $s'$, serinin iki farklı sıradaki toplamları olsun. İç çarpımın sürekliliği gereğince her $j$ için $\langle e_j, s \rangle = c_j = \langle e_j, s' \rangle$ olur. Demek ki her $j$ için $s - s' \perp e_j$ olur. $s$ ve $s'$ ikisi de $e_k$'lerin sonlu bileşimlerinin limitidir, dolayısıyla süreklilik gereğince $\langle s - s', s \rangle = \langle s - s', s' \rangle = 0$ olur. Böylece $\lVert s - s' \rVert^2 = \langle s - s', s \rangle - \langle s - s', s' \rangle = 0$ olur.
 :::
 
+::: lean lem:hilb-series
+:::
+
 Demek ki bir $(e_i)_{i \in I}$ ailesi ve $\sum_{i \in I} |c_i|^2 < \infty$ için, sıfırdan farklı sayılabilir sayıdaki $c_i$ üzerinden alınan $\sum_{i \in I} c_i e_i$ toplamının bir anlamı vardır.
 
 ## Tam ortonormal sistemler
 
 ::: definition def:hilb-complete-system (Tam ortonormal sistem)
 Bir $H$ Hilbert uzayındaki ortonormal bir $(e_i)_{i \in I}$ ailesi için, her $e_i$'ye ortogonal olan tek vektör $0$ ise bu aileye **tam ortonormal sistem** (complete orthonormal system) denir.
+:::
+
+::: lean def:hilb-complete-system
 :::
 
 @prop:hilb-perp-perp gereğince aile, ancak ve ancak $e_i$'lerin sonlu bileşimleri $H$ içinde yoğun ise tamdır. Öteki adları ortonormal taban ve Hilbert tabanıdır; oysa vektörlerin çoğu, $e_i$'lerin sonsuz toplamlarıdır. $\ell^2$ içinde birim vektörler bir tam ortonormal sistem oluşturur: her $k$ için $\langle e_k, x \rangle = x_k = 0$ ise $x = 0$ olur. $e_2, e_3, \ldots$ ailesi tam değildir, çünkü $e_1$ ona ortogonaldir.
@@ -61,6 +70,9 @@ $(e_i)_{i \in I}$, bir $H$ Hilbert uzayında ortonormal bir aile olsun. Aşağı
 2'yi varsayalım. $S_n$ ve $T_n$, $x$ ve $y$'nin serilerinin, ikisinin de sıfırdan farklı katsayılarını içeren aynı büyüyen sonlu indis kümeleri üzerinden kısmi toplamları olsun. O zaman $\langle S_n, T_n \rangle$, $\overline{\langle e_i, x \rangle} \langle e_i, y \rangle$ çarpımlarının sonlu bir toplamıdır ve $\langle x, y \rangle$'ye yakınsar. Bu, 4'tür. İfade 3, $y = x$ alınmış 4'tür. Son olarak 3'ü varsayalım ve $x$ her $e_i$'ye ortogonal olsun. O zaman $\lVert x \rVert^2 = 0$ olur, dolayısıyla aile tamdır.
 :::
 
+::: lean thm:hilb-parseval
+:::
+
 Madde 3'teki eşitliğe ve onun madde 4'teki biçimine **Parseval özdeşliği** (Parseval's identity) denir. Madde 2, $x$'in A1'deki $\langle e_i, x \rangle$ Fourier katsayılarıyla açılımıdır.
 
 Tam bir aile için teorem ve @lem:hilb-series birlikte, $x \mapsto (\langle e_i, x \rangle)_{i \in I}$ dönüşümünün $H$'den $\ell^2(I)$ üzerine doğrusal ve birebir örten bir dönüşüm olduğunu söyler; burada $\ell^2(I)$, $\sum |c_i|^2 < \infty$ olan $(c_i)_{i \in I}$ ailelerinin uzayıdır. Madde 4 gereğince bu dönüşüm iç çarpımları korur. Böyle bir dönüşüme, A2'deki gibi, üniter denir.
@@ -73,6 +85,9 @@ Bir $H$ Hilbert uzayındaki her ortonormal aile, bir tam ortonormal sistemin par
 
 ::: proof
 $\mathcal{E}$, $H$ içinde ortonormal bir küme olsun. $\mathcal{E}$'yi içeren ortonormal kümeleri kapsama ile sıralayın. Böyle kümelerden oluşan bir zincirin birleşimi ortonormaldir, çünkü birleşimin herhangi iki vektörü zincirin tek bir kümesinde birlikte bulunur. Zorn lemması gereğince (@thm:fld-zorn) maksimal bir ortonormal $\mathcal{B} \supseteq \mathcal{E}$ kümesi vardır. Bir $x \ne 0$ vektörü $\mathcal{B}$'nin tamamına ortogonal olsaydı $\mathcal{B} \cup \{ x / \lVert x \rVert \}$ daha büyük bir ortonormal küme olurdu. Demek ki $\mathcal{B}$ tamdır. $H \ne \{0\}$ için, bir $x \ne 0$ alıp $\mathcal{E} = \{ x / \lVert x \rVert \}$ ile başlayın.
+:::
+
+::: lean prop:hilb-zorn
 :::
 
 İspat bir formül vermez. Uygulamada tam bir sistem Gram-Schmidt yönteminden gelir. $x_1, x_2, \ldots$, sonlu bileşimleri $H$ içinde yoğun olan doğrusal bağımsız vektörler olsun. Gram-Schmidt yöntemi (@alg:cip-gram-schmidt), her $n$ için $\operatorname{span}\{e_1, \dots, e_n\} = \operatorname{span}\{x_1, \dots, x_n\}$ olan ortonormal bir $(e_n)$ dizisi verir. Demek ki $e_n$'lerin sonlu bileşimleri yoğundur ve $(e_n)$ tamdır.
@@ -120,6 +135,9 @@ $n \ge 0$ için $q_n = v_n / \lVert v_n \rVert$ fonksiyonları $L^2[-1, 1]$ uzay
 $v_n$'ler ortogonaldir, dolayısıyla $q_n$'ler ortonormaldir. $q_0, \dots, q_n$ fonksiyonlarının germesi $1, x, \dots, x^n$ fonksiyonlarının germesidir, dolayısıyla $q_n$'lerin sonlu bileşimleri polinomlardır. $f \in L^2[-1, 1]$ ve $\varepsilon > 0$ olsun. @thm:lsp-dense gereğince $[-1, 1]$ üzerinde $\lVert f - g \rVert_2 < \varepsilon$ olan sürekli bir $g$ vardır. $\mathbb{R}$ içinde kompakt destekli bir $g$ alın ve onu $[-1, 1]$ aralığına kısıtlayın. Weierstrass teoremi gereğince (@thm:sw-weierstrass) $[-1, 1]$ üzerinde $|g - p| < \varepsilon$ olan bir $p$ polinomu vardır, dolayısıyla $\lVert g - p \rVert_2 \le \sqrt2 \, \varepsilon$ olur. Demek ki polinomlar yoğundur ve sistem tamdır.
 :::
 
+::: lean prop:hilb-legendre
+:::
+
 $P_n$'lerin normları gereğince $q_n = \sqrt{(2n + 1)/2} \, P_n$ olur.
 
 ::: example ex:hilb-legendre-abs ($|x|$ fonksiyonunun Legendre serisi)
@@ -144,6 +162,9 @@ Sayılabilir yoğun bir alt kümesi olan (@def:mtop-separable) bir Hilbert uzay�
 
 ::: theorem thm:hilb-separable (Ayrılabilir Hilbert uzayları)
 $H$ bir Hilbert uzayı olsun. O zaman $H$, ancak ve ancak sayılabilir bir tam ortonormal sistemi varsa ayrılabilirdir. Bu durumda $H$'den bir $n$ için $\mathbb{K}^n$ üzerine ya da $\ell^2$ üzerine üniter bir dönüşüm vardır.
+:::
+
+::: lean thm:hilb-separable
 :::
 
 İspatı @exr:hilb-separable verir. Bir yön, Gram-Schmidt yöntemini yoğun bir diziye uygular. Öteki yön, $e_k$'lerin rasyonel katsayılı sonlu bileşimlerini kullanır.

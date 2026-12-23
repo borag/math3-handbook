@@ -1,7 +1,7 @@
 ---
 title: "Green fonksiyonu"
 source: content/G6-riemann-surfaces/09-uniformization/04-unfm-green.md
-source_hash: "744f1016"
+source_hash: "8a299b3f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $X$ bir Riemann yüzeyi, $p \in X$ ve $z$, $z(p) = 0$ olan bir harita olsun. $X 
 
 ::: definition def:unfm-green (Green fonksiyonu)
 Bir $X$ **Riemann yüzeyinin Green fonksiyonu** (Green's function of a Riemann surface), $p$ kutbuyla, $X \setminus \{ p \}$ üzerinde $p$'de logaritmik kutbu olan en küçük pozitif harmonik fonksiyondur ve $G_p$ ile gösterilir. Yani $G_p > 0$'dır ve $X \setminus \{ p \}$ üzerinde $p$'de logaritmik kutbu olan her pozitif $h$ harmonik fonksiyonu için $G_p \leq h$'dir.
+:::
+
+::: lean def:unfm-green
 :::
 
 Böyle en çok bir fonksiyon vardır ve hiç olmayabilir. Tanım gereğince biholomorf bir $F \colon X \to Y$ dönüşümü bir Green fonksiyonunu ötekine taşır: $G_{F(p)} \circ F = G_p$.

@@ -1,7 +1,7 @@
 ---
 title: "$C^*$-cebirleri"
 source: content/N7-functional-analysis/11-banach-algebras/05-gelf-c-star.md
-source_hash: "099c2e3e"
+source_hash: "d4db8398"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Birimli bir $A$ Banach cebiri üzerinde bir involüsyon, $A$'dan kendisine, büt
 $$ (a + b)^* = a^* + b^* , \quad (z a)^* = \overline{z} \, a^* , \quad (a b)^* = b^* a^* , \quad a^{**} = a $$
 Birimli ve her $a$ için $\lVert a^* \rVert = \lVert a \rVert$ olan bir involüsyonu bulunan bir Banach cebirine **Banach \*-cebiri** (Banach \*-algebra) denir. Aşağıdaki eşitliği sağlayan bir Banach \*-cebirine **C\*-cebiri** (C\*-algebra) denir:
 $$ \lVert a^* a \rVert = \lVert a \rVert^2 \qquad (a \in A) . $$ {#eq:gelf-c-star}
+:::
+
+::: lean def:gelf-c-star
 :::
 
 Bir $a$ elemanı $a^* = a$ ise öz-eşlenik, $a^* a = a a^*$ ise normal, $a^* a = a a^* = 1$ ise üniterdir. $1^*$ bir birim olduğundan birim öz-eşleniktir: $1^* a = (a^* 1)^* = a$ ve aynı biçimde $a 1^* = a$ olur. Her $a$, aşağıdaki öz-eşlenik elemanlarla $a = h + i k$'dir:
@@ -49,6 +52,9 @@ $$ \lVert a^{2^k} \rVert^2 = \lVert (a^* a)^{2^k} \rVert = \lVert a^* a \rVert^{
 $n = 2^k$ boyunca @prop:gelf-radius, $r(a) = \lVert a \rVert$ verir.
 :::
 
+::: lean prop:gelf-self-adjoint-real
+:::
+
 Madde 2, bir C*-cebirinin normunun, cebiri tarafından belirlendiğini gösterir: $\lVert a \rVert^2 = \lVert a^* a \rVert = r(a^* a)$'dır ve spektral yarıçap yalnızca çarpımları ve tersleri kullanır.
 
 ## Karmaşık fonksiyonlar için Stone-Weierstrass
@@ -61,6 +67,9 @@ $K$ kompakt bir Hausdorff uzayı olsun ve $\mathcal{B}$, karmaşık $C(K)$'nin, 
 
 ::: proof
 $\mathcal{B}_{\mathbb{R}}$, $\mathcal{B}$'deki gerçek fonksiyonların kümesi olsun. Bu, gerçek $C(K)$'nin gerçek bir alt cebiridir ve gerçek sabitleri içerir. $f \in \mathcal{B}$ için $\operatorname{Re} f = \frac12 (f + \overline{f})$ ve $\operatorname{Im} f = \operatorname{Re}(- i f)$, $\mathcal{B}_{\mathbb{R}}$'dedir. $f(s) \ne f(t)$ ise $\operatorname{Re} f$ ya da $\operatorname{Im} f$, $s$ ve $t$'de farklı değerler alır. Demek ki $\mathcal{B}_{\mathbb{R}}$ noktaları ayırır ve @thm:wtop-de-branges gereğince gerçek $C(K)$ içinde yoğundur. $g \in C(K)$ ve $\varepsilon > 0$ olsun. $\lVert \operatorname{Re} g - u \rVert_\infty < \varepsilon$ ve $\lVert \operatorname{Im} g - v \rVert_\infty < \varepsilon$ olan $u, v \in \mathcal{B}_{\mathbb{R}}$ alın. O zaman $u + i v \in \mathcal{B}$ ve $\lVert g - (u + i v) \rVert_\infty < 2 \varepsilon$ olur.
+:::
+
+::: lean lem:gelf-complex-sw
 :::
 
 Lemma, öz-eşleniklik olmadan bozulur. Disk cebiri sabitleri içerir ve $u(z) = z$'yi içerdiğinden $\overline{\mathbb{D}}$'nin noktalarını ayırır. Kapalıdır ve $C(\overline{\mathbb{D}})$'nin tamamı değildir (@exr:gelf-not-dense alıştırmasındaki yöntemin aynısıyla).
@@ -77,6 +86,9 @@ $A$, birimli değişmeli bir C*-cebiri olsun. O zaman $a \mapsto \hat{a}$ Gelfan
 Önce, her $\varphi$ karakteri için $\varphi(a^*) = \overline{\varphi(a)}$ olur. $h, k$ öz-eşlenik olmak üzere $a = h + i k$ yazın. @lem:gelf-character-norm ve @prop:gelf-self-adjoint-real önermesinin 1. maddesi gereğince $\varphi(h) \in \sigma(h) \subseteq \mathbb{R}$'dir ve $\varphi(k)$ da gerçektir. Demek ki $\varphi(a^*) = \varphi(h - i k) = \varphi(h) - i \varphi(k) = \overline{\varphi(a)}$ olur. Bu, $\widehat{a^*} = \overline{\hat{a}}$ demektir.
 
 $A$ değişmeli olduğundan $A$'nın her elemanı normaldir. @thm:gelf-transform teoreminin 3. maddesi ve @prop:gelf-self-adjoint-real önermesinin 2. maddesi gereğince $\lVert \hat{a} \rVert_\infty = r(a) = \lVert a \rVert$ olur. Demek ki dönüşüm normu korur ve birebirdir. $\mathcal{B}$ görüntü kümesi tamdır, dolayısıyla $C(\Delta(A))$ içinde kapalıdır. @thm:gelf-transform teoreminin 1. maddesi ve ilk adım gereğince $\mathcal{B}$, sabitleri içeren öz-eşlenik bir alt cebirdir. Noktaları ayırır: $\varphi \ne \psi$ ise bir $a$ için $\hat{a}(\varphi) = \varphi(a) \ne \psi(a) = \hat{a}(\psi)$ olur. @lem:gelf-complex-sw gereğince $\mathcal{B}$ yoğundur, dolayısıyla $\mathcal{B} = C(\Delta(A))$ olur.
+:::
+
+::: lean thm:gelf-naimark
 :::
 
 Teorem, örnek 3'ün karşıtını verir. Birimli her değişmeli C*-cebiri, kompakt bir $K$ Hausdorff uzayı için $C(K)$'dir ve @prop:gelf-ck-characters gereğince $K = \Delta(A)$ cebir tarafından belirlenir.

@@ -2,7 +2,7 @@
 title: "Düzenli halkalar"
 label: sec:rlr-regular-rings
 source: content/A7-commutative-algebra/11-regular-local-rings/08-rlr-regular-rings.md
-source_hash: "23a87587"
+source_hash: "b55b7f55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 
 ::: definition def:rlr-regular-ring (Düzenli halka)
 Bir $A$ Noether halkasına, $A$'nın her $\mathfrak{p}$ asal ideali için $A_{\mathfrak{p}}$ düzenli bir yerel halka ise **düzenli halka** (regular ring) denir.
+:::
+
+::: lean def:rlr-regular-ring
 :::
 
 Tanım yalnızca maksimal olanları değil, bütün asalları sorar. Boyutu $1$ olan bir halka için fark küçüktür. $A$, boyutu $1$ olan bir Noether bölgesi olsun. $0$'daki yerelleştirmesi bir cisimdir ve bu düzenlidir. @prop:rlr-dimension-one gereğince maksimal ideallerdeki yerelleştirmeler ancak ve ancak DVR iseler düzenlidir. Demek ki $A$ ancak ve ancak bu yerelleştirmelerin hepsi DVR ise düzenlidir. Kısım 10.4 böyle bir halkaya Dedekind bölgesi der (@prop:dede-local) ve bu bölümdeki hiçbir ispat bunu kullanmaz. $\mathbb{Z}[\sqrt{-5}]$ halkası, tek türlü çarpanlama geçerli olmadığı hâlde, düzenlidir. $\mathbb{Z}[\sqrt{-3}]$ halkası düzenli değildir.
@@ -29,6 +32,9 @@ $A[x]/\mathfrak{p}A[x] = \kappa[x]$ halkası bir esas ideal bölgesidir ve $\mat
 *Görüntü, $\bar h \ne 0$ olmak üzere $(\bar h)$'dir.* O zaman $\bar h$'nin $\mathfrak{q}$ içindeki bir $h$ kaldırılmışı için $\mathfrak{q} = \mathfrak{p}A[x] + (h)$ olur ve $\mathfrak{q}$'nun $d + 1$ üreteci vardır. Yukarıdaki zincir ve $\mathfrak{p}A[x] \subset \mathfrak{q}$ adımı $\dim A[x]_{\mathfrak{q}} \ge d + 1$ verir.
 
 İki durumda da $A[x]_{\mathfrak{q}}$'nun maksimal idealinin üreteçlerinin sayısı boyuttan büyük değildir. Demek ki bu yerel halka düzenlidir. Cisimler ve $\mathbb{Z}$ düzenli halkalardır ve $n$ üzerinden tümevarım son iddiayı verir.
+:::
+
+::: lean prop:rlr-polynomial
 :::
 
 $k[x_1, \dots, x_n]$ için bu, @prop:rlr-polynomial-local önermesindeki yerel halkaların düzenli olduğunu yeniden verir ve maksimal olmayan asalları da kapsar. İspat, her $\mathfrak{p}$ asalı için $A_{\mathfrak{p}}$'nin düzenli olmasını kullanır ve bu, tanımın kendisidir.

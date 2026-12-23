@@ -1,7 +1,7 @@
 ---
 title: "Projektif varyeteler"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "be5b3b93"
+source_hash: "aab06d06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $J$, $S$'nin homojen bir ideali ise $\operatorname{rad}(J)$ homojendir.
 $f \in \operatorname{rad}(J)$ sıfırdan farklı, $f^m \in J$ olsun ve $f_d$ onun en yüksek dereceli homojen parçası olsun. $f^m$'nin derecesi $dm$ olan parçası $f_d^m$'dir, dolayısıyla $f_d^m \in J$ ve $f_d \in \operatorname{rad}(J)$'dir. O zaman $f - f_d$, $\operatorname{rad}(J)$'dedir ve sıfırdan farklı parçalarının sayısı daha azdır. Hiçbir şey kalmayana kadar yineleyin.
 :::
 
+::: lean lem:pvar-radical
+:::
+
 ## Sıfır kümeleri
 
 ::: definition def:pvar-variety (Projektif varyete)
@@ -31,6 +34,9 @@ $S$'deki formların bir $T$ kümesi için $V(T)$ şu olsun:
 $$ V(T) = \{ p \in \mathbb{P}^n : F(p) = 0 \text{, şu formların her biri için: } F \in T \} . $$
 Homojen bir $J$ ideali için $V(J)$, $J$'deki bütün formların sıfır kümesi olsun. $\mathbb{P}^n$'de $V(T)$ biçimindeki bir kümeye **projektif varyete** (projective variety) denir. Derecesi en az $1$ olan ve $0$ olmayan tek bir $F$ formuyla yazılan bir $V(F)$ kümesine **projektif hiperyüzey** (projective hypersurface) denir. Bir $X \subseteq \mathbb{P}^n$ kümesi için $I(X)$ şu olsun:
 $$ I(X) = \{ f \in S : f(a) = 0 \text{, şu vektörlerin her biri için: } a \ne 0 \text{, } k^{n + 1} \text{ içinde ve } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-variety
 :::
 
 $J$, $T$'nin ürettiği idealse, A4'teki gibi, $V(T) = V(J)$'dir. Taban teoremi gereğince (A4, @cor:noeth-polynomials) sonlu sayıda form yeter. $n = 2$ ve derecesi $1$, $2$ ya da $3$ olan bir form için $V(F)$ hiperyüzeyi bir doğru, bir *konik* ya da bir *kübik eğridir*. Derecesi $2$ olan bir $V(Q)$ hiperyüzeyi bir *kuadriktir*. Bir varyete, @def:avar-irreducible tanımındaki anlamda, indirgenebilir olabilir ve gerektiğinde “indirgenemez” yazarız.
@@ -48,6 +54,9 @@ Homojen bir idealin, biri $\mathbb{P}^n$'de, biri $\mathbb{A}^{n + 1}$'de olmak 
 ::: definition def:pvar-cone (Afin koni)
 $X$, $\mathbb{P}^n$'de bir projektif varyete olsun. Şu kümeye $X$ için **projektif varyetenin afin konisi** (affine cone over a projective variety) denir:
 $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ ve } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-cone
 :::
 
 ::: figure fig:pvar-cone {fig=g7-pvar-cone width=0.72}
@@ -70,6 +79,9 @@ Koniler, $\mathbb{P}^n$ hakkındaki bir soruyu $\mathbb{A}^{n + 1}$ hakkındaki 
 
 ::: definition def:pvar-topology (Projektif uzay üzerinde Zariski topolojisi)
 $\mathbb{P}^n$'nin kapalı kümeleri projektif varyetelerdir. Bir projektif varyete, $\mathbb{P}^n$'nin bir alt kümesi olarak topolojisini taşır.
+:::
+
+::: lean def:pvar-topology
 :::
 
 Bu kümeler kapalı kümelerin kurallarını sağlar. $V(1) = \emptyset$ ve $V(0) = \mathbb{P}^n$'dir. $J_1$'deki ve $J_2$'deki formların bir ortak sıfırı $J_1 + J_2$'nin bir sıfırıdır ve bu, herhangi bir idealler ailesi için geçerlidir. Ayrıca A4, @prop:noeth-variety-operations önermesinin ispatıyla $V(J_1) \cup V(J_2) = V(J_1J_2)$'dir. Kapalı kümelerin azalan bir zinciri, $I(X)$ ideallerinin artan bir zincirini verir ve $X = V(I(X))$'tir, çünkü $T \subseteq I(X)$ olmak üzere $X = V(T)$'dir. Demek ki zincir durur. O hâlde $\mathbb{P}^n$ bir Noether uzayıdır ve her projektif varyete, sonlu sayıda indirgenemez bileşenin birleşimidir (A7, @thm:prsp-components). @exr:pvar-irreducible-cone gereğince boş olmayan bir $X$, ancak ve ancak $C(X)$ indirgenemez ise ve ancak ve ancak $I(X)$ bir asal ideal ise indirgenemezdir.

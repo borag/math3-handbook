@@ -1,7 +1,7 @@
 ---
 title: "Siklotomik yan kümeler ve x^n - 1'in çarpanları"
 source: content/D5-coding-theory/05-finite-fields-coding/03-ffc-cyclotomic.md
-source_hash: "ff19a6f2"
+source_hash: "e0cc1cf4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\gcd(n, q) = 1$ olsun. $q$'nun $n$ modülünde $s$'yi içeren **siklotomik yan 
 $$ K_s = \{ s, qs, q^2 s, \dots \} \subseteq \mathbb{Z}/n\mathbb{Z} . $$
 :::
 
+::: lean def:ffc-cyclotomic-coset
+:::
+
 Birçok kitap $C_s$ yazar, ama bu ciltte $C$ bir koddur. $q$ ile çarpma $\mathbb{Z}/n\mathbb{Z}$'nin bir permütasyonudur ve yan kümeler onun devirleridir. Demek ki $\mathbb{Z}/n\mathbb{Z}$'nin bir bölüntüsünü oluştururlar. Bunlar bir alt grubun yan kümeleri değildir.
 
 ::: algorithm alg:ffc-cosets (Siklotomik yan kümeler)
@@ -25,6 +28,9 @@ Birçok kitap $C_s$ yazar, ama bu ciltte $C$ bir koddur. $q$ ile çarpma $\mathb
 3. | $i \leftarrow s$, $K \leftarrow$ boş liste
 4. | $i$ işaretli olmadığı sürece: $i$'yi işaretleyin, $i$'yi $K$'nin sonuna ekleyin, $i \leftarrow q i \bmod n$
 5. | $K$'yi çıktı olarak verin
+:::
+
+::: lean alg:ffc-cosets
 :::
 
 ::: example ex:ffc-cosets (2'nin 15 ve 23 modülündeki yan kümeleri)

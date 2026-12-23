@@ -1,7 +1,7 @@
 ---
 title: "Lax-Milgram teoremi"
 source: content/N7-functional-analysis/02-hilbert-spaces/07-hilb-lax-milgram.md
-source_hash: "5aaddcd6"
+source_hash: "7fa3ee47"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Problemin bu biçimi $u$'nun yalnızca, $L^2$ içinde olan bir türevini gerekti
 $H$ gerçek bir Hilbert uzayı ve $a : H \times H \to \mathbb{R}$ bir [[bilinear-form|çift doğrusal form]] olsun. $|a(u, v)| \le C \lVert u \rVert \lVert v \rVert$ eşitsizliğini her $u, v$ için sağlayan bir $C$ varsa $a$ formu sınırlıdır. $a(u, u) \ge \alpha \lVert u \rVert^2$ eşitsizliğini her $u \in H$ için sağlayan bir $\alpha > 0$ varsa, sınırlı bir $a$ formuna **koersif çift doğrusal form** (coercive bilinear form) denir.
 :::
 
+::: lean def:hilb-coercive
+:::
+
 Form simetrik olmak zorunda değildir. Bir iç çarpım, $\alpha = C = 1$ olan simetrik bir koersif formdur.
 
 ::: example ex:hilb-coercive-form ($H_0^1$ üzerinde koersif bir form)
@@ -32,6 +35,9 @@ Bir form sınırlı olup koersif olmayabilir. $a(u, v) = \int_0^1 (u' v' - \pi^2
 
 ::: definition def:hilb-weak-solution (Zayıf çözüm)
 $f \in L^2[0, 1]$ olsun. $a$, @ex:hilb-coercive-form örneğindeki form olmak üzere, her $v \in H_0^1$ için $a(u, v) = \int_0^1 f v$ olan bir $u \in H_0^1$ fonksiyonuna, $u(0) = u(1) = 0$ koşullu $-u'' + u = f$ probleminin zayıf çözümü denir.
+:::
+
+::: lean def:hilb-weak-solution
 :::
 
 Yukarıdaki kısmi integrasyon gereğince, iki sürekli türevi olan bir çözüm bir zayıf çözümdür. Tersine, bir $u$ zayıf çözümünün iki sürekli türevi olsun ve $f$ sürekli olsun. Kısmi integrasyonu geri yönde yapın. O zaman $g = -u'' + u - f$ süreklidir ve her $v \in H_0^1$ için $\int g v = 0$ olur. $g(x_0) > 0$ ise $x_0$ çevresinde küçük bir $v$ çadırı $\int g v > 0$ verir. Demek ki $g = 0$ olur ve $u$ problemi çözer.
@@ -48,6 +54,9 @@ ve $\lVert u \rVert \le \lVert \ell \rVert / \alpha$ olur.
 @thm:hilb-riesz-frechet gereğince $a(u, v) = \langle A u, v \rangle$ olan sınırlı bir doğrusal $A$ dönüşümü ve $\ell(v) = \langle w, v \rangle$ olan bir $w$ vektörü vardır, dolayısıyla denklem $A u = w$ biçimini alır. Burada $\lVert A u \rVert^2 = a(u, A u) \le C \lVert u \rVert \lVert A u \rVert$, dolayısıyla $\lVert A \rVert \le C$ olur. $\rho > 0$ ve $v \in H$ için şu olur:
 $$ \lVert v - \rho A v \rVert^2 = \lVert v \rVert^2 - 2 \rho \, a(v, v) + \rho^2 \lVert A v \rVert^2 \le (1 - 2 \rho \alpha + \rho^2 C^2) \lVert v \rVert^2 . $$
 $\rho = \alpha / C^2$ ve $T u = u - \rho (A u - w)$ alın. $v = u - u'$ ile bu, $\lVert T u - T u' \rVert^2 \le (1 - \alpha^2 / C^2) \lVert u - u' \rVert^2$ verir. Demek ki $T$, @thm:cmap-banach gereğince tek bir sabit noktası olan bir büzülme dönüşümüdür ve $T$'nin sabit noktaları çözümlerdir. Ayrıntıları @exr:hilb-lax-milgram-proof verir. Sınır için $\alpha \lVert u \rVert^2 \le a(u, u) = \ell(u) \le \lVert \ell \rVert \lVert u \rVert$ olur.
+:::
+
+::: lean thm:hilb-lax-milgram
 :::
 
 Bu sonuca **Lax-Milgram teoremi** (Lax-Milgram theorem) denir [@laxmilgram1954]. Simetrik bir $a$ için, $a$ iç çarpımına uygulanan Riesz-Fréchet teoremi $u$'yu hemen verir. Teorem, @ex:hilb-coercive-form örneğindeki $b$ formu gibi simetrik olmayan formlar için gereklidir.
@@ -78,6 +87,9 @@ $H$, $a$ ve $\ell$, @thm:hilb-lax-milgram teoremindeki gibi ve $u$ çözüm olsu
 3. $v \in V$ olsun. O zaman $u_V - v \in V$ olur ve 2. madde $a(u - u_V, u_V - v) = 0$ verir. Demek ki şu olur:
 $$ \alpha \lVert u - u_V \rVert^2 \le a(u - u_V, u - u_V) = a(u - u_V, u - v) \le C \lVert u - u_V \rVert \lVert u - v \rVert . $$
 $\alpha \lVert u - u_V \rVert$ ile bölün ve $v \in V$ üzerinden infimum alın.
+:::
+
+::: lean prop:hilb-galerkin
 :::
 
 Madde 3, Céa lemmasıdır. Simetrik bir $a$ için 2. madde, $u_V$'nin $a$ iç çarpımına göre $u$'nun $V$ üzerine ortogonal izdüşümü olduğunu söyler.

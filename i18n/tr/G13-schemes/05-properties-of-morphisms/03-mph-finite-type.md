@@ -1,7 +1,7 @@
 ---
 title: "Sonlu tip"
 source: content/G13-schemes/05-properties-of-morphisms/03-mph-finite-type.md
-source_hash: "bd3f3287"
+source_hash: "242b9da2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\mathbb{Z}[1/2]$ halkası $\mathbb{Z}$ üzerinde tek bir elemanla üretilir, $\
 
 Bir $A$ Noether halkası için iki kavram uyuşur, çünkü $A[x_1, \dots, x_n]$ bir Noether halkasıdır. Genel olarak farklıdırlar. $A = k[x_1, x_2, \dots]$ ve $B = A/(x_1, x_2, \dots) = k$ olsun. O zaman $B$ hiç eleman gerekmeden üretilir, ama $A \to B$'nin çekirdeği sonlu üreteçli değildir. Üreteçlerin başka bir seçimi sonlu üreteçli bir çekirdek verebilir mi? Sıradaki önerme hayır der.
 
-::: proposition prop:mph-presentation (Üreteçlerin seçimi önemli değildir)
+::: proposition prop:mph-presentation (Üreteçlerin seçimi önemli değildir) {lean="none: the proof is long and is left to a later pass"}
 $B$ sonlu sunumlu bir $A$-cebiri ve $\varphi : A[y_1, \dots, y_m] \to B$, $A$-cebirlerinin herhangi bir örten homomorfizması olsun. O zaman $\ker\varphi$ sonlu üreteçli bir idealdir.
 :::
 
@@ -24,7 +24,7 @@ O zaman $\varphi$ onları $f_l(\bar{x}) = 0$'a ve $\varphi(y_j) - Q_j(\bar{x}) =
 Birinci türden bağıntılar gereğince $\bar{x}_i \mapsto P_i$ bir $\psi : B \to A[y_1, \dots, y_m]/J'$ homomorfizması tanımlar. $\psi \circ \varphi$ bileşkesi $y_j$'yi $Q_j(P_1, \dots, P_n)$'ye götürür ve bu, ikinci türden bağıntılar gereğince $y_j$'nin sınıfıdır. Demek ki $\psi \circ \varphi$ bölüm dönüşümüdür. Bu yüzden $\ker\varphi$'nin her elemanı $J'$'dedir.
 :::
 
-::: lemma lem:mph-algebra-pieces (Parçalar üzerinde sonlu tip)
+::: lemma lem:mph-algebra-pieces (Parçalar üzerinde sonlu tip) {lean="none: the proof is long and is left to a later pass"}
 $A \to B$ halkaların bir homomorfizması olsun.
 
 1. $B$, $A$ üzerinde sonlu tipli ve $C$, $B$ üzerinde sonlu tipli ise $C$, $A$ üzerinde sonlu tiplidir. Her $A \to A'$ için $B \otimes_A A'$ halkası $A'$ üzerinde sonlu tiplidir. $A_a$ halkası $A$ üzerinde sonlu tiplidir.
@@ -48,7 +48,7 @@ $f : X \to Y$ şemaların bir morfizması olsun. Bütün $V \subseteq Y$ ve $U \
 Bu cebirler sonlu sunumlu ise $f$ *yerel olarak sonlu sunumludur*. Ayrıca kuazi kompakt ve kuazi ayrılmış ise bir **sonlu sunumlu morfizma**dır (morphism of finite presentation).
 :::
 
-::: proposition prop:mph-finite-type-test (Bir örtü çifti yeter)
+::: proposition prop:mph-finite-type-test (Bir örtü çifti yeter) {lean="none: the proof is long and is left to a later pass"}
 $Y = \bigcup_i V_i$ bir afin açık örtü ve her $i$ için $f^{-1}(V_i) = \bigcup_j U_{ij}$ bir afin açık örtü olsun. Her $\mathcal{O}_X(U_{ij})$, $\mathcal{O}_Y(V_i)$ üzerinde sonlu tipli ise $f$ yerel olarak sonlu tiplidir. Aynısı sonlu sunum için de geçerlidir.
 :::
 
@@ -86,7 +86,7 @@ Görüntülere geri dönüyoruz. Bir $X$ Noether uzayında bir [[constructible-s
 
 Noether şemaları arasındaki sonlu tipli morfizmalar inşa edilebilir kümeleri inşa edilebilir kümelere gönderir. Bu, **görüntüler üzerine Chevalley teoremi**dir (Chevalley's theorem on images). Ana araç, cebirler üzerine bir lemmadır. Tabanın küçük bir açık kümesi üzerinde, sonlu tipli bir cebir bir polinom halkasının sonlu bir genişlemesidir.
 
-::: lemma lem:mph-generic-structure (Küçük bir açık küme üzerindeki yapı)
+::: lemma lem:mph-generic-structure (Küçük bir açık küme üzerindeki yapı) {lean="none: the proof is long and is left to a later pass"}
 $A$, kesirler cismi $K$ olan bir tamlık bölgesi ve $B$ sonlu tipli bir $A$-cebiri olsun.
 
 1. $B \otimes_A K = 0$ ise $B_a = 0$ olan sıfırdan farklı bir $a \in A$ vardır.
@@ -125,7 +125,7 @@ Kararlar @lem:mph-generic-structure lemmasından gelir. Önce, $e = 0$ ile $k[x,
 
 İspat, minimal bir $Z$'nin seçimi dışında, yapıcıdır. @sec:mph-computing kısmında bir algoritma olur.
 
-::: corollary cor:mph-generic-image (Jenerik noktanın yakınında görüntü)
+::: corollary cor:mph-generic-image (Jenerik noktanın yakınında görüntü) {lean="none: the proof is long and is left to a later pass"}
 $Y$, jenerik noktası $\eta$ olan indirgenemez bir Noether şeması ve $f : X \to Y$ sonlu tipli olsun.
 
 1. $X_\eta$ jenerik lifi boş değilse $f(X)$, $Y$'nin boş olmayan bir açık kümesini içerir.

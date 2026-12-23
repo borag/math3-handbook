@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyel"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/03-tspc-differential.md
-source_hash: "3e6c0ede"
+source_hash: "24fe9e87"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\varphi : X \to Y$, $\varphi(p) = q$ olan, kuazi projektif varyetelerin bir mor
 
 ::: definition def:tspc-differential (Diferansiyel)
 Bir $\varphi : X \to Y$ **morfizmanın diferansiyeli** (differential of a morphism), $p$'de, $\varphi^*$'ın $\mathfrak{m}_{\varphi(p)}/\mathfrak{m}_{\varphi(p)}^2 \to \mathfrak{m}_p/\mathfrak{m}_p^2$ dönüşümünün duali olan $d_p\varphi : T_pX \to T_{\varphi(p)}Y$ doğrusal dönüşümüdür. Türetmeler için bu, $D \mapsto D \circ \varphi^*$'dır.
+:::
+
+::: lean def:tspc-differential
 :::
 
 Koordinatlarda bildik matrisi elde ederiz. $X \subseteq \mathbb{A}^m$ ve $Y \subseteq \mathbb{A}^n$ afin ve $\varphi_j$ polinomlarıyla $\varphi = (\varphi_1, \dots, \varphi_n)$ olsun. $D_v$ türetmesi, $y_j$ koordinatının $\varphi_j$ geri çekmesini $d_p\varphi_j(v)$'ye götürür. Demek ki şu geçerlidir:

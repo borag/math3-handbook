@@ -1,7 +1,7 @@
 ---
 title: Tamlık
 source: content/N7-functional-analysis/01-banach-spaces/02-bsp-complete.md
-source_hash: "6d7a8158"
+source_hash: "ec676683"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \Big( \sum_{k \le K} \Big| \sum_{N < n \le L} x^{(n)}_k \Big|^p \Big)^{1/p} \
 N3'te $c_0$ uzayının $\ell^\infty$ içinde kapalı olduğunu ispatladık (@exr:nsp-c0-closed). $c$ için, $c$ içindeki $x^{(n)}$ dizisi $\ell^\infty$ içinde $x$'e yakınsasın. $|x_j - x_k| \le 2 \lVert x - x^{(n)} \rVert_\infty + |x^{(n)}_j - x^{(n)}_k|$ sınırı, $x$ dizisinin sayılardan oluşan bir Cauchy dizisi olduğunu gösterir. Bir Banach uzayının kapalı bir alt uzayı tamdır (@thm:cmpl-closed-subspace).
 :::
 
+::: lean thm:bsp-ellp-complete
+:::
+
 $\ell^p$ uzayı, $\mathbb{N}$ üzerindeki sayma ölçüsüne göre $L^p$ uzayıdır. Bu yüzden @thm:bsp-ellp-complete teoremi, Riesz-Fischer teoreminin de (@thm:lsp-riesz-fischer) bir durumudur. Bu teorem, N3, Bölüm 13'te söz verildiği gibi, $1 \le p \le \infty$ için her $L^p(\mu)$ uzayını bir Banach uzayı yapar. $c_{00}$ uzayı $\ell^\infty$ içinde kapalı değildir: kapanışı $c_0$'dır (@exr:nsp-c0-closed).
 
 ## Tamlama
@@ -41,6 +44,9 @@ Tam olmayan bir normlu uzay, $\mathbb{Q}$'nun $\mathbb{R}$ içinde durduğu gibi
 
 ::: theorem thm:bsp-completion (Normlu bir uzayın tamlaması)
 $X$ normlu bir uzay olsun. Bir $\widehat{X}$ Banach uzayı ve her $x$ için $\lVert \iota x \rVert = \lVert x \rVert$ olan, ayrıca $\iota(X)$ kümesi $\widehat{X}$ içinde yoğun olan bir $\iota \colon X \to \widehat{X}$ doğrusal dönüşümü vardır. $(Y, j)$ böyle ikinci bir çift ise, $\lVert \varphi z \rVert = \lVert z \rVert$ ve $\varphi \circ \iota = j$ koşullarını sağlayan tek bir $\varphi \colon \widehat{X} \to Y$ doğrusal birebir örten dönüşümü vardır.
+:::
+
+::: lean thm:bsp-completion
 :::
 
 İspat, noktaları $X$'in Cauchy dizilerinin sınıfları olan, @thm:cmpl-completion-exists teoremindeki metrik tamlamadan başlar. Toplamlar ve katlar terim terim alınır: $(x_n) + (y_n) = (x_n + y_n)$. $(x_n)$ sınıfının normu $\lim \lVert x_n \rVert$ olur. Asıl iş, bu işlemlerin bir sınıf içindeki seçime bağlı olmadığını ve @thm:cmpl-completion-exists teoremindeki teklik dönüşümünün doğrusal olduğunu göstermektir. Ayrıntılar @exr:bsp-completion-proof alıştırmasında isteniyor.

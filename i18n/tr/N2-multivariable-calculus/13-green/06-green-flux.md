@@ -1,7 +1,7 @@
 ---
 title: Dolaşım ve akı
 source: content/N2-multivariable-calculus/13-green/06-green-flux.md
-source_hash: "2e504e27"
+source_hash: "c7473a1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,11 +32,17 @@ $\boldsymbol{\gamma}$, birim teğet vektörü $\mathbf{T}$ ve normali $\mathbf{n
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot \mathbf{n} \, ds = \int_{\boldsymbol{\gamma}} P \, dy - Q \, dx . $$
 :::
 
+::: lean def:flux-plane
+:::
+
 İki biçim birbiriyle uyuşur: $\mathbf{T} \, ds = (dx, dy)$ olduğundan $\mathbf{n} \, ds = (dy, -dx)$ olur ve $\mathbf{F} \cdot \mathbf{n} \, ds = P \, dy - Q \, dx$ elde edilir. $\mathbf{F}$ akışkanın hızıysa $\mathbf{F} \cdot \mathbf{n} \, ds$, eğrinin $ds$ uzunluğundaki bir elemanından birim zamanda geçen akışkanın alanıdır. Dışarı akıyorsa pozitif sayılır.
 
 ::: definition def:divergence-plane (Düzlemde diverjans)
 $\mathbf{F} = (P, Q)$, $U \subseteq \mathbb{R}^2$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanı olsun. $\mathbf{F}$ alanının **diverjans**ı (divergence) şu fonksiyondur:
 $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} \quad \text{şu küme üzerinde: } U . $$
+:::
+
+::: lean def:divergence-plane
 :::
 
 ::: proposition prop:green-flux-form (Akı biçiminde Green teoremi)

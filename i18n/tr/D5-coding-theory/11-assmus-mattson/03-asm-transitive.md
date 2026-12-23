@@ -1,7 +1,7 @@
 ---
 title: "Simetriden tasarımlar"
 source: content/D5-coding-theory/11-assmus-mattson/03-asm-transitive.md
-source_hash: "34903dd4"
+source_hash: "e89d72a8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir $g \in G$ permütasyonu, bir kelimenin harflerini başka konumlara taşır v
 $g(T) = T'$ olsun. Bir $B \in \mathcal{S}$ kümesi, ancak ve ancak $g(B)$, $T'$'yü içeriyorsa $T$'yi içerir. Demek ki $T$ ve $T'$, $\mathcal{S}$'nin aynı $\lambda$ sayıda üyesinde bulunur. $\mathcal{S}$ boş olmadığı ve $w \ge t$ olduğu için $t$ elemanlı en az bir alt küme, $\mathcal{S}$'nin bir üyesinde bulunur. Demek ki $\lambda \ge 1$.
 :::
 
+::: lean thm:asm-transitive
+:::
+
 A3'ün sözleriyle, $G$ grubu $t$ elemanlı alt kümeler üzerinde etki eder ve varsayım bunların bir tek [[orbit|yörünge]] oluşturduğunu söyler. Sıradaki örneğin gösterdiği gibi, $T$'deki noktaların sırasının bir rolü yoktur.
 
 @ex:cycc-seven örneğindeki $[7, 4]$ kodunun, konumları 7 modülünde $0, 1, \dots, 6$ olan devirli biçimini ele alın. @prop:cycc-multiplier gereğince $i \mapsto i + 1$ kaydırması ve $i \mapsto 2i$ iki katına çıkarma dönüşümü onu kendisinin üzerine gönderir ve birlikte $7 \cdot 3 = 21$ permütasyonluk bir grup üretirler.
@@ -31,6 +34,9 @@ A3'ün sözleriyle, $G$ grubu $t$ elemanlı alt kümeler üzerinde etki eder ve 
 1. İki $x \ne y$ konumunun farkı $\pm 1, \pm 2, \pm 3$'ten biridir; işaret $x$ ile $y$'nin sırasına bağlıdır. İki katına çıkarma, farkı $\pm 1$ olan ikilileri farkı $\pm 2$ olanlara, bunları da farkı $\pm 4 = \mp 3$ olanlara gönderir. Demek ki bir $i \mapsto ai$ dönüşümü $\{x, y\}$'yi bir $\{z, z + 1\}$ ikilisine gönderir ve bir kaydırma bu ikiliyi $\{0, 1\}$'e gönderir. $g$ bir ikiliyi $\{0, 1\}$'e gönderiyorsa ve $h$ bunu başka bir ikili için yapıyorsa, $h^{-1} g$ birinci ikiliyi ikinciye gönderir.
 
 2. @thm:asm-transitive gereğince destekler 2-tasarımları oluşturur. Kod Hamming koduna denktir, dolayısıyla ağırlığı $3, 4, 7$ olan $7, 7, 1$ kelime vardır. $s = 0$ ve $t = 2$ ile @eq:asm-lambda-s gereğince $\lambda = b \binom{w}{2} / \binom{7}{2}$'dir. Bu, $7 \cdot 3/21$, $7 \cdot 6/21$ ve $21/21$'dir.
+:::
+
+::: lean prop:asm-hamming-designs
 :::
 
 Burada kaydırmalar yetmez: ikililer üzerinde, $\pm 1, \pm 2, \pm 3$ farklarının her biri için bir tane olmak üzere, üç yörüngeleri vardır. Ayrıca 21 dönüşüm, 42 sıralı ikilinin her birini başka her birine taşıyamaz.

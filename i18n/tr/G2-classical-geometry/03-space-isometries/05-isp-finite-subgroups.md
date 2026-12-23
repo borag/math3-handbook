@@ -1,7 +1,7 @@
 ---
 title: Sonlu dönme grupları
 source: content/G2-classical-geometry/03-space-isometries/05-isp-finite-subgroups.md
-source_hash: "048feedf"
+source_hash: "2a2eb5f9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $G$, $SO(3)$'ün sonlu bir alt grubu olsun. $G$ içinde $I$'dan farklı bir $g$ 
 
 @thm:isp-euler gereğince $G$ içindeki $I$'dan farklı her $g$'nin tam olarak iki kutbu vardır: ekseni üzerindeki iki birim vektör. Bir $p$ kutbu için $G_p$ sabitleyeni, $G$ içinde $p$'den geçen eksen etrafındaki dönmelerden ve $I$'dan oluşur. $p^\perp$ düzlemi üzerinde dönmelerle sadık biçimde etki eder, bu yüzden @thm:ipl-leonardo gereğince devirlidir. $n_p = |G_p| \ge 2$ olsun. $G$ içindeki bir $g$ dönmesi kutupları kutuplara taşır: $hp = p$ ise $(ghg^{-1})(gp) = gp$ olur. Böylece $G$ kutuplar kümesi üzerinde etki eder ve $n_p$ aynı yörüngedeki kutuplar için aynıdır.
 
-::: proposition prop:isp-pole-counting (Kutup denklemi)
+::: proposition prop:isp-pole-counting (Kutup denklemi) {lean="none: the proof is long and is left to a later pass"}
 $G \ne \{I\}$, $SO(3)$'ün mertebesi $N$ olan sonlu bir alt grubu olsun. Kutupları $k$ yörünge oluştursun ve sabitleyen mertebeleri $n_1, \ldots, n_k$ olsun. O zaman şu eşitlik geçerlidir:
 $$2 \Bigl( 1 - \frac{1}{N} \Bigr) = \sum_{i = 1}^{k} \Bigl( 1 - \frac{1}{n_i} \Bigr).$$
 :::
@@ -52,7 +52,7 @@ Yirmiyüzlü grubunun birim küre üzerindeki $62$ kutbu; yirmiyüzlü küre üz
 
 ## Sınıflandırma
 
-::: theorem thm:isp-finite-so3 (SO(3)'ün sonlu alt grupları)
+::: theorem thm:isp-finite-so3 (SO(3)'ün sonlu alt grupları) {lean="none: the proof needs the pole equation, which this library has not stated yet"}
 $SO(3)$'ün sonlu bir $G$ alt grubu, tek bir eksen etrafındaki dönmelerden oluşan bir $C_n$ devirli grubudur ya da mertebesi $2n$ olan bir $D_n$ dihedral grubudur. Aksi hâlde merkezi $0$ olan bir düzgün dörtyüzlünün, sekizyüzlünün ya da yirmiyüzlünün dönme grubudur.
 :::
 

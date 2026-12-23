@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme ve akı
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "44ac0502"
+source_hash: "3126d59f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ O zaman her $u$ için $\lambda(u)$, $1$ ya da $-1$'dir. $\mathbf{n}$, $\mathbf{c
 $\mathbf{r}$, parametre tanım kümesi $D$ olan bir regüler yüzey yaması olsun, $S = \mathbf{r}(D)$ olsun ve $\mathbf{F}$, $S$'yi içeren bir açık küme üzerinde sürekli bir vektör alanı olsun. $\mathbf{F}$'nin $S$'den geçen **akı integrali** (flux integral) şudur:
 $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, dA . $$ {#eq:surf-flux}
 Görüntüleri yalnızca kenarları boyunca kesişen sonlu sayıda yamadan oluşan yönlendirilmiş bir yüzey alın ve her yamaya yüzeyin yönlendirmesini verin. O zaman akı integrali, yamalar üzerindeki integrallerin toplamıdır.
+:::
+
+::: lean def:flux-integral
 :::
 
 $d\mathbf{S} = (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ simgesi [vektörel alan elemanı]{.idx}dır. $\mathbf{n}$ yamanın yönlendirmesi olmak üzere, $D$ içinde $\mathbf{r}_u \times \mathbf{r}_v = \mathbf{n} \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ olduğundan $d\mathbf{S} = \mathbf{n} \, dS$ olur ve şunu elde ederiz:

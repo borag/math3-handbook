@@ -1,7 +1,7 @@
 ---
 title: "Derece"
 source: content/G6-riemann-surfaces/02-branched-coverings/02-brc-degree.md
-source_hash: "d8bdb0db"
+source_hash: "fd6dd464"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,17 @@ Bu kısımda $X$ ve $Y$ Riemann yüzeyleridir ve $f \colon X \to Y$ sabit olmaya
 $p \in X$ olsun ve $z$ ile $w$, $p$'de ve $f(p)$'de, orada sıfır olan haritalar olsun. $w \circ f$'nin, $z$ haritasında yazıldığında, $p$'deki sıfırının $k \ge 1$ mertebesi $f$'nin $p$'deki katlılığıdır. $e_p$ ya da $e_p(f)$ diye yazılır ve buna $f$'nin $p$'deki **dallanma indeksi** (ramification index) de denir.
 :::
 
+::: lean def:brc-multiplicity
+:::
+
 Mertebe haritalara bağlı değildir. $p$'deki başka bir harita, $\varphi(0) = 0$ ve $\varphi'(0) \ne 0$ olan $\varphi(z)$'dir; $f(p)$'deki başka bir harita da $\psi(0) = 0$ ve $\psi'(0) \ne 0$ olan $\psi(w)$'dir. İki değişiklik de bir sıfırın mertebesini değiştirmez. $f$, @prop:rsurf-meromorphic-maps içindeki gibi $\mathbb{P}^1$'e giden bir dönüşüm olarak görülen, $X$ üzerinde meromorf bir fonksiyon olsun. O zaman $e_p$, $f(p) \ne \infty$ olduğunda $f - f(p)$'nin $p$'deki sıfırının mertebesi, $f(p) = \infty$ olduğunda ise kutbun mertebesidir. $g \colon Y \to Z$ sabit olmayan başka bir holomorf dönüşümse, sıfırların mertebeleri bileşkede çarpılır, bu yüzden
 $$ e_p(g \circ f) = e_{f(p)}(g) \, e_p(f) . $$ {#eq:brc-multiplicity-chain}
 
 ::: definition def:brc-branch-point (Dallanma noktaları ve dal noktaları)
 $e_p \ge 2$ olan bir $p \in X$ noktasına $f$'nin bir **dallanma noktası** (ramification point), onun $f(p)$ görüntüsüne ise $f$'nin bir **dal noktası** (branch point) denir.
+:::
+
+::: lean def:brc-branch-point
 :::
 
 $w = z^k$ normal biçiminde $k z^{k-1}$ türevi $z \ne 0$ için $0$ değildir, bu yüzden $p$ yakınındaki, $p$'den başka her noktanın katlılığı $1$'dir. Demek ki dallanma noktaları kapalı ve ayrık topolojili bir küme oluşturur ve kompakt bir $X$'te bunlardan sonlu sayıda vardır.
@@ -49,6 +55,9 @@ $$ \sum_{q \in g^{-1}(s)} \sum_{p \in f^{-1}(q)} e_q(g) \, e_p(f) = \sum_{q \in 
 
 ::: definition def:brc-degree (Derece)
 @thm:brc-degree teoremindeki $d_q$ sayısına $f$'nin derecesi, yani **holomorf dönüşümün derecesi** (degree of a holomorphic map) denir ve $\deg f$ diye yazılır.
+:::
+
+::: lean def:brc-degree
 :::
 
 Demek ki $f$, $Y$'nin her değerini, katlılıklarıyla sayıldığında, tam $\deg f$ kez alır; dal noktası olmayan değerleri ise tam $\deg f$ kez alır (@fig:brc-fibre-count). Kompakt bir $X$ üzerindeki bir $f$ meromorf fonksiyonu için $\infty$'un üzerindeki lif, $\deg f$'yi mertebeleriyle sayılan kutupların sayısı olarak verir. $0$'ın üzerindeki lif sıfırların sayısını verir, bu yüzden kompakt bir yüzey üzerindeki sabit olmayan bir meromorf fonksiyonun sıfırlarının sayısı kutuplarının sayısına eşittir.

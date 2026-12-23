@@ -1,7 +1,7 @@
 ---
 title: "Kök çiftleri"
 source: content/A9-lie-algebras/07-root-systems/03-rsys-pairs.md
-source_hash: "15f4cb25"
+source_hash: "8cc3bf48"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \frac{\langle\beta, \alpha\rangle}{\langle\alpha, \beta\rangle} = \frac{(\bet
 Demek ki $\langle\alpha, \beta\rangle$, mutlak değeri daha küçük olan çarpandır. Çarpım $p \in \{1, 2, 3\}$'tür. Bu sayıların pozitif tam sayılara biricik ayrılışı $1 \cdot p$'dir. Demek ki aynı işaretle $\langle\alpha, \beta\rangle = \pm1$ ve $\langle\beta, \alpha\rangle = \pm p$'dir ve oran $p$'dir. $\cos\theta = \pm\tfrac12\sqrt p$'den $+$ işareti için $60^\circ$, $45^\circ$, $30^\circ$, $-$ işareti için $120^\circ$, $135^\circ$, $150^\circ$ açılarını elde ederiz.
 :::
 
+::: lean prop:rsys-pairs
+:::
+
 @fig:rsys-angles yedi satırı çizer. Ortogonal kökler için uzunlukların her oranına ayrıca bakmak gerekir. $A_1 \times A_1$'de oran herhangi bir pozitif sayı olabilir. $B_2$'de birbirine ortogonal iki kökün uzunlukları eşittir. Şimdi $\mathfrak{so}_7$'nin, $\mathbb{R}^3$'teki $\pm\varepsilon_i$ ve $\pm\varepsilon_i \pm \varepsilon_j$ köklerinden oluşan kök sistemini alın (Kısım 7.9'da adı $B_3$'tür). Orada $\varepsilon_1$ ve $\varepsilon_2 + \varepsilon_3$ kökleri, uzunluklarının oranı $\sqrt2$ olmak üzere, ortogonaldir.
 
 ::: figure fig:rsys-angles {fig=a9-rsys-angles width=1}
@@ -58,6 +61,9 @@ $\alpha, \beta \in \Phi$ ve $\beta \neq \pm\alpha$ olsun.
 2. 1\. maddeyi $\alpha$ ve $-\beta$'ya uygulayın.
 :::
 
+::: lean cor:rsys-difference
+:::
+
 1\. maddenin karşıtı yanlıştır. $B_2$'de $\varepsilon_1$ ve $\varepsilon_2$ kökleri ortogonaldir ve hem $\varepsilon_1 - \varepsilon_2$ hem $\varepsilon_1 + \varepsilon_2$ köktür.
 
 Bölüm 6'da $\mathfrak{sl}_2$'nin temsilleri, kök dizilerinde boşluk olmadığını gösterdi. Şimdi bunu aksiyomlardan elde ederiz.
@@ -70,6 +76,9 @@ $\alpha, \beta \in \Phi$ ve $\beta \neq \pm\alpha$ olsun. $\beta + i\alpha \in \
 Hiçbir $\beta + i\alpha$ vektörü $\alpha$'nın bir katı değildir. $q$ ve $-r$, $\beta + i\alpha \in \Phi$ olan en büyük ve en küçük $i$ olsun. $\Phi$ sonlu olduğundan bunlar vardır ve $\beta$ bir kök olduğundan $-r \leq 0 \leq q$'dur. Aralarındaki bir sayının eksik olduğunu varsayın. O zaman $\beta + a\alpha$ ve $\beta + b\alpha$, $\Phi$'de olacak, $\beta + (a + 1)\alpha$ ve $\beta + (b - 1)\alpha$ ise $\Phi$'de olmayacak biçimde $a < b$ tam sayıları vardır. @cor:rsys-difference gereğince $(\beta + a\alpha, \alpha) \geq 0$ ve $(\beta + b\alpha, \alpha) \leq 0$'dır. Ama $(\beta + b\alpha, \alpha) - (\beta + a\alpha, \alpha) = (b - a)(\alpha, \alpha) > 0$'dır; bu bir çelişkidir.
 
 $s_\alpha$ yansıması $\beta + i\alpha$'yı $\beta - (\langle\beta, \alpha\rangle + i)\alpha$'ya gönderir. Diziyi kendisine götürür ve sırayı ters çevirir, dolayısıyla $i = q$ ucunu $i = -r$ ucuna gönderir. Bu, $\langle\beta, \alpha\rangle + q = r$ verir. Uzunluk için $\gamma = \beta - r\alpha$ dizinin ilk kökü olsun. $\gamma$'nın dizisi aynı kümedir ve $\gamma$'da başlar, dolayısıyla $\langle\gamma, \alpha\rangle = 0 - (r + q)$'dur. @prop:rsys-pairs gereğince bu tam sayı en az $-3$'tür.
+:::
+
+::: lean prop:rsys-strings
 :::
 
 $3$ değeri $G_2$'de ortaya çıkar ve @fig:rtsp-g2-strings dört köklü bir dizi gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Düzgün dışbükeylik refleksifliği gerektirir"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/05-refl-milman-pettis.md
-source_hash: "b163e2fc"
+source_hash: "6941c816"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $X$ bir normlu uzay, $f_1, \dots, f_n \in X^*$, $c_1, \dots, c_n$ gerçek sayıl
 $$ \Big| \sum_{i=1}^n a_i c_i \Big| \le M \, \Big\lVert \sum_{i=1}^n a_i f_i \Big\rVert . $$
 :::
 
+::: lean lem:refl-helly
+:::
+
 @exr:refl-helly lemmayı ispatlar.
 
 $\Phi \in X^{**}$, $f_1, \dots, f_n \in X^*$ ve $c_i = \Phi(f_i)$ olsun. O zaman $\big| \sum_i a_i \Phi(f_i) \big| = \big| \Phi \big( \sum_i a_i f_i \big) \big| \le \lVert \Phi \rVert \, \big\lVert \sum_i a_i f_i \big\rVert$ olduğundan, 2. koşul $M = \lVert \Phi \rVert$ ile sağlanır. Demek ki her $\eta > 0$ için bir $x \in X$ şunları sağlar:
@@ -31,6 +34,9 @@ Düzgün dışbükeylik (@def:bsp-uniformly-convex), her $\varepsilon \in (0, 2]
 ::: definition def:refl-modulus (Dışbükeylik modülü)
 $X$, $X \ne \{ 0 \}$ olan bir normlu uzay olsun. Aşağıdaki fonksiyona $X$'in **dışbükeylik modülü** (modulus of convexity) denir:
 $$ \delta_X(\varepsilon) = \inf \Big\{ 1 - \Big\lVert \frac{x + y}{2} \Big\rVert : \lVert x \rVert \le 1, \ \lVert y \rVert \le 1, \ \lVert x - y \rVert \ge \varepsilon \Big\} \qquad (0 < \varepsilon \le 2) . $$
+:::
+
+::: lean def:refl-modulus
 :::
 
 Demek ki $X$, ancak ve ancak her $\varepsilon \in (0, 2]$ için $\delta_X(\varepsilon) > 0$ ise düzgün dışbükeydir. Bir Hilbert uzayı için @ex:bsp-l2-uniformly-convex, $\delta_X(\varepsilon) \ge 1 - \sqrt{1 - \varepsilon^2/4}$ verir. Boyut en az $2$ ise, paralelkenar yasası gereğince, $\lVert x - y \rVert = \varepsilon$ olan her birim vektör çifti eşitliği gösterir. $\lVert \cdot \rVert_\infty$ normlu $\mathbb{R}^2$ için $(1, 1)$ ve $(1, -1)$ noktalarının $(1, 0)$ orta noktası birim küre üzerindedir, dolayısıyla her $\varepsilon \le 2$ için $\delta_X(\varepsilon) = 0$ olur. @fig:refl-uniform-convex içindeki resim iki durumu $\varepsilon = 1$ için gösteriyor.
@@ -80,6 +86,9 @@ Düzgün dışbükey bir uzayda, birim yuvarın, normu $1$ olan bir fonksiyoneli
 
 ::: theorem thm:refl-milman-pettis (Düzgün dışbükey uzaylar refleksiftir)
 Her düzgün dışbükey Banach uzayı refleksiftir.
+:::
+
+::: lean thm:refl-milman-pettis
 :::
 
 Bu, **Milman-Pettis teoremi**dir (Milman-Pettis theorem) [@milman1938; @pettis1939]. Aşağıdaki ispat [@brezis2011, Kısım 3.7] kaynağını izler.

@@ -1,7 +1,7 @@
 ---
 title: "Demetleri yapıştırma"
 source: content/G13-schemes/01-locally-ringed-spaces/03-lrs-gluing.md
-source_hash: "ea5dcb80"
+source_hash: "bc98dbbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir $U \subseteq X$ açık kümesi için $\mathcal{F}|_U$ kısıtlaması, $U$ üzerindeki, aynı kesitlere sahip demettir: $W \subseteq U$ için $\mathcal{F}|_U(W) = \mathcal{F}(W)$'dir (@ex:shv-images).
 
-::: lemma lem:lrs-glue-maps (Demet morfizmaları yapışır)
+::: lemma lem:lrs-glue-maps (Demet morfizmaları yapışır) {lean="none: the proof is long and is left to a later pass"}
 $X = \bigcup_i U_i$ bir açık örtü, $\mathcal{F}$ ve $\mathcal{G}$, $X$ üzerinde demetler olsun. $\varphi_i : \mathcal{F}|_{U_i} \to \mathcal{G}|_{U_i}$, bütün $U_i \cap U_j$'ler üzerinde uyuşan morfizmalar olsun. O zaman bütün $i$'ler için $\varphi|_{U_i} = \varphi_i$ olan yalnız bir $\varphi : \mathcal{F} \to \mathcal{G}$ morfizması vardır. Bütün $\varphi_i$'ler izomorfizma ise $\varphi$ de öyledir.
 :::
 
@@ -22,7 +22,7 @@ $s \in \mathcal{F}(W)$ olsun. $\varphi_i(s|_{W \cap U_i})$ kesitleri ortak kıs�
 
 $X = \bigcup_{i \in I} U_i$ bir açık örtü olsun. $U_{ij} = U_i \cap U_j$ ve $U_{ijl} = U_i \cap U_j \cap U_l$ yazarız.
 
-::: definition def:lrs-gluing-data (Demetler için yapıştırma verisi)
+::: definition def:lrs-gluing-data (Demetler için yapıştırma verisi) {lean="none: the definition is left to a later pass, with the results that use it"}
 $(U_i)$ örtüsü üzerinde **demetler için yapıştırma verisi** (gluing data for sheaves), her $i$ için $U_i$ üzerinde bir $\mathcal{F}_i$ demeti ve her $(i, j)$ ikilisi için bir $\varphi_{ij} : \mathcal{F}_i|_{U_{ij}} \to \mathcal{F}_j|_{U_{ij}}$ izomorfizmasıdır; bunlar, indislerin bazıları eşit olduğunda da, bütün $i, j, l \in I$ için şunu sağlar:
 $$ \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \quad \text{şu küme üzerinde: } U_{ijl} $$ {#eq:lrs-cocycle}
 Bu, *koçevrim koşuludur* (@fig:lrs-cocycle).
@@ -34,7 +34,7 @@ $i = j = l$ için koşul $\varphi_{ii} = \varphi_{ii} \circ \varphi_{ii}$ olur. 
 Koçevrim koşulu. Solda: üçlü ortak kısmı $U_{123}$ olan üç açık küme. Sağda: $U_{123}$ üzerinde, $\mathcal{F}_1$'den $\mathcal{F}_3$'e $\mathcal{F}_2$ üzerinden giden yol, doğrudan yolla aynı sonucu vermelidir.
 :::
 
-::: theorem thm:lrs-glue-sheaves (Demetlerin yapıştırılması)
+::: theorem thm:lrs-glue-sheaves (Demetlerin yapıştırılması) {lean="none: the statement uses the gluing of sheaves, which this library has not stated yet"}
 $(\mathcal{F}_i, \varphi_{ij})$, $X = \bigcup_i U_i$ örtüsü üzerinde küme, değişmeli grup ya da halka demetleri için yapıştırma verisi olsun.
 
 1. $X$ üzerinde bir $\mathcal{F}$ demeti ve bütün $i, j$ için $U_{ij}$ üzerinde $\psi_j = \varphi_{ij} \circ \psi_i$ olan $\psi_i : \mathcal{F}|_{U_i} \to \mathcal{F}_i$ izomorfizmaları vardır.
@@ -74,11 +74,11 @@ Bir çember üzerindeki iki demetin $-1$, $0$ ve $1$ yaprakları. Solda: $\under
 
 ## Bir kesitin desteği
 
-::: definition def:lrs-support (Bir kesitin desteği)
+::: definition def:lrs-support (Bir kesitin desteği) {lean="none: the definition is left to a later pass, with the results that use it"}
 $\mathcal{F}$ bir değişmeli grup demeti ve $s \in \mathcal{F}(U)$ olsun. Bir $s$ için **kesitin desteği** (support of a section), $\operatorname{supp} s = \{ x \in U : s_x \ne 0 \}$ kümesidir.
 :::
 
-::: proposition prop:lrs-support (Destek kapalıdır)
+::: proposition prop:lrs-support (Destek kapalıdır) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{F}$, $X$ üzerinde bir değişmeli grup demeti ve $s \in \mathcal{F}(U)$ olsun. O zaman $\operatorname{supp} s$, $U$'da kapalıdır ve $U \setminus \operatorname{supp} s$, $U$'nun, üzerinde $s$'nin $0$ olduğu en büyük açık alt kümesidir. Özel olarak $s = 0$ olması, ancak ve ancak $\operatorname{supp} s = \varnothing$ ise doğrudur.
 :::
 

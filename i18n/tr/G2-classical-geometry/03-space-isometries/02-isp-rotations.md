@@ -1,14 +1,14 @@
 ---
 title: Uzayın dönmeleri
 source: content/G2-classical-geometry/03-space-isometries/02-isp-rotations.md
-source_hash: "fc06f71e"
+source_hash: "b80bb598"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir topu merkezi sabit kalacak biçimde tutun, onu önce bir yön çevresinde, sonra ikinci bir yön çevresinde döndürün. Top sonunda tek bir üçüncü yön çevresinde dönmüş olur. $0$'dan geçen iki doğru çevresindeki iki dönmenin bileşkesi, $0$'dan geçen bir doğru çevresinde bir dönmedir ve bu kısımda bunu ispatlıyoruz. Aracımız, bir ortogonal matrisin özvektörüdür.
 
-::: theorem thm:isp-euler (Euler dönme teoremi)
+::: theorem thm:isp-euler (Euler dönme teoremi) {lean="none: the proof is long and is left to a later pass"}
 $SO(3)$ içindeki her $A$ matrisi, bir $\mathbf{u}$ birim vektörü ve $0 \le \theta \le \pi$ olan bir $\theta$ açısı için, $0$'dan geçen bir doğru çevresinde bir $R_{\mathbf{u}, \theta}$ dönmesidir. $A \ne I$ ise $A$'nın sabit bıraktığı vektörler tam olarak $\mathbf{u}$'nun katlarıdır.
 :::
 
@@ -71,7 +71,7 @@ $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ yazın, burada $x_\perp$, $\mathb
 
 ## Yansımalardan dönmeler
 
-::: proposition prop:isp-two-reflections (Düzlemlere göre iki yansıma)
+::: proposition prop:isp-two-reflections (Düzlemlere göre iki yansıma) {lean="none: the proof is long and is left to a later pass"}
 $\Pi_1$ ve $\Pi_2$ iki düzlem olsun. Bunlar bir $\ell$ doğrusunda $\varphi$ açısıyla kesişiyorsa $\sigma_{\Pi_2} \sigma_{\Pi_1}$, $\ell$ çevresinde $2\varphi$ kadar dönmedir. Paralellerse, $\Pi_1$'den $\Pi_2$'ye giden vektörün iki katı kadar ötelemedir.
 :::
 
@@ -83,7 +83,7 @@ Demek ki her dönme, ekseninden geçen ve aralarındaki açı kendi açısının
 
 ## Sınıflandırma
 
-::: theorem thm:isp-classification (Uzayın izometrilerinin sınıflandırılması)
+::: theorem thm:isp-classification (Uzayın izometrilerinin sınıflandırılması) {lean="none: the proof is long and is left to a later pass"}
 Uzayın yön koruyan her izometrisi birim dönüşüm, öteleme, bir doğru çevresinde dönme ya da vida hareketidir. Yön değiştiren her izometri, bir düzleme göre yansıma, kayan yansıma ya da dönel yansımadır.
 :::
 

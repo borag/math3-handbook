@@ -1,7 +1,7 @@
 ---
 title: "İkili simetrik kanal"
 source: content/D5-coding-theory/01-codes-channel/04-chan-channel.md
-source_hash: "fb3f1804"
+source_hash: "cfde24f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:chan-bsc (İkili simetrik kanal ve ikili silinti kanalı)
 $0 \le p \le 1$ olsun. Çapraz geçiş olasılığı $p$ olan **ikili simetrik kanal** (binary symmetric channel), bir $x \in \{0, 1\}^n$ kelimesini alır ve $y = x + z$'yi döndürür. $z \in \mathbb{F}_2^n$ gürültüsü, 1'in ağırlığının $p$, 0'ın ağırlığının $1 - p$ olduğu $\{0, 1\}$ uzayının $n$ kopyasının çarpımından (@def:dp-product-space) çekilir. Silinti olasılığı $p$ olan **ikili silinti kanalı** (binary erasure channel), $x$'in her bitini, ötekilerden bağımsız olarak, $p$ olasılıkla $?$ ile değiştirir.
+:::
+
+::: lean def:chan-bsc
 :::
 
 Demek ki gürültü bir [[finite-probability-space|sonlu olasılık uzayında]] yaşar ve $z_i = 1$ olan bir konum bir hatadır. Sabit bir $x$ kelimesi için kanal $y$'yi şu olasılıkla döndürür:
@@ -48,6 +51,9 @@ $0 < p < 1/2$ olan ikili simetrik kanalda bir kod kelimesi, ancak ve ancak $d(y,
 
 ::: proof
 @eq:chan-bsc-law gereğince, $\lambda = p/(1 - p)$ olmak üzere $\mathbb{P}(y \mid c) = (1 - p)^n \lambda^{d(y, c)}$ olur. $0 < p < 1/2$ olduğu için $0 < \lambda < 1$'dir, dolayısıyla $d(y, c)$ büyüdükçe olasılık kesin olarak azalır.
+:::
+
+::: lean prop:chan-ml-nearest
 :::
 
 $p = 0$ için kanal gönderilen kod kelimesini döndürür ve bu, $y$'ye uzaklığı 0 olan tek kod kelimesidir. $p > 1/2$ için alıcı önce her biti çevirmelidir; $p = 1/2$ için çıktı hiçbir şey söylemez. Bu yüzden $p < 1/2$ olduğunu varsayarız.

@@ -1,7 +1,7 @@
 ---
 title: "L(D) uzayları"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/04-cdiv-spaces.md
-source_hash: "656f2a7a"
+source_hash: "f59404a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ L(D) = \{ f \in k(C) : f = 0 \ \text{ya da} \ \operatorname{div} f + D \ge 0 
 ve $l(D) = \dim_k L(D)$'dir.
 :::
 
+::: lean def:cdiv-space
+:::
+
 Demek ki $f \in L(D)$, bütün $p$'ler için $\operatorname{ord}_p f \ge -n_p(D)$ demektir. $D$'nin pozitif bir katsayısı, mertebesi en çok bu kadar olan bir kutba izin verir. Negatif bir katsayı bir sıfır ister. @eq:cdiv-order-rules gereğince $L(D)$, $k$ üzerinde bir vektör uzayıdır.
 
 $\mathbb{P}^1$ üzerinde $L(n[\infty])$ uzayı, derecesi en çok $n$ olan polinomlardan oluşur, dolayısıyla $n \ge 0$ için $l(n[\infty]) = n + 1$'dir. Kutbu olmayan bir fonksiyon sabit olduğundan her eğri üzerinde $L(0) = k$'dir. $\deg D < 0$ ise $L(D) = 0$'dır: sıfırdan farklı bir $f \in L(D)$, $0 = \deg \operatorname{div} f \ge -\deg D > 0$ verirdi.
@@ -24,6 +27,9 @@ Her $D$ böleni ve her $p$ noktası için $L(D) \subseteq L(D + p)$ ve $l(D) \le
 
 ::: proof
 $n = n_p(D)$ olsun ve $t$, $p$'de bir yerel üreteç olsun. $f \in L(D + p)$ için $t^{n + 1}f$ fonksiyonu $p$'de regülerdir. $L(D + p)$'den $k$'ye giden $f \mapsto (t^{n + 1}f)(p)$ dönüşümü doğrusaldır. Çekirdeği $\operatorname{ord}_p f \ge -n$ olan $f$'lerden oluşur, dolayısıyla $L(D)$'dir.
+:::
+
+::: lean lem:cdiv-one-step
 :::
 
 ::: proposition prop:cdiv-bound (Bir üst sınır) {lean="none: the Lean files state the step from D to D + p for L(D), but the bound by deg D + 1 needs the dimension of L(D + p)/L(D) at most 1, which needs the residue field at p equal to k"}

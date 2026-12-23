@@ -1,14 +1,14 @@
 ---
 title: Düzlemin ötesi
 source: content/G2-classical-geometry/12-erlangen/06-erl-beyond.md
-source_hash: "bb4bcfae"
+source_hash: "a7c3ff4c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @thm:erl-three-reflections teoreminin ispatı formla ilgili iki olgu kullandı: $B(w, w) = B(e_3, e_3)$ olan her $w \ne e_3$ vektörü anizotrop bir $w - e_3$ verir ve $B$, $e_3^{\perp}$ üzerinde belirlidir. Genel formlarda ikisi de geçersizdir. $x_1 y_1 + x_2 y_2 - x_3 y_3 - x_4 y_4$ formunun izotrop düzlemleri vardır ve bir $w$ vektörü için $w - e_4$ izotrop olabilir. Yine de **Cartan-Dieudonné teoremi** (theorem of Cartan and Dieudonné) dejenere olmayan bütün formlar için geçerlidir.
 
-::: theorem thm:erl-cartan-dieudonne (Cartan ve Dieudonné)
+::: theorem thm:erl-cartan-dieudonne (Cartan ve Dieudonné) {lean="none: Mathlib has no theorem of Cartan and Dieudonné"}
 $B$, $n$ boyutlu bir $V$ gerçek vektör uzayı üzerinde dejenere olmayan simetrik bir çift doğrusal form olsun. $\mathrm{O}(B)$'nin her elemanı, $B$'nin en çok $n$ yansımasının çarpımıdır.
 :::
 

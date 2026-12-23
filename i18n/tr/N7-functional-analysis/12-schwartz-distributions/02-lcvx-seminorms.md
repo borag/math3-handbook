@@ -1,7 +1,7 @@
 ---
 title: "Yarı normlar ve yerel dışbükey uzaylar"
 source: content/N7-functional-analysis/12-schwartz-distributions/02-lcvx-seminorms.md
-source_hash: "ce6e4482"
+source_hash: "5eee7590"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kısım 12.1'in $p_k$ fonksiyonları, biri dışında bir normun bütün özelli
 Karmaşık (ya da gerçek) bir $X$ vektör uzayı üzerinde bir **yarı norm** (seminorm), şu koşulları sağlayan bir $p : X \to [0, \infty)$ fonksiyonudur:
 $$ p(x + y) \le p(x) + p(y) \quad \text{ve} \quad p(\lambda x) = |\lambda| \, p(x) \qquad (x, y \in X , \ \lambda \in \mathbb{C}) . $$
 $X$ üzerindeki yarı normlardan oluşan bir $\mathcal{P}$ ailesine, her $x \ne 0$ için $p(x) \ne 0$ olan bir $p \in \mathcal{P}$ varsa ayırıcı denir.
+:::
+
+::: lean def:lcvx-seminorm
 :::
 
 Kısım 4.2 yarı normlarla karmaşık Hahn-Banach teoreminde karşılaştı. Her yarı norm için $p(0) = 0$ ve $|p(x) - p(y)| \le p(x - y)$ olur ve çekirdeği $\{ x : p(x) = 0 \}$ bir alt uzaydır. Sonlu sayıda yarı normun maksimumu bir yarı normdur.
@@ -30,6 +33,9 @@ Solda: $|x_1| < 1$ olan şerit. Ortada: $\frac12 (|x_1| + |x_2|) < 1$ olan kare.
 
 ::: definition def:lcvx-locally-convex (Yerel dışbükey uzay)
 Bir **topolojik vektör uzayı** (topological vector space), $X \times X \to X$ toplamasının ve $\mathbb{C} \times X \to X$ (ya da $\mathbb{R} \times X \to X$) skalerle çarpmasının sürekli olduğu bir Hausdorff topolojisi taşıyan karmaşık (ya da gerçek) bir vektör uzayıdır. Bir **yerel dışbükey uzay** (locally convex space), ayırıcı bir $\mathcal{P}$ yarı norm ailesi ve $\mathcal{P}$'nin topolojisiyle birlikte karmaşık (ya da gerçek) bir $X$ vektör uzayıdır.
+:::
+
+::: lean def:lcvx-locally-convex
 :::
 
 Yerel dışbükey bir uzay bir topolojik vektör uzayıdır. $x \ne y$ için $p(x - y) > 0$ olan bir $p \in \mathcal{P}$ seçin. O zaman $r = \frac12 p(x - y)$ ile $U(x; p; r)$ ve $U(y; p; r)$ ayrıktır. İşlemler süreklidir, çünkü şunlar geçerlidir:
@@ -62,6 +68,9 @@ $$ q(T x) \le C \max_{i \le k} p_i(x) \qquad (x \in X) . $$ {#eq:lcvx-bound}
 3\. maddeyi varsayın ve $U(T x; q_1, \dots, q_l; r)$ bir temel küme olsun. $q_1, \dots, q_l$ için @eq:lcvx-bound sınırlarını ortak bir $C > 0$ sabiti ve ortak bir $p_1, \dots, p_k$ listesiyle yazın. $\max_i p_i(y - x) < r/C$ ise her $j$ için $q_j(T y - T x) < r$ olur. Demek ki $T$, $x$'te süreklidir.
 :::
 
+::: lean prop:lcvx-continuity
+:::
+
 Demek ki $X$ üzerinde bir $f$ doğrusal fonksiyoneli, ancak ve ancak bir $C$ ve bazı $p_i \in \mathcal{P}$'ler için $|f(x)| \le C \max_{i \le k} p_i(x)$ ise süreklidir. Aynı akıl yürütme, $X$ üzerinde bir $q$ yarı normunun ancak ve ancak $q \le C \max_{i \le k} p_i$ ise sürekli olduğunu gösterir. $X$ üzerindeki sürekli doğrusal fonksiyoneller $X'$ dualini oluşturur.
 
 ## Hahn-Banach teoremi
@@ -86,6 +95,9 @@ Madde 2. Önce $V$, $0 \in V$ ve $x_0 \notin V$ olan açık ve dışbükey bir k
 Madde 3. $p(x) > 0$ olan bir $p \in \mathcal{P}$ seçin ve 1. maddeyi $M = \mathbb{C} x$'e ve $|g(t x)| = p(t x)$ olan $g(t x) = t \, p(x)$'e uygulayın.
 :::
 
+::: lean thm:lcvx-hahn-banach
+:::
+
 ## Sürekli normu olmayan bir uzay
 
 ::: corollary cor:lcvx-no-norm (Sürekli normu olmayan bir uzay)
@@ -94,6 +106,9 @@ $\mathbb{R}^{\mathbb{N}}$ üzerinde hiçbir norm çarpım topolojisine göre sü
 
 ::: proof
 $\lVert \cdot \rVert$ sürekli bir norm olsun. @prop:lcvx-continuity önermesinden sonraki açıklama gereğince bir $C$ ve bir $N$ için $\lVert x \rVert \le C \max_{n \le N} |x_n|$ olur. $e_{N + 1}$ birim vektörü için $\max_{n \le N} |(e_{N + 1})_n| = 0$, dolayısıyla $\lVert e_{N + 1} \rVert = 0$ olur; bu, bir norm için yanlıştır. Topolojiyi veren bir norm o topolojiye göre süreklidir, dolayısıyla hiçbir norm onu vermez.
+:::
+
+::: lean cor:lcvx-no-norm
 :::
 
 Aynı ispat, $[-k, k]$ üzerinde sıfır olan sıfırdan farklı bir $g$ ile, $C(\mathbb{R})$ için de işler. $C^\infty[0, 1]$ uzayının sürekli normları, yani $q_k$'ler, vardır, ama yine de hiçbir norm topolojisini vermez (@exr:lcvx-smooth-no-norm).

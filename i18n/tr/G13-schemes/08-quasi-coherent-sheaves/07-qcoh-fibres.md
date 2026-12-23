@@ -1,14 +1,14 @@
 ---
 title: "Lifler ve rankları"
 source: content/G13-schemes/08-quasi-coherent-sheaves/07-qcoh-fibres.md
-source_hash: "fad2f946"
+source_hash: "ed50c06d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Lif ve destek
 
-::: definition def:qcoh-fibre (Lif ve rank)
+::: definition def:qcoh-fibre (Lif ve rank) {lean="none: the definition is left to a later pass, with the results that use it"}
 $\mathcal{F}$, bir $X$ şeması üzerinde bir $\mathcal{O}_X$-modülü ve $x \in X$ olsun. $\mathcal{F}$'nin $x$'teki lifi, yani **modül demetinin lifi** (fibre of a sheaf of modules), $\kappa(x)$ kalan sınıfı cismi üzerindeki şu vektör uzayıdır:
 $$ \mathcal{F} \otimes \kappa(x) = \mathcal{F}_x \otimes_{\mathcal{O}_{X, x}} \kappa(x) = \mathcal{F}_x/\mathfrak{m}_x\mathcal{F}_x $$ {#eq:qcoh-fibre}
 Boyutu $\mathcal{F}$'nin $x$'teki *rankıdır* ve $\operatorname{rk}_x\mathcal{F}$ yazılır.
@@ -24,7 +24,7 @@ $\widetilde{M}$ için bu, $M$ modülünün desteğidir (@def:lclz-support).
 
 ## Lifin üreteçleri
 
-::: proposition prop:qcoh-nakayama (Üreteçler yayılır)
+::: proposition prop:qcoh-nakayama (Üreteçler yayılır) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 $\mathcal{F}$, bir $X$ şeması üzerinde sonlu tipli bir kuazi koherent demet, $x \in X$ ve $s_1, \dots, s_n$, $\mathcal{F}$'nin $x$'in bir açık komşuluğu üzerindeki kesitleri olsun. $s_1(x), \dots, s_n(x)$ değerleri $\mathcal{F} \otimes \kappa(x)$ lifini üretiyorsa, $s_1, \dots, s_n$, $x$'in bir $V$ açık komşuluğu için $\mathcal{F}|_V$'yi üretir.
 :::
 
@@ -34,7 +34,7 @@ $X = \operatorname{Spec} A$, $M$ sonlu üreteçli olmak üzere $\mathcal{F} = \w
 
 Özel olarak, böyle bir $\mathcal{F}$ demetinin $x$'teki lifi $0$ ise $x$'in yakınında $\mathcal{F} = 0$'dır.
 
-::: theorem thm:qcoh-semicontinuous (Rank kapalı kümelerde yukarı sıçrar)
+::: theorem thm:qcoh-semicontinuous (Rank kapalı kümelerde yukarı sıçrar) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 $\mathcal{F}$, bir $X$ şeması üzerinde sonlu tipli bir kuazi koherent demet olsun.
 
 1. Her $n$ için $\{x \in X : \operatorname{rk}_x\mathcal{F} \ge n\}$ kümesi kapalıdır. Başka bir deyişle rank üstten yarı süreklidir.
@@ -56,7 +56,7 @@ Destek bir kapalı kümedir. Bir kapalı alt şema mıdır? $\operatorname{Ann}(
 
 Rankı $r$ olan bir yerel serbest demetin rankı her noktada $r$'dir. Karşıtı ne zaman doğrudur?
 
-::: theorem thm:qcoh-constant-rank (Sabit rank)
+::: theorem thm:qcoh-constant-rank (Sabit rank) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 $X$ bir indirgenmiş şema ve $\mathcal{F}$, $X$ üzerinde, bütün $x \in X$ için $\operatorname{rk}_x\mathcal{F} = r$ olan sonlu tipli bir kuazi koherent demet olsun. O zaman $\mathcal{F}$, rankı $r$ olan yerel serbest demettir.
 :::
 
@@ -77,7 +77,7 @@ Bir doğru üzerinde iki aile. Solda: lif her noktada bir doğrudur ve aile yere
 2. *Sonlu tip.* $A$, kalan sınıfı cismi $k$ ve kesirler cismi $K$ olan bir ayrık değerleme halkası ve $M = K \oplus k$ olsun. Jenerik noktada lif $K$'dir. Kapalı noktada $(K \otimes_A k) \oplus k = k$'dir, çünkü yerel üreteç $K$ üzerinde bir birebir eşleme olarak etki eder. Demek ki rank her yerde $1$'dir. Ama $M$ serbest değildir, çünkü $k \subset M$ yerel üreteç tarafından sıfırlanır.
 :::
 
-::: corollary cor:qcoh-generic-free (Bir açık küme üzerinde serbest)
+::: corollary cor:qcoh-generic-free (Bir açık küme üzerinde serbest) {lean="none: the statement uses the fibre and the rank of a sheaf of modules, which this library has not stated yet"}
 $X$, jenerik noktası $\eta$ olan bir tamlık şeması ve $\mathcal{F}$ sonlu tipli bir kuazi koherent demet olsun. Her noktadaki rank en az $r = \operatorname{rk}_\eta\mathcal{F}$'dir. Rankı $r$ olan noktalar boş olmayan bir $U$ açık kümesi oluşturur ve $U$, üzerinde $\mathcal{F}$'nin yerel serbest olduğu en büyük açık kümedir.
 :::
 

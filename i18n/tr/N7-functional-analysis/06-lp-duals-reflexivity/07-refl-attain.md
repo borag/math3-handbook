@@ -1,7 +1,7 @@
 ---
 title: "Normuna ulaşılan fonksiyoneller"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/07-refl-attain.md
-source_hash: "9642cae0"
+source_hash: "803b8810"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X$ refleksif bir uzay ve $\varphi \in X^*$ olsun. O zaman $\lVert x \rVert \le 
 
 ::: proof
 $\varphi = 0$ ise $x = 0$ alın. Değilse, @thm:hahn-norming teoreminin 2. maddesini $X^*$ normlu uzayında $\varphi$ vektörüne uygulayın. Bu, $\lVert \Phi \rVert = 1$ ve $\Phi(\varphi) = \lVert \varphi \rVert$ olan bir $\Phi \in X^{**}$ verir. $X$ refleksif olduğundan bir $x \in X$ için $\Phi = J x$ olur ve @prop:hahn-bidual-isometry gereğince $\lVert x \rVert = \lVert \Phi \rVert = 1$'dir. Demek ki $\varphi(x) = (J x)(\varphi) = \Phi(\varphi) = \lVert \varphi \rVert$ olur.
+:::
+
+::: lean prop:refl-attain
 :::
 
 James 1964'te Banach uzayları için karşıtını ispatladı [@james1964]. Bir Banach uzayı üzerindeki her sınırlı fonksiyonelin normuna birim yuvarda ulaşılıyorsa uzay refleksiftir. İspat uzundur ve bu kitap onu vermez. Yukarıda ispatlanan yön, bazı uzayların refleksif olmadığını göstermeye yeter.
@@ -46,6 +49,9 @@ ve ancak ve ancak $\varphi$'nin normuna birim yuvarda ulaşılıyorsa $\lVert x_
 $z \in \ker \varphi$ için $|\varphi(x_0)| = |\varphi(x_0 - z)| \le \lVert \varphi \rVert \, \lVert x_0 - z \rVert$ olur. Demek ki uzaklık en az $|\varphi(x_0)| / \lVert \varphi \rVert$'dir. $\lVert u \rVert \le 1$ ve $\varphi(u) \ne 0$ olmak üzere $u \in X$ olsun ve $z = x_0 - \frac{\varphi(x_0)}{\varphi(u)} u$ olsun. O zaman $\varphi(z) = 0$ ve $\lVert x_0 - z \rVert \le |\varphi(x_0)| / |\varphi(u)|$ olur. $|\varphi(u)|$, $\lVert \varphi \rVert$'ye istediğimiz kadar yaklaştığından @eq:refl-kernel-distance sağlanır. $\varphi(u) = \lVert \varphi \rVert$ ise bu $z$ bir en yakın noktadır.
 
 Tersine, $z \in \ker \varphi$ bir en yakın nokta ve $d = \lVert x_0 - z \rVert > 0$ olsun. O zaman $u = (x_0 - z)/d$ için $\lVert u \rVert = 1$ ve $|\varphi(u)| = |\varphi(x_0)| / d = \lVert \varphi \rVert$ olur. $u$ ve $-u$'nun birinde norma ulaşılır.
+:::
+
+::: lean prop:refl-no-nearest
 :::
 
 Refleksif bir uzayda her noktanın her çekirdekte bir en yakın noktası vardır. $C[0, 1]$ ve yukarıdaki $\varphi$ için $x_0(t) = 2 - 4t$ olsun. O zaman $\varphi(x_0) = 1$'dir, dolayısıyla $x_0$'ın $\ker \varphi$'ye uzaklığı $1$'dir ve $\ker \varphi$'nin hiçbir noktası $1$ uzaklığında değildir. İspat, $c_k = 1 / \varphi(h_k)$ ve $\lVert x_0 - n_k \rVert = c_k \to 1$ olmak üzere, $\ker \varphi$'nin $n_k = x_0 - c_k h_k$ noktalarını verir. @fig:refl-no-nearest içindeki resim onları gösteriyor.

@@ -1,7 +1,7 @@
 ---
 title: Stereografik izdüşüm
 source: content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md
-source_hash: "331ef4ed"
+source_hash: "af822eea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Bunu kontrol etmek için sağdaki vektörün uzunluğunun $1$ olduğuna bakın, 
 
 Küre üzerindeki bir çember, $S^2$ ile $\alpha x_1 + \beta x_2 + \gamma x_3 = h$ düzleminin kesişimidir. Burada $\alpha^2 + \beta^2 + \gamma^2 = 1$ ve $|h| < 1$'dir. $h = 0$ ise çember bir büyük çemberdir. Çember ancak ve ancak $\gamma = h$ ise $N$'den geçer.
 
-::: theorem thm:sph-stereographic-circles (Stereografik izdüşüm ve çemberler)
+::: theorem thm:sph-stereographic-circles (Stereografik izdüşüm ve çemberler) {lean="none: Mathlib has stereographic projection, but not its action on circles"}
 $C$, yukarıdaki gibi $S^2$'nin $\alpha x_1 + \beta x_2 + \gamma x_3 = h$ düzlemindeki çemberi olsun.
 
 1. $C$ çemberi $N$ noktasından geçiyorsa $s$, $C \setminus \{ N \}$ kümesini $\alpha u + \beta v = h$ doğrusunun üzerine örten biçimde götürür.
@@ -48,7 +48,7 @@ Bir büyük çemberin görüntüsü, $0$ noktasından geçen bir doğru ya da bi
 
 İki eğrinin ortak bir noktadaki açısı, eğrilerin o noktadaki teğet vektörleri arasındaki açıdır. Bu açıları koruyan bir dönüşüme konform denir.
 
-::: theorem thm:sph-stereographic-conformal (Stereografik izdüşüm açıları korur)
+::: theorem thm:sph-stereographic-conformal (Stereografik izdüşüm açıları korur) {lean="none: Mathlib has stereographic projection, but not the fact that it keeps angles"}
 $S^2 \setminus \{ N \}$ üzerinde iki eğri $\theta$ açısıyla kesişiyorsa bunların $s$ altındaki görüntüleri de $\theta$ açısıyla kesişir.
 :::
 

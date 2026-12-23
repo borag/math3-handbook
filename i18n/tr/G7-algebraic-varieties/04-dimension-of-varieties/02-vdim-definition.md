@@ -1,7 +1,7 @@
 ---
 title: "Bir varyetenin boyutu"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/02-vdim-definition.md
-source_hash: "abaeedad"
+source_hash: "dfdd91d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Boyutu $n$ olan bir vektör uzayında alt uzayların en uzun zincirlerinden biri
 $X$ afin, projektif ya da kuazi projektif, boş olmayan bir varyete olsun. $X$'in indirgenemez kapalı alt kümelerinin bir
 $$ Z_0 \subsetneq Z_1 \subsetneq \dots \subsetneq Z_r $$ {#eq:vdim-chain}
 zincirinin bulunduğu en büyük $r$ sayısına $X$ **varyetenin boyutu** (dimension of a variety) denir. $\dim X = r$ yazarız ve $\dim \emptyset = -1$ koyarız. $X$'in bütün indirgenemez bileşenlerinin boyutu aynı $r$ sayısı ise $X$'in **saf boyut**u (pure dimension) $r$'dir.
+:::
+
+::: lean def:vdim-dimension
 :::
 
 Saf boyutu $1$ olan bir varyete bir *eğri*, saf boyutu $2$ olan bir varyete bir *yüzeydir*. İndirgenemez bir $X$ varyetesinin kapalı bir $Y$ alt kümesi için $\dim X - \dim Y$ sayısı, $Y$'nin $X$ içindeki *koboyutudur*.

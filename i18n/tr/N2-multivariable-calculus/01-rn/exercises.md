@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/01-rn/exercises.md
-source_hash: "780903a7"
+source_hash: "5c2c657a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ $A^{\mathsf T} A$ matrisinin özdeğerlerini, izini ve determinantını kullanı
 
 ::: exercise exr:rn-triangle-lean {level=2 lean=true}
 Mathlib'de kitaptaki $\mathbb{R}^3$ uzayı `EuclideanSpace ℝ (Fin 3)` ile, $\lVert \mathbf{x} \rVert$ normu ise `‖x‖` ile yazılır. Bu uzaydaki $\mathbf{x}$ ve $\mathbf{y}$ için $\lVert \mathbf{x} + \mathbf{y} \rVert \le \lVert \mathbf{x} \rVert + \lVert \mathbf{y} \rVert$ üçgen eşitsizliğini ispatlayın. Sonra @exr:rn-reverse-triangle içindeki ters üçgen eşitsizliğini orada ispatlayın.
+:::
+
+::: lean exr:rn-triangle-lean
 :::
 
 ::: exercise exr:rn-minkowski {level=4 source=minkowski1896}

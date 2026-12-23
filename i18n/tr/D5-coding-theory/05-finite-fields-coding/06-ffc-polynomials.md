@@ -1,7 +1,7 @@
 ---
 title: "Uygulamada polinomlar"
 source: content/D5-coding-theory/05-finite-fields-coding/06-ffc-polynomials.md
-source_hash: "9d782723"
+source_hash: "03fb742d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Burada $r_{i+1} = 0$ ya da $\deg r_{i+1} < \deg r_i$'dir. Algoritma, bir $h \ge 
 4. Öklid: $(a, 1, 0)$ ve $(b, 0, 1)$ satırlarını yazın
 5. | son $(r, s, t)$ satırında $r \ne 0$ olduğu sürece: ondan önceki $r$'yi $r$'ye bölün ve ondan önceki satırdan son satırın $Q$ katının çıkarılmasıyla elde edilen satırı sona ekleyin
 6. | satırları döndürün
+:::
+
+::: lean alg:ffc-poly
 :::
 
 ::: proposition prop:ffc-euclid-degrees (Öklid algoritmasında dereceler) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
@@ -74,6 +77,9 @@ Bir çözücü, kökleri hatalı konumları belirten bir polinom bulur. Küçük
 3. $k = 0, \dots, q - 2$ için:
 4. | $w_0 + w_1 + \dots + w_d = 0$ ise: $g^k$ kökünü çıktı olarak verin
 5. | $i = 1, \dots, d$ için $w_i \leftarrow w_i g^i$
+:::
+
+::: lean alg:ffc-roots
 :::
 
 Bu, **Chien araması**dır (Chien search). $k$. adımda $w_i = f_i g^{ik}$'dır, dolayısıyla toplam $f(g^k)$'dır. Her elemanın maliyeti, Horner yöntemindeki gibi, $d$ çarpım ve $d$ toplamdır. Kazanç donanımdadır, çünkü $i$. hücre her zaman aynı $g^i$ sabitiyle çarpar. Arama 0 elemanını test etmez; 0, ancak ve ancak $f_0 = 0$ ise bir köktür.

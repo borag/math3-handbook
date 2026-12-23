@@ -1,7 +1,7 @@
 ---
 title: Yay uzunluğu
 source: content/N2-multivariable-calculus/03-curves/02-cur-arc-length.md
-source_hash: "224b40c2"
+source_hash: "195be35a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $t_{i-1}$ ile $t_i$ arasına bir $u$ noktası eklersek, $\boldsymbol{\gamma}(t_{
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ eğrisinin **yay uzunluğu** (arc length) şudur:
 $$ L(\boldsymbol{\gamma}) = \sup_P \ell(\boldsymbol{\gamma}, P) , $$
 burada supremum $[a, b]$ aralığının bütün $P$ bölüntüleri üzerinden alınır. $L(\boldsymbol{\gamma})$ sonluysa eğriye **doğrultulabilir** (rectifiable) denir.
+:::
+
+::: lean def:arc-length
 :::
 
 $\{a, b\}$ bölüntüsü $L(\boldsymbol{\gamma}) \ge \lVert \boldsymbol{\gamma}(b) - \boldsymbol{\gamma}(a) \rVert$ verir: hiçbir eğri, uçları arasındaki doğru parçasından kısa değildir. $[0, 1]$ üzerinde $\boldsymbol{\gamma}(t) = \mathbf{p} + t(\mathbf{q} - \mathbf{p})$ doğru parçası için, içten çizilmiş bir çokgenin her kenarı, doğru parçasının $(t_i - t_{i-1})\lVert \mathbf{q} - \mathbf{p} \rVert$ uzunluğundaki bir parçasıdır. Dolayısıyla her $\ell(\boldsymbol{\gamma}, P)$ değeri $\lVert \mathbf{q} - \mathbf{p} \rVert$'ye eşittir ve uzunluk budur.
@@ -53,6 +56,9 @@ $$ \lVert \mathbf{v} \rVert^2 = \mathbf{v} \cdot \int_a^b \mathbf{f} = \int_a^b 
 burada integraller arasındaki eşitsizlik, integralin monotonluğudur (@thm:integral-properties). $\lVert \mathbf{v} \rVert > 0$ ile böleriz.
 :::
 
+::: lean lem:cur-integral-norm
+:::
+
 ::: theorem thm:arc-length-integral (İntegral olarak yay uzunluğu)
 $C^1$ sınıfından bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ eğrisi doğrultulabilirdir ve uzunluğu, hızının integralidir:
 $$ L(\boldsymbol{\gamma}) = \int_a^b \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:cur-arc-length}
@@ -70,6 +76,9 @@ $$ \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) = \Delta t_i \, \bold
 @lem:cur-integral-norm gereğince son integralin normu en çok $\varepsilon \Delta t_i$ olur. Böylece ters üçgen eşitsizliği $\lVert \boldsymbol{\gamma}(t_i) - \boldsymbol{\gamma}(t_{i-1}) \rVert \ge \lVert \boldsymbol{\gamma}'(t_i) \rVert \Delta t_i - \varepsilon \Delta t_i$ verir. $i$ üzerinden toplarız:
 $$ L(\boldsymbol{\gamma}) \ge \ell(\boldsymbol{\gamma}, P) \ge \sum_{i=1}^{m} \lVert \boldsymbol{\gamma}'(t_i) \rVert \, \Delta t_i - \varepsilon (b - a) . $$
 Bu toplam, hızın bir Riemann toplamıdır (@def:riemann-sum). $P$'nin inceliği 0'a yakınsarken toplam $I$'ya yakınsar (@thm:riemann-sums-converge) ve eşitsizlik böyle her $P$ için doğru kalır. Böylece her $\varepsilon > 0$ için $L(\boldsymbol{\gamma}) \ge I - \varepsilon(b - a)$ olur ve $L(\boldsymbol{\gamma}) \ge I$ bulunur.
+:::
+
+::: lean thm:arc-length-integral
 :::
 
 @eq:cur-arc-length formülü, alınan yolun hızın integrali olduğunu söyler. Hareket eden bir nokta için beklediğimiz de budur: kısa bir $dt$ süresinde nokta yaklaşık $\lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ kadar yol alır. İspat, çokgenlerin neden işe yaradığını da açıklar. Kısa bir kiriş yaklaşık olarak hız vektörü çarpı zaman adımıdır ve hız vektörü düzgün sürekli olduğu için hata, incelikle birlikte 0'a yakınsar.

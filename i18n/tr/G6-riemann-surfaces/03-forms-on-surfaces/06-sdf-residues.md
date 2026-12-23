@@ -1,7 +1,7 @@
 ---
 title: "Rezidüler"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/06-sdf-residues.md
-source_hash: "c9484c16"
+source_hash: "0f5705eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir diferansiyelin Laurent serisinde $1/z$'nin katsayısı haritaya bağlı değ
 $p \in X$ olsun ve $\omega$, $p$'nin bir $U$ komşuluğu için $U \setminus \{ p \}$ üzerinde holomorf bir diferansiyel olsun. $z$, $p$ merkezli bir harita olsun ve $0 < |z| < r$ üzerinde $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ Laurent serisiyle $\omega = f(z) \, dz$ olsun. $\omega$'nın $p$'deki rezidüsü, yani **meromorf diferansiyelin rezidüsü** (residue of a meromorphic differential), şudur:
 $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
 $p$ bir esas tekillik olduğunda da aynı tanımı kullanırız.
+:::
+
+::: lean def:sdf-residue
 :::
 
 ::: proposition prop:sdf-residue-chart (Rezidü haritaya bağlı değildir) {lean="none: Mathlib has no rule for the change of Laurent coefficients under a holomorphic change of coordinate"}

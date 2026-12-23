@@ -1,7 +1,7 @@
 ---
 title: "Hopf-Lax formülü"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/07-phj-hopf-lax.md
-source_hash: "69ca9186"
+source_hash: "69787a46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ $$ \int D_vf \, \varphi \, dx = -\sum_i v_i \int f \varphi_{x_i} \, dx = \int v 
 Demek ki $w = D_vf - v \cdot \nabla f$ sınırlıdır ve böyle her $\varphi$ için $\int w\varphi = 0$'dır. $\varphi$, $x$ çevresinde bir yumuşatıcı alınırsa bu, $w * \varphi_\varepsilon = 0$ der. $w$ yerel integrallenebilir olduğundan hemen her yerde $w * \varphi_\varepsilon \to w$ olur (@prop:ldiff-approximate-identity), dolayısıyla hemen her yerde $w = 0$'dır.
 
 Adım 3: bütün yönler birlikte. $v_1, v_2, \dots$ birim küre üzerinde yoğun bir dizi olsun. Hemen her $x$ için gradyan vardır ve bütün $k$'ler için $D_{v_k}f(x) = v_k \cdot \nabla f(x)$'tir. $f$'nin böyle bir $x$'te türevlenebilir olduğunu gösteririz. $Q(v, h) = \frac1h (f(x + hv) - f(x)) - v \cdot \nabla f(x)$ olsun. O zaman $|Q(v, h) - Q(v', h)| \le (K + |\nabla f(x)|)|v - v'|$ olur. $\varepsilon > 0$ olsun. Küre kompakt olduğundan, $v_k$'ler arasında öyle sonlu sayıda vektör vardır ki her $v$ birim vektörünün bunlardan birine uzaklığı en çok $\varepsilon$'dur. Bu sonlu sayıda $k$ için, $0 < |h| < \delta$ ise $|Q(v_k, h)| < \varepsilon$'dur. Demek ki bütün $v$ birim vektörleri ve $0 < |h| < \delta$ için $|Q(v, h)| \le (1 + K + |\nabla f(x)|)\varepsilon$ olur. Bu, $x$'te türevlenebilirliktir.
+:::
+
+::: lean prop:phj-rademacher
 :::
 
 @thm:phj-hopf-lax teoreminin $u$ fonksiyonunu $u(x, -t) = u(x, t)$ ile $t < 0$'a genişletiriz. 3. madde gereğince $\mathbb{R}^{n+1}$ üzerinde Lipschitz'dir. Demek ki $u$, $\mathbb{R}^n \times (0, \infty)$'un hemen her noktasında türevlenebilirdir ve denklem orada sağlanır.

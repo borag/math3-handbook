@@ -1,7 +1,7 @@
 ---
 title: "Teorinin devam ettiği yerler"
 source: content/A9-lie-algebras/10-enveloping-pbw/08-pbw-limits.md
-source_hash: "25cf43e4"
+source_hash: "0c0f15fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $A$, karakteristiği $p$ olan bir cisim üzerinde bir cebir ve $x, u \in A$ olsu
 
 ::: proof
 $\operatorname{ad} x$ dönüşümü, $x$ ile soldan çarpma olan $\lambda$ ile $x$ ile sağdan çarpma olan $\rho$'nun $\lambda - \rho$ farkıdır. Bu iki dönüşüm birbiriyle değişmelidir, dolayısıyla binom teoremi uygulanır. $0 < i < p$ için $\binom pi$ katsayısı $p$ ile bölünür. Demek ki $(\lambda - \rho)^p = \lambda^p + (-1)^p\rho^p = \lambda^p - \rho^p$'dir. $p = 2$ için son adım $1 = -1$'i kullanır.
+:::
+
+::: lean lem:pbw-p-power
 :::
 
 ::: proposition prop:pbw-char-p (Yeni merkezî elemanlar) {lean="none: needs the PBW theorem to show the elements are new, which Mathlib does not have"}

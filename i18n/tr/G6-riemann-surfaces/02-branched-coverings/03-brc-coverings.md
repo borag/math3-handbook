@@ -1,7 +1,7 @@
 ---
 title: "Dallanmış örtüler ve monodromi"
 source: content/G6-riemann-surfaces/02-branched-coverings/03-brc-coverings.md
-source_hash: "b0ba5b86"
+source_hash: "6f27ee82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kompakt yüzeylerin sabit olmayan bir holomorf dönüşümü, dal noktalarının
 
 ::: definition def:brc-branched-covering (Dallanmış örtü)
 $X$ ve $Y$ kompakt Riemann yüzeyleri olsun. Sabit olmayan bir $f \colon X \to Y$ holomorf dönüşümüne $Y$'nin bir **dallanmış örtü**sü (branched covering) denir. Yaprak sayısı $\deg f$'dir ve dal kümesi, dal noktalarının sonlu $B \subset Y$ kümesidir.
+:::
+
+::: lean def:brc-branched-covering
 :::
 
 $B$ sonlu olduğundan ve $X$ ile $Y$ bağlantılı yüzeyler olduğundan, $Y \setminus B$ ve $X \setminus f^{-1}(B)$ kümeleri bağlantılı ve açıktır.
@@ -36,6 +39,9 @@ Bir $y_0 \in Y \setminus B$ taban noktası sabitleyin ve $F = f^{-1}(y_0)$ lifin
 $f$'nin **monodromi temsili** (monodromy representation) şu homomorfizmadır:
 $$ \rho \colon \pi_1(Y \setminus B, y_0) \to S_n , \qquad x^{\rho [\gamma]} = x \cdot [\gamma] . $$ {#eq:brc-monodromy}
 Bunun görüntüsüne $f$'nin **monodromi grubu** (monodromy group) denir.
+:::
+
+::: lean def:brc-monodromy
 :::
 
 İlmeklerin bir çarpımı yükseltmelerin çarpımına yükseldiğinden $\rho([\gamma][\delta]) = \rho[\gamma] \, \rho[\delta]$ olur. $F$'nin başka bir numaralanması $\rho$'yu tek bir permütasyonla eşler. Başka bir taban noktasına giden bir yol da, yükseltme yoluyla, aynısını yapar. Monodromi grubu geçişlidir, çünkü @prop:covr-sheets ispatındaki gibi $X \setminus f^{-1}(B)$ yol bağlantılıdır.

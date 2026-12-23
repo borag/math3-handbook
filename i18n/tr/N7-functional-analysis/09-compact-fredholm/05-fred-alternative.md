@@ -1,7 +1,7 @@
 ---
 title: "Fredholm alternatifi"
 source: content/N7-functional-analysis/09-compact-fredholm/05-fred-alternative.md
-source_hash: "4b6fd8e5"
+source_hash: "3cb33099"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $X$ bir Banach uzayı, $T \in B(X)$ kompakt ve $z \in \mathbb{K}$, $z \ne 0$ ols
 
 1. $z - T$, ancak ve ancak örten ise birebirdir. Bu durumda tersi sınırlıdır.
 2. $\dim \ker(z - T) = \dim \ker(z - T')$'dür ve bu sayı sonludur.
+:::
+
+::: lean thm:fred-alternative
 :::
 
 Bu, **Fredholm alternatifi**dir (Fredholm alternative): ya $(z - T) x = y$ denkleminin her $y$ için tek bir çözümü vardır ya da $(z - T) x = 0$ homojen denkleminin sıfırdan farklı bir çözümü vardır.
@@ -48,6 +51,9 @@ $z = 1$ alın. $R$ görüntü kümesi @thm:fred-riesz gereğince kapalıdır.
 
 1. $y \in R$ ise $f \in R^0$ için $f(y) = 0$'dır. $y \notin R$ ise $\operatorname{dist}(y, R) > 0$'dır ve @prop:hahn-distance, $f(y) \ne 0$ olan bir $f \in R^0$ verir.
 2. $x_1, \dots, x_k$, $R$ modülüne göre doğrusal bağımsız olsun. $E = R + \operatorname{span}(x_1, \dots, x_k)$ üzerinde $\varphi_i(r + \sum_j a_j x_j) = a_i$ fonksiyoneli sınırlıdır. $R$ kapalı olduğundan $k$ boyutlu normlu bir uzay olan $E/R$ üzerine bölüm dönüşümü ile bir koordinatın bileşkesidir. Her $\varphi_i$'yi @thm:hahn-norming ile $X$'e genişletin. Genişlemeler $R^0$'ın doğrusal bağımsız $k$ elemanıdır. Demek ki $R$'nin koboyutu en çok $\dim R^0$'dır ve bu, @thm:fred-alternative gereğince sonludur. Şimdi koboyut $k$ olsun ve $X = R \oplus \operatorname{span}(x_1, \dots, x_k)$ olsun. Her $f \in R^0$, $f(x_1), \dots, f(x_k)$ ile belirlenir, dolayısıyla $\dim R^0 \le k$ olur. Böylece koboyut $\dim R^0 = \dim \ker(I - T') = \dim \ker(I - T)$'dir.
+:::
+
+::: lean prop:fred-solvability
 :::
 
 Bir Hilbert uzayında, Kısım 9.3'teki gibi Riesz-Fréchet teoremi üzerinden okununca, $T' f = z f$ olan $f$ fonksiyonelleri, $T^* h = \bar z h$ olmak üzere $\langle h, \cdot \rangle$ fonksiyonelleridir. Demek ki @prop:fred-solvability önermesinin 1. maddesi bu $h$'ler için $\langle h, y \rangle = 0$ olmasını ister. Kısım 9.1'in $L^2[0, 1]$ üzerindeki $A$ operatörünün $A^*$ eşleniğinin çekirdeği $y x$'tir, dolayısıyla $A^* = A$ olur. $z = \frac13$ için, $\frac13 - A^*$'ın çekirdeği $x$ ile gerilir. Demek ki $f - 3 A f = g$'nin, Kısım 9.1'in bulduğu gibi, ancak ve ancak $\int_0^1 y \, g(y) \, dy = 0$ ise bir çözümü vardır. $g = 2 - 3 x$ için $\int_0^1 (2 y - 3 y^2) \, dy = 1 - 1 = 0$ olduğundan koşul sağlanır ve çözümler $t \in \mathbb{K}$ için $f = 2 + t x$'tir. $g = 1$ için sağlanmaz.

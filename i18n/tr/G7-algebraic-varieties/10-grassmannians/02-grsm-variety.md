@@ -1,7 +1,7 @@
 ---
 title: "Grassmann varyetesi"
 source: content/G7-algebraic-varieties/10-grassmannians/02-grsm-variety.md
-source_hash: "13fc732d"
+source_hash: "c86bbb2c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,8 +36,14 @@ $V$'nin, ilk $m$ vektörü $\ker \mu_\omega$'nın bir tabanı olan bir $v_1, \do
 Demek ki $\omega$ ancak ve ancak $\dim \ker \mu_\omega \ge r$ ise, yani ancak ve ancak $\mu_\omega$'nın rankı en çok $n - r$ ise ayrışabilirdir. $\mu_\omega$'nın matrisinin elemanları $0$'dır ya da, işaret farkıyla, $\omega$'nın koordinatlarıdır. Rank üzerindeki koşul, bu matrisin $n - r + 1$ boyutundaki bütün minörlerinin $0$ olduğunu söyler. Bu minörler $\omega$'nın koordinatlarında formlardır, dolayısıyla görüntü bir projektif varyetedir.
 :::
 
+::: lean thm:grsm-embedding
+:::
+
 ::: definition def:grsm-variety (Grassmann varyetesi)
 $0 < r < n$ olsun. @eq:grsm-embedding dönüşümünün görüntüsüne, yani $\mathbb{P}^N$ içindeki $\mathrm{Gr}(r, n)$ projektif varyetesine **Grassmann varyetesi** (Grassmannian variety) denir. Dönüşümün kendisine **Plücker gömmesi** (Plücker embedding) denir.
+:::
+
+::: lean def:grsm-variety
 :::
 
 Bundan sonra bir $W$ alt uzayı ile onun $[p_I(W)]$ noktasını ayırt etmeyiz. $k^n$'nin başka bir tabanı, $p_I$ koordinatlarını $\Lambda^r k^n$'nin tersinir bir doğrusal dönüşümüyle değiştirir. Demek ki varyeteyi yalnızca $\mathbb{P}^N$'nin bir projektif dönüşümüyle değiştirir ve her $g \in \mathrm{GL}_n(k)$ matrisi $\mathrm{Gr}(r, n)$ varyetesinin bir $W \mapsto g(W)$ otomorfizmasını verir. Bunu sık sık, bir alt uzayı iyi bir konuma getirmek için kullanırız.

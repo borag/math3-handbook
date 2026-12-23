@@ -1,7 +1,7 @@
 ---
 title: "Sürekli fonksiyonel hesap"
 source: content/N7-functional-analysis/11-banach-algebras/06-gelf-functional-calculus.md
-source_hash: "30fd2ec9"
+source_hash: "3018aeae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $B$, $B(H)$'nin, $I$'yı ve her $T \in B$ ile birlikte $T^*$'ı içeren kapalı 
 Önce $b$ öz-eşlenik olsun. $B$ bir C*-cebiridir, dolayısıyla @prop:gelf-self-adjoint-real gereğince $b$'nin $B$ içindeki spektrumu gerçektir. Demek ki $z_n = i / n$ noktalarının $B$ içinde $(z_n - b)^{-1}$ tersleri vardır. $n \to \infty$ iken bunlar, @prop:gelf-units-open önermesinin 3. maddesi gereğince, $B(H)$ içinde $(-b)^{-1}$'e yakınsar. $B$ kapalıdır, dolayısıyla $(-b)^{-1} \in B$ ve $b^{-1} \in B$ olur. Genel bir $b$ için $b^* b$ operatörü öz-eşleniktir ve $B(H)$ içinde bir tersi vardır, dolayısıyla $(b^* b)^{-1} \in B$ olur. O zaman $b^{-1} = (b^* b)^{-1} b^* \in B$ olur.
 :::
 
+::: lean lem:gelf-permanence
+:::
+
 ## Teorem
 
 ::: theorem thm:gelf-functional-calculus (Sürekli fonksiyonel hesap)
@@ -36,6 +39,9 @@ $f(T) = \Gamma^{-1}(f \circ \Phi)$ diyelim. $f \mapsto f \circ \Phi$ dönüşüm
 Bu özellikleri taşıyan iki dönüşüm, $z$ ve $\overline{z}$'nin her $p$ polinomu üzerinde uyuşur. Bu polinomlar $C(\sigma(T))$'nin, sabitleri içeren ve $u$'yu içerdiğinden noktaları ayıran öz-eşlenik bir alt cebirini oluşturur. @lem:gelf-complex-sw gereğince yoğundurlar. İki dönüşüm de normları korur, dolayısıyla $C(\sigma(T))$ üzerinde uyuşurlar.
 :::
 
+::: lean thm:gelf-functional-calculus
+:::
+
 $f \mapsto f(T)$ dönüşümüne, $T$ için **sürekli fonksiyonel hesap** (continuous functional calculus) denir. Yalnızca $z$'nin polinomu olan bir $p$ için $p(T)$, @prop:sptr-polynomial-mapping önermesindeki operatördür. Kompakt öz-eşlenik bir $T$ için Bölüm 10, $f(T)$'yi @eq:cst-function ile tanımladı. Bu dönüşüm doğrusal ve çarpımsaldır, çünkü $f(T) g(T)$ ile $(f g)(T)$ her $e_n$ üzerinde ve $\ker T$ üzerinde uyuşur. $1$'i $I$'ya ve $u$'yu $T$'ye gönderir ve $\lVert f(T) \rVert \le \max |f|$ eşitsizliğini sağlar. Demek ki polinomlar üzerinde bizimkiyle uyuşur ve o zaman @lem:gelf-complex-sw gereğince $C(\sigma(T))$ üzerinde de uyuşur.
 
 ::: proposition prop:gelf-spectral-mapping (Spektral dönüşüm)
@@ -49,6 +55,9 @@ $T \in B(H)$ normal ve $f \in C(\sigma(T))$ olsun.
 Madde 1 için, $f \overline{f} = \overline{f} f$ olduğundan $f(T)$, $f(T)^* = \overline{f}(T)$ ile değişmelidir. @lem:gelf-permanence gereğince $f(T)$'nin spektrumu, $C^*(T)$ içindeki spektrumudur. @thm:gelf-functional-calculus teoremindeki dönüşüm, $C(\sigma(T))$'den $C^*(T)$ üzerine bir cebir izomorfizmasıdır, dolayısıyla $z - f(T)$, ancak ve ancak $z - f$, $C(\sigma(T))$ içinde tersinir ise $C^*(T)$ içinde tersinirdir. Bu, ancak ve ancak $z - f$'nin sıfırı yoksa, yani $z \notin f(\sigma(T))$ ise geçerlidir.
 
 Madde 2 için, sağ taraf, 1. madde gereğince spektrumu $f(\sigma(T))$ olan normal $f(T)$ operatörünün fonksiyonel hesabıdır. Sol taraf, $g$'nin bir dönüşümü olarak, doğrusal ve çarpımsaldır, $\overline{g}$'yi eşlenik operatöre, $1$'i $I$'ya ve $u$'yu $f(T)$'ye gönderir ve normu $\max_{\sigma(T)} |g \circ f| = \max_{f(\sigma(T))} |g|$'dir. @thm:gelf-functional-calculus teoremindeki teklik gereğince iki dönüşüm uyuşur.
+:::
+
+::: lean prop:gelf-spectral-mapping
 :::
 
 ## Karekökler
@@ -69,6 +78,9 @@ $$ \lVert |T| x \rVert^2 = \langle |T| x, |T| x \rangle = \langle x, |T|^2 x \ra
 Demek ki $U(|T| x) = T x$, $|T|$'nin görüntü kümesi üzerinde iyi tanımlıdır ve orada normu korur. Süreklilikle görüntü kümesinin $L$ kapanışına genişler. $L^\perp$ üzerinde $U = 0$ diyelim. O zaman $U |T| = T$ olur.
 
 Madde 3 için, $T^* T$'nin bir tersi vardır, dolayısıyla $0 \notin \sigma(T^* T)$ ve $0 \notin \sigma(|T|) = f(\sigma(T^* T))$ olur. Demek ki $|T|$'nin bir tersi vardır, $L = H$'dir ve $U = T |T|^{-1}$, $H$ üzerinde normu korur. Böylece $U^* U = I$ olur. $U$'nun bir tersi olduğundan $U^* = U^{-1}$'dir ve $U$ üniterdir.
+:::
+
+::: lean prop:gelf-square-root
 :::
 
 Bu, @thm:spec-polar teoremindeki $T = U |T|$ kutupsal ayrışımının operatörler için olan biçimidir. $T$'nin tersi yoksa $U$ üniter olmayabilir: $\ell^2$ üzerindeki (Bölüm 3'teki gibi 1'den başlayarak indislenen) $S$ sağa kaydırması için @prop:bop-shift-isometry gereğince $S^* S = I$'dır, dolayısıyla $|S| = I$ ve $U = S$ olur.

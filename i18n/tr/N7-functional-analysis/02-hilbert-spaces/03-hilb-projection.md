@@ -1,7 +1,7 @@
 ---
 title: "Ortogonal izdüşüm"
 source: content/N7-functional-analysis/02-hilbert-spaces/03-hilb-projection.md
-source_hash: "d767cc20"
+source_hash: "a67d3392"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \lVert z \rVert^2 \le \lVert z - t u \rVert^2 = \lVert z \rVert^2 - 2 t \oper
 Bu, her gerçek $t$ için geçerlidir, dolayısıyla $\operatorname{Re} \langle u, z \rangle = 0$ olur. Bunu $u$ yerine $i u$ ile uygulayın. $\langle i u, z \rangle = -i \langle u, z \rangle$ olduğundan $\operatorname{Im} \langle u, z \rangle = 0$ elde ederiz. Demek ki $z \in M^\perp$ olur.
 
 $x = m + z = m' + z'$ böyle iki yazılış ise $m - m' = z' - z$ hem $M$ hem $M^\perp$ içindedir. Kendisine ortogonaldir, dolayısıyla $0$'dır. Son olarak $\langle m, z \rangle = 0$, $\lVert m + z \rVert^2 = \lVert m \rVert^2 + \lVert z \rVert^2$ eşitliğini verir.
+:::
+
+::: lean thm:hilb-decomposition
 :::
 
 $m$ vektörü, A1'deki gibi, $x$'in $M$ üzerine [[orthogonal-projection|ortogonal izdüşümü]] $P_M x$'tir. $M$'nin hangisi olduğu belliyse $P_M$ yerine $P$ yazarız. $H$'nin $M \oplus M^\perp$ ortogonal toplamı olduğu söylenir.
@@ -58,6 +61,9 @@ $M \ne \{0\}$, bir $H$ Hilbert uzayının kapalı bir alt uzayı ve $P = P_M$ ol
 4. $x = z + m$ ayrışımında $z \in M^\perp$ ve $m \in M \subseteq (M^\perp)^\perp$ olur. Teoremin $M^\perp$ kapalı alt uzayı için verdiği teklik gereğince $P_{M^\perp} x = z = x - P x$ olur.
 :::
 
+::: lean prop:hilb-projection-operator
+:::
+
 Tersine, $Q^2 = Q$ ve $\langle Q x, y \rangle = \langle x, Q y \rangle$ koşullarını sağlayan sınırlı bir doğrusal $Q$ dönüşümü, kendi görüntü kümesi üzerine izdüşümdür. @exr:hilb-projection-char alıştırması bunu ispatlar ve $Q^2 = Q$ koşulunun tek başına yetmediğini gösterir.
 
 ## İkinci tümleyen
@@ -66,6 +72,9 @@ $\mathbb{R}^n$ içinde her $M$ alt uzayı için $(M^\perp)^\perp = M$ olur. Sons
 
 ::: proposition prop:hilb-perp-perp (İkinci tümleyen)
 $M$, bir $H$ Hilbert uzayının kapalı olan ya da olmayan bir alt uzayı olsun. O zaman $(M^\perp)^\perp = \overline{M}$ olur. Özel olarak $M$, ancak ve ancak $M^\perp = \{0\}$ ise $H$ içinde yoğundur.
+:::
+
+::: lean prop:hilb-perp-perp
 :::
 
 İspatı @exr:hilb-perp-perp verir. İspat, @thm:hilb-decomposition teoremini $M$'nin kapanışına uygular.

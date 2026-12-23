@@ -1,7 +1,7 @@
 ---
 title: "Bir kapalı alt şemanın patlatılması"
 source: content/G13-schemes/07-proj/07-prj-blow-up.md
-source_hash: "e225a79e"
+source_hash: "31f2467a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Düzlemin orijinini patlatmak için G7, $(x, y) \mapsto (x : y)$'nin grafiğinin kapanışını alır. Bir $A$ halkasının bir $I = (f_0, \dots, f_r)$ ideali için aynı biçimde $q \mapsto (f_0(q) : \dots : f_r(q))$'nun grafiğinin kapanışını isteriz. $f_i$'ler arasındaki, katsayıları $A$'da olan homojen bağıntılar, $A[It] = \bigoplus_{n \ge 0} I^nt^n$ [[rees-algebra|Rees cebirinin]] (@def:acmp-rees-algebra) $f_it$ elemanları arasındaki bağıntılardır. Demek ki Rees cebiri kapanışın koordinat halkasıdır. Yalnızca $I$'ya bağlıdır ve $I$'nın sonsuz sayıda üreteci olabilir.
 
-::: definition def:prj-blow-up (Bir kapalı alt şemanın patlatılması)
+::: definition def:prj-blow-up (Bir kapalı alt şemanın patlatılması) {lean="none: Mathlib has no blow-ups"}
 $X = \operatorname{Spec} A$ ve $Z = \operatorname{Spec} A/I$ bir kapalı alt şema olsun. $X$'in $Z$ boyunca patlatması, yani **kapalı alt şemanın patlatılması** (blow-up of a closed subscheme), şu morfizmadır:
 $$ b : \operatorname{Bl}_Z X = \operatorname{Proj} A[It] \to X . $$ {#eq:prj-blow-up}
 $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ kapalı alt şeması **patlatmanın istisnai böleni**dir (exceptional divisor of a blow-up).
@@ -18,7 +18,7 @@ $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ kapalı alt şeması **patlat
 
 $f \in I$ için $A[I/f]$, $A_f$'nin, $A$'nın görüntüsünün ve $a \in I$ olan $a/f$ kesirlerinin ürettiği alt halkası olsun.
 
-::: proposition prop:prj-blow-up-pieces (Bir patlatmanın parçaları)
+::: proposition prop:prj-blow-up-pieces (Bir patlatmanın parçaları) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 1. $f$, $I$'nın üreteçlerini tararsa $D_+(ft)$ kümeleri $\operatorname{Bl}_Z X$'i örter ve $D_+(ft) = \operatorname{Spec} A[I/f]$'dir.
 2. $A[I/f]$'de $f$ elemanı sıfır bölen değildir ve $I \cdot A[I/f] = f \cdot A[I/f]$'dir. Demek ki $E$, $D_+(ft)$ üzerinde tek bir $f = 0$ denklemiyle verilir.
 3. $b$ morfizması $X \setminus Z$ üzerinde bir izomorfizmadır ve $b^{-1}(X \setminus Z)$, $\operatorname{Bl}_Z X$'te yoğundur.
@@ -40,7 +40,7 @@ Herhangi bir $X$ şemasının bir $Z$ kapalı alt şeması için yapıştırır�
 
 ## Öz dönüşükler ve G7'nin patlatması
 
-::: proposition prop:prj-strict (Öz dönüşük)
+::: proposition prop:prj-strict (Öz dönüşük) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 $Y = \operatorname{Spec} A/J$, $X = \operatorname{Spec} A$'nın bir kapalı alt şeması olsun. O zaman $\operatorname{Bl}_{Y \cap Z} Y$, $\operatorname{Bl}_Z X$'in bir kapalı alt şemasıdır. $D_+(ft)$ üzerinde ideali, $A[I/f] \to (A/J)_f$'nin çekirdeğidir. $\operatorname{Bl}_Z X$'in, $b^{-1}(Y \setminus Z)$'yi içeren en küçük kapalı alt şemasıdır.
 :::
 
@@ -50,7 +50,7 @@ $\bar{I} = (I + J)/J$, $Y \cap Z = Y \times_X Z$'nin $A/J$'deki ideali olsun. $A
 
 Bu kapalı alt şema $Y$'nin *öz dönüşüğüdür*. Herhangi bir $X$ şemasının bir $Y$ kapalı alt şeması için, $X$'in afin açık kümeleri üzerindeki öz dönüşükler, patlatmalar gibi, yapışır. Öz dönüşük $b^{-1}(Y)$ değildir; $b^{-1}(Y)$, $Y \cap Z$'nin her noktası üzerindeki lifin tamamını içerir. Bir yüzeyin pürüzsüz bir $p$ noktasından geçen bir $C$ eğrisi ve $Z = \{p\}$ için bu, bir sonraki önerme gereğince, @def:blw-transforms tanımının öz dönüşüğüdür.
 
-::: proposition prop:prj-blow-up-g7 (G7 ile uyuşma)
+::: proposition prop:prj-blow-up-g7 (G7 ile uyuşma) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 $k$ cebirsel kapalı, $X \subseteq \mathbb{P}^n$, @thm:schm-varieties teoreminin $W$ şemasıyla bir kuazi projektif varyete ve $p \in X$ olsun. O zaman, indirgenmiş $\{p\}$ noktasıyla, $\operatorname{Bl}_{\{p\}} W$, @def:blw-variety tanımının $X$'in $p$'deki patlatması dediği varyetenin şemasıdır. $X$'e izdüşümler uyuşur.
 :::
 

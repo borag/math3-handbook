@@ -1,7 +1,7 @@
 ---
 title: "En yüksek ağırlık vektörleri"
 source: content/A9-lie-algebras/11-highest-weight-modules/03-hwm-highest.md
-source_hash: "709090cb"
+source_hash: "e991fcc1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Pozitif kökler hakkında iki olgu yeter. @def:rsys-base gereğince her kök, ba
 $\Phi^+$, $\Delta$ için pozitif köklerin kümesi olsun. Şunu koyalım:
 $$ \mathfrak{n}^+ = \bigoplus_{\alpha \in \Phi^+} L_\alpha, \qquad \mathfrak{n}^- = \bigoplus_{\alpha \in \Phi^+} L_{-\alpha}, \qquad \mathfrak{b} = H \oplus \mathfrak{n}^+ . $$
 $\mathfrak{b}$ uzayı, $\mathfrak{g}$'nin $H$ ve $\Delta$ için Borel alt cebiridir.
+:::
+
+::: lean def:hwm-borel
 :::
 
 Her kök pozitif ya da negatiftir, dolayısıyla @eq:rtsp-decomposition kök uzayı ayrışımı şu hâli alır:
@@ -59,10 +62,16 @@ Bu polinom $c_i$'de $1$, öteki $c_j$'lerde $0$'dır. $P_i(h)$ operatörü $v_j$
 $V$ bir $\mathfrak{g}$-modülü ve $\lambda \in H^*$ olsun. Her $x \in \mathfrak{n}^+$ için $xv = 0$ olan sıfırdan farklı bir $v \in V_\lambda$ vektörüne, $V$'de ağırlığı $\lambda$ olan bir **en yüksek ağırlık vektörü** (highest weight vector) denir. Ona maksimal vektör de denir.
 :::
 
+::: lean def:hwm-maximal-vector
+:::
+
 $\Delta = \{\alpha\}$ ve $\mathfrak{n}^+ = \mathbb{C}e$ olan $\mathfrak{sl}_2$ için bunlar, @def:sltw-primitive tanımındaki ilkel vektörlerdir.
 
 ::: definition def:hwm-highest-weight-module (En yüksek ağırlık modülü)
 $\mathfrak{g}$'nin bir $V$ modülü, ağırlığı $\lambda$ olan ve $V = U(\mathfrak{g})v$'yi sağlayan bir $v$ en yüksek ağırlık vektörü içeriyorsa, $V$'ye en yüksek ağırlığı $\lambda$ olan bir **en yüksek ağırlık modülü** (highest weight module) denir.
+:::
+
+::: lean def:hwm-highest-weight-module
 :::
 
 @exr:pbw-modules gereğince $U(\mathfrak{g})v$, $v$'yi içeren en küçük alt modüldür. Demek ki $v$, $V$'yi üretir.

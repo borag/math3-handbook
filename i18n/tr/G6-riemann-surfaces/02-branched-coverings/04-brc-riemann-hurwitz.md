@@ -1,7 +1,7 @@
 ---
 title: "Riemann-Hurwitz formülü"
 source: content/G6-riemann-surfaces/02-branched-coverings/04-brc-riemann-hurwitz.md
-source_hash: "2dfe7714"
+source_hash: "0a299b72"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Girdi: $X$ bağlantılı olacak biçimde, dallanmış bir örtünün $n$ dereces
 1. Her $b$ için $\sigma_b$'nin devirlerini, sabit noktalar dahil, sayın: $c(\sigma_b)$.
 2. $R = \sum_b (n - c(\sigma_b))$ alın.
 3. $R$ tek sayıysa durun: veriler dallanmış bir örtünün verileri değildir. Değilse $g = 1 + n (h - 1) + R/2$ çıktısını verin.
+:::
+
+::: lean alg:brc-genus
 :::
 
 Algoritma bağlantılılığı test etmez. $h = 0$ için $\sigma_b$'ler geçişli bir grup üretmelidir: $S_3$ içindeki $(1 \, 2)$, $(1 \, 2)$ listesi $g = -1$ verir.

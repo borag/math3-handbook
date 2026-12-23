@@ -1,7 +1,7 @@
 ---
 title: "Dört diferansiyel"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/01-sdf-examples.md
-source_hash: "5a9efcdf"
+source_hash: "3015544f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $\mathbb{C}$ üzerindeki $dz$ diferansiyeli $\mathbb{C}/\Lambda$ üzerinde sıf�
 Birinci iddia yukarıdaki gözlemdir. $\omega$, kutbu olmayan bir diferansiyel olsun. Simidin haritalarında $\omega = f \, dz$'dir ve $dz/dw = 1$ ile @eq:sdf-substitution, $f$ fonksiyonlarının kesişimlerde uyuştuğunu söyler. Demek ki $f$, $\mathbb{C}/\Lambda$ üzerinde holomorf bir fonksiyondur ve @thm:rsurf-compact-constant gereğince sabittir.
 :::
 
+::: lean prop:sdf-torus-dz
+:::
+
 Küre üzerinde aynı ifade başka türlü davranır.
 
 ::: proposition prop:sdf-sphere-dz (Küre üzerindeki $dz$ diferansiyeli)
@@ -36,6 +39,9 @@ dolayısıyla sıfırı yoktur ve biricik kutbu $\infty$'daki çift katlı kutup
 
 ::: proof
 $z = 1/w$'den $dz/dw = -1/w^2$ elde ederiz; bu, @eq:sdf-sphere-dz eşitliğidir. $f(z) \, dz$'nin $\mathbb{P}^1$ üzerinde kutbu olmasın. O zaman $f$ bir tam fonksiyondur ve $-f(1/w)/w^2$, $w = 0$ yakınında holomorftur. Demek ki $0$ yakınında $|f(1/w)| \le C |w|^2$, yani büyük $|z|$ için $|f(z)| \le C/|z|^2$ olur. Liouville teoremi (@thm:cif-liouville) gereğince $f$ sabittir ve bu sabit $0$'dır.
+:::
+
+::: lean prop:sdf-sphere-dz
 :::
 
 ::: figure fig:sdf-sphere-pole {fig=g6-sdf-sphere-pole width=0.85}

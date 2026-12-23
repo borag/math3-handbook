@@ -1,7 +1,7 @@
 ---
 title: Projektif düzlemde konikler
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: "af96ed93"
+source_hash: "8745641d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $x^{\mathsf T} S x = 0$ koşulu, $x$'in sınıfı içinden seçimine bağlı de�
 
 Bir $[A]$ projektif dönüşümü $C_S$'yi bir koniğe götürür. Gerçekten de $y = Ax$ için $S' = A^{-\mathsf T} S A^{-1}$ olmak üzere $x^{\mathsf T} S x = y^{\mathsf T} S' y$ olur, dolayısıyla $[A](C_S) = C_{S'}$ bulunur. $S'$ matrisi yine simetrik ve tersinirdir.
 
-::: theorem thm:pmap-conic-normal-form (Projektif dönüşümler farkıyla tek bir konik)
+::: theorem thm:pmap-conic-normal-form (Projektif dönüşümler farkıyla tek bir konik) {lean="none: the proof is long and is left to a later pass"}
 $F$ üzerindeki her projektif konik, $xz = y^2$ koniğinin bir projektif dönüşüm altındaki görüntüsüdür.
 :::
 
@@ -32,7 +32,7 @@ $\mathbb{R}$ üzerinde $x^2 + y^2 = z^2$ çemberi bir koniktir, dolayısıyla pr
 
 $z = 1$ haritasında çember bir elipstir. Başka haritalar başka eğriler gösterir. $xz = y^2$ koniği, $z = 1$ haritasında $x = y^2$ parabolüdür, $y = 1$ haritasında ise $xz = 1$ hiperbolüdür. Genel olarak bir konik, bir haritanın sonsuzdaki doğrusunu $0$, $1$ ya da $2$ noktada kesiyorsa o haritada sırasıyla bir elips, bir parabol ya da bir hiperbol olur. Parabolü ve hiperbolü bir çemberin görüntüleri olarak @exr:pmap-affine-types alıştırmasında bulacaksınız.
 
-::: proposition prop:pmap-conic-parametrization (Rasyonel parametrizasyon)
+::: proposition prop:pmap-conic-parametrization (Rasyonel parametrizasyon) {lean="none: this library has not stated it yet"}
 $[s:t] \mapsto [s^2 : st : t^2]$ dönüşümü, $\mathbf{P}^1(F)$'den $xz = y^2$ koniğine birebir örten bir dönüşümdür. Dolayısıyla $\mathbb{F}_q$ üzerindeki bir koniğin tam $q + 1$ noktası vardır.
 :::
 
@@ -42,7 +42,7 @@ Görüntü konik üzerindedir, çünkü $s^2 t^2 = (st)^2$ olur. $[x:y:z]$ konik
 
 Bir $P$ noktasından geçen doğrular demeti, dual düzlemin bir doğrusudur. Bu yüzden $P$'deki demetten $Q$'daki demete giden bir projektif dönüşüm anlamlıdır.
 
-::: theorem thm:pmap-steiner (Steiner yapısı)
+::: theorem thm:pmap-steiner (Steiner yapısı) {lean="none: the proof is long and is left to a later pass"}
 $P \ne Q$, $\mathbf{P}^2(F)$ içinde iki nokta olsun ve $\varphi$, $P$'deki demetten $Q$'daki demete giden, $\varphi(PQ) \ne PQ$ olan bir projektif dönüşüm olsun. O zaman $\ell \cap \varphi(\ell)$ noktaları, $P$ ve $Q$'dan geçen bir projektif konik oluşturur. $P$ ve $Q$'dan geçen her konik bu yolla elde edilir.
 :::
 

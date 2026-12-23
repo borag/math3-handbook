@@ -1,7 +1,7 @@
 ---
 title: "(u | u + v) kuruluşu"
 source: content/D5-coding-theory/09-reed-muller/03-rmc-plotkin.md
-source_hash: "fbf82570"
+source_hash: "554cc88c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $\operatorname{RM}(r, m)$ kodu iki yarıya kesilebilir: $x_m = 0$ olan noktalar 
 ::: definition def:rmc-uuv ((u | u + v) kuruluşu)
 $C_1$ ve $C_2$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan doğrusal kodlar olsun. Bunlardan **(u | u + v) kuruluşu** ((u | u + v) construction), uzunluğu $2n$ olan şu kodu verir:
 $$ \{ (u, u + v) : u \in C_1, \ v \in C_2 \} . $$ {#eq:rmc-uuv}
+:::
+
+::: lean def:rmc-uuv
 :::
 
 ::: theorem thm:rmc-uuv ((u | u + v) kuruluşunun parametreleri)
@@ -23,6 +26,9 @@ $(u, v) \mapsto (u, u + v)$ dönüşümü doğrusaldır. Birebirdir, çünkü bi
 Sıfırdan farklı bir $(u, u + v)$ kelimesi alın. $v = 0$ ise $u \ne 0$'dır ve ağırlık $2 \operatorname{wt}(u) \ge 2 d_1$'dir. $v \ne 0$ olsun. $v_i \ne 0$ olan bir konumda $u_i$ ve $u_i + v_i$ harfleri farklıdır, dolayısıyla en az biri sıfırdan farklıdır. Demek ki ağırlık en az $\operatorname{wt}(v) \ge d_2$'dir.
 
 İki sınıra da ulaşılır: $\operatorname{wt}(u) = d_1$ olan $(u, u)$ ile ve $\operatorname{wt}(v) = d_2$ olan $(0, v)$ ile.
+:::
+
+::: lean thm:rmc-uuv
 :::
 
 Kodlardan biri $\{0\}$ ise uzaklığının anlamı yoktur. $C_2 = \{0\}$ ve $C_1 \ne \{0\}$ için yeni kodun uzaklığı $2 d_1$'dir; $C_1 = \{0\}$ ve $C_2 \ne \{0\}$ için uzaklığı $d_2$'dir.
@@ -65,6 +71,9 @@ $0 \le r \le m$ için $\operatorname{RM}(r, m)$'nin dual kodu $\operatorname{RM}
 $f$ ve $g$, $\deg f \le r$ ve $\deg g \le m - r - 1$ olan indirgenmiş polinomlar olsun. Onları çarpın ve her $x_i^2$ yerine $x_i$ koyun. Bu, değerleri değiştirmez ve dereceyi yükseltmez. Demek ki $fg$ fonksiyonunun derecesi en çok $m - 1$'dir. @lem:rmc-sum gereğince bütün değerlerinin toplamı 0'dır. Bu toplam, $f$ ve $g$'nin kelimelerinin iç çarpımıdır. Demek ki $\operatorname{RM}(m - r - 1, m)$ dual kodun içindedir.
 
 @thm:lcod-dual-dimension gereğince dual kodun boyutu $2^m - \sum_{i \le r} \binom{m}{i} = \sum_{i \ge r+1} \binom{m}{i}$'dir. $i$ yerine $m - i$ koyun: bu, $\sum_{i \le m - r - 1} \binom{m}{i}$, yani $\operatorname{RM}(m - r - 1, m)$'nin boyutudur. Demek ki iki kod eşittir.
+:::
+
+::: lean thm:rmc-dual
 :::
 
 $m = 2r + 1$ için $m - r - 1 = r$'dir, dolayısıyla $\operatorname{RM}(r, 2r + 1)$ kodu öz-dualdir (@def:lcod-self-dual). $\operatorname{RM}(1, 3)$ ve $\operatorname{RM}(2, 5)$ buna örnektir.

@@ -1,7 +1,7 @@
 ---
 title: "Homomorfizmalar"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "50fe728d"
+source_hash: "d814ad98"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lalg-homomorphism (Lie cebirlerinin homomorfizması)
 $L$ ve $L'$, $k$ üzerinde Lie cebirleri olsun. Bütün $x, y \in L$ için $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ olan bir $\varphi : L \to L'$ doğrusal dönüşümüne **Lie cebirlerinin homomorfizması** (homomorphism of Lie algebras) denir. Lie cebirlerinin izomorfizması, birebir örten bir homomorfizmadır.
+:::
+
+::: lean def:lalg-homomorphism
 :::
 
 Bir izomorfizma varsa $L \cong L'$ yazarız. Alt cebirlerin içermeleri ve bölüm dönüşümleri homomorfizmalardır. $\operatorname{tr}[x, y] = 0$ olduğundan, $k$ değişmeli olmak üzere $\mathfrak{gl}_n \to k$ izi de öyledir. @prop:lalg-so3-cross gereğince $\mathbf{v} \mapsto \hat{\mathbf{v}}$, vektörel çarpımla birlikte $\mathbb{R}^3$'ten $\mathfrak{so}_3$ üzerine bir izomorfizmadır.
@@ -37,6 +40,9 @@ Birinci madde için, @thm:quo-first-isomorphism $\bar{\varphi}(x + \ker \varphi)
 Üçüncü madde için $a, b \in I$ ve $x, y \in K$ alın. O zaman $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$ olur; burada ilk üç terim $I$ içinde, sonuncusu $K$ içindedir. Demek ki $I + K$ bir Lie alt cebiridir. $K \to (I + K)/I$, $x \mapsto x + I$ homomorfizması örtendir ve çekirdeği $I \cap K$'dir; birinci madde ispatı bitirir.
 
 Dördüncü madde için $q : L \to L/I$ bölüm dönüşümü olsun. @thm:quo-correspondence gereğince $J \mapsto q(J) = J/I$ ve $S \mapsto q^{-1}(S)$, $L$'nin $I$'yı içeren alt uzayları ile $L/I$'nın alt uzayları arasında birbirinin tersi olan birebir örten dönüşümlerdir ve kapsamayı korurlar. $q([x, y]) = [q(x), q(y)]$ olduğundan ve $q$ örten olduğundan, bunlar idealleri ideallere götürür.
+:::
+
+::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüzlük ve azalma"
 source: content/N8-fourier-analysis/01-fourier-series/04-fser-decay.md
-source_hash: "42b9e03e"
+source_hash: "dcd9130e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $f$, $\mathbb{T}$ üzerinde sürekli ve parçalı $C^1$ olsun. O zaman her $n \i
 Her parça üzerinde kısmi integrasyon yapın (@thm:integration-by-parts):
 $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) e^{-i n \theta} \Big]_{t_{j-1}}^{t_j} + i n \int_{t_{j-1}}^{t_j} f(\theta) e^{-i n \theta} \, d\theta . $$
 $j$ üzerinden toplayın. $f$ sürekli olduğundan sınır terimleri teleskopik olarak $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$'ye sadeleşir. Bu $0$'dır, çünkü $e^{-i n \pi} = e^{i n \pi}$ ve $f(\pi) = f(-\pi)$'dir. $2\pi$'ye bölün.
+:::
+
+::: lean prop:fser-derivative
 :::
 
 ::: pitfall

@@ -1,7 +1,7 @@
 ---
 title: "Tekillikleri verilen diferansiyeller"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/06-hodg-singularities.md
-source_hash: "408706a4"
+source_hash: "90037765"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,8 +44,14 @@ Madde 1'de $n = 1$ için $\operatorname{Re} v$ gerçek kısmı, $X \setminus \{ 
 Bir Riemann yüzeyi üzerinde, en az bir kutbu olan ve rezidülerinin hepsi $0$ olan meromorf bir diferansiyele **ikinci tür diferansiyel** (differential of the second kind) denir.
 :::
 
+::: lean def:hodg-second-kind
+:::
+
 ::: definition def:hodg-third-kind (Üçüncü tür diferansiyel)
 Bir Riemann yüzeyi üzerinde, $0$ olmayan en az bir rezidüsü bulunan meromorf bir diferansiyele **üçüncü tür diferansiyel** (differential of the third kind) denir.
+:::
+
+::: lean def:hodg-third-kind
 :::
 
 Holomorf diferansiyeller birinci türdür (@exr:sdf-three-kinds). Teorem her $p$ ve $n \ge 1$ için, $p$'deki esas kısmı $dz/z^{n+1}$ olan ikinci tür bir diferansiyel verir: $- \sigma / n$. Kompakt bir yüzey üzerinde kutupları ve esas kısımları aynı olan iki diferansiyelin farkı $\Omega(X)$'in bir elemanıdır. Demek ki bu diferansiyellerin her biri $g$ parametre farkıyla biriciktir.

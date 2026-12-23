@@ -1,7 +1,7 @@
 ---
 title: "Dual eğri ve jenerik pürüzsüzlük"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/07-tspc-dual.md
-source_hash: "a45b0a45"
+source_hash: "2609be5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir nokta $\mathbb{P}^2$ içindeki bir eğri boyunca hareket ederken teğet doğ
 
 ::: definition def:tspc-dual (Dual varyete)
 $X \subsetneq \mathbb{P}^n$ indirgenemez bir projektif varyete olsun. $X$'in en az bir $p$ pürüzsüz noktası için $\mathbb{T}_pX$'i içeren bütün hiperdüzlemlerin kümesinin $X^* \subseteq \check{\mathbb{P}}^n$ kapanışına **dual varyete** (dual variety) denir. $X$, $\mathbb{P}^2$ içinde bir eğri ise $X^*$'a **dual eğri** (dual curve) deriz.
+:::
+
+::: lean def:tspc-dual
 :::
 
 @thm:tspc-bertini teoreminin ispatındaki kötü hiperdüzlemler $X^*$'ın noktalarıdır. Bir konik için $X^*$'ı bir matrisle bulabiliriz. Karakteristik $2$ değilken kuadratik formu simetrik bir $A$ matrisiyle $v^{\mathsf{T}}Av$ olarak yazın. Formun $v$'deki türevleri $2Av$'nin elemanlarıdır. Bunlar $0$ ise $v^{\mathsf{T}}Av = 0$ da olur. Demek ki form ancak ve ancak $A$ tersinir ise pürüzsüzdür ve o zaman konik indirgenemezdir (@thm:pvar-quadrics).

@@ -1,7 +1,7 @@
 ---
 title: Eğrisel integraller
 source: content/N2-multivariable-calculus/12-line-integrals/02-li-integrals.md
-source_hash: "b9295978"
+source_hash: "86c52133"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir karenin sınırı dört köşesi olan kapalı bir eğridir ve köşede hız 
 
 ::: definition def:piecewise-smooth-curve (Parçalı pürüzsüz eğri)
 Sürekli olan bir $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$ eğrisi için $a = t_0 < t_1 < \dots < t_k = b$ bölüntüsü varsa ve $\boldsymbol{\gamma}$ her $[t_{i-1}, t_i]$ aralığında uçlarda tek taraflı türevlerle $C^1$ sınıfındaysa, bu eğriye **parçalı pürüzsüz eğri** (piecewise smooth curve) denir. Buna parçalı $C^1$ de deriz. $\boldsymbol{\gamma}(a) = \boldsymbol{\gamma}(b)$ ise eğri bir **kapalı eğri**dir (closed curve).
+:::
+
+::: lean def:piecewise-smooth-curve
 :::
 
 $C^1$ sınıfından bir eğri, $k = 1$ ile parçalı pürüzsüzdür. Doğru parçalarının art arda eklenmesiyle oluşan bir çokgen yol parçalı pürüzsüzdür. $[0, 1]^2$ karesinin sınırı, $(0, 0)$ noktasından saat yönünün tersine dolaşıldığında dört doğru parçası boyunca giden kapalı eğridir. Örneğin $[0, 4]$ üzerinde $0 \le t \le 1$ için $\boldsymbol{\gamma}(t) = (t, 0)$, $1 \le t \le 2$ için $\boldsymbol{\gamma}(t) = (1, t - 1)$ ve böyle devam eder.
@@ -32,6 +35,9 @@ Teli kısa parçalara kesin. $\boldsymbol{\gamma}(t_{i-1})$ noktasından $\bolds
 ::: definition def:line-integral-scalar (Yay uzunluğuna göre eğrisel integral)
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$, $t_0 < \dots < t_k$ bölüntüsüyle parçalı pürüzsüz olsun ve $f$, $\boldsymbol{\gamma}$'nın izini içeren bir küme üzerinde sürekli bir fonksiyon olsun. $f$'nin $\boldsymbol{\gamma}$ boyunca yay uzunluğuna göre **eğrisel integral**i (line integral) şudur:
 $$ \int_{\boldsymbol{\gamma}} f \, ds = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} f(\boldsymbol{\gamma}(t)) \, \lVert \boldsymbol{\gamma}'(t) \rVert \, dt . $$ {#eq:li-scalar}
+:::
+
+::: lean def:line-integral-scalar
 :::
 
 Her integrand kendi kapalı aralığında süreklidir, bu yüzden her integral vardır. Daha ince bir bölüntü, yani $\boldsymbol{\gamma}$'nın zaten pürüzsüz olduğu yerlerde daha fazla nokta, aynı toplamı verir. Çünkü bir aralık üzerindeki integral, parçaları üzerindeki integrallerin toplamıdır. $f = 1$ için eğrisel integral, her parçada @thm:arc-length-integral gereğince $\boldsymbol{\gamma}$'nın uzunluğudur. $ds = \lVert \boldsymbol{\gamma}'(t) \rVert \, dt$ simgesi yay uzunluğu elemanıdır.
@@ -61,6 +67,9 @@ bu da $\mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$ fonksiy
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$, $t_0 < \dots < t_k$ bölüntüsüyle parçalı pürüzsüz olsun ve $\mathbf{F}$, $\boldsymbol{\gamma}$'nın izini içeren bir $U$ açık kümesi üzerinde sürekli bir vektör alanı olsun. $\mathbf{F}$'nin $\boldsymbol{\gamma}$ boyunca eğrisel integrali şudur:
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r} = \sum_{i=1}^{k} \int_{t_{i-1}}^{t_i} \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt . $$ {#eq:li-vector}
 $\mathbf{F}$ bir kuvvetse, eğrisel integral $\mathbf{F}$'nin $\boldsymbol{\gamma}$ boyunca yaptığı iştir.
+:::
+
+::: lean def:line-integral-vector
 :::
 
 Karışıklık olmayacaksa toplamı $\int_a^b \mathbf{F}(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t) \, dt$ diye yazarız. Düzlemde, $\mathbf{F} = (P, Q)$ ve $\boldsymbol{\gamma} = (x, y)$ ile integrand $P x' + Q y'$ olur ve şöyle yazarız:

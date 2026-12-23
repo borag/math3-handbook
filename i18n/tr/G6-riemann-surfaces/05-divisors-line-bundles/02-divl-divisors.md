@@ -1,7 +1,7 @@
 ---
 title: "Bölenler ve sınıfları"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/02-divl-divisors.md
-source_hash: "a8ff0956"
+source_hash: "c023b26e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ D = \sum_{p \in X} n_p \, p , \qquad n_p = D(p) . $$
 Bölenler nokta nokta toplanır ve bir $\operatorname{Div}(X)$ değişmeli grubu oluşturur. Bütün $n_p \geq 0$ ise $D$ bölenine **efektif bölen** (effective divisor) denir ve $D \geq 0$ yazılır. $D - E \geq 0$ ise $D \geq E$ yazarız.
 :::
 
+::: lean def:divl-divisor
+:::
+
 Demek ki bir bölen, noktaların tam sayı katsayılı sonlu bir bileşimidir ve bir $p$ noktasının kendisi de $n_p = 1$ olan bir bölendir. $\operatorname{Div}(X)$ grubu, $X$ kümesi üzerindeki serbest değişmeli gruptur. @def:fab-free-abelian tanımındaki gruplardan farklı olarak tabanı sonsuzdur, ama her eleman sonlu sayıda taban elemanı kullanır.
 
 ::: definition def:divl-degree (Bir bölenin derecesi)
 Bir $D = \sum_p n_p \, p$ böleni için $\deg D = \sum_p n_p$ sayısına **bölenin derecesi** (degree of a divisor) denir.
+:::
+
+::: lean def:divl-degree
 :::
 
 Derece, bir $\operatorname{Div}(X) \to \mathbb{Z}$ homomorfizmasıdır. Derecesi $d$ olan efektif bir bölen, yinelemelere izin verilen ve sırası olmayan $d$ noktanın bir listesidir.
@@ -28,6 +34,9 @@ Derece, bir $\operatorname{Div}(X) \to \mathbb{Z}$ homomorfizmasıdır. Derecesi
 $X$ üzerinde sıfırdan farklı bir $f$ meromorf fonksiyonu için $f$'nin böleni şudur:
 $$ \operatorname{div} f = \sum_{p \in X} (\operatorname{ord}_p f) \, p . $$ {#eq:divl-div}
 Bu biçimdeki bir bölene **esas bölen** (principal divisor) denir.
+:::
+
+::: lean def:divl-principal
 :::
 
 Toplam sonludur, çünkü @prop:rsurf-identity gereğince $f$'nin sıfırlarının ve kutuplarının yığılma noktası yoktur ve $X$ kompakttır. $\operatorname{ord}_p(fg) = \operatorname{ord}_p f + \operatorname{ord}_p g$'den şunu elde ederiz:
@@ -56,10 +65,16 @@ $$ \operatorname{Cl}(X) = \operatorname{Div}(X) / \{ \operatorname{div} f \} $$ 
 bölüm grubuna $X$'in **bölen sınıfları grubu** (divisor class group) denir.
 :::
 
+::: lean def:divl-linear-equivalence
+:::
+
 @thm:divl-principal-degree gereğince denk bölenlerin derecesi aynıdır. Demek ki derece bir $\operatorname{Cl}(X) \to \mathbb{Z}$ homomorfizmasıdır; bir noktanın derecesi $1$ olduğundan örtendir. Çekirdeği, derecesi $0$ olan sınıfların $\operatorname{Cl}^0(X)$ grubudur. Hangi bölenlerin esas olduğunu bilmek, $\operatorname{Cl}^0(X)$'i bilmektir. $\operatorname{Cl}(X)$ grubuna, Kısım 5.4'ün verdiği bir nedenle, $X$'in Picard grubu da denir.
 
 ::: definition def:divl-canonical (Kanonik bölen)
 $X$ üzerinde sıfırdan farklı bir $\omega$ meromorf diferansiyelinin böleni $\operatorname{div} \omega = \sum_p (\operatorname{ord}_p \omega) \, p$'dir. Bu biçimdeki bir bölene **kanonik bölen** (canonical divisor) denir. Bir kanonik bölen için $K$ yazarız.
+:::
+
+::: lean def:divl-canonical
 :::
 
 @thm:hodg-functions-exist gereğince $X$ üzerinde sabit olmayan bir $f$ meromorf fonksiyonu vardır ve o zaman $df$ sıfırdan farklı bir meromorf diferansiyeldir. Demek ki kanonik bölenler vardır. $\omega$ ve $\eta$ sıfırdan farklı meromorf diferansiyeller ise meromorf bir $\varphi$ fonksiyonuyla $\omega = \varphi \eta$ ve $\operatorname{div} \omega = \operatorname{div} \varphi + \operatorname{div} \eta$'dır (@prop:sdf-quotient). Tersine, $\operatorname{div} \varphi + \operatorname{div} \eta$, $\varphi \eta$'nın bölenidir. Demek ki kanonik bölenler $\operatorname{Cl}(X)$'te tam olarak bir sınıf oluşturur. @thm:sdf-degree gereğince bu sınıfın derecesi $2g - 2$'dir; burada $g$, $X$'in cinsidir. $\mathbb{P}^1$ üzerinde $dz$ diferansiyeli @eq:sdf-sphere-dz gereğince $K = - 2 \infty$ verir. $\mathbb{C}/\Lambda$ üzerinde $dz$, $K = 0$ verir. $y^2 = x^5 - 1$ üzerinde @eq:divl-dx gereğince $K = 2 \infty$ alabiliriz.

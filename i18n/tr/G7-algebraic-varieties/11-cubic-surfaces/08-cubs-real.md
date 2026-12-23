@@ -1,7 +1,7 @@
 ---
 title: "Gerçek doğrular ve özel yüzeyler"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/08-cubs-real.md
-source_hash: "8fd57ab6"
+source_hash: "4f032f5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $(\alpha, \gamma) = (1, 1)$ olan yüzeyin beş koordinatla daha simetrik bir bi�
 ::: definition def:cubs-clebsch (Clebsch köşegen yüzeyi)
 $\operatorname{char} k \ne 3, 5$ olsun. **Clebsch köşegen yüzeyi** (Clebsch diagonal surface), şu denklemleri sağlayan $[x_0 : \dots : x_4] \in \mathbb{P}^4$ noktalarının kümesidir:
 $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^3 = 0 . $$ {#eq:cubs-clebsch}
+:::
+
+::: lean def:cubs-clebsch
 :::
 
 Birinci denklem bir $\mathbb{P}^3$ betimler, dolayısıyla bu bir kübik yüzeydir. Pürüzsüzdür: bir tekil noktada ikinci denklemin $3x_i^2$ türevlerinin hepsi eşittir, dolayısıyla ölçekledikten sonra $x_i = \pm 1$ olur. Beş işaretin toplamı $\pm 1$, $\pm 3$ ya da $\pm 5$'tir ve $k$ içinde $0$ değildir. Karakteristik $5$'te $[1 : 1 : 1 : 1 : 1]$ noktası tekildir, karakteristik $3$'te ise ikinci denklem birincinin küpüdür.

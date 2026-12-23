@@ -1,7 +1,7 @@
 ---
 title: "Bir kökün sl_2'si"
 source: content/A9-lie-algebras/06-root-space-decomposition/06-rtsp-sl2.md
-source_hash: "9eac95bb"
+source_hash: "84fbbccc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,11 +33,17 @@ $\kappa$'nın $H$'ye kısıtlaması dejenere değildir, dolayısıyla $[x, y] = 
 4. Eşitlik, $h = t_\alpha$ ile $t_\alpha$'nın tanımıdır. $\alpha(t_\alpha) = 0$ olduğunu varsayın. $\kappa(x, y) = 1$ olan $x \in L_\alpha$ ve $y \in L_{-\alpha}$ seçin. O zaman $[x, y] = t_\alpha$, $[t_\alpha, x] = \alpha(t_\alpha)x = 0$ ve $[t_\alpha, y] = -\alpha(t_\alpha)y = 0$'dır. Demek ki $K = \mathbb{C}x + \mathbb{C}y + \mathbb{C}t_\alpha$, $[K, K] = \mathbb{C}t_\alpha$ ve $[K, [K, K]] = 0$ olan bir alt cebirdir. Çözülebilirdir, $\operatorname{ad}_L K$ da öyledir. @cor:nsol-triangular gereğince $L$'nin, $z \in K$ olan bütün $\operatorname{ad} z$'lerin üst üçgen olduğu bir tabanı vardır. O zaman $\operatorname{ad} t_\alpha = [\operatorname{ad} x, \operatorname{ad} y]$, köşegeni $0$ olan bir üst üçgen matristir, dolayısıyla nilpotenttir. Ama $t_\alpha \in H$'dir, dolayısıyla $\operatorname{ad} t_\alpha$ aynı zamanda köşegenleştirilebilirdir. Demek ki $\operatorname{ad} t_\alpha = 0$'dır ve $t_\alpha$, $0$ olan merkezin içindedir. Bu, $\alpha \neq 0$ ile çelişir.
 :::
 
+::: lean lem:rtsp-root-facts
+:::
+
 Demek ki bir $\alpha$ kökü için $\alpha(t_\alpha)$'ya bölebiliriz.
 
 ::: definition def:rtsp-coroot (Eş kökler)
 $\alpha \in \Phi$ olsun. $\alpha$'nın **eş kök**ü (coroot) şu elemandır:
 $$ h_\alpha = \frac{2}{\kappa(t_\alpha, t_\alpha)}\,t_\alpha \in H . $$ {#eq:rtsp-coroot}
+:::
+
+::: lean def:rtsp-coroot
 :::
 
 Çarpan, $\mathfrak{sl}_2$'deki $h$ ve $e$ için olduğu gibi, $\alpha(h_\alpha) = 2$ yapar. $t_{-\alpha} = -t_\alpha$ olduğundan $h_{-\alpha} = -h_\alpha$'dır. Eş kök, $[L_\alpha, L_{-\alpha}]$ doğrusunun, $\alpha$'nın üzerinde $2$ değerini aldığı biricik elemanıdır. Bu, onu Killing formu olmadan hesaplamanın bir yolunu verir.
@@ -50,6 +56,9 @@ Demek ki $S_\alpha = \mathbb{C}e_\alpha \oplus \mathbb{C}h_\alpha \oplus \mathbb
 
 ::: proof
 @prop:rtsp-orthogonality gereğince $\kappa(e_\alpha, y) \neq 0$ olan bir $y \in L_{-\alpha}$ vardır. $\kappa(e_\alpha, f_\alpha) = 2/\kappa(t_\alpha, t_\alpha)$ olan $f_\alpha$'yı elde etmek için $y$'yi bir sayıyla çarpın. @lem:rtsp-root-facts lemmasının 3. maddesine göre $[e_\alpha, f_\alpha] = \kappa(e_\alpha, f_\alpha)t_\alpha = h_\alpha$'dır. $\alpha(h_\alpha) = 2$ olduğundan ve $e_\alpha$ ile $f_\alpha$, $\alpha$ ve $-\alpha$ için kök vektörleri olduğundan öteki iki eşitlik de geçerlidir. Üç eleman $0$ değildir ve @eq:rtsp-decomposition ayrışımının üç farklı toplam teriminin içindedir, dolayısıyla doğrusal bağımsızdır. Eşitlikler, $\mathfrak{sl}_2$'deki $e, h, f$'nin eşitlikleridir.
+:::
+
+::: lean thm:rtsp-sl2-of-root
 :::
 
 Demek ki her kök $L$'de bir [[sl2-triple|$\mathfrak{sl}_2$-üçlüsü]] verir. $\mathfrak{sl}_n$'de $\alpha = \varepsilon_i - \varepsilon_j$ kökünün üçlüsü şudur:
@@ -85,6 +94,9 @@ $e_\alpha, h_\alpha, f_\alpha$ ve $S_\alpha$, bir $e_\alpha$ seçimi için @thm:
 *Geri kalanın bütün ağırlıkları tek sayıdır.* Tam indirgenebilirlik gereğince (@prop:sltw-complete-reducibility) $M = H' \oplus S_\alpha \oplus N$ olan bir $N$ alt modülü vardır. $h_\alpha$'nın $M$ üzerinde $0$ için özuzayı $H$'dir ve $H' \oplus S_\alpha$'nın içindedir. Demek ki $0$, $h_\alpha$'nın $N$ üzerindeki bir özdeğeri değildir. $m$'nin çift sayı olduğu her $V(m)$'nin $0$ özdeğeri vardır. Demek ki $N$, $m$'nin tek sayı olduğu $V(m)$ modüllerinin bir toplamıdır ve bütün özdeğerleri tek sayıdır.
 
 *Sonuç.* $h_\alpha$'nın $M$ üzerindeki $2$ özdeğeri $L_\alpha$'ya aittir. $N$'de de $H'$'de de bulunmaz, dolayısıyla $L_\alpha = \mathbb{C}e_\alpha$'dır. Bu, 1. maddedir. $4$ özdeğeri $L_{2\alpha}$'ya aittir ve $H'$, $S_\alpha$, $N$'nin hiçbirinde bulunmaz. Demek ki $2\alpha$ bir kök değildir. Bunu her $\alpha$ kökü için gösterdik: bir kökün iki katı hiçbir zaman bir kök değildir. Demek ki $\tfrac12\alpha$ bir kök değildir, çünkü iki katı $\alpha$ köküdür. Bu, $L_{\alpha/2}$'ye ait olan $1$ özdeğerinin $M$ üzerinde bulunmadığını söyler. Oysa $m$'nin tek sayı olduğu her $V(m)$'nin $1$ özdeğeri vardır. Demek ki $N = 0$ ve $M = H' \oplus S_\alpha = H \oplus \mathbb{C}e_\alpha \oplus \mathbb{C}f_\alpha$'dır. $c\alpha$ katları arasındaki kökler yalnızca $\alpha$ ve $-\alpha$'dır.
+:::
+
+::: lean thm:rtsp-dim-one
 :::
 
 Teoremin doğrudan iki sonucu vardır. Birincisi, $|\Phi|$ çift sayı olmak üzere $\dim L = \dim H + |\Phi|$'dir. İkincisi, bir kökün üçlüsü ölçek farkıyla biriciktir: $e_\alpha$ bir $c \neq 0$ sayısıyla çarpılabilir, o zaman $f_\alpha$, $c$'ye bölünür. Demek ki $S_\alpha$ alt cebiri yalnızca $\alpha$'ya bağlıdır ve $S_{-\alpha} = S_\alpha$'dır.

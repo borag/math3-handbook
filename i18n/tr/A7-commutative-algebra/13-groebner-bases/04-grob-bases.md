@@ -1,7 +1,7 @@
 ---
 title: "Gröbner tabanları"
 source: content/A7-commutative-algebra/13-groebner-bases/04-grob-bases.md
-source_hash: "c1e6a880"
+source_hash: "c61fe8ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $xy - 1$ ve $y^2 - 1$'e bölme $x - y$'yi kaçırdı, çünkü $x$, $xy$'nin ya 
 
 ::: definition def:grob-basis (Gröbner tabanı)
 Bir tek terimli sıralamasını sabit tutun ve $I$, $P$'nin bir ideali olsun. $I$'nın, baş tek terimlileri $\operatorname{in}(I)$'yı üreten sıfırdan farklı elemanlarının sonlu bir $G$ kümesine $I$'nın bir **Gröbner tabanı** (Gröbner basis) denir.
+:::
+
+::: lean def:grob-basis
 :::
 
 A4, @lem:noeth-monomial-membership gereğince koşul, sıfırdan farklı her $f \in I$ için, $g \in G$ olmak üzere bir $\mathrm{LM}(g)$'nin $\mathrm{LM}(f)$'yi böldüğünü söyler. Boş küme $(0)$'ın Gröbner tabanıdır ve $\{1\}$, $P$'nin bir Gröbner tabanıdır. Sıfırdan farklı bir $(g)$ esas idealinin $\{g\}$ Gröbner tabanı vardır, çünkü $\mathrm{LM}(hg) = \mathrm{LM}(h)\,\mathrm{LM}(g)$'dir. $\{xy - 1, y^2 - 1\}$ kümesi, ürettiği idealin bir Gröbner tabanı değildir. Tanım sıralamaya bağlıdır.
@@ -27,6 +30,9 @@ Bir tek terimli sıralamasını sabit tutun ve $I$, $P$'nin bir ideali olsun.
 *Madde 2.* $f \in I$ olsun ve $f$'yi, $r$ kalanıyla, $G$ Gröbner tabanının elemanlarına bölün. O zaman $r = f - \sum_i q_i g_i$, $I$'nın içindedir. $r \ne 0$ ise $\mathrm{LM}(r) \in \operatorname{in}(I)$ bir $\mathrm{LM}(g_i)$'ye bölünür; bu, @thm:grob-division teoreminin 1. özelliğiyle çelişir. Demek ki $r = 0$'dır ve $f$, $G$'nin ürettiği idealin içindedir.
 :::
 
+::: lean prop:grob-exists
+:::
+
 A4 bu argümanı lex'te Hilbert taban teoremini ispatlamak için kullandı (@prop:noeth-leading-terms). $\operatorname{in}(I)$, $I$'nın bütün elemanlarını işe kattığından bu, $G$'yi bulmak için bir yöntem vermez.
 
 ::: proposition prop:grob-unique-remainder (Kalan biriciktir)
@@ -42,6 +48,9 @@ $f$'yi, $r$ kalanıyla, $G$'ye bölün. O zaman @eq:grob-division gereğince $f 
 $r'$ aynı iki özelliği taşısın. O zaman $r - r' = (f - r') - (f - r)$, $I$'nın içindedir. $0$ değilse baş tek terimlisi $\operatorname{in}(I)$ içindedir. Ama bu tek terimli $r$'de ya da $r'$'de bulunur; bu bir çelişkidir. Demek ki $r = r'$ olur. Bu, 1. maddeyi ispatlar. Kalan, $G$'nin her sırası için iki özelliği taşır; bu da 2. maddeyi ispatlar.
 :::
 
+::: lean prop:grob-unique-remainder
+:::
+
 1\. madde $G$'den söz etmez. Demek ki $r$ yalnızca $f$'ye, $I$'ya ve tek terimli sıralamasına bağlıdır ve ona *$f$'nin $I$ modülünde kalanı* deriz.
 
 ::: corollary cor:grob-membership (Üyelik)
@@ -50,6 +59,9 @@ $G$, $I$'nın bir Gröbner tabanı ve $f, f' \in P$ olsun. O zaman ancak ve anca
 
 ::: proof
 $r, r'$ iki kalan olsun. $r = r'$ ise $f - f' = (f - r) - (f' - r')$, $I$'nın içindedir. $f - f' \in I$ ise $f - r'$ de $I$'nın içindedir, dolayısıyla $r'$, $f$'nin kalanının iki özelliğini de taşır ve $r' = r$ olur. $f' = 0$ için $r' = 0$'dır; bu, birinci iddiadır.
+:::
+
+::: lean cor:grob-membership
 :::
 
 ## Bir merdiven

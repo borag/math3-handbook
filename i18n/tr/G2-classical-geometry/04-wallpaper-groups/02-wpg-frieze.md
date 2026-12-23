@@ -1,7 +1,7 @@
 ---
 title: Yedi friz grubu
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "83c485bf"
+source_hash: "ecbadcd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $G$ bir friz grubu olsun. $G$'ye, $k > 0$ ve $Q$ bir dönme matrisi olmak üzere
 - $r(x) = S_{\pi/2}x + b$ elemanı için $r^2 = \tau_{S_{\pi/2}b + b} = \tau_{(0, 2b_2)}$ olur. Bu yalnızca $b_2 = 0$ ise $T$ içindedir. O zaman $r$, $x = b_1/2$ düşey doğrusuna göre yansımadır.
 - $s(x) = S_0 x + b$ elemanı için $s^2 = \tau_{(2b_1, 0)}$ olur, dolayısıyla $2b_1$ bir tam sayıdır. $b_1$ bir tam sayı ise $\tau^{-b_1}s$, $y = b_2/2$ yatay doğrusuna göre yansımadır. $b_1$ bir tam sayı artı $1/2$ ise $s$, bu doğru boyunca bir kayan yansımadır ve $S_0$ matrisli hiçbir eleman yansıma olmaz.
 
-::: theorem thm:wpg-seven-friezes (Yedi friz grubu)
+::: theorem thm:wpg-seven-friezes (Yedi friz grubu) {lean="none: the proof is long and is left to a later pass"}
 Her friz grubu, bir benzerlik dönüşümüyle tablodaki yedi gruptan tek birine eşleniktir. Tablodaki her grup, $\tau = \tau_{(1, 0)}$ ve son sütundaki dönüşümler tarafından üretilir.
 
 | Ad | Uluslararası | Orbifold | $G_0$ | $\tau$ dışındaki üreteçler |

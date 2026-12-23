@@ -1,7 +1,7 @@
 ---
 title: "Polinomlardan kodlar"
 source: content/D5-coding-theory/07-reed-solomon-bch/01-rsb-opening.md
-source_hash: "d50debe6"
+source_hash: "e5f3fd71"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $\alpha_1, \dots, \alpha_n$, $\mathbb{F}_q$'nun birbirinden farklı elemanları,
 $$ \{ (f(\alpha_1), f(\alpha_2), \dots, f(\alpha_n)) : f \in L \} \subseteq \mathbb{F}_q^n . $$
 :::
 
+::: lean def:rsb-evaluation
+:::
+
 Noktalar birbirinden farklıdır, dolayısıyla $n \le q$'dur. 0 elemanı nokta olarak alınabilir. $f \mapsto (f(\alpha_1), \dots, f(\alpha_n))$ dönüşümü doğrusaldır, dolayısıyla bir değerlendirme kodu doğrusal bir koddur. Derecesi $n$'den küçük bütün polinomların uzayı için kod, interpolasyon gereğince $\mathbb{F}_q^n$'dir: her kelime, derecesi $n$'den küçük olan tek bir [[interpolating-polynomial|interpolasyon polinomuna]] aittir (@prop:dual-lagrange). Demek ki uzunluğu $n \le q$ olan her doğrusal kod bir değerlendirme kodudur. İyi olanlar $L$'nin iyi bir seçiminden gelir.
 
 Bu bölümde “derecesi $k$'den küçük” sözü 0 polinomunu da kapsar.
@@ -31,6 +34,9 @@ Bu bölümde “derecesi $k$'den küçük” sözü 0 polinomunu da kapsar.
 3. $y \leftarrow 0$ olsun, sonra $j = k - 1, \dots, 0$ için $y \leftarrow y \alpha_i + m_j$ olsun
 4. $c_i \leftarrow v_i y$
 5. çıktı: $c$
+:::
+
+::: lean alg:rsb-encode
 :::
 
 Çarpanlar Kısım 7.2'de gelir ve burada hepsi 1'dir. 3. adım Horner kuralıdır. `examples/D5/rs` içindeki `Encode` fonksiyonu $\mathbb{F}_q$'da en çok $kn$ toplama ve $(k + 1) n$ çarpma kullanır.

@@ -1,7 +1,7 @@
 ---
 title: "Pozitif kökler ve yükseklikler"
 source: content/A9-lie-algebras/07-root-systems/07-rsys-heights.md
-source_hash: "1eed399e"
+source_hash: "5e4bb852"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $k_\alpha \geq 0$ tam sayıları ile $\beta = \sum_{\alpha \in \Delta} k_\alpha\
 2. $n = \sum k_\alpha \geq 1$ tam sayısı üzerinden tümevarım kullanırız. $\beta \in \Delta$ ise toplamın tek bir terimi vardır. Bu, $n = 1$ durumunu kapsar. Değilse 1. madde, katsayılarının toplamı $n - 1$ olan bir $\beta - \alpha$ pozitif kökü verir. Tümevarımla bu kök, bütün kısmi toplamları $\Phi$'de olan bir basit kökler toplamıdır. $\alpha$'yı son terim olarak ekleriz.
 
 3. Aynı tümevarımı kullanırız. $\beta \in \Delta$ ise $p = 0$ alın. Değilse $\alpha$'yı 1. maddedeki gibi seçin. $\langle\beta, \alpha\rangle > 0$ olduğundan $s_\alpha(\beta)$ pozitif kökünün katsayılarının toplamı daha küçüktür. Tümevarımla bu kök, basit köklerle $s_{\alpha'_1} \cdots s_{\alpha'_p}(\alpha'')$'dür. Her iki tarafa $s_\alpha$ uygulayın.
+:::
+
+::: lean prop:rsys-add-simple
 :::
 
 1\. madde (R2)'yi iki kez gerektirir: fark için ve ikinci pozitif katsayı için.
@@ -60,10 +63,16 @@ for i := 0; i < len(roots); i++ {
 $\beta = \sum_{\alpha \in \Delta} k_\alpha\alpha$ bir kök olsun. $\operatorname{ht}(\beta) = \sum_{\alpha \in \Delta} k_\alpha$ sayısı, $\Delta$'ya göre, bu **kökün yüksekliği**dir (height of a root).
 :::
 
+::: lean def:rsys-height
+:::
+
 Yükseklik sıfırdan farklı bir tam sayıdır. Ancak ve ancak pozitif kökler için pozitiftir. Basit köklerin yüksekliği $1$'dir ve başka hiçbir kökünki $1$ değildir: katsayılarının toplamı $1$ olan bir pozitif kök basittir. @prop:rsys-add-simple önermesinin 2. maddesine göre yüksekliği $k$ olan bir kök, yüksekliği $k - 1$ olan bir kökten, bir basit kök eklenerek elde edilir. Demek ki $1$'den en büyüğüne kadar her yükseklik ortaya çıkar.
 
 ::: definition def:rsys-root-lattice (Kök kafesi)
 $n_\beta$'lar tam sayı olmak üzere bütün $\sum_{\beta \in \Phi} n_\beta\beta$ toplamlarının $Q$ kümesine $\Phi$'nin **kök kafesi** (root lattice) denir.
+:::
+
+::: lean def:rsys-root-lattice
 :::
 
 Bu, $E$'nin bir alt grubudur. (B2) gereğince $Q$'nun her elemanı $\Delta$'nın tam sayı katsayılı bir bileşimidir ve (B1) gereğince bu katsayılar biriciktir. Demek ki $Q$, herhangi bir kök sistemi tabanının koordinatlarında tam sayı noktalarından oluşur. Yükseklik bir $Q \to \mathbb{Z}$ homomorfizmasına genişler. $\mu \in Q$ ve $\alpha \in \Phi$ için, $\mu$'ye göre doğrusal olduğundan, $\langle\mu, \alpha\rangle \in \mathbb{Z}$'dir. Demek ki $s_\alpha(Q) = Q$'dur. Bir Lie cebiri için $Q$, adjoint modülün ağırlıklarını içerir.

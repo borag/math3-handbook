@@ -1,7 +1,7 @@
 ---
 title: "Bir indirgenemezlik testi"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/06-vdim-irreducible.md
-source_hash: "cd0418dd"
+source_hash: "bb6d0391"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ $k$ üzerindeki $m \times n$ matrisleri $\mathbb{A}^{mn}$'nin noktalarıyla özd
 
 ::: definition def:vdim-determinantal (Determinant varyetesi)
 $0 \le r \le \min(m, n)$ için rankı en çok $r$ olan $m \times n$ matrislerin $M_r = M_r(m, n) \subseteq \mathbb{A}^{mn}$ kümesine **determinant varyetesi** (determinantal variety) denir.
+:::
+
+::: lean def:vdim-determinantal
 :::
 
 Rankı $1$ olan $2 \times 3$ boyunda bir matrisin kaç parametresi vardır? Bu, bir $B \in k^2$ sütunu ile bir $C \in k^3$ satırının $BC$ çarpımıdır. Bunlar $5$ parametredir. Ama $(gB)(g^{-1}C)$ her $g \ne 0$ için aynı matristir. Demek ki bir parametre kaybolur ve boyutun $4$ olmasını bekleriz (@fig:vdim-ranks). Genel ispat aynıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzaylar ve Grassmann şemaları"
 source: content/G13-schemes/12-functor-of-points/04-fop-grassmannian.md
-source_hash: "be8ea700"
+source_hash: "93c6bd07"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Yukarıdaki dualite gereğince bu anlaşmayla $\mathbb{P}^n = \operatorname{Gr}(
 
 $r$ elemanlı bir $I \subseteq \{ 1, \dots, n \}$ kümesi için $\pi_I : \mathcal{O}_T^n \to \mathcal{O}_T^I$, $I$'daki koordinatlara izdüşüm olsun. $w_1, \dots, w_r$, $\mathcal{W}$'nin, $n \times r$ bir matrisin sütunları olarak yazılan bir yerel tabanı ise, $p_I(\mathcal{W})$, $I$'daki $r$ satırın determinantını gösterir. Bunlar *Plücker koordinatlarıdır*. Başka bir taban bunların hepsini aynı tersinir elemanla çarpar.
 
-::: theorem thm:fop-grassmannian (Grassmann şeması bir şemadır)
+::: theorem thm:fop-grassmannian (Grassmann şeması bir şemadır) {lean="none: Mathlib has no Grassmannian as a scheme"}
 $0 \le r \le n$ olsun.
 
 1. $\operatorname{Gr}(r, n)$ funktörü $\mathbb{Z}$ üzerindeki bir şemayla temsil edilir. Bu şemanın, her $I$ için bir tane olmak üzere, $\binom{n}{r}$ tane $U_I \cong \mathbb{A}^{r(n - r)}_{\mathbb{Z}}$ kümesinden oluşan bir açık örtüsü vardır.
@@ -72,7 +72,7 @@ $\operatorname{Gr}(2, 4)$'ün altı haritası. $\mathbb{F}_2$ üzerinde her biri
 
 $S$ üzerindeki bir vektör uzayları ailesi, bir $\mathcal{E}$ yerel serbest demetidir. Her lifin projektif uzayını, hepsini birden, oluşturabiliriz.
 
-::: definition def:fop-projective-bundle (Projektif lif demeti)
+::: definition def:fop-projective-bundle (Projektif lif demeti) {lean="none: Mathlib has no projective bundles"}
 $\mathcal{E}$, $S$ üzerinde sonlu ranklı bir yerel serbest demet olsun. $\mathbb{P}(\mathcal{E})$ **projektif lif demeti** (projective bundle), şu funktörü temsil eden $S$-şemasıdır:
 $$ (t : T \to S) \mapsto \{ \text{bölüm demetleri: } t^\ast\mathcal{E} \to \mathcal{L} \text{, burada } \mathcal{L} \text{ tersinir} \} . $$ {#eq:fop-projective-bundle}
 :::

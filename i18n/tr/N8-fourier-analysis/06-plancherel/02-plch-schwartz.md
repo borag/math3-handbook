@@ -1,7 +1,7 @@
 ---
 title: "Schwartz uzayı üzerinde Plancherel teoremi"
 source: content/N8-fourier-analysis/06-plancherel/02-plch-schwartz.md
-source_hash: "6a4b987d"
+source_hash: "aaffee01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ yani $\langle \hat f, \hat g \rangle = \langle f, g \rangle$ olur. Özel olarak 
 $\psi = \overline{\hat f}$ olsun. @thm:ftr-schwartz-invariant gereğince $\hat f$, dolayısıyla $\psi$ de $\mathcal{S}(\mathbb{R}^n)$'dedir. Eşleniği integralin içine alınca, $\mathcal{S}(\mathbb{R}^n)$ üzerinde Fourier ters çevirme teoremi gereğince şu geçerlidir:
 $$ \hat \psi(x) = \int \overline{\hat f(\xi)} \, e^{-2\pi i x \cdot \xi} \, d\xi = \overline{\int \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi} = \overline{f(x)} , $$
 Hem $g$ hem $\psi$ integrallenebilirdir, dolayısıyla çarpma formülü $\int \hat g \, \psi = \int g \, \hat \psi$ verir. Bu, @eq:plch-schwartz eşitliğidir. $g = f$ için $\lVert \hat f \rVert_2^2 = \lVert f \rVert_2^2$ olur.
+:::
+
+::: lean thm:plch-schwartz
 :::
 
 Ters dönüşüm de normları korur, çünkü $\check g(x) = \hat g(-x)$'tir ve $x \mapsto -x$ yansıması integralleri korur. İspat ters çevirmeyi kullandı, @thm:ftr-inversion teoreminin ispatı da Gauss fonksiyonuna dayanır.

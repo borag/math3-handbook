@@ -1,7 +1,7 @@
 ---
 title: "Uzaklık ve ağırlık"
 source: content/D5-coding-theory/01-codes-channel/02-chan-distance.md
-source_hash: "df2ecebd"
+source_hash: "a8d8942b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $D(x, y) = \{ i : x_i \ne y_i \}$ olsun; böylece $d(x, y) = |D(x, y)|$ olur. Bu
 $$ d(x, z) \le |D(x, y) \cup D(y, z)| \le |D(x, y)| + |D(y, z)| = d(x, y) + d(y, z) . $$
 :::
 
+::: lean prop:chan-metric
+:::
+
 Bu üç özelliğe sahip bir uzaklığa metrik, bir metriği olan bir kümeye de metrik uzay denir. Demek ki $A^n$, Hamming uzaklığıyla birlikte, $q^n$ noktalı bir metrik uzaydır. 3. madde üçgen eşitsizliğidir. N3 (Gerçek Analiz) aynı metriği bir örnek olarak kullanır.
 
 D1'in $Q_n$ [[hypercube-graph|hiperküpünün]] köşeleri uzunluğu $n$ olan ikili kelimelerdir ve yalnız bir yerde farklı olan iki kelime arasında bir ayrıt vardır.
@@ -45,6 +48,9 @@ Bir cisim üzerinde kelimeleri çıkarabiliriz ve uzaklık bir tek vektörün b�
 $F$ bir cisim olsun. Bir $x \in F^n$ vektörünün **Hamming ağırlığı** (Hamming weight) $\operatorname{wt}(x)$, sıfırdan farklı koordinatlarının sayısıdır: $\operatorname{wt}(x) = |\{ i : x_i \ne 0 \}|$.
 :::
 
+::: lean def:chan-weight
+:::
+
 Demek ki $\operatorname{wt}(0110011) = 4$ ve $\operatorname{wt}(x) = d(x, 0)$.
 
 ::: proposition prop:chan-weight-distance (Uzaklık farkın ağırlığıdır)
@@ -55,12 +61,18 @@ $F$ bir cisim ve $x, y \in F^n$ olsun. O zaman $d(x, y) = \operatorname{wt}(x - 
 $x - y$'nin $x_i - y_i$ koordinatı ancak ve ancak $x_i = y_i$ ise 0'dır. İkinci iddia için $(x + z) - (y + z) = x - y$.
 :::
 
+::: lean prop:chan-weight-distance
+:::
+
 $\mathbb{F}_2$ üzerinde çıkarma toplamadır, bu yüzden $d(x, y) = \operatorname{wt}(x + y)$. Örneğin $10110 + 00101 = 10011$ kelimesinin ağırlığı 3'tür. İkinci iddia, @sec:chan-opening kısmındaki aramanın $000000$'ı koda koymasına izin veren adımdır.
 
 ## Hamming yuvarları
 
 ::: definition def:chan-ball (Hamming yuvarı)
 $x \in A^n$ ve $r \ge 0$ bir tam sayı olsun. $x$ etrafındaki $r$ yarıçaplı **Hamming yuvarı** (Hamming ball) $B(x, r) = \{ y \in A^n : d(x, y) \le r \}$ kümesidir.
+:::
+
+::: lean def:chan-ball
 :::
 
 $\{0, 1\}^3$ içindeki $B(000, 1)$ yuvarı $\{000, 100, 010, 001\}$'dir; bu, @fig:chan-cube içindeki koyu köşe ve komşularıdır. Bir yuvarın büyüklüğü merkezine bağlı değildir.
@@ -74,6 +86,9 @@ $$ |B(x, r)| = V_q(n, r) = \sum_{i=0}^{r} \binom{n}{i} (q - 1)^i . $$ {#eq:chan-
 $x$'e uzaklığı $i$ olan bir $y$ kelimesi seçmek için önce $i$ konumdan oluşan $D(x, y)$ kümesini $\binom{n}{i}$ yolla seçin ([[binomial-coefficient|binom katsayıları]]). Sonra bu kümenin her $j$ konumunda $x_j$'den farklı bir harf seçin; bu, toplam $(q - 1)^i$ yolla yapılır. $i = 0, \dots, r$ üzerinden toplayın.
 :::
 
+::: lean thm:chan-ball-volume
+:::
+
 Örneğin $V_2(7, 1) = 8$, $V_3(4, 1) = 9$ ve $V_2(23, 3) = 2^{11}$'dir; dolayısıyla 3 yarıçaplı $2^{12}$ yuvar $\{0, 1\}^{23}$ kümesini tam olarak doldurabilir. Bölüm 3, Golay kodunun bunu yaptığını gösterir.
 
 Program $V_q(n, r)$'yi büyük tam sayılarla hesaplar ve her terimden sonrakine bir çarpma ve kalansız bir bölmeyle geçer.
@@ -84,6 +99,9 @@ Program $V_q(n, r)$'yi büyük tam sayılarla hesaplar ve her terimden sonrakine
 3. | $v \leftarrow v + t$ olsun
 4. | $t \leftarrow t \, (n - i)(q - 1)/(i + 1)$ olsun
 5. $v$'yi döndürün
+:::
+
+::: lean alg:chan-ball
 :::
 
 ```go file=examples/D5/channel/channel.go region=ball

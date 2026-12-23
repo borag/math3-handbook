@@ -1,7 +1,7 @@
 ---
 title: "Berlekamp-Massey algoritması"
 source: content/D5-coding-theory/08-berlekamp-welch/06-bwd-massey.md
-source_hash: "e6e7c9e9"
+source_hash: "961c543a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ s_j + c_1 s_{j-1} + \dots + c_L s_{j-L} = 0 \qquad (L \le j < M) . $$ {#eq:bw
 
 ::: definition def:bwd-linear-complexity (Doğrusal karmaşıklık)
 Sonlu bir $s_0, \dots, s_{M-1}$ dizisinin **doğrusal karmaşıklık** (linear complexity) değeri, diziyi uzunluğu $L$ olan bir yazmacın ürettiği en küçük $L \ge 0$'dır.
+:::
+
+::: lean def:bwd-linear-complexity
 :::
 
 Demek ki $0 \le L \le M$'dir. Yalnızca bütün terimleri 0 olan bir dizi için $L = 0$'dır. $0, 0, 0, 1$ dizisi için $L = 4$'tür: $L \le 3$ için $j = 3$ denklemi $1 = 0$ derdi.

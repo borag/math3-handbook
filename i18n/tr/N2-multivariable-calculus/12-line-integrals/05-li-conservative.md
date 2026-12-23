@@ -1,7 +1,7 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "8ce6ffcf"
+source_hash: "13848e82"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım hangi alanların bir gradyan olduğunu soruyor. Her gradyan, kısmi t
 
 ::: definition def:conservative-field (Korunumlu alan)
 $U \subseteq \mathbb{R}^n$ açık olsun ve $\mathbf{F} \colon U \to \mathbb{R}^n$ sürekli olsun. $U$ üzerinde $\nabla f = \mathbf{F}$ olacak biçimde $C^1$ sınıfından bir $f \colon U \to \mathbb{R}$ fonksiyonu varsa $\mathbf{F}$ alanına **korunumlu alan** (conservative field) denir. Böyle bir $f$ fonksiyonuna $\mathbf{F}$'nin bir **potansiyel fonksiyonu** (potential function) ya da kısaca bir potansiyeli denir. $\mathbf{F}$'ye gradyan alanı da deriz.
+:::
+
+::: lean def:conservative-field
 :::
 
 $f$ bir potansiyelse, her $c$ sabiti için $f + c$ de bir potansiyeldir. Yol bağlantılı bir açık kümede başka potansiyel yoktur. $f$ ve $g$ potansiyel ise $\nabla(f - g) = \mathbf{0}$ olur ve @thm:gradient-theorem gereğince $f - g$, $U$ içindeki her parçalı pürüzsüz eğrinin iki ucunda aynı değeri alır. Sonraki lemma, herhangi iki nokta arasında böyle bir eğri verir.
@@ -77,6 +80,9 @@ $$ \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i} \quad \
 Düzlemde, $\mathbf{F} = (P, Q)$ ile koşul $\partial P / \partial y = \partial Q / \partial x$ olur.
 :::
 
+::: lean def:closed-field
+:::
+
 ::: proposition prop:li-conservative-closed (Korunumlu alanlar kapalıdır)
 $C^1$ sınıfından bir korunumlu alan kapalıdır.
 :::
@@ -99,6 +105,9 @@ $\mathbb{R}^3$ üzerindeki $\mathbf{F}(x, y, z) = (yz, \, xz + 2y, \, xy)$ alan�
 
 ::: definition def:star-shaped (Yıldız biçimli küme)
 $\mathbf{c} \in U$ olmak üzere, her $\mathbf{x} \in U$ için $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası $U$ içinde kalıyorsa, $U \subseteq \mathbb{R}^n$ kümesi $\mathbf{c}$ noktasına göre **yıldız biçimli**dir (star-shaped).
+:::
+
+::: lean def:star-shaped
 :::
 
 Bir [[convex-set|dışbükey küme]], kendi her noktasına göre yıldız biçimlidir. Dolayısıyla yuvarlar, kutular ve $\mathbb{R}^n$ yıldız biçimlidir. $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$ gibi, bir yarı doğrusu çıkarılmış düzlem $(1, 0)$ noktasına göre yıldız biçimlidir ama dışbükey değildir. Bir halka yıldız biçimli değildir (@fig:li-star-shaped).

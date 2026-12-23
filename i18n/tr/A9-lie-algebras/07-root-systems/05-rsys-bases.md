@@ -1,7 +1,7 @@
 ---
 title: "Tabanlar"
 source: content/A9-lie-algebras/07-root-systems/05-rsys-bases.md
-source_hash: "cef6dee5"
+source_hash: "42f237cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,10 +19,16 @@ $\Phi$, $E$'de bir kök sistemi olsun. Aşağıdaki iki özelliği olan bir $\De
 $\Delta$'nın elemanlarının her birine, bu tabanın bir **basit kök**ü (simple root) denir.
 :::
 
+::: lean def:rsys-base
+:::
+
 (B1) gereğince $k_\alpha$ katsayıları biriciktir ve $\ell$ rank olmak üzere $\Delta$'nın $\ell$ elemanı vardır. Kök sisteminin tabanı, vektör uzayının tabanıyla aynı şey değildir: (B2) daha fazlasını ister. $A_2$'de @fig:rsys-a2 içindeki $\alpha$ ve $\alpha + \beta$ kökleri, bir vektör uzayı olarak düzlemin bir tabanıdır. Ama $\beta = (\alpha + \beta) - \alpha$'nın her iki işaretten katsayıları vardır.
 
 ::: definition def:rsys-positive (Pozitif ve negatif kökler)
 $\Delta$, $\Phi$'nin bir tabanı olsun. $k_\alpha$ katsayılarının hepsi $\geq 0$ olan bir köke $\Delta$'ya göre **pozitif kök** (positive root) denir. Hepsi $\leq 0$ ise ona negatif kök denir. İki küme için $\Phi^+$ ve $\Phi^-$ yazarız.
+:::
+
+::: lean def:rsys-positive
 :::
 
 $0 \notin \Phi$ olduğundan hiçbir kök her iki kümede birden değildir. Demek ki $\Phi$, $\Phi^+$ ile $\Phi^- = -\Phi^+$'nın ayrık birleşimidir ve ikisinin her birinde köklerin yarısı vardır.
@@ -47,6 +53,9 @@ $\alpha \neq \beta$, $\Phi$'nin bir tabanının iki elemanı ya da düzenli bir 
 
 ::: proof
 Her iki durumda da $\alpha \neq -\beta$'dır. $(\alpha, \beta) > 0$ olduğunu varsayın. @cor:rsys-difference gereğince $\alpha - \beta$ bir köktür. Bir tabanda bu, $1$ ve $-1$ katsayılarının işaretleri farklı olduğundan (B2) ile çelişir. Şimdi $\alpha, \beta \in \Delta(\gamma)$ olsun. $\alpha - \beta$ ve $\beta - \alpha$ köklerinden biri $\Phi^+(\gamma)$'dadır. Bu $\alpha - \beta$ ise $\alpha = (\alpha - \beta) + \beta$ ayrışabilirdir. $\beta - \alpha$ ise $\beta = (\beta - \alpha) + \alpha$ ayrışabilirdir. İkisi de çelişkidir.
+:::
+
+::: lean lem:rsys-obtuse
 :::
 
 Aynı açık yarı uzayın içinde olan ve hiçbir dar açı oluşturmayan vektörler bağımsızdır. Bu, Öklid geometrisinin bir olgusudur ve kök sistemlerinin hiçbir aksiyomunu gerektirmez.
@@ -80,6 +89,9 @@ $\Phi$, $E$'de bir kök sistemi olsun.
 2. $\Delta$, pozitif kökleri $\Phi^+$ olan bir kök sistemi tabanı olsun. $\Delta$, $E$ vektör uzayının bir tabanı olduğundan $E \to \mathbb{R}^\ell$, $v \mapsto ((v, \alpha))_{\alpha \in \Delta}$ doğrusal dönüşümü birebirdir: vektör uzayının bir tabanına ortogonal olan bir vektör $0$'dır. Boyutlar eşittir, dolayısıyla dönüşüm birebir örtendir. Demek ki öyle bir $\gamma \in E$ vardır ki her $\alpha \in \Delta$ için $(\gamma, \alpha) = 1$ olur. Bir $\beta = \sum k_\alpha\alpha$ kökü için $(\beta, \gamma) = \sum k_\alpha$ elde ederiz. Bu, $\beta \in \Phi^+$ ise pozitif, $\beta \in \Phi^-$ ise negatif bir tam sayıdır. Demek ki $\gamma$ düzenlidir ve $\Phi^+(\gamma) = \Phi^+$'dır.
 
 $\alpha \in \Delta$ olsun. $\beta_1, \beta_2 \in \Phi^+(\gamma)$ olmak üzere $\alpha = \beta_1 + \beta_2$ ise $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$'dir; bu bir çelişkidir. Demek ki $\alpha \in \Delta(\gamma)$ ve $\Delta \subseteq \Delta(\gamma)$'dır. 1. maddeye göre her iki küme $\Phi$'nin tabanıdır, dolayısıyla ikisinin de $\ell$ elemanı vardır. Demek ki $\Delta = \Delta(\gamma)$'dır.
+:::
+
+::: lean thm:rsys-base-exists
 :::
 
 İspat (R4)'ü, iki kökün farkının bir kök olması gereken @lem:rsys-obtuse içinde kullanır. (R2) aynı yerde, @prop:rsys-pairs aracılığıyla girer. (R3) iki kez girer: $-\alpha \in \Phi$ verir ve @cor:rsys-difference ispatında kullanılır. (R1)'deki germe koşulu (B1)'i verir.

@@ -1,7 +1,7 @@
 ---
 title: "Diyagramların kök sistemleri"
 source: content/A9-lie-algebras/09-dynkin-classification/06-dynk-construction.md
-source_hash: "027d27ba"
+source_hash: "97349c3f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ Bölüm 7'deki, $G_2$'nin Hasse diyagramında en üstte yalnız bir kök vardır
 
 ::: definition def:dynk-highest-root (En yüksek kök)
 $\Phi$ indirgenemez ve $\Delta$ onun bir tabanı olsun. Yüksekliği en büyük olan $\theta$ pozitif köküne $\Phi$'nin $\Delta$'ya göre **en yüksek kök**ü (highest root) denir.
+:::
+
+::: lean def:dynk-highest-root
 :::
 
 ::: proposition prop:dynk-highest (En yüksek kök biriciktir) {lean="none: the uniqueness of the highest root needs a long argument on irreducible root systems; Mathlib does not have it"}

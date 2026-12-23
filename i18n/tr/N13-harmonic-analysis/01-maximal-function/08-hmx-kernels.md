@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve sınır değerleri"
 source: content/N13-harmonic-analysis/01-maximal-function/08-hmx-kernels.md
-source_hash: "b6a65138"
+source_hash: "6e57b9f7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $f$'nin bir yuvar üzerindeki ortalaması, $\frac{1}{\omega_n r^n} 1_{B_r(0)}$ i
 
 $\mathbb{R}^n$ üzerinde bir $k$ fonksiyonu ve $t > 0$ için $k_t(x) = t^{-n} k(x/t)$ olsun. Bu, integrali korur. Azalan bir $\psi_0 : (0, \infty) \to [0, \infty)$ fonksiyonuyla, bütün $x \ne 0$ için $|k(x)| \le \psi(x)$ ve $\psi(x) = \psi_0(|x|)$ ise bir $\psi$ fonksiyonuna $k$'nin bir **radyal majorant**ı (radial majorant) denir.
 
-::: theorem thm:hmx-majorant (Evrişimler ve maksimal fonksiyon)
+::: theorem thm:hmx-majorant (Evrişimler ve maksimal fonksiyon) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 $k$, $\mathbb{R}^n$ üzerinde, bir $\psi \in L^1(\mathbb{R}^n)$ radyal majorantı olan ölçülebilir bir fonksiyon olsun. Her $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ ve her $x$ için
 $$ \sup_{t > 0} \int |k_t(y)| \, |f(x - y)| \, dy \le \lVert \psi \rVert_1 \, Mf(x) . $$ {#eq:hmx-majorant}
 Özellikle, $Mf$'nin sonlu olduğu her yerde $\sup_{t > 0} |f * k_t| \le \lVert \psi \rVert_1 \, Mf$'dir.
@@ -57,7 +57,7 @@ $1 \le p \le \infty$ ve $f \in L^p(\mathbb{R}^n)$ için $f$'nin Poisson genişle
 
 $u$, yarı uzayın sınırında $f$'ye geri döner mi? Hemen her $x$ için, $(x, 0)$'a giden ve yarı uzayın sınırına fazla yaklaşmayan her yol boyunca $f(x)$ limitini istiyoruz. $\beta > 0$ için $\{(y, t) : |y - x| < \beta t\}$ kümesi, tepesi $(x, 0)$'da olan bir konidir. Her $\beta > 0$ için, $(y, t)$ bu koninin içinde $(x, 0)$'a giderken $u(y, t) \to L$ ise yarı uzay üzerindeki bir $u$ fonksiyonunun $x$'te $L$ **teğetsel olmayan limit**i (nontangential limit) vardır.
 
-::: theorem thm:hmx-fatou (Teğetsel olmayan limitler)
+::: theorem thm:hmx-fatou (Teğetsel olmayan limitler) {lean="none: the proof needs the bound of the Poisson extension by the maximal function, which this library has not stated yet"}
 $1 \le p \le \infty$ ve $f \in L^p(\mathbb{R}^n)$ olsun ve $u$ onun Poisson genişlemesi olsun.
 
 1. Her $\beta > 0$ ve her $x$ için

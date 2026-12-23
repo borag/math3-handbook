@@ -1,13 +1,16 @@
 ---
 title: "RM(r, m) kodları"
 source: content/D5-coding-theory/09-reed-muller/02-rmc-definition.md
-source_hash: "4e3cf14a"
+source_hash: "d272311f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:rmc-rm (Reed-Muller kodu)
 $0 \le r \le m$ olsun. Uzunluğu $2^m$ olan ve indirgenmiş polinomunun derecesi en çok $r$ olan bütün kelimelerin kümesine, mertebesi $r$ olan **Reed-Muller kodu** (Reed-Muller code) denir ve bu kod $\operatorname{RM}(r, m)$ ile gösterilir. Ayrıca $\operatorname{RM}(-1, m) = \{0\}$ deriz.
+:::
+
+::: lean def:rmc-rm
 :::
 
 Derecesi en çok $r$ olan iki indirgenmiş polinomun toplamı, derecesi en çok $r$ olan bir indirgenmiş polinomdur, dolayısıyla bu bir doğrusal koddur. (Sıfır polinomu burada her $r$ için sayılır.) Noktaların sırası @eq:rmc-order ile verilen sıradır. Başka bir sıra denk bir kod verir (@def:lcod-equivalent). Bu bölümde, başka bir bölümden bir kod için “o koddur” demek, konumların sırası farkıyla eşit demektir.
@@ -19,6 +22,9 @@ $$ k = \sum_{i=0}^{r} \binom{m}{i} . $$ {#eq:rmc-dimension}
 
 ::: proof
 $|S| \le r$ olan $x_S$ tek terimlilerinin kelimeleri kodu gerer. @prop:rmc-polynomials önermesindeki teklik gereğince bunların aşikâr olmayan hiçbir toplamı sıfır kelimesi değildir, dolayısıyla bağımsızdırlar. $|S| = i$ olan $\binom{m}{i}$ tane $S$ kümesi vardır.
+:::
+
+::: lean thm:rmc-dimension
 :::
 
 Demek ki $\operatorname{RM}(1, 5)$'in boyutu $1 + 5 = 6$'dır. Bu, açılıştaki koddur.
@@ -34,6 +40,9 @@ $$ \sum_{x \in \mathbb{F}_2^m} c(x) = a_{\{1, \dots, m\}} . $$ {#eq:rmc-sum}
 
 ::: proof
 $x_S$'nin kelimesinde $2^{m - |S|}$ tane 1 harfi vardır. Bu sayı yalnızca $|S| = m$ için tek sayıdır. Demek ki $\mathbb{F}_2$'de toplama yalnızca $x_1 x_2 \cdots x_m$ tek terimlisi katkı verir.
+:::
+
+::: lean lem:rmc-sum
 :::
 
 Bir kelimenin ağırlığı ancak ve ancak harflerinin toplamı 0 ise çift sayıdır. Demek ki $m \ge 1$ için $\operatorname{RM}(m - 1, m)$ kodu çift ağırlık kodudur.

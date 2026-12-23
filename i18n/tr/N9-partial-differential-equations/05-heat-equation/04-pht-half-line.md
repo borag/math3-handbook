@@ -1,7 +1,7 @@
 ---
 title: "Yarı doğru"
 source: content/N9-partial-differential-equations/05-heat-equation/04-pht-half-line.md
-source_hash: "42dc2584"
+source_hash: "8879adcd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ fonksiyonu $[0, \infty) \times \mathbb{R}$ üzerinde sınırlıdır, $u_t = k u_
 
 ::: proof
 Karmaşık bir $\mu$ sayısıyla bir $e^{i\omega t - \mu x}$ çözümü arayın. Denklem ancak ve ancak $i\omega = k\mu^2$ ise sağlanır. $(1 + i)^2 = 2i$ olduğundan, gerçek kısmı pozitif olan kök $\mu = (1 + i)\beta$'dır. Denklem doğrusaldır ve katsayıları gerçektir, dolayısıyla $B e^{i\omega t - (1 + i)\beta x}$'in gerçek kısmı da bir çözümdür ve bu, @eq:pht-cellar fonksiyonudur.
+:::
+
+::: lean prop:pht-cellar
 :::
 
 $x$ derinliğinde genlik $e^{-\beta x}$ katına iner ve salınım $\frac{\beta x}{\omega}$ kadar geç gelir.

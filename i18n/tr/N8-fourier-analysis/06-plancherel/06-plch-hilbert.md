@@ -1,7 +1,7 @@
 ---
 title: "Hilbert dönüşümü"
 source: content/N8-fourier-analysis/06-plancherel/06-plch-hilbert.md
-source_hash: "5cebc44a"
+source_hash: "0dc55212"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:plch-hilbert (Hilbert dönüşümü)
 $f \in L^2(\mathbb{R})$ için $f$'nin **Hilbert dönüşümü** (Hilbert transform) şudur:
 $$ H f = \mathcal{F}^{-1} \big( m \, \mathcal{F} f \big) , \qquad m(\xi) = -i \operatorname{sgn}(\xi) . $$
+:::
+
+::: lean def:plch-hilbert
 :::
 
 ::: theorem thm:plch-hilbert-unitary ($L^2$ üzerinde Hilbert dönüşümü) {lean="none: Mathlib has no Hilbert transform"}

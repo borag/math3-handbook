@@ -1,7 +1,7 @@
 ---
 title: Düzlem kafesleri ve kristalografik kısıtlama
 source: content/G2-classical-geometry/04-wallpaper-groups/03-wpg-lattices.md
-source_hash: "27775962"
+source_hash: "2d8d5ad8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bir düzlem kafesinin $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ ve
 
 Satranç tahtası kafesinin $(1, 1)$, $(1, -1)$ tabanı indirgenmiştir. $\mathbb{Z}^2$ için $(1, 0)$, $(1, 1)$ tabanı indirgenmiş değildir, çünkü $2 (1, 0) \cdot (1, 1) = 2 > 1$.
 
-::: proposition prop:wpg-reduced-basis (İndirgenmiş tabanlar)
+::: proposition prop:wpg-reduced-basis (İndirgenmiş tabanlar) {lean="none: the proof is long and is left to a later pass"}
 1. Her düzlem kafesinin bir indirgenmiş tabanı vardır.
 2. $\mathbf{u}, \mathbf{v}$ indirgenmiş bir taban olsun. O zaman $\mathbf{u}$, $\Lambda$'nın sıfırdan farklı en kısa vektörlerinden biridir. $\mathbf{v}$ ise $\Lambda$'nın $\mathbb{R}\mathbf{u}$ doğrusu üzerinde olmayan en kısa vektörlerinden biridir. $\Lambda$'nın bu doğrunun dışında kalan ve uzunluğu $\lVert \mathbf{v} \rVert$ olan vektörleri $\pm\mathbf{v}$ vektörleridir. $\varepsilon = \pm 1$ olmak üzere $2\mathbf{u} \cdot \mathbf{v} = \varepsilon \lVert \mathbf{u} \rVert^2$ ise bunlara $\pm(\mathbf{v} - \varepsilon\mathbf{u})$ da eklenir.
 :::
@@ -43,7 +43,7 @@ $\mathbf{u} = (5, 3)$ ve $\mathbf{v} = (8, 5)$ alın. O zaman $\mathbf{u} \cdot 
 
 İndirgenmiş bir taban bize kafesin grubunu söyler. @fig:wpg-lattices içindeki resim beş durumu gösteriyor.
 
-::: theorem thm:wpg-five-lattices (Düzlem kafeslerinin beş tipi)
+::: theorem thm:wpg-five-lattices (Düzlem kafeslerinin beş tipi) {lean="none: the proof is long and is left to a later pass"}
 $\mathbf{u}, \mathbf{v}$, bir $\Lambda$ düzlem kafesinin indirgenmiş bir tabanı olsun. O zaman $H(\Lambda)$ tabloda verilir.
 
 | Tip | İndirgenmiş taban | $H(\Lambda)$ |
@@ -71,7 +71,7 @@ $\lVert \mathbf{u} \rVert = \lVert \mathbf{v} \rVert$ olsun. $2\mathbf{u} \cdot 
 Düzlem kafeslerinin beş tipi. Her panelde iki ok indirgenmiş bir tabanı gösterir ve gölgeli paralelkenar bu tabanın gerdiği hücredir.
 :::
 
-::: definition def:wpg-lattice-type (Kafes tipi)
+::: definition def:wpg-lattice-type (Kafes tipi) {lean="none: the definition uses the group of the symmetries of a lattice, which this library has not defined yet"}
 $H(\Lambda) = C_2$ ise $\Lambda$ düzlem kafesi eğiktir, $H(\Lambda) = D_4$ ise karedir, $H(\Lambda) = D_6$ ise altıgendir. $H(\Lambda) = D_2$ ise, $H(\Lambda)$'nın iki aynası üzerindeki vektörlerden oluşan bir tabanı varsa dikdörtgen, böyle bir tabanı yoksa merkezli dikdörtgendir. Bu beş türün her birine bir **kafes tipi** (lattice type) denir.
 :::
 
@@ -79,7 +79,7 @@ Tanım yalnızca $\Lambda$'yı kullanır ve @thm:wpg-five-lattices tipi herhangi
 
 Şimdi asıl kısıtlamaya geliyoruz: **kristalografik kısıtlama** (crystallographic restriction). Düzgün bir beşgenin mertebesi $5$ olan bir dönmesi vardır ama hiçbir kafesin yoktur.
 
-::: theorem thm:wpg-crystallographic (Kristalografik kısıtlama)
+::: theorem thm:wpg-crystallographic (Kristalografik kısıtlama) {lean="none: the proof is long and is left to a later pass"}
 Bir $R_\theta$ dönme matrisi bir $\Lambda$ düzlem kafesini kendi üzerine eşliyorsa, $R_\theta$'nın mertebesi $1$, $2$, $3$, $4$ ya da $6$'dır.
 :::
 

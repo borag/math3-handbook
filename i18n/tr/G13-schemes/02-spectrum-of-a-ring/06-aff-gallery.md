@@ -1,7 +1,7 @@
 ---
 title: "Bir galeri"
 source: content/G13-schemes/02-spectrum-of-a-ring/06-aff-gallery.md
-source_hash: "0a9cc81f"
+source_hash: "6aaa2084"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Her $D(f)$ temel açık kümesi bir afin şemadır. $k$ üzerindeki doğruda her
 İki temel açık kümenin birleşimi olarak, orijini çıkarılmış düzlem. $D(x)$ üzerindeki fonksiyonların paydası $x$'in bir kuvveti, $D(y)$ üzerindekilerin paydası $y$'nin bir kuvveti olabilir. Birleşim üzerindeki bir fonksiyon iki halkadadır ve o zaman paydası yoktur.
 :::
 
-::: proposition prop:aff-punctured (Delinmiş düzlem afin değildir)
+::: proposition prop:aff-punctured (Delinmiş düzlem afin değildir) {lean="none: the proof is long and is left to a later pass"}
 $k$ bir cisim, $X = \operatorname{Spec} k[x, y]$, $o$ noktası $(x, y)$ ve $U = X \setminus \{o\}$, $\mathcal{O}_U = \mathcal{O}_X|_U$ demetiyle birlikte olsun.
 
 1. $k[x, y] = \Gamma(X, \mathcal{O}_X) \to \Gamma(U, \mathcal{O}_U)$ kısıtlaması bir izomorfizmadır.

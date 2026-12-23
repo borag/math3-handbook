@@ -1,7 +1,7 @@
 ---
 title: Lagrange teoremi
 source: content/N2-multivariable-calculus/09-lagrange/02-lag-theorem.md
-source_hash: "1c4de0bb"
+source_hash: "8b3482bd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Böylece $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$ olur. $\nabla g(\
 @eq:lag-rule eşitliğindeki $\lambda$ sayısına $\mathbf{a}$ noktasının **Lagrange çarpanı** (Lagrange multiplier) denir. $f$ ve $g = c$ kısıtının **Lagrange fonksiyonu** (Lagrange function) şudur:
 $$ L(\mathbf{x}, \lambda) = f(\mathbf{x}) - \lambda \big( g(\mathbf{x}) - c \big) , $$
 bu, $(\mathbf{x}, \lambda)$ olmak üzere $n + 1$ değişkenli bir fonksiyondur.
+:::
+
+::: lean def:lagrange-multiplier
 :::
 
 $L$ fonksiyonunun $x_1, \dots, x_n$'ye göre kısmi türevleri $\nabla f - \lambda \nabla g$ vektörünün koordinatlarıdır ve $\lambda$'ya göre kısmi türevi $c - g(\mathbf{x})$'tir. Bu yüzden $L$ fonksiyonunun kritik noktaları tam olarak şu $n + 1$ denklemin çözümleridir:
@@ -80,6 +83,9 @@ $$ \frac{d}{dc} f(\mathbf{a}(c)) = \lambda(c) . $$
 
 ::: proof
 Zincir kuralına göre $\frac{d}{dc} f(\mathbf{a}(c)) = \nabla f(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = \lambda(c) \, \nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c)$ olur. $g(\mathbf{a}(c)) = c$ eşitliğinin türevini alın: zincir kuralı $\nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = 1$ verir.
+:::
+
+::: lean prop:lag-multiplier-rate
 :::
 
 Böylece $\lambda$, kısıt gevşetildiğinde en iyi değerin değişme hızıdır. $f$'nin bir kâr, $g \le c$'nin bir bütçe olduğu iktisatta $\lambda$, bütçenin bir birim artmasının getirdiği değerdir ve gölge fiyat adını alır.

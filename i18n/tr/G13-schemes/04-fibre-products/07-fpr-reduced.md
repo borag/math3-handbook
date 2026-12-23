@@ -1,7 +1,7 @@
 ---
 title: "İndirgenmiş yapı ve görüntü"
 source: content/G13-schemes/04-fibre-products/07-fpr-reduced.md
-source_hash: "a2ba744c"
+source_hash: "2113444e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir $X$ şemasının bir kapalı alt şemasını tanımlamak için her afin açık küme için bir ideal veririz. İdeallerin daha küçük kümeler üzerinde uyuşması gerekir.
 
-::: lemma lem:fpr-ideals (İdeallerden kapalı alt şemalar)
+::: lemma lem:fpr-ideals (İdeallerden kapalı alt şemalar) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema olsun. Her $U$ afin açık kümesi için $I_U$, her $f \in \mathcal{O}_X(U)$ için $I_{U_f} = I_U\,\mathcal{O}_X(U)_f$ olacak biçimde, $\mathcal{O}_X(U)$'nun bir ideali olsun.
 
 1. Her $U$ afin açık kümesi için $i^{-1}(U) = \operatorname{Spec}\mathcal{O}_X(U)/I_U$ olan yalnız bir $i : Z \to X$ kapalı alt şeması vardır.
@@ -28,7 +28,7 @@ $X$ bir şema olsun. Her $U$ afin açık kümesi için $I_U$, her $f \in \mathca
 
 ## İndirgenmiş yapı
 
-::: proposition prop:fpr-reduced (Kapalı bir küme üzerindeki indirgenmiş yapı)
+::: proposition prop:fpr-reduced (Kapalı bir küme üzerindeki indirgenmiş yapı) {lean="none: the proof is long and is left to a later pass"}
 $Z$, bir $X$ şemasının kapalı bir alt kümesi olsun. $X$'in, altta yatan kümesi $Z$ olan yalnız bir indirgenmiş kapalı alt şeması vardır. Bir $U$ afin açık kümesi üzerinde ideali şudur:
 $$ I_U = \{ a \in \mathcal{O}_X(U) : a(x) = 0 \text{, şu noktaların hepsinde: } x \in Z \cap U \} . $$ {#eq:fpr-vanishing}
 $T$ indirgenmiş bir şema ve $g : T \to X$, $g(T) \subseteq Z$ olan bir morfizma olsun. O zaman $g$ bu kapalı alt şema üzerinden yalnız bir biçimde çarpanlanır.
@@ -57,7 +57,7 @@ Buna $Z$ üzerindeki **indüklenmiş indirgenmiş yapı** (reduced induced struc
 
 Bir morfizmanın görüntüsü bir kümedir. Görüntüyü içeren ve olabildiğince küçük olan bir kapalı alt şema arıyoruz. Bir $g : T \to X$ morfizmasına, $X$'in her $U$ afin açık kümesi için $g^{-1}(U)$ kuazi kompakt ise *kuazi kompakt* deriz. Bölüm 5 bu morfizmaları inceler. $T$ ve $X$ afin ise $g^{-1}(U) = T \times_X U$, @lem:fpr-affine gereğince afindir, dolayısıyla $g$ kuazi kompakttır.
 
-::: proposition prop:fpr-image (Şema anlamında görüntü)
+::: proposition prop:fpr-image (Şema anlamında görüntü) {lean="none: the proof is long and is left to a later pass"}
 $g : T \to X$ kuazi kompakt bir morfizma olsun. $I_U = \ker\big(\mathcal{O}_X(U) \to \Gamma(g^{-1}(U), \mathcal{O}_T)\big)$ idealleri $X$'in bir $Z$ kapalı alt şemasını tanımlar.
 
 1. $g$ morfizması $Z$ üzerinden çarpanlanır. $g$ bir $Z'$ kapalı alt şeması üzerinden çarpanlanıyorsa $Z \to X$, $Z'$ üzerinden çarpanlanır.

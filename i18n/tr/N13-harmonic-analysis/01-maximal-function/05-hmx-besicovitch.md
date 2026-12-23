@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir ölçü"
 source: content/N13-harmonic-analysis/01-maximal-function/05-hmx-besicovitch.md
-source_hash: "7c4f0629"
+source_hash: "8258a983"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Sol: ortak bir $p$ noktasının çevresinde, yarıçapları $1$'den $1.3$'e kada
 
 ## Zayıf sınır
 
-::: theorem thm:hmx-radon (Bir Radon ölçüsü için maksimal teorem)
+::: theorem thm:hmx-radon (Bir Radon ölçüsü için maksimal teorem) {lean="none: Mathlib has no maximal function for a Radon measure"}
 $\mu$, $\mathbb{R}^n$ üzerinde bir Radon ölçüsü ve $N_n$, @thm:hmx-besicovitch teoreminin sayısı olsun.
 
 1. Her $f \in L^1_{\mathrm{loc}}(\mu)$ için $M_\mu f$ bir Borel fonksiyonudur.

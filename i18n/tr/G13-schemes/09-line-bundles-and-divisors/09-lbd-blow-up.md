@@ -1,7 +1,7 @@
 ---
 title: "Yine patlatma"
 source: content/G13-schemes/09-line-bundles-and-divisors/09-lbd-blow-up.md
-source_hash: "c7c5ee2f"
+source_hash: "c915d1ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $Z$, $X$'in, ideal demeti $\mathcal{I}$ olan bir kapalı alt şeması ve $f : T \to X$ bir morfizma olsun. $f^{-1}(Z) = Z \times_X T$ kapalı alt şemasının ideal demeti için $\mathcal{I}\mathcal{O}_T$ yazarız. Afin kümeler üzerinde, $A \to C$ ve $I \subseteq A$ için, bu $IC$ idealidir. $f^\ast\mathcal{I} \to \mathcal{O}_T$'nin görüntüsüdür. Aşağıdaki örneğin gösterdiği gibi iki demet farklı olabilir.
 
-::: theorem thm:lbd-blow-up (Patlatmanın evrensel özelliği)
+::: theorem thm:lbd-blow-up (Patlatmanın evrensel özelliği) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 $X$ bir Noether şeması, $Z$, ideal demeti $\mathcal{I}$ olan bir kapalı alt şema ve $b : \operatorname{Bl}_Z X \to X$ patlatma olsun.
 
 1. $b^{-1}(Z)$ istisnai böleni, $\operatorname{Bl}_Z X$ üzerinde bir efektif Cartier bölenidir.

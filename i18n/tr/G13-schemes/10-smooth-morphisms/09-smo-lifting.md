@@ -1,7 +1,7 @@
 ---
 title: "Kaldırma"
 source: content/G13-schemes/10-smooth-morphisms/09-smo-lifting.md
-source_hash: "2d5b740d"
+source_hash: "9f13519d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $x^2 = 2$ denkleminin $7$ modülünde bir çözümü $3$, $49$ modülünde bir �
 
 $A \to B$ ve $A \to R$ halkaların homomorfizmaları, $I \subseteq R$, $I^2 = 0$ olan bir ideal ve $\varphi : B \to R/I$, $A$-cebirlerinin bir homomorfizması olsun. $\varphi$'nin bir *kaldırması*, $I$ modülünde $\varphi$'yi veren bir $\psi : B \to R$ $A$-cebirleri homomorfizmasıdır. $I$ ideali $R/I$ üzerinde ve, $\varphi$ yoluyla, $B$ üzerinde bir modüldür.
 
-::: lemma lem:smo-lifts (İki kaldırmanın farkı bir türetmedir)
+::: lemma lem:smo-lifts (İki kaldırmanın farkı bir türetmedir) {lean="none: the proof is long and is left to a later pass"}
 $\psi$, $\varphi$'nin bir kaldırması ise $\psi' \mapsto \psi' - \psi$, $\varphi$'nin bütün kaldırmalarının kümesinden $\operatorname{Der}_A(B, I) = \operatorname{Hom}_B(\Omega_{B/A}, I)$'ya bir birebir eşlemedir.
 :::
 
@@ -32,7 +32,7 @@ $A = \mathbb{Z}$ üzerindeki çember için $R = \mathbb{Z}/p^2$ ve $I = (p) \con
 Bir test karesi. $T_0$ noktası $X$'e, onun $T$ kalınlaştırması $S$'ye gider. Bir kaldırma köşegen oktur: $T$ üzerindeki küçük vektöre $X$'te nereye gideceğini söyler.
 :::
 
-::: theorem thm:smo-lifting (Sonsuz küçük kaldırma ölçütü)
+::: theorem thm:smo-lifting (Sonsuz küçük kaldırma ölçütü) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to S$ yerel olarak sonlu sunumlu olsun.
 
 1. $f$, ancak ve ancak her test karesi için $T$'nin her noktasının, $u|_{T_0 \cap T'}$'nün bir $T' \to X$ kaldırması olacak biçimde, $T$ içinde bir $T'$ açık komşuluğu varsa pürüzsüzdür.
@@ -70,7 +70,7 @@ Pürüzsüz bir morfizma için, $T$ afin olduğundan, global bir $T \to X$ kald�
 
 ## Hensel lemması
 
-::: corollary cor:smo-hensel (Pürüzsüz şemalar için Hensel lemması)
+::: corollary cor:smo-hensel (Pürüzsüz şemalar için Hensel lemması) {lean="none: the proof is long and is left to a later pass"}
 $R$, maksimal ideali $\mathfrak{m}$ ve kalan sınıfı cismi $\kappa$ olan bir tam yerel halka olsun (@def:acmp-complete-local). $X \to \operatorname{Spec} R$ pürüzsüz olsun. O zaman her $x_0 : \operatorname{Spec}\kappa \to X$ $R$-morfizması bir $\operatorname{Spec} R \to X$ $R$-morfizmasına genişler. $X$, $R$ üzerinde étale ise genişleme biriciktir.
 :::
 

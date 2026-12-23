@@ -1,7 +1,7 @@
 ---
 title: "Engel teoremi"
 source: content/A9-lie-algebras/03-nilpotent-solvable/04-nsol-engel.md
-source_hash: "5f6dfb6e"
+source_hash: "d213cf7d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $V \ne 0$ üzerindeki nilpotent bir $x$ operatörü tek başına, sıfırdan far
 
 ::: theorem thm:nsol-engel-common (Nilpotent operatörlerin sıfırladığı ortak bir vektör)
 $V \ne 0$, bir $k$ cismi üzerinde sonlu boyutlu bir vektör uzayı, $L$ de $\mathfrak{gl}(V)$'nin, bütün elemanları nilpotent operatörler olan bir alt cebiri olsun. O zaman $V$'de öyle bir $v \ne 0$ vektörü vardır ki her $x \in L$ için $xv = 0$ olur.
+:::
+
+::: lean thm:nsol-engel-common
 :::
 
 İspat $\dim L$ üzerinden tümevarımla ilerler. Ana adımı, $L$'de koboyutu $1$ olan bir ideali, maksimal bir alt cebir olarak bulur (@fig:nsol-engel-induction).
@@ -60,6 +63,9 @@ $L$, bir $k$ cismi üzerinde sonlu boyutlu bir Lie cebiri olsun. O zaman $L$, an
 
 ::: proof
 $L^n = 0$ ise @sec:nsol-nilpotent kısmındaki gibi bütün $x$ ve $y$ için $(\operatorname{ad} x)^n y \in L^n = 0$ olur. Karşıtı için $\dim L$ üzerinden tümevarım kullanırız. $L = 0$ ise ispatlanacak bir şey yoktur. $L \ne 0$ olsun ve her $\operatorname{ad} x$ nilpotent olsun. $\operatorname{ad} x$ dönüşümleri $\mathfrak{gl}(L)$'nin bir $\operatorname{ad} L$ alt cebirini, yani Bölüm 1'deki $\operatorname{ad}$ homomorfizmasının görüntüsünü oluşturur ve bu alt cebirin elemanları nilpotenttir. $V = L$ ile @thm:nsol-engel-common gereğince $L$'de öyle bir $z \ne 0$ vardır ki her $x$ için $[x, z] = 0$ olur. Demek ki $Z(L) \ne 0$'dır ve $L/Z(L)$'nin boyutu daha küçüktür. $x \in L$ için $L/Z(L)$ üzerindeki $\operatorname{ad}(x + Z(L))$ dönüşümünü $\operatorname{ad} x$ indükler, dolayısıyla bu dönüşüm nilpotenttir. Tümevarımla $L/Z(L)$ nilpotenttir ve @prop:nsol-center önermesinin 2. maddesi gereğince $L$ de nilpotenttir.
+:::
+
+::: lean thm:nsol-engel
 :::
 
 ::: pitfall

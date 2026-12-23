@@ -1,7 +1,7 @@
 ---
 title: "Çift katlı noktalar"
 source: content/G7-algebraic-varieties/06-plane-curves/05-pcrv-double.md
-source_hash: "d726cd10"
+source_hash: "8d7514c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $M = (x, y)$, $k[[x, y]]$'nin maksimal ideali olsun. Tersinir elemanlar, sabit t
 
 ::: definition def:pcrv-equivalent (Formal denklik)
 $f$ ve $g$, $f(p) = 0$ ve $g(q) = 0$ olan sıfırdan farklı polinomlar olsun. $p$ ve $q$'yu orijine taşıyın. $\varphi(f) = ug$ olan bir $\varphi$ formal koordinat değişikliği ve bir $u \in k[[x, y]]$ tersinir elemanı varsa $f$'nin $p$ noktasına ve $g$'nin $q$ noktasına **formal denk tekillikler** (formally equivalent singularities) denir.
+:::
+
+::: lean def:pcrv-equivalent
 :::
 
 Formal koordinat değişikliklerinin bileşkesi ve tersi alınabildiğinden bu bir denklik bağıntısıdır. @prop:pcrv-invariant gereğince formal denk noktaların katlılıkları aynıdır ve en düşük dereceli kısımları doğrusal bir değişiklik ve sabit bir çarpan farkıyla aynıdır. Demek ki teğet doğrularının sayısı eşittir.
@@ -43,6 +46,9 @@ $\operatorname{char} k \ne 2$, $f \in k[x, y]$ sıfırdan farklı ve $p$, $m_p(f
 
 ::: definition def:pcrv-type ($A_n$ tipleri)
 Teoremin birinci durumunda $p$, **$A_n$ tipinde çift katlı nokta** (double point of type $A_n$) ya da $f$'nin bir $A_n$ noktasıdır. $A_2$ tipinde bir noktaya *sivri nokta*, $A_3$ tipinde bir noktaya *değme düğümü* (tacnode) denir.
+:::
+
+::: lean def:pcrv-type
 :::
 
 @fig:pcrv-double ilk dört tipi gösterir.

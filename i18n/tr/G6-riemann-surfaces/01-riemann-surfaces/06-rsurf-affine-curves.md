@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz afin düzlem eğrileri"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/06-rsurf-affine-curves.md
-source_hash: "944265a5"
+source_hash: "87d518c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\sqrt{z}$'nin yüzeyi, $\mathbb{C}^2$ içindeki $w^2 = z$ kümesiydi. Daha bir�
 
 ::: definition def:rsurf-affine-curve (Pürüzsüz afin düzlem eğrisi)
 $F \in \mathbb{C}[x, y]$ sabit olmayan bir polinom ve $C = \{ (x, y) \in \mathbb{C}^2 : F(x, y) = 0 \}$ olsun. $C$'nin bir noktasında $F_x$ ve $F_y$'nin ikisi de sıfır oluyorsa bu nokta tekildir. $C$ kümesinin tekil noktası yoksa, yani $F$, $F_x$ ve $F_y$'nin $\mathbb{C}^2$ içinde ortak sıfırı yoksa, $C$'ye **pürüzsüz afin düzlem eğrisi** (smooth affine plane curve) denir.
+:::
+
+::: lean def:rsurf-affine-curve
 :::
 
 $y = x^2$ parabolü ve $x^2 + y^2 = 1$ çemberi pürüzsüzdür. $y^2 = x^3$ eğrisinin $(0, 0)$'da bir tekil noktası, bir sivri noktası vardır; $y^2 = x^2 (x + 1)$'in ise $(0, 0)$'da bir tekil noktası, bir düğümü vardır. Bir eğri boş değildir: $F$'nin $y$'ye göre derecesi $m \ge 1$ ise $x$'in çoğu değeri için $F(x, y)$ polinomunun bir $y$ kökü vardır. $m = 0$ ise $x$ ile $y$'nin yerini değiştirin.

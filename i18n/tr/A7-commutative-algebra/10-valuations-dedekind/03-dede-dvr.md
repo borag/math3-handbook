@@ -1,7 +1,7 @@
 ---
 title: "Ayrık değerleme halkaları"
 source: content/A7-commutative-algebra/10-valuations-dedekind/03-dede-dvr.md
-source_hash: "4e0dd03d"
+source_hash: "e355e831"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Değer grubu $\mathbb{Z}$ olduğunda, değerleme halkasının bir elemanı, ters
 Bir $K$ cismi üzerindeki bir $v$ ayrık değerlemesinin $V = \{\alpha \in K : v(\alpha) \ge 0\}$ değerleme halkasına **ayrık değerleme halkası** (discrete valuation ring) ya da **DVR** denir.
 :::
 
+::: lean def:dede-dvr
+:::
+
 ::: definition def:dede-uniformizer (Yerel üreteç)
 $V$, ayrık değerlemesi $v$ olan bir DVR olsun. $v(\pi) = 1$ olan bir $\pi \in V$ elemanına $V$ için bir **yerel üreteç** (uniformizer) denir; İngilizcede ona “uniformizing parameter” da denir.
+:::
+
+::: lean def:dede-uniformizer
 :::
 
 @prop:dede-value-group önermesinin 3. maddesi gereğince $V$ halkası $v$'yi belirler, çünkü $\mathbb{Z}$ sıralı grubunun biricik otomorfizması birim dönüşümdür. Bir cisim DVR değildir. Değer grubu $0$ değil $\mathbb{Z}$'dir, dolayısıyla $v$, $-1$ değerini alır. Demek ki $V \ne K$'dir, oysa $K$, $V$'nin kesirler cismidir.
@@ -44,6 +50,9 @@ $A$, maksimal ideali $\pi \ne 0$ ile $\mathfrak{m} = (\pi)$ olan bir yerel Noeth
 Bir DVR için olduğu gibi, sıfırdan farklı bir ideal, $n$ sıfırdan farklı elemanlarının en küçük üssü olmak üzere $(\pi^n)$'dir. Bu idealler farklıdır, çünkü yalnızca $n \ge m$ için $\pi^n \in (\pi^m)$ olur.
 :::
 
+::: lean lem:dede-powers
+:::
+
 ::: figure fig:dede-dvr {fig=a7-dede-dvr width=0.8}
 $k[[x]]$'in idealleri. Tek bir $(1) \supset (x) \supset (x^2) \supset (x^3) \supset \cdots \supset 0$ zinciri oluştururlar ve ardışık kuvvetlerin her bölüm modülünün $k$ üzerindeki boyutu $1$'dir. Halkanın, noktaları çember içine alınarak gösterilen iki asalı vardır: $(x)$ maksimal ideali ve $0$.
 :::
@@ -71,6 +80,9 @@ Demek ki $\beta\mathfrak{m}$, $A$'nın bir idealidir. $\beta\mathfrak{m} \subset
 *3, 4'ü gerektirir.* Bu, @lem:dede-powers lemmasıdır.
 
 *4, 1'i gerektirir.* $\mathfrak{m} = \mathfrak{m}^2$ ise Nakayama lemması gereğince (A6, @thm:jrad-nakayama) $\mathfrak{m} = 0$ olur; bu yanlıştır. $\pi \notin \mathfrak{m}^2$ olan bir $\pi \in \mathfrak{m}$ alın. 4. madde gereğince bir $n$ için $(\pi) = \mathfrak{m}^n$ olur. $\pi$ tersinir olmadığından $n \ge 1$'dir ve $n \ge 2$, $\pi$'nin seçimiyle dışlanır. Demek ki $\mathfrak{m} = (\pi)$ olur ve @lem:dede-powers uygulanır. $A$ içinde sıfırdan farklı $a = u\pi^n$ için $v(a) = n$ koyun. O zaman $v(ab) = v(a) + v(b)$ olur ve $a, b \in (\pi^n)$, $a + b \in (\pi^n)$ verir. Demek ki $v(a/b) = v(a) - v(b)$ iyi tanımlıdır ve $K$ üzerinde $v(\pi) = 1$ olan bir değerlemedir. $K$'nin, $u \in A^\times$ ve $n \in \mathbb{Z}$ ile bir $u\pi^n$ elemanı ancak ve ancak $n \ge 0$ ise $A$ içindedir. Gerçekten $n < 0$ ve $u\pi^n \in A$ ise $\pi^{-1} = u^{-1}\pi^{-n-1} \cdot u\pi^n \in A$ olur; $\pi$ tersinir olmadığından bu yanlıştır. Demek ki $A$, $v$'nin halkasıdır.
+:::
+
+::: lean thm:dede-dvr
 :::
 
 3'ten 1'e giden adımlar yalnızca $\mathfrak{m}$'nin esas olduğunu ve sıfır olmadığını kullanır. Bu yüzden cisim olmayan bir $V$ Noether değerleme halkası bir DVR'dir: maksimal ideali sonlu üreteçlidir, dolayısıyla @prop:dede-valuation-local gereğince esastır.

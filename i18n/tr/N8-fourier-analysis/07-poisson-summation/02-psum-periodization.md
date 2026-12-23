@@ -1,7 +1,7 @@
 ---
 title: "Periyodikleştirme"
 source: content/N8-fourier-analysis/07-poisson-summation/02-psum-periodization.md
-source_hash: "9256ebef"
+source_hash: "a784d3b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ c_k(F) = \int_0^1 F(x) e^{-2\pi i k x} \, dx , $$ {#eq:psum-coefficient}
 $f \in L^1(\mathbb{R})$ olsun. Şu $1$ periyotlu fonksiyona $f$ için **periyodikleştirme** (periodization) denir:
 $$ f_{\mathrm{per}}(x) = \sum_{n \in \mathbb{Z}} f(x + n) , $$ {#eq:psum-periodization}
 bu fonksiyon, serinin mutlak yakınsadığı her $x$'te tanımlıdır.
+:::
+
+::: lean def:psum-periodization
 :::
 
 $f = \mathbf{1}_{[0, 1)}$ kutusu için her yerde $f_{\mathrm{per}} = 1$'dir: her $x$ için $x + n \in [0, 1)$ olan tek bir $n$ vardır. $\Lambda(x) = \max(1 - |x|, 0)$ üçgeni için de $\Lambda_{\mathrm{per}} = 1$'dir, çünkü $0 \le x < 1$ için sıfırdan farklı iki terim $1 - x$ ve $x$'tir. Demek ki farklı fonksiyonların periyodikleştirmeleri aynı olabilir.

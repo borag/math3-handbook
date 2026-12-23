@@ -1,7 +1,7 @@
 ---
 title: "Projektif kapanış"
 source: content/G7-algebraic-varieties/02-projective-varieties/05-pvar-closure.md
-source_hash: "20a3996b"
+source_hash: "7520f633"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{A}^n \cong U_0$'daki bir afin varyetenin $\mathbb{P}^n$'de bir kapanı�
 $f \in k[x_1, \dots, x_n]$ sıfırdan farklı ve derecesi $d$ olsun. Şu forma $f$'nin **homojenleştirme**si (homogenization) denir:
 $$ f^{\mathrm{h}} = x_0^d \, f\!\left( \frac{x_1}{x_0}, \dots, \frac{x_n}{x_0} \right) \in S_d . $$
 $F(1, x_1, \dots, x_n)$ polinomuna bir $F \in S$ formunun **homojenlikten çıkarma**sı (dehomogenization) denir.
+:::
+
+::: lean def:pvar-homogenization
 :::
 
 Uygulamada $f$'nin her tek terimlisi, $x_0$'ın, derecesini $d$'ye çıkaran kuvvetini alır. $f = x_2 - x_1^2$ için $f^{\mathrm{h}} = x_0x_2 - x_1^2$ elde ederiz. $x, y, z$ harfleriyle yazılan düzlemde fazladan değişken $z$'dir ve $y^2 - x^3 + x$'in homojenleştirmesi $y^2z - x^3 + xz^2$'dir.
@@ -37,6 +40,9 @@ $f$ ve $g$, $k[x_1, \dots, x_n]$'de sıfırdan farklı polinomlar ve $F \ne 0$, 
 
 ::: definition def:pvar-closure (Projektif kapanış)
 $X \subseteq \mathbb{A}^n$ bir afin varyete olsun. $\mathbb{A}^n = U_0 \subseteq \mathbb{P}^n$ olmak üzere, $X$'in $\mathbb{P}^n$'deki kapanışına $X$'in $\overline{X}$ **projektif kapanış**ı (projective closure) denir. $\overline{X}$'in $x_0 = 0$ olan noktaları $X$'in *sonsuzdaki noktalarıdır*.
+:::
+
+::: lean def:pvar-closure
 :::
 
 ::: theorem thm:pvar-closure (Kapanışın denklemleri) {lean="none: Mathlib has no projective closure of an affine variety and no homogenization of an ideal, so the equations of the closure have no statement there"}

@@ -1,7 +1,7 @@
 ---
 title: "Fourier katsayıları"
 source: content/N8-fourier-analysis/01-fourier-series/03-fser-coefficients.md
-source_hash: "9371cfaa"
+source_hash: "363f231b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f \in L^1(\mathbb{T})$ ve $n \in \mathbb{Z}$ olsun. $f$'nin $n$-inci Fourier ka
 $$ \hat f(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) e^{-i n \theta} \, d\theta . $$ {#eq:fser-coefficient}
 :::
 
+::: lean def:fser-fourier-coefficient
+:::
+
 $|e^{-i n \theta}| = 1$ olduğundan her katsayı normla sınırlıdır:
 $$ |\hat f(n)| \le \lVert f \rVert_1 \qquad (n \in \mathbb{Z}) . $$ {#eq:fser-coefficient-bound}
 $f \mapsto \hat f(n)$ dönüşümü doğrusaldır ve @eq:fser-shift gereğince integral, uzunluğu $2\pi$ olan herhangi bir aralık üzerinden alınabilir.
@@ -24,12 +27,18 @@ $f \in L^1(\mathbb{T})$ olsun. $\sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta}
 $$ f \sim \sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta} . $$
 :::
 
+::: lean def:fser-fourier-series
+:::
+
 Yakınsaklıktan söz etmek için toplamı simetrik alırız.
 
 ::: definition def:fser-partial-sum (Kısmi toplam)
 $f \in L^1(\mathbb{T})$ ve $N \ge 0$ olsun. Mertebesi $N$ olan şu trigonometrik polinoma, $f$'nin **Fourier serisinin kısmi toplamı** (partial sum of the Fourier series) denir:
 $$ S_N f(\theta) = \sum_{n = -N}^{N} \hat f(n) e^{i n \theta} . $$ {#eq:fser-partial-sum}
 $N \to \infty$ iken $S_N f(\theta)$ yakınsıyorsa seri $\theta$ noktasında yakınsar.
+:::
+
+::: lean def:fser-partial-sum
 :::
 
 @thm:hilb-parseval ve @thm:hilb-trig-complete gereğince her $f \in L^2(\mathbb{T})$ için $L^2(\mathbb{T})$'de $S_N f \to f$ ve $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$ olur.
@@ -121,6 +130,9 @@ $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ ve $k \in \mathbb{Z}$ olsun. Her $n 
 
 ::: proof
 Madde 1 için $\theta = \varphi + a$ yazın ve @eq:fser-shift eşitliğini kullanın: $\hat g(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-i n (\varphi + a)} \, d\varphi = e^{-i n a} \hat f(n)$. Madde 2 için $e^{i k \theta} e^{-i n \theta} = e^{-i (n - k) \theta}$'dır. Madde 3 için $\hat f(-n)$'nin integralinin eşleniğini alın. Madde 4 için $\theta = -\varphi$ yazın; bu, $[-\pi, \pi]$'yi kendisinin üzerine götürür.
+:::
+
+::: lean prop:fser-symmetries
 :::
 
 Demek ki bir öteleme $|\hat f(n)|$ büyüklüklerini korur ve fazları döndürür, bir modülasyon ise katsayıları $\mathbb{Z}$ boyunca kaydırır. @fig:fser-modulation içindeki resim ikisini de bir Poisson çekirdeği için gösteriyor. $f$ çift fonksiyonsa $\hat f(-n) = \hat f(n)$'dir, dolayısıyla $b_n = 0$'dır ve serisi bir kosinüs serisidir. $f$ tek fonksiyonsa $\hat f(-n) = -\hat f(n)$'dir, dolayısıyla $a_n = 0$'dır ve serisi bir sinüs serisidir. Üçgen dalga gerçek ve çift bir fonksiyondur, katsayıları gerçektir. Kare dalga ve testere dişi gerçek ve tek fonksiyonlardır, katsayıları sanaldır.

@@ -1,7 +1,7 @@
 ---
 title: "Polinomların sıfırları"
 source: content/D5-coding-theory/09-reed-muller/04-rmc-zeros.md
-source_hash: "db62d6d5"
+source_hash: "0fee8f2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ f = h_0 + h_1 x_m + \dots + h_t x_m^t , \qquad h_t \ne 0 , $$
 burada $h_j$'ler $x_1, \dots, x_{m-1}$'in polinomlarıdır. O zaman $\deg h_t \le d - t$'dir.
 
 Bir $x' \in \mathbb{F}_q^{m-1}$ noktasını sabit tutun ve $(x', x_m)$ sıfırlarını sayın. $h_t(x') = 0$ ise bunlardan en çok $q$ tane vardır. Tümevarım varsayımı gereğince bu, en çok $(d - t) q^{m-2}$ tane $x'$ noktası için olur. $h_t(x') \ne 0$ ise $f(x', x_m)$, $x_m$'nin derecesi $t$ olan bir polinomudur, dolayısıyla en çok $t$ sıfırı vardır. Böyle en çok $q^{m-1}$ nokta vardır. Hepsi birlikte en çok $(d - t) q^{m-2} \cdot q + t q^{m-1} = d q^{m-1}$ sıfır vardır.
+:::
+
+::: lean prop:rmc-zeros-q
 :::
 
 $d \le q$ için sınır keskindir. $\mathbb{F}_q$'nun $d$ farklı elemanını, $\alpha_1, \dots, \alpha_d$'yi ve $(x_1 - \alpha_1) \cdots (x_1 - \alpha_d)$ polinomunu alın. $d \ge q$ için sınır hiçbir şey söylemez, çünkü yalnızca $q^m$ nokta vardır. Üstelik o zaman sıfırdan farklı bir polinom her yerde sıfır değerini alabilir: $x_1^q - x_1$ böyledir.

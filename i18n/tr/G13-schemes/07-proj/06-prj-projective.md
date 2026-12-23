@@ -1,14 +1,14 @@
 ---
 title: "Projektif morfizmalar"
 source: content/G13-schemes/07-proj/06-prj-projective.md
-source_hash: "43ece3f9"
+source_hash: "fca97051"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tanım ve dönüm noktası
 
-::: definition def:prj-projective (Projektif morfizma)
+::: definition def:prj-projective (Projektif morfizma) {lean="none: the definition uses projective space over a ring as a scheme, which Mathlib does not have"}
 Bir $f : X \to S$ morfizması, bir $n \ge 0$ için, bir $i$ kapalı daldırması ve $\pi$ izdüşümüyle bir
 $$ X \xrightarrow{\ i\ } \mathbb{P}^n_S \xrightarrow{\ \pi\ } S $$ {#eq:prj-factor}
 bileşkesi ise ona **projektif morfizma** (projective morphism) denir. O zaman $X$'in *$S$ üzerinde projektif* olduğunu söyleriz. $S = \operatorname{Spec} A$ için “$A$ üzerinde projektif” deriz.
@@ -20,7 +20,7 @@ bileşkesi ise ona **projektif morfizma** (projective morphism) denir. O zaman $
 Bir projektif morfizma. $X$ şeması $\mathbb{P}^n_S$'nin kapalı bir parçasıdır, $f$ ise izdüşümdür. $X$'in bir $s$ noktası üzerindeki lifi, $\kappa(s)$ üzerindeki projektif uzayın bir kapalı alt şemasıdır.
 :::
 
-::: theorem thm:prj-projective-proper (Projektif morfizmalar hastır)
+::: theorem thm:prj-projective-proper (Projektif morfizmalar hastır) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 Her projektif morfizma hastır.
 :::
 
@@ -30,7 +30,7 @@ $i$ kapalı daldırması hastır (@prop:vlc-finite-proper) ve $\pi$ hastır (@th
 
 Bu, cildin birinci yarısının ana sonucudur. Birçok has morfizma verir ve test, homojen denklemler bulmaktır. @prop:vlc-image gereğince $S$ üzerinde projektif bir şemadan $S$ üzerinde ayrılmış bir şemaya giden her morfizmanın görüntüsü kapalıdır.
 
-::: corollary cor:prj-projective-affine (Bir halka üzerinde projektif şemalar)
+::: corollary cor:prj-projective-affine (Bir halka üzerinde projektif şemalar) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 $S_0$ üzerinde derecesi $1$ olan sonlu sayıda elemanın ürettiği ve $A \to S_0$'ın örten olduğu $S_\bullet$ dereceli $A$-cebirlerini ele alın. $A$ üzerindeki bir $X$ şeması, ancak ve ancak bunların biri için $X \cong \operatorname{Proj} S_\bullet$ ise $A$ üzerinde projektiftir.
 :::
 
@@ -46,7 +46,7 @@ Grothendieck, $\mathbb{P}^n_S$'nin yerinde, $S$ üzerindeki sonlu tipli kuazi ko
 
 İki projektif uzayın bir çarpımı bir projektif uzay değildir. Ama daha büyük birinin bir kapalı alt şemasıdır. $N = (m + 1)(n + 1) - 1$ olsun ve $0 \le i \le m$ ve $0 \le j \le n$ olan $z_{ij}$'ler $\mathbb{P}^N$ üzerindeki koordinatlar olsun.
 
-::: proposition prop:prj-segre (Segre gömmesi ve projektif morfizmalar için kurallar)
+::: proposition prop:prj-segre (Segre gömmesi ve projektif morfizmalar için kurallar) {lean="none: the statement uses projective morphisms, which this library has not stated yet"}
 $S$ bir şema olsun.
 
 1. $\big( (x_i), (y_j) \big) \mapsto (x_iy_j)$ kuralı bir $\sigma : \mathbb{P}^m_S \times_S \mathbb{P}^n_S \to \mathbb{P}^N_S$ kapalı daldırması tanımlar. Görüntüsü, denklemleri şunlar olan kapalı alt şemadır:

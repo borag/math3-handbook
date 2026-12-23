@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzayda derece"
 source: content/G7-algebraic-varieties/07-bezout-theorem/07-bzt-degree.md
-source_hash: "999c0cf1"
+source_hash: "6df15bdb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $S = k[x_0, \dots, x_n]$ olsun ve $X \subseteq \mathbb{P}^n$ boş olmayan, belki
 
 ::: definition def:bzt-hilbert-polynomial (Hilbert polinomu)
 $P_X$ polinomuna, $X \subseteq \mathbb{P}^n$ için **projektif varyetenin Hilbert polinomu** (Hilbert polynomial of a projective variety) denir.
+:::
+
+::: lean def:bzt-hilbert-polynomial
 :::
 
 ::: proposition prop:bzt-hilbert-dimension (Boyut ve başkatsayı) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
@@ -32,6 +35,9 @@ ve baş terim $\delta m^r/r!$'dir. $r = 0$ için son terim büyük $m$'de $0$'d�
 
 ::: definition def:bzt-degree (Derece)
 $X \subseteq \mathbb{P}^n$, boyutu $r$ olan boş olmayan bir projektif varyete olsun. $X$ için **projektif varyetenin derecesi** (degree of a projective variety) $\deg X$, $P_X$'in başkatsayısının $r!$ katıdır.
+:::
+
+::: lean def:bzt-degree
 :::
 
 ::: example ex:bzt-degrees (Bazı dereceler)
@@ -71,6 +77,9 @@ $I = I(X)$ için bütün $\mu_Z$'ler $1$'dir, çünkü bir radikal idealin minim
 
 ::: definition def:bzt-component-multiplicity (Bir bileşenin katlılığı)
 $X \subseteq \mathbb{P}^n$, $\dim X \ge 1$ olan indirgenemez bir projektif varyete ve $F$, derecesi en az $1$ olan ve $X$ üzerinde özdeş olarak $0$ olmayan bir form olsun. $X \cap V(F)$'nin bir $Z$ bileşeni için $i_Z(X, F)$, $S/(I(X) + (F))$'nin $I(Z)$'deki yerelleştirmesinin uzunluğu olsun.
+:::
+
+::: lean def:bzt-component-multiplicity
 :::
 
 Lemma gereğince bu, $\ge 1$ olan sonlu bir sayıdır. Onu hesaplamak için bir $p \in Z$ noktası ve $L(p) \ne 0$ olan bir $L$ doğrusal formu seçin. Derecesi $h$ olan bir $H$ formu $(H/L^h)L^h$'dir ve $H/L^h$, $p$'nin yakınında bir fonksiyondur. Demek ki

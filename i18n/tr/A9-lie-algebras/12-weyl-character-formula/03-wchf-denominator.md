@@ -1,7 +1,7 @@
 ---
 title: "Weyl vektörü ve payda"
 source: content/A9-lie-algebras/12-weyl-character-formula/03-wchf-denominator.md
-source_hash: "b90ac226"
+source_hash: "ce57aec5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathfrak{sl}_2$ için payda, $\alpha$ pozitif kök ve $x = e^{\alpha/2}$ olmak
 ::: definition def:wchf-weyl-vector (Weyl vektörü)
 $\Phi$'nin ve $\Delta$'nın **Weyl vektörü** (Weyl vector), pozitif köklerin toplamının yarısıdır:
 $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
+:::
+
+::: lean def:wchf-weyl-vector
 :::
 
 Onunla @eq:hwm-rho eşitliğinde karşılaştık. Köklerin bir toplamının yarısı bir ağırlık olmayabilir, dolayısıyla sıradaki iddia kendiliğinden doğru değildir.
@@ -60,6 +63,9 @@ Bir $\alpha$ kökü için $(\nu, \alpha) = 0$ olduğunu varsayalım. O zaman $s_
 ::: definition def:wchf-denominator (Weyl paydası)
 $\Phi$'nin ve $\Delta$'nın **Weyl paydası** (Weyl denominator) şudur:
 $$ D = e^\rho\prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) \in \mathbb{Z}[\Lambda] . $$ {#eq:wchf-denominator}
+:::
+
+::: lean def:wchf-denominator
 :::
 
 Onu daha simetrik bir biçimde yazabiliriz. $\tfrac12\alpha$ vektörleri $\Lambda$'da olmayabilir: $\mathfrak{sl}_3$ için $\langle\tfrac12\alpha_1, \alpha_2\rangle = -\tfrac12$'dir. Ama $\tfrac12\Lambda$ kafesindedirler. Aynı biçimde tanımlanan $\mathbb{Z}[\tfrac12\Lambda]$ halkası $\mathbb{Z}[\Lambda]$'yı içerir ve $W$ onun üzerinde etki eder. Orada

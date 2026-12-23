@@ -1,7 +1,7 @@
 ---
 title: "Alan ve imza"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "f1863219"
+source_hash: "695da11c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir temel çokgenin açılarını eliptik noktalar belirler ve açılar alanı b
 
 ::: definition def:fuch-cusp (Sivri uç)
 Bir $\Gamma$ **Fuchs grubunun sivri ucu** (cusp of a Fuchsian group), $\mathbb{R} \cup \{ \infty \}$'un, $\Gamma$'nın parabolik bir elemanının sabit noktası olan bir noktasıdır.
+:::
+
+::: lean def:fuch-cusp
 :::
 
 $\Gamma$'nın bir *temel çokgeni*, sonsuzda köşeleri olabilen, bir temel bölge olan ve $\Gamma$'nın elemanlarıyla bir kenar eşleştirmesi bulunan bir $P$ jeodezik çokgenidir. Örneğin @thm:fuch-dirichlet gereğince kompakt bir Dirichlet bölgesi böyledir. $F$ modüler bölgesi de böyledir ve sonsuzda yalnız bir köşesi, $\infty$ sivri ucu, vardır.

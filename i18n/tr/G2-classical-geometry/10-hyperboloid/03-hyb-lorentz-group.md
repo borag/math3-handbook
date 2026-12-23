@@ -1,7 +1,7 @@
 ---
 title: Lorentz grubu
 source: content/G2-classical-geometry/10-hyperboloid/03-hyb-lorentz-group.md
-source_hash: "031dc285"
+source_hash: "a2b6a974"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $A^{\mathsf{T}} J A = J$ koşulunu sağlayan gerçek $3 \times 3$ $A$ matrisleri
 
 Koşul, bütün $x$ ve $y$ için $\langle A x, A y \rangle = \langle x, y \rangle$ olduğunu söyler. Bundan $\det A = \pm 1$ ve $A^{-1} = J A^{\mathsf{T}} J$ çıkar, dolayısıyla $\mathrm{O}(2,1)$, $\mathrm{GL}(3, \mathbb{R})$'nin bir alt grubudur (@def:grp-general-linear). Bir matris ancak ve ancak $c_i$ sütunları $\langle c_i, c_j \rangle = \langle e_i, e_j \rangle$ koşulunu sağlıyorsa bu gruptadır.
 
-::: lemma lem:hyb-keep-sheet (Kanadı korumak)
+::: lemma lem:hyb-keep-sheet (Kanadı korumak) {lean="none: this library has not stated it yet"}
 $A$, $\mathrm{O}(2,1)$ içinde olsun. $A$, $\mathbf{H}^2$'nin bir noktasını $\mathbf{H}^2$ içine götürürse $A(\mathbf{H}^2) = \mathbf{H}^2$ olur. Yani $A$ ancak ve ancak $a_{33} > 0$ ise $\mathrm{O}^+(2,1)$ içindedir.
 :::
 
@@ -26,7 +26,7 @@ $p$ ve $A p$, $\mathbf{H}^2$ içinde olsun ve $x$ de $\mathbf{H}^2$ içinde olsu
 $$R_\theta = \begin{pmatrix} \cos \theta & -\sin \theta & 0 \\ \sin \theta & \cos \theta & 0 \\ 0 & 0 & 1 \end{pmatrix}, \qquad B_t = \begin{pmatrix} \cosh t & 0 & \sinh t \\ 0 & 1 & 0 \\ \sinh t & 0 & \cosh t \end{pmatrix}.$$
 $B_t$'nin sütunları $\langle c_1, c_1 \rangle = \cosh^2 t - \sinh^2 t = 1$, $\langle c_3, c_3 \rangle = -1$ ve $\langle c_1, c_3 \rangle = 0$ koşullarını sağlar, bu yüzden $B_t$, $\mathrm{O}^+(2,1)$ içindedir. $B_t$, $e_3$'ü $p(t)$'ye götürür ve toplam formülleri $B_s B_t = B_{s + t}$ verir. Fizikte $B_t$'ye boost denir.
 
-::: lemma lem:hyb-transitive (Grup her noktayı her noktaya götürür)
+::: lemma lem:hyb-transitive (Grup her noktayı her noktaya götürür) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{O}^+(2,1)$ grubu $\mathbf{H}^2$ üzerinde etki eder (@def:act-action) ve $e_3$'ün yörüngesi $\mathbf{H}^2$'nin tamamıdır. $e_3$'ün sabitleyeni, $Q \in \mathrm{O}(2)$ olmak üzere $\operatorname{diag}(Q, 1)$ blok matrislerinin grubudur.
 :::
 
@@ -51,7 +51,7 @@ Bu, standart iç çarpım yerine Lorentz formunun kullanıldığı @def:sph-refl
 $$\langle r_n x, r_n y \rangle = \langle x, y \rangle - 4 \langle x, n \rangle \langle y, n \rangle + 4 \langle x, n \rangle \langle y, n \rangle \langle n, n \rangle = \langle x, y \rangle.$$
 Bu yansıma $n^{\perp}$ düzlemini ve dolayısıyla $L_n$'nin noktalarını sabit bırakır ve @lem:hyb-keep-sheet gereğince $\mathrm{O}^+(2,1)$ içindedir. $n$'yi $-n$'ye götürür, bu yüzden $r_n^2 = I$ ve $\det r_n = -1$ olur.
 
-::: lemma lem:hyb-swap (İki noktanın yerini değiştiren yansıma)
+::: lemma lem:hyb-swap (İki noktanın yerini değiştiren yansıma) {lean="none: this library has not stated it yet"}
 $x \ne y$, $\mathbf{H}^2$'nin noktaları olsun. O zaman $x - y$ uzay benzeridir ve $n = (x - y) / \sqrt{\langle x - y, x - y \rangle}$ için $r_n$ yansıması $x$ ile $y$'nin yerlerini değiştirir. Bir $z$ noktası ancak ve ancak $L_n$ üzerindeyse $d(z, x) = d(z, y)$ koşulunu sağlar.
 :::
 
@@ -65,7 +65,7 @@ Demek ki $L_n$, $x$'ten $y$'ye giden doğru parçasının orta dikmesidir (@fig:
 $x_2 = 0$ düzleminde $x = p(1.2)$ ve $y = p(-0.4)$ noktaları. Bunların yerlerini değiştiren yansımanın aynası $\langle v, x - y \rangle = 0$ düzlemidir. Bu düzlem çizimi, $0$ noktasından ve $m = p(0.4)$ orta noktasından geçen doğruda keser. Bu doğru, $x - y$ vektörünün doğrultusundaki doğrunun $x_3 = x_1$ ışık doğrusuna göre yansımasıdır.
 :::
 
-::: theorem thm:hyb-isometries (Hiperbolik düzlemin izometrileri)
+::: theorem thm:hyb-isometries (Hiperbolik düzlemin izometrileri) {lean="none: the proof is long and is left to a later pass"}
 Her $f$ hiperbolik izometrisi için, öyle tek bir $A \in \mathrm{O}^+(2,1)$ matrisi vardır ki $\mathbf{H}^2$'deki bütün $x$ için $f(x) = A x$ olur. Yani izometriler, $\mathrm{O}^+(2,1)$'e izomorf bir grup oluşturur.
 :::
 
@@ -77,7 +77,7 @@ ve $A p_1$, $\mathbf{H}^2$ içindedir; bu yüzden $A$, $\mathrm{O}^+(2,1)$ için
 
 Küredeki gibi (@thm:sph-isometries), teorem $f$'nin doğrusal olduğunu varsaymaz.
 
-::: theorem thm:hyb-three-reflections (Üç yansıma)
+::: theorem thm:hyb-three-reflections (Üç yansıma) {lean="none: the proof needs the isometries as matrices of the Lorentz group, which this library has not stated yet"}
 Her hiperbolik izometri en çok üç hiperbolik yansımanın çarpımıdır.
 :::
 

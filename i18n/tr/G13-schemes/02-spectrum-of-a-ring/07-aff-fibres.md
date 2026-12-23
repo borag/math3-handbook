@@ -1,7 +1,7 @@
 ---
 title: "Spektrumların bir dönüşümünün lifleri"
 source: content/G13-schemes/02-spectrum-of-a-ring/07-aff-fibres.md
-source_hash: "ed9b95d5"
+source_hash: "d22b0439"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Halkalar farklıdır, ama dördünün de alttaki noktanın kalan sınıfı cismi
 $29$'u geçmeyen asallar için, $\mathbb{Z}$'nin spektrumunun üzerinde $\mathbb{Z}[i]$'nin spektrumu. $x^2 + 1$'in $p$ modülündeki çarpanlarını program bulur. İki nokta: $p$, ilişkili olmayan iki Gauss asalının çarpımıdır ve bunlardan biri verilmiştir. İçi boş tek bir nokta: $p$, kalan sınıfı cisminin $p^2$ elemanı olan bir Gauss asalıdır. $2$ üzerindeki, halka içine alınmış nokta çift katlı bir noktadır.
 :::
 
-::: proposition prop:aff-fibre-degree (Dereceleriyle sayılan noktalar)
+::: proposition prop:aff-fibre-degree (Dereceleriyle sayılan noktalar) {lean="none: the proof is long and is left to a later pass"}
 $B$, rankı $n$ olan bir serbest $A$-modülü olan bir $A$-cebiri ve $y \in \operatorname{Spec} A$ olsun. $y$ üzerindeki lifin sonlu sayıda $x_1, \dots, x_r$ noktası vardır. Halkası, bu noktalardaki $F_1, \dots, F_r$ yerel halkalarının çarpımıdır ve
 $$ \sum_{i = 1}^r e_i \, [\kappa(x_i) : \kappa(y)] = n , $$ {#eq:aff-degree}
 eşitliği geçerlidir; burada $e_i \ge 1$, $F_i$ halkasının kendisi üzerinde bir modül olarak uzunluğudur.

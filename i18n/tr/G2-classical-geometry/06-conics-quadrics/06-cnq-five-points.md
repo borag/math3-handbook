@@ -1,7 +1,7 @@
 ---
 title: Beş nokta
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "2aac2ca4"
+source_hash: "b5a8b183"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ burada $q(P) = 0$ olduğundan sabit terim yoktur.
 $P$'den geçen ve yönü $v$ olan doğru, $t = 0$ değeri @eq:cnq-restrict denkleminin çift katlı kökü ise, yani $\beta = 0$ ise, $q$'nun $P$'deki bir teğet doğrusudur.
 :::
 
-::: proposition prop:cnq-tangent (Teğet doğru)
+::: proposition prop:cnq-tangent (Teğet doğru) {lean="none: this library has not stated it yet"}
 $P$, $q$ koniğinin bir noktası olsun. $A P + b \ne 0$ ise koniğin $P$'de tek bir teğet doğrusu vardır, o da şu doğrudur:
 $$ \hat P^{\mathsf T} \hat A \hat x = 0 , \qquad \text{ya da} \qquad (A P + b) \cdot (x - P) = 0 . $$
 $A P + b = 0$ ise $\hat A \hat P = 0$ olur, $P$'den geçen her doğru bir teğet doğrudur ve $q$ dejeneredir.
@@ -36,7 +36,7 @@ $\hat X^{\mathsf T} \hat A \hat x = 0$ formülü her $X$ noktası için anlamlı
 
 Bir doğru, bütün doğru koniğin içinde değilse, konikle en çok iki noktada kesişir, çünkü @eq:cnq-restrict denkleminin en çok iki kökü vardır. Sıradaki lemma bunun ne zaman olduğunu söyler. $\ell$ ile birinci dereceden bir polinomu ve onun $Z(\ell)$ doğrusunu gösteririz.
 
-::: lemma lem:cnq-line-in-conic (Koniğin içindeki doğru)
+::: lemma lem:cnq-line-in-conic (Koniğin içindeki doğru) {lean="none: this library has not stated it yet"}
 Bir $q$ koniği, bir $\ell$ doğrusunun üç noktasında sıfırsa, derecesi en çok $1$ olan bir $m$ polinomu için $q = \ell m$ olur. Özellikle $q$, $\ell$'nin her yerinde sıfırdır ve $q$ dejeneredir.
 :::
 
@@ -48,7 +48,7 @@ Derecesi en çok $1$ olan bir polinom, bir doğru üzerinde olmayan üç noktada
 
 ## Beş noktadan geçen konik
 
-::: theorem thm:cnq-five-points (Beş nokta bir koniği belirler)
+::: theorem thm:cnq-five-points (Beş nokta bir koniği belirler) {lean="none: the proof is long and is left to a later pass"}
 $P_1, \dots, P_5$ düzlemin birbirinden farklı beş noktası olsun.
 
 1. Bu beş noktadan geçen bir konik vardır.
@@ -86,7 +86,7 @@ $q_1$ ve $q_2$ birbirinin katı olmayan konikler olsun. $(s, t) \ne (0, 0)$ olma
 
 Demetin her üyesi, $q_1$ ve $q_2$'nin her ortak noktasından geçer.
 
-::: proposition prop:cnq-pencil (Dört noktadan geçen demet)
+::: proposition prop:cnq-pencil (Dört noktadan geçen demet) {lean="none: the proof is long and is left to a later pass"}
 $P_1, \dots, P_4$ hiçbir üçü bir doğru üzerinde olmayan dört nokta olsun ve $\ell_{ij}$, $P_i P_j$ doğrusunun polinomu olsun. Dört noktadan geçen konikler, $\ell_{12} \ell_{34}$ ve $\ell_{13} \ell_{24}$ ile gerilen demetin üyeleridir. Her üye bir koniktir ve tam üç üye dejeneredir: $\ell_{12} \ell_{34}$, $\ell_{13} \ell_{24}$ ve $\ell_{14} \ell_{23}$ doğru çiftleri.
 :::
 

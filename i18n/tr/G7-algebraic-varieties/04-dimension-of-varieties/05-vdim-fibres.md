@@ -1,7 +1,7 @@
 ---
 title: "Liflerin boyutu"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/05-vdim-fibres.md
-source_hash: "30660c63"
+source_hash: "ed66942a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ ve bu morfizma baskın ve kapalıdır, dolayısıyla örtendir. Bu nedenle $D(f)
 
 ::: definition def:vdim-constructible (İnşa edilebilir küme)
 Kuazi projektif bir $X$ varyetesinin bir $C$ alt kümesi, $U$ açık ve $Z$ kapalı olmak üzere, $X$ içindeki $U \cap Z$ kümelerinin sonlu bir birleşimiyse $C$'ye **inşa edilebilir küme** (constructible set) denir.
+:::
+
+::: lean def:vdim-constructible
 :::
 
 @ex:vdim-crush içindeki görüntü inşa edilebilirdir: $a \ne 0$ açık kümesi ile $\{ (0, 0) \}$ kapalı kümesinin birleşimidir. Sonraki sonuç, hiçbir görüntünün bundan kötü olamayacağını söyler.

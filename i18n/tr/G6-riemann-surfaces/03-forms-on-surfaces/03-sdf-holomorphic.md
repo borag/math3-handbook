@@ -1,7 +1,7 @@
 ---
 title: "Holomorf ve meromorf diferansiyeller"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/03-sdf-holomorphic.md
-source_hash: "403c3507"
+source_hash: "c71f0731"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ Bu kısım, Kısım 3.1'in diferansiyellerini ve mertebelerini genel olarak tan�
 Bir $X$ Riemann yüzeyi üzerinde $(1, 0)$ tipinde olan ve her $z$ haritasında, $f$ holomorf olmak üzere $f(z) \, dz$ olan bir $\omega$ formuna **holomorf diferansiyel** (holomorphic differential) denir. $X$ üzerindeki holomorf diferansiyellerin karmaşık vektör uzayı $\Omega(X)$ ile gösterilir.
 :::
 
+::: lean def:sdf-holomorphic-differential
+:::
+
 @eq:sdf-chart-change gereğince, $\omega = f \, dz = g \, dw$ ise, $w'$ holomorf olmak üzere $f = g \, w'$ olur. Demek ki bir atlasın haritalarını kontrol etmek yeter. $\omega$ holomorf ve $h$ holomorf bir fonksiyon ise $h \omega$ holomorf bir diferansiyeldir; @prop:sdf-holomorphic-dbar gereğince $dh$ de öyledir.
 
 ::: definition def:sdf-meromorphic-differential (Meromorf diferansiyel)
 $P \subset X$, $X$ içinde yığılma noktası olmayan bir küme olsun. $X \setminus P$ üzerinde, şu özelliği olan bir $\omega$ holomorf diferansiyeline $X$ üzerinde **meromorf diferansiyel** (meromorphic differential) denir: her $p \in P$ noktasındaki bir $z$ haritasında $\omega = f \, dz$'nin $f$ katsayısının $p$'de bir kutbu vardır. $P$'nin noktaları $\omega$'nın kutuplarıdır.
 :::
 
+::: lean def:sdf-meromorphic-differential
+:::
+
 ::: definition def:sdf-order (Bir diferansiyelin mertebesi)
 $\omega$, $0$ olmayan bir meromorf diferansiyel olsun ve $p$'deki bir $z$ haritasında $\omega = f \, dz$ olsun. $\operatorname{ord}_p \omega$ mertebesi, $f$ meromorf fonksiyonunun $p$'deki mertebesidir (@eq:rsurf-order). $\operatorname{ord}_p \omega = k > 0$ ise $p$ noktası $k$ mertebeli bir sıfırdır, $\operatorname{ord}_p \omega = -k < 0$ ise $k$ mertebeli bir kutuptur.
+:::
+
+::: lean def:sdf-order
 :::
 
 Başka bir haritada $g = f / w'$'dür ve $w'$ holomorftur ve $p$'de $0$ değildir. Demek ki mertebe haritaya bağlı değildir. Mertebe sonludur: $f$, $p$ yakınında $0$ olsaydı, yakınında $\omega$'nın $0$ olduğu noktaların kümesi açık olur ve boş olmazdı. Haritalarda @prop:rsurf-identity gereğince bu küme kapalı da olurdu ve $\omega$, bağlantılı $X$ yüzeyi üzerinde $0$ olurdu. Aynı biçimde $\omega$'nın sıfırlarının yığılma noktası yoktur. Demek ki kompakt bir $X$ üzerinde sonlu sayıda sıfır ve kutup vardır.

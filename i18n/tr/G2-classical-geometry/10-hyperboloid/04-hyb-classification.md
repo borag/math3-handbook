@@ -1,14 +1,14 @@
 ---
 title: Üç tür hareket
 source: content/G2-classical-geometry/10-hyperboloid/04-hyb-classification.md
-source_hash: "6a90a901"
+source_hash: "e78113f7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Kürenin bir dönmesi bir ekseni sabit tutar. $\mathrm{O}^+(2,1)$'in $\det A = 1$ olan bir $A$ matrisi de bir vektörü sabit tutar. Üç tür vektör olduğu için üç tür hareket vardır. Bu kısımda bunları ayırır ve türü izin belirlediğini gösteririz. Yansımalar gibi $\det A = -1$ olan matrisler yönü ters çevirir; bunları bir kenara bırakırız.
 
-::: lemma lem:hyb-fixed-vector (Sabit bir vektör)
+::: lemma lem:hyb-fixed-vector (Sabit bir vektör) {lean="none: this library has not stated it yet"}
 $A$, $\mathrm{O}^+(2,1)$ içinde olsun ve $\det A = 1$ olsun. O zaman bir $m \ne 0$ için $A m = m$ olur. $A \ne I$ ise $A$'nın sabit tuttuğu vektörler $0$'dan geçen bir doğru oluşturur.
 :::
 
@@ -34,7 +34,7 @@ Bir eliptik izometri $\mathbf{H}^2$'nin bir noktasını sabit tutar, öteki iki 
 $$P_s = \begin{pmatrix} 1 - s^2/2 & -s & -s^2/2 \\ s & 1 & s \\ s^2/2 & s & 1 + s^2/2 \end{pmatrix}.$$
 Doğrudan bir kontrol, $P_s$'nin $\mathrm{O}^+(2,1)$ içinde olduğunu, $P_s P_t = P_{s + t}$ olduğunu ve $P_s$'nin ışık benzeri $(-1, 0, 1)$ vektörünü sabit tuttuğunu gösterir.
 
-::: theorem thm:hyb-classification (İze göre sınıflandırma)
+::: theorem thm:hyb-classification (İze göre sınıflandırma) {lean="none: the proof is long and is left to a later pass"}
 $A \ne I$, $\mathrm{O}^+(2,1)$ içinde olsun ve $\det A = 1$ olsun.
 
 1. $A$ ancak ve ancak $\operatorname{tr} A < 3$ ise eliptiktir. O zaman $A$, $(0, 2\pi)$ aralığındaki bir $\theta$ için $\mathrm{O}^+(2,1)$ içinde $R_\theta$'nın eşleniğidir ve $\operatorname{tr} A = 1 + 2 \cos \theta$ olur.

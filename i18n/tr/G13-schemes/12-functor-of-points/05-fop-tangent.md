@@ -1,7 +1,7 @@
 ---
 title: "Teğet uzaylar"
 source: content/G13-schemes/12-functor-of-points/05-fop-tangent.md
-source_hash: "327f1ad7"
+source_hash: "1e91a23d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{, şu dönüşüm altı
 
 Vektör uzayı yapısı nereden gelir? $c \in k$ için $\varepsilon \mapsto c\varepsilon$ homomorfizması bir $T_xF \to T_xF$ dönüşümü, yani $c$ ile çarpmayı verir. Toplamlar için, $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$ olan $D = k[\varepsilon_1, \varepsilon_2]$ halkasına ihtiyacımız vardır. Her $v, w \in T_xF$ vektör ikilisinin, $\varepsilon_2 \mapsto 0$ için $v$ ve $\varepsilon_1 \mapsto 0$ için $w$ olmak üzere, $F(D)$'nin yalnız bir elemanından geldiğini varsayalım. O zaman $v + w$, bu elemanın $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$ altındaki görüntüsüdür. Şemalar için bu koşul geçerlidir.
 
-::: proposition prop:fop-tangent (Bir şemanın teğet uzayı)
+::: proposition prop:fop-tangent (Bir şemanın teğet uzayı) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir $k$-şeması, $x \in X(k)$ ve $\mathfrak{m}$, $\mathcal{O}_{X,x}$'in maksimal ideali olsun. O zaman $T_xX$, yukarıdaki işlemlerle bir vektör uzayıdır ve doğal olarak $\operatorname{Hom}_k(\mathfrak{m}/\mathfrak{m}^2, k)$'ye izomorftur.
 :::
 
@@ -49,7 +49,7 @@ Grassmann şemasının bir teğet vektörü nedir? Biraz hareket eden bir $W$ al
 Uzayda bir $W$ düzlemi ve ona yakın bir düzlem. Hareket her $w \in W$'yi $w + \varepsilon v$'ye gönderir ve $w \mapsto v$, $v$ yerine $W$ modülündeki sınıfı alınınca, bir $\varphi : W \to V/W$ doğrusal dönüşümüdür.
 :::
 
-::: proposition prop:fop-tangent-grassmannian (Grassmann şemasının teğet vektörleri)
+::: proposition prop:fop-tangent-grassmannian (Grassmann şemasının teğet vektörleri) {lean="none: the proof is long and is left to a later pass"}
 $V = k^n$ ve $W \in \operatorname{Gr}(r, n)(k)$ olsun. Vektör uzaylarının şu doğal izomorfizması vardır:
 $$ T_W\operatorname{Gr}(r, n) \cong \operatorname{Hom}_k(W, V/W) . $$ {#eq:fop-tangent-grassmannian}
 $\varphi : W \to V/W$ dönüşümü, $V \otimes_k k[\varepsilon]$'un $\widetilde{W}_\varphi = \{ w + \varepsilon v : w \in W,\ v + W = \varphi(w) \}$ alt modülüne aittir.

@@ -1,7 +1,7 @@
 ---
 title: "Singleton sınırı"
 source: content/D5-coding-theory/04-bounds/02-cbd-singleton.md
-source_hash: "448b7662"
+source_hash: "d611d3b3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Demek ki $k \ge 1$ olan her $[n, k, d]_q$ kodu için $k + d \le n + 1$'dir. Buna
 $C$, uzunluğu $n$ olan ve herhangi iki kelimesinin uzaklığı en az $d$ olan bir kod olsun. Her kod kelimesinin son $d - 1$ koordinatını silin (@fig:cbd-singleton). Farklı iki kod kelimesi eşit hâle gelseydi, yalnızca silinen $d - 1$ koordinatta farklı olurlardı ve uzaklıkları $d$'den küçük olurdu. Demek ki kısalan kelimeler, uzunluğu $n - d + 1$ olan birbirinden farklı kelimelerdir ve bunlardan en çok $q^{n - d + 1}$ tane vardır. Doğrusal bir kodun $q^k$ kelimesi vardır, dolayısıyla $k \le n - d + 1$.
 :::
 
+::: lean thm:cbd-singleton
+:::
+
 ::: figure fig:cbd-singleton {fig=d5-cbd-singleton width=1}
 Bir $[4, 2, 3]_3$ kodu olan tetrakodun dokuz kelimesi, sütunlar hâlinde. $d - 1 = 2$ koordinatı sildikten sonra kelimeler hâlâ birbirinden farklıdır. Burada $\mathbb{F}_3$ üzerindeki her ikili bir kez görünür, dolayısıyla kod sınıra ulaşır.
 :::
@@ -28,6 +31,9 @@ A1'in Hamming kodu için $k + d = 4 + 3 = 7$'dir ve sınır 8'e izin verir. İki
 
 ::: definition def:cbd-mds (MDS kodu)
 $M = q^{n - d + 1}$ olan bir $(n, M, d)_q$ koduna **en büyük uzaklıklı ayrılabilir kod** (maximum distance separable code) ya da MDS kodu denir. $k \ge 1$ olan doğrusal bir $[n, k, d]_q$ kodu, ancak ve ancak $d = n - k + 1$ ise bir MDS kodudur.
+:::
+
+::: lean def:cbd-mds
 :::
 
 $d = 1$ ile bütün $\mathbb{F}_q^n$ uzayı bir MDS kodudur. $[n, 1, n]_q$ tekrar kodu da öyledir. $n \ge 2$ için koordinatlarının toplamı 0 olan kelimeler bir $[n, n - 1, 2]_q$ MDS kodu oluşturur. Bu üç aile her $q$ için vardır ve onlara aşikâr MDS kodları deriz. Tetrakod başka bir örnektir. Bölüm 7'de Reed-Solomon kodları, her boyut için, uzunluğu $q$'ya kadar olan MDS kodları verir.

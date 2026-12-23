@@ -1,7 +1,7 @@
 ---
 title: Homojen fonksiyonlar ve Euler özdeşliği
 source: content/N2-multivariable-calculus/05-chain-rule/05-chain-homogeneous.md
-source_hash: "e30f1cd1"
+source_hash: "45be78d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Her $\mathbf{x} \in C$ ve her $t > 0$ için $t\mathbf{x} \in C$ ise $C \subseteq
 ::: definition def:homogeneous-function (Homojen fonksiyon)
 $C \subseteq \mathbb{R}^n$ bir koni ve $k$ bir gerçek sayı olsun. Bir $f \colon C \to \mathbb{R}$ fonksiyonu şu koşulu sağlıyorsa bu fonksiyona $k$ dereceli **homojen** (homogeneous) denir:
 $$ f(t\mathbf{x}) = t^k f(\mathbf{x}) \quad \text{şu değerlerin her biri için: } \mathbf{x} \in C \text{ ve } t > 0 . $$
+:::
+
+::: lean def:homogeneous-function
 :::
 
 Her $\{t\mathbf{x} : t > 0\}$ ışını üzerinde $k$ dereceli bir homojen fonksiyon, $t^k$'nin bir katıdır. Bu yüzden birim küre üzerindeki değerleri onu her yerde belirler: $\mathbf{x} \ne \mathbf{0}$ için $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^k f(\mathbf{x} / \lVert \mathbf{x} \rVert)$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Kuazi koherent demetler"
 source: content/G13-schemes/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent.md
-source_hash: "e405825b"
+source_hash: "4ada192f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir yerel serbest demet, $J = \varnothing$ ile, kuazi koherenttir. $\operatornam
 
 Bir afin şema üzerinde başka bir şey var mıdır? Önce sunumun bütün uzay üzerinde verildiği bir durum.
 
-::: lemma lem:qcoh-presented (Bir global sunum)
+::: lemma lem:qcoh-presented (Bir global sunum) {lean="none: the proof is long and is left to a later pass"}
 $X = \operatorname{Spec} A$ ve $\mathcal{O}_X^{(J)} \to \mathcal{O}_X^{(I)} \to \mathcal{F} \to 0$ tam olsun. O zaman bir $M$ $A$-modülü için $\mathcal{F} \cong \widetilde{M}$'dir.
 :::
 
@@ -30,7 +30,7 @@ $\mathcal{O}_X^{(I)}$ demeti $A^{(I)}$ modülüne eşlik eder. Demek ki @prop:qc
 
 Tanım böyle bir sunumu yalnızca her noktanın yakınında verir. Bir sonraki lemma bütün uzaya geçer.
 
-::: lemma lem:qcoh-affine-extension (Bir temel açık küme üzerindeki kesitler)
+::: lemma lem:qcoh-affine-extension (Bir temel açık küme üzerindeki kesitler) {lean="none: the proof is long and is left to a later pass"}
 $X = \operatorname{Spec} A$, $\mathcal{F}$, $X$ üzerinde bir kuazi koherent demet ve $f \in A$ olsun.
 
 1. $s \in \Gamma(X, \mathcal{F})$ ve $s|_{D(f)} = 0$ olsun. O zaman bir $n \ge 0$ için $f^n s = 0$'dır.
@@ -58,7 +58,7 @@ Her noktanın, @eq:qcoh-presentation içindeki gibi bir $U$ kümesinin içinde b
 
 Demek ki modüller için bildiğimiz bir özellik, afin şemalar üzerindeki kuazi koherent demetlerin bir özelliğidir. Birinci kullanım, global kesitlerin orada tam olmasıdır.
 
-::: corollary cor:qcoh-sections-exact (Bir afin açık küme üzerindeki kesitler)
+::: corollary cor:qcoh-sections-exact (Bir afin açık küme üzerindeki kesitler) {lean="none: the proof is long and is left to a later pass"}
 $0 \to \mathcal{F}' \to \mathcal{F} \to \mathcal{F}'' \to 0$, bir $X$ şeması üzerindeki kuazi koherent demetlerin bir tam dizisi ve $U$ bir afin açık küme olsun. O zaman
 $$ 0 \to \Gamma(U, \mathcal{F}') \to \Gamma(U, \mathcal{F}) \to \Gamma(U, \mathcal{F}'') \to 0 $$ {#eq:qcoh-sections-exact}
 tamdır.

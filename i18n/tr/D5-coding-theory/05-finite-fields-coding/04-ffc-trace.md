@@ -1,7 +1,7 @@
 ---
 title: "İz"
 source: content/D5-coding-theory/05-finite-fields-coding/04-ffc-trace.md
-source_hash: "c51a70a9"
+source_hash: "ccb63db6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $\operatorname{Tr} \colon F \to \mathbb{F}_q$ izi $\mathbb{F}_q$-doğrusaldır v
 Bir doğrusal dönüşümün izi doğrusaldır; $a$'yı $a$ ile çarpmaya gönderen dönüşüm de doğrusaldır. $a^{q^m} = a$ olduğu için, $a$'nın yerine $a^q$ koymak @eq:ffc-trace eşitliğinin terimlerini yalnızca permüte eder. O toplam, $a$'ya göre derecesi $q^{m-1} < q^m$ olan bir polinomdur, dolayısıyla en az bir $a$'da sıfırdan farklıdır. Boyutu 1 olan bir uzaya giden ve sıfır olmayan bir doğrusal dönüşüm örtendir. Çekirdeğinin boyutu $m - 1$'dir ve her değer, çekirdeğin tek bir yan kümesi üzerinde alınır.
 :::
 
+::: lean prop:ffc-trace-onto
+:::
+
 1 elemanının izinin sıfırdan farklı olması gerekmez. $\mathbb{F}_q$'da $\operatorname{Tr}(1) = m$'dir ve karakteristik $m$'yi böldüğünde bu 0'dır; $\mathbb{F}_2$ üzerinde $\mathbb{F}_{16}$'da olduğu gibi (@fig:ffc-trace).
 
 ::: figure fig:ffc-trace {fig=d5-ffc-trace width=0.75}
@@ -37,8 +40,14 @@ Her $\mathbb{F}_q$-doğrusal $\lambda \colon F \to \mathbb{F}_q$ dönüşümü i
 $a \in F$ için $\lambda_a(x) = \operatorname{Tr}(ax)$ olsun. $a \mapsto \lambda_a$ dönüşümü $F$'den onun $\mathbb{F}_q$ üzerindeki [[dual-space|dual uzayına]] gider ve doğrusaldır. $a \ne 0$ ise $ax$, $F$'nin tamamını tarar, dolayısıyla @prop:ffc-trace-onto gereğince bir $\lambda_a(x)$ değeri 0 değildir. Demek ki dönüşüm birebirdir. İki uzayın da boyutu $m$'dir, dolayısıyla dönüşüm birebir örtendir.
 :::
 
+::: lean thm:ffc-trace-functionals
+:::
+
 ::: definition def:ffc-trace-dual (İze göre dual taban)
 $\beta_1, \dots, \beta_m$, $F$'nin $\mathbb{F}_q$ üzerindeki bir tabanı olsun. Bunun bir **ize göre dual taban**ı (trace dual basis), $F$'deki, $\operatorname{Tr}(\gamma_i \beta_j)$'nin $i = j$ için 1, $i \ne j$ için 0 olduğu bir $\gamma_1, \dots, \gamma_m$ listesidir.
+:::
+
+::: lean def:ffc-trace-dual
 :::
 
 ::: proposition prop:ffc-trace-dual (İze göre dual tabanın varlığı ve tekliği)
@@ -48,6 +57,9 @@ $$ x = \operatorname{Tr}(\gamma_1 x)\, \beta_1 + \dots + \operatorname{Tr}(\gamm
 
 ::: proof
 Koşul, $x \mapsto \operatorname{Tr}(\gamma_i x)$ fonksiyonelinin $\beta_i$'de 1, öteki $\beta_j$'lerde 0 değerini aldığını söyler. Böyle tek bir fonksiyonel vardır: dual uzaydaki [[dual-basis|dual tabanın]] $i$. elemanı (@thm:dual-basis). @thm:ffc-trace-functionals gereğince bu fonksiyonel tek bir $\gamma_i$'den gelir. $a \mapsto \lambda_a$ birebir örten dönüşümü doğrusaldır, dolayısıyla $\gamma_i$'ler bir taban oluşturur. $i$. dual fonksiyonelin $x$'teki değeri, $x$'in $i$. koordinatıdır; bu da @eq:ffc-trace-coordinates eşitliğidir.
+:::
+
+::: lean prop:ffc-trace-dual
 :::
 
 ::: example ex:ffc-dual-f4 (Dört elemanlı cismin ize göre dual tabanları)

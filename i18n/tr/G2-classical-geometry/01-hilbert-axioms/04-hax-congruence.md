@@ -1,7 +1,7 @@
 ---
 title: Eşlik
 source: content/G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md
-source_hash: "edb485d4"
+source_hash: "a1fa9af4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ KAK'ı $ABC$ üçgenine ve aynı üçgenin $ACB$ olarak okunmuş hâline uygulay
 
 Öklid'in bu teorem için verdiği ispat, yani I.5 önermesi, ek doğrular ve daha çok üçgen gerektirir. Yukarıdaki ispat üçgeni kendisiyle karşılaştırır.
 
-::: theorem thm:hax-asa (AKA)
+::: theorem thm:hax-asa (AKA) {lean="none: the proof is long and is left to a later pass"}
 $\angle BAC \cong \angle EDF$, $AB \cong DE$ ve $\angle ABC \cong \angle DEF$ ise $ABC$ ve $DEF$ üçgenleri eştir.
 :::
 
@@ -53,7 +53,7 @@ $\angle BAC \cong \angle EDF$, $AB \cong DE$ ve $\angle ABC \cong \angle DEF$ is
 C1 gereğince $D$'den çıkıp $F$'den geçen ışın üzerinde $DF' \cong AC$ olan bir $F'$ noktası vardır. $\angle EDF'$ açısı $\angle EDF$ açısı olduğundan $ABC$ ve $DEF'$ üçgenleri KAK'ı sağlar. Böylece $\angle DEF' \cong \angle ABC \cong \angle DEF$ olur. $F$ ve $F'$ noktaları $D$'den çıkan tek bir ışın üzerinde olduğu için $DE$ doğrusunun aynı tarafındadır. C4'teki teklik gereğince $E$'den çıkıp $F$'den geçen ışın ile $E$'den çıkıp $F'$'den geçen ışın aynıdır. Böylece $F'$ hem $EF$ doğrusu hem de $DF$ doğrusu üzerindedir. Bu doğrular yalnızca $F$'de kesişir, yani $F' = F$ ve $DF \cong AC$ olur. Şimdi geri kalanı KAK verir.
 :::
 
-::: theorem thm:hax-sss (KKK)
+::: theorem thm:hax-sss (KKK) {lean="none: the proof is long and is left to a later pass"}
 $AB \cong DE$, $BC \cong EF$ ve $CA \cong FD$ ise $ABC$ ve $DEF$ üçgenleri eştir.
 :::
 
@@ -67,7 +67,7 @@ $ACG$ ve $BCG$ üçgenleri ikizkenardır, bu yüzden @thm:hax-isosceles teoremi 
 
 $ABC$ bir üçgen ve $D$, $C$'nin $B$ ile $D$ arasında olduğu bir nokta olsun. $\angle ACD$ açısı üçgenin bir dış açısıdır ve $A$ ile $B$ köşelerindeki açılar onun komşu olmayan iç açılarıdır.
 
-::: theorem thm:hax-exterior-angle (Dış açı teoremi)
+::: theorem thm:hax-exterior-angle (Dış açı teoremi) {lean="none: the proof is long and is left to a later pass"}
 Bir üçgenin bir dış açısı, komşu olmayan iç açılarının her birinden büyüktür.
 :::
 
@@ -79,7 +79,7 @@ $F$ noktası $\angle ACD$ açısının iç bölgesindedir. $F$, $AC$ doğrusunun
 
 [Dış açı teoremi]{.idx} Öklid'in I.16 önermesidir ve Öklid'in ispatı yukarıdaki ispattır. Bu ispat beşinci postulatı kullanmaz. Teoremin sık kullandığımız iki sonucu vardır.
 
-::: proposition prop:hax-alternate-angles (İç ters açılar)
+::: proposition prop:hax-alternate-angles (İç ters açılar) {lean="none: the proof needs the exterior angle theorem, which this library has not stated yet"}
 Bir $t$ doğrusu $\ell$ ve $m$ doğrularıyla farklı $P$ ve $Q$ noktalarında kesişsin. $t$'nin $\ell$ ve $m$ ile yaptığı iç ters açılar eşse $\ell \parallel m$ olur. Böylece bir doğru üzerinde olmayan her noktadan bu doğruya paralel bir doğru geçer.
 :::
 
@@ -87,7 +87,7 @@ Bir $t$ doğrusu $\ell$ ve $m$ doğrularıyla farklı $P$ ve $Q$ noktalarında k
 $\ell$ ve $m$ bir $R$ noktasında kesişseydi, $PQR$ bir üçgen olurdu ve iki iç ters açıdan biri dış açı, diğeri komşu olmayan iç açı olurdu. Bu iki açı eştir ve bu, @thm:hax-exterior-angle teoremiyle çelişir. İkinci iddia için $P$, $\ell$ üzerinde olmayan bir nokta ve $Q$, $\ell$'nin bir noktası olsun. C4 gereğince $P$ noktasında, $PQ$ doğrusunun öbür tarafına, $\ell$'nin $PQ$ ile yaptığı açıyı kopyalayabiliriz ve yeni doğru $\ell$'ye paraleldir.
 :::
 
-::: proposition prop:hax-two-angles (Bir üçgenin iki açısı)
+::: proposition prop:hax-two-angles (Bir üçgenin iki açısı) {lean="none: the proof needs the exterior angle theorem, which this library has not stated yet"}
 Bir üçgenin her açısı, diğer her açının bütünlerinden küçüktür. Özel olarak bir üçgenin en çok bir dik açısı vardır.
 :::
 

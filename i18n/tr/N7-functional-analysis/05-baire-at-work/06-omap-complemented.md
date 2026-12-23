@@ -1,7 +1,7 @@
 ---
 title: "Tümlenmiş alt uzaylar"
 source: content/N7-functional-analysis/05-baire-at-work/06-omap-complemented.md
-source_hash: "9d30338f"
+source_hash: "b3c7c598"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $X$ bir Banach uzayı olsun.
 ::: proof
 1. $M$, $P$'nin görüntü kümesi ve $N$, $P$'nin çekirdeği olsun. Her $x$, $P x \in M$ ve $x - P x \in N$ olmak üzere $P x + (x - P x)$'tir. $x_k \to x$ ve $P x_k \to y$ olsun. O zaman $M$ kapalı olduğundan $y \in M$ olur; $N$ kapalı olduğundan $x_k - P x_k \to x - y$ limiti $N$ içindedir. Demek ki $P x = P y + P(x - y) = y$ olur. $P$'nin grafiği kapalıdır ve @thm:omap-closed-graph, $P$'nin sınırlı olduğunu gösterir.
 2. Bölüm 1, sınırlı bir izdüşümün görüntü kümesinin tümlenmiş olduğunu ispatladı. Tersine, $N$ kapalı ve $M \cap N = \{0\}$ olmak üzere $X = M + N$ olsun. Her $x$ tek bir biçimde $m + n$'dir ve $P(m + n) = m$, görüntü kümesi $M$ ve çekirdeği $N$ olan doğrusal bir izdüşümdür. 1\. madde gereğince sınırlıdır.
+:::
+
+::: lean thm:omap-complemented
 :::
 
 1\. madde, çekirdeğin kapalı olmasını gerektirir. $X$ sonsuz boyutlu bir Banach uzayı, $\varphi$, @exr:bop-unbounded-functional alıştırmasındaki gibi, $X$ üzerinde sınırsız bir doğrusal fonksiyonel olsun ve $\varphi(x_0) = 1$ olan bir $x_0$ seçin. O zaman $P x = \varphi(x) x_0$ için $P^2 x = \varphi(x) \varphi(x_0) x_0 = P x$ olur ve görüntü kümesi, $x_0$'dan geçen kapalı doğrudur. Çekirdeği $\varphi$'nin çekirdeğidir ve kapalı değildir. $\lVert P x \rVert = |\varphi(x)| \, \lVert x_0 \rVert$ olduğundan $P$ sınırlı değildir.

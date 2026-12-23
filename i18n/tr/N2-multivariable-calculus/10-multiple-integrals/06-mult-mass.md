@@ -1,7 +1,7 @@
 ---
 title: Alan, hacim ve kütle
 source: content/N2-multivariable-calculus/10-multiple-integrals/06-mult-mass.md
-source_hash: "7164d4a8"
+source_hash: "fab94364"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Bir eksen etrafında dönen bir cisim, dönme hızının değişmesine direnir. 
 ::: definition def:moment-of-inertia (Eylemsizlik momenti)
 $D$ ve $\rho$, @def:centre-of-mass içindeki gibi olsun ve $r(\mathbf{x})$, $\mathbf{x}$ noktasının sabit bir doğruya, yani eksene uzaklığı olsun. $D$'nin eksene göre **eylemsizlik momenti** (moment of inertia) şu integraldir:
 $$ I = \int_D r(\mathbf{x})^2 \, \rho(\mathbf{x}) \, d\mathbf{x} . $$
+:::
+
+::: lean def:moment-of-inertia
 :::
 
 $xy$-düzlemindeki bir levha ve orijinden geçen, levhaya dik eksen için $r^2 = x^2 + y^2$ olur.

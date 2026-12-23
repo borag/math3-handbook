@@ -1,7 +1,7 @@
 ---
 title: "Bir fonksiyon ne kadar büyüktür?"
 source: content/N13-harmonic-analysis/01-maximal-function/03-hmx-weak-spaces.md
-source_hash: "1231c639"
+source_hash: "ace0fb83"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $p \ge 1$ için, $\beta = \alpha$ ile @eq:hmx-distribution-sum gereğince, $2$ �
 
 ## Zayıf bir sınır, daha aşağıda güçlü sınırlar verir
 
-::: proposition prop:hmx-kolmogorov (Kolmogorov eşitsizliği)
+::: proposition prop:hmx-kolmogorov (Kolmogorov eşitsizliği) {lean="none: this library has the weak Lp spaces, but not this inequality"}
 $0 < q < p < \infty$ olsun, $f \in L^{p,\infty}(\mu)$ olsun ve $E$, $\mu(E) < \infty$ olan ölçülebilir bir küme olsun. O zaman
 $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVert_{p,\infty}^q . $$ {#eq:hmx-kolmogorov}
 :::

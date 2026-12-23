@@ -1,7 +1,7 @@
 ---
 title: On yedi duvar kâğıdı grubu
 source: content/G2-classical-geometry/04-wallpaper-groups/05-wpg-seventeen.md
-source_hash: "3dc52e25"
+source_hash: "52724707"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Grupları koordinat değişimi farkıyla sayarız. $G$ ve $G'$ iki duvar kâğı
 
 Önce bir yansımanın koruduğu kafeslere ihtiyacımız var.
 
-::: lemma lem:wpg-reflection-lattice (Aynası olan kafesler)
+::: lemma lem:wpg-reflection-lattice (Aynası olan kafesler) {lean="none: the proof is long and is left to a later pass"}
 $S$, $S\Lambda = \Lambda$ olan bir yansıma matrisi olsun. $\Lambda_+$, $\Lambda$'nın $S\mathbf{w} = \mathbf{w}$ olan vektörlerinin kümesi, $\Lambda_-$ ise $S\mathbf{w} = -\mathbf{w}$ olanların kümesi olsun. O zaman $\mathbf{a}, \mathbf{e} \ne 0$ vektörleri için $\Lambda_+ = \mathbb{Z}\mathbf{a}$ ve $\Lambda_- = \mathbb{Z}\mathbf{e}$ olur ve ya $\Lambda = \mathbb{Z}\mathbf{a} + \mathbb{Z}\mathbf{e}$ ya da $\Lambda = \mathbb{Z}\mathbf{a} + \mathbb{Z}\mathbf{e} + \mathbb{Z}\frac{\mathbf{a} + \mathbf{e}}{2}$ olur.
 :::
 
@@ -24,7 +24,7 @@ Birinci durumda $\Lambda$'nın, $S$'nin ayna doğruları üzerinde bir tabanı v
 
 $h > 0$ için $\Lambda_r = \mathbb{Z}(1, 0) + \mathbb{Z}(0, h)$, $\Lambda_c = \mathbb{Z}(1, 0) + \mathbb{Z}(1/2, h)$, $\Lambda_4 = \mathbb{Z}^2$ ve $\Lambda_6 = \mathbb{Z}(1, 0) + \mathbb{Z}(1/2, \sqrt{3}/2)$ olsun. $\Lambda_o$ herhangi bir düzlem kafesi olsun. $S_0$ yansıma matrisi $x$ eksenini sabit tutar, $S_{\pi/2}$ ise $y$ eksenini sabit tutar.
 
-::: theorem thm:wpg-seventeen (On yedi duvar kâğıdı grubu)
+::: theorem thm:wpg-seventeen (On yedi duvar kâğıdı grubu) {lean="none: the proof is long and is left to a later pass"}
 $T$, ikinci sütundaki kafesin vektörleriyle yapılan ötelemelerin grubu olsun. Tablonun her satırı, $T$ ve son sütundaki elemanlarla üretilen duvar kâğıdı grubunu verir.
 
 | Grup | Kafes | $G_0$ | $T$ ile üreteçler |

@@ -1,7 +1,7 @@
 ---
 title: İçeriği sıfır olan kümeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "d037f8d8"
+source_hash: "bea5aad0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir disk, bir üçgen ya da bir eğrinin altındaki bölge üzerinde integral al
 ::: definition def:content-zero (İçeriği sıfır)
 Bir $Z \subseteq \mathbb{R}^n$ kümesi için her $\varepsilon > 0$ verildiğinde şu koşulu sağlayan sonlu sayıda $B_1, \dots, B_k$ kutusu varsa $Z$'nin **içeriği sıfır**dır (content zero) denir:
 $$ Z \subseteq B_1 \cup \dots \cup B_k \qquad \text{ve} \qquad v(B_1) + \dots + v(B_k) < \varepsilon . $$
+:::
+
+::: lean def:content-zero
 :::
 
 $\mathbb{R}^n$ içindeki bir noktanın içeriği sıfırdır: nokta kenarı $s$ olan bir küpün içindedir ve $s$ küçükken $s^n < \varepsilon$ olur. Bu yüzden her sonlu kümenin içeriği sıfırdır. İçeriği sıfır olan bir kümenin her alt kümesinin içeriği sıfırdır. İçeriği sıfır olan kümelerin sonlu bir birleşiminin içeriği sıfırdır: $m$ küme sayısı olmak üzere $j$-inci kümeyi toplam hacmi $\varepsilon/m$'den küçük kutularla örtün. $\mathbb{R}^2$ içinde bir eksene paralel olan bir doğru parçasının içeriği sıfırdır, çünkü bu parça ince bir dikdörtgenin içinde kalır. Aynı biçimde bir kutunun her yüzünün içeriği sıfırdır, dolayısıyla bir kutunun sınırının içeriği sıfırdır.
@@ -61,12 +64,18 @@ Aynı bölüntü, ihtiyaç duyduğumuz bir olguyu daha ispatlar. $f$ sınırlıy
 Sınırlı bir $D \subseteq \mathbb{R}^n$ kümesinin $\partial D$ sınırının (@def:boundary) içeriği sıfırsa bu kümeye **Jordan ölçülebilir** (Jordan measurable) küme denir.
 :::
 
+::: lean def:jordan-measurable
+:::
+
 @prop:content-zero-graph gereğince disk, üçgen, çokgen ve sürekli iki fonksiyonun grafiği arasında kalan bölge Jordan ölçülebilirdir.
 
 ::: definition def:integral-over-region (Bir bölge üzerinde integral)
 $D \subseteq \mathbb{R}^n$ Jordan ölçülebilir ve $f \colon D \to \mathbb{R}$ sınırlı olsun. $D$'yi içeren bir $Q$ kutusu seçin ve $f_D \colon Q \to \mathbb{R}$ fonksiyonunu $D$ üzerinde $f$, $Q \setminus D$ üzerinde 0 olarak tanımlayın. $f_D$, $Q$ üzerinde integrallenebilirse $f$, $D$ üzerinde integrallenebilirdir ve
 $$ \int_D f = \int_Q f_D . $$
 $D$'nin hacmi $v(D) = \int_D 1$'dir. $\mathbb{R}^2$ içinde buna $D$'nin alanı da deriz.
+:::
+
+::: lean def:integral-over-region
 :::
 
 İntegral kutuya bağlı değildir. $Q \subseteq Q'$, $D$'yi içeren iki kutu ise $Q'$ kutusunun, $Q$'yu alt kutularından biri olarak içeren bir bölüntüsünü alın. $f_D$ fonksiyonu diğer bütün alt kutularda 0'dır, bu yüzden @thm:mult-integral-properties teoreminin 5. maddesi $Q$ üzerinde ve $Q'$ üzerinde aynı integrali verir. Genel olarak iki kutu için, ikisini de, ikisini birden içeren bir kutuyla karşılaştırın.

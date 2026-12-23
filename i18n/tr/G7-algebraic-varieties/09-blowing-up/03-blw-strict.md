@@ -1,7 +1,7 @@
 ---
 title: "Öz dönüşük ve teğet koni"
 source: content/G7-algebraic-varieties/09-blowing-up/03-blw-strict.md
-source_hash: "0e1f97f7"
+source_hash: "e22769c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $p$, bir $S$ yüzeyinin pürüzsüz bir noktası olsun ve $\sigma : \widetilde{S
 
 ::: definition def:blw-transforms (Toplam ve öz dönüşük)
 $C \subseteq S$, saf boyutu $1$ olan kapalı bir küme olsun. $\sigma^{-1}(C)$ kümesine $C$ için **toplam dönüşük** (total transform) denir. $\sigma^{-1}(C \setminus \{ p \})$'nin $\widetilde{S}$ içindeki $\widetilde{C}$ kapanışına $C$ için **öz dönüşük** (strict transform) denir.
+:::
+
+::: lean def:blw-transforms
 :::
 
 $p \in C$ ise toplam dönüşük $\widetilde{C} \cup E$'dir. Öz dönüşük aynı zamanda $C$ varyetesinin $p$'deki patlatmasıdır, çünkü ikisi de aynı grafiğin kapanışıdır.
@@ -54,6 +57,9 @@ $\mathbb{A}^n$'deki bir varyetenin birçok denklemi vardır ve bunların hepsini
 $X \subseteq \mathbb{A}^n$ kapalı ve $0 \in X$ olsun. $X$ için $0$'daki **varyetenin teğet konisi** (tangent cone to a variety) şu kümedir:
 $$ C_0X = \{ v \in \mathbb{A}^n : f_*(v) = 0 \text{, şunların hepsi için: } f \in I(X), \ f \ne 0 \} . $$
 Başka bir $p \in X$ noktası için $p$'yi orijine öteleriz.
+:::
+
+::: lean def:blw-tangent-cone
 :::
 
 $C_0X$ kümesi $0$'ı ve $v$ ile birlikte $v$'nin bütün katlarını içerir. $T_0X$ teğet uzayının içindedir, çünkü $d_0f \ne 0$ ise $f_* = d_0f$'dir. Katlı çarpanı olmayan bir $f$ düzlem eğrisi için $I(X)$'in bütün elemanları $gf$ çarpımlarıdır ve $(gf)_* = g_*f_*$'dir. Demek ki $C_0X$, $f$'nin orijindeki teğet doğrularının birleşimidir.

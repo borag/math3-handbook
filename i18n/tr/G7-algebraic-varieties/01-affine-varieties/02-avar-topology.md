@@ -1,7 +1,7 @@
 ---
 title: "Kapalı kümeler"
 source: content/G7-algebraic-varieties/01-affine-varieties/02-avar-topology.md
-source_hash: "7029fd34"
+source_hash: "045af898"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $\mathbb{R}^2$ ve $\mathbb{C}^2$ üzerinde bir uzaklık vardır. $\mathbb{F}_p$'
 $n \geq 0$ için, $a_i \in k$ olan $a = (a_1, \dots, a_n)$ noktalarının $\mathbb{A}^n = k^n$ kümesine $k$ üzerinde **$n$ boyutlu afin uzay** (affine $n$-space) denir. $f \in k[x_1, \dots, x_n]$ polinomları onun fonksiyonlarıdır; $f$'nin $a$ noktasındaki değeri $f(a)$'dır. $\mathbb{A}^1$'e afin doğru, $\mathbb{A}^2$'ye afin düzlem deriz.
 :::
 
+::: lean def:avar-affine-space
+:::
+
 A4, @def:noeth-variety tanımından, bir $S$ polinomlar kümesinin $V(S)$ sıfır kümesini ve bir $X$ noktalar kümesinin $I(X)$ idealini hatırlayın. Bir afin varyete, bir $V(S)$ kümesidir ve boş olabilir ya da birkaç parçası olabilir. Bu bölümde “varyete”, “afin varyete” demektir.
 
 ::: definition def:avar-topology (Bir varyetenin Zariski topolojisi)
 $\mathbb{A}^n$'nin Zariski topolojisi, kapalı kümeleri $\mathbb{A}^n$ içindeki afin varyeteler olan topolojidir. Bir $X \subseteq \mathbb{A}^n$ varyetesinin, bir alt uzay olarak topolojisine **varyetenin Zariski topolojisi** (Zariski topology of a variety) denir. $X$'in kapalı bir alt kümesine $X$'in kapalı bir alt varyetesi ya da bir alt varyetesi denir.
+:::
+
+::: lean def:avar-topology
 :::
 
 Bu bir topolojidir. $\emptyset = V(1)$ ve $\mathbb{A}^n = V(0)$ kümeleri kapalıdır. İki kapalı kümenin birleşimi kapalıdır, çünkü $V(J) \cup V(J') = V(JJ')$'dür (A4, @prop:noeth-variety-operations). Herhangi bir ailenin kesişimi kapalıdır: bir nokta, ancak ve ancak bütün $J_i$'lerdeki bütün polinomların bir sıfırı ise her $V(J_i)$'dedir. $X$'in kendisi kapalı olduğundan, onun kapalı alt kümeleri $X$'in içinde bulunan varyetelerdir.
@@ -55,6 +61,9 @@ Demek ki kapalı kümeler küçük, açık kümeler büyüktür. Doğruda, sonlu
 
 ::: definition def:avar-irreducible (İndirgenemez varyete)
 Bir $X$ afin varyetesi indirgenemez bir topolojik uzaysa, yani $X \neq \emptyset$ ise ve $X$, ikisi de $X$'ten farklı olan iki kapalı alt kümenin birleşimi değilse, $X$'e bir **indirgenemez varyete** (irreducible variety) denir.
+:::
+
+::: lean def:avar-irreducible
 :::
 
 Bu, Zariski topolojisi için A7, @def:prsp-irreducible tanımıdır. Bir doğru indirgenemezdir, $V(xy) = V(x) \cup V(y)$ iki ekseni ise indirgenemez değildir.

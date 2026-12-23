@@ -1,7 +1,7 @@
 ---
 title: Büyük çemberler ve uzaklık
 source: content/G2-classical-geometry/07-spherical-geometry/01-sph-great-circles.md
-source_hash: "40a336ec"
+source_hash: "fb669acb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $S^2$ üzerindeki $x$ ve $-x$ noktalarına **antipodal noktalar** (antipodal poi
 
 $x$ bir büyük çember üzerindeyse $-x$ de bu çember üzerindedir, çünkü $\langle n, -x \rangle = -\langle n, x \rangle$. Yani her büyük çember antipodal çiftlerin birleşimidir.
 
-::: proposition prop:sph-great-circles-meet (Büyük çemberler ve noktalar)
+::: proposition prop:sph-great-circles-meet (Büyük çemberler ve noktalar) {lean="none: this library has not stated it yet"}
 1. Birbirinden farklı iki büyük çember tam iki noktada kesişir ve bu noktalar antipodaldir.
 2. $S^2$ üzerinde $y \ne \pm x$ koşulunu sağlayan iki $x$ ve $y$ noktası tek bir büyük çember üzerindedir. Bu çemberin kutbu $(x \times y) / |x \times y|$ vektörüdür.
 3. İki antipodal nokta sonsuz sayıda büyük çember üzerindedir.

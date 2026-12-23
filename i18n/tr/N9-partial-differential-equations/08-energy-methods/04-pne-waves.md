@@ -1,7 +1,7 @@
 ---
 title: "Sınırlı bir küme üzerinde dalgalar"
 source: content/N9-partial-differential-equations/08-energy-methods/04-pne-waves.md
-source_hash: "e8365d42"
+source_hash: "a6297d79"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Kenarı sabit bir davula vuruluyor. Aynı vuruş iki farklı harekete yol açabi
 $u$, $U$ üzerinde $u_{tt} = c^2 \Delta u$'nun bir çözümü olsun. Bir $u$ dalgası için $t$ anındaki **dalganın enerjisi** (energy of a wave) şudur:
 $$ E(t) = \frac12 \int_U \big( u_t^2 + c^2 |\nabla u|^2 \big) \, dx . $$ {#eq:pne-energy}
 Birinci kısım *kinetik enerji*, ikinci kısım *potansiyel enerjidir*.
+:::
+
+::: lean def:pne-wave-energy
 :::
 
 $v(x, s) = u(x, \frac sc)$'nin hızı $1$ olduğundan (@eq:pwv-scale) $c = 1$ alırız. $T > 0$ olsun. Problem şudur:

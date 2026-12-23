@@ -1,7 +1,7 @@
 ---
 title: Kuadratik formlar
 source: content/N2-multivariable-calculus/07-extrema/02-ext-quadratic.md
-source_hash: "9c804db9"
+source_hash: "b0ec6623"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Böyle $m$ değerlerinin en büyüğü $A$'nın en küçük özdeğeridir.
 $S = \{\mathbf{u} : \lVert \mathbf{u} \rVert = 1\}$ birim küresi kapalı ve sınırlıdır, dolayısıyla @thm:heine-borel gereğince kompakttır. $Q(\mathbf{u}) = \mathbf{u}^{\mathsf T} A \mathbf{u}$ fonksiyonu koordinatların bir polinomudur, bu yüzden süreklidir. @thm:extreme-value-rn gereğince $Q$, $S$ üzerinde bir en küçük değer $m = Q(\mathbf{u}_0)$ alır. $\mathbf{u}_0 \ne \mathbf{0}$ olduğundan $m > 0$ olur. $\mathbf{h} \ne \mathbf{0}$ için $\mathbf{h} = \lVert \mathbf{h} \rVert \mathbf{u}$ yazın; burada $\mathbf{u} \in S$. O zaman $Q(\mathbf{h}) = \lVert \mathbf{h} \rVert^2 Q(\mathbf{u}) \ge m \lVert \mathbf{h} \rVert^2$ olur. $\mathbf{h} = \mathbf{0}$ için iki taraf da 0'dır.
 
 Son iddia için @eq:ext-form-eigen kullanın. $\lVert \mathbf{h} \rVert^2 = c_1^2 + \dots + c_n^2$ olduğundan form en az $\lambda_{\min} \lVert \mathbf{h} \rVert^2$ kadardır ve $\lambda_{\min}$ değerinin bir özvektöründe eşitlik sağlanır. Bu yüzden daha büyük hiçbir $m$ bu eşitsizliği sağlamaz.
+:::
+
+::: lean lem:ext-definite-bound
 :::
 
 ## $2 \times 2$ matrisler

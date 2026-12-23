@@ -1,7 +1,7 @@
 ---
 title: "Kabul edilebilir kümeler"
 source: content/A9-lie-algebras/09-dynkin-classification/04-dynk-admissible.md
-source_hash: "80e0e423"
+source_hash: "4886e58a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Bir Öklid uzayında, uzunluğu $1$ olan vektörlerin sonlu ve doğrusal bağımsız bir $U$ kümesi, $U$ içindeki bütün $u \neq v$ için aşağıdaki koşulu sağlıyorsa ona **kabul edilebilir küme** (admissible set) denir:
 $$ (u, v) \in \left\{0, \ -\tfrac12, \ -\tfrac{\sqrt2}{2}, \ -\tfrac{\sqrt3}{2}\right\} . $$
 Çizgesinin köşeleri $U$'nun elemanlarıdır ve $u$ ile $v$ arasında $4(u, v)^2$ ayrıt vardır.
+:::
+
+::: lean def:dynk-admissible
 :::
 
 Demek ki iki köşe $0$, $1$, $2$ ya da $3$ ayrıtla birleştirilmiştir. $\alpha_1, \dots, \alpha_n$, $\Phi$'nin bir tabanı olsun. (B1), @lem:rsys-obtuse ve @prop:rsys-pairs gereğince $\alpha_i/|\alpha_i|$ vektörleri kabul edilebilir bir küme oluşturur. Çizgesi, tabanın Coxeter çizgesidir.

@@ -1,7 +1,7 @@
 ---
 title: "Buchberger algoritması"
 source: content/A7-commutative-algebra/13-groebner-bases/05-grob-buchberger.md
-source_hash: "d30155eb"
+source_hash: "c46032c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\operatorname{in}(I)$, $I$'nın sonsuz sayıda elemanını işe katarken bir Gr
 ::: definition def:grob-s-polynomial (S-polinomu)
 Bir tek terimli sıralamasını sabit tutun. $f, g \in P$ sıfırdan farklı olsun ve $L$, $\mathrm{LM}(f)$ ile $\mathrm{LM}(g)$'nin en küçük ortak katı olsun. Aşağıdaki polinoma $f$ ve $g$'nin **S-polinomu** (S-polynomial) denir:
 $$ S(f, g) = \frac{L}{\mathrm{LT}(f)}\, f - \frac{L}{\mathrm{LT}(g)}\, g . $$ {#eq:grob-s-polynomial}
+:::
+
+::: lean def:grob-s-polynomial
 :::
 
 İki çarpımın da baş terimi, katsayısı $1$ olan $L$'dir. Demek ki $S(f, g)$, $0$'dır ya da baş tek terimlisi $L$'den küçüktür. $(f, g)$ içindedir ve $S(g, f) = -S(f, g)$'dir. Grlex'te $f = x^3 - y^2$ ve $g = xy^2 - x$ için $L = x^3y^2$'dir ve şu elde edilir:
@@ -36,6 +39,9 @@ $$ \sum_{j < e} d_j\, S(p_j, p_e) = \sum_{j < e} c_j p_j - \Bigl(\sum_{j < e} d_
 
 *Madde 2.* $x^\delta$ tek terimlisi $\mathrm{LM}(f)$ ile $\mathrm{LM}(g)$'nin bir ortak katıdır, dolayısıyla $L$ onu böler. $\mathrm{LT}(uf) = u\,\mathrm{LT}(f)$ ve $\mathrm{LT}(vg) = v\,\mathrm{LT}(g)$ olduğundan şu elde edilir:
 $$ S(uf, vg) = \frac{x^\delta}{\mathrm{LT}(f)}\, f - \frac{x^\delta}{\mathrm{LT}(g)}\, g = \frac{x^\delta}{L}\, S(f, g) . $$
+:::
+
+::: lean lem:grob-cancellation
 :::
 
 ## Ölçüt
@@ -66,6 +72,9 @@ $$ \mathrm{LM}(v_j a_{jl} g_l) \le v_j\,\mathrm{LM}\bigl(S(g_j, g_e)\bigr) = \ma
 @eq:grob-split içindeki birinci toplamın yerine $\sum_j \sum_l b_j v_j a_{jl}\, g_l$ koyun ve her $g_l$'nin katlarını bir araya toplayın. Sonuç, her çarpımın $0$ olduğu ya da baş tek terimlisinin $x^\delta$'dan küçük olduğu, @eq:grob-representation biçiminde bir denklemdir. Bu, $x^\delta$'nın seçimiyle çelişir.
 :::
 
+::: lean thm:grob-criterion
+:::
+
 Bu teoreme **Buchberger ölçütü** (Buchberger's criterion) denir. Sonsuz bir testi sonlu bir teste dönüştürür. 3. koşul ispatlarda daha kolay kullanılır, çünkü liste büyüdüğünde bir standart gösterim standart gösterim olarak kalır.
 
 İlk kullanım olarak merdivenle ilgili iddiayı ispatlarız. Grlex'te $g_1 = x^3 - y^2$, $g_2 = xy^2 - x$ ve $g_3 = y^4 - y^2$ olsun. O zaman şunlar geçerlidir:
@@ -90,6 +99,9 @@ Bir tek terimli sıralamasını sabit tutun ve $f_1, \dots, f_s \in P$ olsun. $G
 *Doğrudur.* Her S-polinomu ve her kalan $I = (f_1, \dots, f_s)$'nin içindedir, dolayısıyla $G$ her zaman $I$'yı üretir. $g, g'$ son listedeki bir çift olsun. Ele alındığında bölme, $g_i$'ler o andaki listenin elemanları olmak üzere $S(g, g') = \sum_i q_i g_i + r$ verdi. $r = 0$ ise bu bir standart gösterimdir. $r \ne 0$ ise $r$ son listededir ve $\mathrm{LM}(r) \le \mathrm{LM}(S(g, g'))$'dür, dolayısıyla bu da bir standart gösterimdir. @thm:grob-criterion gereğince $G$, $I$'nın bir Gröbner tabanıdır.
 :::
 
+::: lean thm:grob-algorithm
+:::
+
 Bu biçimiyle **Buchberger algoritması** (Buchberger's algorithm) her çifti ele alır. Bazı çiftler, örneğin $\mathrm{LM}(g)$ ile $\mathrm{LM}(g')$'nün ortak değişkeni yoksa, atlanabilir (@exr:grob-buchberger-thesis).
 
 ## İndirgenmiş tabanlar
@@ -98,6 +110,9 @@ Bir Gröbner tabanı biricik değildir, çünkü $I$'nın sıfırdan farklı ba�
 
 ::: definition def:grob-reduced (İndirgenmiş Gröbner tabanı)
 $G$ bir Gröbner tabanı olsun. Her $g \in G$ için $\mathrm{LC}(g) = 1$ ise ve $g' \ne g$ olan hiçbir $g' \in G$ için $g$'nin hiçbir terimi $\mathrm{LM}(g')$'ye bölünmüyorsa $G$'ye **indirgenmiş Gröbner tabanı** (reduced Gröbner basis) denir.
+:::
+
+::: lean def:grob-reduced
 :::
 
 ::: theorem thm:grob-reduced (İndirgenmiş tabanın varlığı ve biricikliği)
@@ -110,6 +125,9 @@ $M$, $\operatorname{in}(I)$'nın, $\operatorname{in}(I)$'daki başka hiçbir tek
 *Varlık.* $r_i$, $m_i$'nin $I$ modülünde kalanı ve $g_i = m_i - r_i \in I$ olsun. $r_i$'nin hiçbir terimi $\operatorname{in}(I)$ içinde değildir, ama $m_i$ içindedir. Demek ki $m_i$, $g_i$'de $1$ katsayısıyla bulunur ve $g_i \ne 0$'dır. $g_i$'nin baş tek terimlisi $\operatorname{in}(I)$ içindedir ve $m_i$, $g_i$'nin orada olan biricik tek terimlisidir. Demek ki $\mathrm{LT}(g_i) = m_i$'dir ve $\{g_1, \dots, g_s\}$ bir Gröbner tabanıdır. İndirgenmiştir, çünkü hiçbir $m_j$, $r_i$'nin bir terimini bölmez ve $j \ne i$ olan hiçbir $m_j$, $m_i$'yi bölmez.
 
 *Biriciklik.* $G$, $I$'nın indirgenmiş bir Gröbner tabanı olsun. Baş tek terimlileri $\operatorname{in}(I)$'yı üretir, dolayısıyla $m_1, \dots, m_s$ bunların arasındadır. $G$'nin her baş tek terimlisi bir $m_i$'nin katıdır. Tanım gereğince hiçbir $\mathrm{LM}(g)$, ondan farklı bir $g' \in G$ için $\mathrm{LM}(g')$'ye bölünmez. Demek ki $G$'nin tam $s$ elemanı vardır ve baş terimleri $m_1, \dots, m_s$'dir. $g \in G$'nin baş terimi $m_i$ olsun ve $g = m_i - r$ yazın. $r$'nin terimleri $m_i$'den küçüktür, dolayısıyla $m_i$ bunların hiçbirini bölmez. $G$ indirgenmiş olduğundan öteki $m_j$'ler de bunların hiçbirini bölmez. Demek ki $r$'nin hiçbir terimi $\operatorname{in}(I)$ içinde değildir ve $m_i - r = g \in I$'dır. @prop:grob-unique-remainder gereğince $r = r_i$ ve $g = g_i$ olur.
+:::
+
+::: lean thm:grob-reduced
 :::
 
 Demek ki iki ideal ancak ve ancak aynı sıralamadaki indirgenmiş Gröbner tabanları eşit ise eşittir. Özel olarak, ancak ve ancak indirgenmiş taban $\{1\}$ ise $I = P$'dir.

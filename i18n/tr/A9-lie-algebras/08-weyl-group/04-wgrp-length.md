@@ -1,7 +1,7 @@
 ---
 title: "Uzunluk"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "473ed60b"
+source_hash: "680b0b6d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir kelime, $1$'den $\ell$'ye kadar indislerin sonlu bir $(i_1, \dots, i_k)$ diz
 
 ::: definition def:wgrp-length (Uzunluk)
 $w \in W$, $k$ basit yansımanın bir çarpımı olacak biçimdeki en küçük $k$'ye $w$'nin **Weyl grubunda uzunluk**u (length in the Weyl group) denir. $\ell(w)$ yazarız. $w$'nin en kısa kelimesi, $\ell(w)$ harfli ve çarpımı $w$ olan bir kelimedir.
+:::
+
+::: lean def:wgrp-length
 :::
 
 Uzunluk tabana bağlıdır. Yalnızca $w = e$ için $\ell(w) = 0$'dır ve $\ell(w) = 1$ ancak ve ancak $w$ bir basit yansıma ise geçerlidir. Ters sıradaki kelime $w^{-1}$'i verir, dolayısıyla $\ell(w^{-1}) = \ell(w)$'dir.

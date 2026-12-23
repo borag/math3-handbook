@@ -2,7 +2,7 @@
 title: "Düzenli yerel halkalar"
 label: sec:rlr-regular
 source: content/A7-commutative-algebra/11-regular-local-rings/03-rlr-regular.md
-source_hash: "89502b41"
+source_hash: "f6a2bdcf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 
 ::: definition def:rlr-regular-local (Düzenli yerel halka)
 $\operatorname{edim} A = \dim A$ ise $(A, \mathfrak{m}, k)$ yerel Noether halkasına **düzenli yerel halka** (regular local ring) denir.
+:::
+
+::: lean def:rlr-regular-local
 :::
 
 @prop:rlr-dim-edim gereğince bu, $\mathfrak{m}$'nin $\dim A$ üreteçten oluşan bir üreteç kümesi olduğunu söyler. $\dim A \le \operatorname{edim} A$ sınırı kullanışlı bir test verir: $\mathfrak{m}$'nin $r$ üreteci varsa ve $\dim A \ge r$ ise $A$ düzenlidir ve boyutu $r$'dir. Boyut $0$ iken tanım $\mathfrak{m} = 0$ olmasını ister. Demek ki boyutu $0$ olan düzenli yerel halkalar cisimlerdir ve $k[x]/(x^2)$ düzenli değildir.
@@ -43,6 +46,9 @@ $\mathfrak{n}_i$'nin $i$ elemanla üretildiğini $i$ üzerinden tümevarımla g�
 Demek ki $\mathfrak{n} = \mathfrak{n}_n$'nin $n$ üreteci vardır ve bunlar $P_{\mathfrak{n}}$'nin maksimal idealini üretir. @cor:nlst-polynomial-dimension gereğince $\mathfrak{n}$'nin yüksekliği $n$'dir ve $\dim P_{\mathfrak{n}} = n$ olur. Demek ki $\operatorname{edim} P_{\mathfrak{n}} \le n = \dim P_{\mathfrak{n}}$ olur ve $P_{\mathfrak{n}}$ düzenlidir.
 :::
 
+::: lean prop:rlr-polynomial-local
+:::
+
 $\mathbb{R}[x, y]$ içindeki $\mathfrak{n} = (x^2 + 1, y - x)$ için kalan sınıfı cismi $\mathbb{C}$'dir. İspat $h_1 = x^2 + 1$ ve $h_2 = y - x$'i bulur. Kotanjant uzayın boyutu $\mathbb{C}$ üzerinde $2$, $\mathbb{R}$ üzerinde $4$'tür.
 
 ## Boyut bir
@@ -55,6 +61,9 @@ $(A, \mathfrak{m}, k)$, boyutu $1$ olan bir yerel Noether halkası olsun. O zama
 Bir DVR'nin maksimal ideali @thm:dede-dvr gereğince esas idealdir, dolayısıyla $\operatorname{edim} A \le 1 = \dim A$ olur ve $A$ düzenlidir.
 
 Tersine, $\mathfrak{m} = (\pi)$ olsun. Önce $A$'nın bir tamlık bölgesi olduğunu gösteririz. $\pi$ nilpotent olsaydı $\mathfrak{m}$ biricik asal olurdu ve $\dim A = 0$ olurdu. Demek ki her $n$ için $\pi^n \ne 0$'dır. $a, b \in A$ sıfırdan farklı olsun. Krull kesişim teoremi (@thm:acmp-krull-intersection) gereğince $\bigcap_n \mathfrak{m}^n = 0$'dır. Demek ki $a \in (\pi^r)$ olan en büyük bir $r$ vardır ve $u \notin \mathfrak{m}$, yani $u$ tersinir olmak üzere $a = u\pi^r$ olur. Aynı biçimde, tersinir bir $v$ ile $b = v\pi^s$ olur. O zaman $ab = uv\pi^{r+s} \ne 0$'dır. Demek ki $A$, maksimal ideali esas olan bir tamlık bölgesidir ve @thm:dede-dvr uygulanır.
+:::
+
+::: lean prop:rlr-dimension-one
 :::
 
 Demek ki düzenli yerel halkalar DVR'leri her boyuta genelleştirir. $A$'nın bir tamlık bölgesi olduğu varsayımına burada gerek yoktur. Sonraki kısım bunu her boyutta ispatlar.

@@ -1,7 +1,7 @@
 ---
 title: Kutup doğruları ile Pascal ve Brianchon teoremleri
 source: content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md
-source_hash: "cd7ed6f9"
+source_hash: "bd4ec704"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $P = [p]$ noktasının $C_S$'ye göre **kutup doğrusu** (polar), koordinatları
 
 $S$ tersinir olduğu için her doğru tek bir noktanın kutup doğrusudur: $[l]$ doğrusu, $[S^{-1} l]$ noktasının kutup doğrusudur.
 
-::: proposition prop:pmap-polar-symmetry (Kutup doğruları ve teğet doğrular)
+::: proposition prop:pmap-polar-symmetry (Kutup doğruları ve teğet doğrular) {lean="none: this library has not stated it yet"}
 1. $Q$ noktası, ancak ve ancak $P$ noktası $Q$'nun kutup doğrusu üzerinde ise $P$'nin kutup doğrusu üzerindedir.
 2. $P$ noktası $C$ üzerindeyse, kutup doğrusu $C$ ile yalnızca $P$'de kesişir ve $P$'den geçen başka her doğru $C$'yi ikinci bir noktada keser. Yani $P$'nin kutup doğrusu, $P$ noktasındaki teğet doğrudur.
 3. $P$ noktası $C$ üzerinde değilse ve kutup doğrusu $C$ ile $T_1$ ve $T_2$ noktalarında kesişiyorsa, $PT_1$ ve $PT_2$ doğruları sırasıyla $T_1$ ve $T_2$ noktalarındaki teğet doğrulardır.
@@ -38,7 +38,7 @@ Bir çemberin dışındaki $P$ noktasının kutup doğrusu. $P$'den çizilen iki
 
 Bir koniğin altı farklı $A, B, C, D, E, F$ noktası, bu sırayla alındığında, @fig:pmap-pascal içindeki gibi, kenarları $AB$, $BC$, $CD$, $DE$, $EF$ ve $FA$ olan bir altıgen oluşturur. $AB$ ve $DE$ kenarları karşılıklıdır; $BC$ ile $EF$ ve $CD$ ile $FA$ da öyledir. Karşılıklı iki kenar farklı doğrulardır, çünkü bir doğru bir koniği en çok iki noktada keser.
 
-::: theorem thm:pmap-pascal (Pascal teoremi)
+::: theorem thm:pmap-pascal (Pascal teoremi) {lean="none: the proof is long and is left to a later pass"}
 $A, B, C, D, E, F$, bir projektif koniğin altı farklı noktası olsun. O zaman $X = AB \cap DE$, $Y = BC \cap EF$ ve $Z = CD \cap FA$ noktaları bir doğru üzerindedir.
 :::
 
@@ -60,7 +60,7 @@ Bir elips üzerindeki altı nokta için Pascal teoremi. $ABCDEF$ altıgeni kendi
 
 Bir $[l]$ doğrusu, $C_S$ üzerindeki bir $[p]$ noktası için $l = Sp$ ise $C_S$'ye teğettir. $p = S^{-1}l$ olduğundan bu, $l^{\mathsf T} S^{-1} l = 0$ demektir. Yani $C_S$'nin teğet doğruları, dual düzlemin $C_{S^{-1}}$ koniğini oluşturur. Pascal teoreminin duali artık kendi başına bir teoremdir; @fig:pmap-brianchon içindeki resim onu gösterir.
 
-::: theorem thm:pmap-brianchon (Brianchon teoremi)
+::: theorem thm:pmap-brianchon (Brianchon teoremi) {lean="none: the proof needs the theorem of Pascal and duality for conics, which this library has not stated yet"}
 $a_1, \dots, a_6$, bir projektif koniğin altı farklı teğet doğrusu olsun ve $a_7 = a_1$ olmak üzere $V_i = a_i \cap a_{i+1}$ alınsın. O zaman $V_1V_4$, $V_2V_5$ ve $V_3V_6$ doğruları aynı noktadan geçer.
 :::
 

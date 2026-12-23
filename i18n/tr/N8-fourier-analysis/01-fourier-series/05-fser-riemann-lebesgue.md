@@ -1,7 +1,7 @@
 ---
 title: "Riemann-Lebesgue lemması"
 source: content/N8-fourier-analysis/01-fourier-series/05-fser-riemann-lebesgue.md
-source_hash: "9558a196"
+source_hash: "80ea20a9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Demek ki doğrusallık gereğince $[-\pi, \pi]$ üzerindeki her $s = \sum_i c_i 
 Şimdi $f \in L^1(\mathbb{T})$ ve $\varepsilon > 0$ olsun. $f|_{[-\pi, \pi]}$'yi dışarıda $0$ alarak $L^1(\mathbb{R})$'nin bir fonksiyonuna genişletin. @thm:lsp-dense gereğince $\mathbb{R}$ üzerinde $\int_{\mathbb{R}} |f - s| < \varepsilon$ olan bir $s$ basamak fonksiyonu vardır. Onun $[-\pi, \pi]$'ye kısıtlaması orada bir basamak fonksiyonudur ve $L^1(\mathbb{T})$'de $\lVert f - s \rVert_1 < \varepsilon / 2\pi$ olur. @eq:fser-coefficient-bound gereğince şu elde edilir:
 $$ |\hat f(n)| \le |\widehat{(f - s)}(n)| + |\hat s(n)| \le \lVert f - s \rVert_1 + |\hat s(n)| < \varepsilon $$
 ve bu, yeterince büyük her $|n|$ için geçerlidir.
+:::
+
+::: lean thm:fser-riemann-lebesgue
 :::
 
 N1 aynı ifadeyi, Riemann integrallenebilir bir $f$'nin $\int_a^b f(x) \sin \lambda x \, dx$ integrali için, $\lambda \to \infty$ limiti gerçek sayılar üzerinden alınarak ispatladı (@exr:ftc-riemann-lebesgue). @exr:fser-riemann-lebesgue-translation, ötelemenin sürekliliğinden ikinci bir ispat verir.

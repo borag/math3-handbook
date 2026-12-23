@@ -1,7 +1,7 @@
 ---
 title: "Harmonik diferansiyeller"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/02-hodg-harmonic.md
-source_hash: "080568da"
+source_hash: "92cc1797"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Kompakt bir Riemann yüzeyi üzerindeki harmonik bir fonksiyon sabittir.
 
 ::: proof
 Gerçek ve sanal kısımlar harmoniktir, bu yüzden $u$ gerçek olsun. $X$ kompakt olduğundan $u$ maksimumu olan $M$'ye ulaşır. $\{ u = M \}$ kümesi kapalıdır ve boş değildir. Açıktır da: $u(p) = M$ ise $p$'deki bir harita diskinde maksimum ilkesi (@thm:harm-maximum) bu disk üzerinde $u = M$ olduğunu gösterir. $X$ bağlantılı olduğundan $X$ üzerinde $u = M$'dir.
+:::
+
+::: lean lem:hodg-harmonic-constant
 :::
 
 Demek ki kompakt bir yüzey üzerinde, global bir $f$ fonksiyonu için $df$ olan harmonik bir diferansiyel $0$'dır. Kompakt bir yüzeyin harmonik diferansiyelleri fonksiyonlar yoluyla değil, periyotları yoluyla bulunur.

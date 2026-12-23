@@ -1,7 +1,7 @@
 ---
 title: "Dalga cepheleri"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/01-phj-opening.md
-source_hash: "d6b6089f"
+source_hash: "f0ea5097"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Lipschitz sınırı @prop:ms-distance-to-set-lipschitz önermesidir. Türevleneb
 $y$ en yakın bir nokta, $r = |x - y| = d_K(x) > 0$ ve $e = \frac{x - y}{r}$ olsun. $0 < h < r$ için $x - he$ noktasının $y$'ye uzaklığı $r - h$'dir, dolayısıyla $d_K(x - he) \le r - h$ olur. Demek ki $d_K(x) - d_K(x - he) \ge h$'dir; $h$'ye bölme ve $h \to 0$, $\nabla d_K(x) \cdot e \ge 1$ verir. Cauchy ve Schwarz eşitsizliği gereğince $|\nabla d_K(x)| \ge 1$, dolayısıyla $1$'dir ve o eşitsizlikteki eşitlik $\nabla d_K(x) = e$ verir. Demek ki gradyan $y = x - re$'yi belirler.
 :::
 
+::: lean prop:phj-distance
+:::
+
 ::: definition def:phj-eikonal (Eikonal denklemi)
 $c$, bir $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde pozitif sürekli bir fonksiyon olsun. Şu denkleme
 $$ |\nabla u(x)| = \frac{1}{c(x)} $$ {#eq:phj-eikonal}
 $c$ hızıyla **eikonal denklemi** (eikonal equation) denir.
+:::
+
+::: lean def:phj-eikonal
 :::
 
 Ad, Yunancada görüntü anlamına gelen sözcükten gelir, çünkü optikte ışık cephelerini bu denklem yönetir. Bir ışık cephesi $x$'ten, normali boyunca $c(x)$ hızıyla, $u(x)$ zamanında geçer. Önerme gereğince $d_K$, en yakın iki noktası olan hiçbir $x \notin K$ noktasında türevlenebilir değildir.

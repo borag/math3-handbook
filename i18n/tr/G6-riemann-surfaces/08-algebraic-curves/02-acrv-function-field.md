@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyon cismi"
 source: content/G6-riemann-surfaces/08-algebraic-curves/02-acrv-function-field.md
-source_hash: "7fa22fab"
+source_hash: "3a407a62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:acrv-function-field (Fonksiyon cismi)
 $X$ kompakt bir Riemann yüzeyi olsun. $X$ için **Riemann yüzeyinin fonksiyon cismi** (function field of a Riemann surface), fonksiyonların toplamı ve çarpımıyla, $X$ üzerindeki meromorf fonksiyonların $\mathcal{M}(X)$ kümesidir.
+:::
+
+::: lean def:acrv-function-field
 :::
 
 Bu bir cisimdir. $f \neq 0$ ise @prop:rsurf-identity gereğince $f$'nin sıfırları yalıtılmıştır, dolayısıyla $1/f$ bir meromorf fonksiyondur. Sabitler $\mathcal{M}(X)$'in bir $\mathbb{C}$ alt cismini oluşturur. @prop:rsurf-sphere-functions gereğince $\mathcal{M}(\mathbb{P}^1) = \mathbb{C}(z)$, yani $\mathbb{C}[z]$'nin kesirler cismidir (@def:idom-field-of-fractions).

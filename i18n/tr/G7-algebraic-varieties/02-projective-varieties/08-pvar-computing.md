@@ -1,7 +1,7 @@
 ---
 title: "Noktaları saymak"
 source: content/G7-algebraic-varieties/02-projective-varieties/08-pvar-computing.md
-source_hash: "cf65c92d"
+source_hash: "ed3fdf42"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ 1 + q + q^2 + \dots + q^n = \frac{q^{n + 1} - 1}{q - 1} $$ {#eq:pvar-count-sp
 İki kez sayarız. Birincisi, $\mathbb{F}_q^{n + 1}$'de sıfırdan farklı $q^{n + 1} - 1$ vektör vardır. Her $[a]$ noktasının, $\lambda \ne 0$ olmak üzere $q - 1$ tane $\lambda a$ koordinat vektörü vardır. Bu, sağdaki oranı verir.
 
 İkincisi, @eq:pvar-cells eşitliğindeki gibi, projektif uzay, boyutları $n, n - 1, \dots, 0$ olan afin uzayların ayrık birleşimidir. Boyutu $m$ olan parçanın noktaları, $a_i$'ler $\mathbb{F}_q$'da olmak üzere $[0 : \dots : 0 : 1 : a_1 : \dots : a_m]$'dir ve bunlardan $q^m$ tane vardır. Bu, soldaki toplamı verir.
+:::
+
+::: lean prop:pvar-count-space
 :::
 
 $q = 2$ için düzlemin $7$ noktası vardır. $7$ doğrusu da vardır, çünkü bir doğru, denkleminin $[a : b : c]$ katsayılarıyla, bir çarpan farkıyla, verilir. Her doğrunun $3$ noktası vardır ve her noktadan üç doğru geçer (@fig:pvar-fano).

@@ -1,7 +1,7 @@
 ---
 title: "Alt cebirler ve idealler"
 source: content/A9-lie-algebras/01-lie-algebras/04-lalg-ideals.md
-source_hash: "5c5c5427"
+source_hash: "9aca46b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Bir $L$ Lie cebirinin, bütün $x, y \in K$ için $[x, y] \in K$ olan bir $K$ alt uzayına $L$'nin bir **Lie alt cebiri** (Lie subalgebra) denir.
 :::
 
+::: lean def:lalg-subalgebra
+:::
+
 Kısım 1.3'ün cebirleri $\mathfrak{gl}_n$'nin ya da $\mathfrak{gl}_{2n}$'nin Lie alt cebirleridir ve her $kx$ doğrusu bir Lie alt cebiridir. $L$'nin $I$ ve $J$ alt uzayları için, $x \in I$ ve $y \in J$ olan $[x, y]$ parantezlerinin germesine $[I, J]$ yazarız.
 
 ::: definition def:lalg-ideal (Lie ideali)
 Bir $L$ Lie cebirinin, bütün $x \in L$ ve $y \in I$ için $[x, y] \in I$ olan, yani $[L, I] \subseteq I$ olan bir $I$ alt uzayına $L$'nin bir **Lie ideali** (Lie ideal) denir.
+:::
+
+::: lean def:lalg-ideal
 :::
 
 Kısaca ideal deriz. $[y, x] = -[x, y]$ olduğundan sol ve sağ idealler aynıdır. $\mathfrak{gl}_n$'deki her parantezin izi $0$'dır, dolayısıyla $\mathfrak{sl}_n$, $\mathfrak{gl}_n$'nin bir idealidir. Kısım 1.3 $[\mathfrak{b}_n, \mathfrak{b}_n] \subseteq \mathfrak{n}_n$ olduğunu gösterdi, dolayısıyla $\mathfrak{n}_n$, $\mathfrak{b}_n$'nin bir idealidir. Ama $\mathfrak{b}_n$, $n \ge 2$ için $\mathfrak{gl}_n$'nin bir ideali değildir, çünkü $[E_{21}, E_{11}] = E_{21}$'dir.
@@ -26,6 +32,9 @@ Kısaca ideal deriz. $[y, x] = -[x, y]$ olduğundan sol ve sağ idealler aynıd�
 $I$, bir $L$ Lie cebirinin bir ideali olsun. @def:quo-quotient-space tanımındaki bölüm uzayı olan $L/I$'ya, $[x + I, y + I] = [x, y] + I$ paranteziyle birlikte **bölüm Lie cebiri** (quotient Lie algebra) denir.
 :::
 
+::: lean def:lalg-quotient
+:::
+
 Parantez iyi tanımlıdır: $a, b \in I$ olmak üzere $x' = x + a$ ve $y' = y + b$ için $[x', y'] = [x, y] + [x, b] + [a, y] + [a, b]$ olur ve son üç terim $I$ içindedir. @def:lalg-lie-algebra tanımındaki kurallar $L$'de geçerli olduğu için $L/I$'da da geçerlidir ve bölüm dönüşümü parantezleri korur. Bir alt cebir yetmez. $[x, y] = y$ olan cebirde $K = kx$ için $0$ ve $x$ elemanlarının sınıfı aynıdır, ama $[0, y] = 0$ ve $[x, y] = y$'nin sınıfları aynı değildir.
 
 ## Merkez ve türetilmiş cebir
@@ -34,8 +43,14 @@ Parantez iyi tanımlıdır: $a, b \in I$ olmak üzere $x' = x + a$ ve $y' = y + 
 $Z(L) = \{ z \in L : [z, x] = 0 \text{ şu elemanların her biri için: } x \in L \}$ kümesine $L$ **Lie cebirinin merkezi** (center of a Lie algebra) denir.
 :::
 
+::: lean def:lalg-center
+:::
+
 ::: definition def:lalg-derived-algebra (Türetilmiş cebir)
 Bir $L$ Lie cebirinin $[L, L]$ alt uzayına, yani bütün $[x, y]$ parantezlerinin germesine, $L$'nin **türetilmiş cebir**i (derived algebra) denir.
+:::
+
+::: lean def:lalg-derived-algebra
 :::
 
 İkisi de idealdir, çünkü $[x, z] = 0 \in Z(L)$'dir ve her parantez $[L, L]$ içindedir. $L$ ancak ve ancak $Z(L) = L$ ise değişmelidir; ancak ve ancak $[L, L] = 0$ ise de değişmelidir. Bir $I$ ideali için $L/I$ bölüm cebiri ancak ve ancak $[L, L] \subseteq I$ ise değişmelidir. Demek ki $[L, L]$, bölüm cebiri değişmeli olan en küçük idealdir; gruplar için komütatör alt grubu da böyledir.
@@ -58,6 +73,9 @@ $k$'nin karakteristiği $n$'yi bölmediğinde $\mathfrak{gl}_n = \mathfrak{sl}_n
 
 ::: definition def:lalg-simple (Basit Lie cebiri)
 Değişmeli olmayan ve idealleri yalnızca $0$ ve $L$ olan bir $L$ Lie cebirine **basit Lie cebiri** (simple Lie algebra) denir.
+:::
+
+::: lean def:lalg-simple
 :::
 
 Basit bir cebir için $Z(L) = 0$ ve $[L, L] = L$'dir, çünkü ikisi de idealdir ve öteki seçenek $L$'yi değişmeli yapardı. “Değişmeli olmayan” koşulu, boyutu $1$ olan cebiri dışarıda bırakır.

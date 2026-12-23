@@ -1,7 +1,7 @@
 ---
 title: Gradyan, rotasyonel ve diverjans
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "69ebeb5e"
+source_hash: "0593d86d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $\mathbf{F} = (P, Q, R)$, $U \subseteq \mathbb{R}^3$ açık kümesi üzerinde $C
 @eq:sg-curl gereğince
 $$ \operatorname{div} \operatorname{curl} \mathbf{F} = (R_{yx} - Q_{zx}) + (P_{zy} - R_{xy}) + (Q_{xz} - P_{yz}) . $$
 Schwarz teoremi gereğince altı terim ikişer ikişer birbirini götürür.
+:::
+
+::: lean prop:div-curl-zero
 :::
 
 Bu iki özdeşlik integral teoremleriyle uyum içindedir. $\mathbf{F} = \nabla f$ ise $\mathbf{F}$'nin her kapalı eğri boyunca dolaşımı, gradyan teoremi (@thm:gradient-theorem) gereğince 0'dır. O zaman Stokes teoremi, $\operatorname{curl} \mathbf{F}$'nin her küçük diskten geçen akısının 0 olduğunu söyler ve @prop:sg-curl-circulation gereğince $\operatorname{curl} \mathbf{F} = \mathbf{0}$ bulunur. Aynı biçimde @eq:sg-closed-curl, bir rotasyonelin her kapalı yüzeyden dışarı akısının 0 olduğunu söyler, sonra @eq:sg-div-limit ile $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$ elde edilir.

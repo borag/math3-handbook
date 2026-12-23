@@ -1,7 +1,7 @@
 ---
 title: "Basit yansımalar"
 source: content/A9-lie-algebras/08-weyl-group/03-wgrp-simple.md
-source_hash: "3c6ac25e"
+source_hash: "d02a0394"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $W$ grubu bütün yansımalarla tanımlanır. Bir taban bize, her basit kök iç
 $\Delta = \{\alpha_1, \dots, \alpha_\ell\}$, $\Phi$'nin bir tabanı olsun. $1 \leq i \leq \ell$ için $s_i = s_{\alpha_i}$ dönüşümlerinin her birine $\Delta$'nın bir **basit yansıma**sı (simple reflection) denir.
 :::
 
+::: lean def:wgrp-simple-reflection
+:::
+
 ## Bir basit yansıma tek bir pozitif kökü dışarı taşır
 
 ::: lemma lem:wgrp-simple-permutes (Bir basit yansıma ve pozitif kökler)
@@ -20,6 +23,9 @@ $s_i$ basit yansıması $\alpha_i$'yi $-\alpha_i$'ye gönderir ve öteki pozitif
 
 ::: proof
 $\beta = \sum_j k_j\alpha_j$, $\beta \neq \alpha_i$ olan bir pozitif kök olsun. (R2) gereğince $\beta$, $\alpha_i$'nin bir katı değildir. Demek ki $k_j > 0$ olan bir $j \neq i$ vardır. $s_i(\beta) = \beta - \langle\beta, \alpha_i\rangle\alpha_i$ kökünün $\alpha_j$'deki katsayısı aynı $k_j > 0$'dır. (B2) gereğince bu bir pozitif köktür. $k_j \neq 0$ olduğundan $\alpha_i$ değildir. Demek ki $s_i$, sonlu $\Phi^+ \setminus \{\alpha_i\}$ kümesini kendi içine götürür ve birebirdir.
+:::
+
+::: lean lem:wgrp-simple-permutes
 :::
 
 Bu, odalar için şu anlama gelir. $\gamma \in C$ olsun. Bir $\beta \neq \alpha_i$ pozitif kökü için $(s_i\gamma, \beta) = (\gamma, s_i\beta) > 0$ ve $(s_i\gamma, \alpha_i) < 0$'dır. Demek ki $C$ ve $s_iC$, $\alpha_i$'nin aynası dışında her aynanın aynı tarafındadır. @exr:wgrp-simple-permutes öteki yönde ilerler ve lemmayı odaların resminden ispatlar.

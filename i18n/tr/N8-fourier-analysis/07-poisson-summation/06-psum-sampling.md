@@ -1,7 +1,7 @@
 ---
 title: "Örnekleme teoremi"
 source: content/N8-fourier-analysis/07-poisson-summation/06-psum-sampling.md
-source_hash: "13a49d26"
+source_hash: "83cba95f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısımda $f \in L^2(\mathbb{R})$ ve $\hat f$ onun $\mathcal{F} f$ dönüşü
 
 ::: definition def:psum-band-limited (Bant sınırlı fonksiyon)
 $W > 0$ olsun. $|\xi| > \frac W2$ olan hemen her $\xi$ için $\hat f(\xi) = 0$ ise $f \in L^2(\mathbb{R})$ fonksiyonuna $[-\frac W2, \frac W2]$ aralığına **bant sınırlı** (band-limited) denir. Bu özelliği taşıyan en küçük $W \ge 0$ sayısına $f$'nin **Nyquist hızı** (Nyquist rate) denir.
+:::
+
+::: lean def:psum-band-limited
 :::
 
 Nyquist hızı, $f$'deki en yüksek frekansın iki katıdır ve birim zamandaki örnekleri sayar. Aynı sözü $\cos 2\pi\nu x$ ve $\sin 2\pi\nu x$ dalgalarının sonlu bir toplamı için de kullanırız. Böyle bir toplam $L^2(\mathbb{R})$'de değildir, ama frekansları okunabilir ve Nyquist hızı bunların en büyüğünün iki katıdır.

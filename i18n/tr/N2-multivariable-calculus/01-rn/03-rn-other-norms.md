@@ -1,7 +1,7 @@
 ---
 title: Diğer normlar
 source: content/N2-multivariable-calculus/01-rn/03-rn-other-norms.md
-source_hash: "5b93c6fb"
+source_hash: "0fc24145"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,11 +16,17 @@ $\mathbb{R}^n$ üzerinde bir **norm**, $\nu \colon \mathbb{R}^n \to \mathbb{R}$ 
 3. $\nu(\mathbf{x} + \mathbf{y}) \le \nu(\mathbf{x}) + \nu(\mathbf{y})$.
 :::
 
+::: lean def:rn-norm
+:::
+
 Öklid normu, @prop:length-rules ve üçgen eşitsizliği gereğince bir normdur. Bir norm, aynı ispatla, @prop:rn-distance-rules içindeki üç özelliği taşıyan bir $\nu(\mathbf{x} - \mathbf{y})$ uzaklığı verir. $\lVert \mathbf{x} \rVert$ simgesini Öklid normu için saklarız. Diğer normları alt indisle ya da $\nu$ gibi bir harfle yazarız.
 
 ::: definition def:max-norm (Maksimum normu ve 1-normu)
 $\mathbb{R}^n$ içindeki bir $\mathbf{x}$ vektörünün **maksimum normu** (max norm) ve **1-normu** (1-norm) şöyledir:
 $$ \lVert \mathbf{x} \rVert_\infty = \max\big( |x_1|, |x_2|, \dots, |x_n| \big) , \qquad \lVert \mathbf{x} \rVert_1 = |x_1| + |x_2| + \dots + |x_n| . $$
+:::
+
+::: lean def:max-norm
 :::
 
 $\mathbf{x} = (3, -4)$ için $\lVert \mathbf{x} \rVert_\infty = 4$, $\lVert \mathbf{x} \rVert = 5$ ve $\lVert \mathbf{x} \rVert_1 = 7$ buluruz. 1-normu taksinin uzaklığı, maksimum normu ise şahın uzaklığıdır. Adlar, $p \ge 1$ için $\lVert \mathbf{x} \rVert_p = (|x_1|^p + \dots + |x_n|^p)^{1/p}$ norm ailesinden gelir. Bu aile $p = 2$ için Öklid normunu içerir ve $p \to \infty$ iken maksimum normuna yakınsar.
@@ -31,6 +37,9 @@ $\lVert \cdot \rVert_\infty$ ve $\lVert \cdot \rVert_1$ fonksiyonları $\mathbb{
 
 ::: proof
 İkisi de $|x_i| \ge 0$ sayılarının toplamı ya da maksimumudur ve ikisi de yalnızca her $x_i$ sıfır iken sıfırdır. $|c x_i| = |c| \, |x_i|$ olduğundan ikisi de 2. kuralı sağlar. 3. kural için N1'deki üçgen eşitsizliği her $i$ için $|x_i + y_i| \le |x_i| + |y_i|$ verir. $i$ üzerinden toplamak $\lVert \mathbf{x} + \mathbf{y} \rVert_1 \le \lVert \mathbf{x} \rVert_1 + \lVert \mathbf{y} \rVert_1$ verir. Maksimum normu için her $i$ için $|x_i| + |y_i| \le \lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ olduğundan, en büyük $|x_i + y_i|$ en çok $\lVert \mathbf{x} \rVert_\infty + \lVert \mathbf{y} \rVert_\infty$ olur.
+:::
+
+::: lean prop:rn-max-one-norms
 :::
 
 Bir $\nu$ normunun [birim yuvar]{.idx}ı $\{\mathbf{x} : \nu(\mathbf{x}) \le 1\}$ kümesidir. @fig:rn-unit-balls içindeki resim düzlemdeki üç birim yuvarı gösterir: 1-normu için köşesi üzerinde duran bir kare, Öklid normu için bir disk ve maksimum normu için bir kare. $\mathbb{R}^3$ içinde bunlar bir sekizyüzlü, içi dolu bir küre ve bir küptür. Her birim yuvar orijine göre simetriktir ve iki noktasıyla birlikte aralarındaki doğru parçasını da içerir. @exr:rn-minkowski alıştırması bu özelliklerin normların birim yuvarlarını karakterize ettiğini gösterir.
@@ -48,11 +57,17 @@ $$ \lVert \mathbf{x} \rVert_\infty \le \lVert \mathbf{x} \rVert \le \lVert \math
 $|x_j|$, $|x_i|$ sayılarının en büyüğü olsun. O zaman $\lVert \mathbf{x} \rVert_\infty^2 = x_j^2 \le x_1^2 + \dots + x_n^2 = \lVert \mathbf{x} \rVert^2$ olur, bu birinci eşitsizliktir. Bir toplamın karesini açmak $\lVert \mathbf{x} \rVert_1^2 = \sum_i x_i^2 + \sum_{i \ne k} |x_i| |x_k| \ge \lVert \mathbf{x} \rVert^2$ verir, bu ikinci eşitsizliktir. Üçüncüsü, $x_i$ yerine $|x_i|$ ve her $i$ için $y_i = 1$ alınmış @eq:rn-cauchy-schwarz eşitsizliğidir. Dördüncüsü, her $x_i^2 \le x_j^2$ olduğundan $\lVert \mathbf{x} \rVert^2 \le n x_j^2$ olması nedeniyle geçerlidir.
 :::
 
+::: lean prop:rn-norm-inequalities
+:::
+
 @eq:rn-norm-inequalities içindeki hiçbir sabit daha küçük yapılamaz. $\mathbf{x} = \mathbf{e}_1$ için ilk iki eşitsizlik eşitliktir. $\mathbf{x} = (1, 1, \dots, 1)$ için son ikisi eşitliktir: $\lVert \mathbf{x} \rVert_1 = n$, $\lVert \mathbf{x} \rVert = \sqrt n$ ve $\lVert \mathbf{x} \rVert_\infty = 1$. Sabitler $n$ ile birlikte büyür, bu yüzden yüksek boyutta normlar büyük bir çarpanla birbirinden ayrılabilir. Ama her sabit $n$ için her norm, diğer her normun en çok sabit bir katıdır.
 
 ::: definition def:equivalent-norms (Denk normlar)
 $\mathbb{R}^n$ üzerindeki iki $\nu$ ve $\mu$ normu için şu eşitsizliği sağlayan $c > 0$ ve $C > 0$ sayıları varsa bu normlara **denk normlar** (equivalent norms) denir:
 $$ c \, \mu(\mathbf{x}) \le \nu(\mathbf{x}) \le C \, \mu(\mathbf{x}) \quad \text{her } \mathbf{x} \text{ için, uzay: } \mathbb{R}^n . $$
+:::
+
+::: lean def:equivalent-norms
 :::
 
 Yuvarlar açısından, $\nu(\mathbf{x}) \le C \mu(\mathbf{x})$ eşitsizliği, $\mu(\mathbf{x}) \le r/C$ yuvarının $\nu(\mathbf{x}) \le r$ yuvarının içinde kaldığını söyler. Yani denk normların yuvarları, @fig:rn-norm-equivalence içindeki gibi iç içedir: bir normun her yuvarı, öbür normun aynı merkezli bir yuvarını içerir ve bir başkasının içinde kalır. @prop:rn-norm-inequalities gereğince maksimum normu, Öklid normu ve 1-normu birbirine denktir.

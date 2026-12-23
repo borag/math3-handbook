@@ -1,7 +1,7 @@
 ---
 title: "Yerel kompakt değişmeli gruplar"
 source: content/N8-fourier-analysis/10-pontryagin-duality/02-pont-lca.md
-source_hash: "6750dc8f"
+source_hash: "baa00824"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Grup işlemleri sürekli olan bir topolojiye sahip bir gruba [[topological-group
 
 ::: definition def:pont-lca (LCA grubu)
 Topolojisi Hausdorff ve yerel kompakt olan değişmeli bir topolojik gruba **yerel kompakt değişmeli grup** (locally compact abelian group) ya da LCA grubu denir.
+:::
+
+::: lean def:pont-lca
 :::
 
 $G$'yi toplamsal olarak, $0$ etkisiz elemanıyla yazarız. $G$ üzerindeki bir $f$ fonksiyonunun $h \in G$ ile ötelemesi $\tau_h f(x) = f(x - h)$'dir.

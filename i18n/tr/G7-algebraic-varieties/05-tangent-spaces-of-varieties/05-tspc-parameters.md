@@ -1,7 +1,7 @@
 ---
 title: "Yerel parametreler ve kuvvet serileri"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/05-tspc-parameters.md
-source_hash: "1f4307a1"
+source_hash: "e5cd3268"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Pürüzsüz bir noktada bir varyetenin boyutu kadar koordinatı olmalıdır. $x^
 
 ::: definition def:tspc-parameters (Yerel parametreler)
 $p$, $X$'in pürüzsüz bir noktası ve $r = \dim_p X$ olsun. $u_1, \dots, u_r \in \mathfrak{m}_p$ fonksiyonlarının sınıfları $\mathfrak{m}_p/\mathfrak{m}_p^2$'nin bir tabanını oluşturuyorsa bunlara $p$ için **bir noktadaki yerel parametreler** (local parameters at a point) denir.
+:::
+
+::: lean def:tspc-parameters
 :::
 
 Bu, $\mathcal{O}_{X,p}$ halkasının bir [[regular-system-of-parameters|düzenli parametre sistemidir]] (A7, @def:rlr-regular-parameters). @thm:tspc-cotangent gereğince, $d_pu_1, \dots, d_pu_r$ diferansiyellerinin $(T_pX)^*$'ın bir tabanı olduğunu söylemek aynı şeydir. Demek ki $X \subseteq \mathbb{A}^n$ için her zaman $x_i - p_i$ fonksiyonlarından $r$ tanesini seçebiliriz. Nakayama lemması gereğince yerel parametreler $\mathfrak{m}_p$ idealini üretir.
@@ -50,6 +53,9 @@ A7, @exr:rlr-completion gereğince $k[[U_1, \dots, U_r]]$ halkası $\mathcal{O}_
 
 ::: definition def:tspc-transversal (Transversal kesişim)
 $X$ ve $Y$, $\mathbb{A}^n$'nin ya da $\mathbb{P}^n$'nin açık alt kümelerinin kapalı alt kümeleri ve $p \in X \cap Y$ olsun. $p$ hem $X$'in hem $Y$'nin pürüzsüz bir noktasıysa ve $T_pX + T_pY$, $T_p\mathbb{A}^n$ ya da $T_p\mathbb{P}^n$ teğet uzayının tamamıysa $X$ ve $Y$ varyeteleri $p$'de *transversal* kesişir. Her ortak noktada transversal olan bir kesişime **varyetelerin transversal kesişimi** (transversal intersection of varieties) denir.
+:::
+
+::: lean def:tspc-transversal
 :::
 
 ::: proposition prop:tspc-transversal (Transversal kesişimler pürüzsüzdür) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}

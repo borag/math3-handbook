@@ -1,7 +1,7 @@
 ---
 title: "Hamming kodları"
 source: content/D5-coding-theory/03-hamming-golay/02-hgol-hamming.md
-source_hash: "98cf5fac"
+source_hash: "9a249d7f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{F}_q^r$'nin sıfırdan farklı iki vektöründen biri ötekinin katıys
 
 ::: definition def:hgol-hamming (Hamming kodu)
 $r \ge 2$ olsun. $H$, sütunları $\mathbb{F}_q^r$'nin sıfırdan farklı orantılı vektörlerinin her sınıfından alınmış birer vektör olan bir $r \times n$ matris olsun; burada $n = (q^r - 1)/(q - 1)$'dir. $\{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \}$ koduna, $\mathbb{F}_q$ üzerinde fazlalığı $r$ olan $\operatorname{Ham}(r, q)$ **Hamming kodu** (Hamming code) denir.
+:::
+
+::: lean def:hgol-hamming
 :::
 
 Tanım bir seçim bırakır: sütunların sırası ve her sınıftaki vektör. Başka bir seçim, konumların sırasını değiştirir ve onları sıfırdan farklı skalerlerle çarpar, dolayısıyla denk bir kod verir (@def:lcod-equivalent). $r = 1$ için matris $n = 1$ ile $[\, a \,]$, kod da $\{0\}$ olurdu. Bu durumu dışarıda bırakıyoruz.
@@ -59,6 +62,9 @@ $H$, sütunları $h_1, \dots, h_n$ olan, $\operatorname{Ham}(r, q)$ kodunun dene
 
 ::: proof
 1\. madde kodun tanımıdır. $s \ne 0$ olsun. $s$ vektörü tek bir sınıftadır ve bu sınıfta tek bir $h_j$ sütunu vardır. Demek ki $a \ne 0$ ile $s = a h_j$ olur ve $h_j \ne 0$ olduğu için başka bir $a$ yoktur. $y - a e_j$ kelimesinin sendromu $s - a h_j = 0$'dır, dolayısıyla bu kelime 1 uzaklığında bir kod kelimesidir. $y$'ye uzaklığı en çok 1 olan iki kod kelimesinin birbirine uzaklığı en çok 2 olurdu, oysa $d = 3$'tür.
+:::
+
+::: lean prop:hgol-hamming-decode
 :::
 
 Geriye $j$'yi $s$'den arama yapmadan bulmak kalır. Sıfırdan farklı son elemanı 1 olan sütunları seçeriz ve onları, en düşük basamak üstte olmak üzere, $q$ tabanında gösterdikleri sayıya göre sıralarız. $q = 2$ için bu, A1'in matrisidir. $q = 3$ ve $r = 2$ için sütunlar $10$, $01$, $11$ ve $21$'dir. Algoritma, $0, \dots, q - 1$ harflerinin basamak olduğu $q$ asal sayıları içindir. Başka cisimler için önce elemanları numaralayın.

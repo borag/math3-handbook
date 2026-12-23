@@ -1,7 +1,7 @@
 ---
 title: "Weyl grubu"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "f1bbda1f"
+source_hash: "faf83c10"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Herhangi bir kök sisteminin yansımaları bir grup üretir. Bu grubun sonlu old
 
 ::: definition def:wgrp-weyl-group (Weyl grubu)
 $E$'deki bir $\Phi$ kök sisteminin **Weyl grubu** (Weyl group) $W = W(\Phi)$, $\alpha \in \Phi$ olan $s_\alpha$ yansımalarının ürettiği, $E$'nin doğrusal dönüşümlerinden oluşan gruptur.
+:::
+
+::: lean def:wgrp-weyl-group
 :::
 
 $s_\alpha^{-1} = s_\alpha$ olduğundan $W$'nin elemanları, $\beta_1, \dots, \beta_k \in \Phi$ olmak üzere $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ çarpımlarıdır. Boş çarpım $e$'dir. Yarı basit bir Lie cebirinin kök sistemi için $W$'ye cebirin Weyl grubu denir.
@@ -32,6 +35,9 @@ $w \in W$ olsun.
 3. $v \in E$ için
 $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\bigr) = v - \langle v, w\alpha\rangle w\alpha = s_{w\alpha}(v) , $$ {#eq:wgrp-conjugate}
 burada $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$ eşitliğini 1. madde verir.
+:::
+
+::: lean prop:wgrp-finite
 :::
 
 3\. madde, $w$'nin $\alpha$'nın aynasını $w\alpha$'nın aynasına taşıdığını söyler. Aşağıdaki ispatların hemen hepsinde bu formülü kullanırız.

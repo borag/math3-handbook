@@ -1,7 +1,7 @@
 ---
 title: "Serre dualitesi ve teorem"
 source: content/G6-riemann-surfaces/06-riemann-roch/04-rroc-serre-duality.md
-source_hash: "e91d2241"
+source_hash: "c0e21089"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \dim \Omega(D) = l(K - D) . $$ {#eq:rroc-omega-dimension}
 $r \in \mathcal{R}$ ve $X$ üzerindeki bir $\omega$ meromorf diferansiyeli için
 $$ \langle r, \omega \rangle = \sum_{p \in X} \operatorname{Res}_p(r_p \, \omega) . $$ {#eq:rroc-residue-pairing}
 olsun. $H^1(D)$ ile $\Omega(D)$'nin *rezidü eşleşmesi*, $r$'nin sınıfını ve $\omega \in \Omega(D)$'yi $\langle r, \omega \rangle$'ya gönderen bilineer dönüşümdür.
+:::
+
+::: lean def:rroc-residue-pairing
 :::
 
 Toplam sonludur, çünkü sonlu sayıda nokta dışında bütün noktalarda hem $r_p$ hem $\omega$ holomorftur. Eşleşme sınıflar üzerinde iyi tanımlıdır. $\omega \in \Omega(D)$ olsun. $r \in \mathcal{R}(D)$ ise $r_p \omega$'nın $p$'deki mertebesi en az $- D(p) + D(p) = 0$'dır, dolayısıyla rezidüsü yoktur. $r = f \in \mathcal{M}(X)$ ise $\langle f, \omega \rangle$, $f \omega$ meromorf diferansiyelinin bütün rezidülerinin toplamıdır ve bu, @thm:sdf-residue-theorem gereğince $0$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Bir fonksiyonun değerleri"
 source: content/G13-schemes/01-locally-ringed-spaces/08-lrs-values.md
-source_hash: "014696b8"
+source_hash: "07427682"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Solda: bir doğru üzerinde üç sıfırı olan sürekli bir $f$ fonksiyonu, iki
 
 İki noktalı sonlu kümenin $k \times k$ halkası ve bu halkanın, $e^2 = e$ eşitliğini sağlayan $e = (1, 0)$ [[idempotent-element|idempotenti]] vardır. Bu eleman bir açık parça üzerinde $1$, öteki üzerinde $0$'dır. Yerel halkalı bir uzay üzerinde her idempotent bu biçimdedir.
 
-::: proposition prop:lrs-idempotents (İdempotentler hem açık hem kapalı kümelerdir)
+::: proposition prop:lrs-idempotents (İdempotentler hem açık hem kapalı kümelerdir) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir yerel halkalı uzay olsun. $e \mapsto X_e$ dönüşümü, $\Gamma(X, \mathcal{O}_X)$'in idempotentlerinden $X$'in hem açık hem kapalı olan alt kümelerine bir birebir eşlemedir. Ters dönüşüm $U$'yu, $U$ üzerinde $1$ ve $X \setminus U$ üzerinde $0$ olan fonksiyona gönderir.
 
 Demek ki $X$, ancak ve ancak $\Gamma(X, \mathcal{O}_X)$'in tam olarak iki idempotenti, $0 \ne 1$ olmak üzere $0$ ve $1$ varsa bağlantılıdır ve boş değildir.

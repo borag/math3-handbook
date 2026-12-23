@@ -1,7 +1,7 @@
 ---
 title: "Üç modelin bölüm uzayları"
 source: content/G6-riemann-surfaces/09-uniformization/06-unfm-quotients.md
-source_hash: "4ecf7a6e"
+source_hash: "6fb8fc97"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $X$ bir Riemann yüzeyi olsun.
 
 ::: definition def:unfm-hyperbolic-surface (Hiperbolik Riemann yüzeyi)
 Basit bağlantılı örtü uzayı $\mathbb{D}$'ye biholomorf olan bir Riemann yüzeyine **hiperbolik Riemann yüzeyi** (hyperbolic Riemann surface) denir.
+:::
+
+::: lean def:unfm-hyperbolic-surface
 :::
 
 ## Liste

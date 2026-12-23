@@ -1,7 +1,7 @@
 ---
 title: "Zincirleme kodlar"
 source: content/D5-coding-theory/07-reed-solomon-bch/06-rsb-concatenation.md
-source_hash: "189c32b4"
+source_hash: "0ea63ab4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Büyük bir alfabeden küçük bir alfabeye giden başka bir yol vardır. Her b�
 ::: definition def:rsb-concatenated (Zincirleme kod)
 $C_{\mathrm{out}}$, $\mathbb{F}_{q^m}$ üzerinde bir $[N, K, D]$ kodu olsun; buna **dış kod** (outer code) denir. $C_{\mathrm{in}}$, $\mathbb{F}_q$ üzerinde bir $[n, m, d]$ kodu olsun; buna **iç kod** (inner code) denir. $\varphi \colon \mathbb{F}_{q^m} \to C_{\mathrm{in}}$ de $\mathbb{F}_q$-doğrusal, birebir örten bir dönüşüm olsun. **Zincirleme kod** (concatenated code) şudur:
 $$ \{ (\varphi(c_1), \varphi(c_2), \dots, \varphi(c_N)) : c \in C_{\mathrm{out}} \} \subseteq \mathbb{F}_q^{Nn} . $$
+:::
+
+::: lean def:rsb-concatenated
 :::
 
 İç kodun boyutu tam olarak $m$'dir, dolayısıyla dış kodun her harfi iç kod için bir iletidir (@fig:rsb-concat). $\mathbb{F}_{q^m}$'nin bir tabanı ve $C_{\mathrm{in}}$'in bir üreteç matrisi böyle bir $\varphi$ dönüşümü verir.
@@ -29,12 +32,18 @@ $\mathbb{F}_{q^m}$ üzerindeki bir $[N, K, D]$ kodu ile $\mathbb{F}_q$ üzerinde
 $c \mapsto (\varphi(c_1), \dots, \varphi(c_N))$ dönüşümü $\mathbb{F}_q$-doğrusal ve birebirdir. Dış kodun $q^{mK}$ kelimesi vardır, dolayısıyla görüntünün boyutu $Km$'dir. $c \ne 0$ olsun. O zaman $c_i$ harflerinin en az $D$ tanesi sıfırdan farklıdır. Bunların her biri için $\varphi(c_i)$, iç kodun sıfırdan farklı bir kelimesidir ve ağırlığı en az $d$'dir. Demek ki bütün kelimenin ağırlığı en az $dD$'dir.
 :::
 
+::: lean thm:rsb-concatenated
+:::
+
 En küçük uzaklık $dD$'den büyük olabilir. $\operatorname{RS}_8[7, 3, 5]$ ve $\mathbb{F}_2$ üzerindeki aşikâr $[3, 3, 1]$ iç kodu için sınır 5'tir ve `TestConcat`, $[21, 9]$ kodu için $d = 6$ bulur.
 
 ::: algorithm alg:rsb-concat (Zincirleme kodla kodlama)
 1. girdi: $m_0, \dots, m_{K-1} \in \mathbb{F}_{q^m}$ iletisi, dış kodun noktaları ve iç kodun $m \times n$ boyutlu bir $A$ üreteç matrisi
 2. @alg:rsb-encode ile $c \leftarrow$ dış kod kelimesi
 3. $i = 1, \dots, N$ için: $c_i$'yi $\beta_1, \dots, \beta_m$ tabanında $c_i = \sum_s z_s \beta_s$ olarak yazın ve $z A$ satırını yazdırın
+:::
+
+::: lean alg:rsb-concat
 :::
 
 Programda $q$ bir $p$ asalıdır ve taban $1, x, \dots, x^{m-1}$'dir. O zaman bir cisim elemanı, $p$ tabanındaki basamakları koordinatlar olan bir sayıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Dönüm noktası"
 source: content/N8-fourier-analysis/08-tempered-distributions/05-tdis-milestone.md
-source_hash: "0ee1227b"
+source_hash: "34ff5fa3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Bölüm 5'te dönüşüm $L^1(\mathbb{R}^n)$'yi sürekli fonksiyonların içine 
 3. $T$, $L^1(\mathbb{R}^n)$'deki bir fonksiyonsa $\hat T$, $\hat T(\xi) = \int T(x) e^{-2\pi i x \cdot \xi} \, dx$ fonksiyonudur.
 :::
 
+::: lean thm:tdis-isomorphism
+:::
+
 ::: theorem thm:tdis-l2-restriction ($L^2$'ye kısıtlama)
 $T \in \mathcal{S}'(\mathbb{R}^n)$ olsun. O zaman $T \in L^2(\mathbb{R}^n)$ olması, ancak ve ancak $\hat T \in L^2(\mathbb{R}^n)$ ise geçerlidir. $T \mapsto \hat T$'nin $L^2(\mathbb{R}^n)$'ye kısıtlaması, @thm:plch-plancherel teoremindeki $\mathcal{F}$ üniter operatörüdür ve $T, S \in L^2(\mathbb{R}^n)$ için $\langle \hat T, \hat S \rangle = \langle T, S \rangle$ olur.
+:::
+
+::: lean thm:tdis-l2-restriction
 :::
 
 İki teoremin ispatı birlikte beş adımdır.

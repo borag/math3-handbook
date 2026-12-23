@@ -1,7 +1,7 @@
 ---
 title: Eğrilik
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "9468156c"
+source_hash: "a9aaac17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Bir eğriye bir noktada en iyi uyan çemberin orada teğeti ve eğriliği eğrin
 
 ::: definition def:osculating-circle (Oskülatör çember)
 $\boldsymbol{\gamma}$, düzlemde $C^2$ sınıfından, eğriliği $\kappa(t) > 0$ olan regüler bir eğri olsun. $\mathbf{N}(t) = \mathbf{T}'/\kappa$, $\mathbf{T}'$ yönündeki birim vektör olsun; burada türev yay uzunluğuna göre alınır. Yarıçapı $\rho = 1/\kappa(t)$ ve merkezi $\boldsymbol{\gamma}(t) + \rho \, \mathbf{N}(t)$ olan çembere $\boldsymbol{\gamma}$ eğrisinin $t$ anındaki **oskülatör çember** (osculating circle) denir.
+:::
+
+::: lean def:osculating-circle
 :::
 
 $\rho = 1/\kappa$ sayısı [eğrilik yarıçapı]{.idx}, oskülatör çemberin merkezi de [eğrilik merkezi]{.idx}dir. Ad, Latincede öpmek anlamına gelen osculari sözcüğünden gelir. Çember $\boldsymbol{\gamma}(t)$ noktasından geçer, oradaki teğeti eğrinin teğetidir ve $1/\rho$ eğriliği eğrinin eğriliğine eşittir. @exr:cur-osculating-contact alıştırması, başka hiçbir çemberin eğriye bu kadar yakından uymadığını gösterir. Eğri boyunca $h$ kadar uzakta eğriyle çember arasındaki uzaklık en çok $h^3$ mertebesindedir; eğriye teğet olan başka her çember için bu uzaklık $h^2$ mertebesindedir.

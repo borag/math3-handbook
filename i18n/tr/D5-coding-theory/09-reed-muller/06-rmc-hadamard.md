@@ -1,7 +1,7 @@
 ---
 title: "Hadamard kodları ve hızlı dönüşüm"
 source: content/D5-coding-theory/09-reed-muller/06-rmc-hadamard.md
-source_hash: "eff70496"
+source_hash: "0f7c2d38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Başka mertebeler de vardır. $N \ge 3$ ise $N$, 4'ün bir katıdır. Bunu görm
 $m \ge 1$ olsun. Her $a \in \mathbb{F}_2^m$ için $(a \cdot x)_{x \in \mathbb{F}_2^m}$ kelimelerinden oluşan ikili koda, boyutu $m$ olan **Hadamard kodu** (Hadamard code) denir.
 :::
 
+::: lean def:rmc-hadamard-code
+:::
+
 Kelimeleri, 0 ve 1 ile yazılmış $H_m$ satırlarıdır. Bu bir $[2^m, m, 2^{m-1}]$ kodudur ve sıfırdan farklı bütün kelimelerin ağırlığı $2^{m-1}$'dir. $x = 0$'daki harf her zaman 0'dır. Bu harf olmadan kod, $m \ge 2$ için, Bölüm 3'ün simpleks kodudur; o kod da @thm:cbd-plotkin teoremindeki eşitliği sağlar. Bazı kitaplar Hadamard kodu adını, tümleyenleri de içeren $\operatorname{RM}(1, m)$'ye verir.
 
 ::: proposition prop:rmc-first-order-weights (Mertebesi 1 olanların ağırlıkları)
@@ -40,6 +43,9 @@ $m \ge 1$ olsun. $\operatorname{RM}(1, m)$ kodu, $a \in \mathbb{F}_2^m$ ve $b \i
 
 ::: proof
 Derecesi en çok 1 olan indirgenmiş bir polinom $a_1 x_1 + \dots + a_m x_m + b$'dir. $a = 0$ için kelime sabittir ve ağırlığı 0 ya da $2^m$'dir. $a_i = 1$ olsun. Noktalar $x, x + e_i$ ikililerini oluşturur ve her ikilideki iki değer farklıdır. Demek ki ağırlık $2^{m-1}$'dir.
+:::
+
+::: lean prop:rmc-first-order-weights
 :::
 
 $m = 5$ için bu sayılar 1, 62 ve 1'dir. Kelimeler $H_m$ ve $-H_m$'nin satırlarıdır, dolayısıyla sayıları bu uzunluk ve uzaklık için olabilecek en büyük sayıdır.
@@ -53,6 +59,9 @@ $F \colon \mathbb{F}_2^m \to \mathbb{R}$ olsun. $F$'nin [Walsh-Hadamard dönüş
 $$ \widehat{F}(a) = \sum_{x \in \mathbb{F}_2^m} F(x) (-1)^{a \cdot x} . $$ {#eq:rmc-wht}
 :::
 
+::: lean def:rmc-wht
+:::
+
 $F$'yi $2^m$ sayılık bir sütun olarak yazarsak $\widehat{F} = H_m F$ olur. $H_m$ matrisi simetriktir, dolayısıyla $H_m^2 = 2^m I$'dır. Demek ki $\widehat{F}$'nin dönüşümü $2^m F$'dir ve karelerin toplamı $2^m$ katına çıkar:
 $$ \sum_{a} \widehat{F}(a)^2 = F^{\mathsf T} H_m^{\mathsf T} H_m F = 2^m \sum_x F(x)^2 . $$ {#eq:rmc-parseval}
 
@@ -64,6 +73,9 @@ Demek ki $\operatorname{RM}(1, m)$'nin en yakın kelimeleri, $|\widehat{F}(a)|$'
 
 ::: proof
 $(-1)^b \widehat{F}(a)$ sayısı, $(-1)^{y(x) + a \cdot x + b}$'nin bütün $x$'ler üzerinden toplamıdır. İki kelimenin aynı olduğu bir konum 1 ekler, farklı olduğu bir konum $-1$ ekler. $D$ konumda farklıysalar toplam $2^m - 2D$'dir. Buradan $D$'yi bulun. Uzaklık, $(-1)^b \widehat{F}(a)$ en büyük olduğunda en küçüktür. @eq:rmc-parseval gereğince $\widehat{F}(a)$'ların en az biri 0'dan farklıdır, dolayısıyla bu en büyük değer $\max |\widehat{F}(a)| > 0$'dır.
+:::
+
+::: lean prop:rmc-nearest-affine
 :::
 
 $|\widehat{F}(a)|$'nın en büyük değeri birden çok $a$ için ortaya çıkarsa birden çok en yakın kelime vardır ve çözücünün birini seçmesi gerekir.
@@ -131,6 +143,9 @@ $m \ge 1$, $a \in \mathbb{F}_2^m$ ve $0 \le \delta \le 1$ olsun. $y$, $(a \cdot 
 
 ::: proof
 $x$ noktası düzgün dağılımlıdır, dolayısıyla $y(x)$ en çok $\delta$ olasılıkla yanlıştır. $x + e_i$ noktası da düzgün dağılımlıdır, dolayısıyla $y(x + e_i)$ en çok $\delta$ olasılıkla yanlıştır. İki olay bağımsız değildir, ama en az birinin gerçekleşme olasılığı en çok $2 \delta$ toplamıdır. Hiçbiri gerçekleşmezse @eq:rmc-two-letters $a_i$'yi verir.
+:::
+
+::: lean prop:rmc-local
 :::
 
 $\delta < 1/4$ için bu, yazı tura atmaktan iyidir ve onu tekrarlayıp çoğunluğu alabiliriz. Okunan harflerin sayısı $m$'ye bağlı değildir. Bedeli $m/2^m$ oranıdır.

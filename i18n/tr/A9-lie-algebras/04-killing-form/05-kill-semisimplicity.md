@@ -1,7 +1,7 @@
 ---
 title: "Yarı basitlik için Cartan ölçütü"
 source: content/A9-lie-algebras/04-killing-form/05-kill-semisimplicity.md
-source_hash: "f3f810eb"
+source_hash: "b3e6d726"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $L$, herhangi bir cisim üzerinde bir Lie cebiri ve $I$, $L$'nin değişmeli bir
 $x \in I$ ve $y \in L$ olsun ve $\varphi = \operatorname{ad} x \operatorname{ad} y$ koyun. $I$ bir ideal olduğundan $\varphi(L) \subseteq I$ ve $\operatorname{ad} y(I) \subseteq I$'dır. $I$ değişmeli olduğundan $\operatorname{ad} x(I) = 0$'dır. Demek ki $\varphi^2(L) \subseteq \varphi(I) \subseteq \operatorname{ad} x(I) = 0$ olur. Nilpotent bir dönüşümün izi $0$'dır, dolayısıyla $\kappa(x, y) = 0$'dır.
 :::
 
+::: lean lem:kill-abelian-ideal
+:::
+
 ::: lemma lem:kill-rad-solvable (Killing formunun radikali çözülebilirdir)
 $L$, $k \subseteq \mathbb{C}$ üzerinde bir Lie cebiri olsun. O zaman $\operatorname{rad} \kappa$ çözülebilir bir idealdir, dolayısıyla $\operatorname{rad} \kappa \subseteq \operatorname{Rad} L$'dir.
 :::
@@ -26,12 +29,18 @@ $L$, $k \subseteq \mathbb{C}$ üzerinde bir Lie cebiri olsun. O zaman $\operator
 $S = \operatorname{rad} \kappa$ koyun. @prop:kill-perp-ideal gereğince bir idealdir. @prop:kill-ideal-restriction gereğince $\kappa_S$, $\kappa$'nın $S$'ye kısıtlamasıdır, bu da $0$'dır. Demek ki @cor:kill-solvable-killing gereğince $S$ çözülebilirdir. $\operatorname{Rad} L$'nin tanımı gereğince $\operatorname{Rad} L$'nin içindedir.
 :::
 
+::: lean lem:kill-rad-solvable
+:::
+
 $\mathfrak{b}_2$ için boyutlar $2$ ve $3$'tür. Ama iki uzay aynı anda $0$ olur ve ölçüt budur.
 
 ## Ölçüt
 
 ::: theorem thm:kill-cartan-semisimple (Yarı basitlik için Cartan ölçütü)
 $L \neq 0$, $k \subseteq \mathbb{C}$ üzerinde bir Lie cebiri olsun. O zaman $L$, ancak ve ancak Killing formu dejenere değilse (@def:form-nondegenerate) yarı basittir.
+:::
+
+::: lean thm:kill-cartan-semisimple
 :::
 
 Bu teoreme **yarı basitlik için Cartan ölçütü** (Cartan's criterion for semisimplicity) denir.

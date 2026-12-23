@@ -1,7 +1,7 @@
 ---
 title: "Min-max ilkesi"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/03-cst-min-max.md
-source_hash: "c0bcb0c4"
+source_hash: "0137e06d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $T \in B(H)$ kompakt ve öz-eşlenik olsun ve $T$'nin pozitif bir özdeğeri old
 $x \ne 0$ olsun. @eq:cst-expansion gereğince $\langle x, T x \rangle = \sum_n \mu_n |\langle e_n, x \rangle|^2$ olur. $\mu_n < 0$ olan terimleri atın ve her $\mu_n > 0$'ı $\mu_1^+$ ile sınırlayın. O zaman Bessel eşitsizliği $\langle x, T x \rangle \le \mu_1^+ \sum_n |\langle e_n, x \rangle|^2 \le \mu_1^+ \lVert x \rVert^2$ verir. $T x = \mu_1^+ x$ için Rayleigh bölümü $\mu_1^+$'dır.
 :::
 
+::: lean prop:cst-rayleigh-bound
+:::
+
 Demek ki her test vektörü $\mu_1^+$ için bir alt sınır verir. $K$ için $f(x) = x (1 - x)$ alın. O zaman $K f$, $u(0) = u(1) = 0$ ile $-u'' = x - x^2$ denklemini çözer, dolayısıyla şunlar geçerlidir:
 $$ K f(x) = \frac{x - 2 x^3 + x^4}{12} , \qquad \langle f, f \rangle = \frac{1}{30} , \qquad \langle f, K f \rangle = \frac{17}{5040} . $$
 Böylece $R_K(f) = 17/168 = 0.1011905$'tir, oysa $\mu_1 = 1/\pi^2 = 0.1013212$'dir. $f$, $e_1 = \sqrt2 \sin(\pi x)$ özvektörüne yakın olduğundan sınır $\%0.13$ düşüktür. @fig:cst-rayleigh içindeki resim iki fonksiyonu karşılaştırıyor.
@@ -38,6 +41,9 @@ $4 x (1 - x)$ test fonksiyonu (sürekli çizgi) ve $K$'nin ilk özfonksiyonu $\s
 $T \in B(H)$ kompakt ve öz-eşlenik, $n \ge 1$ olsun ve $T$'nin, katlılıklarıyla sayılan en az $n$ pozitif özdeğeri olduğunu varsayın. O zaman şu geçerlidir:
 $$ \mu_n^+ = \max_{\dim E = n} \; \min_{x \in E, \, x \ne 0} R_T(x) , $$ {#eq:cst-min-max}
 burada $E$, $H$'nin $n$ boyutlu alt uzayları üzerinden geçer. Maksimuma, $e_1^+, \dots, e_n^+$'nın germesinde ulaşılır.
+:::
+
+::: lean thm:cst-min-max
 :::
 
 @exr:cst-min-max-proof ispatı, @thm:man-courant-fischer çizgisinde, $\mathbb{C}^n$'nin özvektör tabanının yerine @eq:cst-expansion koyarak verir. Bu teoreme **kompakt operatörler için min-max ilkesi** (min-max principle for compact operators) denir. $-T$ için negatif özdeğerleri aynı biçimde verir.

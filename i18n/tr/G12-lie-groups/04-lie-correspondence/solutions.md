@@ -1,7 +1,7 @@
 ---
 title: "Cevaplar ve çözümler"
 source: content/G12-lie-groups/04-lie-correspondence/solutions.md
-source_hash: "f9ee4689"
+source_hash: "0ff5e29d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -187,7 +187,7 @@ $a^2 + b^2 + c^2 + d^2 = 1$ olmak üzere $q = a + bi + cj + dk$ olsun. $qi\bar q
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

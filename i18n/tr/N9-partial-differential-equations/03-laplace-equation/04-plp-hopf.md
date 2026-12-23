@@ -1,7 +1,7 @@
 ---
 title: "Sınır noktası"
 source: content/N9-partial-differential-equations/03-laplace-equation/04-plp-hopf.md
-source_hash: "1b628a13"
+source_hash: "2806dd1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Birim yuvar üzerinde $u = x_1$ için $z = (1, 0, \dots, 0)$ maksimum noktasıd�
 $U$, sınırı $C^1$ sınıfından olan sınırlı bir açık küme olsun. $U$ üzerindeki $f$ ve $\partial U$ üzerindeki $h$ verileriyle **Laplace denklemi için Neumann problemi** (Neumann problem for the Laplace equation), şunları sağlayan bir $u$ bulmaktır:
 $$ -\Delta u = f \ \text{ şurada: } U , \qquad \partial_\nu u = h \ \text{ şurada: } \partial U . $$ {#eq:plp-neumann}
 Burada $u$, $U$ üzerinde $C^2$ sınıfından ve sınıra kadar $C^1$ sınıfındandır: $u$ ve birinci türevleri $\bar U$'ya sürekli olarak genişler. $\partial_\nu u$ türevi, genişletilmiş gradyanla $\nabla u \cdot \nu$'dür.
+:::
+
+::: lean def:plp-neumann
 :::
 
 Durağan bir sıcaklık için $h = 0$, ısı geçirmeyen bir sınır demektir. $u$ bir çözümse her $C$ sabiti için $u + C$ de bir çözümdür. Ayrıca veriler birbirine uymalıdır. $\partial U$ pürüzsüzse ve $u$ sınıra kadar pürüzsüzse diverjans teoremi $\int_{\partial U} h \, dS = -\int_U f \, dx$ verir (@ex:pcl-neumann örneğinde $f = 0$ durumu vardır). Aralarındaki fark bir sabitten fazla olan çözümler var mıdır?

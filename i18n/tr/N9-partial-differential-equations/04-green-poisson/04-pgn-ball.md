@@ -1,7 +1,7 @@
 ---
 title: "Yuvar"
 source: content/N9-partial-differential-equations/04-green-poisson/04-pgn-ball.md
-source_hash: "ea666010"
+source_hash: "5251eb7a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \nabla_y G(x, y) = -\frac{y - x}{n\omega_n |y - x|^n} + \frac{\lambda^2 (y - 
 ::: definition def:pgn-poisson-ball (Yuvar için Poisson çekirdeği)
 Bir $B(0, r)$ yuvarı verildiğinde **yuvar için Poisson çekirdeği** (Poisson kernel for the ball) şudur:
 $$ K(x, y) = \frac{r^2 - |x|^2}{n\omega_n r \, |x - y|^n} , \qquad |x| < r , \ |y| = r . $$ {#eq:pgn-kernel}
+:::
+
+::: lean def:pgn-poisson-ball
 :::
 
 $n = 2$ ve $r = 1$ için bu, $\frac{1}{2\pi} \, \frac{1 - |x|^2}{|x - y|^2}$, yani diskin [[poisson-kernel|Poisson çekirdeğidir]]. $x = 0$ için çekirdek $\frac{1}{n\omega_n r^{n-1}}$'dir ve o zaman integral, küre üzerindeki ortalamadır. $x$ küreye yaklaştığında çekirdek kütlesini $\frac{r}{|x|} x$ noktasının yakınında toplar (@fig:pgn-kernel).

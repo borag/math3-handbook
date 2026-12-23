@@ -1,7 +1,7 @@
 ---
 title: "Esas açık kümeler"
 source: content/G7-algebraic-varieties/01-affine-varieties/07-avar-principal.md
-source_hash: "e3ad8147"
+source_hash: "211fdb09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Orijini çıkarılmış doğru $\mathbb{A}^1$'de kapalı değildir. Yine de $xy 
 
 ::: definition def:avar-principal (Esas açık küme)
 $X$ bir afin varyete ve $f \in k[X]$ olsun. $D(f) = \{ p \in X : f(p) \neq 0 \} = X \setminus V(f)$ kümesine $f$'nin **esas açık küme**si (principal open set) denir.
+:::
+
+::: lean def:avar-principal
 :::
 
 A7, asal ideallerin buna karşılık gelen kümesi için aynı harfleri kullanır ve bizim $D(f)$'mizin noktaları o kümenin kapalı noktalarıdır. $D(f) \cap D(g) = D(fg)$'dir. Her $X \setminus V(f_1, \dots, f_r)$ açık kümesi $D(f_1), \dots, D(f_r)$ kümelerinin birleşimidir. Demek ki esas açık kümeler topolojinin bir tabanını oluşturur ve her açık küme için bunların sonlu sayıda olanı yeter.

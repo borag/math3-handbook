@@ -1,7 +1,7 @@
 ---
 title: "Yerel halkalı uzaylar"
 source: content/G13-schemes/01-locally-ringed-spaces/06-lrs-local.md
-source_hash: "700c6ba2"
+source_hash: "91fa1ed8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Yerel homomorfizmaların bir bileşkesi yereldir (@exr:lrs-local-compose), dolay
 
 ## Koşulun anlamı
 
-::: proposition prop:lrs-vanish (Sıfırlar sıfırlara geri çekilir)
+::: proposition prop:lrs-vanish (Sıfırlar sıfırlara geri çekilir) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ halkalı uzayların bir morfizması, $X$ ve $Y$ yerel halkalı uzaylar olsun. Aşağıdakiler denktir.
 
 1. $f$, yerel halkalı uzayların bir morfizmasıdır.

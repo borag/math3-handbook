@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G12-lie-groups/00-front/01-g12-how-to-use.md
-source_hash: "87fd35e5"
+source_hash: "37f4a810"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cevap, kurşun kalemle çizebileceğiniz bir resimdir. Her kompakt bağlantılı
 Aynı resim, grubun karmaşık bir vektör uzayı üzerinde matrislerle etki etmesinin bütün yollarını da listeler. $SU(2)$ için her $d = 1, 2, 3, \dots$ boyutunda yalnız bir indirgenemez etki vardır. Özdeğerleri $e^{it}$ ve $e^{-it}$ olan bir eleman orada izi $\sin(dt)/\sin t$ olarak etki eder. Her kompakt bağlantılı grup için bu kesirlerin yerini alan formülü Hermann Weyl buldu. Sınıflandırma ve Weyl formülü bu kitabın dönüm noktasıdır. @fig:g12-chapter-graph içindeki resim, kitabın on iki bölümünü dört kesim hâlinde ve bunların birbirine nasıl dayandığını gösterir.
 
 ::: figure fig:g12-chapter-graph {fig=g12-front-chapter-graph width=0.95}
-Bu kitabın on iki bölümü, kısa başlıklarla ve dört kesimin çerçeveleri içinde. Gölgeli olan Bölüm 1-10, dönüm noktasının ispatını içerir. Bir bölümden başka bir bölüme giden ok, ikinci bölümün birinciyi kullandığını söyler. Bir bölüm, oklardan oluşan bir yolla kendisine ulaşılan bölümleri de kullanır. Yalnızca, oklardan oluşan başka hiçbir yolun vermediği oklar çizilmiştir. Bölüm 11, Bölüm 10'un yalnızca Kısım 10.4'ünü kullanır ve bu kısım Bölüm 6-9'dan hiçbir şey kullanmaz. Demek ki Bölüm 5'ten Kesim IV'e geçebilirsiniz.
+Bu kitabın on iki bölümü, kısa başlıklarla ve dört kesimin çerçeveleri içinde. Gölgeli olan Bölüm 1-10, dönüm noktasının ispatını içerir. Bir bölümden başka bir bölüme giden ok, ikinci bölümün birinciyi kullandığını söyler. Bir bölüm, oklardan oluşan bir yolla kendisine ulaşılan bölümleri de kullanır. Yalnızca, oklardan oluşan başka hiçbir yolun vermediği oklar çizilmiştir. Bölüm 11, Bölüm 6-10'dan yalnızca Kısım 8.1-8.5'i ve 10.4'ü kullanır ve bunlar Bölüm 6, 7 ve 9'dan hiçbir şey kullanmaz. Demek ki Bölüm 5'ten bu altı kısım üzerinden Bölüm 11'e geçebilirsiniz. Bölüm 12 yalnızca Bölüm 1, 2, 3 ve 5'i kullanır.
 :::
 
 ## Neden okumalı
@@ -48,9 +48,9 @@ Kitap, manifoldları, örtüleri, yarı basit Lie cebirlerini ve kompakt operat�
 
 Riemann geometrisi, cebirsel geometri ya da sonlu grupların temsilleri gerekmez. Önceki kitapların şu parçaları gerekir.
 
-- G4 Manifoldlar'dan: Bölüm 1-5, 8, 9, 11 ve 12 ile bir dönüşümün derecesi hakkındaki Kısım 10.6. En çok, Lie grupları hakkındaki Bölüm 12 kullanılır.
+- G4 Manifoldlar'dan: Bölüm 1-5, 8, 9, 11 ve 12 ile bir dönüşümün derecesi hakkındaki Kısım 10.5 ve 10.6. En çok, Lie grupları hakkındaki Bölüm 12 kullanılır.
 - G5 Cebirsel Topoloji'den: Bölüm 1, 2 ve 4. Bunlar temel grubu, örtüleri ve evrensel örtüyü verir.
-- A9 Lie Cebirleri'nden: o kitabın bu kitaba giden yolu. Bölüm 1-6 baştan beri, Bölüm 7-12 ise bu kitabın Bölüm 8'inden itibaren kullanılır. Bu kitap, A9'un kökler hakkında ispatladıklarını yeniden ispatlamaz.
+- A9 Lie Cebirleri'nden: on iki bölümün hepsi. Bölüm 1-6 baştan beri, Bölüm 7-12 ise bu kitabın Bölüm 8'inden itibaren kullanılır. Bu kitap, A9'un kökler hakkında ispatladıklarını yeniden ispatlamaz.
 - N6 Ölçü'den: Fubini teoremi, değişken değiştirme ve Radon ölçüleriyle birlikte Bölüm 1-8, 11 ve 12.
 - N7 Fonksiyonel Analiz'den: kompakt öz-eşlenik operatörler için spektral teoremle birlikte Bölüm 2, 3, 9 ve 10.
 - N3 Gerçek Analiz'den: Ascoli teoremi ve Stone ile Weierstrass'ın teoremi.
@@ -73,7 +73,7 @@ Her bölümün parçaları aynıdır.
 9. Bir özet.
 10. Dört basamaklı bir merdivende alıştırmalar. Bir yıldız (★) bir kısmın doğrudan kullanımıdır. İki yıldız (★★) bir yöntem seçmeyi ya da iki kısmı birlikte kullanmayı gerektirir. Üç yıldız (★★★) bir fikir gerektirir ve bunların bazılarının bir ipucu vardır. Dört yıldız (★★★★) daha zor problemlerdir; bunların birçoğu özgün makalelerden alınmıştır. Her alıştırmanın, bölümünün sonunda bir çözümü ya da ipucu vardır.
 
-Bazı teoremler ispatsız verilir, çünkü ispatları başka araçlar ister. Gleason ve Yamabe'nin küçük alt grubu olmayan gruplar hakkındaki teoremi bunlardan biridir. Borel ve Weil'in teoremi bir başkasıdır; burada onun $SU(2)$ için ispatını bulursunuz. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. Üç bölüm, başlığı “Bağlantı” sözüyle başlayan bir kısımla biter. Bu kısım, bölümün, bu kitabın dayandığı kitapların dışındaki bir kitapla nerede buluştuğunu gösterir. Bu kitaplar A8 Sonlu Grupların Temsilleri, G8 Riemann Geometrisi ve G30 Kafesler ve Rijitlik'tir. Bu kitabın sonraki hiçbir kısmı bir Bağlantı kısmını kullanmaz.
+Bazı teoremler ispatsız verilir, çünkü ispatları başka araçlar ister. Gleason ve Yamabe'nin küçük alt grubu olmayan gruplar hakkındaki teoremi bunlardan biridir. Holomorf kesitlerle verilen alışılmış biçimiyle Borel ve Weil'in teoremi bir başkasıdır. Kısım 9.8, bu teoremin yalnızca grup üzerindeki fonksiyonlardan söz eden bir biçimini ispatlar. Kısım 12.6'daki Siegel ortalama değer teoremi bütün $n$'ler için ifade edilir ve $n = 2$ için ispatlanır. Kısım 10.6'daki sınıflandırma, dört istisnai tip için Serre teoremini kullanır ve A9 bu teoremi ispatsız verir. Metin bunların her birini işaretler ve ispatının nerede bulunacağını söyler. Bölüm 6 ve 11'in son kısımları, bölümün, bu kitabın dayandığı kitapların dışındaki bir kitapla nerede buluştuğunu gösterir. Bu kitaplar A8 Sonlu Grupların Temsilleri ve G8 Riemann Geometrisi'dir. Kısım 12.10 aynı biçimde ileriye, G30 Kafesler ve Rijitlik'e bakar. Bu kitabın başka hiçbir kısmı bu üç kitaptan birini kullanmaz.
 
 ## Nasıl okunur
 
@@ -88,8 +88,8 @@ Birincisi, grup bağlantılı mı? Lie cebiri yalnızca birim elemanın bileşen
 Birkaç grup birçok bölümde geri gelir. Her yeni teoremi bunlar üzerinde test edin.
 
 - $U(1)$ çemberi ve $T^n$ simidi; burada kitap Fourier serileri ve kafesler teorisine dönüşür.
-- Değişmeli olmayan en küçük kompakt gruplar olan $SU(2)$ ve $SO(3)$.
-- Altı köküyle $SU(3)$; resminin boyutu 2 olan ilk grup.
+- Değişmeli olmayan en küçük kompakt bağlantılı gruplar olan $SU(2)$ ve $SO(3)$.
+- Altı köküyle $SU(3)$; resminin boyutu 2 olan en küçük basit grup.
 - $a > 0$ olan $x \mapsto ax + b$ dönüşümlerinin grubu; bunun sol ve sağ Haar ölçüleri farklıdır.
 - Köşegeninde birler olan üçgensel $3 \times 3$ matrislerin Heisenberg grubu; bunun için parantezler serisi bir parantezden sonra durur.
 - Hiperbolik düzlemi hareket ettiren $SL(2, \mathbb{R})$ ve onun $SL(2, \mathbb{Z})$ alt grubu.
@@ -116,17 +116,17 @@ Kesim II, Bölüm 5-7, integral ve temsiller hakkındadır. Bölüm 5, bir grubu
 
 Kesim III, Bölüm 8-10, dönüm noktasını ispatlar. Bölüm 8, kompakt bağlantılı bir grubun bütün maksimal simitlerinin birbirine eşlenik olduğunu gösterir ve kökleri ile Weyl grubunu bulur. Bölüm 9, grup üzerindeki integrali simit üzerindeki bir integralle hesaplar ve bundan Weyl karakter formülü çıkar. Bölüm 10, grupları kök verileriyle sınıflandırır ve $G_2$ grubunu oktonyonlardan kurar.
 
-Kesim IV, Bölüm 11 ve 12, kompakt grupların dışına çıkar. Bölüm 11, yarı basit bir grubu kompakt bir gruba, köşegen matrislerin bir grubuna ve üçgensel matrislerin bir grubuna ayırır. Bölüm 12, bölüm uzayının hacmi sonlu olan ayrık alt grupları inceler. Ana örneği $SL(n, \mathbb{Z})$'dir ve Mahler ölçütü hangi kafes kümelerinin kompakt olduğunu söyler.
+Kesim IV, Bölüm 11 ve 12, kompakt grupların dışına çıkar. Bölüm 11, yarı basit bir grubu kompakt bir gruba, köşegen matrislerin bir grubuna ve üçgensel matrislerin bir grubuna ayırır. Bölüm 12, bölüm uzayının hacmi sonlu olan ayrık alt grupları inceler. Ana örneği $SL(n, \mathbb{Z})$'dir ve Mahler ölçütü hangi kafes kümelerinin kapanışının kompakt olduğunu söyler.
 
 ## Okuma yolları
 
-Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kendi kısımlarının kullandığı her kısmı içerir ve @fig:g12-chapter-graph resminin programı bunu kısım kısım kontrol eder.
+Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır. Her yol, kendi kısımlarının kullandığı her kısmı içerir ve @fig:g12-chapter-graph resminin programı bunu kısım kısım kontrol eder. İki ispat bir alıştırmanın sonucunu da kullanır. Kısım 3.7'deki ispat @exr:gliea-un-quotient alıştırmasını, Kısım 12.7'deki ise @exr:mahl-cocompact alıştırmasını kullanır.
 
 - Dönüm noktası. Kesim I ve II için Kısım 1.1-1.7, 2.1-2.6, 3.1-3.8, 4.1-4.6 ve 4.8'i okuyun. Kısım 5.1-5.3, 5.5, 5.6, 6.1-6.3, 7.1-7.4 ve 7.6 ile sürdürün. Kesim III için Kısım 8.1-8.8, 9.1-9.6 ve 10.1-10.7'yi okuyun.
 - Kökler olmadan, kompakt gruplar üzerinde harmonik analiz. Kısım 1.1-1.7, 2.1-2.7, 3.1-3.8, 4.1-4.4 ve 4.8'i okuyun. Sonra Kısım 5.1-5.4, 5.6, 6.1-6.4, 7.1-7.6 ve 7.9'u okuyun.
-- N26 Soyut Harmonik Analiz'e giden yol. Kısım 1.1-1.7, 2.1-2.6, 3.1-3.8, 4.1-4.4, 4.8 ve 5.1-5.6'yı okuyun. Sonra Kısım 6.1-6.4, 6.6, 7.1-7.4, 7.6-7.8, 10.4 ve 11.1-11.6'yı okuyun.
-- X8 Homojen Dinamik ile G30 Kafesler ve Rijitlik'e giden yol. Kısım 1.1-1.7, 2.1-2.5, 3.1, 3.2, 3.4, 3.5, 3.8, 4.1 ve 4.3'ü okuyun. Sonra Kısım 5.1-5.3, 5.5, 5.6, 10.4, 11.1-11.7 ve 12.1-12.8'i okuyun.
-- T11 Otomorf Formlar'a giden yol: Bölüm 1-7, Kısım 10.4 ve Bölüm 11 ile 12.
+- N26 Soyut Harmonik Analiz'e giden yol. Kısım 1.1-1.7, 2.1-2.6, 3.1-3.8, 4.1-4.4, 4.8 ve 5.1-5.6'yı okuyun. Sonra Kısım 6.1-6.4, 6.6, 6.7, 7.1-7.4, 7.6-7.8, 8.1-8.5, 10.4 ve 11.1-11.6'yı okuyun.
+- X8 Homojen Dinamik ile G30 Kafesler ve Rijitlik'e giden yol. Kısım 1.1-1.7, 2.1-2.6, 3.1-3.8 ve 4.1-4.4'ü okuyun. Sonra Kısım 5.1-5.6, 8.1-8.5, 10.4, 11.1-11.7 ve 12.1-12.8'i okuyun.
+- T11 Otomorf Formlar'a giden yol: Bölüm 1-7, Kısım 8.1-8.5 ve 10.4 ile Bölüm 11 ve 12.
 - C16 Kuantum Alan Teorisi'ne giden yol: Bölüm 1-10 ve Kısım 11.1-11.4 ile 11.8.
 - N42 Pürüzsüz Ergodik Teori ve Rijitlik'e giden yol. Kısım 1.1-1.6, 2.1-2.5, 3.1, 3.2 ve 3.4-3.6'yı okuyun. Sonra Kısım 5.1-5.3 ve 5.5'i okuyun.
 - Bir dönemlik bir ders. Kısım 1.1-1.8, 2.1-2.6, 3.1-3.8, 4.1-4.4 ve 4.8 ile başlayın. Sonra Kısım 5.1-5.6, 6.1-6.4, 7.1-7.4, 7.6, 8.1-8.8 ve 9.1-9.6 gelir.

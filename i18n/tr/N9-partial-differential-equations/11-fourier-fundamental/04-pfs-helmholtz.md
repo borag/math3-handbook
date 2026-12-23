@@ -1,7 +1,7 @@
 ---
 title: "Laplace ve Helmholtz denklemleri"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/04-pfs-helmholtz.md
-source_hash: "e3c07e7a"
+source_hash: "e67932b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $k > 0$ olsun. $\mathbb{R}^3$'ün bir açık kümesi üzerindeki
 $$ -\Delta u - k^2 u = f $$ {#eq:pfs-helmholtz}
 denklemine, dalga sayısı $k$ olan **Helmholtz denklemi** (Helmholtz equation) denir. $u$ bir yuvarın dışında $C^1$ sınıfından ve $r = |x|$ olsun. **Sommerfeld ışıma koşulu** (Sommerfeld's radiation condition) şudur:
 $$ r \Big( \frac{\partial u}{\partial r}(x) - ik \, u(x) \Big) \to 0 \qquad \text{şu durumda: } r \to \infty , \text{ şu yöne göre düzgün olarak: } \frac{x}{r} . $$ {#eq:pfs-sommerfeld}
+:::
+
+::: lean def:pfs-helmholtz
 :::
 
 $4\pi^2|\xi|^2 - k^2$ sembolü bir küre üzerinde sıfırdır. Ters işaretin, yani $a > 0$ ile $-\Delta u + a^2 u = \delta$'nın sıfırı yoktu ve N8 biricik ılımlı çözüm olan $\frac{e^{-a|x|}}{4\pi|x|}$'i buldu (@prop:tdis-helmholtz). $a = \mp ik$ koyarsak iki aday elde ederiz:

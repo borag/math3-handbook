@@ -1,7 +1,7 @@
 ---
 title: Sürekli kısmi türevler
 source: content/N2-multivariable-calculus/04-total-derivative/05-tot-c1.md
-source_hash: "4a79c3eb"
+source_hash: "ff18e4ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\mathbf{f} \colon U \to \mathbb{R}^m$ dönüşümünün bütün $\partial_j f_i
 
 ::: theorem thm:c1-implies-differentiable (Sürekli kısmi türevler bir türev verir)
 $\mathbf{f} \colon U \to \mathbb{R}^m$ dönüşümü $U$ üzerinde $C^1$ sınıfından olsun. O zaman $\mathbf{f}$, $U$'nun her $\mathbf{a}$ noktasında türevlenebilirdir ve $D\mathbf{f}(\mathbf{a})\mathbf{h} = J_{\mathbf{f}}(\mathbf{a})\mathbf{h}$ olur.
+:::
+
+::: lean thm:c1-implies-differentiable
 :::
 
 İspatın fikri, @fig:tot-c1-proof-path içindeki gibi $\mathbf{a}$ noktasından $\mathbf{a} + \mathbf{h}$ noktasına eksenler boyunca, her seferinde bir koordinatı değiştirerek gitmektir. Yolun her parçasında yalnızca bir koordinat hareket eder, bu yüzden N1'deki ortalama değer teoremi uygulanır. Kısmi türevlerin sürekliliği de hataları denetler.

@@ -1,7 +1,7 @@
 ---
 title: "Açık parçalar ve uzayların yapıştırılması"
 source: content/G13-schemes/01-locally-ringed-spaces/07-lrs-open.md
-source_hash: "b8b63211"
+source_hash: "0125a56b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $X$ bir yerel halkalı uzay ve $U \subseteq X$ bir açık küme olsun. O zaman $
 
 $f(X)$'i bir $V \subseteq Y$ açık kümesinin içinde olan bir $f : X \to Y$ morfizması, bir $X \to V$ morfizmasıyla aynı şeydir. Gerçekten, her açık $W \subseteq Y$ için $f^{-1}(W) = f^{-1}(W \cap V)$'dir, dolayısıyla $f^\flat_W$, $W \cap V$'ye kısıtlamanın ardından $f^\flat_{W \cap V}$'dir.
 
-::: proposition prop:lrs-glue-morphisms (Uzayların morfizmaları yapışır)
+::: proposition prop:lrs-glue-morphisms (Uzayların morfizmaları yapışır) {lean="none: the proof is long and is left to a later pass"}
 $X = \bigcup_i U_i$ bir yerel halkalı uzayın bir açık örtüsü ve $Y$ bir yerel halkalı uzay olsun. $f_i : U_i \to Y$, bütün $i, j$ için $U_i \cap U_j$ üzerinde $f_i = f_j$ olan morfizmalar olsun. O zaman bütün $i$'ler için $f|_{U_i} = f_i$ olan yalnız bir $f : X \to Y$ morfizması vardır.
 :::
 
@@ -34,7 +34,7 @@ Bunlar, bütün $i, j, l \in I$ için şunu sağlamalıdır:
 $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{ve} \quad \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \ \text{ şu küme üzerinde: } U_{ij} \cap U_{il} . $$ {#eq:lrs-space-cocycle}
 Demetlerdeki gibi, ikinci koşul $\varphi_{ii} = \mathrm{id}$ ve $\varphi_{ji} = \varphi_{ij}^{-1}$ verir. Birinci koşul, sağ taraftaki bileşkeyi tanımlı kılar.
 
-::: theorem thm:lrs-glue-spaces (Yerel halkalı uzayların yapıştırılması)
+::: theorem thm:lrs-glue-spaces (Yerel halkalı uzayların yapıştırılması) {lean="none: the statement uses the gluing of locally ringed spaces, which this library has not stated yet"}
 @eq:lrs-space-cocycle koşulunu sağlayan bir $(X_i, U_{ij}, \varphi_{ij})$ yapıştırma verisi verilsin.
 
 1. Bir $X$ yerel halkalı uzayı ve şu özellikleri taşıyan $\psi_i : X_i \to X$ morfizmaları vardır: $\psi_i$, $X_i$'den $X$'in bir açık alt uzayına bir izomorfizmadır, $\psi_i(X_i)$ kümeleri $X$'i örter, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$'dir ve $U_{ij}$ üzerinde $\psi_i = \psi_j \circ \varphi_{ij}$'dir.

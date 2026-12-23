@@ -1,7 +1,7 @@
 ---
 title: Kısmi ve yönlü türevler
 source: content/N2-multivariable-calculus/04-total-derivative/01-tot-partial.md
-source_hash: "c48d98aa"
+source_hash: "4eb3166c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Koordinat eksenlerinin özel bir yeri yoktur. $\mathbf{a}$ noktasından herhangi
 ::: definition def:directional-derivative (Yönlü türev)
 $f \colon U \to \mathbb{R}$ olsun, $\mathbf{a} \in U$ olsun ve $\mathbf{u} \in \mathbb{R}^n$ olsun. $f$'nin $\mathbf{a}$ noktasında $\mathbf{u}$ boyunca **yönlü türev**i (directional derivative), limit varsa, şudur:
 $$ D_{\mathbf{u}} f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{u}) - f(\mathbf{a})}{t} , $$ {#eq:tot-directional}
+:::
+
+::: lean def:directional-derivative
 :::
 
 Kısmi türevler, standart taban vektörleri boyunca alınan yönlü türevlerdir: $\partial_i f(\mathbf{a}) = D_{\mathbf{e}_i} f(\mathbf{a})$. $\mathbf{u}$ bir birim vektör olduğunda $D_{\mathbf{u}} f(\mathbf{a})$, $\mathbf{u}$ yönünde birim uzaklık başına $f$'nin değişim hızıdır. İki değişkenli bir fonksiyonun grafiğinde bu, @fig:tot-directional içindeki gibi, $\mathbf{a}$ noktasından $\mathbf{u}$ yönünde geçen düşey düzlemin grafikten kestiği eğrinin eğimidir.

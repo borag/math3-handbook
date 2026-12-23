@@ -1,7 +1,7 @@
 ---
 title: "Aşağı inme ve boyut"
 source: content/A7-commutative-algebra/12-flatness/06-flt-going-down.md
-source_hash: "cc170b8b"
+source_hash: "e1faeb67"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Her düz $\varphi : A \to B$ halka homomorfizmasının aşağı inme özelliği 
 
 ::: proof
 $\mathfrak{p}' \subseteq \mathfrak{p}$ olsun ve $\mathfrak{q}$, $\mathfrak{p}$'nin üstünde bulunsun. @prop:flt-base-change önermesinin 3. maddesi gereğince $A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ yerel homomorfizması düzdür. @cor:flt-local-faithful gereğince spektrumlar üzerinde örtendir. Demek ki $B_{\mathfrak{q}}$'nun bir asalı $\mathfrak{p}'A_{\mathfrak{p}}$'nin üstünde bulunur. @thm:lclz-prime-correspondence gereğince bu, $B$'nin bir $\mathfrak{q}' \subseteq \mathfrak{q}$ asalı için $\mathfrak{q}'B_{\mathfrak{q}}$'dur. $A \to A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ ve $A \to B \to B_{\mathfrak{q}}$ bileşkeleri çakışır. İkisi boyunca daraltmak $\varphi^{-1}(\mathfrak{q}') = \mathfrak{p}'$ verir. Bir zincir için bu adımı önce $\mathfrak{p}_{n - 1} \subseteq \mathfrak{p}_n$ ve $\mathfrak{q}_n$'ye, sonra $\mathfrak{p}_{n - 2} \subseteq \mathfrak{p}_{n - 1}$ ve yeni asala uygulayın ve böyle sürdürün (@fig:flt-going-down).
+:::
+
+::: lean thm:flt-going-down
 :::
 
 ::: figure fig:flt-going-down {fig=a7-flt-going-down width=0.8}
@@ -33,6 +36,9 @@ $$ \dim B = \dim A + \dim B/\mathfrak{m}B . $$ {#eq:flt-dimension}
 $\le$ eşitsizliği, @prop:kpit-fibre-dimension gereğince, yerel Noether halkalarının her yerel homomorfizması için geçerlidir. $\ge$ için $d = \dim A$ ve $e = \dim B/\mathfrak{m}B$ koyun. İkisi de sonludur (@cor:kpit-local-finite) ve $\mathfrak{m}B \subseteq \mathfrak{n}$ olduğundan $B/\mathfrak{m}B \neq 0$'dır. Demek ki $B$'nin $\mathfrak{m}B$'yi içeren asallarının bir $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_e$ zinciri vardır. $\varphi^{-1}(\mathfrak{q}_0)$ asalı $\mathfrak{m}$'yi içerir, dolayısıyla $\mathfrak{m}$'dir. $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_d$, $A$'nın asallarının, uzunluğu $d$ olan bir zinciri olsun. $\mathfrak{p}_d = \mathfrak{m}$'de biter. Aşağı inme gereğince, $\mathfrak{p}_d$'nin üstünde bulunan $\mathfrak{q}_0$'dan başlayarak, $\mathfrak{q}'_i$, $\mathfrak{p}_i$'nin üstünde bulunacak biçimde $\mathfrak{q}'_0 \subseteq \dots \subseteq \mathfrak{q}'_{d - 1} \subseteq \mathfrak{q}_0$ asalları vardır. Daraltmalar farklı olduğundan bütün içermeler kesindir. O zaman
 $$ \mathfrak{q}'_0 \subsetneq \dots \subsetneq \mathfrak{q}'_{d - 1} \subsetneq \mathfrak{q}_0 \subsetneq \mathfrak{q}_1 \subsetneq \dots \subsetneq \mathfrak{q}_e $$
 zincirinin uzunluğu $d + e$'dir, dolayısıyla $\dim B \ge d + e$ olur.
+:::
+
+::: lean prop:flt-dimension-formula
 :::
 
 @fig:flt-dimension formülü $xy = t$ ailesi için gösterir.

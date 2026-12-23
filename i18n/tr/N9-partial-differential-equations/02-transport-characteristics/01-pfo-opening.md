@@ -1,7 +1,7 @@
 ---
 title: "Rüzgârda bir bulut"
 source: content/N9-partial-differential-equations/02-transport-characteristics/01-pfo-opening.md
-source_hash: "5a639be3"
+source_hash: "4dc60f68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $$ u_t + b \cdot \nabla u = 0 , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:p
 
 ::: definition def:pfo-transport (Taşıma denklemi)
 $b$, $\mathbb{R}^n$ üzerinde bir vektör alanı olsun. Bir $u(x, t)$ fonksiyonu için $u_t + b(x) \cdot \nabla u = 0$ denklemine, $b$ hız alanıyla **taşıma denklemi** (transport equation) denir.
+:::
+
+::: lean def:pfo-transport
 :::
 
 @sec:pcl-models, @eq:pfo-constant denklemini bir denge yasasından türetir. Denklemin söylediği şudur. @eq:pfo-constant denkleminin sol tarafı, $u$'nun $\mathbb{R}^{n+1}$'in $(b, 1)$ yönündeki [[directional-derivative|yönlü türevidir]] (@prop:directional-from-gradient). Demek ki denklem, $u$'nun bu yöndeki doğrular boyunca değişmediğini söyler. $\xi$'den başlayan ve $b$ hız vektörüyle hareket eden bir gözlemci $t$ anında $\xi + bt$'dedir ve her zaman $u(\xi, 0)$ değerini okur.
@@ -24,6 +27,9 @@ $$ u(x, t) = g(x - bt) . $$ {#eq:pfo-shift}
 $u$ bir çözüm olsun ve $\xi \in \mathbb{R}^n$ sabit olsun. Zincir kuralı gereğince şu elde edilir:
 $$ \frac{d}{dt} u(\xi + bt, t) = b \cdot \nabla u(\xi + bt, t) + u_t(\xi + bt, t) = 0 . $$
 Demek ki her $t \ge 0$ için $u(\xi + bt, t) = u(\xi, 0) = g(\xi)$ olur. $\xi = x - bt$ ile bu, @eq:pfo-shift eşitliğidir. Tersine, $u(x, t) = g(x - bt)$ olsun. O zaman $u$, $C^1$ sınıfındandır, $u(x, 0) = g(x)$, $\nabla u = \nabla g(x - bt)$ ve $u_t = -b \cdot \nabla g(x - bt)$'dir, dolayısıyla @eq:pfo-constant sağlanır.
+:::
+
+::: lean prop:pfo-constant
 :::
 
 Birinci mertebeden bir adi diferansiyel denklemin çözümünde bir serbest sabit vardır. Burada çözümde serbest bir $g$ fonksiyonu, yani her doğru için bir sabit vardır.

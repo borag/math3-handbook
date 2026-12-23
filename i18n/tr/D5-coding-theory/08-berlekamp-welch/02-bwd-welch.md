@@ -1,7 +1,7 @@
 ---
 title: "Berlekamp-Welch algoritması"
 source: content/D5-coding-theory/08-berlekamp-welch/02-bwd-welch.md
-source_hash: "d9d40f15"
+source_hash: "8249637f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ $w \le t$ ise @eq:bwd-welch sisteminin bir çözümü vardır.
 $I$, $w$ yanlış konumun kümesi olsun. $E = x^{t-w} \prod_{i \in I} (x - \alpha_i)$ ve $N = fE$ alın. O zaman $E$ moniktir, derecesi $t$'dir ve $\deg N < k + t$'dir. Denklemler yukarıdaki gibi sağlanır.
 :::
 
+::: lean prop:bwd-welch-solvable
+:::
+
 ::: theorem thm:bwd-welch (Berlekamp ve Welch)
 $1 \le k \le n$ ve $t = \lfloor (n - k)/2 \rfloor$ olsun. $\deg f < k$ olsun ve en çok $t$ tane $i$ indisi için $y_i \ne f(\alpha_i)$ olduğunu varsayın. O zaman @eq:bwd-welch sisteminin her $(E, N)$ çözümü için $N = fE$'dir. Demek ki $f = N/E$'dir.
 :::
 
 ::: proof
 $P = N - fE$ olsun. Derecesi $t + k$'den küçüktür. $n - w$ doğru noktanın her birinde $P(\alpha_i) = y_i E(\alpha_i) - f(\alpha_i) E(\alpha_i) = 0$'dır. $2t \le n - k$ olduğu için $n - w \ge n - t \ge t + k$'dir. Demek ki $P$'nin, derecesinin izin verdiğinden çok kökü vardır ve @thm:pring-roots gereğince $P = 0$'dır.
+:::
+
+::: lean thm:bwd-welch
 :::
 
 ::: proposition prop:bwd-welch-locator (E'nin sıfırları)
@@ -38,6 +44,9 @@ Demek ki $E$ her yanlış noktada sıfırdır ve $q^{t-w}$ çözüm vardır.
 
 ::: proof
 $(E, N)$ bir çözüm olsun. Yanlış bir noktada, $y_i \ne f(\alpha_i)$ olmak üzere, $y_i E(\alpha_i) = N(\alpha_i) = f(\alpha_i) E(\alpha_i)$'dir, dolayısıyla $E(\alpha_i) = 0$'dır. Demek ki $E$ çarpımla bölünebilir (@thm:pring-roots) ve bölme sonucu, derecesi $t - w$ olan monik bir polinomdur. Tersine, böyle her $E$, @prop:bwd-welch-solvable ispatındaki gibi bir çözüm verir.
+:::
+
+::: lean prop:bwd-welch-locator
 :::
 
 $w = t$ için tek bir çözüm vardır ve $E$'nin sıfırları yanlış noktalardır (@fig:bwd-welch). $w < t$ için $E_1$ çarpanı keyfîdir, dolayısıyla $E$'nin bir sıfırı bir hatanın varlığını ispatlamaz.
@@ -53,6 +62,9 @@ $f = x^2 + 5x + 3$ ile @fig:bwd-opening içindeki kelime. $E = (x - 1)(x - 4)(x 
 4. $N$'yi $E$'ye bölün; kalan 0 değilse ya da $\deg(N/E) \ge k$ ise başarısızlık bildirin
 5. $c \leftarrow$ $N/E$'nin değerleri; $d(y, c) > t$ ise başarısızlık bildirin
 6. çıktı: $N/E$ ve $c$
+:::
+
+::: lean alg:bwd-welch
 :::
 
 3, 4 ve 5. adımlardaki testler $w > t$ olduğunda önemlidir. O zaman sistemin çözümü olmayabilir, $E$, $N$'yi bölmeyebilir ya da $N/E$ başka bir kod kelimesine ait olabilir. Testlerle birlikte algoritma sınırlı uzaklıkla çözen bir çözücüdür: bir kod kelimesinin $y$'ye uzaklığı en çok $t$ ise teorem ona uygulanır. Sistemin herhangi bir çözümü yeter.

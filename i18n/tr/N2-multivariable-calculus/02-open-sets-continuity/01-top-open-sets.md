@@ -1,7 +1,7 @@
 ---
 title: Açık ve kapalı kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/01-top-open-sets.md
-source_hash: "4c356318"
+source_hash: "7919786c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,14 +14,23 @@ $$ B(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \math
 **kapalı yuvar** (closed ball) ise $\overline{B}(\mathbf{a}, r) = \{ \mathbf{x} \in \mathbb{R}^n : \lVert \mathbf{x} - \mathbf{a} \rVert \le r \}$ kümesidir.
 :::
 
+::: lean def:open-ball
+:::
+
 $\mathbb{R}$ içinde $B(a, r)$ açık yuvarı $(a - r, a + r)$ aralığıdır. $\mathbb{R}^2$ içinde çemberi olmayan bir disk, $\mathbb{R}^3$ içinde de küresi olmayan dolu bir yuvardır. Tanım Öklid normunu kullanır. Maksimum normunun bir yuvarı bir kare ya da bir küptür ve @thm:norms-equivalent gereğince bir normun her yuvarı, öbür normun aynı merkezli bir yuvarını içerir. Bu yüzden bu bölümün, bir kümenin içinde bir yuvar bulunmasından başka bir şey istemeyen bütün kavramları $\mathbb{R}^n$ üzerindeki her norm için aynıdır.
 
 ::: definition def:open-set (Açık küme)
 Her $\mathbf{a} \in U$ için $B(\mathbf{a}, r) \subseteq U$ olacak biçimde bir $r > 0$ varsa $U \subseteq \mathbb{R}^n$ kümesine **açık** (open) denir.
 :::
 
+::: lean def:open-set
+:::
+
 ::: definition def:closed-set (Kapalı küme)
 Tümleyeni $\mathbb{R}^n \setminus F$ açık olan $F \subseteq \mathbb{R}^n$ kümesine **kapalı** (closed) denir.
+:::
+
+::: lean def:closed-set
 :::
 
 $r$ yarıçapı noktaya bağlı olabilir. Açık bir diskin kenarına yakın yerlerde yarıçap küçük olmalıdır ama hiçbir zaman 0 olmaz.
@@ -63,6 +72,9 @@ Böylece $B(\mathbf{x}, s)$ tümleyenin içinde kalır ve tümleyen açıktır.
 2. De Morgan yasaları (@prop:sets-de-morgan-families) gereğince bir kesişimin tümleyeni tümleyenlerin birleşimidir, bir birleşimin tümleyeni de tümleyenlerin kesişimidir. Madde 1'i tümleyenlere uygulayın.
 :::
 
+::: lean prop:top-unions-intersections
+:::
+
 “Sonlu sayıda” sözü önemlidir. $k = 1, 2, 3, \dots$ için $B(\mathbf{0}, 1/k)$ açık yuvarlarının kesişimi $\{\mathbf{0}\}$ kümesidir ve bu küme açık değildir. $\overline{B}(\mathbf{0}, 1 - 1/k)$ kapalı yuvarlarının birleşimi $B(\mathbf{0}, 1)$ kümesidir ve bu küme kapalı değildir.
 
 ## İç, kapanış ve sınır
@@ -73,12 +85,21 @@ Her $A$ kümesinin en büyük bir açık parçası ve onu içeren en küçük bi
 Bir $B(\mathbf{a}, r)$ yuvarı $A$ içinde kalıyorsa $\mathbf{a}$ noktasına $A \subseteq \mathbb{R}^n$ kümesinin bir [iç noktası]{.idx} denir. $A$'nın iç noktalarının kümesine $A$'nın **iç**i (interior) denir ve $\operatorname{int} A$ ile gösterilir.
 :::
 
+::: lean def:interior
+:::
+
 ::: definition def:closure (Kapanış)
 Her $B(\mathbf{a}, r)$ yuvarı $A$'nın bir noktasını içerecek biçimdeki $\mathbf{a}$ noktalarının kümesine $A \subseteq \mathbb{R}^n$ kümesinin **kapanış**ı (closure) denir ve $\overline{A}$ ile gösterilir.
 :::
 
+::: lean def:closure
+:::
+
 ::: definition def:boundary (Sınır)
 $A \subseteq \mathbb{R}^n$ kümesinin **sınır**ı (boundary) $\partial A = \overline{A} \setminus \operatorname{int} A$ kümesidir. Bir $\mathbf{a}$ noktası, her $B(\mathbf{a}, r)$ yuvarı $A$'nın bir noktasını ve $A$'nın tümleyeninin bir noktasını içerdiğinde $\partial A$ içindedir.
+:::
+
+::: lean def:boundary
 :::
 
 ::: figure fig:top-interior-boundary {fig=n2-interior-boundary width=0.6}
@@ -99,6 +120,9 @@ $A \subseteq \mathbb{R}^n$ olsun. O zaman:
 1. $\mathbf{a} \in \operatorname{int} A$ ve $B(\mathbf{a}, r) \subseteq A$ olsun. @prop:top-balls-open gereğince $B(\mathbf{a}, r)$ yuvarının her $\mathbf{x}$ noktasının bir $B(\mathbf{x}, s) \subseteq B(\mathbf{a}, r) \subseteq A$ yuvarı vardır, dolayısıyla $\mathbf{x} \in \operatorname{int} A$ olur. Böylece $B(\mathbf{a}, r) \subseteq \operatorname{int} A$ ve $\operatorname{int} A$ açıktır. $U \subseteq A$ açıksa $U$'nun her noktasının $U$ içinde, dolayısıyla $A$ içinde bir yuvarı vardır, bu yüzden $U \subseteq \operatorname{int} A$ olur.
 2. Bir nokta ancak ve ancak çevresindeki bir yuvar $A$ ile kesişmiyorsa, yani $A^c$ tümleyeninin içinde kalıyorsa $\overline{A}$ içinde değildir. Bu yüzden $\overline{A}$'nın tümleyeni $\operatorname{int}(A^c)$ kümesidir; bu küme madde 1 gereğince açıktır ve $\overline{A}$ kapalıdır. $F \supseteq A$ kapalıysa $F^c$, $A^c$ içinde kalan açık bir kümedir; madde 1 gereğince $F^c \subseteq \operatorname{int}(A^c)$ olur ve $\overline{A} \subseteq F$ elde edilir.
 3. $A$ açıksa madde 1, $U = A$ için $A \subseteq \operatorname{int} A$ verir; $\operatorname{int} A \subseteq A$ ise her zaman geçerlidir. Tersine, $A = \operatorname{int} A$ ise $A$ madde 1 gereğince açıktır. Kapalı kümelerle ilgili ifade madde 2'den aynı biçimde çıkar.
+:::
+
+::: lean prop:top-interior-closure
 :::
 
 ::: check chk:top-open-sets

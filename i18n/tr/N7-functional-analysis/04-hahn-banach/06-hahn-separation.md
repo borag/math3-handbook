@@ -1,7 +1,7 @@
 ---
 title: "Dışbükey kümelerin ayrılması"
 source: content/N7-functional-analysis/04-hahn-banach/06-hahn-separation.md
-source_hash: "1ca35bb6"
+source_hash: "42435267"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir $c_0 \in C$ seçin. $f(x - c_0) < f(x_0 - c_0)$, $f(x) < f(x_0)$ demek oldu�
 $0 \in C$ olduğundan $x_0 \ne 0$'dır. $M = \mathbb{R} x_0$ ve $g(t x_0) = t$ olsun. $x_0 \notin C$ olduğundan $p(x_0) \ge 1$ olur. $t > 0$ için bu, $g(t x_0) = t \le t \, p(x_0) = p(t x_0)$ verir. $t \le 0$ için $g(t x_0) = t \le 0 \le p(t x_0)$ olur. Demek ki $M$ üzerinde $g \le p$ olur. @thm:hahn-dominated gereğince $X$ üzerinde, $M$ üzerinde $f = g$ ve $f \le p$ olan doğrusal bir $f$ vardır. O zaman $f(x) \le \lVert x \rVert/r$ ve $-f(x) = f(-x) \le \lVert x \rVert/r$, dolayısıyla $f \in X^*$ olur. $x \in C$ için $f(x) \le p(x) < 1 = f(x_0)$ elde ederiz.
 :::
 
+::: lean lem:hahn-point-open
+:::
+
 ## İki dışbükey küme
 
 ::: theorem thm:hahn-separation-open (Ayırma, bir küme açık)
@@ -31,6 +34,9 @@ $$ f(a) < c \le f(b) \qquad \text{şu elemanların hepsi için: } a \in A , \ b 
 $C = A - B = \{ a - b : a \in A, \ b \in B \}$ olsun. $A$ ve $B$ dışbükey olduğundan $C$ dışbükeydir. $b \in B$ üzerinden $A - b$ açık kümelerinin birleşimi olduğundan açıktır. Boş değildir ve $A \cap B = \emptyset$ olduğundan $0 \notin C$ olur. $x_0 = 0$ ile @lem:hahn-point-open gereğince, öyle bir $f \in X^*$ vardır ki bütün $a \in A$ ve $b \in B$ için $f(a - b) < 0$, yani $f(a) < f(b)$ olur.
 
 $c = \sup_A f$ olsun. O zaman $c$ sonludur ve $f(a) \le c \le f(b)$ olur. Ayrıca $f \ne 0$'dır, dolayısıyla bir $z$ için $f(z) = 1$ olur. $A$ açık olduğundan, $a \in A$ için $a + s z$ noktası bir $s > 0$ için $A$ içindedir. Demek ki $f(a) < f(a) + s = f(a + s z) \le c$ olur.
+:::
+
+::: lean thm:hahn-separation-open
 :::
 
 @thm:hahn-separation-open teoremine **Hahn-Banach ayırma teoremi** (Hahn-Banach separation theorem) denir. @fig:hahn-separation içindeki resim onu düzlemde gösteriyor.
@@ -53,6 +59,9 @@ $d(x) = \operatorname{dist}(x, A)$ fonksiyonu için $|d(x) - d(y)| \le \lVert x 
 $U = A + B(0, \delta)$, $a \in A$ ve $\lVert u \rVert < \delta$ olan $a + u$ noktalarının kümesi olsun. Açık yuvarların birleşimi olduğundan açıktır. İki dışbükey kümenin toplamı olduğundan dışbükeydir. $U$'nun her noktasının $A$'ya uzaklığı $< \delta$ olduğundan $B$ ile ayrıktır. @thm:hahn-separation-open gereğince, bütün $a \in A$, $\lVert u \rVert < \delta$ ve $b \in B$ için $f(a) + f(u) < c \le f(b)$ olan $f \in X^*$ ve $c$ vardır. O ispattaki gibi $f \ne 0$'dır. $\lVert u \rVert < \delta$ üzerinden $f(u)$'nun supremumu $\delta \lVert f \rVert$'dir. Demek ki $\sup_A f \le c - \delta \lVert f \rVert < c \le \inf_B f$ olur.
 :::
 
+::: lean thm:hahn-separation-strict
+:::
+
 Teoremin iki koşulu da önemlidir. @fig:hahn-strict içindeki resim, koşulların sağlandığı bir durumu ve hiçbir doğrunun kesin olarak ayırmadığı iki kapalı kümelik bir durumu gösteriyor.
 
 ::: figure fig:hahn-strict {fig=n7-hahn-strict width=0.95}
@@ -67,6 +76,9 @@ $A$, bir $X$ normlu uzayının boş olmayan kapalı ve dışbükey bir alt küme
 
 ::: proof
 @thm:hahn-separation-strict teoremini $A$'ya ve kompakt $B = \{ x_0 \}$ kümesine uygulayın. $A$'yı içeren her kapalı yarı uzay bu kesişimi içerir. Tersine, bir $x_0 \notin A$ noktası, $A$'yı içeren $\{ f \le \sup_A f \}$ yarı uzayının dışındadır.
+:::
+
+::: lean cor:hahn-closed-convex
 :::
 
 ## Ayırmanın bozulduğu durumlar

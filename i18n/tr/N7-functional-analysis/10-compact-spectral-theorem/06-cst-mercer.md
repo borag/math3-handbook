@@ -1,7 +1,7 @@
 ---
 title: "Mercer teoremi"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/06-cst-mercer.md
-source_hash: "45579d8a"
+source_hash: "350c240a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Bu kısımda $[a, b]$ kompakt bir aralıktır ve bir çekirdek, $[a, b]^2$ üzer
 ::: definition def:cst-positive-kernel (Mercer çekirdeği)
 $k$, $[a, b]^2$ üzerinde sürekli bir fonksiyon olsun. Bütün $x, y$ için $k(y, x) = \overline{k(x, y)}$ ise ve bütün $x_1, \dots, x_m \in [a, b]$ noktaları ve $c_1, \dots, c_m \in \mathbb{K}$ sayıları için aşağıdaki eşitsizlik geçerliyse $k$'ye **Mercer çekirdeği** (Mercer kernel) denir:
 $$ \sum_{i, j = 1}^{m} \overline{c_i} \, k(x_i, x_j) \, c_j \ge 0 . $$
+:::
+
+::: lean def:cst-positive-kernel
 :::
 
 Demek ki her $(k(x_i, x_j))$ matrisi pozitif yarı tanımlıdır ve $k(x, x) \ge 0$'dır. $[a, b]$ üzerinde @thm:cst-hilbert-schmidt-kernel gereğince $T_k$ kompakttır ve $k$'nin simetrisi onu öz-eşlenik yapar.
@@ -53,6 +56,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 $K$'nin $\min(x, y) - x y$ çekirdeği @eq:cst-gram-kernels gereğince bir Mercer çekirdeğidir. Özdeğerleri $1/(n^2 \pi^2)$'dir ve $k(x, x) = x (1 - x)$'tir. @eq:cst-trace gereğince $\sum_n 1/(n^2 \pi^2) = \int_0^1 x (1 - x) \, dx = \frac16$ olur.
 :::
 
+::: lean prop:cst-basel
+:::
+
 ## $\min(x, y)$ çekirdeği
 
 $\min(x, y)$ çekirdeği Brown hareketinin kovaryansıdır. @fig:cst-min-kernel içindeki resim onu $x$'in bir fonksiyonu olarak, ilk özfonksiyonlarıyla birlikte gösteriyor.
@@ -79,6 +85,9 @@ $V^* V$ ile $V V^*$'ın özdeğerleri aynıdır, ama özfonksiyonları farklıd�
 
 ::: definition def:cst-trace-class (İz sınıfı operatör)
 $T \colon H_1 \to H_2$, Hilbert uzayları arasında kompakt bir operatör olsun. $\sum_n s_n(T) < \infty$ ise $T$'ye **iz sınıfı operatör** (trace class operator) denir. $T \in B(H)$ pozitif ve iz sınıfından ise izi $\operatorname{tr} T = \sum_n \mu_n$'dir.
+:::
+
+::: lean def:cst-trace-class
 :::
 
 Ayrılabilir uzaylar arasında, $\sum_n s_n^2 \le s_1 \sum_n s_n$ olduğundan, bir iz sınıfı operatör bir Hilbert-Schmidt operatörüdür. @thm:cst-mercer gereğince her Mercer çekirdeği bir iz sınıfı operatör verir ve bu operatörün izi köşegenin integralidir; örneğin $\operatorname{tr} K = \frac16$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Zariski demetleri"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "3617cc91"
+source_hash: "8306f248"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bir $T$ şeması için $P(T)$, $\Gamma(T, \mathcal{O}_T)^2$'deki, $T$'nin her no
 
 İkinci koşul, $F$'nin şemaların funktörleriyle örtüldüğünü söyler. Bunun için, bir uzay bilmeden, açık alt funktörlere ihtiyacımız vardır.
 
-::: definition def:fop-open-subfunctor (Açık alt funktör)
+::: definition def:fop-open-subfunctor (Açık alt funktör) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $F' \subseteq F$ *alt funktörü* her $T$ için bir $F'(T) \subseteq F(T)$ alt kümesi verir; burada her $g : T' \to T$ için $g^\ast$, $F'(T)$'yi $F'(T')$'nün içine gönderir. Her $T$ ve her $\xi \in F(T)$ için şu özelliği taşıyan bir $T_\xi \subseteq T$ açık kümesi varsa $F'$'ye **açık alt funktör** (open subfunctor) denir: her $g : T' \to T$ $S$-morfizması için
 $$ g^\ast\xi \in F'(T') \iff g(T') \subseteq T_\xi . $$ {#eq:fop-open-subfunctor}
 Her $T$ ve $\xi \in F(T)$ için $F_i$'lere ait olan açık kümeler $T$'yi örtüyorsa, $F_i$ açık alt funktörleri $F$'yi *örter*.
@@ -50,7 +50,7 @@ Her $T$ ve $\xi \in F(T)$ için $F_i$'lere ait olan açık kümeler $T$'yi ört�
 
 Demek ki $T_\xi$, üzerinde $\xi$'nin $F'$'de olduğu en büyük açık kümedir ve $T$'ye giden bütün morfizmaları da test eder. $F = h_X$ ve bir $U \subseteq X$ açık alt şeması için $h_U$ funktörü bir açık alt funktördür. Burada $\xi$ bir $T \to X$ morfizmasıdır ve $T_\xi = \xi^{-1}(U)$'dur.
 
-::: lemma lem:fop-field-test (Cisimler bir örtüyü test eder)
+::: lemma lem:fop-field-test (Cisimler bir örtüyü test eder) {lean="none: the proof is long and is left to a later pass"}
 $F_i$'ler $F$'nin açık alt funktörleri olsun. Bunlar $F$'yi, ancak ve ancak bir $\operatorname{Spec} K \to S$ morfizması olan her $K$ cismi için $F(K) = \bigcup_i F_i(K)$ ise örter.
 :::
 
@@ -90,7 +90,7 @@ $g_i^\ast\xi_i$ elemanları ortak kısımlarda uyuşur. Orada $g_j = \varphi_{ij
 
 Demet özelliği yalnızca son satırlarda geçer. O olmadan da bir $X$ şeması ve bir $\Psi$ dönüşümü elde ederiz. @ex:fop-not-sheaf örneğinin $P$ funktörü için “$a$ tersinirdir” ve “$b$ tersinirdir” koşulları, $P$'yi örten iki açık alt funktör verir. Bunların her biri, $b/a$ ya da $a/b$ koordinatıyla, $\mathbb{A}^1$ ile temsil edilir. Yapıştırılan şema $\mathbb{P}^1$'dir, ama $\Psi : P(\operatorname{Spec} B) \to \mathbb{P}^1(B)$ örten değildir.
 
-::: corollary cor:fop-local-base (Tabanın parçaları üzerinde temsil edilebilir)
+::: corollary cor:fop-local-base (Tabanın parçaları üzerinde temsil edilebilir) {lean="none: the proof is long and is left to a later pass"}
 $F$, $S$-şemaları üzerinde bir Zariski demeti ve $S = \bigcup_i S_i$ bir açık örtü olsun. Her $i$ için $F$'nin $S_i$-şemalarına kısıtlaması temsil edilebilir ise $F$ temsil edilebilirdir.
 :::
 

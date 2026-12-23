@@ -1,7 +1,7 @@
 ---
 title: Jacobi matrisi
 source: content/N2-multivariable-calculus/04-total-derivative/04-tot-jacobian.md
-source_hash: "e3943786"
+source_hash: "7c403cb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $D\mathbf{f}(\mathbf{a})$ tam türevi, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye gide
 ::: definition def:jacobian-matrix (Jacobi matrisi)
 $\mathbf{f} = (f_1, \dots, f_m) \colon U \to \mathbb{R}^m$ dönüşümünün $\mathbf{a} \in U$ noktasında bütün kısmi türevleri var olsun. $\mathbf{f}$ dönüşümünün $\mathbf{a}$ noktasındaki **Jacobi matrisi** (Jacobian matrix), şu $m \times n$ matristir:
 $$ J_{\mathbf{f}}(\mathbf{a}) = \begin{pmatrix} \partial_1 f_1(\mathbf{a}) & \cdots & \partial_n f_1(\mathbf{a}) \\ \vdots & & \vdots \\ \partial_1 f_m(\mathbf{a}) & \cdots & \partial_n f_m(\mathbf{a}) \end{pmatrix} . $$ {#eq:tot-jacobian}
+:::
+
+::: lean def:jacobian-matrix
 :::
 
 Matrisin $i$. satırı ile $j$. sütunundaki eleman $\partial_j f_i(\mathbf{a})$ sayısıdır. $i$. satırda $f_i$ koordinatının kısmi türevleri bulunur, $j$. sütun ise $\partial_j \mathbf{f}(\mathbf{a})$ vektörüdür. $m = n$ için $J_{\mathbf{f}}(\mathbf{a})$ matrisinin determinantı Jacobi determinantıdır. Bu determinant, $\mathbf{f}$ dönüşümünün $\mathbf{a}$ yakınında alanları ve hacimleri nasıl değiştirdiğini ölçer. Bölüm 11 bunu integrallerde değişken değiştirmek için kullanır.

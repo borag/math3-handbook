@@ -1,7 +1,7 @@
 ---
 title: "Morfizmalar"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/03-mrat-morphisms.md
-source_hash: "a87c78e9"
+source_hash: "d7e9f64a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Afin varyeteler arasındaki bir polinom dönüşümü, polinom fonksiyonlarını
 
 ::: definition def:mrat-morphism (Varyetelerin morfizması)
 $X$ ve $Y$ kuazi projektif varyeteler olsun. Şu özelliği taşıyan sürekli bir $\varphi : X \to Y$ dönüşümüne **varyetelerin morfizması** (morphism of varieties) denir: her $V \subseteq Y$ açık kümesi ve her $f \in \mathcal{O}_Y(V)$ için $\varphi^{-1}(V)$ üzerindeki $\varphi^*f = f \circ \varphi$ fonksiyonu regülerdir. Tersi olan ve tersi de morfizma olan bir morfizma bir *izomorfizmadır*.
+:::
+
+::: lean def:mrat-morphism
 :::
 
 Birim dönüşüm ve morfizmaların bileşkeleri morfizmadır. Bir alt varyetenin içerme dönüşümü bir morfizmadır. Bir $Y \subseteq \mathbb{P}^m$ alt varyetesine giden bir dönüşüm, ancak ve ancak $\mathbb{P}^m$'ye giden bir morfizma ise $Y$'ye giden bir morfizmadır. Bunun nedeni, $Y$'nin açık bir alt kümesi üzerindeki regüler bir fonksiyonun, her noktanın yakınında formların bir oranının kısıtlaması olmasıdır. Morfizma olmak yerel bir özelliktir: $X$'in, $\varphi$'nin her kümesine kısıtlaması morfizma olan bir açık örtüsü varsa $\varphi$ bir morfizmadır.

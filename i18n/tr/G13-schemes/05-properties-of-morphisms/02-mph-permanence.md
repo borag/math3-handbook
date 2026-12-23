@@ -1,7 +1,7 @@
 ---
 title: "Morfizmaların özellikleri"
 source: content/G13-schemes/05-properties-of-morphisms/02-mph-permanence.md
-source_hash: "6e2e931b"
+source_hash: "f5e2c6ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bir özellik bileşke ve taban değişimi altında korunuyorsa çarpımlar altı
 
 $f : X \to Y$'nin birçok özelliği, $Y$'nin bütün $V$ afin açık kümeleri için $f^{-1}(V)$ kümeleri üzerinde koşullardır. Bunları bir afin örtü üzerinde test etmek istiyoruz. Halkalar için bu, @lem:schm-communication lemmasıdır. Aynı akıl yürütme, açık kümeler üzerindeki bir koşul için de işler.
 
-::: lemma lem:mph-communication (Hedef üzerinde iletişim)
+::: lemma lem:mph-communication (Hedef üzerinde iletişim) {lean="none: the proof is long and is left to a later pass"}
 $Y$ bir şema ve $\mathbf{Q}$, $Y$'nin afin açık kümeleri üzerinde, iki özelliği olan bir koşul olsun.
 
 1. *Aşağı.* $V$, $\mathbf{Q}$'yu sağlıyorsa her $a \in \mathcal{O}_Y(V)$ için $V_a$, $\mathbf{Q}$'yu sağlar.
@@ -64,7 +64,7 @@ Her $\operatorname{Spec} B \to \operatorname{Spec} A$ morfizması afindir, çün
 
 Orijini çıkarılmış düzlemin düzleme içermesi afin değildir. Bütün düzlemin ters görüntüsü orijini çıkarılmış düzlemdir ve bu afin değildir (@prop:aff-punctured).
 
-::: theorem thm:mph-affine-local (Bir afin örtü yeter)
+::: theorem thm:mph-affine-local (Bir afin örtü yeter) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ bir morfizma ve $Y = \bigcup_i V_i$ afin açık kümelerle bir örtü olsun.
 
 1. Bütün $f^{-1}(V_i)$'ler kuazi kompakt ise $f$ kuazi kompakttır. Bütün $f^{-1}(V_i)$'ler kuazi ayrılmış ise $f$ kuazi ayrılmıştır.

@@ -1,7 +1,7 @@
 ---
 title: "Bir Dedekind bölgesi üzerindeki modüller"
 source: content/A7-commutative-algebra/10-valuations-dedekind/07-dede-modules.md
-source_hash: "11d215b9"
+source_hash: "3457fa2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $M$ burulmasız olduğundan yerelleştirmeye giden $M \to K \otimes_R M \cong K^
 Projektif bir modül, serbest bir modülün bir alt modülüdür ve $R$ bir tamlık bölgesidir, dolayısıyla modül burulmasızdır.
 :::
 
+::: lean prop:dede-torsion-free
+:::
+
 ::: proposition prop:dede-sum (İki idealin toplamı)
 $R$'nin sıfırdan farklı $I$ ve $J$ kesirli idealleri için $I \oplus J \cong R \oplus IJ$ olur.
 :::
@@ -28,6 +31,9 @@ $R$'nin sıfırdan farklı $I$ ve $J$ kesirli idealleri için $I \oplus J \cong 
 $J$'yi $R$'nin sıfırdan farklı bir elemanıyla çarpmak iki tarafı da yalnızca izomorfizmalarla değiştirir, bu yüzden $J \subseteq R$ olsun. @prop:dede-crt gereğince sıfırdan farklı öyle bir $\lambda \in I^{-1}$ vardır ki $J$'yi bölen her $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\lambda) = v_{\mathfrak{p}}(I^{-1})$ olur. O zaman $I' = \lambda I$, $R$'nin bir idealidir ve hiçbir asal $I'$ ile $J$'nin ikisini birden bölmez. Demek ki $I' + J = R$ olur.
 $$ I' \oplus J \to R, \qquad (a, b) \mapsto a + b $$
 dönüşümü örtendir ve çekirdeği $\{(c, -c) : c \in I' \cap J\} \cong I' \cap J$'dir. İdealler aralarında asal olduğundan bu, $I'J$'dir. $R$ serbest olduğundan dizi parçalanır ve $I \oplus J \cong I' \oplus J \cong R \oplus I'J \cong R \oplus IJ$ olur.
+:::
+
+::: lean prop:dede-sum
 :::
 
 @fig:dede-steinitz, $P \oplus Q$ durumunu gösterir. $I = J = P$ için $P \oplus P \cong R \oplus P^2 = R \oplus 2R \cong R^2$ buluruz; A6 bunu elle bulmuştu (A6, @thm:proj-ideal-not-free).
@@ -48,6 +54,9 @@ $R$, kesirler cismi $K$ olan bir Dedekind bölgesi olsun.
 1\. madde @prop:dede-sum önermesinin bir durumudur ve @prop:dede-torsion-free önermesinden, rank üzerinde tümevarımla, 2. maddeyi verir.
 
 3\. madde için, $\lambda$ ile çarpma bir $J \cong \lambda J$ izomorfizmasıdır; bu, yönlerden birini verir. Tersine, $M = R^{n-1} \oplus J \subset K^n$ ve $M' = R^{m-1} \oplus J' \subset K^m$ ile $f \colon M \to M'$ bir izomorfizma olsun. Ranklar $n$ ve $m$'dir, dolayısıyla $n = m$ olur. $f$ dönüşümü, matrisi $U$ ve $\det U \ne 0$ olan bir $K$-doğrusal $K^n \to K^n$ izomorfizmasına genişler. $K^n$'nin bir $M$ alt modülü için $D(M)$, $m_i \in M$ sütunlarıyla bütün $\det(m_1, \dots, m_n)$'lerin ürettiği, $K$'nin $R$-alt modülü olsun. $M = R^{n-1} \oplus J$ için $D(M) = J$ olur. Gerçekten, determinantın her teriminin son satırdan tek bir çarpanı vardır ve bu $J$ içindedir, öteki çarpanlar ise $R$ içindedir. Ayrıca $c \in J$ için $\det(e_1, \dots, e_{n-1}, ce_n) = c$ olur. Aynı biçimde $D(M') = J'$ olur. $\det(Um_1, \dots, Um_n) = \det U \cdot \det(m_1, \dots, m_n)$ ve $f(M) = M'$ olduğundan $J' = \det U \cdot J$ buluruz.
+:::
+
+::: lean thm:dede-steinitz
 :::
 
 Demek ki sonlu üreteçli burulmasız bir $M \ne 0$ modülünü, rankı ve $\operatorname{Cl}(R)$ içindeki tek bir sınıf, yani *Steinitz sınıfı* belirler. Modül ancak ve ancak bu sınıf aşikâr ise serbesttir. Bir $n \ge 1$ rankı ile bir sınıftan oluşan her çift ortaya çıkar. Teorem A6'nın sözünü tutar: bir sayı cisminin tam sayılar halkası @prop:dede-closure gereğince bir Dedekind bölgesidir, dolayısıyla @thm:proj-steinitz, $R = \mathcal{O}_L$ durumudur.

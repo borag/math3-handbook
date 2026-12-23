@@ -1,7 +1,7 @@
 ---
 title: "İndirgenemez kök sistemleri"
 source: content/A9-lie-algebras/07-root-systems/08-rsys-irreducible.md
-source_hash: "51548a6a"
+source_hash: "57d6b5e3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $A_1 \times A_1$'in resmi, birbirinden habersiz iki doğrudan oluşur. Öteki ü
 
 ::: definition def:rsys-irreducible (İndirgenemez kök sistemi)
 Bir $\Phi$ kök sistemi, her $\alpha \in \Phi_1$ ve $\beta \in \Phi_2$ için $(\alpha, \beta) = 0$ olan, boş olmayan iki $\Phi_1$ ve $\Phi_2$ alt kümesinin birleşimi değilse ona **indirgenemez kök sistemi** (irreducible root system) denir. Aksi hâlde indirgenebilirdir.
+:::
+
+::: lean def:rsys-irreducible
 :::
 
 $(\alpha, \alpha) \neq 0$ olduğundan böyle iki alt kümenin ortak bir $\alpha$ elemanı yoktur. $E_i$, $\Phi_i$'nin germesi olsun. O zaman $E = E_1 \oplus E_2$'dir ve iki uzay birbirine ortogonaldir. $\Phi_2 \cap E_1$'deki bir kök kendisine ortogonal olurdu, dolayısıyla $\Phi \cap E_1 = \Phi_1$'dir. $\alpha, \beta \in \Phi_1$ için $s_\alpha(\beta)$ kökü $E_1$'dedir, dolayısıyla $\Phi_1$'dedir. Demek ki $\Phi_1$, $E_1$'de bir kök sistemidir ve aynı biçimde $\Phi_2$, $E_2$'de bir kök sistemidir. $\Phi$'ye, $\Phi_1$ ile $\Phi_2$'nin ortogonal birleşimi deriz. Aynı sözcükler ikiden çok parça için de geçerlidir.
@@ -75,6 +78,9 @@ Demek ki $I$ bir idealdir. $\Phi_1$ boş olmadığından $0$ değildir. $\beta \
 *İki küme birbirine ortogonaldir.* $\alpha \in \Phi_I$ ve $\beta \in \Phi_J$ olsun. $L_\alpha \subseteq I$ ve $I$ bir ideal olduğundan $h_\alpha$ eş kökü $[L_\alpha, L_{-\alpha}] \subseteq I$'dadır. Demek ki $[h_\alpha, L_\beta] \subseteq [I, J] = 0$'dır. Ama $h_\alpha$, $L_\beta$ üzerinde $\beta(h_\alpha) = \langle\beta, \alpha\rangle$ olarak etki eder. Demek ki $(\beta, \alpha) = 0$'dır.
 
 *İki küme boş değildir.* $\Phi_I$'nın boş olduğunu varsayın. O zaman $I \subseteq H$'dir ve her $L_\beta$, $J$'nin içindedir. $x \in I$ için, her $\beta \in \Phi$ için $\beta(x)L_\beta = [x, L_\beta] \subseteq [I, J] = 0$ elde ederiz. Kökler $H^*$'ı gerer, dolayısıyla $x = 0$ ve $I = 0$'dır; bu bir çelişkidir. Aynı biçimde $\Phi_J$ boş değildir. Demek ki $\Phi$ indirgenebilirdir.
+:::
+
+::: lean thm:rsys-simple-irreducible
 :::
 
 @eq:rsys-ideal ile verilen ideal, $L_\alpha$ ile birlikte $L_{-\alpha}$ ve $h_\alpha$'yı da içerir, dolayısıyla @thm:rtsp-sl2-of-root teoremindeki $S_\alpha \cong \mathfrak{sl}_2$ cebirinin tamamını içerir. Genel olarak $L$'nin basit idealleri $\Phi$'nin indirgenemez parçalarına karşılık gelir (@exr:rsys-simple-irreducible).

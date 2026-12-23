@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz ve düzenli"
 source: content/G13-schemes/10-smooth-morphisms/07-smo-regular.md
-source_hash: "425aeb2b"
+source_hash: "9f85dab2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Demek ki $\operatorname{Spec} A$, ancak ve ancak $A$ bir düzenli halka ise (@de
 
 $\operatorname{Spec}\mathbb{Z}$, $\mathbb{A}^n_{\mathbb{Z}}$ ve $\mathbb{A}^n_k$ şemaları düzenlidir (@prop:rlr-polynomial). Düzenli, $X$ şemasının bir özelliğidir. Pürüzsüz, bir $X \to S$ morfizmasının bir özelliğidir. Bir cisim üzerinde ikisini, $\operatorname{rk}_x\Omega_{X/k} = \dim_{\kappa(x)}\Omega_{X/k} \otimes \kappa(x)$ sayısıyla, karşılaştırabiliriz.
 
-::: theorem thm:smo-regular (Bir cisim üzerinde pürüzsüz ve düzenli)
+::: theorem thm:smo-regular (Bir cisim üzerinde pürüzsüz ve düzenli) {lean="none: the proof is long and is left to a later pass"}
 $X$, bir $k$ cismi üzerinde yerel olarak sonlu tipli bir şema ve $x \in X$ olsun.
 
 1. Şu geçerlidir:

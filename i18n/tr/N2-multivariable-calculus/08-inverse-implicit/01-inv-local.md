@@ -1,7 +1,7 @@
 ---
 title: Yerel tersinirlik
 source: content/N2-multivariable-calculus/08-inverse-implicit/01-inv-local.md
-source_hash: "552278a4"
+source_hash: "28d9c31c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Türevlenebilir bir dönüşümün tersi türevlenebilir olmak zorunda değildir
 $V$ ve $W$, $\mathbb{R}^n$'nin açık kümeleri olsun. Bir $\mathbf{f} \colon V \to W$ dönüşümü birebir örtense, $C^1$ sınıfındaysa ve $\mathbf{f}^{-1} \colon W \to V$ ters dönüşümü de $C^1$ sınıfındaysa, $\mathbf{f}$'ye $V$'nin $W$ üzerine bir difeomorfizması denir.
 
 $U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{f} \colon U \to \mathbb{R}^n$ $C^1$ sınıfında olsun ve $\mathbf{a} \in U$ olsun. $\mathbf{a} \in V$ ve $\mathbf{f}(\mathbf{a}) \in W$ olacak biçimde $V \subseteq U$ ve $W$ açık kümeleri varsa ve $\mathbf{f}$'nin $V$'ye kısıtlaması $V$'nin $W$ üzerine bir difeomorfizması ise, $\mathbf{f}$ dönüşümü $\mathbf{a}$ noktasında bir **yerel difeomorfizma**dır (local diffeomorphism).
+:::
+
+::: lean def:local-diffeomorphism
 :::
 
 $\mathbf{f}$'nin $V$'ye kısıtlamasının tersi, $\mathbf{f}$'nin $\mathbf{a}$ yakınındaki bir yerel tersidir. $\mathbb{R}^n$'nin tersinir bir afin dönüşümü, $\mathbb{R}^n$'nin kendi üzerine bir difeomorfizmasıdır, çünkü hem dönüşümün hem de tersinin Jacobi matrisleri sabittir. $x^3$ fonksiyonu $C^1$ sınıfında birebir örten bir dönüşümdür ama $\mathbb{R}$'nin kendi üzerine bir difeomorfizması değildir ve $0$'da yerel difeomorfizma da değildir.

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/16-differential-forms/exercises.md
-source_hash: "3f229505"
+source_hash: "a4f98ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -111,6 +111,9 @@ Mathlib'de gerçek bir normlu $E$ uzayı üzerinde bir $k$-form, her noktada $k$
 
 1. Lean'de şunu yazın: $E$ üzerindeki $C^\infty$ sınıfından her 1-form `ω` için `extDeriv (extDeriv ω) = 0`. Bunu `extDeriv_extDeriv` ile ispatlayın.
 2. $E = \mathbb{R}^3$ için bu ifade, Bölüm 15'teki hangi özdeşliktir?
+:::
+
+::: lean exr:df-lean
 :::
 
 ::: exercise exr:df-poincare-k {level=4 source=spivak1965}

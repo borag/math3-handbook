@@ -1,7 +1,7 @@
 ---
 title: Homojen koordinatlar
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "1401dfc0"
+source_hash: "e1ab46be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Bu koşul simetriktir: $\mathbf{P}^2(F)$'nin doğruları, $F^3$'ün dual uzayın
 
 A1'deki vektörel çarpım (@def:cross-product) her cisim üzerinde aynı formülle tanımlanır. @prop:cross-rules içindeki kuralları polinom özdeşlikleridir, bu yüzden her cisim üzerinde geçerlidir. Özellikle $u \cdot (u \times v) = v \cdot (u \times v) = 0$ olur; $u \times v = 0$ eşitliği ise ancak ve ancak $u$ ile $v$ doğrusal bağımlı ise geçerlidir. İkinci olgu her cisim üzerinde geçerlidir. $u \ne 0$ ise, örneğin $u_1 \ne 0$ ve $u \times v = 0$ ise, üç $u_i v_j = u_j v_i$ denklemi gereğince $v = (v_1 / u_1) u$ olur.
 
-::: theorem thm:rpp-join-meet (Birleştirme ve kesişme)
+::: theorem thm:rpp-join-meet (Birleştirme ve kesişme) {lean="none: this library has not stated it yet"}
 $P = [u]$ ve $Q = [v]$, $\mathbf{P}^2(F)$'nin farklı noktaları olsun. $P$ ve $Q$'dan geçen doğru $[u \times v]$'dir. Aynı biçimde, farklı iki $[l]$ ve $[m]$ doğrusunun ortak noktası $[l \times m]$'dir.
 :::
 
@@ -34,7 +34,7 @@ $P \ne Q$ olduğundan $u$ ve $v$ doğrusal bağımsızdır, dolayısıyla $u \ti
 $[1 : 0 : 1]$ ve $[0 : 1 : 1]$ noktalarından geçen doğru $[1 : 0 : 1] \times [0 : 1 : 1] = [-1 : -1 : 1]$, yani $x + y = z$ doğrusudur. $z = 1$ haritasında bu doğru $x + y = 1$'dir. $y = 0$ ve $y = z$ doğruları, yani $[0 : 1 : 0]$ ve $[0 : 1 : -1]$, $[0 : 1 : 0] \times [0 : 1 : -1] = [-1 : 0 : 0] = [1 : 0 : 0]$ noktasında kesişir. Bu iki doğru haritada paraleldir ve yatay doğruların sonsuzdaki noktasında kesişir.
 :::
 
-::: theorem thm:rpp-collinear-det (Doğrusal noktalar)
+::: theorem thm:rpp-collinear-det (Doğrusal noktalar) {lean="none: this library has not stated it yet"}
 $\mathbf{P}^2(F)$'nin $[u]$, $[v]$, $[w]$ noktaları ancak ve ancak satırları $u$, $v$, $w$ olan [[determinant]] $0$ ise aynı doğru üzerindedir. Dual olarak, $[l]$, $[m]$, $[n]$ doğruları ancak ve ancak satırları $l$, $m$, $n$ olan determinant $0$ ise aynı noktadan geçer.
 :::
 

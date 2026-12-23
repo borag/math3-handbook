@@ -1,7 +1,7 @@
 ---
 title: "Dereceli bir halkanın Proj'u"
 source: content/G13-schemes/07-proj/02-prj-proj.md
-source_hash: "3ee740e7"
+source_hash: "7ed7c1e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ $f \in S_0$ olsun. O zaman $D_+(f)$ açık bir kümedir, ama genelde $\operatorn
 
 ## Yine projektif uzay
 
-::: proposition prop:prj-projective-space (Projektif uzay bir Proj'dur)
+::: proposition prop:prj-projective-space (Projektif uzay bir Proj'dur) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $A$ bir halka ve $n \ge 0$ olsun ve bütün $x_i$'ler $1$ derecesinde olmak üzere $S_\bullet = A[x_0, \dots, x_n]$ olsun. O zaman $\operatorname{Proj} S_\bullet$, @def:schm-projective-space tanımının $\mathbb{P}^n_A$ şemasıdır ve $D_+(x_i)$, $U_i$ parçasıdır.
 :::
 
@@ -77,7 +77,7 @@ Bütün $x_i$'leri içeren bir asal $S_+$'yı içerir. Demek ki $D_+(x_i)$ küme
 
 ## Ayrılmıştır; peki ne zaman kuazi kompakttır
 
-::: lemma lem:prj-radical (Boş bir kapalı küme)
+::: lemma lem:prj-radical (Boş bir kapalı küme) {lean="none: the proof is long and is left to a later pass"}
 $I$, $S_\bullet$'nin bir homojen ideali ve $g$, pozitif dereceli bir homojen eleman olsun. $V_+(I) \subseteq V_+(g)$, ancak ve ancak bir $N \ge 1$ için $g^N \in I$ ise geçerlidir.
 :::
 

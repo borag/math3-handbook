@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyonlar vardır"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/07-hodg-functions.md
-source_hash: "6caa8962"
+source_hash: "58b0e1b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Demek ki kompakt bir Riemann yüzeyinin, denklemlerle verilen bir eğri kadar ç
 
 ::: definition def:hodg-energy (Dirichlet enerjisi)
 $u$, $\bar{\mathbb{D}}$ üzerinde pürüzsüz gerçek bir fonksiyon, yani daha büyük bir disk üzerindeki pürüzsüz bir fonksiyonun kısıtlaması olsun. Onun *enerjisi* $E(u) = \int_{\mathbb{D}} (u_x^2 + u_y^2) \, dx \, dy = \int_{\mathbb{D}} du \wedge \star du$'dur.
+:::
+
+::: lean def:hodg-energy
 :::
 
 Enerji, biholomorf bir koordinat değişikliğinde değişmez, çünkü $\star$ değişmez. $E(u)$ sayısı $E$ uzayıyla karıştırılmamalıdır.

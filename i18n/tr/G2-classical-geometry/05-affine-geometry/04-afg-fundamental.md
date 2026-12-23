@@ -1,14 +1,14 @@
 ---
 title: Temel teorem
 source: content/G2-classical-geometry/05-affine-geometry/04-afg-fundamental.md
-source_hash: "aae188ca"
+source_hash: "87765198"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir afin birebir örten dönüşüm doğruları doğruların üzerine taşır. $\mathbb{R}$ üzerinde, boyut en az $2$ ise bunun karşıtı da doğrudur.
 
-::: theorem thm:afg-fundamental (Afin geometrinin temel teoremi)
+::: theorem thm:afg-fundamental (Afin geometrinin temel teoremi) {lean="none: the proof is long and is left to a later pass"}
 $n \ge 2$ olsun ve $f \colon \mathbb{R}^n \to \mathbb{R}^n$, her doğruyu bir doğrunun üzerine taşıyan birebir örten bir dönüşüm olsun. O zaman $f$ afindir.
 :::
 

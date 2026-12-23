@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "f18ca31c"
+source_hash: "9a0ee554"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Kitabı sırayla okuyabilirsiniz. Aşağıdaki yollar daha kısadır ve her biri
 
 - Her okur için çekirdek: Bölüm 1-6.
 - Dönüm noktasına ve A11 Cebirsel Gruplar ile A19 Sadak Temsilleri'ne giden yol: çekirdek, sonra Bölüm 7, 8 ve 9. Kısım 9.7, üreteçleri ve bağıntıları olan bir Lie cebirinin ne olduğunu ifade eder; Kısım 10.6 bunun ardındaki serbest Lie cebirini kurar.
-- G12 Lie Grupları'na giden yol: çekirdek, sonra Bölüm 7, 8, 10, 11 ve 12. Kısım 12.7, Bölüm 9'daki beş istisnai tipi ve onların basit köklerinin numaralanmasını kullanır. Bölüm 9'un ilk resmi ikisini de gösterir.
+- G12 Lie Grupları'na giden yol: çekirdek, sonra Bölüm 7-12. G12, kompakt grupları sınıflandırmak için Bölüm 9'daki bütün tiplerin listesini kullanır.
 - A20 Kac-Moody Cebirleri, F25 Tensör Kategorileri, A28 Tensör Rankı ve C14 Kuantum Mekaniği'ne giden yol: sırayla Bölüm 1-12.
 - Önce $\mathfrak{sl}_2$'nin teorisini isteyen bir okurun yolu: Bölüm 1 ve 2, sonra $\mathfrak{sl}_2$'nin evrensel zarf cebiri hakkındaki Kısım 10.1-10.5.
 - Bir dönemlik bir ders: Bölüm 1-7.

@@ -1,7 +1,7 @@
 ---
 title: Çemberin uzunluğu
 source: content/N2-multivariable-calculus/03-curves/06-cur-circle.md
-source_hash: "61773cba"
+source_hash: "78f9f3c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $0 \le \theta \le 2\pi$ için, $(1, 0)$ noktasından $(\cos\theta, \sin\theta)$ 
 
 ::: proof
 @thm:sin-cos-derivatives gereğince hız vektörü $\mathbf{c}'(t) = (-\sin t, \cos t)$'dir ve @prop:sin-sq-add-cos-sq gereğince normu $\sqrt{\sin^2 t + \cos^2 t} = 1$'dir. Eğri $C^1$ sınıfındadır, bu yüzden @thm:arc-length-integral uzunluğu $\int_0^\theta 1 \, dt = \theta$ olarak verir. @prop:elem-circle gereğince $[0, 2\pi)$ üzerindeki $t \mapsto \mathbf{c}(t)$ dönüşümü birim çemberin her noktasından tek bir kez geçer. Bu yüzden $\theta = 2\pi$ için eğri çemberi bir kez dolaşır ve uzunluğu olan $2\pi$, çemberin çevresidir.
+:::
+
+::: lean prop:circle-arc-length
 :::
 
 Demek ki $(\cos t, \sin t)$ eğrisi zaten birim hızlıdır: $t$ parametresi, $(1, 0)$ noktasından itibaren yay uzunluğudur. @prop:elem-circle içindeki $t$ sayısı, okuldaki anlamıyla radyan cinsinden açıdır. Bu sayı, @fig:cur-circle-arc içindeki (a) resminde görüldüğü gibi, açının birim çemberden kestiği yayın uzunluğudur. Yarıçapı $r$ olan $(r\cos t, r\sin t)$ çemberinin hızı $r$'dir. Bu yüzden $\theta$ açısına karşılık gelen yayının uzunluğu $r\theta$'dır ve çevresi $2\pi r$'dir. Çevrenin çapa oranı her çember için $\pi$'dir.

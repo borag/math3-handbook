@@ -1,7 +1,7 @@
 ---
 title: "Kesişim sayısı"
 source: content/G7-algebraic-varieties/07-bezout-theorem/02-bzt-number.md
-source_hash: "450f503c"
+source_hash: "4a2fa237"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ ideali $L$'ye bağlı değildir.
 $F$ ve $G$, $k[x, y, z]$ içinde sıfırdan farklı formlar ve $p \in \mathbb{P}^2$ olsun. Katlı çarpanlara ve ortak çarpanlara izin verilir. $F$ ve $G$ için $p$'deki **iki düzlem eğrisinin kesişim sayısı** (intersection number of two plane curves) şudur:
 $$ i_p(F, G) = \dim_k \mathcal{O}_p/(F, G)_p , $$
 bu, $\ge 0$ olan bir tam sayı ya da $\infty$'dur. Sıfırdan farklı $f, g \in k[x, y]$ polinomları ve $p \in \mathbb{A}^2$ için $i_p(f, g) = \dim_k \mathcal{O}_{\mathbb{A}^2, p}/(f, g)$ koyarız.
+:::
+
+::: lean def:bzt-number
 :::
 
 İki biçim uyuşur. $p = [a : b : 1]$ ise $L = z$ alın. O zaman $\mathcal{O}_p$, $k[x, y]$'nin $(a, b)$'ye ait maksimal idealdeki yerelleştirmesidir (@prop:mrat-local-ring) ve $F/z^d$, $f = F(x, y, 1)$ homojenlikten çıkarılmış hâlidir. Demek ki $i_p(F, G) = i_{(a, b)}(f, g)$'dir ve aynısı öteki afin parçalarda da geçerlidir. $\mathbb{P}^2$'nin bir $T$ koordinat değişikliği bir $\mathcal{O}_{T(p)} \to \mathcal{O}_p$, $u \mapsto u \circ T$ izomorfizması verir. Bu, $(F, G)_{T(p)}$'yi $(F \circ T, G \circ T)_p$'ye taşır. Demek ki sayı koordinatlara bağlı değildir.

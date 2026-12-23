@@ -1,7 +1,7 @@
 ---
 title: "Makineyle görüntüler ve Zariski ana teoremi"
 source: content/G13-schemes/05-properties-of-morphisms/09-mph-computing.md
-source_hash: "8e2f0277"
+source_hash: "f375d849"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir $k$ cismi üzerinde sonlu tipli afin şemaların bir morfizması bir izdüş
 
 Yok etme, görüntünün kapanışını bulur ve kapanışın hangi noktalarına ulaşıldığını açık bırakır. [[groebner-basis|Gröbner tabanının]] baş katsayıları daha fazlasını söyler. Bir $x_i$ içeren bir $g \in k[x, y]$ polinomu için $c_g \in k[y]$, $x$'teki en büyük tek terimlinin katsayısı olsun.
 
-::: proposition prop:mph-image-step (Baş katsayılar ve görüntü)
+::: proposition prop:mph-image-step (Baş katsayılar ve görüntü) {lean="none: the proof is long and is left to a later pass"}
 $I \ne (1)$, $k[x, y]$'nin bir ideali ve $G$, onun $x_1 > \dots > x_n > y_1 > \dots > y_m$ ile sözlük sıralamasındaki indirgenmiş Gröbner tabanı olsun. $G' = G \cap k[y]$, $J = (G') \subseteq k[y]$ ve $h$, $g \in G \setminus G'$ için $c_g$'lerin çarpımı olsun. O zaman
 $$ V(J) \cap D(h) \subseteq \pi(V(I)) \subseteq V(J) . $$ {#eq:mph-image-step}
 Hiçbir $c_g$, $I$'da değildir.
@@ -84,7 +84,7 @@ Bu, $N_i$ için çözülmüş @eq:mph-count formülüdür. $\mathbb{F}_2$ üzeri
 
 Doğru üzerindeki hiperbol kuazi sonludur ve sonlu değildir. Ama sonlu bir morfizmanın, doğrunun birim morfizmasının, bir açık parçasıdır. Her kuazi sonlu morfizma bu türden midir? Cevap, Zariski'nin bir teoreminin genel bir biçimidir. $f$'nin *ayrılmış* olmasını gerektirir. Bölüm 6 bu sözcüğü tanımlar. İki orijinli doğru gibi şemaları dışlar.
 
-::: theorem thm:mph-zariski (Zariski ana teoremi)
+::: theorem thm:mph-zariski (Zariski ana teoremi) {lean="none: Mathlib has Zariski's main theorem in a local form, but not the factorization into an open immersion and a finite morphism"}
 $Y$ bir Noether şeması ve $f : X \to Y$ ayrılmış bir kuazi sonlu morfizma olsun. O zaman $f = g \circ j$ olan bir $j : X \to \overline{X}$ açık daldırması ve bir $g : \overline{X} \to Y$ sonlu morfizması vardır.
 :::
 

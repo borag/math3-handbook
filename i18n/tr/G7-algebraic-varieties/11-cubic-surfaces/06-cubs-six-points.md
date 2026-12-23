@@ -1,7 +1,7 @@
 ---
 title: "Düzlemin altı noktası"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/06-cubs-six-points.md
-source_hash: "96da164a"
+source_hash: "18af780c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $q_i$'lerden farklı $q$ noktalarında $T \to U$ dönüşümü, tersi $q \mapsto
 
 ::: definition def:cubs-general (Genel konumda altı nokta)
 $\mathbb{P}^2$'nin altı farklı noktasının hiçbir üçü bir doğru üzerinde değilse ve altısı birden bir konik üzerinde değilse, bu altı noktaya **kübikler için genel konumda noktalar** (points in general position for cubics) deriz.
+:::
+
+::: lean def:cubs-general
 :::
 
 @fig:cubs-six-points bir örnek gösterir. $u_0, u_1, u_2$'deki kübik formların $10$ katsayısı vardır. Her nokta tek bir doğrusal koşul verir.

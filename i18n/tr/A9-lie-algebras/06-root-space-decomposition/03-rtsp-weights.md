@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve ağırlık uzayları"
 source: content/A9-lie-algebras/06-root-space-decomposition/03-rtsp-weights.md
-source_hash: "21ebb3d8"
+source_hash: "8c2bb08d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,8 +16,14 @@ $$ V_\mu = \{v \in V : h v = \mu(h)v \ \text{ şunların her biri için: } h \in
 $V_\mu \neq 0$ olduğunda $\mu$ fonksiyonuna $V$'nin, yani bu **modülün ağırlığı** (weight of a module) denir; ağırlık $H$'ye göredir.
 :::
 
+::: lean def:rtsp-weight
+:::
+
 ::: definition def:rtsp-weight-space (Ağırlık uzayları)
 $\mu$, $V$'nin $H$'ye göre bir ağırlığı ise $V_\mu$'ye $\mu$'nün **ağırlık uzayı** (weight space) denir. $\dim V_\mu$ sayısı $\mu$ ağırlığının katlılığıdır.
+:::
+
+::: lean def:rtsp-weight-space
 :::
 
 Demek ki bir ağırlık, bütün $h \in H$'lerin ortak bir özvektör üzerindeki özdeğerlerini kaydeder. $L = \mathfrak{sl}_2$ ve $H = \mathbb{C}h$ için bir $\mu$ fonksiyonu $\mu(h)$ sayısından bilinir ve $V_\mu$, $h$'nin bu sayı için özuzayıdır. Bu, @def:sltw-weight tanımındaki ağırlık uzayıdır.
@@ -65,6 +71,9 @@ $\alpha \neq 0$ ve $x \in L_\alpha$ ise $x$, $V$ üzerinde nilpotent bir operat�
 $x \in L_\alpha$, $v \in V_\mu$ ve $h \in H$ olsun. O zaman $h(xv) = [h, x]v + x(hv) = \alpha(h)xv + \mu(h)xv = (\mu + \alpha)(h)\,xv$'dir. Demek ki $xv \in V_{\mu + \alpha}$'dır. İkinci kapsama, birincinin adjoint modül için olanıdır.
 
 $\alpha \neq 0$ olsun. Tümevarımla $x^kV_\mu \subseteq V_{\mu + k\alpha}$'dır. $\mu, \mu + \alpha, \mu + 2\alpha, \dots$ fonksiyonlarının hepsi birbirinden farklıdır ve $V$'nin sonlu sayıda ağırlığı vardır. Demek ki büyük $k$ için $x^kV_\mu = 0$'dır. Aynı $k$ bütün $\mu$ ağırlıkları için iş görür ve $V$, ağırlık uzaylarının toplamıdır. Demek ki $V$ üzerinde $x^k = 0$'dır.
+:::
+
+::: lean prop:rtsp-additive
 :::
 
 @fig:rtsp-additivity içindeki resim birinci kapsamayı $\mathbb{C}^3 \otimes \mathbb{C}^3$ üzerinde $\alpha = \varepsilon_1 - \varepsilon_2$ için gösterir. $L_\alpha$ uzayı $E_{12}$'nin gerdiği doğrudur ve $E_{12}$, $e_2 \otimes e_2$'yi ağırlığı $2\varepsilon_2 + \alpha = \varepsilon_1 + \varepsilon_2$ olan $e_1 \otimes e_2 + e_2 \otimes e_1$'e götürür.
@@ -137,6 +146,9 @@ Demek ki $(\alpha + \beta)(h)\,\kappa(x, y) = 0$ ve $\kappa(x, y) = 0$'dır.
 2. $x \in L_\alpha$, her $y \in L_{-\alpha}$ için $\kappa(x, y) = 0$ olacak biçimde olsun. 1. maddeye göre her $\beta \neq -\alpha$ için $\kappa(x, L_\beta) = 0$'dır. $L$, ağırlık uzaylarının toplamı olduğundan $\kappa(x, L) = 0$'dır. Yarı basit bir cebirin Killing formu dejenere değildir (@thm:kill-cartan-semisimple), dolayısıyla $x = 0$'dır. Bu, $x \mapsto \kappa(x, \,\cdot\,)$'nin birebir bir $L_\alpha \to (L_{-\alpha})^*$ dönüşümü olduğunu ve $\dim L_\alpha \leq \dim L_{-\alpha}$ olduğunu gösterir. Aynı akıl yürütme $-\alpha$ için öteki eşitsizliği verir.
 
 3. Bu, $\alpha = 0$ için 2. maddedir.
+:::
+
+::: lean prop:rtsp-orthogonality
 :::
 
 ::: check chk:rtsp-weights

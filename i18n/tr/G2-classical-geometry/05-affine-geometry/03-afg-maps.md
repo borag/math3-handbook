@@ -1,7 +1,7 @@
 ---
 title: Afin dönüşümler
 source: content/G2-classical-geometry/05-affine-geometry/03-afg-maps.md
-source_hash: "ad38d16b"
+source_hash: "e455bc45"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Tersine, $f$ afin bileşimleri korusun. Bir $O$ noktası seçin ve $L(v) = f(O +
 
 Demek ki bir afin dönüşüm bir doğruyu bir doğruya ya da bir noktaya gönderir, orta noktaları ve barisentrik koordinatları korur, $P + W$ kümesini $f(P) + L(W)$ kümesine gönderir. Bu da paralel alt uzayları paralel tutar.
 
-::: theorem thm:afg-maps-basis (Afin dönüşümler ve tabanlar)
+::: theorem thm:afg-maps-basis (Afin dönüşümler ve tabanlar) {lean="none: this library has not stated it yet"}
 $P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun ve $Q_0, \dots, Q_n$, $\mathcal{B}$'nin noktaları olsun. Öyle tek bir $f$ afin dönüşümü vardır ki her $i$ için $f(P_i) = Q_i$ olur. Bu dönüşüm, barisentrik koordinatları $(\lambda_0, \dots, \lambda_n)$ olan noktayı $\lambda_0 Q_0 + \dots + \lambda_n Q_n$ noktasına gönderir. $\mathcal{B}$'nin boyutu $n$ ise $f$, ancak ve ancak $Q_0, \dots, Q_n$ listesi $\mathcal{B}$'nin bir afin tabanı ise birebir örtendir.
 :::
 
@@ -60,7 +60,7 @@ $M(Nx + s) + t = MNx + (Ms + t)$ kuralı şu çarpımı verir:
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 Bu, @prop:affine-matrix içindeki blok matrislerin çarpımıdır.
 
-::: proposition prop:afg-semidirect (Afin grup bir yarı direkt çarpımdır)
+::: proposition prop:afg-semidirect (Afin grup bir yarı direkt çarpımdır) {lean="none: this library has not stated it yet"}
 $T = \{ (I, t) \}$ ötelemeleri, $\mathrm{AGL}_n(F)$'nin $F^n$ toplamsal grubuna izomorf bir normal alt grubunu oluşturur. $0$'ı sabit tutan $H = \{ (M, 0) \}$ dönüşümleri $\mathrm{GL}_n(F)$'ye izomorf bir alt grup oluşturur. Böylece şu izomorfizma vardır:
 $$ \mathrm{AGL}_n(F) \cong F^n \rtimes \mathrm{GL}_n(F) , $$
 burada $M \in \mathrm{GL}_n(F)$, $F^n$ üzerinde $t \mapsto Mt$ ile etki eder.

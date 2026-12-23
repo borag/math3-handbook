@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz projektif düzlem eğrileri"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/07-rsurf-projective-curves.md
-source_hash: "b4c02682"
+source_hash: "b50d6786"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ x F_x + y F_y + z F_z = d \, F . $$ {#eq:rsurf-euler}
 
 ::: definition def:rsurf-projective-curve (Pürüzsüz projektif düzlem eğrisi)
 $F(x, y, z)$, derecesi $d \ge 1$ olan homojen bir polinom ve $C$, onun $\mathbb{P}^2$ içindeki sıfır kümesi olsun. $F_x$, $F_y$ ve $F_z$'nin $\mathbb{C}^3 \setminus \{ 0 \}$ içinde ortak sıfırı yoksa $C$ kümesine **pürüzsüz projektif düzlem eğrisi** (smooth projective plane curve) denir.
+:::
+
+::: lean def:rsurf-projective-curve
 :::
 
 @eq:rsurf-euler gereğince üç kısmi türevin ortak bir sıfırı $F$'nin de bir sıfırıdır. Demek ki koşul, $C$'nin tekil noktası olmadığını söyler.
@@ -50,6 +53,9 @@ $$ F_x = 3 x^2 y + z^3 , \qquad F_y = x^3 + 3 y^2 z , \qquad F_z = y^3 + 3 z^2 x
 $(x, y, z)$ ortak bir sıfır olsun. $x = 0$ ise $F_x = z^3$, $z = 0$ verir, sonra $F_z = y^3$, $y = 0$ verir. Denklemler $x \mapsto y \mapsto z \mapsto x$ devirli kaydırması altında değişmez, bu yüzden $y = 0$ ya da $z = 0$ aynı biçimde $0$'a götürür. $xyz \neq 0$ ise $z^3 = -3 x^2 y$, $x^3 = -3 y^2 z$ ve $y^3 = -3 z^2 x$ olur. Çarpınca $(xyz)^3 = -27 (xyz)^3$, dolayısıyla $28 (xyz)^3 = 0$ çıkar; bu bir çelişkidir.
 :::
 
+::: lean prop:rsurf-fermat-klein-smooth
+:::
+
 $p$ elemanlı $\mathbb{F}_p$ cismi üzerinde aynı ispat $28 \neq 0$ iken, yani $p \neq 2, 7$ için işler. $p = 7$ için bozulur ve Klein kuartiğinin $\mathbb{F}_7$ üzerinde $(1 : 2 : 4)$ tekil noktası vardır: orada $F = 98$, $F_x = 70$, $F_y = 49$ ve $F_z = 56$ olur ve hepsi $7$'ye bölünür. $\mathbb{P}^2(\mathbb{F}_p)$'nin $p^2 + p + 1$ noktası olduğundan bir bilgisayar böyle noktaları arayarak bulur.
 
 ::: algorithm alg:rsurf-singular (Sonlu bir cisim üzerinde noktalar ve tekil noktalar)
@@ -58,6 +64,9 @@ $p$ elemanlı $\mathbb{F}_p$ cismi üzerinde aynı ispat $28 \neq 0$ iken, yani 
 3. Her nokta için $F$, $F_x$, $F_y$ ve $F_z$'yi $p$ modülünde hesaplayın.
 4. $F = 0$ olan noktaları ve bunların arasında üç kısmi türevin sıfır olduğu noktaları saklayın.
 5. $C$'nin $\mathbb{F}_p$ üzerindeki noktalarının sayısını ve tekil noktaların listesini döndürün.
+:::
+
+::: lean alg:rsurf-singular
 :::
 
 Go paketi `continuation`, @alg:rsurf-singular algoritmasını uygular. Klein kuartiği için $\mathbb{F}_2$, $\mathbb{F}_3$, $\mathbb{F}_5$ ve $\mathbb{F}_7$ üzerinde sırasıyla $3$, $4$, $6$ ve $8$ nokta bulur. $\mathbb{F}_2$, $\mathbb{F}_3$ ve $\mathbb{F}_5$ üzerinde hiç tekil nokta, $\mathbb{F}_7$ üzerinde ise yalnız bir tekil nokta, $(1 : 2 : 4)$ bulur. @fig:rsurf-fermat ve @fig:rsurf-klein, eğrilerin $z = 1$ haritasındaki gerçek noktalarını gösterir.

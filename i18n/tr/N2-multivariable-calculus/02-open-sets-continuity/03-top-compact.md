@@ -1,7 +1,7 @@
 ---
 title: Kompakt kümeler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/03-top-compact.md
-source_hash: "d970995a"
+source_hash: "924b474e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Yalnızca N1'deki teoremi kullanan ikinci bir ispat da vardır. $x_{k,1}$ ilk ko
 $K \subseteq \mathbb{R}^n$ kümesinin noktalarından oluşan her dizinin, $K$'nın bir noktasına yakınsayan bir alt dizisi varsa $K$ kümesine **kompakt** (compact) denir.
 :::
 
+::: lean def:compact-rn
+:::
+
 ::: theorem thm:heine-borel (Heine-Borel teoremi)
 Bir $K \subseteq \mathbb{R}^n$ kümesi ancak ve ancak kapalı ve sınırlı ise kompakttır.
 :::
@@ -43,6 +46,9 @@ Bir $K \subseteq \mathbb{R}^n$ kümesi ancak ve ancak kapalı ve sınırlı ise 
 $K$ kapalı ve sınırlı olsun ve $(\mathbf{x}_k)$, $K$ içinde bir dizi olsun. Dizi sınırlıdır, bu yüzden @thm:bolzano-weierstrass-rn gereğince bir $\mathbf{a}$ noktasına yakınsayan bir alt dizisi vardır. Terimler kapalı $K$ kümesinin içindedir, dolayısıyla @prop:top-closed-sequences gereğince $\mathbf{a} \in K$ olur. Böylece $K$ kompakttır.
 
 Tersine, $K$ kompakt olsun. $K$ sınırlı olmasaydı, $\lVert \mathbf{x}_k \rVert > k$ olacak biçimde $\mathbf{x}_k \in K$ noktaları bulunurdu. O zaman her alt dizi sınırsız olurdu, oysa yakınsak bir dizi sınırlıdır (@prop:convergent-bounded önermesinin ispatı normla da işler). Yani hiçbir alt dizi yakınsamaz ve bu bir çelişkidir. $K$ kapalı olmasaydı, @prop:top-closed-sequences gereğince $K$ içinde, $K$'da olmayan bir $\mathbf{a}$ noktasına yakınsayan bir dizi bulunurdu. Bu dizinin her alt dizisi de $\mathbf{a}$'ya yakınsar, bu yüzden hiçbiri $K$'nın bir noktasına yakınsamaz ve bu da yine bir çelişkidir.
+:::
+
+::: lean thm:heine-borel
 :::
 
 ::: example ex:top-compact-sets (Kompakt kümeler ve kompakt olmayan kümeler)

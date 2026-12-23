@@ -1,7 +1,7 @@
 ---
 title: "Büküm noktaları ve Hesse eğrisi"
 source: content/G7-algebraic-varieties/06-plane-curves/06-pcrv-hessian.md
-source_hash: "a04868f5"
+source_hash: "55533963"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ H(F) = \left( \frac{\partial^2 F}{\partial x_i\,\partial x_j} \right)_{1 \le 
 
 ::: definition def:pcrv-hessian (Hesse eğrisi)
 $F$, derecesi $d \ge 2$ olan bir eğri olsun. $h_F$ polinomu $0$ ya da derecesi $3(d - 2)$ olan bir formdur. Sabit değilse $F$'nin **Hesse eğrisi**ni (Hessian curve) tanımlar.
+:::
+
+::: lean def:pcrv-hessian
 :::
 
 Bir $A$ koordinat değişikliğinde zincir kuralı $H(F \circ A) = A^{\mathsf{T}}\,(H(F) \circ A)\,A$ verir. Demek ki

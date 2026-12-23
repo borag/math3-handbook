@@ -1,7 +1,7 @@
 ---
 title: Dış türev
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "59f8e2e6"
+source_hash: "bcc2db55"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $\omega = \sum_I a_I \, dx_I$, $U$ üzerinde $C^1$ sınıfından bir $k$-form olsun. Şu $(k + 1)$-forma $\omega$'nın **dış türev**i (exterior derivative) denir:
 $$ d\omega = \sum_I da_I \wedge dx_I = \sum_I \sum_{j=1}^{n} \frac{\partial a_I}{\partial x_j} \, dx_j \wedge dx_I . $$ {#eq:df-d}
 $k = 0$ için bu, $df$ diferansiyelidir.
+:::
+
+::: lean def:exterior-derivative
 :::
 
 Yani katsayıların türevini alırız ve her $dx_I$'yı olduğu gibi bırakırız. Kural, $dx_I$'nın çarpanları artan sırada olmadığında da geçerlidir, çünkü onları sıralamak $dx_I$'yı ve $d(a_I \, dx_I)$'yı aynı işaretle değiştirir. İfadeleri kısa tutmak için, bundan sonra bu bölümdeki formlar ve dönüşümler, bir sınıf belirtmediğimizde, pürüzsüz, yani $C^\infty$ sınıfındandır.
@@ -62,8 +65,14 @@ $l = j$ olan terimler 0'dır, çünkü $dx_j \wedge dx_j = 0$. $l \ne j$ için $
 $U$ üzerinde $d\omega = 0$ olan bir $k$-form $\omega$'ya **kapalı form** (closed form) denir.
 :::
 
+::: lean def:closed-form
+:::
+
 ::: definition def:exact-form (Tam form)
 $k \ge 1$ olsun. $U$ üzerinde $d\eta = \omega$ olan bir $(k - 1)$-form $\eta$ varsa, $U$ üzerindeki $\omega$ $k$-formuna **tam form** (exact form) denir.
+:::
+
+::: lean def:exact-form
 :::
 
 @thm:d-squared-zero gereğince her tam form kapalıdır: $\omega = d\eta$ ise $d\omega = d(d\eta) = 0$ olur. Bir 1-form $\omega = \sum_i a_i \, dx_i$ için @eq:df-d şunu verir:

@@ -1,7 +1,7 @@
 ---
 title: "Klasik cebirler"
 source: content/A9-lie-algebras/01-lie-algebras/03-lalg-classical.md
-source_hash: "636eaf58"
+source_hash: "fc0183fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $V$, $k$ üzerinde boyutu $n$ olan bir vektör uzayı olsun.
 1. $V \to V$ doğrusal dönüşümlerinin, $[x, y] = xy - yx$ paranteziyle birlikte $\mathfrak{gl}(V)$ uzayına **genel doğrusal Lie cebiri** (general linear Lie algebra) denir. Matris biçimi, aynı parantezle birlikte $k$ üzerindeki $n \times n$ matrislerden oluşan $\mathfrak{gl}_n$'dir.
 2. $\operatorname{tr} x = 0$ olan $x \in \mathfrak{gl}_n$ elemanlarının $\mathfrak{sl}_n$ uzayına **özel doğrusal Lie cebiri** (special linear Lie algebra) denir.
 3. $\beta$, $V$ üzerinde dejenere olmayan bir çift doğrusal form olsun. $\beta$ simetrik ise, bütün $v, w \in V$ için $\beta(xv, w) + \beta(v, xw) = 0$ olan $x \in \mathfrak{gl}(V)$ elemanlarının $\mathfrak{so}(V, \beta)$ uzayına **ortogonal Lie cebiri** (orthogonal Lie algebra) denir. $\beta$ alterne ise aynı koşulun tanımladığı $\mathfrak{sp}(V, \beta)$'ya **simplektik Lie cebiri** (symplectic Lie algebra) denir.
+:::
+
+::: lean def:lalg-classical
 :::
 
 @prop:lalg-associative gereğince $\mathfrak{gl}(V)$ ve $\mathfrak{gl}_n$ Lie cebirleridir. $\mathfrak{sl}_n$ için, @def:trace tanımındaki iz $\operatorname{tr}(xy) = \operatorname{tr}(yx)$ eşitliğini sağlar, dolayısıyla $\operatorname{tr}[x, y] = 0$'dır. Formlar için, $x$ ve $y$ koşulu sağlıyorsa $\beta(xyv, w) = -\beta(yv, xw) = \beta(v, yxw)$ ve aynı biçimde $\beta(yxv, w) = \beta(v, xyw)$ olur. Çıkarın: $\beta([x, y]v, w) = -\beta(v, [x, y]w)$ olur; bu, $[x, y]$ için koşulun kendisidir.
@@ -42,6 +45,9 @@ Her cisim üzerinde $\dim \mathfrak{gl}_n = n^2$ ve $\dim \mathfrak{sl}_n = n^2 
 Matris birimleri $\dim \mathfrak{gl}_n = n^2$ verir. İz, $\mathfrak{gl}_n$'yi $k$'nin üzerine gönderir, dolayısıyla çekirdeği olan $\mathfrak{sl}_n$'nin boyutu $n^2 - 1$'dir.
 
 İfadeden önceki açıklama gereğince $\mathfrak{sp}(V, \beta)$'nın boyutu, simetrik $2m \times 2m$ matrislerin boyutu olan $2m(2m + 1)/2 = m(2m + 1)$'dir. Karakteristik $2$ dışında, çarpık simetrik bir matrisin köşegeni sıfırdır, dolayısıyla $\mathfrak{so}(V, \beta)$'nın boyutu $n(n - 1)/2$'dir.
+:::
+
+::: lean prop:lalg-classical-dimensions
 :::
 
 Satırları $(a, b)$ ve $(c, d)$ olan $x$ için $J_1 x$'in satırları $(c, d)$ ve $(-a, -b)$'dir ve bu matris ancak ve ancak $d = -a$ ise simetriktir. Demek ki $\mathfrak{sp}_2 = \mathfrak{sl}_2$'dir.
@@ -87,6 +93,9 @@ Demek ki vektörel çarpımla birlikte $\mathbb{R}^3$, $\mathfrak{so}_3$ gerçek
 Dönüşüm doğrusaldır ve $L_1$, $L_2$, $L_3$ bir taban oluşturduğundan birebir örtendir. $\hat{\mathbf{v}} \mathbf{w}$'nin elemanları $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ ve $v_1 w_2 - v_2 w_1$'dir; bunlar @def:cross-product tanımındaki $\mathbf{v} \times \mathbf{w}$'nin elemanlarıdır.
 
 Son kuralın her iki tarafı da çift doğrusal ve alternedir, dolayısıyla onu $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$ ikilileri üzerinde kontrol etmek yeter. $\hat{\mathbf{e}}_i = L_i$ olduğundan, Kısım 1.1 ve @eq:lalg-cross-basis, $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$ verir; öteki ikisi de aynı biçimdedir.
+:::
+
+::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross ikinci bir ispat verir. Bu, açılıştaki resmi açıklar: iki küçük dönmenin parantezi, eksenlerinin vektörel çarpımı etrafındaki küçük dönmedir.

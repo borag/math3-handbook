@@ -1,7 +1,7 @@
 ---
 title: "Ilımlı distribüsyonlar uzayı"
 source: content/N8-fourier-analysis/08-tempered-distributions/02-tdis-definition.md
-source_hash: "3cb1e58a"
+source_hash: "6103a32d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Kısım 8.1'in iki fonksiyonelinin de tek bir $q_N$ ile bir sınırı vardır. D
 $\mathbb{R}^n$ üzerinde bir **ılımlı distribüsyon** (tempered distribution), şu eşitsizliği sağlayan bir $C$ sabiti ve bir $N \ge 0$ tam sayısı bulunan bir $T : \mathcal{S}(\mathbb{R}^n) \to \mathbb{C}$ doğrusal fonksiyonelidir:
 $$ |T(\varphi)| \le C \, q_N(\varphi) \qquad \text{şu fonksiyonların her biri için: } \varphi \in \mathcal{S}(\mathbb{R}^n) . $$ {#eq:tdis-bound}
 $\mathbb{R}^n$ üzerindeki ılımlı distribüsyonlar $\mathcal{S}'(\mathbb{R}^n)$ vektör uzayını oluşturur.
+:::
+
+::: lean def:tdis-tempered
 :::
 
 Bu sınır süreklilikle aynı şeydir: $\mathcal{S}(\mathbb{R}^n)$ üzerindeki bir $T$ doğrusal fonksiyoneli, ancak ve ancak $\mathcal{S}(\mathbb{R}^n)$'de $\varphi_k \to \varphi$ olması $T(\varphi_k) \to T(\varphi)$ olmasını gerektiriyorsa ılımlıdır. @eq:tdis-bound geçerliyse $|T(\varphi_k) - T(\varphi)| \le C q_N(\varphi_k - \varphi) \to 0$ olur. Sınır her $C = N = k$ çifti için bozuluyorsa $|T(\varphi_k)| > k \, q_k(\varphi_k)$ olan $\varphi_k$'ler vardır. O zaman $q_k(\varphi_k) > 0$'dır ve $\theta_k = \varphi_k / (k \, q_k(\varphi_k))$ için, $k \ge N$ iken $q_N(\theta_k) \le \frac1k$ olur. Demek ki $\theta_k \to 0$ olur, oysa $|T(\theta_k)| > 1$'dir.
@@ -62,11 +65,17 @@ $T_{g_1} = T_{g_2}$ ve $g = g_1 - g_2$ olsun. O zaman $g$ her yuvar üzerinde in
 Madde 3. $x \ge \varepsilon$ ve $x \le -\varepsilon$ üzerindeki iki integralin toplamı $\int_\varepsilon^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$'tir. Gerçek ve sanal kısımlara uygulanan ortalama değer teoremi gereğince integrandın mutlak değeri en çok $4 \sup |\varphi'|$'dür. $x \ge 1$ için en çok $\frac{2}{x^2} \sup |y \varphi(y)|$'dir. Demek ki limit vardır ve mutlak değeri en çok $4 \sup |\varphi'| + 2 \sup |y \varphi(y)| \le 4 q_1(\varphi)$'dir.
 :::
 
+::: lean prop:tdis-examples
+:::
+
 1\. madde gereğince $T_g$ yerine $g$ yazabiliriz ve bundan sonra böyle yaparız. $\frac1x$ fonksiyonu $0$'ın yakınında integrallenebilir değildir, dolayısıyla onun yerini esas değer alır.
 
 ::: definition def:tdis-temperate-growth (Yavaş artma)
 $\mathbb{R}^n$ üzerinde bir **yavaş artan fonksiyon** (function of temperate growth), her mertebeden türevi olan ve her $\beta$ çoklu indisi için şu eşitsizliği sağlayan $C$ ve $m$ sayıları bulunan bir $g : \mathbb{R}^n \to \mathbb{C}$ fonksiyonudur:
 $$ |\partial^\beta g(x)| \le C \, (1 + |x|^2)^m \qquad \text{her nokta için: } x . $$ {#eq:tdis-temperate}
+:::
+
+::: lean def:tdis-temperate-growth
 :::
 
 $C$ ve $m$ sayıları $\beta$'ya bağlı olabilir. Polinomlar yavaş artan fonksiyonlardır; $e^{2\pi i a \cdot x}$ ve gerçek $s$ için $(1 + |x|^2)^{s/2}$ de öyledir. $k$ mertebeli türevleri $|x|^k$ gibi büyüdüğü hâlde $e^{i\pi |x|^2}$ de öyledir. $\mathbb{R}$ üzerindeki $\sin(e^x)$ fonksiyonu pürüzsüz ve sınırlıdır, ama $e^x \cos(e^x)$ türevi bir polinomla sınırlı değildir. Demek ki yavaş artan bir fonksiyon değildir. @prop:tdis-examples önermesinin 1. maddesi gereğince her yavaş artan fonksiyon bir ılımlı distribüsyondur.

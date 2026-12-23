@@ -1,7 +1,7 @@
 ---
 title: "Entropi fonksiyonu ve bir yuvarın hacmi"
 source: content/D5-coding-theory/01-codes-channel/05-chan-entropy.md
-source_hash: "57815352"
+source_hash: "2bc9a775"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ burada $0 \log_2 0 = 0$'dır. Bir $q \ge 2$ tam sayısı için **q'lu entropi fo
 $$ h_q(x) = x \log_q (q - 1) - x \log_q x - (1 - x) \log_q (1 - x) \quad (0 \le x \le 1) . $$
 :::
 
+::: lean def:chan-entropy
+:::
+
 Demek ki $h_2 = h$'dir ve $h(0.01) = 0.0808$, $h(0.1) = 0.4690$, $h(1/2) = 1$ olur. Mathlib doğal logaritmayı kullanır: `Real.binEntropy` $h \ln 2$'dir, `Real.qaryEntropy q` ise $h_q \ln q$'dur.
 
 ::: proposition prop:chan-entropy-increasing ($h_q$'nun biçimi)
@@ -25,6 +28,9 @@ $h_q$ fonksiyonu $[0, 1]$ üzerinde süreklidir, $h_q(0) = 0$ ve $h_q(1 - 1/q) =
 Uçlardaki süreklilik, $x \to 0$ iken $x \log_q x \to 0$ olmasından gelir. $x = 1 - 1/q$'da, $h_q(x) = 1$ bulmak için tanımda $\log_q x = \log_q (q - 1) - 1$ ve $\log_q (1 - x) = -1$ yazın. $0 < x < 1$ için türevdeki $\pm 1/\ln q$ terimleri sadeleşir ve
 $$ h_q'(x) = \log_q \frac{(q - 1)(1 - x)}{x} . $$
 Bu, $(q - 1)(1 - x) > x$ olduğunda, yani $x < 1 - 1/q$ olduğunda pozitiftir.
+:::
+
+::: lean prop:chan-entropy-increasing
 :::
 
 @fig:chan-entropy $h_q$'yu $q = 2, 3, 4$ için çizer.

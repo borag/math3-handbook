@@ -1,7 +1,7 @@
 ---
 title: "İş başında Reed-Solomon kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/07-rsb-practice.md
-source_hash: "c7a87651"
+source_hash: "bcc36ee7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir çizik harflere rastgele isabet etmez. Birçok komşu harfi birden bozar. Ha
 
 ::: definition def:rsb-interleaved (Serpiştirilmiş kod)
 $C$ bir $[n, k]_q$ kodu ve $I \ge 1$ olsun. $C$'nin $I$ tane kod kelimesini, $c^{(0)}, \dots, c^{(I-1)}$'i, $I \times n$ bir matrisin satırları olarak yazın ve matrisi sütun sütun okuyun. Elde ettiğimiz, uzunluğu $In$ olan kelimelerin oluşturduğu koda, serpiştirme derinliği $I$ ile, $C$ için **serpiştirilmiş kod** (interleaved code) denir.
+:::
+
+::: lean def:rsb-interleaved
 :::
 
 Demek ki $0 \le i < I$ ve $0 \le j < n$ için, $i$ numaralı kod kelimesinin $j$ harfi $jI + i$ konumuna gider.
@@ -36,6 +39,9 @@ Uzunluğu 15 olan kod kelimeleri için 8 derinliğinde serpiştirme. Harfler sü
 1. girdi: uzunluğu $n$ olan $c^{(0)}, \dots, c^{(I-1)}$ kod kelimeleri
 2. $j = 0, \dots, n - 1$ ve $i = 0, \dots, I - 1$ için: $w_{jI + i} \leftarrow c^{(i)}_j$
 3. çıktı: $w$
+:::
+
+::: lean alg:rsb-interleave
 :::
 
 ## Diskler, basılı kareler ve uzay araçları

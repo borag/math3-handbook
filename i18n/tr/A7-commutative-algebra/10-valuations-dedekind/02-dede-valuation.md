@@ -1,7 +1,7 @@
 ---
 title: "Değerleme halkaları"
 source: content/A7-commutative-algebra/10-valuations-dedekind/02-dede-valuation.md
-source_hash: "31996cd0"
+source_hash: "a86cf602"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}$ içinde bir $p$ asalını sabit tutalım. Sıfırdan farklı her ke
 
 ::: definition def:dede-valuation-ring (Değerleme halkası)
 $K$ bir cisim olsun. $K$'nin bir $V$ alt halkasına, sıfırdan farklı her $\alpha \in K$ için $\alpha$ ve $\alpha^{-1}$'den en az biri $V$ içinde olduğunda, $K$'nin bir **değerleme halkası** (valuation ring) denir.
+:::
+
+::: lean def:dede-valuation-ring
 :::
 
 O zaman $K$, $V$'nin kesirler cismidir, çünkü $\alpha = \alpha/1$ ya da $\alpha = 1/\alpha^{-1}$ olur. Bu yüzden bir tamlık bölgesine, kesirler cisminin bir değerleme halkası olduğunda değerleme halkası deriz. $K$ cismi kendisinin bir değerleme halkasıdır. $\mathbb{Z}$ halkası değerleme halkası değildir, çünkü ne $2/3$'ü ne de $3/2$'yi içerir.
@@ -30,6 +33,9 @@ $V$, $K$'nin bir değerleme halkası olsun.
 4. $\alpha \in K$, $c_i \in V$ ve $n \ge 1$ ile $\alpha^n + c_1\alpha^{n-1} + \dots + c_n = 0$ eşitliğini sağlasın. $\alpha \notin V$ ise $\alpha^{-1} \in V$ olur. Denklemi $\alpha^{-(n-1)}$ ile çarpmak $\alpha = -(c_1 + c_2\alpha^{-1} + \dots + c_n\alpha^{-(n-1)}) \in V$ verir; bu bir çelişkidir.
 :::
 
+::: lean prop:dede-valuation-local
+:::
+
 ## Değerlemeler
 
 $p^n a/b$'nin $n$ üssü, genelde bir sıralı grubun bir elemanı olur. Bir *sıralı değişmeli grup*, $\gamma \le \delta$ iken $\gamma + \varepsilon \le \delta + \varepsilon$ olmasını sağlayan bir tam sıralaması olan bir $\Gamma$ değişmeli grubudur. $\mathbb{Z}$, $\mathbb{Q}$ ve $\mathbb{R}$ ile sözlük sırasıyla $\mathbb{Z}^2$ örneklerdir: $i < i'$ olduğunda ya da $i = i'$ ve $j < j'$ olduğunda $(i, j) < (i', j')$ olur. Böyle bir grupta $n \ge 1$ ile $n\gamma = 0$, $\gamma = 0$ olmasını zorunlu kılar, çünkü $\gamma > 0$ iken $n\gamma > 0$ olur.
@@ -41,6 +47,9 @@ $K$ bir cisim ve $\Gamma$ bir sıralı değişmeli grup olsun. $K$ üzerinde, de
 2. $\alpha + \beta \ne 0$ ise $v(\alpha + \beta) \ge \min(v(\alpha), v(\beta))$.
 
 $\Gamma$'nın $v(K^\times)$ alt grubuna $v$'nin **değer grubu** (value group) denir. Değer grubu $\mathbb{Z}$ olan bir değerlemeye **ayrık değerleme** (discrete valuation) denir. $v(0) = \infty$ koyarız; bu, $\Gamma$'nın her elemanından büyüktür.
+:::
+
+::: lean def:dede-valuation
 :::
 
 $v(1) = 0$ ve $2v(-1) = v(1) = 0$, dolayısıyla $v(-1) = 0$ ve $v(-\alpha) = v(\alpha)$ olur. İki değer farklı olduğunda 2. kuralda eşitlik vardır:
@@ -65,6 +74,9 @@ $\mathbb{Q}$ üzerindeki $2$-adik değerleme. Her sayı, $\mathbb{Z}$ değer gru
 1. İki kural ve $v(-1) = 0$, $V$'nin bir alt halka olduğunu gösterir. $v(\alpha^{-1}) = -v(\alpha)$ olduğundan $\alpha$, $\alpha^{-1}$'den biri $V$ içindedir ve ancak ve ancak $v(\alpha) = 0$ ise her ikisi de $V$ içindedir. Bir yerel halkanın maksimal ideali, tersinir olmayan elemanlarının kümesidir.
 2. Bağıntı temsilcilere bağlı değildir. $V$ çarpma altında kapalı olduğundan geçişkendir, $V$ içindeki $\beta/\alpha$ ve $\alpha/\beta$ tersinir olduğundan ters simetriktir. $V$ bir değerleme halkası olduğundan tam sıralamadır ve çarpmayla uyumludur. 2. kural için $v(\alpha) \le v(\beta)$ olsun. O zaman $(\alpha + \beta)/\alpha = 1 + \beta/\alpha \in V$, dolayısıyla $v(\alpha + \beta) \ge v(\alpha)$ olur. Değeri en az $v(1)$ olan elemanlar $V$'nin elemanlarıdır.
 3. 1\. madde gereğince iki dönüşümün de çekirdeği $V^\times$'dir, dolayısıyla iki değer grubu da grup olarak $K^\times/V^\times$'dir. İkisinde de $v(\alpha) \le v(\beta)$, $\beta/\alpha \in V$ demektir.
+:::
+
+::: lean prop:dede-value-group
 :::
 
 Demek ki $V$'nin değer grubundan söz edebiliriz. Bu grup ancak ve ancak $V = K$ ise $0$'dır. Sıradaki örneğin, $\mathbb{R}$'nin bir alt grubu olmayan bir değer grubu vardır.
@@ -103,6 +115,9 @@ Bunu birinci denklemin $a_r\alpha^r$ teriminde yerine koyun. Sonuç, aynı biçi
 *Maksimal halka bir değerleme halkasıdır.* Gerekirse $\alpha$ ile $\alpha^{-1}$'in yerini değiştirerek $\mathfrak{m}V[\alpha] \ne V[\alpha]$ olsun. $V[\alpha]$'nın, $\mathfrak{m}V[\alpha]$'yı içeren bir $\mathfrak{n}$ maksimal idealini seçin. O zaman $V[\alpha]_{\mathfrak{n}} \subseteq K$ yerelleştirmesi, maksimal ideali $\mathfrak{m}$'yi içeren bir yerel halkadır, dolayısıyla $V$'ye baskındır. Maksimallik gereğince $V$'ye eşittir. Demek ki $\alpha \in V$ olur.
 :::
 
+::: lean thm:dede-existence
+:::
+
 $\mathfrak{p}$, $K$'nin herhangi bir $A$ alt halkasının bir asalı ise $A_{\mathfrak{p}}$ için teorem, $K$'nin, maksimal idealinin $A$ ile kesişimi $\mathfrak{p}$ olan bir $V \supseteq A$ değerleme halkasını verir.
 
 ::: corollary cor:dede-intersection (Bir kesişim olarak tam kapanış)
@@ -111,6 +126,9 @@ $A$, bir $K$ cisminin bir alt halkası olsun. $A$'nın $K$ içindeki tam kapanı
 
 ::: proof
 $\alpha \in K$, $A$ üzerinde tam ve $V \supseteq A$, $K$'nin bir değerleme halkası ise $\alpha$, $V$ üzerinde tamdır, dolayısıyla @prop:dede-valuation-local gereğince $\alpha \in V$ olur. Karşıtı için $\alpha$, $A$ üzerinde tam olmasın. @exr:dede-intersection, $K$'nin, $A[\alpha^{-1}]$'i içeren ve maksimal idealinde $\alpha^{-1}$ bulunan bir değerleme halkasını bulur. Bu halka $\alpha$'yı içermez.
+:::
+
+::: lean cor:dede-intersection
 :::
 
 $A = \mathbb{Z}$ ve $K = \mathbb{Q}$ için değerleme halkaları $\mathbb{Q}$ ve $\mathbb{Z}_{(p)}$ halkalarıdır. Bunu görmek için $V \ne \mathbb{Q}$'nun maksimal ideali $\mathfrak{m}$ olsun. $V$, $\mathbb{Z}$'yi içerir ve $\mathfrak{m} \cap \mathbb{Z}$ bir asal idealdir. Bu ideal $0$ değildir, çünkü öyle olsaydı sıfırdan farklı bütün tam sayılar $V$'nin tersinir elemanları olurdu. Demek ki bir $p$ asalı için $(p)$'dir ve $\mathbb{Z}_{(p)} \subseteq V$ olur. $V$ daha büyük olsaydı, $n \ge 1$ ve $u$, $\mathbb{Z}_{(p)}$'nin tersinir bir elemanı olmak üzere bir $p^{-n}u$ içerirdi, dolayısıyla $p^{-1} \in V$ olurdu; bu, $p \in \mathfrak{m}$ ile çelişir. O zaman sonuç, paydasını hiçbir asalın bölmediği bir kesrin tam sayı olduğunu söyler.

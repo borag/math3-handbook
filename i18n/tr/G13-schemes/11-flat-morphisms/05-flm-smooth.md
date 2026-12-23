@@ -1,7 +1,7 @@
 ---
 title: "Düz ve pürüzsüz"
 source: content/G13-schemes/11-flat-morphisms/05-flm-smooth.md
-source_hash: "ed645624"
+source_hash: "dde4f482"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bölüm 10'da bir morfizma, yerel olarak, tersinir bir $r \times r$ minörü ola
 
 Bir ailenin düz olduğunu ve bir fonksiyonun liflerden birinin üzerinde sıfır bölen olmadığını varsayalım. O zaman sıfırları bu lifin yakınında yine düz bir ailedir.
 
-::: lemma lem:flm-slicing (Düz bir aileyi dilimlemek)
+::: lemma lem:flm-slicing (Düz bir aileyi dilimlemek) {lean="none: the proof is long and is left to a later pass"}
 $(A, \mathfrak{m}) \to (B, \mathfrak{n})$ yerel Noether halkalarının bir yerel homomorfizması ve $M$, $A$ üzerinde düz olan sonlu üreteçli bir $B$-modülü olsun. $b \in B$, $b$ ile çarpma $M/\mathfrak{m}M$ üzerinde birebir olacak biçimde olsun. O zaman $b$ ile çarpma $M$ üzerinde birebirdir ve $M/bM$, $A$ üzerinde düzdür.
 :::
 

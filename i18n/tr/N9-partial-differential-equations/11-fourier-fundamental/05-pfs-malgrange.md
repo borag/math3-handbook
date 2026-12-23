@@ -1,7 +1,7 @@
 ---
 title: "Sabit katsayılı her denklem"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/05-pfs-malgrange.md
-source_hash: "ff027c5f"
+source_hash: "157b3842"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\lambda_0, \dots, \lambda_m$ birbirinden farklı gerçek sayılar ve, $0 \le l 
 
 ::: proof
 $Q$, derecesi en çok $m$ olan bir polinom olsun. O zaman $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$'dir, çünkü iki tarafın da derecesi en çok $m$'dir ve $m + 1$ noktada uyuşurlar. Sağda $\lambda^m$'nin katsayısı $\sum_j a_j Q(\lambda_j)$'dir. $Q(\lambda) = \lambda^q$ alın.
+:::
+
+::: lean lem:pfs-weights
 :::
 
 ## Teorem

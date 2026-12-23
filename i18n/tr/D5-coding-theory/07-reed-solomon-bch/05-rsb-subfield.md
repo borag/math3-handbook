@@ -1,7 +1,7 @@
 ---
 title: "Alt cisim alt kodları ve iz"
 source: content/D5-coding-theory/07-reed-solomon-bch/05-rsb-subfield.md
-source_hash: "7a7f0207"
+source_hash: "5135a6bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir Reed-Solomon kodu çok sayıda harf gerektirir. İkili bir kanal için yaln�
 ::: definition def:rsb-subfield-subcode (Alt cisim alt kodu)
 $C$, $\mathbb{F}_{q^m}$ üzerinde uzunluğu $n$ olan doğrusal bir kod olsun. $\mathbb{F}_q$ üzerindeki **alt cisim alt kodu** (subfield subcode) şudur:
 $$ C|_{\mathbb{F}_q} = C \cap \mathbb{F}_q^n . $$
+:::
+
+::: lean def:rsb-subfield-subcode
 :::
 
 Bu, $\mathbb{F}_q$ üzerinde doğrusal bir koddur. $\{0\}$ değilse en küçük uzaklığı en az $C$'ninki kadardır. Ne kadar büyüktür?

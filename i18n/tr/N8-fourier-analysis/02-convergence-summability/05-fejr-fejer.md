@@ -1,7 +1,7 @@
 ---
 title: "Fejér teoremi"
 source: content/N8-fourier-analysis/02-convergence-summability/05-fejr-fejer.md
-source_hash: "4d122878"
+source_hash: "5b7fc7bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 $\sum_{n \ge 0} a_n$, kısmi toplamları $s_N = a_0 + \dots + a_N$ olan bir karmaşık sayı serisi olsun. Şu sayıya serinin $N$ mertebeli **Cesàro ortalaması** (Cesàro mean) denir:
 $$ \sigma_N = \frac{s_0 + s_1 + \dots + s_N}{N + 1} . $$
 $\sigma_N \to s$ ise seri $s$'ye Cesàro toplanabilirdir. Çember üzerinde integrallenebilir bir $f$ için, Fourier serisinin Cesàro ortalamaları $\sigma_N f = \frac{1}{N + 1} \sum_{k=0}^{N} S_k f$'dir; bunlar $f$'nin Fejér ortalamalarıdır.
+:::
+
+::: lean def:fejr-cesaro-mean
 :::
 
 $s_N \to s$ ise $\sigma_N \to s$ olur. Verilen bir $\varepsilon > 0$ için, $k > K$ iken $|s_k - s| < \varepsilon$ olacak biçimde $K$ seçin. O zaman şu elde edilir:
@@ -21,6 +24,9 @@ ve birinci terim $0$'a yakınsar. Karşıtı doğru değildir (@exr:fejr-grandi)
 ::: definition def:fejr-fejer-kernel (Fejér çekirdeği)
 $N \ge 0$ için şu fonksiyona **Fejér çekirdeği** (Fejér kernel) denir:
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
+:::
+
+::: lean def:fejr-fejer-kernel
 :::
 
 ::: proposition prop:fejr-fejer-formula (Fejér çekirdeği) {lean="none: Mathlib has no Fejér kernel"}

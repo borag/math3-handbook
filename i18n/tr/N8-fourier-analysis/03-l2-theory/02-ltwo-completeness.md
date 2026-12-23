@@ -1,7 +1,7 @@
 ---
 title: "Tamlığın ikinci bir ispatı"
 source: content/N8-fourier-analysis/03-l2-theory/02-ltwo-completeness.md
-source_hash: "804104c5"
+source_hash: "67c7d2c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $f \in L^2(\mathbb{T})$ olsun.
 Madde 1: eşitsizlik, $P = \sigma_N f$ ile @eq:ltwo-projection içindeki birinci özdeşliktir. Fejér teoreminin (@thm:fejr-fejer) 2. maddesi, $p = 2$ ile, $\lVert f - \sigma_N f \rVert_2 \to 0$ verir. Madde 2, 1. maddeden ve @eq:ltwo-projection içindeki ikinci özdeşlikten çıkar. Madde 3, 2. maddeden çıkar.
 :::
 
+::: lean thm:ltwo-parseval-fejer
+:::
+
 İspat yalnızca Fejér çekirdeklerinin iyi çekirdekler olmasını (@def:fejr-good-kernel) gerektirir; bunu @prop:fejr-fejer-formula gösterir. A2 Kısım 8.7, testere dişi için $|c_k|^2$'lerin $\frac{\pi^2}{12}$'nin altında kalan toplamlarını çizdi (@fig:cip-bessel-bars) ve toplamların bu değere ulaştığının ispatını analize bıraktı. Bu ispat 2. maddedir.
 
 @fig:ltwo-fejer içindeki resim, $f$ kare dalgası için iki hatayı karşılaştırır. $S_N f$'nin hatası, $|n| > N$ olan katsayıların enerjisidir. $f - \sigma_N f$'nin katsayıları $|n| \le N$ için $\frac{|n|}{N + 1} \hat f(n)$ ve $|n| > N$ için $\hat f(n)$'dir, dolayısıyla onun hatası daha büyüktür.
@@ -43,6 +46,9 @@ $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} \overline{f(\theta)} \, g(\theta) \, d\theta
 
 ::: proof
 Sınır, Bessel eşitsizliğiyle birlikte diziler için Cauchy-Schwarz eşitsizliğidir. Ortonormallik gereğince $\langle S_N f, S_N g \rangle = \sum_{|n| \le N} \overline{\hat f(n)} \hat g(n)$ olur. @thm:ltwo-parseval-fejer teoreminin 1. maddesi gereğince $L^2(\mathbb{T})$ içinde $S_N f \to f$ ve $S_N g \to g$ olur. İç çarpım, Cauchy-Schwarz eşitsizliği gereğince süreklidir, dolayısıyla sol taraf $\langle f, g \rangle$'ye yakınsar.
+:::
+
+::: lean prop:ltwo-polarized
 :::
 
 @exr:ltwo-polarized alıştırması @eq:ltwo-polarized eşitliğini bunun yerine, @thm:hilb-parseval teoreminin 4. maddesinin yaptığı gibi, @eq:ltwo-parseval eşitliğinden kutuplamayla çıkarır.

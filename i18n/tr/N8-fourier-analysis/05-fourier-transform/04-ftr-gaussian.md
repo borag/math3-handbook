@@ -1,7 +1,7 @@
 ---
 title: "Gauss fonksiyonu"
 source: content/N8-fourier-analysis/05-fourier-transform/04-ftr-gaussian.md
-source_hash: "622579e4"
+source_hash: "713ce88b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \hat f(\xi) = e^{-\pi \xi^2} \int_{-\infty}^{\infty} e^{-\pi (x + i\xi)^2} \,
 $e^{-\pi z^2}$ bir tam fonksiyondur, dolayısıyla köşeleri $-R$, $R$, $R + i\xi$ ve $-R + i\xi$ olan dikdörtgenin çevresi boyunca integrali Cauchy teoremi gereğince $0$'dır (@fig:ftr-gaussian). $t$, $0$ ile $\xi$ arasında olmak üzere $z = \pm R + it$ olan bir düşey kenar üzerinde $|e^{-\pi z^2}| = e^{-\pi (R^2 - t^2)} \le e^{-\pi (R^2 - \xi^2)}$ olur. Kenarın uzunluğu $|\xi|$'dir, dolayısıyla integrali $R \to \infty$ iken $0$'a yakınsar. Demek ki $\operatorname{Im} z = \xi$ doğrusu üzerindeki integral, gerçek sayı doğrusu üzerindeki integrale, yani $1$'e eşittir.
 
 Madde 2. $e^{-\pi |x|^2}$ fonksiyonu $e^{-\pi x_j^2}$ fonksiyonlarının çarpımıdır, $e^{-2\pi i x \cdot \xi}$ de $e^{-2\pi i x_j \xi_j}$'lerin çarpımıdır. @thm:fub-fubini ve 1. madde gereğince dönüşüm, $e^{-\pi \xi_j^2}$'lerin çarpımı olan $e^{-\pi |\xi|^2}$'dir. $A = \sqrt{\delta} \, I$ ile @prop:ftr-rules önermesinin 3. maddesi $e^{-\pi \delta |x|^2} = e^{-\pi |\sqrt{\delta} x|^2}$ fonksiyonunun dönüşümünü verir.
+:::
+
+::: lean thm:ftr-gaussian
 :::
 
 ::: figure fig:ftr-gaussian {fig=n8-ftr-gaussian width=0.6}

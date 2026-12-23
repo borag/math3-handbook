@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/11-change-of-variables/exercises.md
-source_hash: "185586dc"
+source_hash: "d3ab1946"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ $\mathbb{R}^n$ içindeki birim yuvarın $\omega_n$ hacmini Monte Carlo ile tahmi
 
 ::: exercise exr:cov-disc-lean {level=2 lean=true}
 Mathlib'de `polarCoord`, `ℝ × ℝ` üzerinde kısmi bir homeomorfizma olarak kutupsal dönüşümdür. `integral_comp_polarCoord_symm` ise bütün düzlem üzerindeki Lebesgue integrali için @thm:polar-integral teoremidir: `∫ p in polarCoord.target, p.1 • f (polarCoord.symm p) = ∫ p, f p`. Hedef `Set.Ioi 0 ×ˢ Set.Ioo (-π) π` kümesidir. `{p | p.1 ^ 2 + p.2 ^ 2 < 1}` kümesinde 1, başka yerde 0 olan fonksiyonun `ℝ × ℝ` üzerindeki integralinin `π` olduğunu Lean'de ispatlayın. Mathlib'de `ℝ × ℝ` üzerindeki normun maksimum normu olduğuna dikkat edin. Bu yüzden oradaki 1 yarıçaplı yuvar bir karedir ve diski denklemiyle yazmalıyız.
+:::
+
+::: lean exr:cov-disc-lean
 :::
 
 ::: exercise exr:cov-full-proof {level=4 source=schwartz1954}

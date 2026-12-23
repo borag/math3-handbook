@@ -1,7 +1,7 @@
 ---
 title: "Ölçüler ve pozitif tanımlı diziler"
 source: content/N8-fourier-analysis/03-l2-theory/06-ltwo-measures.md
-source_hash: "884db162"
+source_hash: "7a585f84"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Gerçek ve sanal kısımlara uygulanan @thm:rmk-dual gereğince, $C(\mathbb{T})$
 ::: definition def:ltwo-positive-definite (Pozitif tanımlı dizi)
 Karmaşık sayılardan oluşan bir $(c_n)_{n \in \mathbb{Z}}$ dizisi şu koşulu sağlıyorsa ona **pozitif tanımlı dizi** (positive definite sequence) denir:
 $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{şunlar için: her } N \ge 0 \text{ ve bütün } z_0, \dots, z_N \in \mathbb{C} . $$
+:::
+
+::: lean def:ltwo-positive-definite
 :::
 
 Demek ki her $(c_{j-k})_{j,k=0}^{N}$ Toeplitz matrisi pozitif yarı tanımlıdır. $N = 0$ ile $c_0 \ge 0$ elde ederiz. Form gerçek değerli olduğundan matrisler Hermitseldir, dolayısıyla $c_{-m} = \overline{c_m}$ olur. $0$ ve $m$ indislerinin $2 \times 2$ matrisinin determinantı $c_0^2 - |c_m|^2 \ge 0$'dır, dolayısıyla $|c_m| \le c_0$ olur.

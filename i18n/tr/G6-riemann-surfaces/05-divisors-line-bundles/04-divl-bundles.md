@@ -1,7 +1,7 @@
 ---
 title: "Holomorf doğru demetleri"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/04-divl-bundles.md
-source_hash: "0df16ffe"
+source_hash: "28f6c399"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ G4, pürüzsüz geçiş fonksiyonları olan gerçek vektör demetlerini tanımla
 Bir $X$ Riemann yüzeyi üzerinde **holomorf doğru demeti** (holomorphic line bundle), her $L_p = \pi^{-1}(p)$ lifi boyutu $1$ olan bir karmaşık vektör uzayı olacak biçimde bir $\pi \colon L \to X$ dönüşümü olan bir $L$ kümesi, $X$'in bir $(U_i)$ açık örtüsü ve birebir örten $\Phi_i \colon \pi^{-1}(U_i) \to U_i \times \mathbb{C}$ dönüşümleridir. Her $\Phi_i$, $L_p$'yi doğrusal olarak $\{ p \} \times \mathbb{C}$ üzerine gönderir ve
 $$ \Phi_i \circ \Phi_j^{-1}(p, v) = (p, g_{ij}(p) \, v) , \qquad p \in U_i \cap U_j , $$ {#eq:divl-transition}
 eşitliği holomorf $g_{ij} \colon U_i \cap U_j \to \mathbb{C} \setminus \{ 0 \}$ fonksiyonlarıyla, yani geçiş fonksiyonlarıyla sağlanır.
+:::
+
+::: lean def:divl-line-bundle
 :::
 
 Bu, @def:vbd-transition tanımındaki uylaşımdır: $g_{ij}$, $U_j$ üzerindeki koordinattan $U_i$ üzerindeki koordinata gider (@fig:divl-transition). Geçiş fonksiyonları, ikincisi $U_i \cap U_j \cap U_k$ üzerinde olmak üzere, şu eşitlikleri sağlar:

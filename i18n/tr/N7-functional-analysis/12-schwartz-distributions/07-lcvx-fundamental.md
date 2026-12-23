@@ -1,7 +1,7 @@
 ---
 title: "Temel çözümler"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "28ba064c"
+source_hash: "69df3c45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $L = \sum_{|\alpha| \le k} a_\alpha \partial^\alpha$, $\mathbb{R}^n$ üzerinde $
 
 ::: definition def:lcvx-fundamental (Temel çözüm)
 $\mathbb{R}^n$ üzerinde sabit katsayılı bir $L$ operatörü için, $L E = \delta$ olan bir $E \in \mathcal{D}'(\mathbb{R}^n)$ distribüsyonuna **diferansiyel operatörün temel çözümü** (fundamental solution of a differential operator) denir.
+:::
+
+::: lean def:lcvx-fundamental
 :::
 
 @prop:lcvx-heaviside gereğince $H$, $d/dx$'in bir temel çözümüdür, $\frac12 |x|$ de $d^2/dx^2$'nin bir temel çözümüdür. $L h = 0$ ise $E + h$ başka bir temel çözümdür; örneğin $d^2/dx^2$ için $\frac12 |x| + a x + b$.

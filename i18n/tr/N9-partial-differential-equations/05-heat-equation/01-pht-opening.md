@@ -1,7 +1,7 @@
 ---
 title: "Bir mürekkep damlası"
 source: content/N9-partial-differential-equations/05-heat-equation/01-pht-opening.md
-source_hash: "f64b10b2"
+source_hash: "0f3f4fa9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\lambda = t^{-1/2}$ alın. O zaman $u(x, t) = t^{-n/2} \, u\big( t^{-1/2} x, 1 
 Isı denkleminin, bir $\alpha$ sayısı ve $\mathbb{R}^n$ üzerinde profil denen bir $v$ fonksiyonu ile
 $$ u(x, t) = t^{-\alpha} \, v\Big( \frac{x}{\sqrt t} \Big) , \qquad t > 0 , $$ {#eq:pht-similarity}
 biçiminde olan bir çözümüne **benzerlik çözümü** (similarity solution) denir.
+:::
+
+::: lean def:pht-similarity
 :::
 
 Grafiği, iki eksenin uzatılması farkıyla, her zaman aynı eğridir. $\alpha = \frac n2$ olsun ve yalnızca uzaklığa bağlı bir profil arayın: $v(y) = w(|y|)$. $r = \frac{|x|}{\sqrt t}$ ile şunu elde ederiz:
@@ -53,6 +56,9 @@ Madde 2. $x = \sqrt{4t} \, z$ değişken değiştirmesi, @prop:cvar-gaussian ger
 Madde 3. $|x| > \delta$ üzerinde $1 \le \frac{|x|^2}{\delta^2}$'dir, dolayısıyla 2. madde gereğince integral en çok $\frac{2nt}{\delta^2}$'dir.
 
 Madde 4. @thm:ftr-gaussian ve ölçek değiştirme kuralı (@prop:ftr-rules) gereğince $K_t$'nin Fourier dönüşümü $e^{-4\pi^2 t |\xi|^2}$'dir. Dönüşüm evrişimleri çarpımlara çevirir (@thm:ftr-convolution), dolayısıyla iki tarafın da dönüşümü $e^{-4\pi^2 (s + t) |\xi|^2}$'dir. @cor:ftr-injective gereğince hemen her yerde eşittirler ve ikisi de süreklidir. @exr:pht-semigroup dönüşüm kullanmayan bir ispat verir.
+:::
+
+::: lean prop:pht-kernel
 :::
 
 4\. madde gereğince, önce $s$ süresince, sonra $t$ süresince yayılan bir damla $s + t$ süresince yayılmıştır. 3\. madde gereğince küçük zamanlarda mürekkebin hemen hemen tamamı $0$'ın yakınındadır. Demek ki $K_t$, damlanın benzerlik çözümüdür.

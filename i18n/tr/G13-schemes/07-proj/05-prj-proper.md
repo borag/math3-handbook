@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzay hastır"
 source: content/G13-schemes/07-proj/05-prj-proper.md
-source_hash: "93473793"
+source_hash: "f06be387"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $(2/3 : 5/7 : 6)$ noktasının $\mathbb{Z}_{(3)}$ üzerindeki kaldırması. Süt
 
 $A$ bir halka, $S_\bullet = A[x_0, \dots, x_n]$ ve $I$ bir homojen ideal olsun. $m \ge 0$ için $N_m$, $m$ dereceli tek terimlilerin sayısı olsun; demek ki $S_m$, rankı $N_m$ olan bir serbest $A$-modülüdür. $I$'nın, sonlu ya da sonsuz sayıda, homojen $F_\lambda$ üreteçlerini seçin. $x^\alpha$ tek terimlileriyle, derecesi $m$ olan $x^\alpha F_\lambda$ çarpımları $I \cap S_m$ $A$-modülünü üretir. Bunların katsayıları, $N_m$ satırlı bir $M_m$ matrisinin sütunlarıdır. $J_m \subseteq A$, $M_m$'nin $N_m$ boyutlu minörlerinin ürettiği ideal olsun.
 
-::: theorem thm:prj-elimination (Kapalı bir kümenin görüntüsü)
+::: theorem thm:prj-elimination (Kapalı bir kümenin görüntüsü) {lean="none: the proof is long and is left to a later pass"}
 $\pi : \mathbb{P}^n_A \to \operatorname{Spec} A$ izdüşüm olsun. $V_+(I)$'nın görüntüsü kapalıdır ve
 $$ \pi(V_+(I)) = V\Big( \sum_m J_m \Big) = V(I^{\mathrm{sat}} \cap A) . $$ {#eq:prj-image}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Soyut Jordan ayrışımı"
 source: content/A9-lie-algebras/05-semisimple-weyl/02-ssla-jordan.md
-source_hash: "a455c6aa"
+source_hash: "859501b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $L$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri ve $x \in L$ olsun. @thm:
 
 ::: definition def:ssla-semisimple-element (Yarı basit eleman)
 $L$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri olsun. $\operatorname{ad} x$ köşegenleştirilebilir olduğunda bir $x \in L$ elemanına **Lie cebirinin yarı basit elemanı** (semisimple element of a Lie algebra) denir.
+:::
+
+::: lean def:ssla-semisimple-element
 :::
 
 Demek ki $x$, ancak ve ancak $x_n = 0$ ise yarı basittir. Ancak ve ancak $x_s = 0$ ise [[ad-nilpotent-element|ad-nilpotenttir]] (@def:nsol-ad-nilpotent). Yalnızca $x = 0$ ikisi birdendir: hem köşegenleştirilebilir hem nilpotent olan bir operatör $0$'dır ve $\operatorname{ad}$ birebirdir.

@@ -1,7 +1,7 @@
 ---
 title: "Banach-Steinhaus teoremi"
 source: content/N7-functional-analysis/05-baire-at-work/02-omap-banach-steinhaus.md
-source_hash: "2fe6234d"
+source_hash: "a0694fb3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Analizin birçok yöntemi bir $T$ operatörüne daha basit $T_n$ operatörleriyl
 
 ::: definition def:omap-strong-convergence (Kuvvetli yakınsama)
 $X$ ve $Y$ normlu uzaylar ve $T_n, T \in B(X, Y)$ olsun. Her $x \in X$ için $T_n x \to T x$ ise $(T_n)$ dizisi $T$'ye kuvvetli yakınsar. $\lVert T_n - T \rVert \to 0$ ise $T$'ye normda yakınsar.
+:::
+
+::: lean def:omap-strong-convergence
 :::
 
 $\lVert T_n x - T x \rVert \le \lVert T_n - T \rVert \lVert x \rVert$ olduğundan normda yakınsama kuvvetli yakınsamayı verir. Karşıtı yanlıştır. $L$, $\ell^2$ üzerinde $(x_1, x_2, \ldots) \mapsto (x_2, x_3, \ldots)$ sola kaydırması olsun. O zaman her $x$ için $\lVert L^n x \rVert^2 = \sum_{k > n} x_k^2 \to 0$, dolayısıyla kuvvetli olarak $L^n \to 0$ olur. Ama $L^n e_{n+1} = e_1$, dolayısıyla her $n$ için $\lVert L^n \rVert = 1$'dir.
@@ -29,6 +32,9 @@ Bu koşullar sağlanıyorsa $T x = \lim_n T_n x$, $\lVert T \rVert \le \liminf_n
 2\. koşul $C = \sup_n \lVert T_n \rVert$ ile sağlansın. $x \in X$ ve $\varepsilon > 0$ olsun ve $\lVert x - d \rVert < \varepsilon$ olan bir $d \in D$ seçin. O zaman şu geçerlidir:
 $$ \lVert T_n x - T_m x \rVert \le \lVert T_n (x - d) \rVert + \lVert T_n d - T_m d \rVert + \lVert T_m (d - x) \rVert \le 2 C \varepsilon + \lVert T_n d - T_m d \rVert . $$
 Son terim büyük $m$ ve $n$ için $\varepsilon$'dan küçüktür. Demek ki $(T_n x)$ bir Cauchy dizisidir ve $Y$ tam olduğundan yakınsar. $T$ limiti doğrusaldır ve $\lVert T x \rVert = \lim_n \lVert T_n x \rVert \le \liminf_n \lVert T_n \rVert \, \lVert x \rVert$ olur.
+:::
+
+::: lean thm:omap-banach-steinhaus
 :::
 
 $\lVert T \rVert$ için olan eşitsizlik kesin olabilir: sola kaydırmanın $L^n$ kuvvetlerinin normu $1$, limiti $0$'dır. 1'den 2'nin ispatı $X$'in tamlığını, 2'den 1'in ispatı $Y$'nin tamlığını kullanır. 2\. koşulda $D$ kümesinin yerine, doğrusal germesi yoğun olan bir küme konabilir, çünkü $T_n x$'in yakınsadığı $x$'lerin kümesi bir alt uzaydır. Bu, teoremin Banach ve Steinhaus'un 1927'de ispatladığı biçimidir ve ona **Banach-Steinhaus teoremi** (Banach-Steinhaus theorem) denir.
@@ -88,6 +94,9 @@ $Q_n$ kuralları ancak ve ancak şu iki koşul sağlanıyorsa yakınsar:
 $Q_n$ kuralı, $C[0, 1]$ üzerinde $|Q_n f| \le \sum_j |w_{n, j}| \, \lVert f \rVert_\infty$ olan bir fonksiyoneldir. $f$, $f(x_{n, j}) = \operatorname{sign} w_{n, j}$ olan ve $[0, x_{n, 0}]$ ile $[x_{n, m_n}, 1]$ üzerinde sabit olan parçalı doğrusal fonksiyon olsun. O zaman $\lVert f \rVert_\infty \le 1$ ve $Q_n f = \sum_j |w_{n, j}|$ olur. Demek ki $\lVert Q_n \rVert = \sum_j |w_{n, j}|$'dir. Polinomlar @thm:sw-weierstrass gereğince $C[0, 1]$ içinde yoğundur ve $Y = \mathbb{R}$ ve $T f = \int_0^1 f$ ile @thm:omap-banach-steinhaus sonucu verir.
 :::
 
+::: lean prop:omap-quadrature
+:::
+
 Ağırlıklar pozitif ve $Q_n 1 = 1$ ise $\sum_j |w_{n, j}| = Q_n 1 = 1$'dir ve 1. koşul sağlanır. C1, Bölüm 6'nın gösterdiği gibi, Gauss kurallarının ağırlıkları pozitiftir ve $n$ düğümlü kural, derecesi $2n$'den küçük polinomlar için kesindir. @exr:omap-polya-1933 bunun yakınsaklık için sonucunu çıkarır. $n + 1$ düğümlü kapalı Newton-Cotes kuralı eşit aralıklı $j/n$ düğümlerini kullanır ve derecesi en çok $n$ olan polinomlar için kesindir. Demek ki 2. koşulu sağlar. Ağırlıkları sıradaki algoritmadan gelir.
 
 ::: algorithm alg:omap-weights (Newton-Cotes ağırlıkları)
@@ -141,6 +150,9 @@ $[0, 1]$ üzerinde $9$ ve $11$ düğümlü kapalı Newton-Cotes kurallarının (
 $X$ bir normlu uzay olsun. Her zayıf sınırlı $A \subseteq X$ kümesi sınırlıdır.
 :::
 
+::: lean prop:omap-weakly-bounded
+:::
+
 @exr:omap-weakly-bounded, önermeyi $X$'ten $X^{**}$ içine kanonik gömmeyle ispatlamanızı ister. Özel olarak, her $f \in X^*$ için $f(x_n)$ yakınsak olan bir $(x_n)$ dizisi sınırlıdır. Örneğin $\ell^2$'nin $e_n$ birim vektörleri için, her $f \in (\ell^2)^*$'da $f(e_n) \to 0$ olur, çünkü @thm:hilb-riesz-frechet gereğince bir $y \in \ell^2$ için $f(e_n) = \langle y, e_n \rangle = y_n$'dir. Önermenin dediği gibi sınırlıdırlar, ama $n \ne m$ için $\lVert e_n - e_m \rVert = \sqrt2$ olduğundan hiçbir alt dizi normda yakınsamaz.
 
 ::: proposition prop:omap-bilinear (Ayrı ayrı sürekli çift doğrusal dönüşümler)
@@ -149,6 +161,9 @@ $X$ bir Banach uzayı, $Y$ ve $Z$ normlu uzaylar ve $b \colon X \times Y \to Z$ 
 
 ::: proof
 $\lVert y \rVert \le 1$ için $T_y x = b(x, y)$ olsun. Sabit bir $x$ için, bütün bu $y$'lerde $\lVert T_y x \rVert \le \lVert b(x, \cdot) \rVert$ olur. @thm:baire-uniform-boundedness gereğince $C = \sup_{\lVert y \rVert \le 1} \lVert T_y \rVert$ sonludur. Demek ki $\lVert y \rVert \le 1$ için $\lVert b(x, y) \rVert \le C \lVert x \rVert$ olur ve sınır ölçekleme ile çıkar. O zaman $(x, y) \to (x_0, y_0)$ iken $b(x, y) - b(x_0, y_0) = b(x - x_0, y) + b(x_0, y - y_0)$, $0$'a yakınsar.
+:::
+
+::: lean prop:omap-bilinear
 :::
 
 ::: check chk:omap-banach-steinhaus

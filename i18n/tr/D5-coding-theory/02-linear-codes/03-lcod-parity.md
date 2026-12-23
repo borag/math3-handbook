@@ -1,7 +1,7 @@
 ---
 title: "Parite denetim matrisleri"
 source: content/D5-coding-theory/02-linear-codes/03-lcod-parity.md
-source_hash: "53a429b2"
+source_hash: "1a468242"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Alıcı sorar: bu kelime bir kod kelimesi midir? A1'in Hamming kodu bunu üç de
 ::: definition def:lcod-parity-check (Parite denetim matrisi)
 $k < n$ olan bir $[n, k]_q$ kodu $C$'nin bir **parite denetim matrisi** (parity check matrix), $\mathbb{F}_q$ üzerinde, rankı $n - k$ olan ve şunu sağlayan $(n - k) \times n$ boyutlu bir $H$ matrisidir:
 $$ C = \{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \} . $$ {#eq:lcod-check}
+:::
+
+::: lean def:lcod-parity-check
 :::
 
 $H$'nin her satırı, bütün kod kelimelerinin sağladığı bir doğrusal denklem, bir parite denetimidir. $H$, $\mathbb{F}_q$ üzerinde rankı $r$ olan bir $r \times n$ matris olsun. Onun [[null-space|sıfır uzayı]], her cisim üzerinde geçerli olan @thm:null-space-subspace teoreminin ispatı gereğince, bir alt uzaydır. $x \mapsto H x^{\mathsf T}$ dönüşümünün görüntüsü $\mathbb{F}_q^r$'dir, dolayısıyla @thm:rank-nullity-maps gereğince sıfır uzayının boyutu $k = n - r$'dir. Demek ki böyle her $H$, bir $[n, n - r]_q$ kodunun parite denetim matrisidir. Her kodun böyle bir matrisi olduğunu hâlâ göstermemiz gerekir.
@@ -27,6 +30,9 @@ $C$'nin bir parite denetim matrisidir. $k < n$ olan her $[n, k]_q$ kodunun bir p
 $H$'nin son $n - k$ sütunu bir birim matris oluşturur, dolayısıyla $H$'nin rankı $n - k$'dir. Yukarıdaki sayım gereğince onun $N$ sıfır uzayının boyutu $k$'dir. Sonra $H G^{\mathsf T} = -A^{\mathsf T} I_k + I_{n-k} A^{\mathsf T} = 0$'dır, dolayısıyla $G$'nin her satırı $N$'dedir ve $C \subseteq N$ olur. İki uzayın da boyutu $k$'dir, dolayısıyla $C = N$.
 
 $k \ge 1$ olan genel bir kod için, $[\, I_k \mid A \,]$ biçimine ulaşmak üzere konumlara bir permütasyon uygulayın (@thm:lcod-systematic), $H$'yi yukarıdaki gibi alın ve $H$'nin sütunlarına ters permütasyonu uygulayın. $k = 0$ için $H = I_n$ alın.
+:::
+
+::: lean prop:lcod-parity-from-generator
 :::
 
 ::: example ex:lcod-check-examples (Üç denetim matrisi)
@@ -58,6 +64,9 @@ Burada farklı konumlardaki sütunlar, vektör olarak eşit olsalar bile, farkl�
 $c$, ağırlığı $w$ olan bir kod kelimesi olsun. @eq:lcod-column-combination gereğince $\sum_{c_j \ne 0} c_j h_j = 0$ olur ve bütün katsayılar sıfırdan farklıdır. Demek ki $c_j \ne 0$ olan konumlardaki $w$ sütun doğrusal bağımlıdır ve $\delta \le w$ olur.
 
 Tersine, $\lvert J \rvert = \delta$ olan bir $J$ kümesinin konumlarındaki sütunlar bağımlı olsun. O zaman $j \in J$ için, en az biri sıfırdan farklı olan ve $\sum_{j \in J} x_j h_j = 0$ eşitliğini sağlayan $x_j$'ler vardır. $j \notin J$ için $x_j = 0$ yazın. $x$ kelimesi, ağırlığı en çok $\delta$ olan sıfırdan farklı bir kod kelimesidir, dolayısıyla $w \le \delta$.
+:::
+
+::: lean thm:lcod-columns
 :::
 
 Ancak ve ancak $H$'nin hiçbir sütunu sıfır değilse $d \ge 2$ olur. Ancak ve ancak, buna ek olarak, hiçbir sütun başka bir sütunun katı değilse $d \ge 3$ olur. $q = 2$ için bu, sütunların sıfırdan ve birbirinden farklı olduğunu söyler.

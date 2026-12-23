@@ -2,7 +2,7 @@
 title: "Dereceli halka"
 label: sec:rlr-graded
 source: content/A7-commutative-algebra/11-regular-local-rings/05-rlr-graded.md
-source_hash: "990142d9"
+source_hash: "64d365bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rl
 olur. İki binom katsayısı da $n$'nin, baş terimi $n^d/d!$ olan polinomlarıdır, dolayısıyla sağ taraf derecesi en çok $d - 1$ olan bir polinomdur. O hâlde $A$'nın Hilbert-Samuel polinomunun (Bölüm 9) $d(A)$ derecesi en çok $d - 1$'dir; bu, $d(A) = \dim A = d$ ile çelişir (@thm:hsam-dimension). Demek ki $\varphi$ bir izomorfizmadır.
 :::
 
+::: lean thm:rlr-graded
+:::
+
 İspat @thm:rlr-domain teoremini kullanmaz. Hatta o teoremin ikinci bir ispatına götürür, çünkü bir polinom halkasında bir çarpımın baş formu, çarpanların baş formlarının çarpımıdır (@exr:rlr-domain).
 
 ::: corollary cor:rlr-lengths (Düzenli bir yerel halkada uzunluklar)
@@ -37,6 +40,9 @@ $(A, \mathfrak{m}, k)$, boyutu $d$ olan düzenli bir yerel halka olsun. O zaman 
 
 ::: proof
 $\mathfrak{m}^i/\mathfrak{m}^{i+1}$ katmanının boyutu, derecesi $i$ olan formların boyutu, yani $\binom{i+d-1}{d-1}$'dir. $i < n$ üzerinden toplamak, baş terimi $n^d/d!$ olan uzunluğu verir. $d = 0$ için uzunluk $1$'dir.
+:::
+
+::: lean cor:rlr-lengths
 :::
 
 Demek ki uzunluklar, halka ne olursa olsun, boyutu $d$ olan düzenli bir yerel halkayı boyutu $d$ olan afin uzay olarak görür. $\mathbb{Z}[x]_{(p, x)}$ ve $\mathbb{F}_p[x, y]_{(x, y)}$ için uzunluklar aynıdır. İkinci iddianın karşıtı geçersizdir. $k[x, y]/(x^2, xy)$'nin yerel halkasının katlılığı $1$'dir ve bu halka düzenli değildir.

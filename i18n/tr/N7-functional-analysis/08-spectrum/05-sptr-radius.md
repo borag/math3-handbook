@@ -1,7 +1,7 @@
 ---
 title: "Spektral yarıçap"
 source: content/N7-functional-analysis/08-spectrum/05-sptr-radius.md
-source_hash: "1bb7a3fa"
+source_hash: "6af0268f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ ve çarpanlar birbiriyle değişmelidir. Hiçbir $z_j$, $\sigma(T)$ içinde değ
 Şimdi bir $j$ için $z_j \in \sigma(T)$ olsun ve $p(T) - w$'nin sınırlı bir $B$ tersi olduğunu varsayın. $C$, öteki çarpanların çarpımının $c$ katı olmak üzere $p(T) - w = (T - z_j) C = C (T - z_j)$ yazın. O zaman $(T - z_j)(C B) = I$ ve $(B C)(T - z_j) = I$ olur. Demek ki $T - z_j$'nin bir sol tersi ve bir sağ tersi vardır. Bunlar eşittir ve $T - z_j$'nin sınırlı tersi $C B$'dir; bu, $z_j \in \sigma(T)$ ile çelişir. Demek ki, ancak ve ancak bir $z_j \in \sigma(T)$ için $p(z_j) = w$ ise $w \in \sigma(p(T))$ olur.
 :::
 
+::: lean prop:sptr-polynomial-mapping
+:::
+
 Buna polinomlar için **spektral dönüşüm teoremi** (spectral mapping theorem) denir. Örneğin $\sigma(T^n) = \{ z^n : z \in \sigma(T) \}$'dir. $\sigma(T^n)$, $\lVert T^n \rVert$ yarıçaplı diskin içinde olduğundan, her $z \in \sigma(T)$ için $|z|^n \le \lVert T^n \rVert$ olur.
 
 ## Gelfand formülü
@@ -48,6 +51,9 @@ $$ |f(T^n x)| \le \rho^{n+1} \max_{|z| = \rho} |f(R(z) x)| \le C_\rho \, \rho^{n
 $\lVert f \rVert \le 1$ olan $f$'ler üzerinden en büyük değeri alın. @cor:hahn-separates-points sonucunun karmaşık biçimi (@exr:hahn-complex-real) gereğince bu değer $\lVert T^n x \rVert$'tir, dolayısıyla $\lVert T^n \rVert \le C_\rho \rho^{n+1}$ olur. O zaman $\lVert T^n \rVert^{1/n} \le (C_\rho \rho)^{1/n} \rho \to \rho$ olur.
 :::
 
+::: lean thm:sptr-gelfand
+:::
+
 Buna Gelfand'ın **spektral yarıçap formülü** (spectral radius formula) denir. Bir matris için bu, @thm:man-gelfand teoremidir ve A2, Kısım 14.6'da verilen söz böylece yerine gelir.
 
 ## Kaydırma ve Volterra operatörü
@@ -60,6 +66,9 @@ $L^2[0, 1]$ üzerindeki $V$ Volterra operatörünün özdeğeri yoktur ve $\sigm
 
 ::: proof
 @prop:bop-volterra-powers gereğince $\lVert V^n \rVert \le 1/n!$'dir ve $(1/n!)^{1/n} \to 0$ olur. @thm:sptr-gelfand gereğince $r(V) = 0$, dolayısıyla $\sigma(V) \subseteq \{0\}$ olur. @thm:sptr-nonempty gereğince $\sigma(V) = \{0\}$'dır. @ex:sptr-volterra-no-eigenvalue, $V$'nin özdeğeri olmadığını gösterir. @prop:bop-volterra-range gereğince görüntü kümesi yoğundur ve $L^2[0, 1]$'in tamamı değildir. Demek ki $0 \in \sigma_c(V)$ olur.
+:::
+
+::: lean prop:sptr-volterra
 :::
 
 Böylece Bölüm 3'te verilen söz yerine gelir: $\lVert V^n \rVert^{1/n}$'nin limiti $V$'nin spektral yarıçapıdır ve $V$'nin spektrumu $\{0\}$'dır. @fig:sptr-gelfand içindeki resim $\lVert V^n \rVert^{1/n}$ kestirimlerini $\lVert S^n \rVert^{1/n} = 1$ ile karşılaştırıyor. Her $z \ne 0$, $V$'nin rezolvent kümesindedir. Demek ki, @thm:bop-volterra-inverse teoreminin $z = 1/\lambda$ ile bulduğu gibi, $(z - V) f = g$ denkleminin her $g$ için tek bir $f \in L^2[0, 1]$ çözümü vardır.

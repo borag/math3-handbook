@@ -1,7 +1,7 @@
 ---
 title: "Bir eğri ve fonksiyonları"
 source: content/G7-algebraic-varieties/01-affine-varieties/01-avar-opening.md
-source_hash: "48857319"
+source_hash: "f7f8ec59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $\varphi$ dönüşümü $k$'yi $C$ üzerine gönderir. $a \neq 0$ olan bir $(a, 
 
 ::: proof
 $\varphi(t)$ noktası $C$ üzerindedir, çünkü $(t^3 - t)^2 = t^2(t^2 - 1)^2$'dir ve $x = t^2 - 1$'de $x^3 + x^2 = x^2(x + 1) = (t^2 - 1)^2t^2$'dir. $a \neq 0$ olmak üzere $(a, b) \in C$ olsun ve $t = b/a$ koyun. $b^2 = a^3 + a^2$ eşitliğini $a^2$'ye bölmek $t^2 = a + 1$ verir. Demek ki $a = t^2 - 1$ ve $b = ta = t^3 - t$'dir; bu, $\varphi(t) = (a, b)$ demektir. Tersine, $a \neq 0$ olmak üzere $\varphi(s) = (a, b)$ olması $s = b/a$ verir. $a = 0$ ise $b^2 = 0$, dolayısıyla $b = 0$'dır ve ancak ve ancak $t^2 = 1$ ise $\varphi(t) = (0, 0)$ olur.
+:::
+
+::: lean prop:avar-node-points
 :::
 
 $k$'nin karakteristiği $2$ değilse $1 \neq -1$'dir ve eğri orijinden iki kez geçer. Karakteristik $2$'de $1 = -1$'dir ve $\varphi$ bir birebir eşlemedir. O zaman denklem $(y + x)^2 = x^3$ olarak okunur, dolayısıyla $x$ ve $y + x$ koordinatları $C$'yi @sec:avar-maps kısmındaki sivri noktalı kübiğe dönüştürür. “Düğüm” hakkındaki bir önerme, karakteristiğin $2$'den farklı olmasını gerektirir.

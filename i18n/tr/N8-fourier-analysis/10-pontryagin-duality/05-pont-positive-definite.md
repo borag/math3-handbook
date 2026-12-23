@@ -1,7 +1,7 @@
 ---
 title: "Pozitif tanımlı fonksiyonlar"
 source: content/N8-fourier-analysis/10-pontryagin-duality/05-pont-positive-definite.md
-source_hash: "a1426c07"
+source_hash: "d4abb9c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:pont-positive-definite (Pozitif tanımlı fonksiyon)
 $G$ değişmeli bir grup olsun. Aşağıdaki koşulu sağlayan bir $\varphi \colon G \to \mathbb{C}$ fonksiyonuna **pozitif tanımlı fonksiyon** (positive definite function) denir:
 $$ \sum_{j, k = 1}^{m} \varphi(x_j - x_k) \, z_j \, \overline{z_k} \ge 0 \qquad \text{şunların hepsi için: } m \ge 1 , \; x_1, \dots, x_m \in G , \; z_1, \dots, z_m \in \mathbb{C} . $$ {#eq:pont-positive-definite}
+:::
+
+::: lean def:pont-positive-definite
 :::
 
 $m = 1$ için bu, $\varphi(0) \ge 0$ verir. $x, 0$ noktalarının matrisleri Hermitseldir ve determinantları en az $0$'dır, dolayısıyla şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: Kürenin izometrileri
 source: content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md
-source_hash: "1ae407c5"
+source_hash: "772c767a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ ve $|x - y|^2 = 2 - 2 \lan
 
 Her $A \in \mathrm{O}(3)$ ortogonal matrisi iç çarpımları korur, bu yüzden küreyi kendisine götürür ve bir izometridir. Karşıtı, bu kısmın ana teoremidir.
 
-::: theorem thm:sph-isometries (Kürenin izometrileri)
+::: theorem thm:sph-isometries (Kürenin izometrileri) {lean="none: the proof is long and is left to a later pass"}
 $S^2$'nin her izometrisi, tek bir ortogonal matrisin kısıtlamasıdır. Böylece kürenin izometrileri bir grup oluşturur ve bu grup $\mathrm{O}(3)$'tür.
 :::
 
@@ -56,7 +56,7 @@ Böylece $g(x)$ ile $x$'in koordinatları aynıdır ve $g(x) = x$ olur. Yani her
 
 Bölüm 2, düzlemin her izometrisinin doğrulara göre en çok üç yansımanın çarpımı olduğunu ispatlar. Aynısı kürede de geçerlidir, yalnızca doğruların yerine büyük çemberler gelir. @fig:sph-reflections içindeki resim ispatı adım adım izler.
 
-::: theorem thm:sph-three-reflections (Üç yansıma)
+::: theorem thm:sph-three-reflections (Üç yansıma) {lean="none: the proof needs the isometries of the sphere as orthogonal matrices, which this library has not stated yet"}
 $S^2$'nin her izometrisi, büyük çemberlere göre en çok üç yansımanın çarpımıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bir doğru demetinin derecesi"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/05-divl-degree.md
-source_hash: "3c595e09"
+source_hash: "0831ae81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ \partial \log h_0 = - \frac{\bar{z} \, dz}{1 + z \bar{z}} , \qquad \Theta = -
 olur; burada $\frac{\partial}{\partial \bar{z}} \frac{\bar{z}}{1 + z \bar{z}} = \frac{1}{(1 + z \bar{z})^2}$ ve @eq:sdf-area kullanılır. $i/(2 \pi)$ ile çarpmak birinci formülü verir. Kutupsal koordinatlarda $|z| < R$ diski üzerindeki integral şudur:
 $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} = \Big[ - \frac{1}{1 + r^2} \Big]_0^R = \frac{R^2}{1 + R^2} , $$ {#eq:divl-fs-disc}
 $R \to \infty$ için bu $1$'e gider.
+:::
+
+::: lean prop:divl-fubini-study
 :::
 
 Demek ki @eq:divl-degree-od eşitliğinin dediği gibi $\deg O(1) = 1$'dir. Metrik doğaldır: $O(-1)$ totolojik demeti üzerinde $(z, 1)$ vektörünün $\mathbb{C}^2$ içindeki uzunluğunun karesi $|z|^2 + 1$'dir ve dual metrik $h_0$'dır. @eq:divl-fubini-study içindeki yoğunluk, birim kürenin stereografik izdüşüm altındaki alanının, toplam alanı olan $4 \pi$'ye bölünmüşüdür. @fig:divl-fubini-study onu gösterir. $O(n)$ üzerindeki $h_0^n$ metriğinin eğriliği $h_0$'ınkinin $n$ katıdır, dolayısıyla integrali $n$'dir.

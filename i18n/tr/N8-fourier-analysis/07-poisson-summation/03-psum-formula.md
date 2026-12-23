@@ -1,7 +1,7 @@
 ---
 title: "Poisson toplama formülü"
 source: content/N8-fourier-analysis/07-poisson-summation/03-psum-formula.md
-source_hash: "53d16418"
+source_hash: "e575987a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bu, her $f \in \mathcal{S}(\mathbb{R})$ için geçerlidir.
 Birinci sınır $f$'yi integrallenebilir yapar. @prop:psum-periodization-coefficients gereğince @eq:psum-poisson eşitliğinin sol tarafı, katsayıları $\hat f(k)$ olan sürekli bir $f_{\mathrm{per}}$ fonksiyonuna mutlak yakınsar. İkinci sınır gereğince $\sum_k |\hat f(k)| < \infty$'dur. Demek ki @thm:fser-absolute-convergence sürekli $f_{\mathrm{per}}$ fonksiyonuna uygulanır: Fourier serisi ona düzgün yakınsar. Bu, @eq:psum-poisson eşitliğidir ve $x = 0$, @eq:psum-poisson-zero eşitliğini verir.
 
 $f \in \mathcal{S}(\mathbb{R})$ ise @thm:ftr-schwartz-invariant gereğince $\hat f \in \mathcal{S}(\mathbb{R})$'dir ve iki fonksiyon da $\delta = 1$ ile @eq:psum-decay koşulunu sağlar.
+:::
+
+::: lean thm:psum-poisson
 :::
 
 @eq:psum-poisson özdeşliğine **Poisson toplama formülü** (Poisson summation formula) denir. Gauss fonksiyonu durumu, N5'in teta fonksiyonu için ifade ettiği olgudur ve Kısım 7.4 ona geri döner.
@@ -60,6 +63,9 @@ Tersinir bir gerçek $n \times n$ matrisi $A$ için, $A$'nın sütunlarının ta
 ::: definition def:psum-lattice-dual (Dual kafes)
 $L$, $\mathbb{R}^n$'de bir kafes olsun. Şu kümeye $L$ için **dual kafes** (dual lattice) denir:
 $$ L^* = \{ w \in \mathbb{R}^n : w \cdot v \in \mathbb{Z} \text{ şu vektörlerin her biri için: } v \in L \} . $$ {#eq:psum-lattice-dual}
+:::
+
+::: lean def:psum-lattice-dual
 :::
 
 $L = A\mathbb{Z}^n$ için $w$ üzerindeki koşul, her $m \in \mathbb{Z}^n$ için $w \cdot Am = (A^{\mathsf T} w) \cdot m \in \mathbb{Z}$ olmasıdır. Bu, $A^{\mathsf T} w \in \mathbb{Z}^n$ demektir. Demek ki şu geçerlidir:

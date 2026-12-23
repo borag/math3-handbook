@@ -1,7 +1,7 @@
 ---
 title: "Düz morfizmalar"
 source: content/G13-schemes/11-flat-morphisms/02-flm-flat.md
-source_hash: "7df55f3f"
+source_hash: "70588ce1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $\operatorname{Spec}\mathbb{Z}[1/2] \to \operatorname{Spec}\mathbb{Z}$ morfizmas
 
 Bir eğri üzerinde düzlüğü görebiliriz. $C$, boyutu $1$ olan düzenli (@def:smo-regular) bir Noether tamlık şeması ve $\eta$ jenerik noktası olsun. $\mathbb{A}^1_k$, $\mathbb{P}^1_k$, $\operatorname{Spec}\mathbb{Z}$ ve bir ayrık değerleme halkasının spektrumu örnektir. $C$'nin boş olmayan her afin açık kümesi, bir $A$ Dedekind bölgesi için $\operatorname{Spec} A$'dır: $A$'nın yerel halkaları cisim ya da ayrık değerleme halkasıdır (@prop:rlr-dimension-one), dolayısıyla $A$ tam kapalıdır (@prop:intx-normal-local).
 
-::: proposition prop:flm-curve (Düzenli bir eğri üzerinde düz)
+::: proposition prop:flm-curve (Düzenli bir eğri üzerinde düz) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to C$, yukarıdaki gibi bir $C$ şemasına giden bir morfizma olsun.
 
 1. $X$ bir tamlık şeması olsun. O zaman $f$, ancak ve ancak $f(X)$, $C$'de yoğun ise düzdür.

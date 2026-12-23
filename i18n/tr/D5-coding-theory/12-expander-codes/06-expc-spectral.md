@@ -1,7 +1,7 @@
 ---
 title: "Özdeğerlerden genişleme"
 source: content/D5-coding-theory/12-expander-codes/06-expc-spectral.md
-source_hash: "2393d592"
+source_hash: "1b73135b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $G$, $N$ köşe üzerinde $d$-düzenli bir çizge olsun ve $n = Nd/2$ ayrıtın�
 2. her $v$ köşesi için ve $H_0$'ın her $(h_1, \dots, h_d)$ satırı için:
 3. | uzunluğu $n$ olan ve $v$'deki $k$. ayrıtın yerinde $h_k$ elemanı, başka yerlerde 0 bulunan bir satır yazın
 4. çıktı: $N(d - k_0)$ satırın matrisi
+:::
+
+::: lean alg:expc-tanner
 :::
 
 ```go file=examples/D5/expander/expander.go region=tanner

@@ -1,7 +1,7 @@
 ---
 title: "Eğrilerin deliği yoktur"
 source: content/G13-schemes/06-separated-and-proper/08-vlc-curves.md
-source_hash: "4e48564c"
+source_hash: "47c349dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $c$ noktası çıkarılmış bir $C$ eğrisinden has bir $X$ şemasına giden bi
 
 Ölçüt yalnızca $\operatorname{Spec}\mathcal{O}_{C,c}$'den çıkan bir morfizma verir. Bu şema $c$'nin her komşuluğundan küçüktür. Ondan çıkmamıza izin veren koşul sonlu tipliliktir.
 
-::: lemma lem:vlc-spread (Bir yerel halkadan yayma)
+::: lemma lem:vlc-spread (Bir yerel halkadan yayma) {lean="none: the proof is long and is left to a later pass"}
 $C$ ve $X$, $S$ üzerinde şemalar olsun; burada $C$ bir tamlık şeması, $X$ ise $S$ üzerinde yerel sonlu tiplidir. $c \in C$ ve $h : \operatorname{Spec}\mathcal{O}_{C,c} \to X$ bir $S$-morfizması olsun. O zaman $c$'nin bir $V$ açık komşuluğu ve $\operatorname{Spec}\mathcal{O}_{C,c} \to V$ ile bileşkeden sonra $h$'yi veren bir $v : V \to X$ $S$-morfizması vardır.
 :::
 
@@ -30,7 +30,7 @@ $V = \operatorname{Spec} A_g$ ve $v$, $\varphi : B \to A_g$'nin morfizması olsu
 
 Bir $k$ cismi üzerinde bir *normal eğri*, burada, $k$ üzerinde sonlu tipli, boyutu $1$ olan, normal ve ayrılmış bir tamlık şemasıdır.
 
-::: theorem thm:vlc-extend (Normal eğrilerden çıkan morfizmalar genişler)
+::: theorem thm:vlc-extend (Normal eğrilerden çıkan morfizmalar genişler) {lean="none: the proof is long and is left to a later pass"}
 $C$, bir $k$ cismi üzerinde bir normal eğri, $U$, $C$'nin boş olmayan bir açık alt şeması ve $X$, $k$ üzerinde has olsun. O zaman her $u : U \to X$ $k$-morfizması yalnız bir $C \to X$ $k$-morfizmasına genişler.
 :::
 
@@ -56,7 +56,7 @@ Teorem @prop:cdiv-extend önermesini genişletir. Orada $k$ cebirsel kapalı, e�
 
 Teoremin ispatında $k$ cismini yalnızca ayrık değerleme halkalarını bulmak için kullandık. Bir Dedekind bölgesinin asalları da onları verir.
 
-::: proposition prop:vlc-dedekind (Rasyonel noktalar tam sayı noktalarıdır)
+::: proposition prop:vlc-dedekind (Rasyonel noktalar tam sayı noktalarıdır) {lean="none: the proof is long and is left to a later pass"}
 $A$, kesirler cismi $K$ olan bir [[dedekind-domain|Dedekind bölgesi]] ve $X$, $\operatorname{Spec} A$ üzerinde has olsun. O zaman $X$'in $\operatorname{Spec} A$ üzerinde, değerleri $K$'de olan her noktası, değerleri $A$'da olan yalnız bir noktaya genişler:
 $$ X(A) = X(K) . $$ {#eq:vlc-dedekind}
 :::
@@ -75,7 +75,7 @@ $\mathbb{P}^1(\mathbb{Q})$'nun $(2/3 : 4/5) = (5 : 6)$ noktası, $13$'e kadar ol
 
 Has olmayan bir şema, eksik noktaları olan has bir şema olabilir. Afin doğru, $\infty$'u çıkarılmış $\mathbb{P}^1_k$'dir. $k$ üzerinde has bir şemanın bir açık alt şeması $k$ üzerinde ayrılmıştır ve sonlu tiplidir. Nagata başka hiçbir şeye ihtiyaç olmadığını ispatladı.
 
-::: theorem thm:vlc-nagata (Kompaktlaştırma)
+::: theorem thm:vlc-nagata (Kompaktlaştırma) {lean="none: the proof needs Nagata's compactification theorem, which Mathlib does not have"}
 $S$ kuazi kompakt ve kuazi ayrılmış bir şema, $X \to S$ ise ayrılmış ve sonlu tipli olsun. O zaman $S$ üzerinde has olan bir $\overline{X}$ şeması ve $S$ üzerinde bir $X \to \overline{X}$ açık daldırması vardır.
 :::
 

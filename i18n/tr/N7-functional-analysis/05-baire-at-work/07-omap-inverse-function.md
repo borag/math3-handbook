@@ -1,7 +1,7 @@
 ---
 title: "Ters fonksiyon teoremi"
 source: content/N7-functional-analysis/05-baire-at-work/07-omap-inverse-function.md
-source_hash: "bcf0d1a2"
+source_hash: "c397cf6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $X$ ve $Y$ Banach uzayları, $U \subseteq X$ açık, $f \colon U \to Y$ bir $C^1
 
 ::: proof
 $D f(a)$, Banach uzayları arasında sınırlı ve birebir örten bir dönüşümdür, dolayısıyla tersi @thm:omap-bounded-inverse gereğince sınırlıdır. Demek ki $D f(a)$ tersinirdir ve @thm:bder-inverse-function uygulanır.
+:::
+
+::: lean cor:omap-inverse-function
 :::
 
 Aynı biçimde Newton yöntemi (@thm:bder-newton), $f$'nin, $D f(p)$'nin birebir örten ve $D f$'nin Lipschitz olduğu bir $p$ sıfırının yakınında yakınsar.

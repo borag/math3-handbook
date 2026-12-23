@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: ℂ üzerinde batırmalar"
 source: content/G13-schemes/10-smooth-morphisms/11-smo-link-g4.md
-source_hash: "a4bc3139"
+source_hash: "754aba8d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım, G4'ten manifoldları bilen okurlar içindir. Sonraki hiçbir bölüm
 
 Bu kısımdaki bütün şemalar $\mathbb{C}$ üzerinde sonlu tiplidir. $X = V(h_1, \dots, h_m) \subseteq \mathbb{A}^N_{\mathbb{C}}$ için kapalı noktaların $X(\mathbb{C})$ kümesi $\mathbb{C}^N$'nin bir alt kümesidir ve alışılmış topolojiyi taşır. Böyle iki şema arasındaki bir morfizma polinomlarla verilir, dolayısıyla karmaşık noktalar üzerinde süreklidir. Bu yüzden topoloji gömmeye bağlı değildir ve onu bütün $X$'ler için yapıştırabiliriz. $X$, $\mathbb{C}$ üzerinde pürüzsüz ise $X(\mathbb{C})$ bir karmaşık manifolddur. Afin varyeteler için bu, G7'nin Kısım 5.8'idir (@sec:tspc-link-g4). Göreli ifade şudur.
 
-::: proposition prop:smo-submersion (Batırmalar)
+::: proposition prop:smo-submersion (Batırmalar) {lean="none: the statement compares with the submersions of G4, a link that is left to a later pass"}
 $f : X \to S$, $\mathbb{C}$ üzerindeki pürüzsüz şemaların bir morfizması ve $x \in X(\mathbb{C})$ olsun. O zaman $f$, ancak ve ancak $X(\mathbb{C}) \to S(\mathbb{C})$ holomorf dönüşümü $x$'te bir batırma ise $x$'te pürüzsüzdür. Bu durumda, $x$'in yakınında ve uygun yerel koordinatlarda, $d$ göreli boyut olmak üzere, bir $\mathbb{C}^{e + d} \to \mathbb{C}^e$ izdüşümüdür. $f$, $x$'te étale ise $x$'in bir komşuluğundan bir açık küme üzerine biholomorf bir dönüşümdür.
 :::
 

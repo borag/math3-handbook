@@ -1,7 +1,7 @@
 ---
 title: "Diferansiyeller"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/08-cdiv-differentials.md
-source_hash: "5a171f2f"
+source_hash: "b7092e9f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Tersine, $a \in k(x)[Y]$ için $\delta(a(x, y)) = a_x(x, y) - a_Y(x, y) \, G_x(x
 
 ::: definition def:cdiv-differential (Rasyonel diferansiyel)
 $C$ üzerinde bir **rasyonel diferansiyel** (rational differential), $k(C)$'nin türetmelerinin uzayından $k(C)$'ye giden $k(C)$-doğrusal bir dönüşümdür. $f \in k(C)$ için $df$ diferansiyeli $\delta \mapsto \delta(f)$ dönüşümüdür.
+:::
+
+::: lean def:cdiv-differential
 :::
 
 Lemma gereğince rasyonel diferansiyeller $k(C)$ üzerinde, boyutu $1$ olan bir vektör uzayı oluşturur. $d(fg) = f \, dg + g \, df$'dir ve $c \in k$ için $dc = 0$'dır. $dx \ne 0$ ise her rasyonel diferansiyel, yalnız bir $f \in k(C)$ ile $f \, dx$'tir. Karakteristik $0$'da, sabit olmayan her $x$ için $dx \ne 0$'dır, çünkü $k(C)$, $k(x)$ üzerinde ayrılabilirdir. Karakteristik $p > 0$'da $d(x^p) = px^{p - 1}dx = 0$'dır.
@@ -57,6 +60,9 @@ $p$'de $\omega = h \, dt$ olsun. $h$'nin $p$'de mertebesi $N$ olan bir kutbu var
 
 ::: definition def:cdiv-residue (Rezidü)
 $\operatorname{char} k = 0$ olsun. Bir $\omega = h \, dt$ için, $p$'deki **rasyonel diferansiyelin rezidüsü** (residue of a rational differential) $\operatorname{Res}_p\omega = a_{-1}$'dir, yani $h$'nin $p$'deki bir $t$ yerel üretecine göre Laurent serisindeki $t^{-1}$'in katsayısıdır.
+:::
+
+::: lean def:cdiv-residue
 :::
 
 ::: lemma lem:cdiv-residue (Rezidü $t$'ye bağlı değildir) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}

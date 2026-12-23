@@ -1,7 +1,7 @@
 ---
 title: "Eşlenikler"
 source: content/N7-functional-analysis/08-spectrum/02-sptr-adjoint.md
-source_hash: "c8e8165b"
+source_hash: "4dac7a55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $T \in B(H_1, H_2)$ ve $y \in H_2$ olsun. $H_1$ üzerindeki $x \mapsto \langle y
 $T \in B(H_1, H_2)$ olsun. Her $y \in H_2$ için $T^* y$, $H_1$'in şu koşulu sağlayan tek vektörü olsun:
 $$ \langle T^* y, x \rangle = \langle y, T x \rangle \quad \text{şu uzaydaki her vektör için: } x \in H_1 , $$ {#eq:sptr-adjoint}
 bu vektör @thm:hilb-riesz-frechet gereğince vardır. $T^* \colon H_2 \to H_1$ dönüşümüne $T$'nin **Hilbert uzayı eşleniği** (Hilbert space adjoint) denir.
+:::
+
+::: lean def:sptr-hilbert-adjoint
 :::
 
 @eq:sptr-adjoint eşitliğinin karmaşık eşleniği, yuvaları yer değiştirmiş aynı kuralı verir: $\langle x, T^* y \rangle = \langle T x, y \rangle$. $T^* y$'nin tekliği gereğince, $T^*$'ın yerinde @eq:sptr-adjoint eşitliğini sağlayan bir operatör $T^*$'a eşittir.
@@ -40,6 +43,9 @@ Demek ki $\lVert T^* y \rVert \le \lVert T \rVert \lVert y \rVert$ ve $\lVert T^
 Madde 4 için $\lVert T^* T \rVert \le \lVert T^* \rVert \lVert T \rVert = \lVert T \rVert^2$ olur. Tersine, her $x \in H_1$ için şu geçerlidir:
 $$ \lVert T x \rVert^2 = \langle T x, T x \rangle = \langle T^* T x, x \rangle \le \lVert T^* T \rVert \lVert x \rVert^2 , $$
 dolayısıyla $\lVert T \rVert^2 \le \lVert T^* T \rVert$ olur. Madde 5 için, 3. madde $T^* (T^{-1})^* = (T^{-1} T)^* = I$ ve $(T^{-1})^* T^* = (T T^{-1})^* = I$ verir.
+:::
+
+::: lean thm:sptr-adjoint
 :::
 
 Madde 4, normu çarpıma ve eşleniğe bağlar. Kısım 8.6 onu normal bir operatörün spektral yarıçapını bulmak için kullanır.
@@ -74,6 +80,9 @@ $T$ ile $T^*$ yer değiştirince de aynısı geçerlidir: $\ker T = T^*(H_2)^\pe
 Bir $y \in H_2$ vektörü, ancak ve ancak her $x \in H_1$ için $\langle T^* y, x \rangle = 0$ ise $\ker T^*$ içindedir. @eq:sptr-adjoint gereğince bu, her $x$ için $\langle y, T x \rangle = 0$ olduğunu, yani $y \in T(H_1)^\perp$ olduğunu söyler. İki yanın ortogonal tümleyenini alın. @prop:hilb-perp-perp gereğince $(T(H_1)^\perp)^\perp$, $T(H_1)$'in kapanışıdır. $T^{**} = T$ olduğundan son iki formül, ilk ikisini $T^*$'a uygulayarak çıkar.
 :::
 
+::: lean prop:sptr-kernel-range
+:::
+
 Demek ki $T$'nin görüntü kümesi, ancak ve ancak $T^*$ birebir ise yoğundur. Sağa kaydırma için $\ker S^*$, $(x_1, 0, 0, \ldots)$ dizilerinden oluşur ve gerçekten de $S$'nin görüntü kümesi, tümleyeni $e_1$ ile gerilen $\{ x : x_1 = 0 \}$ kapalı alt uzayıdır. $V$ için $V^* g = 0$, her $y$ için $\int_y^1 g = 0$ verir, dolayısıyla $g = 0$ olur. Böylece, @prop:bop-volterra-range önermesinin yaklaşımla bulduğu gibi, $V$'nin görüntü kümesi yoğundur.
 
 ## Banach uzayı eşleniği
@@ -82,6 +91,9 @@ Bir Banach uzayının iç çarpımı yoktur, ama duali vardır. A2'nin dual dön
 
 ::: definition def:sptr-banach-adjoint (Banach uzayı eşleniği)
 $X$ ve $Y$ Banach uzayları ve $T \in B(X, Y)$ olsun. $T' g = g \circ T$, yani $(T' g)(x) = g(T x)$ ile verilen $T' \colon Y^* \to X^*$ dönüşümüne $T$'nin **Banach uzayı eşleniği** (Banach space adjoint) denir.
+:::
+
+::: lean def:sptr-banach-adjoint
 :::
 
 $g \circ T$ fonksiyoneli doğrusal ve sınırlıdır ve $\lVert g \circ T \rVert \le \lVert g \rVert \lVert T \rVert$ olur. Demek ki $T'$ sınırlı bir operatördür ve $\lVert T' \rVert \le \lVert T \rVert$ olur. Gerçekte $\lVert T' \rVert = \lVert T \rVert$'dir. $T x \ne 0$ olan bir $x \in X$ alın. Kısım 4.3'ün normlayan fonksiyonelleri, karmaşık biçimleriyle (@exr:hahn-complex-real), $\lVert g \rVert = 1$ ve $g(T x) = \lVert T x \rVert$ olan bir $g \in Y^*$ verir. O zaman $\lVert T x \rVert = |(T' g)(x)| \le \lVert T' \rVert \lVert x \rVert$ olur.

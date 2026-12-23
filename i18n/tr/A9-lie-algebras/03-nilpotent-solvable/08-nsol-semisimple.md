@@ -1,7 +1,7 @@
 ---
 title: "Radikal ve yarı basit cebirler"
 source: content/A9-lie-algebras/03-nilpotent-solvable/08-nsol-semisimple.md
-source_hash: "568db765"
+source_hash: "8776e984"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $k$ cismi, $\mathbb{C}$ üzerinde olan örneklere kadar herhangi bir cisimdir.
 
 ::: definition def:nsol-semisimple (Yarı basit Lie cebiri)
 Sonlu boyutlu bir $L$ Lie cebirine, $L \ne 0$ ve $\operatorname{Rad} L = 0$ ise **yarı basit Lie cebiri** (semisimple Lie algebra) denir.
+:::
+
+::: lean def:nsol-semisimple
 :::
 
 ::: example ex:nsol-semisimple-examples (Yarı basit olanlar ve olmayanlar)
@@ -36,6 +39,9 @@ $L \ne 0$ sonlu boyutlu bir Lie cebiri olsun. O zaman $L$, ancak ve ancak $L$'ni
 
 ::: proof
 Değişmeli bir ideal çözülebilirdir, dolayısıyla $\operatorname{Rad} L$'nin içindedir. Böylece $L$ yarı basitse her değişmeli ideal $0$'dır. Tersine, $R = \operatorname{Rad} L \ne 0$ olduğunu varsayın. $R$ çözülebilir olduğundan, $R^{(m+1)} = 0$ iken $0$ olmayan bir $R^{(m)}$ türetilmiş terimi vardır. Her $R^{(i)}$, $i$ üzerinden tümevarımla, $L$'nin bir idealidir, çünkü $I$ ve $J$, $L$'nin idealleri iken $[I, J]$ de $L$'nin bir idealidir (@sec:nsol-solvable). Demek ki $R^{(m)}$, $L$'nin sıfırdan farklı bir idealidir ve $[R^{(m)}, R^{(m)}] = R^{(m+1)} = 0$ eşitliği onun değişmeli olduğunu gösterir.
+:::
+
+::: lean prop:nsol-no-abelian
 :::
 
 @exr:nsol-no-abelian alıştırması değişmeli ideallerin yerine nilpotent idealleri koyar.

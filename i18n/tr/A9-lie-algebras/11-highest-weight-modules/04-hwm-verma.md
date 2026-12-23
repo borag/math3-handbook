@@ -1,7 +1,7 @@
 ---
 title: "Verma modülleri"
 source: content/A9-lie-algebras/11-highest-weight-modules/04-hwm-verma.md
-source_hash: "1c7c5853"
+source_hash: "a7923397"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ $y^av_\lambda$ tabanı ağırlık vektörlerinden oluşur. Bir ağırlığın ka
 
 ::: definition def:hwm-partition-function (Kostant bölüntü fonksiyonu)
 $\gamma \in H^*$ için $p(\gamma)$, $\sum_{\beta \in \Phi^+} a_\beta\beta = \gamma$ olan $a_\beta \geq 0$ tam sayılarının $(a_\beta)_{\beta \in \Phi^+}$ ailelerinin sayısı olsun. $p$ fonksiyonuna $\Phi^+$'nın **Kostant bölüntü fonksiyonu** (Kostant partition function) denir.
+:::
+
+::: lean def:hwm-partition-function
 :::
 
 Demek ki sıfırlardan oluşan aileden ötürü $p(0) = 1$'dir ve $\gamma \notin Q^+$ ise $p(\gamma) = 0$'dır.

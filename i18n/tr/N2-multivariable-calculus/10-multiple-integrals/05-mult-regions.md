@@ -1,7 +1,7 @@
 ---
 title: Grafikler arasındaki bölgeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/05-mult-regions.md
-source_hash: "d04387f9"
+source_hash: "ee0fa6ed"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ D = \{ (x, y) : a \le x \le b, \ g(x) \le y \le h(x) \} $$
 birinci türden bir bölgedir. $p, q \colon [c, d] \to \mathbb{R}$ sürekli ve $p \le q$ olsun. Şu küme
 $$ D = \{ (x, y) : c \le y \le d, \ p(y) \le x \le q(y) \} $$
 ikinci türden bir bölgedir.
+:::
+
+::: lean def:mult-region-types
 :::
 
 Birinci türden bir bölgenin sınırı, iki grafikten ve en çok iki düşey doğru parçasından oluşur. Bunların içeriği @prop:content-zero-graph gereğince sıfırdır. Bu yüzden bölge Jordan ölçülebilirdir ve bölge üzerindeki her sürekli fonksiyon @prop:mult-continuous-region gereğince integrallenebilirdir. Aynısı, @fig:mult-region-type-2 ile gösterilen ikinci tür için de geçerlidir.

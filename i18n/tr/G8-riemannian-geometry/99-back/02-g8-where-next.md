@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/G8-riemannian-geometry/99-back/02-g8-where-next.md
-source_hash: "69f75070"
+source_hash: "3ad128f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

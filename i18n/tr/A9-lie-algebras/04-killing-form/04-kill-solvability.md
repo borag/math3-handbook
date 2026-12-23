@@ -1,7 +1,7 @@
 ---
 title: "Çözülebilirlik için Cartan ölçütü"
 source: content/A9-lie-algebras/04-killing-form/04-kill-solvability.md
-source_hash: "3a01276e"
+source_hash: "888850f3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $L$, $k \subseteq \mathbb{C}$ üzerinde bir Lie cebiri olsun. Bütün $x \in [L,
 
 ::: proof
 $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$ cebirinin türetilmiş cebiri $\operatorname{ad} [L, L]$'dir ve $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) = \kappa(x, y)$'dir. Demek ki @thm:kill-cartan-solvable gereğince $\operatorname{ad} L$ çözülebilirdir. $\operatorname{ad}$'in çekirdeği, değişmeli olan $Z(L)$'dir ve $L/Z(L) \cong \operatorname{ad} L$'dir. Demek ki @prop:nsol-solvable-closed gereğince $L$ çözülebilirdir.
+:::
+
+::: lean cor:kill-solvable-killing
 :::
 
 Lie teoremi karşıtta işe karışır. Karşıt her modül için geçerlidir.

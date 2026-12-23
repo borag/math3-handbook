@@ -1,7 +1,7 @@
 ---
 title: "Green özdeşlikleri ve Green fonksiyonu"
 source: content/N9-partial-differential-equations/04-green-poisson/02-pgn-representation.md
-source_hash: "0c5f95bd"
+source_hash: "c3b4339e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ Bilinmeyen $\partial_\nu u$'yu ortadan kaldırmak için $\Phi(y - x)$'in yerine,
 ::: definition def:pgn-green (Laplace operatörünün Green fonksiyonu)
 $U$ sınırlı bir açık küme olsun. Her $x \in U$ için, $\bar U$ üzerinde sürekli, $U$ üzerinde harmonik ve $y \in \partial U$ için $\Phi(y - x)$'e eşit olan bir $h_x$ fonksiyonunun var olduğunu varsayalım. O zaman $U$ için **Laplace operatörünün Green fonksiyonu** (Green's function of the Laplacian) şudur:
 $$ G(x, y) = \Phi(y - x) - h_x(y) , \qquad x \in U , \ y \in \bar U , \ y \ne x . $$ {#eq:pgn-green}
+:::
+
+::: lean def:pgn-green
 :::
 
 Kesin konuşursak bu, sınırda $0$ değeriyle $-\Delta$'nın Green fonksiyonudur. Sınır $0$'da tutulduğunda, $x$'teki bir birim kaynağın $y$'de oluşturduğu sıcaklıktır. Elektrikte $\partial U$, $0$ potansiyelinde bir iletkendir ve $-h_x$, $x$'in onun üzerine çektiği yükün potansiyelidir. Her $x$ için $h_x$ fonksiyonu, sürekli verilerle bir Dirichlet problemini çözer. Demek ki $U$ üzerinde Dirichlet problemi bütün sürekli veriler için çözülebiliyorsa $U$'nun bir Green fonksiyonu vardır. Bir yuvar için $G$'yi @sec:pgn-ball kısmında buluyoruz. @sec:pgn-perron genel kümeleri ele alır; @cor:pgn-green-exists oradaki koşulu verir.

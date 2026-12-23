@@ -1,7 +1,7 @@
 ---
 title: "Üreteç matrisleri"
 source: content/D5-coding-theory/02-linear-codes/02-lcod-generator.md
-source_hash: "d8d4daf9"
+source_hash: "7356d5b3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir tabanını bildiğimizde bir alt uzayı biliriz. Taban vektörlerini bir mat
 
 ::: definition def:lcod-generator (Üreteç matrisi)
 $k \ge 1$ olan bir $[n, k]_q$ kodu $C$'nin bir **üreteç matrisi** (generator matrix), $\mathbb{F}_q$ üzerinde, satırları $C$'nin bir tabanını oluşturan $k \times n$ boyutlu bir $G$ matrisidir.
+:::
+
+::: lean def:lcod-generator
 :::
 
 Demek ki $C$, $G$'nin [[row-space|satır uzayıdır]] (@def:row-space) ve $G$'nin rankı $k$'dir. Bir ileti, bir $m \in \mathbb{F}_q^k$ satırıdır ve kodlayıcı $mG$'yi, yani satırların $m_1, \dots, m_k$ katsayılı bileşimini hesaplar. Satırlar bir taban olduğu için bu dönüşüm $\mathbb{F}_q^k$'den $C$'ye doğrusal, birebir örten bir dönüşümdür.
@@ -63,6 +66,9 @@ Bir $I$ konum kümesi için $G_I$, $G$'nin indisi $I$'de olan sütunlarının ma
 $C$, üreteç matrisi $G$ olan bir $[n, k]_q$ kodu olsun. $k$ konumdan oluşan bir $I$ kümesine, $G_I$ tersinir olduğunda, $C$'nin bir **bilgi kümesi** (information set) denir.
 :::
 
+::: lean def:lcod-information-set
+:::
+
 $G$'nin seçimi önemli değildir, çünkü başka bir üreteç matrisi, $B$ tersinir olmak üzere $BG$'dir ve $(BG)_I = B G_I$ olur. $I$ bir bilgi kümesi olduğunda, bir kod kelimesinin $I$'deki harfleri onu belirler: $c_I = m G_I$'den $m = c_I G_I^{-1}$ ve $c = mG$ elde ederiz. Demek ki $I$'deki $k$ harfin her seçimi tek bir kod kelimesine aittir. $G_I$ tersinir olmadığında bir $m \ne 0$ için $m G_I = 0$ olur ve sıfırdan farklı $mG$ kod kelimesi $I$'nin tamamında sıfırdır.
 
 ::: example ex:lcod-information-sets (Hamming kodunun bilgi kümeleri)
@@ -77,10 +83,16 @@ Veri bitlerinin 3, 5, 6, 7 yerleri bir bilgi kümesi oluşturur. 1, 3, 5, 7 yerl
 $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan iki $C$ ve $C'$ doğrusal koduna, $C'$, $c \in C$ olmak üzere $(a_1 c_{\pi(1)}, \dots, a_n c_{\pi(n)})$ kelimelerinin kümesi olduğunda **denk kodlar** (equivalent codes) denir. Burada $\pi$, $\{1, \dots, n\}$'nin sabit bir permütasyonudur ve $a_1, \dots, a_n \in \mathbb{F}_q$ sabittir ve sıfırdan farklıdır.
 :::
 
+::: lean def:lcod-equivalent
+:::
+
 $q = 2$ için skalerlerin hepsi 1'dir, dolayısıyla denklik konumların bir permütasyonudur. Denk kodların $n$, $k$ ve $d$ değerleri aynıdır, her ağırlıktan kod kelimesi sayıları da aynıdır.
 
 ::: definition def:lcod-automorphism (Otomorfizma grubu)
 $\mathbb{F}_2$ üzerinde uzunluğu $n$ olan bir $C$ kodu alın. $n$ konumun, $C$'yi kendisinin üzerine gönderen permütasyonlarının $\operatorname{Aut}(C)$ grubuna bu **kodun otomorfizma grubu** (automorphism group of a code) denir.
+:::
+
+::: lean def:lcod-automorphism
 :::
 
 Bir permütasyonu test etmek için $G$'nin satırlarına bakmak yeter, çünkü $C$'nin görüntüsünü permütasyon uygulanmış satırlar gerer ve görüntünün büyüklüğü $C$'ninkiyle aynıdır.
@@ -91,6 +103,9 @@ Girdi: uzunluğu $n$ olan bir ikili kodun bir $G$ üreteç matrisi ve bir $H$ pa
 1. $n$ konumun her $\pi$ permütasyonu için
 2. | $G$'nin her $g$ satırı için, $g'$, bileşenleri $\pi$ ile taşınmış $g$ olsun
 3. | bütün satırlar için $H g'^{\mathsf T} = 0$ ise $\pi$'yi yazdırın
+:::
+
+::: lean alg:lcod-automorphisms
 :::
 
 @sec:lcod-parity kısmının açıkladığı gibi, $H$ matrisi $C$'de olmayı test eder.

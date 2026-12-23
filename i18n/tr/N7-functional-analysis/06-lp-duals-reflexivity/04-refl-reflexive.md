@@ -1,7 +1,7 @@
 ---
 title: "Refleksif uzaylar"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/04-refl-reflexive.md
-source_hash: "fc5a7383"
+source_hash: "f0413777"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 4, her $X$ normlu uzayını $(J x)(f) = f(x)$ ile ikinci dualine gömdü
 
 ::: definition def:refl-reflexive (Refleksif uzay)
 $X$ bir normlu uzay ve $J \colon X \to X^{**}$ onun kanonik gömmesi olsun. $J$, $X^{**}$ üzerine örten ise $X$'e **refleksif Banach uzayı** (reflexive Banach space) denir. Ayrıca $X$ refleksiftir deriz.
+:::
+
+::: lean def:refl-reflexive
 :::
 
 Refleksif bir uzay tamdır: $J$, $X$'ten $X^{**}$ üzerine bir izometrik izomorfizmadır ve $X^{**}$, @prop:bop-dual-complete gereğince tamdır. Tanım, kanonik $J$ dönüşümünün örten olmasını ister. Bu kısmın sonundaki James uzayının gösterdiği gibi, $X$'ten $X^{**}$ üzerine başka bir izometri yetmez.
@@ -30,6 +33,9 @@ $$ \Phi(\varphi_g) = \int g f \, d\mu = \varphi_g(f) = (J f)(\varphi_g) \qquad \
 @thm:refl-lp-dual gereğince $L^p$ üzerindeki her fonksiyonel bir $\varphi_g$'dir. Demek ki $\Phi = J f$ olur.
 :::
 
+::: lean prop:refl-ellp
+:::
+
 İspat dualiteyi iki yönde de kullanır: $(L^p)^* = L^q$ ve $(L^q)^* = L^p$. Bölüm 4 aynısını $\ell^p$ için yaptı.
 
 ## Refleksif olmayan uzaylar
@@ -40,6 +46,9 @@ $b \in \ell^\infty$ elemanını $\varphi_a \mapsto \sum_k a_k b_k$ fonksiyonelin
 
 ::: proof
 $c_0$'ın duali $a \mapsto \varphi_a$ yoluyla $\ell^1$'dir ve $\ell^1$'in duali $\ell^\infty$'dur (@thm:bop-dual-ell1). @ex:hahn-bidual-c0 iki dönüşümün bileşkesini alır ve $J x$'in $b = x$ ile verildiğini gösterir.
+:::
+
+::: lean prop:refl-c0-bidual
 :::
 
 @fig:refl-bidual içindeki resim, $c_0^{**}$'ın $J(c_0)$ dışındaki bir vektörünü, yani $\mathbf{1} = (1, 1, \ldots)$ dizisini, $c_0$'ın $s_n = e_1 + \dots + e_n$ vektörlerinin bir limiti olarak gösteriyor. Her $s_n$'nin normu $1$'dir. Her $a \in \ell^1$ için $\varphi_a(s_n) = \sum_{k \le n} a_k$ sayıları, $\mathbf{1}$'in $\varphi_a$'daki değeri olan $\sum_k a_k$'ye yakınsar. Ama $(s_n)$'nin $c_0$ içinde limiti yoktur.
@@ -58,6 +67,9 @@ $X$ ayrılabilir ve refleksif bir uzay olsun. O zaman $X^*$ ayrılabilirdir.
 $X^{**} = J(X)$ ikinci duali $X$'e izometriktir, dolayısıyla ayrılabilirdir. $X^*$ normlu uzayına uygulanan @prop:hahn-dual-separable gereğince $X^*$ uzayı ayrılabilirdir.
 :::
 
+::: lean lem:refl-separable
+:::
+
 ::: theorem thm:refl-not-reflexive (Refleksif olmayan dört uzay)
 $c_0$, $\ell^1$, $L^1[0, 1]$ ve $C[0, 1]$ uzayları, bilinen normlarıyla, refleksif değildir.
 :::
@@ -68,6 +80,9 @@ $c_0$ için bu, @prop:refl-c0-bidual önermesidir. Öteki üç uzay ayrılabilir
 @thm:refl-l1-dual gereğince $\ell^1$'in duali $\ell^\infty$ ve $L^1[0, 1]$'in duali $L^\infty[0, 1]$'dir. @prop:bsp-ellinfty-nonseparable gereğince ikisi de ayrılabilir değildir.
 
 $C[0, 1]$ üzerinde $\operatorname{ev}_t(u) = u(t)$ olsun. $s \ne t$ için $\lVert u \rVert_\infty = 1$, $u(s) = 1$ ve $u(t) = -1$ olan sürekli bir $u$ vardır, dolayısıyla $\lVert \operatorname{ev}_s - \operatorname{ev}_t \rVert = 2$ olur. $\operatorname{ev}_t$ merkezli $1$ yarıçaplı açık yuvarlar ayrıktır ve bunlardan sayılamaz çoklukta vardır. Yoğun bir küme bunların her biriyle kesişir, dolayısıyla sayılabilir değildir.
+:::
+
+::: lean thm:refl-not-reflexive
 :::
 
 $\ell^\infty$ uzayı da refleksif değildir. Kısım 6.6 bunu, $L^\infty[0, 1]$ ile birlikte, bir uzayın ancak ve ancak duali refleksif ise refleksif olduğunu söyleyen teoremden ispatlar.

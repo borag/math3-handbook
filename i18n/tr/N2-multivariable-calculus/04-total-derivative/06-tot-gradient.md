@@ -1,7 +1,7 @@
 ---
 title: Gradyan ve teğet düzlem
 source: content/N2-multivariable-calculus/04-total-derivative/06-tot-gradient.md
-source_hash: "9357da25"
+source_hash: "6b09fb89"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f \colon U \to \mathbb{R}$ fonksiyonunun $\mathbf{a} \in U$ noktasında bütün
 $$ \nabla f(\mathbf{a}) = \big( \partial_1 f(\mathbf{a}), \dots, \partial_n f(\mathbf{a}) \big) \in \mathbb{R}^n . $$ {#eq:tot-gradient}
 :::
 
+::: lean def:gradient
+:::
+
 $\nabla$ simgesi “nabla” ya da “del” diye okunur. $f$, $\mathbf{a}$ noktasında türevlenebilir olduğunda @thm:jacobian-represents-derivative gereğince $Df(\mathbf{a})\mathbf{h} = \nabla f(\mathbf{a}) \cdot \mathbf{h}$ olur ve @eq:tot-remainder şu biçime gelir:
 $$ f(\mathbf{a} + \mathbf{h}) = f(\mathbf{a}) + \nabla f(\mathbf{a}) \cdot \mathbf{h} + \lVert \mathbf{h} \rVert \, \varepsilon(\mathbf{h}) , \qquad \varepsilon(\mathbf{h}) \to 0 . $$
 
@@ -25,6 +28,9 @@ $$ D_{\mathbf{u}} f(\mathbf{a}) = \nabla f(\mathbf{a}) \cdot \mathbf{u} = \sum_{
 
 ::: proof
 @prop:tot-directional-linear ve @thm:jacobian-represents-derivative gereğince $D_{\mathbf{u}} f(\mathbf{a}) = Df(\mathbf{a})\mathbf{u} = J_f(\mathbf{a})\mathbf{u}$ olur. $J_f(\mathbf{a})$ satırının $\mathbf{u}$ sütunuyla çarpımı, sağdaki toplamdır.
+:::
+
+::: lean prop:directional-from-gradient
 :::
 
 @ex:tot-directional-example örneğindeki $f(x, y) = xy^2$ için gradyan $(y^2, 2xy)$'dir ve $(1, 2)$ noktasında $(4, 4)$ olur. Fonksiyon bir polinomdur, bu yüzden @thm:c1-implies-differentiable gereğince türevlenebilirdir. O zaman @eq:tot-directional-gradient eşitliğinden $D_{\mathbf{u}} f(1, 2) = 4 \cdot \tfrac{3}{5} + 4 \cdot \tfrac{4}{5} = \tfrac{28}{5}$ bulunur. Bu, tanımdan bulduğumuz sayıdır. Önerme, $f$'nin türevlenebilir olmasını gerektirir. @ex:tot-all-directions örneğindeki $g$ fonksiyonu için orijindeki gradyan $(0, 0)$'dır, oysa $D_{(1, 1)} g(0, 0) = 1$'dir.
@@ -69,6 +75,9 @@ N1'de $f$ grafiğinin $a$ noktasındaki teğet doğrusu, $x \mapsto f(a) + f'(a)
 ::: definition def:tangent-plane (Teğet düzlem)
 $U \subseteq \mathbb{R}^2$ olmak üzere $f \colon U \to \mathbb{R}$, $(a, b)$ noktasında türevlenebilir olsun. $z = f(x, y)$ grafiğinin $(a, b, f(a, b))$ noktasındaki **teğet düzlem**i (tangent plane) şu düzlemdir:
 $$ z = f(a, b) + f_x(a, b)(x - a) + f_y(a, b)(y - b) . $$ {#eq:tot-tangent-plane}
+:::
+
+::: lean def:tangent-plane
 :::
 
 Düzlem, grafiğin $(a, b, f(a, b))$ noktasını içerir ve normal vektörü $(f_x(a, b), \, f_y(a, b), \, -1)$'dir. @fig:tot-partial-slices içindeki iki kesit eğrisinin teğet doğrularını da içerir, çünkü $x$ ve $y$ yönlerindeki eğimleri $f_x$ ve $f_y$'dir. Daha genel olarak, her $\mathbf{u}$ yönündeki eğimi, @prop:directional-from-gradient gereğince $D_{\mathbf{u}} f(a, b)$'dir. @def:total-derivative gereğince grafikten düzleme olan düşey uzaklık, $\lVert (x - a, y - b) \rVert$ uzaklığına göre küçüktür. @thm:total-derivative-unique gereğince bu noktadan geçen başka hiçbir düzlemin bu özelliği yoktur. @fig:tot-tangent-plane içindeki resim bir teğet düzlem gösteriyor.

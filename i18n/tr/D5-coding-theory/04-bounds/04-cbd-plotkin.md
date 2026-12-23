@@ -1,7 +1,7 @@
 ---
 title: "Plotkin sınırı"
 source: content/D5-coding-theory/04-bounds/04-cbd-plotkin.md
-source_hash: "c217fcf0"
+source_hash: "e92f529c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ 0 \le \sum_a \Bigl( m_a - \frac{M}{q} \Bigr)^2 = \sum_a m_a^2 - \frac{M^2}{q}
 eşitsizliğinden, bu sayının en çok $M^2 - M^2/q = \theta M^2$ olduğunu görürüz. $n$ koordinat üzerinden $S \le \theta n M^2$ olur.
 
 Demek ki $M(M - 1) d \le \theta n M^2$. $M$ ile bölerek $M(d - \theta n) \le d$ elde edin. $d - \theta n > 0$ olduğu için $M \le d/(d - \theta n)$'dir. $M$ bir tam sayı olduğundan sağ tarafı aşağı yuvarlayabiliriz.
+:::
+
+::: lean thm:cbd-plotkin
 :::
 
 ::: figure fig:cbd-plotkin {fig=d5-cbd-plotkin width=0.85}

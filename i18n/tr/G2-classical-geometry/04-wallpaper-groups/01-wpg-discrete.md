@@ -1,7 +1,7 @@
 ---
 title: Ayrık izometri grupları
 source: content/G2-classical-geometry/04-wallpaper-groups/01-wpg-discrete.md
-source_hash: "40acab66"
+source_hash: "ca3a79b0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $G$ içindeki $g$ elemanının doğrusal kısmı $A$ olsun. @prop:ipl-conjugatio
 
 Şimdi @def:wpg-discrete koşulunu kullanırız. $O$'nun $T$ altındaki görüntüleri $\Lambda$'nın noktalarıdır, bu yüzden ayrık bir $G$ için her disk, $\Lambda$'nın yalnızca sonlu sayıda vektörünü içerir.
 
-::: lemma lem:wpg-discrete-translations (Vektörlerin ayrık grupları)
+::: lemma lem:wpg-discrete-translations (Vektörlerin ayrık grupları) {lean="none: the proof is long and is left to a later pass"}
 $\Lambda$, $\mathbb{R}^2$'nin her diskin yalnızca sonlu sayıda noktasını içerdiği bir alt grubu olsun. O zaman şunlardan tek biri doğrudur:
 
 1. $\Lambda = \{0\}$;

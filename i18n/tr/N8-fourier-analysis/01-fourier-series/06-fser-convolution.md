@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde evrişim"
 source: content/N8-fourier-analysis/01-fourier-series/06-fser-convolution.md
-source_hash: "2b6f3d26"
+source_hash: "8097d7b0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ N6, $\mathbb{R}^n$ üzerinde integrallenebilir iki fonksiyonun [[convolution-of-
 $f, g \in L^1(\mathbb{T})$ olsun. $f$ ile $g$'nin **çember üzerinde evrişim**i (convolution on the circle) şudur:
 $$ (f * g)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - \varphi) \, g(\varphi) \, d\varphi $$ {#eq:fser-convolution}
 burada $\theta$, integralin mutlak yakınsadığı herhangi bir noktadır.
+:::
+
+::: lean def:fser-convolution
 :::
 
 @eq:fser-shift gereğince $f * g$'nin periyodu $2\pi$'dir ve integral, uzunluğu $2\pi$ olan herhangi bir aralık üzerinden alınabilir.

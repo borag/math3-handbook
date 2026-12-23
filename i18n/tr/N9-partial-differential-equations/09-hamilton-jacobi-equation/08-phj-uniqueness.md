@@ -1,7 +1,7 @@
 ---
 title: "Hangi çözüm"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/08-phj-uniqueness.md
-source_hash: "5f51bb3a"
+source_hash: "51cbdea6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Köşeleri karşılaştırın. $-|x| - \frac t2$ çözümünün yukarı bakan bi
 ::: definition def:phj-semiconcave (Yarı içbükey fonksiyon)
 Sürekli bir $f \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonuna, şu sağlanıyorsa, $C \ge 0$ sabitiyle **yarı içbükey** (semiconcave) denir:
 $$ f(x + z) - 2f(x) + f(x - z) \le C|z|^2 \qquad \text{şunların hepsi için: } x, z \in \mathbb{R}^n . $$ {#eq:phj-semiconcave}
+:::
+
+::: lean def:phj-semiconcave
 :::
 
 $f$, $C^2$ sınıfındansa bu, $D^2f$'nin bütün özdeğerlerinin en çok $C$ olması demektir. Yukarı bakan bir köşeye izin verilir ve $-|x|$'in sabiti $0$'dır. $|x|$ fonksiyonu yarı içbükey değildir, çünkü $x = 0$'da sol taraf $2|z|$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Hilbert-Schmidt operatörleri"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/05-cst-hilbert-schmidt.md
-source_hash: "5f0c4aaa"
+source_hash: "4f375cf9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bu kısımda $H_1$ ve $H_2$ ayrılabilir Hilbert uzaylarıdır, dolayısıyla sa
 $T \in B(H_1, H_2)$ ve $(u_n)$, $H_1$'in sayılabilir bir tam ortonormal sistemi olsun. Şu koşul sağlanıyorsa $T$'ye **Hilbert-Schmidt operatörü** (Hilbert-Schmidt operator) denir:
 $$ \lVert T \rVert_{\mathrm{HS}}^2 = \sum_n \lVert T u_n \rVert^2 < \infty . $$
 $\lVert T \rVert_{\mathrm{HS}} \ge 0$ sayısı $T$'nin Hilbert-Schmidt normudur.
+:::
+
+::: lean def:cst-hilbert-schmidt
 :::
 
 Toplam $(u_n)$ sistemine bağlı değildir. $(v_m)$, $H_2$'nin sayılabilir bir tam ortonormal sistemi olsun. İki kez uygulanan @thm:hilb-parseval gereğince ve terimleri $\ge 0$ olan bir çift serinin toplamı iki sıradan herhangi biriyle alınabildiğinden şu geçerlidir:
@@ -38,6 +41,9 @@ Madde 1 için $c_n = \langle u_n, x \rangle$ ile $x = \sum_n c_n u_n$ olsun. Sü
 Madde 2 için $P_N$, $u_1, \dots, u_N$'nin germesi üzerine ortogonal izdüşüm olsun. O zaman $T P_N$ sonlu ranklıdır. $T - T P_N$ operatörü $u_n$'yi $n \le N$ için $0$'a, $n > N$ için $T u_n$'ye gönderir. Madde 1 gereğince $\lVert T - T P_N \rVert^2 \le \sum_{n > N} \lVert T u_n \rVert^2 \to 0$ olur. Demek ki $T$, @prop:fred-ideal gereğince kompakttır.
 
 Madde 3 için $T$ kompakttır, dolayısıyla $T^* T$'nin @thm:cst-schmidt teoremindeki $e_n$ özvektörlerini, $\ker T$'nin sayılabilir bir tam ortonormal sistemiyle birlikte alın. Bu, $H_1$'in bir tam ortonormal sistemidir. O zaman $\lVert T e_n \rVert^2 = s_n^2$'dir ve $T$, $\ker T$ üzerinde $0$'dır. $T$ öz-eşlenik ise $s_n(T) = |\mu_n|$'dir.
+:::
+
+::: lean prop:cst-hs-compact
 :::
 
 Tersine, $\sum_n s_n^2 < \infty$ olan kompakt bir $T$, aynı taban gereğince bir Hilbert-Schmidt operatörüdür.

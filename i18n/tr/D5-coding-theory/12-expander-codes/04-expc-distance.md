@@ -1,7 +1,7 @@
 ---
 title: "Genişlemeden uzaklık"
 source: content/D5-coding-theory/12-expander-codes/04-expc-distance.md
-source_hash: "a396b338"
+source_hash: "85f7afb1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $H$, $\mathbb{F}_q$ üzerinde, Tanner çizgesi $\alpha \ge 1/2$ olan bir $(c, \g
 $x \in C$ sıfırdan farklı olsun ve $S$, $x_i \ne 0$ olan konumların kümesi olsun. $|S| \le \gamma n$ olduğunu varsayalım. @thm:expc-unique gereğince $S$ kümesinin, yalnızca bir $i \in S$ konumuna bağlı olan bir $j$ biricik komşusu vardır. $\sum_k h_{jk} x_k = 0$ toplamında yalnızca $h_{ji} x_i$ terimi 0'dan farklıdır. Bu bir çelişkidir. $d(C)$ hakkındaki iddia @thm:lcod-min-weight teoreminden çıkar.
 :::
 
+::: lean thm:expc-distance
+:::
+
 İspat $H$'nin elemanlarına bakmaz. Ayrıtlarda sıfırdan farklı hangi sayılar bulunursa bulunsun, aynı sınır elde edilir.
 
 ::: definition def:expc-expander-code (Genişletici kod)
 $G$, $\alpha \ge 1/2$ olan ve denetimlerinin derecesi en çok $d$ olan bir $(c, \gamma, \alpha)$ iki parçalı genişletici olsun. $C(G)$ ikili koduna $G$'nin bir **genişletici kod**u (expander code) denir.
+:::
+
+::: lean def:expc-expander-code
 :::
 
 $d$ sınırı çözücü için önemlidir: bir denetimdeki işi sınırlar. Uzaklık için bir rolü yoktur.

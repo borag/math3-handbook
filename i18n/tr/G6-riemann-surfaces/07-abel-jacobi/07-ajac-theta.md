@@ -1,7 +1,7 @@
 ---
 title: "Riemann teta fonksiyonu"
 source: content/G6-riemann-surfaces/07-abel-jacobi/07-ajac-theta.md
-source_hash: "be017050"
+source_hash: "a3fe39b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $Z$, sanal kısmı pozitif tanımlı olan karmaşık simetrik bir $g \times g$ m
 $$ \theta(z, Z) = \sum_{n \in \mathbb{Z}^g} \exp\big( \pi i \, n^{\mathsf T} Z n + 2 \pi i \, n^{\mathsf T} z \big) \qquad (z \in \mathbb{C}^g) . $$ {#eq:ajac-theta}
 :::
 
+::: lean def:ajac-theta
+:::
+
 @prop:ajac-symmetric ve @prop:ajac-positive gereğince cinsi $g \geq 1$ olan bir yüzeyin her periyot matrisi uygundur. $g = 1$, $Z = (\tau)$ ve $z = 0$ için $\theta(0, \tau) = \sum_n e^{\pi i n^2 \tau}$ elde ederiz. N5'in teta fonksiyonunun (@def:gz-theta) gerçek bir $t > 0$ değişkeni vardır ve bu fonksiyon, sanal eksen üzerindeki değerdir: $\sum_n e^{- \pi n^2 t} = \theta(0, it)$. Demek ki oradaki $t$, buradaki $-i\tau$'dur.
 
 ::: proposition prop:ajac-theta-converges (Yakınsaklık)
@@ -23,6 +26,9 @@ $$ \theta(z, Z) = \sum_{n \in \mathbb{Z}^g} \exp\big( \pi i \, n^{\mathsf T} Z n
 
 ::: proof
 $\lambda > 0$, $\operatorname{Im} Z$'nin en küçük özdeğeri olsun ve bütün $i$'ler için $|\operatorname{Im} z_i| \leq \eta$ olsun. Bir terimin mutlak değeri $\exp( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z )$'dir. $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$ olduğundan bu, $t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m}$ ile, en çok $\prod_{i=1}^g t(|n_i|)$'dir. $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ oranı $0$'a yaklaşır, dolayısıyla $\sum_m t(m)$ yakınsar. Çarpımların $n \in \mathbb{Z}^g$ üzerinden toplamı $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$'dur. Bu sınır $z$'ye bağlı değildir ve holomorf fonksiyonların düzgün limiti her değişkende holomorftur ve süreklidir.
+:::
+
+::: lean prop:ajac-theta-converges
 :::
 
 İspat sonlu bir toplamın hatasını da sınırlar. Bir $|n_i| > N$ olan terimlerin toplamının mutlak değeri, $r < 1$ ise, en çok
@@ -51,6 +57,9 @@ $\theta(\cdot, Z)$ fonksiyonu özdeş olarak $0$ değildir.
 
 ::: proof
 Birinci formül için $n$'nin yerine $-n$ koyun. İkincisi, $e^{2 \pi i \, n^{\mathsf T} m} = 1$ olduğu için geçerlidir. Üçüncüsü için $Z$'nin simetrisi $n^{\mathsf T} Z n + 2 n^{\mathsf T} (z + Zm) = (n + m)^{\mathsf T} Z (n + m) + 2 (n + m)^{\mathsf T} z - m^{\mathsf T} Z m - 2 m^{\mathsf T} z$ verir. $\pi i$ ile çarpın, üstel fonksiyonu uygulayın ve $n$ yerine $n + m$ üzerinden toplayın. Son ifade için @eq:ajac-theta serisinin $z \in [0, 1]^g$ üzerinde terim terim integralini alın. Yalnızca $n = 0$ terimi kalır ve integral $1$'dir.
+:::
+
+::: lean prop:ajac-theta-periodicity
 :::
 
 @eq:ajac-quasi-periodicity içindeki çarpan hiçbir zaman $0$ değildir. Demek ki $\theta(\cdot, Z)$'nin sıfırlarının kümesi $\Lambda = \mathbb{Z}^g + Z\mathbb{Z}^g$ altında değişmezdir ve $\mathbb{C}^g/\Lambda$'da iyi tanımlıdır.

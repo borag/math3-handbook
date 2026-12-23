@@ -1,7 +1,7 @@
 ---
 title: "Minkowski fonksiyoneli"
 source: content/N7-functional-analysis/04-hahn-banach/05-hahn-minkowski.md
-source_hash: "6d8ca9a7"
+source_hash: "5b4f746e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hahn-Banach teoreminin geometrik biçimi dışbükey kümeleri hiperdüzlemlerle
 $C$, gerçek bir $X$ vektör uzayının bir alt kümesi olsun. Her $x \in X$ için $x \in t C$ olan bir $t > 0$ varsa $C$ kümesi **yutucu** (absorbing) kümedir. $|\lambda| \le 1$ olan her gerçek $\lambda$ için $\lambda C \subseteq C$ ise $C$ kümesi **dengeli** (balanced) kümedir.
 :::
 
+::: lean def:hahn-absorbing
+:::
+
 $x = 0$ durumu gereğince yutucu bir küme $0$'ı içerir. $C$ dışbükey ve yutucu olsun. $x \in t C$ ve $s \ge t$ ise $x/s = (t/s)(x/t) + (1 - t/s) \, 0$, $C$'nin iki noktasının dışbükey bir bileşimidir, dolayısıyla $x \in s C$ olur. Buradan, $x \in t C$ olan $t > 0$ sayılarının kümesinin $\infty$'a kadar uzanan bir aralık olduğu çıkar. $0 \in C$ olan dışbükey bir küme, ancak ve ancak $C = -C$ ise dengelidir.
 
 Bir normlu uzayda, bir $B(0, r)$ yuvarını içeren her $C$ kümesi yutucudur, çünkü $t > \lVert x \rVert/r$ için $x \in t C$ olur. Bir normun birim yuvarı dışbükey, yutucu ve dengelidir. $\mathbb{R}^2$ içinde, içinde $0$ bulunan bir üçgen dışbükey ve yutucudur, ama dengeli değildir. $\mathbb{R}^2$ içinde orta noktası $0$ olan bir doğru parçası dışbükey ve dengelidir, ama yutucu değildir.
@@ -24,6 +27,9 @@ Bir normlu uzayda, bir $B(0, r)$ yuvarını içeren her $C$ kümesi yutucudur, �
 $C$, gerçek bir $X$ vektör uzayının dışbükey ve yutucu bir alt kümesi olsun. Aşağıdaki $p_C$ fonksiyoneline $C$'nin **Minkowski fonksiyoneli** (Minkowski functional) denir:
 $$ p_C(x) = \inf \{ t > 0 : x \in t C \} . $$
 Buna $C$'nin ölçeri de denir.
+:::
+
+::: lean def:hahn-gauge
 :::
 
 ::: proposition prop:hahn-gauge (Minkowski fonksiyonelinin özellikleri)
@@ -44,6 +50,9 @@ $$ x + y = (s + t) \Big( \frac{s}{s + t} \cdot \frac{x}{s} + \frac{t}{s + t} \cd
 3. $s > \lVert x \rVert/r$ için $x/s$ vektörü $B(0, r) \subseteq C$ içindedir, dolayısıyla $p_C(x) \le s$ olur. Buradan $p_C(x) \le \lVert x \rVert/r$ çıkar. 1\. madde gereğince $p_C(x) \le p_C(y) + p_C(x - y) \le p_C(y) + \lVert x - y \rVert/r$ olur ve $x$ ile $y$'nin yerleri değiştirildiğinde de aynısı geçerlidir. $x \in C$ olsun. $C$ açık olduğundan bir $\varepsilon > 0$ için $(1 + \varepsilon) x \in C$ olur. O zaman $p_C(x) \le 1/(1 + \varepsilon) < 1$ olur. 2\. maddeyle birlikte $C = \{ p_C < 1 \}$ çıkar.
 4. $C$ dengeli ise $-C = C$, dolayısıyla $p_C(-x) = p_C(x)$ olur. 1\. maddeyle birlikte her gerçek $t$ için $p_C(t x) = |t| \, p_C(x)$ olur ve $p_C$ bir yarı normdur.
 5. Açık yuvar için, ancak ve ancak $\lVert x \rVert < t$ ise $x \in t C$ olur. Kapalı yuvar için, ancak ve ancak $\lVert x \rVert \le t$ ise $x \in t C$ olur. Her iki durumda da bu $t > 0$ sayılarının infimumu $\lVert x \rVert$'tir.
+:::
+
+::: lean prop:hahn-gauge
 :::
 
 3\. madde, açık ve dışbükey bir $C$'nin sınırının $p_C = 1$ düzey kümesi olduğunu söyler. $p_C(x) > 0$ olan bir $x$ vektörü için, $0$'dan çıkıp $x$'ten geçen ışın $C$'den $x/p_C(x)$ noktasında çıkar. Demek ki $p_C(x)$, ışının $0$'dan sınıra kadar olan parçası birim alındığında $x$'in uzunluğudur.

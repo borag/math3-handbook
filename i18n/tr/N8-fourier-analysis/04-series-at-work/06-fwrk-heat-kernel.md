@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde ısı çekirdeği"
 source: content/N8-fourier-analysis/04-series-at-work/06-fwrk-heat-kernel.md
-source_hash: "c4a0ea4c"
+source_hash: "ed7d1412"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:fwrk-heat-kernel (Çember üzerinde ısı çekirdeği)
 $t > 0$ için şu fonksiyona **çember üzerinde ısı çekirdeği** (heat kernel on the circle) denir:
 $$ H_t(\theta) = \sum_{n \in \mathbb{Z}} e^{-n^2 t} e^{in\theta} = 1 + 2 \sum_{n=1}^{\infty} e^{-n^2 t} \cos n\theta . $$ {#eq:fwrk-heat-kernel}
+:::
+
+::: lean def:fwrk-heat-kernel
 :::
 
 Seri, $e^{-n^2 t}$ sınırlarıyla düzgün yakınsar, dolayısıyla $H_t$ sürekli ve gerçek değerli bir çift fonksiyondur. Terim terim integral almak $\hat H_t(n) = e^{-n^2 t}$ verir. $f \in L^1(\mathbb{T})$ için düzgün yakınsaklık, şu eşitlikte de terim terim integral almamıza izin verir:

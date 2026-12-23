@@ -1,7 +1,7 @@
 ---
 title: "Haritalar ve karmaşık yapılar"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/02-rsurf-charts.md
-source_hash: "de759e46"
+source_hash: "e0cf4318"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \varphi_{2} \circ \varphi_1^{-1} \colon \varphi_1(U_1 \cap U_2) \to \varphi_2
 $U_1 \cap U_2$ boş ise ya da bu dönüşüm holomorf ise iki haritaya uyumlu denir.
 :::
 
+::: lean def:rsurf-complex-chart
+:::
+
 Geçiş dönüşümü, $\mathbb{C}$'nin açık kümeleri arasında birebir örten bir dönüşümdür. Holomorfsa yalınkattır, bu yüzden $\varphi_1 \circ \varphi_2^{-1}$ tersi de @thm:argp-inverse gereğince holomorftur. Demek ki uyumluluk simetriktir ve uyumlu haritaların geçiş dönüşümleri, türevi sıfırdan farklı olan biholomorf dönüşümlerdir. @fig:rsurf-charts uyumlu iki haritayı gösterir.
 
 ::: figure fig:rsurf-charts {fig=g6-rsurf-charts width=0.85}
@@ -26,6 +29,9 @@ Bir $X$ yüzeyi üzerinde, $U_1$ ve $U_2$ tanım kümeleri kesişen $\varphi_1$ 
 $X$ üzerindeki karmaşık haritalardan oluşan bir aileye, haritaların tanım kümeleri $X$'i örtüyorsa ve haritalar ikişer ikişer uyumluysa $X$ üzerinde bir **holomorf atlas** (holomorphic atlas) denir. Bir holomorf atlas, daha büyük bir holomorf atlasın içinde yer almıyorsa maksimaldir. $X$ üzerindeki maksimal bir holomorf atlasa $X$ üzerinde bir **karmaşık yapı** (complex structure) denir.
 :::
 
+::: lean def:rsurf-holomorphic-atlas
+:::
+
 Her $\mathcal{A}$ holomorf atlası yalnız bir maksimal atlasın içindedir. Bu maksimal atlas, $\mathcal{A}$'nın her haritasıyla uyumlu olan bütün karmaşık haritalardan oluşur. İki atlas, ancak ve ancak birleşimleri holomorf bir atlas ise aynı karmaşık yapıyı verir. Bunlar @thm:smf-maximal-atlas teoreminin ifadeleridir ve ispatı, “pürüzsüz” yerine “holomorf” konarak buraya taşınır. Kontrol edilmesi gereken tek nokta, yeni haritaların birbiriyle uyumlu olduğudur. $\psi_1$ ve $\psi_2$, $\mathcal{A}$'nın bütün haritalarıyla uyumlu olsun ve $x$ iki tanım kümesinde de bulunsun. $\mathcal{A}$'nın $x$'teki bir $\varphi$ haritasını alın. $\psi_1(x)$ yakınında $\psi_2 \circ \psi_1^{-1} = (\psi_2 \circ \varphi^{-1}) \circ (\varphi \circ \psi_1^{-1})$ olur; bu, holomorf dönüşümlerin bir bileşkesidir. Holomorfluk yerel bir özelliktir, bu yüzden $\psi_2 \circ \psi_1^{-1}$ holomorftur.
 
 Demek ki uygulamada bir karmaşık yapı tek bir atlasla verilir, bu atlasın çoğu zaman iki ya da üç haritası vardır ve yapıyı bu atlasla adlandırırız. Yapının bir haritası bir yerel koordinattır. $\varphi(p) = 0$ olan bir $\varphi$ haritası $p$ merkezlidir ve çoğu zaman hem $\varphi$ için hem de onun değerleri için $z$ yazarız.
@@ -34,6 +40,9 @@ Demek ki uygulamada bir karmaşık yapı tek bir atlasla verilir, bu atlasın ç
 
 ::: definition def:rsurf-riemann-surface (Riemann yüzeyi)
 Sayılabilir bir tabanı olan bağlantılı bir $X$ [[hausdorff-space|Hausdorff uzayına]], $X$ üzerindeki bir karmaşık yapıyla birlikte, bir **Riemann yüzeyi** (Riemann surface) denir.
+:::
+
+::: lean def:rsurf-riemann-surface
 :::
 
 $\{ \mathrm{id} \}$ atlasıyla $\mathbb{C}$ düzlemi bir Riemann yüzeyidir. İçermenin verdiği tek haritayla $\mathbb{C}$'nin bağlantılı her açık kümesi de öyledir. $\mathbb{C}$ kümesi üzerindeki $\{ \bar{z} \}$ atlası ikinci bir karmaşık yapı verir, çünkü $\bar{z}$, $z$'nin holomorf bir fonksiyonu değildir. Ama $z \mapsto \bar z$ eşlenik alma dönüşümü bir yapıyı ötekine taşır, bu yüzden iki yüzey, noktaların yeniden adlandırılması farkıyla aynıdır. Kısım 1.5 bunu kesinleştirir.

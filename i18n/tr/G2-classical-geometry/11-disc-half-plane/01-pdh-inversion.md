@@ -1,7 +1,7 @@
 ---
 title: Bir çembere göre evirtim
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "ded33b48"
+source_hash: "d3a5223e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ $(A, B, C)$ üçlüsü, küme tarafından $0$'dan farklı bir gerçek çarpan fa
 $$\Big| z + \frac{B}{A} \Big|^2 = \frac{|B|^2 - AC}{A^2},$$
 bu da merkezi $-B/A$ ve yarıçapı $\sqrt{|B|^2 - AC} / |A|$ olan çemberdir. $A = 0$ ise $B \ne 0$ olur ve denklem $2 \operatorname{Re}(\overline{B} z) + C = 0$ biçimini alır; bu, normali $B$ olan bir doğrudur. Tersine, $|z - c| = r$ çemberi $(1, -c, |c|^2 - r^2)$ üçlüsüdür (@prop:plane-circle) ve her doğrunun $A = 0$ olan bir üçlüsü vardır. $0$'dan geçen çemberler, $C = 0$ olan üçlülerdir.
 
-::: theorem thm:pdh-inversion-circles (Evirtim çemberleri çemberlere götürür)
+::: theorem thm:pdh-inversion-circles (Evirtim çemberleri çemberlere götürür) {lean="none: Mathlib has the image of a sphere through the centre of an inversion, but not the image of each generalized circle"}
 Bir evirtim her genelleştirilmiş çemberi bir genelleştirilmiş çemberin üzerine götürür. Birim çember için $(A, B, C)$ üçlüsünün görüntüsü $(C, B, A)$ üçlüsüdür.
 :::
 
@@ -73,7 +73,7 @@ dönüşümü $A \ne 0$ iken $(A, B, C)$ üçlüsüne göre evirtim, $A = 0$ ike
 
 ## Açılar
 
-::: theorem thm:pdh-inversion-angles (Evirtim açıları korur)
+::: theorem thm:pdh-inversion-angles (Evirtim açıları korur) {lean="none: Mathlib has the derivative of an inversion, but not the fact that it keeps angles"}
 İki eğri bir $P \ne O$ noktasında $\theta$ açısıyla kesişiyorsa, bunların bir evirtim altındaki görüntüleri $\iota(P)$ noktasında $\theta$ açısıyla kesişir. Evirtim yönü ters çevirir.
 :::
 
@@ -91,7 +91,7 @@ dolayısıyla $x$ noktasındaki türev, $u = x / |x|$ olmak üzere $|x|^{-2} (I 
 Bir $P$ noktasında kesişen iki çemberin $P$'deki teğetleri dik ise bu çemberlere **dik çemberler** (orthogonal circles) denir. Bir doğru bir çemberin merkezinden geçiyorsa doğru ile çember diktir.
 :::
 
-::: lemma lem:pdh-power-of-point (Dik çemberler ve noktanın kuvveti)
+::: lemma lem:pdh-power-of-point (Dik çemberler ve noktanın kuvveti) {lean="none: this library has not stated it yet"}
 $C_1$ ve $C_2$ çemberlerinin merkezleri $O_1$, $O_2$ ve yarıçapları $r_1$, $r_2$ olsun. Şunlar denktir.
 
 1. $C_1$ ve $C_2$ diktir.
@@ -107,7 +107,7 @@ $C_1$ ve $C_2$, $P$ noktasında kesişsin. $C_2$'nin $P$'deki teğeti $O_2 P$'ye
 
 Birim çember $(1, 0, -1)$ üçlüsüdür. Bir $(A, B, C)$ genelleştirilmiş çemberi ancak ve ancak $0 = -A + C$, yani $A = C$ ise birim çembere diktir. Bunlar sonraki teoremin çemberleridir; @fig:pdh-orthogonal içindeki resimde çizilmişlerdir.
 
-::: theorem thm:pdh-orthogonal-fixed (Dik çemberler sabittir)
+::: theorem thm:pdh-orthogonal-fixed (Dik çemberler sabittir) {lean="none: this library has not stated it yet"}
 $C$, merkezi $O$ olan bir çember olsun.
 
 1. $\iota_C$ evirtimi, $C$'ye dik olan her çemberi kendi üzerine götürür.

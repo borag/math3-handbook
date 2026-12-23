@@ -1,7 +1,7 @@
 ---
 title: "Sınıflandırma teoremi"
 source: content/A9-lie-algebras/09-dynkin-classification/08-dynk-classification.md
-source_hash: "fc5c2197"
+source_hash: "6a9ff8f3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Artık bütün parçalar elimizde: diyagramların listesi, her biri için bir k�
 
 ::: definition def:dynk-exceptional (İstisnai Lie cebiri)
 $\mathbb{C}$ üzerinde, kök sisteminin tipi $E_6$, $E_7$, $E_8$, $F_4$ ya da $G_2$ olan sonlu boyutlu basit bir Lie cebirine **istisnai Lie cebiri** (exceptional Lie algebra) denir. Bu tipler için, $C$ Cartan matrisinin $L(C)$ cebirini $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ ve $\mathfrak{g}_2$ ile gösteririz.
+:::
+
+::: lean def:dynk-exceptional
 :::
 
 @thm:dynk-serre gereğince beş $L(C)$ cebiri yarı basittir ve kök sistemleri verilen indirgenemez kök sistemidir. @thm:rsys-simple-irreducible gereğince basittirler. Demek ki istisnai Lie cebirleri vardır ve bu kitapta varlıkları Serre teoremine dayanır.

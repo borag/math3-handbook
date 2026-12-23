@@ -1,7 +1,7 @@
 ---
 title: "Paydalı fonksiyonlar"
 source: content/G13-schemes/03-schemes-and-gluing/07-schm-qcqs.md
-source_hash: "ee0083f9"
+source_hash: "9de15d66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir $X$ şeması, $X$'in her açık örtüsünün sonlu bir alt örtüsü varsa 
 
 Bir şema, ancak ve ancak afin açık kümelerin sonlu bir birleşimi ise kuazi kompakttır (@exr:schm-quasi-compact). Bir afin şema kuazi ayrılmıştır: $\operatorname{Spec} A$'nın bir kuazi kompakt açık kümesi, $D(f)$ temel açık kümelerinin sonlu bir birleşimidir ve $D(f) \cap D(g) = D(fg)$'dir. Başka şemalar için, test etmeye sonlu bir örtü yeter.
 
-::: lemma lem:schm-qs-test (Bir örtü üzerinde bir test)
+::: lemma lem:schm-qs-test (Bir örtü üzerinde bir test) {lean="none: the proof is long and is left to a later pass"}
 $X = U_1 \cup \dots \cup U_r$, bütün $i, j$ için $U_i \cap U_j$ kuazi kompakt olacak biçimde, afin açık kümelerle sonlu bir örtü olsun. O zaman $X$ kuazi kompakt ve kuazi ayrılmıştır.
 :::
 

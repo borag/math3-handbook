@@ -1,7 +1,7 @@
 ---
 title: "Alt uzaylar, bölüm uzayları ve dualler"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/06-refl-properties.md
-source_hash: "7cf0d501"
+source_hash: "528b0d6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Yeni refleksif uzaylar eskilerinden elde edilir. Bu kısım, refleksifliğin kap
 
 ::: theorem thm:refl-subspace (Kapalı alt uzaylar)
 $X$ refleksif bir uzay ve $M$, $X$'in kapalı bir alt uzayı olsun. O zaman $M$ refleksiftir.
+:::
+
+::: lean thm:refl-subspace
 :::
 
 @exr:refl-subspace teoremi @thm:hahn-norming ile ispatlar.
@@ -24,6 +27,9 @@ $X$ refleksif bir uzay ve $T \colon X \to Y$ normlu uzayların bir izomorfizmas�
 $J_X$ ve $J_Y$ kanonik gömmeler ve $\Psi \in Y^{**}$ olsun. $f \in X^*$ için $f \circ T^{-1}$ fonksiyoneli $Y$ üzerinde sınırlıdır. Demek ki $\Phi(f) = \Psi(f \circ T^{-1})$ bir $\Phi \in X^{**}$ tanımlar ve bir $x \in X$ için $\Phi = J_X x$ olur. $g \in Y^*$ için şunu elde ederiz:
 $$ \Psi(g) = \Psi \big( (g \circ T) \circ T^{-1} \big) = \Phi(g \circ T) = g(T x) . $$
 Demek ki $\Psi = J_Y (T x)$ olur.
+:::
+
+::: lean prop:refl-isomorphic
 :::
 
 Demek ki refleksiflik, denk bir norm seçimine bağlı değildir. $c_0$ ve $\ell^1$ uzayları hiçbir refleksif uzaya izomorf değildir ve hiçbir denk norm onları refleksif yapmaz. @exr:refl-strict-not-enough, $c_0$'a kesin dışbükey olan denk bir norm verir. Uzay yine refleksif değildir, dolayısıyla Milman-Pettis teoremi düzgün dışbükeyliği gerektirir.
@@ -62,6 +68,9 @@ Buradan $\xi$'nin, $X^*$'ın kanonik gömmesi altında $f$'nin görüntüsü old
 Tersine, $X^*$ refleksif olsun ve $J(X) \ne X^{**}$ olduğunu varsayın. $X$ tam olduğundan $J(X)$ alt uzayı kapalıdır. @prop:hahn-distance gereğince, $J(X)$ üzerinde $\xi = 0$ ve $\xi \ne 0$ olan bir $\xi \in X^{***}$ vardır. $X^*$ refleksif olduğundan, bir $f \in X^*$ ve bütün $\Phi \in X^{**}$ için $\xi(\Phi) = \Phi(f)$ olur. Her $x \in X$ için $0 = \xi(J x) = f(x)$'tir. Demek ki $f = 0$ ve $\xi = 0$ olur; bu bir çelişkidir.
 :::
 
+::: lean thm:refl-dual-reflexive
+:::
+
 $\ell^1$'in duali $\ell^\infty$'dur ve $\ell^1$ refleksif değildir. Teorem ve @prop:refl-isomorphic gereğince $\ell^\infty$ refleksif değildir. Aynı biçimde, @thm:refl-l1-dual gereğince $L^1[0, 1]^*$'a izometrik olan $L^\infty[0, 1]$ refleksif değildir. Bu, girişteki uzayların listesini tamamlar. $\ell^\infty$ için ikinci bir ispat vardır: $c_0$'ı kapalı bir alt uzay olarak içerir.
 
 ## Bölüm uzayları
@@ -74,6 +83,9 @@ $X$ refleksif bir uzay ve $M$ kapalı bir alt uzay olsun. O zaman $X/M$ refleksi
 $\pi \colon X \to X/M$ bölüm dönüşümü olsun. $g \in (X/M)^*$ için $g \circ \pi$ fonksiyoneli $M^0$ sıfırlayanı içindedir ve $\lVert \pi x \rVert \le \lVert x \rVert$ olduğundan $\lVert g \circ \pi \rVert \le \lVert g \rVert$ olur. $\lVert \pi x \rVert < 1$ ise bir $m \in M$ için $\lVert x - m \rVert < 1$ ve $|g(\pi x)| = |(g \circ \pi)(x - m)| \le \lVert g \circ \pi \rVert$ olur. Demek ki $\lVert g \rVert = \lVert g \circ \pi \rVert$'dir. Her $f \in M^0$, $g(\pi x) = f(x)$ için $g \circ \pi$'dir ve $g$, aynı kestirim gereğince sınırlıdır. Demek ki $g \mapsto g \circ \pi$, $(X/M)^*$'dan $M^0$ üzerine bir izometrik izomorfizmadır.
 
 $M^0$ sıfırlayanı, $X^*$'ın kapalı bir alt uzayıdır. $X^*$ duali @thm:refl-dual-reflexive gereğince refleksiftir, dolayısıyla $M^0$, @thm:refl-subspace gereğince refleksiftir. @prop:refl-isomorphic gereğince $(X/M)^*$ refleksiftir. $X/M$ uzayı tamdır (@thm:bsp-quotient-banach), dolayısıyla @thm:refl-dual-reflexive gereğince $X/M$ refleksiftir.
+:::
+
+::: lean cor:refl-quotient
 :::
 
 ::: check chk:refl-properties

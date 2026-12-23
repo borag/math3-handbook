@@ -1,7 +1,7 @@
 ---
 title: "Veriler ve iyi konulmuş problemler"
 source: content/N9-partial-differential-equations/01-examples-classification/05-pcl-well-posed.md
-source_hash: "671a9f23"
+source_hash: "da0066c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bir problem; bir denklemden, verilerin bir $X$ kümesinden ve içinde çözüm a
 1. her $g \in X$ için bir $u \in Y$ çözümü vardır;
 2. her $g \in X$ için $Y$'de en çok bir çözüm vardır;
 3. çözüm verilere sürekli bağlıdır: $X$'te $g_n \to g$ ise çözümler $Y$'de $u_n \to u$'yu sağlar.
+:::
+
+::: lean def:pcl-well-posed
 :::
 
 Hadamard ilk iki özelliği 1902'de istedi [@hadamard1902]; dersleri üçüncüsünü tartışır [@hadamard1923]. Ölçülen verilerde hatalar vardır ve bir program sayıları yuvarlar. Üçüncü özellik olmadan, hesaplanan çözümün gerçek çözümle hiçbir ilgisi olmayabilir. Bir problemin iyi konulmuş olduğu iddiası $X$ ve $Y$'yi belirtmelidir.
@@ -61,6 +64,9 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 Sabit $y \ne 0$ için, büyük $n$'lerde $n|y| - \sqrt n$ üssü en az $n|y|/2$'dir ve $e^{n|y|/2}/n \to \infty$ olur.
 
 Son iddia için, problemin iyi konulmuş olduğunu varsayın. Teklik gereğince $u_n$, $g_n$'nin çözümüdür, $0$ da $g = 0$'ın çözümüdür. 2. madde gereğince $X$'te $g_n \to 0$'dır. Demek ki $y = y_0$ doğrusu üzerinde $u_n$, $0$'a düzgün yakınsar; bu, 3. maddeyle çelişir.
+:::
+
+::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers ($n = 100$ ile Hadamard'ın verileri)

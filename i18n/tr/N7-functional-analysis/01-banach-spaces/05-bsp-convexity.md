@@ -1,7 +1,7 @@
 ---
 title: Birim yuvarın biçimi
 source: content/N7-functional-analysis/01-banach-spaces/05-bsp-convexity.md
-source_hash: "e65cdd4d"
+source_hash: "c189bdd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $X$ bir normlu uzay olsun.
 2. Her $\varepsilon \in (0, 2]$ için, $\lVert x \rVert \le 1$, $\lVert y \rVert \le 1$ ve $\lVert x - y \rVert \ge \varepsilon$ olduğunda $\lVert \frac12 (x + y) \rVert \le 1 - \delta$ olmasını sağlayan bir $\delta > 0$ varsa $X$'e **düzgün dışbükey** (uniformly convex) denir.
 :::
 
+::: lean def:bsp-uniformly-convex
+:::
+
 Düzgün dışbükey bir uzay kesin dışbükeydir: $x \ne y$ birim vektörleri için $\varepsilon = \lVert x - y \rVert$ alın.
 
 ::: proposition prop:bsp-not-strictly-convex (Düz birim küreler)
@@ -27,6 +30,9 @@ $\ell^1$, $\ell^\infty$, $c_0$, $C[0, 1]$ ve $L^1[0, 1]$ uzayları kesin dışb�
 
 ::: proof
 Her uzayda, $\lVert \frac12 (x + y) \rVert = 1$ olan $x \ne y$ birim vektörleri veririz. $\ell^1$ içinde $e_1$ ve $e_2$ alın. $\ell^\infty$ ve $c_0$ içinde $e_1 + e_2$ ve $e_1 - e_2$ alın; orta noktaları $e_1$'dir. $C[0, 1]$ içinde sabit $1$ fonksiyonunu ve $t \mapsto t$ fonksiyonunu alın; orta noktaları $t \mapsto \frac12 (1 + t)$ fonksiyonudur ve en büyük değeri $t = 1$ noktasında $1$'dir. $L^1[0, 1]$ içinde $2 \cdot \mathbf{1}_{[0, 1/2]}$ ve $2 \cdot \mathbf{1}_{[1/2, 1]}$ alın; orta noktaları $1$'dir.
+:::
+
+::: lean prop:bsp-not-strictly-convex
 :::
 
 ::: example ex:bsp-l2-uniformly-convex (Hilbert uzayları)
@@ -51,6 +57,9 @@ $$ \Big\lVert \frac{f + g}{2} \Big\rVert_p^q + \Big\lVert \frac{f - g}{2} \Big\r
 ve aynı adımlar $\delta = 1 - (1 - (\varepsilon/2)^q)^{1/q}$ değerini verir.
 :::
 
+::: lean prop:bsp-clarkson
+:::
+
 ::: example ex:bsp-delta-numbers ($\varepsilon = 1$ için $\delta$ sayısı)
 $\varepsilon = 1$ alın. $L^2(\mu)$ içinde @ex:bsp-l2-uniformly-convex örneği $\delta = 1 - \sqrt3/2 \approx 0.134$ verir. $L^4(\mu)$ içinde yukarıdaki ispat $\delta = 1 - (15/16)^{1/4} \approx 0.0160$ verir; bu daha küçüktür ama yine pozitiftir. $\ell^4$ uzayının $e_1$ ve $e_2$ birim vektörleri için $\lVert e_1 - e_2 \rVert_4 = 2^{1/4} \ge 1$ ve $\lVert \frac12 (e_1 + e_2) \rVert_4 = 2^{-3/4} \approx 0.595$ olur; bu değer $1 - \delta$'nın çok altındadır. $\ell^1$ içinde hiçbir $\delta > 0$ işe yaramaz. $x = e_1$ ve $y = \frac12 (e_1 + e_2)$ birim vektörleri için $\lVert x - y \rVert_1 = 1$ olur ve orta noktaları $(\frac34, \frac14, 0, \ldots)$'ın normu $1$'dir.
 :::
@@ -67,6 +76,9 @@ $C$ yerine $C - x$ alın; o zaman $x = 0$ olur. $d = \inf_{z \in C} \lVert z \rV
 1. $(c_n)$ bir Cauchy dizisidir. $0 < \varepsilon \le 2$ olsun ve $\delta$, @def:bsp-uniformly-convex içinde $\varepsilon/(d + 1)$ değerine karşılık gelen sayı olsun. $n \ge N$ için $\lVert c_n \rVert < \min(d + 1, d/(1 - \delta))$ olacak şekilde $N$ alın. $m, n \ge N$ ve $r = \max(\lVert c_m \rVert, \lVert c_n \rVert)$ olsun. $\lVert c_m - c_n \rVert \ge \varepsilon$ olduğunu varsayın. O zaman $c_m/r$ ve $c_n/r$ birim yuvarın içindedir ve aralarındaki uzaklık en az $\varepsilon/r \ge \varepsilon/(d + 1)$'dir. Böylece $\lVert \frac12 (c_m + c_n) \rVert \le r (1 - \delta) < d$ olur. Ama $C$ dışbükey olduğundan $\frac12 (c_m + c_n) \in C$ ve normu en az $d$'dir. Demek ki $\lVert c_m - c_n \rVert < \varepsilon$ olur.
 2. $X$ tam ve $C$ kapalı olduğundan $c_n \to c \in C$ ve $\lVert c \rVert = d$ olur.
 3. $c' \in C$ de $\lVert c' \rVert = d$ koşulunu sağlıyor ve $c' \ne c$ ise, $c/d$ ve $c'/d$ vektörlerine uygulanan kesin dışbükeylik $\lVert \frac12 (c + c') \rVert < d$ verir, üstelik $\frac12 (c + c') \in C$ olur. Bu imkânsızdır, dolayısıyla $c$ tektir.
+:::
+
+::: lean thm:bsp-nearest-point
 :::
 
 $X$ bir Hilbert uzayı ise bu, @thm:lsp-projection teoreminin 1. maddesidir. Düzgün dışbükeylik olmadan teorem bozulur. Düzlemde $\lVert \cdot \rVert_1$ normuyla, $0 \le t \le 1$ için her $(t, t)$ noktası $(1, 0)$ noktasına $1$ uzaklıktadır ve bu yüzden bu noktaların her biri, $(1, 1)$ noktasından geçen doğru üzerinde $(1, 0)$ noktasına en yakın noktadır (@exr:bsp-l1-nearest). $c_0$ içinde varlık bile bozulur.

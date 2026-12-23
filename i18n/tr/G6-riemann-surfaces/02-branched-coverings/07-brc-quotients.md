@@ -1,7 +1,7 @@
 ---
 title: "Sonlu gruplara göre bölüm uzayları"
 source: content/G6-riemann-surfaces/02-branched-coverings/07-brc-quotients.md
-source_hash: "fae88570"
+source_hash: "e13aa94b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $K$ eğrisi @prop:rsurf-fermat-klein-smooth gereğince pürüzsüzdür, bu yüzd
 $\alpha$ altında $F$'nin üç tek terimlisi, hepsi $1$'e eşit olan $\zeta^{3 + 4}$, $\zeta^{12 + 2}$ ve $\zeta^{6 + 1}$ ile çarpılır. $\beta$ altında devirli olarak permüte edilirler. Demek ki iki dönüşüm de $K$'yi korur; bunlar $\mathbb{P}^2$'nin, $K$'nin otomorfizmalarına kısıtlanan otomorfizmalarıdır. $\alpha^k$ kuvveti koordinatları $\zeta^k$, $\zeta^{4k}$ ve $\zeta^{2k}$ ile çarpar. $k \not\equiv 0 \pmod 7$ için bunlar birbirinden farklı üç sayıdır, bu yüzden $\alpha^k \ne 1$'dir ve $\mathbb{P}^2$ içindeki sabit noktaları, $K$ üzerinde olan $(1 : 0 : 0)$, $(0 : 1 : 0)$ ve $(0 : 0 : 1)$ özdoğrularıdır. Sonra $\beta \alpha \beta^{-1} (x : y : z) = \beta (\zeta z : \zeta^4 x : \zeta^2 y) = (\zeta^4 x : \zeta^2 y : \zeta z)$ olur ve $\zeta^{16} = \zeta^2$ ve $\zeta^8 = \zeta$ olduğundan bu $\alpha^4$'tür. Demek ki $\langle \alpha \rangle$, mertebesi $7 \cdot 3 = 21$ olan $\langle \alpha, \beta \rangle$ içinde normaldir.
 
 $\alpha$'nın üç sabit noktasının sabitleyeni, mertebesi $7$ olan $\langle \alpha \rangle$'dır; öteki noktaların sabitleyeni aşikârdır. Demek ki @eq:brc-quotient-rh, $4 = 7 (2h - 2 + 3 \cdot \frac{6}{7}) = 14 h + 4$ olarak okunur ve $h = 0$'dır. $\beta$'nın sabit noktaları $(y, z, x) = \lambda (x, y, z)$ olan noktalardır, yani $\lambda^3 = 1$ olan $(1 : \lambda : \lambda^2)$ noktalarıdır. $F(1, \lambda, \lambda^2) = \lambda + \lambda^5 + \lambda^6$, $\lambda = 1$ için $3$, $\lambda = e^{\pm 2 \pi i / 3}$ için $0$ olduğundan bunların ikisi $K$ üzerindedir. Demek ki $4 = 3 (2h - 2 + 2 \cdot \frac{2}{3}) = 6 h - 2$'dir ve $h = 1$'dir.
+:::
+
+::: lean prop:brc-klein-automorphisms
 :::
 
 $21$ mertebeli grup, $K$'nin bütün otomorfizmalarının grubunun bir alt grubudur. Klein bu grubun mertebesinin $168$ olduğunu ve $\operatorname{PSL}(2, \mathbb{F}_7)$'ye izomorf olduğunu gösterdi [@klein1879; @elkies1999]; bunu ispatsız belirtiyoruz. $168 = 84 (3 - 1)$ olduğundan Klein kuartiği Hurwitz sınırına ulaşır ve @thm:brc-hurwitz-bound gereğince bölüm uzayı, $(0; 2, 3, 7)$ imzasıyla $\mathbb{P}^1$'dir.

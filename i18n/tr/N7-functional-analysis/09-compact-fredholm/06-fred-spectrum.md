@@ -1,7 +1,7 @@
 ---
 title: "Kompakt bir operatörün spektrumu"
 source: content/N7-functional-analysis/09-compact-fredholm/06-fred-spectrum.md
-source_hash: "19921173"
+source_hash: "a211ad8c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ ve iç ayraçlardaki vektör $E_{n-1}$ içindedir. Demek ki $\lVert T u_n - T u_
 3. $0 \notin \sigma(T)$ ise $I = T^{-1} T$, @prop:fred-ideal gereğince kompakttır. Demek ki $X$'in kapalı birim yuvarı kompakttır ve @cor:nsp-compact-ball gereğince $X$ sonlu boyutludur.
 :::
 
+::: lean thm:fred-spectrum
+:::
+
 Demek ki $\sigma(T)$ ya sonlu bir kümedir ya da $0$ ile birlikte bir $z_n \to 0$ dizisidir. @fig:fred-spectrum içindeki resim iki türü de gösteriyor. $0$ noktası, sonlu ranklı bir operatörde olduğu gibi, özuzayı sonsuz boyutlu bir özdeğer olabilir ya da hiç özdeğer olmayabilir.
 
 ::: figure fig:fred-spectrum {fig=n7-fred-spectrum width=0.95}
@@ -38,6 +41,9 @@ $L^2[0, 1]$ üzerinde, çekirdeği $x y$ olan $A$ operatörü için $\sigma(A) =
 
 ::: proof
 $f \in L^2[0, 1]$ için, $c = \int_0^1 y f(y) \, dy$ ile $A f = c x$ olur. $z \ne 0$ ve $f \ne 0$ ile $A f = z f$ olsun. O zaman $c \ne 0$ ile $f = (c/z) x$'tir ve $A x = \frac13 x$, $z = \frac13$ verir. @thm:fred-spectrum gereğince $\sigma(A) \setminus \{0\} = \{\frac13\}$ ve $0 \in \sigma(A)$ olur. $0$'ın özuzayı $c = 0$ olan $f$'lerin kümesidir.
+:::
+
+::: lean prop:fred-kernel-xy
 :::
 
 Kısım 9.1'in istisna olan $\lambda = 3$ değeri, $z = \frac13$ özdeğeri için $1/z$'dir. Genel olarak $f - \lambda T f = g$ denklemi, $z = 1/\lambda$ ile $(z - T) f = z g$'dir. Demek ki $1/\lambda$, $T$'nin bir özdeğeri olmadıkça, denklemin her $g$ için tek bir çözümü vardır. @thm:fred-spectrum gereğince, istisna olan bu $\lambda$ değerlerinin sonlu bir yığılma noktası yoktur.

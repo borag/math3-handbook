@@ -1,7 +1,7 @@
 ---
 title: "Düzlem eğrilerinin çözülmesi"
 source: content/G7-algebraic-varieties/09-blowing-up/04-blw-resolution.md
-source_hash: "92d65d72"
+source_hash: "81c61414"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Bu, birinci eşitliği verir. İkincisi, sonlu bir cebirin yerel halkalarına ay
 
 ::: definition def:blw-delta ($\delta$ sayısı)
 $\mathcal{O}$, katlı çarpanı olmayan bir düzlem eğrisinin $p$'deki yerel halkası olsun. $\delta(p) = \dim_k \mathcal{O}'/\mathcal{O}$ koyarız.
+:::
+
+::: lean def:blw-delta
 :::
 
 Sayı yalnızca $\mathcal{O}$ halkasına bağlıdır. $p$ pürüzsüz bir nokta ise $\mathcal{O}$ bir ayrık değerleme halkasıdır (@thm:pcrv-dvr) ve $\delta(p) = 0$'dır.

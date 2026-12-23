@@ -1,7 +1,7 @@
 ---
 title: "Bir kod ne kadar büyük olabilir?"
 source: content/D5-coding-theory/04-bounds/01-cbd-opening.md
-source_hash: "ab4f2907"
+source_hash: "5248acc8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir tasarımcı $n$ uzunluğunu ve düzeltilecek hataların sayısını belirler
 
 ::: definition def:cbd-aqnd (Bir kodun en büyük büyüklüğü)
 $q \ge 2$ ve $1 \le d \le n$ olsun ve $Q$, $q$ harfli bir alfabe olsun. $A_q(n, d)$, farklı herhangi iki kelimesinin uzaklığı en az $d$ olan bir $C \subseteq Q^n$ kümesindeki kelimelerin en büyük sayısıdır.
+:::
+
+::: lean def:cbd-aqnd
 :::
 
 $\{aa \dots a : a \in Q\}$ kümesinde aralarındaki uzaklık $n$ olan $q$ kelime vardır, dolayısıyla $A_q(n, d) \ge q$. Büyüklüğü $A_q(n, d)$ olan bir kodun en küçük uzaklığı $d$'den büyük olabilir. Ama o zaman, aynı büyüklükte olup en küçük uzaklığı tam olarak $d$ olan bir kod da vardır (@exr:cbd-exact-distance). Demek ki $A_q(n, d)$ aynı zamanda, bir $(n, M, d)_q$ kodunun var olduğu en büyük $M$'dir.

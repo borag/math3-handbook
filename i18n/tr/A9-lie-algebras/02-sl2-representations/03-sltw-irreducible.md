@@ -1,7 +1,7 @@
 ---
 title: "İndirgenemez modüller"
 source: content/A9-lie-algebras/02-sl2-representations/03-sltw-irreducible.md
-source_hash: "facf37a7"
+source_hash: "43c820fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ $$ e^Nw = a_N\, m(m - 1) \cdots (m - N + 1)\, v_0 . $$ {#eq:sltw-climb}
 Katsayı $0$ değildir, çünkü $N \le m$'dir. Demek ki $v_0 \in W$'dir. O zaman bütün $i$ için $v_i = f^iv_0/i! \in W$'dir ve $W = U$'dur. Demek ki $U$ indirgenemezdir.
 
 3\. madde için, $x^m$, $V(m)$ içinde ağırlığı $m$ olan bir ilkel vektördür ve 1. maddenin ondan kurduğu vektörler @eq:sltw-standard-basis standart tabanıdır. Bunlar $V(m)$'yi gerer, dolayısıyla $V(m)$, 2. madde gereğince indirgenemezdir. $V$, boyutu $m + 1$ olan herhangi bir indirgenemez modül olsun. @prop:sltw-primitive-exists gereğince bir $v_0$ ilkel vektörü vardır; 2. madde gereğince ağırlığı bir $n \ge 0$ tam sayısıdır ve $v_0, \dots, v_n$ indirgenemez bir alt modül gerer. $V$ indirgenemez olduğundan bu alt modül $V$'dir. Demek ki $n = m$'dir. $v_i$'yi standart tabanın $i$ indisli vektörüne götüren $V \to V(m)$ doğrusal dönüşümü birebir örtendir ve $e$, $h$ ve $f$ ile değişmelidir, çünkü her iki taraf da $\lambda = m$ ile @eq:sltw-action formüllerine uyar. Demek ki bu bir izomorfizmadır.
+:::
+
+::: lean thm:sltw-classification
 :::
 
 Demek ki sonlu boyutlu herhangi bir modülde ağırlığı $m$ olan herhangi bir ilkel vektör $V(m)$'nin bir kopyasını üretir. Bu kopyanın ağırlıkları $m, m - 2, \dots, -m$'dir ve her birinin ağırlık uzayının boyutu $1$'dir. $v_0$'ın ürettiği alt modüle $v_0$'ın [dizi]{.idx}si denir.

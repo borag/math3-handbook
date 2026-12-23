@@ -1,7 +1,7 @@
 ---
 title: "Çember üzerinde Sobolev uzayları"
 source: content/N8-fourier-analysis/03-l2-theory/04-ltwo-sobolev.md
-source_hash: "c9009644"
+source_hash: "de08e7de"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:ltwo-sobolev (Çember üzerinde Sobolev uzayı)
 $s \ge 0$ olsun. Şu koşulu sağlayan $f \in L^2(\mathbb{T})$ fonksiyonlarının $H^s(\mathbb{T})$ uzayına **çember üzerinde Sobolev uzayı** (Sobolev space on the circle) denir:
 $$ \lVert f \rVert_{H^s}^2 = \sum_{n \in \mathbb{Z}} (1 + n^2)^s \, |\hat f(n)|^2 < \infty . $$
+:::
+
+::: lean def:ltwo-sobolev
 :::
 
 Demek ki $H^0(\mathbb{T}) = L^2(\mathbb{T})$ ve $t < s$ için $H^s(\mathbb{T}) \subseteq H^t(\mathbb{T})$ olur. @thm:ltwo-riesz-fischer gereğince $H^s(\mathbb{T})$, $((1 + n^2)^{s/2} \hat f(n))$ dizisi $\ell^2(\mathbb{Z})$ içinde olan $f$'lerin kümesidir ve bir Hilbert uzayıdır. $s$ bir tam sayı ise bu, $L^2$ içinde $s$ tane türevi olan fonksiyonların uzayıdır.

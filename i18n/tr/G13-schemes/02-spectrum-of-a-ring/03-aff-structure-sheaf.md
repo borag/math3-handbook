@@ -1,7 +1,7 @@
 ---
 title: "Yapı demeti"
 source: content/G13-schemes/02-spectrum-of-a-ring/03-aff-structure-sheaf.md
-source_hash: "9ca2502d"
+source_hash: "137196bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $U$ üzerinde sıfırı olmayan elemanların kümesi olsun. $1$'i içerir ve $D(
 $$ \mathcal{O}(U) = S(U)^{-1}A , \qquad M(U) = S(U)^{-1}M . $$ {#eq:aff-values}
 $U' \subseteq U$ için $g \in S(U)$ olan bir $m/g$ kesri, $g \in S(U')$ olan bir kesirdir de. Bu, kısıtlama dönüşümleri verir ve kısıtlamaların bileşkesi kısıtlamadır. Bu tanımda hiçbir seçim yapılmaz.
 
-::: lemma lem:aff-canonical (Değerler kesirler halkalarıdır)
+::: lemma lem:aff-canonical (Değerler kesirler halkalarıdır) {lean="none: the proof is long and is left to a later pass"}
 $U = D(f)$ olsun. O zaman $a/f^n \mapsto a/f^n$ halkaların bir $A_f \to \mathcal{O}(U)$ izomorfizmasıdır ve her $M$ $A$-modülü için $m/f^n \mapsto m/f^n$ grupların bir $M_f \to M(U)$ izomorfizmasıdır. Demek ki $D(f) = D(g)$ ise bir $A_f \to A_g$ izomorfizması vardır. Bu, $A$'dan gelen homomorfizmalara uyan biricik izomorfizmadır.
 :::
 
@@ -66,7 +66,7 @@ Demek ki $b$ bir tam sayıdır ve bağıntı onu paylardan hesaplar. $42/6$, $70
 $\operatorname{Spec}\mathbb{Z}$ üzerinde birimin bir ayrışımı. Her satır, $1 = 6 + 10 - 15$'in bir teriminin ilk asallardaki değerlerini gösterir. Bir terim, kendi temel açık kümesinin dışındaki asallarda sıfırdır. Her asalda en az bir terim sıfır değildir ve bir sütundaki değerlerin toplamı $1$'dir.
 :::
 
-::: theorem thm:aff-exact (Ortak kısımlarda uyuşan kesirler yapışır)
+::: theorem thm:aff-exact (Ortak kısımlarda uyuşan kesirler yapışır) {lean="none: the proof is long and is left to a later pass"}
 $A$ bir halka olsun, $f_1, \dots, f_n \in A$ birim ideali üretsin ve $M$ bir $A$-modülü olsun. O zaman
 $$ 0 \to M \xrightarrow{\ \alpha\ } \prod_{i = 1}^n M_{f_i} \xrightarrow{\ \beta\ } \prod_{i, j = 1}^n M_{f_i f_j} $$ {#eq:aff-exact}
 dizisi tamdır. Burada $\alpha(m) = (m/1)_i$'dir ve $\beta$, $(m_i)_i$'yi $M_{f_i f_j}$'deki $m_i - m_j$ farklarının ailesine gönderir.

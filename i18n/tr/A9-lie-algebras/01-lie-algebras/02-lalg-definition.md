@@ -1,7 +1,7 @@
 ---
 title: "Tanım"
 source: content/A9-lie-algebras/01-lie-algebras/02-lalg-definition.md
-source_hash: "fd6a9f43"
+source_hash: "5f0f39d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir $k$ cismi üzerinde bir $L$ vektör uzayına, parantez denen, $L \times L \t
 
 1. $[x, x] = 0$;
 2. $[x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0$.
+:::
+
+::: lean def:lalg-lie-algebra
 :::
 
 İkinci kural Jacobi özdeşliğidir. Kısaca Lie cebiri deriz ve aksini söylemedikçe boyutu sonludur. Birinci kural ters değişmeliliği verir: $[y, x] = -[x, y]$ elde etmek için $[x + y, x + y] = 0$ eşitliğini açın. $k$'nin karakteristiği $2$ değilse karşıtı da doğrudur, çünkü $[x, x] = -[x, x]$, $[x, x] = 0$ verir. Ters değişmelilikle birlikte Jacobi özdeşliği şu biçimi alır:
@@ -31,12 +34,18 @@ Vektörel çarpımla birlikte $\mathbb{R}^3$, @prop:cross-rules ve @eq:lalg-cros
 Bütün $x, y \in L$ için $[x, y] = 0$ ise $L$ Lie cebirine **değişmeli Lie cebiri** (abelian Lie algebra) denir.
 :::
 
+::: lean def:lalg-abelian
+:::
+
 Boyutu $1$ olan her Lie cebiri değişmelidir, çünkü $[ax, bx] = ab[x, x] = 0$'dır.
 
 ## Yapı sabitleri
 
 ::: definition def:lalg-structure-constants (Yapı sabitleri)
 $x_1, \dots, x_n$ bir $L$ Lie cebirinin bir tabanı olsun. $1 \le i, j \le n$ için $[x_i, x_j] = \sum_{k=1}^{n} c_{ij}^{k} x_k$ olan $c_{ij}^{k}$ skalerlerine $L$'nin bu tabandaki **yapı sabitleri** (structure constants) denir.
+:::
+
+::: lean def:lalg-structure-constants
 :::
 
 Çift doğrusallık gereğince sabitler parantezi belirler. Birinci kural $c_{ii}^{k} = 0$ ve $c_{ji}^{k} = -c_{ij}^{k}$ verir, ikinci kural ise bunlar üzerinde derecesi $2$ olan bir denklem sistemidir. Vektörel çarpım için $c_{12}^{3} = c_{23}^{1} = c_{31}^{2} = 1$'dir; yeri değiştirilmiş ikililer için bunların negatifleri, geri kalanlar için $0$ gelir.
@@ -104,6 +113,9 @@ $A$, $k$ üzerinde birleşmeli bir cebir olsun. O zaman $A$, $[a, b] = ab - ba$ 
 
 ::: proof
 Parantez çift doğrusaldır ve $[a, a] = 0$'dır. Jacobi özdeşliği, yalnızca çift doğrusallığı ve birleşme özelliğini kullanan Kısım 1.1'deki açılımdır. Son olarak $[a, b] = 0$, $ab = ba$ demektir.
+:::
+
+::: lean prop:lalg-associative
 :::
 
 @def:lmod-weyl-algebra tanımındaki $A_1(k)$ Weyl cebiri, @eq:lmod-weyl gereğince $[\partial, X] = 1$ olan sonsuz boyutlu bir Lie cebiri verir. $ab - ba$ altında kapalı olan bir alt uzay, $ab$ altında kapalı olmadığında bile bir Lie cebiridir; izi $0$ olan matrisler bunu gösterir.

@@ -1,7 +1,7 @@
 ---
 title: Limitler ve süreklilik
 source: content/N2-multivariable-calculus/02-open-sets-continuity/04-top-continuity.md
-source_hash: "11eceb4a"
+source_hash: "887834c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ $D \subseteq \mathbb{R}^n$ ve $\mathbf{f} \colon D \to \mathbb{R}^m$ olsun. N1'd
 $\mathbf{a}$, $D$'nin bir yığılma noktası olsun. Her $\varepsilon > 0$ için, $0 < \lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ koşulunu sağlayan her $\mathbf{x} \in D$ için $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{L} \rVert < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa $\mathbf{f}$ fonksiyonunun $\mathbf{a}$ noktasında limiti $\mathbf{L} \in \mathbb{R}^m$'dir deriz ve $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$ yazarız.
 :::
 
+::: lean def:top-function-limit
+:::
+
 ::: definition def:continuous-rn ($\mathbb{R}^n$ içinde süreklilik)
 Her $\varepsilon > 0$ için, $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ koşulunu sağlayan her $\mathbf{x} \in D$ için $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{a}) \rVert < \varepsilon$ olacak biçimde bir $\delta > 0$ varsa $\mathbf{f}$ fonksiyonu $\mathbf{a} \in D$ noktasında süreklidir. $\mathbf{f}$, $D$'nin her noktasında sürekliyse $D$ üzerinde süreklidir.
+:::
+
+::: lean def:continuous-rn
 :::
 
 $D$'nin, $D$ içinde bulunan bir $\mathbf{a}$ yığılma noktasında süreklilik $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{a})$ demektir. Yuvarlar diliyle, $\mathbf{f}$ fonksiyonu $D$'nin $B(\mathbf{a}, \delta)$ içindeki noktalarını $B(\mathbf{f}(\mathbf{a}), \varepsilon)$ içine götürür. @fig:top-surface-continuous içindeki resim bunu, grafiği bir yüzey olan iki değişkenli bir fonksiyon için gösteriyor.
@@ -40,6 +46,9 @@ $\mathbf{f} \colon D \to \mathbb{R}^m$ fonksiyonu ancak ve ancak $D$ içindeki, 
 
 ::: proof
 Madde 1, 2 ve 3, dizisel ölçütten, @prop:coordinatewise-convergence ve N1'deki limit kurallarıyla (@thm:limit-algebra) birlikte çıkar. Doğrusal dönüşümler @prop:linear-maps-continuous gereğince süreklidir ve $\mathbf{x} \mapsto x_i$, $\mathbf{x} \mapsto \mathbf{e}_i \cdot \mathbf{x}$ doğrusal dönüşümüdür. Norm için $\big| \lVert \mathbf{x} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x} - \mathbf{a} \rVert$ olduğundan $\delta = \varepsilon$ işe yarar.
+:::
+
+::: lean prop:top-continuity-rules
 :::
 
 Dolayısıyla $x_1, \dots, x_n$ değişkenlerindeki her polinom $\mathbb{R}^n$ üzerinde süreklidir ve iki polinomun her oranı paydasının 0 olmadığı yerlerde süreklidir. N1'in $\exp$ ve $\sin$ gibi temel fonksiyonlarıyla (@def:exp, @def:sin) kurulan $f(x, y) = \exp(-x^2 - y^2) \sin(xy)$ gibi bileşkeler $\mathbb{R}^2$ üzerinde süreklidir.
@@ -70,6 +79,9 @@ $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^m$ sürekli olsun. $U \subseteq \
 
 ::: proof
 $\mathbf{a} \in \mathbf{f}^{-1}(U)$ olsun. $U$ açık olduğundan $B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$ olacak biçimde bir $\varepsilon > 0$ vardır. Süreklilik, $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ olduğunda $\mathbf{f}(\mathbf{x}) \in B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$ olmasını sağlayan bir $\delta > 0$ verir. Yani $B(\mathbf{a}, \delta) \subseteq \mathbf{f}^{-1}(U)$ olur. Kapalı kümeler için, $\mathbf{f}^{-1}(F)$ kümesinin tümleyeni, $F$'nin tümleyeninin $\mathbf{f}^{-1}$ altındaki görüntüsüdür ve bu küme açıktır.
+:::
+
+::: lean prop:top-preimages
 :::
 
 Sürekli bir $g \colon \mathbb{R}^n \to \mathbb{R}$ fonksiyonu ve bir $c$ sayısı için $\{g < c\}$ kümesi açık, $\{g \le c\}$ ve $\{g = c\}$ kümeleri kapalıdır, çünkü $\mathbb{R}$ içinde $(-\infty, c)$ açık, $(-\infty, c]$ ve $\{c\}$ kapalıdır. @prop:top-unions-intersections gereğince $\{(x, y) : x^2 + y^2 < 4, \ y > x^2\}$ kümesi, böyle iki kümenin kesişimi olarak açıktır. $\{g = c\}$ kümesine $g$'nin bir [düzey kümesi]{.idx} denir. $n = 2$ için bu, bir yükseklik haritasındaki gibi bir düzey eğrisidir. @fig:top-level-sets içindeki resim $x^2 - y^2$ fonksiyonunun düzey eğrilerini gösteriyor. Bölüm 5, $g$'nin gradyanının düzey kümelerine ortogonal olduğunu gösterir.

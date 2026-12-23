@@ -1,7 +1,7 @@
 ---
 title: Parametrizasyondan bağımsızlık
 source: content/N2-multivariable-calculus/14-surfaces/06-surf-reparametrization.md
-source_hash: "7f4d20d1"
+source_hash: "42f9c663"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \tilde{\mathbf{r}}_s = u_s \, \mathbf{r}_u + v_s \, \mathbf{r}_v , \qquad \ti
 Vektörel çarpım her çarpanda doğrusaldır (@prop:cross-rules), bu yüzden
 $$ \tilde{\mathbf{r}}_s \times \tilde{\mathbf{r}}_t = u_s u_t \, \mathbf{r}_u \times \mathbf{r}_u + u_s v_t \, \mathbf{r}_u \times \mathbf{r}_v + v_s u_t \, \mathbf{r}_v \times \mathbf{r}_u + v_s v_t \, \mathbf{r}_v \times \mathbf{r}_v . $$
 İlk ve son terim $\mathbf{0}$'dır ve $\mathbf{r}_v \times \mathbf{r}_u = -\mathbf{r}_u \times \mathbf{r}_v$ olur. Geriye $(u_s v_t - v_s u_t) \, \mathbf{r}_u \times \mathbf{r}_v$ kalır ve $u_s v_t - v_s u_t$, $\boldsymbol{\phi}$'nin Jacobi matrisinin determinantıdır.
+:::
+
+::: lean lem:surf-normal-reparametrization
 :::
 
 Bir difeomorfizma için her noktada $\det D\boldsymbol{\phi} \ne 0$ olur, çünkü zincir kuralına göre $D\boldsymbol{\phi}$'nin tersi $D(\boldsymbol{\phi}^{-1})$'dir. Böylece lemma, $\tilde{\mathbf{r}}$'nin yine bir regüler yüzey yaması olduğunu ve iki yamanın normallerinin aynı doğru üzerinde durduğunu gösterir. $\det D\boldsymbol{\phi} > 0$ olan yerlerde aynı yöndedirler, $\det D\boldsymbol{\phi} < 0$ olan yerlerde zıt yöndedirler.
@@ -62,6 +65,9 @@ burada $\det D\boldsymbol{\phi} > 0$ ise işaret $+$, $\det D\boldsymbol{\phi} <
 $\det D\boldsymbol{\phi}$ fonksiyonu sürekli ve yol bağlantılı $\tilde{D}$ kümesi üzerinde hiçbir yerde 0 değildir. Bu yüzden ara değer teoremine (@prop:path-connected-ivt) göre tek bir işareti vardır. Bu işaret $\varepsilon = \pm 1$ olsun, yani $\det D\boldsymbol{\phi} = \varepsilon \, |\det D\boldsymbol{\phi}|$. $g(u, v) = \mathbf{F}(\mathbf{r}(u, v)) \cdot (\mathbf{r}_u \times \mathbf{r}_v)$ olsun. Lemma gereğince soldaki integrand şudur:
 $$ \det D\boldsymbol{\phi}(s, t) \; g\big( \boldsymbol{\phi}(s, t) \big) = \varepsilon \, g\big( \boldsymbol{\phi}(s, t) \big) \, \big| \det D\boldsymbol{\phi}(s, t) \big| , $$
 ve değişken değiştirme teoremi bunun integralini $\varepsilon \iint_D g \, dA$ yapar.
+:::
+
+::: lean thm:flux-reparametrization
 :::
 
 Demek ki akı yalnızca yüzeye ve onun yönlendirmesine bağlıdır. Aynı yönlendirmeyi indükleyen, yani $\det D\boldsymbol{\phi} > 0$ olan iki yama aynı akıyı verir. Zıt yönlendirmeli iki yama zıt işaretli akılar verir.

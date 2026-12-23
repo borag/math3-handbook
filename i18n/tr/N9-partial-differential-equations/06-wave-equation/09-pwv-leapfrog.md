@@ -1,7 +1,7 @@
 ---
 title: "Sıçramalı şema"
 source: content/N9-partial-differential-equations/06-wave-equation/09-pwv-leapfrog.md
-source_hash: "8e530b02"
+source_hash: "8c9d2c88"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ $$ 2\lambda^2 - 1 + \sqrt{(2\lambda^2 - 1)^2 - 1} = 2\lambda^2 - 1 + 2\lambda \s
 $\lambda \le 1$ için bütün $\theta$'larda $-1 \le p \le 1$'dir. Demek ki bütün durumlarda $|z_1|, |z_2| \le q$'dur. Demek ki $|S_k| \le kq^{k-1}$ ve $|S_{k-1}| \le kq^{k-1}$'dir ve 2. madde @eq:pwv-leapfrog-solution eşitliğinden ve Parseval özdeşliğinden çıkar.
 
 *Madde 3.* $\theta = \pi$'de mutlak değeri $q$ olan kök negatiftir. Demek ki $U_j^k = (-1)^j (-q)^k$ şemayı çözer; bu, doğrudan da kontrol edilir. Normu sonlu değildir. İkinci iddia için $1 < q' < q$ olsun ve $z(\theta)$ mutlak değeri daha büyük olan kök olsun. $\theta = \pi$ yakınında süreklidir. Demek ki $\pi - \varepsilon \le |\theta| \le \pi$ için $|z(\theta)| \ge q'$ olan bir $\varepsilon > 0$ vardır. Bu $\theta$'larda $\hat U^0 = 1$, başka yerlerde $0$ olsun ve $\hat U^1 = z\hat U^0$ olsun. Bu fonksiyonların Fourier katsayıları sonlu normlu satırlardır. Yineleme bağıntısı gereğince $\hat U^k = z^k \hat U^0$'dır ve Parseval özdeşliği iddiayı verir.
+:::
+
+::: lean prop:pwv-leapfrog
 :::
 
 ::: example ex:pwv-courant (Yüzde beş fazla büyük bir Courant sayısı)

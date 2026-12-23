@@ -1,7 +1,7 @@
 ---
 title: Nötr geometri
 source: content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md
-source_hash: "64ac4591"
+source_hash: "0ae1b7b1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bir açının ölçüsünü, açıyla aynı adla yazarız. $\mathbb{R}^2$ düzle
 
 ## Saccheri-Legendre teoremi
 
-::: lemma lem:hax-legendre-halving (Bir üçgenin açısını yarılamak)
+::: lemma lem:hax-legendre-halving (Bir üçgenin açısını yarılamak) {lean="none: the proof is long and is left to a later pass"}
 Her $ABC$ üçgeni için, aynı açı toplamına sahip ve bir açısı $A$ açısının en çok yarısı kadar olan bir üçgen vardır.
 :::
 
@@ -37,7 +37,7 @@ $M$, $BC$'nin orta noktası olsun. $E$ de $M$'nin $A$ ile $E$ arasında olduğu 
 Şimdi $AEC$ üçgeninin açılarını $ABC$ üçgeninin açılarıyla karşılaştıralım. Bu üçgenin $A$ köşesindeki açısı $\angle CAM$'dir, $E$ köşesindeki açısı da $\angle BAM$'ye eştir; bu ikisinin toplamı $ABC$ üçgeninin $A$ açısıdır. $C$ köşesindeki açısı $\angle ACM + \angle MCE$'dir, çünkü $M$ noktası $\angle ACE$ açısının iç bölgesindedir. Bu açı $C + B$'dir. Demek ki $AEC$ üçgeninin açı toplamı $ABC$ ile aynıdır. $A$ açısının $\angle CAM$ ve $\angle BAM$ parçalarından biri, en çok onun yarısı kadardır.
 :::
 
-::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre teoremi)
+::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre teoremi) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 Derece ölçüsü olan bir Hilbert düzleminde her üçgenin açı toplamı en çok $180$'dir.
 :::
 
@@ -63,7 +63,7 @@ Saccheri dörtgenleri. (a) Düzlemde bir dikdörtgen: üst açılar diktir. (b) 
 
 İki üçgenin üç açı çifti de eşse bu üçgenler benzerdir. Dikdörtgen, dört dik açısı olan bir dörtgendir. Sonraki teorem, nötr geometriden ispatlamadığımız bir olguyu kullanır: bir üçgenin açı toplamı $180$ ise her üçgenin açı toplamı $180$'dir [@hartshorne2000, Bölüm 7].
 
-::: theorem thm:hax-parallel-equivalents (Playfair aksiyomunun denkleri)
+::: theorem thm:hax-parallel-equivalents (Playfair aksiyomunun denkleri) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 Derece ölçüsü olan bir Hilbert düzleminde şu önermeler denktir.
 
 1. Playfair aksiyomu geçerlidir.

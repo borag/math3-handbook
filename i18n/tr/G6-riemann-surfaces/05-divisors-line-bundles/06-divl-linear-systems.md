@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal sistemler ve projektif uzaya dönüşümler"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/06-divl-linear-systems.md
-source_hash: "ee7b3852"
+source_hash: "ba3cd0dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 $D$, kompakt $X$ Riemann yüzeyi üzerinde bir bölen olsun. Şu kümeye $D$'nin **tam doğrusal sistem**i (complete linear system) denir:
 $$ |D| = \{ E \in \operatorname{Div}(X) : E \geq 0 , \ E \sim D \} . $$ {#eq:divl-linear-system}
 Her $E \in |D|$ için $E \geq p$ ise bir $p \in X$ noktasına, $|D|$ olan bu **doğrusal sistemin taban noktası** (base point of a linear system) denir. Sistem boş değilse ve taban noktası yoksa taban noktasızdır.
+:::
+
+::: lean def:divl-linear-system
 :::
 
 $f \in L(D)$, $0$ değilse $\operatorname{div} f + D$ efektiftir ve $D$'ye denktir; $|D|$'nin her elemanı bu biçimdedir. @thm:divl-principal-degree gereğince iki fonksiyon ancak ve ancak birbirinden sabit bir çarpanla ayrılıyorlarsa aynı böleni verir. Demek ki
@@ -81,6 +84,9 @@ Bu, $\varphi(0) = (0 : 1 : 0)$ verir.
 *Daldırmadır.* $[0]$'da $\wp/\wp'$ oranının türevi @eq:divl-cubic-at-zero gereğince $- \frac{1}{2}$'dir. $z \notin \Lambda$'da $\wp'(z) \neq 0$ ya da $\wp''(z) \neq 0$ olması gerekir. @prop:ell-distinct-roots gereğince $\wp'$'nün sıfırları olan yarım periyotlar basit sıfırlardır. Demek ki orada $\wp'' \neq 0$'dır.
 
 *Pürüzsüzlük.* $F = Y^2 Z - 4 X^3 + g_2 X Z^2 + g_3 Z^3$ olsun. $(0 : 1 : 0)$'da $F_Z = Y^2 = 1$'dir. $Z = 1$ ve $F_X = F_Y = 0$ olan bir noktada $y = 0$ ve $12 x^2 = g_2$ olurdu, dolayısıyla $x$, $4x^3 - g_2 x - g_3$'ün katlı bir kökü olurdu. @prop:ell-distinct-roots gereğince bu polinomun kökleri birbirinden farklıdır. Demek ki $E$ pürüzsüzdür. $X$'in görüntüsü olarak bağlantılıdır, dolayısıyla @thm:rsurf-projective-curve gereğince kompakt bir Riemann yüzeyidir. $E$ üzerinde her noktanın yakınında koordinatların oranlarından biri bir haritadır. Demek ki $\varphi \colon X \to E$ holomorftur ve @thm:rsurf-local-normal-form gereğince birebir örten holomorf bir dönüşümün tersi holomorftur.
+:::
+
+::: lean prop:divl-torus-cubic
 :::
 
 Burada hiperdüzlemler doğrulardır. @thm:divl-linear-system-map teoreminin 3. maddesi gereğince $\alpha X + \beta Y + \gamma Z = 0$ doğrusu $E$ ile, yinelemelere izin verilerek, efektif bir $[a] + [b] + [c] \sim 3 [0]$ böleninin üç noktasında kesişir. @prop:divl-torus-classes gereğince bu, $a + b + c = 0$ olduğunu söyler. Demek ki $E$'nin üç noktası ancak ve ancak simit üzerindeki toplamları $0$ ise aynı doğru üzerindedir (@fig:divl-cubic). Bu, N5'teki grup yasasının kiriş inşasıdır; şimdi bir doğrusal sistemden okunmuştur. $(0 : 1 : 0)$'dan geçen, $Z = 0$'dan başka bir doğru düşeydir ve bu, $c = 0$, $b = -a$ durumudur. $Z = 0$ doğrusu $a = b = c = 0$ durumudur.

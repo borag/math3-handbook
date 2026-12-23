@@ -1,7 +1,7 @@
 ---
 title: "İki parçalı genişleticiler"
 source: content/D5-coding-theory/12-expander-codes/03-expc-expanders.md
-source_hash: "61ed1bb9"
+source_hash: "0df26c66"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,12 +13,18 @@ $c \ge 1$, $0 < \gamma \le 1$ ve $0 < \alpha < 1$ olsun. Her birinin derecesi $c
 $$ |N(S)| > \alpha c |S| \quad \text{boş olmayan her } S \text{ kümesi için, yeter ki en çok } \gamma n \text{ konumu olsun.} $$ {#eq:expc-expansion}
 :::
 
+::: lean def:expc-expander
+:::
+
 Bir tek konum için bu geçerlidir, çünkü $|N(S)| = c$'dir. $\gamma n < 1$ için koşul boştur. Büyük kümeler için geçerli olamaz, çünkü $|N(S)| \le m$'dir. $\alpha$ 1'e yakınsa, küçük bir kümeden çıkan ayrıtların neredeyse hiçbir ikisi buluşmaz.
 
 ## Biricik komşular
 
 ::: definition def:expc-unique-neighbour (Biricik komşu)
 $S$ bir konum kümesi olsun. $S$'nin tek bir konumuna bağlı olan bir denetime $S$'nin bir **biricik komşu**su (unique neighbour) denir.
+:::
+
+::: lean def:expc-unique-neighbour
 :::
 
 ::: theorem thm:expc-unique (Genişleme biricik komşular verir)
@@ -29,6 +35,9 @@ $G$, $\alpha \ge 1/2$ olan bir $(c, \gamma, \alpha)$ iki parçalı genişletici 
 $u$, $S$'nin biricik komşularının sayısı olsun (@fig:expc-expansion, $u = 6$ olan bir küme gösterir). $N(S)$'nin öteki $|N(S)| - u$ denetiminin $S$'ye en az iki ayrıtı vardır. $S$'de $c|S|$ ayrıt vardır, dolayısıyla
 $$ c|S| \ge u + 2(|N(S)| - u) = 2|N(S)| - u . $$
 Demek ki @eq:expc-expansion gereğince $u \ge 2|N(S)| - c|S| > (2\alpha - 1)c|S|$'dir. $\alpha \ge 1/2$ için bu en az 0'dır, dolayısıyla $u > 0$'dır.
+:::
+
+::: lean thm:expc-unique
 :::
 
 ::: figure fig:expc-expansion {fig=d5-expc-expansion width=0.72}

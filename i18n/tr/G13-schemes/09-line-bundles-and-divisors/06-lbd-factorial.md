@@ -1,7 +1,7 @@
 ---
 title: "İkisi ne zaman uyuşur"
 source: content/G13-schemes/09-line-bundles-and-divisors/06-lbd-factorial.md
-source_hash: "9363c0e0"
+source_hash: "32c86f96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ tanımlıdır. Toplam @lem:lbd-finite gereğince sonludur, çünkü $U_i$'lerden
 Bir **yerel faktöriyel şema** (locally factorial scheme), $\mathcal{O}_{X, x}$ yerel halkalarının hepsi tek türlü çarpanlama bölgesi olan bir şemadır.
 :::
 
-::: theorem thm:lbd-factorial (Weil bölenleri ve Cartier bölenleri)
+::: theorem thm:lbd-factorial (Weil bölenleri ve Cartier bölenleri) {lean="none: the statement uses Cartier divisors, which Mathlib does not have"}
 $X$, Noether ve normal bir tamlık şeması olsun.
 
 1. Cartier bölenlerinden Weil bölenlerine giden $D \mapsto [D]$ dönüşümü birebirdir, $\operatorname{Pic}(X) \to \operatorname{Cl}(X)$ de öyledir. $D$ böleni, ancak ve ancak $[D]$ efektif ise efektiftir.
@@ -35,7 +35,7 @@ $\operatorname{Pic}(X) \to \operatorname{Cl}(X)$ örten ise her Weil böleni $[D
 
 Her [[regular-local-ring|düzenli yerel halka]] bir tek türlü çarpanlama bölgesidir. Bu, Auslander ve Buchsbaum'un bir teoremidir [@auslanderbuchsbaum1959] ve onu burada ispatlamıyoruz. Demek ki Weil bölenleri ve Cartier bölenleri, yerel halkaları düzenli olan, Noether olan her tamlık şeması üzerinde uyuşur. Bir cisim üzerindeki $\mathbb{P}^n$ için daha azı gerekir, çünkü $A_i$'ler polinom halkalarıdır ve bir tek türlü çarpanlama bölgesinin bir yerelleştirmesi de öyle bir bölgedir.
 
-::: corollary cor:lbd-pic-pn (Projektif uzay üzerindeki doğru demetleri)
+::: corollary cor:lbd-pic-pn (Projektif uzay üzerindeki doğru demetleri) {lean="none: the statement uses the Picard group of a scheme, which Mathlib does not have"}
 $k$ bir cisim ve $n \geq 1$ olsun. O zaman $\operatorname{Pic}(\mathbb{P}^n_k) \cong \mathbb{Z}$'dir ve onu $\mathcal{O}(1)$ üretir.
 :::
 
@@ -47,7 +47,7 @@ $k$ bir cisim ve $n \geq 1$ olsun. O zaman $\operatorname{Pic}(\mathbb{P}^n_k) \
 
 Kuadrik koni, iki grubun farklı olduğu en küçük örnektir (@fig:lbd-cone).
 
-::: proposition prop:lbd-cone (Kuadrik koni)
+::: proposition prop:lbd-cone (Kuadrik koni) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $k$ herhangi bir karakteristikten bir cisim, $A = k[u, v, w]/(uv - w^2)$ ve $X = \operatorname{Spec} A$ olsun. O zaman $X$ normaldir. $L = V(u, w)$ doğrusu, $\operatorname{div} u = 2L$ olan bir asal bölendir. Sınıfı $\operatorname{Cl}(X) \cong \mathbb{Z}/2$'yi üretir. Ama $\operatorname{Pic}(X) = 0$'dır.
 :::
 

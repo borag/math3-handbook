@@ -1,7 +1,7 @@
 ---
 title: "Boyut"
 source: content/G13-schemes/05-properties-of-morphisms/06-mph-dimension.md
-source_hash: "a1404030"
+source_hash: "05c80903"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $X$ bir şema olsun. $X$'in indirgenemez kapalı alt kümelerinin bir $Z_0 \subs
 $Z \subseteq X$ indirgenemez kapalı bir alt küme olsun. $Z_0 = Z$ olan böyle bir zincirin var olduğu $n$'lerin $\operatorname{codim}(Z, X)$ supremumuna $Z$'nin $X$'teki koboyutu, yani **kapalı alt kümenin koboyutu** (codimension of a closed subset) denir.
 :::
 
-::: proposition prop:mph-dimension-local (Boyut ve yerel halkalar)
+::: proposition prop:mph-dimension-local (Boyut ve yerel halkalar) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema olsun.
 
 1. $\dim\operatorname{Spec} A = \dim A$, yani halkanın Krull boyutudur.
@@ -38,7 +38,7 @@ $\operatorname{Spec}\mathbb{Z}_{(p)}$ şemasının boyutu $1$'dir. Jenerik nokta
 
 ## Bir cisim üzerinde sonlu tipli şemalar
 
-::: proposition prop:mph-dimension (Bir cisim üzerinde boyut)
+::: proposition prop:mph-dimension (Bir cisim üzerinde boyut) {lean="none: the proof is long and is left to a later pass"}
 $X$, bir $k$ cismi üzerinde sonlu tipli indirgenemez bir şema ve $K$, $X_{\mathrm{red}}$'in fonksiyon cismi olsun.
 
 1. Boş olmayan her $U$ açık kümesi için $\dim U = \dim X = \operatorname{trdeg}_k K$'dir. Özel olarak $\dim X$ sonludur.
@@ -76,7 +76,7 @@ $\beta : X \to \mathbb{A}^2_k$, düzlemin orijinde [[blow-up-at-point|patlatmas�
 Düzlemin orijinde patlatması. Solda: $\beta^{-1}(0)$ eğrisiyle $X$ yüzeyi. Orijinden farklı yönlerde geçen doğrular ayrılmıştır. En yüksek ve en alçak doğru $X$'in aynı doğrusudur. Sağda: her noktada lifin boyutuyla düzlem: orijinde $1$, başka her yerde $0$.
 :::
 
-::: theorem thm:mph-fibre-dimension (Liflerin boyutu)
+::: theorem thm:mph-fibre-dimension (Liflerin boyutu) {lean="none: the proof is long and is left to a later pass"}
 $X$ ve $Y$, bir $k$ cismi üzerinde sonlu tipli şemalar ve $f : X \to Y$ bir $k$-morfizması olsun. $x \in X$ için $X_{f(x)}$, $x$'ten geçen lif olsun; bu, $\kappa(f(x))$ üzerinde sonlu tipli bir şemadır.
 
 1. $X$ ve $Y$ tamlık şemaları, $f(X)$, $Y$'de yoğun ve $e = \dim X - \dim Y$ olsun. O zaman bütün $x \in X$'ler için $\dim_x X_{f(x)} \ge e$'dir. Bütün $x \in f^{-1}(V)$'ler için $\dim_x X_{f(x)} = e$ olan boş olmayan bir $V \subseteq Y$ açık kümesi vardır.

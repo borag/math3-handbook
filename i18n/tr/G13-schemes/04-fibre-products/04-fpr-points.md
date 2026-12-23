@@ -1,7 +1,7 @@
 ---
 title: "Bir lif çarpımının noktaları"
 source: content/G13-schemes/04-fibre-products/04-fpr-points.md
-source_hash: "e7ea4a32"
+source_hash: "42ab38b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $X \times_S Y$'nin bir $z$ noktası $(p(z), q(z))$ ikilisini verir. İki noktanın $S$'deki görüntüsü aynıdır. $z$, ikiliyle belirlenir mi? Değerleri sabit tutulan bir halkada olan noktalar için cevap, tanım gereğince, evettir. Uzayın noktaları için hayırdır. Sıradaki önerme bir ikili üzerinde kaç noktanın bulunduğunu söyler.
 
-::: proposition prop:fpr-points (Bir ikili üzerindeki noktalar)
+::: proposition prop:fpr-points (Bir ikili üzerindeki noktalar) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to S$ ve $g : Y \to S$ morfizmalar, $x \in X$ ve $y \in Y$ de $f(x) = g(y) = s$ olan noktalar olsun. @prop:schm-points önermesinin $i_x : \operatorname{Spec}\kappa(x) \to X$ ve $i_y : \operatorname{Spec}\kappa(y) \to Y$ morfizmaları şu morfizmayı verir:
 $$ \operatorname{Spec}\big( \kappa(x) \otimes_{\kappa(s)} \kappa(y) \big) \to X \times_S Y . $$ {#eq:fpr-points}
 

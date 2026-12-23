@@ -1,7 +1,7 @@
 ---
 title: "G üzerinde Fourier dönüşümü"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/03-fagr-fourier.md
-source_hash: "cdb78694"
+source_hash: "cadeb43f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $G$'nin iki karakterinin $\chi\psi$ çarpımı bir karakterdir, $\overline{\chi}
 
 ::: definition def:fagr-dual-group (Dual grup)
 Bir $G$ **sonlu değişmeli grubun duali** (dual of a finite abelian group) ya da dual grubu, $G$'nin karakterlerinin, $(\chi\psi)(x) = \chi(x)\psi(x)$ çarpmasıyla alınan $\hat G$ kümesidir.
+:::
+
+::: lean def:fagr-dual-group
 :::
 
 @prop:fagr-cyclic-characters gereğince $k \mapsto \chi_k$, $\mathbb{Z}/N\mathbb{Z}$'den onun [[finite-dual-group|dual grubuna]] birebir örten bir homomorfizmadır. Birebir örten homomorfizmalara izomorfizma denir ve $G \cong H$, $G$'den $H$'ye bir izomorfizma bulunduğu anlamına gelir. Demek ki $\mathbb{Z}/N\mathbb{Z}$'nin duali $\mathbb{Z}/N\mathbb{Z}$'nin bir kopyasıdır. Genel bir $G$ grubu için önce karakterleri sayarız. İspat onları, her seferinde bir eleman ekleyerek kurar.
@@ -30,6 +33,9 @@ $K \ne G$ ise adımı $H$ yerine $K$ ile yineleyin. Alt gruplar büyür, dolayı
 Şimdi $x \ne 0$'ın mertebesi $m \ge 2$ ve $H = \{0, x, \dots, (m - 1)x\}$ olsun. $\psi(jx) = e^{2\pi i j/m}$ fonksiyonu, $H$'nin $\psi(x) \ne 1$ olan bir karakteridir ve $G$'ye genişler.
 :::
 
+::: lean thm:fagr-dual-size
+:::
+
 $G \to \mathbb{C}$ fonksiyonları, boyutu $|G|$ olan bir vektör uzayı oluşturur. @thm:fagr-orthogonality gereğince karakterler bu uzayda ortonormaldir ve @eq:fagr-dual-size gereğince sayıları boyuta eşittir. Demek ki karakterler, $G$ üzerindeki fonksiyonların bir ortonormal tabanını oluşturur.
 
 ## Dönüşüm ve tersi
@@ -37,6 +43,9 @@ $G \to \mathbb{C}$ fonksiyonları, boyutu $|G|$ olan bir vektör uzayı oluştur
 ::: definition def:fagr-fourier ($G$ üzerinde Fourier dönüşümü)
 Burada **sonlu değişmeli gruplar üzerinde Fourier dönüşümü** (Fourier transform on finite abelian groups) şöyle tanımlanır. $G$ üzerinde bu dönüşüm, bir $f : G \to \mathbb{C}$ fonksiyonunu şu $\hat f : \hat G \to \mathbb{C}$ fonksiyonuna gönderir:
 $$ \hat f(\chi) = \langle \chi, f \rangle = \frac{1}{|G|} \sum_{x \in G} f(x) \, \overline{\chi(x)} . $$ {#eq:fagr-transform}
+:::
+
+::: lean def:fagr-fourier
 :::
 
 $G = \mathbb{Z}/N\mathbb{Z}$ üzerinde $\hat f(\chi_k)$ yerine $\hat f(k)$ yazarız. O zaman $\hat f(k) = \frac1N \sum_j f(j) e^{-2\pi i jk/N}$ olur. A2'nin, değerler vektörüne uygulanan @eq:fagr-unitary dönüşümü cinsinden $\hat f(k) = \frac{1}{\sqrt N} X_k$'dir. Algoritmaların $A_k$ yalın toplamları cinsinden $\hat f(k) = \frac1N A_k$'dir.
@@ -50,6 +59,9 @@ $$ f(x) = \sum_{\chi \in \hat G} \hat f(\chi) \, \chi(x) . $$ {#eq:fagr-inversio
 Karakterler bir taban oluşturur, dolayısıyla $c_\psi$ sayılarıyla $f = \sum_\psi c_\psi \psi$'dir. $\chi$ ile iç çarpımını alın: ortogonallik gereğince $\hat f(\chi) = \langle \chi, f \rangle = \sum_\psi c_\psi \langle \chi, \psi \rangle = c_\chi$ olur.
 :::
 
+::: lean thm:fagr-inversion
+:::
+
 ::: theorem thm:fagr-plancherel (Plancherel özdeşliği)
 $G$ üzerindeki bütün $f, g$ fonksiyonları için şunlar geçerlidir:
 $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G} \overline{\hat f(\chi)} \, \hat g(\chi) , \qquad \frac{1}{|G|} \sum_{x \in G} |f(x)|^2 = \sum_{\chi \in \hat G} |\hat f(\chi)|^2 . $$ {#eq:fagr-plancherel}
@@ -57,6 +69,9 @@ $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G}
 
 ::: proof
 $f$ ve $g$'yi @eq:fagr-inversion ile açın. Sol taraf $\langle f, g \rangle = \sum_{\chi, \psi} \overline{\hat f(\chi)} \hat g(\psi) \langle \chi, \psi \rangle$'dir ve ortogonallik gereğince yalnızca $\psi = \chi$ olan terimler kalır. İkinci formül $g = f$ durumudur.
+:::
+
+::: lean thm:fagr-plancherel
 :::
 
 ::: example ex:fagr-four (Dört nokta)
@@ -71,6 +86,9 @@ $$ \frac{1}{|G|} \sum_{\chi \in \hat G} \overline{\chi(a)} \, \chi(x) = \begin{c
 ::: definition def:fagr-convolution ($G$ üzerinde evrişim)
 $G$ üzerindeki iki $f, g$ fonksiyonunun evrişimi şudur:
 $$ (f * g)(x) = \frac{1}{|G|} \sum_{y \in G} f(x - y) \, g(y) . $$ {#eq:fagr-convolution}
+:::
+
+::: lean def:fagr-convolution
 :::
 
 Çember üzerinde olduğu gibi (@thm:fser-convolution) bu, $f$'nin ötelemelerinin $g(y)$ ağırlıklarıyla bir ortalamasıdır.
@@ -89,6 +107,9 @@ $f, g$, $G$ üzerinde fonksiyonlar, $a \in G$ ve $\chi \in \hat G$ olsun.
 3. Ters çevirme gereğince $fg = \sum_\psi \hat f(\psi) \, \psi g$'dir. $\psi g$'nin dönüşümünün $\chi$'deki değeri $\langle \chi, \psi g \rangle = \langle \chi \overline{\psi}, g \rangle = \hat g(\chi \overline{\psi})$'dir.
 :::
 
+::: lean prop:fagr-convolution
+:::
+
 ## Dualin duali
 
 Bir $x \in G$ elemanı $\hat G$ üzerinde bir fonksiyon, $e_x(\chi) = \chi(x)$ değerlendirmesini verir. Bunun modülü $1$'dir ve $e_x(\chi\psi) = \chi(x)\psi(x) = e_x(\chi) e_x(\psi)$ olur. Demek ki $e_x$, $\hat G$'nin bir karakteridir.
@@ -99,6 +120,9 @@ $x \mapsto e_x$ dönüşümü $G$'den $\hat G$'nin dual grubuna bir izomorfizmad
 
 ::: proof
 $e_{x + y}(\chi) = \chi(x + y) = \chi(x)\chi(y) = e_x(\chi) e_y(\chi)$ olduğundan bu bir homomorfizmadır. $e_x = e_y$ ise her $\chi$ için $\chi(x - y) = 1$ olur ve @thm:fagr-dual-size teoreminin son iddiası $x = y$ verir. Demek ki dönüşüm birebirdir. $G$ ve $\hat G$ için kullanılan @eq:fagr-dual-size gereğince iki grubun da $|G|$ elemanı vardır, dolayısıyla dönüşüm birebir örtendir.
+:::
+
+::: lean thm:fagr-double-dual
 :::
 
 İki kez dönüştürür ve sonucu $G$ üzerinde okursak şunu elde ederiz:

@@ -1,7 +1,7 @@
 ---
 title: "Jenerik serbestlik ve açık dönüşümler"
 source: content/G13-schemes/11-flat-morphisms/04-flm-generic.md
-source_hash: "f2bf6a0f"
+source_hash: "fd19071f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir aile özel noktalarda kötü olabilir. Sıradaki teorem, taban bir tamlık şeması ise kötü noktaların bir öz kapalı alt kümede bulunduğunu söyler.
 
-::: theorem thm:flm-generic-freeness (Jenerik serbestlik)
+::: theorem thm:flm-generic-freeness (Jenerik serbestlik) {lean="none: Mathlib has no generic freeness"}
 $A$ bir Noether tamlık bölgesi, $B$ sonlu tipli bir $A$-cebiri ve $M$ sonlu üreteçli bir $B$-modülü olsun. O zaman, $M_a$ serbest bir $A_a$-modülü olacak biçimde, sıfırdan farklı bir $a \in A$ vardır.
 :::
 
@@ -30,7 +30,7 @@ dönüşümü birebirdir. $Q$ onun koçekirdeği olsun. $Q$ sonlu üreteçli bir
 Bir $\mathfrak{p}_j$'yi ele alın. $\mathfrak{p}_j \cap A \neq 0$ ise sıfırdan farklı bir $a \in A$ için $(P/\mathfrak{p}_j)_a = 0$'dır. $\mathfrak{p}_j \cap A = 0$ ise $t_1, \dots, t_e$'nin $P/\mathfrak{p}_j$'deki görüntüleri $K$ üzerinde sıfırdan farklı bir polinomu sağlar. Demek ki $P/\mathfrak{p}_j$'nin $K$ üzerindeki aşkınlık derecesi $e$'den küçüktür ve tümevarım varsayımı uygulanır. $e = 0$ için $P = A$'dır ve yalnızca birinci durum ortaya çıkar. Demek ki sıfırdan farklı öyle bir $a$ vardır ki bütün $(P/\mathfrak{p}_j)_a$'lar $A_a$ üzerinde serbesttir ve o zaman $Q_a$ serbesttir. $0 \to P_a^r \to B_a \to Q_a \to 0$ dizisi parçalanır ve $P_a^r$, $A_a$ üzerinde serbesttir. Demek ki $B_a$ serbesttir.
 :::
 
-::: corollary cor:flm-generic-flat (Jenerik düzlük)
+::: corollary cor:flm-generic-flat (Jenerik düzlük) {lean="none: the proof needs generic freeness, which Mathlib does not have"}
 $S$ bir Noether tamlık şeması ve $X \to S$ sonlu tipli bir morfizma olsun. O zaman, $X_V \to V$ düz olacak biçimde, boş olmayan bir $V \subseteq S$ açık kümesi vardır.
 :::
 

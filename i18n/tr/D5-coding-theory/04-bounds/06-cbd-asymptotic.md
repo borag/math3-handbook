@@ -1,7 +1,7 @@
 ---
 title: "Asimptotik görünüm"
 source: content/D5-coding-theory/04-bounds/06-cbd-asymptotic.md
-source_hash: "594727ee"
+source_hash: "17a84c33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Girdi: $q \ge 2$ ve $0 < \delta < \theta$. Çıktı: $\alpha_q(\delta)$ için al
 3. Üst sınırlar olarak $1 - \delta$, $1 - h_q(\delta/2)$, $1 - \delta/\theta$'yı, @eq:cbd-elias eşitsizliğinin sağ tarafını ve $q = 2$ için @eq:cbd-mrrw eşitsizliğinin sağ tarafını döndürün.
 :::
 
+::: lean alg:cbd-curves
+:::
+
 ```go file=examples/D5/bounds/bounds.go region=curves
 theta := 1 - 1/float64(q)
 c := Curves{
@@ -106,6 +109,9 @@ return c
 
 ::: definition def:cbd-asymptotically-good (Asimptotik olarak iyi aile)
 $C_1, C_2, \dots$, sabit bir alfabe üzerinde, uzunlukları sonsuza ıraksayan kodlar olsun. Her $C_i$'nin oranının en az $R_0$ ve göreli uzaklığının en az $\delta_0$ olduğu, bütün kodlar için ortak $R_0 > 0$ ve $\delta_0 > 0$ sayıları varsa bu kodlara **asimptotik olarak iyi kod ailesi** (asymptotically good family of codes) denir.
+:::
+
+::: lean def:cbd-asymptotically-good
 :::
 
 Böyle kodlar her uzunlukta sembollerinin sabit bir kesrinde ileti taşır ve konumların sabit bir kesrine kadar hatayı düzeltir. @thm:cbd-asymptotic gereğince her $q$ için vardırlar. Daha fazlasını söyleyebiliriz: doğrusal kodların büyük bölümü böyle aileler oluşturur.

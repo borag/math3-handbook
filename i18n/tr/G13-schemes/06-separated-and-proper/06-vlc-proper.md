@@ -1,7 +1,7 @@
 ---
 title: "Has morfizmalar"
 source: content/G13-schemes/06-separated-and-proper/06-vlc-proper.md
-source_hash: "e475cff6"
+source_hash: "bdb2d8df"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Sonlu bir morfizmanın lifleri sonludur, $\mathbb{P}^1_k \to \operatorname{Spec}
 2. @prop:vlc-graph gereğince $u$ morfizması, bir kapalı daldırma ile ardından $X \to S$'nin bir taban değişimidir. İkisi de hastır.
 :::
 
-::: proposition prop:vlc-image (Has şemaların görüntüleri)
+::: proposition prop:vlc-image (Has şemaların görüntüleri) {lean="none: the proof is long and is left to a later pass"}
 $X$, $S$ üzerinde has, $Y$, $S$ üzerinde ayrılmış ve $u : X \to Y$ bir $S$-morfizması olsun. O zaman $u(X)$, $Y$'de kapalıdır. $Y$, $S$ üzerinde sonlu tipli ise $u(X)$, indirgenmiş yapısıyla, $S$ üzerinde hastır.
 :::
 
@@ -61,7 +61,7 @@ Demek ki $k$ üzerinde has bir şema, onu içeren her ayrılmış şemada kapal�
 
 Kompakt bağlantılı bir Riemann yüzeyi üzerinde her holomorf fonksiyon sabittir. Neden, $|f|$'nin bir en büyük değeri olmasıdır. Şemalar için projektif doğrunun $\infty$ noktası en büyük değerin yerini alır.
 
-::: proposition prop:vlc-constants (Regüler fonksiyonlar sabittir)
+::: proposition prop:vlc-constants (Regüler fonksiyonlar sabittir) {lean="none: the proof is long and is left to a later pass"}
 $k$ bir cisim, $X$ ise $k$ üzerinde has, geometrik olarak bağlantılı ve geometrik olarak indirgenmiş, boş olmayan bir şema olsun. O zaman $k \to \Gamma(X, \mathcal{O}_X)$ bir izomorfizmadır.
 :::
 

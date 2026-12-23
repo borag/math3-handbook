@@ -1,7 +1,7 @@
 ---
 title: Vektör alanları ve akış çizgileri
 source: content/N2-multivariable-calculus/12-line-integrals/01-li-fields.md
-source_hash: "f0c035ef"
+source_hash: "9568a3cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Nehre küçük bir mantar tıpa bırakın. Mantar akıntıyla birlikte hareket e
 $\mathbf{F}$, $U$ üzerinde bir vektör alanı olsun. $\mathbf{F}$'nin bir **akış çizgisi** (flow line), açık bir $I$ aralığı üzerinde $C^1$ sınıfından bir $\boldsymbol{\gamma} \colon I \to U$ eğrisidir ve şu eşitliği sağlar:
 $$ \boldsymbol{\gamma}'(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \quad \text{şu değerlerin her biri için: } t \in I . $$ {#eq:li-flow-line}
 Akış çizgilerine integral eğrileri de denir.
+:::
+
+::: lean def:flow-line
 :::
 
 Demek ki bir akış çizgisi, bir diferansiyel denklem sisteminin çözümüdür. Düzlemde $\boldsymbol{\gamma} = (x, y)$ ile sistem $x' = P(x, y)$, $y' = Q(x, y)$ olur.

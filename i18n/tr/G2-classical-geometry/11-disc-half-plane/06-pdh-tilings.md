@@ -1,7 +1,7 @@
 ---
 title: Horosikller ve döşemeler
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "3c5345d9"
+source_hash: "78ed849c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## Horosikller ve eşuzaklık eğrileri
 
-::: definition def:pdh-horocycle (Horosikl)
+::: definition def:pdh-horocycle (Horosikl) {lean="none: the definition uses connected curves that meet lines at right angles, which this library has not defined yet"}
 $p$ bir ideal nokta olsun. Ucu $p$ olan her doğruyu dik açıyla kesen bağlantılı bir eğriye, merkezi $p$ olan bir **horosikl** (horocycle) denir.
 :::
 
 $\mathbb{U}$ içinde $p = \infty$ için, ucu $p$ olan doğrular düşey yarı doğrulardır; bu yüzden bir horosiklin her noktadaki teğeti yataydır ve horosikl bir $\operatorname{Im} z = c$ doğrusudur. $\infty$'u bir $p$ gerçek noktasına götüren bir Möbius izometrisi bu doğruyu, $p$'den geçen ve gerçek eksene orada teğet olan bir çembere götürür. $\mathbb{D}$ içinde horosikller, @fig:pdh-horocycles içindeki resimde olduğu gibi, $\mathbb{D}$'nin içinde kalan ve birim çembere teğet olan çemberlerdir. En alt noktası $i$ ve Öklid yarıçapı $\rho$ olan çember bir hiperbolik çemberdir ve $\rho$ büyüdükçe $\operatorname{Im} z = 1$ horosikline yakınsar. Yani bir horosikl, merkezi sonsuzda olan bir çemberdir. $z \mapsto z + t$ parabolik izometrileri (@def:hyb-parabolic) her $\operatorname{Im} z = c$ horosiklini kendi üzerinde kaydırır; tıpkı bir nokta etrafındaki dönmelerin, o nokta etrafındaki her çemberi kendi üzerinde kaydırması gibi. $\operatorname{Im} z = c$ üzerinde $x_1 + ic$'den $x_2 + ic$'ye giden yayın uzunluğu $|x_2 - x_1|/c$'dir; bu yüzden ucu $\infty$ olan iki doğru yukarı çıktıkça birbirine yaklaşır ve aralarındaki uzaklık, @def:hyb-limiting-parallel tanımındaki gibi, $0$'a yakınsar.
 
-::: definition def:pdh-equidistant (Eşuzaklık eğrisi)
+::: definition def:pdh-equidistant (Eşuzaklık eğrisi) {lean="none: the definition uses the distance from a point to a line, which this library has not defined yet"}
 $\ell$ bir doğru ve $h > 0$ olsun. $\ell$'nin bir tarafında olan ve $\ell$'ye uzaklığı $h$ olan noktaların kümesine $\ell$'nin bir **eşuzaklık eğrisi** (equidistant curve) denir. $z$'nin $\ell$'ye uzaklığı, $z$'den $\ell$'nin bir noktasına olan uzaklıkların en küçüğüdür.
 :::
 
@@ -34,7 +34,7 @@ Merkezi $1$ olan horosikller ($1$'de birim çembere teğet olan çemberler) ve $
 Köşeleri üç ideal nokta, kenarları da bu noktaları birleştiren üç doğru olan üçgene **ideal üçgen** (ideal triangle) denir. @fig:pdh-ideal içindeki resim $\mathbb{U}$ içinde bir ideal üçgen gösterir.
 :::
 
-::: proposition prop:pdh-ideal-area (İdeal üçgenler)
+::: proposition prop:pdh-ideal-area (İdeal üçgenler) {lean="none: the proof needs the area of a triangle as its defect, which this library has not stated yet"}
 Bütün ideal üçgenler eştir ve her birinin alanı $\pi$'dir.
 :::
 
@@ -50,11 +50,11 @@ Bir ideal üçgenin küçültülebilecek açısı yoktur, bu yüzden $\pi$ bir �
 
 ## Düzgün döşemeler
 
-::: definition def:pdh-regular-tiling (Düzgün döşeme)
+::: definition def:pdh-regular-tiling (Düzgün döşeme) {lean="none: the definition uses convex polygons that tile the hyperbolic plane, which this library has not defined yet"}
 Hiperbolik düzlemi kaplayan eş dışbükey çokgenlerden oluşan bir aileye bir $\{p, q\}$ **düzgün döşeme** (regular tiling) denir; burada her çokgenin $p$ eşit kenarı ve $p$ eşit açısı vardır, iki çokgen ya hiç buluşmaz ya ortak bir köşede ya da ortak bir kenarda buluşur ve her köşede $q$ çokgen buluşur.
 :::
 
-::: theorem thm:pdh-tilings (Düzgün döşemeler)
+::: theorem thm:pdh-tilings (Düzgün döşemeler) {lean="none: the statement uses regular tilings, which this library has not defined yet"}
 $p, q \ge 3$ için hiperbolik düzlemin bir $\{p, q\}$ düzgün döşemesi ancak ve ancak şu koşul sağlanırsa vardır:
 $$\frac{1}{p} + \frac{1}{q} < \frac{1}{2}.$$
 Karolarının alanı $(p - 2)\pi - 2\pi p / q$'dur ve bir karonun merkezinden köşelerine olan $R$ uzaklığı için $\cosh R = \cot(\pi/p) \cot(\pi/q)$ olur.

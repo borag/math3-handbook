@@ -1,7 +1,7 @@
 ---
 title: 1 dereceli formlar
 source: content/N2-multivariable-calculus/16-differential-forms/02-df-one-forms.md
-source_hash: "fc28b030"
+source_hash: "164bfaa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Düzlemde $\mathbf{v} \mapsto \omega(\mathbf{x})(\mathbf{v})$ doğrusal fonksiyo
 $\omega = a_1 \, dx_1 + \dots + a_n \, dx_n$, $U$ üzerinde sürekli bir 1-form ve $\boldsymbol{\gamma} \colon [a, b] \to U$ parçalı pürüzsüz bir eğri olsun. $\omega$'nın $\boldsymbol{\gamma}$ boyunca integrali şudur:
 $$ \int_{\boldsymbol{\gamma}} \omega = \int_a^b \omega(\boldsymbol{\gamma}(t))\big( \boldsymbol{\gamma}'(t) \big) \, dt = \int_a^b \sum_{i=1}^{n} a_i(\boldsymbol{\gamma}(t)) \, \gamma_i'(t) \, dt , $$ {#eq:df-line-integral}
 burada, @def:line-integral-vector içindeki gibi, pürüzsüz parçalar üzerinden toplam alınır.
+:::
+
+::: lean def:df-line-integral-form
 :::
 
 @eq:df-line-integral ile @eq:li-vector denklemini karşılaştırın. $\mathbf{F} = (a_1, \dots, a_n)$ ise $\int_{\boldsymbol{\gamma}} \omega = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$ olur. Demek ki Bölüm 12'deki $\int P \, dx + Q \, dy$ gösterimi bir 1-formun integraliydi. Her $\mathbf{F}$ vektör alanı $F_1 \, dx_1 + \dots + F_n \, dx_n$ 1-formunu verir; bu, $\mathbf{F}$'nin iş formudur. Gradyan teoremi şimdi şöyle okunur:

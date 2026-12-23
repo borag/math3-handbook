@@ -1,7 +1,7 @@
 ---
 title: Ceva ve Menelaus
 source: content/G2-classical-geometry/05-affine-geometry/05-afg-ceva-menelaus.md
-source_hash: "ba848048"
+source_hash: "cf7fa775"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $x + y + z \ne 0$ iken, barisentrik koordinatları $(x, y, z)/(x + y + z)$ olan 
 $$ \frac{\overline{BP}}{\overline{PC}} = \frac{p_3}{p_2} . $$ {#eq:afg-side-ratio}
 $\lambda \ne -1$ olan her değer, $P = (0 : 1 : \lambda)$ noktasında elde edilir.
 
-::: lemma lem:afg-collinear-det (Doğrusal noktalar)
+::: lemma lem:afg-collinear-det (Doğrusal noktalar) {lean="none: this library has not stated it yet"}
 Barisentrik koordinatları $(x_i : y_i : z_i)$, $i = 1, 2, 3$ olan üç nokta ancak ve ancak şu eşitlik sağlanıyorsa aynı doğru üzerindedir:
 $$ \det \begin{bmatrix} x_1 & y_1 & z_1 \\ x_2 & y_2 & z_2 \\ x_3 & y_3 & z_3 \end{bmatrix} = 0 . $$
 :::
@@ -33,7 +33,7 @@ altı sayının hepsi sıfırdan farklı olsun. @eq:afg-side-ratio gereğince,
 $$ \frac{\overline{BP}}{\overline{PC}} \cdot \frac{\overline{CQ}}{\overline{QA}} \cdot \frac{\overline{AR}}{\overline{RB}} = \frac{p_3}{p_2} \cdot \frac{q_1}{q_3} \cdot \frac{r_2}{r_1} . $$ {#eq:afg-ratio-product}
 Bir köşeden ve karşı kenar doğrusunun bir noktasından geçen doğruya, örneğin @fig:afg-ceva içindeki $AP$ doğrusuna, [Ceva doğrusu]{.idx} denir.
 
-::: theorem thm:afg-ceva (Ceva teoremi)
+::: theorem thm:afg-ceva (Ceva teoremi) {lean="none: the proof is long and is left to a later pass"}
 $AP$, $BQ$, $CR$ Ceva doğruları ancak ve ancak @eq:afg-ratio-product çarpımı $1$ ise aynı noktadan geçer ya da paraleldir.
 :::
 
@@ -51,7 +51,7 @@ $X = (0.25 : 0.35 : 0.4)$ noktası için Ceva teoremi. Üç oran $0.4/0.35$, $0.
 
 İkinci teorem, @fig:afg-menelaus içindeki resimde olduğu gibi, üç kenar doğrusuyla kesişen bir doğru hakkındadır.
 
-::: theorem thm:afg-menelaus (Menelaus teoremi)
+::: theorem thm:afg-menelaus (Menelaus teoremi) {lean="none: the proof is long and is left to a later pass"}
 $P$, $Q$, $R$ noktaları, ancak ve ancak @eq:afg-ratio-product çarpımı $-1$ ise aynı doğru üzerindedir.
 :::
 

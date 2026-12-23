@@ -1,14 +1,14 @@
 ---
 title: Öklid sınıflandırması
 source: content/G2-classical-geometry/06-conics-quadrics/03-cnq-euclidean.md
-source_hash: "7da0bc2b"
+source_hash: "d0686ec1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 A1 içindeki @ex:sym-ellipse örneğinde bir dönme, $5x^2 + 4xy + 2y^2 = 6$ denklemini $xy$ terimi olmayan bir elipse dönüştürür. Orada koniğin merkezi $0$ noktasındaydı. Şimdi doğrusal terimlere de izin veriyoruz. Düzlemin bir izometrisi, $R$ ortogonal bir matris olmak üzere $x \mapsto R x + t$ biçimindedir (@thm:ipl-affine). Bir koniğin matrisleri, $M = R$ alınarak @eq:cnq-change ile değişir.
 
-::: theorem thm:cnq-euclidean-normal-form (Öklid normal biçimi)
+::: theorem thm:cnq-euclidean-normal-form (Öklid normal biçimi) {lean="none: the proof needs the spectral theorem for symmetric matrices, and it is long"}
 Her $q$ koniği için, sıfırdan farklı bir çarpandan sonra $q$'yu aşağıdaki koniklerden birine taşıyan bir izometri vardır. Burada $a \ge b > 0$ ve $p > 0$'dır.
 
 | Normal biçim | Ad | Normal biçim | Ad |
@@ -48,7 +48,7 @@ Demek ki $q$, merkezi $(1, 2)$, yarı eksenleri $3$ ve $2$, büyük ekseni $u_1$
 
 Bir koniğin normal biçimi tektir. Bunu ispatlamak için bir izometrinin değiştirmediği sayıları ararız.
 
-::: proposition prop:cnq-invariants (Bir koniğin değişmezleri)
+::: proposition prop:cnq-invariants (Bir koniğin değişmezleri) {lean="none: the proof needs the Euclidean normal form, which this library has not stated yet"}
 Bir izometri altında $\operatorname{tr} A$, $\det A$ ve $\det \hat A$ sayıları değişmez. $q \mapsto \lambda q$ altında bu sayılar sırasıyla $\lambda$, $\lambda^2$ ve $\lambda^3$ ile çarpılır. Özellikle:
 
 1. $\det A \ne 0$ ise normal biçim $\lambda_1 x^2 + \lambda_2 y^2 + k$'dir. Burada $\lambda_1$, $\lambda_2$ sayıları $\lambda^2 - (\operatorname{tr} A) \lambda + \det A$ polinomunun kökleridir ve $k = \det \hat A / \det A$'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Guruswami-Sudan algoritması"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "d7e42e23"
+source_hash: "1b9c1ef2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 2. $D \leftarrow 0$; $N_k(D) \le n r(r + 1)/2$ olduğu sürece: $D \leftarrow D + 1$
 3. $t \leftarrow \lfloor D/r \rfloor + 1$, yani $rt > D$ olan en küçük tam sayı
 4. çıktı: $D$, $t$ ve $n - t$ yarıçapı
+:::
+
+::: lean alg:ldec-parameters
 :::
 
 Yarıçap hiçbir zaman negatif değildir. $D' = rn - 1$ için @eq:ldec-count içinde $\ell \ge r$'dir ve $j \le r$ olan terimler en az şunu verir:

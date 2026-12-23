@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar ve gradyan inişi
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "239cfe26"
+source_hash: "0a5a0694"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bölüm 2'den hatırlayın: bir $C \subseteq \mathbb{R}^n$ kümesi, herhangi iki
 $C \subseteq \mathbb{R}^n$ dışbükey bir küme olsun. Her $\mathbf{x}, \mathbf{y} \in C$ ve her $t \in [0, 1]$ için
 $$ f\big((1 - t)\mathbf{x} + t\mathbf{y}\big) \le (1 - t) f(\mathbf{x}) + t f(\mathbf{y}) $$ {#eq:ext-convex}
 oluyorsa $f \colon C \to \mathbb{R}$ fonksiyonuna **dışbükey** (convex) denir. $\mathbf{x} \ne \mathbf{y}$ ve $0 < t < 1$ için eşitsizlik kesinse $f$ fonksiyonuna **kesin dışbükey** (strictly convex) denir.
+:::
+
+::: lean def:convex-function-rn
 :::
 
 $(1 - t)\mathbf{x} + t\mathbf{y}$ noktası $\mathbf{x}$'ten $\mathbf{y}$'ye giden doğru parçası üzerinde ilerler ve @eq:ext-convex eşitsizliğinin sağ tarafı grafiğin kirişi üzerinde ilerler. Bu yüzden $f$, ancak ve ancak $C$ içindeki her doğru parçasında $\varphi(t) = f\big(\mathbf{x} + t(\mathbf{y} - \mathbf{x})\big)$ tek değişkenli fonksiyonu N1 anlamında dışbükeyse dışbükeydir. @fig:ext-convex-bowl içindeki resim bir kirişi ve bir kısıtlamayı gösterir.
@@ -37,6 +40,9 @@ $f$ dışbükey olsun ve $\mathbf{x}, \mathbf{y} \in C$ alalım. $C$ açık ve d
 Tersine, @eq:ext-tangent-below sağlansın ve $t \in [0, 1]$ için $\mathbf{z} = (1 - t)\mathbf{x} + t\mathbf{y}$ olsun. @eq:ext-tangent-below eşitsizliğini $\mathbf{z}$ noktasında, bir kez $\mathbf{x}$ yönünde, bir kez $\mathbf{y}$ yönünde uygulayın:
 $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \mathbf{z}), \qquad f(\mathbf{y}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{y} - \mathbf{z}) . $$
 Birincisini $1 - t$ ile, ikincisini $t$ ile çarpın ve toplayın. $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$ olduğundan sonuç $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$ olur.
+:::
+
+::: lean prop:ext-convex-tangent
 :::
 
 ::: proposition prop:ext-convex-hessian (Dışbükeylik ve Hesse matrisi) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}

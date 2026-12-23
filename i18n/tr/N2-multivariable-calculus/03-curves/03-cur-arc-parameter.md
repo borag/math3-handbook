@@ -1,7 +1,7 @@
 ---
 title: Yay uzunluğuyla yeniden parametrizasyon
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "21ea9ab1"
+source_hash: "5f2b0a78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir yolun şekli, onun üzerinde ne kadar hızlı gittiğimize bağlı değildir
 
 ::: definition def:reparametrization (Yeniden parametrizasyon)
 $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$, $C^1$ sınıfından bir eğri olsun. $\varphi \colon J \to I$ de iki aralık arasında $C^1$ sınıfından birebir örten bir fonksiyon olsun ve her $u \in J$ için $\varphi'(u) \ne 0$ olsun. $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi \colon J \to \mathbb{R}^n$ eğrisine $\boldsymbol{\gamma}$ eğrisinin bir **yeniden parametrizasyon**u (reparametrization) denir. Bu yeniden parametrizasyon $\varphi' > 0$ ise yönü korur, $\varphi' < 0$ ise yönü tersine çevirir.
+:::
+
+::: lean def:reparametrization
 :::
 
 İki eğrinin izi aynıdır. Zincir kuralına göre $\boldsymbol{\delta}$ eğrisinin hız vektörü $\boldsymbol{\delta}'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$ olur; bu, $\boldsymbol{\gamma}$ eğrisinin aynı noktadaki hız vektörünün bir katıdır. Bu yüzden teğet doğrusu değişmez ve regüler bir eğrinin yeniden parametrizasyonu da regülerdir. $\varphi'$ sürekli olduğundan ve hiçbir yerde 0 olmadığından, ara değer teoremine göre $J$ üzerinde işareti değişmez.
@@ -35,6 +38,9 @@ $$ s(t) = \int_a^t \lVert \boldsymbol{\gamma}'(u) \rVert \, du , \qquad a \le t 
 
 ::: definition def:unit-speed (Birim hız)
 $C^1$ sınıfından bir $\boldsymbol{\beta}$ eğrisi için her $s$ değerinde $\lVert \boldsymbol{\beta}'(s) \rVert = 1$ ise eğriye **birim hız**lı (unit speed) ya da yay uzunluğuyla parametrize edilmiş eğri denir.
+:::
+
+::: lean def:unit-speed
 :::
 
 $[0, L]$ üzerinde birim hızlı bir eğride, $s_0$ ile $s_1$ arasındaki parçanın uzunluğu $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$ olur. Bu durumda parametre, bir yol boyunca dikilmiş kilometre taşları gibi, eğri boyunca alınan uzaklıktır.

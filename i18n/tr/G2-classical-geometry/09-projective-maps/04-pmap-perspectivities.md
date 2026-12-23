@@ -1,7 +1,7 @@
 ---
 title: Perspektiviteler ve projektiviteler
 source: content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md
-source_hash: "0a5bc0e4"
+source_hash: "264c5015"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\ell$ ve $m$, bir projektif düzlemin farklı doğruları olsun; $O$ da ikisini
 
 Perspektivite birebir örtendir ve tersi, $m$'den $\ell$'ye aynı merkezli perspektivitedir. Perspektivite $\ell \cap m$ noktasını sabit bırakır.
 
-::: proposition prop:pmap-perspectivity-projective (Perspektiviteler projektiftir)
+::: proposition prop:pmap-perspectivity-projective (Perspektiviteler projektiftir) {lean="none: the proof is long and is left to a later pass"}
 $\mathbf{P}^2(F)$ içinde her perspektivite, doğrular arasında bir projektif dönüşümdür. Dolayısıyla çapraz oranı korur.
 :::
 
@@ -34,7 +34,7 @@ Bir $\ell$ doğrusundan bir $m$ doğrusuna **projektivite** (projectivity), sonl
 
 @prop:pmap-perspectivity-projective gereğince her projektivite, doğrular arasında bir projektif dönüşümdür. Karşıtı bir sonraki teoremden sonra gelir; bu teorem, bir doğru için @thm:pmap-frame teoremidir.
 
-::: theorem thm:pmap-three-points (Üç nokta doğrular arasındaki dönüşümü belirler)
+::: theorem thm:pmap-three-points (Üç nokta doğrular arasındaki dönüşümü belirler) {lean="none: the proof needs the theorem that frames fix projective maps, which this library has not stated yet"}
 $A$, $B$, $C$, bir $\ell$ doğrusunun farklı noktaları; $A'$, $B'$, $C'$ de bir $m$ doğrusunun farklı noktaları olsun. $\varphi(A) = A'$, $\varphi(B) = B'$ ve $\varphi(C) = C'$ olan tek bir $\varphi \colon \ell \to m$ projektif dönüşümü vardır. $\ell$ üzerindeki her $X$ için $\varphi(X)$, $(A', B'; C', X') = (A, B; C, X)$ olan $X'$ noktasıdır.
 :::
 
@@ -44,7 +44,7 @@ Bir doğrunun üç farklı noktası, o doğrunun bir projektif çatısını olu�
 
 Özel olarak, bir doğruyu kendi üzerine götüren ve üç noktayı sabit bırakan bir projektif dönüşüm birim dönüşümdür.
 
-::: theorem thm:pmap-perspectivity-product (Perspektivitelerin çarpımı olarak projektif dönüşümler)
+::: theorem thm:pmap-perspectivity-product (Perspektivitelerin çarpımı olarak projektif dönüşümler) {lean="none: the proof is long and is left to a later pass"}
 $F$ cisminin en az dört elemanı olsun. $\mathbf{P}^2(F)$'nin farklı iki doğrusu arasındaki bir $\varphi \colon \ell \to m$ projektif dönüşümü iki perspektivitenin çarpımıdır. Bir doğruyu kendi üzerine götüren bir projektif dönüşüm ise üç perspektivitenin çarpımıdır.
 :::
 

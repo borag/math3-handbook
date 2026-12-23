@@ -1,7 +1,7 @@
 ---
 title: "Doğru demetleri"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/08-vspc-line-bundles.md
-source_hash: "2ed67157"
+source_hash: "54a20671"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $X$ üzerindeki herhangi iki doğru demetinin ortak bir örtüsü vardır: iki �
 $n \ge 1$ ve $d \in \mathbb{Z}$ olsun. $\mathbb{P}^n$ üzerindeki $\mathcal{O}(d)$ doğru demetinin örtüsü $U_i = \{ x_i \ne 0 \}$ kümelerinden oluşur ve geçiş fonksiyonları $g_{ij} = (x_j/x_i)^d$'dir.
 :::
 
+::: lean def:vspc-twist
+:::
+
 $t = x_1/x_0$ ve $s = 1/t$ ile $\mathbb{P}^1$ üzerinde gereksinim duyduğumuz biricik geçiş fonksiyonu $g_{01} = t^d$'dir. $\mathcal{O}(1)$'in bir kesiti, $s_0(t) = t \, s_1(1/t)$ olan bir polinom çiftidir. Demek ki $s_0(t) = a + bt$ ve $s_1(s) = as + b$'dir ve bağımsız iki kesit vardır. $(a, b) \ne (0, 0)$ ise kesitin tam olarak bir sıfırı vardır: $[b : -a]$ noktası.
 
 ::: proposition prop:vspc-sections (Kesitler formlardır)
@@ -52,6 +55,9 @@ $n \ge 1$ ve $d \in \mathbb{Z}$ olsun. $F \in S_d$ için $s_i = F/x_i^d$ fonksiy
 
 ::: proof
 $F/x_i^d$ fonksiyonları $U_i$ üzerinde regülerdir ve @eq:vspc-section koşulunu sağlar. Hepsi $0$ ise $F = 0$'dır. Tersine, $(s_i)$ bir kesit olsun. $k(x_0, \dots, x_n)$ cisminde $x_i^ds_i = x_i^d(x_j/x_i)^ds_j = x_j^ds_j$'dir. Demek ki $F = x_i^ds_i$, $i$'ye bağlı değildir. $U_i$ üzerindeki regüler fonksiyonlar, bir formun $x_i$'nin aynı dereceli bir kuvvetine oranlarıdır. Demek ki $F$, bir polinomun $x_0$'ın bir kuvvetine ve ayrıca bir polinomun $x_1$'in bir kuvvetine oranıdır. $x_0$ ve $x_1$, $S$ tek türlü çarpanlama bölgesinin farklı asalları olduğundan $F$ bir polinomdur. $d$ dereceli homojendir, dolayısıyla $F \in S_d$'dir ve $d < 0$ ise $F = 0$'dır.
+:::
+
+::: lean prop:vspc-sections
 :::
 
 $n = 1$ için uzayın boyutu, $d \ge 0$ olmak üzere, $d + 1$'dir. $\mathcal{O}(d)$'nin $0$ olmayan bir kesitinin, katlılıklarıyla sayıldığında, $d$ sıfırı vardır (@fig:vspc-bundles).

@@ -1,7 +1,7 @@
 ---
 title: Uç değerler ve düzgün süreklilik
 source: content/N2-multivariable-calculus/02-open-sets-continuity/05-top-extreme.md
-source_hash: "5124a2b0"
+source_hash: "2daabe43"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Kompakt bir $K \subseteq \mathbb{R}^n$ kümesi üzerinde sürekli olan bir $\mat
 
 ::: proof
 Düzgün sürekli olmadığını varsayalım. O zaman öyle bir $\varepsilon > 0$ vardır ki her $k$ için $\lVert \mathbf{x}_k - \mathbf{y}_k \rVert < 1/k$ ve $\lVert \mathbf{f}(\mathbf{x}_k) - \mathbf{f}(\mathbf{y}_k) \rVert \ge \varepsilon$ olan $\mathbf{x}_k, \mathbf{y}_k \in K$ noktaları vardır. Bir $\mathbf{x}_{k_j}$ alt dizisi bir $\mathbf{a} \in K$ noktasına yakınsar. O zaman $\mathbf{y}_{k_j} \to \mathbf{a}$ da olur, çünkü $\lVert \mathbf{y}_{k_j} - \mathbf{a} \rVert \le 1/k_j + \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$. $\mathbf{a}$ noktasındaki süreklilikten, hem $\mathbf{f}(\mathbf{x}_{k_j})$ hem de $\mathbf{f}(\mathbf{y}_{k_j})$ dizisi $\mathbf{f}(\mathbf{a})$'ya yakınsar, dolayısıyla aralarındaki uzaklık 0'a yakınsar. Bu, $\ge \varepsilon$ sınırıyla çelişir.
+:::
+
+::: lean thm:uniform-continuity-rn
 :::
 
 Bu, N1'de @thm:heine-cantor için verilen ispatın aynısıdır. Teorem, Bölüm 10'da kapalı bir kutu üzerinde sürekli olan fonksiyonların integrallenebilir olduğunu ispatlamak için kullanılır.

@@ -1,7 +1,7 @@
 ---
 title: Alan
 source: content/G2-classical-geometry/07-spherical-geometry/04-sph-area.md
-source_hash: "abc0645f"
+source_hash: "5db815d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bir $x$ noktasından onun antipodu $-x$ noktasına giden iki yarım büyük çem
 Kuzey kutbu $N$ ile güney kutbu $-N$ arasında $\theta$ açılı bir küresel ikigen. Alanı $2\theta$'dır.
 :::
 
-::: proposition prop:sph-lune-area (Küresel ikigenin alanı)
+::: proposition prop:sph-lune-area (Küresel ikigenin alanı) {lean="none: the proof needs the area measure on the sphere, and it is long"}
 $\theta$ açılı bir küresel ikigenin alanı $2\theta$'dır.
 :::
 
@@ -48,7 +48,7 @@ $$T = \{ x \in S^2 : \langle x, A' \rangle \ge 0, \ \langle x, B' \rangle \ge 0,
 Açıları $A$, $B$, $C$ olan bir üçgende $A + B + C - \pi$ sayısına üçgenin **küresel fazlalık**ı (spherical excess) denir.
 :::
 
-::: theorem thm:sph-girard (Girard teoremi)
+::: theorem thm:sph-girard (Girard teoremi) {lean="none: the proof needs the area of a lune, which this library has not stated yet"}
 Küresel bir üçgenin alanı küresel fazlalığına eşittir:
 $$\operatorname{area}(T) = A + B + C - \pi.$$
 :::
@@ -73,7 +73,7 @@ Alanı pozitif olduğu için her küresel üçgenin açı toplamı $\pi$'den bü
 
 ## Benzer üçgenler yoktur
 
-::: corollary cor:sph-no-similar (Eşit açılar eş üçgenler verir)
+::: corollary cor:sph-no-similar (Eşit açılar eş üçgenler verir) {lean="none: the proof needs the dual law of cosines, which this library has not stated yet"}
 $ABC$ ve $A_1 B_1 C_1$ küresel üçgenlerinin karşılıklı köşelerdeki açıları eşitse, kürenin bir izometrisi $A$, $B$, $C$ noktalarını $A_1$, $B_1$, $C_1$ noktalarına götürür.
 :::
 
@@ -89,7 +89,7 @@ yani $Q$ ortogonaldir ve $Q$, $A$, $B$, $C$ noktalarını $A_1$, $B_1$, $C_1$ no
 
 Adrien-Marie Legendre, 1794'te çokyüzlüler için Euler formülünü ispatlamak üzere Girard teoremini kullandı [@legendre1794]. Kürede bir yarım küre içinde kalan $n$ kenarlı dışbükey bir çokgen, bir köşesinden çıkan yaylarla $n - 2$ üçgene ayrılır. Bu üçgenlerin açıları toplanınca çokgenin açıları elde edilir. Bu yüzden @thm:sph-girard gereğince çokgenin alanı, açı toplamı eksi $(n - 2)\pi$'dir.
 
-::: theorem thm:sph-legendre-euler (Euler formülü)
+::: theorem thm:sph-legendre-euler (Euler formülü) {lean="none: the statement uses the vertices, edges and faces of a convex polyhedron, which this library has not defined yet"}
 $V$ köşeli, $E$ ayrıtlı ve $F$ yüzlü dışbükey bir çokyüzlü için $V - E + F = 2$ olur.
 :::
 

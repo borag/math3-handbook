@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md
-source_hash: "f7a962aa"
+source_hash: "9fe18474"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $D \mapsto (A, B; C, D)$ fonksiyonu $L$ üzerinde bir koordinat olduğundan, ça
 
 Dört noktanın $24$ sıralaması vardır. Bunlar en çok altı değer verir.
 
-::: theorem thm:pmap-six-values (Çapraz oranın permütasyonları)
+::: theorem thm:pmap-six-values (Çapraz oranın permütasyonları) {lean="none: this library has not stated it yet"}
 $A$, $B$, $C$, $D$ bir doğrunun dört farklı noktası olsun ve $(A, B; C, D) = \lambda$ olsun. O zaman $\lambda \ne 0, 1$ olur ve şu eşitlikler sağlanır:
 $$(B, A; C, D) = \frac{1}{\lambda}, \qquad (A, C; B, D) = 1 - \lambda, \qquad (B, A; D, C) = (C, D; A, B) = \lambda.$$
 $24$ sıralama şu altı değeri verir: $\lambda$, $1/\lambda$, $1 - \lambda$, $1/(1 - \lambda)$, $(\lambda - 1)/\lambda$ ve $\lambda/(\lambda - 1)$.
@@ -77,7 +77,7 @@ Yani orta nokta, sonsuzdaki noktanın harmonik eşleniğidir. Bir projektif dön
 
 Hiçbir üçü bir doğru üzerinde olmayan dört $P$, $Q$, $R$, $S$ noktası ve bunları birleştiren altı doğrudan oluşan yapıya **tam dörtgen** (complete quadrangle) denir. Bu dörtgenin köşegen noktaları $PQ \cap RS$, $PR \cap QS$ ve $PS \cap QR$ noktalarıdır.
 
-::: proposition prop:pmap-complete-quadrilateral (Dörtgenin harmonik özelliği)
+::: proposition prop:pmap-complete-quadrilateral (Dörtgenin harmonik özelliği) {lean="none: this library has not stated it yet"}
 $\operatorname{char} F \ne 2$ olsun ve $PQRS$ bir tam dörtgen olsun. $A = PQ \cap RS$ ve $B = PS \cap QR$ olsun. $AB$ doğrusu $PR$ ile $C$'de, $QS$ ile $D$'de kesişsin. O zaman $(A, B; C, D) = -1$ olur.
 :::
 

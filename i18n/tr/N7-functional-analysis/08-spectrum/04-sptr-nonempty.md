@@ -1,7 +1,7 @@
 ---
 title: "Spektrum boş değildir"
 source: content/N7-functional-analysis/08-spectrum/04-sptr-nonempty.md
-source_hash: "3c6d653b"
+source_hash: "1ec62bf5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ ve $R(z) R(w) = R(w) R(z)$ olur.
 Sağa $(w - T) R(w) = I$'yı, sola $R(z) (z - T) = I$'yı yerleştirin:
 $$ R(z) - R(w) = R(z) \big( (w - T) - (z - T) \big) R(w) = (w - z) \, R(z) R(w) . $$
 $z$ ile $w$'nin yerlerini değiştirin. Bu, $R(w) - R(z) = (z - w) R(w) R(z)$ verir. İki özdeşliğin toplamı $0 = (w - z) \big( R(z) R(w) - R(w) R(z) \big)$'dir, dolayısıyla $z \ne w$ için iki çarpım aynıdır. $z = w$ için ispatlanacak bir şey yoktur.
+:::
+
+::: lean prop:sptr-resolvent-identity
 :::
 
 @eq:sptr-resolvent-identity eşitliğini $z - w$ ile bölün ve $z \to w$ alın. Rezolvent sürekli olduğundan (@thm:sptr-closed-bounded) şu geçerlidir:
@@ -49,6 +52,9 @@ Saat yönünün tersine dolaşılan $C_r$ çemberi üzerinde $z = r e^{i\theta}$
 $$ 2 \pi \, m(r_2) - 2 \pi \, m(r_1) = \int_{C_{r_2}} P \, ds + Q \, dt - \int_{C_{r_1}} P \, ds + Q \, dt = \iint_\Gamma 0 \, dA = 0 . $$
 :::
 
+::: lean lem:sptr-cauchy-riemann
+:::
+
 $m(r)$, $h$'nin çember üzerinde $\theta$ açısına göre ortalamasıdır. N5'in $\int h \, dz$ kontur integrali değildir, ama dairesel halka üzerindeki Cauchy teoreminin kontur integralleri için oynadığı rolü, ortalamalar için 2. madde oynar. @fig:sptr-circles içindeki resim çemberleri bir matris için gösteriyor.
 
 ::: example ex:sptr-means-diagonal (Köşegen bir matris için ortalamalar)
@@ -73,6 +79,9 @@ $r \to 0$ alın. $g$ fonksiyonu süreklidir, dolayısıyla $|z| \le 1$ diski üz
 $r \to \infty$ alın. $r \ge 2 \lVert T \rVert$ ve $|z| = r$ için @eq:sptr-neumann, $\lVert R(z) \rVert \le 1/(r - \lVert T \rVert) \le 2/r$ verir. Demek ki her büyük $r$ için $|m| \le 2 \lVert f \rVert \lVert x \rVert / r$ ve $m = 0$ olur.
 
 Demek ki her $x \in X$ ve $f \in X^*$ için $f(T^{-1} x) = 0$'dır. $x \ne 0$ alın; $X \ne \{0\}$ olduğundan böyle bir $x$ vardır. O zaman $T^{-1} x \ne 0$ olur. Kısım 4.3'ün normlayan bir fonksiyoneli, karmaşık biçimiyle (@exr:hahn-complex-real), $f(T^{-1} x) = \lVert T^{-1} x \rVert \ne 0$ olan bir $f \in X^*$ verir. Bu bir çelişkidir.
+:::
+
+::: lean thm:sptr-nonempty
 :::
 
 İspat karmaşık skalerleri iki kez gerektirir. Cauchy-Riemann denklemleri $1$ ve $i$ yönlerindeki türevleri karşılaştırır ve $r e^{i\theta}$ çemberleri karmaşık düzlemdedir. Kısım 8.1'deki dönme, teoremin gerçek skalerler için bozulduğunu gösterir. Kısım 8.7, N5'in Liouville teoremiyle daha kısa bir ispat verir.

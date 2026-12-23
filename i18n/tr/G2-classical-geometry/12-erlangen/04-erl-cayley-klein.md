@@ -1,7 +1,7 @@
 ---
 title: Cayley-Klein geometrileri
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "c01518d0"
+source_hash: "47401556"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Haritada $\{u \in \mathbb{R}^2 : |u| < 1\}$ olan $D = \{[x] \in \mathbb{RP}^2 : 
 
 $D$'nin bir $P$ noktasından geçen bir doğru $C$ çemberini tam iki noktada, yani uçlarında keser. İki noktanın uzaklığı, @fig:erl-klein-model içindeki resimde olduğu gibi, kirişlerinin iki ucunu kullanır.
 
-::: definition def:erl-cayley-klein-distance (Cayley-Klein uzaklığı)
+::: definition def:erl-cayley-klein-distance (Cayley-Klein uzaklığı) {lean="none: the definition uses the cross ratio of four points of a line in the projective plane, which this library has not defined yet"}
 $P \ne Q$, $D$'nin noktaları olsun ve $A$ ile $B$, $PQ$ doğrusunun $C$'yi kestiği iki nokta olsun. Şu sayıya $P$ ile $Q$'nun **Cayley-Klein uzaklığı** (Cayley-Klein distance) denir:
 $$d_K(P, Q) = \tfrac12 \left| \log (A, B; P, Q) \right|,$$
 ayrıca $d_K(P, P) = 0$ alınır.
@@ -30,7 +30,7 @@ olur ve bu $0$ ile $1$ arasında bir sayıdır. $Q$, $B$'ye doğru hareket ettik
 Klein modeli. $P = (-0.2, 0.1)$ ve $Q = (0.5, 0.3)$ noktalarından geçen kiriş, $C$ çemberi üzerindeki $A$ ve $B$ noktalarında biter. $(A, B; P, Q)$ çapraz oranı $0.196$'dır, dolayısıyla $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$ olur.
 :::
 
-::: theorem thm:erl-klein-distance (Klein uzaklığı hiperbolik uzaklıktır)
+::: theorem thm:erl-klein-distance (Klein uzaklığı hiperbolik uzaklıktır) {lean="none: the statement uses the Cayley-Klein distance, which this library has not defined yet"}
 $\mathbf{H}^2$ içindeki her $x$ ve $y$ için $d(x, y) = d_K(\kappa(x), \kappa(y))$ olur.
 :::
 
@@ -44,7 +44,7 @@ Böylece $d_K(\kappa(x), \kappa(y)) = \tfrac12 \cdot 2t = t$ olur.
 
 Taban noktasından formül $d_K(0, u) = \operatorname{artanh} |u|$ biçimini alır. Yani $(\tfrac12, 0)$ noktası merkeze $\operatorname{artanh} \tfrac12 = \tfrac12 \log 3 \approx 0.549$ uzaklıktadır.
 
-::: theorem thm:erl-klein-isometric (Klein modeli hiperbolik düzlemdir)
+::: theorem thm:erl-klein-isometric (Klein modeli hiperbolik düzlemdir) {lean="none: the statement uses the Cayley-Klein distance, which this library has not defined yet"}
 1. $\kappa$ dönüşümü $\mathbf{H}^2$'den $D$'nin üzerine birebir örtendir. $\mathbf{H}^2$'nin her doğrusunu bir kirişin üzerine götürür ve her kiriş bir doğrunun görüntüsüdür.
 2. $\mathbb{RP}^2$'nin bir $f$ projektif dönüşümü, ancak ve ancak $\mathrm{O}^+(2,1)$ içindeki bir $A$ için $f = f_A$ ise $C$'yi kendi üzerine götürür ve bu $A$ tektir.
 3. Dolayısıyla $\kappa$, $\mathbf{H}^2$'den $(D, d_K)$'nin üzerine bir izometridir ve $\mathbf{H}^2$'nin izometrilerini Klein modelinin hareketlerine taşır.
@@ -68,7 +68,7 @@ $\mathbf{H}^2$'nin bir $P$ noktasından geçen aynı üç doğrusu ve onları ke
 
 Cayley'nin yapısı başka koniklerle de işler. $x_1^2 + x_2^2 + x_3^2 = 0$ koniğinin gerçek noktası yoktur, ama her gerçek doğru onu iki karmaşık noktada keser. O zaman çapraz oran bir karmaşık sayıdır ve argümanı eliptik düzlemin uzaklığını verir (@def:sph-elliptic-plane).
 
-::: proposition prop:erl-elliptic-cayley-klein (Çapraz oran olarak eliptik uzaklık)
+::: proposition prop:erl-elliptic-cayley-klein (Çapraz oran olarak eliptik uzaklık) {lean="none: the statement uses the cross ratio of complex points, which this library has not defined yet"}
 $P = [x]$ ve $Q = [y]$, $\mathbb{RP}^2$'nin eliptik uzaklığı $\theta = \arccos \left( |x \cdot y| / (|x|\,|y|) \right)$ olan farklı noktaları olsun. $PQ$ doğrusu $x_1^2 + x_2^2 + x_3^2 = 0$ koniğini iki karmaşık $A$ ve $B$ noktasında keser ve $(A, B; P, Q) = e^{\pm 2 i \theta}$ olur. Dolayısıyla, argüman $(-\pi, \pi]$ içinde alınmak üzere, $\theta = \tfrac12 \left| \arg (A, B; P, Q) \right|$ olur.
 :::
 
@@ -80,7 +80,7 @@ $\theta = \pi/2$ için $\infty$ içeren çarpanlar düşer ve değer $(0 - i)/(0
 
 Cayley iki durumu tek bir formülle yazdı. Uzaklık, mutlakla alınan bir çapraz oranın logaritmasının bir sabit katıdır; çarpan hiperbolik düzlem için $\tfrac12$, eliptik düzlem için $\tfrac{1}{2i}$'dir. Öklid düzlemi bu şemaya, mutlakın sonsuza gittiği bir limit olarak uyar.
 
-::: proposition prop:erl-euclidean-limit (Limit olarak Öklid düzlemi)
+::: proposition prop:erl-euclidean-limit (Limit olarak Öklid düzlemi) {lean="none: this library has not stated it yet"}
 $R > 0$ için, $A$ ve $B$, $PQ$ kirişinin $|u| = R$ çemberi üzerindeki uçları olmak üzere $d_R(P, Q) = \tfrac{R}{2} \left| \log (A, B; P, Q) \right|$ olsun. $\mathbb{R}^2$'nin sabit $P$ ve $Q$ noktaları için $R \to \infty$ iken $d_R(P, Q) \to |PQ|$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Fourier çarpanları ve eliptik denklemler"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/05-fpde-multipliers.md
-source_hash: "1278b34f"
+source_hash: "6ea1e187"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $m$, $\mathbb{R}^n$ üzerinde bir fonksiyon olsun. $T_m$ operatörü $u$'yu $m \
 2. $m$ sınırlı ve ölçülebilir ise $T_m$, $\mathcal{F}$ dönüşümüyle, $L^2(\mathbb{R}^n)$ üzerinde etki eder.
 
 $m$ fonksiyonuna **Fourier çarpanı** (Fourier multiplier), $T_m$'ye ise $m$ çarpanlı operatör denir.
+:::
+
+::: lean def:fpde-multiplier
 :::
 
 İki durum da $m$'ye uygulanırsa, @thm:tdis-l2-restriction gereğince $L^2(\mathbb{R}^n)$ üzerinde çakışırlar. İki durumda da $T_m T_k = T_{mk}$'dir, dolayısıyla bu operatörler birbiriyle değişmelidir. İkinci durumda Plancherel teoremi $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$ verir ve @exr:fpde-multiplier-norm, $\lVert m \rVert_\infty$'un $T_m$'nin normu olduğunu gösterir.
@@ -32,6 +35,9 @@ Doğru üzerinde $0.1$ anında üç çarpan: ısı, $e^{-4\pi^2 t \xi^2}$; $y = 
 
 ::: proof
 Madde 2, türevler için kuraldır (@prop:tdis-rules), 1. madde ise $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$ durumudur.
+:::
+
+::: lean prop:fpde-laplacian-multiplier
 :::
 
 ## Eliptik bir denklem

@@ -1,7 +1,7 @@
 ---
 title: "Tamlama düzdür"
 source: content/A7-commutative-algebra/12-flatness/07-flt-completion.md
-source_hash: "3f6048a9"
+source_hash: "2d80440f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $A$ bir Noether halkası, $I$ bir ideal ve $\hat{A}$, $A$'nın $I$-adik tamlamas
 $$ \begin{array}{ccc} \hat{A} \otimes_A J & \longrightarrow & \hat{A} \otimes_A A \\ \downarrow & & \downarrow \\ \hat{J} & \longrightarrow & \hat{A} \end{array} $$ {#eq:flt-completion-square}
 değişmelidir ve $\alpha_J$ ile $\alpha_A$ düşey dönüşümleri @prop:acmp-tensor gereğince izomorfizmadır. Demek ki $\hat{A} \otimes_A J \to \hat{A}$ birebirdir ve @thm:flt-ideal-criterion gereğince $\hat{A}$ düzdür.
 2. $\mathfrak{m}$ bir maksimal ideal olsun. A6'nın @thm:tnsm-quotient teoremi ve @prop:acmp-tensor gereğince $\hat{A}/\mathfrak{m}\hat{A}$, $A/\mathfrak{m}$'nin $I$-adik tamlamasıdır. $I \subseteq \mathfrak{m}$ ise $n \ge 1$ için $I^n(A/\mathfrak{m}) = 0$'dır ve tamlama $A/\mathfrak{m} \neq 0$'dır. $I \not\subseteq \mathfrak{m}$ ise $I(A/\mathfrak{m}) = A/\mathfrak{m}$'dir ve tamlama $0$'dır. Demek ki $\mathfrak{m}\hat{A} \ne \hat{A}$, bütün $\mathfrak{m}$'ler için ancak ve ancak $I$ bunların hepsinin içinde ise geçerlidir. @thm:flt-faithful teoremini uygulayın.
+:::
+
+::: lean prop:flt-completion
 :::
 
 $A = \mathbb{Z}$ ve $I = (p)$ için iki madde şöyle görünür. $p$-adik tam sayıların $\mathbb{Z}_p$ halkası $\mathbb{Z}$ üzerinde düzdür; bu, burulmasının olmamasından da çıkar. Her $\ell \neq p$ asalı için $\ell\mathbb{Z}_p = \mathbb{Z}_p$ olduğundan sadık düz değildir. $\mathbb{Z}_{(p)} \to \mathbb{Z}_p$ homomorfizması sadık düzdür. Demek ki $\mathbb{Z}_{(p)}$ üzerindeki, $\mathbb{Z}_p$ içinde bir çözümü olan bir doğrusal sistemin, @eq:flt-contract eşitliğinden sonraki açıklama gereğince, $\mathbb{Z}_{(p)}$ içinde de bir çözümü vardır. Doğrusal olmayan denklemler farklı davranır: $x^2 = 2$'nin, Hensel lemması gereğince $\mathbb{Z}_7$ içinde bir çözümü vardır, $\mathbb{Z}_{(7)}$ içinde ise yoktur. Aynı biçimde, $(x)$-adik tamlama için $k[x] \to k[[x]]$ düzdür ve $k[x]_{(x)} \to k[[x]]$ sadık düzdür.

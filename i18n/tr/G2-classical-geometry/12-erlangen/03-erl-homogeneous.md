@@ -1,7 +1,7 @@
 ---
 title: Homojen uzaylar
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "bd6cffe7"
+source_hash: "0dbc12c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $o$ taban noktasının $\mathrm{E}^2$ içinde, $S^2$ üzerinde ve $\mathbf{H}^2$
 
 Bir metrik geometride uzaklık, ikililerin bir değişmezidir.
 
-::: proposition prop:erl-invariants-pairs (İkililerin ve dört noktanın değişmezleri)
+::: proposition prop:erl-invariants-pairs (İkililerin ve dört noktanın değişmezleri) {lean="none: the proof is long and is left to a later pass"}
 1. $\mathrm{E}^2$, $S^2$ ve $\mathbf{H}^2$ geometrilerinin her birinde, $(x, y)$ ve $(x', y')$ nokta ikilileri ancak ve ancak $d(x, y) = d(x', y')$ ise eştir.
 2. $\mathrm{PGL}_3(\mathbb{R})$ ile birlikte $\mathbb{RP}^2$ içinde, farklı noktalardan oluşan herhangi iki ikili eştir. Her biri bir doğru üzerinde olan, farklı dört noktadan oluşan $(A, B, C, D)$ ve $(A', B', C', D')$ listeleri ancak ve ancak $(A, B; C, D) = (A', B'; C', D')$ ise eştir.
 :::

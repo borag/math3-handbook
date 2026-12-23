@@ -1,7 +1,7 @@
 ---
 title: "Riesz teorisi"
 source: content/N7-functional-analysis/09-compact-fredholm/04-fred-riesz.md
-source_hash: "910ffdf1"
+source_hash: "7585ad1b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $z = 1$ alın ve $N = \ker(I - T)$ olsun.
 1. $N$ üzerinde $T x = x$'tir. Demek ki $N$'nin kapalı birim yuvarı $T$ altındaki görüntüsüne eşittir ve kompakttır. @cor:nsp-compact-ball gereğince $N$ sonlu boyutludur.
 2. @prop:hahn-finite-complemented gereğince, kapalı bir $W$ alt uzayı için $X = N \oplus W$ olur. $w \in W$ için $\lVert (I - T) w \rVert \ge c \lVert w \rVert$ olan bir $c > 0$ bulunduğunu öne sürüyoruz. Aksi hâlde $\lVert w_n \rVert = 1$ ve $(I - T) w_n \to 0$ olan $w_n \in W$ vektörleri vardır. Bir alt dizi için $T w_{n_k} \to y$ olur. O zaman $w_{n_k} = (I - T) w_{n_k} + T w_{n_k} \to y$ olur. $W$ kapalı olduğundan $y \in W$ ve $\lVert y \rVert = 1$'dir. Ayrıca $(I - T) y = \lim (I - T) w_{n_k} = 0$'dır, dolayısıyla $y \in N \cap W = \{ 0 \}$ olur; bu bir çelişkidir. $I - T$, $N$ üzerinde $0$ olduğundan $I - T$'nin görüntü kümesi $(I - T)(W)$'dir. $W$ Banach uzayı üzerinde $I - T$'ye uygulanan @thm:bop-closed-range gereğince bu küme kapalıdır.
 3. Binom formülü gereğince, $T_k = - \sum_{j=1}^{k} \binom{k}{j} (-T)^j$ ile $(I - T)^k = I - T_k$ olur. Her $T^j$ kuvveti @prop:fred-ideal gereğince kompakttır, dolayısıyla $T_k$ da kompakttır.
+:::
+
+::: lean thm:fred-riesz
 :::
 
 Teorem $z = 0$ için bozulur. $T$ operatörünün kendisinin görüntü kümesi kapalı olmayabilir. Örneğin $D$'nin $\ell^2$ üzerindeki görüntü kümesi her sonlu diziyi içerir, dolayısıyla yoğundur. $(1, \frac12, \frac13, \ldots)$ dizisini içermez, çünkü $D$'nin bu diziye gönderdiği tek dizi $(1, 1, 1, \ldots) \notin \ell^2$'dir.
@@ -54,6 +57,9 @@ $$ T x_k - T x_j = x_k - \big( (I - T) x_k + x_j - (I - T) x_j \big) . $$
 Ayraç içindeki vektör $N_k$ içindedir: $(I - T) x_k \in N_k$, $x_j \in N_{j+1} \subseteq N_k$ ve $(I - T) x_j \in N_j \subseteq N_k$'dir. Demek ki $\lVert T x_k - T x_j \rVert \ge \frac12$ olur ve $(T x_k)$'nin yakınsak bir alt dizisi yoktur. Bu, $T$'nin kompaktlığıyla çelişir.
 
 Görüntü kümeleri için, $R_k = R_{k+1}$ eşitliği $R_{k+1} = (I - T) R_k = (I - T) R_{k+1} = R_{k+2}$ verir. Her $R_k$, @thm:fred-riesz gereğince kapalıdır. Her $k$ için $R_k \ne R_{k+1}$ ise, $\lVert x_k \rVert = 1$ olan ve $R_{k+1}$'e uzaklığı en az $\frac12$ olan $x_k \in R_k$ alın. $j > k$ için aynı özdeşlik geçerlidir ve şimdi ayraç içindeki vektör $R_{k+1}$ içindedir. Yine $\lVert T x_k - T x_j \rVert \ge \frac12$ olur; bu bir çelişkidir.
+:::
+
+::: lean prop:fred-chains
 :::
 
 N3, Bölüm 7'nin notları Riesz'in kompakt operatörlerini haber vermişti. @thm:fred-riesz ve @prop:fred-chains, **Riesz-Schauder teorisi**nin (Riesz-Schauder theory) özüdür ve Kısım 9.5 Schauder'in payını, yani eşleniği ekler. @exr:fred-riesz1918, iki zincirin aynı $p$ indisinde durduğunu ve $X = N_p \oplus R_p$ olduğunu gösterir.

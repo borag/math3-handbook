@@ -1,7 +1,7 @@
 ---
 title: "Poincaré-Birkhoff-Witt teoremi"
 source: content/A9-lie-algebras/10-enveloping-pbw/04-pbw-theorem.md
-source_hash: "4b138f65"
+source_hash: "ff44c08a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ $z_M$'ler $S$'de doğrusal bağımsızdır. Demek ki $x_M$'ler $U(L)$'de doğrus
 
 ::: definition def:pbw-basis (PBW tabanı)
 $L$'nin tam sıralı bir tabanı için, @eq:pbw-ordered biçimindeki sıralı tek terimlilerden oluşan tabana $U(L)$'nin bir **PBW tabanı** (PBW basis) denir.
+:::
+
+::: lean def:pbw-basis
 :::
 
 ## İlk sonuçlar

@@ -1,7 +1,7 @@
 ---
 title: "Teğet uzay"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/02-tspc-tangent.md
-source_hash: "713aaa24"
+source_hash: "1a46a1bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ d_pf(v) = \sum_{i = 1}^n \frac{\partial f}{\partial x_i}(p) \, v_i , \qquad f
 ::: definition def:tspc-tangent (Teğet uzay)
 $X \subseteq \mathbb{A}^n$ afin bir varyete ve $p \in X$ olsun. $X$'in $p$'deki **Zariski teğet uzayı** (Zariski tangent space) şu vektör uzayıdır:
 $$ T_pX = \{ v \in k^n : d_pf(v) = 0 \text{, şu elemanların her biri için: } f \in I(X) \} . $$
+:::
+
+::: lean def:tspc-tangent
 :::
 
 Demek ki $v \in T_pX$, $X$'in her denkleminin $p + tv$ doğrusu üzerinde $t = 0$'da en az çift katlı bir sıfırı olduğunu söyler. $T_pX$'i $p + T_pX$ afin alt uzayı olarak çizeriz, ama o, orijini $p$'de olan bir vektör uzayıdır. Kısaca *teğet uzay* deriz.

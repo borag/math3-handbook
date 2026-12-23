@@ -1,7 +1,7 @@
 ---
 title: "On altı yanlış bayt"
 source: content/D5-coding-theory/08-berlekamp-welch/01-bwd-opening.md
-source_hash: "05816d9a"
+source_hash: "587e639f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $256^{223}$ kod kelimesi vardır; hepsini $y$ ile karşılaştırmak için bu ç
 
 ::: definition def:bwd-bounded-distance (Sınırlı uzaklıkla çözme)
 $C$, en küçük uzaklığı $d$ olan bir kod ve $t \ge 0$, $2t + 1 \le d$ olsun. Yarıçapı $t$ olan **sınırlı uzaklıkla çözme** (bounded distance decoding), $y$'ye uzaklığı en çok $t$ olan bir kod kelimesi varsa $y$ kelimesini ona gönderir. Aksi durumda başarısızlık bildirir. Olabilecek en büyük yarıçapa, yani $\lfloor (d - 1)/2 \rfloor$'ye, $C$'nin **tek türlü çözme yarıçapı** (unique decoding radius) denir.
+:::
+
+::: lean def:bwd-bounded-distance
 :::
 
 $y$'ye uzaklığı en çok $t$ olan iki kod kelimesinin birbirine uzaklığı en çok $2t < d$ olurdu, dolayısıyla böyle en çok bir kod kelimesi vardır. Bir Reed-Solomon kodu için $d = n - k + 1$'dir. Bundan sonra $t = \lfloor (n - k)/2 \rfloor$ onun tek türlü çözme yarıçapı, $w = d(y, c)$ de hataların sayısıdır. $w$'yi bilmeyiz, ama teoremlerde $w \le t$ olduğunu varsayarız.

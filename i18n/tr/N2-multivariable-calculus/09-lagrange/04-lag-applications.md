@@ -1,7 +1,7 @@
 ---
 title: Uygulamalar
 source: content/N2-multivariable-calculus/09-lagrange/04-lag-applications.md
-source_hash: "b82ddabc"
+source_hash: "cb33ff1f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $A$ gerçek simetrik bir $n \times n$ matris olsun ve $Q(\mathbf{x}) = \mathbf{x
 Birim küre kapalı ve sınırlıdır, $Q$ ise süreklidir; bu yüzden iki uç değer vardır. $g(\mathbf{x}) = \mathbf{x} \cdot \mathbf{x} = 1$ kısıtını alın; bunun için $\nabla g = 2\mathbf{x}$ olur ve bu vektör küre üzerinde sıfır değildir. $Q$'nun kısmi türevleri şunlardır:
 $$ \partial_i Q(\mathbf{x}) = \sum_k a_{ik} x_k + \sum_j a_{ji} x_j = 2 (A\mathbf{x})_i , $$
 çünkü $a_{ji} = a_{ij}$'dir; dolayısıyla $\nabla Q = 2A\mathbf{x}$ olur. $Q$'nun küre üzerinde uç değer aldığı bir $\mathbf{u}$ noktasında Lagrange teoremi $2A\mathbf{u} = 2\lambda \mathbf{u}$ verir. Yani $\mathbf{u}$ bir özvektördür ve özdeğeri $\lambda = \lambda \, \mathbf{u} \cdot \mathbf{u} = \mathbf{u} \cdot A\mathbf{u} = Q(\mathbf{u})$, yani uç değerdir. $\mu$, $\mathbf{w}$ birim özvektörüne ait gerçek bir özdeğerse, $\mu = Q(\mathbf{w})$ değeri $\lambda_{\min}$ ile $\lambda_{\max}$ arasındadır.
+:::
+
+::: lean prop:rayleigh-quotient-extremum
 :::
 
 Demek ki gerçek simetrik bir matrisin gerçek bir özdeğeri ve gerçek bir özvektörü vardır ve bunu görmek için karmaşık sayılara ihtiyaç duymadık. En büyük özdeğerin özvektörü, formun en büyük olduğu yöndür. @fig:lag-rayleigh içindeki resim bunu şu matris için gösteriyor:

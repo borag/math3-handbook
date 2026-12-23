@@ -1,7 +1,7 @@
 ---
 title: "Evrişim, türevler ve azalma"
 source: content/N8-fourier-analysis/05-fourier-transform/03-ftr-convolution.md
-source_hash: "23fa965b"
+source_hash: "85b036b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $f, g \in L^1(\mathbb{R}^n)$ olsun. O zaman her $\xi \in \mathbb{R}^n$ için $\w
 ::: proof
 $(x, y) \mapsto f(x - y) g(y) e^{-2\pi i x \cdot \xi}$ fonksiyonu $\mathbb{R}^n \times \mathbb{R}^n$ üzerinde integrallenebilirdir, çünkü Tonelli teoremi (@thm:fub-tonelli) gereğince modülünün integrali $\lVert f \rVert_1 \lVert g \rVert_1$'dir. @thm:fub-fubini gereğince önce $x$'e göre integral alabiliriz. $e^{-2\pi i x \cdot \xi} = e^{-2\pi i (x - y) \cdot \xi} e^{-2\pi i y \cdot \xi}$ yazıp $x = z + y$ koyunca şu elde edilir:
 $$ \widehat{f * g}(\xi) = \int_{\mathbb{R}^n} g(y) \, e^{-2\pi i y \cdot \xi} \Big( \int_{\mathbb{R}^n} f(z) \, e^{-2\pi i z \cdot \xi} \, dz \Big) dy = \hat f(\xi) \, \hat g(\xi) . $$
+:::
+
+::: lean thm:ftr-convolution
 :::
 
 $L^1(\mathbb{R}^n)$'de evrişimin birim elemanı yoktur. Her $f$ için $f * u = f$ ise $\hat f \hat u = \hat f$ olur ve dönüşümünün hiç sıfırı olmayan $f(x) = e^{-\pi |x|^2}$ ile bu, $\hat u = 1$ olmasını gerektirir. Bu, @thm:ftr-riemann-lebesgue ile çelişir. Kısım 5.6, Bölüm 2'nin birim yerine iyi çekirdekler koyması gibi, birimin yerine bir Gauss fonksiyonları ailesi koyar.
@@ -34,6 +37,9 @@ $$ \int_{\mathbb{R}} \partial_1 f(t, x') \, e^{-2\pi i t \xi_1} \, dt = 2\pi i \
 $e^{-2\pi i x' \cdot \xi'}$ ile çarpın ve $x'$ üzerinden integral alın.
 
 Madde 2. $f(x) e^{-2\pi i x \cdot \xi}$ ifadesinin $\xi_j$'ye göre türevi $-2\pi i x_j f(x) e^{-2\pi i x \cdot \xi}$'dir; modülü $2\pi |x_j f(x)|$'tir ve bu, $\xi$'ye bağlı olmayan integrallenebilir bir sınırdır. @thm:mct-parameter-derivative gereğince integral işareti altında türev alabiliriz. Türev $\hat g$'dir ve @thm:ftr-riemann-lebesgue gereğince süreklidir.
+:::
+
+::: lean prop:ftr-derivative
 :::
 
 İki maddeyi yinelemek, çoklu indisler için kuralları verir. $\alpha = (\alpha_1, \dots, \alpha_n)$ için $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$ ve $|\alpha| = \alpha_1 + \dots + \alpha_n$ yazın. $f$, $C^k$ ise ve $|\alpha| \le k$ için $\partial^\alpha f \in L^1$ ise şu geçerlidir:

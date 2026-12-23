@@ -1,14 +1,14 @@
 ---
 title: Kartezyen model
 source: content/G2-classical-geometry/01-hilbert-axioms/06-hax-cartesian.md
-source_hash: "f662a775"
+source_hash: "691959ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Şimdiye kadar aksiyomların küçük modelleri vardı, büyük bir modeli yoktu. Bu kısım $\mathbb{R}^2$'nin bir Hilbert düzlemi olduğunu kontrol eder. Bu, gerçek sayılar tutarlıysa aksiyomların da tutarlı olduğunu ispatlar. Sonra tek bir bağıntıyı değiştirerek KAK'ın diğer aksiyomlardan çıkmadığını gösterir.
 
-::: theorem thm:hax-cartesian-model (Kartezyen düzlem)
+::: theorem thm:hax-cartesian-model (Kartezyen düzlem) {lean="none: the proof needs a check of each axiom of a Hilbert plane in coordinates, and it is long"}
 Noktalar $\mathbb{R}^2$'nin elemanları, doğrular da $(a, b) \ne (0, 0)$ olmak üzere $\{ (x, y) : ax + by = c \}$ kümeleri olsun. $B$, bir $0 < t < 1$ için $B = A + t(C - A)$ ise $A$ ile $C$ arasında olsun. Aynı $\lVert B - A \rVert$ uzunluğuna sahip doğru parçaları eş, aynı ölçüye sahip açılar da eş olsun; burada $\angle BAC$ açısının derece cinsinden ölçüsü $\arccos \frac{(B - A) \cdot (C - A)}{\lVert B - A \rVert \, \lVert C - A \rVert}$ olur. Bu yapı, derece ölçüsü olan bir Hilbert düzlemidir ve bu düzlemde Playfair aksiyomu ve Arşimet aksiyomu geçerlidir.
 :::
 
@@ -34,7 +34,7 @@ Teoremdeki ölçü, bir derece ölçüsünün dört özelliğine sahiptir. $ax +
 
 Hilbert'in geliş, sıralama ve eşlik aksiyomları da çemberlerin kesişmesini sağlamaz. Playfair aksiyomunu sağlayan ve bir çemberin içindeki bir noktadan geçen bir doğrunun çemberle kesişmediği, kesişmesi gereken iki çemberin de kesişmediği Hilbert düzlemleri vardır [@greenberg2010]. Hilbert'in beşinci aksiyom grubu bu boşlukları kapatır. Arşimet aksiyomu bunlardan biridir, öteki ise tamlık aksiyomudur. Tamlık aksiyomu, düzleme yeni noktalar ve doğrular ekleyip büyütülmüş sistemin diğer aksiyomları hâlâ sağlamasının mümkün olmadığını söyler. Beş grubun hepsiyle tek bir model vardır.
 
-::: theorem thm:hax-categorical (Tek model)
+::: theorem thm:hax-categorical (Tek model) {lean="none: the statement uses the axiom of completeness, which this library has not defined yet"}
 Playfair aksiyomunu, Arşimet aksiyomunu ve tamlık aksiyomunu sağlayan her Hilbert düzlemi, @thm:hax-cartesian-model teoremindeki Kartezyen düzlemle izomorftur.
 :::
 
@@ -46,7 +46,7 @@ $\mathbb{R}^2$'nin noktalarını, doğrularını, arasında olma bağıntısın�
 $$d_T(P, Q) = \lvert p_1 - q_1 \rvert + \lvert p_2 - q_2 \rvert.$$
 Bu, bir taksinin kare bloklardan oluşan bir şehirde kat ettiği uzaklıktır [@krause1975].
 
-::: proposition prop:hax-taxicab-sas (KAK bağımsızdır)
+::: proposition prop:hax-taxicab-sas (KAK bağımsızdır) {lean="none: the statement uses the taxicab plane, which this library has not defined yet"}
 Taksi düzlemi geliş ve sıralama aksiyomlarını ve C1'den C5'e kadar olan aksiyomları sağlar, ama KAK'ı sağlamaz.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Gelfand dönüşümü"
 source: content/N7-functional-analysis/11-banach-algebras/04-gelf-transform.md
-source_hash: "6664a290"
+source_hash: "6543d687"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:gelf-transform (Gelfand dönüşümü)
 $\hat{a} \colon \Delta(A) \to \mathbb{C}$, $\hat{a}(\varphi) = \varphi(a)$ fonksiyonuna $a \in A$'nın **Gelfand dönüşümü** (Gelfand transform) denir.
+:::
+
+::: lean def:gelf-transform
 :::
 
 $A = C(K)$ için, $\Delta(A)$'yı @prop:gelf-ck-characters ile $K$'yle özdeşleştirin. O zaman $\hat{f}(\delta_s) = f(s)$'dir, dolayısıyla $f$'nin dönüşümü $f$'nin kendisidir.
@@ -29,6 +32,9 @@ Madde 2 için, @lem:gelf-character-norm gereğince $\hat{a}(\varphi) = \varphi(a
 Madde 3, 2. maddeden ve @prop:gelf-radius önermesinden çıkar; madde 4 ise $z = 0$ için 2. maddedir.
 :::
 
+::: lean thm:gelf-transform
+:::
+
 Demek ki dönüşüm, "$a$ tersinir midir?" sorusunu "$\hat{a}$ sıfır oluyor mu?" sorusuna çevirir. Dönüşüm birebir olmak zorunda değildir. $\hat{a}$'nın normu $\lVert a \rVert$'dan küçük olabilir. Şimdi dönüşümü Kısım 11.2'nin cebirleri için hesaplıyoruz.
 
 ## Çemberin cebiri
@@ -41,6 +47,9 @@ $w \in \mathbb{T}$ için $\varphi_w(x) = \sum_{n \in \mathbb{Z}} x_n w^n$ dönü
 $|w| = 1$ için seri mutlak yakınsar ve Kısım 11.1'deki gruplama, $e^{i t}$ yerine $w$ ile, $\varphi_w(x * y) = \varphi_w(x) \varphi_w(y)$ verir. Demek ki $\varphi_w$ bir karakterdir. $\varphi$ bir karakter ve $w = \varphi(e_1)$ olsun. O zaman @lem:gelf-character-norm gereğince $|w| \le \lVert e_1 \rVert_1 = 1$ olur. Ayrıca $e_1 * e_{-1} = e_0$'dır, dolayısıyla $\varphi(e_{-1}) = 1/w$ ve $|1/w| \le 1$ olur. Buradan $|w| = 1$ ve her $n \in \mathbb{Z}$ için $\varphi(e_n) = w^n$ çıkar. Her $x \in \ell^1(\mathbb{Z})$, $\ell^1(\mathbb{Z})$ içinde yakınsayan $\sum_n x_n e_n$ toplamıdır ve $\varphi$ süreklidir. Demek ki $\varphi(x) = \sum_n x_n w^n = \varphi_w(x)$ olur.
 
 $\varphi_w(e_1) = w$ olduğundan $w \mapsto \varphi_w$ dönüşümü birebirdir. Zayıf-yıldız topolojisine göre süreklidir, çünkü her $w \mapsto \varphi_w(x)$, $\mathbb{T}$ üzerinde $w$ ve $1/w$'nin polinomlarının düzgün limitidir. Kompakt $\mathbb{T}$ uzayından $\Delta(\ell^1(\mathbb{Z}))$ Hausdorff uzayı üzerine sürekli birebir örten bir dönüşüm bir homeomorfizmadır (@thm:tcpt-homeomorphism).
+:::
+
+::: lean prop:gelf-l1-characters
 :::
 
 @fig:gelf-circle içindeki resim bir karakteri çemberin bir $w$ noktası olarak gösteriyor. $\varphi(e_n) = w^n$ değerleri öteki bütün değerleri belirler.
@@ -65,6 +74,9 @@ $\sum_n |c_n| < \infty$ olmak üzere $f(t) = \sum_n c_n e^{i n t}$ olsun ve her 
 
 ::: proof
 $x = (c_n) \in \ell^1(\mathbb{Z})$ olsun. @prop:gelf-l1-characters gereğince her karakter bir $t$ için $\varphi_{e^{i t}}$'dir ve $\hat{x}(\varphi_{e^{i t}}) = f(t) \ne 0$ olur. @thm:gelf-transform teoreminin 4. maddesi gereğince $x$'in $\ell^1(\mathbb{Z})$ içinde bir $y = (d_n)$ tersi vardır. $g(t) = \sum_n d_n e^{i n t}$ olsun. @eq:gelf-product gereğince $f g$, $x * y = e_0$'ın serisidir, dolayısıyla $f g = 1$ ve $g = 1/f$ olur.
+:::
+
+::: lean thm:gelf-wiener
 :::
 
 İspat, $1/f$'nin hiçbir katsayısı için kestirim yapmadı. Bütün iş Gelfand-Mazur teoreminde, Zorn lemmasında ve karakterlerin betimlenmesindedir.
@@ -137,6 +149,9 @@ $\ell^1(\mathbb{N})$ alt cebiri üzerinde daha çok karakter vardır, çünkü $
 Madde 1 için, seri $|w| \le 1$ iken mutlak yakınsar ve $\varphi_w$, @prop:gelf-l1-characters önermesindeki gibi çarpımsaldır. $\varphi$ bir karakter ve $w = \varphi(e_1)$ olsun. O zaman $|w| \le 1$ olur, $n \ge 0$ için $\varphi(e_n) = w^n$ olur ve süreklilik gereğince $\varphi = \varphi_w$ olur. Gerisi, $\mathbb{T}$ yerine $\overline{\mathbb{D}}$ ile, @prop:gelf-l1-characters önermesindeki gibidir.
 
 Madde 2 için, $w \in \overline{\mathbb{D}}$'deki bir değerlendirme bir karakterdir. $\varphi$ bir karakter olsun ve $u(z) = z$ fonksiyonu için $w = \varphi(u)$ olsun. O zaman $|w| \le \lVert u \rVert_\infty = 1$ ve her $p$ polinomu için $\varphi(p) = p(w)$ olur. Her $f \in \mathcal{A}(\mathbb{D})$, $p_k$ polinomlarının düzgün limitidir ve $\varphi$ süreklidir, dolayısıyla $\varphi(f) = \lim p_k(w) = f(w)$ olur. $u$'daki değer $w$ olduğundan dönüşüm birebirdir. $\mathcal{A}(\mathbb{D})$'ye kısıtlama zayıf-yıldız yakınsamayı koruduğundan, dönüşüm $K = \overline{\mathbb{D}}$ için @prop:wtop-dirac gereğince süreklidir. @thm:tcpt-homeomorphism teoremini uygulayın.
+:::
+
+::: lean prop:gelf-disc
 :::
 
 Demek ki $e_1$'in spektrumu $\ell^1(\mathbb{Z})$ içinde $\mathbb{T}$, $\ell^1(\mathbb{N})$ içinde $\overline{\mathbb{D}}$'dir. Genel olarak $x \in \ell^1(\mathbb{N})$ için dönüşüm, kapalı disk üzerindeki $\hat{x}(w) = \sum_n x_n w^n$ kuvvet serisidir. Görüntü kümesi, $x$'in $\ell^1(\mathbb{N})$ içindeki spektrumudur. $\ell^1(\mathbb{Z})$ içinde yalnızca çember üzerindeki değerler sayılır. @fig:gelf-disc içindeki resim, spektrumu bu biçimde değişen bir eleman gösteriyor.

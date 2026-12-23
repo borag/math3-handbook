@@ -1,7 +1,7 @@
 ---
 title: "Öz-eşlenik ve normal operatörler"
 source: content/N7-functional-analysis/08-spectrum/06-sptr-self-adjoint.md
-source_hash: "3778b82b"
+source_hash: "8080392d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\langle x, T x \rangle$'in birim vektörler üzerindeki değerleri, A2'de bir m
 ::: definition def:sptr-numerical-range (Sayısal değer kümesi)
 Şu kümeye, $T$ ile verilen **operatörün sayısal değer kümesi** (numerical range of the operator) denir:
 $$ W(T) = \{ \langle x, T x \rangle : x \in H, \ \lVert x \rVert = 1 \} . $$
+:::
+
+::: lean def:sptr-numerical-range
 :::
 
 Cauchy-Schwarz eşitsizliği gereğince $W(T)$, $\lVert T \rVert$ yarıçaplı kapalı diskin içindedir. Her $z$ özdeğeri $W(T)$'nin içindedir: birim bir $x$ özvektörü için $\langle x, T x \rangle = z$'dir. $T$ öz-eşlenik ise $\langle x, T x \rangle = \langle T x, x \rangle$ olur; bu, $\langle x, T x \rangle$'in karmaşık eşleniğidir. Demek ki $W(T)$ gerçektir.
@@ -56,6 +59,9 @@ $$ a = \inf \{ \langle x, T x \rangle : \lVert x \rVert = 1 \} , \qquad b = \sup
 O zaman $\sigma(T) \subseteq [a, b]$ olur ve $a$ da $b$ de $\sigma(T)$'nin içindedir. Özel olarak $\sigma(T)$ gerçektir.
 :::
 
+::: lean thm:sptr-self-adjoint
+:::
+
 İspatı, $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$ alt sınırıyla, @exr:sptr-self-adjoint verir.
 
 Simetrik bir $2 \times 2$ matris için $a$ ve $b$ sayıları iki özdeğerdir. @fig:sptr-self-adjoint içindeki resim, satırları $(2, 1)$ ve $(1, 0)$ olan matrisi gösteriyor. $x = (\cos\theta, \sin\theta)$ birim vektöründe şu geçerlidir:
@@ -78,6 +84,9 @@ $$ \langle x + y, T (x + y) \rangle - \langle x - y, T (x - y) \rangle = 2 \lang
 Paralelkenar yasası gereğince sol yanın modülü en çok $c (\lVert x + y \rVert^2 + \lVert x - y \rVert^2) = 4 c$'dir. $T x \ne 0$ ise $y = T x/\lVert T x \rVert$ alın. O zaman $\operatorname{Re} \langle y, T x \rangle = \lVert T x \rVert \le c$ olur. Demek ki $\lVert T \rVert \le c$'dir.
 :::
 
+::: lean prop:sptr-numerical-norm
+:::
+
 ## Normal operatörler
 
 Öz-eşlenik bir operatör normaldir; $U^* U = U U^* = I$ olan üniter bir operatör de normaldir. Normal bir operatörün, normal bir matrisle iki ortak özelliği vardır.
@@ -96,6 +105,9 @@ Madde 1 için $\lVert T x \rVert^2 = \langle T x, T x \rangle = \langle x, T^* T
 Madde 2 için $z - T$ birebir olsun. Madde 1 gereğince $\overline{z} - T^*$ birebirdir, dolayısıyla @prop:sptr-kernel-range gereğince $z - T$'nin görüntü kümesi yoğundur. Demek ki $z \notin \sigma_r(T)$ olur.
 
 Madde 3 için 1. maddeyi $T x$ vektörüne uygulayın: $\lVert T^2 x \rVert = \lVert T^* T x \rVert$ olur. Demek ki @thm:sptr-adjoint gereğince $\lVert T^2 \rVert = \lVert T^* T \rVert = \lVert T \rVert^2$ olur. $T$'nin her kuvveti normaldir, dolayısıyla tümevarımla $\lVert T^{2^k} \rVert = \lVert T \rVert^{2^k}$ olur. Gelfand formülü (@thm:sptr-gelfand), $n = 2^k$ kuvvetleri boyunca $r(T) = \lVert T \rVert$ verir.
+:::
+
+::: lean thm:sptr-normal-radius
 :::
 
 Öz-eşlenik $M$ operatörü için bu, $r(M) = \lVert M \rVert = 1$ verir. $V$ için bir test verir: $r(V) = 0 < 2/\pi = \lVert V \rVert$'dir, dolayısıyla $V$ normal değildir. $S^* S = I$ ve $S S^* \ne I$ olduğundan sağa kaydırma da normal değildir ve gerçekten de bir artık spektrumu vardır.

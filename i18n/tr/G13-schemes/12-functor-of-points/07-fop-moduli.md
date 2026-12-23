@@ -1,7 +1,7 @@
 ---
 title: "Funktör olarak aileler"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "1701cf62"
+source_hash: "1bd832c7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir doğru üzerinde $n$ noktanın bir ailesi nedir? İki nokta bir araya gelebilir, dolayısıyla kümeler yetmez. Derecesi $n$ olarak kalan kapalı alt şemaları alıyoruz. Bir $T$ şeması için $F_n(T)$, $\pi : Z \to T$ sonlu ve $\pi_\ast\mathcal{O}_Z$, rankı $n$ olan yerel serbest bir demet olacak biçimdeki $Z \subseteq \mathbb{A}^1_T$ kapalı alt şemalarının kümesi olsun. Bir taban değişimi bu koşulları korur, dolayısıyla $F_n$ bir funktördür.
 
-::: proposition prop:fop-points-on-line (Bir doğru üzerindeki noktalar polinomlardır)
+::: proposition prop:fop-points-on-line (Bir doğru üzerindeki noktalar polinomlardır) {lean="none: the proof is long and is left to a later pass"}
 Her $A$ halkası için $F_n(\operatorname{Spec} A)$'nın her elemanı, yalnız bir monik polinom için $\operatorname{Spec} A[x]/(f)$'dir; bu polinom şu biçimdedir:
 $$ f = x^n - c_1x^{n - 1} + c_2x^{n - 2} - \dots + (-1)^nc_n . $$ {#eq:fop-monic}
 Demek ki koordinatları $c_1, \dots, c_n$ olan $\mathbb{A}^n$, $F_n$'yi temsil eder.
@@ -40,7 +40,7 @@ $n = 2$ için, $s$ toplamı ve $p$ çarpımıyla $f = x^2 - sx + p$ yazarız. İ
 
 Aynı sorunun herhangi bir uzayın alt şemaları için de anlamı vardır.
 
-::: definition def:fop-hilbert (Hilbert funktörü)
+::: definition def:fop-hilbert (Hilbert funktörü) {lean="none: Mathlib has no Hilbert functor"}
 $X$ bir $S$-şeması olsun. $X$'in $S$ üzerindeki **Hilbert funktörü** (Hilbert functor), bir $T$ $S$-şemasını, $T$ üzerinde düz, has ve sonlu sunumlu olan $Z \subseteq X_T$ kapalı alt şemalarının kümesine, alt şemaların geri çekmesiyle birlikte, gönderir.
 :::
 
@@ -56,7 +56,7 @@ Bu, [@grothendieck1961b, Kısım 3] kaynağında ispatlanır ve [@fantechi2005] 
 
 $X_T$ üzerindeki doğru demetleri benzer bir örnek gibi görünür. Ama bu örnek @thm:fop-representable teoreminin ilk testini geçemez.
 
-::: proposition prop:fop-pic (Doğru demetlerinin funktörü bir demet değildir)
+::: proposition prop:fop-pic (Doğru demetlerinin funktörü bir demet değildir) {lean="none: the statement uses the Picard group of a scheme, which Mathlib does not have"}
 $X$, bir $k$ cismi üzerinde boş olmayan bir şema olsun. $k$-şemaları üzerindeki $T \mapsto \operatorname{Pic}(X_T)$ funktörü bir Zariski demeti değildir. Demek ki onu hiçbir şema temsil etmez.
 :::
 

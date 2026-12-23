@@ -1,7 +1,7 @@
 ---
 title: Norm ve uzaklık
 source: content/N2-multivariable-calculus/01-rn/02-rn-norm.md
-source_hash: "154ec733"
+source_hash: "fa8c4907"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $(4, 6)$ noktası, düzlemdeki $(1, 2)$ noktasından ne kadar uzaktadır? Aralar
 ::: definition def:euclidean-norm (Öklid normu)
 $\mathbb{R}^n$ içindeki bir $\mathbf{x}$ vektörünün **Öklid normu** (Euclidean norm) şu sayıdır:
 $$ \lVert \mathbf{x} \rVert = \sqrt{\mathbf{x} \cdot \mathbf{x}} = \sqrt{x_1^2 + x_2^2 + \dots + x_n^2} . $$
+:::
+
+::: lean def:euclidean-norm
 :::
 
 Bu, A1'deki uzunluğun (@def:length) ikinci bir adıdır. Norm sözcüğünü kullanırız, çünkü @sec:rn-other-norms başka normlarla karşılaşır ve Öklid normu iç çarpımdan gelen normdur. $n = 1$ için bu, $\sqrt{x^2} = |x|$ olur, yani N1'deki mutlak değer. @prop:length-rules gereğince, $\lVert \mathbf{x} \rVert \ge 0$ olur ve eşitlik yalnızca $\mathbf{x} = \mathbf{0}$ için geçerlidir. Her $c$ sayısı için de $\lVert c\mathbf{x} \rVert = |c| \, \lVert \mathbf{x} \rVert$ olur.
@@ -56,6 +59,9 @@ $\mathbb{R}^n$ içindeki iki $\mathbf{x}$ ve $\mathbf{y}$ noktası arasındaki *
 $$ d(\mathbf{x}, \mathbf{y}) = \lVert \mathbf{x} - \mathbf{y} \rVert = \sqrt{(x_1 - y_1)^2 + \dots + (x_n - y_n)^2} . $$
 :::
 
+::: lean def:distance-rn
+:::
+
 $n = 1$ için bu, $|x - y|$ olur, yani N1'deki uzaklık. $\mathbb{R}^4$ içindeki $(1, 2, 3, 4)$ ve $(2, 0, 3, 6)$ noktaları için uzaklık $\sqrt{1 + 4 + 0 + 4} = 3$'tür.
 
 ::: proposition prop:rn-distance-rules (Uzaklığın kuralları)
@@ -68,6 +74,9 @@ $\mathbb{R}^n$ içindeki her $\mathbf{x}$, $\mathbf{y}$ ve $\mathbf{z}$ noktası
 
 ::: proof
 Madde 1 ve 2, $\lVert -\mathbf{v} \rVert = \lVert \mathbf{v} \rVert$ eşitliğiyle birlikte normun kurallarından çıkar. Madde 3 için üçgen eşitsizliğini $\mathbf{x} - \mathbf{z} = (\mathbf{x} - \mathbf{y}) + (\mathbf{y} - \mathbf{z})$ üzerine uygulayın.
+:::
+
+::: lean prop:rn-distance-rules
 :::
 
 Madde 3'e de üçgen eşitsizliği denir: $\mathbf{y}$ üzerinden yapılan bir dolambaç hiçbir zaman doğrudan yoldan kısa değildir. @prop:rn-distance-rules içindeki üç özelliği taşıyan, nokta çiftleri üzerinde tanımlı bir fonksiyona [metrik]{.idx} denir. Sonraki ciltler metriği olan uzayları inceler ve Bölüm 2'nin büyük kısmı bunların her birinde geçerlidir.

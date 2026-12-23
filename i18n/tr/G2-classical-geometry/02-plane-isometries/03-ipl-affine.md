@@ -1,7 +1,7 @@
 ---
 title: İzometrilerin afin dönüşümler olarak ifadesi
 source: content/G2-classical-geometry/02-plane-isometries/03-ipl-affine.md
-source_hash: "0bed10b9"
+source_hash: "f7291f18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Bir ortogonal $A$ matrisinin ilk sütunu bir $(\cos\theta, \sin\theta)$ birim ve
 $$(A, b)(A', b') = (AA', Ab' + b).$$
 Bu, A3'teki [[semidirect-product|yarı direkt çarpımın]] kuralıdır.
 
-::: proposition prop:ipl-semidirect (Yarı direkt çarpım olarak E(2))
+::: proposition prop:ipl-semidirect (Yarı direkt çarpım olarak E(2)) {lean="none: this library has not stated it yet"}
 Ötelemeler, $E(2)$'nin $\mathbb{R}^2$'ye izomorf bir $T$ normal alt grubunu oluşturur. $O$'yu sabit bırakan izometriler, $O(2)$'ye izomorf bir alt grup oluşturur. $E(2)$ grubu, $A$'nın $\mathbb{R}^2$ üzerinde $\mathbf{v} \mapsto A\mathbf{v}$ ile etki ettiği $\mathbb{R}^2 \rtimes O(2)$ yarı direkt çarpımıdır.
 :::
 
@@ -61,7 +61,7 @@ $\det A = 1$ ise $x \mapsto Ax + b$ izometrisine **yön koruyan izometri** (dire
 
 Öteleme ve dönme yön koruyandır. Yansıma yön değiştirendir: @prop:ipl-reflection-facts ispatında doğrusal kısmı, determinantı $-1$ olan $I - 2\mathbf{n}\mathbf{n}^{\mathsf{T}}$ Householder matrisidir. Yön koruyan bir izometri her üçgenin yönünü korur, yön değiştiren bir izometri ise @fig:ipl-opening içindeki resimde olduğu gibi onu ters çevirir.
 
-::: corollary cor:ipl-orientation (Yansımaları saymak)
+::: corollary cor:ipl-orientation (Yansımaları saymak) {lean="none: this library has not stated it yet"}
 $k$ yansımanın çarpımı, $k$ çift ise yön koruyan, $k$ tek ise yön değiştirendir. Dolayısıyla hiçbir izometri hem çift sayıda hem de tek sayıda yansımanın çarpımı olamaz.
 :::
 

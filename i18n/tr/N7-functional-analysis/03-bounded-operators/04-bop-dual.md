@@ -1,7 +1,7 @@
 ---
 title: "Dual uzaylar"
 source: content/N7-functional-analysis/03-bounded-operators/04-bop-dual.md
-source_hash: "5df14193"
+source_hash: "c7be0cc6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $X$ bir normlu uzay olsun. $X$ üzerindeki sınırlı doğrusal fonksiyonellerin
 $$ \lVert f \rVert = \sup \{ |f(x)| : x \in X, \ \lVert x \rVert \le 1 \} . $$
 :::
 
+::: lean def:bop-dual
+:::
+
 Sonlu boyutta her doğrusal fonksiyonel sınırlıdır, dolayısıyla $X^*$, A2'deki dual uzayın bir normla donatılmış hâlidir. Sonsuz boyutta iki uzay farklıdır. Sup normlu $c_{00}$ üzerinde $f(x) = \sum_k k \, x_k$ fonksiyoneli doğrusaldır, çünkü her toplam sonludur. Sınırlı değildir, çünkü $\lVert e_k \rVert_\infty = 1$ iken $f(e_k) = k$'dir. Bir Hamel tabanı, sonsuz boyutlu her normlu uzay üzerinde böyle bir fonksiyonel verir (@exr:bop-unbounded-functional).
 
 ::: proposition prop:bop-dual-complete (Dual tamdır)
@@ -21,6 +24,9 @@ Her $X$ normlu uzayı için, fonksiyonelin normuyla birlikte $X^*$ duali bir Ban
 
 ::: proof
 $\mathbb{R}$ uzayı tamdır, dolayısıyla bu, $Y = \mathbb{R}$ ile @thm:bop-complete teoreminin 1. maddesidir.
+:::
+
+::: lean prop:bop-dual-complete
 :::
 
 $X$ uzayı tam olmak zorunda değildir. Örneğin sup normlu $c_{00}$ tam değildir, ama duali bir Banach uzayıdır. Aşağıda bu dualin $\ell^1$ olduğunu buluyoruz.
@@ -55,6 +61,9 @@ $b \in \ell^\infty$ ve $x \in \ell^1$ için $|\varphi_b(x)| \le \sum_k |b_k| |x_
 $\varphi \in (\ell^1)^*$ ve $b_k = \varphi(e_k)$ olsun. O zaman $|b_k| \le \lVert \varphi \rVert$, dolayısıyla $b \in \ell^\infty$ olur. $\varphi$ ve $\varphi_b$ fonksiyonelleri her $e_k$'de, dolayısıyla $c_{00}$ üzerinde çakışır. Toplanabilir bir serinin kuyrukları $0$'a yakınsadığından $c_{00}$ uzayı $\ell^1$ içinde yoğundur. Yoğun bir kümede çakışan iki sınırlı fonksiyonel her yerde çakışır, dolayısıyla $\varphi = \varphi_b$ olur.
 :::
 
+::: lean thm:bop-dual-ell1
+:::
+
 ::: theorem thm:bop-dual-ellp ($\ell^p$ uzayının duali)
 $1 < p < \infty$ olsun ve $q$, $1/p + 1/q = 1$ eşitliğini sağlasın. $b \mapsto \varphi_b$ dönüşümü, $\ell^q$'dan $(\ell^p)^*$ üzerine doğrusal birebir örten bir dönüşümdür ve $\lVert \varphi_b \rVert = \lVert b \rVert_q$ olur.
 :::
@@ -67,6 +76,9 @@ $$ \varphi(x) = \sum_{k \le N} |b_k|^q = s_N , \qquad \lVert x \rVert_p = \Big( 
 $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ sınırı $s_N \le \lVert \varphi \rVert s_N^{1/p}$ verir. $s_N > 0$ ise $s_N^{1/p}$ ile bölerek $s_N^{1/q} \le \lVert \varphi \rVert$ elde edin. $N \to \infty$ alın: $b \in \ell^q$ ve $\lVert b \rVert_q \le \lVert \varphi \rVert$ olur. @thm:bop-dual-ell1 teoreminin ispatındaki gibi $\varphi$ ve $\varphi_b$, $p < \infty$ için $\ell^p$ içinde yoğun olan $c_{00}$ üzerinde çakışır. Demek ki $\varphi = \varphi_b$ olur.
 
 Herhangi bir $b \in \ell^q$ ile $\varphi = \varphi_b$ için bu $\lVert b \rVert_q \le \lVert \varphi_b \rVert$ verir. İlk paragrafla birlikte $\lVert \varphi_b \rVert = \lVert b \rVert_q$ olur, dolayısıyla dönüşüm birebirdir.
+:::
+
+::: lean thm:bop-dual-ellp
 :::
 
 İspattaki $x$ test vektörü, Hölder eşitsizliğinin eşitlik durumudur. $p = 2$ için bu, $b$'nin kendisidir ve teorem $\ell^2$ üzerindeki her fonksiyonelin $x \mapsto \langle x, b \rangle$ olduğunu söyler. Bu, $\ell^2$ için Riesz-Fréchet teoremidir (@thm:hilb-riesz-frechet) ve N6 onu $L^2(\mu)$ için ispatladı (@prop:lsp-l2-functional).

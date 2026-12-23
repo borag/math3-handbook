@@ -1,7 +1,7 @@
 ---
 title: "Mars'tan resimler"
 source: content/D5-coding-theory/09-reed-muller/01-rmc-opening.md
-source_hash: "b9c2e22b"
+source_hash: "f5f528d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ c(x) = \sum_{S} a_S x_S \quad \text{şu değerlerin her biri için: } x \in \
 $b \in \mathbb{F}_2^m$ olsun. $\prod_{i=1}^{m} (x_i + b_i + 1)$ çarpımı $x = b$'de 1, öteki her noktada 0'dır. Çarpımı açın: $x_S$ tek terimlilerinin bir toplamıdır. Her $c$, bu çarpımların $c(b) = 1$ olan $b$ noktaları üzerinden toplamıdır, dolayısıyla her $c$ @eq:rmc-polynomial biçimindedir.
 
 $2^m$ tane $S$ kümesi vardır, dolayısıyla katsayılar için $2^{2^m}$ seçim vardır. Fonksiyonların sayısı da $2^{2^m}$'dir. Her fonksiyon en az bir seçimden gelir, dolayısıyla tek bir seçimden gelir.
+:::
+
+::: lean prop:rmc-polynomials
 :::
 
 @eq:rmc-polynomial eşitliğinin sağ tarafı, her değişkende derecesi en çok 1 olan, [[multivariate-polynomial-ring|$m$ değişkenli bir polinomdur]]. Bu bölümde böyle bir polinoma indirgenmiş deriz. Demek ki uzunluğu $2^m$ olan bir kelimenin bir derecesi vardır; bu, indirgenmiş polinomunun derecesidir. Örneğin $00011110$ kelimesi $x_3 + x_1 x_2$'dir ve derecesi 2'dir.

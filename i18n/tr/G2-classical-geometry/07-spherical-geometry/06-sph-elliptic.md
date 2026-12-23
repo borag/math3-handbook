@@ -1,7 +1,7 @@
 ---
 title: Eliptik düzlem
 source: content/G2-classical-geometry/07-spherical-geometry/06-sph-elliptic.md
-source_hash: "367600e9"
+source_hash: "5c27f368"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Noktaları $S^2$'nin antipodal noktalarının $\{ x, -x \}$ çiftleri olan geome
 
 Uzaklık, $d(x, y)$ ile $d(x, -y)$ değerlerinden küçüğüdür, bu yüzden $[0, \pi/2]$ aralığındadır ve $x$ ile $y$'nin kendi çiftlerinden nasıl seçildiğine bağlı değildir. Her çift $0$'dan geçen bir doğru gerer, bu yüzden eliptik düzlem $\mathbb{R}^3$ içinde $0$'dan geçen doğruların kümesidir ve doğruları $0$'dan geçen düzlemlerdir. @fig:sph-elliptic içindeki resim iki model gösterir. Bölüm 8 bu kümeyi, uzaklık olmadan, gerçek projektif düzlem olarak inceler.
 
-::: proposition prop:sph-elliptic-lines (Eliptik düzlemin doğruları)
+::: proposition prop:sph-elliptic-lines (Eliptik düzlemin doğruları) {lean="none: this library has not stated it yet"}
 1. Eliptik düzlemin birbirinden farklı iki noktası tek bir doğru üzerindedir.
 2. Eliptik düzlemin birbirinden farklı iki doğrusu tek bir noktada kesişir.
 3. Eliptik düzlem, paralel doğruları olmayan bir geliş geometrisidir.

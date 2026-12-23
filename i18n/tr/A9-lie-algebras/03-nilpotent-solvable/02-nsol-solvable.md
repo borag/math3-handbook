@@ -1,7 +1,7 @@
 ---
 title: "Çözülebilir Lie cebirleri"
 source: content/A9-lie-algebras/03-nilpotent-solvable/02-nsol-solvable.md
-source_hash: "25a13539"
+source_hash: "1ee979e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $L$ Lie cebirinin $A$ ve $B$ alt uzayları için $[A, B]$, $a \in A$ ve $b \
 $L$ bir Lie cebiri olsun. $L^{(0)} = L$ ve $i \ge 0$ için $L^{(i+1)} = [L^{(i)}, L^{(i)}]$ alın. $L = L^{(0)} \supseteq L^{(1)} \supseteq L^{(2)} \supseteq \dots$ zincirine, $L$ için, **Lie cebirinin türetilmiş serisi** (derived series of a Lie algebra) denir.
 :::
 
+::: lean def:nsol-derived-series
+:::
+
 Yukarıdaki gözlem ve $i$ üzerinden tümevarım gereğince her $L^{(i)}$, $L$'nin bir idealidir. Zincir aşağı iner, çünkü $L^{(1)} \subseteq L$'dir ve $L^{(i)} \subseteq L^{(i-1)}$ ise $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$ olur. Ayrıca, $j$ üzerinden tümevarımla, bütün $i$ ve $j$ için $(L^{(i)})^{(j)} = L^{(i + j)}$ olur. Bu seri, bir grubun A3'teki türetilmiş serisini kopyalar (@def:solv-derived-series). @fig:nsol-derived-b3 içindeki resim, $\mathfrak{b}_3$'ün @ex:nsol-b3-derived örneğindeki serisini, her terimi oluşturan parantezlerle birlikte gösterir.
 
 ::: figure fig:nsol-derived-b3 {fig=a9-nsol-derived-b3 width=0.9}
@@ -20,6 +23,9 @@ $\mathfrak{b}_3$'ün boyutları $6$, $3$, $1$ ve $0$ olan türetilmiş serisi. H
 
 ::: definition def:nsol-solvable (Çözülebilir Lie cebiri)
 Bir $L$ Lie cebirine, bir $n \ge 0$ için $L^{(n)} = 0$ ise **çözülebilir Lie cebiri** (solvable Lie algebra) denir.
+:::
+
+::: lean def:nsol-solvable
 :::
 
 A3'te bir grup, çarpanları değişmeli olan bir subnormal serisi varsa çözülebilirdir (@def:solv-solvable) ve @prop:solv-derived-criterion bunu türetilmiş seriye bağlar. Aynısı burada da geçerlidir: $L$ ancak ve ancak, her biri bir öncekinin ideali olan ve $[L_i, L_i] \subseteq L_{i+1}$ koşulunu sağlayan bir $L = L_0 \supseteq \dots \supseteq L_n = 0$ alt cebirler zinciri varsa çözülebilirdir. Gerçekten, tümevarımla $L^{(i)} \subseteq L_i$ olur ve türetilmiş seri böyle bir zincirdir.
@@ -77,6 +83,9 @@ $L$ bir Lie cebiri olsun.
 4. $I + J$ toplamı bir idealdir, çünkü $[x, a + b] = [x, a] + [x, b]$'dir. Bölüm 1'deki izomorfizma teoremleri gereğince $(I + J)/J$, $I/(I \cap J)$'ye izomorftur ve bu, 2. madde gereğince çözülebilirdir. Ayrıca $J$, $I + J$'nin çözülebilir bir idealidir. Demek ki 3. madde gereğince $I + J$ çözülebilirdir.
 :::
 
+::: lean prop:nsol-solvable-closed
+:::
+
 ::: pitfall
 4\. madde idealler ister. $\mathfrak{sl}_2$'de $k e$ ve $k f$ doğruları değişmeli alt cebirlerdir, dolayısıyla ikisi de çözülebilirdir. Ama $e$ ve $f$'yi içeren bir alt cebir $h = [e, f]$'yi de içerir, dolayısıyla iki doğruyu da içeren en küçük alt cebir $\mathfrak{sl}_2$'dir ve bu, çözülebilir değildir.
 :::
@@ -89,8 +98,14 @@ $L$ sonlu boyutlu bir Lie cebiri olsun. O zaman $L$'nin, $L$'nin her çözülebi
 $0$ ideali çözülebilirdir, dolayısıyla çözülebilir idealler vardır. $L$ sonlu boyutlu olduğundan boyutu en büyük olan bir çözülebilir $R$ ideali seçebiliriz. $S$ herhangi bir çözülebilir ideal olsun. @prop:nsol-solvable-closed önermesinin 4. maddesi gereğince $R + S$ çözülebilir bir idealdir. $R$'yi içerir ve boyutu en çok $\dim R$'dir, dolayısıyla $R + S = R$ ve $S \subseteq R$ olur. $R'$ aynı özelliği taşıyorsa $R \subseteq R'$ ve $R' \subseteq R$ olur.
 :::
 
+::: lean prop:nsol-radical
+:::
+
 ::: definition def:nsol-radical (Bir Lie cebirinin radikali)
 @prop:nsol-radical önermesindeki ideale, $L$ için, **Lie cebirinin radikali** (radical of a Lie algebra) denir ve bu ideal $\operatorname{Rad} L$ ile gösterilir.
+:::
+
+::: lean def:nsol-radical
 :::
 
 $L$ çözülebilirse, $\mathfrak{b}_n$'de olduğu gibi, $\operatorname{Rad} L = L$'dir. $k$'nin karakteristiği $2$'den farklı olsun. Bölüm 1, $\mathfrak{sl}_2$'nin ideallerinin yalnızca $0$ ve $\mathfrak{sl}_2$ olduğunu gösterir. İkincisi çözülebilir değildir, dolayısıyla $\operatorname{Rad} \mathfrak{sl}_2 = 0$'dır.

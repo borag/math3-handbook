@@ -2,7 +2,7 @@
 title: "Jacobi ölçütü"
 label: sec:rlr-jacobian
 source: content/A7-commutative-algebra/11-regular-local-rings/07-rlr-jacobian.md
-source_hash: "8c2c1b55"
+source_hash: "17d8a2e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ f = f(a) + \sum_{j=1}^n \frac{\partial f}{\partial x_j}(a)\, y_j + (\text{der
 Bu, sabitler ve $x_j$'ler için geçerlidir. $f$ ve $g$ için geçerliyse $f + g$ için ve çarpım kuralı gereğince $fg$ için de geçerlidir. Demek ki bütün polinomlar için geçerlidir. $x_j$'den $y_j$'ye değişken değiştirme $a$'yı orijine taşır ve $f_i$'nin doğrusal kısmı $J(a)$'nın $i$ satırıdır. Şimdi @lem:rlr-linear uygulayın.
 :::
 
+::: lean lem:rlr-rank
+:::
+
 Lemma her ideale izin verir, ama koordinatları $k$ içinde olan bir noktaya ihtiyaç duyar. Karşılaştırmanın bir tarafını betimler. Öbür taraf $A$'nın boyutudur.
 
 ## Ölçüt
@@ -38,6 +41,9 @@ olur ve $X$, $a$'da ancak ve ancak $\operatorname{rank} J(a) = n - d$ ise düzen
 
 ::: proof
 $A$, $X$'in $a$'daki yerel halkası olsun. $I(X)$ ideali asaldır (@prop:nlst-varieties), dolayısıyla $k[X]$ bir afin bölgedir. @thm:nlst-dimension gereğince $k[X]$ içindeki asalların her maksimal zincirinin uzunluğu $d$'dir. $\mathfrak{m}_a$'da biten ve inceltilemeyen bir zincir maksimaldir, çünkü $0$'da başlar ve $\mathfrak{m}_a$ bir maksimal idealdir. Demek ki $\dim A = d$ olur. @lem:rlr-rank gereğince $\operatorname{edim} A = n - \operatorname{rank} J(a)$'dır. Şimdi $d \le \operatorname{edim} A$ birinci iddiadır ve eşitlik düzenliliktir.
+:::
+
+::: lean thm:rlr-jacobian
 :::
 
 Buna **Jacobi ölçütü** (Jacobian criterion) denir. $f_i$'ler üzerindeki varsayım kaldırılamaz: $I(X)$ idealinin tamamını üretmeleri gerekir ve sıfır kümesi $X$ olan polinomlar yetmez. $k^1$ içinde $x^2 = 0$ denkleminin sıfır kümesi, boyutu $0$ olan $X = \{0\}$'dır. $2x$ türevi $0$'da sıfırdır, dolayısıyla rank $n - d = 1$ değil, $0$'dır. Ama $I(X) = (x)$'tir ve $x$'in türevi $1$'dir. $x^2$ denklemi, düzenli olmayan $k[x]/(x^2)$ halkasını betimler. Sıfır kümesi $X$ olan $f_i$ polinomlarının $a$'daki rankı $n - d$ ise $X$ yine de $a$'da düzenlidir. Onları $I(X)$'in üreteçlerine eklemek rankı düşürmez. Yalnızca karşıtı geçersizdir.
@@ -89,6 +95,9 @@ $X \subseteq k^n$, @thm:rlr-jacobian teoremindeki gibi olsun. $X$'in tekil oldu�
 
 ::: proof
 @thm:rlr-jacobian gereğince $X$, $a$'da ancak ve ancak $\operatorname{rank} J(a) < n - d$ ise tekildir. Satır rankı ile sütun rankı çakıştığından (A1, @thm:row-rank-column-rank), bir cisim üzerindeki bir matrisin rankı ancak ve ancak uygun seçilen $r$ satırı ile $r$ sütunu tersinir bir matris oluşturuyorsa en az $r$'dir. Demek ki koşul, büyüklüğü $n - d$ olan bütün minörlerin $a$'da sıfır olduğunu söyler. $X = k^n$ için $n - d$ sayısı $0$'dır. Boş minör $1$'dir, dolayısıyla tekil nokta yoktur.
+:::
+
+::: lean cor:rlr-singular-locus
 :::
 
 ::: example ex:rlr-umbrella (Tekil noktalardan oluşan bir doğru)

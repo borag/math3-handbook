@@ -1,7 +1,7 @@
 ---
 title: "Weyl'in eşit dağılım teoremi"
 source: content/N8-fourier-analysis/04-series-at-work/04-fwrk-weyl.md
-source_hash: "bdb2468d"
+source_hash: "0b44c86a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bu kısım, Kısım 4.1'deki sayımları bir teoreme dönüştürür. Araç, bir
 ::: definition def:fwrk-uniform-distribution (1 modülünde düzgün dağılım)
 Gerçek sayılardan oluşan bir $x_1, x_2, \dots$ dizisi, bütün $0 \le a < b \le 1$ için şu koşulu sağlıyorsa $1$ modülünde düzgün dağılımlıdır:
 $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \rfloor \in [a, b) \} = b - a . $$
+:::
+
+::: lean def:fwrk-uniform-distribution
 :::
 
 Her aralık, terimlerden uzunluğunun öngördüğü payı alır.

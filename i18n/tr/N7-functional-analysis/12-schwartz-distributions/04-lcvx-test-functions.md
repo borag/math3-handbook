@@ -1,7 +1,7 @@
 ---
 title: "Test fonksiyonları"
 source: content/N7-functional-analysis/12-schwartz-distributions/04-lcvx-test-functions.md
-source_hash: "bda67007"
+source_hash: "77862952"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Madde 1. $P_0 = 1$ ve $P_{k+1}(s) = s^2 \big( P_k(s) - P_k'(s) \big)$ olsun. $s 
 2\. madde, zincir kuralından ve $h(t) > 0$ olmasının ancak ve ancak $t > 0$ ise geçerli olmasından çıkar.
 :::
 
+::: lean prop:lcvx-bump
+:::
+
 $\mathbb{R}$ üzerinde, $|x| < 1$ için $\psi(x) = e^{-1/(1 - x^2)}$'dir. $0$'ın yakınında $\psi(x) = e^{-1} e^{-x^2 - x^4 - \cdots}$, dolayısıyla $\psi'(0) = 0$ ve $\psi''(0) = -2/e$ olur. @fig:lcvx-bump içindeki resim $\psi$'yi ve ilk iki türevini gösteriyor.
 
 ::: figure fig:lcvx-bump {fig=n7-lcvx-bump width=0.95}
@@ -41,6 +44,9 @@ $\Omega$ üzerinde sürekli bir $f$ fonksiyonunun $\operatorname{supp} f$ deste�
 $\Omega$ üzerinde bir **kompakt destekli pürüzsüz fonksiyon** (smooth function with compact support), desteği $\Omega$'nın kompakt bir alt kümesi olan bir $\varphi \in C^\infty(\Omega)$ fonksiyonudur. Bu fonksiyonlar $C_c^\infty(\Omega)$ uzayını oluşturur. Kompakt bir $K \subseteq \Omega$ kümesi için $\mathcal{D}_K$, $\operatorname{supp} \varphi \subseteq K$ olan $\varphi$'lerin, şu normlarla alınan alt uzayıdır:
 $$ p_m(\varphi) = \max_{|\alpha| \le m} \sup_{x \in \Omega} |\partial^\alpha \varphi(x)| \qquad (m = 0, 1, 2, \ldots) . $$ {#eq:lcvx-pm}
 $\mathcal{D}(\Omega)$ **test fonksiyonları uzayı** (space of test functions), aşağıdaki yakınsamayla $C_c^\infty(\Omega)$'dır. Her $j$ için $\operatorname{supp} \varphi_j \subseteq K$ olan ortak bir kompakt $K \subseteq \Omega$ kümesi varsa ve her $\alpha$ çoklu indisi için düzgün olarak $\partial^\alpha \varphi_j \to \partial^\alpha \varphi$ ise, bir dizi için $\mathcal{D}(\Omega)$'da $\varphi_j \to \varphi$ olur.
+:::
+
+::: lean def:lcvx-test-function
 :::
 
 Demek ki $\mathcal{D}(\Omega)$'da $\varphi_j \to \varphi$ olması, ancak ve ancak bütün $\varphi_j$'ler ve $\varphi$ aynı $\mathcal{D}_K$'nin içindeyse ve onun topolojisinde yakınsama varsa geçerlidir. Her $\mathcal{D}_K$ bir Fréchet uzayıdır; bunun ispatı, kısmi türevlerle, @exr:lcvx-smooth-complete alıştırmasının ispatıdır.
@@ -73,6 +79,9 @@ $$ |\varphi * \rho_\varepsilon(x) - \varphi(x)| \le \int |\varphi(x - y) - \varp
 ve $\varphi$ düzgün sürekli olduğundan sağ taraf $0$'a yakınsar. Pürüzsüz bir $\varphi$ için $\int \varphi(x - y) \, \rho_\varepsilon(y) \, dy$'nin türevini almak, düzgün olarak $\partial^\alpha (\varphi * \rho_\varepsilon) = (\partial^\alpha \varphi) * \rho_\varepsilon \to \partial^\alpha \varphi$ verir. $\varepsilon \le 1$ için bütün destekler $(\operatorname{supp} \varphi)_1$ içindedir.
 
 Madde 3. N6, $\Omega = \mathbb{R}^n$ için yoğunluğu @thm:lsp-dense ile ispatladı. Genel bir $\Omega$ için $K_j$, $|x| \le j$ olan ve $\mathbb{R}^n \setminus \Omega$'ya uzaklığı en az $1/j$ olan $x \in \Omega$'ların kümesi olsun; $\Omega = \mathbb{R}^n$ için $K_j$, $|x| \le j$ yuvarıdır. $K_j$'ler kompakttır, artar ve birleşimleri $\Omega$'dır. $f \in L^p(\Omega)$ ve $\eta > 0$ olsun. Baskın yakınsaklık gereğince, bir $j$ için $g = f \mathbf{1}_{K_j}$ fonksiyonu $\lVert f - g \rVert_p < \eta$ eşitsizliğini sağlar. 1\. madde ve @prop:lsp-mollify gereğince, küçük $\varepsilon < 1/(2 j)$ için $g * \rho_\varepsilon$ fonksiyonu pürüzsüzdür, desteği $(K_j)_\varepsilon \subseteq \Omega$ içindedir ve $\lVert g * \rho_\varepsilon - g \rVert_p < \eta$ olur. $K \subseteq \Omega$ kompakt desteği olan sürekli bir $\varphi$ için, $\varepsilon$'u $K$'nin $\mathbb{R}^n \setminus \Omega$'ya uzaklığının yarısından küçük alın ($\Omega = \mathbb{R}^n$ ise herhangi bir $\varepsilon$) ve 2. maddeyi kullanın.
+:::
+
+::: lean thm:lcvx-mollifier-density
 :::
 
 @fig:lcvx-mollifier içindeki resim 1. maddeyi üç sıçraması olan bir basamak fonksiyonu için gösteriyor. Her yumuşatılmış fonksiyon, basamak fonksiyonundan yalnızca sıçramalara uzaklığın en çok $\varepsilon$ olduğu yerlerde farklıdır.

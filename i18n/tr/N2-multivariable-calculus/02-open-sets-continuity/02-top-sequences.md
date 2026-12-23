@@ -1,7 +1,7 @@
 ---
 title: $\mathbb{R}^n$ içinde diziler
 source: content/N2-multivariable-calculus/02-open-sets-continuity/02-top-sequences.md
-source_hash: "a41df1da"
+source_hash: "57bc7323"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{R}^n$ içindeki noktalardan oluşan bir $(\mathbf{x}_k)$ dizisi, her $k
 
 ::: definition def:top-sequence-limit ($\mathbb{R}^n$ içinde bir dizinin limiti)
 Her $\varepsilon > 0$ için, her $k \ge N$ için $\lVert \mathbf{x}_k - \mathbf{a} \rVert < \varepsilon$ olacak biçimde bir $N$ varsa $\mathbb{R}^n$ içindeki noktalardan oluşan $(\mathbf{x}_k)$ dizisi $\mathbf{a} \in \mathbb{R}^n$ noktasına yakınsar ve $\mathbf{x}_k \to \mathbf{a}$ yazarız.
+:::
+
+::: lean def:top-sequence-limit
 :::
 
 Sözle söylersek, $\lVert \mathbf{x}_k - \mathbf{a} \rVert$ uzaklığı 0'a yakınsar ve noktalar bir yerden itibaren her $B(\mathbf{a}, \varepsilon)$ yuvarının içindedir. N1'deki ispat (@thm:limit-unique) limitin tek olduğunu gösterir: $\mathbf{a}$ ve $\mathbf{b}$ iki limitse $\lVert \mathbf{a} - \mathbf{b} \rVert \le \lVert \mathbf{a} - \mathbf{x}_k \rVert + \lVert \mathbf{x}_k - \mathbf{b} \rVert \to 0$ olur. @thm:norms-equivalent gereğince maksimum normu ya da 1-normu aynı yakınsak dizileri ve aynı limitleri verir.
@@ -49,6 +52,9 @@ $A \subseteq \mathbb{R}^n$ olsun.
 2. Madde 1 gereğince $A$'nın noktalarından oluşan yakınsak dizilerin limitleri tam olarak $\overline{A}$'nın noktalarıdır. Bunların hepsi ancak ve ancak $\overline{A} \subseteq A$, yani $A = \overline{A}$ ise $A$ içindedir. @prop:top-interior-closure gereğince bu, $A$'nın kapalı olması demektir.
 :::
 
+::: lean prop:top-closed-sequences
+:::
+
 Örneğin $\{\mathbf{x} : \lVert \mathbf{x} \rVert = 1\}$ birim küresi kapalıdır. $\lVert \mathbf{x}_k \rVert = 1$ ve $\mathbf{x}_k \to \mathbf{a}$ ise ters üçgen eşitsizliği (@exr:rn-reverse-triangle) gereğince $\lVert \mathbf{x}_k \rVert \to \lVert \mathbf{a} \rVert$ olur, dolayısıyla $\lVert \mathbf{a} \rVert = 1$ bulunur. Aynı biçimde her $\{\mathbf{x} : \mathbf{a} \cdot \mathbf{x} = b\}$ kümesi kapalıdır, yani hiperdüzlemler kapalıdır. $\{(x, y) : 0 < x \le 1\}$ kümesi kapalı değildir: $(1/k, 0)$ noktaları bu kümededir, limitleri $(0, 0)$ ise kümede değildir.
 
 ## Cauchy dizileri
@@ -61,6 +67,9 @@ $\mathbb{R}^n$ içindeki her Cauchy dizisi yakınsar.
 
 ::: proof
 @eq:rn-coordinate-bound gereğince $|x_{k,i} - x_{l,i}| \le \lVert \mathbf{x}_k - \mathbf{x}_l \rVert$ olur, dolayısıyla her $(x_{k,i})_k$ koordinat dizisi sayılardan oluşan bir Cauchy dizisidir. N1'deki Cauchy ölçütü (@thm:cauchy-criterion) gereğince bu dizi bir $a_i$ sayısına yakınsar. @prop:coordinatewise-convergence gereğince $\mathbf{x}_k \to (a_1, \dots, a_n)$ olur.
+:::
+
+::: lean prop:top-cauchy-complete
 :::
 
 Bölüm 8 bu önermeyi, bir dönüşümün tersini limiti önceden bilmeden bir yaklaşımlar dizisinin limiti olarak bulmak için kullanır.

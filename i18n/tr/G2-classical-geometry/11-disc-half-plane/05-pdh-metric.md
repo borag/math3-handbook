@@ -1,7 +1,7 @@
 ---
 title: Uzunluk, alan ve çemberler
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "95d7a5a5"
+source_hash: "7aeee320"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\mathbb{D}$ içinde uzunluk elemanı $2 |dz| / (1 - |z|^2)$'dir.
 $$\frac{|\psi'(z)|}{\operatorname{Im} \psi(z)} = \frac{2}{|1 - z|^2} \cdot \frac{|1 - z|^2}{1 - |z|^2} = \frac{2}{1 - |z|^2}.$$
 Birinci türden bir $T$ izometrisi için, @thm:pdh-half-plane-isometries ispatı gereğince $|T'(z)| = (ad - bc)/|cz + d|^2 = \operatorname{Im} T(z) / \operatorname{Im} z$ olur; $z \mapsto -\overline{z}$ yansıması da $|dz|$ ile $\operatorname{Im} z$ değerlerini korur. Yani izometriler her eğrinin uzunluğunu korur.
 
-::: theorem thm:pdh-geodesics-shortest (Doğru parçaları en kısadır)
+::: theorem thm:pdh-geodesics-shortest (Doğru parçaları en kısadır) {lean="none: the proof is long and is left to a later pass"}
 $z$'den $w$'ye giden her eğrinin uzunluğu en az $d(z, w)$'dir. Doğrunun $z$'den $w$'ye giden parçasının uzunluğu $d(z, w)$'dir ve parametre değişikliği farkıyla bu uzunlukta tek eğri odur.
 :::
 
@@ -42,7 +42,7 @@ $\mathbb{D}$ içinde bu alan $\iint 4 \, dx \, dy / (1 - |z|^2)^2$'dir.
 
 Bir $T$ Möbius dönüşümü küçük alanları $|T'(z)|^2$ ile çarpar, çünkü türevi bir dönme ile $|T'(z)|$ oranında bir homotetidir. $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$ olduğundan izometriler alanı korur. Cayley dönüşümü, uzunluktakiyle aynı hesapla $\mathbb{D}$ ağırlığını $\mathbb{U}$ ağırlığına çevirir.
 
-::: theorem thm:pdh-area-defect (Alan ve eksiklik)
+::: theorem thm:pdh-area-defect (Alan ve eksiklik) {lean="none: the proof needs the hyperbolic area as an integral, and it is long"}
 Açıları $\alpha$, $\beta$, $\gamma$ olan bir hiperbolik üçgenin alanı, onun $\pi - \alpha - \beta - \gamma$ eksikliğine eşittir (@def:hyb-defect). Bu, bazı köşeler ideal nokta olduğunda da, oralarda açı $0$ alınarak geçerlidir.
 :::
 
@@ -59,7 +59,7 @@ $C$ ideal ise hemen ilk durumu kullanın. $A$ ideal, $B$ ve $C$ ideal değilse k
 
 ## Çemberler
 
-::: theorem thm:pdh-circles (Hiperbolik çemberler)
+::: theorem thm:pdh-circles (Hiperbolik çemberler) {lean="none: this library has not stated it yet"}
 $\mathbb{D}$ içinde ve $\mathbb{U}$ içinde her hiperbolik çember bir Öklid çemberidir ve modelin içindeki her Öklid çemberi bir hiperbolik çemberdir. $\mathbb{D}$ içinde merkezi $0$ ve yarıçapı $r$ olan çember $|z| = \tanh(r/2)$ çemberidir. $\mathbb{U}$ içinde merkezi $x_0 + i y_0$ ve yarıçapı $r$ olan çemberin Öklid merkezi $x_0 + i y_0 \cosh r$, Öklid yarıçapı $y_0 \sinh r$ olur.
 :::
 
@@ -73,7 +73,7 @@ Yani hiperbolik merkez Öklid merkezi değildir: @fig:pdh-circles içindeki resm
 $\mathbb{U}$ içinde merkezleri $i/2$, $i$ ve $2i$ (noktalar) olan, yarıçapı $1$ olan hiperbolik çemberler. Bunlar Öklid çemberleridir ve her merkez Öklid merkezinin altındadır. Üç çember eştir, çünkü $z \mapsto 2z$ bir izometridir.
 :::
 
-::: proposition prop:pdh-circumference (Bir çemberin çevresi ve alanı)
+::: proposition prop:pdh-circumference (Bir çemberin çevresi ve alanı) {lean="none: the proof is long and is left to a later pass"}
 Yarıçapı $r$ olan bir hiperbolik çemberin çevresi $2 \pi \sinh r$, sınırladığı diskin alanı da $4 \pi \sinh^2(r/2) = 2\pi (\cosh r - 1)$'dir.
 :::
 

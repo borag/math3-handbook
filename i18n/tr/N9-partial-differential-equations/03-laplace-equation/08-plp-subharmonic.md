@@ -1,7 +1,7 @@
 ---
 title: "Alt harmonik fonksiyonlar"
 source: content/N9-partial-differential-equations/03-laplace-equation/08-plp-subharmonic.md
-source_hash: "cf455acc"
+source_hash: "c44e7a5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Maksimum ilkesi, ortalama değer özelliğinin yalnızca bir yarısını, $u(x) 
 $v \colon U \to \mathbb{R}$ sürekli bir fonksiyon olsun. Her $x \in U$ için şu iki koşulu sağlayan bir $r_x > 0$ yarıçapı varsa $v$'ye **alt harmonik fonksiyon** (subharmonic function) denir: $\bar B(x, r_x) \subseteq U$'dur ve
 $$ v(x) \le M_v(x, r) \qquad \text{şu değerler için: } 0 < r \le r_x . $$ {#eq:plp-subharmonic}
 $-v$ alt harmonikse $v$ fonksiyonu üst harmoniktir.
+:::
+
+::: lean def:plp-subharmonic
 :::
 
 Bir harmonik fonksiyon hem alt harmonik hem üst harmoniktir. Bir boyutta bu eşitsizlik, kirişlerinin altında kalan dışbükey fonksiyonları betimler. $\mathbb{R}^n$'de, şimdi göstereceğimiz gibi, bir alt harmonik fonksiyon harmonik fonksiyonların altında kalır.

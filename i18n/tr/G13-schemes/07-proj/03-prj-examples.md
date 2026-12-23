@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve kapalı alt şemalar"
 source: content/G13-schemes/07-proj/03-prj-examples.md
-source_hash: "312723ed"
+source_hash: "e2b17156"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $A$ bir halka ve $a_0, \dots, a_n \ge 1$ tam sayılar olsun. $\mathbb{P}_A(a_0, 
 
 Böyle uzayları karşılaştırmak için derecelendirmeyi değiştiririz. $d \ge 1$ için $S_\bullet^{(d)}$, $n$ derecesinde $S_{nd}$ olan dereceli halka olsun. Halka olarak bu, $S_\bullet$'nin, dereceleri $d$'nin katları olan parçasıdır.
 
-::: proposition prop:prj-veronese (Bir derecenin katları)
+::: proposition prop:prj-veronese (Bir derecenin katları) {lean="none: the proof is long and is left to a later pass"}
 Her $S_\bullet$ dereceli halkası ve her $d \ge 1$ için $\mathfrak{p} \mapsto \mathfrak{p} \cap S_\bullet^{(d)}$ dönüşümü, $S_0$ üzerindeki şemaların bir $\operatorname{Proj} S_\bullet \cong \operatorname{Proj} S_\bullet^{(d)}$ izomorfizmasıdır. $D_+(f)$'yi $D_+(f^d)$'ye gönderir.
 :::
 
@@ -34,7 +34,7 @@ Her $S_\bullet$ dereceli halkası ve her $d \ge 1$ için $\mathfrak{p} \mapsto \
 $f \in S_\bullet$, derecesi $e \ge 1$ olan bir homojen eleman olsun. O zaman $D_+(f) = D_+(f^d)$ ve $S_f = S_{f^d}$'dir, dolayısıyla $S_{(f)} = S_{(f^d)}$'dir. $S_{(f^d)}$'nin bir elemanı, $a \in S_{dem}$ ile $a/f^{dm}$'dir ve $a$ ile $f^d$, $S_\bullet^{(d)}$'dedir. Demek ki $S_{(f^d)}$, $D_+(f^d) \subseteq \operatorname{Proj} S_\bullet^{(d)}$'nin de halkasıdır. $\mathfrak{p} \in D_+(f)$ için $a/f^{dm}$ kesri, ancak ve ancak $a \in \mathfrak{p} \cap S_\bullet^{(d)}$ ise $\mathfrak{p}S_f$'dedir, dolayısıyla noktalar üzerinde izomorfizma $\mathfrak{p} \mapsto \mathfrak{p} \cap S_\bullet^{(d)}$'dir. Bu eşitlikler kesirlere uyar ve $f^dg^d = (fg)^d$'dir, dolayısıyla $D_+(f^d)$ kümelerinin birleşimi üzerine bir izomorfizmaya yapışırlar. Her homojen $g \in S_\bullet^{(d)}$ için $D_+(g) = D_+(g^d)$ olduğundan bu birleşim $\operatorname{Proj} S_\bullet^{(d)}$'nin tamamıdır.
 :::
 
-::: proposition prop:prj-weighted (Ağırlıklı bir düzlem bir konidir)
+::: proposition prop:prj-weighted (Ağırlıklı bir düzlem bir konidir) {lean="none: the proof is long and is left to a later pass"}
 $A$ bir halka olsun. $\mathbb{P}_A(1, 1, 2)$ ağırlıklı projektif uzayı, $x, y, z, w$ koordinatlar olmak üzere, $\mathbb{P}^3_A$'nın $xz - y^2$ ile tanımlanan kapalı alt şemasına $A$ üzerinde izomorftur.
 :::
 
@@ -64,7 +64,7 @@ Bu, $I \subseteq I^{\mathrm{sat}}$ olan bir idealdir. Homojendir, çünkü $S_+^
 $$ a \in I^{\mathrm{sat}} \iff \text{her } i \text{ için, bir } N \text{ ile } x_i^Na \in I . $$ {#eq:prj-saturation-charts}
 Soldan sağa doğru bu, tanım gereğince geçerlidir. Tersine, $n + 1$ indisin hepsi için ortak bir $N$ alın. $S_+^{(n + 1)N}$ ideali, $x_i$'lerin $(n + 1)N$ dereceli tek terimlileriyle üretilir ve bunların her biri bir $x_i^N$ ile bölünür.
 
-::: theorem thm:prj-saturation (Kapalı alt şemalar ve doygun idealler)
+::: theorem thm:prj-saturation (Kapalı alt şemalar ve doygun idealler) {lean="none: the proof is long and is left to a later pass"}
 $S_\bullet$, $S_0$ üzerinde, derecesi $1$ olan sonlu sayıda $x_0, \dots, x_n$ elemanıyla üretilsin.
 
 1. $\operatorname{Proj} S_\bullet$'nin her kapalı alt şeması bir homojen idealle tanımlanır.

@@ -1,7 +1,7 @@
 ---
 title: "Bir denklem, birçok çözüm"
 source: content/N9-partial-differential-equations/01-examples-classification/01-pcl-opening.md
-source_hash: "c749e8a5"
+source_hash: "709babf7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Denklemde $u$'nun $m$ mertebeli bir türevinin bulunduğu en büyük $m$ sayıs�
 2. $\sum_{|\alpha| = m} a_\alpha(x) D^\alpha u + H(x, u, \dots, D^{m-1} u) = 0$ biçimindeyse yarı doğrusaldır.
 3. $m$ mertebeli türevlere göre doğrusalsa, bu denkleme **kuazi doğrusal denklem** (quasilinear equation) denir: bu türevlerin katsayıları $a_\alpha(x, u, \dots, D^{m-1} u)$'dur ve öteki terimler en çok $m - 1$ mertebeli türevler içerir.
 4. Kuazi doğrusal değilse tümüyle doğrusal olmayan bir denklemdir.
+:::
+
+::: lean def:pcl-order-linear
 :::
 
 Doğrusal bir denklem yarı doğrusaldır, yarı doğrusal bir denklem de kuazi doğrusaldır.

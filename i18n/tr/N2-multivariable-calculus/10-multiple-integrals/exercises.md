@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/10-multiple-integrals/exercises.md
-source_hash: "52f604dc"
+source_hash: "67d37ee5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Orijin dışında $[0, 1]^2$ içindeki $(x, y)$ için $f(x, y) = \dfrac{x - y}{(
 
 ::: exercise exr:mult-fubini-lean {level=2 lean=true}
 Mathlib'de integral, Lebesgue integralidir (@rem:mult-lebesgue) ve $[a, b] \times [c, d]$ dikdörtgeni `Set.Icc a b ×ˢ Set.Icc c d` ile yazılır. `f : ℝ × ℝ → ℝ` sürekli olsun. Lean'de, `f`'nin dikdörtgen üzerindeki integralinin ardışık integrale eşit olduğunu `MeasureTheory.setIntegral_prod` ile ispatlayın. Sonra iki ardışık integralin eşit olduğunu `MeasureTheory.integral_integral_swap` ile ispatlayın. Her iki durumda da önce `f`'nin dikdörtgen üzerinde integrallenebilir olduğunu gösterin, çünkü `f` kompakt bir küme üzerinde süreklidir.
+:::
+
+::: lean exr:mult-fubini-lean
 :::
 
 ::: exercise exr:mult-basel {level=4 source=beukers1993}

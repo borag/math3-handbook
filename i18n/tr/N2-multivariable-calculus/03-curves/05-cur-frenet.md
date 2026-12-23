@@ -1,7 +1,7 @@
 ---
 title: Frenet çatısı ve burulma
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "1f26048d"
+source_hash: "cc29a2a7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \mathbf{T} = \boldsymbol{\beta}' , \qquad \mathbf{N} = \frac{\mathbf{T}'}{\ka
 burada hepsi $s$ noktasında alınır. $\mathbf{N}$ vektörüne [asal normal]{.idx}, $\mathbf{B}$ vektörüne [binormal]{.idx} denir.
 :::
 
+::: lean def:frenet-frame
+:::
+
 $\mathbf{T}$ ve $\mathbf{N}$ vektörleri birim vektördür ve birbirine ortogonaldir. @prop:cross-orthogonal gereğince $\mathbf{B}$ ikisine de ortogonaldir ve $\lVert \mathbf{B} \rVert^2 = \lVert \mathbf{T} \rVert^2 \lVert \mathbf{N} \rVert^2 - (\mathbf{T} \cdot \mathbf{N})^2 = 1$ olur. Yani Frenet çatısı her noktada $\mathbb{R}^3$'ün ortonormal bir tabanıdır ve yönlendirmesi standart tabanınkiyle aynıdır. $\mathbf{T}$ ve $\mathbf{N}$ vektörleri [oskülatör düzlem]{.idx}i, yani oskülatör çemberi içeren düzlemi gerer. Herhangi bir parametreyle verilen regüler bir eğride $t$ anındaki Frenet çatısı, eğrinin yay uzunluğuyla yeniden parametrizasyonunun $s(t)$ noktasındaki çatısıdır.
 
 Çatı için $\kappa > 0$ gerekir. Bir doğrunun bir parçası üzerinde $\mathbf{T}' = \mathbf{0}$ olur ve normal yön diye belirli bir yön yoktur.
@@ -31,6 +34,9 @@ Yani $\mathbf{B}'$, $\mathbf{T}$'ye ortogonaldir. $\lVert \mathbf{B} \rVert = 1$
 ::: definition def:torsion (Burulma)
 Şu bağıntıyı sağlayan $\tau(s)$ sayısına $\boldsymbol{\beta}$ eğrisinin $s$ noktasındaki **burulma** (torsion) değeri denir:
 $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
+:::
+
+::: lean def:torsion
 :::
 
 Eksi işareti, @ex:cur-helix-frenet örneğinde görüldüğü gibi, sıradan bir vida gibi dönen bir helisin burulmasını pozitif yapar. Eğrilikten farklı olarak burulmanın bir işareti vardır. Bir eğrinin ve aynadaki görüntüsünün burulmaları zıt işaretlidir.

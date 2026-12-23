@@ -1,7 +1,7 @@
 ---
 title: "İyi çekirdekler"
 source: content/N8-fourier-analysis/02-convergence-summability/04-fejr-good-kernels.md
-source_hash: "c584143c"
+source_hash: "4564e238"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ reviewed_by: ""
 3. her $\delta \in (0, \pi)$ için, $n \to \infty$ iken $\int_{\delta \le |t| \le \pi} |K_n(t)| \, dt \to 0$.
 
 Aynı sözler, $n \to \infty$ yerine $r \to 1$ ile, bir $(K_r)_{0 \le r < 1}$ ailesi için de kullanılır.
+:::
+
+::: lean def:fejr-good-kernel
 :::
 
 Her $K_n \ge 0$ ise 2. özellik, $A = 1$ ile 1. özellikten çıkar.

@@ -1,7 +1,7 @@
 ---
 title: "Varyeteler şemadır"
 source: content/G13-schemes/03-schemes-and-gluing/08-schm-varieties.md
-source_hash: "45b31374"
+source_hash: "0ffe9702"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ G7'nin $y^2 = x^3 + x^2$ eğrisi ve şeması. Solda: koordinatları $k$'de olan 
 
 Bir $Y$ $k$-şeması için $Y_0 \subseteq Y$, alt küme topolojisiyle, kapalı noktaların kümesi olsun. Bir $U \subseteq Y$ açık kümesi için $U_0 = U \cap Y_0$ koyun.
 
-::: lemma lem:schm-closed-points (Kapalı noktalar)
+::: lemma lem:schm-closed-points (Kapalı noktalar) {lean="none: the proof is long and is left to a later pass"}
 $Y$, $k$ üzerinde sonlu tipli bir $k$-şeması olsun.
 
 1. $y \in Y$ ve $y \in U$ olan bir $U$ afin açık kümesi için şunlar denktir: $y$, $Y$'de kapalıdır; $y$, $U$'da kapalıdır; $k \to \kappa(y)$ homomorfizması bir izomorfizmadır. Demek ki $Y_0$, $\operatorname{Spec} k \to Y$ $k$-morfizmalarının $Y(k)$ kümesidir.
@@ -34,7 +34,7 @@ $Y$, $k$ üzerinde sonlu tipli bir $k$-şeması olsun.
 
 Bir $f \in \mathcal{O}_Y(U)$ fonksiyonunun her $y \in U_0$'da bir $f(y) \in \kappa(y) = k$ değeri vardır. Demek ki bir $f_0 : U_0 \to k$ fonksiyonu verir. $\mathcal{O}_{Y_0}(U_0)$, bütün bu fonksiyonların kümesi olsun.
 
-::: theorem thm:schm-varieties (Ön varyeteler indirgenmiş şemalardır)
+::: theorem thm:schm-varieties (Ön varyeteler indirgenmiş şemalardır) {lean="none: the statement compares with the prevarieties of G7, a link that is left to a later pass"}
 $k$ cebirsel kapalı bir cisim olsun.
 
 1. $k$ üzerinde sonlu tipli, indirgenmiş her $Y$ $k$-şeması için, $f_0$ fonksiyonlarıyla $Y_0$ uzayı bir ön varyetedir ve her $U$ açık kümesi için $\mathcal{O}_Y(U) \to \mathcal{O}_{Y_0}(U_0)$ bir izomorfizmadır. $Y = \operatorname{Spec} A$ ise $Y_0$, halkası $A$ olan afin varyetedir.

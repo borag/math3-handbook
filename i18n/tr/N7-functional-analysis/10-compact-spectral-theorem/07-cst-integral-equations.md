@@ -1,7 +1,7 @@
 ---
 title: "İntegral denklemleri ve Weyl yasası"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
-source_hash: "1d2c8325"
+source_hash: "d1f61e34"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $t \ge 0$ için $N(t) = \lfloor \sqrt{t} / \pi \rfloor$'dir. Özel olarak $t \to
 
 ::: proof
 Özdeğerler $n \ge 1$ için $n^2 \pi^2$'dir ve ancak ve ancak $n \le \sqrt{t}/\pi$ ise $n^2 \pi^2 \le t$ olur. O zaman $\sqrt t/\pi - 1 < N(t) \le \sqrt t/\pi$ olur.
+:::
+
+::: lean prop:cst-weyl-string
 :::
 
 @fig:cst-weyl içindeki resim sayma fonksiyonunu, $\sqrt t/\pi$ çizgisinin altında bir merdiven olarak gösteriyor.

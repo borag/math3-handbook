@@ -1,7 +1,7 @@
 ---
 title: "Normlu uzaylardaki sonuçlar"
 source: content/N7-functional-analysis/04-hahn-banach/03-hahn-normed.md
-source_hash: "4da9e5e3"
+source_hash: "a68ffa89"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $X$ bir normlu uzay olsun.
 ::: proof
 1. $p(x) = \lVert f \rVert \lVert x \rVert$ olsun. O zaman $p$ alt doğrusaldır ve $m \in M$ için $f(m) \le |f(m)| \le p(m)$ olur. @thm:hahn-dominated gereğince $X$ üzerinde, $M$ üzerinde $F = f$ ve $F \le p$ olan doğrusal bir $F$ vardır. O zaman $-p(-x) \le F(x) \le p(x)$, dolayısıyla $|F(x)| \le \lVert f \rVert \lVert x \rVert$ olur. Demek ki $F$ sınırlıdır ve $\lVert F \rVert \le \lVert f \rVert$ olur. Ayrıca $F$, $f$'yi genişlettiği için $\lVert F \rVert \ge \lVert f \rVert$ olur.
 2. $M = \mathbb{R} x_0$ ve $g(t x_0) = t \lVert x_0 \rVert$ olsun. O zaman $|g(t x_0)| = \lVert t x_0 \rVert$, dolayısıyla $\lVert g \rVert = 1$ olur. 1\. madde $g$'yi, $\lVert f \rVert = 1$ olan bir $f \in X^*$ fonksiyoneline genişletir ve $f(x_0) = g(x_0) = \lVert x_0 \rVert$ olur.
+:::
+
+::: lean thm:hahn-norming
 :::
 
 2\. maddedeki gibi bir $f$ fonksiyoneli, $x_0$ için bir normlayan fonksiyoneldir. Geometrik olarak $f = \lVert x_0 \rVert$ hiperdüzlemi, $0$ merkezli ve $\lVert x_0 \rVert$ yarıçaplı kapalı yuvara $x_0$ noktasında değer ve yuvar $f \le \lVert x_0 \rVert$ yarı uzayında kalır. @fig:hahn-supporting içindeki resim $\mathbb{R}^2$ içinde bir durumu gösteriyor.
@@ -48,6 +51,9 @@ ve maksimuma ulaşılır.
 2\. madde için @thm:hahn-norming teoremini $x_0 = x - y \ne 0$ vektörüne uygulayın. $f$ fonksiyoneli için $f(x) - f(y) = \lVert x - y \rVert \ne 0$ olur. $X$'in iki farklı noktası olduğundan 1. madde 2. maddeden çıkar. 3\. madde için, $\lVert f \rVert \le 1$ olan her $f$'de $|f(x)| \le \lVert x \rVert$ olur. $x \ne 0$ için bu sınıra @thm:hahn-norming teoreminin normlayan fonksiyoneli, $x = 0$ için ise $0$ fonksiyoneli ulaşır.
 :::
 
+::: lean cor:hahn-separates-points
+:::
+
 1\. madde, Bölüm 3'ün bir akıl yürütmesini tamamlar. Orada, $B(X, Y)$'nin yalnızca $Y$ tam iken tam olduğunu göstermek için $X$ üzerinde bir $\varphi \ne 0$ fonksiyoneline gereksinim duyduk. 1\. madde, her $X \ne \{0\}$ normlu uzayı üzerinde böyle bir fonksiyonel verir. Demek ki $X \ne \{0\}$ için $B(X, Y)$, ancak ve ancak $Y$ bir Banach uzayı ise bir Banach uzayıdır.
 
 ## Bir alt uzaya uzaklık
@@ -66,6 +72,9 @@ $d = \operatorname{dist}(x_0, M)$ olsun. $\lVert f \rVert \le 1$ olan $f \in M^0
 $d = 0$ ise $f = 0$, $d$ değerine ulaşır. $d > 0$ olsun. O zaman $x_0 \notin M$ olur, dolayısıyla $N = M + \mathbb{R} x_0$ uzayının her vektörünün tek bir $m + t x_0$ yazılışı vardır. $N$ üzerinde $g(m + t x_0) = t d$ olsun. $t \ne 0$ için $-m/t \in M$, dolayısıyla şu geçerlidir:
 $$ |g(m + t x_0)| = |t| \, d \le |t| \, \lVert x_0 + m/t \rVert = \lVert m + t x_0 \rVert . $$
 $t = 0$ için de $|g(m)| \le \lVert m \rVert$ sınırı sağlanır. Demek ki $\lVert g \rVert \le 1$ olur. @thm:hahn-norming gereğince $g$'nin, $\lVert f \rVert \le 1$ olan bir $f \in X^*$ genişlemesi vardır. O zaman $M$ üzerinde $f = 0$ ve $f(x_0) = d$ olur.
+:::
+
+::: lean prop:hahn-distance
 :::
 
 İki sonuç sık kullanılır. Bir $x_0$ vektörü, ancak ve ancak her $f \in M^0$ için $f(x_0) = 0$ ise $\overline{M}$ kapanışındadır, çünkü ikisi de $\operatorname{dist}(x_0, M) = 0$ demektir. Özel olarak $M$, ancak ve ancak $M^0 = \{0\}$ ise $X$ içinde yoğundur.
@@ -88,6 +97,9 @@ Her $m \in M$ elemanının tek bir $m = \sum_j t_j e_j$ yazılışı vardır. $g
 $P$ dönüşümü doğrusaldır ve $\lVert P x \rVert \le \big( \sum_i \lVert f_i \rVert \lVert e_i \rVert \big) \lVert x \rVert$ olur. Görüntü kümesi $M$ içindedir ve her $j$ için $P e_j = e_j$, dolayısıyla $m \in M$ için $P m = m$ olur. Buradan, görüntü kümesi $M$ olmak üzere $P^2 = P$ çıkar. $N = \{ x : P x = 0 \}$ çekirdeği kapalıdır, $M$, @cor:nsp-finite-dim gereğince kapalıdır ve $P x \in M$ ve $x - P x \in N$ olmak üzere $x = P x + (x - P x)$ olur. $x \in M \cap N$ ise $x = P x = 0$ olur. Demek ki $X$ bir Banach uzayı iken $M$ tümlenmiştir.
 :::
 
+::: lean prop:hahn-finite-complemented
+:::
+
 Örneğin $M$, $C[0, 1]$ içindeki sabitlerin doğrusu ve tabanı $e_1 = \mathbf{1}$ olsun. $f_1(u) = u(0)$ fonksiyoneli için $f_1(\mathbf{1}) = 1$'dir ve $P u = u(0) \mathbf{1}$, normu $1$ olan bir izdüşümdür. Çekirdeği, $u(0) = 0$ olan $u$'ların kapalı alt uzayıdır.
 
 ## Ayrılabilir dualler
@@ -102,6 +114,9 @@ $X \ne \{0\}$ varsayabiliriz. $X^*$'ın $S$ birim küresi, ayrılabilir bir metr
 $M \ne X$ olduğunu varsayın ve $x_0 \in X$, $x_0 \notin M$ olsun. $M$ kapalı olduğundan $\operatorname{dist}(x_0, M) > 0$ olur. @prop:hahn-distance gereğince $f(x_0) > 0$ olan bir $f \in M^0$ vardır, dolayısıyla $f \ne 0$ olur ve $f/\lVert f \rVert$, $S \cap M^0$ içindedir. Demek ki $f \in S$ varsayabiliriz. $\lVert f - f_n \rVert < \frac12$ olan bir $n$ seçin. O zaman $f(x_n) = 0$ olur ve şu çıkar:
 $$ \tfrac12 \le f_n(x_n) = (f_n - f)(x_n) \le \lVert f_n - f \rVert \lVert x_n \rVert < \tfrac12 . $$
 Bu yanlıştır, dolayısıyla $M = X$ olur ve $X$ ayrılabilirdir.
+:::
+
+::: lean prop:hahn-dual-separable
 :::
 
 Karşıtı yanlıştır. $\ell^1$ uzayı ayrılabilirdir, ama $\ell^\infty$ duali (@thm:bop-dual-ell1) ayrılabilir değildir (@prop:bsp-ellinfty-nonseparable).

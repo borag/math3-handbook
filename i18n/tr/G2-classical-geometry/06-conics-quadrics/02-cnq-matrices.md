@@ -1,7 +1,7 @@
 ---
 title: Konikler ikinci dereceden denklemler olarak
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "05daeeed"
+source_hash: "2208f922"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Karmaşık katsayılı, birinci dereceden iki $\ell_1$, $\ell_2$ polinomu için 
 
 Dejenere konikler arasında birbirini kesen iki doğru $x^2 - y^2 = (x - y)(x + y)$, iki paralel doğru $x^2 - 1$ ve çift doğru $x^2$ vardır. Tek gerçek noktası $0$ olan $x^2 + y^2 = (x + iy)(x - iy)$ ve gerçek noktası olmayan $x^2 + 1 = (x + i)(x - i)$ de bunlar arasındadır.
 
-::: proposition prop:cnq-degenerate-det (Dejenere konikler ve determinant)
+::: proposition prop:cnq-degenerate-det (Dejenere konikler ve determinant) {lean="none: this library has not stated it yet"}
 Bir $q$ koniği ancak ve ancak $\det \hat A = 0$ ise dejeneredir.
 :::
 

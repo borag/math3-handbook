@@ -1,7 +1,7 @@
 ---
 title: "Fourier dönüşümü"
 source: content/N8-fourier-analysis/08-tempered-distributions/04-tdis-fourier.md
-source_hash: "098783ba"
+source_hash: "6fc26b9e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $T \in \mathcal{S}'(\mathbb{R}^n)$ olsun. Bir $T$ **ılımlı distribüsyonun Fo
 $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{şu fonksiyonların her biri için: } \varphi \in \mathcal{S}(\mathbb{R}^n) . $$ {#eq:tdis-fourier}
 :::
 
+::: lean def:tdis-fourier
+:::
+
 @eq:tdis-hat-bound gereğince $|\hat T(\varphi)| \le C' q_N(\hat \varphi) \le C C' q_M(\varphi)$'dir, dolayısıyla $\hat T$ ılımlıdır. Yeni tanım eski dönüşümleri değiştirmemelidir.
 
 ::: proposition prop:tdis-agreement ($L^1$ ve $L^2$ üzerindeki dönüşümlerle uyuşma)
@@ -23,6 +26,9 @@ $$ \hat T(\varphi) = T(\hat \varphi) \qquad \text{şu fonksiyonların her biri i
 
 ::: proof
 1\. madde çarpma formülüdür (@thm:ftr-multiplication): $T_f(\hat \varphi) = \int f \hat \varphi = \int \hat f \varphi$. 2\. madde için $L^2$'de $f_k \to f$ olan $f_k \in \mathcal{S}(\mathbb{R}^n)$ fonksiyonları alın (@prop:ftr-schwartz-dense). O zaman 1. madde gereğince $\int f_k \hat \varphi = \int \hat f_k \varphi$ olur. Plancherel teoremi gereğince $L^2$'de $\hat f_k \to \mathcal{F} f$ olur. Cauchy-Schwarz eşitsizliği gereğince iki taraf da yakınsar ve $\int f \hat \varphi = \int (\mathcal{F} f) \varphi$ olur.
+:::
+
+::: lean prop:tdis-agreement
 :::
 
 @prop:tdis-examples önermesinin 1. maddesi gereğince distribüsyon, fonksiyonu hemen her yerde belirler. Demek ki üç dönüşüm, ikisinin tanımlı olduğu her yerde uyuşur ve hepsi için $\hat f$ yazarız. Bölüm 6, $p > 2$ olan $f \in L^p(\mathbb{R}^n)$ durumunu bu bölüme bıraktı. Böyle bir $f$ bir ılımlı distribüsyondur, dolayısıyla $\hat f$ vardır. $L^\infty$'daki $f = 1$'in gösterdiği gibi, $\hat f$ bir fonksiyon olmak zorunda değildir.
@@ -45,6 +51,9 @@ Ayrıca $2\pi i \xi_j \hat \varphi$, $\partial_j \varphi$'nin dönüşümüdür,
 Madde 3. $\psi \in \mathcal{S}(\mathbb{R}^n)$ olsun. @prop:plch-product gereğince $\hat \varphi \psi$'nin dönüşümü $\hat{\hat \varphi} * \hat \psi$'dir ve ters çevirme gereğince $\hat{\hat \varphi} = \tilde \varphi$'dir. Demek ki @prop:tdis-convolution-smooth önermesinin 2. maddesi $\widehat{T * \varphi}(\psi) = T(\tilde \varphi * \hat \psi) = T(\widehat{\hat \varphi \psi}) = \hat T(\hat \varphi \psi) = (\hat \varphi \hat T)(\psi)$ verir.
 :::
 
+::: lean prop:tdis-rules
+:::
+
 ## Deltalar, dalgalar ve polinomlar
 
 ::: proposition prop:tdis-delta-transform (Deltalar, dalgalar ve polinomlar)
@@ -57,6 +66,9 @@ $a \in \mathbb{R}^n$ olsun ve $\beta$ bir çoklu indis olsun.
 
 ::: proof
 1\. madde için $\hat \delta_a(\varphi) = \hat \varphi(a) = \int e^{-2\pi i a \cdot x} \varphi(x) \, dx$'tir. 2\. madde için ters çevirme $\int e^{2\pi i a \cdot x} \hat \varphi(x) \, dx = \varphi(a)$ verir. Gerisi, $\delta$'ya ve $1$'e uygulanan @prop:tdis-rules önermesinden çıkar.
+:::
+
+::: lean prop:tdis-delta-transform
 :::
 
 3\. maddedeki işareti, $\hat \varphi = \varphi$ ve $\varphi''(0) = -2\pi$ olan $\varphi(x) = e^{-\pi x^2}$ Gauss fonksiyonu üzerinde kontrol ederiz. Sol taraf $\int x^2 e^{-\pi x^2} \, dx = \frac{1}{2\pi} = 0.159155$ verir. Sağ taraf $-\frac{1}{4\pi^2} \varphi''(0) = \frac{1}{2\pi}$ verir.

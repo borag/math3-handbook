@@ -1,7 +1,7 @@
 ---
 title: "Analitik biçim"
 source: content/N7-functional-analysis/04-hahn-banach/02-hahn-analytic.md
-source_hash: "d9451717"
+source_hash: "7dd7a3dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir genişlemenin normunu $F(x) \le \lVert f \rVert \lVert x \rVert$ eşitsizli�
 $X$ gerçek bir vektör uzayı olsun. Aşağıdaki iki koşulu sağlayan bir $p \colon X \to \mathbb{R}$ dönüşümüne $X$ üzerinde bir **alt doğrusal fonksiyonel** (sublinear functional) denir:
 $$ p(x + y) \le p(x) + p(y) \quad \text{ve} \quad p(t x) = t \, p(x) $$
 Bu koşullar bütün $x, y \in X$ ve bütün gerçek $t \ge 0$ için sağlanmalıdır.
+:::
+
+::: lean def:hahn-sublinear
 :::
 
 $X$ üzerinde bir yarı norm, $p(x + y) \le p(x) + p(y)$ ve $p(t x) = |t| \, p(x)$ olan bir $p \colon X \to [0, \infty)$ dönüşümüdür. Norma benzer, ama $x \ne 0$ için $p(x) = 0$ olmasına izin verilir. Her yarı norm alt doğrusaldır, dolayısıyla her norm alt doğrusaldır. Her doğrusal fonksiyonel alt doğrusaldır. $\mathbb{R}^n$ üzerinde $p(x) = \max(x_1, \dots, x_n)$ dönüşümü alt doğrusaldır ve negatif değerler de alır. $\ell^\infty$ üzerinde $p(x) = \limsup_k x_k$ dönüşümü alt doğrusaldır, çünkü bir toplamın üst limiti en çok üst limitlerin toplamıdır. İki alt doğrusal fonksiyonelin toplamı alt doğrusaldır, maksimumları da öyledir.
@@ -42,6 +45,9 @@ $$ f(y) + f(z) = f(y + z) \le p(y + z) = p\big( (y - x_0) + (z + x_0) \big) \le 
 Demek ki $f(y) - p(y - x_0) \le p(z + x_0) - f(z)$ olur. Sol taraf $z$'ye, sağ taraf $y$'ye bağlı değildir. $y$ üzerinden supremum, $z$ üzerinden infimum alın. Her taraf, öteki tarafın gerçek bir değeriyle sınırlıdır, dolayısıyla $a$ ve $b$ gerçektir ve $a \le b$ olur.
 
 $x_0 \notin M$ olduğundan $M + \mathbb{R} x_0$ uzayının her vektörünün, $m \in M$ olmak üzere tek bir $m + t x_0$ yazılışı vardır. Demek ki $F$ iyi tanımlı ve doğrusaldır. $F \le p$ koşulu, bütün $m \in M$ ve bütün gerçek $t$ için $f(m) + t c \le p(m + t x_0)$ olduğunu söyler. $t = 0$ için bu, $M$ üzerinde $f \le p$ koşuludur ve sağlanır. $t > 0$ için $t$'ye bölün ve $z = m/t$ olsun. Koşul, her $z \in M$ için $f(z) + c \le p(z + x_0)$, yani $c \le b$ olur. $t < 0$ için $s = -t > 0$'a bölün ve $y = m/s$ olsun. Koşul, her $y \in M$ için $f(y) - c \le p(y - x_0)$, yani $c \ge a$ olur. Demek ki ancak ve ancak $a \le c \le b$ ise $F \le p$ olur.
+:::
+
+::: lean prop:hahn-one-step
 :::
 
 Açılış örneği için $X = \mathbb{R}^2$, $M$ birinci eksen, $f(t, 0) = t$, $x_0 = (0, 1)$ ve $p$ norm olsun. $z = y = (t, 0)$ ile iki sınır şunlardır:
@@ -122,6 +128,9 @@ $\mathcal{C}$, $\mathcal{P}$ içinde bir zincir olsun. $\mathcal{C}$ boş ise $(
 Zorn lemması gereğince $\mathcal{P}$'nin bir $(N, g)$ maksimal elemanı vardır. $N \ne X$ olduğunu varsayın ve $x_0 \in X$, $x_0 \notin N$ olsun. @prop:hahn-one-step, $g$'yi $p$'nin altında kalarak $N + \mathbb{R} x_0$'a genişletir. Bu, $\mathcal{P}$'nin daha büyük bir elemanını verir ve maksimallikle çelişir. Demek ki $N = X$ olur ve istediğimiz fonksiyonel $F = g$'dir.
 :::
 
+::: lean thm:hahn-dominated
+:::
+
 @thm:hahn-dominated teoremine, analitik biçimiyle **Hahn-Banach teoremi** (Hahn-Banach theorem) denir. İspat $F$ için bir formül vermez ve genel olarak $F$ tek değildir.
 
 ## Ayrılabilir uzaylar
@@ -136,6 +145,9 @@ $X$ ayrılabilir bir normlu uzay, $M$ bir alt uzay ve $f \in M^*$ olsun. O zaman
 $p(x) = \lVert f \rVert \lVert x \rVert$ olsun. O zaman $p$ alt doğrusaldır ve $M$ üzerinde $f \le p$ olur. $(x_n)_{n \ge 1}$, $X$ içinde yoğun bir dizi olsun. $M_0 = M$, $f_0 = f$ ve $M_n = M_{n-1} + \mathbb{R} x_n$ olsun. $x_n \in M_{n-1}$ ise $f_n = f_{n-1}$ olsun. Değilse $f_n$, @prop:hahn-one-step önermesinin $c = b$, yani aralığın üst ucu ile verdiği genişleme olsun. O zaman $M_n$ üzerinde $f_n \le p$ ve $M_{n-1}$ üzerinde $f_n = f_{n-1}$ olur.
 
 $M_n$ alt uzaylarının $D$ birleşimi bir alt uzaydır ve $f_n$'ler $D$ üzerinde, $F_0 \le p$ olan tek bir doğrusal $F_0$ fonksiyoneli tanımlar. Demek ki $D$ üzerinde $|F_0(x)| \le \lVert f \rVert \lVert x \rVert$ olur. $D$ alt uzayı her $x_n$'yi içerir, dolayısıyla $X$ içinde yoğundur. Kısım 4.1 gereğince $F_0$'ın, $\lVert F \rVert = \lVert F_0 \rVert \le \lVert f \rVert$ olan bir $F \in X^*$ genişlemesi vardır. Ayrıca $F$, $f$'yi genişlettiği için $\lVert F \rVert \ge \lVert f \rVert$ olur. Her adım bir seçim değil, bir kural kullanır, dolayısıyla seçim aksiyomunun hiçbir biçimi işe karışmaz.
+:::
+
+::: lean prop:hahn-separable-case
 :::
 
 ## Karmaşık uzaylar
@@ -154,6 +166,9 @@ $U$ öyle olduğundan $F$ dönüşümü toplamsal ve gerçek homojendir. Ayrıca
 
 $x \in X$ olsun ve gerçek bir $\theta$ ile $F(x) = |F(x)| e^{i \theta}$ yazın. O zaman $F(e^{-i \theta} x) = |F(x)|$ gerçektir, dolayısıyla $U(e^{-i \theta} x)$ gerçek kısmına eşittir. Buradan şu çıkar:
 $$ |F(x)| = U(e^{-i \theta} x) \le p(e^{-i \theta} x) = p(x) . $$
+:::
+
+::: lean thm:hahn-complex
 :::
 
 Sonraki kısımların bütün sonuçlarının, aynı ispatlarla ve @thm:hahn-dominated yerine bu teoremle, karmaşık biçimleri vardır. Biz gerçek skalerlerde kalıyoruz.

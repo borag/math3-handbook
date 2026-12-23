@@ -1,7 +1,7 @@
 ---
 title: "Bütün uzayda ısı denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/02-fpde-heat.md
-source_hash: "5aafafe3"
+source_hash: "687c8af0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbb{R}^n$ üzerindeki şu fonksiyon ailesine **ısı çekirdeği** (heat ke
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad \text{burada } \hat K_t(\xi) = e^{-4\pi^2 t |\xi|^2} . $$ {#eq:fpde-heat-kernel}
 :::
 
+::: lean def:fpde-heat-kernel
+:::
+
 ::: proposition prop:fpde-heat-good-kernel (Isı çekirdeği iyi bir çekirdektir)
 1. Her $t > 0$ için $K_t > 0$ ve $\int_{\mathbb{R}^n} K_t = 1$'dir.
 2. Her $\delta > 0$ için, $t \to 0$ iken $\int_{|x| \ge \delta} K_t(x) \, dx \to 0$ olur.
@@ -22,6 +25,9 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 
 ::: proof
 İntegral $\hat K_t(0) = 1$'dir. 2\. maddede $x = \sqrt t \, z$ değişken değişikliği, integrallenebilir bir fonksiyonun kuyruğu olan $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$'yi verir. 3\. madde için, @thm:ftr-convolution gereğince iki tarafın da dönüşümü $e^{-4\pi^2 (s + t) |\xi|^2}$'dir ve iki taraf da süreklidir, dolayısıyla @cor:ftr-injective her yerde eşitlik verir. 4\. madde için $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$'dir ve $j$ üzerinden toplam $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$'dir.
+:::
+
+::: lean prop:fpde-heat-good-kernel
 :::
 
 @fig:fpde-heat içindeki resim doğru üzerindeki çekirdeği gösteriyor. Genişlik $\sqrt t$ gibi büyür.

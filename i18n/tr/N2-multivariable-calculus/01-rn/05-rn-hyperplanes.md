@@ -1,7 +1,7 @@
 ---
 title: Doğrular, düzlemler ve hiperdüzlemler
 source: content/N2-multivariable-calculus/01-rn/05-rn-hyperplanes.md
-source_hash: "5a7b31c5"
+source_hash: "9ee3012f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $\mathbb{R}^3$ içinde tek bir $ax + by + cz = d$ doğrusal denklemi bir düzlem
 ::: definition def:hyperplane (Hiperdüzlem)
 $\mathbf{a}$, $\mathbb{R}^n$'nin sıfırdan farklı bir vektörü ve $b$ bir sayı olsun. Şu kümeye $\mathbb{R}^n$'nin normal vektörü $\mathbf{a}$ olan bir **hiperdüzlem** (hyperplane) denir:
 $$ H = \{ \mathbf{x} \in \mathbb{R}^n : \mathbf{a} \cdot \mathbf{x} = b \} $$
+:::
+
+::: lean def:hyperplane
 :::
 
 $\mathbb{R}^2$ içindeki bir hiperdüzlem bir doğru, $\mathbb{R}^3$ içindeki bir hiperdüzlem bir düzlemdir. $\mathbf{p}$, $H$ kümesinin bir noktasıysa $\mathbf{a} \cdot \mathbf{p} = b$ olur ve $H$'nin denklemi şu hâle gelir:

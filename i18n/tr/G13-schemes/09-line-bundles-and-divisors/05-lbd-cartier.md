@@ -1,7 +1,7 @@
 ---
 title: "Cartier bölenleri"
 source: content/G13-schemes/09-line-bundles-and-divisors/05-lbd-cartier.md
-source_hash: "e21120fb"
+source_hash: "cf896a8a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir Weil böleni kapalı alt kümelerin bir toplamıdır. Bir Cartier böleni ise bir yerel denklemler kümesidir. Normal olsun ya da olmasın, her tamlık şeması üzerinde anlamlıdır. $X$, fonksiyon cismi $K = K(X)$ olan bir tamlık şeması olsun.
 
-::: definition def:lbd-cartier (Cartier böleni)
+::: definition def:lbd-cartier (Cartier böleni) {lean="none: Mathlib has no Cartier divisors"}
 $X$ üzerinde bir **Cartier böleni** (Cartier divisor), $U_i$'leri boş olmayan bir $X = \bigcup_i U_i$ açık örtüsü ve bütün $i, j$ için $f_i/f_j \in \mathcal{O}_X(U_i \cap U_j)^\times$ olan $f_i \in K^\times$ elemanlarıyla verilir. $f_i$'ler onun *yerel denklemleridir*. Bütün $i, j$ için $f_i/g_j \in \mathcal{O}_X(U_i \cap V_j)^\times$ ise iki $(U_i, f_i)$ ve $(V_j, g_j)$ ailesi aynı Cartier bölenini verir.
 :::
 
@@ -18,7 +18,7 @@ Demek ki bir Cartier böleni, $\mathcal{K}$, değeri $K$ olan sabit demet olmak 
 
 Tamlık şeması olmayan bir şema üzerinde $\mathcal{K}$'nin yerini alan bir demet gerekir. Onun, $\mathcal{O}_X(U)$ halkalarının tam kesirler halkalarıyla yapılan alışılmış betimlemesi, genelde bir ön demet vermez. Kleiman bundan doğan hataları açıklar [@kleiman1979]. Bu demete ihtiyacımız yoktur.
 
-::: definition def:lbd-sheaf-of-divisor (Bir bölenin demeti)
+::: definition def:lbd-sheaf-of-divisor (Bir bölenin demeti) {lean="none: the definition uses Cartier divisors, which Mathlib does not have"}
 $D$, $X$ üzerinde, $U_i$ üzerindeki yerel denklemleri $f_i$ olan bir Cartier böleni olsun. $D$ için **Cartier böleninin demeti** (sheaf of a Cartier divisor), $\mathcal{K}$'nin, $U_i$ üzerinde $f_i^{-1}$ ile üretilen $\mathcal{O}_X(D)$ alt modülüdür.
 :::
 
@@ -28,7 +28,7 @@ $D$, $X$ üzerinde, $U_i$ üzerindeki yerel denklemleri $f_i$ olan bir Cartier b
 $A$ bir tamlık bölgesi ve $H = V_+(x_0)$, $\mathbb{P}^n_A$'da, $U_i$ üzerindeki yerel denklemi $x_0/x_i$ olan hiperdüzlem olsun. $\mathcal{O}(dH)$ demetinin $U_i$ üzerindeki tabanı $(x_i/x_0)^d$'dir. Demek ki $s \mapsto s/x_0^d$, bir $\mathcal{O}(d) \to \mathcal{O}(dH)$ izomorfizmasıdır. $d \geq 0$ ve $n \geq 1$ için kesitler, derecesi $d$ olan bir $F$ formuyla $F/x_0^d$ kesirleridir.
 :::
 
-::: theorem thm:lbd-cartier-pic (Cartier bölenleri ve doğru demetleri)
+::: theorem thm:lbd-cartier-pic (Cartier bölenleri ve doğru demetleri) {lean="none: the statement uses Cartier divisors, which Mathlib does not have"}
 $X$ bir tamlık şeması olsun.
 
 1. $D \mapsto \mathcal{O}_X(D)$ dönüşümü, Cartier bölenlerinden $\mathcal{K}$'nin tersinir alt modüllerine bir birebir eşlemedir. $\mathcal{O}_X(D) \otimes \mathcal{O}_X(E) \cong \mathcal{O}_X(D + E)$ ve $\mathcal{O}_X(D)^\vee \cong \mathcal{O}_X(-D)$'yi sağlar.
@@ -50,7 +50,7 @@ $A$ bir tamlık bölgesi olmak üzere $X = \operatorname{Spec} A$ için $\mathca
 
 Bütün yerel denklemler regüler fonksiyonlarsa bir kapalı alt şema tanımlarlar. Bu, her şema üzerinde anlamlıdır.
 
-::: definition def:lbd-effective (Efektif Cartier böleni)
+::: definition def:lbd-effective (Efektif Cartier böleni) {lean="none: the definition uses Cartier divisors, which Mathlib does not have"}
 Bir $X$ şeması üzerinde bir **efektif Cartier böleni** (effective Cartier divisor), $\mathcal{I}_D$ [[sheaf-of-ideals|ideal demeti]] tersinir olan bir $D$ kapalı alt şemasıdır. Buna denk olarak, $X$'in $\operatorname{Spec} A$ afin açık kümeleriyle öyle bir örtüsü vardır ki bunların üzerinde $D$, $f \in A$ sıfır bölen olmamak üzere, tek bir $f = 0$ denklemiyle verilir.
 :::
 
@@ -66,7 +66,7 @@ olur, çünkü ikisinin de $U_i$ üzerindeki tabanı $f_i$'dir. Bu denklemi, her
 
 $\mathcal{L}$, $X$ üzerinde tersinir ve $s \in \Gamma(X, \mathcal{L})$ olsun. $Z(s)$ *sıfır şeması*, ideal demeti, üzerinde $\mathcal{L}$'nin bir $e$ tabanı olan her açık kümede $s/e$ ile üretilen kapalı alt şemadır. Başka bir taban $s/e$'yi bir tersinir eleman çarpanıyla değiştirir. Böyle her $s/e$ yerel halkalarda sıfır bölen değilse $s$ kesiti *düzenlidir*. Bir tamlık şeması üzerinde her $s \neq 0$ kesiti düzenlidir.
 
-::: proposition prop:lbd-zeros (Bölenler kesitlerin sıfırlarıdır)
+::: proposition prop:lbd-zeros (Bölenler kesitlerin sıfırlarıdır) {lean="none: the statement uses Cartier divisors, which Mathlib does not have"}
 $X$ bir şema olsun.
 
 1. $s$, $\mathcal{L}$'nin düzenli bir kesiti ise $Z(s)$ bir efektif Cartier bölenidir ve kanonik kesiti $s$'ye gönderen bir $\mathcal{O}_X(Z(s)) \cong \mathcal{L}$ izomorfizması vardır.

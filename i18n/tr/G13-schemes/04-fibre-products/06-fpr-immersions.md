@@ -1,7 +1,7 @@
 ---
 title: "Daldırmalar"
 source: content/G13-schemes/04-fibre-products/06-fpr-immersions.md
-source_hash: "d1e0cc58"
+source_hash: "bf205c1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bir kapalı daldırma global fonksiyonlar üzerinde örten olmak zorunda değild
 
 ## Bir afin şemanın kapalı alt şemaları
 
-::: theorem thm:fpr-closed-affine (Bir afin şemanın kapalı alt şemaları)
+::: theorem thm:fpr-closed-affine (Bir afin şemanın kapalı alt şemaları) {lean="none: the proof is long and is left to a later pass"}
 $X = \operatorname{Spec} A$ olsun.
 
 1. $A$'nın her $I$ ideali için $\operatorname{Spec} A/I \to X$ morfizması, görüntüsü $V(I)$ olan bir kapalı daldırmadır.
@@ -60,7 +60,7 @@ $I = A$ ideali boş şemaya, $I = (0)$ ise $X$'e aittir.
 $\operatorname{Spec} k[x]$ doğrusunun kapalı alt şemaları ve idealleri. Daha büyük bir ideal daha küçük bir alt şema verir. Bir noktanın çevresindeki bir disk bir katlılığı gösterir.
 :::
 
-::: corollary cor:fpr-closed-pieces (Afin parçalar üzerinde kapalı alt şemalar)
+::: corollary cor:fpr-closed-pieces (Afin parçalar üzerinde kapalı alt şemalar) {lean="none: the proof is long and is left to a later pass"}
 $i : Z \to X$ bir kapalı daldırma ve $U = \operatorname{Spec} A$, $X$'in bir afin açık kümesi olsun. O zaman $A$'nın bir $I$ ideali için $i^{-1}(U) = \operatorname{Spec} A/I$'dır. Özel olarak $i^{-1}(U)$ afindir. Bir $g : T \to X$ morfizması $i$ üzerinden en çok bir biçimde çarpanlanır.
 :::
 
@@ -90,7 +90,7 @@ Bir daldırmanın tanımındaki sıra önemlidir. 3. madde gereğince öteki sı
 
 ## Kesişimler
 
-::: definition def:fpr-intersection (Kapalı alt şemaların kesişimi)
+::: definition def:fpr-intersection (Kapalı alt şemaların kesişimi) {lean="none: the definition is left to a later pass, with the results that use it"}
 $Z$ ve $Z'$, $X$'in kapalı alt şemaları olsun. Bunların **şema anlamında kesişim**i (scheme-theoretic intersection) $Z \cap Z' = Z \times_X Z'$'dür.
 :::
 

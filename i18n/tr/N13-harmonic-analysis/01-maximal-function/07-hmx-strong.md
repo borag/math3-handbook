@@ -1,7 +1,7 @@
 ---
 title: "Dikdörtgenler"
 source: content/N13-harmonic-analysis/01-maximal-function/07-hmx-strong.md
-source_hash: "03f2c933"
+source_hash: "9118cc6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Ortalamayı önce $y_1$'e, sonra $y_2$'ye göre alır, böyle devam ederiz ve he
 $$ M^{(i)} g(x) = \sup_{a < x_i < b} \frac{1}{b - a} \int_a^b g(x_1, \dots, x_{i-1}, t, x_{i+1}, \dots, x_n) \, dt . $$ {#eq:hmx-coordinate}
 Bu, $i$'inci eksene paralel her doğru üzerindeki merkezsiz maksimal fonksiyondur.
 
-::: theorem thm:hmx-strong (Güçlü maksimal teorem)
+::: theorem thm:hmx-strong (Güçlü maksimal teorem) {lean="none: Mathlib has no strong maximal function"}
 $1 < p < \infty$ ve $f \in L^p(\mathbb{R}^n)$ olsun. O zaman
 $$ \lVert M_s f \rVert_p \le C_p^n \, \lVert f \rVert_p , \qquad C_p = 2 (2p')^{1/p} . $$ {#eq:hmx-strong-bound}
 :::
@@ -33,7 +33,7 @@ $$ M_s f \le M^{(n)} \cdots M^{(1)} |f| , $$ {#eq:hmx-iterate}
 ve $C_p$ sabitli $n$ sınır teoremi verir. $M_s f$ fonksiyonu Borel'dir, çünkü $\{M_s f > \alpha\}$ açık dikdörtgenlerin bir birleşimidir.
 :::
 
-::: corollary cor:hmx-strong-differentiation (Dikdörtgenlerle türev)
+::: corollary cor:hmx-strong-differentiation (Dikdörtgenlerle türev) {lean="none: the proof needs the strong maximal theorem, which this library has not stated yet"}
 $1 < p \le \infty$ olsun ve $f$, $\mathbb{R}^n$ üzerinde, her kompakt $K$ için $f \in L^p(K)$ olan ölçülebilir bir fonksiyon olsun. Hemen her $x$ için, $f$'nin, kenarları eksenlere paralel olan $R \ni x$ açık dikdörtgenleri üzerindeki ortalamaları, $R$'nin çapı $0$'a giderken $f(x)$'e yakınsar.
 :::
 
@@ -57,7 +57,7 @@ Jessen, Marcinkiewicz ve Zygmund, $|f| (\log^+ |f|)^{n-1}$ sınırlı kümeler �
 
 Dikdörtgenler ayrıca dönebiliyorsa ne olur? $f \in L^1_{\mathrm{loc}}(\mathbb{R}^2)$ için $M_a f(x)$, $|f|$'nin, düzlemde $x$'i içeren, kenarları herhangi bir yönde olan bütün açık dikdörtgenler üzerindeki ortalamalarının supremumu olsun.
 
-::: proposition prop:hmx-all-directions (Bütün yönlerde dikdörtgenler)
+::: proposition prop:hmx-all-directions (Bütün yönlerde dikdörtgenler) {lean="none: Mathlib has no maximal function over rectangles in all directions"}
 $1 \le p \le 2$ için, bütün $f \in L^p(\mathbb{R}^2)$'ler için $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ olan bir $C$ sabiti yoktur. Gerçekten, $f$ birim diskin gösterge fonksiyonuysa $\lVert M_a f \rVert_p = \infty$'dur.
 :::
 

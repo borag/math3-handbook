@@ -1,7 +1,7 @@
 ---
 title: "Banach cebirleri"
 source: content/N7-functional-analysis/11-banach-algebras/02-gelf-algebras.md
-source_hash: "c04ad194"
+source_hash: "d7d61dd1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Wiener cebirinin, bir Banach uzayı üzerindeki operatörlerin ve kompakt bir uz
 Karmaşık bir $A$ Banach uzayının birleşmeli ve çift doğrusal bir $(a, b) \mapsto a b$ çarpımı varsa ve bu çarpım aşağıdaki eşitsizliği sağlıyorsa $A$'ya **Banach cebiri** (Banach algebra) denir:
 $$ \lVert a b \rVert \le \lVert a \rVert \, \lVert b \rVert \qquad (a, b \in A) . $$
 $A$'nın bir birimi, her $a$ için $1 a = a 1 = a$ ve $\lVert 1 \rVert = 1$ olan bir $1$ elemanıdır. Bütün $a, b$'ler için $a b = b a$ ise cebir değişmelidir. Bir $b \in A$ için $a b = b a = 1$ ise $a$ elemanı tersinirdir ve $b$ onun $a^{-1}$ tersidir.
+:::
+
+::: lean def:gelf-banach-algebra
 :::
 
 Birim tektir: $1$ ve $1'$ birim ise $1 = 1 \cdot 1' = 1'$ olur. Eşitsizlik çarpımı sürekli yapar: $\lVert a b - a' b' \rVert \le \lVert a - a' \rVert \lVert b \rVert + \lVert a' \rVert \lVert b - b' \rVert$. Bu bölümde, aksini söylemedikçe, her Banach cebirinin bir birimi vardır. $A$'nın $1$'i içeren kapalı bir alt cebiri yine bir Banach cebiridir.
@@ -51,6 +54,9 @@ $$ b^{-1} - a^{-1} = \big( (1 - c)^{-1} - 1 \big) a^{-1} = \sum_{n=1}^{\infty} c
 olur ve bunun normu en çok $\sum_{n \ge 1} q^n \lVert a^{-1} \rVert = \lVert a^{-1} \rVert q / (1 - q)$'dur.
 :::
 
+::: lean prop:gelf-units-open
+:::
+
 2\. maddedeki yuvar, tersinir olmayan elemanların kümesine ulaşabilir. @fig:gelf-units içindeki resim bunu, operatör normlu karmaşık $2 \times 2$ matrislerin cebirinde, $a = \operatorname{diag}(2, 1)$ için, yani $\lVert a^{-1} \rVert = 1$ iken gösteriyor. Resim, $\begin{pmatrix} 2 + s & t \\ t & 1 + s \end{pmatrix}$ gerçek simetrik matrislerinin düzlemini çiziyor. $a$'dan farkın özdeğerleri $s \pm t$'dir, dolayısıyla yuvar $|s| + |t| < 1$ karesidir. Tersinir olmayan matrisler $(2 + s)(1 + s) = t^2$ denklemini sağlar ve bu eğri kareye $s = -1$, $t = 0$'da değer.
 
 ::: figure fig:gelf-units {fig=n7-gelf-units width=0.6}
@@ -73,6 +79,9 @@ $|z| > \lVert a \rVert$ için $z - a = z (1 - a / z)$ yazın. Bu, @prop:gelf-uni
 @prop:sptr-resolvent-identity rezolvent özdeşliği aynı ispatla geçerlidir. $f \in A^*$ için @lem:sptr-cauchy-riemann lemmasının 1. maddesi, $f(R(z)^2 x)$ yerine $f(R(z)^2)$ ile, $g(z) = f(R(z))$ için geçerlidir. $\sigma(a)$'nın boş olduğunu varsayalım. O zaman @thm:sptr-nonempty teoreminin ispatı her $f \in A^*$ için $f(a^{-1}) = 0$ verir. Burada $a a^{-1} = 1 \ne 0$ olduğundan $a^{-1} \ne 0$'dır. Normlayan bir fonksiyonel (@exr:hahn-complex-real), $f(a^{-1}) = \lVert a^{-1} \rVert \ne 0$ olan bir $f$ verir; bu bir çelişkidir.
 :::
 
+::: lean prop:gelf-spectrum
+:::
+
 ::: proposition prop:gelf-radius (Gelfand formülü)
 Her $a \in A$ için şu geçerlidir:
 $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^n \rVert^{1/n} . $$
@@ -80,6 +89,9 @@ $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^
 
 ::: proof
 @prop:sptr-polynomial-mapping önermesinin ispatı $z \in \sigma(a)$ için $z^n \in \sigma(a^n)$ verir, dolayısıyla $r(a)^n \le r(a^n) \le \lVert a^n \rVert$ olur. Öteki sınır için, @thm:sptr-gelfand teoreminin ispatını $h(z) = z^{n+1} f(R(z))$ ve $f \in A^*$ ile izleyin. $h$'nin büyük bir çember üzerindeki ortalaması $f(a^n)$'dir, dolayısıyla $|f(a^n)| \le C_\rho \rho^{n+1} \lVert f \rVert$ olur. $f(a^n) = \lVert a^n \rVert$ ve $\lVert f \rVert = 1$ olan normlayan bir fonksiyonel, her $\rho > r(a)$ için $\lVert a^n \rVert \le C_\rho \rho^{n+1}$ verir.
+:::
+
+::: lean prop:gelf-radius
 :::
 
 Spektrum cebire bağlıdır. $C(\mathbb{T})$ içinde $z$ fonksiyonunun $\overline{z}$ tersi vardır ve spektrumu $\mathbb{T}$'dir. Disk cebirinde ise spektrumu $\overline{\mathbb{D}}$'dir. @exr:sptr-gelfand-ring alıştırmasının 3. maddesi bunu polinomların $C(\mathbb{T})$ içindeki kapanışı için gösterdi; bu kapanış, maksimum modül ilkesi gereğince, disk cebirinin çembere kısıtlanmışıdır. Kısım 11.4 aynı olayı $\ell^1(\mathbb{Z})$ ve $\ell^1(\mathbb{N})$ içindeki $e_1$ için bulur.
@@ -94,6 +106,9 @@ $A$, sıfırdan farklı her elemanı tersinir olan birimli bir Banach cebiri ols
 
 ::: proof
 $a \in A$ olsun. @prop:gelf-spectrum gereğince bir $z \in \sigma(a)$ vardır. O zaman $z - a$ tersinir değildir, dolayısıyla $z - a = 0$ ve $a = z 1$ olur.
+:::
+
+::: lean thm:gelf-mazur
 :::
 
 Teorem karmaşık skalerler gerektirir. Gerçek sayılar üzerinde $\mathbb{C}$, boyutu $2$ olan bir Banach bölme cebiridir. Kısım 11.3, teoremi değişmeli bir Banach cebirinin bölüm cebirlerine uygular.

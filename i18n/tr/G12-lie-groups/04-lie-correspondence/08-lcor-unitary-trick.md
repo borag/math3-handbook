@@ -1,7 +1,7 @@
 ---
 title: "Weyl'in hilesi"
 source: content/G12-lie-groups/04-lie-correspondence/08-lcor-unitary-trick.md
-source_hash: "1862924c"
+source_hash: "cbace5a8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Birbirine ait olan dört temsilin değişmez alt uzayları aynıdır. Bu dört t
 :::
 
 ::: proof
-*Cebirler.* @eq:gliea-skew-hermitian gereğince her $Z \in \mathfrak{sl}(n, \mathbb{C})$, biricik $X, Y \in \mathfrak{su}(n)$ ile $X + iY$'dir. Demek ki $\mathfrak{su}(n)$'nin gerçek doğrusal bir $\varphi$ temsilinin yalnız bir karmaşık doğrusal genişlemesi vardır, bu da $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$'dir ve @thm:lcor-not-matrix ispatındaki gibi $\mathfrak{sl}(n, \mathbb{C})$'nin bir temsilidir.
+*Cebirler.* @eq:gliea-skew-hermitian gereğince her $Z \in \mathfrak{sl}(n, \mathbb{C})$, biricik $X, Y \in \mathfrak{su}(n)$ ile $X + iY$'dir. Demek ki $\mathfrak{su}(n)$'nin gerçek doğrusal bir $\varphi$ temsilinin yalnız bir karmaşık doğrusal genişlemesi vardır, bu da $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$'dir. Parantezleri korur, çünkü $\varphi_{\mathbb{C}}([Z, Z']) = [\varphi_{\mathbb{C}}(Z), \varphi_{\mathbb{C}}(Z')]$ eşitliğinin iki tarafı da karmaşık çift doğrusaldır ve $Z, Z' \in \mathfrak{su}(n)$ için eşittir. Demek ki $\mathfrak{sl}(n, \mathbb{C})$'nin bir temsilidir.
 
 *Gruplar.* $SU(n)$ grubu basit bağlantılıdır (@thm:gsub-pi1-classical). Demek ki diferansiyel, $SU(n)$'nin pürüzsüz temsillerinden $\mathfrak{su}(n)$'nin temsillerine birebir örten bir dönüşümdür (@thm:lcor-integrate) ve her sürekli temsil pürüzsüzdür (@thm:gexp-continuous-smooth). @thm:gsub-polar gereğince $SL(n, \mathbb{C})$, $SU(n)$ ile bir gerçek vektör uzayının çarpımına difeomorftur. Demek ki o da basit bağlantılıdır. Dolayısıyla her $\varphi_{\mathbb{C}}$, $SL(n, \mathbb{C})$'nin bir $\Phi$ temsiline integrallenir ve $\varphi_{\mathbb{C}}$ karmaşık doğrusal olduğundan bu temsil holomorftur. $\Phi$'nin $SU(n)$'ye kısıtlamasının diferansiyeli $\varphi$'dir. Demek ki dört küme birebir eşlenir.
 

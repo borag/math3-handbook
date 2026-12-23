@@ -1,7 +1,7 @@
 ---
 title: "Peterson, Gorenstein ve Zierler"
 source: content/D5-coding-theory/08-berlekamp-welch/04-bwd-pgz.md
-source_hash: "55d39785"
+source_hash: "807a9373"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $$ Y_l = - \frac{\Omega(X_l^{-1})}{\Lambda'(X_l^{-1})} . $$ {#eq:bwd-forney}
 Çarpım kuralı (@prop:sepn-derivative-rules) $\Lambda' = -\sum_r X_r \prod_{m \ne r} (1 - X_m x)$ verir. $x = X_l^{-1}$'de yalnızca $r = l$ olan terim kalır, dolayısıyla $\Lambda'(X_l^{-1}) = -X_l \prod_{m \ne l} (1 - X_m X_l^{-1})$'dir. Bu 0 değildir ve @eq:bwd-omega-value değerinin ona oranı $-Y_l$'dir.
 :::
 
+::: lean thm:bwd-forney
+:::
+
 $\Lambda$ ile $\Omega$'nın ortak bir sabit çarpanı önemli değildir. @ex:bwd-key örneğinde $\Lambda' = 10x = 3x$'tir. $X_1 = 3$'ün tersi 5'tir ve $Y_1 = -\Omega(5)/\Lambda'(5) = -6/1 = 1$'dir. $X_2 = 4$'ün tersi 2'dir ve $Y_2 = -3/6 = 3$'tür.
 
 ::: algorithm alg:bwd-forney (Chien araması ve Forney formülüyle düzeltme)
@@ -59,6 +62,9 @@ $\Lambda$ ile $\Omega$'nın ortak bir sabit çarpanı önemli değildir. @ex:bwd
 4. $\deg \Lambda$'dan az sıfır bulunduysa ya da bir $\Lambda'(\alpha^{-i})$ 0 olduysa: başarısızlık bildirin
 5. yeni kelimenin $n - k$ sendromunu hesaplayın; en az biri 0 değilse başarısızlık bildirin
 6. yeni kelime çıktısını verin
+:::
+
+::: lean alg:bwd-forney
 :::
 
 Yeni kelime $y$'den en çok $\deg \Lambda \le t$ konumda farklıdır. Demek ki 5. adımdan geçen bir kelime, uzaklığı en çok $t$ olan kod kelimesidir.

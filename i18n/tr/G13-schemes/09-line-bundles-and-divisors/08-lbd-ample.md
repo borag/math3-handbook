@@ -1,7 +1,7 @@
 ---
 title: "Bol doğru demetleri"
 source: content/G13-schemes/09-line-bundles-and-divisors/08-lbd-ample.md
-source_hash: "fab11bd0"
+source_hash: "ec7a4c5b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\mathcal{O}(1)$'in kesitleri $\mathbb{P}^n$'nin noktalarını ayırır ve her koherent demetin bir burgudan sonra yeterince kesiti vardır (@thm:qcoh-serre). Bu iki özelliğin her biri, herhangi bir $\mathcal{L}$ için bir tanım olabilir. Bu kısmın ana teoremi, $\mathcal{L}$'nin bir kuvveti farkıyla, bunların uyuştuğunu söyler.
 
-::: definition def:lbd-ample (Çok bol ve bol)
+::: definition def:lbd-ample (Çok bol ve bol) {lean="none: Mathlib has no ample sheaves"}
 1. $X$, bir $A$ halkası üzerinde bir şema olsun. Bir $N \geq 0$ ve $A$ üzerinde, $\mathcal{L} \cong i^\ast\mathcal{O}(1)$ olan bir $i : X \to \mathbb{P}^N_A$ daldırması varsa $X$ üzerindeki $\mathcal{L}$ tersinir demeti, $A$'ya göre bir **çok bol tersinir demet**tir (very ample invertible sheaf).
 2. $X$ bir Noether şeması olsun. $X$ üzerindeki her $\mathcal{F}$ koherent demeti için öyle bir $n_0$ varsa ki bütün $n \geq n_0$ için $\mathcal{F} \otimes \mathcal{L}^n$ global üreteçli olsun, $X$ üzerindeki $\mathcal{L}$ tersinir demeti bir **bol tersinir demet**tir (ample invertible sheaf).
 :::
@@ -19,7 +19,7 @@ Bunlar Hartshorne'un tanımlarıdır. Grothendieck daldırmanın, bir $\mathcal{
 
 “Çok bol” $A$'ya bağlıdır, “bol” ise bağlı değildir. Afin bir Noether şeması üzerindeki $\mathcal{O}$ demetini alın: orada her koherent demet global üreteçlidir, dolayısıyla $\mathcal{O}$ boldur. Aynısı böyle bir şemanın bir $W$ açık alt şeması üzerinde, örneğin orijini çıkarılmış düzlem üzerinde de geçerlidir. $W$ üzerindeki bir koherent demet, @prop:qcoh-extend-coherent gereğince bir koherent demete genişler ve onun kesitleri kısıtlanır.
 
-::: lemma lem:lbd-ample-rules (Kuvvetler ve kapalı alt şemalar)
+::: lemma lem:lbd-ample-rules (Kuvvetler ve kapalı alt şemalar) {lean="none: the statement uses ample sheaves, which Mathlib does not have"}
 $X$ bir Noether şeması ve $\mathcal{L}$, $X$ üzerinde tersinir olsun.
 
 1. $m \geq 1$ için $\mathcal{L}$ demeti, ancak ve ancak $\mathcal{L}^m$ bol ise boldur.
@@ -31,7 +31,7 @@ $X$ bir Noether şeması ve $\mathcal{L}$, $X$ üzerinde tersinir olsun.
 2. $\mathcal{G}$, $Z$ üzerinde koherent olsun. O zaman $j_\ast\mathcal{G}$ koherenttir. $j_\ast\mathcal{G} \otimes \mathcal{L}^n$ global üreteçli ise $\mathcal{G} \otimes (j^\ast\mathcal{L})^n$ geri çekmesi de öyledir, çünkü $j^\ast j_\ast\mathcal{G} = \mathcal{G}$'dir.
 :::
 
-::: theorem thm:lbd-ample (Bol, bir kuvvetin çok bol olması demektir)
+::: theorem thm:lbd-ample (Bol, bir kuvvetin çok bol olması demektir) {lean="none: the statement uses ample sheaves, which Mathlib does not have"}
 $A$ bir Noether halkası, $X$, $A$ üzerinde sonlu tipli bir şema ve $\mathcal{L}$, $X$ üzerinde tersinir olsun. O zaman $\mathcal{L}$, ancak ve ancak bir $m \geq 1$ için $\mathcal{L}^m$, $A$'ya göre çok bol ise boldur.
 :::
 

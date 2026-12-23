@@ -1,7 +1,7 @@
 ---
 title: "Görülmeyen hatalar"
 source: content/D5-coding-theory/10-macwilliams/01-macw-opening.md
-source_hash: "4993954f"
+source_hash: "effa8088"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,11 +12,17 @@ Yalnızca hata saptayan bir kod tek bir tür yanlış yapar: kanal, gönderilen 
 $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan bir doğrusal kod ve $A_i$, Hamming ağırlığı $i$ olan kod kelimelerinin sayısı olsun. $(A_0, A_1, \dots, A_n)$ listesine $C$'nin **ağırlık dağılımı** (weight distribution) denir.
 :::
 
+::: lean def:macw-weight-distribution
+:::
+
 Demek ki $A_0 = 1$ ve $\sum_i A_i = |C|$'dir. $C \ne \{0\}$'ın en küçük uzaklığı $d$ ise $0 < i < d$ için $A_i = 0$ ve $A_d > 0$'dır.
 
 ::: definition def:macw-weight-enumerator (Ağırlık sayacı)
 $C$'nin **ağırlık sayacı** (weight enumerator) şu polinomdur:
 $$ W_C(x, y) = \sum_{c \in C} x^{n - \operatorname{wt}(c)} y^{\operatorname{wt}(c)} = \sum_{i=0}^{n} A_i \, x^{n-i} y^i . $$ {#eq:macw-enumerator}
+:::
+
+::: lean def:macw-weight-enumerator
 :::
 
 Her sıfır harfi bir $x$ çarpanı, sıfırdan farklı her harf bir $y$ çarpanı verir. $\{0\}$ kodunun ağırlık sayacı $x^n$'dir. $\mathbb{F}_q^n$ uzayının tamamınınki $(x + (q - 1)y)^n$'dir, çünkü her harf ya 0'dır ya da öteki $q - 1$ harften biridir. İkili tekrar kodununki $x^n + y^n$, $[7, 4]$ Hamming kodununki $x^7 + 7x^4y^3 + 7x^3y^4 + y^7$'dir.
@@ -28,6 +34,9 @@ $$ P_{\mathrm{ud}}(C, p) = \sum_{i=1}^{n} A_i \, p^i (1 - p)^{n-i} = W_C(1 - p, 
 
 ::: proof
 $c \in C$ gönderilsin ve $c + z$ ulaşsın (@def:chan-bsc). $C$ doğrusal olduğu için ancak ve ancak $z \in C$ ise $c + z \in C$ olur. Demek ki hata, ancak ve ancak $z$ sıfırdan farklı bir kod kelimesiyse saptanmaz. Ağırlığı $i$ olan sabit bir $z$ kelimesi $p^i (1 - p)^{n-i}$ olasılıkla ortaya çıkar ve ağırlığı $i$ olan $A_i$ kod kelimesi vardır.
+:::
+
+::: lean prop:macw-undetected
 :::
 
 ::: example ex:macw-hamming-undetected (Uzunluğu 7 olan Hamming kodu)

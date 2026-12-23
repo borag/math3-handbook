@@ -1,7 +1,7 @@
 ---
 title: "Serbest Lie cebirleri"
 source: content/A9-lie-algebras/10-enveloping-pbw/06-pbw-free.md
-source_hash: "980caeb5"
+source_hash: "dea8268e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $X$ kümesi üzerindeki serbest Lie cebiri, $X$'in elemanlarının parantezl
 $R$, $N(X)$'in,
 $$ a \cdot a , \qquad a \cdot (b \cdot c) + b \cdot (c \cdot a) + c \cdot (a \cdot b) \qquad (a, b, c \in N(X)) $$ {#eq:pbw-free-relators}
 elemanlarından, $N(X)$'in elemanlarıyla soldan ya da sağdan herhangi sayıda çarpmayla ortaya çıkan bütün elemanların gerdiği alt uzayı olsun. Parantezi $[a + R, b + R] = a \cdot b + R$ olan $\mathcal{L}(X) = N(X)/R$ bölüm cebirine $X$ üzerindeki **serbest Lie cebiri** (free Lie algebra) denir.
+:::
+
+::: lean def:pbw-free
 :::
 
 $R$, $N(X)$ ile çarpma altında kapalı olduğundan parantez iyi tanımlıdır. @eq:pbw-free-relators elemanları $R$'de olduğundan parantez alternedir ve Jacobi özdeşliğini sağlar. Demek ki $\mathcal{L}(X)$ bir Lie cebiridir ve onu $X$'in elemanlarının sınıfları üretir.
@@ -34,6 +37,9 @@ $M$ bir Lie cebiri ve $g \colon X \to M$ herhangi bir dönüşüm olsun. Her $x 
 $G$'yi ağaçlar üzerinde, yaprak sayısı üzerinde tümevarımla $G(x) = g(x)$ ve $G((u, v)) = [G(u), G(v)]$ ile tanımlayın ve onu doğrusal olarak $N(X)$'e genişletin. O zaman $G(a \cdot b) = [G(a), G(b)]$'dir. $M$'nin aksiyomları $G$'nin @eq:pbw-free-relators elemanlarını $0$'a gönderdiğini söyler. Demek ki $R$'nin tamamını $0$'a gönderir ve $\mathcal{L}(X)$ üzerinde bir homomorfizma verir. $X$, $\mathcal{L}(X)$'i ürettiğinden bu, biricik homomorfizmadır.
 :::
 
+::: lean prop:pbw-free-universal
+:::
+
 ## Serbest birleşmeli cebirin içinde
 
 Bu tanımda bir elemanın ne zaman $0$ olduğunu görmek zordur. PBW teoremi daha iyi bir resim verir. $k\langle X \rangle$ serbest cebirinde (@def:talg-free-algebra) kelimeler bir taban oluşturur, dolayısıyla orada hesap yapabiliriz.
@@ -46,6 +52,9 @@ Bu tanımda bir elemanın ne zaman $0$ olduğunu görmek zordur. PBW teoremi dah
 ::: proof
 1. @prop:pbw-free-universal gereğince $x \mapsto x$ olan bir $j \colon \mathcal{L}(X) \to k\langle X \rangle$ Lie cebiri homomorfizması vardır. @thm:pbw-universal gereğince bu, bir $F \colon U(\mathcal{L}(X)) \to k\langle X \rangle$ cebir homomorfizmasına genişler. Öteki yönde, $k\langle X \rangle$, tabanı $X$ olan uzayın tensör cebiridir. Demek ki @thm:talg-universal gereğince $x \mapsto \iota(x)$ olan bir $G \colon k\langle X \rangle \to U(\mathcal{L}(X))$ homomorfizması vardır. $U(\mathcal{L}(X))$ cebirini $\iota(\mathcal{L}(X))$ üretir. $\iota$ bir Lie cebiri homomorfizması olduğundan onu $x \in X$ olan $\iota(x)$ elemanları üretir. Hem $G \circ F$ hem de $F \circ G$ üreteçleri sabit bırakır, dolayısıyla birim dönüşümdürler.
 2. $j = F \circ \iota$'dır. Burada $\iota$, @cor:pbw-injective gereğince birebirdir ve $F$ birebir örtendir. Demek ki $j$ birebirdir. Görüntüsü $X$ ile üretilen alt cebirdir.
+:::
+
+::: lean thm:pbw-free-envelope
 :::
 
 Demek ki $[x, [x, y]]$'yi $k\langle x, y \rangle$'nin $xxy - 2xyx + yxx$ elemanı olarak okuyabiliriz.

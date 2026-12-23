@@ -1,7 +1,7 @@
 ---
 title: Düzlemde konikler
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "19425047"
+source_hash: "fe009ea9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Her adım tersine çevrilebilir, bu yüzden bu listedeki her eğri, bu verilerle
 
 ## İki odak
 
-::: theorem thm:cnq-two-foci (İki odaklı tanımlar)
+::: theorem thm:cnq-two-foci (İki odaklı tanımlar) {lean="none: the proof is long and is left to a later pass"}
 $|F_1 F_2| = 2c$ olan $F_1 \ne F_2$ noktaları verilsin ve $a > 0$ olsun.
 
 1. $a > c$ ise $|PF_1| + |PF_2| = 2a$ koşulunu sağlayan $P$ noktalarının kümesi, odakları $F_1$, $F_2$ ve dış merkezliği $c/a$ olan elipstir.
@@ -63,7 +63,7 @@ Madde 2, $|PF_1| = |e x - a|$ ve $|PF_2| = |e x + a|$ ile ve $b^2 = c^2 - a^2$ a
 
 $K$, $\mathbb{R}^3$ içinde $x^2 + y^2 = z^2 \tan^2 \alpha$ çift konisi olsun. Tepe noktası $V = 0$, ekseni $z$ ekseni ve yarı açısı $\alpha$'dır, $0 < \alpha < \pi/2$. $\Pi$, $V$'yi içermeyen bir düzlem olsun ve $\beta \in [0, \pi/2]$, $\Pi$ ile eksen arasındaki açı olsun. $K$ ve $\Pi$ için bir **Dandelin küresi** (Dandelin sphere), $K$'ye bir çember boyunca ve $\Pi$'ye bir noktada değen küredir.
 
-::: theorem thm:cnq-dandelin (Dandelin teoremi)
+::: theorem thm:cnq-dandelin (Dandelin teoremi) {lean="none: the statement uses cones and Dandelin spheres, which this library has not defined yet"}
 $K$ ve $\Pi$ için bir Dandelin küresi $S$ vardır. Bu küre $\Pi$'ye $F$ noktasında ve $K$'ye $\sigma$ düzlemindeki bir çember boyunca değsin.
 
 1. $\beta = \pi/2$ ise $\Pi \cap K$ kesiti merkezi $F$ olan bir çemberdir.
@@ -92,7 +92,7 @@ $\cos\beta / \cos\alpha$ dış merkezliği, düzlem koninin doğrularından daha
 
 Bir koniğin teğet doğrusu, onunla bir çift katlı noktada kesişen doğrudur. @sec:cnq-five-points kısmı bunu kesin olarak tanımlar (@def:cnq-tangent). Burada bir olguyu kullanırız. $q$, sıfır kümesi bu konik olan ikinci dereceden bir polinom olsun. $q$, koniğin bir $P$ noktasından geçen bir doğru üzerinde $P$ dışında pozitifse, bu doğru $P$'deki teğettir. Gerçekten, $t \mapsto q(P + t v)$ en çok ikinci dereceden bir polinomdur, $t = 0$'da $0$'dır ve başka yerde pozitiftir, bu yüzden $t = 0$ çift katlı köktür.
 
-::: proposition prop:cnq-reflective (Yansıma özelliği)
+::: proposition prop:cnq-reflective (Yansıma özelliği) {lean="none: the proof is long and is left to a later pass"}
 1. $P$, odakları $F_1$ ve $F_2$ olan bir elipsin noktası olsun. $P$'deki teğet, $PF_1$ ve $PF_2$ ile eşit açılar yapar.
 2. $P$, odağı $F$ ve doğrultmanı $d$ olan bir parabolün noktası olsun ve $D$, $P$'den $d$'ye inilen dikmenin ayağı olsun. $P$'deki teğet $FPD$ açısını ikiye böler.
 :::

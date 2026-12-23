@@ -1,7 +1,7 @@
 ---
 title: "Gerçek formlar"
 source: content/A9-lie-algebras/04-killing-form/08-kill-real-forms.md
-source_hash: "34cae5fe"
+source_hash: "040dc89d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $\varphi \colon L \to L'$, bir $k$ cismi üzerindeki Lie cebirlerinin bir izomor
 $z \in L'$ için $[\varphi(x), z] = \varphi([x, \varphi^{-1}(z)])$'dir. Demek ki $\operatorname{ad} \varphi(x) = \varphi \operatorname{ad} x\, \varphi^{-1}$ ve
 $$ \operatorname{tr}(\operatorname{ad} \varphi(x) \operatorname{ad} \varphi(y)) = \operatorname{tr}(\varphi \operatorname{ad} x \operatorname{ad} y\, \varphi^{-1}) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) . $$
 $k = \mathbb{R}$ olsun. $L$'nin, üzerinde $x \neq 0$ için $\kappa_L(x, x) > 0$ olan bir $U$ alt uzayı, aynı özelliği taşıyan bir $\varphi(U)$ alt uzayına gider ve $\varphi^{-1}$ ile geri döner. Aynısı $< 0$ ile de geçerlidir. Sylvester yasası (@thm:form-sylvester) gereğince imza, böyle alt uzayların en büyük boyutlarının çiftidir.
+:::
+
+::: lean prop:kill-iso
 :::
 
 İmzayı, A2'deki gibi (@def:form-signature), (pozitif karelerin sayısı, negatif karelerin sayısı) çifti olarak yazarız. $\mathfrak{sl}_2(\mathbb{R})$ için $h$, $e + f$ ve $e - f$ vektörleri $\kappa$'ya göre ortogonaldir ve değerleri $8$, $8$ ve $-8$'dir. $\mathfrak{so}_3$ için $\kappa(u, u) = -2|u|^2$'dir. Demek ki imzalar $(2, 1)$ ve $(0, 3)$'tür (@fig:kill-signature).

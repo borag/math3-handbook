@@ -1,7 +1,7 @@
 ---
 title: "Uzayı dolduran yuvarlar"
 source: content/D5-coding-theory/03-hamming-golay/01-hgol-opening.md
-source_hash: "f2802497"
+source_hash: "f7199d76"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $t$ hatayı düzelten bir kodun, kod kelimelerinin etrafındaki $t$ yarıçaplı
 
 ::: definition def:hgol-perfect (Mükemmel kod)
 $A$, $q$ harfli bir alfabe ve $0 \le t \le n$ olsun. $A^n$'nin her kelimesi tek bir $c$ kod kelimesinin $B(c, t)$ yuvarındaysa, $C \subseteq A^n$ blok koduna, yarıçapı $t$ olan bir **mükemmel kod** (perfect code) denir.
+:::
+
+::: lean def:hgol-perfect
 :::
 
 A1'in $[7, 4, 3]$ kodu $t = 1$ ile bu özelliği taşır. $d = 3$ olduğu için 16 yuvarı kesişmez. Her yuvarda $1 + 7 = 8$ kelime vardır ve $16 \cdot 8 = 128 = 2^7$'dir, dolayısıyla açıkta kelime kalmaz (@fig:hgol-tiling).

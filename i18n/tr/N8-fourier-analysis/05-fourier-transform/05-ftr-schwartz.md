@@ -1,7 +1,7 @@
 ---
 title: "Schwartz uzayı"
 source: content/N8-fourier-analysis/05-fourier-transform/05-ftr-schwartz.md
-source_hash: "dce455d7"
+source_hash: "21c96387"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Her mertebeden türevi olan ve bütün $\alpha$ ve $\beta$ çoklu indisleri için
 $$ \lVert f \rVert_{\alpha, \beta} = \sup_{x \in \mathbb{R}^n} \big| x^\alpha \, \partial^\beta f(x) \big| < \infty $$ {#eq:ftr-seminorm}
 koşulunu sağlayan $f : \mathbb{R}^n \to \mathbb{C}$ fonksiyonlarının $\mathcal{S}(\mathbb{R}^n)$ kümesine **Schwartz uzayı** (Schwartz space) denir. Elemanlarına **hızlı azalan fonksiyonlar** (rapidly decreasing functions) denir. Bir $f_k$ dizisi, bütün $\alpha$ ve $\beta$'lar için $\lVert f_k - f \rVert_{\alpha, \beta} \to 0$ ise $\mathcal{S}(\mathbb{R}^n)$'de $f$'ye yakınsar.
+:::
+
+::: lean def:ftr-schwartz
 :::
 
 $\lVert \cdot \rVert_{\alpha, \beta}$ büyüklükleri Schwartz yarı normlarıdır. Her biri bir yarı normdur ve birlikte fonksiyonları ayırırlar. N7, Bölüm 12 böyle bir yarı norm ailesi olan uzayları genel olarak inceler (@def:lcvx-locally-convex). Burada yalnızca onların tanımladığı dizi yakınsaklığı gerekir. $\mathcal{S}(\mathbb{R}^n)$'den kendi içine doğrusal bir $T$ dönüşümü, $\lVert Tf \rVert_{\alpha, \beta}$'ların her biri $f$'nin yarı normlarının sonlu bir toplamının bir sabit katıyla üstten sınırlıysa süreklidir. O zaman $f_k \to f$, $T f_k \to T f$ olmasını gerektirir.
@@ -42,6 +45,9 @@ $$ \lVert \hat f \rVert_{\alpha, \beta} \le (2\pi)^{|\beta| - |\alpha|} \, \lVer
 burada $C = (2\pi)^{|\beta| - |\alpha|} \int (1 + |x|^2)^{-n} \, dx$'tir. Leibniz kuralı $\partial^\alpha (x^\beta f)$'yi $c \, x^{\beta'} \partial^{\alpha'} f$ terimlerinin sonlu bir toplamı olarak yazar. $(1 + |x|^2)^n$ açılınca sağ taraf, $f$'nin yarı normlarının sonlu bir toplamından büyük değildir. Demek ki $\hat f$'nin her yarı normu sonludur ve dönüşüm süreklidir.
 :::
 
+::: lean thm:ftr-schwartz-invariant
+:::
+
 @fig:ftr-schwartz içindeki resim, hızlı azalan üç fonksiyonu dönüşümleriyle birlikte gösteriyor. Gauss fonksiyonu kendi dönüşümüdür. @prop:ftr-rules önermesinin 3 ve 4. maddeleri gereğince $x e^{-\pi x^2}$'nin dönüşümü tek fonksiyondur ve değerleri tamamen sanaldır; onu @exr:ftr-derivative-gaussian hesaplar. Yumuşatıcının desteği kompakttır, ama dönüşümününki değildir. Sıfırdan farklı bir fonksiyon ile dönüşümünün ikisi birden kompakt destekli olamaz, çünkü kompakt destekli bir fonksiyonun dönüşümü, $\xi$'nin bir tam fonksiyonuna genişler. Bölüm 11 bunu Paley-Wiener teoremi olarak ispatlar.
 
 ::: figure fig:ftr-schwartz {fig=n8-ftr-schwartz width=0.95}
@@ -56,6 +62,9 @@ $1 \le p < \infty$ olsun. O zaman $C_c^\infty(\mathbb{R}^n)$, dolayısıyla $\ma
 
 ::: proof
 $f \in L^p(\mathbb{R}^n)$ ve $\varepsilon > 0$ olsun. @thm:lsp-dense gereğince $\lVert f - g \rVert_p < \varepsilon$ olan kompakt destekli sürekli bir $g$ vardır. $\varphi$ bir yumuşatıcı olsun. @prop:lsp-mollify gereğince küçük $r > 0$ için $\lVert g * \varphi_r - g \rVert_p < \varepsilon$ olur. $g * \varphi_r$ fonksiyonunun desteği kompakttır. Her mertebeden türevi vardır, çünkü @thm:mct-parameter-derivative gereğince $\partial^\beta (g * \varphi_r) = g * \partial^\beta \varphi_r$'dir. Demek ki $g * \varphi_r \in C_c^\infty(\mathbb{R}^n)$'dir ve $f$'ye uzaklığı $2\varepsilon$'dan küçüktür. Son olarak $\mathcal{S}(\mathbb{R}^n) \subset L^p(\mathbb{R}^n)$'dir: her $f \in \mathcal{S}(\mathbb{R}^n)$ sınırlı ve integrallenebilirdir ve $|f|^p \le \lVert f \rVert_\infty^{p-1} |f|$ olur.
+:::
+
+::: lean prop:ftr-schwartz-dense
 :::
 
 Mathlib'de $\mathcal{S}(\mathbb{R}^n)$, @eq:ftr-seminorm yarı normlarıyla birlikte `SchwartzMap` adıyla bulunur; dönüşüm de onun sürekli bir doğrusal dönüşümü olarak bulunur. Adları bölümün notları verir.

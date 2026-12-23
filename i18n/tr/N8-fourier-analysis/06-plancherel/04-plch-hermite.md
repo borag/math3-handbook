@@ -1,7 +1,7 @@
 ---
 title: "Hermite fonksiyonları"
 source: content/N8-fourier-analysis/06-plancherel/04-plch-hermite.md
-source_hash: "013ce67d"
+source_hash: "39a72c4f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ H_{n+1}(y) = 2y H_n(y) - 2n H_{n-1}(y) . $$ {#eq:plch-hermite-recurrence}
 ::: definition def:plch-hermite (Hermite fonksiyonları)
 $n \ge 0$ için $n$-inci **Hermite fonksiyonu** (Hermite function) şudur:
 $$ h_n(x) = H_n(\sqrt{2\pi} \, x) \, e^{-\pi x^2} . $$
+:::
+
+::: lean def:plch-hermite
 :::
 
 Her $h_n$ bir polinom ile bir Gauss fonksiyonunun çarpımıdır, dolayısıyla $\mathcal{S}(\mathbb{R})$'dedir. $y = \sqrt{2\pi} \, x$ ile $\pi x^2 = \frac{y^2}{2}$ olur, dolayısıyla $h_n(x) = H_n(y) e^{-y^2/2}$ ve $h_0(x) = e^{-\pi x^2}$'dir.

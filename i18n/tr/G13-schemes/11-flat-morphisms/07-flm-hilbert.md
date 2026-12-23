@@ -1,7 +1,7 @@
 ---
 title: "Değişmeyen sayılar"
 source: content/G13-schemes/11-flat-morphisms/07-flm-hilbert.md
-source_hash: "46a01e35"
+source_hash: "e1488afd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $K$ bir cisim ve $Z \subseteq \mathbb{P}^n_K$, bir homojen $I$ idealiyle tanıml
 
 Bir $Z \subseteq \mathbb{P}^n_S$ ailesi için $s$ üzerindeki lif $\mathbb{P}^n_{\kappa(s)}$'nin bir kapalı alt şemasıdır ve boyutları $K = \kappa(s)$ üzerinde sayarız.
 
-::: proposition prop:flm-limit-hilbert (Limitin Hilbert polinomu aynıdır)
+::: proposition prop:flm-limit-hilbert (Limitin Hilbert polinomu aynıdır) {lean="none: the proof is long and is left to a later pass"}
 $A$, kesirler cismi $K$ olan bir ayrık değerleme halkası olsun ve $J$ ile $J_o$, @cor:flm-limit-ideal içindeki gibi olsun. O zaman her $m \ge 0$ için şu geçerlidir:
 $$ \dim_K\bigl(K[x_0, \dots, x_n]/JK[x_0, \dots, x_n]\bigr)_m = \dim_{\kappa(o)}\bigl(\kappa(o)[x_0, \dots, x_n]/J_o\bigr)_m . $$ {#eq:flm-limit-hilbert}
 Demek ki $Z^\ast$'ın ve düz limitinin Hilbert polinomları aynıdır.

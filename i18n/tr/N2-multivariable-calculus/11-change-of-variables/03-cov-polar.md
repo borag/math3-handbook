@@ -1,7 +1,7 @@
 ---
 title: Kutupsal koordinatlar
 source: content/N2-multivariable-calculus/11-change-of-variables/03-cov-polar.md
-source_hash: "c1b4d0dc"
+source_hash: "3ac67c06"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ \int_{-\infty}^{\infty} e^{-x^2} \, dx = \sqrt{\pi} . $$
 $I(a) = \int_{-a}^a e^{-x^2} \, dx$ olsun. @ex:mult-product gereğince $e^{-x^2 - y^2} = e^{-x^2} e^{-y^2}$ fonksiyonunun $Q_a = [-a, a]^2$ karesi üzerindeki integrali $I(a)^2$'dir. $D_a$ diski $Q_a$ içinde, $Q_a$ ise $D_{a\sqrt2}$ içinde yer alır. İntegrand pozitiftir, dolayısıyla @eq:cov-gauss-disc şunu verir:
 $$ \pi \big( 1 - e^{-a^2} \big) \le I(a)^2 \le \pi \big( 1 - e^{-2a^2} \big) . $$
 $a \to \infty$ iken iki sınır da $\pi$'ye yakınsar. Yani $I(a)^2 \to \pi$ olur ve $I(a) > 0$ olduğundan $I(a) \to \sqrt\pi$ bulunur. $e^{-x^2}$ fonksiyonunun $[0, \infty)$ üzerindeki integrali, integrand pozitif olduğu ve $[0, a]$ üzerindeki integraller $\sqrt\pi / 2$ ile sınırlı kaldığı için has olmayan integral olarak vardır. Dolayısıyla has olmayan integral, $I(a)$'nın limiti olan $\sqrt\pi$'ye eşittir.
+:::
+
+::: lean prop:gaussian-integral-polar
 :::
 
 @fig:cov-gaussian-polar, $z = e^{-x^2 - y^2}$ çan yüzeyini gösteriyor. Bu bir dönel yüzeydir, bu yüzden altındaki cismi $z$ ekseni etrafında ince halkalara kesmek doğaldır. $r$ yarıçapındaki halkanın alanı yaklaşık $2\pi r \, \Delta r$, yüksekliği $e^{-r^2}$'dir ve $r$ çarpanı, $r e^{-r^2}$ ifadesini integrallemeyi kolaylaştıran şeydir.

@@ -1,7 +1,7 @@
 ---
 title: "Riesz-Fréchet teoremi"
 source: content/N7-functional-analysis/02-hilbert-spaces/04-hilb-riesz.md
-source_hash: "67626b8e"
+source_hash: "46aff9bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $y = \overline{f(z)} \, z / \lVert z \rVert^2$ olsun. İç çarpım birinci yuva
 Norm için, Cauchy-Schwarz eşitsizliği $|f(x)| \le \lVert y \rVert \lVert x \rVert$, dolayısıyla $\lVert f \rVert \le \lVert y \rVert$ verir. Ayrıca $f(y) = \langle y, y \rangle = \lVert y \rVert^2$ olduğundan $y \ne 0$ iken $\lVert f \rVert \ge \lVert y \rVert$ olur.
 :::
 
+::: lean thm:hilb-riesz-frechet
+:::
+
 Bu sonuca **Riesz-Fréchet teoremi** (Riesz-Fréchet theorem) denir. $y$'ye $f$'nin vektörü diyoruz. Düzlemde $3 x_1 + 4 x_2$ fonksiyonelinin çekirdeği $(4, -3)$ vektörünün gerdiği doğrudur, $z = (3, 4)$ vektörü ona ortogonaldir ve $f(z) = 25 = \lVert z \rVert^2$ olur, dolayısıyla $y = z$'dir.
 
 Teoremdeki $y$ vektörü, iç çarpımın eşlenik doğrusal olduğu birinci yuvada durur. $\mathbb{C}^2$ üzerinde $f(z) = i z_1 + z_2$ fonksiyonelinin vektörü $y = (-i, 1)$'dir, çünkü $\langle y, z \rangle = \overline{-i} \, z_1 + z_2 = i z_1 + z_2$ olur.
@@ -40,6 +43,9 @@ $H$ bir Hilbert uzayı olsun ve $J$, $y \in H$ elemanını $J y = \langle y, \cd
 
 ::: proof
 Teorem gereğince $J$ örten ve birebirdir, yine teorem gereğince normu korur. Eşlenik doğrusallık, iç çarpımın birinci yuvadaki eşlenik doğrusallığıdır.
+:::
+
+::: lean cor:hilb-dual
 :::
 
 Bölüm 3 bu fonksiyoneller uzayına $H$'nin duali der. Demek ki bir Hilbert uzayının duali, $\mathbb{K} = \mathbb{C}$ iken skalerleri eşlenik alınmış olarak, uzayın bir kopyasıdır.
@@ -54,6 +60,9 @@ $M$, bir $H$ Hilbert uzayının kapalı bir alt uzayı ve $g$, $M$ üzerinde sı
 
 ::: proof
 $M$ tam bir uzayda kapalıdır, dolayısıyla bir Hilbert uzayıdır. $y \in M$, $g$'nin $M$ içindeki vektörü olsun. O zaman $F(x) = \langle y, x \rangle$, $M$ üzerinde $g$ ile çakışır ve $\lVert F \rVert = \lVert y \rVert = \lVert g \rVert$ olur. $y \in M$ olduğundan $\langle y, x \rangle = \langle y, P_M x \rangle$ olur, dolayısıyla $F = g \circ P_M$'dir. $F'$ aynı normlu başka bir genişleme ve $w$ onun $H$ içindeki vektörü olsun. O zaman her $m \in M$ için $\langle w - y, m \rangle = 0$ olur, dolayısıyla $w - y \in M^\perp$'dir. @thm:hilb-decomposition gereğince $\lVert w \rVert^2 = \lVert y \rVert^2 + \lVert w - y \rVert^2$ olur. $\lVert w \rVert = \lVert y \rVert$ olduğundan $w = y$ elde ederiz.
+:::
+
+::: lean prop:hilb-extension
 :::
 
 Örneğin $M$, $\mathbb{R}^2$ içinde $(1, 1)$ vektörünün gerdiği doğru ve $g(t, t) = t$ olsun. $\langle y, (t, t) \rangle = t$ olduğundan $g$'nin $M$ içindeki vektörü $y = (\frac12, \frac12)$'dir. Demek ki $\lVert g \rVert = \frac{1}{\sqrt 2}$ olur ve genişleme $F(x) = \frac12 (x_1 + x_2)$'dir. $x \mapsto x_1$ genişlemesi de $M$ üzerinde $g$ ile çakışır, ama normu $1$'dir.

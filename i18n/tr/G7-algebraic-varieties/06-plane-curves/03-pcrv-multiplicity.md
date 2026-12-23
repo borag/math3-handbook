@@ -1,7 +1,7 @@
 ---
 title: "Katlılık ve teğetler"
 source: content/G7-algebraic-varieties/06-plane-curves/03-pcrv-multiplicity.md
-source_hash: "8d1bd535"
+source_hash: "d0445c7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ burada $f_j$, $0$ ya da derecesi $j$ olan bir formdur. $m_p(f) = m$ sayısı, $f
 $F$, $k[x, y, z]$ içinde sıfırdan farklı bir form ve $p \in \mathbb{P}^2$ olsun. O zaman $m_p(F)$ ve $F$'nin $p$'deki teğet doğruları, $p$'yi içeren bir afin parçada $F$'nin homojenlikten çıkarılmış hâlininkilerdir.
 :::
 
+::: lean def:pcrv-multiplicity
+:::
+
 $k$ cebirsel kapalı olduğundan $f_m$'nin çarpanlara ayrılışı vardır (@prop:pvar-line-hypersurface). Tanım, sıfırdan farklı her $f$ için, katlı çarpanlar varken de geçerlidir. Ancak ve ancak $f(p) \ne 0$ ise $m_p(f) = 0$ olur. $p$ birden çok afin parçada bulunduğundan tanımın ikinci kısmı bir ispat gerektirir (@prop:pcrv-invariant).
 
 $m_p(F) = 1$, $2$, $3$ olan bir noktaya sırasıyla *basit*, *çift katlı*, *üç katlı* nokta denir. Basit bir noktanın tek bir teğet doğrusu vardır.
 
 ::: definition def:pcrv-ordinary (Adi katlı nokta)
 $m \ge 2$ olsun. $m_p(F) = m$ olan bir $p$ noktasına, $F$'nin $p$'de $m$ farklı teğet doğrusu varsa, $F$'nin bir **adi katlı nokta**sı (ordinary multiple point) denir. Adi bir çift katlı noktaya *düğüm* de denir.
+:::
+
+::: lean def:pcrv-ordinary
 :::
 
 ::: example ex:pcrv-lemniscate (Lemniskat)

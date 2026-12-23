@@ -1,13 +1,16 @@
 ---
 title: "Reed-Solomon kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/02-rsb-rs.md
-source_hash: "cd3a2aff"
+source_hash: "42b0ef03"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:rsb-rs (Reed-Solomon kodu)
 $1 \le k \le n \le q$ olsun ve $\alpha_1, \dots, \alpha_n$, $\mathbb{F}_q$'nun birbirinden farklı elemanları olsun. Bu noktalarla $\operatorname{RS}_q[n, k]$ **Reed-Solomon kodu** (Reed-Solomon code), derecesi $k$'den küçük polinomların değerlendirme kodudur.
+:::
+
+::: lean def:rsb-rs
 :::
 
 Gösterim noktaları belirtmez. Noktalar kelimeler için önemlidir, ama parametreler için önemli değildir.
@@ -18,6 +21,9 @@ $1 \le k \le n \le q$ olsun. Noktaların her seçimi için $\operatorname{RS}_q[
 
 ::: proof
 $f \ne 0$'ın derecesi $k$'den küçük olsun. @thm:pring-roots gereğince en çok $k - 1$ kökü vardır, dolayısıyla kod kelimesinin en az $n - k + 1 \ge 1$ harfi sıfırdan farklıdır. Demek ki hiçbir $f \ne 0$ sıfır kelimesini vermez. Değerlendirme dönüşümü doğrusaldır, dolayısıyla birebirdir ve boyut $k$'dir. En küçük uzaklık, sıfırdan farklı en küçük ağırlıktır (@thm:lcod-min-weight), dolayısıyla $d \ge n - k + 1$'dir. Singleton sınırı (@thm:cbd-singleton) $d \le n - k + 1$ verir.
+:::
+
+::: lean thm:rsb-rs-mds
 :::
 
 @fig:rsb-mds içinde iki kod kelimesi birbirine olabildiğince yakındır.
@@ -48,6 +54,9 @@ Demek ki $V$, ancak ve ancak $\alpha_i$'ler birbirinden farklıysa tersinirdir.
 $j = 0, \dots, k - 1$ için $w_j(x) = (x - \alpha_1) \cdots (x - \alpha_j)$ ve $w_0 = 1$ olsun. Bu polinom, $x^j$ ile $1, \dots, x^{j-1}$'in bir bileşiminin toplamıdır. Demek ki $j$ satırına, üstündeki satırların katlarını ekleyerek $w_j(\alpha_1), \dots, w_j(\alpha_k)$ satırını elde edebiliriz. Bunu son satırdan başlayıp yukarı doğru yapın. Determinant değişmez. Yeni matriste $i \le j$ için $w_j(\alpha_i) = 0$'dır, dolayısıyla matris üst üçgenseldir. Köşegen elemanları $w_{i-1}(\alpha_i) = \prod_{l < i} (\alpha_i - \alpha_l)$'dir ve çarpımları iddiayı verir. Çarpım ancak ve ancak hiçbir çarpan sıfır değilse sıfırdan farklıdır.
 :::
 
+::: lean prop:rsb-vandermonde
+:::
+
 Demek ki $G$'nin herhangi $k$ sütunu bağımsızdır. @prop:cbd-mds-columns gereğince bu, @thm:rsb-rs-mds teoremini ikinci kez ispatlar. $\operatorname{RS}_{16}[15, 5]$ için program ayrıca beş sütunun 1000 rastgele seçimini yapar ve her seferinde rankı 5 bulur.
 
 ::: figure fig:rsb-vandermonde {fig=d5-rsb-vandermonde width=0.95}
@@ -61,6 +70,9 @@ Bir Reed-Solomon kodunun duali bir serbestlik daha, her konum için bir çarpan 
 ::: definition def:rsb-grs (Genelleştirilmiş Reed-Solomon kodu)
 $1 \le k \le n \le q$ olsun, $\alpha_1, \dots, \alpha_n \in \mathbb{F}_q$ birbirinden farklı, $v_1, \dots, v_n \in \mathbb{F}_q$ de sıfırdan farklı olsun. Bu noktalarla ve çarpanlarla, boyutu $k$ olan **genelleştirilmiş Reed-Solomon kodu** (generalized Reed-Solomon code), kısaca GRS kodu, şudur:
 $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg f < k \} . $$
+:::
+
+::: lean def:rsb-grs
 :::
 
 Bu kod, @def:lcod-equivalent anlamında $\operatorname{RS}_q[n, k]$'ye denktir. Demek ki o da bir $[n, k, n - k + 1]_q$ kodudur.

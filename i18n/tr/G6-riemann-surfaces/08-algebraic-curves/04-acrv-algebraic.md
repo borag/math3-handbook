@@ -1,7 +1,7 @@
 ---
 title: "Görüntü cebirseldir"
 source: content/G6-riemann-surfaces/08-algebraic-curves/04-acrv-algebraic.md
-source_hash: "d4af03bd"
+source_hash: "36d14f96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $n \geq 1$ olsun. $\mathbb{P}^n$'de bir **pürüzsüz projektif cebirsel eğri**
 
 1. $C$, boş olabilen bir homojen polinomlar kümesinin ortak sıfırlarının kümesidir;
 2. her $q \in C$ için, $C$ üzerinde sıfır olan ve $q$'daki gradyanları doğrusal bağımsız olan $n - 1$ homojen polinom vardır.
+:::
+
+::: lean def:acrv-projective-curve
 :::
 
 $n = 1$ için ikinci koşul boştur ve $C = \mathbb{P}^1$ biricik durumdur. @def:rsurf-projective-curve içindeki bir pürüzsüz projektif düzlem eğrisi, @prop:brc-plane-curve-genus gereğince bağlantılı olduğundan, $n = 2$ için bir örnektir.

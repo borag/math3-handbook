@@ -1,7 +1,7 @@
 ---
 title: "Kanonik eğriler ve düzlem eğrileri"
 source: content/G6-riemann-surfaces/08-algebraic-curves/06-acrv-canonical.md
-source_hash: "c79db1cc"
+source_hash: "ea5f490f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -142,6 +142,9 @@ yani $1, 2, 4, 7$ dışındaki bütün $m \geq 0$ tam sayılarıdır. $\tilde{\m
 *Boyut.* $\tilde{\mathcal{O}}/\tilde{\mathcal{O}}_8$ uzayının boyutu $8$'dir. $\mathcal{O}$'nun bu uzaydaki görüntüsünü, mertebesi $8$'den küçük olan tek terimliler, yani $1, a, b, a^2$ gerer. $0, 3, 5, 6$ mertebeleri birbirinden farklıdır, dolayısıyla bunlar bağımsızdır. Demek ki $\delta_q = 8 - 4 = 4$'tür.
 :::
 
+::: lean prop:acrv-hyperelliptic-closure
+:::
+
 Derece $5$'tir ve @eq:acrv-delta-genus, $X$'in bilinen cinsi olan $6 - 4 = 2$'yi verir. Burada $\delta$, @eq:acrv-semigroup içindeki $1, 2, 4, 7$ *boşluklarının* sayısıdır. $q$ yakınındaki denklem $b^3 = a^5 - b^5$'tir ve $b^3 = a^5$ sivri noktasının $\delta$'sı aynıdır (@exr:acrv-cusp).
 
 ::: algorithm alg:acrv-genus (Bir düzlem eğrisinin cinsi)
@@ -152,6 +155,9 @@ Girdi: indirgenemez bir $C$ düzlem eğrisinin $d \geq 1$ derecesi ve tekil nokt
 1. $g = (d - 1)(d - 2)/2$ olsun.
 2. Her $q$ tekil noktası için $g$'den $\delta_q$'yu çıkarın.
 3. $g < 0$ ise bir hata bildirin: verileri bunlar olan indirgenemez bir eğri yoktur. Aksi hâlde $g$'yi çıktı olarak verin.
+:::
+
+::: lean alg:acrv-genus
 :::
 
 *Doğruluk.* Bu, burada tekil noktaları düğüm olan eğriler için ispatlanan ve genel olarak alıntılanan @eq:acrv-delta-genus eşitliğidir. `curves` paketindeki `Genus` fonksiyonu bu algoritmadır.

@@ -1,7 +1,7 @@
 ---
 title: "Katlılık"
 source: content/A7-commutative-algebra/09-hilbert-samuel/08-hsam-multiplicity.md
-source_hash: "94e905f2"
+source_hash: "a410f342"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hilbert-Samuel polinomunun derecesi boyuttur. Baş katsayısı, noktanın ne kad
 
 ::: definition def:hsam-multiplicity (Katlılık)
 $(A, \mathfrak{m}, k)$, boyutu $d$ olan bir yerel Noether halkası, $\mathfrak{q}$ bir tanım ideali ve $M$ sonlu üreteçli bir $A$-modülü olsun. $e(\mathfrak{q}, M)$ katlılığı, $\chi_{\mathfrak{q}, M}(n)$ içinde $n^d$'nin katsayısının $d!$ katıdır. $e(A) = e(\mathfrak{m}, A)$ sayısına, $A$ için **yerel halkanın katlılığı** (multiplicity of a local ring) denir.
+:::
+
+::: lean def:hsam-multiplicity
 :::
 
 Demek ki $e(\mathfrak{q}, M) = \lim_{n \to \infty} d!\,\ell(M/\mathfrak{q}^nM)/n^d$ olur; @cor:hsam-module-dimension gereğince $d(M) \le d$ olduğundan limit vardır. Çarpan $d(M)$'yi değil $d = \dim A$'yı kullanır ve bu, sayıyı toplamsal yapar. @cor:hsam-completion gereğince $e(\hat{A}) = e(A)$ olur.
@@ -28,6 +31,9 @@ $A$, $\mathfrak{q}$, $M$ ve $d$, @def:hsam-multiplicity tanımındaki gibi olsun
 3. Burada $\mathfrak{q}^nM \subseteq \mathfrak{q}'^nM$, dolayısıyla $\ell(M/\mathfrak{q}^nM) \ge \ell(M/\mathfrak{q}'^nM)$ olur. $n^d$'ye bölün ve $n$'yi büyütün.
 :::
 
+::: lean prop:hsam-multiplicity-rules
+:::
+
 Boyut $0$ iken polinom $\ell(M)$ sabitidir, çünkü büyük $n$ için $\mathfrak{q}^n = 0$ olur. Demek ki bir yerel Artin halkası için $e(A) = \ell(A)$'dır. Bu, A6'nın uzunluk hakkındaki bölümünde karşılaştığı durumdur. $k[x]/(f)$'nin, $f$'nin bir $\alpha$ kökündeki yerel halkası, $m$ kökün katlılığı olmak üzere $k[x]/((x - \alpha)^m)$'dir ve uzunluğu $m$'dir.
 
 ## Hiperyüzeyler ve düzlem eğrileri
@@ -40,6 +46,9 @@ $r \ge 1$ ile $R = k[x_1, \dots, x_r]_{(x_1, \dots, x_r)}$ ve $f \in k[x_1, \dot
 @prop:hsam-hypersurface-lengths gereğince $R$'nin polinomu, baş terimi $n^r/r!$ olan $\binom{n + r - 1}{r}$'dir. $\dim R = r$ olduğundan $e(R) = 1$ buluruz. $s$ kez kullanılan Pascal kuralı gereğince $A$'nın polinomu şudur:
 $$ \binom{n + r - 1}{r} - \binom{n - s + r - 1}{r} = \sum_{j = 1}^{s} \binom{n - j + r - 1}{r - 1} . $$
 $s$ terimin her birinin baş terimi $n^{r - 1}/(r - 1)!$'dir. Demek ki $\dim A = d(A) = r - 1$ ve $e(A) = s$ olur.
+:::
+
+::: lean prop:hsam-plane-curve
 :::
 
 Demek ki bir $f = 0$ düzlem eğrisinin orijindeki katlılığı ancak ve ancak $f$'nin sıfırdan farklı bir doğrusal terimi varsa, yani orijin pürüzsüz bir nokta ise $1$'dir. $y^2 = x^2 + x^3$ düğümünün ve $y^2 = x^3$ sivri noktasının katlılığı $2$'dir, $xz = y^2$ konisinin tepe noktasınınki de öyle. Bu sayı düğümü sivri noktadan ayırt etmez. Teğet konileri ayırt eder.

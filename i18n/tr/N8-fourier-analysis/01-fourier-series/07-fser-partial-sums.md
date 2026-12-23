@@ -1,7 +1,7 @@
 ---
 title: "Teklik ve mutlak yakınsaklık"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "62403ce4"
+source_hash: "3497552d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 @thm:fser-uniqueness gereğince hemen her yerde $f = g$ olur. $f$ sürekliyse $f - g$ süreklidir ve hemen her yerde $0$'dır, dolayısıyla her yerde $f = g$ olur.
 :::
 
+::: lean thm:fser-absolute-convergence
+:::
+
 ::: corollary cor:fser-c2-convergence (Pürüzsüz bir fonksiyon için yakınsaklık) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 $f \in C^1(\mathbb{T})$ ve $f'$ parçalı $C^1$ olsun. O zaman $N \ge 1$ için şu geçerlidir:
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
@@ -56,6 +59,9 @@ $$ \sum_{k \text{ tek}} \frac{1}{k^2} = \frac{\pi^2}{8} , \qquad \sum_{n = 1}^{\
 
 ::: proof
 @eq:fser-triangle-sum içinde $\theta = 0$ alın: $0 = \frac{\pi}{2} - \frac{4}{\pi} \sum_{k \text{ tek}} k^{-2}$. İkinci toplam için, çift numaralı terimler $\sum_m (2m)^{-2} = \frac14 \sum_n n^{-2}$'dir. Demek ki $\frac34 \sum_n n^{-2} = \pi^2/8$ olur.
+:::
+
+::: lean cor:fser-odd-squares
 :::
 
 N7 ikinci toplamı, testere dişi için Parseval özdeşliğinden buldu (@prop:hilb-basel). Burada ise bir noktadaki yakınsaklıktan gelir. Kısmi toplamın hatası şudur:
@@ -95,6 +101,9 @@ $[0, 2\pi]$ üzerinde $g(x) = \frac{\pi^2}{6} - \frac{\pi x}{2} + \frac{x^2}{4}$
 $$ \hat g(n) = \frac{\widehat{g'}(n)}{i n} = \frac{1}{2 n^2} \qquad (n \ne 0) . $$
 Ayrıca $2\pi \hat g(0) = \int_0^{2\pi} g = \frac{\pi^3}{3} - \pi^3 + \frac{2\pi^3}{3} = 0$'dır. Katsayılar toplanabilir ve $g$ süreklidir, dolayısıyla @thm:fser-absolute-convergence gereğince her $x$ için şu geçerlidir:
 $$ g(x) = \sum_{n \ne 0} \frac{e^{i n x}}{2 n^2} = \sum_{k = 1}^{\infty} \frac{\cos k x}{k^2} . $$
+:::
+
+::: lean prop:fser-cosine-series
 :::
 
 @fig:fser-cosine-series içindeki resim kapalı biçimi N3'teki bantla birlikte gösteriyor.

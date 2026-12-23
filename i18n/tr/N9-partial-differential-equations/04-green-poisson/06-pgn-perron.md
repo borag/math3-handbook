@@ -1,7 +1,7 @@
 ---
 title: "Perron yöntemi"
 source: content/N9-partial-differential-equations/04-green-poisson/06-pgn-perron.md
-source_hash: "faae3075"
+source_hash: "d579b83b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu aile boş değildir, çünkü $m$ sabiti ona aittir. $g$ verisiyle Dirichlet 
 $g$ verisi için Perron çözümü şu fonksiyondur:
 $$ u_g(x) = \sup \{ v(x) : v \in S_g \} , \qquad x \in U . $$ {#eq:pgn-perron}
 Bir harmonik fonksiyonun böyle bir supremum olarak kurulmasına **Perron yöntemi** (Perron's method) denir.
+:::
+
+::: lean def:pgn-perron
 :::
 
 $M$ sabitiyle karşılaştırma gereğince her $v \in S_g$ için $v \le M$'dir. Demek ki supremum sonludur ve $m \le u_g \le M$'dir.
@@ -50,6 +53,9 @@ Bir sonraki kısmın gösterdiği gibi, $u_g$'nin sınırdaki limitleri yanlış
 
 ::: definition def:pgn-regular (Düzenli sınır noktası)
 $U$ sınırlı bir açık küme ve $x_0 \in \partial U$ olsun. $\partial U$ üzerindeki her sürekli $g$ için, $x \in U$ olmak üzere $x \to x_0$ iken $u_g(x) \to g(x_0)$ oluyorsa $x_0$'a **düzenli sınır noktası** (regular boundary point) denir.
+:::
+
+::: lean def:pgn-regular
 :::
 
 Düzenlilik için bir test, tek bir karşılaştırma fonksiyonu kullanır. $x_0$'da bir *engel*, $\bar U$ üzerinde sürekli ve $U$ üzerinde üst harmonik olan, $\beta(x_0) = 0$ ve $\bar U \setminus \{x_0\}$ üzerinde $\beta > 0$ koşullarını sağlayan bir $\beta$ fonksiyonudur.

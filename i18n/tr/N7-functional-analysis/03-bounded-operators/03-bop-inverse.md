@@ -1,7 +1,7 @@
 ---
 title: "Tersler ve Neumann serisi"
 source: content/N7-functional-analysis/03-bounded-operators/03-bop-inverse.md
-source_hash: "73890ce2"
+source_hash: "b4fa10f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \lVert V^n \rVert^2 \le \int_0^1 \!\! \int_0^x \frac{(x - y)^{2n-2}}{\big( (n
 $n \ge 1$ için $n^2 \le 2n (2n - 1)$ olduğundan bu en çok $1/n!^2$'dir.
 :::
 
+::: lean prop:bop-volterra-powers
+:::
+
 Demek ki $\lVert V \rVert = 2/\pi$ olmasına karşın $\lVert V^n \rVert^{1/n} \le (1/n!)^{1/n} \to 0$ olur. Bölüm 8, $\lVert T^n \rVert^{1/n}$'nin limitine $T$'nin spektral yarıçapı der ve $V$'nin spektrumunun $\{0\}$ olduğunu gösterir. @fig:bop-volterra-powers içindeki resim $V^n 1 = x^n/n!$ fonksiyonlarını gösteriyor.
 
 ::: figure fig:bop-volterra-powers {fig=n7-bop-volterra-powers width=0.7}
@@ -51,6 +54,9 @@ $$ r_\lambda(x, y) = \lambda \, e^{\lambda (x - y)} \ \text{ şu durumda: } y < 
 @prop:bop-volterra-powers gereğince $\sum_n \lVert \lambda^n V^n \rVert \le \sum_n |\lambda|^n/n! = e^{|\lambda|}$ olur. Demek ki @prop:cmap-neumann, $I - \lambda V$'yi tersinir yapar ve ters, normu en çok $e^{|\lambda|}$ olan $\sum_{n \ge 0} \lambda^n V^n$'dir. $\sum_{n = 1}^N \lambda^n V^n$ kısmi toplamı, çekirdeği
 $$ \rho_N(x, y) = \sum_{n = 1}^N \lambda^n \frac{(x - y)^{n-1}}{(n - 1)!} \qquad (y < x) , $$
 ve $y \ge x$ için $\rho_N = 0$ olan integral operatörüdür. Bu çekirdekler karede $r_\lambda$'ya düzgün yakınsar, dolayısıyla $L^2([0, 1]^2)$ içinde de yakınsar. $\rho_N - r_\lambda$'ya uygulanan @prop:bop-kernel-bound gereğince kısmi toplamlar $B(L^2[0, 1])$ içinde $R_\lambda$'ya yakınsar. Demek ki $\sum_{n \ge 1} \lambda^n V^n = R_\lambda$ olur.
+:::
+
+::: lean thm:bop-volterra-inverse
 :::
 
 Teorem, $f - \lambda V f = g$ Volterra denklemini her $g \in L^2[0, 1]$ için çözer:

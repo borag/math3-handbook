@@ -1,7 +1,7 @@
 ---
 title: "Hangi doğrular kesişir?"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/07-cubs-configuration.md
-source_hash: "de9b50be"
+source_hash: "91762b9a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 burada $e_1, \dots, e_6$, $\mathbb{Z}^6$'nın standart tabanı ve $e$ bunun toplamıdır. @eq:blw-form çarpımı $a_i \cdot a_j = 0$ verir ve $a_i \cdot b_j$, $e - e_j$'nin $i$ yerindeki bileşenidir. Aynı biçimde $a_i \cdot c_{jk}$, $e_j + e_k$'nin $i$ yerindeki bileşenidir. $i \ne j$ için $b_i \cdot b_j = 4 - 4 = 0$'dır. Son olarak $b_i \cdot c_{jk}$, $i \notin \{j, k\}$ ise $2 - 2 = 0$, değilse $2 - 1 = 1$'dir. Ayrıca $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$'dir. İki doğru ancak ve ancak çarpım $1$ ise kesişir.
 :::
 
+::: lean prop:cubs-meeting
+:::
+
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 $27$ doğrunun tablosu. Bir hücre, satırının ve sütununun doğruları kesişiyorsa doludur. Her satırda on dolu hücre vardır. Tablo bütün pürüzsüz kübik yüzeyler için aynıdır.
 :::
@@ -36,6 +39,9 @@ Pürüzsüz bir kübik yüzeyin $45$ tane üç teğetli düzlemi ve $216$ aykır
 
 ::: proof
 Her doğru $5$ tane üç teğetli düzlemdedir ve bu düzlemlerin her biri $3$ doğru içerir. Demek ki $27 \cdot 5/3 = 45$ düzlem vardır. Her doğru $16$ başka doğruya aykırıdır, dolayısıyla $27 \cdot 16/2 = 216$ çift vardır. $72$ sayısı @thm:cubs-group teoreminin ispatının bir parçasıdır.
+:::
+
+::: lean prop:cubs-numbers
 :::
 
 Bir *altılı*, $S$'nin herhangi ikisi aykırı olan altı doğrusundan oluşan bir kümedir. $a_1, \dots, a_6$ doğruları bir örnektir, $b_1, \dots, b_6$ ise bir başka örnektir.
@@ -73,6 +79,9 @@ $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 2\. madde gereğince bu, simetrilerin sayısıdır. Her altılının $6! = 720$ sıralanışı vardır ve $51\,840/720 = 72$'dir.
 :::
 
+::: lean thm:cubs-group
+:::
+
 İspat gereğince sayıların permütasyonları ve $s$ grubun tamamını üretir. A9'da bu grup, $E_6$ kök sisteminin Weyl grubu olarak yeniden ortaya çıkar. $s$ dönüşümünün geometrik bir anlamı vardır: $p_1, p_2, p_3$ noktalarıyla @prop:mrat-cremona önermesindeki kuadratik dönüşümden gelir.
 
 Her sıralı altılı geometriden de gelir: @thm:cubs-six-points teoremindeki gibi uygun bir dönüşüm için $a_1, \dots, a_6$ doğrularından oluşur (@exr:cubs-monodromy alıştırmasının 1. maddesi). Demek ki her altılı için, onun doğrularını büzen bir $S \to \mathbb{P}^2$ morfizması vardır.
@@ -83,6 +92,9 @@ Teoremin 2. maddesi gereğince $a_1, \dots, a_6$ altılısı için doğru olan, 
 
 ::: definition def:cubs-double-six (Çift altılı)
 $l_i$'nin $l_j'$ ile ancak ve ancak $i \ne j$ için kesiştiği bir $\{l_1, \dots, l_6\}$, $\{l_1', \dots, l_6'\}$ altılı çiftine **çift altılı** (double-six) denir.
+:::
+
+::: lean def:cubs-double-six
 :::
 
 Her altılı tam olarak bir çift altılıya aittir. Demek ki $72/2 = 36$ çift altılı vardır (@fig:cubs-double-six).

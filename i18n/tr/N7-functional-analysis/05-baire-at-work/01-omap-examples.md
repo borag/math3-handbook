@@ -1,7 +1,7 @@
 ---
 title: "Her noktada sınırlı"
 source: content/N7-functional-analysis/05-baire-at-work/01-omap-examples.md
-source_hash: "9754f42c"
+source_hash: "3801aaf2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\mathcal{P}$, $\lVert p \rVert_\infty = \max_{[0, 1]} |p|$ normlu gerçek polin
 1. $|T_k p| \le k \big( |p(1/k)| + |p(0)| \big) \le 2k \lVert p \rVert_\infty$. Alt sınır için $p_N(x) = (1 - x)^N$ olsun. O zaman $\lVert p_N \rVert_\infty = 1$ ve $|T_k p_N| = k \big( 1 - (1 - 1/k)^N \big)$ olur ve bu, $N \to \infty$ iken $k$'ye yakınsar.
 2. Ortalama değer teoremi gereğince, $0$ ile $1/k$ arasındaki bir $\xi_k$ için $T_k p = p'(\xi_k)$ olur ve $p'$, $0$'da süreklidir.
 3. $\mathcal{P}$ tam olsaydı 2. madde ve @thm:baire-uniform-boundedness, $\sup_k \lVert T_k \rVert < \infty$ verirdi. 1\. madde gereğince bu yanlıştır.
+:::
+
+::: lean prop:omap-polynomials
 :::
 
 Aynı formül, normları üzerinde aynı sınırlarla, $C[0, 1]$ üzerinde sınırlı $T_k$ fonksiyonelleri tanımlar ve $C[0, 1]$ tamdır. Demek ki aile $C[0, 1]$'in her noktasında sınırlı olamaz. @thm:baire-uniform-boundedness teoreminin 2. maddesi gereğince, $\sup_k |T_k f| = \infty$ olan $f$ fonksiyonları rezidüel bir küme, özel olarak yoğun bir küme oluşturur. $T_k \sqrt{x} = k \cdot k^{-1/2} = \sqrt{k}$ olduğundan $\sqrt{x}$ fonksiyonu bunlardan biridir. Her sürekli fonksiyon, $0$'daki kesen eğimleri sınırsız olan fonksiyonların düzgün limitidir.

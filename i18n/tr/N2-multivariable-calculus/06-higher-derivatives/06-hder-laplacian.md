@@ -1,7 +1,7 @@
 ---
 title: Laplace operatörü ve harmonik fonksiyonlar
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "55ac5562"
+source_hash: "10cad31b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \Delta f = \frac{\partial^2 f}{\partial x_1^2} + \dots + \frac{\partial^2 f}{
 
 ::: definition def:harmonic (Harmonik fonksiyonlar)
 $U \subseteq \mathbb{R}^n$ açık kümesinde $C^2$ sınıfından bir $u$ fonksiyonuna, $U$ üzerinde $\Delta u = 0$ ise $U$ üzerinde **harmonik** (harmonic) denir.
+:::
+
+::: lean def:harmonic
 :::
 
 $\Delta u = 0$ denklemi Laplace denklemidir. Dengeye ulaşmış bir cisimdeki sıcaklığı, yük bulunmayan bir bölgedeki elektrik alanının potansiyelini ve kütle çekiminin, onu oluşturan kütlelerin dışındaki potansiyelini betimler.
@@ -70,6 +73,9 @@ $U \subseteq \mathbb{R}^n$ açık olsun ve $u$, $U$ üzerinde $C^2$ sınıfında
 
 ::: proof
 $u$ fonksiyonunun $\mathbf{a} \in U$ noktasında bir yerel maksimumu olsun. Her $i$ için tek değişkenli $g(t) = u(\mathbf{a} + t\mathbf{e}_i)$ fonksiyonunun $t = 0$ noktasında yerel maksimumu vardır, dolayısıyla $g'(0) = 0$ olur (@thm:fermat-extremum). $g''(0) > 0$ olsaydı, @thm:second-derivative-test gereğince $g$ fonksiyonunun $0$ noktasında kesin bir yerel minimumu olurdu. O zaman küçük her $t \ne 0$ için $g(t) > g(0)$ olurdu ve bu, maksimum olmasıyla çelişirdi. Demek ki her $i$ için $g''(0) = \partial_i \partial_i u(\mathbf{a}) \le 0$ olur ve toplam $\Delta u(\mathbf{a}) \le 0$ verir. Bu, varsayımla çelişir.
+:::
+
+::: lean prop:hder-no-interior-max
 :::
 
 Harmonik bir fonksiyon için $\Delta u = 0$ olur, $\Delta u > 0$ değil. Bu yüzden önerme ona doğrudan uygulanmaz. Ama $u + \varepsilon \lVert \mathbf{x} \rVert^2$ fonksiyonunun Laplace operatörü $2n\varepsilon > 0$ olur ve @exr:hder-maximum-principle alıştırmasında bu hileyle, sınırlı bir açık küme üzerindeki harmonik bir fonksiyonun maksimumunu sınırda aldığı ispatlanır. @fig:hder-harmonic içindeki resim bir örnek gösterir.

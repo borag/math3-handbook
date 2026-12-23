@@ -1,7 +1,7 @@
 ---
 title: "Düz aileler"
 source: content/A7-commutative-algebra/12-flatness/08-flt-families.md
-source_hash: "a6808239"
+source_hash: "22e81874"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $A$ bir esas ideal bölgesi ve $M$ bir $A$-modülü olsun.
 ::: proof
 1. İlk cümle A6, @thm:injf-flat-torsion-free teoremidir. $a \neq 0$, $m \ne 0$ olmak üzere $am = 0$ ise $a$'yı bir tersinir eleman çarpı indirgenemez elemanların bir $\pi_1\pi_2 \cdots$ çarpımı olarak yazın. $i$, $\pi_i\pi_{i - 1} \cdots \pi_1 m = 0$ olan en küçük indis olsun. O zaman $\pi_i$, sıfırdan farklı $\pi_{i - 1} \cdots \pi_1 m$ elemanını sıfırlar.
 2. Burulması olmayan sonlu üreteçli bir modül serbesttir (A4, @cor:snf-torsion-free) ve serbest modüller düzdür.
+:::
+
+::: lean prop:flt-pid
 :::
 
 $k[t]$ üzerinde düz olmayan en basit modül $k[t]/(t)$'dir. Bu, $t = 0$ üzerinde bir noktadır ve doğrunun geri kalanı üzerinde hiçbir şey yoktur (@fig:flt-torsion). Burulma, ailenin, tabanın tek tek noktaları üzerinde duran ve yayılmayan bir parçasıdır.
@@ -133,10 +136,16 @@ Derecesi $n$ olan $S_n$ parçası, derecesi $n$ olan tek terimlilerin gerdiği s
 2. $S_n$, serbest bir $A^r$ modülünün ve $d_i$ ne $0$ ne de tersinir olmak üzere sonlu sayıda $A/(d_i)$ modülünün direkt toplamıdır. Bir $d_1$ varsa, $d_1$'i içeren bir $\mathfrak{p}$ asalı üzerindeki lifin boyutu, $(0)$ üzerindeki lifin $r$ olan boyutundan daha büyüktür. Demek ki böyle bir eleman yoktur ve $S_n$ serbesttir.
 :::
 
+::: lean prop:flt-hilbert
+:::
+
 Geometrik ifade daha azını ister. Her $i$ için, $S_{x_i}$ yerelleştirmesinde derecesi $0$ olan elemanlar düz bir $A$-modülü oluşturuyorsa $S$'nin $X$ projektif ailesi $A$ üzerinde düzdür. Aşağıdaki teorem, [@hartshorne1977, Teorem III.9.9] teoremidir. Onu, G13'te kullanılmak üzere, ispatsız ifade ediyoruz.
 
 ::: theorem thm:flt-hilbert-polynomial (Düz ailelerde Hilbert polinomları)
 $A$ bir Noether bölgesi ve $J$ homojen olmak üzere $S = A[x_0, \dots, x_m]/J$ olsun. $S$'nin projektif ailesi ancak ve ancak liflerin $P_{\mathfrak{p}}$ Hilbert polinomları $A$'nın bütün $\mathfrak{p}$ asalları için aynı ise $A$ üzerinde düzdür.
+:::
+
+::: lean thm:flt-hilbert-polynomial
 :::
 
 Bunu $A = k[t]$ üzerindeki iki aile üzerinde kontrol ediyoruz. Birincisi, $xy = t$'nin projektif biçimi olan $S = k[t][x, y, z]/(xy - tz^2)$'dir. $t$'nin değeri ne olursa olsun her lif halkası, üç değişkenli bir polinom halkasının, derecesi $2$ olan sıfırdan farklı bir forma göre bölüm halkasıdır. @eq:hsam-hypersurface-series gereğince Hilbert serisi $(1 + T)/(1 - T)^2$'dir, dolayısıyla her $\mathfrak{p}$ için $P_{\mathfrak{p}}(n) = 2n + 1$ olur. @prop:flt-hilbert gereğince $S$ düzdür, dolayısıyla aile de düzdür. $t \ne 0$ için lif pürüzsüz bir koniktir, $t = 0$ için bir doğru çiftidir ve ikisinin polinomu aynıdır.

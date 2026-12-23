@@ -1,7 +1,7 @@
 ---
 title: "Daha çok değişken"
 source: content/N9-partial-differential-equations/01-examples-classification/04-pcl-principal-symbol.md
-source_hash: "04afd649"
+source_hash: "e1b96fd0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $L = \sum_{|\alpha| \le m} a_\alpha(x) D^\alpha$, $U$ üzerinde $m$ mertebeli bi
 $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U , \ \xi \in \mathbb{R}^n , \quad \xi^\alpha = \xi_1^{\alpha_1} \cdots \xi_n^{\alpha_n} . $$
 :::
 
+::: lean def:pcl-symbol
+:::
+
 Sembol, en yüksek mertebeli terimlerde $\partial_{x_j}$ yerine $\xi_j$ sayısını koyar. Bazı kitaplar $i \xi_j$ kullanır; bu, $\sigma$'yı $i^m$ ile çarpar. @eq:pcl-linear-n için sembol, matrisi $M(x) = (a_{ij}(x))$ olan $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ kuadratik formudur. $M(x)$ gerçek ve simetrik olduğundan özdeğerleri gerçektir.
 
 ::: definition def:pcl-types-n ($n$ değişkende tipler)
@@ -25,6 +28,9 @@ $n \ge 2$ olsun. Bir $x$ noktasında $n_+$, $n_-$ ve $n_0$, $M(x)$'in sırasıyl
 1. $n_+ = n$ ya da $n_- = n$ ise $x$'te eliptiktir;
 2. $n_0 = 0$ ise ve $n_+$ ile $n_-$'den biri $1$, öteki $n - 1$ ise $x$'te hiperboliktir;
 3. $n_0 = 1$ ise ve öteki $n - 1$ özdeğerin işareti aynıysa $x$'te paraboliktir.
+:::
+
+::: lean def:pcl-types-n
 :::
 
 $n = 2$ için iki özdeğerin çarpımı $\det M = ac - b^2$'dir, dolayısıyla buradaki tanım ile @def:pcl-types uyuşur. $n \ge 3$ için bu üç tipin hiçbirinden olmayan denklemler vardır, örneğin işaretleri $(+, +, -, -)$ olanlar. Herhangi bir $m$ mertebeli bir operatöre, bütün gerçek $\xi \ne 0$ için $\sigma(x, \xi) \ne 0$ ise $x$'te eliptik denir. $m = 2$ ve $n \ge 2$ için bu yine 1. maddedir, çünkü $0$ dışında gerçek sıfırı olmayan bir kuadratik form tek bir işaret taşır.
@@ -60,6 +66,9 @@ $\varphi \in C^2(U)$ ve $S$ üzerinde $\nabla \varphi \ne 0$ olmak üzere $S = \
 
 ::: definition def:pcl-characteristic-surface (Karakteristik yüzey)
 $L$, baş sembolü $\sigma$ olan $m$ mertebeli bir doğrusal operatör olsun. $\sigma(x, \nabla \varphi(x)) = 0$ ise $S$ yüzeyi bir $x \in S$ noktasında $L$ için karakteristiktir. Bu, $S$'nin her noktasında geçerliyse $S$'ye **karakteristik yüzey** (characteristic surface) denir; hiçbir noktada geçerli değilse $S$ karakteristik olmayan bir yüzeydir.
+:::
+
+::: lean def:pcl-characteristic-surface
 :::
 
 $\sigma(x, s\xi) = s^m \sigma(x, \xi)$ olduğundan $\varphi$ fonksiyonu değil, yalnızca normalin yönü önemlidir.

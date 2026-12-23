@@ -1,7 +1,7 @@
 ---
 title: "Coxeter çizgeleri ve Dynkin diyagramları"
 source: content/A9-lie-algebras/09-dynkin-classification/03-dynk-diagrams.md
-source_hash: "ca6c072e"
+source_hash: "92dcc5e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Rankı $8$ olan bir Cartan matrisinin $64$ elemanı vardır ve bunların çoğu 
 
 ::: definition def:dynk-coxeter-graph (Coxeter çizgesi)
 $C$, $n$ elemanlı bir $\Delta$ tabanının Cartan matrisi olsun. $\Delta$'nın **Coxeter çizgesi**nin (Coxeter graph) köşeleri $1, \dots, n$'dir ve $i \neq j$ için $i$ ve $j$ köşeleri $c_{ij}c_{ji}$ ayrıtla birleştirilmiştir.
+:::
+
+::: lean def:dynk-coxeter-graph
 :::
 
 @eq:rsys-four-cos gereğince ayrıtların sayısı $4\cos^2\theta$'dır; burada $\theta$, $\alpha_i$ ile $\alpha_j$ arasındaki açıdır. Demek ki Coxeter çizgesi açıları kaydeder.
@@ -27,6 +30,9 @@ $C$, $n$ elemanlı bir $\Delta$ tabanının Cartan matrisi olsun. $\Delta$'nın 
 
 ::: definition def:dynk-diagram (Dynkin diyagramı)
 Her çift katlı ve her üç katlı ayrıtına bir ok konmuş Coxeter çizgesine $\Delta$'nın **Dynkin diyagramı** (Dynkin diagram) denir. Ok, uzun olan kökten kısa olana doğru gösterir.
+:::
+
+::: lean def:dynk-diagram
 :::
 
 İki diyagramın bir izomorfizması, köşeler arasında, ayrıt sayılarını ve okları koruyan birebir örten bir dönüşümdür. İki diyagram izomorfsa onlara aynı deriz.
@@ -65,6 +71,9 @@ Bir kök sistemi, ancak ve ancak bir tabanının Dynkin diyagramı bağlantılı
 Diyagram, ancak ve ancak $\Delta$, aralarında ayrıt olmayan, boş olmayan iki alt kümenin birleşimi ise bağlantılı değildir. Ayrıt olmaması ortogonal olmak demektir. Demek ki birinci iddia @prop:rsys-irreducible-base önermesidir.
 
 İkinci iddia için $\Phi$, indirgenemez parçaları $\Phi_1, \dots, \Phi_m$'nin ortogonal birleşimi olsun ve $\Delta_k = \Delta \cap \Phi_k$ koyalım. Bir $\beta \in \Phi_k$ kökü $\Delta$'nın bir bileşimidir. Parçaların gerdiği uzaylar birbirine ortogonaldir, dolayısıyla bileşimde yalnızca $\Delta_k$'nin elemanları bulunur. Demek ki $\Delta_k$, $\Phi_k$'nin bir tabanıdır. Birinci iddia gereğince diyagramı bağlantılıdır ve $k \neq l$ için $\Delta_k$ ile $\Delta_l$ arasında ayrıt yoktur.
+:::
+
+::: lean prop:dynk-connected
 :::
 
 Demek ki bağlantılı diyagramları bulmak yeter. @thm:rsys-simple-irreducible ve @thm:kill-simple-ideals gereğince, yarı basit bir Lie cebirinde diyagramın bileşenleri basit ideallere aittir.

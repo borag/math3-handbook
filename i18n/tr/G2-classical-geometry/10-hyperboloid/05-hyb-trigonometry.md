@@ -1,7 +1,7 @@
 ---
 title: Trigonometri
 source: content/G2-classical-geometry/10-hyperboloid/05-hyb-trigonometry.md
-source_hash: "735c786b"
+source_hash: "a83d9b17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mathbf{H}^2$'nin bir doğru üzerinde olmayan üç $A$, $B$, $C$ noktası ve b
 
 Her açı $(0, \pi)$ aralığındadır ve üçgen eşitsizliğinde eşitlik olmaz. İspatlarda $x = \cosh a$, $y = \cosh b$ ve $z = \cosh c$ yazarız.
 
-::: theorem thm:hyb-law-cosines (Kosinüs teoremi)
+::: theorem thm:hyb-law-cosines (Kosinüs teoremi) {lean="none: the proof needs the hyperbolic triangle inequality, which this library has not stated yet"}
 Hiperbolik bir üçgende $\cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma$ olur.
 :::
 
@@ -24,11 +24,11 @@ Hiperbolik bir üçgende $\cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamm
 
 $a$ ve $b$ yerine $i a$ ve $i b$ koyun. $\cosh(i a) = \cos a$ ve $\sinh(i a) = i \sin a$ olduğundan bu yasa, @thm:sph-law-cosines içindeki küresel yasaya dönüşür. Hiperbolik düzlem, yarıçapı sanal olan bir küre gibi davranır. $\gamma = \pi / 2$ için bir sonraki sonucu elde ederiz.
 
-::: theorem thm:hyb-pythagoras (Dik üçgenler)
+::: theorem thm:hyb-pythagoras (Dik üçgenler) {lean="none: the proof needs the hyperbolic law of cosines, which this library has not stated yet"}
 $\gamma = \pi / 2$ ise $\cosh c = \cosh a \cosh b$ olur.
 :::
 
-::: theorem thm:hyb-law-sines (Sinüs teoremi)
+::: theorem thm:hyb-law-sines (Sinüs teoremi) {lean="none: the proof needs the hyperbolic law of cosines, which this library has not stated yet"}
 Hiperbolik bir üçgende
 $$\frac{\sin \alpha}{\sinh a} = \frac{\sin \beta}{\sinh b} = \frac{\sin \gamma}{\sinh c}.$$
 :::
@@ -39,7 +39,7 @@ $$\sin^2 \gamma = \frac{(x^2 - 1)(y^2 - 1) - (x y - z)^2}{\sinh^2 a \sinh^2 b} =
 Böylece $\sin^2 \gamma / \sinh^2 c = \Delta / (\sinh^2 a \sinh^2 b \sinh^2 c)$ olur ve bu ifade $a$, $b$, $c$ bakımından simetriktir.
 :::
 
-::: theorem thm:hyb-dual-law-cosines (Açılar için kosinüs teoremi)
+::: theorem thm:hyb-dual-law-cosines (Açılar için kosinüs teoremi) {lean="none: this library has not stated it yet"}
 Hiperbolik bir üçgende $\cos \gamma = -\cos \alpha \cos \beta + \sin \alpha \sin \beta \cosh c$ olur.
 :::
 
@@ -53,7 +53,7 @@ Bu yasanın Öklid geometrisinde bir karşılığı yoktur. Açılar kenarları 
 
 Dik kenarları $1$ ve $1$ olan dik üçgen için $\cosh c = \cosh^2 1$ ve $c \approx 1.513$ olur. Öklid değeri ise $\sqrt{2} \approx 1.414$'tür. Küçük üçgenler, küredeki gibi, Öklid üçgenlerine yakındır (@prop:sph-small-triangles), ama üçüncü kenar daha uzun çıkar.
 
-::: theorem thm:hyb-angle-sum (Açı toplamı)
+::: theorem thm:hyb-angle-sum (Açı toplamı) {lean="none: the proof is long and is left to a later pass"}
 Hiperbolik bir üçgenin açıları $\alpha + \beta + \gamma < \pi$ eşitsizliğini sağlar.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Laplace ve Dirichlet ilkesi"
 source: content/N9-partial-differential-equations/08-energy-methods/02-pne-laplace.md
-source_hash: "35d962d9"
+source_hash: "1c93dc8b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:pne-dirichlet-integral (Dirichlet integrali)
 Bir $U$ açık kümesi üzerinde $C^1$ sınıfından bir $v$ fonksiyonunun **Dirichlet integrali** (Dirichlet integral) şudur:
 $$ D(v) = \int_U |\nabla v|^2 \, dx \in [0, \infty] . $$ {#eq:pne-dirichlet-integral}
+:::
+
+::: lean def:pne-dirichlet-integral
 :::
 
 $u$, ısı kaynağı $f$ olan, dengedeki bir $U$ cismindeki sıcaklık olsun. Yüzeyin sıcaklığını (Dirichlet) ya da yüzeyden içeri akan ısıyı (Neumann) belirleyebiliriz. Ya da yüzey havaya, daha sıcak olduğu yerde daha çok olmak üzere, ısı yitirir. Bu kayıp için bir $a \ge 0$ katsayısıyla Robin koşulunu elde ederiz.

@@ -1,7 +1,7 @@
 ---
 title: Sıralama
 source: content/G2-classical-geometry/01-hilbert-axioms/03-hax-betweenness.md
-source_hash: "1bca9fa4"
+source_hash: "27baad28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Yani $A$'dan çıkıp $B$'den geçen ışın şunları içerir: $A$'yı, $AB$ do
 Pasch aksiyomu. $\ell$ doğrusu $AB$ kenarıyla $D$ noktasında kesişir ve hiçbir köşeden geçmez, bu yüzden öbür iki kenardan biriyle kesişir. Burada $AC$ ile $E$ noktasında kesişir.
 :::
 
-::: lemma lem:hax-pasch-two-sides (Bir doğru sıfır ya da iki kenarla kesişir)
+::: lemma lem:hax-pasch-two-sides (Bir doğru sıfır ya da iki kenarla kesişir) {lean="none: the proof is long and is left to a later pass"}
 $ABC$ bir üçgen ve $\ell$, köşelerinin hiçbirinden geçmeyen bir doğru olsun. O zaman $\ell$ üç kenardan ya hiçbiriyle ya da tam ikisiyle kesişir.
 :::
 
@@ -49,7 +49,7 @@ $A$, $D$, $F$ noktaları doğrusal değildir, çünkü $AB$ ve $AC$ doğruları 
 
 $\ell$ bir doğru olsun. $\ell$ üzerinde olmayan iki $A$ ve $B$ noktası için $A = B$ ise ya da $AB$ doğru parçası $\ell$ ile kesişmiyorsa, bu noktalar $\ell$'nin aynı tarafındadır.
 
-::: theorem thm:hax-plane-separation (Düzlemin ayrılması)
+::: theorem thm:hax-plane-separation (Düzlemin ayrılması) {lean="none: the proof is long and is left to a later pass"}
 $\ell$ bir doğru olsun. “$\ell$'nin aynı tarafında olmak”, $\ell$ üzerinde olmayan noktalar üzerinde bir denklik bağıntısıdır ve bu bağıntının tam iki sınıfı vardır.
 :::
 
@@ -71,7 +71,7 @@ En çok iki sınıf. $A \not\sim B$ ve $B \not\sim C$ olsun; $A \sim C$ olduğun
 
 Köşeleri ortak olan ve aynı doğru üzerinde yer almayan iki ışının birleşimine [açı]{.idx} denir. Doğrusal olmayan üç $A$, $B$, $C$ noktası için $\angle BAC$, $A$'dan çıkıp $B$'den geçen ışınla $A$'dan çıkıp $C$'den geçen ışının birleşimidir. @fig:hax-crossbar içindeki resimdeki gibi iki koşul sağlandığında bir $D$ noktası $\angle BAC$ açısının iç bölgesindedir: $D$ noktası $AB$ doğrusunun $C$ ile aynı tarafında ve $AC$ doğrusunun $B$ ile aynı tarafındadır.
 
-::: theorem thm:hax-crossbar (Çapraz çubuk teoremi)
+::: theorem thm:hax-crossbar (Çapraz çubuk teoremi) {lean="none: the proof needs plane separation, which this library has not stated yet"}
 $D$, $\angle BAC$ açısının iç bölgesindeyse, $A$'dan çıkıp $D$'den geçen ışın $BC$ doğru parçasıyla $B$ ile $C$ arasındaki bir noktada kesişir.
 :::
 

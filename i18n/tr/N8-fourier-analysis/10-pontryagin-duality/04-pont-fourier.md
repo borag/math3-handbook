@@ -1,7 +1,7 @@
 ---
 title: "Bir grup üzerinde Fourier dönüşümü"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "705c3813"
+source_hash: "cbbe5207"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:pont-fourier ($G$ üzerinde Fourier dönüşümü)
 $G$, $dx$ Haar ölçüsüyle bir LCA grubu ve $f \in L^1(G)$ olsun. **LCA grupları üzerinde Fourier dönüşümü** (Fourier transform on LCA groups), $f$'yi şu fonksiyona gönderir:
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
+:::
+
+::: lean def:pont-fourier
 :::
 
 @thm:pont-dual-examples teoreminin koordinatlarıyla bu, Kısım 10.1'deki tablonun son sütunudur. Koordinatı $\xi$ ya da $n$ olan karakterdeki değer için $\hat f(\xi)$ ya da $\hat f(n)$ yazarız. @prop:pont-gelfand gereğince $\hat f(\chi) = \varphi_\chi(f)$'dir. Demek ki $f \mapsto \hat f$, $L^1(G)$'nin [[gelfand-transform|Gelfand dönüşümüdür]] (@def:gelf-transform) ve cebirsel özellikleri her grup için geçerlidir:
@@ -21,6 +24,9 @@ $f \in L^1(G)$ olsun. O zaman $\hat f$, $\hat G$ üzerinde süreklidir, $|\hat f
 
 ::: proof
 Sınır $|\chi| = 1$ olduğundan geçerlidir, süreklilik ise @prop:pont-gelfand önermesinin 2. maddesidir. $D = \hat G \cup \{0\}$, 3. maddenin ispatındaki zayıf-yıldız kompakt küme olsun. Bu küme üzerinde $\varphi \mapsto \varphi(f)$ süreklidir ve $\varphi = 0$'daki değeri $0$'dır. Demek ki $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$, $D$'de kapalıdır, dolayısıyla kompakttır ve $\hat G$'nin içindedir.
+:::
+
+::: lean prop:pont-riemann-lebesgue
 :::
 
 $\mathbb{R}^n$ ve $\mathbb{T}$ üzerinde bu, Bölüm 5 ve 1'in lemmasıdır; burada pürüzsüz fonksiyonlar kullanılmadan ispatlandı. $\mathbb{Z}$ üzerinde, $\hat{\mathbb{Z}}$ kompakt olduğundan, yalnızca $\hat f$'nin sürekli olduğunu söyler.
@@ -39,6 +45,9 @@ $G$ bir LCA grubu olsun.
 ::: proof
 1. @eq:pont-neighbourhood içinde $K = G$ ve $\varepsilon = 1$ alın. $\chi \in W(G, 1)$ için $\chi(G)$ görüntüsü, çemberin, $\operatorname{Re} z > \frac12$ yarı düzleminde bulunan bir alt grubudur. $0 < |\alpha| < \frac{\pi}{3}$ olan bir $e^{i\alpha} \ne 1$ içerseydi, bir $e^{im\alpha}$ kuvveti için $\frac{\pi}{3} \le |m\alpha| \le \frac{2\pi}{3}$ olurdu ve bu kuvvet yarı düzlemin dışında kalırdı. Demek ki $W(G, 1) = \{1\}$'dir. O hâlde $1$, $\hat G$'nin açık bir noktasıdır ve öteleme gereğince her nokta açıktır.
 2. Ayrık bir grubun kompakt alt kümeleri sonludur, dolayısıyla $\hat G$'nin topolojisi noktasal yakınsaklığın topolojisidir. $\hat G$, $\mathbb{T}^G$ çarpımında, bütün $x, y$'ler için $\chi(x + y) = \chi(x) \chi(y)$ olan $\chi$ dönüşümlerinin alt uzayıdır. Bu koşullar kapalıdır ve $\mathbb{T}^G$, Tychonoff teoremi (@thm:tych-tychonoff) gereğince kompakttır.
+:::
+
+::: lean thm:pont-compact-discrete
 :::
 
 Kompakt bir grup üzerinde karakterler ortogonaldir. Haar ölçüsünün toplam kütlesi $1$ olsun. $\chi \ne 1$ ise $\chi(h) \ne 1$ olan bir $h$ seçin. Değişmezlik gereğince $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$'tir, dolayısıyla şu geçerlidir:

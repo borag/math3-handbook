@@ -1,7 +1,7 @@
 ---
 title: "Normal şemalar ve normalleştirme"
 source: content/G13-schemes/05-properties-of-morphisms/08-mph-normal.md
-source_hash: "df8eb890"
+source_hash: "26f0c924"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $k$ cismi üzerindeki $y^2 = x^3$ sivri noktalı eğrisinde $t = y/x$ bölü
 Her $x \in X$ için $\mathcal{O}_{X,x}$ yerel halkası tam kapalı bir tamlık bölgesi ise bir $X$ şemasına bir **normal şema** (normal scheme) denir.
 :::
 
-::: proposition prop:mph-normal-affine (Afin parçalar üzerinde normal şemalar)
+::: proposition prop:mph-normal-affine (Afin parçalar üzerinde normal şemalar) {lean="none: the proof is long and is left to a later pass"}
 1. Bir $A$ tamlık bölgesinin $\operatorname{Spec} A$ şeması, ancak ve ancak $A$ tam kapalı ise normaldir.
 2. Bir $X$ tamlık şeması, ancak ve ancak boş olmayan afin açık kümelerle bir örtünün bütün $U$ üyeleri için $\mathcal{O}_X(U)$ tam kapalı ise normaldir. O zaman boş olmayan her $U$ açık kümesi için $\mathcal{O}_X(U)$ tam kapalıdır.
 :::
@@ -31,7 +31,7 @@ Eksik fonksiyonları eklemek istiyoruz. Bir afin açık küme üzerinde tam kapa
 
 İkinci soruyla başlıyoruz. Sonlu tam kapanışlar üzerine @thm:intx-finite-closure ayrılabilir bir genişleme ister ve mükemmel olmayan bir cisim üzerinde bu sağlanmayabilir. Polinom halkaları için bunun çevresinden dolaşan bir yol vardır.
 
-::: lemma lem:mph-finite-closure (Bir polinom halkasının sonlu kapanışı)
+::: lemma lem:mph-finite-closure (Bir polinom halkasının sonlu kapanışı) {lean="none: the proof is long and is left to a later pass"}
 $k$ bir cisim, $P = k[y_1, \dots, y_d]$, kesirler cismi $F$ olan bir polinom halkası ve $L$, $F$'nin sonlu bir genişlemesi olsun. $P$'nin $L$'deki tam kapanışı sonlu bir $P$-modülüdür.
 :::
 
@@ -47,7 +47,7 @@ ve $E$ onun kesirler cismi olsun. $y_i^{1/q}$ elemanları cebirsel bağımsızd�
 *Sonuç.* $P'$ halkası Noether'dir ve tam kapalıdır. @thm:intx-finite-closure gereğince $P'$'nün $L'$'deki $C'$ tam kapanışı sonlu bir $P'$-modülüdür, dolayısıyla sonlu bir $P$-modülüdür. $P$'nin $L$'deki tam kapanışı $C'$'nün bir $P$-alt modülüdür. $P$ halkası Noether'dir, dolayısıyla alt modül sonlu üreteçlidir.
 :::
 
-::: theorem thm:mph-normalization (Normalleştirme)
+::: theorem thm:mph-normalization (Normalleştirme) {lean="none: the proof is long and is left to a later pass"}
 $X$, fonksiyon cismi $K$ olan bir tamlık şeması ve $L$, $K$'nin bir cebirsel genişleme cismi olsun.
 
 1. Fonksiyon cismi $L$ olan bir $X'$ tamlık şeması ve şu özelliği taşıyan bir $\nu : X' \to X$ tam morfizması vardır. $X$'in boş olmayan her $U$ afin açık kümesi için $\nu^{-1}(U)$ şeması, $\mathcal{O}_X(U)$'nun $L$'deki tam kapanışının spektrumudur. $X'$ şeması normaldir ve $\nu$ örtendir.

@@ -1,7 +1,7 @@
 ---
 title: "Herhangi bir sınırlı açık küme"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/05-psv-general.md
-source_hash: "7a8eefc6"
+source_hash: "db79d1a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ L biçimli bir levha ya da kenarı pürüzlü bir levha için özfonksiyonları 
 
 ::: definition def:psv-energy (Enerji uzayı)
 $V(U)$ **enerji uzayı** (energy space), $L^2(U)$'da $v_j \to u$ olan ve $1 \le i \le n$ için her $\partial_i v_j$ dizisi $L^2(U)$'da yakınsayan $v_j \in C_c^\infty(U)$ fonksiyonlarının var olduğu bütün $u \in L^2(U)$'ların kümesidir. Limitler $\nabla u$ vektörünü oluşturur. $u, v \in V(U)$ için $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$ olsun.
+:::
+
+::: lean def:psv-energy
 :::
 
 $\nabla u$ vektörü diziye bağlı değildir. $F_i$, $\partial_i v_j$'nin limiti ve $\psi \in C_c^\infty(U)$ olsun. $v_j$ için kısmi integrasyon ve Cauchy-Schwarz eşitsizliği gereğince izin verilen $j \to \infty$ limiti şunu verir:
@@ -32,6 +35,9 @@ Buna **sıfır sınır değerleri için Poincaré eşitsizliği** (Poincaré's i
 Şunu sağlayan bir $u \in V(U)$, $u \ne 0$ varsa $\lambda$ sayısına $U$'nun bir **Dirichlet özdeğeri** (Dirichlet eigenvalue) denir:
 $$ D(u, v) = \lambda \int_U u v \, dx \qquad \text{şunların hepsi için: } v \in V(U) . $$ {#eq:psv-weak-eigen}
 Böyle bir $u$, $\lambda$'ya ait bir özfonksiyondur.
+:::
+
+::: lean def:psv-eigenvalue
 :::
 
 $v = u$ seçimi $\lambda > 0$ verir. $u$ ve $v$, $\lambda \ne \mu$'ye ait özfonksiyonlarsa $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$'dir, dolayısıyla $L^2(U)$'da ortogonaldirler.

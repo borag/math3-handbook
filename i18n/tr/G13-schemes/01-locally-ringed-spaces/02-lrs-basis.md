@@ -1,7 +1,7 @@
 ---
 title: "Bir taban üzerinde demetler"
 source: content/G13-schemes/01-locally-ringed-spaces/02-lrs-basis.md
-source_hash: "fc2d644b"
+source_hash: "bc06a3cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\mathcal{F}_x$ sapı $x$'teki filizlerden oluşur (@def:shv-stalk) ve bir $s$ k
 
 Bölüm 2'de, bir $A$ halkasının spektrumunun bazı açık kümeleri üzerindeki fonksiyonları bileceğiz: $D(f)$ üzerinde bunlar $a/f^n$ kesirleridir. Başka açık kümeler için böyle bir formül yoktur. $D(f)$ kümeleri bir taban oluşturur ve $D(f) \cap D(g) = D(fg)$'dir.
 
-::: definition def:lrs-basis-sheaf (Bir taban üzerinde demet)
+::: definition def:lrs-basis-sheaf (Bir taban üzerinde demet) {lean="none: the definition uses sheaves on a basis together with their extension to all open sets, which this library has not stated yet"}
 $\mathcal{B}$, $X$'in topolojisinin, sonlu kesişimler altında kapalı olan bir [[topological-space|tabanı]] olsun: $U, V \in \mathcal{B}$ ise $U \cap V \in \mathcal{B}$'dir. Bir $\mathcal{B}$ için **taban üzerinde demet** (sheaf on a basis), her $U \in \mathcal{B}$'ye bir $\mathcal{F}(U)$ kümesi ve $\mathcal{B}$'nin üyelerinin her $V \subseteq U$ kapsamasına bir $\mathcal{F}(U) \to \mathcal{F}(V)$ kısıtlama dönüşümü verir. $U$'nun kendisine kısıtlama birim dönüşümdür, kısıtlamaların bileşkesi kısıtlamadır ve şu sağlanır.
 
 $U, U_i \in \mathcal{B}$ olan her $U = \bigcup_i U_i$ örtüsü ve bütün $i, j$ için $s_i|_{U_i \cap U_j} = s_j|_{U_i \cap U_j}$ olan her $s_i \in \mathcal{F}(U_i)$ ailesi için, bütün $i$'ler için $s|_{U_i} = s_i$ olan yalnız bir $s \in \mathcal{F}(U)$ vardır.
@@ -44,7 +44,7 @@ $W$ üzerindeki bir kesit, @fig:lrs-basis içindeki gibi, $W$'nin içindeki teme
 Üç temel kümenin birleşimi olan bir $W$ açık kümesi. $W$ üzerindeki bir kesit, temel kümeler üzerindeki $s_i$ kesitlerinin bir ailesidir. Yine bir temel küme olan her kesişimde kısıtlamalar eşittir.
 :::
 
-::: theorem thm:lrs-basis (Bir taban üzerindeki bir demet yalnız bir demete genişler)
+::: theorem thm:lrs-basis (Bir taban üzerindeki bir demet yalnız bir demete genişler) {lean="none: the statement uses sheaves on a basis, which this library has not stated yet"}
 $\mathcal{F}$, $X$'in sonlu kesişimler altında kapalı bir $\mathcal{B}$ tabanı üzerinde bir küme, değişmeli grup ya da halka demeti olsun.
 
 1. $X$ üzerinde bir $\mathcal{F}'$ demeti ve $U \in \mathcal{B}$ için kısıtlama dönüşümleriyle değişmeli olan $\iota_U : \mathcal{F}(U) \to \mathcal{F}'(U)$ izomorfizmaları vardır.
@@ -85,7 +85,7 @@ Kesirler cismi $K$ olan bir $R$ [[discrete-valuation-ring|ayrık değerleme halk
 
 Bölüm 2'de bir $D(f)$ temel kümesinin her örtüsünün sonlu bir alt örtüsü vardır (@exr:prsp-basic-open).
 
-::: proposition prop:lrs-finite-covers (Sonlu örtüler yeter)
+::: proposition prop:lrs-finite-covers (Sonlu örtüler yeter) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{B}$, sonlu kesişimler altında kapalı bir taban olsun. $\mathcal{B}$'nin bir üyesinin $\mathcal{B}$'nin üyeleriyle her örtüsünün sonlu bir alt örtüsü olduğunu varsayın. Kısıtlama dönüşümleri olan bir $\mathcal{F}$ kuralı @def:lrs-basis-sheaf koşulunu bütün sonlu örtüler için sağlıyorsa $\mathcal{B}$ üzerinde bir demettir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "En iyi yaklaşım"
 source: content/N7-functional-analysis/02-hilbert-spaces/01-hilb-examples.md
-source_hash: "a9d49315"
+source_hash: "edd04d54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $H_0^1$'in normu, $f$'nin değerlerini denetler. $f = x(1 - x)$ için aşağıda
 $$ f(a)^2 \Big( \frac1a + \frac{1}{1 - a} \Big) \le \int_0^1 f'^2 , \qquad \text{yani} \qquad f(a)^2 \le a (1 - a) \lVert f \rVert^2 . $$
 $a = 0$ ve $a = 1$ için iki taraf da $0$'dır. Sınırın $a \in [0, 1]$ üzerinden integralini $\int_0^1 a (1 - a) \, da = \frac16$ ile alın.
 3. $(f_n)$, $H_0^1$ içinde bir Cauchy dizisi olsun. O zaman $(f_n')$, $L^2[0, 1]$ içinde bir Cauchy dizisidir ve @thm:lsp-riesz-fischer gereğince bir $g$ limiti vardır. $L^2[0, 1] \subseteq L^1[0, 1]$ olduğundan $f(x) = \int_0^x g$ yazabiliriz. Cauchy-Schwarz eşitsizliği $|f_n(x) - f(x)| \le \int_0^1 |f_n' - g| \le \lVert f_n' - g \rVert_2$ verir, dolayısıyla $f_n \to f$ düzgün olarak yakınsar ve $f(1) = \lim f_n(1) = 0$ olur. @thm:ldiff-ftc gereğince $f$ mutlak süreklidir ve hemen her yerde $f' = g$ olur. Demek ki $f \in H_0^1$ ve $\lVert f_n - f \rVert = \lVert f_n' - g \rVert_2 \to 0$ olur.
+:::
+
+::: lean prop:hilb-h01
 :::
 
 Madde 2'deki nokta sınırı en iyisidir: @sec:hilb-riesz kısmı, her $a$ için eşitliği sağlayan bir fonksiyon bulur.

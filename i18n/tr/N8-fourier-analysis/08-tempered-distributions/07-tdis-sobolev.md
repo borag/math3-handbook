@@ -1,7 +1,7 @@
 ---
 title: "$\\mathbb{R}^n$ üzerinde Sobolev uzayları"
 source: content/N8-fourier-analysis/08-tempered-distributions/07-tdis-sobolev.md
-source_hash: "8efd4775"
+source_hash: "7b8a26aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:tdis-sobolev (Sobolev uzayı)
 $s \in \mathbb{R}$ olsun. $H^s(\mathbb{R}^n)$ **Sobolev uzayı** (Sobolev space), $\hat T$'si şu koşulu sağlayan ölçülebilir bir fonksiyon olan $T \in \mathcal{S}'(\mathbb{R}^n)$'lerin kümesidir:
 $$ \lVert T \rVert_{H^s}^2 = \int_{\mathbb{R}^n} (1 + |\xi|^2)^s \, |\hat T(\xi)|^2 \, d\xi < \infty . $$ {#eq:tdis-sobolev}
+:::
+
+::: lean def:tdis-sobolev
 :::
 
 @thm:tdis-l2-restriction gereğince, aynı normla, $H^0(\mathbb{R}^n) = L^2(\mathbb{R}^n)$'dir. Ağırlık $s$ ile birlikte büyür, dolayısıyla $t > s$ için $H^t \subset H^s$ olur (@fig:tdis-sobolev). $s \ge 0$ için elemanlar $L^2$'deki fonksiyonlardır. $s < 0$ için fonksiyon olmak zorunda değildirler, ama dönüşümleri her zaman birer fonksiyondur. Tanım, $n \in \mathbb{Z}$ üzerinden toplam yerine $\xi \in \mathbb{R}^n$ frekansları üzerinden integralle ve negatif $s$'lere de izin verilerek, $H^s(\mathbb{T})$'nin tanımıdır (@def:ltwo-sobolev).

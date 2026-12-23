@@ -1,7 +1,7 @@
 ---
 title: Yarı düzlem
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "c0a3cb22"
+source_hash: "599829cc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ ve $\psi(z) = i 
 
 $\psi$'ye Cayley dönüşümü deriz. $\mathbb{U}$'nun ideal noktaları gerçek sayılar ve $\infty$ noktasıdır.
 
-::: proposition prop:pdh-cayley-map (Cayley dönüşümü)
+::: proposition prop:pdh-cayley-map (Cayley dönüşümü) {lean="none: this library has not stated it yet"}
 $\psi$ bir Möbius dönüşümüdür ve $\mathbb{C} \setminus \{ 1 \}$ kümesindeki $z$ ve $w$ için şu eşitlikler geçerlidir:
 $$\operatorname{Im} \psi(z) = \frac{1 - |z|^2}{|1 - z|^2}, \qquad \psi(z) - \psi(w) = \frac{2 i (z - w)}{(1 - z)(1 - w)}.$$
 Böylece $\psi$, $\mathbb{D}$'yi $\mathbb{U}$'nun üzerine, birim çemberi de $\infty$ ile birlikte gerçek doğrunun üzerine götürür. $0$, $1$, $-1$ noktalarını $i$, $\infty$, $0$ noktalarına götürür.
@@ -47,7 +47,7 @@ Solda: $\mathbb{D}$'nin doğruları ve $-1$'den $1$'e giden çap (vurgulu). Sağ
 
 ## İzometriler
 
-::: theorem thm:pdh-half-plane-isometries (Yarı düzlemin izometrileri)
+::: theorem thm:pdh-half-plane-isometries (Yarı düzlemin izometrileri) {lean="none: the proof is long and is left to a later pass"}
 $\mathbb{U}$'nun izometrileri, $a$, $b$, $c$, $d$ gerçek olmak üzere
 $$z \mapsto \frac{a z + b}{c z + d} \quad (ad - bc > 0) \qquad \text{ve} \qquad z \mapsto \frac{a \overline{z} + b}{c \overline{z} + d} \quad (ad - bc < 0),$$
 dönüşümleridir. Birinci türdekiler yönü korur ve $\mathrm{PSL}_2(\mathbb{R}) = \mathrm{SL}_2(\mathbb{R}) / \{ \pm I \}$ grubuna izomorf bir grup oluşturur.
@@ -69,7 +69,7 @@ Gerçek matrisler @thm:pdh-inversive-mobius teoremindeki gibi etki eder ve gerç
 
 ## Çapraz orandan uzaklık
 
-::: proposition prop:pdh-distance-cross-ratio (Uzaklık ve çapraz oran)
+::: proposition prop:pdh-distance-cross-ratio (Uzaklık ve çapraz oran) {lean="none: this library has not stated it yet"}
 $z \ne w$ noktaları $\mathbb{U}$ içinde olsun ve $p$ ile $q$, bu noktalardan geçen doğrunun uçları olsun. O zaman
 $$d(z, w) = \big| \ln (z, w; p, q) \big|,$$
 olur; burada çapraz oran, karmaşık sayılar için @def:pmap-cross-ratio tanımındaki çapraz orandır.

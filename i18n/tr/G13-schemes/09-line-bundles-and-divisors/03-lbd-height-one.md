@@ -1,7 +1,7 @@
 ---
 title: "Koboyut bir"
 source: content/G13-schemes/09-line-bundles-and-divisors/03-lbd-height-one.md
-source_hash: "70e52595"
+source_hash: "ee689821"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Düzlemde, tek bir nokta dışında regüler olan bir fonksiyon o noktada da regülerdir (@prop:aff-punctured). İki değişkenli bir rasyonel fonksiyonun bir kutbu bir eğriyi doldurur. Şimdi bunu tam kapalı olan her Noether halkası için ispatlıyoruz. İfade, yüksekliği bir olan asallar, yani koboyutu bir olan kapalı alt kümelerin jenerik noktaları hakkındadır.
 
-::: lemma lem:lbd-associated (Bir esas idealin ilişkili asalları)
+::: lemma lem:lbd-associated (Bir esas idealin ilişkili asalları) {lean="none: the proof is long and is left to a later pass"}
 $A$ tam kapalı bir Noether tamlık bölgesi ve $a \in A$, $a \neq 0$ olsun. $A/aA$ modülünün her $\mathfrak{p}$ ilişkili asalının yüksekliği $1$'dir ve $A_{\mathfrak{p}}$ bir ayrık değerleme halkasıdır.
 :::
 
@@ -22,7 +22,7 @@ $\beta\mathfrak{m} \subseteq \mathfrak{m}$ olduğunu varsayın. $\beta$ ile çar
 Bu yüzden $\beta\mathfrak{m} = B$'dir ve $\mathfrak{m} = \beta^{-1}B$ esastır. @thm:kpit-principal gereğince $\mathfrak{p}$'nin yüksekliği en çok $1$'dir ve $0$ değildir. Demek ki $B$, maksimal ideali esas olan, boyutu $1$ olan bir Noether yerel tamlık bölgesidir. @thm:dede-dvr gereğince bir ayrık değerleme halkasıdır.
 :::
 
-::: theorem thm:lbd-intersection (Koboyut birde regüler)
+::: theorem thm:lbd-intersection (Koboyut birde regüler) {lean="none: the proof is long and is left to a later pass"}
 $A$, kesirler cismi $K$ olan, tam kapalı bir Noether tamlık bölgesi olsun. O zaman
 $$ A = \bigcap_{\operatorname{ht}\mathfrak{p} = 1} A_{\mathfrak{p}} $$ {#eq:lbd-intersection}
 eşitliği $K$ içinde geçerlidir. Bir $A$ cismi için yüksekliği $1$ olan asal yoktur ve boş kesişim $K$'dir.
@@ -40,7 +40,7 @@ $A = k[x^2, x^3, y, xy]$, içinde $x$ tek teriminin katsayısı $0$ olan polinom
 
 $X$ bir tamlık şeması olsun. @prop:schm-function-field önermesinin $K(X)$ fonksiyon cismini kullanırız. Bu, jenerik noktadaki yerel halkadır ve kesitlerin halkaları ile yerel halkalar onun alt halkalarıdır. $f \in \mathcal{O}_{X, x}$ ise $f \in K(X)$'in $x$'te *regüler* olduğunu söyleriz. Bir $x$ noktası için $\dim\mathcal{O}_{X, x}$ sayısı, $x$'in kapanışının koboyutudur (@prop:mph-dimension-local). Bu sayı $1$ ise $x$'e *koboyutu bir olan nokta* deriz.
 
-::: corollary cor:lbd-codim-one (Fonksiyonlar ve kesitler)
+::: corollary cor:lbd-codim-one (Fonksiyonlar ve kesitler) {lean="none: the proof is long and is left to a later pass"}
 $X$, Noether olan, normal bir tamlık şeması olsun.
 
 1. $f \in K(X)$, koboyutu bir olan bütün noktalarda regüler ise $f \in \Gamma(X, \mathcal{O}_X)$'tir. $f$ bu noktalardaki yerel halkalarda ayrıca tersinir eleman ise $f \in \Gamma(X, \mathcal{O}_X)^\times$'tir.

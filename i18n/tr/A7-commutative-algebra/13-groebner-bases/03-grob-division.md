@@ -1,7 +1,7 @@
 ---
 title: "Birden çok değişkende bölme"
 source: content/A7-commutative-algebra/13-groebner-bases/03-grob-division.md
-source_hash: "a7293d3d"
+source_hash: "4f2f0f56"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Başlangıçta $p = f$'dir ve ötekiler $0$'dır. $p \ne 0$ olduğu sürece bir 
 İki adım da @eq:grob-invariant eşitliğini korur. Birincisinde $\mathrm{LT}(t f_i) = \mathrm{LT}(p)$'dir, dolayısıyla baş terimler birbirini götürür. Demek ki iki durumda da yeni $p$, $0$'dır ya da baş tek terimlisi daha küçüktür. @prop:grob-well-ordered gereğince iniş durur ve yalnızca $p = 0$ iken durur. Bu, @eq:grob-division eşitliğini verir.
 
 1\. özellik geçerlidir, çünkü $r$'ye giren her terim testi geçmiştir. 2. özellik için, her zaman $\mathrm{LM}(p) \le \mathrm{LM}(f)$'dir. Demek ki $r$'nin her teriminin tek terimlisi en çok $\mathrm{LM}(f)$'dir. Ayrıca $q_i f_i$, $p$ o adımdaki $p$ olmak üzere, $\mathrm{LM}(t f_i) = \mathrm{LM}(p) \le \mathrm{LM}(f)$ olan $t f_i$ polinomlarının bir toplamıdır.
+:::
+
+::: lean thm:grob-division
 :::
 
 İspattaki işleme **çok değişkenli bölme algoritması** (division algorithm in several variables) denir. $q_1, \dots, q_s$'ye onun, $f_1, \dots, f_s$ listesine bölmedeki bölümleri, $r$'ye *kalanı* deriz. $f = 0$ ise adım yoktur ve bütün bölümler ile kalan $0$'dır. $n = 1$ ve $s = 1$ için bu, alışılmış bölmedir.

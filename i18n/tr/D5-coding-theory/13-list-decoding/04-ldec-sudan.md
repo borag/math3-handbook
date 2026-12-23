@@ -1,7 +1,7 @@
 ---
 title: "Sudan algoritması"
 source: content/D5-coding-theory/13-list-decoding/04-ldec-sudan.md
-source_hash: "e7c083e4"
+source_hash: "a18b4ad1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $Q(x, f(x))$'in derecesi gerekir. $\deg f < k$ ise $x^i y^j$ tek terimlisi, dere
 
 ::: definition def:ldec-weighted-degree (Ağırlıklı derece)
 $k \ge 2$ olsun. $x^i y^j$ tek terimlisinin $(1, k - 1)$-**ağırlıklı derece**si (weighted degree) $i + (k - 1)j$'dir. Bir $Q(x, y) \ne 0$ polinomunun $(1, k - 1)$-ağırlıklı derecesi, $Q$'daki tek terimlilerin ağırlıklı derecelerinin en büyüğüdür. Ağırlıklı derecesi en çok $D$ olan tek terimlilerin sayısı için $N_k(D)$ yazarız.
+:::
+
+::: lean def:ldec-weighted-degree
 :::
 
 ::: figure fig:ldec-monomials {fig=d5-ldec-monomials width=0.72}
@@ -40,6 +43,9 @@ $k \ge 2$ olsun, $Q \ne 0$'ın ağırlıklı derecesi en çok $D$ olsun ve her $
 $g(x) = Q(x, f(x))$ polinomunun derecesi en çok $D$'dir ya da $g$ 0'dır. $f(\alpha_i) = y_i$ olan her indis için $g(\alpha_i) = Q(\alpha_i, y_i) = 0$'dır. Demek ki $g$'nin $D$'den çok farklı kökü vardır. @thm:pring-roots gereğince $g = 0$'dır.
 
 $Q$'yu, katsayıları $\mathbb{F}_q[x]$ halkasında olan, $y$'nin bir polinomu olarak görün. $y - f$ polinomu $y$'ye göre moniktir, dolayısıyla @thm:pring-division, $g_0 \in \mathbb{F}_q[x]$ ile $Q = (y - f)P + g_0$ verir. $y = f(x)$ koyun. O zaman $g_0 = Q(x, f(x)) = 0$'dır.
+:::
+
+::: lean prop:ldec-divides
 :::
 
 ::: definition def:ldec-sudan (Sudan algoritması)

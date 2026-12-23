@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodlar ideallerdir"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "6b2f87bf"
+source_hash: "0e14ab5d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,8 +28,14 @@ $R_n$'nin her $C$ ideali için, $x^n - 1$'in $\mathbb{F}_q[x]$'te, ürettiği id
 $J$, sınıfı $C$'de olan $f \in \mathbb{F}_q[x]$ polinomlarının kümesi olsun. @thm:rquo-correspondence gereğince $C \mapsto J$ kuralı, $R_n$'nin ideallerinden $\mathbb{F}_q[x]$'in $x^n - 1$'i içeren ideallerine birebir bir eşlemedir. Böyle her $J$'yi bir $g \ne 0$ polinomu üretir; $g$'yi monik alabiliriz ve $g$, $x^n - 1$'i böler. $J$'yi üreten iki monik polinom birbirini böler, dolayısıyla eşittir. Tersine, $x^n - 1$'in her monik $g$ böleni, $x^n - 1$'i içeren $(g)$ idealini verir.
 :::
 
+::: lean prop:cycc-principal
+:::
+
 ::: definition def:cycc-generator (Üreteç polinomu)
 Uzunluğu $n$ olan devirli bir $C$ kodunun **üreteç polinomu** (generator polynomial), $x^n - 1$'in, $C$'yi $R_n$'nin bir ideali olarak üreten monik $g$ bölenidir.
+:::
+
+::: lean def:cycc-generator
 :::
 
 Aynı [[principal-ideal|esas ideali]] başka elemanlar da üretir; örneğin $x$ tersinir olduğu için $xg$ bunu yapar. Bunlardan yalnızca $g$ moniktir ve $x^n - 1$'i böler.
@@ -57,6 +63,9 @@ $$ G = \begin{bmatrix} 1 & 1 & 0 & 1 & 0 & 0 & 0 \\ 0 & 1 & 1 & 0 & 1 & 0 & 0 \\
 
 ::: definition def:cycc-check (Denetim polinomu)
 $C$, uzunluğu $n$ ve üreteç polinomu $g$ olan devirli bir kod olsun. $C$'nin **denetim polinomu** (check polynomial) $h = (x^n - 1)/g$'dir.
+:::
+
+::: lean def:cycc-check
 :::
 
 Bu polinom moniktir ve derecesi $n - \deg g = \dim C$'dir. Bir $c$ kelimesi ancak ve ancak $R_n$'de $c(x) h(x) = 0$ ise $C$'dedir. Çünkü bu eşitlik, $\mathbb{F}_q[x]$'te $gh$'nin $ch$'yi böldüğünü, dolayısıyla $g$'nin $c$'yi böldüğünü söyler.

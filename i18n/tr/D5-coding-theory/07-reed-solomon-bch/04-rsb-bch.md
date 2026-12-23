@@ -1,7 +1,7 @@
 ---
 title: "BCH kodları"
 source: content/D5-coding-theory/07-reed-solomon-bch/04-rsb-bch.md
-source_hash: "a8c7c6c7"
+source_hash: "1029a279"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kısım 7.3'teki ispat ardışık sıfırlardan oluşan bir dizi kullandı. Ard�
 $\gcd(n, q) = 1$ olsun ve $\alpha$, $\mathbb{F}_q$'nun bir genişlemesinde mertebesi $n$ olan bir eleman olsun. $C \ne \{0\}$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve $\alpha$'ya göre tanımlayıcı kümesi $T$ olan devirli bir kod olsun. Bir $b \in \mathbb{Z}$ ve $2 \le \delta \le n$ olan bir $\delta$ için $T$, ardışık $\delta - 1$ tane
 $$ b, \ b + 1, \ \dots, \ b + \delta - 2 \pmod n $$
 üssünü içeriyorsa $C$'nin en küçük uzaklığı en az $\delta$'dır.
+:::
+
+::: lean thm:rsb-bch-bound
 :::
 
 Buna **BCH sınırı** (BCH bound) denir. Dizi $n - 1$'den 0'a geçebilir.
@@ -36,6 +39,9 @@ Bu, $c_{i_r} X_r^b$ sayıları için doğrusal bir sistemdir ve matrisi bir Vand
 $\gcd(n, q) = 1$ olsun, $\alpha$'nın $\mathbb{F}_q$'nun bir genişlemesindeki mertebesi $n$ olsun ve $2 \le \delta \le n$ ile $b \in \mathbb{Z}$ olsun. $\mathbb{F}_q$ üzerinde uzunluğu $n$, **tasarlanan uzaklık** (designed distance) değeri $\delta$ ve başlangıcı $b$ olan **BCH kodu** (BCH code), tanımlayıcı kümesi aşağıdaki küme olan devirli koddur:
 $$ T = K_b \cup K_{b+1} \cup \dots \cup K_{b + \delta - 2} . $$ {#eq:rsb-bch-set}
 Burada $K_s$, $q$'nun $n$ modülündeki, $s$'yi içeren siklotomik yan kümesidir.
+:::
+
+::: lean def:rsb-bch
 :::
 
 Bir başlangıç belirtmezsek $b = 1$'dir. Bu durumda $0 \notin T$'dir, çünkü bir yan küme yalnızca $\{0\}$ ise 0'ı içerir. Demek ki kod $11 \cdots 1$ kelimesini içerir ve $\{0\}$ değildir. Tasarlanan uzaklık koda değil, kuruluşa aittir. $\delta$'nın iki değeri aynı kodu verebilir ve en küçük uzaklık $\delta$'dan büyük olabilir. Sınır $d \ge \delta$ olduğunu söyler.

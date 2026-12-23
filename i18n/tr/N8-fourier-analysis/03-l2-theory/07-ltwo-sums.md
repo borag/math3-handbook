@@ -1,7 +1,7 @@
 ---
 title: "Bernoulli polinomları ve çift sayılardaki zeta değerleri"
 source: content/N8-fourier-analysis/03-l2-theory/07-ltwo-sums.md
-source_hash: "ec4b6c7e"
+source_hash: "6efd68d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ serisi mutlak ve düzgün yakınsar.
 $\theta = 2\pi x$ değişken değiştirmesi $\hat g_k(n) = \int_0^1 B_k(x) e^{-2\pi i n x} \, dx$ verir ve @eq:ltwo-bernoulli-polynomials gereğince $\hat g_k(0) = 0$'dır. $n \ne 0$ olsun ve kısmi integrasyon yapın:
 $$ \hat g_k(n) = \Big[ \frac{B_k(x) e^{-2\pi i n x}}{-2\pi i n} \Big]_0^1 + \frac{k}{2\pi i n} \, \hat g_{k-1}(n) . $$
 $k = 1$ için köşeli parantez $\frac{-1}{2\pi i n}$'dir ve $\hat g_0(n) = 0$'dır, dolayısıyla $\hat g_1(n) = -\frac{1}{2\pi i n}$ olur. $k \ge 2$ için $B_k(1) = B_k(0)$ olduğundan köşeli parantez sıfırdır ve $\hat g_k(n) = \frac{k}{2\pi i n} \hat g_{k-1}(n)$ olur. Tümevarım formülü verir. $k \ge 2$ için $g_k$ süreklidir ve $\sum_n |\hat g_k(n)| < \infty$'dur, dolayısıyla @thm:fser-absolute-convergence, @eq:ltwo-bernoulli-series eşitliğini verir.
+:::
+
+::: lean prop:ltwo-bernoulli
 :::
 
 @eq:ltwo-bernoulli-series içinde $x = 0$ koyun. $k \ge 3$ tek sayı ise $n$ ve $-n$ terimleri birbirini götürür, dolayısıyla @prop:laur-bernoulli önermesinin 3. maddesindeki gibi $B_k = 0$ olur. $k = 2m$ için $(2\pi i n)^{2m} = (-1)^m (2\pi n)^{2m}$'dir ve $\pm n$ terimleri eşittir. Demek ki şu olur:

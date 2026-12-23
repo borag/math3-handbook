@@ -1,7 +1,7 @@
 ---
 title: Aksiyomlar ve sonlu düzlemler
 source: content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md
-source_hash: "13b6ec04"
+source_hash: "77252a44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Sonlu sayıda noktası olan bir **projektif düzlemin mertebesi** (order of a pr
 
 $q$ elemanlı bir $\mathbb{F}_q$ cismi için $\mathbf{P}^2(\mathbb{F}_q)$ düzleminin bir doğrusu, boyutu $2$ olan bir alt uzaydır. Bu alt uzayın $q^2 - 1$ sıfırdan farklı vektörü vardır ve her noktanın bunlardan $q - 1$ tanesi vardır, bu yüzden doğrunun $q + 1$ noktası vardır. Böylece $\mathbf{P}^2(\mathbb{F}_q)$ düzleminin mertebesi $q$'dur ve $q^2 + q + 1$ noktası vardır.
 
-::: proposition prop:rpp-fano (Fano düzlemi)
+::: proposition prop:rpp-fano (Fano düzlemi) {lean="none: the proof is long and is left to a later pass"}
 $\mathbf{P}^2(\mathbb{F}_2)$ düzleminin yedi noktası ve yedi doğrusu vardır. Doğruları, $\mathbb{F}_2^3$ içindeki sıfırdan farklı vektörlerin $\{ u, v, u + v \}$ üçlüleridir ve düzlem, @fig:hax-fano içindeki resimde gösterilen **Fano düzlemi** (Fano plane) ile izomorftur. Mertebesi $2$ olan her projektif düzlem ona izomorftur.
 :::
 
@@ -68,7 +68,7 @@ Hangi sayılar projektif düzlemlerin mertebesidir? $\mathbf{P}^2(\mathbb{F}_q)$
 
 @def:rpp-point-at-infinity ile tanımlanan genişletilmiş düzlem, iki tür düzlemi birbirine bağlar.
 
-::: theorem thm:rpp-affine-completion (Afin ve projektif düzlemler)
+::: theorem thm:rpp-affine-completion (Afin ve projektif düzlemler) {lean="none: the proof is long and is left to a later pass"}
 1. Her afin düzlem $A$ için genişletilmiş düzlem $\bar{A}$ bir projektif düzlemdir. $A$'nın mertebesi $n$ ise $\bar{A}$'nın mertebesi $n$'dir.
 2. $\ell$, bir $\Pi$ projektif düzleminin bir doğrusu olsun. $\ell$ üzerinde olmayan noktalar ve $\ell$'den farklı $m$ doğrularının bu noktalara kısıtlanmış hâlleri bir afin düzlem oluşturur ve onun genişletilmiş düzlemi $\Pi$'ye izomorftur.
 :::

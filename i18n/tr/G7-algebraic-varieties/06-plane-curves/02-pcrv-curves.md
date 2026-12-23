@@ -1,7 +1,7 @@
 ---
 title: "Katlılıklı eğriler"
 source: content/G7-algebraic-varieties/06-plane-curves/02-pcrv-curves.md
-source_hash: "8bfe0fe0"
+source_hash: "6388df55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{P}^2$'nin noktaları için $[x : y : z]$ yazarız ve $S = k[x, y, z]$ y
 
 ::: definition def:pcrv-curve (Cebirsel düzlem eğrisi)
 $d \ge 1$ olsun. Derecesi $d$ olan bir **cebirsel düzlem eğrisi** (algebraic plane curve), sabit bir çarpan farkıyla, sıfırdan farklı bir $F \in S_d$ formudur: $k$'de $c \ne 0$ olmak üzere $F$ ve $cF$ aynı eğridir. *Noktaları* $V(F) \subseteq \mathbb{P}^2$'nin noktalarıdır. $F_i$'ler, hiçbir ikisi orantılı olmayan indirgenemez formlar olmak üzere $F = cF_1^{e_1} \cdots F_r^{e_r}$ olsun. $F_i$ eğrileri, eğrinin *bileşenleridir* ve $e_i$, $F_i$ *bileşeninin katlılığıdır*. $e_i \ge 2$ ise $F_i$'ye *katlı bileşen* ve ayrıca katlı çarpan deriz.
+:::
+
+::: lean def:pcrv-curve
 :::
 
 “$F$ eğrisi” ya da “$y^2z = x^3$ eğrisi” deriz. $f$ sabit olmamak üzere bir $f(x, y) = 0$ afin denklemi, $f^{\mathrm{h}}$ homojenleştirmesiyle verilen eğriyi gösterir. Öbür yönde $f(x, y) = F(x, y, 1)$ homojenlikten çıkarmadır. Bu işlem yalnızca $F$'nin $z$ çarpanlarını kaybeder (@lem:pvar-homogenization). Derecesi $1$, $2$, $3$, $4$ olan bir eğri sırasıyla bir doğru, bir konik, bir kübik, bir kuartiktir.

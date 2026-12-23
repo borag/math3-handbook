@@ -1,7 +1,7 @@
 ---
 title: "Çözümler kırıldığında"
 source: content/N9-partial-differential-equations/02-transport-characteristics/04-pfo-breaking.md
-source_hash: "d5fb175f"
+source_hash: "06b2dd18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $a(u) = u$ için 3. madde, $u$'nun en negatif eğiminin $-\frac{1}{T - t}$ oldu�
 
 ::: definition def:pfo-catastrophe (Gradyan patlaması)
 $u$, $T < \infty$ olmak üzere $\mathbb{R} \times [0, T)$ üzerinde bir $C^1$ çözüm olsun. $u$ sınırlıysa ve her $t_0 < T$ için $u_x$, $\mathbb{R} \times [t_0, T)$ üzerinde sınırsızsa, $T$ anındaki bu duruma **gradyan patlaması** (gradient catastrophe) denir.
+:::
+
+::: lean def:pfo-catastrophe
 :::
 
 $T$ sonlu ve pozitifse ve $g$ sınırlıysa, @thm:pfo-breaking teoreminin çözümünün $T$'de bir gradyan patlaması vardır. Gerçekten, $\frac{\partial}{\partial x} a(u) = a'(u)u_x$'tir ve $a'$, $g$'nin sınırlı görüntüsü üzerinde sınırlıdır. Demek ki @eq:pfo-slope gereğince $u_x$ sınırsızdır.

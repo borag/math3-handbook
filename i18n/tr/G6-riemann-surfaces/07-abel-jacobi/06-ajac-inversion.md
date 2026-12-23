@@ -1,7 +1,7 @@
 ---
 title: "Jacobi ters çevirmesi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "d62b1b21"
+source_hash: "784ee47c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $d \geq 1$ olsun. $S_d$ simetrik grubu $X^d$ üzerinde koordinatların permütas
 
 ::: definition def:ajac-symmetric-power (Simetrik kuvvet)
 Bir $X$ yüzeyi için $d$. mertebeden **yüzeyin simetrik kuvveti** (symmetric power of a surface), bölüm topolojisiyle $\operatorname{Sym}^d X = X^d / S_d$ uzayıdır. Noktaları $X$ üzerindeki, derecesi $d$ olan efektif bölenlerdir.
+:::
+
+::: lean def:ajac-symmetric-power
 :::
 
 İki bileşeni eşit olan bir noktada $X^d$'nin koordinatları harita vermez. $X = \mathbb{C}$ ve $d = 2$ için, $z_1 + z_2$ ve $z_1 z_2$ bilindiğinde sırasız $\{z_1, z_2\}$ ikilisi de bilinir. Bu fikir genel olarak işe yarar.

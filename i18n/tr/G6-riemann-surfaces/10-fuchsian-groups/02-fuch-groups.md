@@ -1,7 +1,7 @@
 ---
 title: "Fuchs grupları"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/02-fuch-groups.md
-source_hash: "d65601f5"
+source_hash: "7b439f25"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Sabit noktalar $cz^2 + (d - a) z - b = 0$'ın çözümleridir; $c = 0$ ise $z = 
 Birinci durumda $w = \frac{z - p}{z - \bar{p}}$ olsun. O zaman $T$, $\mathbb{D}$'nin $0$'ı sabit bırakan bir otomorfizması olur, dolayısıyla bir dönmedir (@thm:conf-disc-automorphisms). İkinci durumda $\operatorname{PSL}(2, \mathbb{R})$'nin bir elemanı sabit noktayı $\infty$'a taşır. O zaman $T(z) = \lambda z + b$'dir ve $\infty$ biricik sabit nokta olduğundan $\lambda = 1$'dir. $\mu > 0$ olan bir $z \mapsto \mu z$ dönüşümü $b = \pm 1$ yapar. Üçüncü durumda sabit noktaları $0$'a ve $\infty$'a taşırız, gerekirse $- 1/z$ ile yerlerini değiştiririz. O zaman $\lambda > 1$ ile $T(z) = \lambda z$'dir ve matrisinin elemanları $\sqrt{\lambda}$ ve $1/\sqrt{\lambda}$'dır.
 :::
 
+::: lean prop:fuch-trace-types
+:::
+
 Örneğin $z \mapsto 2z$ hiperbolik, $z \mapsto z + 1$ parabolik, $z \mapsto - 1/z$ ise sabit noktası $i$ ve $\theta = \pi$ olmak üzere eliptiktir. @fig:fuch-types noktaların nasıl hareket ettiğini gösterir.
 
 ::: figure fig:fuch-types {fig=g6-fuch-types width=1.0}
@@ -38,6 +41,9 @@ $H$'deki bir $z$ noktası için $T^n(z)$ noktaları. (a) Eliptik: noktalar, sabi
 
 ::: definition def:fuch-fuchsian (Fuchs grubu)
 $\operatorname{PSL}(2, \mathbb{R})$'nin ayrık olan bir $\Gamma$ alt grubuna **Fuchs grubu** (Fuchsian group) denir; ayrık olması şu demektir: $\{ I, - I \}$'nın $\operatorname{SL}(2, \mathbb{R}) \subset \mathbb{R}^4$'te öyle bir $W$ komşuluğu vardır ki $\Gamma$'daki hiçbir $\pm M \neq 1$'in $W$'de bir matrisi yoktur. $\Gamma$'nın eliptik bir elemanının $H$'deki sabit noktasına $\Gamma$ **Fuchs grubunun eliptik noktası** (elliptic point of the Fuchsian group) denir. $\Gamma_p$ sabitleyeninin eleman sayısı onun *mertebesidir*.
+:::
+
+::: lean def:fuch-fuchsian
 :::
 
 $C(z) = \frac{z - i}{z + i}$ yoluyla aynı sözcükler $\mathbb{D}$'nin otomorfizma grupları için de kullanılır.
@@ -57,6 +63,9 @@ $\Gamma$ kompakt kümeler üzerindeki koşulu sağlasın. $\Gamma$ ayrık değil
 
 1. $K = \{ p \}$ ile $\Gamma_p$'nin sonlu olduğunu görürüz. $p$'deki bir $w$ disk koordinatında bu, $w \mapsto \zeta w$ dönmelerinin sonlu bir grubudur. $m$ elemanı varsa $\zeta$ sayıları $m$'inci dereceden birim köklerdir.
 2. $K$, $p$'nin çevresinde kapalı bir hiperbolik disk olsun. Yalnızca sonlu sayıda $g \notin \Gamma_p$, $gK \cap K \neq \varnothing$'yi sağlar. $K$'ninkinden küçük olan ve bu $g$'ler için $2r < d(p, gp)$'yi sağlayan bir $r$ yarıçapı alın. Bu yarıçaplı $U$ açık diski bütün $g \notin \Gamma_p$ için $gU \cap U = \varnothing$'yi sağlar ve $\Gamma_p$ onu korur.
+:::
+
+::: lean thm:fuch-discrete
 :::
 
 Demek ki eliptik noktaların $H$'de yığılma noktası yoktur ve her yörünge, $H$'de yığılma noktası olmayan kapalı bir kümedir. Yörüngeler sonsuzda ayrık olmayabilir. $\Gamma$'nın eliptik elemanı yoksa madde 2, $\Gamma$'nın bir örtü uzayı etkisiyle etki ettiğini söyler (@def:covr-action). Tersine, $\Gamma$, $H$ üzerinde bir örtü uzayı etkisiyle etki etsin ve $V$, $i$'nin, görüntüleri ikişer ikişer ayrık olan bir komşuluğu olsun. $\Gamma$ ayrık olmasaydı bir $g_n \neq 1$ için $g_n i \in V$ olurdu. Demek ki @thm:unfm-quotients gereğince her hiperbolik Riemann yüzeyi, $H$'nin eliptik elemanı olmayan bir Fuchs grubuna göre $H/\Gamma$ bölüm uzayıdır. Kısım 10.6 böyle her bölüm uzayının bir Riemann yüzeyi olduğunu gösterir.

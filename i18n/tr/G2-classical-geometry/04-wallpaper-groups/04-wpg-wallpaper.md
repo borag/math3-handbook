@@ -1,7 +1,7 @@
 ---
 title: Duvar kâğıdı grupları ve nokta grupları
 source: content/G2-classical-geometry/04-wallpaper-groups/04-wpg-wallpaper.md
-source_hash: "6c68a5a7"
+source_hash: "cc0a8dcb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $E(2)$'nin, öteleme alt grubunda vektörleri doğrusal bağımsız iki öteleme
 
 $G$ bir duvar kâğıdı grubu olsun. $O$ noktasının $T$ altındaki yörüngesi $\Lambda$ kümesidir, bu yüzden her diskte $\Lambda$'nın yalnızca sonlu sayıda vektörü bulunur. @lem:wpg-discrete-translations gereğince $\Lambda$ bir düzlem kafesidir; buna $G$'nin kafesi deriz. @ex:wpg-chessboard içindeki satranç tahtasının grubu bir duvar kâğıdı grubudur. Bir friz grubu ise duvar kâğıdı grubu değildir, çünkü vektörleri tek bir doğru üzerindedir. @thm:ipl-leonardo içindeki sonlu gruplar da duvar kâğıdı grubu değildir.
 
-::: theorem thm:wpg-ten-point-groups (On nokta grubu)
+::: theorem thm:wpg-ten-point-groups (On nokta grubu) {lean="none: the proof is long and is left to a later pass"}
 $G$, $\Lambda$ kafesine sahip bir duvar kâğıdı grubu olsun.
 
 1. $G_0$ nokta grubu sonludur. $n \in \{1, 2, 3, 4, 6\}$ için ya devirli grup $C_n$ ya da mertebesi $2n$ olan bir dihedral grup $D_n$'dir.

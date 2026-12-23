@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz morfizmalar"
 source: content/G13-schemes/10-smooth-morphisms/06-smo-smooth.md
-source_hash: "4e943b55"
+source_hash: "9ab98553"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ sistemini çözmelidir; burada $f_i^D$'nin katsayıları, $f_i$'ninkilere $D$ uy
 
 Tek bir noktada $0$ olmayan bir minör yeter, çünkü onu tersinir yapabiliriz.
 
-::: lemma lem:smo-minor (Tek bir noktada tek bir minör)
+::: lemma lem:smo-minor (Tek bir noktada tek bir minör) {lean="none: the proof is long and is left to a later pass"}
 $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ ve $x \in \operatorname{Spec} B$ olsun. $(\partial f_i/\partial x_j)$ matrisinin bir $r \times r$ minörünün $\kappa(x)$'te $0$ olmadığını varsayın. O zaman $\operatorname{Spec} B \to \operatorname{Spec} A$, $x$'te göreli boyutu $n - r$ olan pürüzsüz bir morfizmadır. $B$, $A$ üzerinde standart pürüzsüz ve $b \in B$ ise $B_b$, $A$ üzerinde standart pürüzsüzdür.
 :::
 

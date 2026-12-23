@@ -1,7 +1,7 @@
 ---
 title: Yüzey alanı
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "3a5955c4"
+source_hash: "9b4d3c19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Yani @fig:surf-area-element içindeki resimde görüldüğü gibi, küçük dikd
 $\mathbf{r}$, parametre tanım kümesi $D$ olan regüler bir yüzey yaması olsun ve $S = \mathbf{r}(D)$ olsun. $S$'nin **yüzey alanı** (surface area) şudur:
 $$ \operatorname{area}(S) = \iint_D \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, dA . $$ {#eq:surf-area}
 [Alan elemanı]{.idx} için $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, du \, dv$ yazarız. Görüntüleri yalnızca kenarları boyunca kesişen sonlu sayıda yamadan oluşan bir yüzeyin alanı, yamaların alanlarının toplamıdır.
+:::
+
+::: lean def:surface-area
 :::
 
 İntegrand kapalı ve sınırlı $D$ bölgesinde süreklidir, bu yüzden integral Bölüm 10'a göre vardır. @sec:surf-reparametrization kısmında alanın, $S$ için kullandığımız regüler yamaya bağlı olmadığını ispatlarız. Düz bir $\mathbf{r}(u, v) = (u, v, 0)$ yaması için $\mathbf{N} = (0, 0, 1)$ bulunur ve olması gerektiği gibi $D$'nin alanı elde edilir.
@@ -43,6 +46,9 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 
 ::: proof
 @eq:surf-graph-normal gereğince grafik için $\mathbf{N} = (-f_x, -f_y, 1)$ olur ve bu vektörün uzunluğu $\sqrt{f_x^2 + f_y^2 + 1}$'dir.
+:::
+
+::: lean prop:graph-surface-area
 :::
 
 $\sqrt{1 + f_x^2 + f_y^2}$ çarpanı en az 1'dir ve teğet düzlemin yatay olduğu yerde 1'dir. $\mathbf{N} \cdot \mathbf{e}_3 = 1$ olduğundan bu çarpan $1 / \cos\alpha$'ya eşittir. Burada $\alpha$, $\mathbf{N}$ normali ile $z$ ekseni arasındaki açıdır. Eğik bir düzlemin küçük bir parçasının alanı, $xy$-düzlemindeki gölgesinin alanı ile bu çarpanın çarpımıdır.

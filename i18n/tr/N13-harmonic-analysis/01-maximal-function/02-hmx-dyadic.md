@@ -1,7 +1,7 @@
 ---
 title: "Dyadik küpler"
 source: content/N13-harmonic-analysis/01-maximal-function/02-hmx-dyadic.md
-source_hash: "0a9a1b50"
+source_hash: "998999dc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Bir $\alpha$ yüksekliğini sabit tutalım. $|f|$'nin ortalamasının $\alpha$'n
 Bir kuvvetin integrali için katmanlı pasta formülünü kullanırız. $\mu$ σ-sonlu, $g \ge 0$ ölçülebilir ve $0 < p < \infty$ olsun. $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) içinde $t = \alpha^p$ koyun. Bu şunu verir:
 $$ \int g^p \, d\mu = p \int_0^\infty \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha . $$ {#eq:hmx-layer-cake}
 
-::: theorem thm:hmx-dyadic (Dyadik maksimal teorem)
+::: theorem thm:hmx-dyadic (Dyadik maksimal teorem) {lean="none: this library has the dyadic maximal function, but not its bounds"}
 $\mu$, $\mathbb{R}^n$ üzerinde bir Radon ölçüsü olsun.
 
 1. $f \in L^1_{\mathrm{loc}}(\mu)$ ve $\alpha > 0$ için

@@ -1,7 +1,7 @@
 ---
 title: "Heisenberg eşitsizliği"
 source: content/N8-fourier-analysis/11-uncertainty/02-uncp-heisenberg.md
-source_hash: "feb8778b"
+source_hash: "d22aa868"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $f \in L^2(\mathbb{R})$, $f \ne 0$ için $\frac{|f|^2}{\lVert f \rVert^2}$ fonks
 $f \in L^2(\mathbb{R})$, $f \ne 0$ ve $xf \in L^2(\mathbb{R})$ olsun. $f$'nin ortalaması ve yayılımı şunlardır:
 $$ \mu(f) = \frac{1}{\lVert f \rVert^2} \int_{\mathbb{R}} x \, |f(x)|^2 \, dx , \qquad \Delta(f) = \frac{\lVert (x - \mu(f)) f \rVert}{\lVert f \rVert} . $$ {#eq:uncp-spread}
 $xf \notin L^2(\mathbb{R})$ ise $\Delta(f) = \infty$ alırız.
+:::
+
+::: lean def:uncp-spread
 :::
 
 Birinci integral Cauchy-Schwarz eşitsizliği gereğince yakınsar. $f$'nin bir ötelemesi $\mu(f)$'yi değiştirir, ama $\Delta(f)$'yi değiştirmez; bir $e^{2\pi i \eta x}$ çarpanı ise ikisini de değiştirmez.

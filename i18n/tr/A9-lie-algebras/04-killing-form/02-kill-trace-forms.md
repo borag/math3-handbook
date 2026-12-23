@@ -1,7 +1,7 @@
 ---
 title: "İz formları ve değişmezlik"
 source: content/A9-lie-algebras/04-killing-form/02-kill-trace-forms.md
-source_hash: "a0d9b139"
+source_hash: "5886404f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $V$, bir $L$ Lie cebiri üzerinde bir modül olsun. $V$'nin **iz formu** (trace 
 $$ \beta_V(x, y) = \operatorname{tr}(x_V y_V) . $$
 :::
 
+::: lean def:kill-trace-form
+:::
+
 $\operatorname{tr}(ab) = \operatorname{tr}(ba)$ olduğundan simetriktir. Matrislerden oluşan bir $L \subseteq \mathfrak{gl}_n$ cebiri ve $k^n$ doğal modülü için $\operatorname{tr}(xy)$'dir.
 
 ::: definition def:kill-killing-form (Killing formu)
@@ -23,11 +26,17 @@ $$ \kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) \qq
 Birden çok Lie cebiri söz konusu olduğunda $\kappa_L$ yazarız.
 :::
 
+::: lean def:kill-killing-form
+:::
+
 ## Değişmezlik
 
 ::: definition def:kill-invariant (Değişmez çift doğrusal form)
 Bir $L$ Lie cebiri üzerindeki bir $(\ ,\ )$ çift doğrusal formu, şu eşitlik geçerliyse bir **değişmez çift doğrusal form**dur (invariant bilinear form):
 $$ ([x, y], z) = (x, [y, z]) \qquad \text{şu elemanların her biri için: } x, y, z \in L . $$
+:::
+
+::: lean def:kill-invariant
 :::
 
 Sol tarafta $[x, y] = -[y, x]$ yazın. O zaman kural şöyle okunur:
@@ -42,6 +51,9 @@ $L$ üzerindeki her $V$ modülü için $\beta_V$ iz formu simetrik, değişmez b
 $a = x_V$, $b = y_V$ ve $c = z_V$ yazın. $\rho$ bir homomorfizma olduğundan $[x, y]_V = ab - ba$ ve $[y, z]_V = bc - cb$'dir. Demek ki
 $$ \beta_V([x, y], z) = \operatorname{tr}(abc) - \operatorname{tr}(bac), \qquad \beta_V(x, [y, z]) = \operatorname{tr}(abc) - \operatorname{tr}(acb) . $$
 $bac$'nin başındaki $b$ çarpanını sona taşıyın: $\operatorname{tr}(bac) = \operatorname{tr}(acb)$. Demek ki iki taraf eşittir. Simetri yukarıda gösterildi.
+:::
+
+::: lean prop:kill-invariant
 :::
 
 Değişmezlik, $\kappa$'nın değerlerini iz hesaplamadan bulur. Karakteristik $0$'da $\mathfrak{sl}_2$ üzerinde, $y = h$ ile @eq:kill-skew, $4\kappa(e, e) = 0$ verir. Ayrıca $\kappa(h, h) = \kappa([e, f], h) = \kappa(e, [f, h]) = 2\kappa(e, f)$'dir. @exr:kill-invariant, $\mathfrak{sl}_2$ üzerindeki her değişmez formu bu yolla bulur.
@@ -60,6 +72,9 @@ $(\ ,\ )$, $L$ üzerinde simetrik, değişmez bir çift doğrusal form ve $I$, $
 $x \in I^{\perp}$, $y \in L$ ve $u \in I$ olsun. O zaman $[y, u] \in I$ olduğundan $([x, y], u) = (x, [y, u]) = 0$'dır. Demek ki $[x, y] \in I^{\perp}$'dir. $I = L$ için bu, radikal üzerine olan iddiadır.
 :::
 
+::: lean prop:kill-perp-ideal
+:::
+
 Bir idealin, ortogonal uzayıyla kesişimi $0$'dan farklı olabilir: $\mathfrak{b}_2$ üzerindeki $\kappa$ için $I = \operatorname{rad} \kappa$ idealinin ortogonal uzayı $I^{\perp} = \mathfrak{b}_2$'dir. @fig:kill-perp içindeki resim, $\mathfrak{gl}_2$'nin, ortogonal uzayıyla kesişimi $0$ olan bir idealini gösterir.
 
 ::: figure fig:kill-perp {fig=a9-kill-perp width=0.5}
@@ -74,6 +89,9 @@ $I$, $L$'nin bir ideali olsun. O zaman bütün $x, y \in I$ için $\kappa_I(x, y
 
 ::: proof
 $I$'nın bir tabanını alın ve onu $L$'nin bir tabanına genişletin. $x, y \in I$ için $[x, L] \subseteq I$ olduğundan $\varphi = \operatorname{ad}_L x \operatorname{ad}_L y$ dönüşümü $L$'yi $I$'nın içine gönderir. Demek ki $\varphi$'nin matrisinde $I$'nın satırlarının altındaki satırlar sıfırdır ve matrisin izi, $\varphi|_I$ kısıtlamasının izidir. Bu kısıtlama $\operatorname{ad}_I x \operatorname{ad}_I y$'dir ve onun izi $\kappa_I(x, y)$'dir.
+:::
+
+::: lean prop:kill-ideal-restriction
 :::
 
 ::: pitfall

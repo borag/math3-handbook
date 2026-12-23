@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet bölgeleri"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "6afad90c"
+source_hash: "e4f4b867"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\Gamma$ bir Fuchs grubu olsun. $g \in \Gamma$ olmak üzere $gF$ kümeleri $H$'y
 ::: definition def:fuch-dirichlet-domain (Dirichlet bölgesi)
 $p \in H$, $\Gamma_p = \{ 1 \}$ olan bir nokta olsun. $\Gamma$'nın $p$ merkezli **Dirichlet bölgesi** (Dirichlet domain) şudur:
 $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ şu elemanların her biri için: } g \in \Gamma \} . $$
+:::
+
+::: lean def:fuch-dirichlet-domain
 :::
 
 Böyle $p$ noktaları vardır. @thm:fuch-discrete gereğince her kompakt kümede yalnızca sonlu sayıda eliptik nokta bulunur. $p \neq q$ için $d(z, p) = d(z, q)$ olan noktalar, $p$ ile $q$'nun *orta dikmesini* oluşturur.
@@ -86,6 +89,9 @@ sağlanır ve $(c, d) \neq (0, 0)$ ise bu en az $1$'dir, çünkü o zaman $c^2 -
 $M \neq 1$, $z \in F$'yi sabit bıraksın. O zaman $c \neq 0$ ve $|cz + d| = 1$'dir, dolayısıyla @eq:fuch-modular-estimate içinde eşitlik vardır ve $c^2 - |cd| + d^2 = 1$'dir. Demek ki $|z| = 1$'dir ve $(c, d) = \pm (1, 0)$'dır ya da $\pm (1, \pm 1)$'dir ve o zaman $|\operatorname{Re} z| = \frac{1}{2}$'dir. Birinci durumda $Mz = a - 1/z = a - \bar{z}$'dir, dolayısıyla $a = 2 \operatorname{Re} z$'dir ve $z$; $i$, $\rho$ ya da $\rho + 1$'dir. $i$'de yalnızca $\pm (c, d) = (1, 0), (0, 1)$, $|ci + d| = 1$'i sağlar; $\rho$'da ise yalnızca $(1, 0), (0, 1), (1, 1)$. Her ikili, sabitleyenin en çok bir elemanına aittir. Demek ki mertebeler en çok $2$ ve $3$'tür. $S$ ve $ST$ elemanları $i$'yi ve $\rho$'yu sabit bırakır ve mertebeleri bunlardır; $T \rho = \rho + 1$'dir.
 :::
 
+::: lean prop:fuch-modular-domain
+:::
+
 @fig:fuch-modular görüntülerden bazılarını gösterir. $i$ noktası, $F$'nin yayının orta noktasıdır; orada $S$ yayı kendisiyle eşleştirir.
 
 ::: figure fig:fuch-modular {fig=g6-fuch-modular width=0.95}
@@ -99,6 +105,9 @@ Girdi: bir $z \in H$ noktası.
 1. $w = z$ ve $M = I$ olsun.
 2. $n$, $\operatorname{Re} w$'ye en yakın bir tam sayı olsun. $w$'nin yerine $w - n$, $M$'nin yerine $T^{-n} M$ koyun.
 3. $|w| \geq 1$ ise $w$'yi ve $M$'yi döndürün. Aksi hâlde $w$'nin yerine $- 1/w$, $M$'nin yerine $SM$ koyun ve adım 2'ye gidin.
+:::
+
+::: lean alg:fuch-reduce
 :::
 
 Algoritma durur. Adım 3'te $w$'nin sanal kısmı $|w|^2 < 1$'e bölünür, dolayısıyla büyür. Bütün değerleri, $c$, $d$ tam sayılarıyla $\operatorname{Im} z / |cz + d|^2$'dir. Yalnızca sonlu sayıda $(c, d)$ ikilisi $|cz + d| \leq 1$'i sağlar.

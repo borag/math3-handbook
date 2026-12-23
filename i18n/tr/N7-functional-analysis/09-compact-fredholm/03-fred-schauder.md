@@ -1,7 +1,7 @@
 ---
 title: "Schauder teoremi"
 source: content/N7-functional-analysis/09-compact-fredholm/03-fred-schauder.md
-source_hash: "1ddd8236"
+source_hash: "0149dadf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Demek ki $A' \nu$, $c = \int_0^1 x \, d\nu(x)$ olmak üzere, yoğunluğu $c \, y
 
 ::: theorem thm:fred-schauder (Eşlenik üzerine Schauder teoremi)
 $X$ ve $Y$ Banach uzayları ve $T \in B(X, Y)$ olsun. $T$, ancak ve ancak $T'$ kompakt ise kompakttır.
+:::
+
+::: lean thm:fred-schauder
 :::
 
 Bu, **eşlenik üzerine Schauder teoremi**dir (Schauder's theorem on the adjoint). Teoremin ileri yönünün ispatı, $Y^*$'ın birim yuvarındaki fonksiyonelleri kompakt bir metrik uzay üzerinde sürekli fonksiyonlara dönüştürür ve Arzelà-Ascoli teoremini kullanır.

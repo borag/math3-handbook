@@ -1,7 +1,7 @@
 ---
 title: "Yedi kural"
 source: content/G7-algebraic-varieties/07-bezout-theorem/03-bzt-rules.md
-source_hash: "8088b3ad"
+source_hash: "e8c5c631"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ i_p(f, g) = i_p(y, g) + i_p(f_1, g) . $$
 $q(0) \ne 0$ ile $g(x, 0) = x^mq(x)$ olsun. $g$ orijinde sıfır olduğundan burada $m \ge 1$'dir. $g - g(x, 0)$ farkı $y$'nin bir katıdır. Demek ki 7, 6, 4, 5 ve 2 numaralı kurallar gereğince
 $$ i_p(y, g) = i_p(y, x^mq) = m\,i_p(y, x) + i_p(y, q) = m . $$
 $i_p(f_1, g) = n - m$ sayısı $n$'den küçüktür ve tümevarım gereğince kurallar onu belirler.
+:::
+
+::: lean thm:bzt-rules
 :::
 
 İspat bir algoritmadır ve @sec:bzt-computing onu bir programa dönüştürür. @ex:bzt-cusp-node örneğinde kural 7, $i_0(f, x^2)$'yi ve kural 6, $2\,i_0(y^2 - x^3, x) = 2\,i_0(y^2, x) = 4$'ü verir. @fig:bzt-stairs içinde sağdaki merdiven için şunu elde ederiz:

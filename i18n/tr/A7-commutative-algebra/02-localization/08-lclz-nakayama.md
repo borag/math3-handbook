@@ -1,7 +1,7 @@
 ---
 title: "Yerel halkalar ve Nakayama lemması"
 source: content/A7-commutative-algebra/02-localization/08-lclz-nakayama.md
-source_hash: "5b58f534"
+source_hash: "86f54d23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Bu vektör uzayı aynı zamanda $M \otimes_A k(\mathfrak{p})$'dir. Gerçekten, b
 
 ::: proposition prop:lclz-fitting-generators (Fitting idealleri yerel üreteçleri sayar)
 $M$ sonlu üreteçli bir $A$-modül, $\mathfrak{p}$ bir asal ve $j \ge 0$ olsun. O zaman $M_{\mathfrak{p}}$, ancak ve ancak $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$ ise $j$ elemanla üretilir.
+:::
+
+::: lean prop:lclz-fitting-generators
 :::
 
 İspat @exr:lclz-fitting-generators alıştırmasındadır. İki adımı vardır. Yerelleştirme bir sunumu korur, dolayısıyla $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$'dir ve @lem:lclz-ideals gereğince bu, ancak ve ancak $\operatorname{Fitt}_j(M) \not\subseteq \mathfrak{p}$ ise $A_{\mathfrak{p}}$'dir. Yerel bir halka üzerinde $M$'yi minimal bir üreteç kümesi üzerinde sunun. O zaman her bağıntının katsayıları $\mathfrak{m}$'nin içindedir, dolayısıyla en küçük üreteç sayısının altındaki Fitting idealleri $\mathfrak{m}$'nin içindedir.

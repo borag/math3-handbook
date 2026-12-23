@@ -1,7 +1,7 @@
 ---
 title: "Kanonik demet"
 source: content/G13-schemes/10-smooth-morphisms/10-smo-canonical.md
-source_hash: "1872cfec"
+source_hash: "679e12b2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Pürüzsüz bir eğri üzerinde diferansiyeller demetinin rankı $1$'dir. Daha y
 
 $\mathcal{E}$, bir $X$ şeması üzerinde rankı $r$ olan bir yerel serbest demet olsun. $\det\mathcal{E} = \Lambda^r\mathcal{E}$ *determinantı*, üzerinde $\mathcal{E}$'nin serbest olduğu $U$ afin açık kümelerinde $\Lambda^r\mathcal{E}(U)$ ile verilen demettir. Daha küçük bir $U'$ için bir taban bir tabana gider, dolayısıyla bu demetler kesişimler üzerinde uyuşur ve yapışır. $\det\mathcal{E}$ demeti rankı $1$ olan bir yerel serbest demettir. Bölüm 9 ona tersinir demet der (@def:lbd-invertible). Duali $\mathcal{L}^\vee = \mathcal{H}om(\mathcal{L}, \mathcal{O}_X)$'tir.
 
-::: lemma lem:smo-det (Bir tam dizide determinantlar)
+::: lemma lem:smo-det (Bir tam dizide determinantlar) {lean="none: the proof is long and is left to a later pass"}
 $0 \to \mathcal{E}' \to \mathcal{E} \to \mathcal{E}'' \to 0$, rankları $a$, $a + b$ ve $b$ olan yerel serbest demetlerin bir tam dizisi olsun. O zaman $\det\mathcal{E}' \otimes \det\mathcal{E}'' \cong \det\mathcal{E}$'dir.
 :::
 
@@ -22,7 +22,7 @@ $$ (e_1 \wedge \dots \wedge e_a) \otimes (\bar{e}_{a + 1} \wedge \dots \wedge \b
 Başka kaldırmalar $\mathcal{E}'(U)$'nun elemanlarıyla ayrılır ve $e' \in \mathcal{E}'(U)$ için $e_1 \wedge \dots \wedge e_a \wedge e' = 0$'dır. Demek ki kaldırmaların önemi yoktur. Başka tabanlar iki tarafı da aynı iki determinantla çarpar. Demek ki bütün $U$'lar için dönüşümler kesişimler üzerinde uyuşur ve bir izomorfizmaya yapışır.
 :::
 
-::: definition def:smo-canonical (Kanonik demet)
+::: definition def:smo-canonical (Kanonik demet) {lean="none: the definition uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 $X \to S$ göreli boyutu $d$ olan pürüzsüz bir morfizma olsun. $X$'in $S$ üzerindeki **kanonik demet**i (canonical sheaf) $\omega_{X/S} = \det\Omega_{X/S} = \Lambda^d\Omega_{X/S}$'dir. $X$ bir $k$ cismi üzerinde pürüzsüz ise $\omega_{X/\operatorname{Spec} k}$ için $\omega_X$ yazarız.
 :::
 
@@ -40,7 +40,7 @@ $Y$, pürüzsüz bir $X$ yüzeyi üzerinde pürüzsüz bir eğri olsun. $Y$'nin 
 Pürüzsüz bir $X$ yüzeyi üzerinde pürüzsüz bir $Y$ eğrisi, bir noktada bir teğet vektör ve bir normal vektörle. $Y$'nin $f$ yerel denklemi teğet vektör boyunca birinci mertebede değişmez, normal vektör boyunca ise değişir.
 :::
 
-::: theorem thm:smo-adjunction (Adjunksiyon formülü)
+::: theorem thm:smo-adjunction (Adjunksiyon formülü) {lean="none: the statement uses the canonical sheaf, which this library has not stated yet"}
 $X$, bir $k$ cismi üzerinde göreli boyutu $d \ge 1$ olan pürüzsüz bir şema olsun. $i : Y \to X$, $\mathcal{I}$ ideali yerel olarak sıfır bölen olmayan tek bir elemanla üretilen bir kapalı alt şema olsun. $Y$, $k$ üzerinde pürüzsüz olsun. O zaman $Y$'nin göreli boyutu $d - 1$'dir,
 $$ 0 \to \mathcal{I}/\mathcal{I}^2 \to i^\ast\Omega_{X/k} \to \Omega_{Y/k} \to 0 $$ {#eq:smo-conormal-exact}
 dizisi tamdır ve
@@ -57,7 +57,7 @@ $y \in Y$ olsun ve $f$, $y$'nin yakınında $\mathcal{I}$'yı üretsin. @thm:smo
 
 @eq:smo-adjunction izomorfizması **şemalar için adjunksiyon formülü**dür (adjunction formula for schemes). $Y$'nin pürüzsüz olduğu varsayımı gereklidir. $Y$, $k$ üzerinde pürüzsüz değilse $df$ bir noktada lifte $0$'dır ve $\Omega_{Y/k}$ rankı $d - 1$ olan bir yerel serbest demet değildir. $X$ bir tamlık şeması ise Bölüm 9'un gösterimiyle (@def:lbd-cartier) $\mathcal{I}^\vee = \mathcal{O}_X(Y)$'dir ve formül, bölen sınıfları için, $K_Y = (K_X + Y)|_Y$ olarak okunur.
 
-::: corollary cor:smo-hypersurface (Hiperyüzeyler)
+::: corollary cor:smo-hypersurface (Hiperyüzeyler) {lean="none: the statement uses the canonical sheaf, which this library has not stated yet"}
 $n \ge 2$, $k$ bir cisim ve $F \in k[x_0, \dots, x_n]$, derecesi $d \ge 1$ olan sıfırdan farklı bir form olsun. $Y = V_+(F) \subset \mathbb{P}^n_k$'nin $k$ üzerinde pürüzsüz olduğunu varsayın. O zaman $\omega_Y \cong \mathcal{O}(d - n - 1)|_Y$'dir.
 :::
 

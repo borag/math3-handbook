@@ -1,20 +1,20 @@
 ---
 title: "Tersinir demetler"
 source: content/G13-schemes/09-line-bundles-and-divisors/02-lbd-picard.md
-source_hash: "f4103a0b"
+source_hash: "a2f5193b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tersi olan demetler
 
-::: definition def:lbd-invertible (Tersinir demet)
+::: definition def:lbd-invertible (Tersinir demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $X$ şeması üzerinde bir **tersinir demet** (invertible sheaf), rankı $1$ olan yerel serbest bir $\mathcal{O}_X$-modülüdür (@def:qcoh-locally-free). Ona [[algebraic-line-bundle|doğru demeti]] de deriz.
 :::
 
 Adın bir nedeni vardır. Bir $\mathcal{L}$ $\mathcal{O}_X$-modülünün [[sheaf-hom|duali]] için $\mathcal{L}^\vee = \mathcal{H}om(\mathcal{L}, \mathcal{O}_X)$ yazarız.
 
-::: proposition prop:lbd-inverse (Tersinir, rankı bir olan yerel serbest demektir)
+::: proposition prop:lbd-inverse (Tersinir, rankı bir olan yerel serbest demektir) {lean="none: the statement uses invertible sheaves, which this library has not stated yet"}
 $X$ bir şema olsun.
 
 1. $\mathcal{L}$, rankı $1$ olan yerel serbest demet ise $\mathcal{L}^\vee$ de öyledir ve $\mathcal{L}^\vee \otimes \mathcal{L} \to \mathcal{O}_X$, $\lambda \otimes s \mapsto \lambda(s)$, bir izomorfizmadır.
@@ -30,7 +30,7 @@ izomorfizması ile $\varphi \otimes 1$ izomorfizmasının bileşkesidir. Birinci
 
 İki tersinir demetin tensör çarpımı tersinirdir. Bu çarpım, izomorfizma farkıyla, birleşmeli ve değişmelidir ve $\mathcal{O}_X$ etkisiz elemandır. Demek ki bir grup elde ederiz.
 
-::: definition def:lbd-picard (Picard grubu)
+::: definition def:lbd-picard (Picard grubu) {lean="none: Mathlib has no the Picard group of a scheme"}
 $X$ için **şemanın Picard grubu** (Picard group of a scheme), $X$ üzerindeki tersinir demetlerin izomorfizma sınıflarının, tensör çarpımıyla, $\operatorname{Pic}(X)$ grubudur. $\mathcal{L}$'nin sınıfının tersi $\mathcal{L}^\vee$'nin sınıfıdır.
 :::
 
@@ -41,7 +41,7 @@ $n \geq 1$ için $\mathcal{L}^{-n} = (\mathcal{L}^\vee)^n$ ve $\mathcal{L}^0 = \
 $\mathcal{L}$, $X$ üzerinde tersinir ve $X = \bigcup_i U_i$, $\mathcal{L}|_{U_i}$'nin $e_i$ tabanlarıyla bir açık örtü olsun. $U_i \cap U_j$ üzerinde $e_j = g_{ij}e_i$ olan yalnız bir $g_{ij}$ tersinir elemanı vardır. Bunlar *geçiş fonksiyonlarıdır*. Bir $s = s_ie_i$ kesiti $s_i = g_{ij}s_j$'yi sağlar ve şu geçerlidir:
 $$ g_{ij}g_{jl} = g_{il} \quad \text{, şunun üzerinde: } U_i \cap U_j \cap U_l . $$ {#eq:lbd-cocycle}
 
-::: proposition prop:lbd-transition (Tersinir elemanlardan doğru demetleri)
+::: proposition prop:lbd-transition (Tersinir elemanlardan doğru demetleri) {lean="none: the statement uses invertible sheaves, which this library has not stated yet"}
 $X = \bigcup_i U_i$ bir açık örtü olsun.
 
 1. @eq:lbd-cocycle koşulunu sağlayan her $g_{ij} \in \mathcal{O}_X(U_i \cap U_j)^\times$ tersinir elemanları ailesi, her $U_i$ üzerinde serbest olan bir tersinir demetin geçiş fonksiyonları ailesidir.

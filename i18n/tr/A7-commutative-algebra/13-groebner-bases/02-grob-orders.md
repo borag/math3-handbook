@@ -1,7 +1,7 @@
 ---
 title: "Tek terimli sıralamaları"
 source: content/A7-commutative-algebra/13-groebner-bases/02-grob-orders.md
-source_hash: "2e07e2be"
+source_hash: "cf6a1df3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $P$'nin tek terimlileri üzerinde aşağıdaki iki özelliği taşıyan bir tam 
 
 1. $x^\alpha > x^\beta$ ise her $x^\gamma$ tek terimlisi için $x^\alpha x^\gamma > x^\beta x^\gamma$ olur.
 2. Her $x^\alpha$ tek terimlisi için $x^\alpha \ge 1$'dir.
+:::
+
+::: lean def:grob-monomial-order
 :::
 
 $x^\beta$, $x^\alpha$'yı bölüyorsa $x^\alpha \ge x^\beta$ olur: $x^{\alpha - \beta} \ge 1$'i $x^\beta$ ile çarpın. $n = 1$ için yalnız bir tek terimli sıralaması vardır, $1 < x < x^2 < \cdots$. $n \ge 2$ için üç sıralama kullanırız. $\alpha \ne \beta$ olsun ve $|\alpha| = \alpha_1 + \dots + \alpha_n$, $x^\alpha$'nın derecesi olsun.
@@ -37,6 +40,9 @@ $P$ üzerinde bir tek terimli sıralamasını sabit tutun. Tek terimlilerin boş
 $M$, tek terimlilerin boş olmayan bir kümesi olsun. Dickson lemması (A4, @thm:noeth-dickson) gereğince $M$'nin sonlu sayıda $m_1, \dots, m_s$ elemanı $(M)$ idealini üretir. Her $m \in M$ bir $m_i$'nin katıdır (A4, @lem:noeth-monomial-membership), dolayısıyla $m \ge m_i$'dir. Bu yüzden $m_1, \dots, m_s$'nin en küçüğü $M$'nin en küçük elemanıdır. Sonsuz bir azalan dizi, en küçük elemanı olmayan bir küme olurdu.
 :::
 
+::: lean prop:grob-well-ordered
+:::
+
 $k[x, y]$ üzerinde lex'te $x$'in altında sonsuz sayıda tek terimli, yani $y$'nin bütün kuvvetleri vardır. Önerme yine de her inişin durduğunu söyler, ama adımların sayısı için bir sınır vermez. 2. özellik gereklidir: $1 > x$ ise $1 > x > x^2 > \cdots$ hiç bitmez.
 
 ## Baş terimler
@@ -45,12 +51,18 @@ $k[x, y]$ üzerinde lex'te $x$'in altında sonsuz sayıda tek terimli, yani $y$'
 Bir tek terimli sıralamasını sabit tutun ve $f \in P$ sıfırdan farklı olsun. $f$'nin, tek terimlisi en büyük olan terimine, $f$ için, **polinomun baş terimi** (leading term of a polynomial) denir. Onu $\mathrm{LT}(f) = \mathrm{LC}(f)\,\mathrm{LM}(f)$ olarak yazarız; burada $\mathrm{LM}(f)$ *baş tek terimlisinin* katsayısı $1$'dir ve $\mathrm{LC}(f) \in k$ *baş katsayısı* sıfır değildir.
 :::
 
+::: lean def:grob-leading-term
+:::
+
 Demek ki $\mathrm{LT}(f)$ katsayıyı içerir. Sıfır polinomunun baş terimi yoktur. $f = 2xz - 3y^2$ için baş terim lex ve grlex'te $2xz$, grevlex'te $-3y^2$'dir.
 
 Sıfırdan farklı $f, g$ için 1. özellik $\mathrm{LT}(fg) = \mathrm{LT}(f)\,\mathrm{LT}(g)$ verir: en büyük tek terimlilerin çarpımı öteki her çarpımdan büyüktür. $f + g \ne 0$ ise $\mathrm{LM}(f + g)$, $\mathrm{LM}(f)$ ve $\mathrm{LM}(g)$'nin büyük olanından büyük değildir. Ancak ve ancak baş terimler birbirini götürüyorsa ondan küçüktür.
 
 ::: definition def:grob-initial-ideal (Baş terim ideali)
 Bir tek terimli sıralamasını sabit tutun ve $I$, $P$'nin bir ideali olsun. $f \in I$ sıfırdan farklı olmak üzere $\mathrm{LM}(f)$ tek terimlilerinin ürettiği $\operatorname{in}(I)$ tek terimli idealine $I$'nın **baş terim ideali** (initial ideal) denir.
+:::
+
+::: lean def:grob-initial-ideal
 :::
 
 A4, lex'teki baş terim ideali için $\mathrm{LM}(I)$ yazar. Baş terim ideali sıralamaya bağlıdır. $\operatorname{in}((0)) = (0)$'dır ve ancak ve ancak $I = P$ ise $\operatorname{in}(I) = P$ olur. Her $m \in \operatorname{in}(I)$ tek terimlisi $I$'nın bir elemanının baş tek terimlisidir. Çünkü bir $\mathrm{LM}(f)$, $m$'yi böler ve $m = \mathrm{LM}((m/\mathrm{LM}(f))\, f)$ olur.

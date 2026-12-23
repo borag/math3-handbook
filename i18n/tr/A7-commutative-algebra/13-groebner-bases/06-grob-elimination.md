@@ -1,7 +1,7 @@
 ---
 title: "Yok etme"
 source: content/A7-commutative-algebra/13-groebner-bases/06-grob-elimination.md
-source_hash: "015a8c8c"
+source_hash: "9c11782a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $I$, $P = k[x_1, \dots, x_n]$'nin bir ideali ve $0 \le l < n$ olsun. $I_l = I \cap k[x_{l + 1}, \dots, x_n]$'ye $I$'nın $l$'inci **yok etme ideali** (elimination ideal) denir. Bu, $k[x_{l + 1}, \dots, x_n]$'nin bir idealidir ve $I_0 = I$'dır.
 :::
 
+::: lean def:grob-elimination-ideal
+:::
+
 ::: theorem thm:grob-elimination (Yok etme)
 $G$, $I$'nın, $x_1 > x_2 > \dots > x_n$ ile lex'te bir Gröbner tabanı ve $0 \le l < n$ olsun. O zaman $G_l = G \cap k[x_{l + 1}, \dots, x_n]$, $I_l$'nin, $x_{l + 1} > \dots > x_n$ ile lex'te bir Gröbner tabanıdır. $G$ indirgenmiş ise $G_l$ de indirgenmiştir.
 :::
@@ -20,6 +23,9 @@ $G$, $I$'nın, $x_1 > x_2 > \dots > x_n$ ile lex'te bir Gröbner tabanı ve $0 \
 $x_{l + 1}, \dots, x_n$'ye son değişkenler diyelim. Lex'te, $x_1, \dots, x_l$'den birini içeren bir tek terimli, son değişkenlerin her tek terimlisinden büyüktür. Demek ki $\mathrm{LM}(g)$'de yalnızca son değişkenler varsa $g$'nin bütün terimlerinde yalnızca son değişkenler vardır ve $g \in k[x_{l + 1}, \dots, x_n]$ olur.
 
 $G_l$ kümesi sonludur ve $I_l$'nin sıfırdan farklı elemanlarından oluşur. $f \in I_l$ sıfırdan farklı olsun. $f \in I$ olduğundan, $g \in G$ olmak üzere bir $\mathrm{LM}(g)$, $\mathrm{LM}(f)$'yi böler. Demek ki $\mathrm{LM}(g)$'de yalnızca son değişkenler vardır ve $g \in G_l$ olur. Bu, $G_l$'nin $I_l$'nin bir Gröbner tabanı olduğunu gösterir. @def:grob-reduced tanımının koşulları $G$ için geçerlidir, dolayısıyla $G_l$ alt kümesi için de geçerlidir.
+:::
+
+::: lean thm:grob-elimination
 :::
 
 İspat lex'in yalnızca bir özelliğini kullanır ve @exr:grob-elimination bu özelliği taşıyan başka sıralamaları inceler. Dereceli bir sıralama genel olarak bu özelliği taşımaz.

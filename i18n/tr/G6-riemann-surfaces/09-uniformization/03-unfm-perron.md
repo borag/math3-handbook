@@ -1,7 +1,7 @@
 ---
 title: "Perron yöntemi"
 source: content/G6-riemann-surfaces/09-uniformization/03-unfm-perron.md
-source_hash: "f90f96b7"
+source_hash: "efb99344"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $W$, bir Riemann yüzeyinin bağlantılı bir açık alt kümesi olsun. $W$ üze
 2. $u \in \mathcal{F}$ ve $B \subset W$ kapalı bir koordinat diski ise $u_B \in \mathcal{F}$'dir.
 
 *Zarfı*, $x$'teki değeri $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ olan $\sup \mathcal{F}$ fonksiyonudur.
+:::
+
+::: lean def:unfm-perron-family
 :::
 
 ::: theorem thm:unfm-perron (Perron yöntemi) {lean="none: the proof needs the Poisson modification and the principle of Harnack, which Mathlib does not have"}

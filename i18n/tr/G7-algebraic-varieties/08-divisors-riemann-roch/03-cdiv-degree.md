@@ -1,7 +1,7 @@
 ---
 title: "Bölenler ve derece"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/03-cdiv-degree.md
-source_hash: "263d543c"
+source_hash: "17b1faaa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir fonksiyonun bütün sıfırlarını ve kutuplarını tek bir biçimsel topla
 $C$'nin noktalarının, $n_p$ tam sayılarıyla sonlu bir $D = \sum_p n_p \, p$ biçimsel toplamına $C$ için **eğri üzerinde bölen** (divisor on a curve) denir. $D$'nin *derecesi* $\deg D = \sum_p n_p$'dir. Bütün $n_p \ge 0$ ise $D$ böleni *efektiftir*. $D - E$ efektif ise $D \ge E$ yazarız. $f \ne 0$ olan bir $f \in k(C)$ *fonksiyonunun böleni* şudur:
 $$ \operatorname{div} f = \sum_{p \in C} (\operatorname{ord}_p f) \, p . $$ {#eq:cdiv-div}
 Bu biçimdeki bir bölen *esastır*.
+:::
+
+::: lean def:cdiv-divisor
 :::
 
 @eq:cdiv-div içindeki toplam @lem:cdiv-finite gereğince sonludur. Bölenler, tabanı noktalar olan serbest bir değişmeli grup oluşturur ve derece $\mathbb{Z}$'ye bir homomorfizmadır. $p$'nin $D$'deki katsayısı için $n_p(D)$ yazarız. $\mathbb{P}^1$'in sayılarla verilen noktaları için köşeli parantez kullanırız: $2[0] - [\infty]$ bir sayı değil, doğru üzerinde bir bölendir. @eq:cdiv-order-rules gereğince
@@ -100,6 +103,9 @@ $$ \operatorname{div} \lambda = p + q + r - 3 \, O . $$ {#eq:cdiv-three-points}
 
 ::: definition def:cdiv-class-group (Doğrusal denklik, sınıf grubu)
 $C$ üzerindeki $D$ ve $E$ bölenleri, $D - E$ esas ise *doğrusal denktir* ve $D \sim E$ yazılır. Bütün bölenlerin, esas bölenlere göre $\operatorname{Cl}(C)$ bölüm grubuna $C$ **eğrinin bölen sınıfları grubu** (divisor class group of a curve) denir. Derecesi $0$ olan sınıflar $\operatorname{Cl}^0(C)$ alt grubunu oluşturur.
+:::
+
+::: lean def:cdiv-class-group
 :::
 
 @cor:cdiv-degree-zero gereğince denk bölenlerin derecesi aynıdır. Demek ki derece, çekirdeği $\operatorname{Cl}^0(C)$ olan örten bir $\operatorname{Cl}(C) \to \mathbb{Z}$ homomorfizmasıdır. @eq:cdiv-form-quotient gereğince $C \subseteq \mathbb{P}^n$'nin bütün hiperdüzlem kesitleri aynı sınıftadır ve derecesi $e$ olan bir form için $\operatorname{div} G \sim eH$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Projektif teğet uzaylar ve Bertini teoremi"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/06-tspc-bertini.md
-source_hash: "b16c3870"
+source_hash: "1f1a99fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $X \subseteq \mathbb{P}^n$ projektif bir varyete ve $a \in k^{n + 1}$ olmak üze
 ::: definition def:tspc-projective (Projektif teğet uzay)
 $X$'in $p = [a]$'daki **projektif teğet uzay**ı (projective tangent space) şu doğrusal alt uzaydır:
 $$ \mathbb{T}_pX = \Big\{ [v] \in \mathbb{P}^n : \sum_{j = 0}^n \frac{\partial F}{\partial x_j}(a) \, v_j = 0 \text{, şu formların her biri için: } F \in I(X) \Big\} . $$
+:::
+
+::: lean def:tspc-projective
 :::
 
 $p$ için başka bir $a$ vektörü her denklemi bir sabitle çarpar. Önceki gibi, $I(X)$'i üreten formlar yeter. Euler özdeşliği gereğince $p$ noktası $\mathbb{T}_pX$'in içindedir: derecesi $d$ olan bir $F$ formu şunu sağlar:

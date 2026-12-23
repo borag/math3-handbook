@@ -1,7 +1,7 @@
 ---
 title: "Eğriler ve programla mertebeler"
 source: content/G13-schemes/09-line-bundles-and-divisors/10-lbd-computing.md
-source_hash: "79e2f657"
+source_hash: "8e6bd9bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $\mathbb{P}^2$'nin sonsuzdaki doğrusu için program gerekmez: @thm:lbd-class-pn
 
 ## Bir matristen sınıf grubu
 
-::: proposition prop:lbd-class-open (Üreteçler ve bağıntılar)
+::: proposition prop:lbd-class-open (Üreteçler ve bağıntılar) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 $X$, Noether ve normal bir tamlık şeması ve $U$, $\operatorname{Cl}(U) = 0$ olan boş olmayan bir açık alt küme olsun. $Z_1, \dots, Z_r$, $X \setminus U$'nun koboyutu $1$ olan indirgenemez bileşenleri olsun. O zaman $\operatorname{Cl}(X)$, $\bigoplus_i \mathbb{Z}Z_i$'nin, $f \in \mathcal{O}_X(U)^\times$ olan $\operatorname{div} f$ bölenlerinin alt grubuna göre bölüm grubudur.
 :::
 

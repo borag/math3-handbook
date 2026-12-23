@@ -1,7 +1,7 @@
 ---
 title: "Düz ve yerel serbest"
 source: content/A7-commutative-algebra/12-flatness/04-flt-local.md
-source_hash: "5ccdc965"
+source_hash: "df2bf2c0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir $M$ $A$-modülü için aşağıdakiler denktir.
 3. Her $\mathfrak{m}$ maksimal ideali için $M_{\mathfrak{m}}$, $A_{\mathfrak{m}}$ üzerinde düzdür.
 :::
 
+::: lean prop:flt-local
+:::
+
 İspat @exr:flt-local alıştırmasındadır. İki olguya dayanır. Bir $N$ $A_{\mathfrak{p}}$-modülü için $N \otimes_{A_{\mathfrak{p}}} M_{\mathfrak{p}} \cong N \otimes_A M$'dir ve bir dönüşüm, her maksimal idealde birebir olur olmaz birebirdir (@prop:lclz-exact-local).
 
 ## Bir yerel halka üzerinde düz modüller
@@ -32,6 +35,9 @@ $(A, \mathfrak{m})$ bir yerel halka ve $M$ sonlu üreteçli düz bir $A$-modül�
 $x_1, \dots, x_n$ minimal bir üreteç kümesi olsun. A6, @prop:jrad-minimal-generators gereğince bunun görüntüsü $M/\mathfrak{m}M$'nin $A/\mathfrak{m}$ üzerinde bir tabanıdır. $\sum_i a_i x_i = 0$ olsun. @thm:flt-equational gereğince bu bağıntı aşikârdır, dolayısıyla matris biçiminde $aB = 0$ olmak üzere $x = By$'dir. $x_i$'ler $M$'yi üretir, dolayısıyla $A$ üzerinde bir $C$ matrisi için $y = Cx$ ve $x = BCx$ olur. $\mathfrak{m}$ modülünde $x$'in elemanları doğrusal bağımsızdır, dolayısıyla $BC$ birim matrise indirgenir. O hâlde $\det(BC) \equiv 1 \pmod{\mathfrak{m}}$ tersinirdir ve $BC$ tersinir bir matristir. $a(BC) = (aB)C = 0$'dan $a = 0$ elde ederiz. Demek ki $x_i$'ler doğrusal bağımsızdır ve bir taban oluşturur.
 :::
 
+::: lean thm:flt-local-free
+:::
+
 Modülün sonlu üreteçli olması gerekir. $\mathbb{Z}_{(p)}$-modülü $\mathbb{Q}$ düzdür ve serbest değildir: herhangi iki elemanı doğrusal bağımlıdır ve tek bir elemanla üretilmez.
 
 ## Sonlu sunumlu düz modüller
@@ -40,6 +46,9 @@ Bir $M$ modülü için, $m$ ve $n$ sonlu olmak üzere bir $A^m \to A^n \to M \to
 
 ::: definition def:flt-locally-free (Yerel serbest modül)
 Her $\mathfrak{p}$ asalı için $M_{\mathfrak{p}}$ serbest bir $A_{\mathfrak{p}}$-modülü ise $M$ $A$-modülüne **yerel serbest modül** (locally free module) denir. Her $\mathfrak{p}$ asalı için $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$ ise $M$, rankı $r$ olan yerel serbest bir modüldür.
+:::
+
+::: lean def:flt-locally-free
 :::
 
 $\mathfrak{m}$ maksimal idealleri için $M_{\mathfrak{m}}$'nin serbest olduğunu bilmek yeter, çünkü $\mathfrak{p} \subseteq \mathfrak{m}$ iken $M_{\mathfrak{p}}$, $M_{\mathfrak{m}}$'nin bir yerelleştirmesidir.
@@ -64,6 +73,9 @@ $r \ge 0$ olsun ve $\operatorname{Fitt}_{-1}(M) = 0$ koyun. Sonlu üreteçli bir
 *Fitting idealleri.* Bunlar üreteçlere bağlı değildir (A6, @thm:talg-fitting-invariant) ve yerelleştirme bağıntıları koruduğundan $\operatorname{Fitt}_j(M_{\mathfrak{p}}) = \operatorname{Fitt}_j(M)A_{\mathfrak{p}}$'dir (@sec:lclz-nakayama). Her $\mathfrak{p}$ için $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$ ise bir taban üzerinde bağıntı yoktur, dolayısıyla her $\mathfrak{p}$ için $\operatorname{Fitt}_{r - 1}(M)A_{\mathfrak{p}} = 0$ ve $\operatorname{Fitt}_r(M)A_{\mathfrak{p}} = A_{\mathfrak{p}}$ olur. @prop:lclz-exact-local gereğince $\operatorname{Fitt}_{r - 1}(M) = 0$'dır. $\operatorname{Fitt}_r(M)$ ideali hiçbir asalın içinde değildir, dolayısıyla $A$'dır.
 
 Tersine, $\operatorname{Fitt}_r(M) = A$ ve $\operatorname{Fitt}_{r - 1}(M) = 0$ olsun. @prop:lclz-fitting-generators gereğince $M_{\mathfrak{p}}$, $r$ elemanla üretilir. $r = 0$ için sıfırdır. $r \ge 1$ için $\operatorname{Fitt}_{r - 1}(M_{\mathfrak{p}}) = 0$ ideali bu $r$ eleman arasındaki bütün bağıntıların katsayılarıyla üretilir. Demek ki sıfır bağıntısından başka bağıntı yoktur ve $M_{\mathfrak{p}} \cong A_{\mathfrak{p}}^r$ olur.
+:::
+
+::: lean prop:flt-projective
 :::
 
 $M$ sonlu sunumlu ve düz olsun. O zaman $M$'nin yalnızca her $\mathfrak{p}$ asalında değil, onun yakınında da bir tabanı vardır. $x_1, \dots, x_r \in M$, $M_{\mathfrak{p}}$'nin bir tabanını versin. $A^r \to M$, $e_i \mapsto x_i$'nin $C$ koçekirdeği sonlu üreteçlidir ve $C_{\mathfrak{p}} = 0$'dır. Demek ki bir $f \notin \mathfrak{p}$, $C$'yi sıfırlar ve $A_f^r \to M_f$ örtendir. $M_f$ modülü projektiftir, dolayısıyla bu dönüşüm parçalanır. Bu yüzden $K$ çekirdeği sonlu üreteçlidir ve $K_{\mathfrak{p}} = 0$'dır. Demek ki bir $g \notin \mathfrak{p}$, $K$'yi sıfırlar ve $M_{fg} \cong A_{fg}^r$ olur. Birçok kitap yerel serbest olmayı, her noktanın çevresindeki bir $D(h)$ açık kümesi üzerinde bir tabanla tanımlar. Sonlu sunumlu modüller için iki tanım çakışır.

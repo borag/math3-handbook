@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzaya dönüşümler"
 source: content/G13-schemes/09-line-bundles-and-divisors/07-lbd-maps.md
-source_hash: "153f9355"
+source_hash: "2e788b5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $A$ bir halka ve $X$, $A$ üzerinde bir şema olsun. Ortak sıfırı olmayan bir
 
 $\mathcal{L}$, $X$ üzerinde tersinir olsun ve onu üreten $s_0, \dots, s_n$ kesitleri verilsin. Bölüm 8'deki gibi $X_{s_i}$, $s_i$'nin sapı ürettiği noktaların açık kümesidir. Demek ki $X_{s_i}$ kümeleri $X$'i örter. Bütün $i$'ler için $s_i \mapsto s_i'$ olan bir $\mathcal{L} \to \mathcal{L}'$ izomorfizması varsa iki $(\mathcal{L}, s_0, \dots, s_n)$ ve $(\mathcal{L}', s_0', \dots, s_n')$ ailesi *izomorftur*. $X_{s_i}$ üzerinde, $s_j = as_i$ olan $a$ fonksiyonu için $s_j/s_i$ yazarız.
 
-::: theorem thm:lbd-maps (Projektif uzaya morfizmalar)
+::: theorem thm:lbd-maps (Projektif uzaya morfizmalar) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $X$, bir $A$ halkası üzerinde bir şema ve $n \geq 0$ olsun.
 $$ \varphi \mapsto (\varphi^\ast\mathcal{O}(1), \varphi^\ast x_0, \dots, \varphi^\ast x_n) $$ {#eq:lbd-maps}
 kuralı, $\varphi : X \to \mathbb{P}^n_A$ $A$-morfizmalarından, $X$ üzerindeki bir tersinir demet ve onu üreten $n + 1$ kesitten oluşan $(\mathcal{L}, s_0, \dots, s_n)$ ailelerinin izomorfizma sınıflarına bir birebir eşlemedir. $s_i = \varphi^\ast x_i$ için $\varphi^{-1}(U_i) = X_{s_i}$'dir ve orada $\varphi$, $x_j/x_i \mapsto s_j/s_i$ ile verilir.
@@ -46,7 +46,7 @@ Doğru üzerinde $\mathcal{O}(2)$'nin üç $s_0, s_1, s_2$ kesiti ve düzleme gi
 
 ## Otomorfizmalar
 
-::: corollary cor:lbd-automorphisms (Projektif uzayın otomorfizmaları)
+::: corollary cor:lbd-automorphisms (Projektif uzayın otomorfizmaları) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $k$ bir cisim ve $n \geq 1$ olsun. $\mathbb{P}^n_k$'nin $k$ üzerindeki her otomorfizması, $k$ üzerinde tersinir bir $g$ matrisi için $(x_0 : \dots : x_n) \mapsto (\sum_j g_{0j}x_j : \dots : \sum_j g_{nj}x_j)$'dir ve $g$, $k^\times$'te bir çarpan farkıyla biriciktir. Demek ki otomorfizmalar grubu $\operatorname{GL}_{n + 1}(k)/k^\times = \mathrm{PGL}_{n + 1}(k)$'dir.
 :::
 
@@ -58,7 +58,7 @@ Tersine, tersinir bir $g$ için $\sum_j g_{ij}x_j$ formları $\mathcal{O}(1)$'i 
 
 ## Doğrusal sistemler
 
-::: definition def:lbd-linear-system (Doğrusal sistem)
+::: definition def:lbd-linear-system (Doğrusal sistem) {lean="none: the definition uses invertible sheaves, which this library has not stated yet"}
 $X$, bir $k$ cismi üzerinde bir şema olsun. $X$ için **şema üzerinde doğrusal sistem** (linear system on a scheme), bir tersinir demetten ve sonlu boyutlu bir $V \subseteq \Gamma(X, \mathcal{L})$ $k$-alt uzayından oluşan bir $(\mathcal{L}, V)$ ikilisidir. Hiçbir $s \in V$, $\mathcal{L}_x$'i üretmiyorsa $x$ noktası bir *taban noktasıdır*.
 :::
 

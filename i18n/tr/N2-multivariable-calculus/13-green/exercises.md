@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/13-green/exercises.md
-source_hash: "4451dcb5"
+source_hash: "0ea7674b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -111,6 +111,9 @@ $\mathbf{F} = (P, Q)$, $\mathbb{R}^2$ üzerinde $C^1$ sınıfından olsun ve $\o
 
 ::: exercise exr:green-rectangle-lean {level=3 lean=true}
 Mathlib, Green teoreminin akı biçimini bir dikdörtgen üzerinde `MeasureTheory.integral2_divergence_prod_of_hasFDerivAt` ile ispatlar [@mathlib2026]. Bu ifadede düzlem `ℝ × ℝ` ve vektör alanı, `f g : ℝ × ℝ → E` fonksiyon çiftidir. Çift katlı integral, `∫ x in a₁..b₁, ∫ y in a₂..b₂, _` ardışık integralidir ve sınır terimi dört kenar üzerindeki dört integralin toplamıdır. Bunu $f = Q$ ve $g = -P$ için uygulayarak, $\mathbb{R}^2$'nin her noktasında türevlenebilir ve türevleri sürekli olan $P$ ve $Q$ gerçek fonksiyonları için @thm:green-rectangle ile verilen ifadeyi Lean'de yazın ve ispatlayın.
+:::
+
+::: lean exr:green-rectangle-lean
 :::
 
 ::: exercise exr:green-pick {level=4 source=pick1899}

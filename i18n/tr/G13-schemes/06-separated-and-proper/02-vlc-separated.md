@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmış morfizmalar"
 source: content/G13-schemes/06-separated-and-proper/02-vlc-separated.md
-source_hash: "e5752355"
+source_hash: "ddc7169c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bir $f : X \to S$ morfizmasına, $\Delta_X : X \to X \times_S X$ köşegeni bir 
 
 ## Afin parçalar üzerinde bir test
 
-::: proposition prop:vlc-cover (Bir örtü üzerinde ayrılmışlık)
+::: proposition prop:vlc-cover (Bir örtü üzerinde ayrılmışlık) {lean="none: the proof is long and is left to a later pass"}
 $S = \operatorname{Spec} R$ ve $X = \bigcup_i U_i$, afin açık kümelerle bir örtü olsun. $X$, ancak ve ancak bütün $i$ ve $j$ için $U_i \cap U_j$ kesişimi afin ve
 $$ \mathcal{O}_X(U_i) \otimes_R \mathcal{O}_X(U_j) \to \mathcal{O}_X(U_i \cap U_j) , \qquad a \otimes b \mapsto a|_{U_i \cap U_j} \, b|_{U_i \cap U_j} $$ {#eq:vlc-cover}
 homomorfizması örten ise $S$ üzerinde ayrılmıştır.
@@ -104,7 +104,7 @@ Bir kapalı daldırma @cor:fpr-closed-pieces gereğince afindir, dolayısıyla k
 
 $k$ cebirsel kapalı olsun. @thm:schm-varieties gereğince $k$ üzerinde sonlu tipli bir $Y$ indirgenmiş şeması, kapalı noktalarının kümesi olan bir $Y_0$ ön varyetesiyle aynı şeydir. G7'nin [[separated-prevariety|ayrılmış ön varyeteleri]], $Y_0 \times Y_0$'da köşegeni kapalı olanlardır (@def:vspc-variety).
 
-::: proposition prop:vlc-g7 (İki tanım aynıdır)
+::: proposition prop:vlc-g7 (İki tanım aynıdır) {lean="none: the statement compares with the definition of G7, a link that is left to a later pass"}
 $k$ cebirsel kapalı bir cisim ve $Y$, $k$ üzerinde sonlu tipli bir indirgenmiş şema olsun. $Y$, ancak ve ancak $Y_0$ bir ayrılmış ön varyete ise $k$ üzerinde ayrılmıştır.
 :::
 

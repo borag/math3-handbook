@@ -1,7 +1,7 @@
 ---
 title: "Modüllerden demetlere"
 source: content/G13-schemes/08-quasi-coherent-sheaves/03-qcoh-tilde.md
-source_hash: "94e77175"
+source_hash: "9616243c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ birebir örtendir. Özel olarak $M$ ve $N$ $A$-modülleri için $\operatorname{H
 $u : M \to \Gamma(X, \mathcal{F})$ doğrusal olsun. $\mathcal{F}(D(f))$ üzerinde $f$ fonksiyonu bir birebir eşleme olarak etki eder. Demek ki $u$, $m/f^n \mapsto f^{-n}\, u(m)|_{D(f)}$ olan tam olarak bir $A_f$-doğrusal $M_f \to \mathcal{F}(D(f))$ dönüşümü verir. Bu dönüşümler kısıtlamayla değişmelidir. @thm:lrs-basis teoreminin 3. maddesi gereğince tam olarak bir $\widetilde{M} \to \mathcal{F}$ morfizmasından gelirler ve bu, $D(f)$ kümeleri üzerinde doğrusal olduğundan doğrusaldır.
 :::
 
-::: proposition prop:qcoh-tilde-rules (Bir modülün demeti için kurallar)
+::: proposition prop:qcoh-tilde-rules (Bir modülün demeti için kurallar) {lean="none: the proof is long and is left to a later pass"}
 $X = \operatorname{Spec} A$ olsun.
 
 1. $A$-modüllerinin bir $M \to N \to P$ dizisi, ancak ve ancak $\widetilde{M} \to \widetilde{N} \to \widetilde{P}$ tam ise tamdır.
@@ -76,7 +76,7 @@ $X = \operatorname{Spec} A$ olsun.
 
 3\. madde bir temel açık kümeye kısıtlamayı içerir: $\widetilde{M}|_{D(f)}$, $M_f$ $A_f$-modülünün demetidir.
 
-::: proposition prop:qcoh-free-modules (Yerel serbest modüller)
+::: proposition prop:qcoh-free-modules (Yerel serbest modüller) {lean="none: the statement uses locally free sheaves, which this library has not stated yet"}
 $M$ sonlu sunumlu bir $A$-modülü olsun. $\widetilde{M}$ demeti, ancak ve ancak $M$, A7'deki anlamda yerel serbest ise, yani her $\mathfrak{p}$ asalı için $M_{\mathfrak{p}}$ bir serbest $A_{\mathfrak{p}}$-modülü ise yerel serbesttir.
 :::
 

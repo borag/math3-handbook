@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/03-curves/exercises.md
-source_hash: "160832b5"
+source_hash: "ba1061ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ $y = \ln x$ fonksiyonunun grafiğinin eğriliğini $x > 0$ için $x$'in fonksiyo
 
 ::: exercise exr:cur-circle-lean {level=2 lean=true}
 Mathlib'de `HasDerivAt f f' t`, gerçek değişkenli `f` fonksiyonunun `t` noktasında `f'` türevine sahip olduğunu söyler ve düzlem `ℝ × ℝ` çarpım tipi olabilir. `ℝ × ℝ` içindeki $t \mapsto (\cos t, \sin t)$ eğrisinin her $t$ noktasında $(-\sin t, \cos t)$ türevine sahip olduğunu Lean'de ispatlayın. Sonra $(-\sin t)^2 + (\cos t)^2 = 1$ olduğunu ispatlayın; böylece Öklid normuna göre hız 1'dir.
+:::
+
+::: lean exr:cur-circle-lean
 :::
 
 ::: exercise exr:cur-lipschitz-rectifiable {level=3}

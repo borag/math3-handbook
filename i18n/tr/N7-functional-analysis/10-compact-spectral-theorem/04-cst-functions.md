@@ -1,7 +1,7 @@
 ---
 title: "Kompakt öz-eşlenik bir operatörün fonksiyonları"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/04-cst-functions.md
-source_hash: "e44dd207"
+source_hash: "21f96a6f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $R$, $f(0) = 0$ ve $\sqrt{\mu_n} \to 0$ olmak üzere, $f(\mu) = \sqrt{\mu}$ içi
 $S \in B(H)$, $S^2 = T$ olan pozitif bir operatör olsun. O zaman $S T = S^3 = T S$ olur. Demek ki $S$ her $\ker(\mu - T)$ özuzayını kendi içine gönderir: $T x = \mu x$ ise $T S x = S T x = \mu S x$ olur. $\mu \ne 0$ için bu özuzay sonlu boyutludur ve $S$'nin ona kısıtlaması, karesi $\mu I$ olan pozitif bir operatördür. @thm:spec-square-root gereğince $\sqrt{\mu} \, I$'ya eşittir. $x \in \ker T$ için $\lVert S x \rVert^2 = \langle x, S^2 x \rangle = \langle x, T x \rangle = 0$ olur. Demek ki $S$ ile $R$ her $e_n$ üzerinde ve $\ker T$ üzerinde aynıdır. İkisi de süreklidir, dolayısıyla @thm:cst-spectral teoreminin 3. maddesi gereğince $S = R$'dir.
 :::
 
+::: lean prop:cst-square-root
+:::
+
 $R$ operatörü, A2'deki gibi, $\sqrt{T}$ [[operator-square-root|kareköküdür]]. @exr:cst-sqrt-k, $\sqrt{K}$'yi bulur.
 
 ## Tekil değerler
@@ -40,6 +43,9 @@ $R$ operatörü, A2'deki gibi, $\sqrt{T}$ [[operator-square-root|kareköküdür]
 
 ::: definition def:cst-singular-values (Kompakt bir operatörün tekil değerleri)
 $T \colon H_1 \to H_2$, Hilbert uzayları arasında kompakt bir operatör olsun. $T$'nin [[singular-value|tekil değerleri]], kareleri $T^* T$'nin sıfırdan farklı özdeğerleri olan ve her biri, özuzayının boyutu kadar sayıda listelenen $s_1(T) \ge s_2(T) \ge \cdots > 0$ sayılarıdır.
+:::
+
+::: lean def:cst-singular-values
 :::
 
 Demek ki $T \ne 0$ için @prop:cst-norm-eigenvalue ve @thm:sptr-adjoint gereğince $s_1(T)^2 = \lVert T^* T \rVert = \lVert T \rVert^2$, dolayısıyla $s_1(T) = \lVert T \rVert$ olur. Bir matris için bunlar A1'in tekil değerleridir. $T$ öz-eşlenik ise $T^* T = T^2$'nin özdeğerleri $\mu_n^2$'dir ve $\mu_n$'ler modüllerine göre sıralandıktan sonra $s_n(T) = |\mu_n|$ olur.
@@ -52,6 +58,9 @@ Sonsuz çoklukta $s_n$ varsa ilk $N$ terimin toplamı $T$'den, normu $s_{N+1}$ o
 
 ::: proof
 İlk olarak $\langle \tilde e_m, \tilde e_n \rangle = \langle T e_m, T e_n \rangle / (s_m s_n) = \langle e_m, T^* T e_n \rangle / (s_m s_n) = (s_n / s_m) \langle e_m, e_n \rangle$ olur; bu, $m = n$ için $1$, aksi hâlde $0$'dır. $T^* T$ için @thm:cst-spectral teoreminin 3. maddesi gereğince her $x \in H_1$, $x_0 \in \ker T^* T = \ker T$ ile $x = \sum_n \langle e_n, x \rangle e_n + x_0$ biçimindedir. Sürekli $T$'yi uygulayın. $T e_n = s_n \tilde e_n$ olduğundan bu, @eq:cst-schmidt eşitliğini verir. Serinin geri kalanı $\sum_{n > N} s_n \langle e_n, x \rangle \tilde e_n$'dir. Bunun normu Bessel eşitsizliği gereğince en çok $s_{N+1} \lVert x \rVert$'tir ve $x = e_{N+1}$ için eşitlik geçerlidir.
+:::
+
+::: lean thm:cst-schmidt
 :::
 
 Demek ki Schmidt açılımı @prop:fred-finite-rank-limit önermesinin ikinci bir ispatını verir. @exr:cst-schmidt-best, rankı $N$ olan hiçbir operatörün $T$'ye $s_{N+1}$'den daha yakın olmadığını gösterir.

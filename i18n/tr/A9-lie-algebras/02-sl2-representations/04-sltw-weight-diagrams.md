@@ -1,7 +1,7 @@
 ---
 title: "Ağırlık diyagramları"
 source: content/A9-lie-algebras/02-sl2-representations/04-sltw-weight-diagrams.md
-source_hash: "2ad064ff"
+source_hash: "deea7f0a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Demek ki çift sayı olan ağırlıklar boyunca katlılıklar $0$ ağırlığın
 
 ::: definition def:sltw-weight-diagram (Ağırlık diyagramı)
 $\mathfrak{sl}_2$ üzerinde sonlu boyutlu bir $V$ modülünün [ağırlık diyagramı]{.idx}, her $\lambda$ tam sayısının üzerinde üst üste $n_\lambda$ nokta bulunan tam sayılar sırasıdır.
+:::
+
+::: lean def:sltw-weight-diagram
 :::
 
 @fig:sltw-weight-diagram bir örnek gösterir. $V$'nin indirgenemez modüllerin bir direkt toplamı olduğunu varsayalım ve $a_m$, $V(m)$'ye izomorf toplam terimlerinin sayısı olsun. O zaman, her toplam terimi için yalnız bir $j$ olmak üzere, @eq:sltw-count-strings, $m \ge 0$ için $n_m = a_m + a_{m+2} + a_{m+4} + \dots$ verir, dolayısıyla

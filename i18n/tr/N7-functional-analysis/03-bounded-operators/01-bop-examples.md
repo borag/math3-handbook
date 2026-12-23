@@ -1,7 +1,7 @@
 ---
 title: "Dört operatör"
 source: content/N7-functional-analysis/03-bounded-operators/01-bop-examples.md
-source_hash: "a516ccd6"
+source_hash: "54a228c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ (T_k f)(x) = \int_I k(x, y) \, f(y) \, dy $$
 integralinin hemen her $x \in J$ için mutlak yakınsadığını ve $T_k$'nin $L^2(I)$'dan $L^2(J)$'ye sınırlı bir operatör olduğunu varsayalım. O zaman $T_k$'ye, çekirdeği $k$ olan **integral operatörü** (integral operator) denir.
 :::
 
+::: lean def:bop-integral-operator
+:::
+
 Çekirdek sözcüğünün bu bölümde iki anlamı vardır. Bir integral operatörünün çekirdeği $k$ fonksiyonudur, doğrusal bir $T$ dönüşümünün çekirdeği ise $\ker T = \{ x : T x = 0 \}$ alt uzayıdır. Kısım 3.2, her $k \in L^2([0, 1]^2)$ fonksiyonunun $L^2[0, 1]$ üzerinde bir integral operatörü verdiğini gösterir (@prop:bop-kernel-bound).
 
 ::: definition def:bop-volterra (Volterra operatörü)
 $L^2[0, 1]$ üzerinde aşağıdaki gibi tanımlanan $V$ operatörüne **Volterra operatörü** (Volterra operator) denir:
 $$ (V f)(x) = \int_0^x f(y) \, dy . $$
 Bu, çekirdeği $y < x$ için $k(x, y) = 1$ ve $y \ge x$ için $k(x, y) = 0$ olan integral operatörüdür.
+:::
+
+::: lean def:bop-volterra
 :::
 
 Cauchy-Schwarz eşitsizliği gereğince $|V f(x)| \le \sqrt{x} \, \lVert f \rVert$ olur, dolayısıyla $V f$, $V f(0) = 0$ koşulunu sağlayan sürekli bir fonksiyondur. $V$'nin her uygulanışı bir kuvvetin derecesini bir artırır:
@@ -52,6 +58,9 @@ $$ S (x_1, x_2, x_3, \ldots) = (0, x_1, x_2, \ldots) , \qquad S^* (x_1, x_2, x_3
 Bunların her birine **kaydırma operatörü** (shift operator) denir.
 :::
 
+::: lean def:bop-shift
+:::
+
 Sağa kaydırma normu korur, yani $\lVert S x \rVert_p = \lVert x \rVert_p$ olur; sola kaydırma ise normu ancak küçültebilir. İki dönüşüm birbirinin tersi değildir. $S^* S = I$ olur, ama $S S^* x = (0, x_2, x_3, \ldots)$ birinci terimin yerine $0$ koyar. $\ell^2$ içinde $\langle S x, y \rangle = \sum_k x_k y_{k+1} = \langle x, S^* y \rangle$ toplamları, A2'de bir matris için olduğu gibi (@def:cip-adjoint), $S^*$'ın $S$'nin eşlenik operatörü olduğunu gösterir. Bu, gösterimi açıklar.
 
 ::: example ex:bop-shift-geometric (Bir dizi ve kaydırmaları)
@@ -64,6 +73,9 @@ $k = 1, \dots, 8$ için çubuklarla gösterilen $x_k = 2^{1-k}$ dizisi, sağa ka
 
 ::: definition def:bop-multiplication (Çarpma operatörü)
 $g \in L^\infty[0, 1]$ olsun. $L^2[0, 1]$ üzerinde $(M_g f)(x) = g(x) f(x)$ ile verilen $M_g$ operatörüne **çarpma operatörü** (multiplication operator) denir. $g(x) = x$ iken $M_g$ yerine $M$ yazarız.
+:::
+
+::: lean def:bop-multiplication
 :::
 
 Hemen her yerde $|g f| \le \lVert g \rVert_\infty |f|$ olduğundan (@def:lsp-ess-sup) $\lVert M_g f \rVert \le \lVert g \rVert_\infty \lVert f \rVert$ olur ve $M_g$ sınırlıdır. Çarpma operatörü, köşegen elemanlarının yerinde $g(x)$ değerleri bulunan bir köşegen matrisin benzeridir.

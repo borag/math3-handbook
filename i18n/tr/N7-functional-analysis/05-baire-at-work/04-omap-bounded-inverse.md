@@ -1,7 +1,7 @@
 ---
 title: "Sınırlı ters teoremi"
 source: content/N7-functional-analysis/05-baire-at-work/04-omap-bounded-inverse.md
-source_hash: "cbe86570"
+source_hash: "bea4d986"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $X$ ve $Y$ Banach uzayları ve $T \in B(X, Y)$ olsun.
 2. $R$ görüntü kümesi $Y$'nin kapalı bir alt uzayıdır, dolayısıyla bir Banach uzayıdır. 1\. madde $T \colon X \to R$'ye uygulanır ve $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert T x \rVert$ olur.
 :::
 
+::: lean thm:omap-bounded-inverse
+:::
+
 1\. maddeye **sınırlı ters teoremi** (bounded inverse theorem) denir; 2. madde, @thm:bop-closed-range teoreminin Bölüm 3'te söz verilen karşıtıdır. Birlikte, Banach uzayları arasındaki birebir bir operatörün görüntü kümesinin, ancak ve ancak operatör alttan sınırlı ise kapalı olduğunu söylerler. $T$'nin bir çekirdeği varken, @thm:omap-open-mapping teoreminin 2. maddesi her $x + \ker T$ sınıfında iyi bir çözüm seçer. Kısım 5.3'teki örnekte $D$'nin çekirdeği sabitlerdir ve en iyi $\frac32$ sabiti, her $V g + C$ sınıfındaki en iyi seçimden gelir.
 
 Örneğin $\varphi \in C[0, 1]$ ve $L^2[0, 1]$ üzerinde $(M_\varphi f)(x) = \varphi(x) f(x)$ olsun. $\varphi$'nin sıfırları sıfır ölçülü bir küme oluşturuyorsa $M_\varphi$ birebirdir. $[0, 1]$ üzerinde $|\varphi| \ge c > 0$ ise $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$ olur ve görüntü kümesi kapalıdır. Şimdi $\varphi$'nin sıfırları sıfır ölçülü bir küme oluştursun ve $\varphi(x_0) = 0$ olsun. O zaman her $\varepsilon > 0$ için $x_0$ çevresinde, üzerinde $|\varphi| < \varepsilon$ olan bir $I$ aralığı vardır. $f = \mathbb{1}_I / \sqrt{|I|}$ fonksiyonu için $\lVert f \rVert = 1$ ve $\lVert M_\varphi f \rVert \le \varepsilon$ olur. Demek ki $M_\varphi$ alttan sınırlı değildir ve 2. madde gereğince görüntü kümesi kapalı değildir. Bölüm 3'ün $M$ operatörü $\varphi(x) = x$ durumudur.
@@ -34,6 +37,9 @@ $\lVert \cdot \rVert_a$ ve $\lVert \cdot \rVert_b$, bir $X$ vektör uzayı üzer
 
 ::: proof
 $(X, \lVert \cdot \rVert_a)$'dan $(X, \lVert \cdot \rVert_b)$'ye birim dönüşüm, Banach uzayları arasında sınırlı ve birebir örten bir dönüşümdür. Tersi @thm:omap-bounded-inverse gereğince sınırlıdır, dolayısıyla $\lVert x \rVert_a \le C' \lVert x \rVert_b$ olur.
+:::
+
+::: lean prop:omap-equivalent-norms
 :::
 
 $C[0, 1]$ üzerinde $\lVert f \rVert_1 \le \lVert f \rVert_\infty$ olur ve maksimum normu tamdır. Demek ki önerme, @exr:omap-l1-incomplete alıştırmasının kontrol etmenizi istediği gibi, $\lVert \cdot \rVert_1$'in $C[0, 1]$ üzerinde tam olup olmadığına karar verebilir.
@@ -54,6 +60,9 @@ $F$ dönüşümü, $L^1[-\pi, \pi]$'den $c_0$ içine birebir bir operatördür v
 *Örten değil.* $F$, $c_0$ üzerine örten olsaydı @thm:omap-bounded-inverse, $\lVert f \rVert_1 \le C \lVert F f \rVert_\infty$ eşitsizliğini her $f$ için sağlayan bir $C$ sabiti verirdi. @eq:baire-dirichlet-kernel ile verilen $D_n = 1 + 2 \sum_{k=1}^n \cos k t$ Dirichlet çekirdeğinde $0 \le k \le n$ için $a_k = 2$'dir ve öteki bütün katsayılar $0$'dır. Demek ki $\lVert F D_n \rVert_\infty = 2$ olur, oysa @eq:baire-lebesgue-constants gereğince $\lVert D_n \rVert_1 = 2 \pi L_n \to \infty$'dur.
 :::
 
+::: lean prop:omap-fourier-not-onto
+:::
+
 İlk kısım Riemann-Lebesgue lemmasıdır. $F$'nin örten olmadığının ispatı, $F$'nin görüntü kümesinin dışında belirli bir sıfır limitli dizi bulmaz. @fig:omap-fourier içindeki resmin gösterdiği gibi, $L^1$ fonksiyonlarının katsayıları $0$'a birçok farklı hızda yakınsar.
 
 ::: figure fig:omap-fourier {fig=n7-omap-fourier width=0.7}
@@ -70,6 +79,9 @@ $X \ne \{0\}$ ayrılabilir bir Banach uzayı olsun. $\ell^1$'in, $\ell^1 / M$ b�
 $X$'in birim küresi, ayrılabilir bir metrik uzayın alt kümesi olarak ayrılabilirdir. $(x_k)$ onun içinde yoğun olsun ve $a \in \ell^1$ için $T a = \sum_k a_k x_k$ olsun. Seri mutlak yakınsaktır ve $\lVert T a \rVert \le \lVert a \rVert_1$ olur. $y \in B_X$, $y \ne 0$ ve $\varepsilon > 0$ olsun. $\lVert x_k - y / \lVert y \rVert \rVert < \varepsilon$ olan bir $k$ seçin. O zaman $a = \lVert y \rVert e_k$, $\ell^1$'in birim yuvarındadır ve $\lVert T a - y \rVert < \varepsilon$ olur. Demek ki $T(B_{\ell^1})$'in kapanışı $B_X$'i içerir ve @thm:omap-open-mapping teoreminin ispatının 2. adımı, $\delta = 1$ ile, $T$'nin örten olduğunu gösterir.
 
 $M$, $T$'nin çekirdeği, yani kapalı bir alt uzay olsun. $\tilde T [a] = T a$ dönüşümü $\ell^1 / M$ üzerinde iyi tanımlı, doğrusal ve birebir örtendir. Her $m \in M$ için $\lVert T a \rVert = \lVert T (a - m) \rVert \le \lVert a - m \rVert_1$ olduğundan sınırlıdır. $\ell^1 / M$ uzayı @thm:bsp-ellp-complete ve @thm:bsp-quotient-banach gereğince bir Banach uzayıdır. @thm:omap-bounded-inverse gereğince $\tilde T$ bir izomorfizmadır (@def:bsp-isomorphism).
+:::
+
+::: lean prop:omap-quotient-ell1
 :::
 
 Gerçekte $\tilde T$ normu korur (@exr:omap-quotient-isometric).

@@ -1,7 +1,7 @@
 ---
 title: "L(D) uzayı"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "209d49b6"
+source_hash: "2021ab8d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir bölen bir izinler listesi görevi görebilir: her noktada bir kutbun ne kad
 $D$, kompakt $X$ Riemann yüzeyi üzerinde bir bölen olsun. $D$'nin **Riemann-Roch uzayı** (Riemann-Roch space), $X$ üzerinde $\operatorname{div} f + D \geq 0$ koşulunu sağlayan sıfırdan farklı meromorf $f$ fonksiyonlarından ve $0$'dan oluşur:
 $$ L(D) = \{ f : f \text{ meromorf ve sıfırdan farklı, yüzey } X \text{ ve } \operatorname{div} f + D \geq 0 \} \cup \{ 0 \} . $$ {#eq:divl-space}
 Karmaşık vektör uzayı olarak boyutu $l(D)$ ile gösterilir.
+:::
+
+::: lean def:divl-space
 :::
 
 $D = \sum_p n_p \, p$ olsun. Bir $f \neq 0$ fonksiyonu, her $p$ için $\operatorname{ord}_p f \geq - n_p$ ise $L(D)$ içindedir. $n_p > 0$ olduğu yerde mertebesi en çok $n_p$ olan bir kutba izin verilir. $n_p < 0$ olduğu yerde mertebesi en az $- n_p$ olan bir sıfır gerekir. Öteki bütün noktalarda $f$ holomorf olmalıdır. $f$, $g$ ve $f + g$ sıfırdan farklı olduğunda $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ olduğundan $L(D)$ bir vektör uzayıdır. $D \leq E$ ise $L(D) \subseteq L(E)$'dir. $D = 0$ için holomorf fonksiyonlardan oluşur, dolayısıyla $L(0) = \mathbb{C}$ ve $l(0) = 1$'dir.
@@ -101,6 +104,9 @@ Girdi: $\deg h = 2g + 1$ olan $y^2 = h(x)$ yüzeyinin $g \geq 1$ cinsi ve bir $n
 2. $m$ tek sayı ve $m \geq 2g + 1$ ise $((m - 2g - 1)/2, 1)$'i çıktı olarak verin.
 :::
 
+::: lean alg:divl-basis
+:::
+
 Adım 2'de, tek sayı olan $m < 2g + 1$ için hiçbir ikili verilmez. Bunlar, kutup mertebeleri listesindeki boşluklar olan $g$ tane $1, 3, \dots, 2g - 1$ sayısıdır. Go paketi `divisors`'ın `Basis` fonksiyonu bunu yapar.
 
 ```go file=examples/G6/divisors/divisors.go region=basis
@@ -139,6 +145,9 @@ Girdi: $p$ ve $q$ sıfırdan farklı polinomlar olmak üzere $\mathbb{P}^1$ üze
 3. $G$'nin katlılığı $m$ olan her $r$ kökü için: $h(r) \neq 0$ ise iki $(r, \pm \sqrt{h(r)})$ noktasındaki mertebelere $m$ ekleyin. $h(r) = 0$ ise $(r, 0)$'daki mertebeye $2m$ ekleyin.
 4. $N_1 = a_1^2 - b_1^2 h$'nin katlılığı $k$ olan her $r$ kökü için: $(r, - a_1(r)/b_1(r))$'deki mertebeye $k$ ekleyin.
 5. Adım 3 ve 4'ün noktalarını mertebeleriyle ve $\infty$'u $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$ mertebesiyle çıktı olarak verin; burada sıfır polinomu maksimumun dışında bırakılır.
+:::
+
+::: lean alg:divl-divisor
 :::
 
 Program en büyük ortak bölenleri ve katlılıkları kesin olarak, yalnızca kökleri sayısal olarak hesaplar. Örneğin $y^2 = x^5 - 1$ üzerinde $f = x - 1 + y$'nin normu şudur:

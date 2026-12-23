@@ -1,7 +1,7 @@
 ---
 title: "Casimir elemanı"
 source: content/A9-lie-algebras/05-semisimple-weyl/04-ssla-casimir.md
-source_hash: "2543785a"
+source_hash: "6fd80eb8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir tabanın her vektörünü dual vektörüyle çarpar ve çarpımları toplar�
 $L$, bir $k$ cismi üzerinde, dejenere olmayan, simetrik, değişmez bir $\beta$ çift doğrusal formu olan, sonlu boyutlu bir Lie cebiri olsun. $x_1, \dots, x_d$, $L$'nin bir tabanı ve $y_1, \dots, y_d$ onun $\beta$ altındaki dual tabanı olsun. Bir $W$ $L$-modülü üzerinde $\beta$'nın **Casimir elemanı** (Casimir element) şu operatördür:
 $$ c_\beta = \sum_{i=1}^{d} (x_i)_W(y_i)_W . $$
 $\mathbb{C}$ üzerinde yarı basit bir $L$ ve sadık bir $V$ modülü için, $\beta_V$ iz formunun Casimir elemanına $c_V$ yazarız.
+:::
+
+::: lean def:ssla-casimir
 :::
 
 Operatör tabana bağlı değildir. $x'_i = \sum_j P_{ij}x_j$ başka bir taban, $y'_i = \sum_l R_{il}y_l$ onun dual tabanı olsun. O zaman $\delta_{ij} = \beta(x'_i, y'_j) = \sum_l P_{il}R_{jl}$'dir, dolayısıyla $PR^T = I$ ve o zaman $P^TR = I$'dır. Demek ki

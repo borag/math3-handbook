@@ -1,7 +1,7 @@
 ---
 title: "Dikdörtgenler"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/02-psv-rectangles.md
-source_hash: "fad96fb0"
+source_hash: "5b360aa2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $$ \cos\alpha \, \sin x \sin 2y + \sin\alpha \, \sin 2x \sin y = 2 \sin x \sin y
 
 ::: definition def:psv-nodal (Düğüm kümesi)
 Bir $U$ açık kümesi üzerinde sürekli bir $u$ fonksiyonunun **düğüm kümesi** (nodal set), $u(x) = 0$ olan $x \in U$ noktalarının kümesidir.
+:::
+
+::: lean def:psv-nodal
 :::
 
 @fig:psv-square-modes ailenin dört üyesini gösteriyor. Hepsi aynı tonu verir, dolayısıyla ton düğüm kümesini belirlemez. Titreşen bir levhanın üzerindeki kum böyle çizgilerde toplanır.

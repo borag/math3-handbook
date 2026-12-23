@@ -1,7 +1,7 @@
 ---
 title: "Maksimum ilkesi"
 source: content/N9-partial-differential-equations/05-heat-equation/05-pht-maximum.md
-source_hash: "43bd5302"
+source_hash: "1a47f49f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Bir levhanın biçimi $U$'dur. Kenarındaki ve başlangıçtaki sıcaklığı en
 $U \subset \mathbb{R}^n$ açık ve sınırlı, $T > 0$ olsun. $U_T = U \times (0, T]$ kümesine $U$ üzerindeki **uzay-zaman silindiri** (space-time cylinder) denir. Kapanışı $\overline U \times [0, T]$'dir.
 :::
 
+::: lean def:pht-cylinder
+:::
+
 ::: definition def:pht-parabolic-boundary (Parabolik sınır)
 $U_T$'nin **parabolik sınır**ı (parabolic boundary) şudur:
 $$ \Gamma_T = \overline{U_T} \setminus U_T = \big( \overline U \times \{0\} \big) \cup \big( \partial U \times [0, T] \big) . $$ {#eq:pht-parabolic-boundary}
+:::
+
+::: lean def:pht-parabolic-boundary
 :::
 
 Üst yüz olan $U \times \{T\}$, $U_T$'ye aittir: son anda denklem hâlâ geçerlidir (@fig:pht-boundary).

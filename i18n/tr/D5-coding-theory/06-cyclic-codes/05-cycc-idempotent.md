@@ -1,7 +1,7 @@
 ---
 title: "İdempotentler"
 source: content/D5-coding-theory/06-cyclic-codes/05-cycc-idempotent.md
-source_hash: "11124f08"
+source_hash: "71919e29"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ ve $i$. çarpan, $q^{\deg f_i}$ elemanlı bir cisimdir. Üreteç polinomu $g$ ol
 
 ::: proof
 $i \ne j$ için $f_i$ ve $f_j$ polinomlarının en büyük ortak böleni 1'dir, dolayısıyla $(f_i)$ idealleri ikişer ikişer aralarında asaldır (@prop:ufd-pid-bezout). Kesişimleri ortak katlardan oluşur, dolayısıyla $(x^n - 1)$'dir. İzomorfizmayı [[ring-chinese-remainder|Çin kalan teoremi]] verir (@thm:rcrt-crt). $f_i$ indirgenemez olduğu için her çarpan bir cisimdir (@prop:rquo-irreducible-maximal). Bir $c$ kelimesi ancak ve ancak $g$, $c(x)$'i bölüyorsa $C$'dedir. $g$ birbirinden farklı $f_i$'lerin çarpımı olduğundan bu, ancak ve ancak bunların her biri $c(x)$'i bölüyorsa geçerlidir.
+:::
+
+::: lean prop:cycc-crt
 :::
 
 $\gcd(n, q) > 1$ için önerme geçersizdir. Örneğin $\mathbb{F}_2$ üzerindeki $R_2$'de $1 + x$ sıfır değildir, ama karesi $1 + x^2$ sıfırdır. Cisimlerin bir çarpımında bu olamaz. $n = 7$ ve $q = 2$ için @fig:cycc-crt içindeki resme bakın.
@@ -54,6 +57,9 @@ $\gcd(n, q) = 1$ olsun. $C$ devirli bir kod olsun. @thm:cycc-idempotent teoremin
 2. $h \leftarrow (x^n - 1)/g$
 3. Öklid algoritmasıyla (@alg:ffc-poly) $ag + bh = 1$ olan $a$ ve $b$'yi bulun
 4. $ag \bmod (x^n - 1)$'i döndürün
+:::
+
+::: lean alg:cycc-idempotent
 :::
 
 ::: example ex:cycc-idempotent-seven (Uzunluğu 7 olan kodun idempotenti)

@@ -1,7 +1,7 @@
 ---
 title: "Sendromlar ve yan kümeler"
 source: content/D5-coding-theory/02-linear-codes/05-lcod-syndrome.md
-source_hash: "3d6aaa36"
+source_hash: "9a42cbcd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir $c$ kod kelimesi gönderilir ve $y = c + e$ ulaşır. Alıcı $y$'yi bilir v
 
 ::: definition def:lcod-syndrome (Sendrom)
 $H$, bir $[n, k]_q$ kodu $C$'nin bir parite denetim matrisi olsun. Bir $y \in \mathbb{F}_q^n$ kelimesinin **sendrom**u (syndrome), $\mathbb{F}_q^{n-k}$'deki $s(y) = H y^{\mathsf T}$ sütunudur.
+:::
+
+::: lean def:lcod-syndrome
 :::
 
 Metin içinde bir sendromu, yukarıdan aşağıya okunan bir satır olarak yazarız. $c \in C$ olan $y = c + e$ için
@@ -28,6 +31,9 @@ En yakın kod kelimesine çözme, yan kümede ağırlığı en küçük olan bir
 
 ::: definition def:lcod-coset-leader (Yan küme lideri)
 $C$'nin bir yan kümesinin bir **yan küme lideri** (coset leader), o yan kümede ağırlığı en küçük olan bir kelimedir. Bir yan kümede ağırlığı en küçük olan birkaç kelime bulunduğunda bunlardan birini seçer ve bu seçimi sabit tutarız. $C$'nin kendisinin lideri $0$'dır.
+:::
+
+::: lean def:lcod-coset-leader
 :::
 
 $C$'nin **standart dizilim**i (standard array), her yan küme için bir satırı olan tablodur. İlk satır, $0$ başta olmak üzere kod kelimelerini listeler. Öteki her satır kendi yan kümesinin $e$ lideriyle başlar ve $c$ kod kelimesinin sütunundaki elemanı $e + c$'dir. $\mathbb{F}_q^n$'nin her kelimesi tam olarak bir kez geçer. $y$'yi çözmek için onu dizilimde bulun ve sütununun başındaki kod kelimesine çıkın: $y = e + c$, $c$'ye çözülür.
@@ -60,6 +66,9 @@ $C$, $k < n$ olan bir $[n, k]_q$ kodu olsun ve $e(s)$, sendromu $s$ olan yan kü
 3\. madde için $\operatorname{wt}(e) \le t$ olsun ve $e' \neq e$, $e$'nin yan kümesinde olsun. O zaman $e - e'$ sıfırdan farklı bir kod kelimesidir, dolayısıyla $d \le \operatorname{wt}(e - e') \le \operatorname{wt}(e) + \operatorname{wt}(e')$. Demek ki $\operatorname{wt}(e') \ge d - t \ge t + 1 > \operatorname{wt}(e)$'dir ve $e$, ağırlığı en küçük olan tek kelimedir. 2. madde ispatı tamamlar.
 :::
 
+::: lean thm:lcod-syndrome-decoding
+:::
+
 ::: algorithm alg:lcod-syndrome-table (Lider tablosu)
 Girdi: bir $[n, k]_q$ kodunun bir $H$ parite denetim matrisi. Çıktı: her $s$ sendromu için bir $e(s)$ lideri.
 
@@ -69,6 +78,9 @@ Girdi: bir $[n, k]_q$ kodunun bir $H$ parite denetim matrisi. Çıktı: her $s$ 
 4. | | $s = H e^{\mathsf T}$'yi hesaplayın
 5. | | $s$ boşsa $e(s) \leftarrow e$ olsun ve $s$'yi dolu diye işaretleyin
 6. tabloyu döndürün
+:::
+
+::: lean alg:lcod-syndrome-table
 :::
 
 Kelimeler ağırlıklarının sırasıyla gelir, dolayısıyla sendromu $s$ olan ilk kelimenin ağırlığı kendi yan kümesinde en küçüktür. `examples/D5/linear` içinde bu, `SyndromeTable`'dır.

@@ -1,7 +1,7 @@
 ---
 title: "Geometrik noktalar"
 source: content/G13-schemes/04-fibre-products/08-fpr-geometric.md
-source_hash: "7806b362"
+source_hash: "cb99a978"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $X$, bir $k$ cismi üzerinde bir şema olsun. $k$'nin her $K$ genişleme cismi i
 
 $k$ cismi tanımın bir parçasıdır. $\operatorname{Spec}\mathbb{C}$ şeması $\mathbb{C}$ üzerinde geometrik olarak indirgenemezdir, ama $\mathbb{R}$ üzerinde değildir. Tanım bütün $K$ cisimlerini ister. $K = \overline{k}$'nin yettiğini gösteriyoruz. Cebir G7'den gelir.
 
-::: lemma lem:fpr-domain (Cebirsel kapalı bir cisim üzerinde tamlık bölgeleri)
+::: lemma lem:fpr-domain (Cebirsel kapalı bir cisim üzerinde tamlık bölgeleri) {lean="none: the proof is long and is left to a later pass"}
 $k$ cebirsel kapalı bir cisim, $A$ ve $B$ de tamlık bölgesi olan $k$-cebirleri olsun. O zaman $A \otimes_k B$ bir tamlık bölgesidir.
 :::
 
@@ -38,7 +38,7 @@ $k$ cebirsel kapalı bir cisim, $A$ ve $B$ de tamlık bölgesi olan $k$-cebirler
 $A \otimes_k B$'de $uv = 0$ olsun. $u$ ve $v$'de $A$ ve $B$'nin sonlu sayıda elemanı bulunur. Bunlar $A_0$ ve $B_0$ alt cebirlerini üretir ve bir cisim üzerindeki modüller düz olduğundan $A_0 \otimes_k B_0 \to A \otimes_k B$ birebirdir (@prop:injf-projective-flat). Demek ki $A_0 \otimes_k B_0$'da $uv = 0$'dır. Bu halka @cor:avar-tensor-domain gereğince bir tamlık bölgesidir. Buradan $u = 0$ ya da $v = 0$ çıkar.
 :::
 
-::: proposition prop:fpr-geometric-test (Cebirsel kapanış yeter)
+::: proposition prop:fpr-geometric-test (Cebirsel kapanış yeter) {lean="none: the proof is long and is left to a later pass"}
 $X$, bir $k$ cismi üzerinde bir şema olsun. $X_{\overline{k}}$ indirgenemez ise $X$ geometrik olarak indirgenemezdir.
 :::
 
@@ -54,7 +54,7 @@ Aynısı bağlantılı şemalar için de doğrudur. @exr:fpr-rational-connected 
 
 ## Mükemmel bir cisim üzerinde indirgenmiş
 
-::: proposition prop:fpr-perfect (Mükemmel bir cisim üzerinde indirgenmiş şemalar)
+::: proposition prop:fpr-perfect (Mükemmel bir cisim üzerinde indirgenmiş şemalar) {lean="none: the proof is long and is left to a later pass"}
 $X$, bir $k$ cismi üzerinde bir şema olsun.
 
 1. $k$ mükemmel ve $X$ indirgenmiş ise $X$ geometrik olarak indirgenmiştir.

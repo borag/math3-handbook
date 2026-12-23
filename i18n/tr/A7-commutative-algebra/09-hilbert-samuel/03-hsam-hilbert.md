@@ -1,7 +1,7 @@
 ---
 title: "Hilbert teoremi"
 source: content/A7-commutative-algebra/09-hilbert-samuel/03-hsam-hilbert.md
-source_hash: "5847e75d"
+source_hash: "67d3fce0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Konideki $2n + 1$ sayısı $n$'ye göre bir polinomdur. Hilbert bunun bir rastla
 
 ::: definition def:hsam-hilbert-function (Hilbert fonksiyonu ve Hilbert serisi)
 $S$, $S_0$'ı Artin halkası olan bir dereceli Noether halkası ve $M$ sonlu üreteçli bir dereceli $S$-modülü olsun. $M$'nin **Hilbert fonksiyonu** (Hilbert function), $n \ge 0$ için $H_M(n) = \ell_{S_0}(M_n)$'dir. $M$'nin **Hilbert serisi** (Hilbert series), $\operatorname{HS}_M(t) = \sum_{n \ge 0} H_M(n) t^n$ kuvvet serisidir.
+:::
+
+::: lean def:hsam-hilbert-function
 :::
 
 Uzunluklar sonludur. @prop:hsam-graded-noetherian gereğince her $M_n$, $S_0$ Artin halkası üzerinde sonlu üreteçlidir, dolayısıyla A6, @cor:flen-finitely-generated ve @thm:flen-finite-length gereğince sonlu uzunlukludur.
@@ -24,6 +27,9 @@ $h$, $n \ge 0$ tam sayılarından $\mathbb{Z}$'ye bir fonksiyon olsun ve $h(n + 
 
 ::: proof
 $\binom{n}{j} = n(n - 1) \cdots (n - j + 1)/j!$ yazın; bu, $n$'ye göre derecesi $j$ olan bir polinomdur. $\binom{n}{0}, \dots, \binom{n}{e}$ polinomlarının dereceleri birbirinden farklı $0, \dots, e$ sayılarıdır. Demek ki fark, büyük $n$ için, $b_j \in \mathbb{Q}$ ve $b_e \ne 0$ olmak üzere $\sum_{j \le e} b_j \binom{n}{j}$'dir. Pascal kuralı gereğince $\binom{n + 1}{j + 1} - \binom{n}{j + 1} = \binom{n}{j}$ olur. Demek ki $h(n) - \sum_j b_j \binom{n}{j + 1}$ büyük $n$ için sabittir; bu, iddiayı verir.
+:::
+
+::: lean lem:hsam-difference
 :::
 
 ## Teorem
@@ -52,6 +58,9 @@ Tümevarım gereğince sağ taraf, bir polinomun $(1 - t)^{r - 1}$'e bölünmü�
 *Madde 2 ve 3.* Çarpanları 3. maddedeki gibi sadeleştirin. $c \le 0$ ya da $g = 0$ ise seri bir polinomdur, dolayısıyla büyük $n$ için $H_M(n) = 0$ ve $P_M = 0$ olur. $c \ge 1$ ve $g(1) \ne 0$ olmak üzere $g = \sum_j g_j t^j$ olsun. @eq:hsam-free-series eşitliğinden şu elde edilir:
 $$ H_M(n) = \sum_j g_j \binom{n - j + c - 1}{c - 1} \qquad \text{şu değerler için: } n \ge \deg g . $$ {#eq:hsam-expansion}
 Her binom katsayısı, $n$'ye göre derecesi $c - 1$ ve baş katsayısı $1/(c - 1)!$ olan bir polinomdur. Demek ki toplam, $n^{c - 1}$'in katsayısı $\sum_j g_j/(c - 1)! = g(1)/(c - 1)! \ne 0$ olan bir polinomdur. Son olarak $c \le r$ olur.
+:::
+
+::: lean thm:hsam-hilbert
 :::
 
 $P_M$ polinomuna $M$'nin **Hilbert polinomu** (Hilbert polynomial) denir. $P_M \ne 0$ olduğunda baş katsayısı pozitiftir, çünkü $H_M(n)$ değerleri negatif değildir. Küçük $n$ için $H_M(n)$ ve $P_M(n)$ değerleri farklı olabilir. $i$'ye göre $\binom{i + c - 1}{c - 1}$ polinomu $-c < i < 0$ için sıfırdır. Demek ki @eq:hsam-expansion, bunların her $n > \deg g - c$ için çakıştığını gösterir.

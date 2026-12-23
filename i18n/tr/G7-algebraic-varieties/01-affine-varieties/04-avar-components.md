@@ -1,7 +1,7 @@
 ---
 title: "Bileşenler"
 source: content/G7-algebraic-varieties/01-affine-varieties/04-avar-components.md
-source_hash: "62951c18"
+source_hash: "29084128"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $X = V(xz, yz)$ olsun. $\mathbb{A}^3$'ün bir noktası ancak ve ancak $z = 0$ ya
 
 ::: definition def:avar-hypersurface (Afin hiperyüzey)
 $\mathbb{A}^n$ içinde, sabit olmayan bir $f \in k[x_1, \dots, x_n]$ polinomu için $V(f)$ varyetesine bir **afin hiperyüzey** (affine hypersurface) denir. $n = 2$ için ona afin düzlem eğrisi, $n = 3$ için $\mathbb{A}^3$ içinde bir yüzey denir.
+:::
+
+::: lean def:avar-hypersurface
 :::
 
 $k[x_1, \dots, x_n]$ halkası bir tek türlü çarpanlama bölgesidir (A4, @cor:pring-z-ufd). Demek ki bir $c \neq 0$ sabiti, $e_i \geq 1$ üsleri ve hiçbir ikisi sabit bir çarpan farkıyla aynı olmayan indirgenemez $f_i$ polinomları için $f = c\,f_1^{e_1} \cdots f_r^{e_r}$'dir.

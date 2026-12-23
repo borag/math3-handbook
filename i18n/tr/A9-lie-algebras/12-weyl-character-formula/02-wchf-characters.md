@@ -1,7 +1,7 @@
 ---
 title: "Formal karakterler"
 source: content/A9-lie-algebras/12-weyl-character-formula/02-wchf-characters.md
-source_hash: "46a454c7"
+source_hash: "b24435f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ e^\mu e^\nu = e^{\mu + \nu} . $$
 Bununla $\mathbb{Z}[\Lambda]$, $1 = e^0$ olan değişmeli bir halkadır; bu, $\Lambda$'nın grup halkasıdır.
 :::
 
+::: lean def:wchf-group-ring
+:::
+
 Burada $e^\mu$ bir semboldür, üstel fonksiyonun bir değeri değildir. $x_i = e^{\omega_i}$ olsun. Temel ağırlıklar $\Lambda$'nın bir tabanıdır (@prop:hwm-lattice-basis). Demek ki $\mu = \sum p_i\omega_i$ olan $e^\mu$, $x_1^{p_1} \cdots x_\ell^{p_\ell}$ tek terimlisidir. Bu nedenle $\mathbb{Z}[\Lambda]$, $x_1, \dots, x_\ell$'nin ve terslerinin polinomlarının halkasıdır. Rasyonel fonksiyonlar cisminin içindedir, dolayısıyla bir tamlık bölgesidir.
 
 Weyl grubu bu halka üzerinde $w(e^\mu) = e^{w\mu}$ ile etki eder. $w(\mu + \nu) = w\mu + w\nu$ olduğundan her $w$, halkanın bir otomorfizmasıdır.
@@ -26,6 +29,9 @@ Weyl grubu bu halka üzerinde $w(e^\mu) = e^{w\mu}$ ile etki eder. $w(\mu + \nu)
 $V$ sonlu boyutlu bir $\mathfrak{g}$-modülü olsun. $V$'nin **formal karakter**i (formal character) şudur:
 $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb{Z}[\Lambda] . $$
 $\lambda \in \Lambda^+$ ve $\mu \in \Lambda$ için $m_\lambda(\mu) = \dim L(\lambda)_\mu$ yazarız.
+:::
+
+::: lean def:wchf-formal-character
 :::
 
 @prop:hwm-weights-integral gereğince $V$'nin bütün ağırlıkları $\Lambda$'dadır, dolayısıyla hiçbir ağırlık kaybolmaz. $\operatorname{ch} V$'nin katsayılarının toplamı $\dim V$'dir.

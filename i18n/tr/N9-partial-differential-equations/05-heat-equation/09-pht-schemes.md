@@ -1,7 +1,7 @@
 ---
 title: "Çözümü hesaplamak"
 source: content/N9-partial-differential-equations/05-heat-equation/09-pht-schemes.md
-source_hash: "0f702c83"
+source_hash: "3bd64644"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $\lambda \le \frac12$ ise yeni değer, ağırlıkları $\ge 0$ ve ağırlıklar�
 2. $u$, @eq:pht-rod problemini çözsün ve $u_t$, $u_{tt}$ ve $u$'nun $x$'e göre mertebesi en çok $4$ olan türevleri, $|u_{tt}| \le M$ ve $|u_{xxxx}| \le M$ ile, $[0, 1] \times [0, T]$ üzerinde sürekli olsun. $\lambda \le \frac12$ ise şu geçerlidir:
 $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}{12} \Big) , \qquad t_k \le T . $$ {#eq:pht-scheme-error}
 3. Bütün doğru üzerinde, $j \in \mathbb{Z}$ ile, $U_j^0 = (-1)^j$ verileriyle şema $U_j^k = (1 - 4\lambda)^k (-1)^j$ verir. $\lambda > \frac12$ için bu değerler $k \to \infty$ iken sınırsızdır.
+:::
+
+::: lean prop:pht-explicit
 :::
 
 @exr:pht-explicit ispatı ister. Kesin çözüm şemayı her adımda küçük bir hata farkıyla sağlar ve maksimum ilkesi gereğince bu hatalar yalnızca toplanır.

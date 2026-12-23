@@ -1,7 +1,7 @@
 ---
 title: "Basit idealler"
 source: content/A9-lie-algebras/04-killing-form/06-kill-simple-ideals.md
-source_hash: "8443f639"
+source_hash: "297f05d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $L$ yarı basit bir Lie cebiri ve $I$, $L$'nin bir ideali olsun. Killing formu i
 $U$, $I$'nın bir ideali olsun. O zaman $[I^{\perp}, U] \subseteq [I^{\perp}, I] = 0$ olduğundan $[L, U] \subseteq [I, U] + [I^{\perp}, U] \subseteq U$'dur. Demek ki $U$, $L$'nin bir idealidir. Özel olarak $I$'nın değişmeli bir ideali $L$'nin değişmeli bir idealidir, dolayısıyla $0$'dır. @prop:nsol-no-abelian gereğince $I$ ya $0$'dır ya da yarı basittir. $(I^{\perp})^{\perp} = I$ olduğundan (@exr:form-perp-dim) aynısı $I^{\perp}$ için de geçerlidir.
 :::
 
+::: lean lem:kill-split
+:::
+
 ::: theorem thm:kill-simple-ideals (Yarı basit bir cebirin basit idealleri)
 $L$, $k \subseteq \mathbb{C}$ üzerinde yarı basit bir Lie cebiri olsun. O zaman $L$'nin öyle $L_1, \dots, L_m$ idealleri vardır ki her biri basit bir Lie cebiridir ve
 $$ L = L_1 \oplus \dots \oplus L_m . $$
@@ -32,6 +35,9 @@ $L$'nin her basit ideali $L_i$'lerden biridir. $i \neq j$ için $[L_i, L_j] = 0$
 *Teklik.* $S$, $L$'nin basit bir ideali olsun. O zaman $[S, L]$, $L$'nin $S$'nin içinde olan bir idealidir ve $[S, S] \neq 0$'ı içerir. Demek ki $[S, L] = S$'dir. Şimdi $[S, L] = [S, L_1] + \dots + [S, L_m]$'dir, dolayısıyla bir $i$ için $[S, L_i] \neq 0$'dır. $S \cap L_i$ ideali $[S, L_i]$'yi içerir, dolayısıyla $0$ değildir. Bu ideal hem $S$'nin hem $L_i$'nin bir idealidir ve ikisi de basittir. Demek ki $S = S \cap L_i = L_i$'dir.
 
 *Son iddia.* $i \neq j$ için $[L_i, L_j] \subseteq L_i \cap L_j = 0$'dır. Demek ki $x \in L_i$ ve $y \in L_j$ için $\operatorname{ad} y$ dönüşümü $L$'yi $L_j$'nin içine gönderir ve $\operatorname{ad} x$, $L_j$'yi $0$'a gönderir. Böylece $\operatorname{ad} x \operatorname{ad} y = 0$ ve $\kappa(x, y) = 0$'dır.
+:::
+
+::: lean thm:kill-simple-ideals
 :::
 
 Tersine, $m \ge 1$ ve $L_i$ idealleri basit olmak üzere $L = L_1 \oplus \dots \oplus L_m$ olsun. İspatın son kısmındaki gibi, $i \neq j$ için $\kappa(L_i, L_j) = 0$'dır. $L_i$ üzerinde $\kappa$, $L_i$'nin dejenere olmayan Killing formudur. Demek ki $\kappa$ dejenere değildir ve $L$ yarı basittir.

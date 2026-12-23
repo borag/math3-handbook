@@ -2,7 +2,7 @@
 title: "Düzenli parametre sistemleri"
 label: sec:rlr-parameters
 source: content/A7-commutative-algebra/11-regular-local-rings/06-rlr-parameters.md
-source_hash: "64ba3c43"
+source_hash: "14707d83"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 
 ::: definition def:rlr-regular-parameters (Düzenli parametre sistemi)
 $(A, \mathfrak{m}, k)$, boyutu $d$ olan düzenli bir yerel halka olsun. $\mathfrak{m}$'yi üreten $d$ elemanlık bir $x_1, \dots, x_d$ dizisine $A$'nın bir **düzenli parametre sistemi** (regular system of parameters) denir.
+:::
+
+::: lean def:rlr-regular-parameters
 :::
 
 Bu bir [[system-of-parameters|parametre sistemidir]] ve tanım daha fazlasını ister. $k[x, y]_{(x, y)}$ içinde $x, y^2$ dizisi bir parametre sistemidir, ama düzenli bir parametre sistemi değildir. @prop:rlr-dim-edim gereğince $\mathfrak{m}$'nin $d$ elemanı ancak ve ancak sınıfları $\mathfrak{m}/\mathfrak{m}^2$'nin bir tabanını oluşturuyorsa düzenli bir parametre sistemidir. Bir DVR için bu tek bir elemandır, yani bir yerel üreteçtir.
@@ -27,12 +30,18 @@ $(A, \mathfrak{m}, k)$, boyutu $d$ olan düzenli bir yerel halka olsun.
 2. $W$, $I$'nın $\mathfrak{m}/\mathfrak{m}^2$ içindeki görüntüsü ve $i = \dim_k W$ olsun. @lem:rlr-cut gereğince $\dim A/I = \operatorname{edim} A/I = d - i$ olur. Sınıfları $W$'nin bir tabanı olan $x_1, \dots, x_i \in I$ seçin. 1. madde gereğince $B = A/(x_1, \dots, x_i)$ düzenlidir ve boyutu $d - i$'dir, dolayısıyla @thm:rlr-domain gereğince bir tamlık bölgesidir. $J = I/(x_1, \dots, x_i)$ olsun; bu, $B$'nin $B/J = A/I$ olan bir idealidir. $J \neq 0$ ise $B$'nin $J$'yi içeren asallarının, uzunluğu $\dim B/J$ olan bir zincirini alın. $B$'nin $0$ asalı $J$'yi içermez, dolayısıyla zinciri uzatır ve $\dim B > \dim B/J = d - i$ olur; bu yanlıştır. Demek ki $J = 0$ ve $I = (x_1, \dots, x_i)$ olur.
 :::
 
+::: lean prop:rlr-quotient
+:::
+
 ::: corollary cor:rlr-hypersurface (Bir elemana bölmek)
 $A$ düzenli bir yerel halka ve $f \in \mathfrak{m}$ sıfırdan farklı olsun. O zaman $A/(f)$ ancak ve ancak $f \notin \mathfrak{m}^2$ ise düzenlidir.
 :::
 
 ::: proof
 $A$ bir tamlık bölgesi olduğundan $\dim A/(f) = \dim A - 1$'dir (@prop:hsam-hypersurface). @lem:rlr-cut gereğince $\operatorname{edim} A/(f)$, $f \notin \mathfrak{m}^2$ için $\dim A - 1$, $f \in \mathfrak{m}^2$ için $\dim A$'dır.
+:::
+
+::: lean cor:rlr-hypersurface
 :::
 
 @prop:rlr-polynomial-local ile birlikte bu, her cisim üzerinde hiperyüzeyler sorusunu çözer. $P = k[x_1, \dots, x_n]$ olsun ve $f \ne 0$, $P$'nin bir $\mathfrak{n}$ maksimal idealinin içinde olsun. $P/(f)$'nin $\mathfrak{n}$'deki yerel halkası ancak ve ancak $f$, $\mathfrak{n}^2P_{\mathfrak{n}}$ içinde değilse düzenlidir.
@@ -53,6 +62,9 @@ $(A, \mathfrak{m}, k)$, $\mathfrak{m}$-adik tamlaması $\hat A$ olan bir yerel N
 
 ::: proof
 @thm:acmp-noetherian ve @prop:acmp-local gereğince $\hat A$, maksimal ideali $\hat{\mathfrak{m}} = \mathfrak{m}\hat A$ ve kalan sınıfı cismi $k$ olan bir yerel Noether halkasıdır. @prop:acmp-complete gereğince $\hat A/\hat{\mathfrak{m}}^2 \cong A/\mathfrak{m}^2$ olur. Bu iki halkanın maksimal idealleri birbirine karşılık gelir, dolayısıyla $\hat{\mathfrak{m}}/\hat{\mathfrak{m}}^2 \cong \mathfrak{m}/\mathfrak{m}^2$ ve $\operatorname{edim} \hat A = \operatorname{edim} A$ olur. Ayrıca $\dim \hat A = \dim A$'dır (@cor:hsam-completion). Bu, birinci iddiayı ispatlar. $x_1, \dots, x_d$, $\mathfrak{m}$'yi üretiyorsa $\mathfrak{m}\hat A$'yı da üretir.
+:::
+
+::: lean prop:rlr-completion
 :::
 
 Demek ki düzenli bir yerel halkanın tamlaması yine bir tamlık bölgesidir (@thm:rlr-domain). Bu, $A$ için aynı önermeden daha fazlasını söyler. @ex:rlr-two-branches içindeki düğümün yerel halkası bir tamlık bölgesidir, ama $\operatorname{char} k \ne 2$ için tamlaması değildir. Bu anlamda düzenli bir noktadan yalnızca bir kol geçer.

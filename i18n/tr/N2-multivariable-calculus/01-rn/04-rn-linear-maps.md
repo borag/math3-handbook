@@ -1,7 +1,7 @@
 ---
 title: Doğrusal dönüşümler ve normları
 source: content/N2-multivariable-calculus/01-rn/04-rn-linear-maps.md
-source_hash: "9e3f178b"
+source_hash: "3fdc3065"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \lVert T \rVert = \sup \{ \lVert T\mathbf{x} \rVert : \mathbf{x} \in \mathbb{
 Bir matrisin operatör normu, onun dönüşümünün operatör normudur.
 :::
 
+::: lean def:operator-norm
+:::
+
 Her $\mathbf{x} \ne \mathbf{0}$ için $\mathbf{x} / \lVert \mathbf{x} \rVert$ vektörünün normu 1'dir, bu yüzden $\lVert T\mathbf{x} \rVert / \lVert \mathbf{x} \rVert \le \lVert T \rVert$ olur. Bu, en çok kullandığımız eşitsizliği verir:
 $$ \lVert T\mathbf{x} \rVert \le \lVert T \rVert \, \lVert \mathbf{x} \rVert \quad \text{her } \mathbf{x} \text{ için, uzay: } \mathbb{R}^n . $$ {#eq:rn-operator-inequality}
 Tersine, her $\mathbf{x}$ için $\lVert T\mathbf{x} \rVert \le M \lVert \mathbf{x} \rVert$ ise tanımdaki kümenin her sayısı en çok $M$ olur ve $\lVert T \rVert \le M$ bulunur. Yani $\lVert T \rVert$, @eq:rn-operator-inequality eşitsizliğini doğru kılan en küçük $M$ sayısıdır. @prop:operator-norm-bound gereğince şu sınırlar geçerlidir:
@@ -63,6 +66,9 @@ $S$ ve $T$, $\mathbb{R}^n$'den $\mathbb{R}^m$'ye giden doğrusal dönüşümler,
 $\lVert T \rVert = 0$ ise @eq:rn-operator-inequality gereğince her $\mathbf{x}$ için $T\mathbf{x} = \mathbf{0}$ olur, yani $T = 0$. Madde 2 geçerlidir, çünkü her $\mathbf{x}$ için $\lVert cT\mathbf{x} \rVert = |c| \, \lVert T\mathbf{x} \rVert$ olur. Madde 3 için $\lVert (S + T)\mathbf{x} \rVert \le \lVert S\mathbf{x} \rVert + \lVert T\mathbf{x} \rVert \le (\lVert S \rVert + \lVert T \rVert) \lVert \mathbf{x} \rVert$ olur ve @eq:rn-operator-inequality eşitsizliğinden sonraki ters yön notu iddiayı verir. Madde 4 için @eq:rn-operator-inequality eşitsizliğini iki kez uygulayın: $\lVert R(T\mathbf{x}) \rVert \le \lVert R \rVert \, \lVert T\mathbf{x} \rVert \le \lVert R \rVert \, \lVert T \rVert \, \lVert \mathbf{x} \rVert$.
 :::
 
+::: lean prop:rn-operator-norm-rules
+:::
+
 Madde 1, 2 ve 3, operatör normunun $\mathbb{R}^{mn}$ uzayını oluşturan $m \times n$ matrisler üzerinde bir norm olduğunu söyler. @thm:norms-equivalent gereğince bu norm oradaki her norma denktir ve @eq:rn-entry-bounds, elemanların maksimum normu ve Frobenius normu için sabitleri verir. Madde 4'ün $\mathbb{R}^{mn}$ uzayının çoğu normunda bir benzeri yoktur ve operatör normunu tercih etmenin nedeni budur: Bölüm 5, bir bileşkenin türevini sınırlamak için onu kullanır.
 
 ## Doğrusal dönüşümler süreklidir
@@ -75,6 +81,9 @@ $$ \lVert T\mathbf{x} - T\mathbf{y} \rVert \le \lVert T \rVert \, \lVert \mathbf
 
 ::: proof
 Doğrusallık gereğince $T\mathbf{x} - T\mathbf{y} = T(\mathbf{x} - \mathbf{y})$ olur ve @eq:rn-operator-inequality bunun normunu sınırlar. İkinci iddia sıkıştırma teoremiyle (@thm:squeeze) çıkar.
+:::
+
+::: lean prop:linear-maps-continuous
 :::
 
 Sabit bir $L$ için $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ koşulunu sağlayan bir fonksiyona $L$ sabitiyle [Lipschitz]{.idx} denir. Yani her doğrusal dönüşüm $\lVert T \rVert$ sabitiyle Lipschitz'tir. Bölüm 2'nin diliyle bu dönüşüm süreklidir, hatta düzgün süreklidir: $T \ne 0$ olduğunda her $\varepsilon > 0$ için $\delta = \varepsilon / \lVert T \rVert$ sayısı bütün noktalarda aynı anda işe yarar. Sonsuz boyutlu uzaylarda bir doğrusal dönüşüm sürekli olmayabilir ve bu, $\mathbb{R}^n$'nin sonlu boyutunun işimize yaradığı bir yer daha olur.

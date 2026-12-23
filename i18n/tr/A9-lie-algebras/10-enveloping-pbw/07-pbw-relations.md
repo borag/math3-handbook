@@ -1,7 +1,7 @@
 ---
 title: "Üreteçler ve bağıntılar"
 source: content/A9-lie-algebras/10-enveloping-pbw/07-pbw-relations.md
-source_hash: "050ca3e7"
+source_hash: "1b088571"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir grubun sunumu, serbest bir grubun bir bölüm grubudur (@def:pres-presentati
 $X$ bir küme ve $R$, $\mathcal{L}(X)$'in bir alt kümesi olsun. Üreteçleri $X$ ve bağıntıları $R$ olan Lie cebiri şudur:
 $$ \langle X \mid R \rangle = \mathcal{L}(X)/I , $$
 burada $I$, $\mathcal{L}(X)$'in $R$'yi içeren en küçük idealidir. Bir bağıntıyı bir denklem olarak da yazarız: $u = v$, $u - v$ elemanının yerine geçer.
+:::
+
+::: lean def:pbw-relations
 :::
 
 @prop:pbw-free-universal gereğince bir $\langle X \mid R \rangle \to M$ homomorfizması, $g(x)$ elemanları $M$'de bağıntıları sağlayan bir $g \colon X \to M$ dönüşümüyle aynı şeydir. Her Lie cebirinin bir sunumu vardır: üreteç olarak bir $(x_i)$ tabanını, bağıntı olarak da bütün $[x_i, x_j] = \sum_l c_{ij}^l x_l$ denklemlerini alın. $\mathfrak{sl}_2$ için bu şunu söyler.

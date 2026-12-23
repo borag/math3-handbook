@@ -1,7 +1,7 @@
 ---
 title: "Weierstrass noktaları"
 source: content/G6-riemann-surfaces/06-riemann-roch/06-rroc-weierstrass.md
-source_hash: "6a2bc554"
+source_hash: "08b639fc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Büyük $n$ için, biricik kutbu $p$'de olan ve bu kutbun mertebesi tam olarak $
 
 ::: definition def:rroc-gap (Boşluk)
 $p \in X$ olsun. $l(np) = l((n - 1)p)$ ise, yani $X$ üzerinde, $p$'de mertebesi tam olarak $n$ olan bir kutbu olan ve başka kutbu olmayan hiçbir meromorf fonksiyon yoksa, $n \geq 1$ tam sayısına $p$'de bir **Weierstrass boşluğu** (Weierstrass gap) denir. $p$'deki boşlukların artan listesine $p$'deki **boşluk dizisi** (gap sequence) denir.
+:::
+
+::: lean def:rroc-gap
 :::
 
 $p$'deki kutuplarının mertebeleri $m$ ve $n$ olan fonksiyonların çarpımının mertebesi $m + n$ olan bir kutbu vardır. Demek ki boşluk olmayan $n \geq 0$ sayıları toplama altında kapalıdır. Bunlar $p$'deki *kutup mertebeleri yarı grubunu* oluşturur. $y^2 = x^5 - 1$ üzerinde $\infty$'da bu yarı grubu, $x$ ve $y$'nin kutup mertebeleri olan $2$ ve $5$ üretir (@fig:rroc-semigroup).
@@ -45,6 +48,9 @@ Boşlukları $1, 2, \dots, g$ sayıları olmayan bir $p \in X$ noktasına **Weie
 ::: definition def:rroc-weight (Ağırlık)
 $n_1 < n_2 < \dots < n_g$, $p$'deki boşluklar olsun. $p$'nin *ağırlığı* şudur:
 $$ w(p) = \sum_{i = 1}^{g} (n_i - i) = \sum_{i = 1}^{g} n_i - \frac{g(g + 1)}{2} . $$ {#eq:rroc-weight}
+:::
+
+::: lean def:rroc-weight
 :::
 
 $n_i \geq i$ olduğundan $w(p) \geq 0$'dır ve $w(p) > 0$ ancak ve ancak $p$ bir Weierstrass noktasıysa doğrudur. $g = 0$ için boşluk yoktur, $g = 1$ için ise biricik boşluk $1$'dir. Demek ki cinsi $0$ ve $1$ olan yüzeylerin Weierstrass noktası yoktur. $g \geq 2$ için $p$ ancak ve ancak $l(gp) \geq 2$ ise, yani sabit olmayan bir fonksiyonun biricik kutbu $p$'de ve mertebesi en çok $g$ ise bir Weierstrass noktasıdır. Bütün öteki noktalarda @thm:hodg-functions-exist teoreminin $g + 1$ mertebesi mümkün olanın en iyisidir.
@@ -142,6 +148,9 @@ Girdi: en büyük ortak böleni $1$ olan ve $p$'deki kutup mertebeleri yarı gru
 3. $g$ boşlukların sayısı olsun. Ağırlık, boşlukların toplamı eksi $g(g + 1)/2$'dir.
 :::
 
+::: lean alg:rroc-semigroup
+:::
+
 Adım 2 doğrudur, çünkü daha büyük her sayı, ardışık sayılardan biri artı $\min_i s_i$'nin bir katıdır. $2$ ve $5$ için çıktı $1, 3$ ve $1$ ağırlığıdır.
 
 ::: algorithm alg:rroc-table (Teoremin tablosu)
@@ -152,6 +161,9 @@ Girdi: bir $g \geq 0$ cinsi ve bir $N$ tam sayısı.
 1. $2$ ve $2g + 1$'in ürettiği yarı grubun boşluklarını @alg:rroc-semigroup ile bulun.
 2. $m \geq 0$ için $l(m)$, $0$'dan $m$'ye kadar boşluk olmayan tam sayıların sayısı olsun. $m < 0$ için $l(m) = 0$ olsun.
 3. Her $n$ için $l(n)$, $l(2g - 2 - n)$ ve $n + 1 - g$'yi çıktı olarak verin.
+:::
+
+::: lean alg:rroc-table
 :::
 
 Adım 3, $dx/y$'nin böleni olan $K = (2g - 2) \infty$'u kullanır. $g = 0$ için üreteçler $2$ ve $1$'dir ve $x$ ile $y$, $\mathbb{P}^1$ üzerinde kutup mertebeleri bunlar olan fonksiyonlardır. Go paketi `riemannroch` içindeki `Gaps` ve `Table` fonksiyonları bunu yapar.

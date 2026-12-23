@@ -1,7 +1,7 @@
 ---
 title: "En uzun eleman"
 source: content/A9-lie-algebras/08-weyl-group/06-wgrp-longest.md
-source_hash: "86a30c88"
+source_hash: "0a0d07b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Uzunluk formülüne göre $W$'nin hiçbir elemanı $N = \lvert\Phi^+\rvert$'dan 
 
 ::: definition def:wgrp-longest (En uzun eleman)
 @prop:wgrp-longest önermesindeki $w_0$ elemanına, $\Delta$'ya göre, **Weyl grubunun en uzun elemanı** (longest element of the Weyl group) denir.
+:::
+
+::: lean def:wgrp-longest
 :::
 
 Bu eleman $C$ temel odasını $-C$ karşı odasına gönderir. Demek ki $N$ aynanın hepsi $C$'yi $w_0C$'den ayırır ve $w_0$'ın en kısa bir kelimesinin galerisi her aynadan bir kez geçer.

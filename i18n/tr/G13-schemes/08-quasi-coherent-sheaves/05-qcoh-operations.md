@@ -1,14 +1,14 @@
 ---
 title: "Kuazi koherent kalanlar"
 source: content/G13-schemes/08-quasi-coherent-sheaves/05-qcoh-operations.md
-source_hash: "136a2ba7"
+source_hash: "c07282bf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tek bir şema üzerindeki işlemler
 
-::: proposition prop:qcoh-operations (Kuazi koherent demetlerle işlemler)
+::: proposition prop:qcoh-operations (Kuazi koherent demetlerle işlemler) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema olsun.
 
 1. Kuazi koherent demetlerin bir morfizmasının çekirdeği, görüntüsü ve koçekirdeği kuazi koherenttir. Direkt toplamlar ve iki kuazi koherent demetin tensör çarpımı da öyledir.
@@ -26,7 +26,7 @@ $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ demeti $\mathcal{F}$ üzerinde bir ko�
 
 Direkt görüntü için, afin olmayan açık kümeler üzerinde kesitler hesaplamak zorundayız.
 
-::: theorem thm:qcoh-direct-image (Direkt görüntüler)
+::: theorem thm:qcoh-direct-image (Direkt görüntüler) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ kuazi kompakt ve kuazi ayrılmış bir morfizma ve $\mathcal{F}$, $X$ üzerinde bir kuazi koherent demet olsun. O zaman $f_\ast\mathcal{F}$ kuazi koherenttir. $Y$'nin bir $V$ afin açık kümesi için $(f_\ast\mathcal{F})|_V$ demeti, $\Gamma(f^{-1}(V), \mathcal{F})$ $\mathcal{O}_Y(V)$-modülüne eşlik eder.
 :::
 
@@ -54,11 +54,11 @@ Bir doğrunun bir $X$ çift örtüsü üzerinde rankı $1$ olan bir demet ve onu
 
 ## Koherent demetler
 
-::: definition def:qcoh-finite-type (Sonlu tipli demet)
+::: definition def:qcoh-finite-type (Sonlu tipli demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $\mathcal{F}$ $\mathcal{O}_X$-modülü, her noktanın, sonlu bir $n$ için örten bir $\mathcal{O}_U^n \to \mathcal{F}|_U$ morfizması olan bir $U$ açık komşuluğu varsa *sonlu tiplidir*. Her noktanın, sonlu $m$ ve $n$ ile bir $\mathcal{O}_U^m \to \mathcal{O}_U^n \to \mathcal{F}|_U \to 0$ tam dizisi olan bir $U$'su varsa *sonlu sunumludur*.
 :::
 
-::: proposition prop:qcoh-finite-type (Afin kümeler üzerinde sonlu tip)
+::: proposition prop:qcoh-finite-type (Afin kümeler üzerinde sonlu tip) {lean="none: the statement uses sheaves of finite type, which this library has not stated yet"}
 Bir $X$ şeması üzerindeki bir $\mathcal{F}$ kuazi koherent demeti, ancak ve ancak her $U$ afin açık kümesi için $\Gamma(U, \mathcal{F})$ $\mathcal{O}_X(U)$-modülü sonlu üreteçli ise sonlu tiplidir.
 :::
 
@@ -68,7 +68,7 @@ Modüller sonlu üreteçli ise $\mathcal{F}$, @prop:qcoh-tilde-rules gereğince 
 Şimdi $\mathcal{F}$ sonlu tipli olsun. Her noktanın, örten bir $\mathcal{O}_U^n \to \mathcal{F}|_U$ morfizması olan bir $U$ afin komşuluğu vardır. @cor:qcoh-sections-exact gereğince bunun $U$ üzerindeki kesitleri örtendir. Demek ki $U$ kümeleri koşulu sağlar ve $X$'i örter.
 :::
 
-::: definition def:qcoh-coherent (Koherent demet)
+::: definition def:qcoh-coherent (Koherent demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 $X$ bir yerel Noether şeması olsun. $X$ üzerinde bir **koherent demet** (coherent sheaf), sonlu tipli bir kuazi koherent demettir.
 :::
 
@@ -86,7 +86,7 @@ Bir koherent demetin direkt görüntüsü koherent olmak zorunda değildir. $\ma
 
 $\mathcal{L}$, bir $X$ şeması üzerinde rankı $1$ olan yerel serbest demet ve $f \in \Gamma(X, \mathcal{L})$ olsun. $X_f$, $f_x$ filizinin $\mathcal{L}_x$'i ürettiği $x$ noktalarının kümesi olsun. $\mathcal{L}|_U = \mathcal{O}_U e$ ve $f = f_0 e$ ise $X_f \cap U = U_{f_0}$'dır. Demek ki $X_f$ açıktır. $\mathcal{L}$'nin $n$ kopyasının tensör çarpımı için $\mathcal{L}^n$, $n$ tane $f$ çarpanının çarpımı için ise $f^n \in \Gamma(X, \mathcal{L}^n)$ yazarız.
 
-::: lemma lem:qcoh-extend (Kesitlerin genişletilmesi)
+::: lemma lem:qcoh-extend (Kesitlerin genişletilmesi) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema, $\mathcal{L}$, $X$ üzerinde rankı $1$ olan yerel serbest demet, $f \in \Gamma(X, \mathcal{L})$ ve $\mathcal{F}$, $X$ üzerinde kuazi koherent olsun.
 
 1. $X$ kuazi kompakt olsun ve $s \in \Gamma(X, \mathcal{F})$ için $s|_{X_f} = 0$ olsun. O zaman bir $n$ için $\Gamma(X, \mathcal{F} \otimes \mathcal{L}^n)$ içinde $s \otimes f^n = 0$'dır.
@@ -104,7 +104,7 @@ $X$'i, $\mathcal{L}|_{U_i}$'nin bir $e_i$ tabanı olacak biçimde, sonlu sayıda
 
 Bir afin şema üzerinde her modül, sonlu üreteçli alt modüllerinin birleşimidir. Şemalar için Noether koşulunu varsayarız.
 
-::: proposition prop:qcoh-extend-coherent (Koherent demetlerin genişletilmesi)
+::: proposition prop:qcoh-extend-coherent (Koherent demetlerin genişletilmesi) {lean="none: the statement uses coherent sheaves, which this library has not stated yet"}
 $X$ bir Noether şeması ve $U$ bir açık alt şema olsun.
 
 1. $\mathcal{G}$, $X$ üzerinde kuazi koherent ve $\mathcal{E} \subseteq \mathcal{G}|_U$ bir koherent alt modül olsun. O zaman $\mathcal{F}|_U = \mathcal{E}$ olan bir $\mathcal{F} \subseteq \mathcal{G}$ koherent alt modülü vardır.

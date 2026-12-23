@@ -1,7 +1,7 @@
 ---
 title: "Burulmuş kübik ve genel konumda noktalar"
 source: content/G7-algebraic-varieties/02-projective-varieties/07-pvar-twisted-cubic.md
-source_hash: "e8b2c3a9"
+source_hash: "15ce27c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Rankı $3$ olan konik, $[s : t] \mapsto [s^2 : st : t^2]$ dönüşümünün gör
 Şu kümeye **burulmuş kübik** (twisted cubic) denir:
 $$ C = \{ [s^3 : s^2t : st^2 : t^3] : [s : t] \in \mathbb{P}^1 \} \subset \mathbb{P}^3 . $$
 $C$'nin $\mathbb{P}^3$'ün bir projektif dönüşümü altındaki görüntüsüne de bir burulmuş kübik denir.
+:::
+
+::: lean def:pvar-twisted-cubic
 :::
 
 $s$ ve $t$ üzerindeki bir $\lambda$ çarpanı dört koordinat üzerinde $\lambda^3$ çarpanını verir ve bunların hepsi birden $0$ değildir. $x_0 \ne 0$ parçasında $s = 1$ alırız ve $C$, @ex:pvar-extra-line örneğindeki $(t, t^2, t^3)$ afin eğrisidir. Başka tek nokta, $s = 0$ için $[0 : 0 : 0 : 1]$'dir (@fig:pvar-twisted).
@@ -66,6 +69,9 @@ $x_0 = 1$ parçasında $x_2 = x_1^2$ ve $x_1x_3 = x_2^2$ kuadrikleri. Kalın çi
 
 ::: definition def:pvar-general-position (Genel doğrusal konum)
 $n \ge 1$ olsun. $\mathbb{P}^n$'nin $m \ge n + 1$ noktasından oluşan sonlu bir kümenin hiçbir $n + 1$ noktası bir hiperdüzlemde değilse bunlara **genel doğrusal konumda noktalar** (points in general linear position) denir. Başka bir deyişle, koordinat vektörlerinin herhangi $n + 1$ tanesi $k^{n + 1}$'in bir tabanıdır.
+:::
+
+::: lean def:pvar-general-position
 :::
 
 $\mathbb{P}^1$ üzerinde bu, noktaların farklı olduğunu söyler. $\mathbb{P}^2$'de, bunların hiçbir üçünün bir doğru üzerinde olmadığını söyler. @ex:pvar-planes-cubic gereğince burulmuş kübiğin en az dört noktasından oluşan her küme $\mathbb{P}^3$'te genel doğrusal konumdadır.

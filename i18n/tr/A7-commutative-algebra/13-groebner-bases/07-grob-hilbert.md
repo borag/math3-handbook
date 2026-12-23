@@ -1,7 +1,7 @@
 ---
 title: "Baş terim ideallerinden Hilbert fonksiyonları"
 source: content/A7-commutative-algebra/13-groebner-bases/07-grob-hilbert.md
-source_hash: "acfa5bc0"
+source_hash: "c235d4b0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir Gröbner tabanı, $I$ hakkındaki soruların yerine $\operatorname{in}(I)$ t
 
 ::: definition def:grob-standard-monomial (Standart tek terimli)
 Bir tek terimli sıralamasını sabit tutun ve $I$, $P$'nin bir ideali olsun. $P$'nin $\operatorname{in}(I)$ içinde olmayan bir tek terimlisine, $I$ için, **standart tek terimli** (standard monomial) denir.
+:::
+
+::: lean def:grob-standard-monomial
 :::
 
 Bir $G$ Gröbner tabanıyla bunlar, $g \in G$ olmak üzere hiçbir $\mathrm{LM}(g)$'nin bölmediği tek terimlilerdir. @prop:grob-unique-remainder gereğince $I$ modülünde her kalan, standart tek terimlilerin bir doğrusal bileşimidir.
@@ -27,6 +30,9 @@ Herhangi bir tek terimli sıralamasını sabit tutun ve $I$, $P$'nin bir ideali 
 *Madde 1.* $f \in P$'nin $I$ modülünde kalanı $r$ olsun. O zaman $f$ ve $r$'nin sınıfı aynıdır ve $r$, standart tek terimlilerin bir bileşimidir. Demek ki onların sınıfları $P/I$'yı gerer. $h \ne 0$, standart tek terimlilerin katsayıları $k$ içinde olan bir bileşimi olsun. $h \in I$ ise $\mathrm{LM}(h) \in \operatorname{in}(I)$ olur, ama $\mathrm{LM}(h)$ standarttır. Demek ki $h \notin I$'dır ve sınıflar doğrusal bağımsızdır.
 
 *Madde 2.* $f$, derecesi $d$ olan homojen bir polinom, kalanı $r$ ve $r_d$, $r$'nin derecesi $d$ olan parçası olsun. $f - r \in I$'nın derecesi $d$ olan parçası $f - r_d$'dir ve $I$ homojen olduğundan $I$'nın içindedir. $r_d$'nin terimleri $r$'nin terimleridir. @prop:grob-unique-remainder gereğince $r = r_d$ olur. Demek ki derecesi $d$ olan standart tek terimliler $P/I$'nın derecesi $d$ olan parçasını gerer ve 1. madde gereğince bağımsızdır. Sayıları $H_{P/I}(d)$'dir. $\operatorname{in}(I)$ tek terimli idealinin dışındaki tek terimliler $P/\operatorname{in}(I)$'nın bir tabanını verir (A4, @prop:noeth-standard-basis). Demek ki $d$ derecesindeki sayıları aynı zamanda $H_{P/\operatorname{in}(I)}(d)$'dir.
+:::
+
+::: lean prop:grob-macaulay
 :::
 
 Sıralamanın dereceli olması gerekmez: 2. maddede lex'e izin vardır. @fig:grob-staircase içindeki merdiven için 1. madde $\dim_k P/I = 8$ verir. Bölüm 9'da 2. maddeyi, bir derecedeki terimlerin karşılaştırılması verdi (@sec:hsam-hilbert). $I$ içindeki bütün baş tek terimlileri bilmemiz gerekiyordu. Şimdi onları bir Gröbner tabanı bulur.

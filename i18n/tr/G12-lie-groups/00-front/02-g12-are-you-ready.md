@@ -1,14 +1,14 @@
 ---
 title: "Hazır mısınız?"
 source: content/G12-lie-groups/00-front/02-g12-are-you-ready.md
-source_hash: "3a9f96b3"
+source_hash: "810daee0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu test, bu kitabın G4 Manifoldlar, G5 Cebirsel Topoloji, A9 Lie Cebirleri, N6 Ölçü ve N7 Fonksiyonel Analiz kitaplarından kullandığı becerileri denetler. 16 sorusu vardır. Soruları kalemle ve bilgisayar kullanmadan çözün. Çoğu kişi için yaklaşık 70 dakika gerekir. Cevaplar kitabın sonunda, @sec:g12-answers kısmındadır ve her cevap, o beceriyi öğreten kısmın adını verir.
 
-13 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1'den başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1 ve 2 Bölüm 1 için, soru 3 Bölüm 2 için gerekir. Soru 4 ve 8 Bölüm 3 için, soru 5, 6 ve 7 Bölüm 4 için gerekir. Soru 13 ve 14 Bölüm 5 için, soru 9 Bölüm 6 için, soru 15 ve 16 Bölüm 7 için gerekir. Soru 10 ve 11 Bölüm 8 için, soru 12 Bölüm 9 için gerekir.
+13 ya da daha fazla soruyu doğru yaptıysanız Bölüm 1'den başlayın. Bir soruyu yapamadıysanız, bu kitabın o soruya ihtiyaç duyan bölümüne gelmeden önce cevabın adını verdiği kısmı okuyun. Soru 1, 2 ve 5 ile soru 9'daki Killing formu Bölüm 1 için, soru 3 Bölüm 2 için gerekir. Soru 4 ve 8 Bölüm 3 için, soru 6 ve 7 ile soru 5'teki yüzeyler Bölüm 4 için gerekir. Soru 13 ve 14 Bölüm 5 için, soru 9'daki tensör çarpımı Bölüm 6 için, soru 15 ve 16 Bölüm 7 için gerekir. Soru 10 ve 11 Bölüm 8 için, soru 12 Bölüm 9 için gerekir.
 
 ## Manifoldlar ve Lie grupları
 

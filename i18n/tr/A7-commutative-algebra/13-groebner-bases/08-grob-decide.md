@@ -1,7 +1,7 @@
 ---
 title: "Gröbner tabanları neye karar verir"
 source: content/A7-commutative-algebra/13-groebner-bases/08-grob-decide.md
-source_hash: "71984f99"
+source_hash: "e43fe383"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $I = (f_1, \dots, f_s)$, $P$'nin bir ideali, $f \in P$ ve $t$ yeni bir değişke
 
 ::: proof
 Rabinowitsch hilesi (@lem:nlst-rabinowitsch) gereğince ancak ve ancak $1$, $P[t]$'nin $(f_1, \dots, f_s, 1 - tf)$ idealinin içinde ise $f \in \operatorname{rad}(I)$'dır. Bir ideal ancak ve ancak indirgenmiş Gröbner tabanı $\{1\}$ ise bütün halkadır.
+:::
+
+::: lean prop:grob-radical-membership
 :::
 
 Önerme her cisim üzerinde geçerlidir. $f$'nin, $f_1, \dots, f_s$'nin $\overline{k}$ üzerindeki bütün ortak sıfırlarında sıfır olup olmadığına karar verir.
@@ -38,6 +41,9 @@ $I = (f_1, \dots, f_s)$ ve $J = (h_1, \dots, h_m)$, $P$'nin idealleri ve $t$ yen
 $f \in I \cap J$ olsun. O zaman $tf$ ve $(1 - t)f$, $U$'nun içindedir, dolayısıyla bunların toplamı olan $f$ de öyledir.
 
 Tersine, $f \in U \cap P$ olsun; o hâlde $a_i, b_j \in P[t]$ olmak üzere $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$'dir. $f$, $t$ içermediğinden $t$ yerine herhangi bir değer koyabiliriz. $t = 1$ için $f = \sum_i a_i(1) f_i \in I$, $t = 0$ için $f = \sum_j b_j(0) h_j \in J$ elde ederiz.
+:::
+
+::: lean prop:grob-intersection
 :::
 
 Demek ki, en büyük değişken $t$ olmak üzere $U$'nun lex'te bir Gröbner tabanı, @thm:grob-elimination gereğince $I \cap J$'nin bir Gröbner tabanını verir. $k[x, y]$ içinde $I = (x)$ ve $J = (x^2, y)$ için $U = (tx, (1 - t)x^2, (1 - t)y)$'nin, $t > x > y$ ile lex'teki indirgenmiş tabanı şudur:

@@ -1,7 +1,7 @@
 ---
 title: Normal vektör ve teğet düzlem
 source: content/N2-multivariable-calculus/14-surfaces/02-surf-normal.md
-source_hash: "615e6f7e"
+source_hash: "724d75c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,11 +28,17 @@ Bir parametrizasyonda bazı noktalarda $\mathbf{N} = \mathbf{0}$ olabilir ve par
 $\mathbf{r}$, parametre tanım kümesi $D$ olan parametrize bir yüzey olsun. $\mathbf{r}$, $D$'nin içinde birebir ise ve $D$'nin içindeki her $(u, v)$ için $\mathbf{N}(u, v) \ne \mathbf{0}$ ise $\mathbf{r}$'ye bir **regüler yüzey yaması** (regular surface patch) denir.
 :::
 
+::: lean def:regular-surface-patch
+:::
+
 $D$'nin sınırının içeriği sıfırdır, bu yüzden sonraki kısımlardaki integralleri değiştirmez. Bozuk noktalara orada izin vermemizin nedeni budur.
 
 ::: definition def:surf-tangent-plane (Yamanın teğet düzlemi)
 $\mathbf{r}$ bir regüler yüzey yaması olsun, $(u_0, v_0)$ de $D$'nin bir iç noktası olsun. $\mathbf{p} = \mathbf{r}(u_0, v_0)$ ve $\mathbf{N} = \mathbf{N}(u_0, v_0)$ alalım. $\mathbf{p}$ noktasındaki [yamanın teğet düzlemi]{.idx}, $\mathbf{p}$ noktasından geçen ve $\mathbf{r}_u(u_0, v_0)$ ile $\mathbf{r}_v(u_0, v_0)$ tarafından gerilen düzlemdir. Denklemi şudur:
 $$ \mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0 . $$
+:::
+
+::: lean def:surf-tangent-plane
 :::
 
 İki tanım aynı düzlemi verir. $\mathbf{r}_u$ ve $\mathbf{r}_v$ vektörlerinin ikisi de $\mathbf{N}$'ye ortogonaldir, bu yüzden $\mathbf{p} + s\mathbf{r}_u + t\mathbf{r}_v$ noktaları denklemi sağlar. Tersine, $\mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0$ düzlemi iki boyutludur ve $\mathbf{r}_u$ ile $\mathbf{r}_v$ tarafından gerilen düzlemi içerir. $\mathbf{N} \ne \mathbf{0}$ olduğundan bu düzlem de iki boyutludur.

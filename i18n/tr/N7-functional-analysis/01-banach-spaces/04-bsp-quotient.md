@@ -1,7 +1,7 @@
 ---
 title: Bölüm uzayları ve tümleyenler
 source: content/N7-functional-analysis/01-banach-spaces/04-bsp-quotient.md
-source_hash: "4951ee30"
+source_hash: "d5a0b913"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \lVert [x] \rVert = \inf_{m \in M} \lVert x - m \rVert , $$
 yani $x$'in $M$'ye uzaklığı. Bölüm dönüşümü $\pi \colon X \to X/M$, $\pi x = [x]$ olarak tanımlanır.
 :::
 
+::: lean def:bsp-quotient-norm
+:::
+
 İnfimum, $x$'in kendi sınıfı içinden seçimine bağlı değildir, çünkü $x + M = x' + M$ ise farkların kümesi aynıdır. Bu bir normdur. $\lambda \ne 0$ için $\lVert \lambda x - m \rVert = |\lambda| \, \lVert x - m/\lambda \rVert$ olur ve $m/\lambda$, $m$ ile birlikte $M$'nin tamamını dolaşır. Üçgen eşitsizliği için $\lVert x + y - (m + m') \rVert \le \lVert x - m \rVert + \lVert y - m' \rVert$ yazılır; önce $m$ üzerinden, sonra $m'$ üzerinden infimumu alın. $\lVert [x] \rVert = 0$ ise $x$, $M$'nin noktalarının limitidir. $M$ kapalı olduğundan $x \in M$ olur ve $[x] = 0$ çıkar. $M$'nin kapalı olmasını gerektiren adım budur. $m = 0$ almak $\lVert \pi x \rVert \le \lVert x \rVert$ verir, yani $\pi$ sınırlıdır ve $\lVert \pi \rVert \le 1$'dir.
 
 ::: theorem thm:bsp-quotient-banach (Banach uzaylarının bölüm uzayları)
 $X$ bir Banach uzayı ve $M$ kapalı bir alt uzayı olsun. O zaman bölüm normuyla $X/M$ bir Banach uzayıdır.
+:::
+
+::: lean thm:bsp-quotient-banach
 :::
 
 İspat @thm:nsp-absolute-series testini kullanır. $X/M$ içinde $\sum \lVert \xi_k \rVert$ yakınsak olsun. İnfimumun tanımı gereğince her $\xi_k$ sınıfının $\lVert x_k \rVert < \lVert \xi_k \rVert + 2^{-k}$ olan bir $x_k$ elemanı vardır. O zaman $\sum x_k$ serisi $X$ içinde mutlak yakınsaktır, dolayısıyla bir $x$ toplamı vardır. $\pi$ doğrusal ve sınırlı olduğundan $\sum \xi_k = \pi x$ olur. Ayrıntılar için @exr:bsp-quotient-proof alıştırmasına bakın.
@@ -68,6 +74,9 @@ Doğrusal cebirde her $M$ alt uzayının, $M \cap N = \{0\}$ ve $M + N = X$ olan
 $X$ Banach uzayının kapalı bir $M$ alt uzayı, $M \cap N = \{0\}$ ve $M + N = X$ olan kapalı bir $N$ alt uzayı varsa **tümlenmiş** (complemented) alt uzaydır.
 :::
 
+::: lean def:bsp-complemented
+:::
+
 $P^2 = P$ olan sınırlı doğrusal $P \colon X \to X$ dönüşümü sınırlı bir [[projection-operator|izdüşümdür]]. Görüntü kümesi $M$ ise $M$ tümlenmiştir. Gerçekten, $P$'nin çekirdeği olan $N$ kapalıdır, $x = Px + (x - Px)$ ve $x - Px \in N$ olur, $x \in M \cap N$ ise $x = Px = 0$ çıkar. Kısım 5.6, bunun karşıtını kapalı grafik teoremiyle ispatlar.
 
 $P f = f - f(0)$ dönüşümü, $C[0, 1]$ uzayından @ex:bsp-quotient-c01 örneğindeki $M$ alt uzayı üzerine sınırlı bir izdüşümdür ve çekirdeği sabitlerdir. Aynı biçimde $\mathbf{1} = (1, 1, \ldots)$ olmak üzere $P x = x - (\lim x_n) \mathbf{1}$ dönüşümü $c$ uzayını $c_0$ üzerine izdüşürür. Her iki durumda da $X/M$ uzayının boyutu $1$'dir ve genel örüntü budur.
@@ -78,6 +87,9 @@ $M$, $X$ Banach uzayının kapalı bir alt uzayı olsun ve $X/M$ uzayının boyu
 
 ::: proof
 $X/M$ uzayının bir $\xi_1, \dots, \xi_n$ tabanını ve $\pi x_k = \xi_k$ olan $x_k \in X$ noktalarını alın. Her $\xi \in X/M$ elemanını $\xi = \sum_k c_k(\xi) \xi_k$ olarak yazın. $c_k$ koordinat dönüşümleri sonlu boyutlu bir uzayda doğrusaldır, dolayısıyla sınırlıdır (@cor:nsp-finite-dim). Böylece $Q x = \sum_k c_k(\pi x) \, x_k$ sınırlı doğrusal bir dönüşümdür ve $\pi Q x = \pi x$ sağlar. $P = I - Q$ olsun. O zaman $\pi P x = 0$ olur, yani $P x \in M$'dir. $m \in M$ için $\pi m = 0$ olduğundan $Q m = 0$ ve $P m = m$ çıkar. Demek ki $P$, görüntü kümesi $M$ olan sınırlı bir izdüşümdür.
+:::
+
+::: lean prop:bsp-finite-codim
 :::
 
 ::: example ex:bsp-codim-two (İki uçta sıfır olan fonksiyonlar)

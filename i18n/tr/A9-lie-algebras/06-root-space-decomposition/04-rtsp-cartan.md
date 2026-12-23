@@ -1,7 +1,7 @@
 ---
 title: "Cartan alt cebirleri"
 source: content/A9-lie-algebras/06-root-space-decomposition/04-rtsp-cartan.md
-source_hash: "7650f1ea"
+source_hash: "fcd9046f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $[C, C] \subseteq C$ olduğundan 3. adım $[C, C] = 0$ verir.
 Demek ki her $x \in C$ için $x = x_s$'dir ve 2. adıma göre $x_s \in H$'dir.
 :::
 
+::: lean thm:rtsp-centralizer
+:::
+
 ::: corollary cor:rtsp-form-on-h ($H$ üzerindeki form)
 $H$, $L$'nin maksimal bir toral alt cebiri olsun. $\kappa$'nın $H$'ye kısıtlaması dejenere değildir. Demek ki her $\lambda \in H^*$ için tam olarak bir $t_\lambda \in H$ vardır, öyle ki
 $$ \lambda(h) = \kappa(t_\lambda, h) \qquad \text{şunların her biri için: } h \in H, $$ {#eq:rtsp-t-lambda}
@@ -44,6 +47,9 @@ ve $\lambda \mapsto t_\lambda$, vektör uzaylarının bir $H^* \to H$ izomorfizm
 
 ::: proof
 @thm:rtsp-centralizer gereğince $H = L_0$'dır ve $\kappa$, $L_0$ üzerinde dejenere değildir (@prop:rtsp-orthogonality). Demek ki $H \to H^*$, $t \mapsto \kappa(t, \,\cdot\,)$ doğrusal dönüşümü birebirdir. İki uzayın boyutu aynıdır, dolayısıyla bu dönüşüm bir izomorfizmadır. Tersi $\lambda \mapsto t_\lambda$'dır.
+:::
+
+::: lean cor:rtsp-form-on-h
 :::
 
 ::: example ex:rtsp-t-sl3 ($\mathfrak{sl}_3$'teki $t_\lambda$ elemanları)
@@ -58,6 +64,9 @@ $K$'yi içeren bir alt cebirdir ve $K$ onun bir idealidir.
 
 ::: definition def:rtsp-cartan (Cartan alt cebirleri)
 $L$, $\mathbb{C}$ üzerinde sonlu boyutlu bir Lie cebiri olsun. $L$'nin, $N_L(K) = K$ olan [[nilpotent-lie-algebra|nilpotent]] bir $K$ alt cebirine $L$'nin bir **Cartan alt cebiri** (Cartan subalgebra) denir.
+:::
+
+::: lean def:rtsp-cartan
 :::
 
 ::: proposition prop:rtsp-toral-cartan (Maksimal toral alt cebirler Cartan alt cebirleridir) {lean="none: needs toral subalgebras, which Mathlib does not have"}

@@ -2,7 +2,7 @@
 title: "Düzenli yerel halkalar tamlık bölgesidir"
 label: sec:rlr-domain
 source: content/A7-commutative-algebra/11-regular-local-rings/04-rlr-domain.md
-source_hash: "aa743f38"
+source_hash: "8993129a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $i \le s$ olsun. $J$ kesişimini içeren bir asal, $\mathfrak{m}^2$'yi ya da $j 
 $x = y + z$ koyun. $z \in \mathfrak{m}^2$ olduğundan $x \notin \mathfrak{m}^2$ olur. $i \le s$ için $y \in \mathfrak{p}_i$ ve $z \notin \mathfrak{p}_i$'dir. $i > s$ için $z \in \mathfrak{p}_i$ ve $y \notin \mathfrak{p}_i$'dir. İki durumda da $x \notin \mathfrak{p}_i$ olur.
 :::
 
+::: lean lem:rlr-avoid
+:::
+
 ## Teorem
 
 ::: theorem thm:rlr-domain (Düzenli yerel halkalar tamlık bölgesidir)
@@ -41,6 +44,9 @@ $d \ge 1$ olsun. O zaman $\operatorname{edim} A = d \ne 0$'dır, dolayısıyla $
 $B = A/(x)$ koyun. $\dim A/\mathfrak{p} = d$ olan bir $\mathfrak{p}$ asalı minimaldir, dolayısıyla $x$'i içermez ve @prop:hsam-hypersurface gereğince $\dim B = d - 1$ olur. @lem:rlr-cut gereğince $\operatorname{edim} B = d - 1$ de olur. Demek ki $B$ düzenlidir ve tümevarımla bir tamlık bölgesidir. O hâlde $(x)$, $A$'nın bir asal idealidir.
 
 $(x)$ asalı, $A$'nın bir $\mathfrak{p}$ minimal asalını içerir ve $x \notin \mathfrak{p}$'dir. $a \in \mathfrak{p}$ olsun. O zaman bir $b \in A$ için $a = xb$ olur. $\mathfrak{p}$ asal ve $x \notin \mathfrak{p}$ olduğundan $b \in \mathfrak{p}$'dir. Demek ki $\mathfrak{p} = x\mathfrak{p} \subseteq \mathfrak{m}\mathfrak{p}$ ve Nakayama lemması (A6, @thm:jrad-nakayama) gereğince $\mathfrak{p} = 0$ olur. $0$ bir asal ideal olduğundan $A$ bir tamlık bölgesidir.
+:::
+
+::: lean thm:rlr-domain
 :::
 
 Karşıtı yanlıştır: sivri noktanın orijindeki yerel halkası bir tamlık bölgesidir ve düzenli değildir. Teoremin geometri için bir anlamı vardır. Bir varyetenin iki bileşeni bir noktadan geçiyorsa bu noktadaki yerel halkanın iki minimal asalı vardır, dolayısıyla halka düzenli değildir.

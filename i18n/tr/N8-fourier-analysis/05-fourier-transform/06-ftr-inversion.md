@@ -1,7 +1,7 @@
 ---
 title: "Ters çevirme formülü"
 source: content/N8-fourier-analysis/05-fourier-transform/06-ftr-inversion.md
-source_hash: "7f11a3da"
+source_hash: "f52fd5f9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:ftr-inverse (Ters dönüşüm)
 $g \in L^1(\mathbb{R}^n)$ olsun. Ters dönüşümü şu fonksiyondur:
 $$ \check g(x) = \int_{\mathbb{R}^n} g(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi , \qquad x \in \mathbb{R}^n . $$
+:::
+
+::: lean def:ftr-inverse
 :::
 
 Demek ki $\check g(x) = \hat g(-x)$'tir ve $\hat g$ için ispatlanan her şey $\check g$ için de geçerlidir.
@@ -24,6 +27,9 @@ $$ \int_{\mathbb{R}^n} \hat f(y) \, g(y) \, dy = \int_{\mathbb{R}^n} f(x) \, \ha
 $\hat f$ ve $\hat g$ sınırlı olduğundan iki integral de yakınsar. $f(x) g(y) e^{-2\pi i x \cdot y}$ fonksiyonu $\mathbb{R}^n \times \mathbb{R}^n$ üzerinde integrallenebilirdir ve modülünün integrali $\lVert f \rVert_1 \lVert g \rVert_1$'e eşittir. @thm:fub-fubini gereğince, önce $x$'e göre integral almak sol tarafı, önce $y$'ye göre integral almak sağ tarafı verir.
 :::
 
+::: lean thm:ftr-multiplication
+:::
+
 Bu özdeşliğe **çarpma formülü** (multiplication formula) denir. Bölüm 6 onu $\mathcal{S}(\mathbb{R}^n)$ üzerinde Plancherel teoremini ispatlamak için kullanır. Bölüm 8 onu, bir $T$ ılımlı distribüsyonunun dönüşümünü $\hat T(\varphi) = T(\hat \varphi)$ ile tanımlamak için kullanır.
 
 Ters çevirme, evrişimin eksik olan biriminin (Kısım 5.3) yerine geçecek bir şey gerektirir. Çember üzerinde Bölüm 2 iyi çekirdekleri, yani ortalaması $1$ olan ve kütlesi $0$'da toplanan pozitif fonksiyonları kullandı (@def:fejr-good-kernel). $\mathbb{R}^n$ üzerinde bu işi Gauss fonksiyonları görür. $\delta > 0$ için şöyle tanımlayalım:
@@ -35,6 +41,9 @@ Bunlar, çember yerine $\mathbb{R}^n$ ve $n \to \infty$ yerine $\delta \to 0$ il
 ::: theorem thm:ftr-inversion (Fourier ters çevirme teoremi)
 1. $f \in \mathcal{S}(\mathbb{R}^n)$ olsun. O zaman her $x$ için $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ olur. Fourier dönüşümü, $\mathcal{S}(\mathbb{R}^n)$'den kendi üzerine birebir örten bir dönüşümdür, tersi $g \mapsto \check g$'dir ve iki dönüşüm de süreklidir.
 2. $f \in L^1(\mathbb{R}^n)$ ve $\hat f \in L^1(\mathbb{R}^n)$ olsun. O zaman hemen her $x$ için ve $f$'nin sürekli olduğu her $x$ noktasında $f(x) = \int_{\mathbb{R}^n} \hat f(\xi) \, e^{2\pi i x \cdot \xi} \, d\xi$ olur.
+:::
+
+::: lean thm:ftr-inversion
 :::
 
 $f = (\hat f)^\vee$ formülüne **Fourier ters çevirme formülü** (Fourier inversion formula) denir. Formül, $f$'nin $e^{2\pi i x \cdot \xi}$ dalgalarının $\hat f(\xi)$ genlikleriyle üst üste gelmesi olduğunu söyler.

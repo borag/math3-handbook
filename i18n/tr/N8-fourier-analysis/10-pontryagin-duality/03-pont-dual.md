@@ -1,7 +1,7 @@
 ---
 title: "Dual grup"
 source: content/N8-fourier-analysis/10-pontryagin-duality/03-pont-dual.md
-source_hash: "686a63fc"
+source_hash: "b46868c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Bir $G$ LCA grubunun bir karakteri, sürekli bir $\chi \colon G \to \mathbb{T}$ homomorfizmasıdır. Karmaşık değerli bir fonksiyon olarak süreklidir ve @eq:pont-wave denklemini sağlar.
 :::
 
+::: lean def:pont-character
+:::
+
 Sonlu bir grup üzerinde her homomorfizma süreklidir ve bunlar A5'teki ve @def:fagr-character tanımındaki karakterlerdir. $\mathbb{R}$ grubunun $\mathbb{T}$'ye sürekli olmayan homomorfizmaları da vardır (@exr:pont-dual-examples).
 
 İki karakterin $(\chi \psi)(x) = \chi(x) \psi(x)$ çarpımı bir karakterdir. $1$ sabit fonksiyonu etkisiz elemandır ve $\chi$'nin tersi $\overline{\chi}$'dir. Demek ki karakterler değişmeli bir grup oluşturur ve bu gruba bir topoloji veririz. Kompakt bir $K \subseteq G$ kümesi ve $\varepsilon > 0$ için şöyle olsun:
@@ -19,6 +22,9 @@ $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ şu noktalar
 
 ::: definition def:pont-dual (Dual grup)
 Bir $G$ LCA grubunun $\hat G$ **Pontryagin duali** (Pontryagin dual), $G$'nin karakterlerinin [[compact-open-topology|kompakt-açık topolojiyle]] (@def:fsp-compact-open) birlikte oluşturduğu gruptur.
+:::
+
+::: lean def:pont-dual
 :::
 
 @thm:fsp-compact-open-metric gereğince bu, kompakt kümeler üzerinde düzgün yakınsaklığın topolojisidir. $|\chi \psi - \chi| = |\psi - 1|$ olduğundan $\chi \, W(K, \varepsilon)$ kümeleri $\chi$'nin bir komşuluk tabanını oluşturur. Grup işlemleri süreklidir, çünkü $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ ve $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$'dür. Demek ki $\hat G$ bir topolojik gruptur ve @prop:fsp-hausdorff gereğince Hausdorff'tur.

@@ -1,7 +1,7 @@
 ---
 title: "Özelleşme"
 source: content/G13-schemes/06-separated-and-proper/04-vlc-specialization.md
-source_hash: "fd5f62f3"
+source_hash: "9f6b4400"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\operatorname{Spec} A$'da $\mathfrak{q}$ asalı, ancak ve ancak $\mathfrak{p} \
 
 Her kapalı küme özelleşme altında kararlıdır. Karşıtı yanlıştır. $\mathbb{A}^1_k$'nin bütün kapalı noktalarının kümesi özelleşme altında kararlıdır ve kapalı değildir. Bu küme, bütün $x$ kapalı noktaları üzerinden $\operatorname{Spec}\kappa(x)$ şemalarının ayrık birleşiminin görüntüsüdür. Bu birleşim kuazi kompakt değildir ve sıradaki teorem nedenin bu olduğunu gösterir.
 
-::: theorem thm:vlc-closed-image (Görüntüler ve özelleşme)
+::: theorem thm:vlc-closed-image (Görüntüler ve özelleşme) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ kuazi kompakt bir morfizma olsun.
 
 1. $\overline{f(X)}$'in her noktası, $f(X)$'in bir noktasının özelleşmesidir.
@@ -37,7 +37,7 @@ $I$, $A \to B$'nin çekirdeği olsun. $a \in A$, $f(X)$ üzerinde sıfır oluyor
 
 Kapalı bir alt küme üzerindeki indirgenmiş yapıyla teorem kapalı dönüşümleri betimler.
 
-::: corollary cor:vlc-closed-map (Kapalı dönüşümler özelleşmeleri kaldırır)
+::: corollary cor:vlc-closed-map (Kapalı dönüşümler özelleşmeleri kaldırır) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ kuazi kompakt bir morfizma olsun. Aşağıdakiler denktir.
 
 1. $X$'in her $Z$ kapalı alt kümesi için $f(Z)$ kapalıdır.
@@ -56,7 +56,7 @@ $R$, kesirler cismi $K$ olan bir [[valuation-ring|değerleme halkası]] olsun. B
 Solda: jenerik noktası $\eta$ olan bir $Z$ kapalı kümesi ve üzerindeki bir $x$ noktası. Sağda: $x$'in $Z$ üzerindeki $A$ yerel halkası $\kappa(\eta)$ cisminin, bu cisim de $K$'nin içindedir. $R$ değerleme halkası $A$ ile $K$ arasındadır. Maksimal idealinin $A$ ile kesişimi $A$'nın maksimal idealidir.
 :::
 
-::: proposition prop:vlc-valuation (Özelleşmeler ve değerleme halkaları)
+::: proposition prop:vlc-valuation (Özelleşmeler ve değerleme halkaları) {lean="none: the proof is long and is left to a later pass"}
 $X$ bir şema, $\eta \in X$ ve $x$, $\eta$'nın bir özelleşmesi olsun. $\sigma : \kappa(\eta) \to K$, bir $K$ cismine bir homomorfizma olsun. O zaman $K$'nin bir $R$ değerleme halkası ve şu koşulları sağlayan bir $h : \operatorname{Spec} R \to X$ morfizması vardır:
 
 1. $\operatorname{Spec} K \to \operatorname{Spec} R \to X$ bileşkesi, $(\eta, \sigma)$ ikilisinin morfizmasıdır;

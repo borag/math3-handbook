@@ -1,7 +1,7 @@
 ---
 title: "Kuazi doğrusal denklemler"
 source: content/N9-partial-differential-equations/02-transport-characteristics/03-pfo-quasilinear.md
-source_hash: "e4633d2a"
+source_hash: "dd0e1ad2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ x' = a(x, z) , \qquad z' = c(x, z) $$ {#eq:pfo-system}
 burada $(x(s), z(s)) \in W$'dir.
 :::
 
+::: lean def:pfo-characteristic-system
+:::
+
 ::: lemma lem:pfo-graph (Çözümler karakteristiklerden oluşur)
 $u$, bir $N \subseteq \mathbb{R}^n$ açık kümesi üzerinde @eq:pfo-quasilinear denkleminin bir $C^1$ çözümü ve $x(s)$, $N$'de $x' = a(x, u(x))$'in bir çözümü olsun. O zaman $(x(s), u(x(s)))$ karakteristik sistemi çözer.
 :::
 
 ::: proof
 $z(s) = u(x(s))$ olsun. O zaman $x' = a(x, z)$ ve $z' = \sum_i u_{x_i}(x) \, a_i(x, u(x)) = c(x, u(x)) = c(x, z)$ olur.
+:::
+
+::: lean lem:pfo-graph
 :::
 
 Geometrik olarak, $\mathbb{R}^{n+1}$'deki $(a, c)$ vektörü, $u$'nun grafiğine her noktasında teğettir. Grafik, sistemin çözümlerinden dokunmuş bir yüzeydir. Onu kurmak için, @fig:pfo-characteristics-3d içindeki resimde olduğu gibi, bilinen noktalardan oluşan bir eğri alın ve sistemin onu taşımasını sağlayın.
@@ -42,6 +48,9 @@ $n = 2$ için bu, tek bir $y$ parametresi olan bir eğridir.
 @eq:pfo-quasilinear için $(\gamma, g)$ verilerine $y_0 \in V$'de **karakteristik olmayan** (noncharacteristic) veriler denmesinin koşulu, sütunları aşağıdakiler olan $n \times n$ matrisin
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; a\big( \gamma(y_0), g(y_0) \big) $$
 tersinir olmasıdır.
+:::
+
+::: lean def:pfo-noncharacteristic
 :::
 
 Demek ki ilk $n - 1$ sütun yüzeyin teğet uzayını gerer ve $a$ yönü bu uzayın dışını gösterir. $g(y_0)$ değeri koşulun bir parçasıdır, çünkü $a$ ona bağlıdır. Birinci mertebeden doğrusal bir denklem için, @def:pcl-characteristic-surface anlamında karakteristik olan bir yüzey, teğet uzaylarının hepsi $a$'yı içeren bir yüzeydir.

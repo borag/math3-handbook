@@ -1,7 +1,7 @@
 ---
 title: "Düzlemin bir noktasının patlatılması"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "e262ce51"
+source_hash: "ac3c1908"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{A}^2$'nin orijininden geçen ve $(u, v)$ noktasını içeren doğru iç
 Burada nokta $\mathbb{A}^2$'nin $0$ orijinidir; bu **noktanın patlatılması** (blow-up of a point),
 $$ B = \{ ((x, y), [u : v]) \in \mathbb{A}^2 \times \mathbb{P}^1 : xv = yu \} $$ {#eq:blw-plane}
 kümesi ile $\sigma : B \to \mathbb{A}^2$, $((x, y), [u : v]) \mapsto (x, y)$ morfizmasıdır. $E = \sigma^{-1}(0) = \{ 0 \} \times \mathbb{P}^1$ kümesine patlatmanın **istisnai eğri**si (exceptional curve) denir.
+:::
+
+::: lean def:blw-plane
 :::
 
 @prop:mrat-product gereğince $B$, $\mathbb{A}^2 \times \mathbb{P}^1$ içinde kapalıdır. $u \ne 0$ ve $v \ne 0$ açık kümeleri onu örter. Birincisinde $u = 1$ alabiliriz. O zaman $y = xv$'dir ve $x$ ile $v = y/x$ serbesttir. $y_1 = v$ yazarız. İkincisinde $v = 1$ ve $x = yu$'dur ve $x_1 = u$ yazarız. Demek ki $B$, $\mathbb{A}^2$'ye izomorf olan iki açık kümenin birleşimidir (@fig:blw-charts). Orada $\sigma$ şudur:
@@ -32,6 +35,9 @@ Düzlem ve patlatmasının iki haritası. $E$ eğrisi birinci haritadaki düşey
 
 ::: proof
 İki harita $\mathbb{A}^2$'ye izomorftur, dolayısıyla $B$ pürüzsüzdür ve boyutu $2$'dir. Bunlar ortak noktaları olan indirgenemez açık kümelerdir, dolayısıyla birleşimleri $B$ indirgenemezdir. $(x, y) \ne 0$ ise $xv = yu$ olan biricik $[u : v]$, $[x : y]$'dir. $\sigma$'nın $\mathbb{A}^2 \setminus \{ 0 \}$ üzerindeki tersi $q \mapsto (q, [x(q) : y(q)])$ morfizmasıdır. $\sigma(E) = \{ 0 \}$ olduğundan bu, 2. maddeyi verir. İndirgenemez $B$ uzayının boş olmayan açık bir alt kümesi onun içinde yoğundur ve $B$ kapalıdır.
+:::
+
+::: lean prop:blw-plane
 :::
 
 $\mathbb{R}$ üzerinde $B$'yi çizebiliriz. Bir doğruyu yatay bir düzlemin orijini etrafında döndürün ve aynı zamanda yükseltin. Doğrular burulmuş bir yüzeyi tarar (@fig:blw-surface). Yarım dönüşten sonra doğru yine aynıdır, dolayısıyla resmin üst kenarı ile alt kenarı yapıştırılmalıdır. $E$ yakınında bir Möbius şeridi elde ederiz.

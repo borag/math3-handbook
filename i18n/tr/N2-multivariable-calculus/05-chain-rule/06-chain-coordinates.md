@@ -1,7 +1,7 @@
 ---
 title: Kutupsal, silindirik ve küresel koordinatlar
 source: content/N2-multivariable-calculus/05-chain-rule/06-chain-coordinates.md
-source_hash: "7dea4713"
+source_hash: "32ef2620"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir radar ekranı bir uçağın konumunu $x$ ve $y$ ile değil, $r$ uzaklığı 
 Kutupsal dönüşüm, şöyle tanımlanan $\mathbf{P} \colon (0, \infty) \times \mathbb{R} \to \mathbb{R}^2$ dönüşümüdür:
 $$ \mathbf{P}(r, \theta) = (r \cos\theta, \ r \sin\theta) . $$
 $(x, y) = \mathbf{P}(r, \theta)$ olacak biçimdeki $r$ ve $\theta$ sayılarına $(x, y)$ noktasının **kutupsal koordinatlar**ı (polar coordinates) denir.
+:::
+
+::: lean def:polar-map
 :::
 
 Orijinden farklı her noktanın kutupsal koordinatları $r = \sqrt{x^2 + y^2}$ ve $2\pi$'nin bir katı farkıyla tek olan bir $\theta$ açısıdır. $(0, \infty) \times (-\pi, \pi)$ şeridi üzerinde $\mathbf{P}$ dönüşümü birebirdir ve $\{(x, 0) : x \le 0\}$ yarı doğrusu çıkarılmış düzlemin üzerine örtendir. Jacobi matrisi ve determinantı şunlardır:
@@ -48,6 +51,9 @@ Dünya üzerindeki bir nokta enlemi ve boylamıyla verilir. Matematikte açıyı
 Küresel dönüşüm, şöyle tanımlanan $\mathbf{S} \colon (0, \infty) \times (0, \pi) \times \mathbb{R} \to \mathbb{R}^3$ dönüşümüdür:
 $$ \mathbf{S}(\rho, \varphi, \theta) = (\rho \sin\varphi \cos\theta, \ \rho \sin\varphi \sin\theta, \ \rho \cos\varphi) . $$
 $(\rho, \varphi, \theta)$ sayılarına $\mathbf{S}(\rho, \varphi, \theta)$ noktasının **küresel koordinatlar**ı (spherical coordinates) denir: $\rho$ noktanın orijine uzaklığı, $\varphi$ ise noktanın pozitif $z$ ekseniyle yaptığı açıdır. $\theta$ açısı, noktanın $(x, y)$ düzlemindeki gölgesinin kutupsal açısıdır.
+:::
+
+::: lean def:spherical-map
 :::
 
 @fig:chain-spherical-coordinates içindeki resim üç koordinatı gösteriyor. Fizik kitapları $\varphi$ ve $\theta$ adlarının yerini çoğu zaman değiştirir, bu yüzden her kitabın kullandığı gösterimi kontrol edin. $\mathbf{S}$'nin Jacobi matrisi şudur:

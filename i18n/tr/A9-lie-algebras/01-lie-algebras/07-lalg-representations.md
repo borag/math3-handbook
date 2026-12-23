@@ -1,7 +1,7 @@
 ---
 title: "Temsiller ve modüller"
 source: content/A9-lie-algebras/01-lie-algebras/07-lalg-representations.md
-source_hash: "ad3ad1c4"
+source_hash: "aa76d78a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lalg-representation (Temsil)
 Bir $V$ vektör uzayı ve bir $L$ Lie cebiri için, Lie cebirlerinin bir $\rho : L \to \mathfrak{gl}(V)$ homomorfizmasına $L$ **Lie cebirinin temsili** (representation of a Lie algebra) denir; temsil $V$ üzerindedir.
+:::
+
+::: lean def:lalg-representation
 :::
 
 Demek ki bütün $x, y \in L$ için $\rho([x, y]) = \rho(x)\rho(y) - \rho(y)\rho(x)$'tir. $\mathfrak{sl}_n$, $\mathfrak{so}_n$ ya da $\mathfrak{sp}_{2n}$'nin $\mathfrak{gl}_n$ ya da $\mathfrak{gl}_{2n}$ içine içermesi bir temsildir; buna doğal temsil denir. $\mathfrak{gl}(V)$'nin birim dönüşümü de $V$ üzerinde böyledir. Sıfır dönüşümü aşikâr temsildir.
@@ -22,6 +25,9 @@ Her $L$ Lie cebiri için $\operatorname{ad} : L \to \mathfrak{gl}(L)$, $x \mapst
 Dönüşüm doğrusaldır. Jacobi özdeşliğinin @eq:lalg-jacobi-leibniz biçimi $[x, [y, z]] = [[x, y], z] + [y, [x, z]]$ verir; bu, yeniden düzenlenince şu olur:
 $$ (\operatorname{ad}[x, y])(z) = [x, [y, z]] - [y, [x, z]] = (\operatorname{ad} x \operatorname{ad} y - \operatorname{ad} y \operatorname{ad} x)(z) . $$
 Demek ki $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$'dir ve çekirdek, tanım gereğince $Z(L)$'dir.
+:::
+
+::: lean prop:lalg-adjoint
 :::
 
 ::: example ex:lalg-adjoint-sl2 ($\mathfrak{sl}_2$'nin adjoint temsili)
@@ -42,10 +48,16 @@ $Z(L) = 0$ olduğunda adjoint temsil birebirdir, dolayısıyla $L$ matrislerden 
 Bir $V$ vektör uzayına, bütün $x, y \in L$ ve $v \in V$ için $[x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v)$ olan bir $L \times V \to V$, $(x, v) \mapsto x \cdot v$ çift doğrusal dönüşümüyle birlikte, $L$ Lie cebiri üzerinde bir **Lie modülü** (Lie module) denir.
 :::
 
+::: lean def:lalg-module
+:::
+
 $L$-modülü de deriz ve $x \cdot v$ yerine $xv$ yazarız. $V$ üzerinde bir $\rho$ temsili ile $V$ üzerinde bir modül, $xv = \rho(x)v$ ile aynı şeydir. $V$'nin bir alt modülü, bütün $x \in L$ için $xW \subseteq W$ olan bir $W$ alt uzayıdır. Bir modül homomorfizması, $\varphi(xv) = x\varphi(v)$ olan bir $\varphi : V \to W$ doğrusal dönüşümüdür.
 
 ::: definition def:lalg-irreducible (İndirgenemez Lie modülü)
 $L$ üzerinde, sıfırdan farklı olan ve alt modülleri yalnızca $0$ ve $V$ olan bir $V$ Lie modülüne **indirgenemez Lie modülü** (irreducible Lie module) denir.
+:::
+
+::: lean def:lalg-irreducible
 :::
 
 Adjoint modülün alt modülleri, $[L, I] \subseteq I$ olan $I$ alt uzayları, yani ideallerdir. Demek ki basit bir Lie cebirinin, örneğin @thm:lalg-sl2-simple gereğince $\mathfrak{sl}_2$'nin, adjoint modülü indirgenemezdir. $\mathfrak{sl}_2$'nin $k^2$ doğal modülü her cisim üzerinde indirgenemezdir. Bir $W$ alt modülündeki $v = (a, b) \ne 0$ için $ev = (b, 0)$ ve $fv = (0, a)$, $W$ içindedir, dolayısıyla $W$, $\mathbf{e}_1$'i ya da $\mathbf{e}_2$'yi içerir. $f\mathbf{e}_1 = \mathbf{e}_2$ ve $e\mathbf{e}_2 = \mathbf{e}_1$ olduğundan $W = k^2$'dir. Bölüm 2, $\mathfrak{sl}_2$'nin $\mathbb{C}$ üzerindeki sonlu boyutlu bütün indirgenemez modüllerini, her boyut için yalnız bir tane olmak üzere, bulur.
@@ -70,6 +82,9 @@ $$ (x(y\varphi) - y(x\varphi))(v) = \varphi(yxv - xyv) = -\varphi([x, y]v) = ([x
 Dördüncü madde için, $(v, w) \mapsto xv \otimes w + v \otimes xw$ dönüşümü çift doğrusaldır, dolayısıyla @thm:tp-universal, $x$'in $V \otimes W$ üzerindeki etkisini verir. $y$'den sonra $x$'i uygulayın:
 $$ x(y(v \otimes w)) = xyv \otimes w + yv \otimes xw + xv \otimes yw + v \otimes xyw . $$
 $x(y(v \otimes w)) - y(x(v \otimes w))$ içinde ortadaki iki terim birbirini götürür ve geriye $[x, y]v \otimes w + v \otimes [x, y]w = [x, y](v \otimes w)$ kalır. Saf tensörler $V \otimes W$'yi gerer, dolayısıyla kural onun tümünde geçerlidir.
+:::
+
+::: lean prop:lalg-new-modules
 :::
 
 $V = k^n$ için, dual tabanda, $x$, $(k^n)^*$ üzerinde $-x^{\mathsf T}$ matrisiyle etki eder (@exr:lalg-dual-module).

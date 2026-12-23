@@ -1,7 +1,7 @@
 ---
 title: "Krawtchouk polinomları"
 source: content/D5-coding-theory/10-macwilliams/04-macw-krawtchouk.md
-source_hash: "97cb9ef5"
+source_hash: "e17924e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ MacWilliams özdeşliğinin katsayıları, tam sayılardan oluşan sabit bir tab
 $n \ge 1$, $q \ge 2$ ve $0 \le k \le n$ tam sayılar olsun. Derecesi $k$ olan **Krawtchouk polinomu** (Krawtchouk polynomial) şudur:
 $$ K_k(X) = \sum_{j=0}^{k} (-1)^j (q - 1)^{k-j} \binom{X}{j} \binom{n - X}{k - j} , $$ {#eq:macw-krawtchouk}
 burada $\binom{X}{j} = X(X - 1) \cdots (X - j + 1)/j!$'dir.
+:::
+
+::: lean def:macw-krawtchouk
 :::
 
 Sembol $n$'yi ve $q$'yu göstermez. $K_k$'nin baş katsayısı $(-q)^k/k!$'dir. $0 \le i \le n$ olan bir $i$ tam sayısı için binom teoremi şunu verir:
@@ -40,6 +43,9 @@ $K_0 = 1$, $K_1(X) = (q - 1)n - qX$ ve $K_k(0) = \binom{n}{k} (q - 1)^k$'dir.
 
 ::: proof
 $k = 1$ için tanım $(q - 1)(n - X) - X$ verir. $X = 0$ için yalnızca $j = 0$ terimi 0 değildir.
+:::
+
+::: lean prop:macw-k1
 :::
 
 ::: proposition prop:macw-orthogonality (Ortogonallik ve indirgeme bağıntısı) {lean="none: needs the generating function of the Krawtchouk polynomials in two variables; the proof is long"}

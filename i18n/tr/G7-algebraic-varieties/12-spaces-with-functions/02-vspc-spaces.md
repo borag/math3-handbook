@@ -1,7 +1,7 @@
 ---
 title: "Fonksiyonlu uzaylar"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/02-vspc-spaces.md
-source_hash: "7e55cfc0"
+source_hash: "996584f4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bir **fonksiyonlu uzay** (space with functions), bir $X$ topolojik uzayı ile bi
 3. *Tersler.* $f \in \mathcal{O}_X(U)$ ise $D(f) = \{ p \in U : f(p) \ne 0 \}$ açıktır ve $1/f \in \mathcal{O}_X(D(f))$'dir.
 
 $\mathcal{O}_X(U)$'nun elemanları $U$ üzerindeki *regüler fonksiyonlardır*.
+:::
+
+::: lean def:vspc-space
 :::
 
 *Fonksiyonlu uzayların bir morfizması* $\varphi : X \to Y$, bütün açık $V \subseteq Y$ ve bütün $f \in \mathcal{O}_Y(V)$ için $f \circ \varphi \in \mathcal{O}_X(\varphi^{-1}(V))$ olan sürekli bir dönüşümdür. Önceki gibi $\varphi^*f = f \circ \varphi$ yazarız. Birim dönüşümler ve morfizmaların bileşkeleri morfizmalardır. Bir izomorfizma, tersi de bir morfizma olan birebir ve örten bir morfizmadır. 2. koşul gereğince, $X$'in bir açık örtüsünün kümelerine kısıtlamaları morfizma olan bir dönüşüm bir morfizmadır.

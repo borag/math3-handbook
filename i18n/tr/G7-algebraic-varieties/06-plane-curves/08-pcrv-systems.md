@@ -1,7 +1,7 @@
 ---
 title: "Noktaları önceden verilen eğriler"
 source: content/G7-algebraic-varieties/06-plane-curves/08-pcrv-systems.md
-source_hash: "0fdbcead"
+source_hash: "36fae99f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $S_d$, $x, y, z$'nin derecesi $d$ olan formlarının, $0$ ile birlikte, uzayı o
 
 ::: definition def:pcrv-system (Doğrusal sistemler)
 $W \subseteq S_d$, $W \ne 0$ olan bir doğrusal alt uzay olsun. $W$'nin sıfırdan farklı elemanlarının verdiği eğrilerin kümesine, derecesi $d$ olan bir **düzlem eğrilerinin doğrusal sistemi** (linear system of plane curves) denir. *Boyutu* $\dim W - 1$'dir. Boyutu $1$ olan bir doğrusal sistem bir *eğri demetidir*. *Taban noktası*, sistemin bütün eğrilerinin üzerinde olan bir noktadır.
+:::
+
+::: lean def:pcrv-system
 :::
 
 Bir eğri demeti, $F$ ve $G$ onun iki farklı eğrisi olmak üzere, $[s : t] \in \mathbb{P}^1$ olan $sF + tG$ eğrilerinden oluşur. Taban noktaları $F$ ve $G$'nin ortak noktalarıdır. Başka herhangi bir $p$ noktasından eğri demetinin tek bir eğrisi geçer, çünkü $sF(p) + tG(p) = 0$'ın tek bir $[s : t]$ çözümü vardır.

@@ -1,7 +1,7 @@
 ---
 title: Küresel trigonometri
 source: content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md
-source_hash: "b6b7a0a3"
+source_hash: "2ce1be18"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Yani $A'$, $BC$ büyük çemberinin $A$ ile aynı tarafta kalan kutbudur. $\det(
 Bir $ABC$ üçgeni ve onun $A'B'C'$ kutupsal üçgeni. $A'$ köşesi, $BC$ kenarının $A$ tarafındaki kutbudur. Resmi çizen program, $A'B'C'$ üçgeninin kenarlarının $\pi - A$, $\pi - B$ ve $\pi - C$ olduğunu kontrol eder.
 :::
 
-::: proposition prop:sph-polar-duality (Kutupsal dualite)
+::: proposition prop:sph-polar-duality (Kutupsal dualite) {lean="none: this library has not stated it yet"}
 $A'B'C'$, $ABC$'nin kutupsal üçgeni olsun; kenarları $a'$, $b'$, $c'$ ve açıları $A'$, $B'$, $C'$ olsun.
 
 1. $A'B'C'$ bir küresel üçgendir ve kutupsal üçgeni $ABC$'dir.
@@ -66,7 +66,7 @@ $P$ içinde $t_B = (1, 0)$ ve $t_C = (\cos A, \sin A)$ olacak şekilde koordinat
 
 Kutupsal üçgen, kenarlarla ilgili önermeleri açılarla ilgili önermelere çevirir.
 
-::: theorem thm:sph-dual-law-cosines (Dual kosinüs teoremi)
+::: theorem thm:sph-dual-law-cosines (Dual kosinüs teoremi) {lean="none: the proof needs polar duality, which this library has not stated yet"}
 Bir küresel üçgende şu eşitlik sağlanır:
 $$\cos C = -\cos A \cos B + \sin A \sin B \cos c.$$
 :::
@@ -79,7 +79,7 @@ Dual kosinüs teoremi her kenarı üç açıdan verir, bu yüzden küre üzerind
 
 ## Sinüs teoremi
 
-::: theorem thm:sph-law-sines (Sinüs teoremi)
+::: theorem thm:sph-law-sines (Sinüs teoremi) {lean="none: this library has not stated it yet"}
 Bir küresel üçgende şu eşitlik sağlanır:
 $$\frac{\sin A}{\sin a} = \frac{\sin B}{\sin b} = \frac{\sin C}{\sin c}.$$
 :::
@@ -98,7 +98,7 @@ $\Delta$ sayısı, $A$, $B$, $C$'nin iç çarpımlarından oluşan matrisin dete
 
 Kürenin küçük bir parçası düz görünür ve düzlemdeki kosinüs teoremi küresel olanın limitidir.
 
-::: proposition prop:sph-small-triangles (Küçük üçgenler)
+::: proposition prop:sph-small-triangles (Küçük üçgenler) {lean="none: this library has not stated it yet"}
 Yarıçapı $R$ olan kürede bir üçgenin kenar uzunlukları $a$, $b$, $c$ ve $c$'nin karşısındaki açı $C$ olsun. Sabit $a$, $b$ ve $C$ için şu sağlanır:
 $$c^2 = a^2 + b^2 - 2ab \cos C + O(1/R^2) \quad \text{şu durumda: } R \to \infty.$$
 :::

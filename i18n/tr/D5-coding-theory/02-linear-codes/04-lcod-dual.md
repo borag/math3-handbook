@@ -1,7 +1,7 @@
 ---
 title: "Dual kodlar"
 source: content/D5-coding-theory/02-linear-codes/04-lcod-dual.md
-source_hash: "0a0b180c"
+source_hash: "4984086d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $x, y \in \mathbb{F}_q^n$ için $x \cdot y = x_1 y_1 + \dots + x_n y_n \in \math
 Bir $C \subseteq \mathbb{F}_q^n$ doğrusal kodu için, her $c \in C$ ile $x \cdot c = 0$ olan bütün $x \in \mathbb{F}_q^n$'lerin $C^{\perp}$ kümesine **dual kod** (dual code) denir.
 :::
 
+::: lean def:lcod-dual
+:::
+
 Bu bir alt uzaydır, çünkü $x \cdot c$, $x$'te doğrusaldır. $c$'de doğrusallık gereğince bir üreteç matrisinin $g_1, \dots, g_k$ satırlarını test etmek yeter. Demek ki $C^{\perp}$, $G$'nin sıfır uzayıdır: $C$'nin bir üreteç matrisi, $C^{\perp}$ için bir parite denetimleri listesidir.
 
 ::: theorem thm:lcod-dual-dimension (Dual kodun boyutu)
@@ -28,12 +31,18 @@ $x \in \mathbb{F}_q^n$'yi, $\varphi_x(y) = x \cdot y$ olan $\varphi_x$ fonksiyon
 $G$, $C$'nin bir üreteç matrisi olsun. Rankı $k = n - (n - k)$, sıfır uzayı $C^{\perp}$'tir, dolayısıyla $C^{\perp}$'in bir parite denetim matrisidir. $H$, $C$'nin bir parite denetim matrisi olsun. Satırlarının her biri bütün kod kelimelerine ortogonaldir, dolayısıyla $C^{\perp}$'tedir. $n - k$ satır bağımsızdır ve $\dim C^{\perp} = n - k$'dir. Demek ki onlar bir taban oluşturur.
 :::
 
+::: lean thm:lcod-dual-dimension
+:::
+
 ::: proposition prop:lcod-double-dual (Dualin duali)
 $C$ bir doğrusal kod olsun. O zaman $(C^{\perp})^{\perp} = C$.
 :::
 
 ::: proof
 $C^{\perp}$'in tanımı gereğince her $c \in C$, $C^{\perp}$'in bütün kelimelerine ortogonaldir. Demek ki $C \subseteq (C^{\perp})^{\perp}$. İki kez kullanılan @thm:lcod-dual-dimension gereğince sağdaki uzayın boyutu $n - (n - k) = k = \dim C$'dir. Demek ki iki uzay eşittir.
+:::
+
+::: lean prop:lcod-double-dual
 :::
 
 ::: example ex:lcod-dual-pairs (Dual kod çiftleri)
@@ -53,6 +62,9 @@ $\mathbb{R}^n$'de bir $W$ alt uzayı ile [[orthogonal-complement|ortogonal tüml
 
 ::: definition def:lcod-self-dual (Öz-ortogonal ve öz-dual kodlar)
 $C \subseteq C^{\perp}$ olduğunda, yani her $c, c' \in C$ için $c \cdot c' = 0$ olduğunda, bir $C$ doğrusal koduna **öz-ortogonal kod** (self-orthogonal code) denir. $C = C^{\perp}$ olduğunda ona **öz-dual kod** (self-dual code) denir.
+:::
+
+::: lean def:lcod-self-dual
 :::
 
 @thm:lcod-dual-dimension gereğince öz-ortogonal bir $[n, k]_q$ kodu için $k \le n - k$, dolayısıyla $k \le n/2$ olur. Kod ancak ve ancak $k = n/2$ ise öz-dualdir. Kod ancak ve ancak $G G^{\mathsf T} = 0$ ise öz-ortogonaldir, çünkü bu matrisin elemanları satır ikililerinin çarpımlarıdır.
@@ -84,6 +96,9 @@ $C$ ikili bir öz-ortogonal kod olsun.
 1\. madde için: $c_i^2 = c_i$ olduğundan ikili bir kelimede 2 modülünde $c \cdot c = \operatorname{wt}(c)$ olur. Kod öz-ortogonaldir, dolayısıyla $c \cdot c = 0$'dır ve ağırlık çift sayıdır.
 
 2\. madde için: her kod kelimesi $G$'nin satırlarının bir toplamıdır. Toplamdaki satır sayısı üzerinde tümevarım kullanırız. Boş toplamın ağırlığı 0'dır. $x$, $\operatorname{wt}(x)$'i 4'e bölünen bir satırlar toplamı ve $g$ bir satır daha olsun. O zaman $x \cdot g = 0$'dır, dolayısıyla $\operatorname{wt}(x \wedge g)$ çift sayıdır ve $2 \operatorname{wt}(x \wedge g)$ 4'e bölünür. @eq:lcod-weight-sum gereğince $\operatorname{wt}(x + g)$ de 4'e bölünür.
+:::
+
+::: lean prop:lcod-even-weights
 :::
 
 Ağırlıklarının hepsi 4'e bölünen ikili bir koda iki kat çift kod denir. Böyle bir kod, @eq:lcod-weight-sum gereğince, her zaman öz-ortogonaldir. $\{00, 11\}$'in gösterdiği gibi, karşıtı doğru değildir.

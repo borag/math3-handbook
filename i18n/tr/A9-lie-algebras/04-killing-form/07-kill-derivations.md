@@ -1,7 +1,7 @@
 ---
 title: "Türetmeler"
 source: content/A9-lie-algebras/04-killing-form/07-kill-derivations.md
-source_hash: "92b99d5d"
+source_hash: "332e0a25"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $D = \operatorname{Der} L$ ve $A = \operatorname{ad} L$ yazın. $A$ cebiri $L$'y
 $A^{\perp}$, $A$'nın $\kappa_D$ için $D$'deki ortogonal uzayı olsun. Bu uzay, $\delta$'yı $A$ üzerindeki $\kappa_D(\delta, \cdot)$ fonksiyoneline gönderen, $D$'den $A^{*}$ dual uzayına doğrusal dönüşümün çekirdeğidir. Demek ki $\dim A^{\perp} \ge \dim D - \dim A$'dır. $A \cap A^{\perp}$'nin bir elemanı $\kappa_A$'nın radikalindedir, dolayısıyla $A \cap A^{\perp} = 0$'dır. İkisi birlikte $D = A \oplus A^{\perp}$ verir.
 
 $A$ da $A^{\perp}$ de $D$'nin idealleridir; ikincisi @prop:kill-perp-ideal gereğince öyledir. Demek ki $[A^{\perp}, A] \subseteq A \cap A^{\perp} = 0$'dır. $\delta \in A^{\perp}$ olsun. @eq:kill-der-ad gereğince her $x \in L$ için $\operatorname{ad}(\delta x) = [\delta, \operatorname{ad} x] = 0$'dır. $\operatorname{ad}$ birebir olduğundan her $x$ için $\delta x = 0$ ve $\delta = 0$'dır. Demek ki $A^{\perp} = 0$ ve $D = A$'dır. Böylece her türetme bir $x$ için $\operatorname{ad} x$'tir ve $\operatorname{ad}$ birebir olduğundan $x$ biriciktir.
+:::
+
+::: lean thm:kill-derivations-inner
 :::
 
 @fig:kill-derivations ispattaki iki ideali gösterir ve @exr:kill-derivations-inner ikinci bir ispat verir.

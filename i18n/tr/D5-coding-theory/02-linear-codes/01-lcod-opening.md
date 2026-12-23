@@ -1,7 +1,7 @@
 ---
 title: "Bir matrise sığan bir kod"
 source: content/D5-coding-theory/02-linear-codes/01-lcod-opening.md
-source_hash: "52ca7ca8"
+source_hash: "0b87cc43"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bu ciltte $q$ bir asalın kuvvetidir ve $\mathbb{F}_q$, $q$ elemanlı [[finite-f
 
 ::: definition def:lcod-linear-code (Doğrusal kod)
 $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan bir **doğrusal kod** (linear code), $\mathbb{F}_q^n$'nin bir $C$ alt uzayıdır. $C$'nin [[dimension|boyutu]] $k$ ise ona bir $[n, k]_q$ kodu deriz. $C \ne \{0\}$ kodunun en küçük uzaklığı $d$ ise o bir $[n, k, d]_q$ kodudur. $q = 2$ için indisi atarız ve $[n, k]$ ve $[n, k, d]$ yazarız.
+:::
+
+::: lean def:lcod-linear-code
 :::
 
 Demek ki $C$, sıfır kelimesini, iki kod kelimesinin toplamını ve bir kod kelimesinin her katını içerir. $q = 2$ için $c$'nin katları yalnızca $0$ ve $c$'dir, dolayısıyla boş olmayan bir ikili kelimeler kümesi ancak ve ancak toplama altında kapalıysa bir doğrusal koddur.
@@ -42,6 +45,9 @@ $$ d(C) = \min \{ \operatorname{wt}(c) : c \in C, \ c \ne 0 \} . $$ {#eq:lcod-mi
 
 ::: proof
 $w$, sağdaki en küçük değer olsun. $c \ne c'$ kod kelimeleri olsun. $C$ bir alt uzay olduğu için $c - c'$ farkı sıfırdan farklı bir kod kelimesidir. @prop:chan-weight-distance gereğince $d(c, c') = \operatorname{wt}(c - c') \ge w$ olur. Demek ki $d(C) \ge w$. Öte yandan $c$, ağırlığı $w$ olan sıfırdan farklı bir kod kelimesi olsun. Sıfır kelimesi de bir kod kelimesidir ve $d(c, 0) = \operatorname{wt}(c) = w$'dir. Demek ki $d(C) \le w$.
+:::
+
+::: lean thm:lcod-min-weight
 :::
 
 ::: example ex:lcod-weights (Hamming kodunun ve tetrakodun ağırlıkları)

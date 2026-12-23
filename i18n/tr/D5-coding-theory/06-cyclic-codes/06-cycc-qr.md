@@ -1,7 +1,7 @@
 ---
 title: "Karesel kalan kodları"
 source: content/D5-coding-theory/06-cyclic-codes/06-cycc-qr.md
-source_hash: "f21cbfb4"
+source_hash: "ae944ce5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $p$, tek sayı olan bir asal olsun. $Q$, $p$ modülünde sıfırdan farklı kare
 
 ::: definition def:cycc-qr (Karesel kalan kodu)
 $p \equiv \pm 1 \pmod 8$ bir asal olsun ve $\alpha$'nın $\mathbb{F}_2$'nin bir genişlemesindeki mertebesi $p$ olsun. Uzunluğu $p$ olan bir ikili **karesel kalan kodu** (quadratic residue code), uzunluğu $p$ olan ve $\alpha$'ya göre tanımlayıcı kümesi $Q$ ya da $N$ olan bir ikili devirli koddur.
+:::
+
+::: lean def:cycc-qr
 :::
 
 ::: proposition prop:cycc-qr-dimension (Boyut ve denklik) {lean="none: rests on thm:cycc-zeros"}

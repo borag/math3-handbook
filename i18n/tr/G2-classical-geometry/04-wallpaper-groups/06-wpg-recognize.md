@@ -1,7 +1,7 @@
 ---
 title: Bir deseni tanımak
 source: content/G2-classical-geometry/04-wallpaper-groups/06-wpg-recognize.md
-source_hash: "c816523f"
+source_hash: "d1314bcd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir duvar kâğıdı deseninin grubunu adlandıran şema. Bir dönmenin en büy�
 
 Şimdi bir deseni en küçük parçalarına keselim.
 
-::: definition def:wpg-fundamental-domain (Temel bölge)
+::: definition def:wpg-fundamental-domain (Temel bölge) {lean="none: Mathlib has fundamental domains for a measure, but not domains bounded by finitely many arcs"}
 Sonlu sayıda yayla sınırlanmış kapalı bir $D$ kümesi için $g \in G$ olmak üzere $g(D)$ kümeleri düzlemi örtüyorsa, $D$'ye $G$ duvar kâğıdı grubunun bir **temel bölge**si (fundamental domain) denir. Ayrıca $g \ne g'$ için $g(D)$ ile $g'(D)$ kümelerinin içleri ayrık olmalıdır.
 :::
 
@@ -30,7 +30,7 @@ Hücre, yalnızca ötelemelerden oluşan bir grubun, yani p1 grubunun temel böl
 p1, p2, p4m ve p6m gruplarının gölgeli temel bölgeleri. Alanları, bir hücrenin alanının $1$, $2$, $8$ ve $12$'ye bölünmesiyle bulunur.
 :::
 
-::: proposition prop:wpg-domain-area (Bir temel bölgenin alanı)
+::: proposition prop:wpg-domain-area (Bir temel bölgenin alanı) {lean="none: the statement uses fundamental domains bounded by finitely many arcs, which this library has not defined yet"}
 $D$, bir $G$ duvar kâğıdı grubunun temel bölgesi olsun. O zaman $D$'nin alanı, $\Lambda$'nın alanının $\lvert G_0 \rvert$'a bölünmesine eşittir.
 :::
 
@@ -46,13 +46,13 @@ p3 için bir karo. (a) $OC_1C_2C_1'$ eşkenar dörtgeni bir temel bölgedir. $OC
 
 Kenarları grup tarafından yapıştırılmış bir temel bölge, bazı özel noktaları olan bir yüzeydir. Conway bu yüzeyi kısa bir sözcükle anlatır [@conway2008].
 
-::: definition def:wpg-orbifold-signature (Orbifold imzası)
+::: definition def:wpg-orbifold-signature (Orbifold imzası) {lean="none: the definition uses classes of rotation centres and of mirror lines, which this library has not defined yet"}
 Bir duvar kâğıdı grubunun **orbifold imzası** (orbifold signature), şu parçalardan bu sırayla oluşan bir sözcüktür. Bir ayna üzerinde olmayan dönme merkezlerinin her sınıfı için dönmenin mertebesi. Sonra, bir parçayı sınırlayan aynaların her sınıfı için bir yıldız $*$ ve ardından, o doğru üzerinde aynaların buluştuğu noktalardaki dönmelerin mertebeleri. Sonra, bir aynayı kesmeden bölgeyi ters çeviren kayan yansımaların her sınıfı için bir çarpı $\times$; ya da hiç dönme, ayna ve kayan yansıma yoksa $\mathrm{o}$. İki nokta ya da iki doğru, grubun bir elemanı birini diğerine gönderiyorsa aynı sınıftadır.
 :::
 
 @fig:wpg-seventeen-a içindeki gruplar için imzalar şunlardır: o (p1), 2222 (p2), ${*}{*}$ (pm), $\times\times$ (pg), ${*}\times$ (cm), ${*}2222$ (pmm), $22{*}$ (pmg), $22\times$ (pgg), $2{*}22$ (cmm). Mertebesi en az $3$ olan dönmeleri olanlar için imzalar 442 (p4), ${*}442$ (p4m), $4{*}2$ (p4g), 333 (p3), ${*}333$ (p3m1), $3{*}3$ (p31m), 632 (p6) ve ${*}632$ (p6m) olur. p4g için çeyrek dönüşler bir ayna üzerinde değildir ve bu 4'ü verir. Yarım dönüşler aynaların köşelerinde durur ve bu ${*}2$'yi verir.
 
-::: theorem thm:wpg-cost (Bir imzanın bedeli)
+::: theorem thm:wpg-cost (Bir imzanın bedeli) {lean="none: the statement uses orbifold signatures, which this library has not defined yet"}
 Bir imzanın her parçasına bir bedel verin: $\mathrm{o}$ için $2$, $*$ ve $\times$ için $1$, ilk yıldızdan önceki bir $n$ rakamı için $(n - 1)/n$ ve ilk yıldızdan sonraki bir $n$ rakamı için $(n - 1)/(2n)$. O zaman her duvar kâğıdı grubunun imzasının toplam bedeli $2$'dir. Tersine, bedeli $2$ olan bu türden her sözcük bir duvar kâğıdı grubunun imzasıdır.
 :::
 

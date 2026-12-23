@@ -1,7 +1,7 @@
 ---
 title: "Repartisyonlar"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/06-cdiv-repartitions.md
-source_hash: "55c40026"
+source_hash: "73c322c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,12 +23,18 @@ $C$ üzerinde bir **repartisyon** (repartition), sonlu sayıda $p$ dışında b�
 $$ \mathcal{R}(D) = \{ r \in \mathcal{R} : \operatorname{ord}_p r_p \ge -n_p(D) \ \text{şu noktaların hepsi için: } p \in C \} . $$ {#eq:cdiv-repartition-space}
 :::
 
+::: lean def:cdiv-repartition
+:::
+
 Repartisyonları nokta nokta toplar ve çarparız. Bir $f \in k(C)$ fonksiyonunun yalnızca sonlu sayıda kutbu vardır, dolayısıyla $r_p = f$ sabit ailesi bir repartisyondur. Böylece $k(C) \subseteq \mathcal{R}$ olur ve $\mathcal{R}$, $k(C)$ üzerinde bir vektör uzayıdır. $\mathcal{R}(D) \cap k(C) = L(D)$'dir.
 
 $D = 0$ alın. İki repartisyon, $\mathcal{R}(0)$'ın bir elemanı kadar farklıysa esas kısımları aynıdır. Demek ki $r$'nin esas kısımları ancak ve ancak $r \in \mathcal{R}(0) + k(C)$ ise bir fonksiyona aittir. $\mathcal{R}/(\mathcal{R}(0) + k(C))$ bölüm uzayı, sorumuzun yanıtının evetten ne kadar uzak olduğunu ölçer.
 
 ::: definition def:cdiv-index (Özel olma indeksi)
 $C$'nin cinsi $g$ olsun. Bir $D$ böleninin **özel olma indeksi** (index of speciality) $i(D) = l(D) - \deg D - 1 + g$'dir.
+:::
+
+::: lean def:cdiv-index
 :::
 
 Riemann teoremi gereğince bütün $D$'ler için $i(D) \ge 0$'dır ve $\deg D$ büyükse $i(D) = 0$'dır. $i(D) > 0$ olan bir bölene *özel* denir.

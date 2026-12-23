@@ -1,7 +1,7 @@
 ---
 title: "Aksiyomlar"
 source: content/A9-lie-algebras/07-root-systems/02-rsys-axioms.md
-source_hash: "d74b87d8"
+source_hash: "41839135"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,10 +25,16 @@ Bir $E$ Öklid uzayının aşağıdaki özellikleri olan bir $\Phi$ alt kümesin
 - (R4) $\alpha, \beta \in \Phi$ ise $\langle\beta, \alpha\rangle \in \mathbb{Z}$'dir.
 :::
 
+::: lean def:rsys-root-system
+:::
+
 (R3) gereğince $\alpha$ bir kök olduğunda $-\alpha = s_\alpha(\alpha)$ da bir köktür. Demek ki $\alpha$'nın $\Phi$'deki katları tam olarak $\alpha$ ve $-\alpha$'dır. $s_\alpha$ birebir ve $\Phi$ sonlu olduğundan (R3) için $s_\alpha(\Phi) \subseteq \Phi$ olduğunu kontrol etmek yeter.
 
 ::: definition def:rsys-rank (Rank)
 $E$'nin boyutuna, $E$'deki bir $\Phi$ **kök sisteminin rankı** (rank of a root system) denir.
+:::
+
+::: lean def:rsys-rank
 :::
 
 Rank $1$ olduğunda bir kök sistemi, (R2) gereğince, bir $\alpha \neq 0$ için $\{\alpha, -\alpha\}$'dır ve böyle her küme bir kök sistemidir. Adı $A_1$'dir.
@@ -61,6 +67,9 @@ $B_2$ kök sistemi. Dört kısa kök bir karenin kenarlarının orta noktaların
 $\Phi$ ve $\Phi'$, $E$ ve $E'$'de kök sistemleri olsun. $\Phi$'den $\Phi'$'ye bir izomorfizma, $f(\Phi) = \Phi'$ olan ve her $\alpha, \beta \in \Phi$ için $\langle f(\beta), f(\alpha) \rangle = \langle\beta, \alpha\rangle$ olan bir $f \colon E \to E'$ doğrusal izomorfizmasıdır.
 :::
 
+::: lean def:rsys-isomorphism
+:::
+
 $f$ dönüşümü tam sayıları korur, uzunlukları ise koruması gerekmez. Örneğin $v \mapsto 2v$, $\Phi$'den $2\Phi$'ye bir izomorfizmadır. $A_1 \times A_1$'de iki doğruyu farklı sayılarla bile ölçekleyebiliriz. Bir izomorfizma yansımalara uyar: $\beta$ kökleri için $f(s_\alpha(\beta)) = f(\beta) - \langle\beta, \alpha\rangle f(\alpha) = s_{f(\alpha)}(f(\beta))$'dır ve kökler $E$'yi gerdiğinden $E$ üzerinde $f \circ s_\alpha = s_{f(\alpha)} \circ f$'dir.
 
 ## Bir Lie cebirinin kökleri
@@ -73,12 +82,18 @@ $L$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri, $H$ onun maksimal bir to
 $L$ sonlu boyutlu olduğundan $\Phi$ kümesi sonludur. Boş değildir, çünkü yoksa $L = H$ değişmeli olurdu; yarı basit bir cebir ise değişmeli değildir. Kök tanımından (@def:rtsp-root) $0$'ı içermez ve $E$'nin tanımından $E$'yi gerer. Bu, (R1)'dir. (R2) için @thm:rtsp-dim-one, $c \in \mathbb{C}$ olmak üzere $c\alpha \in \Phi$'nin yalnızca $c = \pm1$ için olanaklı olduğunu söyler. @thm:rtsp-euclidean teoreminin 3. maddesi, her $\alpha, \beta \in \Phi$ için $\langle\beta, \alpha\rangle \in \mathbb{Z}$ ve $s_\alpha(\beta) \in \Phi$ olduğunu söyler. Bu, (R4) ve (R3)'tür. Aynı teoremin 1. maddesine göre $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$'dir.
 :::
 
+::: lean thm:rsys-from-lie
+:::
+
 @eq:rtsp-cartan-integer eşitliğinden $\langle\beta, \alpha\rangle$ tam sayısı $\beta(h_\alpha)$'dır. $H$ alt cebiri biricik değildir. İspatsız ifade ettiğimiz @thm:rtsp-conjugacy gereğince $L$'nin bir otomorfizması $H$'nin bir seçimini herhangi başka birine götürür. Bir otomorfizma Killing formunu korur, dolayısıyla iki seçimin kök sistemleri izomorftur. Bu olguyu kullanmayız.
 
 ## Dual kök sistemi
 
 ::: definition def:rsys-dual (Dual kök sistemi)
 $\Phi$ bir kök sistemi olsun. $\alpha \in \Phi$'nin eş kökü $\alpha^\vee = 2\alpha/(\alpha, \alpha)$ vektörüdür. $\Phi^\vee = \{\alpha^\vee : \alpha \in \Phi\}$ kümesine $\Phi$'nin **dual kök sistemi** (dual root system) denir.
+:::
+
+::: lean def:rsys-dual
 :::
 
 Demek ki $\langle v, \alpha\rangle = (v, \alpha^\vee)$'dir. Bir Lie cebiri durumunda Bölüm 6'daki eş kök, $H$'nin $h_\alpha = 2t_\alpha/(\alpha, \alpha)$ elemanıydı. $H^*$'dan $H$'ye giden $\lambda \mapsto t_\lambda$ izomorfizması $\alpha^\vee$'yi $h_\alpha$'ya gönderir, dolayısıyla iki anlam uyuşur.
@@ -95,6 +110,9 @@ $$ s_\alpha(\beta^\vee) = \frac{2s_\alpha(\beta)}{(\beta, \beta)} = \frac{2s_\al
 ve (R3) geçerlidir. $(\alpha^\vee, \alpha^\vee) = 4/(\alpha, \alpha)$'dan şunu elde ederiz:
 $$ \langle\beta^\vee, \alpha^\vee\rangle = \frac{2(\beta^\vee, \alpha^\vee)}{(\alpha^\vee, \alpha^\vee)} = 2 \cdot \frac{4(\beta, \alpha)}{(\beta, \beta)(\alpha, \alpha)} \cdot \frac{(\alpha, \alpha)}{4} = \frac{2(\alpha, \beta)}{(\beta, \beta)} = \langle\alpha, \beta\rangle, $$
 bu da bir tam sayıdır. Son olarak $(\alpha^\vee)^\vee = \tfrac{(\alpha, \alpha)}{4} \cdot 2\alpha^\vee = \alpha$'dır.
+:::
+
+::: lean prop:rsys-dual
 :::
 
 Uzun bir kökün eş kökü kısadır. $B_2$ için eş kökler $\pm2\varepsilon_i$ ve $\pm\varepsilon_1 \pm \varepsilon_2$'dir, dolayısıyla şimdi uzun olanlar eksenler üzerindeki dört köktür. Bunlar $\mathfrak{sp}_4$'ün kökleridir (@ex:rtsp-sp4). $\alpha \mapsto \alpha^\vee$ dönüşümü doğrusal değildir: $\varepsilon_1 + \varepsilon_2$, $\varepsilon_1$ ile $\varepsilon_2$'nin toplamıdır, ama eş kökü onların eş köklerinin toplamı değildir.

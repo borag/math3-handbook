@@ -1,7 +1,7 @@
 ---
 title: "$1 < p < \\infty$ için $L^p$ uzayının duali"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/02-refl-lp-dual.md
-source_hash: "9015feb9"
+source_hash: "86496214"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N3, $L^1[a, b]$'nin tam olduğunu ispatladı (@thm:leb-l1-complete) ve N6 bunu $
 
 ::: theorem thm:refl-lp-dual ($L^p$ uzayının duali)
 $\mu$ bir ölçü ve $1 < p < \infty$ olsun. Her $\varphi \in L^p(\mu)^*$ için $\varphi = \varphi_g$ olan tek bir $g \in L^q(\mu)$ vardır ve $\lVert g \rVert_q = \lVert \varphi \rVert$ olur. Demek ki $g \mapsto \varphi_g$, $L^q(\mu)$'den $L^p(\mu)^*$ üzerine bir izometrik izomorfizmadır.
+:::
+
+::: lean thm:refl-lp-dual
 :::
 
 Düşünce, $\varphi$'yi gösterge fonksiyonlarında değerlendirmektir. $\nu(A) = \varphi(\mathbf{1}_A)$ küme fonksiyonu işaretli bir ölçüdür ve $\mu$'ye göre yoğunluğu $g$ fonksiyonudur. @ex:refl-volterra-density bir fonksiyonel için bu adımları izler.

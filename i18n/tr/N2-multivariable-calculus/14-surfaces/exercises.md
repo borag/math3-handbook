@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/14-surfaces/exercises.md
-source_hash: "ecf618f7"
+source_hash: "6ffa46fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -112,6 +112,9 @@ Mathlib, `u v : Fin 3 → R` vektörlerinin vektörel çarpımını `crossProduc
 1. $\mathbf{v} \times \mathbf{u} = -(\mathbf{u} \times \mathbf{v})$ ve $\mathbf{u} \cdot (\mathbf{u} \times \mathbf{v}) = 0$;
 2. $(\mathbf{u} \times \mathbf{v}) \cdot (\mathbf{u} \times \mathbf{v}) = (\mathbf{u} \cdot \mathbf{u})(\mathbf{v} \cdot \mathbf{v}) - (\mathbf{u} \cdot \mathbf{v})^2$, yani @prop:cross-orthogonal önermesinin arkasındaki özdeşlik;
 3. ancak ve ancak $\mathbf{u}$ ile $\mathbf{v}$ doğrusal bağımsız ise $\mathbf{u} \times \mathbf{v} \ne \mathbf{0}$; bu, @def:regular-surface-patch tanımındaki koşuldur.
+:::
+
+::: lean exr:surf-cross-lean
 :::
 
 ::: exercise exr:surf-hat-box {level=4 source=heath1897}

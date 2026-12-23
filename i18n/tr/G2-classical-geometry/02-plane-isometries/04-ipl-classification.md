@@ -1,14 +1,14 @@
 ---
 title: Sınıflandırma
 source: content/G2-classical-geometry/02-plane-isometries/04-ipl-classification.md
-source_hash: "5410bb16"
+source_hash: "718a8d9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @thm:ipl-three-reflections gereğince her izometri en çok üç yansımanın çarpımıdır. Önce iki yansımanın bütün çarpımlarını bulalım.
 
-::: proposition prop:ipl-two-reflections (İki yansıma)
+::: proposition prop:ipl-two-reflections (İki yansıma) {lean="none: the proof is long and is left to a later pass"}
 $\ell$ ve $m$ iki doğru olsun.
 
 1. $\ell$ ve $m$ paralelse, $\mathbf{w}$, $\ell$ üzerindeki bir noktadan $m$ üzerindeki en yakın noktaya giden vektör olsun. O zaman $\sigma_m \sigma_\ell = \tau_{2\mathbf{w}}$ olur. Bu, $\ell$'den $m$'ye giden vektörün iki katı kadar ötelemedir.
@@ -42,7 +42,7 @@ $\mathbf{v}$, $\ell$'ye paralel olduğunda $\sigma_\ell(x + \mathbf{v}) = \sigma
 $g$ kayan yansımasının $\ell$ ekseni boyunca ayak izleri. $g$ dönüşümü her sol ayağı bir sonraki sağ ayağa, her sağ ayağı bir sonraki sol ayağa taşır. $g^2$ dönüşümü, her ayağı aynı taraftaki bir sonraki ayağa taşıyan ötelemedir.
 :::
 
-::: theorem thm:ipl-chasles (Düzlem izometrilerinin sınıflandırılması)
+::: theorem thm:ipl-chasles (Düzlem izometrilerinin sınıflandırılması) {lean="none: the proof is long and is left to a later pass"}
 Düzlemin her izometrisi aşağıdakilerden biridir, ve yalnızca biridir:
 
 1. birim dönüşüm;

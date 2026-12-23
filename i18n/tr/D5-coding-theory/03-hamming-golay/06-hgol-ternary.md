@@ -1,7 +1,7 @@
 ---
 title: "Üçlü Golay kodu"
 source: content/D5-coding-theory/03-hamming-golay/06-hgol-ternary.md
-source_hash: "bfcf78a9"
+source_hash: "bdbd6627"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ S = \begin{bmatrix} 0 & 1 & 1 & 1 & 1 & 1 \\ 1 & 0 & 1 & 2 & 2 & 1 \\ 1 & 1 &
 $\mathbb{F}_3$ üzerinde üreteç matrisi $[\, I_6 \mid S \,]$ olan koda **genişletilmiş üçlü Golay kodu** (extended ternary Golay code) denir ve bu kod $\mathcal{G}_{12}$ ile gösterilir. $\mathcal{G}_{12}$'nin 12. konumda delinmiş kodu olan $\mathcal{G}_{11}$'e **üçlü Golay kodu** (ternary Golay code) denir.
 :::
 
+::: lean def:hgol-ternary-golay
+:::
+
 ::: proposition prop:hgol-ternary-self-dual (Genişletilmiş üçlü Golay kodu öz-dualdir)
 $S$ matrisi simetriktir ve $\mathbb{F}_3$ üzerinde $S S^{\mathsf T} = -I_6$'dır. $\mathcal{G}_{12}$ kodu bir öz-dual $[12, 6]_3$ kodudur ve bütün ağırlıkları 3'e bölünür.
 :::
@@ -29,6 +32,9 @@ Matris simetriktir, çünkü 5 modülünde her $a$ için $\chi(-a) = \chi(a)$'d�
 Satırların çarpımlarını $0, 1, -1$ elemanlarıyla, tam sayı olarak hesaplayın. Her satırın sıfırdan farklı beş elemanı vardır, dolayısıyla kendisiyle çarpımı 5'tir. 0 numaralı satırın bir $i \ge 1$ satırıyla çarpımı $\chi(0) + \dots + \chi(4) = 0$'dır. $i, i' \ge 1$ olan iki $i \ne i'$ satırı için birinci sütun 1 verir. Geri kalanı, $a = i - i'$ olmak üzere $\sum_x \chi(x) \chi(x + a)$ verir. $\chi(0), \dots, \chi(4)$ değerleri $0, 1, -1, -1, 1$'dir. $a = 1$ için toplam $0 - 1 + 1 - 1 + 0 = -1$'dir. $a = 2$ için $0 - 1 - 1 + 0 + 1 = -1$'dir. $a = 4$ ve $a = 3$ için toplamlar, $x \mapsto x - a$ gereğince, bunlarla aynıdır. Demek ki satırların çarpımı $1 - 1 = 0$'dır. Hepsi birlikte $S S^{\mathsf T} = 5 I$ verir ve $\mathbb{F}_3$'te $5 = -1$'dir.
 
 Demek ki $G = [\, I \mid S \,]$ üreteç matrisi için $G G^{\mathsf T} = I + S S^{\mathsf T} = 0$ ve $k = 6 = 12/2$'dir. Kod öz-dualdir. Sıfırdan farklı her harfin $\mathbb{F}_3$'teki karesi 1'dir, dolayısıyla $c \cdot c$, 3 modülünde $\operatorname{wt}(c)$'dir. Bu 0'dır, dolayısıyla 3, ağırlığı böler.
+:::
+
+::: lean prop:hgol-ternary-self-dual
 :::
 
 ## 6 ve 5 uzaklıkları

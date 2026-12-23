@@ -1,7 +1,7 @@
 ---
 title: Erdős-Stone teoremi
 source: content/D3-graph-theory/08-turan/06-tur-erdos-stone.md
-source_hash: "3d35ddd4"
+source_hash: "74b3b443"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $r \ge 1$, $t \ge 1$ ve $\varepsilon > 0$ olsun. Öyle bir $n_0$ vardır ki, $n 
 ::: lean thm:tur-erdos-stone
 :::
 
-Turán teoremi, bir $K_{r+1}$ için $(1 - \frac{1}{r}) \frac{n^2}{2}$ ayrıtın yaklaşık yeterli olduğunu söyler. Erdős-Stone teoremi ise $\varepsilon n^2$ ayrıt daha olunca, parçaları istediğimiz kadar büyük olan şişirilmiş bir $K_{r+1}$ elde edildiğini söyler. Teoremi burada ispatlamıyoruz. D7 Ekstremal Kombinatorik içindeki ispat düzenlilik lemmasını kullanır. Daha eski bir ispat ise @thm:tur-kst anlayışıyla tam alt çizgeleri sayar.
+Turán teoremi, bir $K_{r+1}$ için $(1 - \frac{1}{r}) \frac{n^2}{2}$ ayrıtın yaklaşık yeterli olduğunu söyler. Erdős-Stone teoremi ise $\varepsilon n^2$ ayrıt daha olunca, parçaları istediğimiz kadar büyük olan şişirilmiş bir $K_{r+1}$ elde edildiğini söyler. Teoremi burada ispatlamıyoruz. D7 Ekstremal Kombinatorik, Bölüm 2'deki ispat @thm:tur-kst anlayışıyla tam alt çizgeleri sayar. O cildin Bölüm 5'i, düzenlilik lemmasıyla ikinci bir ispat verir.
 
 ::: theorem thm:tur-erdos-simonovits (Erdős ve Simonovits) {lean="none: Mathlib has the Erdős-Stone-Simonovits theorem only as an asymptotic equivalence with the Turán density, without its explicit value"}
 $H$ en az bir ayrıtı olan bir çizge olsun ve $\chi(H) = r + 1$ olsun. O zaman şu eşitlik geçerlidir:

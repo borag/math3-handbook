@@ -1,14 +1,14 @@
 ---
 title: "İdealler ve cebirler"
 source: content/G13-schemes/08-quasi-coherent-sheaves/06-qcoh-ideals.md
-source_hash: "6fc0f15a"
+source_hash: "35a70cef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Kapalı alt şemalar ideal demetleridir
 
-::: definition def:qcoh-ideal (İdeal demeti)
+::: definition def:qcoh-ideal (İdeal demeti) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $X$ şeması üzerinde bir **ideal demeti** (sheaf of ideals), $\mathcal{O}_X$'in bir $\mathcal{I}$ $\mathcal{O}_X$-alt modülüdür. Demek ki her $U$ açık kümesi için $\mathcal{I}(U)$, $\mathcal{O}_X(U)$'nun bir idealidir.
 :::
 
@@ -48,7 +48,7 @@ Bir yerel Noether şeması üzerinde her kuazi koherent ideal demeti koherenttir
 
 $\operatorname{Spec} A$ üzerinde bir afin şema bir $A$-cebiridir. Bir $X$ şemasına giden bir afin morfizma nedir? Bir cebir demetidir. Bir *kuazi koherent $\mathcal{O}_X$-cebiri*, $\mathcal{A}$'yı bir kuazi koherent $\mathcal{O}_X$-modülü yapan bir $\mathcal{O}_X \to \mathcal{A}$ homomorfizmasıyla birlikte bir $\mathcal{A}$ değişmeli halka demetidir.
 
-::: theorem thm:qcoh-relative-spec (Bağıl spektrum)
+::: theorem thm:qcoh-relative-spec (Bağıl spektrum) {lean="none: the proof needs the relative spectrum of a quasi-coherent sheaf of algebras, which this library has not stated yet"}
 $X$ bir şema ve $\mathcal{A}$ bir kuazi koherent $\mathcal{O}_X$-cebiri olsun.
 
 1. $\mathcal{O}_X$-cebirlerinin bir $\pi_\ast\mathcal{O} \cong \mathcal{A}$ izomorfizmasıyla bir $\pi : \operatorname{Spec}_X \mathcal{A} \to X$ afin morfizması vardır. $U \subseteq X$ afin açık kümesi için $\pi^{-1}(U)$ şeması $\operatorname{Spec}\mathcal{A}(U)$'dur.

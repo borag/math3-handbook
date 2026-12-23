@@ -1,7 +1,7 @@
 ---
 title: Projektif çatılar ve temel teorem
 source: content/G2-classical-geometry/09-projective-maps/02-pmap-frames.md
-source_hash: "0c6fd65f"
+source_hash: "329fb1db"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $F^{n+1}$ üzerindeki bir doğrusal dönüşüm, $n + 1$ taban vektörünün gö
 Herhangi $n + 1$ tanesi doğrusal bağımsız vektörlerce gerilen $n + 2$ noktalık bir listeye $\mathbf{P}^n(F)$'nin bir **projektif çatı**sı (projective frame) denir. $\mathbf{P}^2(F)$ içinde bir çatı, hiçbir üçü bir doğru üzerinde olmayan dört noktalık bir listedir. Standart çatı $[e_1], \dots, [e_{n+1}], [e_1 + \dots + e_{n+1}]$ listesidir.
 :::
 
-::: theorem thm:pmap-frame (Çatılar projektif dönüşümleri belirler)
+::: theorem thm:pmap-frame (Çatılar projektif dönüşümleri belirler) {lean="none: the proof is long and is left to a later pass"}
 $P_1, \dots, P_{n+2}$ ve $Q_1, \dots, Q_{n+2}$, $\mathbf{P}^n(F)$'nin iki projektif çatısı olsun. Öyle tek bir $f$ projektif dönüşümü vardır ki her $i$ için $f(P_i) = Q_i$ olur.
 :::
 
@@ -40,7 +40,7 @@ $\mathrm{PGL}_3(F)$ grubu, $\mathbf{P}^2(F)$'nin sıralı çatıları üzerinde 
 
 Gerçek sayılar üzerinde doğruları korumak, projektif olmak için yeterlidir.
 
-::: theorem thm:pmap-fundamental (Gerçek projektif geometrinin temel teoremi)
+::: theorem thm:pmap-fundamental (Gerçek projektif geometrinin temel teoremi) {lean="none: the proof is long and is left to a later pass"}
 $\mathbb{RP}^2$ uzayının her kolineasyonu bir projektif dönüşümdür.
 :::
 

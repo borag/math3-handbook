@@ -1,7 +1,7 @@
 ---
 title: "Laurent kuyrukları ve birinci biçim"
 source: content/G6-riemann-surfaces/06-riemann-roch/03-rroc-laurent-tails.md
-source_hash: "7f0fb791"
+source_hash: "6f346cd6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ O zaman $\mathcal{R}(D) \cap \mathcal{M}(X) = L(D)$'dir. Daha büyük olan $\mat
 $D$, $X$ üzerinde bir bölen olsun. $\mathcal{T}(D) = \mathcal{R}/\mathcal{R}(D)$ bölüm uzayının bir elemanına $D$ için bir **Laurent kuyruk böleni** (Laurent tail divisor) denir.
 :::
 
+::: lean def:rroc-laurent-tail
+:::
+
 Her $p$'de $p$ merkezli bir $z_p$ haritası seçin. $r_p$ filizinden mertebesi en az $-D(p)$ olan terimleri çıkarmak $r$'nin sınıfını değiştirmez. Demek ki $\mathcal{T}(D)$'nin her elemanı, sonlu sayıdakiler dışında hepsi $0$ olan
 $$ \sum_{j < - D(p)} c_{p, j} \, z_p^{\, j} , $$ {#eq:rroc-tail}
 sonlu toplamlarının yalnız bir ailesiyle verilir (@fig:rroc-tails). $D = 0$ için bunlar $r_p$'lerin esas kısımlarıdır. $D(p) > 0$ için bir kutbun ilk terimleri kaydedilmez, $D(p) < 0$ için ise düzenli kısmın bazı terimleri de kaydedilir.
@@ -36,6 +39,9 @@ Bir $f$ meromorf fonksiyonunun, filizlerinin kuyrukları vardır. Hangi kuyrukla
 $X$ üzerindeki bir $D$ böleninin birinci kohomolojisi, yani **bölenin birinci kohomolojisi** (first cohomology of a divisor),
 $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 bölüm uzayıdır, yani $\mathcal{T}(D)$'nin meromorf fonksiyonların kuyruklarına göre bölüm uzayıdır. Başlangıçta sonsuz olabilecek boyutu $h^1(D)$ ile gösterilir.
+:::
+
+::: lean def:rroc-h1
 :::
 
 $r$'nin $H^1(D)$'deki sınıfı, ancak ve ancak $\operatorname{ord}_p(r_p - f) \geq - D(p)$ eşitsizliğini her $p$ için sağlayan bir $f \in \mathcal{M}(X)$ varsa $0$'dır.

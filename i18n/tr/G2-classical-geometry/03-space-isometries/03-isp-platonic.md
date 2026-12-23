@@ -1,7 +1,7 @@
 ---
 title: Platon cisimleri
 source: content/G2-classical-geometry/03-space-isometries/03-isp-platonic.md
-source_hash: "e80accef"
+source_hash: "ac41892f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Bir küpün altı kare yüzü vardır, her köşede üç yüz buluşur ve her y�
 
 Dışbükey çokyüzlü, sonlu sayıda kapalı yarı uzayın, bir iç noktası olan sınırlı kesişimidir. Sınırı dışbükey çokgenlerden oluşur, bunlar yüzlerdir. İki yüz bir ayrıtta ya da bir köşede buluşur ya da hiç buluşmaz ve her ayrıt tam olarak iki yüz üzerinde yer alır. Ortak ayrıtı olan iki yüz bir açı yapar, buna o ayrıttaki dihedral açı denir.
 
-::: definition def:isp-regular-polyhedron (Düzgün çokyüzlü)
+::: definition def:isp-regular-polyhedron (Düzgün çokyüzlü) {lean="none: the definition uses the faces and dihedral angles of a convex polyhedron, which this library has not defined yet"}
 Şu özelliklere sahip dışbükey bir çokyüzlüye **düzgün çokyüzlü** (regular polyhedron) denir: bütün yüzleri eş düzgün çokgenlerdir, her köşede aynı sayıda yüz buluşur ve bütün dihedral açıları eşittir. Düzgün çokyüzlüye **Platon cismi** (Platonic solid) de denir.
 :::
 
-::: definition def:isp-schlafli (Schläfli simgesi)
+::: definition def:isp-schlafli (Schläfli simgesi) {lean="none: the definition uses regular polyhedra, which this library has not defined yet"}
 Yüzleri düzgün $p$-genler olan ve her köşesinde $q$ yüz bulunan bir düzgün çokyüzlünün **Schläfli simgesi** (Schläfli symbol) $\{p, q\}$'dur.
 :::
 
@@ -50,7 +50,7 @@ Bir köşedeki yüzler, düzleme açılmış hâlde. $\{3, 3\}$, $\{3, 4\}$, $\{
 
 ## Beş cisim vardır
 
-::: theorem thm:isp-five-solids (Beş düzgün çokyüzlü)
+::: theorem thm:isp-five-solids (Beş düzgün çokyüzlü) {lean="none: the statement uses regular polyhedra, which this library has not defined yet"}
 Bir düzgün çokyüzlünün Schläfli simgesi $\{3, 3\}$, $\{4, 3\}$, $\{3, 4\}$, $\{5, 3\}$ ve $\{3, 5\}$'ten biridir. Bu simgelerin her biri için bir düzgün çokyüzlü vardır.
 :::
 
@@ -76,7 +76,7 @@ Bölümün başındaki @fig:isp-opening içindeki resim beş modeli gösterir. T
 
 Bir küpün her yüzünün merkezine bir nokta koyun. Bu altı nokta bir sekizyüzlünün köşeleridir. O sekizyüzlünün her yüzünün merkezine bir nokta koyun, bu sekiz nokta daha küçük bir küpün köşeleridir.
 
-::: definition def:isp-dual (Dual çokyüzlü)
+::: definition def:isp-dual (Dual çokyüzlü) {lean="none: the definition uses regular polyhedra, which this library has not defined yet"}
 Bir $P$ düzgün çokyüzlüsünün **dual çokyüzlü**sü (dual polyhedron), $P$'nin yüzlerinin merkezlerinin dışbükey örtüsüdür.
 :::
 

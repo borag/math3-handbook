@@ -1,7 +1,7 @@
 ---
 title: Değişken değiştirme teoremi
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "b7128512"
+source_hash: "98ebccc2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Doğrusal olmayan bir dönüşüm, uzayın farklı kısımlarını farklı mikta
 $U$ ve $V$, $\mathbb{R}^n$ içinde açık kümeler olsun. $U$ üzerinde $C^1$ sınıfından olan ve ters dönüşümü $\boldsymbol{\Phi}^{-1}$ de $V$ üzerinde $C^1$ sınıfından olan bir $\boldsymbol{\Phi} \colon U \to V$ birebir örten dönüşümüne $U$'dan $V$'nin üzerine bir **difeomorfizma** (diffeomorphism) denir.
 :::
 
+::: lean def:diffeomorphism
+:::
+
 ::: definition def:jacobian-determinant (Jacobi determinantı)
 $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$, $\mathbf{u}$ noktasında türevlenebilir olsun. $\boldsymbol{\Phi}$'nin $\mathbf{u}$ noktasındaki **Jacobi determinantı** (Jacobian determinant), Jacobi matrisinin (@def:jacobian-matrix) determinantı olan $\det J_{\boldsymbol{\Phi}}(\mathbf{u})$ değeridir. $\boldsymbol{\Phi}$, $(u, v)$ noktasını $(x, y)$ noktasına götürdüğünde şunu da yazarız:
 $$ \frac{\partial(x, y)}{\partial(u, v)} = \det \begin{bmatrix} \partial x / \partial u & \partial x / \partial v \\ \partial y / \partial u & \partial y / \partial v \end{bmatrix} , $$
 üç değişkende de aynı biçimde yazılır.
+:::
+
+::: lean def:jacobian-determinant
 :::
 
 Bir difeomorfizmanın Jacobi determinantı hiçbir zaman 0 değildir. Gerçekten, $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$ olduğundan zincir kuralı (@thm:chain-rule-rn) $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$ verir ve iki çarpanın determinantlarının çarpımı 1'dir. Tersine, Bölüm 8'deki ters fonksiyon teoremi (@thm:inverse-function) difeomorfizmaların nasıl bulunacağını gösterir. $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$, $C^1$ sınıfından ve birebir olsun, Jacobi determinantı da hiçbir zaman 0 olmasın. O zaman $V = \boldsymbol{\Phi}(U)$ açıktır ve $\boldsymbol{\Phi}$, $U$'dan $V$'ye bir difeomorfizmadır.
@@ -98,6 +104,9 @@ $W$, $D$'nin içi olsun. Ters fonksiyon teoremi gereğince $\boldsymbol{\Phi}$, 
 Her $k$ için $D_k$, kenarı $2^{-k}$ olan ızgaranın $W$ içinde kalan küplerinin birleşimi olsun. Bu küme kompakt ve Jordan ölçülebilirdir ve teorem, $W$ üzerindeki difeomorfizmaya uygulandığında şunu verir:
 $$ \int_{\boldsymbol{\Phi}(D_k)} f = \int_{D_k} (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$
 $D$ ile kesişen ama $W$ içinde kalmayan bir ızgara küpü $\partial D$ ile kesişir. Yani $D \setminus D_k$, $\partial D$ ile kesişen küplerin içindedir ve bunların toplam hacmi $k \to \infty$ iken 0'a yakınsar. Görüntülerinin toplam hacmi de, @lem:cov-lipschitz-content-zero ispatındaki kestirim gereğince 0'a yakınsar. İki integrand da sınırlıdır, bu yüzden iki taraf da @eq:cov-formula içindeki iki tarafa yakınsar.
+:::
+
+::: lean cor:cov-boundary
 :::
 
 ## Bir örnek

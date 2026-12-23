@@ -1,7 +1,7 @@
 ---
 title: "Funktör olarak şemalar"
 source: content/G13-schemes/12-functor-of-points/02-fop-yoneda.md
-source_hash: "7fa8004c"
+source_hash: "a2347d06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Bir $f : X \to Y$ morfizması ve noktalar üzerindeki etkisi. $f$, her $T$ test 
 
 Bir morfizma vermek için her $T$ şeması için bir $X(T) \to Y(T)$ dönüşümü gerekir. Çoğu zaman bir $A$ halkası için $X(A)$'yı betimleyebiliriz, $X(T)$ ise daha az açıktır. Sıradaki teorem halkaların yettiğini söyler. Bu, Yoneda lemmasından daha fazlasıdır, çünkü $X$ bir halkanın spektrumu olmak zorunda değildir. Demek ki $\operatorname{id}_X$, izin verilen test noktalarından biri değildir.
 
-::: theorem thm:fop-rings (Değerleri halkalarda olan noktalar bir morfizmayı belirler)
+::: theorem thm:fop-rings (Değerleri halkalarda olan noktalar bir morfizmayı belirler) {lean="none: the proof is long and is left to a later pass"}
 $k$ bir halka, $X$ ve $Y$ de $k$-şemaları olsun. $f$'yi $X(A) \to Y(A)$, $s \mapsto f \circ s$ dönüşümlerinin ailesine gönderen dönüşüm, $X \to Y$ $k$-morfizmalarından, $k$-cebirleri üzerindeki $A \mapsto X(A)$ ve $A \mapsto Y(A)$ funktörleri arasındaki doğal dönüşümlere bir birebir eşlemedir.
 :::
 

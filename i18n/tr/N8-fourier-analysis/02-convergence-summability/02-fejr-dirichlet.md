@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet çekirdeği"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "36dfbff7"
+source_hash: "10f25d0e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:fejr-dirichlet-kernel (Dirichlet çekirdeği)
 $N \ge 0$ için şu trigonometrik polinoma **Dirichlet çekirdeği** (Dirichlet kernel) denir:
 $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
+:::
+
+::: lean def:fejr-dirichlet-kernel
 :::
 
 Bu, N3'teki @eq:baire-dirichlet-kernel çekirdeğidir ve Bölüm 1, $S_N f = D_N * f$ yazdı.

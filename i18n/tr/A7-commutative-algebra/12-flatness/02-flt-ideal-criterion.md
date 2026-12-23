@@ -1,7 +1,7 @@
 ---
 title: "İdeal ölçütü"
 source: content/A7-commutative-algebra/12-flatness/02-flt-ideal-criterion.md
-source_hash: "d6b1b792"
+source_hash: "104d93ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \chi : I \otimes_A M \to \mathbb{Q}/\mathbb{Z}, \qquad \chi(a \otimes m) = f(
 Sağ taraf $a$'ya göre ve $m$'ye göre toplamsaldır ve $f(ra)(m) = (rf(a))(m) = f(a)(rm)$'dir, dolayısıyla $\chi$, A6, @thm:tnsm-universal gereğince vardır. $\mu_I$ birebir olduğundan $\mu_I^+ : M^+ \to (I \otimes_A M)^+$ örtendir (A6, @prop:injf-character). Demek ki $\chi = \psi \mu_I$, yani $f(a)(m) = \psi(am) = (a\psi)(m)$ olan bir $\psi \in M^+$ vardır. O hâlde her $a \in I$ için $f(a) = a\psi$ olur ve $r \mapsto r\psi$, $f$'yi $A$'ya genişletir.
 :::
 
+::: lean thm:flt-ideal-criterion
+:::
+
 ::: figure fig:flt-ideal-criterion {fig=a7-flt-ideal-criterion width=0.85}
 Bir ideal için ölçüt. $\mu_I$ dönüşümü, $I \otimes_A M \to A \otimes_A M$ ile ardından gelen bir izomorfizmadır. Düzlük soldaki çekirdeği sıfır yapar. Aşağıda $A = \mathbb{Z}$, $I = (2)$, $M = \mathbb{Z}/2$ durumu: çekirdek $I \otimes_A M \cong \mathbb{Z}/2$'nin tamamıdır.
 :::
@@ -42,6 +45,9 @@ Bir Dedekind bölgesi, yani boyutu en çok $1$ olan tam kapalı bir Noether böl
 
 ::: proposition prop:flt-dedekind (Dedekind bölgesi üzerinde düz olmak burulmasız olmaktır)
 $A$ bir Dedekind bölgesi olsun. Bir $M$ $A$-modülü ancak ve ancak $0$ dışında burulma elemanı yoksa düzdür.
+:::
+
+::: lean prop:flt-dedekind
 :::
 
 İspat @exr:flt-dedekind alıştırmasındadır. $A_{\mathfrak{m}}$ yerel halkaları cisim ya da ayrık değerleme halkasıdır (@prop:dede-local), dolayısıyla esas ideal bölgeleridir. Orada burulmasız modüller düzdür ve düzlük maksimal ideallerde test edilebilir (@prop:flt-local; onun ispatı bu önermeyi kullanmaz). Özel olarak $\mathbb{Z}[\sqrt{-5}]$'in her ideali, serbest olmayan $(2, 1 + \sqrt{-5})$ ideali de, düzdür.

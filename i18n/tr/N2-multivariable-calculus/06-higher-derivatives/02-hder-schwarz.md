@@ -1,7 +1,7 @@
 ---
 title: Schwarz teoremi
 source: content/N2-multivariable-calculus/06-higher-derivatives/02-hder-schwarz.md
-source_hash: "11fdc231"
+source_hash: "453363d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $U \subseteq \mathbb{R}^n$ açık küme olsun ve $f \colon U \to \mathbb{R}$ fon
 
 ::: proof
 $(i, j)$ elemanı $\partial_j \partial_i f(\mathbf{a})$, $(j, i)$ elemanı $\partial_i \partial_j f(\mathbf{a})$'dır. Diğer koordinatları $\mathbf{a}$'nın koordinatlarına sabitlediğinizde $f$'den elde ettiğiniz, $x_i$ ve $x_j$'nin fonksiyonuna @thm:schwarz teoremini uygulayın.
+:::
+
+::: lean prop:hessian-symmetric
 :::
 
 Süreklilik koşulu atılamaz. Sıradaki örnek Peano'ya aittir.

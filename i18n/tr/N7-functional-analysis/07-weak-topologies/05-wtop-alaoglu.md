@@ -1,7 +1,7 @@
 ---
 title: "Banach-Alaoglu teoremi"
 source: content/N7-functional-analysis/07-weak-topologies/05-wtop-alaoglu.md
-source_hash: "0d41821a"
+source_hash: "059fe611"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ bütün $x, y \in X$ ve $t \in \mathbb{R}$ için. $p \mapsto p(x)$ izdüşümler
 Adım 3: görüntü kompakttır. Kompakt bir uzayın kapalı bir alt kümesi kompakttır (@thm:tcpt-closed-subset), dolayısıyla $\iota(\overline{B}_{X^*})$ kompakttır. Onun homeomorf görüntüsü olan $\overline{B}_{X^*}$ de kompakttır.
 :::
 
+::: lean thm:wtop-alaoglu
+:::
+
 Karmaşık skalerler için aynı ispat, aralıkların yerine $\mathbb{C}$'nin $\{ |z| \le \lVert x \rVert \}$ diskleriyle işler. @fig:wtop-alaoglu içindeki resim, 1. adımı $X = \mathbb{R}^2$ ve üç vektör için gösteriyor.
 
 ::: figure fig:wtop-alaoglu {fig=n7-wtop-alaoglu width=0.6}
@@ -45,6 +48,9 @@ $X$ ayrılabilir bir normlu uzay ve $(x_k)$, $\overline{B}_X$ içinde yoğun bir
 2. $X^*$ içindeki her sınırlı dizinin zayıf-yıldız yakınsak bir alt dizisi vardır.
 :::
 
+::: lean prop:wtop-sequential
+:::
+
 @exr:wtop-sequential ispatı ister. 2\. madde doğrudan bir köşegen akıl yürütmesiyle de ispatlanabilir. $(f_n)$ sınırlı olsun. $f_n(x_1)$ sayıları sınırlıdır, dolayısıyla bir alt dizi $x_1$'de yakınsar. Onun bir alt dizisi $x_2$'de yakınsar ve bu böyle sürer. Köşegen dizi her $x_k$'de yakınsar ve normlar üzerindeki bir sınır her $x \in X$'te yakınsamayı verir.
 
 $\ell^\infty$ uzayı ayrılabilir değildir (@prop:bsp-ellinfty-nonseparable), dolayısıyla yukarıdaki örnek önermeyle çelişmez.
@@ -61,6 +67,9 @@ $K$ kompakt bir metrik uzay ve $\tau \colon K \to K$ sürekli olsun. $K$ üzerin
 $x_0 \in K$ alın ve yörüngenin ampirik ölçüleri $\mu_n = \frac1n \sum_{j=0}^{n-1} \delta_{\tau^j x_0}$ olsun. Her $\mu_n$, $\mu_n(1) = 1$ olan pozitif bir fonksiyoneldir, dolayısıyla $\overline{B}_{C(K)^*}$ içindedir. $C(K)$ uzayı @cor:sw-separable gereğince ayrılabilirdir. @prop:wtop-sequential gereğince bir $\mu_{n_k}$ alt dizisi bir $\mu \in C(K)^*$'a zayıf-yıldız yakınsar. $u \ge 0$ ise $\mu(u) = \lim_k \mu_{n_k}(u) \ge 0$ olur ve $\mu(1) = 1$'dir. Demek ki $\mu$ pozitif bir fonksiyoneldir ve @thm:rmk-dual gereğince bir Radon olasılık ölçüsüdür. $u \in C(K)$ için toplam teleskopiktir:
 $$ \Big| \int u \circ \tau \, d\mu_n - \int u \, d\mu_n \Big| = \frac1n \big| u(\tau^n x_0) - u(x_0) \big| \le \frac{2 \lVert u \rVert_\infty}{n} . $$
 Alt dizi boyunca sol taraf $\big| \int u \circ \tau \, d\mu - \int u \, d\mu \big|$ sayısına, sağ taraf $0$'a yakınsar.
+:::
+
+::: lean prop:wtop-invariant-measure
 :::
 
 Uçları bir çember olacak biçimde yapıştırılmış $[0, 1)$ üzerinde $1$ modülüne göre $\tau x = x + \theta$ dönmesi için ampirik ölçüler hesaplanabilir. Sıradaki algoritma onları $\cos(2 \pi k x)$ fonksiyonlarıyla eşleştirir.

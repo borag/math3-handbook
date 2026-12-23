@@ -1,7 +1,7 @@
 ---
 title: "Ağırlıklar ve ilkel vektörler"
 source: content/A9-lie-algebras/02-sl2-representations/02-sltw-weights.md
-source_hash: "37068edc"
+source_hash: "cf85c105"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ V_\lambda = \{ v \in V : hv = \lambda v \} . $$
 $V_\lambda \ne 0$ ise $\lambda$, $V$'nin bir [ağırlık]{.idx}ıdır ve $V_\lambda$ onun ağırlık uzayıdır.
 :::
 
+::: lean def:sltw-weight
+:::
+
 Demek ki bir ağırlık $h$'nin bir [[eigenvalue|özdeğeridir]], bir ağırlık uzayı ise bir özuzaydır. Ağırlık sözünü kullanırız, çünkü Bölüm 6 $h$'nin yerine birbiriyle değişmeli elemanlardan oluşan bütün bir alt cebir koyar ve orada bir ağırlık bu alt cebir üzerinde bir doğrusal fonksiyondur.
 
 ::: proposition prop:sltw-raise-lower (Yükseltme ve alçaltma)
@@ -26,12 +29,18 @@ $V$, $\mathfrak{sl}_2$ üzerinde bir modül ve $\lambda \in \mathbb{C}$ olsun. O
 $hv = \lambda v$ olsun. Modül kuralı gereğince $h(ev) - e(hv) = [h, e]v = 2ev$'dir, dolayısıyla $h(ev) = \lambda ev + 2ev = (\lambda + 2)ev$'dir. Aynı biçimde $h(fv) = f(hv) + [h, f]v = (\lambda - 2)fv$'dir.
 :::
 
+::: lean prop:sltw-raise-lower
+:::
+
 Yalnızca parantezler kullanılır, dolayısıyla önerme her boyuttaki modüller için, her cisim üzerinde geçerlidir. $ev$ vektörü $0$ olabilir. Önerme $\lambda + 2$'nin bir ağırlık olduğunu söylemez.
 
 ## e'nin sıfırladığı vektörler
 
 ::: definition def:sltw-primitive (İlkel vektör)
 $\mathfrak{sl}_2$ üzerinde bir $V$ modülünde, $hv = \lambda v$ ve $ev = 0$ olan, sıfırdan farklı bir $v \in V$'ye, ağırlığı $\lambda$ olan bir **ilkel vektör** (primitive vector) denir.
+:::
+
+::: lean def:sltw-primitive
 :::
 
 Derecesi $m$ olan polinomların modülünde $x^m$ tek terimlisi, ağırlığı $m$ olan bir ilkel vektördür. Birçok kitap en yüksek ağırlık vektörü ya da maksimal vektör der.
@@ -42,6 +51,9 @@ $\mathfrak{sl}_2(\mathbb{C})$ üzerinde sonlu boyutlu ve sıfırdan farklı her 
 
 ::: proof
 $\mathbb{C}$ cebirsel kapalı olduğundan $h$'nin, $hv = \lambda v$ olan bir $v$ özvektörü vardır. @prop:sltw-raise-lower gereğince $v, ev, e^2v, \dots$ vektörleri $V_\lambda, V_{\lambda+2}, V_{\lambda+4}, \dots$ içindedir. $\lambda + 2j$ sayıları birbirinden farklıdır. Farklı özdeğerlerin özvektörleri doğrusal bağımsızdır, dolayısıyla $e^jv$ vektörlerinin en çok $\dim V$ tanesi $0$ değildir. $j$, $e^jv \ne 0$ olan en büyük indis olsun. O zaman $e^jv$, ağırlığı $\lambda + 2j$ olan bir ilkel vektördür.
+:::
+
+::: lean prop:sltw-primitive-exists
 :::
 
 ::: example ex:sltw-primitive-adjoint (İki modülde ilkel vektörler)
@@ -63,6 +75,9 @@ Her iki kural da operatörler için $[a, bc] = [a, b]c + b[a, c]$ özdeşliğini
 $k$ için geçerli olduklarını varsayalım. Birincisi için $[h, f^{k+1}] = [h, f^k]f + f^k[h, f] = -2kf^{k+1} - 2f^{k+1} = -2(k+1)f^{k+1}$'dir. İkincisi için
 $$ [e, f^{k+1}] = [e, f^k]f + f^k[e, f] = kf^{k-1}(h - k + 1)f + f^kh . $$
 $hf = fh - 2f = f(h - 2)$ olduğundan ilk terim $kf^k(h - 2 - k + 1) = kf^k(h - k - 1)$'dir. Toplam $f^k(kh - k(k + 1) + h) = (k + 1)f^k(h - k)$'dir; bu, $k + 1$ için kuraldır.
+:::
+
+::: lean lem:sltw-commutation
 :::
 
 İspat hiç bölme kullanmaz, dolayısıyla lemma her cisim üzerinde geçerlidir. Ağırlığı $\lambda$ olan bir $v$ ilkel vektörü üzerinde $f^kev$ terimi $0$'dır ve ikinci kural şu biçimi alır:

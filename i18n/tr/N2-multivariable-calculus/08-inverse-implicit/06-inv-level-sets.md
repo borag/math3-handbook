@@ -1,7 +1,7 @@
 ---
 title: Düzey kümeleri ve teğet uzaylar
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "837f0ccc"
+source_hash: "4d5128cf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Bir $S$ düzey kümesinin $\mathbf{a}$ noktasından hangi yönlerde ayrılıp $S
 
 ::: definition def:tangent-space-level-set (Bir düzey kümesinin teğet uzayı)
 $S$, $\mathbb{R}^n$'nin bir kümesi olsun ve $\mathbf{a} \in S$ olsun. Değerleri $S$ içinde olan ve $\boldsymbol{\gamma}(0) = \mathbf{a}$, $\boldsymbol{\gamma}'(0) = \mathbf{v}$ koşullarını sağlayan bir $\delta > 0$ ve $C^1$ sınıfından bir $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ eğrisi varsa, $\mathbb{R}^n$'nin $\mathbf{v}$ vektörüne $S$'nin $\mathbf{a}$'daki bir teğet vektörü denir. $S$'nin $\mathbf{a}$'daki teğet vektörlerinin kümesine $S$'nin $\mathbf{a}$'daki **teğet uzay**ı (tangent space) denir ve $T_{\mathbf{a}}S$ ile gösterilir.
+:::
+
+::: lean def:tangent-space-level-set
 :::
 
 Sıfır vektörü her zaman bir teğet vektördür: sabit eğriyi alın. Bir düzey kümesinin regüler bir noktasında teğet uzay bir alt uzaydır ve onu Jacobi matrisi betimler.

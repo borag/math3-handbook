@@ -1,7 +1,7 @@
 ---
 title: "İkinci dual"
 source: content/N7-functional-analysis/04-hahn-banach/04-hahn-bidual.md
-source_hash: "1623de66"
+source_hash: "4a402d8a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $X^*$ duali bir Banach uzayıdır (@prop:bop-dual-complete), dolayısıyla onun 
 ::: definition def:hahn-bidual (İkinci dual ve kanonik gömme)
 $X$ bir normlu uzay olsun. $X$'in dualinin $X^{**} = (X^*)^*$ dualine $X$'in **ikinci dual**i (bidual) denir. Aşağıdaki $J \colon X \to X^{**}$ dönüşümüne $X$'ten $X^{**}$ içine **kanonik gömme** (canonical embedding) denir:
 $$ (J x)(f) = f(x) \qquad \text{şu fonksiyonellerin her biri için: } f \in X^* . $$
+:::
+
+::: lean def:hahn-bidual
 :::
 
 ## Gömme normu korur
@@ -23,6 +26,9 @@ $X$ bir normlu uzay olsun. $J$ dönüşümü doğrusaldır ve her $x \in X$ içi
 Sabit bir $x$ için $f \mapsto f(x)$ dönüşümü $X^*$ üzerinde doğrusaldır ve $|f(x)| \le \lVert f \rVert \lVert x \rVert$ olur. Demek ki $J x \in X^{**}$ ve $\lVert J x \rVert \le \lVert x \rVert$ olur. Her $f$ doğrusal olduğundan $J$ dönüşümü doğrusaldır. @cor:hahn-separates-points gereğince şu geçerlidir:
 $$ \lVert x \rVert = \max \{ |f(x)| : \lVert f \rVert \le 1 \} = \lVert J x \rVert . $$
 $X$ tam ise, $J$ uzaklıkları koruduğundan, $J(X)$ de tamdır. Bir metrik uzayın tam bir alt uzayı kapalıdır.
+:::
+
+::: lean prop:hahn-bidual-isometry
 :::
 
 ## Gömme örten midir?

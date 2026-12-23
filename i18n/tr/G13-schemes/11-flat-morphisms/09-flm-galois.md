@@ -1,7 +1,7 @@
 ---
 title: "Galois inişi"
 source: content/G13-schemes/11-flat-morphisms/09-flm-galois.md
-source_hash: "4f079c74"
+source_hash: "b2b80115"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ s(cv) = s(c)s(v) \qquad (s \in G,\ c \in L,\ v \in V) . $$ {#eq:flm-semilinea
 
 Sözlük şudur. $L \otimes_K L \to \prod_{s \in G} L$, $a \otimes b \mapsto (s(a)b)_s$ dönüşümü, @thm:ftgt-dedekind gereğince bir izomorfizmadır. Demek ki $L \otimes_K L$-doğrusal bir $\varphi : V \otimes_K L \to L \otimes_K V$ dönüşümü, $\varphi_s(cv) = s(c)\varphi_s(v)$ olan toplamsal $\varphi_s : V \to V$ dönüşümlerinin bir ailesidir ve koçevrim koşulu $\varphi_{st} = \varphi_s\varphi_t$ olur. Bu, bir yarı doğrusal etkidir. Doğrudan bir ispat veriyoruz.
 
-::: theorem thm:flm-galois (Vektör uzayları için Galois inişi)
+::: theorem thm:flm-galois (Vektör uzayları için Galois inişi) {lean="none: Mathlib has no Galois descent for vector spaces"}
 $V$, üzerinde $G$'nin bir yarı doğrusal etkisi olan, herhangi bir boyutta bir $L$-vektör uzayı olsun. O zaman
 $$ \lambda : L \otimes_K V^G \to V, \qquad c \otimes v \mapsto cv $$ {#eq:flm-galois}
 $L$-vektör uzaylarının bir izomorfizmasıdır ve $G$'nin etkileriyle uyumludur. Özel olarak $\dim_K V^G = \dim_L V$'dir.
@@ -46,7 +46,7 @@ $j(z, w) = (-\bar{w}, \bar{z})$ dönüşümü de yarı doğrusaldır, ama $j^2 =
 
 $X$, $K$ üzerinde bir şema olsun. $K$ üzerindeki bir $Y$ şemasına, $Y_L$ ve $X_L$, $L$ üzerinde izomorf ise, $L/K$ genişlemesi için $X$'in bir formu, genel olarak **şemanın formu** (form of a scheme) denir. $K$ üzerindeki iki farklı şema $L$ üzerinde eşit hâle gelebilir ve $G$ grubu farkı görür. $G$, $Y_L = Y \times_{\operatorname{Spec} K} \operatorname{Spec} L$ üzerinde ikinci çarpan aracılığıyla etki eder. $s \in G$ için $\rho_s$, $Y_L$'nin $s^{-1} : L \to L$'den gelen otomorfizması olsun. O zaman $\rho_{st} = \rho_s\rho_t$'dir.
 
-::: proposition prop:flm-galois-morphisms (Morfizmalar iner)
+::: proposition prop:flm-galois-morphisms (Morfizmalar iner) {lean="none: the proof needs Galois descent for vector spaces, which Mathlib does not have"}
 $X$ ve $Y$, $K$ üzerinde şemalar olsun. $f \mapsto f_L$ taban değişimi, $K$ üzerindeki $X \to Y$ morfizmalarından, $L$ üzerindeki, bütün $s \in G$ için $g\rho_s = \rho_sg$ olan $g : X_L \to Y_L$ morfizmalarına bir birebir eşlemedir.
 :::
 

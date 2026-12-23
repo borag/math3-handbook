@@ -1,7 +1,7 @@
 ---
 title: "Schubert varyeteleri"
 source: content/G7-algebraic-varieties/10-grassmannians/06-grsm-schubert.md
-source_hash: "dd226817"
+source_hash: "65872804"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Bu bayrağı sabit tutalım. $W \in \mathrm{Gr}(r, n)$ için $\dim (W \cap E_i)$
 
 ::: definition def:grsm-schubert (Schubert hücresi)
 $0 < r < n$ olsun ve $I \subset \{ 0, \dots, n - 1 \}$'in $r$ elemanı olsun. $W \cap E_i \ne W \cap E_{i + 1}$ olan $i$ sayılarının $I$'nın elemanları olduğu bütün $W \in \mathrm{Gr}(r, n)$'lerin $C_I$ kümesine **Schubert hücresi** (Schubert cell) denir. $C_I$'nın $\mathrm{Gr}(r, n)$ içindeki $X_I$ kapanışına bir **Schubert varyetesi** (Schubert variety) denir.
+:::
+
+::: lean def:grsm-schubert
 :::
 
 ::: theorem thm:grsm-cells (Grassmann varyetesinin hücreleri) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}

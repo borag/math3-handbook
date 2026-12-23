@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/04-total-derivative/exercises.md
-source_hash: "c68da932"
+source_hash: "0f5d9241"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ D(fg)(\mathbf{a})\mathbf{h} = f(\mathbf{a}) \, Dg(\mathbf{a})\mathbf{h} + g(\
 
 ::: exercise exr:tot-product-lean {level=2 lean=true}
 Mathlib'de `HasFDerivAt f f' p`, `f` fonksiyonunun `p` noktasındaki tam türevinin `f'` olduğunu söyler. Burada `f'` sürekli bir doğrusal dönüşümdür. Düzlemi `ℝ × ℝ` çarpım tipi olarak alın ve `ContinuousLinearMap.fst ℝ ℝ ℝ` ile `ContinuousLinearMap.snd ℝ ℝ ℝ` izdüşümlerini kullanın. $f(x, y) = xy$ fonksiyonunun $\mathbf{p} = (p_1, p_2)$ noktasındaki türevinin $p_1 \, \mathrm{snd} + p_2 \, \mathrm{fst}$ olduğunu Lean'de ispatlayın. Sonra @ex:tot-derivative-examples örneğindeki gibi bu dönüşümün $(h, k)$ çiftini $p_1 k + p_2 h$ değerine gönderdiğini ispatlayın.
+:::
+
+::: lean exr:tot-product-lean
 :::
 
 ::: exercise exr:tot-weaker-c1 {level=3}

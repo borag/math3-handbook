@@ -1,7 +1,7 @@
 ---
 title: "Kapalı noktalar"
 source: content/G13-schemes/05-properties-of-morphisms/05-mph-closed-points.md
-source_hash: "c0304ce1"
+source_hash: "3cb23593"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Genel bir şemada kapalı noktalar seyrek olabilir. $\operatorname{Spec}\mathbb{
 
 ## Kapalı noktalar kalan sınıfı cisimlerinden tanınır
 
-::: proposition prop:mph-closed-points (Kapalı noktalar ve kalan sınıfı cisimleri)
+::: proposition prop:mph-closed-points (Kapalı noktalar ve kalan sınıfı cisimleri) {lean="none: the proof is long and is left to a later pass"}
 $S$, bir $k$ cismi için $\operatorname{Spec} k$ ya da $\operatorname{Spec}\mathbb{Z}$ olsun. $X$, $S$ üzerinde yerel olarak sonlu tipli bir şema olsun.
 
 1. $S = \operatorname{Spec} k$ için bir $x \in X$ noktası, ancak ve ancak $\kappa(x)$, $k$'nin sonlu bir genişlemesi ise kapalıdır. $S = \operatorname{Spec}\mathbb{Z}$ için bir $x$ noktası, ancak ve ancak $\kappa(x)$ sonlu bir cisim ise kapalıdır.
@@ -47,7 +47,7 @@ Cebirsel kapalı bir $k$ cismi için 1. madde $\kappa(x) = k$ verir ve @lem:schm
 
 $k$ bir cisim ve $X$, $k$ üzerinde yerel olarak sonlu tipli olsun. Bir $x$ kapalı noktasının *derecesi* $[\kappa(x) : k]$'dir. $k = \mathbb{F}_q$ için $N_d$, $X$'in derecesi $d$ olan kapalı noktalarının sayısı olsun.
 
-::: proposition prop:mph-count (Değerli noktalar ve kapalı noktalar)
+::: proposition prop:mph-count (Değerli noktalar ve kapalı noktalar) {lean="none: the proof is long and is left to a later pass"}
 $X$, $\mathbb{F}_q$ üzerinde sonlu tipli bir şema olsun. O zaman her $N_d$ sonludur ve $\mathbb{F}_{q^n}$ değerli noktaların sayısı için şu geçerlidir:
 $$ |X(\mathbb{F}_{q^n})| = \sum_{d \mid n} d\,N_d . $$ {#eq:mph-count}
 Burada $X(\mathbb{F}_{q^n})$, $\operatorname{Spec}\mathbb{F}_{q^n} \to X$ $\mathbb{F}_q$-morfizmalarının kümesini gösterir.

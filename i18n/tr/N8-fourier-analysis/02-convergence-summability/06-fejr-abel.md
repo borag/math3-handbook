@@ -1,7 +1,7 @@
 ---
 title: "Abel ortalamaları ve Poisson çekirdeği"
 source: content/N8-fourier-analysis/02-convergence-summability/06-fejr-abel.md
-source_hash: "2a143f7e"
+source_hash: "49f83675"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir seriyi toplamanın ikinci bir yolu, terimlerini $r < 1$'in kuvvetleriyle kü
 ::: definition def:fejr-abel-mean (Abel ortalaması)
 $\sum_{n \ge 0} a_n$, $0 \le r < 1$ için $\sum_n a_n r^n$ yakınsak olan bir karmaşık sayı serisi olsun. $A(r) = \sum_{n \ge 0} a_n r^n$ sayısına serinin $r$'deki **Abel ortalaması** (Abel mean) denir; $r \to 1-$ iken $A(r) \to s$ ise seri $s$'ye Abel toplanabilirdir. Çember üzerinde integrallenebilir bir $f$ için Fourier serisinin Abel ortalamaları şunlardır:
 $$ A_r f(\theta) = \sum_{n \in \mathbb{Z}} r^{|n|} \hat f(n) e^{in\theta} . $$ {#eq:fejr-abel-mean}
+:::
+
+::: lean def:fejr-abel-mean
 :::
 
 Burada Fourier serisi, $a_0 = \hat f(0)$ ve $a_n = \hat f(n) e^{in\theta} + \hat f(-n) e^{-in\theta}$ ile $\sum_{n \ge 0} a_n$ olarak okunur; kısmi toplamları $S_N f(\theta)$'lardır. $|\hat f(n)| \le \lVert f \rVert_1$ olduğundan @eq:fejr-abel-mean, $r < 1$ için mutlak yakınsar.

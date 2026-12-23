@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/N2-multivariable-calculus/15-stokes-gauss/exercises.md
-source_hash: "355620f6"
+source_hash: "1ceeffa1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -117,6 +117,9 @@ $z$ ekseni boyunca uzanan uzun, doğru bir telden elektrik akımı geçiyor. Sab
 
 ::: exercise exr:sg-gauss-lean {level=3 lean=true}
 Mathlib, $\mathbb{R}^{n+1}$ içindeki bir kutu üzerinde diverjans teoremini `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` ile ispatlar [@mathlib2026]. Bu ifadede uzay `Fin (n + 1) → ℝ`, kutu `Set.Icc a b` ve alan, değerleri `Fin (n + 1) → E` içinde olan tek bir `f` fonksiyonu ile onun `f'` türevidir. Sınır terimi, her `i` koordinatı için `i`'ye ortogonal iki yüz üzerindeki integrallerin farklarının toplamıdır ve `Fin.insertNth` ile `Fin.succAbove` kullanılarak yazılır. Adı üs işaretiyle (prime) biten varyant, her koordinat için bir fonksiyondan oluşan bir aile alır. Varsayımlar, alanın türevinin olmadığı sayılabilir bir noktalar kümesine izin verir. $n = 2$ ve boş kötü nokta kümesiyle teoremi kullanarak, $\mathbb{R}^3$'ün tamamında $C^1$ sınıfından olan bir alan için @thm:gauss-box sonucunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:sg-gauss-lean
 :::
 
 ::: exercise exr:sg-gauss-charge {level=4 source=gauss1813}

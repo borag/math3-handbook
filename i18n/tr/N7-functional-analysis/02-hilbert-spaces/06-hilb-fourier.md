@@ -1,7 +1,7 @@
 ---
 title: "Fourier serileri ve Haar sistemi"
 source: content/N7-functional-analysis/02-hilbert-spaces/06-hilb-fourier.md
-source_hash: "f53f79cf"
+source_hash: "ea8d3407"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $n \in \mathbb{Z}$ için $e_n(x) = e^{i n x}$ fonksiyonları, $\langle f, g \ran
 Ortonormallik doğrudan bir integral hesabıdır. Tamlık için $f$'ye $L^2$'de kompakt destekli sürekli bir fonksiyonla yaklaşın, bu fonksiyonu $\pm \pi$ noktalarında sıfır olacak biçimde kırpın ve sonuca bir trigonometrik polinomla düzgün olarak yaklaşın (@cor:sw-trigonometric). Ayrıntıları @exr:hilb-trig-complete verir.
 :::
 
+::: lean thm:hilb-trig-complete
+:::
+
 @thm:hilb-parseval gereğince her $f \in L^2[-\pi, \pi]$, $L^2$ normunda Fourier serisinin toplamıdır ve $\lVert f \rVert^2 = \sum_{n \in \mathbb{Z}} |\langle e_n, f \rangle|^2$ olur.
 
 ::: proposition prop:hilb-basel (Karelerin terslerinin toplamı)
@@ -36,6 +39,9 @@ $$ \sum_{n = 1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 
 ::: proof
 Parseval özdeşliğini $f(x) = x$ fonksiyonuna uygulayın. Katsayılar $c_0 = 0$ ve $n \ne 0$ için $|c_n|^2 = \frac{1}{n^2}$ eşitliklerini sağlar; ayrıca $\lVert f \rVert^2 = \frac{1}{2\pi} \int_{-\pi}^{\pi} x^2 \, dx = \frac{\pi^2}{3}$ olur. Demek ki $\frac{\pi^2}{3} = \sum_{n \ne 0} \frac{1}{n^2} = 2 \sum_{n \ge 1} \frac{1}{n^2}$ olur.
+:::
+
+::: lean prop:hilb-basel
 :::
 
 Aynı adımlar, katsayıları $c_0 = \frac{\pi^2}{3}$ ve $c_n = \frac{2 (-1)^n}{n^2}$ olan $x^2$ ile @exr:hilb-basel-four alıştırmasında $\sum 1/n^4 = \pi^4/90$ sonucunu verir.
@@ -58,6 +64,9 @@ Aynı düzeydeki iki Haar fonksiyonunun destekleri ayrıktır. $j < j'$ olan iki
 
 ::: proposition prop:hilb-haar-complete (Haar sistemi tamdır)
 Haar sistemi, $L^2[0, 1]$ uzayının bir tam ortonormal sistemidir. Her $n$ için $V_n$, her $[m 2^{-n}, (m + 1) 2^{-n})$ aralığında sabit olan basamak fonksiyonlarının uzayı olsun. $V_n$, $1$ ile $j < n$ olan $\psi_{j,k}$ fonksiyonlarının germesidir ve $P_{V_n} f$ izdüşümü, bu aralıkların her birinde $f$'nin ortalama değerini alır.
+:::
+
+::: lean prop:hilb-haar-complete
 :::
 
 İspatı @exr:hilb-haar-complete verir. $1$ ve $j < n$ olan $\psi_{j,k}$ fonksiyonları $V_n$'nin $2^n$ ortonormal vektörüdür ve $V_n$'lerin birleşimi yoğundur.

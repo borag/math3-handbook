@@ -1,7 +1,7 @@
 ---
 title: "Açık dönüşüm teoremi"
 source: content/N7-functional-analysis/05-baire-at-work/03-omap-open-mapping.md
-source_hash: "a5d89781"
+source_hash: "ed62a838"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $X$ ve $Y$ Banach uzayları ve $T \in B(X, Y)$ örten olsun.
 
 1. $T$, $X$'in her açık kümesini $Y$'nin açık bir kümesine gönderir.
 2. Şu koşulu sağlayan bir $c$ sabiti vardır: her $y \in Y$, $\lVert x \rVert \le c \lVert y \rVert$ olan bir $x$ için $T x$'tir.
+:::
+
+::: lean thm:omap-open-mapping
 :::
 
 Bu teoreme **Banach uzayları için açık dönüşüm teoremi** (open mapping theorem for Banach spaces) denir. İspatın üç adımı vardır. Birinci adım $Y$'nin tamlığını ve Baire teoremini kullanır. İkinci adım $X$'in tamlığını kullanır.

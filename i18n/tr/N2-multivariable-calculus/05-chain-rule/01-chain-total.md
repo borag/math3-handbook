@@ -1,7 +1,7 @@
 ---
 title: Tam türevler için zincir kuralı
 source: content/N2-multivariable-calculus/05-chain-rule/01-chain-total.md
-source_hash: "5d8ca7b2"
+source_hash: "860f2e1a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ $$ \nabla(f + g)(\mathbf{a}) = \nabla f(\mathbf{a}) + \nabla g(\mathbf{a}), \qqu
 
 ::: proof
 $\mathbf{F} = (f, g) \colon U \to \mathbb{R}^2$ dönüşümü, bileşenleri türevlenebilir olduğundan $\mathbf{a}$ noktasında türevlenebilirdir ve Jacobi matrisinin satırları $\nabla f(\mathbf{a})^{\mathsf T}$ ve $\nabla g(\mathbf{a})^{\mathsf T}$'dir. Şimdi $f + g = s \circ \mathbf{F}$ ve $fg = p \circ \mathbf{F}$ olur ve iki formül @thm:chain-rule-rn ile elde edilir: $s$'nin satırı $(1, 1)$, $p$'nin $(f(\mathbf{a}), g(\mathbf{a}))$ noktasındaki satırı $(g(\mathbf{a}), f(\mathbf{a}))$'dır.
+:::
+
+::: lean prop:chain-sum-product
 :::
 
 ::: check chk:chain-rule

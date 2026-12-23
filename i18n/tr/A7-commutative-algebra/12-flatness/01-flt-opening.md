@@ -1,7 +1,7 @@
 ---
 title: "Sıçramayan aileler"
 source: content/A7-commutative-algebra/12-flatness/01-flt-opening.md
-source_hash: "7b11d316"
+source_hash: "47d6cd3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm boyunca halkalar değişmelidir ve $1$ içerir; $k$ bir cisimdir. Sıfı
 
 ::: definition def:flt-flat-hom (Düz halka homomorfizması)
 $\varphi : A \to B$ bir halka homomorfizması olsun. $ab = \varphi(a)b$ ile $B$ düz bir $A$-modülü ise $\varphi$'ye **düz halka homomorfizması** (flat ring homomorphism) denir. $B$, $A$ üzerinde düzdür de deriz.
+:::
+
+::: lean def:flt-flat-hom
 :::
 
 $A \to S^{-1}A$ yerelleştirmeleri düzdür (A6, @prop:injf-localization-exact). $A \to A[x_1, \dots, x_n]$ de öyledir, çünkü tek terimliler bir taban oluşturur ve serbest modüller düzdür (A6, @prop:injf-projective-flat).

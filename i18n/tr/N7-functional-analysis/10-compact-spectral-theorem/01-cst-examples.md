@@ -1,7 +1,7 @@
 ---
 title: "Titreşen bir tel"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/01-cst-examples.md
-source_hash: "2426c7c5"
+source_hash: "8611e023"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\lambda \in \mathbb{C}$ ve $u$, $[0, 1]$ üzerinde sürekli bir fonksiyon olsun
 
 ::: proof
 $u$'nun problemi çözdüğünü varsayın. $f = \lambda u$ fonksiyonu süreklidir ve $u$ da $K f$ de $w(0) = w(1) = 0$ ile $-w'' = f$ denklemini çözer. Bunların $d$ farkı için $d'' = 0$'dır, dolayısıyla $d$ doğrusaldır ve $0$ ile $1$'de sıfırdır. Demek ki $u = K f = \lambda K u$ olur. Tersine, $u = \lambda K u$ olsun. O zaman $\lambda u$ sürekli olmak üzere $u = K(\lambda u)$'dur, dolayısıyla $u$ iki kez sürekli türevlenebilirdir, $-u'' = \lambda u$ ve $u(0) = u(1) = 0$ olur.
+:::
+
+::: lean prop:cst-string
 :::
 
 $\lambda \ne 0$ için $u = \lambda K u$ eşitliği, $\mu = 1/\lambda$ ile $K u = \mu u$ olduğunu söyler. Kısım 9.6, $K$'nin bütün özdeğerlerini bu yolla buldu: $\mu_n = 1/(n^2 \pi^2)$'dir ve $\mu_n$'nin özuzayı $\sin(n \pi x)$ ile gerilir. @fig:cst-eigenvalues içindeki resim bunları gerçek doğru üzerinde gösteriyor. Pozitiftirler, azalırlar ve $0$'a yakınsarlar; $0$, $\sigma(K)$'nin içindedir, ama bir özdeğer değildir.

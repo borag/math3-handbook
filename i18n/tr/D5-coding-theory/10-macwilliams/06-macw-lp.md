@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal programlama sınırı"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "4f2bd8dd"
+source_hash: "640ee96c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Uzunluğu $n$ ve en küçük uzaklığı $d$ olan bir kod ne kadar büyük olabi
 
 ::: definition def:macw-distance-distribution (Uzaklık dağılımı)
 $C$, $q \ge 2$ harfli bir alfabe üzerinde uzunluğu $n$ olan kelimelerin boş olmayan bir kümesi olsun. Uzaklık dağılımı $(A_0, \dots, A_n)$'dir; burada $A_i$, $d(u, u') = i$ olan $(u, u') \in C \times C$ ikililerinin sayısının $1/|C|$ katıdır.
+:::
+
+::: lean def:macw-distance-distribution
 :::
 
 Yine $A_0 = 1$ ve $\sum_i A_i = |C|$'dir. $A_i$'ler ortalamalardır, dolayısıyla tam sayı olmaları gerekmez. Doğrusal bir kod için $d(u, u') = \operatorname{wt}(u - u')$'dir ve her kod kelimesi $|C|$ yolla bir farktır. Demek ki uzaklık dağılımı ağırlık dağılımıdır. Doğrusal olmayan bir kodun dual kodu yoktur, ama dönüşüm yine anlamlıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Döndürme altında kapalı kodlar"
 source: content/D5-coding-theory/06-cyclic-codes/01-cycc-opening.md
-source_hash: "d209c485"
+source_hash: "8292196f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Bu bölümde konumların numaraları $0, 1, \dots, n - 1$'dir ve onları $n$ mod
 
 ::: definition def:cycc-cyclic (Devirli kod)
 $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ olan doğrusal bir kod olsun. Her $(c_0, c_1, \dots, c_{n-1})$ kod kelimesi için kaydırılmış $(c_{n-1}, c_0, \dots, c_{n-2})$ kelimesi de bir kod kelimesi olduğunda $C$'ye **devirli kod** (cyclic code) denir.
+:::
+
+::: lean def:cycc-cyclic
 :::
 
 ::: example ex:cycc-first (Devirli olan ve olmayan kodlar)

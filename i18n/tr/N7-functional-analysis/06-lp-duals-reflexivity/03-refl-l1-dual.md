@@ -1,7 +1,7 @@
 ---
 title: "$L^1$ ve $L^\\infty$ uzaylarının dualleri"
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/03-refl-l1-dual.md
-source_hash: "76b329e8"
+source_hash: "ab45de9d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $p = 1$ için eşlenik üs $q = \infty$'dur. Ölçü $\sigma$-sonlu iken $L^1$'i
 
 ::: theorem thm:refl-l1-dual ($L^1$ uzayının duali)
 $\mu$ $\sigma$-sonlu bir ölçü olsun. Her $\varphi \in L^1(\mu)^*$ için $\varphi = \varphi_g$ olan tek bir $g \in L^\infty(\mu)$ vardır ve $\lVert g \rVert_\infty = \lVert \varphi \rVert$ olur. Demek ki $g \mapsto \varphi_g$, $L^\infty(\mu)$'den $L^1(\mu)^*$ üzerine bir izometrik izomorfizmadır.
+:::
+
+::: lean thm:refl-l1-dual
 :::
 
 İspat, bir adımı değiştirilmiş hâliyle @thm:refl-lp-dual teoreminin ispatıdır ve @exr:refl-l1-dual onu $[0, 1]$ üzerinde yapar. $\nu(A) = \varphi(\mathbf{1}_A)$ işaretli ölçüsü ve onun $g$ yoğunluğu önceki gibi bulunur. $g$ üzerindeki sınır, yeni türden bir test fonksiyonundan gelir. $\mu\{ |g| > c \} > 0$ ise, @prop:refl-holder-norm önermesinin ispatındaki gibi, sonlu pozitif ölçülü bir $B$ alt kümesi $f = \mu(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$ verir. O zaman $c \le \varphi(f) \le \lVert \varphi \rVert$ olur. Sonra $\sigma$-sonlu bir ölçü, önceki ispatın Adım 2'sini sözcüğü sözcüğüne gerektirir.
@@ -34,6 +37,9 @@ $\Lambda$ fonksiyoneli $L^\infty[0, 1]$ üzerinde sınırlıdır ve $\lVert \Lam
 $\lVert \Lambda \rVert \le 1$ ve $\Lambda(\mathbf{1}) = 1$'dir. $h \in L^1$ için $\Lambda = \varphi_h$ olduğunu varsayın. $0 < c < 1$ olsun. $n > 1/c$ için $[0, \frac1n]$ aralığı $[c, 1]$ ile kesişmez, dolayısıyla $a_n(\mathbf{1}_{[c, 1]}) = 0$ ve $\Lambda(\mathbf{1}_{[c, 1]}) = 0$ olur. Buradan her $c \in (0, 1)$ için $\int_c^1 h = 0$ çıkar. $c \to 0$ iken baskın yakınsaklık $\int_0^1 h = 0$ verir. Ama $\int_0^1 h = \varphi_h(\mathbf{1}) = \Lambda(\mathbf{1}) = 1$'dir; bu bir çelişkidir. $h \mapsto \varphi_h$ normları koruduğundan ve $L^1$ tam olduğundan $L^1$'in görüntüsü kapalıdır.
 :::
 
+::: lean prop:refl-linfty-dual
+:::
+
 @exr:refl-linfty-dual-hb son iddiayı, Hahn-Banach teoremiyle ve Banach limiti olmadan yeniden ispatlar ve $\Lambda$'nın $L^1$'in görüntüsüne uzaklığını bulur.
 
 ## Sonlu toplamsal ölçüler
@@ -44,6 +50,9 @@ $L^\infty$ üzerindeki her fonksiyonel böyle bir küme fonksiyonundan gelir. $\
 
 ::: theorem thm:refl-ba ($L^\infty$ uzayının duali)
 $\mu$ bir ölçü olsun. $\lambda \mapsto \big( f \mapsto \int f \, d\lambda \big)$ dönüşümü, $\operatorname{ba}(\mu)$'den $L^\infty(\mu)^*$ üzerine bir izometrik izomorfizmadır. $\mu$ $\sigma$-sonlu ise fonksiyonel, ancak ve ancak $\lambda$ sayılabilir toplamsal ise, bir $h \in L^1(\mu)$ için $\varphi_h$'dir.
+:::
+
+::: lean thm:refl-ba
 :::
 
 Sayılabilir toplamsal bir $\lambda$, $\lambda \ll \mu$ olan işaretli bir ölçü olduğundan, son kısım @thm:radn-radon-nikodym teoreminden çıkar. $\mathbb{N}$ üzerindeki sayma ölçüsü için $L^\infty$ uzayı $\ell^\infty$'dur. Duali, $\mathbb{N}$'nin alt kümeleri üzerindeki sınırlı toplamsal fonksiyonlardan oluşur ve $\ell^1$ sayılabilir toplamsal olanları verir. Bir Banach limiti, her sonlu kümede sıfır olan toplamsal bir fonksiyon verir.

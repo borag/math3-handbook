@@ -1,7 +1,7 @@
 ---
 title: "Filtrasyonlar ve dereceli cebirler"
 source: content/A9-lie-algebras/10-enveloping-pbw/03-pbw-filtrations.md
-source_hash: "a60d8297"
+source_hash: "945a0a99"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tensör cebirinin bir derecesi vardır: $T(L)$, $T^p(L)$ parçalarının direkt 
 
 ::: definition def:pbw-filtered (Filtrelenmiş cebir)
 $1 \in A_0$, $\bigcup_p A_p = A$ ve bütün $p, q \ge 0$ için $A_pA_q \subseteq A_{p+q}$ olacak biçimde $A_0 \subseteq A_1 \subseteq A_2 \subseteq \cdots$ alt uzaylarıyla birlikte verilen bir $A$ cebirine **filtrelenmiş cebir** (filtered algebra) denir. $A_{-1} = 0$ koyarız.
+:::
+
+::: lean def:pbw-filtered
 :::
 
 $n$ değişkenli polinomlar dereceyle filtrelenir. $A_1(k)$ Weyl cebiri (@def:lmod-weyl-algebra) bir diferansiyel operatörün mertebesiyle, yani içindeki en büyük $\partial$ kuvvetiyle filtrelenir. $U(L)$ için şunu alırız:

@@ -1,7 +1,7 @@
 ---
 title: "Kullanımlar"
 source: content/N7-functional-analysis/11-banach-algebras/07-gelf-applications.md
-source_hash: "5233e00a"
+source_hash: "340e2515"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $g \in C[0, 1]$ olsun ve $L^2[0, 1]$ üzerinde $M_g f = g f$ olsun. O zaman $M_g
 
 ::: proof
 $C[0, 1]$'den $B(L^2[0, 1])$'e $h \mapsto M_h$ dönüşümü doğrusal ve çarpımsaldır; $M_1 = I$ ve $u(x) = x$ için $M_u = M$'dir. $\langle M_h f, k \rangle = \int_0^1 \overline{h f} \, k \, dx = \langle f, M_{\overline{h}} k \rangle$ olduğundan $M_h^* = M_{\overline{h}}$ eşitliğini sağlar. @prop:bop-mult-norm gereğince $\lVert M_h \rVert$, $|h|$'nin esas supremumudur. Sürekli bir $h$ için bu $\max |h|$'dir, çünkü uzunluğu pozitif olan bir aralıkta $|h| > \max |h| - \varepsilon$'dur. @thm:gelf-functional-calculus teoremindeki teklik gereğince her $h \in C[0, 1]$ için $M_h = h(M)$ olur. O zaman @prop:gelf-spectral-mapping, $\sigma(M_g) = g(\sigma(M)) = g([0, 1])$ verir.
+:::
+
+::: lean cor:gelf-multiplication
 :::
 
 Bu, @exr:sptr-multiplication-continuous alıştırmasının 1. maddesidir, ama şimdi genel teorinin bir sonucu olarak. $M$'nin fonksiyonel hesabı çarpmadır: $\sqrt{M} = M_{\sqrt{x}}$'tir ve $|e^{i t x}| = 1$ olduğundan gerçek $t$ için $e^{i t M} = M_{e^{i t x}}$ üniterdir.

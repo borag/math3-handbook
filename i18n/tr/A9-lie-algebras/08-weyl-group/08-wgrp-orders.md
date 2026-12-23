@@ -1,7 +1,7 @@
 ---
 title: "Mertebeler ve Coxeter sayısı"
 source: content/A9-lie-algebras/08-weyl-group/08-wgrp-orders.md
-source_hash: "37a798e1"
+source_hash: "2bb00a24"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Bu, tabanları bunlar olan kök sistemlerimiz olduğunu bilmek için yeter. $\Ph
 
 ::: definition def:wgrp-coxeter-number (Coxeter sayısı)
 $\Phi$, tabanı $\alpha_1, \dots, \alpha_\ell$ olan indirgenemez bir kök sistemi olsun. $W$'nin $c = s_1s_2\cdots s_\ell$ elemanının $h_W$ mertebesine, $\Phi$ **kök sisteminin Coxeter sayısı** (Coxeter number of a root system) denir.
+:::
+
+::: lean def:wgrp-coxeter-number
 :::
 
 $A_2$'de $c = s_1s_2$ elemanı $120^\circ$ açılı bir dönmedir, dolayısıyla $h_W = 3$'tür (@fig:wgrp-coxeter-element-a2).

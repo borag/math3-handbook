@@ -1,7 +1,7 @@
 ---
 title: "Uç nokta ve iki ağırlık"
 source: content/N13-harmonic-analysis/01-maximal-function/06-hmx-endpoint.md
-source_hash: "6f03854b"
+source_hash: "0218809e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $(0, \frac12)$ üzerinde $f(x) = \frac{1}{x \log^2 x}$, başka yerlerde $f = 0$ 
 
 $t > 0$ için $\log^+ t = \max(\log t, 0)$ ve $0 \cdot \log^+ 0 = 0$ yazın.
 
-::: theorem thm:hmx-llogl ($L \log L$ ve maksimal fonksiyon)
+::: theorem thm:hmx-llogl ($L \log L$ ve maksimal fonksiyon) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 $f \in L^1(\mathbb{R}^n)$ bir $B$ yuvarının dışında $0$ olsun. O zaman $Mf$, ancak ve ancak $|f| \log^+ |f|$ integrallenebilir ise $B$ üzerinde integrallenebilirdir.
 :::
 
@@ -46,7 +46,7 @@ Son adımda $\alpha = c\beta$ koyduk ve @eq:hmx-inside-outside eşitsizliğini k
 
 Bir ağırlık, $L^1_{\mathrm{loc}}(\mathbb{R}^n)$'de bir $w \ge 0$ fonksiyonudur. $w(E) = \int_E w \, dx$ yazarız. Bölüm 9, $M$'nin $w \, dx$ ölçüsünün $L^p$'si üzerinde sınırlı olduğu ağırlıkları bulur. Sağ tarafta başka bir ağırlığa izin verilirse $w$ üzerinde hiçbir koşul gerekmez.
 
-::: theorem thm:hmx-weighted (Fefferman-Stein eşitsizliği)
+::: theorem thm:hmx-weighted (Fefferman-Stein eşitsizliği) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 Yalnızca $n$'ye bağlı öyle bir $C$ sabiti vardır ki her $w$ ağırlığı, her ölçülebilir $f$ ve her $\alpha > 0$ için
 $$ w(\{Mf > \alpha\}) \le \frac{C}{\alpha} \int |f| \, Mw \, dx , $$ {#eq:hmx-weighted-weak}
 ve $1 < p < \infty$ için

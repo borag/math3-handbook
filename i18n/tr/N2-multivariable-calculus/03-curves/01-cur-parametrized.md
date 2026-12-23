@@ -1,7 +1,7 @@
 ---
 title: Parametrize eğriler
 source: content/N2-multivariable-calculus/03-curves/01-cur-parametrized.md
-source_hash: "55a140f7"
+source_hash: "c5467c37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \boldsymbol{\gamma}'(t) = \lim_{h \to 0} \frac{\boldsymbol{\gamma}(t + h) - \
 bu vektörün $\lVert \boldsymbol{\gamma}'(t) \rVert$ normu da eğrinin $t$ noktasındaki hızıdır. Her koordinat $C^k$ sınıfındaysa eğri $C^k$ sınıfındadır (@def:class-ck).
 :::
 
+::: lean def:cur-velocity
+:::
+
 $(\boldsymbol{\gamma}(t + h) - \boldsymbol{\gamma}(t))/h$ oranı, bir kirişin vektörünün kirişin uçları arasındaki süreye bölünmesidir. Bu yüzden hız vektörü eğri boyunca, hareket yönünü gösterir ve uzunluğu noktanın ne hızla ilerlediğidir. N1'deki kurallar koordinat koordinat geçerlidir: $(\boldsymbol{\gamma} + \boldsymbol{\delta})' = \boldsymbol{\gamma}' + \boldsymbol{\delta}'$, $(c\boldsymbol{\gamma})' = c\boldsymbol{\gamma}'$ ve türevlenebilir bir $\varphi$ gerçek fonksiyonu için $(\boldsymbol{\gamma} \circ \varphi)'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$ zincir kuralı. Çarpım kuralı iç çarpım ve vektörel çarpım için de geçerlidir:
 $$ (\boldsymbol{\gamma} \cdot \boldsymbol{\delta})' = \boldsymbol{\gamma}' \cdot \boldsymbol{\delta} + \boldsymbol{\gamma} \cdot \boldsymbol{\delta}' , \qquad (\boldsymbol{\gamma} \times \boldsymbol{\delta})' = \boldsymbol{\gamma}' \times \boldsymbol{\delta} + \boldsymbol{\gamma} \times \boldsymbol{\delta}' . $$ {#eq:cur-product-rules}
 İki çarpımın her koordinatı, koordinatların çarpımlarının bir toplamıdır ve N1'deki çarpım kuralı (@thm:derivative-rules) her terime uygulanır.
@@ -42,6 +45,9 @@ $$ (\boldsymbol{\gamma} \cdot \boldsymbol{\delta})' = \boldsymbol{\gamma}' \cdot
 
 ::: definition def:regular-curve (Regüler eğri)
 $C^1$ sınıfında bir $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ eğrisi, her $t \in I$ için $\boldsymbol{\gamma}'(t) \ne \mathbf{0}$ ise eğriye **regüler** (regular) denir. O zaman $\boldsymbol{\gamma}$ eğrisinin $t$ anındaki teğet doğrusu $\{\boldsymbol{\gamma}(t) + u\boldsymbol{\gamma}'(t) : u \in \mathbb{R}\}$ doğrusudur ve $\mathbf{T}(t) = \boldsymbol{\gamma}'(t) / \lVert \boldsymbol{\gamma}'(t) \rVert$ vektörü [birim teğet]{.idx} vektördür.
+:::
+
+::: lean def:regular-curve
 :::
 
 Bir fonksiyonun grafiği için teğet doğrusu N1'deki teğet doğrusudur (@def:tangent-line), çünkü doğrultusu olan $(1, f'(t))$ vektörünün eğimi $f'(t)$'dir. Grafikler, doğrular, çemberler ve helisler regüler eğrilerdir. Hız vektörü bir anda $\mathbf{0}$ olan bir eğri orada durup dönebilir.

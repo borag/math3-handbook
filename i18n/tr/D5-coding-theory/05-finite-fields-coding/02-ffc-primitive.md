@@ -1,7 +1,7 @@
 ---
 title: "İlkel polinomlar ve logaritmalar"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "af7cd25e"
+source_hash: "0296654b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:ffc-primitive-polynomial (Sonlu cisim üzerinde ilkel polinom)
 $\mathbb{F}_q$ üzerinde, derecesi $m \ge 1$ olan bir **sonlu cisim üzerinde ilkel polinom** (primitive polynomial over a finite field), $\mathbb{F}_{q^m}^\times$ grubunun bir üretecinin $\mathbb{F}_q$ üzerindeki minimal polinomudur.
+:::
+
+::: lean def:ffc-primitive-polynomial
 :::
 
 Böyle bir $f$ polinomu moniktir ve indirgenemezdir, ayrıca $f(0) \ne 0$'dır. Derecesi $m$'dir, çünkü bir $g$ üretecinin kuvvetleri $\mathbb{F}_{q^m}^\times$'i doldurur. $x$'in $\mathbb{F}_q[x]/(f)$'deki sınıfı bir [[multiplicative-generator|üreteçtir]], çünkü $x \mapsto g$, $\mathbb{F}_{q^m}$ ile bir izomorfizma verir. (A4'te ilkel, içeriği 1 demektir ve bu başka bir kavramdır.)
@@ -73,6 +76,9 @@ $g$, $\mathbb{F}_q^\times$'in bir üreteci olsun. $a \ne 0$ için [[discrete-log
 6. $a$ ile $b$'nin çarpımı, $a = 0$ ya da $b = 0$ ise $0$, değilse $\mathrm{exp}[\mathrm{log}[a] + \mathrm{log}[b]]$'dir
 :::
 
+::: lean alg:ffc-tables
+:::
+
 ```go file=examples/D5/gf/gf.go region=tables
 f.log[0] = -1 // 0 has no logarithm
 a := 1
@@ -91,6 +97,9 @@ Elemanlar logaritmalarıyla saklanıyorsa bir tablo daha toplamları verir.
 
 ::: definition def:ffc-zech (Zech logaritması)
 $g$, $\mathbb{F}_q^\times$'in bir üreteci ve $i$, $q - 1$ modülünde $g^i \ne -1$ olan bir kalan olsun. **Zech logaritması** (Zech logarithm) $Z(i)$, $q - 1$ modülünde $g^{Z(i)} = 1 + g^i$ olan kalandır.
+:::
+
+::: lean def:ffc-zech
 :::
 
 Zech logaritması olmayan tam olarak bir kalan vardır. $q$ tek sayıysa bu kalan $(q - 1)/2$'dir, çünkü $-1$, mertebesi 2 olan elemandır. $q$ çift sayıysa $0$'dır, çünkü $-1 = 1$'dir. $g^j \ne -g^i$ için şunu elde ederiz:

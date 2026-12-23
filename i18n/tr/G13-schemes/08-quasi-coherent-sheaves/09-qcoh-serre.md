@@ -1,14 +1,14 @@
 ---
 title: "Bir burgudan sonra yeterince kesit"
 source: content/G13-schemes/08-quasi-coherent-sheaves/09-qcoh-serre.md
-source_hash: "20987a4c"
+source_hash: "fcbfff01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Global üreteçli demetler
 
-::: definition def:qcoh-globally-generated (Global üreteçli demet)
+::: definition def:qcoh-globally-generated (Global üreteçli demet) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir $\mathcal{F}$ $\mathcal{O}_X$-modülü, filizleri her $x \in X$ için $\mathcal{F}_x$ sapını üreten $s_i \in \Gamma(X, \mathcal{F})$, $i \in I$, kesitleri varsa bir **global üreteçli demet**tir (globally generated sheaf). Buna denk olarak, örten bir $\mathcal{O}_X^{(I)} \to \mathcal{F}$ morfizması vardır.
 :::
 
@@ -20,7 +20,7 @@ Global üreteçli bir demetin bir geri çekmesi, $f^\ast s_i$ kesitleriyle, glob
 
 $A$ bir Noether halkası ve $i : X \to \mathbb{P}^n_A$ bir kapalı alt şema olsun. $\mathcal{O}_X(1) = i^\ast\mathcal{O}(1)$ koyarız. Bir $\mathcal{F}$ $\mathcal{O}_X$-modülü ve $m \in \mathbb{Z}$ için $\mathcal{F}(m) = \mathcal{F} \otimes i^\ast\mathcal{O}(m)$ olsun. $x_j$ koordinatı, $\mathcal{O}_X(1)$'in yine $x_j$ dediğimiz bir kesitini verir.
 
-::: theorem thm:qcoh-serre (Bir burgudan sonra yeterince kesit)
+::: theorem thm:qcoh-serre (Bir burgudan sonra yeterince kesit) {lean="none: the statement uses the twisting sheaves on Proj, which this library has not stated yet"}
 $A$ bir Noether halkası, $X$, $n \ge 0$ olmak üzere $\mathbb{P}^n_A$'nın bir kapalı alt şeması ve $\mathcal{F}$, $X$ üzerinde bir koherent demet olsun.
 
 1. Öyle bir $m_0$ vardır ki her $m \ge m_0$ için $\mathcal{F}(m)$ demeti sonlu sayıda global kesitle üretilir.
@@ -44,7 +44,7 @@ $U_0 \subset \mathbb{P}^1$ üzerindeki $t = (x_1/x_0)^3$ kesiti ve $x_0$'ın kuv
 
 Sonlu tip olmadan 1. madde geçersizdir: $\mathbb{P}^1_k$ üzerinde $\bigoplus_{d \ge 1} \mathcal{O}(-d)$'nin hiçbir burgusu global üreteçli değildir.
 
-::: corollary cor:qcoh-graded-presentation (Matrislerle koherent demetler)
+::: corollary cor:qcoh-graded-presentation (Matrislerle koherent demetler) {lean="none: the statement uses coherent sheaves, which this library has not stated yet"}
 $A$ bir Noether halkası ve $\mathcal{G}$, $\mathbb{P}^n_A$ üzerinde bir koherent demet olsun. Bir tam dizi vardır:
 $$ \bigoplus_{j = 1}^{q} \mathcal{O}(-b_j) \xrightarrow{\ \Phi\ } \bigoplus_{i = 1}^{p} \mathcal{O}(-a_i) \longrightarrow \mathcal{G} \longrightarrow 0 , $$ {#eq:qcoh-graded-presentation}
 burada $\Phi$, $(i, j)$ yerindeki elemanı $S_{b_j - a_i}$'de olan bir matristir.

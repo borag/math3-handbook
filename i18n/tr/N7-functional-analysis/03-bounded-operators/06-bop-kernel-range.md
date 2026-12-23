@@ -1,7 +1,7 @@
 ---
 title: "Çekirdekler ve görüntü kümeleri"
 source: content/N7-functional-analysis/03-bounded-operators/06-bop-kernel-range.md
-source_hash: "95e40b33"
+source_hash: "05d4e415"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Yoğunluk için $u \in L^2[0, 1]$ ve $\varepsilon > 0$ olsun. $u$'yu $0$ ile $\m
 $1$ sabiti $R$ içinde değildir. Hemen her yerde $1$'e eşit olan sürekli bir $F$ her yerde $1$'e eşittir, dolayısıyla $F(0) \ne 0$ olur. Kapalı olan yoğun bir alt uzay bütün uzaydır, dolayısıyla $R$ kapalı değildir.
 :::
 
+::: lean prop:bop-volterra-range
+:::
+
 @fig:bop-range içindeki resim, $R$'nin fonksiyonlarının $R$ dışındaki bir fonksiyona nasıl yaklaştığını gösteriyor. $u = \mathbb{1}_{[1/2, 1]}$ basamağı $\frac12$'de sıçrar. $F_n$ rampası $\frac12$'ye kadar $0$'dır, doğrusal olarak yükselip $\frac12 + \frac1n$ noktasında $1$ olur ve sonra $1$ kalır. O zaman $f_n = n \, \mathbb{1}_{[1/2, 1/2 + 1/n]}$ ile $F_n = V f_n$ ve $\lVert F_n - u \rVert^2 = \int_0^{1/n} (1 - n t)^2 \, dt = 1/(3n)$ olur. Demek ki $L^2$ içinde $F_n \to u$, oysa $\lVert f_n \rVert = \sqrt{n} \to \infty$ olur.
 
 ::: figure fig:bop-range {fig=n7-bop-range width=0.7}
@@ -46,6 +49,9 @@ $X$ bir Banach uzayı ve $T \in B(X, Y)$, $c$ sabitiyle alttan sınırlı olsun.
 
 ::: proof
 $Y$ içinde $T x_n \to y$ olsun. O zaman $\lVert x_n - x_m \rVert \le c^{-1} \lVert T x_n - T x_m \rVert$ olur, dolayısıyla $(x_n)$, $X$ içinde bir Cauchy dizisidir. Bu dizi bir $x$'e yakınsar ve süreklilik gereğince $T x = \lim T x_n = y$ olur. Demek ki $y$ görüntü kümesindedir. Görüntü kümesi üzerindeki $T^{-1}$ tersi doğrusaldır ve $y = T x$ için $\lVert T^{-1} y \rVert \le c^{-1} \lVert y \rVert$ olur.
+:::
+
+::: lean thm:bop-closed-range
 :::
 
 Sağa kaydırma için $\lVert S x \rVert = \lVert x \rVert$ olur, dolayısıyla $c = 1$ ile alttan sınırlıdır. Görüntü kümesi olan $\{ x : x_1 = 0 \}$ kapalıdır. $M$ operatörü alttan sınırlı değildir. $f_n = \sqrt{n} \, \mathbb{1}_{[0, 1/n]}$ fonksiyonları için $\lVert f_n \rVert = 1$ ve $\lVert M f_n \rVert^2 = n \int_0^{1/n} x^2 \, dx = 1/(3 n^2)$ olur. $V$ de alttan sınırlı değildir: $f_n(x) = \sqrt2 \cos(n \pi x)$ için $\lVert f_n \rVert = 1$'dir ve $V f_n = \sqrt2 \sin(n \pi x)/(n \pi)$ fonksiyonunun normu $1/(n\pi)$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Simpleks kodları"
 source: content/D5-coding-theory/03-hamming-golay/04-hgol-simplex.md
-source_hash: "04ca8580"
+source_hash: "8be9c99f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hamming kodunun çok kelimesi ve küçük bir uzaklığı vardır. Dualinin az k
 
 ::: definition def:hgol-simplex (Simpleks kodu)
 $r \ge 2$ olsun. $\operatorname{Ham}(r, q)$ kodunun dual koduna, $\mathbb{F}_q$ üzerinde boyutu $r$ olan **simpleks kodu** (simplex code) denir.
+:::
+
+::: lean def:hgol-simplex
 :::
 
 @thm:lcod-dual-dimension gereğince Hamming kodunun $H$ denetim matrisi, simpleks kodunun bir üreteç matrisidir. Demek ki kod kelimeleri, $a \in \mathbb{F}_q^r$ olmak üzere $aH = (a \cdot h_1, \dots, a \cdot h_n)$ kelimeleridir. Orantılı vektörlerin her sınıfı için bir harf vardır.

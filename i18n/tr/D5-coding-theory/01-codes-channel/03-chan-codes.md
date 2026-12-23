@@ -1,13 +1,16 @@
 ---
 title: "Kodlar ve düzelttikleri hatalar"
 source: content/D5-coding-theory/01-codes-channel/03-chan-codes.md
-source_hash: "42fea3d6"
+source_hash: "c08c6b7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:chan-block-code (Blok kod)
 $A$, $q \ge 2$ harfli bir alfabe ve $n \ge 1$ olsun. $A$ üzerinde uzunluğu $n$ olan bir **blok kod** (block code), boş olmayan bir $C \subseteq A^n$ alt kümesidir. Elemanlarına **kod kelimeleri** (codewords) denir. $q = 2$ olduğunda $C$'ye ikili, genel olarak $q$'lu kod deriz.
+:::
+
+::: lean def:chan-block-code
 :::
 
 Gönderen, $M$ iletiyi $M$ kod kelimesiyle birebir eşler. Kanal bir $y \in A^n$ kelimesi verir ve alıcı kod kelimesini tahmin etmelidir.
@@ -18,10 +21,16 @@ $$ d(C) = \min \{ d(c, c') : c, c' \in C, \ c \ne c' \} . $$
 $q$ harf üzerinde, uzunluğu $n$, kod kelimesi sayısı $M$ ve en küçük uzaklığı $d$ olan bir kod bir $(n, M, d)_q$ kodudur; $q = 2$ olduğunda buna $(n, M, d)$ kodu denir.
 :::
 
+::: lean def:chan-min-distance
+:::
+
 $\{000, 111\}$ tekrar kodu bir $(3, 2, 3)$ kodudur ve aramanın 6 uzunluğunda bulduğu kod bir $(6, 8, 3)$ kodudur. A1'in Hamming kodu bir $(7, 16, 3)$ kodudur: paketin testi, kelimelerinin 120 ikilisinin hepsini kontrol eder. A1'in parite kodu (@ex:parity-code), yani uzunluğu 3 olan ve çift sayıda 1 içeren kelimeler, bir $(3, 4, 2)$ kodudur.
 
 ::: definition def:chan-rate (Oran ve göreli uzaklık)
 $q$ harf üzerinde, uzunluğu $n$ ve kod kelimesi sayısı $M$ olan bir $C$ kodu alın. Bu **kodun oranı** (rate of a code) $R = (\log_q M)/n$'dir. $\delta = d(C)/n$ sayısına ise $C$ için **göreli uzaklık** (relative distance) denir.
+:::
+
+::: lean def:chan-rate
 :::
 
 $M = q^k$ kod kelimesi olan bir kod, $n$ harfte iletinin $k$ harfini taşır, bu yüzden $R = k/n$ olur. Hamming kodunun oranı $4/7$, göreli uzaklığı $3/7$'dir. Hem $R$'nin hem $\delta$'nın 1'e yakın olmasını isteriz; Bölüm 4 ikisinin birden 1'e yakın olamayacağını gösterir.
@@ -30,6 +39,9 @@ $M = q^k$ kod kelimesi olan bir kod, $n$ harfte iletinin $k$ harfini taşır, bu
 
 ::: definition def:chan-nearest (En yakın kod kelimesine çözme)
 $C \subseteq A^n$ bir kod olsun. **En yakın kod kelimesine çözme** (nearest codeword decoding), alınan bir $y \in A^n$ kelimesini, $d(y, c)$'nin olabildiğince küçük olduğu bir $c \in C$ kod kelimesine gönderir. Kod kelimeleri arasında eşitlik olduğunda çözücü bir başarısızlık bildirebilir ya da sabit bir kurala göre birini seçebilir.
+:::
+
+::: lean def:chan-nearest
 :::
 
 Bu kural, az hatanın çok hatadan daha olası olduğunu varsayar; @sec:chan-channel bunun ne zaman doğru olduğunu gösterir.
@@ -41,6 +53,9 @@ Bu kural, az hatanın çok hatadan daha olası olduğunu varsayar; @sec:chan-cha
 4. | $e < \mathit{best}$ ise $b \leftarrow i$, $\mathit{best} \leftarrow e$ olsun ve $b$'yi “en yakın tek” diye işaretleyin
 5. | değilse ve $e = \mathit{best}$ ise $b$'yi “en yakın tek değil” diye işaretleyin
 6. $b$'yi ve işaretini döndürün
+:::
+
+::: lean alg:chan-nearest
 :::
 
 ```go file=examples/D5/channel/channel.go region=nearest
@@ -75,6 +90,9 @@ $$ 2t + 1 \le d(c, c') \le d(c, y) + d(y, c') \le t + d(y, c') , $$
 dolayısıyla $d(y, c') \ge t + 1 > d(y, c)$.
 :::
 
+::: lean thm:chan-correct-detect
+:::
+
 Demek ki $c \in C$ için $B(c, t)$ yuvarları kesişmez ve çözücü, @fig:chan-balls ile gösterildiği gibi, her yuvarı merkezine gönderir. İki sınır da keskindir: $d$ hata bir kod kelimesini başka bir kod kelimesine dönüştürebilir ve $2t \ge d$ olan $t$ hata yarı yolda durabilir (@exr:chan-correct-sharp).
 
 ::: figure fig:chan-balls {fig=d5-chan-balls width=1}
@@ -99,6 +117,9 @@ $C$'nin en küçük uzaklığı $d$ olsun. $2t + e \le d - 1$ olmak üzere, bir 
 
 ::: proof
 $d_S(u, v)$, $u$ ile $v$'nin, silinmeyen $n - e$ konumdan oluşan $S$ içinde farklı olduğu konumları saysın. $c \ne c'$ kod kelimelerinin farklı olduğu konumların en çok $e$ tanesi $S$'nin dışındadır, dolayısıyla $d_S(c, c') \ge d - e \ge 2t + 1$. $d_S$ uzaklığı üçgen eşitsizliğini sağlar, bu yüzden @thm:chan-correct-detect teoreminin 2. maddesinin ispatı $d_S$ için de geçerlidir.
+:::
+
+::: lean prop:chan-erasures
 :::
 
 Hamming kodu iki silintiyi ya da bir hatayı düzeltir, ama birlikte gelen bir silinti ile bir hatayı bazı durumlarda düzeltemez. $0000000$'ı gönderin, 1. biti silin ve 2. biti çevirin. Alınan $?100000$ kelimesi, silinmeyen konumlarda $0000000$'dan ve $1110000$'dan yalnız birer yerde farklıdır. Paketin `NearestErasures` fonksiyonu bu biçimde çözer.

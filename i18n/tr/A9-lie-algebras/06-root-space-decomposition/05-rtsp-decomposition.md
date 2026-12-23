@@ -1,7 +1,7 @@
 ---
 title: "Kök uzayı ayrışımı"
 source: content/A9-lie-algebras/06-root-space-decomposition/05-rtsp-decomposition.md
-source_hash: "a48f7588"
+source_hash: "26f967da"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ Buradan bölümün sonuna kadar $H$, yarı basit $L$ cebirinin sabit tutulan mak
 Adjoint modülün $H$'ye göre sıfırdan farklı bir ağırlığına $L$ **Lie cebirinin kökü** (root of a Lie algebra) denir; kök, $H$'ye göredir. Demek ki $\alpha \in H^*$ ancak ve ancak $\alpha \neq 0$ ve $L_\alpha \neq 0$ ise bir köktür. Bütün köklerin kümesi $\Phi$'dir.
 :::
 
+::: lean def:rtsp-root
+:::
+
 ::: definition def:rtsp-root-space (Kök uzayları)
 $\alpha \in \Phi$ için $L_\alpha = \{x \in L : [h, x] = \alpha(h)x \text{ şunların her biri için: } h \in H\}$ ağırlık uzayına $\alpha$'nın **kök uzayı** (root space) denir. Sıfırdan farklı elemanları $\alpha$ için kök vektörleridir.
+:::
+
+::: lean def:rtsp-root-space
 :::
 
 $0$ fonksiyonu adjoint modülün bir ağırlığıdır, ama bir kök değildir. Ağırlık uzayının rolü başkadır: bu uzay $H$'dir.
@@ -32,6 +38,9 @@ Buna $L$'nin **kök uzayı ayrışımı** (root space decomposition) denir. Topl
 
 ::: proof
 @prop:rtsp-weight-decomposition gereğince $L$, adjoint modülün sonlu sayıda ağırlık uzayının direkt toplamıdır. Sıfırdan farklı ağırlıklar köklerdir ve @thm:rtsp-centralizer gereğince $L_0 = C_L(H) = H$'dir. 1. madde, @prop:rtsp-toral-abelian ile $L_\alpha$'nın tanımıdır. 2. madde, $L_0 = H$ ile @prop:rtsp-additive önermesidir; burada $\alpha + \beta$ bir ağırlık olmadığında $L_{\alpha + \beta} = 0$'dır. 3. madde @prop:rtsp-orthogonality önermesidir.
+:::
+
+::: lean prop:rtsp-decomposition
 :::
 
 ::: example ex:rtsp-sln-roots ($\mathfrak{sl}_n$'nin kökleri)
@@ -58,6 +67,9 @@ $$ \kappa(h, h') = \sum_{\alpha \in \Phi} \dim(L_\alpha)\,\alpha(h)\alpha(h') . 
 
 ::: proof
 $\operatorname{ad} h \operatorname{ad} h'$ operatörü $H$ üzerinde $0$'dır ve $L_\alpha$'yı $\alpha(h)\alpha(h')$ ile çarpar. İzi sağdaki toplamdır.
+:::
+
+::: lean prop:rtsp-form-sum
 :::
 
 ::: example ex:rtsp-form-sum ($\mathfrak{sl}_3$'te bir kontrol)

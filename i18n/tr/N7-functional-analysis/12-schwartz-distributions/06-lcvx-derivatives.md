@@ -1,7 +1,7 @@
 ---
 title: "Türevler ve yakınsama"
 source: content/N7-functional-analysis/12-schwartz-distributions/06-lcvx-derivatives.md
-source_hash: "a1844f29"
+source_hash: "8617103d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Kısmi integrasyon bir türevi, bir işaretle, test fonksiyonuna aktarır. Bir d
 ::: definition def:lcvx-derivative (Bir distribüsyonun türevi)
 $u \in \mathcal{D}'(\Omega)$ olsun ve $\alpha$ bir çoklu indis olsun. $u$'nun $\alpha$ mertebeli türevi, yani **distribüsyonun türevi** (derivative of a distribution), şudur:
 $$ \langle \partial^\alpha u , \varphi \rangle = (-1)^{|\alpha|} \langle u , \partial^\alpha \varphi \rangle \qquad (\varphi \in C_c^\infty(\Omega)) . $$ {#eq:lcvx-derivative}
+:::
+
+::: lean def:lcvx-derivative
 :::
 
 $\mathcal{D}_K$ üzerinde $|\langle u, \varphi \rangle| \le C p_m(\varphi)$ ise orada $|\langle \partial^\alpha u, \varphi \rangle| \le C p_{m + |\alpha|}(\varphi)$ olur. Demek ki her distribüsyonun her mertebeden türevi vardır ve $\partial^\alpha \partial^\beta u = \partial^{\alpha + \beta} u$'dur. $g \in C^k(\Omega)$ ve $|\alpha| \le k$ ise, kısmi integrasyon ve Fubini teoremi gereğince, $\partial^\alpha u_g = u_{\partial^\alpha g}$ olur.
@@ -39,6 +42,9 @@ $$ \langle (\log |x|)', \varphi \rangle = - \int \log |x| \, \varphi'(x) \, dx =
 $[\varepsilon, \infty)$ ve $(-\infty, -\varepsilon]$ üzerinde kısmi integrasyon şunu verir:
 $$ - \int_{|x| \ge \varepsilon} \log |x| \, \varphi'(x) \, dx = \log \varepsilon \, \big( \varphi(\varepsilon) - \varphi(-\varepsilon) \big) + \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx . $$
 Birinci terim en çok $2 \varepsilon |\log \varepsilon| \sup |\varphi'|$'dür ve bu, $0$'a yakınsar. İkincisi $\langle \operatorname{pv} \frac1x, \varphi \rangle$'ye yakınsar.
+:::
+
+::: lean prop:lcvx-heaviside
 :::
 
 2\. madde yine @eq:lcvx-corner eşitliğidir. Türev, bir sıçramayı bir delta olarak, bir köşeyi ise türevin bir sıçraması olarak görür (@exr:lcvx-jump).
@@ -75,6 +81,9 @@ ve sağ taraf $0$'a yakınsar.
 Madde 2. $n \int_0^{1/n} dx = 1$ olduğundan şu geçerlidir:
 $$ \Big| n \int_0^{1/n} \varphi(x) \, dx - \varphi(0) \Big| \le n \int_0^{1/n} |\varphi(x) - \varphi(0)| \, dx \le \sup_{0 \le x \le 1/n} |\varphi(x) - \varphi(0)| , $$
 ve $\varphi$ sürekli olduğundan sağ taraf $0$'a yakınsar.
+:::
+
+::: lean prop:lcvx-limits
 :::
 
 @fig:lcvx-delta içindeki resim 2. maddeyi ve genişliği küçülen Gauss fonksiyonlarını (@exr:lcvx-approx-identity) gösteriyor. @fig:lcvx-sin içindeki resim 1. maddeyi gösteriyor: $\sin(n x)$ yalnızca $\pi$'nin katlarında yakınsar, yine de eşleşmeler $0$'a yakınsar.

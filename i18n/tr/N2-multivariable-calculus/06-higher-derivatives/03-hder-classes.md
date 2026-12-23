@@ -1,7 +1,7 @@
 ---
 title: $C^k$ ve $C^\infty$ sınıfları
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "af77162e"
+source_hash: "b5d5d104"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N1'de tek değişkenli bir fonksiyon, $k$ tane türevi varsa ve sonuncusu sürek
 
 ::: definition def:class-ck-rn (Bir açık küme üzerinde $C^k$ sınıfları)
 $U \subseteq \mathbb{R}^n$ açık olsun ve $k \ge 0$ bir tam sayı olsun. Bir $f \colon U \to \mathbb{R}$ fonksiyonunun mertebesi en çok $k$ olan bütün kısmi türevleri varsa ve $U$ üzerinde sürekliyse, $f$ fonksiyonu $U$ üzerinde $C^k$ sınıfındandır. Her $k$ için $C^k$ sınıfındaysa $C^\infty$ sınıfındandır ya da pürüzsüzdür. Bir $\mathbf{f} \colon U \to \mathbb{R}^m$ dönüşümünün her bileşeni $C^k$ sınıfındaysa dönüşüm de $C^k$ sınıfındandır. Bu fonksiyonların kümesini $C^k(U)$ ile yazarız.
+:::
+
+::: lean def:class-ck-rn
 :::
 
 $k = 0$ için sınıf, sürekli fonksiyonlardan oluşur. $k = 1$ için sınıf, @def:class-c1-rn ile verilen sınıftır. $C^1$ sınıfındaki her fonksiyon türevlenebilirdir (@thm:c1-implies-differentiable) ve türevlenebilir bir fonksiyon süreklidir. Bu, $k - 1$. mertebeden kısmi türevlere uygulandığında, sınıfların tek değişkendeki gibi bir merdiven oluşturduğunu gösterir:

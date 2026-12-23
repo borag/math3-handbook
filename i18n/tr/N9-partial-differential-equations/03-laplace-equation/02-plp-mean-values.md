@@ -1,7 +1,7 @@
 ---
 title: "Ortalama değerler"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "a905a19d"
+source_hash: "ce4c959e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $f = 1$ ile alan $n \omega_n r^{n-1}$ bulunur.
 $u$, $r > 0$ olmak üzere $\partial B(x, r)$ küresi üzerinde sürekli olsun. $u$'nun bu küre üzerindeki **küresel ortalama**sı (spherical mean) şudur:
 $$ M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} u(x + r\xi) \, d\sigma(\xi) = \frac{1}{n \omega_n r^{n-1}} \int_{\partial B(x, r)} u \, dS . $$ {#eq:plp-spherical-mean}
 $u$, $x$'te tanımlıysa $M_u(x, 0) = u(x)$ alırız.
+:::
+
+::: lean def:plp-spherical-mean
 :::
 
 $u$, $\bar B(x, R)$ üzerinde sürekliyse $M_u(x, r)$, $r \in [0, R]$'nin sürekli bir fonksiyonudur. Gerçekten de $u$ bu kompakt yuvar üzerinde düzgün süreklidir. Demek ki $r$, belirli bir $\delta$'dan daha az değiştiğinde $u(x + r\xi)$ bütün $\xi$'ler için birden $\varepsilon$'dan daha az değişir.
@@ -54,6 +57,9 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *Son iddia.* $0 < s < r$ için, $B(x, r)$ açık kümesinde madde 1, $M_u(x, s) = u(x)$ verir. $s \to r$ olsun. Ortalama $s \in [0, r]$'ye göre süreklidir, dolayısıyla $M_u(x, r) = u(x)$'tir. O zaman @eq:plp-ball-from-spheres önceki gibi geçerlidir.
 
 *Madde 2.* Bir $x \in U$ için $\Delta u(x) > 0$ olduğunu varsayalım. Süreklilik gereğince, $\bar B(x, R) \subseteq U$ olan bir $B(x, R)$ yuvarı üzerinde $\Delta u > 0$'dır. @lem:plp-mean-derivative gereğince $M_u(x, r)$ ortalaması $0 < r < R$ için kesin artar. Ama varsayım gereğince $u(x)$ sabit değerine eşittir. Bu bir çelişkidir. $\Delta u(x) < 0$ ise $-u$'yu kullanın.
+:::
+
+::: lean thm:plp-mean-value
 :::
 
 Düzlemde ilk formül @thm:harm-mean-value teoremidir. @fig:plp-mean-value bir örnek gösteriyor.
@@ -104,6 +110,9 @@ $U$ üzerinde harmonik olan bir fonksiyonun $U$ üzerinde her mertebeden sürekl
 
 ::: proof
 @thm:plp-mean-value teoreminin 1. maddesi gereğince bir harmonik fonksiyon @thm:plp-converse teoreminin varsayımını sağlar. Kısmi türevler değişmelidir (@thm:schwarz), dolayısıyla $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$'dır.
+:::
+
+::: lean cor:plp-smooth
 :::
 
 Dalga denklemi için bu yanlıştır: $u(x, t) = F(x - ct)$, $F$'den daha pürüzsüz değildir.

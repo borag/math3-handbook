@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal kodları saymak"
 source: content/D5-coding-theory/02-linear-codes/06-lcod-counting.md
-source_hash: "87f353e0"
+source_hash: "6271caa1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $G$, $\mathbb{F}_q$ üzerinde düzgün dağılımlı rastgele bir $k \times n$ m
 
 ::: proof
 $m_i \ne 0$ olsun. $G$'nin $i$. satır dışındaki bütün satırlarını herhangi bir biçimde sabitleyin ve toplamın onlardan gelen parçasına $z = \sum_{l \ne i} m_l g_l$ deyin. O zaman $mG = x$ ancak ve ancak $g_i = m_i^{-1}(x - z)$ ise sağlanır. Demek ki öteki satırların her seçimi için $g_i$'nin $q^n$ değerinden tam olarak biri uyar. $mG = x$ olan matrislerin sayısı, $q^{kn}$ matris arasından $q^{(k-1)n}$'dir.
+:::
+
+::: lean prop:lcod-random-generator
 :::
 
 İki model birbirine yakındır. Rastgele matrisin rankının $k$ olması olasılığı

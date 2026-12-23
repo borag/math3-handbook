@@ -1,7 +1,7 @@
 ---
 title: "Lie teoremi"
 source: content/A9-lie-algebras/03-nilpotent-solvable/05-nsol-lie.md
-source_hash: "eb4f4269"
+source_hash: "aee1a823"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ $V \ne 0$, $\mathbb{C}$ üzerinde sonlu boyutlu bir vektör uzayı, $L$ de $\mat
 
 ::: proof
 $\dim L$ üzerinden tümevarım yaparız. $L = 0$ ise her $v \ne 0$, $\lambda = 0$ ile işe yarar. $\dim L \ge 1$ olsun ve teorem daha küçük boyutlar için geçerli olsun. $L$ çözülebilir olduğundan $[L, L] \ne L$'dir; yoksa her $i$ için $L^{(i)} = L \ne 0$ olurdu. $L$'de, koboyutu $1$ olan ve $[L, L]$'yi içeren bir $K$ alt uzayı seçin. O zaman $K$ bir idealdir, çünkü $[L, K] \subseteq [L, L] \subseteq K$'dir. @prop:nsol-solvable-closed gereğince çözülebilirdir. Tümevarımla $K$'nin, $a \in K$ için $aw = \lambda(a) w$ olan bir $w$ ortak özvektörü vardır. @lem:nsol-invariance gereğince, her $a \in K$'nin üzerinde $\lambda(a)$ olarak etki ettiği vektörlerin $W$ uzayı $L$ altında değişmezdir ve $w \in W$'dir. $K$'nin dışında bir $z \in L$ seçin; böylece $L = K + \mathbb{C}z$ olur. $W \ne 0$ ve $\mathbb{C}$ cebirsel kapalı olduğundan $z|_W$'nin bir $v \in W$ özvektörü vardır ve $zv = cv$'dir. O zaman $a \in K$ ve $s \in \mathbb{C}$ için $(a + sz)v = (\lambda(a) + sc)v$ olur.
+:::
+
+::: lean thm:nsol-lie
 :::
 
 İspat, $\mathbb{C}$ hakkında iki olgu kullandı: lemmada karakteristiğinin $0$ olmasını ve $z$'nin özvektörü için cebirsel kapalı olmasını. Demek ki ispat, karakteristiği $0$ olan her cebirsel kapalı cisim üzerinde işler. @fig:nsol-lie-eigenvector içindeki resim son adımı gösterir.

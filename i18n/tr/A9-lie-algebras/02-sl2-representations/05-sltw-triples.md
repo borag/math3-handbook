@@ -1,7 +1,7 @@
 ---
 title: "sl2-üçlüleri"
 source: content/A9-lie-algebras/02-sl2-representations/05-sltw-triples.md
-source_hash: "9f1f73f2"
+source_hash: "d5eaa929"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:sltw-triple (sl2-üçlüsü)
 $L$, $\mathbb{C}$ üzerinde bir Lie cebiri olsun. $L$'nin elemanlarının, hepsi birden $0$ olmayan ve aşağıdaki eşitlikleri sağlayan bir $(x, t, y)$ üçlüsüne $L$ içinde bir **sl2-üçlüsü** (sl2-triple) denir:
 $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
+:::
+
+::: lean def:sltw-triple
 :::
 
 Bunlar, $e, h, f$'nin yerinde $x, t, y$ olmak üzere @eq:lalg-sl2-table parantezleridir. Demek ki bir sl2-üçlüsü, $\varphi(e) = x$, $\varphi(h) = t$ ve $\varphi(f) = y$ olan, sıfırdan farklı bir $\varphi : \mathfrak{sl}_2 \to L$ [[lie-algebra-homomorphism|homomorfizması]] ile aynı şeydir. $\varphi$'nin çekirdeği $\mathfrak{sl}_2$'nin, $\mathfrak{sl}_2$'den farklı bir idealidir ve $\mathfrak{sl}_2$ basittir (@thm:lalg-sl2-simple), dolayısıyla $\varphi$ birebirdir. Demek ki $x$, $t$, $y$ doğrusal bağımsızdır ve germeleri $\mathfrak{sl}_2$'ye izomorf bir alt cebirdir.

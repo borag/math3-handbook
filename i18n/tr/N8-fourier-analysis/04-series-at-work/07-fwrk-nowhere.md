@@ -1,7 +1,7 @@
 ---
 title: "Türevi olmayan sürekli bir fonksiyon"
 source: content/N8-fourier-analysis/04-series-at-work/07-fwrk-nowhere.md
-source_hash: "aaac8e6a"
+source_hash: "423ee51e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Fejér ortalamaları $\hat f(0)$ dışındaki her katsayıyı küçültür. Bir 
 
 ::: definition def:fwrk-vallee-poussin (de la Vallée Poussin çekirdeği)
 $N \ge 0$ için, $F_N$ Fejér çekirdeği olmak üzere, $T_N = 2 F_{2N+1} - F_N$'ye **de la Vallée Poussin çekirdeği** (de la Vallée Poussin kernel) denir.
+:::
+
+::: lean def:fwrk-vallee-poussin
 :::
 
 @prop:fejr-fejer-formula önermesinin 2. maddesi gereğince $T_N$'nin katsayıları şunlardır:

@@ -1,7 +1,7 @@
 ---
 title: Sonlu afin düzlemler
 source: content/G2-classical-geometry/01-hilbert-axioms/07-hax-finite-models.md
-source_hash: "a9c0a16b"
+source_hash: "17e531ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Her $\ell$ doğrusu ve $\ell$ üzerinde olmayan her $P$ noktası için $P$'den g
 
 $K$, $q$ elemanlı bir [[field]] olsun. $K$ üzerindeki afin düzlemin noktaları $x, y \in K$ olmak üzere $(x, y)$ ikilileridir ve iki tür doğrusu vardır: her $m, b \in K$ için $y = mx + b$ doğrusu ve her $c \in K$ için $x = c$ doğrusu.
 
-::: proposition prop:hax-plane-over-field (Bir cisim üzerindeki düzlem)
+::: proposition prop:hax-plane-over-field (Bir cisim üzerindeki düzlem) {lean="none: this library has not stated it yet"}
 $q$ elemanlı her sonlu $K$ cismi için, $K$ üzerindeki afin düzlem, $q^2$ noktalı ve $q^2 + q$ doğrulu bir sonlu afin düzlemdir.
 :::
 
@@ -30,7 +30,7 @@ Bir $p$ asalı için bu, $\mathbb{F}_p$ üzerindeki $p$ mertebeli düzlemi verir
 
 ## Sayma
 
-::: proposition prop:hax-finite-affine-counts (Sonlu bir afin düzlemde sayılar)
+::: proposition prop:hax-finite-affine-counts (Sonlu bir afin düzlemde sayılar) {lean="none: the proof is long and is left to a later pass"}
 Sonlu bir afin düzlemde, düzlemin [mertebesi]{.idx key="finite affine plane!order"} olan bir $n \ge 2$ sayısı vardır ve şunlar geçerlidir:
 
 1. her doğrunun $n$ noktası vardır;

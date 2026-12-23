@@ -1,7 +1,7 @@
 ---
 title: Rotasyonel ve diverjans
 source: content/N2-multivariable-calculus/15-stokes-gauss/01-sg-curl-div.md
-source_hash: "5f9fd5c0"
+source_hash: "73231e98"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \operatorname{curl} \mathbf{F} = \Big( \frac{\partial R}{\partial y} - \frac{
 $\mathbf{F} = (F_1, \dots, F_n)$, $U \subseteq \mathbb{R}^n$ açık kümesi üzerinde $C^1$ sınıfından bir vektör alanı olsun. $\mathbf{F}$'nin [diverjans]{.idx}ı şu fonksiyondur:
 $$ \operatorname{div} \mathbf{F} = \frac{\partial F_1}{\partial x_1} + \dots + \frac{\partial F_n}{\partial x_n} \quad \text{şu küme üzerinde: } U . $$
 Uzayda $\mathbf{F} = (P, Q, R)$ için bu, $P_x + Q_y + R_z$ olur.
+:::
+
+::: lean def:divergence
 :::
 
 $n = 2$ için bu, @def:divergence-plane içindeki diverjanstır. Rotasyonelin üçüncü koordinatı, @def:scalar-curl içindeki skaler rotasyoneldir. Özel olarak, uzaydaki $(P, Q, 0)$ alanına genişletilen bir $(P(x, y), Q(x, y))$ düzlem alanının rotasyoneli $(0, 0, Q_x - P_y)$ olur: alan yalnızca düşey eksenler etrafında döner.

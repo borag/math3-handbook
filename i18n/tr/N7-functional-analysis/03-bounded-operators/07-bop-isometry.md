@@ -1,7 +1,7 @@
 ---
 title: "İzometriler ve izomorfizmalar"
 source: content/N7-functional-analysis/03-bounded-operators/07-bop-isometry.md
-source_hash: "a9bd48c8"
+source_hash: "2d246b16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kısım 3.4'teki dualler, normu koruyan doğrusal birebir örten bir dönüşüm
 
 ::: definition def:bop-isometric-iso (İzometrik izomorfizma)
 $X$ ve $Y$ normlu uzaylar olsun. Her $x \in X$ için $\lVert U x \rVert = \lVert x \rVert$ olan doğrusal birebir örten bir $U \colon X \to Y$ dönüşümüne **izometrik izomorfizma** (isometric isomorphism) denir. Böyle bir dönüşüm varsa $X$ ve $Y$ izometrik izomorftur ve $X \cong Y$ yazarız.
+:::
+
+::: lean def:bop-isometric-iso
 :::
 
 Bir izometrik izomorfizma, sabitleri $a = b = 1$ olan bir normlu uzay izomorfizmasıdır (@def:bsp-isomorphism). $\lVert U x - U x' \rVert = \lVert x - x' \rVert$ olduğundan metrik uzayların bir izometrisidir de (@def:ms-isometry). $X \ne \{0\}$ iken $U$ ve $U^{-1}$'in ikisinin de normu $1$'dir. Şimdiye kadar şunları bulduk:
@@ -42,6 +45,9 @@ Normu koruyan doğrusal bir dönüşüm birebirdir, ama örten olmak zorunda de�
 ::: proof
 1. $T x = 0$ ise $\lVert x \rVert = 0$ olur, dolayısıyla $T$ birebirdir. Rank-sıfırlık teoremi gereğince $T$ örtendir.
 2. Kısım 3.1, $S$'nin normu koruduğunu gösterdi ve $e_1$ onun görüntü kümesinde değildir. Ayrıca $S^* S x = x$'tir. $P = S S^*$ dönüşümü $x_1$ yerine $0$ koyar, dolayısıyla $P^2 = P$ olur, görüntü kümesi $\{ x : x_1 = 0 \}$'dır ve $x - P x = x_1 e_1$ bu görüntü kümesine ortogonaldir.
+:::
+
+::: lean prop:bop-shift-isometry
 :::
 
 Demek ki sonlu boyuttan sonsuz boyuta geçiş, normu koruyan dönüşümler için bile, birebirin örten anlamına geldiği kuralını bozar. Aynısı $L^2[0, 1]$ içinde de olur. $x \le \frac12$ için $(W f)(x) = \sqrt2 f(2x)$ ve $x > \frac12$ için $(W f)(x) = 0$ olan dönüşüm normu korur, çünkü $\int_0^{1/2} 2 f(2x)^2 \, dx = \int_0^1 f(t)^2 \, dt$'dir. Görüntü kümesi, $(\frac12, 1]$ üzerinde $0$ olan fonksiyonların alt uzayıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Hodge ayrışımı"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/05-hodg-decomposition.md
-source_hash: "58f28591"
+source_hash: "895ef4db"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ Girdi: karelerden yapıştırılmış, her karenin yönlü dört kenarıyla ve h
 1. $N_1 \times N_0$ boyutlu $d_0$ ve $N_2 \times N_1$ boyutlu $d_1$ matrislerini kurun ve $d_1 d_0 = 0$ olduğunu kontrol edin.
 2. $d_1$'i $d_0^{\mathsf T}$'nin üstüne koyup $N_1$ sütunlu bir $M$ matrisi oluşturun.
 3. $M$'nin $r$ rankını kesin kesirlerle yok ederek hesaplayın. $N_1 - r$'yi döndürün.
+:::
+
+::: lean alg:hodg-discrete-hodge
 :::
 
 ```go file=examples/G6/harmonic/harmonic.go region=hodge

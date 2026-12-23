@@ -1,7 +1,7 @@
 ---
 title: "Dedekind bölgeleri"
 source: content/A7-commutative-algebra/10-valuations-dedekind/04-dede-dedekind.md
-source_hash: "b7df5475"
+source_hash: "6e2f046c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tekil noktası olmayan bir afin eğrinin koordinat halkası ile bir cebirsel tam
 
 ::: definition def:dede-dedekind (Dedekind bölgesi)
 Boyutu en çok $1$ olan, tam kapalı bir Noether bölgesine **Dedekind bölgesi** (Dedekind domain) denir.
+:::
+
+::: lean def:dede-dedekind
 :::
 
 Boyutun en çok $1$ olması, sıfırdan farklı her asal idealin maksimal olması demektir. Bir cisim, boyutu $0$ olan bir Dedekind bölgesidir. Bazı kitaplar cisimleri dışlar; Bölüm 5 de bu halkalara ad verirken boyutun $1$ olduğu durumu düşünmüştü. Cisimleri içeriye alıyoruz ki yerelleştirmeler ve aşikâr durumlar için ek söz gerekmesin. Bir önermenin sıfırdan farklı bir asala ihtiyacı olduğunda bunu söylüyoruz.
@@ -30,6 +33,9 @@ $A$ bir Dedekind bölgesi ve $\mathfrak{p} \ne 0$ bir asal olsun. $A_{\mathfrak{
 Tersine, böyle her $A_{\mathfrak{p}}$ bir DVR olsun. Bir cisim tanımı sağlar, bu yüzden $A$ cisim olmasın. Bir DVR'nin boyutu $1$'dir (@sec:dede-dvr). @prop:lclz-height gereğince $A$'nın sıfırdan farklı her asalının yüksekliği $1$'dir, dolayısıyla $\dim A = 1$ olur. Her $\mathfrak{m}$ maksimal ideali sıfırdan farklıdır, dolayısıyla $A_{\mathfrak{m}}$ bir DVR'dir ve tam kapalıdır. @prop:intx-normal-local gereğince $A$ tam kapalıdır.
 :::
 
+::: lean prop:dede-local
+:::
+
 Bir cisim için koşul boştur ve her iki taraf da geçerlidir. Kesirler cismi $K$ olan bir $A$ Dedekind bölgesi için sıfırdan farklı her $\mathfrak{p}$ asalı, $K$ üzerinde bir $v_{\mathfrak{p}}$ ayrık değerlemesi verir; bu, halkası $A_{\mathfrak{p}}$ olan değerlemedir (@fig:dede-local). $A = \mathbb{Z}$ için bu $v_p$'dir, $A = k[x]$ ve $\mathfrak{p} = (x - c)$ için ise $c$'deki sıfır olma mertebesidir. @sec:dede-opening kısmındaki üsler $v_P$, $v_Q$ ve $v_{Q'}$'dür. Bir $\alpha \in K$ elemanı ancak ve ancak sıfırdan farklı her $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\alpha) \ge 0$ ise $A$ içindedir. Gerçekten, her $\mathfrak{m}$ maksimal ideali için $\alpha \in A_{\mathfrak{m}}$ olduğunu varsayalım. O zaman $\{s \in A : s\alpha \in A\}$ ideali hiçbir maksimal idealin içinde değildir, dolayısıyla $1$'i içerir.
 
 ::: figure fig:dede-local {fig=a7-dede-local width=0.95}
@@ -46,6 +52,9 @@ $A$, kesirler cismi $K$ olan bir Dedekind bölgesi, $L/K$ sonlu bir ayrılabilir
 
 ::: proof
 @thm:intx-finite-closure gereğince $B$ sonlu üreteçli bir $A$-modülü ve bir Noether halkasıdır. @lem:intx-denominators gereğince her $y \in L$, $b \in B$ ve sıfırdan farklı bir $a \in A$ ile $b/a$ biçimindedir, dolayısıyla $L$, $B$'nin kesirler cismidir. $L$'nin $B$ üzerinde tam olan bir elemanı, @prop:intx-tower önermesinin 4. maddesi gereğince $A$ üzerinde tamdır, dolayısıyla $B$ içindedir. O hâlde $B$ tam kapalıdır. @cor:intx-dimension gereğince $\dim B = \dim A \le 1$ olur.
+:::
+
+::: lean prop:dede-closure
 :::
 
 $A = \mathbb{Z}$ için bu, Bölüm 5'in duyurduğunu ispatlar: her $L$ sayı cisminin $\mathcal{O}_L$ tam sayılar halkası bir Dedekind bölgesidir. $A = k[x]$ için birçok eğrinin koordinat halkasını verir (@exr:dede-hyperelliptic).

@@ -1,7 +1,7 @@
 ---
 title: "İniş"
 source: content/G13-schemes/11-flat-morphisms/08-flm-descent.md
-source_hash: "bb713833"
+source_hash: "e5abf175"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $d = \sum_{i = 0}^{n} (-1)^ie_i$ olsun. $i < j$ için $e_je_i = e_ie_{j - 1}$'di
 $$ 0 \to M \xrightarrow{d} M \otimes B \xrightarrow{d} M \otimes B \otimes B \xrightarrow{d} \cdots $$ {#eq:flm-amitsur}
 $M$'nin $A \to B$ için **Amitsur kompleksi** (Amitsur complex) denir. İlk iki dönüşümü $m \mapsto m \otimes 1$ ve $m \otimes b \mapsto m \otimes 1 \otimes b - m \otimes b \otimes 1$'dir.
 
-::: theorem thm:flm-amitsur (Amitsur kompleksi tamdır)
+::: theorem thm:flm-amitsur (Amitsur kompleksi tamdır) {lean="none: Mathlib has no Amitsur complex"}
 $A \to B$ sadık düz ve $M$ bir $A$-modülü olsun. O zaman @eq:flm-amitsur dizisi tamdır.
 :::
 
@@ -42,7 +42,7 @@ $dx = 0$ ise $x = d(hx)$'tir. Demek ki dizi tamdır.
 
 Bir $B$-modülü ne zaman $A$'dan gelir? Bir $N$ $B$-modülü için $B \otimes B$ üzerindeki $N \otimes B$ ve $B \otimes N$ modülleri, $N$'nin, $\operatorname{Spec} B \times_{\operatorname{Spec} A} \operatorname{Spec} B$'nin iki izdüşümü altındaki geri çekmeleridir. $N = M \otimes B$ ise ikisi de $M$'nin geri çekmesidir, dolayısıyla doğal bir biçimde izomorftur.
 
-::: definition def:flm-descent-datum (İniş verisi)
+::: definition def:flm-descent-datum (İniş verisi) {lean="none: the definition is left to a later pass, with the results that use it"}
 $N$ bir $B$-modülü ve $\varphi : N \otimes B \to B \otimes N$, $B \otimes B$-modüllerinin bir izomorfizması olsun. $\varphi$, $B \otimes B \otimes B$-modüllerinin üç izomorfizmasını verir:
 $$ \varphi_{12} = \varphi \otimes \operatorname{id} : N \otimes B \otimes B \to B \otimes N \otimes B, \qquad \varphi_{23} = \operatorname{id} \otimes \varphi : B \otimes N \otimes B \to B \otimes B \otimes N $$
 ve $\varphi$'nin dıştaki çarpanlar üzerinde etki ettiği $\varphi_{13} : N \otimes B \otimes B \to B \otimes B \otimes N$: $\varphi(n \otimes c) = \sum_i b_i \otimes n_i$ ise $\varphi_{13}(n \otimes b \otimes c) = \sum_i b_i \otimes b \otimes n_i$'dir. Eğer şu geçerliyse
@@ -58,7 +58,7 @@ $$ \varphi_M\bigl((m \otimes b) \otimes b'\bigr) = b \otimes (m \otimes b') . $$
 $A \to B$ için iniş. Aşağıda: halkalar ve bir $1$ ekleyen dönüşümler. Yukarıda: $B$ üzerinde bir $N$ modülü, $B \otimes B$'ye iki geri çekmesi ile $\varphi$ izomorfizması ve $B \otimes B \otimes B$'ye üç geri çekmesi. Üçgen değişmeli olmalıdır. O zaman $N$, $A$ üzerindeki bir $M$ modülünden gelir.
 :::
 
-::: theorem thm:flm-descent (Modüller için sadık düz iniş)
+::: theorem thm:flm-descent (Modüller için sadık düz iniş) {lean="none: the proof needs the exactness of the Amitsur complex, which this library has not stated yet"}
 $A \to B$ sadık düz olsun.
 
 1. $M$ ve $M'$ $A$-modülleri için $f \mapsto f \otimes \operatorname{id}$ dönüşümü, $\operatorname{Hom}_A(M, M')$ kümesinden, kanonik iniş verileriyle uyumlu olan $B$-doğrusal $M \otimes B \to M' \otimes B$ dönüşümlerine bir birebir eşlemedir.

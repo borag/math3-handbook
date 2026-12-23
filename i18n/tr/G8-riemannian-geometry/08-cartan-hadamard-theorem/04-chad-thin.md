@@ -1,7 +1,7 @@
 ---
 title: "İnce üçgenler"
 source: content/G8-riemannian-geometry/08-cartan-hadamard-theorem/04-chad-thin.md
-source_hash: "927234f5"
+source_hash: "f0a232eb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Burada $d(a, x) = |\bar{a} - \bar{x}|$ ve $d(a, z) \le |\bar{a} - \bar{z}|$'dir.
 (a) $\mathbb{H}^2$'de kenarları $d(x, y) = 3$, $d(x, z) = 2.8$ ve $d(y, z) = 3.2$ olan bir üçgen. $a$ noktası $xy$'nin ortasıdır ve $b$, $x$'ten $z$'ye yolun $\frac{3}{5}$'indedir. Kiriş için $d(a, b) = 1.175$'tir. (b) Karşılaştırma üçgeni; burada kirişin uzunluğu $1.759$'dur. Açı toplamları $74.6°$ ve $180°$'dir.
 :::
 
-2\. madde tensörlerden ya da türevlerden değil, yalnızca uzaklıklardan söz eder. Dolayısıyla manifold olmayan uzaylarda da anlamlıdır ve @sec:chad-g17-link kısmı buna geri döner. Küre üzerinde eşitsizlik geçersizdir. Üç dik açısı olan bir üçgende bütün kenarlar $\frac{\pi}{2}$'dir. Bir köşeden karşı kenarın ortasına uzaklık $\frac{\pi}{2}$, karşılaştırma değeri ise $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$'dir.
+2\. madde tensörlerden ya da türevlerden değil, yalnızca uzaklıklardan söz eder. Dolayısıyla manifold olmayan uzaylarda da anlamlıdır ve bu bölümün son kısmı buna geri döner. Küre üzerinde eşitsizlik geçersizdir. Üç dik açısı olan bir üçgende bütün kenarlar $\frac{\pi}{2}$'dir. Bir köşeden karşı kenarın ortasına uzaklık $\frac{\pi}{2}$, karşılaştırma değeri ise $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$'dir.
 
 ## Dışbükey bir kümenin en yakın noktası
 

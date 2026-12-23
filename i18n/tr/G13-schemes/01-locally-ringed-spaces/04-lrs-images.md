@@ -1,7 +1,7 @@
 ---
 title: "Demetleri bir dönüşüm boyunca taşıma"
 source: content/G13-schemes/01-locally-ringed-spaces/04-lrs-images.md
-source_hash: "4c68494e"
+source_hash: "9cad64f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $\mathbb{Z}$'nin kopyalarının sayısı, iki noktanın birleştiği $y = 0$'da 
 
 ## Tamlık
 
-::: proposition prop:lrs-exact (Görüntüler ve tam diziler)
+::: proposition prop:lrs-exact (Görüntüler ve tam diziler) {lean="none: the proof is long and is left to a later pass"}
 $f : X \to Y$ sürekli olsun.
 
 1. $f^{-1}$ funktörü değişmeli grup demetleri üzerinde iki yandan tamdır: $Y$ üzerindeki demetlerin bir tam dizisini $X$ üzerinde bir tam diziye gönderir.

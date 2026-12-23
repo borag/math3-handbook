@@ -1,7 +1,7 @@
 ---
 title: "Pürüzsüz noktalar"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/04-tspc-smooth.md
-source_hash: "9d337605"
+source_hash: "a38e8292"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:tspc-smooth (Pürüzsüz nokta)
 $X$ kuazi projektif bir varyete olsun. $\dim T_pX = \dim_p X$ ise bir $p \in X$ noktasına $X$ **varyetenin pürüzsüz noktası** (smooth point of a variety) denir. Aksi hâlde $p$ *tekildir*. Tekil noktaların kümesine **tekil noktalar kümesi** (singular locus) denir ve $\operatorname{Sing} X$ ile gösterilir. Bu küme boşsa $X$'e **pürüzsüz varyete** (smooth variety) denir.
+:::
+
+::: lean def:tspc-smooth
 :::
 
 Burada $\dim_p X$, $p$'den geçen bileşenlerin boyutlarının en büyüğüdür. Bir düzlem ile onunla kesişmeyen bir doğrunun birleşiminde doğrunun noktaları pürüzsüzdür, çünkü orada $\dim_p X = 1$'dir.

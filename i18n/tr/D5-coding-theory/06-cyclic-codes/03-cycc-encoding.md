@@ -1,7 +1,7 @@
 ---
 title: "Bölmeyle kodlama"
 source: content/D5-coding-theory/06-cyclic-codes/03-cycc-encoding.md
-source_hash: "81f952ec"
+source_hash: "acad764c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ bir kod kelimesidir ve son $k$ harfi $m_0, \dots, m_{k-1}$ olan başka kod kelim
 
 ::: proof
 $\rho = x^r m \bmod g$ olsun (@thm:pring-division). O zaman $g$, derecesi $n$'den küçük olan $x^r m - \rho$'yu böler, dolayısıyla $c$ bir kod kelimesidir. $\rho$ polinomu 0'dır ya da derecesi $r$'den küçüktür. Demek ki $r, \dots, n - 1$ konumlarında ileti vardır. Son $k$ harfi aynı olan iki kod kelimesinin farkının derecesi $r$'den küçüktür ya da bu fark 0'dır. $g$ onu böldüğü için fark 0'dır.
+:::
+
+::: lean prop:cycc-encoding
 :::
 
 ::: example ex:cycc-encode (Dört bitlik bir ileti)
@@ -59,6 +62,9 @@ Diskteki bir çizik, birbirine yakın harfleri değiştirir.
 
 ::: definition def:cycc-burst (Hata patlaması)
 $e \ne 0$, uzunluğu $n$ olan ve konumları bir çember üzerinde duran bir kelime olsun. $e$'nin bir **hata patlaması** (burst of errors) olarak uzunluğu, $n$ modülünde okunan ardışık $b$ konumdan oluşan bir $i, i + 1, \dots, i + b - 1$ dizisinin $e$'nin sıfırdan farklı bütün harflerini içerdiği en küçük $b$'dir.
+:::
+
+::: lean def:cycc-burst
 :::
 
 Konumlar $n - 1$'den 0'a geçtiğinde buna devirli hata patlaması da deriz (@fig:cycc-burst).

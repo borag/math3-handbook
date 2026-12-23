@@ -1,7 +1,7 @@
 ---
 title: "Kök sistemlerinden Lie cebirlerine"
 source: content/A9-lie-algebras/09-dynkin-classification/07-dynk-isomorphism.md
-source_hash: "c2a00b73"
+source_hash: "0236f966"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $C = (c_{ij})$, $n$ elemanlı bir tabanın Cartan matrisi olsun. $3n$ tane $e_i,
 - (S4) $i \neq j$ için $(\operatorname{ad} e_i)^{1 - c_{ji}}(e_j) = 0$ ve $(\operatorname{ad} f_i)^{1 - c_{ji}}(f_j) = 0$.
 
 Üreteçleri $e_i, f_i, h_i$ ve bağıntıları bunlar olan, $\mathbb{C}$ üzerindeki Lie cebiri için $L(C)$ yazarız (@def:pbw-relations).
+:::
+
+::: lean def:dynk-serre-relations
 :::
 
 Burada $i \neq j$ için $c_{ji} = \langle\alpha_j, \alpha_i\rangle \leq 0$'dır, dolayısıyla $1 - c_{ji}$ üssü $1$, $2$, $3$ ya da $4$'tür. $c_{ji} = 0$ için (S4) bağıntısı $[e_i, e_j] = 0$ olduğunu söyler. Genel olarak, $\alpha_j$'nin $\alpha_i$ boyunca dizisinin $\alpha_j - c_{ji}\alpha_i$'de sona erdiğini söyler.

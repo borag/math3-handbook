@@ -1,7 +1,7 @@
 ---
 title: "İntegral çözümleri"
 source: content/N9-partial-differential-equations/10-conservation-laws/02-pcs-integral.md
-source_hash: "c19e6953"
+source_hash: "bb7c9bf7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $f \in C^1(\mathbb{R})$ olsun ve $g$, $\mathbb{R}$ üzerinde sınırlı ve ölçülebilir olsun. $\mathbb{R} \times (0, \infty)$ üzerinde sınırlı ve ölçülebilir bir $u$ fonksiyonuna, şu eşitlik sağlanıyorsa, @eq:pcs-law denkleminin bir **integral çözümü** (integral solution) denir:
 $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt + \int_{-\infty}^\infty g(x)\psi(x, 0) \, dx = 0 $$ {#eq:pcs-integral}
 Eşitlik, $\mathbb{R} \times [0, \infty)$ üzerindeki kompakt destekli her $C^1$ $\psi$ fonksiyonu için sağlanmalıdır.
+:::
+
+::: lean def:pcs-integral-solution
 :::
 
 Birçok kitap *zayıf çözüm* der. Tanım, $u$'nun ölçüsü $0$ olan bir küme üzerindeki değişikliklerini dikkate almaz. Bir açık küme üzerinde $C^1$ sınıfından olan bir integral çözümü, orada denklemi çözer: bu küme üzerindeki $\psi$ test fonksiyonları için @eq:pcs-integral, $\iint (u_t + f(u)_x)\psi = 0$ verir, dolayısıyla sürekli $u_t + f(u)_x$ fonksiyonu $0$'dır.

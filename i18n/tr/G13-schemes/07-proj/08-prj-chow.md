@@ -1,7 +1,7 @@
 ---
 title: "Has ama projektif değil"
 source: content/G13-schemes/07-proj/08-prj-chow.md
-source_hash: "48036111"
+source_hash: "624bc1ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Bir cisim üzerinde sonlu tipli bir afin şema genelde projektif değildir, ama projektif bir şemanın açık bir parçasıdır.
 
-::: definition def:prj-quasi-projective (Kuazi projektif morfizma)
+::: definition def:prj-quasi-projective (Kuazi projektif morfizma) {lean="none: the definition uses projective morphisms, which this library has not stated yet"}
 Bir $X \to S$ morfizması, bir $n \ge 0$ için, kuazi kompakt bir $X \to \mathbb{P}^n_S$ daldırması ile izdüşümün bileşkesi ise bir **kuazi projektif morfizma**dır (quasi-projective morphism).
 :::
 
 $S$ yerel Noether ise $\mathbb{P}^n_S$ de öyledir ve ona giden her daldırma kuazi kompakttır. Genelde koşul gereklidir: onunla bir kuazi projektif morfizma ayrılmış ve sonlu tiplidir. Bir $\operatorname{Spec} A[t_1, \dots, t_n]/J$ şeması, $\mathbb{A}^n_A = D_+(x_0) \subseteq \mathbb{P}^n_A$ ile, $A$ üzerinde kuazi projektiftir.
 
-::: proposition prop:prj-quasi-proper (Kuazi projektif ve has)
+::: proposition prop:prj-quasi-proper (Kuazi projektif ve has) {lean="none: the statement uses quasi-projective morphisms, which this library has not stated yet"}
 Bir $X \to S$ morfizması, ancak ve ancak kuazi projektif ve has ise projektiftir.
 :::
 

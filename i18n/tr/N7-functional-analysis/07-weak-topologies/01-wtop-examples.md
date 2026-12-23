@@ -1,7 +1,7 @@
 ---
 title: "Yakınsak alt dizisi olmayan sınırlı diziler"
 source: content/N7-functional-analysis/07-weak-topologies/01-wtop-examples.md
-source_hash: "6a620b60"
+source_hash: "a022c97d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $(e_n)$, bir $H$ Hilbert uzayında ortonormal bir dizi olsun.
 
 ::: proof
 $n \ne m$ için Pisagor teoremi gereğince $\lVert e_n - e_m \rVert^2 = \lVert e_n \rVert^2 + \lVert e_m \rVert^2 = 2$'dir. Yakınsak bir alt dizi bir Cauchy dizisi olurdu, oysa terimlerinin birbirine uzaklığı $\sqrt2$'dir. Bessel eşitsizliği (@prop:hilb-bessel) gereğince $\sum_n |\langle e_n, y \rangle|^2 \le \lVert y \rVert^2$ olur. Yakınsak bir serinin terimleri $0$'a yakınsar, dolayısıyla $\langle e_n, y \rangle \to 0$'dır. Her $f \in H^*$, bir $y \in H$ için $f(x) = \langle y, x \rangle$'tir (@thm:hilb-riesz-frechet).
+:::
+
+::: lean prop:wtop-orthonormal
 :::
 
 $\langle e_n, y \rangle$ sayıları, $y$'nin ortonormal sistemdeki katsayılarıdır. 2\. madde, $H$'nin bir vektörünün katsayılarının $0$'a yakınsadığını söyler ve hız $y$'ye bağlıdır. $\ell^2$ içinde $y_k = 1/k$ için, @fig:wtop-opening içindeki gibi, $\langle e_n, y \rangle = 1/n$'dir. $y_k = 1/(\sqrt{k} \log(k + 1))$ için azalma daha yavaştır ve tek bir hız bütün $y$'ler için geçerli olmaz.

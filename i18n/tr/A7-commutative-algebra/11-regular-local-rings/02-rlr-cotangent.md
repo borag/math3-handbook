@@ -2,7 +2,7 @@
 title: "Zariski kotanjant uzayı"
 label: sec:rlr-cotangent
 source: content/A7-commutative-algebra/11-regular-local-rings/02-rlr-cotangent.md
-source_hash: "118f8f5c"
+source_hash: "da60e120"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $(A, \mathfrak{m}, k)$ bir yerel halka olsun. $\mathfrak{m}/\mathfrak{m}^2$ böl
 Bir $(A, \mathfrak{m}, k)$ yerel halkası için, $k$-vektör uzayı olan $\mathfrak{m}/\mathfrak{m}^2$'ye bu halkanın **Zariski kotanjant uzayı** (Zariski cotangent space) denir.
 :::
 
+::: lean def:rlr-cotangent
+:::
+
 Bir $f \in \mathfrak{m}$ elemanı, noktada sıfır olan bir fonksiyondur. $\bar f \in \mathfrak{m}/\mathfrak{m}^2$ sınıfı, @fig:rlr-cotangent içinde düzlem için görüldüğü gibi, onun doğrusal terimidir. $g \in A$'nın noktadaki değeri $c \in k$ ise $\overline{gf} = c\bar f$ olur. Dual uzay teğet uzaydır; onu G7 inceler.
 
 ::: figure fig:rlr-cotangent {fig=a7-rlr-cotangent width=0.62}
@@ -23,6 +26,9 @@ $k[x, y]$'nin tek terimlileri, üslerine göre. $\mathfrak{m}^2$ ile işaretlene
 
 ::: definition def:rlr-edim (Gömme boyutu)
 Bir $(A, \mathfrak{m}, k)$ yerel Noether halkası için $\operatorname{edim} A = \dim_k \mathfrak{m}/\mathfrak{m}^2$ sayısına bu halkanın **gömme boyutu** (embedding dimension) denir.
+:::
+
+::: lean def:rlr-edim
 :::
 
 ::: proposition prop:rlr-dim-edim (Boyut ve gömme boyutu)
@@ -37,6 +43,9 @@ $(A, \mathfrak{m}, k)$ bir yerel Noether halkası olsun.
 2. 1\. madde gereğince $\mathfrak{m}$'nin $\operatorname{edim} A$ üreteci vardır. Bu, @eq:hsam-embedding sınırı ya da Krull'un yükseklik teoremidir (@cor:kpit-local-finite).
 :::
 
+::: lean prop:rlr-dim-edim
+:::
+
 A6, Nakayama lemması üzerine bölümünün sonunda $\dim_k \mathfrak{m}/\mathfrak{m}^2$ sayısını duyurmuştu. Orada üreteçleri sayar. Burada bir noktanın kaç koordinata ihtiyaç duyduğunu da ölçer.
 
 ## Bir elemana bölmek
@@ -47,6 +56,9 @@ $(A, \mathfrak{m}, k)$ bir yerel Noether halkası ve $I \subseteq \mathfrak{m}$ 
 
 ::: proof
 $A/I$'nın maksimal ideali $\mathfrak{m}/I$'dır ve bunun karesi $(\mathfrak{m}^2 + I)/I$'dır. Demek ki $A/I$'nın kotanjant uzayı $\mathfrak{m}/(\mathfrak{m}^2 + I)$, yani $\mathfrak{m}/\mathfrak{m}^2$'nin $W$'ye göre bölüm uzayıdır. $I = (x)$ ise $W$, $\bar x$ ile gerilir.
+:::
+
+::: lean lem:rlr-cut
 :::
 
 ## Denklemlerden okumak
@@ -61,6 +73,9 @@ olur; burada $r$, $f_1, \dots, f_m$'nin doğrusal kısımlarının gerdiği uzay
 
 ::: proof
 $\mathfrak{n} = (x_1, \dots, x_n)$ koyun. $\mathfrak{n}/(\mathfrak{n}^2 + I)$ modülünü $\mathfrak{n}$ sıfırlar, dolayısıyla $P \setminus \mathfrak{n}$'nin elemanları onun üzerinde tersinir olarak etki eder. Yerelleştirme onu değiştirmez ve bu modül $A$'nın kotanjant uzayıdır. Doğrusal kısmı almak, $\mathfrak{n}$'den doğrusal formların $n$ boyutlu uzayına, çekirdeği $\mathfrak{n}^2$ olan örten bir dönüşümdür. $f_i(0) = 0$ olduğundan $\sum_i g_i f_i$'nin doğrusal kısmı, $\sum_i g_i(0)$ çarpı $f_i$'nin doğrusal kısmıdır. Demek ki $I$'nın görüntüsü, $f_i$'lerin doğrusal kısımlarının gerdiği uzaydır ve bölüm uzayının boyutu $n - r$'dir.
+:::
+
+::: lean lem:rlr-linear
 :::
 
 ::: example ex:rlr-edim (Orijinde dört yerel halka)

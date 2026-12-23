@@ -1,7 +1,7 @@
 ---
 title: "Ayrılmışlık ölçütü"
 source: content/G13-schemes/06-separated-and-proper/05-vlc-valuative-separated.md
-source_hash: "e41350e8"
+source_hash: "88452dcb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir kare olarak bir değerleme diyagramı ve anlamı. Solda: $a$, $b$, $f$ ve $j
 
 $R = K$ ise $j$ birim dönüşümdür ve biricik kaldırma $c = a$'dır. Genelde kaldırmaları sayarız. Sıradaki lemma, tabanı değiştirdiğimizde sayının değişmediğini söyler.
 
-::: lemma lem:vlc-lifts (Kaldırmalar ve taban değişimi)
+::: lemma lem:vlc-lifts (Kaldırmalar ve taban değişimi) {lean="none: the proof is long and is left to a later pass"}
 $f' : X' \to S'$, $f : X \to S$'nin $g : S' \to S$ boyunca taban değişimi ve $p : X' \to X$ izdüşüm olsun. $(a', b')$, $f'$ için bir değerleme diyagramı olsun. O zaman $(p \circ a', g \circ b')$, $f$ için bir değerleme diyagramıdır ve $c' \mapsto p \circ c'$, birinci diyagramın kaldırmalarından ikincinin kaldırmalarına birebir örten bir dönüşümdür.
 :::
 

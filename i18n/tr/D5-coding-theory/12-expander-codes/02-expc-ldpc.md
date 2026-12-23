@@ -1,7 +1,7 @@
 ---
 title: "Düşük yoğunluklu parite denetim kodları"
 source: content/D5-coding-theory/12-expander-codes/02-expc-ldpc.md
-source_hash: "ef698a80"
+source_hash: "aac5b7b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir Tanner çizgesinin ayrıtlarının sayısı, matrisin sıfırdan farklı ele
 
 ::: definition def:expc-ldpc (LDPC kodu)
 $c \ge 1$ ve $d \ge 1$ olsun. Her konumunun derecesi $c$, her denetiminin derecesi $d$ olan bir Tanner çizgesi $(c, d)$-düzenlidir. $(c, d)$-düzenli bir çizgenin ikili koduna **düşük yoğunluklu parite denetim kodu** (low-density parity-check code) ya da LDPC kodu denir.
+:::
+
+::: lean def:expc-ldpc
 :::
 
 Ad, $c$ ve $d$'nin sabit olduğu, $n$'nin ise büyüdüğü bir aileye gönderme yapar. Matrisin $mn$ elemanı arasında $cn$ tane 1 vardır, dolayısıyla 1'lerin yoğunluğu $c/m$'dir ve 0'a yakınsar. Bu ad, dereceler farklı olup sınırlı kaldığında da kullanılır.
@@ -26,6 +29,9 @@ $G$, $n$ konumlu ve $m$ denetimli bir Tanner çizgesi olsun.
 1. Kod, $m$ satırlı bir matrisin sıfır uzayıdır. Matrisin rankı en çok $m$'dir, dolayısıyla boyut en az $n - m$'dir (@thm:rank-nullity-maps).
 2. Ayrıtları iki taraftan sayın (@prop:graph-bipartite-sides): $cn = dm$.
 3. $H$'nin her sütununda $c$ tane 1 vardır ve $\mathbb{F}_2$'de $c = 0$'dır. Demek ki bütün satırların toplamı 0'dır ve rank en çok $m - 1$'dir.
+:::
+
+::: lean prop:expc-ldpc-rate
 :::
 
 Demek ki $(3, 6)$-düzenli bir çizge her zaman en az $1/2$ oranını verir. Sınır gerçek değerden uzak olabilir, çünkü birçok satır bağımlı olabilir.

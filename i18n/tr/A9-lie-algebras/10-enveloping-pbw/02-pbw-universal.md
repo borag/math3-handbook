@@ -1,7 +1,7 @@
 ---
 title: "Evrensel özellik"
 source: content/A9-lie-algebras/10-enveloping-pbw/02-pbw-universal.md
-source_hash: "4c47a511"
+source_hash: "1386bb9c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ U(L) = T(L)/J . $$
 $\iota \colon L \to U(L)$ dönüşümü $x$'i $x$'in sınıfına gönderir.
 :::
 
+::: lean def:pbw-enveloping
+:::
+
 $\iota$ dönüşümü doğrusaldır ve $J$'nin seçimi gereğince
 $$ \iota([x, y]) = \iota(x)\iota(y) - \iota(y)\iota(x) . $$ {#eq:pbw-iota}
 Demek ki $\iota$, $L$'den, parantezi komütatör olan $U(L)$ Lie cebirine bir homomorfizmadır. $L$, $T(L)$'yi ürettiğinden $\iota(x)$ elemanları $U(L)$'yi bir cebir olarak üretir. $\iota$'nın birebir olduğunu henüz bilmiyoruz.
@@ -24,6 +27,9 @@ $A$ bir cebir ve $f \colon L \to A$, bütün $x, y \in L$ için $f([x, y]) = f(x
 
 ::: proof
 @thm:talg-universal gereğince $L$ üzerinde $f$ ile uyuşan bir $\tilde f \colon T(L) \to A$ cebir homomorfizması vardır. Bu, $x \otimes y - y \otimes x - [x, y]$'yi $f(x)f(y) - f(y)f(x) - f([x, y]) = 0$'a gönderir. $\tilde f$'nin çekirdeği iki yanlı bir idealdir, dolayısıyla $J$'yi içerir. Demek ki $\tilde f$, $F(\iota(x)) = f(x)$ olan bir $F \colon U(L) \to A$ homomorfizması verir. $\iota(x)$ elemanları $U(L)$'yi ürettiğinden böyle başka bir homomorfizma yoktur.
+:::
+
+::: lean thm:pbw-universal
 :::
 
 @fig:pbw-universal içindeki resim teoremin üçgenini gösterir. Her evrensel özellikte olduğu gibi, $(U(L), \iota)$ ikilisi tek bir izomorfizma farkıyla belirlenir.
@@ -50,6 +56,9 @@ $V$ bir vektör uzayı olsun.
 ::: proof
 1. $V$ vektör uzayı üzerinde bir sol $U(L)$-modül yapısı (@def:lmod-left-module) bir $U(L) \to \operatorname{End}(V)$ cebir homomorfizmasıdır. Bir $L$-modül yapısı, @eq:pbw-rule kuralını sağlayan bir $\rho \colon L \to \operatorname{End}(V)$ doğrusal dönüşümüdür. $A = \operatorname{End}(V)$ ile @thm:pbw-universal gereğince, $\iota$ ile bileşke almak birincilerden ikincilere birebir örten bir dönüşümdür.
 2. $\iota(x)$ elemanları $U(L)$'yi üretir. Demek ki bütün $x \in L$ için $xW \subseteq W$ olan bir $W$ alt uzayı, bütün $u \in U(L)$ için $uW \subseteq W$'yi sağlar. Aynı biçimde, bütün $x \in L$ için $T(xv) = xT(v)$ olan bir $T$ doğrusal dönüşümü, bütün $u \in U(L)$ için $T(uv) = uT(v)$'yi sağlar. Karşıtları $u = \iota(x)$ ile çıkar.
+:::
+
+::: lean prop:pbw-modules
 :::
 
 Demek ki $L$ üzerindeki modüllerin teorisi, halkalar üzerindeki modüllerin teorisinin bir parçasıdır. Özel olarak $U(L)$'nin kendisi, $x$'in $\iota(x)$ ile soldan çarpmayla etki ettiği bir $L$ modülüdür. Bir $V$ modülündeki $v$ için $u \mapsto uv$ dönüşümü bir $U(L) \to V$ homomorfizmasıdır. $V$ indirgenemezse ve $v \neq 0$ ise bu dönüşüm örtendir. Demek ki $L$'nin her indirgenemez modülü, bir $I$ sol idealine göre $U(L)/I$ bölüm modülüdür. Bölüm 11 bu gözlemden başlar.

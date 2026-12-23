@@ -1,7 +1,7 @@
 ---
 title: "Lif çarpımları vardır"
 source: content/G13-schemes/04-fibre-products/03-fpr-existence.md
-source_hash: "b7befe9f"
+source_hash: "cc34f4e4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $T$ bir şema ve $\Gamma = \Gamma(T, \mathcal{O}_T)$ olsun. @thm:aff-adjunction 
 
 Burada $T$ test şeması herhangi bir şemadır. Demek ki $\operatorname{Spec}(A \otimes_R B)$ afin şeması evrensel özelliği bütün şemaların kategorisinde taşır. Sıradaki lemma lif çarpımlarını parçalara böler.
 
-::: lemma lem:fpr-open (Bir lif çarpımının açık parçaları)
+::: lemma lem:fpr-open (Bir lif çarpımının açık parçaları) {lean="none: the proof is long and is left to a later pass"}
 $p$ ve $q$ izdüşümleriyle $P = X \times_S Y$ var olsun. $U \subseteq X$ ve $V \subseteq Y$ açık alt şemalar olsun. O zaman $P$'nin $p^{-1}(U) \cap q^{-1}(V)$ açık alt şeması, $p$ ve $q$'nun kısıtlamalarıyla, $U$ ve $V$'nin $S$ üzerinde bir lif çarpımıdır. Özel olarak $p^{-1}(U) = U \times_S Y$'dir.
 :::
 

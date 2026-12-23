@@ -1,7 +1,7 @@
 ---
 title: Benzerlik dönüşümleri
 source: content/G2-classical-geometry/02-plane-isometries/06-ipl-similarities.md
-source_hash: "9562439c"
+source_hash: "5dd8ba20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Merkezi $c$, açısı $30^\circ$ ve oranı $0.8$ olan bir $f$ sarmal benzerliği
 
 Benzerlik dönüşümlerinin karmaşık sayılarla kısa bir yazımı vardır. $(x, y)$ noktasını $z = x + iy$ ile özdeşleştirin. $R_\theta$ dönmesi, $e^{i\theta}$ ile çarpmadır ve $x$ eksenine göre yansıma, $z \mapsto \overline{z}$ eşlenik alma dönüşümüdür.
 
-::: proposition prop:ipl-complex-form (Karmaşık yazımda benzerlik dönüşümleri)
+::: proposition prop:ipl-complex-form (Karmaşık yazımda benzerlik dönüşümleri) {lean="none: this library has not stated it yet"}
 Yön koruyan benzerlik dönüşümleri, $a \ne 0$ olmak üzere $z \mapsto az + b$ dönüşümleridir. Yön değiştiren benzerlik dönüşümleri ise $a \ne 0$ olmak üzere $z \mapsto a\overline{z} + b$ dönüşümleridir. Oran $|a|$'dır, dolayısıyla izometriler $|a| = 1$ olan dönüşümlerdir. $a \ne 1$ ise $z \mapsto az + b$ dönüşümünün sabit noktası $b/(1 - a)$'dır.
 :::
 

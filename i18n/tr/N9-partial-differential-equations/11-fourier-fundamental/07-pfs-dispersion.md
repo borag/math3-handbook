@@ -1,7 +1,7 @@
 ---
 title: "Dağılma"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/07-pfs-dispersion.md
-source_hash: "73594dd0"
+source_hash: "8fc255b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $k \in \mathbb{R}^n$ ve $\omega \in \mathbb{C}$ ile $u(x, t) = e^{i(k \cdot x - 
 
 ::: definition def:pfs-dispersion (Dağılma bağıntısı)
 $P(\partial_x, \partial_t)$, $\mathbb{R}^n \times \mathbb{R}$ üzerinde sabit katsayılı bir operatör olsun. $k \in \mathbb{R}^n$ dalga vektörü ile $\omega$ frekansı arasındaki $P(ik, -i\omega) = 0$ denklemine onun **dağılma bağıntısı** (dispersion relation) denir. $\omega(k)$ bunun gerçek ve türevlenebilir bir çözümü olsun. $k \ne 0$ için *faz hızı* $\frac{\omega(k)}{|k|}$, *grup hızı* ise $\nabla\omega(k)$ gradyanıdır. $n = 1$ için grup hızı $\omega'(k)$'dir.
+:::
+
+::: lean def:pfs-dispersion
 :::
 
 Dalganın tepeleri $k$ yönünde faz hızıyla hareket eder. Burada, dönüşümün harfleriyle, $k = 2\pi\xi$'dir. @fig:pfs-dispersion içindeki resim doğru üzerinde beş denklemi gösteriyor:
@@ -62,6 +65,9 @@ $$ \hat u(\xi, t) = \cos(\omega t) \, \hat g(\xi) + \frac{\sin(\omega t)}{\omega
 $u$, bu özelliğe sahip herhangi bir çözüm olsun. Sınır $\mathbb{R}^n$ üzerinde integrallenebilirdir. Demek ki denklemin dönüşümünü alabilir ve integralin altında $t$'ye göre iki kez türev alabiliriz. @prop:ftr-derivative gereğince her $\xi$ için, $t = 0$'da $\hat u = \hat g$ ve $\hat u_t = \hat h$ ile, $\hat u_{tt} = -\omega^2\hat u$'dur. Bunun @eq:pfs-klein-gordon-solution dışında çözümü yoktur ve $\hat u$, $u$'yu belirler.
 
 *Madde 3.* Plancherel teoremi (@thm:plch-plancherel) gereğince enerji $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$'dir. Her $\xi$ için integrallenen fonksiyon $t$'ye göre sabittir: formül gereğince her anda $\omega^2|\hat g|^2 + |\hat h|^2$'dir.
+:::
+
+::: lean prop:pfs-klein-gordon
 :::
 
 Tepeler ışıktan hızlı hareket eder. Hiçbir sinyal bunu yapmaz. $n = 1$ ve $n = 2$ için, bir $y$ değişkeni daha ekleyerek $v(x, y, t) = u(x, t) \cos \mu y$ koyun. O zaman $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$'dır. Demek ki $v$, $n + 1$ boyutta dalga denklemini çözer ve @prop:pwv-huygens gereğince $u(x, t)$ yalnızca $x$'e uzaklığı en çok $|t|$ olan yerlerdeki verilere bağlıdır.

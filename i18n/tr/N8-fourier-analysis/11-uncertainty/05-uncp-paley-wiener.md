@@ -1,7 +1,7 @@
 ---
 title: "Paley-Wiener teoremi"
 source: content/N8-fourier-analysis/11-uncertainty/05-uncp-paley-wiener.md
-source_hash: "0effc65e"
+source_hash: "e94e6e3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $\tau \ge 0$ ve $F$ bir tam fonksiyon olsun. Her $\varepsilon > 0$ için şu eşitsizliği sağlayan bir $K_\varepsilon$ sabiti bulunsun:
 $$ |F(z)| \le K_\varepsilon \, e^{(\tau + \varepsilon)|z|} \qquad (z \in \mathbb{C}) . $$ {#eq:uncp-type}
 Böyle bir $F$'ye tipi $\tau$ olan **üstel tipte tam fonksiyon** (entire function of exponential type) denir.
+:::
+
+::: lean def:uncp-exponential-type
 :::
 
 Demek ki tipin $\tau$ olması, tipin en çok $\tau$ olması demektir. $e^{i\tau z}$, $\sin \tau z$ ve $\cos \tau z$ fonksiyonlarının tipi $\tau$, polinomların tipi $0$'dır, $e^{z^2}$'nin ise tipi yoktur.

@@ -1,7 +1,7 @@
 ---
 title: İzomorfizmalar
 source: content/N7-functional-analysis/01-banach-spaces/07-bsp-isomorphism.md
-source_hash: "d1e5e3c8"
+source_hash: "09a90b91"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Şu koşulu sağlayan $0 < a \le b$ sabitleri bulunan doğrusal ve birebir örten bir $T \colon X \to Y$ dönüşümüne **normlu uzayların izomorfizması** (isomorphism of normed spaces) denir:
 $$ a \lVert x \rVert \le \lVert T x \rVert \le b \lVert x \rVert \quad \text{şu elemanların her biri için: } x \in X . $$
 Böyle bir $T$ varsa $X$ ve $Y$ izomorftur. $T$ normu koruyorsa, yani $\lVert T x \rVert = \lVert x \rVert$ ise, $T$ bir izometrik izomorfizmadır ve uzaylar izometriktir.
+:::
+
+::: lean def:bsp-isomorphism
 :::
 
 @thm:nsp-bounded-continuous gereğince sağdaki eşitsizlik $T$'nin sürekli olduğunu, soldaki eşitsizlik ise $T^{-1}$'in $\lVert T^{-1} \rVert \le 1/a$ ile sürekli olduğunu söyler. Yani izomorfizma, iki yönde de sürekli olan doğrusal ve birebir örten bir dönüşümdür. Sonlu boyutlu bir uzayda herhangi iki norm denktir (@prop:nsp-norms-equivalent), bu yüzden $n$ boyutlu iki normlu uzay arasındaki doğrusal ve birebir örten her dönüşüm bir izomorfizmadır (@cor:nsp-finite-dim). İzomorfizma tamlığı, ayrılabilirliği ve bir Schauder tabanına sahip olma özelliğini korur. İzometrik izomorfizma birim yuvarın biçimini de korur, örneğin kesin dışbükeyliği.
@@ -26,6 +29,9 @@ Yakınsak diziler uzayı $c$, $\lVert T \rVert \le 2$ ve $\lVert T^{-1} \rVert \
 Limiti $L$ olan $x \in c$ için $T x = (L, x_1 - L, x_2 - L, \ldots)$ olsun. Bu doğrusaldır ve $T x \in c_0$ olur. $|L| \le \lVert x \rVert_\infty$ olduğundan her terimin mutlak değeri en fazla $2 \lVert x \rVert_\infty$'dur. $y \in c_0$ için, terimleri $(S y)_n = y_{n+1} + y_1$ olan $S y$ dizisi $y_1$'e yakınsar ve $T S y = y$, $S T x = x$ olur. Ayrıca $\lVert S y \rVert_\infty \le 2 \lVert y \rVert_\infty$'dur. Böylece $T$, $T^{-1} = S$ olan bir izomorfizmadır.
 
 Dışbükey bir $K$ kümesinin bir $u$ noktası, $K$'nin iki farklı noktasının orta noktası değilse $K$'nin bir uç noktasıdır. Bu noktaları Kısım 7.7 inceler. İzometrik bir izomorfizma birim yuvarı birim yuvara taşır ve orta noktaları korur, bu yüzden uç noktaları uç noktalara taşır. $\mathbf{1} = (1, 1, \ldots)$ noktası $c$'nin birim yuvarının bir uç noktasıdır. Gerçekten, $|y_n|, |z_n| \le 1$ olmak üzere $\mathbf{1} = \frac12 (y + z)$ ise her $n$ için $y_n = z_n = 1$ olur. $c_0$'ın birim yuvarının hiç uç noktası yoktur. Yuvardaki bir $x$ için $x_n \to 0$ olduğundan $|x_N| < \frac12$ olan bir $N$ vardır. O zaman $x \pm \frac12 e_N$, orta noktası $x$ olan yuvarın iki farklı noktasıdır.
+:::
+
+::: lean prop:bsp-c-c0
 :::
 
 $T$'nin arkasındaki ayrışım $x = (x - L \mathbf{1}) + L \mathbf{1}$ yazılışıdır. Bu yazılış, @sec:bsp-quotient kısmındaki gibi, $c$'yi $c_0$ ile $\mathbf{1}$'den geçen doğrunun toplamı olarak yazar. Sonra $T$, $\mathbf{1}$ boyunca olan koordinatı sıfır limitli dizinin önüne koyar. $c$'nin $\mathbf{1}, e_1, e_2, \ldots$ tabanında (@exr:bsp-basis-c) $T$, $x$'in katsayılarını sıralar.

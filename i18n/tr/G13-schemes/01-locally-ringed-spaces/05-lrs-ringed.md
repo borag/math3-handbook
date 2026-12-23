@@ -1,7 +1,7 @@
 ---
 title: "Halkalı uzaylar"
 source: content/G13-schemes/01-locally-ringed-spaces/05-lrs-ringed.md
-source_hash: "512e5e54"
+source_hash: "ffc1ca91"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ $k$ üzerindeki bir $X$ fonksiyonlu uzayında bir $h_x$ filizinin bir $h(x) \in 
 
 G7'de bir morfizma, bir özelliği olan bir dönüşümdür: $h \circ \varphi$ bileşkeleri regülerdir. Halkalı uzaylar için $f^\flat$ homomorfizması ek bir veridir. $f^\flat$, $k$ üzerinde doğrusal ise iki kavram uyuşur.
 
-::: proposition prop:lrs-functions (Fonksiyonlu uzaylar halkalı uzaylardır)
+::: proposition prop:lrs-functions (Fonksiyonlu uzaylar halkalı uzaylardır) {lean="none: the proof is long and is left to a later pass"}
 $k$ cebirsel kapalı bir cisim, $X$ ve $Y$ ise $k$ üzerinde G7 anlamında fonksiyonlu uzaylar olsun.
 
 1. $X$, regüler fonksiyonlarıyla bir halkalı uzaydır. $\mathcal{O}_X$'in $U$ üzerindeki bir kesiti bir $U \to k$ fonksiyonudur ve değerleriyle belirlenir.

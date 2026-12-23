@@ -1,7 +1,7 @@
 ---
 title: "Fréchet uzayları"
 source: content/N7-functional-analysis/12-schwartz-distributions/03-lcvx-frechet.md
-source_hash: "9b6628ea"
+source_hash: "b09a0271"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,10 +26,16 @@ Demek ki her $B_d(x, \varepsilon)$ yuvarı $x$'te bir temel küme içerir. Tersi
 Madde 3. $x$ ve $y$ yerine $x_i$ ve $x_j$ ile aynı iki kestirim, $d(x_i, x_j) \to 0$ olmasının ancak ve ancak her $p_k(x_i - x_j) \to 0$ ise geçerli olduğunu gösterir.
 :::
 
+::: lean thm:lcvx-frechet-metric
+:::
+
 Metrik bir norm değildir, çünkü $X$'in tamamında $d \le 1$'dir. $p_k$ yerine $\max_{j \le k} p_j$ almak aynı topolojiyi ve artan bir aile verir.
 
 ::: definition def:lcvx-frechet (Fréchet uzayı)
 Bir **Fréchet uzayı** (Fréchet space), topolojisi yarı normların bir $p_1, p_2, \ldots$ dizisinden gelen ve tam olan yerel dışbükey bir uzaydır; tam olması şu demektir: her $k$ için $i, j \to \infty$ iken $p_k(x_i - x_j) \to 0$ olan her $(x_j)$ dizisi $X$ içinde yakınsar.
+:::
+
+::: lean def:lcvx-frechet
 :::
 
 @thm:lcvx-frechet-metric gereğince bir Fréchet uzayı, ötelemelerle değişmeyen @eq:lcvx-metric metriğiyle tam bir metrik uzaydır.
@@ -50,6 +56,9 @@ $X$ ve $Y$, $(p_k)$ ve $(q_l)$ aileleriyle Fréchet uzayları olsun.
 
 1. $X$'ten $Y$ üzerine sürekli bir doğrusal $T$ dönüşümü açık kümeleri açık kümelere gönderir. Demek ki sürekli, doğrusal ve birebir örten bir $T : X \to Y$ dönüşümünün tersi süreklidir.
 2. $T_j : X \to Y$, her $x \in X$ için $T_j x$ yakınsayacak biçimde sürekli doğrusal dönüşümler olsun. O zaman $T x = \lim_j T_j x$ sürekli bir doğrusal dönüşümdür. Her $l$ için öyle bir $C$ ve bir $k$ vardır ki bütün $j$ ve $x$'ler için $q_l(T_j x) \le C \max_{i \le k} p_i(x)$ olur.
+:::
+
+::: lean thm:lcvx-frechet-baire
 :::
 
 Bölüm 5'in ispatları yuvarların yerine temel kümelerle aynen yürür ve onları yinelemiyoruz. @thm:omap-open-mapping teoreminin ispatında 1. adım, $0$'da dışbükey ve dengeli bir $V$ temel kümesi için, $Y$'de Baire teoremini $n \, T(V)$ kümelerinin kapanışlarına uygular. 2\. adım yalnızca $X$'in tamlığını kullanır. 2\. madde için

@@ -1,7 +1,7 @@
 ---
 title: Poincaré diski
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "47164231"
+source_hash: "2e0e7ea2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ olur ve birim çember $0$'dan sonsuz uzaklıktadır. $x$, ışık benzeri bir $\
 
 ## Uzaklık ve doğrular
 
-::: proposition prop:pdh-distance-disc (Diskte uzaklık)
+::: proposition prop:pdh-distance-disc (Diskte uzaklık) {lean="none: this library has not stated it yet"}
 $\mathbb{D}$ içindeki $z$ ve $w$ için
 $$\cosh d(z, w) = 1 + \frac{2 |z - w|^2}{(1 - |z|^2)(1 - |w|^2)}.$$
 :::
@@ -53,7 +53,7 @@ $\mathbb{D}$'nin doğruları. $P$ noktasından, $\ell$ doğrusuna (vurgulu) iki 
 
 ## Yansımalar ve izometriler
 
-::: theorem thm:pdh-disc-isometric (Yansımalar evirtimlerdir)
+::: theorem thm:pdh-disc-isometric (Yansımalar evirtimlerdir) {lean="none: the proof is long and is left to a later pass"}
 $C_n$ genelleştirilmiş çemberine göre $\iota$ evirtimi $\mathbb{D}$'yi kendi üzerine götürür ve @prop:pdh-distance-disc önermesindeki uzaklığı korur. Bu evirtim, $L_n$ doğrusuna göre hiperbolik yansımaya karşılık gelir: $\mathbf{H}^2$ içindeki her $x$ için $\sigma(r_n(x)) = \iota(\sigma(x))$ olur.
 :::
 
@@ -67,7 +67,7 @@ Böylece $f = \sigma^{-1} \iota \sigma$ bir hiperbolik izometridir ve @thm:hyb-i
 
 @thm:hyb-three-reflections gereğince $\mathbb{D}$'nin her izometrisi, birim çembere dik çemberlere göre en çok üç evirtimin çarpımıdır, bu yüzden bir Möbius ya da anti-Möbius dönüşümüdür (@thm:pdh-inversive-mobius). Bu dönüşümler Öklid açılarını korur ve @def:hyb-angle tanımındaki hiperbolik açıları da verir. $e_3$ noktasında yönü $u$ olan doğru parçası $\cosh t \, e_3 + \sinh t \, u$ olur ve $\sigma$ onu $\tanh(t/2) (u_1 + i u_2)$ yarıçapına götürür. Demek ki $0$ noktasında iki doğru parçası arasındaki hiperbolik açı, onların Öklid açısıdır. Bir izometri her noktayı $0$'a götürür (@lem:hyb-transitive) ve iki tür açıyı da korur, dolayısıyla $\mathbb{D}$'nin her noktasında hiperbolik açı Öklid açısına eşittir.
 
-::: theorem thm:pdh-disc-isometries (Diskin izometrileri)
+::: theorem thm:pdh-disc-isometries (Diskin izometrileri) {lean="none: the proof is long and is left to a later pass"}
 $\mathbb{D}$'nin izometrileri, $\theta$ gerçek ve $|a| < 1$ olmak üzere
 $$z \mapsto e^{i\theta} \frac{z - a}{1 - \overline{a} z} \qquad \text{ve} \qquad z \mapsto e^{i\theta} \frac{\overline{z} - a}{1 - \overline{a} \, \overline{z}},$$
 dönüşümleridir. Birinci türdekiler yönü korur.

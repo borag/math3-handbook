@@ -1,7 +1,7 @@
 ---
 title: "Konform metrikler ve eğrilik"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "f737469b"
+source_hash: "8b634e1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lambda_z = \lambda_{w} \left| \frac{dw}{dz} \right| . $$ {#eq:unfm-metric-ch
 $m = \lambda_z \, |dz|$ yazarız. Parçalı pürüzsüz bir $\gamma$ yolunun *uzunluğu* $\int_\gamma \lambda_z \, |dz|$, bir $A$ kümesinin *alanı* $\int_A \lambda_z^2 \, dx \, dy$'dir.
 :::
 
+::: lean def:unfm-conformal-metric
+:::
+
 @eq:unfm-metric-change ve Jacobi determinantı $|dw/dz|^2$ olan değişken değiştirme formülü gereğince uzunluk ve alan haritalara bağlı değildir. Bir konform metrik, her haritanın açıları koruduğu bir $\lambda_z^2 (dx^2 + dy^2)$ Riemann metriğiyle aynı şeydir.
 
 Yerel olarak biholomorf bir $F \colon Y \to X$ dönüşümü $m = \lambda_w |dw|$'yi $Y$ üzerindeki $F^* m = (\lambda_w \circ F) \left| \frac{dF}{dz} \right| |dz|$ metriğine geri çeker. Biholomorf bir $F \colon X \to X$ dönüşümü, $F^* m = m$ ise $m$'nin bir *izometrisidir*.
@@ -23,6 +26,9 @@ Yerel olarak biholomorf bir $F \colon Y \to X$ dönüşümü $m = \lambda_w |dw|
 ::: definition def:unfm-curvature (Eğrilik)
 $m = \lambda |dz|$ konform metriğinin *eğriliği* şu fonksiyondur:
 $$ K = - \frac{\Delta \log \lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} . $$ {#eq:unfm-curvature}
+:::
+
+::: lean def:unfm-curvature
 :::
 
 Eğrilik her haritada aynıdır ve $F^* m$'nin eğriliği $K \circ F$'dir. Gerçekten de yerel olarak biholomorf bir $F$ için $\mu = (\lambda \circ F) |F'|$ olsun. $\log |F'|$ fonksiyonu harmoniktir ve her pürüzsüz $u$ için $\Delta (u \circ F) = |F'|^2 (\Delta u) \circ F$'dir. Demek ki $\Delta \log \mu = |F'|^2 (\Delta \log \lambda) \circ F$'dir ve $\mu^2 = |F'|^2 \, \lambda^2 \circ F$'ye böleriz. Bir harita değişimi için bu, birinci iddiadır.
@@ -55,6 +61,9 @@ Jeodezikler. (a) $\mathbb{D}$'de bunlar çaplar ve birim çemberle dik açıyla 
 Girdi: $H$'nin $z$ ve $w$ noktaları. Çıktı: $d(z, w)$.
 1. $\rho = |z - w| / |z - \bar{w}|$'yi hesaplayın.
 2. $2 \operatorname{artanh} \rho$'yu döndürün.
+:::
+
+::: lean alg:unfm-hyperbolic-distance
 :::
 
 ```go file=examples/G6/uniformize/uniformize.go region=distance

@@ -1,7 +1,7 @@
 ---
 title: "Bir yarı düzlemde Laplace denklemi"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/04-fpde-half-plane.md
-source_hash: "ac155b05"
+source_hash: "99738fb2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $U = \{ (x, y) : x \in \mathbb{R}, \ y > 0 \}$ üst yarı düzlem olsun. $U$ üz
 ::: definition def:fpde-half-plane-kernel (Yarı düzlem için Poisson çekirdeği)
 Şu fonksiyon ailesine **yarı düzlem için Poisson çekirdeği** (Poisson kernel for the half-plane) denir:
 $$ P_y(x) = \frac{1}{\pi} \, \frac{y}{x^2 + y^2} , \qquad y > 0 , \qquad \text{burada } \hat P_y(\xi) = e^{-2\pi y |\xi|} . $$ {#eq:fpde-half-plane-kernel}
+:::
+
+::: lean def:fpde-half-plane-kernel
 :::
 
 N5 bu çekirdek için $Q_y$ yazdı. $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ ve $P_y(x) = y^{-1} P_1(x/y)$'dir. Demek ki @lem:fpde-means, $\varepsilon = y$ ile uygulanır. Çarpanların çarpımı $P_y * P_{y'} = P_{y + y'}$ verir. $z = x + iy$ ile $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$'dir ve bu, $U$ üzerinde harmoniktir. Çekirdek yalnızca $x^{-2}$ gibi azalır (@fig:fpde-half-plane).

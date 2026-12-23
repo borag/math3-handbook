@@ -1,7 +1,7 @@
 ---
 title: "d'Alembert formülü"
 source: content/N9-partial-differential-equations/06-wave-equation/02-pwv-dalembert.md
-source_hash: "40d996c1"
+source_hash: "b6480a16"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ u(x, t) = \frac{g(x + ct) + g(x - ct)}{2} + \frac{1}{2c} \int_{x - ct}^{x + c
 2. $T > 0$ olsun. $\mathbb{R} \times [0, T]$ üzerinde bu verilerle $C^2$ sınıfından başka çözüm yoktur.
 3. $\tilde u$, $\tilde g \in C^2(\mathbb{R})$ ve $\tilde h \in C^1(\mathbb{R})$ verileri için çözüm olsun. O zaman $0 \le t \le T$ ve bütün $x$'ler için şu geçerlidir:
 $$ |u(x, t) - \tilde u(x, t)| \le \sup_{\mathbb{R}} |g - \tilde g| + T \sup_{\mathbb{R}} |h - \tilde h| . $$ {#eq:pwv-stability}
+:::
+
+::: lean thm:pwv-dalembert
 :::
 
 @eq:pwv-dalembert formülüne **d'Alembert formülü** (d'Alembert's formula) denir. N8'de $c = 1$ için formül vardır (@prop:fpde-dalembert). Burada yeni olan, $[0, T]$ üzerindeki kestirim ve, aşağıda, yalnızca sürekli olan verilerdir.
@@ -61,6 +64,9 @@ Demek ki $u$ çözümlerin bir limitidir ve verilerin nasıl pürüzsüzleştiri
 
 ::: definition def:pwv-domains (Bağımlılık bölgesi, etki bölgesi)
 $t > 0$ olsun. $(x, t)$ noktasının **bağımlılık bölgesi** (domain of dependence), $t = 0$ doğrusunun $[x - ct, x + ct]$ aralığıdır. $t = 0$ doğrusunun bir $K \subseteq \mathbb{R}$ kümesinin **etki bölgesi** (range of influence), $t \ge 0$ ve bir $y \in K$ için $|x - y| \le ct$ olan bütün $(x, t)$'lerin kümesidir.
+:::
+
+::: lean def:pwv-domains
 :::
 
 @fig:pwv-domains ikisini de gösteriyor. $u(x, t)$ değeri yalnızca bağımlılık bölgesindeki verilere bağlıdır. $g$ ve $h$, $K$'nin dışında $0$ ise $K$'nin etki bölgesinin dışında $u = 0$'dır. Demek ki hiçbir sinyal $c$'den hızlı değildir.

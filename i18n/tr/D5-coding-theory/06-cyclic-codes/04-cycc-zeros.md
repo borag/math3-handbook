@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodların sıfırları"
 source: content/D5-coding-theory/06-cyclic-codes/04-cycc-zeros.md
-source_hash: "71e810bd"
+source_hash: "7acdad93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu kısımda $\gcd(n, q) = 1$'dir ve $\alpha$, $\mathbb{F}_{q^m}$ genişlemesind
 
 ::: definition def:cycc-defining-set (Tanımlayıcı küme)
 $C$, $\mathbb{F}_q$ üzerinde uzunluğu $n$ ve üreteç polinomu $g$ olan devirli bir kod olsun. $T = \{ i \in \mathbb{Z}/n\mathbb{Z} : g(\alpha^i) = 0 \}$ kümesine, $\alpha$'ya göre bu **devirli kodun tanımlayıcı kümesi** (defining set of a cyclic code) denir.
+:::
+
+::: lean def:cycc-defining-set
 :::
 
 $i \in T$ olan $\alpha^i$ elemanlarına $C$'nin sıfırları denir.

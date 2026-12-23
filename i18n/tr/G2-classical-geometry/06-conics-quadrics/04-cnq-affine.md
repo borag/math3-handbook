@@ -1,7 +1,7 @@
 ---
 title: Afin sınıflandırma
 source: content/G2-classical-geometry/06-conics-quadrics/04-cnq-affine.md
-source_hash: "10229ed6"
+source_hash: "c59e8e95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir afin dönüşüm düzlemi bir yönde uzatabilir. Bu yüzden bir çemberi ist
 
 “$q$ bir çarpan farkıyla” ifadesindeki $\lambda$ çarpanı negatif olabilir ve $q \mapsto -q$ her iki imzada da $n_+$ ile $n_-$'nin yerini değiştirir. Bu yüzden normalleştiririz: $q$'nun işaretini, $A$ için $n_+ \ge n_-$ olacak şekilde seçeriz. $A$'da $n_+ = n_-$ ise $\hat A$ için de $n_+ \ge n_-$ olacak şekilde seçeriz. Bu işaret seçimiyle elde edilen iki imza, $q$'nun imza çiftini oluşturur. @eq:cnq-change ve @thm:form-sylvester gereğince, koordinatların afin değişimi bu çifti değiştirmez.
 
-::: theorem thm:cnq-affine-classification (Konikler için afin sınıflandırma)
+::: theorem thm:cnq-affine-classification (Konikler için afin sınıflandırma) {lean="none: the proof is long and is left to a later pass"}
 Her konik için, onu sıfırdan farklı bir çarpan farkıyla tablodaki dokuz konikten tek birine götüren bir afin dönüşüm vardır. İki konik ancak ve ancak imza çiftleri aynıysa aynı koniğe götürülür.
 
 | Normal biçim | Ad | $A$'nın imzası | $\hat A$'nın imzası |
@@ -36,7 +36,7 @@ Bir koniğin türü determinantlardan kolayca bulunur. $\det A > 0$ ise konik bi
 
 ## Elipsler bir çemberin görüntüleridir
 
-::: corollary cor:cnq-ellipse-image-circle (Afin çemberler olarak elipsler)
+::: corollary cor:cnq-ellipse-image-circle (Afin çemberler olarak elipsler) {lean="none: the proof needs the affine classification of conics, which this library has not stated yet"}
 Her elips, birim çemberin bir afin dönüşüm altındaki görüntüsüdür. Her hiperbol $xy = 1$ hiperbolünün, her parabol $y = x^2$ parabolünün görüntüsüdür.
 :::
 

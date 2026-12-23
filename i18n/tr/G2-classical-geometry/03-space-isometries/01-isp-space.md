@@ -1,7 +1,7 @@
 ---
 title: Uzayın izometrileri
 source: content/G2-classical-geometry/03-space-isometries/01-isp-space.md
-source_hash: "9dbe614c"
+source_hash: "eec298dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $\Pi$ bir düzlem, $P$ bu düzlemin bir noktası ve $\mathbf{n}$ de $\Pi$ düzle
 $$\sigma_\Pi(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
 Doğrusal kısmı, A1'deki $I - 2 \mathbf{n} \mathbf{n}^{\mathsf{T}}$ Householder matrisidir (@def:householder-reflection) ve determinantı $-1$'dir. @prop:ipl-reflection-facts önermesinin ispatı kelimesi kelimesine geçerlidir. $\sigma_\Pi$ dönüşümü yön değiştiren bir izometridir, sabit tuttuğu noktalar tam olarak $\Pi$ düzleminin noktalarıdır ve $\sigma_\Pi \sigma_\Pi = \mathrm{id}$ olur. $P \ne Q$ ise $|xP| = |xQ|$ olan noktalar bir düzlem oluşturur. Bu düzlem $PQ$ doğru parçasının orta dikme düzlemidir ve ona göre yansıma $P$ ile $Q$ noktalarının yerini değiştirir.
 
-::: theorem thm:isp-four-reflections (Dört yansıma teoremi)
+::: theorem thm:isp-four-reflections (Dört yansıma teoremi) {lean="none: the proof is long and is left to a later pass"}
 Uzayın her izometrisi, düzlemlere göre en çok dört yansımanın çarpımıdır.
 :::
 

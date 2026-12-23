@@ -1,7 +1,7 @@
 ---
 title: "İkili Golay kodu"
 source: content/D5-coding-theory/03-hamming-golay/05-hgol-golay.md
-source_hash: "8166002a"
+source_hash: "0069a748"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $B$, $\mathbb{F}_2$ üzerinde, satırları ve sütunları $0, \dots, 11$ diye nu
 Üreteç matrisi $[\, I_{12} \mid B \,]$ olan ikili koda **genişletilmiş Golay kodu** (extended Golay code) denir ve bu kod $\mathcal{G}_{24}$ ile gösterilir. $\mathcal{G}_{24}$'ün 24. konumda delinmiş kodu olan $\mathcal{G}_{23}$'e **ikili Golay kodu** (binary Golay code) denir.
 :::
 
+::: lean def:hgol-golay
+:::
+
 $B$'nin $1, \dots, 11$ satırları, birinci sütun olmadan, bir tek satırın kaydırmalarıdır; dolayısıyla $B$'nin bu parçası dolaşımlı bir matristir (@fig:hgol-golay-matrix).
 
 ::: figure fig:hgol-golay-matrix {fig=d5-hgol-golay-matrix width=1}
@@ -38,6 +41,9 @@ $\mathcal{G}_{24}$'ün $[\, I_{12} \mid B \,]$ üreteç matrisi. Koyu bir hücre
 4. | $j = 0, \dots, 11$ için
 5. | | $i$ ile $j$'den yalnızca biri 0 ise $g_i$'nin $13 + j$ konumuna 1 koyun
 6. | | $i, j \ge 1$ ise ve $j - i$ 11 modülünde işaretliyse $g_i$'nin $13 + j$ konumuna 1 koyun
+:::
+
+::: lean alg:hgol-golay
 :::
 
 ```go file=examples/D5/golay/golay.go region=golay
@@ -77,6 +83,9 @@ Dolaşımlı matrisin iki satırının ortak 1'lerinin sayısı $D$'deki farklar
 - $i, i' \ge 1$ olmak üzere $i \ne i'$ olsun. Satırlar 0 numaralı sütundaki 1'i paylaşır. Bir $j \ge 1$ sütununda, $x = j - i$ ve $y = j - i'$ sayılarının ikisi de $D$'de olduğunda iki satırda da 1 vardır ve o zaman $x - y \equiv i' - i$ olur. 1\. madde gereğince böyle 3 sütun vardır. Demek ki satırlar $1 + 3 = 4$ konumu paylaşır ve eleman 0'dır.
 
 *Madde 3.* $G = [\, I \mid B \,]$ matrisinin rankı 12'dir ve $G G^{\mathsf T} = I + B B^{\mathsf T} = I + I = 0$'dır. Demek ki kod $k = 12 = 24/2$ ile öz-ortogonaldir, dolayısıyla öz-dualdir. $G$'nin 0 numaralı satırının ağırlığı $1 + 11 = 12$, öteki satırların ağırlığı $1 + 7 = 8$'dir. Bunlar 4'e bölünür, dolayısıyla @prop:lcod-even-weights gereğince bütün ağırlıklar 4'e bölünür.
+:::
+
+::: lean prop:hgol-golay-self-dual
 :::
 
 ## Ağırlığı 4 olan kelime yoktur

@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/G12-lie-groups/04-lie-correspondence/exercises.md
-source_hash: "6e299691"
+source_hash: "23e9257c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ $D = \operatorname{diag}(3, \frac13)$ olsun ve $0 \le t \le 1$ için $\gamma_j(t
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

@@ -1,7 +1,7 @@
 ---
 title: "Holomorf dönüşümler"
 source: content/G6-riemann-surfaces/01-riemann-surfaces/05-rsurf-maps.md
-source_hash: "4c6fe07c"
+source_hash: "dd8fb6a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:rsurf-holomorphic-map (Holomorf dönüşüm)
 $X$ ve $Y$ Riemann yüzeyleri olsun. $X$'in her $\varphi \colon U \to V$ haritası ve $Y$'nin her $\psi \colon U' \to V'$ haritası için $\psi \circ F \circ \varphi^{-1}$, $\varphi(U \cap F^{-1}(U'))$ üzerinde holomorf ise, sürekli bir $F \colon X \to Y$ dönüşümüne **holomorf dönüşüm** (holomorphic map) denir. Tersi holomorf olan birebir örten bir holomorf dönüşüme **biholomorf dönüşüm** (biholomorphic map) denir. $X$'in bir otomorfizması, $X$'ten kendisi üzerine giden biholomorf bir dönüşümdür ve otomorfizmalar bileşke altında bir $\operatorname{Aut}(X)$ grubu oluşturur.
+:::
+
+::: lean def:rsurf-holomorphic-map
 :::
 
 Fonksiyonlarda olduğu gibi, $X$'in bir atlasını ve $Y$'nin bir atlasını kontrol etmek yeter. $X$ üzerindeki holomorf bir fonksiyon $\mathbb{C}$'ye giden holomorf bir dönüşümdür ve holomorf dönüşümlerin bileşkesi holomorftur. $X$'in haritaları, $\mathbb{C}$'nin açık kümeleri üzerine giden biholomorf dönüşümlerdir. $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ bölüm dönüşümü holomorftur; @ex:rsurf-cylinder içindeki $E$ dönüşümü de holomorftur, üstelik biholomorftur.
@@ -26,6 +29,9 @@ olarak okunur. $F(p)$ yakınındaki, $F(p)$'den farklı her noktanın $p$ yakın
 
 ::: proof
 $p$ merkezli bir $\varphi$ haritası ve $F(p)$ merkezli bir $w$ haritası alın ve $0$ yakınında $g = w \circ F \circ \varphi^{-1}$ olsun. O zaman $g(0) = 0$'dır ve yukarıdaki paragraf gereğince $g$, $0$ yakınında sabit değildir. Demek ki $g$'nin $0$'da, bir $k \ge 1$ mertebeli bir sıfırı vardır. @thm:argp-local-form gereğince $0$ çevresindeki bir disk üzerinde $h(0) = 0$ ve $h'(0) \ne 0$ olmak üzere $g = h^k$ olur. Demek ki $h$ daha küçük bir disk üzerinde yalınkattır, tersi @thm:argp-inverse gereğince holomorftur ve $z = h \circ \varphi$, $p$ merkezli bir haritadır. $u = \varphi(x)$ ve $z = h(u)$ ise $w(F(x)) = g(u) = h(u)^k = z^k$ olur; bu, @eq:rsurf-normal-form eşitliğidir. $0$ yakınındaki bir $w_0 \neq 0$ noktasının ters görüntüleri tam olarak $z^k = w_0$ olan $k$ tane $z$'dir ve hepsi $0$ yakınındadır. Bu sayı bütün haritalar için aynıdır, bu yüzden $k$ biriciktir.
+:::
+
+::: lean thm:rsurf-local-normal-form
 :::
 
 @fig:rsurf-local-form, $k = 3$ durumunu gösterir.
@@ -46,12 +52,18 @@ Sabit olmayan bir $F \colon X \to Y$ holomorf dönüşümü açıktır.
 $W \subseteq X$ açık ve $p \in W$ olsun. @thm:rsurf-local-normal-form teoreminin haritalarında, $|z| < r$ diski $W$ içinde olmak üzere, bu diskin görüntüsü $|w| < r^k$ diskidir. Demek ki $F(W)$, $F(p)$'nin bir komşuluğunu içerir.
 :::
 
+::: lean thm:rsurf-open-mapping
+:::
+
 ::: proposition prop:rsurf-onto (Kompakt bir yüzeyden giden dönüşümler)
 $X$ kompakt olsun ve $F \colon X \to Y$ holomorf olsun, sabit olmasın. O zaman $F$ örtendir ve $Y$ kompakttır.
 :::
 
 ::: proof
 $F(X)$ görüntüsü @thm:rsurf-open-mapping gereğince açıktır. Kompakttır, bu yüzden $Y$ Hausdorff uzayında kapalıdır. Boş değildir ve $Y$ bağlantılıdır, dolayısıyla $F(X) = Y$ olur ve $Y$, $X$'in sürekli bir görüntüsü olarak kompakttır.
+:::
+
+::: lean prop:rsurf-onto
 :::
 
 $\mathbb{C}$ kompakt olmadığından bu önerme @thm:rsurf-compact-constant teoremini yeniden verir. $\mathbb{P}^1$'den ya da bir simitten giden sabit olmayan bir holomorf dönüşümün yalnızca kompakt bir yüzeye gidebileceğini de gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Projektif uzaya giden dönüşümler"
 source: content/G13-schemes/03-schemes-and-gluing/05-schm-projective-points.md
-source_hash: "58af861c"
+source_hash: "e155f0b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir cisim üzerinde $\mathbb{P}^n$'nin bir noktası, bir çarpan farkıyla, sıf
 
 Bir $B$ halkası üzerindeki bir $a = (a_0, \dots, a_n) \in B^{n+1}$ vektörü, $(a_0, \dots, a_n)$ ideali $B$ ise *unimodülerdir*. Buna denk olarak, $B$'nin her $\mathfrak{p}$ asalı için bir $a_i$, $\mathfrak{p}$'de değildir. Demek ki $a$, ancak ve ancak $\operatorname{Spec} B = D(a_0) \cup \dots \cup D(a_n)$ ise unimodülerdir.
 
-::: lemma lem:schm-vector-map (Bir unimodüler vektörün morfizması)
+::: lemma lem:schm-vector-map (Bir unimodüler vektörün morfizması) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $B$ bir halka olsun.
 
 1. Bir $a \in B^{n+1}$ unimodüler vektörü için, bütün $i$'ler için $D(a_i)$'yi $x_j/x_i \mapsto a_j/a_i$ homomorfizmasıyla $U_i$'ye götüren yalnız bir $[a] : \operatorname{Spec} B \to \mathbb{P}^n_{\mathbb{Z}}$ morfizması vardır. $U_i$'nin ters görüntüsü $D(a_i)$'dir.
@@ -28,7 +28,7 @@ $B$ bir halka olsun.
 
 ## Değerleri bir yerel halkada olan noktalar
 
-::: theorem thm:schm-local-points (Bir yerel halka üzerinde projektif uzayın noktaları)
+::: theorem thm:schm-local-points (Bir yerel halka üzerinde projektif uzayın noktaları) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 $R$ bir yerel halka olsun. $a \mapsto [a]$ dönüşümü şu birebir eşlemeyi indükler:
 $$ \{ \text{unimodüler vektörler, şurada: } R^{n+1} \} / R^\times \ \longrightarrow \ \mathbb{P}^n_{\mathbb{Z}}(R) , $$ {#eq:schm-local-points}
 ve bir vektör, ancak ve ancak bileşenlerinden en az biri tersinir ise unimodülerdir. $B = R_1 \times \dots \times R_m$ yerel halkaların sonlu bir çarpımı ise, $B^{n+1}$'deki unimodüler vektörlerin, tersinir eleman çarpanı farkıyla, $\mathbb{P}^n_{\mathbb{Z}}(B)$'ye dönüşümü de bir birebir eşlemedir ve
@@ -55,7 +55,7 @@ Demek ki $\mathbb{P}^n$'nin her rasyonel noktası, @fig:schm-opening içindeki g
 
 ## Sonlu halkalar üzerinde sayımlar
 
-::: proposition prop:schm-counts (Sonlu bir halka üzerindeki noktalar)
+::: proposition prop:schm-counts (Sonlu bir halka üzerindeki noktalar) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Bir $p$ asal sayısı ve $e \ge 1$ için
 $$ |\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/p^e)| = p^{(e-1)n} (1 + p + \dots + p^n) . $$ {#eq:schm-count}
 $m \ge 1$ için $|\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/m)|$ sayısı, $m$'deki asal kuvvetleri için bu sayıların çarpımıdır.
