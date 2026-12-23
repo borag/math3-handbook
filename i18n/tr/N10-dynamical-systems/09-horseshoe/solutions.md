@@ -114,7 +114,7 @@ reviewed_by: ""
 
 ::: solution exr:hors-compute
 1. `Orbit` şunları döndürür:
-   $$ \begin{gathered} 0011 \text{ için } (-2.74903, -1.70164, 1.27972, 2.85183), \\ 0111 \text{ için } (-2.04250, 1.65198, 1.65822, 2.74590), \\ 0001 \text{ için } (-2.85366, -2.32300, -1.25241, 2.73458) . \end{gathered} $$
+   $$ \begin{gathered} (-2.74903, -1.70164, 1.27972, 2.85183) \quad \text{kod: } 0011 , \\ (-2.04250, 1.65198, 1.65822, 2.74590) \quad \text{kod: } 0111 , \\ (-2.85366, -2.32300, -1.25241, 2.73458) \quad \text{kod: } 0001 , \end{gathered} $$
    Artıklar $10^{-15}$'ten küçüktür.
 2. `Periodic`, her $n \le 12$ için $2^n$ döndürür ve bu değerler $4096$'ya kadar çıkar; $b = -0.3$ için de $n \le 4$ iken $2^n$ döndürür.
 3. $n = 1$ için $4$ kodlu $74847$ kutu, $n = 2$ için $16$ kodlu $6433$ kutu ve $n = 3$ için $64$ kodlu $1755$ kutu bulunur; karara bağlanamayan kutu yoktur. $4.0020$ eşiğinin altındaki $a = 4$ için `Orbit`, `ErrSmall` hatasını döndürür.

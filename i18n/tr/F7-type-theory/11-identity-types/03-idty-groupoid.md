@@ -94,7 +94,7 @@ $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ ve $q : \mathrm{Id}_A(y, z)$ için:
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$ yolu vardır;
 3. $v : P\,y$ için şu yollar vardır:
-   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v . \end{aligned} $$
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v \end{aligned} $$
    Yani $\mathrm{transport}^P(p, {-})$'nin yollar farkıyla bir tersi vardır.
 :::
 
