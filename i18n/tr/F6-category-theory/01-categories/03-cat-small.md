@@ -1,7 +1,7 @@
 ---
 title: Yazabileceğiniz küçük kategoriler
 source: content/F6-category-theory/01-categories/03-cat-small.md
-source_hash: "546286e6"
+source_hash: "c85ee9e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $\mathsf{B}M$ kategorisinde nesne hiçbir bilgi taşımaz, oklar ise elemanlard�
 2. birimi $M$'nin $e$ birimi olarak alın
 3. $g \circ f$ bileşkesini tablodaki $g f$ çarpımı olarak alın
 4. aksiyomları, tablonun bir monoid olduğunu kontrol eden @alg:cat-check algoritmasıyla kontrol edin
+:::
+
+::: lean alg:cat-monoid
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=monoid
@@ -108,6 +111,9 @@ Paket, sonlu bir ön sıralamanın kategorisini bağıntıdan kurar ve yansımal
 2. her $x$ için birimi $x \le x$ morfizması olarak alın ya da $\le$ yansımalı değilse bunu bildirin
 3. $x \le y$ ve $y \le z$ olan her morfizma çifti için
 4. | bileşkeyi $x \le z$ morfizması olarak alın ya da $\le$ geçişken değilse bunu bildirin
+:::
+
+::: lean alg:cat-poset
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=poset

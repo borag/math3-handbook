@@ -1,7 +1,7 @@
 ---
 title: "Lagrange denklemleri"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/03-lagm-equations.md
-source_hash: "cb1ff5e4"
+source_hash: "055dbae7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \frac{d}{dt}\frac{\partial\mathbf{X}}{\partial q^i} = \sum_j \frac{\partial^2
 Demek ki $\partial T/\partial v^i = m\mathbf{x}' \cdot \partial\mathbf{X}/\partial q^i$ ve $\partial T/\partial q^i = m\mathbf{x}' \cdot \partial\mathbf{V}/\partial q^i$'dir ve çarpım kuralı şunu verir:
 $$ \frac{d}{dt}\frac{\partial T}{\partial v^i} = m\mathbf{x}'' \cdot \frac{\partial\mathbf{X}}{\partial q^i} + m\mathbf{x}' \cdot \frac{\partial\mathbf{V}}{\partial q^i} = m\mathbf{x}'' \cdot \frac{\partial\mathbf{X}}{\partial q^i} + \frac{\partial T}{\partial q^i} . $$
 Zincir kuralı gereğince $\nabla U \cdot \partial\mathbf{X}/\partial q^i = \partial U/\partial q^i$'dir; ayrıca $\partial U/\partial v^i = 0$'dır. @eq:lagm-identity eşitliğini elde etmek için iki sonucu toplayın. Son ifade, @thm:lagm-dalembert teoreminin 3. maddesidir; hareketli bir kısıtta bu, sabit tutulan her anda uygulanır.
+:::
+
+::: lean prop:lagm-lagrange-equations
 :::
 
 @eq:lagm-lagrange denklemlerine **Lagrange denklemleri** (Lagrange's equations) denir. İçlerinde kısıt kuvveti ve ivme gerekmez. Potansiyeli olmayan başka $\mathbf{F}_1$ kuvvetleri etki ederse, aynı ispat sağ tarafa $\mathbf{F}_1 \cdot \partial\mathbf{X}/\partial q^i$'yi koyar.

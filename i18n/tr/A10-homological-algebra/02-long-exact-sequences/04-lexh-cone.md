@@ -1,7 +1,7 @@
 ---
 title: "Koni"
 source: content/A10-homological-algebra/02-long-exact-sequences/04-lexh-cone.md
-source_hash: "f6fc9670"
+source_hash: "e980fdf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ olur. Demek ki $\operatorname{cone}(1_A)$ her $A$ kompleksi için büzülebilird
 
 ## Bir koninin dizisi
 
-::: proposition prop:lexh-cone-sequence (Koninin dizisi)
+::: proposition prop:lexh-cone-sequence (Koninin dizisi) {lean="none: the proof is long and is left to a later pass"}
 $f\colon A \to B$ bir Abel kategorisinde komplekslerin bir morfizması olsun. Şu dizi
 $$ 0 \to B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1] \to 0 $$ {#eq:lexh-cone-ses}
 tamdır ve $H^i(A[1]) = H^{i+1}(A) \to H^{i+1}(B)$ bağlantı morfizması $H^{i+1}(f)$'dir. Demek ki şu uzun tam dizi vardır:
@@ -69,7 +69,7 @@ put(d, a.Dim(i+2), a.Dim(i+1), 1, b.D(i))
 
 ## Büzülebilir koniler
 
-::: theorem thm:lexh-cone-contractible (Büzülebilir koniler)
+::: theorem thm:lexh-cone-contractible (Büzülebilir koniler) {lean="none: the proof is long and is left to a later pass"}
 Bir toplamsal kategoride komplekslerin bir $f\colon A \to B$ morfizması, ancak ve ancak $\operatorname{cone}(f)$ büzülebilir ise bir homotopi denkliğidir.
 :::
 

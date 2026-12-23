@@ -1,7 +1,7 @@
 ---
 title: Hesaplanabilir sayılabilir kümeler
 source: content/F5-computability/08-computably-enumerable/01-cenum-sets.md
-source_hash: "d9798570"
+source_hash: "9028f954"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir kümenin elemanlarında duran, diğer sayılarda ise sonsuza kadar çalışa
 
 ::: definition def:cenum-ce (Hesaplanabilir sayılabilir küme)
 Bir $A \subseteq \mathbb{N}$ kümesi, bir $e$ için $A = W_e$ ise, yani $A$ tek argümanlı bir kısmi hesaplanabilir fonksiyonun tanım kümesi ise **hesaplanabilir sayılabilir küme** (computably enumerable set) ya da h.s. küme denir. Bir $A \subseteq \mathbb{N}^k$ kümesi, $k$ argümanlı bir kısmi hesaplanabilir fonksiyonun tanım kümesi ise h.s. kümedir.
+:::
+
+::: lean def:cenum-ce
 :::
 
 Eski kitaplar bunlara özyinelemeli sayılabilir ya da r.e. der. F2, bir programın listeleyebildiği küme için *listelenebilir küme* sözcüğünü kullandı ve @thm:cenum-equivalent-forms bunun aynı kavram olduğunu gösterir. Tanıma göre $W_0, W_1, W_2, \dots$ bütün h.s. kümelerin bir listesidir ve her küme bu listede birçok kez yer alır. $W_e = A$ olan bir $P_e$ programı, $A$'nın elemanlarında “evet” cevabı verir, diğerlerinde cevap vermez.
@@ -23,6 +26,9 @@ Bir $A \subseteq \mathbb{N}$ kümesi için aşağıdakiler denktir.
 2. $A$, bir kısmi hesaplanabilir fonksiyonun görüntü kümesidir.
 3. $A = \emptyset$ ya da $A$, bir tam hesaplanabilir fonksiyonun görüntü kümesidir.
 4. Karar verilebilir bir $R \subseteq \mathbb{N}^2$ bağıntısı için $A = \{ x : \exists y \, R(x, y) \}$.
+:::
+
+::: lean thm:cenum-equivalent-forms
 :::
 
 Biçim 3 bir yazıcı makinedir: $f(0), f(1), f(2), \dots$ değerlerini sırayla yazan bir program tam da $A$'nın elemanlarını yazar. Elemanları herhangi bir sırayla ve birçok kez yazabilir. Biçim 4, her elemanın bir programın kontrol edebileceği bir $y$ tanığı olduğunu söyler.
@@ -57,12 +63,18 @@ $A$ ve $B$ h.s. ise $A \cup B$ ve $A \cap B$ de h.s.'dir. $f$ tam ve hesaplanabi
 $A = W_a$ ve $B = W_b$ olsun. $A \cap B$ için $x$ üzerinde önce $P_a$'yı, sonra $P_b$'yi çalıştırın. $A \cup B$ için $P_a$ ve $P_b$'yi $x$ üzerinde birer adımla sırayla çalıştırın ve çalışmalardan biri durur durmaz durun. $f^{-1}(B)$ için $f(x)$'i hesaplayın ve $P_b$'yi onun üzerinde çalıştırın. Bir indirgeme böyle bir $f$'dir (@def:rice-many-one).
 :::
 
+::: lean prop:cenum-union
+:::
+
 ::: proposition prop:cenum-projection (İzdüşüm)
 $R \subseteq \mathbb{N}^2$ h.s. ise $\{ x : \exists y \, R(x, y) \}$ h.s.'dir.
 :::
 
 ::: proof
 $1 \Rightarrow 4$ ispatı ikililerden oluşan kümeler için de işler, bu yüzden karar verilebilir bir $Q$ için $R(x, y) \iff \exists s \, Q(x, y, s)$ olur. O zaman $\exists y \, R(x, y) \iff \exists z \, Q(x, \pi_1(z), \pi_2(z))$ ve $x$ ile $z$ için $Q(x, \pi_1(z), \pi_2(z))$ bağıntısı karar verilebilirdir. Biçim 4 uygulanır.
+:::
+
+::: lean prop:cenum-projection
 :::
 
 Bir tanık üzerindeki arama kümeyi h.s. tutar, ama bir karşı örnek için bütün $y$ değerleri üzerindeki arama tutmaz; bunu @sec:cenum-rice-shapiro kısmında görürüz. @exr:murec-graph gereğince, bir kısmi hesaplanabilir fonksiyonun tanım kümesi ve grafiği h.s.'dir. Tersine, grafiği h.s. olan bir fonksiyon hesaplanabilirdir (@exr:cenum-graph).

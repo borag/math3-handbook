@@ -1,7 +1,7 @@
 ---
 title: "Kohomoloji yettiğinde"
 source: content/A10-homological-algebra/12-derived-categories/06-dcat-hereditary.md
-source_hash: "e0a4b599"
+source_hash: "f173e817"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Değişmeli grupların bir kompleksi, her biri kendi derecesinde olan kohomoloji gruplarının toplamıdır. Nedeni, $\mathbb{Z}$'nin, Bölüm 5'in $\operatorname{Ext}^2 = 0$ diye ifade ettiği bir özelliğidir.
 
-::: definition def:dcat-hereditary (Kalıtsal halka)
+::: definition def:dcat-hereditary (Kalıtsal halka) {lean="none: the definition is left to a later pass, with the results that use it"}
 Projektif bir sol $R$-modülün her alt modülü projektif ise $R$ halkasına (soldan) **kalıtsal halka** (hereditary ring) denir.
 :::
 
 $P$ projektif olmak üzere $K \subseteq P$ ise $K$ ancak ve ancak $\operatorname{pd}(P/K) \leq 1$ ise projektiftir (@thm:resl-syzygy). Her modül böyle bir bölüm modülüdür. Dolayısıyla $R$ ancak ve ancak bütün $M$ ve $N$ için $\operatorname{Ext}_R^2(M, N) = 0$ ise kalıtsaldır (@prop:exto-dimension). Cisimler ve esas ideal bölgeleri kalıtsaldır. $\mathbb{Z}/4$ ve $k[x, y]$ halkaları kalıtsal değildir.
 
-::: theorem thm:dcat-hereditary (Kalıtsal bir halka üzerindeki kompleksler)
+::: theorem thm:dcat-hereditary (Kalıtsal bir halka üzerindeki kompleksler) {lean="none: the proof is long and is left to a later pass"}
 $R$ kalıtsal, $X$ ve $Y$ de $R$-modül kompleksleri olsun.
 
 1. $\mathsf{D}(R)$'de $X \cong \bigoplus_i H^i(X)[-i]$'dir.
@@ -64,7 +64,7 @@ Adım 3, $L^{i-1}$'in tabanını değiştirir. Bu, önceki adıma zarar vermez, 
 
 Şimdi $\mathcal{A}$, yeterince injektif ya da projektif nesnesi olan herhangi bir Abel kategorisi olsun. Bir kompleks, kohomolojisinin toplamından ne kadar uzaktır?
 
-::: proposition prop:dcat-two-degrees (Bir kompleksin sınıfı)
+::: proposition prop:dcat-two-degrees (Bir kompleksin sınıfı) {lean="none: the proof is long and is left to a later pass"}
 $m \geq 1$ olsun, $X$ de $H^0(X) = A$, $H^m(X) = B$ olan ve başka kohomolojisi olmayan bir kompleks olsun.
 
 1. $X$'in kesme üçgeninin üçüncü morfizması bir $e(X) \in \operatorname{Hom}(B[-m], A[1]) = \operatorname{Ext}^{m+1}(B, A)$ sınıfıdır. $X$ kompleksi ancak ve ancak $e(X) = 0$ ise $\mathsf{D}(\mathcal{A})$'da $A \oplus B[-m]$'ye izomorftur.

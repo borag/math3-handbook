@@ -1,7 +1,7 @@
 ---
 title: "Limitin türetilmiş funktörü"
 source: content/A10-homological-algebra/04-derived-functors/05-drvf-lim.md
-source_hash: "e6718c86"
+source_hash: "e0a69857"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \lim M_n = \{ (x_n) \in \textstyle\prod_n M_n : f_n(x_{n+1}) = x_n \text{ şu
 $$ \Delta\colon \prod_n M_n \to \prod_n M_n, \qquad \Delta(x)_n = x_n - f_n(x_{n+1}) . $$ {#eq:drvf-delta-lim}
 Demek ki $\lim$ soldan tam bir funktördür. İki yandan tam değildir. $\mathbb{Z}$ grubundan her $\mathbb{Z}/p^n$ üzerine örten bir dönüşüm vardır. Bu, $\mathbb{Z}$ sabit kulesinden $\mathbb{Z}/p^n$ kulesine giden bir dönüşüm olarak epidir, ama limitler üzerinde $\mathbb{Z} \to \mathbb{Z}_p$'dir; burada $\mathbb{Z}_p = \lim \mathbb{Z}/p^n$, $p$-adik tam sayılar halkasıdır. Bu dönüşüm örten değildir, çünkü $\mathbb{Z}_p$ sayılamazdır: $\mathbb{Z}/p^n$'nin bir elemanını $\mathbb{Z}/p^{n+1}$'e kaldırmanın $p$ yolu vardır.
 
-::: theorem thm:drvf-lim (Bir kulenin limitinin türetilmiş funktörleri)
+::: theorem thm:drvf-lim (Bir kulenin limitinin türetilmiş funktörleri) {lean="none: Mathlib has no the derived functors of the limit of a tower"}
 $R$-modüllerin kuleleri kategorisinde yeterince injektif nesne vardır. **Limitin birinci türetilmiş funktörü** (first derived functor of the limit) $R^1\lim M_n = \operatorname{coker} \Delta$'dır ve $i \geq 2$ için $R^i\lim = 0$'dır. Bütün $f_n$ geçiş dönüşümleri örten ise $R^1\lim M_n = 0$'dır.
 :::
 
@@ -50,7 +50,7 @@ $M_k$'lerin $M_n$'deki görüntüleri azalan bir zincir oluşturur ve koşul, bu
 İki kule için $M_k$'lerin $M_0$'daki görüntüleri. Solda: $\cdots \to \mathbb{Z} \to \mathbb{Z}$ kulesinin dönüşümleri $2$ ile çarpmadır ve $2^k\mathbb{Z}$ görüntüleri sonsuza kadar küçülür. Sağda: $\cdots \to \mathbb{Z}/8 \to \mathbb{Z}/8$ kulesinin dönüşümleri $2$ ile çarpmadır. Görüntüler üç adımdan sonra $0$ olur ve Mittag-Leffler koşulu sağlanır.
 :::
 
-::: proposition prop:drvf-mittag-leffler (Mittag-Leffler)
+::: proposition prop:drvf-mittag-leffler (Mittag-Leffler) {lean="none: the statement uses the derived functors of the limit of a tower, which Mathlib does not have"}
 Bir $M$ kulesi Mittag-Leffler koşulunu sağlıyorsa $R^1\lim M_n = 0$'dır.
 :::
 
@@ -67,7 +67,7 @@ $\mathbb{Z}^r$'nin iki $L' \subseteq L$ alt grubunun rankı aynı ise $\mathbb{Z
 
 ## Kompleks kuleleri
 
-::: theorem thm:drvf-milnor (Milnor tam dizisi)
+::: theorem thm:drvf-milnor (Milnor tam dizisi) {lean="none: the statement uses the derived functors of the limit of a tower, which Mathlib does not have"}
 $\cdots \to C_2 \to C_1 \to C_0$, geçiş dönüşümleri her derecede örten olan bir $R$-modül kompleksleri kulesi olsun. Her $i$ için şu tam dizi vardır:
 $$ 0 \to R^1\lim H^{i-1}(C_n) \to H^i(\lim C_n) \to \lim H^i(C_n) \to 0 . $$ {#eq:drvf-milnor}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Sudan algoritması"
 source: content/D5-coding-theory/13-list-decoding/04-ldec-sudan.md
-source_hash: "a18b4ad1"
+source_hash: "c5eba1ab"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ N_k(D) = (\ell + 1)(D + 1) - \frac{(k - 1)\ell(\ell + 1)}{2} > \frac{(D + 1)^
 2\. madde için bilinmeyenler $Q$'nun $N_k(D)$ katsayısıdır. Her $Q(\alpha_i, y_i) = 0$ koşulu, sabit terimi olmayan bir doğrusal denklemdir. Katsayılardan $n$ değere giden doğrusal dönüşümün rankı en çok $n$'dir. @thm:rank-nullity-maps gereğince çekirdeğinin boyutu en az $N_k(D) - n > 0$'dır.
 :::
 
+::: lean prop:ldec-interpolation
+:::
+
 ::: proposition prop:ldec-divides (Çok uyuşma bir çarpan verir)
 $k \ge 2$ olsun, $Q \ne 0$'ın ağırlıklı derecesi en çok $D$ olsun ve her $i$ için $Q(\alpha_i, y_i) = 0$ olsun. $\deg f < k$ ise ve $D$'den çok $i$ indisi için $f(\alpha_i) = y_i$ ise $y - f(x)$, $Q(x, y)$'yi böler.
 :::
@@ -50,6 +53,9 @@ $Q$'yu, katsayıları $\mathbb{F}_q[x]$ halkasında olan, $y$'nin bir polinomu o
 
 ::: definition def:ldec-sudan (Sudan algoritması)
 $2 \le k \le n$ olsun ve $D$, $N_k(D) > n$ olan en küçük sayı olsun. $\operatorname{RS}_q[n, k]$ için **Sudan algoritması** (Sudan's algorithm), @alg:ldec-sudan algoritmasıdır.
+:::
+
+::: lean def:ldec-sudan
 :::
 
 ::: algorithm alg:ldec-sudan (Sudan)
@@ -71,6 +77,9 @@ $$ n - D - 1 \ge n - \bigl\lceil \sqrt{2n(k - 1)} \, \bigr\rceil . $$ {#eq:ldec-
 Birbirinden farklı $f_i$'ler için $y - f_1, \dots, y - f_m$, $Q$'yu bölüyorsa, $f_i$'ler, $\mathbb{F}_q[x]$ tamlık bölgesi üzerinde $y$'nin bir polinomu olarak görülen $Q$'nun $m$ köküdür. @thm:pring-roots gereğince $m \le \deg_y Q \le D/(k - 1)$'dir.
 
 Yarıçap için $D \ge 1$ olsun. $D$'nin seçimi gereğince $N_k(D - 1) \le n$'dir ve @eq:ldec-count $D^2 < 2(k - 1)n$ verir. Demek ki $D < \sqrt{2n(k - 1)}$'dir ve $D$ bir tam sayı olduğu için $D + 1 \le \lceil \sqrt{2n(k - 1)} \, \rceil$'dir. $D = 0$ için de son eşitsizlik doğrudur.
+:::
+
+::: lean thm:ldec-sudan
 :::
 
 ::: example ex:ldec-sudan-hand (Bir kelime için iki kod kelimesi)

@@ -1,7 +1,7 @@
 ---
 title: "Sınırsız arama"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "cc7fc2eb"
+source_hash: "52b8c3a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bölüm 3'teki sınırlı minimizasyon, bir özelliği sağlayan en küçük $y 
 $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ bir kısmi fonksiyon olsun. $f$'nin **minimizasyon**u (minimization), $\mathbb{N}^k \rightharpoonup \mathbb{N}$ türünden şu kısmi fonksiyondur:
 $$ x \mapsto \mu y \, [\, f(x, y) = 0 \,], $$ {#eq:murec-mu}
 bu fonksiyonun $x = (x_1, \dots, x_k)$ noktasındaki değeri, $f(x, y) = 0$ olan ve her $z < y$ için $f(x, z)$ tanımlı ve sıfırdan farklı olan $y$ sayısıdır. Böyle bir $y$ yoksa değer tanımsızdır. Bir $P \subseteq \mathbb{N}^{k + 1}$ bağıntısı için $\mu y \, [\, P(x, y) \,]$ yazarız. Bu, $\mu y \, [\, \overline{\operatorname{sg}}(\chi_P(x, y)) = 0 \,]$ anlamına gelir ve $P(x, y)$ olan en küçük $y$'dir.
+:::
+
+::: lean def:murec-minimization
 :::
 
 $\mu$ operatörüne μ operatörü ya da sınırsız arama da denir. Değer, açık bir algoritmayla bulunur: sırayla $f(x, 0)$, $f(x, 1)$, $f(x, 2)$ ve devamını hesaplayın, ilk $0$ değerinde durun. Tanım, bu algoritmanın tam olarak ne döndürdüğünü söyler. Değer iki durumda tanımsızdır ve bunlar @fig:murec-search içinde çizilmiştir:

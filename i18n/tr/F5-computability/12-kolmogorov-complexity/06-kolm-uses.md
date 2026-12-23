@@ -1,7 +1,7 @@
 ---
 title: Kullanım alanları
 source: content/F5-computability/12-kolmogorov-complexity/06-kolm-uses.md
-source_hash: "8849919e"
+source_hash: "49fcee69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sonsuz çoklukta asal sayı vardır.
 
 ::: proof
 $p_1, \dots, p_k$ bütün asallar olsun. $p_i \ge 2$ olduğundan her $n \ge 1$ sayısı, $e_i \le \log_2 n$ olmak üzere $p_1^{e_1} \cdots p_k^{e_k}$ biçimindedir. $k$'yi ve $p_i$'leri bilen $M$ makinesi $\hat{e}_1 \cdots \hat{e}_k$ dizgisini okusun ve $\mathrm{str}(p_1^{e_1} \cdots p_k^{e_k})$ dizgisini yazdırsın. Her $\hat{e}_i$ dizgisinin uzunluğu en çok $2 \log_2(\log_2 n + 1) + 1$'dir. Şimdi $x$, uzunluğu $m \ge 1$ olan sıkıştırılamaz bir dizgi ve $n = \mathrm{num}(x)$ olsun; böylece $1 \le n < 2^{m + 1}$ olur. @thm:kolm-invariance gereğince $m \le C(x) \le k(2 \log_2(m + 2) + 1) + c_M$ olur, bu da yeterince büyük $m$ için bozulur.
+:::
+
+::: lean prop:kolm-primes
 :::
 
 ## Tek şeritte palindromlar

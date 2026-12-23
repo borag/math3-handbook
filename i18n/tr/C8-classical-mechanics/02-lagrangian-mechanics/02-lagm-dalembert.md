@@ -1,7 +1,7 @@
 ---
 title: "D'Alembert ilkesi"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/02-lagm-dalembert.md
-source_hash: "e39732a3"
+source_hash: "ff155364"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Bütün konumlar için birlikte $\mathbf{x} \in \mathbb{R}^d$ yazarız; $m$ ise 
 $Q \subseteq \mathbb{R}^d$ bir sistemin konfigürasyon uzayı olsun. $\mathbf{x} \in Q$ konumundaki bir $\mathbf{w} \in T_{\mathbf{x}}Q$ [[tangent-vector-manifold|teğet vektörüne]] **sanal yer değiştirme** (virtual displacement) denir.
 :::
 
+::: lean def:lagm-virtual-displacement
+:::
+
 Bir sanal yer değiştirme, $Q$'da $\mathbf{x}$'ten geçen bir eğrinin hız vektörüdür (@prop:sie-tangent-subspace). Hareketin hız vektörü olmak zorunda değildir. Sistemin şimdi hareket etseydi nasıl hareket edebileceğini söyler; eski kitaplar onun için $\delta\mathbf{x}$ yazar.
 
 ::: definition def:lagm-ideal-constraint (İdeal kısıt)
 $\mathbf{x}(t)$, $Q$'da pürüzsüz bir eğri olsun. Eğri boyunca **kısıt kuvveti** (constraint force) şudur:
 $$ \mathbf{R}(t) = m\mathbf{x}''(t) - \mathbf{F}(\mathbf{x}(t), \mathbf{x}'(t), t) . $$ {#eq:lagm-constraint-force}
 $\mathbf{R}(t)$ sanal yer değiştirmeler üzerinde iş yapmıyorsa, yani bütün $t$'ler ve bütün $\mathbf{w} \in T_{\mathbf{x}(t)}Q$'lar için $\mathbf{R}(t) \cdot \mathbf{w} = 0$ ise, kısıta eğri boyunca ideal kısıt denir. O zaman eğri, ideal kısıtlı sistemin bir hareketidir.
+:::
+
+::: lean def:lagm-ideal-constraint
 :::
 
 $\mathbf{R}$ kuvveti, $m\mathbf{x}'' = \mathbf{F} + \mathbf{R}$ Newton denklemlerinin geçerli olması için $\mathbf{F}$'ye eklenmesi gerekendir. Eklemleri serbest bir çubuk ve sürtünmesiz bir ray idealdir. Sürtünmeli bir ray ideal değildir, çünkü sürtünme, $Q$'ya teğet olan hız vektörüne zıt yönelir. Bir kısıt, sistemi $Q$'nun yakınında tutan güçlü yaylarla da yapılabilir. Sonsuz güçlü yayların limitinde, $Q$ üzerinde $Q$'ya teğet bir hız vektörüyle başlayan bir hareket ideal bir kısıta uyar [@arnold1989, §17].
@@ -41,6 +47,9 @@ $$ (m\mathbf{x}'' - \mathbf{F}) \cdot \mathbf{w} = 0 \qquad \text{şu sanal yer 
 Eğri 1'i sağlasın. @eq:lagm-constraint-force gereğince $m\mathbf{x}'' - \mathbf{F} = \mathbf{R}$'dir ve @def:lagm-ideal-constraint gereğince her $\mathbf{w} \in T_{\mathbf{x}(t)}Q$ için $\mathbf{R} \cdot \mathbf{w} = 0$'dır. Bu 2'dir. Tersine, 2 geçerli olsun ve $\mathbf{R} = m\mathbf{x}'' - \mathbf{F}$ koyun. O zaman Newton denklemleri $\mathbf{F} + \mathbf{R}$ kuvvetiyle geçerlidir ve $\mathbf{R}$ sanal yer değiştirmeler üzerinde iş yapmaz. Bu 1'dir.
 
 $\partial\mathbf{X}/\partial q^i$ vektörleri $T_{\mathbf{x}(t)}Q$'dadır, dolayısıyla 2, 3'ü verir. @def:lagm-generalized-coordinates gereğince bir taban oluştururlar ve @eq:lagm-dalembert eşitliğinin sol tarafı $\mathbf{w}$'ye göre doğrusaldır. Demek ki 3, 2'yi verir.
+:::
+
+::: lean thm:lagm-dalembert
 :::
 
 Teoremin 2. maddesine **d'Alembert ilkesi** (d'Alembert's principle) denir. İçinde bilinmeyen kuvvet yoktur. @fig:lagm-dalembert içindeki resimde $\mathbf{F}$ ve $m\mathbf{x}''$, $Q$'ya teğet ya da normal olmak zorunda değildir, ama farkları normaldir. $m\mathbf{x}'' = \mathbf{0}$ için ilke dengeyi betimler: bilinen kuvvetler hiçbir sanal yer değiştirme üzerinde iş yapmaz.
@@ -67,6 +76,9 @@ $$ f(\mathbf{y}) = \mathbf{R} \cdot (\mathbf{y} - \mathbf{a}) - (K + 1)\lvert \m
 fonksiyonunun $Q$ üzerinde $\mathbf{a}$'da bir yerel maksimumu vardır ve $\nabla f(\mathbf{a}) = \mathbf{R}$'dir. @thm:lagrange-several-constraints gereğince, biricik $\lambda_j$'lerle $\mathbf{R} = \sum_j \lambda_j \nabla g_j(\mathbf{a})$'dır.
 
 $g_i(\mathbf{x}(t)) = c_i$'nin iki kez türevini alın: $\nabla g_i \cdot \mathbf{x}'' + \mathbf{x}' \cdot D^2 g_i \, \mathbf{x}' = 0$. $\mathbf{x}'' = m^{-1}(\mathbf{F} + \sum_j \lambda_j \nabla g_j)$ koyun. Bu, @eq:lagm-multiplier-system eşitliğidir. En az biri $0$'dan farklı olan $z_i$ sayıları için $\mathbf{n} = \sum_i z_i \nabla g_i \ne \mathbf{0}$ olsun. O zaman $\sum_{i,j} z_i z_j \nabla g_i \cdot m^{-1}\nabla g_j = \mathbf{n} \cdot m^{-1}\mathbf{n} > 0$'dır, dolayısıyla matris pozitif tanımlıdır.
+:::
+
+::: lean prop:lagm-constraint-force
 :::
 
 ::: example ex:lagm-tension (Bir sarkaçtaki gerilme)

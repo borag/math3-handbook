@@ -1,7 +1,7 @@
 ---
 title: Barisentrik formül
 source: content/C1-numerical-analysis/03-interpolation/02-itp-barycentric.md
-source_hash: "fbcf4269"
+source_hash: "c6fc8d0d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ w_j = \frac{(-1)^{n - j}}{h^{n} \, n!} \binom{n}{j} . $$
 
 ::: proof
 $\prod_{k \ne j} (x_j - x_k) = h^{n} \prod_{k < j} (j - k) \prod_{k > j} (j - k) = h^{n} \, j! \, (-1)^{n - j} (n - j)!$.
+:::
+
+::: lean prop:itp-weights-equispaced
 :::
 
 $1/(h^n n!)$ ortak çarpanı ikinci biçimde sadeleşir, dolayısıyla $(-1)^j \binom{n}{j}$ ağırlıkları da iş görür. Bunların büyüklükleri $1$ ile yaklaşık $2^n/\sqrt{n}$ arasında değişir. @sec:itp-runge, eşit aralıklı düğümlerin kötü sonuç vermesinin nedeninin bu büyüklük oranı olduğunu gösterir.

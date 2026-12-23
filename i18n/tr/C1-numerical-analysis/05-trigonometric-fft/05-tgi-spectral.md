@@ -1,7 +1,7 @@
 ---
 title: Spektral türev alma
 source: content/C1-numerical-analysis/05-trigonometric-fft/05-tgi-spectral.md
-source_hash: "e121fede"
+source_hash: "c9183d6b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ D_{jl} = \frac{1}{2} (-1)^{j - l} \cot \frac{(j - l) h}{2} \quad (j \ne l), \
 İlk formül yukarıdaki türevdir; $k < 0$ indisi, @prop:tgi-inverse içindeki gibi $k + N$ yerinde saklanır. Matris için $e_l$ birim vektörünün örneklerini alın. Doğrusallıkla $p = \sum_l f_l S(x - x_l)$ olur; burada $S$, $(1, 0, \dots, 0)$ örneklerinin interpolasyon polinomudur. Katsayılarının hepsi $\tilde{c}_k = 1/N$ olduğundan şunu buluruz:
 $$ S(x) = \frac{1}{N} \Bigl( \sum_{k = -n + 1}^{n - 1} e^{ikx} + \cos nx \Bigr) = \frac{1}{N} \Bigl( \frac{\sin (n - \frac{1}{2}) x}{\sin \frac{x}{2}} + \cos nx \Bigr) = \frac{1}{N} \sin nx \cot \frac{x}{2} , $$
 Burada orta adımda bir geometrik seri toplanır, son adımda ise $\sin (n - \frac{1}{2}) x = \sin nx \cos \frac{x}{2} - \cos nx \sin \frac{x}{2}$ kullanılır. O zaman $D_{jl} = S'(x_j - x_l)$ olur. $m \ne 0$ için $x = mh$ noktasında $\sin nx = \sin \pi m = 0$ ve $\cos nx = (-1)^{m}$ olduğundan yalnızca $\frac{d}{dx} \sin nx$ içeren terim kalır: $S'(mh) = \frac{1}{N} n (-1)^{m} \cot \frac{mh}{2} = \frac{1}{2} (-1)^{m} \cot \frac{mh}{2}$. $m = 0$ için $S$ çifttir, dolayısıyla $S'(0) = 0$ olur.
+:::
+
+::: lean prop:tgi-spectral-derivative
 :::
 
 $N = 4$ için $h = \pi/2$ olur ve @eq:tgi-spectral-matrix eşitliği $D_{0,\cdot} = (0, \frac{1}{2}, 0, -\frac{1}{2})$ satırını ve bunun döngüsel kaydırmalarını verir. Yani spektral türev $(f_{j + 1} - f_{j - 1})/2$ olur; merkezi fark ise $2h = \pi$'ye böler. Örnekleri $(0, 1, 0, -1)$ olan $\sin x$ için spektral formül $(1, 0, -1, 0)$ verir; bunlar $\cos x$'in kesin değerleridir. Merkezi fark bu değerlerin $2/\pi$ katını verir.

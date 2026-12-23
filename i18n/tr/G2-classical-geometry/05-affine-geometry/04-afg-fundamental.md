@@ -1,7 +1,7 @@
 ---
 title: Temel teorem
 source: content/G2-classical-geometry/05-affine-geometry/04-afg-fundamental.md
-source_hash: "87765198"
+source_hash: "e8ac314d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $\mathbb{R}$ cisminin tek otomorfizması birim dönüşümdür.
 
 ::: proof
 $\varphi$ bir otomorfizma olsun. O zaman $\varphi(1) = 1$ olur ve toplamsallık her $k$ tam sayısı için $\varphi(k) = k$, her rasyonel sayı için $\varphi(p/q) = p/q$ verir. $s \ge 0$ ise bir $r$ gerçek sayısı için $s = r^2$ olur ve $\varphi(s) = \varphi(r)^2 \ge 0$ bulunur. Yani $s \le t$ ise $\varphi(s) \le \varphi(t)$ olur. Bir $x$ gerçek sayısı ve $a < x < b$ olan rasyonel sayılar için bu, $a \le \varphi(x) \le b$ verir. $a$ ve $b$ istenildiği kadar $x$'e yakın olabildiğinden $\varphi(x) = x$ olur.
+:::
+
+::: lean lem:afg-real-automorphism
 :::
 
 ## Adım 5: ispatın sonu

@@ -1,7 +1,7 @@
 ---
 title: "Bir dizinin Koszul kompleksi"
 source: content/A10-homological-algebra/05-ext-tor/06-exto-koszul.md
-source_hash: "1c580cbf"
+source_hash: "b6ca144c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Her $x_i$ bütün homoloji modülleri üzerinde $0$ olarak etki eder. Gerçekten
 
 Bir $x_1, \dots, x_n$ dizisi, her $i$ için $x_i$ ile çarpma $M/(x_1, \dots, x_{i-1})M$ üzerinde birebir olduğunda $M$ üzerinde *düzenlidir*. Örneğin $R = k[x_1, \dots, x_n]$'nin değişkenleri $R$ üzerinde düzenlidir, çünkü $R/(x_1, \dots, x_{i-1})$, öteki değişkenlerde bir polinom halkasıdır.
 
-::: lemma lem:exto-koszul-step (Bir eleman daha)
+::: lemma lem:exto-koszul-step (Bir eleman daha) {lean="none: the statement uses the Koszul complex as a resolution, which Mathlib does not have"}
 $C$, $R$-modüllerinin bir kompleksi ve $y \in R$ olsun. Her $i$ için şu tam dizi vardır:
 $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 0\} \to 0 . $$ {#eq:exto-koszul-step}
 :::
@@ -39,7 +39,7 @@ $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 
 $K(y)$'nin $0$ derecesi bir alt komplekstir. Demek ki $C$, $K(y) \otimes_R C$'nin bir alt kompleksidir ve bölüm kompleksi $C[1]$'dir. $c \in C$ bir çevrim olsun ve $e$, $K(y)$'nin $-1$ derecesindeki üreteci olsun. $e \otimes c$ elemanı $c$'yi kaldırır ve $d(e \otimes c) = yc$'dir. Demek ki $H_{i-1}(C) \to H_{i-1}(C)$ bağlantı dönüşümü $y$ ile çarpmadır (@prop:lexh-delta-formula). Uzun tam dizi iddiayı verir.
 :::
 
-::: theorem thm:exto-koszul-regular (Bir düzenli dizinin Koszul kompleksi)
+::: theorem thm:exto-koszul-regular (Bir düzenli dizinin Koszul kompleksi) {lean="none: the proof needs the exactness of the Koszul complex of a regular sequence, which Mathlib does not have"}
 $x_1, \dots, x_n$, $M$ üzerinde düzenli olsun. O zaman $i > 0$ için $H_i(x_1, \dots, x_n; M) = 0$'dır. $M = R$ için $K(x_1, \dots, x_n)$ kompleksi, $R/(x_1, \dots, x_n)$'nin bir serbest çözülümüdür.
 :::
 
@@ -49,7 +49,7 @@ $n$ üzerinde tümevarım kullanırız. $n = 0$ için kompleks, $0$ derecesindek
 
 Koszul kompleksi dizinin sırasını görmez, ama düzenlilik koşulu görür. Demek ki teoremin karşıtı genel olarak yanlıştır (@exr:exto-order).
 
-::: corollary cor:exto-koszul-tor (Polinom halkası üzerinde cismin Tor ve Ext'i)
+::: corollary cor:exto-koszul-tor (Polinom halkası üzerinde cismin Tor ve Ext'i) {lean="none: the statement uses the Koszul complex as a resolution, which Mathlib does not have"}
 $k$ bir cisim ve $S = k[x_1, \dots, x_n]$ olsun; değişkenler $k$ üzerinde $0$ olarak etki etsin.
 
 1. Her $M$ $S$-modülü için $\operatorname{Tor}_i^S(k, M) \cong H_i(x_1, \dots, x_n; M)$'dir ve bu, $i > n$ için $0$'dır.

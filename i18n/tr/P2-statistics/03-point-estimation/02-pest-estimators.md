@@ -1,7 +1,7 @@
 ---
 title: Kestiriciler
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "3bd7ada2"
+source_hash: "4b9a7fa6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ $$ \operatorname{MSE}_{V_d}(\sigma^2) = \frac{2(n - 1) + (n - 1 - d)^2}{d^2} \, 
 $V_d$'nin varyansı $\frac{2(n-1)\sigma^4}{d^2}$, yanlılığı $\frac{(n-1)\sigma^2}{d} - \sigma^2 = \frac{(n - 1 - d)\sigma^2}{d}$'dir. Varyansı ve yanlılığın karesini toplayın (@thm:pest-bias-variance). Minimum için $u = \frac1d$ alın. Hata kareler ortalamasının $\sigma^4$'e oranı şudur:
 $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $$
 bu, $u$ cinsinden ikinci dereceden bir ifadedir ve minimumu $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$ noktasındadır. Oradaki değeri $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$'dir. Son olarak $\frac{2n-1}{n^2} < \frac{2}{n-1}$ olur, çünkü $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
+:::
+
+::: lean prop:pest-s2-mse
 :::
 
 $n = 5$ ve $\sigma^2 = 4$ ile örneklem varyansının hata kareler ortalaması $\frac{2 \cdot 16}{4} = 8$, $\hat\sigma_5^2$'nin ise $\frac{9 \cdot 16}{25} = 5.76$'dır. Yanlı kestirici yaklaşık $\%28$ daha iyidir. Biraz yanlılığı kabul eder ve karşılığında varyansı $\big(\frac{n-1}{n}\big)^2$ çarpanıyla düşer. @fig:pest-s2-mse içindeki resim, $n = 2$'den 20'ye kadar üç hatayı gösterir.

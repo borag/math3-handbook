@@ -1,7 +1,7 @@
 ---
 title: "Kummer ölçütü ve düzensiz asallar"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "298fa9fe"
+source_hash: "c5bf1df1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ func Irregular(p int64) []int64 {
     return ks
 }
 ```
+:::
+
+::: lean alg:cyfd-irregular
 :::
 
 Süre $p^2$ ile orantılıdır. Bu, birkaç bine kadar olan bütün $p$'ler için yeterince iyidir.

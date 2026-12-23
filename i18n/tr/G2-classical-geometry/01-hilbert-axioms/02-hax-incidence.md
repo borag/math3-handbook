@@ -1,7 +1,7 @@
 ---
 title: Geliş
 source: content/G2-classical-geometry/01-hilbert-axioms/02-hax-incidence.md
-source_hash: "9d417ed3"
+source_hash: "e313cd1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Elemanlarına nokta denen bir küme ile bu kümenin doğru denen alt kümelerind
 - I3: doğrusal olmayan üç nokta vardır.
 :::
 
+::: lean def:hax-incidence-geometry
+:::
+
 $A \ne B$ olduğunda, $A$ ve $B$ noktalarından geçen doğruya $AB$ doğrusu deriz. I1'e göre birbirinden farklı iki doğrunun en çok bir ortak noktası vardır (@exr:hax-two-lines). İki doğrunun ortak noktası yoksa bu doğrulara paralel denir ve $\ell \parallel m$ yazılır.
 
 ## Modeller
@@ -24,6 +27,9 @@ Aksiyomlar tanımsız terimler hakkında önermelerdir. Terimlere bir anlam verd
 
 ::: definition def:hax-model (Model)
 Her tanımsız terim için, her aksiyomu doğru bir önermeye dönüştüren bir anlam seçimine **aksiyom sisteminin modeli** (model of an axiom system) denir.
+:::
+
+::: lean def:hax-model
 :::
 
 Alışılmış doğrularıyla $\mathbb{R}^2$ düzlemi I1, I2 ve I3 aksiyomlarının bir modelidir; @sec:hax-cartesian kısmında bunun Hilbert'in bütün aksiyomlarının bir modeli olduğu ispatlanır. @fig:hax-models ve @fig:hax-fano içindeki resimlerde görülen küçük modeller ilk sorularımız için daha yararlıdır.
@@ -56,6 +62,9 @@ Fano düzleminde herhangi iki doğru kesişir.
 Liste, her noktanın tam üç doğru üzerinde olduğunu gösterir. $\ell$ bir doğru ve $P$, $\ell$ üzerinde olmayan bir nokta olsun. $\ell$ doğrusunun üç $Q$ noktasının her biri için I1, $P$ ve $Q$ noktalarından geçen $PQ$ doğrusunu verir. Bu üç doğru birbirinden farklıdır: bir doğru $P$'yi ve $\ell$'nin iki noktasını içerseydi I1'e göre $\ell$ olurdu, oysa $P$, $\ell$ üzerinde değildir. Böylece $P$'den geçen üç doğrunun hepsi $\ell$ ile kesişir ve $P$'den geçen hiçbir doğru $\ell$'ye paralel değildir. Birbirinden farklı iki $\ell$ ve $m$ doğrusu her zaman böyle bir çift verir: $P$ olarak $m$'nin $\ell$ üzerinde olmayan bir noktası alınır. Dolayısıyla $m$, $\ell$ ile kesişir.
 :::
 
+::: lean prop:hax-fano-no-parallels
+:::
+
 ## Tutarlılık ve bağımsızlık
 
 Bir model, bir aksiyom sistemi hakkında iki soruyu cevaplar. Birincisi tutarlılıktır. Aksiyomların sonuçları arasında bir çelişki olsaydı, bu çelişki her modelde doğru olurdu ve bu imkânsızdır. Yani modeli olan bir aksiyom sistemi, modeli kurduğumuz matematik tutarlı olduğu sürece tutarlıdır. Üç noktalı model sonlu bir kümedir, bu yüzden sonlu kümelerin aritmetiği tutarlıysa geliş aksiyomları da tutarlıdır.
@@ -68,6 +77,9 @@ Bir model, bir aksiyom sistemi hakkında iki soruyu cevaplar. Birincisi tutarlı
 
 ::: proof
 Her önerme yukarıdaki modellerin bazılarında doğru, bazılarında yanlıştır. (a) önermesi üç noktalı modelde ve Fano düzleminde, (b) dört noktalı modelde, (c) beş noktalı modelde doğrudur.
+:::
+
+::: lean prop:hax-parallels-independent
 :::
 
 Yani geliş aksiyomları paralellik sorusunu açık bırakır. Öklid düzlemi, Bölüm 7'deki, antipodal noktaları özdeşleştirilmiş küre ve Bölüm 11'deki disk, I1, I2 ve I3 aksiyomlarını sağlar; bunlarda sırasıyla tek bir paralel, hiç paralel ve çok sayıda paralel vardır.

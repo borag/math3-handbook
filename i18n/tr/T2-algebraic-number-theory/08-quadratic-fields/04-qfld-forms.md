@@ -1,7 +1,7 @@
 ---
 title: "İdealler ve formlar"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/04-qfld-forms.md
-source_hash: "169d796f"
+source_hash: "722e991e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Hangi idealler denk formlar verir? Normu negatif olan bir $\lambda$ elemanı @eq
 
 ::: definition def:qfld-narrow (Dar sınıf grubu)
 $\operatorname{Cl}^+(K)$ **dar sınıf grubu** (narrow class group), $\mathcal{O}_K$'nin sıfırdan farklı kesirli ideallerinin grubunun, $\operatorname{N}(\lambda) > 0$ olan $\lambda\mathcal{O}_K$ esas ideallerinin grubuna bölümüdür. Mertebesi $h^+(d)$'dir; $\operatorname{Cl}(K)$'nin mertebesi ise $h(d)$ sınıf sayısıdır.
+:::
+
+::: lean def:qfld-narrow
 :::
 
 $d < 0$ için sıfırdan farklı bir elemanın her normu pozitiftir, dolayısıyla $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$'dir. $d > 0$ için $\operatorname{Cl}(K)$ grubu $\operatorname{Cl}^+(K)$'nin bir bölümüdür. Bunları @prop:qfld-narrow önermesinde karşılaştırırız. Her iki durumda da $[\mathfrak{a}']^+$, $[\mathfrak{a}]^+$'nın tersidir, çünkü $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) ve $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$'dır.

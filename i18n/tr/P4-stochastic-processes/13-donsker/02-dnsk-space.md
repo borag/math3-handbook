@@ -1,7 +1,7 @@
 ---
 title: "Sürekli yolların uzayı"
 source: content/P4-stochastic-processes/13-donsker/02-dnsk-space.md
-source_hash: "d1f224a3"
+source_hash: "0b630f6b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $X_n$ ve $Y_n$, her bir $n$ için aynı olasılık uzayında, ayrılabilir bir $
 Uzay ayrılabilirdir, dolayısıyla $d(X_n, Y_n)$ bir rastgele değişkendir. $f$, $c$ ile sınırlı ve $L$ sabitiyle Lipschitz olsun. Her $\varepsilon > 0$ için şu geçerlidir:
 $$ \lvert \mathbb{E} f(X_n) - \mathbb{E} f(Y_n) \rvert \le L \varepsilon + 2c \, \mathbb{P}\big(d(X_n, Y_n) > \varepsilon\big) . $$
 Demek ki sol tarafın üst limiti her $\varepsilon$ için en çok $L \varepsilon$'dur ve $0$'dır. Buradan her sınırlı Lipschitz $f$ için $\mathbb{E} f(Y_n) \to \mathbb{E} f(X)$ çıkar. Bu, @thm:wconv-portmanteau teoreminin 2. maddesidir.
+:::
+
+::: lean lem:dnsk-close
 :::
 
 ::: check chk:dnsk-space

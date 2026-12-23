@@ -1,7 +1,7 @@
 ---
 title: "Bir kompleksi iki kez çözmek"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg.md
-source_hash: "7d35b931"
+source_hash: "b5825612"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $F$ ve $G$ birbiri ardına uyguladığımız iki funktör olsun. $F$'nin $A$'dak
 
 @thm:resl-complex-injective gereğince, injektif nesnelerden oluşan alttan sınırlı bir komplekse bir $u\colon C \to I$ kuazi izomorfizması vardır.
 
-::: definition def:grss-hyperderived (Hipertüretilmiş funktör)
+::: definition def:grss-hyperderived (Hipertüretilmiş funktör) {lean="none: Mathlib has no hyperderived functors"}
 $F$'nin $n$ dereceli **hipertüretilmiş funktör**ü (hyperderived functor), $C \to I$, injektif nesnelerden oluşan alttan sınırlı bir $I$ kompleksine bir kuazi izomorfizma olmak üzere, bir $C$ kompleksinde $R^nF(C) = H^n(F(I))$'dır.
 :::
 
@@ -22,11 +22,11 @@ $u'\colon C' \to I'$ böyle ikinci bir kuazi izomorfizma olsun ve $f\colon C \to
 
 $R^nF(C)$'yi hesaplamak için $C$'nin kohomolojisinin çözülümlerini de içeren bir $I$ çözülümü istiyoruz. $C$'nin kosınırları, koçevrimleri ve kohomolojisi için $B^p$, $Z^p$ ve $H^p$ yazarız.
 
-::: definition def:grss-cartan-eilenberg (Cartan-Eilenberg çözülümü)
+::: definition def:grss-cartan-eilenberg (Cartan-Eilenberg çözülümü) {lean="none: Mathlib has no Cartan Eilenberg resolutions"}
 $C$'nin bir **Cartan-Eilenberg çözülümü** (Cartan-Eilenberg resolution), $d_{II}\eta = 0$ olan bir $\eta\colon C \to I^{\bullet,0}$ kompleks morfizmasıyla birlikte, injektif nesnelerden oluşan ve $q < 0$ ya da $C^p = 0$ ise $I^{p,q} = 0$ olan bir $I$ çift kompleksidir. Her $p$ için $I$'nın satırlarının $p$ konumundaki kosınırları, koçevrimleri ve kohomolojisi $q$ yönünde kompleksler oluşturur. Bu üç kompleksin ve $I^{p,\bullet}$ sütununun, $\eta$'nın indüklediği dönüşümlerle, $B^p$, $Z^p$, $H^p$ ve $C^p$'nin injektif çözülümleri olmasını isteriz.
 :::
 
-::: theorem thm:grss-cartan-eilenberg (Cartan-Eilenberg çözülümleri vardır)
+::: theorem thm:grss-cartan-eilenberg (Cartan-Eilenberg çözülümleri vardır) {lean="none: the statement uses Cartan Eilenberg resolutions, which Mathlib does not have"}
 1. Alttan sınırlı her $C$ kompleksinin bir $I$ Cartan-Eilenberg çözülümü vardır.
 2. $\eta\colon C \to \operatorname{Tot}(I)$ dönüşümü bir kuazi izomorfizmadır. Demek ki $R^nF(C) \cong H^n(\operatorname{Tot}(F(I)))$'dır.
 3. $I'$, $C'$'nün bir Cartan-Eilenberg çözülümü olsun. Her $C \to C'$ morfizması bir $I \to I'$ çift kompleks morfizmasına genişler.
@@ -54,7 +54,7 @@ Bir Cartan-Eilenberg çözülümünün bir satırı. Her kutu, üç parçasıyla
 
 ## İki spektral dizi
 
-::: theorem thm:grss-hyperderived (Bir kompleksin iki spektral dizisi)
+::: theorem thm:grss-hyperderived (Bir kompleksin iki spektral dizisi) {lean="none: the statement uses hyperderived functors, which Mathlib does not have"}
 $F$ toplamsal ve $C$ alttan sınırlı olsun. Yakınsak iki spektral dizi vardır:
 $$ {}^{I}E_2^{p,q} = H^p(R^qF(C)) \Rightarrow R^{p+q}F(C) , \qquad {}^{II}E_2^{p,q} = (R^pF)(H^q(C)) \Rightarrow R^{p+q}F(C) . $$ {#eq:grss-two}
 Burada soldaki $R^qF(C)$, $R^qF(C^p)$ nesnelerinin kompleksidir. $2$. sayfadan itibaren ikisi de $C$'nin funktörüdür.

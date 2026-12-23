@@ -1,7 +1,7 @@
 ---
 title: Normal vektörlerde kuadratik formlar
 source: content/P2-statistics/12-normal-linear-model/05-nlm-quadratic-forms.md
-source_hash: "fd5b9748"
+source_hash: "04aa5ed6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \prod_{j=1}^n (1 - 2\lambda_j t) = (1 - 2t)^r $$
 Bu eşitlik $0$ civarındaki bir aralıkta her $t$ için geçerlidir. İki taraf da $t$'nin polinomudur ve bir aralıkta eşit olan iki polinom eşittir. Sağ tarafın tek kökü $t = \frac12$'dir, katlılığı $r$'dir ve derecesi $r$'dir. Sol tarafın her $\lambda_j \ne 0$ için bir $\frac{1}{2\lambda_j}$ kökü vardır ve derecesi sıfırdan farklı $\lambda_j$'lerin sayısıdır. Demek ki tam $r$ özdeğer sıfırdan farklıdır ve her biri $1$'dir. O zaman $\Lambda^2 = \Lambda$ olur, dolayısıyla $A^2 = U\Lambda^2U^{\mathsf T} = A$ ve $\operatorname{rank} A = r$ bulunur.
 :::
 
+::: lean thm:nlm-idempotent-chi-squared
+:::
+
 $A^2 = A$ olan simetrik bir matris, ortogonal bir [[projection-matrix|izdüşüm matrisidir]] (@prop:orth-projection-matrix). Teorem bu yüzden şunu söyler: standart normal bir vektördeki kuadratik form ancak ve ancak matrisi bir izdüşümse ki-karedir. Serbestlik derecesi o zaman ranka, yani ize eşittir.
 
 @fig:nlm-quadratic-form teoremi bir simülasyonla gösteriyor. $\operatorname{tr} A$ ortalaması dağılımı tek başına belirlemez. İzi doğru olan ama özdeğerleri $0$ ve $1$'den farklı olan bir matris başka bir şekil verir.
@@ -45,6 +48,9 @@ $\mathbf{Z}$, $\mathbb{R}^n$ içinde standart normal bir vektör olsun. $A$ ve $
 $L_A$ ve $L_B$, $A$ ile $B$'nin sütun uzayları, $P_A$ ve $P_B$ de bunlara izdüşümler olsun. $A$ simetrik olduğundan sıfır uzayı $L_A$'nın ortogonal tümleyenidir. $AB = 0$ koşulu, $B$'nin her sütununun $A$'nın sıfır uzayında olduğunu söyler. Bu yüzden $L_B$, $L_A$'ya ortogonaldir. Ayrıca $A = P_AAP_A$ olur, çünkü $AP_A = A$ ($A$'nın sütunları $L_A$ içindedir) ve $P_AA = (AP_A)^{\mathsf T} = A$. Bu yüzden şu eşitlikler geçerlidir:
 $$ \mathbf{Z}^{\mathsf T}A\mathbf{Z} = (P_A\mathbf{Z})^{\mathsf T}A(P_A\mathbf{Z}) , \qquad \mathbf{Z}^{\mathsf T}B\mathbf{Z} = (P_B\mathbf{Z})^{\mathsf T}B(P_B\mathbf{Z}) . $$
 Birincisi $P_A\mathbf{Z}$'nin, ikincisi $P_B\mathbf{Z}$'nin fonksiyonudur. Bu iki vektör @cor:sdist-independent-projections gereğince bağımsızdır, dolayısıyla iki form da bağımsızdır. İkinci iddia için, $A\mathbf{b} = \mathbf{0}$ koşulu $\mathbf{b}$'yi $L_A$'nın ortogonal tümleyenine koyar ve $\mathbf{b}^{\mathsf T}\mathbf{Z} = \mathbf{b}^{\mathsf T}P\mathbf{Z}$ olur. Burada $P$, $\mathbf{b}$'nin doğrusuna izdüşümdür. Aynı argüman uygulanır.
+:::
+
+::: lean prop:nlm-craig
 :::
 
 Doğrusal model için $A = I - H$ ve $B = H$ alın. O zaman $AB = H - H^2 = 0$ olur ve önerme, artık kareler toplamı ile uyumun bağımsız olduğunu bir kez daha verir.
@@ -80,6 +86,9 @@ Diğer $r - 1$ terim için $(1 - 2t)^{-(r-1)/2}$ ile çarpın.
 $$ \sum_{j=0}^\infty e^{-\lambda/2}\frac{(\lambda/2)^j}{j!}(1 - 2t)^{-r/2 - j} = (1 - 2t)^{-r/2}\exp\Big(-\frac\lambda2 + \frac{\lambda/2}{1 - 2t}\Big) , $$
 Ayrıca $-\frac\lambda2 + \frac{\lambda/2}{1 - 2t} = \frac{\lambda t}{1 - 2t}$'dir. İki fonksiyon $t < \frac12$ için eşittir, bu yüzden dağılımlar @thm:mgf-uniqueness gereğince eşittir.
 4. @thm:spectral-real gereğince ortonormal $\mathbf{u}_j$'lerle $A = \sum_{j=1}^r \mathbf{u}_j\mathbf{u}_j^{\mathsf T}$ yazın. O zaman $\mathbf{Y}^{\mathsf T}A\mathbf{Y} = \sum_{j=1}^r (\mathbf{u}_j^{\mathsf T}\mathbf{Y})^2$ olur. $(\mathbf{u}_1^{\mathsf T}\mathbf{Y}, \dots, \mathbf{u}_r^{\mathsf T}\mathbf{Y})$ vektörü normaldir, kovaryansı $I_r$'dir ve ortalaması $(\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})_j$'dir. Bu ortalamanın uzunluğunun karesi $\sum_j (\mathbf{u}_j^{\mathsf T}\boldsymbol{\mu})^2 = \boldsymbol{\mu}^{\mathsf T}A\boldsymbol{\mu}$'dür.
+:::
+
+::: lean prop:nlm-noncentral-mean
 :::
 
 Madde 3 bir hesaplama yolu verir. $\chi^2(r, \lambda)$'nın dağılım fonksiyonu, merkezî olanların Poisson ortalamasıdır ve `linmodel` içindeki `NoncentralChiSquaredCDF` fonksiyonu bu seriyi toplar. Madde 1, merkezî olmama parametresinin ortalamayı $\lambda$ kadar sağa kaydırdığını ve dağılımı genişlettiğini gösterir.

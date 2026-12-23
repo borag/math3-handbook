@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/12-kolmogorov-complexity/exercises.md
-source_hash: "0a1ab9bd"
+source_hash: "dd469ebe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Chaitin'in makalesini okuyun. Bir biçimsel sistemdeki bilgiyi nasıl ölçer ve
 
 ::: exercise exr:kolm-lean {level=2 lean=true}
 Mathlib'li Lean'de, `Nat.geomSum_eq` kullanarak her doğal sayı `n` için `∑ k ∈ Finset.range n, 2 ^ k < 2 ^ n` olduğunu ispatlayın. Bu, @thm:kolm-incompressible teoreminin hangi adımını kontrol eder?
+:::
+
+::: lean exr:kolm-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Sürüklenme ile kalıcılık"
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "639b3d0f"
+source_hash: "4da0c0c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Uzaklarda daha küçük olan sınırlı bir test fonksiyonu geçiciliği ispatla
 ::: definition def:drift-drift (Bir fonksiyonun sürüklenmesi)
 $V : S \to [0, \infty)$ olsun ve $x \in S$, $PV(x) < \infty$ koşulunu sağlasın. $V$ için $x$'te **fonksiyonun sürüklenmesi** (drift of a function) şudur:
 $$ PV(x) - V(x) = \mathbb{E}_x\big[ V(X_1) - V(X_0) \big] . $$ {#eq:drift-def}
+:::
+
+::: lean def:drift-drift
 :::
 
 Bir $V \ge 0$ fonksiyonu ancak ve ancak sürüklenmesi $D$ üzerinde en çok $0$ ise $D$ üzerinde üst harmoniktir. Sıradaki algoritma, herhangi bir $S$ kümesi üzerindeki bir zincir için, bir sürüklenmeyi $P$'nin bir durumdaki satırından hesaplar.
@@ -33,6 +36,9 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
     return d
 }
 ```
+:::
+
+::: lean alg:drift-check
 :::
 
 $\{x : V(x) \le M\}$ kümesi her $M$ sayısı için sonlu ise $V$, $S$ üzerinde sonsuza ıraksar deriz.

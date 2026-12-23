@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/04-filters/exercises.md
-source_hash: "e65b947e"
+source_hash: "78d6f0b0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -104,6 +104,9 @@ Parks ve McClellan'ın yöntemi üzerine bir rapor yazın. Kaynağın, bir filtr
 
 ::: exercise exr:fltr-lean {level=2 lean=true}
 $y[n] = x[n] + a\, y[n-1]$ filtresinin katsayıları $n \ge 0$ için $a^n$'dir. $\omega = 0$'daki yanıtı bunların toplamıdır. $\lvert x \rvert < 1$ olan bir $x$ gerçek sayısı için $\sum_n x^n$ serisinin yakınsadığını ve toplamının $\frac{1}{1 - x}$ olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:fltr-lean
 :::
 
 ## Konuşalım

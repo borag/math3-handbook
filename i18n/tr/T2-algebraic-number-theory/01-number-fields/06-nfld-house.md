@@ -1,7 +1,7 @@
 ---
 title: "Büyüklüğü sınırlı tam sayılar"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "03c3d2f5"
+source_hash: "1483f56a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir rasyonel tam sayının bir büyüklüğü, yani mutlak değeri vardır ve b�
 ::: definition def:nfld-house (Ev)
 $\alpha$, bir sayı cisminin bir elemanı, $\mathbb{C}$ içindeki eşlenikleri de $\alpha_1, \dots, \alpha_d$ olsun. $\alpha$ **cebirsel tam sayının evi** (house of an algebraic integer) ve herhangi bir cebirsel sayının evi şudur:
 $$ \operatorname{house}(\alpha) = \max_{1 \leq i \leq d} \lvert \alpha_i \rvert . $$ {#eq:nfld-house}
+:::
+
+::: lean def:nfld-house
 :::
 
 Birçok kitap evi, $\alpha$ harfinin üzerinde küçük bir çatı olarak çizer ve ad buradan gelir. $\alpha$, derecesi $n$ olan bir $K$ sayı cisminde bulunuyorsa @prop:nfld-embeddings şunu gösterir:
@@ -29,6 +32,9 @@ $\alpha$ ve $\beta$ bir $K$ sayı cisminin elemanları olsun.
 Madde 1 ve 2 her $\lvert \sigma_i(\cdot) \rvert$ için geçerlidir ve @eq:nfld-house-embeddings eşitliğinde maksimumu alırız. 3. madde için, $\alpha$'nın eşleniklerinin çarpımı $\pm m_\alpha(0)$'dır. Bu, @prop:nfld-minimal-polynomial gereğince bir rasyonel tam sayıdır ve $0$ değildir, çünkü $m_\alpha$ indirgenemezdir ve $\alpha \neq 0$'dır. Demek ki çarpımın mutlak değeri en az $1$'dir ve çarpanlarından birininki de öyledir.
 :::
 
+::: lean prop:nfld-house
+:::
+
 ## Sonlu sayıda tam sayı
 
 ::: theorem thm:nfld-bounded (Eşlenikleri sınırlı tam sayılar)
@@ -41,6 +47,9 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 burada $(-1)^ka_k$, $\alpha_i$'lerden indisleri birbirinden farklı $k$ tanesinin bütün çarpımlarının toplamıdır. Böyle $\binom{d}{k}$ çarpım vardır ve her birinin mutlak değeri en çok $B^k$'dir, dolayısıyla şu geçerlidir:
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 $a_k$'ler @prop:nfld-minimal-polynomial gereğince rasyonel tam sayılardır. Demek ki her $a_k$ için sonlu sayıda seçenek ve derecesi en çok $n$ olan sonlu sayıda $m_\alpha$ polinomu vardır. Her birinin en çok $n$ kökü vardır.
+:::
+
+::: lean thm:nfld-bounded
 :::
 
 Bütün varsayımlar gereklidir. $\sqrt[k]{2}$ sayılarının hepsinin evi en çok $2$'dir, ama dereceleri büyür. Sınır da bütün eşlenikler için geçerli olmalıdır: $\sqrt 2 - 1$'in kuvvetleri, $(0, 1)$ aralığında, derecesi $2$ olan sonsuz sayıda tam sayıdır. $\alpha$ sayısı bir tam sayı da olmalıdır, çünkü $0$ ile $1$ arasında sonsuz sayıda rasyonel sayı vardır.
@@ -113,6 +122,9 @@ $\alpha \neq 0$, bütün eşleniklerinin mutlak değeri en çok $1$ olan bir ceb
 
 ::: proof
 $K = \mathbb{Q}(\alpha)$ olsun; derecesi $n$ olsun. $\alpha, \alpha^2, \alpha^3, \dots$ kuvvetleri $K$'nin tam sayılarıdır, dolayısıyla dereceleri en çok $n$'dir. @prop:nfld-house gereğince $\operatorname{house}(\alpha^k) = \operatorname{house}(\alpha)^k \leq 1$ olur. $B = 1$ ile @thm:nfld-bounded gereğince böyle tam sayıların sayısı sonludur. Demek ki iki kuvvet eşittir, diyelim ki $k < l$ için $\alpha^k = \alpha^l$ olur. $\alpha \neq 0$ olduğundan $\alpha^{l-k} = 1$ elde ederiz.
+:::
+
+::: lean thm:nfld-kronecker
 :::
 
 İspat evin iki özelliğini de kullanır: $\alpha$'nın bir kuvvetinin büyüklüğü, $\alpha$'nın büyüklüğünün aynı kuvvetidir ve küçük olan az sayıda tam sayı vardır. Tersine, bir birim kökün evi $1$'dir, çünkü her eşleniği yine bir birim köktür. Demek ki evi $1$ olan tam sayılar birim köklerdir ve sıfırdan farklı öteki her tam sayının evi $1$'den büyüktür. Ev $1$'e ne kadar yakın olabilir? @exr:nfld-smallest-house bu soruyu izler.

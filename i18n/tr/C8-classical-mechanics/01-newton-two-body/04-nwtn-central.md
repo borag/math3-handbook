@@ -1,7 +1,7 @@
 ---
 title: "Açısal momentum ve merkezî kuvvetler"
 source: content/C8-classical-mechanics/01-newton-two-body/04-nwtn-central.md
-source_hash: "c913c795"
+source_hash: "a8860bb1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ Güneş bir gezegeni aralarındaki doğru boyunca çeker. Böyle bir kuvvet geze
 $\mathbf{x}$'teki, kütlesi $m$ olan bir nokta için, @def:cross-product tanımındaki [[cross-product|vektörel çarpım]]la $\mathbf{M} = m \, \mathbf{x} \times \mathbf{x}'$ vektörüne noktanın orijine göre **açısal momentum**u (angular momentum) denir. $\mathbf{x}$'teki bir $\mathbf{F}$ kuvvetinin torku $\mathbf{x} \times \mathbf{F}$'dir.
 :::
 
+::: lean def:nwtn-angular-momentum
+:::
+
 $\mathbf{x} \times \mathbf{x}'$'nün her elemanı çarpımların bir toplamıdır, dolayısıyla çarpım kuralı geçerlidir. $m\mathbf{x}'' = \mathbf{F}$ ise, @prop:cross-rules gereğince $\mathbf{x}' \times \mathbf{x}' = \mathbf{0}$ olduğundan
 $$ \mathbf{M}' = m \, \mathbf{x}' \times \mathbf{x}' + m \, \mathbf{x} \times \mathbf{x}'' = \mathbf{x} \times \mathbf{F} . $$ {#eq:nwtn-torque}
 
 ::: definition def:nwtn-central-force (Merkezî kuvvet)
 $f$, $(0, \infty)$ üzerinde $C^1$ sınıfından olmak üzere, $\mathbb{R}^3 \setminus \{\mathbf{0}\}$ üzerindeki bir $\mathbf{F}(\mathbf{x}) = f(\lvert \mathbf{x} \rvert) \, \mathbf{x}/\lvert \mathbf{x} \rvert$ alanına **merkezî kuvvet** (central force) denir.
+:::
+
+::: lean def:nwtn-central-force
 :::
 
 Merkezî bir kuvvet korunumludur: $U(r) = -\int_1^r f(s) \, ds$ ve $r = \lvert \mathbf{x} \rvert$ ile $-\nabla U(r) = -U'(r) \, \mathbf{x}/r = \mathbf{F}$'dir. Tersine, $C^2$ sınıfından her $U(\lvert \mathbf{x} \rvert)$ potansiyel enerjisi $f = -U'$ ile merkezî bir kuvvet verir.
@@ -37,6 +43,9 @@ Bir nokta merkezî bir alanda hareket etsin. O zaman:
 2. @prop:cross-orthogonal gereğince $\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$'dır, dolayısıyla her anda $\mathbf{x}(t) \cdot \mathbf{M} = 0$'dır.
 
 3. Bu madde @exr:nwtn-central-planar alıştırmasıdır.
+:::
+
+::: lean prop:nwtn-central-planar
 :::
 
 @exr:nwtn-lean-torque, $\mathbf{x} \times (c\mathbf{x}) = \mathbf{0}$ adımını Lean ile kontrol eder. Bundan sonra $M > 0$ ile $\mathbf{M} = M\mathbf{e}_3$ olsun. Hareket $x_3 = 0$ düzlemindedir ve $\mathbf{x} \times \mathbf{x}' \ne \mathbf{0}$ olduğundan $\mathbf{x} \ne \mathbf{0}$'dır. Demek ki $C^2$ sınıfından öyle $r(t) > 0$ ve $\theta(t)$ kutupsal koordinatları vardır ki $\mathbf{x} = r\mathbf{e}_r$'dir; burada $\mathbf{e}_r = (\cos\theta, \sin\theta, 0)$ ve $\mathbf{e}_\theta = (-\sin\theta, \cos\theta, 0)$'dır. O zaman
@@ -58,6 +67,9 @@ Merkezî bir alanda, merkezden noktaya giden doğru parçası, $S' = M/(2m)$ hı
 @eq:nwtn-m-polar gereğince $\frac12 r^2 \theta' = M/(2m)$ sabittir. Açının $2\pi$'den çok büyüdüğü bir süre, daha kısa sürelerin toplamıdır.
 :::
 
+::: lean cor:nwtn-areal
+:::
+
 Yasa her merkezî alanda geçerlidir. @fig:nwtn-areal onu @fig:nwtn-opening içindeki örnek yörünge üzerinde gösteriyor; burada $m = 1$, $\mathbf{M} = \mathbf{x}_0 \times \mathbf{v}_0 = (0, 0, 1.2)$ ve hız $0.6$'dır.
 
 ::: figure fig:nwtn-areal {fig=c8-nwtn-areal width=0.8}
@@ -70,6 +82,9 @@ Yasa her merkezî alanda geçerlidir. @fig:nwtn-areal onu @fig:nwtn-opening içi
 Potansiyel enerjisi $U(r)$ olan merkezî alanda, kütlesi $m$ ve açısal momentumu $M > 0$ olan bir nokta için $U_{\mathrm{eff}}(r) = U(r) + M^2/(2mr^2)$ fonksiyonuna **etkin potansiyel** (effective potential) denir.
 :::
 
+::: lean def:nwtn-effective-potential
+:::
+
 Yeni terim, dönmenin @eq:nwtn-m-polar ile $r$'nin bir fonksiyonu olarak yazılmış $\frac12 m r^2\theta'^2$ kinetik enerjisidir.
 
 ::: proposition prop:nwtn-effective-potential (Bir serbestlik derecesine indirgeme)
@@ -80,6 +95,9 @@ enerji $E = \frac12 m r'^2 + U_{\mathrm{eff}}(r)$'dir ve açı $\theta' = M/(mr^
 
 ::: proof
 @eq:nwtn-polar-velocity gereğince $m\mathbf{x}'' = -U'(r)\mathbf{e}_r$'nin $\mathbf{e}_r$ bileşeni $m(r'' - r\theta'^2) = -U'(r)$'dir. @eq:nwtn-m-polar gereğince $m r\theta'^2 = M^2/(mr^3)$'tür, dolayısıyla $m r'' = -U'(r) + M^2/(mr^3) = -U_{\mathrm{eff}}'(r)$'dir. Ayrıca $\lvert \mathbf{x}' \rvert^2 = r'^2 + r^2\theta'^2$'dir, dolayısıyla $E = \frac12 m r'^2 + M^2/(2mr^2) + U(r)$'dir.
+:::
+
+::: lean prop:nwtn-effective-potential
 :::
 
 Demek ki @sec:nwtn-one-degree kısmı $r$'ye uygulanır. $r_{\min} < r_{\max}$ noktalarında $U_{\mathrm{eff}} = E$, bunların arasında $U_{\mathrm{eff}} < E$ ve $U_{\mathrm{eff}}'(r_{\min}) < 0 < U_{\mathrm{eff}}'(r_{\max})$ ise, @prop:nwtn-period gereğince $r$, $r_{\min}$ ve $r_{\max}$ dönüş noktaları arasında salınır.

@@ -1,7 +1,7 @@
 ---
 title: Alan
 source: content/G2-classical-geometry/07-spherical-geometry/04-sph-area.md
-source_hash: "5db815d2"
+source_hash: "d7071fd0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bir $x$ noktasından geçen iki büyük çember $-x$ noktasında da kesişir ve 
 
 ::: definition def:sph-lune (Küresel ikigen)
 Bir $x$ noktasından onun antipodu $-x$ noktasına giden iki yarım büyük çember arasındaki bölgeye **küresel ikigen** (lune) denir. Açısı, iki yarım çember arasında $x$ noktasındaki $\theta$ açısıdır; burada $0 < \theta < 2\pi$.
+:::
+
+::: lean def:sph-lune
 :::
 
 ::: figure fig:sph-lune {fig=g2-sph-lune width=0.38}
@@ -46,6 +49,9 @@ $$T = \{ x \in S^2 : \langle x, A' \rangle \ge 0, \ \langle x, B' \rangle \ge 0,
 
 ::: definition def:sph-excess (Küresel fazlalık)
 Açıları $A$, $B$, $C$ olan bir üçgende $A + B + C - \pi$ sayısına üçgenin **küresel fazlalık**ı (spherical excess) denir.
+:::
+
+::: lean def:sph-excess
 :::
 
 ::: theorem thm:sph-girard (Girard teoremi) {lean="none: the proof needs the area of a lune, which this library has not stated yet"}

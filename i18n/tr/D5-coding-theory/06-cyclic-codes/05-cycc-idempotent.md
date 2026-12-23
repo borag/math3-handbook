@@ -1,7 +1,7 @@
 ---
 title: "İdempotentler"
 source: content/D5-coding-theory/06-cyclic-codes/05-cycc-idempotent.md
-source_hash: "71919e29"
+source_hash: "04981bd8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,10 +46,16 @@ $e'$ aynı özelliği taşıyorsa, $e \in C$ olduğu için $e = e' e$ ve $e' \in
 $c = e$ ile $e^2 = e$ elde ederiz. Her $c \in C$, $ec$'dir, dolayısıyla $C$, $e$'nin idealinin içindedir ve bu ideal de $C$'nin içindedir. $ec = c$ ise $c$, $e$'nin bir katı olarak $C$'dedir. Son olarak $f$, $C$'yi üreten bir idempotent olsun. Her $c \in C$, bir $u$ için $uf$'dir, dolayısıyla $fc = uf^2 = uf = c$'dir. Teklik gereğince $f = e$ olur.
 :::
 
+::: lean thm:cycc-idempotent
+:::
+
 Sıfır kodu için $e = 0$, bütün uzay için $e = 1$'dir.
 
 ::: definition def:cycc-idempotent (Üreten idempotent)
 $\gcd(n, q) = 1$ olsun. $C$ devirli bir kod olsun. @thm:cycc-idempotent teoreminin verdiği $e$ idempotentine $C$ için **üreten idempotent** (generating idempotent) denir.
+:::
+
+::: lean def:cycc-idempotent
 :::
 
 ::: algorithm alg:cycc-idempotent (Üreten idempotent)

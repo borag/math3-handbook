@@ -1,7 +1,7 @@
 ---
 title: Artin halkasının radikali
 source: content/A6-modules/12-jacobson-radical/04-jrad-artinian.md
-source_hash: "88a7be83"
+source_hash: "591340c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Yarı basit bir halka sonlu uzunluğa sahip olduğundan (@cor:ssm-ring-finite), 
 
 $A$, bir $k$ cismi üzerinde sonlu boyutlu bir cebir olsun. Bir sol ideal bir alt uzay olduğundan $A$ sol Artin halkasıdır.
 
-::: proposition prop:jrad-finite-dimensional (Bir cebirin radikali)
+::: proposition prop:jrad-finite-dimensional (Bir cebirin radikali) {lean="none: the trace test in characteristic 0 needs the traces of powers of nilpotent left multiplications, a long argument that is not in Lean yet"}
 $A$, bir $k$ cismi üzerinde sonlu boyutlu bir cebir olsun.
 
 1. Ancak ve ancak her $a \in A$ için $ax$ nilpotent ise $x \in J(A)$ olur.
@@ -62,7 +62,7 @@ $A$, bir $k$ cismi üzerinde sonlu boyutlu bir cebir olsun.
 
 Madde 2, karakteristik $p$ için geçersizdir. $\mathbb{F}_2[C_2]$ içinde $L_1$ bir düzlemin birim dönüşümüdür ve izi $2 = 0$ olur, $L_g$ ise $1, g$ tabanının iki elemanının yerini değiştirir ve izi $0$ olur. Böylece bütün izler sıfırdır, oysa $J = \mathbb{F}_2(1 + g)$ bir doğrudur.
 
-::: algorithm alg:jrad-radical (Küçük bir cebirin radikali)
+::: algorithm alg:jrad-radical (Küçük bir cebirin radikali) {lean="none: the proof that the method is correct rests on the trace test for the radical, which is not in Lean yet"}
 Girdi: $\mathbb{Q}$ ya da küçük bir $\mathbb{F}_p$ cismi üzerinde, $e_i e_j = \sum_l c_{ijl} e_l$ yapı sabitleriyle verilen bir $A$ cebiri. Çıktı: $J(A)$'nın bir tabanı.
 
 1. $\mathbb{Q}$ üzerinde: $T_{ij} = \operatorname{tr}(L_{e_i e_j})$ matrisini kurun ve $\{ x : Tx = 0 \}$ çekirdeğinin bir tabanını döndürün

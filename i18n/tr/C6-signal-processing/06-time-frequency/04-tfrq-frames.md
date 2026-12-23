@@ -1,7 +1,7 @@
 ---
 title: "Çatılar"
 source: content/C6-signal-processing/06-time-frequency/04-tfrq-frames.md
-source_hash: "bd13f6f2"
+source_hash: "cc9bb0bb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $f = (x, y)$ için üç iç çarpım $x$ ve $-\frac x2 \pm \frac{\sqrt3}{2} y$'d
 $\mathcal{H} \neq \{0\}$ bir Hilbert uzayı, $I$ da sayılabilir bir küme olsun. $\mathcal{H}$'deki bir $(\varphi_n)_{n \in I}$ ailesi için şu koşulu sağlayan $0 < A \le B < \infty$ sayıları varsa bu aileye bir **Hilbert uzayının çatısı** (frame of a Hilbert space) denir:
 $$ A \lVert f \rVert^2 \le \sum_{n \in I} |\langle \varphi_n, f \rangle|^2 \le B \lVert f \rVert^2 \quad \text{şu vektörlerin her biri için: } f \in \mathcal{H} . $$ {#eq:tfrq-frame}
 $A$ ve $B$ sayılarına çatı sınırları denir. $A = B$ alınabiliyorsa çatıya bir **sıkı çatı** (tight frame) denir.
+:::
+
+::: lean def:tfrq-frame
 :::
 
 Bir ortonormal taban, $A = 1$ olan bir sıkı çatıdır. Yukarıdaki üç vektör $A = \frac32$ olan bir sıkı çatıdır. @def:tfrq-discrete-stft tanımının tablosu, periyodu $L$ olan bir kayıt için, $\varphi_{m, k}[n] = \overline{w[n - mH]} \, e^{2\pi i k (n - mH)/N}$ olmak üzere $\langle \varphi_{m, k}, x \rangle$ iç çarpımlarını içerir. @sec:tfrq-discrete kısmının $c[n]$ sayılarıyla bu vektörlerin sınırları $N \min c$ ve $N \max c$'dir. $\ell^2$'deki $e_1, \frac12 e_2, \frac13 e_3, \dots$ ailesi, bütün aileye yalnızca $0$ ortogonal olduğu hâlde, bir çatı değildir: $e_n$'nin katsayısının karesi $\frac{1}{n^2}$'dir, dolayısıyla hiçbir $A > 0$ işe yaramaz.

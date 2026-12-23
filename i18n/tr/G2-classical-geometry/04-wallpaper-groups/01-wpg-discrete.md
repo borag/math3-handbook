@@ -1,7 +1,7 @@
 ---
 title: Ayrık izometri grupları
 source: content/G2-classical-geometry/04-wallpaper-groups/01-wpg-discrete.md
-source_hash: "ca3a79b0"
+source_hash: "50957a0d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,16 +16,25 @@ $gg'$ izometrisinin doğrusal kısmının $AA'$ olduğunu gösterir.
 $E(2)$'nin bir $G$ alt grubu, her $P$ noktası ve her $D$ diski için $g \in G$ olmak üzere $g(P)$ noktalarından yalnızca sonlu sayıda tanesi $D$ içinde kalıyorsa bir **ayrık izometri grubu** (discrete group of isometries) olur.
 :::
 
+::: lean def:wpg-discrete
+:::
+
 @thm:ipl-leonardo içindeki sonlu gruplar ayrıktır. Satranç tahtasının grubu da ayrıktır. $X$, $P$'yi içeren bir karo olsun. Grubun her $g$ elemanı $X$'i bir karoya götürür ve bir $D$ diskiyle kesişen karoların sayısı sonludur. $X$'i verilen bir karoya götüren izometri en çok sekiz tanedir: karenin bir simetrisi, sonra iki karo arasındaki belli bir dönüşüm. Bu yüzden $D$ içinde yalnızca sonlu sayıda $g(P)$ noktası bulunur. Ayrık olmayan bir örnek, $O$ etrafındaki tüm dönmelerin grubudur. $(1, 0)$ noktasının görüntüleri birim çemberi doldurur. Ayrık olmayan başka bir örnek, $\tau_{(1, 0)}$ ve $\tau_{(\sqrt{2}, 0)}$ tarafından üretilen gruptur: $m, n \in \mathbb{Z}$ için $m + n\sqrt{2}$ sayıları $0$'a istendiği kadar yaklaşır. Bu yüzden $O$ merkezli $1$ yarıçaplı disk, $O$'nun sonsuz sayıda görüntüsünü içerir.
 
 ::: definition def:wpg-translation-subgroup (Öteleme alt grubu)
 $G$, $E(2)$'nin bir alt grubu olsun. $G$'nin **öteleme alt grubu** (translation subgroup), $G$ içindeki ötelemelerin $T$ kümesidir. Bu ötelemelerin vektörleri $\Lambda = \{\mathbf{v} : \tau_{\mathbf{v}} \in G\}$ kümesini oluşturur.
 :::
 
+::: lean def:wpg-translation-subgroup
+:::
+
 $\tau_{\mathbf{v}} \tau_{\mathbf{w}} = \tau_{\mathbf{v} + \mathbf{w}}$ olduğundan, $\mathbf{v} \mapsto \tau_{\mathbf{v}}$ dönüşümü toplamsal $\Lambda$ grubundan $T$ üzerine bir izomorfizmadır. Satranç tahtasında $\Lambda$, $m + n$ çift olacak biçimde $\mathbb{Z}^2$ içindeki $(m, n)$ çiftlerinin kümesidir.
 
 ::: definition def:wpg-point-group (Nokta grubu)
 $G$, $E(2)$'nin bir alt grubu olsun. $G$'nin **nokta grubu** (point group), $G$'nin elemanlarının doğrusal kısımlarından oluşan $G_0$ kümesidir.
+:::
+
+::: lean def:wpg-point-group
 :::
 
 ::: proposition prop:wpg-exact-sequence (Nokta grubu bir bölüm grubudur)
@@ -36,6 +45,9 @@ $G$, $E(2)$'nin bir alt grubu olsun. Her elemanı doğrusal kısmına götüren 
 Yukarıdaki $p(gg') = AA' = p(g)p(g')$ kuralı, $p$'nin bir homomorfizma olduğunu söyler. Görüntüsü tanım gereği $G_0$'dır. $x \mapsto Ax + b$ izometrisinin doğrusal kısmı, ancak ve ancak izometri bir öteleme ise $I$'dır, bu yüzden çekirdek $T$'dir. Bir homomorfizmanın çekirdeği normal alt gruptur, görüntü bir alt gruptur ve birinci izomorfizma teoremi (@thm:hom-first-isomorphism) $G/T \cong G_0$ sonucunu verir.
 :::
 
+::: lean prop:wpg-exact-sequence
+:::
+
 Böylece $G$, $G_0$ içindeki her $A$ matrisi için bir tane olmak üzere $gT$ yan kümelerinin birleşimidir. Her yan küme, sabit bir $b$ için $\mathbf{v} \in \Lambda$ olmak üzere tüm $x \mapsto Ax + b + \mathbf{v}$ dönüşümlerinin kümesidir. $G_0$ sonluysa, $G$ grubu $T$ ve $G_0$'ın her matrisine karşılık gelen bir elemanla üretilir.
 
 ::: proposition prop:wpg-point-group-acts (Nokta grubu ötelemeleri korur)
@@ -44,6 +56,9 @@ $G$, $E(2)$'nin bir alt grubu olsun. $A \in G_0$ ve $\mathbf{v} \in \Lambda$ ise
 
 ::: proof
 $G$ içindeki $g$ elemanının doğrusal kısmı $A$ olsun. @prop:ipl-conjugation gereğince $g \tau_{\mathbf{v}} g^{-1} = \tau_{A\mathbf{v}}$ olur ve bu eleman $G$ içindedir. Demek ki $A\mathbf{v} \in \Lambda$. Böylece $A \Lambda \subseteq \Lambda$ olur. $A^{-1}$ de $G_0$ içinde olduğundan $A^{-1}\Lambda \subseteq \Lambda$ olur, dolayısıyla $A\Lambda = \Lambda$.
+:::
+
+::: lean prop:wpg-point-group-acts
 :::
 
 Şimdi @def:wpg-discrete koşulunu kullanırız. $O$'nun $T$ altındaki görüntüleri $\Lambda$'nın noktalarıdır, bu yüzden ayrık bir $G$ için her disk, $\Lambda$'nın yalnızca sonlu sayıda vektörünü içerir.

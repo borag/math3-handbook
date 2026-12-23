@@ -1,7 +1,7 @@
 ---
 title: Pratikte en iyiye yakın yaklaşım
 source: content/C1-numerical-analysis/04-best-approximation/06-bap-near-best.md
-source_hash: "9a7d17a5"
+source_hash: "f7b7b099"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) 
 
 ::: proof
 Lebesgue eşitsizliğini (@thm:itp-lebesgue) minimax yaklaşımı $p^*$ ile uygularsak $\lVert f - p_n \rVert_\infty \le (1 + \Lambda_n) E_n(f)$ olur. Chebyshev noktaları için $\Lambda_n \le \frac{2}{\pi} \log(n + 1) + 1$ olur. Bu, @sec:itp-runge içinde [@trefethen2019, Bölüm 15] kaynağından aktarılan sınırdır.
+:::
+
+::: lean prop:bap-near-best
 :::
 
 Çarpan $n = 100$ için $4.9$, $n = 1000$ için $6.4$ ve $n \le 10^{5}$ için $10$'dan azdır. Yani Chebyshev interpolasyonu, her sürekli $f$ için aynı dereceli en iyi polinoma göre bir ondalık basamaktan az kayıp verir. Uygulamada kayıp daha da küçüktür. Paketin Go örneği $E_n(e^{x})$ değerini, interpolasyon polinomunun hatasını ve bunların oranını yazdırır:

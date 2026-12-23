@@ -1,7 +1,7 @@
 ---
 title: "Sıçramalardan ve saatlerden zincirler"
 source: content/P4-stochastic-processes/06-chains-queues/02-ctq-construction.md
-source_hash: "6a308eaf"
+source_hash: "e261da11"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ $$ \zeta = \lim_{n \to \infty} J_n = \sum_{n=1}^{\infty} S_n \in (0, \infty] . $
 $\zeta < \infty$ ise yol patlar. Bir $x \in S$ için $\mathbb{P}_x(\zeta < \infty) > 0$ ise $Q$ Q-matrisi patlamalıdır, aksi hâlde patlamasızdır.
 :::
 
+::: lean def:ctq-explosion-time
+:::
+
 $\zeta$'da sonsuz sayıda sıçrama olmuştur ve hızlar zincirin nereye gitmesi gerektiğini söylemez. Zinciri orada durdururuz (@fig:ctq-construction).
 
 ::: definition def:ctq-minimal-chain (Minimal zincir)
 $\partial$, $S$'nin dışında bir nokta olsun. Q-matrisi $Q$ olan **minimal zincir** (minimal chain) şu süreçtir:
 $$ X_t = Y_n \ \text{ şu zamanlar için: } J_n \le t < J_{n+1}, \qquad X_t = \partial \ \text{ şu zamanlar için: } t \ge \zeta . $$
 Geçiş matrisleri, $x, y \in S$ ve $t \ge 0$ için $P_t(x, y) = \mathbb{P}_x(X_t = y)$'dir.
+:::
+
+::: lean def:ctq-minimal-chain
 :::
 
 $\partial$ noktası bir durum değildir ve $P_t$ matrisleri ondan söz etmez. Dolayısıyla satır toplamları $1$'den küçük olabilir:
@@ -68,6 +74,9 @@ func Run[S any](rates Rates[S], x S, horizon float64, rng *rand.Rand, visit func
     }
 }
 ```
+:::
+
+::: lean alg:ctq-gillespie
 :::
 
 ## Markov özelliği {#sec:ctq-markov}

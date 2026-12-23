@@ -1,14 +1,14 @@
 ---
 title: "Kısalan lemmalar"
 source: content/A10-homological-algebra/09-double-filtered/04-dbcx-uses.md
-source_hash: "ff9532bc"
+source_hash: "b4f3a206"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Tam satırlar ve tam sütunlar
 
-::: corollary cor:dbcx-exact (Bir yarı düzlemde tam sıralar)
+::: corollary cor:dbcx-exact (Bir yarı düzlemde tam sıralar) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $C$ bir çift kompleks olsun.
 
 1. Her $q < q_0$ için $C^{p,q} = 0$ ise ve bütün sütunlar tamsa $\operatorname{Tot}^{\oplus}(C)$ asikliktir.
@@ -36,7 +36,7 @@ Birinci dizide $(i, 0)$'da $\ker a_i$ ve $(i, 1)$'de $\operatorname{coker} a_i$ 
 
 Çoğu zaman bir kompleksin her teriminin yerine bir çözülüm koyarız. Bu, kohomolojiyi değiştirmez.
 
-::: proposition prop:dbcx-resolution-each (Her derecede çözülümler)
+::: proposition prop:dbcx-resolution-each (Her derecede çözülümler) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $M$ bir kompleks, $C$ bir çift kompleks olsun ve $M$'yi, tek satırı $0$ olan bir çift kompleks olarak okuyun.
 
 1. $q < 0$ için $C^{p,q} = 0$ olsun ve $\eta\colon M \to C$, her $p$ için $0 \to M^p \to C^{p,0} \to C^{p,1} \to \cdots$ tam olacak biçimde bir çift kompleks morfizması olsun. O zaman $\eta\colon M \to \operatorname{Tot}^{\oplus}(C)$ bir kuazi izomorfizmadır.

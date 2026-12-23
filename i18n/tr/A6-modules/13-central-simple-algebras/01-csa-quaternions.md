@@ -1,7 +1,7 @@
 ---
 title: Kuaterniyon cebirleri
 source: content/A6-modules/13-central-simple-algebras/01-csa-quaternions.md
-source_hash: "a9f92b29"
+source_hash: "8e853c63"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ $v = x_1 i + x_2 j + x_3 ij$ saf kuaterniyonları üzerinde norm. Solda: $(-1, -
 
 ## Bir bölme halkası ya da bir matris halkası
 
-::: proposition prop:csa-quaternion-simple (İki tür kuaterniyon cebiri)
+::: proposition prop:csa-quaternion-simple (İki tür kuaterniyon cebiri) {lean="none: the center, the simplicity and the split test need a case analysis on the standard basis, a long computation that is not in Lean yet"}
 $(a, b)_k$ cebirinin merkezi $k$'dir ve $(a, b)_k$ bir basit halkadır. Bu halka bir bölme halkasıdır ya da $M_2(k)$'ye izomorftur. Bu halka, ancak ve ancak bir $x \neq 0$ için $N(x) = 0$ ise $M_2(k)$'ye izomorftur.
 :::
 

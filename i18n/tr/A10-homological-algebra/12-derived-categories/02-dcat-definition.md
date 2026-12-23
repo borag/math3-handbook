@@ -1,7 +1,7 @@
 ---
 title: "Türetilmiş kategori"
 source: content/A10-homological-algebra/12-derived-categories/02-dcat-definition.md
-source_hash: "ed284d80"
+source_hash: "184e57ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Kesmeler kuazi izomorfizmaları kuazi izomorfizmalara gönderir, dolayısıyla $
 
 Modüller için sonsuz toplamlara da ihtiyacımız vardır.
 
-::: lemma lem:dcat-coproducts (Direkt toplamlar)
+::: lemma lem:dcat-coproducts (Direkt toplamlar) {lean="none: the proof is long and is left to a later pass"}
 $R$-modül komplekslerinden oluşan bir ailenin direkt toplamı $\mathsf{D}(R)$'deki koçarpımdır ve komplekslerin çarpımı oradaki çarpımdır.
 :::
 

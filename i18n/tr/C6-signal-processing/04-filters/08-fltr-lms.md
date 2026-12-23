@@ -1,7 +1,7 @@
 ---
 title: "Öğrenen bir filtre"
 source: content/C6-signal-processing/04-filters/08-fltr-lms.md
-source_hash: "682b47a4"
+source_hash: "f4c92f43"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Burada bütün sayılar gerçektir. Son $L$ girdi örneğini $x_n = (x[n], x[n-1
 ::: definition def:fltr-lms (En küçük ortalama kareler algoritması)
 $\mu > 0$ adım ve $h_0 \in \mathbb{R}^L$ olsun. **En küçük ortalama kareler algoritması** (least mean squares algorithm) ya da LMS algoritması, $n = 0, 1, 2, \dots$ için şunları hesaplar:
 $$ e[n] = d[n] - h_n^{\mathsf T} x_n , \qquad h_{n+1} = h_n + \mu\, e[n]\, x_n . $$ {#eq:fltr-lms}
+:::
+
+::: lean def:fltr-lms
 :::
 
 ::: algorithm alg:fltr-lms (Öğrenen filtre)

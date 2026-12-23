@@ -1,7 +1,7 @@
 ---
 title: Nilpotent operatörler
 source: content/A2-advanced-linear-algebra/06-jordan-form/03-jor-nilpotent.md
-source_hash: "6171c8a4"
+source_hash: "05209850"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \sum_{i=1}^{s} (k_i + 1) + t = \dim W + (s + t) = \dim N(V) + \dim \ker N = n
 Bu yüzden bağımsız olduklarını göstermek yeter. Şunu alalım:
 $$ \sum_{i=1}^{s} \sum_{j=0}^{k_i} a_{ij} N^j u_i + \sum_{l=1}^{t} c_l z_l = 0. $$
 $N$'yi uygulayalım. $j = k_i$ olan terimler ve $z_l$ vektörleri $0$'a gider ve geriye $\sum_i \sum_{j < k_i} a_{ij} N^j w_i = 0$ kalır. Bunlar $W$'nin zincir tabanının vektörleridir, bu yüzden $j < k_i$ için $a_{ij} = 0$ olur. Geriye $\sum_i a_{i k_i} N^{k_i} u_i + \sum_l c_l z_l = 0$ kalır. Bu, $\ker N$'nin bir tabanının doğrusal bileşimidir. Bu yüzden bütün katsayılar $0$'dır.
+:::
+
+::: lean thm:jor-nilpotent-structure
 :::
 
 İspat bir algoritmadır, ama zincirlerin uzunluklarını hiç taban kullanmadan bilmenin daha hızlı bir yolu vardır. Zincirleri, en uzunu başta olmak üzere, yan yana nokta sütunları olarak yazın. Her zincirin ilk vektörünü, yani özvektörü, en üst satıra koyun. Bu durumda $N$ her noktayı bir satır yukarı kaydırır ve en üst satırdaki noktaları $0$'a gönderir.

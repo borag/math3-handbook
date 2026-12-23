@@ -1,7 +1,7 @@
 ---
 title: "Aksiyomların vermedikleri"
 source: content/A10-homological-algebra/11-triangulated-categories/07-tria-limits.md
-source_hash: "fd305492"
+source_hash: "293b3761"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ \mathbb{Z} \to 0 \to \mathbb{Z}[1] \xrightarrow{1} \mathbb{Z}[1], \qquad 0 \t
 
 Üçüncü nesneleri ve doldurmaları, birbirine uyacak biçimde, ustaca seçebilir miyiz?
 
-::: proposition prop:tria-cone-not-functor (Funktöryel koni yoktur)
+::: proposition prop:tria-cone-not-functor (Funktöryel koni yoktur) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{T}$'de her $u$ için bir $X \xrightarrow{u} Y \to C(u) \to X[1]$ seçkin üçgeninin ve $u$'dan $u'$'ye her değişmeli kare için, TR3'teki gibi, birim morfizmalarla ve bileşkeyle uyumlu bir $C(u) \to C(u')$ morfizmasının seçilebildiğini varsayalım. O zaman $\mathcal{T}$'nin her $g$ morfizması için $ghg = g$ olan bir $h$ vardır. Dolayısıyla $\mathsf{K}(\mathsf{Ab})$'de böyle bir seçim yoktur.
 :::
 
@@ -24,7 +24,7 @@ $\mathcal{T}$'de her $u$ için bir $X \xrightarrow{u} Y \to C(u) \to X[1]$ seçk
 
 ## Temsil edilebilirlik
 
-::: theorem thm:tria-brown (Brown temsil edilebilirliği)
+::: theorem thm:tria-brown (Brown temsil edilebilirliği) {lean="none: the proof needs Brown representability, which Mathlib does not have"}
 $\mathcal{T}$, bütün koçarpımları olan ve kompakt nesnelerin bir kümesinin ürettiği üçgenlenmiş bir kategori olsun. $H\colon \mathcal{T}^{\mathrm{op}} \to \mathsf{Ab}$, koçarpımları çarpımlara gönderen homolojik bir funktör olsun. O zaman bir $X$ nesnesi için $H \cong \operatorname{Hom}(-, X)$ olur.
 :::
 
@@ -34,7 +34,7 @@ Bunu ispatlamıyoruz. Neeman aşağıdaki teleskoplarla bir ispat verir [@neeman
 
 $\mathcal{T}$'de bir nesne dizisinin bir kolimiti olmayabilir. Bir koni onun yerini tutan bir şey verir.
 
-::: definition def:tria-hocolim (Homotopi kolimiti)
+::: definition def:tria-hocolim (Homotopi kolimiti) {lean="none: Mathlib has no homotopy colimits in a triangulated category"}
 $\mathcal{T}$'nin sayılabilir koçarpımları olsun ve $X_0 \xrightarrow{j_0} X_1 \xrightarrow{j_1} X_2 \to \cdots$ bir morfizma dizisi olsun. Şu seçkin üçgenin üçüncü nesnesine **dizinin homotopi kolimiti** (homotopy colimit of a sequence) denir:
 $$ \bigoplus_n X_n \xrightarrow{\ 1 - j\ } \bigoplus_n X_n \to \operatorname{hocolim} X_n \to \Bigl(\bigoplus_n X_n\Bigr)[1] , $$ {#eq:tria-hocolim}
 burada $j$, $X_n$ toplam terimi üzerinde $j_n\colon X_n \to X_{n+1}$'dir.
@@ -46,7 +46,7 @@ Ona dizinin *teleskopu* da denir. @prop:tria-five gereğince bir izomorfizma far
 Bir kompleksler dizisinin teleskopu. Her $X_n$ bir silindirdir ve sağ ucu bir sonrakinin sol ucuna $j_n$ ile yapıştırılmıştır. $X_0$'ın bir elemanı bütün silindirlerden geçerek sağa gidebilir.
 :::
 
-::: proposition prop:tria-hocolim (Morfizmalar ve teleskoplar)
+::: proposition prop:tria-hocolim (Morfizmalar ve teleskoplar) {lean="none: the statement uses homotopy colimits in a triangulated category, which Mathlib does not have"}
 1. $C$ kompakt ise $\operatorname{Hom}(C, \operatorname{hocolim} X_n) \cong \operatorname{colim} \operatorname{Hom}(C, X_n)$'dir.
 2. Her $W$ nesnesi için şu tam dizi vardır:
 $$ 0 \to R^1\lim \operatorname{Hom}(X_n[1], W) \to \operatorname{Hom}(\operatorname{hocolim} X_n, W) \to \lim \operatorname{Hom}(X_n, W) \to 0 . $$ {#eq:tria-milnor}

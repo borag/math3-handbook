@@ -1,7 +1,7 @@
 ---
 title: Wedderburn teoremi
 source: content/A6-modules/11-artin-wedderburn/03-artw-wedderburn.md
-source_hash: "b3d556e5"
+source_hash: "36a66c6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Böylece $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$ olur. Aynısı $2$'den farklı h
 
 Rieffel 1965'te yarı basit modülleri kullanmayan, tek sayfalık bir ispat verdi [@rieffel1965]. $L$, bir $R$ halkasının sıfırdan farklı bir sol ideali olsun ve $E = \operatorname{End}_R(L)$ olsun. O zaman $L$, $f \cdot x = f(x)$ ile bir sol $E$-modüldür. Her $r \in R$ elemanı $\lambda(r) : L \to L$, $x \mapsto rx$ dönüşümünü verir. Bu dönüşüm her $f \in E$ ile değişmelidir, dolayısıyla $\lambda(r) \in \operatorname{End}_E(L)$ olur ve $\lambda : R \to \operatorname{End}_E(L)$ bir halka homomorfizmasıdır.
 
-::: proposition prop:artw-rieffel (Rieffel teoremi)
+::: proposition prop:artw-rieffel (Rieffel teoremi) {lean="none: Rieffel's proof needs a chain of steps with a two-sided ideal, a long argument that is not in Lean yet"}
 $R$ bir basit halka, $L$ sıfırdan farklı bir sol ideal ve $E = \operatorname{End}_R(L)$ olsun. O zaman $\lambda : R \to \operatorname{End}_E(L)$ bir halka izomorfizmasıdır.
 :::
 

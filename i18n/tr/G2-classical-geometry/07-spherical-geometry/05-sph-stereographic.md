@@ -1,7 +1,7 @@
 ---
 title: Stereografik izdüşüm
 source: content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md
-source_hash: "af822eea"
+source_hash: "8699b0f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Stereografik izdüşüm küreyi düzleme götürür. Açıları korur ve çember
 ::: definition def:sph-stereographic (Stereografik izdüşüm)
 $x$ noktasını, $N$ ile $x$'ten geçen doğrunun $x_3 = 0$ düzlemiyle kesiştiği noktaya götüren $s : S^2 \setminus \{ N \} \to \mathbb{R}^2$ dönüşümüne kürenin $N$'den **stereografik izdüşüm**ü (stereographic projection) denir:
 $$s(x) = \frac{(x_1, x_2)}{1 - x_3}.$$
+:::
+
+::: lean def:sph-stereographic
 :::
 
 Doğrunun $N + t(x - N)$ noktasının üçüncü koordinatı $t = 1/(1 - x_3)$ için $0$ olur ve bu, formülü verir. $r^2 = u^2 + v^2$ olsun. Ters dönüşüm şudur:

@@ -1,7 +1,7 @@
 ---
 title: Genelleştirilmiş en küçük kareler
 source: content/P2-statistics/12-normal-linear-model/04-nlm-gls.md
-source_hash: "dfab77aa"
+source_hash: "1cfdcf49"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ $$ (X^{*\mathsf T}X^*)^{-1}X^{*\mathsf T}\mathbf{Y}^* = (X^{\mathsf T}V^{-1/2}V^
 2. Beyazlatılmış modelde @thm:ols-moments gereğince kovaryans $\sigma^2(X^{*\mathsf T}X^*)^{-1} = \sigma^2(X^{\mathsf T}V^{-1}X)^{-1}$ olur.
 3. Bu istatistik, beyazlatılmış modelin artık kareler toplamının $n - p$'ye bölünmesidir ve @prop:ols-rss-expectation gereğince yansızdır.
 4. $\boldsymbol{\varepsilon}$ normalse, $\boldsymbol{\varepsilon}^* = V^{-1/2}\boldsymbol{\varepsilon}$ de normaldir (@thm:sdist-mvn-affine) ve kovaryansı $\sigma^2 I_n$'dir. Beyazlatılmış modele @thm:ols-normal-inference uygulanır.
+:::
+
+::: lean thm:nlm-aitken
 :::
 
 $LL^{\mathsf T} = V$ olan her tersinir $L$ matrisi de beyazlatır: $L^{-1}\boldsymbol{\varepsilon}$'nin kovaryansı $\sigma^2 L^{-1}VL^{-\mathsf T} = \sigma^2 I_n$ olur ve ispat aynen geçer. Bir program, simetrik karekök yerine, üçgensel ve ucuz olan @thm:cholesky teoremindeki [[cholesky-factorization|Cholesky çarpanını]] kullanır.

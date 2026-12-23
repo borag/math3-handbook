@@ -1,7 +1,7 @@
 ---
 title: Bağıntılardan değişmeli gruplar
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "4888d8ab"
+source_hash: "175953b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Geriye kalan $d_i$ sayıları, @cor:snf-abelian-groups içindeki değişmez çar
 
 @cor:snf-abelian-groups içindeki madde 3 gereğince, sonlu bir değişmeli grup, mertebeleri asal kuvvet olan devirli grupların direkt toplamıdır ve bu mertebeleri grup belirler. Bu yüzden mertebesi $p^e$ olan değişmeli gruplar, $e$'nin bölüntülerine karşılık gelir. $n = p_1^{e_1} \cdots p_s^{e_s}$ için her asala bir bölüntü seçeriz.
 
-::: proposition prop:pidm-count-360 (Mertebesi 360 olan değişmeli gruplar)
+::: proposition prop:pidm-count-360 (Mertebesi 360 olan değişmeli gruplar) {lean="none: the count needs the classification of finite abelian groups with uniqueness and a count of partitions, a long argument that is not in Lean yet"}
 Mertebesi $360 = 2^3 \cdot 3^2 \cdot 5$ olan değişmeli gruplar, izomorfizma farkıyla tam olarak altı tanedir. Bunların değişmez çarpanları şu listelerdir:
 $$ [360], \quad [3, 120], \quad [2, 180], \quad [6, 60], \quad [2, 2, 90], \quad [2, 6, 30] , $$
 ve mertebesi $2$ ve mertebesi $3$ olan eleman sayıları bu sırayla $(1, 2)$, $(1, 8)$, $(3, 2)$, $(3, 8)$, $(7, 2)$ ve $(7, 8)$'dir. Bu iki sayı altı grubu birbirinden ayırır.

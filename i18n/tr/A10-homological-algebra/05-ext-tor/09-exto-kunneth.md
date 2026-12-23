@@ -1,7 +1,7 @@
 ---
 title: "Evrensel katsayılar ve Künneth"
 source: content/A10-homological-algebra/05-ext-tor/09-exto-kunneth.md
-source_hash: "82b21327"
+source_hash: "a2c7d44a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $R$ bir esas ideal bölgesi, $C$ ve $D$ de $R$-modüllerinin kompleksleri olsun. $H(C)$ ve $H(D)$, $H(C \otimes_R D)$'yi belirler mi? $R$ bir cisimse $H^n(C \otimes D) \cong \bigoplus_{p+q=n} H^p(C) \otimes H^q(D)$'dir. Genel olarak Tor ikinci bir terim verir ve daha fazlasını vermez, çünkü $i \geq 2$ için $\operatorname{Tor}_i$, $0$'dır.
 
-::: theorem thm:exto-kunneth (Kompleksler için Künneth teoremi)
+::: theorem thm:exto-kunneth (Kompleksler için Künneth teoremi) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 $C$, bir $R$ esas ideal bölgesi üzerinde düz modüllerin bir kompleksi, $D$ de $R$-modüllerinin bir kompleksi olsun. Her $n$ için şu doğal tam dizi vardır:
 $$ 0 \to \bigoplus_{p+q=n} H^p(C) \otimes_R H^q(D) \to H^n(C \otimes_R D) \to \bigoplus_{p+q=n+1} \operatorname{Tor}_1^R(H^p(C), H^q(D)) \to 0 . $$ {#eq:exto-kunneth}
 Bütün $C^p$ ve $D^q$ modülleri projektif olduğunda bu dizi parçalanır. Bu, **kompleksler için Künneth teoremi**dir (Künneth theorem for complexes).
@@ -42,7 +42,7 @@ $H(C)$'nin kendisiyle tensör çarpımı $H_3$'ü görmez.
 
 ## Evrensel katsayılar
 
-::: theorem thm:exto-universal-coefficients (Evrensel katsayılar)
+::: theorem thm:exto-universal-coefficients (Evrensel katsayılar) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 $R$ bir esas ideal bölgesi, $M$ bir $R$-modülü ve $C$ projektif $R$-modüllerinin bir kompleksi olsun. Her $n$ için, $C$ ve $M$'de doğal olan şu tam diziler vardır:
 $$ 0 \to H_n(C) \otimes_R M \to H_n(C \otimes_R M) \to \operatorname{Tor}_1^R(H_{n-1}(C), M) \to 0 , $$ {#eq:exto-uct-homology}
 $$ 0 \to \operatorname{Ext}_R^1(H_{n-1}(C), M) \to H^n(\operatorname{Hom}^\bullet(C, M)) \to \operatorname{Hom}_R(H_n(C), M) \to 0 . $$ {#eq:exto-uct-cohomology}

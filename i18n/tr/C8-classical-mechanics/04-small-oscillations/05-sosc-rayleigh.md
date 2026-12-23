@@ -1,7 +1,7 @@
 ---
 title: "Rayleigh ilkesi"
 source: content/C8-classical-mechanics/04-small-oscillations/05-sosc-rayleigh.md
-source_hash: "e2427cb7"
+source_hash: "41557d65"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $x = \sum_i y_is_i$ için @eq:sosc-diagonal gereğince $R(x) = \sum_i\lambda_iy_
 $\dim S = k$ olsun. O zaman $\dim S + \dim S_k' = n + 1$'dir, dolayısıyla $S$ ile $S_k'$'nün ortak bir $x \ne 0$ vektörü vardır. Onun için $R(x) \ge \lambda_k$'dir. Demek ki $R$'nin $S$ üzerindeki maksimumu en az $\lambda_k$'dir ve $S = S_k$ için eşitlik vardır. İkinci formül için $\dim S = n - k + 1$ olsun. O zaman $S$ ile $S_k$'nin ortak bir $x \ne 0$ vektörü vardır ve $R(x) \le \lambda_k$'dir. Demek ki $S$ üzerindeki minimum en çok $\lambda_k$'dir ve $S = S_k'$ için eşitlik vardır.
 :::
 
+::: lean prop:sosc-minmax
+:::
+
 $T_0 = I$ için son cümle @thm:rayleigh teoremidir, @eq:sosc-minmax ise Courant ve Fischer teoreminin (@thm:man-courant-fischer) gerçek biçimidir.
 
 Tek bir $x$ deneme biçimi bir sınır verir: $\lambda_1 \le R(x)$. Sınır, kaba bir tahmin için bile iyidir: $x = s_1$'de gradyan $0$'dır, dolayısıyla biçimdeki $\varepsilon$ büyüklüğünde bir hata $R$'yi yalnızca $\varepsilon^2$'nin bir katı kadar değiştirir.
@@ -45,6 +48,9 @@ $\lambda_k$'ler $(T_0, U_0)$ için kökler olsun.
 2. $T_0' - T_0$ ve $U_0$ pozitif yarı tanımlıysa, $(T_0', U_0)$ için $\lambda_k'$ kökleri bütün $k$'ler için $\lambda_k' \le \lambda_k$ eşitsizliğini sağlar.
 :::
 
+::: lean prop:sosc-stiffer
+:::
+
 Demek ki daha çok sertlik hiçbir zaman bir frekansı düşürmez ve daha çok kütle hiçbir zaman bir frekansı yükseltmez. İspat @exr:sosc-stiffer alıştırmasıdır. 2. maddede $U_0$ üzerindeki koşul gereklidir: $U_0$ negatif tanımlıysa $\lambda_k$'ler negatiftir ve daha çok kütle onları $0$'a yaklaştırabilir, yani yükseltebilir.
 
 ## Bir kısıt
@@ -55,6 +61,9 @@ Demek ki daha çok sertlik hiçbir zaman bir frekansı düşürmez ve daha çok 
 $n \ge 2$ olsun ve $\lambda_1' \le \dots \le \lambda_{n-1}'$, $T_2$ ve $U_2$'nin bir $H$ hiperdüzlemine kısıtlamaları için kökler olsun. O zaman
 $$ \lambda_1 \le \lambda_1' \le \lambda_2 \le \lambda_2' \le \dots \le \lambda_{n-1}' \le \lambda_n . $$ {#eq:sosc-interlace}
 $H$'de bulunan her $s_k$ biçimi, aynı $\lambda_k$ ile, kısıtlanmış sistemin de bir modunun biçimidir.
+:::
+
+::: lean prop:sosc-interlace
 :::
 
 Bunu @exr:sosc-interlace alıştırmasında @prop:sosc-minmax ile ispatlayacaksınız. Yeni frekanslar eskilerin arasındadır, ama her zaman kesin eşitsizlikle değil. $\lambda_k = \lambda_{k+1}$ katlı bir kökse her kısıt için $\lambda_k' = \lambda_k$'dir. Bir mod kısıtı zaten sağlıyorsa da kısıt ona hiçbir şey yapmaz.

@@ -1,7 +1,7 @@
 ---
 title: Düzlem kafesleri ve kristalografik kısıtlama
 source: content/G2-classical-geometry/04-wallpaper-groups/03-wpg-lattices.md
-source_hash: "2d8d5ad8"
+source_hash: "0e08d95a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $\mathbf{u}$ ve $\mathbf{v}$ doğrusal bağımsız olmak üzere, $\Lambda = \mathbb{Z}\mathbf{u} + \mathbb{Z}\mathbf{v}$ biçimindeki bir vektör kümesine **düzlem kafesi** (plane lattice) denir. $\mathbf{u}, \mathbf{v}$ ikilisi $\Lambda$'nın bir tabanıdır. $0$, $\mathbf{u}$, $\mathbf{u} + \mathbf{v}$ ve $\mathbf{v}$ köşelerine sahip paralelkenar da $\Lambda$'nın bir [hücre]{.idx}sidir.
 :::
 
+::: lean def:wpg-lattice
+:::
+
 Böylece $\mathbb{Z}^2$ bir düzlem kafesidir. @lem:wpg-discrete-translations gereğince, iki bağımsız öteleme içeren her ayrık grubun $\Lambda$ kümesi de bir düzlem kafesidir. $\mathbb{Z}(1, 0) + \mathbb{Z}(\sqrt{2}, 0)$ kümesi bir düzlem kafesi değildir: vektörleri tek bir doğru üzerindedir ve $0$'a istendiği kadar yaklaşır. Soyut bir grup olarak düzlem kafesi, rankı $2$ olan serbest Abel grubudur (@def:fab-free-abelian).
 
 $\mathbf{u}', \mathbf{v}'$ başka bir tabansa, $a, b, c, d$ tam sayılar olmak üzere $\mathbf{u}' = a\mathbf{u} + b\mathbf{v}$ ve $\mathbf{v}' = c\mathbf{u} + d\mathbf{v}$ olur; tersi de aynı biçimdedir. Tam sayılardan oluşan bu iki matris birbirinin tersidir. Bu yüzden determinantları çarpımı $1$ olan tam sayılardır, yani $ad - bc = \pm 1$. Dolayısıyla bir hücrenin alanı $|\det(\mathbf{u}, \mathbf{v})|$ tabana bağlı değildir. Bu sayı [kafesin alanı]{.idx}dır.
@@ -20,6 +23,9 @@ Bir kafesin grubu $H(\Lambda) = \{A \in O(2) : A\Lambda = \Lambda\}$ kümesidir.
 
 ::: definition def:wpg-reduced-basis (İndirgenmiş taban)
 Bir düzlem kafesinin $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ ve $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$ koşullarını sağlayan bir $\mathbf{u}, \mathbf{v}$ tabanına **indirgenmiş taban** (reduced basis) denir.
+:::
+
+::: lean def:wpg-reduced-basis
 :::
 
 Satranç tahtası kafesinin $(1, 1)$, $(1, -1)$ tabanı indirgenmiştir. $\mathbb{Z}^2$ için $(1, 0)$, $(1, 1)$ tabanı indirgenmiş değildir, çünkü $2 (1, 0) \cdot (1, 1) = 2 > 1$.

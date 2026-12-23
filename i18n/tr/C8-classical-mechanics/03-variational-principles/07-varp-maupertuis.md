@@ -1,7 +1,7 @@
 ---
 title: "Maupertuis ve Fermat ilkeleri"
 source: content/C8-classical-mechanics/03-variational-principles/07-varp-maupertuis.md
-source_hash: "9cda1790"
+source_hash: "c161b5c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hamilton ilkesi hareketin süresini sabit tutar. Daha eski bir ilke ise enerjiyi
 $L$, $TQ$ üzerinde zamana bağlı olmayan pürüzsüz bir Lagranjiyen olsun ve $p_i = \partial L/\partial v^i$ olsun. Pürüzsüz bir $\gamma \colon [a, b] \to Q$ eğrisinin indirgenmiş etkisi şudur:
 $$ S_0(\gamma) = \int_a^b \sum_i p_i \, (q^i)' \, dt = \int_\gamma \sum_i p_i \, dq^i , $$ {#eq:varp-reduced-action}
 Burada $p_i$, $(\gamma, \gamma')$ noktasında alınır.
+:::
+
+::: lean def:varp-reduced-action
 :::
 
 $\sum_i p_i v^i$ sayısı, $L$'nin $v$'de, lif içindeki $v$ yönündeki türevidir, dolayısıyla haritaya bağlı değildir. Burada $H_L = \sum_i p_i v^i - L$ diye yazılan enerji fonksiyonuyla (@def:lagm-energy-function) bu sayı $L + H_L$'dir. Doğal bir sistem için $\lvert v \rvert_g^2$'dir, yani kinetik enerjinin iki katıdır.
@@ -47,6 +50,9 @@ Fermat ilkesi, ışığın en kısa süreli yolu izlediğini söyler. Bu ilke k�
 ::: proposition prop:varp-snell (Kırılma yasası)
 $a, b, d > 0$ olmak üzere $A = (0, a)$ ve $B = (d, -b)$ olsun. $A$'dan bir $(x, 0)$ noktası üzerinden $B$'ye giden, iki doğru parçasından oluşan yollar arasında, süresi en kısa olan tek bir yol vardır. Bu yol için $0 < x < d$'dir ve düşeyle yaptığı $\alpha_1$, $\alpha_2$ açıları şunu sağlar:
 $$ \frac{\sin\alpha_1}{v_1} = \frac{\sin\alpha_2}{v_2} . $$ {#eq:varp-snell}
+:::
+
+::: lean prop:varp-snell
 :::
 
 İspat @exr:varp-snell alıştırmasıdır. $a = b = 1$, $d = 2$, $v_1 = 1$ ve $v_2 = 0.75$ için ışık $x = 1.270505$'te karşıya geçer (@fig:varp-refraction). Sinüsler $0.785794$ ve $0.589345$, oranları $4/3$'tür. Süre $3.267251$'dir, düz çizgi üzerinde ise $3.299832$'dir.

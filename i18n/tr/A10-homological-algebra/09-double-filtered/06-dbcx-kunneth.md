@@ -1,7 +1,7 @@
 ---
 title: "Künneth spektral dizisi"
 source: content/A10-homological-algebra/09-double-filtered/06-dbcx-kunneth.md
-source_hash: "5623a074"
+source_hash: "b2e044b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $C$ düz sağ $R$-modüllerinden bir kompleks ve $N$ bir sol $R$-modülü olsun. $H_n(C)$ grupları $H_n(C \otimes_R N)$'yi belirlemez, ama bir ikinci sayfayı belirler.
 
-::: theorem thm:dbcx-kunneth (Künneth spektral dizisi)
+::: theorem thm:dbcx-kunneth (Künneth spektral dizisi) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $C$, her $q < q_0$ için $C_q = 0$ olan, düz sağ $R$-modüllerinden bir kompleks olsun ve $N$ bir sol $R$-modülü olsun. Şu spektral dizi vardır:
 $$ E^2_{p,q} = \operatorname{Tor}_p^R(H_q(C), N) \Rightarrow H_{p+q}(C \otimes_R N) , $$ {#eq:dbcx-kunneth}
 buna **Künneth spektral dizisi** (Künneth spectral sequence) denir.

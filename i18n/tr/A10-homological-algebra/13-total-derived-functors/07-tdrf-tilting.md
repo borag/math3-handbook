@@ -1,7 +1,7 @@
 ---
 title: "Eğme ve türetilmiş denklikler"
 source: content/A10-homological-algebra/13-total-derived-functors/07-tdrf-tilting.md
-source_hash: "544395c0"
+source_hash: "4870c568"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 İki halkanın modül kategorileri ancak ve ancak halkalardan birinin, endomorfizma halkası öteki halka olan sonlu üreteçli projektif bir üreteci varsa denktir (@thm:mrt-morita). Türetilmiş kategoriler için üretecin yerine daha zayıf bir şey koyabiliriz. $T$'nin kopyalarının sonlu direkt toplamlarının direkt toplam terimleri için $\operatorname{add} T$ yazın.
 
-::: definition def:tdrf-tilting (Eğme modülü)
+::: definition def:tdrf-tilting (Eğme modülü) {lean="none: Mathlib has no tilting modules and tilting complexes"}
 Şu koşulları sağlayan bir $T$ sol $R$-modülüne **eğme modülü** (tilting module) denir:
 
 1. $T$'nin sonlu üreteçli projektif modüllerle sonlu bir çözülümü vardır;
@@ -21,7 +21,7 @@ reviewed_by: ""
 $S = \operatorname{End}_R(T)^{\mathrm{op}}$ olsun. O zaman $T$, $x \cdot s = s(x)$ ile bir $(R, S)$-çift modüldür. @thm:tdrf-adjunction gereğince şu funktör
 $$ \Psi = T \otimes^{\mathbf{L}}_S -\colon \mathsf{D}(S) \to \mathsf{D}(R) \quad \text{şunun sol eşleniğidir:} \quad \Phi = \mathbf{R}\operatorname{Hom}_R(T, -) . $$ {#eq:tdrf-tilting-pair}
 
-::: theorem thm:tdrf-tilting (Eğme modülleri denklik verir)
+::: theorem thm:tdrf-tilting (Eğme modülleri denklik verir) {lean="none: the statement uses tilting modules and tilting complexes, which Mathlib does not have"}
 $T$, $R$ üzerinde bir eğme modülü, $S = \operatorname{End}_R(T)^{\mathrm{op}}$ olsun. O zaman $\Phi\colon \mathsf{D}(R) \to \mathsf{D}(S)$ ve $\Psi$, üçgenlenmiş kategorilerin birbirinin tersi olan denklikleridir. $\Phi$, $T$'yi $S$'ye gönderir.
 :::
 
@@ -111,13 +111,13 @@ Girdi: kapalı yolu olmayan, sıfır bağıntıları olan sonlu bir sadak ve son
 
 Bir halkanın türetilmiş kategorisi, eğme modülü olmadan da $R$'ninkiyle aynı olabilir. O zaman $T$ modülünün yerini kompleksler alır.
 
-::: definition def:tdrf-equivalence (Türetilmiş denklik ve eğme kompleksi)
+::: definition def:tdrf-equivalence (Türetilmiş denklik ve eğme kompleksi) {lean="none: Mathlib has no tilting modules and tilting complexes"}
 $R$ ve $S$ halkaları arasında bir **türetilmiş denklik** (derived equivalence), üçgenlenmiş kategorilerin bir $\mathsf{D}(R) \to \mathsf{D}(S)$ denkliğidir. $R$ üzerinde bir **eğme kompleksi** (tilting complex), iki özelliği olan mükemmel bir $T$ kompleksidir. Birincisi, bütün $n \neq 0$ için $\operatorname{Hom}_{\mathsf{D}(R)}(T, T[n]) = 0$'dır. İkincisi, $R$, $\mathsf{D}(R)$'nin $T$'yi içeren ve direkt toplam terimleri altında kapalı olan en küçük üçgenlenmiş alt kategorisine aittir.
 :::
 
 Bir eğme modülü bir eğme kompleksidir. Bir $\mathsf{D}(S) \to \mathsf{D}(R)$ denkliği $S$'yi bir eğme kompleksine gönderir, çünkü mükemmel kompleksler kompakt nesnelerdir (@thm:dcat-perfect). Rickard karşıtını ispatladı.
 
-::: theorem thm:tdrf-rickard (Rickard)
+::: theorem thm:tdrf-rickard (Rickard) {lean="none: the statement uses tilting modules and tilting complexes, which Mathlib does not have"}
 $R$ ve $S$ halkaları için şunlar denktir.
 
 1. Bir $\mathsf{D}(R) \to \mathsf{D}(S)$ türetilmiş denkliği vardır.

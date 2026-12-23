@@ -1,7 +1,7 @@
 ---
 title: "Wiener serisi"
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "e1785d62"
+source_hash: "991ffda7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ st + 2 \sum_{k=1}^\infty \frac{\sin(k \pi s) \sin(k \pi t)}{k^2 \pi^2} = \min
 $s$'yi sabitleyin ve $g(t) = \min(s, t) - st$ olsun. $g$ süreklidir, $g(0) = g(1) = 0$'dır ve eğimi $[0, s]$ üzerinde $1 - s$, $[s, 1]$ üzerinde $-s$'dir. İki parçada da kısmi integrasyon yapın. $g$'den gelen $s$'deki terimler birbirini götürür ve
 $$ \int_0^1 g(t) \sin(k \pi t) \, dt = \frac{1}{k \pi} \int_0^1 g'(t) \cos(k \pi t) \, dt = \frac{(1 - s) \sin(k \pi s) + s \sin(k \pi s)}{k^2 \pi^2} = \frac{\sin(k \pi s)}{k^2 \pi^2} . $$
 $h(t) = 2 \sum_k \sin(k \pi s) \sin(k \pi t) / (k \pi)^2$ serisi M-testi gereğince düzgün yakınsar, dolayısıyla $h$ süreklidir ve $h(0) = h(1) = 0$'dır. Seriyi terim terim integralleyebiliriz. $\int_0^1 \sin(j \pi t) \sin(k \pi t) \, dt$, $j = k$ için $\frac12$ ve öteki durumlarda $0$ olduğundan, $h$'nin sinüslere karşı integralleri $g$'ninkilerle aynıdır. @lem:bmc-sine-complete gereğince $g = h$'dir.
+:::
+
+::: lean lem:bmc-sine-covariance
 :::
 
 ::: proof (@thm:bmc-wiener-series teoreminin ispatı)
@@ -84,6 +87,9 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (Hâlâ eksik olan varyans)

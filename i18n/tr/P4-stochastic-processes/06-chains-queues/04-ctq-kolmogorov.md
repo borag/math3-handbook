@@ -1,7 +1,7 @@
 ---
 title: "İleri ve geri denklemler"
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "46546ba4"
+source_hash: "61d1ff5c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq
 $K(x, x) = 1 - q(x)/\theta$ ve $K(x, y) = q(x, y)/\theta$ elemanları negatif değildir ve $K$'nin satırlarının toplamı $1$'dir. $u_t$, @eq:ctq-uniformization eşitliğinin sağ tarafı olsun. Bu, satır toplamları $1$ ve $u_0 = I$ olmak üzere, negatif değildir. $K^n$'nin elemanları en çok $1$'dir, dolayısıyla kuvvet serisinin terim terim türevini alabiliriz:
 $$ \frac{d}{dt} u_t = -\theta u_t + \theta \sum_{n=1}^{\infty} e^{-\theta t} \frac{(\theta t)^{n-1}}{(n-1)!} K^n = \theta (K - I) u_t = Q u_t . $$
 @prop:ctq-nonexplosion gereğince sınırlı hızlar patlamayı dışlar. Dolayısıyla @prop:ctq-uniqueness gereğince $u_t = P_t$'dir.
+:::
+
+::: lean prop:ctq-uniformization
 :::
 
 Matrisi $K$ olan ayrık zamanlı zincire **tekdüzeleştirilmiş zincir** (uniformized chain) denir. $N$, hızı $\theta$ olan bağımsız bir Poisson süreci ise, bu zincirin $N_t$ adımdan sonraki dağılımı $X_t$'nin dağılımıdır. Formül hesap için de iyidir: terimler negatif değildir, dolayısıyla hiçbir şey birbirini götürmez. Toplamı $n$ terimden sonra kesersek, her satırdaki hata en çok, saatin $n$ ya da daha çok kez çalma olasılığıdır.

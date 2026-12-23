@@ -1,7 +1,7 @@
 ---
 title: "Gürültüde bilinen bir biçimi bulmak"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "ad93f298"
+source_hash: "15fb7a5d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir radar kısa bir sinyal gönderir ve onun, zayıf ve gürültüyle örtülü 
 $x, y \in \ell^2$ olsun. $x$ ve $y$'nin **çapraz korelasyon**u (cross-correlation) şu sinyaldir:
 $$ r_{xy}[k] = \sum_{n \in \mathbb{Z}} x[n+k]\, \overline{y[n]} . $$ {#eq:ltis-correlation}
 $x$'in **otokorelasyon**u (autocorrelation) $r_x = r_{xx}$'tir.
+:::
+
+::: lean def:ltis-correlation
 :::
 
 Toplam, Cauchy-Schwarz eşitsizliği gereğince mutlak yakınsar ve $\lvert r_{xy}[k] \rvert \le \lVert x \rVert_2 \lVert y \rVert_2$ olur. İç çarpım cinsinden $r_{xy}[k] = \langle S^k y, x \rangle$'tir: $y$'yi $k$ adım kaydırın ve $x$ ile karşılaştırın.
@@ -30,6 +33,9 @@ $x \in \ell^2$ olsun.
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. $x \ne 0$ ise eşitsizlik her $k \ne 0$ için kesindir.
 :::
 
+::: lean prop:ltis-autocorrelation
+:::
+
 @exr:ltis-autocorrelation ispatı ister. Doğru üzerindeki ifade @prop:plch-autocorrelation önermesidir. (c) gereğince bir sinyal kendisiyle en iyi $0$ kaydırmasında uyuşur. Ne kadar daha iyi uyuştuğu sinyale bağlıdır.
 
 ## Beyaz gürültü
@@ -37,6 +43,9 @@ $x \in \ell^2$ olsun.
 ::: definition def:ltis-white-noise (Beyaz gürültü)
 Gerçek ya da karmaşık rastgele değişkenlerin bir $(w[n])_{n \in \mathbb{Z}}$ ailesine, $\mathbb{E}\, \lvert w[n] \rvert^2 = \sigma^2$, $\mathbb{E}\, w[n] = 0$ ve aşağıdaki eşitlik sağlanıyorsa, varyansı $\sigma^2 > 0$ olan **beyaz gürültü** (white noise) denir:
 $$ \mathbb{E}\big[ w[n]\, \overline{w[k]} \big] = 0 \quad \text{şunlar için: } n \ne k . $$ {#eq:ltis-white}
+:::
+
+::: lean def:ltis-white-noise
 :::
 
 Gerçek değişkenler için @eq:ltis-white, $w[n]$ ile $w[k]$'nin [[uncorrelated|korelasyonsuz]] olduğunu söyler (@def:covariance). Ortalaması $0$ ve varyansları aynı olan bağımsız değişkenler buna bir örnektir.

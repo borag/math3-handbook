@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/08-computably-enumerable/exercises.md
-source_hash: "0879ecef"
+source_hash: "7fedb55e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Thompson'ın derleyicisini modelleyin. $h$ tam ve hesaplanabilir olsun, yani dü
 
 ::: exercise exr:cenum-lean {level=2 lean=true}
 Lean ve Mathlib ile, `DecidablePred` örneği olan bir `p : ℕ → Prop` yüklemi için `REPred p` ve `REPred fun n => ¬p n` koşullarının yüklemin hesaplanabilir olduğunu gerektirdiğini ispatlayın. `ComputablePred.computable_iff_re_compl_re` kullanın ve bunun bu bölümün hangi teoremi olduğunu söyleyin.
+:::
+
+::: lean exr:cenum-lean
 :::

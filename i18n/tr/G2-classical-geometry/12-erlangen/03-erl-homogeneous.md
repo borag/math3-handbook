@@ -1,7 +1,7 @@
 ---
 title: Homojen uzaylar
 source: content/G2-classical-geometry/12-erlangen/03-erl-homogeneous.md
-source_hash: "0dbc12c2"
+source_hash: "5026214c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir Klein geometrisinde asıl nesne gruptur ve noktalar kümesi gruptan yeniden 
 
 ::: definition def:erl-homogeneous-space (Homojen uzay)
 $G$'nin geçişli bir etkisiyle donatılmış bir $X$ kümesine $G$'nin bir **homojen uzay**ı (homogeneous space) denir. $G$'nin bir $H$ alt grubu için grup, $H$'nin sol yan kümelerinin $G / H$ kümesi üzerinde $g \cdot (g' H) = (g g') H$ ile etki eder.
+:::
+
+::: lean def:erl-homogeneous-space
 :::
 
 Demek ki bir Klein geometrisi, şekillerine bir ad verilmiş bir homojen uzaydır.
@@ -26,6 +29,9 @@ $G$, $X$ üzerinde geçişli etki etsin, $x$, $X$ içinde olsun ve $H = G_x$ onu
 1. @thm:act-orbit-stabilizer gereğince $\varphi$ iyi tanımlıdır ve $x$'in yörüngesi üzerine birebir örtendir; etki geçişli olduğundan bu yörünge $X$'tir. Ayrıca $\varphi(g' g H) = (g' g) \cdot x = g' \cdot (g \cdot x)$ olur.
 2. Bir $k$ elemanı ancak ve ancak $g^{-1} k g$, $x$'i sabit tutuyorsa, yani $k$, $g H g^{-1}$ içindeyse $g \cdot x$'i sabit tutar.
 3. $g K$ yan kümesi $g \cdot K$'dir, bu yüzden $K$'nin yörüngesi $G / K$'nin tamamıdır. Ayrıca $g K = K$ ancak ve ancak $g$, $K$ içindeyse doğrudur.
+:::
+
+::: lean thm:erl-homogeneous
 :::
 
 Madde 2 gereğince bütün noktaların sabitleyenleri eşleniktir, bu yüzden tek bir $H$ alt grubu hepsini betimler. Bu cildin üç metrik düzlemi için $o$ taban noktası olarak $\mathbb{R}^2$'nin orijinini, $S^2$ ve $\mathbf{H}^2$ için de $e_3 = (0, 0, 1)$ noktasını alırız.

@@ -1,7 +1,7 @@
 ---
 title: "Runge-Lenz vektörü"
 source: content/C8-classical-mechanics/01-newton-two-body/07-nwtn-runge-lenz.md
-source_hash: "eff39c1a"
+source_hash: "97b56769"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \mathbf{A} = \mathbf{x}' \times \mathbf{M} - k \frac{\mathbf{x}}{\lvert \math
 Ona Laplace-Runge-Lenz vektörü, $k$'ye bölündüğünde de dış merkezlik vektörü denir.
 :::
 
+::: lean def:nwtn-runge-lenz
+:::
+
 ::: theorem thm:nwtn-runge-lenz (Runge-Lenz vektörü sabittir)
 Kepler probleminin her hareketi boyunca:
 
@@ -25,6 +28,9 @@ Kepler probleminin her hareketi boyunca:
 
 ::: proof
 Madde 1 @exr:nwtn-runge-lenz alıştırmasıdır. Madde 2 için, @prop:cross-orthogonal gereğince $(\mathbf{x}' \times \mathbf{M}) \cdot \mathbf{M} = 0$ ve aynı nedenle $\mathbf{x} \cdot \mathbf{M} = m\,\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$'dır.
+:::
+
+::: lean thm:nwtn-runge-lenz
 :::
 
 ::: corollary cor:nwtn-orbit-from-a (Runge-Lenz vektöründen yörünge)
@@ -41,6 +47,9 @@ $M > 0$ olsun, $p$ ve $e$ de @eq:nwtn-p-e içindeki gibi olsun. O zaman:
 2 ve 3. $\mathbf{A} = \mathbf{0}$ ise 1. madde $r = p$ çemberini verir ve @thm:nwtn-kepler-orbit gereğince $e = 0$'dır. $\mathbf{A} \ne \mathbf{0}$ ise $\theta$, yörünge düzleminde $\mathbf{A}$'dan $\mathbf{x}$'e olan açı olsun. Madde 1, $\lvert\mathbf{A}\rvert r\cos\theta = M^2/m - kr$ der, dolayısıyla
 $$ r = \frac{p}{1 + (\lvert\mathbf{A}\rvert/k)\cos\theta} . $$
 @thm:nwtn-kepler-orbit gereğince $r = p/(1 + e\cos(\theta - \theta_0))$ da geçerlidir. Demek ki bir açı aralığında $e\cos(\theta - \theta_0) = (\lvert\mathbf{A}\rvert/k)\cos\theta$'dır. Derecesi 1 olan ve bir aralıkta uyuşan iki trigonometrik polinom her yerde uyuşur, dolayısıyla $e = \lvert\mathbf{A}\rvert/k$'dir ve $e > 0$ olduğundan $\theta_0 = 0$'dır. O zaman $r$, $\theta = 0$'da, yani $\mathbf{A}$ yönünde en küçüktür.
+:::
+
+::: lean cor:nwtn-orbit-from-a
 :::
 
 Demek ki @eq:nwtn-p-e gereğince $\lvert\mathbf{A}\rvert^2 = k^2 + 2EM^2/m$'dir ve $E$, $\mathbf{M}$, $\mathbf{A}$ yedi sabiti bağımsız değildir.

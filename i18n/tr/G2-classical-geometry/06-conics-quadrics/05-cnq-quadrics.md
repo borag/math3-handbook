@@ -1,7 +1,7 @@
 ---
 title: Uzayda kuadrikler
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "800865e5"
+source_hash: "fad9ef13"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c $$
 Burada $A \ne 0$ simetrik bir $3 \times 3$ matris, $b \in \mathbb{R}^3$ bir vektör ve $c$ bir sayıdır. Kuadriğin matrisi şu simetrik $4 \times 4$ matristir:
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} , $$
 ve $\hat x = (x_1, x_2, x_3, 1)$ için $q(x) = \hat x^{\mathsf T} \hat A \hat x$ eşitliği geçerlidir. $q$'nun sıfırlarının kümesi $Z(q)$, kuadriğin noktalarının kümesidir.
+:::
+
+::: lean def:cnq-quadric
 :::
 
 Uzayın $x = M x' + t$ afin dönüşümü, matrisleri $\hat M^{\mathsf T} \hat A \hat M$ ve $M^{\mathsf T} A M$ olarak değiştirir. Hesap @eq:cnq-change için yapılanla aynıdır. Bu yüzden Sylvester'in eylemsizlik yasası düzlemdekiyle aynı değişmezi verir. $q$'nun işaretini @sec:cnq-affine içindeki kurala göre seçeriz ve iki imzaya $q$'nun imza çifti deriz.
@@ -68,6 +71,9 @@ Bir silindir ve bir koni doğruların birleşimidir. @fig:cnq-quadrics içindeki
 
 ::: definition def:cnq-ruling (Doğrular ailesi)
 $\mathbb{R}^3$ içindeki bir $S$ yüzeyinde, $S$'nin her noktası ailenin tek bir doğrusu üzerinde olacak biçimde $S$ içindeki doğrulardan oluşan bir aileye $S$'nin bir **doğrular ailesi** (ruling) denir.
+:::
+
+::: lean def:cnq-ruling
 :::
 
 ::: theorem thm:cnq-rulings (İki doğrular ailesi) {lean="none: this library has not stated it yet"}

@@ -1,7 +1,7 @@
 ---
 title: "Little yasası ve M/G/1 kuyruğu"
 source: content/P4-stochastic-processes/07-renewal-theory/07-renw-queues.md
-source_hash: "d45536f1"
+source_hash: "dae51883"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ func MG1(rng *rand.Rand, lambda float64, service Law, n int) (L, W float64) {
     return area / arrival, W / float64(n)
 }
 ```
+:::
+
+::: lean alg:renw-mg1
 :::
 
 Ortalaması 1 olan hizmetler ve $\lambda = 0.8$ varış hızı için, 4 tohumuyla, bir milyon müşterili bir çalıştırma şunu verir:

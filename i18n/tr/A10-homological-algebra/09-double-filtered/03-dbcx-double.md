@@ -1,7 +1,7 @@
 ---
 title: "Bir çift kompleks"
 source: content/A10-homological-algebra/09-double-filtered/03-dbcx-double.md
-source_hash: "27116518"
+source_hash: "922f6dc4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tek bir toplam kompleksin iki filtrasyonu. Solda ${}^{I}F^2$ alt kompleksi $p \g
 
 $q$ satırının $(p, q)$ konumundaki kohomolojisi için $H_I^{p,q}(C)$, $p$ sütununun bu konumdaki kohomolojisi için $H_{II}^{p,q}(C)$ yazın. Kareler değişmeli olduğundan $d_I$ morfizması $H_{II}(C)$ üzerinde, $d_{II}$ ise $H_I(C)$ üzerinde etki eder.
 
-::: theorem thm:dbcx-double (Bir çift kompleksin iki spektral dizisi)
+::: theorem thm:dbcx-double (Bir çift kompleksin iki spektral dizisi) {lean="none: Mathlib has no the two spectral sequences of a double complex"}
 $C$ bir çift kompleks olsun. @eq:dbcx-two-filtrations filtrasyonları iki spektral dizi verir; bunlar **çift kompleksin spektral dizileri**dir (spectral sequences of a double complex) ve
 $$ {}^{I}E_1^{p,q} = H_{II}^{p,q}(C), \qquad {}^{I}E_2^{p,q} = H^p\big(H_{II}^{\bullet,q}(C), d_I\big) , $$ {#eq:dbcx-first}
 $$ {}^{II}E_1^{p,q} = H_I^{q,p}(C), \qquad {}^{II}E_2^{p,q} = H^p\big(H_I^{q,\bullet}(C), d_{II}\big) . $$ {#eq:dbcx-second}
@@ -42,7 +42,7 @@ Birçok çift kompleks, $C^{-p,-q} = C_{p,q}$ ile zincir komplekslerinden gelir.
 
 ## Merdiven
 
-::: proposition prop:dbcx-staircase (Bir merdivenle diferansiyeller)
+::: proposition prop:dbcx-staircase (Bir merdivenle diferansiyeller) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $x_0 \in C^{p,q}$, $d_{II}x_0 = 0$ olacak biçimde olsun ve $r \geq 1$ olsun. $x_0$'ın ${}^{I}E_1^{p,q}$'daki sınıfı ancak ve ancak $1 \leq i \leq r - 1$ için aşağıdaki eşitlikleri sağlayan $x_i \in C^{p+i,\,q-i}$ elemanları varsa $r$. sayfaya kadar yaşar:
 $$ d_Ix_{i-1} = (-1)^{p+i-1}\,d_{II}x_i \qquad (1 \leq i \leq r - 1) . $$ {#eq:dbcx-staircase}
 O zaman $d_r[x_0] = [d_Ix_{r-1}]$'dir. Özel olarak $d_Ix_0 = d_{II}y$ ise $d_2[x_0] = (-1)^p[d_Iy]$'dir.
@@ -72,7 +72,7 @@ $r = 2$ için $x_1 = (-1)^py$ alın.
 
 Bir cisim üzerinde bütün sayfaların boyutları ranklardan gelir. Sonlu boyutlu, filtrelenmiş bir $C$ kompleksi için $\rho_n(p, q)$, $d$'nin indüklediği $F^pC^n \to C^{n+1}/F^qC^{n+1}$ dönüşümünün rankı olsun. O zaman $\dim Z_r^{p,n-p} = \dim F^pC^n - \rho_n(p, p + r)$'dir.
 
-::: proposition prop:dbcx-ranks (Ranklardan sayfalar)
+::: proposition prop:dbcx-ranks (Ranklardan sayfalar) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $z_r^p(n) = \dim Z_r^{p,\,n-p}$ yazın. $r \geq 1$ ve $n = p + q$ için
 $$ \dim E_r^{p,q} = z_r^p(n) - z_{r-1}^{p+1}(n) - z_{r-1}^{p-r+1}(n - 1) + z_r^{p-r+1}(n - 1) . $$ {#eq:dbcx-ranks}
 :::

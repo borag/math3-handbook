@@ -1,7 +1,7 @@
 ---
 title: "Diferent"
 source: content/T2-algebraic-number-theory/04-ramification/06-ramk-different.md
-source_hash: "4803d2f9"
+source_hash: "560899d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,14 @@ $\mathcal{O}_L^{\vee}$ kümesi, $\mathcal{O}_L$'nin $\mathcal{O}_L$'yi içeren b
 Tanım, bu kümenin toplama altında ve $\mathcal{O}_L$'nin elemanlarıyla çarpma altında kapalı olduğunu gösterir. Bir ortak paydaya ihtiyacımız vardır. $w_1, \dots, w_r$, $L$'nin $K$ üzerinde, bütün $w_i$'leri $\mathcal{O}_L$'de olan bir tabanı ve $D = \det(\operatorname{Tr}_{L/K}(w_iw_j))$ olsun. O zaman $D \in \mathcal{O}_K$ ve A7, @lem:intx-trace-form gereğince $D \neq 0$ olur. $x_j \in K$ ile $x = \sum_j x_jw_j$ dualde olsun. $\operatorname{Tr}_{L/K}(xw_i) = \sum_j x_j\operatorname{Tr}_{L/K}(w_jw_i)$ sayıları $\mathcal{O}_K$'dedir. Cramer kuralı gereğince bütün $j$'ler için $Dx_j \in \mathcal{O}_K$ olur. Demek ki $Dx \in \mathcal{O}_L$ ve $D\mathcal{O}_L^{\vee} \subseteq \mathcal{O}_L$ olur.
 :::
 
+::: lean lem:ramk-dual
+:::
+
 ::: definition def:ramk-different (Diferent)
 $L$'nin $K$ üzerindeki *diferent*i, $\mathcal{O}_L$'nin $\mathfrak{D}_{L/K} = (\mathcal{O}_L^{\vee})^{-1}$ idealidir. $K = \mathbb{Q}$ için bu, $L$ **sayı cisminin diferenti**dir (different of a number field) ve $\mathfrak{D}_L$ yazıyoruz.
+:::
+
+::: lean def:ramk-different
 :::
 
 $\mathcal{O}_L$'nin içindedir, çünkü dual $\mathcal{O}_L$'yi içerir. Adı, köklerin farklarından gelir. $\mathcal{O}_K = \mathbb{Z}[a]$ ise diferenti $f'(a) = \prod_{j > 1}(a - a_j)$, yani $a = a_1$ ile eşleniklerinin farklarının çarpımı üretir.
@@ -38,6 +44,9 @@ $$ \operatorname{Tr}\Bigl(\frac{a^k}{f'(a)}\Bigr) = \sum_{i=1}^{n} \frac{a_i^k}{
 elde ederiz, $k \geq n$ için ise tam sayılar elde ederiz. $0 \leq j < n$ için $v_j = a^j/f'(a)$ olsun. $v_j$'ler $f'(a)^{-1}\mathcal{O}_K$ grubunu gerer ve dualdedirler. Elemanları $\operatorname{Tr}(a^iv_j)$ olan matriste ikinci köşegenin yukarısında yalnızca $0$, köşegenin kendisinde yalnızca $1$ vardır, dolayısıyla determinantı $\pm 1$'dir. $x_j \in \mathbb{Q}$ ile $x = \sum_j x_jv_j$ dualde olsun. $n$ tane $\operatorname{Tr}(a^ix)$ sayısı tam sayıdır ve matrisin tersinin elemanları tam sayıdır. Demek ki $x_j$'ler tam sayıdır. O hâlde dual $f'(a)^{-1}\mathcal{O}_K$'dir.
 :::
 
+::: lean prop:ramk-different-derivative
+:::
+
 ## Diferentin normu
 
 ::: theorem thm:ramk-different-norm (Diferentin normu)
@@ -50,6 +59,9 @@ $$ \omega_i = \sum_{j=1}^{n} \operatorname{Tr}(\omega_i\omega_j)\,\omega_j^\vee 
 Demek ki izler matrisi, $\mathcal{O}_K$'nin bir tabanını $\mathcal{O}_K^\vee$'nin bir tabanıyla ifade eder ve $[\mathcal{O}_K^\vee : \mathcal{O}_K]$ indeksi, onun $d_K$ determinantının mutlak değeridir.
 
 İndeks aynı zamanda bir normdur. $m\mathcal{O}_K^\vee \subseteq \mathcal{O}_K$ olan pozitif bir $m$ tam sayısı seçin. $m$ ile çarpma, $[\mathcal{O}_K^\vee : \mathcal{O}_K]$'nin, $m\mathcal{O}_K$'nin $m\mathcal{O}_K^\vee$ içindeki indeksi olduğunu gösterir. Bu, $\operatorname{N}(m\mathcal{O}_K)/\operatorname{N}(m\mathcal{O}_K^\vee)$'dir. $m\mathcal{O}_K = m\mathcal{O}_K^\vee \cdot \mathfrak{D}_K$ olduğundan ve norm çarpımsal olduğundan bu oran $\operatorname{N}\mathfrak{D}_K$'dir.
+:::
+
+::: lean thm:ramk-different-norm
 :::
 
 ::: example ex:ramk-different (İki cismin diferenti)
@@ -84,6 +96,9 @@ $$ \operatorname{Tr}_{L/K}(x) \bmod \mathfrak{p} = e \cdot \operatorname{Tr}_{\e
 $\mathfrak{q}$ ile $\mathfrak{P}$ aralarında asal olduğundan $\bar x$, $\ell$'deki her değeri alır. $k$ sonlu cisminin $\ell$ genişlemesi ayrılabilirdir, dolayısıyla $\operatorname{Tr}_{\ell/k}$ sıfır dönüşümü değildir. Demek ki $\operatorname{Tr}_{L/K}(\mathfrak{q}) \subseteq \mathfrak{p}$ ancak ve ancak $k$'de $e = 0$ ise geçerlidir. @eq:ramk-trace-criterion gereğince $\mathfrak{P}^e$, ancak ve ancak $k$'nin karakteristiği $e$'yi bölerse $\mathfrak{D}_{L/K}$'yi böler.
 :::
 
+::: lean thm:ramk-different-exponent
+:::
+
 $e = 1$ için teorem, $\mathfrak{P}$'nin $\mathfrak{D}_{L/K}$'yi bölmediğini söyler. $e \geq 2$ için böler. Demek ki *$\mathfrak{D}_{L/K}$'nin asal çarpanları, $e(\mathfrak{P}/\mathfrak{p}) \geq 2$ olan $\mathfrak{P}$ asallarıdır* ve $K$'nin yalnızca sonlu sayıda asalı $L$'de dallanır. $K = \mathbb{Q}$ için norm, @thm:ramk-discriminant teoremini yeniden, üstelik daha fazlasıyla verir: $p$, $e_i$'lerin hiçbirini bölmüyorsa $p$'nin $d_K$'deki üssü $\sum (e_i - 1)f_i$'dir. Dedekind'in cisminde $p = 503$ için bu $1$'dir. $e$'nin karakteristikle aralarında asal olduğu dallanmaya uysal, değilse vahşi denir. $2$ asalı $\mathbb{Q}(\sqrt{-5})$'te vahşi, $\mathbb{Q}(\sqrt[3]{2})$'de uysaldır.
 
 ## Kuleler
@@ -92,6 +107,9 @@ $e = 1$ için teorem, $\mathfrak{P}$'nin $\mathfrak{D}_{L/K}$'yi bölmediğini s
 $F \subseteq K \subseteq L$ sayı cisimleri olsun. O zaman şunlar geçerlidir:
 $$ \mathfrak{D}_{L/F} = \mathfrak{D}_{L/K} \cdot \mathfrak{D}_{K/F}\mathcal{O}_L , \qquad \lvert d_L \rvert = \lvert d_K \rvert^{[L : K]} \cdot \operatorname{N}\mathfrak{D}_{L/K} . $$ {#eq:ramk-tower}
 Demek ki $d_K^{[L : K]}$, $d_L$'yi böler.
+:::
+
+::: lean cor:ramk-tower
 :::
 
 İspat @exr:ramk-tower alıştırmasıdır. Bu, Bölüm 2'nin @ex:nrmd-i-sqrt5 örneğinden sonra duyurduğu formüldür. $L = \mathbb{Q}(i, \sqrt5)$ için $d_L = 400$'dür ve üç kuadratik alt cisim şunu verir:

@@ -1,7 +1,7 @@
 ---
 title: "Lévy'nin süreklilik modülü"
 source: content/P4-stochastic-processes/11-brownian-paths/03-bpth-modulus.md
-source_hash: "2f5f2532"
+source_hash: "e994e633"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \frac{x}{1 + x^2} \, \varphi(x) \le \mathbb{P}(Z \ge x) \le \frac{\varphi(x)}
 Üst sınır @prop:brown-gaussian-tail önermesidir. $\varphi(u)/u$'nun türevi $-\varphi(u) (1 + u^{-2})$'dir, dolayısıyla
 $$ \frac{\varphi(x)}{x} = \int_x^\infty \varphi(u) \Big(1 + \frac{1}{u^2}\Big) \, du \le \Big(1 + \frac{1}{x^2}\Big) \, \mathbb{P}(Z \ge x) , $$
 ve bu, alt sınırdır. $x \ge 1$ için $1 + x^2 \le 2x^2$ ve $2 / \sqrt{2\pi} < 1$ kullanın.
+:::
+
+::: lean lem:bpth-tails
 :::
 
 @sec:bpth-opening içindeki birinci sorunun cevabı **Lévy'nin süreklilik modülü teoremi**dir (Lévy's modulus of continuity theorem).

@@ -1,7 +1,7 @@
 ---
 title: "Yörünge üzerinde zaman"
 source: content/C8-classical-mechanics/01-newton-two-body/08-nwtn-kepler-equation.md
-source_hash: "187c366a"
+source_hash: "0e40e0be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ (1 - e\cos u) \, u' = \sqrt{\frac{k}{ma^3}} = n . $$
 $u(t_0) = 0$ ile $t_0$'dan $t$'ye integral alın. Bu, @eq:nwtn-kepler-equation eşitliğini verir. $u$, $2\pi$ kadar büyüdüğünde nokta elipsi bir kez dolanır ve $t$, $2\pi/n$ kadar büyür.
 :::
 
+::: lean prop:nwtn-kepler-equation
+:::
+
 $T = 2\pi/n = 2\pi\sqrt{ma^3/k}$ formülü, Kepler'in üçüncü yasasının, yani @prop:nwtn-third-law önermesinin ikinci bir ispatıdır. $n$ sayısı ortalama harekettir. Ortalama anomali olan $\ell = n(t - t_0)$ açısı zamanla düzgün büyür. $u - e\sin u = \ell$ denklemine **Kepler denklemi** (Kepler's equation) denir; zamanı eksantrik anomaliye çevirir ve $u$, $(a(\cos u - e), b\sin u)$ noktasını verir.
 
 ## Her an için bir çözüm
@@ -40,6 +43,9 @@ $0 \le e < 1$ olsun. Her $\ell \in \mathbb{R}$ için $u - e\sin u = \ell$ denkle
 
 ::: proof
 $g(u) = u - e\sin u$ olsun. O zaman $g'(u) = 1 - e\cos u \ge 1 - e > 0$'dır, dolayısıyla $g$ kesin artandır ve $g(u) = \ell$ olan en çok bir noktası vardır. Ayrıca $g(u) \ge u - e$ ve $g(u) \le u + e$'dir, dolayısıyla $u \to \pm\infty$ iken $g(u) \to \pm\infty$'dur ve ara değer teoremi gereğince $g$, $\ell$ değerini alır. $0 \le \ell \le \pi$ ise $g(0) = 0 \le \ell$ ve $g(\pi) = \pi \ge \ell$'dir, dolayısıyla çözüm $[0, \pi]$'dedir. Son olarak $g(-u) = -g(u)$ ve $g(u + 2\pi) = g(u) + 2\pi$'dir; teklik son iki iddiayı verir.
+:::
+
+::: lean prop:nwtn-kepler-unique
 :::
 
 ## Newton yöntemi

@@ -1,7 +1,7 @@
 ---
 title: Wedderburn'ün küçük teoremi
 source: content/A6-modules/13-central-simple-algebras/06-csa-little-wedderburn.md
-source_hash: "0ccd289a"
+source_hash: "962c33dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $\mathbb{F}_q$ üzerindeki merkezî bir bölme cebiri sonlu bir bölme halkasıd
 $$ \operatorname{Br}(\mathbb{F}_q) = 0 , $$
 ve $\mathbb{F}_q$ üzerindeki her merkezî basit cebir bir $M_n(\mathbb{F}_q)$ matris halkasıdır. $q = p$ tek sayı ise her $(a, b)_{\mathbb{F}_p}$ cebiri $M_2(\mathbb{F}_p)$'dir. $x + yi + j$ elemanının normu, @eq:csa-norm eşitliğinden $x^2 - ay^2 - b$ olur. $x \in \mathbb{F}_p$ için $x^2$ kareleri $(p + 1)/2$ değer alır, $b + ay^2$ elemanları da öyle. $(p + 1)/2 + (p + 1)/2 > p$ olduğundan iki küme kesişir ve normun bir sıfırı vardır. Sonraki algoritma bunu matrislere çevirir.
 
-::: algorithm alg:csa-split (Bir asal cisim üzerinde kuaterniyon cebirini parçalamak)
+::: algorithm alg:csa-split (Bir asal cisim üzerinde kuaterniyon cebirini parçalamak) {lean="none: the method needs a solution of a quadratic equation over a prime field and explicit matrices with the quaternion relations, a long computation that is not in Lean yet"}
 Girdi: tek sayı olan bir $p$ asalı ve $a, b \neq 0$ olan $a, b \in \mathbb{F}_p$. Çıktı: $x^2 - ay^2 = b$ sağlayan $x, y \in \mathbb{F}_p$ ve $i \mapsto I$, $j \mapsto J$ olacak biçimde bir $(a, b)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ izomorfizması veren $I, J \in M_2(\mathbb{F}_p)$ matrisleri.
 
 1. $x = 0, 1, \dots, p - 1$ ve $y = 0, 1, \dots, p - 1$ için: $x^2 - ay^2 = b$ sağlayan ilk ikilide durun

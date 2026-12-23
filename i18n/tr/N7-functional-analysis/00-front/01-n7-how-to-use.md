@@ -1,7 +1,7 @@
 ---
 title: Bu kitap nasıl kullanılır
 source: content/N7-functional-analysis/00-front/01-n7-how-to-use.md
-source_hash: "0b830ba0"
+source_hash: "64c62206"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, N6 Ölçü ve A2 İleri Doğrusal Cebir kitaplarını bitirmiş üçüncü sınıf üniversite öğrencileri içindir. Kendi kendine öğrenen yetişkinler için de yazılmıştır. N6'dan sonra gelen, üçüncü yılın ikinci analiz kitabıdır. N8 Fourier Analizi, N15 Çok Değişkenli Karmaşık Analiz, N16 Ergodik Teori ve N20 Geometrik Ölçü Teorisi bu kitaptan başlar. P6 Stokastik Kalkülüs, P8 Yüksek Boyutlu Olasılık, C17 Dışbükey Analiz, F22 İspat Madenciliği ve X6 Yoğunlaşmış Matematik de bu kitaptan başlar.
+Kitap, N6 Ölçü ve A2 İleri Doğrusal Cebir kitaplarını bitirmiş üçüncü sınıf üniversite öğrencileri içindir. Kendi kendine öğrenen yetişkinler için de yazılmıştır. N6'dan sonra gelen, üçüncü yılın ikinci analiz kitabıdır. N8 Fourier Analizi, N15 Çok Değişkenli Karmaşık Analiz ve N16 Ergodik Teori bu kitaptan başlar, N20 Geometrik Ölçü Teorisi ise bu kitabı kullanır. P6 Stokastik Kalkülüs, P8 Yüksek Boyutlu Olasılık, C17 Dışbükey Analiz, F22 İspat Madenciliği ve X6 Yoğunlaşmış Matematik de bu kitaptan başlar.
 
 N6'nın bu kitaba giden yolunda belirttiği gibi, N6'nın çekirdeğine ve Bölüm 7, 8, 9 ve 12'ye ihtiyacınız var. Bunlar Hölder eşitsizliğiyle $L^p$ uzaylarını, $L^2$'de izdüşüm teoremini, Radon-Nikodym teoremini ve $C(K)$ üzerindeki fonksiyonellerin ölçülerle Riesz temsilini verir. A2'nin analiz yoluna da, yani Bölüm 1-6, 8, 9 ve 13'e ihtiyacınız var. Bu bölümler dual uzayları ve ikinci duali, iç çarpımları ve eşlenik operatörleri, normal operatörler için spektral teoremi, matrislerin normlarını ve spektral yarıçapını verir.
 

@@ -1,7 +1,7 @@
 ---
 title: "Chevalley-Eilenberg kompleksi"
 source: content/A10-homological-algebra/07-lie-hochschild/03-lieh-complex.md
-source_hash: "cf7a7c90"
+source_hash: "98467883"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\mathfrak{g}$, boyutu sonlu bir $n$ sayısı olan bir Lie cebiri ve $M$ bir $\m
 $$ M^{\mathfrak{g}} = \{m \in M : xm = 0 \text{, şunların her biri için: } x \in \mathfrak{g}\} = \operatorname{Hom}_{U(\mathfrak{g})}(k, M) . $$ {#eq:lieh-invariants}
 $M \mapsto M^{\mathfrak{g}}$ funktörü soldan tamdır.
 
-::: definition def:lieh-cohomology (Lie cebiri kohomolojisi)
+::: definition def:lieh-cohomology (Lie cebiri kohomolojisi) {lean="none: Mathlib has the Chevalley Eilenberg cochains in low degrees, but not Lie algebra cohomology in all degrees as Ext"}
 $\mathfrak{g}$'nin $M$'de değerli **Lie cebiri kohomolojisi** (Lie algebra cohomology), $q \geq 0$ için $H^q(\mathfrak{g}, M) = \operatorname{Ext}^q_{U(\mathfrak{g})}(k, M)$'dir; bunlar değişmezlerin sağ türetilmiş funktörleridir.
 :::
 
@@ -24,7 +24,7 @@ $$ \begin{aligned} d(u \otimes x_1 \wedge \dots \wedge x_q) = {} & \sum_{i} (-1)
 Tabanı $x, y, z$ olan bir Lie cebirinin kompleksi. Her ok, dış çarpımdan tek bir çarpan çıkarır ve onu $U$'ya koyar. Kesikli ok, $[x, y] = z$ parantezinden gelen düzeltmedir. Öteki parantezler $0$'dır.
 :::
 
-::: lemma lem:lieh-homotopy (İki operatör)
+::: lemma lem:lieh-homotopy (İki operatör) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $y \in \mathfrak{g}$ için $e_y(u \otimes \omega) = u \otimes y \wedge \omega$ ve $L_y(u \otimes \omega) = uy \otimes \omega - u \otimes \operatorname{ad}_y\omega$ olsun; burada $\operatorname{ad}_y(x_1 \wedge \dots \wedge x_q) = \sum_j x_1 \wedge \dots \wedge [y, x_j] \wedge \dots \wedge x_q$'dur. O zaman şu eşitlikler sağlanır:
 $$ de_y + e_yd = L_y, \qquad dL_y = L_yd, \qquad d^2 = 0 . $$ {#eq:lieh-cartan}
 :::
@@ -41,7 +41,7 @@ $$ d^2e_y = d(L_y - e_yd) = L_yd - (L_y - e_yd)d = e_yd^2 , $$
 olur ve $V_0$ üzerinde $d^2 = 0$ olduğundan, aynı tümevarımla $d^2 = 0$ çıkar.
 :::
 
-::: theorem thm:lieh-resolution (Chevalley-Eilenberg çözülümü)
+::: theorem thm:lieh-resolution (Chevalley-Eilenberg çözülümü) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $0 \to V_n \xrightarrow{d} \cdots \xrightarrow{d} V_1 \xrightarrow{d} V_0 \xrightarrow{\varepsilon} k \to 0$ kompleksi tamdır. Demek ki $V$, $k$'nin rankı sonlu serbest $U(\mathfrak{g})$-modülleriyle bir çözülümüdür.
 :::
 
@@ -56,7 +56,7 @@ $$ \begin{aligned} (df)(x_1, \dots, x_{q+1}) = {} & \sum_{i} (-1)^{i+1} x_i f(\d
 Bu komplekse **Chevalley-Eilenberg kompleksi** (Chevalley-Eilenberg complex) $C^\bullet(\mathfrak{g}, M)$ denir ve kohomolojisi $H^\bullet(\mathfrak{g}, M)$'dir. Gruplarda olduğu gibi, işaretsiz kozincirler kullanırız. @eq:exto-epsilon içindeki $f \mapsto \varepsilon_qf$ dönüşümü bunları Bölüm 5'in kozincirleriyle karşılaştırır. Düşük derecelerde, $m \in M$ ve bir ve iki değişkenli $f$ dönüşümleri için:
 $$ \begin{aligned} (dm)(x) &= xm, \\ (df)(x, y) &= x f(y) - y f(x) - f([x, y]), \\ (df)(x, y, z) &= x f(y, z) - y f(x, z) + z f(x, y) \\ &\quad - f([x, y], z) + f([x, z], y) - f([y, z], x) . \end{aligned} $$ {#eq:lieh-low}
 
-::: corollary cor:lieh-vanishing (Boyutun üstünde sıfır olma)
+::: corollary cor:lieh-vanishing (Boyutun üstünde sıfır olma) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $q > \dim \mathfrak{g}$ için $H^q(\mathfrak{g}, M) = 0$'dır. $\dim M$ sonlu ise $\dim C^q(\mathfrak{g}, M) = \binom{n}{q}\dim M$'dir.
 :::
 

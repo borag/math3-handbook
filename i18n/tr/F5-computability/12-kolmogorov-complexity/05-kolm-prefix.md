@@ -1,7 +1,7 @@
 ---
 title: Önek içermeyen karmaşıklık
 source: content/F5-computability/12-kolmogorov-complexity/05-kolm-prefix.md
-source_hash: "6ae281c9"
+source_hash: "b26b6e14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir $S$ dizgi kümesinde hiçbir eleman başka bir elemanın öz öneki değilse
 
 ::: definition def:kolm-prefix-free (Önek içermeyen makine)
 Tanım kümesi önek içermeyen olan makineye **önek içermeyen makine** (prefix-free machine) denir. Böyle bir $M$ makinesi için $K_M(x) = \min \{ |p| : M(p) = x \}$ olsun.
+:::
+
+::: lean def:kolm-prefix-free
 :::
 
 $\{ \varepsilon \}$ dışındaki önek içermeyen bir küme, D12'deki anlamda bir önek kodudur ve oradaki Kraft eşitsizliği (@prop:grd-kraft) onun sonlu kısımlarını sınırlar. Eşitsizlik sonsuz kümelere de geçer.
@@ -42,6 +45,9 @@ $x$ için $K(x) = K_V(x)$ sayısına **önek içermeyen karmaşıklık** (prefix
 
 ::: definition def:kolm-omega (Durma olasılığı)
 Önek içermeyen bir $M$ makinesi için $\Omega_M = \sum_{p \in \mathrm{dom}\, M} 2^{-|p|}$ olsun. **Chaitin'in $\Omega$ sayısı** (Chaitin's $\Omega$) $\Omega = \Omega_V$ ile tanımlanır.
+:::
+
+::: lean def:kolm-omega
 :::
 
 $M$ makinesine hilesiz yazı tura atışlarından bir programı bit bit verin ve makine yalnızca ihtiyaç duyduğunda yeni bir bit istesin. Tanım kümesi önek içermeyen olduğundan, duran çalışmalar ayrık olaylardır ve $\Omega_M$, $M$'nin durması olayının olasılığıdır. Yani $\Omega_M$, $M$'nin *durma olasılığıdır* ve @prop:kolm-kraft gereğince $0 \le \Omega_M \le 1$ olur.

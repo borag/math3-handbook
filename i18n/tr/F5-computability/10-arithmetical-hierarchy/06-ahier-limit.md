@@ -1,7 +1,7 @@
 ---
 title: Limit lemması
 source: content/F5-computability/10-arithmetical-hierarchy/06-ahier-limit.md
-source_hash: "4f1674d4"
+source_hash: "2ccc16eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\Delta_2$ kümelerinin ikinci bir betimlemesi kâhine ihtiyaç duymaz: bir prog
 
 ::: definition def:ahier-limit-computable (Limitte hesaplanabilir)
 Bir $f \colon \mathbb{N} \to \mathbb{N}$ tam fonksiyonuna, $f(x) = \lim_{s \to \infty} g(x, s)$ eşitliğini her $x$ için sağlayan tam hesaplanabilir bir $g \colon \mathbb{N}^2 \to \mathbb{N}$ varsa **limitte hesaplanabilir** (limit computable) denir. Gösterge fonksiyonu limitte hesaplanabilir olan kümeye de limitte hesaplanabilir denir.
+:::
+
+::: lean def:ahier-limit-computable
 :::
 
 Durma kümesi limitte hesaplanabilirdir. $P_e$ programı $e$ girdisinde $s$ adım içinde duruyorsa $g(e, s) = 1$, aksi hâlde $g(e, s) = 0$ olsun. Tahmin en çok bir kez değişir ve limiti $\chi_K(e)$ olur.

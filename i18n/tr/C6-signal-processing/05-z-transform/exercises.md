@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/05-z-transform/exercises.md
-source_hash: "713b870d"
+source_hash: "a556007d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -84,6 +84,9 @@ Kısım 5.8'deki, mertebesi 8 olan filtrenin özyineleme katsayılarını $3$, $
 
 ::: exercise exr:ztrf-lean {level=2 lean=true}
 Gerçek $x$ için $5 + 4\cos x = |2 + e^{ix}|^2$ olduğunu Lean'de ispatlayın. `Complex.sq_norm` ve `Complex.normSq_apply` kullanın.
+:::
+
+::: lean exr:ztrf-lean
 :::
 
 ## Konuşalım

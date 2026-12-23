@@ -1,7 +1,7 @@
 ---
 title: Nilpotent ideali olmayan Artin halkaları
 source: content/A6-modules/11-artin-wedderburn/05-artw-nilpotent.md
-source_hash: "20e704b3"
+source_hash: "4d245e9c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $I$ sol idealine, bir $m$ için $I^m = 0$ ise *nilpotent* denir. Burada $I^m
 
 Karşıtı için her minimal sol idealin içinde bir idempotent eleman gerekir.
 
-::: lemma lem:artw-brauer (Brauer lemması)
+::: lemma lem:artw-brauer (Brauer lemması) {lean="none: Brauer's lemma needs an annihilator and a minimality argument in several steps, a long argument that is not in Lean yet"}
 $L$, bir $R$ halkasının $L^2 \neq 0$ olan bir minimal sol ideali olsun. O zaman bir $e \in L$ idempotent elemanı için $L = Re$ olur.
 :::
 

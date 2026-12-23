@@ -1,7 +1,7 @@
 ---
 title: "Sabit noktalar ve özyineleme"
 source: content/F5-computability/05-lambda-calculus/05-lcalc-fixed-points.md
-source_hash: "ee21991d"
+source_hash: "50c6303a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \mathsf{Y} = \lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x)). $$ {#
 $W = \lambda x.\, F (x x)$ olsun. O zaman $\mathsf{Y} F \to_\beta W W \to_\beta F (W W)$ ve $F (\mathsf{Y} F) \to_\beta F (W W)$ olur. Yani $\mathsf{Y} F$ ile $F (\mathsf{Y} F)$ terimlerinin ortak indirgenmişi $F (W W)$'dir ve $F (\mathsf{Y} F) =_\beta \mathsf{Y} F$ olur.
 :::
 
+::: lean thm:lcalc-fixed-point
+:::
+
 Her $F$ için $Z F =_\beta F (Z F)$ olan kapalı bir $Z$ terimine **sabit nokta kombinatörü** (fixed point combinator) denir. $\mathsf{Y}$, Curry'nin kombinatörüdür.
 
 ::: proposition prop:lcalc-y-combinator (İki sabit nokta kombinatörü)
@@ -27,6 +30,9 @@ Her $F$ için $Z F =_\beta F (Z F)$ olan kapalı bir $Z$ terimine **sabit nokta 
 ::: proof
 1. $V = \lambda x.\, f (x x)$ olsun; böylece $\mathsf{Y} = \lambda f.\, V V$ olur. Ayrıca $W = V[g/f]$ olsun. Bir indirgemenin uzunluğu üzerinden tümevarımla, $\mathsf{Y} g$'nin her indirgenmişi bir $k \ge 0$ için $(\lambda f.\, f^k (V V))\, g$ ya da $g^k (W W)$ biçimindedir. Bunların hiçbiri $g (\mathsf{Y} g)$ değildir.
 2. $\Theta F = A A F \to_\beta (\lambda f.\, f (A A f)) F \to_\beta F (A A F) = F (\Theta F)$.
+:::
+
+::: lean prop:lcalc-y-combinator
 :::
 
 @fig:lcalc-y her ikisini de çizer.

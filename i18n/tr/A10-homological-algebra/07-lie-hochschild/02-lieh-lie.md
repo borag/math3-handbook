@@ -1,7 +1,7 @@
 ---
 title: "Lie cebirleri ve zarf cebirleri"
 source: content/A10-homological-algebra/07-lie-hochschild/02-lieh-lie.md
-source_hash: "7a2842cb"
+source_hash: "8f90170d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $k$ aşikâr modülü, $x \in \mathfrak{g}$ için $\varepsilon(x) = 0$ olan $\va
 
 $yx = xy - [x, y]$ bağıntısı, daha kısa bir çarpım pahasına, her çarpımı sıraya koyar. Demek ki sıralı çarpımlar gerer. Sıradaki teorem başka bağıntı olmadığını söyler.
 
-::: theorem thm:lieh-pbw (Poincaré, Birkhoff ve Witt)
+::: theorem thm:lieh-pbw (Poincaré, Birkhoff ve Witt) {lean="none: the proof needs the Poincaré Birkhoff Witt theorem, which Mathlib does not have"}
 $x_1, \dots, x_n$, $\mathfrak{g}$'nin bir tabanı olsun. O zaman $a_i \geq 0$ olan $x_1^{a_1}x_2^{a_2} \cdots x_n^{a_n}$ çarpımları $U(\mathfrak{g})$'nin bir tabanıdır.
 :::
 

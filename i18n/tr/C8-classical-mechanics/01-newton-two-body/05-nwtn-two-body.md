@@ -1,7 +1,7 @@
 ---
 title: "İki cisim problemi"
 source: content/C8-classical-mechanics/01-newton-two-body/05-nwtn-two-body.md
-source_hash: "52d8a056"
+source_hash: "ab851b01"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Newton'un üçüncü yasasının söylediği gibi, kuvvetler eşit ve zıttır.
 
 ::: definition def:nwtn-reduced-mass (İndirgenmiş kütle)
 $\mu = m_1 m_2/(m_1 + m_2)$ sayısına, kütleleri $m_1$ ve $m_2$ olan iki noktanın **indirgenmiş kütle**si (reduced mass) denir; böylece $1/\mu = 1/m_1 + 1/m_2$'dir.
+:::
+
+::: lean def:nwtn-reduced-mass
 :::
 
 İndirgenmiş kütle iki kütleden de küçüktür. Bir gezegen ve Güneş için $\mu$, gezegenin kütlesine yakındır.
@@ -30,6 +33,9 @@ enerji de $E = \frac12 m \lvert \mathbf{X}' \rvert^2 + \frac12 \mu \lvert \mathb
 @eq:nwtn-bodies doğrudan bir hesapla kontrol edilir. $\mathbf{G} = -U'(r)\mathbf{x}/r$ olsun; böylece @eq:nwtn-two-body, $m_1\mathbf{x}_1'' = \mathbf{G}$ ve $m_2\mathbf{x}_2'' = -\mathbf{G}$ der. Bunlar geçerliyse $m\mathbf{X}'' = \mathbf{G} - \mathbf{G} = \mathbf{0}$ ve $\mathbf{x}'' = \mathbf{G}/m_1 + \mathbf{G}/m_2 = \mathbf{G}/\mu$'dür. Tersine, @eq:nwtn-relative geçerliyse @eq:nwtn-bodies gereğince $m_1\mathbf{x}_1'' = (m_1 m_2/m) \mathbf{x}'' = \mathbf{G}$ ve $m_2\mathbf{x}_2'' = -\mu\mathbf{x}'' = -\mathbf{G}$'dir.
 
 Enerji için @eq:nwtn-bodies eşitliklerini $\frac12 m_1\lvert\mathbf{x}_1'\rvert^2 + \frac12 m_2\lvert\mathbf{x}_2'\rvert^2$'de yerine koyun. $\pm (m_1 m_2/m) \mathbf{X}' \cdot \mathbf{x}'$ karışık terimleri birbirini götürür ve $(m_1 m_2^2 + m_2 m_1^2)/m^2 = \mu$'dür.
+:::
+
+::: lean thm:nwtn-two-body
 :::
 
 Kütle merkezinin çerçevesinde $\mathbf{X} = \mathbf{0}$'dır ve iki cisim, bağıl yörüngenin $m_2/m$ ve $-m_1/m$ ile ölçeklenmiş kopyaları üzerinde dolanır. Demek ki @sec:nwtn-central kısmının sonuçları, $m$ yerine $\mu$ ile, $\mathbf{x}$ için geçerlidir.

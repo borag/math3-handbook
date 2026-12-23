@@ -1,7 +1,7 @@
 ---
 title: "Enerji"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/05-lagm-energy.md
-source_hash: "8f299d69"
+source_hash: "32700e4a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, 
 olan $E$ fonksiyonudur.
 :::
 
+::: lean def:lagm-energy-function
+:::
+
 Toplam, $s \mapsto L(p, sv, t)$'nin $s = 1$'deki türevidir. Bunun içinde koordinat yoktur, dolayısıyla $E$ her haritada aynı fonksiyondur.
 
 ::: theorem thm:lagm-energy (Enerjinin korunumu)
@@ -28,6 +31,9 @@ Demek ki $L$, $t$'ye bağlı değilse $E$ her hareket boyunca sabittir. Ayrıca 
 Bir hareket boyunca çarpım kuralı ve zincir kuralı şunu verir:
 $$ \frac{dE}{dt} = \sum_i (q^i)''\frac{\partial L}{\partial v^i} + \sum_i (q^i)'\frac{d}{dt}\frac{\partial L}{\partial v^i} - \sum_i\frac{\partial L}{\partial q^i}(q^i)' - \sum_i\frac{\partial L}{\partial v^i}(q^i)'' - \frac{\partial L}{\partial t} . $$
 Birinci ve dördüncü toplam birbirini götürür. İkinci ve üçüncü toplam, Lagrange denklemleri gereğince birbirini götürür. $Z$'nin her integral eğrisi bir hareketin yükseltmesidir, dolayısıyla $E$ onun boyunca sabittir.
+:::
+
+::: lean thm:lagm-energy
 :::
 
 ::: example ex:lagm-natural-energy (Doğal sistemler)

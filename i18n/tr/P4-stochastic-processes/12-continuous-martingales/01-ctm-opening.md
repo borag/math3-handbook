@@ -1,7 +1,7 @@
 ---
 title: "Sürekli zamanda iflas"
 source: content/P4-stochastic-processes/12-continuous-martingales/01-ctm-opening.md
-source_hash: "5533b391"
+source_hash: "8210c078"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ func Exit(rng *rand.Rand, mu, a, b, h float64) (t float64, top bool) {
     }
 }
 ```
+:::
+
+::: lean alg:ctm-exit
 :::
 
 $h = \frac{1}{50}$ ve $2$ tohumuyla, $40000$ çalıştırmada satışların oranı $0.3305$, ortalama süre $2.0091$'dir. Kesin değerlerin $\frac12$ ve $1$ olduğu $a = b = 1$ ve $\mu = 0$ için $1$ tohumu $0.5013$ ve $1.0057$ verir. Her çalıştırmada süre, $h$'den az bir farkla fazla uzundur. İki ucu da geçen bir adımın olasılığı burada ihmal edilebilir.

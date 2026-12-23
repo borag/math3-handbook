@@ -1,7 +1,7 @@
 ---
 title: "İkinci grup ve genişlemeler"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "fad98842"
+source_hash: "118bdd10"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bir *kesit* seçin: her $g \in G$ için $\pi(u(g)) = g$ olan bir $u(g) \in E$ el
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}
 eşitliği $f(g, h) \in A$ ile doğrudur. $f\colon G \times G \to A$ fonksiyonu, kesitin **çarpan kümesi**dir (factor set). $u$'nun bir homomorfizmadan ne kadar uzak olduğunu ölçer.
 
-::: theorem thm:grco-extensions (Genişlemeler ve ikinci kohomoloji grubu)
+::: theorem thm:grco-extensions (Genişlemeler ve ikinci kohomoloji grubu) {lean="none: Mathlib has the second cohomology group and group extensions separately, but not their bijection for a general module"}
 $A$ bir $G$-modülü olsun. Her çarpan kümesi bir koçevrimdir ve $H^2(G, A)$'daki sınıfı yalnızca genişlemeye bağlıdır. Bu, $A$'nın $G$ ile, etkisi verilen etki olan genişlemelerinin denklik sınıflarından $H^2(G, A)$'ya birebir örten bir dönüşüm verir. Sınıf ancak ve ancak genişleme parçalanıyorsa $0$'dır.
 :::
 
@@ -50,7 +50,7 @@ Bir sınıf, grupları değil, dönüşümleriyle birlikte genişlemeleri sayar.
 
 $G = C_n$ için, açılış kısmındaki gibi, $A$'nın tek bir elemanı yeter.
 
-::: proposition prop:grco-cyclic-extensions (Bölüm grubu devirli olan genişlemeler)
+::: proposition prop:grco-cyclic-extensions (Bölüm grubu devirli olan genişlemeler) {lean="none: the proof is long and is left to a later pass"}
 $G = C_n = \langle s \rangle$ ve $A$ bir $G$-modülü olsun. $a \in A^G$ için şöyle koyun:
 $$ c_a(s^i, s^j) = \begin{cases} a & \text{eğer } i + j \geq n , \\ 0 & \text{eğer } i + j < n , \end{cases} \qquad 0 \leq i, j < n . $$ {#eq:grco-carry}
 O zaman $c_a$ bir koçevrimdir ve $a \mapsto c_a$, bir $A^G/NA \cong H^2(G, A)$ izomorfizmasını indükler. $c_a$'nın genişlemesi, $s$'nin üzerindeki bir $u$ için $u^n = a$ olan genişlemedir.
@@ -100,7 +100,7 @@ Mertebe profili, mertebesi en çok $15$ olan bir grubun izomorfizma sınıfını
 
 ## Bütün genişlemeler parçalandığında
 
-::: lemma lem:grco-average (Grup üzerinden ortalama değer)
+::: lemma lem:grco-average (Grup üzerinden ortalama değer) {lean="none: the proof is long and is left to a later pass"}
 $G$ sonlu, $n \geq 1$ ve $f$, $n$ dereceli bir koçevrim olsun. $b(g_1, \dots, g_{n-1}) = \sum_{k \in G} f(g_1, \dots, g_{n-1}, k)$ koyun. O zaman $db = (-1)^n \lvert G \rvert f$'dir.
 :::
 
@@ -108,7 +108,7 @@ $G$ sonlu, $n \geq 1$ ve $f$, $n$ dereceli bir koçevrim olsun. $b(g_1, \dots, g
 $(df)(g_1, \dots, g_n, k) = 0$'ın $k \in G$ üzerinden toplamını alın. @eq:grco-cochain içindeki ilk $n$ terim, $(db)(g_1, \dots, g_n)$'nin ilk $n$ terimini verir. Sıradaki terim $(-1)^n \sum_k f(g_1, \dots, g_{n-1}, g_nk) = (-1)^n b(g_1, \dots, g_{n-1})$'dir ve bu, $db$'nin son terimidir. En sondaki terim $(-1)^{n+1} \lvert G \rvert f(g_1, \dots, g_n)$ verir. Demek ki $db + (-1)^{n+1} \lvert G \rvert f = 0$'dır.
 :::
 
-::: corollary cor:grco-annihilate (Mertebe sıfırlar)
+::: corollary cor:grco-annihilate (Mertebe sıfırlar) {lean="none: the proof needs the restriction and corestriction maps in all degrees, which Mathlib does not have"}
 $G$ sonlu ve $n \geq 1$ olsun. O zaman $\lvert G \rvert \cdot H^n(G, A) = 0$'dır. $\lvert G \rvert$ ile çarpma $A$ üzerinde birebir örtense $H^n(G, A) = 0$'dır.
 :::
 

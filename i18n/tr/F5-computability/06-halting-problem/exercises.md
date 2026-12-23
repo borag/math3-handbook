@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/06-halting-problem/exercises.md
-source_hash: "1b90d01e"
+source_hash: "2aeb1a60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,4 +61,7 @@ Radó'nun makalesi $\Sigma$ fonksiyonunun hesaplanabilir olmadığını ispatlar
 
 ::: exercise exr:halt-lean {level=2 lean=true}
 Lean'de Mathlib ile `ComputablePred.halting_problem` sonucundan `¬ComputablePred fun c => (Nat.Partrec.Code.eval c 0).Dom` önermesini ispatlayın. Sonra `ComputablePred.halting_problem_re` ve `Nat.Partrec.Code.eval_part` ifadelerini okuyun ve bu bölümün hangi sonuçlarına karşılık geldiklerini söyleyin.
+:::
+
+::: lean exr:halt-lean
 :::

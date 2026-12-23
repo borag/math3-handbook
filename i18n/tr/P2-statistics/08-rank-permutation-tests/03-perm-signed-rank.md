@@ -1,7 +1,7 @@
 ---
 title: Wilcoxon işaretli rank testi
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "3768ef27"
+source_hash: "ac946811"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $X$, 0 etrafında simetrik sürekli bir dağılıma sahip olsun ve $t \ge 0$ ols
 Büyüklüğünün rankı $k$ olan değerin indisi $D_k$ olsun ve $X_{D_k} > 0$ olduğunda $B_k = 1$ olsun. $D_k$ indisleri yalnızca büyüklüklere bağlıdır, bu yüzden büyüklükler verildiğinde $B_1, \dots, B_n$ bağımsız hilesiz para atışlarıdır. Bu dağılım büyüklüklere bağlı olmadığından, koşulsuz olarak da bağımsız hilesiz para atışlarıdır. Şimdi $W^+ = \sum_k k B_k$ olur. $k B_k$'nin üreten fonksiyonu $\frac{1 + z^k}{2}$'dir ve bağımsız terimlerin toplamının üreten fonksiyonu çarpımdır (@thm:pgf-sum-independent). Her $B_k$ yerine $1 - B_k$ koymak dağılımı korur ve $W^+$'yı $\frac{n(n+1)}{2} - W^+$'ya götürür; bu da simetriyi verir.
 :::
 
+::: lean thm:perm-signed-rank-null
+:::
+
 Dağılım, verinin simetrik dağılımından bağımsızdır. Çarpımı açmak onu verir: $z^w$'nin katsayısı $\{1, \dots, n\}$ kümesinin toplamı $w$ olan alt kümelerini sayar. $n = 3$ için $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$ olur, dolayısıyla $P(W^+ = 3) = \frac{2}{8}$.
 
 ::: proposition prop:perm-signed-rank-moments (Ortalama ve varyans)
@@ -41,6 +44,9 @@ $H_0$ altında $E W^+ = \frac{n(n+1)}{4}$ ve $\operatorname{Var} W^+ = \frac{n(n
 
 ::: proof
 @thm:perm-signed-rank-null gereğince $E W^+ = \sum_k \frac k2 = \frac{n(n+1)}{4}$ olur ve bağımsızlıktan $\operatorname{Var} W^+ = \sum_k \frac{k^2}{4} = \frac{n(n+1)(2n+1)}{24}$ bulunur.
+:::
+
+::: lean prop:perm-signed-rank-moments
 :::
 
 Daha büyük $n$ için $W^+$, bu momentlerle normal dağılıma yakındır. Çarpım biçimi kesin bir algoritma verir: bu algoritma $1 + z^k$ çarpanlarını birer birer çarpar.
@@ -90,6 +96,9 @@ Büyüklükler arasında eşitlik yoksa $W^+$, pozitif Walsh ortalamalarının s
 
 ::: proof
 Bir $\frac{X_i + X_j}{2}$ Walsh ortalaması, büyüklüğü daha büyük olan değer pozitif olduğunda pozitiftir. Büyüklüğünün rankı $r$ olan pozitif bir $X_j$, $i = j$ çiftini de sayarak, tam olarak $r$ tane $\{i, j\}$ çiftinde büyüklükçe daha büyük olandır. Pozitif değerler üzerinden toplamak $W^+$'yı verir.
+:::
+
+::: lean lem:perm-walsh
 :::
 
 Böylece $H_0 : \theta = \theta_0$ testi, $\theta_0$'ın üstündeki Walsh ortalamalarının sayısını kullanır. Hipotez altında bu sayının merkezi ortalamaların sayısının yarısındadır. Walsh ortalamalarının yarısını bir yanda, yarısını öteki yanda bırakan $\theta_0$ değeri onların ortancasıdır.

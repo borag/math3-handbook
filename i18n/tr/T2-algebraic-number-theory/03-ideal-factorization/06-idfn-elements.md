@@ -1,7 +1,7 @@
 ---
 title: "Elemanlar için ne korunur"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/06-idfn-elements.md
-source_hash: "af93e7cc"
+source_hash: "cfa5dd1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $\mathbb{Z}[\sqrt{-5}]$ içinde $6$ ve $2\alpha = 2 + 2\sqrt{-5}$ sayılarının
 
 ::: definition def:idfn-half-factorial (Yarı faktöriyel bölge)
 İki özelliği olan bir tamlık bölgesine **yarı faktöriyel bölge** (half-factorial domain) denir. Sıfırdan farklı olan ve birim olmayan her eleman indirgenemez elemanların bir çarpımıdır. Bir elemanın böyle herhangi iki ayrılışındaki çarpanların sayısı aynıdır.
+:::
+
+::: lean def:idfn-half-factorial
 :::
 
 Birimler çarpan olarak sayılmaz. Her tek türlü çarpanlama bölgesi yarı faktöriyeldir. Çarpanların sayısı, ayrılışın uzunluğudur.

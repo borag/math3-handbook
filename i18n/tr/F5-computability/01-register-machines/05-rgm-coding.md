@@ -1,7 +1,7 @@
 ---
 title: Kodlama
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "3d1cf414"
+source_hash: "4cfa18a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ $b \ge 1$ olsun.
 ::: proof
 1 ve 2. $z > 0$ için, kodu $z$ olan bir dizginin son harfi $c$, $c \equiv z \pmod b$ ve $1 \le c \le b$ koşullarını sağlar ve bunları yalnızca $c = ((z - 1) \bmod b) + 1$ sağlar. Geri kalanın kodu $(z - c)/b < z$'dir. @thm:rgm-sequence-coding teoremindeki gibi $z$ üzerinde güçlü tümevarım, her kod için tek bir dizgi verir. Sona $c$ eklemek, önceki basamakların değerini $b$ ile çarpar ve $c$ ekler.
 3. 2\. maddedeki fonksiyonlar $\bmod$, bölme, çıkarma, çarpma ve toplama kullanır. Bunlar @prop:rgm-div ve ondan önceki programlarla hesaplanabilirdir ve @prop:rgm-macro bunları bileştirir. Uzunluk, $0$'a ulaşmadan önce son harfin kaç kez silinebileceğini sayar. $u$ ve $v$ dizgilerinin art arda eklenmesinin kodu $\operatorname{str}_b(u) \cdot b^{|v|} + \operatorname{str}_b(v)$'dir; bu bir çarpım, bir kuvvet ve bir toplamdır.
+:::
+
+::: lean prop:rgm-strings
 :::
 
 Yani dizgilerden dizgilere giden bir fonksiyon, kodlar üzerindeki karşılığı hesaplanabilir olduğunda, tanım gereği hesaplanabilirdir. 3. madde gereğince kodun seçimi önemli değildir: bu tür iki kod arasındaki dönüşümün kendisi hesaplanabilirdir. $b = 1$ için bir dizginin kodu onun uzunluğudur ve $1^x$ dizgisi, Bölüm 2'deki Turing makinelerinin girdisi olan $x$ sayısının birli sayı yazımıdır.

@@ -1,7 +1,7 @@
 ---
 title: "Sarkaçlar, zincirler ve bir molekül"
 source: content/C8-classical-mechanics/04-small-oscillations/04-sosc-examples.md
-source_hash: "f9570aa0"
+source_hash: "99ad1050"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ U = \tfrac12k\sum_{j=0}^{n}(q_{j+1} - q_j)^2 , \qquad mq_j'' = k(q_{j-1} - 2q
 Zincirin normal frekansları şunlardır:
 $$ \nu_j = 2\sqrt{\frac{k}{m}}\,\sin\frac{j\pi}{2(n + 1)} , \qquad j = 1, \dots, n , $$ {#eq:sosc-chain-frequencies}
 $j$ modunun biçiminin elemanları ise $i = 1, \dots, n$ için $\sin\frac{ij\pi}{n + 1}$'dir.
+:::
+
+::: lean prop:sosc-chain
 :::
 
 Bunu @exr:sosc-chain alıştırmasında ispatlayacaksınız. Biçimler, kütlelerde örneklenmiş sinüs dalgalarıdır. Bütün frekanslar $2\sqrt{k/m}$'nin altındadır. Sabit tutulan $j$ ve büyük $n$ için, gerilmiş bir telde olduğu gibi, $\sqrt{k/m}\,j\pi/(n + 1)$'e yakındırlar.

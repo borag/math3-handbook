@@ -1,7 +1,7 @@
 ---
 title: Sınıflandırma
 source: content/G2-classical-geometry/02-plane-isometries/04-ipl-classification.md
-source_hash: "718a8d9b"
+source_hash: "722e0ddd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Yalnızca doğrular arasındaki açı ve aralarındaki uzaklık önemlidir. Bu y
 
 ::: definition def:ipl-glide (Kayan yansıma)
 Bir $\ell$ doğrusu ve $\ell$'ye paralel bir $\mathbf{v} \ne 0$ vektörü için $\tau_{\mathbf{v}} \sigma_\ell$ dönüşümüne **kayan yansıma** (glide reflection) denir. $\ell$ doğrusu onun [eksen]{.idx sub="kayan yansımanın"}idir.
+:::
+
+::: lean def:ipl-glide
 :::
 
 $\mathbf{v}$, $\ell$'ye paralel olduğunda $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ olduğundan yansıma ile öteleme değişmelidir. Kayan yansımanın sabit noktası yoktur, çünkü $\ell$ üzerindeki her noktayı $\mathbf{v}$ kadar, diğer her noktayı da $\ell$'nin karşı tarafına taşır. Karesi $\tau_{2\mathbf{v}}$ ötelemesidir. Kumdaki bir ayak izi dizisi, @fig:ipl-glide içindeki resimde olduğu gibi, bir kayan yansımanın desenidir.

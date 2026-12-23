@@ -1,7 +1,7 @@
 ---
 title: "Maksimum ve arksinüs yasaları"
 source: content/P4-stochastic-processes/13-donsker/05-dnsk-uses.md
-source_hash: "8a46c6ec"
+source_hash: "28ef3ac2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ func Functionals(w []float64) (top, positive, last float64) {
     return top, positive / n, last / n
 }
 ```
+:::
+
+::: lean alg:dnsk-functionals
 :::
 
 Adımları $E - 1$ olan yürüyüşler için, her $n$ için $2$ tohumuyla $20000$ çalıştırma aşağıdaki oranları ve ortalamaları verir.

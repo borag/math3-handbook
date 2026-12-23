@@ -1,7 +1,7 @@
 ---
 title: "Asiklik nesneler"
 source: content/A10-homological-algebra/04-derived-functors/04-drvf-acyclic.md
-source_hash: "3f19737a"
+source_hash: "9a8a53b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 İnjektif çözülümler ispatlar için iyi, hesaplar için kötüdür. $\mathbb{Q}$ ya da $\mathbb{Q}/\mathbb{Z}$ gibi injektif bir değişmeli grup hâlâ küçüktür, ama bir grup halkası üzerinde ya da demetler için injektif nesneler büyüktür. Bize injektiflikten daha azı yeter.
 
-::: definition def:drvf-acyclic (Asiklik nesne)
+::: definition def:drvf-acyclic (Asiklik nesne) {lean="none: the definition is left to a later pass, with the results that use it"}
 $\mathcal{A}$'da yeterince injektif nesne bulunsun ve $F\colon \mathcal{A} \to \mathcal{B}$ soldan tam olsun. Her $i > 0$ için $R^iF(Q) = 0$ ise $\mathcal{A}$'nın bir $Q$ nesnesine, $F$ gibi bir **funktör için asiklik nesne** (acyclic object for a functor) ya da kısaca $F$-asiklik denir.
 :::
 
 İnjektif nesneler her $F$ için asikliktir. $0 \to A \to Q \to C \to 0$ tam ve $Q$, $F$-asiklik ise @eq:drvf-long dizisinin her üç teriminden biri pozitif derecelerde $0$'dır. Demek ki $i \geq 1$ için $R^iF(C) \cong R^{i+1}F(A)$'dır ve $R^1F(A)$, $F(Q) \to F(C)$'nin koçekirdeğidir. Bunu yineler ve dereceyi adım adım düşürürüz. Bu yönteme **boyut kaydırma** (dimension shifting) denir.
 
-::: proposition prop:drvf-shifting (Boyut kaydırma)
+::: proposition prop:drvf-shifting (Boyut kaydırma) {lean="none: the proof is long and is left to a later pass"}
 $n \geq 1$ olsun ve $0 \to A \to Q^0 \to \cdots \to Q^{n-1} \to C \to 0$, $F$-asiklik $Q^0, \dots, Q^{n-1}$ nesneleriyle tam olsun. O zaman her $i \geq 1$ için $R^iF(C) \cong R^{i+n}F(A)$'dır ve $R^nF(A)$, $F(Q^{n-1}) \to F(C)$'nin koçekirdeğine izomorftur.
 :::
 
@@ -28,7 +28,7 @@ $Q^j$ asiklik terimleriyle, kısa tam dizilere kesilmiş bir uzun tam dizi. Her 
 
 ## Her asiklik çözülüm iş görür
 
-::: lemma lem:drvf-acyclic-complex (Asiklik nesnelerin asiklik kompleksleri)
+::: lemma lem:drvf-acyclic-complex (Asiklik nesnelerin asiklik kompleksleri) {lean="none: the proof is long and is left to a later pass"}
 $C$, alttan sınırlı ve $C^i$ terimleri $F$-asiklik olan bir asiklik kompleks olsun. O zaman $F(C)$ asikliktir.
 :::
 
@@ -36,7 +36,7 @@ $C$, alttan sınırlı ve $C^i$ terimleri $F$-asiklik olan bir asiklik kompleks 
 $0 \to Z^i(C) \to C^i \to Z^{i+1}(C) \to 0$ dizileri tamdır. Küçük $i$ için $Z^i(C) = 0$'dır. $Z^i(C)$, $F$-asiklik ise $Z^{i+1}(C)$ de öyledir, çünkü @eq:drvf-long dizisinde $R^jF(Z^{i+1}(C))$, $R^jF(C^i) = 0$ ile $R^{j+1}F(Z^i(C)) = 0$ arasındadır. Demek ki bütün $Z^i(C)$'ler $F$-asikliktir ve her $i$ için $0 \to F(Z^i(C)) \to F(C^i) \to F(Z^{i+1}(C)) \to 0$ tamdır. Demek ki $F(C^i) \to F(C^{i+1})$'in çekirdeği $F(Z^i(C))$'dir ve bu, $F(C^{i-1})$'in görüntüsüdür.
 :::
 
-::: theorem thm:drvf-acyclic (Asiklik çözülümler türetilmiş funktörleri hesaplar)
+::: theorem thm:drvf-acyclic (Asiklik çözülümler türetilmiş funktörleri hesaplar) {lean="none: the proof is long and is left to a later pass"}
 $F$ soldan tam olsun ve $\mathcal{A}$'da yeterince injektif nesne bulunsun. $A \to Q$, $A$'nın $F$-asiklik nesnelerle bir çözülümü olsun; yani $i < 0$ için $Q^i = 0$ olan ve bütün $Q^i$'leri $F$-asiklik olan bir kuazi izomorfizma olsun. $A \to I$ bir injektif çözülüm olsun. $1_A$'nın her $\varphi\colon Q \to I$ kaldırması, her $i$ için $H^i(F(Q)) \cong H^i(F(I)) = R^iF(A)$ izomorfizmalarını indükler ve bunlar $\varphi$'ye bağlı değildir.
 :::
 
@@ -52,7 +52,7 @@ $F$ soldan tam olsun ve $\mathcal{A}$'da yeterince injektif nesne bulunsun. $A \
 
 ## İki yandan tam bir funktörle bileşke
 
-::: proposition prop:drvf-exact-composite (İki yandan tam bir funktörle bileşke)
+::: proposition prop:drvf-exact-composite (İki yandan tam bir funktörle bileşke) {lean="none: the proof is long and is left to a later pass"}
 $F\colon \mathcal{A} \to \mathcal{B}$ soldan tam olsun ve $\mathcal{A}$'da yeterince injektif nesne bulunsun.
 
 1. $E\colon \mathcal{B} \to \mathcal{C}$ iki yandan tam ise her $i$ için $R^i(EF) \cong E(R^iF)$'dir.

@@ -1,7 +1,7 @@
 ---
 title: "Sayfalar"
 source: content/A10-homological-algebra/08-spectral-sequences/02-spsq-pages.md
-source_hash: "0148d2d6"
+source_hash: "0ecf7f68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Birçok dizi $a = 1$'de ya da $a = 2$'de başlar. Homoloji için sayfalar $E^r_{
 
 Tanım, $E_r$'nin yerine tekrar tekrar bir alt bölümünü koyar. Bu alt bölümlerin hepsi ilk sayfanın içinde görülebilir.
 
-::: proposition prop:spsq-cycles-boundaries (Bütün sayfalar birincinin içinde)
+::: proposition prop:spsq-cycles-boundaries (Bütün sayfalar birincinin içinde) {lean="none: the proof is long and is left to a later pass"}
 Her $(p, q)$ konumunda, her $r \geq a$ için $E_r^{p,q} = Z_r^{p,q}/B_r^{p,q}$ olacak biçimde şu alt nesneler vardır:
 $$ 0 = B_a \subseteq B_{a+1} \subseteq B_{a+2} \subseteq \cdots \subseteq Z_{a+2} \subseteq Z_{a+1} \subseteq Z_a = E_a^{p,q} $$ {#eq:spsq-chain}
 $d_r$ diferansiyeli şu izomorfizmayı indükler:
@@ -57,7 +57,7 @@ $(p, q)$ konumunda, çıkan ya da varan bütün $d_r$ diferansiyellerinin, konum
 
 Bir *birinci bölge* spektral dizisinde $p < 0$ için ve $q < 0$ için $E_a^{p,q} = 0$'dır. O zaman bu bütün sayfalarda geçerlidir.
 
-::: proposition prop:spsq-first-quadrant (Birinci bölgede limit)
+::: proposition prop:spsq-first-quadrant (Birinci bölgede limit) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Bir birinci bölge spektral dizisinde $r > \max(p, q + 1)$ olan her $r \geq a$ için $E_\infty^{p,q} = E_r^{p,q}$'dur.
 :::
 

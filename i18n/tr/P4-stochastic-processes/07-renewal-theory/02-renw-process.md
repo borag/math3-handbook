@@ -1,7 +1,7 @@
 ---
 title: "Yenileme süreçleri"
 source: content/P4-stochastic-processes/07-renewal-theory/02-renw-process.md
-source_hash: "09665d44"
+source_hash: "39c8ba64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:renw-process (Yenileme süreci)
 $X_1, X_2, \ldots$, $\mathbb{P}(X_1 > 0) = 1$ olan ve ortalaması $\mu = \mathbb{E}[X_1] \in (0, \infty]$ olan bağımsız ve aynı dağılımlı rastgele değişkenler olsun. $S_0 = 0$ ve $S_n = X_1 + \cdots + X_n$ olsun. $(S_n)$ dizisi, boşlukları $X_n$ ve yenileme zamanları $S_1, S_2, \ldots$ olan bir **yenileme süreci**dir (renewal process). Sayma süreci şudur:
 $$ N_t = \max\{n \ge 0 : S_n \le t\} \quad (t \ge 0) . $$ {#eq:renw-count}
+:::
+
+::: lean def:renw-process
 :::
 
 Bu bölümde $(S_n)$ her zaman böyle bir süreç, $X$ boşlukların dağılımına sahip bir değişken ve $1/\infty = 0$'dır. Zamanları ve sayıları şu eşitlik birbirine bağlar:
@@ -29,6 +32,9 @@ Kısım 7.1'in gama ömürleriyle simüle edilmiş beş lamba için $N_t / t$ or
 $t \ge 0$ için $U(t) = \mathbb{E}[N_t]$ fonksiyonuna **yenileme fonksiyonu** (renewal function) denir.
 :::
 
+::: lean def:renw-function
+:::
+
 $0$ anındaki başlangıç sayılmaz. Onu sayan kitaplarda fonksiyon $1 + U$'dur. @eq:renw-inverse ve kuyruk formülü gereğince
 $$ U(t) = \sum_{n=1}^{\infty} \mathbb{P}(S_n \le t) . $$ {#eq:renw-series}
 
@@ -43,6 +49,9 @@ $$ U(s + h) - U(s) \le 1 + U(h) . $$ {#eq:renw-window}
 Hemen hemen kesin olarak $X > 0$ olduğundan hemen hemen kesin olarak $e^{-X} < 1$ ve $q < 1$'dir. Markov eşitsizliği ve bağımsızlık gereğince $\mathbb{P}(N_t \ge n) = \mathbb{P}(e^{-S_n} \ge e^{-t}) \le e^t \, \mathbb{E}[e^{-S_n}] = e^t q^n$'dir. $U(t)$'yi sınırlamak için $n \ge 1$ üzerinden toplayın. $N_t$'nin kuyruğu geometriktir, dolayısıyla bütün momentler sonludur.
 
 @eq:renw-window için $M = N_s + 1$ olsun; o zaman $S_M$, $s$'den sonraki ilk yenileme zamanıdır. $S_M > s + h$ ise $(s, s + h]$'de yenileme yoktur. $S_M \le s + h$ ise $(s, s + h]$'deki yenilemeler, $S_M$'nin kendisi ve $S_{M+k} - S_M \le h$ olan bazı $S_{M + k}$'lerdir. Her $m$ için $\{M = m\}$ olayını $X_1, \ldots, X_m$ belirler, dolayısıyla $M = m$ verildiğinde $X_{m+1}, X_{m+2}, \ldots$ boşlukları yine bağımsız ve aynı dağılımlıdır, dağılımları $X$'in dağılımıdır. Dolayısıyla bu $k \ge 1$'lerin ortalama sayısı $U(h)$'dir ve toplam en çok $1 + U(h)$'dir.
+:::
+
+::: lean prop:renw-finite
 :::
 
 @eq:renw-window gereğince, uzunluğu verilmiş hiçbir pencere, nerede olursa olsun, çok fazla yenileme bekleyemez. Kısım 7.4 bu sınıra ihtiyaç duyar.

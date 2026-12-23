@@ -1,7 +1,7 @@
 ---
 title: "Evrensel delta funktörleri"
 source: content/A10-homological-algebra/04-derived-functors/03-drvf-universal.md
-source_hash: "3cdd32b9"
+source_hash: "968150ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @sec:drvf-opening kısmındaki $T^1(A)$ grubu bir formülden, değişmezlerin $R^1$'i ise bir injektif çözülümden gelir. İkisi de yitirilen elemanları alır. Onları karşılaştırmak için ortak yönlerini kullanırız: bir uzun tam dizi.
 
-::: definition def:drvf-delta-functor (Delta funktörü)
+::: definition def:drvf-delta-functor (Delta funktörü) {lean="none: Mathlib has no delta functors and their universality"}
 $\mathcal{A}$'dan $\mathcal{B}$'ye bir $T$ **delta funktörü** (delta functor), $i \geq 0$ için $T^i\colon \mathcal{A} \to \mathcal{B}$ toplamsal funktörlerinden ve her $i$ ile her $0 \to A \to B \to C \to 0$ kısa tam dizisi için bir $\delta\colon T^i(C) \to T^{i+1}(A)$ morfizmasından oluşur; şunlar sağlanır:
 
 1. $0 \to T^0(A) \to T^0(B) \to T^0(C) \xrightarrow{\delta} T^1(A) \to T^1(B) \to \cdots$ dizisi tamdır;
@@ -21,13 +21,13 @@ Delta funktörlerinin bir $T \to S$ morfizması, her $\delta$ ile değişmeli ol
 
 Demek ki $T^0$ soldan tamdır. İki evrensel delta funktörünün $T^0$ funktörleri izomorf ise kendileri de, verilen izomorfizmayı genişleten tek bir izomorfizmayla, izomorftur. @thm:drvf-long-exact gereğince $R^iF$ funktörleri bir delta funktörü oluşturur. Bunun evrensel olduğunu görmek istiyoruz ve başka delta funktörleri için bir test istiyoruz.
 
-::: definition def:drvf-effaceable (Silinebilir funktör)
+::: definition def:drvf-effaceable (Silinebilir funktör) {lean="none: the definition uses delta functors and their universality, which Mathlib does not have"}
 Her $A$ nesnesi için $T(u) = 0$ olan bir $u\colon A \to B$ monosu varsa $T\colon \mathcal{A} \to \mathcal{B}$ toplamsal funktörüne **silinebilir funktör** (effaceable functor) denir.
 :::
 
 Sözcük, $T(A)$'nın her elemanının daha büyük bir nesnede silindiğini söyler. Her $I$ injektif nesnesi için $T(I) = 0$ ise ve $\mathcal{A}$'da yeterince injektif nesne varsa $T$ silinebilirdir. Demek ki $i > 0$ olan her $R^iF$ silinebilirdir.
 
-::: theorem thm:drvf-universal (Silinebilir delta funktörleri evrenseldir)
+::: theorem thm:drvf-universal (Silinebilir delta funktörleri evrenseldir) {lean="none: the statement uses delta functors and their universality, which Mathlib does not have"}
 $T$, $\mathcal{A}$'dan $\mathcal{B}$'ye bir delta funktörü olsun. Her $i > 0$ için $T^i$ silinebilir ise $T$ evrenseldir.
 :::
 
@@ -49,7 +49,7 @@ $\delta_w$ epi olduğundan $g_{u'} T^{i+1}(a) = S^{i+1}(a) g_w$ olur. $u'$ ve $a
 İspatın bir adımı. Üst satır tamdır ve $0$ ile biter, çünkü $T^{i+1}(u) = 0$'dır. Demek ki $T^{i+1}(A)$'daki bir sınıf, $f^i$'nin bilindiği $T^i(C)$'den gelir ve renkli ok belirlenmiştir.
 :::
 
-::: corollary cor:drvf-universal (Özellikleriyle türetilmiş funktörler)
+::: corollary cor:drvf-universal (Özellikleriyle türetilmiş funktörler) {lean="none: the statement uses delta functors and their universality, which Mathlib does not have"}
 $\mathcal{A}$'da yeterince injektif nesne bulunsun ve $F\colon \mathcal{A} \to \mathcal{B}$ soldan tam olsun. $R^iF$ funktörleri, $\delta$ morfizmalarıyla birlikte, evrensel bir delta funktörü oluşturur. $T^0 \cong F$ olan ve her $i > 0$ için $T^i$'si silinebilir olan bir $T$ delta funktörü buna, $T^0 \cong F$'yi genişleten tek bir izomorfizmayla, izomorftur.
 :::
 

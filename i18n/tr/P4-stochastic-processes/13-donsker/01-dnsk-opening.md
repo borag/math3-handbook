@@ -1,7 +1,7 @@
 ---
 title: "Uzaktan görülen bir yürüyüş"
 source: content/P4-stochastic-processes/13-donsker/01-dnsk-opening.md
-source_hash: "4fc7706c"
+source_hash: "5591727f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ On turdan sonra, toplam kazancın grafiğinden hangi oyunun oynandığını söy
 $\xi_1, \xi_2, \ldots$, ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bağımsız ve aynı dağılımlı değişkenler olsun ve $S_k = \xi_1 + \cdots + \xi_k$, $S_0 = 0$ olsun. $\widetilde{W}_n$ ölçeklenmiş yürüyüşü, $[0, 1]$ üzerinde
 $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 0, 1, \ldots, n , $$ {#eq:dnsk-rescaled}
 eşitliğini sağlayan ve her $[\frac{k-1}{n}, \frac kn]$ aralığında doğrusal olan sürekli fonksiyondur. $\xi_k$'lere adımlar, $S$'ye yürüyüş deriz.
+:::
+
+::: lean def:dnsk-rescaled-walk
 :::
 
 Zaman $n$ çarpanıyla, yükseklik $\sigma \sqrt n$ çarpanıyla küçülür. Demek ki $\widetilde{W}_n(1)$'in varyansı her $n$ için $1$'dir ve merkezî limit teoremi dağılımının $N(0, 1)$'e yakınsadığını söyler.
@@ -33,6 +36,9 @@ func Rescale(steps []float64, sigma float64) []float64 {
     return w
 }
 ```
+:::
+
+::: lean alg:dnsk-rescale
 :::
 
 ## Yol hakkında iki soru

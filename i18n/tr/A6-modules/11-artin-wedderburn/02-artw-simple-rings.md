@@ -1,7 +1,7 @@
 ---
 title: Basit halkalar
 source: content/A6-modules/11-artin-wedderburn/02-artw-simple-rings.md
-source_hash: "a76f15bd"
+source_hash: "eea60ebd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $X$ ve $\partial$ operatörlerinin $1, x, \dots, x^4$ üzerindeki etkisi. Sağa 
 $A_1$ cebirinin her elemanının $P = \sum_{i=0}^{m} f_i(x) \partial^i$ biçiminde tek bir yazılışı vardır. Böyle bir toplam operatör olarak $0$ ise, $f_i \neq 0$ olacak en küçük $i$ değerini alın ve toplamı $x^i$ üzerine uygulayın. Sonuç $i! \, f_i(x) = 0$ olur ve bu bir çelişkidir. $f_m \neq 0$ iken $m$ sayısına $P$ elemanının mertebesi denir. $i$ üzerinden tümevarımla @eq:lmod-weyl bağıntısı şunu verir:
 $$ \partial^i X - X \partial^i = i \, \partial^{i-1} . $$ {#eq:artw-weyl-commutator}
 
-::: proposition prop:artw-weyl-simple (Weyl cebiri basittir ve Artin halkası değildir)
+::: proposition prop:artw-weyl-simple (Weyl cebiri basittir ve Artin halkası değildir) {lean="none: the proof needs the Weyl algebra as a ring of operators on polynomials and a long commutator argument, which are not in Lean yet"}
 $k$, karakteristiği $0$ olan bir cisim olsun. O zaman $A_1(k)$ basit bir halkadır ve ne sol Artin halkasıdır ne de bir bölme halkası üzerinde bir matris halkasıdır.
 :::
 

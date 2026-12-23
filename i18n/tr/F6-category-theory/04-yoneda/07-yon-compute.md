@@ -1,7 +1,7 @@
 ---
 title: Ön demetlerle hesaplama
 source: content/F6-category-theory/04-yoneda/07-yon-compute.md
-source_hash: "ff89facc"
+source_hash: "63e15884"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Sonlu bir kategoride bu bölümün sonuçları sonlu önermelerdir ve bir progra
 2. | $F(f)$ tablosunda $F(y)$'nin her elemanı için bir eleman olduğunu ve değerlerin $F(x)$ içinde olduğunu kontrol edin
 3. her $x$ nesnesi için $F(1_x)$ fonksiyonunun birim fonksiyon olduğunu kontrol edin
 4. bileşkesi alınabilen her $f$, $g$ ikilisi için her $i$ değerinde $F(g \circ f)(i) = F(f)(F(g)(i))$ eşitliğini kontrol edin
+:::
+
+::: lean alg:yon-presheaves
 :::
 
 ```go file=examples/F6/yoneda/yoneda.go region=presheaf
@@ -65,6 +68,9 @@ for g := range C.Src { // F(g ∘ f) = F(f) ∘ F(g), in the reversed order
 3. | | $h$ morfizmasını $F(h)(e)$ elemanına gönderin
 :::
 
+::: lean alg:yon-nat
+:::
+
 ```go file=examples/F6/yoneda/yoneda.go region=yoneda
 for y := 0; y < C.Objects; y++ {
     alpha[y] = []int{}
@@ -85,6 +91,9 @@ for y := 0; y < C.Objects; y++ {
 2. her $(x, i)$ nesnesi ve $\mathcal{C}$ kategorisinin her $f \colon y \to x$ morfizması için
 3. | $f$ üzerinde bir $(y, F(f)(i)) \to (x, i)$ morfizması ekleyin
 4. $g$ ve $f$ üzerindeki morfizmaların bileşkesi, hedefi $g$ morfizmasının hedefi olan ve $g \circ f$ üzerindeki morfizmadır
+:::
+
+::: lean alg:yon-elements
 :::
 
 ```go file=examples/F6/yoneda/yoneda.go region=elements

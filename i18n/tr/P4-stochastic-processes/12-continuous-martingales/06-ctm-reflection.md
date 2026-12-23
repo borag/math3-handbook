@@ -1,7 +1,7 @@
 ---
 title: "Yansıma ilkesi"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "70c2bd36"
+source_hash: "f586d414"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,6 +78,9 @@ func Passage(rng *rand.Rand, a, h float64, n int, bridge bool) int {
 ```
 :::
 
+::: lean alg:ctm-passage
+:::
+
 $10^5$ yol ve $3$ tohumuyla, $M_1 \ge 1$ olanların oranı $50$ adım için $0.3163$'tür. Köprü adımı olmadan $0.2821$'dir. Yalnız bir adım için köprü adımıyla $0.3157$, köprü adımı olmadan $0.1598$'dir.
 
 ## Geçiş zamanları
@@ -145,6 +148,9 @@ func LastZero(rng *rand.Rand, n int) (last int) {
     return last
 }
 ```
+:::
+
+::: lean alg:ctm-last-zero
 :::
 
 ::: check chk:ctm-reflection

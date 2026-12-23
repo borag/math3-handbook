@@ -1,7 +1,7 @@
 ---
 title: İndirgeme bağıntıları ve diferansiyel denklemler
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "333e5ce2"
+source_hash: "a5a1fbfb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $(1, 4)$ ve $(0, 2)$ başlangıçları için $a_{n+2} = 4a_{n+1} - 4a_n$ bağın
 
 Aynı argüman fonksiyonlar için de işler. $C^\infty$, $\mathbb{R} \to \mathbb{C}$ pürüzsüz fonksiyonların uzayı olsun; bu, $x \cdot g = g'$ ile bir $\mathbb{C}[x]$-modülüdür ve türevi $D$ ile yazarız.
 
-::: proposition prop:pidm-exp-jordan ($(D - \lambda)^m g = 0$ denkleminin çözümleri)
+::: proposition prop:pidm-exp-jordan ($(D - \lambda)^m g = 0$ denkleminin çözümleri) {lean="none: the proof needs the Jordan normal form, which Mathlib does not have"}
 $\lambda \in \mathbb{C}$ ve $m \geq 1$ için
 $$ \{ g \in C^\infty : (D - \lambda)^m g = 0 \} = \{ p(t)e^{\lambda t} : p \in \mathbb{C}[t], \ \deg p < m \} . $$
 Dolayısıyla $\lambda_i$ farklı olmak üzere monik $f = \prod (x - \lambda_i)^{m_i}$ için $f(D)g = 0$ denkleminin çözümlerinin tabanı $0 \leq j < m_i$ için $t^je^{\lambda_it}$ fonksiyonlarıdır ve çözümler $\deg f$ boyutlu bir uzay oluşturur.

@@ -1,7 +1,7 @@
 ---
 title: "Gömmeler"
 source: content/T2-algebraic-number-theory/01-number-fields/04-nfld-embeddings.md
-source_hash: "c2786b00"
+source_hash: "3377101f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \prod_{i=1}^{n} (x - \sigma_i(\alpha)) = m_\alpha(x)^{n/d} . $$ {#eq:nfld-cha
 ::: proof
 1. $f$ polinomu, karakteristiği $0$ olan bir cisim üzerinde indirgenemezdir, dolayısıyla katlı kökü yoktur (A5, @thm:sepn-char-zero) ve $\mathbb{C}$ içinde $n$ farklı kökü vardır. Her $i$ için $\mathbb{Q}[x]$ üzerindeki $u(x) \mapsto u(\theta_i)$ dönüşümü $f$'yi $0$'a gönderir. @eq:nfld-presentation gereğince bu, $\sigma_i(\theta) = \theta_i$ olan bir $\sigma_i \colon K \to \mathbb{C}$ homomorfizması verir. $\sigma(\theta)$ bilindiğinde bir $\sigma$ gömmesi de bilinir, çünkü $u \in \mathbb{Q}[x]$ için $\sigma(u(\theta)) = u(\sigma(\theta))$ olur. $f(\sigma(\theta)) = \sigma(f(\theta)) = 0$ olduğundan $\sigma(\theta)$ değeri $\theta_i$'lerden biridir.
 2. $P(x)$ soldaki çarpım olsun. $u \in \mathbb{Q}[x]$ olmak üzere $\alpha = u(\theta)$ yazın. O zaman $P(x) = \prod_i (x - u(\theta_i))$, $f$'nin köklerine göre simetriktir, dolayısıyla katsayıları $\mathbb{Q}$'nun içindedir (A5, @cor:splf-symmetric-roots). $P$'nin her $\sigma_i(\alpha)$ kökü $m_\alpha$'nın bir köküdür, çünkü $m_\alpha(\sigma_i(\alpha)) = \sigma_i(m_\alpha(\alpha)) = 0$ olur. $g$, $P$'nin $\mathbb{Q}[x]$ içindeki monik indirgenemez bir çarpanı olsun. $m_\alpha$ ile ortak bir kökü vardır ve ikisi de indirgenemezdir, dolayısıyla $g = m_\alpha$ olur. O zaman $P$, $m_\alpha$'nın bir kuvvetidir ve dereceler $n/d$ üssünü verir.
+:::
+
+::: lean prop:nfld-embeddings
 :::
 
 $m_\alpha$'nın $\mathbb{C}$ içindeki kökleri $\alpha$'nın *eşlenik*leridir. 2. madde gereğince $\sigma_1(\alpha), \dots, \sigma_n(\alpha)$ sayıları, her biri $n/d$ kez olmak üzere, $\alpha$'nın eşlenikleridir. Özel olarak ancak ve ancak $\sigma_i(\alpha)$ sayılarının hepsi birbirinden farklı ise $K = \mathbb{Q}(\alpha)$ olur. @eq:nfld-char-poly eşitliğindeki polinom aynı zamanda $K$ üzerinde $\alpha$ ile çarpmanın karakteristik polinomudur. Bunu görmek için $K$'nin $\mathbb{Q}(\alpha)$ üzerinde bir tabanını seçin. O zaman $K$, $\mathbb{Q}(\alpha)$'nın $n/d$ kopyasının doğrudan toplamıdır ve her kopya üzerinde karakteristik polinom $m_\alpha$'dır (A5, @prop:fext-operator-minpoly). Demek ki $\alpha$'nın izi ve normu şunlardır:
@@ -41,6 +44,9 @@ $\sigma$, $K$'nin bir gömmesi ise $\overline{\sigma}(\alpha) = \overline{\sigma
 $r_1$, $K$'nin gerçek gömmelerinin sayısı, $r_2$ de karmaşık gömme çiftlerinin sayısı olsun. $(r_1, r_2)$ ikilisine $K$ **sayı cisminin imzası** (signature of a number field) denir ve şu geçerlidir:
 $$ r_1 + 2r_2 = n . $$ {#eq:nfld-signature}
 $r_2 = 0$ olan bir sayı cismine **tümüyle gerçek cisim** (totally real field), $r_1 = 0$ olana ise *tümüyle karmaşık cisim* denir.
+:::
+
+::: lean def:nfld-signature
 :::
 
 Tanım hiçbir ilkel eleman kullanmaz. Ama imza bir ilkel elemandan okunabilir: $\sigma_i(K) = \mathbb{Q}(\theta_i)$ olduğundan $\sigma_i$ ancak ve ancak $\theta_i$ gerçek ise gerçektir. Demek ki $r_1$, $\theta$ nasıl seçilirse seçilsin, $f$'nin gerçek köklerinin sayısıdır. @fig:nfld-signature onun bir grafikten nasıl okunacağını gösterir.

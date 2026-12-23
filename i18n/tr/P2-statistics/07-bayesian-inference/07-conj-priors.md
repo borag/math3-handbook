@@ -1,7 +1,7 @@
 ---
 title: "Bir önsel seçmek"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "5ecdd674"
+source_hash: "367ca968"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $g$ pürüzsüz, kesin monoton ve $g' \ne 0$ olmak üzere $\phi = g(\theta)$ ols
 $h = g^{-1}$ olmak üzere $\theta = h(\phi)$ yazın. $\phi$ cinsinden log-olabilirlik $\ell(h(\phi))$ olur, dolayısıyla skoru $\ell'(h(\phi)) h'(\phi)$ olur. Bilgi, skorun varyansıdır, bu yüzden $I_\phi(\phi) = I_\theta(h(\phi)) h'(\phi)^2$ ve
 $$ \sqrt{I_\phi(\phi)} = \sqrt{I_\theta(h(\phi))} \, |h'(\phi)| . $$
 Sağ taraf, yoğunluklar için değişken değiştirme formülünden, $\theta$'nın yoğunluğu $\sqrt{I_\theta}$ olduğunda $\phi = g(\theta)$'nın yoğunluğudur. İki taraf da uygun olmayabilir; eşitlik, fonksiyonlar arasındaki bir eşitlik olarak geçerlidir.
+:::
+
+::: lean prop:conj-jeffreys-invariant
 :::
 
 ::: example ex:conj-jeffreys-cases (Üç Jeffreys önseli)

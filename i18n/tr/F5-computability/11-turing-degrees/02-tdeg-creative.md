@@ -1,7 +1,7 @@
 ---
 title: Yaratıcı ve üretken kümeler
 source: content/F5-computability/11-turing-degrees/02-tdeg-creative.md
-source_hash: "cf0c9859"
+source_hash: "52df77af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\overline{K}$ h.s. değildir ve ispat bundan fazlasını gösterir. $\overline{
 Şunu her $e$ için sağlayan tam hesaplanabilir bir $p$ varsa $Y \subseteq \mathbb{N}$ kümesine **üretken** (productive) denir:
 $$ W_e \subseteq Y \implies p(e) \in Y \setminus W_e . $$
 Böyle bir $p$, $Y$ için bir *üretken fonksiyon*dur. $\overline{C}$ üretkense, h.s. bir $C$ kümesine **yaratıcı** (creative) denir.
+:::
+
+::: lean def:tdeg-creative
 :::
 
 Üretken bir $Y$ kümesi h.s. değildir: $Y = W_e$ ise $p(e) \in Y \setminus W_e = \emptyset$ olur. Bu yüzden yaratıcı bir küme karar verilebilir değildir (@thm:cenum-complement). @fig:tdeg-productive içindeki resim tanımı gösterir.
@@ -28,6 +31,9 @@ $\mathbb{N}$ içinde üretken bir $Y$ kümesi. $W_e \subseteq Y$ olan her h.s. $
 ::: proof
 1. @prop:cenum-k-ce gereğince $K$ h.s.'dir. $W_e \subseteq \overline{K}$ olsun. $e \in W_e$ ise $\varphi_e(e)$ tanımlıdır, yani $e \in K$ olur. Bu da $W_e \subseteq \overline{K}$ ile çelişir. Demek ki $e \notin W_e$ ve aynı $e \in W_e \iff e \in K$ denkliğinden $e \notin K$ olur.
 2. $f$, $Y$'yi $Z$'ye indirgesin ve $p$, $Y$ için üretken olsun. s-m-n teoremi (@thm:halt-smn) gereğince şöyle bir tam hesaplanabilir $g$ vardır: $P_{g(e)}$ programı $x$ girdisinde $P_e$ programını $f(x)$ üzerinde çalıştırır. O zaman $W_{g(e)} = f^{-1}(W_e)$ olur. $W_e \subseteq Z$ olsun. O zaman $W_{g(e)} \subseteq f^{-1}(Z) = Y$ olur, dolayısıyla $z = p(g(e))$ sayısı $Y \setminus W_{g(e)}$ içindedir. Buradan $f(z) \in Z$ çıkar. $z \notin f^{-1}(W_e)$ olduğundan $f(z) \notin W_e$ olur. Yani $f \circ p \circ g$, $Z$ için üretkendir. İkinci iddia için @prop:rice-transitive gereğince $\overline{C} \le_m \overline{D}$ olur.
+:::
+
+::: lean prop:tdeg-k-creative
 :::
 
 Demek ki $K \le_m D$ olan her h.s. $D$ kümesi yaratıcıdır, örneğin $K_0$. Sonraki sonuç, mantıkta yaratıcı kümeler bulur.

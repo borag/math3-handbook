@@ -1,7 +1,7 @@
 ---
 title: "Yenileme ödülü ve kendini yenileyen süreçler"
 source: content/P4-stochastic-processes/07-renewal-theory/06-renw-reward.md
-source_hash: "059e5311"
+source_hash: "083e59aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Birçok ödül, bir kuyruğun boş olduğu süre gibi, zamanla büyür. Sıradak
 $(Q_t)_{t \ge 0}$, değerleri ölçülebilir bir $E$ uzayında olan ve $(t, \omega) \mapsto Q_t(\omega)$ dönüşümü ölçülebilir olan bir süreç olsun.
 $$ \big( X_n, \ (Q_{S_{n-1} + s})_{0 \le s < X_n} \big) , \quad n \ge 1 , $$
 döngüleri bağımsız ve aynı dağılımlı olacak biçimde bir $(S_n)$ yenileme süreci varsa, bu sürece **kendini yenileyen süreç** (regenerative process) denir. $S_n$ zamanları onun *kendini yenileme zamanları*dır.
+:::
+
+::: lean def:renw-regenerative
 :::
 
 $A_t$ yaşı ve $R_t$ kalan ömrü kendini yenileyen süreçlerdir. $x$'ten başlayan ve zamanın bir basamak fonksiyonu olarak çizilen pozitif kalıcı bir zincir de öyledir: döngüler onun gezintileridir (@prop:cmc-excursions-iid).

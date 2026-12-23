@@ -1,7 +1,7 @@
 ---
 title: Hiyerarşide indis kümeleri
 source: content/F5-computability/10-arithmetical-hierarchy/02-ahier-index-sets.md
-source_hash: "dbd3b634"
+source_hash: "3a163251"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm 8, $\mathrm{Tot}$, $\overline{\mathrm{Tot}}$ ve $\mathrm{Fin} = \{ e : W
 
 ::: definition def:ahier-complete (Tam küme)
 $\Gamma$, $\Sigma_n$ ya da $\Pi_n$ olsun. $\Gamma$ içindeki her $B$ kümesi için $B \le_m A$ oluyorsa, $\Gamma$ içindeki $A$ kümesine **$\Gamma$-tam** ($\Gamma$-complete) küme denir.
+:::
+
+::: lean def:ahier-complete
 :::
 
 @exr:rice-k-complete gereğince $K$ kümesi $\Sigma_1$-tamdır, dolayısıyla $\overline{K}$ kümesi $\Pi_1$-tamdır. $\mathrm{Cof} = \{ e : W_e \text{ sonlu tümleyenlidir} \}$ olmak üzere,

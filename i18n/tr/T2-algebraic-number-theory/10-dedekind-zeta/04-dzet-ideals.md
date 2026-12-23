@@ -1,7 +1,7 @@
 ---
 title: "İdealleri saymak"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "c6ab0db6"
+source_hash: "4157e1c8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ $$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K .
 İşaretlerin $2^{r_1}$ seçimi vardır.
 :::
 
+::: lean lem:dzet-cone
+:::
+
 $F_1$ kümesi, logaritmanın bir Lipschitz dönüşümü olmadığı $0$'a yaklaşır. $\rho$ koordinatı bundan kaçınır, çünkü $\Phi_\eta$, $\rho = 0$'da da pürüzsüzdür.
 
 ::: example ex:dzet-cones (Üç koni)
@@ -65,6 +68,9 @@ $\mathbb{Q}(\sqrt2)$ için $F$ konisi ve $j_K(\mathbb{Z}[\sqrt2])$ kafesi. Daha 
 
 ::: definition def:dzet-counting-function (İdeal sayma fonksiyonu)
 Bir $K$ sayı cismi ve bir $X > 0$ gerçek sayısı için $I_K(X)$, $\mathcal{O}_K$'nin $\operatorname{N}\mathfrak{a} \leq X$ olan sıfırdan farklı $\mathfrak{a}$ ideallerinin sayısı olsun. $I_K$ fonksiyonuna $K$'nin **ideal sayma fonksiyonu** (ideal counting function) denir. Bir $C$ ideal sınıfı için $I_C(X)$, bunlardan $C$'nin içinde olanların sayısı olsun.
+:::
+
+::: lean def:dzet-counting-function
 :::
 
 Bu sayılar @prop:idfn-finite gereğince sonludur. Şunu koyuyoruz:
@@ -84,6 +90,9 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ ve } \m
 $t = (X\operatorname{N}\mathfrak{b})^{1/n}$ olsun. O zaman $t \geq 1$'dir. $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ ve $tF = F$ olduğundan sağdaki küme $j_K(\mathfrak{b}) \cap tF_1$'dir. Şimdi @thm:dzet-lattice-count, $F_1$'e ve eş hacmi $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ olan (@thm:geon-covolume) $j_K(\mathfrak{b})$ kafesine uygulanır. Ana terim şudur:
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 Hata en çok bir sabit çarpı $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$'dir. $w_K$'ye bölüyoruz. Sonlu sayıda sınıf vardır (@thm:fcls-finite), dolayısıyla tek bir $A$ sabiti hepsi için yeter. Son iddia, $h_K$ sınıf üzerinden toplamdır.
+:::
+
+::: lean thm:dzet-ideal-count
 :::
 
 Ana terim sınıfa bağlı değildir. Demek ki limitte $h_K$ sınıfın her biri, ideallerden aynı payı içerir.

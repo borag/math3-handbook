@@ -1,7 +1,7 @@
 ---
 title: Model problem
 source: content/C1-numerical-analysis/08-iterative-methods/01-itm-model.md
-source_hash: "737f4872"
+source_hash: "7b7dcaef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ $j = 1$ için ilk terim $\sin 0 = 0$'dır ve $j = m$ için son terim $\sin((m + 
 2. Beş noktalı formül, $j$ yönündeki (ızgaranın bir satırı boyunca) ve $i$ yönündeki (bir sütunu boyunca) bir boyutlu formüllerin toplamıdır: $(A_2 u)_{ij} = h^{-2}(2u_{ij} - u_{i, j - 1} - u_{i, j + 1}) + h^{-2}(2u_{ij} - u_{i - 1, j} - u_{i + 1, j})$. $u = v_{kl}$ için birinci kısım, $i$ sabitken $j$ yönüne uygulanan madde 1 gereğince $\lambda_k v_{kl}$'dir, ikinci kısım ise $\lambda_l v_{kl}$'dir. $m^{2}$ tane $v_{kl}$ vektörü ortogonaldir, çünkü $v_k$ vektörleri simetrik $A_1$ matrisinin farklı özdeğerlerine ait özvektörlerdir ve $v_{kl}$, $j$ yönünde $v_k$ ile $i$ yönünde $v_l$'nin çarpımıdır. Dolayısıyla $\mathbb{R}^{n}$ için bir taban oluştururlar ve başka özdeğer yoktur.
 
 3. İki matris de pozitif özdeğerli simetrik matrislerdir, yani pozitif tanımlıdır ve $\kappa_2$ en büyük özdeğerin en küçüğe oranıdır. $A_1$ için bu oran $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$'dir. $m\pi h/2 = \pi/2 - \pi h/2$ olduğundan pay $\cos^{2}(\pi h/2)$ olur ve bölüm $\cot^{2}(\pi h/2)$'dir. $A_2$ için bölüm $2\lambda_m / 2\lambda_1$ olup aynı sayıdır. Son olarak küçük $x$ için $\cot x \approx 1/x$'tir.
+:::
+
+::: lean prop:itm-laplacian-eigen
 :::
 
 @fig:itm-eigenvectors, $m = 7$ için üç özvektörü gösterir. Bölüm 5'in diliyle özvektörler ayrık sinüs dalgalarıdır ve $k$ indisi bir frekanstır.

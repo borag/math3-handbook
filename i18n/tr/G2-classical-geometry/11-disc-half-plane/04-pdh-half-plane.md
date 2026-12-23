@@ -1,7 +1,7 @@
 ---
 title: Yarı düzlem
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "599829cc"
+source_hash: "07777048"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Birim çemberi bir doğruya götüren bir Möbius dönüşümü, diski bir yarı
 
 ::: definition def:pdh-half-plane (Yarı düzlem modeli)
 $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ ve $\psi(z) = i (1 + z)/(1 - z)$ olsun. $\mathbb{D}$'nin $d(\psi z, \psi w) = d(z, w)$ uzaklığıyla donatılmış ve doğruları $\mathbb{D}$'nin doğrularının görüntüleri olan $\mathbb{U}$ kümesine **yarı düzlem modeli** (half-plane model) denir.
+:::
+
+::: lean def:pdh-half-plane
 :::
 
 $\psi$'ye Cayley dönüşümü deriz. $\mathbb{U}$'nun ideal noktaları gerçek sayılar ve $\infty$ noktasıdır.

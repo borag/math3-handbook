@@ -1,7 +1,7 @@
 ---
 title: "Devirli kodlar ideallerdir"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "0e14ab5d"
+source_hash: "5ab5fd74"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $R_n$'nin bir $C$ alt kümesi, ancak ve ancak $R_n$'nin bir [[ideal|ideali]] ise
 $C$ devirli bir kod ve $c \in C$ olsun. @eq:cycc-shift gereğince $xc \in C$'dir, dolayısıyla her $i \ge 0$ için $x^i c \in C$ olur. $C$ doğrusal olduğu için bütün $a_i \in \mathbb{F}_q$ değerleri için $\sum_i a_i x^i c$'yi içerir. Demek ki her $a \in R_n$ için $ac \in C$'dir. $C$ bir alt uzay olarak farklar altında kapalıdır ve boş değildir. @prop:rng-ideal-test gereğince bir idealdir.
 
 Tersine, bir ideal toplamlar altında ve $\mathbb{F}_q$'daki sabitlerle çarpma altında kapalıdır, dolayısıyla bir alt uzaydır. $x$ ile çarpma, yani kaydırma altında da kapalıdır.
+:::
+
+::: lean thm:cycc-ideals
 :::
 
 ## Her kod için bir polinom
@@ -52,6 +55,9 @@ $C$, uzunluğu $n$ ve üreteç polinomu, derecesi $r$ olan $g = g_0 + \dots + g_
 1. $J$ bir önceki ispattaki gibi olsun. $c$ kelimesi ancak ve ancak $c(x) \in J = (g)$ ise $C$'dedir.
 2. 1\. madde gereğince $\mathbb{F}_q[x]$'te $c(x) = m(x) g(x)$'tir ve $m$ tek türlü belirlidir. $c \ne 0$ için $\deg m = \deg c - r < n - r$'dir. Tersine, böyle her $m$, derecesi $n$'den küçük bir polinom verir. $m$'de serbest $n - r$ katsayı vardır.
 3. $C \ne \{0\}$ ise $r < n$'dir ve $g$ bir kod kelimesidir. 1\. madde gereğince sıfırdan farklı bir kod kelimesinin derecesi en az $r$'dir. Derecesi $r$ ise ve monikse $g$'nin kendisidir.
+:::
+
+::: lean thm:cycc-generator
 :::
 
 Bütün uzay için $g = 1$'dir. Sıfır kodu için $g = x^n - 1$'dir; bu, $R_n$'de 0'dır ve 3. madde onu dışarıda bırakır.

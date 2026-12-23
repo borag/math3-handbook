@@ -1,7 +1,7 @@
 ---
 title: "Gömmelerle norm ve iz"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/02-nrmd-norm.md
-source_hash: "f329b880"
+source_hash: "2638703e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $m(x)$, $\alpha$'nın $K$ üzerindeki, derecesi $d$ olan minimal polinomu olsun 
 *Madde 3.* Her $\sigma_i(\alpha)$, $\alpha$ ile aynı tam sayı katsayılı monik polinomun bir köküdür. Böyle sayıların toplamları ve çarpımları $\mathbb{Z}$ üzerinde tamdır (A7, @prop:intx-tower). Demek ki $\tau(\operatorname{N}_{L/K}(\alpha))$, $\mathbb{Z}$ üzerinde tamdır ve $\tau$ birebir olduğundan $K$'nin bir elemanı olan $\operatorname{N}_{L/K}(\alpha)$ da öyledir. Aynısı iz için de geçerlidir.
 :::
 
+::: lean prop:nrmd-embeddings
+:::
+
 $\mathbb{Q}$ üzerindeki derecesi $n$ ve gömmeleri $\sigma_1, \dots, \sigma_n$ olan $K$ için bu şunu söyler:
 $$ \operatorname{N}(\alpha) = \prod_{i=1}^n \sigma_i(\alpha) , \qquad \operatorname{Tr}(\alpha) = \sum_{i=1}^n \sigma_i(\alpha) , $$ {#eq:nrmd-absolute}
 ve $\mathcal{O}_K \cap \mathbb{Q} = \mathbb{Z}$ olduğundan *$K$'nin tam sayılarının normu ve izi $\mathbb{Z}$'nin içindedir*.
@@ -58,6 +61,9 @@ $\alpha$, $\mathcal{O}_K$'nin sıfırdan farklı bir elemanı olsun.
 
 1. $\operatorname{N}(\alpha)/\alpha$ sayısı $\mathcal{O}_K$'nin içindedir. Demek ki $\alpha$, $\mathcal{O}_K$ içinde $\operatorname{N}(\alpha)$'yı böler.
 2. $\alpha$ ancak ve ancak $\operatorname{N}(\alpha)$, $1$ ya da $-1$ ise $\mathcal{O}_K$'nin bir birimidir.
+:::
+
+::: lean prop:nrmd-units
 :::
 
 İspat @exr:nrmd-units alıştırmasıdır. $\alpha = 1 + \sqrt 2$ için norm $-1$, ters ise $-(1 - \sqrt 2) = \sqrt 2 - 1$'dir. $\theta = \sqrt[3]{2}$ olmak üzere $\mathbb{Q}(\sqrt[3]{2})$ içinde normu A5, @exr:fext-norm-cubic verir:

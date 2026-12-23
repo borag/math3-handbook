@@ -1,7 +1,7 @@
 ---
 title: "Blackwell teoremi ve anahtar yenileme teoremi"
 source: content/P4-stochastic-processes/07-renewal-theory/04-renw-key.md
-source_hash: "f37395b6"
+source_hash: "a542166d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Başlangıçtan uzakta bir $(t, t + h]$ penceresi ortalama $h / \mu$ yenileme i�
 
 ::: definition def:renw-arithmetic (Aritmetik dağılım)
 Bir $d > 0$ için $\mathbb{P}(X \in \{d, 2d, 3d, \ldots\}) = 1$ ise $X > 0$'ın dağılımı bir *aritmetik dağılım*dır. Böyle $d$'lerin en büyüğü dağılımın *adımı*dır. Aksi hâlde dağılım *aritmetik olmayan* bir dağılımdır.
+:::
+
+::: lean def:renw-arithmetic
 :::
 
 En büyük $d$ vardır: $\mathbb{P}(X = x_0) > 0$ ise böyle her $d$, $x_0, \frac{x_0}{2}, \frac{x_0}{3}, \ldots$ sayılarından biridir ve bunlardan yalnızca sonlu sayıdası, verilmiş pozitif bir sayıya eşit ya da ondan büyüktür. Yoğunluğu olan bir dağılım aritmetik değildir.
@@ -48,6 +51,9 @@ $z : [0, \infty) \to \mathbb{R}$ ve $\delta > 0$ için $\overline z_k$ ve $\unde
 $$ \delta \sum_{k=0}^{\infty} (\overline z_k - \underline z_k) \to 0 \quad \text{şu limitte: } \delta \to 0 . $$ {#eq:renw-dri}
 :::
 
+::: lean def:renw-dri
+:::
+
 O zaman $\delta \sum_k \overline z_k$ üst toplamının ve $\delta \sum_k \underline z_k$ alt toplamının limiti aynıdır ve $\int_0^\infty z(s) \, ds$'dir. Böyle fonksiyonların toplamları ve katları doğrudan Riemann integrallenebilirdir. Bu, sonlu bir integralden daha sıkı bir koşuldur: her $n \ge 1$ doğal sayısı için $[n, n + 4^{-n})$ üzerinde $1$, başka yerlerde $0$ değerini alan bir fonksiyonun integrali $\frac13$'tür, ama her üst toplamı sonsuzdur.
 
 ::: lemma lem:renw-dri-monotone (Azalan fonksiyonlar)
@@ -56,6 +62,9 @@ $z \ge 0$ azalan olsun; $z(0) < \infty$ ve $\int_0^\infty z(s) \, ds < \infty$ o
 
 ::: proof
 Burada $\overline z_k = z(k \delta)$ ve $\underline z_k \ge z((k + 1) \delta)$'dır. $\delta \, z((k+1) \delta) \le \int_{k \delta}^{(k+1) \delta} z(s) \, ds$ olduğundan $\delta \sum_k \overline z_k$ toplamı en çok $\delta z(0) + \int_0^\infty z(s) \, ds < \infty$'dur. Farklar teleskopik olarak sadeleşir: $\delta \sum_k (\overline z_k - \underline z_k) \le \delta \sum_k \big( z(k \delta) - z((k+1) \delta) \big) \le \delta z(0) \to 0$.
+:::
+
+::: lean lem:renw-dri-monotone
 :::
 
 ## Anahtar yenileme teoremi

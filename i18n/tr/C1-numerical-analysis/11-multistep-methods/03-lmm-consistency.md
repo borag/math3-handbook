@@ -1,7 +1,7 @@
 ---
 title: Tutarlılık
 source: content/C1-numerical-analysis/11-multistep-methods/03-lmm-consistency.md
-source_hash: "ae00b53d"
+source_hash: "f47edb6f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ olur. Bu, $t_{n + k} \le T$ olan bütün $n$ için geçerlidir ve $h \to 0$ iken
 @eq:lmm-constants gereğince $C_0 = \sum_j \alpha_j = \rho(1)$ ve $C_1 = \sum_j j \alpha_j - \sum_j \beta_j = \rho'(1) - \sigma(1)$ olur. Bu yüzden 1. madde, $p = 1$ için @thm:lmm-order-conditions teoremidir. 2. madde için $t = t_n$ yazın ve
 $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \, ds , \qquad y'(t + jh) = y'(t) + r_j , $$
 alın. Burada integralin büyüklüğü en çok $jh \, \omega(kh)$'dir ve $\lvert r_j \rvert \le \omega(kh)$ olur. Bunları @eq:lmm-operator içine koyun. $y(t)$ ve $h y'(t)$ içeren terimlerin çarpanları $C_0 = 0$ ve $C_1 = 0$'dır. Geriye kalan en çok $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$ olur. Son olarak $y'$ kapalı aralıkta sürekli olduğundan [[uniform-continuity|düzgün sürekli]]dir ve $\delta \to 0$ iken $\omega(\delta) \to 0$ olur.
+:::
+
+::: lean prop:lmm-consistency
 :::
 
 2\. madde yalnızca $y \in C^{1}$ ister ve bu, $f$ sürekli olduğunda her zaman geçerlidir. Yakınsaklık ispatında kullandığımız biçim budur: yerel hatalar $o(h)$ olduğundan, $(T - t_0)/h$ adım üzerindeki toplamları 0'a yakınsar.

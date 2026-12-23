@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/02-turing-machines/exercises.md
-source_hash: "9ed5e25b"
+source_hash: "2bf7e7b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -103,4 +103,7 @@ Minsky'nin Post'un etiket problemi hakkındaki makalesini [@minsky1961] okuyun.
 
 ::: exercise exr:turm-lean {level=2 lean=true}
 Mathlib şeritleri `Turing.Tape Γ`, yönleri `Turing.Dir`, hareketleri `Turing.Tape.move` olarak tanımlar. Lean'de, önce sola sonra sağa gitmenin aynı şeridi verdiğini `Turing.Tape.move_left_right` lemmasıyla, önce sağa sonra sola gitmenin de aynı şeridi verdiğini ispatlayın. `Turing.Tape` ile @def:turm-configuration tanımındaki şeritleri karşılaştırın: kafa nerede, boşluk nerede?
+:::
+
+::: lean exr:turm-lean
 :::

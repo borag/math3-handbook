@@ -1,7 +1,7 @@
 ---
 title: Jordan biçiminin varlığı
 source: content/A2-advanced-linear-algebra/06-jordan-form/04-jor-existence.md
-source_hash: "28863722"
+source_hash: "3ee81021"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ $T$, $F$ üzerinde sonlu boyutlu $V \neq \{0\}$ uzayında bir operatör olsun ve
 Şimdi $J = J_{k_1}(\mu_1) \oplus \dots \oplus J_{k_s}(\mu_s)$, $T$'nin herhangi bir Jordan biçimi olsun. Bu matris üst üçgendir, bu yüzden $\chi_T = \chi_J = \prod_j (x - \mu_j)^{k_j}$ olur ve madde 1 çıkar. Madde 2 için $J - \lambda I$ blok köşegendir ve blokları $J_{k_j}(\mu_j - \lambda)$'dır. $\mu_j \neq \lambda$ olan blok tersinirdir, $\mu_j = \lambda$ olan blok ise çekirdeği $1$ boyutlu olan $N_{k_j}$ kaydırmasıdır. Yani $\dim \ker (J - \lambda I)$, $\lambda$ özdeğerli blokların sayısıdır. Madde 3 için: bir $p$ polinomu $J$'yi ancak ve ancak her bloğu sıfırlarsa sıfırlar. $J_k(\mu)$ bloğunun minimal polinomu $(x - \mu)^k$'dir, bu yüzden $p$ ancak ve ancak her $(x - \mu_j)^{k_j}$ onu bölerse $J$'yi sıfırlar. Bu özelliği taşıyan en küçük dereceli monik $p$ polinomunda her $\lambda$ için üs, $\lambda$ özdeğerli en büyük bloğun boyutudur.
 :::
 
+::: lean thm:jor-existence
+:::
+
 ::: example ex:jor-existence (İki Jordan biçimi)
 @ex:jor-four örneğindeki $A$ için @ex:jor-chains örneğindeki zincir tabanı bir Jordan tabanıdır. $S = [\, s_1 \mid s_2 \mid s_3 \mid s_4 \,]$ ve $s_1 = (1, 0, 1, 2)$, $s_2 = (0, -1, 0, -1)$, $s_3 = e_1$, $s_4 = e_4$ olmak üzere şu eşitlik vardır:
 $$ S^{-1} A S = J_3(2) \oplus J_1(2) = \begin{bmatrix} 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 & 0 & 2 & 0 \\ 0 & 0 & 0 & 2 \end{bmatrix}. $$
@@ -60,6 +63,9 @@ Teorem, $\chi_T$ ve $m_T$ polinomlarını bir Jordan biçiminden okumamızı sa�
 
 ::: corollary cor:jor-complex (Her karmaşık matrisin bir Jordan biçimi vardır)
 Her $A$ karmaşık kare matrisi bir Jordan matrisine benzerdir: tersinir bir karmaşık $S$ ve bir Jordan matrisi $J$ için $A = S J S^{-1}$.
+:::
+
+::: lean cor:jor-complex
 :::
 
 Bir Jordan tabanı tek olmaktan çok uzaktır. @ex:jor-chains örneğinde $e_1$ yerine $e_1 + e_4$ ya da $2 e_1$ alabiliriz ve $3$ uzunluğunda başka bir zincir elde ederiz. Blokların sırası da serbesttir. Kısım 6.5, blokların kendilerinin değişmediğini ispatlar: sıraları farkıyla yalnızca $T$'ye bağlıdırlar.

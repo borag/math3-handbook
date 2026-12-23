@@ -1,7 +1,7 @@
 ---
 title: "Normal modlar"
 source: content/C8-classical-mechanics/04-small-oscillations/03-sosc-normal-modes.md
-source_hash: "6463d545"
+source_hash: "4491baea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ s_j \cdot T_0s_k = \begin{cases} 1 & \text{eğer } j = k , \\ 0 & \text{eğer
 $\lambda_k$ sayıları, @eq:sosc-secular denkleminin, katlılıklarıyla birlikte kökleridir. $q = \sum_k y_ks_k$ ile kuadratik kısımlar şunlardır:
 $$ T_2 = \tfrac12\sum_k (y_k')^2 , \qquad U_2 = \tfrac12\sum_k \lambda_ky_k^2 , $$ {#eq:sosc-diagonal}
 ve $T_0q'' + U_0q = 0$ denklemleri $k = 1, \dots, n$ için $y_k'' = -\lambda_ky_k$ olur. $U_0$ pozitif tanımlıysa bütün $\lambda_k$'ler pozitiftir.
+:::
+
+::: lean thm:sosc-normal-modes
 :::
 
 Bunu @exr:sosc-normal-modes alıştırmasında ispatlayacaksınız. Fikir, $x \cdot T_0y$'yi iç çarpım olarak kullanmaktır. $C$ Cholesky çarpanıyla $T_0 = CC^{\mathsf T}$ yazın. $x = C^{\mathsf T}q$ koordinatlarında kinetik enerji $\frac12\lVert x'\rVert^2$'dir ve potansiyel enerjinin simetrik matrisi şudur:
@@ -45,12 +48,21 @@ $$ y = \begin{cases} A\cos(\nu t - \delta) & \text{eğer } \lambda = \nu^2 > 0 ,
 Doğrusallaştırılmış sistemin, $\nu > 0$ ve $U_0s = \nu^2T_0s$, $s \ne 0$ olmak üzere, $q(t) = A\cos(\nu t - \delta)\,s$ biçimindeki bir hareketine **normal mod** (normal mode) denir. $s$ sütunu modun biçimidir.
 :::
 
+::: lean def:sosc-normal-mode
+:::
+
 ::: definition def:sosc-normal-frequency (Normal frekans)
 @eq:sosc-secular denkleminin pozitif $\lambda_k$ kökleri için $\nu_k = \sqrt{\lambda_k}$ sayılarına sistemin o denge noktasındaki **normal frekanslar**ı (normal frequencies) denir. Başka bir ad karakteristik frekanslardır.
 :::
 
+::: lean def:sosc-normal-frequency
+:::
+
 ::: definition def:sosc-zero-mode (Sıfır mod)
 $U_0s = 0$ olan bir $s \ne 0$ sütununa **sıfır mod** (zero mode) denir. O zaman $\lambda = 0$, @eq:sosc-secular denkleminin bir köküdür ve bütün $a$ ve $b$ sayıları için $q(t) = (a + bt)s$, doğrusallaştırılmış sistemin bir hareketidir.
+:::
+
+::: lean def:sosc-zero-mode
 :::
 
 @eq:sosc-congruence gereğince frekanslar haritaya bağlı değildir: $\tilde{q} = Jq$ ise $\det(U_0 - \lambda T_0) = (\det J)^2\det(\tilde{U}_0 - \lambda\tilde{T}_0)$'dır. Modun periyodu $2\pi/\nu$'dür.

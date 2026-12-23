@@ -1,7 +1,7 @@
 ---
 title: Üstel aileler
 source: content/P2-statistics/03-point-estimation/06-pest-exponential-families.md
-source_hash: "8b04abe8"
+source_hash: "c73d371d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $$ E_\eta T = A'(\eta) , \qquad \operatorname{Var}_\eta T = A''(\eta) . $$
 İspatı yoğunluklar için yazıyoruz; kütle fonksiyonlarında integralleri toplamlarla değiştirin. $\eta + s$ doğal parametre uzayında kalacak kadar küçük $s$ için şu geçerlidir:
 $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta + s) - A(\eta)} \int h(x) \, e^{(\eta + s) T(x) - A(\eta + s)} \, dx = e^{A(\eta + s) - A(\eta)} , $$
 çünkü son integral, $\eta + s$ parametreli dağılımın toplam kütlesidir. Böylece $T$'nin moment üreten fonksiyonu $M(s) = e^{A(\eta + s) - A(\eta)}$, $s = 0$ civarında sonludur (@def:mgf). O zaman $M$'nin 0'da her mertebeden türevi vardır ve $A(\eta + s) = A(\eta) + \ln M(s)$ için de aynısı geçerlidir. @thm:mgf-moments gereğince $E_\eta T = M'(0) = A'(\eta)$ ve $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$ olur. Böylece $\operatorname{Var}_\eta T = A''(\eta) \ge 0$ ve $A$ dışbükeydir.
+:::
+
+::: lean prop:pest-expfam-moments
 :::
 
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}

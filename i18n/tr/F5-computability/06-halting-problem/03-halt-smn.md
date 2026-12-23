@@ -1,7 +1,7 @@
 ---
 title: s-m-n teoremi
 source: content/F5-computability/06-halting-problem/03-halt-smn.md
-source_hash: "6f0d06fd"
+source_hash: "71bb5cd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Evrensel program, girdi olarak bir program alır. **s-m-n teoremi** (s-m-n theor
 ::: theorem thm:halt-smn (s-m-n teoremi)
 Her $m, n \ge 1$ için ilkel özyinelemeli bir $s^m_n \colon \mathbb{N}^{m + 1} \to \mathbb{N}$ fonksiyonu vardır öyle ki her $e$, her $a \in \mathbb{N}^m$ ve her $y \in \mathbb{N}^n$ için şu geçerlidir:
 $$ \varphi^{(n)}_{s^m_n(e, a)}(y) \simeq \varphi^{(m + n)}_e(a, y). $$ {#eq:halt-smn}
+:::
+
+::: lean thm:halt-smn
 :::
 
 $P_{s^m_n(e, a)}$ programı, ilk $m$ girdisi $a$ olarak sabitlenmiş $P_e$ programıdır. Üç parçada kurulur.

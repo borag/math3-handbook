@@ -1,7 +1,7 @@
 ---
 title: Merkezî basit cebirler
 source: content/A6-modules/13-central-simple-algebras/02-csa-central-simple.md
-source_hash: "0201eebe"
+source_hash: "17b4ad7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $h(xy) = h(x)h(y)$ eşitliğinin iki tarafı da $x$ ve $y$ içinde çift doğrus
 
 Sonraki teoremde $B$ sonsuz boyutlu olabilir, örneğin bir $K \supseteq k$ cismi.
 
-::: theorem thm:csa-tensor (Merkezî basit bir cebirle tensör çarpımları)
+::: theorem thm:csa-tensor (Merkezî basit bir cebirle tensör çarpımları) {lean="none: the ideals and the center of the tensor product need a shortest sum argument on tensors, a long argument that is not in Lean yet"}
 $A$, $k$ üzerinde merkezî basit olsun ve $B$, $k$ üzerinde bir cebir olsun.
 
 1. $A \otimes B$'nin her iki yanlı $J$ ideali $A \otimes I$ biçimindedir. Burada $I = \{ b \in B : 1 \otimes b \in J \}$, $B$'nin iki yanlı bir idealidir.
@@ -67,7 +67,7 @@ $K \supseteq k$ bir cisim olsun ve $A_K = A \otimes K$ olsun. $K$ cismi sağ ça
 
 $A^{\mathrm{op}}$ karşıt halkası (@def:lmod-opposite-ring) aynı skalerlerle $k$ üzerinde bir cebirdir. İki yanlı idealleri ve merkezi $A$'nınkilerle aynıdır, bu yüzden $A$ merkezî basit ise $A^{\mathrm{op}}$ de merkezî basittir.
 
-::: proposition prop:csa-opposite (Merkezî basit bir cebir ve karşıtı)
+::: proposition prop:csa-opposite (Merkezî basit bir cebir ve karşıtı) {lean="none: the proof rests on the simplicity of a tensor product with a central simple algebra, which is not in Lean yet"}
 $A$, $k$ üzerinde merkezî basit olsun ve $\dim_k A = N$ olsun. $a \otimes b \mapsto (x \mapsto axb)$ ile tanımlanan $A \otimes A^{\mathrm{op}} \to \operatorname{End}_k(A)$ dönüşümü bir cebir izomorfizmasıdır. Yani $A \otimes A^{\mathrm{op}} \cong M_N(k)$ olur.
 :::
 
@@ -77,7 +77,7 @@ $f(a)$, $x \mapsto ax$ dönüşümü ve $g(b)$, $x \mapsto xb$ dönüşümü ols
 
 ## Boyut bir karedir
 
-::: proposition prop:csa-dimension-square (Boyut bir karedir)
+::: proposition prop:csa-dimension-square (Boyut bir karedir) {lean="none: the proof needs the base change of a central simple algebra to an algebraic closure, a long argument that is not in Lean yet"}
 $A$, $k$ üzerinde merkezî basit olsun. O zaman bir $n \geq 1$ tam sayısı için $\dim_k A = n^2$ olur. $\bar k$, $k$'nin bir cebirsel kapanışı ise $A \otimes \bar k \cong M_n(\bar k)$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Clifford cebirleri
 source: content/A6-modules/08-tensor-algebras/06-talg-clifford.md
-source_hash: "19fe5197"
+source_hash: "06759ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $\mathbb{R}^2$ üzerinde $q = x^2 + y^2$ için $e_1^2 = e_2^2 = 1$ ve $e_{12}^2 
 
 $e_S$ çarpımlarına bıçak denir.
 
-::: algorithm alg:talg-clifford (İki bıçağın çarpımı)
+::: algorithm alg:talg-clifford (İki bıçağın çarpımı) {lean="none: the proof needs the basis of products of generators of a Clifford algebra, which is not in Lean yet"}
 Girdi: $a_1, \dots, a_n$ ve $\{1, \dots, n\}$ kümesinin iki alt kümesi $S$, $T$. Çıktı: $\sum_i a_i x_i^2$ formunun Clifford cebirinde $e_S e_T = c\, e_{S \triangle T}$ olacak biçimde $c$.
 
 1. $c \gets 1$

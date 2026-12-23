@@ -1,7 +1,7 @@
 ---
 title: "Kesitler ve direkt görüntüler"
 source: content/A10-homological-algebra/13-total-derived-functors/06-tdrf-sheaves.md
-source_hash: "18038f4a"
+source_hash: "702319c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Buradaki bütün demetler değişmeli grup demetleridir. $f\colon X \to Y$ süre
 $$ \mathbf{R}\Gamma(X, -)\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Ab}), \qquad \mathbf{R}f_\ast\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Sh}(Y)) , $$ {#eq:tdrf-sheaf-functors}
 bunların bir $\mathcal{F}$ demetindeki kohomolojisi $H^i(X, \mathcal{F})$ ve $R^if_\ast\mathcal{F}$'dir. $Y$ bir nokta ise bunlar aynı funktördür.
 
-::: corollary cor:tdrf-leray (Bir bileşkenin direkt görüntüleri)
+::: corollary cor:tdrf-leray (Bir bileşkenin direkt görüntüleri) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 Sürekli $f\colon X \to Y$ ve $g\colon Y \to Z$ dönüşümleri için doğal bir $\mathbf{R}(gf)_\ast \cong \mathbf{R}g_\ast \circ \mathbf{R}f_\ast$ izomorfizması vardır. Özel olarak
 $$ \mathbf{R}\Gamma(Y, \mathbf{R}f_\ast\mathcal{F}) \cong \mathbf{R}\Gamma(X, \mathcal{F}) . $$ {#eq:tdrf-leray}
 :::
@@ -23,7 +23,7 @@ $f_\ast$ funktörünün sol eşleniği $f^{-1}$'dir (@thm:shv-image-adjunction).
 
 @thm:tdrf-spectral ile bu, @thm:grss-leray teoreminin Leray spektral dizisini yeniden verir: $2$. sayfa ve limit aynıdır.
 
-::: proposition prop:tdrf-inverse-image (Ters görüntü ve türetilmiş direkt görüntü)
+::: proposition prop:tdrf-inverse-image (Ters görüntü ve türetilmiş direkt görüntü) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 $\mathsf{D}(\mathsf{Sh}(Y))$'deki $\mathcal{G}$ ve $\mathsf{D}^+(\mathsf{Sh}(X))$'teki $\mathcal{F}$ için şu doğal izomorfizma vardır:
 $$ \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(X))}(f^{-1}\mathcal{G}, \mathcal{F}) \cong \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(Y))}(\mathcal{G}, \mathbf{R}f_\ast\mathcal{F}) . $$ {#eq:tdrf-inverse-image}
 :::

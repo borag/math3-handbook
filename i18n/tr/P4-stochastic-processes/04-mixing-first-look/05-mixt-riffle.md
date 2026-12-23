@@ -1,7 +1,7 @@
 ---
 title: "İki desteli karma"
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "825fb989"
+source_hash: "ebe19b9a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir iki desteli karma desteyi iki pakete keser ve onları birbirinin içine dü�
 
 ::: definition def:mixt-riffle (İki desteli karma)
 $n$ kartın bir **iki desteli karma**sı (riffle shuffle), yeni destenin her yerine, bağımsız olarak, hilesiz bir bit verir. Bitlerin $M$ tanesi $0$ ise eski destenin en üstteki $M$ kartı birinci pakettir. Bunlar biti $0$ olan yerlere gider ve öteki $n - M$ kart biti $1$ olan yerlere gider. Her paketin içinde sıra değişmez.
+:::
+
+::: lean def:mixt-riffle
 :::
 
 Demek ki üst paketin büyüklüğü, parametreleri $n$ ve $\frac12$ olan binom dağılımına sahiptir ve bu büyüklük verildiğinde paketleri iç içe geçirmenin bütün yolları eşit olasılıklıdır (@fig:mixt-riffle). $2^n$ bit listesinin her birinin olasılığı $2^{-n}$'dir. $n!$ sıra üzerindeki zincir indirgenemezdir, çünkü tek bir karma herhangi iki komşunun yerini değiştirip geri kalanını olduğu gibi bırakabilir. Aperiyodiktir, çünkü $0 \cdots 0 1 \cdots 1$ bitleri hiçbir şeyi değiştirmez. Permütasyonlar grubu üzerinde rastgele bir yürüyüştür, dolayısıyla düzgün dağılım durağandır.
@@ -28,6 +31,9 @@ $g_1, g_2, \ldots$ aynı dağılımlı, bağımsız rastgele permütasyonlar ols
 
 ::: proof
 İkinci çarpım $h = g_t \cdots g_2 g_1$'in tersidir. $g_i$'ler bağımsız ve aynı dağılımlı olduğundan $h$'nin dağılımı $g_1 g_2 \cdots g_t$'ninkidir. Demek ki ikinci çarpımın dağılımı $(g_1 \cdots g_t)^{-1}$'inkidir. $g \mapsto g^{-1}$ dönüşümü $n!$ permütasyonun birebir örten bir dönüşümüdür. Toplam varyasyon uzaklığının $|\mu(g) - \frac{1}{n!}|$ terimlerinin ve ayrılmanın $n! \, \mu(g)$ oranlarının sırasını değiştirir. Demek ki iki uzaklık da değişmez.
+:::
+
+::: lean lem:mixt-inverse
 :::
 
 Bir karma desteye, yerlerin rastgele bir permütasyonunu uygular. $t$ karmadan sonra deste, aynı dağılımlı $t$ bağımsız permütasyonun bir çarpımıyla hareket ettirilmiş ilk destedir. Hangi sırayla çarptığımızın dağılım için önemi yoktur. Başka bir başlangıçtan çarpımlar sabit tutulan bir permütasyonla çarpılır ve bu da birebir örten bir dönüşümdür. Demek ki $d(t)$ ve $s(t)$, iki desteli karma için de tersi için de, lemmadaki uzaklıklardır.
@@ -113,6 +119,9 @@ func RiffleTV(n, k int) *big.Rat {
     return sum.Mul(sum, big.NewRat(1, 2))
 }
 ```
+:::
+
+::: lean alg:mixt-riffle
 :::
 
 $n = 52$ ile bu, Kısım 4.1'deki tabloyu verir. Testi, fonksiyonu 4 ve 5 kartın karmalarının tam matrisleriyle, ileri karma ve ters karma için, karşılaştırır. Makalenin özeti, $n$ kartı karıştırmak için $\frac32 \log_2 n + \theta$ karmanın gerekli ve yeterli olduğunu söyler [@bayerdiaconis1992]. $n = 52$ için birinci terim $8.55$'tir. Demek ki büyük $n$ için uzaklık bu andan önce 1'e yakın kalır ve onun çevresindeki, genişliği sınırlı bir pencerede 0'ın yakınına düşer. Böyle ani bir düşüşün kendi teorisi vardır ve P14 onunla devam eder.

@@ -1,7 +1,7 @@
 ---
 title: Trigonometri
 source: content/G2-classical-geometry/10-hyperboloid/05-hyb-trigonometry.md
-source_hash: "a83d9b17"
+source_hash: "90e3e014"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:hyb-triangle (Hiperbolik üçgen)
 $\mathbf{H}^2$'nin bir doğru üzerinde olmayan üç $A$, $B$, $C$ noktası ve bunlar arasındaki üç doğru parçasından oluşan şekle **hiperbolik üçgen** (hyperbolic triangle) denir. Kenarları $a = d(B, C)$, $b = d(C, A)$ ve $c = d(A, B)$'dir; $A$, $B$, $C$ köşelerindeki açıları $\alpha$, $\beta$, $\gamma$'dır.
+:::
+
+::: lean def:hyb-triangle
 :::
 
 Her açı $(0, \pi)$ aralığındadır ve üçgen eşitsizliğinde eşitlik olmaz. İspatlarda $x = \cosh a$, $y = \cosh b$ ve $z = \cosh c$ yazarız.
@@ -65,6 +68,9 @@ $c > |a - b|$ olduğundan bu ifade pozitiftir. Böylece $\cos \alpha > \cos(\pi 
 
 ::: definition def:hyb-defect (Eksiklik)
 $\delta = \pi - (\alpha + \beta + \gamma)$ sayısına $\mathbf{H}^2$'deki bir **üçgenin eksikliği** (defect of a triangle) denir.
+:::
+
+::: lean def:hyb-defect
 :::
 
 Eksiklik pozitiftir. Her Hilbert düzleminde açı toplamı en çok $\pi$'dir (@thm:hax-saccheri-legendre) ve $\mathbf{H}^2$'de bu toplam hiçbir zaman $\pi$'ye eşit olmaz. Küre üzerinde açı toplamı $\pi$'yi küresel fazlalık kadar aşar (@def:sph-excess) ve bu fazlalık alana eşittir (@thm:sph-girard). Bölüm 11, eksikliğin hiperbolik bir üçgenin alanı olduğunu ispatlar.

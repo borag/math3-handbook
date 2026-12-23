@@ -1,7 +1,7 @@
 ---
 title: "Spektral aralık"
 source: content/P4-stochastic-processes/04-mixing-first-look/06-mixt-spectral.md
-source_hash: "7a3162e2"
+source_hash: "5ab2ef83"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,10 +38,16 @@ $P$ indirgenemez ve tersinir olsun. Bu zincir için **spektral aralık** (spectr
 $$ \gamma_* = 1 - \lambda_* , \qquad \lambda_* = \max \{ |\lambda_j| : 2 \le j \le N \} . $$
 :::
 
+::: lean def:mixt-spectral-gap
+:::
+
 Demek ki $0 \le \gamma_* \le \gamma$'dır. Tembel bir zincir için bütün özdeğerler negatif değildir ve $\gamma_* = \gamma$'dır. Tembel olmayan bir zincir için $-1$'e yakın bir özdeğer, $\gamma$ büyük olduğu hâlde $\gamma_*$'ı küçük yapabilir. Uzunluğu çift sayı olan bir döngü üzerinde her zaman hareket eden yürüyüşün $-1$ özdeğeri vardır ve $\gamma_* = 0$'dır. Karışma $P$'nin kuvvetleriyle ilgilidir, dolayısıyla onun için önemli olan aralık $\gamma_*$'dır. Sonraki kısmın iletkenliği $\gamma$ ile ilgilidir.
 
 ::: definition def:mixt-relaxation-time (Gevşeme zamanı)
 İndirgenemez, aperiyodik ve tersinir bir zincirin **gevşeme zamanı** (relaxation time) $t_{\mathrm{rel}} = 1/\gamma_*$'dır.
+:::
+
+::: lean def:mixt-relaxation-time
 :::
 
 Ad, bir ortalamanın sönmesinden gelir. $\pi(f) = 0$ ise @eq:mixt-eigenbasis, $\langle P^t f, P^t f \rangle_\pi \le \lambda_*^{2t} \langle f, f \rangle_\pi$ verir ve $\lambda_*^t \le e^{-t/t_{\mathrm{rel}}}$'dir. Demek ki $t_{\mathrm{rel}}$ adım, $\langle \cdot , \cdot \rangle_\pi$'nin normunda, $P^t f$'nin ortalamasından sapmasını en az $e$ çarpanıyla küçültür. Karışma zamanı daha fazlasını ister, çünkü tek bir başlangıçtan dağılımı ister.

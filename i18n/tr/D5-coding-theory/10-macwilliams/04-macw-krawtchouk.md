@@ -1,7 +1,7 @@
 ---
 title: "Krawtchouk polinomları"
 source: content/D5-coding-theory/10-macwilliams/04-macw-krawtchouk.md
-source_hash: "e17924e6"
+source_hash: "3637c06f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ A'_k = \frac{1}{|C|} \sum_{i=0}^{n} A_i K_k(i) \qquad (0 \le k \le n) . $$ {#
 
 ::: proof
 @eq:macw-identity özdeşliğinde $x = 1$ ve $y = z$ koyun. Sağ taraf $|C|^{-1} \sum_i A_i (1 + (q - 1)z)^{n-i} (1 - z)^i$'dir. $z^k$'nin katsayılarını karşılaştırın ve @eq:macw-generating eşitliğini kullanın.
+:::
+
+::: lean thm:macw-krawtchouk
 :::
 
 @eq:macw-word-transform eşitliğinde aynı karşılaştırma, ağırlığı $i$ olan bir $u$ kelimesi için,

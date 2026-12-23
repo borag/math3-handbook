@@ -1,7 +1,7 @@
 ---
 title: Bootstrap testleri
 source: content/P2-statistics/09-bootstrap/08-boot-tests.md
-source_hash: "89803bd7"
+source_hash: "2388f9e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ $$ P_{H_0}(\hat p \le \alpha) = \frac{\lfloor \alpha(B + 1) \rfloor}{B + 1} \le 
 
 ::: proof
 $R$, $T$'nin $B + 1$ değer arasında büyükten küçüğe rankı olsun: $R = 1 + \#\{b : T_b^* > T\}$. Değerler farklı olduğunda $\#\{b : T_b^* \ge T\} = R - 1$ olur, dolayısıyla $\hat p = \frac{R}{B+1}$ olur. Değiştirilebilirlik gereğince $B + 1$ değerin her biri her ranka eşit olasılıkla sahiptir, bu yüzden $R$, $\{1, \dots, B + 1\}$ üzerinde düzgündür. Buradan $P(\hat p \le \alpha) = P(R \le \alpha(B + 1)) = \frac{\lfloor \alpha(B+1) \rfloor}{B + 1}$ bulunur.
+:::
+
+::: lean prop:boot-test-level
 :::
 
 $B = 999$ ve $\alpha = 0.05$ ile düzey tam olarak $\frac{50}{1000} = 0.05$ olur. Koşul ne zaman doğrudur? $T_1^*, \dots, T_B^*$ değerleri, birbirinden ve verilerden bağımsız olarak, $T$'nin $H_0$ altındaki kesin dağılımından çekildiğinde geçerlidir. $H_0$, $T$'nin dağılımını belirlediğinde bu dağılım bilinir. @ex:boot-exponential-test içindeki üstellik testi böyle bir durumdur: $\frac{S}{\bar X}$ her üstel dağılım altında aynı dağılıma sahiptir, bu yüzden uydurulmuş üstel dağılımdan çekmek tam kopyalar verir. İki örneklem testinde ise $H_0$ iki dağılımın biçimlerini açık bırakır, yeniden örnekleme dağılımı $H_0$ altındaki bir dağılımın yalnızca bir kestirimidir ve düzey yaklaşıktır. Hatası, Kısım 5'teki nedenlerle, $m$ ve $n$ büyüdükçe kaybolur.

@@ -1,7 +1,7 @@
 ---
 title: "Halka değişimi"
 source: content/A10-homological-algebra/09-double-filtered/05-dbcx-change-rings.md
-source_hash: "1fe60066"
+source_hash: "ea0f85ca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $f\colon R \to S$ bir halka homomorfizması olsun. Her $S$-modülü bir $R$-modülüdür. $\operatorname{Tor}^R$ ile $\operatorname{Tor}^S$'yi karşılaştırıyoruz. $S$ halkası iki yandan da bir $R$-modülüdür. Demek ki bir $A$ sağ $R$-modülü için $\operatorname{Tor}_q^R(A, S)$ grupları sağ $S$-modülüdür ve bir $B$ sol $R$-modülü için $\operatorname{Ext}_R^q(S, B)$ grupları sol $S$-modülüdür. $q = 0$ için bunlar $A \otimes_R S$ ve, $(sh)(t) = h(ts)$ ile, $\operatorname{Hom}_R(S, B)$'dir.
 
-::: theorem thm:dbcx-change-rings (Halka değişimi)
+::: theorem thm:dbcx-change-rings (Halka değişimi) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $f\colon R \to S$ bir halka homomorfizması olsun. İki **halka değişimi spektral dizisi** (change of rings spectral sequence) vardır.
 
 1. Bir $A$ sağ $R$-modülü ve bir $B$ sol $S$-modülü için
@@ -39,7 +39,7 @@ $x \in R$, sıfır bölen olmayan merkezî bir eleman olsun ve $S = R/xR$ olsun.
 $$ \operatorname{Tor}_0^R(A, S) = A/Ax, \qquad \operatorname{Tor}_1^R(A, S) = \{a \in A : ax = 0\} , $$
 ve $q \geq 2$ için $\operatorname{Tor}_q^R(A, S) = 0$'dır. $A$ bir $S$-modülü ise iki grup da $A$'dır.
 
-::: corollary cor:dbcx-quotient (İki satır)
+::: corollary cor:dbcx-quotient (İki satır) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 $x$, $R$'nin sıfır bölen olmayan merkezî bir elemanı olsun ve $S = R/xR$ olsun. $A$ ve $B$ $S$-modülleri için şu uzun tam diziler vardır:
 $$ \cdots \to \operatorname{Tor}_{n-1}^S(A, B) \to \operatorname{Tor}_n^R(A, B) \to \operatorname{Tor}_n^S(A, B) \xrightarrow{d^2} \operatorname{Tor}_{n-2}^S(A, B) \to \operatorname{Tor}_{n-1}^R(A, B) \to \cdots , $$ {#eq:dbcx-quotient-tor}
 $$ \cdots \to \operatorname{Ext}_S^n(A, B) \to \operatorname{Ext}_R^n(A, B) \to \operatorname{Ext}_S^{n-1}(A, B) \xrightarrow{d_2} \operatorname{Ext}_S^{n+1}(A, B) \to \operatorname{Ext}_R^{n+1}(A, B) \to \cdots . $$ {#eq:dbcx-quotient-ext}

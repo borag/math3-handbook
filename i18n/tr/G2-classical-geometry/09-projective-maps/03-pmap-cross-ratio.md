@@ -1,7 +1,7 @@
 ---
 title: Çapraz oran
 source: content/G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md
-source_hash: "9fe18474"
+source_hash: "3c45df40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $A = [a]$, $B = [b]$, $C = [c]$ ve $D = [d]$ bir doğrunun noktaları olsun; $A$
 $$(A, B; C, D) = \frac{|c\, a|\, |d\, b|}{|c\, b|\, |d\, a|}.$$
 :::
 
+::: lean def:pmap-cross-ratio
+:::
+
 ::: lemma lem:pmap-cross-ratio-coordinates (Bir koordinatta çapraz oran)
 Çapraz oran, $a, b, c, d$ vektörlerine ya da $W$ için seçilen tabana bağlı değildir. $L$'nin noktaları $t \in F$ için $[t : 1]$ ya da $\infty = [1 : 0]$ biçiminde yazılırsa şu eşitlik geçerlidir:
 $$(A, B; C, D) = \frac{(c - a)(d - b)}{(c - b)(d - a)},$$
@@ -25,6 +28,9 @@ burada $\infty$ içeren çarpanlar atılır.
 
 ::: proof
 $a$, $b$, $c$, $d$ vektörlerinin her biri payda bir kez, paydada bir kez bulunur. Bu yüzden bir vektör üzerindeki $\lambda \ne 0$ çarpanı sadeleşir. Matrisi $M$ olan bir taban değişikliği her $|x\, y|$ değerini $\det M$ ile çarpar ve bu çarpanlar da sadeleşir. $x = (s, 1)$ ve $y = (t, 1)$ için $|x\, y| = s - t$ elde ederiz ve bu, formülü verir. $a = (1, 0)$ ise $|c\, a| = |d\, a| = -1$ olur ve bu iki çarpan sadeleşir. Öteki durumlar da aynıdır.
+:::
+
+::: lean lem:pmap-cross-ratio-coordinates
 :::
 
 $A = \infty$, $B = 0$ ve $C = 1$ için formül $(\infty, 0; 1, d) = d$ verir. Yani çapraz oran, $A$, $B$, $C$ noktalarını $\infty$, $0$, $1$ noktalarına yerleştiren koordinat sisteminde $D$'nin koordinatıdır. Özel olarak $(A, B; C, B) = 0$ ve $(A, B; C, C) = 1$ olur.
@@ -37,6 +43,9 @@ $\varphi$ doğrular arasında bir projektif dönüşüm olsun. O zaman $(\varphi
 
 ::: proof
 $A$, $B$, $C$, $D$ noktalarının çapraz oranını $W$'nin $u_1, u_2$ tabanında, görüntülerinin çapraz oranını da $W'$'nün $Tu_1, Tu_2$ tabanında hesaplayın. $Tx$ vektörünün ikinci tabandaki koordinatları, $x$'in birinci tabandaki koordinatlarıyla aynıdır. Bu yüzden dört determinant aynıdır.
+:::
+
+::: lean thm:pmap-cross-ratio-invariant
 :::
 
 $D \mapsto (A, B; C, D)$ fonksiyonu $L$ üzerinde bir koordinat olduğundan, çapraz oranı aynı olan $D$ ve $D'$ noktaları eşittir.
@@ -65,6 +74,9 @@ $-1$ değeri özeldir, çünkü kendi tersidir.
 
 ::: definition def:pmap-harmonic (Harmonik dörtlü)
 Bir doğrunun dört farklı $A$, $B$, $C$, $D$ noktası, $(A, B; C, D) = -1$ olduğunda bir **harmonik dörtlü** (harmonic quadruple) oluşturur. Bu durumda $D$'ye, $C$'nin $A$ ve $B$'ye göre harmonik eşleniği denir.
+:::
+
+::: lean def:pmap-harmonic
 :::
 
 @thm:pmap-six-values gereğince $(B, A; C, D) = -1$ de olur, yani önemli olan $\{A, B\}$ çiftidir, sırası değil. $2$ [[characteristic|karakteristiğinde]] (@def:fld-characteristic) $-1 = 1$ olur ve bir harmonik dörtlü $D = C$ olmasını gerektirirdi. Bu yüzden orada tanımı sağlayan dörtlü yoktur.

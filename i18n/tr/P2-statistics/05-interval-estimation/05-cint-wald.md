@@ -1,7 +1,7 @@
 ---
 title: Olabilirlikten büyük örneklem aralıkları
 source: content/P2-statistics/05-interval-estimation/05-cint-wald.md
-source_hash: "5bdb88fe"
+source_hash: "47872993"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ \Bigl\{ \theta : \lvert g(\hat\theta_n) - g(\theta) \rvert \le \frac{z_{\alph
 
 ::: proof
 Delta yöntemine göre limit dağılım $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$'dir. O zaman $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ değişkeni yaklaşık bir pivottur ve olayın olasılığı, @thm:cint-wald-asymptotic içindeki gibi $1 - \alpha$'ya yakınsar. $g$ kesin artan olduğundan, küme, uçları $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$ olan ve $g$'nin görüntü kümesine kırpılmış aralıktır.
+:::
+
+::: lean prop:cint-variance-stabilizing
 :::
 
 Bu özelliğe sahip bir $g$ dönüşümüne **varyans dengeleyici dönüşüm** (variance-stabilizing transformation) denir. İki durum klasiktir.

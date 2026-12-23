@@ -1,7 +1,7 @@
 ---
 title: "Ayrıntı uzayları"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "03a35268"
+source_hash: "5b6392a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -75,6 +75,9 @@ Toplam, $|\varphi|^2$'nin, $\mathbb{Z}$'ye uzaklığı en çok $2^j R$ olan nokt
 
 ::: definition def:wvlt-conjugate-mirror (Eşlenik ayna filtresi)
 $m_0 = \frac{1}{\sqrt2} \hat h$, @eq:wvlt-cmf eşitliğini sağlıyorsa bir $h \in \ell^2(\mathbb{Z})$ dizisine **eşlenik ayna filtresi** (conjugate mirror filter) denir.
+:::
+
+::: lean def:wvlt-conjugate-mirror
 :::
 
 Filtre katsayıları cinsinden @eq:wvlt-cmf, $h$'nin, çift sayılar kadar ötelemelerine ortogonal olduğunu söyler:

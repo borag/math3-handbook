@@ -1,7 +1,7 @@
 ---
 title: "Verdier'nin bölümü"
 source: content/A10-homological-algebra/11-triangulated-categories/06-tria-verdier.md
-source_hash: "2cdbf374"
+source_hash: "4ddae7a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ TR4: $\alpha\colon X \to Y$ ve $\beta\colon Y \to Z$, $\mathcal{T}/\mathcal{N}$'
 
 ## Ne sıfır olur
 
-::: proposition prop:tria-verdier-kernel (Verdier bölümünün çekirdeği)
+::: proposition prop:tria-verdier-kernel (Verdier bölümünün çekirdeği) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{N}$, $\mathcal{T}$'nin üçgenlenmiş bir alt kategorisi olsun. O zaman ancak ve ancak $X$, $\mathcal{N}$'nin bir nesnesinin direkt toplam terimi ise $Q(X) = 0$ olur. $\mathcal{N}$ kalın ise ancak ve ancak $X \in \mathcal{N}$ ise $Q(X) = 0$ olur.
 :::
 

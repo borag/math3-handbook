@@ -1,7 +1,7 @@
 ---
 title: "Sayı cisimleri"
 source: content/T2-algebraic-number-theory/01-number-fields/02-nfld-fields.md
-source_hash: "290e0c2f"
+source_hash: "f77bce9c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $a$ ve $b$ rasyonel olmak üzere $a + b\sqrt{-26}$ sayıları, $\mathbb{Q}$ üze
 
 ::: definition def:nfld-number-field (Sayı cismi)
 $\mathbb{Q}$'yu içeren ve $\mathbb{Q}$ üzerinde bir vektör uzayı olarak boyutu sonlu olan bir $K$ cismine **sayı cismi** (number field) denir. $n = [K : \mathbb{Q}]$ boyutu $K$'nin derecesidir.
+:::
+
+::: lean def:nfld-number-field
 :::
 
 Derecesi $2$ olan bir sayı cismi bir *kuadratik cisim*, derecesi $3$ olan bir sayı cismi ise bir *kübik cisim*dir. A5, @thm:fext-finite-algebraic gereğince $K$'nin her $\alpha$ elemanı $\mathbb{Q}$ üzerinde cebirseldir ve $m_\alpha$ minimal polinomunun derecesi $n$'yi böler. Kübik bir cisimde bu derece $1$ ya da $3$'tür, dolayısıyla $\mathbb{Q}$'nun dışındaki her eleman cismi üretir.
@@ -50,6 +53,9 @@ Girdi: derecesi $n$ olan monik ve indirgenemez bir $f$ ve derecesi $n$'den küç
 3. | $r_1$ sabit olmadığı sürece: $q$ ve $r$, $r_0$'ın $r_1$ ile bölümündeki bölüm ve kalan olsun ve $(r_0, t_0), (r_1, t_1)$ yerine $(r_1, t_1), (r, t_0 - qt_1)$ koyun
 4. | $t_1/r_1$ değerini döndürün
 5. minimal polinom: $1, u, u^2, \dots$ kuvvetlerini $\mathbb{Q}^n$ içinde vektörler olarak yazın, $u^k = \sum_{i < k} c_iu^i$ olan en küçük $k$'yi bulun ve $x^k - \sum_{i < k} c_ix^i$ polinomunu döndürün
+:::
+
+::: lean alg:nfld-arithmetic
 :::
 
 Her anda $r_0 - t_0u$ ve $r_1 - t_1u$, $f$'nin katlarıdır. Bu başlangıçta geçerlidir ve 3. adım onu korur. Kalanların dereceleri düşer ve en büyük ortak bölenleri $\gcd(f, u) = 1$'dir, çünkü $f$ indirgenemezdir ve $u$'nun derecesi daha küçüktür. Demek ki döngü sabit bir $r_1 \neq 0$ ile biter ve o zaman $K$ içinde $t_1u = r_1$ olur. 5. adım bir $k \leq n$'de durur ve $u(\theta)$ kökü olan en küçük dereceli monik polinomu döndürür; bu, minimal polinomdur (A5, @prop:fext-minpoly-unique).

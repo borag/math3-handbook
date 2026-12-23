@@ -1,7 +1,7 @@
 ---
 title: "Brown köprüsü ve kesirli Brown hareketi"
 source: content/P4-stochastic-processes/09-gaussian-processes/05-gpr-bridge.md
-source_hash: "93257a17"
+source_hash: "8b4ff01d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:gpr-bridge (Brown köprüsü)
 Bir **Brown köprüsü** (Brownian bridge), kovaryansı $\min(s, t) - st$ olan ve yolları hemen hemen kesin olarak sürekli olan merkezlenmiş bir $(X_t)_{0 \le t \le 1}$ Gauss sürecidir.
+:::
+
+::: lean def:gpr-bridge
 :::
 
 $t(1 - t)$ varyansı iki uçta $0$'dır ve $t = \frac12$'de en büyüktür. Köprü, $B_1 = 0$ koşulu altında $[0, 1]$ üzerindeki Brown hareketi olmalıdır. Ama bu olayın olasılığı $0$'dır ve sıfır olasılıklı tek bir olay verildiğindeki koşullu olasılığın kendi başına bir anlamı yoktur (@prop:cexp-borel-kolmogorov). Sıradaki sonuç ifadeyi iki yolla kesinleştirir. Yollar, çarpım σ-cebiriyle $\mathbb{R}^{[0, 1]}$'in elemanlarıdır.
@@ -36,6 +39,9 @@ Bu teorem $y \mapsto Q_y(C)$'nin ölçülebilir olduğunu da gösterir. Bu, @def
 3. $f$, $\mathbb{R}^n$ üzerinde sınırlı olsun ve Lipschitz sabiti $L$ olsun. Bağımsızlık gereğince, $|B_1| \le \varepsilon$ verildiğinde $f(X_{t_1}, \ldots, X_{t_n})$'nin koşullu ortalaması onun ortalamasıdır. Bu olay üzerinde $|B_{t_i} - X_{t_i}| = t_i |B_1| \le \varepsilon$'dur. Dolayısıyla $f(B_{t_1}, \ldots, B_{t_n})$'nin koşullu ortalaması ile $\mathbb{E}[f(X_{t_1}, \ldots, X_{t_n})]$ arasındaki fark en çok $L \varepsilon \sqrt{n}$'dir. Şimdi @thm:wconv-portmanteau teoremini kullanın.
 :::
 
+::: lean prop:gpr-bridge
+:::
+
 Düzenli bir koşullu dağılım, tanımını hiç etkilemeden, tek bir $y$'de değiştirilebilir. $Q_y$ ailesi, $y$'ye sürekli bağlı olan versiyondur ve madde 3, $y = 0$'da onun pozitif olasılıklı koşulların limitiyle uyuştuğunu gösterir (@fig:gpr-bridge).
 
 ::: figure fig:gpr-bridge {fig=p4-gpr-bridge width=1.0 panels=2}
@@ -49,6 +55,9 @@ Brown hareketinin ayrık aralıklar üzerindeki artımları bağımsızdır. Irm
 ::: definition def:gpr-fbm (Kesirli Brown hareketi)
 $0 < H < 1$ olsun. Hurst indeksi $H$ olan bir **kesirli Brown hareketi** (fractional Brownian motion), kovaryansı şu olan merkezlenmiş bir $(X_t)_{t \ge 0}$ Gauss sürecidir:
 $$ K_H(s, t) = \tfrac12 \big( s^{2H} + t^{2H} - |s - t|^{2H} \big) . $$ {#eq:gpr-fbm}
+:::
+
+::: lean def:gpr-fbm
 :::
 
 ::: proposition prop:gpr-fbm (Kesirli Brown hareketi)
@@ -74,6 +83,9 @@ $$ \sum_{j, k} a_j a_k K_H(t_j, t_k) = \frac{1}{2 C_H} \int_{\mathbb{R}} \Big| \
 $$ \mathbb{E}[D_t D_u] = \tfrac12 \big( \mathbb{E}[D_t^2] + \mathbb{E}[D_u^2] - \mathbb{E}[(D_t - D_u)^2] \big) = \tfrac12 \big( t^{2H} + u^{2H} - |t - u|^{2H} \big) . $$
 
 3. Birinci iddia $\frac12(s + t - |s - t|) = \min(s, t)$'dir. İkincisi için kovaryans $K_H(1, n+1) - K_H(1, n)$'dir ve bu, @eq:gpr-fbm-increments ifadesidir. $[0, \infty)$ üzerindeki $x \mapsto x^{2H}$ fonksiyonu $2H > 1$ için kesin dışbükey, $2H = 1$ için doğrusal ve $2H < 1$ için kesin içbükeydir.
+:::
+
+::: lean prop:gpr-fbm
 :::
 
 $H = 0.8$ için ilk iki birim artımın kovaryansı $\frac12(2^{1.6} - 2) \approx 0.516$, $H = 0.3$ için $-0.242$'dir. $H = \frac12$ için sonlu boyutlu dağılımlar Brown hareketininkilerdir (@fig:gpr-fbm).

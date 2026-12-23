@@ -1,7 +1,7 @@
 ---
 title: "Uzunluğu çarpanlara ayırmak"
 source: content/C6-signal-processing/03-discrete-fourier-transform/03-fftp-factoring.md
-source_hash: "a15c2507"
+source_hash: "b2108cf9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Demek ki $N$ uzunluğunda bir dönüşüm, $N_2$ uzunluğunda $N_1$ dönüşümd
 İki indisin çarpımı şudur:
 $$ nk = (n_1 + N_1 n_2)(k_2 + N_2 k_1) = n_1 k_2 + N_2 n_1 k_1 + N_1 n_2 k_2 + N n_2 k_1 . $$
 $N$'ye bölün. Son terim bir tam sayı olur ve 1 çarpanını verir. Öbür üçü $\frac{n_1 k_2}{N}$, $\frac{n_1 k_1}{N_1}$ ve $\frac{n_2 k_2}{N_2}$ verir. Bunu @eq:fftp-dft içinde yerine koyun ve önce $n_2$ üzerinden toplayın. Her $n_1$ için içteki toplam, $k_2$'ye göre $N_2$ uzunluğunda bir dönüşümdür. Her $k_2$ için dıştaki toplam, $k_1$'e göre $N_1$ uzunluğunda bir dönüşümdür.
+:::
+
+::: lean thm:fftp-cooley-tukey
 :::
 
 $e^{-2\pi i n_1 k_2/N}$ çarpanları [döndürme çarpanları]{.idx}dır. Teorem $N_1$ ile $N_2$'nin ortak böleninin olmamasını istemez, bu yüzden $12$ kadar $1024$ ve $9$'u da ayırır. Döndürme çarpanlarını unutursanız aralarında hiçbir ilişki olmayan iki dönüşüm kümesi elde edersiniz: bütün $N_1, N_2 \ge 2$ için sonuç yanlıştır. @thm:fagr-fft, $N_1 = 2$ durumudur. @fig:fftp-factoring, $N = 12$ için iki sırayı gösterir.

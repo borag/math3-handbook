@@ -1,7 +1,7 @@
 ---
 title: Güven elipsoitleri
 source: content/P2-statistics/12-normal-linear-model/08-nlm-ellipsoids.md
-source_hash: "45f06034"
+source_hash: "52276ee6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $$ \frac{(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}X^{\mathsf T
 $F(p, n - p)$ dağılımına sahiptir ve $\boldsymbol{\beta} \in E_\alpha$ olması ancak ve ancak bu oran en çok $F_{p, n-p, \alpha}$ ise olur. $C\boldsymbol{\beta}$ için aynı biçimde $C\hat{\boldsymbol{\beta}} - C\boldsymbol{\beta} \sim \mathcal{N}_q(\mathbf{0}, \sigma^2M)$ kullanılır.
 :::
 
+::: lean prop:nlm-ellipsoid
+:::
+
 Elipsoit, $H_0 : \boldsymbol{\beta} = \mathbf{b}$ için yapılan $F$ testinin reddetmediği $\mathbf{b}$ değerlerinin kümesidir; bu, testler ile güven kümelerinin ikiliğindeki gibidir (@thm:hyt-duality). @eq:nlm-split gereğince aynı küme, $\lVert\mathbf{y} - X\mathbf{b}\rVert^2 \le \operatorname{RSS}(1 + \frac{p}{n - p}F_{p, n-p, \alpha})$ koşulunu sağlayan $\mathbf{b}$ vektörlerinin kümesidir: uyumu en iyi uyumdan çok daha kötü olmayan katsayı vektörleri.
 
 Elipsoidin biçimi $X^{\mathsf T}X$'ten gelir. $\mathbf{u}_1, \dots, \mathbf{u}_p$, $X^{\mathsf T}X$'in $\lambda_1, \dots, \lambda_p$ özdeğerlerine karşılık gelen ortonormal özvektörleri olsun (@cor:principal-axes). $E_\alpha$'nın eksenleri $\mathbf{u}_j$ doğrultusundadır ve $j$. eksenin yarı uzunluğu $\sqrt{p\,s^2F_{p, n-p, \alpha}/\lambda_j}$ olur. Küçük özdeğerler uzun eksenler verir: veri, $\mathbf{u}_j$ boyunca birbirinden farklı olan $\mathbf{b}$ vektörlerini ayırt edemez.
@@ -51,6 +54,9 @@ $\{\mathbf{a}^{\mathsf T}\mathbf{b} : \mathbf{b} \in E_\alpha\}$ aralığı, eli
 $k = p\,s^2F_{p, n-p, \alpha}$ ve $\mathbf{u} = \mathbf{b} - \hat{\boldsymbol{\beta}}$ olsun. $G^{-1} = X^{\mathsf T}X$ pozitif tanımlı olduğundan, $\mathbb{R}^p$ üzerinde $\langle\mathbf{v}, \mathbf{w}\rangle = \mathbf{v}^{\mathsf T}G^{-1}\mathbf{w}$ bir iç çarpımdır. Bu iç çarpımda $\mathbf{a}^{\mathsf T}\mathbf{u} = \langle G\mathbf{a}, \mathbf{u}\rangle$ ve $\langle G\mathbf{a}, G\mathbf{a}\rangle = \mathbf{a}^{\mathsf T}G\mathbf{a}$ olur. Cauchy ve Schwarz eşitsizliği (@thm:cauchy-schwarz) gereğince şu eşitsizlik geçerlidir:
 $$ |\mathbf{a}^{\mathsf T}\mathbf{u}| \le \sqrt{\mathbf{a}^{\mathsf T}G\mathbf{a}}\,\sqrt{\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u}} , $$
 $\mathbf{u}$, $G\mathbf{a}$'nın bir katı olduğunda eşitlik sağlanır. Böylece $\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u} \le k$ koşulu altında $\mathbf{a}^{\mathsf T}\mathbf{u}$'nun en büyük değeri $\sqrt{k\,\mathbf{a}^{\mathsf T}G\mathbf{a}}$ olur ve bu, gölge ile ilgili ifadeyi ispatlar. $\boldsymbol{\beta} \in E_\alpha$ ise $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ her gölgenin içindedir, yani @eq:nlm-scheffe bütün $\mathbf{a}$ için geçerlidir. Tersine, @eq:nlm-scheffe bütün $\mathbf{a}$ için geçerliyse $\mathbf{a} = G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$ alın: $Q = (\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$ olmak üzere $\mathbf{a}^{\mathsf T}G\mathbf{a} = Q$ ve $|\mathbf{a}^{\mathsf T}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})| = Q$ olur. Böylece $Q \le \sqrt{kQ}$ ve $Q \le k$ elde edilir. İki olay eşittir ve birincinin olasılığı @prop:nlm-ellipsoid gereğince $1 - \alpha$'dır.
+:::
+
+::: lean prop:nlm-scheffe-shadows
 :::
 
 Aralıklar, veriye baktıktan sonra seçilenler dahil bütün $\mathbf{a}$ için geçerlidir. Bunun bedeli, $t_{n-p, \alpha/2}$ yerine $\sqrt{p\,F_{p, n-p, \alpha}}$ çarpanının kullanılmasıdır. İlgilenilen bileşimler, $k$ grup ortalamasının [[contrast|kontrastlarının]] oluşturduğu $k - 1$ boyutlu uzay gibi $d$ boyutlu bir alt uzayda yer alıyorsa, aynı ispat $\sqrt{d\,F_{d, n-p, \alpha}}$ çarpanını verir. Henry Scheffé bu yöntemi varyans analizindeki bütün kontrastlar için 1953'te yayımladı [@scheffe1953]. Bölüm 11 onu [[scheffe-method|Scheffé yöntemi]] olarak kullanır (@thm:anova-scheffe).
@@ -87,6 +93,9 @@ olmasının olasılığı en az $1 - \alpha$'dır.
 
 ::: proof
 @prop:nlm-scheffe-shadows içinde $p = 2$ ve $\mathbf{a} = (1, x)$ alın. O zaman @prop:ols-mean-response gereğince $\mathbf{a}^{\mathsf T}G\mathbf{a} = q(x)$ olur. @prop:nlm-scheffe-shadows içindeki olayın olasılığı $1 - \alpha$'dır ve bu olay bandın olayını gerektirir.
+:::
+
+::: lean prop:nlm-working-hotelling
 :::
 
 Bandın içinde kalan bütün doğruların kümesi, $(\beta_0, \beta_1)$ elipsin içinde olan bütün doğruların kümesidir; @fig:nlm-working-hotelling bunu yay için gösteriyor. Bu banda **Working-Hotelling bandı** (Working-Hotelling band) denir; Holbrook Working ve Harold Hotelling tarafından 1929'da verilmiştir [@working1929].

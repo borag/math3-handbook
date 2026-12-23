@@ -1,7 +1,7 @@
 ---
 title: "Çok boyut ve yollar uzayı"
 source: content/P4-stochastic-processes/10-brownian-construction/07-bmc-dimensions.md
-source_hash: "4dd4802d"
+source_hash: "479bca62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{R}^d$'nin her eksenine bir gerçek Brown hareketi koyun. Sonuç eksenle
 
 ::: definition def:bmc-brownian-rd ($\mathbb{R}^d$'de Brown hareketi)
 Değerleri $\mathbb{R}^d$'de olan bir $B = (B^1, \ldots, B^d)$ sürecine, $B^1, \ldots, B^d$ koordinatları bağımsız Brown hareketleriyse **d boyutlu Brown hareketi** (d-dimensional Brownian motion) denir. $x \in \mathbb{R}^d$ için $x + B$ süreci, bu hareketin $x$'te başlatılmış hâlidir.
+:::
+
+::: lean def:bmc-brownian-rd
 :::
 
 Böyle bir süreç vardır: her biri bir Brown hareketi taşıyan $d$ olasılık uzayının çarpımının koordinatlarını alın. $s < t$ için $B_t - B_s$ artımının yoğunluğu $(2 \pi (t - s))^{-d/2} e^{-\lvert x \rvert^2 / (2 (t - s))}$'dir. Yoğunluk yalnızca $\lvert x \rvert$ uzunluğuna bağlıdır ve bu simetri bütün yol için geçerlidir.

@@ -1,7 +1,7 @@
 ---
 title: Varsayımlar sağlanmadığında
 source: content/P2-statistics/12-normal-linear-model/09-nlm-robustness.md
-source_hash: "f027e3b1"
+source_hash: "7b274594"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ E\hat V = G\Big(\sum_{i=1}^n E(e_i^2)\,\mathbf{x}_i\mathbf{x}_i^{\mathsf T}\B
 ::: proof
 1. $(I - H)X = 0$ olduğundan $\mathbf{e} = (I - H)\boldsymbol{\varepsilon}$ ve dolayısıyla $e_i = \sum_j(\delta_{ij} - h_{ij})\varepsilon_j$ olur. Burada $\delta_{ij}$, $i = j$ için 1, diğer durumlarda 0'dır. $\varepsilon_j$ bağımsızdır ve ortalamaları 0'dır, bu yüzden $E\,e_i^2 = \sum_j(\delta_{ij} - h_{ij})^2\sigma_j^2$ olur ve bu formülün kendisidir. Varyanslar eşitse bu, $\sigma^2(1 - 2h_{ii} + \sum_j h_{ij}^2) = \sigma^2(1 - h_{ii})$ olur, çünkü $\sum_j h_{ij}^2 = (H^2)_{ii} = h_{ii}$.
 2. $\hat V$ matrisi, sabit matris katsayılarıyla $e_i^2$ sayılarına göre doğrusaldır. Her terimin beklenen değerini alın.
+:::
+
+::: lean prop:nlm-sandwich
 :::
 
 Bütün $h_{ij}$ küçük olduğunda $E\,e_i^2$, $\sigma_i^2$'ye yakındır ve $\hat V$ ortalamada gerçeğe yakındır. @prop:nlm-large-sample koşulları altında, varyanslar eşit olmasa da sınırlıysa, $\hat\beta_j \pm z_{\alpha/2}\sqrt{\hat V_{jj}}$ aralıklarının kapsaması, varyansların örüntüsü ne olursa olsun, büyük $n$ için $1 - \alpha$'ya yakındır. Halbert White 1980'de bu türden bir sonuç ispatladı ve bununla birlikte eşit olmayan varyanslar için bir test verdi [@white1980].

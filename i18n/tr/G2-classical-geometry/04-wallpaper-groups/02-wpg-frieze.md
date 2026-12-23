@@ -1,7 +1,7 @@
 ---
 title: Yedi friz grubu
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "ecbadcd7"
+source_hash: "e27a0165"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Yedi friz grubu. Her satır, bir bayrağın grup altındaki yörüngesidir. Sold
 
 ::: definition def:wpg-frieze-group (Friz grubu)
 Öteleme vektörlerinin kümesi, $\mathbf{u} \ne 0$ bir vektör olmak üzere $\Lambda = \mathbb{Z}\mathbf{u}$ olan, ayrık bir $G$ izometri grubuna **friz grubu** (frieze group) denir.
+:::
+
+::: lean def:wpg-frieze-group
 :::
 
 @fig:wpg-friezes içindeki en üst satırın grubu $\tau_{(1, 0)}$ tarafından üretilir. Bu bir friz grubudur. @ex:wpg-chessboard içindeki satranç tahtasının grubu bir friz grubu değildir, çünkü birbirinden bağımsız iki ötelemesi vardır. @thm:ipl-leonardo içindeki sonlu gruplar da friz grubu değildir.

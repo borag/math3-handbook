@@ -1,7 +1,7 @@
 ---
 title: "Beta ve binom"
 source: content/P2-statistics/07-bayesian-inference/02-conj-beta-binomial.md
-source_hash: "71d7051c"
+source_hash: "84879d3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $p \sim \operatorname{Beta}(a, b)$ olsun ve $p$ verildiğinde $K$ rastgele deği
 @eq:conj-proportional gereğince, $0 < p < 1$ için,
 $$ \pi(p \mid k) \propto p^{a-1}(1-p)^{b-1} \cdot \binom{n}{k} p^k (1-p)^{n-k} \propto p^{a+k-1}(1-p)^{b+n-k-1} . $$
 Sağ taraf, bir sabit çarpan farkıyla, $a + k$ ve $b + n - k$ parametreli beta yoğunluğudur. Orantılı olan iki yoğunluk eşittir, çünkü ikisinin de integrali 1'dir. $k$ başarılı bir Bernoulli denemeleri dizisinin olabilirlik fonksiyonu $p^k(1-p)^{n-k}$'dir. Bunun binom olabilirlik fonksiyonundan tek farkı $\binom nk$ çarpanıdır.
+:::
+
+::: lean thm:conj-beta-binomial
 :::
 
 Güncelleme, başarı sayısını $a$'ya, başarısızlık sayısını $b$'ye ekler. Yani $a$ ve $b$, daha önceki başarıların ve başarısızlıkların sayısı gibi davranır ve $a + b$, önselin gözlem birimleriyle ağırlığıdır. $\operatorname{Beta}(1, 1)$ önseli düzgündür ve her türden birer tane olmak üzere iki gözlem yerine geçer.
@@ -75,6 +78,9 @@ Düzgün önsel ile $n$ bağımsız denemede $k$ başarıdan sonra, $(n + 1)$'in
 
 ::: proof
 Sonsal dağılım $\operatorname{Beta}(k + 1, n - k + 1)$'dir ve ortalaması $\frac{k+1}{n+2}$'dir. $p$ ve veri verildiğinde $(n + 1)$'inci deneme $p$ olasılığıyla başarılı olur, bu yüzden öngörü olasılığı $\int_0^1 p \, \pi(p \mid k) \, dp = E(p \mid k)$'dir.
+:::
+
+::: lean prop:conj-rule-of-succession
 :::
 
 20 tohumda 14 çimlenmeden sonra kural $\frac{15}{22} = 0.682$ verir. $n$ denemede $n$ başarıdan sonra kural 1 değil, $\frac{n+1}{n+2}$ verir. Laplace'ın 1774 tarihli makalesi, beyaz bilet oranı bilinmeyen bir torbadan çekilen biletler için bu problemi çözer [@laplace1774; @stigler1986, Bölüm 3]. Kural düzgün bir önsel varsayar ve ancak bu varsayım kadar iyidir.

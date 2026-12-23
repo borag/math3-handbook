@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyineleme"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "a0b98fb9"
+source_hash: "59edc9a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ h(x, 0) = f(x), \qquad h(x, y + 1) = g(x, y, h(x, y)). $$ {#eq:prec-schema}
 Bir $a$ sayısı ve $g \colon \mathbb{N}^2 \to \mathbb{N}$ için $h = \operatorname{Rec}(a, g) \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu $h(0) = a$ ve $h(y + 1) = g(y, h(y))$ ile verilir.
 :::
 
+::: lean def:prec-primitive-recursion
+:::
+
 Sabit her $x$ için $y \mapsto h(x, y)$ dizisi bir başlangıç değeri ve bir kuralla tanımlanır. Bu yüzden @prop:recursion-unique, @eq:prec-schema denklemini sağlayan en çok bir fonksiyon olduğunu gösterir. Böyle bir fonksiyon vardır: önce $h(x, 0)$'ı, sonra $h(x, 1)$'i hesaplayın ve böyle devam ederek $h(x, y)$'ye kadar gidin, son değeri $h(x, y)$ olarak alın. Bu döngü, şemanın algoritmasıdır. @fig:prec-schema, bu döngüyü aşağıda tanımlanan çarpma için çalıştırır.
 
 ::: figure fig:prec-schema {fig=f5-prec-schema width=1.0}
@@ -22,6 +25,9 @@ Sabit her $x$ için $y \mapsto h(x, y)$ dizisi bir başlangıç değeri ve bir k
 
 ::: definition def:prec-primitive-recursive (İlkel özyinelemeli fonksiyon)
 @def:prec-initial içindeki başlangıç fonksiyonlarını içeren, bileşke altında ve @def:prec-primitive-recursion içindeki iki biçimiyle ilkel özyineleme altında kapalı olan en küçük fonksiyon sınıfının elemanlarına **ilkel özyinelemeli fonksiyonlar** (primitive recursive functions) denir.
+:::
+
+::: lean def:prec-primitive-recursive
 :::
 
 “En küçük” şu demektir: bir fonksiyon, ancak ve ancak $\operatorname{zero}$, $\operatorname{succ}$, izdüşümler, bileşke ve $\operatorname{Rec}$'in iki biçiminden kurulan bir terim onu gösteriyorsa ilkel özyinelemelidir. Terimlerin gösterdiği fonksiyonlar kümesi başlangıç fonksiyonlarını içerir ve kurallar altında kapalıdır. Bu özelliklere sahip her sınıf da onu içerir. Her ilkel özyinelemeli fonksiyonun bir özelliğe sahip olduğunu ispatlamak için başlangıç fonksiyonlarının bu özelliğe sahip olduğunu ve kuralların onu koruduğunu göstermek yeterlidir. Bu, *terimler üzerinde tümevarımdır* ve bu bölümdeki ispatların çoğu onu kullanır.
@@ -45,6 +51,9 @@ Her biri için, adımı daha önce ele alınmış fonksiyonlarla ifade eden bir 
 - $|x - y| = (x \mathbin{\dot -} y) + (y \mathbin{\dot -} x)$, $\min(x, y) = x \mathbin{\dot -} (x \mathbin{\dot -} y)$ ve $\max(x, y) = x + (y \mathbin{\dot -} x)$ birer bileşkedir.
 
 Her denklem, soldaki fonksiyonun tanımı gereğince geçerlidir. Örneğin $x \mathbin{\dot -} (y + 1) = (x \mathbin{\dot -} y) \mathbin{\dot -} 1$. @prop:recursion-unique gereğince özyineleme o fonksiyonu tanımlar.
+:::
+
+::: lean prop:prec-arithmetic
 :::
 
 Bir terim bir ağaçtır ve @fig:prec-tree, $\operatorname{mult}$ terimini çizer. İç düğümleri kurallardır, yaprakları başlangıç fonksiyonlarıdır. Aynı fonksiyonun başka terimleri de vardır. Örneğin $\operatorname{mult} \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)$ da değişme özelliği gereğince $x \cdot y$'yi gösterir ama onu başka bir yolla hesaplar.

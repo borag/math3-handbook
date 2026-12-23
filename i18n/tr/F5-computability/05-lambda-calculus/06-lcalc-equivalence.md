@@ -1,7 +1,7 @@
 ---
 title: "λ-tanımlanabilir fonksiyonlar"
 source: content/F5-computability/05-lambda-calculus/06-lcalc-equivalence.md
-source_hash: "03b1902b"
+source_hash: "b8b40d42"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için, 
 
 1. $f(n) = m$ ise $F c_n =_\beta c_m$;
 2. $f(n)$ tanımsız ise $F c_n$ teriminin β-normal biçimi yoktur.
+:::
+
+::: lean def:lcalc-definable
 :::
 
 $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ teriminin *baş redeksi* $(\lambda u.\, M) N$'dir. Bu, en soldaki en dıştaki redekstir ve başka bir redeks üzerindeki bir adım onu baş redeks olarak bırakır.

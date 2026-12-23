@@ -1,7 +1,7 @@
 ---
 title: Teklik ve benzerlik
 source: content/A2-advanced-linear-algebra/06-jordan-form/05-jor-uniqueness.md
-source_hash: "c18ba1ae"
+source_hash: "9132e07a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ boyutu tam $k$ olanların sayısı ise $r_{k-1}(\lambda) - 2 r_k(\lambda) + r_{k
 
 ::: proof
 $(J - \lambda I)^k$ matrisi, $J_{k_j}(\mu_j - \lambda)^k$ bloklarından oluşan blok köşegen bir matristir. Rankı, blokların ranklarının toplamıdır. $\mu_j \neq \lambda$ ise blok tersinirdir ve her $k$ için rankı $k_j$'dir. $\mu_j = \lambda$ ise blok $N_{k_j}^k$ olur. Bu blok, $i > k$ için $e_i$'yi $e_{i-k}$'ye, $i \leq k$ için $0$'a gönderir. Dolayısıyla rankı $\max(k_j - k, 0)$'dır. $r_{k-1}(\lambda) - r_k(\lambda)$ farkında tersinir bloklar birbirini götürür. $\mu_j = \lambda$ olan bir blok $\max(k_j - k + 1, 0) - \max(k_j - k, 0)$ ekler. Bu değer $k_j \geq k$ ise $1$, değilse $0$'dır. Bu, ilk formülü ispatlar. İkinci formül, $k$ için ilk formülden $k + 1$ için ilk formülün çıkarılmasıdır.
+:::
+
+::: lean thm:jor-uniqueness
 :::
 
 Nilpotent bir $N$ için teorem, @prop:jor-dot-rows ile söylenenin aynısını yeniden söyler: nokta diyagramının $k$. satırında $r_{k-1} - r_k$ nokta vardır. $r_0(\lambda), r_1(\lambda), \dots$ rank dizisi azalır ve $n - a_\lambda$ değerinde durur. Burada $a_\lambda$, $\lambda$'nın cebirsel katlılığıdır. Dizinin farkları da azalır, çünkü boyutu en az $k$ olan blokların sayısı $k$ ile birlikte azalır.

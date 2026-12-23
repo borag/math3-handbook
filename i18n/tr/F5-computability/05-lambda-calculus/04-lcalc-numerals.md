@@ -1,7 +1,7 @@
 ---
 title: "Sayılar, doğruluk değerleri ve ikililer"
 source: content/F5-computability/05-lambda-calculus/04-lcalc-numerals.md
-source_hash: "41ba92ce"
+source_hash: "902cb90a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Church, $n$ sayısını bir şeyi $n$ kez yapma eylemi olarak kodlar.
 $n \in \mathbb{N}$ için $n$'nin **Church sayısı** (Church numeral) şu terimdir:
 $$ c_n = \lambda f x.\, f^n x, $$ {#eq:lcalc-numeral}
 Burada $f^0 x = x$ ve $f^{n + 1} x = f (f^n x)$. Yani $c_0 = \lambda f x.\, x$, $c_1 = \lambda f x.\, f x$ ve $c_2 = \lambda f x.\, f (f x)$.
+:::
+
+::: lean def:lcalc-church-numeral
 :::
 
 Church sayıları normal biçimlerdir. Bu yüzden @thm:lcalc-unique-normal-form gereğince birbirinden farklı iki Church sayısı β-eşit değildir. $c_n F A \twoheadrightarrow_\beta F^n A$ olduğundan işlemler şöyledir:

@@ -1,7 +1,7 @@
 ---
 title: "Kenarları korumak"
 source: content/C6-signal-processing/08-image-processing/06-imgp-total-variation.md
-source_hash: "a4be02dd"
+source_hash: "2b1faccc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $M$ satırlı ve $N$ sütunlu bir $u$ görüntüsü için $(Du)[i, j] \in \mathb
 $$ \big( u[i, j+1] - u[i, j], \; u[i+1, j] - u[i, j] \big) . $$
 Birincisi son sütunda $0$, ikincisi son satırda $0$'dır. $u$'nun **ayrık toplam değişim**i (discrete total variation) şudur:
 $$ \operatorname{TV}(u) = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} |(Du)[i, j]| . $$ {#eq:imgp-tv}
+:::
+
+::: lean def:imgp-total-variation
 :::
 
 Bir satır için bu, @def:bv-variation tanımındaki gibi, $|u[j+1] - u[j]|$'lerin toplamıdır. Yüksekliği $h$ olan bir basamağın değişimi $h$'dir, aynı uçlar arasındaki her monoton rampanınki de öyle. Demek ki bu ölçü rampayı kayırmaz. Karelerin toplamı onu kayırırdı: $n$ eşit parçalı bir rampa için bu toplam $n \cdot (\frac hn)^2 = \frac{h^2}{n}$'dir.

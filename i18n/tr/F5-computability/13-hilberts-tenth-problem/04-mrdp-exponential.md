@@ -1,7 +1,7 @@
 ---
 title: Üs alma Diofant'tır
 source: content/F5-computability/13-hilberts-tenth-problem/04-mrdp-exponential.md
-source_hash: "c19e45d3"
+source_hash: "bffc18c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir polinomun derecesi sabittir, bu yüzden en çok girdilerinin sabit bir kuvve
 
 ::: definition def:mrdp-exponential-diophantine (Üstel Diofant bağıntısı)
 $E$ ve $F$ değişkenlerden ve $\mathbb{N}$ içindeki sabitlerden $+$, $\cdot$ ve $u^v$ ile kurulmak üzere, $R(a) \iff \exists x_1 \cdots \exists x_k \, E(a, x) = F(a, x)$ biçimindeki bir $R \subseteq \mathbb{N}^n$ bağıntısına **üstel Diofant bağıntısı** (exponential Diophantine relation) denir.
+:::
+
+::: lean def:mrdp-exponential-diophantine
 :::
 
 Her Diofant bağıntısı üstel Diofant bağıntısıdır. Sonraki teorem karşıtını verir: her $u^v$ alt terimini, en içtekinden başlayarak, $w = u^v$ olan yeni bir $w$ bilinmeyeni ile değiştirin ve @prop:mrdp-closure önermesini kullanın.
@@ -30,6 +33,9 @@ Tersine, $y = y_k(a)$ ve $x = x_k(a)$ olsun. $N = 2ky$, $u = x_N$ ve $v = y_N$ a
 Adım 2. $n, k \ge 1$ olsun; $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$ ve $M = 2an - n^2 - 1$ alın. O zaman $n + 1$ tabanı için $(2a - 1)^k \le y_{k + 1}(a)$ sınırından $n^k < (2n + 1)^k \le z < M$ olur. @prop:mrdp-congruences önermesinin 3. maddesi, $m = n \le a$ ile, $x_k(a) - y_k(a)(a - n) \equiv n^k \pmod M$ verir. Dolayısıyla $m = n^k$ eşitliği ancak ve ancak $z = y_{k + 1}(n + 1)$, $a = z + n^2 + 1$, $M = 2an - n^2 - 1$, $x = x_k(a)$, $y = y_k(a)$ eşitliklerini ve şu denklemleri sağlayan $z, a, M, x, y, f, g, h$ varsa geçerlidir:
 $$ x + y n + M f = m + y a + M g , \qquad m + h + 1 = M . $$
 İkinci denklem $m < M$ olduğunu söyler, birincisi $m \equiv x - y(a - n) \pmod M$ olduğunu söyler; bu $m$'yi belirler. $z = y_{k + 1}(n + 1)$ ve $y = y_k(a)$ bağıntıları Adım 1 gereğince Diofant'tır ve $x = x_k(a)$ için $x^2 - d y^2 = 1$ eklenir. $n = 0$ ya da $k = 0$ durumları şöyledir: $k = 0$ ise $m = 1$, $n = 0 < k$ ise $m = 0$. Bütün durumları @prop:mrdp-closure ile birleştirin.
+:::
+
+::: lean thm:mrdp-exponential
 :::
 
 Tanıklar çok büyüktür. $a = 2$ ve $k = 2$ için `PellWitness` şu değerleri verir: $y = 4$, $N = 16$, $u = 708\,158\,977$, $b = 10\,622\,384\,657$ ve $s$ sayısı $21$ basamaklıdır. $2^3$ için `PowWitness` şunu verir: $z = 204$, $a = 209$, $M = 831$, $x = 36\,516\,689$, $y = 174\,723$, $f = 0$, $g = 420$ ve $h = 822$.

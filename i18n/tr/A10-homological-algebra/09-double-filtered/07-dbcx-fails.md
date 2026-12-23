@@ -1,7 +1,7 @@
 ---
 title: "Ne zaman bozulur"
 source: content/A10-homological-algebra/09-double-filtered/07-dbcx-fails.md
-source_hash: "e8576978"
+source_hash: "4eb9d70c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Filtrelenmiş bir kompleksin sayfaları hiçbir varsayım olmadan vardır, ama yakınsama bir varsayım gerektirir. Sıradaki çift kompleksin bütün satırları tamdır ve kompleks $q \geq 0$ yarı düzlemindedir.
 
-::: proposition prop:dbcx-half-plane ($\mathbb{Z}/4$'lerden bir yarı düzlem)
+::: proposition prop:dbcx-half-plane ($\mathbb{Z}/4$'lerden bir yarı düzlem) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Her $p \in \mathbb{Z}$ ve $q \geq 0$ için $C^{p,q} = \mathbb{Z}/4$, $q < 0$ için $C^{p,q} = 0$ olsun. $d_I$ ve $d_{II}$, $2$ ile çarpma olsun. O zaman bütün satırlar tamdır ve
 
 1. her $n$ için $H^n(\operatorname{Tot}^{\oplus}(C)) \cong \mathbb{Z}/2$'dir;

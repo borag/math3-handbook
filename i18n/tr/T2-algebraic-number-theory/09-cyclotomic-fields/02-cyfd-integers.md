@@ -1,7 +1,7 @@
 ---
 title: "Bir siklotomik cismin tam sayılar halkası"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/02-cyfd-integers.md
-source_hash: "5674ec4f"
+source_hash: "dacdbf55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \frac{1 - \zeta_q^a}{1 - \zeta_q} = 1 + \zeta_q + \dots + \zeta_q^{a-1} , \qq
 Demek ki oranın kendisi de tersi de tam sayıdır ve oran bir birimdir. Dolayısıyla $p$, bir birim ile $\lambda^m$'nin çarpımıdır ve $(p) = (\lambda)^m$ olur. Derece $m$'dir, dolayısıyla $\sum e_i f_i = m$ (@thm:ramk-fundamental) yalnızca $e = m$ ve $f = 1$ olan tek bir asala yer bırakır.
 :::
 
+::: lean lem:cyfd-lambda
+:::
+
 ::: proposition prop:cyfd-prime-power (Bir asal kuvveti için tam sayılar)
 $\mathbb{Q}(\zeta_q)$'nun tam sayılar halkası $\mathbb{Z}[\zeta_q]$'dur ve diskriminant, $\pm$ işaretiyle, $p$'nin bir kuvvetidir.
 :::
@@ -35,6 +38,9 @@ $\mathbb{Q}(\zeta_q)$'nun tam sayılar halkası $\mathbb{Z}[\zeta_q]$'dur ve dis
 Önce $1, \zeta_q, \dots, \zeta_q^{m-1}$'in $D$ diskriminantına bakarız. @prop:nrmd-power-basis gereğince $\pm\operatorname{N}(\Phi_q'(\zeta_q))$'dur. $h(x) = x^{q/p} - 1$ olmak üzere $x^q - 1 = \Phi_q(x)h(x)$ eşitliğinin türevini alır ve $x = \zeta_q$ koyarız. Bu, $q\zeta_q^{q-1} = \Phi_q'(\zeta_q)h(\zeta_q)$ verir. Üç çarpanın hepsi tam sayıdır, dolayısıyla $\operatorname{N}(\Phi_q'(\zeta_q))$, $\operatorname{N}(q) = q^m$'yi böler. Demek ki $D$, $\pm$ işaretiyle, $p$'nin bir kuvvetidir. @thm:nrmd-index gereğince $\mathbb{Z}[\zeta_q]$'nun tam sayılar halkasındaki indeksinin karesi $D$'yi böler, dolayısıyla indeks $p$'nin bir kuvvetidir.
 
 Şimdi $p$'nin indeksi bölmediğini gösteriyoruz. $\mathbb{Z}[\zeta_q]$ halkası aynı zamanda $\mathbb{Z}[\zeta_q - 1]$'dir ve $\zeta_q - 1$'in minimal polinomu $g(x) = \Phi_q(x + 1)$'dir. $p$ modülünde $\Phi_q(x) \cdot (x - 1)^{q/p} = (x - 1)^q$'dur, dolayısıyla $\Phi_q(x) \equiv (x - 1)^m$ ve $g(x) \equiv x^m$ olur. Sabit terim $g(0) = \Phi_q(1) = p$'dir. Demek ki $g$, $p$ asalında bir Eisenstein polinomudur ve @lem:nrmd-eisenstein gereğince $p$ indeksi bölmez. İndeks $1$'dir.
+:::
+
+::: lean prop:cyfd-prime-power
 :::
 
 ## Genel durum
@@ -51,12 +57,18 @@ $n$'yi bölen asalların sayısı üzerinden tümevarım kullanırız. $n = 1$ v
 A5, @prop:cycl-compositum gereğince $KL$ bileşik cismi $\mathbb{Q}(\zeta_n)$'dir. Derecesi, derecelerin çarpımı olan $\varphi(n) = \varphi(q)\varphi(s)$'dir. $K$'nin diskriminantı, $\pm$ işaretiyle, $p$'nin bir kuvveti ya da $1$'dir ve tümevarımla $L$'nin diskriminantının yalnızca $s$'nin asal çarpanları vardır. Demek ki iki diskriminant aralarında asaldır. @thm:nrmd-composite gereğince $\zeta_q^i\zeta_s^j$ çarpımları $\mathbb{Q}(\zeta_n)$'nin bir tam tabanıdır ve diskriminant $d_K^{\varphi(s)}d_L^{\varphi(q)}$'dur. Asal çarpanları $n$'yi böler. Her $\zeta_q^i\zeta_s^j$ çarpımı $\zeta_n$'nin bir kuvvetidir, dolayısıyla tam sayılar halkası $\mathbb{Z}[\zeta_n]$'nin içindedir. Öteki kapsama açıktır, çünkü $\zeta_n$ bir tam sayıdır. $i < \varphi(n)$ olan $\zeta_n^i$ kuvvetleri, $\Phi_n$ monik olduğundan, $\mathbb{Z}[\zeta_n]$ grubunu üretir ve doğrusal bağımsızdır.
 :::
 
+::: lean thm:cyfd-integers
+:::
+
 Demek ki $\mathbb{Q}(\zeta_n)$'nin her $n$ için kuvvetlerden oluşan bir tam tabanı vardır. İspat, diskriminant için bir formül de verir.
 
 ::: proposition prop:cyfd-discriminant (Bir siklotomik cismin diskriminantı)
 $n \geq 3$ için $\mathbb{Q}(\zeta_n)$'nin diskriminantı şudur:
 $$ d = (-1)^{\varphi(n)/2} \, \frac{n^{\varphi(n)}}{\prod_{p \mid n} p^{\varphi(n)/(p-1)}} , $$ {#eq:cyfd-discriminant}
 burada çarpım $n$'yi bölen asallar üzerindendir.
+:::
+
+::: lean prop:cyfd-discriminant
 :::
 
 @exr:cyfd-discriminant ispatı ister. İşaret için, $n \geq 3$ iken $\mathbb{Q}(\zeta_n)$'nin gerçek bir gömmesi olmadığına, dolayısıyla $r_2 = \varphi(n)/2$ olduğuna dikkat edin; işareti @prop:nrmd-sign verir. $n = 1$ ve $n = 2$ için diskriminant $1$'dir.
@@ -79,6 +91,9 @@ $n \not\equiv 2 \pmod 4$ olsun. Bir $p$ asalı $\mathbb{Q}(\zeta_n)$'de ancak ve
 
 ::: proof
 $p \nmid n$ ise @thm:ramk-cyclotomic gereğince $p$ dallanmamıştır. $p \mid n$ olsun ve $q$, $p$'nin $n$'yi bölen en büyük kuvveti olsun. Varsayım gereğince $q > 2$'dir, dolayısıyla $\varphi(q) > 1$ olur. $p$ asalı $\mathbb{Q}(\zeta_q)$'da tam dallanır, dolayısıyla @eq:ramk-tower-ef gereğince $\mathbb{Q}(\zeta_n)$'de dallanır.
+:::
+
+::: lean cor:cyfd-ramified
 :::
 
 Bölümün geri kalanında $1, \zeta, \dots, \zeta^{p-2}$'den başka bir tam taban bazen daha iyidir. $p$ tek sayı ve $\zeta = \zeta_p$ iken $\zeta$'nın $p$ tane kuvveti arasındaki biricik bağıntı, bir çarpan farkıyla, $1 + \zeta + \dots + \zeta^{p-1} = 0$'dır.

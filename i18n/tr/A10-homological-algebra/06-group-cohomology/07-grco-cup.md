@@ -1,7 +1,7 @@
 ---
 title: "Çarpımlar ve limitler"
 source: content/A10-homological-algebra/06-group-cohomology/07-grco-cup.md
-source_hash: "cd708eed"
+source_hash: "bbd0e02c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $A$ ve $B$, $G$-modülleri olsun. Bu kısımda $A \otimes B$, $g(a \otimes b) = ga \otimes gb$ etkisiyle, $\mathbb{Z}$ üzerinde tensör çarpımıdır. $A$'nın bir değişmezi ile $B$'nin bir değişmezinin çarpımı, $A \otimes B$'nin bir değişmezidir. Bu çarpımı bütün derecelere **grup kohomolojisinde kup çarpımı** (cup product in group cohomology) genişletir.
 
-::: definition def:grco-cup (Kup çarpımı)
+::: definition def:grco-cup (Kup çarpımı) {lean="none: Mathlib has no the cup product on group cohomology"}
 $x \in C^p(G, A)$ ve $y \in C^q(G, B)$ olsun. Bunların *kup çarpımı* $x \cup y \in C^{p+q}(G, A \otimes B)$ şudur:
 $$ (x \cup y)(g_1, \dots, g_{p+q}) = x(g_1, \dots, g_p) \otimes g_1 \cdots g_p \, y(g_{p+1}, \dots, g_{p+q}) . $$ {#eq:grco-cup}
 :::
@@ -19,7 +19,7 @@ Formülü @eq:grco-bar-homogeneous içindeki demetler üzerinde kullanmak daha k
 $$ (X \cup Y)(g_0, \dots, g_{p+q}) = X(g_0, \dots, g_p) \otimes Y(g_p, \dots, g_{p+q}) . $$ {#eq:grco-cup-homogeneous}
 Demek ki bir yol $g_p$ köşesinden kesilir. Birinci parça $X$'e, ikincisi $Y$'ye gider.
 
-::: proposition prop:grco-cup-rules (Kup çarpımının kuralları)
+::: proposition prop:grco-cup-rules (Kup çarpımının kuralları) {lean="none: the statement uses the cup product on group cohomology, which Mathlib does not have"}
 1. $d(x \cup y) = dx \cup y + (-1)^p x \cup dy$'dir. Demek ki çift doğrusal bir $H^p(G, A) \times H^q(G, B) \to H^{p+q}(G, A \otimes B)$ çarpımı vardır.
 2. Çarpım birleşmelidir ve $1 \in H^0(G, \mathbb{Z})$ onun birim elemanıdır.
 3. $0 \to A' \to A \to A'' \to 0$ tam olsun ve $\otimes B$'den sonra tam kalsın. O zaman $x \in H^p(G, A'')$ için $\delta(x \cup y) = \delta(x) \cup y$'dir. Dizi $B \otimes$'den sonra tam kalıyorsa $y \in H^q(G, B)$ için $\delta(y \cup x) = (-1)^q y \cup \delta(x)$'tir.
@@ -44,7 +44,7 @@ $$ t(Y \otimes X)\tau\Delta = (-1)^{pq}(X \otimes Y)\Delta = (-1)^{pq} X \cup Y 
 
 $R$, üzerinde $G$'nin halka otomorfizmalarıyla etki ettiği değişmeli bir halka olsun. O zaman $R \otimes R \to R$ çarpması $H^\ast(G, R) = \bigoplus_n H^n(G, R)$'yi bir dereceli halka yapar ve onda $yx = (-1)^{pq}xy$'dir.
 
-::: proposition prop:grco-cyclic-ring (Devirli bir grubun kohomoloji halkası)
+::: proposition prop:grco-cyclic-ring (Devirli bir grubun kohomoloji halkası) {lean="none: the statement uses the cup product on group cohomology, which Mathlib does not have"}
 $H^\ast(C_n, \mathbb{Z}) = \mathbb{Z}[t]/(nt)$'dir; burada $t$, $2$ dereceli bir üreteçtir. Her $A$ $C_n$-modülü ve $i \geq 1$ için $x \mapsto t \cup x$, bir $H^i(C_n, A) \to H^{i+2}(C_n, A)$ izomorfizmasıdır.
 :::
 
@@ -58,13 +58,13 @@ $i \geq 1$ için izomorfizmalardır ve $i = 0$ için örtendir. $t = \delta\delt
 
 Bir *profinit grup*, sonlu grupların bir $G = \varprojlim G_i$ limitidir. Topolojisi, $G \to G_i$ dönüşümlerinin çekirdeklerinin ve onların sonlu kesişimlerinin $1$'in bir komşuluk tabanı olduğu topolojidir. Demek ki açık normal $U$ alt grupları böyle bir taban oluşturur ve her $G/U$ sonludur. Grup kompakttır, çünkü sonlu kümelerin bir çarpımının kapalı bir alt kümesidir. Ayrıca $G = \varprojlim G/U$'dur: $G$'den bu limite giden dönüşüm birebirdir, çünkü bütün $U$'ların kesişimi $1$'dir. Örtendir, çünkü görüntüsü kompakt ve yoğundur. İki örnek, $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) ve sonsuz bir Galois genişlemesinin Galois grubudur.
 
-::: definition def:grco-discrete (Ayrık modül)
+::: definition def:grco-discrete (Ayrık modül) {lean="none: the definition is left to a later pass, with the results that use it"}
 $G$ bir profinit grup olsun. Her elemanının sabitleyeni açık olan bir $A$ $G$-modülüne **profinit grup üzerinde ayrık modül** (discrete module) ya da ayrık $G$-modülü denir. $C^n_c(G, A)$, $A$'nın topolojisi ayrık topoloji olmak üzere *sürekli* $G^n \to A$ fonksiyonlarının grubu olsun. Diferansiyeli @eq:grco-cochain olan $C^\bullet_c(G, A)$ kompleksinin kohomolojisi $H^n(G, A)$'dır. $G \times A \to A$ etkisi süreklidir, çünkü sabitleyenler açıktır. Demek ki sürekli bir fonksiyonun diferansiyeli süreklidir.
 :::
 
 Bir modül, ancak ve ancak açık normal $U$'lar üzerinden $A = \bigcup_U A^U$ ise ayrıktır. Bir profinit grup için $H^n(G, A)$ simgesi her zaman bu anlamdadır. $G$ sonluysa bu, eski anlamdır.
 
-::: theorem thm:grco-profinite (Bir profinit grubun kohomolojisi)
+::: theorem thm:grco-profinite (Bir profinit grubun kohomolojisi) {lean="none: the statement uses the cohomology of profinite groups with discrete modules, which Mathlib does not have"}
 $G$ bir profinit grup ve $A$ bir ayrık $G$-modülü olsun.
 
 1. Açık normal $U$ alt grupları üzerinden, $V \subseteq U$ için bir kozincirin $G/V \to G/U$ ile bileşkesini alan dönüşümlerle, $H^n(G, A) = \varinjlim_U H^n(G/U, A^U)$'dur.

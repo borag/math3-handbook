@@ -1,7 +1,7 @@
 ---
 title: "Hom kompleksi ve tensör çarpımı"
 source: content/A10-homological-algebra/01-chain-complexes/07-chcx-hom-tensor.md
-source_hash: "a45a9d3b"
+source_hash: "f4b3ec4f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i,
 İşaret $d^2 = 0$ olmasını sağlar: $d(d(f))$'de iki $d_B f d_A$ teriminin işaretleri terstir (@exr:chcx-signs). Bu işaret *işaret kuralına* uyar: derecesi $p$ olan bir sembol, derecesi $q$ olan bir sembolün öbür yanına geçtiğinde $(-1)^{pq}$ işareti ortaya çıkar. Diferansiyelin derecesi $1$'dir. Elemanlarla yazıldığında @eq:chcx-hom-complex şunu söyler:
 $$ d(f(a)) = (df)(a) + (-1)^n f(da) . $$ {#eq:chcx-leibniz-hom}
 
-::: theorem thm:chcx-hom-cohomology (Hom kompleksinin kohomolojisi)
+::: theorem thm:chcx-hom-cohomology (Hom kompleksinin kohomolojisi) {lean="none: Mathlib has the Hom complex, but not the identification of its cohomology with morphisms in the homotopy category in this form"}
 Bir toplamsal kategorideki bütün $A$ ve $B$ kompleksleri ve her $n$ için şunlar geçerlidir:
 $$ Z^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B[n]), \qquad H^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B[n]) . $$
 :::
@@ -39,14 +39,14 @@ $0$ derecesindeki bir $M$ nesnesi için $\operatorname{Hom}^\bullet(M, B)$ kompl
 
 ## Tensör çarpımı
 
-::: definition def:chcx-tensor-complex (Komplekslerin tensör çarpımı)
+::: definition def:chcx-tensor-complex (Komplekslerin tensör çarpımı) {lean="none: Mathlib has no the tensor product of complexes"}
 $R$ bir halka, $A$ sağ $R$-modüllerin bir kompleksi ve $B$ sol $R$-modüllerin bir kompleksi olsun. $A \otimes_R B$ **komplekslerin tensör çarpımı** (tensor product of complexes), değişmeli grupların şu kompleksidir:
 $$ (A \otimes_R B)^n = \bigoplus_{i + j = n} A^i \otimes_R B^j, \qquad d(a \otimes b) = da \otimes b + (-1)^i a \otimes db \ \text{ şunun için: } a \in A^i . $$ {#eq:chcx-tensor}
 :::
 
 Diferansiyel $b$'ye ulaşmak için $a$'nın öbür yanına geçer, dolayısıyla işaret $(-1)^i$'dir. $A$, $(S, R)$-çift modüllerin bir kompleksi ise $A \otimes_R B$ sol $S$-modüllerin bir kompleksidir. Sağ tarafta aynısı $B$ için geçerlidir. Değişmeli $R$ için iki sıra bir işaret farkıyla aynıdır: $a \otimes b \mapsto (-1)^{ij} b \otimes a$, bir $A \otimes_R B \cong B \otimes_R A$ izomorfizmasıdır (@exr:chcx-swap).
 
-::: theorem thm:chcx-adjunction (Kompleksler için tensör-Hom eşlenikliği)
+::: theorem thm:chcx-adjunction (Kompleksler için tensör-Hom eşlenikliği) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 $R$ ve $S$ halkalar olsun.
 
 1. $A$, sağ $R$-modüllerin bir kompleksi, $B$, $(R, S)$-çift modüllerin bir kompleksi ve $C$, sağ $S$-modüllerin bir kompleksi olsun. O zaman
@@ -68,7 +68,7 @@ Madde 1'de işaret yoktur, çünkü $f$, $a$ ve $b$'nin sırası iki tarafta da 
 
 ## İki kuruluşta kaydırmalar
 
-::: proposition prop:chcx-shift-signs (Hom kompleksinin ve tensör çarpımının kaydırılması)
+::: proposition prop:chcx-shift-signs (Hom kompleksinin ve tensör çarpımının kaydırılması) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 Komplekslerin şu doğal izomorfizmaları vardır:
 
 1. $\operatorname{Hom}^\bullet(A, B[1]) = \operatorname{Hom}^\bullet(A, B)[1]$, işaretsiz;

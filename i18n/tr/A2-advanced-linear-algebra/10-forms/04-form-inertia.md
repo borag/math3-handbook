@@ -1,7 +1,7 @@
 ---
 title: Sylvester'ın eylemsizlik yasası
 source: content/A2-advanced-linear-algebra/10-forms/04-form-inertia.md
-source_hash: "b07674d8"
+source_hash: "02477c71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $Q$, $n$ boyutlu gerçek bir $V$ uzayında bir kuadratik form olsun ve $v_1, \do
 Tabanı, $d_1, \dots, d_p > 0$ ve $d_{p+1}, \dots, d_n \le 0$ olacak biçimde sıralayın. $u = \sum_k x_kv_k$ için $Q(u) = \sum_k d_kx_k^2$ olur. $U = \operatorname{span}(v_1, \dots, v_p)$ üzerinde bu değer $u \neq 0$ için pozitiftir, dolayısıyla en büyük boyut en az $p$'dir. Şimdi $Q$ formunun pozitif tanımlı olduğu bir $W$ alt uzayı alın ve $N = \operatorname{span}(v_{p+1}, \dots, v_n)$ olsun. $N$ içindeki her $u$ için $Q(u) = \sum_{k > p} d_kx_k^2 \le 0$ olur. Böylece $W \cap N = 0$ ve
 $$ \dim W \le n - \dim N = p . $$
 Bu, $n_+$ için iddiayı ispatlar. $n_-$ için bunu $-Q$ formuna uygulayın. Bir ortogonal tabanda radikal, $d_k = 0$ olan $v_k$ vektörleri tarafından gerilir, dolayısıyla $n_0 = \dim \operatorname{rad} B$ olur.
+:::
+
+::: lean thm:form-sylvester
 :::
 
 @fig:form-sylvester içindeki resim, $x^2 - y^2$ için iki ortogonal taban gösterir. Her birinde $Q > 0$ olan bir vektör ve $Q < 0$ olan bir vektör vardır.

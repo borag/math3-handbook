@@ -1,7 +1,7 @@
 ---
 title: Eşleniklikler
 source: content/F6-category-theory/06-adjunctions/02-adj-definition.md
-source_hash: "ec52322f"
+source_hash: "07df01ee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -109,6 +109,9 @@ Sonlu kategorilerde @thm:adj-unit-counit, “bu bir eşleniklik mi?” sorusunu 
 5. | $\varepsilon_{F(x)} \circ F(\eta_x) = 1_{F(x)}$ olduğunu kontrol edin
 6. $\mathcal{D}$'nin her $y$ nesnesi için:
 7. | $G(\varepsilon_y) \circ \eta_{G(y)} = 1_{G(y)}$ olduğunu kontrol edin
+:::
+
+::: lean alg:adj-triangles
 :::
 
 Son iki döngü paketin şu satırlarıdır.

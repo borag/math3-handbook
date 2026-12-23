@@ -1,7 +1,7 @@
 ---
 title: "Yakınsama"
 source: content/A10-homological-algebra/08-spectral-sequences/04-spsq-convergence.md
-source_hash: "e5cac445"
+source_hash: "75aa9115"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\mathcal{A}$'nın bir $H$ nesnesinin azalan bir *filtrasyon*u, $\cdots \supseteq F^pH \supseteq F^{p+1}H \supseteq \cdots$ alt nesnelerinden bir zincirdir. Bazı $s \leq t$ için $F^sH = H$ ve $F^tH = 0$ ise *sonlu*dur. $F^pH/F^{p+1}H$ bölüm nesneleri onun *katman*larıdır. Filtrelenmiş bir $C$ kompleksinin kohomolojisinin böyle bir filtrasyonu vardır: $F^pH^n(C)$, $H^n(F^pC)$'nin görüntüsüdür.
 
-::: definition def:spsq-convergence (Yakınsama)
+::: definition def:spsq-convergence (Yakınsama) {lean="none: Mathlib has no the convergence of a spectral sequence to a filtered limit"}
 $n \in \mathbb{Z}$ için $H^n$, sonlu filtrasyonları olan nesneler olsun. Bir $E$ spektral dizisinin limit sayfası varsa ve bütün $p$ ve $q$ için
 $$ E_\infty^{p,q} \cong F^pH^{p+q} / F^{p+1}H^{p+q} $$ {#eq:spsq-convergence}
 izomorfizmaları varsa $E$, $H$'ye yakınsar; buna **spektral dizinin yakınsaması** (convergence of a spectral sequence) denir. $E_a^{p,q} \Rightarrow H^{p+q}$ yazarız; burada $E_a$, ilk sayfa ya da adını anmak istediğimiz başka bir sayfadır.
@@ -32,7 +32,7 @@ Demek ki $n < 0$ için $H^n = 0$ ve $H^0 = E_\infty^{0,0}$'dır.
 
 $p = 0$ sütunu ve $q = 0$ satırı birinci bölgeyi sınırlar. $2$. sayfadan itibaren sütuna sıfırdan farklı hiçbir diferansiyel varmaz ve satırdan hiçbiri çıkmaz. Demek ki $E_\infty^{0,n}$, $E_2^{0,n}$'nin bir alt nesnesidir ve $E_\infty^{n,0}$, $E_2^{n,0}$'ın bir bölüm nesnesidir.
 
-::: proposition prop:spsq-edge (Kenar morfizmaları)
+::: proposition prop:spsq-edge (Kenar morfizmaları) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E_2^{p,q} \Rightarrow H^{p+q}$ birinci bölgede olsun. Şu morfizmalar vardır:
 $$ E_2^{n,0} \to H^n \to E_2^{0,n} . $$ {#eq:spsq-edge}
 Birincisinin görüntüsü $F^nH^n$ ve çekirdeği $B_\infty^{n,0}$'dır. İkincisinin çekirdeği $F^1H^n$ ve görüntüsü $Z_\infty^{0,n}$'dir. Burada $Z_\infty$ ve $B_\infty$, $E_2$ sayfasıyla başlayan diziye aittir.
@@ -50,7 +50,7 @@ Her $q > 0$ için $E_2^{p,q} = 0$ ise her $H^n$'nin tek bir katmanı vardır ve 
 
 $E$, $H$'ye ve $E'$, $H'$'ye yakınsasın. Bir $f\colon E \to E'$ morfizması ve $h^n\colon H^n \to H'^n$ morfizmaları verilsin. Her $p$ için $h^n$, $F^pH^n$'yi $F^pH'^n$'nin içine götürüyorsa ve katmanların morfizmaları, $f$'nin limit sayfaları üzerinde indükledikleri ise bunlar *uyumlu*dur.
 
-::: theorem thm:spsq-mapping (Spektral dizilerin karşılaştırılması)
+::: theorem thm:spsq-mapping (Spektral dizilerin karşılaştırılması) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E$ ve $E'$, $H$'ye ve $H'$'ye yakınsamak üzere $f$ ve $h$ uyumlu olsun.
 
 1. $f_\infty$, toplam derecesi $n$ olan bütün konumlarda mono (epi) ise $h^n$ monodur (epidir).

@@ -1,7 +1,7 @@
 ---
 title: Desargues ve Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "762b159c"
+source_hash: "5ff1c7de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $\mathbf{P}^2(F)$ içinde iki üçgen bir doğrudan perspektifse, dual koşullar
 Bir projektif düzlemde @thm:rpp-desargues önermesi her üçgen çifti için geçerliyse bu düzleme **Desargues düzlemi** (Desarguesian plane) denir.
 :::
 
+::: lean def:rpp-desarguesian
+:::
+
 @thm:rpp-desargues önermesinin başka bir düzlemde geçerli olup olmadığını sorduğumuzda da bu önermeye **Desargues teoremi** (Desargues's theorem) deriz. @ex:rpp-moulton-plane örneğindeki Moulton düzlemi, bu önermenin aksiyomlardan çıkmadığını gösterir.
 
 ::: theorem thm:rpp-moulton (Moulton düzlemi Desargues düzlemi değildir) {lean="none: the statement uses the Moulton plane, which this library has not defined yet"}
@@ -96,6 +99,9 @@ Hesap, ayrı satırda gösterilen özdeşliğin ortasında $s_i t_j = t_j s_i$ e
 
 ::: definition def:rpp-pappian (Pappus düzlemi)
 Bir projektif düzlemde @thm:rpp-pappus önermesi bütün $\ell \ne m$ doğruları ve bu tür bütün noktalar için geçerliyse düzleme Pappus düzlemi denir.
+:::
+
+::: lean def:rpp-pappian
 :::
 
 ::: theorem thm:rpp-hessenberg (Hessenberg teoremi) {lean="none: the proof is long and is left to a later pass"}

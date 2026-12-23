@@ -1,7 +1,7 @@
 ---
 title: "Yinelenmiş logaritma yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "8318f830"
+source_hash: "04abcb4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-lil
 :::
 
 $d = \frac1{16}$ ve $2^{21}$ adımla saat $\log t = 2^{17}$'ye ulaşır. $2^j \le \log t < 2^{j+1}$ blokları üzerinden en büyük $B_t / \psi(t)$ oranları, Go tohumu $1$ ile, $j = 4, 8, 12$ ve $16$ için şunlardır:

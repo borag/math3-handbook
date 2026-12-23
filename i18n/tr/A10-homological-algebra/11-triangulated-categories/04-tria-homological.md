@@ -1,7 +1,7 @@
 ---
 title: "Homolojik funktörler"
 source: content/A10-homological-algebra/11-triangulated-categories/04-tria-homological.md
-source_hash: "f03b6ba6"
+source_hash: "dc90bffc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $c^\flat$'nin bir izomorfizma olduğunu gösterelim. $\operatorname{Hom}(S, -)$ 
 
 ## Kompakt nesneler
 
-::: definition def:tria-compact (Kompakt nesneler ve üreteçler)
+::: definition def:tria-compact (Kompakt nesneler ve üreteçler) {lean="none: Mathlib has no compact objects of a triangulated category"}
 $\mathcal{T}$ bütün koçarpımları olan üçgenlenmiş bir kategori olsun. Bir $C$ nesnesine, her $(X_i)$ ailesi için
 $$ \bigoplus_i \operatorname{Hom}(C, X_i) \to \operatorname{Hom}\Bigl(C, \bigoplus_i X_i\Bigr) $$
 dönüşümü birebir örten ise **kompakt nesne** (compact object) denir. Bir $\mathcal{G}$ nesneler kümesi, her $G \in \mathcal{G}$ ve her $n$ için $\operatorname{Hom}(G, X[n]) = 0$ olan biricik nesne $X = 0$ ise $\mathcal{T}$'yi *üretir*.
@@ -60,7 +60,7 @@ $\mathsf{K}(\mathsf{Ab})$'de $\operatorname{Hom}(\mathbb{Z}, X[n]) = H^n(X)$'tir
 
 ## Üçgenlenmiş bir kategorinin grubu
 
-::: definition def:tria-k0 (Grothendieck grubu)
+::: definition def:tria-k0 (Grothendieck grubu) {lean="none: Mathlib has no the Grothendieck group of a triangulated category"}
 $\mathcal{T}$, izomorfizma sınıfları bir küme oluşturan üçgenlenmiş bir kategori olsun. *Grothendieck grubu* $K_0(\mathcal{T})$, her izomorfizma sınıfı için tek bir $[X]$ üreteci ve her $X \to Y \to Z \to X[1]$ seçkin üçgeni için tek bir $[Y] = [X] + [Z]$ bağıntısı olan değişmeli gruptur.
 :::
 

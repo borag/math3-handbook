@@ -1,7 +1,7 @@
 ---
 title: Monomorfizmalar ve epimorfizmalar
 source: content/F6-category-theory/01-categories/05-cat-mono-epi.md
-source_hash: "c7b519d6"
+source_hash: "13c62590"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Sonlu bir kategoride tanım sonlu bir testtir ve `fincat` bunu çalıştırır.
 1. kaynakları aynı olan ve hedefi $m$'nin kaynağı olan her $g \neq h$ morfizma çifti için
 2. | $m \circ g = m \circ h$ ise “monomorfizma değil” döndürün
 3. “monomorfizma” döndürün
+:::
+
+::: lean alg:cat-mono-epi
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=mono

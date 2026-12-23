@@ -1,7 +1,7 @@
 ---
 title: "Hopf formülü"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/06-grss-hopf.md
-source_hash: "1b6dbdc2"
+source_hash: "3404fbef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Her $G$ grubu, bir serbest $F$ grubunun bir $F/R$ bölüm grubudur. Birinci homoloji grubu, @prop:grco-h1-homology gereğince $F/R[F, F]$'dir. İkincisinin de $F$ ve $R$ cinsinden bir formülü vardır. $[F, R]$, $x \in F$ ve $r \in R$ olan bütün $[x, r]$ komütatörlerinin ürettiği alt grup olsun. Bu, normaldir ve $R \cap [F, F]$'dedir.
 
-::: theorem thm:grss-hopf (Hopf formülü)
+::: theorem thm:grss-hopf (Hopf formülü) {lean="none: the proof needs Hopf's formula for the second homology of a group, which Mathlib does not have"}
 $F$ bir serbest grup ve $R$ bir normal alt grup olmak üzere $G = F/R$ olsun. O zaman
 $$ H_2(G, \mathbb{Z}) \cong (R \cap [F, F]) / [F, R] . $$ {#eq:grss-hopf}
 :::

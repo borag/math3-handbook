@@ -1,7 +1,7 @@
 ---
 title: Kolmogorov-Smirnov testi
 source: content/P2-statistics/08-rank-permutation-tests/07-perm-ks.md
-source_hash: "0849fb2a"
+source_hash: "67b44015"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ ve $D_n$, aynı ifadede $F_0(X_{(i)})$ yerine $[0, 1]$ üzerinde düzgün dağı
 $x_{(0)} = -\infty$ ve $x_{(n+1)} = \infty$ yazın; $F_0(x_{(0)}) = 0$ ve $F_0(x_{(n+1)}) = 1$ olsun. $[x_{(i)}, x_{(i+1)})$ üzerinde $F_n$ fonksiyonu $\frac in$'ye eşittir ve $F_0$, süreklilikten, $F_0(x_{(i)})$ değerinden $F_0(x_{(i+1)})$ sol limitine artar. Bu yüzden orada $|F_n - F_0|$'ın supremumu, $|\frac in - F_0(x_{(i)})|$ ile $|F_0(x_{(i+1)}) - \frac in|$ değerlerinin büyüğüdür. $\pm(\frac in - F_0(x_{(i)}))$ ve $\pm(F_0(x_{(i+1)}) - \frac in)$ değerlerinin her biri formülün bir teriminden büyük değildir, çünkü $F_0(x_{(i)}) - \frac in < F_0(x_{(i)}) - \frac{i-1}{n}$ ve $\frac in - F_0(x_{(i+1)}) < \frac{i+1}{n} - F_0(x_{(i+1)})$. Tersine, formülün her terimi $F_n - F_0$ ya da $F_0 - F_n$ fonksiyonunun bir değeri ya da bir sol limitidir. Böylece $D_n$ bu terimlerin maksimumudur.
 
 $U_i = F_0(X_i)$ olsun. $u \in (0, 1)$ için $q = \max\{x : F_0(x) = u\}$ olsun; $F_0$ sürekli olduğundan ve 0'a ve 1'e yakınsadığından bu sayı vardır. O zaman $F_0(x) \le u$ ancak ve ancak $x \le q$ ise; bu yüzden $P(U_i \le u) = F_0(q) = u$ olur: her $U_i$, $[0, 1]$ üzerinde düzgündür ve $U_i$ değişkenleri bağımsızdır. $F_0$ azalmayan olduğundan $F_0(X_{(i)})$, $U_j$ değişkenlerinin $i$'inci en küçüğüdür. Böylece her sürekli $F_0$ için $D_n$, $U_{(1)}, \dots, U_{(n)}$ değişkenlerinin aynı fonksiyonudur.
+:::
+
+::: lean thm:perm-ks-distribution-free
 :::
 
 ```go file=examples/P2/rank/ks.go region=ks

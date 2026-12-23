@@ -1,7 +1,7 @@
 ---
 title: "Birçok sunucu"
 source: content/P4-stochastic-processes/06-chains-queues/07-ctq-mmc.md
-source_hash: "0560ef34"
+source_hash: "503798aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ burada $1/\pi(0) = \sum_{k=0}^{c-1} a^k/k! + \frac{a^c}{c! \, (1 - \rho)}$'dır.
 $n$ sıçramadan sonra durum en çok $Y_0 + n$'dir, dolayısıyla $q(Y_n) \le \lambda + \mu (Y_0 + n)$ ve $R = \sum_n 1/q(Y_n) = \infty$'dur. @thm:ctq-explosion gereğince patlama yoktur. Zincir indirgenemezdir, dolayısıyla @thm:ctq-invariant gereğince ancak ve ancak $\pi Q = 0$ olan bir dağılım varsa pozitif kalıcıdır. @prop:mkv-birth-death-stationary gereğince böyle bir dağılım için $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$'dir ve bu dağılım ancak ve ancak bu çarpımların toplamı sonluysa vardır.
 
 $k \le c$ için çarpım $a^k / k!$'dir. $c < \infty$ için sonraki her çarpan $\lambda / (c \mu) = \rho$'dur, dolayısıyla $k = c$'den itibaren toplam $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$'dir. Bu toplam ancak ve ancak $\rho < 1$ ise sonludur ve o zaman $\frac{a^c}{c! (1 - \rho)}$'dır. $c = \infty$ için bütün $a^k/k!$'lerin toplamı $e^a$'dır, dolayısıyla $\pi(k) = e^{-a} a^k / k!$'dir.
+:::
+
+::: lean prop:ctq-mmc
 :::
 
 Destek hattı için $a = 2$, $c = 3$ ve $\rho = \frac23$'tür. Dolayısıyla $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$ ve $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$'dir (@fig:ctq-mmc). $c = 1$ için önerme, @thm:mkv-mm1 teoreminin geometrik dağılımını verir.
@@ -60,6 +63,9 @@ $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) 
 ve bu, iddianın kendisidir.
 :::
 
+::: lean prop:ctq-erlang-c
+:::
+
 İndirgeme bağıntısında $B_k$, $(0, 1]$'de kalır. @eq:ctq-erlang-c içindeki kuvvetler ve faktöriyeller birkaç yüz sunucuda taşardı.
 
 ::: algorithm alg:ctq-erlang (Erlang formülü ve temsilcilerin sayısı)
@@ -83,6 +89,9 @@ func Agents(a, p float64) int {
     return c
 }
 ```
+:::
+
+::: lean alg:ctq-erlang
 :::
 
 Destek hattı için $B_1 = \frac23$, $B_2 = \frac25$ ve $B_3 = \frac{4}{19}$'dur, dolayısıyla $C(3, 2) = \frac{4/19}{9/19} = \frac49$'dur. Kısım 6.1'deki simülasyon $0.4441$ verdi. Ortalama bekleme $\frac49 / (1 - \frac23) = \frac43$ dakikadır ve uzun simülasyon $1.330$ verdi. $5$ dakikadan uzun bekleme olasılığı $\frac49 e^{-5/3} \approx 0.0839$'dur ve simülasyon $0.0834$ verdi.

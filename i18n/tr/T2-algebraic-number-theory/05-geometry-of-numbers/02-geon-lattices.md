@@ -1,7 +1,7 @@
 ---
 title: "Kafesler"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "ba6466b5"
+source_hash: "bc769158"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n = \{ a_1v_1 + \dots + a_nv_n 
 bir **Öklid kafesi**dir (Euclidean lattice) ya da kısaca $\mathbb{R}^n$'de bir kafestir. $v_1, \dots, v_n$ vektörleri $\Lambda$ *kafesinin bir tabanı*dır.
 :::
 
+::: lean def:geon-lattice
+:::
+
 $B$, sütunları $v_1, \dots, v_n$ olan matris olsun. O zaman $\det B \neq 0$ ve $\Lambda = B\mathbb{Z}^n$'dir. Demek ki her kafes, $\mathbb{Z}^n$ standart kafesinin tersinir bir doğrusal dönüşüm altındaki görüntüsüdür. Bir kafesin birçok tabanı vardır.
 
 ::: proposition prop:geon-bases (Bir kafesin iki tabanı) {lean="none: Mathlib has no lemma that two bases give the same lattice exactly when they differ by an integer matrix of determinant 1 or -1"}
@@ -24,6 +27,9 @@ $B$ ve $B'$ tersinir gerçek $n \times n$ matrisler olsun. O zaman $B\mathbb{Z}^
 
 ::: definition def:geon-covolume (Eş hacim)
 $\Lambda = B\mathbb{Z}^n$ **kafesin eş hacmi** (covolume of a lattice), $\operatorname{covol}(\Lambda) = \lvert\det B\rvert$ sayısıdır.
+:::
+
+::: lean def:geon-covolume
 :::
 
 Eş hacmin geometrik bir anlamı vardır. Bir $v_1, \dots, v_n$ tabanının *hücre*si şu paralelyüzdür:
@@ -54,6 +60,9 @@ Bütün $i$'ler için $0 \leq t_i < 1$ ve $0 < s \leq 1$ olan $\gamma \in \Gamma
 $v_1, \dots, v_r$ vektörleri bağımsızdır, çünkü $s_0 \neq 0$'dır. $\Gamma$'yı ürettiklerini gösteriyoruz. $\gamma \in \Gamma$, @eq:geon-discrete-coordinates eşitliğindeki gibi olsun ve $\lfloor s/s_0 \rfloor v_r$'yi çıkarın. Yeni son koordinat $[0, s_0)$ aralığındadır. Sonra öteki koordinatlar $[0, 1)$ aralığına gelecek biçimde $v_1, \dots, v_{r-1}$'in tam sayı katlarını çıkarın. Elde edilen $\gamma'$, $\Gamma$'dadır. Son koordinatı $0$'dır, çünkü pozitif bir son koordinat $s_0$'ın seçimiyle çelişirdi. Demek ki $\gamma' \in \Gamma \cap V$, $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$'dedir ve $\gamma$, $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$'dedir.
 
 Son cümle için: $r = n$, ancak ve ancak $\Gamma$, $\mathbb{R}^n$'yi gererse geçerlidir.
+:::
+
+::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (Yoğun bir grup)

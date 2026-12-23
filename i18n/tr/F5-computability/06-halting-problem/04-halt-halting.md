@@ -1,7 +1,7 @@
 ---
 title: Durma problemi
 source: content/F5-computability/06-halting-problem/04-halt-halting.md
-source_hash: "6a9c1ff7"
+source_hash: "6ad7845f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Evrensel program $P_e$ programını $x$ girdisi üzerinde çalıştırır ve bek
 ::: definition def:halt-halting-set (Durma kümeleri)
 $K = \{ e \in \mathbb{N} : \varphi_e(e) \downarrow \}$ kümesine **durma kümesi** (halting set) denir. Bu, kendi numarası üzerinde duran programların kümesidir. İkililer için durma kümesi şudur:
 $$ K_0 = \{ \pi(e, x) : \varphi_e(x) \downarrow \}. $$
+:::
+
+::: lean def:halt-halting-set
 :::
 
 $K_0$, yukarıda ifade edilen durma problemidir ve bir sayı kümesi olarak kodlanmıştır. $K$ ise onun köşegenidir: girdi, programın kendi numarasıdır. @sec:halt-indices içindeki örneklerden $2 \in K$ ve $56 \in K$ olduğunu, $22 \notin K$ ve $3566 \notin K$ olduğunu biliyoruz.
@@ -27,6 +30,9 @@ $K$ kümesine karar verilebildiğini varsayalım. O zaman gösterge fonksiyonu $
 $D$ bir programdır, dolayısıyla bir $d$ için $D = P_d$ olur. $P_d$, $e$ üzerinde ancak ve ancak $e \notin K$ ise durur. $e = d$ alalım: $P_d$, $d$ üzerinde ancak ve ancak $d \notin K$ ise, yani $P_d$ programı $d$ üzerinde durmuyorsa durur. Bu bir çelişkidir, dolayısıyla $K$ kümesine karar verilemez.
 :::
 
+::: lean thm:halt-halting
+:::
+
 @fig:halt-diagonal içindeki resim $D$ programını ve onun kendi numarası üzerindeki çalışmasını gösterir. İspat, @thm:rgm-uncomputable-exists içindeki köşegen yönteminin @fig:halt-opening içindeki tablo üzerinde uygulanmasıdır. $D$, tablonun köşegenini kendi satırına çevirir ve her hücreyi değiştirir, bu yüzden satırı tabloda yoktur. Yeni olan şudur: $K$ kümesine karar verilebilseydi, $D$ bir program olurdu. Bu yüzden çelişki $D$ programına değil, karar vericiye düşer.
 
 ::: figure fig:halt-diagonal {fig=f5-halt-diagonal width=1.0}
@@ -39,6 +45,9 @@ $K_0$ kümesine karar verilemez. Yani $P_e$ programının $x$ üzerinde durup du
 
 ::: proof
 Ancak ve ancak $\pi(e, e) \in K_0$ ise $e \in K$ olur. $\chi_{K_0}$ hesaplanabilir olsaydı, @thm:rgm-pairing-computable ve bileşke gereğince $\chi_K(e) = \chi_{K_0}(\pi(e, e))$ de hesaplanabilir olurdu. Bu, @thm:halt-halting ile çelişir.
+:::
+
+::: lean prop:halt-pairs
 :::
 
 Bu, cildin ilk indirgemesidir: hesaplanabilir bir dönüşüm, $K$ hakkındaki bir soruyu $K_0$ hakkındaki bir soruya çevirir. Bölüm 7 bunu indirgemeler teorisine dönüştürür.

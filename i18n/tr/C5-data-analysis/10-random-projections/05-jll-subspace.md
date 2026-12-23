@@ -1,7 +1,7 @@
 ---
 title: "Alt uzay gömmeleri"
 source: content/C5-data-analysis/10-random-projections/05-jll-subspace.md
-source_hash: "f8fe3256"
+source_hash: "b2ebc8bd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Küme ayrılmış kaldığı sürece kürenin noktalarını birer birer ekleyin. Sınır gereğince bu, hiçbir noktanın eklenemeyeceği ayrılmış bir $T$ kümesiyle durur. O zaman her $y \in S^{d-1}$ için $\lVert y - t \rVert < \rho$ olan bir $t \in T$ vardır, dolayısıyla $T$ bir $\rho$-ağıdır.
 :::
 
+::: lean thm:jll-net
+:::
+
 @fig:jll-net içindeki resim çemberin bir ağını gösterir.
 
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
@@ -56,6 +59,9 @@ $$ \lVert A \rVert \le 2 \max_{t \in T} \lvert t^{\mathsf T} A t \rvert . $$
 @thm:rayleigh gereğince bir $y$ birim vektörü için $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert$'dir. $\lVert y - t \rVert < \frac14$ olan bir $t \in T$ alın. O zaman
 $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf T} A (y - t) , $$
 olur ve her terimin mutlak değeri en çok $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$'dır. Dolayısıyla $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$ olur ve bu, sınırı verir.
+:::
+
+::: lean lem:jll-net-norm
 :::
 
 ## Rastgele matrisler alt uzayları gömer

@@ -1,7 +1,7 @@
 ---
 title: "Değişmezler ve türetilmiş funktörleri"
 source: content/A10-homological-algebra/06-group-cohomology/02-grco-definition.md
-source_hash: "18701615"
+source_hash: "4c67407b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ $1$ dereceli bir koçevrim, şu eşitliği sağlayan bir $f\colon G \to A$ fonks
 $$ f(gh) = f(g) + gf(h) . $$ {#eq:grco-crossed}
 Böyle bir fonksiyona **çaprazlanmış homomorfizma** (crossed homomorphism) denir. $g \mapsto ga - a$ kosınırları *esas* çaprazlanmış homomorfizmalardır. $G$'nin $A$ üzerindeki etkisi aşikârsa çaprazlanmış bir homomorfizma bir homomorfizmadır, esas olanlar $0$'dır ve $H^1(G, A) = \operatorname{Hom}(G, A)$'dır.
 
-::: lemma lem:grco-crossed (Çaprazlanmış homomorfizmalar ve genişletme ideali)
+::: lemma lem:grco-crossed (Çaprazlanmış homomorfizmalar ve genişletme ideali) {lean="none: the proof is long and is left to a later pass"}
 $f(g) = \varphi(g - 1)$ formülü, $G$-modüllerinin $\varphi\colon I_G \to A$ homomorfizmaları ile $f\colon G \to A$ çaprazlanmış homomorfizmaları arasında birebir örten bir eşleme verir.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Bağlantı: yarı basit Lie cebirleri"
 source: content/A10-homological-algebra/07-lie-hochschild/09-lieh-semisimple.md
-source_hash: "188c64e4"
+source_hash: "f12eaab5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısım A9'un okurları içindir ve buradaki bütün Lie cebirleri $\mathbb{C}$ üzerinde sonlu boyutludur. A9, Poincaré, Birkhoff ve Witt teoremini (@thm:pbw-theorem) ispatlar, dolayısıyla @thm:lieh-resolution çözülümü onunla tamamlanır. $0$ biricik çözülebilir ideali ise bir $\mathfrak{g} \neq 0$ Lie cebiri yarı basittir (@def:nsol-semisimple). Bu cebirler için Whitehead lemmalarını, ardından da A9'un ifade ettiği Levi teoremini ispatlıyoruz.
 
-::: theorem thm:lieh-whitehead-semisimple (Whitehead lemmaları)
+::: theorem thm:lieh-whitehead-semisimple (Whitehead lemmaları) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $\mathfrak{g}$, $\mathbb{C}$ üzerinde yarı basit bir Lie cebiri ve $M$ sonlu boyutlu bir $\mathfrak{g}$-modülü olsun. O zaman $H^1(\mathfrak{g}, M) = 0$ ve $H^2(\mathfrak{g}, M) = 0$'dır. $M$ basitse ve aşikâr değilse her $q$ için $H^q(\mathfrak{g}, M) = 0$'dır.
 :::
 
@@ -24,7 +24,7 @@ Demek ki $\varphi$, $\mathfrak{g}^\ast$'a bir türetmedir, dolayısıyla bir $\l
 
 @cor:lieh-reducible sonucunun ispatı yalnızca $H^1 = 0$'ı gerektirir. Demek ki bu, Weyl teoreminin (@thm:ssla-weyl) ikinci bir ispatıdır. $H^2 = 0$'dan yeni bir teorem elde ederiz. $\operatorname{Rad}\mathfrak{g}$ radikali, $\mathfrak{g}$'nin en büyük çözülebilir idealidir (@def:nsol-radical).
 
-::: theorem thm:lieh-levi (Levi)
+::: theorem thm:lieh-levi (Levi) {lean="none: the proof needs the Levi decomposition, which Mathlib does not have"}
 $\mathfrak{g}$, $\mathbb{C}$ üzerinde sonlu boyutlu, radikali $\mathfrak{r}$ olan bir Lie cebiri olsun. O zaman $\mathfrak{g}$'nin, vektör uzayları olarak $\mathfrak{g} = \mathfrak{s} \oplus \mathfrak{r}$ olan bir $\mathfrak{s}$ alt cebiri vardır.
 :::
 

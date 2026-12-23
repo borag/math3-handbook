@@ -1,7 +1,7 @@
 ---
 title: Küresel trigonometri
 source: content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md
-source_hash: "2ce1be18"
+source_hash: "428edc20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Küre üzerindeki bir üçgenin üç kenarı ve üç açısı vardır. Gökbilim
 Bir $ABC$ **küresel üçgen**i (spherical triangle), $S^2$'nin aynı büyük çember üzerinde olmayan üç $A$, $B$, $C$ noktasıyla verilir. Kenarları $BC$, $CA$, $AB$ yaylarıdır ve uzunlukları şunlardır:
 $$a = d(B, C), \quad b = d(C, A), \quad c = d(A, B).$$
 $C$ köşesindeki açı, $CA$ ve $CB$ yaylarının $C$ noktasındaki teğet vektörleri arasındaki açıdır. $A$, $B$, $C$ harflerini açılar için de kullanırız.
+:::
+
+::: lean def:sph-triangle
 :::
 
 Köşeler doğrusal bağımsızdır, bu yüzden hiçbir ikisi eşit ya da antipodal değildir ve bütün kenarlar ile açılar $(0, \pi)$ aralığındadır.
@@ -32,6 +35,9 @@ Yukarıdaki $A$ ve $B$ formüllerinin iç çarpımını alın. $t_A$ ve $t_B$, $
 $$\cos c = \langle A, B \rangle = \cos a \cos b + \sin a \sin b \, \langle t_A, t_B \rangle = \cos a \cos b + \sin a \sin b \cos C.$$
 :::
 
+::: lean thm:sph-law-cosines
+:::
+
 Kosinüs teoremi, iki kenar ve aralarındaki açıdan üçüncü kenarı verir; üç kenardan da her açıyı verir.
 
 ## Kutupsal üçgen
@@ -40,6 +46,9 @@ Bir üçgenin kenarlarının kutupları ikinci bir üçgen oluşturur; @fig:sph-
 
 ::: definition def:sph-polar-triangle (Kutupsal üçgen)
 $ABC$ bir küresel üçgen olsun. $A'$, $B$ ve $C$'ye ortogonal olan ve $\langle A', A \rangle > 0$ koşulunu sağlayan birim vektör olsun; $B'$ ve $C'$ de aynı biçimde tanımlansın. $A'B'C'$ üçgenine $ABC$'nin **kutupsal üçgen**i (polar triangle) denir.
+:::
+
+::: lean def:sph-polar-triangle
 :::
 
 Yani $A'$, $BC$ büyük çemberinin $A$ ile aynı tarafta kalan kutbudur. $\det(A, B, C) > 0$ ise $A' = (B \times C)/|B \times C|$ olur; $B'$ ve $C'$ harflerin devirli kaydırılmasıyla bulunur.

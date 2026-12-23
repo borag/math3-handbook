@@ -1,7 +1,7 @@
 ---
 title: Konikler ikinci dereceden denklemler olarak
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "2208f922"
+source_hash: "890ac6fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $x$ noktasına üçüncü bir koordinat olarak $1$ ekleyin ve @sec:graphics içi
 ::: definition def:cnq-conic-matrix (Koniğin matrisi)
 $q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c$ koniği için şu simetrik $3 \times 3$ matrise **koniğin matrisi** (matrix of a conic) denir:
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} = \begin{pmatrix} a_{11} & a_{12} & b_1 \\ a_{12} & a_{22} & b_2 \\ b_1 & b_2 & c \end{pmatrix} . $$
+:::
+
+::: lean def:cnq-conic-matrix
 :::
 
 $q(x) = \hat x^{\mathsf T} \hat A \hat x$ olduğunu çarpımı açarak kontrol edin. Yani $q$, $\hat A$ matrisinin $\mathbb{R}^3$ üzerindeki kuadratik formunun $x_3 = 1$ düzlemine kısıtlamasıdır. Bölüm 9 formun tamamını kullanır ve @def:pmap-projective-conic içindeki projektif konikleri elde eder.
@@ -43,6 +46,9 @@ $x = x' + t$ ötelemesi doğrusal kısmı $A t + b$ yapar ve sabiti $q(t)$ yapar
 
 ::: definition def:cnq-degenerate (Dejenere konik)
 Karmaşık katsayılı, birinci dereceden iki $\ell_1$, $\ell_2$ polinomu için $q = \ell_1 \ell_2$ ise $q$ koniğine **dejenere konik** (degenerate conic) denir. Aksi hâlde $q$ dejenere olmayan bir koniktir.
+:::
+
+::: lean def:cnq-degenerate
 :::
 
 Dejenere konikler arasında birbirini kesen iki doğru $x^2 - y^2 = (x - y)(x + y)$, iki paralel doğru $x^2 - 1$ ve çift doğru $x^2$ vardır. Tek gerçek noktası $0$ olan $x^2 + y^2 = (x + iy)(x - iy)$ ve gerçek noktası olmayan $x^2 + 1 = (x + i)(x - i)$ de bunlar arasındadır.

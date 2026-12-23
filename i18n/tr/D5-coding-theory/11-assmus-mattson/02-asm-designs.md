@@ -1,7 +1,7 @@
 ---
 title: "Tasarımlar"
 source: content/D5-coding-theory/11-assmus-mattson/02-asm-designs.md
-source_hash: "f3126a64"
+source_hash: "5a25b62c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ $m$ elemanlı bir $A \subseteq J$ alt kümesi için $\lambda_{i+m}$ blok $I \cup
 Şimdi $i = 0$ ve $j = t$ alın. Bir $B$ bloğunun tümleyeni, ancak ve ancak $B$'de $J$'nin hiçbir noktası yoksa $J$'yi içerir. Demek ki $t$ elemanlı her alt küme aynı $\lambda'$ sayısında tümleyende bulunur. Bir tümleyenin en az $t$ noktası vardır, dolayısıyla $t$ elemanlı en az bir alt küme içerir ve $\lambda' \ge 1$'dir.
 :::
 
+::: lean prop:asm-avoid
+:::
+
 Yedi doğru için $\lambda' = 7 - 2 \cdot 3 + 1 = 2$'dir. Bu, ağırlığı 4 olan kelimeleri açıklar: bir $2$-$(7, 4, 2)$ tasarımı oluştururlar. @thm:asm-lambda-s, $k$ elemanlı alt kümelerin yinelenen üyeleri olan listeleri için geçerli olduğundan, formül de böyle listeler için geçerlidir.
 
 ## En az nokta sayısı kadar blok
@@ -100,6 +103,9 @@ $2 \le k < v$ olan bir $2$-$(v, k, \lambda)$ tasarımının en az $v$ bloğu var
 @thm:asm-lambda-s gereğince her nokta $\lambda_1 = \lambda (v - 1)/(k - 1)$ blokta bulunur ve $k < v$ olduğu için $\lambda_1 > \lambda$'dır. $M M^{\mathsf T}$'nin köşegen elemanları $\lambda_1$, ötekiler $\lambda$'dır. $x \in \mathbb{R}^v$, $M^{\mathsf T} x = 0$ olan bir vektör olsun. O zaman
 $$ 0 = x^{\mathsf T} M M^{\mathsf T} x = (\lambda_1 - \lambda) \sum_i x_i^2 + \lambda \Bigl( \sum_i x_i \Bigr)^2 . $$ {#eq:asm-fisher}
 İki terim de en az 0'dır ve $\lambda_1 - \lambda > 0$'dır, dolayısıyla $x = 0$. Demek ki $\mathbb{R}^v$'den $\mathbb{R}^b$'ye giden $x \mapsto M^{\mathsf T} x$ doğrusal dönüşümünün sıfır uzayı $\{0\}$'dır. @thm:rank-nullity-maps gereğince rankı $v$'dir ve rank en çok $b$'dir.
+:::
+
+::: lean thm:asm-fisher
 :::
 
 Buna **Fisher eşitsizliği** (Fisher's inequality) denir [@fisher1940]. $k = v$ için bozulur, çünkü bütün noktaları içeren bir tek blok bir tasarımdır. Yedi doğru için $b = v$'dir, dolayısıyla sınır keskindir.

@@ -1,7 +1,7 @@
 ---
 title: "Düşük dereceler"
 source: content/A10-homological-algebra/07-lie-hochschild/04-lieh-low.md
-source_hash: "74843524"
+source_hash: "383d92e6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $0$ derecesinde $H^0(\mathfrak{g}, M) = M^{\mathfrak{g}}$'dir. @eq:lieh-low gere
 $$ f([x, y]) = x f(y) - y f(x) . $$ {#eq:lieh-derivation}
 Bu, $\mathfrak{g}$'den $M$'ye bir *türetme*dir. Kosınırlar $x \mapsto xm$ *iç* türetmeleridir. $M = \mathfrak{g}$ için koşul $f([x, y]) = [x, f(y)] + [f(x), y]$'dir, yani bir çarpımın türevi için kuraldır ve $m \in \mathfrak{g}$, $x \mapsto [x, m]$'yi verir.
 
-::: proposition prop:lieh-h1 (Birinci kohomoloji)
+::: proposition prop:lieh-h1 (Birinci kohomoloji) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $H^1(\mathfrak{g}, M)$, $\mathfrak{g}$'den $M$'ye türetmelerin uzayının iç türetmelere göre bölüm uzayıdır. $[\mathfrak{g}, \mathfrak{g}]$ bütün parantezlerin gerdiği uzay olsun. O zaman $H^1(\mathfrak{g}, k) = \operatorname{Hom}_k(\mathfrak{g}/[\mathfrak{g}, \mathfrak{g}], k)$'dir.
 :::
 

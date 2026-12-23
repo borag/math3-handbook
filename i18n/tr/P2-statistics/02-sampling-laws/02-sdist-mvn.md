@@ -1,7 +1,7 @@
 ---
 title: Çok değişkenli normal dağılım
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "99bb2db1"
+source_hash: "1ab0d1be"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,6 +91,9 @@ $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ olsun ve $\mathbf{X}$'
 Bloklar bağımsızsa, bir bloğun bir bileşeninin öbür bloğun bir bileşeniyle kovaryansı 0'dır (@thm:expectation-product-independent). Tersine, $\Sigma_{12} = 0$ olsun. O zaman $\Sigma_{21} = \Sigma_{12}^{\mathsf T} = 0$ olur. $\mathbf{t}$'yi $\mathbf{t}_1$ ve $\mathbf{t}_2$ olarak ayırın. @eq:sdist-mvn-mgf içindeki kuadratik formda çapraz terim yoktur: $\mathbf{t}^{\mathsf T}\Sigma\mathbf{t} = \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1 + \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2$. Dolayısıyla
 $$ M_{\mathbf{X}}(\mathbf{t}) = \exp\Big(\mathbf{t}_1^{\mathsf T}\boldsymbol{\mu}_1 + \frac12 \mathbf{t}_1^{\mathsf T}\Sigma_{11}\mathbf{t}_1\Big) \exp\Big(\mathbf{t}_2^{\mathsf T}\boldsymbol{\mu}_2 + \frac12 \mathbf{t}_2^{\mathsf T}\Sigma_{22}\mathbf{t}_2\Big) . $$
 @thm:sdist-mvn-affine gereğince $\mathbf{X}_1 \sim \mathcal{N}_{p_1}(\boldsymbol{\mu}_1, \Sigma_{11})$ ve $\mathbf{X}_2 \sim \mathcal{N}_{p_2}(\boldsymbol{\mu}_2, \Sigma_{22})$'dir. $\mathbf{Y}_1$ ve $\mathbf{Y}_2$, bu iki dağılıma sahip bağımsız vektörler olsun. $(\mathbf{Y}_1, \mathbf{Y}_2)$ çiftinin moment üreten fonksiyonu, ikisinin moment üreten fonksiyonlarının çarpımıdır ve bu yukarıdaki sağ taraftır. Teklik gereğince $\mathbf{X}$'in iki bloğu bağımsızdır.
+:::
+
+::: lean thm:sdist-mvn-independence
 :::
 
 Teorem, ortak dağılımın normal olmasını ister: kovaryansı 0 olan iki normal değişken bağımsız olmak zorunda değildir.

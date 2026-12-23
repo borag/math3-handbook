@@ -1,7 +1,7 @@
 ---
 title: "Frobenius elemanı"
 source: content/T2-algebraic-number-theory/04-ramification/08-ramk-frobenius.md
-source_hash: "c266ad03"
+source_hash: "05812499"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $L/K$ bir Galois genişlemesi olsun ve $\mathfrak{P}$, $L$'nin, $K$'nin dallanma
 ::: definition def:ramk-frobenius (Frobenius elemanı)
 $\operatorname{Frob}_{\mathfrak{P}}$ **Frobenius elemanı** (Frobenius element), $D(\mathfrak{P})$'nin şunu sağlayan biricik $\sigma$ elemanıdır:
 $$ \sigma(x) \equiv x^{\operatorname{N}\mathfrak{p}} \pmod{\mathfrak{P}} \quad \text{şunların her biri için: } x \in \mathcal{O}_L . $$ {#eq:ramk-frobenius}
+:::
+
+::: lean def:ramk-frobenius
 :::
 
 $G$'nin @eq:ramk-frobenius koşulunu sağlayan bir $\sigma$ elemanı $D(\mathfrak{P})$'dedir, çünkü $x \in \mathfrak{P}$, $\sigma(x) \in \mathfrak{P}$ verir. Demek ki denkliği kontrol etmek yeter. Hemen üç olgu çıkar.
@@ -85,6 +88,9 @@ $p$, $n$'yi bölmeyen bir asal olsun. O zaman $p$, $\mathbb{Q}(\zeta_n)$'de dall
 $\zeta = \zeta_n$ ve $\mathfrak{P}$, $p$'nin üstündeki bir asal olsun. $x^n - 1$ polinomunun türevi $nx^{n-1}$'dir ve $\zeta^n = 1$'dir. Kökleri $\zeta^i$'lerdir, dolayısıyla $\prod_{i \neq j}(\zeta^i - \zeta^j) = \prod_i n\zeta^{i(n-1)}$, $\pm n^n$'dir. Demek ki $p$, $\operatorname{disc}(x^n - 1)$'i bölmez. @prop:ramk-cycles gereğince $p$ dallanmamıştır ve $\zeta$'nın kuvvetlerinin $\mathfrak{P}$ modülündeki sınıfları birbirinden farklıdır. $\operatorname{Frob}_{\mathfrak{P}}$ elemanı $\zeta$'yı, $\zeta$'nın $\zeta^p$'ye denk olan bir kuvvetine gönderir. Demek ki $\zeta$'yı $\zeta^p$'ye gönderir ve $\sigma_p$'dir. $\sigma_p$'nin mertebesi, $p$'nin $(\mathbb{Z}/n\mathbb{Z})^\times$'teki mertebesidir. Gerisi @eq:ramk-efg eşitliğidir.
 :::
 
+::: lean thm:ramk-cyclotomic
+:::
+
 Bu, yine A5'in $p$ modülünde $\Phi_n$ üzerine teoremidir (@thm:cycl-mod-q). @ex:ramk-zeta5 örneğinde gördüğümüzü ispatlar. $\mathbb{Q}(\zeta_n)$'nin tam sayılar halkasını gerektirmedi. Bölüm 9, bu halkanın her $n$ için $\mathbb{Z}[\zeta_n]$ olduğunu gösterir.
 
 ::: example ex:ramk-zeta23 (İki siklotomik cisim)
@@ -115,6 +121,9 @@ Birincisi, $\sigma_p(s) = \sum_a \left(\frac aq\right)\zeta^{pa}$'dır. $b = pa$
 İkincisi, $\sigma_p$, $p$'nin $\mathbb{Q}(\zeta)$'daki Frobenius elemanıdır, dolayısıyla kısıtlaması $p$'nin $E$'deki Frobenius elemanıdır. Ancak ve ancak $p$, $E$'de tam parçalanırsa birim dönüşümdür. $q^* \equiv 1 \pmod 4$'tür, dolayısıyla $p$, $d_E = q^*$'ı bölmez ve @prop:ramk-quadratic uygulanır. Tek sayı olan bir $p$ ancak ve ancak $\left(\frac{q^*}{p}\right) = 1$ ise tam parçalanır. $2$ asalı ancak ve ancak $q^* \equiv 1 \pmod 8$ ise, yani $q \equiv \pm 1 \pmod 8$ ise tam parçalanır.
 
 İki cevap uyuşur. Tek sayı olan $p$ için bu, birinci eşitliktir. İkincisi $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}$ ile çıkar (T1, @thm:qres-supplements).
+:::
+
+::: lean thm:ramk-reciprocity
 :::
 
 T1 yasanın iki ispatını verdi: @thm:rcp-reciprocity ile ve Gauss toplamlarıyla @sec:rcp-gauss-proof kısmında. $q$-uncu kuvveti almanın birim köklerin cismi üzerinde iki yoldan etki ettiğini belirtmişti. Bu artık kesin bir ifadedir. Yollardan biri $\sigma_p$'nin $\zeta$ üzerindeki etkisi, öteki $p$'nin kuadratik cisimdeki parçalanmasıdır. “$q^*$, $p$ modülünde bir kare midir?” sorusu sonsuz sayıda $p$ asalı hakkındadır ve cevabın $p$'ye göre bir periyodu vardır, çünkü $E$ bir siklotomik cismin içindedir.

@@ -1,7 +1,7 @@
 ---
 title: Kısa betimlemeler
 source: content/F5-computability/12-kolmogorov-complexity/01-kolm-descriptions.md
-source_hash: "d1d72cef"
+source_hash: "0163c297"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Dizgi, $\{ 0, 1 \}$ üzerinde sonlu bir kelimedir ve $|x|$ onun uzunluğudur. Di
 *Makine*, dizgilerden dizgilere giden kısmi hesaplanabilir bir $M$ fonksiyonudur; yani hesaplanabilir bir $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$ için $M(p) = \mathrm{str}(f(\mathrm{num}(p)))$ olur. $M(p) = x$ olduğunda $p$ dizgisine $x$'in bir *$M$-betimlemesi* denir. $x$'in $M$ için karmaşıklığı
 $$ C_M(x) = \min \{ |p| : M(p) = x \}, $$
 değeridir; $x$'in hiç $M$-betimlemesi yoksa değer $\infty$'dur. $M_e(p) = \mathrm{str}(\varphi_e(\mathrm{num}(p)))$ olsun ve $U(\hat{e} \, p) = M_e(p)$ olsun; $U$, bu biçimde olmayan dizgilerde tanımsızdır. $x$'in **Kolmogorov karmaşıklığı** (Kolmogorov complexity) $C(x) = C_U(x)$ değeridir.
+:::
+
+::: lean def:kolm-complexity
 :::
 
 Her makine bir $e$ için $M_e$'dir, bu yüzden $U$ her makineyi çalıştırır. $U$ bir makinedir, çünkü evrensel fonksiyon hesaplanabilirdir (@thm:halt-universal): $q$ girdisinde $q$'nun başından $\hat{e}$'yi okuyun, sonra geri kalan üzerinde $e$ programını çalıştırın. Her dizginin bir $U$-betimlemesi vardır, bu yüzden $C(x)$ bir sayıdır.
@@ -48,6 +51,9 @@ Her $M$ makinesi için, öyle bir $c_M$ sabiti vardır ki her $x$ dizgisi için 
 $M = M_e$ olsun. $M(p) = x$ ise $U(\hat{e} \, p) = M_e(p) = x$ olur ve $|\hat{e} \, p| = |\hat{e}| + |p|$'dir. $p$'yi $C_M(x)$ uzunluğunda alın.
 :::
 
+::: lean thm:kolm-invariance
+:::
+
 Bu, **değişmezlik teoremi**dir (invariance theorem). Sabit $M$'ye ve $U$'ya bağlıdır, $x$'e bağlı değildir. Başka bir numaralandırmadan aynı biçimde kurulan bir $U'$ makinesi de teoremi sağlar; dolayısıyla bir $c$ sabiti için ve tüm $x$ için $|C_U(x) - C_{U'}(x)| \le c$ olur. $C$ hakkındaki “bir toplamsal sabit farkıyla” ifadeleri bu seçime bağlı değildir. @fig:kolm-invariance içindeki resim ispatı gösterir.
 
 ::: figure fig:kolm-invariance {fig=f5-kolm-invariance width=0.9}
@@ -62,6 +68,9 @@ Değişmezlik teoreminin ispatı. $x$'in $M_e$ makinesi için bir $p$ betimlemes
 ::: proof
 1. @thm:kolm-invariance teoremini, $C_M(x) = |x|$ olan $M(p) = p$ makinesine uygulayın.
 2. $M(p) = f(U(p))$ olsun. O zaman $M$ bir makinedir ve $x$'in bir $U$-betimlemesi olan $p$, $f(x)$'in bir $M$-betimlemesidir. Böylece $C_M(f(x)) \le C(x)$ olur ve @thm:kolm-invariance iddiayı verir.
+:::
+
+::: lean prop:kolm-upper
 :::
 
 Madde 1 ve $D$ için @thm:kolm-invariance gereğince $C(x) \le \min(|x|, C_D(x)) + c$ olur. $x = (01)^k$ için bu, $C(x) \le 2 \log_2(k + 1) + c'$ verir; bu değer $|x| = 2k$'nın çok altındadır.

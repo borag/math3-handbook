@@ -1,7 +1,7 @@
 ---
 title: Skolem-Noether teoremi
 source: content/A6-modules/13-central-simple-algebras/03-csa-skolem-noether.md
-source_hash: "16812b4a"
+source_hash: "8c092e10"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir $A$ cebirinin bir $u$ tersinir elemanı için $x \mapsto uxu^{-1}$ dönüş�
 
 ## Teorem
 
-::: theorem thm:csa-skolem-noether (Skolem-Noether teoremi)
+::: theorem thm:csa-skolem-noether (Skolem-Noether teoremi) {lean="none: the Skolem-Noether theorem is not in Mathlib"}
 $A$, $k$ üzerinde merkezî basit bir cebir olsun, $B$, $k$ üzerinde sonlu boyutlu basit bir cebir olsun ve $f, g : B \to A$ cebir homomorfizmaları olsun. Öyle bir $u \in A$ tersinir elemanı vardır ki her $b \in B$ için $g(b) = u f(b) u^{-1}$ olur. Özel olarak, $A$'nın $k$ üzerindeki her otomorfizması iç otomorfizmadır.
 :::
 
@@ -46,7 +46,7 @@ $P = \{ v \in \mathbb{H} : \bar v = -v \} = \mathbb{R}i + \mathbb{R}j + \mathbb{
 $$ vv' = -\langle v, v' \rangle + v \times v' , $$ {#eq:csa-pure-product}
 burada $\langle\,,\rangle$ standart iç çarpım ve $\times$, $\mathbb{R}^3$'ün vektörel çarpımıdır. $S^3 = \{ u \in \mathbb{H} : N(u) = 1 \}$ olsun. Bu, çarpıma göre bir gruptur ve $u^{-1} = \bar u$ olur.
 
-::: proposition prop:csa-rotations (Kuaterniyonların otomorfizmaları dönmelerdir)
+::: proposition prop:csa-rotations (Kuaterniyonların otomorfizmaları dönmelerdir) {lean="none: the proof needs the action of the unit quaternions on the pure quaternions and the rotation angle formula, which are not in Lean yet"}
 $u \in S^3$ için $c_u(v) = uv\bar u$ dönüşümü $P$'yi $P$'ye götürür ve bir dönmedir. $N(w) = 1$ olan bir $w \in P$ alın ve $u = \cos(\theta/2) + \sin(\theta/2)\, w$ olsun. O zaman $c_u$, $w$ ekseni etrafında $\theta$ açısı kadar dönmedir. $u \mapsto c_u$ dönüşümü, çekirdeği $\{\pm 1\}$ olan, $S^3 \to \mathrm{SO}(3)$ örten bir homomorfizmadır ve
 $$ \operatorname{Aut}_{\mathbb{R}} \mathbb{H} \cong S^3/\{\pm 1\} \cong \mathrm{SO}(3) . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Birden çok kısıt
 source: content/N2-multivariable-calculus/09-lagrange/03-lag-several.md
-source_hash: "262c6518"
+source_hash: "3253c969"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Kapalı fonksiyon teoremine (@thm:implicit-function) göre, $\mathbf{b}$ noktas�
 $\mathbf{v} = (\mathbf{p}, \mathbf{q})$ vektörünü de aynı biçimde yazın. O zaman $D\mathbf{g}(\mathbf{a}) \mathbf{v} = A \mathbf{p} + B \mathbf{q} = \mathbf{0}$ olur, dolayısıyla $\mathbf{q} = -B^{-1} A \mathbf{p} = D\boldsymbol{\varphi}(\mathbf{b}) \mathbf{p}$ bulunur. $|t| < \delta$ için $\mathbf{b} + t \mathbf{p}$ noktası $V$ içinde kalacak biçimde bir $\delta > 0$ seçin ve şunu alın:
 $$ \boldsymbol{\gamma}(t) = \big( \mathbf{b} + t \mathbf{p}, \; \boldsymbol{\varphi}(\mathbf{b} + t \mathbf{p}) \big) . $$
 Bu eğri $C^1$ sınıfındandır, $S$ içinde kalır ve $t = 0$ anında $\mathbf{a}$ noktasından geçer. 0'daki hız vektörü $(\mathbf{p}, D\boldsymbol{\varphi}(\mathbf{b}) \mathbf{p}) = (\mathbf{p}, \mathbf{q}) = \mathbf{v}$ olur.
+:::
+
+::: lean lem:lag-tangent-curves
 :::
 
 ## Teorem

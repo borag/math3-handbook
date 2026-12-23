@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/N7-functional-analysis/99-back/02-n7-where-next.md
-source_hash: "2c49490d"
+source_hash: "4b0705c2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Kısım 7.5 kompakt bir metrik uzayın her sürekli dönüşümü için değişm
 
 ## N20 Geometrik Ölçü Teorisi
 
-Bölüm 7, bir dual uzayın birim yuvarının zayıf-yıldız kompakt olduğunu ispatladı; $C(K)$ uzayının duali ise bir ölçüler uzayıdır. N20 bu kompaktlığı ölçülere ve diferansiyel formların duali olan akımlara uygular. Federer ve Fleming'in kompaktlık teoremini ve en küçük alanlı yüzeylerin düzenliliğini ispatlar. G4 de gerekir.
+Bölüm 7, bir dual uzayın birim yuvarının zayıf-yıldız kompakt olduğunu ispatladı; $C(K)$ uzayının duali ise bir ölçüler uzayıdır. N20 bu kompaktlığı ölçülere ve diferansiyel formların duali olan akımlara uygular. Federer ve Fleming'in kompaktlık teoremini ve en küçük alanlı yüzeylerin düzenliliğini ispatlar. N11 Eliptik Denklemler ve G4 de gerekir.
 
 ## Olasılık: P6 ve P8
 

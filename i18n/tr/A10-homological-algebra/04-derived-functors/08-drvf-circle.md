@@ -1,7 +1,7 @@
 ---
 title: "Aralık ve çember"
 source: content/A10-homological-algebra/04-derived-functors/08-drvf-circle.md
-source_hash: "a0405e00"
+source_hash: "aba0dbbf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Şimdi sonsuz sayıda noktası olan iki uzayın kohomolojisini hesaplıyoruz. Fikir eskidir: uzayı, sınıfın üzerlerinde yok olduğu parçalara kesin ve parçaları yapıştırın.
 
-::: theorem thm:drvf-interval (Bir aralığın kohomolojisi)
+::: theorem thm:drvf-interval (Bir aralığın kohomolojisi) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $J \subseteq \mathbb{R}$ boş olmayan, açık, kapalı ya da yarı açık, sınırlı ya da sınırsız bir aralık olsun ve $A$ bir değişmeli grup olsun. O zaman $H^0(J, A) = A$'dır ve her $i > 0$ için $H^i(J, A) = 0$'dır.
 :::
 
@@ -34,7 +34,7 @@ $H^i(U_n, A)$ gruplarının limiti genel olarak yanıtın yalnızca yarısıdır
 
 ## Çember
 
-::: proposition prop:drvf-circle (Çemberin kohomolojisi)
+::: proposition prop:drvf-circle (Çemberin kohomolojisi) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $A$ bir değişmeli grup olsun. O zaman $H^0(S^1, A) \cong A$ ve $H^1(S^1, A) \cong A$'dır, $i \geq 2$ için de $H^i(S^1, A) = 0$'dır.
 :::
 

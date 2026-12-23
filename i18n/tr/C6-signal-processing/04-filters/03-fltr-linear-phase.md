@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal faz"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "d1081619"
+source_hash: "eb3d10ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $h$, $0 \le n \le M$ dışında $h[n] = 0$ olan gerçek bir sinyal olsun. $h$ si
 | --- | --- | --- |
 | simetrik | I. tip | II. tip |
 | antisimetrik | III. tip | IV. tip |
+:::
+
+::: lean def:fltr-linear-phase
 :::
 
 $e^{-i\omega M/2}$ çarpanını yanıttan dışarı alın. Simetrik katsayılar için $n$ ve $M - n$ terimleri kosinüsler hâlinde, antisimetrik katsayılar için sinüsler hâlinde birleşir:

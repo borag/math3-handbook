@@ -1,7 +1,7 @@
 ---
 title: Nötr geometri
 source: content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md
-source_hash: "0ae1b7b1"
+source_hash: "3be26b26"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir üçgenin açılarını toplamak için sayılara ihtiyacımız var. Bir Hilb
 
 ::: definition def:hax-archimedes (Arşimet aksiyomu)
 Şu önermeye **Arşimet aksiyomu** (axiom of Archimedes) denir: herhangi iki $AB$ ve $CD$ doğru parçası için şu özelliği olan bir $n$ doğal sayısı vardır. $A$'dan çıkıp $B$'den geçen ışın üzerine $CD$'ye eş $n$ doğru parçasını art arda koyun; o zaman son uç nokta $B$'nin ötesinde kalır.
+:::
+
+::: lean def:hax-archimedes
 :::
 
 Açılar için derece cinsinden bir ölçü sabitleriz. Bir Hilbert düzleminde bir derece ölçüsü, her açıya $(0, 180)$ aralığından bir gerçek sayıyı şu koşullar sağlanacak biçimde verir:
@@ -51,6 +54,9 @@ Teorem, açı toplamı $180$'den küçük olan üçgenler hakkında hiçbir şey
 
 ::: definition def:hax-saccheri (Saccheri dörtgeni)
 $\angle DAB$ ve $\angle ABC$ dik açı, $AD \cong BC$ ve $C$ ile $D$ noktaları $AB$ doğrusunun aynı tarafında olacak biçimde dört noktanın oluşturduğu bir $ABCD$ dörtgenine **Saccheri dörtgeni** (Saccheri quadrilateral) denir. $AB$ doğru parçası bu dörtgenin tabanı, $CD$ üst kenarı, $C$ ve $D$ köşelerindeki açılar da üst açılarıdır.
+:::
+
+::: lean def:hax-saccheri
 :::
 
 Girolamo Saccheri bu şekilleri 1733'te inceledi [@saccheri1733]. Üst açılar eştir (@exr:hax-summit-angles). Saccheri üç hipotez adlandırdı: üst açılar diktir, geniştir ya da dardır. @fig:hax-saccheri içindeki resim üç durumu gösterir. Nötr geometride geniş açı durumu olanaksızdır (@exr:hax-summit-obtuse), öbür ikisi Öklid düzlemine ve hiperbolik düzleme götürür.

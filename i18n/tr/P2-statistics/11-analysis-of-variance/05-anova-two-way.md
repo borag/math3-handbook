@@ -1,7 +1,7 @@
 ---
 title: İki faktör
 source: content/P2-statistics/11-analysis-of-variance/05-anova-two-way.md
-source_hash: "e2142ad0"
+source_hash: "da02a62b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Dengeli bir tasarımda $\operatorname{SST} = \operatorname{SSA} + \operatorname{
 $Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ yazın. Burada $r_i = \overline{Y}_{i\cdot\cdot} - \overline{Y}$, $c_j = \overline{Y}_{\cdot j\cdot} - \overline{Y}$, $g_{ij} = \overline{Y}_{ij\cdot} - \overline{Y}_{i\cdot\cdot} - \overline{Y}_{\cdot j\cdot} + \overline{Y}$ ve $e_{ijl} = Y_{ijl} - \overline{Y}_{ij\cdot}$ olur. $\mathbb{R}^{abn}$ içindeki vektörler olarak bu dört parça ortogonaldir. Örneğin $\sum_{i,j,l} r_ic_j = n(\sum_i r_i)(\sum_j c_j) = 0$ olur, çünkü tasarım dengelidir ve $\sum_i r_i = 0$'dır. Ayrıca $\sum_{i,j,l} r_ig_{ij} = n\sum_i r_i\sum_j g_{ij} = 0$ olur, çünkü $g$'nin her satırının toplamı 0'dır. $e$ parçasının her hücredeki toplamı 0'dır, diğer üçü ise hücreler üzerinde sabittir. Uzunlukların kareleri dört kareler toplamıdır ve Pisagor teoremi toplamı verir.
 
 Dört parça, $\mathbf{Y}$'nin dört ortogonal alt uzaya izdüşümleridir. Boyutları, toplam koşulları altında serbest kalan değerlerin sayısıdır: $a - 1$, $b - 1$, $(a - 1)(b - 1)$ ve $ab(n - 1)$. Bütün $\alpha_i = 0$ ise ortalama vektörünün satır uzayına izdüşümü sıfırdır. O zaman @thm:sdist-projection-chi-squared, $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$ için uygulanınca $\frac{\operatorname{SSA}}{\sigma^2}$ ve $\frac{\operatorname{SSE}}{\sigma^2}$ değerlerini bağımsız $\chi^2(a - 1)$ ve $\chi^2(ab(n - 1))$ yapar. Oran, @def:sdist-f içindeki dağılıma sahiptir. $B$ ve etkileşim durumları aynıdır.
+:::
+
+::: lean thm:anova-two-way-decomposition
 :::
 
 ::: algorithm alg:anova-two-way (İki yönlü tablo)

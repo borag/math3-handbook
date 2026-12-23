@@ -1,7 +1,7 @@
 ---
 title: "Bir cisimler kulesi"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/08-grss-fields.md
-source_hash: "d63599f2"
+source_hash: "bb018412"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $k \subseteq L \subseteq M$ cisimler olsun ve $M/k$ ile $L/k$ sonlu Galois genişlemeleri olsun. $G = \operatorname{Gal}(M/k)$ ve $N = \operatorname{Gal}(M/L)$ koyun. O zaman $N$, $G$'de normaldir ve $Q = G/N$, $\operatorname{Gal}(L/k)$'dir. $G$ grubu $A = M^\times$ üzerinde etki eder ve $A^N = L^\times$'dir. @thm:grco-hilbert-90 gereğince $H^1(N, M^\times)$ grubu $0$'dır. Bu, sayfanın $q = 1$ satırıdır, dolayısıyla $n = 2$ ile @cor:grss-inflation-restriction durumundayız. $\operatorname{Br}(L/k)$'nin, $\operatorname{Br}(k)$ Brauer grubunun, $L$ üzerinde aşikâr olan sınıflardan oluşan alt grubu olduğunu ve @thm:grco-brauer gereğince $H^2(Q, L^\times)$ olduğunu anımsayın.
 
-::: proposition prop:grss-brauer (Bir kulede Brauer grupları)
+::: proposition prop:grss-brauer (Bir kulede Brauer grupları) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 Şu tam dizi vardır:
 $$ 0 \to \operatorname{Br}(L/k) \to \operatorname{Br}(M/k) \to \operatorname{Br}(M/L)^Q \xrightarrow{\ d_3\ } H^3(Q, L^\times) \to H^3(G, M^\times) . $$ {#eq:grss-brauer}
 Birinci dönüşüm içermedir ve ikincisi $B$'nin sınıfını $B \otimes_k L$'nin sınıfına gönderir. Bir $x \in Q$ elemanı $\operatorname{Br}(M/L)$ üzerinde şöyle etki eder: $B$'nin sınıfını, $a \in L$'nin artık $x^{-1}(a)$'nın ettiği gibi etki ettiği aynı $B$ halkasının sınıfına gönderir.

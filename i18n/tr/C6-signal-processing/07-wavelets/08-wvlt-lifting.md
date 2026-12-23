@@ -1,7 +1,7 @@
 ---
 title: "Simetri ve kaldırma"
 source: content/C6-signal-processing/07-wavelets/08-wvlt-lifting.md
-source_hash: "b1fe840c"
+source_hash: "face5edb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ d = o - P(e) , \qquad s = e + U(d) . $$ {#eq:wvlt-lifting}
 $P$ ve $U$, bütün dizilerin kümesinden kendisine herhangi dönüşümler olsun. O zaman @eq:wvlt-lifting içindeki $x \mapsto (s, d)$ birebir ve örtendir ve tersi şudur:
 $$ e = s - U(d) , \qquad o = d + P(e) . $$ {#eq:wvlt-lifting-back}
 $P$ ve $U$ tam sayı dizilerini tam sayı dizilerine gönderiyorsa dönüşüm, tam sayı dizileri arasında da birebir ve örtendir.
+:::
+
+::: lean prop:wvlt-lifting
 :::
 
 İspat şudur: her adım, öbür işaretli aynı adımla geri alınır, çünkü verinin yalnızca bir yarısını, öbür yarının bir fonksiyonuyla değiştirir (@exr:wvlt-lifting). Bu, Sweldens'in **kaldırma şeması**dır (lifting scheme). $P$ ve $U$ dönüşümlerinin doğrusal olması gerekmez, dolayısıyla yuvarlama içerebilirler.

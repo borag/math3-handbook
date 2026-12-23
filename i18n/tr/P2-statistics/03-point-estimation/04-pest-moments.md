@@ -1,7 +1,7 @@
 ---
 title: Momentler yöntemi
 source: content/P2-statistics/03-point-estimation/04-pest-moments.md
-source_hash: "2a190e21"
+source_hash: "6a0646da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Her $\theta$ için $E_\theta |X_1|^k < \infty$ olsun, $\mu$ moment dönüşümü
 $\theta \in \Theta$ seçin ve $\hat m^{(n)}$, $X_1, \dots, X_n$ örnekleminin ilk $k$ örneklem momentinden oluşan vektör olsun. $j \le k$ için $E_\theta |X_1|^j < \infty$ olduğundan, güçlü yasa (@thm:strong-law) her $j$ için hemen hemen kesin $\hat m_j^{(n)} \to \mu_j(\theta)$ verir. Yani $P_\theta(A) = 1$ olan ve üzerinde $\hat m^{(n)} \to \mu(\theta)$ olan bir $A$ olayı vardır.
 
 $A$ içinde bir sonuç seçin. $\mu(\theta)$ noktası açık $U$ kümesindedir, bu yüzden onun çevresindeki bir yuvar $U$ içinde kalır ve yeterince büyük her $n$ için $\hat m^{(n)}$ bu yuvarın içindedir. Bu $n$ değerleri için kestirici, @def:pest-method-of-moments gereğince $\hat\theta_n = \mu^{-1}(\hat m^{(n)})$ olur. $\mu^{-1}$, $\mu(\theta)$ noktasında sürekli olduğundan, @lem:pest-continuous-map ispatındaki gibi $\hat\theta_n \to \mu^{-1}(\mu(\theta)) = \theta$ elde ederiz. Bu, $A$ üzerinde geçerlidir; dolayısıyla hemen hemen kesin olarak $\hat\theta_n \to \theta$ olur.
+:::
+
+::: lean thm:pest-moments-consistent
 :::
 
 Gama modelinde, ortalama ve varyans cinsinden moment dönüşümü $(0, \infty)^2$'den $(0, \infty)^2$ üzerine giden $(\alpha, \beta) \mapsto (\frac\alpha\beta, \frac{\alpha}{\beta^2})$ dönüşümüdür ve tersi olan $(m, v) \mapsto (\frac{m^2}{v}, \frac mv)$ süreklidir. Ham momentler cinsinden görüntü $U = \{(m_1, m_2) : m_1 > 0, \ m_2 > m_1^2\}$ açık kümesidir. Yani $\hat\alpha$ ve $\hat\beta$ güçlü tutarlıdır. Sürekli bir dağılımdan alınan örneklem $U$ dışına yalnızca bütün $X_i$ eşit olduğunda düşer ve bunun olasılığı 0'dır.

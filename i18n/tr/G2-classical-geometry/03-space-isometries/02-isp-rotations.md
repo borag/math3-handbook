@@ -1,7 +1,7 @@
 ---
 title: Uzayın dönmeleri
 source: content/G2-classical-geometry/03-space-isometries/02-isp-rotations.md
-source_hash: "b80bb598"
+source_hash: "4045f573"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $A \ne I$ ise $\theta \ne 0$ olur, dolayısıyla $R_\theta - I$ tersinirdir ve $
 $SO(3)$ içinde $A \ne I$ için, @thm:isp-euler içindeki $\mathbb{R}\mathbf{u}$ doğrusuna $A$'nın **dönme ekseni** (axis of rotation) denir ve $\theta$ onun açısıdır.
 :::
 
+::: lean def:isp-axis
+:::
+
 @fig:isp-euler içindeki resim bu türden bir dönmeyi gösterir. İspatın ikinci bir sonucu daha vardır. Boyut tek sayı olduğunda aynı determinant hilesi $1$ özdeğerini bulur, bu yüzden $\mathbb{R}^3$'ün bir dönmesi her zaman bir doğruyu sabit bırakır. $\mathbb{R}^2$ ve $\mathbb{R}^4$'te ise yalnızca $0$'ı sabit bırakabilir.
 
 ::: figure fig:isp-euler {fig=g2-isp-euler width=0.55}
@@ -49,6 +52,9 @@ $$K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pm
 ve köşegenin altındaki elemanlar formülü verir.
 :::
 
+::: lean prop:isp-trace-angle
+:::
+
 $0 < \theta < \pi$ iken son formül $\mathbf{u}$'yu işaretiyle birlikte verir. $\theta = \pi$ iken $0$ verir, ama o zaman $A = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$ olur ve $A + I$ matrisinin sıfırdan farklı her sütunu $\mathbf{u}$'nun bir katıdır.
 
 ::: example ex:isp-cyclic
@@ -67,6 +73,9 @@ Matris olarak $R_{\mathbf{u}, \theta} = I + \sin\theta \, K + (1 - \cos\theta) K
 
 ::: proof
 $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ yazın, burada $x_\perp$, $\mathbf{u}^\perp$ içindedir. Dönme birinci parçayı sabit bırakır. $\mathbf{u}^\perp$ düzleminde $\mathbf{u} \times x_\perp$ vektörü, $x_\perp$ vektörünün pozitif yönde $\pi/2$ döndürülmüş hâlidir, çünkü $\mathbf{u} \times \mathbf{v} = \mathbf{w}$ ve $\mathbf{u} \times \mathbf{w} = -\mathbf{v}$. Dolayısıyla dönme $x_\perp$ vektörünü $\cos\theta \, x_\perp + \sin\theta \, (\mathbf{u} \times x_\perp)$ vektörüne götürür. Şimdi $x_\perp = x - (\mathbf{u} \cdot x)\mathbf{u}$ ve $\mathbf{u} \times x_\perp = \mathbf{u} \times x$ eşitliklerini kullanın. Matris biçimi için $K^2 x = \mathbf{u} \times (\mathbf{u} \times x) = (\mathbf{u} \cdot x)\mathbf{u} - x$.
+:::
+
+::: lean thm:isp-rodrigues
 :::
 
 ## Yansımalardan dönmeler

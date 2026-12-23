@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet serileri"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "0c312bf9"
+source_hash: "4367fd0d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ N5'in $\zeta(s) = \sum m^{-s}$ zeta fonksiyonunun $s = 1$'de rezidüsü $1$ olan
 Karmaşık $a_m$ katsayıları ve karmaşık bir $s$ değişkeni ile
 $$ f(s) = \sum_{m=1}^{\infty} \frac{a_m}{m^s}, \qquad m^s = e^{s\log m} , $$
 biçimindeki bir seriye **Dirichlet serisi** (Dirichlet series) denir.
+:::
+
+::: lean def:dzet-dirichlet-series
 :::
 
 $s$'nin gerçek kısmı için $\operatorname{Re} s$ yazıyoruz. $m^{-s}$'nin mutlak değeri $m^{-\operatorname{Re} s}$'dir. Bir kuvvet serisi bir diskte yakınsar. Bir Dirichlet serisi için diskin yerini bir yarı düzlem alır ve tek bir noktadaki yakınsaklık, o noktanın sağındaki yarı düzlemin tamamında yakınsaklık verir.
@@ -47,6 +50,9 @@ $\operatorname{Re} s > b$ yarı düzlemi üzerinde holomorf bir fonksiyona geni�
 $m^b \leq m$ olduğundan $m \geq 1$ için $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ olur. Demek ki @prop:dzet-half-plane önermesinin 1. maddesi gereğince seri $\operatorname{Re} s > 1$ için yakınsar. Bu yarı düzlemde $\zeta(s)$'nin serisi de yakınsar ve şu geçerlidir:
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 Son serinin ilk $m$ katsayısının toplamı $A(m) - cm$'dir. @prop:dzet-half-plane önermesinin 1. maddesi gereğince bu seri $\operatorname{Re} s > b$ için yakınsar ve toplamı orada holomorftur. $\zeta(s) - \frac{1}{s-1}$ fonksiyonu $\operatorname{Re} s > 0$ üzerinde holomorf bir fonksiyona genişler (N5, @thm:gz-zeta-continuation). $b \geq 0$ olduğundan $\operatorname{Re} s > b$ üzerinde holomorftur. @eq:dzet-split gereğince $f(s) - \frac{c}{s-1}$ fonksiyonu, bu genişlemenin $c$ katı artı son seridir.
+:::
+
+::: lean thm:dzet-tauberian-easy
 :::
 
 Sınır, $1$'in altında bir $b$ üssüyle geçerli olmalıdır. $A(m)/m \to c$ olmasından, $\operatorname{Re} s > 1$'den daha büyük bir yarı düzlem elde etmeyiz. Geri dönüş yolu, bir kutuptan $A(m)$ toplamlarına, daha zordur. O türden teoremlere *Tauber türü* teoremler denir.

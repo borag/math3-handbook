@@ -1,7 +1,7 @@
 ---
 title: "Daha ince ızgaralarda yollar"
 source: content/P4-stochastic-processes/10-brownian-construction/01-bmc-opening.md
-source_hash: "5d4c022c"
+source_hash: "139aabd7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-random-walk
 :::
 
 Bu program ızgara anlarında hiçbir hata yapmaz, ama aralarındaki anlar hakkında hiçbir şey söylemez. Bu yüzden şunu sorarız: sonlu boyutlu dağılımları Brown hareketininkiler olan bir sürecin yolları sürekli midir?

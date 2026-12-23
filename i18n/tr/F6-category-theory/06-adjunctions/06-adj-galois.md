@@ -1,7 +1,7 @@
 ---
 title: Galois bağlantıları
 source: content/F6-category-theory/06-adjunctions/06-adj-galois.md
-source_hash: "ae4fe416"
+source_hash: "6005b05c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Bir $f \colon X \to Y$ fonksiyonunun görüntüleri için $X$'in kapalı alt kü
 3. | $T_x$ içinde $\ell \not\le y$ olan bir $y$ varsa durun: $T_x$'in en küçük elemanı yoktur ve alt eşlenik yoktur
 4. | $F(x) = \ell$ yapın
 5. @eq:adj-galois koşulunu bütün $x$ ve $y$ için kontrol edin; sağlanmıyorsa $G$ monoton değildir ve alt eşlenik yoktur
+:::
+
+::: lean alg:adj-galois
 :::
 
 Adım 2, $Q$ üzerinden bir kez geçer ve bir aday tutar. $T_x$'in bir en küçük elemanı varsa, döngü ona rastladığında aday bu eleman olur ve sonra aynı kalır. Adım 3, adayın $T_x$'in bütün elemanlarının altında olduğunu kontrol eder. Her adım her $x$ için $O(|Q|)$ karşılaştırma yapar, adım 5 ise $O(|P| \, |Q|)$; bu yüzden algoritmanın tamamı $O(|P| \, |Q|)$ zaman alır. İşte döngü.

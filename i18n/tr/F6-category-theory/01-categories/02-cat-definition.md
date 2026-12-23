@@ -1,7 +1,7 @@
 ---
 title: Kategoriler ve değişmeli diyagramlar
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "0ad983a0"
+source_hash: "2ca9f590"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Sonlu bir kategori bir tabloyla verilebilir. Nesneleri $0, \dots, n - 1$, morfiz
 4. | tanımlıysa $g \circ f$'nin $f$'nin kaynağından $g$'nin hedefine gittiğini kontrol edin
 5. her $f \colon x \to y$ morfizması için $1_y \circ f = f$ ve $f \circ 1_x = f$ eşitliklerini kontrol edin
 6. bileşke yapılabilen her $(h, g, f)$ üçlüsü için $h \circ (g \circ f) = (h \circ g) \circ f$ eşitliğini kontrol edin
+:::
+
+::: lean alg:cat-check
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=check

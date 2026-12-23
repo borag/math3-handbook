@@ -1,7 +1,7 @@
 ---
 title: "Mükemmel kompleksler"
 source: content/A10-homological-algebra/12-derived-categories/08-dcat-perfect.md
-source_hash: "6a7bd246"
+source_hash: "bd591537"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 $\mathsf{D}(R)$'nin nesneleri büyük olabilir. Hangileri sonludur? Biri modüllerle, öteki yalnızca morfizmalarla olmak üzere iki yanıt vardır.
 
-::: definition def:dcat-perfect (Mükemmel kompleks)
+::: definition def:dcat-perfect (Mükemmel kompleks) {lean="none: Mathlib has no perfect complexes"}
 $\mathsf{D}(R)$'nin, sonlu üreteçli projektif $R$-modüllerinin sınırlı bir kompleksine izomorf olan bir nesnesine **mükemmel kompleks** (perfect complex) denir.
 :::
 
 Morfizmalarla verilen yanıt, @def:tria-compact tanımındaki kompakt nesnedir. O, modüllerden söz etmez, dolayısıyla her $\mathsf{D}(R) \to \mathsf{D}(S)$ denkliği onu korur. İki yanıtın uyuştuğunu göreceğiz (@thm:dcat-perfect). İki lemma daha zor olan yarıyı hazırlar.
 
-::: lemma lem:dcat-cells (Hücreler)
+::: lemma lem:dcat-cells (Hücreler) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 $\mathsf{D}(R)$'deki her $X$, serbest modüllerin, birleşimi $P$ olan $0 = F_0 \subseteq F_1 \subseteq F_2 \subseteq \cdots$ alt kompleksleri bulunan bir $P$ kompleksine izomorftur; öyle ki her $F_n/F_{n-1}$, diferansiyeli sıfır olan bir serbest modüller kompleksidir.
 :::
 
@@ -26,7 +26,7 @@ $F_n$'yi, $f_{n+1}$, $f_n$'yi genişletecek biçimde, $f_n\colon F_n \to X$ komp
 
 $e_c$ taban elemanlarına $P$'nin *hücreleri* denir. $de$, daha alt katmanlardan sonlu sayıda hücrenin bir bileşimi olduğundan, katman üzerinde tümevarım, her hücrenin, sonlu sayıda hücrenin gerdiği bir alt komplekste olduğunu gösterir. Böyle bir alt komplekse sonlu deriz. O, sonlu üreteçli serbest modüllerin sınırlı bir kompleksidir.
 
-::: lemma lem:dcat-summand (Direkt toplam terimleri)
+::: lemma lem:dcat-summand (Direkt toplam terimleri) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 Mükemmel bir kompleksin $\mathsf{D}(R)$'deki bir direkt toplam terimi mükemmeldir.
 :::
 
@@ -38,7 +38,7 @@ $$ P^a \to \cdots \to P^{m-2} \to P^{m-1} \oplus R^{s+t} \to P^m , $$
 kompleksidir ve son dönüşümü örtendir. Dolayısıyla bu dönüşüm parçalanır ve $K$ çekirdeği sonlu üreteçli ve projektiftir. Koni, $m - 1$ derecesinde biten $P^a \to \cdots \to P^{m-2} \to K$'ye kuazi izomorftur. Tümevarımla $X_1$ mükemmeldir. Şimdi $X$, mükemmel kompleksler arasındaki bir $X_1[-1] \to R^s[-m]$ morfizmasının üçüncü nesnesidir. @prop:dcat-hom gereğince bu, projektif modüllerin komplekslerinin bir morfizmasıdır ve konisi mükemmeldir.
 :::
 
-::: theorem thm:dcat-perfect (Mükemmel, kompakt demektir)
+::: theorem thm:dcat-perfect (Mükemmel, kompakt demektir) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 Bir $X$ kompleksi ancak ve ancak $\mathsf{D}(R)$'nin kompakt bir nesnesi ise mükemmeldir.
 :::
 
@@ -64,7 +64,7 @@ $\mathbb{Z}$ üzerinde $\mathbb{Z}/2$ modülü mükemmeldir, çünkü $\mathbb{Z
 
 Sol Noether bir halka üzerinde böyle bir örnek sonsuz global boyut gerektirir.
 
-::: proposition prop:dcat-perfect-finite (Global boyutu sonlu olan halkalar)
+::: proposition prop:dcat-perfect-finite (Global boyutu sonlu olan halkalar) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 $R$, global boyutu sonlu olan sol Noether bir halka olsun. Bir $X$ kompleksi ancak ve ancak $\bigoplus_i H^i(X)$ sonlu üreteçli ise mükemmeldir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Kalanlı bölmesi olan sanal cisimler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/03-qfld-norm-euclidean.md
-source_hash: "137bbb51"
+source_hash: "dd028431"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $d < 0$ için birimler azdır. Bir birimin normu $1$'dir, dolayısıyla birim ç
 
 ::: definition def:qfld-norm-euclidean (Norma göre Öklid cismi)
 $K$ bir kuadratik cisim olsun. $\beta \neq 0$ olan her $\alpha, \beta \in \mathcal{O}_K$ için $\alpha = \kappa\beta + \rho$ ve $\lvert \operatorname{N}(\rho) \rvert < \lvert \operatorname{N}(\beta) \rvert$ olan $\kappa, \rho \in \mathcal{O}_K$ varsa $K$'ye **norma göre Öklid cismi** (norm-Euclidean field) denir.
+:::
+
+::: lean def:qfld-norm-euclidean
 :::
 
 $\beta$'ya bölün. Koşul, her $\xi \in K$ için $\lvert \operatorname{N}(\xi - \kappa) \rvert < 1$ olan bir $\kappa$ tam sayısı olduğunu söyler. Norma göre bir Öklid cisminde her ideal esastır, çünkü idealin, $\lvert \operatorname{N} \rvert$ değeri en küçük olan sıfırdan farklı bir elemanı öteki elemanları böler.

@@ -1,14 +1,14 @@
 ---
 title: "Bir çözülümün uzunluğu"
 source: content/A10-homological-algebra/03-resolutions/07-resl-length.md
-source_hash: "bc306173"
+source_hash: "7c42c332"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Schanuel lemması
 
-::: proposition prop:resl-schanuel (Schanuel lemması)
+::: proposition prop:resl-schanuel (Schanuel lemması) {lean="none: the proof is long and is left to a later pass"}
 $P$ ve $P'$ projektif olmak üzere, $0 \to K \to P \to M \to 0$ ve $0 \to K' \to P' \to M \to 0$ bir Abel kategorisinde tam diziler olsun. O zaman $K \oplus P' \cong K' \oplus P$ olur.
 :::
 
@@ -20,7 +20,7 @@ Bu, **Schanuel lemması**dır (Schanuel's lemma). İspat iki tarafı tek bir nes
 
 ## Boyutlar
 
-::: definition def:resl-syzygy (Syzygy'ler)
+::: definition def:resl-syzygy (Syzygy'ler) {lean="none: the definition is left to a later pass, with the results that use it"}
 $P$, $M$'nin bir projektif çözülümü olsun. $\Omega_0(P) = M$, $\Omega_1(P) = \ker \varepsilon$ ve $n \geq 2$ için $\Omega_n(P) = \ker d_{n-1}$ alın. Modüller için $\Omega_n(P)$, $M$'nin $P$ çözülümündeki $n$'inci **syzygy modülü**dür (syzygy module).
 :::
 
@@ -32,7 +32,7 @@ $\operatorname{pd} M$ **projektif boyut**u (projective dimension), $M$'nin uzunl
 
 Demek ki ancak ve ancak $M$ projektif ise $\operatorname{pd} M = 0$'dır ve $\operatorname{pd} 0 = 0$'dır. Kısa bir çözülüm bir üst sınır verir. Sonraki teorem, tek bir çözülümün belirleyici olduğunu söyler.
 
-::: theorem thm:resl-syzygy (Tek bir çözülüm belirler)
+::: theorem thm:resl-syzygy (Tek bir çözülüm belirler) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{A}$ yeterince projektif nesnesi olan bir Abel kategorisi, $M$ bir nesne ve $n \geq 0$ olsun. Aşağıdakiler denktir.
 
 1. $\operatorname{pd} M \leq n$'dir.
@@ -66,7 +66,7 @@ $\mathbb{Z}$ üzerinde, @ex:resl-z-injective gereğince, bu gruplar bölünebili
 
 Bir $k$ cismi üzerinde sonlu boyutlu bir cebir olan ve $\mathfrak{m} = J(R)$ maksimal ideali için $R/\mathfrak{m} = k$ olan bir $R$ yerel halkası alın. Terimleri sonlu ranklı olan bir $P$ serbest çözülümüne, bütün $n \geq 1$ için $d_n(P_n) \subseteq \mathfrak{m}P_{n-1}$ ise *minimal* denir.
 
-::: proposition prop:resl-minimal-free (Minimal serbest çözülümler)
+::: proposition prop:resl-minimal-free (Minimal serbest çözülümler) {lean="none: the statement uses minimal free resolutions over a local ring, which Mathlib does not have"}
 $R$ böyle bir cebir ve $M$ sonlu üreteçli bir modül olsun.
 
 1. $M$'nin bir $P$ minimal serbest çözülümü vardır.

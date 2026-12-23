@@ -1,7 +1,7 @@
 ---
 title: Tutarlılık
 source: content/P2-statistics/04-maximum-likelihood/05-mle-consistency.md
-source_hash: "3554fc89"
+source_hash: "d0bd552b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ $\Theta = \{\theta_0, \theta_1, \dots, \theta_k\}$ sonlu olsun, model tanımlana
 Her $j \ge 1$ için güçlü yasa, olasılık 1 ile $\frac1n \big(\ell_n(\theta_j) - \ell_n(\theta_0)\big) \to M(\theta_j) - M(\theta_0) = -D(f_{\theta_0} \,\|\, f_{\theta_j})$ olduğunu verir. Limit, @thm:mle-gibbs ve tanımlanabilirlik nedeniyle negatiftir. Böylece her $j$ için, olasılık 1 ile sonlu olan rastgele bir $N_j$ vardır ve $n \ge N_j$ olan bütün $n$ için $\ell_n(\theta_j) < \ell_n(\theta_0)$ olur. $n \ge \max_j N_j$ için $\theta_0$ tek maksimumdur.
 :::
 
+::: lean prop:mle-consistency-finite
+:::
+
 Bir parametre aralığında, her sabit $\theta$ için yakınsama tek başına yetmez: rastgele eğrilerin $\theta_0$'dan uzakta yüksek bir sivri tepesi olabilir. İçbükeylik bunu dışlar ve birçok modelde geçerlidir: Bernoulli, Poisson ve üstel modeller ile doğal parametresinde her üstel aile (@prop:mle-expfam) bunlara örnektir.
 
 ::: theorem thm:mle-consistency (En çok olabilirlik kestiricisinin tutarlılığı)
@@ -76,6 +79,9 @@ $\Theta$ açık bir aralık olsun, model tanımlanabilir olsun ve tüm $x$ ile $
 $\theta_0 \pm \varepsilon \in \Theta$ olacak şekilde $\varepsilon > 0$ seçin. Zayıf yasa (@thm:weak-law) gereğince $\theta_0 - \varepsilon$, $\theta_0$ ve $\theta_0 + \varepsilon$ noktalarında olasılıkta $\frac1n \ell_n(\theta) \to M(\theta)$ olur. $M(\theta_0) > M(\theta_0 \pm \varepsilon)$ olduğundan
 $$ A_n = \{ \ell_n(\theta_0) > \ell_n(\theta_0 - \varepsilon) \text{ ve } \ell_n(\theta_0) > \ell_n(\theta_0 + \varepsilon) \} $$
 olayı için $P_{\theta_0}(A_n) \to 1$ olur. $A_n$ üzerinde $\theta > \theta_0 + \varepsilon$ olan herhangi bir $\theta$ alın. $\theta_0 + \varepsilon = t\theta_0 + (1 - t)\theta$ yazın; burada $0 < t < 1$. İçbükeylik $\ell_n(\theta_0 + \varepsilon) \ge t\,\ell_n(\theta_0) + (1-t)\,\ell_n(\theta)$ verir. $\ell_n(\theta) \ge \ell_n(\theta_0 + \varepsilon)$ olsaydı bu, $\ell_n(\theta_0 + \varepsilon) \ge \ell_n(\theta_0)$ sonucunu verirdi ve bu $A_n$ üzerinde yanlıştır. Demek ki $\ell_n(\theta) < \ell_n(\theta_0 + \varepsilon) < \ell_n(\theta_0)$. Aynısı $\theta < \theta_0 - \varepsilon$ için de geçerlidir. Açık bir aralıkta içbükey bir fonksiyon süreklidir, bu yüzden $\ell_n$ fonksiyonunun $[\theta_0 - \varepsilon, \theta_0 + \varepsilon]$ üzerinde bir maksimumu vardır. Bu maksimum aralığın içinde kalır, dolayısıyla yerel bir maksimumdur ve içbükey bir fonksiyon için global maksimumdur. Böylece $A_n$ üzerinde bir en çok olabilirlik kestiricisi vardır ve her en çok olabilirlik kestiricisi $(\theta_0 - \varepsilon, \theta_0 + \varepsilon)$ içindedir. Sonuç olarak $P_{\theta_0}(|\hat\theta_n - \theta_0| < \varepsilon) \ge P_{\theta_0}(A_n) \to 1$ olur.
+:::
+
+::: lean thm:mle-consistency
 :::
 
 İçbükeylik olmadığında, tutarlılık için $\ell_n$'nin bütün parametre uzayı üzerinde aynı anda denetlenmesi gerekir. Abraham Wald, 1949'da en çok olabilirlik kestiricisinin tutarlılığını bu türden genel koşullar altında ispatladı [@wald1949]. Van der Vaart'ın kitabı genel sürümleri tam ispatlarıyla verir [@vandervaart1998].

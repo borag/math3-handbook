@@ -1,7 +1,7 @@
 ---
 title: Programlar hakkında sorular
 source: content/F5-computability/07-reductions/02-rice-programs.md
-source_hash: "a6cffd37"
+source_hash: "39bef584"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $\mathrm{Tot} = \{ e : \varphi_e \text{ tam bir fonksiyondur} \}$ kümesi için 
 @eq:rice-g eşitliğinden, $e \in K$ ise $\varphi_{g(e)}$ tamdır, $e \notin K$ ise hiçbir yerde tanımlı değildir. Yani $e \in K \iff g(e) \in \mathrm{Tot}$ olur ve $g$ bir bir-bir indirgemedir. @prop:rice-down ve @thm:halt-halting ispatı tamamlar.
 :::
 
+::: lean prop:rice-totality
+:::
+
 Bu, @exr:halt-total-set sorusunu yanıtlar. Bölüm 8, $\mathrm{Tot}$ kümesinin $K$ kümesinden daha zor olduğunu gösterir: $\mathrm{Tot}$ kümesinden $K$ kümesine giden bir indirgeme yoktur.
 
 ::: proposition prop:rice-equivalence (Denklik karar verilemez)
@@ -28,6 +31,9 @@ Aynı tek argümanlı fonksiyonu hesaplayan program ikililerinin kümesi $\mathr
 
 ::: proof
 Boş program $P_0$ hemen durur ve $R_0 = 0$ olur, yani $\varphi_0$ sabit $0$ fonksiyonudur. @eq:rice-g eşitliğinden, ancak ve ancak $e \in K$ ise $\varphi_{g(e)} = \varphi_0$ olur. Yani $e \mapsto \pi(g(e), 0)$ fonksiyonu $K$ kümesini $\mathrm{Eq}$ kümesine indirger. $g$ ve $\pi$ birebir olduğundan bu fonksiyon da birebirdir.
+:::
+
+::: lean prop:rice-equivalence
 :::
 
 Bu ispattaki $P_0$ programı basittir. Bu yüzden “bu program sabit $0$ fonksiyonunu hesaplıyor mu?” testi bile var olamaz. Bir denklik testi, argümanlardan biri $0$ olarak sabitlenerek bu soruyu yanıtlardı.

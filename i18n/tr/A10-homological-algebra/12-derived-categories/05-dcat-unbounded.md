@@ -1,7 +1,7 @@
 ---
 title: "Sınırsız kompleksler"
 source: content/A10-homological-algebra/12-derived-categories/05-dcat-unbounded.md
-source_hash: "d79de0e4"
+source_hash: "de5cf251"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir $I$ kompleksine, her asiklik $N$ kompleksi için $\operatorname{Hom}^\bullet
 $C$, her $i \in \mathbb{Z}$ için $C^i = \mathbb{Z}/4$ ve $d^i = 2$ olan, $\mathbb{Z}/4$ üzerindeki kompleks olsun. Terimleri serbesttir. @prop:chcx-not-contractible gereğince asikliktir ve $1_C$, $0$'a homotop değildir. Dolayısıyla $C$ ne K-projektif ne K-injektiftir. $\mathsf{D}(\mathbb{Z}/4)$'te bir sıfır nesnesidir, ama $C \otimes \mathbb{Z}/2$'nin her derecede kohomolojisi vardır. Dolayısıyla türetilmiş bir funktör $C$ ile hesaplanamaz.
 :::
 
-::: lemma lem:dcat-k-closure (Kapalılık)
+::: lemma lem:dcat-k-closure (Kapalılık) {lean="none: the proof is long and is left to a later pass"}
 $R$-modüllerinin K-projektif kompleksleri kaydırmalar, direkt toplamlar ve direkt toplam terimleri altında kapalıdır. $\mathsf{K}(R)$'deki seçkin bir üçgenin iki nesnesi K-projektif ise üçüncüsü de öyledir. K-projektif kompleksler arasındaki bir kuazi izomorfizma bir homotopi denkliğidir. Aynısı, direkt toplamların yerine çarpımlarla, K-injektif kompleksler için de geçerlidir.
 :::
 
@@ -30,7 +30,7 @@ $N$ asiklik olsun. $\operatorname{Hom}_{\mathsf{K}(R)}(-, N)$ funktörü direkt 
 
 ## Her modül kompleksinin bir çözülümü vardır
 
-::: theorem thm:dcat-unbounded (Sınırsız çözülümler)
+::: theorem thm:dcat-unbounded (Sınırsız çözülümler) {lean="none: the proof needs K-injective resolutions of unbounded complexes, which Mathlib does not have"}
 $X$ herhangi bir $R$-modül kompleksi olsun.
 
 1. Terimleri projektif olan K-projektif bir kompleksten bir $P \to X$ kuazi izomorfizması vardır.
@@ -63,7 +63,7 @@ $$ \operatorname{Hom}_{\mathsf{D}(R)}(X, Y[n]) \cong H^n\operatorname{Hom}^\bull
 
 Madde 2, modüllerin çarpımlarının iki yandan tam olmasını kullanır. Demetler için bu yanlıştır, dolayısıyla bu ispat orada işlemez. İfade yine de, başka ispatlarla, doğrudur.
 
-::: theorem thm:dcat-spaltenstein (Demetler ve Grothendieck kategorileri)
+::: theorem thm:dcat-spaltenstein (Demetler ve Grothendieck kategorileri) {lean="none: the proof needs K-injective resolutions of unbounded complexes, which Mathlib does not have"}
 1. $\mathcal{O}$ bir uzay üzerinde bir halka demeti olsun. $\mathcal{O}$-modül demetlerinin her kompleksinden K-injektif bir komplekse bir kuazi izomorfizma vardır.
 2. Aynısı bir Grothendieck kategorisindeki her kompleks için doğrudur.
 :::

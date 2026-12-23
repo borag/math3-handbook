@@ -1,7 +1,7 @@
 ---
 title: "Birinci grup ve tümleyenler"
 source: content/A10-homological-algebra/06-group-cohomology/04-grco-h1.md
-source_hash: "15c8f093"
+source_hash: "1cdfe285"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $A$ bir $G$-modülü olsun. $E = A \rtimes G$ yarı direkt çarpımı, şu çarp
 $$ (a, g)(b, h) = (a + gb, \, gh) . $$ {#eq:grco-semidirect}
 $E$, $(a, 1)$'lerin normal alt grubu olarak $A$'yı içerir ve $(0, g)$ elemanları $A$'nın bir tümleyenini oluşturur. Başka kaç tümleyen vardır?
 
-::: theorem thm:grco-complements (Tümleyenler ve birinci kohomoloji grubu)
+::: theorem thm:grco-complements (Tümleyenler ve birinci kohomoloji grubu) {lean="none: the proof is long and is left to a later pass"}
 $E = A \rtimes G$ olsun. Şu dönüşüm
 $$ f \mapsto H_f = \{ (f(g), g) : g \in G \} $$
 $G \to A$ çaprazlanmış homomorfizmalarından $A$'nın $E$'deki tümleyenlerine birebir örten bir dönüşümdür. $H_f$ ve $H_{f'}$ gibi iki tümleyen, ancak ve ancak $f$ ve $f'$'nin sınıfı aynıysa $E$'de eşleniktir. Demek ki $H^1(G, A)$ ile tümleyenlerin eşlenik sınıflarının kümesi arasında birebir örten bir eşleme vardır.

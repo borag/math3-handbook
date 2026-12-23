@@ -1,7 +1,7 @@
 ---
 title: "Ulaşma zamanları ve dönüşler"
 source: content/P4-stochastic-processes/02-countable-chains/02-cmc-hitting.md
-source_hash: "8dde55e3"
+source_hash: "748aa2f3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ \tau_A = \inf\{n \ge 0 : X_n \in A\} , $$
 burada $\inf \emptyset = \infty$'dur. $\tau_x = \tau_{\{x\}}$ yazarız.
 :::
 
+::: lean def:cmc-hitting-time
+:::
+
 $\tau_A$ zamanı bir durma zamanıdır (@def:mart-stopping-time), çünkü $\{\tau_A \le n\} = \bigcup_{k \le n} \{X_k \in A\}$ kümesi $\mathcal{F}_n$'dedir. P1'in ulaşma olasılığı $h_x = \mathbb{P}_x(\tau_A < \infty)$'dur.
 
 ::: definition def:cmc-return-time (Dönüş zamanları)
 $x \in S$ olsun. $x$'e **ilk dönüş zamanı** (first return time) şudur:
 $$ \tau_x^+ = \inf\{n \ge 1 : X_n = x\} , $$
 $[1, \infty]$'da bir sayı olan $m_x = \mathbb{E}_x[\tau_x^+]$ ise $x$'e ortalama dönüş zamanıdır. $\tau_x^{(0)} = 0$ ve $k \ge 1$ için $\tau_x^{(k)} = \inf\{n > \tau_x^{(k-1)} : X_n = x\}$ olsun.
+:::
+
+::: lean def:cmc-return-time
 :::
 
 $\tau_x$ ile $\tau_x^+$ arasındaki biricik fark $0$ anıdır. $\mathbb{P}_x$ altında $\tau_x = 0$'dır, $\tau_x^+ = 1 + \tau_x \circ \theta_1$ ise başlangıçtan sonraki ilk ziyaretin zamanıdır. Demek ki $\tau_x^{(1)} = \tau_x^+$'dır ve $\tau_x^{(k)}$, $0$ anından sonra $x$'e $k$-inci ziyaretin zamanıdır. Her $\tau_x^{(k)}$ bir durma zamanıdır ve $\{\tau_x^{(k-1)} < \infty\}$ üzerinde $\tau_x^{(k)} = \tau_x^{(k-1)} + \tau_x^+ \circ \theta_{\tau_x^{(k-1)}}$'dir. P3, $\tau_y^+$ için $T_y$ ve $\tau_y^{(k)}$ için $T_y^{(k)}$ yazdı.

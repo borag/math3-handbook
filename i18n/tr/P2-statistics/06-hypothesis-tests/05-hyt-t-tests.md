@@ -1,7 +1,7 @@
 ---
 title: Normal veriler için testler
 source: content/P2-statistics/06-hypothesis-tests/05-hyt-t-tests.md
-source_hash: "17fd6506"
+source_hash: "6a70b839"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $|T| > t_{n-1, \alpha/2}$ olduğunda $H_0 : \mu = \mu_0$ hipotezini reddeden tes
 
 ::: proof
 $\mu = \mu_0$ altında $T$, her $\sigma$ için $t(n-1)$ dağılımına sahiptir (@cor:sdist-t-normal-sample), dolayısıyla $P(|T| > t_{n-1, \alpha/2}) = \alpha$ olur. Tek yönlü test ve $\mu < \mu_0$ için $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$ yazın. Burada $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ ifadesi $t(n-1)$ dağılımına sahiptir. İkinci terim negatiftir, bu yüzden $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$ olur ve eşitlik $\mu = \mu_0$ noktasında sağlanır.
+:::
+
+::: lean prop:hyt-t-test
 :::
 
 Buna **t testi** (t test) denir. İki yönlü test için p-değeri, gözlenen $t$ değeri için $2 P(t(n-1) \ge |t|)$ ifadesidir. `examples/P2/hypothesis` içindeki `OneSampleT` fonksiyonu $t$ değerini, serbestlik derecesini ve bu p-değerini döndürür.
@@ -42,6 +45,9 @@ istatistiği $t(m+n-2)$ dağılımına sahiptir. $|T| > t_{m+n-2, \alpha/2}$ old
 
 ::: proof
 @thm:cint-two-sample-t teoreminin ispatı, $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ ifadesinin tüm $\mu_1$, $\mu_2$ ve $\sigma$ değerleri için $t(m+n-2)$ dağılımına sahip olduğunu gösterir. $H_0$ altında $\mu_1 - \mu_2$ terimi 0'dır.
+:::
+
+::: lean prop:hyt-two-sample
 :::
 
 Buna **iki örneklem t testi** (two-sample t test) denir. Ana'nın pilleri için (@ex:cint-batteries) ortalamalar 19.825 ve 17.580 saattir ve $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ bulunur. Böylece şu elde edilir:

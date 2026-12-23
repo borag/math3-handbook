@@ -1,7 +1,7 @@
 ---
 title: "Bir zincirin harmonik fonksiyonları"
 source: content/P4-stochastic-processes/03-harmonic-drift/02-drift-harmonic.md
-source_hash: "3961a00d"
+source_hash: "f9febeef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bölüm boyunca $P$, sayılabilir bir $S$ kümesi üzerinde bir geçiş matrisid
 
 ::: definition def:drift-harmonic (Bir zincirin harmonik fonksiyonu)
 $D \subseteq S$ olsun. Her $x \in D$ için $\sum_y P(x, y) |f(y)| < \infty$ ve $Pf(x) = f(x)$ ise $f : S \to \mathbb{R}$ fonksiyonu $D$ üzerinde harmoniktir. $D = S$ ise $f$'ye, matrisi $P$ olan **zincirin harmonik fonksiyonu** (harmonic function of a chain) denir.
+:::
+
+::: lean def:drift-harmonic
 :::
 
 $\mathbb{Z}^d$ üzerindeki basit rastgele yürüyüş için koşul, $f(x)$'in, $f$'nin $x$'in $2d$ komşusundaki değerlerinin ortalaması olduğunu söyler. $\mathbb{R}^d$'nin açık bir kümesi üzerinde bir [[harmonic-function|harmonik fonksiyon]], kümenin içindeki her küçük yuvar üzerindeki ortalamasına eşittir ve bu, adı açıklar.
@@ -45,6 +48,9 @@ $x \in A$ için $\tau_A = 0$ ve $u(x) = \varphi(x)$'tir. $x \notin A$ olsun. $\m
 $u_n(x)$, $n$ anından önceki ortalama maliyet olsun:
 $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < n\}} \Big] . $$
 O zaman $u_0 = 0$'dır. Yukarıdaki adımın aynısı, $A$ üzerinde $u_{n+1} = \varphi$ ve $A$ dışında $u_{n+1} = c + Pu_n$ verir. Şimdi $w \ge 0 = u_0$'dır. $w \ge u_n$ ise $A$ üzerinde $w \ge \varphi = u_{n+1}$ ve $A$ dışında $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ olur. Demek ki tümevarımla her $n$ için $w \ge u_n$'dir. $n \to \infty$ iken maliyetler tam maliyete doğru artar, dolayısıyla monoton yakınsaklık gereğince $u_n \uparrow u$ olur ve $w \ge u$'dur.
+:::
+
+::: lean thm:drift-minimal-solution
 :::
 
 Demek ki $u$, değerleri $[0, \infty]$ içinde olan bütün çözümler arasında, @eq:drift-system sisteminin **negatif olmayan minimal çözüm**üdür (minimal nonnegative solution). İki hâl tekrar tekrar karşımıza çıkar. $c = 0$ ve $\varphi = 1$ ile $u$ fonksiyonu $h(x) = \mathbb{P}_x(\tau_A < \infty)$ ulaşma olasılığıdır. $c = 1$ ve $\varphi = 0$ ile $\mathbb{E}_x[\tau_A]$ ortalama ulaşma zamanıdır. P1 bu iki hâli sistemin çözümleri için ispatladı (@thm:first-step-analysis). Teoremin, $w$'nin yalnızca eşitsizlikleri sağladığı son cümlesine ihtiyacımız olacak.
@@ -90,6 +96,9 @@ func HitZero(up func(x int) float64, N int) []float64 {
     return h
 }
 ```
+:::
+
+::: lean alg:drift-hitting
 :::
 
 $p = 0.6$ olan yürüyüş için $\psi(x) = 0.8^x$ fonksiyonu kullanılabilir, çünkü $0.6 \cdot 0.8 + 0.4 / 0.8 = 0.98 \le 1$'dir. $N = 20$ ile `HitZero` ve @eq:drift-truncation, $h(5)$'i $0.13142$ ile $0.14145$ arasına yerleştirir. $N = 60$ ile iki sınır arasındaki fark $1.4 \cdot 10^{-6}$'dan küçüktür.

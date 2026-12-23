@@ -1,7 +1,7 @@
 ---
 title: Krull-Schmidt teoremi
 source: content/A6-modules/09-length-krull-schmidt/07-flen-krull-schmidt.md
-source_hash: "2408744a"
+source_hash: "c187be14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Sonlu uzunluklu bir modül, ayrışmaz modüllere ayrışır: $M$ ayrışmaz değilse $N, K \neq 0$ olmak üzere $M = N \oplus K$ olur ve @cor:flen-length-rules gereğince ikisinin de uzunluğu daha küçüktür. Soru, parçaların tek olup olmadığıdır. Alt modül olarak tek değildir: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$, üç doğrusundan ikisinin toplamı olarak üç farklı biçimde yazılır. Ama parçalar izomorfizma farkıyla tektir. Buna **Krull-Schmidt teoremi** (Krull-Schmidt theorem) denir.
 
-::: theorem thm:flen-krull-schmidt (Krull-Schmidt)
+::: theorem thm:flen-krull-schmidt (Krull-Schmidt) {lean="none: the Krull-Schmidt theorem is not in Mathlib"}
 $M$ sonlu uzunluklu olsun.
 
 1. $M$, $m \geq 0$ olmak üzere ayrışmaz modüllerin $M_1 \oplus \dots \oplus M_m$ direkt toplamıdır.
@@ -19,7 +19,7 @@ $M$ sonlu uzunluklu olsun.
 
 İspat, her seferinde bir toplam terimini bir başkasıyla değiştirir (@fig:flen-exchange).
 
-::: lemma lem:flen-exchange (Değiştirme lemması)
+::: lemma lem:flen-exchange (Değiştirme lemması) {lean="none: the exchange lemma needs a long induction on the summands with local endomorphism rings, which is not in Lean yet"}
 $M = M_1 \oplus M' = N_1 \oplus \dots \oplus N_n$ olsun. Burada $\operatorname{End}_R(M_1)$ yerel olsun ve her $N_j$ ayrışmaz olsun. O zaman $M_1 \cong N_j$ olan ve $M = N_j \oplus M'$ eşitliğini sağlayan bir $j$ vardır.
 :::
 
@@ -53,7 +53,7 @@ $R \supset C_2 \supset kE_{12} \supset 0$ serisi $\ell(R) = 3$ verir. $kE_{12}$ 
 
 ## Esas ideal bölgesi üzerinde modüller
 
-::: proposition prop:flen-kx-indecomposable (Esas ideal bölgesi üzerinde ayrışmaz modüller)
+::: proposition prop:flen-kx-indecomposable (Esas ideal bölgesi üzerinde ayrışmaz modüller) {lean="none: the proof needs the primary decomposition with uniqueness for modules of finite length over a principal ideal domain, which is not in Lean yet"}
 $R$, cisim olmayan bir esas ideal bölgesi olsun. Sonlu uzunluklu bir $M$ modülü ancak ve ancak bir $p$ asalı ve bir $e \geq 1$ için $M \cong R/(p^e)$ ise ayrışmazdır.
 :::
 
@@ -77,7 +77,7 @@ $A = \begin{bmatrix} 0 & 1 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 1 \end{bmatrix}$ olsun. O
 
 Uzunluk sonlu olmadığında toplam terimleri tek olmayabilir. $R = \mathbb{Z}[\sqrt{-5}]$ olsun, $I = (2, 1 + \sqrt{-5})$, @sec:proj-ideal kısmındaki ideal olsun ve $J = (3, 1 + \sqrt{-5})$ alalım.
 
-::: proposition prop:flen-ks-fails ($\mathbb{Z}[\sqrt{-5}]$ üzerinde ayrışımın tekliği bozulur)
+::: proposition prop:flen-ks-fails ($\mathbb{Z}[\sqrt{-5}]$ üzerinde ayrışımın tekliği bozulur) {lean="none: the proof needs arithmetic in the ring ℤ[√-5] and a proof that an ideal is not principal, a long computation that is not in Lean yet"}
 1. Bir tamlık bölgesinin sıfırdan farklı her ideali ayrışmaz bir modüldür.
 2. $IJ = (1 + \sqrt{-5})$ olur, dolayısıyla $I \oplus J \cong R \oplus IJ \cong R \oplus R$ olur.
 3. $I$, $R$'ye izomorf değildir. Yani $R^2$ modülünün ayrışmaz modüllere iki ayrışımı vardır, $R \oplus R$ ve $I \oplus J$, ve bunlar birbirine karşılık gelmez.

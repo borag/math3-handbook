@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/14-time/exercises.md
-source_hash: "3e52d3aa"
+source_hash: "c8098c1c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,4 +79,7 @@ Cook, coNP adlandırılmadan önce, disjonktif normal biçimdeki totolojileri ta
 
 ::: exercise exr:pnp-lean {level=2 lean=true}
 Mathlib'de, `Bool` üzerindeki birim fonksiyonun `Turing.idComputableInPolyTime` ile polinom zamanda hesaplanabilir olduğunu ve zaman sınırının sabit $1$ polinomu olduğunu gösterin.
+:::
+
+::: lean exr:pnp-lean
 :::

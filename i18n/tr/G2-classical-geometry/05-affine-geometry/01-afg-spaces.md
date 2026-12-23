@@ -1,7 +1,7 @@
 ---
 title: Afin uzaylar
 source: content/G2-classical-geometry/05-affine-geometry/01-afg-spaces.md
-source_hash: "e43ffdb4"
+source_hash: "3c433b82"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $V$, bir $F$ cismi üzerinde bir vektör uzayı olsun. $V$ üzerinde bir **afin 
 3. Herhangi iki $P$ ve $Q$ noktası için $P + v = Q$ olacak biçimde tek bir $v \in V$ vardır. $v = Q - P$ yazarız.
 
 $\mathcal{A}$'nın elemanları noktalardır, $V$ uzayı $\mathcal{A}$'nın yönüdür ve $\mathcal{A}$'nın boyutu $\dim V$'dir.
+:::
+
+::: lean def:afg-affine-space
 :::
 
 Birçok kitap $Q - P$ için $\overrightarrow{PQ}$ yazar.
@@ -40,6 +43,9 @@ $$ \lambda_1 P_1 + \dots + \lambda_k P_k = O + \lambda_1 (P_1 - O) + \dots + \la
 noktasıdır.
 :::
 
+::: lean def:afg-affine-combination
+:::
+
 ::: proposition prop:afg-combination-origin (Afin bileşimler orijine bağlı değildir)
 $\lambda_1 + \dots + \lambda_k = 1$ ise $O + \sum_i \lambda_i (P_i - O)$ noktası her $O$ seçimi için aynıdır. $\lambda_1 + \dots + \lambda_k = 0$ ise $\sum_i \lambda_i (P_i - O)$ vektörü her $O$ seçimi için aynıdır.
 :::
@@ -48,6 +54,9 @@ $\lambda_1 + \dots + \lambda_k = 1$ ise $O + \sum_i \lambda_i (P_i - O)$ noktas�
 $O'$ ikinci bir nokta ve $u = O - O'$ olsun. Chasles bağıntısına göre $P_i - O' = (P_i - O) + u$. Böylece
 $$ O' + \sum_i \lambda_i (P_i - O') = O' + \Bigl( \sum_i \lambda_i \Bigr) u + \sum_i \lambda_i (P_i - O) . $$
 Ağırlıkların toplamı $1$ ise sağ taraf $O' + u + \sum_i \lambda_i (P_i - O) = O + \sum_i \lambda_i (P_i - O)$ olur. Toplamları $0$ ise $u$'lu terim sıfırdır ve vektör kısmı $O$ ve $O'$ için aynıdır.
+:::
+
+::: lean prop:afg-combination-origin
 :::
 
 Demek ki ağırlıklarının toplamı $0$ olan noktaların toplamı, $Q - P$ gibi bir vektördür ve onu da $\sum_i \lambda_i P_i$ diye yazarız. Diğer ağırlıklı toplamlar bir orijine ihtiyaç duyar.
@@ -70,8 +79,14 @@ $P_0, \dots, P_n$, $\mathcal{A}$'nın bir afin tabanı olsun. Her $X$ noktası, 
 $O = P_0$ alın. O zaman $\sum_i \lambda_i = 1$ olmak üzere $X = \sum_i \lambda_i P_i$ eşitliği, $X - P_0 = \sum_{i \ge 1} \lambda_i (P_i - P_0)$ ve $\lambda_0 = 1 - \lambda_1 - \dots - \lambda_n$ demektir. $P_i - P_0$ vektörleri bir taban oluşturur, bu yüzden $X - P_0$ vektörünün bu tabanda tek bir $\lambda_1, \dots, \lambda_n$ koordinat listesi vardır ve $\lambda_0$ bundan çıkar.
 :::
 
+::: lean thm:afg-barycentric-unique
+:::
+
 ::: definition def:afg-barycentric (Barisentrik koordinatlar)
 @thm:afg-barycentric-unique içindeki $(\lambda_0, \dots, \lambda_n)$ ağırlıkları, $X$'in $P_0, \dots, P_n$ afin tabanına göre **barisentrik koordinatlar**ıdır (barycentric coordinates).
+:::
+
+::: lean def:afg-barycentric
 :::
 
 @fig:afg-opening içindeki resimde olduğu gibi, bir $ABC$ üçgeninde bir koordinatı $0$ olan noktalar kenar doğrularını, bütün koordinatları pozitif olan noktalar da iç bölgeyi oluşturur.

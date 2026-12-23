@@ -1,7 +1,7 @@
 ---
 title: Model seçimi
 source: content/P2-statistics/10-least-squares-regression/08-ols-model-choice.md
-source_hash: "e8929512"
+source_hash: "683b0db7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ Y_i - \hat y_{(i)} = \frac{e_i}{1 - h_{ii}} , \qquad \operatorname{CV} = \fra
 
 ::: proof
 İlk formül, @lem:ols-delete-one içindeki ikinci eşitliktir. Karesini alın, $i$ üzerinden toplayın ve $n$'ye bölün.
+:::
+
+::: lean thm:ols-loocv-shortcut
 :::
 
 Kısayol, çapraz doğrulamanın aşırı uyumu nasıl cezalandırdığını gösterir. Şapka değeri büyük olan bir noktada artık $e_i$ küçüktür, çünkü uyum o noktayı izler. $\frac{1}{1 - h_{ii}}$ çarpanı bunu geri alır. Yüksek dereceli bir polinomda uçlardaki şapka değerleri 1'e yaklaşır. @fig:ols-overfit içinde en büyük şapka değeri 3. derecede $0.55$, 9. derecede $0.999$'dur.

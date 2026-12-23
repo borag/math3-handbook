@@ -1,7 +1,7 @@
 ---
 title: Uzayın izometrileri
 source: content/G2-classical-geometry/03-space-isometries/01-isp-space.md
-source_hash: "eec298dc"
+source_hash: "b2dd9d73"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir tornavidayla bir vidayı çevirin. Vidanın her noktası hem eksenin etrafı
 
 ::: definition def:isp-orthogonal (Uzayın ortogonal grupları)
 $O(3)$, ortogonal $3 \times 3$ matrislerin grubudur. $SO(3)$, determinantı $1$ olan matrislerden oluşan alt grubudur. $E(3)$, uzayın izometrilerinin grubudur.
+:::
+
+::: lean def:isp-orthogonal
 :::
 
 Bir $A$ ortogonal matrisi için $A^{\mathsf{T}} A = I$ olur, dolayısıyla $(\det A)^2 = 1$ ve $\det A = \pm 1$ bulunur.
@@ -26,6 +29,9 @@ $A$ ortogonal olmak üzere $x \mapsto Ax + b$ dönüşümü uzaklıkları korur,
 Tersine, $f$ bir izometri olsun, $b = f(0)$ ve $g(x) = f(x) - b$ alalım. O zaman $g$, $g(0) = 0$ olan bir izometridir, dolayısıyla her $x$ için $\lVert g(x) \rVert = \lVert x \rVert$ olur.
 $$\lVert x - y \rVert^2 = \lVert x \rVert^2 - 2\, x \cdot y + \lVert y \rVert^2$$
 özdeşliğinden ve aynı özdeşliğin $g(x)$ ile $g(y)$ için yazılmasından $g(x) \cdot g(y) = x \cdot y$ elde ederiz. Yani $g(\mathbf{e}_1)$, $g(\mathbf{e}_2)$, $g(\mathbf{e}_3)$ ortonormaldir. Sütunları bunlar olan ortogonal matris $A$ olsun ve $h = A^{\mathsf{T}} g$ alalım. O zaman $h$ iç çarpımları korur ve her $\mathbf{e}_i$ vektörünü sabit tutar, dolayısıyla her $i$ için $h(x) \cdot \mathbf{e}_i = h(x) \cdot h(\mathbf{e}_i) = x \cdot \mathbf{e}_i$ olur. $h(x)$ ile $x$ vektörlerinin koordinatları aynıdır, yani $h(x) = x$ ve $f(x) = Ax + b$ bulunur. $b$ vektörü $f(0)$ değerine eşittir ve $A$ matrisinin sütunları $f(\mathbf{e}_i) - b$ vektörleridir, bu yüzden ikili tektir.
+:::
+
+::: lean prop:isp-affine
 :::
 
 Böylece Bölüm 2'deki $(A, b)(A', b') = (AA', Ab' + b)$ kuralı uzayda da geçerlidir ve $E(3)$, ötelemelerin ve $O(3)$ grubunun yarı direkt çarpımıdır. @def:ipl-direct tanımındaki gibi, $\det A = 1$ ise izometri yön koruyandır, $\det A = -1$ ise yön değiştirendir.
@@ -62,8 +68,14 @@ Bu matris ortogonaldir ve determinantı $1$'dir. Aynı dönüşümün standart t
 **Vida hareketi** (screw motion), bir $\ell$ doğrusu etrafında $\theta \ne 0$ açısıyla dönmenin ardından, $\ell$ doğrusuna paralel bir $\mathbf{t} \ne 0$ vektörü kadar ötelemedir. $\ell$ doğrusu onun eksenidir.
 :::
 
+::: lean def:isp-screw
+:::
+
 ::: definition def:isp-rotary-reflection (Dönel yansıma)
 **Dönel yansıma** (rotary reflection), bir $\ell$ doğrusu etrafında $\theta \ne 0$ açısıyla dönmenin ardından, $\ell$ doğrusuna dik bir $\Pi$ düzlemine göre yansımadır. $\theta = \pi$ olan dönel yansıma, $\ell$ doğrusunun $\Pi$ ile kesiştiği $C$ noktasına göre **noktaya göre yansıma** (point reflection) olur, yani $x \mapsto 2C - x$ dönüşümüdür.
+:::
+
+::: lean def:isp-rotary-reflection
 :::
 
 İkinci tanımda iki dönüşüm değişmelidir, birinci tanımda dönme ile öteleme de öyledir. Noktaya göre yansıma için $C = 0$ ve $\ell$ doğrusunu $z$ ekseni alın: $\pi$ kadar dönme $(x, y, z) \mapsto (-x, -y, z)$ dönüşümüdür, ardından $xy$ düzlemine göre yansıma $(-x, -y, -z)$ verir.

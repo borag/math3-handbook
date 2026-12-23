@@ -1,7 +1,7 @@
 ---
 title: "Taşınmış pencerelerin çatıları"
 source: content/C6-signal-processing/06-time-frequency/05-tfrq-gabor.md
-source_hash: "9f8983c4"
+source_hash: "dd2860f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sürekli dönüşüm $g_{x, \xi}$ atomunu düzlemin her noktasında kullanır. B
 $g \in L^2(\mathbb{R})$ ve $a, b > 0$ olsun. Şu aileye, $g$'nin $a$ ve $b$ adımlı **Gabor sistemi** (Gabor system) denir:
 $$ g_{na, mb}(t) = e^{2\pi i m b t} \, g(t - na) , \qquad n, m \in \mathbb{Z} . $$ {#eq:tfrq-gabor}
 Bu aile $L^2(\mathbb{R})$'nin bir çatısıysa ona bir **Gabor çatısı** (Gabor frame) denir.
+:::
+
+::: lean def:tfrq-gabor
 :::
 
 Zaman ve frekans düzleminde alanı $ab$ olan her hücre için bir atom vardır (@fig:tfrq-lattice). $ab < 1$ için atomlar sıktır ve bir fazlalık bekleriz. Gabor'un kendi seçimi $ab = 1$ idi.

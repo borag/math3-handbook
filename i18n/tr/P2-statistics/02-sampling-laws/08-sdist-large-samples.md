@@ -1,7 +1,7 @@
 ---
 title: Büyük örneklemler
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "fed150a2"
+source_hash: "30241a91"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ S_n^2 = \frac{n}{n - 1} \Big(\frac1n \sum_{i=1}^n X_i^2 - \overline{X}_n^2\Bi
 $X_i^2$ değişkenleri b.a.d.'dir ve ortalamaları sonlu olup $\sigma^2 + \mu^2$'dir. Güçlü büyük sayılar yasası (@thm:strong-law) gereğince hemen hemen kesin olarak $\frac1n\sum_i X_i^2 \to \sigma^2 + \mu^2$ ve $\overline{X}_n \to \mu$ olur. Bu yüzden hemen hemen kesin olarak, dolayısıyla olasılıkta da $S_n^2 \to \sigma^2$ olur (@prop:as-implies-probability). $u \ge 0$ için $|\sqrt u - 1| \le |u - 1|$ olduğundan $\frac{S_n}{\sigma} \xrightarrow{\mathbb{P}} 1$ de olur. @thm:sdist-slutsky teoremindeki madde 3, $\frac{Z_n}{S_n/\sigma} \xrightarrow{d} Z$ verir ve bu oran studentlaştırılmış ortalamadır.
 :::
 
+::: lean cor:sdist-studentized-mean
+:::
+
 Bu sonuç, $t$ aralıklarının ve $t$ testlerinin normal dağılımdan başka birçok dağılım için de işlemesinin nedenidir. Büyük bir $n$ için $t(n - 1)$ ve $\mathcal{N}(0, 1)$ noktaları birbirine yakındır (@cor:sdist-t-limit) ve ikisi de studentlaştırılmış ortalamayı iyi betimler. Sonuç hız hakkında hiçbir şey söylemez. @fig:sdist-slutsky içindeki resim, çarpık veride hızın düşük olabileceğini gösterir.
 
 ::: figure fig:sdist-slutsky {fig=p2-sdist-slutsky width=1}
@@ -76,6 +79,9 @@ $$ g(y) - g(\theta) = \big(g'(\theta) + r(y)\big)(y - \theta) . $$
 Önce $Y_n \xrightarrow{\mathbb{P}} \theta$ olduğunu gösterelim. Gerçekten, @thm:sdist-slutsky ispatının madde 2'sindeki sınır, $\sqrt n(Y_n - \theta)$'ye uygulandığında, yeterince büyük bütün $n$ için $\mathbb{P}(\sqrt n|Y_n - \theta| > M) < 2\eta$ olacak bir $M$ verir. $\sqrt n\,\varepsilon \ge M$ olduğunda $\mathbb{P}(|Y_n - \theta| > \varepsilon) \le \mathbb{P}(\sqrt n|Y_n - \theta| > M)$ olur. Sonra $r(Y_n) \xrightarrow{\mathbb{P}} 0$ olur: $\varepsilon > 0$ için, $|y - \theta| < \delta$ iken $|r(y)| < \varepsilon$ olacak bir $\delta > 0$ seçin; o zaman $\mathbb{P}(|r(Y_n)| \ge \varepsilon) \le \mathbb{P}(|Y_n - \theta| \ge \delta) \to 0$. Şimdi şu eşitlik geçerlidir:
 $$ \sqrt n\big(g(Y_n) - g(\theta)\big) = \big(g'(\theta) + r(Y_n)\big) \cdot \sqrt n(Y_n - \theta) , $$
 ve @thm:sdist-slutsky teoremindeki madde 2, $g'(\theta) + r(Y_n) \xrightarrow{\mathbb{P}} g'(\theta)$ çarpanıyla, $W \sim \mathcal{N}(0, \tau^2)$ olmak üzere $g'(\theta)W$ limitini verir. @thm:normal-affine gereğince $g'(\theta)W \sim \mathcal{N}(0, g'(\theta)^2\tau^2)$ olur.
+:::
+
+::: lean prop:sdist-delta-method
 :::
 
 $\theta$ yakınında $g$'nin grafiği teğetine yakındır ve $\theta$ çevresindeki dar bir dağılım grafiğin yalnızca bu kısmını görür. Teğet doğrusal bir dönüşümdür; normal bir dağılımı, standart sapması $|g'(\theta)|$ ile çarpılmış normal bir dağılıma götürür.

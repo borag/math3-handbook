@@ -1,7 +1,7 @@
 ---
 title: "Ext"
 source: content/A10-homological-algebra/05-ext-tor/03-exto-ext.md
-source_hash: "ff928b89"
+source_hash: "064995d9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ 0 \to \operatorname{Hom}(M'', N) \to \operatorname{Hom}(M, N) \to \operatorna
 
 ## Denge ve işaret
 
-::: theorem thm:exto-ext-balance (Ext'in dengesi)
+::: theorem thm:exto-ext-balance (Ext'in dengesi) {lean="none: the proof is long and is left to a later pass"}
 $N \to I$ bir injektif çözülüm, $P \to M$ de bir projektif çözülüm olsun. O zaman
 $$ \operatorname{Hom}(M, I) \to \operatorname{Hom}^\bullet(P, I) \leftarrow \operatorname{Hom}^\bullet(P, N) $$ {#eq:exto-ext-balance}
 kuazi izomorfizmalardır. Demek ki bütün $i$ için $\operatorname{Ext}^i(M, N) \cong H^i(\operatorname{Hom}^\bullet(P, N)) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, N[i])$'dir; bu, $M$ ve $N$'de doğaldır ve izomorfizmalar iki $\delta$ morfizmasıyla da değişmelidir.
@@ -97,7 +97,7 @@ $M$'nin, uzunluğu en çok $n$ olan bir projektif çözülümü, @thm:exto-ext-b
 Madde 2, $N$'nin bir injektif çözülümüyle dual önermedir.
 :::
 
-::: corollary cor:exto-pid (Bir esas ideal bölgesi üzerinde Ext)
+::: corollary cor:exto-pid (Bir esas ideal bölgesi üzerinde Ext) {lean="none: the proof is long and is left to a later pass"}
 $R$ bir esas ideal bölgesi olsun. O zaman bütün $i \geq 2$ ve bütün modüller için $\operatorname{Ext}_R^i(M, N) = 0$'dır ve bir projektif modülün her alt modülü projektiftir.
 :::
 
@@ -109,7 +109,7 @@ $N$'yi injektif bir $I^0$ modülünün içine gömün. Bu modül bölünebilirdi
 
 Sonlu üreteçli bir $A$ grubu için $\operatorname{Ext}^1(A, \mathbb{Z})$ grubu sonludur. $\mathbb{Q}$ için ise devasadır.
 
-::: proposition prop:exto-ext-q-z (Rasyonel sayıların tam sayılarla Ext'i)
+::: proposition prop:exto-ext-q-z (Rasyonel sayıların tam sayılarla Ext'i) {lean="none: the proof is long and is left to a later pass"}
 Bir $0 \to \mathbb{Q} \to \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z}) \to \operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z}) \to 0$ tam dizisi vardır. $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ grubu, kardinalitesi sürekliliğin kardinalitesi olan, $\mathbb{Q}$ üzerinde bir vektör uzayıdır. Demek ki $\mathbb{R}$ grubuna izomorftur.
 :::
 

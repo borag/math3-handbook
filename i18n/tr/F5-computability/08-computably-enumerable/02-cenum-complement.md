@@ -1,7 +1,7 @@
 ---
 title: Bir küme ve tümleyeni
 source: content/F5-computability/08-computably-enumerable/02-cenum-complement.md
-source_hash: "c4c84855"
+source_hash: "e2730932"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Tümleyeni h.s. olan bir kümeye **kohesaplanabilir sayılabilir küme** (co-c.e
 
 ::: theorem thm:cenum-complement (Tümleyen teoremi)
 Bir $A \subseteq \mathbb{N}$ kümesi, ancak ve ancak $A$ ve $\overline{A}$ h.s. ise karar verilebilirdir. Yani karar verilebilir kümeler, hem h.s. hem de ko-h.s. olan kümelerdir.
+:::
+
+::: lean thm:cenum-complement
 :::
 
 ::: algorithm alg:cenum-decide (İki listeleyiciyle karar verme)
@@ -53,6 +56,9 @@ $K$ ve $K_0$ h.s.'dir ve karar verilemez. Yani $\overline{K}$ ve $\overline{K_0}
 
 ::: proof
 $K$, $e \mapsto \Phi(e, e)$ fonksiyonunun tanım kümesidir. $K_0$ ise $z \mapsto \Phi(\pi_1(z), \pi_2(z))$ fonksiyonunun tanım kümesidir. İki fonksiyon da @thm:halt-universal gereğince hesaplanabilirdir. İki küme de karar verilemez: bunu @thm:halt-halting ve @prop:rice-k-k0 gösterir. $\overline{K}$ h.s. olsaydı @thm:cenum-complement, $K$'yı karar verilebilir yapardı. Aynısı $K_0$ için de geçerlidir.
+:::
+
+::: lean prop:cenum-k-ce
 :::
 
 $\overline{K}$'nın h.s. olmadığının tek satırlık kendi ispatı da vardır. $\overline{K} = W_a$ ise $a \in W_a \iff a \in K \iff a \notin \overline{K} \iff a \notin W_a$ olur. Mathlib'de `ComputablePred.halting_problem_re` durmanın h.s. olduğunu, `ComputablePred.halting_problem_not_re` ise değillemesinin h.s. olmadığını söyler.

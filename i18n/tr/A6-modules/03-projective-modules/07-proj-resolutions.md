@@ -1,7 +1,7 @@
 ---
 title: Çözülümler
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "b29a4651"
+source_hash: "461eac02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Testler, @ex:proj-presentations içindeki $A$ matrisi için $\mathbb{Z}^2/A\math
 
 $R = k[x, y]$ üzerinde, $x$ ve $y$'nin $0$ olarak etki ettiği $k = R/(x, y)$ modülü daha uzun bir çözülüm ister.
 
-::: theorem thm:proj-koszul (Koszul çözülümü)
+::: theorem thm:proj-koszul (Koszul çözülümü) {lean="none: exactness of the Koszul complex needs the complex and a long homotopy argument, which are not in Lean yet"}
 $k$ bir cisim olmak üzere $R = k[x, y]$ olsun ve $\varepsilon: R \to k$, bir polinomu sabit terimine götürsün. Şu dizi tamdır:
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 Yani bu dizi, $k$'nin uzunluğu $2$ olan bir serbest çözülümüdür.
@@ -78,7 +78,7 @@ $R = k[x, y]$ üzerinde $0 \to R \to R^2 \to R \to k \to 0$ Koszul kompleksi; d�
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 burada şapka, dışarıda bırakılan çarpanı işaretler. $n = 2$ için $e_1 \wedge e_2$'yi $x_1e_2 - x_2e_1$'e, $e_i$'yi $x_i$'ye götürür; böylece @eq:proj-koszul elde edilir. $R = k[x_1, \dots, x_n]$ için $x_1, \dots, x_n$'nin Koszul kompleksi, $k$'nin uzunluğu $n$ olan bir serbest çözülümüdür. Hilbert, hiçbir modülün bundan fazlasına ihtiyaç duymadığını ispatladı [@hilbert1890].
 
-::: theorem thm:proj-syzygy (Hilbert'in syzygy teoremi)
+::: theorem thm:proj-syzygy (Hilbert'in syzygy teoremi) {lean="none: the Hilbert syzygy theorem is not in Mathlib"}
 $k$ bir cisim olsun. $k[x_1, \dots, x_n]$ üzerindeki her sonlu üreteçli modülün, sonlu üreteçli serbest modüllerden oluşan ve uzunluğu en çok $n$ olan bir serbest çözülümü vardır.
 :::
 
@@ -86,7 +86,7 @@ Teoremi ispatsız veriyoruz; A10 ispatlar.
 
 ## Hiç durmayan bir çözülüm
 
-::: proposition prop:proj-periodic (Periyodik bir çözülüm)
+::: proposition prop:proj-periodic (Periyodik bir çözülüm) {lean="none: the periodic resolution needs an infinite complex and a proof that it is exact, which are not in Lean yet"}
 $k$ bir cisim, $R = k[x]/(x^2)$ ve $\varepsilon: R \to k$, $a + bx \mapsto a$ olsun.
 
 1. $\varepsilon$'dan sonraki her dönüşümü $x$ ile çarpma olan $\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ dizisi, $k$'nin bir serbest çözülümüdür.

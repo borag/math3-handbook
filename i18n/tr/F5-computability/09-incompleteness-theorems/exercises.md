@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/09-incompleteness-theorems/exercises.md
-source_hash: "001ac526"
+source_hash: "e8c7bd39"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,4 +85,7 @@ Tennenbaum teoremi sıralamadan değil, $+$ ve $\cdot$ işlemlerinden söz eder.
 
 ::: exercise exr:ginc-lean-beta {level=2 lean=true}
 Lean ve Mathlib ile `Nat.beta_unbeta_coe` kullanarak `Nat.beta (Nat.unbeta [2, 7, 1]) 1 = 7` eşitliğini ispatlayın. `Nat.unbeta`, @alg:ginc-witness algoritmasının hangi adımını yapar?
+:::
+
+::: lean exr:ginc-lean-beta
 :::

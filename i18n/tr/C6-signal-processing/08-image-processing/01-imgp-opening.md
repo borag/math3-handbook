@@ -1,7 +1,7 @@
 ---
 title: "Tablo olarak bir resim"
 source: content/C6-signal-processing/08-image-processing/01-imgp-opening.md
-source_hash: "e21d8a3f"
+source_hash: "c8fcc2a0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Gri tonlu bir fotoğraf bir sayı tablosudur, her küçük kare için bir sayı 
 
 ::: definition def:imgp-image (Sayısal görüntü)
 $M$ satırlı ve $N$ sütunlu bir **sayısal görüntü** (digital image), $0 \le i < M$ ve $0 \le j < N$ olan $(i, j)$ ikilileri üzerinde gerçek bir $f$ fonksiyonudur. $f[i,j]$ sayısı, yukarıdan sayılan $i$ satırındaki ve soldan sayılan $j$ sütunundaki gri değerdir. Her $(i, j)$ ikilisi bir **piksel**dir (pixel).
+:::
+
+::: lean def:imgp-image
 :::
 
 Burada $0$ genellikle siyah, $1$ ya da $255$ beyazdır. Bir görüntünün *histogramı*, her gri değerin kaç pikselde bulunduğunu sayar. Piksellerin nerede olduğunu unutur.
@@ -32,6 +35,9 @@ Soldan sağa: $64 \times 64$ piksellik bir resim, $5 \times 5$ pikselin ortalama
 $u$ ve $v$ gibi iki vektör için $h[k,l] = u[k] \, v[l]$ ise $h$ maskesi ayrılabilirdir. Bu maskeli filtreye **ayrılabilir filtre** (separable filter) denir.
 :::
 
+::: lean def:imgp-separable
+:::
+
 Matris olarak $h = u v^{\mathsf T}$, @fig:imgp-separable içindeki gibi, bir sütun ile bir satırın çarpımıdır. $3 \times 3$ pikselin ortalaması için $u = v = \frac13 (1, 1, 1)$'dir.
 
 ::: figure fig:imgp-separable {fig=c6-imgp-separable width=0.6}
@@ -40,6 +46,9 @@ Genişliği $1$ olan Gauss filtresinin maskesi bir sütun ile bir satırın çar
 
 ::: proposition prop:imgp-separable (Ayrılabilir maskelerin rankı 1'dir)
 $0$ olmayan bir maske ancak ve ancak matrisinin rankı $1$ ise ayrılabilirdir. $h = u v^{\mathsf T}$ ise $h$ maskeli filtre, önce $v^{\mathsf T}$ satırlı filtrenin, ardından $u$ sütunlu filtrenin uygulanmasıdır.
+:::
+
+::: lean prop:imgp-separable
 :::
 
 Birinci kısım matrisler üzerine bir olgudur. İkinci kısım için @eq:imgp-filter içinde önce $l$ üzerinden toplayın:

@@ -1,7 +1,7 @@
 ---
 title: Projektif çatılar ve temel teorem
 source: content/G2-classical-geometry/09-projective-maps/02-pmap-frames.md
-source_hash: "329fb1db"
+source_hash: "5e76a91c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $F^{n+1}$ üzerindeki bir doğrusal dönüşüm, $n + 1$ taban vektörünün gö
 
 ::: definition def:pmap-frame (Projektif çatı)
 Herhangi $n + 1$ tanesi doğrusal bağımsız vektörlerce gerilen $n + 2$ noktalık bir listeye $\mathbf{P}^n(F)$'nin bir **projektif çatı**sı (projective frame) denir. $\mathbf{P}^2(F)$ içinde bir çatı, hiçbir üçü bir doğru üzerinde olmayan dört noktalık bir listedir. Standart çatı $[e_1], \dots, [e_{n+1}], [e_1 + \dots + e_{n+1}]$ listesidir.
+:::
+
+::: lean def:pmap-frame
 :::
 
 ::: theorem thm:pmap-frame (Çatılar projektif dönüşümleri belirler) {lean="none: the proof is long and is left to a later pass"}

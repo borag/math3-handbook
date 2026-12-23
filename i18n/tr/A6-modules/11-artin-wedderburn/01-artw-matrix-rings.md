@@ -1,7 +1,7 @@
 ---
 title: Bölme halkaları üzerinde matris halkaları
 source: content/A6-modules/11-artin-wedderburn/01-artw-matrix-rings.md
-source_hash: "daa208fc"
+source_hash: "d1533e1c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\mathbb{F}_2^2$ içinde $0$'dan geçen üç doğru ve $M_2(\mathbb{F}_2)$ halka
 
 Bunun nedeni, soldan çarpmanın satırlar üzerinde etki etmesidir. $BA$ matrisinin $i$. satırı $\sum_k b_{ik} \cdot (A \text{ matrisinin } k \text{. satırı})$ olur; yani $A$'nın satırlarının, katsayıları solda olan bir bileşimidir. Aynısı her $D$ bölme halkası için de geçerlidir. $D$ üzerinde bir sol vektör uzayı olan satır uzayını $D^{1 \times n}$ ile yazalım ve $E_{ij}$ matris birimleri olsun.
 
-::: proposition prop:artw-left-ideals (Sol idealler ve alt uzaylar)
+::: proposition prop:artw-left-ideals (Sol idealler ve alt uzaylar) {lean="none: the bijection with subspaces needs a row by row argument with matrix units, a long argument that is not in Lean yet"}
 $D$ bir bölme halkası ve $n \geq 1$ olsun. $D^{1 \times n}$ uzayının bir sol alt uzayı $W$ için, $L_W$ kümesi $M_n(D)$ içinde bütün satırları $W$'de bulunan matrislerin kümesi olsun. O zaman $W \mapsto L_W$, $D^{1 \times n}$ uzayının sol alt uzaylarından $M_n(D)$ halkasının sol ideallerine giden birebir ve örten bir fonksiyondur ve içermeleri korur.
 :::
 

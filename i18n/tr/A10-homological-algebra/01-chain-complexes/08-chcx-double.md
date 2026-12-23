@@ -1,7 +1,7 @@
 ---
 title: "Çift kompleksler"
 source: content/A10-homological-algebra/01-chain-complexes/08-chcx-double.md
-source_hash: "416d5398"
+source_hash: "bf5b546a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Paketin testleri $1000$ rastgele tensör çarpımı kurar ve her birinde $D^2 = 
 
 Sonraki teorem bu kitaptaki karşılaştırmaların çoğunu taşır. Sütunlar ne olursa olsun, satırların tam olmasının yettiğini söyler.
 
-::: theorem thm:chcx-acyclic-rows (Asiklik satırlar)
+::: theorem thm:chcx-acyclic-rows (Asiklik satırlar) {lean="none: the statement uses the acyclicity of the total complex of a double complex with acyclic rows, which Mathlib does not have"}
 $C$ bir Abel kategorisinde bir çift kompleks olsun ve $p < p_0$ için ve $q < q_0$ için $C^{p,q} = 0$ olacak biçimde $p_0$ ve $q_0$ bulunduğunu varsayın. Her $C^{\bullet, q}$ satırı tam ise $\operatorname{Tot}(C)$ asikliktir. Her $C^{p, \bullet}$ sütunu tam ise de aynısı geçerlidir.
 :::
 
@@ -74,7 +74,7 @@ Birinci sütunda bir satırın tamlığı $d_I$'in mono olduğunu söyler ve ora
 
 Teoremi bir karşılaştırmaya dönüştürüyoruz. Bunun için komplekslerin bir morfizmasını tek bir komplekse yerleştiririz; bu kompleks, morfizma bir kuazi izomorfizma olduğunda tamdır.
 
-::: lemma lem:chcx-row-cone (Bir kompleks olarak bir morfizma)
+::: lemma lem:chcx-row-cone (Bir kompleks olarak bir morfizma) {lean="none: the proof is long and is left to a later pass"}
 $f\colon A \to B$ bir Abel kategorisinde komplekslerin bir morfizması olsun. $d(a, b) = (-da, fa + db)$ ile $E^i = A^{i+1} \oplus B^i$ olsun. O zaman $E$ bir komplekstir ve $E$, ancak ve ancak $f$ bir kuazi izomorfizma ise asikliktir.
 :::
 
@@ -88,7 +88,7 @@ Tersine, $f$ bir kuazi izomorfizma ve $d(a, b) = 0$ olsun. O zaman $da = 0$ ve $
 
 Bölüm 2 bu kompleksi $f$'nin konisi adıyla inceler.
 
-::: corollary cor:chcx-rows-qis (Satırlarda kuazi izomorfizmalar)
+::: corollary cor:chcx-rows-qis (Satırlarda kuazi izomorfizmalar) {lean="none: the proof needs the acyclicity of the total complex of a double complex with acyclic rows, which Mathlib does not have"}
 $f\colon C \to C'$, @thm:chcx-acyclic-rows teoremindeki sıfırlar hakkındaki varsayımı sağlayan çift komplekslerin bir morfizması olsun. $f$ her satırda bir kuazi izomorfizma ise $\operatorname{Tot}(f)$ bir kuazi izomorfizmadır. Aynısı sütunlar için de geçerlidir.
 :::
 

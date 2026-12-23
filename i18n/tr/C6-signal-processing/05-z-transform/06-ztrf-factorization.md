@@ -1,7 +1,7 @@
 ---
 title: "Bir güç spektrumunu çarpanlarına ayırmak"
 source: content/C6-signal-processing/05-z-transform/06-ztrf-factorization.md
-source_hash: "e17b8497"
+source_hash: "34ee6c92"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Burada $r_0 = 5$ ve $r_1 = r_{-1} = 2$'dir, dolayısıyla $G(z) = 2z^2 + 5z + 2 
 
 ::: definition def:ztrf-minimum-phase (Minimum faz)
 $h_0 \ne 0$ olan sonlu bir $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ filtresi, bütün sıfırları $|z| \le 1$ kapalı birim diskindeyse **minimum faz**lıdır (minimum phase).
+:::
+
+::: lean def:ztrf-minimum-phase
 :::
 
 Teorem gereğince sonlu bir filtrenin her kazancı, modülü $1$ olan bir sabit farkıyla, tam olarak bir minimum fazlı filtreye aittir. Çemberin üzerinde hiçbir sıfır yoksa $\frac1H$'nin kutupları içeridedir, dolayısıyla $H$'nin nedensel ve kararlı bir tersi vardır. $1 + az^{-D}$ yankısı $|a| \le 1$ için minimum fazlıdır.

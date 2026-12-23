@@ -1,7 +1,7 @@
 ---
 title: "Süreçler ve dağılımları"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/02-kext-processes.md
-source_hash: "9e6949a4"
+source_hash: "3e403687"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir süreç, zamanla indislenmiş bir rastgele değişkenler ailesidir. Zaman k�
 
 ::: definition def:kext-process (Stokastik süreç)
 $(\Omega, \mathcal{F}, \mathbb{P})$ bir olasılık uzayı, $(E, \mathcal{E})$ bir ölçülebilir uzay ve $T$ boş olmayan bir küme olsun. $E$'nin $\Omega$ üzerindeki rastgele elemanlarının bir $X = (X_t)_{t \in T}$ ailesine, indis kümesi $T$ ve durum uzayı $E$ olan bir **stokastik süreç** (stochastic process) denir. Her $\omega \in \Omega$ için $T$'den $E$'ye giden $t \mapsto X_t(\omega)$ fonksiyonuna $\omega$'nın **örnek yol**u (sample path) denir.
+:::
+
+::: lean def:kext-process
 :::
 
 Demek ki bir süreç rastgele bir fonksiyondur. Bunu kesinleştirmek için $E^T$, bütün $\omega \colon T \to E$ fonksiyonlarının kümesi olsun. $J \subseteq T$ için $\pi_J \colon E^T \to E^J$, $\omega \mapsto \omega|_J$ kısıtlaması olsun ve $\omega \mapsto \omega(t)$ koordinatı için $\pi_t$ yazalım. $I \subseteq J$ için $\pi_{JI} \colon E^J \to E^I$, $J$'den $I$'ya kısıtlama olsun. O zaman
@@ -22,6 +25,9 @@ $E^T$ üzerindeki $\mathcal{E}^{\otimes T}$ çarpım σ-cebiri, koordinatların 
 $E^T$'nin bir **ölçülebilir silindir**i (measurable cylinder), şu biçimdeki bir kümedir:
 $$ \pi_J^{-1}(B) = \{ \omega \in E^T : \omega|_J \in B \} $$
 Burada $J \subseteq T$ sonlu ve boş olmayan bir küme, $B \in \mathcal{E}^{\otimes J}$ ise bir tabandır. $E^T$ üzerinde ölçülebilir silindirlerin ürettiği σ-cebire **silindir σ-cebiri** (cylinder σ-algebra) denir.
+:::
+
+::: lean def:kext-cylinder-sigma
 :::
 
 Bir silindir, yolun sonlu sayıda değerine bir koşul koyar, geri kalanına hiçbir koşul koymaz. $J = \{t_1, \ldots, t_k\}$ ve bir $B = B_1 \times \cdots \times B_k$ kutusu için silindir, $t_i$ anlarında $B_i$ pencerelerinden geçen yolların kümesidir. @fig:kext-cylinder içindeki resim böyle bir kümeyi gösterir.
@@ -50,12 +56,18 @@ $(E, \mathcal{E})$ bir ölçülebilir uzay ve $T$ boş olmayan bir küme olsun.
 3. Madde 1 gereğince her ölçülebilir silindir $\mathcal{E}^{\otimes T}$'dedir, dolayısıyla silindir σ-cebiri $\mathcal{E}^{\otimes T}$'nin içindedir. Tersine, $\pi_t^{-1}(B)$, $J = \{t\}$ ve $B$ tabanıyla ölçülebilir silindirdir. Dolayısıyla $\mathcal{E}^{\otimes T}$'nin üreteçleri silindir σ-cebirindedir.
 :::
 
+::: lean prop:kext-cylinder-product
+:::
+
 Bir $S$ Polonya uzayı için $\mathcal{B}(S)$ Borel σ-cebirini alırız. Sonlu bir $J$ için $S^J$ çarpımının Borel σ-cebiri $\mathcal{B}(S)^{\otimes J}$'dir. Gerçekten de koordinatlar süreklidir, bu yüzden $\mathcal{B}(S)^{\otimes J}$'nin her kümesi Borel kümesidir. Tersine, $S$'nin açık yuvarlardan oluşan sayılabilir bir tabanı vardır, bu yüzden $S^J$'nin her açık kümesi, yuvar çarpımlarının sayılabilir bir birleşimidir. Demek ki silindirlerin tabanları $S^J$'nin Borel kümeleridir.
 
 ## Sonlu boyutlu dağılımlar
 
 ::: definition def:kext-fdd (Sonlu boyutlu dağılımlar)
 $X = (X_t)_{t \in T}$, durum uzayı $(E, \mathcal{E})$ olan bir süreç olsun. Sonlu ve boş olmayan bir $J \subseteq T$ kümesi için $(X_t)_{t \in J}$'nin $(E^J, \mathcal{E}^{\otimes J})$ üzerindeki $\mu_J$ dağılımına $X$'in bir **sonlu boyutlu dağılım**ı (finite-dimensional distribution) denir. Sürecin dağılımı cinsinden $\mu_J = \mu_X \circ \pi_J^{-1}$'dir.
+:::
+
+::: lean def:kext-fdd
 :::
 
 Sıradaki sonuç, bunların bütün sürecin dağılımını belirlediğini söyler.
@@ -66,6 +78,9 @@ $X$ ve $Y$, indis kümeleri aynı $T$ ve durum uzayları aynı $E$ olan, belki f
 
 ::: proof
 Bir $\pi_J^{-1}(B)$ ölçülebilir silindiri için $\mu_X(\pi_J^{-1}(B)) = \mu_J(B) = \mu_Y(\pi_J^{-1}(B))$. Ölçülebilir silindirler, @prop:kext-cylinder-product gereğince, bir cebir, dolayısıyla bir π-sistemi oluşturur ve $\mathcal{E}^{\otimes T}$'yi üretir. Dolayısıyla @thm:pspace-law-unique gereğince $\mu_X = \mu_Y$'dir.
+:::
+
+::: lean prop:kext-fdd-determine
 :::
 
 Tek tek $X_t$ değerlerinin dağılımları yetmez. $Z$ standart normal olsun, her $t \in [0, 1]$ için $X_t = Z$ olsun ve $(Y_t)$'ler, her birinin dağılımı $\mathcal{N}(0, 1)$ olmak üzere, bağımsız olsun. Her $X_t$'nin ve her $Y_t$'nin dağılımı $\mathcal{N}(0, 1)$'dir. Ama $\mu_{\{0, 1\}}$, $X$ için $(Z, Z)$'nin düzlemin köşegeni üzerindeki dağılımı, $Y$ için ise $\mathcal{N}(0, I)$'dır.

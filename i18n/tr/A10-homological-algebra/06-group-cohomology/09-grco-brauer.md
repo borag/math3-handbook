@@ -1,7 +1,7 @@
 ---
 title: "Brauer grubu"
 source: content/A10-homological-algebra/06-group-cohomology/09-grco-brauer.md
-source_hash: "1b9117a0"
+source_hash: "ade75769"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,14 +12,14 @@ reviewed_by: ""
 
 *Homolojik cebirin kattığı.* Bu sınıfları sayar. Açılış kısmında tek bir $u^2$ karesi, bir çekirdek üzerindeki bir grubu betimledi. Çekirdek yerine $L^\times$ ile aynı düşünce, bir cisim üzerindeki bir cebiri betimler. Hamilton'ın kuaterniyonları, $jx = \bar xj$ ve $j^2 = -1$ ile $\mathbb{C} \oplus \mathbb{C}j$'dir ve $-1$ karesi $H^2(C_2, \mathbb{C}^\times)$'te bir sınıftır.
 
-::: definition def:grco-crossed-product (Çaprazlanmış çarpım cebiri)
+::: definition def:grco-crossed-product (Çaprazlanmış çarpım cebiri) {lean="none: Mathlib has no crossed product algebras"}
 $f\colon G \times G \to L^\times$, çarpmayla yazılan, normalleştirilmiş bir koçevrim olsun. $A_f$ **çaprazlanmış çarpım cebiri** (crossed product algebra), şu çarpımla $\bigoplus_{\sigma \in G} L u_\sigma$ $L$-vektör uzayıdır:
 $$ (xu_\sigma)(yu_\tau) = x \, \sigma(y) \, f(\sigma, \tau) \, u_{\sigma\tau} , \qquad x, y \in L . $$ {#eq:grco-crossed-product}
 :::
 
 Demek ki $u_\sigma x = \sigma(x)u_\sigma$ ve $u_\sigma u_\tau = f(\sigma, \tau)u_{\sigma\tau}$'dur. @thm:grco-extensions teoreminin ispatındaki gibi, $f$ bir koçevrim olduğundan çarpım birleşmelidir ve $f$ normalleştirilmiş olduğundan $u_1 = 1$'dir. Her $u_\sigma$ tersinirdir. $A_f$'nin $k$ üzerindeki boyutu $n^2$'dir. $f = 1$ ve $n = 3$ için @fig:grco-brauer içindeki resim $A_f$'yi bir matris cebiri olarak gösterir.
 
-::: proposition prop:grco-crossed-product (Çaprazlanmış çarpımlar merkezî basittir)
+::: proposition prop:grco-crossed-product (Çaprazlanmış çarpımlar merkezî basittir) {lean="none: the statement uses crossed product algebras, which Mathlib does not have"}
 $A_f$, $n$ dereceli bir merkezî basit $k$-cebiridir ve $L$ onu parçalar.
 :::
 
@@ -35,7 +35,7 @@ Aşikâr koçevrim ve $G = C_3 = \{1, \sigma, \sigma^2\}$ için, $L$ üzerinde m
 
 ## Cebir sınıfları koçevrim sınıflarıdır
 
-::: lemma lem:grco-splitting (Parçalanma cismini içeren bir cebir)
+::: lemma lem:grco-splitting (Parçalanma cismini içeren bir cebir) {lean="none: the proof is long and is left to a later pass"}
 $B$, $L$'nin parçaladığı bir merkezî basit $k$-cebiri olsun. O zaman $B$'nin sınıfı, $L \subseteq A$ olan, $n = [L : k]$ dereceli bir $A$ cebiri içerir.
 :::
 
@@ -43,7 +43,7 @@ $B$, $L$'nin parçaladığı bir merkezî basit $k$-cebiri olsun. O zaman $B$'ni
 $m$, $B$'nin derecesi olsun. Karşıt cebir de parçalanır, dolayısıyla $m$ boyutlu bir $V$ $L$-vektör uzayı için $B^{\mathrm{op}} \otimes_k L \cong \operatorname{End}_L(V)$'dir. Demek ki $V$, $mn$ boyutlu bir $k$-vektör uzayıdır ve basit olduğundan $B^{\mathrm{op}}$, $\operatorname{End}_k(V)$'nin bir alt cebiridir. $A$ onun merkezleyeni olsun. @thm:csa-double-centralizer gereğince $A$ merkezî basittir, $B^{\mathrm{op}} \otimes_k A \cong \operatorname{End}_k(V)$ ve $\dim_k A = (mn)^2/m^2 = n^2$'dir. Demek ki $[A] = [B^{\mathrm{op}}]^{-1} = [B]$'dir. $B^{\mathrm{op}}$'un elemanları $V$ üzerinde $L$-doğrusal dönüşümlerle etki eder. Demek ki $L$'nin elemanlarıyla çarpmalar $A$'dadır.
 :::
 
-::: theorem thm:grco-brauer (Bir kohomoloji grubu olarak Brauer grubu)
+::: theorem thm:grco-brauer (Bir kohomoloji grubu olarak Brauer grubu) {lean="none: Mathlib has no the Brauer group as a cohomology group"}
 $L/k$, grubu $G$ olan sonlu bir Galois genişlemesi olsun. $f \mapsto [A_f]$ dönüşümü bir $H^2(G, L^\times) \cong \operatorname{Br}(L/k)$ izomorfizmasını indükler.
 :::
 
@@ -61,7 +61,7 @@ $$ (xw_\sigma)(a \otimes b) = xu_\sigma a \otimes v_\sigma b . $$
 Bu iyi tanımlıdır: $u_\sigma xa \otimes v_\sigma b$ ve $u_\sigma a \otimes v_\sigma xb$'nin ikisi de $\sigma(x)(u_\sigma a \otimes v_\sigma b)$'dir. Bu bir etkidir, çünkü $w_\sigma w_\tau$, $u_\sigma u_\tau \otimes v_\sigma v_\tau = f(\sigma, \tau)g(\sigma, \tau)(u_{\sigma\tau} \otimes v_{\sigma\tau})$ olarak etki eder. İki etki değişmelidir. Demek ki $(A_f \otimes_k A_g)^{\mathrm{op}}$, $A_{fg}$'nin $\operatorname{End}_k(V)$'deki $C$ merkezleyenine gider. Bu dönüşüm birebirdir, çünkü cebir basittir. Şimdi $\dim_LV = n^2$'dir, dolayısıyla $\dim_kV = n^3$ ve $\dim_kC = n^6/n^2 = n^4$'tür. Demek ki dönüşüm bir izomorfizmadır. @thm:csa-double-centralizer gereğince $[A_{fg}][C] = 1$'dir ve dolayısıyla $[A_{fg}] = [A_f][A_g]$'dir.
 :::
 
-::: corollary cor:grco-cyclic-algebra (Devirli cebirler)
+::: corollary cor:grco-cyclic-algebra (Devirli cebirler) {lean="none: the statement uses the Brauer group as a cohomology group, which Mathlib does not have"}
 $L/k$, grubunun üreteci $\sigma$ olan $n$ dereceli bir devirli Galois genişlemesi ve $b \in k^\times$ olsun. Şu devirli cebir
 $$ (L/k, \sigma, b) = \bigoplus_{i=0}^{n-1} Lu^i , \qquad ux = \sigma(x)u , \quad u^n = b , $$
 merkezî basittir. $b \mapsto [(L/k, \sigma, b)]$ dönüşümü, $N$ norm olmak üzere, bir $k^\times/N(L^\times) \cong \operatorname{Br}(L/k)$ izomorfizmasını indükler. Demek ki $b$'nin devirli cebiri, ancak ve ancak $b$, $L$'den bir norm ise bir matris cebiridir.

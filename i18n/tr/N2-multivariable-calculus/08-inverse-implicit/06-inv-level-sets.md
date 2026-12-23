@@ -1,7 +1,7 @@
 ---
 title: Düzey kümeleri ve teğet uzaylar
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "4d5128cf"
+source_hash: "fb8bab07"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ \boldsymbol{\gamma}'(0) = \big(\mathbf{p}, \ D\boldsymbol{\varphi}(\mathbf{b}
 Demek ki $\mathbf{v}$ bir teğet vektördür. Koordinatları yeniden numaralandırmak, $\mathbf{v}$'nin koordinatlarını ve $D\mathbf{F}(\mathbf{a})$'nın sütunlarının yerlerini aynı biçimde değiştirdiği için ispatı değiştirmez.
 
 Rankı $m$ olan bir $m \times n$ matrisin çekirdeğinin boyutu, rank-sıfırlık teoremi gereğince $n - m$'dir (@thm:rank-nullity-maps).
+:::
+
+::: lean prop:tangent-space-kernel
 :::
 
 Çekirdek, $D\mathbf{F}(\mathbf{a})$ matrisinin bütün satırlarına, yani $\nabla F_1(\mathbf{a}), \dots, \nabla F_m(\mathbf{a})$ gradyanlarına ortogonal olan vektörlerden oluşur. Tek bir denklem için $T_{\mathbf{a}}S$, Bölüm 5'teki gibi $\nabla F(\mathbf{a})$'ya ortogonal düzlemdir (@prop:chain-gradient-level-set). $\mathbf{a} + T_{\mathbf{a}}S$ kümesi teğet düzlemdir, $n - m = 1$ iken de teğet doğrudur. $S$ iki değişkenli bir fonksiyonun grafiği olduğunda bu, Bölüm 4'teki teğet düzlemdir (@def:tangent-plane).

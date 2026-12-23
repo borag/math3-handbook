@@ -1,7 +1,7 @@
 ---
 title: Etkinlik
 source: content/P2-statistics/08-rank-permutation-tests/08-perm-efficiency.md
-source_hash: "30174042"
+source_hash: "7bed9f4c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $f$'yi ötelemek $\int f^2$'yi de $\sigma^2$'yi de değiştirmez; $f_c(x) = \fra
 $a = \frac{3}{20\sqrt5}$, her $x$ için $g(x) = a(5 - x^2)$ ve $h = \max(g, 0)$ olsun; $h$, teoremdeki yoğunluktur. Her $x$ için $(f - h)^2 \ge 0$ eşitsizliği $f^2 \ge 2fh - h^2$ verir; $f \ge 0$ ve $h \ge g$ ise $fh \ge fg$ verir. Dolayısıyla şu bulunur:
 $$ \int f^2 \ge 2 \int f g - \int h^2 = 2a(5 - 1) - \int h^2 = \frac{6}{5\sqrt5} - \int h^2 . $$
 Doğrudan bir integral hesabı $\int h^2 = a^2 \int_{-\sqrt5}^{\sqrt5} (5 - x^2)^2 \, dx = a^2 \cdot \frac{80\sqrt5}{3} = \frac{3}{5\sqrt5}$ verir. Böylece $\int f^2 \ge \frac{3}{5\sqrt5}$ ve $12 (\int f^2)^2 \ge 12 \cdot \frac{9}{125} = \frac{108}{125}$ olur. $f = h$ için her adım bir eşitliktir ve $h$'nin varyansı 1'dir.
+:::
+
+::: lean thm:perm-hodges-lehmann-bound
 :::
 
 Hodges ve Lehmann bu sınırı 1956'da ispatladı [@hodges1956]. En kötü durumda Wilcoxon testi $t$ testinin $\frac{125}{108} = 1.16$ katı gözleme ihtiyaç duyar; ağır kuyruklarda ise çok daha azına ihtiyaç duyabilir. İşaret testinin böyle bir tabanı yoktur: düzgün dağılım için $4 \sigma^2 f(0)^2 = \frac13$ olur.

@@ -1,7 +1,7 @@
 ---
 title: Matris halkası üzerinde modüller
 source: content/A6-modules/14-morita-equivalence/01-mrt-matrices.md
-source_hash: "4a7dcd50"
+source_hash: "fffdac64"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $R = k$ ve $M = k$ için, $M_n(k)$ üzerindeki $M^n = k^n$ sütun modülünün, 
 $\mathbb{F}_2$ üzerinde eşleşen kafesler. Solda: $M_2(\mathbb{F}_2)$ üzerinde $\mathbb{F}_2^2$'nin ve $\mathbb{F}_2$ üzerinde $\mathbb{F}_2$'nin alt modülleri, her birinde iki tane. Sağda: $M_2(\mathbb{F}_2)$'nin beş sol ideali ve $\mathbb{F}_2^2$'nin beş alt uzayı.
 :::
 
-::: algorithm alg:mrt-columns (Matrislerle verilen modüller için iki geçiş)
+::: algorithm alg:mrt-columns (Matrislerle verilen modüller için iki geçiş) {lean="none: the proof needs modules over a free algebra given by matrices and a long computation, which are not in Lean yet"}
 Girdi: bir $p$ asalı, $n \geq 1$ ve $E_{ij}$ ile $t_kI$ için matrislerle verilen, $M_n(R)$ üzerinde bir $N = \mathbb{F}_p^D$ modülü, $R = \mathbb{F}_p\langle t_1, \dots, t_s \rangle$. Çıktı: $E_{11}N$ modülü ve $\varphi_N$'nin matrisi.
 
 1. $E_{ij}E_{kl}$ çarpımının $j = k$ için $E_{il}$, aksi hâlde $0$ olduğunu, $\sum_i E_{ii} = 1$ olduğunu ve her $t_kI$ matrisinin her $E_{ij}$ ile değişmeli olduğunu kontrol edin

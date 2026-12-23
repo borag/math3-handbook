@@ -1,7 +1,7 @@
 ---
 title: Doğal dönüşümler
 source: content/F6-category-theory/02-functors/05-fnt-natural.md
-source_hash: "26961e03"
+source_hash: "0acad644"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -130,6 +130,9 @@ Sonlu kategorilerin funktörleri arasındaki doğal dönüşümler listelenebili
 ::: algorithm alg:fnt-natural (F'den G'ye doğal dönüşümleri listeleyin)
 1. her $x$ nesnesi için bir tane olmak üzere $a_x \in \mathcal{D}(F(x), G(x))$ seçimlerinin her biri için
 2. | her $f \colon x \to y$ için $G(f) \circ a_x = a_y \circ F(f)$ ise $(a_x)$ çıktısını verin
+:::
+
+::: lean alg:fnt-natural
 :::
 
 ```go file=examples/F6/functors/functors.go region=natural

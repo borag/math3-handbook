@@ -1,7 +1,7 @@
 ---
 title: "Taban takibi"
 source: content/C6-signal-processing/09-sparse-representations/08-sprs-basis-pursuit.md
-source_hash: "4b28e47c"
+source_hash: "cfb1fb7d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\lVert x \rVert_0$ sayısı $x$'e göre dışbükey değildir. 1-normu dışbü
 ::: definition def:sprs-basis-pursuit (Taban takibi)
 $A$ bir sözlük ve $y \in \mathbb{K}^m$ olsun. **Taban takibi** (basis pursuit) şu problemdir:
 $$ \text{minimize edin: } \lVert x \rVert_1 \quad \text{kısıtlar:} \quad Ax = y . $$ {#eq:sprs-basis-pursuit}
+:::
+
+::: lean def:sprs-basis-pursuit
 :::
 
 Her $y$ için bir çözümü vardır: bir $z$ gösterimi vardır ve arayış, $Ax = y$ ve $\lVert x \rVert_1 \le \lVert z \rVert_1$ olan $x$'lerin kompakt kümesiyle sınırlanabilir. $\mathbb{K} = \mathbb{R}$ için bu bir doğrusal programdır. $u, v \ge 0$ ile $x = u - v$ yazın ve şunu çözün:

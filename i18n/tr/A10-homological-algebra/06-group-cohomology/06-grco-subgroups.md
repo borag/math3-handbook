@@ -1,7 +1,7 @@
 ---
 title: "Alt gruplar"
 source: content/A10-homological-algebra/06-group-cohomology/06-grco-subgroups.md
-source_hash: "069679ce"
+source_hash: "760c08b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Birinci izomorfizma, $H$'ye kısıtlama ve ardından $H$-modüllerinin $\varphi 
 $P \to \mathbb{Z}$, $\mathbb{Z}[G]$ üzerinde bir projektif çözülüm olsun. $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$'ye $\Psi(p) = \Phi(p)(1)$'i karşılık getirin. Bu $H$-doğrusaldır, çünkü $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$'dir. Tersine, $\Psi$, $H$-doğrusal olsun ve $\Phi(p)(x) = \Psi(xp)$ koyun. O zaman $\Phi(p)(hx) = h\Phi(p)(x)$ ve $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$'tir. İki karşılık getirme birbirinin tersidir, çünkü $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$'dir. Diferansiyellerle değişmelidirler. Demek ki $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ ve $\operatorname{Hom}_H(P, B)$ kompleksleri izomorftur ve izomorfizma son iddiadaki izomorfizmadır. Homoloji için $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$'dir.
 :::
 
-::: corollary cor:grco-coinduced-acyclic (Koindüklenmiş modüller asikliktir)
+::: corollary cor:grco-coinduced-acyclic (Koindüklenmiş modüller asikliktir) {lean="none: the proof is long and is left to a later pass"}
 Bütün $G \to B$ fonksiyonlarının $\operatorname{Coind}_1^GB$ modülü için $n \geq 1$ iken $H^n = 0$'dır. Her $A$ $G$-modülü, $a \mapsto (x \mapsto xa)$ ile $\operatorname{Coind}_1^GA$'nın bir alt modülüdür.
 :::
 
@@ -52,7 +52,7 @@ $g$ yerine, $h \in H$ olmak üzere $gh$ konursa $ghf(h^{-1}g^{-1}p) = gf(g^{-1}p
 Bir altıgen üzerindeki fonksiyonlara etki eden $G = C_6$ ve $H = \{1, s^3\}$ için yan kümeler üzerinden toplam. Solda: $H$-simetrisi olan, dolayısıyla karşılıklı köşelerde eşit değerler alan bir fonksiyon. Ortada: onun $1$, $s$, $s^2$ altındaki üç ötelenmişi. Sağda: bunların toplamı; bu sabittir. Fonksiyon baştan sabitse toplam bu fonksiyonun $3$ katıdır.
 :::
 
-::: theorem thm:grco-cor-res (Kısıtlama ve kokısıtlama)
+::: theorem thm:grco-cor-res (Kısıtlama ve kokısıtlama) {lean="none: Mathlib has no corestriction on group cohomology in all degrees"}
 $H$, $G$'nin sonlu indeksli bir alt grubu olsun. O zaman $\operatorname{cor} \circ \operatorname{res}\colon H^n(G, A) \to H^n(G, A)$, $[G : H]$ ile çarpmadır.
 :::
 
@@ -62,7 +62,7 @@ $f \in \operatorname{Hom}_G(P_n, A)$ olsun. O zaman bütün $g$ için $gf(g^{-1}
 
 Sonlu bir $G$ ve $H = 1$ için bu, yine @cor:grco-annihilate sonucudur, çünkü $n \geq 1$ için $H^n(1, A) = 0$'dır. Bir Sylow alt grubu için daha fazlasını söyler. Bir $M$ değişmeli grubu için $M(p)$, mertebesi $p$'nin bir kuvveti olan elemanların alt grubu olsun.
 
-::: corollary cor:grco-sylow (Sylow alt grupları)
+::: corollary cor:grco-sylow (Sylow alt grupları) {lean="none: the statement uses corestriction on group cohomology in all degrees, which Mathlib does not have"}
 $G$ sonlu, $n \geq 1$ ve $P$, $G$'nin bir Sylow $p$-alt grubu olsun. O zaman $H^n(G, A)$, $\lvert G \rvert$'yi bölen $p$ asalları için $H^n(G, A)(p)$ gruplarının direkt toplamıdır. $P$'ye kısıtlama $H^n(G, A)(p)$ üzerinde birebirdir. Demek ki bir sınıf, her $p$ için tek bir Sylow alt grubuna kısıtlaması $0$ olduğunda $0$'dır.
 :::
 

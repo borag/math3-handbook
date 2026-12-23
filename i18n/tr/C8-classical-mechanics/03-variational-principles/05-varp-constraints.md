@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlar ve çarpanlar"
 source: content/C8-classical-mechanics/03-variational-principles/05-varp-constraints.md
-source_hash: "1dd12ef0"
+source_hash: "46b48cca"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \Phi(s, u) = G(q + sh + uh_1) - G(q) $$ {#eq:varp-two-parameters}
 koyalım. @lem:li-differentiate-under gereğince $\Phi$, $C^1$ sınıfındandır. $\Phi(0, 0) = 0$ ve $\partial_u\Phi(0, 0) = \delta G(q)[h_1] = 1$'dir. @thm:implicit-function-two-variables gereğince $u(0) = 0$, $\Phi(s, u(s)) = 0$ ve $u'(0) = -\delta G(q)[h]$ olan bir $u(s)$ $C^1$ fonksiyonu vardır. $q_s = q + sh + u(s)h_1$ ailesi, uçları sabit olan ve $G(q_s) = G(q)$ olan bir varyasyondur. Alanı $h - \delta G(q)[h]\,h_1$'dir. Varsayım gereğince
 $$ 0 = \delta S(q)[h] - \delta G(q)[h] \, \delta S(q)[h_1] . $$
 $\lambda = \delta S(q)[h_1]$ ile bu, $q$'nun, $L - \lambda K$'nin fonksiyoneli olan $S - \lambda G$ için durağan olduğunu söyler. Şimdi @thm:varp-euler-lagrange teoremini kullanın. $\lambda'$ da işe yarıyorsa $(\lambda' - \lambda) \, \delta G(q)[h_1] = 0$'dır, dolayısıyla $\lambda' = \lambda$'dır.
+:::
+
+::: lean prop:varp-isoperimetric
 :::
 
 ::: pitfall pit:varp-abnormal (Kendisi de durağan olan bir kısıt)

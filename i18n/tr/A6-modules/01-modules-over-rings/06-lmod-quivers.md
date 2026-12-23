@@ -1,7 +1,7 @@
 ---
 title: Sadak temsilleri
 source: content/A6-modules/01-modules-over-rings/06-lmod-quivers.md
-source_hash: "2137e512"
+source_hash: "9ee87a59"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Döngü sadağının sonsuz çoklukta ayrışmaz temsili vardır: cebirsel olara
 
 $Q$ içinde bir yol, $t(a_j) = s(a_{j+1})$ koşulunu sağlayan $a_1, \dots, a_m$ ok dizisidir ve dönüşümlerin bileşkesi gibi $a_m \cdots a_2 a_1$ yazılır. Her $i$ köşesi için ayrıca uzunluğu $0$ olan bir $e_i$ yolu vardır.
 
-::: definition def:lmod-path-algebra (Yol cebiri)
+::: definition def:lmod-path-algebra (Yol cebiri) {lean="none: Mathlib has paths in a quiver but no path algebra, the ring with the paths as a basis and concatenation as the product"}
 **Yol cebiri** (path algebra) $kQ$, tabanı $Q$'nun yolları olan vektör uzayıdır. $q$ ve $p$ yollarının çarpımı, $p$ yolu $q$'nun başladığı yerde bitiyorsa $qp$ yoludur (önce $p$, sonra $q$), aksi hâlde $0$'dır. Uzunluğu $0$ olan yolların toplamı $e_1 + \dots + e_n$ birim elemandır.
 :::
 
@@ -62,7 +62,7 @@ $Q$ içinde bir yol, $t(a_j) = s(a_{j+1})$ koşulunu sağlayan $a_1, \dots, a_m$
 3. Tek bir köşesi ve $x$, $y$ adlı iki döngüsü olan sadak için yollar $x$ ve $y$ harfleriyle yazılan kelimelerdir ve $kQ$, $k\langle x, y\rangle$ serbest cebiridir. Modülleri, birbiriyle değişmeli olmak zorunda olmayan iki matrisi olan vektör uzaylarıdır. @sec:lmod-concrete içindeki $k[x, y]$-modülleri, bu cebirin $xy - yx$ ile üretilen iki yanlı ideale göre bölüm halkası üzerindeki modüllerdir.
 :::
 
-::: proposition prop:lmod-quiver-modules (Temsiller modüllerdir)
+::: proposition prop:lmod-quiver-modules (Temsiller modüllerdir) {lean="none: the proof rests on the path algebra, which is not in Lean yet"}
 $Q$'nun temsilleri ile sol $kQ$-modülleri aynı veridir. Bir $V$ temsiline, $e_i$'nin $V_i$ üzerine izdüşüm olarak, bir $a$ okunun ise $V_{s(a)}$ üzerinde $V_a$ olarak ve diğer $V_j$ uzayları üzerinde $0$ olarak etki ettiği $M = \bigoplus_i V_i$ modülü karşılık gelir. Bir $M$ modülüne $V_i = e_iM$ uzayları karşılık gelir ve $V_a$, $a$'nın $e_{s(a)}M$ üzerindeki etkisi olarak alınır. Temsillerin morfizmaları, $kQ$-modüllerinin homomorfizmalarıdır.
 :::
 

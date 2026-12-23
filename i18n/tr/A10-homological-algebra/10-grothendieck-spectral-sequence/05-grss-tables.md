@@ -1,14 +1,14 @@
 ---
 title: "Tablolar"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/05-grss-tables.md
-source_hash: "1c1469e3"
+source_hash: "0aba666b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Aralarında asal mertebeler
 
-::: proposition prop:grss-coprime (Aralarında asal mertebeler)
+::: proposition prop:grss-coprime (Aralarında asal mertebeler) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 $N$ ve $Q = G/N$, mertebeleri aralarında asal olan sonlu gruplar olsun. Her $A$ $G$-modülü ve her $n \geq 1$ için parçalanan şu tam dizi vardır:
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \to 0 . $$ {#eq:grss-coprime}
 :::
@@ -29,7 +29,7 @@ Bilgisayar, mertebeleri aralarında asal olan devirli bir normal alt grup ve dev
 
 Mertebeler aralarında asal değilse diferansiyeller önemlidir. $N$ değişmeli olsun. O zaman $Q$, $x$'in üzerindeki $g \in G$ için $xn = gng^{-1}$ ile $N$ üzerinde etki eder ve $G$, $N$'nin $Q$ ile bir genişlemesidir. @thm:grco-extensions gereğince bir $c \in H^2(Q, N)$ sınıfı vardır. $Q$-modüllerinin bir $\varphi\colon N \to A$ homomorfizması bir $\varphi_\ast c \in H^2(Q, A)$ sınıfı verir.
 
-::: proposition prop:grss-transgression (Bir genişlemenin transgresyonu)
+::: proposition prop:grss-transgression (Bir genişlemenin transgresyonu) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 $N$ değişmeli olsun ve $A$ bir $Q$-modülü olsun. $d_2\colon H^1(N, A)^Q \to H^2(Q, A)$ transgresyonu şu dönüşümdür:
 $$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto -\varphi_\ast c . $$ {#eq:grss-transgression}
 :::

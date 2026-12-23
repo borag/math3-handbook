@@ -1,7 +1,7 @@
 ---
 title: Kararlı serbest modüller
 source: content/A6-modules/03-projective-modules/06-proj-stably-free.md
-source_hash: "01773048"
+source_hash: "6db6f234"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Demek ki unimodüler bir satırın çekirdeği kararlı serbesttir. $n = 2$ içi
 
 $R = \mathbb{R}[x, y, z]/(x^2 + y^2 + z^2 - 1)$ olsun. $x^2 + y^2 + z^2 - 1$ polinomu $S^2 = \{p \in \mathbb{R}^3 : |p| = 1\}$ üzerinde $0$ olduğu için, $R$'nin her elemanı küre $S^2$ üzerinde bir polinom fonksiyonudur. $w = (x, y, z)$ satırı $b = w$ ile unimodülerdir, çünkü $R$'de $x^2 + y^2 + z^2 = 1$. $K$, $w: R^3 \to R$ dönüşümünün çekirdeği olsun. $K$'nın bir $u = (u_1, u_2, u_3)$ elemanı $xu_1 + yu_2 + zu_3 = 0$ eşitliğini sağlar, bu yüzden kürenin her $p$ noktasında $u(p)$ vektörü $p$'ye ortogonaldir. Demek ki $K$, koordinatları polinom olan, küre üzerindeki teğet vektör alanlarından oluşan bir modüldür.
 
-::: proposition prop:proj-sphere (Kürenin teğet modülü)
+::: proposition prop:proj-sphere (Kürenin teğet modülü) {lean="none: the proof needs the hairy ball theorem, which Mathlib does not have"}
 $R$, $w$ ve $K$ yukarıdaki gibi olsun. O zaman $R^3 = K \oplus Rw$ olur, yani $K \oplus R \cong R^3$ ve $K$ kararlı serbesttir. $K$ modülü serbest değildir.
 :::
 
@@ -46,7 +46,7 @@ Aynı modül, @sec:proj-idempotents içinde söz verilen idempotent elemanları 
 
 $\mathbb{R}[x, y, z]$ polinom halkasının kendisi üzerinde böyle bir örnek yoktur. Serre 1955'te, bir cisim üzerindeki bir $k[x_1, \dots, x_n]$ polinom halkası üzerinde sonlu üreteçli her projektif modülün serbest olup olmadığını sordu [@serre1955]. Quillen ve Suslin soruyu 1976'da, birbirinden bağımsız olarak ve farklı yöntemlerle yanıtladı [@quillen1976; @suslin1976].
 
-::: theorem thm:proj-quillen-suslin (Quillen-Suslin)
+::: theorem thm:proj-quillen-suslin (Quillen-Suslin) {lean="none: the Quillen-Suslin theorem is not in Mathlib"}
 $k$ bir cisim olsun. $k[x_1, \dots, x_n]$ üzerinde sonlu üreteçli her projektif modül serbesttir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kendini yazdıran programlar
 source: content/F5-computability/08-computably-enumerable/06-cenum-quines.md
-source_hash: "e833eadc"
+source_hash: "45f26dca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir program kendi metnini yazdırabilir mi? İlk deneme, metni bir yazdırma kom
 
 ::: proof
 $P_b$ programı $(z, x)$ girdisinde $z$ çıktısını versin ve $f(z) = s^1_1(b, z)$ olsun. O zaman $\varphi_{f(z)}$ sabit $z$ fonksiyonudur ve $f$ tam ve hesaplanabilirdir. @thm:cenum-recursion gereğince $f$ fonksiyonunun bir sabit noktası $e$ vardır ve $\varphi_e = \varphi_{f(e)}$ sabit $e$ fonksiyonudur.
+:::
+
+::: lean prop:cenum-quine
 :::
 
 Hiçbir girdi almadan kendi metnini yazdıran programa **kendini yazdıran program** (quine) denir. Bu adı Hofstadter, filozof W. V. O. Quine'in anısına vermiştir [@hofstadter1979]. @prop:cenum-quine içindeki $P_e$ programı, metin yerine sayı kullanan, yazmaç programları için bir kendini yazdıran programdır. Onu yazdırmayız. Bölüm 1'deki Add programının numarası zaten $99$ basamaklıdır ve $P_e$, $e$ sayısını $R_0$ yazmacına birli düzende yazmak zorundadır. Bu da en az $e$ adım sürer.

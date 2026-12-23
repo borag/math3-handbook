@@ -1,7 +1,7 @@
 ---
 title: Beş nokta
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "b5a8b183"
+source_hash: "4fdc5ecb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ burada $q(P) = 0$ olduğundan sabit terim yoktur.
 
 ::: definition def:cnq-tangent (Teğet doğru)
 $P$'den geçen ve yönü $v$ olan doğru, $t = 0$ değeri @eq:cnq-restrict denkleminin çift katlı kökü ise, yani $\beta = 0$ ise, $q$'nun $P$'deki bir teğet doğrusudur.
+:::
+
+::: lean def:cnq-tangent
 :::
 
 ::: proposition prop:cnq-tangent (Teğet doğru) {lean="none: this library has not stated it yet"}
@@ -82,6 +85,9 @@ Beşten bir eksik olan dört nokta, bir oranı serbest bırakır. Bu yüzden dö
 
 ::: definition def:cnq-pencil (Konik demeti)
 $q_1$ ve $q_2$ birbirinin katı olmayan konikler olsun. $(s, t) \ne (0, 0)$ olmak üzere, bir çarpan farkıyla alınan $s q_1 + t q_2$ polinomlarının ailesine $q_1$ ve $q_2$ ile gerilen **konik demeti** (pencil of conics) denir.
+:::
+
+::: lean def:cnq-pencil
 :::
 
 Demetin her üyesi, $q_1$ ve $q_2$'nin her ortak noktasından geçer.

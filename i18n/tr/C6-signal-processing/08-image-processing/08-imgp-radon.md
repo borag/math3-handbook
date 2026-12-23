@@ -1,7 +1,7 @@
 ---
 title: "Gölgelerinden bir resim"
 source: content/C6-signal-processing/08-image-processing/08-imgp-radon.md
-source_hash: "65a92134"
+source_hash: "e4b5206a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir X ışını bir cismin içinde zayıflar. Cisimden önceki ve sonraki şidde
 Bir $\varphi$ açısı için $\theta = (\cos\varphi, \sin\varphi)$ ve $\theta^\perp = (-\sin\varphi, \cos\varphi)$ olsun. $f \in L^1(\mathbb{R}^2)$ fonksiyonunun **Radon dönüşümü** (Radon transform) şudur:
 $$ Rf(\varphi, s) = \int_{-\infty}^{\infty} f(s\theta + t\theta^\perp) \, dt . $$ {#eq:imgp-radon}
 Sabit tutulan $\varphi$ için $Rf(\varphi, \cdot)$ fonksiyonu $f$'nin $\varphi$ açısındaki *izdüşümüdür*.
+:::
+
+::: lean def:imgp-radon
 :::
 
 Doğru, $\langle x, \theta \rangle = s$ olan $x$ noktalarından oluşur. $(s, t)$ koordinatlarında @thm:fub-fubini gereğince integral her $\varphi$ ve hemen her $s$ için vardır ve izdüşüm $L^1(\mathbb{R})$'dedir. $\varphi$ ve $\varphi + \pi$ açıları aynı doğruları verir, dolayısıyla $0 \le \varphi < \pi$ yeter.

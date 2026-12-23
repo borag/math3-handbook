@@ -1,7 +1,7 @@
 ---
 title: "Sürekli dönüşümler ve açık örtüler"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/07-grss-leray.md
-source_hash: "6f726c64"
+source_hash: "6dd3df96"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $f\colon X \to Y$ sürekli bir dönüşüm olsun. $X$ üzerindeki bir $\mathcal{F}$ demetinin $f_\ast\mathcal{F}$ direkt görüntüsü için $f_\ast\mathcal{F}(V) = \mathcal{F}(f^{-1}(V))$'dir. $V = Y$ için bu, $\Gamma(Y, f_\ast\mathcal{F}) = \Gamma(X, \mathcal{F})$ olduğunu söyler. Demek ki yine bir funktör bir bileşkedir.
 
-::: theorem thm:grss-leray (Leray spektral dizisi)
+::: theorem thm:grss-leray (Leray spektral dizisi) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 $\mathcal{F}$, $X$ üzerinde bir değişmeli grup demeti olsun. Şu doğal birinci bölge spektral dizisi vardır:
 $$ E_2^{p,q} = H^p(Y, R^qf_\ast\mathcal{F}) \Rightarrow H^{p+q}(X, \mathcal{F}) , $$ {#eq:grss-leray}
 ve $R^qf_\ast\mathcal{F}$, $V \mapsto H^q(f^{-1}(V), \mathcal{F})$ ön demetine eşlenen demettir.
@@ -41,7 +41,7 @@ $$ H^0(S^2, \mathbb{Z}) = \mathbb{Z} , \qquad H^1(S^2, \mathbb{Z}) = 0 , \qquad 
 $$ \check{C}^p(\mathcal{U}, \mathcal{G}) = \prod_{i_0 < \dots < i_p} \mathcal{G}(U_{i_0 \dots i_p}) , \qquad (dc)_{i_0 \dots i_{p+1}} = \sum_{k=0}^{p+1} (-1)^k \, c_{i_0 \dots \widehat{i_k} \dots i_{p+1}} \big|_{U_{i_0 \dots i_{p+1}}} . $$ {#eq:grss-cech}
 Şapka, indisin atlandığı anlamına gelir. Bu kompleksin kohomolojisi $\check{H}^p(\mathcal{U}, \mathcal{G})$'dir. Bir $\mathcal{F}$ demeti için yapıştırma aksiyomu $\check{H}^0(\mathcal{U}, \mathcal{F}) = \mathcal{F}(X)$ olduğunu söyler. $\mathcal{H}^q(\mathcal{F})$, $V \mapsto H^q(V, \mathcal{F})$ ön demeti olsun.
 
-::: theorem thm:grss-cech (Čech'ten türetilmiş funktörlere)
+::: theorem thm:grss-cech (Čech'ten türetilmiş funktörlere) {lean="none: Mathlib has no the comparison of Čech cohomology with sheaf cohomology"}
 $\mathcal{F}$, $X$ üzerinde bir değişmeli grup demeti ve $\mathcal{U}$ bir açık örtü olsun.
 
 1. $\mathcal{F}$ gevşekse $p > 0$ için $\check{H}^p(\mathcal{U}, \mathcal{F}) = 0$'dır.
@@ -61,7 +61,7 @@ $0 \to \mathcal{F} \to \mathcal{C}^0 \to \mathcal{C}^1 \to \cdots$'in tam olduğ
 
 Buna **Čech'ten türetilmişe spektral dizi** (Čech-to-derived spectral sequence) denir. En iyi durumu, kohomolojisi olmayan kümelerle bir örtüdür.
 
-::: corollary cor:grss-leray-cover (Kohomolojisi olmayan örtüler)
+::: corollary cor:grss-leray-cover (Kohomolojisi olmayan örtüler) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
 Her $q > 0$ ve her $i_0 < \dots < i_p$ için $H^q(U_{i_0 \dots i_p}, \mathcal{F}) = 0$ olsun. O zaman her $p$ için $\check{H}^p(\mathcal{U}, \mathcal{F}) \cong H^p(X, \mathcal{F})$'dir.
 :::
 
@@ -119,7 +119,7 @@ Tek bir örtünün Čech grupları gereğinden küçük olabilir. Bir $\mathcal{
 $$ 0 \to \check{H}^1(\mathcal{U}, \mathcal{F}) \to H^1(X, \mathcal{F}) \to \check{H}^0(\mathcal{U}, \mathcal{H}^1(\mathcal{F})) \subseteq \prod_i H^1(U_i, \mathcal{F}) . $$ {#eq:grss-cech-h1}
 Demek ki $\check{H}^1(\mathcal{U}, \mathcal{F})$, her $U_i$ üzerinde $0$ olan sınıflardan oluşur.
 
-::: proposition prop:grss-cech-h1 (Birinci derecede Čech sınıfları)
+::: proposition prop:grss-cech-h1 (Birinci derecede Čech sınıfları) {lean="none: the statement uses the comparison of Čech cohomology with sheaf cohomology, which Mathlib does not have"}
 $H^1(X, \mathcal{F})$, bütün $\mathcal{U}$ açık örtüleri üzerinden $\check{H}^1(\mathcal{U}, \mathcal{F})$ alt gruplarının birleşimidir. Örtülerin inceltilmesi altında bu grupların direkt limitidir.
 :::
 

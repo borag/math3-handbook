@@ -1,7 +1,7 @@
 ---
 title: "Fark denklemleri"
 source: content/C6-signal-processing/05-z-transform/03-ztrf-difference.md
-source_hash: "3d4dfbf0"
+source_hash: "5e3b6557"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Darbe yanıtı $h$ en çok geometrik olarak büyür. $L = \max(1, \sum_j |a_j|)$
 
 ::: definition def:ztrf-transfer-function (Aktarım fonksiyonu)
 Bir DZD sisteminin, yakınsama bölgesi boş olmayan bir $h$ darbe yanıtı olsun. Sistemin **aktarım fonksiyonu** (transfer function), yakınsama bölgesiyle birlikte, $h$'nin $H(z) = \sum_n h[n]\, z^{-n}$ z dönüşümüdür.
+:::
+
+::: lean def:ztrf-transfer-function
 :::
 
 Özyineleme için @eq:ztrf-recursion içinde $x = \delta$ koyun ve dönüşüm alın. $j$ adımlık bir gecikme bir $z^{-j}$ çarpanıdır, dolayısıyla şu geçerlidir:

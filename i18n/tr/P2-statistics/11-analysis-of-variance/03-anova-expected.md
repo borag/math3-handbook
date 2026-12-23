@@ -1,7 +1,7 @@
 ---
 title: Beklenen kareler ortalaması ve güç
 source: content/P2-statistics/11-analysis-of-variance/03-anova-expected.md
-source_hash: "954df67f"
+source_hash: "e19e3336"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ \mathbb{E}[\operatorname{MSW}] = \sigma^2 , \qquad \mathbb{E}[\operatorname{M
 $P$, rankı $r$ olan bir izdüşüm matrisi olsun ve $\mathbf{Y} = \boldsymbol{\mu} + \boldsymbol{\varepsilon}$ olsun. Burada $\mathbb{E}[\boldsymbol{\varepsilon}] = \mathbf{0}$ ve kovaryans $\sigma^2 I$'dır. $P$ simetrik olduğundan ve $P^2 = P$ sağlandığından şu eşitlik geçerlidir:
 $$ \mathbb{E}\lVert P\mathbf{Y} \rVert^2 = \lVert P\boldsymbol{\mu} \rVert^2 + 2\boldsymbol{\mu}^{\mathsf T}P\,\mathbb{E}[\boldsymbol{\varepsilon}] + \mathbb{E}[\boldsymbol{\varepsilon}^{\mathsf T}P\boldsymbol{\varepsilon}] = \lVert P\boldsymbol{\mu} \rVert^2 + \sigma^2 \operatorname{tr} P , $$
 çünkü $\mathbb{E}[\boldsymbol{\varepsilon}^{\mathsf T}P\boldsymbol{\varepsilon}] = \sum_{a,b} P_{ab}\mathbb{E}[\varepsilon_a\varepsilon_b] = \sigma^2\sum_a P_{aa}$ ve $\operatorname{tr} P = r$ olur. @thm:anova-f-null ispatındaki izdüşümleri kullanın. $P = I - P_T$ için $P\boldsymbol{\mu} = \mathbf{0}$ ve $r = N - k$ olur, dolayısıyla $\mathbb{E}[\operatorname{SSW}] = (N - k)\sigma^2$ bulunur. $P = P_T - P_0$ için $P\boldsymbol{\mu}$, $i$. grubun $n_i$ yerinde $\mu_i - \mu = \alpha_i$ değerini tekrarlar, çünkü $\mu$, $\mu_i$ değerlerinin ağırlıklı ortalamasıdır. Böylece $\lVert P\boldsymbol{\mu} \rVert^2 = \sum_i n_i\alpha_i^2$ ve $r = k - 1$ olur, $\operatorname{MSB}$ formülü de buradan çıkar.
+:::
+
+::: lean thm:anova-expected-mean-squares
 :::
 
 Teorem normallik gerektirmez. $\operatorname{MSB}$ değerinin, $\sigma^2$ ile etkilerin yayılımının $n_i$ ağırlıklı bir ölçüsünün toplamını kestirdiğini söyler. $F$ değerinin büyük olması bu yüzden $H_0$ aleyhinedir ve ret bölgesinin tek yönlü olmasının nedeni de budur.

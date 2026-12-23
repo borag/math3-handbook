@@ -1,7 +1,7 @@
 ---
 title: "Daha uzun genişlemeler"
 source: content/A10-homological-algebra/05-ext-tor/05-exto-yoneda.md
-source_hash: "9e54d4a8"
+source_hash: "1488ed4e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\operatorname{Ext}^2$'nin bir elemanı neyi betimler? Yoneda'nın cevabı daha uzun bir tam dizidir [@yoneda1954].
 
-::: definition def:exto-yoneda (Yoneda genişlemesi)
+::: definition def:exto-yoneda (Yoneda genişlemesi) {lean="none: Mathlib has no Yoneda extensions of length n"}
 $n \geq 1$ olsun. $A$'nın $B$ ile, uzunluğu $n$ olan bir **Yoneda genişlemesi** (Yoneda extension) şu biçimde bir tam dizidir:
 $$ X\colon \quad 0 \to B \to X_{n-1} \to \cdots \to X_1 \to X_0 \to A \to 0 . $$ {#eq:exto-yoneda}
 Bir $X \to X'$ morfizması, komplekslerin $A$ ve $B$ üzerinde birim olan bir morfizmasıdır. Uzunluğu $n$ olan iki genişleme, herhangi yönlerdeki morfizmalardan oluşan bir zincir onları birleştirdiğinde *denktir*.
@@ -20,7 +20,7 @@ $n \geq 2$ için, bir morfizma var olsa da iç terimler farklı olabilir. Bu yü
 
 $X$'i, $K_0 = A$ ve $K_n = B$ olmak üzere, $0 \leq j < n$ için $0 \to K_{j+1} \to X_j \to K_j \to 0$ kısa tam dizilerine kesin. Her birinin bir $\operatorname{Ext}^j(A, K_j) \to \operatorname{Ext}^{j+1}(A, K_{j+1})$ bağlantı morfizması vardır. $c(X) \in \operatorname{Ext}^n(A, B)$ *sınıfı*, $1_A$'nın bunların $n$'sinin hepsi altındaki görüntüsüdür. $n = 1$ için bu, @def:exto-class tanımıdır.
 
-::: lemma lem:exto-yoneda-class (Daha uzun bir genişlemenin sınıfı)
+::: lemma lem:exto-yoneda-class (Daha uzun bir genişlemenin sınıfı) {lean="none: the statement uses Yoneda extensions of length n, which Mathlib does not have"}
 $P \to A$ bir projektif çözülüm olsun ve $\varphi\colon P \to X$, $j < n$ için $\varphi_j\colon P_j \to X_j$ ile $\varphi_n\colon P_n \to B$'den oluşsun; bunlar diferansiyellerle ve $A$'ya giden dönüşümlerle değişmeli olsun. O zaman $\varepsilon_n = (-1)^{n(n+1)/2}$ olmak üzere $c(X) = \varepsilon_n[\varphi_n]$'dir.
 :::
 
@@ -28,7 +28,7 @@ $P \to A$ bir projektif çözülüm olsun ve $\varphi\colon P \to X$, $j < n$ i�
 Böyle bir $\varphi$, @thm:resl-comparison gereğince vardır. $\bar\varphi_j\colon P_j \to K_j$, $\varphi_j$'nin $X_j \to K_j$ ile bileşkesi olsun. O zaman $\bar\varphi_0 = \varepsilon$ ve $\bar\varphi_n = \varphi_n$'dir. $\bar\varphi_j \in \operatorname{Hom}^j(P, K_j)$ koçevrimi $\varphi_j \in \operatorname{Hom}^j(P, X_j)$'ye kaldırılır ve $d(\varphi_j) = (-1)^{j+1}\varphi_jd = (-1)^{j+1}\bar\varphi_{j+1}$'dir. Demek ki bağlantı morfizması $[\bar\varphi_j]$'yi $(-1)^{j+1}[\bar\varphi_{j+1}]$'e gönderir. $j = 0, \dots, n - 1$ için işaretlerin çarpımı $\varepsilon_n$'dir.
 :::
 
-::: theorem thm:exto-yoneda (Yoneda)
+::: theorem thm:exto-yoneda (Yoneda) {lean="none: the statement uses Yoneda extensions of length n, which Mathlib does not have"}
 $n \geq 1$ için $X \mapsto c(X)$ dönüşümü, $A$'nın $B$ ile uzunluğu $n$ olan genişlemelerinin denklik sınıflarından $\operatorname{Ext}^n(A, B)$'ye birebir örten bir dönüşümdür.
 :::
 
@@ -59,11 +59,11 @@ burada $Y_0 \to X_{p-1}$, @fig:exto-splice içindeki resimdeki $Y_0 \to B \to X_
 Çözülümler ikinci bir çarpım verir. $P \to A$ ve $Q \to B$ projektif çözülümler olsun. @thm:exto-ext-balance ve @cor:resl-complex-projective gereğince
 $$ \operatorname{Ext}^p(A, B) = \operatorname{Hom}_{\mathsf{K}}(P, B[p]) \cong \operatorname{Hom}_{\mathsf{K}}(P, Q[p]), \qquad \operatorname{Ext}^q(B, C) = \operatorname{Hom}_{\mathsf{K}}(Q, C[q]) . $$ {#eq:exto-product-groups}
 
-::: definition def:exto-yoneda-product (Yoneda çarpımı)
+::: definition def:exto-yoneda-product (Yoneda çarpımı) {lean="none: the definition is left to a later pass, with the results that use it"}
 $\alpha \in \operatorname{Ext}^p(A, B)$ ve $\beta \in \operatorname{Ext}^q(B, C)$ olsun; $\tilde\alpha\colon P \to Q[p]$, $\alpha$'nın üzerinde olsun. $\beta\alpha \in \operatorname{Ext}^{p+q}(A, C)$ **Yoneda çarpımı** (Yoneda product), $\beta[p]\,\tilde\alpha\colon P \to Q[p] \to C[p + q]$'nun sınıfıdır.
 :::
 
-::: proposition prop:exto-yoneda-product (Yoneda çarpımının özellikleri)
+::: proposition prop:exto-yoneda-product (Yoneda çarpımının özellikleri) {lean="none: the proof is long and is left to a later pass"}
 1. Çarpım iki çarpanda da toplamsaldır ve birleşmelidir; $1_A$ ve $1_B$ etkisizdir.
 2. $A$'nın $B$ ile $X$ ve $B$'nin $C$ ile $Y$ genişlemeleri için, işaretsiz olarak, $c(Y \circ X) = c(Y)\,c(X)$'tir.
 :::

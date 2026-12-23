@@ -1,7 +1,7 @@
 ---
 title: "Kararlılık"
 source: content/C6-signal-processing/01-lti-systems/04-ltis-stability.md
-source_hash: "79ed7eea"
+source_hash: "f8c139a9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $y[n] = y[n-1] + x[n]$ birikimli toplamının darbe yanıtı $u$ birim basamağ�
 Darbe yanıtı $h$ olan bir filtre, her sınırlı $x$ sinyali için $x * h$ evrişimi varsa ve sınırlıysa **sınırlı girdi sınırlı çıktı anlamında kararlı**dır (bounded-input bounded-output stable); buna kısaca kararlı deriz.
 :::
 
+::: lean def:ltis-stable
+:::
+
 Tanım, bütün girdiler için geçerli bir ortak sabit istemez, ama böyle bir sabit sonuç olarak çıkar.
 
 ::: theorem thm:ltis-stability (Kararlılık)
@@ -28,6 +31,9 @@ $h \in \ell^1$ ise, $p = \infty$ ile @prop:ltis-convolution-rules[(a)] gereğinc
 Karşıtı için filtre kararlı olsun. $0$ zamanındaki toplamda her çarpımı pozitif yapan girdiyi seçiyoruz:
 $$ x[k] = \frac{\overline{h[-k]}}{\lvert h[-k] \rvert} \quad \text{eğer } h[-k] \ne 0, \qquad x[k] = 0 \quad \text{öteki durumda}. $$ {#eq:ltis-worst-input}
 Bu sinyal $1$ ile sınırlıdır ve $x[k]\, h[-k] = \lvert h[-k] \rvert$'dir. $(x * h)[0]$ var olduğundan $\sum_k \lvert h[-k] \rvert < \infty$, yani $h \in \ell^1$ olur. $h \ne 0$ için aynı girdide $\lVert x \rVert_\infty = 1$ ve $(x * h)[0] = \lVert h \rVert_1$'dir. Demek ki norm en az $\lVert h \rVert_1$'dir.
+:::
+
+::: lean thm:ltis-stability
 :::
 
 @fig:ltis-worst-input içindeki resme bakın.

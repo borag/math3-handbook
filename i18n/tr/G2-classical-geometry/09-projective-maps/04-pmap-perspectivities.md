@@ -1,7 +1,7 @@
 ---
 title: Perspektiviteler ve projektiviteler
 source: content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md
-source_hash: "264c5015"
+source_hash: "42b48c69"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir çit direği sırasını çizen ressam, direkleri gözden tuvale izdüşür�
 
 ::: definition def:pmap-perspectivity (Perspektivite)
 $\ell$ ve $m$, bir projektif düzlemin farklı doğruları olsun; $O$ da ikisinin de üzerinde olmayan bir nokta olsun. $\ell$ doğrusundan $m$ doğrusuna $O$ merkezli **perspektivite** (perspectivity), $\ell$ üzerindeki her $X$ noktasını $OX \cap m$ noktasına götürür.
+:::
+
+::: lean def:pmap-perspectivity
 :::
 
 Perspektivite birebir örtendir ve tersi, $m$'den $\ell$'ye aynı merkezli perspektivitedir. Perspektivite $\ell \cap m$ noktasını sabit bırakır.
@@ -30,6 +33,9 @@ $O$'dan geçen dört doğru, $\ell$ doğrusunu $A$, $B$, $C$, $D$ noktalarında 
 
 ::: definition def:pmap-projectivity (Projektivite)
 Bir $\ell$ doğrusundan bir $m$ doğrusuna **projektivite** (projectivity), sonlu sayıda perspektivitenin çarpımıdır: $\ell = \ell_0 \to \ell_1 \to \dots \to \ell_k = m$.
+:::
+
+::: lean def:pmap-projectivity
 :::
 
 @prop:pmap-perspectivity-projective gereğince her projektivite, doğrular arasında bir projektif dönüşümdür. Karşıtı bir sonraki teoremden sonra gelir; bu teorem, bir doğru için @thm:pmap-frame teoremidir.

@@ -1,7 +1,7 @@
 ---
 title: Modüllerin yerelleştirilmesi
 source: content/A6-modules/07-injective-flat/05-injf-localization.md
-source_hash: "0915f29d"
+source_hash: "dfa3a118"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Yani $S = \mathbb{Z} \setminus \{0\}$ için $\mathbb{Q} \otimes M \cong S^{-1}M$
 $$ \mathbb{Z}_{(p)} \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e . $$ {#eq:injf-zp-zn}
 Bu, sonlu her değişmeli grubun yerelleştirmelerini değişmez çarpanlarından verir.
 
-::: algorithm alg:injf-localize (Sonlu bir değişmeli grubu yerelleştirmek)
+::: algorithm alg:injf-localize (Sonlu bir değişmeli grubu yerelleştirmek) {lean="none: the proof needs the localization of a finite cyclic group at a prime and the bookkeeping of invariant factors, which Mathlib does not have"}
 Girdi: sonlu bir $A$ değişmeli grubunun $d_1 \mid d_2 \mid \dots \mid d_k$ değişmez çarpanları ve bir $p$ asalı. Çıktı: $A_{(p)}$'nin değişmez çarpanları.
 
 1. her $i$ için: $e_i \gets$ $p$'nin $d_i$ içindeki üssü

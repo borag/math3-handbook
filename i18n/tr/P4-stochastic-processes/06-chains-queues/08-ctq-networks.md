@@ -1,7 +1,7 @@
 ---
 title: "Ters çevirme ve ağlar"
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "bbbe693e"
+source_hash: "eaffc4d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \hat q(x, y) = \frac{\pi(y) \, q(y, x)}{\pi(x)} \quad (x, y \in S) . $$
 $X_0 \sim \pi$ ve $T > 0$ olsun. $[0, T]$ üzerinde **zincirin zamanda tersi** (time reversal of the chain), $0 \le t < T$ için $\hat X_t = \lim_{s \uparrow T - t} X_s$ ve $\hat X_T = X_0$ olan süreçtir.
 :::
 
+::: lean def:ctq-reversal
+:::
+
 Sol limitler $\hat X$'in yolunu sağdan sürekli yapar. Sabit tutulan bir $t$ anında hiçbir şeyi değiştirmezler, çünkü sabit tutulan bir anda sıçrama olasılığı $0$'dır.
 
 ::: proposition prop:ctq-reversal (Ters zincir)
@@ -28,6 +31,9 @@ $\hat Q$ matrisi, $\hat q(x) = q(x)$ ve $\pi \hat Q = 0$ olan indirgenemez bir Q
 $y_0, \ldots, y_n$ durumlarını ve $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = T$ zamanlarını alın. @eq:ctq-path-weight içindeki gibi, $X$'in bu durumları ziyaret eden ve $t_1, \ldots, t_n$'de sıçrayan yolunun yoğunluğu şudur:
 $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) . $$
 $\hat X$'in yolu o zaman $y_n, \ldots, y_0$'ı, $T - t_n < \cdots < T - t_1$'deki sıçramalarla ziyaret eder. Matrisi $\hat Q$ olan ve $\pi$ dağılımından başlayan zincir, bu ters yola, $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ yerine $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ içeren ve, $\hat q(x) = q(x)$ olduğundan, üstel çarpanı aynı olan yoğunluğu verir. Tanım gereğince $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$'dir. Bunu $k = n, n - 1, \ldots, 1$ için kullanırız ve iki yoğunluk eşit olur. Demek ki $\hat X$ ve matrisi $\hat Q$ olan zincir, $T$'ye kadar sonlu sayıda sıçraması olan her olaya aynı olasılığı verir. $X$ patlamadığından $\hat X$ için bu olasılıkların toplamı $1$'dir. Dolayısıyla öteki zincir için de toplamları $1$'dir ve o zincir $\pi$ dağılımından başlayarak $T$'den önce patlamaz. Burada $\pi > 0$'dır ve $T$ keyfîdir, dolayısıyla $\hat Q$ patlamasızdır.
+:::
+
+::: lean prop:ctq-reversal
 :::
 
 Durağan dağılımı olan bir doğum-ölüm zinciri ayrıntılı dengeyi sağlar (@eq:mkv-detailed-balance). Demek ki durağan bir M/M/c kuyruğu zamanın iki yönünde de aynı görünür. @fig:ctq-reversal bunu tek sunucu için gösterir.
@@ -68,6 +74,9 @@ Bir ağda (@fig:ctq-jackson) müşteriler daha önceki bir istasyona geri de gel
 
 ::: definition def:ctq-jackson (Jackson ağı)
 Bir **Jackson ağı**nın (Jackson network) $1, \ldots, N$ istasyonları vardır. $i$ istasyonunun, hizmet hızı $\mu_i$ olan $c_i$ sunucusu vardır ve bu istasyona dışarıdan, hızı $\alpha_i \ge 0$ olan bir Poisson süreci olarak müşteri gelir. $i$'de işi biten bir müşteri $r_{ij}$ olasılıkla $j \ne i$ istasyonuna gider ve $r_{i0} = 1 - \sum_j r_{ij}$ olasılıkla ağdan ayrılır. Bütün varışlar, hizmetler ve güzergâhlar bağımsızdır. Bir müşteri her istasyondan, belki birkaç hareketten sonra, ağdan ayrılabiliyorsa ağ açıktır.
+:::
+
+::: lean def:ctq-jackson
 :::
 
 Durum $x = (x_1, \ldots, x_N)$'dir, yani istasyonlardaki müşterilerin sayılarıdır. $r_{ii} = 0$ alırız ve $\mu_i(k) = \mu_i \min(k, c_i)$, $i$-inci birim vektör için de $e_i$ yazarız. Hızlar şunlardır:

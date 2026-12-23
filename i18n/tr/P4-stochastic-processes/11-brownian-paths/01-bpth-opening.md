@@ -1,7 +1,7 @@
 ---
 title: "Bir yol ne kadar pürüzlüdür"
 source: content/P4-stochastic-processes/11-brownian-paths/01-bpth-opening.md
-source_hash: "07a74645"
+source_hash: "98ad8ed0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ func LargestIncrements(b []float64) []float64 {
 // Levy returns sqrt(2 h log(1/h)).
 func Levy(h float64) float64 { return math.Sqrt(2 * h * math.Log(1/h)) }
 ```
+:::
+
+::: lean alg:bpth-modulus
 :::
 
 Tablo, Go tohumu $1$ ile, $2^{20}$ adımlı, simüle edilmiş tek bir yolu gösterir. Maksimum yalnızca $t$ ızgara anları üzerindendir.

@@ -1,7 +1,7 @@
 ---
 title: Cayley-Klein geometrileri
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "47401556"
+source_hash: "fc7ccdda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bu kısım boyunca $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ Lorentz 
 
 ::: definition def:erl-klein-model (Klein modeli)
 Haritada $\{u \in \mathbb{R}^2 : |u| < 1\}$ olan $D = \{[x] \in \mathbb{RP}^2 : \langle x, x \rangle < 0\}$ açık birim diskine hiperbolik düzlemin **Klein modeli** (Klein model) denir. Doğruları kirişler, yani $\mathbb{RP}^2$'nin $\ell$ doğruları için boş olmayan $D \cap \ell$ kümeleridir. Hareketleri, $C$'yi kendi üzerine götüren $\mathbb{RP}^2$ projektif dönüşümleridir.
+:::
+
+::: lean def:erl-klein-model
 :::
 
 $D$'nin bir $P$ noktasından geçen bir doğru $C$ çemberini tam iki noktada, yani uçlarında keser. İki noktanın uzaklığı, @fig:erl-klein-model içindeki resimde olduğu gibi, kirişlerinin iki ucunu kullanır.

@@ -1,7 +1,7 @@
 ---
 title: "Durağan süreçler"
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "5b962aac"
+source_hash: "8b1d833d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Bu kısımda $T$; $\mathbb{R}$, $[0, \infty)$ ya da $\mathbb{Z}$'dir.
 Bütün $n$'ler, bütün $t_1, \ldots, t_n \in T$ ve her $i$ için $t_i + h \in T$ olan bütün $h$'ler için $(X_{t_1 + h}, \ldots, X_{t_n + h})$ ve $(X_{t_1}, \ldots, X_{t_n})$ vektörlerinin dağılımı aynıysa $(X_t)_{t \in T}$ sürecine **durağan süreç** (stationary process) denir. Buna kesin durağan da denir.
 :::
 
+::: lean def:gpr-stationary
+:::
+
 ::: definition def:gpr-weakly-stationary (Zayıf durağan süreç)
 Bütün $t$'ler için $\mathbb{E}[X_t^2] < \infty$ ise, $\mathbb{E}[X_t]$ ortalaması $t$'ye bağlı değilse ve farkın bir $r$ fonksiyonu için $\operatorname{Cov}(X_s, X_t) = r(t - s)$ ise gerçek bir $(X_t)_{t \in T}$ sürecine **zayıf durağan süreç** (weakly stationary process) denir.
+:::
+
+::: lean def:gpr-weakly-stationary
 :::
 
 $r$ fonksiyonuna da $X$'in kovaryansı denir. $r$ çift fonksiyondur, $r(0)$ her $X_t$'nin varyansıdır ve Cauchy-Schwarz eşitsizliği gereğince $|r(h)| \le r(0)$'dır.
@@ -26,6 +32,9 @@ $r$ fonksiyonuna da $X$'in kovaryansı denir. $r$ çift fonksiyondur, $r(0)$ her
 ::: proof
 1. $X_t$'nin dağılımı ve $(X_s, X_t)$'nin dağılımı ortak bir kaydırma altında değişmez, dolayısıyla ortalama sabittir ve kovaryans yalnızca $t - s$'ye bağlıdır.
 2. $(X_{t_i + h})_i$ ve $(X_{t_i})_i$ vektörleri Gauss vektörleridir. Ortalama vektörleri aynıdır ve elemanları $r(t_j - t_i)$ olan kovaryans matrisleri de aynıdır. Dolayısıyla dağılımları aynıdır (@def:lind-gaussian-vector).
+:::
+
+::: lean prop:gpr-stationary
 :::
 
 Madde 2 Gauss varsayımını gerektirir. $X_t$, $t \in \mathbb{Z}$, bağımsız olsun; çift sayı olan $t$'ler için dağılımı $\mathcal{N}(0, 1)$ olsun, tek sayı olan $t$'ler için ise $\pm 1$ değerlerinin her birini $\frac12$ olasılıkla alsın. Ortalama $0$'dır ve $r(h) = \mathbf{1}\{h = 0\}$'dır, ama $X_0$ ile $X_1$'in dağılımları farklıdır.
@@ -55,6 +64,9 @@ Biriciklik için: @eq:gpr-spectral eşitliğini sağlayan her $\mu$'nün toplam 
 
 ::: definition def:gpr-spectral-measure (Spektral ölçü)
 $X$, $\mathbb{R}$ üzerinde, kovaryansı $r$ sürekli olan zayıf durağan bir süreç olsun. Bu türden bir $X$ için @thm:gpr-spectral teoremindeki $\mu$ ölçüsüne **durağan sürecin spektral ölçüsü** (spectral measure of a stationary process) denir. $\mu$'nün bir $f$ yoğunluğu varsa $f$, $X$'in spektral yoğunluğudur.
+:::
+
+::: lean def:gpr-spectral-measure
 :::
 
 ::: example ex:gpr-spectral-pairs (Üç spektral ölçü)

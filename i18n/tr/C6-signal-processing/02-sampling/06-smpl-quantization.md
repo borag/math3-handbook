@@ -1,7 +1,7 @@
 ---
 title: "Örnekleri yuvarlamak"
 source: content/C6-signal-processing/02-sampling/06-smpl-quantization.md
-source_hash: "20819286"
+source_hash: "419790ea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir bilgisayar bir örneği sonlu sayıda bitle saklar. $16$ bitle $2^{16} = 65\
 
 ::: definition def:smpl-quantizer (Düzgün niceleyici)
 $\Delta > 0$ olsun. Adımı $\Delta$ olan **düzgün niceleyici** (uniform quantizer), $x$'i $\Delta$'nın en yakın katına gönderen $Q(x) = \Delta \lfloor \frac x\Delta + \frac12 \rfloor$ fonksiyonudur. $x$'in **niceleme hatası** (quantization error) $Q(x) - x$'tir. $B$ bitlik bir niceleyicinin $2^B$ değeri vardır, dolayısıyla uzunluğu $2^B \Delta$ olan bir aralığı kapsar.
+:::
+
+::: lean def:smpl-quantizer
 :::
 
 Taban fonksiyonunun tanımı gereğince $-\frac\Delta2 < Q(x) - x \le \frac\Delta2$'dir. İki katın tam ortasındaki bir değer yukarı gider. Girdinin, $2^B$ değerin aralığı içinde kaldığını her zaman varsayıyoruz. @fig:smpl-quantizer içindeki resim merdiveni ve hatayı gösterir.
@@ -32,6 +35,9 @@ olur; burada iki sayı da iki ondalığa yuvarlanmıştır.
 Genliği $A$ olan bir sinüsün karesel ortalaması $\frac{A^2}{2}$, burada $\frac{4^{B-1} \Delta^2}{2} = \frac{4^B \Delta^2}{8}$'dir. Hatanın karesel ortalaması $\frac1\Delta \int_{-\Delta/2}^{\Delta/2} e^2 \, de = \frac{\Delta^2}{12}$'dir. Oran $\frac{12}{8} \cdot 4^B$'dir. Son olarak $10 \log_{10} 4 = 6.0206$ ve $10 \log_{10} \frac32 = 1.7609$'dur.
 :::
 
+::: lean prop:smpl-quantization-snr
+:::
+
 @eq:smpl-snr içindeki oran sinyal-gürültü oranıdır. Fazladan bir bit adımı yarıya indirir ve $6.02$ dB ekler. $16$ bitle oran $98.09$ dB'dir. $8$ bitle $49.93$ dB'dir ve programımız $50.02$ dB ölçtü.
 
 ::: example ex:smpl-quiet-tone (Sessiz bir ton)
@@ -44,6 +50,9 @@ $\Delta = 1$ ve girdi $0.4 \sin(2\pi \nu t)$ olsun. Yuvarlanmış her değer $0$
 
 ::: definition def:smpl-dither (Titretme gürültüsü)
 $D$, $[-\frac\Delta2, \frac\Delta2)$ üzerinde düzgün dağılmış ve $X$ girdisinden bağımsız rastgele bir sayı olsun. Çıkarılan **titretme gürültüsü** (dither) kullanan niceleyicinin çıktısı $Y = Q(X + D) - D$'dir.
+:::
+
+::: lean def:smpl-dither
 :::
 
 Uygulamada $D$ bir rastgele sayı üretecinden gelir ve alıcı aynı üreteci aynı tohumla çalıştırır.

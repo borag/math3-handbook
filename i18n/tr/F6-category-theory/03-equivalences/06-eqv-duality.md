@@ -1,7 +1,7 @@
 ---
 title: Dualiteler
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "ed52b416"
+source_hash: "30adeb8d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Alt kümeler bit maskeleri olarak yazılırsa ters görüntü kısa bir döngüd
 1. $\{0, \dots, n - 1\}$ kümesinin her $S$ alt kümesi için, $0$'dan $2^n - 1$'e kadar bir maske olarak
 2. | $0$'dan $m - 1$'e kadar her $i$ için
 3. | | $f(i) \in S$ ise $i$'yi $f^{-1}(S)$ içine koyun
+:::
+
+::: lean alg:eqv-boolean
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=boolean

@@ -1,7 +1,7 @@
 ---
 title: Normal örneklem
 source: content/P2-statistics/02-sampling-laws/05-sdist-normal-sample.md
-source_hash: "4a51de84"
+source_hash: "ab290fa3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $\mathbf{X} = \mu\mathbf{1} + \sigma\mathbf{Z}$ yazın. Burada $\mathbf{Z} = \fr
 Bunu $\mathbf{Z}$'ye uygulayın. $\overline{X} = \mu + \sigma\overline{Z}$ ve $X_i - \overline{X} = \sigma(Z_i - \overline{Z})$ olduğundan
 $$ \overline{X} = \mu + \frac{\sigma}{n} \mathbf{1}^{\mathsf T}P\mathbf{Z} , \qquad \frac{(n - 1)S^2}{\sigma^2} = \sum_{i=1}^n (Z_i - \overline{Z})^2 = \lVert (I - P)\mathbf{Z} \rVert^2 . $$
 $r = 1$ ile @thm:sdist-projection-chi-squared gereğince $\lVert (I - P)\mathbf{Z} \rVert^2 \sim \chi^2(n - 1)$ olur; bu, madde 2'dir. Aynı teoreme göre $P\mathbf{Z}$ ve $(I - P)\mathbf{Z}$ bağımsızdır. $\overline{X}$ ortalaması $P\mathbf{Z}$'nin, $S^2$ ise $(I - P)\mathbf{Z}$'nin bir fonksiyonudur, bu yüzden bağımsızdırlar (@prop:jd-functions-independent). Bu, madde 3'tür. Madde 1, @thm:sdist-mvn-affine teoreminden çıkar, çünkü $\overline{X} = \frac1n \mathbf{1}^{\mathsf T}\mathbf{X}$ bir normal vektörün doğrusal fonksiyonudur ve ortalama ile varyans @prop:sdist-mean-of-mean önermesindeki gibidir.
+:::
+
+::: lean thm:sdist-normal-sample
 :::
 
 $n$ tane $X_i - \overline{X}$ sapması toplamda 0 verir, bu yüzden $n - 1$ boyutlu bir alt uzayda yer alırlar: $n - 1$ buradan gelir. @sec:sdist-orthogonal kısmındaki Helmert matrisi böyle bir taban verir ve @exr:sdist-normal-sample-helmert alıştırmasında ispat bu matrisle yeniden yapılır.

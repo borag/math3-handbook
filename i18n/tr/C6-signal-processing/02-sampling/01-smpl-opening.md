@@ -1,7 +1,7 @@
 ---
 title: "Yanlış ton"
 source: content/C6-signal-processing/02-sampling/01-smpl-opening.md
-source_hash: "e313214b"
+source_hash: "ff5e3b82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $F > 0$ ve $\nu$ bir gerçek sayı olsun. $r = \nu - F \lfloor \nu/F \rfloor$ ko
 2. $[0, \frac F2]$ içinde, $j$ tam sayı olmak üzere $|\nu - jF|$ biçiminde yalnız bir sayı vardır. Bu sayı $\nu_0$'dır.
 3. Her $n$ tam sayısı için $\sin(2\pi \nu \frac nF) = s \sin(2\pi \nu_0 \frac nF)$. $\nu_0$, $0$ ya da $\frac F2$ ise bu sayıların hepsi $0$'dır.
 4. $[0, \frac F2]$ içindeki iki farklı frekansın kosinüslerinin örnekleri farklıdır.
+:::
+
+::: lean prop:smpl-folding
 :::
 
 Madde 1, yukarıdaki hesaptır. Madde 2 için, $jF$ noktaları doğruyu böler ve her sayının bunların en yakınına uzaklığı en çok $\frac F2$'dir. @exr:smpl-folding ayrıntıları ister. $\nu = \frac F2$ için hem $j = 0$ hem de $j = 1$, $\frac F2$ değerini verir, ama değer yine de biriciktir.

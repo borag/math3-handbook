@@ -1,7 +1,7 @@
 ---
 title: Yazmaç makineleri
 source: content/F5-computability/01-register-machines/02-rgm-machines.md
-source_hash: "e1ac3925"
+source_hash: "d8ef4e91"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Yazmaç makinesinin akla gelebilecek en basit belleği vardır: her biri bir do�
 Sonsuz sayıda $R_0, R_1, R_2, \dots$ yazmacı olan makineye **yazmaç makinesi** (register machine) denir. Her yazmaç bir doğal sayı tutar ve her anda, sonlu sayıdakiler dışında bütün yazmaçlar $0$ tutar. Makine bir program çalıştırır ve programın bir sonraki komutunun numarasını tutar. Bu numaraya $\ell$ diyoruz.
 :::
 
+::: lean def:rgm-machine
+:::
+
 $R_r$ yazısını hem yazmaç için hem de içindeki sayı için kullanırız. Yazmaçların sınırı yoktur: bir yazmaç $3$'ü tutabildiği gibi $10^{100}$'ü de tutabilir ve bir program adını andığı kadar yazmaç kullanabilir. Bu, @sec:rgm-algorithms kısmında bir algoritmadan istenen, önceden belirlenmiş bir sınırın olmaması koşuludur. Bir program yalnızca sonlu sayıda yazmacın adını andığı için her çalışma sonlu sayıda yazmaç kullanır.
 
 ::: definition def:rgm-program (Program)
@@ -24,6 +27,9 @@ Bir komut aşağıdakilerden biridir. Burada $r$ ve $k$ doğal sayılardır:
 3. $\mathrm{halt}$: durur.
 
 $n \ge 0$ olmak üzere, komutların sonlu bir $I_1, I_2, \dots, I_n$ listesine **program** denir. $I_j$ komutunun $j$ numarası listedeki yeridir ve $I_j$'den sonraki komut $I_{j + 1}$'dir.
+:::
+
+::: lean def:rgm-program
 :::
 
 @fig:rgm-instructions üç komutu kutular olarak çiziyor. Bir artırma komutunun bir çıkışı, bir azaltma komutunun iki çıkışı vardır: “$R_r$ sıfır mı?” testi ikisi arasında seçim yapar. Bu anlamdaki bir programa, bağlamda başka çeşit programlar da varsa yazmaç programı da denir.
@@ -44,6 +50,9 @@ $P = I_1, \dots, I_n$ bir program olsun.
 3. $c$ konfigürasyonu durma konfigürasyonu değilse bir *adım*, $I_\ell$ komutunu @def:rgm-program tanımındaki gibi uygular ve bir sonraki $c'$ konfigürasyonunu verir. Bir durma konfigürasyonunun sonraki konfigürasyonu yoktur.
 4. $P$'nin $x_1, \dots, x_k$ girdisi üzerindeki *çalışması*, girdi $R_1, \dots, R_k$ içinde ve diğer her yazmaçta $0$ olacak şekilde $c_0 = (1; 0, x_1, \dots, x_k, 0, \dots, 0)$ konfigürasyonundan başlar ve yapabildiği sürece adım atarak $c_0, c_1, c_2, \dots$ konfigürasyonlarından geçer. $c_t$ durma konfigürasyonuysa çalışma $t$ adım sonra *durur*. Aksi hâlde çalışma sonsuzdur.
 5. Bir çalışmanın $c_0, c_1, \dots$ konfigürasyon listesine **hesaplama izi** (trace of a computation) denir. Çalışma durduğunda sonlu, durmadığında sonsuzdur.
+:::
+
+::: lean def:rgm-configuration
 :::
 
 Bir çalışma program ve girdi tarafından belirlenir: durma konfigürasyonu olmayan her konfigürasyonun tek bir sonraki konfigürasyonu vardır. Bu, @sec:rgm-algorithms kısmındaki, her adımın komutlar ve mevcut veri tarafından belirlenmesi koşuludur. Bir komut numarası olmayan bir numaraya atlamaya izin verilir ve bu, $\mathrm{halt}$ gibi çalışmayı durdurur. Özellikle $n = 0$ olan boş program, her girdide hemen durur.
@@ -92,6 +101,9 @@ Her $x, y$ girdisinde, @eq:rgm-add ile verilen Add programı $3x + 3y + 2$ adım
 
 ::: proof
 İlk döngünün adımlarını tümevarımla sayarız. Konfigürasyon $b > 0$ olmak üzere $(1; a, b, y, 0)$ ise üç adım $(1; a + 1, b - 1, y, 0)$ konfigürasyonuna götürür: 1 numaralı komut çıkarır, 2 numaralı komut ekler ve 3 numaralı komut geri atlar. $(1; 0, x, y, 0)$ konfigürasyonundan $3x$ adım sonra konfigürasyon $(1; x, 0, y, 0)$ olur ve bir adım daha $(4; x, 0, y, 0)$ konfigürasyonuna atlar. Aynı şekilde, oradan $3y$ adım $(4; x + y, 0, 0, 0)$ konfigürasyonuna götürür ve bir adım daha durma konfigürasyonu olan $(7; x + y, 0, 0, 0)$ konfigürasyonuna atlar. Çalışma $3x + 1 + 3y + 1$ adım sürer.
+:::
+
+::: lean prop:rgm-add
 :::
 
 $3, 2$ girdisinde çalışma, @fig:rgm-opening ile gösterildiği gibi $3 \cdot 3 + 3 \cdot 2 + 2 = 17$ adım sürer. Paketin `ExampleWriteTrace` testi aynı izi satır satır yazdırır ve kontrol eder.

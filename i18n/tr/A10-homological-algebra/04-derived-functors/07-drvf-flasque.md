@@ -1,7 +1,7 @@
 ---
 title: "Gevşek demetler ve yapıştırma"
 source: content/A10-homological-algebra/04-derived-functors/07-drvf-flasque.md
-source_hash: "fa12008b"
+source_hash: "188d8d55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$, $X$ üzer
 Bir kaldırmayı iki adımda genişletmek. Solda: $V$ üzerindeki $g$ kaldırması ile $W$ üzerindeki $g'$ yerel kaldırması, $V \cap W$ üzerinde $\mathcal{F}$'nin bir kesiti kadar farklıdır. Ortada: bu kesit $W$ üzerinde $e$'ye genişler. Sağda: $g$ ile $g' + e$, $V \cap W$ üzerinde uyuşur ve yapışır.
 :::
 
-::: theorem thm:drvf-flasque (Gevşek demetler asikliktir)
+::: theorem thm:drvf-flasque (Gevşek demetler asikliktir) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 1. $\mathcal{F}$ gevşek ise her $i > 0$ için $H^i(X, \mathcal{F}) = 0$'dır.
 2. $\mathcal{F} \to \mathcal{G}$, $\mathcal{G}^n$ gevşek demetleriyle bir çözülüm olsun. O zaman her $U$ açık kümesi ve her $i$ için $H^i(U, \mathcal{F}) \cong H^i(\mathcal{G}(U))$'dur. $U \subseteq V$ açık kümeleri için $\mathcal{G}$'nin kesitlerinin kısıtlaması, $H^i(V, \mathcal{F})$'den $H^i(U, \mathcal{F})$'ye giden $\alpha \mapsto \alpha|_U$ dönüşümünü indükler.
 :::
@@ -73,7 +73,7 @@ ve $i \geq 2$ için $H^i(X, A) = 0$'dır. Demek ki $H^0(X, A) \cong A$ ve $H^1(X
 
 $i\colon Z \to X$, kapalı bir alt kümenin içermesi olsun. $Z$ üzerindeki bir $\mathcal{G}$ demetinin $i_\ast\mathcal{G}$ direkt görüntüsünün $x \in Z$'deki sapı $\mathcal{G}_x$'tir. $x \notin Z$'de sap $0$'dır, çünkü $X \setminus Z$ açık kümesi $Z$ ile kesişmez. Demek ki $i_\ast$ iki yandan tamdır.
 
-::: proposition prop:drvf-closed (Kapalı bir alt kümenin kohomolojisi)
+::: proposition prop:drvf-closed (Kapalı bir alt kümenin kohomolojisi) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $i\colon Z \to X$, kapalı bir alt kümenin içermesi olsun. $Z$ üzerindeki $\mathcal{G}$ demetleri için $H^n(X, i_\ast\mathcal{G}) \cong H^n(Z, \mathcal{G})$ doğal izomorfizmaları vardır. $X$ üzerindeki bir $\mathcal{F}$ demeti için $H^n(X, \mathcal{F}) \to H^n(X, i_\ast(\mathcal{F}|_Z)) \cong H^n(Z, \mathcal{F})$ bileşkesi $\alpha \mapsto \alpha|_Z$ dönüşümüdür.
 :::
 
@@ -81,7 +81,7 @@ $i\colon Z \to X$, kapalı bir alt kümenin içermesi olsun. $Z$ üzerindeki $\m
 $\mathcal{G}$ gevşek ise $i_\ast\mathcal{G}$ de öyledir, çünkü $i_\ast\mathcal{G}(U) = \mathcal{G}(U \cap Z)$'dir. Demek ki $i_\ast$ iki yandan tamdır ve injektif demetleri asiklik demetlere gönderir; ayrıca $\Gamma(X, i_\ast\mathcal{G}) = \Gamma(Z, \mathcal{G})$'dir. Şimdi @prop:drvf-exact-composite izomorfizmaları verir ve bunlar $\delta$ ile değişmelidir. $\mathcal{F} \mapsto i_\ast(\mathcal{F}|_Z)$ iki yandan tam olduğundan bileşke $\mathcal{F}$'de doğaldır ve $\delta$ ile değişmelidir. $0$ derecesinde kesitlerin kısıtlamasıdır. @prop:drvf-pullback gereğince bu, $\alpha \mapsto \alpha|_Z$'dir.
 :::
 
-::: proposition prop:drvf-mayer-vietoris-closed (İki kapalı küme için Mayer-Vietoris)
+::: proposition prop:drvf-mayer-vietoris-closed (İki kapalı küme için Mayer-Vietoris) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $Z_1$ ve $Z_2$ kapalı olmak üzere $X = Z_1 \cup Z_2$ olsun. $X$ üzerindeki her $\mathcal{F}$ değişmeli grup demeti için bir uzun tam dizi
 $$ \cdots \to H^i(X, \mathcal{F}) \to H^i(Z_1, \mathcal{F}) \oplus H^i(Z_2, \mathcal{F}) \to H^i(Z_1 \cap Z_2, \mathcal{F}) \xrightarrow{\ \delta\ } H^{i+1}(X, \mathcal{F}) \to \cdots $$ {#eq:drvf-mayer-vietoris-closed}
 vardır; dönüşümlerin formülleri @thm:drvf-mayer-vietoris teoremindekilerle aynıdır.
@@ -100,7 +100,7 @@ $$ C^n(X, \mathcal{F}) = \prod_{x_0 > x_1 > \cdots > x_n} \mathcal{F}_{x_n} , $$
 $$ (dc)(x_0 > \cdots > x_{n+1}) = \sum_{j=0}^{n} (-1)^j c(\cdots > \widehat{x_j} > \cdots) + (-1)^{n+1} c(x_0 > \cdots > x_n)|_{x_{n+1}} , $$
 burada şapka bir noktayı kaldırır.
 
-::: proposition prop:drvf-finite-space (Sonlu bir uzayın kohomolojisi)
+::: proposition prop:drvf-finite-space (Sonlu bir uzayın kohomolojisi) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $X$ yukarıdaki gibi sonlu bir uzay olsun. O zaman her $\mathcal{F}$ değişmeli grup demeti ve her $n$ için $H^n(X, \mathcal{F}) \cong H^n(C(X, \mathcal{F}))$'dir.
 :::
 

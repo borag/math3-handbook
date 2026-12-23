@@ -1,7 +1,7 @@
 ---
 title: Düz modüller
 source: content/A6-modules/07-injective-flat/04-injf-flat.md
-source_hash: "c4e39939"
+source_hash: "a4e98378"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $R$ bir halka olsun.
 
 $R$ bir tamlık bölgesi, $N$ bir $R$-modül olsun ve $r \neq 0$, $n \neq 0$ için $rn = 0$ olsun. $r$ ile çarpma $R$ üzerinde birebirdir. $N$ ile tensörlenince $N$ üzerinde $r$ ile çarpma olur ve bu dönüşüm $n$'yi sıfırlar. Yani bir bölge üzerinde düz bir modülün burulma elemanı yoktur. Bu, $\mathbb{Z}/2$'yi açıklar. $\mathbb{Q}$'nun düz olduğunu göstermek için sonlu üreteçli alt modüllere indirgeriz.
 
-::: lemma lem:injf-finite (Sonlu üreteçli parçalardan düzlük)
+::: lemma lem:injf-finite (Sonlu üreteçli parçalardan düzlük) {lean="none: the proof needs that each element of a tensor product comes from a finitely generated submodule, a flatness lemma that Mathlib does not have in this form"}
 $N$ bir sol $R$-modül olsun ve $N$'nin her sonlu üreteçli alt modülü, $N$'nin düz bir alt modülü içinde yer alsın. O zaman $N$ düzdür.
 :::
 

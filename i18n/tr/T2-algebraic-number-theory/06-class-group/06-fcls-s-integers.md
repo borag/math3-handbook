@@ -1,7 +1,7 @@
 ---
 title: "İdealleri esas yapmak"
 source: content/T2-algebraic-number-theory/06-class-group/06-fcls-s-integers.md
-source_hash: "73845d10"
+source_hash: "1c10b444"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sınıf grubu sonludur, dolayısıyla esas olmayan bütün ideallerden sonlu say
 
 ::: definition def:fcls-s-integers (S-tam sayılar)
 $S$, $K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsun. $\alpha = 0$ ise ya da sıfırdan farklı her $\mathfrak{p} \notin S$ asalı için $v_{\mathfrak{p}}(\alpha) \geq 0$ ise bir $\alpha \in K$ elemanına **S-tam sayı** (S-integer) denir. $K$'nin bütün S-tam sayılarının kümesi $\mathcal{O}_{K,S}$ diye yazılır.
+:::
+
+::: lean def:fcls-s-integers
 :::
 
 $\mathcal{O}_{K,S}$ kümesi bir halkadır, çünkü $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ ve $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$'dır. $\mathcal{O}_K$'yi içerir. $S$ kümesi boş olabilir ve o zaman $\mathcal{O}_{K,S} = \mathcal{O}_K$ olur (@prop:idfn-divides). $K = \mathbb{Q}$ ve $S = \{(2), (5)\}$ için S-tam sayılar $a/10^m$ kesirleri, yani sonlu ondalık sayılardır. Bir sonraki önerme bu örneğin tipik olduğunu söyler.

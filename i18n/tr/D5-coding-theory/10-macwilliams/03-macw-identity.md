@@ -1,7 +1,7 @@
 ---
 title: "MacWilliams özdeşliği"
 source: content/D5-coding-theory/10-macwilliams/03-macw-identity.md
-source_hash: "cc349908"
+source_hash: "e2745ef8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ S = \sum_{u \in C} \sum_{v \in \mathbb{F}_q^n} \chi(u \cdot v) \, f(v) $$ {#e
 Şimdi $u$'yu sabit tutun ve $v$ üzerinden toplayın. $g(0) = x$ ve $b \ne 0$ için $g(b) = y$ olsun. O zaman $f(v) = \prod_j g(v_j)$ ve $\chi(u \cdot v) = \prod_j \chi(u_j v_j)$'dir, dolayısıyla
 $$ \sum_{v \in \mathbb{F}_q^n} \chi(u \cdot v) f(v) = \prod_{j=1}^{n} \Bigl( \sum_{b \in \mathbb{F}_q} \chi(u_j b) \, g(b) \Bigr) = \bigl( x + (q - 1)y \bigr)^{n - \operatorname{wt}(u)} (x - y)^{\operatorname{wt}(u)} . $$ {#eq:macw-word-transform}
 Burada $u_j = 0$ ise çarpan $x + (q - 1)y$'dir. $u_j \ne 0$ ise $b$ ile birlikte $u_j b$ de $\mathbb{F}_q$'yu tarar. @prop:macw-character-sum gereğince $b \ne 0$ olan $\chi(u_j b)$ değerlerinin toplamı $-1$'dir ve çarpan $x - y$'dir. $u \in C$ üzerinden toplam $W_C(x + (q - 1)y, x - y)$'dir.
+:::
+
+::: lean thm:macw-identity
 :::
 
 $C = \{0\}$ için formül, uzayın tamamının ağırlık sayacı olan $(x + (q - 1)y)^n$'yi verir. İki kez uygulanan değişken değişimi $(qx, qy)$ verir ve $W_C(qx, qy) = q^n W_C(x, y)$'dir. Bu, $(C^{\perp})^{\perp} = C$ ve $|C| \, |C^{\perp}| = q^n$ ile uyuşur.
@@ -53,6 +56,9 @@ Ağırlık dağılımlarının sıfırdan farklı sayıları şöyledir.
 2. @prop:hgol-ternary-self-dual ve @thm:hgol-ternary-perfect gereğince kod öz-dualdir ve her ağırlığı $0, 6, 9, 12$ sayılarından biridir. $3^6 = 729$ kelimesi vardır ve ağırlığı 1 ya da 2 olan kelimesi yoktur. $(1 + 2y)^{12-i} (1 - y)^i$'de $y$ ve $y^2$'nin katsayıları $i = 0, 6, 9, 12$ için $24, 6, -3, -12$ ve $264, 3, -6, 66$'dır. Demek ki
 $$ \begin{aligned} A_6 + A_9 + A_{12} &= 728 , \\ 24 + 6A_6 - 3A_9 - 12A_{12} &= 0 , \\ 264 + 3A_6 - 6A_9 + 66A_{12} &= 0 . \end{aligned} $$ {#eq:macw-g12}
 Bu sistemin determinantı $-729$'dur, dolayısıyla tek bir çözümü vardır ve yukarıdaki sayılar onu çözer.
+:::
+
+::: lean prop:macw-golay-weights
 :::
 
 @exr:macw-golay-punctured, $\mathcal{G}_{23}$ ve $\mathcal{G}_{11}$'in ağırlıklarını aynı yolla bulur.

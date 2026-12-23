@@ -1,7 +1,7 @@
 ---
 title: "Tor"
 source: content/A10-homological-algebra/05-ext-tor/02-exto-tor.md
-source_hash: "0c175bff"
+source_hash: "f5f0bb5f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ \cdots \to \operatorname{Tor}_1^R(M, N) \to \operatorname{Tor}_1^R(M'', N) \x
 
 $M$'nin çözülümünü de alabilirdik. Sıradaki teorem sonucun aynı olduğunu ve düz modüllerin yettiğini söyler. $N$'nin bir *düz çözülümü*, $n < 0$ için $Q_n = 0$ olan, düz modüllerden oluşan bir $Q$ kompleksi ve bir $Q \to N$ kuazi izomorfizmasıdır. Her bir değişkende türetilebilen ve ikisinde de aynı sonucu veren iki değişkenli bir funktör, bir **dengeli çift değişkenli funktör**dür (balanced bifunctor).
 
-::: theorem thm:exto-tor-balance (Tor'un dengesi)
+::: theorem thm:exto-tor-balance (Tor'un dengesi) {lean="none: Mathlib has Tor by a projective resolution of either variable, but not the balance of the two ways in this form"}
 $P \to M$, $M$ sağ modülünün bir düz çözülümü, $Q \to N$ de $N$ sol modülünün bir düz çözülümü olsun. O zaman
 $$ P \otimes_R N \leftarrow P \otimes_R Q \to M \otimes_R Q $$ {#eq:exto-tor-balance}
 morfizmaları kuazi izomorfizmalardır. Demek ki bütün $i$ için $\operatorname{Tor}_i^R(M, N) \cong H_i(P \otimes_R N) \cong H_i(M \otimes_R Q)$'dur. Sabit tutulan bir $P$ için birinci izomorfizma $N$'de doğaldır, sabit tutulan bir $Q$ için ise bileşke $M$'de doğaldır. Bir homomorfizmanın çözülümlere bir kaldırması da değişmeli bir kare verir.
@@ -76,7 +76,7 @@ A6'da, değişmeli bir halka üzerinde karakter modülleriyle yapılan test vard
 
 ## Tam sayılar üzerinde ve Z/4 üzerinde Tor
 
-::: proposition prop:exto-tor-z (Değişmeli grupların Tor'u)
+::: proposition prop:exto-tor-z (Değişmeli grupların Tor'u) {lean="none: the proof is long and is left to a later pass"}
 $A$ ve $B$ değişmeli gruplar olsun.
 
 1. $i \geq 2$ için $\operatorname{Tor}_i^{\mathbb{Z}}(A, B) = 0$'dır.

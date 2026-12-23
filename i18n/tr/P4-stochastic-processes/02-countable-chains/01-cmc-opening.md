@@ -1,7 +1,7 @@
 ---
 title: "Los Angeles'ta kış yağmuru"
 source: content/P4-stochastic-processes/02-countable-chains/01-cmc-opening.md
-source_hash: "7141a20d"
+source_hash: "ed2f7006"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ func Simulate(rng *rand.Rand, step Step, x0, n int) []int {
     return x
 }
 ```
+:::
+
+::: lean alg:cmc-simulate
 :::
 
 @fig:cmc-reflected-walk içindeki resim $p$'nin üç değeri için yollar gösterir. $p = 0.6$ ile sürüklenme yukarıdır ve yol $0$'dan temelli ayrılır. $p = 0.4$ ile sürüklenme aşağıdır ve yol $0$'ın yakınında kalır. $p = \frac12$ ile yol $0$'a geri döner, ama ziyaretler seyrekleşir. Sonlu bir kümede her indirgenemez zincir, her durumu zamanın pozitif bir oranında ziyaret eder. $\mathbb{N}$ üzerinde üç hâl ortaya çıkar ve bölüm, başka hâl olmadığını ispatlar. $p = 0.4$ için durağan dağılım $\pi(k) = \frac13 (\frac23)^k$'dir ve $10^6$ adımlık simüle edilmiş bir yolun zaman ortalaması $1.980$'dir; bu, bu dağılımın ortalaması olan $2$'ye yakındır.

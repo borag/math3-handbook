@@ -1,7 +1,7 @@
 ---
 title: Uzunluk
 source: content/A6-modules/09-length-krull-schmidt/04-flen-length.md
-source_hash: "b276ee3a"
+source_hash: "0efcfd78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Madde 3, $\mathbb{Z}$ için bozulur: 2 ile çarpma birebirdir ama örten değild
 
 ## Esas ideal bölgesi üzerinde devirli modüller
 
-::: proposition prop:flen-zn-length ($R/(a)$'nın uzunluğu)
+::: proposition prop:flen-zn-length ($R/(a)$'nın uzunluğu) {lean="none: the proof needs a composition series built from a prime factorization, a long argument that is not in Lean yet"}
 $R$ bir esas ideal bölgesi olsun ve $a = p_1 p_2 \cdots p_t$ olsun; burada $p_i$'ler asaldır ve hepsi farklı olmak zorunda değildir.
 
 1. $R/(a)$'nın uzunluğu $t$'dir ve bileşim çarpanları $R/(p_i)$'dir; her biri $a$ içinde kaç kez geçiyorsa o kadar kez yer alır.
@@ -61,7 +61,7 @@ $n = 1, \dots, 30$ için $\ell(\mathbb{Z}/n) = \Omega(n)$ uzunluğu, sütunlar o
 
 Madde 3 gereğince mertebesi $n$ olan bütün değişmeli gruplar aynı uzunluğa ve aynı bileşim çarpanlarına sahiptir. Bu yüzden uzunluk, $\mathbb{Z}/4$'ü $\mathbb{Z}/2 \oplus \mathbb{Z}/2$'den ayırt etmez.
 
-::: algorithm alg:flen-length (Bir çarpanlamadan uzunluk)
+::: algorithm alg:flen-length (Bir çarpanlamadan uzunluk) {lean="none: the proof that the method is correct rests on the length of a quotient of a principal ideal domain, which is not in Lean yet"}
 Girdi: sonlu bir değişmeli $G = \bigoplus \mathbb{Z}/d_i$ grubunun değişmez çarpanları $d_1, \dots, d_s \geq 1$. Çıktı: $\ell(G)$ ve bileşim çarpanları.
 
 1. $\ell \gets 0$ olsun ve her asal $p$ için $c(p) \gets 0$ olsun

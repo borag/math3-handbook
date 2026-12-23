@@ -1,7 +1,7 @@
 ---
 title: "Kutuplar, sıfırlar ve biçimler"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "3d5fd0c9"
+source_hash: "b8a8b025"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $0 < \omega_0 < \pi$ ve $0 < r < 1$ olsun. $\omega_0$'da, yarıçapı $r$ olan *
 $$ H(z) = \frac{1 - 2\cos\omega_0\, z^{-1} + z^{-2}}{1 - 2r\cos\omega_0\, z^{-1} + r^2 z^{-2}} . $$ {#eq:ztrf-notch}
 :::
 
+::: lean def:ztrf-notch
+:::
+
 İlk katsayısı $1$'dir, dolayısıyla $\omega_0$'dan uzaktaki kazanç yalnızca $1$'e yakındır.
 
 ::: example ex:ztrf-notch (50 Hz'deki çentik)
@@ -60,6 +63,9 @@ Saniyede 8000 örnek için 50 Hz'deki çentik. (a) $r = 0.99$ (düz çizgi) ve $
 Bir **tüm geçiren filtre** (all-pass filter), bütün $\omega$'lar için $|\hat h(\omega)| = 1$ olan kararlı bir filtredir.
 :::
 
+::: lean def:ztrf-all-pass
+:::
+
 $z^{-1}$ gecikmesi bunlardan biridir. Başkaları bir $p$ kutbunu, $p$'nin birim çemberdeki ayna görüntüsü olan $1/\bar p$'deki bir sıfırla eşler.
 
 ::: proposition prop:ztrf-all-pass (Tüm geçiren filtreler)
@@ -70,6 +76,9 @@ olan özyineleme nedensel bir tüm geçiren filtredir. Kutbu $p$'dir ve $p \ne 0
 (b) $|z| > 1$ için $|H_p(z)| < 1$, $z \ne 0, p$ olmak üzere $|z| < 1$ için $|H_p(z)| > 1$'dir.
 
 (c) $H_p$'nin grup gecikmesi $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$'dır.
+:::
+
+::: lean prop:ztrf-all-pass
 :::
 
 İspat @exr:ztrf-all-pass alıştırmasıdır. Çember üzerinde $\bar z = z^{-1}$'dir, dolayısıyla $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$'dir. @eq:ltis-inversion gereğince bir tüm geçiren filtre $\ell^2$'deki her sinyalin enerjisini korur. $p = 0.5$ için gecikme $0$ frekansında $3$ örnek, $\pi$'de $\frac13$ örnektir, dolayısıyla yavaş dalgalar hızlılardan daha geç gelir.

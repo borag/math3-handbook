@@ -1,7 +1,7 @@
 ---
 title: "Dallanma süreçleri olarak salgınlar"
 source: content/P4-stochastic-processes/08-branching-processes/07-brp-epidemics.md
-source_hash: "7f005a3e"
+source_hash: "38c15667"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tek bir enfekte kişi bir kasabaya gelir. Ya hastalık kısa sürede kaybolur ya
 
 ::: definition def:brp-reed-frost (Reed-Frost modeli)
 $n \ge 1$ ve $0 \le p \le 1$ olsun. **Reed-Frost modeli**nde (Reed-Frost model) 0 kuşağı tek bir bulaştırıcı kişiden oluşur ve öteki $n$ kişi duyarlıdır. Her bulaştırıcı kişi her duyarlı kişiye, öteki bütün çiftlerden bağımsız olarak, $p$ olasılıkla bulaştırır. Yeni enfekte olan kişiler sonraki kuşağın bulaştırıcı kişileridir, eski kuşağınkiler ise bağışıktır. Bir kuşakta bulaştırıcı kişi yoksa salgın biter. Salgının $T$ son büyüklüğü, birincisiyle birlikte, toplam enfekte olan kişilerin sayısıdır.
+:::
+
+::: lean def:brp-reed-frost
 :::
 
 $i$ bulaştırıcı kişi varsa duyarlı bir kişi $(1 - p)^i$ olasılıkla kurtulur. Program bunu kullanır.
@@ -36,8 +39,14 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 ```
 :::
 
+::: lean alg:brp-reed-frost
+:::
+
 ::: definition def:brp-reproduction (Temel üreme sayısı)
 $R_0$ **temel üreme sayısı** (basic reproduction number), öteki herkes duyarlıyken tek bir bulaştırıcı kişinin bulaştırdığı ortalama kişi sayısıdır. Reed-Frost modelinde $R_0 = np$'dir.
+:::
+
+::: lean def:brp-reproduction
 :::
 
 @fig:brp-epidemic, $n = 1000$ ile simüle edilmiş 10 000 salgının son büyüklüklerini gösterir. $R_0 = 0.8$ için yaklaşık yüzde 97'sinde en çok 25 vaka vardır ve en büyüğünde 167 vaka vardır. $R_0 = 2$ için bir salgın ya 25 vakanın altında kalır ya da yaklaşık 800 kişiye bulaşır. Arada hiçbir şey yoktur.

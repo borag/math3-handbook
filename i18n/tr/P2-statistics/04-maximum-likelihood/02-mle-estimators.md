@@ -1,7 +1,7 @@
 ---
 title: En çok olabilirlik kestiricileri
 source: content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md
-source_hash: "e1a68c00"
+source_hash: "5caebe9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ yani $\hat\eta$ altında $T$'nin ortalaması $T$'nin örneklem ortalamasına eş
 
 ::: proof
 Bir sabit farkıyla $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$ olur. @prop:pest-expfam-moments ile $A''(\eta) = \operatorname{Var}_\eta T \ge 0$, dolayısıyla $\ell_n'' = -nA'' \le 0$ ve $\ell_n$ içbükeydir. Açık bir aralıkta türevlenebilir içbükey bir fonksiyon, maksimum değerini $\hat\eta$'da ancak ve ancak türevi orada 0 ise alır ve $\ell_n'(\eta) = \sum_i T(x_i) - nA'(\eta)$. Yine @prop:pest-expfam-moments ile $A'(\eta) = E_\eta T$.
+:::
+
+::: lean prop:mle-expfam
 :::
 
 $E_{\hat\eta} T = \bar T$ denklemi, $T$ istatistiği için [[method-of-moments|momentler yöntemi]]nin denklemidir. Yani bir üstel ailede MLE ile $T$'ye dayanan moment kestiricisi aynıdır. Poisson dağılımı için $T(x) = x$ ve denklem $\lambda = \bar x$ olur. Denklemin çözümü olmayabilir; bunu sıradaki Dikkat kutusu gösterir.

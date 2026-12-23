@@ -1,7 +1,7 @@
 ---
 title: İçeriği sıfır olan kümeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "bea5aad0"
+source_hash: "fbf48bd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ $D$ Jordan ölçülebilir olsun ve $f$, $D$ üzerinde sınırlı olsun ve $D$'ni
 
 ::: proof
 $\mathbf{a}$, $Q$'nun bir noktası olsun. $\mathbf{a}$, $D$'nin bir iç noktasıysa $\mathbf{a}$ çevresindeki bir yuvarda $f_D = f$ olur, dolayısıyla $f_D$ fonksiyonu $\mathbf{a}$'da süreklidir. $\mathbf{a}$, $D$'nin kapanışında değilse $\mathbf{a}$ çevresindeki bir yuvarda $f_D = 0$ olur, bu yüzden $f_D$ orada yine süreklidir. $Q$'nun diğer noktaları içeriği sıfır olan $\partial D$ içindedir. Şimdi @thm:mult-integrable-content-zero teoremini uygulayın.
+:::
+
+::: lean prop:mult-continuous-region
 :::
 
 ::: proposition prop:volume-additive (Bölgeler üzerinde toplamsallık)

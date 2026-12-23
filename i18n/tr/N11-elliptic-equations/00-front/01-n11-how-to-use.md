@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/N11-elliptic-equations/00-front/01-n11-how-to-use.md
-source_hash: "99e94059"
+source_hash: "d466e609"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Kitabı bitirdiğinizde şunları yapabilirsiniz:
 
 ## Bu kitap kimler için
 
-Kitap, N9 Kısmi Diferansiyel Denklemler'i bitirmiş, lisansüstü programın birinci yılındaki öğrenciler içindir. Kendi kendine öğrenen yetişkinler için de yazılmıştır. N17 Varyasyonlar Hesabı, N19 Mikrolokal Analiz, N22 Evrim Denklemleri, C10 Sayısal KDD, C18 Sürekli Ortamlar Mekaniği ve Alanlar ve G15 Karmaşık Geometri bu kitaptan başlar.
+Kitap, N9 Kısmi Diferansiyel Denklemler'i bitirmiş, lisansüstü programın birinci yılındaki öğrenciler içindir. Kendi kendine öğrenen yetişkinler için de yazılmıştır. N17 Varyasyonlar Hesabı, N19 Mikrolokal Analiz, N20 Geometrik Ölçü Teorisi, N22 Evrim Denklemleri, C10 Sayısal KDD, C18 Sürekli Ortamlar Mekaniği ve Alanlar ve G15 Karmaşık Geometri bu kitaptan başlar.
 
 Manifoldlara, varyasyonlar hesabına ya da tekil integrallere ihtiyacınız yok. Önceki kitapların şu parçalarına ihtiyacınız var.
 

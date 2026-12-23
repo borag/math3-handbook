@@ -1,13 +1,16 @@
 ---
 title: "Sıfır kümesi"
 source: content/P4-stochastic-processes/11-brownian-paths/07-bpth-zeros.md
-source_hash: "728ead16"
+source_hash: "c16b50fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ::: definition def:bpth-zero-set (Sıfır kümesi)
 $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$ rastgele kümesine **Brown hareketinin sıfır kümesi** (zero set of Brownian motion) denir.
+:::
+
+::: lean def:bpth-zero-set
 :::
 
 @cor:bpth-zeros-near-zero gereğince hemen hemen kesin olarak $0 \in \mathcal{Z}$ noktası başka sıfırların limitidir. Dolayısıyla sıfırlar artan sırada listelenemez.
@@ -22,6 +25,9 @@ Yol süreklidir, dolayısıyla $\mathcal{Z}$ kapalıdır. @thm:bpth-lil gereğin
 Ölçü için $B^n_t = B_{\lfloor nt \rfloor / n}$ olsun. $(t, \omega) \mapsto B^n_t(\omega)$ dönüşümü her $[\frac kn, \frac{k+1}{n})$ aralığında $t$'ye göre sabittir, dolayısıyla $[0, \infty) \times \Omega$ üzerinde ölçülebilirdir. Her yol süreklidir, dolayısıyla bütün $t$ ve $\omega$ için $B^n_t(\omega) \to B_t(\omega)$'dır ve $(t, \omega) \mapsto B_t(\omega)$ ölçülebilirdir. Demek ki $\{(t, \omega) : B_t(\omega) = 0\}$ kümesi ölçülebilirdir. Tonelli teoremi (@thm:fub-tonelli) gereğince $\lambda(\mathcal{Z})$ Lebesgue ölçüsü bir rastgele değişkendir ve
 $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 0 , $$
 çünkü $t > 0$ için $B_t \sim N(0, t)$'nin atomu yoktur. En az $0$ olan ve ortalaması $0$ olan bir değişken hemen hemen kesin olarak $0$'dır.
+:::
+
+::: lean prop:bpth-zero-set
 :::
 
 Dolayısıyla $\mathcal{Z}$ bir anlamda büyük, başka bir anlamda küçüktür. Hemen hemen kesin olarak uzunluğu pozitif olan hiçbir aralık içermez ve sabit tutulan her bir $t > 0$ anı hemen hemen kesin olarak onun dışındadır. Bölüm 12, güçlü Markov özelliğiyle, hemen hemen kesin olarak hiçbir sıfırın yalıtılmış olmadığını ispatlar. Bu, @cor:bpth-zeros-near-zero sonucundan çıkmaz, çünkü o sonuç sabit $0$ anı hakkındadır, oysa öteki sıfırlar rastgele anlardır.
@@ -47,6 +53,9 @@ func SignChanges(b []float64) []int {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-zeros
 :::
 
 ::: example ex:bpth-sign-changes (Kaç aralıkta işaret değişir?)

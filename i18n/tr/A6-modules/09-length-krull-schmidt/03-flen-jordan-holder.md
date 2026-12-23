@@ -1,7 +1,7 @@
 ---
 title: Modüllerin bileşim serileri
 source: content/A6-modules/09-length-krull-schmidt/03-flen-jordan-holder.md
-source_hash: "8bc1d29a"
+source_hash: "2a9959d0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $\mathbb{Z}/60$ için iki bileşim serisi ve her alt grubun mertebesi. Her adım
 
 A3, sonlu gruplar için Jordan-Hölder teoremini Zassenhaus lemmasından (@lem:jh-zassenhaus) ispatladı. Modüller için aynı ispat, alt grupların çarpımları yerine alt modüllerin toplamlarıyla çalışır. Modüller sonsuz olabileceği için ispatı eksiksiz veriyoruz.
 
-::: lemma lem:flen-zassenhaus (Modüller için Zassenhaus lemması)
+::: lemma lem:flen-zassenhaus (Modüller için Zassenhaus lemması) {lean="none: Mathlib has no Zassenhaus butterfly lemma for modules"}
 $A' \subseteq A$ ve $B' \subseteq B$, $M$'nin alt modülleri olsun. O zaman
 $$ \frac{A' + (A \cap B)}{A' + (A \cap B')} \cong \frac{A \cap B}{(A' \cap B) + (A \cap B')} \cong \frac{B' + (A \cap B)}{B' + (A' \cap B)} . $$
 :::

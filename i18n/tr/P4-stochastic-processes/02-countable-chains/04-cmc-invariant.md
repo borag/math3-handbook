@@ -1,7 +1,7 @@
 ---
 title: "Değişmez ölçüler"
 source: content/P4-stochastic-processes/02-countable-chains/04-cmc-invariant.md
-source_hash: "eb41eb68"
+source_hash: "d8b34b88"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sonlu bir kümede indirgenemez bir zincirin tek bir durağan dağılımı vardı
 $P$, sayılabilir bir $S$ kümesi üzerinde bir geçiş matrisi olsun. Matrisi $P$ olan bir **zincirin değişmez ölçüsü** (invariant measure of a chain), özdeş olarak $0$ olmayan ve şu koşulu sağlayan bir $\lambda : S \to [0, \infty)$ fonksiyonudur:
 $$ \sum_{x \in S} \lambda(x) \, P(x, y) = \lambda(y) \quad \text{her bir durum için: } y \in S . $$ {#eq:cmc-invariant}
 Satır biçiminde bu, $\lambda P = \lambda$'dır.
+:::
+
+::: lean def:cmc-invariant-measure
 :::
 
 @eq:cmc-invariant içindeki toplamın terimleri $[0, \infty)$'dadır, dolayısıyla her $\lambda$ için $[0, \infty]$'da bir değeri vardır ve koşul bu değerin $\lambda(y)$ olmasını ister. $\sum_x \lambda(x) = 1$ olan bir değişmez ölçü bir durağan dağılımdır (@def:stationary-distribution). $\sum_x \lambda(x)$ sonluysa $\lambda / \sum_x \lambda(x)$ bir durağan dağılımdır. Toplam sonsuzsa $\lambda$'nın hiçbir katı bir dağılım değildir. $n$ üzerinden tümevarım her $n$ için $\lambda P^n = \lambda$ verir.
@@ -86,6 +89,9 @@ $p \ne \frac12$ ile $0 < p < 1$ ve $q = 1 - p$ olsun. $\mathbb{Z}$ üzerinde $P(
 
 ::: proof
 Ortalaması $p - q \ne 0$ olan bağımsız ve aynı dağılımlı $\xi_k = \pm 1$ adımlarıyla $X_n = X_0 + \xi_1 + \cdots + \xi_n$ yazın. Güçlü yasa (@thm:slaw-kolmogorov) gereğince hemen hemen kesin olarak $X_n / n \to p - q$'dur. Dolayısıyla $\lvert X_n \rvert \to \infty$'dur ve yürüyüş $0$'ı sonlu kez ziyaret eder. @prop:markov-returns-geometric gereğince $0$ durumu geçicidir, her durum da öyledir. $y$'de @eq:cmc-invariant içindeki toplam $\lambda(y - 1) p + \lambda(y + 1) q$'dur. $\lambda_1$ için bu, $p + q = 1$'dir. $\lambda_2$ için $(p/q)^{y} (q + p) = (p/q)^y$'dir. $p \ne q$ olduğundan $\lambda_2 / \lambda_1$ oranı sabit değildir.
+:::
+
+::: lean prop:cmc-transient-invariant
 :::
 
 $p = \frac12$ için iki ölçü aynıdır ve yürüyüş kalıcıdır (@thm:polya-recurrence). O zaman @thm:cmc-invariant-measure gereğince sayma ölçüsü, bir çarpan farkıyla, onun biricik değişmez ölçüsüdür ve her $y$ için $\mu_0(y) = 1$'dir. Basit rastgele yürüyüşün $0$'dan bir gezintisi, $y$ ne kadar uzak olursa olsun, her $y$ durumunu ortalama bir kez ziyaret eder.

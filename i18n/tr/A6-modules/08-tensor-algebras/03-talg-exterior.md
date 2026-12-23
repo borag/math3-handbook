@@ -1,7 +1,7 @@
 ---
 title: Halka üzerinde dış cebir
 source: content/A6-modules/08-tensor-algebras/03-talg-exterior.md
-source_hash: "39c118fe"
+source_hash: "bd24e7b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Yani $\Lambda^2(R^3)$ içinde $x \wedge y$'nin katsayıları, sütunları $x$ ve
 
 ## Direkt toplamlar ve üç seri
 
-::: proposition prop:talg-exterior-sum (Bir direkt toplamın dış cebiri)
+::: proposition prop:talg-exterior-sum (Bir direkt toplamın dış cebiri) {lean="none: Mathlib has no splitting of the exterior algebra of a direct sum into tensor products of exterior powers"}
 $M$ ve $N$ sonlu ranklı serbest modüller olsun. O zaman her $k$ için şu izomorfizma vardır:
 $$ \Lambda^k(M \oplus N) \cong \bigoplus_{i + j = k} \Lambda^i(M) \otimes \Lambda^j(N) , $$
 Bu izomorfizma $(x_1 \wedge \dots \wedge x_i) \otimes (y_1 \wedge \dots \wedge y_j) \mapsto x_1 \wedge \dots \wedge x_i \wedge y_1 \wedge \dots \wedge y_j$ ile verilir.
@@ -68,7 +68,7 @@ $M$'nin $e_1, \dots, e_m$ tabanını ve $N$'nin $e_{m+1}, \dots, e_{m+n}$ taban�
 
 Sonuç bütün $M$ ve $N$ modülleri için geçerlidir [@bourbaki1989]. Tek bir kuvvet serisi üç cebirin ranklarını kaydeder (@fig:talg-hilbert).
 
-::: proposition prop:talg-hilbert-series (Hilbert serisi)
+::: proposition prop:talg-hilbert-series (Hilbert serisi) {lean="none: the proof needs the ranks of the graded parts and identities of power series, a long computation that is not in Lean yet"}
 $M$, rankı $n$ olan serbest bir modül olsun. $A^k = T^k(M)$, $S^k(M)$ ve $\Lambda^k(M)$ için $\sum_k (\operatorname{rank} A^k)\, t^k$ kuvvet serileri sırasıyla şunlardır:
 $$ \frac{1}{1 - nt} , \qquad \frac{1}{(1 - t)^n} , \qquad (1 + t)^n . $$ {#eq:talg-hilbert}
 :::

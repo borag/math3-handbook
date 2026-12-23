@@ -1,7 +1,7 @@
 ---
 title: "Bileşkeler"
 source: content/A10-homological-algebra/13-total-derived-functors/03-tdrf-composites.md
-source_hash: "cca309eb"
+source_hash: "43755ca8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $F\colon \mathcal{A} \to \mathcal{B}$ ve $G\colon \mathcal{B} \to \mathcal{C}$ toplamsal funktörler olsun. $R^iG(R^jF(A))$ grupları $R^n(GF)(A)$'yı belirlemez ve Bölüm 10'da bir spektral dizi gerekmişti. Türetilmiş kategoriler üzerindeki funktörler için bir izomorfizma vardır. Onu $\mathsf{K}^+$ için ifade ediyoruz. Aynı ispat $\mathsf{K}(R)$ için ve soldan da işler.
 
-::: theorem thm:tdrf-composite (Bir bileşkenin türetilmiş funktörü)
+::: theorem thm:tdrf-composite (Bir bileşkenin türetilmiş funktörü) {lean="none: Mathlib has the comparison morphism for a composite of derived functors, but not the condition on adapted classes that makes it an isomorphism"}
 $\mathcal{L}$, $\mathsf{K}^+(\mathcal{A})$ üzerinde $F$'ye uyarlanmış bir sınıf, $\mathcal{M}$ de $\mathsf{K}^+(\mathcal{B})$ üzerinde $G$'ye uyarlanmış bir sınıf olsun ve bütün $L \in \mathcal{L}$ için $F(L) \in \mathcal{M}$ olduğunu varsayalım. O zaman $\mathcal{L}$, $GF$'ye uyarlanmıştır ve şu kanonik izomorfizma vardır:
 $$ \zeta\colon \mathbf{R}(GF) \to \mathbf{R}G \circ \mathbf{R}F . $$ {#eq:tdrf-composite}
 :::
@@ -35,7 +35,7 @@ Bir bileşke için varsayım. $\mathcal{L}$ sınıfı $\mathcal{M}$'nin içine d
 
 $B = \mathbf{R}F(A)$'nın kesmeleri, $2$. sayfası ve limiti Grothendieck'inkiyle aynı olan bir spektral dizi verir (@fig:tdrf-truncation).
 
-::: theorem thm:tdrf-spectral (Kesmelerin spektral dizisi)
+::: theorem thm:tdrf-spectral (Kesmelerin spektral dizisi) {lean="none: the statement uses the spectral sequence of the truncations of a complex, which Mathlib does not have"}
 $G\colon \mathcal{B} \to \mathcal{C}$ soldan tam olsun, $\mathcal{B}$'nin yeterince injektif nesnesi olsun ve $B$, $\mathcal{B}$'de $i < 0$ için $H^i(B) = 0$ olan bir kompleks olsun. Şu doğal ve yakınsak birinci bölge spektral dizisi vardır:
 $$ E_2^{a,b} = R^aG(H^b(B)) \Rightarrow H^{a+b}(\mathbf{R}G(B)) . $$ {#eq:tdrf-spectral}
 $A$, $\mathcal{A}$'da olmak üzere $B = \mathbf{R}F(A)$ için, @thm:grss-grothendieck teoreminin varsayımı altında, bu dizi $R^aG(R^bF(A)) \Rightarrow R^{a+b}(GF)(A)$'dır.

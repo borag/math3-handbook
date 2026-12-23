@@ -1,7 +1,7 @@
 ---
 title: "Blichfeldt lemması ve Minkowski teoremi"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/03-geon-minkowski.md
-source_hash: "9e8776c9"
+source_hash: "5db69d2f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $T_\lambda$ kümeleri ayrık olsaydı birleşimleri, $P$'nin, hacmi $P$'ninkinde
 2. $k \geq 1$ için $(1 + \frac1k)S$ kümesi 3. kural gereğince 1. koşulu sağlar. Demek ki $\lambda_k = (1 + \frac1k)(x_k - y_k) \in \Lambda$ ve $\lambda_k \neq 0$ olan $x_k, y_k \in S$ vardır. Bütün $\lambda_k$'ler sınırlı bir kümededir, dolayısıyla sonlu sayıda değerleri vardır ve bir $\lambda$ değeri sonsuz sayıda $k$ için ortaya çıkar. Bu $k$'ler için $x_k$ noktalarının, limiti bir $x \in S$ olan bir alt dizisi vardır, çünkü $S$ kompakttır. O zaman $y_k = x_k - \lambda/(1 + \frac1k)$, alt dizi boyunca $y = x - \lambda$'ya yakınsar ve $y \in S$'dir.
 :::
 
+::: lean lem:geon-blichfeldt
+:::
+
 ::: figure fig:geon-blichfeldt {fig=t2-geon-blichfeldt width=0.85}
 Alanı $1.33$ olan bir disk ve $\mathbb{Z}^2$ kafesi. Solda hücreler diski parçalara keser. Sağda bütün parçalar tek bir hücreye taşınmıştır. Toplam alanları $1$'den büyüktür, dolayısıyla bazıları koyu bölgede örtüşür. Oradaki bir nokta, diskin, farkı $\mathbb{Z}^2$'de olan iki noktasından gelir.
 :::
@@ -63,6 +66,9 @@ O zaman $C$, $\Lambda$'nın $0$'dan başka bir noktasını içerir.
 $\frac12C$ kümesinin hacmi $2^{-n}v(C) > \operatorname{covol}(\Lambda)$'dır. @lem:geon-blichfeldt gereğince $x - y \in \Lambda$ olan farklı $x, y \in \frac12C$ vardır. $2x$ ve $2y$ noktaları $C$'dedir. Simetri gereğince $-2y$, $C$'dedir. $2x$ ile $-2y$'nin ortası $x - y$'dir ve $C$ dışbükey olduğundan $C$'dedir.
 :::
 
+::: lean thm:geon-minkowski
+:::
+
 Bu, **Minkowski dışbükey cisim teoremi**dir (Minkowski's convex body theorem) ve lemmaya **Blichfeldt lemması** (Blichfeldt's lemma) denir. $\frac12C$ kümesi, @sec:geon-opening kısmındaki, yarıçapı $\rho$ olan disktir. $\frac12C$'nin her kafes noktası çevresindeki bir ötelemesi, örtüşen disklerin resmidir. @fig:geon-minkowski içinde küme bir elipstir.
 
 ::: figure fig:geon-minkowski {fig=t2-geon-minkowski width=0.72}
@@ -75,6 +81,9 @@ $C$ kompakt, dışbükey ve simetrik ise @thm:geon-minkowski teoreminde $v(C) \g
 
 ::: proof
 $\frac12C$ kümesi kompakttır, dolayısıyla @lem:geon-blichfeldt lemmasının 2. maddesi uygulanır ve ispatın kalanı aynıdır.
+:::
+
+::: lean cor:geon-compact
 :::
 
 @exr:geon-compact alıştırmasında bu sonucu teoremin kendisinden çıkarırsınız.

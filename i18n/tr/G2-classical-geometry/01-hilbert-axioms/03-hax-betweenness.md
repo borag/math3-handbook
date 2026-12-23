@@ -1,7 +1,7 @@
 ---
 title: Sıralama
 source: content/G2-classical-geometry/01-hilbert-axioms/03-hax-betweenness.md
-source_hash: "27baad28"
+source_hash: "96dee203"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,16 +17,25 @@ reviewed_by: ""
 - B4: Pasch aksiyomu, aşağıda @def:hax-pasch tanımında.
 :::
 
+::: lean def:hax-betweenness
+:::
+
 B2, bir doğrunun her noktasından öteye devam ettiğini söyler. Bu, Öklid'in ikinci postulatıdır. B3, çember gibi kendi üzerine kapanan bir doğruyu dışarıda bırakır. Böyle bir doğruda üç noktanın her biri, bir anlamda, öbür ikisinin arasındadır.
 
 ::: definition def:hax-segment (Doğru parçaları ve ışınlar)
 $A \ne B$ olsun. $AB$ [doğru parçası]{.idx}, $A$'yı, $B$'yi ve $A$ ile $B$ arasındaki bütün noktaları içeren kümedir. $A$'dan çıkıp $B$'den geçen [ışın]{.idx}, $AB$ doğrusunun, $A$'nın $P$ ile $B$ arasında olmadığı $P$ noktalarından oluşan kümedir. $A$ noktası bu ışının köşesidir.
 :::
 
+::: lean def:hax-segment
+:::
+
 Yani $A$'dan çıkıp $B$'den geçen ışın şunları içerir: $A$'yı, $AB$ doğru parçasının noktalarını ve $B$'nin $A$ ile $P$ arasında olduğu $P$ noktalarını. $A$, $B$, $C$ doğrusal olmayan üç nokta olsun. $ABC$ üçgeni, $AB$, $BC$ ve $CA$ doğru parçalarının birleşimidir; bunlar üçgenin kenarlarıdır, $A$, $B$ ve $C$ de köşeleridir.
 
 ::: definition def:hax-pasch (Pasch aksiyomu)
 Şu B4 önermesine **Pasch aksiyomu** (Pasch's axiom) denir: $ABC$ bir üçgen ve $\ell$, $A$, $B$, $C$ noktalarının hiçbirinden geçmeyen bir doğru olsun. $\ell$ doğrusu $AB$ doğru parçasıyla kesişiyorsa, $AC$ doğru parçasıyla ya da $BC$ doğru parçasıyla da kesişir.
+:::
+
+::: lean def:hax-pasch
 :::
 
 @fig:hax-pasch içindeki resim aksiyomu gösterir. Bir üçgene bir kenarından giren doğru, ona başka bir kenarından çıkmak zorundadır. Moritz Pasch bu aksiyomu 1882'de ifade etti [@pasch1882]. Öklid onu hiç söz etmeden pek çok kez kullanır.
@@ -65,6 +74,9 @@ Geçişkenlik. $A$, $B$, $C$ birbirinden farklı olmak üzere $A \sim B$ ve $B \
 En az iki sınıf. I3 gereğince $\ell$ üzerinde olmayan bir $A$ noktası vardır. $D$, $\ell$ üzerinde bir nokta olsun; B2 gereğince $D$'nin $A$ ile $E$ arasında olduğu bir $E$ noktası vardır. $AE$ doğrusu $\ell$ ile yalnızca $D$'de kesişir, bu yüzden $E$, $\ell$ üzerinde değildir. $AE$ doğru parçası $\ell$ ile $D$'de kesişir, dolayısıyla $A$ ve $E$ farklı sınıflardadır.
 
 En çok iki sınıf. $A \not\sim B$ ve $B \not\sim C$ olsun; $A \sim C$ olduğunu gösterelim. $A$, $B$, $C$ doğrusal değilse $\ell$, $ABC$ üçgeninin $AB$ ve $BC$ kenarlarıyla kesişir, bu yüzden @lem:hax-pasch-two-sides gereğince $AC$ ile kesişmez. Doğrusal üç nokta durumu @exr:hax-separation-collinear alıştırmasında ele alınır. Böylece $\ell$ üzerinde olmayan bir nokta $A$'nın sınıfında ya da $E$'nin sınıfındadır ve başka sınıf yoktur.
+:::
+
+::: lean def:hax-side
 :::
 
 ## Açılar ve çapraz çubuk teoremi

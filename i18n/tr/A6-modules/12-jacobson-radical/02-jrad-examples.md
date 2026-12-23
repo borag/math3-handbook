@@ -1,7 +1,7 @@
 ---
 title: Örnekler
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "f990f604"
+source_hash: "04eba6cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Böylece $J(k[[x]]) = (x)$, çünkü bir kuvvet serisi ancak ve ancak sabit teri
 
 $T_n(k)$, bir $k$ cismi üzerinde üst üçgen $n \times n$ matrisler halkası ve $N_n$, kesin üst üçgen olanlar olsun.
 
-::: proposition prop:jrad-triangular (Üçgensel bir halkanın radikali)
+::: proposition prop:jrad-triangular (Üçgensel bir halkanın radikali) {lean="none: the proof needs the ring of upper triangular matrices and a count of the entries of the powers of its strictly upper part, a long computation that is not in Lean yet"}
 $J(T_n(k)) = N_n$. $N_n^i$ kuvveti, $l - j \geq i$ olmadıkça $a_{jl} = 0$ olan $a$ matrislerinin kümesidir, bu yüzden $N_n^n = 0$ ve $\dim_k N_n^i = (n - i)(n - i + 1)/2$.
 :::
 
@@ -60,7 +60,7 @@ $T_4(k)$'nin $J$ radikalinin kuvvetleri. Vurgu renginde olan noktalar sıfırdan
 
 $k$, karakteristiği $p$ olan bir cisim olsun ve $C_n = \langle g \rangle$. @def:lmod-group-algebra gereğince $k[C_n] \cong k[t]/(t^n - 1)$ olur; burada $t = g$'dir. $p \nmid m$ olmak üzere $n = p^a m$ yazalım ve $q = p^a$ olsun. Karakteristik $p$'de $(u - 1)^p = u^p - 1$ olduğundan $t^n - 1 = (t^m - 1)^q$ elde ederiz.
 
-::: proposition prop:jrad-group-algebra (Devirli bir grup cebirinin radikali)
+::: proposition prop:jrad-group-algebra (Devirli bir grup cebirinin radikali) {lean="none: the proof needs the group algebra of a cyclic group as a quotient of a polynomial ring and a factorization in characteristic p, a long argument that is not in Lean yet"}
 $\operatorname{char} k = p$ ve yukarıdaki gibi $n = qm$ olsun, $h = t^m - 1$ alalım. O zaman $J(k[C_n]) = (h)$, $J^i$ kuvveti $(h^i)$'dir ve $0 \leq i < q$ için $J^i/J^{i+1}$'in boyutu $m$'dir. Yani $J^q = 0$ ve $J^{q-1} \neq 0$. Özellikle $J(\mathbb{F}_p[C_p]) = (g - 1)$.
 :::
 

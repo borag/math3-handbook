@@ -1,7 +1,7 @@
 ---
 title: Student t dağılımı
 source: content/P2-statistics/02-sampling-laws/06-sdist-t.md
-source_hash: "e751d722"
+source_hash: "765a930c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ |\mathbb{P}(T_k \le x) - \Phi(x)| \le \varepsilon + \mathbb{P}\Big(\Big|\frac
 ve bu, yeterince büyük her $k$ için $2\varepsilon$'dan küçüktür.
 :::
 
+::: lean cor:sdist-t-limit
+:::
+
 @fig:sdist-t-densities içindeki resim yoğunlukları karşılaştırır. Ortada eğriler $k \ge 10$ için birbirine yakındır. Kuyruklarda ise büyük çarpanlarla ayrılırlar; sağ panelin logaritmik ölçeği bunu gösterir. $\mathbb{P}(T > 3)$ kuyruğu $k = 1$ için 0.102, $k = 3$ için 0.0288, $k = 10$ için 0.0067 ve normal dağılım için 0.00135'tir.
 
 ::: figure fig:sdist-t-densities {fig=p2-sdist-t-densities width=1}
@@ -62,6 +65,9 @@ $$ \frac{\sqrt n \, (\overline{X} - \mu)}{S} \sim t(n - 1) . $$ {#eq:sdist-stude
 ::: proof
 $Z = \frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ ve $V = \frac{(n - 1)S^2}{\sigma^2}$ alın. @thm:sdist-normal-sample gereğince $Z \sim \mathcal{N}(0, 1)$ ve $V \sim \chi^2(n - 1)$'dir. Bunlar bağımsızdır, çünkü $Z$, $\overline{X}$'in; $V$ ise $S^2$'nin bir fonksiyonudur. Böylece $\frac{Z}{\sqrt{V/(n-1)}} \sim t(n - 1)$ olur. Bu oranda $\sigma$ sadeleşir:
 $$ \frac{Z}{\sqrt{V/(n - 1)}} = \frac{\sqrt n(\overline{X} - \mu)/\sigma}{S/\sigma} = \frac{\sqrt n(\overline{X} - \mu)}{S} . $$
+:::
+
+::: lean cor:sdist-t-normal-sample
 :::
 
 @eq:sdist-studentized içindeki niceliğe, yani ortalamanın hatasının, ortalamanın kestirilen standart hatası olan $\frac{S}{\sqrt n}$'ye oranına **studentlaştırılmış ortalama** (studentized mean) denir. Dağılımı $\mu$'ye ve $\sigma$'ya bağlı değildir, bu yüzden Bölüm 5 ve 6'nın pivotudur. $T \sim t(k)$ için $\mathbb{P}(T > t_{k,\alpha}) = \alpha$ ile tanımlanan üst nokta $t_{k,\alpha}$ ve dağılımın simetrisiyle şu elde edilir:

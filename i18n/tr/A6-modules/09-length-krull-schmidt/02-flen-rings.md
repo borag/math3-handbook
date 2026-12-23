@@ -1,7 +1,7 @@
 ---
 title: Değişmeli olmayan halkalar
 source: content/A6-modules/09-length-krull-schmidt/02-flen-rings.md
-source_hash: "c0bd1b24"
+source_hash: "ea2597d2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $R$,
 $$ \begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \qquad (a \in \mathbb{Z},\ b, c \in \mathbb{Q}) , $$
 matrislerinin halkası olsun. Toplam ve çarpım olağan toplam ve çarpımdır. Bu tür iki matrisin çarpımının elemanları $aa'$, $ab' + bc'$ ve $cc'$ olur, yani çarpım yine $R$ içindedir.
 
-::: proposition prop:flen-left-not-right (Yalnızca sağda Noether)
+::: proposition prop:flen-left-not-right (Yalnızca sağda Noether) {lean="none: the proof needs a description of the one-sided ideals of the triangular ring, a long argument that is not in Lean yet"}
 Yukarıdaki $R$ halkası sağ Noether'dir ve sol Noether değildir. Ne sol Artin ne de sağ Artin'dir.
 :::
 

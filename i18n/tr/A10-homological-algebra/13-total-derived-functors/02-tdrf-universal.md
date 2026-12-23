@@ -1,7 +1,7 @@
 ---
 title: "Evrensel özellik"
 source: content/A10-homological-algebra/13-total-derived-functors/02-tdrf-universal.md
-source_hash: "4acf02fa"
+source_hash: "aa395457"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Dolayısıyla $\mathbf{R}F$ biricik bir izomorfizma farkıyla biriciktir. F6'nı
 
 ## Varlık
 
-::: definition def:tdrf-adapted (Uyarlanmış sınıf)
+::: definition def:tdrf-adapted (Uyarlanmış sınıf) {lean="none: Mathlib has no adapted classes for a triangulated functor"}
 $\mathcal{L}$, $\mathcal{K}$'nin nesnelerinin izomorfizmalar, kaydırmalar ve üçgenlerin üçüncü nesneleri altında kapalı bir sınıfı olsun. Şu koşullar sağlanıyorsa ona sağdan, $F$ gibi bir **funktöre uyarlanmış sınıf** (adapted class for a functor) denir:
 
 1. $\mathcal{K}$'nin her $A$ nesnesi için $L \in \mathcal{L}$ olan bir $A \to L$ kuazi izomorfizması vardır;
@@ -69,7 +69,7 @@ Reçete. $A$ yerine uyarlanmış sınıfın bir $L$ nesnesini koyun, sonra $F$'y
 
 Bize gereken örnekler şunlardır.
 
-::: proposition prop:tdrf-classes (Dört uyarlanmış sınıf)
+::: proposition prop:tdrf-classes (Dört uyarlanmış sınıf) {lean="none: the statement uses adapted classes for a triangulated functor, which Mathlib does not have"}
 $F\colon \mathcal{A} \to \mathcal{B}$ toplamsal bir funktör olsun.
 
 1. $\mathcal{A}$'nın yeterince injektif nesnesi varsa injektif nesnelerin alttan sınırlı kompleksleri, $\mathsf{K}^+(\mathcal{A})$ üzerinde $F$'ye uyarlanmış bir sınıftır.

@@ -1,7 +1,7 @@
 ---
 title: Modüllerin Hom'u
 source: content/A6-modules/06-hom-adjunction/01-hadj-hom.md
-source_hash: "c3acb1e0"
+source_hash: "6e0ee3a9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $A = \bigoplus_i \mathbb{Z}/a_i$ ve $B = \bigoplus_j \mathbb{Z}/b_j$ olsun. @pro
 $$ \operatorname{Hom}_{\mathbb{Z}}(A, B) \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:hadj-hom-groups}
 Bu, @eq:tnsm-groups içindeki $A \otimes B$ için bulunan devirli grup listesinin aynısıdır. Dolayısıyla sonlu değişmeli gruplar için, @alg:tnsm-groups içindeki değişmez çarpanlarla, $\operatorname{Hom}(A, B) \cong A \otimes B$ olur. İzomorfizma, $A$ ve $B$ için seçilen ayrışımlara bağlıdır.
 
-::: algorithm alg:hadj-hom-groups (Sonlu değişmeli gruplar arasında Hom)
+::: algorithm alg:hadj-hom-groups (Sonlu değişmeli gruplar arasında Hom) {lean="none: the proof needs the second part of the result on Hom between cyclic groups, which is not in Lean yet"}
 Girdi: $A$'nın $u_i$ üreteçleriyle $a_1 \mid \dots \mid a_s$ değişmez çarpanları ve $B$'nin $w_j$ üreteçleriyle $b_1 \mid \dots \mid b_t$ değişmez çarpanları. Çıktı: $\operatorname{Hom}(A, B)$'nin değişmez çarpanları ve @eq:hadj-hom-groups içindeki her devirli toplam teriminin bir üreteci.
 
 1. her $(i, j)$ çifti için: $g_{ij} \gets \gcd(a_i, b_j)$

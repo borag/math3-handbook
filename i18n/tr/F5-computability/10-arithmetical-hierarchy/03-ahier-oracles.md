@@ -1,7 +1,7 @@
 ---
 title: Kâhinli makineler
 source: content/F5-computability/10-arithmetical-hierarchy/03-ahier-oracles.md
-source_hash: "6d4ad49b"
+source_hash: "b4361b37"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir çok-bir indirgeme tek bir soru sorar ve onun cevabını döndürür. Turing
 @def:rgm-program içindeki komutlara ek olarak bir komutu daha, $\mathrm{ask}(r, k)$ komutunu tanıyan yazmaç makinesine **kâhinli makine** (oracle machine) denir. Programlarına kâhinli program denir. Bir çalışmanın bir kâhini vardır; bu, bir $A \subseteq \mathbb{N}$ kümesidir: $R_r \in A$ ise $\mathrm{ask}(r, k)$ sonraki komuta geçer, $R_r \notin A$ ise $k$ komutuna atlar.
 :::
 
+::: lean def:ahier-oracle
+:::
+
 Kâhinli programlar @prop:rgm-numbering içindeki yöntemle numaralandırılır. Yeni komut numaraları şunlardır: halt için $0$, $\mathrm{inc}(r)$ için $3r + 1$, $\mathrm{dec}(r, k)$ için $3 \pi(r, k) + 2$ ve $\mathrm{ask}(r, k)$ için $3 \pi(r, k) + 3$. $e$ numaralı kâhinli program, $A$ kâhiniyle $\varphi^A_e$ kısmi fonksiyonunu hesaplar; bu fonksiyonun tanım kümesi $W^A_e$'dir. Bir kümenin gösterge fonksiyonu bir $\varphi^A_e$ ise küme $A$ kümesine göre hesaplanabilirdir. Küme bir $W^A_e$ ise $A$ kümesine göre h.s.'dir.
 
 ::: definition def:ahier-turing-reducible (Turing indirgenebilirlik)
 $B$ kümesi $A$ kümesine göre hesaplanabiliyorsa $B$ kümesinin $A$ kümesine **Turing indirgenebilir** (Turing reducible) olduğu söylenir ve $B \le_T A$ yazılır. $\chi_B$ fonksiyonunu $A$ kâhiniyle hesaplayan bir kâhinli programa **Turing indirgemesi** denir. $A \le_T B$ ve $B \le_T A$ ise $A \equiv_T B$ yazarız. $A \le_T B$ ise ve $B \le_T A$ değilse $A <_T B$ yazarız.
+:::
+
+::: lean def:ahier-turing-reducible
 :::
 
 `NextIn` programı şudur: $\mathrm{ask}(1, 5), \mathrm{dec}(1, 7), \mathrm{inc}(0), \mathrm{dec}(2, 2), \mathrm{inc}(1), \mathrm{dec}(2, 1)$. $2$ numaralı yazmaç $0$ kalır, bu yüzden $\mathrm{dec}(2, k)$ komutu $k$ komutuna bir atlamadır. $1$, $5$ ve $6$ numaralı komutlar, kâhin evet diyene kadar $x$'i bir bir artırır. $2$, $3$ ve $4$ numaralı komutlar $R_1$'i $R_0$'a taşır. Böylece `NextIn`, kâhin kümesinde bulunan ve $x$'ten küçük olmayan en küçük $y$ sayısını çıktı olarak verir (@fig:ahier-oracle).
@@ -66,6 +72,9 @@ $\varphi^A_e(x) = y$ ise, $\sigma \subseteq B$ olan her $B$ için $\varphi^B_e(x
 1. $\mathrm{ask}(1, 3)$, $\mathrm{inc}(0)$, halt programı $\chi_A$ fonksiyonunu $A$ kâhiniyle hesaplar. Geçişkenlik için $P$, $\chi_A$'yı $B$ kâhiniyle ve $Q$, $\chi_B$'yi $C$ kâhiniyle hesaplasın. $P$ içinde her $\mathrm{ask}(r, k)$ komutunu, $Q$'nun $R_r$ üzerinde çağrılmasıyla değiştirin: çıktı $1$ ise devam edin, $0$ ise $k$ komutuna atlayın. Makrolar (@prop:rgm-macro) daha önceki gibi açılır.
 2. $f(x)$ değerini hesaplayın ve onu sorun. Karar verilebilir bir küme için soru gerekmez. $\overline{A}$ için “evet” ile “hayır” cevaplarının yerini değiştirin.
 3. 1\. maddedeki gibi yapın; $P$ tam olarak $A$ üzerinde dursun.
+:::
+
+::: lean prop:ahier-preorder
 :::
 
 ## Göreceleştirme

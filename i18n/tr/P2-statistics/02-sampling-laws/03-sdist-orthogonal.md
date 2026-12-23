@@ -1,7 +1,7 @@
 ---
 title: Normal vektörlerin ortogonal dönüşümleri
 source: content/P2-statistics/02-sampling-laws/03-sdist-orthogonal.md
-source_hash: "adc87af1"
+source_hash: "2c4ed915"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $\mathbf{Z}$, $\mathbb{R}^n$ içinde standart normal bir vektör olsun ve $P_1, 
 
 ::: proof
 Vektörleri, uzunluğu $mn$ olan tek bir $B\mathbf{Z}$ vektöründe üst üste dizin; burada $B$, $P_1, \ldots, P_m$ bloklarını alt alta taşıyan $mn \times n$ boyutlu matristir. @thm:sdist-mvn-affine gereğince $B\mathbf{Z}$ normaldir ve kovaryans matrisi $BB^{\mathsf T}$'dir; bu matrisin $(i, j)$ bloğu $P_iP_j^{\mathsf T} = P_iP_j$'dir. $i \ne j$ için bu blok 0'dır, bu yüzden @thm:sdist-mvn-independence gereğince $P_j\mathbf{Z}$ blokları bağımsızdır. $(j, j)$ bloğu $P_j^2 = P_j$ olur.
+:::
+
+::: lean cor:sdist-independent-projections
 :::
 
 Normal veride, verinin korelasyonsuz parçaları bağımsız bilgi taşır. Ortalaması $\mu\mathbf{1}$ olan bir örneklem için, $\mathbf{1} = (1, \ldots, 1)^{\mathsf T}$ doğrusu üzerine izdüşüm $\overline{X}$ değerini, onun ortogonal tümleyeni üzerine izdüşüm ise $X_i - \overline{X}$ sapmalarını taşır. @sec:sdist-normal-sample kısmı tam olarak bu ayrışımı kullanır.

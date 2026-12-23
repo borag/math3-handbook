@@ -1,7 +1,7 @@
 ---
 title: "Kazanç, faz ve gecikme"
 source: content/C6-signal-processing/01-lti-systems/06-ltis-delay.md
-source_hash: "20e3a4f1"
+source_hash: "acab7c77"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Birbirine yakın $\omega_0 \pm \varepsilon$ frekanslarında iki ton alın. Topla
 ::: definition def:ltis-group-delay (Grup gecikmesi)
 $\sum_n \lvert n\, h[n] \rvert < \infty$ ve $\hat h(\omega) \ne 0$ olsun. $h$ filtresinin $\omega$'daki **grup gecikmesi** (group delay) şudur:
 $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} = \operatorname{Re} \frac{\sum_n n\, h[n]\, e^{-in\omega}}{\hat h(\omega)} . $$ {#eq:ltis-group-delay}
+:::
+
+::: lean def:ltis-group-delay
 :::
 
 $h$ üzerindeki koşul seriyi terim terim türevlememize izin verir; bu da ikinci biçimi verir. $\omega$ yakınında, türevlenebilir $g > 0$ ve $\theta$ ile $\hat h = g\, e^{i\theta}$'dır. O zaman $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$ olur. Demek ki $\tau = -\theta'$'dür ve sanal kısım ancak ve ancak $g'(\omega) = 0$ ise $0$'dır.

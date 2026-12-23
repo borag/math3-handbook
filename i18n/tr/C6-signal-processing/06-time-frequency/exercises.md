@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/06-time-frequency/exercises.md
-source_hash: "42ac3648"
+source_hash: "3488d238"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Hudson'ın teoremini bir yönde ispatlayın: $f \in L^2(\mathbb{R})$, $f \ne 0$ 
 
 ::: exercise exr:tfrq-lean {level=2 lean=true}
 $(x, y)$'nin @eq:tfrq-mercedes vektörleriyle üç iç çarpımının karelerinin toplamının $\frac32 (x^2 + y^2)$ olduğunu Lean 4'te Mathlib ile ifade edin ve ispatlayın. `Real.sq_sqrt` lemması yardımcı olur.
+:::
+
+::: lean exr:tfrq-lean
 :::
 
 ## Konuşalım

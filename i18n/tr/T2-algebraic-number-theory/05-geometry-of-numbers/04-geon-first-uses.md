@@ -1,7 +1,7 @@
 ---
 title: "İlk kullanımlar"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/04-geon-first-uses.md
-source_hash: "8412156f"
+source_hash: "7c394864"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \Lambda = \{ (x, y, z, w) \in \mathbb{Z}^4 : z \equiv rx + sy, \; w \equiv sx
 Bu, örten bir $\mathbb{Z}^4 \to (\mathbb{Z}/p\mathbb{Z})^2$ homomorfizmasının çekirdeğidir. Demek ki @prop:geon-index gereğince eş hacmi $p^2$ olan bir kafestir. Noktaları için
 $$ z^2 + w^2 \equiv (rx + sy)^2 + (sx - ry)^2 = (r^2 + s^2)(x^2 + y^2) \equiv -(x^2 + y^2) \pmod p , $$
 olur, dolayısıyla $p$, $x^2 + y^2 + z^2 + w^2$'yi böler. $\mathbb{R}^4$'te yarıçapı $R$ olan yuvarın hacmi $\frac{\pi^2}{2}R^4$'tür (N2, @thm:volume-ball). $R^2 = 2p$ olan açık yuvar için bu $2\pi^2p^2 = 19.7\ldots p^2$'dir ve $2^4\operatorname{covol}(\Lambda) = 16p^2$'den büyüktür. Demek ki yuvar, $\Lambda$'nın $0$'dan başka bir noktasını içerir. Bu noktanın dört karesinin toplamı, $p$'nin $0$ ile $2p$ arasındaki bir katıdır, dolayısıyla $p$'dir.
+:::
+
+::: lean prop:geon-squares
 :::
 
 ::: example ex:geon-seven ($p = 7$ için dört kare kafesi)

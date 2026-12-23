@@ -1,7 +1,7 @@
 ---
 title: "İletkenlik ve darboğazlar"
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "f8327f8f"
+source_hash: "1e5b0879"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $P$ indirgenemez ve durağan dağılımı $\pi$ olsun. $A, B \subseteq S$ için
 $$ Q(A, B) = \sum_{x \in A} \sum_{y \in B} \pi(x) P(x, y) $$
 $A$'dan $B$'ye akış olsun ve $A \ne \emptyset$ için $\Phi(A) = \frac{Q(A, A^c)}{\pi(A)}$ olsun. **Zincirin iletkenliği** (conductance of a chain) şudur:
 $$ \Phi_* = \min \Big\{ \Phi(A) : A \subseteq S , \ 0 < \pi(A) \le \tfrac12 \Big\} . $$
+:::
+
+::: lean def:mixt-conductance
 :::
 
 Demek ki $Q(A, B)$, durağan bir zincirin $0$ anında $A$'da ve $1$ anında $B$'de olması olasılığıdır. $\Phi(A)$ sayısı, $A$ içindeki durağan bir başlangıçtan bir adımda $A$'yı terk etme olasılığıdır. İndirgenemezlik $\Phi_* > 0$ verir. Ayrıca, tersinirlik olmadan da, $Q(A, A^c) = Q(A^c, A)$'dır: ikisi de $\pi(A) - Q(A, A)$'dır, çünkü $Q(S, A) = \pi(A) = Q(A, S)$'dir. $\Phi(A)$'sı küçük olan bir küme bir darboğazdır ve $\Phi_*$'a zincirin darboğaz oranı da denir.
@@ -28,6 +31,9 @@ $$ t_{\mathrm{mix}}(\tfrac14) \ge \frac{1}{4 \Phi(A)} , \qquad \text{ve özel ol
 Zinciri $\mu(x) = \pi(x) \mathbf{1}_A(x)/\pi(A)$ dağılımıyla başlatın. $\mu \le \pi/\pi(A)$ olduğundan her $r$ için $\mu P^r \le \pi P^r/\pi(A) = \pi/\pi(A)$'dır da. Zincir $t$ anında $A$'nın dışındaysa, $A$'yı bir $r + 1 \le t$ adımında terk etmiştir. Demek ki
 $$ \mu P^t(A^c) \le \sum_{r = 0}^{t - 1} \sum_{x \in A} \mu P^r(x) P(x, A^c) \le t \, \frac{Q(A, A^c)}{\pi(A)} = t \, \Phi(A) . $$
 $\pi(A^c) \ge \frac12$ olduğundan $d_{TV}(\mu P^t, \pi) \ge \pi(A^c) - \mu P^t(A^c) \ge \frac12 - t \Phi(A)$ elde ederiz. $\mu P^t$ dağılımı $P^t(x, \cdot)$ dağılımlarının bir ortalamasıdır, dolayısıyla $\pi$'ye uzaklığı en çok $d(t)$'dir. $d(t) \le \frac14$ ise $t \Phi(A) \ge \frac14$'tür.
+:::
+
+::: lean prop:mixt-bottleneck
 :::
 
 Önerme en iyi kümeye değil, tek bir iyi kümeye ihtiyaç duyar. Bir zincirin yavaş olduğunu ispatlamanın alışılmış yoludur.
@@ -71,6 +77,9 @@ func Conductance(P Matrix, pi []float64) (phi float64, set uint) {
     return phi, set
 }
 ```
+:::
+
+::: lean alg:mixt-conductance
 :::
 
 Daha büyük zincirler için aramak umutsuzdur ve sonraki teoreme ya da iyi bir küme tahminine dayanılır. $\{0, 1\}^3$ üzerindeki tembel yürüyüş için program $\Phi_* = \frac16$ bulur; en iyi küme küpün bir yüzüdür.

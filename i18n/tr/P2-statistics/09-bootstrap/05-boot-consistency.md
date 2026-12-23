@@ -1,7 +1,7 @@
 ---
 title: Bootstrap neden işe yarar
 source: content/P2-statistics/09-bootstrap/05-boot-consistency.md
-source_hash: "9ea509b5"
+source_hash: "84d5f4fc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $c > 0$ için $\sup_u |\Phi(cu) - \Phi(u)| \le \dfrac{|c - 1|}{\min(1, c) \sqrt{
 
 ::: proof
 $u \ne 0$ alın. Ortalama değer teoremine göre, $u$ ile $cu$ arasında bir $\xi$ için $\Phi(cu) - \Phi(u) = (c - 1) u \, \varphi(\xi)$ olur. $k = \min(1, c)$ ile $|\xi| \ge k|u|$ olduğundan $\varphi(\xi) \le \varphi(ku)$ bulunur. $y \mapsto |y| \varphi(y)$ fonksiyonu en büyük değeri olan $\varphi(1) = \frac{1}{\sqrt{2\pi e}}$ değerini $y = \pm 1$ noktalarında alır. Böylece $|u| \varphi(ku) = \frac1k |ku| \varphi(ku) \le \frac{1}{k\sqrt{2\pi e}}$ olur.
+:::
+
+::: lean lem:boot-normal-scale
 :::
 
 ::: proof (Teoremin ispatı)

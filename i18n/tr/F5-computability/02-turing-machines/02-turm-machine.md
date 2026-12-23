@@ -1,7 +1,7 @@
 ---
 title: Makine
 source: content/F5-computability/02-turing-machines/02-turm-machine.md
-source_hash: "ca0d5107"
+source_hash: "edf39ff2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Aşağıdakilerle verilen bir $M$ makinesine **Turing makinesi** (Turing machine
 Girdi alfabesi bir $\Sigma \subseteq \Gamma \setminus \{ \sqcup \}$ kümesidir. Makinenin tam sayılarla numaralanmış hücrelerden oluşan bir şeridi ve bir hücrenin üzerinde duran bir kafası vardır. Her hücre $\Gamma$'dan bir simge tutar. $\delta(q, a) = (b, D, p)$ ise makine $q$ durumunda ve kafanın altında $a$ varken o hücreye $b$ yazar, kafayı bir hücre sola ($D = \mathrm{L}$) ya da sağa ($D = \mathrm{R}$) kaydırır ve $p$ durumuna geçer. $\delta(q, a)$ tanımsızsa makine durur.
 :::
 
+::: lean def:turm-machine
+:::
+
 $\delta(q, a) = (b, D, p)$ geçişini $q, a \mapsto b, D, p$ satırı olarak yazarız. Bir makinenin tablosu, satırlarının listesidir. Çoğu makinenin hiç satırı olmayan bir $h$ durumu vardır. Kafanın altındaki simge ne olursa olsun $h$'ye girmek makineyi durdurur, bu yüzden $h$ durma durumu olarak işe yarar. $n$ durumlu ve $m$ simgeli bir makinenin en çok $nm$ satırı vardır. Yani bir makine, bir yazmaç programı gibi sonlu bir nesnedir.
 
 Şeridin iki yönde de sonu yoktur ama her an yalnızca sonlu sayıda hücre $\sqcup$ dışında bir simge tutar. Bu, yazmaç makinesinin yazmaçlarındaki sınırsız belleğin karşılığıdır. Burada bellek, sabit sonlu bir kümeden simgelerin durduğu bir hücre sırasıdır. Her biri istenen büyüklükte sayı tutan birkaç hücre değildir.
@@ -34,6 +37,9 @@ $M$ bir Turing makinesi olsun.
 1. Bir $(q, \tau, i)$ üçlüsüne **Turing makinesi konfigürasyonu** (configuration of a Turing machine) denir: $q$ durumu, $\tau$ şeridi ve kafanın altındaki $i$ hücresi.
 2. $\delta(q, \tau(i))$ tanımsızsa konfigürasyon bir *durma* konfigürasyonudur. Aksi hâlde, $\delta(q, \tau(i)) = (b, D, p)$ için bir *adım* $(p, \tau', i \pm 1)$ konfigürasyonuna götürür. Burada $\tau'$, $i$ hücresine $b$ yazılmış $\tau$'dur ve işaret $\mathrm{L}$ için $-$, $\mathrm{R}$ için $+$'dır.
 3. $M$'nin $\Sigma \cup \{ \sqcup \}$ üzerindeki $w = a_0 a_1 \cdots a_{n - 1}$ kelimesi üzerindeki *çalışması* $(q_0, \tau_w, 0)$ konfigürasyonundan başlar. Burada $0 \le j < n$ için $\tau_w(j) = a_j$ ve başka her yerde $\tau_w(j) = \sqcup$'dur. Çalışma, yapabildiği sürece adım atar. $t$ adım sonraki konfigürasyon bir durma konfigürasyonuysa çalışma $t$ adım sonra durur. Konfigürasyonlarının listesi onun izidir.
+:::
+
+::: lean def:turm-configuration
 :::
 
 Bir konfigürasyon $u\,q\,v$ kelimesi olarak yazılır. Burada $q$ durumdur ve $v$, şeridin kafadan boş olmayan son hücreye kadar olan içeriğidir. $u$ kelimesi ise boş olmayan ilk hücreden kafanın solundaki hücreye kadar olan içeriktir. Böylece $1011$ girdisindeki başlangıç $q_0\,1011$ olur ve $10\,q\,11$ kafanın üçüncü simgenin üzerinde olduğunu söyler. $v$ kelimesi, o simge boş olsa bile kafanın altındaki simgeyle başlar. Bir konfigürasyon, şeridin kaydırılması farkıyla kelimesiyle belirlenir. Bu kaydırma çalışmada hiçbir şeyi değiştirmez.
@@ -79,6 +85,9 @@ $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ bir kısmi fonksiyon olsun. $
 2. durduğunda şeritte kafadan sağındaki ilk boşluğa kadar $1^{f(x_1, \dots, x_k)}$ varsa ve diğer her hücre boşsa
 
 $f$'yi *hesaplar*. Bir Turing makinesi $f$'yi hesaplıyorsa $f$ fonksiyonuna **Turing hesaplanabilir** (Turing computable) denir. Aynı biçimde $M$, $g \colon \Sigma^* \rightharpoonup \Sigma^*$ kısmi fonksiyonunu, $w$ üzerindeki çalışması ancak ve ancak $g(w) \downarrow$ ise durursa ve durduğunda kafadan ilk boşluğa kadar $g(w)$ varsa ve diğer her hücre boşsa hesaplar.
+:::
+
+::: lean def:turm-computable
 :::
 
 Böylece Add, $(x, y) \mapsto x + y$ fonksiyonunu hesaplar ve bu fonksiyon Turing hesaplanabilirdir. Diğer her hücrenin boş olması koşulu, bir makinenin cevabının yanında karalama bırakmasını engeller. Bu, makineleri birleştirmeyi kolaylaştırır: $g$'yi hesaplayan bir makine, $f$'yi hesaplayan bir makinenin çıktısı üzerinde başlatılabilir ve ikisi birlikte $g \circ f$'yi hesaplar. Koşulun maliyeti azdır, çünkü bir makine kullandığı hücreleri işaretleyip durmadan önce silebilir. Paket bunu `Output` fonksiyonunda kontrol eder.

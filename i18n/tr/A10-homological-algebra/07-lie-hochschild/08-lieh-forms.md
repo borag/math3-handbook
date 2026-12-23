@@ -1,7 +1,7 @@
 ---
 title: "Polinom halkaları ve formlar"
 source: content/A10-homological-algebra/07-lie-hochschild/08-lieh-forms.md
-source_hash: "094b211c"
+source_hash: "675f9d81"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $n = 1$ için bu, $m \otimes a \mapsto ma - am$'dir. Demek ki $HH_0(A) = A/[A, A
 
 ## Polinom halkaları
 
-::: theorem thm:lieh-polynomial (Polinom halkaları)
+::: theorem thm:lieh-polynomial (Polinom halkaları) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $S = k[x_1, \dots, x_n]$ olsun. O zaman her $q$ için $HH_q(S)$ ve $HH^q(S)$, $S \otimes_k \Lambda^q(k^n)$'ye izomorftur. Demek ki bunlar, rankı $\binom{n}{q}$ olan serbest $S$-modülleridir.
 :::
 
@@ -32,7 +32,7 @@ $S = k[x_1, x_2]$'nin $S \otimes_k S$ üzerindeki Koszul çözülümü; $u_i = x
 
 Denklemlerin sıfırları pürüzsüz bir varyete oluşturduğunda da aynısı doğrudur. $A = k[x_1, \dots, x_n]/(f_1, \dots, f_c)$ olsun ve $(\partial f_i/\partial x_j)$ matrisinin $c$ boyutundaki minörlerinin $A$ idealini ürettiğini varsayın. $\Omega^1_A$, üreteçleri $dx_1, \dots, dx_n$ ve bağıntıları $\sum_j (\partial f_i/\partial x_j)\,dx_j = 0$ olan $A$-modülü olsun. $a \in A$ için $da = \sum_j (\partial a/\partial x_j)\,dx_j$ olsun.
 
-::: theorem thm:lieh-hkr (Hochschild, Kostant ve Rosenberg)
+::: theorem thm:lieh-hkr (Hochschild, Kostant ve Rosenberg) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 Yukarıdaki gibi bir $A$ için
 $$ a_0\,da_1 \wedge \dots \wedge da_q \mapsto \sum_{\pi} \operatorname{sgn}(\pi)\, a_0 \otimes a_{\pi(1)} \otimes \dots \otimes a_{\pi(q)} , $$ {#eq:lieh-hkr}
 dönüşümü, toplam $1, \dots, q$'nun bütün $\pi$ permütasyonları üzerinden alınmak üzere, her $q \geq 0$ için bir $\Lambda^q_A(\Omega^1_A) \to HH_q(A)$ izomorfizması verir.
@@ -44,7 +44,7 @@ Bu teoremi ispatlamıyoruz. İlk ispat [@hochschildkostantrosenberg1962] içinde
 
 $A = k[x]/(x^2)$ cebiri türevler üzerindeki koşulu sağlamaz, çünkü $2x$, $A$'yı üretmez.
 
-::: proposition prop:lieh-dual-numbers (Dual sayılar)
+::: proposition prop:lieh-dual-numbers (Dual sayılar) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $A = k[x]/(x^2)$ olsun. $k$'de $2 \neq 0$ ise $HH^0(A), HH^1(A), HH^2(A), \dots$'nin boyutları $2, 1, 1, 1, \dots$'dir. $k$'de $2 = 0$ ise $2, 2, 2, 2, \dots$'dir. $HH_n(A)$ gruplarının boyutları da aynıdır.
 :::
 

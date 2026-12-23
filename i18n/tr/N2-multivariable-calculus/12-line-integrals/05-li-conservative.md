@@ -1,7 +1,7 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "13848e82"
+source_hash: "eed569bb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $\mathbf{p}, \mathbf{q} \in U$ olsun ve $\boldsymbol{\gamma} \colon [0, 1] \to U
 $\boldsymbol{\gamma}(s^*)$ noktası açık $U$ kümesindedir, bu yüzden $B = B(\boldsymbol{\gamma}(s^*), r)$ yuvarı $U$ içinde kalır. $\boldsymbol{\gamma}$ sürekli olduğundan, $|s - s^*| < \delta$ olan her $s \in [0, 1]$ için $\boldsymbol{\gamma}(s) \in B$ olacak biçimde bir $\delta > 0$ vardır. Supremumun tanımı gereğince $s_1 > s^* - \delta$ olan bir $s_1 \in S$ vardır, dolayısıyla $\boldsymbol{\gamma}(s_1) \in B$. Şimdi $|s - s^*| < \delta$ olan bir $s \in [0, 1]$ alın. $\mathbf{p}$'den $\boldsymbol{\gamma}(s_1)$'e bir çokgen yolla gidin, sonra $\boldsymbol{\gamma}(s_1)$'den $\boldsymbol{\gamma}(s)$'ye doğru parçasıyla gidin. Yuvar dışbükey olduğundan doğru parçası $B$ içinde, dolayısıyla $U$ içinde kalır. Demek ki $s \in S$.
 
 $s^* < 1$ olsaydı, bu $S$'de $s^*$'dan büyük noktalar verirdi, ki bu mümkün değildir. Demek ki $s^* = 1$ ve $s = 1$ ile yapılan akıl yürütme $1 \in S$ olduğunu gösterir. Böylece $\mathbf{q} = \boldsymbol{\gamma}(1)$, $\mathbf{p}$'ye $U$ içinde bir çokgen yolla bağlanır.
+:::
+
+::: lean lem:li-polygonal
 :::
 
 $U$ üzerinde bir $\mathbf{F}$ alanının eğrisel integralleri, başlangıcı ve bitişi aynı olan $U$ içindeki herhangi iki parçalı pürüzsüz $\boldsymbol{\gamma}_1$ ve $\boldsymbol{\gamma}_2$ eğrisi için $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ ise yoldan bağımsızdır.
@@ -89,6 +92,9 @@ $C^1$ sınıfından bir korunumlu alan kapalıdır.
 
 ::: proof
 Bu, @def:closed-field tanımından önceki hesaptır.
+:::
+
+::: lean prop:li-conservative-closed
 :::
 
 “Kapalı” adı, N3'ün tanıttığı diferansiyel formlar dilinden gelir ve kapalı kümelerle ilgisi yoktur. $\mathbb{R}^3$'te, $\mathbf{F} = (P, Q, R)$ ile üç koşul vardır: $\partial P / \partial y = \partial Q / \partial x$, $\partial P / \partial z = \partial R / \partial x$ ve $\partial Q / \partial z = \partial R / \partial y$.

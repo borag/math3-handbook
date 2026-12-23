@@ -1,7 +1,7 @@
 ---
 title: İzometriler
 source: content/G2-classical-geometry/02-plane-isometries/01-ipl-isometries.md
-source_hash: "c1931b79"
+source_hash: "9e31fed8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bu bölümde düzlem $\mathbb{R}^2$'dir. Noktaları $P = (p_1, p_2)$ çiftleridi
 
 ::: definition def:ipl-isometry (İzometri)
 Bütün $P$ ve $Q$ noktaları için $|f(P) f(Q)| = |PQ|$ olacak biçimdeki bir $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ dönüşümüne **düzlemin izometrisi** (isometry of the plane) denir.
+:::
+
+::: lean def:ipl-isometry
 :::
 
 $\mathbf{v}$ vektörü kadar [öteleme]{.idx}, $\tau_{\mathbf{v}}(x) = x + \mathbf{v}$ dönüşümüdür. Bu bir izometridir, çünkü $\tau_{\mathbf{v}}(Q) - \tau_{\mathbf{v}}(P) = Q - P$. Orijin etrafında $\theta$ açısıyla [dönme]{.idx}, şu matrisle $x \mapsto R_\theta x$ dönüşümüdür:
@@ -34,6 +37,9 @@ $f$ düzlemin bir izometrisi olsun.
 (3) $\ell$, $A \ne B$ olmak üzere $A$ ve $B$'den geçen doğru olsun. O zaman $|f(A) f(B)| = |AB| > 0$ olduğundan $f(A) \ne f(B)$'dir. (2) gereğince $\ell$'nin her noktası $f(A)$ ve $f(B)$'den geçen doğruya gider.
 :::
 
+::: lean lem:ipl-lines-to-lines
+:::
+
 İkinci araç orta dikmedir.
 
 ::: lemma lem:ipl-bisector (Orta dikme)
@@ -42,6 +48,9 @@ $P \ne Q$ olsun. $|XP| = |XQ|$ olan $X$ noktaları bir doğru oluşturur: $PQ$'n
 
 ::: proof
 $\lVert X - P \rVert^2 = \lVert X - Q \rVert^2$ denklemi açılınca $2 X \cdot (Q - P) = \lVert Q \rVert^2 - \lVert P \rVert^2$ olur. $Q - P \ne 0$ olduğundan bu, normal vektörü $Q - P$ olan bir doğrunun denklemidir. Orta nokta $(P + Q)/2$ bu denklemi sağlar.
+:::
+
+::: lean lem:ipl-bisector
 :::
 
 Bu doğru, $PQ$'nin [orta dikmesi]{.idx}dir. Şimdi üç noktanın görüntülerinin bir izometriyi belirlediğini gösterelim.
@@ -55,6 +64,9 @@ $A$, $B$, $C$ aynı doğru üzerinde olmayan üç nokta olsun.
 
 ::: proof
 2\. maddeyi ispatlarız; 1. madde $g = \mathrm{id}$ hâlidir. $X$ bir nokta olsun ve $f(X) \ne g(X)$ olduğunu varsayalım. $f(X)$'in $f(A)$, $f(B)$, $f(C)$'ye uzaklıkları $|XA|$, $|XB|$, $|XC|$'dir. $g(X)$'in $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$'ye uzaklıkları da aynıdır. Yani $f(A)$, $f(B)$, $f(C)$ noktalarının her biri $f(X)$'e ve $g(X)$'e aynı uzaklıktadır. @lem:ipl-bisector gereğince hepsi $f(X)$ ve $g(X)$ noktalarının orta dikmesi üzerindedir. $A$, $B$, $C$ aynı doğru üzerinde olmadığından bu, @lem:ipl-lines-to-lines lemmasının 2. maddesiyle çelişir.
+:::
+
+::: lean thm:ipl-three-point
 :::
 
 @fig:ipl-three-point içindeki resim bu gerekçeyi gösterir. Dördüncü bir $X$ noktasının görüntüsü, merkezleri $f(A)$, $f(B)$, $f(C)$ olan üç çember üzerindedir. İki çember en çok iki noktada kesişir. Bu noktalar, merkezlerin doğrusuna göre birbirinin ayna görüntüsüdür ve üçüncü çember bunlardan birini seçer.

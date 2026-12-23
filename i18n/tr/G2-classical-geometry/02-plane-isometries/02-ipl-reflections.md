@@ -1,7 +1,7 @@
 ---
 title: Yansımalar üretir
 source: content/G2-classical-geometry/02-plane-isometries/02-ipl-reflections.md
-source_hash: "712ef024"
+source_hash: "db8cff9b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\ell$ bir doğru, $P$ bu doğrunun bir noktası ve $\mathbf{n}$ da $\ell$'ye di
 $\ell$ doğrusuna göre **düzlemin yansıması** (reflection of the plane) şu dönüşümdür:
 $$\sigma_\ell(x) = x - 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n}.$$
 $\ell$ doğrusuna bu yansımanın [aynası]{.idx} denir.
+:::
+
+::: lean def:ipl-reflection
 :::
 
 $\sigma_\ell(x)$ noktası, $x$'ten $\ell$'ye inen dikmenin üzerinde, $\ell$'nin öbür tarafında ve aynı uzaklıktadır. $x$ ekseni için, $P = O$ ve $\mathbf{n} = (0, 1)$ alınırsa yansıma $(x, y) \mapsto (x, -y)$ olur.
@@ -32,6 +35,9 @@ $x$ noktası ancak ve ancak $(x - P) \cdot \mathbf{n} = 0$ ise, yani $x$, $\ell$
 (2) $y = \sigma_\ell(x)$ noktası için $(y - P) \cdot \mathbf{n} = -(x - P) \cdot \mathbf{n}$ olur, dolayısıyla $\sigma_\ell(y) = y + 2 \big( (x - P) \cdot \mathbf{n} \big) \mathbf{n} = x$.
 
 (3) $m$ üzerindeki nokta olarak $PQ$'nun orta noktası $M$'yi, $\mathbf{n} = (Q - P) / \lVert Q - P \rVert$ olarak da alın. O zaman $(P - M) \cdot \mathbf{n} = -\lVert Q - P \rVert / 2$ olur, dolayısıyla $\sigma_m(P) = P + (Q - P) = Q$. (2) gereğince $\sigma_m(Q) = P$.
+:::
+
+::: lean prop:ipl-reflection-facts
 :::
 
 Yansımalar, bütün izometrilerin yapı taşlarıdır. Dönüşümlerin çarpımını sağdan sola yazarız: $\sigma_m \sigma_\ell$ önce $\sigma_\ell$'yi uygular.

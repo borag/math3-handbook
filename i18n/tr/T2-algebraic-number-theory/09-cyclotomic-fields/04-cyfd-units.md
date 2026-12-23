@@ -1,7 +1,7 @@
 ---
 title: "Birimler"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/04-cyfd-units.md
-source_hash: "3d9fe63d"
+source_hash: "e44e236d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $p \nmid a$ için $(1 - \zeta^a)/(1 - \zeta)$ oranı @eq:cyfd-ratio gereğince b
 
 ::: definition def:cyfd-cyclotomic-unit (Siklotomik birim)
 $\pm\zeta^k$ sayılarının ve $p \nmid a$ olan $(1 - \zeta^a)/(1 - \zeta)$ sayılarının ve bunların terslerinin bir çarpımına, $\mathbb{Q}(\zeta_p)$'de bir **siklotomik birim** (cyclotomic unit) denir.
+:::
+
+::: lean def:cyfd-cyclotomic-unit
 :::
 
 ::: example ex:cyfd-units-five ($p = 5$ için birimler)

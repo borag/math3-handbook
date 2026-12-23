@@ -1,7 +1,7 @@
 ---
 title: "Aşırı örnekleme"
 source: content/C6-signal-processing/02-sampling/04-smpl-oversampling.md
-source_hash: "98642b6e"
+source_hash: "04d290cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hız $1$ olsun ve her örneğin büyüklüğü en çok $\varepsilon$ olan bir ha
 
 ::: definition def:smpl-oversampling (Aşırı örnekleme)
 $f$, $[-\frac W2, \frac W2]$'ye bant sınırlı olsun. $f$'yi, $\lambda > 1$ ile bir $F = \lambda W$ hızında örneklemeye $\lambda$ çarpanıyla **aşırı örnekleme** (oversampling) denir.
+:::
+
+::: lean def:smpl-oversampling
 :::
 
 $\lambda > 1$ için spektrumun kopyaları arasında genişliği $F - W$ olan boşluklar vardır. O zaman tek bir kopyayı kesip çıkaran kutunun, boşlukların içinde eğik kenarları olabilir ve çekirdeği daha hızlı azalır.

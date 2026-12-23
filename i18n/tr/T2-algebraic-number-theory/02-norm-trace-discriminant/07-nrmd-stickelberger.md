@@ -1,7 +1,7 @@
 ---
 title: "Diskriminantın işareti ve kalanı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "29341ffc"
+source_hash: "c200dfa4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $r_1$, $K$'nin gerçek gömmelerinin sayısı, $r_2$ de karmaşık gömme çiftl
 
 ::: proposition prop:nrmd-sign (Diskriminantın işareti)
 $K$'nin $\mathbb{Q}$ üzerindeki her $w_1, \dots, w_n$ tabanı için $\operatorname{disc}(w_1, \dots, w_n)$'nin işareti $(-1)^{r_2}$'dir. Özel olarak bu, $d_K$'nin işaretidir.
+:::
+
+::: lean prop:nrmd-sign
 :::
 
 @exr:nrmd-sign ispatı ister. Düşünce @prop:nrmd-square önermesindedir: karmaşık eşlenik alma, $(\sigma_i(w_j))$ matrisinin satırlarını permüte eder ve her karmaşık çiftin iki satırının yerini değiştirir.

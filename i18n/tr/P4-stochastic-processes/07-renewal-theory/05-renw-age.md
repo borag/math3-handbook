@@ -1,7 +1,7 @@
 ---
 title: "Yaş, kalan ömür ve denetim paradoksu"
 source: content/P4-stochastic-processes/07-renewal-theory/05-renw-age.md
-source_hash: "c72bf321"
+source_hash: "d9917443"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ func Simulate(rng *rand.Rand, gap Law, t float64) (times []float64, age, residua
     }
 }
 ```
+:::
+
+::: lean alg:renw-simulate
 :::
 
 ::: proposition prop:renw-age-limit (Yaşın ve kalan ömrün limit dağılımları) {lean="none: the proof rests on the key renewal theorem, which is not in Lean yet"}

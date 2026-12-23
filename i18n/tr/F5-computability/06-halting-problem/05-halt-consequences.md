@@ -1,7 +1,7 @@
 ---
 title: Sonuçlar
 source: content/F5-computability/06-halting-problem/05-halt-consequences.md
-source_hash: "89007239"
+source_hash: "eac53361"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $e$ girdisinde duran bir program, belli sayıda adımdan sonra durur. Bu sayı �
 
 ::: proof
 $b$ böyle bir fonksiyon olsun. $e \in K$ olup olmadığına karar vermek için $b(e)$ değerini hesaplayın, $P_e$ programını $e$ üzerinde $b(e)$ adım çalıştırın ve çalışma o ana kadar durmuşsa $1$, durmamışsa $0$ cevabını verin. $b(e)$ adımlık çalışma hesaplanabilirdir: $\operatorname{init}_1(e, e)$ ile başlayın ve $\operatorname{step}$ işlemini en çok $b(e)$ kez uygulayın, her seferinde $\operatorname{Halt}$ değerini test edin (@thm:murec-step-primitive). $e \in K$ ise çalışma $b(e)$ adım içinde durur ve cevap $1$ olur. $e \notin K$ ise çalışma hiç durmaz ve cevap $0$ olur. Böylece $\chi_K$ hesaplanabilir olur, bu da @thm:halt-halting ile çelişir.
+:::
+
+::: lean prop:halt-time-bound
 :::
 
 $P_e$ programının $e$ üzerindeki çalışma süresi, tanım kümesi $K$ olan bir kısmi hesaplanabilir fonksiyondur. Önerme, tam hesaplanabilir bir sınırın olamayacağını söyler.
@@ -62,6 +65,9 @@ $\psi(e) \simeq \varphi_e(e) + 1$ kısmi fonksiyonu kısmi hesaplanabilirdir, ta
 
 ::: proof
 @thm:halt-universal gereğince $\psi(e) \simeq \Phi(e, e) + 1$ kısmi hesaplanabilirdir ve ancak ve ancak $\varphi_e(e) \downarrow$ ise tanımlıdır. $g$ tam hesaplanabilir olsun ve $d$, $g$'nin bir indisi olsun. O zaman $\varphi_d(d) = g(d)$ tanımlıdır, yani $d \in K$. $g$, $\psi$ fonksiyonunu genişletseydi $g(d) = \psi(d) = \varphi_d(d) + 1 = g(d) + 1$ olurdu, bu yanlıştır.
+:::
+
+::: lean thm:halt-no-extension
 :::
 
 $\{ e : \varphi_e \text{ tam} \}$ kümesi de karar verilebilir değildir (@exr:halt-total-set) ve Bölüm 8 onun listelenebilir bile olmadığını gösterir.

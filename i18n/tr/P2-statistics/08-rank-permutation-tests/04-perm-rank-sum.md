@@ -1,7 +1,7 @@
 ---
 title: Rank toplamı testi
 source: content/P2-statistics/08-rank-permutation-tests/04-perm-rank-sum.md
-source_hash: "bc6c15bc"
+source_hash: "a1713031"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $H_0$ altında $E W = \frac{n(N+1)}{2}$ ve $\operatorname{Var} W = \frac{mn(N+1)
 $$ 0 = \operatorname{Var} \sum_{i=1}^N R_i = N \frac{N^2 - 1}{12} + N(N-1) c , $$
 ve $c = -\frac{N+1}{12}$ bulunur. $W$, $n$ rankın toplamı olduğundan $E W = \frac{n(N+1)}{2}$ olur ve şu bulunur:
 $$ \operatorname{Var} W = n \frac{N^2-1}{12} - n(n-1) \frac{N+1}{12} = \frac{n(N+1)}{12} \bigl((N - 1) - (n - 1)\bigr) = \frac{mn(N+1)}{12} . $$
+:::
+
+::: lean prop:perm-rank-sum-moments
 :::
 
 ## Kesin sıfır dağılımı

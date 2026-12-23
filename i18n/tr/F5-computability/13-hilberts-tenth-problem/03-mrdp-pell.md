@@ -1,7 +1,7 @@
 ---
 title: Pell dizileri
 source: content/F5-computability/13-hilberts-tenth-problem/03-mrdp-pell.md
-source_hash: "09979b63"
+source_hash: "f0c1c0dc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $a \ge 2$ olsun ve $d = a^2 - 1$ alalım. $(a - 1)^2 < d < a^2$ olduğundan $d$ 
 ::: definition def:mrdp-pell-sequence (Pell dizisi)
 $a \ge 2$ ve $n \ge 0$ için $x_n(a)$ ve $y_n(a)$ doğal sayıları şöyle tanımlanır:
 $$ x_n(a) + y_n(a) \sqrt{d} = (a + \sqrt{d})^n , \qquad d = a^2 - 1 . $$
+:::
+
+::: lean def:mrdp-pell-sequence
 :::
 
 Bunlara $a$'nın **Pell dizileri** (Pell sequences) denir. $a$ sabit olduğunda $x_n$ ve $y_n$ yazarız. Böylece $x_0 = 1$, $y_0 = 0$, $x_1 = a$ ve $y_1 = 1$ olur. $a = 2$ için ikililer $(1, 0)$, $(2, 1)$, $(7, 4)$, $(26, 15)$, $(97, 56)$'dır.
@@ -37,6 +40,9 @@ $a \ge 2$ olsun. $x^2 - (a^2 - 1) y^2 = 1$ denkleminin $(x, y) \in \mathbb{N}^2$
 Bu ikililer çözümdür. Karşıtı için $y$ üzerinde güçlü tümevarım kullanırız. Değişmez şudur: ikinci bileşeni $y$'den küçük olan her çözüm bir $(x_m, y_m)$'dir. $(x, y)$ bir çözüm olsun. $y = 0$ ise $x = 1 = x_0$ olur. $y \ge 1$ ise $x'$ ve $y'$ şöyle olsun:
 $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{yani} \quad x' = a x - d y , \; y' = a y - x . $$
 O zaman yukarıdakiyle aynı kuralla $x'^2 - d y'^2 = 1$ olur. $y' < y$ olur, çünkü $(a - 1)^2 < d$ olduğundan $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ eşitsizliği sağlanır. $y' \ge 0$ olur, çünkü $y \ge 1$ olduğundan $x^2 = 1 + d y^2 \le a^2 y^2$ sağlanır. $x' > 0$ olur, çünkü $d < a^2$ olduğundan $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ sağlanır. Değişmez gereğince bir $m$ için $(x', y') = (x_m, y_m)$ olur ve $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ eşitliği $(x, y) = (x_{m + 1}, y_{m + 1})$ sonucunu verir.
+:::
+
+::: lean thm:mrdp-pell-solutions
 :::
 
 @fig:mrdp-pell içindeki resim $a = 2$ için adımları gösterir.
@@ -65,6 +71,9 @@ Madde 4 için, $t = n l$ ise $y_{n(l + 1)} = x_n y_{nl} + x_{nl} y_n$ eşitliği
 Madde 5 için toplam formülleri $x_{2n} = 2 x_n^2 - 1 \equiv -1$ ve $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$ verir. Böylece her $j \ge 0$ için $x_{2n + j} = x_{2n} x_j + d \, y_{2n} y_j \equiv -x_j$ olur ve $j \le 2n$ için $x_{2n - j} = x_{2n} x_j - d \, y_{2n} y_j \equiv -x_j$ olur. Artı işaretini bir kez daha kullanırsak $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$ elde ederiz.
 :::
 
+::: lean prop:mrdp-congruences
+:::
+
 Madde 5 gereğince $x_t \bmod x_n$ değeri $t$'de $4n$ periyoduyla periyodiktir. Madde 2 gereğince $c$ modülündeki kalanlar yalnızca $a \bmod c$ değerine bağlıdır (@fig:mrdp-congruence).
 
 ::: figure fig:mrdp-congruence {fig=f5-mrdp-congruence width=1.0}
@@ -81,6 +90,9 @@ $n \ge 1$, $0 < i \le n$ ve $0 \le j < 4n$ olsun. $x_i \equiv x_j \pmod{x_n}$ is
 Önce, $a = 2$ ve $n = 1$ durumu dışında $2 x_{n - 1} < x_n$ olur. $n \ge 2$ için yineleme $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$ verir. $n = 1$ için $x_0 = 1$ ve $x_1 = a$ olur. O zaman $x_0 < \cdots < x_{n - 1}$ sayılarının kalanları $(0, x_n / 2)$ aralığında kalır, $x_n$'nin kalanı $0$'dır ve @prop:mrdp-congruences önermesinin 5. maddesine göre $x_{n + 1}, \dots, x_{2n}$ sayılarının kalanları $(x_n / 2, x_n)$ aralığındaki $x_n - x_{n - 1}, \dots, x_n - x_0$ olur. Dolayısıyla $x_0, \dots, x_{2n}$ sayıları $x_n$ modülünde ikişer ikişer denk değildir. $a = 2$ ve $n = 1$ için $x_0, x_1, x_2$ sayılarının kalanları $1, 0, 1$ olur ve tek çakışma $0$ ile $2$ indisleri arasındadır.
 
 $j \le 2n$ ise bu, $j = i$ sonucunu verir, çünkü $0 < i \le n$ olduğundan $i$ bu çakışmanın dışında kalır. $2n < j < 4n$ ise madde 5 gereğince $x_j \equiv x_{4n - j}$ olur ve $0 < 4n - j < 2n$ olduğundan $4n - j = i$ bulunur.
+:::
+
+::: lean prop:mrdp-step-down
 :::
 
 ::: figure fig:mrdp-step-down {fig=f5-mrdp-step-down width=1.0}

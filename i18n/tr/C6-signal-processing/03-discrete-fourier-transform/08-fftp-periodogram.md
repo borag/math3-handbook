@@ -1,7 +1,7 @@
 ---
 title: "Bir spektrumdaki gürültü"
 source: content/C6-signal-processing/03-discrete-fourier-transform/08-fftp-periodogram.md
-source_hash: "1290c868"
+source_hash: "9a1b93b0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ $$ I[k] = \frac{1}{N} \lvert X[k] \rvert^2 , \qquad 0 \le k \le \tfrac N2 . $$
 $I[k]$ sayıları onun [ordinatları]{.idx}dır.
 :::
 
+::: lean def:fftp-periodogram
+:::
+
 $\frac1N$ çarpanıyla $I[k]$'nin gürültü için büyüklüğü $N$'ye bağlı değildir. $x[n]$'ler, varyansı $\sigma^2$ olan beyaz gürültü olsun. O zaman $\mathbb{E}\, \lvert X[k] \rvert^2 = \sum_{n, m} \mathbb{E}(x[n]\, x[m])\, e^{-2\pi i k(n - m)/N} = N\sigma^2$'dir, çünkü yalnızca $n = m$ olan terimler kalır. Demek ki her kutuda $\mathbb{E}\, I[k] = \sigma^2$'dir. $I[k]$'nin dağılımı için varyanstan fazlası gerekir. [Gauss beyaz gürültüsü]{.idx} alıyoruz: $x[n]$'ler bağımsızdır ve dağılımları $\mathcal{N}(0, \sigma^2)$'dir.
 
 ::: lemma lem:fftp-rotation (Döndürülmüş normal vektörler)
 $Z = (Z_1, \dots, Z_N)$'nin bileşenleri bağımsız ve standart normal olsun, $Q$ da $N \times N$ bir ortogonal matris olsun. O zaman $QZ$'nin bileşenleri yine bağımsız ve standart normaldir.
+:::
+
+::: lean lem:fftp-rotation
 :::
 
 Bunu @exr:fftp-rotation alıştırmasında ispatlarsınız. Nedeni, ortak yoğunluğun yalnızca orijine uzaklığa bağlı olmasıdır.

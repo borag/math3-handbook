@@ -1,7 +1,7 @@
 ---
 title: "Kaydırma ve kesme"
 source: content/A10-homological-algebra/01-chain-complexes/06-chcx-shift.md
-source_hash: "c32b40c6"
+source_hash: "8b03af46"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bir kompleks ve kaydırılmışı. $C^i$ terimi $C[1]$'de $i - 1$ derecesinde du
 
 Bir kompleksi $n$ derecesinde keseriz ve bir taraftaki kohomolojisini korumak isteriz. Demek ki kesim yerindeki terim değişmelidir.
 
-::: definition def:chcx-truncation (Kesme)
+::: definition def:chcx-truncation (Kesme) {lean="none: Mathlib has no the truncations of a complex"}
 $C$ bir Abel kategorisinde bir kompleks ve $n \in \mathbb{Z}$ olsun. $C$ için $n$'de **kompleksin kesilmesi** (truncation of a complex) iki biçimdedir:
 $$ \tau^{\le n} C\colon \ \cdots \to C^{n-2} \to C^{n-1} \to Z^n(C) \to 0 \to \cdots $$
 $$ \tau^{\ge n} C\colon \ \cdots \to 0 \to C^n/B^n(C) \to C^{n+1} \to C^{n+2} \to \cdots $$
@@ -40,7 +40,7 @@ $\tau^{\le n}C \to C \to \tau^{\ge n}C$ kanonik morfizmaları vardır. Birincisi
 Bir kompleks ve $n = 1$'deki kesilmişleri. Renkli noktalar, kohomolojinin sıfırdan farklı olabileceği dereceleri işaretler. $\tau^{\le 1}C$'de son terim $Z^1$, $\tau^{\ge 1}C$'de ilk terim $C^1/B^1$'dir. İkisi de $H^1$'i korur.
 :::
 
-::: proposition prop:chcx-truncation (Kesmeler ve bölüm kompleksi)
+::: proposition prop:chcx-truncation (Kesmeler ve bölüm kompleksi) {lean="none: the statement uses the truncations of a complex, which Mathlib does not have"}
 $C$ bir Abel kategorisinde bir kompleks olsun.
 
 1. $0 \to \tau^{\le n}C \to C \to C/\tau^{\le n}C \to 0$ dizisi tamdır ve $C/\tau^{\le n}C \to \tau^{\ge n+1}C$ kanonik morfizması bir kuazi izomorfizmadır.

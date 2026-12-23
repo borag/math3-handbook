@@ -1,7 +1,7 @@
 ---
 title: "RHom ve türetilmiş tensör çarpımı"
 source: content/A10-homological-algebra/13-total-derived-functors/04-tdrf-hom-tensor.md
-source_hash: "e9b440f6"
+source_hash: "0578cb38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 $R$ bir halka olsun. Sol $R$-modül komplekslerinin kategorileri için $\mathsf{K}(R)$ ve $\mathsf{D}(R)$ yazın. Bir $A$ kompleksi için $\operatorname{Hom}^\bullet_R(A, -)$ funktörü kaydırmaları ve konileri işaretsiz korur, dolayısıyla üçgenlenmiş bir $\mathsf{K}(R) \to \mathsf{D}(\mathbb{Z})$ funktörüdür.
 
-::: definition def:tdrf-rhom (Türetilmiş Hom)
+::: definition def:tdrf-rhom (Türetilmiş Hom) {lean="none: Mathlib has no the derived Hom of complexes of modules"}
 $\mathbf{R}\operatorname{Hom}_R(A, B)$ **türetilmiş Hom**'u (derived Hom), $\operatorname{Hom}^\bullet_R(A, -)$'nin sağdan toplam türetilmiş funktörünün $B$'deki değeridir. Dolayısıyla $\operatorname{Hom}^\bullet_R(A, I)$'dır; burada $B \to I$, K-injektif bir komplekse bir kuazi izomorfizmadır.
 :::
 
-::: proposition prop:tdrf-rhom (Hesaplamanın iki yolu)
+::: proposition prop:tdrf-rhom (Hesaplamanın iki yolu) {lean="none: the statement uses the derived Hom of complexes of modules, which Mathlib does not have"}
 1. $H^n(\mathbf{R}\operatorname{Hom}_R(A, B)) \cong \operatorname{Hom}_{\mathsf{D}(R)}(A, B[n])$'dir. Modüller için bu $\operatorname{Ext}^n_R(A, B)$'dir.
 2. $P \to A$, $P$ K-projektif olmak üzere bir kuazi izomorfizma olsun. O zaman $\mathbf{R}\operatorname{Hom}_R(A, B) \cong \operatorname{Hom}^\bullet_R(P, B)$'dir. Dolayısıyla $\mathbf{R}\operatorname{Hom}_R$, $\mathsf{D}(R)$ üzerinde iki değişkenin de bir funktörüdür.
 :::
@@ -28,7 +28,7 @@ $\mathbf{R}\operatorname{Hom}_R(A, B)$ **türetilmiş Hom**'u (derived Hom), $\o
 
 $A$ sağ $R$-modüllerin bir kompleksi, $B$ de sol $R$-modüllerin bir kompleksi olsun.
 
-::: lemma lem:tdrf-flat (K-projektif kompleksler düzdür)
+::: lemma lem:tdrf-flat (K-projektif kompleksler düzdür) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 $P$ sağ $R$-modüllerin K-projektif bir kompleksi, $X$ de sol $R$-modüllerin asiklik bir kompleksi olsun. O zaman $P \otimes_R X$ asikliktir. Sol ile sağ yer değiştirdiğinde de aynısı geçerlidir.
 :::
 
@@ -38,7 +38,7 @@ $$ (P \otimes_R X)^+ \cong \operatorname{Hom}^\bullet_R(P, X^+) . $$
 Burada $X^+$ sağ $R$-modüllerin asiklik bir kompleksidir ve $P$ K-projektiftir, dolayısıyla sağ taraf asikliktir. Sol $R$-modüllerin bir $P$ kompleksi için 2. maddeyi kullanın.
 :::
 
-::: definition def:tdrf-tensor (Türetilmiş tensör çarpımı)
+::: definition def:tdrf-tensor (Türetilmiş tensör çarpımı) {lean="none: Mathlib has no the derived tensor product of complexes of modules"}
 $A \otimes^{\mathbf{L}}_R B$ **türetilmiş tensör çarpımı** (derived tensor product) $P \otimes_R B$'dir; burada $P \to A$, sağ $R$-modüllerin K-projektif bir kompleksinden bir kuazi izomorfizmadır. Bu, $- \otimes_R B$'nin soldan toplam türetilmiş funktörünün $A$'daki değeridir.
 :::
 
@@ -69,7 +69,7 @@ Sonlu üreteçli bir grubu girdiye koymak için onun iki terimli serbest çözü
 
 ## Eşleniklik
 
-::: theorem thm:tdrf-adjunction (Türetilmiş eşleniklik)
+::: theorem thm:tdrf-adjunction (Türetilmiş eşleniklik) {lean="none: the statement uses the derived tensor product of complexes of modules, which Mathlib does not have"}
 $R$ ve $S$ halkalar, $M$, $(S, R)$-çift modüllerin bir kompleksi, $N$ sol $R$-modüllerin bir kompleksi ve $P$ sol $S$-modüllerin bir kompleksi olsun. $\mathsf{D}(\mathbb{Z})$'de şu doğal izomorfizma vardır:
 $$ \mathbf{R}\operatorname{Hom}_S(M \otimes^{\mathbf{L}}_R N, P) \cong \mathbf{R}\operatorname{Hom}_R(N, \mathbf{R}\operatorname{Hom}_S(M, P)) . $$ {#eq:tdrf-adjunction}
 Dolayısıyla $M \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$, $\mathbf{R}\operatorname{Hom}_S(M, -)$'nin sol eşleniğidir.
@@ -89,7 +89,7 @@ Eşleniklik. $M$ çift modülü iki halkanın arasında durur. $M \otimes^{\math
 
 Aynı akıl yürütme bütün eşlenik çiftler için bir kural verir.
 
-::: proposition prop:tdrf-adjoint-pair (Türetilmiş eşlenik çiftler)
+::: proposition prop:tdrf-adjoint-pair (Türetilmiş eşlenik çiftler) {lean="none: Mathlib has the adjunction of absolute derived functors, but not derived functors on the bounded above and bounded below derived categories of this form"}
 $F\colon \mathcal{A} \to \mathcal{B}$, $G$'nin sol eşleniği olsun. $\mathcal{A}$'nın yeterince projektif, $\mathcal{B}$'nin de yeterince injektif nesnesi olsun. $\mathsf{D}^-(\mathcal{A})$'daki $A$ ve $\mathsf{D}^+(\mathcal{B})$'deki $B$ için şu doğal izomorfizma vardır:
 $$ \operatorname{Hom}_{\mathsf{D}(\mathcal{B})}(\mathbf{L}F(A), B) \cong \operatorname{Hom}_{\mathsf{D}(\mathcal{A})}(A, \mathbf{R}G(B)) . $$ {#eq:tdrf-adjoint-pair}
 :::

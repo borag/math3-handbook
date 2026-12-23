@@ -1,7 +1,7 @@
 ---
 title: "Bunun yerine bir polinomu çarpanlarına ayırmak"
 source: content/T2-algebraic-number-theory/04-ramification/03-ramk-kummer-dedekind.md
-source_hash: "50a8d014"
+source_hash: "2f3e787f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bir ideal bir sayı kümesidir ve bir asal ideal bu küme üzerinde bir koşuldu
 ::: definition def:ramk-conductor (Kondüktör)
 $R$, $K$ sayı cisminde bir düzen olsun. $R$ ile gösterilen **düzenin kondüktörü** (conductor of an order) şudur:
 $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq:ramk-conductor}
+:::
+
+::: lean def:ramk-conductor
 :::
 
 Kondüktör, $\mathcal{O}_K$'nin bir idealidir ve $1 \in \mathcal{O}_K$ olduğundan $R$'nin içindedir. $\mathcal{O}_K$'nin $R$'nin içindeki her ideali $\mathfrak{f}$'nin içindedir. Demek ki $\mathfrak{f}$ bunların en büyüğüdür. $[\mathcal{O}_K : R]$ indeksini içerir, dolayısıyla $0$ değildir. Kuadratik bir cisimde $R = \mathbb{Z} + m\mathcal{O}_K$ için kondüktör $m\mathcal{O}_K$'dir. Sıradaki lemmanın söylediği gibi kondüktör, $R$ ile $\mathcal{O}_K$'nin farklı olduğu asalları toplar.
@@ -43,6 +46,9 @@ $p$'nin $[\mathcal{O}_K : \mathbb{Z}[a]]$ indeksini bölmediğini varsayalım. O
 $$ \mathfrak{p}_i = (p, h_i(a)) , \qquad i = 1, \dots, r , $$ {#eq:ramk-kd-primes}
 idealleri, $K$'nin $p$'nin üstündeki asallarıdır ve birbirinden farklıdır. $\mathfrak{p}_i$'nin dallanma indeksi $e_i$'dir ve kalan sınıfı derecesi $h_i(x)$'in derecesidir. Demek ki şu geçerlidir:
 $$ p\mathcal{O}_K = \mathfrak{p}_1^{e_1} \cdots \mathfrak{p}_r^{e_r} , \qquad \operatorname{N}\mathfrak{p}_i = p^{\deg h_i} . $$ {#eq:ramk-kd}
+:::
+
+::: lean thm:ramk-kummer-dedekind
 :::
 
 Bu, **Kummer-Dedekind teoremi**dir (Kummer-Dedekind theorem). İspat, asalları tek bir izomorfizmadan, üsleri ise bir sayımdan okur.

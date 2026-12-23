@@ -1,7 +1,7 @@
 ---
 title: "Tam çiftler"
 source: content/A10-homological-algebra/08-spectral-sequences/03-spsq-couples.md
-source_hash: "7910bb89"
+source_hash: "86d20a30"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $C$, $p \in \mathbb{Z}$ için $F^pC \supseteq F^{p+1}C$ alt komplekslerinden bir
 $$ D^{p,q} = H^{p+q}(F^pC) , \qquad E^{p,q} = H^{p+q}(F^pC/F^{p+1}C) . $$ {#eq:spsq-filtered-couple}
 O zaman bütün diziler, çift dereceli modüllerin tek bir üçgenine sığar.
 
-::: definition def:spsq-exact-couple (Tam çift)
+::: definition def:spsq-exact-couple (Tam çift) {lean="none: Mathlib has no exact couples"}
 Bir **tam çift** (exact couple), $D$ ve $E$ gibi iki modülden ve
 $$ D \xrightarrow{\ i\ } D \xrightarrow{\ j\ } E \xrightarrow{\ k\ } D \xrightarrow{\ i\ } D $$ {#eq:spsq-couple}
 biçiminde, $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ ve $\operatorname{im} k = \ker i$ olan üç homomorfizmadan oluşur. *Diferansiyel*i $d = jk\colon E \to E$'dir.
@@ -20,7 +20,7 @@ biçiminde, $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ ve $\
 
 $kj = 0$ olduğundan $dd = j(kj)k = 0$'dır. @eq:spsq-filtered-couple için $i$'yi içermeler, $j$'yi izdüşümler indükler ve $k$ bağlantı morfizmasıdır. Bir homomorfizmanın *çift derece*si, $(p, q)$'yu ne kadar değiştirdiğini gösteren ikilidir. Burada bu, $i$ için $(-1, 1)$, $j$ için $(0, 0)$ ve $k$ için $(1, 0)$'dır. Demek ki $d$'nin çift derecesi, $d_1$'in olması gerektiği gibi, $(1, 0)$'dır.
 
-::: theorem thm:spsq-derived-couple (Türetilmiş çift)
+::: theorem thm:spsq-derived-couple (Türetilmiş çift) {lean="none: the statement uses exact couples, which Mathlib does not have"}
 $(D, E, i, j, k)$ bir tam çift olsun. $D' = iD$ koyun ve $E' = \ker d/\operatorname{im} d$ olsun. O zaman
 $$ i'(y) = i(y), \qquad j'(ix) = [jx], \qquad k'[e] = ke $$ {#eq:spsq-derived}
 iyi tanımlı homomorfizmalardır ve $(D', E', i', j', k')$ yine bir tam çifttir.
@@ -48,7 +48,7 @@ Bir tam çift ve onun türetilmiş çifti. Yeni $D$, $i$'nin görüntüsüdür v
 
 ## Sayfalar tek adımda
 
-::: proposition prop:spsq-explicit (Açık sayfalar)
+::: proposition prop:spsq-explicit (Açık sayfalar) {lean="none: the statement uses exact couples, which Mathlib does not have"}
 $i^{r-1}$, $i$'nin $(r-1)$ katlı bileşkesi olsun. $r$. çift $D_r = i^{r-1}D$ ve
 $$ E_r = k^{-1}(i^{r-1}D) \,/\, j(\ker i^{r-1}) . $$ {#eq:spsq-explicit}
 $d_r[e]$ diferansiyeli şöyle bulunur: $ke = i^{r-1}x$ yazın ve $[jx]$'i alın.
@@ -72,7 +72,7 @@ Demek ki Bockstein homomorfizması $\mathbb{Z}/4$ grubunu görmez, ama ikinci sa
 
 Bir cisim üzerinde daha fazlası söylenebilir. $C$, toplam boyutu sonlu olan ve $C = F^sC \supseteq F^{s+1}C \supseteq \cdots \supseteq F^tC = 0$ alt kompleksleri bulunan bir vektör uzayları kompleksi olsun. Bir $c \neq 0$ elemanının *katman*ı, $c \in F^pC$ olan en büyük $p$'dir. $C$'nin bir tabanında her $F^pC$'yi, tabanın onda bulunan elemanları geriyorsa ve tabanın her elemanı bir $C^n$'de ise taban *uyarlanmış*tır.
 
-::: proposition prop:spsq-adapted (Bir cisim üzerinde filtrelenmiş bir kompleks)
+::: proposition prop:spsq-adapted (Bir cisim üzerinde filtrelenmiş bir kompleks) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 $C$ kompleksinin öyle bir uyarlanmış tabanı vardır ki $d$, onun her elemanını $0$'a ya da onun başka bir elemanına, $0$'a gitmeyen farklı elemanları da farklı elemanlara gönderir. $r \geq 1$ için $E_r^{p,q}$'nun boyutu, $p + q$ derecesinde $p$ katmanındaki taban elemanlarından, katmanları arasındaki fark $r$'den küçük olan bir $x \mapsto y$ çiftine ait olmayanların sayısıdır.
 :::
 

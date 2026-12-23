@@ -1,7 +1,7 @@
 ---
 title: "Zamanla değişen hızlar"
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "8ecd8ba0"
+source_hash: "eca71cec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
     return best
 }
 ```
+:::
+
+::: lean alg:ppp-changepoint
 :::
 
 ::: example ex:ppp-coal (Kömür madenleri ne zaman daha güvenli oldu?)

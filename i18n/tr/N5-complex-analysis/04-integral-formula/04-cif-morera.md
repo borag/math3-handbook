@@ -1,7 +1,7 @@
 ---
 title: Morera teoremi ve limitler
 source: content/N5-complex-analysis/04-integral-formula/04-cif-morera.md
-source_hash: "32e5785a"
+source_hash: "ab33d37d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ fonksiyonu $U$ üzerinde holomorftur.
 $\bar D \subseteq U$ kapalı diski üzerinde $\varphi$, $[\alpha, \beta] \times \bar D$ kompakt kümesi üzerinde düzgün süreklidir (@thm:mcont-heine-cantor), bu yüzden $F$, $\bar D$ üzerinde ve dolayısıyla $U$ üzerinde süreklidir. $T \subseteq U$ bir kapalı üçgen olsun. $\partial T$'nin her kenarı bir $z(s)$, $0 \le s \le 1$ doğru parçasıdır ve $[\alpha, \beta] \times [0, 1]$ karesi üzerinde $\varphi(t, z(s)) z'(s)$ fonksiyonu süreklidir. Gerçek ve sanal kısımlarına uygulanan Fubini teoremi (@thm:fubini-box) gereğince integrallerin sırası değiştirilebilir:
 $$ \oint_{\partial T} F(z) \, dz = \int_\alpha^\beta \oint_{\partial T} \varphi(t, z) \, dz \, dt = 0 , $$
 Son eşitlik her $t$ için @thm:cint-goursat gereğince geçerlidir. Böylece @thm:cif-morera gereğince $F$ holomorftur.
+:::
+
+::: lean prop:cif-integral-holomorphic
 :::
 
 Örneğin $F(z) = \int_0^1 e^{tz} \, dt$ bir tam fonksiyondur. $z \neq 0$ için $(e^z - 1)/z$'ye eşittir, bu yüzden bu bölüm, $0$'da $1$ değerini alan bir tam fonksiyona genişler.

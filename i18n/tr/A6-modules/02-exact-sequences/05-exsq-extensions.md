@@ -1,7 +1,7 @@
 ---
 title: Modüllerin genişlemeleri
 source: content/A6-modules/02-exact-sequences/05-exsq-extensions.md
-source_hash: "5adf822d"
+source_hash: "696f74ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Denklik, $E \cong E'$ olmasından daha fazlasını ister. İzomorfizma, $A$ üze
 
 ## ℤ/p'nin ℤ/p ile genişlemeleri
 
-::: proposition prop:exsq-zp-extensions (ℤ/p'nin ℤ/p ile genişlemeleri)
+::: proposition prop:exsq-zp-extensions (ℤ/p'nin ℤ/p ile genişlemeleri) {lean="none: the classification needs a count of all equivalence classes of extensions, a long case analysis that is not in Lean yet"}
 $p$ bir asal sayı olsun. $\mathbb{Z}/p$'nin $\mathbb{Z}/p$ ile $\mathbb{Z}$-modül olarak genişlemelerinin tam olarak $p$ sınıfı vardır. Bir sınıf parçalanandır ve orta modülü $\mathbb{Z}/p \oplus \mathbb{Z}/p$'dir. Diğer $p - 1$ sınıfın hepsinin orta modülü $\mathbb{Z}/p^2$'dir.
 :::
 

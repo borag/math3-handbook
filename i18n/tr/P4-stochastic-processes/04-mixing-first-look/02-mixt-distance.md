@@ -1,7 +1,7 @@
 ---
 title: "Durağanlığa uzaklık"
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "7ca04a9b"
+source_hash: "2b20b677"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Bu, $\delta = 0$ için de geçerlidir. $\mu = P^s(x, \cdot)$ ve $\nu = P^s(y, \c
 3. @eq:mixt-contraction içinde $\mu = P^s(x, \cdot)$ ve $\nu = \pi$ alın. $\pi P^t = \pi$ olduğundan bu, $d(s + t) \le d(s) \, \bar d(t)$ verir. $\bar d(1) \le 1$ ile tek adımlık hâl birinci iddiadır.
 :::
 
+::: lean prop:mixt-submultiplicative
+:::
+
 Bir zincirin hızını tek bir sayının betimlemesinin nedeni 2. maddedir. Bir $s$ için $\bar d(s) \le e^{-1}$ ise her $k$ için $\bar d(ks) \le e^{-k}$'dir. Demek ki $s$ anından sonra uzaklık, $s$ adımlık her dönemde en az $e$ çarpanıyla küçülür.
 
 ## Karışma zamanı
@@ -43,6 +46,9 @@ Bir zincirin hızını tek bir sayının betimlemesinin nedeni 2. maddedir. Bir 
 ::: definition def:mixt-mixing-time (Karışma zamanı)
 $0 < \varepsilon < 1$ olsun. Zincirin $\varepsilon$ düzeyindeki **karışma zamanı** (mixing time) şudur:
 $$ t_{\mathrm{mix}}(\varepsilon) = \min \{ t \ge 0 : d(t) \le \varepsilon \} . $$
+:::
+
+::: lean def:mixt-mixing-time
 :::
 
 Aperiyodik bir zincir için yakınsama teoremi $d(t) \to 0$ verir, dolayısıyla $t_{\mathrm{mix}}(\varepsilon)$ sonludur. $d$ artmadığı için bütün $t \ge t_{\mathrm{mix}}(\varepsilon)$ değerlerinde $d(t) \le \varepsilon$'dur. Alışılmış düzey $\varepsilon = \frac14$'tür. Seçimin önemi azdır, çünkü $\frac12$'nin altındaki herhangi bir düzey bütün ötekileri denetler:
@@ -111,12 +117,18 @@ func MixingTime(d []float64, eps float64) int {
 ```
 :::
 
+::: lean alg:mixt-tv
+:::
+
 ## Tembel zincirler
 
 Durumların $n$ sayısı çift ise, döngü üzerinde her zaman hareket eden yürüyüş düzgün dağılıma hiç yaklaşmaz. Çift sayı olan anlarda, çift sayı olan durumlardadır, dolayısıyla her $t$ için $d(t) \ge \frac12$'dir. Bu, Bölüm 2'deki periyodikliktir ve basit bir çaresi vardır.
 
 ::: definition def:mixt-lazy (Tembel zincir)
 Her $x$ durumu için $P(x, x) \ge \frac12$ ise zincire **tembel zincir** (lazy chain) denir. Bir $P$ geçiş matrisinin tembel biçimi $\frac12 (P + I)$'dır.
+:::
+
+::: lean def:mixt-lazy
 :::
 
 Tembel biçim her adımdan önce hilesiz bir madenî para atar ve tura gelirse yerinde kalır. P1 ve @exr:cmc-lazy, $P$ indirgenemez ise bunun indirgenemez ve aperiyodik olduğunu ve aynı durağan dağılıma sahip olduğunu gösterdi. Tersine, her tembel zincir, elemanları negatif olmayan $2P - I$ matrisli zincirin tembel biçimidir. Bedeli zamanda 2 çarpanıdır, çünkü tembel biçim $t$ adımda yaklaşık $t/2$ kez hareket eder. Karşılığında periyodikliği yoktur ve Kısım 4.6 ikinci bir kazanç, özdeğerlerinin negatif olmadığını gösterir.

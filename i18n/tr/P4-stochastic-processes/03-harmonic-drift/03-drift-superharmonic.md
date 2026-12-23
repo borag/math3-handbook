@@ -1,7 +1,7 @@
 ---
 title: "Üst harmonik fonksiyonlar ve kalıcılık"
 source: content/P4-stochastic-processes/03-harmonic-drift/03-drift-superharmonic.md
-source_hash: "56479578"
+source_hash: "fc4cd027"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:drift-superharmonic (Bir zincirin üst harmonik fonksiyonu)
 $D \subseteq S$ olsun. Her $x \in D$ için $\sum_y P(x, y) |f(y)| < \infty$ ve $Pf(x) \le f(x)$ ise $f : S \to \mathbb{R}$ fonksiyonu $D$ üzerinde üst harmoniktir. $D = S$ ise $f$'ye, matrisi $P$ olan **zincirin üst harmonik fonksiyonu** (superharmonic function of a chain) denir.
+:::
+
+::: lean def:drift-superharmonic
 :::
 
 Her $A \subseteq S$ için $h(x) = \mathbb{P}_x(\tau_A < \infty)$ ulaşma olasılığı üst harmoniktir: $A$ dışında harmoniktir ve $A$ üzerinde $Ph \le 1 = h$'dir.

@@ -1,7 +1,7 @@
 ---
 title: Hermite normal biçimi
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "0a565028"
+source_hash: "28000e2a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $m \times n$ boyutlu bir tam sayı matrisi $H$, bir $r \geq 0$ için şu koşull
 
 Koşul 1 ve koşul 2 bir basamak yapısı oluşturur, dolayısıyla her pivotun altındaki elemanlar $0$'dır. $r$ tam sayısı $H$'nin rankıdır ve sıfırdan farklı satırlar doğrusal bağımsızdır. $\mathbb{Z}$ üzerinde bir pivot genel olarak satır işlemleriyle $1$ yapılamaz ve koşul 4, “pivotun üstündeki elemanlar $0$'dır” ifadesini “pivota göre kalanlardır” ifadesiyle değiştirir.
 
-::: theorem thm:pidm-hermite (Hermite normal biçimi)
+::: theorem thm:pidm-hermite (Hermite normal biçimi) {lean="none: Mathlib has no Hermite normal form"}
 $A$, $m \times n$ boyutlu bir tam sayı matrisi olsun.
 
 1. $H = UA$ matrisi Hermite normal biçiminde olacak şekilde tersinir bir tam sayı matrisi $U$ vardır.
@@ -48,7 +48,7 @@ $$ \begin{pmatrix} 4 & 6 & 2 \\ 2 & 4 & 6 \\ 6 & 2 & 4 \end{pmatrix} \to \begin{
 
 ## Algoritma
 
-::: algorithm alg:pidm-hermite (Hermite normal biçimi)
+::: algorithm alg:pidm-hermite (Hermite normal biçimi) {lean="none: the proof that the method is correct rests on the Hermite normal form, which is not in Lean yet"}
 Girdi: $m \times n$ boyutlu bir tam sayı matrisi $A$. Çıktı: Hermite normal biçiminde $H$, $H = UA$ olacak şekilde tersinir bir $U$ ve $r$ rankı.
 
 1. $H \gets A$, $U \gets I_m$, $r \gets 0$
@@ -128,7 +128,7 @@ $$ x = Q y = (-4, 3, 0) + t\,(1, -2, 1), \qquad t \in \mathbb{Z} . $$
 $\mathbb{Q}$ üzerinde sistemin her $b$ için çözümü vardır, çünkü $A$'nın rankı $2$'dir. $\mathbb{Z}$ üzerinde $b = (1, 0)$ sağ tarafının çözümü yoktur, çünkü $2x_1 + 4x_2 + 6x_3$ çifttir.
 :::
 
-::: algorithm alg:pidm-solve (Bir doğrusal sistemin tam sayı çözümleri)
+::: algorithm alg:pidm-solve (Bir doğrusal sistemin tam sayı çözümleri) {lean="none: the method needs the Smith form of an integer matrix as a product with invertible matrices, which Mathlib does not have"}
 Girdi: $m \times n$ boyutlu bir tam sayı matrisi $A$ ve $b \in \mathbb{Z}^m$. Çıktı: “çözüm yok” ya da @eq:pidm-solutions içindeki gibi $x_0$ ve $Ax = 0$ çözümlerinin bir tabanı $q_{r+1}, \dots, q_n$.
 
 1. @alg:snf-smith ile $D = PAQ$ ve onun $r$ rankını hesaplayın

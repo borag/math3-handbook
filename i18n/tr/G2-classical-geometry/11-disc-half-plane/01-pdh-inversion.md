@@ -1,7 +1,7 @@
 ---
 title: Bir çembere göre evirtim
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "d3a5223e"
+source_hash: "6737915e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir doğruya göre yansıma doğruyu sabit tutar ve doğrunun iki tarafının ye
 $C$, merkezi $O$ ve yarıçapı $r$ olan bir çember olsun. $C$ için **çembere göre evirtim** (inversion in a circle), her $P \ne O$ noktasını, $O$'dan çıkıp $P$'den geçen ışın üzerinde şu koşulu sağlayan $P'$ noktasına götürür:
 $$OP \cdot OP' = r^2.$$
 Bu dönüşümü $\iota_C$ ile, $C$'nin merkezi $a$ ve yarıçapı $r$ ise $\iota_{a,r}$ ile gösteririz.
+:::
+
+::: lean def:pdh-inversion
 :::
 
 $C$'nin bir noktası sabit kalır, $C$'nin içindeki bir nokta dışarı gider, $O$'ya yakın bir nokta da çok uzağa gider. $OP' \cdot OP = r^2$ de olduğundan $\iota_C(P') = P$ olur, yani $\iota_C \circ \iota_C$ birim dönüşümdür. Merkezin görüntüsü yoktur. Düzleme bir $\infty$ noktası ekler ve $\iota_C(O) = \infty$, $\iota_C(\infty) = O$ alırız. O zaman $\iota_C$, $\mathbb{C} \cup \{ \infty \}$ kümesinin birebir örten bir dönüşümü olur.
@@ -29,6 +32,9 @@ $$\iota_{a,r}(z) = a + \frac{r^2}{\overline{z} - \overline{a}}.$$
 Görüntü, $t > 0$ ve $t |z - a|^2 = r^2$ olmak üzere $a + t(z - a)$ noktasıdır. Buradan $t = r^2 / |z - a|^2$ bulunur. @prop:cx-conj-rules gereğince $|z - a|^2 = (z - a)(\overline{z} - \overline{a})$ olur, dolayısıyla $t(z - a) = r^2 / (\overline{z} - \overline{a})$ elde edilir.
 :::
 
+::: lean prop:pdh-inversion-complex
+:::
+
 Birim çember için formül $\iota_{0,1}(z) = 1 / \overline{z}$ olur. $s(z) = a + rz$ dönüşümü bir benzerlik dönüşümüdür (@prop:ipl-complex-form) ve
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
 çünkü $w = (z - a)/r$ için $s(1 / \overline{w})$ ifadesi $a + r^2 / (\overline{z} - \overline{a})$'ya eşittir.
@@ -41,6 +47,9 @@ $O$'dan geçen bir doğru $\iota_C$ altında kendisine gider. $O$'dan geçmeyen 
 Düzlemin şu denklemi sağlayan $z$ noktalarının kümesine **genelleştirilmiş çember** (generalized circle) denir:
 $$A |z|^2 + \overline{B} z + B \overline{z} + C = 0,$$
 burada $A$ ve $C$ gerçek, $B$ karmaşık sayıdır ve $|B|^2 > AC$ olur. $A = 0$ ise kümeye $\infty$ noktasını da ekleriz.
+:::
+
+::: lean def:pdh-generalized-circle
 :::
 
 $(A, B, C)$ üçlüsü, küme tarafından $0$'dan farklı bir gerçek çarpan farkıyla belirlenir. $A \ne 0$ ise $A$'ya bölün. $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$ eşitliğiyle denklem şu biçimi alır:
@@ -89,6 +98,9 @@ dolayısıyla $x$ noktasındaki türev, $u = x / |x|$ olmak üzere $|x|^{-2} (I 
 
 ::: definition def:pdh-orthogonal-circles (Dik çemberler)
 Bir $P$ noktasında kesişen iki çemberin $P$'deki teğetleri dik ise bu çemberlere **dik çemberler** (orthogonal circles) denir. Bir doğru bir çemberin merkezinden geçiyorsa doğru ile çember diktir.
+:::
+
+::: lean def:pdh-orthogonal-circles
 :::
 
 ::: lemma lem:pdh-power-of-point (Dik çemberler ve noktanın kuvveti) {lean="none: this library has not stated it yet"}

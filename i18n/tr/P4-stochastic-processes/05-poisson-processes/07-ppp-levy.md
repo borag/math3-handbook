@@ -1,7 +1,7 @@
 ---
 title: "Bileşik Poisson süreçleri ve Lévy süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/07-ppp-levy.md
-source_hash: "5d08f744"
+source_hash: "18d14cf1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hasarlar bir sigortacıya, bir Poisson sürecinin $T_1 < T_2 < \cdots$ varış z
 
 ::: definition def:ppp-compound (Bileşik Poisson süreci)
 $(N_t)$, hızı $\lambda > 0$ olan bir Poisson süreci ve $\xi_1, \xi_2, \ldots$, ortak bir $\rho$ dağılımlı, $(N_t)$'den bağımsız, bağımsız gerçek değişkenler olsun. $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, süreci, hızı $\lambda$ ve sıçrama dağılımı $\rho$ olan bir **bileşik Poisson süreci**dir (compound Poisson process).
+:::
+
+::: lean def:ppp-compound
 :::
 
 ::: proposition prop:ppp-compound (Artımlar ve karakteristik fonksiyon) {lean="none: the law of the compound sum needs conditioning on the count, which is not in Lean yet"}
@@ -37,6 +40,9 @@ Gerçek bir $(X_t)_{t \ge 0}$ süreci şunları sağlıyorsa bir **Lévy süreci
 2. $0 \le t_0 < t_1 < \cdots < t_k$ için $X_{t_1} - X_{t_0}, \ldots, X_{t_k} - X_{t_{k-1}}$ artımları bağımsızdır;
 3. $s < t$ için $X_t - X_s$'nin dağılımı $X_{t-s}$'ninkidir;
 4. hemen hemen her $\omega$ için $t \mapsto X_t(\omega)$ yolu sağdan süreklidir ve soldan limitleri vardır.
+:::
+
+::: lean def:ppp-levy
 :::
 
 $X_t = bt$ doğrusu, Brown hareketi (@def:brown-brownian) ve her bileşik Poisson süreci birer Lévy sürecidir; bağımsız Lévy süreçlerinin bir toplamı da öyledir.

@@ -1,7 +1,7 @@
 ---
 title: Parçalanma cisimleri
 source: content/A6-modules/13-central-simple-algebras/07-csa-splitting.md
-source_hash: "0094fdde"
+source_hash: "4d3f8a2f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bir $\bar k$ cebirsel kapanışı, @prop:csa-dimension-square gereğince her $A$
 
 Bu alt kısımda $\mathrm{i}$, $\mathrm{i}^2 = -1$ olan karmaşık sayıyı, $i$ ve $j$ ise kuaterniyonları gösterir.
 
-::: proposition prop:csa-h-tensor-c (Karmaşık sayılar üzerinde kuaterniyonlar)
+::: proposition prop:csa-h-tensor-c (Karmaşık sayılar üzerinde kuaterniyonlar) {lean="none: the isomorphism needs explicit complex matrices and a dimension count, a long computation that is not in Lean yet"}
 Şu matrisleri alın:
 $$ I = \begin{bmatrix} \mathrm{i} & 0 \\ 0 & -\mathrm{i} \end{bmatrix}, \qquad J = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}, \qquad IJ = \begin{bmatrix} 0 & \mathrm{i} \\ \mathrm{i} & 0 \end{bmatrix} . $$
 $i \otimes 1 \mapsto I$, $j \otimes 1 \mapsto J$ ve $1 \otimes z \mapsto z \cdot 1$ olan bir $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \to M_2(\mathbb{C})$ $\mathbb{C}$-cebir izomorfizması vardır. Yani $\mathbb{C}$, $\mathbb{H}$'yi parçalar.
@@ -40,7 +40,7 @@ $\mathbb{H}$'nin $1, i, j, ij$ tabanının $\mathbb{H} \otimes_{\mathbb{R}} \mat
 
 $\mathbb{C}$ cismi $\mathbb{H}$'nin maksimal bir alt cismidir. Genel durum da budur.
 
-::: proposition prop:csa-subfield-splits (Maksimal bir alt cisim parçalar)
+::: proposition prop:csa-subfield-splits (Maksimal bir alt cisim parçalar) {lean="none: the proof rests on the double centralizer theorem, which is not in Lean yet"}
 $A$, $k$ üzerinde derecesi $n$ olan bir merkezî basit cebir olsun ve $K \subseteq A$, $[K : k] = n$ olan bir alt cisim olsun. O zaman $K$, $A$'yı parçalar. Özel olarak, merkezî bir $D$ bölme cebirinin her maksimal alt cismi $D$'yi parçalar.
 :::
 

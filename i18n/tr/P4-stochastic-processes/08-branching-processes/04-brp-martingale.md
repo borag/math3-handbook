@@ -1,7 +1,7 @@
 ---
 title: "Martingal limiti"
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "24475d31"
+source_hash: "d8bd5a9a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Bu **Kesten-Stigum teoremi** (Kesten-Stigum theorem) 1966'dandır [@kestenstigum
 ::: definition def:brp-size-biased (Büyüklük yanlı dağılım)
 $0 < m < \infty$ olsun. $(p_k)$ yavru dağılımının **büyüklük yanlı dağılım**ı (size-biased law) şudur:
 $$ \hat p_k = \frac{k p_k}{m} , \qquad k = 1, 2, \ldots $$
+:::
+
+::: lean def:brp-size-biased
 :::
 
 Lotka dağılımı için $\hat p_1 = 0.184$ ve $\hat p_2 = 0.222$'dir. Büyüklük yanlı dağılımın ortalaması $\mathbb{E}[\xi^2]/m = 3.37$'dir. Demek ki bütün oğullardan rastgele bir oğul seçerseniz babasının ortalama $1.15$ değil, $3.37$ oğlu vardır.

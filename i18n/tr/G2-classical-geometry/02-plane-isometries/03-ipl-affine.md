@@ -1,7 +1,7 @@
 ---
 title: İzometrilerin afin dönüşümler olarak ifadesi
 source: content/G2-classical-geometry/02-plane-isometries/03-ipl-affine.md
-source_hash: "f7291f18"
+source_hash: "2e99e4b7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$\lVert g(x) - g(y) \rVert^2 = \lVert g(x) \rVert^2 - 2\, g(x) \cdot g(y) + \lV
 ve $g$ olmadan yazılmış aynı eşitlikten $g(x) \cdot g(y) = x \cdot y$ buluruz. $\mathbf{e}_1 = (1, 0)$ ve $\mathbf{e}_2 = (0, 1)$ olsun. $g(\mathbf{e}_1)$ ve $g(\mathbf{e}_2)$ vektörleri ortonormaldir, bu yüzden bu vektörleri sütun olarak alan $A$ matrisi ortogonaldir. $g(x)$'in bu tabandaki koordinatları $g(x) \cdot g(\mathbf{e}_i) = x \cdot \mathbf{e}_i = x_i$'dir. Böylece $g(x) = x_1 g(\mathbf{e}_1) + x_2 g(\mathbf{e}_2) = Ax$ ve $f(x) = Ax + b$ olur. $b$ ve sütunlar için verilen formüller ikilinin tek olduğunu gösterir.
 :::
 
+::: lean thm:ipl-affine
+:::
+
 İspatta işi iç çarpım gördü. Stanisław Mazur ve Stanisław Ulam 1932'de, bir gerçek normlu uzaydan bir başkasının üzerine giden her izometrinin afin olduğunu, hiç iç çarpım kullanmadan ispatladı [@mazurulam1932].
 
 ::: definition def:ipl-orthogonal-group (Ortogonal gruplar)
 Matris çarpımıyla birlikte ortogonal $2 \times 2$ matrislerin kümesine **ortogonal grup** (orthogonal group) denir ve $O(2)$ ile gösterilir. Bu grubun determinantı $1$ olan matrislerden oluşan alt grubuna **özel ortogonal grup** (special orthogonal group) denir ve $SO(2)$ ile gösterilir.
+:::
+
+::: lean def:ipl-orthogonal-group
 :::
 
 Bunlar gruptur: iki ortogonal matrisin çarpımı ortogonaldir ve $A$'nın tersi $A^{\mathsf{T}}$'dir. $\det(A^{\mathsf{T}} A) = 1$ olduğundan, bir ortogonal matrisin determinantı $1$ ya da $-1$'dir. Bir $\varphi$ açısı için şunu tanımlayalım:
@@ -37,8 +43,14 @@ $SO(2)$'nin her elemanı bir $R_\theta$ dönme matrisidir. $O(2)$'nin determinan
 Bir ortogonal $A$ matrisinin ilk sütunu bir $(\cos\theta, \sin\theta)$ birim vektörüdür. İkinci sütun ona dik bir birim vektördür, yani $(-\sin\theta, \cos\theta)$ ya da $(\sin\theta, -\cos\theta)$'dır. Birinci durumda $A = R_\theta$ ve $\det A = 1$ olur. İkinci durumda $\det A = -1$ ve $\varphi = \theta/2$ için $A = S_\varphi$ olur. $\mathbf{u} = (\cos\varphi, \sin\varphi)$ ve $\mathbf{n} = (-\sin\varphi, \cos\varphi)$ olsun. İki kat açı formülleri $S_\varphi \mathbf{u} = \mathbf{u}$ ve $S_\varphi \mathbf{n} = -\mathbf{n}$ verir. $O$'dan geçen ve yönü $\mathbf{u}$ olan doğruya göre yansıma, $\mathbf{u}$ ve $\mathbf{n}$ üzerinde aynı etkiyi yapar, dolayısıyla iki doğrusal dönüşüm eşittir.
 :::
 
+::: lean prop:ipl-o2
+:::
+
 ::: definition def:ipl-euclidean-group (Öklid grubu)
 Çarpım olarak bileşke alınmak üzere, düzlemin izometrilerinin kümesine **Öklid grubu** (Euclidean group) denir ve $E(2)$ ile gösterilir.
+:::
+
+::: lean def:ipl-euclidean-group
 :::
 
 @thm:ipl-three-reflections gereğince her izometrinin tersi de bir izometridir, bu yüzden $E(2)$ bir gruptur. @thm:ipl-affine gereğince $E(2)$'nin bir elemanını $(A, b)$ ikilisi olarak yazarız. Önce $x \mapsto A'x + b'$, sonra $x \mapsto Ax + b$ uygulandığında bileşke $x \mapsto AA'x + (Ab' + b)$ olur, yani
@@ -57,6 +69,9 @@ $A$'nın determinantı izometrileri iki türe ayırır.
 
 ::: definition def:ipl-direct (Yön koruyan ve yön değiştiren izometriler)
 $\det A = 1$ ise $x \mapsto Ax + b$ izometrisine **yön koruyan izometri** (direct isometry), $\det A = -1$ ise **yön değiştiren izometri** (opposite isometry) denir.
+:::
+
+::: lean def:ipl-direct
 :::
 
 Öteleme ve dönme yön koruyandır. Yansıma yön değiştirendir: @prop:ipl-reflection-facts ispatında doğrusal kısmı, determinantı $-1$ olan $I - 2\mathbf{n}\mathbf{n}^{\mathsf{T}}$ Householder matrisidir. Yön koruyan bir izometri her üçgenin yönünü korur, yön değiştiren bir izometri ise @fig:ipl-opening içindeki resimde olduğu gibi onu ters çevirir.

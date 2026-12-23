@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/03-discrete-fourier-transform/exercises.md
-source_hash: "10c6704a"
+source_hash: "a0cd7910"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ Elemanları $0.9^{\lvert j-k \rvert}$ olan $T_N x = b$ sistemini $N = 64$, $256$
 
 ::: exercise exr:fftp-lean {level=2 lean=true}
 Mathlib'de `x : ZMod N → ℂ`'nin dönüşümü, çarpansız @eq:fftp-dft toplamı olan `ZMod.dft x`'tir. Dönüşümün dönüşümünün $N\, x[-n]$ olduğunu, `ZMod.dft_dft` lemmasıyla, Lean'de ispatlayın. Art arda dört dönüşümün $N^2 x$ verdiğini çıkarın. Dönüşümün matrisinin olası özdeğerleri nelerdir?
+:::
+
+::: lean exr:fftp-lean
 :::
 
 ## Konuşalım

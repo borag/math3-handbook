@@ -1,7 +1,7 @@
 ---
 title: "Tek bir bit yeter"
 source: content/C6-signal-processing/02-sampling/07-smpl-sigma-delta.md
-source_hash: "fdfac598"
+source_hash: "84e58715"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bir arkadaşınıza her gün $0.4$ madenî para borçlanıyorsunuz ve elinizde y
 ::: definition def:smpl-sigma-delta (Sigma-delta dönüştürücü)
 $x$, $|x[n]| \le 1$ olan gerçek bir sinyal olsun. Ondan $q[n] \in \{1, -1\}$ bitlerini, durum denen ve sürekli güncellenen bir $u[n]$ hatasıyla, aşağıdaki kurala göre üreten yönteme **sigma-delta modülasyonu** (sigma-delta modulation) denir:
 $$ q[n] = \begin{cases} 1 & \text{eğer } u[n-1] + x[n] \ge 0 , \\ -1 & \text{eğer } u[n-1] + x[n] < 0 , \end{cases} \qquad u[n] = u[n-1] + x[n] - q[n] . $$ {#eq:smpl-sigma-delta}
+:::
+
+::: lean def:smpl-sigma-delta
 :::
 
 ::: example ex:smpl-sigma-delta-constant (0.4 sabiti)
@@ -35,6 +38,9 @@ Bütün $n$ tam sayıları için $|x[n]| \le 1$ ve $|u[0]| \le 1$ olsun.
 
 1. $n = 1, 2, 3, \dots$ için @eq:smpl-sigma-delta kuralı, bütün $n \ge 0$'lar için $|u[n]| \le 1$ verir.
 2. Bütün $n \le 0$'lar için de, $|u[n]| \le 1$ ve $u[n] = u[n-1] + x[n] - q[n]$ olan $q[n]$ bitleri ve $u[n]$ durumları vardır.
+:::
+
+::: lean lem:smpl-sigma-delta-state
 :::
 
 $0 \le u[n-1] + x[n] \le 2$ ise $1$ çıkarırız, $-2 \le u[n-1] + x[n] < 0$ ise $1$ ekleriz. İkisi de $[-1, 1]$'e düşer. Madde 2 için kuralı zamanda geriye doğru çalıştırırız. @exr:smpl-sigma-delta-state ispatı ister.

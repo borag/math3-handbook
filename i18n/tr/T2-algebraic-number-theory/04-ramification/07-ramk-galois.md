@@ -1,7 +1,7 @@
 ---
 title: "Galois genişlemeleri"
 source: content/T2-algebraic-number-theory/04-ramification/07-ramk-galois.md
-source_hash: "9997fb33"
+source_hash: "c7a5b5a7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $\mathfrak{P}'$'nün $\sigma\mathfrak{P}$ asallarından hiçbiri olmadığını 
 Şimdi $\sigma\mathfrak{P} = \mathfrak{P}'$ olsun. $\sigma$'yı $\mathfrak{p}\mathcal{O}_L$'nin ayrılışına uyguluyoruz. $\mathfrak{p}\mathcal{O}_L$ ideali değişmez, dolayısıyla $\mathfrak{P}$ ve $\mathfrak{P}'$'nün üsleri aynıdır. Ayrıca $\sigma$, $\mathcal{O}_K/\mathfrak{p}$'yi sabit bırakan bir $\mathcal{O}_L/\mathfrak{P} \cong \mathcal{O}_L/\mathfrak{P}'$ izomorfizması üretir. Demek ki kalan sınıfı dereceleri eşittir. O zaman @eq:ramk-fundamental, $gef = [L : K]$'dir.
 :::
 
+::: lean thm:ramk-transitive
+:::
+
 Demek ki $5$'in üstünde $f = 2$ olan bir asalın yanında $f = 1$ olan bir asalın bulunması, $\mathbb{Q}(\sqrt[3]{2})$'nin $\mathbb{Q}$ üzerinde Galois olmadığını ispatlar.
 
 ## Ayrışma ve eylemsizlik
@@ -32,6 +35,9 @@ $L/K$, grubu $G$ olan bir Galois genişlemesi ve $\mathfrak{P}$, $L$'nin $\mathf
 $$ D(\mathfrak{P}) = \{\sigma \in G : \sigma\mathfrak{P} = \mathfrak{P}\} . $$
 $\mathfrak{P}$ ile gösterilen **asalın eylemsizlik grubu** (inertia group of a prime) şudur:
 $$ I(\mathfrak{P}) = \{\sigma \in G : \sigma(x) \equiv x \pmod{\mathfrak{P}} \text{, şunların her biri için: }x \in \mathcal{O}_L\} . $$
+:::
+
+::: lean def:ramk-decomposition
 :::
 
 $I(\mathfrak{P})$'nin bir elemanı $\mathfrak{P}$'yi $\mathfrak{P}$'ye gönderir, dolayısıyla $I(\mathfrak{P}) \subseteq D(\mathfrak{P})$ olur. @thm:ramk-transitive gereğince $\mathfrak{P}$'nin yörüngesinin $g$ elemanı vardır, dolayısıyla $\lvert D(\mathfrak{P}) \rvert = \lvert G \rvert/g = ef$ olur. $\tau \in G$ için tanımlar şunu verir:
@@ -46,6 +52,9 @@ $D = D(\mathfrak{P})$ ve $I = I(\mathfrak{P})$ olsun; $e$ ve $f$, $\mathfrak{P}$
 1. $D \to \operatorname{Gal}(\ell/k)$ homomorfizması örtendir. Demek ki $\lvert D \rvert = ef$, $\lvert I \rvert = e$'dir ve $D/I$, mertebesi $f$ olan bir devirli gruptur.
 2. $\mathfrak{P} \cap L^D$ asalının $\mathfrak{p}$ üzerindeki dallanma indeksi $1$ ve kalan sınıfı derecesi $1$'dir; $\mathfrak{P}$, $L$'nin onun üstündeki biricik asalıdır.
 3. $\mathfrak{P} \cap L^D$ asalı $L^I$'da, kalan sınıfı derecesi $f$ olmak üzere atıldır ve $\mathfrak{P} \cap L^I$, $L$'de, dallanma indeksi $e$ olmak üzere tam dallanır.
+:::
+
+::: lean prop:ramk-decomposition
 :::
 
 İspat, çözümü tam olarak verilen @exr:ramk-decomposition alıştırmasıdır. @fig:ramk-tower sonucu gösterir. $K$'den $L$'ye çıkarken $\mathfrak{P}$ asalı üç sayısını birbiri ardına alır. Önce asalların sayısı, sonra kalan sınıfı derecesi, sonra dallanma gelir.

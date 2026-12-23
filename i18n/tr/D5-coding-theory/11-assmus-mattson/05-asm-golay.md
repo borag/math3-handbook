@@ -1,7 +1,7 @@
 ---
 title: "Golay kodlarından tasarımlar"
 source: content/D5-coding-theory/11-assmus-mattson/05-asm-golay.md
-source_hash: "e90f26e5"
+source_hash: "ea502b38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathcal{G}_{24}$'ün ağırlığı 8 olan 759 kelimesinin destekleri bir $S(5,
 
 ::: proof
 @thm:hgol-golay24 gereğince kod $d = 8$ ile öz-dualdir ve sıfırdan farklı ağırlıkları $8, 12, 16$ ve 24'tür. $t = 5$ olsun. En çok $24 - 5 = 19$ olan ağırlıklar $8, 12, 16$'dır. Demek ki $s = 3 = d - t$'dir (@fig:asm-golay) ve @thm:asm-assmus-mattson 5-tasarımları verir. Ağırlığı 8 olan 759 ve ağırlığı 16 olan 759 kelime vardır (@prop:macw-golay-weights). $s = 0$ ile @eq:asm-lambda-s gereğince $\lambda = b \binom{w}{5} / \binom{24}{5}$'tir. Bu, $w = 8$ için $759 \cdot 56/42\,504 = 1$, $w = 16$ için $759 \cdot 4368/42\,504 = 78$'dir.
+:::
+
+::: lean thm:asm-s5824
 :::
 
 ::: figure fig:asm-golay {fig=d5-asm-golay width=0.95}
@@ -52,6 +55,9 @@ $\mathcal{G}_{23}$'ün ağırlığı 7 olan kelimelerinin destekleri, 253 bloklu
 Kod için $d = 7$'dir. $x \in \mathcal{G}_{23}^{\perp}$ olsun. O zaman $(x, 0)$, $\mathcal{G}_{24}$'e ortogonaldir, dolayısıyla $(x, 0) \in \mathcal{G}_{24}$ ve $\mathcal{G}_{23}^{\perp}$'in sıfırdan farklı her ağırlığı $8, 12, 16$ sayılarından biridir. $t = 4$ için $s \le 3 = d - t$ elde ederiz, dolayısıyla teorem uygulanır. Ağırlığı 7 olan kelimeler, 24. konumu içeren oktadlardan gelir ve bunlardan $\lambda_1 = 253$ tane vardır. Öteki $759 - 253 = 506$ oktad ağırlığı 8 olan kelimeleri verir. Demek ki $\lambda = 253 \cdot 35/8855 = 1$ ve $\lambda = 506 \cdot 70/8855 = 4$'tür.
 :::
 
+::: lean prop:asm-s4723
+:::
+
 Daha genel olarak, $t \ge 1$ olan bir $S(t, k, v)$'nin bir $p$ noktasını içeren bloklarını alın ve onlardan $p$'yi çıkarın. Sonuç bir $S(t - 1, k - 1, v - 1)$'dir. Demek ki $\lambda_2 = 77$ bloklu bir $S(3, 6, 22)$ de elde ederiz.
 
 ::: proposition prop:asm-s5612 (S(5, 6, 12) Steiner sistemi)
@@ -60,6 +66,9 @@ Daha genel olarak, $t \ge 1$ olan bir $S(t, k, v)$'nin bir $p$ noktasını içer
 
 ::: proof
 Kod $d = 6$ ile öz-dualdir ve sıfırdan farklı ağırlıkları $6, 9, 12$'dir (@prop:macw-golay-weights). $t = 5$ için yalnızca 6 ağırlığı en çok $12 - 5 = 7$'dir. Demek ki $s = 1 = d - t$. $q = 3$ ile @eq:asm-v0 eşitsizliğinin sol tarafı $w - \lfloor (w + 1)/2 \rfloor = \lfloor w/2 \rfloor$'dir ve bu, $w \le 11$ için 6'dan küçüktür. Demek ki $v_0 = 11$'dir ve @prop:asm-qary, 6 ağırlığından bir 5-tasarımı verir. Her destek iki kelimeye aittir, dolayısıyla $b = 264/2 = 132$ ve $\lambda = 132 \cdot 6 / \binom{12}{5} = 1$'dir.
+:::
+
+::: lean prop:asm-s5612
 :::
 
 9 ağırlığı $440/2 = 220 = \binom{12}{9}$ blok verir ve bunlar dokuz konumlu bütün kümelerdir. 12 ağırlığı $v_0$'ın üstündedir ve 24 kelimesinin bir tek desteği vardır. $S(5, 6, 12)$'den son noktayı çıkarırsak, 66 bloklu bir $S(4, 5, 11)$ elde ederiz. Bunlar $\mathcal{G}_{11}$'in ağırlığı 5 olan kelimelerinin destekleridir, çünkü $\mathcal{G}_{12}$'nin ağırlığı 5 olan kelimesi yoktur ve böylece böyle bir kelimenin eklenen harfi 0 değildir.

@@ -1,7 +1,7 @@
 ---
 title: Modül kategorilerinin denklikleri
 source: content/A6-modules/14-morita-equivalence/02-mrt-equivalences.md
-source_hash: "8ac134ed"
+source_hash: "59ab08fe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Her maddede “$M$ özelliği taşıyorsa $FM$ de taşır” yönünü her denkl
 
 ## Korunmayan bir özellik
 
-::: proposition prop:mrt-free-not-kept (Serbestlik bir Morita değişmezi değildir)
+::: proposition prop:mrt-free-not-kept (Serbestlik bir Morita değişmezi değildir) {lean="none: the proof needs the image of the field as a module over the matrix ring and a dimension argument that it is not free, a long argument that is not in Lean yet"}
 $k$ bir cisim olsun ve $F(M) = M^2$, @thm:mrt-matrix içindeki $k\text{-Mod}$'dan $M_2(k)\text{-Mod}$'a denklik olsun. O zaman $F(k)$ serbest değildir ve rankı $1$ olan serbest modül $M_2(k)$, $F(k^2)$'dir.
 :::
 

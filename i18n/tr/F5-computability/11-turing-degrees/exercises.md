@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/11-turing-degrees/exercises.md
-source_hash: "045b2800"
+source_hash: "26e22e55"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,4 +79,7 @@ Friedberg'in notunu okuyun. Onun inşasını @alg:tdeg-friedberg-muchnik ile kar
 
 ::: exercise exr:tdeg-lean {level=2 lean=true}
 Mathlib'li Lean'de, `partrec_iff_forall_turingReducible` kullanarak $f, g \colon \mathbb{N} \rightharpoonup \mathbb{N}$ biçimindeki iki kısmi özyinelemeli fonksiyonun Turing denk olduğunu, yani `f ≡ᵀ g` olduğunu ispatlayın. Bu, kısmi özyinelemeli bir fonksiyonun `TuringDegree` değeri hakkında ne söylüyor?
+:::
+
+::: lean exr:tdeg-lean
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Whitehead lemmaları"
 source: content/A10-homological-algebra/07-lie-hochschild/05-lieh-whitehead.md
-source_hash: "ea5db8ca"
+source_hash: "9a2764e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $U(\mathfrak{g})$'nin merkezinin bir elemanı $H^q(\mathfrak{g}, M)$ üzerinde hem $k$ hem $M$ yoluyla etki eder ve bu iki etki uyuşur. Biri $0$, öteki tersinir ise geriye hiçbir şey kalmaz.
 
-::: lemma lem:lieh-central (Merkezî bir elemanın kullanılışı)
+::: lemma lem:lieh-central (Merkezî bir elemanın kullanılışı) {lean="none: the proof is long and is left to a later pass"}
 $c$, $U(\mathfrak{g})$'nin merkezinde olsun ve $\varepsilon(c) = 0$ olsun; $M$, $c$'nin üzerinde birebir örten olarak etki ettiği bir $\mathfrak{g}$-modülü olsun. O zaman her $q \geq 0$ için $H^q(\mathfrak{g}, M) = 0$'dır.
 :::
 
@@ -22,7 +22,7 @@ $P \to k$, serbest $U$-modülleriyle bir çözülüm olsun. $c$ merkezî olduğu
 
 Buradan bu kısmın sonuna kadar $k$'nin karakteristiği $0$'dır, $\mathfrak{g} = \mathfrak{sl}_2$'dir ve bütün modüller sonlu boyutludur. Bir *alt modül*, $\mathfrak{g}$'nin kendi içine gönderdiği bir alt uzaydır. Bir $V \neq 0$ modülünün alt modülleri yalnızca $0$ ve $V$ ise $V$ *basit*tir. @eq:lieh-casimir içindeki $c$ Casimir elemanı merkezîdir ve $\varepsilon(c) = 0$'dır.
 
-::: theorem thm:lieh-casimir (Basit modüller üzerinde Casimir elemanı)
+::: theorem thm:lieh-casimir (Basit modüller üzerinde Casimir elemanı) {lean="none: the proof is long and is left to a later pass"}
 $V$, sonlu boyutlu basit bir $\mathfrak{sl}_2$-modülü olsun. $V$ aşikâr değilse $c$, $V$ üzerinde birebir örten olarak etki eder.
 :::
 
@@ -46,7 +46,7 @@ Casimir elemanının $V(m)$ üzerindeki $\tfrac12m(m + 2)$ skaleri. Bu, yalnızc
 
 Sıradaki teoremin $1$ ve $2$ derecelerindeki iki sıfırına **Whitehead lemmaları** (Whitehead's lemmas) denir.
 
-::: theorem thm:lieh-whitehead ($\mathfrak{sl}_2$ için Whitehead lemmaları)
+::: theorem thm:lieh-whitehead ($\mathfrak{sl}_2$ için Whitehead lemmaları) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $M$, karakteristiği $0$ olan bir cisim üzerinde sonlu boyutlu bir $\mathfrak{sl}_2$-modülü olsun. O zaman $H^1(\mathfrak{sl}_2, M) = 0$ ve $H^2(\mathfrak{sl}_2, M) = 0$'dır. $M$ basitse ve aşikâr değilse her $q$ için $H^q(\mathfrak{sl}_2, M) = 0$'dır.
 :::
 
@@ -62,7 +62,7 @@ uzun tam dizisinde $q = 1, 2$ için dıştaki terimler $0$'dır, dolayısıyla o
 İspatta $M = k$ için $d\colon C^2 \to C^3$, $0$'dır, dolayısıyla $H^3(\mathfrak{sl}_2, k) \cong k$'dir.
 :::
 
-::: corollary cor:lieh-reducible (Tam indirgenebilirlik)
+::: corollary cor:lieh-reducible (Tam indirgenebilirlik) {lean="none: the proof is long and is left to a later pass"}
 $k$'nin karakteristiği $0$ olsun ve $W$, sonlu boyutlu bir $V$ $\mathfrak{sl}_2$-modülünün bir alt modülü olsun. O zaman bir $W'$ alt modülü için $V = W \oplus W'$'dür. Demek ki $V$, basit modüllerin bir direkt toplamıdır.
 :::
 

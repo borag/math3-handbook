@@ -1,7 +1,7 @@
 ---
 title: "Genişleme teoremi"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/04-kext-extension.md
-source_hash: "0d08bc64"
+source_hash: "6e3f115e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Ana teorem şudur. Durum uzayı, $\mathcal{B}(S)$ Borel kümeleriyle birlikte bi
 ::: theorem thm:kext-extension (Kolmogorov genişleme teoremi)
 $S$ bir Polonya uzayı, $T$ boş olmayan bir küme ve $(\mu_J)$, sonlu ve boş olmayan $J \subseteq T$ kümeleri için $(S^J, \mathcal{B}(S)^{\otimes J})$ uzayları üzerindeki olasılıklardan oluşan bir projektif aile olsun. O zaman $(S^T, \mathcal{B}(S)^{\otimes T})$ üzerinde şu koşulu sağlayan yalnız bir $\mu$ olasılığı vardır:
 $$ \mu \circ \pi_J^{-1} = \mu_J \qquad \text{sonlu, boş olmayan her küme için: } J \subseteq T . $$ {#eq:kext-extension}
+:::
+
+::: lean thm:kext-extension
 :::
 
 Buna **Kolmogorov genişleme teoremi** (Kolmogorov's extension theorem) denir. $S = \mathbb{R}$ ve $T = \mathbb{N}$ için bu, @thm:indep-kolmogorov-extension teoremidir, çünkü $\mathbb{R}^n$ üzerindeki tutarlı bir $\nu_n$ dizisi @eq:kext-permute ve @eq:kext-remove ile bir projektif aile verir.
@@ -33,6 +36,9 @@ $K_0$, bu sonlu birleşimlerin $n$ üzerinden kesişimi olsun. $K_0$ kapalıdır
 Sonra, $\mathcal{G}$ şu özellikteki $B$ Borel kümelerinin ailesi olsun: her $\varepsilon > 0$ için $F \subseteq B \subseteq G$ ve $\mu(G \setminus F) < \varepsilon$ olan kapalı bir $F$ ve açık bir $G$ vardır. Kapalı bir $F$ kümesi $\mathcal{G}$'dedir, çünkü $G_n = \{x : d(x, F) < 1/n\}$ açık kümeleri azalarak $F$'ye iner. $F \subseteq B \subseteq G$ ise $S \setminus G \subseteq S \setminus B \subseteq S \setminus F$'dir, dolayısıyla $\mathcal{G}$ tümleyen altında kapalıdır. $B_k \in \mathcal{G}$ olsun, $F_k \subseteq B_k \subseteq G_k$ ve $\mu(G_k \setminus F_k) < \varepsilon 2^{-k-1}$ olsun ve $G = \bigcup_k G_k$ olsun. Büyük bir $N$ için $F = F_1 \cup \cdots \cup F_N$ kapalı kümesi $\mu(G \setminus F) < \varepsilon$ koşulunu sağlar. Demek ki $\mathcal{G}$, kapalı kümeleri içeren bir σ-cebirdir ve Borel σ-cebiridir. O zaman bir $B$ Borel kümesi için böyle bir $F$ alın. $K = F \cap K_0$ kümesi kompakttır, $K \subseteq B$'dir ve $\mu(B \setminus K) \le \mu(B \setminus F) + \mu(S \setminus K_0) < 2 \varepsilon$'dur.
 :::
 
+::: lean lem:kext-ulam
+:::
+
 Sonlu bir $J$ için $S^J$ çarpımı, $\max_{t \in J} d(x_t, y_t)$ metriğiyle, yine bir Polonya uzayıdır. Dolayısıyla Ulam lemması her $\mu_J$'ye uygulanır. İkinci lemma, tabanları kompakt olan silindirlerin, her sonlu parça boş değilken, boş kümeye büzülemeyeceğini söyler.
 
 ::: lemma lem:kext-compact-class (Tabanları kompakt olan silindirler)
@@ -41,6 +47,9 @@ $J_1 \subseteq J_2 \subseteq \cdots$, $T$'nin sonlu alt kümeleri olsun, $K_n \s
 
 ::: proof
 $x^n \in C_1 \cap \cdots \cap C_n$ seçin. $k \le n$ için $x^n|_{J_k}$ kısıtlaması $K_k$ kompakt metrik uzayındadır. Dolayısıyla $k = 1$ için $(x^n|_{J_1})$'in bir alt dizisi yakınsar, onun bir alt dizisi $J_2$ üzerinde yakınsar ve bu böyle sürer. $(x^{n_i})$ köşegen dizisi her $J_k$ üzerinde bir $y_k$ noktasına yakınsar ve $K_k$ kapalı olduğundan $y_k \in K_k$'dir. Limitler uyuşur: $y_{k+1}|_{J_k} = y_k$. Bir $s_0 \in S$ noktasını sabitleyin; $t \in J_k$ için $y(t) = y_k(t)$ ve $\bigcup_k J_k$'nin dışındaki $t$ için $y(t) = s_0$ olsun. O zaman $y|_{J_k} = y_k \in K_k$'dir, dolayısıyla her $k$ için $y \in C_k$'dir.
+:::
+
+::: lean lem:kext-compact-class
 :::
 
 @fig:kext-compact içindeki resim iki lemmayı da iş başında gösterir.

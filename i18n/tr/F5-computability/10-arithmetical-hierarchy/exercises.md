@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/10-arithmetical-hierarchy/exercises.md
-source_hash: "1a7361fe"
+source_hash: "43334e73"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Shoenfield limit lemması: ancak ve ancak $B$ kümesine göre hesaplanabilen tam
 
 ::: exercise exr:ahier-lean {level=2 lean=true}
 Lean ve Mathlib'de, `(c.eval 0).Dom` koşulunu sağlayan `c : Nat.Partrec.Code` kodlarının, hesaplanabilir olmayan bir h.s. küme oluşturduğunu `ComputablePred.halting_problem_re` ve `ComputablePred.halting_problem` kullanarak ispatlayın. Bu küme hiyerarşide nerededir?
+:::
+
+::: lean exr:ahier-lean
 :::

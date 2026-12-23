@@ -1,7 +1,7 @@
 ---
 title: Basit kümeler
 source: content/F5-computability/11-turing-degrees/04-tdeg-simple.md
-source_hash: "9607ec00"
+source_hash: "d1c16e02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Her yaratıcı küme, $K$'nın bir kopyasıdır. Post, yaratıcı olmayan, karar
 
 ::: definition def:tdeg-simple (Basit küme)
 $\overline{S}$ sonsuz ise ve $\overline{S}$ sonsuz hiçbir h.s. küme içermiyorsa, bir h.s. $S$ kümesine **basit küme** (simple set) denir. Denk olarak, $\overline{S}$ sonsuzdur ve $S$ her sonsuz $W_e$ ile kesişir.
+:::
+
+::: lean def:tdeg-simple
 :::
 
 Basit bir küme karar verilebilir değildir: karar verilebilir olsaydı $\overline{S}$, $\overline{S}$ içinde sonsuz bir h.s. küme olurdu. $W_{e, s}$, $P_e$ programının $x$ girdisinde $s$ adım içinde durduğu $x < s$ sayılarının kümesi olsun. Her $x$ için “$x \in W_{e, s}$” önermesi $e$, $x$ ve $s$ bakımından karar verilebilirdir. Ayrıca $W_{e, s} \subseteq W_{e, s + 1}$ olur ve $W_e$, $W_{e, s}$ kümelerinin birleşimidir.

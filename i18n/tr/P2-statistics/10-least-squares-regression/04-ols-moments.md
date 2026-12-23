@@ -1,7 +1,7 @@
 ---
 title: Kestiricinin ortalaması ve kovaryansı
 source: content/P2-statistics/10-least-squares-regression/04-ols-moments.md
-source_hash: "24684e4b"
+source_hash: "02f492f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $$ (X^{\mathsf T}X)^{-1} = \begin{bmatrix} \frac1n + \frac{\bar x^2}{S_{xx}} & -
 
 ::: proof
 Burada $X^{\mathsf T}X$ matrisinin elemanları $n$, $\sum x_i = n\bar x$ ve $\sum x_i^2 = S_{xx} + n\bar x^2$'dir. Determinantı $n(S_{xx} + n\bar x^2) - n^2\bar x^2 = nS_{xx}$ olur ve $2 \times 2$ bir matrisin tersi formülü verir. Sonra $h_{ii} = (1, x_i)(X^{\mathsf T}X)^{-1}(1, x_i)^{\mathsf T} = \frac1n + \frac{\bar x^2 - 2x_i\bar x + x_i^2}{S_{xx}}$ bulunur. Varyanslar @thm:ols-moments sonucundan çıkar.
+:::
+
+::: lean prop:ols-simple-formulas
 :::
 
 Eğimin varyansı $S_{xx}$ büyüdükçe düşer. Bir eğimi iyi ölçmek için $x_i$ değerlerini geniş bir aralığa yayın. $\bar x > 0$ olduğunda sabit terim ile eğim negatif korelasyonludur: fazla dik bir doğru, ortalamalar noktasına yakın geçmek için çok aşağıdan başlamak zorundadır. $x_i$ değerlerini merkezlersek, yani $\bar x = 0$ yaparsak, iki kestirim korelasyonsuz olur.

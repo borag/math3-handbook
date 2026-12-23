@@ -1,7 +1,7 @@
 ---
 title: "Bileşik cisimler"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/08-nrmd-composite.md
-source_hash: "79b5e912"
+source_hash: "a1579e90"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ bir cebirsel tam sayıdır ve $L$'nin içindedir. Demek ki $d_Ky_i = \sum_j \fra
 *Diskriminant.* $\rho_1, \dots, \rho_l$, $L$'nin gömmeleri olsun. $x, x' \in K$ ve $w, w' \in L$ için bütün çiftler üzerinden toplam şunu verir:
 $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,\rho_g(ww') = \operatorname{Tr}_{K/\mathbb{Q}}(xx')\operatorname{Tr}_{L/\mathbb{Q}}(ww') . $$
 Demek ki çarpımların izler matrisi, büyüklükleri $k$ ve $l$ olan iki $A$ ve $B$ izler matrisinin $A \otimes B$ [[kronecker-product|Kronecker çarpımıdır]]. $A \otimes B = (A \otimes I_l)(I_k \otimes B)$ olur. İkinci çarpan, $k$ tane $B$ bloğu olan bir blok köşegen matristir. Birincisi, satırların ve sütunların sırası aynı biçimde değiştirildikten sonra, $l$ tane $A$ bloğu olan bir blok köşegen matristir. Demek ki determinant $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$'dir. Bu, @eq:nrmd-composite eşitliğidir.
+:::
+
+::: lean thm:nrmd-composite
 :::
 
 İspatın son parçası $\gcd(d_K, d_L) = 1$ koşulunu kullanmadı. Demek ki $[KL : \mathbb{Q}] = kl$ olduğunda çarpımların diskriminantı her zaman $d_K^{\,l}d_L^{\,k}$'dir ve $d_{KL}$, bunun bir kareye bölünmesiyle elde edilir. Orta parça da daha fazlasını verir: $r$ sayısı her zaman $\gcd(d_K, d_L)$'yi böler.

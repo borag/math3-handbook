@@ -1,7 +1,7 @@
 ---
 title: İşaret testi
 source: content/P2-statistics/08-rank-permutation-tests/02-perm-sign.md
-source_hash: "e672f3f6"
+source_hash: "5ec74101"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ P\bigl(X_{(k)} \le m \le X_{(n+1-k)}\bigr) = 1 - 2 \, P(K \le k - 1) . $$
 
 ::: proof
 Aralık $m$'yi solda $X_{(k)} > m$ olduğunda ıskalar; bu da en çok $m$ olan değerlerin sayısı $k$'den az olduğunda olur. En çok $m$ olan değerlerin sayısı $\operatorname{Bin}(n, F(m)) = \operatorname{Bin}(n, \frac12)$ dağılımına sahiptir, bu yüzden bu olayın olasılığı $P(K \le k - 1)$'dir. Aralık $m$'yi sağda $X_{(n+1-k)} < m$ olduğunda ıskalar; bu da en az $m$ olan değerlerin sayısı $k$'den az olduğunda olur. Sürekli bir dağılım için $P(X_i \ge m) = \frac12$ olduğundan bu olayın olasılığı aynıdır. $X_{(k)} \le X_{(n+1-k)}$ olduğundan iki olay ayrıktır. Böylece aralık $m$'yi $2 \, P(K \le k - 1)$ olasılıkla ıskalar.
+:::
+
+::: lean prop:perm-sign-interval
 :::
 
 [[coverage-probability|Kapsama olasılığı]] (@def:cint-coverage) her sürekli dağılım için aynıdır ve onu her $n$ için kesin olarak hesaplayabiliriz.

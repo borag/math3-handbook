@@ -1,7 +1,7 @@
 ---
 title: Sonlu izometri grupları
 source: content/G2-classical-geometry/03-space-isometries/06-isp-finite-o3.md
-source_hash: "6c61267e"
+source_hash: "606a4435"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $G$, $O(3)$ grubunun bir alt grubu olsun ve $H = G \cap SO(3)$ olsun. O zaman $H
 
 ::: proof
 Determinant, çekirdeği $H$ olan bir $G \to \{1, -1\}$ homomorfizmasıdır. Görüntüsünün bir ya da iki elemanı vardır, bu yüzden $[G : H]$ değeri $1$ ya da $2$'dir.
+:::
+
+::: lean lem:isp-index-two
 :::
 
 Noktaya göre yansıma $-I$ her matrisle değişmelidir ve determinantı $-1$'dir. $G$ grubunun yapısını o belirler.

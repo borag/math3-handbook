@@ -1,7 +1,7 @@
 ---
 title: "Bir filtre ne yapmalıdır"
 source: content/C6-signal-processing/04-filters/01-fltr-opening.md
-source_hash: "65a58be9"
+source_hash: "43b87390"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sonlu sayıda katsayısı olan hiçbir filtrenin kazancı bir aralıkta $1$ ve b
 $0 < \omega_p < \omega_s < \pi$ ve $\delta_p, \delta_s > 0$ olsun. Darbe yanıtı gerçek bir $h \in \ell^1$ olan bir filtre, şu geçerliyse bu belirtimi karşılar:
 $$ \big\lvert \lvert \hat h(\omega) \rvert - 1 \big\rvert \le \delta_p \ \text{ şunlar için: } 0 \le \omega \le \omega_p , \qquad \lvert \hat h(\omega) \rvert \le \delta_s \ \text{ şunlar için: } \omega_s \le \omega \le \pi . $$ {#eq:fltr-specification}
 $[0, \omega_p]$ aralığına **geçirme bandı** (passband), $[\omega_s, \pi]$'ye [durdurma bandı]{.idx}, $(\omega_p, \omega_s)$'ye [geçiş bandı]{.idx} denir. Alçak frekansları geçiren ve yüksek olanları durduran bir filtreye **alçak geçiren filtre** (low-pass filter) denir.
+:::
+
+::: lean def:fltr-specification
 :::
 
 Gerçek $h$ için kazanç çift fonksiyondur, dolayısıyla $[0, \pi]$ aralığı her şeyi söyler. Geçiş bandında hiçbir şey istemeyiz (@fig:fltr-specification).

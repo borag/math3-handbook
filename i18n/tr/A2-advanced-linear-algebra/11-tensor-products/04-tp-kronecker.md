@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin tensör çarpımı ve Kronecker çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "2070c42e"
+source_hash: "e9f5f318"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ ikinci tabanı da aynı biçimde sıralayın. O zaman $S \otimes T$ dönüşüm�
 $A$ ve $B$ matrislerinin sütunları $Se_j = \sum_i a_{ij} e'_i$ ve $Tf_l = \sum_k b_{kl} f'_k$ eşitliklerini verir. Böylece
 $$ (S \otimes T)(e_j \otimes f_l) = Se_j \otimes Tf_l = \sum_{i=1}^{m} \sum_{k=1}^{p} a_{ij} b_{kl} \, e'_i \otimes f'_k. $$
 $e_j \otimes f_l$ taban vektörü, $V \otimes W$ tabanının sırasında $(j - 1)q + l$ numaralıdır ve $e'_i \otimes f'_k$ vektörü, $V' \otimes W'$ tabanının sırasında $(i - 1)p + k$ numaralıdır. Dolayısıyla matrisin $(i - 1)p + k$ numaralı satır ile $(j - 1)q + l$ numaralı sütundaki elemanı $a_{ij} b_{kl}$'dir ve bu, $A \otimes B$ matrisinin elemanıdır.
+:::
+
+::: lean thm:tp-kronecker-matrix
 :::
 
 @prop:tp-map-product ile birlikte bu teorem, dönüşümler için kuralları matrisler için kurallara çevirir.

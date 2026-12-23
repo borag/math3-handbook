@@ -1,7 +1,7 @@
 ---
 title: Doğrusal bağlantı ve ridge regresyonu
 source: content/P2-statistics/10-least-squares-regression/07-ols-ridge.md
-source_hash: "e66121ce"
+source_hash: "dd7244f1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \operatorname{Var}\hat\beta_j = \frac{\sigma^2}{S_{jj}(1 - R_j^2)} . $$
 
 ::: proof
 $X_{-j}$, $X$'ten $\mathbf{x}_j$ sütunu çıkarılmış matris, $H_{-j}$ onun şapka matrisi ve $\mathbf{u} = (I - H_{-j})\mathbf{x}_j$ olsun. Bu, $\mathbf{x}_j$'nin öteki sütunlara regresyonunun artığıdır. $X$'in rankı $p$ olduğundan $\mathbf{u} \ne \mathbf{0}$'dır. Ayrıca $\mathbf{u}$, $C(X)$ içinde yer alır ve $C(X_{-j})$'ye ortogonaldir. $X\hat{\boldsymbol{\beta}} = X_{-j}\boldsymbol{\gamma} + \hat\beta_j\mathbf{x}_j$ yazın. $\mathbf{e}$, $C(X)$'e ortogonal olduğundan $\mathbf{u}^{\mathsf T}\mathbf{Y} = \mathbf{u}^{\mathsf T}X\hat{\boldsymbol{\beta}} = \hat\beta_j\mathbf{u}^{\mathsf T}\mathbf{x}_j = \hat\beta_j\lVert\mathbf{u}\rVert^2$ olur. Böylece $\hat\beta_j = \frac{\mathbf{u}^{\mathsf T}\mathbf{Y}}{\lVert\mathbf{u}\rVert^2}$ ve $\operatorname{Var}\hat\beta_j = \frac{\sigma^2}{\lVert\mathbf{u}\rVert^2}$ bulunur. Son olarak $\lVert\mathbf{u}\rVert^2$, $\mathbf{x}_j$'nin $X_{-j}$'ye regresyonunun artık kareler toplamıdır ve @prop:ols-r2-decomposition gereğince $S_{jj}(1 - R_j^2)$'ye eşittir.
+:::
+
+::: lean prop:ols-vif
 :::
 
 $j$. sütun merkezlemeden sonra ötekilere ortogonal olsaydı $R_j^2$ sıfır olurdu ve varyans, bir doğruda olduğu gibi $\frac{\sigma^2}{S_{jj}}$ olurdu. Şu çarpana $j$ regresörünün **varyans şişirme faktörü** (variance inflation factor) denir:
@@ -61,6 +64,9 @@ $$ \hat{\boldsymbol{\beta}} = \sum_{j=1}^p \frac{\mathbf{u}_j^{\mathsf T}\mathbf
 Burada $X^{\mathsf T}X = VD^2V^{\mathsf T}$ ve $X^{\mathsf T}X + \lambda I = V(D^2 + \lambda I)V^{\mathsf T}$ olur, dolayısıyla $(X^{\mathsf T}X + \lambda I)^{-1}X^{\mathsf T}\mathbf{Y} = V(D^2 + \lambda I)^{-1}DU^{\mathsf T}\mathbf{Y}$ bulunur. Bunu sütun sütun okuyun. $\hat{\boldsymbol{\beta}}$ için $\lambda = 0$ koyun.
 :::
 
+::: lean prop:ols-ridge-svd
+:::
+
 Demek ki ridge regresyonu, $\hat{\boldsymbol{\beta}}$'nın $\mathbf{v}_j$ yönündeki bileşenini $\frac{d_j^2}{d_j^2 + \lambda}$ çarpanıyla çarpar. Bu çarpan büyük bir $d_j$ için 1'e, küçük bir $d_j$ için 0'a yakındır. Küçük tekil değerler, verinin az şey söylediği ve $\hat{\boldsymbol{\beta}}$'nın büyük varyansa sahip olduğu yönlerdir. Bu yüzden ridge regresyonu en çok gürültülü yönleri küçültür.
 
 ## Yanlılığa karşı varyans
@@ -75,6 +81,9 @@ $$ M(\lambda) = E\lVert\hat{\boldsymbol{\beta}}_\lambda - \boldsymbol{\beta}\rVe
 
 ::: proof
 $V$ ortogonal bir matristir, bu yüzden $\lVert\hat{\boldsymbol{\beta}}_\lambda - \boldsymbol{\beta}\rVert^2 = \sum_j (\mathbf{v}_j^{\mathsf T}\hat{\boldsymbol{\beta}}_\lambda - \theta_j)^2$ olur. @prop:ols-ridge-svd gereğince $\mathbf{v}_j^{\mathsf T}\hat{\boldsymbol{\beta}}_\lambda = \frac{d_j}{d_j^2 + \lambda}\mathbf{u}_j^{\mathsf T}\mathbf{Y}$'dir. $\mathbf{u}_j^{\mathsf T}X\boldsymbol{\beta} = d_j\theta_j$ olduğundan $\mathbf{u}_j^{\mathsf T}\mathbf{Y}$ sayısının ortalaması $d_j\theta_j$, varyansı $\sigma^2$'dir. Böylece $j$. bileşenin varyansı $\frac{\sigma^2 d_j^2}{(d_j^2 + \lambda)^2}$, yanlılığı $\frac{d_j^2\theta_j}{d_j^2 + \lambda} - \theta_j = -\frac{\lambda\theta_j}{d_j^2 + \lambda}$ olur. Varyansı ve yanlılığın karesini toplayın (@thm:pest-bias-variance) ve $j$ üzerinden toplayın. $M$ fonksiyonu $[0, \infty)$ üzerinde türevlenebilirdir. Varyans teriminin $\lambda = 0$'daki türevi $-\frac{2\sigma^2}{d_j^4}$'tür. Yanlılık teriminin türevi ise $\lambda^2$ çarpanı yüzünden 0'dır. Dolayısıyla $M'(0) = -2\sigma^2\sum_j d_j^{-4} < 0$ olur ve $M$, bir $(0, \lambda_0)$ aralığında $M(0)$'dan küçüktür.
+:::
+
+::: lean thm:ols-ridge-mse
 :::
 
 Teorem, her $\boldsymbol{\beta}$ ve $\sigma^2$ için en küçük kareleri geçen bir ridge kestiricisinin bulunduğunu söyler ama en iyi $\lambda$ bunlara bağlıdır. @fig:ols-ridge-path, ikisinin korelasyonu $0.97$ olan üç regresörlü bir durumu gösteriyor. En küçük kareler $1.11$ toplam hata kareler ortalamasına sahiptir. $\lambda = 5$ civarındaki en iyi ridge kestiricisinin değeri ise $0.10$'dur. Uygulamada $\lambda$'yı veriden, örneğin çapraz doğrulama ile seçeriz (@sec:ols-model-choice). Ridge regresyonu, Bölüm 12'deki Gauss-Markov teoremiyle çelişmez, çünkü o teorem yalnızca yansız kestiricileri karşılaştırır.

@@ -1,7 +1,7 @@
 ---
 title: Kestiricinin hesaplanması
 source: content/P2-statistics/04-maximum-likelihood/07-mle-computing.md
-source_hash: "043e6ed0"
+source_hash: "b83a9ba9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Doğal biçimdeki tek parametreli bir üstel ailede her örneklem ve her $\eta$ 
 
 ::: proof
 Bir sabit farkıyla $\ell_n(\eta) = \eta \sum_i T(x_i) - nA(\eta)$ olur, buradan $-\ell_n''(\eta) = nA''(\eta)$ bulunur ve bu veriye bağlı değildir. Ortalaması kendisidir ve @thm:mle-information-identity gereğince $I_n(\eta) = -E_\eta \ell_n''(\eta) = nA''(\eta)$ olur.
+:::
+
+::: lean prop:mle-fisher-scoring
 :::
 
 ## Bir gama dağılımının şekli

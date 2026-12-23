@@ -1,7 +1,7 @@
 ---
 title: Regresyon olarak ANOVA
 source: content/P2-statistics/11-analysis-of-variance/08-anova-regression.md
-source_hash: "9e6d514b"
+source_hash: "d34a5fcd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ F = \frac{(\operatorname{RSS}_0 - \operatorname{RSS}_1)/(p_1 - p_0)}{\operato
 $P_0$ ve $P_1$, $V_0$ ve $V_1$ üzerine ortogonal izdüşümler, yani iki uyumun [[hat-matrix|şapka matrisleri]] olsun. $V_0 \subset V_1$ olduğundan $P_1 - P_0$, boyutu $p_1 - p_0$ olan $L = V_1 \cap V_0^{\perp}$ üzerine ortogonal izdüşümdür. Pisagor teoremi gereğince şu eşitlik geçerlidir:
 $$ \operatorname{RSS}_0 = \lVert(I - P_0)\mathbf{Y}\rVert^2 = \lVert(P_1 - P_0)\mathbf{Y}\rVert^2 + \lVert(I - P_1)\mathbf{Y}\rVert^2 = \lVert(P_1 - P_0)\mathbf{Y}\rVert^2 + \operatorname{RSS}_1 . $$
 $\mathbf{Z} = \frac{\mathbf{Y} - \boldsymbol\mu}{\sigma}$ olsun. $\boldsymbol\mu \in V_0 \subset V_1$ olduğundan iki izdüşüm de $\boldsymbol\mu$'yü 0'a götürür. Bu yüzden $\operatorname{RSS}_0 - \operatorname{RSS}_1 = \sigma^2\lVert(P_1 - P_0)\mathbf{Z}\rVert^2$ ve $\operatorname{RSS}_1 = \sigma^2\lVert(I - P_1)\mathbf{Z}\rVert^2$ olur. $L$ ve $V_1^{\perp}$ uzayları ortogonaldir. @thm:sdist-projection-chi-squared gereğince iki uzunluk karesi bağımsızdır ve sırasıyla $\chi^2(p_1 - p_0)$ ve $\chi^2(N - p_1)$ dağılımına sahiptir. $F$ ise @def:sdist-f içindeki dağılıma sahiptir.
+:::
+
+::: lean prop:anova-nested-models
 :::
 
 Tek yönlü model için $V_1$, göstergelerin gerdiği uzaydır ve $V_0$, $\mathbf{1}$ doğrusudur; bu, $H_0$'ın modelidir. O zaman $\operatorname{RSS}_1 = \operatorname{SSW}$, $\operatorname{RSS}_0 = \operatorname{SST}$ olur ve istatistik, @thm:anova-f-null içindeki $F$'dir. $\frac{\operatorname{SSB}}{\operatorname{SST}}$ payı, @prop:ols-r2-decomposition içindeki $R^2$'dir: Lan'ın verisi için $\frac{85}{133} = 0.64$.

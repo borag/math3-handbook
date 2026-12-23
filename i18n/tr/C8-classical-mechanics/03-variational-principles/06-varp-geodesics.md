@@ -1,7 +1,7 @@
 ---
 title: "Serbest hareket ve jeodezikler"
 source: content/C8-classical-mechanics/03-variational-principles/06-varp-geodesics.md
-source_hash: "6bf0f580"
+source_hash: "1dad80fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Birim küre üzerinde, bir noktadan aynı hızla başlayan üç serbest hareket;
 ::: definition def:varp-jacobi-metric (Jacobi metriği)
 $E$ bir sayı olsun ve $Q_E = \{p \in Q : U(p) < E\}$ olsun; bu, $Q$'nun açık bir alt kümesidir. $E$ enerjisinin **Jacobi metriği** (Jacobi metric), $Q_E$ üzerindeki şu Riemann metriğidir:
 $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
+:::
+
+::: lean def:varp-jacobi-metric
 :::
 
 ::: theorem thm:varp-jacobi-metric (Enerjisi aynı olan hareketler jeodeziktir)

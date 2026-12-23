@@ -1,7 +1,7 @@
 ---
 title: Çift merkezleyen teoremi
 source: content/A6-modules/13-central-simple-algebras/04-csa-centralizer.md
-source_hash: "76bc665f"
+source_hash: "08f24719"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $C_A(B)$ kümesi $A$'nın bir alt cebiridir. Ayrıca $C_A(A)$, $A$'nın merkezid
 
 ## Teorem
 
-::: lemma lem:csa-centralizer-tensor (Tensör çarpımında merkezleyenler)
+::: lemma lem:csa-centralizer-tensor (Tensör çarpımında merkezleyenler) {lean="none: the proof needs a basis of the field factor and a coordinate argument in the tensor product, a long argument that is not in Lean yet"}
 $B$, $A$'nın bir alt cebiri olsun ve $E$ bir cebir olsun. $A \otimes E$ içinde şu eşitlik geçerlidir:
 $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 :::
@@ -32,7 +32,7 @@ $$ C_{A \otimes E}(B \otimes 1) = C_A(B) \otimes E . $$
 Sağ taraf sol tarafın içinde yer alır. $z = \sum_t a_t \otimes e_t$ elemanı $B \otimes 1$ ile değişmeli olsun ve $e_t$ elemanları doğrusal bağımsız olsun. Her $b \in B$ için $0 = \sum_t (ba_t - a_tb) \otimes e_t$ olur. Böylece @thm:tnsm-free gereğince her $ba_t = a_tb$ eşitliği sağlanır. Dolayısıyla her $a_t \in C_A(B)$ olur.
 :::
 
-::: theorem thm:csa-double-centralizer (Çift merkezleyen teoremi)
+::: theorem thm:csa-double-centralizer (Çift merkezleyen teoremi) {lean="none: the double centralizer theorem is not in Mathlib"}
 $A$, $k$ üzerinde merkezî basit olsun, $B$, $A$'nın basit bir alt cebiri olsun ve $C = C_A(B)$ olsun.
 
 1. $C$ basittir ve $\dim_k B \cdot \dim_k C = \dim_k A$ olur.
@@ -58,7 +58,7 @@ Madde 3 için $C$'nin merkezi artık $k$'dir. @lem:csa-commuting gereğince $b \
 
 $A$'nın bir alt cismi, cisim olan bir alt cebirdir. Alt cebir olduğu için $k$'yi içerir.
 
-::: proposition prop:csa-maximal-subfield (Maksimal alt cisimler)
+::: proposition prop:csa-maximal-subfield (Maksimal alt cisimler) {lean="none: the proof rests on the double centralizer theorem, which is not in Lean yet"}
 $A$, $k$ üzerinde derecesi $n$ olan merkezî basit bir cebir olsun ve $K$, $A$'nın bir alt cismi olsun. O zaman $[K : k] \leq n$ olur ve eşitlik ancak ve ancak $C_A(K) = K$ ise sağlanır. $A = D$ bir bölme cebiri ise $K$, ancak ve ancak $[K : k] = n$ ise $D$'nin bir maksimal alt cismidir (daha büyük hiçbir alt cismin içinde yer almayan bir alt cisim).
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Asallar nasıl parçalanır"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/03-cyfd-splitting.md
-source_hash: "cfa98618"
+source_hash: "c9b6936e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ olur ve bütün $\mathfrak{P}_i$'ler birbirinden farklıdır, kalan sınıfı de
 
 ::: proof
 $L = \mathbb{Q}(\zeta_n)$ cismi $\mathbb{Q}$ üzerinde Galois'dır, dolayısıyla $p$'nin üstündeki bütün asalların $e$'si aynı, $f$'si de aynıdır. Bunlara $e_L$ ve $f_L$ diyoruz, $g_L$ ise bu asalların sayısıdır, dolayısıyla $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$ olur. Cisim $\mathbb{Q}(\zeta_{p^a})$'yı içerir ve orada $p$'nin dallanma indeksi @lem:cyfd-lambda gereğince $\varphi(p^a)$'dır ($p^a \leq 2$ için bu indeks $1$'dir). $\mathbb{Q}(\zeta_m)$'yi de içerir ve orada @thm:ramk-cyclotomic gereğince $p$'nin kalan sınıfı derecesi $f$'dir ve üstünde $g$ asal vardır. $e$ ve $f$ sayıları kulelerde çarpımsaldır (@eq:ramk-tower-ef) ve küçük cismin her asalının üstünde büyük cismin bir asalı vardır. Dolayısıyla $e_L \geq \varphi(p^a)$, $f_L \geq f$ ve $g_L \geq g$ olur. Üç alt sınırın çarpımı $\varphi(p^a)fg = \varphi(n)$'dir. Demek ki üçü de eşitliktir.
+:::
+
+::: lean prop:cyfd-splitting
 :::
 
 ::: example ex:cyfd-splitting ($n$'yi bölen asallar)
@@ -38,6 +41,9 @@ $\mathfrak{P}$, $\mathbb{Q}(\zeta_n)$'nin $n$'yi içermeyen bir asalı olsun. O 
 
 ::: proof
 $f$, $p$'nin $n$ modülündeki mertebesi olmak üzere, norm $p^f$'dir.
+:::
+
+::: lean cor:cyfd-norms
 :::
 
 Demek ki $\mathbb{Z}[\zeta_5]$'ten gelen bir normun asal çarpanları $5$, $p \equiv 1 \pmod 5$ asalları ve üssü en az $2$ olan öteki asallardır. Örneğin $3 + \zeta_5$'in normu $\frac{3^5 + 1}{4} = 61$'dir, $4 + \zeta_5$'in normu $\frac{4^5 + 1}{5} = 205 = 5 \cdot 41$'dir ve $61$ ile $41$, $5$ modülünde $1$'dir.

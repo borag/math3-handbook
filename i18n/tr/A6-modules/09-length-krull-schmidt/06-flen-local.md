@@ -1,7 +1,7 @@
 ---
 title: Yerel halkalar
 source: content/A6-modules/09-length-krull-schmidt/06-flen-local.md
-source_hash: "7a925e4e"
+source_hash: "dd640dcb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir $R \neq 0$ halkasında tersinir olmayan herhangi iki elemanın toplamı da t
 $\mathbb{Z}_{(2)}$ halkasının $|a| \leq 6$ ve $b \in \{1, 3, 5, 7\}$ olan $a/b$ kesirleri, $(a, b)$ noktasında gösterilmiştir. $a$ çift olan tersinir olmayan elemanlar, vurgu renginde gösterilen sütunları oluşturur. Bu elemanlar toplama altında kapalıdır ve $2\mathbb{Z}_{(2)}$ idealini oluşturur.
 :::
 
-::: proposition prop:flen-local-ideal (Yerel halkanın maksimal ideali)
+::: proposition prop:flen-local-ideal (Yerel halkanın maksimal ideali) {lean="none: Mathlib has the maximal ideal of a local ring only for commutative rings"}
 $R$ bir yerel halka olsun ve $\mathfrak{m}$ onun tersinir olmayan elemanlarının kümesi olsun.
 
 1. Bir yandan tersi olan eleman tersinirdir.
@@ -47,7 +47,7 @@ $e \neq 0, 1$ olan bir idempotent elemanı bulunan halka, ispatın ilk adımı g
 
 ## Ayrışmaz modüllerin endomorfizmaları
 
-::: theorem thm:flen-local-endomorphisms (Yerel endomorfizma halkaları)
+::: theorem thm:flen-local-endomorphisms (Yerel endomorfizma halkaları) {lean="none: the proof needs the theory of noncommutative local rings, which Mathlib does not have"}
 $M$ sonlu uzunluklu olsun. O zaman $M$ ancak ve ancak $\operatorname{End}_R(M)$ yerel ise ayrışmazdır. Bu durumda $\operatorname{End}_R(M)$ halkasının tersinir olmayan elemanları nilpotent endomorfizmalardır.
 :::
 

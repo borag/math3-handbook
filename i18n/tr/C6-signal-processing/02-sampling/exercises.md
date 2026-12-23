@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/02-sampling/exercises.md
-source_hash: "1f38b657"
+source_hash: "c0a42ba0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ $\psi$, $[-\frac12, \frac12]$ dışında $0$ olan ve özdeş olarak $0$ olmayan 
 
 ::: exercise exr:smpl-lean {level=2 lean=true}
 Mathlib'in `Real.sinc x` fonksiyonu, $0$'daki değeri $1$ olmak üzere $\frac{\sin x}{x}$'tir. Bütün $x$'ler için $|\operatorname{sinc} x| \le 1$ olduğunu, $0$'daki değerin $1$ olduğunu ve her $n \ne 0$ tam sayısı için `Real.sinc (π * n)` değerinin $0$ olduğunu Lean'de ifade edin ve ispatlayın.
+:::
+
+::: lean exr:smpl-lean
 :::
 
 ## Konuşalım

@@ -1,7 +1,7 @@
 ---
 title: "Ackermann-Péter fonksiyonu"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "c7c2d8d6"
+source_hash: "4b81bda3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Toplama ardılı yineler, çarpma toplamayı yineler, kuvvet de çarpmayı yinel
 ::: definition def:prec-ackermann (Ackermann-Péter fonksiyonu)
 Şöyle verilen $A \colon \mathbb{N}^2 \to \mathbb{N}$ fonksiyonuna **Ackermann-Péter fonksiyonu** (Ackermann-Péter function) denir:
 $$ A(0, n) = n + 1, \qquad A(m + 1, 0) = A(m, 1), \qquad A(m + 1, n + 1) = A(m, A(m + 1, n)). $$ {#eq:prec-ackermann}
+:::
+
+::: lean def:prec-ackermann
 :::
 
 Bu denklemler bir fonksiyon tanımlar. İkilileri sözlük sırasıyla sıralayın: $m' < m$ ise ya da $m' = m$ ve $n' < n$ ise $(m', n') < (m, n)$ olsun. Her denklem $A(m, n)$ değerini daha küçük ikililerdeki değerlerden verir: $(m, 1)$ ve $(m, A(m + 1, n))$ ikilileri $(m + 1, \cdot)$ ikililerinin altındadır, $(m + 1, n)$ ikilisi de $(m + 1, n + 1)$ ikilisinin altındadır. $\mathbb{N}^2$ üzerindeki sözlük sırasında sonsuz azalan zincir yoktur. Bu yüzden bu sıra boyunca tümevarım, @eq:prec-ackermann denklemlerini sağlayan tek bir fonksiyon olduğunu ispatlar. Özyineleme *iç içedir*: dıştaki çağrının ikinci argümanı fonksiyonun bir değeridir.
@@ -90,6 +93,9 @@ func AckStack(m, n int, show func([]int)) (value, steps, height int) {
 2. $A$ tanımı gereği tamdır. Bir yazmaç programı, tepesinde $a_k$ olan $a_1, \dots, a_k$ yığınını, @prop:prec-coding içindeki $\operatorname{code}(a_k, \dots, a_1)$ sayısı olarak, tepe önce gelecek biçimde tek bir yazmaçta tutabilir. O zaman çekmek $\operatorname{hd}$ ve $\operatorname{tl}$'dir, $a$ koymak $z \mapsto \operatorname{cons}(a, z)$'dir, iki sayı olup olmadığının testi $\operatorname{lh}(z) \ge 2$'dir. Bunlar @prop:prec-coding ve @thm:prec-computable ile hesaplanabilirdir. Böylece @alg:prec-ackermann döngülü bir makro programdır ve @prop:rgm-macro onu bir yazmaç programına çevirir. 1. madde gereğince bu program $A$'yı hesaplar.
 :::
 
+::: lean prop:prec-ackermann-computable
+:::
+
 Bu programın döngüsünün kaç tur döneceği önceden bilinmez ve $A$ ile birlikte büyür. Bir adım yığındaki en büyük sayıyı en çok $1$ artırır, bu yüzden çalışma en az $A(m, n) - \max(m, n)$ adım sürer (@exr:prec-compute). Adım sayısına $N(m, n)$ deyin. 1. maddenin ispatından şunlar çıkar:
 $$ N(0, n) = 1, \qquad N(m + 1, 0) = 1 + N(m, 1), \qquad N(m + 1, n + 1) = 1 + N(m + 1, n) + N(m, A(m + 1, n)). $$
 Böylece $N(1, n) = 2n + 2$ olur ve $m = 2$ ile $m = 3$ satırları şöyle başlar:
@@ -123,6 +129,9 @@ Tüm $m, n$ için:
 3. $n$ üzerinde tümevarımla. $n = 0$ için iki taraf da $A(m, 1)$'dir. $n + 1$ için: tümevarımla $A(m + 1, n) \ge A(m, n + 1) > n + 1$, yani $A(m + 1, n) \ge n + 2$. O zaman 2. madde gereğince $A(m + 1, n + 1) = A(m, A(m + 1, n)) \ge A(m, n + 2)$.
 4. 3\. ve 2. maddeler gereğince $A(m + 1, n) \ge A(m, n + 1) > A(m, n)$. Demek ki $A(m, 0)$, $A(0, 0) = 1$'den başlayarak $m$ ile kesin olarak artar ve $A(m, 0) \ge m + 1$ olur.
 5. İfadeden sonraki açıklamaya göre $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. 4. madde gereğince $A(K, n) < A(K + 1, n)$, yani 2. madde gereğince $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. 3. madde gereğince $A(K + 1, n + 1) \le A(K + 2, n)$.
+:::
+
+::: lean prop:prec-ackermann-monotone
 :::
 
 ::: theorem thm:prec-ackermann-dominates (Ackermann-Péter baskındır) {lean="none: Mathlib has the bound by the Ackermann-Péter function only for functions of one argument"}
@@ -161,6 +170,9 @@ $n \mapsto A(n, n)$ fonksiyonu ilkel özyinelemeli değildir, $A$ da değildir. 
 
 ::: proof
 $d(n) = A(n, n)$ fonksiyonunun ilkel özyinelemeli olduğunu varsayın. @thm:prec-ackermann-dominates teoremine göre öyle bir $m$ vardır ki tüm $n$ için $d(n) < A(m, n)$ olur. $n = m$ noktasında bu $A(m, m) < A(m, m)$ der ve bu yanlıştır. $A$ ilkel özyinelemeli olsaydı, $d = A \circ (\operatorname{proj}^1_1, \operatorname{proj}^1_1)$ de öyle olurdu. İkisi de @prop:prec-ackermann-computable önermesiyle hesaplanabilirdir.
+:::
+
+::: lean thm:prec-ackermann-not-pr
 :::
 
 Demek ki ilkel özyinelemeli fonksiyonlar, hesaplanabilir tam fonksiyonların hepsi değildir. @thm:prec-loop teoremine göre hiçbir LOOP programı, derinliği ne olursa olsun, $A$'yı hesaplamaz: @alg:prec-ackermann programı, başlarken kaç tur döneceği bilinmeyen bir döngüye ihtiyaç duyar.

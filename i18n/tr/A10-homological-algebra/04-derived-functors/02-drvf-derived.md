@@ -1,7 +1,7 @@
 ---
 title: "Türetilmiş funktörler"
 source: content/A10-homological-algebra/04-derived-functors/02-drvf-derived.md
-source_hash: "0a029b07"
+source_hash: "4af9f025"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $F\colon \mathcal{A} \to \mathcal{B}$ toplamsal olsun ve $\mathcal{A}$'da yeteri
 
 ## Uzun tam dizi
 
-::: theorem thm:drvf-long-exact (Türetilmiş funktörlerin uzun tam dizisi)
+::: theorem thm:drvf-long-exact (Türetilmiş funktörlerin uzun tam dizisi) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{A}$'da yeterince injektif nesne bulunsun, $F\colon \mathcal{A} \to \mathcal{B}$ soldan tam olsun ve $0 \to A \to B \to C \to 0$, $\mathcal{A}$'da tam olsun. Şöyle bir uzun tam dizi vardır:
 $$ 0 \to F(A) \to F(B) \to F(C) \xrightarrow{\ \delta\ } R^1F(A) \to R^1F(B) \to R^1F(C) \xrightarrow{\ \delta\ } R^2F(A) \to \cdots . $$ {#eq:drvf-long}
 Bu dizi doğaldır: kısa tam dizilerin bir morfizması uzun tam dizilerin bir morfizmasını verir ve $\delta$'lı kareler değişmelidir.

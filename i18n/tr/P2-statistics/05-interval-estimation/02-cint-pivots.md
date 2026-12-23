@@ -1,7 +1,7 @@
 ---
 title: Pivotlar
 source: content/P2-statistics/05-interval-estimation/02-cint-pivots.md
-source_hash: "1405cde4"
+source_hash: "59fc67e0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $$ \bar X_n \pm t_{n-1, \alpha/2} \frac{S_n}{\sqrt n} $$
 $T = \frac{\sqrt n(\bar X_n - \mu)}{S_n}$ pivotu her $(\mu, \sigma)$ için $t(n - 1)$ dağılımına sahiptir (@cor:sdist-t-normal-sample) ve dağılım fonksiyonu süreklidir. $a = -t_{n-1,\alpha/2}$ ve $b = t_{n-1,\alpha/2}$ alın; dağılım simetriktir, bu yüzden iki kuyruğun kütlesi de $\frac\alpha2$'dir. $\mu \mapsto T$ dönüşümü kesin azalandır ve $-t_{n-1,\alpha/2} \le T \le t_{n-1,\alpha/2}$ koşulu $\bar X_n - t_{n-1,\alpha/2} \frac{S_n}{\sqrt n} \le \mu \le \bar X_n + t_{n-1,\alpha/2} \frac{S_n}{\sqrt n}$ ile aynıdır. Düzeyi @thm:cint-pivot-interval verir.
 :::
 
+::: lean thm:cint-t-interval
+:::
+
 Bu aralığa **t aralığı** (t interval) denir. $t_{n-1, \alpha/2}$ noktası $z_{\alpha/2}$'den büyüktür; fazladan genişlik, $\sigma$'nın kestirilmesinin bedelidir. $\alpha = 0.05$ için $t_{9, 0.025} = 2.262$, $t_{29, 0.025} = 2.045$ ve limit $z_{0.025} = 1.960$'tır.
 
 ::: example ex:cint-drug-one (Birinci ilaç)
@@ -65,6 +68,9 @@ Uçlarının karekökleri $\sigma$ için bir aralık verir.
 
 ::: proof
 @thm:sdist-normal-sample gereğince $Q = \frac{(n-1) S_n^2}{\sigma^2}$ her $(\mu, \sigma)$ için $\chi^2(n - 1)$ dağılımına sahiptir; dolayısıyla dağılım fonksiyonu sürekli olan bir pivottur. $Q$, $\sigma^2$'nın azalan fonksiyonudur ve $\chi^2_{n-1,1-\alpha/2} \le Q \le \chi^2_{n-1,\alpha/2}$ koşulu aralığı verir. $\sigma^2 \mapsto \sigma$ dönüşümü artandır, bu yüzden $\sigma^2$ ve $\sigma$ için olaylar aynıdır.
+:::
+
+::: lean prop:cint-variance-interval
 :::
 
 ::: example ex:cint-sleep-variance (Uyku kazançlarının yayılımı)

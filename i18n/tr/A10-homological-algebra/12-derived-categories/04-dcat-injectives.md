@@ -1,7 +1,7 @@
 ---
 title: "İnjektif ve projektif kompleksler"
 source: content/A10-homological-algebra/12-derived-categories/04-dcat-injectives.md
-source_hash: "c7d2e230"
+source_hash: "dece9be1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Dual ifade, bütün okları ters çevrilmiş olarak geçerlidir. $\mathcal{A}$'n
 
 Büyük modüllerin birçok kompleksinin kohomolojisi küçüktür. $\mathbb{Z}$'nin bir injektif çözülümü buna örnektir. Bütün modüllerle çalışmak mı daha iyidir, sonlu üreteçli olanlarla mı? Noether bir halka üzerinde iki seçim de aynı yanıtı verir.
 
-::: proposition prop:dcat-finitely-generated (Küçük çözülümler)
+::: proposition prop:dcat-finitely-generated (Küçük çözülümler) {lean="none: the proof is long and is left to a later pass"}
 $R$ sol Noether olsun.
 
 1. $X$, $i > m$ için $H^i(X) = 0$ olan bir $R$-modül kompleksi olsun ve bütün $H^i(X)$'ler sonlu üreteçli olsun. $i > m$ için $P^i = 0$ olan, sonlu üreteçli serbest modüllerin bir $P$ kompleksi ve bir $P \to X$ kuazi izomorfizması vardır.

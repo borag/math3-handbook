@@ -1,7 +1,7 @@
 ---
 title: Sıkıştırılamaz dizgiler
 source: content/F5-computability/12-kolmogorov-complexity/02-kolm-incompressible.md
-source_hash: "34cfae44"
+source_hash: "f1b77a01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ yani uzunluğu $n$ olan dizgilerin sayısından bir eksiktir. Her program en ço
 
 ::: definition def:kolm-incompressible (Sıkıştırılamaz dizgi)
 $c \ge 0$ olsun. $C(x) \ge |x| - c$ ise $x$ dizgisine *$c$-sıkıştırılamaz* denir. $C(x) \ge |x|$ ise $x$ dizgisine **sıkıştırılamaz dizgi** (incompressible string) denir.
+:::
+
+::: lean def:kolm-incompressible
 :::
 
 ::: theorem thm:kolm-incompressible (Sıkıştırılamaz dizgiler vardır) {lean="none: the proof is long and is left to a later pass"}

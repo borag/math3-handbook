@@ -1,7 +1,7 @@
 ---
 title: Horosikller ve döşemeler
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "78ed849c"
+source_hash: "ab2ac421"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Merkezi $1$ olan horosikller ($1$'de birim çembere teğet olan çemberler) ve $
 
 ::: definition def:pdh-ideal-triangle (İdeal üçgen)
 Köşeleri üç ideal nokta, kenarları da bu noktaları birleştiren üç doğru olan üçgene **ideal üçgen** (ideal triangle) denir. @fig:pdh-ideal içindeki resim $\mathbb{U}$ içinde bir ideal üçgen gösterir.
+:::
+
+::: lean def:pdh-ideal-triangle
 :::
 
 ::: proposition prop:pdh-ideal-area (İdeal üçgenler) {lean="none: the proof needs the area of a triangle as its defect, which this library has not stated yet"}

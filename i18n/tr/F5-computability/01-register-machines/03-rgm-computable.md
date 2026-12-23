@@ -1,7 +1,7 @@
 ---
 title: Kısmi fonksiyonlar ve hesaplanabilir fonksiyonlar
 source: content/F5-computability/01-register-machines/03-rgm-computable.md
-source_hash: "73f75906"
+source_hash: "e4a4a1ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir program, çalışması durduğunda bir girdiyi bir çıktıya dönüştürü
 $A$ ve $B$ birer küme olsun. $A$'nın bir $\operatorname{dom} f$ alt kümesinden $B$'ye giden bir $f$ fonksiyonuna $A$'dan $B$'ye bir **kısmi fonksiyon** (partial function) denir ve $f \colon A \rightharpoonup B$ diye yazılır. $\operatorname{dom} f$ kümesine $f$'nin *tanım kümesi* denir. $a \in A$ için, $a \in \operatorname{dom} f$ ise $f(a) \downarrow$ yazarız ve $f(a)$'nın *tanımlı* olduğunu söyleriz. Aksi durumda $f(a) \uparrow$ yazarız ve $f(a)$'nın *tanımsız* olduğunu söyleriz. $\operatorname{dom} f = A$ ise kısmi fonksiyona *tam* denir.
 :::
 
+::: lean def:rgm-partial-function
+:::
+
 Tam bir fonksiyon, F1 anlamında bir fonksiyondur ve her fonksiyon bir kısmi fonksiyondur. Tanım kümesi boş olan boş fonksiyon da bir kısmi fonksiyondur. Kısmi fonksiyonlardan kurulmuş iki ifade için, ya ikisi de tanımsızsa ya da ikisi de tanımlı ve eşitse $e_1 \simeq e_2$ yazarız. Yani $f \simeq g$, $f$ ile $g$'nin tanım kümelerinin aynı olduğu ve bu kümede uyuştukları anlamına gelir. $f(g(a))$ gibi bir bileşke, $g(a)$ tanımlıysa ve $f$, $g(a)$'da tanımlıysa tanımlıdır. Aksi durumda tanımsızdır.
 
 ## Hesaplanabilir fonksiyonlar
@@ -24,6 +27,9 @@ Girdi sayısı olarak seçilen her $k$ için her program bir kısmi fonksiyon ve
 $P$ bir program ve $k \ge 0$ olsun. $P$'nin *hesapladığı* $\varphi^{(k)}_P \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu, $P$'nin $x_1, \dots, x_k$ girdisi üzerindeki çalışması duruyorsa $(x_1, \dots, x_k)$ noktasında tanımlıdır. Oradaki değeri, çalışmanın sonunda $R_0$ içindeki sayıdır.
 
 $f = \varphi^{(k)}_P$ olacak biçimde bir $P$ programı varsa, $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonuna **hesaplanabilir fonksiyon** (computable function) denir. O zaman $P$'nin $f$'yi *hesapladığını* söyleriz.
+:::
+
+::: lean def:rgm-computable
 :::
 
 Demek ki $P$'nin $f$'yi hesaplaması, her $x$ girdisi için iki şeyin doğru olması demektir: $x$ üzerindeki çalışma ancak ve ancak $f(x)$ tanımlıysa durur ve durduğunda $R_0$ içinde $f(x)$ bulunur. Bir tam fonksiyon, her girdide doğru değerle duran bir program varsa hesaplanabilirdir. Hesaplanabilir fonksiyonlara kısmi hesaplanabilir fonksiyonlar da denir ve bazı kitaplar, Bölüm 4'ün açıkladığı bir nedenle, onlara kısmi özyinelemeli fonksiyonlar der. $k$ belli olduğunda $\varphi^{(k)}_P$ yerine $\varphi_P$ yazarız.

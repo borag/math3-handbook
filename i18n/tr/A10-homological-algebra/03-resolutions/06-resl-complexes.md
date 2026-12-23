@@ -1,7 +1,7 @@
 ---
 title: "Bir kompleksin çözülümünü kurmak"
 source: content/A10-homological-algebra/03-resolutions/06-resl-complexes.md
-source_hash: "7d5b2f51"
+source_hash: "21570784"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir $\eta\colon M \to I$ injektif çözülümü, tek terimli bir kompleksten çıkan bir kuazi izomorfizmadır. Şimdi aynısını çok terimli bir $C$ kompleksi için yapıyoruz. Her $C^i$'yi injektif bir nesnenin içine gömersek yeni terimler yeni kohomoloji getirir. Bu yüzden ispat her seferinde bir terim ekler ve doğru terimi bir ileri itme oluşturur (@fig:resl-complex).
 
-::: lemma lem:resl-pushout (Bir mononun ileri itmesi)
+::: lemma lem:resl-pushout (Bir mononun ileri itmesi) {lean="none: the proof is long and is left to a later pass"}
 Bir Abel kategorisinde $v\colon Y \to X$ mono ve $e\colon Y \to C$ bir morfizma olsun. $S$, $j_X\colon X \to S$ ve $j_C\colon C \to S$ morfizmalarıyla, $(v, -e)\colon Y \to X \oplus C$'nin koçekirdeği olsun. O zaman şunlar geçerlidir:
 
 1. $j_Xv = j_Ce$'dir ve $j_C$ monodur;
@@ -22,7 +22,7 @@ Bir Abel kategorisinde $v\colon Y \to X$ mono ve $e\colon Y \to C$ bir morfizma 
 Madde 1'deki eşitlik $S$'nin tanımıdır. Örtülerle takip yapıyoruz (@prop:chcx-covers). $(x, c)$, $j_Xx + j_Cc = 0$ olan bir ikili olsun. $Y \to X \oplus C \to S$, $X \oplus C$'de tam olduğundan, bir örtüden sonra bir $y$ için $(vy, -ey)$'dir. $x = 0$ ise $v$ mono olduğundan $y = 0$'dır ve $c = 0$'dır. Demek ki $j_C$ monodur. $c = 0$ ise $ey = 0$ ve $x = vy$'dir. Demek ki $\ker e \to \ker j_X$ epidir ve $v$ mono olduğundan monodur. Madde 3 için: $S/\operatorname{im} j_X$ ve $C/\operatorname{im} e$'nin ikisi de, $X \oplus C$'nin $X$'e ve $(v, -e)$'nin görüntüsüne göre bölüm nesnesidir.
 :::
 
-::: theorem thm:resl-complex-injective (Bir kompleksin injektif çözülümü)
+::: theorem thm:resl-complex-injective (Bir kompleksin injektif çözülümü) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{A}$ yeterince injektif nesnesi olan bir Abel kategorisi ve $C$, bütün $i < m$ için $C^i = 0$ olan bir kompleks olsun. $i < m$ için $I^i = 0$ olan, injektif nesnelerin bir $I$ kompleksi ve her derecede mono olan bir $u\colon C \to I$ kuazi izomorfizması vardır.
 :::
 
@@ -45,7 +45,7 @@ O zaman $d^nd^{n-1} = 0$'dır ve $u^{n+1}$ monodur. $j_Xv = j_Ce$'den $d^nu^n = 
 
 İnjektif nesnelerin alttan sınırlı kompleksleri arasında bir kuazi izomorfizma bir homotopi denkliğidir. Nedeni, karşılaştırma teoreminin ikinci bir biçimidir.
 
-::: lemma lem:resl-acyclic-maps (Asiklik bir kompleksten çıkan morfizmalar)
+::: lemma lem:resl-acyclic-maps (Asiklik bir kompleksten çıkan morfizmalar) {lean="none: the proof is long and is left to a later pass"}
 $A$ asiklik bir kompleks ve $I$, injektif nesnelerin alttan sınırlı bir kompleksi olsun. O zaman her $f\colon A \to I$ morfizması $0$'a homotoptur.
 :::
 
@@ -53,7 +53,7 @@ $A$ asiklik bir kompleks ve $I$, injektif nesnelerin alttan sınırlı bir kompl
 Bütün $i$'ler için $f^i = ds^i + s^{i+1}d$ olan $s^i\colon A^i \to I^{i-1}$'leri kuruyoruz. Küçük $i$ için $I^i = 0$ ve $I^{i-1} = 0$'dır ve $s^i = 0$ alırız. $i \leq n$ için $s^i$'nin, $i < n$ için eşitlikle birlikte, verildiğini varsayın. $g = f^n - ds^n\colon A^n \to I^n$ olsun. O zaman $gd = df^{n-1} - ds^nd = df^{n-1} - d(f^{n-1} - ds^{n-1}) = 0$'dır. Demek ki $g$, $d$ aracılığıyla $A^{n+1}$'in bir alt nesnesi olan $A^n/B^n(A) = A^n/Z^n(A)$ üzerinde tanımlıdır. $I^n$ injektif olduğundan $g$, $s^{n+1}d = g$ olan bir $s^{n+1}\colon A^{n+1} \to I^n$'ye genişler.
 :::
 
-::: theorem thm:resl-injective-qis (İnjektif komplekslerin kuazi izomorfizmaları)
+::: theorem thm:resl-injective-qis (İnjektif komplekslerin kuazi izomorfizmaları) {lean="none: the proof is long and is left to a later pass"}
 $I$ ve $J$, injektif nesnelerin alttan sınırlı kompleksleri olsun. O zaman her $f\colon I \to J$ kuazi izomorfizması bir homotopi denkliğidir.
 :::
 
@@ -61,7 +61,7 @@ $I$ ve $J$, injektif nesnelerin alttan sınırlı kompleksleri olsun. O zaman he
 $f$'nin $E$ konisinin terimleri $I^{i+1} \oplus J^i$'dir. Bunlar injektiftir ve $E$ alttan sınırlıdır. @cor:lexh-cone-qis gereğince $E$ asikliktir, dolayısıyla @lem:resl-acyclic-maps gereğince birim morfizması $0$'a homotoptur. Buradan $E$ büzülebilirdir ve $f$ bir homotopi denkliğidir (@thm:lexh-cone-contractible).
 :::
 
-::: proposition prop:resl-qis-hom (İnjektif nesnelerin bir kompleksine giden morfizmalar)
+::: proposition prop:resl-qis-hom (İnjektif nesnelerin bir kompleksine giden morfizmalar) {lean="none: the proof is long and is left to a later pass"}
 $s\colon A \to B$ komplekslerin bir kuazi izomorfizması ve $I$, injektif nesnelerin alttan sınırlı bir kompleksi olsun. O zaman $g \mapsto gs$ olan $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(B, I) \to \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, I)$ dönüşümü birebir ve örtendir.
 :::
 
@@ -85,7 +85,7 @@ Sonuç $\mathbb{Q} \to \mathbb{Q} \oplus \mathbb{Q}/\mathbb{Z} \to \mathbb{Q}/\m
 
 $\mathcal{A}^{\mathrm{op}}$'ta bu kısmın önermeleri şunu söyler.
 
-::: corollary cor:resl-complex-projective (Bir kompleksin projektif çözülümü)
+::: corollary cor:resl-complex-projective (Bir kompleksin projektif çözülümü) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{A}$ bir Abel kategorisi olsun.
 
 1. $\mathcal{A}$'da yeterince projektif nesne varsa ve bütün $i > m$ için $C^i = 0$ ise $i > m$ için $P^i = 0$ olan, projektif nesnelerin bir $P$ kompleksi ve her derecede epi olan bir $P \to C$ kuazi izomorfizması vardır.

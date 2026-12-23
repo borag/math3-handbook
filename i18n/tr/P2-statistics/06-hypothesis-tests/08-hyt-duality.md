@@ -1,7 +1,7 @@
 ---
 title: Testler, aralıklar ve çok sayıda test
 source: content/P2-statistics/06-hypothesis-tests/08-hyt-duality.md
-source_hash: "66de2b3f"
+source_hash: "05c47a17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ $$ P(E^c) \le \sum_{i \in I_0} P\Bigl(p_i \le \frac{\alpha}{m_0}\Bigr) \le m_0 \
 $E$ olayında yöntemin hiçbir doğru sıfır hipotezini reddetmediğini gösterelim. $j$, doğru bir sıfır hipotezine ait en küçük p-değerinin sıralı listedeki yeri olsun. Ondan önceki $j - 1$ hipotez yanlış sıfır hipotezleridir, bu yüzden $j - 1 \le m - m_0$ ve $\frac{\alpha}{m - j + 1} \le \frac{\alpha}{m_0}$ olur. $E$ olayında $p_{(j)} > \frac{\alpha}{m_0} \ge \frac{\alpha}{m - j + 1}$ olduğundan yöntem $j$. adımda ya da daha önce durur ve hiçbir doğru sıfır hipotezi reddedilmez. Böylece yanlış ret olasılığı en çok $P(E^c) \le \alpha$ olur.
 
 İkinci iddia için, Bonferroni düzeltmesi $p_i \le \frac\alpha m$ olan hipotezleri reddeder; bunlar sıralı listenin başında gelir. Her $\frac{\alpha}{m - j + 1}$ eşiği en az $\frac{\alpha}{m}$ kadardır, bu yüzden Holm yöntemi hepsini reddetmeden önce durmaz.
+:::
+
+::: lean prop:hyt-holm
 :::
 
 $p_i$ değerleri üzerindeki varsayım @thm:hyt-p-uniform gereğince sağlanır. Bu, **Holm yöntemi**dir (Holm procedure). İspat bağımsızlık kullanmaz: birleşim sınırı her olay için geçerlidir. Bir Go testi, ikinci iddiayı sabit bir tohumla üretilen 2000 rastgele p-değeri kümesinde kontrol eder.

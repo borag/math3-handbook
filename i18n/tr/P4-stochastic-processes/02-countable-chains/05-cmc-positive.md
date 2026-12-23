@@ -1,7 +1,7 @@
 ---
 title: "Pozitif ve sıfır kalıcılık"
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "ecfa8897"
+source_hash: "906c7866"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kalıcı bir durum $1$ olasılıkla geri döner, ama geri dönmenin ortalama zam
 
 ::: definition def:cmc-null-recurrent (Sıfır kalıcı durum)
 Kalıcı bir $x$ durumuna, $m_x = \mathbb{E}_x[\tau_x^+] = \infty$ ise **sıfır kalıcı durum** (null recurrent state) denir.
+:::
+
+::: lean def:cmc-null-recurrent
 :::
 
 @eq:cmc-visit-fraction gereğince sıfır kalıcı bir durum sonsuz kez, ama $0$'a yakınsayan bir hızla ziyaret edilir. Bu kısmın teoremi pozitif kalıcılığı durağan dağılımlara bağlar.
@@ -53,6 +56,9 @@ ve katsayılar uyuşur: $t_n = u_n$.
 Sınırlar için $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$ yazın. $(2k - 1)(2k + 1) \le (2k)^2$ olduğundan $u_n^2$'nin her çarpanı $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$ eşitsizliğini sağlar ve sağ tarafların çarpımı teleskopik olarak $\frac{1}{2n + 1}$'e sadeleşir. $(2k - 1)^2 \ge 2k (2k - 2)$ olduğundan $k \ge 2$ olan her çarpan en az $\frac{2k - 2}{2k} = \frac{k - 1}{k}$'dir ve $k = 1$ olan çarpan $\frac14$'tür. Dolayısıyla $u_n^2 \ge \frac14 \cdot \frac1n$'dir. Özel olarak $\mathbb{P}_0(\tau_0^+ = \infty) = \lim_n t_n = \lim_n u_n = 0$'dır, dolayısıyla $0$ kalıcıdır. Son olarak $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$'dur.
 :::
 
+::: lean prop:cmc-srw-null
+:::
+
 Stirling formülü $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ verir (@fig:cmc-return-tail). Demek ki yürüyüş, $2n$ adımdan sonra, yaklaşık $1/\sqrt{\pi n}$ olasılıkla hâlâ $0$'dan uzaktadır. Gezintilerin yarısı $2$ anına kadar geri döner, ama yaklaşık $56$'da biri $2000$ adımdan sonra hâlâ uzaktadır.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
@@ -77,6 +83,9 @@ $w_0 = 1$ ve $k \ge 1$ için $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ olsun. O zama
 Tanım gereğince her $k \ge 0$ için $w_k p_k = w_{k+1} q_{k+1}$'dir. $y \ge 1$'de @eq:cmc-invariant içindeki toplam
 $$ w_{y-1} p_{y-1} + w_y (1 - p_y - q_y) + w_{y+1} q_{y+1} = w_y q_y + w_y (1 - p_y - q_y) + w_y p_y = w_y , $$
 $y = 0$'da ise $w_0 (1 - p_0) + w_1 q_1 = w_0$'dır. Dolayısıyla $w$ değişmezdir. $\sum_k w_k < \infty$ ise $w / \sum_k w_k$ bir durağan dağılımdır ve zincir @thm:cmc-positive-recurrence gereğince pozitif kalıcıdır. Tersine, zincir, durağan dağılımı $\pi$ ile, pozitif kalıcı olsun. Zincir kalıcıdır, dolayısıyla @thm:cmc-invariant-measure gereğince bir $c > 0$ için $w = c \pi$ ve $\sum_k w_k = c$'dir.
+:::
+
+::: lean prop:cmc-birth-death
 :::
 
 Yansıtılmış yürüyüş için, $r = p/(1 - p)$ ile, $w_k = r^k$'dir. Dolayısıyla ancak ve ancak $p < \frac12$ ise pozitif kalıcıdır ve $\pi(k) = (1 - r) r^k$'dir; bu, $p = 0.4$ için $\frac13 (\frac23)^k$'dir. @eq:cmc-kac gereğince, @eq:cmc-reflected-m0 eşitliğinin gezintilerden bulduğu gibi, $m_0 = 1/(1 - r) = (1 - p)/(1 - 2p)$'dir.
@@ -105,6 +114,9 @@ func StationaryTruncated(p, q func(k int) float64, K int, r float64) (pi []float
     return w, T / (W + T)
 }
 ```
+:::
+
+::: lean alg:cmc-stationary-truncated
 :::
 
 ::: example ex:cmc-birth-death-truncated (Geri çekilen bir zincir)

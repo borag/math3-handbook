@@ -1,7 +1,7 @@
 ---
 title: İki örneklem
 source: content/P2-statistics/05-interval-estimation/03-cint-two-samples.md
-source_hash: "7d025b07"
+source_hash: "8bc849d5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \frac{Z}{\sqrt{V/(m+n-2)}} = \frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sq
 Bu, $\mu_1 - \mu_2$'ye göre azalan bir pivottur ve aralığı @thm:cint-pivot-interval verir.
 :::
 
+::: lean thm:cint-two-sample-t
+:::
+
 Ana'nın verileri için $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$ olur. Buradan $s_p = 1.647$ ve standart hata $1.647 \sqrt{\frac18 + \frac1{10}} = 0.781$ bulunur. $t_{16, 0.025} = 2.120$ ile aralık $2.245 \pm 1.656 = [0.59, 3.90]$ saattir. A markası daha uzun dayanıyor; fark yarım saat ile dört saat arasında bir yerde.
 
 ## Eşit olmayan varyanslar
@@ -66,6 +69,9 @@ $(X_1, Y_1), \ldots, (X_n, Y_n)$, $D_i = Y_i - X_i$ farkları $\mathcal N(\delta
 
 ::: proof
 $D_i$ değişkenleri b.a.d. bir normal örneklemdir ve onlara @thm:cint-t-interval uygulanır.
+:::
+
+::: lean prop:cint-paired
 :::
 
 Uyku verileri için $\bar d = 1.58$, $s_D = 1.230$ ve standart hata 0.389'dur. $\%95$'lik aralık $1.58 \pm 2.262 \cdot 0.389 = [0.70, 2.46]$ saattir; bu, girişteki aralıktır. @fig:cint-paired eşleştirmenin neden işe yaradığını gösteriyor.

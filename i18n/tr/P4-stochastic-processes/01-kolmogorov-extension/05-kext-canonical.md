@@ -1,7 +1,7 @@
 ---
 title: "Kanonik süreç"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/05-kext-canonical.md
-source_hash: "be9fbf44"
+source_hash: "d77dba09"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Genişleme teoremi yollar üzerinde bir olasılık verir. O zaman yolların kend
 
 ::: definition def:kext-canonical-process (Kanonik süreç)
 $S$ bir Polonya uzayı, $T$ boş olmayan bir küme, $(\mu_J)$, $S^J$ uzayları üzerindeki dağılımlardan oluşan bir projektif aile ve $\mu$, @thm:kext-extension teoremindeki olasılık olsun. $(S^T, \mathcal{B}(S)^{\otimes T}, \mu)$ olasılık uzayı üzerinde $X_t(\omega) = \omega(t)$ olsun. $(X_t)_{t \in T}$ sürecine ailenin **kanonik süreç**i (canonical process) denir.
+:::
+
+::: lean def:kext-canonical-process
 :::
 
 Demek ki $\omega$ örnek noktası yoldur ve $X_t = \pi_t$ koordinatı onun $t$ anındaki değerini okur. @fig:kext-canonical içindeki resim koordinat dönüşümlerini gösterir.
@@ -30,6 +33,9 @@ $S$ bir Polonya uzayı, $T$ boş olmayan bir küme ve $(\mu_J)$, $S^J$ uzayları
 Kanonik süreç için $(X_t)_{t \in J} = \pi_J$'dir, dolayısıyla dağılımı @eq:kext-extension gereğince $\mu \circ \pi_J^{-1} = \mu_J$'dir. Üç durum, @ex:kext-products, @prop:kext-gaussian-consistent ve @ex:kext-markov-family içindeki ailelerdir.
 :::
 
+::: lean cor:kext-existence
+:::
+
 Madde 1 her indis kümesi için geçerlidir, örneğin $[0, 1]$'in her noktasına konmuş bir madenî para için (@exr:kext-uncountable-coins). Madde 2, $[0, \infty)$ üzerinde $m = 0$ ve $K(s, t) = \min(s, t)$ ile, sonlu boyutlu dağılımları Brown hareketininkiler olan bir süreç verir (@def:brown-brownian). @sec:kext-countable kısmı, bunun yolların sürekliliği hakkında hiçbir şey söylemediğini gösterir. Madde 3 doğru dağılımlara sahip bir dizi verir ve @sec:kext-ionescu kısmı bu dizinin $P$ çekirdekli bir Markov zinciri olduğunu gösterir.
 
 ## Her dağılım için bir model
@@ -43,6 +49,9 @@ $Y$, $(\Omega, \mathcal{F}, \mathbb{P})$ üzerinde, durum uzayı $S$ ve sonlu bo
 
 ::: proof
 $Y$ ve $X$ süreçlerinin sonlu boyutlu dağılımları aynıdır, dolayısıyla @prop:kext-fdd-determine gereğince $\mu_Y = \mu_X = \mu$'dür. Madde 2, $S^T$'nin $Y$ rastgele elemanı için @thm:pexp-change-variables ile verilen değişken değiştirme formülüdür.
+:::
+
+::: lean prop:kext-unique
 :::
 
 @thm:kext-extension teoremindeki teklik, aynı ispatla, $S$ yerine her $E$ ölçülebilir uzayı için geçerlidir. Mathlib'de bu biçim, ölçülebilir uzayların bir çarpımı üzerindeki sonlu ölçüler için, `MeasureTheory.IsProjectiveLimit.unique` olarak vardır. @exr:kext-lean-unique onu kullanır.

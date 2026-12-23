@@ -1,7 +1,7 @@
 ---
 title: "Güçlü durağanlık zamanları"
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "c2904713"
+source_hash: "5a58cf0e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,11 +17,17 @@ $(X_t)$, $x$ başlangıcından, $(\mathcal{F}_t)$'ye göre bir zincir olsun. $(\
 $$ \mathbb{P}_x(\tau = t, \, X_t = y) = \mathbb{P}_x(\tau = t) \, \pi(y) \qquad \text{şu değerlerin hepsi için: } t \ge 0 \text{ ve } y \in S . $$ {#eq:mixt-sst}
 :::
 
+::: lean def:mixt-sst
+:::
+
 Koşul iki şey söyler: $X_\tau$ durumunun dağılımı $\pi$'dir ve bu durum $\tau$'dan bağımsızdır. İkisi de gereklidir. Sınır, bağlaşımlar için olandan daha güçlü bir biçimde, yeni bir uzaklıkla gelir.
 
 ::: definition def:mixt-separation (Ayrılma uzaklığı)
 Zincirin $t$ anındaki **ayrılma uzaklığı** (separation distance) şudur:
 $$ s(t) = \max_{x, y \in S} \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big) . $$
+:::
+
+::: lean def:mixt-separation
 :::
 
 Demek ki $s(t) \le \varepsilon$, bütün $x$ ve $y$ için $P^t(x, y) \ge (1 - \varepsilon) \pi(y)$ olması demektir. Hiçbir durumun olasılığı kendi payından çok daha az değildir. Ayrılma, toplam varyasyondan daha sert bir ölçüdür: bir duruma $t$ adımda ulaşılamıyorsa, $d(t)$ küçük olabildiği hâlde, $s(t) = 1$'dir.
@@ -41,6 +47,9 @@ $\pi(y)$'ye bölün. O zaman $1 - P^t(x, y)/\pi(y) \le \mathbb{P}_x(\tau > t)$'d
 *Birinci eşitsizlik.* @eq:mixt-tv gereğince
 $$ d_{TV}(P^t(x, \cdot), \pi) = \sum_y \pi(y) \Big( 1 - \frac{P^t(x, y)}{\pi(y)} \Big)^+ \le s(t) , $$
 çünkü $s(t) \ge 0$'dır: $P^t(x, y)$ ve $\pi(y)$ sayılarının $y$ üzerinden toplamı aynıdır, dolayısıyla bir oran en çok 1'dir.
+:::
+
+::: lean thm:mixt-sst-bound
 :::
 
 ::: example ex:mixt-cube-sst (Yeniden hiperküp)

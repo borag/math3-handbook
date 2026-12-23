@@ -1,7 +1,7 @@
 ---
 title: "Minkowski sınırı"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
-source_hash: "2f91c879"
+source_hash: "007bec12"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ t^n = n!\,\Bigl( \frac4\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operat
 Dışbükey cisim kompakt, dışbükey ve simetriktir. @cor:geon-compact gereğince $\mathfrak{a}$'daki bir $\alpha \neq 0$ için $j_K(\alpha)$'yı içerir. @eq:geon-norm ve @lem:geon-volume lemmasının 2. maddesi gereğince $\lvert\operatorname{N}(\alpha)\rvert \leq (t/n)^n = t^n/n^n$'dir ve bu, $M_K\operatorname{N}\mathfrak{a}$'dır.
 :::
 
+::: lean thm:geon-small-element
+:::
+
 $\lvert\operatorname{N}(\alpha)\rvert/\operatorname{N}\mathfrak{a}$ oranı pozitif bir tam sayıdır. Demek ki teorem, $K$'nin bütün idealleri için tek bir sınırla, bu tam sayının en çok $\lfloor M_K \rfloor$ yapılabileceğini söyler. Bölüm 6'nın sınıf grubu için gereksindiği budur.
 
 ::: algorithm alg:geon-bound (Minkowski sınırı)
@@ -44,6 +47,9 @@ func Bound(n, r2 int, d int64) float64 {
     return m
 }
 ```
+:::
+
+::: lean alg:geon-bound
 :::
 
 | $K$ | $n$ | $r_2$ | $d_K$ | $M_K$ |
@@ -76,6 +82,9 @@ $v, w$, $\mathbb{C} = \mathbb{R}^2$'deki bir $\Lambda$ kafesinin, $\lvert v \rve
 $a, b$, ikisi birden $0$ olmayan tam sayılar olsun. O zaman
 $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w) + b^2\lvert w \rvert^2 \geq (a^2 - \lvert ab \rvert + b^2)\lvert v \rvert^2 , $$
 olur ve $a^2 - \lvert ab \rvert + b^2$ pozitif bir tam sayıdır, çünkü en az $\frac12(a^2 + b^2) > 0$'dır.
+:::
+
+::: lean lem:geon-reduced
 :::
 
 ::: algorithm alg:geon-short (Bir idealin en kısa elemanı) {lean="none: the input is the Hermite normal form of an ideal, which Mathlib does not have"}
@@ -128,6 +137,9 @@ $$ \frac{a_{n+1}}{a_n} = \frac\pi4\Bigl( 1 + \frac1n \Bigr)^{2n} \geq \frac\pi4 
 olur, çünkü $(1 + \frac1n)^n \geq 1 + n \cdot \frac1n = 2$'dir. Demek ki $a_n \geq \frac\pi4\pi^{n-1} = \frac{\pi^n}{4}$ olur.
 
 $n \geq 2$ için bu en az $\frac{\pi^2}{4} = 2.46\ldots > 1$'dir. Demek ki $d_K \neq \pm1$'dir ve bir $p$ asalı $d_K$'yi böler. @thm:ramk-discriminant gereğince bu asal $K$'de dallanır.
+:::
+
+::: lean thm:geon-ramified-prime
 :::
 
 Demek ki $\mathbb{Q}$'nun kendisinden başka dallanmamış genişlemesi yoktur. Neden geometriktir. Bir $n \geq 2$ için $\lvert d_K \rvert$, $1$ olsaydı $j_K(\mathcal{O}_K)$ kafesinin eş hacmi o kadar küçük olurdu ki $K$'nin $0$'dan başka bir tam sayısının normu $-1$ ile $1$ arasında olurdu.

@@ -1,7 +1,7 @@
 ---
 title: Bootstrap fikri
 source: content/P2-statistics/09-bootstrap/02-boot-idea.md
-source_hash: "f4260c2c"
+source_hash: "26320510"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Rastgele veriler üzerinde, $\operatorname{Var} \hat G_B(x) = \operatorname{Var}
 Veriler verilmişken $\mathbf{1}\{\hat\theta_b^* - \hat\theta \le x\}$ göstergeleri, parametresi $G_n(x)$ olan bağımsız Bernoulli değişkenleridir. Bu yüzden $B \hat G_B(x)$, $B$ denemeli binom dağılımına sahiptir. Bu da koşullu ortalamayı ve varyansı verir ve $p(1 - p) \le \frac14$ olur. Koşullu varyans formülü (@thm:total-variance) şunu verir:
 $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \text{veri})\big] + \operatorname{Var}\big(E(\hat G_B(x) \mid \text{veri})\big) , $$
 Bu, son formüldür.
+:::
+
+::: lean prop:boot-mc-error
 :::
 
 İlk terim $B$'ye bağlı değildir, ikinci terim ise $\frac1B$ gibi azalır. Bu yüzden $B$, $n$'ye göre büyük olduğunda daha fazla yeniden örneklem yardımcı olmaz: istatistiksel hata baskın gelir.

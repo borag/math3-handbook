@@ -1,7 +1,7 @@
 ---
 title: "Hilbert syzygy teoremi"
 source: content/A10-homological-algebra/05-ext-tor/08-exto-hilbert.md
-source_hash: "2482f5d4"
+source_hash: "94f8e3c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 $k$ bir cisim ve $S = k[x_1, \dots, x_n]$ olsun; her değişkenin derecesi $1$ olsun. Bir *dereceli* $S$-modülü, $x_iM_j \subseteq M_{j+1}$ olan bir $M = \bigoplus_{j \in \mathbb{Z}} M_j$ modülüdür. Dereceli modüllerin homomorfizmaları dereceyi korur. $S(-a)$ modülü, üreteci $a$ derecesinde olan $S$'dir, yani $S(-a)_j = S_{j-a}$'dır. $\mathfrak{m} = (x_1, \dots, x_n)$ koyun, dolayısıyla $k = S/\mathfrak{m}$'dir.
 
-::: definition def:exto-graded-resolution (Dereceli serbest çözülüm)
+::: definition def:exto-graded-resolution (Dereceli serbest çözülüm) {lean="none: Mathlib has no graded free resolutions"}
 Bir $M$ dereceli modülünün bir **dereceli serbest çözülüm**ü (graded free resolution), her $F_i$'nin $S(-a)$ modüllerinin bir direkt toplamı olduğu, dereceli modüllerin homomorfizmalarıyla bir $F \to M$ çözülümüdür. Bütün $i \geq 1$ için $d(F_i) \subseteq \mathfrak{m}F_{i-1}$ olduğunda *minimaldir*.
 :::
 
 $M$ sonlu üreteçli bir dereceli modül olsun. $M = \mathfrak{m}M$ ise $M = 0$'dır: $M$'deki en küçük dereceli bir eleman $\mathfrak{m}M$'de olamaz. Bu, Nakayama lemmasının dereceli biçimidir. Onu $M/M'$'ye uygulayın; burada $M'$'yi, sınıfları $M/\mathfrak{m}M$'nin bir tabanını oluşturan homojen elemanlar üretir. Bundan, bu elemanların $M$'yi ürettiği çıkar.
 
-::: proposition prop:exto-minimal-graded (Minimal dereceli çözülümler ve Tor)
+::: proposition prop:exto-minimal-graded (Minimal dereceli çözülümler ve Tor) {lean="none: the statement uses graded free resolutions, which Mathlib does not have"}
 $M$ sonlu üreteçli bir dereceli $S$-modülü olsun.
 
 1. $M$'nin, $F_i$'leri sonlu üreteçli olan bir $F$ minimal dereceli serbest çözülümü vardır.
@@ -57,7 +57,7 @@ func (q Quotient) Betti(j int) []int {
 
 ## Teorem
 
-::: theorem thm:exto-hilbert-graded (Dereceli syzygy teoremi)
+::: theorem thm:exto-hilbert-graded (Dereceli syzygy teoremi) {lean="none: the statement uses graded free resolutions, which Mathlib does not have"}
 $M$, $S = k[x_1, \dots, x_n]$ üzerinde sonlu üreteçli bir dereceli modül olsun. $M$'nin her $F$ minimal dereceli serbest çözülümünde $i > n$ için $F_i = 0$'dır.
 :::
 
@@ -67,7 +67,7 @@ Koszul kompleksinin $i > n$ için $-i$ derecesinde terimi yoktur. Demek ki @eq:e
 
 Derecelendirmesi olmayan bir modül için @thm:exto-polynomial-ring, uzunluğu en çok $n$ olan projektif çözülümler verir. Sonlu ranklı serbest modüller elde etmek için, modülü bir değişken daha ekleyerek dereceli yaparız.
 
-::: theorem thm:exto-hilbert (Hilbert syzygy teoremi)
+::: theorem thm:exto-hilbert (Hilbert syzygy teoremi) {lean="none: the proof needs Hilbert's syzygy theorem, which Mathlib does not have"}
 $N$, $S = k[x_1, \dots, x_n]$ üzerinde sonlu üreteçli bir modül olsun. O zaman, $F_i$'ler sonlu üreteçli serbest $S$-modülleri olmak üzere, şu tam dizi vardır:
 $$ 0 \to F_n \to \cdots \to F_1 \to F_0 \to N \to 0 $$
 Bu, **Hilbert syzygy teoremi**dir (Hilbert's syzygy theorem).

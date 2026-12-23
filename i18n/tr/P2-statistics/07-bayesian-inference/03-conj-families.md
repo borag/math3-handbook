@@ -1,7 +1,7 @@
 ---
 title: "Eşlenik aileler"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "2c1a7845"
+source_hash: "25445c78"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $\lambda \sim \operatorname{Gamma}(a, b)$ olsun; burada $a$ şekil, $b$ hız par
 ::: proof
 1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$; bu, bir sabit çarpan farkıyla şekli $a + s$ ve hızı $b + n$ olan gama yoğunluğudur.
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
+:::
+
+::: lean prop:conj-gamma-poisson
 :::
 
 Poisson verilerinde şekil olayları, hız ise gözlem süresinin birimlerini sayar. Sonsal ortalama $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ olur; burada $w_n = \frac{n}{b+n}$. Bu da önsel ortalamanın ve en çok olabilirlik kestiriminin ağırlıklı ortalamasıdır.
@@ -60,6 +63,9 @@ $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{
 Üs, $\mu$'de baş katsayısı $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ ve doğrusal katsayısı $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$ olan bir ikinci dereceden ifadenin $-\frac12$ katıdır. Tam kareye tamamlamak $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ artı bir sabit verir. Bu, $\operatorname{N}(\mu_n, \tau_n^2)$ yoğunluğunun üssüdür.
 :::
 
+::: lean thm:conj-normal-normal
+:::
+
 Bir varyansın çarpmaya göre tersine kesinlik denir. Teorem kesinliklerin toplandığını söyler: sonsal kesinlik, önsel kesinlik ile $\bar x$'in $\frac{n}{\sigma^2}$ kesinliğinin toplamıdır. Sonsal ortalama, $\mu_0$ ile $\bar x$'in kesinlikleriyle ağırlıklandırılmış ortalamasıdır.
 
 ::: example ex:conj-rice (Pirinç torbaları)
@@ -82,6 +88,9 @@ Yukarıdaki çiftlerin hepsi tek bir teoremin örnekleridir. Modeli doğal biçi
 $\nu \in \mathbb{R}^k$ ve $n_0 > 0$ için $c(\nu, n_0) = \int \exp(\eta \cdot \nu - n_0 A(\eta)) \, d\eta < \infty$ olsun ve şu yoğunluğu alın:
 $$ \pi(\eta \mid \nu, n_0) = \frac{\exp(\eta \cdot \nu - n_0 A(\eta))}{c(\nu, n_0)} . $$
 Modelden bağımsız $x_1, \dots, x_n$ verildiğinde sonsal dağılım $\pi(\eta \mid \nu + \sum_i T(x_i), \, n_0 + n)$ olur. Dolayısıyla bu aile eşleniktir.
+:::
+
+::: lean thm:conj-expfam-conjugate
 :::
 
 İspat @exr:conj-expfam alıştırmasıdır. Önsel, yeterli istatistiğin toplamı $\nu$ olan $n_0$ önceki gözlem gibi davranır. Veriler sonsal dağılıma yalnızca @prop:pest-expfam-sufficient önermesindeki yeterli istatistik olan $\sum_i T(x_i)$ üzerinden girer. $p$ parametreli bir Bernoulli modeli için teoremdeki önsel bir beta dağılımı olur (@exr:conj-expfam).

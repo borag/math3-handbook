@@ -1,7 +1,7 @@
 ---
 title: "Bir Abel kategorisinde kompleksler"
 source: content/A10-homological-algebra/01-chain-complexes/02-chcx-complexes.md
-source_hash: "7571fdb3"
+source_hash: "32920b73"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $f$, $\mathsf{Ch}(\mathcal{A})$'da mono ise çekirdeği $0$'dır; dolayısıyla 
 
 Bazı sayılar için kohomolojinin kendisi gerekmez. $\lambda$, $\mathcal{A}$'nın her nesnesine bir değişmeli grubun bir elemanını eşlesin; öyle ki her $0 \to M' \to M \to M'' \to 0$ kısa tam dizisi için $\lambda(M) = \lambda(M') + \lambda(M'')$ olsun. Sonlu boyutlu vektör uzayları üzerinde boyut ve sonlu üreteçli değişmeli gruplar üzerinde rank bunun örnekleridir.
 
-::: proposition prop:chcx-euler (Euler karakteristiği)
+::: proposition prop:chcx-euler (Euler karakteristiği) {lean="none: the statement uses the Euler characteristic of a complex, which Mathlib does not have"}
 $C$ sınırlı bir kompleks olsun. O zaman $\sum_i (-1)^i \lambda(C^i) = \sum_i (-1)^i \lambda(H^i(C))$ olur.
 :::
 

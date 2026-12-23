@@ -1,7 +1,7 @@
 ---
 title: "Frekans yanıtı"
 source: content/C6-signal-processing/01-lti-systems/05-ltis-frequency.md
-source_hash: "0e34b310"
+source_hash: "ed2453f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bu kısım, bir filtrenin bir tonu çarptığı sayıyı hesaplar.
 $x \in \ell^1$ için [sinyalin dönüşümü]{.idx} şu fonksiyondur:
 $$ \hat x(\omega) = \sum_{n \in \mathbb{Z}} x[n]\, e^{-in\omega}, \qquad \omega \in \mathbb{R} . $$ {#eq:ltis-transform}
 $x \in \ell^2$ için aynı formülü kullanırız; burada toplam, $\lvert n \rvert \le N$ üzerinden toplamların bir periyot üzerindeki $L^2$ limitidir. O zaman $\hat x$ yalnızca sıfır ölçülü bir kümenin dışında belirlidir. Darbe yanıtı $h \in \ell^1$ ya da $h \in \ell^2$ olan bir filtrenin **frekans yanıtı** (frequency response) $\hat h$ fonksiyonudur.
+:::
+
+::: lean def:ltis-frequency-response
 :::
 
 $x \in \ell^1$ için seri M-testi (@thm:weierstrass-m-test) gereğince düzgün yakınsar, dolayısıyla $\hat x$ süreklidir ve $\lvert \hat x(\omega) \rvert \le \lVert x \rVert_1$ olur. Fonksiyonun periyodu $2\pi$'dir, dolayısıyla $[-\pi, \pi]$ aralığı her şeyi içerir ve en hızlı tonda $\omega = \pi$'dir.
@@ -36,6 +39,9 @@ $\omega \in \mathbb{R}$ için $e_\omega[n] = e^{i\omega n}$ olsun ve $h \in \ell
 (b) $x \ne 0$ sınırlıysa ve $\lambda \in \mathbb{C}$ ile $Sx = \lambda x$ ise, bir $\omega \in \mathbb{R}$ ve bir $c \ne 0$ için $\lambda = e^{-i\omega}$ ve $x = c\, e_\omega$ olur.
 
 (c) $h$ gerçekse $\hat h(-\omega) = \overline{\hat h(\omega)}$ olur. $\hat h(\omega) = \lvert \hat h(\omega) \rvert\, e^{i\theta}$ yazın. $\cos \omega n$ girdisi $\lvert \hat h(\omega) \rvert \cos(\omega n + \theta)$ çıktısını verir.
+:::
+
+::: lean prop:ltis-eigenvectors
 :::
 
 \(a) maddesi tek satırdır: $\sum_k h[k]\, e^{i\omega(n-k)} = e^{i\omega n} \sum_k h[k]\, e^{-ik\omega}$. @exr:ltis-eigenvectors öteki iki maddeyi ister. Demek ki bütün kararlı filtrelerin özvektörleri olarak tonlar ortaktır ve özdeğerler frekans yanıtını oluşturur. Sonlu durum @prop:fagr-circulant önermesidir. $\ell^2$ üzerinde kaydırmanın özvektörü yoktur, çünkü $e_\omega$'nın enerjisi sonsuzdur.

@@ -1,7 +1,7 @@
 ---
 title: Normal doğrusal model
 source: content/P2-statistics/12-normal-linear-model/01-nlm-model.md
-source_hash: "023599d1"
+source_hash: "61dd8cf0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Log-olabilirliğin maksimumu $-\frac{n}{2}\big(\ln(2\pi\hat{\sigma}^2) + 1\big)$
 
 ::: proof
 $s > 0$ için log-olabilirlik $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ biçimindedir. Sabit her $s$ için @eq:nlm-split, $\ell$'nin en büyük değerini $\mathbf{b} = \hat{\boldsymbol{\beta}}$ noktasında aldığını gösterir ve bu nokta $s$'ye bağlı değildir. Bu yüzden @def:mle-profile içindeki gibi profili maksimize ederiz: $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$. Türevi $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$, $s < \frac{\operatorname{RSS}}{n}$ için pozitif, sonrasında negatiftir. Böylece maksimum $s = \frac{\operatorname{RSS}}{n}$ noktasındadır ve oradaki değer $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$ olur.
+:::
+
+::: lean prop:nlm-mle
 :::
 
 $\boldsymbol{\beta}$'nın kestiricisi Bölüm 10'dakiyle aynıdır: normal hatalarda en küçük kareler, en çok olabilirliktir. $\sigma^2$'nin kestiricisi $s^2 = \frac{\operatorname{RSS}}{n - p}$ değil, $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$'dir. @prop:ols-rss-expectation gereğince $E\operatorname{RSS} = (n - p)\sigma^2$ olduğundan şu bulunur:

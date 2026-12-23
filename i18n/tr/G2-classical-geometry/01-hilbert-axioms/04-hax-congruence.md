@@ -1,7 +1,7 @@
 ---
 title: Eşlik
 source: content/G2-classical-geometry/01-hilbert-axioms/04-hax-congruence.md
-source_hash: "a1fa9af4"
+source_hash: "1305f6a3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Eşlik aksiyomları şu altı önermedir.
 - C6 ([KAK]{.idx}): $AB \cong DE$, $AC \cong DF$ ve $\angle BAC \cong \angle EDF$ ise $BC \cong EF$, $\angle ABC \cong \angle DEF$ ve $\angle ACB \cong \angle DFE$ olur.
 :::
 
+::: lean def:hax-congruence
+:::
+
 C1 ve C4, bir ışın üzerine bir doğru parçasını, bir ışının yanına da bir açıyı taşıyabileceğimizi ve sonucun tek olduğunu söyler. C3 doğru parçalarını toplar. $ABC$ ve $DEF$ üçgenlerinin üç kenar çifti ve üç açı çifti bu sırayla eşse, iki üçgen eştir ve $ABC \cong DEF$ yazılır. Böylece C6, @fig:hax-sas içindeki resimdeki gibi, iki kenarın ve aralarındaki açının bir üçgeni eşlik açısından belirlediğini söyler.
 
 ::: figure fig:hax-sas {fig=g2-hax-sas width=1}
@@ -31,6 +34,9 @@ KAK aksiyomu. İşaretler $AB \cong DE$, $AC \cong DF$ ve $\angle BAC \cong \ang
 Bir arasında olma bağıntısı ve iki eşlik bağıntısıyla donatılmış, I1'den I3'e, B1'den B4'e ve C1'den C6'ya kadar olan aksiyomları sağlayan bir geliş geometrisine **Hilbert düzlemi** (Hilbert plane) denir.
 :::
 
+::: lean def:hax-hilbert-plane
+:::
+
 Bir Hilbert düzleminde okul geometrisinin birçok bilgisinin ispata ihtiyacı vardır ve bu ispatların bazıları uzundur. Aşağıdaki bilgileri kullanırız; ispatları için [@hartshorne2000, Bölüm 2] kaynağına bakın. Açılar, doğru parçalarında olduğu gibi toplanabilir ve karşılaştırılabilir. $\angle BAC$'nin iç bölgesindeki bir $D$ noktası için $\angle \alpha \cong \angle BAD$ ise $\angle \alpha$ açısı $\angle BAC$'den küçüktür. İki açıdan ya tek biri öbüründen küçüktür ya da açılar eştir. $B$, $A$ ile $C$ arasındayken $\angle ABD$ ve $\angle DBC$ gibi bir doğru oluşturan iki açı bütünler açılardır. Eş açıların bütünleri eştir ve ters açılar eştir. Dik açı, kendi bütünlerine eş olan açıdır. Her doğru parçasının bir orta noktası vardır ve her noktadan verilen bir doğruya dik bir doğru vardır [@hartshorne2000, Kısım 10].
 
 ## Eşlik kuralları
@@ -41,6 +47,9 @@ $AB \cong AC$ olan bir $ABC$ üçgeninde $B$ ve $C$ köşelerindeki açılar eş
 
 ::: proof
 KAK'ı $ABC$ üçgenine ve aynı üçgenin $ACB$ olarak okunmuş hâline uygulayın. $AB \cong AC$ ve $AC \cong AB$ olur ve $\angle BAC$, $\angle CAB$ ile aynı açıdır. Böylece KAK, $\angle ABC \cong \angle ACB$ sonucunu verir.
+:::
+
+::: lean thm:hax-isosceles
 :::
 
 Öklid'in bu teorem için verdiği ispat, yani I.5 önermesi, ek doğrular ve daha çok üçgen gerektirir. Yukarıdaki ispat üçgeni kendisiyle karşılaştırır.

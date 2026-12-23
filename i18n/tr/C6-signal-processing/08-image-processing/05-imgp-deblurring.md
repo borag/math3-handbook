@@ -1,7 +1,7 @@
 ---
 title: "Bir bulanıklığı geri almak"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "070c0f28"
+source_hash: "ef9d2c1e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \hat f[k, l] = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} f[i, j] \, \omega_M^{ki} \, 
 Gürültülü ve bulanık bir görüntü şudur:
 $$ g = h * f + w , \qquad (h * f)[i, j] = \sum_{k=0}^{M-1} \sum_{l=0}^{N-1} h[k, l] \, f[i - k, \, j - l] , $$ {#eq:imgp-blur}
 burada $f$ keskin görüntü, $h$ bilinen gerçek bir maske, yani *bulanıklık*, $w$ ise gürültüdür. İndisler daireseldir.
+:::
+
+::: lean def:imgp-blur
 :::
 
 İki indiste de kullanılan evrişim teoremi (@thm:tgi-convolution) bunu $\hat g = \hat h \hat f + \hat w$ biçimine, her frekans için bir denkleme, çevirir. $g$ ve $h$'den $f$'yi bulma işine **ters evrişim** (deconvolution) denir. İlk fikir $\hat h$'ye bölmektir. Sonuç $\hat f + \hat w / \hat h$'dir. Standart sapması $\sigma$ olan beyaz gürültü için karesel hatasının ortalaması, piksel başına, şudur:

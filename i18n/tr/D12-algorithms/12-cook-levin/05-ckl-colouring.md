@@ -1,7 +1,7 @@
 ---
 title: Üç renkle boyama
 source: content/D12-algorithms/12-cook-levin/05-ckl-colouring.md
-source_hash: "4a0f2cf5"
+source_hash: "bba2bff6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $T$, $F$ ve $B$'nin üç rengiyle bir boyama alın.
 ::: proof
 1. $p$ ve $q$ köşeleri $a$ ve $b$'ye bağlıdır, bu yüzden hiçbiri $F$'nin rengini almaz. İkisi birbirinden farklıdır, dolayısıyla $T$ ve $B$'nin renklerini alırlar ve $r$ üçüncü rengi, yani $F$'nin rengini alır.
 2. $a$ $T$'nin rengindeyse $p$'ye $F$'nin rengini, $q$'ya $B$'nin rengini ve $r$'ye $T$'nin rengini verin. $b$, $B$ renginde olmadığı için $bq$ ayrıtı sorun çıkarmaz. $b$ $T$'nin rengindeyse $p$ ile $q$'nun rollerini değiştirin.
+:::
+
+::: lean lem:ckl-or-gadget
 :::
 
 ## İndirgeme

@@ -1,7 +1,7 @@
 ---
 title: Evrensel program
 source: content/F5-computability/06-halting-problem/02-halt-universal.md
-source_hash: "46e81804"
+source_hash: "17eede60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ \Phi_k(e, x_1, \dots, x_k) \simeq \varphi^{(k)}_e(x_1, \dots, x_k). $$
 $\Phi_k$'yi hesaplayan bir programa *evrensel program* denir. $\Phi_1$ yerine $\Phi$ yazarız.
 :::
 
+::: lean def:halt-universal
+:::
+
 ::: theorem thm:halt-universal (Evrensel fonksiyon hesaplanabilirdir)
 Her $k \ge 1$ için evrensel fonksiyon $\Phi_k$ hesaplanabilirdir. Yani $e$ ve $x \in \mathbb{N}^k$ verildiğinde, ancak ve ancak $P_e$ programı $x$ girdisinde durursa duran ve o zaman aynı çıktıyı veren bir $U_k$ programı vardır.
 :::
 
 ::: proof
 @thm:murec-normal-form gereğince $\Phi_k(e, x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$ olur; burada $T_k$ ve $U$ ilkel özyinelemelidir. Bu çıktı fonksiyonu $U$, $U_k$ programı değildir. Sağ taraf, $(e, x)$ üzerinde ilkel özyinelemeli fonksiyonlardan bileşke ve tek bir minimizasyonla kurulur. Bu yüzden $k + 1$ argümanlı bir kısmi özyinelemeli fonksiyondur (@def:murec-partial-recursive). @thm:murec-recursive-computable gereğince hesaplanabilirdir.
+:::
+
+::: lean thm:halt-universal
 :::
 
 Evrensel bir program, bir bilgisayarın yaptığı gibi, komutları birbiri ardına da yürütebilir.

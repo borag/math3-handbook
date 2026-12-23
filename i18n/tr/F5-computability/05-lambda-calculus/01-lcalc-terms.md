@@ -1,7 +1,7 @@
 ---
 title: "Terimler"
 source: content/F5-computability/05-lambda-calculus/01-lcalc-terms.md
-source_hash: "e1aea734"
+source_hash: "4dc0d91b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Sonsuz bir değişken kümesi seçin: $x, y, z, x', \dots$. **λ-terimleri** (λ
 3. $x$ bir değişken ve $M$ bir λ-terimi ise $(\lambda x.\, M)$ soyutlaması bir λ-terimidir.
 
 Başka λ-terimi yoktur. Bu bölümde “terim”, λ-terimi demektir.
+:::
+
+::: lean def:lcalc-term
 :::
 
 $M N$ uygulaması, $M$'nin $N$'ye uygulanmasıdır. $\lambda x.\, M$ ise $x$'i $M$'ye gönderen fonksiyondur. Uygulama soldan gruplanır, yani $M N P$ terimi $((M N) P)$ demektir. Bir $\lambda$'nın gövdesi olabildiğince sağa uzanır. $\lambda x y.\, M$ terimi $\lambda x.\, \lambda y.\, M$ demektir.

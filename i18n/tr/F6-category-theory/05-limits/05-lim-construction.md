@@ -1,7 +1,7 @@
 ---
 title: Çarpımlardan ve eşitleyicilerden limitler
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "5951b882"
+source_hash: "8ee6f1f8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -129,6 +129,9 @@ Cisimler kategorisinde $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün çarpımı yoktur, 
 
 ::: proof
 $\mathbb{F}_2$ ile $\mathbb{F}_3$'ün bir $P$ çarpımının $P \to \mathbb{F}_2$ ve $P \to \mathbb{F}_3$ morfizmaları vardır. Dolayısıyla $P$'nin karakteristiği hem $2$ hem $3$ olur ve bu imkânsızdır. Bir koçarpım için $\mathbb{F}_2$ ve $\mathbb{F}_3$'ten ona giden morfizmalar gerekir ve aynı nedenle var olamaz. Bir başlangıç nesnesinden $\mathbb{F}_2$'ye ve $\mathbb{F}_3$'e birer morfizma, bir son nesneye ise her birinden birer morfizma gider; bunlar da yine aynı nedenle var olamaz.
+:::
+
+::: lean prop:lim-fields
 :::
 
 Tek bir $p$ karakteristiğindeki cisimler kategorisinin bir başlangıç nesnesi vardır: asal cisim $\mathbb{F}_p$ ($p = 0$ için $\mathbb{Q}$). Yine de çarpımları azdır: @exr:lim-fields-square alıştırması, $\mathbb{F}_4$ ile $\mathbb{F}_4$'ün çarpımı olmadığını gösterir. Sorun şudur: bir cismin öz bölüm halkası yoktur ve iki cismin çarpımı bir cisim değildir. Cisimleri tam alt kategori olarak içeren $\mathsf{CRing}$ kategorisinin bütün limitleri vardır ve oradaki $\mathbb{F}_2 \times \mathbb{F}_3$ çarpımı, bir cisim olmayan $\mathbb{Z}/6$ halkasıdır.

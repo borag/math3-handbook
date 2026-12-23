@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/04-partial-recursive/exercises.md
-source_hash: "78daff39"
+source_hash: "282a1548"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -106,4 +106,7 @@ Gandy'nin mekanizmaların ilkeleri üzerine makalesini okuyun [@gandy1980].
 
 ::: exercise exr:murec-lean {level=2 lean=true}
 Mathlib ile Lean'de `Primrec.nat_mul`, `Primrec.succ`, `Primrec.id`, `Primrec.comp`, `Primrec₂.comp` ve `Primrec.to_comp` kullanarak `Computable (fun n : ℕ => n * n + 1)` önermesini ispatlayın. Sonra `Nat.rfind_spec`, `Nat.rfind_min` ve `Nat.Partrec.Code.exists_code` ifadelerini okuyun ve bunların bu bölümün hangi sonuçlarına karşılık geldiğini söyleyin.
+:::
+
+::: lean exr:murec-lean
 :::

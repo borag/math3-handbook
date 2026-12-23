@@ -1,7 +1,7 @@
 ---
 title: "Bir sayı cismi için dışbükey cisimler"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/06-geon-bodies.md
-source_hash: "8450d436"
+source_hash: "8a5beb42"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ O zaman $i = 1, \dots, r_1 + r_2$ için $\lvert\sigma_i(\alpha)\rvert \leq c_i$ 
 $\lvert x_i \rvert \leq c_i$ ve $\lvert z_k \rvert \leq c_{r_1+k}$ olan noktaların kümesi, aralıkların ve disklerin bir çarpımıdır. Kompakt, dışbükey ve simetriktir ve hacmi şudur:
 $$ \prod_{i=1}^{r_1} 2c_i \cdot \prod_{i=r_1+1}^{r_1+r_2} \pi c_i^2 \;\geq\; 2^{r_1}\pi^{r_2}\Bigl( \frac2\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a} = 2^{r_1+r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a} . $$
 @thm:geon-covolume gereğince son sayı $2^{r_1+2r_2}\operatorname{covol}(j_K(\mathfrak{a})) = 2^n\operatorname{covol}(j_K(\mathfrak{a}))$'dır. Demek ki @cor:geon-compact elemanı verir.
+:::
+
+::: lean prop:geon-box
 :::
 
 Elemanın normunun mutlak değeri en çok $\prod c_i \prod c_i^2$'dir, dolayısıyla en küçük çarpımla $\lvert\operatorname{N}(\alpha)\rvert \leq (2/\pi)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a}$ elde ederiz. Bu, zaten istediğimiz tipte bir sınırdır. Ama kutunun, bir yönde uzun ve ötekilerde ince olma özgürlüğü vardır. @sec:geon-hermite bu özgürlüğü kullanır.
@@ -52,6 +55,9 @@ $$ v(B_{r_1,r_2+1}(t)) = \int_0^{t/2} v(B_{r_1,r_2}(t - 2\rho)) \cdot 2\pi\rho \
 Tümevarım gereğince integrallerin altındaki hacimler, bilinen çarpanlarla $t - \lvert x \rvert$ ve $t - 2\rho$'nun kuvvetleridir. Birinci adım çarpanı $2$ ile çarpar ve $t^n/n!$'in yerine $t^{n+1}/(n+1)!$ koyar. İkincisi çarpanı $\frac\pi2$ ile çarpar ve $t^n/n!$'in yerine $t^{n+2}/(n+2)!$ koyar. Tümevarımın başlangıcı ve iki integral @exr:geon-volume alıştırmasındadır.
 2. $y_1, \dots, y_n$, $\lvert x_1 \rvert, \dots, \lvert x_{r_1} \rvert$ sayıları ve iki kez alınmış her $\lvert z_k \rvert$ olsun. Toplamları en çok $t$'dir ve $y_1 \cdots y_n \leq (t/n)^n$ olmasını istiyoruz. $u = ny_i/t - 1$ ile $1 + u \leq e^u$'dan $ny_i/t \leq e^{ny_i/t - 1}$ elde ederiz. Bütün $i$'ler üzerinden çarpım şudur:
 $$ \Bigl( \frac nt \Bigr)^n y_1 \cdots y_n \leq e^{(n/t)\sum y_i - n} \leq e^0 = 1 . $$
+:::
+
+::: lean lem:geon-volume
 :::
 
 2\. madde, geometrik ve aritmetik ortalama arasındaki eşitsizliktir. Eşitlik yalnızca bütün $y_i$'ler $t/n$ olduğunda vardır.

@@ -1,7 +1,7 @@
 ---
 title: "Hacim kullanmayan bir ispat"
 source: content/T2-algebraic-number-theory/06-class-group/07-fcls-second-proof.md
-source_hash: "1ec500c8"
+source_hash: "87e7edc9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Kalanlı bölmesi olan bir halkada $a$ ve $b \neq 0$ için, $a - wb$'nin $b$'den
 ::: lemma lem:fcls-hurwitz (Hurwitz bölme lemması)
 $K$ bir sayı cismi olsun. Öyle bir pozitif $T$ tam sayısı vardır ki $b \neq 0$ olan bütün $a, b \in \mathcal{O}_K$ için, $1 \leq t \leq T$ olan bir $t$ tam sayısı ve şu eşitsizliği sağlayan bir $w \in \mathcal{O}_K$ vardır:
 $$ \lvert\operatorname{N}(ta - wb)\rvert < \lvert\operatorname{N}(b)\rvert . $$
+:::
+
+::: lean lem:fcls-hurwitz
 :::
 
 Buna **Hurwitz bölme lemması** (Hurwitz's division lemma) denir. $T = 1$ için bu, norma göre kalanlı bir bölmedir. Fikir şöyledir. $\gamma = a/b$ olsun ve $0, \gamma, 2\gamma, \dots$ katlarını bir $\omega_1, \dots, \omega_n$ tam tabanının koordinatlarıyla yazın. Bunların kesirli kısımları birim küpün noktalarıdır. Küpü $m^n$ eşit küçük küpe böleriz. $m^n + 1$ kattan ikisi aynı küçük küptedir ve bu ikisinin farkı, $1 \leq t \leq m^n$ olan ve bir $w$ tam sayısına yakın olan bir $t\gamma$ katıdır. @exr:fcls-hurwitz alıştırması bunu ayrıntılarıyla yapar ve şu değeri verir:
@@ -43,6 +46,9 @@ $$ T!\,\mathfrak{a} \subseteq (b) . $$
 Şimdi $\mathfrak{c} = T!\,b^{-1}\mathfrak{a}$ koyun. Kapsama gereğince $\mathfrak{c} \subseteq \mathcal{O}_K$'dir ve $\mathfrak{c}$, $\mathcal{O}_K$'nin bir idealidir. $\mathfrak{c}$, $\mathfrak{a}$ ile $K^\times$'in bir elemanının çarpımıdır, dolayısıyla $\mathfrak{a}$'nın sınıfındadır. $b \in \mathfrak{a}$ olduğundan $T! \in \mathfrak{c}$ olur. Demek ki $(T!) \subseteq \mathfrak{c}$'dir ve $\mathfrak{c}$, $(T!)$'i böler (@prop:idfn-divides).
 
 İdeallerin tek türlü çarpanlanması gereğince $(T!)$'in yalnızca sonlu sayıda böleni vardır. Demek ki yalnızca sonlu sayıda sınıf vardır.
+:::
+
+::: lean prop:fcls-divisors
 :::
 
 İspat ne hacim ne de diskriminant kullanır. Yalnızca $\mathcal{O}_K$'nin sonlu bir tabanını, tam sayı değerleriyle normu ve ideallerin tek türlü çarpanlanmasını gerektirir. Aynı argüman, sonlu cisimler üzerindeki pürüzsüz afin eğrilerin koordinat halkaları için de işler.

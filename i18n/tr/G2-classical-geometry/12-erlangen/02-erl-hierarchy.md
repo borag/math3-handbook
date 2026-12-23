@@ -1,7 +1,7 @@
 ---
 title: Düzlem geometrilerinin hiyerarşisi
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "d38c52ee"
+source_hash: "a0ddb2f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Bir $G$ grubu bir $\mathcal{F}$ şekiller kümesi üzerinde etki etsin ve $P$ bu
 
 ::: proof
 $F$, $\mathcal{F}$ içinde olsun. Yörüngesi, $P$'nin geçerli olduğu bir $F_0$ şekli içerir, yani bir $g$ için $F = g \cdot F_0$ olur. $P$ değişmez olduğundan $P(F) = P(g \cdot F_0) = P(F_0)$ olur ve bu doğrudur.
+:::
+
+::: lean prop:erl-transfer
 :::
 
 Grup ne kadar büyükse yörüngeler o kadar azdır ve ispatlanacak özel durumlar da o kadar azdır. Bu yüzden özelliği koruyan en büyük grubu seçeriz.

@@ -1,7 +1,7 @@
 ---
 title: Problem
 source: content/F5-computability/13-hilberts-tenth-problem/01-mrdp-problem.md
-source_hash: "e1a2a560"
+source_hash: "7b5795e1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bu bölümde her polinomun katsayıları tam sayıdır ve aksini söylemedikçe 
 Bir $S \subseteq \mathbb{N}^n$ kümesi için tam sayı katsayılı ve şu koşulu sağlayan bir $p(a_1, \dots, a_n, x_1, \dots, x_k)$ polinomu varsa, $S$ kümesine **Diofant kümesi** (Diophantine set) denir: her $a \in \mathbb{N}^n$ için
 $$ a \in S \iff p(a, x) = 0 \text{ şu değerlerden biri için: } x \in \mathbb{N}^k . $$
 $n \ge 2$ için Diofant bağıntısı da deriz. $a_i$ sayıları parametreler, $x_j$ sayıları bilinmeyenlerdir.
+:::
+
+::: lean def:mrdp-diophantine
 :::
 
 Bilinmeyenlerin $\mathbb{N}$ içinde olduğu dört örnek:
@@ -43,6 +46,9 @@ Bileşik sayılar, $(x_1 + 2)(x_2 + 2)$ ifadesinin değerleri olarak. Solda: $x_
 
 ::: proof
 $R$ kümesi $p(a, x) = 0$ ile, $S$ kümesi $q(a, z) = 0$ ile tanımlansın ve bilinmeyenler ayrık olsun. O zaman $p^2 + q^2 = 0$ denklemi $R \cap S$ kümesini tanımlar, çünkü kareler toplamı ancak her kare $0$ olduğunda $0$ olur. $pq = 0$ denklemi ise $R \cup S$ kümesini tanımlar. Madde 2 için $y$'yi bir bilinmeyen yapın. Madde 3 için $p$'nin $i$-inci parametresinin yerine $q_i(a)$ koyun.
+:::
+
+::: lean prop:mrdp-closure
 :::
 
 Böylece denklemlerden ve $a < b$, $a \mid b$ gibi koşullardan oluşan, “ve” ile “veya” ile bağlanmış ve önüne “bazı değerler için” konmuş bir liste, bir Diofant bağıntısı tanımlar.

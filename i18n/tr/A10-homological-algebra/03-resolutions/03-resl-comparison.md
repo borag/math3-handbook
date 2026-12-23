@@ -1,7 +1,7 @@
 ---
 title: "Karşılaştırma teoremi"
 source: content/A10-homological-algebra/03-resolutions/03-resl-comparison.md
-source_hash: "b88a2d50"
+source_hash: "3099a245"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $P$ ve $P'$, $M$'nin projektif çözülümleri olsun. $\varepsilon'\varphi = \va
 
 ## Her çözülümde ortak olan
 
-::: proposition prop:resl-invariant (Seçimden bağımsızlık)
+::: proposition prop:resl-invariant (Seçimden bağımsızlık) {lean="none: the proof is long and is left to a later pass"}
 $F\colon \mathcal{A} \to \mathcal{B}$, Abel kategorileri arasında bir toplamsal funktör ve $P$ ile $P'$, $M$'nin projektif çözülümleri olsun. O zaman her $i$ için $H^i(F(P)) \cong H^i(F(P'))$ olur. $H^{-n}(F(P)) \neq 0$ ise $M$'nin her projektif çözülümünün $-n$ derecesinde sıfırdan farklı bir terimi vardır. İnjektif çözülümler ve $n$ derecesi için de aynısı geçerlidir.
 :::
 

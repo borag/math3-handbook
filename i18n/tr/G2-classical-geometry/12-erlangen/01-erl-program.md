@@ -1,7 +1,7 @@
 ---
 title: Grup olarak geometri
 source: content/G2-classical-geometry/12-erlangen/01-erl-program.md
-source_hash: "af6693eb"
+source_hash: "1dbbec01"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bu cildin her bölümü bir nokta kümesini ve bu küme üzerindeki bir dönüş
 Bir $X$ kümesi ile $X$ üzerinde geçişli (@def:act-fixed-points) etki eden (@def:act-action) bir $G$ grubundan oluşan $(X, G)$ ikilisine **Klein geometrisi** (Klein geometry) denir. $X$'in elemanları onun noktalarıdır, bir şekil de $X$'in bir alt kümesidir. $G$ içindeki bir $g$ için $F' = g \cdot F$ ise $F$ ve $F'$ şekilleri eştir.
 :::
 
+::: lean def:erl-klein-geometry
+:::
+
 $G$ bir grup olduğu için eşlik bir denklik bağıntısıdır: birim eleman $F = 1 \cdot F$ verir, ters eleman $F' = g \cdot F$ eşitliğini tersine çevirir, çarpımlar da iki eşliği zincirler. Denklik sınıfları, $G$'nin şekiller kümesi üzerindeki yörüngeleridir. $G$'nin her noktayı her noktaya götürmesini isteriz, böylece hiçbir nokta özel olmaz.
 
 ::: definition def:erl-invariant (Değişmez)
 $(X, G)$ bir Klein geometrisi olsun ve $\mathcal{F}$, her $F \in \mathcal{F}$ ve $g \in G$ için $g \cdot F$'nin $\mathcal{F}$ içinde olduğu bir şekil kümesi ya da nokta listeleri kümesi olsun. Her $g$ ve $F$ için $f(g \cdot F) = f(F)$ olan, $\mathcal{F}$'den bir kümeye giden bir $f$ dönüşümüne $\mathcal{F}$ üzerinde bir **değişmez** (invariant) denir. $f(F) = f(F')$ olması $F$ ile $F'$'nin eş olmasını gerektiriyorsa $f$'ye bir **tam değişmez** (complete invariant) denir. Şekillerin bir özelliğinin tanımladığı, $\{\text{doğru}, \text{yanlış}\}$ kümesine giden dönüşüm bir değişmezse, bu özellik değişmezdir.
+:::
+
+::: lean def:erl-invariant
 :::
 
 Tam bir değişmez şekilleri sınıflandırır: her yörüngede sabittir ve farklı yörüngelerde farklı değerler alır.

@@ -1,7 +1,7 @@
 ---
 title: "Gerçek kuadratik cisimler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/06-qfld-real.md
-source_hash: "0f79d3a6"
+source_hash: "e249213c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $d > 0$ bir temel diskriminant olsun. $\mathcal{O}_K$'de en küçük bir $\varep
 $\eta > 0$ bir birim olsun ve $\varepsilon^k \leq \eta < \varepsilon^{k + 1}$ olsun. O zaman $\eta\varepsilon^{-k}$, $[1, \varepsilon)$ aralığında bir birimdir, dolayısıyla $1$'dir. $\eta < 0$ için $-\eta$'yı alın.
 
 @eq:qfld-integers gereğince $> 1$ birimleri, $x, y \geq 1$ ve $x^2 - dy^2 = \pm 4$ olan $(x + y\sqrt d)/2$ sayılarıdır. Parite koşulu sağlanır, çünkü $x^2 \equiv dy^2 \pmod 4$'tür. $\varepsilon^k = (x_k + y_k\sqrt d)/2$ olsun. O zaman $y_{k+1} = (x_1y_k + y_1x_k)/2$'dir. $x_1 \geq 2$ için bu, $y_{k+1} > y_k$ verir, dolayısıyla $y$'si en küçük olan $\varepsilon$'dur. $x_1 = 1$ ise $dy_1^2 = 5$'tir, dolayısıyla $d = 5$ ve $\varepsilon = (1 + \sqrt 5)/2$ olur. $dy^2 + 4$ ve $dy^2 - 4$'ün ikisi de kareyse aralarındaki fark $8$'dir, dolayısıyla bunlar $9$ ve $1$'dir ve yine $d = 5$ olur.
+:::
+
+::: lean prop:qfld-units
 :::
 
 Bu, yalnızca $1$ normunu ve yalnızca $\mathbb{Z}[\sqrt d]$'yi ele alan @thm:pell-all-solutions teoreminden daha fazlasıdır. $\varepsilon$'a $K$'nin *temel birimi* deriz. $d = 5, 8, 12, 13$ için şudur:

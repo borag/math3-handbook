@@ -1,7 +1,7 @@
 ---
 title: Olabilirlik oranı testleri
 source: content/P2-statistics/06-hypothesis-tests/06-hyt-likelihood-ratio.md
-source_hash: "dc99e438"
+source_hash: "c8fe691a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \Lambda_n = \Bigl(\frac{\sum_i (x_i - \bar x)^2}{\sum_i (x_i - \mu_0)^2}\Bigr
 Şimdi $\sum_i (x_i - \mu_0)^2 = \sum_i (x_i - \bar x)^2 + n(\bar x - \mu_0)^2$ ve $\sum_i (x_i - \bar x)^2 = (n - 1) s^2$ olur. Dolayısıyla şu elde edilir:
 $$ \Lambda_n^{-2/n} = 1 + \frac{n (\bar x - \mu_0)^2}{(n - 1) s^2} = 1 + \frac{T^2}{n - 1} . $$
 $\Lambda_n$, $|T|$ arttıkça azaldığı için küçük $\Lambda_n$ için reddetmek, büyük $|T|$ için reddetmektir.
+:::
+
+::: lean prop:hyt-t-test-lrt
 :::
 
 Demek ki Student'in kendi istatistiğinin dağılımından bulduğu t testi, genel bir kuraldan da çıkar. @sec:hyt-t-tests kısmındaki iki örneklem t testi ve F testi de aynı biçimde olabilirlik oranı testleridir (@exr:hyt-t-lrt).

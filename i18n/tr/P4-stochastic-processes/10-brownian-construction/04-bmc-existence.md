@@ -1,7 +1,7 @@
 ---
 title: "Kolmogorov'dan Brown hareketi"
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "a57a82fa"
+source_hash: "77c4aa1f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-levy
 :::
 
 Bu kısmın inşası böyle bir tarif vermez. Buna karşılık yalnızca dağılımları ve bir moment sınırını gerektirir, dolayısıyla Kısım 10.8'in her süreci için işler. İki sürecin sürekli fonksiyonlar uzayı üzerindeki dağılımı aynıdır, çünkü orada bir dağılımı sonlu boyutlu dağılımları belirler. Bu dağılım Wiener ölçüsüdür (@def:brown-wiener-measure).

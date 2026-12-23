@@ -1,7 +1,7 @@
 ---
 title: "Bir kaydın dönüşümü"
 source: content/C6-signal-processing/06-time-frequency/03-tfrq-discrete.md
-source_hash: "4144cc50"
+source_hash: "d61fda35"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir bilgisayarda sayılardan oluşan bir $x[n]$ kaydı vardır ve bilgisayar dü
 ::: definition def:tfrq-discrete-stft (Bir kaydın kısa zamanlı dönüşümü)
 $w[0], \dots, w[N-1]$ bir pencere ve $1 \le H \le N$ olsun. $x$'in $H$ atlamasıyla kısa zamanlı dönüşümü şu tablodur:
 $$ X_m[k] = \sum_{n = 0}^{N - 1} x[n + mH] \, w[n] \, e^{-2\pi i k n / N} , \qquad m \in \mathbb{Z}, \quad 0 \le k < N . $$ {#eq:tfrq-discrete-stft}
+:::
+
+::: lean def:tfrq-discrete-stft
 :::
 
 $0 \le n < N$ için $x[n + mH] \, w[n]$ sayıları $m$ numaralı parçadır. $X_m$ satırı onun ayrık dönüşümüdür. Her parça için bir hızlı dönüşüm, tabloyu, her atlama için $N \log_2 N$'nin bir katı kadar işlemle hesaplar.

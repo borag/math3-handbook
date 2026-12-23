@@ -1,7 +1,7 @@
 ---
 title: "Galois kohomolojisi"
 source: content/A10-homological-algebra/06-group-cohomology/08-grco-galois.md
-source_hash: "c0798468"
+source_hash: "ec7b9e51"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Demek ki $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$'dir ve $f$ esastır.
 
 $G$, $\sigma$ üreteciyle devirliyse @thm:grco-cyclic, teoremi şu önermeye çevirir: normu $1$ olan bir eleman $\sigma(c)/c$ biçimindedir. Bu, Hilbert'in biçimidir (@thm:kumm-hilbert90). İspat, ağırlıkları $\tau(c)$ sayıları olan, önceki kısımlardaki ortalama değerdir. $k$'nin karakteristiği $\lvert G \rvert$'yi bölebilir, dolayısıyla eşit ağırlıklar iş görmezdi.
 
-::: theorem thm:grco-additive (Bir cismin toplamsal grubu)
+::: theorem thm:grco-additive (Bir cismin toplamsal grubu) {lean="none: the proof is long and is left to a later pass"}
 $L/k$, grubu $G$ olan sonlu bir Galois genişlemesi olsun. O zaman bütün $n \geq 1$ için $H^n(G, L) = 0$'dır.
 :::
 
@@ -39,7 +39,7 @@ $$ b(g_1, \dots, g_{n-1}) = \sum_{h \in G} f(g_1, \dots, g_{n-1}, h) \cdot (g_1 
 $k_s$, $k$'nin bir ayrılabilir kapanışı, yani $k$'nin, bir cebirsel kapanışın içindeki sonlu Galois genişlemelerinin birleşimi olsun. $G_k = \operatorname{Gal}(k_s/k)$ olsun. Açık normal bir $U$ alt grubu için $L = k_s^U$ cismi, grubu $G_k/U$ olan sonlu bir Galois genişlemesidir. $k_s$'nin her elemanı böyle bir cisimdedir, dolayısıyla $k_s$ ve $k_s^\times$ ayrık modüllerdir. Demek ki @thm:grco-profinite gereğince
 $$ H^1(G_k, k_s^\times) = 0 , \qquad H^n(G_k, k_s) = 0 \quad (n \geq 1) . $$ {#eq:grco-separable}
 
-::: corollary cor:grco-kummer (Kummer ve Artin-Schreier)
+::: corollary cor:grco-kummer (Kummer ve Artin-Schreier) {lean="none: the proof is long and is left to a later pass"}
 1. $n$, $k$'de $0$ olmayan pozitif bir tam sayı olsun ve $\mu_n \subset k_s^\times$, $n$'inci birim köklerin grubu olsun. O zaman $H^1(G_k, \mu_n) \cong k^\times/(k^\times)^n$'dir. $\mu_n \subset k$ ise bu, $a$'yı $\sigma \mapsto \sigma(\sqrt[n]{a})/\sqrt[n]{a}$'ya gönderen bir $k^\times/(k^\times)^n \cong \operatorname{Hom}_c(G_k, \mu_n)$ izomorfizmasıdır.
 2. $k$'nin karakteristiği $p > 0$ ve $\wp(x) = x^p - x$ olsun. O zaman $k/\wp(k) \cong \operatorname{Hom}_c(G_k, \mathbb{F}_p)$'dir ve $n \geq 2$ için $H^n(G_k, \mathbb{F}_p) = 0$'dır.
 :::

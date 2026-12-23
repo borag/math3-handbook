@@ -1,7 +1,7 @@
 ---
 title: Cisimlerin tensör çarpımı
 source: content/A6-modules/05-tensor-modules/07-tnsm-fields.md
-source_hash: "248930d5"
+source_hash: "6bf1eae4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @ex:tnsm-gaussian-mod-p ve @prop:tnsm-cc aşağıdaki kalıbı paylaşır.
 
-::: theorem thm:tnsm-fields (Eklenen kökle tensör çarpımları)
+::: theorem thm:tnsm-fields (Eklenen kökle tensör çarpımları) {lean="none: the proof needs an isomorphism from the tensor product with a field made by adjoining a root to a quotient of a polynomial ring, a long construction that is not in Lean yet"}
 $k \subseteq L$ cisimler, $f \in k[x]$ derecesi $n \geq 1$ olan monik bir polinom ve $K = k[x]/(f)$ olsun. $L[x]$ içinde $f = g_1^{e_1} \cdots g_r^{e_r}$ olsun; burada $g_i$ polinomları birbirinden farklı, monik ve indirgenemezdir.
 
 1. $\bar x^j \otimes c \mapsto c\bar x^j$ ile verilen bir $K \otimes_k L \cong L[x]/(f)$ $k$-cebiri izomorfizması vardır.
@@ -60,7 +60,7 @@ $K = \mathbb{F}_p(t)(u)$, $u^p = t$ ve $p = 2, 3, 5$ için $K \otimes_k K$ için
 
 Sayı cisimleri için $\mathbb{Q}$ üzerinde tek bir çarpanlara ayırma yeterlidir. $C(f)$ ve $C(g)$, $f$ ile $g$'nin eşlik matrisleri (@def:rcf-companion) olsun. Karakteristik polinomları $f$ ve $g$'dir (@thm:rcf-cyclic-companion).
 
-::: lemma lem:tnsm-kronecker-sum ($K \otimes L$ için tek bir üreteç)
+::: lemma lem:tnsm-kronecker-sum ($K \otimes L$ için tek bir üreteç) {lean="none: the proof needs the root formula for a resultant and a choice that makes a polynomial squarefree, a long argument that is not in Lean yet"}
 $f, g \in \mathbb{Q}[x]$ monik ve indirgenemez polinomlar olsun. Dereceleri $m$ ve $n$, karmaşık kökleri $\alpha_1, \dots, \alpha_m$ ve $\beta_1, \dots, \beta_n$ olsun. $K = \mathbb{Q}[x]/(f)$, $L = \mathbb{Q}[y]/(g)$ ve $s \in \mathbb{Q}$ olsun. $h$, $C(f) \otimes I_n + s\, I_m \otimes C(g)$ matrisinin karakteristik polinomu olsun:
 $$ h(t) = \det\bigl(tI_{mn} - C(f) \otimes I_n - s\, I_m \otimes C(g)\bigr) = \prod_{i=1}^m \prod_{j=1}^n (t - \alpha_i - s\beta_j) . $$ {#eq:tnsm-kronecker-sum}
 $h$'nin katlı kökü yoksa $t \mapsto \tau = \bar x \otimes 1 + s(1 \otimes \bar y)$ ile $\mathbb{Q}[t]/(h) \cong K \otimes_{\mathbb{Q}} L$ olur. Bu, sonlu sayıda $s$ dışında her $s$ için geçerlidir.
@@ -76,7 +76,7 @@ $\mathbb{Q}$ üzerinde indirgenemez polinomların kökleri birbirinden farklıd�
 
 Böylece, $h$'nin monik indirgenemez çarpanları $h_i$ için $K \otimes_{\mathbb{Q}} L \cong \prod_i \mathbb{Q}[t]/(h_i)$ olur (@thm:rcrt-crt). $f, g \in \mathbb{Z}[x]$ ve $s \in \mathbb{Z}$ iken $h \in \mathbb{Z}[t]$ olur. @prop:pring-irreducible-over-fraction-field biçimindeki Gauss lemması (@thm:pring-gauss-lemma) gereğince $h$'nin $\mathbb{Q}[t]$ içindeki monik çarpanlarının katsayıları tam sayıdır. Böylece her $h_i$'yi yaklaşık köklerden bulabilir ve kesin olarak kontrol edebiliriz.
 
-::: algorithm alg:tnsm-fields (Sayı cisimlerinin tensör çarpımının çarpanları)
+::: algorithm alg:tnsm-fields (Sayı cisimlerinin tensör çarpımının çarpanları) {lean="none: the proof that the method is correct rests on the tensor product of fields and the generator lemma of this chapter, which are not in Lean yet"}
 Girdi: dereceleri $m$ ve $n$ olan monik indirgenemez $f, g \in \mathbb{Z}[x]$. Çıktı: $h$'nin monik indirgenemez çarpanları $h_1, \dots, h_r$; burada $\mathbb{Q}[x]/(f) \otimes_{\mathbb{Q}} \mathbb{Q}[y]/(g) \cong \prod_i \mathbb{Q}[t]/(h_i)$.
 
 1. $s = 1, 2, 3, \dots$ için

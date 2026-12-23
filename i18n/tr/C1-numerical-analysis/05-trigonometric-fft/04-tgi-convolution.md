@@ -1,7 +1,7 @@
 ---
 title: Evrişim
 source: content/C1-numerical-analysis/05-trigonometric-fft/04-tgi-convolution.md
-source_hash: "67c024c5"
+source_hash: "3a4c74da"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ $a$ vektörünün uzunluğu $L$, $b$ vektörünün uzunluğu $M$ olsun ve $N \ge
 
 ::: proof
 $0 \le j \le N - 1$ olan bir $j$ seçelim. $m \ge L$ için $a_m b_{(j - m) \bmod N}$ terimi sıfırdır. $m < L$ ve $m > j$ için $(j - m) \bmod N = N + j - m$ indisi en az $N - L + 1 \ge M$ olduğundan, doldurulmuş $b$ orada sıfırdır. Geriye kalan terimlerde $0 \le j - m$ olur, sarılma yoktur ve bunlar doğrusal evrişimin terimleridir. $j \ge L + M - 1$ için bunların her birinde $j - m \ge M$ olur, dolayısıyla hepsi sıfırdır.
+:::
+
+::: lean prop:tgi-zero-padding
 :::
 
 Go fonksiyonu, $L + M - 1$'e eşit ya da ondan büyük en küçük 2 kuvvetine kadar doldurur ve dairesel evrişimi çağırır:

@@ -1,7 +1,7 @@
 ---
 title: Paralel doğrular
 source: content/G2-classical-geometry/10-hyperboloid/06-hyb-parallels.md
-source_hash: "cebd0b9e"
+source_hash: "29d65ccb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,14 +18,23 @@ Kirişlerin uçları ışık konisinden gelir. @sec:hyb-model içindeki $\gamma(
 $\ell_3 > 0$ olan ışık benzeri bir $\ell$ vektörünün $\{ t \ell : t > 0 \}$ ışınına **ideal nokta** (ideal point) denir. $\gamma$ doğrusunun ideal noktaları, yani uçları, $p + u$ ve $p - u$ vektörlerinin ideal noktalarıdır.
 :::
 
+::: lean def:hyb-ideal-point
+:::
+
 $\kappa$ dönüşümü, $\ell$ vektörünün ideal noktasını birim çemberin $(\ell_1 / \ell_3, \ell_2 / \ell_3)$ noktasına gönderir. Kesişmeyen iki doğru yine de bir uç paylaşabilir.
 
 ::: definition def:hyb-limiting-parallel (Limit paralel)
 $\mathbf{H}^2$'nin farklı iki doğrusu kesişmiyor ve ortak bir ideal noktaları varsa bu doğrulara **limit paralel** (limiting parallel) denir.
 :::
 
+::: lean def:hyb-limiting-parallel
+:::
+
 ::: definition def:hyb-ultraparallel (Ultraparalel doğrular)
 $\mathbf{H}^2$'nin iki doğrusu kesişmiyor ve ortak bir ideal noktaları yoksa bu doğrulara **ultraparalel doğrular** (ultraparallel lines) denir.
+:::
+
+::: lean def:hyb-ultraparallel
 :::
 
 ::: proposition prop:hyb-two-reflections (İki doğru ve iki yansıma) {lean="none: the proof is long and is left to a later pass"}

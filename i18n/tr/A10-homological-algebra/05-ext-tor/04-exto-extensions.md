@@ -1,7 +1,7 @@
 ---
 title: "Genişlemeler"
 source: content/A10-homological-algebra/05-ext-tor/04-exto-extensions.md
-source_hash: "6756e8b7"
+source_hash: "b5699fa6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $\xi$ genişlemesinin *sınıfı* $c(\xi) = \delta(1_A) \in \operatorname{Ext}^1
 
 Sınıf, ancak ve ancak $1_A$, $\operatorname{Hom}(A, E)$'den geliyorsa, yani $\xi$ parçalanıyorsa $0$'dır. Demek ki $c(\xi)$, bir parçalanmanın önündeki engeldir. Sıradaki lemma onu hesaplar.
 
-::: lemma lem:exto-class (Bir çözülümle sınıf)
+::: lemma lem:exto-class (Bir çözülümle sınıf) {lean="none: the proof is long and is left to a later pass"}
 $\varepsilon\colon P \to A$ bir projektif çözülüm olsun. $\lambda\colon P_0 \to E$, $p\lambda = \varepsilon$ eşitliğini sağlasın ve $h\colon P_1 \to B$, $ih = \lambda d_1$ olan homomorfizma olsun. O zaman $hd_2 = 0$ ve $c(\xi) = -[h]$'dir.
 :::
 
@@ -30,7 +30,7 @@ $p\lambda d_1 = \varepsilon d_1 = 0$'dır, dolayısıyla $h$ vardır ve $ihd_2 =
 
 @eq:exto-ext-sign içindeki işaretler olmadan sınıf $+[h]$'dir. Bu, @eq:exto-epsilon içindeki $\varepsilon_1 = -1$ çarpanıdır.
 
-::: theorem thm:exto-extensions (Ext ve genişlemeler)
+::: theorem thm:exto-extensions (Ext ve genişlemeler) {lean="none: Mathlib has Ext with the class of a short exact sequence, but not the bijection of the first Ext group with the classes of extensions"}
 $\xi \mapsto c(\xi)$ dönüşümü, $A$'nın $B$ ile genişlemelerinin denklik sınıflarından $\operatorname{Ext}^1(A, B)$'ye birebir örten bir dönüşümdür. Parçalanan genişlemeler $0$'a gider.
 :::
 
@@ -80,13 +80,13 @@ Genişlemelerin morfizması, $\operatorname{Hom}(A, -)$'nin uzun tam dizilerinin
 
 $\operatorname{Ext}^1(A, B)$ bir gruptur, dolayısıyla genişlemeleri toplayabiliriz. Baer bunu Ext funktörü ortaya çıkmadan önce yaptı.
 
-::: definition def:exto-baer-sum (Baer toplamı)
+::: definition def:exto-baer-sum (Baer toplamı) {lean="none: Mathlib has no the Baer sum of extensions"}
 $\xi$ ve $\xi'$, orta terimleri $E$ ve $E'$ olan, $A$'nın $B$ ile genişlemeleri olsun. $\xi + \xi'$ **Baer toplamı** (Baer sum), orta terimi
 $$ E'' = \{(e, e') \in E \oplus E' : pe = p'e'\} \,/\, \{(ix, -i'x) : x \in B\} , $$ {#eq:exto-baer}
 olan genişlemedir; dönüşümleri $B \to E''$, $x \mapsto [ix, 0]$ ve $E'' \to A$, $[e, e'] \mapsto pe$'dir.
 :::
 
-::: theorem thm:exto-baer-sum (Baer toplamı)
+::: theorem thm:exto-baer-sum (Baer toplamı) {lean="none: the statement uses the Baer sum of extensions, which Mathlib does not have"}
 $\xi + \xi'$, $A$'nın $B$ ile bir genişlemesidir ve $c(\xi + \xi') = c(\xi) + c(\xi')$'dir. Demek ki genişlemelerin sınıfları, $\operatorname{Ext}^1(A, B)$'ye izomorf olan bir değişmeli grup oluşturur. Parçalanan genişleme onun sıfırıdır ve $(E, i, p)$'nin tersi $(E, -i, p)$'dir.
 :::
 

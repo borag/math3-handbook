@@ -1,7 +1,7 @@
 ---
 title: "Hıza bağlı kuvvetler"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/07-lagm-magnetic.md
-source_hash: "f27743c1"
+source_hash: "a227fb95"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \mathbf{E} = -\nabla\phi - \frac{\partial\mathbf{A}}{\partial t} , \qquad \ma
 Lagranjiyeni
 $$ L(\mathbf{x}, \mathbf{v}, t) = \tfrac12 m\lvert\mathbf{v}\rvert^2 + e\,\mathbf{A}(\mathbf{x}, t) \cdot \mathbf{v} - e\,\phi(\mathbf{x}, t) $$ {#eq:lagm-charge-l}
 olan sistemin Lagrange denklemleri $m\mathbf{x}'' = e(\mathbf{E} + \mathbf{x}' \times \mathbf{B})$'dir. Enerji fonksiyonu $E = \frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$'dir.
+:::
+
+::: lean prop:lagm-lorentz
 :::
 
 Birinci ifadeyi @exr:lagm-lorentz alıştırmasında ispatlarsınız. İkincisi için $\mathbf{v} \cdot \partial L/\partial\mathbf{v} = m\lvert\mathbf{v}\rvert^2 + e\,\mathbf{A} \cdot \mathbf{v}$'dir ve $L$'yi çıkarmak geriye $\frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$ bırakır. Manyetik kuvvet iş yapmadığından vektör potansiyeli burada yoktur. Demek ki $\mathbf{A}$ ve $\phi$, $t$'ye bağlı değilse @thm:lagm-energy gereğince enerji sabittir.
@@ -35,6 +38,9 @@ Bir alanın vektör potansiyeli biricik değildir: her pürüzsüz $\chi$ için 
 $f$, $Q \times J$ üzerinde pürüzsüz bir fonksiyon olsun ve şunu koyun:
 $$ \tilde{L}(q, v, t) = L(q, v, t) + \frac{\partial f}{\partial t}(q, t) + \sum_{i=1}^n\frac{\partial f}{\partial q^i}(q, t)\,v^i . $$ {#eq:lagm-gauge}
 O zaman $L$ ile $\tilde{L}$'nin Lagrange denklemleri aynıdır.
+:::
+
+::: lean prop:lagm-gauge
 :::
 
 Eklenen terim bir eğri boyunca $\frac{d}{dt}f(q(t), t)$'dir. İspat @exr:lagm-gauge alıştırmasıdır. $f = e\chi(\mathbf{x}, t)$ ile bu değişiklik, @eq:lagm-charge-l içindeki $(\mathbf{A}, \phi)$ potansiyellerini $(\mathbf{A} + \nabla\chi, \phi - \partial\chi/\partial t)$'ye dönüştürür ve @eq:lagm-potentials gereğince alanlar aynı kalır. @pit:lagm-partial içindeki $L = q^2v$ örneği, $L = 0$'a eklenen $f = q^3/3$ durumudur.

@@ -1,7 +1,7 @@
 ---
 title: "İlkel polinomlar ve logaritmalar"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "0296654b"
+source_hash: "41ddb070"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $\mathbb{F}_q$ üzerinde derecesi $m$ olan $\varphi(q^m - 1)/m$ ilkel polinom va
 $g$ bir üreteç olsun. @eq:ffc-minpoly gereğince minimal polinomunun kökleri, onun birbirinden farklı $m$ eşleniği $g^{q^i}$'dir. $\gcd(q^i, q^m - 1) = 1$ olduğu için bunların her biri bir üreteçtir. Demek ki $\varphi(q^m - 1)$ üreteç, $m$ eşlenikten oluşan sınıflara ayrılır; derecesi $m$ olan her ilkel polinom için bir sınıf vardır.
 :::
 
+::: lean thm:ffc-primitive-count
+:::
+
 $q = 2$ ve $m = 1$ için ilkel polinom yalnızca $x + 1$'dir. Baytlar için $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$'dir, dolayısıyla $\mathbb{F}_2$ üzerinde derecesi 8 olan 30 indirgenemez polinomun 16'sı ilkeldir (@fig:ffc-primitive).
 
 ::: figure fig:ffc-primitive {fig=d5-ffc-primitive width=1}
@@ -44,6 +47,9 @@ $f \in \mathbb{F}_q[x]$, derecesi $m \ge 1$ olan monik bir polinom ve $N = q^m -
 $f$ ilkelse, $x$'in $\mathbb{F}_q[x]/(f)$'deki sınıfı mertebesi $N$ olan bir üreteçtir ve iki koşul da sağlanır.
 
 Tersine, koşullar sağlansın ve $R = \mathbb{F}_q[x]/(f)$ olsun. $x$'in sınıfı $R$'nin tersinir bir elemanıdır; mertebesi $N$'yi böler, ama hiçbir $N/\ell$'yi bölmez. Demek ki mertebe $N$'dir ve $1, x, \dots, x^{N-1}$ birbirinden farklı $N$ tersinir elemandır. $R$'nin $q^m = N + 1$ elemanı olduğu için $R$'nin sıfırdan farklı her elemanı tersinirdir. Demek ki $R$, $q^m$ elemanlı bir cisimdir, $f$ indirgenemezdir ve $f$, $x$ üretecinin minimal polinomudur.
+:::
+
+::: lean prop:ffc-primitive-test
 :::
 
 Test, $f$'nin indirgenemez olduğunu varsaymaz. Onu ispatlar. $f(0) = 0$ olduğunda 1. koşul sağlanmaz, çünkü o zaman $x$, $f$ modülünde tersinir değildir.

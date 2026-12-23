@@ -1,7 +1,7 @@
 ---
 title: "Sınıf sayısı formülü"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/05-dzet-formula.md
-source_hash: "ad7efe0b"
+source_hash: "9a22a39d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Normu $m$ olan ideallerin $a_m$ sayılarını bir Dirichlet serisine koyuyoruz. 
 Bir $K$ sayı cisminin **Dedekind zeta fonksiyonu** (Dedekind zeta function) şu Dirichlet serisidir:
 $$ \zeta_K(s) = \sum_{\mathfrak{a}} \frac{1}{(\operatorname{N}\mathfrak{a})^s} = \sum_{m=1}^{\infty} \frac{a_m}{m^s} , $$
 burada $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı ideallerini dolaşır ve $a_m$, normu $m$ olan ideallerin sayısıdır.
+:::
+
+::: lean def:dzet-zeta
 :::
 
 @thm:dzet-ideal-count gereğince bir $C'$ sabiti için $a_1 + \dots + a_m = I_K(m) \leq C'm$ olur. Demek ki seri $\operatorname{Re} s > 1$ için yakınsar ve $a_m \geq 0$ olduğundan mutlak yakınsar. $K = \mathbb{Q}$ için bu, $\zeta(s)$ zeta fonksiyonudur.
@@ -40,6 +43,9 @@ Buna **analitik sınıf sayısı formülü** (analytic class number formula) den
 $\zeta_K$'nin ilk $m$ katsayısının toplamı $I_K(m)$'dir. @thm:dzet-ideal-count gereğince şu koşulu sağlayan bir $C$ sabiti vardır:
 $$ \lvert I_K(m) - h_K\kappa_Km\rvert \leq C\,m^{1-1/n} \qquad \text{şu sayıların her biri için: } m \geq 1 . $$
 Burada $0 \leq 1 - \frac1n < 1$'dir. Demek ki @thm:dzet-tauberian-easy, $c = h_K\kappa_K$ ve $b = 1 - \frac1n$ ile uygulanır. $h_K\kappa_K$ sayısı pozitiftir ve @eq:dzet-class-number-formula eşitliğinin sağ tarafıdır.
+:::
+
+::: lean thm:dzet-class-number-formula
 :::
 
 @fig:dzet-parts her çarpanın nereden geldiğini gösterir. Sol taraf asal ideallerden kurulur. Sağ taraf, cismin Bölüm 1-7'deki değişmezlerini içerir.

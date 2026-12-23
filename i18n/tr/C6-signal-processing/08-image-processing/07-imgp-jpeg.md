@@ -1,7 +1,7 @@
 ---
 title: "Bir resmi sıkıştırmak"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "1700d412"
+source_hash: "90b76389"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ (Tx)[n] = 2x[n] - x[n-1] - x[n+1] , \qquad x[-1] = x[0] , \quad x[N] = x[N-1]
 $\alpha_0 = \sqrt{1/N}$ ve $k \ge 1$ için $\alpha_k = \sqrt{2/N}$ olsun. $0 \le k < N$ için
 $$ c_k[n] = \alpha_k \cos \Big( \frac{\pi k}{N} \Big( n + \frac12 \Big) \Big) , \qquad 0 \le n < N , $$ {#eq:imgp-cosines}
 vektörü, $T$'nin, özdeğeri $2 - 2 \cos \frac{\pi k}{N}$ olan bir özvektörüdür. $c_0, \dots, c_{N-1}$ vektörleri $\mathbb{R}^N$'nin bir ortonormal tabanıdır.
+:::
+
+::: lean prop:imgp-dct
 :::
 
 Uçlardaki kural satırı yansıtır ve kosinüslerde bu simetri vardır. Özdeğerler birbirinden farklı ve $T$ simetriktir, dolayısıyla vektörler ortogonaldir (@exr:imgp-dct).

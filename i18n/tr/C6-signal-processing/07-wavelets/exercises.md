@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/07-wavelets/exercises.md
-source_hash: "b82a88f7"
+source_hash: "f2dbc8b8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ $1 \le q < p$, $y = \sin^2 \frac\omega2$, $m_0 = (1 - y)^q$ ve, @eq:wvlt-smalles
 
 ::: exercise exr:wvlt-lean {level=1 lean=true}
 Gerçek $a$, $b$ için $\big( \frac{a + b}{\sqrt2} \big)^2 + \big( \frac{a - b}{\sqrt2} \big)^2 = a^2 + b^2$ olduğunu Lean 4'te Mathlib ile ifade edin ve ispatlayın. `div_pow` ve `Real.sq_sqrt` lemmaları ve `ring` taktiği yeter.
+:::
+
+::: lean exr:wvlt-lean
 :::
 
 ## Konuşalım

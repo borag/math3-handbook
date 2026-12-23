@@ -1,7 +1,7 @@
 ---
 title: "Gezintiler"
 source: content/P4-stochastic-processes/02-countable-chains/03-cmc-excursions.md
-source_hash: "db6ec345"
+source_hash: "528687f6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $x$'ten başlayan kalıcı bir zincir $x$'e tekrar tekrar geri döner. Dönüşl
 $x$, $S$ üzerindeki bir zincirin kalıcı bir durumu ve $0 = \tau_x^{(0)} < \tau_x^{(1)} < \cdots$, $\mathbb{P}_x$ altında $x$'e ziyaretlerin zamanları olsun (@def:cmc-return-time). $k \ge 1$ için, $x$'ten $k$-inci gezinti, yani bir **zincirin gezintisi** (excursion of a chain), şu sonlu dizidir:
 $$ E_k = \big(X_{\tau_x^{(k-1)}}, X_{\tau_x^{(k-1)} + 1}, \ldots, X_{\tau_x^{(k)} - 1}\big) , $$ {#eq:cmc-excursion}
 $L_k = \tau_x^{(k)} - \tau_x^{(k-1)}$ ise onun uzunluğudur.
+:::
+
+::: lean def:cmc-excursion
 :::
 
 Her gezinti $x$'te başlar ve $x$'i yeniden ziyaret etmez. Değerlerini, durumların sonlu dizilerinin $W$ kümesinde alır ve bu küme sayılabilirdir. Dolayısıyla her $E_k$, sayılabilir bir kümenin bir rastgele elemanıdır ve dağılımı bir olasılık listesidir. $x$ kalıcı olduğundan bütün $\tau_x^{(k)}$ zamanları $1$ olasılıkla sonludur (@prop:markov-returns-geometric), dolayısıyla bütün gezintiler tanımlıdır. @fig:cmc-excursions içindeki resim, yansıtılmış yürüyüşün bir yolunu $0$'dan gezintilerine böler.

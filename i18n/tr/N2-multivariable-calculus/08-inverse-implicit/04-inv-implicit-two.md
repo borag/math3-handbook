@@ -1,7 +1,7 @@
 ---
 title: Bir değişkenli kapalı fonksiyonlar
 source: content/N2-multivariable-calculus/08-inverse-implicit/04-inv-implicit-two.md
-source_hash: "f8f5738f"
+source_hash: "4f6bffb3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ koşullarını sağlayan bir nokta olsun. O zaman $a \in I$ olan açık bir $I$ 
 $$ F(x, y) = 0 \iff y = \varphi(x) . $$
 $\varphi$'nin türevi şudur:
 $$ \varphi'(x) = -\frac{F_x\big(x, \varphi(x)\big)}{F_y\big(x, \varphi(x)\big)} \quad \text{şu değerlerin her biri için: } x \in I . $$ {#eq:inv-implicit-derivative}
+:::
+
+::: lean thm:implicit-function-two-variables
 :::
 
 ::: figure fig:inv-implicit-curve {fig=n2-implicit-curve width=0.95}

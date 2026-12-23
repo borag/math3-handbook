@@ -1,7 +1,7 @@
 ---
 title: "Dönen çerçeveler"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/06-lagm-rotating.md
-source_hash: "dc69d491"
+source_hash: "b196e416"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ m(\mathbf{y}'' + \boldsymbol{\Omega} \times \mathbf{y}') = -m\,\boldsymbol{\O
 yani @eq:lagm-frame-equation denklemidir.
 :::
 
+::: lean prop:lagm-rotating-frame
+:::
+
 Sağdaki ikinci terim olan $-2m\,\boldsymbol{\Omega} \times \mathbf{y}'$, **Coriolis kuvveti**dir (Coriolis force) [@coriolis1835]. Yalnızca dönen çerçevede hareket eden bir noktaya etki eder ve hız vektörüne ortogonaldir, dolayısıyla iş yapmaz. Üçüncü terim merkezkaç kuvvetidir. Eksenden dışarı yönelir, büyüklüğü eksene olan uzaklığın $m\Omega^2$ katıdır ve $\nabla\bigl( \frac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 \bigr)$'ye eşittir. Enerji fonksiyonu
 $$ E = \tfrac12 m\lvert\mathbf{y}'\rvert^2 + U(\mathbf{y}) - \tfrac12 m\lvert\boldsymbol{\Omega} \times \mathbf{y}\rvert^2 , $$ {#eq:lagm-frame-energy}
 olduğundan merkezkaç kuvvetinin bir potansiyeli vardır ve Coriolis kuvveti $E$'de geçmez.
@@ -42,6 +45,9 @@ $$ V(q) = -\frac{g}{R}\cos q - \frac{\Omega^2}{2}\sin^2 q . $$ {#eq:lagm-hoop-po
 ::: proposition prop:lagm-hoop (Boncuğun denge noktaları)
 1. $\Omega^2 \le g/R$ ise $(-\pi, \pi]$'deki denge noktaları $0$ ve $\pi$'dir. En alçak nokta olan $0$ kararlı, $\pi$ kararsızdır.
 2. $\Omega^2 > g/R$ ise, $\cos q_* = g/(R\Omega^2)$ olan iki denge noktası daha vardır: $\pm q_*$. Bunlar kararlıdır, $0$ ve $\pi$ ise kararsızdır. $\pm q_*$ etrafındaki küçük salınımların frekansı $\Omega\sin q_*$'dır.
+:::
+
+::: lean prop:lagm-hoop
 :::
 
 Bunu @exr:lagm-hoop alıştırmasında ispatlarsınız. Demek ki açısal hız $\sqrt{g/R}$'yi geçtiğinde en alçak nokta kararlılığını yitirir ve ondan iki yeni kararlı nokta ayrılır. Bu, N4'teki [[pitchfork-bifurcation|dirgen çatallanmasının]] mekanik bir sistemdeki hâlidir. @fig:lagm-hoop bütün açısal hızlar için denge noktalarını gösteriyor.

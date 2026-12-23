@@ -1,7 +1,7 @@
 ---
 title: Pivotlama
 source: content/C1-numerical-analysis/07-direct-methods/02-dls-pivoting.md
-source_hash: "b87f03d0"
+source_hash: "bfba709d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,9 @@ Tersinir bir $n \times n$ matris üzerinde kısmi pivotlamalı yok etme için $\
 
 ::: proof
 Bu, A2'nin @prop:nla-growth önermesidir ve ispatı kısadır. Bir adım $a_{ij}$ elemanını $a_{ij} - l_{ik} a_{kj}$ ile değiştirir ve $\lvert l_{ik} \rvert \le 1$ olduğundan en büyük eleman en çok iki katına çıkar; $n - 1$ adım vardır. $W_n$ için pivot adaylarının hepsinin büyüklüğü 1'dir, bu yüzden hiçbir satırın yeri değişmez ve $k$. adım, son sütunun $k$. satırın altında kalan kısmını iki katına çıkarır. $U$'nun son sütunu $(1, 2, 4, \dots, 2^{n - 1})^{\mathsf T}$ olur.
+:::
+
+::: lean prop:dls-growth-bound
 :::
 
 $n = 60$ için $2^{59} \approx 5.8 \cdot 10^{17}$ sınırının $u$ ile çarpımı 1'den büyüktür, yani hiçbir şey garanti etmez. Yine de kısmi pivotlama her kütüphanenin yöntemidir. @fig:dls-growth nedenini gösterir: rastgele matrislerde büyüme küçüktür ve $n$ ile yavaş artar. Büyümesi fazla olan matrisler vardır ve bazıları uygulamada ortaya çıkar, ama nadirdir [@trefethenbau1997, Ders 22].

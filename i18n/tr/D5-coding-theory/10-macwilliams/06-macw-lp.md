@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal programlama sınırı"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "640ee96c"
+source_hash: "06a550d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $(A_i)$, $q$ harf üzerinde uzunluğu $n$ olan ve boş olmayan bir kodun uzaklı
 ::: proof
 Harflere $0, 1, \dots, q - 1$ adlarını verin ve onlarla $q$ modülünde hesap yapın. Uzaklıklar değişmez ve $q$'nun bir asal kuvveti olması gerekmez. $\omega = e^{2\pi i/q}$ olsun. $a \not\equiv 0$ için $\sum_{b=0}^{q-1} \omega^{ab}$ geometrik toplamı 0'dır. @eq:macw-word-transform eşitliğinin ispatı bundan başka bir şey kullanmadı, dolayısıyla $\sum_{\operatorname{wt}(v) = k} \omega^{u \cdot v} = K_k(\operatorname{wt}(u))$'dur. Demek ki
 $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = k} \omega^{(u - u') \cdot v} = \sum_{\operatorname{wt}(v) = k} \Bigl| \sum_{u \in C} \omega^{u \cdot v} \Bigr|^2 \ge 0 . $$ {#eq:macw-square}
+:::
+
+::: lean prop:macw-lp-nonnegative
 :::
 
 Demek ki bilinmeyen $A_d, \dots, A_n$ sayıları doğrusal eşitsizlikler sağlar. Bir doğrusal program, doğrusal eşitsizlikler altında doğrusal bir fonksiyonun, burada bu sayıların toplamının, maksimumunu bulur.

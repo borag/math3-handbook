@@ -1,7 +1,7 @@
 ---
 title: FFT ile Chebyshev katsayıları
 source: content/C1-numerical-analysis/05-trigonometric-fft/06-tgi-chebyshev.md
-source_hash: "a8669dc5"
+source_hash: "eb459137"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $j = 0, \dots, n$ için $g_j = f(\cos(j\pi/n))$ olsun. Bu dizi $g_{2n - j} = g_j
 
 ::: proof
 Burada $\omega_{2n}^{-jk} = e^{-ijk\pi/n}$ olur. $G_k = \sum_{j = 0}^{2n - 1} g_j e^{-ijk\pi/n}$ toplamında, $1 \le j \le n - 1$ için $j$ terimini $2n - j$ terimiyle eşleyin. $g_{2n - j} = g_j$ ve $e^{-i(2n - j)k\pi/n} = e^{ijk\pi/n}$ olduğundan çift $2 g_j \cos(jk\pi/n)$ olur. Eşlenmeyen terimler, $g_0$ veren $j = 0$ terimi ile $g_n \cos k\pi$ veren $j = n$ terimidir. Böylece $G_k = 2 \sum''_{j} g_j \cos(jk\pi/n) = 2 Y_k$ bulunur. Bunu, $c_0$ ve $c_n$ yarıya indirilmiş $c_k = \frac{2}{n} Y_k$ olan @eq:bap-coeff-sum ile karşılaştırmak iddiayı verir.
+:::
+
+::: lean prop:tgi-chebyshev-dct
 :::
 
 Go fonksiyonu çift diziyi kurar, FFT'yi çağırır ve gerçek kısımları okur:

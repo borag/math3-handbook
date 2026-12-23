@@ -1,7 +1,7 @@
 ---
 title: İzotipik bileşenler ve kaide
 source: content/A6-modules/10-semisimple-modules/06-ssm-isotypic.md
-source_hash: "00eecf73"
+source_hash: "ac243e55"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Demek ki izotipik bileşenler ayrışıma bağlı değildir. $M$ sonlu bir direk
 
 Katlılık, bir ayrışım olmadan da bulunabilir. $D = \operatorname{End}_R(S)$ olsun. $S \to M$ dönüşümleri, $D$ üzerinde bir sağ vektör uzayı olan $\operatorname{Hom}_R(S, M)$ uzayını oluşturur; burada $\varphi \cdot d = \varphi \circ d$.
 
-::: proposition prop:ssm-multiplicity (Boyut olarak katlılık)
+::: proposition prop:ssm-multiplicity (Boyut olarak katlılık) {lean="none: the proof needs Hom out of a direct sum and Schur's lemma over a division ring, a long argument that is not in Lean yet"}
 $M = S_1 \oplus \dots \oplus S_r$ olsun; burada $S_i$ basittir. $S$ basit ve $D = \operatorname{End}_R(S)$ olsun. O zaman $n_S = \dim_D \operatorname{Hom}_R(S, M)$.
 :::
 
@@ -71,7 +71,7 @@ Bir $M$ sol $R$-modülünün **kaide**si (socle) $\operatorname{soc}(M)$, $M$ i�
 
 Kaide, tanımı gereği yarı basittir ve her yarı basit alt modül onun içinde yer alır. Bu yüzden $M$, ancak ve ancak $\operatorname{soc}(M) = M$ ise yarı basittir. $R$-doğrusal bir $f : M \to N$ dönüşümü her basit alt modülü $0$'a ya da bir basit alt modüle gönderir, dolayısıyla $f(\operatorname{soc} M) \subseteq \operatorname{soc} N$.
 
-::: proposition prop:ssm-socle-zn (Devirli bir grubun kaidesi)
+::: proposition prop:ssm-socle-zn (Devirli bir grubun kaidesi) {lean="none: the proof needs the simple subgroups of a finite cyclic group, a long argument that is not in Lean yet"}
 $n \geq 2$ olsun ve $r$, $n$'yi bölen farklı asalların çarpımı olsun. O zaman $\operatorname{soc}(\mathbb{Z}/n)$, $n/r$ ile üretilen alt gruptur ve mertebesi $r$ olan devirli bir gruptur. Yani $\mathbb{Z}/n$, ancak ve ancak $n$ kare çarpan içermiyorsa yarı basittir. Aynı biçimde, bir $k$ cismi ve sabit olmayan $f \in k[x]$ için $\operatorname{soc}(k[x]/(f)) = (f/r)/(f)$ olur; burada $r$, $f$'nin farklı monik indirgenemez çarpanlarının çarpımıdır.
 :::
 

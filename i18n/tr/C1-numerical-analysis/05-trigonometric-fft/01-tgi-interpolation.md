@@ -1,7 +1,7 @@
 ---
 title: Periyodik verilerin interpolasyonu
 source: content/C1-numerical-analysis/05-trigonometric-fft/01-tgi-interpolation.md
-source_hash: "538f461e"
+source_hash: "17b20b8d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ $x_j$ noktasında $e^{ikx_j} = \omega^{jk}$ olur ve çift $N$ için ayrıca $\co
 $\mathcal{T}_N$ içindeki bir fonksiyonu noktalardaki $N$ değerine götüren dönüşüm, boyutu $N$ olan bir uzaydan $\mathbb{C}^{N}$'ye doğrusaldır. Bu dönüşümün örten olduğunu gösterdik, dolayısıyla birebirdir de ve $\mathcal{T}_N$ içindeki interpolasyon polinomu tektir.
 
 Gerçek $f_j$ için $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$ olur. Bu yüzden $k$ ve $-k$ terimleri eşleniktir ve toplamları gerçektir, $k = 0$ terimi gerçektir ve çift $N$ için $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ katsayısı gerçektir.
+:::
+
+::: lean thm:tgi-interpolant
 :::
 
 Gerçek veriler için $k$ ve $-k$ terim çifti, $a_k = 2 \operatorname{Re} \tilde{c}_k$ ve $b_k = -2 \operatorname{Im} \tilde{c}_k$ olmak üzere $2 \operatorname{Re}(\tilde{c}_k e^{ikx}) = a_k \cos kx + b_k \sin kx$ olur. Böylece $p$ kosinüs ve sinüslerin bir toplamıdır. En yüksek kosinüsün katsayısı $2\tilde{c}_n$ değil $\tilde{c}_n$ olduğu için o kosinüs yarılanmış sayılır.

@@ -1,7 +1,7 @@
 ---
 title: "Modifikasyonlar"
 source: content/P4-stochastic-processes/10-brownian-construction/02-bmc-modifications.md
-source_hash: "ca38440b"
+source_hash: "13c81c8d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Aynı olasılık uzayı üzerindeki iki süreç zayıf bir anlamda, sabit tutula
 $X = (X_t)_{t \in T}$ ve $Y = (Y_t)_{t \in T}$, aynı olasılık uzayı üzerinde, değerleri aynı uzayda olan süreçler olsun. Her bir $t \in T$ için $\mathbb{P}(X_t = Y_t) = 1$ ise $Y$'ye, $X$ ile verilen **sürecin modifikasyonu** (modification of a process) denir; ona $X$'in bir versiyonu da denir.
 :::
 
+::: lean def:bmc-modification
+:::
+
 ::: definition def:bmc-indistinguishable (Ayırt edilemez süreçler)
 Bütün $\omega \in \Omega_0$ ve bütün $t \in T$ için $X_t(\omega) = Y_t(\omega)$ olacak biçimde, $\mathbb{P}(\Omega_0) = 1$ olan bir $\Omega_0$ olayı varsa $X$ ve $Y$ süreçlerine **ayırt edilemez** (indistinguishable) denir.
+:::
+
+::: lean def:bmc-indistinguishable
 :::
 
 Birinci tanımda $\{X_t \ne Y_t\}$ sıfır ölçülü kümesi $t$'ye bağlı olabilir. İkincisinde tek bir sıfır ölçülü küme bütün anlar için yeter. Bir $\Omega_0$ olayı isteriz, çünkü $T$ sayılamaz olduğunda $\{X_t = Y_t \text{, bütün } t \text{ için}\}$ kümesi bir olay olmayabilir.
@@ -37,6 +43,9 @@ $X$ ve $Y$, $[0, \infty)$ üzerinde gerçek süreçler ve $Y$, $X$'in bir modifi
 ::: proof
 $\Omega_0$, olasılığı $1$ olan ve üzerinde şu üç şeyin geçerli olduğu bir olay olsun: $X$'in yolu sağdan süreklidir, $Y$'nin yolu sağdan süreklidir ve bütün rasyonel $q \ge 0$ için $X_q = Y_q$'dur. Son koşul, olasılığı $1$ olan olayların sayılabilir bir kesişimidir, dolayısıyla böyle bir olay vardır. $\omega \in \Omega_0$ ve $t \ge 0$ olsun. $q_n \to t$ olan rasyonel $q_n > t$ sayıları seçin. O zaman
 $$ X_t(\omega) = \lim_n X_{q_n}(\omega) = \lim_n Y_{q_n}(\omega) = Y_t(\omega) . $$
+:::
+
+::: lean prop:bmc-indistinguishable
 :::
 
 Aynı ispat, yolları sürekli olan süreçler için $[0, 1]^d$ üzerinde de işler, çünkü rasyonel noktalar yoğundur. Dolayısıyla bir sürecin, ayırt edilemezlik farkıyla, en çok bir sürekli modifikasyonu vardır. Geriye bir tane bulmak kalır.

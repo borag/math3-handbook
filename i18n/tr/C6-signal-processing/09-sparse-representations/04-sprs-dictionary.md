@@ -1,7 +1,7 @@
 ---
 title: "Sözlükler, spark ve eşevrelilik"
 source: content/C6-signal-processing/09-sparse-representations/04-sprs-dictionary.md
-source_hash: "87a16c61"
+source_hash: "beaea817"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir kayıt birkaç tıkı ve birkaç tonu birlikte içerebilir. Ne örnekler ne 
 ::: definition def:sprs-dictionary (Sözlük)
 $\mathbb{K}^m$'nin bir sözlüğü, sütunlarının normu $1$ olan ve sütunları $\mathbb{K}^m$'yi geren bir $A = (a_1 \ \dots \ a_N)$ matrisidir. $N > m$ ise ona **artıklıklı sözlük** (redundant dictionary) denir. $y \in \mathbb{K}^m$'nin bir gösterimi, $Ax = y$ olan bir $x \in \mathbb{K}^N$ vektörüdür. En seyrek gösterimler şu problemin çözümleridir:
 $$ \text{minimize edin: } \lVert x \rVert_0 \quad \text{kısıtlar:} \quad Ax = y . $$ {#eq:sprs-l0}
+:::
+
+::: lean def:sprs-dictionary
 :::
 
 Bir sözlüğün sütunlarına onun *atomları* da denir. $N > m$ için $A$'nın sıfır uzayının boyutu $N - m > 0$'dır, dolayısıyla her $y$'nin sonsuz çoklukta gösterimi vardır. Örneğin $(1, 0)$, $(0, 1)$ ve $\frac{1}{\sqrt2}(1, 1)$ sütunlarıyla $(2, 2)$ vektörünün, başkalarının yanında, $(2, 2, 0)$ ve $(0, 0, 2\sqrt2)$ gösterimleri vardır. İkincisi en seyrek olandır.
@@ -25,11 +28,17 @@ Aynı $y$'nin iki $x$ ve $z$ gösterimi, sıfır uzayının bir vektörü kadar 
 $A$, $N > m$ olan bir $m \times N$ matris olsun. $A$'nın doğrusal bağımlı sütunlarının en küçük sayısına bir **matrisin spark sayısı** (spark of a matrix) denir. Başka bir deyişle, $Av = 0$ olan bir $v \ne 0$ vektörünün en küçük $\lVert v \rVert_0$'ıdır. Onun için $\operatorname{spark}(A)$ yazarız.
 :::
 
+::: lean def:sprs-spark
+:::
+
 Herhangi $m + 1$ sütun bağımlıdır, dolayısıyla $\operatorname{spark}(A) \le m + 1$'dir. Hiçbir sütun $0$ değilse $\operatorname{spark}(A) \ge 2$'dir ve değer, ancak ve ancak iki sütun paralelse $2$'dir. Onu tanımdan bulmak için bütün sütun kümelerini test ederdik ve bunların sayısı çok fazladır. Sıradaki sayı yalnızca çiftlerin çarpımlarını gerektirir.
 
 ::: definition def:sprs-coherence (Karşılıklı eşevrelilik)
 Bir $A$ sözlüğünün **karşılıklı eşevrelilik**i (mutual coherence) şudur:
 $$ \mu(A) = \max_{i \ne j} |\langle a_i, a_j \rangle| . $$ {#eq:sprs-coherence}
+:::
+
+::: lean def:sprs-coherence
 :::
 
 Sözlük belli olduğunda $\mu$ yazarız. Cauchy-Schwarz eşitsizliği (@thm:cip-cauchy-schwarz) gereğince $0 \le \mu \le 1$'dir. $N > m$ için $\mu > 0$'dır, çünkü $\mathbb{K}^m$ en çok $m$ ortonormal vektör içerir. Bütün çiftlerin çarpımları $A^* A$'nın elemanlarıdır, dolayısıyla $\mu$ yaklaşık $mN^2$ işleme mal olur. Üç sütunlu örnekte $\operatorname{spark}(A) = 3$ ve $\mu = \frac{1}{\sqrt2}$'dir.
@@ -43,6 +52,9 @@ $$ |v_i| \le \frac{\mu}{1 + \mu} \, \lVert v \rVert_1 . $$ {#eq:sprs-null-vector
 $\langle a_i, a_i \rangle = 1$ olduğundan şu geçerlidir:
 $$ 0 = \langle a_i, Av \rangle = v_i + \sum_{j \ne i} \langle a_i, a_j \rangle v_j . $$
 Demek ki $|v_i| \le \mu \sum_{j \ne i} |v_j| = \mu (\lVert v \rVert_1 - |v_i|)$'dir. Bunu $|v_i|$ için çözün.
+:::
+
+::: lean lem:sprs-null-vector
 :::
 
 ::: theorem thm:sprs-uniqueness (Biricik seyrek gösterimler)
@@ -63,6 +75,9 @@ Buradan $\lVert z \rVert_0 > \frac12 \operatorname{spark}(A) > \lVert x \rVert_0
 Madde 2. $v \ne 0$ ve $\lVert v \rVert_0 = \operatorname{spark}(A) \le 2k$ olmak üzere $Av = 0$ olsun. $v$'nin desteğini, her birinin en çok $k$ elemanı olan iki ayrık kümeye ayırın ve $x$ ile $z$'nin destekleri bu iki kümede olmak üzere $v = x - z$ olsun. O zaman $x \ne z$ ve $Ax = Az$'dir.
 
 Madde 3. $Av = 0$ olmak üzere $v \ne 0$ ve $s = \lVert v \rVert_0 = \operatorname{spark}(A)$ olsun. @eq:sprs-null-vector eşitsizliğini desteğin $s$ indisi üzerinden toplayın: $\lVert v \rVert_1 \le \frac{s \mu}{1 + \mu} \lVert v \rVert_1$. Demek ki $s \ge \frac{1 + \mu}{\mu}$'dür. Son iddia madde 1 ve 3'ten çıkar.
+:::
+
+::: lean thm:sprs-uniqueness
 :::
 
 $N = m$ için bir sözlüğün sütunları bir tabandır. O zaman her gösterim biriciktir, dolayısıyla son iddia $\mu > 0$ için de geçerlidir.

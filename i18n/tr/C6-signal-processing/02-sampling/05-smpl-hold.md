@@ -1,7 +1,7 @@
 ---
 title: "Tutmak ve birleştirmek"
 source: content/C6-signal-processing/02-sampling/05-smpl-hold.md
-source_hash: "f147ca1c"
+source_hash: "a94f8798"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $0$, $1$, $2$ zamanlarında $3$, $5$, $4$ örneklerini alın. Merdiven $[0, 1)$ 
 
 ::: definition def:smpl-hold (Sıfırıncı mertebeden tutma)
 $x$, $F$ hızında bir sinyal olsun. $x$'in **sıfırıncı mertebeden tutma**sı (zero-order hold), $\frac nF \le t < \frac{n + 1}{F}$ için $Hx(t) = x[n]$ olan $Hx$ fonksiyonudur. $Lx$ fonksiyonu süreklidir, $\frac nF$ zamanlarında $x[n]$ değerlerini alır ve bunların arasında doğrusaldır.
+:::
+
+::: lean def:smpl-hold
 :::
 
 ::: proposition prop:smpl-hold (Tutmanın ve doğru parçalarının çarpanları) {lean="none: the Fourier transforms of the hold and line signals need the Fourier transform of a box and a triangle in sinc form, which Mathlib does not have"}

@@ -1,7 +1,7 @@
 ---
 title: "Yoğunluk"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/08-dzet-density.md
-source_hash: "327d40b7"
+source_hash: "13aa894b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $m = 1$ ile @thm:dzet-dirichlet gereğince bütün asallar üzerinden $\sum_p p^
 ::: definition def:dzet-density (Dirichlet yoğunluğu)
 Şu geçerliyse $\delta$ sayısına bir $A$ asallar kümesinin **Dirichlet yoğunluğu** (Dirichlet density) denir:
 $$ \lim_{s \to 1,\ s > 1}\ \frac{\sum_{p \in A}p^{-s}}{\log\frac{1}{s-1}} = \delta . $$
+:::
+
+::: lean def:dzet-density
 :::
 
 Bütün asalların kümesinin yoğunluğu $1$'dir ve sonlu bir kümenin yoğunluğu $0$'dır. $A$ ve $B$ ayrıksa ve yoğunlukları varsa $A \cup B$'nin yoğunluğu bunların toplamıdır. @thm:dzet-dirichlet gereğince, $\gcd(a, m) = 1$ ile $p \equiv a \pmod m$ asallarının Dirichlet yoğunluğu $1/\varphi(m)$'dir.

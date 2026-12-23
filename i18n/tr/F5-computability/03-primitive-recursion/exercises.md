@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/03-primitive-recursion/exercises.md
-source_hash: "dc3c0c64"
+source_hash: "c85b1460"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,4 +101,7 @@ Péter'in makalesini [@peter1935] ve Robinson'ın makalesini [@robinson1948] oku
 
 ::: exercise exr:prec-lean {level=2 lean=true}
 Mathlib, Ackermann-Péter fonksiyonunu `ack` olarak tanımlar, ilk satırlar için `ack_one`, `ack_two` ve `ack_three` lemmalarını verir ve tek değişkenli fonksiyonlar için @thm:prec-ackermann-dominates teoreminin biçimi olan `exists_lt_ack_of_nat_primrec` önermesini ispatlar. `ack 3 2 = 29` eşitliğini Lean'de `ack_three` ile ispatlayın. `exists_lt_ack_of_nat_primrec` önermesini okuyun ve @thm:prec-ackermann-dominates ile karşılaştırın.
+:::
+
+::: lean exr:prec-lean
 :::

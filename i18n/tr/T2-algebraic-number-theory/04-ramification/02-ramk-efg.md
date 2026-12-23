@@ -1,7 +1,7 @@
 ---
 title: "Bir asalın üstündeki asallar"
 source: content/T2-algebraic-number-theory/04-ramification/02-ramk-efg.md
-source_hash: "a207617e"
+source_hash: "1ed17ab5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ e(\mathfrak{P}/\mathfrak{p}) = v_{\mathfrak{P}}(\mathfrak{p}\mathcal{O}_L) \g
 $\mathfrak{P}$'nin $\mathfrak{p}$ üzerindeki **kalan sınıfı derecesi** (residue degree), $f(\mathfrak{P}/\mathfrak{p}) = [\mathcal{O}_L/\mathfrak{P} : \mathcal{O}_K/\mathfrak{p}]$ derecesidir.
 :::
 
+::: lean def:ramk-ef
+:::
+
 Demek ki $\operatorname{N}\mathfrak{P} = (\operatorname{N}\mathfrak{p})^{f(\mathfrak{P}/\mathfrak{p})}$ olur. $K = \mathbb{Q}$ ve $\mathfrak{p} = p\mathbb{Z}$ için $\mathfrak{P}$'nin $p$'nin üstünde olduğunu söyleriz ve $f$, $\operatorname{N}\mathfrak{P} = p^f$ içindeki üstür. Asallar belli olduğunda $e$ ve $f$ yazıyoruz. $f$ kalan sınıfı derecesinin, değişkenini her zaman gösteren bir $f(x)$ polinomuyla hiçbir ilgisi yoktur.
 
 $\mathfrak{P}$, $\mathfrak{p}$'nin ve $\mathfrak{p}$, $F$'nin $\mathfrak{q}$ asalının üstünde olmak üzere, bir $F \subseteq K \subseteq L$ kulesinde her iki sayı da çarpılır:
@@ -29,6 +32,9 @@ $f$ için bu, cisim dereceleri için kule yasasıdır. $e$ için, $\mathfrak{q}\
 ::: theorem thm:ramk-fundamental (Bir asalın üstündeki dereceler toplanır)
 $K \subseteq L$ sayı cisimleri ve $\mathfrak{p}$, $K$'nin bir asalı olsun. $\mathfrak{P}_1, \dots, \mathfrak{P}_g$, $L$'nin $\mathfrak{p}$'nin üstündeki asalları ve $e_i = e(\mathfrak{P}_i/\mathfrak{p})$, $f_i = f(\mathfrak{P}_i/\mathfrak{p})$ olsun. O zaman şu geçerlidir:
 $$ \sum_{i=1}^{g} e_if_i = [L : K] . $$ {#eq:ramk-fundamental}
+:::
+
+::: lean thm:ramk-fundamental
 :::
 
 $K = \mathbb{Q}$ için norm tek satırlık bir ispat verir: $p^n = \operatorname{N}(p\mathcal{O}_L) = \prod \operatorname{N}\mathfrak{P}_i^{e_i} = p^{\sum e_if_i}$. Genel durumda aynı sayımı, $k = \mathcal{O}_K/\mathfrak{p}$ üzerinde bir vektör uzayı olarak $\mathcal{O}_L/\mathfrak{p}\mathcal{O}_L$ halkası için istiyoruz. Güçlük, $\mathcal{O}_L$'nin $\mathcal{O}_K$ üzerinde bir tabanı olmayabilmesidir (A7, @thm:dede-steinitz ile karşılaştırın). $\mathfrak{p}$'de yerelleştirdikten sonra bir tabanı vardır.
@@ -56,6 +62,9 @@ $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir ideali olsun. O zaman
 Her iki taraf da $\mathfrak{a}$'ya göre çarpımsaldır (@thm:idfn-norm-multiplicative), dolayısıyla $\mathfrak{a} = \mathfrak{p}$ bir asal olsun. O zaman sol taraf $\prod \operatorname{N}\mathfrak{P}_i^{e_i} = \prod (\operatorname{N}\mathfrak{p})^{e_if_i}$'dir. @eq:ramk-fundamental eşitliğini kullanın.
 :::
 
+::: lean cor:ramk-norm-extension
+:::
+
 ## Biçimlerin adları
 
 ::: definition def:ramk-splitting (Parçalanan, atıl, dallanan)
@@ -65,6 +74,9 @@ $\mathfrak{p}$, $K$'nin bir asalı olsun ve $e_i$, $f_i$ ve $g$, @thm:ramk-funda
 2. $\mathfrak{p}\mathcal{O}_L$, $L$'nin bir asalı ise $\mathfrak{p}$, $L$'de bir **atıl asal**dır (inert prime). O zaman $g = 1$, $e_1 = 1$ ve $f_1 = [L : K]$'dir.
 3. $e_i$'lerden en az biri $1$'den büyükse $\mathfrak{p}$, $L$'de bir **dallanan asal**dır (ramified prime); bütün $e_i$'ler $1$ ise $\mathfrak{p}$, $L$'de *dallanmamış*tır.
 4. $g = 1$ ve $e_1 = [L : K]$ ise $\mathfrak{p}$, $L$'de *tam dallanır*. O zaman $f_1 = 1$'dir.
+:::
+
+::: lean def:ramk-splitting
 :::
 
 Kuadratik bir cisimde bu durumlar her $p$'yi kapsar. $e_if_i$'lerin toplamı $2$'dir, dolayısıyla $p$ tam parçalanır, atıldır ya da tam dallanır. A7, @prop:dede-quadratic-primes önermesindeki $\mathbb{Z}[\sqrt{-5}]$ kuralı artık şöyle okunur: $2$ ve $5$ dallanır, $3$ ve $7$ tam parçalanır, $11$ ise atıldır (@fig:ramk-spec).

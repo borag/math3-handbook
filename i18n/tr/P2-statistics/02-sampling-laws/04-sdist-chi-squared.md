@@ -1,7 +1,7 @@
 ---
 title: Ki-kare dağılımı
 source: content/P2-statistics/02-sampling-laws/04-sdist-chi-squared.md
-source_hash: "a2b9507b"
+source_hash: "d0a44733"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ M_V(t) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \int_0^\infty x^{k/2 - 1} e^{-(1/2 
 0'daki türevler $M_V'(0) = k$ ve $M_V''(0) = k(k + 2)$ olur. Böylece $\mathbb{E}[V] = k$ ve $\operatorname{Var}(V) = k(k + 2) - k^2 = 2k$ bulunur. Bu sonuç, gama dağılımının ortalaması $\frac{a}{\lambda}$ ve varyansı $\frac{a}{\lambda^2}$ ile uyumludur (@thm:gamma-mean-variance); burada $a = \frac{k}{2}$ ve $\lambda = \frac12$ alınır.
 :::
 
+::: lean prop:sdist-chi-squared-mgf
+:::
+
 ::: proposition prop:sdist-chi-squared-additive (Ki-kare değişkenlerinin toplamları)
 1. $U \sim \chi^2(k)$ ve $V \sim \chi^2(m)$ bağımsızsa $U + V \sim \chi^2(k + m)$ olur.
 2. $Z_1, \ldots, Z_k$ bağımsız ve standart normal ise $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$ olur.
@@ -34,6 +37,9 @@ Madde 1 için: bağımsız değişkenlerin toplamının moment üreten fonksiyon
 Madde 2 için önce $k = 1$ alın. $Z$ standart normal olsun; yoğunluğu $\varphi$, dağılım fonksiyonu $\Phi$ olsun. $x > 0$ için
 $$ \mathbb{P}(Z^2 \le x) = \mathbb{P}(-\sqrt x \le Z \le \sqrt x) = 2\Phi(\sqrt x) - 1 . $$
 Türev $2\varphi(\sqrt x) \cdot \frac{1}{2\sqrt x} = \frac{1}{\sqrt{2\pi}} x^{-1/2} e^{-x/2}$ olur. $\Gamma(\frac12) = \sqrt\pi$ olduğundan bu, @eq:sdist-chi-squared-density içindeki $f_1(x)$ yoğunluğudur; yani $Z^2 \sim \chi^2(1)$. $Z_1^2, \ldots, Z_k^2$ kareleri, bağımsız değişkenlerin fonksiyonları olarak bağımsızdır (@prop:jd-functions-independent). Madde 1 ve $k$ üzerinden tümevarım genel durumu verir.
+:::
+
+::: lean prop:sdist-chi-squared-additive
 :::
 
 Demek ki $\chi^2(k)$, $\mathbb{R}^k$ içindeki standart normal bir vektörün uzunluğunun karesinin, yani $\lVert \mathbf{Z} \rVert^2$'nin dağılımıdır. $k$ sayısı serbestlik derecesidir: toplamdaki bağımsız karelerin sayısı. @fig:sdist-chi-squared içindeki resim yoğunlukları gösterir. $k = 1$ için yoğunluk 0'da sonsuzdur, $k = 2$ için üstel yoğunluk $\frac12 e^{-x/2}$'dir, $k \ge 3$ için yoğunluk 0'dan başlayıp $x = k - 2$ noktasında tepe yapar.
@@ -66,6 +72,9 @@ $\mathbf{u}_i$ vektörleri ortonormal olduğundan $\lVert P\mathbf{Z} \rVert^2 =
 $P\mathbf{Z}$ vektörü $(W_1, \ldots, W_r)$'nin, $(I - P)\mathbf{Z}$ vektörü ise $(W_{r+1}, \ldots, W_n)$'nin fonksiyonudur. Bağımsız değişkenlerden oluşan bu iki grubun ortak üyesi yoktur; bu yüzden iki fonksiyon bağımsızdır (@prop:jd-functions-independent). Bu, madde 2'dir.
 
 Madde 3 için: $P$'nin rankı, görüntüsü olan $L$'nin boyutu $r$'dir (@def:rank). $\mathbf{u}_1, \ldots, \mathbf{u}_n$ tabanında $P$ köşegendir; köşegeninde $r$ tane 1 ve $n - r$ tane 0 vardır. Benzer matrisler aynı ize sahiptir (@prop:similar-trace). Böylece $\operatorname{tr} P = r$ olur.
+:::
+
+::: lean thm:sdist-projection-chi-squared
 :::
 
 ## Dağılım fonksiyonunu hesaplamak

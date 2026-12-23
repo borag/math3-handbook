@@ -1,7 +1,7 @@
 ---
 title: "Kayıp ve Bayes kestiricileri"
 source: content/P2-statistics/07-bayesian-inference/05-conj-decision.md
-source_hash: "ceaf212f"
+source_hash: "cceba06a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Sağ taraf $a = m$ noktasında en küçüktür.
 
 ::: proposition prop:conj-posterior-median (Mutlak kayıp için sonsal ortanca)
 $E|\theta| < \infty$ ise $\rho(a \mid x) = E(|\theta - a| \mid x)$, $a$ sonsal dağılımın bir ortancası olduğunda en küçüktür. Yani bir sonsal ortanca, mutlak kayıp için bir Bayes kestiricisidir.
+:::
+
+::: lean prop:conj-posterior-median
 :::
 
 İspat @exr:conj-median alıştırmasıdır. $|\theta - a| > \varepsilon$ olduğunda $L(\theta, a) = 1$, aksi hâlde 0 olan kayıp için, $\varepsilon \to 0$ iken Bayes kestirimi sonsal moda yakınsar. Böylece @sec:conj-summaries kısmındaki üç özet, üç kaybın cevaplarıdır.

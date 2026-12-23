@@ -1,7 +1,7 @@
 ---
 title: "Bir serbestlik derecesi"
 source: content/C8-classical-mechanics/01-newton-two-body/03-nwtn-one-degree.md
-source_hash: "a48b52ff"
+source_hash: "be147ab2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ T = \sqrt{2m} \int_a^b \frac{dx}{\sqrt{E - U(x)}} . $$ {#eq:nwtn-period}
 ::: proof
 $V = U/m$ ve $e = E/m$ ile @prop:phpl-period önermesinin varsayımları sağlanır. Demek ki hareket şu periyotla periyodiktir:
 $$ T = 2 \int_a^b \frac{dx}{\sqrt{2(e - V(x))}} = 2 \int_a^b \frac{\sqrt{m} \, dx}{\sqrt{2(E - U(x))}} = \sqrt{2m} \int_a^b \frac{dx}{\sqrt{E - U(x)}} . $$
+:::
+
+::: lean prop:nwtn-period
 :::
 
 ## Sarkaç
@@ -46,6 +49,9 @@ birinci tür tam eliptik integral olsun.
 Salınımın enerjisi $E = -\cos A$'dır, salınım $\pm A$'da geri döner ve $U'(\pm A) = \pm\sin A \ne 0$'dır. $m = 1$ ile @prop:nwtn-period ve $U$'nun simetrisi gereğince
 $$ T(A) = 2\sqrt{2} \int_0^A \frac{dq}{\sqrt{\cos q - \cos A}} . $$
 $k = \sin(A/2)$ olsun. O zaman $\cos q - \cos A = 2(k^2 - \sin^2(q/2))$'dir. $0 \le \varphi \le \pi/2$ ile $\sin(q/2) = k \sin\varphi$ koyun. O zaman $\cos(q/2) = \sqrt{1 - k^2 \sin^2 \varphi}$ olmak üzere $\cos q - \cos A = 2k^2 \cos^2\varphi$ ve $\frac12 \cos(q/2) \, dq = k \cos\varphi \, d\varphi$'dir. Demek ki integrand $\sqrt2 \, d\varphi / \sqrt{1 - k^2\sin^2\varphi}$ olur ve $T(A) = 4K(k)$'dir. Sayılar bir sonraki paragraftan gelir.
+:::
+
+::: lean prop:nwtn-pendulum-period
 :::
 
 Bu, N4'teki @eq:phpl-pendulum-period eşitliğidir. Sayılar, @eq:nwtn-k için $400$ eşit adımlı yamuk kuralından gelir ve $200$ adım aynı yazılı basamakları verir. Daha hızlı bir yöntem $M$ aritmetik-geometrik ortalamasını kullanır: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. Bu, Gauss'un bir teoremidir ve Go paketinin bir testi iki yöntemi karşılaştırır. $3$'e kadar her genlik için, ortalamaların beş adımı tam çift duyarlık verir. Go'daki `PendulumPeriod` fonksiyonu $T$'yi bu yolla hesaplar.

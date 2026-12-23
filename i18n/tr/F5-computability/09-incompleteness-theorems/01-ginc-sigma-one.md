@@ -1,7 +1,7 @@
 ---
 title: Sigma-bir formülleri
 source: content/F5-computability/09-incompleteness-theorems/01-ginc-sigma-one.md
-source_hash: "f84ce14c"
+source_hash: "6ac39967"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ F2, $\mathsf{Q}$ teorisinin her sınırlı cümleye karar verdiğini gösterdi (
 
 ::: definition def:ginc-sigma-one ($\Sigma_1$ formülü)
 $\mathcal{L}_A$ dilinin **$\Sigma_1$ formülü** ($\Sigma_1$ formula), $\varphi$ sınırlı (@def:pa-delta-zero) olmak üzere $\exists y_1 \cdots \exists y_n \, \varphi$ biçimindeki formüldür. $\Pi_1$ formülü, $\varphi$ sınırlı olmak üzere $\forall y_1 \cdots \forall y_n \, \varphi$ biçimindeki formüldür. Bir $R \subseteq \mathbb{N}^k$ bağıntısını $\mathfrak{N}$ içinde bir $\Sigma_1$ formülü tanımlıyorsa, bu bağıntı $\Sigma_1$'dir.
+:::
+
+::: lean def:ginc-sigma-one
 :::
 
 Bir $\Sigma_1$ formülünün değillemesi bir $\Pi_1$ formülüne denktir. $\exists a \, \exists b \, (x = a \cdot a + b \cdot b)$ formülü iki kare toplamı olan sayıları tanımlar. Bu formül $\Sigma_1$'dir ve $a$ ile $b$ en çok $x$ olduğu için sınırlı bir formüle de denktir. $\exists x \, (x \cdot x = \overline{49})$ formülü bir $\Sigma_1$ cümlesidir. @fig:ginc-sigma-one, $x = 0, 1, 2, \dots$ örneklerini $7$ tanığına kadar kontrol eder.

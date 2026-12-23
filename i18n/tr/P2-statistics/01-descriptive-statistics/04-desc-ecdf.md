@@ -1,7 +1,7 @@
 ---
 title: Ampirik dağılım fonksiyonu
 source: content/P2-statistics/01-descriptive-statistics/04-desc-ecdf.md
-source_hash: "c6d184f0"
+source_hash: "cb639586"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \mathbb{E}[F_n(x)] = F(x), \qquad \operatorname{Var}(F_n(x)) = \frac{F(x) \bi
 
 ::: proof
 $\mathbf{1}\{X_i \le x\}$ göstergeleri, bağımsız değişkenlerin fonksiyonları olarak bağımsızdır ve her biri $F(x)$ olasılığıyla 1 olur. Toplamları, $n$ ve $F(x)$ parametreli binom dağılımına sahiptir; beklenen değeri $nF(x)$, varyansı $nF(x)(1 - F(x))$'tir. Beklenen değeri $n$'ye, varyansı $n^2$'ye bölün. Sınır, her $t$ için $t(1 - t) \le \frac14$ olduğundan geçerlidir.
+:::
+
+::: lean prop:desc-ecdf-moments
 :::
 
 Demek ki $F_n(x)$ ortalamada doğru değeri verir ve standart sapması en çok $\frac{1}{2\sqrt n}$'dir. 100 değerle $F_n(x)$ tipik olarak $F(x)$'in 0.05 yakınındadır, 10 000 değerle 0.005 yakınında. Hata, $F(x)$'in $\frac12$'ye yakın olduğu yerde en büyük, hem $F$'nin hem $1 - F$'nin küçük olduğu kuyruklarda en küçüktür.

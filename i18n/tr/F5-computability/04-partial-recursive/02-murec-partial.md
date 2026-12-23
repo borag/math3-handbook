@@ -1,7 +1,7 @@
 ---
 title: "Kısmi özyinelemeli fonksiyonlar"
 source: content/F5-computability/04-partial-recursive/02-murec-partial.md
-source_hash: "f93949cb"
+source_hash: "afe8ccac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,16 +21,25 @@ $f$, $g$, $f_1, \dots, f_l$ uygun sayıda argümanlı kısmi fonksiyonlar olsun.
 Bileşke için 1. madde, $\simeq$ işaretinin anlamıdır. 2. madde için $y$ üzerinde tümevarım uygulayalım: $f(x)$ tanımlı olduğunda $h(x, 0) \simeq f(x)$ tanımlıdır. $h(x, y)$ tanımlı olduğunda ve $g$, $(x, y, h(x, y))$'te tanımlı olduğunda $h(x, y + 1)$ tanımlıdır. 3. madde @def:murec-minimization tanımıdır.
 :::
 
+::: lean prop:murec-composition-partial
+:::
+
 Önermenin 1. maddesinde, bir $f_i(x)$ tanımsız olduğunda, $g$ o argümanı kullanmasa bile bileşke tanımsızdır: $\operatorname{zero}(f(x))$, $f$'nin tanımsız olduğu yerde tanımsızdır. Bir programın izlediği kural budur. Program, @prop:rgm-macro içindeki makronun yaptığı gibi, $g$'yi çağırmadan önce her argümanı hesaplar.
 
 ::: definition def:murec-partial-recursive (Kısmi özyinelemeli fonksiyon)
 $k \ge 1$ için $\mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonları arasında, @def:prec-initial içindeki $\operatorname{zero}$, $\operatorname{succ}$ ve $\operatorname{proj}^k_i$ başlangıç fonksiyonlarını içeren ve bileşke, ilkel özyineleme ve minimizasyon altında kapalı olan en küçük sınıfın elemanlarına **kısmi özyinelemeli fonksiyonlar** (partial recursive functions) denir. Burada tanım kümeleri @prop:murec-composition-partial ile verilir.
 :::
 
+::: lean def:murec-partial-recursive
+:::
+
 Bölüm 3'te olduğu gibi, bir fonksiyon ancak ve ancak onu gösteren bir terim varsa kısmi özyinelemelidir. Terimler Bölüm 3'teki terimlerdir ve bir kural daha eklenir: $\mu y \, [\, f(x, y) = 0 \,]$ için $\operatorname{Mu}(f)$. Burada $f$ fonksiyonunun $k + 1 \ge 2$ argümanı vardır. Bölüm 3'teki $\operatorname{Rec}(a, g)$ sabit özyinelemesine gerek yoktur. $\operatorname{zero}$ ve izdüşümler en az bir argüman aldığı için, tek argümanlı bir özyineleme, `mu` paketindeki $\operatorname{pred}$ terimindeki gibi, sahte bir ilk argüman taşıyabilir.
 
 ::: definition def:murec-total-recursive (Tam özyinelemeli fonksiyon)
 Tam olan bir kısmi özyinelemeli fonksiyona **tam özyinelemeli fonksiyon** (total recursive function) denir. Gösterge fonksiyonu tam özyinelemeli olan bir yükleme *özyinelemeli* denir.
+:::
+
+::: lean def:murec-total-recursive
 :::
 
 Birçok kitap tam özyinelemeli fonksiyona *özyinelemeli fonksiyon*, gösterge fonksiyonu özyinelemeli olan bir kümeye de *özyinelemeli küme* der. Bölüm 3'ün kuralları buradaki kuralların arasında olduğu için her ilkel özyinelemeli fonksiyon tam özyinelemelidir. Ackermann-Péter fonksiyonu, @sec:murec-minimization sonundaki arama ile tam özyinelemelidir ve ilkel özyinelemeli değildir. Demek ki tam özyinelemeli fonksiyonlar daha büyük bir sınıftır.
@@ -47,6 +56,9 @@ $f \colon \mathbb{N} \to \mathbb{N}$ tam özyinelemeli ve kesin olarak artan ols
 ::: proof
 1. $(y, x) \mapsto |f(x) - y|$ fonksiyonu tam özyinelemelidir ve $f^{-1}$ onun minimizasyonudur. Kesin artan bir $f$ birebirdir. Bu yüzden $f^{-1}(y)$, varsa $f(x) = y$ olan tek $x$'tir, yoksa tanımsızdır.
 2. Kesin artan bir $f$, $x$ üzerinde tümevarımla $f(x) \ge x$ sağlar. Yani $x = y$ için $f(x) \ge y$ olur ve $g(y) = \mu x \, [\, f(x) \ge y \,]$ araması bir $x \le y$ değerinde durur. O zaman $y$, ancak ve ancak $f(g(y)) = y$ ise $f$'nin görüntü kümesindedir, çünkü $x < g(y)$ için $f(x) < y$ ve $x > g(y)$ için $f(x) > f(g(y))$ olur. Arama $y$ ile sınırlıdır. İlkel özyinelemeli bir $f$ için bu arama @def:prec-bounded-minimization içindeki sınırlı minimizasyondur ve test ilkel özyinelemelidir.
+:::
+
+::: lean prop:murec-inverse
 :::
 
 $f(x) = x^2$ için bu, karelerin üzerinde tam karekökü verir. @prop:prec-nth-prime içindeki $n$. asal olan $f(n) = p_n$ için ise bir asalın indisini, yani asallar üzerinde tanımlı olan $\mu n \, [\, p_n = y \,]$ fonksiyonunu verir.

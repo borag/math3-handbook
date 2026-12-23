@@ -1,7 +1,7 @@
 ---
 title: "Türetilmiş bir kategorinin unuttuğu"
 source: content/A10-homological-algebra/13-total-derived-functors/08-tdrf-beyond.md
-source_hash: "92cef9dc"
+source_hash: "dd067d64"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,13 +30,13 @@ Her yay üzerinde $\varepsilon$ bir nedenle, yani bir homotopi nedeniyle $0$'dı
 
 Bilgi hâlâ oradadır: $\operatorname{Hom}^\bullet(A, B)$ komplekslerindedir. Bir $\mathcal{C}$ *dg kategorisinin* nesneleri, herhangi iki nesne için bir $\operatorname{Hom}_{\mathcal{C}}(A, B)$ kompleksi ve birim morfizmalarla birlikte, $\operatorname{Hom}_{\mathcal{C}}(B, C) \otimes \operatorname{Hom}_{\mathcal{C}}(A, B) \to \operatorname{Hom}_{\mathcal{C}}(A, C)$ kompleks morfizmaları olan birleşmeli bileşkeleri vardır. $H^0(\mathcal{C})$ homotopi kategorisinin nesneleri aynıdır, morfizmaları ise $H^0(\operatorname{Hom}_{\mathcal{C}}(A, B))$ gruplarıdır. $\mathcal{C}$'nin kaydırmaları ve konileri varsa $H^0(\mathcal{C})$ üçgenlenmiş bir kategoridir.
 
-::: definition def:tdrf-enhancement (Zenginleştirme)
+::: definition def:tdrf-enhancement (Zenginleştirme) {lean="none: Mathlib has no dg categories and their enhancements"}
 Üçgenlenmiş bir $\mathcal{T}$ kategorisinin bir **dg zenginleştirme**si (dg enhancement), üçgenlenmiş kategorilerin bir $H^0(\mathcal{C}) \simeq \mathcal{T}$ denkliğiyle birlikte, kaydırmaları ve konileri olan bir $\mathcal{C}$ dg kategorisidir.
 :::
 
 Örneğin, aralarındaki $\operatorname{Hom}^\bullet_R$ kompleksleriyle birlikte, $R$-modüllerin K-injektif komplekslerini alın. @thm:dcat-unbounded gereğince bunlar $\mathsf{D}(R)$'nin bir zenginleştirmesidir. Bir zenginleştirmede koni, $0$ dereceli kapalı morfizmalar üzerinde bir funktördür ve homotopileri sakladığımızda yapıştırma işler [@keller2006].
 
-::: theorem thm:tdrf-lunts-orlov (Lunts ve Orlov)
+::: theorem thm:tdrf-lunts-orlov (Lunts ve Orlov) {lean="none: the statement uses dg categories and their enhancements, which Mathlib does not have"}
 $k$ bir cisim olsun. Bir $A$ $k$-cebirinin $\mathsf{D}(A)$ türetilmiş kategorisinin $k$-doğrusal bir zenginleştirmesi vardır ve bu, kuazi denklik farkıyla biriciktir. $k$ üzerindeki kuazi projektif bir $X$ şeması için aynısı, kuazi koherent demetlerin türetilmiş kategorisi, onun mükemmel kompleksleri ve koherent demetlerin sınırlı türetilmiş kategorisi için geçerlidir.
 :::
 

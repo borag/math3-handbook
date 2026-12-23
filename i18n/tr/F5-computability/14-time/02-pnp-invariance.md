@@ -1,7 +1,7 @@
 ---
 title: Polinom değişmezliği
 source: content/F5-computability/14-time/02-pnp-invariance.md
-source_hash: "f7dfb697"
+source_hash: "6ca24abc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Polinom zaman, birkaç şeritte ve yazmaç programlarında aynıdır, ama çarpm
 ::: definition def:pnp-time-class (Zaman sınıfları)
 Bir Turing makinesi, her $w$ kelimesinde durur ve $w \in A$ ise kafanın altında $1$, $w \notin A$ ise $0$ bırakırsa $A \subseteq \{ 0, 1 \}^*$ kümesine *karar verir*. $\mathrm{TIME}(t)$, $t_M(n) = O(t(n))$ olan tek şeritli bir $M$ makinesinin karar verdiği kümelerin sınıfıdır ve
 $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
+:::
+
+::: lean def:pnp-time-class
 :::
 
 ## Birkaç şerit

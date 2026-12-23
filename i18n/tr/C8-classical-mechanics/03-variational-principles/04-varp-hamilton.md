@@ -1,7 +1,7 @@
 ---
 title: "Hamilton ilkesi"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "e332652b"
+source_hash: "5fda990b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $(Q, L)$, Bölüm 2'deki gibi bir Lagranjiyen sistem olsun; $L$, $TQ$ üzerinde,
 $(Q, L)$'nin **etki fonksiyoneli** (action functional), her pürüzsüz $\gamma \colon [a, b] \to Q$ eğrisine şu sayıyı verir:
 $$ S(\gamma) = \int_a^b L(\gamma(t), \gamma'(t), t) \, dt , $$ {#eq:varp-action}
 Bu sayıya eğrinin etkisi denir. $\gamma$'nın uçları sabit bir varyasyonu, $\gamma_0 = \gamma$, $\gamma_s(a) = \gamma(a)$ ve $\gamma_s(b) = \gamma(b)$ olan pürüzsüz bir $(-\varepsilon, \varepsilon) \times [a, b] \to Q$, $(s, t) \mapsto \gamma_s(t)$ dönüşümüdür. Bunların her biri için $S(\gamma_s)$'nin $s = 0$'daki türevi $0$ ise $\gamma$ eğrisi $S$ için durağandır.
+:::
+
+::: lean def:varp-action
 :::
 
 Doğal bir sistem için $L = T - U$'dur. Etki, toplam enerjinin değil, kinetik enerji eksi potansiyel enerjinin integralidir. Uçlar ile $a$, $b$ anları sabit kalır ve oynatılan eğrilerin enerjisi $\gamma$'nınki olmak zorunda değildir.
@@ -36,6 +39,9 @@ $h$, $[0, T]$ üzerinde $h(0) = h(T) = 0$ olan $C^1$ fonksiyonlarını dolaşsı
 1. $T < \pi$ ise $I(h) \ge (1 - T^2/\pi^2)\int_0^T h'^2 \, dt$'dir ve $h \ne 0$ için $I(h) > 0$'dır. Etkisi en küçük olan biricik eğri harekettir.
 2. $T = \pi$ ise $I(h) \ge 0$'dır; eşitlik tam olarak $h = c\sin t$ için sağlanır.
 3. $T > \pi$ ise $I$ negatif değerler de pozitif değerler de alır. Hareket, etkiyi ne en küçük ne de en büyük yapar.
+:::
+
+::: lean prop:varp-short-minimum
 :::
 
 İspat @exr:varp-short-minimum alıştırmasıdır. $T = \pi$ durumu başka bir bakımdan da özeldir. $x(0) = 0$ olan bütün hareketler için $x(\pi) = 0$'dır. Demek ki $\pi$ süresinde $0$'ı $0$'a sonsuz sayıda hareket bağlar, $0$'ı $1$'e ise hiçbir hareket bağlamaz.

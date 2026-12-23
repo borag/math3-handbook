@@ -1,7 +1,7 @@
 ---
 title: "Bir Brown yolunun içinde bir yürüyüş"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "90555da4"
+source_hash: "c7ca3631"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -95,6 +95,9 @@ func Embed(rng *rand.Rand, u, v, h float64) (t, level float64) {
     }
 }
 ```
+:::
+
+::: lean alg:dnsk-embed
 :::
 
 $0.01$ zaman adımı ve $3$ tohumuyla $20000$ çalıştırmada $-1, 0, 2$ değerleri 0.4013, 0.4009 ve 0.1977 oranlarıyla gelir ve $\tau$'nun ortalaması 1.199'dur. Program $\tau$ olarak zaman adımının sonunu verir; bu, biraz geçtir.

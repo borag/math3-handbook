@@ -1,7 +1,7 @@
 ---
 title: Benzerlik dönüşümleri
 source: content/G2-classical-geometry/02-plane-isometries/06-ipl-similarities.md
-source_hash: "5dd8ba20"
+source_hash: "d9c0eee6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Bir fotoğrafın ve büyütülmüş hâlinin şekli aynı, boyutu farklıdır. A
 $k > 0$ olsun. Oranı $k$ olan bir **benzerlik dönüşümü** (similarity transformation), her $P$ ve $Q$ noktası için $|f(P) f(Q)| = k |PQ|$ koşulunu sağlayan bir $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ dönüşümüdür.
 :::
 
+::: lean def:ipl-similarity
+:::
+
 İzometriler, oranı $1$ olan benzerlik dönüşümleridir. İzometri olmayan en basit benzerlik dönüşümleri, düzlemi bir noktadan ölçekler.
 
 ::: definition def:ipl-dilation (Homoteti)
 $C$ bir nokta ve $k \ne 0$ bir sayı olsun. Merkezi $C$ ve çarpanı $k$ olan **homoteti** (dilation), $\delta_{C, k}(x) = C + k(x - C)$ dönüşümüdür.
+:::
+
+::: lean def:ipl-dilation
 :::
 
 $\delta_{C, k}$ homotetisi, oranı $|k|$ olan bir benzerlik dönüşümüdür. $C$'yi sabit bırakır ve her doğruyu kendisine paralel bir doğruya götürür. $k = -1$ çarpanı, $C$ etrafındaki yarım dönüş olan $\rho_{C, \pi}$ dönmesini verir.
@@ -28,6 +34,9 @@ Bir $f$ dönüşümü ancak ve ancak bir ortogonal $A$ matrisi ve bir $b$ vektö
 $f$, oranı $k$ olan bir benzerlik dönüşümüyse $g = \delta_{O, 1/k} f$ bir izometridir, dolayısıyla @thm:ipl-affine gereğince $g(x) = Ax + b'$ olur. O zaman $f = \delta_{O, k} g$ ve $f(x) = kAx + kb'$ bulunur. Karşıtı doğrudan bir hesapla görülür.
 :::
 
+::: lean prop:ipl-similarity-form
+:::
+
 Demek ki bir benzerlik dönüşümü, $\det A$'nın işaretine göre yön koruyan ya da yön değiştiren bir dönüşümdür ve açıları korur. Oranı $k \ne 1$ olan bir benzerlik dönüşümünün bir merkezi vardır.
 
 ::: theorem thm:ipl-similarity-fixed-point (Bir benzerlik dönüşümünün merkezi)
@@ -36,6 +45,9 @@ Oranı $k \ne 1$ olan bir $f$ benzerlik dönüşümünün tek bir sabit noktası
 
 ::: proof
 $f(x) = kAx + b$ yazın. Sabit nokta, $(I - kA)x = b$ denkleminin çözümüdür. $(I - kA)x = 0$ ise $\lVert x \rVert = k \lVert Ax \rVert = k \lVert x \rVert$ olur, dolayısıyla $x = 0$ bulunur. Yani $I - kA$ tersinirdir ve çözüm vardır ve tektir.
+:::
+
+::: lean thm:ipl-similarity-fixed-point
 :::
 
 $f$, oranı $k \ne 1$ ve sabit noktası $c$ olan, yön koruyan bir benzerlik dönüşümü olsun. O zaman $A = R_\theta$ ve $f(x) = c + kR_\theta(x - c)$ olur. Yani $f = \delta_{c, k} \rho_{c, \theta}$ yazılır: aynı merkezli bir dönme ile bir homoteti, ve bunlar değişmelidir. Böyle bir dönüşüme, merkezi $c$, açısı $\theta$ ve oranı $k$ olan **sarmal benzerlik** (spiral similarity) denir. @fig:ipl-spiral içindeki resim, onun bir üçgeni ve bir nokta dizisini nasıl hareket ettirdiğini gösterir.

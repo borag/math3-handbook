@@ -1,7 +1,7 @@
 ---
 title: Bloklar
 source: content/P2-statistics/11-analysis-of-variance/06-anova-blocks.md
-source_hash: "9429d850"
+source_hash: "0df0e31c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ $$ F = \Big(\frac{\overline{d}}{s_d/\sqrt b}\Big)^2 . $$
 $k = 2$ için $\overline{Y}_{1\cdot} - \overline{Y} = \frac{\overline{d}}{2}$ ve $\overline{Y}_{2\cdot} - \overline{Y} = -\frac{\overline{d}}{2}$ olur, bu yüzden $\operatorname{SS}_{\text{tr}} = 2b\frac{\overline{d}^2}{4} = \frac{b\overline{d}^2}{2}$ bulunur. $(1, j)$ biriminin artığı şudur:
 $$ Y_{1j} - \tfrac12(Y_{1j} + Y_{2j}) - \overline{Y}_{1\cdot} + \overline{Y} = \tfrac12 d_j - \tfrac12\overline{d} , $$
 $(2, j)$ biriminin artığı ise bunun negatifidir. Böylece $\operatorname{SSE} = \frac12\sum_j (d_j - \overline{d})^2 = \frac{(b - 1)s_d^2}{2}$ olur ve serbestlik derecesi $b - 1$'dir. O zaman $F = \frac{b\overline{d}^2/2}{s_d^2/2} = \frac{b\overline{d}^2}{s_d^2}$ olur.
+:::
+
+::: lean prop:anova-paired-as-block
 :::
 
 ::: example ex:anova-sleep-blocks (Student'in uyku verisi)

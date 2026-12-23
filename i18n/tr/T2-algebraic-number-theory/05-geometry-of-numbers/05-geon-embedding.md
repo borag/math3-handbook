@@ -1,7 +1,7 @@
 ---
 title: "Kanonik gömme"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/05-geon-embedding.md
-source_hash: "25291ce5"
+source_hash: "d09d9873"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:geon-embedding (Kanonik gömme)
 $K$ **sayı cisminin kanonik gömmesi** (canonical embedding of a number field), şu $j_K \colon K \to \mathbb{R}^n$ dönüşümüdür:
 $$ j_K(\alpha) = \bigl( \sigma_1(\alpha), \dots, \sigma_{r_1}(\alpha), \operatorname{Re}\sigma_{r_1+1}(\alpha), \operatorname{Im}\sigma_{r_1+1}(\alpha), \dots, \operatorname{Re}\sigma_{r_1+r_2}(\alpha), \operatorname{Im}\sigma_{r_1+r_2}(\alpha) \bigr) . $$
+:::
+
+::: lean def:geon-embedding
 :::
 
 Koordinatların sayısı $r_1 + 2r_2 = n$'dir. Dönüşüm toplamsaldır ve birebirdir. Gömmelerin başka bir sırası koordinatları permüte eder, bir çiftte başka bir seçim ise bir sanal kısmın işaretini değiştirir. Bunların hiçbiri bir hacmi değiştirmez.
@@ -31,6 +34,9 @@ $M$, $K$'nin $n$ gömmesinden her $\sigma$ için bir $(\sigma(\alpha_1), \dots, 
 $$ \det M = \pm(-2i)^{r_2}\det A, \qquad \lvert\det A\rvert = 2^{-r_2}\lvert\det M\rvert . $$ {#eq:geon-det}
 
 @prop:nrmd-square gereğince $(\det M)^2$, $\alpha_1, \dots, \alpha_n$'nin diskriminantıdır. $\omega_1, \dots, \omega_n$ bir tam taban ve $\alpha_k = \sum_l c_{kl}\omega_l$ olsun. O zaman diskriminant @prop:nrmd-change gereğince $\det(c_{kl})^2d_K$'dir ve @prop:idfn-norm-determinant gereğince $\lvert\det(c_{kl})\rvert = \operatorname{N}\mathfrak{a}$'dır. Demek ki $\lvert\det M\rvert = \sqrt{\lvert d_K\rvert} \cdot \operatorname{N}\mathfrak{a}$ olur.
+:::
+
+::: lean thm:geon-covolume
 :::
 
 Demek ki Bölüm 2'nin izlerle tanımladığı diskriminantın karekökü, $2$'nin bir kuvveti farkıyla bir hacimdir. $\mathcal{O}_K$ için @eq:geon-det eşitliğinin karesi $d_K = (-4)^{r_2}(\det A)^2$'dir. Bu, $d_K$'nin işaretinin $(-1)^{r_2}$ olduğunu yeniden gösterir.

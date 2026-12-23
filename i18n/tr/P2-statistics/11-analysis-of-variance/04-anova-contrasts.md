@@ -1,7 +1,7 @@
 ---
 title: Kontrastlar ve çoklu karşılaştırmalar
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "0fddddf8"
+source_hash: "0dcb89aa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Ayrıca $\hat\psi \pm t_{N-k,\alpha/2}\, s\sqrt{\sum_i c_i^2/n_i}$ aralığı $\
 $\hat\psi$, normal grup ortalamalarının doğrusal bir fonksiyonudur. Bu yüzden $U = \frac{\hat\psi - \psi}{\sigma\sqrt{\sum_i c_i^2/n_i}} \sim \mathcal{N}(0, 1)$ olur. @thm:anova-f-null gereğince $V = \frac{(N - k)s^2}{\sigma^2} \sim \chi^2(N - k)$ ve $V$ grup ortalamalarından, dolayısıyla $U$'dan bağımsızdır. Bu durumda $T = \frac{U}{\sqrt{V/(N - k)}}$ değişkeni, @def:sdist-t içindeki $t(N - k)$ dağılımına sahiptir.
 :::
 
+::: lean prop:anova-contrast-interval
+:::
+
 ## Ortogonal kontrastlar
 
 $\sum_i \frac{c_id_i}{n_i} = 0$ ise $c$ ve $d$ kontrastları ortogonaldir. Grup büyüklükleri eşitse bu, $c$ ve $d$ için alışılmış ortogonalliktir.
@@ -45,6 +48,9 @@ Bir $c$ kontrastı için $\mathbf{v}_c$, $\mathbb{R}^N$ içinde $i$. grubun her 
 
 1. $\operatorname{Cov}(\hat\psi_c, \hat\psi_d) = \sigma^2\mathbf{v}_c^{\mathsf T}\mathbf{v}_d = 0$. İkili normaldir, bu yüzden kestirimler bağımsızdır (@thm:sdist-mvn-independence).
 2. $\operatorname{SS}_l = \frac{(\mathbf{v}_l^{\mathsf T}\mathbf{Y})^2}{\lVert\mathbf{v}_l\rVert^2}$, $\mathbf{Y}$'nin $\mathbf{v}_l$ doğrusu üzerindeki izdüşümünün uzunluğunun karesidir. $k - 1$ tane ortogonal $\mathbf{v}_l$ vektörü, boyutu $k - 1$ olan $L$'yi gerer. Böylece $\operatorname{SS}_l$ değerlerinin toplamı, $L$ üzerindeki izdüşümün uzunluğunun karesidir ve bu $\operatorname{SSB}$'dir.
+:::
+
+::: lean prop:anova-orthogonal-contrasts
 :::
 
 ::: example ex:anova-factorial-contrasts (Azot ve potas)
@@ -85,6 +91,9 @@ $$ (\hat\psi_c - \psi_c)^2 \le \Big(\sum_i \frac{c_i^2}{n_i}\Big) \sum_i n_i(D_i
 Eşitlik, bir kontrast olan $c_i = n_i(D_i - \overline{D})$ için sağlanır. Bu yüzden şu eşitlik geçerlidir:
 $$ \max_c \frac{(\hat\psi_c - \psi_c)^2}{s^2\sum_i c_i^2/n_i} = \frac{\sum_i n_i(D_i - \overline{D})^2}{s^2} = (k - 1)F^* , $$
 Burada $F^*$, $Y_{ij} - \mu_i$ verisinin $F$ istatistiğidir. Bu veri, bütün etkilerin 0 olduğu modele uyar ve aynı $\operatorname{SSW}$'ye sahiptir. @thm:anova-f-null gereğince $F^* \sim F(k - 1, N - k)$ olur. Bütün aralıklar ancak ve ancak $F^* \le F_{k-1,N-k,\alpha}$ ise geçerlidir.
+:::
+
+::: lean thm:anova-scheffe
 :::
 
 @fig:anova-scheffe ispatı üç grup için çiziyor. İspat ayrıca şunu da gösterir: $F$ testi $H_0$'ı ancak ve ancak en az bir kontrastın Scheffé aralığı 0'ı içermiyorsa reddeder.

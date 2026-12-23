@@ -1,7 +1,7 @@
 ---
 title: "Uzun tam dizi"
 source: content/A10-homological-algebra/02-long-exact-sequences/02-lexh-sequence.md
-source_hash: "ebd1a635"
+source_hash: "b98c9fd2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $f$ ve $g$ komplekslerin morfizmaları olduğundan diyagram değişmelidir. Üst
 
 Hesap yapmak için $\delta$'ya koçevrimler cinsinden ihtiyacımız vardır. $dc = 0$ olan bir $c\colon X \to C^i$ morfizmasının bir $[c]\colon X \to H^i(C)$ sınıfı vardır. $Z^i(C) \to H^i(C)$ epi olduğundan, bir örtüden sonra her $X \to H^i(C)$ morfizması bu biçimdedir.
 
-::: proposition prop:lexh-delta-formula (Koçevrimler üzerinde bağlantı morfizması)
+::: proposition prop:lexh-delta-formula (Koçevrimler üzerinde bağlantı morfizması) {lean="none: the proof is long and is left to a later pass"}
 $c\colon X \to C^i$, $dc = 0$ eşitliğini sağlasın. $p\colon Y \to X$ bir örtü olsun ve $b\colon Y \to B^i$ ile $a\colon Y \to A^{i+1}$ şunları sağlasın:
 $$ gb = cp, \qquad fa = db . $$ {#eq:lexh-chase}
 O zaman $da = 0$ ve $\delta[c]p = [a]$ olur. Her $c$ için böyle $p$, $b$ ve $a$ vardır ve bu eşitlikler $\delta$'yı belirler.

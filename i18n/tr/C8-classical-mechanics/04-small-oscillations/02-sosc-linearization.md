@@ -1,7 +1,7 @@
 ---
 title: "Doğrusallaştırma"
 source: content/C8-classical-mechanics/04-small-oscillations/02-sosc-linearization.md
-source_hash: "e290fec4"
+source_hash: "ce2c55a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ (T_0)_{ij} = g_{ij}(0) , \qquad (U_0)_{ij} = \frac{\partial^2 U}{\partial q^i
 Kinetik ve potansiyel enerjinin $p$'deki kuadratik kısımları şunlardır:
 $$ T_2(v) = \tfrac12\, v \cdot T_0v , \qquad U_2(q) = \tfrac12\, q \cdot U_0q . $$ {#eq:sosc-quadratic}
 $L_2(q, v) = T_2(v) - U_2(q)$ fonksiyonu, $p$'deki doğrusallaştırılmış Lagranjiyendir.
+:::
+
+::: lean def:sosc-quadratic-parts
 :::
 
 Burada $q$ ve $v$, $n$ sayıdan oluşan sütunlardır. $T_0$ matrisi her zaman pozitif tanımlıdır. $U_0$ matrisi ise yalnızca simetriktir.
@@ -37,6 +40,9 @@ $$ T_0q'' + U_0q = 0 . $$ {#eq:sosc-linear}
 
 ::: proof
 @eq:lagm-natural-equations gereğince alan, $G(q)a = -\nabla U(q) - b(q, v)$ olmak üzere $Z(q, v) = (v, a(q, v))$'dir. Burada $G = (g_{ij})$'dir, $\nabla U$ kısmi türevlerin sütunudur ve $b$'nin her elemanı $b_{jk}(q)v^jv^k$ terimlerinin bir toplamıdır. $b$, $v$'ye göre kuadratik olduğundan $(0, 0)$'daki türevi $0$'dır. $G(q)a = -\nabla U(q) - b$'nin, $a = 0$ olan $(0, 0)$'da türevini alın. O zaman $a$'nın $(\delta q, \delta v)$ yönündeki türevi, $G(0)\,\delta a = -U_0\,\delta q$'nun $\delta a$ çözümüdür. $G(0) = T_0$ olduğundan bu, @eq:sosc-first-order sistemidir. $L_2$'nin Lagrange denklemleri $\frac{d}{dt}(T_0q') = -U_0q$'dur; bu, @eq:sosc-linear denklemidir.
+:::
+
+::: lean prop:sosc-linearized
 :::
 
 Demek ki hareket denklemlerini doğrusallaştırabilir ya da $L$'nin kuadratik kısmını tutabiliriz. İkinci yol daha kısadır, çünkü hiçbir hareket denklemi gerektirmez.

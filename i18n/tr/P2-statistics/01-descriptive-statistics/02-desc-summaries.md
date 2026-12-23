@@ -1,7 +1,7 @@
 ---
 title: Merkez ve yayılım
 source: content/P2-statistics/01-descriptive-statistics/02-desc-summaries.md
-source_hash: "19edff8b"
+source_hash: "285a70fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ $g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$ olsun. $n$ tek sayıysa $g$ en küç
 
 ::: proof
 Her $\lvert x_i - c \rvert$ terimi, $c < x_i$ için eğimi $-1$, $c > x_i$ için eğimi $+1$ olan, $c$'nin sürekli bir fonksiyonudur. Bu yüzden $g$ sürekli ve parça parça doğrusaldır. Bir veri değeri olmayan $c$ noktasında eğimi $L(c) - R(c)$ olur; burada $L(c)$, $c$'nin altındaki değerlerin sayısı, $R(c) = n - L(c)$ ise üstündekilerin sayısıdır. $c$'nin altında $\frac{n}{2}$'den az değer varken eğim negatiftir, $\frac{n}{2}$'den fazla değer olunca pozitiftir. $n$ tek sayıysa eğim $x_{((n+1)/2)}$ noktasında işaret değiştirir, bu yüzden $g$ bu noktaya kadar azalır ve ondan sonra artar. $n$ çiftse eğim $x_{(n/2)}$ ile $x_{(n/2+1)}$ arasında 0'dır, bu yüzden $g$ orada sabittir. Bu aralıktan önce azalır, sonra artar.
+:::
+
+::: lean prop:desc-median-minimizes
 :::
 
 @fig:desc-mean-median içindeki resim, uyku verileri için iki fonksiyonu gösteriyor. Kareler toplamı, tepe noktası $\bar{x} = 1.58$ olan bir paraboldür. Mutlak değerler toplamı, en küçük değerini $[1.3, 1.3]$ üzerinde, yani tek bir 1.3 noktasında alan kırık bir çizgidir, çünkü ortadaki iki değer eşittir.

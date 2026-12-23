@@ -1,7 +1,7 @@
 ---
 title: Bir oran
 source: content/P2-statistics/05-interval-estimation/04-cint-proportion.md
-source_hash: "2a64833f"
+source_hash: "55fd265f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ q(p) = \Bigl(1 + \frac{z^2}{n}\Bigr) p^2 - \Bigl(2\hat p + \frac{z^2}{n}\Bigr
 İkinci dereceden $q$ polinomunun kolları yukarı doğrudur, bu yüzden küme, kökleri arasındaki aralıktır; ikinci derece denkleminin kök formülüne göre kökler $c \pm h$'dir. Kısa bir hesap, diskriminantın $\frac{4z^2}{n}\bigl(\hat p(1 - \hat p) + \frac{z^2}{4n}\bigr) > 0$ olduğunu verir, yani kökler farklıdır. Son olarak $q(0) = \hat p^2 \ge 0$ ve $q(1) = (1 - \hat p)^2 \ge 0$'dır, tepe noktası $c \in (0, 1)$ içindedir, dolayısıyla iki kök de $[0, 1]$ içinde yer alır.
 :::
 
+::: lean prop:cint-wilson-solves
+:::
+
 $c$ merkezi, $\frac12$'ye doğru çekilmiş $\hat p$'dir. Minh'in tohumları için $z^2 = 3.841$ olduğundan $c = \frac{0.35 + 0.096}{1.192} = 0.374$ ve aralık $[0.181, 0.567]$ olur (@fig:cint-wilson). $n = 10$ denemede $X = 0$ için aralık $[0, 0.278]$'dir. Wald aralığı ise bu durumda $\{0\}$'dır.
 
 ::: figure fig:cint-wilson {fig=p2-cint-wilson width=1}
@@ -77,6 +80,9 @@ Her $p \in [0, 1]$ için $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alpha$
 3. $p$ sabit olsun. 2. madde gereğince $p_L(k) > p$ olan $k$ değerlerinin kümesi ya boştur ya da bir $k^* \ge 1$ için $\{k^*, \ldots, n\}$'dir. İkinci durumda $g_{k^*}(p) < g_{k^*}(p_L(k^*)) = \frac\alpha2$ olduğundan şu elde edilir:
 $$ P_p\bigl(p_L(X) > p\bigr) = P_p(X \ge k^*) = g_{k^*}(p) < \frac\alpha2 . $$
 İlk durumda bu olasılık 0'dır. $p$ arttıkça azalan $P_p(X \le k)$ ile aynı argüman $P_p(p_U(X) < p) \le \frac\alpha2$ verir. Birleşim sınırı (@thm:union-bound) gereğince aralık, $p$'yi en çok $\alpha$ olasılıkla ıskalar.
+:::
+
+::: lean thm:cint-clopper-pearson-coverage
 :::
 
 Minh'in tohumları için aralık $[0.154, 0.592]$'dir ve diğer ikisinden daha geniştir. 10 denemede 0 başarı için aralık $[0, 0.3085]$'dir, çünkü $p = 0.3085$'te $(1 - p)^{10} = 0.025$ olur.

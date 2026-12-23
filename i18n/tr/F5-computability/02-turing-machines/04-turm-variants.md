@@ -1,7 +1,7 @@
 ---
 title: Varyantlar
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "c6e8eae7"
+source_hash: "8dee05c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Birli girdiler ve çıktılar yalnızca $1$ ve $\sqcup$ kullanır; bu yüzden @d
 Her biri kendi kafası olan $k \ge 1$ şeridi ve şu biçimde bir geçiş fonksiyonu olan makineye $k$ şeritli bir **çok şeritli Turing makinesi** (multi-tape Turing machine) denir:
 $$ \delta \colon Q \times \Gamma^k \rightharpoonup \Gamma^k \times \{ \mathrm{L}, \mathrm{R}, \mathrm{S} \}^k \times Q . $$
 Bir adımda kafaların altındaki $k$ simgeyi okur, her kafanın altına bir simge yazar, her kafayı sola ya da sağa oynatır veya hiç oynatmaz ($\mathrm{S}$, kal) ve durumu değiştirir. Girdi $1$. şerittedir, diğer şeritler boştur. Çıktı @def:turm-computable tanımındaki gibi $1$. şeritten okunur ve durduğunda diğer şeritler herhangi bir şey tutabilir.
+:::
+
+::: lean def:turm-multitape
 :::
 
 İki şeritli Pal2 makinesi palindromlara doğrusal sayıda adımda karar verir. Girdiyi $2$. şeride kopyalar, $1$. şeridin kafasını başa geri götürür, sonra $1$. şeridi ileri doğru okurken $2$. şeridi geriye doğru okur ve ilerledikçe $1$. şeridi siler. Uzunluğu $n$ olan bir palindromda $3n + 4$ adım alır. Tek şeritle Pal $\frac{(n + 1)(n + 2)}{2} + 1$ adım aldı ve @fig:turm-slowdown içindeki resmin sol yarısı ikisini karşılaştırır.

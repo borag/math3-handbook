@@ -1,7 +1,7 @@
 ---
 title: Üç geometride üç yansıma
 source: content/G2-classical-geometry/12-erlangen/05-erl-three-reflections.md
-source_hash: "92d0e225"
+source_hash: "71f8ac6a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $V$, $n$ boyutlu bir gerçek vektör uzayı ve $B$, $V$ üzerinde dejenere olmay
 $v$ anizotrop olsun. $B$'nin $v$'ye göre yansıması şu doğrusal dönüşümdür:
 $$r_v(x) = x - 2 \frac{B(x, v)}{B(v, v)} v.$$
 Bu türden bir dönüşüme **formun yansıması** (reflection of a form) denir.
+:::
+
+::: lean def:erl-form-reflection
 :::
 
 $r_v$ dönüşümü $v$'yi $-v$'ye götürür ve $v^{\perp} = \{x : B(x, v) = 0\}$'nin her vektörünü sabit tutar. $B(v, v) \ne 0$ olduğundan her $x$, $\lambda = B(x, v) / B(v, v)$ ve $x'$, $v^{\perp}$ içinde olmak üzere $\lambda v + x'$ biçiminde yazılır. Böylece $r_v r_v$ birim dönüşümdür ve $\det r_v = -1$'dir. $B(r_v x, r_v y)$ ifadesini açın: ortadaki iki terim $-4 B(x, v) B(y, v) / B(v, v)$, son terim de $+4 B(x, v) B(y, v) / B(v, v)$ verir. Böylece $r_v$, $\mathrm{O}(B)$ içindedir. Standart iç çarpım için $r_v$, Householder yansımasıdır (@def:householder-reflection); $S^2$ üzerinde ise kutbu $v / |v|$ olan büyük çembere göre yansımadır (@def:sph-reflection). Lorentz formu ve uzay benzeri bir $v$ için @def:hyb-reflection tanımındaki hiperbolik yansımadır.
@@ -32,6 +35,9 @@ $x$ ve $y$, $B(x, x) = B(y, y)$ ve $B(x - y, x - y) \ne 0$ olan vektörler olsun
 
 ::: proof
 $v = x - y$ olsun. O zaman $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B(x, y) = 2 B(x, v)$ olur. Böylece $r_v(x) = x - v = y$ olur. $r_v r_v$ birim dönüşüm olduğundan $r_v(y) = x$'tir.
+:::
+
+::: lean lem:erl-reflection-moves-vector
 :::
 
 ## Tek tip ispat

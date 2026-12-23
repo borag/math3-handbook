@@ -1,7 +1,7 @@
 ---
 title: "Bir tabanın diskriminantı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/03-nrmd-basis.md
-source_hash: "7b6cd9f6"
+source_hash: "e7fe5fdd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ reviewed_by: ""
 ::: definition def:nrmd-discriminant (Bir tabanın diskriminantı)
 $K$ derecesi $n$ olan bir sayı cismi, $w_1, \dots, w_n$ de $K$'nin $\mathbb{Q}$ üzerinde bir tabanı olsun. Çarpımların izlerinin determinantına bu **tabanın diskriminantı** (discriminant of a basis) denir:
 $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\operatorname{Tr}(w_i w_j)\bigr)_{1 \le i, j \le n} . $$ {#eq:nrmd-disc}
+:::
+
+::: lean def:nrmd-discriminant
 :::
 
 Bu, bir rasyonel sayıdır. Sıfır değildir, çünkü ayrılabilir bir genişlemenin iz formu dejenere değildir (A7, @lem:intx-trace-form). Bütün $w_i$'ler $K$'nin tam sayıları ise @prop:nrmd-embeddings gereğince $\mathbb{Z}$'nin içindedir. $w_i$'lerin sırasının etkisi yoktur, çünkü bir permütasyon satırları ve sütunları aynı biçimde değiştirir.
@@ -30,6 +33,9 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\sigma_i(w_j)\bigr)^2 . $$ {
 
 ::: proof
 $S$, $i$ satırı ve $j$ sütunundaki elemanı $\sigma_i(w_j)$ olan matris olsun. $S^{\mathsf T}S$'nin $j$ satırı ve $l$ sütunundaki elemanı $\sum_i \sigma_i(w_j)\sigma_i(w_l) = \sum_i \sigma_i(w_j w_l)$'dir. Bu, @eq:nrmd-absolute gereğince $\operatorname{Tr}(w_j w_l)$'dir. Demek ki diskriminant $\det(S^{\mathsf T}S) = \det(S)^2$'dir.
+:::
+
+::: lean prop:nrmd-square
 :::
 
 $\det(S)$ sayısı irrasyonel olabilir ya da gerçek olmayabilir. $1, \sqrt 2$ için $-2\sqrt 2$, $1, i$ için ise $-2i$'dir. Kareleri $8$ ve $-4$'tür.
@@ -56,10 +62,16 @@ Demek ki $K$'nin bütün tabanlarının diskriminantlarının işareti aynıdır
 Formül A7, @eq:intx-disc-change formülüdür. @prop:nrmd-square önermesinden de çıkar, çünkü $\sigma_i(v_j)$'lerin matrisi $S P^{\mathsf T}$'dir. $\det(P)$ sayısı rasyoneldir ve sıfır değildir, dolayısıyla karesi pozitiftir. İki taban aynı alt grubu geriyorsa $P$'nin ve $P^{-1}$'in elemanları $\mathbb{Z}$'nin içindedir. Demek ki $\det(P)$, $1$ ya da $-1$'dir ve karesi $1$'dir.
 :::
 
+::: lean prop:nrmd-change
+:::
+
 Örneğin $1, 5\sqrt 3$, ikinci elemanı $5$ ile çarpılmış $1, \sqrt 3$'tür. Demek ki diskriminantı $25 \cdot 12 = 300$'dür.
 
 ::: definition def:nrmd-field-discriminant (Bir sayı cisminin diskriminantı)
 $K$'nin bir tam tabanının diskriminantına $K$ **sayı cisminin diskriminantı** (discriminant of a number field) denir. Onu $d_K$ ile yazarız.
+:::
+
+::: lean def:nrmd-field-discriminant
 :::
 
 @thm:nfld-integral-basis gereğince bir tam taban vardır ve herhangi iki tam taban aynı $\mathcal{O}_K$ grubunu gerer. Demek ki $d_K$ iyi tanımlıdır ve işareti olan, sıfırdan farklı bir tam sayıdır. $K = \mathbb{Q}$ için taban $1$'dir ve $d_{\mathbb{Q}} = 1$ olur. Karesiz bir $d \neq 0, 1$ için A7, @prop:intx-discriminant şunu verir:

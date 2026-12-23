@@ -1,7 +1,7 @@
 ---
 title: "Bir tam taban bulmak"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/06-nrmd-finding.md
-source_hash: "e492e5c1"
+source_hash: "ecba5eb3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ z a^{n-1-j} = \frac{c_ja^{n-1}}{p} + \frac{a^n}{p}\bigl(c_{j+1} + c_{j+2}a + 
 $p$, $f(x)$'in ilki dışındaki bütün katsayılarını böldüğünden $f(a) = 0$ denklemi $a^n/p \in \mathbb{Z}[a]$ verir. Demek ki $y = c_ja^{n-1}/p$, $\mathcal{O}_K$'nin içindedir ve normu bir tam sayıdır. Ama $\operatorname{N}(a)$, işaret farkıyla $f(0)$'dır ve $p$, $f(0)$'ı tam bir kez böler. Demek ki
 $$ \operatorname{N}(y) = \frac{c_j^n \operatorname{N}(a)^{n-1}}{p^n} $$
 sayısının payında $p^{n-1}$, paydasında $p^n$ vardır ve $p$, $c_j$'yi bölmez. Bu bir tam sayı değildir, çelişki.
+:::
+
+::: lean lem:nrmd-eisenstein
 :::
 
 Lemma çoğu zaman bir kaydırmadan sonra kullanılır. Her $c$ tam sayısı için $\mathbb{Z}[a] = \mathbb{Z}[a - c]$'dir ve $a - c$, $f(x + c)$'nin bir köküdür.

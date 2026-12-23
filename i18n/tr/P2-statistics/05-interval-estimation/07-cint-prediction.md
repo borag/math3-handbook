@@ -1,7 +1,7 @@
 ---
 title: Öngörü ve örneklem büyüklüğü
 source: content/P2-statistics/05-interval-estimation/07-cint-prediction.md
-source_hash: "f8651bcf"
+source_hash: "7f98d533"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \bar X_n \pm t_{n-1, \alpha/2} \, S_n \sqrt{1 + \frac1n} $$
 Yeni değer $X_{n+1}$, $(\bar X_n, S_n^2)$ ikilisinden bağımsızdır ve $\bar X_n$, $S_n^2$'den bağımsızdır (@thm:sdist-normal-sample). Böylece $X_{n+1} - \bar X_n$, ortalaması 0 ve varyansı $\sigma^2 (1 + \frac1n)$ olan normal bir değişkendir ve $\frac{(n-1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$ değişkeninden bağımsızdır. @def:sdist-t gereğince, her $\mu$ ve $\sigma$ için şu geçerlidir:
 $$ \frac{X_{n+1} - \bar X_n}{S_n \sqrt{1 + 1/n}} \sim t(n - 1) , $$
 $|\,\cdot\,| \le t_{n-1,\alpha/2}$ olayı önermedeki olaydır ve olasılığı $1 - \alpha$'dır.
+:::
+
+::: lean prop:cint-prediction
 :::
 
 ::: example ex:cint-sleep-prediction (Yeni bir hasta)

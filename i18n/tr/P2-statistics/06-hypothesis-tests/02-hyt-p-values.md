@@ -1,7 +1,7 @@
 ---
 title: P-değerleri
 source: content/P2-statistics/06-hypothesis-tests/02-hyt-p-values.md
-source_hash: "4ab4e004"
+source_hash: "9b42f867"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $\theta \in \Theta_0$ sabit olsun ve $G(t) = P_\theta(T \ge t)$ olsun. Her $t$ i
 $G$ artmayandır ve $t \to -\infty$ iken $G(t) \to 1$ olur. Bu yüzden $A = \{t : G(t) \le u\}$ kümesi ya boştur ya da $t^* = \inf A$ uç noktalı, sağa doğru bir yarı doğrudur. $A$ boşsa olasılık 0'dır. $t^* \in A$ ise $A = [t^*, \infty)$ ve $P_\theta(T \in A) = G(t^*) \le u$ olur. $t^* \notin A$ ise $A = (t^*, \infty)$ olur ve $P_\theta(T > t^*)$, $s$ değeri $A$ içinde $t^*$'a azalarak yaklaşırken $G(s)$'in limitidir; bu da en çok $u$ olan sayıların limitidir.
 
 Şimdi $T$'nin $\theta_0$ altında sürekli bir $F$ dağılım fonksiyonu olsun ve $0 < u < 1$ alalım. O zaman $G = 1 - F$ süreklidir ve $-\infty$ ile $+\infty$'da limitleri 1 ve 0'dır. Bu yüzden $A$ boş değildir, $A = [t^*, \infty)$ kapalıdır ve $t^*$'ın solunda $G > u$ olduğundan süreklilik $G(t^*) = u$ verir. Dolayısıyla her $u \in (0, 1)$ için $P_{\theta_0}(p(T) \le u) = G(t^*) = u$ olur; bu da düzgün dağılımdır.
+:::
+
+::: lean thm:hyt-p-uniform
 :::
 
 İkinci iddia, P1'deki kantil dönüşümünün başka bir biçimidir: $F$ sürekli olduğunda $F(T)$ düzgündür (@thm:quantile-transform) ve $p(T) = 1 - F(T)$'dir. Birinci iddia, $p \le \alpha$ iken reddeden bir testin, kesikli olsun olmasın her modelde $\alpha$ düzeyinde olduğunu söyler. @fig:hyt-p-uniform içindeki resim, p-değerinin dağılımını sıfır hipotezi altında ve bir alternatif altında gösterir.

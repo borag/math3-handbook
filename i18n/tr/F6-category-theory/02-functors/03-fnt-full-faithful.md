@@ -1,7 +1,7 @@
 ---
 title: Sadık ve tam funktörler
 source: content/F6-category-theory/02-functors/03-fnt-full-faithful.md
-source_hash: "c2196cef"
+source_hash: "767ef4c7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Sonlu kategoriler için tanım, her nesne çiftinde yapılan bir testtir: $x \to
 2. | $I$, $f \colon x \to y$ için $F(f)$ morfizmalarının kümesi olsun
 3. | $x \to y$ olan iki morfizmanın görüntüsü aynıysa, $F$ sadık değildir
 4. | $I$'nın eleman sayısı $\mathcal{D}(F(x), F(y))$'nin eleman sayısından azsa, $F$ tam değildir
+:::
+
+::: lean alg:fnt-full-faithful
 :::
 
 ```go file=examples/F6/functors/functors.go region=faithful

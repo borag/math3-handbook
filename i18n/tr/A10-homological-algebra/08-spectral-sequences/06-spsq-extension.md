@@ -1,7 +1,7 @@
 ---
 title: "Genişleme problemi"
 source: content/A10-homological-algebra/08-spectral-sequences/06-spsq-extension.md
-source_hash: "aefa0b23"
+source_hash: "425cb24a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Bir limit sayfası ve iki grup. İki grupta da içi dolu noktalar $F^1$ alt grub
 
 Bazen katmanlar yeter.
 
-::: proposition prop:spsq-no-extension (Katmanlar ne zaman yeter)
+::: proposition prop:spsq-no-extension (Katmanlar ne zaman yeter) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E_2^{p,q} \Rightarrow H^{p+q}$, bir $R$ halkası üzerindeki modüllerin bir spektral dizisi olsun ve $n$'yi sabitleyin.
 
 1. Bir $E_\infty^{p,n-p}$ katmanı sıfırdan farklı ve ötekilerin hepsi $0$ ise $H^n$ ona izomorftur.
@@ -40,7 +40,7 @@ Demek ki bir cisim üzerinde limit sayfasının boyutları $H^n$'yi izomorfizma 
 
 Birçok limit, kup çarpımıyla bir grubun kohomolojisi gibi, bir halkadır. Dereceli bir $H$ halkasında $F^pH^m \cdot F^{p'}H^n \subseteq F^{p+p'}H^{m+n}$ ise $H$'nin bir *çarpımsal filtrasyon*u vardır. O zaman $H$'nin çarpımı, katmanlarının bir çarpımını indükler.
 
-::: definition def:spsq-multiplicative (Çarpımları olan spektral dizi)
+::: definition def:spsq-multiplicative (Çarpımları olan spektral dizi) {lean="none: Mathlib has no spectral sequences with products"}
 Bir **çarpımsal spektral dizi** (multiplicative spectral sequence), değişmeli bir halka üzerindeki modüllerin, her sayfada birleşmeli çift doğrusal
 $$ E_r^{p,q} \times E_r^{p',q'} \to E_r^{p+p',\,q+q'} $$
 çarpımları olan bir spektral dizisidir; burada

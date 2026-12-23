@@ -1,7 +1,7 @@
 ---
 title: İskeletler
 source: content/F6-category-theory/03-equivalences/05-eqv-skeleton.md
-source_hash: "0726c2dd"
+source_hash: "c667066d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ Sonlu bir kategori için @thm:eqv-skeleton bir algoritmadır. `Classes` fonksiyo
 3. | kaynağı ve hedefi tutulmuşsa $f$'yi tutun ve ona yeni bir numara verin
 4. tutulan nesnelerin birim morfizmalarını tutulan morfizmalar olarak alın
 5. iki tutulan morfizmanın bileşkesi olarak, $\mathcal{C}$ içindeki bileşkelerinin yeni numarasını alın
+:::
+
+::: lean alg:eqv-skeleton
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=skeleton

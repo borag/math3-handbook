@@ -1,7 +1,7 @@
 ---
 title: Karar verilebilir ama uygulanabilir değil
 source: content/F5-computability/14-time/03-pnp-feasible.md
-source_hash: "61c3f5e6"
+source_hash: "7adb8ead"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Bir h.s. küme, karar verilebilir bir bağıntıda bir $y$ bulunmasını ister (
 
 ::: definition def:pnp-np (NP)
 $A \subseteq \{ 0, 1 \}^*$ için bir *doğrulayıcı* (verifier), bir $p$ polinomuyla birlikte bir $V$ makinesidir. $V$, $x \# y$ biçimindeki kelimelerden oluşan bir kümeye polinom zamanda karar verir. $x \in A$ ancak ve ancak $|y| \le p(|x|)$ olan bir $y \in \{ 0, 1 \}^*$ için $V$, $x \# y$ üzerinde $1$ cevabını veriyorsa geçerlidir. NP, bir doğrulayıcısı olan kümelerin sınıfıdır, coNP ise onların tümleyenlerinin sınıfıdır. Polinom zamanda hesaplanabilen ve ancak ve ancak $x \in A$ ise $f(x) \in B$ olan bir $f$ fonksiyonu varsa $A \le_p B$ yazarız. $B \in \mathrm{NP}$ kümesi, her $A \in \mathrm{NP}$ için $A \le_p B$ ise *NP-tam*dır. coNP-tam kümeler de aynı biçimde tanımlanır.
+:::
+
+::: lean def:pnp-np
 :::
 
 ::: proposition prop:pnp-np-sigma-one (NP, sınırlı $\Sigma_1$'dir) {lean="none: the proof is long and is left to a later pass"}

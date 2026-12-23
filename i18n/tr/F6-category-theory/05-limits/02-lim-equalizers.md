@@ -1,7 +1,7 @@
 ---
 title: Eşitleyiciler ve koeşitleyiciler
 source: content/F6-category-theory/05-limits/02-lim-equalizers.md
-source_hash: "0bab7023"
+source_hash: "7d14f16f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Sonlu kümeler için $(f(x), g(x))$ çiftlerinin ürettiği denklik bağıntıs�
 2. kaynaktaki her $x$ için:
 3. | $f(x)$ ile $g(x)$'in sınıflarını birleştirin
 4. sınıfları en küçük elemanlarının sırasına göre numaralandırın ve her elemanın sınıfını döndürün
+:::
+
+::: lean alg:lim-coeq
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=coequalizer

@@ -1,7 +1,7 @@
 ---
 title: "İdeal sayılar"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "b911b44c"
+source_hash: "91eebd30"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $K \subseteq L$ sayı cisimleri olsun. $\mathcal{O}_K$'nin bir $\mathfrak{a}$ id
 $K \subseteq L$ sayı cisimleri ve $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir kesirli ideali olsun. O zaman $\mathfrak{a}\mathcal{O}_L \cap K = \mathfrak{a}$ olur. Demek ki $\mathcal{O}_K$'nin farklı idealleri $\mathcal{O}_L$'nin farklı ideallerini üretir.
 :::
 
+::: lean lem:idfn-extension
+:::
+
 İspat @exr:idfn-extension alıştırmasıdır. Keyfî bir halka genişlemesi için lemma yanlıştır: $\mathbb{Z}$'nin sıfırdan farklı her ideali $\mathbb{Q}$ halkasının tamamını üretir.
 
 ## Her ideal için bir sayı
 
 ::: definition def:idfn-ideal-number (İdeal sayı)
 $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir ideali olsun. $K$'yi içeren bir $L$ sayı cisminin, $\mathfrak{a}\mathcal{O}_L = \beta\mathcal{O}_L$ olan bir $\beta$ tam sayısına $\mathfrak{a}$ için bir **ideal sayı** (ideal number) denir.
+:::
+
+::: lean def:idfn-ideal-number
 :::
 
 ::: theorem thm:idfn-ideal-numbers (İdealler sayı olur) {lean="none: the proof adjoins an m-th root of an element, bounds the degree of the extension and factors the ideal in the larger ring of integers, a long argument that Mathlib does not have"}

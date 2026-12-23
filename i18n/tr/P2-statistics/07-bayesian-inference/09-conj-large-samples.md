@@ -1,7 +1,7 @@
 ---
 title: "Büyük örneklemler ve Bayes faktörleri"
 source: content/P2-statistics/07-bayesian-inference/09-conj-large-samples.md
-source_hash: "d944dfdd"
+source_hash: "71474125"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ P(|p - p_0| > \varepsilon \mid K_n) \to 0 \quad \text{şu durumda: } n \to \i
 Sonsal dağılım $\operatorname{Beta}(a + K_n, b + n - K_n)$ dağılımıdır. Ortalaması $m_n$, varyansı $v_n$ olsun. Sonsal dağılıma uygulanan Chebyshev eşitsizliği (@thm:chebyshev-inequality) şunu verir:
 $$ P(|p - p_0| > \varepsilon \mid K_n) \le \frac{E((p - p_0)^2 \mid K_n)}{\varepsilon^2} = \frac{v_n + (m_n - p_0)^2}{\varepsilon^2} . $$
 Bir $\operatorname{Beta}(c, d)$ dağılımının varyansı $\frac{c}{c+d}\frac{d}{c+d}\frac{1}{c+d+1} \le \frac{1}{4(c + d + 1)}$ değerindedir. Bu yüzden $v_n \le \frac{1}{4(a + b + n + 1)} \to 0$ olur. @prop:conj-posterior-mean-weights gereğince $m_n = w_n \frac{K_n}{n} + (1 - w_n)\frac{a}{a+b}$ ve $w_n \to 1$ bulunur. Güçlü büyük sayılar yasasından (@thm:strong-law), 1 olasılıkla $\frac{K_n}{n} \to p_0$ olur, dolayısıyla $m_n \to p_0$ olur. Böylece sınır 0'a yakınsar.
+:::
+
+::: lean prop:conj-concentration
 :::
 
 Aynı sonuç, önsel dağılım gerçek değerin her komşuluğuna pozitif kütle verdiği sürece geniş bir model ve önsel dağılım sınıfı için de geçerlidir. @pit:conj-zero-prior bu koşulun neden gerektiğini gösterir.

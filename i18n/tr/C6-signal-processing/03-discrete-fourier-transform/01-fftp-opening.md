@@ -1,7 +1,7 @@
 ---
 title: "Bir spektrumu okumak"
 source: content/C6-signal-processing/03-discrete-fourier-transform/01-fftp-opening.md
-source_hash: "89a8576b"
+source_hash: "0b305a43"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $X[k]$ elemanı hangi frekansa karşılık gelir? $e^{2\pi i kn/N}$ dalgası $N$
 $F$ hızıyla $N$ örnek alınmış olsun. @eq:fftp-dft içindeki $k$ indisine, $\frac{kF}{N}$ frekansıyla birlikte, $k$ numaralı **frekans kutusu** (frequency bin) denir. Komşu kutular arasındaki uzaklık $\frac FN$'dir. Bir $\nu$ frekansının kutu cinsinden [konumu]{.idx}, tam sayı olması gerekmeyen $p = \frac{\nu N}{F}$ sayısıdır.
 :::
 
+::: lean def:fftp-bin
+:::
+
 Aralarındaki fark $F$ olan frekansların örnekleri aynıdır (@prop:smpl-folding). Bu yüzden $k > \frac N2$ kutusu, negatif $\frac{(k - N)F}{N}$ frekansına da karşılık gelir. Sonraki önerme $X[k]$ sayılarının nereden geldiğini söyler. Kaydı, öbür bütün $n \in \mathbb{Z}$ için $x[n] = 0$ alarak genişletin. Bu, [kesilmiş sinyal]{.idx}dir ve @eq:ltis-transform gereğince dönüşümü $\hat x(\omega) = \sum_{n=0}^{N-1} x[n]\, e^{-in\omega}$'dır.
 
 ::: proposition prop:fftp-bins (Kutular tek bir eğrinin örnekleridir)
@@ -26,6 +29,9 @@ $x[0], \dots, x[N-1]$, dönüşümü @eq:fftp-dft ile verilen $X$ olan bir kayı
 (b) $L \ge N$ olsun. $L - N$ sıfırla devam ettirilen $x$'in $Y$ dönüşümü için $Y[k] = \hat x\big( \frac{2\pi k}{L} \big)$'dir.
 
 (c) $x$ gerçekse, $1 \le k \le N - 1$ için $X[N - k] = \overline{X[k]}$'dir. Demek ki $X[0], \dots, X[\lfloor N/2 \rfloor]$ elemanları öbürlerinin hepsini belirler.
+:::
+
+::: lean prop:fftp-bins
 :::
 
 İspat @exr:fftp-bins alıştırmasıdır. Gerçek sinyaller için bir programın yalnızca $0$'dan $\frac N2$'ye kadar olan kutuları yazdırmasının nedeni (c) maddesidir; bunlar $0$'dan $\frac F2$ katlanma frekansına kadar olan frekanslardır.

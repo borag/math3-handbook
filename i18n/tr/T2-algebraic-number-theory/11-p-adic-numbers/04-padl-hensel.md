@@ -1,7 +1,7 @@
 ---
 title: "Hensel lemması"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/04-padl-hensel.md
-source_hash: "3ae917f0"
+source_hash: "4c3d2dc9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lvert f(a) \rvert_p < \lvert f'(a) \rvert_p^2 . $$ {#eq:padl-hensel}
 O zaman $f(x)$'in $\lvert \xi - a \rvert_p < \lvert f'(a) \rvert_p$ olan tam olarak bir $\xi \in \mathbb{Z}_p$ kökü vardır. Bu kök $\lvert \xi - a \rvert_p = \lvert f(a)/f'(a) \rvert_p$ ve $\lvert f'(\xi) \rvert_p = \lvert f'(a) \rvert_p$ eşitliklerini sağlar. $t = \lvert f(a) \rvert_p/\lvert f'(a) \rvert_p^2 < 1$ olsun. Şu dizi tanımlıdır:
 $$ a_0 = a , \qquad a_{n + 1} = a_n - \frac{f(a_n)}{f'(a_n)} $$ {#eq:padl-newton}
 ve bütün $n$'ler için $\lvert \xi - a_n \rvert_p \leq \lvert f'(a) \rvert_p\, t^{2^n}$ olur.
+:::
+
+::: lean thm:padl-hensel
 :::
 
 Buna **p-adik tam sayılar için Hensel lemması** (Hensel's lemma for p-adic integers) denir. En sık karşılaşılan durum $\lvert f'(a) \rvert_p = 1$'dir. O zaman varsayım, $a$'nın $p$ modülünde bir kök olduğunu ve $f'(a) \not\equiv 0 \pmod p$ olduğunu söyler (N3, @exr:cmpl-hensel-lemma).

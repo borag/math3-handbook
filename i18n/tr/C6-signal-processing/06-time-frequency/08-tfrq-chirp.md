@@ -1,7 +1,7 @@
 ---
 title: "Bir andaki frekans"
 source: content/C6-signal-processing/06-time-frequency/08-tfrq-chirp.md
-source_hash: "dd38c6d3"
+source_hash: "80ad51a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ $f(t) = e^{\pi i c t^2}$ olsun.
 $$ \frac{1}{16\pi^2\sigma^2} + c^2 \sigma^2 . $$ {#eq:tfrq-ridge}
 :::
 
+::: lean prop:tfrq-chirp
+:::
+
 Demek ki bir Gauss penceresi için her andaki en büyük değer, cıvıltının frekansının $\xi = cx$ doğrusu üzerindedir. 1\. maddenin nedeni şudur. $t = x + s$ ile üs $\pi c t^2 - 2\pi t \xi = (\pi c x^2 - 2\pi x \xi) + \pi c s^2 - 2\pi s (\xi - cx)$ olur, dolayısıyla şu geçerlidir:
 $$ |V_g f(x, \xi)| = \Big| \int_{\mathbb{R}} e^{\pi i c s^2} \, \overline{g(s)} \, e^{-2\pi i s (\xi - cx)} \, ds \Big| . $$ {#eq:tfrq-chirp-stft}
 @exr:tfrq-chirp, karmaşık bir Gauss fonksiyonunun dönüşümüyle, 2. maddeyi ister.
@@ -61,6 +64,9 @@ Spektrogram pencereye bağlıdır. Sinyalin kendisi kendi penceresi olarak iş g
 ::: definition def:tfrq-wigner (Wigner dağılımı)
 $f \in L^2(\mathbb{R})$'nin **Wigner dağılımı** (Wigner distribution) şudur:
 $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big( x - \tfrac s2 \big)} \, e^{-2\pi i s \xi} \, ds . $$ {#eq:tfrq-wigner}
+:::
+
+::: lean def:tfrq-wigner
 :::
 
 Cauchy-Schwarz eşitsizliği gereğince integral yakınsar ve $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$'dir. $s \to -s$ yerine koyması eşleniği verir, dolayısıyla $W_f$ gerçektir. Cıvıltı için, biçimsel olarak, integralin içindeki çarpım $e^{2\pi i c x s}$'dir ve $W_f$, $\xi = cx$ doğrusu üzerindeki deltadır. Bu, hiçbir pencere olmadan, kusursuz keskindir.

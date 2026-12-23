@@ -1,7 +1,7 @@
 ---
 title: "Hochschild kohomolojisi"
 source: content/A10-homological-algebra/07-lie-hochschild/06-lieh-hochschild.md
-source_hash: "96416b3b"
+source_hash: "909559a5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ buna **birleşmeli cebirin zarf cebiri** (enveloping algebra of an associative a
 $M$ çift modülü için $C^n(A, M) = \operatorname{Hom}_k(A^{\otimes n}, M)$, $n$-doğrusal dönüşümlerin uzayı olsun ve şunu koyun:
 $$ \begin{aligned} (bf)(a_1, \dots, a_{n+1}) = {} & a_1 f(a_2, \dots, a_{n+1}) + \sum_{i=1}^{n} (-1)^i f(\dots, a_ia_{i+1}, \dots) \\ & + (-1)^{n+1} f(a_1, \dots, a_n)\,a_{n+1} . \end{aligned} $$ {#eq:lieh-b}
 
-::: definition def:lieh-hochschild (Hochschild kohomolojisi)
+::: definition def:lieh-hochschild (Hochschild kohomolojisi) {lean="none: Mathlib has no Hochschild cohomology"}
 $A$'nın $M$'de değerli **Hochschild kompleksi** (Hochschild complex), $b$ diferansiyeliyle $C^\bullet(A, M)$'dir. Bunun kohomolojisi $HH^n(A, M)$ **Hochschild kohomolojisi**dir (Hochschild cohomology). $HH^n(A, A)$ için $HH^n(A)$ yazarız.
 :::
 
@@ -23,7 +23,7 @@ $n = 0$ için formül $(bm)(a) = am - ma$'dır. $n = 1$ ve $n = 2$ için şunlar
 $$ \begin{aligned} (bf)(a_1, a_2) &= a_1f(a_2) - f(a_1a_2) + f(a_1)a_2 , \\ (bf)(a_1, a_2, a_3) &= a_1f(a_2, a_3) - f(a_1a_2, a_3) + f(a_1, a_2a_3) - f(a_1, a_2)a_3 . \end{aligned} $$ {#eq:lieh-b-low}
 İkinci satır, açılıştaki @eq:lieh-opening-cocycle koşuludur.
 
-::: theorem thm:lieh-ext (Hochschild kohomolojisi Ext'tir)
+::: theorem thm:lieh-ext (Hochschild kohomolojisi Ext'tir) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $b^2 = 0$'dır ve her $n$ için $HH^n(A, M) \cong \operatorname{Ext}^n_{A^e}(A, M)$'dir.
 :::
 
@@ -43,11 +43,11 @@ $a \mapsto am - ma$ kosınırları iç türetmelerdir. Demek ki Lie cebirlerinde
 
 ## Ayrılabilir cebirler
 
-::: definition def:lieh-separable (Ayrılabilir cebir)
+::: definition def:lieh-separable (Ayrılabilir cebir) {lean="none: the definition is left to a later pass, with the results that use it"}
 $A$ projektif bir $A^e$-modülü ise $A$ cebirine $k$ üzerinde bir **ayrılabilir cebir** (separable algebra) denir. $A$ ayrılabilirdir de deriz.
 :::
 
-::: theorem thm:lieh-separable (Ayrılabilir cebirler)
+::: theorem thm:lieh-separable (Ayrılabilir cebirler) {lean="none: the statement uses separable algebras, which Mathlib does not have"}
 Aşağıdaki koşullar birbirine denktir.
 
 1. $A$ ayrılabilirdir.
@@ -73,7 +73,7 @@ $\mu\colon A \otimes_k A \to A$ çarpım olsun. Bu, çift modüllerin örten bir
 4. $k$'nin karakteristiği $p$ olsun ve $t \in k$'nin $k$'de $p$. dereceden kökü olmasın. O zaman $K = k[x]/(x^p - t)$ bir cisimdir. $d/dx$ türevi $x^p - t$'yi $0$'a götürür, dolayısıyla $K$'nin bir türetmesidir. $0$ değildir, dolayısıyla iç türetme değildir. Demek ki $K$ ayrılabilir değildir.
 :::
 
-::: proposition prop:lieh-separable-semisimple (Ayrılabilir cebirler yarı basittir)
+::: proposition prop:lieh-separable-semisimple (Ayrılabilir cebirler yarı basittir) {lean="none: the statement uses separable algebras, which Mathlib does not have"}
 Ayrılabilir bir cebir yarı basit bir halkadır. $k$ cebirsel kapalı ise sonlu boyutlu her yarı basit cebir ayrılabilirdir.
 :::
 

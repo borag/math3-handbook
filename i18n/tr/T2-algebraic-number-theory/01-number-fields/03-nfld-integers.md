@@ -1,7 +1,7 @@
 ---
 title: "Tam sayılar halkası"
 source: content/T2-algebraic-number-theory/01-number-fields/03-nfld-integers.md
-source_hash: "1dc82b00"
+source_hash: "532c5429"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}$'nun tam sayıları, katsayıları tam sayı olan monik polinomları
 
 ::: definition def:nfld-ring-of-integers (Tam sayılar halkası)
 $K$ bir sayı cismi olsun. $\mathbb{Z}$'nin $K$ içindeki [[integral-closure|tam kapanışına]] $K$'nin $\mathcal{O}_K$ **tam sayılar halkası** (ring of integers) denir. Elemanları, monik bir $g \in \mathbb{Z}[x]$ polinomu için $g(\alpha) = 0$ olan $\alpha \in K$ elemanlarıdır. Bunlara $K$'nin tam sayıları deriz.
+:::
+
+::: lean def:nfld-ring-of-integers
 :::
 
 $\mathbb{Z}[x]$ içindeki monik bir polinomun kökü olan bir karmaşık sayıya çoğu zaman cebirsel tam sayı denir. Demek ki $\sqrt 2$, $i$, $\zeta_5$ ve $\sqrt 2 + \sqrt 3$, önceki kısmın polinomları gereğince cebirsel tam sayılardır. $\alpha$'nın bu özelliği, onu içeren $K$ cismine bağlı değildir. Kuşkuya yer bırakmamak için $\mathbb{Z}$'nin elemanlarına rasyonel tam sayılar da denir.
@@ -28,6 +31,9 @@ Bir $K$ sayı cisminin bir $\alpha$ elemanı ancak ve ancak $\mathbb{Q}$ üzerin
 $m_\alpha \in \mathbb{Z}[x]$ ise $m_\alpha$, katsayıları tam sayı olan ve kökü $\alpha$ olan monik bir polinomdur, dolayısıyla $\alpha \in \mathcal{O}_K$ olur. Tersine, $\mathbb{Z}$ bir tek türlü çarpanlama bölgesidir, dolayısıyla tam kapalıdır (A7, @prop:intx-ufd-normal). O zaman A7, @lem:intx-minpoly, $\mathbb{Z}$ üzerinde tam olan bir elemanın minimal polinomunun $\mathbb{Z}[x]$ içinde bulunduğunu söyler.
 :::
 
+::: lean prop:nfld-minimal-polynomial
+:::
+
 @exr:nfld-minpoly ikinci yarıyı A7 olmadan, Gauss lemmasından ispatlar. Önerme, bir programın çalıştırabileceği bir test verir: @alg:nfld-arithmetic ile $m_\alpha$'yı bulun ve paydalarına bakın. $\alpha = \sqrt 2/2$ için minimal polinom $x^2 - \tfrac12$'dir, dolayısıyla $\alpha$ bir tam sayı değildir.
 
 ::: proposition prop:nfld-fractions (Tam sayılar ve kesirler)
@@ -44,6 +50,9 @@ $K$ bir sayı cismi olsun.
 2. İlk iddia, $A = \mathbb{Z}$ için A7, @lem:intx-denominators lemmasıdır; oradaki tam sayı negatifse işaretini değiştirin. $K = \mathbb{Q}(\alpha)$ ve $\alpha = \beta/m$ ise $K = \mathbb{Q}(\beta)$ olur.
 3. Bu, $\mathbb{Z} \subseteq \mathcal{O}_K \subseteq \mathcal{O}_K[\alpha]$ için A7, @prop:intx-tower önermesinin 4. maddesidir.
 4. $\beta \neq 0$, $I$ idealinin içinde olsun ve minimal polinomu $x^d + a_1x^{d-1} + \dots + a_d$ olsun. Bütün $a_i$'ler $\mathbb{Z}$'nin içindedir ve $a_d \neq 0$'dır, çünkü polinom indirgenemezdir ve $\beta \neq 0$'dır. O zaman $a_d = -\beta(\beta^{d-1} + a_1\beta^{d-2} + \dots + a_{d-1})$, $\beta\mathcal{O}_K \subseteq I$'nın içindedir, $\lvert a_d \rvert$ de öyledir.
+:::
+
+::: lean prop:nfld-fractions
 :::
 
 ::: pitfall pit:nfld-monic (Paydaların büyüklüğüne değil, minimal polinoma bakın)

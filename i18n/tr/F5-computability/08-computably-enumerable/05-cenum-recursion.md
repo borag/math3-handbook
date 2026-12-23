@@ -1,7 +1,7 @@
 ---
 title: Özyineleme teoremi
 source: content/F5-computability/08-computably-enumerable/05-cenum-recursion.md
-source_hash: "40092911"
+source_hash: "1c1c05a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir derleyici, bir en iyileyici ve bir programa sayaç ekleyen program, programl
 
 ::: theorem thm:cenum-recursion (Kleene özyineleme teoremi)
 Her tam hesaplanabilir $f \colon \mathbb{N} \to \mathbb{N}$ için $\varphi_{f(e)} = \varphi_e$ olacak şekilde bir $e$ vardır.
+:::
+
+::: lean thm:cenum-recursion
 :::
 
 Böyle bir $e$, $f$'nin bir *sabit noktasıdır*. Bu, sayıların değil fonksiyonların sabit noktasıdır: $f(e) = e + 1$ için sabit sayı yoktur, ama onun her $e$ sabit noktası için $P_e$ ile $P_{e + 1}$ aynı fonksiyonu hesaplar.
@@ -68,6 +71,9 @@ Her tam hesaplanabilir $f \colon \mathbb{N}^2 \to \mathbb{N}$ için, tam hesapla
 
 ::: proof
 $P_b$, $(y, x)$ girdisinde $f(d(x), y)$ çıktısını versin ve $v(y) = s^1_1(b, y)$ olsun. O zaman $v(y)$, $x \mapsto f(d(x), y)$ fonksiyonunun bir indisidir. $n(y) = d(v(y))$ olsun. @eq:cenum-d eşitliğinden $\varphi_{n(y)} = \varphi_{\varphi_{v(y)}(v(y))} = \varphi_{f(n(y), y)}$ bulunur.
+:::
+
+::: lean prop:cenum-parameters
 :::
 
 Kleene'nin makalesinde başka bir biçim daha vardır: her kısmi hesaplanabilir $\psi(z, x)$ için $\varphi_e(x) \simeq \psi(e, x)$ olacak şekilde bir $e$ vardır (@exr:cenum-kleene1938). Mathlib bunu `Nat.Partrec.Code.fixed_point₂` olarak içerir. Bu biçim, bir programın kendi indisine başvurmasını sağlar. Bir program tanımlamak için “$x$ girdisinde $e$ benim kendi numaram olsun, sonra ...” yazılabilir ve teorem $e$'yi sağlar.

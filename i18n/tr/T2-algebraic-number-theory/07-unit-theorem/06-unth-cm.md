@@ -1,7 +1,7 @@
 ---
 title: "CM cisimleri"
 source: content/T2-algebraic-number-theory/07-unit-theorem/06-unth-cm.md
-source_hash: "a3970bfd"
+source_hash: "146fd79d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}(\sqrt2)$ ve $\mathbb{Q}(\sqrt2, i)$ cisimlerinin dereceleri $2$ ve $
 
 ::: definition def:unth-cm (CM cismi)
 Hiç gerçek gömmesi olmayan ve [[totally-real-field|tümüyle gerçek]] bir $K^+$ cisminin derecesi $2$ olan bir genişlemesi olan bir $K$ sayı cismine **CM cismi** (CM field) denir.
+:::
+
+::: lean def:unth-cm
 :::
 
 Her sanal kuadratik cisim, $K^+ = \mathbb{Q}$ ile bir CM cismidir. Harfler *complex multiplication* (karmaşık çarpım) sözünün kısaltmasıdır; bu, sanal kuadratik cisimlerin ortaya çıktığı eliptik eğrilerle başlayan bir teoridir. $K^+$'nın derecesi $m$ ise $K$'nin derecesi $2m$ ve imzası $(0, m)$'dir. Demek ki her iki cismin birim rankı $m - 1$'dir.
@@ -23,6 +26,9 @@ $K$ bir CM cismi, $E = \mathcal{O}_K^{\times}$ ve $E^+ = \mathcal{O}_{K^+}^{\tim
 
 1. Her $u \in E$ için $u/\bar u$ oranı bir birim köktür.
 2. $[E : \mu_KE^+]$ indeksi $1$ ya da $2$'dir. Ancak ve ancak bir $u \in E$ için $u/\bar u$, $\mu_K$'de bir kare değilse $2$'dir.
+:::
+
+::: lean prop:unth-cm
 :::
 
 İspat @exr:unth-cm alıştırmasıdır. 1\. madde Kronecker teoremidir, çünkü $u/\bar u$'nun mutlak değeri her gömmede $1$'dir. 2\. madde, $E$'den $\mu_K$'ye giden $u \mapsto u/\bar u$ homomorfizmasını inceler. Demek ki bütün birimler, bir $2$ çarpanı farkıyla, gerçek alt cisimden ve birim köklerden gelir. Genel olarak bu türden hiçbir şey doğru değildir. $\mathbb{Q}(\sqrt2, \sqrt3)$ cisminin birim rankı $3$, $\mathbb{Q}(\sqrt2)$'nin birim rankı ise $1$'dir.

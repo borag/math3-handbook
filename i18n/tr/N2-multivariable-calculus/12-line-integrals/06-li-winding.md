@@ -1,7 +1,7 @@
 ---
 title: Açı alanı ve dolanım sayısı
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "272d7257"
+source_hash: "81311701"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ $\mathbf{A}$ açı alanı $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde kapa
 
 ::: proof
 $\mathbf{A}$'nın kapalı olduğunu yukarıda gösterdik. $\mathbf{A}$ korunumlu olsaydı, @thm:gradient-theorem gereğince her kapalı eğri boyunca eğrisel integrali 0 olurdu. @eq:li-angle-circle gereğince birim çember boyunca eğrisel integrali $2\pi$'dir.
+:::
+
+::: lean prop:angle-form-not-exact
 :::
 
 Demek ki @thm:poincare-lemma, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde geçerli değildir. Deliği olmayan bir kümede alanın bir potansiyeli vardır ve bu potansiyel kutupsal koordinatların açısıdır. Alanın adı da buradan gelir.

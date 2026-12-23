@@ -1,7 +1,7 @@
 ---
 title: "Bir modül, üç halka"
 source: content/A10-homological-algebra/03-resolutions/01-resl-opening.md
-source_hash: "16f82f56"
+source_hash: "a44827f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \cdots \to \mathbb{Z}/4 \xrightarrow{\ 2\ } \mathbb{Z}/4 \xrightarrow{\ 2\ } 
 $$ d_1(a, b) = 2a + (1 - g)b, \qquad d_n(a, b) = \bigl(-(1 \mp g)a,\ 2a + (1 \pm g)b\bigr) \quad (n \geq 2) . $$ {#eq:resl-over-zc2}
 yazarız. Üst işaretler $n$'nin çift sayı, alt işaretler $n$'nin tek sayı olduğu durum için geçerlidir. $(1 - g)(1 + g) = 1 - g^2 = 0$ olduğundan $d_1d_2 = 0$ ve $d_{n}d_{n+1} = 0$ olur.
 
-::: proposition prop:resl-three-rings (Üçüncü satır tamdır)
+::: proposition prop:resl-three-rings (Üçüncü satır tamdır) {lean="none: the proof is long and is left to a later pass"}
 @eq:resl-over-zc2 dönüşümleriyle $\cdots \to P_2 \to P_1 \to P_0 \to \mathbb{Z}/2 \to 0$ dizisi tamdır.
 :::
 

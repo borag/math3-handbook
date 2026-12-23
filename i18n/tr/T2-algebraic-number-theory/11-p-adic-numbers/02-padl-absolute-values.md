@@ -1,7 +1,7 @@
 ---
 title: "Bir cisim üzerindeki mutlak değerler"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/02-padl-absolute-values.md
-source_hash: "27117a7b"
+source_hash: "2d520d59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $F$ bir cisim olsun. $F$ üzerindeki bir mutlak değer, yani bir **cisim üzerin
 3. $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$.
 
 Bütün $x \neq 0$ için $\lvert x \rvert = 1$ ise ona *aşikâr* denir. Daha güçlü olan $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$ kuralını sağlıyorsa ona **Arşimetçi olmayan mutlak değer** (nonarchimedean absolute value) denir. Aksi hâlde ona *Arşimetçi* denir.
+:::
+
+::: lean def:padl-absolute-value
 :::
 
 2\. kural $\lvert 1 \rvert = 1$ ve $\lvert {-1} \rvert = 1$ verir, dolayısıyla $\lvert x - y \rvert$, $F$ üzerinde bir uzaklıktır. Arşimetçi olmayan bir mutlak değer için bu uzaklık bir [[ultrametric|ultrametriktir]]. Onun bir olgusunu sürekli kullanıyoruz (N3, @prop:ms-p-adic-rules):
@@ -46,6 +49,9 @@ $\lvert x \rvert$ bir mutlak değer ve $0 < s \leq 1$ ise $\lvert x \rvert^s$ de
 $F$ üzerindeki iki mutlak değere, $\lvert x \rvert_1 = \lvert x \rvert_2^s$ eşitliğini bütün $x \in F$ için sağlayan bir $s > 0$ varsa *denk* denir. $K$ bir sayı cismi olsun. $K$ üzerindeki aşikâr olmayan denk mutlak değerlerin bir sınıfına $K$'nin bir yeri, yani bir **sayı cisminin yeri** (place of a number field) denir.
 :::
 
+::: lean def:padl-place
+:::
+
 ::: pitfall pit:padl-square
 Bir mutlak değerin her kuvvetinin bir mutlak değer olduğu doğru değildir. Alışılmış mutlak değerin karesi 3. kuralı sağlamaz, çünkü $\lvert 1 + 1 \rvert^2 = 4 > 1 + 1$'dir. Bu kareyle @sec:padl-places kısmında karşılaşacağız.
 :::
@@ -56,6 +62,9 @@ Bir $F$ cismi üzerindeki, aşikâr olmayan $\lvert x \rvert_1$ ve $\lvert x \rv
 1. bu mutlak değerler denktir;
 2. $F$'deki bir dizi, birincisi için ancak ve ancak ikincisi için $0$'a yakınsıyorsa $0$'a yakınsar;
 3. $\lvert x \rvert_1 < 1$ olan her $x \in F$ için $\lvert x \rvert_2 < 1$'dir.
+:::
+
+::: lean prop:padl-equivalent
 :::
 
 1'den 2'ye adım tanımdan çıkar. 2'den 3'e adım $x, x^2, x^3, \dots$ dizisini kullanır. 3'ten 1'e adım @exr:padl-equivalent alıştırmasıdır.
@@ -69,6 +78,9 @@ $\lvert x \rvert$, $\mathbb{Q}$ üzerinde aşikâr olmayan bir mutlak değer ols
 2. öyle tek bir $p$ asalı ve tek bir $s > 0$ vardır ki bütün $x \in \mathbb{Q}$ için $\lvert x \rvert = \lvert x \rvert_p^s$ olur.
 
 Demek ki $\mathbb{Q}$'nun yerleri $\infty$ ve asallardır.
+:::
+
+::: lean thm:padl-ostrowski
 :::
 
 Buna **Ostrowski teoremi** (Ostrowski's theorem) denir. 2. kural gereğince pozitif $n$ tam sayıları için $\lvert n \rvert$'yi bulmak yeterlidir. İspatın, @prop:padl-nonarchimedean önermesinin ayırdığı iki durumu vardır.
@@ -98,6 +110,9 @@ $\mathbb{Q}$'nun yerlerinde $\frac{12}{35}$ sayısı, logaritmik bir ölçekte. 
 ::: proposition prop:padl-product (Çarpım formülü)
 $x$ sıfırdan farklı bir rasyonel sayı olsun. O zaman sonlu sayıda asal dışında bütün $p$ asalları için $\lvert x \rvert_p = 1$'dir ve şu geçerlidir:
 $$ \lvert x \rvert_\infty \cdot \prod_p \lvert x \rvert_p = 1 . $$ {#eq:padl-product}
+:::
+
+::: lean prop:padl-product
 :::
 
 Buna **çarpım formülü** (product formula) denir. Bu, $x$'in tek türlü çarpanlamasının başka bir biçimidir (@exr:padl-product). Bir rasyonel sayının bütün yerlerde küçük olamayacağını söyler. $\lvert p \rvert_p = p^{-1}$ kuvvetlerinin tam olarak böyle seçilmesinin nedeni budur: $\infty$'da alışılmış mutlak değeri tutarsak $s$ üslerinin başka her seçimi formülü bozar.

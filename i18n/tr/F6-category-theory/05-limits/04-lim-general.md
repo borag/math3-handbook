@@ -1,7 +1,7 @@
 ---
 title: Bir diyagramın limiti
 source: content/F6-category-theory/05-limits/04-lim-general.md
-source_hash: "e490004c"
+source_hash: "c9ed12c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -120,6 +120,9 @@ Bir kospan için bu, @ex:lim-pullbacks örneğindeki lif çarpımını verir. Pa
 6. | | | $k + 1$ nesnesindeki bileşeni doldurun
 :::
 
+::: lean alg:lim-finset
+:::
+
 ```go file=examples/F6/finlim/finlim.go region=limit
 var fill func(k int)
 fill = func(k int) { // the entries x_0, ..., x_{k-1} are fixed and compatible
@@ -153,6 +156,9 @@ Arama @prop:lim-set önermesini kullanır, dolayısıyla cevabının yine de @de
 1. tepe nesnesi $\{0, \dots, t - 1\}$ olan, $D$ üzerindeki her $q$ konisi için:
 2. | her $i$ nesnesi için $p_i \circ u = q_i$ olan, tepe nesnesinden $L$'ye giden $u$ fonksiyonlarını sayın
 3. | sayı $1$ değilse $(L, p)$'nin bir limit olmadığını bildirin
+:::
+
+::: lean alg:lim-check
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=check

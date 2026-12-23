@@ -1,7 +1,7 @@
 ---
 title: Dualite
 source: content/G2-classical-geometry/08-projective-plane/04-rpp-duality.md
-source_hash: "a4f1421f"
+source_hash: "5cdc181a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ P1 ve P2 aksiyomları yalnızca “nokta” ve “doğru” sözcüklerinde birb
 $\Pi$ projektif düzleminin duali, noktaları $\Pi$'nin doğruları ve doğruları $\Pi$'nin noktaları olan $\Pi^*$ yapısıdır. $P$ noktası $\Pi$ içinde $\ell$ doğrusu üzerindeyse, $\Pi^*$'nin $\ell$ noktası $\Pi^*$'nin $P$ doğrusu üzerinde yer alır.
 :::
 
+::: lean def:rpp-dual-plane
+:::
+
 ::: theorem thm:rpp-duality (Dualite ilkesi)
 Bir projektif düzlemin duali bir projektif düzlemdir. Dolayısıyla noktalar, doğrular ve geliş hakkındaki bir önerme P1, P2 ve P3'ten çıkıyorsa, onun dual önermesi de bunlardan çıkar. Dual önermede nokta ile doğru sözcükleri, “üzerinde yer alır” ile “içinden geçer” ifadeleri, “doğrusal” ile “noktadaş” sözcükleri yer değiştirir.
 :::
@@ -20,6 +23,9 @@ Bir projektif düzlemin duali bir projektif düzlemdir. Dolayısıyla noktalar, 
 $\Pi^*$ içinde P1 aksiyomu, $\Pi$'nin birbirinden farklı iki doğrusunun tek bir noktada kesiştiğini söyler. Bu, $\Pi$ için P2'dir. Aynı biçimde $\Pi^*$ için P2, $\Pi$ için P1'dir. P3 için, $\Pi$'nin, hiçbir üçü bir noktadan geçmeyen dört doğrusuna ihtiyacımız var. $A$, $B$, $C$, $D$, $\Pi$ için P3'ün dört noktası olsun ve $AB$, $BC$, $CD$, $DA$ doğrularını alalım. Bunların herhangi üçü, dört noktadan birinde kesişen iki doğru içerir ve üçüncü doğru bu noktadan geçmez. Örneğin $AB$ ve $BC$ doğruları $B$'de kesişir ve $B$, $CD$ ya da $DA$ üzerinde değildir, çünkü dört noktanın hiçbir üçü doğrusal değildir.
 
 Şimdi $S$, aksiyomlardan ispatlanmış bir önerme olsun. Onun ispatı her projektif düzlemde, özellikle $\Pi^*$ içinde geçerlidir. $\Pi$'nin sözcükleriyle $\Pi^*$ içinde okunduğunda, $\Pi^*$ için $S$ önermesi, $\Pi$ için dual önermedir.
+:::
+
+::: lean thm:rpp-duality
 :::
 
 Buna **projektif dualite** (projective duality) denir. Bir teoremin ispatı, dual teoremini de hiçbir ek çaba olmadan ispatlar.

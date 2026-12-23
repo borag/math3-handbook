@@ -1,7 +1,7 @@
 ---
 title: Projektif olan ama serbest olmayan bir ideal
 source: content/A6-modules/03-projective-modules/04-proj-ideal.md
-source_hash: "ac336ef0"
+source_hash: "34f5d522"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $\psi$ dönüşümü, $I$'nın tanımı gereğince örtendir. $\varphi$ dönüş
 $$ \tfrac{1 - \sqrt{-5}}{2}\,x = (1 - \sqrt{-5})u + 3v , $$
 çünkü $(1 - \sqrt{-5})(1 + \sqrt{-5}) = 6$. İki dönüşüm de $R$-doğrusaldır.
 
-::: theorem thm:proj-ideal-not-free (Serbest olmayan bir projektif ideal)
+::: theorem thm:proj-ideal-not-free (Serbest olmayan bir projektif ideal) {lean="none: the proof needs arithmetic in the ring ℤ[√-5], a long computation that is not in Lean yet"}
 $R = \mathbb{Z}[\sqrt{-5}]$ ve $I = (2, 1 + \sqrt{-5})$ olsun.
 
 1. $\psi\varphi = \mathrm{id}_I$ olur, bu yüzden $R^2 \cong I \oplus \ker \psi$ ve $I$ projektiftir.
@@ -52,7 +52,7 @@ $$ e = \begin{pmatrix} -2 & -1 - \sqrt{-5} \\ 1 - \sqrt{-5} & 3 \end{pmatrix} . 
 
 $\mathbb{Z}[\sqrt{-5}]$ halkası, $\mathbb{Q}(\sqrt{-5})$ cisminin tam sayılar halkasıdır. Steinitz, bu tür halkalar üzerindeki bütün sonlu üreteçli projektif modülleri tanımladı [@steinitz1911]. Teoremini ispatsız veriyoruz. A7 onu Dedekind bölgeleri için ispatlar ve T2 onu kullanır.
 
-::: theorem thm:proj-steinitz (Steinitz)
+::: theorem thm:proj-steinitz (Steinitz) {lean="none: the Steinitz classification of modules over a Dedekind domain is not in Mathlib"}
 $R$, bir sayı cisminin tam sayılar halkası olsun.
 
 1. Sıfırdan farklı $J$ ve $J'$ idealleri için $J \oplus J' \cong R \oplus JJ'$.

@@ -1,14 +1,14 @@
 ---
 title: "Bir bileşkenin türetilmiş funktörleri"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/03-grss-theorem.md
-source_hash: "297fdfbb"
+source_hash: "16362786"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 ## Teorem
 
-::: theorem thm:grss-grothendieck (Grothendieck spektral dizisi)
+::: theorem thm:grss-grothendieck (Grothendieck spektral dizisi) {lean="none: Mathlib has no the Grothendieck spectral sequence"}
 $F\colon \mathcal{A} \to \mathcal{B}$ ve $G\colon \mathcal{B} \to \mathcal{C}$, Abel kategorileri arasında soldan tam funktörler olsun ve $\mathcal{A}$ ile $\mathcal{B}$'de yeterince injektif nesne bulunsun. $F$'nin injektif nesneleri $G$-asiklik nesnelere gönderdiğini varsayın. $\mathcal{A}$'nın her $A$ nesnesi için
 $$ E_2^{p,q} = (R^pG)(R^qF(A)) \Rightarrow R^{p+q}(GF)(A) , $$ {#eq:grss-grothendieck}
 biçiminde, $2$. sayfadan itibaren $A$'ya göre doğal olan bir birinci bölge spektral dizisi vardır.
@@ -36,7 +36,7 @@ $F$ iki yandan tamsa yalnızca $q = 0$ satırı vardır ve $R^n(GF)(A) \cong (R^
 
 ## Kenarlar ve beş terim
 
-::: proposition prop:grss-edges (Alt köşe)
+::: proposition prop:grss-edges (Alt köşe) {lean="none: the statement uses the Grothendieck spectral sequence, which Mathlib does not have"}
 @thm:grss-grothendieck durumunda $F$ injektif nesneleri injektif nesnelere göndersin.
 
 1. $R^n(GF)(A) \to G(R^nF(A))$ kenar morfizması, bir $z \in G(Z^n(F(I)))$ koçevriminin sınıfını onun $Z^n(F(I)) \to H^n(F(I))$ altındaki görüntüsüne gönderen $H^n(GF(I)) \to G(H^n(F(I)))$ dönüşümüdür.

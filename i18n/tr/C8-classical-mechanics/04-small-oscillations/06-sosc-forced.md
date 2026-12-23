@@ -1,7 +1,7 @@
 ---
 title: "Zorlanmış salınımlar"
 source: content/C8-classical-mechanics/04-small-oscillations/06-sosc-forced.md
-source_hash: "0247e297"
+source_hash: "fb1e3ea7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ $f_k \ne 0$ ve $\gamma^2 < 2\nu_k^2$ ise bu genlik $\Omega = \sqrt{\nu_k^2 - \ga
 2. @prop:lsys-resonance gereğince, bu $k$ için denklemin bir çözümü $f_kt\sin(\Omega t)/(2\Omega)$'dır. Öbür her çözümün ondan farkı $A\cos(\Omega t - \delta)$'dır ve bu sınırlıdır. Demek ki her çözüm için $y_k$ sınırsızdır, $q$ da öyle. Sürekli periyodik bir fonksiyon ise sınırlıdır.
 
 3. Her $k$ için @eq:sosc-forced-modes denkleminin, genliği @eq:sosc-amplitude olan periyodik bir çözümü vardır; bu genlik, @eq:lsys-amplitude formülünün $\lvert f_k\rvert$ katıdır. İki çözümün farkı, $y'' + \gamma y' + \nu_k^2y = 0$ denkleminin bir çözümüdür. $\gamma > 0$ ve $\nu_k^2 > 0$ olduğundan karakteristik köklerinin gerçek kısımları negatiftir, dolayısıyla fark $0$'a yakınsar. $0$'a yakınsayan periyodik bir fonksiyon $0$'dır, dolayısıyla yalnız bir periyodik çözüm vardır. Maksimumun yeri @prop:lsys-resonance önermesinin bir parçasıdır.
+:::
+
+::: lean prop:sosc-forced
 :::
 
 Rezonansta, sürtünme yokken çözüm $t$ gibi büyür. Gerçek bir sistemde sürtünme ya da doğrusal olmayan terimler büyümeyi durdurur.

@@ -1,7 +1,7 @@
 ---
 title: Büyük çemberler ve uzaklık
 source: content/G2-classical-geometry/07-spherical-geometry/01-sph-great-circles.md
-source_hash: "fb669acb"
+source_hash: "aa936f2b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $0$'dan geçen bir düzlem küreyi yarıçapı $1$ olan bir çember boyunca kese
 $S^2$ ile $0$'dan geçen bir düzlemin kesişimine **büyük çember** (great circle) denir. Bir $n$ birim vektörü için, kutbu $n$ olan büyük çember $C_n = \{ x \in S^2 : \langle n, x \rangle = 0 \}$ kümesidir.
 :::
 
+::: lean def:sph-great-circle
+:::
+
 $n$ ve $-n$ vektörleri aynı büyük çemberi verir, bu yüzden her büyük çemberin iki kutbu vardır. Ekvator, kutupları $(0, 0, \pm 1)$ olan büyük çemberdir ve meridyenler bu iki kutuptan geçen büyük çemberlerdir. Öbür enlem çemberleri büyük çember değildir.
 
 ::: definition def:sph-antipodal (Antipodal noktalar)
 $S^2$ üzerindeki $x$ ve $-x$ noktalarına **antipodal noktalar** (antipodal points) denir. $-x$ noktası $x$'in antipodudur ve $x \mapsto -x$ dönüşümü antipodal dönüşümdür.
+:::
+
+::: lean def:sph-antipodal
 :::
 
 $x$ bir büyük çember üzerindeyse $-x$ de bu çember üzerindedir, çünkü $\langle n, -x \rangle = -\langle n, x \rangle$. Yani her büyük çember antipodal çiftlerin birleşimidir.
@@ -50,6 +56,9 @@ Madde 1 gereğince iki doğru her zaman kesişir, yani paralel doğru yoktur. Ma
 $[0, \pi]$ aralığındaki $d(x, y) = \arccos \langle x, y \rangle$ sayısına $S^2$ üzerindeki $x$ ve $y$ noktalarının **küresel uzaklık**ı (spherical distance) denir.
 :::
 
+::: lean def:sph-distance
+:::
+
 Uzaklık ancak ve ancak $x = y$ ise $0$'dır, ancak ve ancak $y = -x$ ise $\pi$'dir. Uzaklık aynı zamanda bir uzunluktur. $y \ne \pm x$ olsun ve $u$, $y$'nin $x$'e ortogonal kısmı olan $y - \langle x, y \rangle x$ yönündeki birim vektör olsun. $d = d(x, y)$ ile $y = \cos d \, x + \sin d \, u$ elde ederiz. Şu eğri:
 
 $$\gamma(t) = \cos t \, x + \sin t \, u, \quad 0 \le t \le d,$$
@@ -72,6 +81,9 @@ $$\langle x, z \rangle = \cos a \cos b + \sin a \sin b \, \langle u, v \rangle \
 çünkü $\langle u, v \rangle \ge -1$ ve $\sin a \sin b > 0$'dır. arccos fonksiyonu $[-1, 1]$ üzerinde azalandır, bu yüzden $d(x, z) \le a + b$ olur.
 
 Eşitlik ancak ve ancak $\langle u, v \rangle = -1$, yani $v = -u$ ise sağlanır. O zaman $x$, $y$ ve $z$, $y$'den geçen ve $y$ ile $u$'nun düzleminde bulunan büyük çember üzerindedir. $x$ noktası $y$'nin bir yanında $a$ açısı kadar, $z$ noktası öbür yanında $b$ açısı kadar uzaktadır, bu yüzden $y$, $xz$ yayı üzerindedir.
+:::
+
+::: lean thm:sph-triangle-inequality
 :::
 
 Yani $(S^2, d)$ bir metrik uzaydır ve büyük çember yayları onun en kısa yollarıdır. Düzlemdeki doğru parçalarının rolünü oynarlar.

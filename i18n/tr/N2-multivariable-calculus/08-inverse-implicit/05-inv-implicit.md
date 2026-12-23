@@ -1,7 +1,7 @@
 ---
 title: Genel durumda kapalı fonksiyon teoremi
 source: content/N2-multivariable-calculus/08-inverse-implicit/05-inv-implicit.md
-source_hash: "16e4b090"
+source_hash: "5b6a0297"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \{ \mathbf{x} \in W : \mathbf{F}(\mathbf{x}) = \mathbf{c} \} = \{ (\mathbf{u}
 $V$ içindeki her $\mathbf{u}$ için $B(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u}))$ bloğu tersinirdir ve
 $$ D\boldsymbol{\varphi}(\mathbf{u}) = -B\big(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u})\big)^{-1} A\big(\mathbf{u}, \boldsymbol{\varphi}(\mathbf{u})\big) , \qquad \text{özel olarak} \qquad D\boldsymbol{\varphi}(\mathbf{b}) = -B^{-1} A . $$ {#eq:inv-implicit-jacobian}
 $\mathbf{F}$ $C^k$ sınıfındansa $\boldsymbol{\varphi}$ da $C^k$ sınıfındandır.
+:::
+
+::: lean thm:implicit-function
 :::
 
 İspatın fikri, sistemde denklem sayısı bilinmeyen sayısına eşit olsun diye sisteme $n - m$ denklem eklemek ve sonra ters fonksiyon teoremini kullanmaktır. Eklenen denklemler $\mathbf{u}$'nun olduğu gibi kaldığını söyler.

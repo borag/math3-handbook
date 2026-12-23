@@ -1,7 +1,7 @@
 ---
 title: Kutup doğruları ile Pascal ve Brianchon teoremleri
 source: content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md
-source_hash: "bd4ec704"
+source_hash: "5f528089"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir konik, noktalardan doğrulara giden bir dönüşüm verir. Bu dönüşümle 
 
 ::: definition def:pmap-polar (Kutup doğrusu)
 $P = [p]$ noktasının $C_S$'ye göre **kutup doğrusu** (polar), koordinatları $[Sp]$ olan doğrudur. Bu doğru, $p^{\mathsf T} S x = 0$ olan $[x]$ noktalarının kümesidir.
+:::
+
+::: lean def:pmap-polar
 :::
 
 $S$ tersinir olduğu için her doğru tek bir noktanın kutup doğrusudur: $[l]$ doğrusu, $[S^{-1} l]$ noktasının kutup doğrusudur.

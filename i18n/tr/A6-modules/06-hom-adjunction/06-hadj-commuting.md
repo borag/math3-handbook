@@ -1,7 +1,7 @@
 ---
 title: Matris modülleri arasındaki dönüşümler
 source: content/A6-modules/06-hom-adjunction/06-hadj-commuting.md
-source_hash: "1271e20a"
+source_hash: "ae195180"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $k$ bir cisim, $A$ bir $n \times n$ matris ve $B$ bir $m \times m$ matris olsun;
 $$ \operatorname{Hom}_{k[x]}(V_A, V_B) = \{ X \in k^{m \times n} : XA = BX \} . $$
 $B = A$ için bu, $A$ ile değişmeli olan matrislerin halkasıdır, yani $V_A$'nın endomorfizma halkasıdır (@def:lmod-endomorphism-ring). Bölüm 1 bunu doğrusal denklemleri çözerek bulmuştu (@alg:lmod-commutant). Yapı teoremi bu halkanın boyutunu denklem çözmeden verir.
 
-::: theorem thm:hadj-commuting-dimension ($XA = BX$ olan matrisler)
+::: theorem thm:hadj-commuting-dimension ($XA = BX$ olan matrisler) {lean="none: the proof needs the rational canonical form and the dimension of Hom between cyclic modules over a polynomial ring, which Mathlib does not have"}
 $A$'nın değişmez çarpanları $d_1 \mid \dots \mid d_s$, $B$'nin değişmez çarpanları $e_1 \mid \dots \mid e_t$ olsun. O zaman şu eşitlik geçerlidir:
 $$ \dim_k \{ X \in k^{m \times n} : XA = BX \} = \sum_{i=1}^{s} \sum_{j=1}^{t} \deg \gcd(d_i, e_j) . $$
 :::
@@ -51,7 +51,7 @@ $L(X) = XA - BX$ dönüşümü $k^{m \times n}$ üzerinde doğrusaldır. Çekird
 
 Örneğin $A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ ve $B = \operatorname{diag}(1, 2)$ olsun. O zaman $d_1 = (x - 1)^2$, $e_1 = (x - 1)(x - 2)$ ve EBOB $x - 1$'dir. Yani $XA = BX$ çözümleri $X = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ ile gerilen bir doğru oluşturur ve $XA - BX = C$ denkleminin bazı $C$ için çözümü yoktur.
 
-::: algorithm alg:hadj-commutant-dimension ($XA = BX$ olan $X$'lerin uzayının boyutu)
+::: algorithm alg:hadj-commutant-dimension ($XA = BX$ olan $X$'lerin uzayının boyutu) {lean="none: the proof that the method is correct rests on the dimension formula for the matrices X with XA = BX, which is not in Lean yet"}
 Girdi: $\mathbb{Q}$ üzerinde bir $n \times n$ matris $A$ ve bir $m \times m$ matris $B$. Çıktı: iki yolla hesaplanan $\dim \{X : XA = BX\}$.
 
 1. $X$'in elemanlarında $mn \times mn$ sistemini kurun: $(XA - BX)_{ij} = \sum_l X_{il} A_{lj} - \sum_l B_{il} X_{lj}$

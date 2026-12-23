@@ -1,7 +1,7 @@
 ---
 title: "Soyadları"
 source: content/P4-stochastic-processes/08-branching-processes/01-brp-opening.md
-source_hash: "2d363617"
+source_hash: "768511ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ func Generations(draw func() int, n, limit int) []int {
     return z
 }
 ```
+:::
+
+::: lean alg:brp-simulate
 :::
 
 Tablo ve resim bu bölümün sorularını doğurur. Bir soyun tükenme olasılığı nedir ve bu ne kadar sürer? Hayatta kalan bir soy ne kadar büyüktür ve $1.1451^n$ onun için doğru ölçü müdür? Tükenen bir soyun toplam kaç adamı olur? Bölümün sonunda bireyler enfekte kişilerdir, çocukları onların bulaştırdığı kişilerdir ve tükenme iyi haberdir.

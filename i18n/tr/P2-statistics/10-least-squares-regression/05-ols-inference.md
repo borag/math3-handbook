@@ -1,7 +1,7 @@
 ---
 title: Normal hatalarla çıkarım
 source: content/P2-statistics/10-least-squares-regression/05-ols-inference.md
-source_hash: "52ec4197"
+source_hash: "21972666"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $\mathbf{Z} = \frac{\boldsymbol{\varepsilon}}{\sigma}$ olsun. Bu, $\mathbb{R}^n$
 2. Şapka matrisi, boyutu $p$ olan $C(X)$ alt uzayı üzerine izdüşüm matrisidir ve $1 \le p < n$ olur. @prop:ols-rss-expectation ispatına göre $\frac{\operatorname{RSS}}{\sigma^2} = \lVert (I - H)\mathbf{Z} \rVert^2$ olur. $P = H$ alınırsa @thm:sdist-projection-chi-squared gereğince bunun dağılımı $\chi^2(n - p)$ olur.
 3. $X^{\mathsf T}H = X^{\mathsf T}$ olduğundan $A = AH$ olur. Böylece $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = \sigma A H\mathbf{Z}$, $H\mathbf{Z}$ vektörünün bir fonksiyonudur. Ayrıca $s^2$, $(I - H)\mathbf{Z}$ vektörünün bir fonksiyonudur. Aynı teorem $H\mathbf{Z}$ ile $(I - H)\mathbf{Z}$ vektörlerinin bağımsız olduğunu söyler, bu yüzden bunların fonksiyonları da bağımsızdır.
 4. Madde 1 gereğince $U = \frac{\hat\beta_j - \beta_j}{\sigma\sqrt{c_{jj}}} \sim \mathcal{N}(0, 1)$ olur. $V = \frac{(n - p)s^2}{\sigma^2}$ olsun. O zaman $T_j = \frac{U}{\sqrt{V/(n - p)}}$ olur. Madde 3 gereğince $U$ ve $V$ bağımsızdır, madde 2 gereğince $V \sim \chi^2(n - p)$ olur. Bu, @def:sdist-t içindeki $t$ dağılımıdır.
+:::
+
+::: lean thm:ols-normal-inference
 :::
 
 Madde 4, normal bir örneklemin studentlaştırılmış ortalamasının (@cor:sdist-t-normal-sample) regresyon biçimidir. Bilinmeyen $\sigma$ sadeleşir. Bunun bedeli $t(n - p)$ dağılımının daha ağır kuyruklarıdır.
@@ -56,6 +59,9 @@ Böylece $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{q_0}$ aralığı $\mu_0$ değ
 $\hat y_0 = \mathbf{x}_0^{\mathsf T}\hat{\boldsymbol{\beta}}$ sayısı, normal bir vektörün doğrusal fonksiyonudur. @thm:sdist-mvn-affine gereğince ortalaması $\mathbf{x}_0^{\mathsf T}\boldsymbol{\beta}$, varyansı $\sigma^2\mathbf{x}_0^{\mathsf T}(X^{\mathsf T}X)^{-1}\mathbf{x}_0$ olur. $s^2$ ile bağımsızdır ve @thm:ols-normal-inference teoreminin 4. maddesindeki akıl yürütme uygulanır.
 :::
 
+::: lean prop:ols-mean-response
+:::
+
 ::: proposition prop:ols-prediction-interval (Yeni bir yanıt için bir aralık)
 $Y_0 = \mathbf{x}_0^{\mathsf T}\boldsymbol{\beta} + \varepsilon_0$ olsun. Burada $\varepsilon_0 \sim \mathcal{N}(0, \sigma^2)$ değişkeni $\boldsymbol{\varepsilon}$ vektöründen bağımsızdır. O zaman şu geçerlidir:
 $$ \frac{Y_0 - \hat y_0}{s\sqrt{1 + q_0}} \sim t(n - p) , $$
@@ -64,6 +70,9 @@ Ayrıca $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{1 + q_0}$ aralığı $Y_0$ de�
 
 ::: proof
 $Y_0 - \hat y_0 = \varepsilon_0 - (\hat y_0 - \mu_0)$ farkı, ortalaması 0 olan iki bağımsız normal değişkenin toplamıdır. Bu yüzden normaldir ve varyansı $\sigma^2 + \sigma^2 q_0$ olur. $\varepsilon_0$ ve $\hat{\boldsymbol{\beta}}$ ikisi de $s^2$ ile bağımsız olduğundan fark da bağımsızdır. $\sigma\sqrt{1 + q_0}$ ile bölün ve daha önceki gibi ilerleyin.
+:::
+
+::: lean prop:ols-prediction-interval
 :::
 
 Yeni bir yanıt için aralık bir [[prediction-interval|öngörü aralığıdır]]. Fazladan gelen 1 terimi, yeni hatanın varyansıdır. $n$ büyüdükçe $q_0$ sıfıra yakınsar, bu yüzden ortalama için aralık bir noktaya küçülür, ama öngörü aralığı en az $\pm t_{n-p, \alpha/2} s$ kadar geniş kalır. Bir doğru için @prop:ols-simple-formulas gereğince $q_0 = \frac1n + \frac{(x_0 - \bar x)^2}{S_{xx}}$ olur: iki aralık da $\bar x$ noktasında en dardır.

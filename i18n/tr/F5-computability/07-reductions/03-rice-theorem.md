@@ -1,7 +1,7 @@
 ---
 title: Rice teoremi
 source: content/F5-computability/07-reductions/03-rice-theorem.md
-source_hash: "42a19600"
+source_hash: "c32262af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:rice-index-set (İndis kümesi)
 Her $a$ ve $b$ için $a \in A$ ve $\varphi_a = \varphi_b$ ise $b \in A$ oluyorsa, $A \subseteq \mathbb{N}$ kümesine **indis kümesi** (index set) denir. Buna denk olarak, tek argümanlı kısmi hesaplanabilir fonksiyonlardan oluşan bir $\mathcal{C}$ kümesi için $A = \{ e : \varphi_e \in \mathcal{C} \}$ olur. İndis kümesi $\emptyset$ ya da $\mathbb{N}$ ise *aşikârdır*.
+:::
+
+::: lean def:rice-index-set
 :::
 
 $\mathrm{Tot}$, $E$ ve $\{ e : \varphi_e(0) \downarrow \}$ birer indis kümesidir. En çok $10$ komutu olan programların kümesi indis kümesi değildir: dolgu lemması (@prop:halt-padding) gereğince, $10$ komutlu bir programla aynı fonksiyonu hesaplayan $11$ komutlu bir program vardır.
@@ -26,6 +29,9 @@ Böylece $x \in K$ ise $\varphi_{h(x)} = \varphi_a$, $x \notin K$ ise $\varphi_{
 $u \in A$ ise $u \notin \mathbb{N} \setminus A$ olur. Tümleyen de bir indis kümesidir ve $A \neq \mathbb{N}$ olduğundan boş değildir. İlk durumu ona uygularsak $K \le_1 \mathbb{N} \setminus A$ buluruz.
 
 Her iki durumda da $K$ karar verilebilir olmadığından, @prop:rice-transitive ve @prop:rice-down gereğince $A$ karar verilebilir değildir.
+:::
+
+::: lean thm:rice-rice
 :::
 
 @fig:rice-rice iki programı çizer. İspat, $A$ hakkında içeride bir indis ve dışarıda bir indisten başka hiçbir şey kullanmaz, bu yüzden fonksiyon hakkındaki her soruyu bir kerede çözer. $\varphi_e$ tam mı, sabit mi, tanım kümesi sonlu mu, $7$ değerini alıyor mu, bir polinom mu, verilen bir fonksiyona eşit mi: bunların hiçbirine $e$'den karar verilemez.

@@ -1,7 +1,7 @@
 ---
 title: Tanılama
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "7afb3838"
+source_hash: "2a17feeb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = \frac{(X^{\mathsf
 $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$ olsun ve $\mathbf{y}^*$, $Y_i$'nin yerine $\hat y_{(i)}$ konmuş veri vektörü olsun. $\mathbf{y}^*$'nin kareler toplamı $\sum_{j \ne i}(Y_j - \mathbf{x}_j^{\mathsf T}\mathbf{b})^2 + (\hat y_{(i)} - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$'dir. $\mathbf{b} = \hat{\boldsymbol{\beta}}_{(i)}$ noktasında ilk toplam en küçük değerindedir ve son terim 0'dır. Yani $\hat{\boldsymbol{\beta}}_{(i)}$, $\mathbf{y}^*$ için en küçük kareler kestirimidir; dolayısıyla şu bulunur:
 $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}(\mathbf{Y} - \mathbf{y}^*) = (X^{\mathsf T}X)^{-1}\mathbf{x}_i(Y_i - \hat y_{(i)}) . $$
 $\mathbf{x}_i^{\mathsf T}$ ile çarpınca $\hat Y_i - \hat y_{(i)} = h_{ii}(Y_i - \hat y_{(i)})$ bulunur. Sonra $Y_i - \hat y_{(i)} = e_i + (\hat Y_i - \hat y_{(i)}) = e_i + h_{ii}(Y_i - \hat y_{(i)})$ olur, yani $(1 - h_{ii})(Y_i - \hat y_{(i)}) = e_i$. $h_{ii} = 1$ ise @prop:ols-hat-value-bounds ispatı gereğince $j \ne i$ için $h_{ij} = 0$ olur ve $i$. satırın birim vektörü $\mathbf{u}$ için $H\mathbf{u} = \mathbf{u}$ olur. Yani $\mathbf{u} \in C(X)$ olur ve $i$. satırı çıkarılmış $X$'in sütunları bağımlıdır; bu, varsayıma aykırıdır. Dolayısıyla $h_{ii} < 1$ olur ve bölebiliriz.
+:::
+
+::: lean lem:ols-delete-one
 :::
 
 İlk formülü tanıma koyun. $\mathbf{x}_i^{\mathsf T}(X^{\mathsf T}X)^{-1}X^{\mathsf T}X(X^{\mathsf T}X)^{-1}\mathbf{x}_i = h_{ii}$ olduğundan şu bulunur:

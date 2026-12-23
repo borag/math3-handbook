@@ -1,7 +1,7 @@
 ---
 title: "Bir denge noktasının yakınında"
 source: content/C8-classical-mechanics/04-small-oscillations/01-sosc-opening.md
-source_hash: "82728c7a"
+source_hash: "23d86641"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $(Q, L)$, $L = T - U$ olan doğal bir mekanik sistem olsun. Kinetik enerjinin $(
 $p \in Q$ noktası, ancak ve ancak $U$'nun bir kritik noktasıysa, yani $dU(p) = 0$ ise $L = T - U$'nun bir denge noktasıdır. $Z$ alanının sıfırları, $dU(p) = 0$ olan $(p, 0)$ noktalarıdır.
 :::
 
+::: lean prop:sosc-equilibria
+:::
+
 Bunu @exr:sosc-equilibria alıştırmasında ispatlayacaksınız. @ex:lagm-double-pendulum örneğindeki çift sarkaç için $U = -2\cos\theta_1 - \cos\theta_2$'dir. Kritik noktalarda $\sin\theta_1 = \sin\theta_2 = 0$'dır. Demek ki simit üzerinde dört denge noktası vardır; her birinde çubukların her biri aşağıda ya da yukarıdadır.
 
 ## Bir minimum kararlıdır
@@ -24,6 +27,9 @@ Kararlılık durumun bir özelliğidir, dolayısıyla hem konum hem hız vektör
 
 ::: theorem thm:sosc-lagrange-dirichlet (Lagrange ve Dirichlet)
 Doğal bir mekanik sistemin $U$ potansiyel enerjisinin $p$'de kesin bir yerel minimumu varsa $p$ kararlı bir denge noktasıdır.
+:::
+
+::: lean thm:sosc-lagrange-dirichlet
 :::
 
 Bu, **Lagrange-Dirichlet teoremi**dir (Lagrange-Dirichlet theorem). Fikir, enerjinin bir [[lyapunov-function|Lyapunov fonksiyonu]] (@def:lyap-function) olmasıdır. $p$ yakınındaki $q$ için şunu alın:
@@ -50,6 +56,9 @@ $$ \dot{V} = \sum_i v^i p_i + \sum_i q^i\frac{\partial L}{\partial q^i} = 2T(q, 
 $0$ yakınında $2T \ge c\lVert v\rVert^2$ olan ve ikinci terimin en az $-C\lVert q\rVert\lVert v\rVert^2$ olduğu $c, C > 0$ sabitleri vardır. Üçüncü terim, $-q \cdot U_0q$ ile $o(\lVert q\rVert^2)$ olan bir hatanın toplamıdır. $-U_0$ pozitif tanımlı olduğundan, üçüncü terim $0$ yakınında bir $c' > 0$ için en az $c'\lVert q\rVert^2$'dir. Demek ki $(0, 0)$ merkezli, kapanışı haritanın tanım kümesinde olan öyle bir $B_r$ yuvarı vardır ki $B_r$ üzerinde, merkez dışında, $\dot{V} > 0$'dır.
 
 $G$, $B_r$'nin $V > 0$ olan noktalarının kümesi olsun. $G$ açıktır. Küçük $s > 0$ ve herhangi bir $x \ne 0$ için $(sx, sx)$ noktası $G$'dedir, çünkü $V(sx, sx) = s^2\sum g_{ij}(sx)x^i x^j > 0$'dır. Demek ki $(0, 0)$ merkezli her yuvar $G$ ile kesişir. $G$ üzerinde hem $V$ hem $\dot{V}$ pozitiftir ve $G$'nin $B_r$'deki sınır noktalarında süreklilik gereği $V = 0$'dır. Demek ki $(0, 0)$ kararsızdır.
+:::
+
+::: lean prop:sosc-maximum-unstable
 :::
 
 Her iki çubuğu da yukarıda olan çift sarkaç bu önerme gereğince kararsızdır. Öbür iki denge noktasında Hesse matrisinin bir pozitif, bir negatif elemanı vardır ve sonuçların hiçbiri uygulanamaz. Kısım 4.3 onlara geri döner.

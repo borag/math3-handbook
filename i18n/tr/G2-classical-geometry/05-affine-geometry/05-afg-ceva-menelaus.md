@@ -1,7 +1,7 @@
 ---
 title: Ceva ve Menelaus
 source: content/G2-classical-geometry/05-affine-geometry/05-afg-ceva-menelaus.md
-source_hash: "cf7fa775"
+source_hash: "6d7fb956"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -75,12 +75,18 @@ $F$ cisminin karakteristiği $2$ ve $3$'ten farklı olsun. $ABC$ üçgeninin ü�
 $G = \tfrac13 A + \tfrac23 M$ noktası $AM$ kenarortayı üzerindedir ve $G - A = \tfrac23 (M - A) = 2 (M - G)$ olur. Diğer kenarortaylar için de aynıdır.
 :::
 
+::: lean prop:afg-centroid
+:::
+
 ::: proposition prop:afg-varignon (Varignon teoremi)
 $A$, $B$, $C$, $D$ bir afin uzayda dört nokta olsun ve $K$, $L$, $M$, $N$ sırasıyla $AB$, $BC$, $CD$, $DA$ doğru parçalarının orta noktaları olsun. O zaman $L - K = M - N = \tfrac12 (C - A)$ olur. Yani $KLMN$ bir paralelkenardır ya da dört noktası aynı doğru üzerindedir.
 :::
 
 ::: proof
 $L - K = \tfrac12 (B + C) - \tfrac12 (A + B) = \tfrac12 (C - A)$ ve $M - N = \tfrac12 (C + D) - \tfrac12 (D + A) = \tfrac12 (C - A)$.
+:::
+
+::: lean prop:afg-varignon
 :::
 
 ## Öklid teoremlerinin afin ispatları

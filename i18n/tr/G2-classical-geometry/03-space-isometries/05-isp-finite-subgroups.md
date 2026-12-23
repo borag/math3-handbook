@@ -1,7 +1,7 @@
 ---
 title: Sonlu dönme grupları
 source: content/G2-classical-geometry/03-space-isometries/05-isp-finite-subgroups.md
-source_hash: "2a2eb5f9"
+source_hash: "6f311827"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\mathcal{T}$, $\mathcal{O}$ ve $\mathcal{I}$ grupları, uzayın dönmelerinden 
 
 ::: definition def:isp-pole (Kutup)
 $G$, $SO(3)$'ün sonlu bir alt grubu olsun. $G$ içinde $I$'dan farklı bir $g$ için $gp = p$ olan bir $p$ birim vektörüne $G$ için bir **kutup** (pole) denir.
+:::
+
+::: lean def:isp-pole
 :::
 
 @thm:isp-euler gereğince $G$ içindeki $I$'dan farklı her $g$'nin tam olarak iki kutbu vardır: ekseni üzerindeki iki birim vektör. Bir $p$ kutbu için $G_p$ sabitleyeni, $G$ içinde $p$'den geçen eksen etrafındaki dönmelerden ve $I$'dan oluşur. $p^\perp$ düzlemi üzerinde dönmelerle sadık biçimde etki eder, bu yüzden @thm:ipl-leonardo gereğince devirlidir. $n_p = |G_p| \ge 2$ olsun. $G$ içindeki bir $g$ dönmesi kutupları kutuplara taşır: $hp = p$ ise $(ghg^{-1})(gp) = gp$ olur. Böylece $G$ kutuplar kümesi üzerinde etki eder ve $n_p$ aynı yörüngedeki kutuplar için aynıdır.

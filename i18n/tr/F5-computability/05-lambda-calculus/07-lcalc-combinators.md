@@ -1,7 +1,7 @@
 ---
 title: "Kombinatörler"
 source: content/F5-computability/05-lambda-calculus/07-lcalc-combinators.md
-source_hash: "ef0a2173"
+source_hash: "9f122601"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ O zaman $x$, $[x]\, c$ içinde bulunmaz ve her $a$ terimi için $([x]\, c)\, a$ 
 
 ::: proof
 $c$ üzerinden tümevarımla: $\mathsf{S}\, \mathsf{K}\, \mathsf{K}\, a \to \mathsf{K}\, a\, (\mathsf{K}\, a) \to a$ ve $x$, $c$ içinde yoksa $\mathsf{K}\, c\, a \to c = c[a/x]$. $x$ içeren $c\, d$ için: $\mathsf{S}\, ([x]\, c)\, ([x]\, d)\, a \to ([x]\, c)\, a\, (([x]\, d)\, a)$ olur. Bu terim, tümevarım hipoteziyle $c[a/x]\, d[a/x] = (c\, d)[a/x]$ terimine indirgenir.
+:::
+
+::: lean thm:lcalc-bracket
 :::
 
 Böylece $[x]$, $\lambda x$ işini görür ve bir λ-terimi @alg:lcalc-ski ile içeriden dışarıya doğru çevrilir. Çeviri λ-terimi olarak okunduğunda asıl terime β-eşittir (@exr:lcalc-bracket-beta). Dolayısıyla her λ-tanımlanabilir fonksiyon, $\mathsf{S}$ ve $\mathsf{K}$'dan uygulama ile kurulan bir terimle tanımlanır.

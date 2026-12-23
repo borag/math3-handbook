@@ -1,7 +1,7 @@
 ---
 title: "Dizilerin evrişimi"
 source: content/C6-signal-processing/01-lti-systems/03-ltis-convolution.md
-source_hash: "d390edef"
+source_hash: "4d67edbd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $x$ ve $h$, her $n \in \mathbb{Z}$ için $\sum_k \lvert x[k]\, h[n-k] \rvert < \infty$ olan sinyaller olsun. $x$ ve $h$ için **dizilerin evrişimi** (convolution of sequences) şu sinyaldir:
 $$ (x * h)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] . $$ {#eq:ltis-convolution}
 Koşul bir $n$ için bozulursa $x * h$ yoktur deriz.
+:::
+
+::: lean def:ltis-convolution
 :::
 
 $x \mapsto x * h$ biçimindeki bir sisteme [filtre]{.idx}, $h$'ye de onun darbe yanıtı denir. Bir filtre, toplamların yakınsadığı her sinyal uzayı üzerinde DZD'dir.
@@ -46,6 +49,9 @@ $1 \le p \le \infty$, $g, h \in \ell^1$ ve $x \in \ell^p$ olsun.
 (d) $p = 1$ ile (a) gereğince $g * h \in \ell^1$'dir. Her $n$ için iki taraf da, iki farklı sırayla toplanmış $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$ iki katlı toplamıdır. Büyüklüklerin toplamı en çok $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$'dur. Demek ki sayma ölçüsü için @thm:fub-fubini iki sıraya da izin verir.
 :::
 
+::: lean prop:ltis-convolution-rules
+:::
+
 \(a) maddesi, toplamlarla yazılmış @prop:lsp-young-convolution önermesidir. (d) gereğince arka arkaya iki filtre, darbe yanıtı $g * h$ olan tek bir filtredir ve (b) gereğince sıraları önemli değildir.
 
 ::: pitfall pit:ltis-associativity (Birleşme özelliğini sağlamayan üç sinyal)
@@ -58,6 +64,9 @@ $\mathbf 1$ sabit $1$ sinyali, $d = \delta - S\delta$, $x[n] - x[n-1]$ farkını
 
 ::: definition def:ltis-causal (Nedensel sistemler, sonlu ve sonsuz yanıtlar)
 Bir $T$ sistemi, her $n$ için, bütün $k \le n$'lerde $x[k] = z[k]$ olduğunda $(Tx)[n] = (Tz)[n]$ koşulunu sağlıyorsa **nedensel sistem** (causal system) adını alır. Bir filtrenin $h$'si sonlu bir sinyalse filtrenin **sonlu darbe yanıtı** (finite impulse response, FIR) vardır, değilse **sonsuz darbe yanıtı** (infinite impulse response, IIR) vardır denir. Bir FIR filtrenin $h[k]$ sayıları onun [filtre katsayıları]{.idx}dır.
+:::
+
+::: lean def:ltis-causal
 :::
 
 Bir filtre, ancak ve ancak bütün $n < 0$'lar için $h[n] = 0$ ise nedenseldir. O zaman @eq:ltis-convolution içinde yalnızca $k \le n$ olanlar hesaba katılır. Tersine, $n < 0$ için $\delta$ ve $0$ sinyalleri bütün $k \le n$ zamanlarında çakışır, dolayısıyla nedensel bir sistem için $h[n] = 0$'dır. [Mertebe]{.idx}si $M$ olan nedensel bir FIR filtrenin $M + 1$ filtre katsayısı vardır: $h[0], \dots, h[M]$. Her FIR filtre, yeterince geciktirildiğinde nedensel olur: $\frac13(x[n] + x[n-1] + x[n-2])$, bir adım geç gelen üçlü ortalamadır.

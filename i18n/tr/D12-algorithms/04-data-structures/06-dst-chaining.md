@@ -1,7 +1,7 @@
 ---
 title: Zincirleme ile özetleme
 source: content/D12-algorithms/04-data-structures/06-dst-chaining.md
-source_hash: "919eeb4a"
+source_hash: "aafe457c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ olsun. $p(p - 1)$ tane $h_{a,b}$ fonksiyonundan oluşan aile evrenseldir.
 $U$ içinde $x \ne y$ seçin ve $r = (ax + b) \bmod p$ ile $s = (ay + b) \bmod p$ olsun. O zaman $r - s \equiv a(x - y) \pmod p$ olur ve $p$ ne $a$'yı ne de $x - y$'yi böler. $p$ asal olduğundan çarpımlarını da bölmez, bu yüzden $r \ne s$'dir. $(a, b) \mapsto (r, s)$ dönüşümü, $p(p - 1)$ tane $(a, b)$ çiftinden $r \ne s$ olan $p(p - 1)$ tane $(r, s)$ çiftine bir birebir eşlemedir. Tersi $a = (r - s)(x - y)^{-1} \bmod p$ ve $b = (r - ax) \bmod p$'dir ve bu, $x - y$'nin $p$ asalı modülündeki tersini kullanır. Bu yüzden rastgele $(a, b)$ için $(r, s)$ çifti, $r \ne s$ olan çiftler üzerinde düzgün dağılır.
 
 Anahtarlar ancak ve ancak $r \equiv s \pmod m$ ise çakışır. Sabit bir $r$ için $\{0, \dots, p - 1\}$ içinde $s \equiv r \pmod m$ olan $s \ne r$ değerlerinin sayısı en çok $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$'dir. Her $r$ ile $p - 1$ tane $s$ değeri gelir ve hepsi eşit olasılıklıdır, bu yüzden çakışma olasılığı en çok $((p - 1)/m)/(p - 1) = 1/m$'dir.
+:::
+
+::: lean thm:dst-universal
 :::
 
 Go'daki `Universal` tipi $P = 2^{61} - 1$ asalını kullanır, yani anahtarlar $2^{61}$'in altındaki tam sayılardır. 128 bitlik $ax$ çarpımını `math/bits` ile hesaplar ve $2^{61} \equiv 1 \pmod P$ olduğundan onu kaydırmalar ve birkaç çıkarmayla $P$ modülünde indirger. Tablo her iki katına çıktığında yeni bir $(a, b)$ çifti çeker. Testi bir Go haritasına karşı 300 000 rastgele işlem çalıştırır; ikinci bir test ise $p = 13$ ve $m = 4$ için bütün $p(p - 1)$ fonksiyonu sayarak @thm:dst-universal teoreminin sınırını kontrol eder.

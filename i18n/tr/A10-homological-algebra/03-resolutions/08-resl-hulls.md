@@ -1,7 +1,7 @@
 ---
 title: "İnjektif zarflar"
 source: content/A10-homological-algebra/03-resolutions/08-resl-hulls.md
-source_hash: "a3fa7019"
+source_hash: "93dd3c4d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Verilen bir $M$ modülünü içeren en küçük injektif modülü arıyoruz. $R$ bir halka olsun. Bütün modüller sol $R$-modüllerdir.
 
-::: definition def:resl-essential (Esas genişleme, injektif zarf)
+::: definition def:resl-essential (Esas genişleme, injektif zarf) {lean="none: Mathlib has no injective hulls of modules"}
 $M$, $E$'nin bir alt modülü olsun. $E$'nin her $X \neq 0$ alt modülü için $X \cap M \neq 0$ ise $E$ modülü, $M$'nin bir **esas genişleme**sidir (essential extension). $M$'nin bir **injektif zarf**ı (injective hull), $M$'nin injektif bir modül olan bir esas genişlemesidir.
 :::
 
-::: lemma lem:resl-essential (Üç biçim)
+::: lemma lem:resl-essential (Üç biçim) {lean="none: the proof is long and is left to a later pass"}
 $M \subseteq E$ modüller olsun. Aşağıdakiler denktir.
 
 1. $E$, $M$'nin bir esas genişlemesidir.
@@ -32,7 +32,7 @@ $E$, $M$'nin ve $E'$, $E$'nin bir esas genişlemesi ise $E'$, $M$'nin bir esas g
 
 ## Zarf
 
-::: theorem thm:resl-hull (İnjektif zarfın varlığı ve biricikliği)
+::: theorem thm:resl-hull (İnjektif zarfın varlığı ve biricikliği) {lean="none: the proof needs injective hulls of modules, which Mathlib does not have"}
 $M$ bir modül olsun.
 
 1. $M$'nin bir injektif zarfı vardır.
@@ -68,7 +68,7 @@ Devirli grupların bir zinciri olarak $\mathbb{Z}/2$'nin injektif zarfı. $H_k$'
 
 $M$'nin bir $I$ injektif çözülümüne, $I^0$, $M$'nin bir injektif zarfı ve $n \geq 1$ olan her $I^n$, $I^{n-1} \to I^n$'nin görüntüsünün bir injektif zarfı ise *minimal injektif çözülüm* denir. Bir tanesini $I^0 = E(M)$, $I^1 = E(I^0/M)$ ile başlayıp böyle devam ederek elde ederiz.
 
-::: proposition prop:resl-minimal-injective (Her çözülüm minimal olanı içerir)
+::: proposition prop:resl-minimal-injective (Her çözülüm minimal olanı içerir) {lean="none: the statement uses injective hulls of modules, which Mathlib does not have"}
 $I$, $M$'nin bir minimal injektif çözülümü ve $J$, $M$'nin herhangi bir injektif çözülümü olsun. O zaman injektif modüllerin büzülebilir bir $T$ kompleksi ile $J \cong I \oplus T$ olur. Özel olarak, $M$'nin iki minimal injektif çözülümü izomorftur ve $I$'nin uzunluğu $\operatorname{id} M$'dir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlar ve konfigürasyonlar"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/01-lagm-opening.md
-source_hash: "e8f48f5f"
+source_hash: "8c1e180b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,12 +17,18 @@ $W \subseteq \mathbb{R}^d$ açık, $\mathbf{g} = (g_1, \dots, g_k) \colon W \to 
 $$ \mathbf{g}(\mathbf{x}(t)) = \mathbf{c} \qquad \text{şu anların her birinde: } t . $$ {#eq:lagm-constraint}
 :::
 
+::: lean def:lagm-holonomic-constraint
+:::
+
 Bir regüler değerde $\nabla g_1(\mathbf{x}), \dots, \nabla g_k(\mathbf{x})$ gradyanları seviye kümesinin her noktasında doğrusal bağımsızdır. Demek ki kısıtın hiçbir denklemi, birinci mertebeden bile, bir başkasını yinelemez.
 
 ::: definition def:lagm-configuration-space (Konfigürasyon uzayı)
 @eq:lagm-constraint kısıtlı bir sistemin **konfigürasyon uzayı** (configuration space) $Q = \mathbf{g}^{-1}(\mathbf{c})$'dir. @thm:sie-regular-level-set gereğince bu, $\mathbb{R}^d$'nin, boyutu $n = d - k$ olan bir [[embedded-submanifold|gömülü altmanifoldudur]] ve teğet uzayları şunlardır:
 $$ T_{\mathbf{x}}Q = \{ \mathbf{v} \in \mathbb{R}^d : \nabla g_j(\mathbf{x}) \cdot \mathbf{v} = 0 \text{, şunlar için: } j = 1, \dots, k \} . $$ {#eq:lagm-tangent}
 Kısıt yoksa $Q$, $\mathbb{R}^d$'nin bir açık kümesidir. $n$ sayısı sistemin serbestlik derecelerinin sayısıdır.
+:::
+
+::: lean def:lagm-configuration-space
 :::
 
 ::: example ex:lagm-spaces (Dört konfigürasyon uzayı)
@@ -38,6 +44,9 @@ Madde 4'te konumlar arasındaki denklemleri yazmadık. Önemli olan manifolddur,
 
 ::: definition def:lagm-generalized-coordinates (Genelleştirilmiş koordinatlar)
 Konfigürasyon uzayı $Q$ olan bir sistem için, $Q$'nun bir [[smooth-chart|pürüzsüz haritasının]] $q = (q^1, \dots, q^n)$ koordinatlarına **genelleştirilmiş koordinatlar** (generalized coordinates) denir. Haritadaki bir hareket için $q(t)$, genelleştirilmiş hızlar için $q'(t)$ yazarız. Haritanın tersi, $\mathbb{R}^d$'ye giden bir $\mathbf{x} = \mathbf{X}(q)$ dönüşümüdür ve $\partial \mathbf{X}/\partial q^i$ vektörleri $T_{\mathbf{x}}Q$'nun bir tabanını oluşturur.
+:::
+
+::: lean def:lagm-generalized-coordinates
 :::
 
 Son ifade geçerlidir, çünkü $\mathbf{X}$, $Q$'nun içerme dönüşümünün bir haritadaki yazılışıdır. İçerme bir daldırmadır ve diferansiyeli koordinat vektörlerini $\partial\mathbf{X}/\partial q^i$'ye götürür. @fig:lagm-pendulums üç sarkacın koordinatlarını gösteriyor. Açıları en alçak konumdan ölçeriz ve üçüncü eksen yukarı yönelir:

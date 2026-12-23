@@ -1,7 +1,7 @@
 ---
 title: Yüzey alanı
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "9b4d3c19"
+source_hash: "c21484a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -119,6 +119,9 @@ $$ A(m, n) = 2m \sin\frac{\pi}{m} \sqrt{1 + n^2 \Big( 1 - \cos\frac{\pi}{m} \Big
 Bütün üçgenler eştir, bu yüzden birini hesaplarız. Alt çember üzerinde $(1, 0, 0)$ noktasından $(\cos(2\pi/m), \sin(2\pi/m), 0)$ noktasına giden tabanı alın. Uzunluğu $2\sin(\pi/m)$'dir ve orta noktası $\mathbf{q}$, $\pi/m$ açısının yönünde eksenden $\cos(\pi/m)$ uzaklıkta bulunur. Üçüncü köşe $\mathbf{c}$, bir sonraki çember üzerinde $\pi/m$ açısındadır, eksenden uzaklığı 1 ve yüksekliği $1/n$'dir. $\mathbf{c} - \mathbf{q}$ vektörünün $\pi/m$ açısının yönündeki yatay kısmı $1 - \cos(\pi/m)$, düşey kısmı $1/n$'dir, bu yüzden tabana ortogonaldir. Üçgenin yüksekliği bu nedenle şudur:
 $$ \lVert \mathbf{c} - \mathbf{q} \rVert = \sqrt{\frac{1}{n^2} + \Big( 1 - \cos\frac{\pi}{m} \Big)^2} . $$
 $2mn$ üçgenin alanı, $2mn \cdot \tfrac{1}{2} \cdot 2\sin(\pi/m)$ ile bu yüksekliğin çarpımıdır, bu da formüldür.
+:::
+
+::: lean prop:schwarz-lantern
 :::
 
 $2m \sin(\pi/m)$ çarpanı, $m \to \infty$ iken $2\pi$'ye yakınsar. Kökün altındaki çarpan ise $n$'nin $m$ ile ne kadar hızlı büyüdüğüne bağlıdır. Kosinüsün Taylor serisine göre $1 - \cos(\pi/m)$, $\pi^2 / (2m^2)$'ye yakındır. Böylece $m$ ve $n$ ikisi de sonsuza ıraksarsa ve bütün üçgenler küçülürse:

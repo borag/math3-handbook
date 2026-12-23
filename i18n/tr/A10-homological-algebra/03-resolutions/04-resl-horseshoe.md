@@ -1,7 +1,7 @@
 ---
 title: "At nalı lemması"
 source: content/A10-homological-algebra/03-resolutions/04-resl-horseshoe.md
-source_hash: "56521c51"
+source_hash: "b3f3b967"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $0 \to \mathbb{Z}/2 \xrightarrow{2} \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$ tam dizisini alın ve iki ucun da çözülümü olarak $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$'yi alın. İkisinden ortadakinin bir çözülümünü kurabilir miyiz? İki kompleksin toplamı yanlıştır: o, $\mathbb{Z}/2 \oplus \mathbb{Z}/2$'nin çözülümüdür. Matrise, sağ taraftan sol tarafa giden bir eleman daha gerekir.
 
-::: theorem thm:resl-horseshoe (At nalı lemması)
+::: theorem thm:resl-horseshoe (At nalı lemması) {lean="none: the proof is long and is left to a later pass"}
 $0 \to A' \xrightarrow{i} A \xrightarrow{p} A'' \to 0$ bir Abel kategorisinde tam olsun.
 
 1. $\varepsilon'\colon P' \to A'$ ve $\varepsilon''\colon P'' \to A''$ projektif çözülümler olsun. O zaman $A$'nın, bazı $\theta_n\colon P''_n \to P'_{n-1}$ ve $\lambda\colon P''_0 \to A$ morfizmaları için $P_n = P'_n \oplus P''_n$ ve

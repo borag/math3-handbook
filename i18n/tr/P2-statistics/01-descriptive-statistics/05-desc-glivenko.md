@@ -1,7 +1,7 @@
 ---
 title: Glivenko-Cantelli teoremi
 source: content/P2-statistics/01-descriptive-statistics/05-desc-glivenko.md
-source_hash: "f382362b"
+source_hash: "dcc9b785"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Supremum sayılamaz çoklukta nokta üzerinden alınır. Bu yüzden önce $D_n$'
 ::: theorem thm:desc-glivenko-cantelli (Glivenko-Cantelli)
 $X_1, X_2, \ldots$ dağılım fonksiyonu $F$ olan b.a.d. rastgele değişkenler olsun ve $F_n$, $X_1, \ldots, X_n$'nin ampirik dağılım fonksiyonu olsun. O zaman
 $$ \sup_{x \in \mathbb{R}} \lvert F_n(x) - F(x) \rvert \to 0 \quad \text{hemen hemen kesin olarak.} $$
+:::
+
+::: lean thm:desc-glivenko-cantelli
 :::
 
 Bu önermeye **Glivenko-Cantelli teoremi** (Glivenko-Cantelli theorem) denir. İspat tek bir fikre dayanır: bir dağılım fonksiyonu, dikey ekseni üzerindeki ince bir ızgaranın iki noktası arasında çok değişemez. Bu yüzden $F_n$'yi sonlu sayıda noktada denetlemek yeter ve @thm:desc-ecdf-pointwise bunu sağlar. @fig:desc-glivenko-grid içindeki resim ızgarayı gösteriyor.

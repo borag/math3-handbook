@@ -1,7 +1,7 @@
 ---
 title: Doğrusal hipotezin F testi
 source: content/P2-statistics/12-normal-linear-model/07-nlm-f-test.md
-source_hash: "687136d3"
+source_hash: "7d2a4a2f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Böylece en küçük değer $\mathbf{b} = \tilde{\boldsymbol{\beta}}$ noktasınd
 3. $H_0$ altında $C\boldsymbol{\beta} = \mathbf{0}$ olduğundan $\lambda = 0$ olur. Gerisi madde 2'den çıkar.
 :::
 
+::: lean thm:nlm-f-test
+:::
+
 Madde 1 testi tek bir uyumdan hesaplar: pay, $C\hat{\boldsymbol{\beta}}$'nın $\mathbf{0}$'dan ne kadar uzak olduğunu kendi kovaryansı $\sigma^2 M$'nin metriğinde ölçer. Bu form Wald istatistiğidir. Madde 2 aynı sayıyı iki uyumun farkı olarak verir. @fig:nlm-opening resminde pay, dik kenarın karesi $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$'dir ve payda, artığın karesi $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$'den gelir.
 
 ## Üç özel durum
@@ -55,6 +58,9 @@ $H_0 : \beta_j = 0$ için @eq:nlm-f istatistiği $T_j^2$'ye eşittir. Burada $T_
 $C = \mathbf{e}_j^{\mathsf T}$ ile $M = c_{jj}$ olur; bu, $G$'nin $(j, j)$ elemanıdır. @thm:nlm-f-test teoreminin madde 1'i $\operatorname{RSS}_0 - \operatorname{RSS} = \frac{\hat\beta_j^2}{c_{jj}}$ verir, dolayısıyla $F = \frac{\hat\beta_j^2}{s^2c_{jj}} = T_j^2$ olur. $F_{1, n-p, \alpha} = t_{n-p, \alpha/2}^2$ olduğundan (@prop:sdist-t-squared-f) ret bölgeleri aynıdır.
 :::
 
+::: lean cor:nlm-t-test
+:::
+
 ::: corollary cor:nlm-anova-f (Genel F testi ve tek yönlü düzen)
 1. $X$'in ilk sütunu $\mathbf{1}$ ise $\beta_2 = \dots = \beta_p = 0$ testinde $\operatorname{RSS}_0 = \operatorname{TSS}$ olur ve şu geçerlidir:
 $$ F = \frac{(\operatorname{TSS} - \operatorname{RSS})/(p - 1)}{\operatorname{RSS}/(n - p)} = \frac{R^2/(p - 1)}{(1 - R^2)/(n - p)} \sim F(p - 1, n - p) \text{ şu hipotez altında: } H_0 . $$
@@ -65,6 +71,9 @@ $$ F = \frac{\sum_i n_i(\bar{Y}_i - \bar{Y})^2/(k - 1)}{\sum_{i,j}(Y_{ij} - \bar
 ::: proof
 1. İndirgenmiş modelin tek sütunu $\mathbf{1}$'dir, uyumu $\bar y\mathbf{1}$'dir ve artık kareler toplamı $\operatorname{TSS}$'dir. Payı ve paydayı $\operatorname{TSS}$'ye bölün ve $R^2 = 1 - \frac{\operatorname{RSS}}{\operatorname{TSS}}$'yi kullanın.
 2. İndirgenmiş model $L_0 = \operatorname{span}\{\mathbf{1}\}$'dir ve tam model grup gösterge sütunlarının gerdiği uzaydır. Bu yüzden $p = k$ ve $q = k - 1$ olur. Kareler toplamları ve merkezî olmama parametresi @ex:nlm-one-way-cochran içindekilerdir.
+:::
+
+::: lean cor:nlm-anova-f
 :::
 
 Madde 2, Bölüm 11'deki varyans analizinin [[f-test|F testidir]] (@thm:anova-f-null). Şimdi her alternatif altındaki dağılımıyla birlikte elimizdedir. @fig:nlm-cochran üç parçasını gösteriyor.
@@ -99,6 +108,9 @@ Böylece $F$, $\Lambda$'nın azalan bir fonksiyonudur ve $\alpha$ düzeyindeki $
 
 ::: proof
 @prop:nlm-mle gereğince tam modelin en büyük log-olabilirliği $-\frac n2(\ln(2\pi\frac{\operatorname{RSS}}{n}) + 1)$'dir. İndirgenmiş model, $L_0$ tasarımlı bir normal doğrusal modeldir; bu yüzden en büyük log-olabilirliği, $\operatorname{RSS}_0$ ile aynı ifadedir. Fark $\ln\Lambda = -\frac n2\ln\frac{\operatorname{RSS}_0}{\operatorname{RSS}}$ verir. Sonra $\Lambda^{-2/n} = \frac{\operatorname{RSS}_0}{\operatorname{RSS}}$ olur ve @eq:nlm-f gereğince $F = \frac{n - p}{q}(\frac{\operatorname{RSS}_0}{\operatorname{RSS}} - 1)$ bulunur.
+:::
+
+::: lean prop:nlm-f-lrt
 :::
 
 Bölüm 6, olabilirlik oranı testine yaklaşık bir ki-kare dağılımı vermek için [[wilks-theorem|Wilks teoremini]] kullandı. Normal doğrusal modelde dağılım kesindir. Büyük $n$ için $-2\ln\Lambda = n\ln(1 + \frac{qF}{n - p})$ değeri $qF$'ye yakındır ve $qF(q, n - p)$ dağılımı $\chi^2(q)$'ya yakındır, dolayısıyla iki cevap uyuşur.

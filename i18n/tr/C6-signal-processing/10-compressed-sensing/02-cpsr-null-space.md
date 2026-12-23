@@ -1,7 +1,7 @@
 ---
 title: "Sıfır uzayı özelliği"
 source: content/C6-signal-processing/10-compressed-sensing/02-cpsr-null-space.md
-source_hash: "84bc9c1f"
+source_hash: "b9ebed54"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:cpsr-null-space-property (Sıfır uzayı özelliği)
 $Ah = 0$ olan her $h \ne 0$ vektörü şu koşulu sağlıyorsa $m \times N$ boyutlu bir $A$ matrisinin $k$ mertebeli **sıfır uzayı özelliği** (null space property) vardır:
 $$ \lVert h_S \rVert_1 < \tfrac12 \lVert h \rVert_1 \quad \text{şu kümelerin her biri için: } S \text{, indislerinin sayısı en çok } k \text{.} $$ {#eq:cpsr-nsp}
+:::
+
+::: lean def:cpsr-null-space-property
 :::
 
 $h$'nin en büyük $k$ elemanının $S$ kümesine bakmak yeter. Demek ki özellik, sıfır uzayının sıfırdan farklı bir vektörünün 1-normunun yarısının hiçbir zaman $k$ elemanda bulunmadığını söyler. $\lVert h \rVert_1 = \lVert h_S \rVert_1 + \lVert h_{S^c} \rVert_1$ olduğundan $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$ denk bir biçimdir.
@@ -27,6 +30,9 @@ $A$, $\mathbb{K}$ üzerinde bir $m \times N$ matris olsun. Aşağıdakiler denkt
 $$ \lVert z \rVert_1 \ge \lVert x \rVert_1 + \lVert h \rVert_1 - 2 \lVert h_S \rVert_1 > \lVert x \rVert_1 . $$
 
 2'den 1'e. $h \ne 0$ ile $Ah = 0$ olsun ve $S$'nin en çok $k$ elemanı olsun. $h_S$ vektörü $k$-seyrektir ve $h_S + h_{S^c} = h$ olduğundan $A h_S = A(-h_{S^c})$'dir. Ayrıca iki tarafın farkı $h$ olduğundan $h_S \ne -h_{S^c}$'dir. 2'ye göre $h_S$, kendi verileri için taban takibinin biricik çözümüdür. Demek ki $\lVert h_S \rVert_1 < \lVert h_{S^c} \rVert_1$'dir.
+:::
+
+::: lean thm:cpsr-null-space
 :::
 
 Demek ki özellik, bütün $k$-seyrek vektörler için birden, kesin cevaptır. Yalnızca sıfır uzayına bağlıdır. $A$'nın satırlarını aynı uzayı geren başka satırlarla değiştirebiliriz ve taban takibi aynı vektörleri geri kazanır.

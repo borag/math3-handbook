@@ -1,7 +1,7 @@
 ---
 title: Sadeleşme
 source: content/C1-numerical-analysis/01-floating-point/04-flp-cancellation.md
-source_hash: "d7583692"
+source_hash: "a1616cb7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ çarpanı, $x$ ve $y$ 
 
 ::: definition def:flp-cancellation (Yıkıcı sadeleşme)
 Aynı işaretli iki yaklaşık sayının, yani $\hat{x}$ ve $\hat{y}$'nin, $\lvert x - y \rvert \ll \lvert x \rvert + \lvert y \rvert$ olacak biçimde çıkarılması, $\hat{x}$ ve $\hat{y}$'nin hataları $x - y$ ile karşılaştırıldığında büyükse **yıkıcı sadeleşme** (catastrophic cancellation) olur. O zaman $\hat{x}$ ve $\hat{y}$'nin baştaki basamakları aynıdır ve birbirini götürür. Geriye kalan basamaklar çoğunlukla eski hatalardır.
+:::
+
+::: lean def:flp-cancellation
 :::
 
 Örnekte $\operatorname{fl}(\cos x)$ değerinin hatası $3.9 \cdot 10^{-17}$ ve $1 - \cos x \approx 7.2 \cdot 10^{-17}$ olduğundan @eq:flp-cancel, 1'e yakın bir bağıl hataya izin verir.
@@ -60,6 +63,9 @@ $$ \hat{x}_i = x_i (1 + \rho_i) , \qquad \lvert \rho_i \rvert \le \frac{\epsilon
 Hesaplanan karekök $\sqrt{d (1 + \epsilon)} \, (1 + \delta_1) = \sqrt{d} \, (1 + \eta)$ biçimindedir. Burada $\sqrt{1 + \epsilon} = 1 + \epsilon/2 + O(\epsilon^2)$ olduğundan $\lvert \eta \rvert \le \epsilon_d/2 + u + O(u^2 + \epsilon_d^2)$'dir. $b$ ve $\operatorname{sign}(b) \sqrt{d}$ sayıları aynı işaretlidir, bu yüzden @eq:flp-q içindeki toplamın büyüklüğü $\lvert b \rvert + \sqrt{d}$'dir ve hesaplanan toplam, işareti farkıyla, şudur:
 $$ \bigl( \lvert b \rvert + \sqrt{d} (1 + \eta) \bigr)(1 + \delta_2) = \bigl( \lvert b \rvert + \sqrt{d} \bigr) \Bigl( 1 + \frac{\sqrt{d}}{\lvert b \rvert + \sqrt{d}} \, \eta \Bigr) (1 + \delta_2) $$
 Kesir en çok 1'dir. 2'ye bölme kesindir, bu yüzden $\hat{q} = q(1 + \rho)$ olur ve $\lvert \rho \rvert \le \epsilon_d/2 + 2u + O(u^2 + \epsilon_d^2)$'dir. Sonra $\hat{x}_1 = (q/a)(1 + \rho)(1 + \delta_3)$ ve $\hat{x}_2 = (c/q)(1 + \delta_4)/(1 + \rho)$ olur. İki bağıl hata da birinci mertebeye kadar en çok $\epsilon_d/2 + 3u$'dur.
+:::
+
+::: lean prop:flp-quadratic-stable
 :::
 
 $ac \le 0$ olduğunda diskriminant iki negatif olmayan terimi toplar ve $\epsilon_d \le 2u + u^2$ olur. $0 < 4ac \le b^2/2$ olduğunda @eq:flp-cancel birinci mertebeye kadar $\epsilon_d \le 4u$ verir. Böylece köklerin bağıl hataları en çok yaklaşık $5u$'dur. Diskriminant yalnızca $b^2 \approx 4ac$ olduğunda sadeleşir. Bu durumda kökler çift katlı bir köke yakındır ve her yöntem basamak kaybeder (@sec:flp-conditioning). @fig:flp-quadratic içindeki resim, $x^2 + bx + 1$ için iki formülü gösterir.

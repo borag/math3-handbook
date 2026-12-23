@@ -1,7 +1,7 @@
 ---
 title: "Sıfır olan momentler"
 source: content/C6-signal-processing/07-wavelets/06-wvlt-moments.md
-source_hash: "73f660ac"
+source_hash: "3e21abf6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:wvlt-vanishing-moments (Sıfır olan momentler)
 Desteği sınırlı bir $\psi$ fonksiyonu şu koşulu sağlıyorsa $\psi$'nin $p$ tane **sıfır olan moment**i (vanishing moments) vardır:
 $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{şu değerler için: } m = 0, 1, \dots, p - 1 . $$ {#eq:wvlt-moments}
+:::
+
+::: lean def:wvlt-vanishing-moments
 :::
 
 O zaman $\psi$, derecesi $p$'den küçük olan her polinoma ortogonaldir, her $\psi_{j, k}$ de öyle. Haar dalgacığının bir tane sıfır olan momenti vardır, çünkü birinci momenti $\int x \, \psi(x) \, dx = -\frac14$'tür.

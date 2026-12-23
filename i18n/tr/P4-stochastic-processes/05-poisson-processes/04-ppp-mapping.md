@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlama, süperpozisyon, dönüşüm ve seyreltme"
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "d5f30598"
+source_hash: "44a9863d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ P3, doğru üzerinde iki Poisson sürecini birleştirdi ve bir süreci sabit yan
 2. $N = \sum_j N_j$ olsun. @lem:ppp-poisson-sum gereğince $N(A) \sim \operatorname{Poisson}(\Lambda(A))$'dır. Ayrık $A_1, \ldots, A_k$ için bütün $N_j(A_i)$ değişkenleri bağımsızdır, dolayısıyla $j$ üzerinden toplamlar bağımsızdır. $S_n$, $\Lambda(S_n) < \infty$ ile $S$'ye artıyorsa, hemen hemen kesin olarak $N(S_n) < \infty$'dur ve @thm:ppp-existence ispatının Adım 2'sindeki gibi, bütün $N_j$'lerin noktaları tek bir liste oluşturur. Demek ki $N$ bir nokta sürecidir.
 :::
 
+::: lean prop:ppp-restriction
+:::
+
 2\. madde, @prop:mkv-superposition önermesini herhangi bir Polonya uzayı üzerinde sayılabilir çoklukta sürece genişletir.
 
 ## Dönüşüm
@@ -31,6 +34,9 @@ $N$, $S$ üzerinde, noktaları $X_i$ ve yoğunluğu $\Lambda$ olan bir Poisson n
 
 ::: proof
 Sayı $N'(A) = \sum_{i \le \kappa} \mathbf{1}_A(f(X_i)) = N(f^{-1}(A))$'dır ve dağılımı $\operatorname{Poisson}(\Lambda(f^{-1}(A))) = \operatorname{Poisson}(\Lambda'(A))$'dır. $A_1, \ldots, A_k$ ayrık ise $f^{-1}(A_1), \ldots, f^{-1}(A_k)$ da ayrıktır ve sayılar bağımsızdır. $\Lambda'$ σ-sonlu olduğundan $\Lambda'(S_n') < \infty$ olan $S_n' \uparrow S'$ kümeleri vardır, dolayısıyla hemen hemen kesin olarak $N'(S_n') < \infty$'dur. Bu, birinci iddiayı ispatlar; ikincisi @thm:ppp-existence teoreminin 3. maddesidir.
+:::
+
+::: lean thm:ppp-mapping
 :::
 
 Bu sonuca **Poisson süreçleri için dönüşüm teoremi** (mapping theorem for Poisson processes) denir. İki koşul da önemlidir. $(x, y) \mapsto x$ izdüşümü, düzlem üzerindeki homojen süreci her aralıkta sonsuz çok noktası olan bir kümeye gönderir ve $\Lambda'$ her aralıkta sonsuzdur. $f$, kütlesi pozitif olan bir küme üzerinde sabitse $\Lambda'$'nin bir atomu vardır ve birkaç nokta aynı yere düşebilir. Katlılıkla sayılan sayılar yine de Poisson dağılımlıdır.
@@ -74,6 +80,9 @@ func Thin[P any](rng *rand.Rand, pts []P, p func(P) float64) (kept, rest []P) {
     return kept, rest
 }
 ```
+:::
+
+::: lean alg:ppp-thin
 :::
 
 Go testi, birim kare üzerinde hızı $50$ olan süreci, $2$ tohumuyla $10^5$ çalıştırmada, $p(x, y) = x$ ile seyreltir. İki yoğunluğun da toplam kütlesi $50 \int_0^1 x \, dx = 25$'tir. Tutulan noktaların ortalama sayısı $25.004$ ve varyansı $24.93$, ötekilerin $25.011$ ve $24.85$'tir. İki sayının kovaryansı $-0.110$'dur ve standart hatası yaklaşık $25 / \sqrt{10^5} \approx 0.08$'dir. @fig:ppp-thinning tek bir çalıştırmayı gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Logaritmik gömme"
 source: content/T2-algebraic-number-theory/07-unit-theorem/02-unth-log.md
-source_hash: "c3c2062f"
+source_hash: "9ee5b7aa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $K$'nin **logaritmik gömme**si (logarithmic embedding), şu $\operatorname{Log}_K \colon K^{\times} \to \mathbb{R}^{r_1+r_2}$ dönüşümüdür:
 $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \dots, e_{r_1+r_2}\log\lvert\sigma_{r_1+r_2}(\alpha)\rvert \bigr) , $$
 burada bir $\sigma_i$ gerçek gömmesi için $e_i = 1$, bir karmaşık gömme için $e_i = 2$'dir.
+:::
+
+::: lean def:unth-log
 :::
 
 Dönüşüm çarpımları toplamlara dönüştürür: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. Her çiftteki seçime bağlı değildir, çünkü $\lvert\bar z\rvert = \lvert z\rvert$'dir. “Gömme” adı gelenekseldir, ama dönüşüm birebir değildir: $\alpha$ ile $-\alpha$'nın görüntüleri aynıdır. @eq:geon-norm gereğince $\operatorname{Log}_K(\alpha)$'nın koordinatlarının toplamı $\log\lvert\operatorname{N}(\alpha)\rvert$'dır. Bir birim için bu $0$'dır. Demek ki birimler şu uzaya gider:
@@ -40,6 +43,9 @@ $\Lambda_K = \operatorname{Log}_K(\mathcal{O}_K^{\times})$ olsun.
 1. $\operatorname{Log}_K(u)$'nun koordinatları en çok $B$ ise $K$'nin her $\sigma$ gömmesi için $\lvert\sigma(u)\rvert \leq e^B$ olur. $u$'nun eşlenikleri $\sigma(u)$'ların arasındadır. @thm:nfld-bounded gereğince böyle yalnızca sonlu sayıda $u$ vardır.
 2. Bir birim kökün mutlak değeri her gömmede $1$'dir, dolayısıyla görüntüsü $0$'dır. $\operatorname{Log}_K(u) = 0$ ise $u$'nun bütün eşleniklerinin mutlak değeri $1$'dir ve Kronecker teoremi gereğince (@thm:nfld-kronecker) $u$ bir birim köktür.
 3. $\operatorname{Log}_K$, $\mathcal{O}_K^{\times}$ üzerinde bir homomorfizmadır ve değerleri $H$'dedir. Demek ki $\Lambda_K$, $H$'nin bir alt grubudur. 1\. madde gereğince her sınırlı küme onun sonlu sayıda elemanını içerir, dolayısıyla ayrıktır. @thm:geon-discrete, $\Lambda_K \subseteq H$'nin $v_1, \dots, v_s$ vektörlerini verir. Bunlar doğrusal bağımsızdır, dolayısıyla $s \leq \dim H = r$ olur.
+:::
+
+::: lean prop:unth-discrete
 :::
 
 $\Lambda_K$ grubuna $K$'nin **birim kafesi** (unit lattice) denir. Bu noktada bu ad bir vaattir. $\Lambda_K$'nin en çok $r$ bağımsız yönü olduğunu biliyoruz, ama daha az yönü de olabilir.

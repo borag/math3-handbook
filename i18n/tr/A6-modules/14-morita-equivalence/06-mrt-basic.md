@@ -1,7 +1,7 @@
 ---
 title: Temel cebirler ve Brauer grubu
 source: content/A6-modules/14-morita-equivalence/06-mrt-basic.md
-source_hash: "d0214335"
+source_hash: "35d3fe19"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir sol Artin halkası $R$ için, esas ayrışmaz modüllere ayrışım $R = Re_
 
 Bir bölme halkası $m = 1$ ile temeldir. Bölme halkalarının $D_1 \times \dots \times D_m$ çarpımı da temeldir: $D_i$ halkasının birimi $e_i$, $Re_i = D_i$ üzerinde $1$ olarak, $j \neq i$ için $Re_j$ üzerinde $0$ olarak etki eder. $M_2(k)$ halkası temel değildir: $M_2(k)E_{11} \cong M_2(k)E_{22}$ olur, çünkü ikisi de $k^2$ sütun modülüdür.
 
-::: theorem thm:mrt-basic (Bir Morita sınıfının temel halkası)
+::: theorem thm:mrt-basic (Bir Morita sınıfının temel halkası) {lean="none: the proof rests on the corollary on corner rings, which is not in Lean yet"}
 $R = Re_1 \oplus \dots \oplus Re_m$, tam ortogonal ilkel idempotentleri $e_i$ olan bir sol Artin halkası olsun. Her $Re_i$ modülü tek bir $Re_{i_j}$ modülüne izomorf olacak biçimde $i_1, \dots, i_s$ seçin ve $e = e_{i_1} + \dots + e_{i_s}$ alın. O zaman
 
 1. $e$ tam bir idempotenttir ve $R \sim eRe$ olur;
@@ -45,7 +45,7 @@ $eRe$ halkasına $R$'nin temel halkası diyoruz. @exr:mrt-basic-unique, bu halka
 Üç Morita sınıfı ve temel halkaları. Solda: $M_2(k) \times k$ halkasının, ikisi izomorf olan üç esas ayrışmaz modülü vardır ve temel halkası $k \times k$ iki köşelidir. Ortada: $T_2(k)$ ve $kA_2$ temeldir, iki köşeli ve tek oklu. Sağda: $M_3(k)$, $k$ sınıfındadır, tek köşe.
 :::
 
-::: algorithm alg:mrt-basic (Matris halkaları çarpımının temel halkası)
+::: algorithm alg:mrt-basic (Matris halkaları çarpımının temel halkası) {lean="none: the proof that the method is correct rests on the basic ring of a Morita class, which is not in Lean yet"}
 Girdi: bir $p$ asalı ve $n_1, \dots, n_r$ boyutları. Çıktı: $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$ için @thm:mrt-basic içindeki $e$ idempotenti ile $R$, $ReR$ ve $eRe$ boyutları.
 
 1. $R$ halkasını, blokların matris birimleri tabanıyla, $n_1 + \dots + n_r$ boyutlu blok köşegen matrisler olarak yazın
@@ -59,7 +59,7 @@ Girdi: bir $p$ asalı ve $n_1, \dots, n_r$ boyutları. Çıktı: $R = M_{n_1}(\m
 
 ## Brauer denkliği Morita denkliğidir
 
-::: proposition prop:mrt-brauer (Brauer ve Morita denkliği)
+::: proposition prop:mrt-brauer (Brauer ve Morita denkliği) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 Bir $k$ cismi üzerindeki merkezî basit cebirler $A$ ve $B$, ancak ve ancak $k$ üzerinde Morita denk ise Brauer denktir.
 :::
 

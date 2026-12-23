@@ -1,7 +1,7 @@
 ---
 title: "Kepler problemi"
 source: content/C8-classical-mechanics/01-newton-two-body/06-nwtn-kepler.md
-source_hash: "c9469311"
+source_hash: "2f38f1d5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Kepler problemi için bu, $\ddot u + u = mk/M^2$'dir.
 @eq:nwtn-m-polar gereğince $\theta' = Mu^2/m$'dir. Demek ki $r' = -\dot u \, \theta'/u^2 = -(M/m)\dot u$ ve $r'' = -(M/m)\ddot u \, \theta' = -(M^2/m^2) u^2 \ddot u$'dur. @prop:nwtn-effective-potential önermesinin $m r'' = -U'(r) + M^2/(mr^3)$ radyal denklemi şu hâle gelir:
 $$ -\frac{M^2}{m} u^2 \ddot u = -U'(1/u) + \frac{M^2}{m} u^3 . $$
 $-M^2u^2/m$'ye bölün ve $\frac{d}{du} U(1/u) = -U'(1/u)/u^2$ eşitliğini kullanın. $U = -k/r$ için $U(1/u) = -ku$'dur.
+:::
+
+::: lean prop:nwtn-binet
 :::
 
 ## Yörüngeler koniktir
@@ -46,6 +49,9 @@ Hareket eğrinin tamamını kaplar. $r \ge p/(1 + e)$ olduğundan enerji hızı 
 $e < 1$ için en yakın ve en uzak noktalarda $r = p/(1 + e)$ ve $r = p/(1 - e)$'dir. Bunların toplamı $2a = 2p/(1 - e^2)$'dir ve $1 - e^2 = -2pE/k$, $a = -k/(2E)$ verir.
 :::
 
+::: lean thm:nwtn-kepler-orbit
+:::
+
 Bir elips üzerinde $\theta' = M/(mr^2) \ge M/(m r_{\max}^2) > 0$'dır, dolayısıyla nokta elipsi durmadan yeniden dolanır. Yarı yedek ekseni $b = a\sqrt{1 - e^2} = \sqrt{ap}$'dir. Enerji $a$'yı, sonra açısal momentum $e$'yi belirler. @fig:nwtn-conics, bir başlangıç noktasından çıkan dört tür yörüngeyi gösteriyor.
 
 ::: figure fig:nwtn-conics {fig=c8-nwtn-conics width=0.75}
@@ -60,6 +66,9 @@ Yarı asal ekseni $a$ olan eliptik bir yörüngenin periyodu $T = 2\pi \sqrt{m a
 
 ::: proof
 İlk formül @exr:nwtn-third-law alıştırmasıdır: $\pi ab$ alanı, @cor:nwtn-areal sonucundaki $M/(2m)$ hızıyla taranır. Sonra $k = G m_0 m$ ya da $m = \mu$ ve $k = G m_1 m_2$ koyun. @sec:nwtn-kepler-equation ikinci bir ispat verir.
+:::
+
+::: lean prop:nwtn-third-law
 :::
 
 ::: example ex:nwtn-running-elements (Örnek yörüngenin elemanları)

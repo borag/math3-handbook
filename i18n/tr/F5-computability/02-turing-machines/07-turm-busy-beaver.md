@@ -1,7 +1,7 @@
 ---
 title: Meşgul kunduz
 source: content/F5-computability/02-turing-machines/07-turm-busy-beaver.md
-source_hash: "679ff918"
+source_hash: "1d610291"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ tane $n$ durumlu makine vardır: $n = 1$ için $64$, $n = 2$ için $20\,736$, $n
 
 ::: definition def:turm-busy-beaver (Meşgul kunduz fonksiyonları)
 $n \ge 1$ olsun. Yukarıdaki $n$ durumlu makineler arasından, boş şeritte $A$ durumunda başlatıldığında duranları ele alın. Bunlar arasında $\Sigma(n)$, durma anında şeritte kalan en büyük $1$ sayısıdır ve $S(n)$, durmadan önceki en büyük adım sayısıdır. $n \mapsto \Sigma(n)$ fonksiyonuna **meşgul kunduz fonksiyonu** (busy beaver function) denir. Buradaki $\Sigma$ harfi $n$'nin bir fonksiyonudur, @def:turm-machine tanımındaki girdi alfabesi $\Sigma$ değildir.
+:::
+
+::: lean def:turm-busy-beaver
 :::
 
 İkisi de her $n$ için tanımlıdır: ilk satırı $H$'ye giden makine $1$ adımda durur ve makineler sonlu sayıda olduğu için her maksimum sonlu ve boş olmayan bir küme üzerindendir. $\Sigma(n)$ tane $1$ bırakan bir makine bunların her birini ayrı bir adımda yazar, dolayısıyla $\Sigma(n) \le S(n)$. Tek durumla, $A, \sqcup \mapsto 1, \mathrm{R}, H$ makinesi $\Sigma(1) = S(1) = 1$ verir. İlk satırı $H$'ye gitmeyen tek durumlu bir makine yalnızca boşluklarla karşılaştığı için sonsuza dek $A$'ya döner.

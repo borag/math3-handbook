@@ -1,7 +1,7 @@
 ---
 title: Turing dereceleri
 source: content/F5-computability/11-turing-degrees/05-tdeg-degrees.md
-source_hash: "dbd27a20"
+source_hash: "1e042cb3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Turing indirgenebilirlik bir ön sıralamadır (@prop:ahier-preorder). Bu yüzde
 
 ::: definition def:tdeg-turing-degree (Turing derecesi)
 Bir $A$ kümesinin **Turing derecesi** (Turing degree) $\deg(A) = \{ B : B \equiv_T A \}$ kümesidir. $A \le_T B$ ise $\deg(A) \le \deg(B)$ yazarız, $A <_T B$ ise $\deg(A) < \deg(B)$ yazarız. $\mathbf{0} = \deg(\emptyset)$ ve $\mathbf{0}' = \deg(\emptyset')$ olsun. Bir derece, h.s. bir küme içeriyorsa *h.s.* derecedir.
+:::
+
+::: lean def:tdeg-turing-degree
 :::
 
 Kalın harfler $\mathbf{a}, \mathbf{b}, \dots$ dereceleri gösterir. Sıralama iyi tanımlıdır ve m-dereceleri için olduğu gibi bir kısmi sıralamadır. $\mathbf{0}$, karar verilebilir kümelerin kümesidir ve en küçük derecedir, çünkü karar verilebilir bir küme her kümeye $\le_T$ ilişkisindedir. @prop:ahier-empty-jump gereğince $\mathbf{0}' = \deg(K)$ olur. $\deg(A) \vee \deg(B) = \deg(A \oplus B)$ birleşimi en küçük üst sınırdır (@exr:tdeg-join-lub). $\deg(A)' = \deg(A')$ sıçraması @prop:ahier-jump-monotone gereğince iyi tanımlıdır ve @thm:ahier-jump gereğince $\mathbf{a} < \mathbf{a}'$ olur. Aynı teorem gereğince her h.s. küme $\le_1 \emptyset'$ ilişkisindedir. Bu yüzden her h.s. derece $\mathbf{0}$ ile $\mathbf{0}'$ arasındaki aralıkta yer alır. @fig:tdeg-degrees içindeki resim bu olguları gösterir.

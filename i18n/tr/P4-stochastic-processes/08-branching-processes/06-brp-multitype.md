@@ -1,7 +1,7 @@
 ---
 title: "Birkaç tip"
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "8ee34325"
+source_hash: "d2ed4d1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:brp-multitype (Çok tipli dallanma süreci)
 Tipleri $1, \ldots, d$ olan bir **çok tipli dallanma süreci**nin (multitype branching process), her $i$ tipi için, negatif olmayan tam sayılardan oluşan rastgele bir $\xi^{(i)} = (\xi^{(i)}_1, \ldots, \xi^{(i)}_d)$ vektörünün bir dağılımı vardır. $i$ tipinden bir bireyin, öteki bütün bireylerden bağımsız olarak, $j$ tipinden $\xi^{(i)}_j$ çocuğu vardır. $Z_n \in \{0, 1, \ldots\}^d$ satır vektörü, $n$ kuşağında her tipin üyelerini sayar. $M$ ortalama matrisinin elemanları $M_{ij} = \mathbb{E}[\xi^{(i)}_j]$'dir ve bunların sonlu olduğunu varsayarız.
+:::
+
+::: lean def:brp-multitype
 :::
 
 $Z_n = z$ verildiğinde $Z_{n+1}$'in ortalaması $zM$'dir, dolayısıyla sabit tutulan bir başlangıç için $\mathbb{E}[Z_n] = Z_0 M^n$'dir. $q_i$, $i$ tipinden tek bir bireyden başlayan soyun tükenme olasılığı olsun ve

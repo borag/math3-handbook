@@ -1,7 +1,7 @@
 ---
 title: "Hermite teoremi"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/08-geon-hermite.md
-source_hash: "485c881b"
+source_hash: "9a1921b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Verilen bir diskriminantı kaç sayı cismi alır? @eq:nrmd-quadratic gereğince
 
 ::: theorem thm:geon-hermite (Hermite teoremi)
 $X > 0$ olsun. $\lvert d_K \rvert \leq X$ olan yalnızca sonlu sayıda $K \subset \mathbb{C}$ sayı cismi vardır.
+:::
+
+::: lean thm:geon-hermite
 :::
 
 Fikir, $K$'yi üreten ve eşlenikleri sınırlı olan bir $\alpha$ tam sayısı bulmaktır. Böyle yalnızca sonlu sayıda tam sayı vardır. Bir üreteç eşleniklerinden farklı olmak zorundadır ve bunu, bir yönde uzun ve bütün ötekilerde ince olan bir dışbükey cisimle zorluyoruz.

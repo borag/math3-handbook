@@ -1,7 +1,7 @@
 ---
 title: "Devrelerden özyinelemelere"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "01004f62"
+source_hash: "e14b8662"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Sürekli zamanda, sonlu sayıda bobin, kondansatör ve dirençten yapılmış bi
 ::: definition def:ztrf-butterworth (Butterworth filtresi)
 Mertebesi $N \ge 1$ ve kesim frekansı $\Omega_c > 0$ olan **Butterworth filtresi** (Butterworth filter), $G(s) = \frac{1}{Q(s)}$ rasyonel fonksiyonudur; burada $Q$, derecesi $N$ olan, $Q(0) = 1$ ve bütün kökleri $\operatorname{Re} s < 0$'da olan gerçek bir polinomdur ve şu geçerlidir:
 $$ |G(i\Omega)|^2 = \frac{1}{1 + (\Omega/\Omega_c)^{2N}} \qquad (\Omega \in \mathbb{R}) . $$ {#eq:ztrf-butterworth}
+:::
+
+::: lean def:ztrf-butterworth
 :::
 
 ::: proposition prop:ztrf-butterworth (Butterworth filtresinin kutupları) {lean="none: the poles of the Butterworth filter come from the roots of 1 + (s / i Omega)^(2N) and the factorization of its left half plane part, which Mathlib does not give as a short proof"}
@@ -39,6 +42,9 @@ $z \ne -1$ için $\beta(z) = \dfrac{z - 1}{z + 1}$ olsun.
 (b) $|\omega| < \pi$ için $\beta(e^{i\omega}) = i\tan\frac\omega2$'dir.
 
 (c) $G = P/Q$, $\deg P \le \deg Q = N$ olan ve bütün kutupları $\operatorname{Re} s < 0$'da bulunan bir rasyonel fonksiyon olsun. O zaman $H(z) = G(\beta(z))$, en çok $N + 1$ filtre katsayısı ve en çok $N$ eski çıktısı olan kararlı bir özyinelemenin aktarım fonksiyonudur ve $|\omega| < \pi$ için $\hat h(\omega) = G(i\tan\frac\omega2)$'dir.
+:::
+
+::: lean prop:ztrf-bilinear
 :::
 
 İspat @exr:ztrf-bilinear alıştırmasıdır. $\operatorname{Re}\beta(z) = \frac{|z|^2 - 1}{|z + 1|^2}$ eşitliğinden başlar. Demek ki kararlılık korunur ve mertebe büyümez. $-\infty < \Omega < \infty$ ekseninin bütünü, her nokta bir kez olmak üzere, $-\pi < \omega < \pi$'ye gider, ama $\Omega = \tan\frac\omega2$ ile bükülür (@fig:ztrf-bilinear). $\Omega = \infty$ noktası $\omega = \pi$'ye gider. Bu yüzden $\omega_c$ kesim frekansı için $G$'yi $\Omega_c = \tan\frac{\omega_c}{2}$ ile tasarlayın.

@@ -1,7 +1,7 @@
 ---
 title: Skor ve bilgi
 source: content/P2-statistics/04-maximum-likelihood/03-mle-information.md
-source_hash: "c3f91bbb"
+source_hash: "893ba4af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ $$ E_\theta S(\theta; X) = \int \frac{\partial}{\partial\theta} f(x; \theta) \, 
 burada türev ile integralin yerini düzenlilik koşullarına dayanarak değiştirdik.
 :::
 
+::: lean prop:mle-score-mean-zero
+:::
+
 Poisson örneğinde $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$ olur. Ortalama yalnızca gerçek değerde 0'dır. $P_3$ altında $\lambda = 2.5$ noktasındaki skorun, gözlem başına ortalaması $\frac{3}{2.5} - 1 = 0.2$'dir.
 
 ## Fisher bilgisi
@@ -65,6 +68,9 @@ $$ \frac{\partial^2}{\partial\theta^2} \ln f = \frac{\partial}{\partial\theta} \
 $P_\theta$ altında ortalamayı alalım. Birinci terimin ortalaması, türev ile integralin ikinci kez yer değiştirmesiyle $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$ olur. Böylece $E_\theta \frac{\partial^2}{\partial\theta^2} \ln f = -E_\theta S^2 = -I(\theta)$ bulunur.
 :::
 
+::: lean thm:mle-information-identity
+:::
+
 ::: example ex:mle-information-examples
 Bir Bernoulli denemesi için $\ln f(x; p) = x \ln p + (1 - x) \ln(1 - p)$ ve ikinci türevi $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$ olur. Bunun ortalaması $-\frac1p - \frac{1}{1-p}$ olduğundan $I(p) = \frac{1}{p(1-p)}$ bulunur. Poisson dağılımında ikinci türev $-\frac{x}{\lambda^2}$ olduğundan $I(\lambda) = \frac{1}{\lambda}$ olur. $\sigma$ bilindiğinde $\mathcal N(\mu, \sigma^2)$ için $\mu$'ye göre ikinci türev $-\frac{1}{\sigma^2}$ sabitidir, dolayısıyla $I(\mu) = \frac{1}{\sigma^2}$ olur. Her durumda bilgi, tek bir gözlemin varyansının tersidir. Bu, bu üç modele özgü bir rastlantıdır ve bir sonraki kısım onu açıklar.
 :::
@@ -75,6 +81,9 @@ b.a.d. bir örneklem için $I_n(\theta) = n \, I(\theta)$ olur.
 
 ::: proof
 $S_n(\theta) = \sum_i S(\theta; X_i)$ bağımsız terimlerin toplamıdır, dolayısıyla varyansı, @thm:variance-of-sum gereğince varyansların toplamıdır.
+:::
+
+::: lean prop:mle-information-additive
 :::
 
 ## Bilgi ve eğrilik

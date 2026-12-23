@@ -1,7 +1,7 @@
 ---
 title: Bir testin mantığı
 source: content/P2-statistics/06-hypothesis-tests/01-hyt-logic.md
-source_hash: "1ae231df"
+source_hash: "92fa77fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ olduğunda reddeden testin güç fonksiyonu $\beta(\mu) = \Phi\bigl(\sqrt n\, d 
 $P_\mu$ altında $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$ olduğundan $Z = \sqrt n\, d + W$ ve $W \sim \mathcal N(0, 1)$ olur. O zaman, $\Phi$'nin simetrisinden dolayı şu olur:
 $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d) = \Phi(\sqrt n\, d - z_\alpha) , $$
 $\Phi$ artan olduğundan $\beta$ da $\mu$'ye göre artandır. $\beta$'nın $\mu \le \mu_0$ üzerindeki supremumu $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$'dır.
+:::
+
+::: lean prop:hyt-power-normal
 :::
 
 $d$ sayısı, etkinin $\sigma$ birimi cinsinden değeridir. Güç, $\mu$, $\mu_0$, $\sigma$ ve $n$'ye yalnızca $\sqrt n\, d$ aracılığıyla bağlıdır. @fig:hyt-power, $\beta$'yı üç örneklem büyüklüğü için çiziyor.

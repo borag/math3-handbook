@@ -1,7 +1,7 @@
 ---
 title: Öklid'in postulatları
 source: content/G2-classical-geometry/01-hilbert-axioms/01-hax-euclid.md
-source_hash: "b48dbaae"
+source_hash: "76bf2c36"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Postulatlar bu dünyada geçerlidir. İki rasyonel nokta, rasyonel katsayılı b
 
 ::: definition def:hax-playfair (Playfair aksiyomu)
 Şu önermeye **Playfair aksiyomu** (Playfair's axiom) denir: her $\ell$ doğrusu ve $\ell$ üzerinde olmayan her $P$ noktası için, $P$'den geçen ve $\ell$'ye paralel olan en çok bir doğru vardır.
+:::
+
+::: lean def:hax-playfair
 :::
 
 Aksiyom en çok bir paralel ister. Öklid, I.31 önermesinde, beşinci postulatı kullanmadan, en az bir paralelin var olduğunu ispatlar. Biz bunu Hilbert'in aksiyomlarından @prop:hax-alternate-angles önermesinde ispatlıyoruz. Dolayısıyla Öklid düzleminde $P$'den geçen tek bir paralel vardır. @sec:hax-neutral kısmında, diğer aksiyomlar geçerliyken Playfair aksiyomunun, her üçgenin açı toplamının $180^\circ$ olduğu önermesine denk olduğunu ispatlıyoruz. Beşinci postulat da aynı ortamda Playfair aksiyomuna denktir [@hartshorne2000, Bölüm 2].

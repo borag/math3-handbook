@@ -1,7 +1,7 @@
 ---
 title: "Bir kısa tam dizi bir konidir"
 source: content/A10-homological-algebra/02-long-exact-sequences/05-lexh-ses-cone.md
-source_hash: "e31a8f17"
+source_hash: "76ffcf68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ komplekslerin bir kısa tam 
 $$ \varphi\colon \operatorname{cone}(f) \to C, \qquad \varphi(a, b) = gb . $$ {#eq:lexh-phi}
 $g(fa + db) = dgb$ olduğundan diferansiyellerle değişmelidir.
 
-::: proposition prop:lexh-ses-cone (Koni ve bölüm kompleksi)
+::: proposition prop:lexh-ses-cone (Koni ve bölüm kompleksi) {lean="none: the proof is long and is left to a later pass"}
 Bir Abel kategorisinde komplekslerin bir kısa tam dizisi için $\varphi\colon \operatorname{cone}(f) \to C$ bir kuazi izomorfizmadır.
 :::
 
@@ -26,7 +26,7 @@ $n\colon C \to C$ için bu, @ex:lexh-cones örneğindeki, $\operatorname{cone}(n
 
 Şimdi $H^i(C)$'den $H^{i+1}(A)$'ya iki morfizma vardır: $\delta$ bağlantı morfizması ve koni üzerinden giden $H^i(\pi) H^i(\varphi)^{-1}$. Bunlar eşit değildir.
 
-::: proposition prop:lexh-triangle-sign (Üçgenin işareti)
+::: proposition prop:lexh-triangle-sign (Üçgenin işareti) {lean="none: the proof is long and is left to a later pass"}
 Bir Abel kategorisinde komplekslerin bir kısa tam dizisi için şu geçerlidir:
 $$ \delta \circ H^i(\varphi) = -H^i(\pi) . $$ {#eq:lexh-sign}
 Demek ki $H^i(C) \cong H^i(\operatorname{cone}(f)) \to H^{i+1}(A)$ bileşkesi $-\delta$'dır.
@@ -46,14 +46,14 @@ Bu kitap $\pi$'yi korur ve işareti karşılaştırmaya koyar. @exr:lexh-negativ
 
 $\varphi$ ne zaman bir homotopi denkliğidir? @ex:chcx-no-inverse örneğinde değildir: $0$ derecesindeki $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ dizisi için $\varphi$ morfizması $P \to \mathbb{Z}/2$ kuazi izomorfizmasıdır ve $\mathsf{K}(\mathsf{Ab})$'de tersi yoktur.
 
-::: definition def:lexh-split (Derece derece parçalanan dizi)
+::: definition def:lexh-split (Derece derece parçalanan dizi) {lean="none: the definition is left to a later pass, with the results that use it"}
 Bir toplamsal kategoride bir **derece derece parçalanan dizi** (degreewise split sequence), komplekslerin $A \xrightarrow{f} B \xrightarrow{g} C$ morfizmalarından ve her $i$ için $s^i\colon C^i \to B^i$ ve $r^i\colon B^i \to A^i$ morfizmalarından oluşur; bunlar şunları sağlar:
 $$ rf = 1, \qquad gs = 1, \qquad gf = 0, \qquad rs = 0, \qquad fr + sg = 1 . $$ {#eq:lexh-split}
 :::
 
 Demek ki her $B^i$, $A^i \oplus C^i$ biçarpımıdır, ama $s$ ve $r$'nin diferansiyellerle değişmeli olması gerekmez. Bir Abel kategorisinde komplekslerin bir kısa tam dizisi, her $g^i$'nin bir $s^i$ kesiti olduğunda bu türdendir. O zaman $r^i$, $fr = 1 - sg$ ile belirlenir. $C^i$'ler projektif olduğunda ya da $A^i$'ler injektif olduğunda durum her zaman budur. Bir koninin @eq:lexh-cone-ses dizisi, $s(a) = (a, 0)$ ve $r(a, b) = b$ ile, her derecede parçalanır.
 
-::: theorem thm:lexh-split-cone (Derece derece parçalanan diziler ve koniler)
+::: theorem thm:lexh-split-cone (Derece derece parçalanan diziler ve koniler) {lean="none: the proof is long and is left to a later pass"}
 $A \xrightarrow{f} B \xrightarrow{g} C$, $s$ ve $r$ ile, bir toplamsal kategoride bir derece derece parçalanan dizi olsun. Şunu alın:
 $$ \theta = r\,d\,s\colon C^i \to A^{i+1} . $$ {#eq:lexh-theta}
 
@@ -85,12 +85,12 @@ Demek ki $\mathsf{K}(\mathcal{A})$'da $A \to B \to C$ dizisi, $-\theta\colon C \
 
 Hedefinin yerine ona homotopi denk bir kompleks koyarsak, her morfizma bir derece derece parçalanan dizinin birinci morfizması olur.
 
-::: definition def:lexh-cylinder (Bir morfizmanın silindiri)
+::: definition def:lexh-cylinder (Bir morfizmanın silindiri) {lean="none: Mathlib has no the mapping cylinder of a morphism of complexes"}
 $f\colon A \to B$ bir toplamsal kategoride komplekslerin bir morfizması olsun. $f$'ye ait **kompleks morfizmasının silindiri** (cylinder of a morphism), şu $\operatorname{cyl}(f)$ kompleksidir:
 $$ \operatorname{cyl}(f)^i = A^i \oplus A^{i+1} \oplus B^i, \qquad d(a, a', b) = (da - a',\ -da',\ fa' + db) . $$ {#eq:lexh-cylinder}
 :::
 
-::: proposition prop:lexh-cylinder (Silindir ve koni)
+::: proposition prop:lexh-cylinder (Silindir ve koni) {lean="none: the statement uses the mapping cylinder of a morphism of complexes, which Mathlib does not have"}
 $k(a) = (a, 0, 0)$, $j(b) = (0, 0, b)$ ve $q(a, a', b) = fa + b$ alın. O zaman $\operatorname{cyl}(f)$'de $d^2 = 0$'dır ve $k$, $j$ ve $q$, $qk = f$ ve $qj = 1$ olan, komplekslerin morfizmalarıdır. $q\colon \operatorname{cyl}(f) \to B$ morfizması, tersi $j$ olan bir homotopi denkliğidir. Şu derece derece parçalanan dizi vardır:
 $$ A \xrightarrow{\ k\ } \operatorname{cyl}(f) \xrightarrow{\ (a, a', b) \mapsto (a', b)\ } \operatorname{cone}(f) . $$ {#eq:lexh-cylinder-sequence}
 :::

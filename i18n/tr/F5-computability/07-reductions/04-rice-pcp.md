@@ -1,7 +1,7 @@
 ---
 title: Post eşleme problemi
 source: content/F5-computability/07-reductions/04-rice-pcp.md
-source_hash: "b9b78661"
+source_hash: "60e27a45"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\Sigma$ sonlu bir alfabe olsun.
 1. Bir *örnek*, $\frac{t_1}{b_1}, \dots, \frac{t_k}{b_k}$ biçiminde sonlu bir domino listesidir. Her domino, $\Sigma$ üzerinde bir üst kelime $t_i$ ve bir alt kelime $b_i$ olmak üzere bir kelime ikilisidir.
 2. Bir *eşleşme*, $\{ 1, \dots, k \}$ kümesinden sayıların, tekrarlara izin verilen, boş olmayan bir $i_1, \dots, i_n$ dizisidir ve $t_{i_1} t_{i_2} \cdots t_{i_n} = b_{i_1} b_{i_2} \cdots b_{i_n}$ eşitliğini sağlar.
 3. **Post eşleme problemi** (Post correspondence problem), bir örnek için eşleşmesi olup olmadığını sorar. *Değiştirilmiş problem*, $i_1 = 1$ olan bir eşleşmesi olup olmadığını sorar.
+:::
+
+::: lean def:rice-pcp
 :::
 
 @fig:rice-pcp dört dominolu bir örneği ve onun $1, 2, 3, 1, 4$ eşleşmesini gösteriyor. Dördüncü domino olmadan eşleşme yoktur. Bir eşleşme $i$ numaralı dominoyu $n_i$ kez kullansın. Üstteki ve alttaki $b$ harflerini saymak $n_2 = n_1$ verir, $c$ harflerini saymak $n_3 = n_2$ verir, $a$ harflerini saymak ise $n_1 + n_3 = n_1 + n_2 + n_3$ verir. Böylece $n_2 = 0$ olur, sonra $n_1 = n_3 = 0$ olur ve eşleşme boştur. Oysa bir eşleşme boş olamaz.
@@ -40,6 +43,9 @@ Her dominonun kelimeleri $\{ a \}$ üzerinde olsun, yani domino $\frac{a^{p_i}}{
 
 ::: proof
 $p_i = q_i$ olan bir domino tek başına bir eşleşmedir. $p_i > q_i$ ve $p_j < q_j$ ise $i$ dominosunu $q_j - p_j$ kez ve $j$ dominosunu $p_i - q_i$ kez, herhangi bir sırayla alın. Üst, alttan $(q_j - p_j)(p_i - q_i) + (p_i - q_i)(p_j - q_j) = 0$ harf daha uzundur ve tek harf üzerindeki aynı uzunlukta iki kelime eşittir. İkisi de sağlanmıyorsa, ya her $i$ için $p_i > q_i$ ya da her $i$ için $p_i < q_i$ olur. Bu durumda her dizinin üstü altından daha uzun ya da daha kısadır.
+:::
+
+::: lean prop:rice-pcp-unary
 :::
 
 ## Bir makinenin örneği

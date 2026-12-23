@@ -1,7 +1,7 @@
 ---
 title: Kuvvet serileri holomorfturlar
 source: content/N5-complex-analysis/02-complex-power-series/03-cps-holomorphic.md
-source_hash: "5fe55a2e"
+source_hash: "603f8898"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Türev serisi yine $R$ yarıçaplı bir kuvvet serisidir. Bu yüzden teoremi ist
 ::: corollary cor:cps-smooth (Bütün türevler)
 Yarıçapı $R > 0$ olan bir kuvvet serisinin toplamı $f$'nin, $D(c, R)$ üzerinde her mertebeden karmaşık türevi vardır ve
 $$ f^{(k)}(z) = \sum_{n=k}^{\infty} n(n - 1) \cdots (n - k + 1) \, a_n (z - c)^{n-k} . $$
+:::
+
+::: lean cor:cps-smooth
 :::
 
 Katsayılar, bu türevlerin merkezdeki değerlerinin faktöriyellere bölünmesiyle bulunur. Bu yüzden toplam, katsayılarını belirler.

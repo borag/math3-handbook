@@ -1,7 +1,7 @@
 ---
 title: Sonlu afin düzlemler
 source: content/G2-classical-geometry/01-hilbert-axioms/07-hax-finite-models.md
-source_hash: "17e531ee"
+source_hash: "c057391d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:hax-affine-plane (Sonlu afin düzlem)
 Her $\ell$ doğrusu ve $\ell$ üzerinde olmayan her $P$ noktası için $P$'den geçen ve $\ell$'ye paralel olan tek bir doğrunun bulunduğu geliş geometrisine afin düzlem denir. Noktaları sonlu sayıda olan bir afin düzleme **sonlu afin düzlem** (finite affine plane) denir.
+:::
+
+::: lean def:hax-affine-plane
 :::
 
 ## Bir cisim üzerindeki düzlem

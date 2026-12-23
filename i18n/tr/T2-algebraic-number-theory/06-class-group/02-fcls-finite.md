@@ -1,7 +1,7 @@
 ---
 title: "Sınıf grubu sonludur"
 source: content/T2-algebraic-number-theory/06-class-group/02-fcls-finite.md
-source_hash: "91771f66"
+source_hash: "c33c2191"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,10 +26,16 @@ $c$ bir sınıf olsun. Her sınıf $\mathcal{O}_K$'nin bir idealini içerir, ç�
 Demek ki her sınıf, normu en çok $M_K$ olan ideallerden birini içerir. Böyle yalnızca sonlu sayıda ideal vardır (@prop:idfn-finite) ve bunların her biri tek bir sınıfta bulunur. Demek ki yalnızca sonlu sayıda sınıf vardır.
 :::
 
+::: lean thm:fcls-finite
+:::
+
 Bu sonuca **sınıf grubunun sonluluğu** (finiteness of the class group) denir. Bölüm 3'ün verdiği sözü tutar; o bölüm bunu yalnızca sanal kuadratik cisimler için ispatlamıştı (@prop:idfn-class-bound). İspat bir hesaplama yolu da verir. Normu en çok $M_K$ olan idealler sonlu bir liste oluşturur ve her sınıfın bu listede bir üyesi vardır. Teoremin söylemediği şey, listedeki hangi ideallerin aynı sınıfta olduğudur. Bu, sonraki iki kısmın işidir.
 
 ::: definition def:fcls-class-number (Sınıf sayısı)
 $\operatorname{Cl}(K)$'nin mertebesine $K$'nin **sınıf sayısı** (class number) denir ve bu sayı $h_K$ diye yazılır.
+:::
+
+::: lean def:fcls-class-number
 :::
 
 Demek ki ancak ve ancak $\mathcal{O}_K$'nin her ideali esas ise $h_K = 1$'dir ve o zaman $\mathcal{O}_K$'de tek türlü çarpanlama geçerlidir (@prop:dede-class-trivial). Bir gerçek kuadratik cisim için $h_K$, Bölüm 8'in dar sınıf grubunun değil, Bölüm 3'ün sınıf grubunun mertebesidir.

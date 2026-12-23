@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/N11-elliptic-equations/99-back/02-n11-where-next.md
-source_hash: "7d93ffe5"
+source_hash: "6d22a0be"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bölüm 8'in özdeğerleri sınırlı bölgelerdeki operatörlere aittir. $\math
 
 ## N20 Geometrik Ölçü Teorisi
 
-Kısım 2.8 Sobolev eşitsizliğinden bir izoperimetrik eşitsizlik ispatladı, Bölüm 11 ise grafik olan minimal yüzeyler buldu. N20, çevresi en küçük olan kümeleri ve grafik olmayan yüzeyleri inceler. Kısım 12.7'nin düzeni, yani ölçeklenmiş bir enerjinin küçük olduğu yerde bir kestirim ve geri kalanın büyüklüğü için bir sınır, onun dönüm noktasında geri gelir. Orada, $\mathbb{R}^n$'de çevreyi en küçük yapan bir kümenin sınırı, boyutu en çok $n - 8$ olan kapalı bir kümenin dışında pürüzsüzdür. N7 ve G4 Manifoldlar gerekir.
+Kısım 2.8 Sobolev eşitsizliğinden bir izoperimetrik eşitsizlik ispatladı, Bölüm 11 ise grafik olan minimal yüzeyler buldu. N20, çevresi en küçük olan kümeleri ve grafik olmayan yüzeyleri inceler. Kısım 12.7'nin düzeni, yani ölçeklenmiş bir enerjinin küçük olduğu yerde bir kestirim ve geri kalanın büyüklüğü için bir sınır, onun dönüm noktasında geri gelir. Orada, $\mathbb{R}^n$'de çevreyi en küçük yapan bir kümenin sınırı, boyutu en çok $n - 8$ olan kapalı bir kümenin dışında pürüzsüzdür. G4 Manifoldlar da gerekir.
 
 ## C10 Sayısal KDD
 

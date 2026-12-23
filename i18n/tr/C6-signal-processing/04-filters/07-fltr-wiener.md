@@ -1,7 +1,7 @@
 ---
 title: "Gürültüye karşı en iyi filtre"
 source: content/C6-signal-processing/04-filters/07-fltr-wiener.md
-source_hash: "b05053af"
+source_hash: "87d2fd36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ c_x[k] = \mathbb{E}\big[ (x[n+k] - m)\, \overline{(x[n] - m)} \big] $$ {#eq:f
 değeri $n$'den bağımsızsa **geniş anlamda durağan dizi** (wide-sense stationary sequence) denir. $c_x$ sinyali onun [otokovaryans]{.idx}ıdır.
 :::
 
+::: lean def:fltr-wide-sense
+:::
+
 Bundan sonra bütün ortalamalar $0$'dır. O zaman $c_x[k] = \mathbb{E}\big[ x[n+k]\, \overline{x[n]} \big]$'dir ve $c_x[0]$ ortalama güçtür. Cauchy-Schwarz eşitsizliği gereğince $\lvert c_x[k] \rvert \le c_x[0]$'dır ve $c_x[-k] = \overline{c_x[k]}$'dir.
 
 Varyansı $\sigma^2$ olan beyaz gürültü için $c_w = \sigma^2 \delta$'dır. İkinci örneğimiz, kitabın başındaki gürültülü kaydın sinyalidir. $w$, varyansı $1$ olan beyaz gürültü olsun ve şunu alın:
@@ -25,6 +28,9 @@ O zaman $k \ge 0$ için $c_x[k] = 0.19 \sum_{j \ge 0} 0.9^{j}\, 0.9^{j+k} = 0.9^
 ::: definition def:fltr-power-spectrum (Güç spektral yoğunluğu)
 $x$, $c_x \in \ell^1$ olan geniş anlamda durağan bir dizi olsun. Bunun **güç spektral yoğunluğu** (power spectral density) şu sürekli fonksiyondur:
 $$ S_x(\omega) = \hat c_x(\omega) = \sum_{k \in \mathbb{Z}} c_x[k]\, e^{-ik\omega} . $$ {#eq:fltr-density}
+:::
+
+::: lean def:fltr-power-spectrum
 :::
 
 Bu adın üç nedeni vardır. Birincisi, $S_x \ge 0$'dır: ortalama $0$ için şu geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: "Deformasyonlar"
 source: content/A10-homological-algebra/07-lie-hochschild/07-lieh-deformation.md
-source_hash: "b72e04cc"
+source_hash: "fd72d04c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $A$, $k$ üzerinde bir cebir ve $M$ bir $A$-çift modülü olsun. Bir $E$ cebiri, çekirdeği $M \cdot M = 0$ koşulunu sağlayan $M$ olan örten bir $p\colon E \to A$ homomorfizmasıyla birlikte verilsin ve $e \in E$ ile $m \in M$ için $p(e)m = em$ ve $mp(e) = me$ olsun. Buna $A$'nın $M$ ile bir **karesi sıfır olan genişleme**si (square zero extension) denir. Denklik, $M$ üzerinde ve $A$ üzerinde birim dönüşüm olan bir izomorfizmadır. Bir $s\colon A \to E$ cebir homomorfizması için $ps = 1$ ise genişleme *parçalanır*.
 
-::: theorem thm:lieh-square-zero (Karesi sıfır olan genişlemeler ve $HH^2$)
+::: theorem thm:lieh-square-zero (Karesi sıfır olan genişlemeler ve $HH^2$) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $p$'nin doğrusal bir $s$ kesitini seçin ve $f(a, b) = s(a)s(b) - s(ab) \in M$ koyun. $E \mapsto [f]$ dönüşümü, $A$'nın $M$ ile karesi sıfır olan genişlemelerinin denklik sınıflarından $HH^2(A, M)$'ye birebir örten bir dönüşümdür. Bir genişleme ancak ve ancak sınıfı $0$ ise parçalanır.
 :::
 
@@ -28,13 +28,13 @@ verir, çünkü $h(a)h(b) = 0$'dır. Bu, $f + bh$'dir. $f' = f + bh$ olan iki ge
 
 ## Bir parametreye bağlı çarpımlar
 
-::: definition def:lieh-deformation (Deformasyon)
+::: definition def:lieh-deformation (Deformasyon) {lean="none: Mathlib has no first order deformations of an algebra"}
 $A[t]/(t^2) = A \oplus At$ üzerinde, $k[t]/(t^2)$ üzerinde çift doğrusal olan ve $t$ modülünde $A$'nın çarpımı olan birleşmeli bir çarpıma $A$'nın bir **birinci mertebeden deformasyon**u (first order deformation) denir. $t$ modülünde birim dönüşüm olan, $k[t]/(t^2)$-doğrusal ve birebir örten bir $A[t]/(t^2) \to A[t]/(t^2)$ dönüşümü bir çarpımı ötekine taşıyorsa bu ikisi *denk*tir. Aynı biçimde bir *formel deformasyon*, $A[[t]]$ kuvvet serileri üzerinde, $k[[t]]$ üzerinde bir çarpımdır.
 :::
 
 $k[t]/(t^2)$ üzerinde çift doğrusal bir çarpım, $A$ üzerindeki değerleriyle bilinir. Bunlar @eq:lieh-opening içindeki gibi $a \ast b = ab + t\,m_1(a, b)$'dir.
 
-::: theorem thm:lieh-deformation (Birinci mertebeden deformasyonlar ve $HH^2$)
+::: theorem thm:lieh-deformation (Birinci mertebeden deformasyonlar ve $HH^2$) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $\ast$'ı $m_1$'in sınıfına götüren dönüşüm, $A$'nın birinci mertebeden deformasyonlarının denklik sınıflarından $HH^2(A)$'ya birebir örten bir dönüşümdür.
 :::
 
@@ -57,7 +57,7 @@ $k[x]/(x^2)$'nin, onun $x^2 = t$ olan deformasyonunun ve, $k$'de $2 \neq 0$ iken
 $A[t]/(t^{n+1})$ üzerindeki bir $\ast$ çarpımının $m_1, \dots, m_n$ dönüşümleriyle birleşmeli olduğunu varsayın. Aynı formülü $t^{n+2}$ modülünde okuyun. O zaman $(a \ast b) \ast c - a \ast (b \ast c)$ *birleştiricisi* $t^{n+1}o(a, b, c)$'dir; burada
 $$ o(a, b, c) = \sum_{i=1}^{n} \big( m_i(m_{n+1-i}(a, b), c) - m_i(a, m_{n+1-i}(b, c)) \big) . $$ {#eq:lieh-obstruction}
 
-::: theorem thm:lieh-obstruction (Engel sınıfı)
+::: theorem thm:lieh-obstruction (Engel sınıfı) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $o$ dönüşümü $C^3(A, A)$'da bir koçevrimdir. Çift doğrusal bir $m_{n+1}$ dönüşümü, ancak ve ancak $bm_{n+1} = o$ ise $\ast + t^{n+1}m_{n+1}$'i $t^{n+2}$ modülünde birleşmeli yapar. Demek ki deformasyon ancak ve ancak $[o] \in HH^3(A)$ sınıfı $0$ ise $A[t]/(t^{n+2})$'ye genişler; bu sınıfa **engel sınıfı** (obstruction class) denir.
 :::
 
@@ -71,7 +71,7 @@ olur, çünkü $a, b, c, d$'nin beş çarpımından her biri, zıt işaretlerle 
 Dört elemanın beş çarpımı. Beşgenin her kenarı birleşme yasasının tek bir kullanımıdır ve etiketi, yasadan sapmayı ölçen birleştiricidir. Beşgenin çevresindeki, işaretlerle alınan toplam @eq:lieh-pentagon eşitliğidir.
 :::
 
-::: corollary cor:lieh-rigid (Katı cebirler)
+::: corollary cor:lieh-rigid (Katı cebirler) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 $HH^2(A) = 0$ ise $A$'nın her formel deformasyonu, bütün $m_i = 0$ olan $A[[t]]$ çarpımına denktir. $HH^3(A) = 0$ ise birinci mertebeden her deformasyon bir formel deformasyona genişler.
 :::
 
@@ -85,7 +85,7 @@ Demek ki $M_2(k)$ yerinden oynamaz ve hiçbir ayrılabilir cebir oynamaz.
 
 $A$, $k$ üzerinde sonlu boyutlu olsun ve Jacobson radikali $J = \operatorname{rad} A$ olsun. O zaman $J$ nilpotenttir (@thm:jrad-artinian-nilpotent) ve $A/J$ yarı basittir.
 
-::: theorem thm:lieh-wedderburn (Wedderburn esas teoremi)
+::: theorem thm:lieh-wedderburn (Wedderburn esas teoremi) {lean="none: the proof needs Wedderburn's principal theorem, which Mathlib does not have"}
 $A$, $A/J$'si ayrılabilir olan sonlu boyutlu bir cebir olsun. O zaman $A$'nın, vektör uzayları olarak $A = S \oplus J$ olan bir $S$ alt cebiri vardır. Demek ki $S \cong A/J$'dir.
 :::
 

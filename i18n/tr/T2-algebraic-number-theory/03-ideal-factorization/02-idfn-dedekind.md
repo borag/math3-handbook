@@ -1,7 +1,7 @@
 ---
 title: "Tam sayılar halkası bir Dedekind bölgesidir"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "9687b155"
+source_hash: "71defc95"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\mathcal{O}_K$ halkası, $\mathbb{Z}$'nin $K$ içindeki [[integral-closure|tam 
 $\mathcal{O}_K$'nin sıfırdan farklı bir asal idealine, bir $K$ **sayı cisminin asalı** (prime of a number field) denir.
 :::
 
+::: lean def:idfn-prime
+:::
+
 Demek ki $\mathbb{Q}$'nun bir $\mathfrak{p}$ asalı bir $p\mathbb{Z}$ idealidir. “Asal sayı” ise her zaman $\mathbb{Z}$'nin pozitif bir asalıdır.
 
 ::: proposition prop:idfn-primes (Asallar ve asal sayılar)
@@ -24,6 +27,9 @@ $\mathfrak{p}$, $K$'nin bir asalı olsun.
 1. $\mathfrak{p}$ tek bir $p$ asal sayısı içerir ve $\mathfrak{p} \cap \mathbb{Z} = p\mathbb{Z}$ olur.
 2. $\mathfrak{p}$ maksimaldir ve $\mathcal{O}_K/\mathfrak{p}$, $1 \leq f \leq n$ olmak üzere $p^f$ elemanlı sonlu bir cisimdir.
 3. Her $p$ asal sayısı için, $K$'nin $p$'yi içeren asalları $p\mathcal{O}_K$ idealinin asal çarpanlarıdır. Bunlardan en az bir tane vardır ve sayıları sonludur.
+:::
+
+::: lean prop:idfn-primes
 :::
 
 İspat @exr:idfn-primes alıştırmasıdır. 3. maddedeki asalların $p$'nin üstünde olduğunu söyleriz. $\mathbb{Z}[\sqrt{-5}]$ içinde $\mathfrak{p}_2$ ideali $2$'nin üstündeki biricik asaldır, $\mathfrak{p}_3$ ve $\mathfrak{p}_3'$ ise $3$'ün üstündeki iki asaldır. Bölüm 4, herhangi bir sayı cisminde $p$'nin üstündeki asalları bulur.
@@ -48,6 +54,9 @@ $\mathcal{O}_K$'nin sıfırdan farklı $\mathfrak{a}$ ve $\mathfrak{b}$ kesirli 
 $\mathfrak{c} = \mathfrak{a}\mathfrak{b}^{-1}$ olsun. $\mathfrak{a} \subseteq \mathfrak{b}$ ise $\mathfrak{c} \subseteq \mathfrak{b}\mathfrak{b}^{-1} = \mathcal{O}_K$ olur, dolayısıyla $\mathfrak{c}$, $\mathcal{O}_K$'nin bir idealidir ve $\mathfrak{a} = \mathfrak{b}\mathfrak{c}$'dir. Tersine $\mathfrak{b}\mathfrak{c} \subseteq \mathfrak{b}$'dir. Demek ki 1 ile 2 denktir. A7, @thm:dede-factorization teoreminin birinci maddesi gereğince $\mathcal{O}_K$'nin bir $\mathfrak{c}$ idealinin üsleri en az $0$'dır ve üsleri böyle olan bir çarpım $\mathcal{O}_K$'nin bir idealidir. Bu, 2 ile 3'ün denkliğini verir. Son ifade $\mathfrak{a} = \alpha\mathcal{O}_K$ durumudur.
 :::
 
+::: lean prop:idfn-divides
+:::
+
 Bu yüzden $\mathfrak{a} \subseteq \mathfrak{b}$ olduğunda $\mathfrak{b}$'nin $\mathfrak{a}$'yı böldüğünü söyleriz. Bölen, büyük olan idealdir. A7, @eq:dede-exponents kuralları şimdi $\mathbb{Z}$'deki gibi okunur: çarpımlar üsleri toplar, $\mathfrak{a} + \mathfrak{b}$ toplamı en büyük ortak bölendir ve $\mathfrak{a} \cap \mathfrak{b}$ kesişimi en küçük ortak kattır. İki ideal ancak ve ancak hiçbir asal ikisini birden bölmüyorsa [[coprime-ideals|aralarında asaldır]], yani $\mathfrak{a} + \mathfrak{b} = \mathcal{O}_K$'dir.
 
 ::: example ex:idfn-divisors-six (6'nın bütün bölenleri)
@@ -66,6 +75,9 @@ $\mathfrak{a}$ ve $\mathfrak{b}$, $\mathcal{O}_K$'nin sıfırdan farklı ve aral
 
 ::: proof
 Her $\mathfrak{p}$ asalı için $v_{\mathfrak{p}}(\mathfrak{a})$ ve $v_{\mathfrak{p}}(\mathfrak{b})$'den biri $0$'dır ve toplamları $m\,v_{\mathfrak{p}}(\mathfrak{c})$'dir. Demek ki her $\mathfrak{p}$ için iki üs de $m$'ye bölünür.
+:::
+
+::: lean prop:idfn-product-power
 :::
 
 Sayılar için bu ifadenin önünde iki engel vardır. Çarpanları aralarında asal olan bir $\beta\gamma = \delta^m$ çarpımı, önerme gereğince $(\beta) = \mathfrak{a}^m$ verir. Ama $\mathfrak{a}$'nın üreteci olmayabilir; $\mathfrak{a} = (\varepsilon)$ ise de $\beta$, ancak bir birim çarpanı farkıyla $\varepsilon^m$'dir. @sec:idfn-classes kısmındaki sınıf grubu birinci engeli ölçer, Bölüm 7 ise ikincisini inceler.

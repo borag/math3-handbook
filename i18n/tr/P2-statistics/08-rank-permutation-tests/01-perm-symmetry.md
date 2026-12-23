@@ -1,7 +1,7 @@
 ---
 title: Simetriden testler
 source: content/P2-statistics/08-rank-permutation-tests/01-perm-symmetry.md
-source_hash: "90feb9f9"
+source_hash: "5b7e5f15"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $$ P(R = r) = P(R \circ \sigma = r) = P(R = r \circ \sigma^{-1}) . $$
 $\sigma$ bütün permütasyonları dolaşırken $r \circ \sigma^{-1}$ de bütün permütasyonları dolaşır. Böylece $R$'nin $N!$ değerinin hepsi aynı olasılığa sahiptir ve bu olasılık $\frac{1}{N!}$'dir.
 
 Sürekli bir $F$ dağılımından alınan b.a.d. bir örneklem değiştirilebilirdir ve $i \ne j$ için bağımsızlık $P(Z_i = Z_j) = \int P(Z_j = x) \, dF(x) = 0$ verir, çünkü $F$'nin atomu yoktur.
+:::
+
+::: lean thm:perm-ranks-uniform
 :::
 
 Demek ki her $R_i$ rankı $\{1, \dots, N\}$ kümesi üzerinde düzgündür; ortalaması $\frac{N+1}{2}$, varyansı $\frac{N^2 - 1}{12}$'dir. Bir rank istatistiğinin hipotez altındaki dağılımı her sürekli dağılım için aynıdır: bu dağılım permütasyonlar üzerinde bir sayımdır. Ranklara dayanan testlere bu nedenle dağılımdan bağımsız testler denir.

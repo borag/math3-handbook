@@ -1,7 +1,7 @@
 ---
 title: "Bockstein dizisi"
 source: content/A10-homological-algebra/02-long-exact-sequences/03-lexh-bockstein.md
-source_hash: "fa50af96"
+source_hash: "e4ab0c4f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $C$ burulmasız değişmeli grupların bir kompleksi ve $n \geq 1$ olsun. $n$ il
 $$ 0 \to C \xrightarrow{\ n\ } C \to C/nC \to 0 $$ {#eq:lexh-n}
 komplekslerin bir kısa tam dizisidir. Bir $M$ değişmeli grubunun *$n$-burulması* için ${}_nM = \{x \in M : nx = 0\}$ yazarız.
 
-::: proposition prop:lexh-bockstein (Bockstein dizisi)
+::: proposition prop:lexh-bockstein (Bockstein dizisi) {lean="none: the proof is long and is left to a later pass"}
 $C$ burulmasız değişmeli grupların bir kompleksi ve $n \geq 1$ olsun.
 
 1. Her $i$ için şu doğal kısa tam dizi vardır:

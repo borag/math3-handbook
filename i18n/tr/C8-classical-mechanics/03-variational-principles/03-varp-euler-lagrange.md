@@ -1,7 +1,7 @@
 ---
 title: "Euler-Lagrange denklemi"
 source: content/C8-classical-mechanics/03-variational-principles/03-varp-euler-lagrange.md
-source_hash: "4060eb84"
+source_hash: "7b4f9baf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Bu, $L$'nin **Euler-Lagrange denklemi**dir (Euler-Lagrange equation).
 $q$ boyunca $f = L_q - \frac{d}{dt}L_v$ olsun; bu, sürekli bir fonksiyondur. $h(a) = h(b) = 0$ olan $h$ için @eq:varp-first-variation-parts, $\delta S(q)[h] = \int_a^b f \cdot h \, dt$ verir. $f = 0$ ise $q$ durağandır. $q$ durağan ise, $a$ ve $b$ yakınında sıfır olan bütün pürüzsüz $h$'ler için integral sıfırdır ve @lem:varp-fundamental gereğince $f = 0$'dır.
 :::
 
+::: lean thm:varp-euler-lagrange
+:::
+
 Denklem yereldir: durağan bir eğrinin bir parçası durağandır. Bu, Bölüm 2'deki Lagrange denklemidir, ama şimdi integrand keyfîdir. $L = \frac12 v^2 - \frac12 q^2$ için bu, $q'' = -q$, yani osilatörün denklemidir.
 
 ::: example ex:varp-lines (Doğrular)
@@ -32,6 +35,9 @@ $\mathbb{R}^n$'deki uzunluk için, $v \ne 0$ kümesi üzerinde, $L = \lvert v \r
 $L(q, v)$, $C^2$ sınıfından olsun ve $t$'ye bağlı olmasın; $q$ da kabul edilebilir bir $C^2$ eğrisi olsun. $q$, @eq:varp-euler-lagrange denklemini çözerse
 $$ q' \cdot L_v(q, q') - L(q, q') = \text{sabit} . $$ {#eq:varp-beltrami}
 Tersine, $n = 1$ olsun, @eq:varp-beltrami sağlansın ve $[a, b]$'nin her alt aralığında $q' \ne 0$ olan bir nokta bulunsun. O zaman $q$, @eq:varp-euler-lagrange denklemini çözer.
+:::
+
+::: lean prop:varp-beltrami
 :::
 
 İspat @exr:varp-beltrami alıştırmasıdır. Şu özdeşliğe dayanır:

@@ -1,7 +1,7 @@
 ---
 title: "Devirli gruplar ve serbest gruplar"
 source: content/A10-homological-algebra/06-group-cohomology/03-grco-cyclic.md
-source_hash: "9b7c7bbb"
+source_hash: "2b9ffe51"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $C_n$'nin kohomolojisi hiç bitmez. Demek ki $n \geq 2$ için $\mathbb{Z}$'nin $
 
 ## Serbest gruplar
 
-::: theorem thm:grco-free (Serbest bir grubun kohomolojisi)
+::: theorem thm:grco-free (Serbest bir grubun kohomolojisi) {lean="none: the proof is long and is left to a later pass"}
 $F$, bir $S$ kümesi üzerinde serbest grup olsun. O zaman $I_F$, tabanı $s \in S$ olan bütün $s - 1$'ler olan serbest bir $F$-modülüdür. Demek ki
 $$ 0 \to \bigoplus_{s \in S} \mathbb{Z}[F] \, e_s \xrightarrow{\ d\ } \mathbb{Z}[F] \xrightarrow{\ \varepsilon\ } \mathbb{Z} \to 0 , \qquad d(e_s) = s - 1 , $$ {#eq:grco-free}
 bir serbest çözülümdür, bütün $n \geq 2$ ve bütün $A$ için $H^n(F, A) = 0$ ve $H_n(F, A) = 0$'dır ve $H^1(F, A)$, $A \to \prod_{s \in S} A$, $a \mapsto (sa - a)_s$'nin koçekirdeğidir.

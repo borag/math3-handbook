@@ -1,7 +1,7 @@
 ---
 title: "3 üssü"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/07-cyfd-exponent-three.md
-source_hash: "930ee4f1"
+source_hash: "fc9b3ee6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ $$ x^3 - 1 = (x - 1)(x - \omega)(x - \omega^2) = \lambda^3 \, t(t + 1)(t - \omeg
 $\lambda$ modülünde son üç çarpan $t$, $t + 1$ ve $t - 1$'dir ve bunlardan biri $0$'dır. Demek ki $\lambda^4$, $x^3 - 1$'i böler.
 :::
 
+::: lean lem:cyfd-cubes
+:::
+
 ::: lemma lem:cyfd-unit-three (3 modülünde birimler)
 $\mathbb{Z}[\omega]$'nın bir $u$ birimi $3$ modülünde $1$'e ya da $-1$'e denkse $u = 1$ ya da $u = -1$ olur.
 :::
 
 ::: proof
 $\omega - 1 = -\lambda$ ve $\omega^2 - 1 = -\lambda(1 + \omega)$'dır ve ikisi için de $v = 1$'dir. $\omega + 1 = -\omega^2$ ve $\omega^2 + 1 = -\omega$ sayıları birimdir. Bunların hiçbiri $3$'e bölünmez. Aynısı $-\omega$ ve $-\omega^2$ için de doğrudur.
+:::
+
+::: lean lem:cyfd-unit-three
 :::
 
 ## Teorem
@@ -60,6 +66,9 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 Sağ taraf $\lambda^3$'e, dolayısıyla $3$'e bölünür. @lem:cyfd-cubes gereğince $\pm1 \pm \varepsilon \equiv 0 \pmod 3$ olur. Demek ki @lem:cyfd-unit-three gereğince $\varepsilon = \pm1$ ve $\varepsilon = \varepsilon^3$ olur. Yeni çözüm $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$'dır.
 
 *Durum C: $\lambda \mid x$ ya da $\lambda \mid y$.* Denklem $x$ ve $y$'ye göre simetriktir, dolayısıyla $\lambda \mid x$ olsun. O zaman $\lambda \nmid yz$ ve $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$ olur. @lem:cyfd-cubes gereğince $\pm u \equiv \pm 1 \pmod 3$ olur, dolayısıyla $u = \pm1$ ve $u = u^3$'tür. Dolayısıyla $(uz)^3 + (-y)^3 = x^3$ olur. Bu, birimi $1$ olan, durum B türünden bir çözümdür. Demek ki durum C de olanaksızdır.
+:::
+
+::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: "p-adik sayılar cismi"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "f2e50f8f"
+source_hash: "8958d24c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $F$, bir mutlak değeri olan bir cisim ve $\hat F$, onun bir metrik uzay olarak 
 $x_n, y_n \in F$ ile $x_n \to x$ ve $y_n \to y$ olsun. Yakınsak diziler sınırlıdır, diyelim $M$ ile. $\lvert x_ny_n - x_my_m \rvert \leq M\lvert x_n - x_m \rvert + M\lvert y_n - y_m \rvert$'den $(x_ny_n)$'nin bir Cauchy dizisi olduğunu görürüz. Aynı kestirim, limitinin yalnızca $x$ ve $y$'ye bağlı olduğunu gösterir. Toplamlar için bu daha kolaydır. $x \neq 0$ ise, belli bir $n$'den başlayarak $\lvert x_n \rvert \geq c$ olan bir $c > 0$ vardır ve $\lvert 1/x_n - 1/x_m \rvert \leq c^{-2}\lvert x_n - x_m \rvert$ olur. Demek ki $(1/x_n)$, $x$'in bir tersine yakınsar. Bir cismin yasaları ve bir mutlak değerin kuralları terimler için geçerlidir, dolayısıyla limitler için de geçerlidir.
 :::
 
+::: lean lem:padl-completion
+:::
+
 Demek ki $\mathbb{Q}_p$, $\mathbb{Q}$'yu yoğun bir alt cisim olarak içeren bir cisimdir ve $\lvert x \rvert_p$ onun üzerinde Arşimetçi olmayan bir mutlak değerdir (N3, @exr:cmpl-qp-field). Tamdır. $x_n \in \mathbb{Q}$ ile $x_n \to x \neq 0$ olsun. @eq:padl-isosceles gereğince $\lvert x_n - x \rvert_p < \lvert x \rvert_p$ olur olmaz $\lvert x_n \rvert_p = \lvert x \rvert_p$ olur. Demek ki $\lvert x \rvert_p$ yine $p$'nin bir kuvvetidir ve $\lvert x \rvert_p = p^{-v_p(x)}$, sıfırdan farklı her $x \in \mathbb{Q}_p$ için $v_p(x) \in \mathbb{Z}$'yi tanımlar.
 
 ## p-adik tam sayılar halkası
@@ -28,6 +31,9 @@ Demek ki $\mathbb{Q}_p$, $\mathbb{Q}$'yu yoğun bir alt cisim olarak içeren bir
 $\mathbb{Z}_p = \{x \in \mathbb{Q}_p : \lvert x \rvert_p \leq 1\}$ halkasına **p-adik tam sayılar halkası** (ring of p-adic integers) denir.
 :::
 
+::: lean def:padl-integers
+:::
+
 ::: proposition prop:padl-ring ($\mathbb{Z}_p$ halkası)
 1. $\mathbb{Z}_p$, yerel üreteci $p$ ve kesirler cismi $\mathbb{Q}_p$ olan bir ayrık değerleme halkasıdır. Birimleri $\lvert x \rvert_p = 1$ olan $x$'lerdir ve sıfırdan farklı idealleri, $k \geq 0$ için $p^k\mathbb{Z}_p$'dir.
 2. $k \geq 0$ için $\mathbb{Z} \to \mathbb{Z}_p$ içermesi bir $\mathbb{Z}/p^k\mathbb{Z} \cong \mathbb{Z}_p/p^k\mathbb{Z}_p$ izomorfizması verir. Özel olarak $\mathbb{Z}$, $\mathbb{Z}_p$'de yoğundur ve kalan sınıfı cismi $\mathbb{F}_p$'dir.
@@ -36,6 +42,9 @@ $\mathbb{Z}_p = \{x \in \mathbb{Q}_p : \lvert x \rvert_p \leq 1\}$ halkasına **
 ::: proof
 1. $v_p$ dönüşümü, $\mathbb{Q}_p$ üzerinde $v_p(p) = 1$ olan bir [[discrete-valuation|ayrık değerlemedir]] ve $\mathbb{Z}_p$ onun halkasıdır (A7, @def:dede-dvr, @def:dede-uniformizer). $v_p(x) = k$ olan bir eleman, $p^k$ ile bir birimin çarpımıdır. Demek ki bir ideali, elemanlarından $v_p$'si en küçük olan herhangi biri üretir.
 2. Bir tam sayı ancak ve ancak $p^k$ onu bölüyorsa $p^k\mathbb{Z}_p$'nin içindedir, dolayısıyla dönüşüm birebirdir. $x \in \mathbb{Z}_p$ olsun. $\lvert x - \frac ab \rvert_p \leq p^{-k}$ olan, en sade biçimde bir $\frac ab$ kesri vardır. O zaman $\lvert \frac ab \rvert_p \leq 1$'dir, dolayısıyla $p$, $b$'yi bölmez. $c$, $bc \equiv 1 \pmod{p^k}$ olan bir tam sayı olsun. O zaman $\frac ab - ac = \frac ab(1 - bc)$, $p^k\mathbb{Z}_p$'nin içindedir ve $x - ac$ de öyledir. Demek ki dönüşüm örtendir.
+:::
+
+::: lean prop:padl-ring
 :::
 
 $x, y \in \mathbb{Z}_p$ için $x - y \in p^k\mathbb{Z}_p$ ise $x \equiv y \pmod{p^k}$ yazıyoruz. 2. madde gereğince bu, tam sayılar için alışılmış denkliktir. $a$'nın $p^k$ modülündeki sınıfı, merkezi $a$ ve yarıçapı $p^{-k}$ olan kapalı yuvardır. Demek ki $\mathbb{Z}_p$, yarıçapı $1/p$ olan $p$ yuvarın birleşimidir, bunların her biri yarıçapı $1/p^2$ olan $p$ yuvarın birleşimidir ve bu böyle devam eder. Yuvarlar bir ağaç oluşturur; @fig:padl-tree onu $p = 3$ için gösterir.
@@ -50,6 +59,9 @@ $\mathbb{Z}_p$ uzayı kompakttır. Demek ki $\mathbb{Q}_p$'nin her kapalı yuvar
 
 ::: proof
 $\mathbb{Q}_p$ uzayı tamdır ve $\mathbb{Z}_p$ onun içinde kapalıdır. Her $k$ için, $0 \leq a < p^k$ olan $p^k$ tane $a + p^k\mathbb{Z}_p$ yuvarının birleşimidir, dolayısıyla tümüyle sınırlıdır. N3'teki @cor:cpt-closed-totally-bounded gereğince kompakttır. $\mathbb{Q}_p$'nin birden çok noktası olan bir kapalı yuvarı, bir $c \in \mathbb{Q}_p$ ve $k \in \mathbb{Z}$ için $c + p^k\mathbb{Z}_p$'dir ve $x \mapsto c + p^kx$ süreklidir.
+:::
+
+::: lean prop:padl-compact
 :::
 
 ## Basamaklar
@@ -109,6 +121,9 @@ func (x Num) Mul(y Num) Num {
     return reduce(x.P, x.V+y.V, min(x.N, y.N), u)
 }
 ```
+:::
+
+::: lean alg:padl-arithmetic
 :::
 
 ::: check chk:padl-field

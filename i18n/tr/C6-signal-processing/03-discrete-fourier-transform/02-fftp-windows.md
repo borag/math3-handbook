@@ -1,7 +1,7 @@
 ---
 title: "Sızıntı ve pencereler"
 source: content/C6-signal-processing/03-discrete-fourier-transform/02-fftp-windows.md
-source_hash: "b5b0ee18"
+source_hash: "7d998ed4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $N$ uzunluğunda bir **pencere fonksiyonu** (window function), $0 \le n < N$ iç
 3. **Hamming penceresi** (Hamming window) $w[n] = 0.54 - 0.46 \cos \frac{2\pi n}{N}$;
 4. [Blackman penceresi]{.idx} $w[n] = 0.42 - 0.5 \cos \frac{2\pi n}{N} + 0.08 \cos \frac{4\pi n}{N}$;
 5. $\beta \ge 0$ parametreli **Kaiser penceresi** (Kaiser window) $w[n] = I_0\big( \beta \sqrt{1 - (\tfrac{2n}{N} - 1)^2} \big) / I_0(\beta)$; burada $I_0(t) = \sum_{j \ge 0} \frac{(t/2)^{2j}}{(j!)^2}$'dir.
+:::
+
+::: lean def:fftp-window
 :::
 
 Birincisi dışında bütün pencereler uçlardaki örnekleri söndürür. Her biri $1 \le n \le N - 1$ için $w[n] = w[N - n]$ eşitliğini sağlar. Bu, pencerelerin periyodik biçimidir: kesirlerde $N - 1$ değil, $N$ vardır.

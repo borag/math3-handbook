@@ -1,7 +1,7 @@
 ---
 title: İdempotentleri kaldırma
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "1d456311"
+source_hash: "032a20a2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $a = 3$ ile $\mathbb{Z}/72$ içinde adımlar $3 \mapsto 45 \mapsto 9$ şeklinded
 $\mathbb{Z}/72$ halkasının $72$ elemanı bir çember üzerinde; $3 + (6)$ sınıfı işaretli: $3, 9, 15, \dots, 69$ olan on iki eleman. $a \mapsto 3a^2 - 2a^3$ adımı $3$'ü $45$'e, $45$'i $9$'a gönderir ve sınıfın dışına çıkmaz. $a^2 - a$ hataları $6$, $36$ ve $0$'dır, bu yüzden $9$ idempotenttir.
 :::
 
-::: algorithm alg:jrad-lift (Bir idempotenti kaldırma)
+::: algorithm alg:jrad-lift (Bir idempotenti kaldırma) {lean="none: the proof needs the explicit iteration and its bound on the number of steps, which are not in Lean yet"}
 Girdi: bir $R$ halkası, bir nil $N$ idealine üyelik için bir test, $a^2 - a \in N$ olan bir $a$ elemanı ve adım sayısı için bir $s$ sınırı. Çıktı: $e - a \in N$ olan bir $e$ idempotenti.
 
 1. $a^2 - a \in N$ olduğunu kontrol edin
@@ -73,7 +73,7 @@ Bir $e \neq 0$ idempotenti sıfırdan farklı iki ortogonal idempotentin toplam�
 
 $R$ sol Artin olsun ve $J = J(R)$ olsun. Yarı basit $\bar R = R/J$ halkasını basit sol ideallerin direkt toplamı olarak yazın: $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$; burada $\bar e_i$ tam ortogonal idempotentlerdir. @prop:jrad-lift-orthogonal gereğince bunlar $e_1, \dots, e_r$ idempotentlerine kaldırılır ve $R = Re_1 \oplus \dots \oplus Re_r$ olur. Bir $e$ idempotenti için $Re \to \bar R \bar e$ dönüşümü örtendir ve çekirdeği $Re \cap J = Je$'dir, çünkü $x \in Re$ için $x = xe$. Yani $Re/Je \cong \bar R \bar e$ olur. Bu bölüm modülü $Re$'nin tepesidir.
 
-::: proposition prop:jrad-pim-simple (Esas ayrışmaz modüller ve basit modüller)
+::: proposition prop:jrad-pim-simple (Esas ayrışmaz modüller ve basit modüller) {lean="none: the proof needs the lifting of idempotents and projective covers in several steps, a long argument that is not in Lean yet"}
 $R$ sol Artin bir halka olsun ve $J = J(R)$ olsun.
 
 1. $e$ bir ilkel idempotent ise $Re/Je$ basittir.

@@ -1,7 +1,7 @@
 ---
 title: "Mayer-Vietoris ve limitler"
 source: content/A10-homological-algebra/02-long-exact-sequences/07-lexh-mayer-vietoris.md
-source_hash: "c695502e"
+source_hash: "ec473c4c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 $f\colon B \to D$ ve $g\colon C \to D$ komplekslerin iki morfizması olsun ve $p\colon P \to B$ ve $q\colon P \to C$ ile $P$ geri çekmesine bakın (@def:lim-pullback). Bu, her derecede, şu morfizmanın çekirdeği olarak hesaplanır:
 $$ (f, -g)\colon B \oplus C \to D, \qquad (b, c) \mapsto fb - gc . $$ {#eq:lexh-difference}
 
-::: proposition prop:lexh-mayer-vietoris (Mayer-Vietoris dizisi)
+::: proposition prop:lexh-mayer-vietoris (Mayer-Vietoris dizisi) {lean="none: the proof is long and is left to a later pass"}
 $p\colon P \to B$, $q\colon P \to C$, $f\colon B \to D$ ve $g\colon C \to D$'nin oluşturduğu kare, bir Abel kategorisinde komplekslerin bir geri çekme karesi olsun ve @eq:lexh-difference epi olsun.
 
 1. Şu uzun tam dizi vardır:
@@ -42,7 +42,7 @@ Ortadaki dönüşümün çekirdeği $v_2 - v_0$ tarafından üretilir, dolayıs�
 
 Komplekslerin iki $A \to B \to C$ monomorfizmasının üç bölüm kompleksi vardır. Demek ki dört kısa tam dizimiz ve dört uzun tam dizimiz vardır. Altı grup ailesinin her biri bunların ikisinde geçer.
 
-::: proposition prop:lexh-triple (Bir üçlünün dizisi)
+::: proposition prop:lexh-triple (Bir üçlünün dizisi) {lean="none: the proof is long and is left to a later pass"}
 $A \to B \to C$ bir Abel kategorisinde komplekslerin monomorfizmaları olsun.
 
 1. $0 \to B/A \to C/A \to C/B \to 0$ dizisi tamdır. $H^i(C/B) \to H^{i+1}(B/A)$ bağlantı morfizması, $H^i(C/B) \to H^{i+1}(B)$ bağlantı morfizması ile $H^{i+1}(B) \to H^{i+1}(B/A)$ morfizmasının bileşkesidir.
@@ -61,7 +61,7 @@ $A \to B \to C$ bir Abel kategorisinde komplekslerin monomorfizmaları olsun.
 
 $J$ küçük bir [[filtered-category|filtreli kategori]] (@def:lim-filtered) ve $j \mapsto C_j$, $J$'den bir $R$ halkası üzerindeki modüllerin komplekslerine bir funktör olsun. Kolimit her derecede ayrı ayrı alınır.
 
-::: proposition prop:lexh-filtered (Kohomoloji ve filtreli kolimitler)
+::: proposition prop:lexh-filtered (Kohomoloji ve filtreli kolimitler) {lean="none: the proof is long and is left to a later pass"}
 $J$ küçük bir filtreli kategori ve $R$ bir halka olsun.
 
 1. $A_j \to B_j \to C_j$ her $j$ için $R$-modüllerin bir tam dizisi ve $j$'ye göre doğal ise $\operatorname{colim} A_j \to \operatorname{colim} B_j \to \operatorname{colim} C_j$ tamdır.

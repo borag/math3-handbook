@@ -1,7 +1,7 @@
 ---
 title: Rice-Shapiro teoremi
 source: content/F5-computability/08-computably-enumerable/04-cenum-rice-shapiro.md
-source_hash: "0d2eb48c"
+source_hash: "4b81429a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Rice teoremi gereğince aşikâr olmayan hiçbir indis kümesi karar verilebilir
 
 ::: definition def:cenum-index-ce (Sonlu fonksiyonlar, h.s. sınıflar)
 Tanım kümesi sonlu olan bir $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ kısmi fonksiyonuna *sonlu fonksiyon* denir. $\theta$ ve $\psi$ kısmi fonksiyonları için $\theta \subseteq \psi$, $\theta$'nın tanım kümesindeki her $x$ için $\psi(x) = \theta(x)$ demektir. Tek argümanlı kısmi hesaplanabilir fonksiyonların bir $\mathcal{C}$ sınıfının indis kümesi $\{ e : \varphi_e \in \mathcal{C} \}$ h.s. ise $\mathcal{C}$ sınıfına *h.s.* denir.
+:::
+
+::: lean def:cenum-index-ce
 :::
 
 ::: theorem thm:cenum-rice-shapiro (Rice-Shapiro teoremi) {lean="none: the proof is long and is left to a later pass"}
@@ -39,6 +42,9 @@ $\mathrm{Tot} = \{ e : \varphi_e \text{ tamdır} \}$, $\overline{\mathrm{Tot}}$,
 
 ::: proof
 Birim fonksiyon tamdır, oysa hiçbir sonlu fonksiyon tam değildir. Bu yüzden tam fonksiyonlar sınıfı soldan sağa yönü bozar ve $\mathrm{Tot}$ h.s. değildir. Diğer üç sınıf boş fonksiyonu içerir; boş fonksiyon her fonksiyonun sonlu bir parçasıdır. Sağdan sola yön gereğince, onu içeren h.s. bir sınıf her kısmi hesaplanabilir fonksiyonu içerir. Üçünden hiçbiri bunu yapmaz, çünkü birim fonksiyon tamdır ve tanım kümesi sonsuzdur.
+:::
+
+::: lean prop:cenum-tot
 :::
 
 Demek ki $\mathrm{Tot}$ ne h.s. ne de ko-h.s. kümedir. $\mathrm{Tot} \le_m K$ indirgemesi $\mathrm{Tot}$ kümesini h.s. yapardı (@prop:cenum-union), $\overline{K}$ kümesine bir indirgeme ise onu ko-h.s. yapardı. İkisi de yoktur ve $\mathrm{Tot}$, Bölüm 7'de vaat edilen anlamda $K$'dan daha zordur. @fig:cenum-landscape bölümdeki kümeleri yerleştiriyor.

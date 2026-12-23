@@ -1,7 +1,7 @@
 ---
 title: Pozitif tanımlı, bant ve üç köşegenli sistemler
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "ceaab5c9"
+source_hash: "87add348"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -118,6 +118,9 @@ ve bu hesap $8n - 7$ flop tutar.
 
 ::: proof
 $m_i$ ve $u_i$ için bağıntılar yok etmenin $i - 1$. adımıdır: yalnızca bir çarpan sıfırdan farklıdır ve yalnızca sonraki satırın köşegen elemanı değişir. $y_i$ için bağıntı, birim iki köşegenli $L$ ile ileri yerine koymadır ve son satır, iki köşegenli $U$ ile geriye doğru yerine koymadır. İleri tarama her $i \ge 2$ için bir bölme, iki çarpma ve iki çıkarma, yani $5(n - 1)$ flop tutar. Geri tarama $1 + 3(n - 1)$ flop tutar. Toplam $8(n - 1) + 1 = 8n - 7$ olur.
+:::
+
+::: lean prop:dls-thomas
 :::
 
 Üç köşegenli bir sistemin bu bağıntılarla çözülmesine **Thomas algoritması** (Thomas algorithm) denir. Go fonksiyonu `Thomas` $d$'nin bir kopyasını önce $y$ ile, sonra $x$ ile değiştirir:

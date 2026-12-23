@@ -1,7 +1,7 @@
 ---
 title: "Alt köşe ne söyler"
 source: content/A10-homological-algebra/08-spectral-sequences/05-spsq-five-term.md
-source_hash: "45e4c263"
+source_hash: "09b71348"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ tam dizilerinden gelir. Bunlar $H$'nin katmanlarının dizileriyle birleştirili
 
 ## Beş terim
 
-::: theorem thm:spsq-five-term (Beş terimli tam dizi)
+::: theorem thm:spsq-five-term (Beş terimli tam dizi) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E_2^{p,q} \Rightarrow H^{p+q}$ birinci bölgede olsun. Şu dizi tamdır:
 $$ 0 \to E_2^{1,0} \to H^1 \to E_2^{0,1} \xrightarrow{\ d_2\ } E_2^{2,0} \to H^2 $$ {#eq:spsq-five-term}
 $d_2$ dışındaki morfizmalar kenar morfizmalarıdır.
@@ -32,7 +32,7 @@ $2$. sayfanın alt köşesi. Toplam derece $1$'in iki konumu vardır ve dizinin 
 
 ## İki satır
 
-::: proposition prop:spsq-two-rows (İki satır)
+::: proposition prop:spsq-two-rows (İki satır) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E_2^{p,q} \Rightarrow H^{p+q}$ birinci bölgede olsun ve $s \geq 1$, $q \notin \{0, s\}$ için $E_2^{p,q} = 0$ olacak biçimde olsun. O zaman şu uzun tam dizi vardır:
 $$ \cdots \to E_2^{n,0} \to H^n \to E_2^{n-s,s} \xrightarrow{\ d_{s+1}\ } E_2^{n+1,0} \to H^{n+1} \to \cdots . $$ {#eq:spsq-two-rows}
 :::
@@ -61,7 +61,7 @@ Demek ki bilinen bir limit, burada bütün pozitif derecelerde $0$, diferansiyel
 
 ## İki sütun ve bir sayım
 
-::: proposition prop:spsq-two-columns (İki sütun)
+::: proposition prop:spsq-two-columns (İki sütun) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 $E_2^{p,q} \Rightarrow H^{p+q}$, $p \notin \{0, 1\}$ için $E_2^{p,q} = 0$ olan bir spektral dizi olsun. Her $n$ için şu tam dizi vardır:
 $$ 0 \to E_2^{1,n-1} \to H^n \to E_2^{0,n} \to 0 . $$ {#eq:spsq-two-columns}
 :::

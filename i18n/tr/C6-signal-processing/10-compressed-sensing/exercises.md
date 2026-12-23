@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/10-compressed-sensing/exercises.md
-source_hash: "046325bd"
+source_hash: "f0a17176"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ $\delta_{2k}$ ne kadar büyük olabilir?
 
 ::: exercise exr:cpsr-lean {level=2 lean=true}
 $t_1, \dots, t_4$ birbirinden farklı gerçek sayılar olsun. Elemanları $0 \le j \le 3$ olmak üzere $t_i^{\,j}$ olan $4 \times 4$ matrisin determinantının sıfırdan farklı olduğunu Lean'de ispatlayın. Bu, sütunları $(1, t_i, t_i^2, t_i^3)$ olan bir matris ve $2$-seyrek vektörler hakkında ne söyler?
+:::
+
+::: lean exr:cpsr-lean
 :::
 
 ## Konuşalım

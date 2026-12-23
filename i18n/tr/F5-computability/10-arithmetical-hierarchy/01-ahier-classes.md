@@ -1,7 +1,7 @@
 ---
 title: Sigma-n ve Pi-n bağıntıları
 source: content/F5-computability/10-arithmetical-hierarchy/01-ahier-classes.md
-source_hash: "7ba22fce"
+source_hash: "e0ccf4d9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir h.s. küme, $R$ karar verilebilir olmak üzere $\{ x : \exists y \, R(x, y) 
 $n \ge 1$ olsun. $R \subseteq \mathbb{N}^k$ bağıntısı için, her $x \in \mathbb{N}^k$ olmak üzere
 $$ R(x) \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_n \; D(x, y_1, \dots, y_n) $$
 denkliğini sağlayan karar verilebilir bir $D \subseteq \mathbb{N}^{k + n}$ bağıntısı varsa $R$ bağıntısına **$\Sigma_n$ bağıntısı** ($\Sigma_n$ relation) denir. Burada $n$ niceleyici dönüşümlüdür ve $\mathsf{Q}$, tek sayı olan $n$ için $\exists$, çift sayı olan $n$ için $\forall$ olur. Niceleyicileri $\forall$ ile başlayan aynı biçimdeki bağıntıya **$\Pi_n$ bağıntısı** denir. Hem $\Sigma_n$ hem $\Pi_n$ olan bağıntıya **$\Delta_n$ bağıntısı** denir. Bir $n$ için $\Sigma_n$ olan bir $A \subseteq \mathbb{N}$ kümesine **aritmetik küme** (arithmetical set) denir.
+:::
+
+::: lean def:ahier-sigma-n
 :::
 
 $\Sigma_n$, $\Pi_n$ ve $\Delta_n$ sınıfları **aritmetik hiyerarşi**yi (arithmetical hierarchy) oluşturur (@fig:ahier-opening). $\neg$ işaretini niceleyicilerin içinden geçirmek, $\Sigma_n$ bağıntılarının tümleyenlerinin $\Pi_n$ olduğunu gösterir. Sonda ya da başta yeni bir değişken üzerinde bir niceleyici kullanmak $\Sigma_n \cup \Pi_n \subseteq \Delta_{n + 1}$ olduğunu gösterir.
@@ -31,6 +34,9 @@ Madde 1: Ancak ve ancak $w = \pi(y, z)$ sayısı $\mathbb{N}$ üzerinde dolaşı
 Madde 2, sağdan sola: sınırlı bir formül karar verilebilir bir bağıntı tanımlar (@alg:pa-delta-zero) ve 1. madde her bloğu birleştirir. Soldan sağa: $D$ karar verilebilir olmak üzere $R(x) \iff \exists y_1 \cdots \mathsf{Q} y_n \, D(x, y)$ olsun. O zaman $D$ ve $\neg D$ h.s.'dir. Bu yüzden @thm:ginc-ce-sigma-one gereğince şu denklikleri sağlayan sınırlı $\theta$ ve $\theta'$ formülleri ile $u = (u_1, \dots, u_m)$ ve $v = (v_1, \dots, v_l)$ blokları vardır:
 $$ D(x, y) \iff \mathfrak{N} \models \exists u_1 \cdots \exists u_m \, \theta(x, y, u) \iff \mathfrak{N} \models \forall v_1 \cdots \forall v_l \, \neg \theta'(x, y, v). $$
 $\mathsf{Q}$, $\exists$ ise $D$ yerine $\theta$ ile birlikte $\exists u$ bloğunu koyun. $\mathsf{Q}$, $\forall$ ise $\neg \theta'$ ile birlikte $\forall v$ bloğunu koyun. Yeni blok son bloğa katılır ve formülün $n$ bloğu olur. $\Pi_n$ için ispat aynıdır.
+:::
+
+::: lean prop:ahier-contraction
 :::
 
 Bir formülün içinde, sınırlı $z + z = (x + y) \cdot S(x + y) + (y + y)$ formülü $z = \pi(x, y)$ olduğunu söyler ve bir bloğu daraltır (@fig:ahier-prefixes).
@@ -82,6 +88,9 @@ $$ \forall y < z \, \exists v \, P(x, y, v) \iff \exists s \, \forall y < z \, P
 Soldan sağa, $v_0, \dots, v_{z - 1}$ tanıklarını tek bir $s$ dizisi olarak kodlayın (@thm:rgm-sequence-coding). $P(x, y, \operatorname{entry}(s, y + 1))$ bağıntısı, 1. madde ve tümleyenler gereğince $\Pi_{n - 1}$ bağıntısıdır ($n = 1$ iken doğrudan). Tümevarım varsayımı gereğince onun $\forall y < z$ hâli de öyledir. Ayrıca $\exists y < z \, \exists v \, P \iff \exists v \, \exists y < z \, P$ olur ve bu, $\Pi_{n - 1}$ için tümevarım varsayımı gereğince $\Sigma_n$ bağıntısıdır. $\Pi_n$ durumu bunun dualidir ve tümleyenlerle çıkar.
 
 Madde 3, tümleyenler yoluyla 2. maddeden çıkar.
+:::
+
+::: lean thm:ahier-closure
 :::
 
 ::: check chk:ahier-classes

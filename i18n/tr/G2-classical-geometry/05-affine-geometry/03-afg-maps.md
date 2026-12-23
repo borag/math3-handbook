@@ -1,7 +1,7 @@
 ---
 title: Afin dönüşümler
 source: content/G2-classical-geometry/05-affine-geometry/03-afg-maps.md
-source_hash: "e455bc45"
+source_hash: "c32be2f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir [[linear-map]] vektörlerin toplamlarını korur, bir afin dönüşüm ise n
 Bir $f \colon \mathcal{A} \to \mathcal{B}$ dönüşümü için, her $P$ noktası ve her $v \in V$ için
 $$ f(P + v) = f(P) + L(v) $$
 olacak biçimde bir $L \colon V \to V'$ doğrusal dönüşümü varsa $f$'ye **afin dönüşüm** (affine map) denir. $L$ dönüşümüne $f$'nin [doğrusal kısım]{.idx} dönüşümü denir.
+:::
+
+::: lean def:afg-affine-map
 :::
 
 Koşul, $f(Q) - f(P) = L(Q - P)$ demektir. $F^n \to F^m$ afin dönüşümleri, $m \times n$ türünde bir $M$ matrisi ve $t = f(0)$ ile $x \mapsto Mx + t$ biçimindeki dönüşümlerdir. Bunlar, homojen koordinatlarda @prop:affine-matrix ile verilen matrislerdir. $\tau_v(P) = P + v$ ötelemesi, doğrusal kısmı $I$ olan bir afin dönüşümdür.
@@ -26,6 +29,9 @@ eşitliği sağlanıyorsa afindir.
 $f$ afin olsun. Orijin olarak $P_1$ alınırsa $\sum_i \lambda_i P_i$ noktası $P_1 + \sum_i \lambda_i (P_i - P_1)$ olur ve $f$ onu $f(P_1) + \sum_i \lambda_i L(P_i - P_1) = f(P_1) + \sum_i \lambda_i \bigl(f(P_i) - f(P_1)\bigr)$ noktasına gönderir. Bu nokta $\sum_i \lambda_i f(P_i)$'dir.
 
 Tersine, $f$ afin bileşimleri korusun. Bir $O$ noktası seçin ve $L(v) = f(O + v) - f(O)$ olsun. $O + tv$ noktası $(1 - t) O + t (O + v)$ olduğundan $f(O + tv) = (1 - t) f(O) + t f(O + v)$ ve $L(tv) = t L(v)$ bulunur. $O + u + v$ noktası, $1$, $1$, $-1$ ağırlıklarıyla $(O + u) + (O + v) - O$ olduğundan $L(u + v) = L(u) + L(v)$ olur. Demek ki $L$ doğrusaldır. Son olarak $f(P + v) = f(O + (P - O) + v) = f(O) + L(P - O) + L(v) = f(P) + L(v)$.
+:::
+
+::: lean prop:afg-map-combinations
 :::
 
 Demek ki bir afin dönüşüm bir doğruyu bir doğruya ya da bir noktaya gönderir, orta noktaları ve barisentrik koordinatları korur, $P + W$ kümesini $f(P) + L(W)$ kümesine gönderir. Bu da paralel alt uzayları paralel tutar.
@@ -56,6 +62,9 @@ Bir afin birebir örten dönüşümün tersi afin bileşimleri korur, dolayısı
 $\mathcal{A} \to \mathcal{A}$ afin birebir örten dönüşümlerinin grubuna $\mathcal{A}$ için **afin grup** (affine group) denir. $\mathcal{A} = F^n$ için bu grup $\mathrm{AGL}_n(F)$'dir. Bu grubun $x \mapsto Mx + t$ elemanını, $M \in \mathrm{GL}_n(F)$ ve $t \in F^n$ olmak üzere $(M, t)$ diye yazarız.
 :::
 
+::: lean def:afg-affine-group
+:::
+
 $M(Nx + s) + t = MNx + (Ms + t)$ kuralı şu çarpımı verir:
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 Bu, @prop:affine-matrix içindeki blok matrislerin çarpımıdır.
@@ -80,12 +89,18 @@ $(x, y) \mapsto (x + y, y)$ kayması uzunlukları ve dik açıları değiştirir
 $A \ne B$ olsun ve $C$, $D$ noktaları bir $\lambda \in F$ için $D - C = \lambda (B - A)$ olacak biçimde seçilsin. $\lambda$ sayısı $CD$'nin $AB$'ye oranıdır; buna **paralel doğru parçalarının oranı** (ratio of parallel segments) denir ve $\lambda = \overline{CD} / \overline{AB}$ yazılır.
 :::
 
+::: lean def:afg-ratio
+:::
+
 ::: proposition prop:afg-ratio-kept (Afin dönüşümler oranları korur)
 $f$, $f(A) \ne f(B)$ olan bir afin dönüşüm olsun. $\overline{CD} / \overline{AB} = \lambda$ ise $\overline{f(C) f(D)} / \overline{f(A) f(B)} = \lambda$ olur.
 :::
 
 ::: proof
 $L$ doğrusal kısım olmak üzere $f(D) - f(C) = L(D - C) = \lambda L(B - A) = \lambda \bigl( f(B) - f(A) \bigr)$.
+:::
+
+::: lean prop:afg-ratio-kept
 :::
 
 ::: check chk:afg-maps

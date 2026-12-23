@@ -1,7 +1,7 @@
 ---
 title: "Projektif aileler"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/03-kext-projective.md
-source_hash: "a61fec20"
+source_hash: "19727540"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $J = \{t_1, t_2, t_3\}$ ve $I = \{t_1, t_3\}$ için $\pi_{JI}$ dönüşümü. (a
 ::: definition def:kext-projective-family (Projektif aile)
 $(E, \mathcal{E})$ bir ölçülebilir uzay ve $T$ boş olmayan bir küme olsun. Sonlu ve boş olmayan her $J \subseteq T$ için $\mu_J$, $(E^J, \mathcal{E}^{\otimes J})$ üzerinde bir olasılık olsun. Şu koşul sağlanıyorsa $(\mu_J)$ ailesine bir **projektif ölçü ailesi** (projective family of measures) denir:
 $$ \mu_J \circ \pi_{JI}^{-1} = \mu_I \qquad \text{sonlu, boş olmayan bütün kümeler için: } I \subseteq J \subseteq T . $$ {#eq:kext-projective}
+:::
+
+::: lean def:kext-projective-family
 :::
 
 Her sürecin sonlu boyutlu dağılımları bir projektif aile oluşturur. @sec:kext-extension kısmındaki genişleme teoremi bunun karşıtıdır.
@@ -40,6 +43,9 @@ $m \colon T \to \mathbb{R}$ olsun ve $K$, $T \times T$ üzerinde pozitif yarı t
 
 ::: proof
 $\mu_J$ dağılımı @prop:lind-gaussian-linear önermesinin 1. maddesi gereğince vardır. $I \subseteq J$ için $\pi_{JI}$ dönüşümü doğrusaldır, $y \mapsto Ay$ biçimindedir; burada $A$, $t \in I$ için $A_{tt} = 1$ ve öteki elemanları $0$ olan $I \times J$ matrisidir. $Y \sim \mathcal{N}(m_J, K_J)$ olsun. @prop:lind-gaussian-linear önermesinin 2. maddesi gereğince $AY \sim \mathcal{N}(A m_J, A K_J A^{\mathsf T})$'dir. $A m_J$ vektörü $m_I$'dır, $A K_J A^{\mathsf T}$ matrisi ise $K_J$'nin $I$ ile indislenen satır ve sütunlarını korur, dolayısıyla $K_I$'dır. Buradan $\mu_J \circ \pi_{JI}^{-1} = \mu_I$ çıkar.
+:::
+
+::: lean prop:kext-gaussian-consistent
 :::
 
 @eq:kext-min-cov ile verilen $\min(s, t)$ kovaryansı $[0, \infty)$ üzerinde pozitif yarı tanımlıdır. Gerçekten de $\min(s, t) = \int_0^\infty \mathbf{1}_{[0, s]}(u) \mathbf{1}_{[0, t]}(u) \, du$ olduğundan
@@ -108,6 +114,9 @@ func GaussianSample(rng *rand.Rand, L [][]float64) []float64 {
 }
 
 ```
+:::
+
+::: lean alg:kext-gaussian-sample
 :::
 
 $1, 2, 3$ anlarında $\min(s, t)$ için $L$ çarpanının satırları $(1)$, $(1, 1)$ ve $(1, 1, 1)$'dir. Dolayısıyla $LZ = (Z_1, Z_1 + Z_2, Z_1 + Z_2 + Z_3)$, açılıştaki Gauss yürüyüşüdür.
@@ -187,6 +196,9 @@ func Inconsistency(f Family, times []int) float64 {
 }
 
 ```
+:::
+
+::: lean alg:kext-consistency
 :::
 
 $\{0, 1, 2\}$ üzerinde, satırları $(0.9, 0.1, 0)$, $(0.2, 0.5, 0.3)$ ve $(0, 0.4, 0.6)$ olan ve $0$'dan başlatılan zinciri alın. $(0, 2, 5)$, $(7, 1, 3, 4)$ ve $(2, 0)$ zaman listelerinde test en çok $10^{-12}$ döndürür. $(1, 2)$ anlarındaki dağılım $(0, 0)$'a $0.81$, $(0, 1)$'e $0.09$ ve $(1, 1)$'e $0.05$ kütlesini verir. Testten geçemeyen bir aile, $\mathbb{P}(1) = 1 / (\lvert J \rvert + 1)$ olan $\lvert J \rvert$ tane bağımsız madenî paranın dağılımıdır. $(4, 0, 9)$ anlarında test $0.1181$ döndürür.

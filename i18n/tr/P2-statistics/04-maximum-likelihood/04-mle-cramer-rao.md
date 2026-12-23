@@ -1,7 +1,7 @@
 ---
 title: Cramér-Rao alt sınırı
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "ded53ced"
+source_hash: "38903bc4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ g'(\theta) = \frac{d}{d\theta} E_\theta T = \int t(x) \frac{\partial}{\partia
 $E_\theta S_n = 0$ olduğundan $E_\theta(T S_n) = \operatorname{Cov}_\theta(T, S_n) = E_\theta[(T - g(\theta)) S_n]$ olur. Cauchy-Schwarz eşitsizliği (@thm:cauchy-schwarz-expectation) şunu verir:
 $$ g'(\theta)^2 = \big( E_\theta[(T - g(\theta)) S_n] \big)^2 \le E_\theta (T - g(\theta))^2 \; E_\theta S_n^2 = \operatorname{Var}_\theta T \cdot n I(\theta) , $$
 burada son eşitlik @prop:mle-information-additive gereğince geçerlidir. $n I(\theta) > 0$ ile bölün.
+:::
+
+::: lean thm:mle-cramer-rao
 :::
 
 $\frac{g'(\theta)^2}{n I(\theta)}$ sayısına $g(\theta)$ için **Cramér-Rao alt sınırı** (Cramér-Rao bound) denir. $g(\theta) = \theta$ için bu sayı $\frac{1}{n I(\theta)}$ olur, yani örneklemin bilgisinin tersidir. Alt sınır, yansızlığı yalnızca ortalamanın $g'(\theta)$ türevi aracılığıyla kullanır. Yanlılığı $b(\theta)$ olan bir kestirici için aynı ispat $\operatorname{Var}_\theta T \ge \frac{(g'(\theta) + b'(\theta))^2}{n I(\theta)}$ sonucunu verir (@exr:mle-biased-bound).
@@ -54,6 +57,9 @@ Bu geçerliyse model, yeterli istatistiği $T$ olan bir üstel ailedir.
 Cauchy-Schwarz eşitsizliğinde eşitlik ancak ve ancak $S_n$ ile $T - g(\theta)$ olasılık 1 ile doğrusal bağımlıysa sağlanır. Hiçbiri olasılık 1 ile 0'a eşit değildir: $\operatorname{Var} S_n = nI(\theta) > 0$ ve alt sınıra göre $\operatorname{Var} T > 0$. Bu yüzden eşitlik ancak ve ancak bir $a(\theta) \neq 0$ sayısı için $S_n = a(\theta)(T - g(\theta))$ ise sağlanır. Bu her $\theta$ için geçerliyse bir $\theta_0$ noktası alın ve $\theta$'ya göre integral alın:
 $$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
 Böylece $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$ olur ve bu, @def:pest-exponential-family tanımının biçimidir.
+:::
+
+::: lean cor:mle-efficiency
 :::
 
 Sonuç, @ex:mle-information-examples örneğini açıklar. Bernoulli, Poisson ve normal modellerinde $T = \bar X$ için skor $a(\theta)(\bar X - \theta)$ biçimindedir ve $a$ sırasıyla $\frac{n}{p(1-p)}$, $\frac{n}{\lambda}$ ve $\frac{n}{\sigma^2}$'dir. Bu yüzden $\bar X$ etkindir, varyansı $\frac{1}{nI}$'dir ve $I$, tek bir gözlemin varyansının tersidir.

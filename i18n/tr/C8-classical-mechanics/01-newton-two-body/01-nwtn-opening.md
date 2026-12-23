@@ -1,7 +1,7 @@
 ---
 title: "Bir eğri olarak hareket"
 source: content/C8-classical-mechanics/01-newton-two-body/01-nwtn-opening.md
-source_hash: "3fabeaf1"
+source_hash: "92678138"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bir olay, $\mathbb{R} \times \mathbb{R}^3$'ün bir $(t, \mathbf{x})$ noktasıdı
 
 ::: definition def:nwtn-galilean-group (Galilei grubu)
 Bir Galilei dönüşümü, $\mathbb{R} \times \mathbb{R}^3$'ün, herhangi iki olay arasındaki zaman aralığını ve eşzamanlı herhangi iki olay arasındaki uzaklığı koruyan bir afin birebir örten dönüşümüdür. Bu dönüşümler bileşke altında bir grup oluşturur; bu gruba **Galilei grubu** (Galilean group) denir.
+:::
+
+::: lean def:nwtn-galilean-group
 :::
 
 Üç tür kolayca görülür. $\mathbf{u}, \mathbf{b} \in \mathbb{R}^3$, $s \in \mathbb{R}$ ve $R \in O(3)$ olsun. Düzgün hareket $g_1(t, \mathbf{x}) = (t, \mathbf{x} + \mathbf{u} t)$, kaydırma $g_2(t, \mathbf{x}) = (t + s, \mathbf{x} + \mathbf{b})$ ve yansıma da içerebilen dönme $g_3(t, \mathbf{x}) = (t, R\mathbf{x})$'tir.
@@ -30,6 +33,9 @@ Demek ki her Galilei dönüşümü, tam olarak bir yolla, bir düzgün hareketin
 Tersine, bir afin dönüşüm, bir $3 \times 3$ $B$ matrisiyle $g(t, \mathbf{x}) = (\alpha t + \mathbf{a} \cdot \mathbf{x} + s, \ B\mathbf{x} + \mathbf{u} t + \mathbf{b})$ biçimindedir. $g$ bir Galilei dönüşümüyse, bütün olaylar için $\alpha(t_2 - t_1) + \mathbf{a} \cdot (\mathbf{x}_2 - \mathbf{x}_1) = t_2 - t_1$'dir, dolayısıyla $\alpha = 1$ ve $\mathbf{a} = \mathbf{0}$'dır. Eşzamanlı olaylar için görüntüler eşzamanlıdır ve uzaklıkları $\lvert B(\mathbf{x}_2 - \mathbf{x}_1) \rvert$'dir. Demek ki her $\mathbf{w}$ için $\lvert B\mathbf{w} \rvert = \lvert \mathbf{w} \rvert$'dir ve $B$ ortogonaldir.
 
 Parametreler biriciktir: $g(0, \mathbf{0}) = (s, \mathbf{b})$'dir, $g(t, \mathbf{0})$'ın yeri $\mathbf{u} t + \mathbf{b}$, $g(0, \mathbf{x})$'in yeri de $R\mathbf{x} + \mathbf{b}$'dir. Son olarak $g_1 \circ g_2 \circ g_3 (t, \mathbf{x}) = (t + s, R\mathbf{x} + \mathbf{b} + \mathbf{u}(t + s))$'dir. Bu, ancak ve ancak kaydırma $\mathbf{b}$ yerine $\mathbf{b} - \mathbf{u} s$ kullanırsa $g$'dir.
+:::
+
+::: lean prop:nwtn-galilean-structure
 :::
 
 Demek ki grubun $1 + 3 + 3 + 3 = 10$ parametresi vardır ve @exr:nwtn-galilean-dimension, grubun 10 boyutlu bir manifold olduğunu gösterir.
@@ -72,6 +78,9 @@ Her Galilei dönüşümü @eq:nwtn-newton denklemlerinin çözümlerini çözüm
 $g$'nin parametreleri @eq:nwtn-galilean içindekiler olsun. Bir çözümün görüntüsü $\mathbf{y}_i(t + s) = R\mathbf{x}_i(t) + \mathbf{u} t + \mathbf{b}$'dir. O zaman $\mathbf{y}_i' = R\mathbf{x}_i' + \mathbf{u}$ ve $\mathbf{y}_i'' = R\mathbf{x}_i''$'dür. $\mathbf{y}$ bir çözüm olduğundan
 $$ R \, \mathbf{F}_i(\mathbf{x}, \mathbf{x}', t) = \mathbf{F}_i(R\mathbf{x} + \mathbf{u} t + \mathbf{b}, \ R\mathbf{x}' + \mathbf{u}, \ t + s) . $$
 @thm:exu-picard-lindelof gereğince her $(\mathbf{x}, \mathbf{v})$'den her $t$ anında bir çözüm geçer, dolayısıyla bu, kümenin tamamında geçerlidir. $R = I$ ve $\mathbf{u} = \mathbf{b} = \mathbf{0}$ ile 1. maddeyi elde ederiz. $R = I$, $s = 0$, $\mathbf{u} = \mathbf{0}$ ve $\mathbf{b} = -\mathbf{x}_1$ ile kuvvetler, $\mathbf{x}_j - \mathbf{x}_1$ noktalarındaki değerlerine eşittir. $t = 0$, $\mathbf{b} = \mathbf{0}$ ve $\mathbf{u} = -\mathbf{v}_1$ ile aynısı hız vektörleri için geçerlidir. Bu, 2. maddedir. Madde 3, $s = 0$, $\mathbf{u} = \mathbf{b} = \mathbf{0}$ durumudur.
+:::
+
+::: lean prop:nwtn-galilean-invariance
 :::
 
 ::: example ex:nwtn-inertia (Boş uzayda bir nokta)

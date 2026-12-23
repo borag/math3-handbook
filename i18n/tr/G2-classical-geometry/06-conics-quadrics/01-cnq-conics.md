@@ -1,7 +1,7 @@
 ---
 title: Düzlemde konikler
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "fe009ea9"
+source_hash: "041b83ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ $$ |PF| = e \cdot \operatorname{dist}(P, d) $$
 odağı $F$, doğrultmanı $d$ ve dış merkezliği $e$ olan koniktir.
 :::
 
+::: lean def:cnq-conic-focus
+:::
+
 ::: definition def:cnq-eccentricity (Dış merkezlik ve tür)
 @def:cnq-conic-focus ile verilen konik, $e < 1$ ise bir elips, $e = 1$ ise bir parabol, $e > 1$ ise bir hiperboldür. $e$ sayısı koniğin [[eccentricity|dış merkezliğidir]].
+:::
+
+::: lean def:cnq-eccentricity
 :::
 
 @fig:cnq-focus-directrix içindeki resim, aynı odak ve doğrultmanla her türden bir konik gösterir.

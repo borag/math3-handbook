@@ -1,7 +1,7 @@
 ---
 title: Kareler toplamları ve F testi
 source: content/P2-statistics/11-analysis-of-variance/02-anova-sums-of-squares.md
-source_hash: "e5a64a24"
+source_hash: "84913801"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,6 +70,9 @@ $\mathbf{y}$'nin $V_T$ üzerine izdüşümü grup ortalamalarının $\mathbf{m}$
 
 1. $\boldsymbol{\mu}$ ortalaması $V_T$ içinde yer alır, bu yüzden $(I - P_T)\mathbf{Y} = \sigma(I - P_T)\mathbf{Z}$ olur. $P = P_T$ ile @thm:sdist-projection-chi-squared gereğince $\frac{\operatorname{SSW}}{\sigma^2} = \lVert (I - P_T)\mathbf{Z} \rVert^2 \sim \chi^2(N - k)$ olur ve bu, $P_T\mathbf{Z}$'den bağımsızdır. Grup ortalamaları, $P_T\mathbf{Y} = \boldsymbol{\mu} + \sigma P_T\mathbf{Z}$ vektörünün elemanlarıdır.
 2. $H_0$ altında $\boldsymbol{\mu} = \mu\mathbf{1}$ vektörü $V_0$ içinde yer alır, bu yüzden $(P_T - P_0)\mathbf{Y} = \sigma(P_T - P_0)\mathbf{Z}$ olur. Aynı teorem, $L$ üzerine izdüşümle birlikte $\frac{\operatorname{SSB}}{\sigma^2} \sim \chi^2(k - 1)$ verir. Bu, grup ortalamalarının bir fonksiyonudur, bu yüzden madde 1 gereğince $\operatorname{SSW}$'den bağımsızdır. O zaman $F = \frac{(\operatorname{SSB}/\sigma^2)/(k - 1)}{(\operatorname{SSW}/\sigma^2)/(N - k)}$, @def:sdist-f içindeki orandır ve $\sigma$ sadeleşir.
+:::
+
+::: lean thm:anova-f-null
 :::
 
 $F > F_{k-1,N-k,\alpha}$ olduğunda $H_0$'ı $\alpha$ düzeyinde reddeden teste **F testi** (F test) denir. Bu testin p-değeri, $F' \sim F(k - 1, N - k)$ için $\mathbb{P}(F' \ge F)$'dir. Test tek yönlüdür: ortalamalar arasındaki farklar $\operatorname{SSB}$'yi büyütür, onu küçülten bir şey yoktur. @fig:anova-f-null, $F$'nin simüle edilmiş değerlerini yoğunlukla karşılaştırıyor.

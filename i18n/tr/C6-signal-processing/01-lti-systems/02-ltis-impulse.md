@@ -1,7 +1,7 @@
 ---
 title: "Darbe yanıtı"
 source: content/C6-signal-processing/01-lti-systems/02-ltis-impulse.md
-source_hash: "4744a8f0"
+source_hash: "2dfeb1b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Sonlu boyutlu bir uzay üzerindeki bir doğrusal dönüşümü, onu bir taban ü
 
 ::: definition def:ltis-impulse-response (Birim darbe, darbe yanıtı)
 $\delta[0] = 1$ ve $n \ne 0$ için $\delta[n] = 0$ olan $\delta$ sinyaline **birim darbe** (unit impulse) denir. $\delta$'yı içeren bir uzay üzerinde tanımlı bir $T$ DZD sisteminin **darbe yanıtı** (impulse response), $h = T\delta$ sinyalidir.
+:::
+
+::: lean def:ltis-impulse-response
 :::
 
 Üç komşunun ortalaması için $n = -1, 0, 1$ iken $h[n] = \frac13$, öteki $n$'ler için $h[n] = 0$'dır. Özyineleme durgun hâlden başlar, dolayısıyla $n < 0$ için $h[n] = 0$ ve $h[0] = 0.1$'dir. $0$ zamanından sonra girdi $0$'dır, dolayısıyla $n \ge 0$ için $h[n] = 0.1 \cdot 0.9^n$ olur. Bu örneklerin toplamı $1$'dir.

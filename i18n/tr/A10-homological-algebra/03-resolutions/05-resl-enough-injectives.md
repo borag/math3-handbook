@@ -1,7 +1,7 @@
 ---
 title: "Yeterince injektif nesne"
 source: content/A10-homological-algebra/03-resolutions/05-resl-enough-injectives.md
-source_hash: "8e35ec9a"
+source_hash: "e42dbaff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $x \in X$ ve $E$ bir değişmeli grup olsun. $x_\ast E$ gökdelen demetinin (@de
 $$ \operatorname{Hom}(\mathcal{F}, x_\ast E) \cong \operatorname{Hom}(\mathcal{F}_x, E) . $$ {#eq:resl-skyscraper-adjoint}
 Gerçekten, bir $\mathcal{F} \to x_\ast E$ morfizması, her açık $U \ni x$ için bir tane olmak üzere, kısıtlamalarla uyumlu $\mathcal{F}(U) \to E$ homomorfizmalarından oluşan bir ailedir. Sapın evrensel özelliği gereğince (@def:shv-stalk) böyle bir aile, $\mathcal{F}_x$ sapından çıkan tek bir homomorfizmadır. Demek ki $x_\ast$, sap funktörünün sağ eşleniğidir ve sap funktörü iki yandan tamdır (@thm:shv-abelian).
 
-::: theorem thm:resl-sheaves (Demetlerde yeterince injektif nesne vardır)
+::: theorem thm:resl-sheaves (Demetlerde yeterince injektif nesne vardır) {lean="none: the statement uses the category of sheaves of abelian groups on a space as an abelian category with its derived functors, which Mathlib does not have"}
 $X$ bir topolojik uzay olsun. $X$ üzerindeki değişmeli grupların her demetinden, $E_x$ bölünebilir gruplar olmak üzere $\prod_{x \in X} x_\ast E_x$ biçimindeki injektif bir demete bir mono vardır.
 :::
 
@@ -36,7 +36,7 @@ $E_0 = E_1 = \mathbb{Q}$ ile @thm:resl-sheaves teoreminin ispatı daha büyük $
 
 ## Çok az projektif nesne
 
-::: proposition prop:resl-no-projectives (Çok az projektif demet)
+::: proposition prop:resl-no-projectives (Çok az projektif demet) {lean="none: the statement uses the category of sheaves of abelian groups on a space as an abelian category with its derived functors, which Mathlib does not have"}
 $\mathbb{R}$ uzayı üzerindeki $\mathbb{Z}$ sabit demeti, projektif bir demetin bir bölüm demeti değildir. Demek ki $\mathsf{Sh}(\mathbb{R}, \mathsf{Ab})$'de yeterince projektif nesne yoktur.
 :::
 

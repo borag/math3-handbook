@@ -1,7 +1,7 @@
 ---
 title: "Bir tam taban"
 source: content/T2-algebraic-number-theory/01-number-fields/05-nfld-basis.md
-source_hash: "b02eabef"
+source_hash: "822f6c90"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $\mathbb{Q}(\sqrt d)$'nin tam sayıları, $a$ ve $b$ tam sayılarıyla $a + b\om
 
 ::: definition def:nfld-integral-basis (Tam taban)
 Bir $K$ sayı cisminin bir **tam taban**ı (integral basis), $K$'nin tam sayılarından oluşan ve şu özelliği taşıyan bir $\omega_1, \dots, \omega_n$ listesidir: her $\alpha \in \mathcal{O}_K$, $a_1, \dots, a_n \in \mathbb{Z}$'nin tek bir seçimi için $a_1\omega_1 + \dots + a_n\omega_n$'e eşittir.
+:::
+
+::: lean def:nfld-integral-basis
 :::
 
 Demek ki bir tam taban, $\mathcal{O}_K$ değişmeli grubunun bir tabanıdır. $K$'nin $\mathbb{Q}$ üzerinde, tam sayılardan oluşan bir tabanının bir tam taban olması gerekmez. $1, \sqrt{-3}$ listesi $\mathbb{Q}(\sqrt{-3})$'ün bir tabanıdır, ama $(1 + \sqrt{-3})/2$ onun tam sayı katsayılı bir bileşimi değildir.
@@ -30,6 +33,9 @@ O zaman $\mathcal{O}_K$, $\mathbb{Z}^n$'nin bir alt grubuna izomorftur ve bir $r
 $\omega_1, \dots, \omega_n$ bir tam taban olsun. $\omega_i$'ler arasındaki rasyonel katsayılı bir bağıntı, ortak bir paydayla çarpıldıktan sonra tam sayı katsayılı bir bağıntı verir. Demek ki $\omega_i$'ler $\mathbb{Q}$ üzerinde bağımsızdır ve $n$ bağımsız eleman $K$'nin bir tabanını oluşturur.
 :::
 
+::: lean thm:nfld-integral-basis
+:::
+
 İspat, ifadenin söylediğinden fazlasını verir. Birebir $T$ dönüşümü $e_1, \dots, e_n$'yi bağımsız vektörlere gönderir ve bunlar $\mathbb{Z}^n$'nin sonlu indeksli bir alt grubunu üretir. Demek ki $e_i$'lerin tam sayı katsayılı toplamlarının $\mathcal{O}_K$ içindeki indeksi sonludur ve yalnızca sonlu sayıda payda olanaklıdır. Bölüm 2 bunu, ölçü olarak $(\operatorname{Tr}(e_ie_j))$ matrisinin determinantını alan bir algoritmaya dönüştürür.
 
 ::: corollary cor:nfld-ideal-rank (İdealler, rankı $n$ olan serbest gruplardır)
@@ -38,6 +44,9 @@ $I$, $\mathcal{O}_K$'nin sıfırdan farklı bir ideali olsun. O zaman $I$, rank�
 
 ::: proof
 @prop:nfld-fractions gereğince $I$ ideali pozitif bir $m$ tam sayısı içerir, dolayısıyla $m\mathcal{O}_K \subseteq I \subseteq \mathcal{O}_K$ olur. $I$, rankı $n$ olan serbest bir grubun alt grubu olarak, bir $r \leq n$ rankıyla serbesttir. Rankı $n$ olan serbest $m\mathcal{O}_K$ grubunu içerir, dolayısıyla $r = n$ olur. $\mathcal{O}_K/I$ bölüm halkası $\mathcal{O}_K/m\mathcal{O}_K$'nin bir bölüm grubudur ve bu ikinci grup, $m^n$ elemanlı $(\mathbb{Z}/m\mathbb{Z})^n$'ye izomorftur.
+:::
+
+::: lean cor:nfld-ideal-rank
 :::
 
 ::: example ex:nfld-ideal-basis (Bir idealin bir tabanı)
@@ -56,6 +65,9 @@ Kuadratik bir cisim için $1, \omega$ bir tam tabandır, dolayısıyla $\mathcal
 
 ::: definition def:nfld-power-basis (Kuvvetlerden oluşan tam taban)
 $K$'nin $1, \alpha, \dots, \alpha^{n-1}$ biçimindeki bir tam tabanına **kuvvetlerden oluşan tam taban** (power integral basis) denir. Böyle bir taban ancak ve ancak bir $\alpha \in \mathcal{O}_K$ için $\mathcal{O}_K = \mathbb{Z}[\alpha]$ ise vardır. Böyle bir tabanı olan bir cisme monojen denir.
+:::
+
+::: lean def:nfld-power-basis
 :::
 
 İki koşul şu nedenle uyuşur. $\mathcal{O}_K = \mathbb{Z}[\alpha]$ ise $\alpha$, $K$'yi üretir ve minimal polinomu, derecesi $n$ olan, tam sayı katsayılı monik bir polinomdur. Onunla bölme, $\mathbb{Z}[\alpha]$'nın her elemanını $\alpha^{n-1}$'e kadar olan kuvvetlerle yazar.

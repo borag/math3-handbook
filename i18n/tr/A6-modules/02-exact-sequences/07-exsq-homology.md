@@ -1,7 +1,7 @@
 ---
 title: Kompleksler ve homoloji
 source: content/A6-modules/02-exact-sequences/07-exsq-homology.md
-source_hash: "c5149374"
+source_hash: "3f8c235b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ O hâlde $d_1 d_2(f) = (v_2 - v_1) - (v_2 - v_0) + (v_1 - v_0) = 0$ olur, yani b
 Köşeleri $v_0, v_1, v_2$ olan, $i < j$ için $v_i$'den $v_j$'ye giden $e_{ij}$ ayrıtlarına ve $f$ yüzüne sahip üçgen. Sınır matrisleri $d_1(e_{ij}) = v_j - v_i$ ve $d_2(f) = e_{12} - e_{02} + e_{01}$ ile verilir.
 :::
 
-::: proposition prop:exsq-circle-homology (Çember ve üçgen)
+::: proposition prop:exsq-circle-homology (Çember ve üçgen) {lean="none: the homology needs the cellular chain complex of the circle and its maps, which are not in Lean yet"}
 Çemberde $H_0 \cong \mathbb{Z}$ ve $H_1 \cong \mathbb{Z}$ olur ve $H_1$, $z = e_{01} + e_{12} - e_{02}$ ilmeğinin sınıfı tarafından üretilir. Dolu üçgende $H_0 \cong \mathbb{Z}$, $H_1 = 0$ ve $H_2 = 0$ olur.
 :::
 
@@ -48,7 +48,7 @@ Köşeleri $v_0, v_1, v_2$ olan, $i < j$ için $v_i$'den $v_j$'ye giden $e_{ij}$
 
 $\mathbb{Z}$ üzerinde, sonlu serbest modüllerden oluşan bir kompleksin homolojisi, matrislerinin Smith normal biçimlerinden okunabilir (A4, @thm:snf-smith).
 
-::: proposition prop:exsq-homology-smith (Smith biçimlerinden homoloji)
+::: proposition prop:exsq-homology-smith (Smith biçimlerinden homoloji) {lean="none: the proof needs the Smith form of a matrix as a product with invertible matrices, which Mathlib does not have"}
 $C$, $C_k = \mathbb{Z}^{n_k}$ olan bir kompleks olsun ve $r_k$, $d_k$'nin rankı olsun. $s_1, \dots, s_{r_{k+1}}$, $d_{k+1}$'in Smith normal biçiminin sıfırdan farklı köşegen elemanları olsun. O zaman şu izomorfizma vardır:
 $$ H_k(C) \cong \mathbb{Z}^{\,n_k - r_k - r_{k+1}} \oplus \mathbb{Z}/s_1 \oplus \cdots \oplus \mathbb{Z}/s_{r_{k+1}}. $$ {#eq:exsq-homology-smith}
 :::
@@ -61,7 +61,7 @@ Smith normal biçimi, $C_k$ için bir $e_1, \dots, e_{n_k}$ tabanı verir ve $s_
 
 $s_i = 1$ elemanları sıfır toplam terimleri verir. $n_k - r_k - r_{k+1}$ sayısı, $C$'nin $k$-inci *Betti sayısıdır*.
 
-::: algorithm alg:exsq-homology (Serbest ℤ-modüllerden oluşan bir kompleksin homolojisi)
+::: algorithm alg:exsq-homology (Serbest ℤ-modüllerden oluşan bir kompleksin homolojisi) {lean="none: the proof that the method is correct rests on homology from the Smith form, which is not in Lean yet"}
 Girdi: $n_0, \dots, n_t$ rankları ve $d_1, \dots, d_t$ dönüşümlerinin tam sayı matrisleri; $d_k$ matrisinin $n_{k-1}$ satırı ve $n_k$ sütunu vardır. Çıktı: her $H_k$ için Betti sayısı ve burulma.
 
 1. Boyutları kontrol edin ve her $k$ için $d_{k-1} d_k = 0$ olduğunu kontrol edin.

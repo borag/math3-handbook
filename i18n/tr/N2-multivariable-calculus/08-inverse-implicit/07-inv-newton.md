@@ -1,7 +1,7 @@
 ---
 title: "$\\mathbb{R}^n$ içinde Newton yöntemi"
 source: content/N2-multivariable-calculus/08-inverse-implicit/07-inv-newton.md
-source_hash: "100fb4fe"
+source_hash: "99d9d44f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -100,6 +100,9 @@ $$ \mathbf{x}_{k+1} - \mathbf{p} = \mathbf{x}_k - \mathbf{p} - M^{-1}\big(\mathb
 Büyük parantezi sınırlamak için $\mathbf{G}(\mathbf{x}) = \mathbf{F}(\mathbf{x}) - M\mathbf{x}$ diyelim. Parantez $-\big(\mathbf{G}(\mathbf{x}_k) - \mathbf{G}(\mathbf{p})\big)$ olur. $\mathbf{G}$'nin Jacobi matrisi $D\mathbf{F}(\mathbf{x}) - D\mathbf{F}(\mathbf{x}_k)$ olur. Yuvarın içinde kalan $[\mathbf{p}, \mathbf{x}_k]$ doğru parçası üzerinde bunun normu en çok $\gamma \lVert \mathbf{x} - \mathbf{x}_k \rVert \le \gamma e_k$ olur. Ortalama değer eşitsizliği (@thm:mean-value-inequality) $\lVert \mathbf{G}(\mathbf{x}_k) - \mathbf{G}(\mathbf{p}) \rVert \le \gamma e_k \cdot e_k$ verir. Böylece şu eşitsizlik elde edilir:
 $$ e_{k+1} \le \lVert M^{-1} \rVert \, \gamma e_k^2 \le \beta\gamma e_k^2 = K e_k^2 . $$
 $e_k \le \rho \le 1/(2K)$ olduğundan $e_{k+1} \le (K e_k) e_k \le \tfrac12 e_k$ olur, yani $\mathbf{x}_{k+1}$ de $\bar B(\mathbf{p}, \rho)$ içindedir. Tümevarımla bütün yinelemeler bu yuvardadır, @eq:inv-newton-quadratic her $k$ için geçerlidir ve $e_k \le 2^{-k} e_0 \to 0$ olur.
+:::
+
+::: lean thm:newton-rn
 :::
 
 $\mathbf{F}$, $C^2$ sınıfından ve $D\mathbf{F}(\mathbf{p})$ tersinir ise teoremdeki gibi $r$, $\beta$ ve $\gamma$ sayıları vardır. İkinci türevler küçük bir kapalı yuvarda sınırlıdır. Ortalama değer eşitsizliğini $D\mathbf{F}$'nin elemanlarına uygulayınca $\gamma$ elde edilir. $\beta$ sınırı, @thm:inverse-function teoreminin ispatındaki Adım 4'ün argümanından gelir: $\lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert \, \lVert D\mathbf{F}(\mathbf{x}) - D\mathbf{F}(\mathbf{p}) \rVert \le \tfrac12$ olan yerlerde $D\mathbf{F}(\mathbf{x})$ matrisi tersinirdir ve $\lVert D\mathbf{F}(\mathbf{x})^{-1} \rVert \le 2 \lVert D\mathbf{F}(\mathbf{p})^{-1} \rVert$ olur (@exr:inv-perturbation). Demek ki Newton yöntemi, Jacobi matrisinin tersinir olduğu bir çözüme yeterince yakın her başlangıç noktasından karesel olarak yakınsar. N1'de @thm:newton-quadratic aynı şeyi tek denklem için söyler.

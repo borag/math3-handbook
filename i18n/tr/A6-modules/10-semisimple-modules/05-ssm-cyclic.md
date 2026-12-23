@@ -1,7 +1,7 @@
 ---
 title: Devirli grupların grup cebirleri
 source: content/A6-modules/10-semisimple-modules/05-ssm-cyclic.md
-source_hash: "2201e142"
+source_hash: "41152a0a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $\mathbb{C}$ üzerinde $x^n - 1$ polinomunun, $\zeta = e^{2\pi i/n}$ olmak üzer
 $$ e_j = \frac{1}{n} \sum_{t=0}^{n-1} \zeta^{-jt} g^t . $$ {#eq:ssm-fourier}
 olsun. $t$ indisini kaydırmak $g e_j = \zeta^j e_j$ verir. Böylece $g^t e_l = \zeta^{lt} e_l$ ve $e_j e_l = \frac{1}{n} \sum_t \zeta^{(l - j)t} e_l = \delta_{jl} e_l$ olur. $\sum_j \zeta^{-jt}$ toplamı $t = 0$ için $n$, diğer durumlarda $0$'dır, dolayısıyla $\sum_j e_j = 1$ olur. Böylece $\mathbb{C}[C_n] = \bigoplus_j \mathbb{C} e_j$ olur ve bir elemanın $e_j$ tabanındaki koordinatları onun ayrık Fourier dönüşümüdür. $n = 2$ için iki idempotent $(1 + g)/2$ ve $(1 - g)/2$'dir. $p \nmid n$ olmak üzere $\mathbb{F}_p$ üzerinde çarpanları A4'te bulmuştuk: $\Phi_d$, $e$ dereceli $\varphi(d)/e$ tane indirgenemez çarpana ayrılır; burada $e$, $p$'nin $d$ modülündeki mertebesidir (@prop:irrt-cyclotomic-mod-q). Örneğin $\mathbb{F}_2$ üzerinde $x^7 - 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1)$ olur, dolayısıyla $\mathbb{F}_2[C_7] \cong \mathbb{F}_2 \times \mathbb{F}_8 \times \mathbb{F}_8$ bulunur.
 
-::: algorithm alg:ssm-cyclic (Devirli bir grup cebirinin basit toplam terimleri)
+::: algorithm alg:ssm-cyclic (Devirli bir grup cebirinin basit toplam terimleri) {lean="none: the proof that the method is correct needs the factors of x^n - 1 by cyclotomic polynomials over the rationals and over finite fields, a long argument that is not in Lean yet"}
 Girdi: $n \geq 1$ ve $\mathbb{Q}$ cismi için $p = 0$ ya da $\mathbb{F}_p$ için bir $p$ asalı. Çıktı: $k[C_n]$'nin basit toplam terimlerinin boyutları ya da “yarı basit değil”.
 
 1. $p > 0$ ve $p \mid n$ ise: “yarı basit değil” döndürün
@@ -75,7 +75,7 @@ Testler, $n \leq 30$ için $\mathbb{Q}$ üzerindeki boyutları ve $\mathbb{F}_2$
 
 ## Bozulan en küçük durum
 
-::: proposition prop:ssm-f2-c2 ($C_2$'nin $\mathbb{F}_2$ üzerindeki grup cebiri)
+::: proposition prop:ssm-f2-c2 ($C_2$'nin $\mathbb{F}_2$ üzerindeki grup cebiri) {lean="none: the list of all submodules needs the group algebra as a concrete type and a case check, a long computation that is not in Lean yet"}
 $\mathbb{F}_2[C_2] = \{0, 1, g, 1 + g\}$ halkasının kendi üzerinde bir modül olarak tam olarak üç alt modülü vardır: $0$, $L = \{0, 1 + g\}$ ve halkanın kendisi. Dolayısıyla $L$'nin tümleyeni yoktur ve $\mathbb{F}_2[C_2]$ yarı basit değildir.
 :::
 

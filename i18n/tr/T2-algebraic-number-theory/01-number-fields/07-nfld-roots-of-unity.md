@@ -1,7 +1,7 @@
 ---
 title: "Bir cisimdeki birim kökler"
 source: content/T2-algebraic-number-theory/01-number-fields/07-nfld-roots-of-unity.md
-source_hash: "6a793d68"
+source_hash: "69cca6b1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $K$ derecesi $n$ olan bir sayı cismi, $\mu_K$ de $K$'deki bütün birim kökler
 1. Birim köklerin çarpımları ve tersleri birim köklerdir, dolayısıyla $\mu_K$ bir gruptur. Bir birim kök bir cebirsel tam sayıdır ve eşleniklerinin mutlak değeri $1$'dir. $B = 1$ ile @thm:nfld-bounded gereğince $\mu_K$ kümesi sonludur. Bir cismin çarpımsal grubunun sonlu bir alt grubu devirlidir (A3, @prop:fab-field-cyclic). Mertebesi $2$ olan $-1$'i içerir, dolayısıyla $w_K$ çift sayıdır.
 2. Bir ilkel $m$-inci birim kök, $\mu_K$'nin mertebesi $m$ olan bir elemanıdır, dolayısıyla $m \mid w_K$ olur. $K$'nin, $\mathbb{Q}$ üzerindeki derecesi $\varphi(m)$ olan bir alt cismini üretir (A5, @thm:cycl-irreducible). Kule yasası gereğince bir alt cismin derecesi $n$'yi böler. $\mu_K$'nin bir üreteci bir ilkel $w_K$-inci birim köktür; bu, son iddiayı verir.
 3. Gerçek bir gömme birebirdir ve $\mu_K$'yi gerçek birim köklere gönderir. Bunlar $1$ ve $-1$'dir.
+:::
+
+::: lean prop:nfld-roots-of-unity
 :::
 
 3\. madde gereğince derecesi tek sayı olan bir cisim yalnızca $\pm 1$'i içerir, tümüyle gerçek her cisim de öyledir. 2. madde $w_K$'yi sınırlar, çünkü $\varphi(m)$, $m$ ile birlikte sonsuza ıraksar (@exr:nfld-roots-of-unity). Onun karşıtı geçersizdir: $\varphi(4) = 2$, $\mathbb{Q}(\sqrt 2)$'nin derecesini böler, ama bu cisimde mertebesi $4$ olan bir birim kök yoktur. @exr:nfld-roots-of-unity sonluluğu başka bir yolla, $w_K \leq 2n^2$ sınırıyla ispatlar.

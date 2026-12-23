@@ -69,7 +69,7 @@ Bir ölçü, $p_x \ge 0$ ve toplamı $1$ olan ağırlıklarla verilir. Ancak ve 
 :::
 
 ::: solution exr:uqe-three-ergodic
-Örneğin $\delta_0$, $\frac12(\delta_{1/3} + \delta_{2/3})$ ve $m$. İlk ikisinin her biri bir döngü üzerindedir, dolayısıyla değişmez bir küme döngüsü ya içerir ya da ona hiç değmez ve bu ölçüler ergodiktir. $m$ için bkz. @prop:mps-doubling. @thm:uqe-extreme gereğince bunların herhangi ikisi karşılıklı tekildir. Doğrudan: $\{0\}$, $\{\frac13, \frac23\}$ kümeleri ve çemberin geri kalanı ayrıktır ve her ölçünün kütlesi bunlardan biri üzerinde $1$'dir.
+Örneğin $\delta_0$, $\frac12(\delta_{1/3} + \delta_{2/3})$ ve $m$. İlk ikisinin her biri bir döngü üzerindedir, dolayısıyla değişmez bir küme döngüyü ya içerir ya da ona hiç değmez ve bu ölçüler ergodiktir. $m$ için bkz. @prop:mps-doubling. @thm:uqe-extreme gereğince bunların herhangi ikisi karşılıklı tekildir. Doğrudan: $\{0\}$, $\{\frac13, \frac23\}$ kümeleri ve çemberin geri kalanı ayrıktır ve her ölçünün kütlesi bunlardan biri üzerinde $1$'dir.
 :::
 
 ::: solution exr:uqe-fibonacci-word

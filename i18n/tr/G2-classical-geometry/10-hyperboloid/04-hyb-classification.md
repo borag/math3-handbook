@@ -1,7 +1,7 @@
 ---
 title: Üç tür hareket
 source: content/G2-classical-geometry/10-hyperboloid/04-hyb-classification.md
-source_hash: "e78113f7"
+source_hash: "2d24e1d1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,12 +22,21 @@ Demek ki $\det(I - A) = 0$ olur. Şimdi sabit vektörlerin bir $W$ düzlemi olu�
 $A \ne I$, $\mathrm{O}^+(2,1)$ içinde olsun ve $\det A = 1$ olsun. $A$'nın sabit tuttuğu vektörler zaman benzeri ise $A$ izometrisine bir **eliptik izometri** (elliptic isometry) denir.
 :::
 
+::: lean def:hyb-elliptic
+:::
+
 ::: definition def:hyb-parabolic (Parabolik izometri)
 @def:hyb-elliptic tanımındaki gibi bir $A$ izometrisinin sabit tuttuğu vektörler ışık benzeri ise $A$'ya bir **parabolik izometri** (parabolic isometry) denir.
 :::
 
+::: lean def:hyb-parabolic
+:::
+
 ::: definition def:hyb-translation (Hiperbolik öteleme)
 @def:hyb-elliptic tanımındaki gibi bir $A$ izometrisinin sabit tuttuğu vektörler uzay benzeri ise $A$'ya bir **hiperbolik öteleme** (hyperbolic translation) denir.
+:::
+
+::: lean def:hyb-translation
 :::
 
 Bir eliptik izometri $\mathbf{H}^2$'nin bir noktasını sabit tutar, öteki iki tür hiçbir noktayı sabit tutmaz. $m$'yi sabit tutan bir öteleme, ekseni olan $L_m$ doğrusunu kendi üzerine götürür. Model matrisler şunlardır: $e_3$'ü sabit tutan $R_\theta$, $e_2$'yi sabit tutan ve ekseni olan $x_2 = 0$ doğrusunu $t$ kadar kaydıran $B_t$ ve

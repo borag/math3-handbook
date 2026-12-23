@@ -1,7 +1,7 @@
 ---
 title: "Nokta süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/02-ppp-point-processes.md
-source_hash: "87d49eed"
+source_hash: "0c3809d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Noktaların bir listesinin bir sırası vardır ve bu sıranın burada anlamı y
 $S$, Borel kümeleri $\mathcal{B}(S)$ olan, boş olmayan bir Polonya uzayı olsun. $\kappa$, değerleri $\{0, 1, 2, \ldots\} \cup \{\infty\}$ içinde olan bir rastgele değişken ve $X_1, X_2, \ldots$ aynı olasılık uzayında, $S$'nin rastgele elemanları olsun. Şunu koyun:
 $$ N(A) = \sum_{i=1}^{\kappa} \mathbf{1}_A(X_i) , \qquad A \in \mathcal{B}(S) . $$ {#eq:ppp-counts}
 $\bigcup_n S_n = S$ olan ve her bir $n$ için hemen hemen kesin olarak $N(S_n) < \infty$ sağlayan $S_1 \subseteq S_2 \subseteq \cdots$ Borel kümelerinin bulunduğunu varsayın. O zaman $N = (N(A))_{A \in \mathcal{B}(S)}$ ailesi $S$ üzerinde bir **nokta süreci**dir (point process) ve $X_1, \ldots, X_\kappa$ onun noktalarıdır.
+:::
+
+::: lean def:ppp-point-process
 :::
 
 Her $\omega$ için $A \mapsto N(A)$ dönüşümü birim nokta kütlelerinin $\sum_{i \le \kappa} \delta_{X_i}$ toplamıdır, dolayısıyla bir ölçüdür. Bir nokta süreci, rastgele bir sayma ölçüsüdür. Ölçülebilir bir $f \colon S \to [0, \infty]$ için integral, noktalar üzerinden toplamdır,
@@ -48,6 +51,9 @@ burada toplam sonlu $n_j$'ler üzerindendir, çünkü $s_j^\infty = 0$'dır. $(0
 
 ::: definition def:ppp-intensity (Yoğunluk ölçüsü)
 $S$ üzerindeki bir $N$ nokta sürecinin **yoğunluk ölçüsü** (intensity measure), $A \in \mathcal{B}(S)$ için $\Lambda(A) = \mathbb{E}[N(A)] \in [0, \infty]$'dur.
+:::
+
+::: lean def:ppp-intensity
 :::
 
 Bu bir ölçüdür: ayrık $A_1, A_2, \ldots$ için her $\omega$'da $N(\bigcup_j A_j) = \sum_j N(A_j)$'dir ve negatif olmayan değişkenlerin bir toplamının beklenen değeri, beklenen değerlerin toplamıdır. $S = \mathbb{R}^d$ ve $\Lambda$'nın bir $\lambda(x)$ yoğunluk fonksiyonu olduğunda, $\lambda(x) \, dx$ değeri $x$'teki küçük bir $dx$ hücresindeki ortalama nokta sayısıdır. Clarke'ın kareleri, her kilometrekare için $537/144 \approx 3.73$ isabetlik sabit yoğunluk fonksiyonunu düşündürür.

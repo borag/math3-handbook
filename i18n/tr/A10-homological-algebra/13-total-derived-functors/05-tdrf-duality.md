@@ -1,7 +1,7 @@
 ---
 title: "Dualite ve taban değişimi"
 source: content/A10-homological-algebra/13-total-derived-functors/05-tdrf-duality.md
-source_hash: "76db394a"
+source_hash: "2098ee80"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Sol $R$-modüllerin bir $X$ kompleksi için şu olsun:
 $$ X^\vee = \mathbf{R}\operatorname{Hom}_R(X, R) . $$ {#eq:tdrf-dual}
 Bu, $(\xi r)(x) = \xi(x)r$ ile, sağ $R$-modüllerin bir kompleksidir. Aynı biçimde sağ modüllerin bir kompleksinin, sol modüllerden oluşan bir duali vardır. Sonlu üreteçli projektif bir modül için $P^\vee$, $0$ derecesindeki dual modüldür. Sonlu boyutlu doğrusal cebirin kuralları mükemmel komplekslere genişler (@def:dcat-perfect).
 
-::: theorem thm:tdrf-perfect-dual (Mükemmel komplekslerin dualleri)
+::: theorem thm:tdrf-perfect-dual (Mükemmel komplekslerin dualleri) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 $P$ sol $R$-modüllerin mükemmel bir kompleksi olsun.
 
 1. $P^\vee$ sağ $R$-modüllerin mükemmel bir kompleksidir ve $\mathsf{D}(R)$'de doğal bir $P \to P^{\vee\vee}$ izomorfizması vardır.
@@ -48,7 +48,7 @@ Dualite $0$ derecesindeki bir aynadır. $\mathbb{Z}/n$'nin $P$ kompleksi $-1$ ve
 
 $\varphi\colon R \to S$ bir halka homomorfizması olsun. $S$-modüllerin bir kompleksi $\varphi$ ile $R$-modüllerin bir kompleksidir ve bu $\mathsf{D}(S) \to \mathsf{D}(R)$ kısıtlaması iki yandan tamdır. Öteki yönde $S \otimes^{\mathbf{L}}_R -$ vardır.
 
-::: proposition prop:tdrf-base-change (İzdüşüm formülü ve taban değişimi)
+::: proposition prop:tdrf-base-change (İzdüşüm formülü ve taban değişimi) {lean="none: the statement uses the derived tensor product of complexes of modules, which Mathlib does not have"}
 1. $S \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$ kısıtlamanın sol eşleniğidir ve mükemmel kompleksleri mükemmel komplekslere gönderir.
 2. **Türetilmiş kategoride izdüşüm formülü** (projection formula in the derived category) geçerlidir: $\mathsf{D}(S^{\mathrm{op}})$'deki $M$ ve $\mathsf{D}(R)$'deki $A$ için
 $$ M \otimes^{\mathbf{L}}_S (S \otimes^{\mathbf{L}}_R A) \cong M \otimes^{\mathbf{L}}_R A . $$ {#eq:tdrf-projection}

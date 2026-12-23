@@ -1,7 +1,7 @@
 ---
 title: "Artış noktaları"
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "3b168f06"
+source_hash: "f3a3c4c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bir yol hiçbir aralıkta yükselmez. Daha küçük değerlerden daha büyük de
 ::: definition def:bpth-point-of-increase (Artış noktası)
 $f \colon [0, \infty) \to \mathbb{R}$ bir fonksiyon ve $t > 0$ bir an olsun. Şunu sağlayan bir $\varepsilon \in (0, t]$ varsa $t$'ye $f$'nin bir **artış noktası** (point of increase) denir:
 $$ f(u) \le f(t) \text{ şunlar için: } u \in [t - \varepsilon, t] \qquad \text{ve} \qquad f(t) \le f(v) \text{ şunlar için: } v \in [t, t + \varepsilon] . $$
+:::
+
+::: lean def:bpth-point-of-increase
 :::
 
 Sabit tutulan bir $t > 0$ anı hemen hemen kesin olarak $B$'nin bir artış noktası değildir, çünkü $t$'den hemen sonra $B_t$'nin altında değerler bulunur. @ex:bpth-exceptional örneğindeki gibi bu, rastgele artış noktalarını dışlamaz. Son kısım da onları dışlamaz.
@@ -59,6 +62,9 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
+:::
+
+::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (Artış noktası olan yürüyüşler ne kadar seyrektir?)

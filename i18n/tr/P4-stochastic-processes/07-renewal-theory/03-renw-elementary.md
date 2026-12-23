@@ -1,7 +1,7 @@
 ---
 title: "Temel yenileme teoremi"
 source: content/P4-stochastic-processes/07-renewal-theory/03-renw-elementary.md
-source_hash: "17ed5812"
+source_hash: "2d64c608"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ func Equation(z, f func(float64) float64, h float64, n int) []float64 {
     return Z
 }
 ```
+:::
+
+::: lean alg:renw-equation
 :::
 
 Ortalaması $1$ olan üstel boşluklar için çözüm $U(t) = t$'dir. $h = 0.0025$ adımıyla program $[0, 10]$ üzerinde en çok $4 \cdot 10^{-5}$ hatayla doğrudur. Lambada $h = 0.1$, $0.05$ ve $0.01$ için hatalar $0.0124$, $0.0031$ ve $0.00012$'dir, dolayısıyla $h^2$ gibi azalırlar.

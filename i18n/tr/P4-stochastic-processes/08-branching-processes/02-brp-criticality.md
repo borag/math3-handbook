@@ -1,7 +1,7 @@
 ---
 title: "Kritiklik"
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "103a4d33"
+source_hash: "62b478c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:brp-offspring (Yavru dağılımı)
 Bir dallanma sürecinin **yavru dağılımı** (offspring distribution), tek bir bireyin $\xi$ çocuk sayısının $(p_k)_{k \ge 0}$ dağılımıdır. Şöyle yazarız:
 $$ f(s) = \sum_{k=0}^{\infty} p_k s^k \quad (0 \le s \le 1) , \qquad m = f'(1) = \mathbb{E}[\xi] \in [0, \infty] , \qquad \sigma^2 = \operatorname{Var}(\xi) \text{ şu koşulda: } m < \infty . $$
+:::
+
+::: lean def:brp-offspring
 :::
 
 Bölümün tamamında soy tek bir bireyle başlar, yani $Z_0 = 1$'dir ve $p_1 < 1$'dir. $p_1 = 1$ ise her kuşağın tek bir üyesi vardır ve inceleyecek bir şey yoktur. $f$'nin $n$-inci yinelemesi, $f_0(s) = s$ ve $f_{n+1} = f \circ f_n$ olmak üzere, $f_n$'dir. Bu, $Z_n$'nin üreten fonksiyonudur ve $\mathbb{E}[Z_n] = m^n$'dir (@prop:gf-generation-pgf). Dolayısıyla $\mathbb{P}(Z_n = 0) = f_n(0)$'dır ve bu sayılar artarak $q$ [[extinction-probability|tükenme olasılığına]] yakınsar; $q$, $f(s) = s$'nin $[0, 1]$'deki en küçük köküdür (@thm:extinction-probability).
@@ -21,6 +24,9 @@ Dolayısıyla böyle bir kuşağın soyundan, $q^k$ olasılıkla, sonunda yaşay
 Bir dallanma süreci, $m < 1$ ise bir **kritik altı dallanma süreci** (subcritical branching process), $m = 1$ ise bir **kritik dallanma süreci** (critical branching process) ve $m > 1$ ise bir **kritik üstü dallanma süreci**dir (supercritical branching process).
 :::
 
+::: lean def:brp-criticality
+:::
+
 ::: theorem thm:brp-criticality (Tükenme ya da sonsuza büyüme)
 $p_1 < 1$ olsun. Hemen hemen kesin olarak ya bütün büyük $n$'ler için $Z_n = 0$'dır ya da $Z_n \to \infty$'dur. Birinci hâlin olasılığı $q$'dur. Kritik altı ve kritik hâlde $q = 1$'dir. Kritik üstü hâlde $q < 1$'dir.
 :::
@@ -29,6 +35,9 @@ $p_1 < 1$ olsun. Hemen hemen kesin olarak ya bütün büyük $n$'ler için $Z_n 
 Zincirin her $k \ge 1$ durumunun geçici olduğunu gösteririz. $p_0 > 0$ ise zincir $k$'den $0$'a tek adımda $p_0^k > 0$ olasılıkla gider ve sonra $k$'ye hiç dönmez. $p_0 = 0$ ise her bireyin en az bir çocuğu vardır, dolayısıyla büyüklükler hiç azalmaz. Zincir $k$'den tek adımda $1 - p_1^k > 0$ olasılıkla ayrılır ve sonra $k$'nin üstünde kalır.
 
 Geçici bir durum, hemen hemen kesin olarak, yalnızca sonlu kez ziyaret edilir (@prop:markov-returns-geometric). İstisna olaylarının $k = 1, 2, \ldots$ üzerinden birleşimini alın. Hemen hemen kesin olarak, her $K$ için zincir $\{1, \ldots, K\}$'de yalnızca sonlu kez bulunur. Hiç $0$ olmazsa, her $K$ için bütün büyük $n$'lerde $Z_n > K$'dir; bu da $Z_n \to \infty$ demektir. Öteki önermeler P1'in @thm:extinction-probability teoremidir.
+:::
+
+::: lean thm:brp-criticality
 :::
 
 Demek ki hiçbir soy, ortalama ne olursa olsun, orta bir büyüklükte sonsuza kadar yaşamaz. Kritik hâlde ortalama büyüklük her kuşakta 1'dir ve soy yine de tükenir: birkaç büyük soy ortalamayı 1'de tutar.
@@ -55,6 +64,9 @@ func Extinction(f func(float64) float64, tol float64) (float64, int) {
     }
 }
 ```
+:::
+
+::: lean alg:brp-extinction
 :::
 
 $p_0 = \frac14$ ve $p_2 = \frac34$ için $0.3333$ verir ve kesin kök $\frac13$'tür (@exr:brp-one-quarter). Lotka dağılımı için, Lotka'nın makalesindeki değer olan $q = 0.8797$'yi verir. Demek ki her birinin tek bir kurucusu olan 100 addan yaklaşık 88'i, ortalama 1'in üstünde olduğu hâlde, tükenir. İlk adımlar şunlardır:

@@ -1,7 +1,7 @@
 ---
 title: "İdeal sınıfları"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/05-idfn-classes.md
-source_hash: "1b367b08"
+source_hash: "e35b6610"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ tamdır; burada dönüşümler içerme, $\alpha \mapsto \alpha\mathcal{O}_K$ ve 
 Her çekirdeğin, kendisinden önceki dönüşümün görüntüsü olduğunu göstermeliyiz. İçerme birebir olduğundan bu, $\mathcal{O}_K^\times$'te geçerlidir. $K^\times$'te, ancak ve ancak $\alpha$ ve $\alpha^{-1}$, $\mathcal{O}_K$ içindeyse $\alpha\mathcal{O}_K = \mathcal{O}_K$ olur. $\mathcal{I}_K$'de, $\operatorname{Cl}(K)$'nin tanımı gereğince son dönüşümün çekirdeği esas kesirli ideallerden oluşur ve son dönüşüm örtendir.
 :::
 
+::: lean prop:idfn-exact
+:::
+
 Demek ki sayılardan ideallere geçen adım birimleri yitirir ve sınıfları kazanır. Bir sayı, idealinden bir birim çarpanı farkıyla bilinir. Bir ideal ancak ve ancak sınıfı $1$ ise bir sayıdan gelir. @eq:idfn-exact dizisinin iki ucu, @sec:idfn-dedekind kısmındaki iki engeldir.
 
 ::: lemma lem:idfn-power-principal (Bir kuvvet esas olduğunda)
@@ -30,6 +33,9 @@ $\mathfrak{a}$ sıfırdan farklı bir kesirli ideal ve $m \geq 1$ olmak üzere $
 
 ::: proof
 $[\mathfrak{a}]^m = 1$'dir, dolayısıyla $[\mathfrak{a}]$'nın $e$ mertebesi $m$'yi böler. Sonlu bir grupta $e$, grubun mertebesini de böler. Bu mertebe $m$ ile aralarında asal ise $e = 1$ olur.
+:::
+
+::: lean lem:idfn-power-principal
 :::
 
 Yanlış ispatın atladığı adım budur. $\mathbb{Z}[\sqrt{-5}]$'te sınıf grubunun mertebesi $2$'dir (A7, @prop:dede-class-z-sqrt-5) ve $2$, $3$ ile aralarında asaldır. Demek ki orada küpü esas olan bir ideal esastır ve $y^2 + 5 = x^3$ için yapılan ispat onarılabilir.

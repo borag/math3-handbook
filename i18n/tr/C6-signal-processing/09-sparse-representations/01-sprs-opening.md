@@ -1,7 +1,7 @@
 ---
 title: "Seyrek vektörler ve en iyi yaklaşım"
 source: content/C6-signal-processing/09-sparse-representations/01-sprs-opening.md
-source_hash: "7244e508"
+source_hash: "b7c5862b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bir ton, Fourier tabanında bir tek terim, örneklerin tabanında ise bütün te
 $x \in \mathbb{K}^N$ olsun. $x$'in desteği $\operatorname{supp} x = \{ j : x_j \ne 0 \}$'dır ve $\lVert x \rVert_0$, desteğin eleman sayısıdır. $\lVert x \rVert_0 \le k$ ise $x$ vektörüne, sıfırdan farklı en çok $k$ elemanı olan bir **seyrek vektör** (sparse vector) ya da **k-seyrek** (k-sparse) denir. $\lVert x - z \rVert$ hatası en küçük olan bir $k$-seyrek $z$ vektörüne $x$'in bir **en iyi k terimli yaklaşım**ı (best k-term approximation) denir. Bu hata şudur:
 $$ \sigma_k(x) = \min \{ \lVert x - z \rVert : \lVert z \rVert_0 \le k \} . $$ {#eq:sprs-sigma}
 1-normundaki hata için $\sigma_k(x)_1 = \min \{ \lVert x - z \rVert_1 : \lVert z \rVert_0 \le k \}$ yazarız.
+:::
+
+::: lean def:sprs-sparse
 :::
 
 $\lVert x \rVert_0$ sayısı, bir norm gibi yazıldığı hâlde bir norm değildir: $\lVert 2x \rVert_0 = \lVert x \rVert_0$. Ama $\lVert x + z \rVert_0 \le \lVert x \rVert_0 + \lVert z \rVert_0$'dır.

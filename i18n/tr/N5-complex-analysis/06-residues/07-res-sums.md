@@ -1,7 +1,7 @@
 ---
 title: Serilerin toplamları
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "84e7a146"
+source_hash: "f9b0d498"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Her $N \ge 1$ ve $z \in C_N^*$ için $|\cot \pi z| \le \coth \frac{\pi}{2} < 2$.
 
 ::: proof
 Düşey kenarlarda $z = \pm (N + \frac12) + iy$ olur. Kotanjantın periyodu $\pi$'dir ve $\cot(w + \frac{\pi}{2}) = -\tan w$ olduğundan $\cot \pi z = -\tan(i\pi y) = -i \tanh \pi y$ bulunur, bunun modülü $1$'den küçüktür. Yatay kenarlarda $z = x + iy$ ve $|y| = N + \frac12 \ge \frac12$ olur. $q = e^{2\pi i z}$ için $\cot \pi z = i \frac{q + 1}{q - 1}$ ve $|q| = e^{-2\pi y}$ olur. $y \ge \frac12$ için $|q| \le e^{-\pi}$ ve $|\cot \pi z| \le \frac{1 + e^{-\pi}}{1 - e^{-\pi}} = \coth \frac{\pi}{2}$ olur. $y \le -\frac12$ için aynı sınır, $q$ yerine $1/q$ alınarak elde edilir.
+:::
+
+::: lean lem:res-cot-bound
 :::
 
 ## Rasyonel fonksiyonların toplamları

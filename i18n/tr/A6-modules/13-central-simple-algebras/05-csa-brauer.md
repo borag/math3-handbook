@@ -1,7 +1,7 @@
 ---
 title: Brauer grubu
 source: content/A6-modules/13-central-simple-algebras/05-csa-brauer.md
-source_hash: "95d6f38d"
+source_hash: "b49cd893"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $k$ üzerinde iki merkezî basit cebir $A$ ve $B$, bazı $m, n \geq 1$ için $M_
 
 $A \cong M_r(D)$ ve $B \cong M_s(D')$ olsun; $D$ ve $D'$ bölme cebirleridir. $M_m(A) \cong M_n(B)$ ise $M_{mr}(D) \cong M_{ns}(D')$ olur ve @thm:artw-wedderburn içindeki teklik gereğince $D \cong D'$ bulunur. Tersine, $D \cong D'$ ise $M_s(A) \cong M_{rs}(D) \cong M_r(B)$ olur. Yani $A$ ve $B$, ancak ve ancak bölme cebirleri izomorf ise Brauer denktir. Bu, Brauer denkliğinin bir denklik bağıntısı olduğunu ve her sınıfın izomorfizma farkıyla tek bir bölme cebiri içerdiğini gösterir. Örneğin $[M_n(k)] = [k]$ ve $[M_n(\mathbb{H})] = [\mathbb{H}]$.
 
-::: theorem thm:csa-brauer-group (Brauer grubu)
+::: theorem thm:csa-brauer-group (Brauer grubu) {lean="none: Mathlib has the Brauer group only as a set of classes with no group law"}
 $k$ üzerindeki merkezî basit cebirlerin sınıfları, şu işlemle bir $\operatorname{Br}(k)$ değişmeli grubu oluşturur:
 $$ [A][B] = [A \otimes B], \qquad 1 = [k], \qquad [A]^{-1} = [A^{\mathrm{op}}] . $$
 :::
@@ -41,7 +41,7 @@ ve aynısı $B$ için de geçerlidir. $(a \otimes b) \otimes c \mapsto a \otimes
 
 Sonraki teoremde $D$'nin $\mathbb{R}$ üzerinde merkezî olması gerekmez.
 
-::: theorem thm:csa-frobenius (Frobenius teoremi)
+::: theorem thm:csa-frobenius (Frobenius teoremi) {lean="none: Frobenius' theorem on real division algebras is not in Mathlib"}
 $\mathbb{R}$ üzerindeki her bölme cebiri $\mathbb{R}$, $\mathbb{C}$ ya da $\mathbb{H}$'ye izomorftur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/01-register-machines/exercises.md
-source_hash: "340f53f2"
+source_hash: "2b768edc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -98,4 +98,7 @@ Shepherdson ve Sturgis, “Computability of recursive functions” [@shepherdson
 
 ::: exercise exr:rgm-lean {level=2 lean=true}
 Mathlib ikilileri `Nat.pair` ve `Nat.unpair` ile kodlar. Lean'de `Nat.unpair (Nat.pair 3 5) = (3, 5)` eşitliğini `Nat.unpair_pair` lemmasıyla ve `Nat.pair 3 5 = 28` eşitliğini `decide` ile ispatlayın. Sonra `Nat.pair` fonksiyonunun birebir örten olduğunu `Nat.unpair_pair` ve `Nat.pair_unpair` lemmalarından ispatlayın.
+:::
+
+::: lean exr:rgm-lean
 :::

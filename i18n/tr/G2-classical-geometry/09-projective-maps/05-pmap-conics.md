@@ -1,7 +1,7 @@
 ---
 title: Projektif düzlemde konikler
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: "8745641d"
+source_hash: "65d0e063"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Afin düzlemde elips, parabol ve hiperbol üç ayrı eğri türüdür. Projektif
 
 ::: definition def:pmap-projective-conic (Projektif konik)
 $S$, $F$ üzerinde tersinir simetrik bir $3 \times 3$ matris olsun. $C_S = \{[x] \in \mathbf{P}^2(F) : x^{\mathsf T} S x = 0\}$ kümesi boş değilse bu kümeye bir **projektif konik** (projective conic) denir. $S$'ye koniğin bir matrisi deriz.
+:::
+
+::: lean def:pmap-projective-conic
 :::
 
 $x^{\mathsf T} S x = 0$ koşulu, $x$'in sınıfı içinden seçimine bağlı değildir, çünkü $(\lambda x)^{\mathsf T} S (\lambda x) = \lambda^2 x^{\mathsf T} S x$ olur. $S$ ve $\lambda S$ matrisleri aynı koniği verir. Gerçek $\operatorname{diag}(1, 1, -1)$ matrisi $x^2 + y^2 = z^2$ çemberini verir. Bu çember, $z = 1$ haritasında birim çemberdir.

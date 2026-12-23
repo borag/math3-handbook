@@ -1,7 +1,7 @@
 ---
 title: "Makineler özyinelemelidir"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "6a37505f"
+source_hash: "7388f879"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -159,6 +159,9 @@ Her kısmi özyinelemeli $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ fonk
 
 ::: proof
 @thm:murec-recursive-computable gereğince bir $e$ için $f = \varphi^{(k)}_e$'dir. @thm:murec-normal-form gereğince $f(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$'dir. $g(x, s) = \overline{\operatorname{sg}}(\chi_{T_k}(e, x, s))$ ve $u = U$ alın; ikisi de ilkel özyinelemelidir ve onların terimleri $\operatorname{Mu}$ içermez. $f$ tam ise çalışma her $x$ için durur ve arama durur.
+:::
+
+::: lean prop:murec-one-mu
 :::
 
 Bir terim, birbirinin içine ve özyinelemelerin içine yerleştirilmiş birçok arama kullanabilir. @prop:murec-one-mu, terimi bir programa derleyip çalışmayı arama bedeliyle, bu aramaların hepsinin dışarıdaki tek bir aramayla değiştirilebileceğini söyler.

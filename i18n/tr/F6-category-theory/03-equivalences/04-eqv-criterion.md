@@ -1,7 +1,7 @@
 ---
 title: Bir ölçüt
 source: content/F6-category-theory/03-equivalences/04-eqv-criterion.md
-source_hash: "e26f4518"
+source_hash: "9258d021"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Sonlu kategoriler arasındaki bir funktör için her iki özellik de sonlu testl
 3. | $\mathcal{C}$'nin $x$ nesneleri arasında, tersi olan bir $F(x) \to y$ morfizması arayın
 4. | yoksa $F$'nin bir denklik olmadığını bildirin
 5. $F$'nin bir denklik olduğunu ancak ve ancak $F$ tam sadık ise ve arama her $y$ için başarılı olmuşsa bildirin
+:::
+
+::: lean alg:eqv-check
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=check

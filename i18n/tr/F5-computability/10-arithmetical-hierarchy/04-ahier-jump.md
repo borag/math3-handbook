@@ -1,7 +1,7 @@
 ---
 title: Sıçrama
 source: content/F5-computability/10-arithmetical-hierarchy/04-ahier-jump.md
-source_hash: "bc904a83"
+source_hash: "20fb3bf3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $A$ kümesine göre h.s. kümelerin köşegeni, $A$'dan daha zor bir küme verir
 
 ::: definition def:ahier-jump (Turing sıçraması)
 $A$ kümesinin **Turing sıçraması** (Turing jump), $A' = \{ e : \varphi^A_e(e) \downarrow \}$ kümesidir. Yinelemeleri $A^{(0)} = A$ ve $A^{(n + 1)} = (A^{(n)})'$ olarak verilir. Özellikle $\emptyset^{(n)}$, boş kümenin $n$. sıçramasıdır ve $\emptyset'' = \emptyset^{(2)}$ olur.
+:::
+
+::: lean def:ahier-jump
 :::
 
 $\emptyset$ kâhini ile her cevap hayırdır, bu yüzden kâhinli bir program sıradan bir program gibi çalışır.

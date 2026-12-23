@@ -1,7 +1,7 @@
 ---
 title: Esas ideal bölgelerinin ötesi
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "5e4a7674"
+source_hash: "29af274c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $\mathbb{Z}$ üzerinde ikinci varsayım önemlidir. Rasyonel sayıların burulma
 
 $\mathbb{Z}$'nin sayılabilir sonsuz kopyasının çarpımı olan $\mathbb{Z}^{\mathbb{N}}$, terim terim toplamla birlikte bütün tam sayı dizilerinin grubudur. Burulması yoktur ve yalnızca sonlu sayıda terimi sıfırdan farklı olan dizilerden oluşan $\mathbb{Z}^{(\mathbb{N})}$ direkt toplamını içerir. Bu toplam $e_0, e_1, e_2, \dots$ tabanıyla serbesttir. Çarpımın kendisi serbest değildir. Bunu ispatsız veriyoruz.
 
-::: theorem thm:pidm-baer-specker (Baer ve Specker)
+::: theorem thm:pidm-baer-specker (Baer ve Specker) {lean="none: the Baer-Specker theorem is not in Mathlib"}
 1. $\mathbb{Z}^{\mathbb{N}}$ grubu serbest bir değişmeli grup değildir [@baer1937].
 2. $\mathbb{Z}^{\mathbb{N}}$'nin her sayılabilir alt grubu serbesttir [@specker1950].
 3. Her $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ homomorfizması, bir $N$ için, $N$ tane sıfırla başlayan dizilerde sıfırdır. Dolayısıyla $e_n$'lere kısıtlama yoluyla $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$ olur [@specker1950].

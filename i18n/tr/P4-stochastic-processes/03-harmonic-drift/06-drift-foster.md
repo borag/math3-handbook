@@ -1,7 +1,7 @@
 ---
 title: "Foster ölçütü"
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "4c0a116f"
+source_hash: "92a9e325"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Adım 3: tek bir duruma dönüş. Şimdi $P$ indirgenemez olsun ve $F$'de başla
 $a$'ya dönüş zamanı $\tau_a^+ = \sigma_\kappa = \sum_{j \ge 0} (\sigma_{j+1} - \sigma_j) \mathbf{1}_{\{\kappa > j\}}$'dir. $\{\kappa > j\}$ olayı $\sigma_j$ anında bilinir. $\sigma_j$'deki güçlü Markov özelliği ve Adım 2 gereğince
 $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{\kappa > j\}} \, \mathbb{E}_{Y_j}[\sigma_1] \big] \le B \sum_{j=0}^{\infty} \mathbb{P}_a(\kappa > j) = B \, \mathbb{E}_a[\kappa] < \infty . $$ {#eq:drift-foster-return}
 Demek ki $a$ pozitif kalıcıdır ve @thm:cmc-positive-recurrence gereğince her durum pozitif kalıcıdır.
+:::
+
+::: lean thm:drift-foster
 :::
 
 Bu teoreme **Foster-Lyapunov ölçütü** (Foster-Lyapunov criterion) denir ve @eq:drift-foster onun sürüklenme koşuludur. İndirgenemezliğe yalnızca Adım 3'ün ihtiyacı vardır. $\{0, \ldots, 20\}$ üzerinde, iki uçta da duran bir yürüyüş, $F = \{0, 20\}$ ve $V(x) = \mathbb{E}_x[\tau_F]$ ile @eq:drift-foster koşulunu sağlar ve iki kalıcı sınıfı vardır. @exr:drift-reducible bu hâli ele alır.

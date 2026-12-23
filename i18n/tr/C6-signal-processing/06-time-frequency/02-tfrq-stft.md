@@ -1,7 +1,7 @@
 ---
 title: "Kısa zamanlı Fourier dönüşümü"
 source: content/C6-signal-processing/06-time-frequency/02-tfrq-stft.md
-source_hash: "11d966e1"
+source_hash: "3f13594e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $g_{x, \xi}$ atomu, $x$ zamanına ve $\xi$ frekansına taşınmış penceredir.
 
 ::: definition def:tfrq-spectrogram (Spektrogram)
 $f, g \in L^2(\mathbb{R})$ ve $\lVert g \rVert = 1$ olsun. $\mathbb{R}^2$ üzerindeki $|V_g f|^2$ fonksiyonuna, $f$'nin $g$ pencereli **spektrogram**ı (spectrogram) denir.
+:::
+
+::: lean def:tfrq-spectrogram
 :::
 
 N8 bir Gauss penceresiyle çalıştı ve ters çevirmeyi yalnızca Schwartz fonksiyonları için ispatladı (@prop:uncp-stft-inversion). $L^2(\mathbb{R})$'deki her pencere iş görür ve ikinci bir pencereyle bile yeniden kurabiliriz.

@@ -1,7 +1,7 @@
 ---
 title: Modüller için zincir koşulları
 source: content/A6-modules/09-length-krull-schmidt/01-flen-chains.md
-source_hash: "790143de"
+source_hash: "403412ac"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \mathbb{Z} \supset 2\mathbb{Z} \supset 4\mathbb{Z} \supset 8\mathbb{Z} \supse
 durmaz.
 4. @def:injf-prufer-group içindeki Prüfer grubu $\mathbb{Z}(p^\infty)$ bunu tersine çevirir.
 
-::: proposition prop:flen-prufer (Prüfer grubu)
+::: proposition prop:flen-prufer (Prüfer grubu) {lean="none: the proof needs the chain of subgroups of the Prüfer group, which is not in Lean yet"}
 $p$ bir asal olsun. $\mathbb{Z}$-modülü $\mathbb{Z}(p^\infty)$ Artin modülüdür ve Noether modülü değildir.
 :::
 

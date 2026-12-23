@@ -1,7 +1,7 @@
 ---
 title: Uzunluk, alan ve çemberler
 source: content/G2-classical-geometry/11-disc-half-plane/05-pdh-metric.md
-source_hash: "7aeee320"
+source_hash: "ff3eab8e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Modellerdeki uzaklık hiperboloitten gelir. Şimdi eğrileri ve bölgeleri model
 $\gamma \colon [a, b] \to \mathbb{U}$ sürekli türevli bir eğri olsun. $|dz| / \operatorname{Im} z$ ifadesine **hiperbolik uzunluk elemanı** (hyperbolic length element) denir ve eğrinin uzunluğu şudur:
 $$L(\gamma) = \int_a^b \frac{|\gamma'(t)|}{\operatorname{Im} \gamma(t)} \, dt.$$
 $\mathbb{D}$ içinde uzunluk elemanı $2 |dz| / (1 - |z|^2)$'dir.
+:::
+
+::: lean def:pdh-length
 :::
 
 İki eleman Cayley dönüşümü altında uyuşur. @prop:pdh-cayley-map gereğince $\psi'(z) = 2i/(1 - z)^2$ olur, dolayısıyla şu eşitlik geçerlidir:
@@ -38,6 +41,9 @@ Demek ki, kürede büyük çemberler gibi, hiperbolik düzlemin doğruları da o
 $\mathbb{U}$ içindeki bir $R$ bölgesi için şu sayıya $R$'nin **hiperbolik alan**ı (hyperbolic area) denir:
 $$\operatorname{area}(R) = \iint_R \frac{dx \, dy}{y^2}.$$
 $\mathbb{D}$ içinde bu alan $\iint 4 \, dx \, dy / (1 - |z|^2)^2$'dir.
+:::
+
+::: lean def:pdh-area
 :::
 
 Bir $T$ Möbius dönüşümü küçük alanları $|T'(z)|^2$ ile çarpar, çünkü türevi bir dönme ile $|T'(z)|$ oranında bir homotetidir. $|T'(z)| = \operatorname{Im} T(z) / \operatorname{Im} z$ olduğundan izometriler alanı korur. Cayley dönüşümü, uzunluktakiyle aynı hesapla $\mathbb{D}$ ağırlığını $\mathbb{U}$ ağırlığına çevirir.

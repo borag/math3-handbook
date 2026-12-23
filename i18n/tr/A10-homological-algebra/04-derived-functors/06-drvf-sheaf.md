@@ -1,7 +1,7 @@
 ---
 title: "Bir demetin kohomolojisi"
 source: content/A10-homological-algebra/04-derived-functors/06-drvf-sheaf.md
-source_hash: "89ba9db7"
+source_hash: "3a6d8daf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Solda: dört yaya kesilmiş birim çember. Sağda: $z = e^{it}$'nin bir logaritm
 
 Sürekli bir $f\colon Y \to X$ dönüşümü kesitleri geri çeker: $s \in \mathcal{F}(X)$, $f^{-1}\mathcal{F}$'nin (@def:shv-images), $y$ noktasındaki filizi, @eq:shv-inverse-stalk gösterimiyle, $s_{f(y)}$ olan global kesitini verir. Evrensellik bunu bütün derecelere taşır.
 
-::: proposition prop:drvf-pullback (Sınıfların geri çekilmesi)
+::: proposition prop:drvf-pullback (Sınıfların geri çekilmesi) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $f\colon Y \to X$ sürekli olsun. $\mathcal{F}$'de doğal olan, $\delta$ ile değişmeli olan ve $i = 0$ için kesitlerin geri çekilmesi olan tek bir $f^\ast\colon H^i(X, \mathcal{F}) \to H^i(Y, f^{-1}\mathcal{F})$ homomorfizma ailesi vardır. $g\colon W \to Y$ için $(fg)^\ast = g^\ast f^\ast$'dır.
 :::
 
@@ -49,7 +49,7 @@ $f\colon Y \to X$ sürekli olsun. $\mathcal{F}$'de doğal olan, $\delta$ ile de�
 
 Bir $Y \subseteq X$ alt uzayının içermesi için $f^{-1}\mathcal{F}$ yerine $\mathcal{F}|_Y$, $f^\ast\alpha$ yerine $\alpha|_Y$ ve $H^i(Y, \mathcal{F}|_Y)$ yerine $H^i(Y, \mathcal{F})$ yazarız. Bir $U$ açık kümesi için $\mathcal{F}|_U$ demeti, $U$'nun açık alt kümelerine kısıtlamadır. Bir sabit demetin ters görüntüsü sabittir, dolayısıyla bir $f^\ast\colon H^i(X, A) \to H^i(Y, A)$ da vardır.
 
-::: proposition prop:drvf-locally-zero (Pozitif dereceli sınıflar yerel olarak sıfırdır)
+::: proposition prop:drvf-locally-zero (Pozitif dereceli sınıflar yerel olarak sıfırdır) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 $i > 0$ ve $\alpha \in H^i(X, \mathcal{F})$ olsun. $X$'in her noktasının, $\alpha|_U = 0$ olan bir $U$ açık komşuluğu vardır.
 :::
 

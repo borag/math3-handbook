@@ -1,7 +1,7 @@
 ---
 title: Bölünebilir gruplar
 source: content/A6-modules/07-injective-flat/03-injf-divisible.md
-source_hash: "6accc314"
+source_hash: "2c76568f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $\mathbb{R}/\mathbb{Z}$ çemberi üzerinde $\mathbb{Z}(2^\infty)$ Prüfer grubu.
 
 Demek ki $\mathbb{Z}(p^\infty)$, @fig:injf-prufer içindeki $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ devirli gruplar zincirinin birleşimidir. Sonlu üreteçli değildir, çünkü sonlu bir eleman kümesi bir $H_k$'nin içinde yer alır. 1. maddenin ispatı bir algoritmadır.
 
-::: algorithm alg:injf-prufer (Prüfer grubunda bölme)
+::: algorithm alg:injf-prufer (Prüfer grubunda bölme) {lean="none: the proof needs the subgroups of the Prüfer group, which are not in Lean yet"}
 Girdi: bir $p$ asalı, $\mathbb{Z}(p^\infty)$ içinde bir $x = a/p^k$ elemanı ve $n \geq 1$. Çıktı: $ny = x$ olan bütün $y \in \mathbb{Z}(p^\infty)$ elemanları.
 
 1. $p \nmid m$ olacak biçimde $n = p^j m$ yazın

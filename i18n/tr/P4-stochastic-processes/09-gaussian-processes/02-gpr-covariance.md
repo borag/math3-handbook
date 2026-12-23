@@ -1,7 +1,7 @@
 ---
 title: "Kovaryans fonksiyonları"
 source: content/P4-stochastic-processes/09-gaussian-processes/02-gpr-covariance.md
-source_hash: "bb315369"
+source_hash: "9e5f4152"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ P3'ten anımsayın: her $(X_{t_1}, \ldots, X_{t_n})$ vektörü bir Gauss vektör
 $T$ boş olmayan bir küme olsun. Bir $K \colon T \times T \to \mathbb{R}$ fonksiyonuna, bütün $s, t \in T$ için $K(s, t) = K(t, s)$ ise ve bütün $n \ge 1$, bütün $t_1, \ldots, t_n \in T$ ve bütün gerçek $a_1, \ldots, a_n$ için
 $$ \sum_{i=1}^{n} \sum_{j=1}^{n} a_i a_j K(t_i, t_j) \ge 0 $$ {#eq:gpr-psd}
 ise $T$ üzerinde bir **kovaryans fonksiyonu** (covariance function) denir.
+:::
+
+::: lean def:gpr-covariance-function
 :::
 
 Başka bir deyişle, her $(K(t_i, t_j))$ matrisi simetrik ve pozitif yarı tanımlıdır.
@@ -27,6 +30,9 @@ $T$ boş olmayan bir küme olsun.
 1. Kovaryans simetriktir ve @eq:gpr-psd içindeki çift toplam $\operatorname{Var}\big( \sum_i a_i X_{t_i} \big) \ge 0$'dır.
 
 2. Bu, ispatıyla birlikte, @cor:kext-existence sonucunun 2. maddesidir. Sonlu bir $J \subseteq T$ için $K_J = (K(s, t))_{s, t \in J}$ matrisi simetrik ve pozitif yarı tanımlıdır, dolayısıyla $m_J = (m(t))_{t \in J}$ olmak üzere dağılımı $\mu_J = \mathcal{N}(m_J, K_J)$ olan bir Gauss vektörü vardır (@prop:lind-gaussian-linear). Bazı koordinatları atmak doğrusal bir dönüşümdür. Dolayısıyla $I \subseteq J$ için $\mu_J$'nin $\mathbb{R}^I$ üzerindeki görüntüsü $\mathcal{N}(m_I, K_I) = \mu_I$'dır ve $(\mu_J)$ ailesi projektiftir. @cor:kext-existence gereğince sonlu boyutlu dağılımları bunlar olan bir süreç vardır. Bu bir Gauss sürecidir, ortalaması $m$ ve kovaryansı $K$'dir. Bir Gauss vektörünü ortalaması ve kovaryans matrisi belirler (@def:lind-gaussian-vector), dolayısıyla $\mu_J$'ler için başka seçenek yoktur.
+:::
+
+::: lean thm:gpr-existence
 :::
 
 $K_J$ matrisleri tersinir olmayabilir. $n$ farklı an için $K_J$ ancak ve ancak $a \ne 0$ olan bir $\sum a_i X_{t_i}$ bileşimi hemen hemen kesin olarak sabitse tekildir. Brown hareketinde bu, $B_0 = 0$ olan $0$ anında olur. Bu yüzden $K_J^{-1}$ içeren bir formül daha güçlü bir varsayım gerektirir: farklı anlar ve $a \ne 0$ için @eq:gpr-psd eşitsizliğinin $> 0$ ile sağlanması.
@@ -49,6 +55,9 @@ $K_1$ ve $K_2$, $T$ üzerinde kovaryans fonksiyonları olsun.
 2. $X_t Y_t$ sürecinin ortalaması $0$'dır. Bağımsızlık gereğince $\mathbb{E}[X_s Y_s X_t Y_t] = K_1(s, t) K_2(s, t)$'dir ve bu sonludur.
 3. Simetri ve @eq:gpr-psd eşitsizliği $K_n$'nin sonlu sayıda değerini içerir, dolayısıyla limite geçer.
 4. Bunlar $f(t) X_t$'nin ve $X_{g(s)}$'nin kovaryanslarıdır.
+:::
+
+::: lean prop:gpr-closure
 :::
 
 ::: example ex:gpr-four-covariances (Dört kovaryans fonksiyonu)
@@ -103,6 +112,9 @@ func Factor(K [][]float64, tol float64) ([][]float64, error) {
 ```
 :::
 
+::: lean alg:gpr-sample
+:::
+
 Kareli üstel kovaryans nedenini gösterir. Bu kovaryans pozitif tanımlıdır, ama ince bir ızgarada sonraki pivotları yuvarlama hatalarının altındadır.
 
 ## Kareler ortalamasında süreklilik
@@ -119,6 +131,9 @@ $K$ her $(t, t)$ noktasında sürekliyse, her bir $t$ için, $s \to t$ iken $\ma
 Formül karenin açılımıdır ve ilk iddia ondan çıkar. Karşıtı için $(s, t) \to (s_0, t_0)$ olsun. Cauchy-Schwarz eşitsizliği gereğince
 $$ |K(s, t) - K(s_0, t_0)| \le |\mathbb{E}[X_s (X_t - X_{t_0})]| + |\mathbb{E}[(X_s - X_{s_0}) X_{t_0}]| \to 0 , $$
 çünkü $\mathbb{E}[X_s^2]$, $s_0$ yakınında sınırlı kalır.
+:::
+
+::: lean lem:gpr-mean-square
 :::
 
 Bu, yollar hakkında değil, an ikilileri hakkında bir ifadedir. @prop:kext-continuous-not-measurable gereğince, $[0, 1]$ üzerinde kovaryansı $\min(s, t)$ olan öyle iki süreç vardır ki birincinin bütün yolları süreklidir, ikincinin hiçbir yolu sürekli değildir. Aynısı her $K$ için olur. $U$, $[0, 1]$ üzerinde düzgün ve $X$'ten bağımsız olsun. $X_t$'nin yerine $X_t + \mathbf{1}\{t = U\}$ konursa sabit tutulan bir andaki hiçbir değer hemen hemen kesin olarak değişmez, ama sürekli yollar süreksiz olur. Dolayısıyla $K$ üzerindeki hiçbir koşul, her süreci sürekli yollara sahip olmaya zorlayamaz. Doğru soru, bu kovaryansa sahip en az bir sürecin böyle yolları olup olmadığıdır. Bölüm 10 bir ölçüt verir; bu bölümde ise sürekli yolları Brown hareketinden alırız.

@@ -1,7 +1,7 @@
 ---
 title: Perspektif çizim
 source: content/G2-classical-geometry/08-projective-plane/01-rpp-perspective.md
-source_hash: "81daa2a9"
+source_hash: "05c861fa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Kaçış noktalarını düzlemin kendisine ekleriz. @sec:hax-incidence kısmınd
 
 ::: definition def:rpp-point-at-infinity (Sonsuzdaki nokta)
 $A$ bir afin düzlem olsun. $A$'nın **sonsuzdaki nokta**sı (point at infinity), $A$'nın paralel doğrularından oluşan bir sınıftır. **Sonsuzdaki doğru** (line at infinity), sonsuzdaki bütün noktaların kümesidir. Genişletilmiş düzlem $\bar{A}$'nın noktaları, $A$'nın noktaları ve sonsuzdaki noktalardır. Doğruları ise sonsuzdaki doğru ve $A$'nın her $\ell$ doğrusu için, $\ell$ doğrusunun noktalarıyla $\ell$ doğrusunun sınıfının birleşiminden oluşan $\bar{\ell}$ kümesidir.
+:::
+
+::: lean def:rpp-point-at-infinity
 :::
 
 Önceden paralel olan $\bar{\ell}$ ve $\bar{m}$ doğruları artık sonsuzdaki ortak noktalarında kesişir. $A$'nın bir noktasında kesişen iki doğru farklı sınıflardadır, bu yüzden yine tek bir noktada kesişirler. Her $\bar{\ell}$ doğrusu, sonsuzdaki doğruyu $\ell$ doğrusunun sınıfında keser. $\bar{A}$ içinde birbirinden farklı herhangi iki doğru tek bir noktada kesişir. Bunu @thm:rpp-affine-completion ile aksiyomlardan ispatlayacağız.

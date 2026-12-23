@@ -1,7 +1,7 @@
 ---
 title: Projektif dönüşümler
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: "fb5fbbb8"
+source_hash: "178f5d85"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ $F$ bir [[field]] ve $V$, $F$ üzerinde sonlu boyutlu bir [[vector-space]] olsun
 
 ::: definition def:pmap-projective-transformation (Projektif dönüşüm)
 $A \colon V \to V$ tersinir bir doğrusal dönüşüm olsun. $f_A \colon \mathbf{P}(V) \to \mathbf{P}(V)$, $[v] \mapsto [Av]$ dönüşümüne $A$'nın **projektif dönüşüm**ü (projective transformation) denir. $\mathbf{P}^n(F)$ üzerinde $A$, tersinir bir $(n + 1) \times (n + 1)$ matristir.
+:::
+
+::: lean def:pmap-projective-transformation
 :::
 
 Dönüşüm iyi tanımlıdır. $[v] = [w]$ ise $\lambda \ne 0$ için $w = \lambda v$ olur, dolayısıyla $Aw = \lambda Av$ ve $[Aw] = [Av]$ bulunur. Ayrıca $v \ne 0$ için $Av \ne 0$ olduğundan $[Av]$ bir noktadır.
@@ -52,6 +55,9 @@ olur ve bağımsızlık $c_u = c_{u + w} = c_w$ sonucunu verir. Yani bütün $c_
 **Projektif doğrusal grup** (projective linear group) $\mathrm{PGL}(V)$, $\mathrm{GL}(V)$'nin $\{\lambda I : \lambda \ne 0\}$ normal alt grubuna göre bölüm grubudur. $\mathrm{PGL}(F^{n+1})$ yerine $\mathrm{PGL}_{n+1}(F)$ yazarız.
 :::
 
+::: lean def:pmap-pgl
+:::
+
 $A \mapsto f_A$ dönüşümü, $\mathrm{GL}(V)$'den $\mathbf{P}(V)$'nin projektif dönüşümlerinin grubuna giden örten bir homomorfizmadır. @prop:pmap-pgl-kernel gereğince çekirdeği skaler matrislerin grubudur. Birinci izomorfizma teoremi (@thm:hom-first-isomorphism) gereğince projektif dönüşümlerin grubu $\mathrm{PGL}(V)$'ye izomorftur. Bu yüzden $\mathrm{PGL}_3(F)$'nin bir elemanını, bir noktanın koordinatları gibi, sıfırdan farklı bir çarpan farkıyla tanımlı bir matris olarak ele alırız.
 
 $\mathbb{F}_q$ sonlu cisminde $\mathrm{GL}_3(\mathbb{F}_q)$ grubunun $(q^3 - 1)(q^3 - q)(q^3 - q^2)$ elemanı vardır: ilk sütun sıfırdan farklı herhangi bir vektördür, ikinci sütun ilkinin bir katı değildir, üçüncü sütun da ilk ikisinin gerdiği alt uzayın dışındadır. Çekirdeğin $q - 1$ elemanı vardır, dolayısıyla
@@ -64,6 +70,9 @@ Projektif dönüşüm doğruları korur. Bu özelliği taşıyan dönüşümlere
 
 ::: definition def:pmap-collineation (Kolineasyon)
 Bir projektif düzlemin noktaları üzerinde, her doğruyu bir doğrunun üzerine götüren birebir örten dönüşüme o düzlemin bir **kolineasyon**u (collineation) denir.
+:::
+
+::: lean def:pmap-collineation
 :::
 
 $\mathbf{P}^2(F)$'nin her projektif dönüşümü bir kolineasyondur. Bazı cisimlerde bunun karşıtı geçersizdir. $\mathbf{P}^2(\mathbb{C})$ üzerinde $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ dönüşümü bir kolineasyondur, çünkü $ax + by + cz = 0$ doğrusunun eşleniği $\bar{a}x + \bar{b}y + \bar{c}z = 0$ doğrusudur. Bu dönüşüm projektif değildir (@exr:pmap-conjugation). @sec:pmap-frames, $\mathbb{R}$ üzerinde karşıtının doğru olduğunu gösterir.

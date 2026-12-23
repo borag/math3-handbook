@@ -1,7 +1,7 @@
 ---
 title: Hiperboloit modeli
 source: content/G2-classical-geometry/10-hyperboloid/02-hyb-model.md
-source_hash: "49cab0d1"
+source_hash: "22b556b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$\mathbf{H}^2 = \{ x \in \mathbb{R}^3 : \langle x, x \rangle = -1, \ x_3 > 0 \}
 Bu küme @def:hyb-distance tanımındaki uzaklık ve @def:hyb-line tanımındaki doğrularla birlikte ele alınır.
 :::
 
+::: lean def:hyb-hyperboloid
+:::
+
 Düzlemin her $(x_1, x_2)$ noktasının üstünde $\mathbf{H}^2$'nin tek bir noktası bulunur: $(x_1, x_2, \sqrt{1 + x_1^2 + x_2^2})$. En alçak nokta olan $e_3 = (0, 0, 1)$ orijinin rolünü oynar.
 
 ## Uzaklık
@@ -23,6 +26,9 @@ $x$ ve $y$, $\mathbf{H}^2$ içinde olsun. @thm:hyb-reverse-cauchy-schwarz gereğ
 ::: definition def:hyb-distance (Uzaklık)
 $\mathbf{H}^2$'nin iki $x$ ve $y$ noktasının uzaklığı, şu koşulu sağlayan $d(x, y) \ge 0$ sayısıdır:
 $$\cosh d(x, y) = -\langle x, y \rangle.$$
+:::
+
+::: lean def:hyb-distance
 :::
 
 Uzaklık ancak ve ancak @thm:hyb-reverse-cauchy-schwarz içinde eşitlik sağlanıyorsa $0$'dır. O zaman $y = a x$ olur ve $\langle y, y \rangle = -1$ ile $y_3 > 0$ koşulları $a = 1$ olmasını gerektirir. Üçgen eşitsizliği aşağıdaki @thm:hyb-triangle-inequality teoremidir.
@@ -39,6 +45,9 @@ Küre üzerinde bir büyük çember, $0$'dan geçen bir düzlemle kesilir. Burad
 
 ::: definition def:hyb-line (Hiperbolik doğru)
 $W$, $0$'dan geçen bir düzlem olmak üzere boş olmayan bir $\mathbf{H}^2 \cap W$ kümesine **hiperbolik doğru** (hyperbolic line) denir.
+:::
+
+::: lean def:hyb-line
 :::
 
 $0$'dan geçen bir düzlem, bir $a \ne 0$ için $\{ x : a \cdot x = 0 \}$ kümesidir. $n = J a$ ile bu düzlem $n^{\perp}$ olur ve $n$ vektörüne $\mathbf{H}^2 \cap n^{\perp}$ doğrusunun bir normali deriz.
@@ -77,6 +86,9 @@ $y^{\perp}$ üzerinde form bir iç çarpımdır.
 
 ::: definition def:hyb-angle (Açı)
 $x$ ve $z$, $y$'den farklı noktalar olsun; $y$'den bu noktalara doğru yönler $u$ ve $v$ olsun. $y$ noktasında $x$'e ve $z$'ye giden doğru parçaları arasındaki açı, $[0, \pi]$ aralığında $\cos \theta = \langle u, v \rangle$ olan $\theta$ sayısıdır.
+:::
+
+::: lean def:hyb-angle
 :::
 
 ::: theorem thm:hyb-triangle-inequality (Üçgen eşitsizliği) {lean="none: the proof is long and is left to a later pass"}

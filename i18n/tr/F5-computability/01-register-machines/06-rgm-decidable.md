@@ -1,7 +1,7 @@
 ---
 title: Karar verilebilir kümeler
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: "325009f5"
+source_hash: "4b1994c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ F1'den hatırlayın: $\mathbb{N}^k$ kümesinin bir $A$ alt kümesinin $\chi_A$ g
 
 ::: definition def:rgm-decidable (Karar verilebilir küme)
 $\chi_A \colon \mathbb{N}^k \to \mathbb{N}$ gösterge fonksiyonu hesaplanabilir olan bir $A \subseteq \mathbb{N}^k$ alt kümesine **karar verilebilir küme** (decidable set) denir. $k$ sayının bir özelliğine, bu özelliği taşıyan demetlerin kümesi karar verilebilir olduğunda karar verilebilir yüklem denir.
+:::
+
+::: lean def:rgm-decidable
 :::
 
 Yani her $x$ girdisinde duran ve $x \in A$ ise $R_0$ içinde $1$, $x \notin A$ ise $0$ bırakan bir program varsa $A$ karar verilebilirdir. Böyle bir program $A$'ya karar verir. Karar verilebilir kümelere hesaplanabilir küme ya da özyinelemeli küme de denir.

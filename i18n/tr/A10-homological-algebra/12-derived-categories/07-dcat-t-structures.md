@@ -1,7 +1,7 @@
 ---
 title: "Kesmeler ve kalpler"
 source: content/A10-homological-algebra/12-derived-categories/07-dcat-t-structures.md
-source_hash: "37a3e4f2"
+source_hash: "a4978d8b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$ yazarız. $\mathcal{T}^{\le 0} \c
 
 $\mathsf{D}(\mathcal{A})$'da, $i > 0$ için $H^i = 0$ olan kompleksleri ve $i < 1$ için $H^i = 0$ olanları alın. Bu, *standart t-yapısıdır* (@exr:dcat-standard). 3\. özellikteki üçgen @eq:dcat-truncation kesme üçgenidir ve kalp, @thm:dcat-embedding gereğince $\mathcal{A}$'dır.
 
-::: theorem thm:dcat-heart (Kalp bir Abel kategorisidir)
+::: theorem thm:dcat-heart (Kalp bir Abel kategorisidir) {lean="none: Mathlib has no the heart of a t-structure as an abelian category"}
 $\mathcal{H}$, $\mathcal{T}$ üzerindeki bir t-yapısının kalbi olsun. O zaman $\mathcal{H}$ bir Abel kategorisidir. $\mathcal{H}$'deki bir $0 \to A \to B \to C \to 0$ dizisi ancak ve ancak $A \to B \to C$, $\mathcal{T}$'deki seçkin bir üçgenin ilk iki morfizması ise tamdır.
 :::
 
@@ -32,7 +32,7 @@ Bu, Beilinson, Bernstein ve Deligne'in, ispatlamadığımız bir teoremidir [@be
 
 Tek bir üçgenlenmiş kategorinin birçok t-yapısı olabilir. $\mathsf{D}(\mathsf{Ab})$ üzerindeki standart olanı tek bir derecede değiştiririz. Her $G$ değişmeli grubunun $tG$ burulma alt grubu vardır ve $G/tG$ burulmasızdır. Bir burulma grubundan burulmasız bir gruba sıfırdan farklı hiçbir homomorfizma yoktur.
 
-::: proposition prop:dcat-tilt (Eğik bir t-yapısı)
+::: proposition prop:dcat-tilt (Eğik bir t-yapısı) {lean="none: the statement uses the heart of a t-structure as an abelian category, which Mathlib does not have"}
 Şu çift $\mathsf{D}(\mathsf{Ab})$ üzerinde bir t-yapısıdır:
 
 - $\mathcal{T}^{\le 0}$, $i > 0$ için $H^i(X) = 0$ olan ve $H^0(X)$'i bir burulma grubu olan $X$'lerden oluşur;

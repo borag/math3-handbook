@@ -1,7 +1,7 @@
 ---
 title: "Uzunlukları neredeyse koruyan matrisler"
 source: content/C6-signal-processing/10-compressed-sensing/03-cpsr-isometry.md
-source_hash: "3f5bf72d"
+source_hash: "d9cbc161"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 $A$ bir $m \times N$ matris ve $1 \le k \le N$ olsun. $A$'nın $\delta_k$ **kısıtlı izometri sabiti** (restricted isometry constant), şu koşulu sağlayan en küçük $\delta \ge 0$ sayısıdır:
 $$ (1 - \delta) \lVert x \rVert^2 \le \lVert Ax \rVert^2 \le (1 + \delta) \lVert x \rVert^2 \quad \text{şu vektörlerin her biri için: } k\text{-seyrek } x \in \mathbb{K}^N . $$ {#eq:cpsr-isometry}
 $\delta_k$, bağlamın verdiği bir sınırdan küçük olduğunda $A$'nın $k$ mertebeli **kısıtlı izometri özelliği** (restricted isometry property) vardır deriz.
+:::
+
+::: lean def:cpsr-isometry
 :::
 
 @eq:cpsr-isometry koşulunu bütün $x$'ler için $\delta = 0$ ile sağlayan bir doğrusal dönüşüm bir izometridir. Sıfır uzayı $\{0\}$'dır, dolayısıyla bu $m < N$ için olanaksızdır. Koşul yalnızca seyrek $x$ içindir; *kısıtlı* sözcüğü bundan gelir. Mertebe büyüdüğünde sabitler düşmez: $\delta_1 \le \delta_2 \le \dots \le \delta_N$. Birincisi olan $\delta_1$, sütunların normlarının karelerini $1$ ile karşılaştırır. $\delta_{2k} < 1$ ise iki farklı $k$-seyrek vektörün verileri hiçbir zaman aynı değildir (@exr:cpsr-injective).

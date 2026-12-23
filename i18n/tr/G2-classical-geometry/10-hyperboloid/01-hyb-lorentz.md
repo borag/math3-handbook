@@ -1,7 +1,7 @@
 ---
 title: Lorentz formu
 source: content/G2-classical-geometry/10-hyperboloid/01-hyb-lorentz.md
-source_hash: "cdefe4dd"
+source_hash: "124d49de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\mathbb{R}^3$ üzerindeki **Lorentz formu** (Lorentz form) şudur:
 $$\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3 = x^{\mathsf{T}} J y, \qquad J = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix}.$$
 :::
 
+::: lean def:hyb-lorentz-form
+:::
+
 Bölüm 10, 11 ve 12'de $\langle x, y \rangle$ parantezleri Lorentz formunu, $x \cdot y$ ise standart iç çarpımı gösterir. Form simetriktir ve çift doğrusaldır (@def:form-bilinear). Matrisi olan $J$ tersinirdir, bu yüzden form dejenere değildir (@def:form-nondegenerate) ve imzası $(2, 1)$'dir (@def:form-signature). Sylvester yasası (@thm:form-sylvester) gereğince, $\mathbb{R}^3$ üzerinde imzası $(2, 1)$ olan her formun uygun bir tabandaki matrisi $J$'dir. Yani bu tek form bütün durumları kapsar. $J^2 = I$ ve $\langle J a, x \rangle = a \cdot x$ olduğuna dikkat edin.
 
 ## Üç tür vektör
@@ -21,8 +24,14 @@ Bölüm 10, 11 ve 12'de $\langle x, y \rangle$ parantezleri Lorentz formunu, $x 
 $x \ne 0$, $\mathbb{R}^3$'ün bir vektörü olsun. $\langle x, x \rangle < 0$ ise $x$'e **zaman benzeri vektör** (timelike vector), $\langle x, x \rangle > 0$ ise **uzay benzeri vektör** (spacelike vector), $\langle x, x \rangle = 0$ ise **ışık benzeri vektör** (lightlike vector) denir.
 :::
 
+::: lean def:hyb-timelike
+:::
+
 ::: definition def:hyb-light-cone (Işık konisi)
 $\langle x, x \rangle = 0$, yani $x_1^2 + x_2^2 = x_3^2$ olan $x$ vektörlerinin kümesine **ışık konisi** (light cone) denir.
+:::
+
+::: lean def:hyb-light-cone
 :::
 
 $x' = (x_1, x_2)$ yazın. Bir vektör, @fig:hyb-light-cone içindeki çift koninin içinde kalıyorsa, yani $|x'| < |x_3|$ ise zaman benzeridir. Koninin dışında kalıyorsa, yani $|x'| > |x_3|$ ise uzay benzeridir. Adlar fizikten gelir. Hermann Minkowski 1908'de böyle bir formla uzayı ve zamanı tek bir uzayda birleştirdi ve zaman olarak $x_3$'ü aldı [@minkowski1909]. $0$ noktasından çıkan ışık koni boyunca yayılır, daha yavaş bir cisim ise koninin içinde hareket eder.
@@ -41,6 +50,9 @@ $x$ zaman benzeri olsun. O zaman $x^{\perp}$ içindeki sıfırdan farklı her $y
 $y \ne 0$, $x^{\perp}$ içinde olsun; bu durumda $x' \cdot y' = x_3 y_3$ olur. $y_3 = 0$ ise $\langle y, y \rangle = |y'|^2 > 0$ olur. Aksi hâlde $\mathbb{R}^2$'deki Cauchy-Schwarz eşitsizliği şunu verir:
 $$|x_3| \, |y_3| = |x' \cdot y'| \le |x'| \, |y'| < |x_3| \, |y'|.$$
 Böylece $|y_3| < |y'|$ ve $\langle y, y \rangle > 0$ olur. İkinci iddia için tek seçenek $a = \langle v, x \rangle / \langle x, x \rangle$ ve $z = v - a x$'tir.
+:::
+
+::: lean lem:hyb-complement
 :::
 
 Demek ki $x^{\perp}$ düzleminde Lorentz formu bir iç çarpımdır ve uzunluklar ile açılar vardır. Hiperbolik düzlemde açıların anlamlı olmasının nedeni budur.

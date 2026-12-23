@@ -1,7 +1,7 @@
 ---
 title: "Kolmogorov'dan Ionescu-Tulcea'ya"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/07-kext-ionescu.md
-source_hash: "6139a005"
+source_hash: "41a66e2a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \mathbb{P}(A' \cap \{X_{n+1} \in B\}) = \int_A P_n(x, B) \, \lambda_n(dx) = \
 Bu, madde 2'dir.
 
 *Adım 4: zincirler.* $P_n(x, \cdot) = P(x_n, \cdot)$ ile @eq:kext-it-fdd, @eq:mkv-fdd eşitliğidir ve madde 2, @eq:mkv-chain eşitliğini verir.
+:::
+
+::: lean thm:kext-ionescu-tulcea
 :::
 
 Ionescu-Tulcea bu teoremi $E$ üzerinde hiçbir koşul olmadan [@ionescutulcea1949], kompakt kümeler yerine her seferinde bir koordinat üzerinden integral alarak ispatladı. P3 bu genel biçimi ifade etti. Polonya uzayı durumu, Bölüm 2'nin sayılabilir kümelerini, gerçek sayı doğrusunu ve $\mathbb{R}^d$'yi kapsar. Tersine, $S = \mathbb{R}$ ve $T = \mathbb{N}$ için teorem, genişleme teoremini verir, çünkü her $\lambda_{n+1}$, @thm:cexp-regular-exists gereğince, $\lambda_n$ ile bir $P_n$ çekirdeğine ayrılır (@exr:kext-extension-from-it). Bu ayrılma her Polonya uzayında geçerlidir, ama P3 bunu ispatlamaz.

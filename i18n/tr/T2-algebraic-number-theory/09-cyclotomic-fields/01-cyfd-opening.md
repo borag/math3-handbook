@@ -1,7 +1,7 @@
 ---
 title: "1847 ispatı"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/01-cyfd-opening.md
-source_hash: "236d2a4f"
+source_hash: "52a6ee82"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $y = 0$ için de formül doğrudur. Bütün çarpanlar, $a_i$ tam sayılarıyla 
 
 ::: definition def:cyfd-integer (Siklotomik tam sayı)
 Bir $\mathbb{Z}[\zeta_n]$ halkasının bir elemanına, yani birim köklerin tam sayı katsayılı bir toplamına **siklotomik tam sayı** (cyclotomic integer) denir.
+:::
+
+::: lean def:cyfd-integer
 :::
 
 ::: example ex:cyfd-factor-five (Beşinci kuvvetlerin iki toplamı)

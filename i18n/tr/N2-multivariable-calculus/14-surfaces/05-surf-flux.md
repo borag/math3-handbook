@@ -1,7 +1,7 @@
 ---
 title: Yönlendirme ve akı
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "3126d59f"
+source_hash: "e4aff902"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ yani uzunluğu 2 olan bir vektör. Bu yüzden $\mathbf{N}(0, 0) = (0, 0, -2)$ ik
 $\mathbf{n}$, şeridin bir yönlendirmesi olsun. $\mathbf{c}(u)$ noktasında $\mathbf{n}(\mathbf{c}(u))$ vektörü teğet düzleme ortogonal bir birim vektördür, yani $\pm \mathbf{N}(u, 0)/2$'dir. Şöyle tanımlayalım:
 $$ \lambda(u) = \mathbf{n}\big( \mathbf{c}(u) \big) \cdot \frac{\mathbf{N}(u, 0)}{2} , \quad 0 \le u \le 2\pi . $$
 O zaman her $u$ için $\lambda(u)$, $1$ ya da $-1$'dir. $\mathbf{n}$, $\mathbf{c}$ ve $\mathbf{N}$ sürekli olduğundan $\lambda$ da süreklidir. Ara değer teoremi gereğince, bir aralıkta yalnızca $\pm 1$ değerlerini alan sürekli bir fonksiyon sabittir. Ama $\mathbf{n}(\mathbf{c}(2\pi)) = \mathbf{n}(\mathbf{c}(0))$ ve $\mathbf{N}(2\pi, 0) = -\mathbf{N}(0, 0)$ olduğundan $\lambda(2\pi) = -\lambda(0)$ çıkar. Bu bir çelişkidir.
+:::
+
+::: lean prop:mobius-not-orientable
 :::
 
 @fig:surf-mobius ispatı gösterir: bir normal vektörü sürekli tutarak merkez çemberin çevresinde bir kez dolaştırırsanız, vektör öbür tarafı göstererek geri gelir. Şeridin yalnızca bir yüzü vardır. Merkez çember boyunca yürüyen bir karınca başlangıç noktasına baş aşağı döner: kâğıdın üzerinde aynı yerde durur ama başlangıçta altında kalan yüzdedir.

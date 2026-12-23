@@ -1,7 +1,7 @@
 ---
 title: UMP testleri
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "fcd4eea1"
+source_hash: "1b99d774"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $\theta' < \theta''$ değerlerini sabitleyelim ve $\frac{f_{\theta''}}{f_{\theta
 Sonra UMP özelliği. $\psi$, $H_0$ için $\alpha$ düzeyinde bir test olsun ve $\theta_1 > \theta_0$ alalım. O zaman $E_{\theta_0} \psi \le \alpha$ olur ve lemmanın $\theta_0$, $\theta_1$ çifti için 2. maddesi $E_{\theta_1} \phi^* \ge E_{\theta_1} \psi$ verir.
 :::
 
+::: lean thm:hyt-karlin-rubin
+:::
+
 Samuel Karlin ve Herman Rubin monoton olabilirlik oranlı aileleri 1956'da inceledi ve teorem onların adını taşır [@karlin1956]. $g$'nin $c$ noktasında sonlu olduğu varsayımı yalnızca düzgün aile gibi uç durumları dışarıda bırakır. @exr:hyt-uniform-ump bu durumu doğrudan ele alır.
 
 Üstel bir ailede teorem, tek yönlü bir hipotezin UMP testini verir: yeterli istatistik büyük olduğunda reddedin. $\sigma$ bilindiğinde normal ortalama için bu, @prop:hyt-power-normal önermesindeki z testidir ve artık onun en iyi test olduğunu biliyoruz.
@@ -82,6 +85,9 @@ $$ E_1 \phi^+ - E_1 \phi - k\,(\alpha - E_0 \phi) \le 0 , $$
 Bu yüzden hemen her yerde $D = 0$'dır. $\{f_1 = k f_0\}$ kümesi, ölçüsü 0 olan $\{\bar x = c\}$ hiperdüzlemidir; böylece hemen her yerde $\phi = \phi^+$ olur.
 
 Şimdi $\mu = -1$ noktasında karşılaştıralım. $\phi^+$ testinin orada gücü $\Phi(-\sqrt n - z_\alpha) < \alpha$'dır. $\sqrt n \bar X_n < -z_\alpha$ olduğunda reddeden $\phi^-$ testinin büyüklüğü $\alpha$'dır ve $\mu = -1$ noktasındaki gücü $\Phi(\sqrt n - z_\alpha) > \alpha$'dır. Demek ki $\phi = \phi^+$, $\mu = -1$ noktasında en iyi değildir ve $\phi$ bir UMP test değildir.
+:::
+
+::: lean prop:hyt-no-two-sided-ump
 :::
 
 Olağan iki yönlü z testi $\sqrt n |\bar X_n| > z_{\alpha/2}$ olduğunda reddeder. @fig:hyt-two-sided onu iki tek yönlü testle karşılaştırır. $\delta = \sqrt n \mu = 2.5$ noktasında üst testin gücü $\Phi(2.5 - 1.645) = 0.804$, iki yönlü testin gücü $\Phi(2.5 - 1.960) + \Phi(-2.5 - 1.960) = 0.705$'tir. İki yönlü test, öbür taraftaki korumanın bedelini her alternatifte öder.

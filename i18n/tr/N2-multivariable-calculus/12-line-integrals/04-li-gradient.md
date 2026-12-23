@@ -1,7 +1,7 @@
 ---
 title: Gradyan teoremi
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "809adadf"
+source_hash: "3b35a434"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $g$, $(0, \infty)$ üzerinde sürekli olsun, $h$ onun bir ters türevi olsun ve 
 
 ::: proof
 $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ fonksiyonu $\mathbb{R}^n \setminus \{\mathbf{0}\}$ üzerinde $C^1$ sınıfındandır ve $\partial r / \partial x_i = x_i / r$'dir, yani $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. Zincir kuralına göre $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. Bu gradyan süreklidir, bu yüzden $f$, $C^1$ sınıfındandır ve @thm:gradient-theorem işi verir.
+:::
+
+::: lean prop:li-central
 :::
 
 Kütle çekimi için $g(r) = -GMm/r^2$ ve $h(r) = GMm/r$'dir. Kütlesi $m$ olan bir cisim, Dünya'nın merkezinden $r_1$ uzaklığından $r_2$ uzaklığına giderse, hangi yoldan giderse gitsin $GMm(1/r_2 - 1/r_1)$ işini alır. $r_2 < r_1$ ise iş pozitiftir: cisim düşer ve hız kazanır. $-h(r) = -GMm/r$ fonksiyonu fiziğin potansiyel enerjisidir.

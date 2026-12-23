@@ -1,7 +1,7 @@
 ---
 title: "β-indirgeme"
 source: content/F5-computability/05-lambda-calculus/02-lcalc-beta.md
-source_hash: "a19d9552"
+source_hash: "4853c0a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bir terim, soyutlamalarını argümanlarına birer birer uygulayarak hesap yapar
 
 ::: definition def:lcalc-beta (β-indirgeme)
 $(\lambda x.\, M) N$ biçimindeki terime **redeks** (redex) denir ve onun sonucu $M[N/x]$'tir. Bir $P$ terimi, içindeki tek bir redeks sonucuyla değiştirilerek $Q$ elde edildiğinde bir adımda $Q$'ya indirgenir ve bu $P \to_\beta Q$ ile yazılır. **β-indirgeme** (β-reduction) $P \twoheadrightarrow_\beta Q$, $\to_\beta$ bağıntısının yansıyan ve geçişken kapanışıdır: $Q$'ya $P$'den sıfır ya da daha çok adımda ulaşılır. β-çevrim $P =_\beta Q$, $\to_\beta$ bağıntısını içeren en küçük denklik bağıntısıdır.
+:::
+
+::: lean def:lcalc-beta
 :::
 
 Redeks $P$ içinde her yerde olabilir, bir $\lambda$'nın altında bile. Böylece $(\lambda x.\, x x) a \to_\beta a a$ olur ve $(\lambda x y.\, x) a b \to_\beta (\lambda y.\, a) b \to_\beta a$ $2$ adımda gerçekleşir.
@@ -24,6 +27,9 @@ Solda: $(\lambda x.\, x x)((\lambda y.\, y) z)$ teriminin $6$ terimli ve $7$ ad�
 
 ::: definition def:lcalc-normal-form (β-normal biçim)
 Hiç redeks içermeyen bir terim **β-normal biçim**dedir (β-normal form). $M \twoheadrightarrow_\beta N$ ise ve $N$ β-normal biçimdeyse, $M$ teriminin $N$ normal biçimi vardır.
+:::
+
+::: lean def:lcalc-normal-form
 :::
 
 Normal biçimdeki bir terim, $\lambda f x.\, f (f x)$ ya da $x (\lambda y.\, y)$ gibi, bitmiş bir sonuçtur. Normal biçimi olmayan terimler de vardır. Şu terimin kendisinden başka indirgenmişi yoktur:

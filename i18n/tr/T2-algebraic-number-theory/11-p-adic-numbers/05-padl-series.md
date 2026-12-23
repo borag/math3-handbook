@@ -1,7 +1,7 @@
 ---
 title: "Kuvvet serileri ve bir denklem"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/05-padl-series.md
-source_hash: "285780b1"
+source_hash: "5b50f0f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\mathbb{Q}_p$'deki bir $a_0 + a_1 + a_2 + \cdots$ serisi ancak ve ancak $a_n \t
 
 ::: proof
 Seri yakınsarsa kısmi toplamların $a_n$ farkları $0$'a yakınsar. Tersine, $\lvert a_m + \dots + a_n \rvert \leq \max(\lvert a_m \rvert, \dots, \lvert a_n \rvert)$'dir, dolayısıyla kısmi toplamlar bir Cauchy dizisidir. Toplam için sınır aynı biçimde çıkar. Son iddia için: iki çift katlı toplamın da $k, j < n$ üzerinden sonlu toplamdan farkı en çok $\max_{m \geq n}\varepsilon_m$'dir ve bu, $0$'a yakınsar.
+:::
+
+::: lean lem:padl-terms
 :::
 
 Harmonik seri, bunun gerçek sayılar üzerinde yanlış olduğunu gösterir. Demek ki $a_n \to 0$ olan bir $a_0 + a_1x + a_2x^2 + \cdots$ kuvvet serisi her $x \in \mathbb{Z}_p$ için yakınsar. Düzgün yakınsar, dolayısıyla $\mathbb{Z}_p$ üzerinde sürekli bir fonksiyondur. Kaç sıfırı olabilir? Derecesi $N$ olan bir polinomun en çok $N$ sıfırı vardır. Bir kuvvet serisi için derecenin yerini en büyük katsayılar alır.

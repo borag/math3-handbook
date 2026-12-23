@@ -1,7 +1,7 @@
 ---
 title: Permütasyon testleri
 source: content/P2-statistics/08-rank-permutation-tests/05-perm-permutation.md
-source_hash: "6529af0b"
+source_hash: "f339194f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ $Z$, $H_0$ altında değiştirilebilirse her $\alpha \in (0, 1)$ ve her $T$ ista
 $\Sigma$, $Z$'den bağımsız, düzgün dağılımlı rastgele bir permütasyon olsun. Her $A$ olayı için değiştirilebilirlik $P(Z \circ \Sigma \in A) = \frac{1}{N!} \sum_\sigma P(Z \circ \sigma \in A) = P(Z \in A)$ verir; yani $Z \circ \Sigma$, $Z$ ile aynı dağılıma sahiptir. Dolayısıyla şu eşitlik geçerlidir:
 $$ P(p(Z) \le \alpha) = P(p(Z \circ \Sigma) \le \alpha) . $$
 $Z$'nin bir $z$ değerini sabitleyin ve $t_\sigma = T(z \circ \sigma)$ yazın. $\pi$ bütün permütasyonları dolaşırken $\sigma \circ \pi$ de bütün permütasyonları dolaşır; bu yüzden $p(z \circ \sigma) = \frac{1}{N!} \#\{\pi : t_\pi \ge t_\sigma\}$ olur. $M = N!$ ile @lem:perm-count gereğince en çok $\alpha N!$ tane $\sigma$ permütasyonu için $p(z \circ \sigma) \le \alpha$ olur ve $\Sigma$ bunlardan birine en çok $\alpha$ olasılıkla düşer. $Z$'nin dağılımı üzerinden ortalama almak iddiayı verir.
+:::
+
+::: lean thm:perm-exact-level
 :::
 
 $T$ değerleri arasında eşitliklere izin verilir ve ispata verinin hiçbir modeli girmez. Bedeli hipotezdir: $H_0$ altında bütün $N$ değerin değiştirilebilirliği.
@@ -88,6 +91,9 @@ $\Sigma$, geri kalanlardan bağımsız başka bir düzgün permütasyon olsun. $
 Şimdi $k$ 0'dan $B$'ye kadar olmak üzere $\hat p = \frac{1}{B+1} \#\{k : T_k \ge T_0\}$ olur. $T_0$ yerine $T_k$ ile aynı oranı $q_k$ ile gösterin. Değiştirilebilirlikten her $k$ için $P(q_0 \le \alpha) = P(q_k \le \alpha)$ olur; dolayısıyla şu bulunur:
 $$ P(\hat p \le \alpha) = \frac{1}{B+1} E \, \#\{k : q_k \le \alpha\} \le \alpha $$
 Son eşitsizlik $M = B + 1$ ile @lem:perm-count gereğince geçerlidir.
+:::
+
+::: lean prop:perm-monte-carlo-valid
 :::
 
 Bölüm 9 aynı sınırı eşitliği olmayan değiştirilebilir kopyalar için ispatladı (@prop:boot-test-level). Burada eşitliklere izin verilir ve kopyalar verinin permütasyonlarından gelir. Otobüs beklemeleri için $B = 999$ rastgele bölünüş (numpy üreteci, tohum 80) $T_b \ge 0.949$ olan 67 değer ve $\hat p = \frac{68}{1000} = 0.068$ verdi. @fig:perm-mc-pvalue içindeki resim, $B$ büyüdükçe $\hat p$'nin kesin değer olan 0.075'in yakınına nasıl yerleştiğini gösteriyor.

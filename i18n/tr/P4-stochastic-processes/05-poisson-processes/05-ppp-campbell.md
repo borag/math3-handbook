@@ -1,7 +1,7 @@
 ---
 title: "İşaretleme ve Campbell teoremi"
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "657618fd"
+source_hash: "2bd6f680"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -63,6 +63,9 @@ $$ \mathbb{E}\Big[\exp\Big(i \theta \sum_i f(X_i)\Big)\Big] = \exp\Big(\int (e^{
 *3. madde, yakınsaklık.* $W = \sum_i \lvert f(X_i) \rvert \in [0, \infty]$ olsun. $\theta \downarrow 0$ iken $e^{-\theta W} \to \mathbf{1}\{W < \infty\}$'dur, dolayısıyla @eq:ppp-laplace ve baskın yakınsaklık gereğince $\mathbb{P}(W < \infty) = \lim_{\theta \downarrow 0} \exp(-\int (1 - e^{-\theta \lvert f \rvert}) \, d\Lambda)$'dır. $0 < \theta \le 1$ ve $a \ge 0$ için $1 - e^{-\theta a} \le \min(a, 1)$'dir. $\int \min(\lvert f \rvert, 1) \, d\Lambda < \infty$ ise baskın yakınsaklık $e^0 = 1$ limitini verir. Öte yandan $1 - e^{-\theta a} \ge (1 - e^{-\theta}) \min(a, 1)$'dir: $a \ge 1$ için bu açıktır, $a \le 1$ için ise sol taraf $a$'ya göre konkavdır ve $a = 0$ ile $a = 1$'de eşitlik vardır. Demek ki $\int \min(\lvert f \rvert, 1) \, d\Lambda = \infty$ ise sağ taraf her $\theta$ için $0$'dır.
 
 *3. madde, karakteristik fonksiyon.* $f = \sum_j a_j \mathbf{1}_{A_j}$, $A_j$'leri ayrık ve kütleleri sonlu olan basit bir fonksiyon olsun. @prop:chf-table ve bağımsızlık gereğince @eq:ppp-campbell-chf eşitliğinin sol tarafı $\prod_j \exp(\Lambda(A_j)(e^{i \theta a_j} - 1))$'dir ve bu, sağ taraftır. Genel bir $f$ için $\lvert f_n \rvert \le \lvert f \rvert$ olan basit $f_n \to f$ alın. $f_n$'nin sıfırdan farklı bir değer aldığı kümelerin kütlesi sonludur, çünkü $\int \min(\lvert f_n \rvert, 1) \, d\Lambda < \infty$'dur. $W < \infty$ olayı üzerinde, toplamlar için baskın yakınsaklık gereğince $\sum_i f_n(X_i) \to \sum_i f(X_i)$'dir. Demek ki sol taraflar yakınsar. Sağda $\lvert e^{i \theta f_n} - 1 \rvert \le \min(2, \lvert \theta f_n \rvert) \le (2 + \lvert \theta \rvert) \min(\lvert f \rvert, 1)$'dir ve baskın yakınsaklık yeniden uygulanır.
+:::
+
+::: lean thm:ppp-campbell
 :::
 
 ::: example ex:ppp-shot-noise (Atış gürültüsü)

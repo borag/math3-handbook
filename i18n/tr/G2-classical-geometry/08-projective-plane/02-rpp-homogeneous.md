@@ -1,7 +1,7 @@
 ---
 title: Homojen koordinatlar
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "e1ab46be"
+source_hash: "50125ac1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Orijinden geçen doğrular modeli, her cisim üzerindeki her vektör uzayı içi
 
 ::: definition def:rpp-projective-space (Projektif uzay)
 **Projektif uzay** (projective space) $\mathbf{P}(V)$, $V$'nin boyutu $1$ olan alt uzaylarının kümesidir. Noktaları bu alt uzaylardır. Doğruları boyutu $2$ olan alt uzaylardır ve bir nokta, bir doğrunun içinde yer alıyorsa o doğru üzerindedir. $V$'nin boyutu $n + 1$ ise $\mathbf{P}(V)$'nin boyutu $n$'dir ve $\mathbf{P}^n(F)$, $\mathbf{P}(F^{n+1})$ demektir.
+:::
+
+::: lean def:rpp-projective-space
 :::
 
 $\mathbf{P}^2(F)$'nin bir noktası, sıfırdan farklı bir $v = (x, y, z)$ vektörünün $\lambda v$ katlarının kümesidir. Bunu $[x : y : z]$ diye yazarız. Bunlar A1'deki homojen koordinatlardır (@def:homogeneous-coordinates), şimdi herhangi bir cisim üzerinde. Ortak bir çarpan farkıyla tanımlıdırlar: her $\lambda \ne 0$ için $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ ve $[0 : 0 : 0]$ bir nokta değildir. Gerçek projektif düzlem $\mathbb{RP}^2$, yani @sec:rpp-perspective kısmındaki model olan $\mathbf{P}^2(\mathbb{R})$'dir.
@@ -50,6 +53,9 @@ $z \ne 0$ olan $[x : y : z]$ noktalarının, $z = 1$ olan tek bir temsilcisi var
 
 ::: definition def:rpp-affine-chart (Afin harita)
 $\mathbf{P}^2(F)$'nin $z \ne 0$ **afin harita**sı (affine chart), $(x, y) \mapsto [x : y : 1]$ ile verilen $F^2 \to \mathbf{P}^2(F)$ dönüşümüdür. Görüntüsü, $z = 0$ doğrusunun tümleyenidir; bu doğru haritanın sonsuzdaki doğrusudur. $x \ne 0$ ve $y \ne 0$ haritaları aynı biçimde tanımlanır.
+:::
+
+::: lean def:rpp-affine-chart
 :::
 
 Harita, $F^2$'nin $ax + by + c = 0$ doğrusunu $[a : b : c]$ doğrusunun içine gönderir; bu doğrunun sonsuzdaki doğru üzerinde bir noktası daha vardır: $[b : -a : 0]$. $F^2$'nin paralel doğrularının $(a, b)$ çiftleri orantılıdır, bu yüzden bu noktayı paylaşırlar. Böylece $\mathbf{P}^2(F)$ düzlemi, $F^2$'nin @def:rpp-point-at-infinity tanımındaki genişletilmiş düzlemidir. Bir noktanın en az bir koordinatı sıfırdan farklı olduğundan üç harita $\mathbf{P}^2(F)$'yi örter, bu yüzden $\mathbf{P}^2(F)$'nin hiçbir noktası özel değildir.

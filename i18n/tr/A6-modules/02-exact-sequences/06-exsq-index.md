@@ -1,7 +1,7 @@
 ---
 title: Bir dönüşümün indeksi
 source: content/A6-modules/02-exact-sequences/06-exsq-index.md
-source_hash: "cf3ed919"
+source_hash: "c6de9af8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Aynı ispat, mertebelerin çarpımları yerine boyutların toplamlarıyla, A2'de
 
 ## Bir bileşkenin indeksi
 
-::: theorem thm:exsq-index-product (İndeks çarpımsaldır)
+::: theorem thm:exsq-index-product (İndeks çarpımsaldır) {lean="none: the proof needs the six-term sequence of kernels and cokernels of a composite, a long argument that is not in Lean yet"}
 $f: L \to M$ ve $g: M \to N$, çekirdekleri ve koçekirdekleri sonlu olan modül homomorfizmaları olsun. O zaman $gf$ dönüşümünün çekirdeği ve koçekirdeği sonludur ve $i(gf) = i(g) \, i(f)$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Paydasında sonlu sayıda asal olan birimler"
 source: content/T2-algebraic-number-theory/07-unit-theorem/07-unth-s-units.md
-source_hash: "a04543cb"
+source_hash: "1305d502"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $S$, $\mathcal{O}_K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsu
 
 ::: definition def:unth-s-unit (S-birim)
 $\mathcal{O}_{K,S}$ halkasının bir birimine $K$'nin bir **S-birim**i (S-unit) denir. Bu, her $\mathfrak{p} \notin S$ asalı için $v_{\mathfrak{p}}(u) = 0$ olan bir $u \in K^{\times}$ elemanıdır. $S$-birimlerin grubu $\mathcal{O}_{K,S}^{\times}$ diye yazılır.
+:::
+
+::: lean def:unth-s-unit
 :::
 
 Başka bir deyişle, $(u)$ ideali, $S$'deki asalların üsleri $\mathbb{Z}$'de olan kuvvetlerinin bir çarpımıdır. $K = \mathbb{Q}$ ve $S = \{2, 3\}$ için $S$-birimler $\pm2^a3^b$ sayılarıdır. $S = \emptyset$ için bunlar $K$'nin birimleridir.

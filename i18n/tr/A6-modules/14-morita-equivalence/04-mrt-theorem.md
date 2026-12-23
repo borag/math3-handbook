@@ -1,7 +1,7 @@
 ---
 title: Morita teoremi
 source: content/A6-modules/14-morita-equivalence/04-mrt-theorem.md
-source_hash: "252d6067"
+source_hash: "ac15d075"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mu_M$ dönüşümü iyi tanımlıdır, çünkü $(p \cdot s, f)$ ve $(p, sf)$ 
 
 ## Teorem
 
-::: theorem thm:mrt-morita (Morita teoremi)
+::: theorem thm:mrt-morita (Morita teoremi) {lean="none: the Morita theorem for a progenerator is not in Mathlib"}
 $P$, $R\text{-Mod}$'un bir [[progenerator|proüreteci]] ve $S = \operatorname{End}_R(P)^{\mathrm{op}}$ olsun. O zaman @eq:mrt-unit-counit içindeki $\mu$ ve $\nu$ dönüşümleri, $TH \to 1$ ve $1 \to HT$ doğal izomorfizmalarıdır. Dolayısıyla $H = \operatorname{Hom}_R(P, -)$ ve $T = P \otimes_S -$ birer denkliktir ve @def:mrt-equivalence içindeki $\eta = \mu^{-1}$ ve $\varepsilon = \nu^{-1}$ olur. Yani $R$ ve $S$ Morita denktir. $R$, bir değişmeli $k$ halkası üzerinde bir cebirse, bunlar $k$ üzerinde Morita denktir.
 :::
 
@@ -36,7 +36,7 @@ $R$ bir $k$-cebiriyse $E$ ve $S$ de $k$-cebiridir ve $H$ ile $T$ dönüşümler 
 
 Tam bir idempotent $e$ ile $P = Re$ için @prop:mrt-full-idempotent, $S = eRe$ ve $H(M) \cong eM$ verir.
 
-::: corollary cor:mrt-corner (Köşe halkaları)
+::: corollary cor:mrt-corner (Köşe halkaları) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 $e$, $R$'nin tam bir idempotenti olsun. O zaman $R$ ve $eRe$ Morita denktir ve denklik $M \mapsto eM$ ile $N \mapsto Re \otimes_{eRe} N$ ile verilir.
 :::
 

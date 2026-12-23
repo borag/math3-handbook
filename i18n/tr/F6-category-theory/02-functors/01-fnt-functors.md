@@ -1,7 +1,7 @@
 ---
 title: Funktörler
 source: content/F6-category-theory/02-functors/01-fnt-functors.md
-source_hash: "ff1274e6"
+source_hash: "e83a5285"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ Sonlu kategoriler için yasalar sonlu bir testtir. `functors` paketi bir funktö
 5. $g \circ f$ tanımlı olan her $g, f$ çifti için
 6. | $F(g \circ f) \neq F(g) \circ F(f)$ ise “hayır” döndürün
 7. “funktör” döndürün
+:::
+
+::: lean alg:fnt-check
 :::
 
 ```go file=examples/F6/functors/functors.go region=fcheck

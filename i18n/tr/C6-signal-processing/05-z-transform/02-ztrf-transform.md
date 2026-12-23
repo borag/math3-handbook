@@ -1,7 +1,7 @@
 ---
 title: "z dönüşümü"
 source: content/C6-signal-processing/05-z-transform/02-ztrf-transform.md
-source_hash: "8b15b26e"
+source_hash: "35a516f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Kısım 5.1'deki iki seri, düzlemin farklı parçalarında yakınsar. Her sinya
 $x$ bir sinyal olsun. Bunun **z dönüşümü** (z-transform) şudur:
 $$ X(z) = \sum_{n \in \mathbb{Z}} x[n]\, z^{-n} , $$ {#eq:ztrf-transform}
 ve toplamın mutlak yakınsadığı her $z \in \mathbb{C} \setminus \{0\}$'da tanımlıdır. $x$'in **yakınsama bölgesi** (region of convergence), $\mathbb{C} \setminus \{0\}$'ın, üzerinde toplamın mutlak yakınsadığı en büyük açık alt kümesidir.
+:::
+
+::: lean def:ztrf-z-transform
 :::
 
 $-1, 0, 1$ zamanlarındaki $x = (3, 0, 1)$ sinyali için $X(z) = 3z + \frac1z$'dir. Her sonlu sinyalin bölgesi $\mathbb{C} \setminus \{0\}$'dır.
@@ -85,6 +88,9 @@ $x$ ve $y$'nin dönüşümleri $X$ ve $Y$, boş olmayan bölgeleri $A_x$ ve $A_y
 (e) $z \in A_x \cap A_y$ olsun. Hiçbir terim negatif olmadığından istediğimiz sırada toplayabiliriz:
 $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big) \Big( \sum_m |y[m]| |z|^{-m} \Big) < \infty . $$
 Demek ki içteki toplam her $n$ için sonludur ve sıranın mutlak değer çizgileri olmadan aynı biçimde değiştirilmesi $X(z) Y(z)$'yi verir.
+:::
+
+::: lean prop:ztrf-rules
 :::
 
 \(e) maddesi, @eq:ltis-product-rule eşitliğinin çember üzerinde yaptığı gibi, bir evrişimi bir çarpıma çevirir, ama büyüyen sinyaller için de işler.

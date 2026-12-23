@@ -1,7 +1,7 @@
 ---
 title: "Öngörü"
 source: content/P2-statistics/07-bayesian-inference/06-conj-predictive.md
-source_hash: "bc3d91f5"
+source_hash: "9f1e732f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Bu, **beta-binom dağılımı** (beta-binomial distribution) $\operatorname{Beta
 Tanımdan
 $$ P(Y = j \mid x) = \int_0^1 \binom mj p^j (1-p)^{m-j} \frac{p^{a-1}(1-p)^{b-1}}{\mathrm{B}(a, b)} \, dp = \binom mj \frac{\mathrm{B}(a + j, b + m - j)}{\mathrm{B}(a, b)} , $$
 çünkü $p^{a+j-1}(1-p)^{b+m-j-1}$ fonksiyonunun integrali $\mathrm{B}(a + j, b + m - j)$'dir. $p$ verildiğinde $Y$'nin beklenen değeri $mp$, varyansı $mp(1-p)$'dir. Kule kuralından $E(Y \mid x) = m E(p \mid x) = \frac{ma}{a+b}$. Toplam varyans kuralından $\operatorname{Var}(Y \mid x) = m E(p(1-p) \mid x) + m^2 \operatorname{Var}(p \mid x)$. $E(p(1-p)) = \frac{ab}{(a+b)(a+b+1)}$ ve $\operatorname{Var} p = \frac{ab}{(a+b)^2(a+b+1)}$ ile bu, belirtilen varyanstır.
+:::
+
+::: lean prop:conj-beta-binomial-predictive
 :::
 
 Varyans, $p = \frac{a}{a+b}$ olan bir binom dağılımına kıyasla $\frac{a+b+m}{a+b+1} > 1$ çarpanını taşır. Fazladan yayılım, $p$ hakkındaki belirsizlikten gelir. Ortalama sabit tutulup $a + b \to \infty$ olduğunda çarpan 1'e, öngörü dağılımı da binom dağılımına yakınsar.

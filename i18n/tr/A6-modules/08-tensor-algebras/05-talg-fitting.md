@@ -1,7 +1,7 @@
 ---
 title: Fitting idealleri
 source: content/A6-modules/08-tensor-algebras/05-talg-fitting.md
-source_hash: "c4455b4e"
+source_hash: "ad9a3c0a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \operatorname{Fitt}_0(M) \subseteq \operatorname{Fitt}_1(M) \subseteq \operat
 
 Uygulamada, sütunları $K$'yi üreten bir $A$ sunum matrisi kullanırız (@def:modh-presentation).
 
-::: lemma lem:talg-fitting-matrix (Bir sunum matrisinin minörleri)
+::: lemma lem:talg-fitting-matrix (Bir sunum matrisinin minörleri) {lean="none: Mathlib has no Fitting ideals, and a change of the presentation matrix needs a long argument on minors"}
 $n \times k$ boyutlu bir $A$ matrisinin sütunları, $m_1, \dots, m_n$ için $K$ bağıntılarını üretsin. O zaman $0 \leq j < n$ için $\operatorname{Fitt}_j(M) = I_{n-j}(A)$ olur. $B$ ve $C$ matrisleri için $I_r(BC) \subseteq I_r(B)$ olur ve her tersinir $P$ için $I_r(PB) = I_r(B)$ olur.
 :::
 
@@ -29,7 +29,7 @@ $BC$'nin bir $r \times r$ alt matrisinin her sütunu, $B$'nin aynı satırlardak
 
 ## İdealler üreteçlere bağlı değildir
 
-::: theorem thm:talg-fitting-invariant (Fitting idealleri değişmezdir)
+::: theorem thm:talg-fitting-invariant (Fitting idealleri değişmezdir) {lean="none: the proof rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 $M$ sonlu üreteçli bir modül olsun. $\operatorname{Fitt}_j(M)$ idealleri üreteçlerin seçimine bağlı değildir. İzomorf modüllerin Fitting idealleri aynıdır.
 :::
 
@@ -43,7 +43,7 @@ Her $i \leq n$ için son satırın $c_i$ katını $i$. satıra ekleyin. Bu, ters
 
 $M$'nin $j$ üreteci varsa $\operatorname{Fitt}_j(M) = R$ olur. Dolayısıyla $\operatorname{Fitt}_j(M) \neq R$ ise $M$'nin $j$'den fazla üretece ihtiyacı vardır. $\operatorname{Ann}(M) = \{r \in R : rM = 0\}$ olsun.
 
-::: proposition prop:talg-fitting-annihilator ($\operatorname{Fitt}_0$ ideali modülü sıfırlar)
+::: proposition prop:talg-fitting-annihilator ($\operatorname{Fitt}_0$ ideali modülü sıfırlar) {lean="none: the proof rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 Her sonlu üreteçli $M$ modülü için $\operatorname{Fitt}_0(M) \subseteq \operatorname{Ann}(M)$ olur.
 :::
 
@@ -73,7 +73,7 @@ $\operatorname{Fitt}_1(I) \neq R$ olduğundan $I$ esas değildir: bu, @prop:prin
 
 ## Tam sayılar üzerinde hesaplama
 
-::: algorithm alg:talg-fitting (Tam sayılar üzerinde Fitting idealleri)
+::: algorithm alg:talg-fitting (Tam sayılar üzerinde Fitting idealleri) {lean="none: the proof that the method is correct rests on the lemma on the minors of a presentation matrix, which is not in Lean yet"}
 Girdi: $n \times k$ boyutlu bir tam sayı matrisi $A$. Çıktı: $\operatorname{Fitt}_j(\mathbb{Z}^n / A\mathbb{Z}^k) = (g_j)$ olacak şekilde $g_0, \dots, g_n \geq 0$ tam sayıları.
 
 1. $j = 0, 1, \dots, n$ için:

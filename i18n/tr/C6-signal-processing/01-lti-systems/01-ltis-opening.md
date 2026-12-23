@@ -1,7 +1,7 @@
 ---
 title: "Gürültülü bir kaydı yumuşatmak"
 source: content/C6-signal-processing/01-lti-systems/01-ltis-opening.md
-source_hash: "bf07b29f"
+source_hash: "eebeed2e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:ltis-signal (Ayrık zamanlı sinyaller)
 Ayrık zamanlı bir [sinyal]{.idx}, bir $x \colon \mathbb{Z} \to \mathbb{C}$ fonksiyonudur. Değerlerini köşeli parantezlerle, $x[n]$ biçiminde yazar, $n$'ye zaman, $x[n]$'ye örnek deriz. Yalnızca sonlu sayıda örneği $0$'dan farklıysa sinyal [sonlu]{.idx}dur. $x$'in [enerji]{.idx}si $\sum_n \lvert x[n] \rvert^2$'dir; bu, bir sayı ya da $\infty$'dur. $1 \le p < \infty$ için $\ell^p$, $\lVert x \rVert_p = \big( \sum_n \lvert x[n] \rvert^p \big)^{1/p}$ değeri sonlu olan sinyallerin uzayıdır. $\ell^\infty$ uzayı sınırlı sinyalleri içerir; burada $\lVert x \rVert_\infty = \sup_n \lvert x[n] \rvert$'dir. $S$ kaydırması bir sinyali bir adım geciktirir: $(Sx)[n] = x[n-1]$.
+:::
+
+::: lean def:ltis-signal
 :::
 
 Bu kitapta, bir bölüm başka bir şey söylemedikçe, $\ell^p$ karmaşık değerli $\ell^p(\mathbb{Z})$ demektir. Bu, $\mathbb{Z}$ üzerindeki sayma ölçüsünün $L^p$ uzayıdır. Demek ki Hölder ve Minkowski eşitsizlikleri geçerlidir ve $\ell^p$ bir [[banach-space]] olur. Sonlu enerjili sinyaller $\ell^2$'dekilerdir; $\ell^2$, $\langle x, y \rangle = \sum_n \overline{x[n]}\, y[n]$ ile bir Hilbert uzayıdır.
@@ -42,6 +45,9 @@ Sinyalin tonunda $\omega = \frac{2\pi}{100}$'dür. Orada @eq:ltis-recursion-fact
 
 ::: definition def:ltis-lti (Doğrusal zamanla değişmeyen sistem)
 $V$, $S(V) = V$ olan bir sinyaller vektör uzayı olsun. $V$ üzerinde bir [sistem]{.idx}, $V$'den sinyallere bir $T$ dönüşümüdür. Bütün $x \in V$'ler için $T(Sx) = S(Tx)$ olan doğrusal bir $T$ dönüşümüne **doğrusal zamanla değişmeyen sistem** (linear time-invariant system) denir.
+:::
+
+::: lean def:ltis-lti
 :::
 
 Doğrusal, bir girdiyi parçalara ayırıp çıktıları toplayabileceğimiz demektir. Zamanla değişmeyen ise, girdideki bir gecikmenin çıktıyı aynı süre geciktirdiği ve başka hiçbir şeyi değiştirmediği demektir. *Doğrusal zamanla değişmeyen* yerine kısaca DZD yazarız.

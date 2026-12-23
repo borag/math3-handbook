@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/05-lambda-calculus/exercises.md
-source_hash: "b9244014"
+source_hash: "761ae281"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,4 +76,7 @@ Schönfinkel'in makalesinde $\mathsf{S}$ ve $\mathsf{K}$ yanında, $\mathsf{B}\,
 
 ::: exercise exr:lcalc-lean {level=2 lean=true}
 Lean'de `Church α := (α → α) → α → α` ile iki Church sayısının çarpımını tanımlayın ve $2 \cdot 3 = 6$ eşitliğini `rfl` ile kontrol edin. `ℕ`'den `Church α`'ya giden `ofNat` dönüşümünü tanımlayın ve `Church.add (ofNat m) (ofNat n) = ofNat (m + n)` eşitliğini ispatlayın.
+:::
+
+::: lean exr:lcalc-lean
 :::

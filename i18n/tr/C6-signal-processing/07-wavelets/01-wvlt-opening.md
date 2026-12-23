@@ -1,7 +1,7 @@
 ---
 title: "Ortalamalar ve farklar"
 source: content/C6-signal-processing/07-wavelets/01-wvlt-opening.md
-source_hash: "814360c4"
+source_hash: "3bf339bc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ x[2k] = \frac{a[k] + d[k]}{\sqrt2} , \qquad x[2k + 1] = \frac{a[k] - d[k]}{\s
 $x \mapsto (a, d)$ dönüşümü, $\ell^2(\mathbb{Z})$'den $\ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$ üzerine bir üniter dönüşümdür.
 :::
 
+::: lean prop:wvlt-haar-step
+:::
+
 $\frac{1}{\sqrt2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$ matrisi her çifte etki eder ve ortogonaldir. @exr:wvlt-haar-step ayrıntıları ister.
 
 ::: example ex:wvlt-haar (Blok sinyalinin enerjisi)
@@ -40,6 +43,9 @@ Doğru üzerinde bir aralık üzerinden ortalama, bir basamak fonksiyonuyla bir 
 
 ::: definition def:wvlt-haar (Haar dalgacığı)
 $\varphi = \mathbf{1}_{[0, 1)}$ olsun. $\psi = \mathbf{1}_{[0, 1/2)} - \mathbf{1}_{[1/2, 1)}$ fonksiyonuna **Haar dalgacığı** (Haar wavelet) denir. Haar fonksiyonları, $j, k \in \mathbb{Z}$ olmak üzere $\psi_{j, k}(x) = 2^{j/2} \psi(2^j x - k)$ fonksiyonlarıdır.
+:::
+
+::: lean def:wvlt-haar
 :::
 
 $\psi_{j, k}$ fonksiyonu $[k 2^{-j}, (k + 1) 2^{-j})$ dyadik aralığı üzerinde yaşar. Bu aralığın iki yarısında değerleri $2^{j/2}$ ve $-2^{j/2}$'dir. N7, $[0, 1]$ üzerinde $j \ge 0$ olan Haar fonksiyonlarını $1$ sabitiyle birlikte kullandı. Bütün doğru üzerinde sabit gerekmez.

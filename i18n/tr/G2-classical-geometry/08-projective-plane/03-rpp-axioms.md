@@ -1,7 +1,7 @@
 ---
 title: Aksiyomlar ve sonlu düzlemler
 source: content/G2-classical-geometry/08-projective-plane/03-rpp-axioms.md
-source_hash: "77252a44"
+source_hash: "27188ae0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Bir **projektif düzlem** (projective plane), bir nokta kümesi, bir doğru küm
 - P3: hiçbir üçü bir doğru üzerinde olmayan dört nokta vardır.
 
 Bir **sonlu projektif düzlem** (finite projective plane), sonlu sayıda noktası olan bir projektif düzlemdir.
+:::
+
+::: lean def:rpp-projective-plane
 :::
 
 Bir projektif düzlem, @def:hax-incidence-geometry anlamında bir geliş geometrisidir, çünkü aşağıdaki @thm:rpp-counts her doğrunun en az üç noktası olduğunu gösterir. P2 gereğince paralel doğruları yoktur. $\mathbf{P}^2(F)$ düzlemi @thm:rpp-join-meet gereğince P1 ve P2'yi sağlar. P3 için $[1 : 0 : 0]$, $[0 : 1 : 0]$, $[0 : 0 : 1]$ ve $[1 : 1 : 1]$ noktalarını alın: bunların herhangi üçünün determinantı $\pm 1$ olduğundan, @thm:rpp-collinear-det gereğince hiçbir üçü doğrusal değildir.
@@ -44,8 +47,14 @@ $\ell$ üzerindeki bir $P$ noktası için $XP$ doğrusu $m$'yi tek bir $P'$ nokt
 (3) Bir noktadan ve ondan geçen bir doğrudan oluşan ikilileri sayın. $L$ doğru varsa bu, $L(n + 1) = (n^2 + n + 1)(n + 1)$ verir.
 :::
 
+::: lean thm:rpp-counts
+:::
+
 ::: definition def:rpp-order (Bir projektif düzlemin mertebesi)
 Sonlu sayıda noktası olan bir **projektif düzlemin mertebesi** (order of a projective plane), @thm:rpp-counts içindeki $n$ sayısıdır, yani bir doğru üzerindeki nokta sayısından bir eksiktir.
+:::
+
+::: lean def:rpp-order
 :::
 
 $q$ elemanlı bir $\mathbb{F}_q$ cismi için $\mathbf{P}^2(\mathbb{F}_q)$ düzleminin bir doğrusu, boyutu $2$ olan bir alt uzaydır. Bu alt uzayın $q^2 - 1$ sıfırdan farklı vektörü vardır ve her noktanın bunlardan $q - 1$ tanesi vardır, bu yüzden doğrunun $q + 1$ noktası vardır. Böylece $\mathbf{P}^2(\mathbb{F}_q)$ düzleminin mertebesi $q$'dur ve $q^2 + q + 1$ noktası vardır.

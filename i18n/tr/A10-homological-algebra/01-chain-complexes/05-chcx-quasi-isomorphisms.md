@@ -1,7 +1,7 @@
 ---
 title: "Kuazi izomorfizmalar"
 source: content/A10-homological-algebra/01-chain-complexes/05-chcx-quasi-isomorphisms.md
-source_hash: "883136b1"
+source_hash: "904f67ae"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $P$, $-1$ ve $0$ derecelerinde $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ olsun ve 
 
 $P$ kompleksi, terimleri serbest olan başka bir biçimde $\mathbb{Z}/2$ modülüdür. Bölüm 3 her modül için böyle bir $P$ kurar.
 
-::: proposition prop:chcx-not-contractible (Büzülebilir olmayan asiklik bir kompleks)
+::: proposition prop:chcx-not-contractible (Büzülebilir olmayan asiklik bir kompleks) {lean="none: the proof is long and is left to a later pass"}
 @eq:chcx-periodic içindeki, her $i \in \mathbb{Z}$ için $C^i = \mathbb{Z}/4$ ve $d^i = 2$ olan $C$ kompleksi asikliktir ve büzülebilir değildir.
 :::
 
@@ -36,7 +36,7 @@ Bütün dönüşümleri $2$ olan $\mathbb{Z}/4$ kompleksi ve $- \otimes \mathbb{
 
 ## Hangi funktörler kuazi izomorfizmaları korur
 
-::: proposition prop:chcx-exact-functors (İki yandan tam funktörler)
+::: proposition prop:chcx-exact-functors (İki yandan tam funktörler) {lean="none: the proof is long and is left to a later pass"}
 $F\colon \mathcal{A} \to \mathcal{B}$, Abel kategorileri arasında iki yandan tam bir funktör olsun. O zaman $C$ kompleksine göre doğal olarak $H^i(F(C)) \cong F(H^i(C))$ olur ve $F$ kuazi izomorfizmaları ve asiklik kompleksleri korur.
 :::
 

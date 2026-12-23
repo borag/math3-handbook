@@ -1,7 +1,7 @@
 ---
 title: "Temel birimler ve regülatör"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "892c9438"
+source_hash: "62b608d1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ u = \zeta\,\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}, \qquad \zeta \in \mu
 $\varepsilon_1, \dots, \varepsilon_r$ birimlerinin bu özelliği ancak ve ancak $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$, $\Lambda_K$'yi üretiyorsa vardır.
 :::
 
+::: lean cor:unth-fundamental
+:::
+
 İspat @exr:unth-fundamental alıştırmasıdır. Böyle birimlere $K$'nin bir **temel birimler sistemi** (system of fundamental units) denir. $r = 1$ ve gerçek gömmesi olan bir cisim için tam olarak dört seçim vardır: $\pm\varepsilon$ ve $\pm\varepsilon^{-1}$. Bir gerçek gömmeyi sabit tutar ve bunlardan $1$'den büyük olan biricik birime cismin *temel birimi* deriz. Bu, $1$'den büyük en küçük birimdir. $r \geq 2$ için sonsuz sayıda sistem vardır: $\varepsilon_1, \varepsilon_2$ ile birlikte $\varepsilon_1\varepsilon_2^k, \varepsilon_2$ de bir sistemdir.
 
 Bu yüzden bütün sistemlerin paylaştığı bir sayı ararız. Bir kafes için bu, bir hücrenin hacmidir (@prop:geon-bases). Burada kafes $\mathbb{R}^r$'de değil $H$'dedir, dolayısıyla bir koordinatı dışarıda bırakırız. Bir sonraki ifade, hangisi olduğunun önemi olmadığını söyler.
@@ -28,10 +31,16 @@ $r \geq 1$ olsun, $\varepsilon_1, \dots, \varepsilon_r$, $K$'nin birimleri olsun
 3. Bu sayı, $H$ Öklid uzayında $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$'nin hücresinin hacminin $1/\sqrt{r+1}$ katıdır.
 :::
 
+::: lean prop:unth-regulator
+:::
+
 İspat @exr:unth-regulator alıştırmasıdır. 1\. madde yalnızca her satırın toplamının $0$ olduğunu kullanır. @fig:unth-regulator 2. maddeyi gösterir.
 
 ::: definition def:unth-regulator (Regülatör)
 Bir temel birimler sistemi için @prop:unth-regulator önermesinin 2. maddesindeki sayıya $K$ **sayı cisminin regülatörü** (regulator of a number field) denir ve bu sayı $R_K$ diye yazılır. $r = 0$ için $R_K = 1$ koyarız.
+:::
+
+::: lean def:unth-regulator
 :::
 
 ::: figure fig:unth-regulator {fig=t2-unth-regulator width=0.72}
@@ -90,6 +99,9 @@ func Regulator(f []int64, units ...[]int64) float64 {
     return math.Abs(d)
 }
 ```
+:::
+
+::: lean alg:unth-regulator
 :::
 
 Program son gömmeyi dışarıda bırakır. $f$'nin gerçek olan $a_1, \dots, a_{r_1}$ köklerini, sonra her karmaşık kök çiftinden yalnız birini kullanır.

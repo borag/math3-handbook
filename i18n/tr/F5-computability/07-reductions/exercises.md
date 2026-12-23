@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/07-reductions/exercises.md
-source_hash: "cd30fed2"
+source_hash: "1e6b9e4e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,4 +61,7 @@ Post, teoremini iki harf üzerindeki dominolar için ispatladı. Bunu @thm:rice-
 
 ::: exercise exr:rice-lean {level=2 lean=true}
 “Kod, $0$ girdisinde $0$ döndürür” özelliğinin hesaplanabilir olmadığını Lean'de ispatlayın: `¬ComputablePred fun c : Nat.Partrec.Code => (0 : ℕ) ∈ c.eval 0`. `Code.zero` ve `Code.succ` kodlarıyla `ComputablePred.rice₂` kullanın.
+:::
+
+::: lean exr:rice-lean
 :::

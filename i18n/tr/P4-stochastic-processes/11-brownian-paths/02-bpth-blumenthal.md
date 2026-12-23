@@ -1,7 +1,7 @@
 ---
 title: "Markov özelliği ve Blumenthal yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "c789b02e"
+source_hash: "e8e88d26"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:bpth-right-filtration (Filtrasyonun sağ limiti)
 Bir $B$ Brown hareketi için $\mathcal{F}_t = \sigma(B_u : u \le t)$ ve şu olsun:
 $$ \mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s , \qquad t \ge 0 . $$
+:::
+
+::: lean def:bpth-right-filtration
 :::
 
 $\mathcal{F}_{0+}$, P3'ün filiz σ-cebiridir. Her $\varepsilon > 0$ için $t + \varepsilon$'a kadarki yol bir olaya karar veriyorsa bu olay $\mathcal{F}_{t+}$'dadır.
@@ -32,6 +35,9 @@ $$ \mathbb{E}\big[\mathbf{1}_A \, f(W^n_{t_1}, \ldots, W^n_{t_m})\big] = \mathbb
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
 $F \subseteq \mathbb{R}^m$ kapalı olsun ve boş olmasın ve $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$ olsun. Bu fonksiyonlar sınırlı ve süreklidir ve $\mathbf{1}_F$'ye azalırlar. Dolayısıyla @eq:bpth-markov-test, yine baskın yakınsaklık gereğince, $f$'nin yerinde $\mathbf{1}_F$ ile geçerlidir. Bütün sonlu an aileleri ve bütün kapalı $F$ kümeleriyle $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ olayları bir π-sistemi oluşturur ve $\sigma(W_t : t \ge 0)$'ı üretir. @thm:indep-pi-system gereğince $\mathcal{F}_{s+}$ ve $\sigma(W_t : t \ge 0)$ bağımsızdır.
+:::
+
+::: lean prop:bpth-markov
 :::
 
 İspat, yolların sağdan sürekliliğini tek bir adımda kullanır: $s_n$'den sonraki artımlar $s$'den sonraki artımlara yakınsar. $s = 0$'da gelecek bütün yoldur ve $0+$'ya kadarki geçmiş onun bir parçasıdır. Dolayısıyla $\mathcal{F}_{0+}$ kendisinden bağımsızdır. Bu, P3'ün ispatsız ifade ettiği (@prop:brown-blumenthal) **Blumenthal 0-1 yasası**dır (Blumenthal's 0-1 law) [@blumenthal1957].

@@ -1,7 +1,7 @@
 ---
 title: Poincaré diski
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "2e0e7ea2"
+source_hash: "d08de66c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Stereografik izdüşüm küreyi düzleme taşır ve açıları korur (@thm:sph-s
 $\mathbb{D} = \{ z \in \mathbb{C} : |z| < 1 \}$ olsun. $\sigma \colon \mathbf{H}^2 \to \mathbb{D}$ dönüşümü şudur:
 $$\sigma(x) = \frac{x_1 + i x_2}{1 + x_3}.$$
 @def:hyb-distance tanımındaki $d(\sigma x, \sigma y) = d(x, y)$ uzaklığıyla donatılmış ve doğruları hiperbolik doğruların görüntüleri olan $\mathbb{D}$ kümesine **Poincaré diski** (Poincaré disc) denir.
+:::
+
+::: lean def:pdh-disc
 :::
 
 $\sigma(x)$ noktası, @fig:pdh-projection içindeki resimde olduğu gibi, $(0, 0, -1)$ noktasından $x$ noktasına giden doğru parçasının $x_3 = 0$ düzlemini kestiği noktadır. $x_3 \ge 1$ ve $x_1^2 + x_2^2 = x_3^2 - 1$ olduğundan $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$ olur. Dönüşüm $\mathbb{D}$ üzerine birebir örtendir ve tersi şudur:

@@ -1,7 +1,7 @@
 ---
 title: Platon cisimleri
 source: content/G2-classical-geometry/03-space-isometries/03-isp-platonic.md
-source_hash: "ac41892f"
+source_hash: "e8619ec4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$\frac{1}{p} + \frac{1}{q} = \frac{1}{2} + \frac{1}{E}, \qquad V = \frac{2E}{q}
 (Yüz, o yüzün ayrıtı) ikililerini sayın. Her yüzün $p$ ayrıtı vardır ve her ayrıt $2$ yüz üzerinde yer alır, bu yüzden $pF = 2E$. (Köşe, o köşedeki ayrıt) ikililerini aynı biçimde sayın. Her köşe $q$ ayrıt üzerinde yer alır ve her ayrıtın $2$ ucu vardır, bu yüzden $qV = 2E$. $V = 2E/q$ ve $F = 2E/p$ değerlerini Euler formülü $V - E + F = 2$ içine koyun. Bu formülü her dışbükey çokyüzlü için @thm:sph-legendre-euler ispatlar. $2E$'ye bölün:
 $$\frac{1}{q} - \frac{1}{2} + \frac{1}{p} = \frac{1}{E}.$$
 Sağ taraf pozitiftir, bu yüzden $1/p + 1/q > 1/2$. $2pq$ ile çarpın: $2q + 2p > pq$, bu da $(p - 2)(q - 2) < 4$ demektir.
+:::
+
+::: lean prop:isp-schlafli-inequality
 :::
 
 $p, q \ge 3$ ve $(p - 2)(q - 2) < 4$ koşullarını sağlayan $(p, q)$ ikilileri $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ ve $(5, 3)$'tür. Her biri için formül $E$'yi, sonra da $V$ ve $F$'yi verir.

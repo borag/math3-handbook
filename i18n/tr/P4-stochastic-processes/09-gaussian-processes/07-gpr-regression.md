@@ -1,7 +1,7 @@
 ---
 title: "Koşullama ve regresyon"
 source: content/P4-stochastic-processes/09-gaussian-processes/07-gpr-regression.md
-source_hash: "a8dcd14b"
+source_hash: "3e2a8d1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -59,6 +59,9 @@ func (p *Posterior) At(s float64) (mean, variance float64) {
 ```
 :::
 
+::: lean alg:gpr-posterior
+:::
+
 ::: example ex:gpr-toy (Beş gözlem)
 $m = 0$, $K(s, t) = e^{-(s - t)^2/2}$ ve $\sigma = 0.1$ alın. Uydurma veri, $0.5$, $1.2$, $2.5$, $3.2$, $4$ anlarındaki $0.6$, $1.1$, $0.2$, $-0.7$, $-0.5$ değerleridir (@fig:gpr-posterior). $1.2$ veri noktasında ortalama $1.09$, standart sapma $0.10$'dur. İki nokta arasında, $1.85$'te, bunlar $1.00$ ve $0.17$'dir. Veriden uzak olan $6$ anında $0.08$ ve $0.98$'dir; bunlar, verisi olmayan sürecin $0$ ve $1$ değerlerine hemen hemen eşittir.
 :::
@@ -88,6 +91,9 @@ Log-olabilirliğin birden çok yerel maksimumu olabilir, bu yüzden fonksiyon bi
         }
     }
 ```
+:::
+
+::: lean alg:gpr-fit
 :::
 
 ## Mauna Loa kaydı

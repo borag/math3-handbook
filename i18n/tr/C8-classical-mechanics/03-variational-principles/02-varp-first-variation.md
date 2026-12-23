@@ -1,7 +1,7 @@
 ---
 title: "Varyasyonlar"
 source: content/C8-classical-mechanics/03-variational-principles/02-varp-first-variation.md
-source_hash: "2b112cfe"
+source_hash: "12aca439"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ $$ S(q) = \int_a^b L(q(t), q'(t), t) \, dt . $$ {#eq:varp-functional}
 $S$'ye $L$ Lagranjiyeninin [fonksiyoneli]{.idx}, bu eğrilere de kabul edilebilir eğriler deriz.
 :::
 
+::: lean def:varp-functional
+:::
+
 $L_q = (L_{q^1}, \dots, L_{q^n})$, $L_v = (L_{v^1}, \dots, L_{v^n})$ ve $L_q \cdot h = \sum_i L_{q^i} h^i$ yazarız. Bölüm 2'deki gibi, $q$ ve $v$, $L$'nin bağımsız değişkenleridir. Önce kısmi türevleri alır, ondan sonra $v = q'(t)$ koyarız.
 
 $W$ kümesi önemlidir. Düzlemdeki bir eğrinin uzunluğu için $L = \lvert v \rvert$'dir. Bu fonksiyon $v = 0$'da türevlenebilir değildir, dolayısıyla $W$, $v \ne 0$ kümesidir ve kabul edilebilir eğriler regüler eğrilerdir. İniş süresi için $W$ ayrıca $y > 0$ koşulunu gerektirir, dolayısıyla boncuğun başlangıcı bu kümenin dışındadır. O noktayı ayrıca ele almamız gerekir.
 
 ::: definition def:varp-variation (Uçları sabit varyasyon)
 $q \colon [a, b] \to \mathbb{R}^n$ bir $C^1$ eğrisi olsun. $q$'nun bir varyasyonu, $\lvert s \rvert < \varepsilon$ için, $q_0 = q$ olan ve $Q(s, t) = q_s(t)$'nin sürekli $\partial_s Q$, $\partial_t Q$ ve $\partial_s\partial_t Q$ kısmi türevleri bulunan bir $q_s$ eğri ailesidir. Varyasyon alanı $h(t) = \partial_s Q(0, t)$'dir. Bütün $s$'ler için $q_s(a) = q(a)$ ve $q_s(b) = q(b)$ ise buna **uçları sabit varyasyon** (variation with fixed ends) denir. O zaman $h(a) = h(b) = 0$'dır.
+:::
+
+::: lean def:varp-variation
 :::
 
 @fig:varp-variation içindeki resimde bir varyasyonun eğrilerinin her iki ucu da ortaktır.
@@ -49,10 +55,16 @@ $$ \partial_s \varphi = L_q \cdot \partial_s Q + L_v \cdot \partial_s\partial_t 
 $t = a + (b - a)\tau$ koyun ve $0 \le \tau \le 1$ üzerinde @lem:li-differentiate-under kullanın. Demek ki $S(q_s)$ türevlenebilirdir ve türevi $\int_a^b \partial_s\varphi \, dt$'dir. $s = 0$'da $\partial_s Q = h$ ve $\partial_s\partial_t Q = h'$'dir; bu, @eq:varp-first-variation eşitliğidir. $L_v$, $q$ boyunca $C^1$ sınıfından olduğunda $L_v \cdot h'$'nün integralini kısmi integrasyonla alın (@thm:integration-by-parts).
 :::
 
+::: lean thm:varp-first-variation
+:::
+
 Türev, aileye yalnızca $h$ aracılığıyla bağlıdır. $h$'ye göre doğrusaldır ve ona $S$'nin $q$'daki birinci varyasyonu deriz.
 
 ::: definition def:varp-stationary (Durağan eğri)
 $h(a) = h(b) = 0$ olan her $h$ $C^1$ alanı için $\delta S(q)[h] = 0$ ise, kabul edilebilir bir $q$ eğrisine $S$'nin bir **durağan eğri**si (stationary curve) denir. Buna denk olarak, uçları sabit her varyasyon için $S(q_s)$'nin $s = 0$'daki türevi $0$'dır.
+:::
+
+::: lean def:varp-stationary
 :::
 
 Daha eski bir ad ekstremaldir. $S(q)$, uçları $q$'nunkiler olan kabul edilebilir eğriler arasında $S$'nin en küçük değeri ise, $S(q_s)$'nin $s = 0$'da bir minimumu vardır ve $q$ durağandır. @sec:varp-hamilton kısmının gösterdiği gibi, karşıtı doğru değildir.
@@ -73,6 +85,9 @@ Durağan bir eğri, birçok $h$ alanı için $\int (L_q - \frac{d}{dt}L_v) \cdot
 
 ::: lemma lem:varp-fundamental (Temel lemma)
 $f \colon [a, b] \to \mathbb{R}^n$ sürekli olsun ve $a$ yakınında ve $b$ yakınında sıfır olan her pürüzsüz $h \colon [a, b] \to \mathbb{R}^n$ için $\int_a^b f \cdot h \, dt = 0$ olsun. O zaman $f = 0$'dır.
+:::
+
+::: lean lem:varp-fundamental
 :::
 
 Fikir, @fig:varp-bump içindeki resimde olduğu gibi, $h$'yi bir noktanın yakınında bir tümsek olarak seçmektir.

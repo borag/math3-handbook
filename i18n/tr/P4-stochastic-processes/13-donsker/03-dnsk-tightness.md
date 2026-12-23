@@ -1,7 +1,7 @@
 ---
 title: "Yolların uzayında sıkılık"
 source: content/P4-stochastic-processes/13-donsker/03-dnsk-tightness.md
-source_hash: "42e02963"
+source_hash: "51342371"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Arzelà-Ascoli teoremi (@thm:asc-arzela-ascoli) gereğince bir $F \subseteq C[0,
 ::: definition def:dnsk-modulus-tight (Düzgün küçük modül)
 $\mu_1, \mu_2, \ldots$, $C[0, 1]$ üzerinde dağılımlar olsun. Her $\varepsilon > 0$ için aşağıdaki eşitlik geçerliyse bu dağılımların düzgün küçük bir modülü vardır:
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
+:::
+
+::: lean def:dnsk-modulus-tight
 :::
 
 ::: theorem thm:dnsk-tightness ($C[0, 1]$'de sıkılık) {lean="none: the proof joins the Arzelà-Ascoli theorem with a long estimate on the modulus of continuity, which is not in Lean yet"}
@@ -58,6 +61,9 @@ $$ \omega_x(\delta) \le 3 \max_{1 \le j \le r} \ \max_{t_{j-1} \le s \le t_j} \l
 ::: proof
 $m$ bu iç içe iki maksimumun değeri olsun ve $s < t \le s + \delta$ olsun. $s$ ve $t$ aynı bloktaysa $\lvert x(s) - x(t) \rvert \le 2m$ olur. Değilse komşu bloklardadırlar, $t_{j-1} \le s \le t_j \le t$, çünkü kesin olarak aralarında kalan bütün bir bloğun uzunluğu en az $\delta$ olurdu. O zaman
 $$ \lvert x(s) - x(t) \rvert \le \lvert x(s) - x(t_{j-1}) \rvert + \lvert x(t_{j-1}) - x(t_j) \rvert + \lvert x(t_j) - x(t) \rvert \le 3m . $$
+:::
+
+::: lean lem:dnsk-blocks
 :::
 
 Son blok $\delta$'dan kısa olabilir. Dağılımlar için lemma ve birleşim sınırı şunu verir:

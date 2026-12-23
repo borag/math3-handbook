@@ -1,7 +1,7 @@
 ---
 title: "Makineyle sınıf grupları"
 source: content/T2-algebraic-number-theory/06-class-group/04-fcls-machine.md
-source_hash: "0869e595"
+source_hash: "64c5f0a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $\Lambda$ onun çekirdeği olsun. $\Lambda$'nın elemanları @prop:fcls-generato
 
 ::: definition def:fcls-relation-matrix (Bağıntı matrisi)
 $k$ sütunlu, elemanları tam sayı olan ve satırları $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$ üreteçleri arasındaki bütün bağıntıların $\Lambda$ grubunu üreten bir matrise $\operatorname{Cl}(K)$ **sınıf grubunun bağıntı matrisi** (relation matrix of a class group) denir.
+:::
+
+::: lean def:fcls-relation-matrix
 :::
 
 A3 cildi, $\mathbb{Z}^k$'nin bir matrisin satırlarına göre bölüm grubunu hesaplar. $D$, matrisin Smith biçimi ve $d_1 \mid d_2 \mid \dots \mid d_k$ onun köşegen elemanları ise bölüm grubu $\mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_k$'dir (@thm:fab-smith, @alg:fab-structure). $\mathfrak{p}_2$, $\mathfrak{p}_3$, $\mathfrak{p}_5$ asallarıyla $\mathbb{Q}(\sqrt{-30})$ için @ex:fcls-minus-30 örneğinin bağıntıları şunu verir:

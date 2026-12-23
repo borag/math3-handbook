@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/08-image-processing/exercises.md
-source_hash: "928918f0"
+source_hash: "4ab2212c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ Bir doğru üzerinde hangi özellikler Gauss fonksiyonunu zorunlu kılar? $k$, $
 
 ::: exercise exr:imgp-lean {level=2 lean=true}
 Lean'de, gerçek $x$ ve $y$ için $e^{-x^2} e^{-y^2} = e^{-(x^2 + y^2)}$ olduğunu ispatlayın. Bu, @thm:imgp-gaussian teoremine mi, yoksa karşıtına mı aittir?
+:::
+
+::: lean exr:imgp-lean
 :::
 
 ## Konuşalım

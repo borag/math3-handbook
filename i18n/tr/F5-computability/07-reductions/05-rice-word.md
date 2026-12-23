@@ -1,7 +1,7 @@
 ---
 title: Kelimeler, gruplar ve karolar
 source: content/F5-computability/07-reductions/05-rice-word.md
-source_hash: "88562335"
+source_hash: "8c7d36b3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $\Sigma$ sonlu bir alfabe olsun.
 1. *Yarı Thue sistemi*, $u \to v$ biçiminde sonlu bir kurallar kümesidir. Burada $u$ ve $v$, $\Sigma$ üzerinde kelimelerdir. $x u y$ kelimesi tek adımda $x v y$ kelimesine *yeniden yazılır*. $x \Rightarrow^* y$ ise $y$'nin $x$'ten sonlu sayıda adımla elde edildiği anlamına gelir.
 2. **Thue sistemi** (Thue system) kurallarını iki yönde de kullanır. Bir kurala ya da ters çevrilmiş bir kurala dayanan adımlardan oluşan bir zincir $x$'ten $y$'ye götürüyorsa, iki kelime *denktir* ve $x \sim y$ yazılır.
 3. **Yarı gruplar için kelime problemi** (word problem for semigroups) bir Thue sistemi ve iki kelime $x$ ile $y$ için $x \sim y$ olup olmadığını sorar.
+:::
+
+::: lean def:rice-thue-system
 :::
 
 $\sim$ bağıntısı bir denklik bağıntısıdır ve $x \sim y$ ise $z x z' \sim z y z'$ olur. Bu yüzden boş olmayan kelimelerin sınıfları, art arda ekleme altında bir yarı grup oluşturur. Bu yarı grubun üreteçleri $\Sigma$, bağıntıları $u = v$ biçimindedir. Sonlu sunulmuş her yarı grup bu biçimde ortaya çıkar ve $x \sim y$, $x$ ile $y$'nin aynı eleman olduğunu söyler.

@@ -1,7 +1,7 @@
 ---
 title: "Parametrik rezonans"
 source: content/C8-classical-mechanics/04-small-oscillations/07-sosc-parametric.md
-source_hash: "ee7249f8"
+source_hash: "bc6cbfeb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,10 +36,16 @@ $(q, q')$ sisteminin matrisinin izi $0$'dır, dolayısıyla Abel formülü (@thm
 3. $\varepsilon = 0$ için $\cos\nu t$ ve $\sin(\nu t)/\nu$ çözümleri $\operatorname{tr}M = 2\cos\nu\tau$ verir. $\nu\tau$, $\pi$'nin bir katı olmadığından bu, kesin olarak $-2$ ile $2$ arasındadır. İz $\varepsilon$'a sürekli bağlıdır (@thm:dep-continuous).
 :::
 
+::: lean prop:sosc-trace
+:::
+
 Bu, N4'ün @thm:lvar-hill testidir. $\lvert\operatorname{tr}M\rvert = 2$ durumunda karar verilmez. $c = 0$ için iz $2$'dir ve $q = t$ sınırsızdır. $c = 1$ ve $\tau = 2\pi$ için iz yine $2$'dir ve her çözüm sınırlıdır.
 
 ::: definition def:sosc-parametric-resonance (Parametrik rezonans)
 $\nu > 0$ ve periyodik bir $p$ fonksiyonuyla $q'' = -\nu^2(1 + \varepsilon p(t))q$ osilatörünün sınırsız bir çözümü varsa osilatör **parametrik rezonans** (parametric resonance) durumundadır.
+:::
+
+::: lean def:sosc-parametric-resonance
 :::
 
 3\. madde gereğince, katsayının zayıf bir değişimi bunu ancak $\nu$, bir $j = 1, 2, \dots$ için $j\pi/\tau$'ya yakınsa yapabilir. $\Omega = 2\pi/\tau$ frekansıyla bu, $\Omega \approx 2\nu/j$'dir. $p = \cos\Omega t$ ve küçük $\varepsilon$ için en güçlü durum $j = 1$'dir: katsayıyı salınım frekansının iki katıyla değiştirin. Bir kuvvet $\Omega = \nu$'de rezonansa girer ve hareket $t$ gibi büyür. Burada ise hareketin $0$'dan farklı bir başlangıcı olması gerekir ve o zaman her periyotta $\lvert\rho\rvert$ katına çıkar.
@@ -100,6 +106,9 @@ Sabit $f = F$ için iz $2\cosh(2\pi\sqrt{F})$'dir, dolayısıyla $I_n$ o zaman, 
 Birinci terim $I_1 = 2\pi\int_0^{2\pi}f\,ds = 4\pi^2\beta$'dır. $I_2$'de, $h(x) = x(2\pi - x)$ ile $h(s_2 - s_1)$ çarpanı, $h$'yi $2\pi$ periyoduyla sürdürdüğümüzde $s_2 - s_1$'e göre çift fonksiyondur. Demek ki $I_2$, karenin tamamı üzerindeki integralin yarısıdır. $\beta^2$'li kısım $O(\alpha^4)$'tür, $\alpha\beta$'lı kısım ise $0$'dır, çünkü $\cos$'un bir periyot üzerindeki integrali $0$'dır. $\alpha^2$'li kısım şudur:
 $$ \frac{\alpha^2}{2}\int_0^{2\pi}h(x)\int_0^{2\pi}\cos s\cos(s + x)\,ds\,dx = \frac{\pi\alpha^2}{2}\int_0^{2\pi}x(2\pi - x)\cos x\,dx = -2\pi^2\alpha^2 . $$
 Toplam @eq:sosc-kapitza-trace formülüdür. $\kappa < \frac12$ ve küçük $\alpha$ için iz $2$'nin biraz altında, $\kappa > \frac12$ için biraz üstündedir. Şimdi @prop:sosc-trace önermesini kullanın.
+:::
+
+::: lean prop:sosc-kapitza
 :::
 
 ::: example ex:sosc-kapitza (Uzunluğun onda biri kadar hareket eden bir askı noktası)

@@ -1,7 +1,7 @@
 ---
 title: Eliptik düzlem
 source: content/G2-classical-geometry/07-spherical-geometry/06-sph-elliptic.md
-source_hash: "5c27f368"
+source_hash: "8a6021a1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Küre üzerinde iki antipodal nokta sonsuz sayıda büyük çember üzerinde bul
 
 ::: definition def:sph-elliptic-plane (Eliptik düzlem)
 Noktaları $S^2$'nin antipodal noktalarının $\{ x, -x \}$ çiftleri olan geometriye **eliptik düzlem** (elliptic plane) denir. Doğruları büyük çemberlerdir; her biri içerdiği çiftlerin kümesi olarak görülür. $\{ x, -x \}$ ve $\{ y, -y \}$ noktalarının uzaklığı $\arccos |\langle x, y \rangle|$'dir.
+:::
+
+::: lean def:sph-elliptic-plane
 :::
 
 Uzaklık, $d(x, y)$ ile $d(x, -y)$ değerlerinden küçüğüdür, bu yüzden $[0, \pi/2]$ aralığındadır ve $x$ ile $y$'nin kendi çiftlerinden nasıl seçildiğine bağlı değildir. Her çift $0$'dan geçen bir doğru gerer, bu yüzden eliptik düzlem $\mathbb{R}^3$ içinde $0$'dan geçen doğruların kümesidir ve doğruları $0$'dan geçen düzlemlerdir. @fig:sph-elliptic içindeki resim iki model gösterir. Bölüm 8 bu kümeyi, uzaklık olmadan, gerçek projektif düzlem olarak inceler.

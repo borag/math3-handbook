@@ -1,7 +1,7 @@
 ---
 title: "Bir idealin normu"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/03-idfn-norm.md
-source_hash: "2940edfb"
+source_hash: "341a5dd5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ $\operatorname{N}(\alpha)$ normu bir sayının büyüklüğünü ölçer ve çar
 
 ::: definition def:idfn-norm (Bir idealin normu)
 $\mathcal{O}_K$'nin bir $\mathfrak{a} \neq 0$ ideali için, $\mathcal{O}_K/\mathfrak{a}$'nın elemanlarının $\operatorname{N}\mathfrak{a}$ sayısına bu **idealin normu** (norm of an ideal) denir.
+:::
+
+::: lean def:idfn-norm
 :::
 
 @cor:nfld-ideal-rank gereğince bu sayı sonludur. Örneğin @prop:idfn-primes önermesinde $\operatorname{N}\mathfrak{p} = p^f$'dir ve yalnızca $\mathfrak{a} = \mathcal{O}_K$ için $\operatorname{N}\mathfrak{a} = 1$ olur. @fig:idfn-norm, normu $6$ olan bir ideali gösterir.
@@ -32,6 +35,9 @@ Ayrıca bir $\eta_1, \dots, \eta_n$ tam tabanı ve $d_1 \mid d_2 \mid \dots \mid
 $\omega_j$ tabanının koordinatlarında $\mathfrak{a}$ ideali, $\mathbb{Z}^n$'nin, matrisin satırlarının gerdiği alt grubudur. İndeksi sonludur, dolayısıyla determinant $0$ değildir. A3, @prop:fab-index-det gereğince indeks, determinantın mutlak değeridir. İkinci iddia, $r = n$ ile A4, @prop:snf-stacked ve @cor:snf-quotient-of-stacked sonucudur, çünkü $\mathfrak{a}$'nın rankı $n$'dir (@cor:nfld-ideal-rank).
 :::
 
+::: lean prop:idfn-norm-determinant
+:::
+
 ::: proposition prop:idfn-norm-principal (Bir esas idealin normu)
 Sıfırdan farklı her $\alpha \in \mathcal{O}_K$ için $\operatorname{N}(\alpha\mathcal{O}_K) = \lvert \operatorname{N}(\alpha) \rvert$ olur.
 :::
@@ -40,12 +46,18 @@ Sıfırdan farklı her $\alpha \in \mathcal{O}_K$ için $\operatorname{N}(\alpha
 $\alpha\omega_1, \dots, \alpha\omega_n$ sayıları $\alpha\mathcal{O}_K$'nin bir tabanıdır. Koordinatları, $x \mapsto \alpha x$ dönüşümünün $\omega_1, \dots, \omega_n$ tabanındaki matrisini ya da onun devriğini oluşturur. A5, @def:fext-norm-trace gereğince bunun determinantı $\operatorname{N}(\alpha)$'dır. Şimdi @prop:idfn-norm-determinant önermesini kullanın.
 :::
 
+::: lean prop:idfn-norm-principal
+:::
+
 Demek ki ideallerin normu, A5'in duyurduğu gibi, sayıların normunun mutlak değerini genişletir. Özel olarak, pozitif bir $m$ tam sayısı için $\operatorname{N}(m\mathcal{O}_K) = m^n$ olur. $\mathfrak{a}$'nın bir üreteci, $\mathfrak{a}$'nın normu $\pm\operatorname{N}\mathfrak{a}$ olan bir elemanıdır ve karşıtı da doğrudur. $\alpha \in \mathfrak{a}$'nın normu böyleyse $\alpha\mathcal{O}_K \subseteq \mathfrak{a}$'nın $\mathcal{O}_K$ içindeki indeksleri aynıdır, dolayısıyla bunlar eşittir. Bu testi birçok kez kullanıyoruz. $\mathbb{Z}[\sqrt{-26}]$ içinde $\mathfrak{q}$ idealinin normu, A7, @prop:dede-quadratic-primes gereğince $3$'tür. $a^2 + 26b^2 = 3$'ün ise çözümü yoktur, dolayısıyla $\mathfrak{q}$ esas değildir.
 
 ## Norm çarpımsaldır
 
 ::: theorem thm:idfn-norm-multiplicative (Norm çarpımsaldır)
 $\mathcal{O}_K$'nin sıfırdan farklı bütün $\mathfrak{a}$ ve $\mathfrak{b}$ idealleri için $\operatorname{N}(\mathfrak{a}\mathfrak{b}) = \operatorname{N}\mathfrak{a} \cdot \operatorname{N}\mathfrak{b}$ olur.
+:::
+
+::: lean thm:idfn-norm-multiplicative
 :::
 
 A7, @lem:dede-norm lemmasının, her defasında bir asal çarpanla ilerleyen bir ispatı vardır. Aşağıdaki ispat iki bölüm grubunu tek bir dönüşümle karşılaştırır.
@@ -68,6 +80,9 @@ $(\alpha, \beta)$'nın normu $\operatorname{N}(\alpha)$'yı ve $\operatorname{N}
 
 ::: proposition prop:idfn-finite (Normu sınırlı olan sonlu sayıda ideal)
 Her $X > 0$ için $\mathcal{O}_K$'nin yalnızca sonlu sayıda $\mathfrak{a}$ ideali $\operatorname{N}\mathfrak{a} \leq X$ koşulunu sağlar.
+:::
+
+::: lean prop:idfn-finite
 :::
 
 İspat @exr:idfn-finite alıştırmasıdır. Nedeni, $\mathfrak{a}$'nın $\operatorname{N}\mathfrak{a}$ sayısını içermesidir (@exr:idfn-norm-inside). Sayılar için aynı ifade geçersizdir: $\mathbb{Z}[\sqrt 2]$'nin, hepsinin normu $\pm 1$ olan sonsuz sayıda birimi vardır.

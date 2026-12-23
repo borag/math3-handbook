@@ -1,7 +1,7 @@
 ---
 title: "Siklotomik cisimler ve L-fonksiyonları"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/06-dzet-l-functions.md
-source_hash: "9947a1dd"
+source_hash: "1fac9773"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $G$, mertebesi $N$ olan sonlu bir değişmeli grup olsun.
 *Madde 4.* $\chi \mapsto \chi(g)$ dönüşümü $\hat G$'den $f$-inci birim köklerin grubuna bir homomorfizmadır. Görüntüsü, bir $f' \mid f$ için, $f'$-inci birim köklerin grubudur. O zaman bütün $\chi$'ler için $\chi(g^{f'}) = 1$'dir, dolayısıyla 2. madde gereğince $g^{f'} = 1$ ve $f' = f$ olur. Her değeri $N/f$ karakter alır. Bütün $f$-inci $\eta$ birim kökleri üzerinden $1 - \eta T$'nin çarpımı $1 - T^f$'dir.
 :::
 
+::: lean lem:dzet-characters
+:::
+
 $(\mathbb{Z}/m\mathbb{Z})^{\times}$ grubunun bir $\chi$ karakterine *$m$ modülünde bir karakter* denir. Onu bütün tam sayılara genişletiyoruz: $\gcd(a, m) = 1$ ise $\chi(a)$, $a$'nın sınıfındaki değerdir, aksi hâlde $\chi(a) = 0$'dır. 1. madde gereğince bunlardan $\varphi(m)$ tane vardır. Örneğin @thm:qfld-character gereğince $\chi_d$, $\lvert d\rvert$ modülünde bir karakterdir.
 
 $m' \mid m$ ve $\psi$, $m'$ modülünde bir karakter olsun. O zaman $\gcd(a, m) = 1$ için $\chi(a) = \psi(a)$, $m$ modülünde bir karakter tanımlar. $\chi$'nin $\psi$'den ve $m'$ modülünden *geldiğini* söyleriz. $(\mathbb{Z}/m\mathbb{Z})^{\times}$, $(\mathbb{Z}/m'\mathbb{Z})^{\times}$ üzerine gittiğinden farklı $\psi$'ler farklı $\chi$'ler verir. Bir $\chi$ karakteri ancak ve ancak $m$ ile aralarında asal olan bütün $a \equiv 1 \pmod{m'}$ sayıları için $\chi(a) = 1$ ise $m'$'den gelir.
@@ -40,6 +43,9 @@ $\chi$'nin $m_1$'den ve $m_2$'den geldiğini varsayın. O zaman $m_0 = \gcd(m_1,
 ::: definition def:dzet-l-function (Dirichlet L-fonksiyonu)
 $m$ modülündeki bir $\chi$ karakterinin **Dirichlet L-fonksiyonu** (Dirichlet L-function) şudur:
 $$ L(s, \chi) = \sum_{a=1}^{\infty} \frac{\chi(a)}{a^s} . $$
+:::
+
+::: lean def:dzet-l-function
 :::
 
 Seri $\operatorname{Re} s > 1$ için mutlak yakınsar. Bütün $a, b$ için $\chi(ab) = \chi(a)\chi(b)$ olduğundan, $\zeta(s)$'nin Euler çarpımının ispatı orada şunu verir:
@@ -78,6 +84,9 @@ $$ L(s, \chi) = L(s, \chi^*)\prod_{p \mid m}(1 - \chi^*(p)p^{-s}) $$
 eşitliği $\operatorname{Re} s > 1$ için ve özdeşlik teoremi gereğince $\operatorname{Re} s > 0$ için geçerlidir. $s = 1$'de sonlu çarpımın hiçbir çarpanı $0$ değildir, çünkü $\lvert\chi^*(p)p^{-1}\rvert < 1$'dir.
 :::
 
+::: lean cor:dzet-nonvanishing
+:::
+
 ::: theorem thm:dzet-dirichlet (Aritmetik dizilerdeki asallar üzerine Dirichlet teoremi)
 $m \geq 1$ ve $\gcd(a, m) = 1$ olsun. O zaman şu koşulu sağlayan bir $C$ sabiti vardır:
 $$ \left\lvert \sum_{p \equiv a \, (m)} \frac{1}{p^s} - \frac{1}{\varphi(m)}\log\frac{1}{s - 1} \right\rvert \leq C \qquad \text{şunun için: } 1 < s < 2 . $$
@@ -97,6 +106,9 @@ $$ \sum_p\frac{\chi(p)}{p^s} = \ell_\chi(s) + O(1) . $$ {#eq:dzet-log-l}
 *$a$'nın sınıfı.* $pa^{-1}$ elemanı için @lem:dzet-characters lemmasının 3. maddesi gereğince $\sum_\chi\chi(a)^{-1}\chi(p)$ toplamı $p \equiv a \pmod m$ için $\varphi(m)$'dir ve öteki bütün asallar için $0$'dır. Demek ki şu geçerlidir:
 $$ \sum_{p \equiv a \, (m)}\frac{1}{p^s} = \frac{1}{\varphi(m)}\sum_\chi\chi(a)^{-1}\sum_p\frac{\chi(p)}{p^s} = \frac{1}{\varphi(m)}\log\frac{1}{s-1} + O(1) . $$
 Sağ taraf $s \to 1$ için sınırlı değildir. Sonlu bir toplam sınırlı olurdu.
+:::
+
+::: lean thm:dzet-dirichlet
 :::
 
 Ana terim her $a$ sınıfı için aynıdır. Demek ki hiçbir sınıf kayırılmaz ve @fig:dzet-progressions bunu $m = 20$ için gösterir. İki sınıftaki $x$'e kadar olan asalların sayılarının oranlarının $1$'e yakınsaması daha derin bir teoremdir; onu de la Vallée Poussin ispatlamıştır [@vallee1896].

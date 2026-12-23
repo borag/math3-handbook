@@ -1,7 +1,7 @@
 ---
 title: "Global boyut"
 source: content/A10-homological-algebra/05-ext-tor/07-exto-global.md
-source_hash: "e3b1a4a3"
+source_hash: "0edcdf44"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bir halkanın ihtiyaç duyduğu çözülümler ne kadar uzundur? @prop:exto-dimension gereğince “bütün $M$ için $\operatorname{pd} M \leq n$” ve “bütün $N$ için $\operatorname{id} N \leq n$” koşullarının ikisi de $\operatorname{Ext}_R^{n+1}$'in bütün modül çiftleri üzerinde $0$ olduğunu söyler. Demek ki sıradaki tanımdaki iki supremum uyuşur.
 
-::: definition def:exto-global-dimension (Global boyut)
+::: definition def:exto-global-dimension (Global boyut) {lean="none: Mathlib has no the global dimension of a ring"}
 Bir $R \neq 0$ halkasının **global boyut**u (global dimension) şudur:
 $$ \operatorname{gl.dim} R = \sup_M \operatorname{pd} M = \sup_N \operatorname{id} N \in \{0, 1, 2, \dots, \infty\} , $$ {#eq:exto-global-dimension}
 burada $M$ ve $N$ bütün sol $R$-modüllerini dolaşır.
@@ -26,7 +26,7 @@ Kısmın tamamında sol modüller kullanırız.
 
 Auslander, devirli modüllerin yettiğini ispatladı.
 
-::: theorem thm:exto-cyclic-test (Auslander testi)
+::: theorem thm:exto-cyclic-test (Auslander testi) {lean="none: the statement uses the global dimension of a ring, which Mathlib does not have"}
 $\operatorname{gl.dim} R = \sup_I \operatorname{pd}(R/I)$'dır; burada $I$, $R$'nin bütün sol ideallerini dolaşır.
 :::
 
@@ -38,7 +38,7 @@ tam dizisi alın; $I^j$'ler injektif olsun ve $n = 0$ ise $C = N$ olsun. Boyut k
 
 ## Polinom halkaları
 
-::: theorem thm:exto-polynomial-ring (Bir polinom halkasının global boyutu)
+::: theorem thm:exto-polynomial-ring (Bir polinom halkasının global boyutu) {lean="none: the statement uses the global dimension of a ring, which Mathlib does not have"}
 $R \neq 0$ bir halka olsun. O zaman, $\infty + 1 = \infty$ olmak üzere, $\operatorname{gl.dim} R[x] = \operatorname{gl.dim} R + 1$'dir.
 :::
 
@@ -58,7 +58,7 @@ $i = n$ için $\operatorname{Ext}_{R[x]}^{n+1}(L, X) \neq 0$ elde ederiz. $\oper
 
 Demek ki bir $k$ cismi için $\operatorname{gl.dim} k[x_1, \dots, x_n] = n$ ve $\operatorname{gl.dim} \mathbb{Z}[x_1, \dots, x_n] = n + 1$'dir.
 
-::: proposition prop:exto-morita (Morita değişmezliği)
+::: proposition prop:exto-morita (Morita değişmezliği) {lean="none: the statement uses Morita equivalence of rings, which Mathlib does not have"}
 Modül kategorileri denk olan halkaların global boyutu aynıdır. Özel olarak $r \geq 1$ için $\operatorname{gl.dim} M_r(R) = \operatorname{gl.dim} R$'dir.
 :::
 

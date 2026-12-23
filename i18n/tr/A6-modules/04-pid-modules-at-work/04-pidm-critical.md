@@ -1,7 +1,7 @@
 ---
 title: Bir çizgenin kritik grubu
 source: content/A6-modules/04-pid-modules-at-work/04-pidm-critical.md
-source_hash: "0308f9a5"
+source_hash: "2f8a1fd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bir $q$ köşesi seçin ve $L_q$, $L$ matrisinden $q$'nun satırı ile sütunu s
 $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$ grubuna $G$'nin **kritik grup**u (critical group) denir.
 :::
 
-::: theorem thm:pidm-critical-order (Kritik grubun mertebesi)
+::: theorem thm:pidm-critical-order (Kritik grubun mertebesi) {lean="none: the proof needs the matrix tree theorem, which Mathlib does not have"}
 $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 
 1. Her $q$ köşesi için $\mathbb{Z}^n / L\mathbb{Z}^n \cong \mathbb{Z} \oplus \mathbb{Z}^{n-1}/L_q\mathbb{Z}^{n-1}$.
@@ -50,7 +50,7 @@ $G$, $n \geq 2$ köşeli bağlantılı bir çizge olsun.
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
 $2$ köşesini silmek de determinantı yine $8$ olan farklı bir matris verir. $L_4$'ün $-1$ elemanları tersinirdir, dolayısıyla $\Delta_1 = 1$ ve $\Delta_2 = 1$ olur. Gerçekten de $1, 2$ satırları ile $2, 3$ sütunlarının minörü $1 + 2 = 3$, $1, 2$ satırları ile $1, 2$ sütunlarının minörü $5$'tir. Böylece $K(G) \cong \mathbb{Z}/8$ olur. @exr:pidm-square-diagonal bunu satır ve sütun işlemleriyle bulur.
 
-::: algorithm alg:pidm-critical (Bir çizgenin kritik grubu)
+::: algorithm alg:pidm-critical (Bir çizgenin kritik grubu) {lean="none: the proof that the method is correct rests on the order of the critical group, which is not in Lean yet"}
 Girdi: $1, \dots, n$ köşeli bağlantılı bir $G$ çizgesi, ayrıt listesiyle verilir. Çıktı: $K(G)$'nin $1$'den büyük değişmez çarpanları $d_i$ ve mertebesi.
 
 1. ayrıtlardan $L = D - A$ matrisini kurun ve $n$ köşesinin satırını ve sütununu silin
@@ -71,7 +71,7 @@ return st.Invariant, order
 
 ## Döngüler ve tam çizgeler
 
-::: proposition prop:pidm-cycle (Bir döngünün kritik grubu)
+::: proposition prop:pidm-cycle (Bir döngünün kritik grubu) {lean="none: the proof needs the Smith form of the reduced Laplacian of the cycle, a long computation that is not in Lean yet"}
 $n \geq 3$ için $K(C_n) \cong \mathbb{Z}/n$.
 :::
 
@@ -79,7 +79,7 @@ $n \geq 3$ için $K(C_n) \cong \mathbb{Z}/n$.
 $1, 2, \dots, n$ döngüsünün $n$ köşesini silin. $1, \dots, n - 1$ köşeleri bir yol oluşturduğundan $L_n$, köşegeninde $2$, köşegenin hemen üstünde ve altında $-1$ bulunan, başka yerlerde $0$ olan $(n-1) \times (n-1)$ matristir. İlk satırını ve son sütununu silin. Geriye kalan matris köşegeninde $-1$ bulunan bir üst üçgen matristir, dolayısıyla determinantı $\pm 1$'dir ve $\Delta_{n-2} = 1$ olur. Yani $d_1 = \dots = d_{n-2} = 1$. Son satır boyunca açmak, $m$ boyutlu bu üç köşegenli matrisin $t_m$ determinantının $t_1 = 2$ ve $t_2 = 3$ ile $t_m = 2t_{m-1} - t_{m-2}$ sağladığını gösterir; böylece $t_m = m + 1$ ve $\det L_n = n$ olur. Dolayısıyla $d_{n-1} = n$ ve $K(C_n) \cong \mathbb{Z}/n$ olur.
 :::
 
-::: proposition prop:pidm-complete (Bir tam çizgenin kritik grubu)
+::: proposition prop:pidm-complete (Bir tam çizgenin kritik grubu) {lean="none: the proof needs the Smith form of the reduced Laplacian of the complete graph, a long computation that is not in Lean yet"}
 $n \geq 2$ için $K(K_n) \cong (\mathbb{Z}/n)^{n-2}$.
 :::
 
@@ -97,7 +97,7 @@ Solda: $q$ olarak $4$ köşesi seçilmiş $K_4$ tam çizgesi. Ortada: köşegeni
 
 $K(G)$ grubunun çiplerle bir modeli vardır. $q$ köşesini hiç ateşlenmeyen ve çipleri toplayan bir çukur olarak tutun. Diğer köşelerdeki bir $c \geq 0$ konfigürasyonu, her $v \neq q$ için $c_v < \deg v$ ise kararlıdır; böylece $q$ dışındaki hiçbir köşe ateşlenemez. $c$'yi kararlı hâle getirmek için, $c_v \geq \deg v$ olan $v \neq q$ köşelerini, böyle köşeler olduğu sürece ateşleyin.
 
-::: proposition prop:pidm-stabilize (Kararlı hâle getirme durur)
+::: proposition prop:pidm-stabilize (Kararlı hâle getirme durur) {lean="none: the proof that chip firing stops needs a potential argument on the graph, a long argument that is not in Lean yet"}
 $G$ bağlantılı olsun. Her $c \geq 0$ konfigürasyonundan başlayarak, $c_v \geq \deg v$ olan $v \neq q$ köşelerinin ateşlenmesinden oluşan her dizi sonlu sayıda ateşlemeden sonra durur.
 :::
 
@@ -107,13 +107,13 @@ Bir dizinin sonsuza kadar sürdüğünü varsayın. $q$'ya ulaşan çipler orada
 
 Bir dizinin bittiği kararlı konfigürasyon ateşlemelerin sırasına bağlı değildir, her köşenin kaç kez ateşlendiği de bağlı değildir. Bu, Dhar'ın değişmeli özelliğidir [@dhar1990] ve burada ispatlamıyoruz.
 
-::: definition def:pidm-recurrent (Kalıcı konfigürasyon)
+::: definition def:pidm-recurrent (Kalıcı konfigürasyon) {lean="none: the definition rests on the fact that stabilization stops, which is not in Lean yet"}
 $v \neq q$ köşelerindeki kararlı bir $c$ konfigürasyonuna, şu test başarılı olduğunda *kalıcı* denir: her $c_v$'ye $v$'den $q$'ya giden ayrıt sayısını ekleyin ve kararlı hâle getirin. Test, her $v \neq q$ köşesi tam olarak bir kez ateşlendiğinde başarılıdır.
 :::
 
 Bu, Dhar'ın yanma testidir. Ad, $q$'dan başlayan bir yangından gelir. Bir köşe, yangının henüz ulaşmadığı ayrıtlarının sayısı kadar ya da daha fazla çipe sahipse yanar. Yangın her köşeye ulaşırsa $c$ konfigürasyonu kalıcıdır.
 
-::: theorem thm:pidm-recurrent-group (Kalıcı konfigürasyonlar)
+::: theorem thm:pidm-recurrent-group (Kalıcı konfigürasyonlar) {lean="none: the proof rests on recurrent configurations and on the order of the critical group, which are not in Lean yet"}
 $G$ bağlantılı olsun ve çukuru $q$ olsun. $\mathbb{Z}^{n-1}$ içinde $L_q\mathbb{Z}^{n-1}$'nin her yan kümesi tam olarak bir kalıcı konfigürasyon içerir. Dolayısıyla kalıcı konfigürasyonların sayısı $|K(G)| = \det L_q$'dur.
 :::
 

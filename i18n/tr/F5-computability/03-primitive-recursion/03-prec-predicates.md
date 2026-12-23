@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyinelemeli yüklemler"
 source: content/F5-computability/03-primitive-recursion/03-prec-predicates.md
-source_hash: "4f598432"
+source_hash: "af1d6c44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ $\chi_P(x) = 1$ ($P(x)$ sağlandığında) ve $\chi_P(x) = 0$ (aksi hâlde) olma
 
 Bir $P \subseteq \mathbb{N}^{k + 1}$ yüklemi için, $x$ ve $z$ olmak üzere $k + 1$ argümanlı şu fonksiyona $P$'nin **sınırlı minimizasyon**u (bounded minimization) denir:
 $$ \mu y \le z \, [P(x, y)] = \begin{cases} \text{şu koşulu sağlayan en küçük } y \le z \text{: } P(x, y) & \text{böyle bir sayı varsa,} \\ z + 1 & \text{aksi hâlde,} \end{cases} $$
+:::
+
+::: lean def:prec-bounded-minimization
 :::
 
 Sınırlı minimizasyon en geç $z$'de duran bir aramadır, bu yüzden her zaman bir değeri vardır. $z + 1$ değeri aramanın başarısız olduğunu bildirir. Bölüm 4 sınırı kaldırır ve o zaman bir arama sonsuza kadar sürebilir.

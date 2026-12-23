@@ -1,7 +1,7 @@
 ---
 title: "Toplam soy"
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "baf7e9b9"
+source_hash: "fe0ee930"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tükenen bir soyun toplam üye sayısı sonludur. Bu sayının, her yavru dağı
 ::: definition def:brp-progeny (Toplam soy)
 Bir dallanma sürecinin **toplam soy**u (total progeny) şudur:
 $$ N = Z_0 + Z_1 + Z_2 + \cdots \in \{1, 2, \ldots\} \cup \{\infty\} . $$
+:::
+
+::: lean def:brp-progeny
 :::
 
 $Z_n$'ler tam sayı olduğundan $N < \infty$ ancak ve ancak soy tükenirse geçerlidir, dolayısıyla $\mathbb{P}(N < \infty) = q$'dur. $m < 1$ için ortalama $\mathbb{E}[N] = \sum_n m^n = \frac{1}{1 - m}$'dir.
@@ -33,6 +36,9 @@ $x_1, \ldots, x_n$, $x_i \ge -1$ ve $x_1 + \cdots + x_n = -1$ olan tam sayılar 
 
 ::: proof
 $0 \le i \le n$ için $h_i = x_1 + \cdots + x_i$ ve $h_{n + i} = h_i - 1$ olsun; böylece $h_i$'ler yürüyüşü ikinci bir turla sürdürür. $r$ kadar kaydırmanın kısmi toplamları, $1 \le i \le n$ için $h_{r + i} - h_r$'dir. Bu kaydırma ancak ve ancak $1 \le i < n$ için $h_{r+i} \ge h_r$ ise bu özelliğe sahiptir. $r < r + i < n$ için bu, $h_r$'nin birinci turun sonraki her değerinden büyük olmadığını söyler. $0 \le l < r$ olmak üzere $r + i = n + l$ için $h_l - 1 \ge h_r$ olduğunu, yani $h_r$'nin önceki her değerden küçük olduğunu söyler. İkisi birlikte ancak ve ancak $r$, $h_0, \ldots, h_{n-1}$'in minimumunu aldığı ilk yer ise geçerlidir.
+:::
+
+::: lean lem:brp-cycle
 :::
 
 ::: pitfall pit:brp-cycle-steps (Birden çok inen adımlar)

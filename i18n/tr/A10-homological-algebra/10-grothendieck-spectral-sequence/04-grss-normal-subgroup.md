@@ -1,7 +1,7 @@
 ---
 title: "Bir normal alt grup"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/04-grss-normal-subgroup.md
-source_hash: "ba6676a3"
+source_hash: "0fcc8c28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $N$, $G$'nin bir normal alt grubu ve $Q = G/N$ olsun. @eq:grss-opening gereğince $A \mapsto A^G$ funktörü, $G$-modüllerinden $Q$-modüllerine giden $A \mapsto A^N$ ile $B \mapsto B^Q$'nun bileşkesidir.
 
-::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre)
+::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre) {lean="none: Mathlib has no the Lyndon Hochschild Serre spectral sequence"}
 $A$ bir $G$-modülü olsun. $H^q(N, A)$ ve $H_q(N, A)$ grupları doğal biçimde $Q$-modülüdür ve şu doğal birinci bölge spektral dizileri vardır:
 $$ E_2^{p,q} = H^p(Q, H^q(N, A)) \Rightarrow H^{p+q}(G, A) , \qquad E^2_{p,q} = H_p(Q, H_q(N, A)) \Rightarrow H_{p+q}(G, A) . $$ {#eq:grss-lhs}
 :::
@@ -29,7 +29,7 @@ Buna **Lyndon-Hochschild-Serre spektral dizisi** (Lyndon-Hochschild-Serre spectr
 Bölüm grubu $Q$ olan bir $N$ normal alt grubu için ikinci sayfa. Alt kenarda $Q$'nun $A^N$'de değerli kohomolojisi, sol kenarda $N$'nin kohomolojisi üzerinde $Q$'nun değişmezleri vardır.
 :::
 
-::: proposition prop:grss-action-rows (Satırlar üzerindeki etki)
+::: proposition prop:grss-action-rows (Satırlar üzerindeki etki) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 $x \in Q$, $g \in G$'nin sınıfı olsun. $f\colon N^q \to A$ kozincirleri üzerinde $x$'in $H^q(N, A)$ üzerindeki etkisi şudur:
 $$ (g \cdot f)(n_1, \dots, n_q) = g\, f(g^{-1}n_1g, \dots, g^{-1}n_qg) . $$ {#eq:grss-action}
 :::

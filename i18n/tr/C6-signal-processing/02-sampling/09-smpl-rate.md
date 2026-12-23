@@ -1,7 +1,7 @@
 ---
 title: "Hızı değiştirmek"
 source: content/C6-signal-processing/02-sampling/09-smpl-rate.md
-source_hash: "26ae1b4c"
+source_hash: "6453c78d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $n = 0, \dots, 7$'de değerleri $3, 5, 4, 8, 13, 11, 7, 5$ olan sinyali alın. H
 
 ::: definition def:smpl-resampling (Alt örnekleme ve üst örnekleme)
 $M \ge 1$ bir tam sayı ve $x$ bir sinyal olsun. $M$ ile **alt örnekleme** (downsampling), $(\downarrow_M x)[n] = x[Mn]$ sinyalini verir. $M$ ile **üst örnekleme** (upsampling), $(\uparrow_M x)[Mn] = x[n]$ olan ve $M$'nin bölmediği bütün zamanlarda değeri $0$ olan $\uparrow_M x$ sinyalini verir.
+:::
+
+::: lean def:smpl-resampling
 :::
 
 İki dönüşüm de doğrusaldır, ama $M \ge 2$ için zamanla değişmeyen dönüşümler değildir (@def:ltis-lti). $x$'i bir adım kaydırırsanız $\downarrow_2 x$ değerlerin öteki yarısını alır. Bir sonraki ifadedeki $h * x$ evrişimi, @def:ltis-convolution tanımındaki evrişimdir.

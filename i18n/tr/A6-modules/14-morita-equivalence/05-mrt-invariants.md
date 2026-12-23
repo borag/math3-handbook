@@ -1,7 +1,7 @@
 ---
 title: Halkaların Morita değişmezleri
 source: content/A6-modules/14-morita-equivalence/05-mrt-invariants.md
-source_hash: "830cb327"
+source_hash: "8cf1c9d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Halkaların bir özelliği, $R \sim S$ olduğunda ve $R$ bu özelliği taşıdı
 
 ## Merkez
 
-::: lemma lem:mrt-center-functor (Modül kategorisinden merkez)
+::: lemma lem:mrt-center-functor (Modül kategorisinden merkez) {lean="none: the proof needs the natural transformations of the identity functor of a module category, a long argument that is not in Lean yet"}
 $\mathcal{Z}(R)$, $R\text{-Mod}$ kategorisinin birim funktöründen kendisine giden $\alpha$ doğal dönüşümlerinin kümesi olsun. Bu küme toplama ve bileşke altında bir halkadır. O zaman $a \mapsto (m \mapsto am)$, $Z(R) \to \mathcal{Z}(R)$ biçiminde bir halka izomorfizmasıdır. Tersi $\alpha \mapsto \alpha_R(1)$ ile verilir.
 :::
 
@@ -18,7 +18,7 @@ $\mathcal{Z}(R)$, $R\text{-Mod}$ kategorisinin birim funktöründen kendisine gi
 Merkezî bir $a$ için $m \mapsto am$ dönüşümü $R$-doğrusaldır ve her $R$-doğrusal dönüşümle değişmelidir, yani doğaldır. Tersine, $\alpha$ doğal olsun ve $a = \alpha_R(1)$ alalım. $m \in M$ için $\rho_m \colon R \to M$, $x \mapsto xm$ dönüşümü $R$-doğrusaldır ve doğallık $\alpha_M(m) = \alpha_M(\rho_m(1)) = \rho_m(\alpha_R(1)) = am$ eşitliğini verir. $b \in R$ için $R$ üzerindeki $x \mapsto xb$ dönüşümü $R$-doğrusaldır, bu yüzden $\alpha_R(b) = \alpha_R(1)b = ab$ olur. Ayrıca $\alpha_R$ $R$-doğrusal olduğundan $\alpha_R(b) = b\alpha_R(1) = ba$ olur. Demek ki $a$ merkezîdir. İki dönüşüm birbirinin tersidir ve çarpımlar bileşkelere gider.
 :::
 
-::: theorem thm:mrt-center (Merkez Morita değişmezidir)
+::: theorem thm:mrt-center (Merkez Morita değişmezidir) {lean="none: the proof rests on the center as the natural transformations of the identity functor, which is not in Lean yet"}
 $R$ ve $S$ Morita denk ise $Z(R) \cong Z(S)$ olur.
 :::
 
@@ -28,7 +28,7 @@ $F$, $G$, $\eta$, $\varepsilon$ bir denklik olsun. $\alpha \in \mathcal{Z}(R)$ i
 $\alpha$'nın $\eta_M \colon M \to GFM$ için doğallığı $\alpha_{GFM} = \eta_M\alpha_M\eta_M^{-1}$ verir. Böylece $\theta = (\varepsilon_{FM}F(\eta_M))^{-1}$ ($FM$'nin bir otomorfizması) olmak üzere $\beta_{FM} = \theta^{-1}F(\alpha_M)\theta$ olur. $F$ tam sadık olduğundan, $M$'nin bir $c$ otomorfizması için $\theta = F(c)$ yazılır. $\alpha$'nın $c$ için doğallığı $c\alpha_M = \alpha_Mc$ verir, dolayısıyla $\theta$, $F(\alpha_M)$ ile değişmelidir ve $\beta_{FM} = F(\alpha_M)$ olur. O zaman $\eta$'nın doğallığı gereğince $\alpha'_M = \eta_M^{-1}GF(\alpha_M)\eta_M = \alpha_M$ bulunur. @lem:mrt-center-functor ile $Z(R) \cong \mathcal{Z}(R) \cong \mathcal{Z}(S) \cong Z(S)$ elde ederiz.
 :::
 
-::: theorem thm:mrt-commutative (Değişmeli halkalar)
+::: theorem thm:mrt-commutative (Değişmeli halkalar) {lean="none: the proof rests on the Morita invariance of the center, which is not in Lean yet"}
 Değişmeli halkalar, ancak ve ancak izomorf iseler Morita denktir.
 :::
 
@@ -42,7 +42,7 @@ Demek ki $\mathbb{Z}$, her $M_n(\mathbb{Z})$ ile Morita denktir, ama $\mathbb{Z}
 
 $R$'nin iki yanlı bir $I$ ideali, $IM = 0$ olan $M$ sol modüllerinin $\mathcal{C}_I$ sınıfını verir. Bunlar $R/I$ üzerindeki modüllerdir.
 
-::: proposition prop:mrt-ideals (İdealler Morita değişmezidir)
+::: proposition prop:mrt-ideals (İdealler Morita değişmezidir) {lean="none: the classes of modules killed by an ideal and their closure properties need a long argument with annihilators, which is not in Lean yet"}
 1. Sol $R$-modüllerinin bir $\mathcal{C}$ sınıfı, ancak ve ancak alt modüllere, bölüm modüllerine ve çarpımlara göre kapalı ise bir $\mathcal{C}_I$ sınıfıdır. O zaman $I$ tek türlü belirlidir ve ancak ve ancak $\mathcal{C}_J \subseteq \mathcal{C}_I$ ise $I \subseteq J$ olur.
 2. $R \sim S$ ise $R$'nin iki yanlı ideallerinden $S$'ninkilere içermeleri koruyan bir birebir örten eşleme vardır. Özellikle $R$, ancak ve ancak $S$ basit halka ise basit halkadır.
 :::
@@ -55,7 +55,7 @@ $R$'nin iki yanlı bir $I$ ideali, $IM = 0$ olan $M$ sol modüllerinin $\mathcal
 
 ## Yarı basit halkalar
 
-::: proposition prop:mrt-semisimple (Yarı basit bir halkanın Morita sınıfı)
+::: proposition prop:mrt-semisimple (Yarı basit bir halkanın Morita sınıfı) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 $D_i$ bölme halkaları olmak üzere $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ olsun. $R$ ile Morita denk olan halkalar, izomorfizma farkıyla, bütün $m_i \geq 1$ için $M_{m_1}(D_1) \times \dots \times M_{m_r}(D_r)$ halkalarıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Kürenin izometrileri
 source: content/G2-classical-geometry/07-spherical-geometry/02-sph-isometries.md
-source_hash: "772c767a"
+source_hash: "9e1416e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kürenin bir hareketi bütün uzaklıkları korur. Bu kısımda bu hareketlerin 
 
 ::: definition def:sph-isometry (Kürenin izometrisi)
 $S^2$'deki her $x$ ve $y$ için $d(f(x), f(y)) = d(x, y)$ koşulunu sağlayan bir $f : S^2 \to S^2$ dönüşümüne **kürenin izometrisi** (isometry of the sphere) denir.
+:::
+
+::: lean def:sph-isometry
 :::
 
 $d(x, y) = \arccos \langle x, y \rangle$ olduğundan ve arccos birebir olduğundan, kürenin bir $f$ dönüşümü ancak ve ancak iç çarpımları koruyorsa bir izometridir: her $x$ ve $y$ için $\langle f(x), f(y) \rangle = \langle x, y \rangle$.
@@ -24,6 +27,9 @@ $$\sigma_C(x) = x - 2 \langle x, n \rangle n$$
 dönüşümüne $C$'ye göre yansıma, yani bir **büyük çembere göre yansıma** (reflection in a great circle) denir.
 :::
 
+::: lean def:sph-reflection
+:::
+
 $\sigma_C$ dönüşümü $C$'nin her noktasını sabit tutar ve $\sigma_C \circ \sigma_C$ birim dönüşümdür. Bu dönüşüm determinantı $-1$ olan bir ortogonal matristir, bu yüzden iç çarpımları korur ve bir izometridir. Ekvator için $\sigma_C(x_1, x_2, x_3) = (x_1, x_2, -x_3)$ olur.
 
 ::: lemma lem:sph-swap (İki noktanın yerini değiştiren yansıma)
@@ -32,6 +38,9 @@ $x \ne y$, $S^2$'nin iki noktası olsun ve $C$, kutbu $n = (x - y)/|x - y|$ olan
 
 ::: proof
 $\langle x, x - y \rangle = 1 - \langle x, y \rangle$ ve $|x - y|^2 = 2 - 2 \langle x, y \rangle$ olur. Böylece $2 \langle x, n \rangle n = 2 (1 - \langle x, y \rangle)(x - y)/|x - y|^2 = x - y$ ve $\sigma_C(x) = x - (x - y) = y$ bulunur. $\sigma_C$ kendisinin tersi olduğundan $\sigma_C(y) = x$ olur. İkinci iddia için: $d(z, x) = d(z, y)$ eşitliği ancak ve ancak $\langle z, x \rangle = \langle z, y \rangle$, yani $\langle z, x - y \rangle = 0$ ise sağlanır.
+:::
+
+::: lean lem:sph-swap
 :::
 
 ## Bütün izometriler

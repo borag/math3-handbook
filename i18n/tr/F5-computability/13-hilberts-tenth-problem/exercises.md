@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F5-computability/13-hilberts-tenth-problem/exercises.md
-source_hash: "9483de38"
+source_hash: "401b5be0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Davis, asal sayıların Diofant kümesi olduğunu $p > 1$ ve $\gcd((p - 1)!, p) 
 
 ::: exercise exr:mrdp-lean {level=2 lean=true}
 Mathlib kullanan Lean'de `(26 : ℤ) ^ 2 - 3 * 15 ^ 2 = 1` eşitliğini `norm_num` ile ispatlayın. Sonra `Pell.pell_eq` kullanarak $a = 2$ için her `Pell.xn` ve `Pell.yn` ikilisinde $x_n^2 - 3 y_n^2 = 1$ özdeşliğini ispatlayın.
+:::
+
+::: lean exr:mrdp-lean
 :::

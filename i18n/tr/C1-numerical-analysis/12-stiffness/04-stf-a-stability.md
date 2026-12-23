@@ -1,7 +1,7 @@
 ---
 title: A-kararlılık ve L-kararlılık
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "5ef22ab1"
+source_hash: "a0b38fd2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Tutarlı bir açık Runge-Kutta yönteminin ya da tutarlı ve sıfır kararlı b
 Açık bir Runge-Kutta yöntemi için @thm:stf-stability-function gereğince $R$ bir polinomdur. Yöntemin mertebesi en az 1 olduğundan $R(z) = 1 + z + O(z^{2})$ olur. Yani $R$ sabit değildir ve $\lvert z \rvert \to \infty$ iken $\lvert R(z) \rvert \to \infty$ olur. O zaman bir diskin dışında $\lvert R(z) \rvert > 1$ olur ve $\mathcal{S}$ bu diskin içinde kalır.
 
 Açık bir çok adımlı yöntem için $\beta_k = 0$ ve $\alpha_k = 1$ olduğundan, $\rho - z \sigma$ her $z$ için $k$ dereceli ve baş katsayısı 1 olan bir polinomdur. Tutarlılık $\sigma(1) = \rho'(1)$ verir. Sıfır kararlılık da $\rho$'nun 1 kökünü basit yapar, bu yüzden $\sigma(1) \ne 0$ olur. $\beta_m \ne 0$, $\sigma$'nın sıfırdan farklı katsayılarından en büyük indisli olan $m$ indisli katsayı olsun. O zaman $m < k$ olur. $\rho - z \sigma$ içinde $\zeta^{m}$'nin katsayısı $\alpha_m - z \beta_m$'dir. Vieta formüllerine göre bu katsayı, işaret farkıyla, $k$ kökün $k - m$ tanesinin çarpımlarının toplamına eşittir. Bütün kökler kapalı birim diskte olsaydı bu toplamın büyüklüğü en çok $\binom{k}{m}$ olurdu. Ama $\lvert z \rvert \to \infty$ iken $\lvert \alpha_m - z \beta_m \rvert \to \infty$ olur. Dolayısıyla büyük $\lvert z \rvert$ için en az bir kök diskin dışında kalır ve $z \notin \mathcal{S}$ olur.
+:::
+
+::: lean thm:stf-explicit-not-a-stable
 :::
 
 ## Maksimum ilkesi testi

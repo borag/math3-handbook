@@ -1,7 +1,7 @@
 ---
 title: Sıra istatistikleri ve kantiller
 source: content/P2-statistics/01-descriptive-statistics/03-desc-order.md
-source_hash: "61a89a71"
+source_hash: "bcbcd2ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \mathbb{P}(X_{(k)} \le x) = \sum_{j = k}^{n} \binom{n}{j} F(x)^j \bigl(1 - F(
 
 ::: proof
 $x$'i sabitleyin ve $N(x) = \sum_{i=1}^n \mathbf{1}\{X_i \le x\}$ olsun; bu, örneklem değerlerinden en çok $x$ olanların sayısıdır. Göstergeler @def:independent-random-variables gereğince bağımsızdır ve her biri $F(x)$ olasılığıyla 1 değerini alır. Demek ki $N(x)$, $n$ ve $F(x)$ parametreli [[binomial-distribution|binom dağılımına]] sahiptir. $k$-inci en küçük değer, ancak ve ancak en az $k$ değer en çok $x$ ise en çok $x$'tir. Bu yüzden $\mathbb{P}(X_{(k)} \le x) = \mathbb{P}(N(x) \ge k)$ olur; bu da yukarıdaki toplamdır. $k = n$ için toplamın tek terimi vardır: $F(x)^n$. $k = 1$ için toplam $1 - \mathbb{P}(N(x) = 0) = 1 - (1 - F(x))^n$ olur.
+:::
+
+::: lean prop:desc-order-statistic-cdf
 :::
 
 $F$'nin bir $f$ yoğunluğu varsa toplamın $x$'e göre türevi alınabilir. Terimler, P1 Bölüm 6'daki bir alıştırmada olduğu gibi teleskopik olarak sadeleşir ve $X_{(k)}$'nın yoğunluğu şudur:

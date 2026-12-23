@@ -1,7 +1,7 @@
 ---
 title: Alt diziler ve hizalamalar
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "8379aa2b"
+source_hash: "286f3aec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -129,6 +129,9 @@ Değişiklikleri bir resimde saymak daha kolaydır. $x$'i $y$'nin üstüne harf 
 $x$ ve $y$ kelimelerinin *düzenleme uzaklığı* $d(x, y)$, $x$ ile $y$'nin bir hizalamasının en küçük maliyetidir.
 :::
 
+::: lean def:dyp-edit-distance
+:::
+
 Maliyeti $k$ olan her hizalama, $x$'i $y$'ye çeviren $k$ değişiklikten oluşan bir liste verir. Wagner ve Fischer karşıtını gösterdi: $x$'i $y$'ye çeviren en az değişiklik sayısı, bir hizalamanın en küçük maliyetidir [@wagner1974]. Yani $d(x, y)$, $x$'i $y$'ye çeviren en az ekleme, silme ve değiştirme sayısıdır. Levenshtein bu uzaklığı, bu tür hataları düzelten kodlar için kullandı [@levenshtein1966]. Örneğin $d(\text{kitten}, \text{sitting}) = 3$: k yerine s, e yerine i koyun ve g ekleyin.
 
 ::: theorem thm:dyp-edit-distance (Düzenleme uzaklığı için indirgeme bağıntısı)
@@ -141,6 +144,9 @@ burada $[x_i \ne y_j]$, harfler farklıysa 1, eşitse 0'dır.
 
 ::: proof
 $x_{\le i}$'nin boş kelimeyle bir hizalamasının $i$ tane $(a, -)$ sütunu vardır, bu yüzden $d(i, 0) = i$ olur ve aynı biçimde $d(0, j) = j$ olur. $i, j \ge 1$ olsun. $x_{\le i}$ ile $y_{\le j}$'nin bir hizalamasının son sütunu $(x_i, -)$, $(-, y_j)$ ya da $(x_i, y_j)$'dir. Bu sütun çıkarılınca geriye kalan, sırasıyla $x_{\le i-1}$ ile $y_{\le j}$'nin, $x_{\le i}$ ile $y_{\le j-1}$'nin ya da $x_{\le i-1}$ ile $y_{\le j-1}$'nin bir hizalamasıdır. Son sütunun maliyeti 1, 1 ya da $[x_i \ne y_j]$'dir. Yani bir optimal hizalamanın maliyeti en az minimum kadardır. Tersine, üç durumun her biri, daha küçük öneklerin bir optimal hizalamasıyla birlikte, $x_{\le i}$ ile $y_{\le j}$'nin o maliyette bir hizalamasını verir. Böylece $d(i, j)$ en çok minimum kadardır.
+:::
+
+::: lean thm:dyp-edit-distance
 :::
 
 ::: algorithm alg:dyp-edit-distance (Düzenleme uzaklığı)

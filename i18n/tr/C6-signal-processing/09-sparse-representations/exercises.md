@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C6-signal-processing/09-sparse-representations/exercises.md
-source_hash: "5a595f8b"
+source_hash: "b79fb517"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ Eşevrelilik yalnızca en büyük çarpımı görür. Çarpımları $g_{ij} = \l
 
 ::: exercise exr:sprs-lean {level=2 lean=true}
 Gerçek sayılar için $\big( \sum_{i=1}^n x_i \big)^2 \le n \sum_{i=1}^n x_i^2$ olduğunu Lean'de ispatlayın. Bu bölüm eşitsizliği nerede kullanır?
+:::
+
+::: lean exr:sprs-lean
 :::
 
 ## Konuşalım

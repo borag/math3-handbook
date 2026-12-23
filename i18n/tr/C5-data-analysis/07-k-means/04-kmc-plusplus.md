@@ -1,7 +1,7 @@
 ---
 title: "k-ortalamalar++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "a4d56c4a"
+source_hash: "2a568333"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,6 +92,9 @@ $$ D(x_a)^2 \le \frac{2}{|A|} \sum_{l \in A} D(x_l)^2 + \frac{2}{|A|} \sum_{l \i
 $\Sigma = \sum_{l \in A} D(x_l)^2$ alın. O zaman
 $$ E \, \varphi_A(M \cup \{x_a\}) = \sum_{a \in A} \frac{D(x_a)^2}{\Sigma} \sum_{i \in A} \min \bigl( D(x_i), \lVert x_i - x_a \rVert \bigr)^2 . $$
 $D(x_a)^2$'nin yerine onun sınırını koyun. Minimumu birinci parçada $\lVert x_i - x_a \rVert^2$ ile, ikinci parçada $D(x_i)^2$ ile sınırlayın. Birinci parça $\frac{2}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2$ olur. İkinci parçada $\sum_{i \in A} D(x_i)^2 = \Sigma$ çarpanı sadeleşir ve parça $\frac{2}{|A|} \sum_{a \in A} \sum_{l \in A} \lVert x_l - x_a \rVert^2$ olur. @eq:kmc-pairs gereğince her parça $2 \cdot 2 W(A)$'dır, dolayısıyla toplam en çok $8 W(A)$'dır.
+:::
+
+::: lean lem:kmc-uncovered-cluster
 :::
 
 Teorem, merkezi olmayan optimal kümelerin sayısı üzerinde tümevarımla lemmalardan çıkar. Bir çekiliş, zaten merkezi olan bir kümeye düşebilir; bu boşa giden çekilişler, $H_{k-1} = 1 + \frac12 + \dots + \frac{1}{k-1} \le 1 + \ln k$ harmonik sayısı olmak üzere, 8 çarpanını $1 + H_{k-1}$ ile çarpar. Bu $8 (\ln k + 2)$ verir.

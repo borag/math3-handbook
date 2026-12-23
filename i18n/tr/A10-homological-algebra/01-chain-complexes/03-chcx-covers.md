@@ -1,7 +1,7 @@
 ---
 title: "Örtülerle takip"
 source: content/A10-homological-algebra/01-chain-complexes/03-chcx-covers.md
-source_hash: "242372e4"
+source_hash: "c0b1d0d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $j\colon K \to B$, $g$'nin bir çekirdeği olsun ve $e\colon A \to K$ ile $f = j
 
 Bir takibin morfizma tanımlaması da gerekir.
 
-::: lemma lem:chcx-descent (Bir örtü boyunca inme)
+::: lemma lem:chcx-descent (Bir örtü boyunca inme) {lean="none: the proof is long and is left to a later pass"}
 $p\colon Y \to X$ bir örtü ve $y\colon Y \to T$ bir morfizma olsun. $y = xp$ olan bir $x\colon X \to T$, ancak ve ancak $pu = 0$ olan her $u\colon U \to Y$ için $yu = 0$ ise vardır. Bu $x$ biriciktir.
 :::
 
@@ -104,7 +104,7 @@ $f$ mono ise $\ker a$'ya kısıtlaması da monodur ve $g'$ hakkındaki iddia bun
 
 @eq:chcx-snake-rule kuralı A6'nın (@thm:exsq-snake) tarifidir: kaldırın, $b$'yi uygulayın, geri çekin, sınıfı alın. İçinde işaret yoktur.
 
-::: lemma lem:chcx-three-by-three (Üçe üç lemması)
+::: lemma lem:chcx-three-by-three (Üçe üç lemması) {lean="none: the proof is long and is left to a later pass"}
 Bir Abel kategorisindeki şu diyagram
 $$ \begin{array}{ccccccccc} 0 & \to & A_1 & \xrightarrow{u_1} & A_2 & \xrightarrow{u_2} & A_3 & \to & 0 \\ & & \downarrow \alpha_1 & & \downarrow \alpha_2 & & \downarrow \alpha_3 & & \\ 0 & \to & B_1 & \xrightarrow{v_1} & B_2 & \xrightarrow{v_2} & B_3 & \to & 0 \\ & & \downarrow \gamma_1 & & \downarrow \gamma_2 & & \downarrow \gamma_3 & & \\ 0 & \to & C_1 & \xrightarrow{w_1} & C_2 & \xrightarrow{w_2} & C_3 & \to & 0 \end{array} $$
 değişmeli olsun ve $0 \to A_j \to B_j \to C_j \to 0$ sütunları tam olsun.

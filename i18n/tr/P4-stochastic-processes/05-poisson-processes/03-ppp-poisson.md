@@ -1,7 +1,7 @@
 ---
 title: "Poisson nokta süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "02cdc9cd"
+source_hash: "b16d2144"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $\Lambda$, bir $S$ Polonya uzayının Borel kümeleri üzerinde σ-sonlu bir öl
 2. bütün ayrık $A_1, \ldots, A_k \in \mathcal{B}(S)$ için $N(A_1), \ldots, N(A_k)$ bağımsızdır.
 :::
 
+::: lean def:ppp-poisson
+:::
+
 $\operatorname{Poisson}(m)$'nin ortalaması $m$'dir, dolayısıyla $\Lambda$, $N$'nin yoğunluk ölçüsüdür. $\mathbb{R}^d$ üzerinde $\Lambda = \lambda \cdot \text{Lebesgue ölçüsü}$ olan süreç, hızı $\lambda$ olan homojen Poisson sürecidir.
 
 ::: lemma lem:ppp-poisson-sum (Bağımsız Poisson değişkenlerinin toplamları)
@@ -23,6 +26,9 @@ $Z_1, Z_2, \ldots$ bağımsız olsun ve $m_j \in [0, \infty]$ olmak üzere $Z_j 
 
 ::: proof
 Bir $m_j = \infty$ ise iki taraf da sonsuzdur. Demek ki bütün $m_j$'ler sonlu olsun ve $T_n = Z_1 + \cdots + Z_n$ ile $M_n = m_1 + \cdots + m_n$ koyun. @prop:chf-sum ve @prop:chf-table gereğince $T_n$'nin karakteristik fonksiyonu $\prod_{j \le n} \exp(m_j(e^{it} - 1)) = \exp(M_n(e^{it} - 1))$'dir. Bu, $\operatorname{Poisson}(M_n)$'ninkidir, dolayısıyla @thm:chf-uniqueness gereğince $T_n \sim \operatorname{Poisson}(M_n)$'dir. $\{T_n \le k\}$ olayları $\{\sum_j Z_j \le k\}$'ye azalır, dolayısıyla $\mathbb{P}(\sum_j Z_j \le k) = \lim_n \sum_{i=0}^{k} e^{-M_n} M_n^i / i!$'dir. $M = \lim M_n$ olsun. $M < \infty$ ise limit, $M_n$ yerine $M$ konan toplamdır. $M = \infty$ ise her $k$ için $0$'dır, dolayısıyla hemen hemen kesin olarak $\sum_j Z_j = \infty$'dur.
+:::
+
+::: lean lem:ppp-poisson-sum
 :::
 
 ## Varlık ve teklik

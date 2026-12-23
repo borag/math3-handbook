@@ -1,7 +1,7 @@
 ---
 title: "Momentum ve enerji"
 source: content/C8-classical-mechanics/01-newton-two-body/02-nwtn-energy.md
-source_hash: "1862e0d3"
+source_hash: "df90958a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Newton denklemlerini genel olarak kapalı biçimde çözemeyiz. Ama durumun baz�
 
 ::: definition def:nwtn-linear-momentum (Doğrusal momentum)
 $\mathbf{P} = \sum_i m_i \mathbf{x}_i'$ vektörüne sistemin **doğrusal momentum**u (linear momentum) denir. Sistemin kütle merkezi $\mathbf{X} = \frac{1}{m} \sum_i m_i \mathbf{x}_i$'dir.
+:::
+
+::: lean def:nwtn-linear-momentum
 :::
 
 Bu, bir yoğunluğun yerine sonlu sayıda noktadaki kütleyle, @def:centre-of-mass tanımındaki [[centre-of-mass|kütle merkezi]]dir. $m\mathbf{X}' = \mathbf{P}$ ve Newton denklemleri gereğince $\mathbf{P}' = \sum_i \mathbf{F}_i$ olduğundan momentum, toplam kuvvete eşit bir hızla değişir.
@@ -27,12 +30,18 @@ Sistemin her durumunda $\mathbf{F}_1 + \dots + \mathbf{F}_N = \mathbf{0}$ olsun.
 $\mathbf{P}' = \sum_i \mathbf{F}_i = \mathbf{0}$'dır, dolayısıyla $\mathbf{P}$ ve $\mathbf{X}' = \mathbf{P}/m$ sabittir. 1. durumda toplamın $\mathbf{F}_{ij}$ ve $\mathbf{F}_{ji}$ terimleri birbirini götürür. 2. durumda $U$ için olan özdeşliğin $\mathbf{b}$'ye göre türevini $\mathbf{b} = \mathbf{0}$'da alın. Zincir kuralı $\sum_i \partial U / \partial \mathbf{x}_i = \mathbf{0}$ verir.
 :::
 
+::: lean prop:nwtn-momentum
+:::
+
 Durum 1, Newton'un üçüncü yasasıdır. @prop:nwtn-galilean-invariance önermesinden çıkmaz, dolayısıyla ek bir doğa yasasıdır. Potansiyeli olan kuvvetler için 2. durum onu $U$'nun kaydırmalar altındaki değişmezliğinden türetir.
 
 ## Kinetik enerji ve korunumlu kuvvetler
 
 ::: definition def:nwtn-kinetic-energy (Kinetik enerji)
 $T = \frac12 \sum_i m_i \lvert \mathbf{x}_i' \rvert^2$ sayısına sistemin **kinetik enerji**si (kinetic energy) denir.
+:::
+
+::: lean def:nwtn-kinetic-energy
 :::
 
 Bir hareket boyunca $T' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' = \sum_i \mathbf{F}_i \cdot \mathbf{x}_i'$'dür. Kuvvetler yalnızca konumlara bağlı olduğunda integral almak, $\mathbf{F} = (\mathbf{F}_1, \dots, \mathbf{F}_N)$'nin, $\mathbf{x}$'in $\mathbb{R}^{3N}$'deki $\boldsymbol{\gamma}$ yolu boyunca yaptığı işi verir:
@@ -46,6 +55,9 @@ Sistem, $C^2$ sınıfından $U$ potansiyel enerjisiyle korunumlu olsun. O zaman 
 ::: proof
 Zincir kuralı ve Newton denklemleri gereğince
 $$ E' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' + \sum_i \frac{\partial U}{\partial \mathbf{x}_i} \cdot \mathbf{x}_i' = \sum_i \mathbf{x}_i' \cdot \Bigl( \mathbf{F}_i + \frac{\partial U}{\partial \mathbf{x}_i} \Bigr) = 0 . $$
+:::
+
+::: lean thm:nwtn-energy
 :::
 
 Bir doğru üzerindeki bir nokta için bu, @thm:phpl-energy teoremidir. Sürtünme hız vektörüne bağlıdır ve potansiyeli yoktur; sürtünme varken enerji azalır.

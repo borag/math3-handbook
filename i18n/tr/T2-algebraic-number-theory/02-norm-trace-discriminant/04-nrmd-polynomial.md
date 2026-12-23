@@ -1,7 +1,7 @@
 ---
 title: "Bir polinomun diskriminantı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/04-nrmd-polynomial.md
-source_hash: "d0fb8c1a"
+source_hash: "672d2e04"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \operatorname{disc}(1, a, \dots, a^{n-1}) = \prod_{i < j} (a_i - a_j)^2 = \op
 Gömmeler $\sigma_i(a) = a_i$ ile verilir (@prop:nfld-embeddings). Demek ki @prop:nrmd-square önermesindeki matrisin $i$ satırı ve $j$ sütunundaki elemanı $a_i^{\,j-1}$'dir. Bu, determinantı $\prod_{i<j}(a_j - a_i)$ olan bir Vandermonde matrisidir ve bunun karesi $\operatorname{disc} f$'dir.
 
 Son eşitlik için, $f(x) = \prod_j (x - a_j)$ ifadesi $f'(a_i) = \prod_{j \ne i}(a_i - a_j)$ verir. @eq:nrmd-absolute gereğince $\operatorname{N}(f'(a)) = \prod_i f'(a_i)$, $a_i - a_j$'lerin bütün sıralı $i \neq j$ çiftleri üzerinden çarpımıdır. Bir çiftin iki sırası $-(a_i - a_j)^2$ verir ve $n(n-1)/2$ çift vardır.
+:::
+
+::: lean prop:nrmd-power-basis
 :::
 
 $n = 2$ ve $f(x) = x^2 + bx + c$ için diskriminant, bilinen $b^2 - 4c$'dir. $n = 3$ ve $x^3 + ax^2 + bx + c$ için A5, @prop:cgal-cubic-formula $a^2b^2 - 4b^3 - 4a^3c - 27c^2 + 18abc$ verir.
@@ -71,6 +74,9 @@ for i := range w {
 }
 return Det(m)
 ```
+:::
+
+::: lean alg:nrmd-discriminant
 :::
 
 Bir $c_0 + c_1a + \dots + c_{n-1}a^{n-1}$ elemanının izi $\sum_i c_i\operatorname{Tr}(a^i)$'dir, dolayısıyla program kuvvetlerin $n$ izini bir kez hesaplar. Testler $-23$'ü, $2869$'u ve bu bölümün öteki diskriminantlarını verir.

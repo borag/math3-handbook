@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet teoremi"
 source: content/T2-algebraic-number-theory/07-unit-theorem/03-unth-dirichlet.md
-source_hash: "2bdc2987"
+source_hash: "16ea00e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $i \neq k$ için $c_i = \frac12\lvert\sigma_i(\alpha)\rvert$ koyun. Bu sayılar 
 $\alpha_1 = 1$ ile başlayın ve bu adımı yineleyin. $\mathcal{O}_K$'nin sıfırdan farklı elemanlarının bir $\alpha_1, \alpha_2, \dots$ dizisini elde ederiz. $i \neq k$ olan her $\sigma_i$'deki mutlak değerleri azalır ve $\alpha_2, \alpha_3, \dots$'ün normlarının mutlak değerleri en çok $C$'dir. $(\alpha_j)$ idealinin normu $\lvert\operatorname{N}(\alpha_j)\rvert$'dir (@prop:idfn-norm-principal) ve yalnızca sonlu sayıda idealin normu en çok $C$'dir (@prop:idfn-finite). Demek ki bir $j < l$ için $(\alpha_j) = (\alpha_l)$ olur. O zaman $\varepsilon = \alpha_l/\alpha_j$ bir birimdir ve bütün $i \neq k$ için $\lvert\sigma_i(\varepsilon)\rvert < 1$'dir. $\prod_i\lvert\sigma_i(\varepsilon)\rvert^{e_i} = \lvert\operatorname{N}(\varepsilon)\rvert$ çarpımı $1$'dir. $r \geq 1$ olduğundan en az bir $i \neq k$ indisi vardır, dolayısıyla $\lvert\sigma_k(\varepsilon)\rvert > 1$ olur.
 :::
 
+::: lean lem:unth-one-large
+:::
+
 ## Rank
 
 Lemma, her $k$ için bir tane olmak üzere $r + 1$ birim verir. Bunların logaritmalarının matrisinde köşegen pozitif, öteki bütün elemanlar negatiftir. Bu işaret deseni yeter.
@@ -43,6 +46,9 @@ $$ 0 = \sum_j a_{ij}x_j \geq \sum_j a_{ij} > 0 , $$
 bu ise bir çelişkidir.
 :::
 
+::: lean lem:unth-dominant
+:::
+
 ::: theorem thm:unth-dirichlet (Dirichlet birim teoremi)
 $K$, imzası $(r_1, r_2)$ olan bir sayı cismi ve $r = r_1 + r_2 - 1$ olsun. O zaman $\Lambda_K = \operatorname{Log}_K(\mathcal{O}_K^{\times})$, $H$ gerçek vektör uzayının bir tabanıyla üretilir. Demek ki rankı $r$ olan bir serbest gruptur ve şu geçerlidir:
 $$ \mathcal{O}_K^{\times} \cong \mu_K \times \mathbb{Z}^r . $$
@@ -52,6 +58,9 @@ $$ \mathcal{O}_K^{\times} \cong \mu_K \times \mathbb{Z}^r . $$
 @prop:unth-discrete gereğince, doğrusal bağımsız $v_i \in H$'ler ve $s \leq r$ ile $\Lambda_K = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_s$ olur. $r = 0$ ise $s = 0$'dır ve ispatlanacak başka bir şey yoktur. $r \geq 1$ olsun. $k = 1, \dots, r$ için $\varepsilon_k$, @lem:unth-one-large lemmasındaki gibi bir birim olsun ve $A$, $k$ numaralı satırı $\operatorname{Log}_K(\varepsilon_k)$'nin ilk $r$ koordinatından oluşan $r \times r$ matris olsun. Köşegen dışındaki elemanları negatiftir. $r + 1$ koordinatın hepsinin toplamı $0$'dır, dolayısıyla ilk $r$ koordinatın toplamı sonuncunun ters işaretlisidir. Sonuncusu negatiftir, çünkü $k \neq r + 1$'dir. Demek ki $A$'nın her satırının toplamı pozitiftir ve @lem:unth-dominant gereğince $\det A \neq 0$ olur. Buradan $\Lambda_K$'nin $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ vektörleri doğrusal bağımsızdır. Bu, $s \geq r$ olduğunu gösterir. Demek ki $s = r$'dir ve $v_1, \dots, v_r$, $H$'nin bir tabanıdır.
 
 İzomorfizma @eq:unth-form ile verilir: artık $\operatorname{Log}_K(\varepsilon_i) = v_i$ olmak üzere $\zeta\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}$ birimi $(\zeta, k_1, \dots, k_r)$'ye gider.
+:::
+
+::: lean thm:unth-dirichlet
 :::
 
 Buna **Dirichlet birim teoremi** (Dirichlet's unit theorem) denir. $r$ sayısına $K$'nin *birim rankı* denir. Bu sayı imzaya bağlıdır ve cisim hakkındaki başka hiçbir şeye bağlı değildir. @fig:unth-table, derecesi en çok $4$ olan durumları listeler.

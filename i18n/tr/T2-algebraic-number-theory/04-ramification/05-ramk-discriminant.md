@@ -1,7 +1,7 @@
 ---
 title: "Hangi asallar dallanır"
 source: content/T2-algebraic-number-theory/04-ramification/05-ramk-discriminant.md
-source_hash: "eaeb508f"
+source_hash: "daa3286c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $p\mathcal{O}_K = \mathfrak{p}_1^{e_1} \cdots \mathfrak{p}_g^{e_g}$ olsun.
 Şimdi bütün $e_i$'ler $1$ olsun. Çin kalan teoremi gereğince $V$, $V_i = \mathcal{O}_K/\mathfrak{p}_i$ cisimlerinin çarpımıdır. $x = (x_1, \dots, x_g)$ ile çarpma her çarpan üzerinde ayrı ayrı etki eder, dolayısıyla şu geçerlidir:
 $$ \operatorname{Tr}_V(x) = \sum_{i=1}^{g} \operatorname{Tr}_{V_i/\mathbb{F}_p}(x_i) . $$ {#eq:ramk-trace-sum}
 $V$'nin, çarpanların tabanlarından oluşan bir tabanında formun matrisinin köşegeni boyunca bloklar vardır, her $V_i$ için bir tane. $\mathbb{F}_p$ sonlu cisminin sonlu bir genişlemesi ayrılabilirdir, dolayısıyla her bloğun determinantı $0$'dan farklıdır (A7, @lem:intx-trace-form). Demek ki form dejenere değildir ve $p$, $d_K$'yi bölmez. Son cümle, $d_K \neq 0$ olduğu için çıkar.
+:::
+
+::: lean thm:ramk-discriminant
 :::
 
 ::: example ex:ramk-ramified (Diskriminantı okumak)

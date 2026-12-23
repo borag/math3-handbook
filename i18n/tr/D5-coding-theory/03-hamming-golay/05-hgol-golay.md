@@ -1,7 +1,7 @@
 ---
 title: "İkili Golay kodu"
 source: content/D5-coding-theory/03-hamming-golay/05-hgol-golay.md
-source_hash: "0069a748"
+source_hash: "aa0776cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -108,12 +108,18 @@ $c = (u, v)$ ağırlığı 4 olan bir kod kelimesi olsun; böylece $\operatornam
 Her durum $\operatorname{wt}(c) = 4$ ile çelişir.
 :::
 
+::: lean prop:hgol-no-weight-4
+:::
+
 ::: theorem thm:hgol-golay24 (Genişletilmiş Golay kodu)
 $\mathcal{G}_{24}$ bir öz-dual $[24, 12, 8]$ kodudur ve her ağırlığı $0, 8, 12, 16, 24$ sayılarından biridir.
 :::
 
 ::: proof
 Bütün ağırlıklar 4'e bölünür ve 4 bulunmaz. Demek ki $d \ge 8$'dir ve üreteç matrisinin 1 numaralı satırının ağırlığı 8'dir. Kod $11 \dots 1$ kelimesini içerir (@exr:lcod-self-dual-ones). $c$'nin ağırlığı 20 olsaydı, $c + 11 \dots 1$ ağırlığı 4 olan bir kod kelimesi olurdu. Demek ki 20 bulunmaz.
+:::
+
+::: lean thm:hgol-golay24
 :::
 
 ## Uzunluğu 23 olan mükemmel kod
@@ -124,6 +130,9 @@ $\mathcal{G}_{23}$ bir $[23, 12, 7]$ kodudur ve 3 yarıçapıyla mükemmeldir.
 
 ::: proof
 Üreteç matrisinin $i = 11$ satırının ağırlığı 8'dir ve $0 \in D$ olduğu için son elemanı $b_{11, 11} = 1$'dir. Demek ki @prop:hgol-modify bir $[23, 12, 7]$ kodu verir. @eq:hgol-ball-23 gereğince $2^{12} \cdot V_2(23, 3) = 2^{12} \cdot 2^{11} = 2^{23}$'tür; bu, $t = 3$ ile @eq:hgol-perfect-count eşitliğidir.
+:::
+
+::: lean thm:hgol-golay23-perfect
 :::
 
 Son konumun ötekilerden bir farkı yoktur. Her konum için, iki üreteç matrisinden birinde, o konumda 1 bulunan ve ağırlığı 8 olan bir satır vardır. Demek ki $\mathcal{G}_{24}$'ü herhangi bir konumda delmek mükemmel bir $[23, 12, 7]$ kodu verir. Öteki yönde, $\mathcal{G}_{24}$'ün bütün kelimelerinin ağırlığı çift sayıdır, dolayısıyla son harfi ötekilerin parite bitidir. Demek ki $\mathcal{G}_{24}$, $\mathcal{G}_{23}$'ün genişletilmiş kodudur.

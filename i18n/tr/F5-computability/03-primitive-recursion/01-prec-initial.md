@@ -1,7 +1,7 @@
 ---
 title: "Başlangıç fonksiyonları ve bileşke"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "2daa2df4"
+source_hash: "7711cddf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Bu bölümde her fonksiyon tamdır, argümanları ve değerleri $\mathbb{N}$ iç
 
 $l, k \ge 1$ olsun, $g \colon \mathbb{N}^l \to \mathbb{N}$ ve $f_1, \dots, f_l \colon \mathbb{N}^k \to \mathbb{N}$ olsun. $g \circ (f_1, \dots, f_l)$ [[composition]]si, şu koşulu sağlayan $h \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonudur:
 $$ h(x) = g(f_1(x), \dots, f_l(x)). $$
+:::
+
+::: lean def:prec-initial
 :::
 
 $l = 1$ için bu, F1'deki $g \circ f_1$ bileşkesidir. Her başlangıç fonksiyonu birkaç satırlık bir yazmaç programıyla hesaplanır ve @prop:rgm-macro programları birleştirir. Bu yüzden başlangıç fonksiyonlarından bileşkeyle kurulan her fonksiyon hesaplanabilirdir.

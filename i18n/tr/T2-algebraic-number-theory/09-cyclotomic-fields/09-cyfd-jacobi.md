@@ -1,7 +1,7 @@
 ---
 title: "Jacobi toplamları ve kübik bir eğri"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/09-cyfd-jacobi.md
-source_hash: "4643d29d"
+source_hash: "2fe005ef"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $\mathbb{F}_p^\times$'in iki $\chi$ ve $\psi$ karakterinin **Jacobi toplamı** (
 $$ J(\chi, \psi) = \sum_{t \in \mathbb{F}_p}\chi(t)\psi(1 - t) . $$ {#eq:cyfd-jacobi}
 :::
 
+::: lean def:cyfd-jacobi
+:::
+
 $\chi$ ve $\psi$'nin değerleri $n$-inci birim kökler ise $J(\chi, \psi)$, $\mathbb{Z}[\zeta_n]$'de bir siklotomik tam sayıdır. Mutlak değeri bütün durumlarda bilinir.
 
 ::: proposition prop:cyfd-jacobi (Jacobi toplamlarının değerleri)
@@ -29,6 +32,9 @@ $\chi$ ve $\psi$, $\mathbb{F}_p^\times$'in aşikâr olmayan karakterleri olsun.
 (c) $g(\chi)g(\bar\chi) = \chi(-1)p$ ve $\lvert g(\chi) \rvert = \sqrt p$.
 
 (d) $\chi\psi \neq \chi_0$ ise $g(\chi)g(\psi) = J(\chi, \psi)\,g(\chi\psi)$ ve $\lvert J(\chi, \psi) \rvert = \sqrt p$ olur.
+:::
+
+::: lean prop:cyfd-jacobi
 :::
 
 @exr:cyfd-jacobi ispatı ister. Bütün maddeler toplama sırasının değiştirilmesidir. @fig:cyfd-jacobi, mertebesi $3$ olan karakterler için (d) maddesini gösterir.

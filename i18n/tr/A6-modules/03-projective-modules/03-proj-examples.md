@@ -1,7 +1,7 @@
 ---
 title: Serbest olmayan projektif modüller
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "2c492b3c"
+source_hash: "0237201c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $n \mapsto (n \bmod 2, n \bmod 3)$ dönüşümü $\mathbb{Z}/6$ ile $\mathbb{Z}/
 
 $k$ bir cisim ve $n \geq 2$ olmak üzere $S = M_n(k)$ olsun. $e_{ii}$, köşegen üzerindeki matris birimleri olsun. Bunlar idempotenttir; $e_{11} + \cdots + e_{nn} = 1$ olur ve $i \neq j$ için $e_{ii}e_{jj} = 0$ olur. Bir $a$ matrisi için $ae_{jj}$ çarpımı $a$'nın $j$ numaralı sütununu korur, diğer sütunları $0$ yapar.
 
-::: proposition prop:proj-columns (Bir matris halkasının sütunları)
+::: proposition prop:proj-columns (Bir matris halkasının sütunları) {lean="none: the proof needs a rank count for modules over a matrix ring, a long argument that is not in Lean yet"}
 Sütunlardan oluşan sol $S$-modülü $V = k^n$, $S = M_n(k)$ üzerinde projektiftir ve serbest değildir; ayrıca $S \cong V^n$ olur.
 :::
 

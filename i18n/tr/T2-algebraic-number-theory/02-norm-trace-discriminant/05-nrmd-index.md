@@ -1,7 +1,7 @@
 ---
 title: "Düzenler ve indeks"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/05-nrmd-index.md
-source_hash: "82f66504"
+source_hash: "2ea93ea7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $\mathbb{Z}[\sqrt[3]{10}]$ gibi bir halka $\mathcal{O}_K$'nin iyi bir yaklaşım
 $K$ derecesi $n$ olan bir sayı cismi olsun. $K$'nin, değişmeli grup olarak sonlu üreteçli olan ve $K$'nin $\mathbb{Q}$ üzerinde bir tabanını içeren bir $R$ alt halkasına $K$ **sayı cisminde düzen** (order in a number field) denir.
 :::
 
+::: lean def:nrmd-order
+:::
+
 Bir $R$ düzeninin her $b$ elemanı $K$'nin bir tam sayısıdır, çünkü $\mathbb{Z}[b] \subseteq R$'dir ve $R$ sonlu üreteçli bir gruptur (A7, @thm:intx-integral-criteria). Demek ki $R \subseteq \mathcal{O}_K$ olur. $\mathcal{O}_K$ halkasının kendisi bir düzendir ve ötekilerin hepsini içerir. Bu nedenle ona $K$'nin **maksimal düzen**i (maximal order) de denir. $a$, $K$'nin $K = \mathbb{Q}(a)$ olan bir tam sayısı ise $\mathbb{Z}[a]$, tabanı $1, a, \dots, a^{n-1}$ olan bir düzendir.
 
 Bir $R$ düzeni, $\mathcal{O}_K \cong \mathbb{Z}^n$'nin $n$ doğrusal bağımsız eleman içeren bir alt grubudur. Demek ki rankı $n$ olan serbest bir gruptur ve grupların $[\mathcal{O}_K : R]$ indeksi sonludur (A4, @cor:snf-quotient-of-stacked).
 
 ::: definition def:nrmd-index (Bir tam sayının indeksi)
 $a$, $K$'nin $K = \mathbb{Q}(a)$ olan bir tam sayısı olsun. *$a$'nın indeksi*, $\mathbb{Z}[a]$ grubunun $\mathcal{O}_K$ içindeki $[\mathcal{O}_K : \mathbb{Z}[a]]$ indeksidir. Sözle söylersek bu sayı, **K'nin bir tam sayısının indeksi**dir (index of an integer of K).
+:::
+
+::: lean def:nrmd-index
 :::
 
 İndeks ancak ve ancak $1, a, \dots, a^{n-1}$ bir tam taban ise $1$'dir.
@@ -54,12 +60,18 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \operatorname{disc}(e_1v_1, \dots, e_n
 çünkü $v_1, \dots, v_n$ bir tam tabandır. Son iddia için $w_i = a^{i-1}$ alın.
 :::
 
+::: lean thm:nrmd-index
+:::
+
 ::: corollary cor:nrmd-squarefree (Karesiz diskriminant)
 $w_1, \dots, w_n$, $K$'nin, $K$'nin tam sayılarından oluşan bir tabanı olsun. $\operatorname{disc}(w_1, \dots, w_n)$ karesiz ise $w_1, \dots, w_n$ bir tam tabandır. Daha genel olarak, onun kafesinin indeksinin karesi $\operatorname{disc}(w_1, \dots, w_n)$'yi böler.
 :::
 
 ::: proof
 İkinci iddia @eq:nrmd-index eşitliğidir. Diskriminant karesiz ise biricik kare böleni $1$'dir, dolayısıyla indeks $1$'dir.
+:::
+
+::: lean cor:nrmd-squarefree
 :::
 
 ::: example ex:nrmd-squarefree (Eksiksiz olan iki halka)

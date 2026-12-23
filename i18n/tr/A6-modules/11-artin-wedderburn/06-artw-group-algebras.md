@@ -1,7 +1,7 @@
 ---
 title: El ile grup cebirleri
 source: content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md
-source_hash: "e2d72393"
+source_hash: "08890f35"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $S_3$, $k^3$'ün koordinatlarını permüte etsin ve $V = \{ v \in k^3 : v_1 + v
 $$ \rho(t) = \begin{bmatrix} -1 & 1 \\ 0 & 1 \end{bmatrix} , \qquad \rho(c) = \begin{bmatrix} 0 & -1 \\ 1 & -1 \end{bmatrix} , \qquad \rho(tc) = \begin{bmatrix} 1 & 0 \\ 1 & -1 \end{bmatrix} . $$
 Öteki iki modülün boyutu $1$'dir. Aşikâr modülde her $g$ için $\varepsilon(g) = 1$'dir. İşaret modülünde $g$, $\operatorname{sgn}(g) = \pm 1$ olarak etki eder.
 
-::: proposition prop:artw-cs3 ($S_3$'ün grup cebiri)
+::: proposition prop:artw-cs3 ($S_3$'ün grup cebiri) {lean="none: the isomorphism needs explicit matrices for the representation of dimension 2 and a dimension count, a long computation that is not in Lean yet"}
 $k$, $\mathbb{Q}$, $\mathbb{R}$ ya da $\mathbb{C}$ olsun. $\theta : x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ dönüşümü bir izomorfizmadır:
 $$ k[S_3] \cong k \times k \times M_2(k) . $$
 Aşikâr, işaret ve $2$ boyutlu modüller basit $k[S_3]$-modülleridir ve $6 = 1^2 + 1^2 + 2^2$.
@@ -46,7 +46,7 @@ $\mathbb{C}$ üzerinde bu, @fig:artw-opening içindeki resimdir. İspat ayrıca 
 
 $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ kuaterniyon grubu olsun (@def:cos-quaternion) ve $z = -1 \in Q_8$ yazalım. $\mathbb{R}[Q_8]$ içinde $z$ bir taban vektörüdür, $-1$ sayısı değildir. $z$ merkezîdir ve $z^2 = 1$'dir. $\tfrac{1}{2}(1 \pm z)$ idempotentleri cebiri iki parçaya ayırır (@fig:artw-rq8).
 
-::: proposition prop:artw-rq8 ($Q_8$'in gerçek grup cebiri)
+::: proposition prop:artw-rq8 ($Q_8$'in gerçek grup cebiri) {lean="none: the isomorphism needs the quaternion representation and a dimension count, a long computation that is not in Lean yet"}
 $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$. Yani $\mathbb{R}[Q_8]$'in beş basit modülü vardır: dördünün boyutu $1$, $\mathbb{H}$'nin boyutu $4$'tür.
 :::
 
@@ -86,7 +86,7 @@ $D_4$ ve $Q_8$ grupları. Solda eşlenik sınıflarının büyüklükleri $1, 1,
 
 @thm:artw-sum-of-squares ispatı, bir grup cebirinin merkezini sınıflardan verir. $\mathbb{Q}$ üzerinde de çalışır.
 
-::: algorithm alg:artw-center (Bir grup cebirinin merkezi)
+::: algorithm alg:artw-center (Bir grup cebirinin merkezi) {lean="none: the proof that the method is correct needs that the class sums form a basis of the center of the group algebra, which is not in Lean yet"}
 Girdi: sonlu bir $G$ grubunun çarpım tablosu. Çıktı: $\mathbb{Q}[G]$'nin merkezinin bir tabanı.
 
 1. $G$'yi $C_1, \dots, C_r$ eşlenik sınıflarına ayırın
@@ -118,7 +118,7 @@ return sums
 
 $G = C_{n_1} \times \dots \times C_{n_k}$ değişmeli grubu için $\mathbb{Q}[G]$ halkası değişmelidir, dolayısıyla bütün çarpanları cisimdir. Her $K$ çarpanı, $K^\times$'in sonlu bir alt grubu olan $G$'nin görüntüsüyle gerilir. Bu alt grup devirlidir (@prop:fab-field-cyclic), mertebesine $d$ diyelim. Böylece ilkel bir $d$. birim kök $\zeta \in K$ için $K = \mathbb{Q}(\zeta)$ olur. $\Phi_d$ indirgenemez olduğundan (@thm:cycl-irreducible) $K \cong \mathbb{Q}(\zeta_d)$'dir. $\mathbb{Q}[G] \to \mathbb{C}$ halka dönüşümlerini sayalım. Bunlar, $C_{n_i}$'nin her üretecini bir $n_i$. dereceden birim köke gönderen $G \to \mathbb{C}^\times$ grup dönüşümleridir. Dolayısıyla $G$'ye izomorf bir grup oluştururlar ve görüntüsünün mertebesi $d$ olan dönüşümlerin sayısı, mertebesi $d$ olan elemanların sayısı kadardır. Öte yandan böyle her dönüşüm, $\mathbb{C}$ içine $\varphi(d)$ gömmesi olan tek bir $\mathbb{Q}(\zeta_d)$ cisminden geçer. Böylece $\mathbb{Q}(\zeta_d)$, $a_d$ kez bulunur; burada $a_d \varphi(d)$, $G$'deki mertebesi $d$ olan elemanların sayısıdır.
 
-::: algorithm alg:artw-blocks (Küçük grup cebirlerinin blokları)
+::: algorithm alg:artw-blocks (Küçük grup cebirlerinin blokları) {lean="none: the proof needs the splitting of the rational group algebra of a cyclic group by cyclotomic polynomials, a long argument that is not in Lean yet"}
 Girdi: $G = C_{n_1} \times \dots \times C_{n_k}$ değişmeli grubu ya da $G = S_3$. Çıktı: $\mathbb{Q}[G]$'nin çarpanları.
 
 1. $G$ değişmeli ise: her $d$ için $a_d$, mertebesi $d$ olan elemanların sayısının $\varphi(d)$'ye bölümü olsun ve $\mathbb{Q}(\zeta_d)^{a_d}$ çarpanlarını döndürün

@@ -1,7 +1,7 @@
 ---
 title: "Üçlü Golay kodu"
 source: content/D5-coding-theory/03-hamming-golay/06-hgol-ternary.md
-source_hash: "bdbd6627"
+source_hash: "58128fc1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $\mathcal{G}_{12}$'nin bütün ağırlıkları 3'e bölünür ve $G$'nin her sat
 - $\operatorname{wt}(u) = 3$, $v = 0$ verir; dolayısıyla $u = -vS = 0$ ve $c = 0$'dır.
 
 Her durum bir çelişkidir, dolayısıyla $d = 6$'dır. $G$'nin birinci satırı olan $(1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1)$'in ağırlığı 6'dır ve bu satır 12. konumda sıfırdan farklıdır. Demek ki @prop:hgol-modify gereğince $\mathcal{G}_{11}$ bir $[11, 6, 5]_3$ kodudur. @eq:hgol-ball-11 gereğince $3^6 \cdot V_3(11, 2) = 3^6 \cdot 3^5 = 3^{11}$'dir; bu, $t = 2$ ile @eq:hgol-perfect-count eşitliğidir.
+:::
+
+::: lean thm:hgol-ternary-perfect
 :::
 
 ## Ağırlıklar

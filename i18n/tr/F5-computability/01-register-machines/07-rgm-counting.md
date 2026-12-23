@@ -1,7 +1,7 @@
 ---
 title: Programlardan daha fazla fonksiyon var
 source: content/F5-computability/01-register-machines/07-rgm-counting.md
-source_hash: "99bc8be3"
+source_hash: "4a132614"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Bu fonksiyon tamdır ve hesaplanabilir değildir. Dolayısıyla $\chi_D = d$ ola
 ::: proof
 1. Bir argümanlı her hesaplanabilir fonksiyon bir $e$ için $\varphi_e$ biçimindedir. Bu yüzden $e \mapsto \varphi_e$ dönüşümü $\mathbb{N}$'den hesaplanabilir fonksiyonların kümesine örtendir, dolayısıyla hesaplanabilir fonksiyonlar sayılabilirdir. $\mathbb{N} \to \{ 0, 1 \}$ türündeki fonksiyonlar $\mathbb{N}$'nin alt kümelerinin gösterge fonksiyonlarıdır ve @thm:cantor-diagonal gereğince bunlar sayılamaz çoklukta vardır. Sayılabilir bir küme sayılamaz bir kümeyi kapsayamaz, dolayısıyla bu fonksiyonların bazıları hesaplanabilir değildir.
 2. Her durum bir değer verdiği için $d$ tamdır. $e$ herhangi bir sayı olsun. $\varphi_e(e)$ tanımlıysa ve $0$'a eşitse $d(e) = 1 \neq \varphi_e(e)$ olur. Aksi hâlde $d(e) = 0$ olur, oysa $\varphi_e(e)$ ya tanımsızdır ya da $0$'dan farklıdır. Her iki durumda da $d$ ile $\varphi_e$, $e$ noktasında farklıdır, yani $d \neq \varphi_e$. $e$ herhangi bir sayı olduğu için $d$ hesaplanabilir değildir.
+:::
+
+::: lean thm:rgm-uncomputable-exists
 :::
 
 İkinci maddenin ispatı, F1'deki Cantor köşegen yöntemidir ve hesaplanabilir fonksiyonların $\varphi_0, \varphi_1, \varphi_2, \dots$ listesi üzerinde uygulanır. @fig:rgm-counting içindeki resim ilk satırları gösteriyor. $d(e)$ değeri, $e$ satırının köşegen hücresinden okunup değiştirilir. Böylece $d$, $e$ sütununda $e$ satırından farklı olur.

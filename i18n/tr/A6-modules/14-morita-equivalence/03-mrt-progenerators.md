@@ -1,7 +1,7 @@
 ---
 title: Proüreteçler
 source: content/A6-modules/14-morita-equivalence/03-mrt-progenerators.md
-source_hash: "cbebc245"
+source_hash: "88b0171c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 Bir sol $R$-modül $P$ için, bir $n \geq 1$ değerinde $R$, $P^n$'nin bir direkt toplam terimine izomorfsa $P$'ye **modül kategorisinin üreteci** (generator of a module category) denir; burada kategori $R\text{-Mod}$'dur. Bu durumda $P$'ye üreteç diyoruz.
 :::
 
-::: lemma lem:mrt-generator (Üreteçler ve bölüm modülleri)
+::: lemma lem:mrt-generator (Üreteçler ve bölüm modülleri) {lean="none: the three forms of a generator need direct sums of copies of a module and a lift of the unit, a long argument that is not in Lean yet"}
 Bir sol $R$-modül $P$ için aşağıdakiler denktir.
 
 1. $P$ bir üreteçtir.

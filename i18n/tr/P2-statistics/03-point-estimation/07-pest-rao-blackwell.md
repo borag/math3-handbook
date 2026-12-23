@@ -1,7 +1,7 @@
 ---
 title: Rao-Blackwell ve Lehmann-Scheffé
 source: content/P2-statistics/03-point-estimation/07-pest-rao-blackwell.md
-source_hash: "f766652f"
+source_hash: "facbcd51"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ $T$ tam ve yeterli bir istatistik olsun ve $\psi(T)$, bütün $\theta$ için $E_
 
 ::: proof
 $\delta$, $g(\theta)$ için sonlu varyanslı herhangi bir yansız kestirici olsun ve $\delta^* = E(\delta \mid T)$, yani $T$'nin bir fonksiyonu olsun. @thm:pest-rao-blackwell gereğince $\delta^*$ yansızdır ve $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. $\delta^*$ ve $\psi(T)$ ikisi de $T$'nin yansız fonksiyonlarıdır, bu yüzden her $\theta$ için $E_\theta\big( \delta^* - \psi(T) \big) = 0$. Tamlık, 1 olasılıkla $\delta^* = \psi(T)$ verir. Dolayısıyla her $\theta$ için $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ olur. Eşitlik her $\theta$ için sağlanıyorsa @thm:pest-rao-blackwell içindeki madde 3, 1 olasılıkla $\delta = \delta^* = \psi(T)$ verir.
+:::
+
+::: lean thm:pest-lehmann-scheffe
 :::
 
 Teorem [@lehmann1950] bir tarif verir: tam ve yeterli bir $T$ istatistiği bulun, sonra $E_\theta \psi(T) = g(\theta)$ denklemini çözün ya da herhangi bir yansız kestiriciyi $T$'ye koşullayın.

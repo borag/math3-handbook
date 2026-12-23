@@ -1,7 +1,7 @@
 ---
 title: Lorentz grubu
 source: content/G2-classical-geometry/10-hyperboloid/03-hyb-lorentz-group.md
-source_hash: "a2b6a974"
+source_hash: "2e4ee4ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Kürenin hareketleri ortogonal matrislerdir. $\mathbf{H}^2$'nin hareketleri ise 
 
 ::: definition def:hyb-lorentz-group (Lorentz grubu)
 $A^{\mathsf{T}} J A = J$ koşulunu sağlayan gerçek $3 \times 3$ $A$ matrislerinin kümesine **Lorentz grubu** (Lorentz group) denir ve bu küme $\mathrm{O}(2,1)$ ile gösterilir. Bunun $\mathrm{O}^+(2,1)$ alt kümesi, $\mathrm{O}(2,1)$'in $A(\mathbf{H}^2) = \mathbf{H}^2$ olan $A$ matrislerinden oluşur.
+:::
+
+::: lean def:hyb-lorentz-group
 :::
 
 Koşul, bütün $x$ ve $y$ için $\langle A x, A y \rangle = \langle x, y \rangle$ olduğunu söyler. Bundan $\det A = \pm 1$ ve $A^{-1} = J A^{\mathsf{T}} J$ çıkar, dolayısıyla $\mathrm{O}(2,1)$, $\mathrm{GL}(3, \mathbb{R})$'nin bir alt grubudur (@def:grp-general-linear). Bir matris ancak ve ancak $c_i$ sütunları $\langle c_i, c_j \rangle = \langle e_i, e_j \rangle$ koşulunu sağlıyorsa bu gruptadır.
@@ -40,11 +43,17 @@ $x$, $\mathbf{H}^2$ içinde olsun ve $r = d(e_3, x)$ olsun. O zaman bir $\phi$ a
 Bütün $x$ ve $y$ için $d(f(x), f(y)) = d(x, y)$ olan bir $f : \mathbf{H}^2 \to \mathbf{H}^2$ dönüşümüne **hiperbolik izometri** (hyperbolic isometry) denir.
 :::
 
+::: lean def:hyb-isometry
+:::
+
 $\cosh$ fonksiyonu $[0, \infty)$ üzerinde birebir olduğundan, bir $f$ dönüşümü ancak ve ancak her nokta çiftinin formunu koruyorsa bir izometridir. $\mathrm{O}^+(2,1)$'in her matrisi bir izometri verir.
 
 ::: definition def:hyb-reflection (Hiperbolik yansıma)
 $n$ bir birim normal olsun. $L_n$'ye göre **hiperbolik yansıma** (hyperbolic reflection) şu dönüşümdür:
 $$r_n(x) = x - 2 \langle x, n \rangle n.$$
+:::
+
+::: lean def:hyb-reflection
 :::
 
 Bu, standart iç çarpım yerine Lorentz formunun kullanıldığı @def:sph-reflection tanımıdır. Matrisi, bir Householder yansımasında olduğu gibi (@def:householder-reflection), $I - 2 n n^{\mathsf{T}} J$'dir. Formu koruduğunu açarak kontrol edin:

@@ -1,7 +1,7 @@
 ---
 title: "Diskriminantlar ve karakterler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/02-qfld-character.md
-source_hash: "b578af1d"
+source_hash: "7eb23251"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ d = \begin{cases} 4m & \text{eğer } m \equiv 2, 3 \pmod 4, \\ m & \text{eğe
 
 ::: definition def:qfld-fundamental (Temel diskriminant)
 Bir kuadratik cismin diskriminantına **temel diskriminant** (fundamental discriminant) denir. Demek ki iki türden birinde olan bir $d \neq 1$ tam sayısıdır: $d \equiv 1 \pmod 4$ karesizdir, ya da $m$ karesiz ve $m \equiv 2, 3 \pmod 4$ olmak üzere $d = 4m$'dir.
+:::
+
+::: lean def:qfld-fundamental
 :::
 
 Her iki durumda da $K = \mathbb{Q}(\sqrt d)$'dir, dolayısıyla $d$, $K$'yi belirler. Şunlar da geçerlidir:
@@ -41,6 +44,9 @@ Tek sayı olan bir $q \mid d$ asalının çarpanı $q^*$ olmalıdır. $e$, bu $q
 Diskriminantı $d$ olan bir **kuadratik cismin karakteri** (character of a quadratic field), pozitif tam sayılar üzerinde, $\chi_d(1) = 1$ ve $\chi_d(nn') = \chi_d(n)\chi_d(n')$ olan ve $p$ asallarındaki değerleri şunlar olan $\chi_d$ fonksiyonudur:
 $$ \chi_d(p) = \begin{cases} 1 & \text{eğer } p \text{ şu cisimde parçalanıyorsa: } K, \\ -1 & \text{eğer } p \text{ atıl ise}, \\ 0 & \text{eğer } p \text{ dallanıyorsa}. \end{cases} $$
 Ona $d$'nin **Kronecker sembolü** (Kronecker symbol) de denir.
+:::
+
+::: lean def:qfld-character
 :::
 
 Tanım asallara birbiri ardına bakar. Karşılıklılık onu bir tabloya dönüştürür. Asal diskriminantlar için, $n$ pozitif tam sayıları üzerinde $\nu$ fonksiyonlarını Jacobi sembolleriyle tanımlarız:
