@@ -1,18 +1,18 @@
 ---
-title: Çapraz çarpımlar
+title: Çaprazlanmış çarpımlar
 source: content/A6-modules/13-central-simple-algebras/08-csa-crossed-products.md
 source_hash: "4c8560e8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
-## Çapraz çarpımlar {#sec:csa-link-a5 link=A5}
+## Çaprazlanmış çarpımlar {#sec:csa-link-a5 link=A5}
 
-Bu isteğe bağlı kısım Galois teorisine bağlanır. A5, sonlu bir [[galois-extension|Galois genişlemesi]] olan $L/k$ genişlemesini [[galois-group|Galois grubu]] $G$ üzerinden inceler. Böyle bir genişleme, $L$'yi maksimal alt cisim olarak içeren merkezî basit cebirler kurar. Brauer, Hasse ve Noether'in ve Albert'in bir teoremi gereğince $\mathbb{Q}$'nun sonlu bir genişlemesi üzerindeki her merkezî bölme cebiri bir devirli cebirdir, özel olarak bir çapraz çarpımdır [@brauerhassenoether1932]. Bu kısım olguları verir; A10 bunları Galois kohomolojisiyle ispatlar.
+Bu isteğe bağlı kısım Galois teorisine bağlanır. A5, sonlu bir [[galois-extension|Galois genişlemesi]] olan $L/k$ genişlemesini [[galois-group|Galois grubu]] $G$ üzerinden inceler. Böyle bir genişleme, $L$'yi maksimal alt cisim olarak içeren merkezî basit cebirler kurar. Brauer, Hasse ve Noether'in ve Albert'in bir teoremi gereğince $\mathbb{Q}$'nun sonlu bir genişlemesi üzerindeki her merkezî bölme cebiri bir devirli cebirdir, özel olarak bir çaprazlanmış çarpımdır [@brauerhassenoether1932]. Bu kısım olguları verir; A10 bunları Galois kohomolojisiyle ispatlar.
 
-**Çapraz çarpımlar.** $L/k$, grubu $G$ olan $n$ dereceli bir Galois genişlemesi olsun. $c : G \times G \to L^\times$ fonksiyonu şu koşulu sağlasın:
+**Çaprazlanmış çarpımlar.** $L/k$, grubu $G$ olan $n$ dereceli bir Galois genişlemesi olsun. $c : G \times G \to L^\times$ fonksiyonu şu koşulu sağlasın:
 $$ c(\sigma, \tau)\, c(\sigma\tau, \rho) = \sigma\bigl(c(\tau, \rho)\bigr)\, c(\sigma, \tau\rho) \quad \text{şu elemanların her biri için: } \sigma, \tau, \rho \in G . $$ {#eq:csa-cocycle}
-$(L, G, c)$ çapraz çarpımı, her $\sigma \in G$ için bir $u_\sigma$ elemanından oluşan bir tabanı olan, $L$ üzerindeki vektör uzayıdır; çarpımı şöyle verilir:
+$(L, G, c)$ çaprazlanmış çarpımı, her $\sigma \in G$ için bir $u_\sigma$ elemanından oluşan bir tabanı olan, $L$ üzerindeki vektör uzayıdır; çarpımı şöyle verilir:
 $$ u_\sigma\, x = \sigma(x)\, u_\sigma \quad (x \in L), \qquad u_\sigma u_\tau = c(\sigma, \tau)\, u_{\sigma\tau} . $$
 @eq:csa-cocycle koşulu $(u_\sigma u_\tau) u_\rho = u_\sigma (u_\tau u_\rho)$ olduğunu söyler. $(L, G, c)$ cebiri $k$ üzerinde $n$ dereceli merkezî basit bir cebirdir ve $L$ bir maksimal alt cisimdir. $b_\sigma \in L^\times$ olmak üzere $b_\sigma u_\sigma$ yeni tabanı aynı cebiri verir ve $c$'yi değiştirir. Bu değişim farkıyla $c$ fonksiyonları $H^2(G, L^\times)$ kohomoloji grubunu oluşturur. $\operatorname{Br}(k)$ içinde $L$'nin parçaladığı sınıflar, $\operatorname{Br}(L/k)$ alt grubunu oluşturur ve $[(L, G, c)] \leftrightarrow [c]$ bir $\operatorname{Br}(L/k) \cong H^2(G, L^\times)$ izomorfizmasıdır.
 

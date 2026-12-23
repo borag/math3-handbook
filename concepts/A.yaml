@@ -9049,6 +9049,7 @@
   forms:
     en: [enough projectives, enough injective objects]
     vi: [đủ vật xạ ảnh]
+    tr: [yeterince projektif nesne, yeterince injektif nesnesi, yeterince projektif nesnesi]
   home: A10/03-resolutions/02-resl-objects
   prerequisites: [injective-object, projective-object]
   mathlib: CategoryTheory.EnoughInjectives
@@ -9262,7 +9263,7 @@
   term:
     en: universal coefficient theorem for complexes
     vi: định lý hệ số phổ dụng cho phức
-    tr: kompleksler için evrensel katsayılar teoremi
+    tr: kompleksler için evrensel katsayı teoremi
   forms:
     en: [universal coefficient theorems for complexes]
     vi: [các định lý hệ số phổ dụng cho phức]
@@ -9864,6 +9865,7 @@
   forms:
     en: [K-injective complexes, K-injective, K-projective complex, K-projective complexes, K-projective]
     vi: [các phức K-nội xạ, phức K-xạ ảnh, các phức K-xạ ảnh]
+    tr: [K-injektif kompleksler, K-projektif kompleks, K-projektif kompleksler]
   home: A10/12-derived-categories/05-dcat-unbounded
   prerequisites: [acyclic-complex, hom-complex]
   mathlib: CochainComplex.IsKInjective

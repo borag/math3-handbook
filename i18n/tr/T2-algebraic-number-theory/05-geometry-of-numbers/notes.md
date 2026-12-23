@@ -16,7 +16,7 @@ Minkowski formların yerine hacimleri koydu. 1891'de, @sec:geon-opening kısmın
 
 Blichfeldt, artık alışılmış ilk adım olan lemmayı buldu [@blichfeldt1914]. Onu, bir bölgenin uygun bir ötelemeden sonra örttüğü kafes noktalarının sayısı için ifade eder.
 
-## Nereye götürür
+## Buradan nereye
 
 Bölüm 6, @thm:geon-small-element teoremini sınıf grubuyla birleştirir. O zaman her sınıf, normu en çok $M_K$ olan bir ideal içerir, dolayısıyla sınıf grubu sonludur. Bölüm 7, birimler bulmak için, @sec:geon-hermite kısmındaki gibi hacmi sabit olan ve bir yönde uzun olan kutular kullanır. Bölüm 10, $2^{-r_2}\sqrt{\lvert d_K \rvert}$ eş hacmiyle $K$'nin zeta fonksiyonunun rezidüsünde yeniden karşılaşır, çünkü @exr:geon-circle alıştırmasındaki gibi büyük bir dışbükey cisimdeki kafes noktalarını sayar.
 

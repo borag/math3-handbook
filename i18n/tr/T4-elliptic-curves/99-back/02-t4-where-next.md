@@ -10,7 +10,7 @@ Artık bir kübik eğri üzerindeki noktaları toplayabilir ve bu noktaların bi
 
 ## T16 Eliptik Eğrilerin Aritmetiği
 
-Bölüm 5, rankları $\mathbb{Q}$ üzerinde 2-iniş ile hesapladı ve yöntemin başarısız olduğu Ш grubuyla karşılaştı. T16, iniş yöntemini herhangi bir sayı cismi üzerinde yapar; Selmer grubunu ve zayıf Mordell-Weil teoremini tam olarak ele alır. Formal grupları, bir eğrinin bir asalda indirgenmesini ve minimal model için Tate algoritmasını ekler. Bu kitabın yanında T6 Sınıf Cisim Teorisi'ni de gerektirir.
+Bölüm 5, rankları $\mathbb{Q}$ üzerinde 2-iniş ile hesapladı ve yöntemin başarısız olduğu Ш grubuyla karşılaştı. T16, iniş yöntemini herhangi bir sayı cismi üzerinde yapar; Selmer grubunu ve zayıf Mordell-Weil teoremini tam olarak ele alır. Formal grupları, bir eğrinin bir asalda indirgenmesini ve minimal model için Tate algoritmasını ekler. Bu kitabın yanında T6 Sınıf Cisimleri Teorisi'ni de gerektirir.
 
 ## T12 Galois Temsilleri
 

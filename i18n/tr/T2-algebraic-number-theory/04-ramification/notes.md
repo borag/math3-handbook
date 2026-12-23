@@ -12,7 +12,7 @@ Kummer, idealler ortada yokken $\mathbb{Q}(\zeta_p)$'deki asalları çarpanları
 
 Hilbert 1894'te bir Galois genişlemesinin asallarını, grubunun alt gruplarıyla inceledi [@hilbert1894a]. Ayrışma grubu ve eylemsizlik grubu adları, onun *Zerlegungsgruppe* ve *Trägheitsgruppe* sözcüklerinin çevirileridir ve o, bunları 1897 tarihli raporunda yeniden kullandı [@hilbert1897]. Frobenius, devir tiplerinin yoğunlukları üzerine teoremini 1896'da yayımladı [@frobenius1896]. Chebotarev eşlenik sınıfları için olan biçimi ispatladı [@chebotarev1926].
 
-## Nereye götürür
+## Buradan nereye
 
 Bölüm 5, $\mathbb{Q}$'dan başka bir cismin dallanan bir asalı olduğunu gösterir. Bölüm 8, @prop:ramk-quadratic önermesindeki kuralı $p$'nin tek bir fonksiyonuyla, cismin karakteriyle yazar. Bölüm 9, @thm:ramk-cyclotomic teoremini siklotomik cisimlerin aritmetiği için kullanır, Bölüm 10 ise bütün asalların biçimlerini bir çarpıma, $K$'nin zeta fonksiyonuna dönüştürür. Herhangi bir sayı cisminin değişmeli bir genişlemesinde hangi asalların tam parçalandığı sorusu, sınıf cismi teorisinin konusudur.
 

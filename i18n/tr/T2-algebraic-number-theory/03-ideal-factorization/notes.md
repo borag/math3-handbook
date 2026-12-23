@@ -12,7 +12,7 @@ Kummer, mertebesi asal olan bir birim kökten kurulan tam sayılarla çalıştı
 
 Dedekind ideal sayıların yerine sahici sayıların kümelerini koydu. Dirichlet'nin derslerine 1871'de yazdığı ek, idealleri her cebirsel sayı cismi için tanıtır [@dedekind1871]. 1877 tarihli inceleme, teoriyi $a + b\sqrt{-5}$ sayılarıyla açıklar [@dedekind1877]; bunu Stillwell çevirdi [@dedekind1996]. 1882'de Dedekind ve Weber, bir değişkenli cebirsel fonksiyonların teorisini aynı ideallerle kurdu [@dedekindweber1882]. Bu, A7'deki ortak teorinin kaynaklarından biridir. Carlitz'in, en çok iki sınıfı olan cisimleri karakterize etmesi 1960'tandır [@carlitz1960].
 
-## Nereye götürür
+## Buradan nereye
 
 Bölüm 4, her $p$ asal sayısı için $p\mathcal{O}_K$'yi çarpanlarına ayırır ve $L$'nin asallarının $K$'nin asallarının üstünde nasıl bulunduğunu söyler. Bölüm 6, her $K$ için $\operatorname{Cl}(K)$'nin sonlu olduğunu ispatlar, onu birçok cisim için hesaplar ve @sec:idfn-equations kısmındaki denklemleri yeniden ele alır. Bölüm 8, kuadratik bir cismin sınıflarını ikili kuadratik formlarla ilişkilendirir ve @fig:idfn-classes içindeki iki sırayı açıklar. Bölüm 9 Kummer'in halkalarına geri döner, Bölüm 10 ise idealleri normlarına göre sayar.
 
