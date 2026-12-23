@@ -1,7 +1,7 @@
 ---
 title: Logic cổ điển và điều khiển
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "cae8a6d6"
+source_hash: "ea626f95"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Theo lối cổ điển $\neg\neg A$ và $A$ là tương đương, nhưng theo l
 **Phép dịch âm** $A^{\mathrm{N}}$ của một công thức $A$ được định nghĩa bằng quy nạp theo $A$:
 $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
 Với một tập $\Gamma$ các công thức, $\Gamma^{\mathrm{N}}$ là tập các bản dịch của các công thức của nó.
+:::
+
+::: lean def:cuho-negative
 :::
 
 Phép dịch giữ nguyên $\wedge$ và $\to$ và không có $\vee$ trong kết quả. Một phép tuyển trở thành phát biểu rằng hai vế không thể cùng bị bác bỏ, đó là nghĩa cổ điển của $\vee$ mà không khẳng định vế nào đúng. Vì $\neg A$ là $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel và Gentzen tìm ra phép dịch một cách độc lập năm 1933 [@sorensen2006]. Gói tính nó:
@@ -54,6 +57,9 @@ Bằng quy nạp theo $A$. Ta dùng ba sự kiện có hạng thức ngắn: $\v
 Với một biến, $p^{\mathrm{N}} = \neg\neg p$ là một phủ định, và mọi phủ định $\neg C$ đều ổn định theo sự kiện thứ nhất, với $\neg\neg\neg\neg p \to \neg\neg p$ là trường hợp $C = \neg p$. Bản dịch của một phép tuyển cũng là một phủ định, nên nó ổn định. Với $\bot$, hạng thức $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ có kiểu $\neg\neg\bot \to \bot$. Với $A \wedge B$, từ $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$ sự kiện thứ hai cho $\neg\neg A^{\mathrm{N}}$ và $\neg\neg B^{\mathrm{N}}$, và giả thiết quy nạp cho $A^{\mathrm{N}}$ và $B^{\mathrm{N}}$. Với $A \to B$, từ $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ và $A^{\mathrm{N}}$ sự kiện thứ ba cho $\neg\neg B^{\mathrm{N}}$, và giả thiết quy nạp cho $B^{\mathrm{N}}$; sau đó ${\to}\mathrm{I}$ cho phép kéo theo.
 :::
 
+::: lean lem:cuho-stable
+:::
+
 ::: proposition prop:cuho-double-negation (Phép dịch phủ định kép)
 $\Gamma \vdash A$ trong logic cổ điển khi và chỉ khi $\Gamma^{\mathrm{N}} \vdash_{\mathrm{i}} A^{\mathrm{N}}$.
 :::
@@ -70,17 +76,20 @@ ${\vee}\mathrm{E}$: ta có $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}})
 RAA: ta có $\bot$ từ $\Gamma$ cùng với $\neg A$, nên theo giả thiết quy nạp có $\bot$ từ $\Gamma^{\mathrm{N}}$ cùng với $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Khi đó ${\to}\mathrm{I}$ cho $\neg\neg A^{\mathrm{N}}$, và @lem:cuho-stable cho $A^{\mathrm{N}}$.
 :::
 
+::: lean prop:cuho-double-negation
+:::
+
 Mệnh đề nhúng logic cổ điển vào logic trực giác: một định lý cổ điển $A$ trở thành định lý trực giác $A^{\mathrm{N}}$, và không mất gì cả. Một hệ quả: nếu logic cổ điển chứng minh được $\bot$, thì logic trực giác sẽ chứng minh được $\bot^{\mathrm{N}} = \bot$, điều mà @prop:cuho-consistency loại trừ. Vậy định lý chuẩn hóa cũng chứng minh logic cổ điển là phi mâu thuẫn.
 
 `TestNegative` kiểm tra mệnh đề trên 300 công thức ngẫu nhiên có $\vee$: bản dịch có một hạng thức, theo cuộc tìm kiếm của @sec:cuho-inhabitation, đúng khi công thức là một hằng đúng. Theo định lý đầy đủ của F2 (@thm:psc-completeness), một hằng đúng là một công thức có một phép suy dẫn cổ điển.
 
 ## Chứng minh cổ điển là điều khiển
 
-Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế, nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$; nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển: `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
+Một hạng thức chứng minh của $\neg\neg A \to A$ sẽ biến một hàm $k$ có kiểu $\neg A \to \bot$ thành một chứng minh của $A$. Trong phép tính λ không có hạng thức nào như thế, nhưng các ngôn ngữ lập trình có một phép toán thuộc loại này. Trong Scheme, `call/cc f` gọi $f$ với phần tiếp diễn hiện tại, tức là phần còn lại của tính toán, làm một đối số $k$. Nếu $f$ gọi $k$ với một giá trị $a$, tính toán nhảy ngược lại và đi tiếp như thể `call/cc f` đã trả về $a$. Griffin nhận thấy rằng trong một ngôn ngữ có kiểu với phép toán này, các kiểu của các toán tử điều khiển là các luật cổ điển. Toán tử `call/cc` có kiểu $((A \to B) \to A) \to A$ của luật Peirce, và toán tử $\mathcal{C}$ của Felleisen có kiểu $\neg\neg A \to A$ [@griffin1990].
 
 ## Lean làm gì
 
-Logic của Lean là cổ điển, nhưng lý thuyết kiểu của nó không được thay đổi để cho các chứng minh cổ điển một cách tính toán. Luật bài trung là `Classical.em : ∀ (p : Prop), p ∨ ¬p`, một định lý mà Lean chứng minh từ tiên đề `Classical.choice` cùng với `propext` và `Quot.sound`, bằng lập luận của Diaconescu (@prop:tac-em-from-choice); Chương 12 cho chứng minh. Quy tắc RAA là `Classical.byContradiction : (¬p → False) → p`, mà Lean chứng minh từ cùng các tiên đề đó. Các hạng thức này không tính toán. Một tiên đề là một hằng có một kiểu và không có định nghĩa, và một hạng thức dùng nó bị kẹt khi Lean rút gọn nó: không có bước nào cho `Classical.choice`, như không có bước nào cho $\operatorname{abort}$ áp dụng cho một biến.
+Logic của Lean là cổ điển, nhưng lý thuyết kiểu của nó không được thay đổi để cho các chứng minh cổ điển một cách tính toán. Luật bài trung là `Classical.em : ∀ (p : Prop), p ∨ ¬p`, một định lý mà Lean chứng minh từ tiên đề `Classical.choice` cùng với `propext` và `Quot.sound`, bằng lập luận của Diaconescu (@prop:tac-em-from-choice); Chương 12 cho chứng minh. Quy tắc RAA là `Classical.byContradiction : (¬p → False) → p`, mà Lean chứng minh từ cùng các tiên đề đó. Các hạng thức này không tính toán. Một tiên đề là một hằng có một kiểu và không có định nghĩa. Một hạng thức dùng nó bị kẹt khi Lean rút gọn nó: không có bước nào cho `Classical.choice`, như không có bước nào cho $\operatorname{abort}$ áp dụng cho một biến.
 
 Lean theo dõi điều này. Với chứng minh của luật Peirce bằng cách xét các trường hợp của `Classical.em`,
 

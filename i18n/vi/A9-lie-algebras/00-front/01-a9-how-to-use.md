@@ -1,12 +1,12 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A9-lie-algebras/00-front/01-a9-how-to-use.md
-source_hash: "ec490990"
+source_hash: "f18ca31c"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy lấy ba ma trận $e = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$, $h = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ và $f = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$. Các hoán tử của chúng là $[h, e] = 2e$, $[h, f] = -2f$ và $[e, f] = h$. Ba quy tắc này quyết định mọi môđun hữu hạn chiều của đại số $\mathfrak{sl}_2$ mà các ma trận này sinh ra. Có đúng một môđun bất khả quy trong mỗi số chiều $m + 1$, và trên môđun đó $h$ có các giá trị riêng $m, m - 2, \dots, -m$. Trong $\mathfrak{sl}_3$ các ma trận chéo đóng vai trò của $h$. Các giá trị riêng của chúng trên sáu ma trận đơn vị ngoài đường chéo là sáu đỉnh của một lục giác đều, hệ nghiệm $A_2$. Cuốn sách này chứng minh rằng mọi đại số Lie nửa đơn trên $\mathbb{C}$ đến từ một hình như vậy, và rằng các hình này không nhiều. @fig:a9-chapter-graph cho thấy mười hai chương của cuốn sách và cách chúng phụ thuộc vào nhau.
+Hãy lấy ba ma trận $e = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$, $h = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ và $f = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$. Các hoán tử của chúng là $[h, e] = 2e$, $[h, f] = -2f$ và $[e, f] = h$. Ba quy tắc này quyết định mọi môđun hữu hạn chiều của đại số $\mathfrak{sl}_2$ mà các ma trận này sinh ra. Có đúng một môđun bất khả quy trong mỗi số chiều $m + 1$, và trên môđun đó $h$ có các trị riêng $m, m - 2, \dots, -m$. Trong $\mathfrak{sl}_3$ các ma trận chéo đóng vai trò của $h$. Các trị riêng của chúng trên sáu ma trận đơn vị ngoài đường chéo là sáu đỉnh của một lục giác đều, hệ nghiệm $A_2$. Cuốn sách này chứng minh rằng mọi đại số Lie nửa đơn trên $\mathbb{C}$ đến từ một hình như vậy, và rằng các hình này không nhiều. @fig:a9-chapter-graph cho thấy mười hai chương của cuốn sách và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:a9-chapter-graph {fig=a9-front-chapter-graph width=0.95}
 Mười hai chương của cuốn sách này trong năm phần, với tên rút gọn. Mỗi hộp ghi tên phần của nó, và các hộp của mỗi phần có cùng một màu. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên đến nó.
@@ -16,7 +16,7 @@ Mười hai chương của cuốn sách này trong năm phần, với tên rút 
 
 Một đại số Lie là một không gian vectơ với một phép nhân, gọi là móc, song tuyến tính, thay phiên và thỏa mãn đồng nhất thức Jacobi. Mọi không gian ma trận đóng với hoán tử $[x, y] = xy - yx$ là một đại số Lie, và $\mathbb{R}^3$ với tích có hướng cũng vậy. Không gian tiếp xúc tại phần tử đơn vị của một nhóm ma trận là một đại số Lie.
 
-Nửa đầu của cuốn sách là lý thuyết cấu trúc. Một đại số nửa đơn trên $\mathbb{C}$ có một dạng Killing không suy biến và một đại số con Cartan, tác động lên phần còn lại bằng các ma trận chéo giao hoán với nhau. Các giá trị riêng của tác động này là các nghiệm. Chúng tạo thành một hệ nghiệm, và một hệ nghiệm có một mã ngắn, sơ đồ Dynkin của nó. Có bốn họ sơ đồ vô hạn, $A_n$, $B_n$, $C_n$ và $D_n$, và năm sơ đồ ngoại lệ, $E_6$, $E_7$, $E_8$, $F_4$ và $G_2$. Vì vậy các đại số Lie nửa đơn trên $\mathbb{C}$ nằm trong một danh sách vừa trên một trang.
+Nửa đầu của cuốn sách là lý thuyết cấu trúc. Một đại số nửa đơn trên $\mathbb{C}$ có một dạng Killing không suy biến và một đại số con Cartan, tác động lên phần còn lại bằng các ma trận chéo giao hoán với nhau. Các trị riêng của tác động này là các nghiệm. Chúng tạo thành một hệ nghiệm, và một hệ nghiệm có một mã ngắn, sơ đồ Dynkin của nó. Có bốn họ sơ đồ vô hạn, $A_n$, $B_n$, $C_n$ và $D_n$, và năm sơ đồ ngoại lệ, $E_6$, $E_7$, $E_8$, $F_4$ và $G_2$. Vì vậy các đại số Lie nửa đơn trên $\mathbb{C}$ nằm trong một danh sách vừa trên một trang.
 
 Nửa sau là lý thuyết môđun. Theo định lý Weyl, mọi môđun hữu hạn chiều của một đại số nửa đơn trên $\mathbb{C}$ là tổng trực tiếp của các môđun bất khả quy. Mỗi môđun bất khả quy có một trọng cao nhất. Công thức đặc trưng Weyl cho số chiều của mỗi không gian trọng của nó, và công thức số chiều Weyl cho số chiều của nó dưới dạng một tích trên các nghiệm dương.
 
@@ -100,7 +100,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Phần lõi, cho mọi bạn đọc: các Chương 1 đến 6.
 - Lộ trình đến cột mốc, và đến A11 Nhóm đại số và A19 Biểu diễn quiver: phần lõi, rồi các Chương 7, 8 và 9. Mục 9.7 phát biểu thế nào là một đại số Lie cho bởi phần tử sinh và hệ thức, và Mục 10.6 dựng đại số Lie tự do đứng sau nó.
-- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7, 8, 10, 11 và 12. Các Mục 11.2, 11.7 và 12.7 dẫn các ma trận Cartan và các kiểu ngoại lệ của Chương 9, có trong các bảng của Mục 9.2.
+- Lộ trình đến G12 Nhóm Lie: phần lõi, rồi các Chương 7, 8, 10, 11 và 12. Mục 12.7 dùng năm kiểu ngoại lệ và cách đánh số các nghiệm đơn của chúng trong Chương 9. Hình đầu tiên của Chương 9 cho thấy cả hai.
 - Lộ trình đến A20 Đại số Kac-Moody, F25 Phạm trù tensor, A28 Hạng tensor và C14 Cơ học lượng tử: các Chương 1 đến 12, theo thứ tự.
 - Lộ trình cho bạn đọc muốn học lý thuyết của $\mathfrak{sl}_2$ trước: các Chương 1 và 2, rồi các Mục 10.1 đến 10.5 về đại số bao phổ dụng của $\mathfrak{sl}_2$.
 - Một khóa học một học kỳ: các Chương 1 đến 7.

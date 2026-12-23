@@ -1,7 +1,7 @@
 ---
 title: Hàm khối xác suất đồng thời, mật độ đồng thời và phân phối biên
 source: content/P1-probability/07-joint-distributions/02-jd-joint-densities.md
-source_hash: "e6d1748b"
+source_hash: "1cd018c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tung một đồng xu cân đối ba lần. Gọi $X$ là số mặt ngửa tron
 ::: definition def:jd-joint-pmf (Hàm khối xác suất đồng thời)
 Một vectơ ngẫu nhiên $(X, Y)$ là rời rạc nếu nó nhận giá trị trong một tập đếm được $S \subseteq \mathbb{R}^2$. **Hàm khối xác suất đồng thời** của nó là
 $$ p_{X,Y}(x, y) = \mathbb{P}(X = x, \ Y = y) , \qquad (x, y) \in \mathbb{R}^2 . $$
+:::
+
+::: lean def:jd-joint-pmf
 :::
 
 Cặp này rời rạc khi và chỉ khi $X$ và $Y$ rời rạc: nếu $X$ nhận giá trị trong $S_1$ và $Y$ trong $S_2$ thì $(X, Y)$ nhận giá trị trong tập đếm được $S_1 \times S_2$. Hàm khối xác suất đồng thời không âm, bằng 0 ngoài $S$, và các giá trị của nó có tổng bằng 1 theo tính cộng tính đếm được. Với một tập $B$ của mặt phẳng,
@@ -28,6 +31,9 @@ Hàm khối xác suất đồng thời của $X$, số mặt ngửa trong hai l�
 
 ::: definition def:marginal (Phân phối biên)
 Cho $(X, Y)$ là một vectơ ngẫu nhiên. Phân phối của $X$ và phân phối của $Y$ là các **phân phối biên** của $(X, Y)$. Tương tự, các phân phối biên của $(X_1, \ldots, X_n)$ là các phân phối của các tọa độ $X_i$.
+:::
+
+::: lean def:marginal
 :::
 
 ::: proposition prop:jd-marginal-pmf (Hàm khối xác suất biên)
@@ -48,12 +54,15 @@ Trong ví dụ đồng xu, $p_X = (\frac14, \frac12, \frac14)$ trên $\{0, 1, 2\
 
 Với một điểm trong một miền của mặt phẳng, như phi tiêu của @sec:jd-random-vectors, một bảng không dùng được: mỗi điểm riêng lẻ có xác suất 0. Như với một biến, ta dùng một mật độ, lần này là một hàm hai biến, và tính xác suất như thể tích dưới đồ thị của nó.
 
-Ta cần tích phân bội hai, từ N2, Chương 10. Một hàm $f$ trên mặt phẳng là liên tục từng khúc nếu nó liên tục ngoại trừ trên hữu hạn đường thẳng và đồ thị của các hàm liên tục. Với một hàm $f \ge 0$ như vậy và một miền $B$ giới hạn bởi các đường cong như vậy, tích phân bội hai $\iint_B f(x, y) \, dx \, dy$ là thể tích dưới đồ thị của $f$ trên $B$. Nó là một tích phân lặp theo thứ tự nào cũng được, kể cả khi $B$ không bị chặn, và cho phép giá trị $\infty$. Ta chỉ dùng điều này cho $f \ge 0$ hoặc cho các tích phân hội tụ tuyệt đối.
+Ta cần tích phân bội hai. Ở đây bạn không cần lý thuyết của chúng. Bạn chỉ cần tính tích phân trên một miền bằng hai tích phân một biến, cái này sau cái kia, còn N2, Chương 10 cho các chứng minh. Một hàm $f$ trên mặt phẳng là liên tục từng khúc nếu nó liên tục ngoại trừ trên hữu hạn đường thẳng và đồ thị của các hàm liên tục. Với một hàm $f \ge 0$ như vậy và một miền $B$ giới hạn bởi các đường cong như vậy, tích phân bội hai $\iint_B f(x, y) \, dx \, dy$ là thể tích dưới đồ thị của $f$ trên $B$. Để tính nó, ta cố định $x$ và lấy tích phân theo $y$, rồi lấy tích phân kết quả theo $x$. Thứ tự kia cho cùng một giá trị. Điều này cũng đúng khi $B$ không bị chặn, và cho phép giá trị $\infty$. Ta chỉ dùng điều này cho $f \ge 0$ hoặc cho các tích phân hội tụ tuyệt đối.
 
 ::: definition def:joint-density (Mật độ đồng thời)
 Một **mật độ đồng thời** của một vectơ ngẫu nhiên $(X, Y)$ là một hàm liên tục từng khúc $f : \mathbb{R}^2 \to [0, \infty)$ sao cho
 $$ \mathbb{P}(a < X \le b, \ c < Y \le d) = \int_a^b \!\! \int_c^d f(x, y) \, dy \, dx $$
 với mọi $a < b$ và $c < d$. Ta viết $f_{X,Y}$ cho một mật độ đồng thời của $(X, Y)$. Mật độ đồng thời của $(X_1, \ldots, X_n)$ được định nghĩa tương tự với các hình hộp trong $\mathbb{R}^n$.
+:::
+
+::: lean def:joint-density
 :::
 
 Từ các hình chữ nhật ta có được các miền khác. Cho $B$ là một miền giới hạn bởi hữu hạn đường thẳng và đồ thị. Khi đó
@@ -74,6 +83,9 @@ là các mật độ của $X$ và $Y$, tại mỗi điểm mà các tích phân
 Biến cố $\{X \le x\}$ là $\{(X, Y) \in B\}$ với nửa mặt phẳng $B = (-\infty, x] \times \mathbb{R}$. Tính thể tích trên $B$ như một tích phân lặp với tích phân theo $y$ ở bên trong:
 $$ F_X(x) = \iint_B f = \int_{-\infty}^{x} \Big( \int_{-\infty}^{\infty} f(u, y) \, dy \Big) du = \int_{-\infty}^{x} f_X(u) \, du . $$
 Đây là định nghĩa của mật độ (@def:density). Chứng minh cho $Y$ tương tự, với tích phân theo $x$ ở bên trong.
+:::
+
+::: lean prop:jd-marginal-density
 :::
 
 ::: example ex:jd-x-plus-y (Một mật độ trên hình vuông)
@@ -109,6 +121,9 @@ $$ \mathbb{E}[g(X, Y)] = \iint_{\mathbb{R}^2} g(x, y) \, f(x, y) \, dx \, dy . $
 
 ::: proof
 Phần 1 có chứng minh giống hệt phần 1 của @thm:lotus: gom các điểm $(x, y)$ của $S$ theo giá trị của $g$. Phần 2 được chứng minh trong N6. Với một hàm $g$ nhận hữu hạn giá trị $v_k$ trên các miền $B_k$, nó suy ra từ $\mathbb{P}(g(X, Y) = v_k) = \iint_{B_k} f$.
+:::
+
+::: lean thm:jd-lotus
 :::
 
 Chẳng hạn, với mật độ $x + y$ của @ex:jd-x-plus-y, $\mathbb{E}[XY] = \int_0^1 \int_0^1 xy(x + y) \, dy \, dx = 2 \int_0^1 \int_0^1 x^2 y \, dy \, dx = \frac13$.

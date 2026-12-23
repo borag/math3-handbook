@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: 14f3c9b8
+source_hash: "f85f3c37"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,15 +26,18 @@ Một vectơ chuẩn tắc trong $\mathbb{R}^k$ là một vectơ $\mathbf{Z} = (
 Một vectơ ngẫu nhiên $\mathbf{X}$ trong $\mathbb{R}^p$ có **phân phối chuẩn nhiều chiều** nếu $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với một vectơ $\boldsymbol{\mu}$ trong $\mathbb{R}^p$, một ma trận $A$ cỡ $p \times k$ và một vectơ chuẩn tắc $\mathbf{Z}$ trong $\mathbb{R}^k$. Với $\Sigma = AA^{\mathsf T}$, ta viết $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$.
 :::
 
+::: lean def:sdist-mvn
+:::
+
 Theo @eq:sdist-cov-rule, $\boldsymbol{\mu}$ là kỳ vọng của $\mathbf{X}$ và $\Sigma = A I_k A^{\mathsf T}$ là ma trận hiệp phương sai của nó. Nhiều ma trận $A$ cho cùng một $\Sigma$; hàm sinh mômen cho thấy phân phối chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Với một vectơ ngẫu nhiên, hàm này là $M_{\mathbf{X}}(\mathbf{t}) = \mathbb{E}[e^{\mathbf{t}^{\mathsf T}\mathbf{X}}]$ với $\mathbf{t}$ trong $\mathbb{R}^p$. Đặt $\mathbf{s} = A^{\mathsf T}\mathbf{t}$, để $\mathbf{t}^{\mathsf T} A \mathbf{Z} = \mathbf{s}^{\mathsf T}\mathbf{Z} = \sum_j s_j Z_j$. Các $Z_j$ độc lập, và $\mathbb{E}[e^{sZ_j}] = e^{s^2/2}$ (@prop:mgf-normal), nên
 $$ M_{\mathbf{X}}(\mathbf{t}) = e^{\mathbf{t}^{\mathsf T}\boldsymbol{\mu}} \prod_{j=1}^k e^{s_j^2 / 2} = \exp\Big(\mathbf{t}^{\mathsf T}\boldsymbol{\mu} + \frac12 \mathbf{t}^{\mathsf T}\Sigma\mathbf{t}\Big) , $$ {#eq:sdist-mvn-mgf}
 vì $\sum_j s_j^2 = \mathbf{s}^{\mathsf T}\mathbf{s} = \mathbf{t}^{\mathsf T}AA^{\mathsf T}\mathbf{t}$. Hàm sinh mômen chỉ phụ thuộc vào $\boldsymbol{\mu}$ và $\Sigma$. Định lý duy nhất (@thm:mgf-uniqueness) đúng cho các vectơ ngẫu nhiên: hai vectơ có hàm sinh mômen hữu hạn và bằng nhau gần $\mathbf{0}$ thì có cùng phân phối. Ta dùng định lý này mà không chứng minh; chứng minh đi qua các hàm đặc trưng trong $\mathbb{R}^p$ [@billingsley1995]. Vậy phân phối $\mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ được định nghĩa tốt.
 
 Mọi ma trận nửa xác định dương $\Sigma$ đều là ma trận hiệp phương sai của một vectơ chuẩn. Định lý phổ (@thm:spectral-real) viết $\Sigma = Q\Lambda Q^{\mathsf T}$ với $Q$ trực giao và $\Lambda$ chéo có các phần tử $\lambda_i \ge 0$. Ma trận $A = Q\Lambda^{1/2}$, với các phần tử $\sqrt{\lambda_i}$ trên đường chéo của $\Lambda^{1/2}$, thỏa $AA^{\mathsf T} = \Sigma$.
 
-## Ánh xạ affine
+## Ánh xạ afin
 
-::: theorem thm:sdist-mvn-affine (Ảnh affine của vectơ chuẩn)
+::: theorem thm:sdist-mvn-affine (Ảnh afin của vectơ chuẩn)
 Cho $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$, cho $B$ là một ma trận cỡ $q \times p$ và cho $\mathbf{c}$ là một vectơ trong $\mathbb{R}^q$. Khi đó
 $$ B\mathbf{X} + \mathbf{c} \sim \mathcal{N}_q(B\boldsymbol{\mu} + \mathbf{c}, \, B\Sigma B^{\mathsf T}) . $$
 Nói riêng, mỗi thành phần $X_i$ có phân phối $\mathcal{N}(\mu_i, \Sigma_{ii})$, và mỗi tổ hợp $\mathbf{a}^{\mathsf T}\mathbf{X}$ có phân phối $\mathcal{N}(\mathbf{a}^{\mathsf T}\boldsymbol{\mu}, \mathbf{a}^{\mathsf T}\Sigma\mathbf{a})$.
@@ -44,7 +47,10 @@ Nói riêng, mỗi thành phần $X_i$ có phân phối $\mathcal{N}(\mu_i, \Sig
 Viết $\mathbf{X} = \boldsymbol{\mu} + A\mathbf{Z}$ với $AA^{\mathsf T} = \Sigma$. Khi đó $B\mathbf{X} + \mathbf{c} = (B\boldsymbol{\mu} + \mathbf{c}) + (BA)\mathbf{Z}$, có dạng của @def:sdist-mvn với ma trận $BA$. Ma trận hiệp phương sai của nó là $BA(BA)^{\mathsf T} = BAA^{\mathsf T}B^{\mathsf T} = B\Sigma B^{\mathsf T}$. Với các trường hợp riêng, lấy $B$ là hàng $\mathbf{e}_i^{\mathsf T}$ hoặc hàng $\mathbf{a}^{\mathsf T}$, với $\mathbf{c} = \mathbf{0}$.
 :::
 
-Định lý nói rằng họ phân phối này đóng với các ánh xạ affine, và các tham số biến đổi theo các quy tắc của @eq:sdist-cov-rule. Với $p = 1$, đó là quy tắc nói rằng $a X + b$ có phân phối chuẩn (@thm:normal-affine).
+::: lean thm:sdist-mvn-affine
+:::
+
+Định lý nói rằng họ phân phối này đóng với các ánh xạ afin, và các tham số biến đổi theo các quy tắc của @eq:sdist-cov-rule. Với $p = 1$, đó là quy tắc nói rằng $a X + b$ có phân phối chuẩn (@thm:normal-affine).
 
 ::: example ex:sdist-two-tests (Bài kiểm tra nào được điểm cao hơn?)
 Điểm của một học sinh ở hai bài kiểm tra là $(X_1, X_2) \sim \mathcal{N}_2(\boldsymbol{\mu}, \Sigma)$ với $\boldsymbol{\mu} = (60, 65)^{\mathsf T}$, các độ lệch chuẩn 10 và 12, và hệ số tương quan 0.6. Vậy $\Sigma$ có các hàng $(100, 72)$ và $(72, 144)$. Xác suất để Minh, một học sinh được chọn ngẫu nhiên, đạt điểm cao hơn ở bài thứ hai là bao nhiêu? Hiệu số là $X_2 - X_1 = \mathbf{a}^{\mathsf T}\mathbf{X}$ với $\mathbf{a} = (-1, 1)^{\mathsf T}$. Theo @thm:sdist-mvn-affine, nó có phân phối chuẩn với kỳ vọng $65 - 60 = 5$ và phương sai
@@ -54,7 +60,7 @@ Vậy $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \
 
 ## Mật độ
 
-Khi $\Sigma$ suy biến, $\mathbf{X}$ nằm trên một không gian con affine thực sự của $\mathbb{R}^p$, và nó không có mật độ. Khi $\Sigma$ xác định dương, nó có mật độ.
+Khi $\Sigma$ suy biến, $\mathbf{X}$ nằm trên một không gian con afin thực sự của $\mathbb{R}^p$, và nó không có mật độ. Khi $\Sigma$ xác định dương, nó có mật độ.
 
 ::: proposition prop:sdist-mvn-density (Mật độ của một vectơ chuẩn)
 Cho $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ với $\Sigma$ xác định dương. Khi đó $\mathbf{X}$ có mật độ

@@ -14,6 +14,9 @@ $$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedg
 For a set $\Gamma$ of formulas, $\Gamma^{\mathrm{N}}$ is the set of the translations of its formulas.
 :::
 
+::: lean def:cuho-negative
+:::
+
 The translation keeps $\wedge$ and $\to$ and has no $\vee$ in its result. A disjunction becomes the statement that the two sides cannot both be refuted, which is the classical meaning of $\vee$ with no claim about which side holds. Since $\neg A$ is $A \to \bot$, $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Gödel and Gentzen found the translation independently in 1933 [@sorensen2006]. The package computes it:
 
 ```go file=examples/F7/cuho/kripke.go region=cuho-negative
@@ -50,6 +53,9 @@ By induction on $A$. We use three facts with short terms: $\vdash_{\mathrm{i}} \
 For a variable, $p^{\mathrm{N}} = \neg\neg p$ is a negation, and every negation $\neg C$ is stable by the first fact, with $\neg\neg\neg\neg p \to \neg\neg p$ as the case $C = \neg p$. The translation of a disjunction is a negation too, so it is stable. For $\bot$, the term $\lambda k{:}\neg\neg\bot.k(\lambda x{:}\bot.x)$ has the type $\neg\neg\bot \to \bot$. For $A \wedge B$, from $\neg\neg(A^{\mathrm{N}} \wedge B^{\mathrm{N}})$ the second fact gives $\neg\neg A^{\mathrm{N}}$ and $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $A^{\mathrm{N}}$ and $B^{\mathrm{N}}$. For $A \to B$, from $\neg\neg(A^{\mathrm{N}} \to B^{\mathrm{N}})$ and $A^{\mathrm{N}}$ the third fact gives $\neg\neg B^{\mathrm{N}}$, and the induction hypothesis gives $B^{\mathrm{N}}$; then ${\to}\mathrm{I}$ gives the implication.
 :::
 
+::: lean lem:cuho-stable
+:::
+
 ::: proposition prop:cuho-double-negation (Double negation translation)
 $\Gamma \vdash A$ in classical logic if and only if $\Gamma^{\mathrm{N}} \vdash_{\mathrm{i}} A^{\mathrm{N}}$.
 :::
@@ -66,17 +72,20 @@ ${\vee}\mathrm{E}$: we have $\neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}
 RAA: we have $\bot$ from $\Gamma$ with $\neg A$, so by the induction hypothesis $\bot$ from $\Gamma^{\mathrm{N}}$ with $(\neg A)^{\mathrm{N}} = \neg A^{\mathrm{N}}$. Then ${\to}\mathrm{I}$ gives $\neg\neg A^{\mathrm{N}}$, and @lem:cuho-stable gives $A^{\mathrm{N}}$.
 :::
 
+::: lean prop:cuho-double-negation
+:::
+
 The proposition embeds classical logic into intuitionistic logic: a classical theorem $A$ becomes the intuitionistic theorem $A^{\mathrm{N}}$, and nothing is lost. One consequence: if classical logic proved $\bot$, then intuitionistic logic would prove $\bot^{\mathrm{N}} = \bot$, which @prop:cuho-consistency rules out. So the normalization theorem proves classical logic consistent too.
 
 `TestNegative` checks the proposition on 300 random formulas with $\vee$: the translation has a term, by the search of @sec:cuho-inhabitation, exactly when the formula is a tautology. By the completeness theorem of F2 (@thm:psc-completeness), a tautology is a formula with a classical derivation.
 
 ## Classical proofs as control
 
-A proof term of $\neg\neg A \to A$ would turn a function $k$ of the type $\neg A \to \bot$ into a proof of $A$. The λ-calculus has no such term, but programming languages have an operation of this kind. In Scheme, `call/cc f` calls $f$ with the current continuation, the rest of the computation, as an argument $k$; if $f$ calls $k$ with a value $a$, the computation jumps back and goes on as if `call/cc f` had returned $a$. Griffin observed that in a typed language with this operation the types of the control operators are the classical laws: `call/cc` has the type $((A \to B) \to A) \to A$ of Peirce's law, and Felleisen's operator $\mathcal{C}$ has the type $\neg\neg A \to A$ [@griffin1990].
+A proof term of $\neg\neg A \to A$ would turn a function $k$ of the type $\neg A \to \bot$ into a proof of $A$. The λ-calculus has no such term, but programming languages have an operation of this kind. In Scheme, `call/cc f` calls $f$ with the current continuation, the rest of the computation, as an argument $k$. If $f$ calls $k$ with a value $a$, the computation jumps back and goes on as if `call/cc f` had returned $a$. Griffin observed that in a typed language with this operation the types of the control operators are the classical laws. The operator `call/cc` has the type $((A \to B) \to A) \to A$ of Peirce's law, and Felleisen's operator $\mathcal{C}$ has the type $\neg\neg A \to A$ [@griffin1990].
 
 ## What Lean does
 
-Lean's logic is classical, but its type theory is not changed to give classical proofs a computation. The excluded middle is `Classical.em : ∀ (p : Prop), p ∨ ¬p`, a theorem that Lean proves from the axiom `Classical.choice` with `propext` and `Quot.sound`, by Diaconescu's argument (@prop:tac-em-from-choice); Chapter 12 gives the proof. The rule RAA is `Classical.byContradiction : (¬p → False) → p`, which Lean proves from the same axioms. These terms do not compute. An axiom is a constant with a type and no definition, and a term that uses it gets stuck when Lean reduces it: there is no step for `Classical.choice`, as there is no step for $\operatorname{abort}$ applied to a variable.
+Lean's logic is classical, but its type theory is not changed to give classical proofs a computation. The excluded middle is `Classical.em : ∀ (p : Prop), p ∨ ¬p`, a theorem that Lean proves from the axiom `Classical.choice` with `propext` and `Quot.sound`, by Diaconescu's argument (@prop:tac-em-from-choice); Chapter 12 gives the proof. The rule RAA is `Classical.byContradiction : (¬p → False) → p`, which Lean proves from the same axioms. These terms do not compute. An axiom is a constant with a type and no definition. A term that uses it gets stuck when Lean reduces it: there is no step for `Classical.choice`, as there is no step for $\operatorname{abort}$ applied to a variable.
 
 Lean keeps track of this. For the proof of Peirce's law by cases on `Classical.em`,
 

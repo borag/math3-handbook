@@ -10,6 +10,9 @@ The product of Chapter 7 puts two objects side by side. For labelled objects thi
 Let $\mathcal{A}$ and $\mathcal{B}$ be labelled classes, and let $\alpha \in \mathcal{A}_k$ and $\beta \in \mathcal{B}_m$. A labelled product of $\alpha$ and $\beta$ is a pair $(\iota_S(\alpha), \iota_T(\beta))$, where $S$ and $T$ split $[k + m]$ into two sets with $\lvert S \rvert = k$ and $\lvert T \rvert = m$. The **labelled product** $\mathcal{A} \star \mathcal{B}$ is the class of all labelled products of the objects of $\mathcal{A}$ and $\mathcal{B}$, with the size $k + m$.
 :::
 
+::: lean def:lbl-labelled-product
+:::
+
 A labelled product of $\alpha$ and $\beta$ is an object on $[k + m]$, so $\mathcal{A} \star \mathcal{B}$ is a labelled class. @fig:lbl-relabel shows one of the products of a cyclic permutation of size 3 and an edge of size 2.
 
 ::: figure fig:lbl-relabel {fig=d2-lbl-relabel width=0.9}
@@ -23,6 +26,9 @@ $$ c_n = \sum_{k=0}^{n} \binom{n}{k} a_k b_{n-k} . $$ {#eq:lbl-product}
 
 ::: proof
 A labelled product determines $S$, as the set of labels of its first part, and it determines $\alpha$ and $\beta$, as the reductions of its two parts. So different triples $(\alpha, \beta, S)$ give different products. For $\lvert \alpha \rvert = k$ and $\lvert \beta \rvert = n - k$ there are $\binom{n}{k}$ choices of $S$, and this gives @eq:lbl-product. By @prop:gf-binomial-convolution, the sequence $c_n$ has the exponential generating function $A(x) B(x)$.
+:::
+
+::: lean thm:lbl-product
 :::
 
 The product is associative up to isomorphism. A product of $k$ objects shares out the labels into $k$ sets in a fixed order, and the product of $k$ classes has the series $A_1(x) \cdots A_k(x)$. The product with $\mathcal{U}$, the class of the urns, adds a set of labels that carry no structure. For example, a permutation is a derangement of some set of labels together with an urn of fixed points, so $\mathcal{P} \cong \mathcal{D} \star \mathcal{U}$. This is the equation $1/(1 - x) = D(x) \exp x$ that D1 used for the derangements.
@@ -46,9 +52,12 @@ Let $\mathcal{A}$ be a labelled class with $a_0 = 0$, and let $k \ge 0$. An obje
 2. For $k \ge 1$, the class $\operatorname{CYC}_k(\mathcal{A})$ has the objects of $\operatorname{SEQ}_k(\mathcal{A})$ up to rotation, so that $(\gamma_1, \dots, \gamma_k)$ and $(\gamma_{j+1}, \dots, \gamma_k, \gamma_1, \dots, \gamma_j)$ give the same cycle. The **labelled cycle construction** $\operatorname{CYC}(\mathcal{A})$ is the sum of these classes over $k \ge 1$.
 :::
 
+::: lean def:lbl-set-construction
+:::
+
 The parts of a labelled object have label sets that do not meet, and each is nonempty because $a_0 = 0$. So the parts are $k$ different objects. This is the fact behind the next theorem, and it fails for unlabelled objects, where two parts can be equal.
 
-::: theorem thm:lbl-set-cycle (Sets and cycles)
+::: theorem thm:lbl-set-cycle (Sets and cycles) {lean="none: needs `exp` and `log` of power series under `subst` (no `log` in Mathlib)"}
 Let $\mathcal{A}$ be a labelled class with $a_0 = 0$. Then
 $$ \operatorname{SET}_k(\mathcal{A})(x) = \frac{A(x)^k}{k!} , \qquad \operatorname{CYC}_k(\mathcal{A})(x) = \frac{A(x)^k}{k} , $$
 and so

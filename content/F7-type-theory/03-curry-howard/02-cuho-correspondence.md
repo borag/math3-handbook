@@ -22,6 +22,9 @@ $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {
 A proof term of $A$ in the context $\Gamma$ is a term $M$ with $\Gamma \vdash M : A$.
 :::
 
+::: lean def:cuho-proof-term
+:::
+
 The context $\Gamma$ is a list of distinct variables with formulas, as in @def:stlc-context. A term in which only $\lambda$ and application occur is a term of the implicational fragment; the rest of this section is about these terms, and @sec:cuho-connectives treats the others. Since each term former has one typing rule, each term has at most one type in a given context, and the derivation of $\Gamma \vdash M : A$ is determined by $M$, as for @prop:stlc-unique-type.
 
 ## From derivations to terms and back
@@ -37,7 +40,7 @@ Input: an intuitionistic derivation $D$ in the format of @alg:pnd-check. Output:
 4. For the other rules, use the term former that the table in @sec:cuho-connectives gives, in the same way.
 5. If $D$ uses RAA, fail: the derivation is not intuitionistic.
 
-The map back, from a proof term $M$ with $\Delta \vdash M : A$ to a derivation, gives the variables of $\Delta$ the labels $1, 2, \dots$ in order and each $\lambda$ the next free label, from the outside in, and reverses steps 1 to 4.
+The map back goes from a proof term $M$ with $\Delta \vdash M : A$ to a derivation. It gives the variables of $\Delta$ the labels $1, 2, \dots$ in order and each $\lambda$ the next free label, from the outside in, and it reverses steps 1 to 4.
 :::
 
 The function `Extract` of the package is the first map.
@@ -157,9 +160,12 @@ The term says the proof in one line: given $x_3 : p \to q$, $x_2 : \neg q$ and $
 :::
 
 ::: proof
-Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is an assumption of $B$, then $M$ is a variable that $\Delta$ gives the type $B$, and the rule var derives $\Delta \vdash M : B$. If $D$ ends with ${\to}\mathrm{I}^{n}$ with the conclusion $B \to C$, the premise derivation $D_1$ of $C$ has the term $M_1$ with $\Delta_1 \vdash M_1 : C$ by the induction hypothesis, where $\Delta_1$ lists the open assumptions of $D_1$. Its open assumptions with the label $n$ have the formula $B$ by the side condition of ${\to}\mathrm{I}$, so $\Delta_1$ is $\Delta$ with $x_n : B$ added (or $\Delta$ itself, if $D_1$ has no such assumption, and then weakening, @prop:stlc-weakening, adds it). The rule ${\to}\mathrm{I}$ gives $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. If $D$ ends with ${\to}\mathrm{E}$, the two premise derivations give $\Delta_1 \vdash M_1 : B \to C$ and $\Delta_2 \vdash M_2 : B$, both contexts are parts of $\Delta$, and weakening and ${\to}\mathrm{E}$ give $\Delta \vdash M_1 M_2 : C$. The step that gives two open assumptions of different formulas different variables keeps $\Delta$ a context.
+Part 1 is by induction on $D$, and we give the cases for implication. If $D$ is an assumption of $B$, then $M$ is a variable that $\Delta$ gives the type $B$, and the rule var derives $\Delta \vdash M : B$. If $D$ ends with ${\to}\mathrm{I}^{n}$ with the conclusion $B \to C$, the premise derivation $D_1$ of $C$ has the term $M_1$ with $\Delta_1 \vdash M_1 : C$ by the induction hypothesis, where $\Delta_1$ lists the open assumptions of $D_1$. Its open assumptions with the label $n$ have the formula $B$ by the side condition of ${\to}\mathrm{I}$. Hence $\Delta_1$ is $\Delta$ with $x_n : B$ added (or $\Delta$ itself, if $D_1$ has no such assumption, and then weakening, @prop:stlc-weakening, adds it). The rule ${\to}\mathrm{I}$ gives $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. If $D$ ends with ${\to}\mathrm{E}$, the two premise derivations give $\Delta_1 \vdash M_1 : B \to C$ and $\Delta_2 \vdash M_2 : B$, both contexts are parts of $\Delta$, and weakening and ${\to}\mathrm{E}$ give $\Delta \vdash M_1 M_2 : C$. The step that gives two open assumptions of different formulas different variables keeps $\Delta$ a context.
 
-Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name: var a leaf with the label of the variable, ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ, and ${\to}\mathrm{E}$ the rule ${\to}\mathrm{E}$. Part 3 holds because each step of one map undoes one step of the other.
+Part 2 is by induction on the derivation of $\Delta \vdash M : A$, and each typing rule becomes the rule of logic of the same name. The rule var becomes a leaf with the label of the variable, and ${\to}\mathrm{E}$ becomes the rule ${\to}\mathrm{E}$. The rule ${\to}\mathrm{I}$ for $\lambda x{:}B.M_1$ becomes the rule ${\to}\mathrm{I}$ with the label of $x$, which discharges the leaves of $x$ and no others, since the labels of different variables differ. Part 3 holds because each step of one map undoes one step of the other.
+:::
+
+::: lean prop:cuho-proof-to-term
 :::
 
 ::: theorem thm:cuho-curry-howard (Curry-Howard correspondence)
@@ -168,6 +174,9 @@ Let $\Gamma = B_1, \dots, B_k$ be formulas. Then $\Gamma \vdash_{\mathrm{i}} A$ 
 
 ::: proof
 If $\Gamma \vdash_{\mathrm{i}} A$, take an intuitionistic derivation $D$ of $A$ with open assumptions in $\Gamma$. Part 1 of @prop:cuho-proof-to-term gives $\Delta \vdash M : A$ with the formulas of $\Delta$ in $\Gamma$. Replace each variable of $\Delta$ of the formula $B_i$ by $x_i$; two variables of the same formula become one, which keeps the type of $M$. Weakening adds the $x_i$ that do not occur. Conversely, part 2 turns a term into an intuitionistic derivation of $A$ whose open assumptions have formulas among $B_1, \dots, B_k$.
+:::
+
+::: lean thm:cuho-curry-howard
 :::
 
 The correspondence holds for each connective: @sec:cuho-connectives gives the cases of the proof for $\wedge$, $\vee$ and $\bot$. It is the **Curry-Howard correspondence**: formulas are types, intuitionistic derivations are proof terms, and the derivable formulas are the types that have closed terms.

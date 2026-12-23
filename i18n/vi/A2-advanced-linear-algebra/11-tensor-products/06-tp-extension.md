@@ -1,7 +1,7 @@
 ---
 title: Mở rộng vô hướng
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "e2caa024"
+source_hash: "221e76e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Các quy tắc của @prop:tp-map-product cho $z \cdot (z' \cdot t) = (zz') \cdo
 
 ::: definition def:tp-complexification (Phức hóa)
 **Phức hóa** của một không gian vectơ thực $V$ là không gian vectơ phức $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$, với phép nhân với vô hướng phức ở trên. Phức hóa của một ánh xạ tuyến tính thực $T : V \to W$ là $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$.
+:::
+
+::: lean def:tp-complexification
 :::
 
 Ánh xạ $T_{\mathbb{C}}$ là tuyến tính phức: $T_{\mathbb{C}}$ và $m_z \otimes \mathrm{id}$ giao hoán, vì theo @prop:tp-map-product cả hai ánh xạ hợp đều là $m_z \otimes T$.
@@ -60,7 +63,7 @@ Quỹ đạo của $p = (1.6, 0.4)$ dưới $A = \begin{bmatrix} 0.8 & -0.6 \\ 0
 
 ## Các trường khác
 
-Không có gì trong cách xây dựng là riêng cho $\mathbb{R}$ và $\mathbb{C}$. Với một trường $K$ chứa $F$, chẳng hạn $\mathbb{Q} \subset \mathbb{R}$ hoặc $\mathbb{F}_2 \subset \mathbb{F}_4$, không gian $K \otimes_F V$ là một không gian vectơ trên $K$ với $\dim_K (K \otimes_F V) = \dim_F V$, theo cùng chứng minh như @prop:tp-complex-basis với một cơ sở của $K$ trên $F$. Đây là phép mở rộng vô hướng từ $F$ lên $K$.
+Không có gì trong cách xây dựng là riêng cho $\mathbb{R}$ và $\mathbb{C}$. Với một trường $K$ chứa $F$, chẳng hạn $\mathbb{Q} \subset \mathbb{R}$ hoặc $\mathbb{F}_2 \subset \mathbb{F}_4$, không gian $K \otimes_F V$ là một không gian vectơ trên $K$ với $\dim_K (K \otimes_F V) = \dim_F V$. Chứng minh giống như của @prop:tp-complex-basis, với một cơ sở của $K$ trên $F$. Đây là phép mở rộng vô hướng từ $F$ lên $K$.
 
 ::: pitfall pit:tp-base-field (Trường dưới dấu tensor có vai trò)
 Không gian $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ không phải là $\mathbb{C}$. Theo @thm:tp-basis nó có cơ sở thực $1 \otimes 1$, $1 \otimes i$, $i \otimes 1$, $i \otimes i$, nên số chiều thực của nó là 4, và như một không gian phức (theo thừa số bên trái) nó có số chiều 2. Trong $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ bạn không thể chuyển $i$ qua dấu tensor: $i \otimes 1 \ne 1 \otimes i$. @exr:tp-c-tensor-c tìm xem $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ là gì.

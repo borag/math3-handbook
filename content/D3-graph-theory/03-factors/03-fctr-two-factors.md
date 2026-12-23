@@ -6,7 +6,7 @@ A regular graph of even degree can have an odd number of vertices, and then it h
 
 ## Petersen's 2-factor theorem
 
-::: theorem thm:fctr-petersen-two-factor (Petersen's 2-factor theorem)
+::: theorem thm:fctr-petersen-two-factor (Petersen's 2-factor theorem) {lean="none: needs Euler tours and Kőnig's theorem on regular bipartite graphs; the proof is long"}
 Let $k \ge 1$. Every $2k$-regular graph has a 2-factor.
 :::
 
@@ -28,7 +28,7 @@ Left: the octahedron, a 4-regular graph, with the Euler circuit $0\,1\,3\,5\,1\,
 The perfect matching of @fig:fctr-euler-split sends $0 \to 2 \to 4 \to 0$ and $1 \to 3 \to 5 \to 1$, so the 2-factor is the two triangles (solid). The other edges form the hexagon $0\,1\,2\,3\,4\,5$ (dashed), a second 2-factor.
 :::
 
-::: corollary cor:fctr-two-factorable (Regular graphs of even degree)
+::: corollary cor:fctr-two-factorable (Regular graphs of even degree) {lean="none: rests on Petersen's 2-factor theorem"}
 Every $2k$-regular graph with $k \ge 1$ is 2-factorable.
 :::
 
@@ -87,13 +87,16 @@ The best 2-factorization uses only Hamiltonian cycles.
 A **Hamiltonian decomposition** of a graph is a 2-factorization in which each 2-factor is a Hamiltonian cycle.
 :::
 
+::: lean def:fctr-hamiltonian-decomposition
+:::
+
 The complete graph $K_{2k+1}$ is $2k$-regular, and Walecki found a Hamiltonian decomposition of it in the 1880s. Place $2k$ vertices on a circle and one vertex $\infty$ at the center. A zigzag of parallel chords through the circle, closed through $\infty$, is a Hamiltonian cycle. Its $k$ rotations use each edge once, as in @fig:fctr-walecki.
 
 ::: figure fig:fctr-walecki {fig=d3-fctr-walecki width=0.85}
 Walecki's decomposition of $K_7$ into three Hamiltonian cycles, with 6 in the role of $\infty$. Cycle $i$ goes from 6 to $i$, zigzags across the hexagon along parallel chords to $i + 3$, and returns to 6. The vertex 6 sits off the center, so that no diameter passes through it.
 :::
 
-::: theorem thm:fctr-walecki (Walecki)
+::: theorem thm:fctr-walecki (Walecki) {lean="none: Mathlib has no Hamiltonian decompositions; the explicit construction is long"}
 For every $k \ge 1$ the complete graph $K_{2k+1}$ has a Hamiltonian decomposition.
 :::
 

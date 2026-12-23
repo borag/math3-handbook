@@ -8,6 +8,9 @@ By Vizing's theorem, $\chi'(G)$ takes one of two values. This splits the simple 
 A simple graph $G$ with at least one edge is of **class one** if $\chi'(G) = \Delta(G)$, and of **class two** if $\chi'(G) = \Delta(G) + 1$.
 :::
 
+::: lean def:ecol-class
+:::
+
 Bipartite graphs are of class one by @thm:ecol-konig. By @prop:col-round-robin, $K_n$ is of class one for even $n$ and of class two for odd $n$. Odd cycles are of class two. An $r$-regular graph is of class one if and only if it has a 1-factorization, since each color class of an edge coloring with $r$ colors is then a perfect matching.
 
 ## Too many edges
@@ -18,9 +21,12 @@ The simplest reason for class two is a count. A matching in a graph with $n$ ver
 A graph $G$ with $n$ vertices and $m$ edges is an **overfull graph** if $m > \Delta(G) \lfloor n/2 \rfloor$.
 :::
 
+::: lean def:ecol-overfull
+:::
+
 An overfull graph has an odd number of vertices, since for even $n$ the sum of the degrees gives $2m \le \Delta n$.
 
-::: theorem thm:ecol-overfull (Overfull graphs are of class two)
+::: theorem thm:ecol-overfull (Overfull graphs are of class two) {lean="none: needs the chromatic index and a count of color classes; the proof is long"}
 Let $G$ be a simple graph. If $G$ has a subgraph $H$ with $\Delta(H) = \Delta(G)$ that is overfull, then $G$ is of class two. In particular every regular graph with an odd number of vertices is of class two.
 :::
 
@@ -40,7 +46,7 @@ Many graphs of class two are overfull or contain an overfull subgraph of the sam
 
 Chapter 3 promised that the Petersen graph has no 1-factorization. A cubic graph is of class one if and only if it has a 1-factorization.
 
-::: theorem thm:ecol-petersen-class-two (The Petersen graph is of class two)
+::: theorem thm:ecol-petersen-class-two (The Petersen graph is of class two) {lean="none: D1 has the Petersen graph, but a check of all edge colorings with three colors by decide is too slow"}
 The Petersen graph $P$ has $\chi'(P) = 4$.
 :::
 
@@ -60,11 +66,14 @@ A cubic graph with a bridge has no 1-factorization (@prop:fctr-bridge-no-matchin
 A **snark** is a cubic graph without bridges that is of class two.
 :::
 
+::: lean def:ecol-snark
+:::
+
 The Petersen graph is the smallest snark. Some authors also ask for girth at least 5 and for more connectivity, to exclude snarks made from smaller ones in obvious ways. J. Petersen found his graph in 1898 for this purpose [@petersen1898]. It showed that a cubic graph without bridges need not have three disjoint perfect matchings, although it has one by his theorem (@thm:match-petersen). For decades few snarks were known. R. Isaacs built infinite families in 1975 [@isaacs1975], and M. Gardner named them in 1976 after the creature of a poem by Lewis Carroll that is hard to find.
 
 By @sec:ecol-tait, the four color theorem says that no snark is planar. Snarks are also hard to recognize.
 
-::: theorem thm:ecol-holyer (Holyer)
+::: theorem thm:ecol-holyer (Holyer) {lean="none: NP-completeness needs a model of computation and reductions, which Mathlib does not have"}
 The problem of deciding whether a cubic graph has an edge coloring with three colors is NP-complete.
 :::
 

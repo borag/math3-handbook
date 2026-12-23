@@ -10,13 +10,16 @@ The permutation $41532$ has the entries $1, 5, 3$ in places 2, 3 and 4, in the r
 Let $p \in S_k$ and $w \in S_n$. Then $w$ contains the pattern $p$ if there are places $i_1 < i_2 < \dots < i_k$ such that $w_{i_a} < w_{i_b}$ exactly when $p_a < p_b$, for all $a, b \in [k]$. Otherwise $w$ **avoids** $p$. We write $\operatorname{Av}_n(p)$ for the set of the $w \in S_n$ that avoid $p$.
 :::
 
+::: lean def:pst-pattern
+:::
+
 So $w$ contains $p$ when some $k$ entries of $w$ standardize to $p$, in the sense of @ex:pst-records. Every $w$ contains $1$, and $w$ avoids $21$ only if it is the identity. The function `Contains(w, p)` of `examples/D2/permstat` tests containment by search.
 
 Three maps of $S_n$ act on patterns. The reverse $w_n \cdots w_1$, the complement $(n + 1 - w_1) \cdots (n + 1 - w_n)$ and the inverse $w^{-1}$ each take the occurrences of $p$ in $w$ to the occurrences of the reverse, complement or inverse of $p$. So, for example, $|\operatorname{Av}_n(132)| = |\operatorname{Av}_n(231)|$, by the reverse. The six patterns of length 3 fall into two classes under these maps: $\{123, 321\}$ and $\{132, 231, 213, 312\}$.
 
 ## The patterns of length 3
 
-::: theorem thm:pst-avoid-132 (The avoiders of 132)
+::: theorem thm:pst-avoid-132 (The avoiders of 132) {lean="none: a Catalan decomposition of avoiders, long"}
 For each $n \ge 0$, $|\operatorname{Av}_n(132)| = C_n$, the Catalan number. The same holds for the patterns $231$, $213$ and $312$.
 :::
 
@@ -70,7 +73,10 @@ One pass through a stack. Each picture shows the output on the left, the stack, 
 A permutation $w$ is **stack-sortable** if @alg:pst-stack-sort outputs $1 2 \cdots n$.
 :::
 
-::: theorem thm:pst-stack-sortable (Knuth's theorem on stacks)
+::: lean def:pst-stack-sortable
+:::
+
+::: theorem thm:pst-stack-sortable (Knuth's theorem on stacks) {lean="none: rests on the stack algorithm and on thm:pst-avoid-132"}
 A permutation is stack-sortable if and only if it avoids $231$. So $C_n$ permutations of $[n]$ are stack-sortable.
 :::
 
@@ -88,7 +94,7 @@ Knuth asked this question for stacks and queues in 1968 [@knuth1968, Section 2.2
 
 For a pattern of length 3 the number of avoiders grows like $4^n$, since $C_n \le 4^n$. For longer patterns exact counts are rare. Bóna counted the avoiders of $1342$, which grow like $8^n$ [@bona1997], and the avoiders of $1234$ grow like $9^n$. For $1324$ no formula is known. Stanley and Wilf conjectured that every pattern has at most exponentially many avoiders, and Marcus and Tardos proved it in 2004.
 
-::: theorem thm:pst-marcus-tardos (The Marcus-Tardos theorem)
+::: theorem thm:pst-marcus-tardos (The Marcus-Tardos theorem) {lean="none: the Füredi-Hajnal argument, long"}
 For each pattern $p$ there is a constant $c_p$ such that $|\operatorname{Av}_n(p)| \le c_p^{\,n}$ for all $n$.
 :::
 

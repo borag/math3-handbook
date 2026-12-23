@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi Möbius
 source: content/N5-complex-analysis/09-conformal/02-conf-mobius.md
-source_hash: "04adb638"
+source_hash: "18f047e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các ánh xạ của mục này là thương của hai đa thức bậc nhất. 
 Cho $a, b, c, d \in \mathbb{C}$ với $ad - bc \ne 0$. **Phép biến đổi Möbius** với các hệ số này là ánh xạ $T \colon \hat{\mathbb{C}} \to \hat{\mathbb{C}}$ với
 $$ T(z) = \frac{az + b}{cz + d} . $$ {#eq:conf-mobius}
 Nếu $c \ne 0$, ta đặt $T(-d/c) = \infty$ và $T(\infty) = \frac{a}{c}$. Nếu $c = 0$, ta đặt $T(\infty) = \infty$. Ta viết $T_M$ cho ánh xạ có ma trận $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$.
+:::
+
+::: lean def:conf-mobius
 :::
 
 Điều kiện $ad - bc \ne 0$ nói rằng [[determinant|định thức]] của $M$ khác $0$. Nó loại trừ các ánh xạ hằng: nếu $ad = bc$, tử số và mẫu số tỉ lệ với nhau. Các giá trị tại $\infty$ và tại $-d/c$ là các giới hạn của $T(z)$, nên $T$ liên tục trên $\hat{\mathbb{C}}$ với khoảng cách dây cung của Chương 1. Ở nơi $cz + d \ne 0$,
@@ -38,6 +41,9 @@ Vậy các ánh xạ Möbius đóng với phép hợp thành và phép lấy ngh
 1. Nếu vectơ $v$ đại diện cho $z$, thì $N v$ đại diện cho $T_N(z)$, và $M(Nv) = (MN) v$ đại diện cho $T_M(T_N(z))$.
 2. Theo phần 1, $T_M \circ T_{M^{-1}} = T_{M^{-1}} \circ T_M = T_I$. Ma trận $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ là một bội của $M^{-1}$, nên nó cho cùng ánh xạ theo phần 3.
 3. Nếu $N = \lambda M$, các vectơ $Nv$ và $Mv$ tỉ lệ với nhau. Ngược lại, cho $T_M = T_N$. Khi đó $P = M^{-1} N$ có $T_P = T_I$. Ánh xạ $T_P$ giữ cố định $0$, $\infty$ và $1$, nên $P \binom01$ là một bội của $\binom01$, $P \binom10$ là một bội của $\binom10$, và $P$ là ma trận chéo, $P = \operatorname{diag}(\lambda, \mu)$. Khi đó $T_P(1) = \frac{\lambda}{\mu} = 1$, nên $P = \lambda I$ và $N = \lambda M$. Nếu $\det M = 1$, thì $\lambda M$ có định thức $1$ đúng khi $\lambda^2 = 1$.
+:::
+
+::: lean thm:conf-mobius-group
 :::
 
 Trong ngôn ngữ đại số, các ánh xạ Möbius tạo thành một nhóm với phép hợp thành, và nhóm này là nhóm các ma trận khả nghịch modulo các ma trận vô hướng khác không. Chương trình của chương lưu một ánh xạ Möbius dưới dạng một ma trận phức $2 \times 2$, hợp thành các ánh xạ bằng [[matrix-product|tích ma trận]] và lấy nghịch đảo chúng bằng ma trận của phần 2.

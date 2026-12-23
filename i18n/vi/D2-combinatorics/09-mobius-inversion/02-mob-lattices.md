@@ -1,7 +1,7 @@
 ---
 title: Dàn
 source: content/D2-combinatorics/09-mobius-inversion/02-mob-lattices.md
-source_hash: "48dd8bd4"
+source_hash: "1870c4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong các tập con của một tập hợp, hai tập $S$ và $T$ có một t�
 
 ::: definition def:mob-lattice (Dàn)
 Một **dàn** là một tập sắp thứ tự $L$ trong đó hai phần tử $s, t$ bất kỳ có một [[least-upper-bound|cận trên nhỏ nhất]] $s \vee t$, gọi là supremum của chúng, và một [[greatest-lower-bound|cận dưới lớn nhất]] $s \wedge t$, gọi là infimum của chúng.
+:::
+
+::: lean def:mob-lattice
 :::
 
 Theo F1, cận trên nhỏ nhất là duy nhất khi nó tồn tại, nên $s \vee t$ và $s \wedge t$ được định nghĩa tốt. Bằng quy nạp, mỗi tập con hữu hạn khác rỗng của $L$ có một supremum và một infimum. Vậy một dàn hữu hạn có một phần tử nhỏ nhất $\hat{0}$, là infimum của mọi phần tử của nó, và một phần tử lớn nhất $\hat{1}$. Mỗi đoạn của một dàn lại là một dàn, với cùng các infimum và supremum.
@@ -44,11 +47,14 @@ Dàn thứ tư là dàn của @fig:mob-opening.
 Cho $\sigma$ và $\tau$ là các phân hoạch tập hợp của $[n]$. Khi đó $\sigma$ mịn hơn $\tau$, viết là $\sigma \le \tau$, nếu mỗi khối của $\sigma$ nằm trong một khối của $\tau$. Các phân hoạch tập hợp của $[n]$ sắp theo quan hệ mịn hơn tạo thành **dàn phân hoạch** $\Pi_n$.
 :::
 
+::: lean def:mob-partition-lattice
+:::
+
 Quan hệ mịn hơn là một thứ tự bộ phận. Phần tử nhỏ nhất $\hat{0}$ của $\Pi_n$ là phân hoạch thành $n$ tập một phần tử, và phần tử lớn nhất $\hat{1}$ là phân hoạch có một khối. Infimum $\sigma \wedge \tau$ có các khối là các giao khác rỗng của một khối của $\sigma$ với một khối của $\tau$. Supremum $\sigma \vee \tau$ đặt $i$ và $j$ vào cùng một khối khi có một dãy $i = i_0, i_1, \dots, i_m = j$ mà hai phần tử kề nhau bất kỳ nằm trong cùng một khối của $\sigma$ hoặc của $\tau$. Vậy $\Pi_n$ là một dàn. Số phần tử của nó là [[bell-number|số Bell]] của D1, và nó phân bậc với hạng $n - k$ cho một phân hoạch thành $k$ khối. Có $S(n, k)$ phần tử hạng $n - k$.
 
 Các đoạn của $\Pi_n$ là tích của các dàn phân hoạch nhỏ hơn, và sự kiện này dẫn dắt các phép tính của @sec:mob-computing.
 
-::: proposition prop:mob-partition-intervals (Các đoạn của dàn phân hoạch)
+::: proposition prop:mob-partition-intervals (Các đoạn của dàn phân hoạch) {lean="none: lattice isomorphisms of `Finpartition`, long"}
 Cho $\sigma \le \tau$ trong $\Pi_n$, và giả sử các khối $T_1, \dots, T_m$ của $\tau$ chứa $c_1, \dots, c_m$ khối của $\sigma$. Khi đó $[\sigma, \tau]$ đẳng cấu với $\Pi_{c_1} \times \dots \times \Pi_{c_m}$. Đặc biệt $[\sigma, \hat{1}]$ đẳng cấu với $\Pi_k$, trong đó $k$ là số khối của $\sigma$.
 :::
 

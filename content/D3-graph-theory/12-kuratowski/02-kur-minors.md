@@ -10,6 +10,9 @@ A graph that contains a nonplanar graph is nonplanar. "Contains" can mean three 
 A **subdivision** of a graph $H$ replaces each edge $uv$ of $H$ by a path from $u$ to $v$. The inner vertices of the paths are new, and different paths have no inner vertex in common. The vertices of $H$ are the [branch vertices]{.idx} of the subdivision. A graph $H$ is a **topological minor** of $G$ if $G$ has a subgraph that is a subdivision of $H$.
 :::
 
+::: lean def:kur-subdivision
+:::
+
 A path of length 1 is allowed, so $H$ is a subdivision of itself. A drawing of a subdivision of $H$ is a drawing of $H$, if we read each path as one arc. So a graph with a nonplanar topological minor is not planar. A [Kuratowski subgraph]{.idx} of $G$ is a subgraph that is a subdivision of $K_5$ or of $K_{3,3}$. @fig:kur-subdivision shows one in the Petersen graph.
 
 ::: figure fig:kur-subdivision {fig=d3-kur-subdivision width=0.42}
@@ -24,6 +27,9 @@ A subdivision of $H$ has the degrees of $H$ at the branch vertices and degree 2 
 A graph $H$ is a **minor** of $G$ if $G$ has disjoint sets $V_h$ of vertices, one for each vertex $h$ of $H$, with two properties. Each $G[V_h]$ is connected, and for each edge $hk$ of $H$ some edge of $G$ joins $V_h$ to $V_k$. The sets $V_h$ are the [branch sets]{.idx}.
 :::
 
+::: lean def:kur-minor
+:::
+
 Contract all edges inside each branch set, delete the other vertices, and delete the edges that $H$ does not need. The result is $H$. Conversely, a sequence of deletions and contractions (@def:kcon-contraction) gives a minor, whose branch sets are the sets of vertices that merged. A minor of a minor is a minor: take the union of the branch sets.
 
 A subdivision of $H$ in $G$ gives $H$ as a minor. For a branch set take a branch vertex together with the inner vertices of the paths that start at it, except one inner vertex of each path with an inner vertex. So a topological minor is a minor. The converse fails. @fig:kur-minor contracts the five spokes of the Petersen graph to get $K_5$, but the Petersen graph has no subdivision of $K_5$.
@@ -34,7 +40,7 @@ The Petersen graph with the five branch sets of a $K_5$ minor, one color for eac
 
 A family of graphs is **minor-closed** if it contains every minor of each of its graphs.
 
-::: theorem thm:kur-minor-closed (Planar graphs are minor-closed)
+::: theorem thm:kur-minor-closed (Planar graphs are minor-closed) {lean="none: needs graph minors and planarity, which Mathlib does not have"}
 Every minor of a planar graph is planar.
 :::
 
@@ -44,7 +50,7 @@ A drawing of $G$ contains a drawing of $G - v$ and of $G - e$. So by the remark 
 
 For two graphs with maximum degree 3 the two notions agree. The proof uses the following lemma on three vertices in a connected graph.
 
-::: lemma lem:kur-tripod (Three vertices in a connected graph)
+::: lemma lem:kur-tripod (Three vertices in a connected graph) {lean="none: Mathlib has no internally disjoint paths; the proof is long"}
 Let $D$ be a connected graph and $a, b, c$ vertices of $D$. Then $D$ has a vertex $z$ and three paths from $z$ to $a$, $b$ and $c$ that meet only at $z$. A path may have length 0.
 :::
 
@@ -52,7 +58,7 @@ Let $D$ be a connected graph and $a, b, c$ vertices of $D$. Then $D$ has a verte
 Take a path $P$ from $a$ to $b$ in $D$, and a shortest path $Q$ from $c$ to a vertex of $P$. Let $z$ be the end of $Q$ on $P$. The two parts of $P$ from $z$ to $a$ and to $b$, and $Q$ from $z$ to $c$, meet only at $z$, since $Q$ has only $z$ on $P$.
 :::
 
-::: theorem thm:kur-k5-k33-minor (Minors and subdivisions of the Kuratowski graphs)
+::: theorem thm:kur-k5-k33-minor (Minors and subdivisions of the Kuratowski graphs) {lean="none: needs graph minors and subdivisions, which Mathlib does not have"}
 1. If $K_{3,3}$ is a minor of $G$, then $G$ has a subdivision of $K_{3,3}$.
 2. If $K_5$ is a minor of $G$, then $G$ has a subdivision of $K_5$ or of $K_{3,3}$.
 
@@ -69,7 +75,7 @@ Otherwise some $V_v$ is not a star, and $y \ne z$ lies on one of the three paths
 The last claim follows, since a Kuratowski subgraph gives a minor by the remarks above.
 :::
 
-::: lemma lem:kur-contraction (Contraction keeps Kuratowski subgraphs)
+::: lemma lem:kur-contraction (Contraction keeps Kuratowski subgraphs) {lean="none: needs edge contraction and subdivisions, which Mathlib does not have"}
 If $G/e$ has a Kuratowski subgraph, then so does $G$.
 :::
 

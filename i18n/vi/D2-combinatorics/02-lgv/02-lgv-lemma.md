@@ -1,7 +1,7 @@
 ---
 title: Bổ đề
 source: content/D2-combinatorics/02-lgv/02-lgv-lemma.md
-source_hash: "14abc5b9"
+source_hash: "e6a6d6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ reviewed_by: ""
 Cho $G$ là một đồ thị có hướng hữu hạn không có chu trình với các nguồn $a_1, \dots, a_k$ và các đích $b_1, \dots, b_k$. Một **họ đường đi** là một cặp $(\sigma, \mathbf{P})$ gồm một hoán vị $\sigma$ của $[k]$ và một danh sách $\mathbf{P} = (P_1, \dots, P_k)$ trong đó $P_i$ là một đường đi từ $a_i$ tới $b_{\sigma(i)}$. Dấu của nó là $\operatorname{sgn} \sigma$ và trọng số của nó là $w(\mathbf{P}) = w(P_1) w(P_2) \cdots w(P_k)$.
 :::
 
+::: lean def:lgv-path-family
+:::
+
 ::: definition def:lgv-nonintersecting (Họ đường đi không giao nhau)
 Một họ đường đi là **không giao nhau** nếu không có hai đường đi nào của nó có một đỉnh chung. Hai đường đi có một đỉnh chung thì gặp nhau tại đó.
+:::
+
+::: lean def:lgv-nonintersecting
 :::
 
 Các đường đi gặp nhau có thể cắt nhau hay chỉ chạm nhau, và một đỉnh chung có thể là một đầu mút của một đường đi. Trong @fig:lgv-opening ba đường đi không gặp nhau, nên chúng tạo thành một họ không giao nhau với $\sigma$ là hoán vị đồng nhất.
@@ -28,7 +34,7 @@ tổng lấy trên mọi họ đường đi. Theo ngôn ngữ của Chương 1, 
 
 ## Phép tráo đuôi
 
-::: theorem thm:lgv-lemma (Bổ đề Lindström-Gessel-Viennot)
+::: theorem thm:lgv-lemma (Bổ đề Lindström-Gessel-Viennot) {lean="none: the sign-reversing tail-swap involution on path families is long"}
 Cho $G$ là một đồ thị có hướng hữu hạn không có chu trình với các trọng số trong một vành giao hoán, với các nguồn $a_1, \dots, a_k$, các đích $b_1, \dots, b_k$ và ma trận đường đi $M$. Khi đó
 $$ \det M = \sum_{(\sigma, \mathbf{P}) \text{ không giao nhau}} \operatorname{sgn} \sigma \; w(\mathbf{P}) , $$ {#eq:lgv-lemma}
 tổng lấy trên các họ đường đi không giao nhau.

@@ -1,7 +1,7 @@
 ---
 title: Xác suất chạm và phân tích bước đầu
 source: content/P1-probability/12-markov/04-markov-hitting.md
-source_hash: "ecbf9cc3"
+source_hash: "829e22b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một xích đi đến đâu, và mất bao lâu? Một con bạc muốn biết 
 Cho $A$ là một tập trạng thái. Thời điểm chạm của $A$ là
 $$ H_A = \min\{n \ge 0 : X_n \in A\} , $$
 với $H_A = \infty$ nếu xích không bao giờ đi vào $A$. Với mỗi trạng thái $i$, **xác suất chạm** $A$ từ $i$ là $h_i = \mathbb{P}_i(H_A < \infty)$, và thời gian chạm trung bình là $k_i = \mathbb{E}_i[H_A]$, một số trong $[0, \infty]$.
+:::
+
+::: lean def:hitting-probability
 :::
 
 Nếu $i \in A$ thì $H_A = 0$, nên $h_i = 1$ và $k_i = 0$. Trung bình $k_i$ bằng $\infty$ khi $h_i < 1$, vì $H_A = \infty$ với xác suất dương. Nó cũng có thể bằng $\infty$ khi $h_i = 1$.
@@ -67,6 +70,9 @@ Theo @thm:first-step-analysis, $r_0 = 1$, $r_N = 0$, và $r_i = p \, r_{i+1} + q
 Với $k_i$, @eq:markov-time-eq với $A = \{0, N\}$ cho $k_0 = k_N = 0$ và $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ với $0 < i < N$. Hệ thức truy hồi này không thuần nhất (@thm:inhomogeneous-solution). Với $p \ne \frac12$, dãy $\frac{i}{q - p}$ là một nghiệm: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. Với $p = \frac12$, dãy $-i^2$ là một nghiệm: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. Cộng nghiệm tổng quát của hệ thức truy hồi thuần nhất từ phần đầu và khớp các giá trị tại 0 và $N$; điều này cho các công thức. Chúng hữu hạn và không âm. Các trung bình thật $k_i$ là nghiệm nhỏ nhất, nên chúng hữu hạn, và khi đó chúng là một nghiệm hữu hạn của hệ thức truy hồi với cùng các giá trị biên. Nghiệm đó là duy nhất, nên các $k_i$ được cho bởi các công thức.
 :::
 
+::: lean prop:gamblers-ruin
+:::
+
 Cuộc chơi kết thúc với xác suất 1, vì $k_i < \infty$. Vậy xác suất để con bạc đạt đến $N$ là $1 - r_i$. Trong một cuộc chơi công bằng từ $i = 5$ với $N = 10$, cô ấy phá sản với xác suất $\frac12$, và cuộc chơi kéo dài trung bình $5 \cdot 5 = 25$ ván. @fig:gamblers-ruin cho thấy một độ lệch nhỏ thay đổi điều này như thế nào. Với $p = 0.45$, gần với một cuộc chơi công bằng, xác suất phá sản từ 5 tăng lên $0.7317$. Mỗi ván làm con bạc mất trung bình $q - p = 0.1$ đơn vị, và qua khoảng 23 ván, các khoản này cộng dồn lại.
 
 ::: figure fig:gamblers-ruin {fig=p1-gamblers-ruin width=1}
@@ -75,7 +81,7 @@ Bài toán phá sản của con bạc với mục tiêu $N = 10$, với các xá
 
 Phép kiểm thử `TestRuin` của gói Go chơi trò chơi $10^5$ lần từ $i = 5$ với $N = 10$. Với $p = \frac12$, tỉ lệ phá sản là $0.4991$ và độ dài trung bình là $24.88$. Với $p = 0.45$, tỉ lệ là $0.7310$, so với giá trị đúng $0.7317$, và độ dài trung bình là $23.16$, so với $23.17$.
 
-Bây giờ cho sòng bạc giàu vô hạn: cho $N \to \infty$ với $i$ cố định. Bước ngẫu nhiên trên $\{0, 1, 2, \dots\}$ dừng tại 0 đạt đến 0 trước $N$ trên các biến cố tăng theo $N$, và hợp của chúng là biến cố nó đạt đến 0, vì bước ngẫu nhiên cần ít nhất $N - i$ bước để đạt đến $N$. Theo tính liên tục của xác suất, xác suất phá sản là giới hạn của $r_i$:
+Bây giờ cho sòng bạc giàu vô hạn: cho $N \to \infty$ với $i$ cố định. Bước ngẫu nhiên trên $\{0, 1, 2, \dots\}$ dừng tại 0 đạt đến 0 trước $N$ trên các biến cố tăng theo $N$. Hợp của chúng là biến cố nó đạt đến 0, vì bước ngẫu nhiên cần ít nhất $N - i$ bước để đạt đến $N$. Theo tính liên tục của xác suất, xác suất phá sản là giới hạn của $r_i$:
 $$ \lim_{N \to \infty} r_i = \begin{cases} 1 , & p \le \frac12 , \\ \rho^i = \left(\frac{q}{p}\right)^i , & p > \frac12 . \end{cases} $$
 Với $p < \frac12$, $\rho > 1$, và $\frac{\rho^i - \rho^N}{1 - \rho^N} \to 1$. Một con bạc trong một cuộc chơi công bằng với một đối thủ giàu vô hạn phá sản với xác suất 1, mặc dù cuộc chơi công bằng ở mỗi bước. Với $p = 0.6$ và $i = 5$, cô ấy sống sót mãi mãi với xác suất $1 - (2/3)^5 \approx 0.868$.
 

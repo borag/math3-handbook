@@ -1,7 +1,7 @@
 ---
 title: Định lý cấu trúc Gallai-Edmonds
 source: content/D3-graph-theory/02-general-matchings/05-gmat-gallai-edmonds.md
-source_hash: "9887dc69"
+source_hash: "d53d5bae"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,13 +14,16 @@ Một đồ thị có thể có nhiều cặp ghép cực đại và nhiều rà
 Cho $G$ là một đồ thị. Tập $D(G)$ gồm các đỉnh bị một cặp ghép cực đại nào đó của $G$ bỏ sót. Tập $A(G)$ gồm các đỉnh nằm ngoài $D(G)$ có một đỉnh kề trong $D(G)$. Tập $C(G)$ gồm mọi đỉnh còn lại. Phân hoạch $D(G), A(G), C(G)$ là **phân tích Gallai-Edmonds** của $G$.
 :::
 
+::: lean def:gmat-gallai-edmonds-sets
+:::
+
 Ta viết $D$, $A$ và $C$ khi đồ thị đã rõ, và $c(D)$ cho số thành phần liên thông của $G[D]$. Nếu $G$ có cặp ghép hoàn hảo thì $D = A = \emptyset$ và $C = V(G)$. Nếu $G$ là tới hạn nhân tử thì $D = V(G)$. Một đỉnh của $A$ hoặc $C$ được mọi cặp ghép cực đại phủ. @fig:gmat-gallai-edmonds cho thấy ba tập này.
 
 ::: figure fig:gmat-gallai-edmonds {fig=d3-gmat-gallai-edmonds width=0.65}
 Các tập Gallai-Edmonds của một đồ thị có mười một đỉnh. Tập $D$ có tam giác $d_1 d_2 d_3$ và các đỉnh đơn lẻ $d_4$ và $d_5$. Tập $A$ là $\{a_1, a_2\}$, và $C$ là chu trình độ dài 4 $c_1 c_2 c_3 c_4$.
 :::
 
-::: theorem thm:gmat-gallai-edmonds (Định lý cấu trúc Gallai-Edmonds)
+::: theorem thm:gmat-gallai-edmonds (Định lý cấu trúc Gallai-Edmonds) {lean="none: rests on Gallai's lemma and the Tutte-Berge formula; the proof is long"}
 Cho $G$ là một đồ thị có $n$ đỉnh và các tập $D$, $A$ và $C$.
 
 1. Mọi thành phần liên thông của $G[D]$ là tới hạn nhân tử.
@@ -31,7 +34,7 @@ Cho $G$ là một đồ thị có $n$ đỉnh và các tập $D$, $A$ và $C$.
 
 Ở đây một cặp ghép gần hoàn hảo của một đồ thị có số đỉnh lẻ là một cặp ghép phủ mọi đỉnh trừ một. Chứng minh bỏ các đỉnh của $A$ đi, mỗi lần một đỉnh. Bổ đề sau nói rằng việc này không làm thay đổi $D$ lẫn $C$.
 
-::: lemma lem:gmat-stability (Bổ đề ổn định)
+::: lemma lem:gmat-stability (Bổ đề ổn định) {lean="none: needs the Gallai-Edmonds sets D, A and C, which are not in Mathlib"}
 Cho $a \in A(G)$. Khi đó $\nu(G - a) = \nu(G) - 1$, và
 $$ D(G - a) = D(G), \qquad A(G - a) = A(G) - a, \qquad C(G - a) = C(G) . $$
 :::

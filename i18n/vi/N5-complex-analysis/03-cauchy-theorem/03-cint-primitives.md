@@ -1,7 +1,7 @@
 ---
 title: Nguyên hàm
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "e56452ca"
+source_hash: "959beeaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên một khoảng, mọi hàm liên tục đều có một [[antiderivative|n
 
 ::: definition def:cint-primitive (Nguyên hàm)
 Cho $U \subseteq \mathbb{C}$ mở, và cho $f \colon U \to \mathbb{C}$ liên tục. Một **nguyên hàm** của $f$ trên $U$ là một hàm chỉnh hình $F \colon U \to \mathbb{C}$ với $F' = f$ trên $U$.
+:::
+
+::: lean def:cint-primitive
 :::
 
 Trên một miền, hai nguyên hàm của $f$ sai khác nhau một hằng số, vì hiệu của chúng có đạo hàm $0$ (@thm:hol-zero-derivative). Mỗi đa thức có một nguyên hàm trên $\mathbb{C}$, và mỗi chuỗi lũy thừa cũng vậy bên trong đĩa hội tụ của nó, nhờ lấy tích phân từng số hạng (@thm:cps-holomorphic). Với một số nguyên $n \ne -1$, hàm $z^{n+1}/(n+1)$ là một nguyên hàm của $z^n$, trên $\mathbb{C}$ khi $n \ge 0$ và trên $\mathbb{C} \setminus \{0\}$ khi $n \le -2$. Một nhánh của lôgarit trên một miền là một nguyên hàm của $1/z$ ở đó (@def:cps-branch-log).
@@ -26,6 +29,9 @@ Nói riêng $\oint_\gamma f(z) \, dz = 0$ với mỗi đường cong đóng $\ga
 Trên một khúc $[t_{j-1}, t_j]$ mà $\gamma$ thuộc lớp $C^1$, quy tắc dây chuyền cho $\frac{d}{dt} F(\gamma(t)) = f(\gamma(t)) \gamma'(t)$. Định lý cơ bản của giải tích, áp dụng cho phần thực và phần ảo, cho
 $$ \int_{t_{j-1}}^{t_j} f(\gamma(t)) \, \gamma'(t) \, dt = F(\gamma(t_j)) - F(\gamma(t_{j-1})) . $$
 Tổng theo $j$ rút gọn liên tiếp thành $F(\gamma(b)) - F(\gamma(a))$.
+:::
+
+::: lean thm:cint-primitive-integral
 :::
 
 Đây là định lý gradient của N2 (@thm:gradient-theorem) ở dạng phức. Với nó, tích phân của $z^2$ dọc mọi đường cong từ $0$ tới $1 + i$ bằng $\frac{(1 + i)^3}{3} = \frac{-2 + 2i}{3}$.
@@ -48,6 +54,9 @@ Khi đó $F'(z) = f(z)$.
 Vì $\int_{[z, z+h]} dw = h$, ta có $f(z) h = \int_{[z, z + h]} f(z) \, dw$. Vậy
 $$ \Big| \frac{F(z + h) - F(z)}{h} - f(z) \Big| = \frac{1}{|h|} \Big| \int_{[z, z + h]} \big( f(w) - f(z) \big) \, dw \Big| \le \max_{w \in [z, z + h]} |f(w) - f(z)| , $$
 theo ước lượng theo độ dài trên đoạn thẳng có độ dài $|h|$. Vế phải dần tới $0$ khi $h \to 0$, vì $f$ liên tục tại $z$.
+:::
+
+::: lean lem:cint-derivative-integral
 :::
 
 ::: theorem thm:cint-primitive-exists (Sự tồn tại của nguyên hàm)
@@ -76,6 +85,9 @@ Cho $U$ mở và có hình sao đối với $c$, và cho $f$ liên tục trên $
 Cho $z \in U$ và $D(z, \delta) \subseteq U$, và cho $|h| < \delta$. Tam giác $T$ với các đỉnh $c$, $z$ và $z + h$ nằm trong $U$. Mỗi điểm của nó nằm trên một đoạn thẳng từ $c$ tới một điểm của $[z, z + h]$, và $U$ chứa các đoạn thẳng này. Biên $[c, z, z + h, c]$ có tích phân bằng $0$, nên
 $$ F(z + h) = \int_{[c, z + h]} f = \int_{[c, z]} f + \int_{[z, z + h]} f = F(z) + \int_{[z, z + h]} f . $$
 Theo @lem:cint-derivative-integral, $F'(z) = f(z)$.
+:::
+
+::: lean cor:cint-primitive-star
 :::
 
 ::: check chk:cint-primitives

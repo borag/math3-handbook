@@ -12,6 +12,9 @@ Let $\lambda = (\lambda_1, \dots, \lambda_k)$ be a partition with $\lambda_1 \ge
 Let $\lambda$ be a partition with $k$ parts and let $n \ge 1$. A **semistandard tableau** of shape $\lambda$ with entries at most $n$ is a filling $T$ of the cells of the Young diagram of $\lambda$ with numbers in $\{1, \dots, n\}$. The numbers increase weakly along each row and strictly down each column: $T(i, j) \le T(i, j + 1)$ and $T(i, j) < T(i + 1, j)$.
 :::
 
+::: lean def:lgv-semistandard-tableau
+:::
+
 For the shape $(2, 1)$ and $n = 2$ there are two tableaux: the rows $1\,1$ over $2$, and $1\,2$ over $2$. A column has distinct entries, so a column of length more than $n$ cannot be filled. There are no tableaux when $k > n$.
 
 ## Tableaux as paths
@@ -22,7 +25,7 @@ The paths come from the rows. Row $i$ of $T$ gives the lattice path $L_i$ from $
 The tableau with the rows $1\,1\,3$, $2\,3$ and $4$, of shape $(3, 2, 1)$ with entries at most 4, and its three paths, coloured by the row. The steps E of the path of row $i$ lie at the heights of the entries of row $i$.
 :::
 
-::: theorem thm:lgv-tableau-count (Tableaux as a determinant)
+::: theorem thm:lgv-tableau-count (Tableaux as a determinant) {lean="none: rests on LGV"}
 Let $\lambda$ be a partition with $k$ parts and let $n \ge 1$. The number of semistandard tableaux of shape $\lambda$ with entries at most $n$ is
 $$ \det \left( \binom{\lambda_j - j + i + n - 1}{n - 1} \right)_{i,j=1}^{k} , $$ {#eq:lgv-tableau-det}
 where $\binom{m}{n - 1} = 0$ for all integers $m < n - 1$.

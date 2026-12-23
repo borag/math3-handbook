@@ -1,7 +1,7 @@
 ---
 title: Điểm vượt và song ánh cơ bản
 source: content/D2-combinatorics/03-permutation-statistics/05-pst-fundamental-bijection.md
-source_hash: "5c5a2390"
+source_hash: "6ac702f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các thống kê cho đến giờ đọc từ một dòng của $w$. Một đi�
 
 ::: definition def:pst-excedance (Điểm vượt)
 Một **điểm vượt** của $w \in S_n$ là một vị trí $i$ với $w_i > i$. Ta viết $\operatorname{exc}(w)$ cho số điểm vượt của $w$. Một vị trí $i$ với $w_i < i$ là một [điểm hụt]{.idx}.
+:::
+
+::: lean def:pst-excedance
 :::
 
 Trong các chu trình của $w$, một điểm vượt là một bước $i \to w(i)$ đi lên, và một điểm hụt là một bước đi xuống. Một chu trình độ dài $\ell \ge 2$ có ít nhất một bước đi lên và một bước đi xuống, còn một điểm bất động không có bước nào. Với $n = 3$, hoán vị đồng nhất không có điểm vượt nào, $132$, $213$, $321$ và $312$ có một, và $231$ có hai: $w_1 = 2 > 1$ và $w_2 = 3 > 2$. Vậy $\operatorname{exc}$ có phân phối $1, 4, 1$ trên $S_3$, đúng là hàng $A(3, k)$ của @sec:pst-eulerian. Ngoài ra, $i$ là một điểm hụt của $w$ đúng khi $w_i$ là một điểm vượt của $w^{-1}$, vì $w^{-1}(w_i) = i > w_i$. Vậy số điểm hụt của $w$ là $\operatorname{exc}(w^{-1})$.
@@ -44,7 +47,7 @@ for m := 1; m <= len(w); m++ {
 Song ánh cơ bản trên $w = 3612574$. Trái: các chu trình của $w$, được tô màu. Phải: từ $\hat{w} = 3157426$. Các kỷ lục 3, 5 và 7 của nó mở đầu các chu trình, và một vạch trước mỗi kỷ lục cắt từ trở lại thành các chu trình.
 :::
 
-::: theorem thm:pst-fundamental-bijection (Song ánh cơ bản)
+::: theorem thm:pst-fundamental-bijection (Song ánh cơ bản) {lean="none: needs the standard cycle form, not in Mathlib"}
 Ánh xạ $w \mapsto \hat{w}$ là một song ánh từ $S_n$ đến $S_n$. Với mỗi $w \in S_n$,
 $$ \operatorname{cyc}(w) = \operatorname{rec}(\hat{w}), \qquad \operatorname{des}(\hat{w}) = |\{i : w_i < i\}| = \operatorname{exc}(w^{-1}) . $$ {#eq:pst-fundamental}
 :::
@@ -57,7 +60,7 @@ Vậy có thể đọc lại $w$ từ $u = \hat{w}$: cắt $u$ trước mỗi k�
 Về các điểm giảm, xét hai chữ kề nhau $a$, $b$ của $\hat{w}$. Nếu $b$ mở đầu một chu trình mới, nó là một kỷ lục, nên $a < b$ là một điểm tăng. Trong trường hợp này $a$ là chữ cuối của chu trình chứa nó, nên $w(a)$ là chữ đầu của chu trình đó, là chữ lớn nhất, và $w(a) \ge a$. Nếu $a$ và $b$ nằm trong cùng một chu trình, thì $b = w(a)$, nên $a > b$ đúng khi $w(a) < a$. Chữ cuối của $\hat{w}$ là chữ cuối của chu trình chứa nó, nên một lần nữa $w(a) \ge a$. Vậy các điểm giảm của $\hat{w}$ tương ứng một đối một với các chữ $a$ có $w(a) < a$. Đẳng thức cuối đã được chứng minh ở trên.
 :::
 
-::: corollary cor:pst-exc-eulerian (Điểm vượt và kỷ lục)
+::: corollary cor:pst-exc-eulerian (Điểm vượt và kỷ lục) {lean="none: rests on the fundamental bijection"}
 Với $1 \le k \le n$, số các $w \in S_n$ với $\operatorname{exc}(w) = k - 1$ là số Euler $A(n, k)$. Số các $w \in S_n$ với $\operatorname{rec}(w) = k$ là số Stirling $c(n, k)$.
 :::
 

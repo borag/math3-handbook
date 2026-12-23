@@ -1,7 +1,7 @@
 ---
 title: Hàm chỉnh hình là giải tích
 source: content/N5-complex-analysis/04-integral-formula/02-cif-taylor.md
-source_hash: "dc8e85d1"
+source_hash: "68872f76"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ f(z) = \frac{1}{2\pi i} \oint_{C(a, r)} \sum_{n = 0}^{\infty} \frac{f(\zeta) 
 với $a_n(r)$ là tích phân của @eq:cif-coefficients trên $C(a, r)$. Vậy trên $D(a, r)$ hàm $f$ là tổng của một chuỗi lũy thừa, và theo @prop:cps-coefficients các hệ số của nó là $a_n(r) = f^{(n)}(a)/n!$. Giá trị này không phụ thuộc vào $r$, nên một chuỗi dùng được cho mọi $z$ trong $D(a, R)$.
 :::
 
+::: lean thm:cif-analytic
+:::
+
 Đây là định lý làm cho giải tích phức khác với giải tích thực. Với một hàm thực, có đạo hàm tại mỗi điểm không cho đạo hàm cấp hai, và ngay cả một hàm có mọi đạo hàm cũng không nhất thiết là tổng của chuỗi Taylor của nó (@ex:ps-flat). Với một hàm phức, một đạo hàm phức tại mỗi điểm của một tập mở cho tất cả các đạo hàm.
 
 ::: corollary cor:cif-smooth (Đạo hàm mọi cấp)
@@ -33,6 +36,9 @@ Một hàm chỉnh hình trên một tập mở $U$ có đạo hàm phức mọi
 
 ::: proof
 Gần mỗi điểm, $f$ là một chuỗi lũy thừa, và một chuỗi lũy thừa có đạo hàm mọi cấp trong đĩa của nó (@cor:cps-smooth). Các đạo hàm riêng của $u$ và $v$ đến từ $f' = u_x + i v_x = v_y - i u_y$ theo @thm:hol-cauchy-riemann, áp dụng lại cho $f'$, $f''$, và cứ thế. Vậy tất cả chúng đều liên tục, và @cor:hol-harmonic-parts áp dụng được mà không cần giả thiết bổ sung của nó.
+:::
+
+::: lean cor:cif-smooth
 :::
 
 Vậy các từ chỉnh hình và giải tích gọi tên cùng một lớp hàm trên các tập mở. Một chiều là @cor:cps-analytic-holomorphic, và chiều kia là @thm:cif-analytic.
@@ -50,6 +56,9 @@ $$ f^{(n)}(z) = \frac{n!}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z)^{n
 Cho $F(z)$ là vế phải của @eq:cif-formula. Với $n = 0$, phát biểu chính là @thm:cif-integral-formula. Thương sai phân của tích phân là
 $$ \frac{F(z + h) - F(z)}{h} = \frac{1}{2\pi i} \oint_{C(a, r)} \frac{f(\zeta)}{(\zeta - z - h)(\zeta - z)} \, d\zeta . $$
 Khi $h \to 0$, hàm dưới dấu tích phân hội tụ đều trên đường tròn tới $f(\zeta)/(\zeta - z)^2$, vì $|\zeta - z|$ luôn không nhỏ hơn $r - |z - a| > 0$. Vậy $f'(z)$ là tích phân với bình phương, theo @prop:cint-uniform-limit. Cùng bước đó, áp dụng cho tích phân với lũy thừa $n + 1$, cho đạo hàm tiếp theo với thừa số $n + 1$, và quy nạp theo $n$ hoàn tất chứng minh.
+:::
+
+::: lean thm:cif-derivative-formula
 :::
 
 Công thức có thể đọc theo hai cách. Nó tính đạo hàm từ các giá trị trên một đường tròn, và nó tính tích phân từ đạo hàm. Chẳng hạn,

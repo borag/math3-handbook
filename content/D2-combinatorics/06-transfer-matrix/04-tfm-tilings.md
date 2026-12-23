@@ -10,6 +10,9 @@ The opening of the chapter asked for the tilings of a strip by dominoes. This se
 A domino is a rectangle of $1 \times 2$ or $2 \times 1$ unit squares. A **domino tiling** of a board of $m$ rows and $n$ columns of unit squares is a set of dominoes that covers each square of the board once. Each domino lies on two squares of the board that share a side.
 :::
 
+::: lean def:tfm-domino-tiling
+:::
+
 A tiling is a [[perfect-matching|perfect matching]] of the grid graph whose vertices are the squares, as in the exercises of D1 on matchings. A board with $mn$ odd has no tiling, since each domino covers two squares.
 
 Number the rows $0, 1, \dots, m - 1$ and the columns $1, \dots, n$. Cut the board along the line between the columns $j$ and $j + 1$. A domino that lies flat may cross the cut, and the state of the cut is the set of rows in which a domino crosses it. We write a state as a word of $m$ bits, or as the number whose binary digits they are, with row $r$ as the bit of $2^r$. The cut before the first column and the cut after the last column have the state 0, since no domino leaves the board.
@@ -24,6 +27,9 @@ The number of domino tilings of a $2 \times n$ strip is the Fibonacci number $F_
 From the state 0 a column is one upright domino, back to the state 0, or two flat dominoes, to the state 3. From the state 3 the column is full, and the next state is 0. The states 1 and 2 cannot be reached from 0. So the transfer matrix on the states 0 and 3 is the Fibonacci matrix of @sec:tfm-walks, and the entry $(0, 0)$ of its $n$-th power is $F_{n+1}$, by the inverse we found there.
 :::
 
+::: lean prop:tfm-domino-2n
+:::
+
 This is the count $d_n$ of @exr:rec-domino-strip, now found as walks.
 
 ## The strip of height 3
@@ -36,7 +42,7 @@ The six states of the cuts of a $3 \times n$ strip that can be reached from the 
 
 The states 2 and 5 never appear, since from 2 the free rows 0 and 2 are not adjacent and both need flat dominoes, which gives 5, and from 5 the next state is 2.
 
-::: proposition prop:tfm-domino-3n (Tilings of a 3 by n strip)
+::: proposition prop:tfm-domino-3n (Tilings of a 3 by n strip) {lean="none: needs a transfer matrix for the `3 × n` strip, long"}
 Let $t_n$ be the number of domino tilings of a $3 \times n$ strip. Then
 $$ \sum_{n \ge 0} t_n x^n = \frac{1 - x^2}{1 - 4x^2 + x^4} , $$ {#eq:tfm-domino-3n}
 so $t_n = 0$ for odd $n$, and $t_n = 4 t_{n-2} - t_{n-4}$ for even $n \ge 4$, with $t_0 = 1$ and $t_2 = 3$.
@@ -92,7 +98,7 @@ The function `Domino(m, n)` multiplies the vector of the state 0 by $T_m$ $n$ ti
 
 For a fixed height $m$ the generating function of the tilings of the $m \times n$ boards is rational, by @thm:tfm-transfer, with a denominator of degree at most $2^m$. The degree grows fast with $m$, and for the square $n \times n$ boards the transfer matrix gives no closed form. Kasteleyn, and Temperley and Fisher, found one in 1961 by a different method, which writes the count as a determinant of a signed matrix of the grid graph.
 
-::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley and Fisher)
+::: theorem thm:tfm-kasteleyn (Kasteleyn, Temperley and Fisher) {lean="none: Kasteleyn matrices and their eigenvalues, long"}
 The number of domino tilings of a board of $m$ rows and $n$ columns is
 $$ \prod_{j=1}^{\lceil m/2 \rceil} \prod_{k=1}^{\lceil n/2 \rceil} \Bigl( 4 \cos^2 \frac{j \pi}{m + 1} + 4 \cos^2 \frac{k \pi}{n + 1} \Bigr) . $$ {#eq:tfm-kasteleyn}
 :::

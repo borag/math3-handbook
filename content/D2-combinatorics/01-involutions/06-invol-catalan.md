@@ -10,16 +10,25 @@ D1 found the Catalan numbers in four families: binary trees, Dyck paths, bracket
 A **Dyck path** of semilength $n$ is a word in the letters $U$ and $D$ with $n$ letters of each kind such that each prefix has at least as many letters $U$ as letters $D$. As a path in the plane it uses the steps $U = (1, 1)$ and $D = (1, -1)$ from $(0, 0)$ to $(2n, 0)$ and never goes below the horizontal axis.
 :::
 
+::: lean def:invol-dyck-path
+:::
+
 This is the definition of @sec:catalan-numbers. We say "semilength $n$" for the length $2n$, so that the index matches $C_n$. By @prop:gf-dyck-count there are $C_n$ Dyck paths of semilength $n$.
 
 ::: definition def:invol-plane-tree (Plane tree)
 A **plane tree** is a [[rooted-tree|rooted tree]] in which the children of each vertex are put in an order, from left to right. Equivalently, a plane tree is a root together with a finite list $(T_1, \dots, T_k)$ of plane trees, $k \ge 0$, the subtrees of the children of the root in order.
 :::
 
+::: lean def:invol-plane-tree
+:::
+
 D1 called these trees ordered trees. A plane tree is not a binary tree. A vertex of a plane tree can have any number of children, and a single child is not a left or a right child. There is one plane tree with no edge, one with one edge, two with two edges (a path, and a root with two children), and five with three edges.
 
 ::: definition def:invol-noncrossing-partition (Noncrossing partition)
 A partition of $[n]$ into blocks is a **noncrossing partition** if there are no $a < b < c < d$ such that $a$ and $c$ lie in one block and $b$ and $d$ lie in another block.
+:::
+
+::: lean def:invol-noncrossing-partition
 :::
 
 Put the points $1, \dots, n$ in order on a circle and draw each block as the polygon on its points. Then the partition is noncrossing exactly when no two of these polygons meet. Of the 15 partitions of $[4]$, only $\{1, 3\}, \{2, 4\}$ is crossing, and @fig:invol-noncrossing shows the other 14. The noncrossing partitions were first studied as a family by Kreweras [@kreweras1972].
@@ -57,6 +66,9 @@ So the following reading inverts the map. Keep a stack of the open blocks with t
 All four families now have the size of the Dyck paths, which is $C_n$ by @prop:gf-dyck-count.
 :::
 
+::: lean thm:invol-catalan-bijections
+:::
+
 @fig:invol-plane-tree-dyck shows map 1 for a tree with five edges. Each edge gives a matched pair: its letter $U$ and the letter $D$ that returns to the same height.
 
 ::: figure fig:invol-plane-tree-dyck {fig=d2-invol-plane-tree-dyck width=0.9}
@@ -69,7 +81,7 @@ The function `DyckToNC` in `examples/D2/involution` is the stack reading of map 
 
 The third proof of the Catalan formula counts words by their rotations. Let $x = (x_1, \dots, x_N)$ be a sequence of integers, the steps. Its [partial sums]{.idx} are $s_j = x_1 + \dots + x_j$, with $s_0 = 0$. The [rotation]{.idx} of $x$ by $r$, for $0 \le r < N$, is $(x_{r+1}, \dots, x_N, x_1, \dots, x_r)$. Call a rotation good if all its partial sums $s_1, \dots, s_N$ are positive. The **cycle lemma** counts the good rotations.
 
-::: theorem thm:invol-cycle-lemma (The cycle lemma)
+::: theorem thm:invol-cycle-lemma (The cycle lemma) {lean="none: a long combinatorial proof on rotations"}
 Let $x_1, \dots, x_N$ be integers with $x_i \le 1$ for each $i$ and with the sum $k = x_1 + \dots + x_N \ge 1$. Then exactly $k$ of the $N$ rotations of $x$ are good.
 :::
 
@@ -131,9 +143,12 @@ Let $W$ be the set of words with $n + 1$ letters $U = +1$ and $n$ letters $D = -
 A good word starts with $U$, and the rest stays at height at least 1 and ends at height 1. So the good words are the words $UP$ with $P$ a Dyck path of semilength $n$. Finally, $\frac{1}{2n+1}\binom{2n+1}{n} = \frac{(2n)!}{n!\,(n+1)!} = \frac{1}{n+1}\binom{2n}{n}$.
 :::
 
+::: lean cor:invol-catalan-third-proof
+:::
+
 The same count with $a$ letters $+1$ and $b$ letters $-1$ gives the [[ballot-problem|ballot theorem]] of D1 again.
 
-::: corollary cor:invol-ballot (The ballot theorem by the cycle lemma)
+::: corollary cor:invol-ballot (The ballot theorem by the cycle lemma) {lean="none: rests on the cycle lemma"}
 Let $a > b \ge 0$. Of the $\binom{a+b}{a}$ words with $a$ letters $+1$ and $b$ letters $-1$, exactly $\frac{a - b}{a + b}\binom{a+b}{a}$ have all their partial sums positive.
 :::
 

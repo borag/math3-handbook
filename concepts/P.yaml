@@ -2898,3 +2898,872 @@
     vi: biến phân bậc hai
   home: P3/13-brownian-motion/05-brown-paths
   prerequisites: [brownian-motion, total-variation]
+- id: hitting-time
+  term:
+    en: hitting time
+    vi: thời điểm chạm
+  forms:
+    en: [hitting times, first passage time, first passage times]
+    vi: [các thời điểm chạm]
+  home: P4/02-countable-chains/02-cmc-hitting
+  prerequisites: [canonical-markov-chain, stopping-time]
+  mathlib: MeasureTheory.hittingAfter
+- id: return-time
+  term:
+    en: first return time
+    vi: thời điểm quay lại đầu tiên
+  forms:
+    en: [first return times, return time, return times]
+    vi: [thời điểm quay lại, các thời điểm quay lại, thời gian quay lại]
+  home: P4/02-countable-chains/02-cmc-hitting
+  prerequisites: [hitting-time, recurrent-state]
+- id: chain-excursion
+  term:
+    en: excursion of a chain
+    vi: chuyến đi của xích
+  forms:
+    en: [excursions of a chain]
+    vi: [các chuyến đi của xích]
+  home: P4/02-countable-chains/03-cmc-excursions
+  prerequisites: [return-time, strong-markov-property]
+- id: invariant-measure-chain
+  term:
+    en: invariant measure of a chain
+    vi: độ đo bất biến của xích
+  forms:
+    en: [invariant measures of a chain]
+    vi: [các độ đo bất biến của xích]
+  home: P4/02-countable-chains/04-cmc-invariant
+  prerequisites: [chain-excursion, stationary-distribution]
+  mathlib: ProbabilityTheory.Kernel.Invariant
+- id: null-recurrent-state
+  term:
+    en: null recurrent state
+    vi: trạng thái hồi quy không
+  forms:
+    en: [null recurrent, null recurrent states]
+    vi: [hồi quy không]
+  home: P4/02-countable-chains/05-cmc-positive
+  prerequisites: [recurrent-state, positive-recurrent-state, return-time]
+- id: kac-formula
+  term:
+    en: Kac's formula
+    vi: công thức Kac
+  forms:
+    en: [Kac's lemma]
+    vi: [bổ đề Kac]
+  home: P4/02-countable-chains/05-cmc-positive
+  prerequisites: [return-time, stationary-distribution, invariant-measure-chain]
+- id: markov-chain-ergodic-theorem
+  term:
+    en: ergodic theorem for Markov chains
+    vi: định lý ergodic cho xích Markov
+  forms:
+    en: [ergodic theorem for chains]
+    vi: [định lý ergodic cho xích]
+  home: P4/02-countable-chains/06-cmc-ergodic
+  prerequisites: [chain-excursion, kolmogorov-strong-law, positive-recurrent-state]
+- id: stochastic-process
+  term:
+    en: stochastic process
+    vi: quá trình ngẫu nhiên
+  forms:
+    en: [stochastic processes, random process]
+    vi: [các quá trình ngẫu nhiên]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [random-element, probability-space]
+- id: sample-path
+  term:
+    en: sample path
+    vi: quỹ đạo mẫu
+  forms:
+    en: [sample paths]
+    vi: [các quỹ đạo mẫu]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [stochastic-process]
+- id: finite-dimensional-distributions
+  term:
+    en: finite-dimensional distributions
+    vi: các phân phối hữu hạn chiều
+  forms:
+    en: [finite-dimensional distribution, finite-dimensional laws]
+    vi: [phân phối hữu hạn chiều]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [stochastic-process, random-element]
+- id: cylinder-sigma-algebra
+  term:
+    en: cylinder σ-algebra
+    vi: σ-đại số trụ
+  forms:
+    en: [cylinder σ-algebras, measurable cylinder, measurable cylinders]
+    vi: [trụ đo được]
+  home: P4/01-kolmogorov-extension/02-kext-processes
+  prerequisites: [product-sigma-algebra]
+- id: projective-measure-family
+  term:
+    en: projective family of measures
+    vi: họ độ đo xạ ảnh
+  forms:
+    en: [projective families of measures, consistent family of measures]
+    vi: [các họ độ đo xạ ảnh, họ độ đo tương thích]
+  home: P4/01-kolmogorov-extension/03-kext-projective
+  prerequisites: [finite-dimensional-distributions, product-sigma-algebra]
+  mathlib: MeasureTheory.IsProjectiveMeasureFamily
+- id: kolmogorov-extension-theorem
+  term:
+    en: Kolmogorov extension theorem
+    vi: định lý mở rộng Kolmogorov
+  forms:
+    en: [Kolmogorov's extension theorem, Daniell-Kolmogorov theorem]
+    vi: [định lý Daniell-Kolmogorov]
+  home: P4/01-kolmogorov-extension/04-kext-extension
+  prerequisites: [projective-measure-family, polish-space, premeasure]
+  mathlib: MeasureTheory.projectiveLimit
+- id: canonical-process
+  term:
+    en: canonical process
+    vi: quá trình chính tắc
+  forms:
+    en: [canonical processes, coordinate process]
+    vi: [các quá trình chính tắc, quá trình tọa độ]
+  home: P4/01-kolmogorov-extension/05-kext-canonical
+  prerequisites: [kolmogorov-extension-theorem, stochastic-process]
+- id: harmonic-function-chain
+  term:
+    en: harmonic function of a chain
+    vi: hàm điều hòa của xích
+  forms:
+    en: [harmonic functions of a chain, harmonic for the chain]
+    vi: [các hàm điều hòa của xích, điều hòa đối với xích]
+  home: P4/03-harmonic-drift/02-drift-harmonic
+  prerequisites: [transition-matrix, harmonic-function]
+- id: minimal-nonnegative-solution
+  term:
+    en: minimal nonnegative solution
+    vi: nghiệm không âm nhỏ nhất
+  forms:
+    en: [minimal nonnegative solutions]
+    vi: [các nghiệm không âm nhỏ nhất]
+  home: P4/03-harmonic-drift/02-drift-harmonic
+  prerequisites: [hitting-time]
+- id: superharmonic-function-chain
+  term:
+    en: superharmonic function of a chain
+    vi: hàm siêu điều hòa của xích
+  forms:
+    en: [superharmonic functions of a chain, superharmonic for the chain]
+    vi: [các hàm siêu điều hòa của xích, siêu điều hòa đối với xích]
+  home: P4/03-harmonic-drift/03-drift-superharmonic
+  prerequisites: [harmonic-function-chain, supermartingale]
+- id: liouville-property-chain
+  term:
+    en: Liouville property of a chain
+    vi: tính chất Liouville của xích
+  forms:
+    en: [Liouville property for a chain]
+    vi: [tính chất Liouville đối với xích]
+  home: P4/03-harmonic-drift/03-drift-superharmonic
+  prerequisites: [harmonic-function-chain]
+- id: drift-of-function
+  term:
+    en: drift of a function
+    vi: độ trôi của hàm
+  forms:
+    en: [drifts of a function]
+    vi: [độ trôi của một hàm]
+  home: P4/03-harmonic-drift/05-drift-recurrence
+  prerequisites: [superharmonic-function-chain]
+- id: foster-lyapunov-criterion
+  term:
+    en: Foster-Lyapunov criterion
+    vi: tiêu chuẩn Foster-Lyapunov
+  forms:
+    en: [Foster's criterion, drift criterion]
+    vi: [tiêu chuẩn Foster, tiêu chuẩn độ trôi]
+  home: P4/03-harmonic-drift/06-drift-foster
+  prerequisites: [drift-of-function, positive-recurrent-state]
+- id: mixing-time
+  term:
+    en: mixing time
+    vi: thời gian trộn
+  forms:
+    en: [mixing times]
+    vi: [các thời gian trộn]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [total-variation-distance, stationary-distribution]
+- id: lazy-chain
+  term:
+    en: lazy chain
+    vi: xích lười
+  forms:
+    en: [lazy chains, lazy walk, lazy version]
+    vi: [các xích lười, bước đi lười]
+  home: P4/04-mixing-first-look/02-mixt-distance
+  prerequisites: [stationary-distribution]
+- id: strong-stationary-time
+  term:
+    en: strong stationary time
+    vi: thời điểm đạt phân phối dừng mạnh
+  forms:
+    en: [strong stationary times]
+    vi: [các thời điểm đạt phân phối dừng mạnh]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stopping-time, filtration, stationary-distribution]
+- id: separation-distance
+  term:
+    en: separation distance
+    vi: khoảng cách tách
+  forms:
+    en: [separation distances]
+    vi: [các khoảng cách tách]
+  home: P4/04-mixing-first-look/04-mixt-sst
+  prerequisites: [stationary-distribution]
+- id: riffle-shuffle
+  term:
+    en: riffle shuffle
+    vi: xáo bài kiểu riffle
+  forms:
+    en: [riffle shuffles]
+    vi: [xáo kiểu riffle]
+  home: P4/04-mixing-first-look/05-mixt-riffle
+  prerequisites: [stationary-distribution]
+- id: spectral-gap-chain
+  term:
+    en: spectral gap
+    vi: khe phổ
+  forms:
+    en: [spectral gap of a chain, spectral gaps]
+    vi: [khe phổ của xích]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [reversible-chain, spectral-decomposition]
+- id: relaxation-time
+  term:
+    en: relaxation time
+    vi: thời gian hồi phục
+  forms:
+    en: [relaxation times]
+    vi: [các thời gian hồi phục]
+  home: P4/04-mixing-first-look/06-mixt-spectral
+  prerequisites: [spectral-gap-chain]
+- id: chain-conductance
+  term:
+    en: conductance of a chain
+    vi: độ dẫn của xích
+  forms:
+    en: [bottleneck ratio]
+    vi: [tỉ số thắt cổ chai]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [stationary-distribution]
+- id: cheeger-inequality-chain
+  term:
+    en: Cheeger inequality for chains
+    vi: bất đẳng thức Cheeger cho xích
+  forms:
+    en: [Cheeger's inequality for chains]
+    vi: [bất đẳng thức Cheeger đối với xích]
+  home: P4/04-mixing-first-look/07-mixt-conductance
+  prerequisites: [chain-conductance, spectral-gap-chain, rayleigh-quotient]
+
+# P4 Stochastic Processes, Chapter 5
+- id: point-process
+  term:
+    en: point process
+    vi: quá trình điểm
+  forms:
+    en: [point processes]
+    vi: [các quá trình điểm]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [random-element, polish-space]
+- id: intensity-measure
+  term:
+    en: intensity measure
+    vi: độ đo cường độ
+  forms:
+    en: [intensity measures, mean measure]
+    vi: [các độ đo cường độ, độ đo trung bình]
+  home: P4/05-poisson-processes/02-ppp-point-processes
+  prerequisites: [point-process, expectation]
+- id: poisson-point-process
+  term:
+    en: Poisson point process
+    vi: quá trình điểm Poisson
+  forms:
+    en: [Poisson point processes, Poisson random measure]
+    vi: [các quá trình điểm Poisson, độ đo ngẫu nhiên Poisson]
+  home: P4/05-poisson-processes/03-ppp-poisson
+  prerequisites: [point-process, intensity-measure, poisson-distribution]
+- id: poisson-mapping-theorem
+  term:
+    en: mapping theorem for Poisson processes
+    vi: định lý ánh xạ cho quá trình Poisson
+  home: P4/05-poisson-processes/04-ppp-mapping
+  prerequisites: [poisson-point-process, image-measure]
+- id: marking-theorem
+  term:
+    en: marking theorem
+    vi: định lý đánh dấu
+  forms:
+    en: [marked Poisson process, marked Poisson processes]
+    vi: [quá trình Poisson có đánh dấu]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, probability-kernel]
+- id: campbell-theorem
+  term:
+    en: "Campbell's theorem"
+    vi: định lý Campbell
+  forms:
+    en: [Campbell formula]
+    vi: [công thức Campbell]
+  home: P4/05-poisson-processes/05-ppp-campbell
+  prerequisites: [poisson-point-process, characteristic-function]
+- id: nonhomogeneous-poisson-process
+  term:
+    en: nonhomogeneous Poisson process
+    vi: quá trình Poisson không thuần nhất
+  forms:
+    en: [nonhomogeneous Poisson processes, inhomogeneous Poisson process]
+    vi: [các quá trình Poisson không thuần nhất]
+  home: P4/05-poisson-processes/06-ppp-nonhomogeneous
+  prerequisites: [poisson-point-process, poisson-process]
+- id: compound-poisson-process
+  term:
+    en: compound Poisson process
+    vi: quá trình Poisson phức hợp
+  forms:
+    en: [compound Poisson processes]
+    vi: [các quá trình Poisson phức hợp]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [poisson-process, marking-theorem]
+- id: levy-process
+  term:
+    en: Lévy process
+    vi: quá trình Lévy
+  forms:
+    en: [Lévy processes]
+    vi: [các quá trình Lévy]
+  home: P4/05-poisson-processes/07-ppp-levy
+  prerequisites: [compound-poisson-process, brownian-motion]
+
+# P4 Stochastic Processes, Chapter 6
+- id: explosion-time
+  term:
+    en: "explosion time"
+    vi: "thời điểm bùng nổ"
+  forms:
+    en: [explosion times]
+    vi: [các thời điểm bùng nổ]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [holding-time, jump-chain]
+- id: minimal-chain
+  term:
+    en: "minimal chain"
+    vi: "xích tối tiểu"
+  forms:
+    en: [minimal chains]
+    vi: [các xích tối tiểu]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [q-matrix, explosion-time]
+- id: yule-process
+  term:
+    en: "Yule process"
+    vi: "quá trình Yule"
+  forms:
+    en: [Yule processes]
+    vi: [các quá trình Yule]
+  home: P4/06-chains-queues/02-ctq-construction
+  prerequisites: [minimal-chain]
+- id: kolmogorov-backward-equation
+  term:
+    en: "Kolmogorov backward equation"
+    vi: "phương trình lùi Kolmogorov"
+  forms:
+    en: [backward equation, backward equations]
+    vi: [phương trình lùi]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: kolmogorov-forward-equation
+  term:
+    en: "Kolmogorov forward equation"
+    vi: "phương trình tiến Kolmogorov"
+  forms:
+    en: [forward equation, forward equations]
+    vi: [phương trình tiến]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain]
+- id: uniformized-chain
+  term:
+    en: "uniformized chain"
+    vi: "xích đều hóa"
+  forms:
+    en: [uniformized chains]
+    vi: [các xích đều hóa]
+  home: P4/06-chains-queues/04-ctq-kolmogorov
+  prerequisites: [minimal-chain, poisson-process]
+- id: mmc-queue
+  term:
+    en: "M/M/c queue"
+    vi: "hàng đợi M/M/c"
+  forms:
+    en: [M/M/c queues]
+    vi: [các hàng đợi M/M/c]
+  home: P4/06-chains-queues/07-ctq-mmc
+  prerequisites: [mm1-queue, birth-death-chain]
+- id: time-reversed-chain
+  term:
+    en: "time reversal of a chain"
+    vi: "đảo thời gian của xích"
+  forms:
+    en: [time reversal of the chain, time reversals of a chain, reversed chain]
+    vi: [xích đảo thời gian]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [minimal-chain, detailed-balance]
+- id: burke-theorem
+  term:
+    en: "Burke's theorem"
+    vi: "định lý Burke"
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue, time-reversed-chain, poisson-process]
+- id: jackson-network
+  term:
+    en: "Jackson network"
+    vi: "mạng Jackson"
+  forms:
+    en: [Jackson networks]
+    vi: [các mạng Jackson]
+  home: P4/06-chains-queues/08-ctq-networks
+  prerequisites: [mmc-queue]
+
+- id: renewal-process
+  term:
+    en: renewal process
+    vi: quá trình đổi mới
+  forms:
+    en: [renewal processes]
+    vi: [các quá trình đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [poisson-process, kolmogorov-strong-law]
+- id: renewal-function
+  term:
+    en: renewal function
+    vi: hàm đổi mới
+  forms:
+    en: [renewal functions]
+    vi: [các hàm đổi mới]
+  home: P4/07-renewal-theory/02-renw-process
+  prerequisites: [renewal-process]
+- id: elementary-renewal-theorem
+  term:
+    en: elementary renewal theorem
+    vi: định lý đổi mới sơ cấp
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function, stopping-time]
+- id: renewal-equation
+  term:
+    en: renewal equation
+    vi: phương trình đổi mới
+  forms:
+    en: [renewal equations]
+    vi: [các phương trình đổi mới]
+  home: P4/07-renewal-theory/03-renw-elementary
+  prerequisites: [renewal-function]
+- id: blackwell-renewal-theorem
+  term:
+    en: Blackwell's renewal theorem
+    vi: định lý đổi mới Blackwell
+  forms:
+    en: [Blackwell renewal theorem]
+    vi: [định lý Blackwell về đổi mới]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-function, positive-recurrent-state]
+- id: directly-riemann-integrable
+  term:
+    en: directly Riemann integrable
+    vi: khả tích Riemann trực tiếp
+  forms:
+    en: [direct Riemann integrability]
+    vi: [tính khả tích Riemann trực tiếp]
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [riemann-integral]
+- id: key-renewal-theorem
+  term:
+    en: key renewal theorem
+    vi: định lý đổi mới then chốt
+  home: P4/07-renewal-theory/04-renw-key
+  prerequisites: [renewal-equation, blackwell-renewal-theorem, directly-riemann-integrable]
+- id: renewal-reward-theorem
+  term:
+    en: renewal reward theorem
+    vi: định lý đổi mới có thưởng
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [elementary-renewal-theorem]
+- id: regenerative-process
+  term:
+    en: regenerative process
+    vi: quá trình tái sinh
+  forms:
+    en: [regenerative processes]
+    vi: [các quá trình tái sinh]
+  home: P4/07-renewal-theory/06-renw-reward
+  prerequisites: [renewal-process]
+- id: littles-law
+  term:
+    en: Little's law
+    vi: định luật Little
+  forms:
+    en: [Little's formula]
+    vi: [công thức Little]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [renewal-reward-theorem]
+- id: mg1-queue
+  term:
+    en: M/G/1 queue
+    vi: hàng đợi M/G/1
+  forms:
+    en: [M/G/1 queues]
+    vi: [các hàng đợi M/G/1]
+  home: P4/07-renewal-theory/07-renw-queues
+  prerequisites: [poisson-process, stationary-distribution]
+- id: markov-chain-clt
+  term:
+    en: central limit theorem for Markov chains
+    vi: định lý giới hạn trung tâm cho xích Markov
+  home: P4/07-renewal-theory/08-renw-chain-clt
+  prerequisites: [positive-recurrent-state, standardized-sum]
+
+- id: offspring-distribution
+  term:
+    en: offspring distribution
+    vi: phân phối số con
+  forms:
+    en: [offspring distributions, offspring law, offspring laws]
+    vi: [phân phối của số con]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [branching-process, probability-generating-function]
+- id: subcritical-branching-process
+  term:
+    en: subcritical branching process
+    vi: quá trình phân nhánh dưới tới hạn
+  forms:
+    en: [subcritical branching processes, subcritical process]
+    vi: [quá trình dưới tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: critical-branching-process
+  term:
+    en: critical branching process
+    vi: quá trình phân nhánh tới hạn
+  forms:
+    en: [critical branching processes]
+    vi: [các quá trình phân nhánh tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: supercritical-branching-process
+  term:
+    en: supercritical branching process
+    vi: quá trình phân nhánh trên tới hạn
+  forms:
+    en: [supercritical branching processes, supercritical process]
+    vi: [quá trình trên tới hạn]
+  home: P4/08-branching-processes/02-brp-criticality
+  prerequisites: [offspring-distribution, extinction-probability]
+- id: size-biased-law
+  term:
+    en: size-biased law
+    vi: phân phối thiên lệch theo kích thước
+  forms:
+    en: [size-biased laws, size-biased distribution]
+    vi: [các phân phối thiên lệch theo kích thước]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [offspring-distribution]
+- id: kesten-stigum-theorem
+  term:
+    en: Kesten-Stigum theorem
+    vi: định lý Kesten-Stigum
+  forms:
+    en: [theorem of Kesten and Stigum]
+    vi: [định lý của Kesten và Stigum]
+  home: P4/08-branching-processes/04-brp-martingale
+  prerequisites: [supercritical-branching-process, size-biased-law, supermartingale]
+- id: total-progeny
+  term:
+    en: total progeny
+    vi: tổng số con cháu
+  forms:
+    en: [total progenies]
+    vi: [tổng số thành viên của dòng]
+  home: P4/08-branching-processes/05-brp-progeny
+  prerequisites: [offspring-distribution]
+- id: multitype-branching-process
+  term:
+    en: multitype branching process
+    vi: quá trình phân nhánh nhiều loại
+  forms:
+    en: [multitype branching processes, multitype Galton-Watson process]
+    vi: [quá trình Galton-Watson nhiều loại]
+  home: P4/08-branching-processes/06-brp-multitype
+  prerequisites: [offspring-distribution]
+- id: reed-frost-model
+  term:
+    en: Reed-Frost model
+    vi: mô hình Reed-Frost
+  forms:
+    en: [Reed-Frost epidemic, Reed-Frost epidemics]
+    vi: [dịch Reed-Frost]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [branching-process, coupling]
+- id: basic-reproduction-number
+  term:
+    en: basic reproduction number
+    vi: số sinh sản cơ bản
+  forms:
+    en: [basic reproduction numbers]
+    vi: [hệ số lây nhiễm cơ bản]
+  home: P4/08-branching-processes/07-brp-epidemics
+  prerequisites: [reed-frost-model]
+- id: modification-of-process
+  term:
+    en: modification of a process
+    vi: bản sửa đổi của một quá trình
+  forms:
+    en: [modifications of a process, version of a process]
+    vi: [phiên bản của một quá trình]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [stochastic-process, finite-dimensional-distributions]
+- id: indistinguishable-processes
+  term:
+    en: indistinguishable processes
+    vi: các quá trình không phân biệt được
+  forms:
+    en: [indistinguishable]
+    vi: [không phân biệt được]
+  home: P4/10-brownian-construction/02-bmc-modifications
+  prerequisites: [modification-of-process]
+- id: kolmogorov-chentsov-theorem
+  term:
+    en: Kolmogorov-Chentsov theorem
+    vi: định lý Kolmogorov-Chentsov
+  forms:
+    en: [Kolmogorov continuity theorem]
+    vi: [định lý liên tục Kolmogorov]
+  home: P4/10-brownian-construction/03-bmc-chentsov
+  prerequisites: [modification-of-process, holder-continuous]
+- id: wiener-series
+  term:
+    en: Wiener series
+    vi: chuỗi Wiener
+  forms:
+    en: [Paley-Wiener series]
+    vi: [chuỗi Paley-Wiener]
+  home: P4/10-brownian-construction/06-bmc-wiener-series
+  prerequisites: [brownian-motion, uniform-convergence]
+- id: multidimensional-brownian-motion
+  term:
+    en: d-dimensional Brownian motion
+    vi: chuyển động Brown d chiều
+  forms:
+    en: [Brownian motion in several dimensions]
+    vi: [chuyển động Brown nhiều chiều]
+  home: P4/10-brownian-construction/07-bmc-dimensions
+  prerequisites: [brownian-motion, random-vector]
+
+- id: covariance-function
+  term:
+    en: covariance function
+    vi: hàm hiệp phương sai
+  forms:
+    en: [covariance functions]
+    vi: [hàm tự hiệp phương sai]
+  home: P4/09-gaussian-processes/02-gpr-covariance
+  prerequisites: [gaussian-process, gaussian-random-vector]
+- id: stationary-process
+  term:
+    en: stationary process
+    vi: quá trình dừng
+  forms:
+    en: [stationary processes, strictly stationary process, strictly stationary processes]
+    vi: [quá trình dừng mạnh]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [gaussian-process]
+- id: weakly-stationary-process
+  term:
+    en: weakly stationary process
+    vi: quá trình dừng yếu
+  forms:
+    en: [weakly stationary processes, second-order stationary process]
+    vi: [quá trình dừng bậc hai]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [stationary-process, covariance-function]
+- id: spectral-measure-process
+  term:
+    en: spectral measure of a stationary process
+    vi: độ đo phổ của quá trình dừng
+  forms:
+    en: [spectral density of a stationary process]
+    vi: [mật độ phổ của quá trình dừng]
+  home: P4/09-gaussian-processes/03-gpr-stationary
+  prerequisites: [weakly-stationary-process, bochner-theorem]
+- id: ornstein-uhlenbeck-process
+  term:
+    en: Ornstein-Uhlenbeck process
+    vi: quá trình Ornstein-Uhlenbeck
+  forms:
+    en: [Ornstein-Uhlenbeck processes]
+    vi: [quá trình Ornstein-Uhlenbeck dừng]
+  home: P4/09-gaussian-processes/04-gpr-ou
+  prerequisites: [stationary-process, brownian-motion, markov-property]
+- id: brownian-bridge
+  term:
+    en: Brownian bridge
+    vi: cầu Brown
+  forms:
+    en: [Brownian bridges]
+    vi: [cầu chuyển động Brown]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: fractional-brownian-motion
+  term:
+    en: fractional Brownian motion
+    vi: chuyển động Brown phân thứ
+  forms:
+    en: [fractional Brownian motions]
+    vi: [chuyển động Brown phân số]
+  home: P4/09-gaussian-processes/05-gpr-bridge
+  prerequisites: [brownian-motion, covariance-function]
+- id: karhunen-loeve-expansion
+  term:
+    en: Karhunen-Loève expansion
+    vi: khai triển Karhunen-Loève
+  forms:
+    en: [Karhunen-Loève theorem, Karhunen-Loève expansions]
+    vi: [định lý Karhunen-Loève]
+  home: P4/09-gaussian-processes/06-gpr-karhunen
+  prerequisites: [covariance-function]
+- id: gaussian-process-regression
+  term:
+    en: Gaussian process regression
+    vi: hồi quy quá trình Gauss
+  forms:
+    en: [regression with a Gaussian process]
+    vi: [hồi quy bằng quá trình Gauss]
+  home: P4/09-gaussian-processes/07-gpr-regression
+  prerequisites: [covariance-function, gaussian-random-vector]
+
+- id: blumenthal-zero-one-law
+  term:
+    en: Blumenthal's 0-1 law
+    vi: luật 0-1 Blumenthal
+  forms:
+    en: [Blumenthal 0-1 law]
+    vi: [luật 0-1 của Blumenthal]
+  home: P4/11-brownian-paths/02-bpth-blumenthal
+  prerequisites: [brownian-motion, filtration, kolmogorov-zero-one-law]
+- id: levy-modulus-theorem
+  term:
+    en: Lévy's modulus of continuity theorem
+    vi: định lý môđun liên tục Lévy
+  forms:
+    en: [Lévy modulus of continuity]
+    vi: [môđun liên tục Lévy]
+  home: P4/11-brownian-paths/03-bpth-modulus
+  prerequisites: [brownian-motion, modulus-of-continuity]
+- id: point-of-increase
+  term:
+    en: point of increase
+    vi: điểm tăng
+  forms:
+    en: [points of increase]
+    vi: [các điểm tăng]
+  home: P4/11-brownian-paths/06-bpth-increase
+  prerequisites: [brownian-motion]
+- id: brownian-zero-set
+  term:
+    en: zero set of Brownian motion
+    vi: tập không điểm của chuyển động Brown
+  forms:
+    en: [Brownian zero set]
+    vi: [tập không điểm Brown]
+  home: P4/11-brownian-paths/07-bpth-zeros
+  prerequisites: [brownian-motion, measure-zero]
+
+- id: continuous-time-martingale
+  term:
+    en: martingale in continuous time
+    vi: martingale thời gian liên tục
+  forms:
+    en: [continuous-time martingale, continuous-time martingales, martingales in continuous time]
+    vi: [martingale với thời gian liên tục]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [martingale, right-continuous-filtration]
+- id: right-continuous-filtration
+  term:
+    en: right-continuous filtration
+    vi: bộ lọc liên tục phải
+  forms:
+    en: [right-continuous filtrations]
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [filtration]
+- id: usual-conditions
+  term:
+    en: usual conditions
+    vi: các điều kiện thông thường
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [right-continuous-filtration]
+- id: cadlag-path
+  term:
+    en: càdlàg path
+    vi: quỹ đạo càdlàg
+  forms:
+    en: [càdlàg paths, càdlàg, cadlag]
+    vi: [càdlàg]
+  home: P4/12-continuous-martingales/02-ctm-filtrations
+  prerequisites: [stochastic-process]
+- id: brownian-reflection-principle
+  term:
+    en: reflection principle for Brownian motion
+    vi: nguyên lý phản xạ cho chuyển động Brown
+  forms:
+    en: []
+    vi: []
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion, strong-markov-property]
+- id: arcsine-law
+  term:
+    en: arcsine law
+    vi: luật arcsin
+  forms:
+    en: [arcsine laws, Lévy's arcsine law]
+    vi: [luật arcsin của Lévy]
+  home: P4/12-continuous-martingales/06-ctm-reflection
+  prerequisites: [brownian-motion]
+- id: dynkin-formula
+  term:
+    en: Dynkin's formula
+    vi: công thức Dynkin
+  forms:
+    en: [Dynkin formula]
+    vi: []
+  home: P4/12-continuous-martingales/07-ctm-dynkin
+  prerequisites: [brownian-motion, continuous-time-martingale]
+
+- id: donsker-invariance-principle
+  term:
+    en: Donsker's invariance principle
+    vi: nguyên lý bất biến Donsker
+  forms:
+    en: [Donsker's theorem, functional central limit theorem]
+    vi: [định lý Donsker, định lý giới hạn trung tâm phiếm hàm]
+  home: P4/13-donsker/04-dnsk-donsker
+  prerequisites: [brownian-motion, tight-family]
+- id: skorokhod-embedding
+  term:
+    en: Skorokhod embedding
+    vi: phép nhúng Skorokhod
+  forms:
+    en: [Skorokhod embedding theorem, Skorokhod embeddings]
+    vi: [định lý nhúng Skorokhod]
+  home: P4/13-donsker/06-dnsk-skorokhod
+  prerequisites: [brownian-motion, stopping-time]

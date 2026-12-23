@@ -1,7 +1,7 @@
 ---
 title: Định lý Vizing
 source: content/D3-graph-theory/06-edge-coloring/03-ecol-vizing.md
-source_hash: "130478d9"
+source_hash: "37751b99"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Năm 1964, V. G. Vizing chứng minh rằng mọi đồ thị đơn đều có $
 Cho $c$ là một cách tô màu cạnh bộ phận của $G$, và cho $uv_0$ là một cạnh chưa có màu. Một **quạt Vizing** tại $u$ là một dãy $v_0, v_1, \dots, v_k$ gồm các đỉnh kề khác nhau của $u$ sao cho với $1 \le i \le k$ cạnh $uv_i$ có màu, và màu này tự do tại $v_{i-1}$. Quạt là *tối đại* nếu không thể thêm đỉnh kề nào của $u$ vào cuối.
 :::
 
+::: lean def:ecol-fan
+:::
+
 @fig:ecol-fan cho một quạt với $k = 2$. Tìm một quạt tối đại là dễ. Bắt đầu với $v_0$. Chừng nào còn một cạnh $uw$, với $w$ chưa nằm trong quạt, có màu tự do tại đỉnh cuối, thêm $w$ vào.
 
 ::: figure fig:ecol-fan {fig=d3-ecol-fan width=0.5}
@@ -22,7 +25,7 @@ Một quạt $v_0, v_1, v_2$ tại $u$, với bốn màu và $\Delta = 3$. Cạn
 
 Quạt cho phép ta dời màu còn thiếu đi dọc theo nó. Mỗi cạnh của quạt nhận màu của cạnh tiếp theo.
 
-::: lemma lem:ecol-fan-rotation (Phép xoay quạt)
+::: lemma lem:ecol-fan-rotation (Phép xoay quạt) {lean="none: Mathlib has no partial edge colorings and no fans; the proof is long"}
 Cho $v_0, \dots, v_k$ là một quạt tại $u$, và cho $d$ là một màu tự do tại $u$ và tại $v_k$. Tô $uv_{i-1}$ bằng màu cũ của $uv_i$ với $1 \le i \le k$, và tô $uv_k$ bằng màu $d$. Kết quả là một cách tô màu cạnh bộ phận trong đó $uv_0$ có màu, và không cạnh nào khác được thêm hay mất màu.
 :::
 
@@ -36,7 +39,7 @@ Một phép xoay. Trước đó, màu 4 tự do tại $u$ và tại $v_2$. Sau �
 
 Nếu có một màu tự do tại $u$ và tại đỉnh cuối của một quạt tối đại, bổ đề tô được $uv_0$. Nếu không, trước hết một phép đổi trên đường đi làm cho một màu như vậy trở thành tự do.
 
-::: theorem thm:ecol-misra-gries (Bước Misra-Gries)
+::: theorem thm:ecol-misra-gries (Bước Misra-Gries) {lean="none: rests on the rotation of fans and the swap along alternating paths; the proof is long"}
 Cho $G$ là một đồ thị có bậc lớn nhất $\Delta$, cho $c$ là một cách tô màu cạnh bộ phận của $G$ bằng $\Delta + 1$ màu, và cho $uv_0$ là một cạnh chưa có màu. Khi đó tồn tại một cách tô màu cạnh bộ phận bằng $\Delta + 1$ màu trong đó các cạnh có màu là các cạnh có màu của $c$ và cạnh $uv_0$.
 :::
 
@@ -63,6 +66,9 @@ Mọi đồ thị đơn $G$ đều có $\Delta(G) \le \chi'(G) \le \Delta(G) + 1
 
 ::: proof
 Cận dưới là @eq:col-index-lower. Với cận trên, bắt đầu khi chưa có cạnh nào được tô và áp dụng @thm:ecol-misra-gries một lần cho mỗi cạnh.
+:::
+
+::: lean thm:ecol-vizing
 :::
 
 Chứng minh cần một đồ thị đơn: quạt dùng các đỉnh kề khác nhau của $u$, mỗi đỉnh một cạnh. @sec:ecol-multigraphs chỉ ra rằng các đa đồ thị có thể cần nhiều màu hơn.

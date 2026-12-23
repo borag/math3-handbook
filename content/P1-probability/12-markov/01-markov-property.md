@@ -2,7 +2,7 @@
 title: The Markov property
 ---
 
-The chapters before this one studied sequences of independent variables. Many random systems do not have independent steps. Tomorrow's weather depends on today's weather, the next square in a board game depends on the present square, and the next page that a reader of the web opens depends on the page in front of her. In each case the past matters, but only through the present state. This section makes that idea precise.
+The chapters before this one studied sequences of independent variables. Many random systems do not have independent steps. Tomorrow's weather depends on today's weather, and the next square in a board game depends on the present square. The next page that a reader of the web opens depends on the page in front of her. In each case the past matters, but only through the present state. This section makes that idea precise.
 
 Let $S$ be a finite or countable set, the [state space]{.idx}. Its elements are the states. We write $i, j, k$ for states and $X_0, X_1, X_2, \dots$ for a sequence of random variables with values in $S$, all on one probability space. We think of $n$ as time and of $X_n$ as the state at time $n$.
 
@@ -12,10 +12,16 @@ $$ P(i, j) \ge 0 \quad \text{and} \quad \sum_{j \in S} P(i, j) = 1 \quad \text{f
 The row of $i$ is the list of the numbers $P(i, j)$ for $j \in S$. Each row is a law on $S$.
 :::
 
+::: lean def:transition-matrix
+:::
+
 ::: definition def:markov-chain (Markov chain)
 Let $P$ be a transition matrix on $S$ and $\mu$ a law on $S$. A sequence $X_0, X_1, \dots$ with values in $S$ is a [Markov chain]{.idx} with the initial law $\mu$ and the transition matrix $P$ if $\mathbb{P}(X_0 = i) = \mu(i)$ for each $i$, and
 $$ \mathbb{P}(X_{n+1} = j \mid X_0 = i_0, \dots, X_{n-1} = i_{n-1}, X_n = i) = P(i, j) $$ {#eq:markov-property}
 for each $n \ge 0$ and all states $i_0, \dots, i_{n-1}, i, j$ with $\mathbb{P}(X_0 = i_0, \dots, X_n = i) > 0$.
+:::
+
+::: lean def:markov-chain
 :::
 
 Equation @eq:markov-property is the **Markov property**. It says two things. The law of the next state given the whole past depends only on the present state $i$. And this law is the same at each time $n$: the row $P(i, \cdot)$ does not depend on $n$. Chains with this second property are called time homogeneous. In this book each chain is time homogeneous.
@@ -57,6 +63,9 @@ Input: a transition matrix $P$ on the states $0, 1, \dots, m - 1$, a start state
 4. Return $x_0, x_1, \dots, x_n$.
 :::
 
+::: lean alg:markov-simulate
+:::
+
 Step 3 is the inverse transform method of Chapter 3 (@thm:quantile-transform) for the law on row $i$: the state $j$ comes out with probability $P(i, j)$, whatever the earlier states were. So the path satisfies @eq:markov-path with $\mu$ the point mass at $x_0$, and it is a Markov chain by @prop:markov-path. A random start $x_0$ drawn from $\mu$ gives the initial law $\mu$. The Go package `examples/P1/markov` holds a chain as its matrix `P`. The method `Step` does step 3, and the loop of `Simulate` is the algorithm.
 
 ```go file=examples/P1/markov/markov.go region=simulate
@@ -72,7 +81,7 @@ The same construction proves that every pair $(\mu, P)$ has a Markov chain on so
 
 ## The graph of a chain
 
-A transition matrix is a weighted directed graph. Draw a dot for each state and an arrow from $i$ to $j$ for each pair with $P(i, j) > 0$, and write $P(i, j)$ on the arrow. An arrow from $i$ to $i$ is a loop. This picture is the **transition graph** of the chain. The weights on the arrows that leave a state add up to 1, and the chain moves along the arrows like a token in a board game: at each tick it leaves its state along one arrow, chosen with the weights.
+A transition matrix is a weighted directed graph. Draw a dot for each state and an arrow from $i$ to $j$ for each pair with $P(i, j) > 0$, and write $P(i, j)$ on the arrow. An arrow from $i$ to $i$ is a loop. This picture is the **transition graph** of the chain. The weights on the arrows that leave a state add up to 1. The chain moves along the arrows like a token in a board game: at each tick it leaves its state along one arrow, chosen with the weights.
 
 ::: example ex:markov-three (A chain on three states)
 On $S = \{1, 2, 3\}$ let the chain go from 1 to 2 for sure, from 2 to 1 or 3 with probability $\frac12$ each, and from 3 to each state with probability $\frac13$. @fig:markov-chain-diagram shows its graph. Entries 0 have no arrow, so the graph has 6 arrows for the 9 entries. The path $1, 2, 3, 3, 1$ from the start 1 has the probability
@@ -89,7 +98,7 @@ A path of the chain is a [[walk]] along the arrows of the graph, in the sense of
 ::: example ex:markov-weather (The weather chain)
 A town has three kinds of days: sunny, cloudy and rainy. A simple model says that the weather of tomorrow depends only on the weather of today, with the probabilities in the rows
 $$ \begin{array}{c|ccc} & \text{sunny} & \text{cloudy} & \text{rainy} \\ \hline \text{sunny} & 0.7 & 0.2 & 0.1 \\ \text{cloudy} & 0.3 & 0.4 & 0.3 \\ \text{rainy} & 0.2 & 0.3 & 0.5 \end{array} $$
-A sunny day is followed by a sunny day with probability 0.7, so sunny days come in runs. The length of a run of sunny days is geometric (@def:geometric) with the parameter $1 - 0.7 = 0.3$ and the mean $\frac{1}{0.3} \approx 3.3$ days, because each day of the run ends it with probability 0.3, independently of the past. @fig:weather-chain shows the graph and 60 days of the chain, drawn with @alg:markov-simulate.
+A sunny day is followed by a sunny day with probability 0.7, so sunny days come in runs. Each day of a run of sunny days ends the run with probability 0.3, independently of the past. So the length of the run is geometric (@def:geometric) with the parameter $1 - 0.7 = 0.3$ and the mean $\frac{1}{0.3} \approx 3.3$ days. @fig:weather-chain shows the graph and 60 days of the chain, drawn with @alg:markov-simulate.
 :::
 
 ## Four chains that come back
@@ -115,6 +124,9 @@ In words: given $A$, the sequence $X_m, X_{m+1}, \dots$ is a Markov chain with t
 
 ::: proof
 We leave the proof to @exr:markov-restart.
+:::
+
+::: lean prop:markov-restart
 :::
 
 The proposition is the reason why a Markov chain "forgets" its past. Two gamblers with 5 units each have the same future, whatever games they played to get there.

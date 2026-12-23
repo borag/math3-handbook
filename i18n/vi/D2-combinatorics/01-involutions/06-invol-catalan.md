@@ -1,7 +1,7 @@
 ---
 title: Các đối tượng Catalan và bổ đề vòng
 source: content/D2-combinatorics/01-involutions/06-invol-catalan.md
-source_hash: "024e70fa"
+source_hash: "e4b35c41"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ D1 đã tìm thấy các số Catalan trong bốn họ: cây nhị phân, đư�
 Một **đường Dyck** nửa độ dài $n$ là một từ gồm các chữ $U$ và $D$, với $n$ chữ mỗi loại, sao cho mỗi tiền tố có số chữ $U$ ít nhất bằng số chữ $D$. Xem như một đường đi trong mặt phẳng, nó dùng các bước $U = (1, 1)$ và $D = (1, -1)$ từ $(0, 0)$ đến $(2n, 0)$ và không bao giờ đi xuống dưới trục hoành.
 :::
 
+::: lean def:invol-dyck-path
+:::
+
 Đây là định nghĩa của @sec:catalan-numbers. Ta nói "nửa độ dài $n$" thay cho độ dài $2n$, để chỉ số khớp với $C_n$. Theo @prop:gf-dyck-count, có $C_n$ đường Dyck nửa độ dài $n$.
 
 ::: definition def:invol-plane-tree (Cây phẳng)
 Một **cây phẳng** là một [[rooted-tree|cây có gốc]] trong đó các con của mỗi đỉnh được sắp theo một thứ tự, từ trái sang phải. Một cách tương đương, một cây phẳng là một gốc cùng với một danh sách hữu hạn $(T_1, \dots, T_k)$ các cây phẳng, $k \ge 0$, là các cây con của các con của gốc theo thứ tự.
 :::
 
+::: lean def:invol-plane-tree
+:::
+
 D1 gọi các cây này là cây có thứ tự. Một cây phẳng không phải là một cây nhị phân. Một đỉnh của một cây phẳng có thể có bao nhiêu con cũng được, và một con duy nhất không phải là con trái hay con phải. Có một cây phẳng không có cạnh nào, một cây có một cạnh, hai cây có hai cạnh (một đường đi, và một gốc có hai con), và năm cây có ba cạnh.
 
 ::: definition def:invol-noncrossing-partition (Phân hoạch không cắt nhau)
 Một phân hoạch của $[n]$ thành các khối là một **phân hoạch không cắt nhau** nếu không có $a < b < c < d$ nào sao cho $a$ và $c$ nằm trong một khối còn $b$ và $d$ nằm trong một khối khác.
+:::
+
+::: lean def:invol-noncrossing-partition
 :::
 
 Đặt các điểm $1, \dots, n$ theo thứ tự trên một đường tròn và vẽ mỗi khối thành đa giác trên các điểm của nó. Khi đó phân hoạch không cắt nhau đúng khi không có hai đa giác nào gặp nhau. Trong 15 phân hoạch của $[4]$, chỉ có $\{1, 3\}, \{2, 4\}$ là cắt nhau, và @fig:invol-noncrossing cho thấy 14 phân hoạch còn lại. Các phân hoạch không cắt nhau được Kreweras nghiên cứu đầu tiên như một họ [@kreweras1972].
@@ -61,6 +70,9 @@ Vậy cách đọc sau đây đảo ngược ánh xạ. Giữ một ngăn xếp 
 Giờ cả bốn họ đều có kích thước bằng số đường Dyck, tức là $C_n$ theo @prop:gf-dyck-count.
 :::
 
+::: lean thm:invol-catalan-bijections
+:::
+
 @fig:invol-plane-tree-dyck cho thấy ánh xạ 1 với một cây có năm cạnh. Mỗi cạnh cho một cặp ghép đôi: chữ $U$ của nó và chữ $D$ quay về cùng độ cao.
 
 ::: figure fig:invol-plane-tree-dyck {fig=d2-invol-plane-tree-dyck width=0.9}
@@ -73,7 +85,7 @@ Hàm `DyckToNC` trong `examples/D2/involution` là cách đọc bằng ngăn x�
 
 Chứng minh thứ ba của công thức Catalan đếm các từ theo các phép quay của chúng. Cho $x = (x_1, \dots, x_N)$ là một dãy số nguyên, gọi là các bước. Các [tổng riêng phần]{.idx} của nó là $s_j = x_1 + \dots + x_j$, với $s_0 = 0$. [Phép quay]{.idx} của $x$ đi $r$, với $0 \le r < N$, là $(x_{r+1}, \dots, x_N, x_1, \dots, x_r)$. Gọi một phép quay là tốt nếu mọi tổng riêng phần $s_1, \dots, s_N$ của nó đều dương. **Bổ đề vòng** đếm các phép quay tốt.
 
-::: theorem thm:invol-cycle-lemma (Bổ đề vòng)
+::: theorem thm:invol-cycle-lemma (Bổ đề vòng) {lean="none: a long combinatorial proof on rotations"}
 Cho $x_1, \dots, x_N$ là các số nguyên với $x_i \le 1$ với mỗi $i$ và có tổng $k = x_1 + \dots + x_N \ge 1$. Khi đó có đúng $k$ trong $N$ phép quay của $x$ là tốt.
 :::
 
@@ -135,9 +147,12 @@ Cho $W$ là tập các từ có $n + 1$ chữ $U = +1$ và $n$ chữ $D = -1$, n
 Một từ tốt bắt đầu bằng $U$, và phần còn lại luôn ở độ cao ít nhất 1 và kết thúc ở độ cao 1. Vậy các từ tốt là các từ $UP$ với $P$ là một đường Dyck nửa độ dài $n$. Cuối cùng, $\frac{1}{2n+1}\binom{2n+1}{n} = \frac{(2n)!}{n!\,(n+1)!} = \frac{1}{n+1}\binom{2n}{n}$.
 :::
 
+::: lean cor:invol-catalan-third-proof
+:::
+
 Cùng phép đếm đó với $a$ chữ $+1$ và $b$ chữ $-1$ lại cho [[ballot-problem|định lý lá phiếu]] của D1.
 
-::: corollary cor:invol-ballot (Định lý lá phiếu bằng bổ đề vòng)
+::: corollary cor:invol-ballot (Định lý lá phiếu bằng bổ đề vòng) {lean="none: rests on the cycle lemma"}
 Cho $a > b \ge 0$. Trong $\binom{a+b}{a}$ từ có $a$ chữ $+1$ và $b$ chữ $-1$, có đúng $\frac{a - b}{a + b}\binom{a+b}{a}$ từ có mọi tổng riêng phần đều dương.
 :::
 

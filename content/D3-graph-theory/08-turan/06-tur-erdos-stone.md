@@ -12,9 +12,12 @@ Write $K_{r+1}(t)$ for the complete $(r+1)$-partite graph with all parts of size
 Let $r \ge 1$, $t \ge 1$ and $\varepsilon > 0$. There is an $n_0$ such that every graph on $n \ge n_0$ vertices with at least $\left(1 - \frac{1}{r} + \varepsilon\right) \frac{n^2}{2}$ edges contains $K_{r+1}(t)$.
 :::
 
+::: lean thm:tur-erdos-stone
+:::
+
 Turán's theorem says that $(1 - \frac{1}{r}) \frac{n^2}{2}$ edges are about enough for one $K_{r+1}$. The Erdős-Stone theorem says that $\varepsilon n^2$ more edges give a blown-up $K_{r+1}$ with parts as large as we like. We do not prove it here. The proof in D7 Extremal Combinatorics uses the regularity lemma, and an older proof counts complete subgraphs in the spirit of @thm:tur-kst.
 
-::: theorem thm:tur-erdos-simonovits (Erdős and Simonovits)
+::: theorem thm:tur-erdos-simonovits (Erdős and Simonovits) {lean="none: Mathlib has the Erdős-Stone-Simonovits theorem only as an asymptotic equivalence with the Turán density, without its explicit value"}
 Let $H$ be a graph with at least one edge, and let $\chi(H) = r + 1$. Then
 $$ \operatorname{ex}(n, H) = \left(1 - \frac{1}{r} + o(1)\right) \frac{n^2}{2} . $$
 :::
@@ -32,6 +35,9 @@ The ratio $\operatorname{ex}(n, H) / \binom{n}{2}$ is the largest edge density o
 ::: definition def:tur-turan-density (Turán density)
 The **Turán density** of a graph $H$ is
 $$ \pi(H) = \lim_{n \to \infty} \frac{\operatorname{ex}(n, H)}{\binom{n}{2}} . $$
+:::
+
+::: lean def:tur-turan-density
 :::
 
 By @thm:tur-erdos-simonovits, $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$ for every $H$ with an edge. So $\pi(K_3) = \pi(C_5) = \pi(\text{Petersen graph}) = \frac{1}{2}$, $\pi(K_4) = \frac{2}{3}$, and $\pi(H) = 0$ for bipartite $H$. The values $1 - 1/r$ are the only possible densities. @fig:tur-erdos-stone shows the densities for three graphs.

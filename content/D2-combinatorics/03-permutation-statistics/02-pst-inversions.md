@@ -10,6 +10,9 @@ An inversion is a pair of entries in the wrong order. A1 defines the sign of a p
 An **inversion** of a permutation $w = w_1 \cdots w_n$ is a pair $(i, j)$ of places with $i < j$ and $w_i > w_j$. We write $\operatorname{inv}(w)$ for the number of inversions of $w$.
 :::
 
+::: lean def:pst-inversion
+:::
+
 The identity has no inversion. The permutation $n (n - 1) \cdots 1$ has all $\binom{n}{2}$ pairs as inversions, and it is the only one with so many. @fig:pst-inversion-diagram shows two pictures of the inversions of $w = 35142$. In the plot of $w$ each inversion is a pair of dots with the left dot higher. In the strings from the places to the values each inversion is a crossing, as in A1 (@def:permutation-sign).
 
 ::: figure fig:pst-inversion-diagram {fig=d2-pst-inversion-diagram width=1.0}
@@ -31,6 +34,9 @@ If $a$ and $b$ lie in the same cycle of $w$, write it as $(a \; x_1 \cdots x_r \
 Any $w$ arises from the identity by exchanges of two entries, for example by a sort. Both sides of the second equation are 1 at the identity, and both change sign at each exchange. So they agree for all $w$.
 :::
 
+::: lean prop:pst-sign-inversions
+:::
+
 The proposition says that the sign of $w$ is the parity of $n$ minus the number of cycles, so a cycle of length $\ell$ contributes $(-1)^{\ell - 1}$. For $w = 35142$ the cycles are $(1 \; 3)(2 \; 5)(4)$, and $5 - 3 = 2$ and $\operatorname{inv}(w) = 6$ are both even.
 
 ## The Lehmer code
@@ -39,11 +45,14 @@ The proposition says that the sign of $w$ is the parity of $n$ minus the number 
 The **Lehmer code** of $w \in S_n$ is the sequence $L(w) = (c_1, \dots, c_n)$ in which $c_i$ is the number of places $j > i$ with $w_j < w_i$.
 :::
 
+::: lean def:pst-lehmer-code
+:::
+
 So $c_i$ counts the inversions with the left end at place $i$, and
 $$ \operatorname{inv}(w) = c_1 + c_2 + \dots + c_n . $$ {#eq:pst-inv-code}
 There are $n - i$ places after $i$, so $0 \le c_i \le n - i$. For $w = 35142$ the code is $(2, 3, 0, 1, 0)$: after the 3 come the smaller entries 1 and 2, after the 5 come 1, 4 and 2, and so on.
 
-::: proposition prop:pst-lehmer-bijection (The Lehmer code is a bijection)
+::: proposition prop:pst-lehmer-bijection (The Lehmer code is a bijection) {lean="none: no Lehmer code in Mathlib; injectivity is a long proof"}
 The map $w \mapsto L(w)$ is a bijection from $S_n$ to the set of sequences $(c_1, \dots, c_n)$ of integers with $0 \le c_i \le n - i$.
 :::
 
@@ -84,7 +93,7 @@ which writes the rank in the [factorial number system]{.idx}. The test `TestLehm
 
 ## The generating polynomial
 
-::: theorem thm:pst-inversion-gf (The inversion polynomial)
+::: theorem thm:pst-inversion-gf (The inversion polynomial) {lean="none: needs the insertion bijection on `Perm (Fin n)`"}
 For each $n \ge 1$,
 $$ \sum_{w \in S_n} q^{\operatorname{inv}(w)} = (1)(1 + q)(1 + q + q^2) \cdots (1 + q + \dots + q^{n-1}) . $$ {#eq:pst-inversion-gf}
 :::

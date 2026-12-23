@@ -13,11 +13,17 @@ $$ a_n \le \frac{A(r)}{r^n} . $$ {#eq:acf-saddle-bound}
 All terms of $A(r)$ are nonnegative, so one of them is at most the sum: $a_n r^n \le A(r)$.
 :::
 
+::: lean thm:acf-saddle-bound
+:::
+
 The bound holds for every $r$, and the best one minimizes $A(r)/r^n$, or its logarithm $\log A(r) - n \log r$. At the minimum the derivative is 0, which gives the equation
 $$ a(r) = n , \qquad\text{where}\quad a(r) = \frac{r A'(r)}{A(r)} . $$ {#eq:acf-saddle-equation}
 
 ::: definition def:acf-saddle-point (Saddle point)
 Let $a_n \ge 0$, and let $A$ have at least two nonzero coefficients. The [saddle point]{.idx} of $A(r)/r^n$ is the solution $r = r_n$ of @eq:acf-saddle-equation in $(0, R)$, when it exists. The bound $a_n \le A(r_n)/r_n^n$ is the **saddle point bound**.
+:::
+
+::: lean def:acf-saddle-point
 :::
 
 The name comes from the complex plane, where $r_n$ is a saddle point of $\lvert A(z) / z^n \rvert$: @sec:acf-saddle-point shows the surface. The solution is unique when it exists. Write $p_k = a_k r^k / A(r)$: these numbers are nonnegative with the sum 1, and $a(r) = \sum k \, p_k$ is the mean of $k$ for these weights. Its derivative satisfies
@@ -34,7 +40,7 @@ The bound $e^r / r^5$ for $1/5! = 1/120$ as a function of $r$, on a logarithmic 
 
 The saddle point bound needs no singularity, so it applies to the exponential generating functions of fast growing counts.
 
-::: proposition prop:acf-bell-bound (A bound for the Bell numbers)
+::: proposition prop:acf-bell-bound (A bound for the Bell numbers) {lean="none: needs the Bell series `exp(e^x - 1)`, not in Mathlib"}
 Let $r_n$ be the positive solution of $r e^r = n$. Then
 $$ B_n \le n! \, \frac{e^{e^{r_n} - 1}}{r_n^n} = n! \, \frac{e^{n/r_n - 1}}{r_n^n} . $$
 In particular $B_n / n!$ has the growth rate 0.
@@ -52,7 +58,7 @@ The generating function of the partitions, $P(x) = \prod_{m \ge 1} 1/(1 - x^m)$ 
 $$ \log P(r) = \sum_{m \ge 1} \log \frac{1}{1 - r^m} = \sum_{m \ge 1} \sum_{k \ge 1} \frac{r^{mk}}{k} = \sum_{k \ge 1} \frac{1}{k} \, \frac{r^k}{1 - r^k} . $$ {#eq:acf-log-partitions}
 The double sum has nonnegative terms, so the order of summation does not matter.
 
-::: proposition prop:acf-partition-bound (An upper bound for partitions)
+::: proposition prop:acf-partition-bound (An upper bound for partitions) {lean="none: needs the bound of `log` of the Euler product by `ζ(2)`, long"}
 For all $n \ge 1$,
 $$ p(n) \le e^{\pi \sqrt{2n/3}} . $$
 :::

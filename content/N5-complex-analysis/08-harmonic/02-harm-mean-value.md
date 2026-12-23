@@ -11,6 +11,9 @@ A continuous function $u \colon U \to \mathbb{R}$ on an open set $U$ has the **m
 $$ u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + re^{it}) \, dt \qquad \text{for } 0 < r < \rho_a . $$ {#eq:harm-mean}
 :::
 
+::: lean def:harm-mean-value-property
+:::
+
 The definition asks for the mean only on small circles. Harmonic functions have it on all circles that, with their insides, lie in $U$.
 
 ::: theorem thm:harm-mean-value (Mean value theorem for harmonic functions)
@@ -19,6 +22,9 @@ Let $u$ be harmonic on an open set $U$, and let $\bar D(a, r) \subseteq U$. Then
 
 ::: proof
 The closed disc is compact and $U$ is open, so $D(a, R) \subseteq U$ for some $R > r$. By @thm:harm-conjugate-exists there is a holomorphic $f$ on $D(a, R)$ with $\operatorname{Re} f = u$. Take real parts in @eq:cif-mean-value.
+:::
+
+::: lean thm:harm-mean-value
 :::
 
 @fig:harm-mean-value shows the values of a harmonic function on a circle. They lie above and below the value at the centre, and the areas above and below are equal.
@@ -46,12 +52,18 @@ Let $E$ be the set of points of $U$ with a neighbourhood on which $u = M$. It is
 2. The set $\bar U$ is compact, so $u$ takes its maximum at some point $b$. If $b \in U$, part 1 makes $u$ constant on $U$, and by continuity on $\bar U$. Then the maximum is also taken on $\partial U$, which is not empty since $U$ is bounded. The same holds for the minimum.
 :::
 
+::: lean thm:harm-maximum
+:::
+
 The proof of part 1 shows more: a harmonic function on a region that is constant on a nonempty open subset is constant. N2 proved part 2 by another method (@prop:hder-no-interior-max).
 
 ## The Dirichlet problem
 
 ::: definition def:harm-dirichlet-problem (Dirichlet problem)
 Let $U$ be a bounded region and $g \colon \partial U \to \mathbb{R}$ continuous. The **Dirichlet problem** for $U$ and $g$ asks for a function $u$ that is continuous on $\bar U$, harmonic on $U$, and equal to $g$ on $\partial U$.
+:::
+
+::: lean def:harm-dirichlet-problem
 :::
 
 In physics, $g$ is a temperature held fixed on the edge of a plate, and $u$ is the steady temperature inside. Or $g$ is the electric potential on the boundary of a region without charges, and $u$ is the potential inside. @sec:harm-physics returns to these models.
@@ -62,6 +74,9 @@ The Dirichlet problem for a bounded region has at most one solution.
 
 ::: proof
 Let $u_1$ and $u_2$ be solutions. Then $w = u_1 - u_2$ is continuous on $\bar U$, harmonic on $U$ and $0$ on $\partial U$. By @thm:harm-maximum its maximum and its minimum over $\bar U$ are $0$. So $w = 0$.
+:::
+
+::: lean cor:harm-uniqueness
 :::
 
 The corollary also gives stability. If $u_1$ and $u_2$ solve the problem with boundary values $g_1$ and $g_2$, then $|u_1 - u_2| \le \max_{\partial U} |g_1 - g_2|$ on $\bar U$. Small errors in the boundary values give small errors inside.

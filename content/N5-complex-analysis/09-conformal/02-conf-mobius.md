@@ -10,6 +10,9 @@ $$ T(z) = \frac{az + b}{cz + d} . $$ {#eq:conf-mobius}
 If $c \ne 0$, we put $T(-d/c) = \infty$ and $T(\infty) = \frac{a}{c}$. If $c = 0$, we put $T(\infty) = \infty$. We write $T_M$ for the map with the matrix $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$.
 :::
 
+::: lean def:conf-mobius
+:::
+
 The condition $ad - bc \ne 0$ says that the [[determinant]] of $M$ is not $0$. It excludes the constant maps: if $ad = bc$, the numerator and the denominator are proportional. The values at $\infty$ and at $-d/c$ are the limits of $T(z)$, so $T$ is continuous on $\hat{\mathbb{C}}$ with the chordal distance of Chapter 1. Where $cz + d \ne 0$,
 $$ T'(z) = \frac{a (cz + d) - c (az + b)}{(cz + d)^2} = \frac{ad - bc}{(cz + d)^2} \ne 0 , $$ {#eq:conf-mobius-derivative}
 so $T$ is conformal on $\mathbb{C}$ minus the pole.
@@ -34,6 +37,9 @@ So the Möbius maps are closed under composition and inversion. Each one has a m
 1. If the vector $v$ stands for $z$, then $N v$ stands for $T_N(z)$, and $M(Nv) = (MN) v$ stands for $T_M(T_N(z))$.
 2. By part 1, $T_M \circ T_{M^{-1}} = T_{M^{-1}} \circ T_M = T_I$. The matrix $\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ is a multiple of $M^{-1}$, so it gives the same map by part 3.
 3. If $N = \lambda M$, the vectors $Nv$ and $Mv$ are proportional. Conversely, let $T_M = T_N$. Then $P = M^{-1} N$ has $T_P = T_I$. The map $T_P$ fixes $0$, $\infty$ and $1$, so $P \binom01$ is a multiple of $\binom01$, $P \binom10$ is a multiple of $\binom10$, and $P$ is diagonal, $P = \operatorname{diag}(\lambda, \mu)$. Then $T_P(1) = \frac{\lambda}{\mu} = 1$, so $P = \lambda I$ and $N = \lambda M$. If $\det M = 1$, then $\lambda M$ has determinant $1$ exactly when $\lambda^2 = 1$.
+:::
+
+::: lean thm:conf-mobius-group
 :::
 
 In the language of algebra, the Möbius maps form a group under composition, and this group is the group of invertible matrices modulo the nonzero scalar matrices. The program of the chapter stores a Möbius map as a $2 \times 2$ complex matrix, composes maps by the [[matrix-product]] and inverts them with the matrix of part 2.

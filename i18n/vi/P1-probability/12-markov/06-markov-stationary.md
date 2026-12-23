@@ -1,7 +1,7 @@
 ---
 title: Phân phối dừng
 source: content/P1-probability/12-markov/06-markov-stationary.md
-source_hash: "82da6bd3"
+source_hash: "1d13e2eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @fig:n-step phân phối của thời tiết sau $n$ ngày ổn định t�
 Một phân phối $\pi$ trên $S$ là một **phân phối dừng** của ma trận chuyển $P$ nếu
 $$ \sum_{i \in S} \pi(i) \, P(i, j) = \pi(j) \quad \text{với mọi } j \in S . $$ {#eq:markov-stationary}
 Trong dạng hàng, điều này là $\pi P = \pi$.
+:::
+
+::: lean def:stationary-distribution
 :::
 
 Nếu $X_0$ có phân phối $\pi$ thì $X_1$ có phân phối $\pi P = \pi$ theo @thm:chapman-kolmogorov, và theo quy nạp mọi $X_n$ có phân phối $\pi$. Còn hơn thế. Theo @prop:markov-path, dãy $X_1, X_2, \dots$ là một xích với ma trận chuyển $P$ và phân phối ban đầu $\pi P = \pi$. Vậy nó có cùng phân phối với $X_0, X_1, \dots$: một xích bắt đầu từ $\pi$ trông như nhau từ mọi thời điểm trở đi. Xích vẫn di chuyển; chỉ phân phối của nó giữ cố định.
@@ -70,6 +73,9 @@ $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
 Khi $N \to \infty$, vế trái tiến đến $\pi(k) \mathbb{E}_k[T_k]$ theo công thức đuôi. Ở vế phải, $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$, tiến đến 0 theo @lem:markov-geometric-tail. Vậy $\pi(k) \mathbb{E}_k[T_k] = 1$ với mọi $k$. Điều này xác định $\pi$, nên phân phối dừng là duy nhất, và nó là phân phối của phần tồn tại.
 :::
 
+::: lean thm:stationary-exists-unique
+:::
+
 Công thức @eq:markov-kac là bổ đề Kac, theo tên Mark Kac, người chứng minh nó năm 1947 cho các quá trình dừng tổng quát [@kac1947]. Nó biến một phân phối thành một thời gian: một trạng thái với xác suất dừng $\pi(k)$ được thăm trung bình một lần sau mỗi $\frac{1}{\pi(k)}$ bước. Trong xích thời tiết, sau một ngày mưa, ngày mưa tiếp theo đến sau trung bình $\frac{46}{12} \approx 3.83$ ngày, và sau một ngày nắng, ngày nắng tiếp theo đến sau trung bình $\frac{46}{21} \approx 2.19$ ngày.
 
 ## Tính phân phối dừng
@@ -86,16 +92,19 @@ Với một xích nhỏ, hãy giải hệ phương trình tuyến tính @eq:mark
 5. | Đặt $\mu = \mu'$.
 :::
 
+::: lean alg:power-iteration
+:::
+
 Đại lượng ở bước 4 là khoảng cách của Mục 7 giữa hai phân phối. Phương thức `PowerIteration` của gói Go là thuật toán này, với `Forward` cho bước 3.
 
 Với xích thời tiết và $\delta = 10^{-12}$, phương thức dừng sau 35 bước, và câu trả lời của nó trùng với $\frac{1}{46}(21, 13, 12)$ đến 11 chữ số thập phân. Sai số co lại theo hệ số $0.4732$ ở mỗi bước, trị riêng thứ hai của Mục 2, và $0.4732^{35} \approx 4 \cdot 10^{-12}$.
 
 ## Không gian trạng thái vô hạn
 
-Trên một tập vô hạn $S$, một xích tối giản không nhất thiết có phân phối dừng. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ không có phân phối dừng nào. Phương trình @eq:markov-stationary cho nó là $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, nên $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: các hiệu là hằng, và $\pi(j) = a + bj$. Một phân phối không âm với mọi $j$, nên $b = 0$, và khi đó $\sum_j \pi(j)$ bằng 0 hoặc $\infty$, không bao giờ bằng 1. Câu trả lời tổng quát là: một xích tối giản trên một tập đếm được có phân phối dừng khi và chỉ khi các trạng thái của nó hồi quy dương, và khi đó phân phối là duy nhất và được cho bởi @eq:markov-kac [@norris1997]. Bước ngẫu nhiên trên $\mathbb{Z}$ là hồi quy không (@ex:markov-walk-null), và đó là lý do nó không có phân phối dừng.
+Trên một tập vô hạn $S$, một xích tối giản không nhất thiết có phân phối dừng. Bước ngẫu nhiên đơn giản trên $\mathbb{Z}$ không có phân phối dừng nào. Phương trình @eq:markov-stationary cho nó là $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, nên $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: các hiệu là hằng, và $\pi(j) = a + bj$. Một phân phối không âm với mọi $j$, nên $b = 0$, và khi đó $\sum_j \pi(j)$ bằng 0 hoặc $\infty$, không bao giờ bằng 1. Câu trả lời tổng quát như sau. Một xích tối giản trên một tập đếm được có phân phối dừng khi và chỉ khi các trạng thái của nó hồi quy dương, và khi đó phân phối là duy nhất và được cho bởi @eq:markov-kac [@norris1997]. Bước ngẫu nhiên trên $\mathbb{Z}$ là hồi quy không (@ex:markov-walk-null), và đó là lý do nó không có phân phối dừng.
 
 ::: pitfall pit:markov-stationary-not-limit
-Một phân phối dừng không nhất thiết là một giới hạn. Xích Ehrenfest có phân phối dừng $\frac18(1, 3, 3, 1)$ với $M = 3$, nhưng từ trạng thái 0 phân phối của $X_n$ không hội tụ: tại các thời điểm chẵn xích ở trong $\{0, 2\}$, và tại các thời điểm lẻ ở trong $\{1, 3\}$. Ngoài ra, một xích không tối giản có thể có nhiều phân phối dừng. Trong xích của @ex:markov-classes, khối lượng điểm tại 5 là dừng, và phân phối đều trên $\{3, 4\}$ cũng vậy.
+Một phân phối dừng không nhất thiết là một giới hạn. Xích Ehrenfest có phân phối dừng $\frac18(1, 3, 3, 1)$ với $M = 3$. Nhưng từ trạng thái 0, phân phối của $X_n$ không hội tụ: tại các thời điểm chẵn xích ở trong $\{0, 2\}$, và tại các thời điểm lẻ ở trong $\{1, 3\}$. Ngoài ra, một xích không tối giản có thể có nhiều phân phối dừng. Trong xích của @ex:markov-classes, khối lượng điểm tại 5 là dừng, và phân phối đều trên $\{3, 4\}$ cũng vậy.
 :::
 
 ::: check chk:markov-stationary

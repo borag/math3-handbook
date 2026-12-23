@@ -20,7 +20,7 @@ A [Motzkin path]{.idx} of length $n$ uses the steps $U = (1, 1)$, $D = (1, -1)$ 
 The 9 Motzkin paths of length 4. The steps $U$ and $D$ are coloured in one colour and the level steps $H$ in another. Deleting the level steps leaves a Dyck path. It is the empty path in one case and the path of semilength 1 in six cases, and the last two give the two paths of semilength 2.
 :::
 
-::: proposition prop:smb-motzkin (Motzkin numbers)
+::: proposition prop:smb-motzkin (Motzkin numbers) {lean="none: needs the class of Motzkin trees and the square root series"}
 The series $M(x) = \sum_n M_n x^n$ satisfies $M = 1 + x M + x^2 M^2$, so
 $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0} \binom{n}{2k} C_k . $$ {#eq:smb-motzkin}
 The first values are $1, 1, 2, 4, 9, 21, 51, 127, 323, 835$.
@@ -59,6 +59,9 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{that is,} \qquad 2S^2 - (1 + x) S + 
 This equation has exactly one solution with the constant term 0, as above. Put $S = x(1 + R)/2$. Then
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 by part 1. So $S = x(1 + R)/2$. The coefficient of $x^{n+1}$ gives $s_n = r_n/2$ for $n \ge 1$.
+:::
+
+::: lean prop:smb-schroeder
 :::
 
 The trees of part 2 are the bracketings of a word of $n + 1$ letters, where a bracket may hold any number of terms from two on. For three letters they are $abc$, $(ab)c$ and $a(bc)$, so $s_2 = 3$. E. Schröder counted them in 1870, and the numbers $s_n$ are the [little Schröder numbers]{.idx} $1, 1, 3, 11, 45, 197, 903, 4279, 20793, 103049$. The last one, for ten letters, is in a text of Plutarch, as the notes tell.

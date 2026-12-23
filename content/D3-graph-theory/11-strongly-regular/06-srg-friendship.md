@@ -8,19 +8,22 @@ We now return to the party of the introduction. A graph with at least two vertic
 For $m \ge 1$, the **windmill graph** with $m$ blades consists of $m$ triangles with one common vertex, its centre, and no other common vertices. It has $2m + 1$ vertices.
 :::
 
+::: lean def:srg-windmill
+:::
+
 Every windmill is a friendship graph (@fig:srg-windmill). Two vertices of one blade have the third vertex of the blade as their common neighbour. Two vertices of different blades have the centre. The centre and another vertex $x$ have the other vertex of the blade of $x$.
 
 ::: figure fig:srg-windmill {fig=d3-srg-windmill width=0.8}
 (a) The windmill graph with 4 blades. The vertices $x$ and $y$ of different blades have the centre $w$ as their only common neighbour. (b) The same graph with $w$ deleted: the other 8 vertices form a perfect matching.
 :::
 
-::: theorem thm:srg-friendship (The friendship theorem)
+::: theorem thm:srg-friendship (The friendship theorem) {lean="none: proved only in the Archive of Mathlib as `Theorems100.friendship_theorem`, which math3-lean does not import; a copy is long"}
 Every finite friendship graph is a windmill graph.
 :::
 
 The proof has two steps. The first step is a counting argument, and the second uses the eigenvalues.
 
-::: proposition prop:srg-friendship-regular (Friendship graphs without a centre)
+::: proposition prop:srg-friendship-regular (Friendship graphs without a centre) {lean="none: proved only in the Archive of Mathlib, which math3-lean does not import; a copy is long"}
 Let $G$ be a finite friendship graph. Then:
 
 1. $G$ has no 4-cycle;

@@ -1,7 +1,7 @@
 ---
 title: Các lớp đệ quy
 source: content/D2-combinatorics/07-symbolic-method/04-smb-recursive.md
-source_hash: "b0fee51c"
+source_hash: "dec0d41a"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một [đường Motzkin]{.idx} độ dài $n$ dùng các bước $U = (1, 1)$, 
 9 đường Motzkin độ dài 4. Các bước $U$ và $D$ được tô một màu và các bước ngang $H$ một màu khác. Xóa các bước ngang để lại một đường Dyck. Đó là đường rỗng trong một trường hợp và đường nửa độ dài 1 trong sáu trường hợp, và hai trường hợp cuối cho hai đường nửa độ dài 2.
 :::
 
-::: proposition prop:smb-motzkin (Số Motzkin)
+::: proposition prop:smb-motzkin (Số Motzkin) {lean="none: needs the class of Motzkin trees and the square root series"}
 Chuỗi $M(x) = \sum_n M_n x^n$ thỏa mãn $M = 1 + x M + x^2 M^2$, nên
 $$ M(x) = \frac{1 - x - \sqrt{1 - 2x - 3x^2}}{2x^2} , \qquad M_n = \sum_{k \ge 0} \binom{n}{2k} C_k . $$ {#eq:smb-motzkin}
 Các giá trị đầu tiên là $1, 1, 2, 4, 9, 21, 51, 127, 323, 835$.
@@ -63,6 +63,9 @@ $$ S = x + \frac{S^2}{1 - S} , \qquad \text{tức là,} \qquad 2S^2 - (1 + x) S 
 Phương trình này có đúng một nghiệm với số hạng tự do 0, như trên. Đặt $S = x(1 + R)/2$. Khi đó
 $$ 2S^2 - (1 + x) S + x = \frac{x}{2} \bigl( x(1 + R)^2 - (1 + x)(1 + R) + 2 \bigr) = \frac{x}{2} \bigl( xR^2 + xR + 1 - R \bigr) = 0 $$
 theo phần 1. Vậy $S = x(1 + R)/2$. Hệ số của $x^{n+1}$ cho $s_n = r_n/2$ với $n \ge 1$.
+:::
+
+::: lean prop:smb-schroeder
 :::
 
 Các cây của phần 2 là các cách đặt ngoặc một từ có $n + 1$ chữ cái, trong đó một cặp ngoặc có thể chứa số số hạng bất kỳ từ hai trở lên. Với ba chữ cái, chúng là $abc$, $(ab)c$ và $a(bc)$, nên $s_2 = 3$. E. Schröder đã đếm chúng năm 1870, và các số $s_n$ là các [số Schröder nhỏ]{.idx} $1, 1, 3, 11, 45, 197, 903, 4279, 20793, 103049$. Số cuối, cho mười chữ cái, có trong một văn bản của Plutarch, như phần ghi chú kể lại.

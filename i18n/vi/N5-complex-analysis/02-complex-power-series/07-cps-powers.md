@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa và căn
 source: content/N5-complex-analysis/02-complex-power-series/07-cps-powers.md
-source_hash: "95b26645"
+source_hash: "a274cef3"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $x > 0$ và $a$ thực, N1 định nghĩa [[real-power|lũy thừa với s
 Cho $L$ là một nhánh của lôgarit trên một tập mở $U$, và cho $a \in \mathbb{C}$. Hàm $z \mapsto e^{a L(z)}$ trên $U$ là một nhánh của **lũy thừa phức** $z^a$. Với $z \ne 0$, **lũy thừa chính** là
 $$ z^a = e^{a \operatorname{Log} z} . $$ {#eq:cps-principal-power}
 **Căn bậc hai chính** là $\sqrt{z} = z^{1/2} = e^{\frac12 \operatorname{Log} z} = \sqrt{|z|} \, e^{i \operatorname{Arg}(z)/2}$, với $\sqrt{0} = 0$.
+:::
+
+::: lean def:cps-power
 :::
 
 Một nhánh $e^{aL(z)}$ của lũy thừa chỉnh hình trên $U$, vì nó là hợp của các hàm chỉnh hình, và quy tắc hàm hợp cho
@@ -38,6 +41,9 @@ Căn bậc hai chính ánh xạ mặt phẳng có vết cắt $\mathbb{C}^-$ m�
 
 ::: proof
 Ta đã thấy $\sqrt{z} \in H$, và $(\sqrt z)^2 = z$. Cho $w \in H$, và viết $w = |w| e^{i\varphi}$ với $\varphi \in (-\pi/2, \pi/2)$. Khi đó $w^2 = |w|^2 e^{2i\varphi}$ với $2\varphi \in (-\pi, \pi)$, nên $w^2 \in \mathbb{C}^-$, $\operatorname{Arg}(w^2) = 2\varphi$, và $\sqrt{w^2} = |w| e^{i\varphi} = w$. Vậy hai ánh xạ là ngược của nhau. Đạo hàm là $\frac12 z^{-1/2} = 1/(2\sqrt z)$ theo quy tắc ở trên.
+:::
+
+::: lean prop:cps-sqrt
 :::
 
 @fig:cps-sqrt cho thấy một lưới cực của mặt phẳng có vết cắt và ảnh của nó.
@@ -71,6 +77,9 @@ $$ (n + 1) \binom{a}{n+1} + n \binom{a}{n} = a \binom{a}{n} , $$
 và $(1 + z) B' = a B$ trên đĩa. Lũy thừa chính $P(z) = (1 + z)^a$ chỉnh hình và khác không trên đĩa, với $(1 + z) P' = a P$. Khi đó
 $$ \left( \frac{B}{P} \right)' = \frac{B' P - B P'}{P^2} = \frac{1}{P} \left( B' - \frac{a B}{1 + z} \right) = 0 , $$
 nên $B/P$ là hằng trên đĩa (@thm:hol-zero-derivative). Tại $z = 0$ cả $B$ và $P$ đều bằng $1$, nên $B = P$.
+:::
+
+::: lean prop:cps-binomial
 :::
 
 Với $a = 1/2$, mệnh đề cho chuỗi của căn bậc hai chính,

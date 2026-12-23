@@ -1,7 +1,7 @@
 ---
 title: Hàm sinh của các phân hoạch
 source: content/D2-combinatorics/05-partition-identities/01-ptid-generating-functions.md
-source_hash: "0c4b3dc9"
+source_hash: "79fc9b18"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cùng lập luận đó cho một tích với mỗi điều kiện trên các ph
 Cho $a$ là một biến hoặc một đơn thức theo $q$ và các biến khác. Với số nguyên $n \ge 0$, **ký hiệu q-Pochhammer** là
 $$ (a; q)_n = (1 - a)(1 - aq)(1 - aq^2) \cdots (1 - aq^{n-1}) , $$ {#eq:ptid-q-pochhammer}
 với $(a; q)_0 = 1$. Tích vô hạn $(a; q)_\infty = \prod_{i \ge 0} (1 - a q^i)$ được định nghĩa khi mỗi lũy thừa của $q$ chỉ đến từ hữu hạn thừa số. Ta viết $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$.
+:::
+
+::: lean def:ptid-q-pochhammer
 :::
 
 Ký hiệu $(q)_k$ là ký hiệu của Chương 4, nơi nó là mẫu số của @eq:qan-box-limit. $q$-giai thừa của @def:qan-q-factorial là $[n]_q! = (q)_n / (1 - q)^n$. Tích vô hạn $(a; q)_\infty$ được định nghĩa khi $a = \pm q^j$ với $j \ge 1$, và khi $a = x q^j$ với $j \ge 1$ và một biến thứ hai $x$. Nó không được định nghĩa với $a = 1$ hay $a = q^{-1}$, vì khi đó có một thừa số bằng 0 hoặc có lũy thừa âm.
@@ -46,6 +49,9 @@ Các phân hoạch có đúng $k$ phần có chuỗi $q^k / (q)_k$.
 Phép liên hợp là một song ánh trên các phân hoạch của $n$ biến số phần thành phần lớn nhất (@thm:conjugate-partition). Vậy hai số đếm bằng nhau, và chuỗi là chuỗi của @eq:gf-partitions-at-most với các phần nhiều nhất bằng $k$. Một phân hoạch có đúng $k$ phần có cột đầu tiên gồm $k$ ô. Bỏ cột đó đi, còn lại một phân hoạch của $n - k$ có nhiều nhất $k$ phần. Đây là một song ánh, và nó cho thừa số $q^k$.
 :::
 
+::: lean prop:ptid-at-most-k-parts
+:::
+
 Chương 4 tìm ra cùng chuỗi này như giới hạn của một hệ số nhị thức Gauss (@cor:qan-box-limit), và như một hệ số trong các tích của Euler (@thm:qan-euler-infinite). Các phân hoạch thành đúng $k$ phần phân biệt có chuỗi $q^{k(k+1)/2} / (q)_k$ (@eq:qan-distinct-by-parts): bỏ bậc thang $k, k - 1, \dots, 1$ khỏi các phần. Ta dùng cùng bước này với các bậc thang khác trong @sec:ptid-triple-product và @sec:ptid-rogers-ramanujan.
 
 ## Hình vuông Durfee
@@ -56,6 +62,9 @@ Biểu đồ Ferrers của một phân hoạch bắt đầu bằng một hình v
 Cho $\lambda = (\lambda_1, \dots, \lambda_\ell)$ là một phân hoạch. **Hình vuông Durfee** của nó là hình vuông $d \times d$ ô lớn nhất ở góc trên bên trái của biểu đồ Ferrers của nó. Cạnh $d$ của nó là $i$ lớn nhất với $\lambda_i \ge i$, và $d = 0$ với phân hoạch rỗng.
 :::
 
+::: lean def:ptid-durfee-square
+:::
+
 Hình vuông cạnh $i$ nằm vừa trong biểu đồ đúng khi $i$ hàng đầu tiên có ít nhất $i$ ô, tức là khi $\lambda_i \ge i$. Nếu $\lambda_i \ge i$, thì $\lambda_{i-1} \ge \lambda_i \ge i > i - 1$, nên các giá trị của $i$ với $\lambda_i \ge i$ tạo thành một khoảng $1, \dots, d$. Hình vuông Durfee của $\lambda'$ là ảnh đối xứng của hình vuông Durfee của $\lambda$, nên cả hai có cùng cạnh.
 
 @fig:ptid-durfee cho thấy phép cắt với phân hoạch $8 + 7 + 6 + 5 + 3 + 2 + 2 + 1$ của 34. Hình vuông Durfee của nó có cạnh 4, vì $\lambda_4 = 5 \ge 4$ và $\lambda_5 = 3 < 5$. Các ô bên phải hình vuông tạo thành phân hoạch $4 + 3 + 2 + 1$, và các ô bên dưới nó tạo thành $3 + 2 + 2 + 1$.
@@ -64,7 +73,7 @@ Hình vuông cạnh $i$ nằm vừa trong biểu đồ đúng khi $i$ hàng đ�
 Phân hoạch $8 + 7 + 6 + 5 + 3 + 2 + 2 + 1$ của 34 và hình vuông Durfee cạnh 4 của nó, được tô màu. Các ô bên phải hình vuông tạo thành $4 + 3 + 2 + 1$, có nhiều nhất 4 phần. Các ô bên dưới tạo thành $3 + 2 + 2 + 1$, có các phần nhiều nhất bằng 4. Các kích thước là $16 + 10 + 8 = 34$.
 :::
 
-::: theorem thm:ptid-durfee (Đẳng thức hình vuông Durfee)
+::: theorem thm:ptid-durfee (Đẳng thức hình vuông Durfee) {lean="none: needs the Durfee decomposition with partitions in a box"}
 Dưới dạng chuỗi lũy thừa hình thức theo $q$,
 $$ \sum_{d \ge 0} \frac{q^{d^2}}{(q)_d^2} = \frac{1}{(q; q)_\infty} . $$ {#eq:ptid-durfee}
 :::

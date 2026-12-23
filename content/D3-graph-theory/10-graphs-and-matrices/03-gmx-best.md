@@ -12,11 +12,14 @@ In this section a directed graph $D$ may have loops and several arcs with the sa
 Let $r$ be a vertex of a directed graph $D$. An **arborescence** of $D$ converging to $r$ is a set $T$ of arcs of $D$ with no directed cycle. Each vertex $v \ne r$ is the tail of exactly one arc of $T$, and $r$ is the tail of none. We write $\tau_r(D)$ for the number of these sets.
 :::
 
+::: lean def:gmx-arborescence
+:::
+
 From each vertex $v \ne r$, the arcs of $T$ give a directed path without repeated vertices, so it ends at $r$. So $T$ is a spanning tree of the underlying graph, with each arc directed toward $r$. A loop is a directed cycle, so it never lies in $T$.
 
 The out-degree Laplacian of $D$ is $L^{+} = D^{+} - A$. Here $A$ counts the arcs from $i$ to $j$ for $i \ne j$, and $D^{+}$ is the diagonal matrix of the out-degrees, both without the loops. Each row of $L^{+}$ sums to 0, but $L^{+}$ need not be symmetric. Let $L^{+}_r$ be $L^{+}$ with the row and the column of $r$ deleted.
 
-::: theorem thm:gmx-directed-matrix-tree (The matrix-tree theorem for directed graphs)
+::: theorem thm:gmx-directed-matrix-tree (The matrix-tree theorem for directed graphs) {lean="none: the matrix-tree theorem for directed graphs is not in Mathlib; the proof is long"}
 For each vertex $r$ of a directed graph $D$, $\tau_r(D) = \det L^{+}_r$.
 :::
 
@@ -40,7 +43,7 @@ Left: a directed graph on $r, 1, 2, 3$ and its matrix $L^{+}_r$, with the rows a
 
 Let $D$ be a directed graph whose underlying graph is connected, with $\deg^{+}(v) = \deg^{-}(v)$ at each vertex, as in @thm:dig-euler-directed. Here a loop counts in both degrees. We count the Euler circuits of $D$ as cyclic sequences of arcs. So two circuits are the same if one is a rotation of the other. Let $\operatorname{ec}(D)$ be their number. The **BEST theorem** is named after N. G. de Bruijn, T. van Aardenne-Ehrenfest, C. A. B. Smith and W. T. Tutte [@vanaardenne1951; @smith1941].
 
-::: theorem thm:gmx-best (The BEST theorem)
+::: theorem thm:gmx-best (The BEST theorem) {lean="none: the BEST theorem is not in Mathlib, and it needs Euler circuits of directed graphs"}
 Let $D$ be a directed graph as above. Then for each vertex $r$,
 $$ \operatorname{ec}(D) = \tau_r(D) \prod_{v} \big(\deg^{+}(v) - 1\big)! . $$ {#eq:gmx-best}
 :::
@@ -65,7 +68,7 @@ The complete directed graph on $1, 2, 3$, with both arcs between each two vertic
 
 An Euler circuit of the de Bruijn graph $B(k, n)$ of @def:dig-de-bruijn-graph gives a de Bruijn sequence, and each sequence comes from exactly one circuit. So the number of de Bruijn sequences, up to rotation, is $\operatorname{ec}(B(k, n))$.
 
-::: proposition prop:gmx-de-bruijn-count (The number of de Bruijn sequences)
+::: proposition prop:gmx-de-bruijn-count (The number of de Bruijn sequences) {lean="none: rests on the BEST theorem"}
 For $k \ge 2$ and $n \ge 2$ there are exactly $(k!)^{k^{n-1}}/k^n$ de Bruijn sequences for $k$ and $n$, up to rotation.
 :::
 

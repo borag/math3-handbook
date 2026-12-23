@@ -26,6 +26,9 @@ $$ \Big| \int_{S_R} f(z) e^{iaz} \, dz \Big| \le M(R) \, 2 \int_0^{\pi/2} e^{-aR
 The last factor is less than $1$.
 :::
 
+::: lean thm:res-jordan-lemma
+:::
+
 This is **Jordan's lemma**. The length estimate gives the bound $\pi R M(R)$, and Jordan's lemma removes the factor $R$. The reason is that $e^{iaz}$ is small on most of the arc, and close to $1$ in modulus only near its two ends.
 
 ::: example ex:res-cauchy-fourier (The integral of $\cos ax/(1 + x^2)$)
@@ -52,6 +55,9 @@ Let $f$ have a simple pole at $c$ with the residue $b$, and let $T_\varepsilon(t
 
 ::: proof
 Near $c$, $f(z) = \frac{b}{z - c} + g(z)$ with $g$ holomorphic, so $|g| \le K$ on a small disc about $c$. The first term gives $\int_0^\pi \frac{b}{\varepsilon e^{it}} \, i \varepsilon e^{it} \, dt = \pi i b$. The second gives at most $\pi \varepsilon K$, by the length estimate.
+:::
+
+::: lean lem:res-small-arc
 :::
 
 A half circle collects half of the residue. @exr:res-small-arc treats arcs of other angles.
@@ -83,6 +89,9 @@ $$ e^{-z^2} = e^{-x^2 + b^2 - 2ibx} = e^{b^2} e^{-x^2} e^{-i\xi x} . $$
 On the vertical sides $z = \pm R + it$ with $t$ between $0$ and $b$, and $|e^{-z^2}| = e^{-R^2 + t^2} \le e^{-R^2 + b^2}$. The sides have the length $|b|$, so their integrals tend to $0$. That side runs from right to left, and so
 $$ \int_{-R}^{R} e^{-x^2} \, dx - e^{b^2} \int_{-R}^{R} e^{-x^2} e^{-i\xi x} \, dx \to 0 . $$
 The first integral tends to $\sqrt\pi$, and $e^{-b^2} = e^{-\xi^2/4}$.
+:::
+
+::: lean prop:res-gaussian-fourier
 :::
 
 ::: figure fig:res-rectangle {fig=n5-res-rectangle width=0.6}

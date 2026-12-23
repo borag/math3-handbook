@@ -1,14 +1,14 @@
 ---
 title: "Điều kiện nguyên"
 source: content/D3-graph-theory/11-strongly-regular/03-srg-integrality.md
-source_hash: "f26bea51"
+source_hash: "85ddb829"
 translator: agent
 reviewed_by: ""
 ---
 
 Các bội $f$ và $g$ đếm các vectơ riêng, nên chúng là số tự nhiên. @eq:srg-multiplicities có một căn bậc hai, và điều này cho một phép kiểm tra mạnh với một bộ tham số.
 
-::: theorem thm:srg-integrality (Điều kiện nguyên)
+::: theorem thm:srg-integrality (Điều kiện nguyên) {lean="none: rests on the multiplicities of the eigenvalues"}
 Cho $G$ là một đồ thị chính quy mạnh liên thông với các tham số $(n, k, a, c)$ và $k < n - 1$. Khi đó một trong hai điều sau đúng:
 
 1. $f = g$, và các tham số là $(4c + 1, 2c, c - 1, c)$;
@@ -25,6 +25,9 @@ Giả sử $f = g$. Khi đó $2k + (n - 1)(a - c) = 0$, nên $a - c = -2k/(n - 1
 Một đồ thị chính quy mạnh với các tham số $(4c + 1, 2c, c - 1, c)$ với một $c \ge 1$ nào đó là một **đồ thị hội nghị**.
 :::
 
+::: lean def:srg-conference-graph
+:::
+
 Chu trình $C_5$ là đồ thị hội nghị với $c = 1$, và các trị riêng $\frac12(-1 \pm \sqrt5)$ của nó là số vô tỉ. @sec:srg-paley dựng một đồ thị hội nghị với mỗi số nguyên tố $p$ có $p \equiv 1 \pmod 4$. Mọi đồ thị khác trong bảng của @sec:srg-eigenvalues có trị riêng nguyên, đúng như định lý nói.
 
 Điều kiện này loại bỏ nhiều bộ tham số thỏa @eq:srg-relation. Lấy $(17, 4, 0, 1)$. Hệ thức đúng, vì $4 \cdot 3 = 12 \cdot 1$. Nhưng $\Delta = 1 + 12 = 13$ không phải là số chính phương, và $f = g$ sẽ cần $k = 8$. Vậy không có đồ thị nào có các tham số này. Một đồ thị với $(17, 4, 0, 1)$ sẽ là một đồ thị 4-chính quy có chu vi vòng 5 và đường kính 2 trên 17 đỉnh, và @sec:srg-moore cho thấy vì sao nó không tồn tại.
@@ -33,7 +36,7 @@ Chu trình $C_5$ là đồ thị hội nghị với $c = 1$, và các trị riê
 
 Một số bộ tham số qua được cả hai phép kiểm tra mà vẫn không có đồ thị nào. Hai điều kiện nữa có trong các sách về chủ đề này [@brouwer2012, Chapter 9]. Ta phát biểu chúng mà không chứng minh.
 
-::: theorem thm:srg-krein (Các điều kiện Krein và cận tuyệt đối)
+::: theorem thm:srg-krein (Các điều kiện Krein và cận tuyệt đối) {lean="none: needs the Bose-Mesner algebra and its idempotents; the proof is long"}
 Cho $G$ là một đồ thị chính quy mạnh với các tham số $(n, k, a, c)$, với $0 < c < k < n - 1$, và với các trị riêng $r^f$ và $s^g$. Khi đó
 $$ (r + 1)(k + r + 2rs) \le (k + r)(s + 1)^2 , \qquad (s + 1)(k + s + 2rs) \le (k + s)(r + 1)^2 , $$ {#eq:srg-krein}
 và $n \le \frac12 f(f + 3)$ và $n \le \frac12 g(g + 3)$.

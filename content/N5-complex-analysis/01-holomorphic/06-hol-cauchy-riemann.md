@@ -22,6 +22,9 @@ Identify $h = s + it$ with the vector $(s, t)$. Suppose that $f'(a) = c = p + iq
 Conversely, suppose that the total derivative exists and that @eq:hol-cauchy-riemann holds. Put $p = u_x(a)$ and $q = v_x(a)$. Then the Jacobian matrix is $\begin{pmatrix} p & -q \\ q & p \end{pmatrix}$, so the total derivative is $h \mapsto ch$ with $c = p + iq$. By the definition of the total derivative, $|f(a + h) - f(a) - ch| / |h| \to 0$, which is @eq:hol-linear-approximation. The determinant is $p^2 + q^2 = |c|^2$.
 :::
 
+::: lean thm:hol-cauchy-riemann
+:::
+
 The equations @eq:hol-cauchy-riemann are the **Cauchy-Riemann equations**. They say that the real derivative is a turn and a scaling. @fig:hol-small-square shows what this means for a small square near a point $z_0$: its image under $z^2$ is close to a square turned by an argument of $f'(z_0)$ and scaled by $|f'(z_0)|$.
 
 ::: figure fig:hol-small-square {fig=n5-hol-small-square width=0.8}
@@ -38,6 +41,9 @@ Let $f = u + iv$ on the open set $U$. Suppose that $u_x$, $u_y$, $v_x$ and $v_y$
 A map with continuous partial derivatives has a total derivative at each point (@thm:c1-implies-differentiable). Apply @thm:hol-cauchy-riemann at each point.
 :::
 
+::: lean thm:hol-cr-sufficient
+:::
+
 ::: example ex:hol-exponential-cr (A function that Chapter 2 calls the exponential)
 Let $f(x + iy) = e^x \cos y + i e^x \sin y$. Then $u_x = e^x \cos y = v_y$ and $u_y = -e^x \sin y = -v_x$, and the partial derivatives are continuous. By @thm:hol-cr-sufficient, $f$ is complex differentiable on $\mathbb{C}$ with $f' = u_x + i v_x = f$. The only real functions with $g' = g$ are the multiples of $e^x$, and this $f$ is a complex function with the same property and $f(0) = 1$.
 :::
@@ -49,6 +55,9 @@ The equations take a short form in the variables $z = x + iy$ and $\bar z = x - 
 ::: definition def:hol-wirtinger (Wirtinger derivatives)
 For a function $f$ with partial derivatives $f_x$ and $f_y$, the **Wirtinger derivatives** are
 $$ \frac{\partial f}{\partial z} = \frac12 \Big( \frac{\partial f}{\partial x} - i \frac{\partial f}{\partial y} \Big), \qquad \frac{\partial f}{\partial \bar z} = \frac12 \Big( \frac{\partial f}{\partial x} + i \frac{\partial f}{\partial y} \Big) . $$ {#eq:hol-wirtinger}
+:::
+
+::: lean def:hol-wirtinger
 :::
 
 For $f = u + iv$ the real part of $2\,\partial f / \partial \bar z$ is $u_x - v_y$ and its imaginary part is $u_y + v_x$. So the Cauchy-Riemann equations are the one complex equation

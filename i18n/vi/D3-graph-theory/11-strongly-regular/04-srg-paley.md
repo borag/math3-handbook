@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị Paley"
 source: content/D3-graph-theory/11-strongly-regular/04-srg-paley.md
-source_hash: "075e0d07"
+source_hash: "d8c22a67"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,10 +22,16 @@ Cho $p$ là một số nguyên tố lẻ. Khi đó:
 3. Ghép mỗi $x$ trong $1, \dots, p - 1$ với $-x$. Khi đó $(p - 1)! \equiv (-1)^{(p - 1)/2}\, m^2$ với $m = ((p - 1)/2)!$. Số mũ $(p - 1)/2$ chẵn. Định lý Wilson (@exr:pc-wilson) cho $(p - 1)! \equiv -1$, nên $-1 \equiv m^2$.
 :::
 
+::: lean prop:srg-squares-mod-p
+:::
+
 Với $p = 13$ các số chính phương là $1, 4, 9, 3, 12, 10$, bình phương của $1, \dots, 6$. Với $p \equiv 3 \pmod 4$, $-1$ không phải là số chính phương (@exr:srg-minus-one).
 
 ::: definition def:srg-paley-graph (Đồ thị Paley)
 Cho $p$ là một số nguyên tố với $p \equiv 1 \pmod 4$. **Đồ thị Paley** $P(p)$ có các thặng dư modulo $p$ làm các đỉnh, và $x$ và $y$ kề nhau khi $x - y$ là một số chính phương khác 0.
+:::
+
+::: lean def:srg-paley-graph
 :::
 
 Vì $-1$ là số chính phương, $y - x = (-1)(x - y)$ là số chính phương đúng khi $x - y$ là số chính phương, và quy tắc này đối xứng. Mỗi đỉnh có $(p - 1)/2$ đỉnh kề. Đồ thị $P(5)$ là $C_5$, vì các số chính phương modulo 5 là $1$ và $4$. @fig:srg-paley cho thấy $P(13)$.
@@ -42,7 +48,10 @@ Cho $t$ là một số không chính phương modulo $p$. Ánh xạ $x \mapsto t
 Ánh xạ này là đơn ánh, vì $t$ có nghịch đảo. Với $x \ne y$, $tx - ty = t(x - y)$ là số không chính phương đúng khi $x - y$ là số chính phương, theo @prop:srg-squares-mod-p. Vậy các đỉnh kề nhau đi tới các đỉnh không kề nhau, và các đỉnh không kề nhau đi tới các đỉnh kề nhau.
 :::
 
-::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh)
+::: lean prop:srg-paley-self-complementary
+:::
+
+::: theorem thm:srg-paley (Đồ thị Paley là chính quy mạnh) {lean="none: needs quadratic character sums over ZMod p; the proof is long"}
 Cho $p$ là một số nguyên tố với $p \equiv 1 \pmod 4$. Đồ thị Paley $P(p)$ là một đồ thị hội nghị, với các tham số
 $$ \Big(p, \ \frac{p - 1}{2}, \ \frac{p - 5}{4}, \ \frac{p - 1}{4}\Big) . $$
 :::

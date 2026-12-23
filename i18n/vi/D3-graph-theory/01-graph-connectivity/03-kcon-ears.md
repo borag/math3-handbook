@@ -1,7 +1,7 @@
 ---
 title: Đồ thị 2-liên thông và các tai
 source: content/D3-graph-theory/01-graph-connectivity/03-kcon-ears.md
-source_hash: "25b26d5d"
+source_hash: "8d31e691"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Whitney mô tả các đồ thị 2-liên thông theo hai cách: bằng các chu
 Một [tai]{.idx} của một đồ thị con $H$ của $G$ là một đường đi của $G$ có hai đầu là hai đỉnh khác nhau của $H$ và các đỉnh, cạnh còn lại không thuộc $H$. Một **phân tích tai** của $G$ là một dãy $P_0, P_1, \dots, P_k$ trong đó $P_0$ là một chu trình, mỗi $P_i$ với $i \ge 1$ là một tai của $P_0 \cup \dots \cup P_{i-1}$, và $P_0 \cup \dots \cup P_k = G$.
 :::
 
+::: lean def:kcon-ear-decomposition
+:::
+
 Một tai có thể chỉ là một cạnh giữa hai đỉnh của $H$. Một [tai đóng]{.idx} của $H$ là một chu trình của $G$ có đúng một đỉnh trong $H$ và không có cạnh nào trong $H$. Một [phân tích tai đóng]{.idx} cho phép cả tai và tai đóng sau $P_0$.
 
 Mỗi tai thêm số đỉnh mới ít hơn số cạnh một đơn vị, và chu trình $P_0$ có số đỉnh bằng số cạnh. Vậy một phân tích tai của một đồ thị có $n$ đỉnh và $m$ cạnh có $m - n + 1$ đường đi, tính cả $P_0$. Phép đếm tương tự đúng cho một phân tích tai đóng. @fig:kcon-ears cho thấy $15 - 10 + 1 = 6$ đường đi của một phân tích tai của đồ thị Petersen.
@@ -24,7 +27,7 @@ Một phân tích tai của đồ thị Petersen: chu trình ngoài $P_0 = 0\,1\
 
 ## Định lý Whitney
 
-::: theorem thm:kcon-whitney-two-connected (Định lý Whitney về đồ thị 2-liên thông)
+::: theorem thm:kcon-whitney-two-connected (Định lý Whitney về đồ thị 2-liên thông) {lean="none: Mathlib has no vertex connectivity and no ear decompositions; the proof is long"}
 Với một đồ thị $G$ có ít nhất ba đỉnh, các điều sau là tương đương:
 
 1. $G$ là 2-liên thông;
@@ -44,7 +47,7 @@ Với một đồ thị $G$ có ít nhất ba đỉnh, các điều sau là tư�
 
 Chứng minh (1) suy ra (3) cho thấy bất kỳ chu trình nào cũng có thể mở đầu phân tích. Các tai đóng làm cùng việc đó cho các cạnh, theo @exr:kcon-closed-ears.
 
-::: theorem thm:kcon-closed-ears (Tai đóng)
+::: theorem thm:kcon-closed-ears (Tai đóng) {lean="none: Mathlib has no ear decompositions; the proof is long"}
 Một đồ thị có ít nhất hai đỉnh là 2-liên thông cạnh khi và chỉ khi nó có một phân tích tai đóng.
 :::
 
@@ -78,7 +81,7 @@ for _, v := range order {
 }
 ```
 
-::: proposition prop:kcon-chains (Các chuỗi là một phân tích tai)
+::: proposition prop:kcon-chains (Các chuỗi là một phân tích tai) {lean="none: a statement about the output of the chain algorithm, and Mathlib has no model of it"}
 Nếu $G$ là 2-liên thông, các chuỗi của @alg:kcon-ears, theo thứ tự được xuất ra, là một phân tích tai của $G$. Chuỗi đầu tiên là một chu trình qua gốc, và mỗi chuỗi sau đó là một tai.
 :::
 

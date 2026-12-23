@@ -6,7 +6,7 @@ The lemma becomes a counting formula when every nonintersecting family belongs t
 
 ## Compatible sources and sinks
 
-::: theorem thm:lgv-noncrossing-count (Counting by a determinant)
+::: theorem thm:lgv-noncrossing-count (Counting by a determinant) {lean="none: rests on thm:lgv-lemma"}
 Suppose that in the setting of @thm:lgv-lemma every nonintersecting path family has $\sigma = \mathrm{id}$. Then
 $$ \det M = \sum_{\mathbf{P}} w(P_1) w(P_2) \cdots w(P_k) , $$
 the sum over the lists of paths $P_i$ from $a_i$ to $b_i$ that do not meet. If all weights are 1, $\det M$ is the number of such lists.
@@ -18,7 +18,7 @@ In @eq:lgv-lemma each term has $\operatorname{sgn} \mathrm{id} = 1$.
 
 The condition holds for lattice paths whose ends lie in the order of @fig:lgv-opening. We list the points from the upper left to the lower right. Points $p_1, \dots, p_k$ in $\mathbb{Z}^2$ are in [southeast order]{.idx} if each $p_{i+1}$ lies weakly to the right of $p_i$ and weakly below it: $x(p_i) \le x(p_{i+1})$ and $y(p_i) \ge y(p_{i+1})$.
 
-::: lemma lem:lgv-crossing (Crossing paths meet)
+::: lemma lem:lgv-crossing (Crossing paths meet) {lean="none: needs planar lattice-path geometry"}
 Let $A_1, \dots, A_k$ and $B_1, \dots, B_k$ be two lists of points in southeast order. If $i < j$ and $l < m$, then every lattice path from $A_i$ to $B_m$ meets every lattice path from $A_j$ to $B_l$. So in the lattice with these sources and sinks, every nonintersecting family has $\sigma = \mathrm{id}$.
 :::
 
@@ -38,7 +38,7 @@ In @fig:lgv-opening the sources and the sinks are in southeast order, so by @thm
 
 For $k = 2$ the theorem is a statement about a $2 \times 2$ determinant.
 
-::: proposition prop:lgv-two-paths (Two paths)
+::: proposition prop:lgv-two-paths (Two paths) {lean="none: rests on thm:lgv-lemma"}
 Let $A_1, A_2$ and $B_1, B_2$ be in southeast order. The number of pairs of lattice paths, from $A_1$ to $B_1$ and from $A_2$ to $B_2$, that do not meet is
 $$ m(A_1, B_1)\, m(A_2, B_2) - m(A_1, B_2)\, m(A_2, B_1) . $$
 :::
@@ -59,6 +59,9 @@ is the number of pairs of lattice paths that do not meet, from $(0, 1)$ to $(k, 
 Put $A_1 = (0, 1)$, $A_2 = (1, 0)$, $B_1 = (k, n - k + 1)$ and $B_2 = (k + 1, n - k)$. Both lists are in southeast order. Each path from an $A$ to a $B$ has $n$ steps, and by @eq:lgv-lattice-count
 $$ m(A_1, B_1) = m(A_2, B_2) = \binom{n}{k} , \quad m(A_1, B_2) = \binom{n}{k+1} , \quad m(A_2, B_1) = \binom{n}{k-1} . $$
 So @prop:lgv-two-paths gives the count. One pair that does not meet is $N^{n-k} E^k$ from $A_1$ with $E^k N^{n-k}$ from $A_2$. The first path has $x \le k$ and $y \ge 1$. The second runs along $y = 0$ and then along $x = k + 1$. So they share no point, and the count is at least 1.
+:::
+
+::: lean prop:lgv-log-concave-binomial
 :::
 
 @fig:lgv-two-paths shows the two kinds of pairs. The proof gives more than the inequality: it counts the difference. A proof by algebra writes $\binom{n}{k-1}\binom{n}{k+1} / \binom{n}{k}^2 = \frac{k (n - k)}{(k + 1)(n - k + 1)} < 1$ in one line, but it does not say what the difference counts. The paths give a proof by counting, and the same method shows that many other sequences are log-concave (@exr:lgv-log-concave).

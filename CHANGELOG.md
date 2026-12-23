@@ -105,6 +105,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - `EDITION` pins math3-lean v0.2.16 (commit `a4a57951cee3767a1fbce7cf048ad57e802a746d`), which completes N2 (Chapters 1 to 16) and adds the new libraries F4 (Chapters 1 to 11), A3 (Chapters 1 to 10), A4 (Chapters 1 to 11) and N3 (Chapters 1 to 14), and `lean/book.json` is the `book.json` of that release.
 - `EDITION` pins math3-lean v0.2.17 (commit `c295c03bcc57e3346a552a856e9e2fd78e22b5a2`), which completes A3 (Chapters 11 and 12) and adds the new libraries N4 (Chapters 1 to 12), G1 (Chapters 1 to 12), G3 (Chapters 1 to 6) and N5 (Chapters 1 to 3), and `lean/book.json` is the `book.json` of that release.
 - `EDITION` pins math3-lean v0.2.18 (commit `d8f45a5e85cba280f0b2b92dbf00c2485a122262`), which completes G3 (Chapters 7 to 12) and adds Chapters 4 to 6 of N5, and `lean/book.json` is the `book.json` of that release.
+- `EDITION` pins math3-lean v0.2.20 (commit `5ca9e001e00e2e2deb8d2fe7d268e7d60f26eb66`), which with v0.2.19 completes N5 (Chapters 7 to 13), adds the new libraries D2 (Chapters 1 to 12), D3 (Chapters 1 to 12), F6 (Chapters 1 to 6), T1 (Chapters 1 to 12) and C5 (Chapters 1 to 4), and fixes the kinds of the F6 ties, and `lean/book.json` is the `book.json` of that release.
 - D11 Chapters 1 to 12 have their `::: lean` boxes, 38 in English and 38 in Vietnamese, for the D11 ties that math3-lean v0.2.14 adds.
 - F2 Chapters 1 to 11 have their `::: lean` boxes, 171 in English and 171 in Vietnamese, for the F2 ties that math3-lean v0.2.15 adds.
 - F3 Chapters 1 to 11 have their `::: lean` boxes, 201 in English and 201 in Vietnamese, for the F3 ties that math3-lean v0.2.15 adds. The 15 boxes of Chapter 11 are for its Lean exercises.
@@ -114,3 +115,15 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - N2 Chapters 1 to 16 have their `::: lean` boxes, 84 in English and 84 in Vietnamese, at most one in each section, for the N2 ties that math3-lean v0.2.16 adds.
 - G1 Chapters 1 to 12 have their `::: lean` boxes, 194 in English and 194 in Vietnamese, and N4 Chapters 1 to 12 have theirs, 113 in English and 113 in Vietnamese, for the G1 and N4 ties that math3-lean v0.2.17 adds. The 24 boxes for the Lean exercises follow the exercises.
 - G3 Chapters 1 to 12 have their `::: lean` boxes, 180 in English and 180 in Vietnamese, for the G3 ties of math3-lean v0.2.18. The 12 boxes of the Lean exercises follow the exercises.
+- D2 Chapters 1 to 12, D3 Chapters 1 to 12, N5 Chapters 1 to 13 and F6 Chapters 1 to 3 have their `::: lean` boxes, 123, 99, 187 and 66 in English and as many in Vietnamese, for the ties that math3-lean v0.2.19 and v0.2.20 add.
+- `EDITION` pins math3-lean v0.2.21 (commit `dccebd48f163a2d91bcadc7426668d3fda0657d9`), which adds C5 Chapters 7 to 10 and F6 Chapters 7 to 9 and ten more ties to F6 Chapters 4 to 6, and `lean/book.json` is the `book.json` of that release.
+- P1 has a `::: lean` box for each label that math3-lean ties, 191 new ones in English and as many in Vietnamese.
+- F6 Chapters 4 to 9 have their `::: lean` boxes, 122 in English and as many in Vietnamese.
+- `EDITION` pins math3-lean v0.2.23 (commit `a6ebe46fe51f241e82dadebced6c72224a66161c`), which adds D12 Chapters 1 to 4 and more ties of D1, D2 and D3, and `lean/book.json` is the `book.json` of that release.
+- `EDITION` pins math3-lean v0.2.24 (commit `10530310ff7d3651e9a5d322728dd5f34e60ed1b`), and `lean/book.json` is the `book.json` of that release.
+- New `::: lean` boxes for the labels that math3-lean ties: 73 in D12, 39 in N5, 52 in P2, 24 in D4, in English and as many in Vietnamese.
+- D1, D2, D3 and D12 have a `::: lean` box for each label that math3-lean ties, with 230 new ones in D1, 19 in D2, 21 in D3 and 43 in D12, in English and as many in Vietnamese.
+- `EDITION` pins math3-lean v0.2.22 (commit `8b9a78191c202c7d8ee9f23392772cd40f88740f`), which adds C1, F7, C5 Chapters 5, 6, 11 and 12, F6 Chapters 10 to 13 and seven ties of A2, and `lean/book.json` is the `book.json` of that release.
+- C5 has a `::: lean` box for each label that math3-lean ties, 173 in English and as many in Vietnamese.
+- F6 and A2 have a `::: lean` box for each label that math3-lean ties, with 52 new ones in F6 and 147 in A2, in English and as many in Vietnamese.
+- C1 and F7 have their `::: lean` boxes, 116 in C1 and 186 in F7, in English and as many in Vietnamese.

@@ -13,6 +13,9 @@ Let $G$ be a permutation group on a set with $n$ elements, and let $p_1, p_2, \d
 $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cdots p_n^{m_n(g)} . $$
 :::
 
+::: lean def:pol-cycle-index
+:::
+
 Each element gives a monomial of degree $c(g)$, with weight $n$ when $p_j$ counts $j$. The identity gives $p_1^n$. The coefficients are positive rationals that add up to 1. With all $p_j = k$, each monomial becomes $k^{c(g)}$. So @eq:pol-colour-count says that the number of colourings of $X$ with $k$ colours up to $G$ is the value of $Z(G)$ at $p_1 = p_2 = \dots = k$.
 
 For the corners of a square under $D_4$, the identity gives $p_1^4$. The turns by one and three places are 4-cycles, and the turn by two places has two 2-cycles. Two reflections have axes through opposite corners, and they fix two corners and swap the other two. The other two reflections have axes through the midpoints of opposite sides, and they swap the corners in two pairs. So
@@ -21,7 +24,7 @@ and there are $(16 + 4 + 12 + 16)/8 = 6$ colourings of the corners with two colo
 
 ## Cyclic and dihedral groups
 
-::: proposition prop:pol-cyclic-cycle-index (The cyclic group)
+::: proposition prop:pol-cyclic-cycle-index (The cyclic group) {lean="none: needs the cycle type of a rotation of `ZMod n`"}
 $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
@@ -29,7 +32,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 By the proof of @thm:pol-necklaces, $\rho^r$ has $\gcd(r, n)$ cycles of length $n/\gcd(r, n)$, and $\varphi(d)$ turns have $\gcd(r, n) = n/d$.
 :::
 
-::: proposition prop:pol-dihedral-cycle-index (The dihedral group)
+::: proposition prop:pol-dihedral-cycle-index (The dihedral group) {lean="none: rests on the cyclic case and the reflections"}
 For $n \ge 3$,
 $$ Z(D_n) = \frac{1}{2} Z(C_n) + \begin{cases} \tfrac{1}{2} \, p_1 \, p_2^{(n-1)/2} & n \text{ odd} , \\ \tfrac{1}{4} \bigl( p_2^{n/2} + p_1^2 \, p_2^{(n-2)/2} \bigr) & n \text{ even} . \end{cases} $$
 :::
@@ -55,6 +58,9 @@ where the sum runs over the cycle types $m$ with $\sum_j j \, m_j = n$.
 Write a pattern of empty brackets: $m_1$ brackets with one place, then $m_2$ brackets with two places, and so on. Fill the $n$ places with the numbers $1, \dots, n$ in one of $n!$ orders, and read each bracket as a cycle. Each permutation of cycle type $m$ arises. It arises $z_m$ times: each cycle of length $j$ can start at any of its $j$ places, and the $m_j$ cycles of length $j$ can come in any of $m_j!$ orders.
 :::
 
+::: lean lem:pol-cycle-type-count
+:::
+
 For $n = 3$ the cycle types are $(3, 0, 0)$, $(1, 1, 0)$ and $(0, 0, 1)$, with $z_m = 6$, $2$ and $3$. So
 $$ Z(S_3) = \tfrac{1}{6} \bigl( p_1^3 + 3 p_1 p_2 + 2 p_3 \bigr) , \qquad Z(S_4) = \tfrac{1}{24} \bigl( p_1^4 + 6 p_1^2 p_2 + 3 p_2^2 + 8 p_1 p_3 + 6 p_4 \bigr) . $$ {#eq:pol-s3-s4}
 With all $p_j = k$, $Z(S_n)$ counts the colourings of $n$ places with $k$ colours up to every permutation of the places. Such a colouring is fixed by its number of places of each colour, so it is a multiset of size $n$ from $k$ colours. So $Z(S_n)$ at $p_j = k$ is $\binom{n + k - 1}{n}$, a count of D1. @sec:pol-trees returns to $Z(S_n)$ as a generating function.
@@ -75,7 +81,7 @@ The five kinds of rotations of a cube, with one axis of each kind drawn dashed. 
 
 The kinds hold $1 + 6 + 3 + 8 + 6 = 24$ rotations, which is the order found in @sec:pol-groups. So the list is complete.
 
-::: proposition prop:pol-cube (The rotations of a cube)
+::: proposition prop:pol-cube (The rotations of a cube) {lean="none: needs the rotation group of the cube as a permutation group"}
 The cycle indices of the group of rotations of a cube on its faces, its corners and its edges are
 $$ \begin{aligned} Z_{\text{faces}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_4 + 3 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2^3 \bigr) , \\ Z_{\text{corners}} &= \tfrac{1}{24} \bigl( p_1^8 + 6 p_4^2 + 3 p_2^4 + 8 p_1^2 p_3^2 + 6 p_2^4 \bigr) , \\ Z_{\text{edges}} &= \tfrac{1}{24} \bigl( p_1^{12} + 6 p_4^3 + 3 p_2^6 + 8 p_3^4 + 6 p_1^2 p_2^5 \bigr) . \end{aligned} $$ {#eq:pol-cube}
 :::

@@ -12,15 +12,21 @@ Fix a finite alphabet $\Sigma$ of $q$ letters. A language is a set of words over
 A **finite automaton** over $\Sigma$ is a finite set $S$ of states, a start state $s_0 \in S$, a set $F \subseteq S$ of accepting states, and a function $\delta : S \times \Sigma \to S$, the transitions. The automaton reads a word $a_1 a_2 \cdots a_n$ from the state $s_0$ through the states $s_i = \delta(s_{i-1}, a_i)$, and it accepts the word when $s_n \in F$.
 :::
 
+::: lean def:tfm-automaton
+:::
+
 We draw an automaton as a directed graph with an edge $s \to \delta(s, a)$ labelled $a$ for each state $s$ and letter $a$. Each state has $q$ edges out of it, one for each letter, so a word is the same as a walk from $s_0$ of the same length. Such automata are called deterministic, and they are the only ones we use.
 
 ::: definition def:tfm-regular-language (Regular language)
 A language is a **regular language** when it is the set of words accepted by some finite automaton.
 :::
 
+::: lean def:tfm-regular-language
+:::
+
 The words with no two adjacent ones form a regular language. Its automaton has the states 0 and 1 of @fig:tfm-state-graph, the last letter, both accepting, and a third state that is not accepting and that the automaton enters at the first 11 and never leaves. The start state is 0, as if the word came after a 0.
 
-::: theorem thm:tfm-automaton-rational (Regular languages have rational generating functions)
+::: theorem thm:tfm-automaton-rational (Regular languages have rational generating functions) {lean="none: needs Cramer's rule over power series for the DFA matrix"}
 Let $L$ be the language of a finite automaton with the states $1, \dots, m$, and let $A$ be the $m \times m$ matrix whose entry $a_{st}$ is the number of letters $a$ with $\delta(s, a) = t$. Then
 $$ \sum_{n \ge 0} \ell_n x^n = \mathbf{e}^{\mathsf T} (I - xA)^{-1} \mathbf{f} , $$
 where $\mathbf{e}$ marks the start state and $\mathbf{f}$ marks the accepting states. So the generating function of $L$ is a quotient of polynomials with the denominator $\det(I - xA)$.
@@ -85,9 +91,12 @@ $$ c_w(x) = \sum_{i=0}^{k-1} c_i x^i , $$
 where $c_i = 1$ when the last $k - i$ letters of $w$ are its first $k - i$ letters, and $c_i = 0$ otherwise.
 :::
 
+::: lean def:tfm-correlation-polynomial
+:::
+
 So $c_i = 1$ when $w$ agrees with its own copy moved $i$ places to the right, on the part where they overlap. Always $c_0 = 1$. For 0110 the copy moved 3 places overlaps in the letter 0, so $c_{0110}(x) = 1 + x^3$. For 0101 the copy moved 2 places overlaps in 01, so $c_{0101}(x) = 1 + x^2$. For 0000 every shift works and $c(x) = 1 + x + x^2 + x^3$.
 
-::: theorem thm:tfm-pattern-avoid (Guibas and Odlyzko)
+::: theorem thm:tfm-pattern-avoid (Guibas and Odlyzko) {lean="none: the Guibas-Odlyzko equations, long"}
 Let $w$ be a word of length $k$ over an alphabet of $q$ letters. The generating function of the words that avoid $w$ is
 $$ f(x) = \frac{c_w(x)}{x^k + (1 - qx) \, c_w(x)} . $$ {#eq:tfm-pattern-avoid}
 :::
@@ -106,7 +115,7 @@ For $w = 11$ the correlation polynomial is $1 + x$, and @eq:tfm-pattern-avoid gi
 
 Flip a fair coin, and write 0 for heads and 1 for tails. Let $T$ be the number of flips until the pattern $w$ first appears. The words of length $n$ are equally likely, so $P(T > n) = a_n / 2^n$, where $a_n$ is the number of words of length $n$ that avoid $w$. The mean of $T$ is $\sum_{n \ge 1} n P(T = n)$, which is $\sum_{n \ge 0} P(T > n)$, by adding the terms $P(T = n)$ in the rows $j = 0, \dots, n - 1$.
 
-::: proposition prop:tfm-waiting-time (The waiting time for a pattern)
+::: proposition prop:tfm-waiting-time (The waiting time for a pattern) {lean="none: needs probability on words; rests on thm:tfm-pattern-avoid"}
 For a pattern $w$ of length $k$ over an alphabet of $q$ letters, drawn at random, the mean number of letters until $w$ first appears is
 $$ q^k c_w(1/q) = \sum_{i \,:\, c_i = 1} q^{k - i} . $$ {#eq:tfm-waiting-time}
 :::
@@ -122,7 +131,7 @@ For a fair coin the pattern 0110 needs $16 + 2 = 18$ flips on average, and 0101 
 Two players each choose a pattern of length 3, and a coin is flipped until one of the patterns appears. The player whose pattern comes first wins. Penney posed the game in 1969, and the surprise is that the second player can always choose a pattern with better odds. For two words $u$ and $v$ of length $k$, Conway's number is
 $$ uv = \sum_{m=1}^{k} 2^{m-1} \, [\text{the last } m \text{ letters of } u \text{ are the first } m \text{ letters of } v] . $$
 
-::: corollary cor:tfm-penney (Conway's rule)
+::: corollary cor:tfm-penney (Conway's rule) {lean="none: rests on the waiting time"}
 Let $A$ and $B$ be two different patterns of length $k$. In fair coin flips the odds that $B$ appears before $A$ are $(AA - AB) : (BB - BA)$.
 :::
 

@@ -10,13 +10,16 @@ A graph can have many maximum matchings and many barriers. Gallai and Edmonds fo
 Let $G$ be a graph. The set $D(G)$ holds the vertices that some maximum matching of $G$ misses. The set $A(G)$ holds the vertices outside $D(G)$ with a neighbour in $D(G)$. The set $C(G)$ holds all other vertices. The partition $D(G), A(G), C(G)$ is the **Gallai-Edmonds decomposition** of $G$.
 :::
 
+::: lean def:gmat-gallai-edmonds-sets
+:::
+
 We write $D$, $A$ and $C$ when the graph is clear, and $c(D)$ for the number of components of $G[D]$. If $G$ has a perfect matching, then $D = A = \emptyset$ and $C = V(G)$. If $G$ is factor-critical, then $D = V(G)$. A vertex of $A$ or $C$ is covered by every maximum matching. @fig:gmat-gallai-edmonds shows the three sets.
 
 ::: figure fig:gmat-gallai-edmonds {fig=d3-gmat-gallai-edmonds width=0.65}
 The Gallai-Edmonds sets of a graph with eleven vertices. The set $D$ has the triangle $d_1 d_2 d_3$ and the single vertices $d_4$ and $d_5$. The set $A$ is $\{a_1, a_2\}$, and $C$ is the 4-cycle $c_1 c_2 c_3 c_4$.
 :::
 
-::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds structure theorem)
+::: theorem thm:gmat-gallai-edmonds (Gallai-Edmonds structure theorem) {lean="none: rests on Gallai's lemma and the Tutte-Berge formula; the proof is long"}
 Let $G$ be a graph with $n$ vertices and the sets $D$, $A$ and $C$.
 
 1. Every component of $G[D]$ is factor-critical.
@@ -27,7 +30,7 @@ Let $G$ be a graph with $n$ vertices and the sets $D$, $A$ and $C$.
 
 Here a near-perfect matching of a graph with an odd number of vertices covers all but one vertex. The proof removes the vertices of $A$ one at a time. The next lemma says that this changes neither $D$ nor $C$.
 
-::: lemma lem:gmat-stability (Stability lemma)
+::: lemma lem:gmat-stability (Stability lemma) {lean="none: needs the Gallai-Edmonds sets D, A and C, which are not in Mathlib"}
 Let $a \in A(G)$. Then $\nu(G - a) = \nu(G) - 1$, and
 $$ D(G - a) = D(G), \qquad A(G - a) = A(G) - a, \qquad C(G - a) = C(G) . $$
 :::

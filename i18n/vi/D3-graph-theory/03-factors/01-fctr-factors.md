@@ -1,7 +1,7 @@
 ---
 title: Nhân tử và phân tích nhân tử
 source: content/D3-graph-theory/03-factors/01-fctr-factors.md
-source_hash: "85d6b2b9"
+source_hash: "e580a516"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Một cặp ghép hoàn hảo là một đồ thị con bao trùm trong đó m�
 Một **nhân tử** của một đồ thị $G$ là một đồ thị con bao trùm của $G$, tức là một đồ thị con $H$ với $V(H) = V(G)$.
 :::
 
+::: lean def:fctr-factor
+:::
+
 Một nhân tử được cho bởi tập cạnh của nó, và ta thường đồng nhất hai thứ đó.
 
 ::: definition def:fctr-k-factor ($k$-nhân tử)
 Cho $k \ge 0$. Một **k-nhân tử** của $G$ là một nhân tử của $G$ trong đó mọi đỉnh có bậc $k$.
+:::
+
+::: lean def:fctr-k-factor
 :::
 
 Các cạnh của một 1-nhân tử tạo thành một cặp ghép hoàn hảo, và mỗi cặp ghép hoàn hảo là tập cạnh của một 1-nhân tử. Một 2-nhân tử là một tập các chu trình rời nhau cùng nhau đi qua mọi đỉnh. Một chu trình Hamilton là một 2-nhân tử chỉ có một chu trình. Một $k$-nhân tử của một đồ thị có $n$ đỉnh có $kn/2$ cạnh, nên $kn$ chẵn. Nói riêng, một đồ thị có số đỉnh lẻ không có 1-nhân tử.
@@ -26,13 +32,16 @@ Các cạnh của một 1-nhân tử tạo thành một cặp ghép hoàn hảo,
 Một *phân tích nhân tử* của $G$ là một tập các nhân tử của $G$ có các tập cạnh phân hoạch $E(G)$. Một **phân tích 1-nhân tử** là một phân tích nhân tử thành các 1-nhân tử, và một **phân tích 2-nhân tử** là một phân tích nhân tử thành các 2-nhân tử. Một đồ thị là *phân tích được thành 1-nhân tử* hay *phân tích được thành 2-nhân tử* khi nó có một phân tích như vậy.
 :::
 
+::: lean def:fctr-factorization
+:::
+
 Một đồ thị có một phân tích $k$-nhân tử thì chính quy, và bậc của nó là một bội của $k$. Một phân tích 1-nhân tử của một đồ thị $r$-chính quy cũng chính là một cách tô màu cạnh bằng $r$ màu: mỗi lớp màu là một cặp ghép hoàn hảo. Vậy một đồ thị $r$-chính quy $G$ phân tích được thành 1-nhân tử khi và chỉ khi $\chi'(G) = r$. Chương 6 nghiên cứu tô màu cạnh dưới góc nhìn này.
 
 ## Đồ thị đầy đủ và đồ thị hai phía
 
 Giải đấu của @fig:fctr-opening là một phân tích 1-nhân tử của $K_6$. Cùng cách dựng đó dùng được cho mọi đồ thị đầy đủ có số đỉnh chẵn.
 
-::: theorem thm:fctr-complete-one-factorization (Đồ thị đầy đủ có cấp chẵn)
+::: theorem thm:fctr-complete-one-factorization (Đồ thị đầy đủ có cấp chẵn) {lean="none: Mathlib has no 1-factorizations; the explicit construction is long"}
 Với mọi $n \ge 1$, đồ thị đầy đủ $K_{2n}$ có một phân tích 1-nhân tử.
 :::
 
@@ -44,7 +53,7 @@ Với mọi $n \ge 1$, đồ thị đầy đủ $K_{2n}$ có một phân tích 1
 
 Chứng minh của định lý tiếp theo lần lượt bỏ đi từng cặp ghép hoàn hảo.
 
-::: theorem thm:fctr-regular-bipartite (Kőnig)
+::: theorem thm:fctr-regular-bipartite (Kőnig) {lean="none: Mathlib has Hall's theorem, but the induction on k that removes one perfect matching at a time is long"}
 Cho $k \ge 1$. Mọi đồ thị hai phía $k$-chính quy đều có một phân tích 1-nhân tử.
 :::
 

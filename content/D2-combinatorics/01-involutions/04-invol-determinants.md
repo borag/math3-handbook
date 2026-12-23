@@ -24,7 +24,7 @@ the sum over all tournaments on $[n]$. For $n = 3$ the product has $2^3 = 8$ ter
 
 A tournament is [transitive]{.idx} if its players can be ranked so that each player beats all the players below it in the ranking. Then the scores are $0, 1, \dots, n - 1$ in some order. The converse also holds.
 
-::: lemma lem:invol-distinct-scores (Distinct scores)
+::: lemma lem:invol-distinct-scores (Distinct scores) {lean="none: tournaments are not defined in D2 or Mathlib; the transitivity proof is long"}
 A tournament on $[n]$ whose scores are all different is transitive.
 :::
 
@@ -46,6 +46,9 @@ Now count the games that the smaller player wins. Games without $u$ and $v$ do n
 By @thm:invol-signed-sum and @eq:invol-tournament-sum, the product is the signed sum over the fixed points, the tournaments with distinct scores. By @lem:invol-distinct-scores these are the transitive tournaments. A transitive tournament has the scores $s_k = \sigma(k) - 1$ for one permutation $\sigma$ of $[n]$, and each $\sigma$ gives one. Player $i$ beats $j$ exactly when $\sigma(i) > \sigma(j)$. So for $i < j$ the smaller player wins exactly when $(i, j)$ is an inversion of $\sigma$, and $(-1)^{e(T)} = \operatorname{sgn} \sigma$. The sum over the fixed points is
 $$ \sum_{\sigma} \operatorname{sgn} \sigma \; x_1^{\sigma(1) - 1} \cdots x_n^{\sigma(n) - 1} = \det \bigl( x_i^{\,j-1} \bigr) $$
 by @thm:det-formula.
+:::
+
+::: lean thm:invol-vandermonde-tournaments
 :::
 
 @fig:invol-tournament shows one pair of the involution for $n = 4$. Of the $2^6 = 64$ tournaments on $[4]$, the $4! = 24$ transitive ones survive, and the other 40 cancel in 20 pairs.

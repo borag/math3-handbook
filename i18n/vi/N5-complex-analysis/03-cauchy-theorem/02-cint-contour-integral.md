@@ -1,7 +1,7 @@
 ---
 title: Tích phân chu tuyến
 source: content/N5-complex-analysis/03-cauchy-theorem/02-cint-contour-integral.md
-source_hash: "b5f27241"
+source_hash: "a13285d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Tích phân của một hàm dọc một đường cong nhân mỗi giá trị $
 Cho $\gamma \colon [a, b] \to \mathbb{C}$ là một đường cong trơn từng khúc, và cho $f$ là một hàm phức liên tục trên vết $\gamma^*$ của nó. **Tích phân chu tuyến** của $f$ dọc $\gamma$ là
 $$ \int_\gamma f(z) \, dz = \int_a^b f(\gamma(t)) \, \gamma'(t) \, dt . $$ {#eq:cint-contour-integral}
 Tích phân của một hàm phức $g = g_1 + i g_2$ trên $[a, b]$ là $\int_a^b g = \int_a^b g_1 + i \int_a^b g_2$. Nếu $\gamma$ chỉ trơn trên các khúc $[t_{j-1}, t_j]$, vế phải là tổng các tích phân trên các khúc. Khi $\gamma$ đóng, ta cũng viết $\oint_\gamma f(z) \, dz$.
+:::
+
+::: lean def:cint-contour-integral
 :::
 
 Hàm dưới dấu tích phân liên tục trên mỗi khúc, nên tích phân tồn tại. Định lý cơ bản của giải tích đúng với các hàm phức trên một khoảng, áp dụng cho cả hai phần.
@@ -35,6 +38,9 @@ Cho $\gamma$, $\gamma_1$ và $\gamma_2$ là các đường cong trơn từng kh�
 Phần 1 đúng vì tích phân trên $[a, b]$ là tuyến tính. Phần 2 và 3 suy ra từ @eq:cint-real-parts và @thm:line-integral-reparametrization, hoặc trực tiếp từ phép đổi biến $t = \varphi(s)$, với $\varphi(s) = a + b - s$ cho phần 3. Phần 4 đúng vì đường cong nối là $\gamma_1$ trên một khoảng và là một phép tịnh tiến của $\gamma_2$ trên khoảng tiếp theo.
 :::
 
+::: lean prop:cint-reparametrization
+:::
+
 ## Lũy thừa trên đường tròn
 
 ::: proposition prop:cint-circle-powers (Tích phân của lũy thừa trên đường tròn)
@@ -46,6 +52,9 @@ $$ \oint_{C(c, r)} (z - c)^n \, dz = \begin{cases} 2\pi i , & n = -1 , \\ 0 , & 
 Trên đường tròn $z = c + r e^{it}$, nên $(z - c)^n = r^n e^{int}$ và $dz = i r e^{it} \, dt$. Tích phân là
 $$ i r^{n+1} \int_0^{2\pi} e^{i(n+1)t} \, dt = i r^{n+1} \int_0^{2\pi} \big( \cos (n+1)t + i \sin (n+1)t \big) \, dt . $$
 Với $n = -1$ hàm dưới dấu tích phân bằng $1$, và tích phân bằng $2\pi i$. Với $n \ne -1$ côsin và sin của $(n+1)t$ chạy qua $|n+1|$ chu kỳ trọn vẹn, và cả hai tích phân đều bằng $0$.
+:::
+
+::: lean prop:cint-circle-powers
 :::
 
 Giá trị không phụ thuộc vào bán kính. @fig:cint-circle-powers vẽ kết quả này, và cả tích phân dọc cung từ $c + r$ tới $c + r e^{it}$ như một điểm di chuyển theo $t$.
@@ -72,6 +81,9 @@ $$ |I| = w I = \int_a^b w g(t) \, dt = \int_a^b \operatorname{Re} \big( w g(t) \
 Bước thứ ba đúng vì $wI$ là số thực, nên phần ảo của tích phân bằng $0$.
 :::
 
+::: lean lem:cint-modulus-integral
+:::
+
 ::: theorem thm:cint-estimate (Ước lượng theo độ dài)
 Cho $\gamma$ là một đường cong trơn từng khúc, và cho $f$ liên tục trên $\gamma^*$ với $|f(z)| \le M$ với mọi $z \in \gamma^*$. Khi đó
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate}
@@ -80,6 +92,9 @@ $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate
 ::: proof
 Theo @lem:cint-modulus-integral trên mỗi khúc,
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le \int_a^b |f(\gamma(t))| \, |\gamma'(t)| \, dt \le M \int_a^b |\gamma'(t)| \, dt = M \, L(\gamma) . $$
+:::
+
+::: lean thm:cint-estimate
 :::
 
 Ta gọi @eq:cint-estimate là **ước lượng theo độ dài**. Lựa chọn tốt nhất cho $M$ là giá trị lớn nhất của $|f|$ trên tập compact $\gamma^*$, tồn tại theo @thm:mcont-extreme-value.
@@ -98,6 +113,9 @@ Cho $\gamma$ là một đường cong trơn từng khúc, và cho $f_n$ là các
 
 ::: proof
 Giới hạn $f$ liên tục theo @thm:nsp-uniform-limit. Đặt $M_n = \max_{\gamma^*} |f_n - f|$, dần tới $0$. Theo ước lượng theo độ dài, $|\int_\gamma f_n \, dz - \int_\gamma f \, dz| \le M_n L(\gamma) \to 0$. Với chuỗi, áp dụng điều này cho các tổng riêng.
+:::
+
+::: lean prop:cint-uniform-limit
 :::
 
 ::: example ex:cint-coefficients (Các hệ số của một chuỗi lũy thừa)

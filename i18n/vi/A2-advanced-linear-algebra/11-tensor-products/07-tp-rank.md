@@ -1,7 +1,7 @@
 ---
 title: Hạng tensor và phép nhân ma trận nhanh
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "bf386a74"
+source_hash: "da3ddb18"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Vậy hạng của $\langle 2, 2, 2 \rangle$ không quá 7.
 
 ::: proof
 Khai triển từng tích và giữ phần tử của $A$ ở bên trái trong mỗi số hạng. Với $C_{12}$, $M_3 + M_5 = A_{11}B_{12} - A_{11}B_{22} + A_{11}B_{22} + A_{12}B_{22} = A_{11}B_{12} + A_{12}B_{22}$, và @exr:tp-strassen-expand làm ba phần tử còn lại theo cùng cách. Không bước nào đổi thứ tự của hai thừa số, nên chứng minh đúng trong mọi vành. Mỗi $M_k$ là $u_k(A)\,v_k(B)$ với các dạng tuyến tính $u_k$ và $v_k$, và @eq:tp-strassen-sums viết $AB = \sum_{k=1}^{7} u_k(A)\, v_k(B)\, W_k$ với các ma trận cố định $W_k$ có các phần tử $0$ và $\pm 1$. Đây là @eq:tp-bilinear-algorithm với $r = 7$.
+:::
+
+::: lean prop:tp-strassen
 :::
 
 @fig:tp-strassen-products vẽ bảy tensor thuần $u_k \otimes v_k \otimes W_k$. Chương trình vẽ hình kiểm tra rằng tổng của chúng là @eq:tp-matmul-tensor với $m = n = p = 2$, đó là một chứng minh thứ hai của @prop:tp-strassen.
@@ -66,7 +69,7 @@ Thời gian của phép nhân phổ thông `Plain` và của `Strassen` với ng
 ## Số mũ của phép nhân ma trận
 
 ::: definition def:tp-omega (Số mũ của phép nhân ma trận)
-**Số mũ của phép nhân ma trận** trên một trường $F$ là số $\omega$, cận dưới đúng của mọi $\tau$ sao cho hai ma trận $n \times n$ trên $F$ có thể nhân với nhau bằng $O(n^{\tau})$ phép cộng, phép trừ và phép nhân trong $F$.
+**Số mũ của phép nhân ma trận** trên một trường $F$ là cận dưới đúng $\omega$ của mọi $\tau$ sao cho hai ma trận $n \times n$ trên $F$ có thể nhân với nhau bằng $O(n^{\tau})$ phép cộng, phép trừ và phép nhân trong $F$.
 :::
 
 Tích có $n^2$ phần tử và mỗi phần tử cần ít nhất một phép tính, nên $2 \le \omega \le 3$. Thuật toán Strassen cho $\omega \le \log_2 7$. Cùng chứng minh đó đúng cho mọi thuật toán song tuyến tính.

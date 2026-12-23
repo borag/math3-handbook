@@ -10,10 +10,16 @@ In a graph, $u$ reaches $v$ exactly when $v$ reaches $u$. In a directed graph th
 A directed graph is **strongly connected**, or [strong]{.idx}, if each vertex reaches each other vertex.
 :::
 
+::: lean def:dig-strongly-connected
+:::
+
 Write $u \sim v$ when $u$ reaches $v$ and $v$ reaches $u$. This relation is reflexive and symmetric. It is transitive, since paths from $u$ to $v$ and from $v$ to $w$ form a walk from $u$ to $w$, which contains a path. So $\sim$ is an equivalence relation.
 
 ::: definition def:dig-strong-component (Strong component)
 The **strong components** of a directed graph $D$ are the subgraphs of $D$ induced by the classes of the relation $\sim$.
+:::
+
+::: lean def:dig-strong-component
 :::
 
 Each strong component is strong. A path between two vertices of a class stays in the class, since each vertex on it reaches both ends and is reached from both. A vertex on no directed cycle is a strong component by itself.
@@ -22,12 +28,18 @@ Each strong component is strong. A path between two vertices of a class stays in
 The **condensation** of a directed graph $D$ has one vertex for each strong component of $D$. It has an arc from the component $C$ to the component $C'$ when $C \ne C'$ and $D$ has an arc from a vertex of $C$ to a vertex of $C'$.
 :::
 
+::: lean def:dig-condensation
+:::
+
 ::: theorem thm:dig-condensation (The condensation is acyclic)
 The condensation of every directed graph is a directed acyclic graph.
 :::
 
 ::: proof
 Suppose the condensation has a directed cycle $C_1, C_2, \dots, C_k, C_1$ with $k \ge 2$. Take $u \in C_1$ and $v \in C_2$. The arc from $C_1$ to $C_2$ and the paths inside the components give a walk from $u$ to $v$. Going on around the cycle gives a walk from $v$ back to $u$. So $u \sim v$, and $C_1 = C_2$, a contradiction.
+:::
+
+::: lean thm:dig-condensation
 :::
 
 So every directed graph is a directed acyclic graph of strong components, as in @fig:dig-condensation. By @thm:dig-topological-order the condensation has a source component, which no arc enters, and a sink component, which no arc leaves. A directed graph is strong exactly when its condensation has one vertex.
@@ -50,7 +62,7 @@ Input: a directed graph $D$. For each vertex $v$ not yet reached, call $\operato
 
 The number $\operatorname{low}(v)$ is the least index that the search can see from the vertices below $v$ by one arc to a vertex on the stack. The search reaches the vertices of a strong component $C$ for the first time at one of them, which we call the [root]{.idx} of $C$. While $\operatorname{visit}(r)$ runs for the root $r$, every other vertex of $C$ can be reached from $r$ along vertices not yet reached. So every vertex of $C$ is reached inside $\operatorname{visit}(r)$, as a descendant of $r$ in the tree of the search.
 
-::: proposition prop:dig-tarjan (Tarjan's algorithm is correct)
+::: proposition prop:dig-tarjan (Tarjan's algorithm is correct) {lean="none: a statement about Tarjan's algorithm, and Mathlib has no model of it"}
 Step 3 outputs exactly the strong components of $D$. A vertex $v$ is popped as the last vertex of a component exactly when $v$ is the root of its component, and the vertices popped with it are the other vertices of the component.
 :::
 
@@ -104,7 +116,10 @@ The roads of a town are two-way. Can we make all of them one-way and still drive
 A **strong orientation** of a graph $G$ is an orientation of $G$ (@def:lcol-orientation) that is strongly connected.
 :::
 
-::: theorem thm:dig-robbins (Robbins's theorem)
+::: lean def:dig-strong-orientation
+:::
+
+::: theorem thm:dig-robbins (Robbins's theorem) {lean="none: the Digraph library of Mathlib has no walks and no strong connectivity"}
 A graph with at least two vertices has a strong orientation if and only if it is 2-edge-connected.
 :::
 

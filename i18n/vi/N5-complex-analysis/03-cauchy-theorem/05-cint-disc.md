@@ -1,7 +1,7 @@
 ---
 title: Định lý Cauchy trong một đĩa
 source: content/N5-complex-analysis/03-cauchy-theorem/05-cint-disc.md
-source_hash: "cbe98251"
+source_hash: "1aa7f040"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ với mỗi đường cong đóng trơn từng khúc $\gamma$ trong $U$.
 
 ::: proof
 Cho $T \subseteq U$ là một tam giác có $c$ là một đỉnh. Theo @thm:cint-goursat, ở dạng nào trong hai dạng của nó cũng vậy, $\oint_{\partial T} f = 0$. Vậy @cor:cint-primitive-star cho nguyên hàm $F(z) = \int_{[c, z]} f(w) \, dw$. Khi đó @eq:cint-cauchy suy ra từ @thm:cint-primitive-integral.
+:::
+
+::: lean thm:cint-cauchy-disc
 :::
 
 Đây là **định lý Cauchy** ở dạng đầu tiên. @fig:cint-star vẽ một tập hình sao và các đoạn thẳng từ tâm của nó xác định nguyên hàm. Một đĩa có hình sao đối với tâm của nó, và một tập lồi có hình sao đối với mỗi điểm của nó.
@@ -46,6 +49,9 @@ Nếu $f$ chỉnh hình, tích phân bằng $0$.
 Viết $f = u + iv$. Theo @eq:cint-real-parts và định lý Green,
 $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D \big( u_x - v_y \big) \, dA . $$
 Hàm dưới dấu tích phân ở vế phải là $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$. Đó là $2i \, \partial f / \partial \bar z$. Với $f$ chỉnh hình, các phương trình Cauchy-Riemann $u_x = v_y$ và $u_y = -v_x$ đúng (@thm:hol-cauchy-riemann), nên $\partial f / \partial \bar z = 0$.
+:::
+
+::: lean prop:cint-green
 :::
 
 Với $f(z) = \bar z$ ta có $\partial f / \partial \bar z = 1$, và @eq:cint-green cho $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$. Với đĩa đơn vị đây là giá trị $2\pi i$ của @ex:cint-path-dependence.

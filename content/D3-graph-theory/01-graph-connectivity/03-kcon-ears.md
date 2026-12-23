@@ -10,6 +10,9 @@ Whitney described the 2-connected graphs in two ways: by cycles through pairs of
 An [ear]{.idx} of a subgraph $H$ of $G$ is a path of $G$ whose two ends are different vertices of $H$ and whose other vertices and edges are not in $H$. An **ear decomposition** of $G$ is a sequence $P_0, P_1, \dots, P_k$ in which $P_0$ is a cycle, each $P_i$ with $i \ge 1$ is an ear of $P_0 \cup \dots \cup P_{i-1}$, and $P_0 \cup \dots \cup P_k = G$.
 :::
 
+::: lean def:kcon-ear-decomposition
+:::
+
 An ear can be a single edge between two vertices of $H$. A [closed ear]{.idx} of $H$ is a cycle of $G$ that has exactly one vertex in $H$ and no edge in $H$. A [closed-ear decomposition]{.idx} allows ears and closed ears after $P_0$.
 
 Each ear adds one fewer new vertex than edges, and the cycle $P_0$ has as many vertices as edges. So an ear decomposition of a graph with $n$ vertices and $m$ edges has $m - n + 1$ paths, with $P_0$ counted. The same count holds for a closed-ear decomposition. @fig:kcon-ears shows the $15 - 10 + 1 = 6$ paths of an ear decomposition of the Petersen graph.
@@ -20,7 +23,7 @@ An ear decomposition of the Petersen graph: the outer cycle $P_0 = 0\,1\,2\,3\,4
 
 ## Whitney's theorem
 
-::: theorem thm:kcon-whitney-two-connected (Whitney's theorem on 2-connected graphs)
+::: theorem thm:kcon-whitney-two-connected (Whitney's theorem on 2-connected graphs) {lean="none: Mathlib has no vertex connectivity and no ear decompositions; the proof is long"}
 For a graph $G$ with at least three vertices, the following are equivalent:
 
 1. $G$ is 2-connected;
@@ -40,7 +43,7 @@ For a graph $G$ with at least three vertices, the following are equivalent:
 
 The proof of (1) implies (3) shows that any cycle can start the decomposition. Closed ears do the same work for edges, by @exr:kcon-closed-ears.
 
-::: theorem thm:kcon-closed-ears (Closed ears)
+::: theorem thm:kcon-closed-ears (Closed ears) {lean="none: Mathlib has no ear decompositions; the proof is long"}
 A graph with at least two vertices is 2-edge-connected if and only if it has a closed-ear decomposition.
 :::
 
@@ -74,7 +77,7 @@ for _, v := range order {
 }
 ```
 
-::: proposition prop:kcon-chains (The chains are an ear decomposition)
+::: proposition prop:kcon-chains (The chains are an ear decomposition) {lean="none: a statement about the output of the chain algorithm, and Mathlib has no model of it"}
 If $G$ is 2-connected, the chains of @alg:kcon-ears, in the order of output, are an ear decomposition of $G$. The first chain is a cycle through the root, and each later chain is an ear.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn của định lý"
 source: content/D3-graph-theory/07-list-coloring/05-lcol-voigt.md
-source_hash: "9d08e55a"
+source_hash: "492a81ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 ## Một đồ thị phẳng không 4-chọn được
 
-::: theorem thm:lcol-voigt (Định lý Voigt)
+::: theorem thm:lcol-voigt (Định lý Voigt) {lean="none: needs an explicit planar graph with many vertices and a proof that it is planar"}
 Tồn tại một đồ thị phẳng không 4-chọn được.
 :::
 
@@ -46,7 +46,7 @@ Một phép tìm kiếm trong `examples/D3/listcolor` xác nhận rằng bộ ph
 
 Đồ thị $H$ có nhiều tam giác, và lập luận cần đến chúng: mỗi bộ phận kết thúc bằng một tam giác với hai màu. Các đồ thị phẳng không có tam giác có ít cạnh hơn, và chúng cần các danh sách ngắn hơn. Kratochvíl và Tuza đã ghi nhận cận sau [@kratochvil1994].
 
-::: proposition prop:lcol-triangle-free (Các đồ thị phẳng không có tam giác)
+::: proposition prop:lcol-triangle-free (Các đồ thị phẳng không có tam giác) {lean="none: needs Euler's formula for plane graphs, which Mathlib does not have"}
 Mọi đồ thị phẳng không có tam giác đều 4-chọn được.
 :::
 
@@ -64,11 +64,14 @@ Một đồ thị phẳng hai phía không có tam giác, nên nó 4-chọn đư
 Một **định hướng** của một đồ thị $G$ là một đồ thị có hướng $D$ trên $V(G)$ có, với mỗi cạnh $uv$ của $G$, đúng một trong hai cung $uv$ và $vu$, và không có cung nào khác. Ta viết $\deg^{+}_D(v)$ cho bậc ra của $v$ trong $D$.
 :::
 
+::: lean def:lcol-orientation
+:::
+
 Cận $\operatorname{ch}(G) \le \operatorname{col}(G)$ của @prop:lcol-choice-bounds dùng một thứ tự của các đỉnh, và mỗi đỉnh chỉ thấy các đỉnh đứng trước. Một định hướng là một công cụ tổng quát hơn. Định hướng mỗi cạnh từ đầu mút đứng sau tới đầu mút đứng trước. Khi đó $\deg^{+}_D(v)$ là số láng giềng đứng trước, và các danh sách kích thước $\deg^{+}_D(v) + 1$ là đủ. Một định hướng xuất phát từ một thứ tự không có chu trình có hướng nào. Alon và Tarsi đã tìm ra một điều kiện cho phép có chu trình có hướng [@alon1992].
 
 Một [đồ thị con Euler]{.idx} của $D$ là một tập $F$ các cung trong đó mỗi đỉnh là đuôi của số cung bằng số cung mà nó là đầu. Tập rỗng là một đồ thị con như vậy. Gọi $F$ là chẵn hay lẻ tùy theo $|F|$ chẵn hay lẻ.
 
-::: theorem thm:lcol-alon-tarsi (Định lý Alon-Tarsi)
+::: theorem thm:lcol-alon-tarsi (Định lý Alon-Tarsi) {lean="none: Mathlib has the Combinatorial Nullstellensatz, but the graph polynomial and the count of Eulerian subgraphs are a long proof"}
 Cho $D$ là một định hướng của $G$, và cho số đồ thị con Euler chẵn của $D$ khác số đồ thị con Euler lẻ. Cho $L$ là một phép gán danh sách với $|L(v)| > \deg^{+}_D(v)$ với mọi đỉnh $v$. Khi đó $G$ có một $L$-tô màu.
 :::
 
@@ -76,7 +79,7 @@ Chứng minh nghiên cứu đa thức $\prod (x_u - x_v)$ lấy trên các cung 
 
 Nếu $D$ không có chu trình có hướng nào, thì tập rỗng là đồ thị con Euler duy nhất của nó. Có một đồ thị con chẵn và không có đồ thị con lẻ nào, và định lý lại cho cận tham lam. Với một đồ thị hai phía, mọi đồ thị con Euler là hợp của các chu trình có hướng không có cung chung, và mỗi chu trình có độ dài chẵn. Vậy mọi đồ thị con Euler đều chẵn, không có đồ thị con lẻ nào, và định lý áp dụng được cho mọi định hướng.
 
-::: corollary cor:lcol-planar-bipartite (Các đồ thị phẳng hai phía)
+::: corollary cor:lcol-planar-bipartite (Các đồ thị phẳng hai phía) {lean="none: needs Euler's formula for plane graphs and the Alon-Tarsi theorem"}
 Mọi đồ thị phẳng hai phía đều 3-chọn được.
 :::
 

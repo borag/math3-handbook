@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng như một không gian mêtric
 source: content/N5-complex-analysis/01-holomorphic/03-hol-plane-topology.md
-source_hash: "6086075c"
+source_hash: "f2c2ac63"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Các hàm của giải tích phức sống trên các tập mở, và phần l�
 Một **miền** là một [[connected-set|tập liên thông]] mở khác rỗng $U \subseteq \mathbb{C}$.
 :::
 
+::: lean def:hol-region
+:::
+
 Mặt phẳng, đĩa $\mathbb{D}$, nửa mặt phẳng $\operatorname{Re} z > 0$, hình vành khăn $1 < |z| < 2$ và mặt phẳng có vết cắt $\mathbb{C} \setminus (-\infty, 0]$ là các miền. Tập $\{ z : |z| \neq 1 \}$ mở nhưng không phải là một miền: hai tập mở $\mathbb{D}$ và $\{|z| > 1\}$ tách nó ra. Nhiều sách gọi miền là một “domain”. Trong một miền, ta có thể đi từ một điểm bất kỳ tới một điểm bất kỳ khác dọc theo các đoạn thẳng.
 
 ::: proposition prop:hol-region-polygonal (Các miền liên thông bằng đường gấp khúc)
@@ -32,6 +35,9 @@ Hai điểm bất kỳ của một miền $U$ được nối bởi một đườ
 
 ::: proof
 Khẳng định thứ nhất là @thm:mcon-open-path-connected cho $\mathbb{R}^2$. Chứng minh của định lý đó cho thấy tập $W$ các điểm được nối với một điểm cố định $p \in U$ bởi một đường gấp khúc trong $U$ là vừa mở vừa đóng trong $U$. Lý do là mỗi đĩa $D(q, r) \subseteq U$ nằm trong $W$ ngay khi một điểm của nó nằm trong $W$. Cùng chứng minh đó vẫn đúng với các đường có các đoạn song song với các trục. Hai điểm $z, z'$ của một đĩa được nối bên trong đĩa bởi đoạn từ $z$ tới $\operatorname{Re} z' + i \operatorname{Im} z$ và đoạn từ đó tới $z'$.
+:::
+
+::: lean prop:hol-region-polygonal
 :::
 
 ::: example ex:hol-not-region (Các tập mở không phải là miền)

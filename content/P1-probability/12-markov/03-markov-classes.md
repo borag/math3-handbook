@@ -10,6 +10,9 @@ Some states of a chain can reach each other and some cannot. A gambler with 5 un
 Let $P$ be a transition matrix on $S$. A state $j$ is [accessible]{.idx} from a state $i$, written $i \to j$, if $P^n(i, j) > 0$ for some $n \ge 0$. The states $i$ and $j$ communicate, written $i \leftrightarrow j$, if $i \to j$ and $j \to i$.
 :::
 
+::: lean def:markov-accessible
+:::
+
 By @eq:markov-paths, $P^n(i, j) > 0$ exactly when the transition graph has a walk of length $n$ from $i$ to $j$ along the arrows: a sum of nonnegative terms is positive when one term is positive. So $i \to j$ when the graph has a directed walk from $i$ to $j$. Each state is accessible from itself, with the walk of length 0, because $P^0(i, i) = 1$.
 
 ::: proposition prop:markov-communicate-equivalence (Communication is an equivalence)
@@ -31,10 +34,16 @@ In words: one way to go from $i$ to $k$ in $m + n$ steps is to go through $j$ at
 The equivalence classes of $\leftrightarrow$ (@def:equivalence-class) are the **communicating classes** of the chain. A set $C$ of states is a **closed class** if it is a communicating class and $P(i, j) = 0$ for all $i \in C$ and $j \notin C$. A state $i$ with $P(i, i) = 1$ is an **absorbing state**.
 :::
 
+::: lean def:communicating-class
+:::
+
 A chain that enters a closed class never leaves it. An absorbing state $i$ forms the closed class $\{i\}$ by itself. In the gambler's ruin, the states 0 and $N$ are absorbing. The states $1, \dots, N - 1$ form one class, and it is not closed: from 1 the chain goes to 0 with probability $q$.
 
 ::: definition def:irreducible-chain (Irreducible chain)
 A chain is **irreducible** if all its states communicate, so that $S$ is one communicating class.
+:::
+
+::: lean def:irreducible-chain
 :::
 
 The weather chain is irreducible, since each entry of its matrix is positive. The simple random walk on $\mathbb{Z}$ is irreducible: it goes from $i$ to $j > i$ in $j - i$ steps to the right. The Ehrenfest chain is irreducible for the same reason. A random walk on a graph is irreducible exactly when the graph is [[connected-graph|connected]] (@def:connected), because its arrows are the edges of the graph, in both directions.
@@ -47,7 +56,7 @@ On the states $1, 2, 3, 4, 5$ let the chain go from 1 to 2 or 3 with probability
 The chain of @ex:markov-classes. The boxes are its three communicating classes. The closed classes $\{3, 4\}$ and $\{5\}$ are shaded: once the chain is in one of them, it stays there. The class $\{1, 2\}$ is not closed, and the chain leaves it for good.
 :::
 
-The classes and the arrows between them form a directed graph with no directed cycle. If an arrow went from class $C$ to class $D$ and a walk came back from $D$ to $C$, then the states of $C$ and $D$ would communicate, and $C$ and $D$ would be one class. So a finite chain always has a closed class: start in a class and follow arrows out of classes; no class repeats, so after finitely many moves the walk stops in a class with no arrow out.
+The classes and the arrows between them form a directed graph with no directed cycle. Suppose that an arrow went from class $C$ to class $D$ and a walk came back from $D$ to $C$. Then the states of $C$ and $D$ would communicate, and $C$ and $D$ would be one class. So a finite chain always has a closed class. Start in a class and follow arrows out of classes; no class repeats, so after finitely many moves the walk stops in a class with no arrow out.
 
 ## The period of a state
 
@@ -55,6 +64,9 @@ The Ehrenfest chain moves one ball at each step. So the number of balls in the l
 
 ::: definition def:period (Period)
 Let $i$ be a state with $P^n(i, i) > 0$ for some $n \ge 1$, and let $R(i) = \{n \ge 1 : P^n(i, i) > 0\}$ be the set of the possible return times. The **period** $d(i)$ of $i$ is the greatest common divisor of $R(i)$: the largest positive integer that divides each element of $R(i)$. The state $i$ is aperiodic if $d(i) = 1$. A chain is **aperiodic** if all its states are aperiodic.
+:::
+
+::: lean def:period
 :::
 
 The greatest common divisor of an infinite set of positive integers exists, and it is the greatest common divisor of finitely many elements of the set. List the elements $a_1 < a_2 < \cdots$ of the set and let $g_k$ be the greatest common divisor of $a_1, \dots, a_k$ (@def:gcd, taken two at a time). Then $g_{k+1}$ divides $g_k$, so $g_1 \ge g_2 \ge \cdots \ge 1$. A sequence of positive integers that does not increase is constant from some $k$ on. Its last value divides every $a_k$, and it is the largest number with this property.
@@ -67,6 +79,9 @@ Two states that communicate have the same period. In particular, all the states 
 
 ::: proof
 Let $i \leftrightarrow j$ with $i \ne j$. Take $a$ and $b$ with $P^a(i, j) > 0$ and $P^b(j, i) > 0$. By @eq:markov-ck-lower, $P^{a+b}(i, i) \ge P^a(i, j) P^b(j, i) > 0$, so $a + b \in R(i)$. For $n \in R(j)$, the walk from $i$ to $j$, then from $j$ back to $j$ in $n$ steps, then from $j$ to $i$ gives $P^{a+n+b}(i, i) \ge P^a(i, j) P^n(j, j) P^b(j, i) > 0$. So $d(i)$ divides both $a + b$ and $a + n + b$, and it divides their difference $n$. Thus $d(i)$ is a common divisor of $R(j)$, and $d(i) \le d(j)$. The same argument with $i$ and $j$ exchanged gives $d(j) \le d(i)$.
+:::
+
+::: lean prop:markov-period-class
 :::
 
 ::: example ex:markov-ehrenfest-period (The Ehrenfest chain has period 2)
@@ -97,6 +112,9 @@ Let $A$ be a set of positive integers that is closed under addition and has the 
 We leave the proof to @exr:markov-large-returns.
 :::
 
+::: lean lem:markov-aperiodic-power
+:::
+
 ::: proposition prop:markov-positive-power (Positive powers)
 Let $P$ be the transition matrix of an irreducible aperiodic chain on a finite set $S$. Then there is an $n_0$ with $P^n(i, j) > 0$ for all states $i, j$ and all $n \ge n_0$.
 :::
@@ -105,6 +123,9 @@ Let $P$ be the transition matrix of an irreducible aperiodic chain on a finite s
 For each state $i$ the set $R(i)$ is closed under addition and has the greatest common divisor 1, so by @lem:markov-aperiodic-power it contains each $n \ge N_i$. For each pair $i, j$ choose $m_{ij}$ with $P^{m_{ij}}(i, j) > 0$, by irreducibility. For $n \ge N_i + m_{ij}$, @eq:markov-ck-lower gives
 $$ P^n(i, j) \ge P^{n - m_{ij}}(i, i) \, P^{m_{ij}}(i, j) > 0 . $$
 Take $n_0$ to be the largest of the finitely many numbers $N_i + m_{ij}$.
+:::
+
+::: lean prop:markov-positive-power
 :::
 
 The proposition fails for periodic chains: in the Ehrenfest chain, $P^n(0, 0) = 0$ for each odd $n$. It also fails for reducible chains, where some $P^n(i, j)$ are 0 for all $n$. Section 7 uses it to make two copies of a chain meet.

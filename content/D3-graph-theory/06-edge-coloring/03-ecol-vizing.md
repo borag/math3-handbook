@@ -10,6 +10,9 @@ V. G. Vizing proved in 1964 that every simple graph has $\chi'(G) \le \Delta(G) 
 Let $c$ be a partial edge coloring of $G$, and let $uv_0$ be an edge without a color. A **Vizing fan** at $u$ is a sequence $v_0, v_1, \dots, v_k$ of different neighbours of $u$ such that for $1 \le i \le k$ the edge $uv_i$ has a color, and this color is free at $v_{i-1}$. The fan is *maximal* if no neighbour of $u$ can be added at the end.
 :::
 
+::: lean def:ecol-fan
+:::
+
 @fig:ecol-fan shows a fan with $k = 2$. A maximal fan is easy to find. Start with $v_0$. While some edge $uw$ with $w$ not yet in the fan has a color that is free at the last vertex, add $w$.
 
 ::: figure fig:ecol-fan {fig=d3-ecol-fan width=0.5}
@@ -18,7 +21,7 @@ A fan $v_0, v_1, v_2$ at $u$, with four colors and $\Delta = 3$. The edge $uv_0$
 
 The fan lets us move the missing color along. Each fan edge takes the color of the next one.
 
-::: lemma lem:ecol-fan-rotation (Rotation of a fan)
+::: lemma lem:ecol-fan-rotation (Rotation of a fan) {lean="none: Mathlib has no partial edge colorings and no fans; the proof is long"}
 Let $v_0, \dots, v_k$ be a fan at $u$, and let $d$ be a color that is free at $u$ and at $v_k$. Give $uv_{i-1}$ the old color of $uv_i$ for $1 \le i \le k$, and give $uv_k$ the color $d$. The result is a partial edge coloring in which $uv_0$ has a color, and no other edge gains or loses a color.
 :::
 
@@ -32,7 +35,7 @@ A rotation. Before, color 4 is free at $u$ and at $v_2$. After, $uv_0$ has the o
 
 If some color is free at $u$ and at the last vertex of a maximal fan, the lemma colors $uv_0$. Otherwise a path swap first makes such a color free.
 
-::: theorem thm:ecol-misra-gries (The Misra-Gries step)
+::: theorem thm:ecol-misra-gries (The Misra-Gries step) {lean="none: rests on the rotation of fans and the swap along alternating paths; the proof is long"}
 Let $G$ be a graph with largest degree $\Delta$, let $c$ be a partial edge coloring of $G$ with $\Delta + 1$ colors, and let $uv_0$ be an edge without a color. Then a partial edge coloring with $\Delta + 1$ colors exists in which the edges with a color are those of $c$ and the edge $uv_0$.
 :::
 
@@ -59,6 +62,9 @@ Every simple graph $G$ has $\Delta(G) \le \chi'(G) \le \Delta(G) + 1$.
 
 ::: proof
 The lower bound is @eq:col-index-lower. For the upper bound, start with no colored edges and apply @thm:ecol-misra-gries once for each edge.
+:::
+
+::: lean thm:ecol-vizing
 :::
 
 The proof needs a simple graph: the fan uses different neighbours of $u$, one edge to each. @sec:ecol-multigraphs shows that multigraphs can need more colors.

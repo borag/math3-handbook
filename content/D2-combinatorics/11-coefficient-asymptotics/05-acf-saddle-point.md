@@ -26,7 +26,7 @@ Compared with the saddle point bound, the estimate divides by $\sqrt{2 \pi b(r_n
 
 The prediction holds when the peak is narrow and the rest of the circle contributes little. W. K. Hayman found the conditions in 1956 [@hayman1956].
 
-::: theorem thm:acf-saddle-point (Hayman's saddle point theorem)
+::: theorem thm:acf-saddle-point (Hayman's saddle point theorem) {lean="none: Hayman's theorem, long"}
 Let $A(z) = \sum a_k z^k$ have the radius $R$ with $0 < R \le \infty$ and $A(r) > 0$ for $r$ near $R$. Suppose that there is a function $\delta(r)$ with $0 < \delta(r) < \pi$ such that, as $r \to R$:
 
 1. $b(r) \to \infty$;
@@ -46,6 +46,9 @@ $n! \sim \sqrt{2\pi n} \, (n/e)^n$.
 For $A(z) = e^z$, $a(r) = b(r) = r$ and $r_n = n$, and @eq:acf-cauchy reads
 $$ \frac{1}{n!} = \frac{e^n}{n^n} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{n g(\theta)} \, d\theta , \qquad g(\theta) = e^{i\theta} - 1 - i\theta . $$
 By Taylor's formula $g(\theta) = -\theta^2/2 + E(\theta)$ with $\lvert E(\theta) \rvert \le \lvert \theta \rvert^3 / 6$, and the real part of $g$ is $\cos\theta - 1 \le -2\theta^2/\pi^2$ for $\lvert \theta \rvert \le \pi$. Split the integral at $\lvert \theta \rvert = \delta = n^{-2/5}$. For $\lvert \theta \rvert \le \delta$, $n \lvert E(\theta) \rvert \le n^{-1/5}/6$, so the integrand is $e^{-n\theta^2/2} \bigl(1 + O(n^{-1/5})\bigr)$. The integral of $e^{-n\theta^2/2}$ over $\lvert \theta \rvert \le \delta$ differs from $\sqrt{2\pi/n}$ by less than $2\sqrt{2\pi/n} \, e^{-n^{1/5}/2}$, by the bound $e^{-x^2/2}$ for the mass of a standard normal beyond $x$, here with $x = \delta \sqrt n = n^{1/10}$. For $\delta \le \lvert \theta \rvert \le \pi$ the integrand is at most $e^{-2 n^{1/5}/\pi^2}$, which is $o(1/\sqrt n)$. So the integral is $\sqrt{2\pi/n} \, (1 + o(1))$, and $1/n! \sim e^n / \bigl(n^n \sqrt{2\pi n}\bigr)$.
+:::
+
+::: lean cor:acf-stirling
 :::
 
 N1 proves the same formula with Wallis's product (@thm:stirling). Here it is the simplest case of a general method. @fig:acf-gaussian shows the integrand and its Gaussian. The saddle point bound $n! \ge (n/e)^n$ is the formula without its factor $\sqrt{2\pi n}$, and the ratio $n!/\bigl(\sqrt{2\pi n}(n/e)^n\bigr)$ is $1.0168$ for $n = 5$ and $1.0084$ for $n = 10$.

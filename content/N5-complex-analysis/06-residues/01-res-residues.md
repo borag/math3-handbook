@@ -13,6 +13,9 @@ Let $f$ be holomorphic on $0 < |z - a| < r$, so that $a$ is an isolated singular
 $$ \operatorname{Res}(f, a) = \frac{1}{2\pi i} \oint_{C(a, \rho)} f(z) \, dz . $$ {#eq:res-residue-integral}
 :::
 
+::: lean def:res-residue
+:::
+
 The residue depends only on the values of $f$ near $a$, and it is linear: $\operatorname{Res}(\alpha f + \beta g, a) = \alpha \operatorname{Res}(f, a) + \beta \operatorname{Res}(g, a)$. If $f$ is holomorphic at $a$, or has a removable singularity there, all the coefficients with $n < 0$ are $0$, and the residue is $0$. The residue of $\frac{1}{z - a}$ at $a$ is $1$, and the residue of $\frac{1}{(z - a)^2}$ is $0$. So a pole of order $2$ can have the residue $0$.
 
 ::: example ex:res-essential (A residue at an essential singularity)
@@ -33,6 +36,9 @@ $$ \operatorname{Res}\Big( \frac{g}{h}, a \Big) = \frac{g(a)}{h'(a)} . $$ {#eq:r
 Part 1. The series @eq:res-laurent is $f(z) = \frac{c_{-1}}{z - a} + \sum_{n \ge 0} c_n (z - a)^n$, so $(z - a) f(z) = c_{-1} + \sum_{n \ge 0} c_n (z - a)^{n+1}$. The power series on the right is continuous at $a$, and its value there is $c_{-1}$.
 
 Part 2. The Taylor series of $h$ at $a$ starts with $h'(a)(z - a)$, so $h(z) = (z - a) h_1(z)$ with $h_1$ holomorphic near $a$ and $h_1(a) = h'(a) \ne 0$. Then $(z - a) \frac{g(z)}{h(z)} = \frac{g(z)}{h_1(z)} \to \frac{g(a)}{h'(a)}$. If $g(a) \ne 0$, the pole is simple and part 1 applies. If $g(a) = 0$, the singularity is removable, and both sides are $0$.
+:::
+
+::: lean prop:res-simple-pole
 :::
 
 ::: example ex:res-quartic (The poles of $1/(1 + z^4)$)
@@ -69,6 +75,9 @@ A function that is holomorphic on $|z| > R$ has a Laurent series $f(z) = \sum_{n
 ::: definition def:res-residue-infinity (Residue at infinity)
 Let $f$ be holomorphic on $|z| > R$. The residue of $f$ at $\infty$ is
 $$ \operatorname{Res}(f, \infty) = -\frac{1}{2\pi i} \oint_{C(0, \rho)} f(z) \, dz = -c_{-1} , \qquad \rho > R . $$ {#eq:res-residue-infinity}
+:::
+
+::: lean def:res-residue-infinity
 :::
 
 The substitution $z = 1/w$ maps $C(0, \rho)$ to $C(0, 1/\rho)$ run clockwise, and $dz = -dw/w^2$. Hence $\operatorname{Res}(f, \infty) = -\operatorname{Res}\big( f(1/w)/w^2, 0 \big)$. For example, $\operatorname{Res}(\frac1z, \infty) = -1$, although $\frac1z$ is holomorphic at $\infty$ in the sense of Chapter 5 (@def:laur-infinity). A rational function $P/Q$ with $\deg Q \ge \deg P + 2$ has $|f(z)| \le K/|z|^2$ for large $|z|$, so $c_{-1} = 0$ and its residue at $\infty$ is $0$.

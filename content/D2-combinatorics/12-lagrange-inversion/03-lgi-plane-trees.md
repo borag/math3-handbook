@@ -12,13 +12,16 @@ A plane tree has an order on the children of each node. Its [preorder]{.idx} lis
 The **Łukasiewicz word** of a plane tree is the sequence of the numbers of children of its nodes, in preorder. The word of a sequence of plane trees, a [plane forest]{.idx}, is the concatenation of the words of its trees.
 :::
 
+::: lean def:lgi-lukasiewicz-word
+:::
+
 A tree with $n$ nodes has $n - 1$ edges, and each edge joins a node to its parent. So the letters of its word have the sum $n - 1$. @fig:lgi-lukasiewicz shows a tree with nine nodes and the word $3\,0\,2\,0\,1\,0\,1\,1\,0$. Read the word from the left, and keep the number $p_j$ of subtrees that are still to be read after $j$ letters. At the start $p_0 = 1$, the whole tree. A letter $c$ reads one node and opens its $c$ subtrees, so $p_j = p_{j-1} + c_j - 1$.
 
 ::: figure fig:lgi-lukasiewicz {fig=d2-lgi-lukasiewicz width=1.0}
 A plane tree with nine nodes, numbered in preorder, and its Łukasiewicz word $3\,0\,2\,0\,1\,0\,1\,1\,0$. On the right is the path of the numbers $p_j$ of subtrees still to be read, from $p_0 = 1$ to $p_9 = 0$. The colour of a node and of its step shows its number of children, and the path stays at height 1 or more until the last step.
 :::
 
-::: proposition prop:lgi-lukasiewicz (Words of forests)
+::: proposition prop:lgi-lukasiewicz (Words of forests) {lean="none: part 2 is the cycle lemma, long"}
 Let $c_1, \dots, c_N$ be integers $c_i \ge 0$, let $k \ge 1$, and let $p_j = k + (c_1 - 1) + \dots + (c_j - 1)$.
 
 1. The word $c_1 \cdots c_N$ is the Łukasiewicz word of a sequence of $k$ plane trees exactly when $p_j > 0$ for $j < N$ and $p_N = 0$. The sequence of trees is then unique.
@@ -39,7 +42,7 @@ The seven rotations of the word $0\,0\,2\,0\,1\,3\,0$, whose letters have the su
 
 ## Trees with given numbers of children
 
-::: theorem thm:lgi-plane-trees-degrees (Plane trees with given degrees)
+::: theorem thm:lgi-plane-trees-degrees (Plane trees with given degrees) {lean="none: rests on the cycle lemma"}
 Let $n_0, n_1, n_2, \dots$ be integers $n_i \ge 0$, finitely many of them nonzero, with $N = \sum_i n_i$ and $\sum_i (1 - i) \, n_i = k \ge 1$. The number of sequences of $k$ plane trees with $n_i$ nodes with $i$ children, for each $i$, is
 $$ \frac{k}{N} \binom{N}{n_0, n_1, n_2, \dots} = \frac{k}{N} \cdot \frac{N!}{n_0! \, n_1! \, n_2! \cdots} . $$ {#eq:lgi-degrees}
 For $k = 1$ it counts the plane trees with $N$ nodes and $n_i$ nodes with $i$ children.
@@ -78,9 +81,12 @@ For $m \ge 1$ and $n \ge 0$, the **Fuss-Catalan number** is
 $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
 :::
 
+::: lean def:lgi-fuss-catalan
+:::
+
 For $m = 2$ these are the Catalan numbers $C_n$, and for $m = 3$ they are $1, 1, 3, 12, 55, 273, \dots$.
 
-::: theorem thm:lgi-fuss-catalan (Counting m-ary trees)
+::: theorem thm:lgi-fuss-catalan (Counting m-ary trees) {lean="none: rests on the plane tree count"}
 The number of $m$-ary trees with $n$ internal nodes is $C^{(m)}_n$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Giải đấu và đường đi Hamilton"
 source: content/D3-graph-theory/09-directed-graphs/03-dig-tournaments.md
-source_hash: "d892e462"
+source_hash: "c0a6d29e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một giải đấu vòng tròn cho một đồ thị có hướng có đúng m�
 Một **giải đấu** là một định hướng của một đồ thị đầy đủ $K_n$. [Điểm]{.idx} $s(v)$ của một đỉnh $v$ là bậc ra của nó, số đỉnh mà $v$ thắng.
 :::
 
+::: lean def:dig-tournament
+:::
+
 Một giải đấu trên $n$ đỉnh có $\binom{n}{2}$ cung, nên theo @prop:dig-degree-sum tổng các điểm bằng $\binom{n}{2}$. Trên một tập cố định gồm $n$ đỉnh có $2^{\binom{n}{2}}$ giải đấu, mỗi giải đấu ứng với một cách chọn các đội thắng.
 
 ## Giải đấu bắc cầu
@@ -20,9 +23,12 @@ Một giải đấu trên $n$ đỉnh có $\binom{n}{2}$ cung, nên theo @prop:d
 Một **giải đấu bắc cầu** là một giải đấu trong đó $u \to v$ và $v \to w$ kéo theo $u \to w$, ở đây $u \to v$ nghĩa là $uv$ là một cung.
 :::
 
+::: lean def:dig-transitive-tournament
+:::
+
 Một thứ tự tuyến tính $v_1, \dots, v_n$ cho một giải đấu bắc cầu: $v_i \to v_j$ khi $i < j$. Mệnh đề tiếp theo nói rằng mọi giải đấu bắc cầu đều sinh ra theo cách này.
 
-::: proposition prop:dig-transitive (Giải đấu bắc cầu)
+::: proposition prop:dig-transitive (Giải đấu bắc cầu) {lean="none: Mathlib has no tournaments, and its Digraph library has no walks or cycles"}
 Với một giải đấu $T$ trên $n$ đỉnh, các điều sau là tương đương:
 
 1. $T$ là bắc cầu;
@@ -44,7 +50,7 @@ Vậy, sai khác một đẳng cấu, có đúng một giải đấu bắc cầu
 
 Một [đường đi Hamilton]{.idx} của một đồ thị có hướng là một đường đi có hướng đi qua mọi đỉnh của nó, và một chu trình Hamilton là một chu trình có hướng đi qua mọi đỉnh của nó. Chương 4 đã cho thấy việc tìm chúng trong đồ thị khó đến mức nào. Trong các giải đấu, đường đi như vậy luôn tồn tại. L. Rédei đã chứng minh điều này năm 1934 [@redei1934].
 
-::: theorem thm:dig-redei (Định lý Rédei)
+::: theorem thm:dig-redei (Định lý Rédei) {lean="none: Mathlib has no tournaments, and its Digraph library has no paths"}
 Mọi giải đấu đều có một đường đi Hamilton.
 :::
 
@@ -91,13 +97,13 @@ for v := range n {
 
 Một chu trình Hamilton đi qua mọi đỉnh, nên một giải đấu có chu trình như vậy là mạnh. P. Camion đã chứng minh chiều ngược lại năm 1959 [@camion1959].
 
-::: theorem thm:dig-camion (Định lý Camion)
+::: theorem thm:dig-camion (Định lý Camion) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 Một giải đấu có ít nhất ba đỉnh có một chu trình Hamilton khi và chỉ khi nó là mạnh.
 :::
 
 J. W. Moon đã chứng minh một kết quả mạnh hơn năm 1966 [@moon1966]. Một đồ thị có hướng trên $n$ đỉnh là [toàn chu trình theo đỉnh]{.idx} nếu mỗi đỉnh nằm trên một chu trình có hướng của mỗi độ dài $3, 4, \dots, n$.
 
-::: theorem thm:dig-moon (Định lý Moon)
+::: theorem thm:dig-moon (Định lý Moon) {lean="none: Mathlib has no tournaments, and its Digraph library has no cycles and no strong connectivity"}
 Mọi giải đấu mạnh có ít nhất ba đỉnh đều là toàn chu trình theo đỉnh.
 :::
 

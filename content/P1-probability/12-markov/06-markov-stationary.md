@@ -10,6 +10,9 @@ $$ \sum_{i \in S} \pi(i) \, P(i, j) = \pi(j) \quad \text{for each } j \in S . $$
 In the row form this is $\pi P = \pi$.
 :::
 
+::: lean def:stationary-distribution
+:::
+
 If $X_0$ has the law $\pi$, then $X_1$ has the law $\pi P = \pi$ by @thm:chapman-kolmogorov, and by induction each $X_n$ has the law $\pi$. More is true. By @prop:markov-path, the sequence $X_1, X_2, \dots$ is a chain with the transition matrix $P$ and the initial law $\pi P = \pi$. So it has the same law as $X_0, X_1, \dots$: a chain started from $\pi$ looks the same from each time on. The chain still moves; only its law stays fixed.
 
 Equation @eq:markov-stationary is a balance of flows. Think of $\pi(i)$ as an amount of sand at $i$, and move the fraction $P(i, j)$ of it to $j$ at each step. The sand that arrives at $j$ is $\sum_i \pi(i) P(i, j)$, and the law is stationary when this equals the sand that was there.
@@ -66,6 +69,9 @@ $$ \pi(k) \sum_{n=1}^{N} \mathbb{P}_k(T_k \ge n) = 1 - b_{N-1} . $$
 As $N \to \infty$, the left side tends to $\pi(k) \mathbb{E}_k[T_k]$ by the tail formula. On the right, $b_{N-1} \le \sum_i \pi(i) \mathbb{P}_i(H_k > N - 1)$, which tends to 0 by @lem:markov-geometric-tail. So $\pi(k) \mathbb{E}_k[T_k] = 1$ for each $k$. This fixes $\pi$, so the stationary law is unique, and it is the law of the existence part.
 :::
 
+::: lean thm:stationary-exists-unique
+:::
+
 The formula @eq:markov-kac is Kac's lemma, after Mark Kac, who proved it in 1947 for general stationary processes [@kac1947]. It turns a law into a time: a state with the stationary probability $\pi(k)$ is visited once every $\frac{1}{\pi(k)}$ steps on average. In the weather chain, a rainy day is followed by the next rainy day after $\frac{46}{12} \approx 3.83$ days on average, and a sunny day by the next sunny day after $\frac{46}{21} \approx 2.19$ days.
 
 ## Computing the stationary law
@@ -82,16 +88,19 @@ Input: a transition matrix $P$ on the states $0, \dots, m - 1$, a tolerance $\de
 5. | Set $\mu = \mu'$.
 :::
 
+::: lean alg:power-iteration
+:::
+
 The quantity in step 4 is the distance of Section 7 between two laws. The method `PowerIteration` of the Go package is the algorithm, with `Forward` for step 3.
 
 For the weather chain with $\delta = 10^{-12}$, the method stops after 35 steps, and its answer agrees with $\frac{1}{46}(21, 13, 12)$ to 11 decimals. The error shrinks by the factor $0.4732$ at each step, the second eigenvalue of Section 2, and $0.4732^{35} \approx 4 \cdot 10^{-12}$.
 
 ## Infinite state spaces
 
-On an infinite set $S$ an irreducible chain need not have a stationary law. The simple random walk on $\mathbb{Z}$ has none. Equation @eq:markov-stationary for it reads $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, so $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: the differences are constant, and $\pi(j) = a + bj$. A law is nonnegative for all $j$, so $b = 0$, and then $\sum_j \pi(j)$ is 0 or $\infty$, never 1. The general answer is this: an irreducible chain on a countable set has a stationary law if and only if its states are positive recurrent, and then the law is unique and given by @eq:markov-kac [@norris1997]. The walk on $\mathbb{Z}$ is null recurrent (@ex:markov-walk-null), and this is why it has no stationary law.
+On an infinite set $S$ an irreducible chain need not have a stationary law. The simple random walk on $\mathbb{Z}$ has none. Equation @eq:markov-stationary for it reads $\pi(j) = \frac12 \pi(j - 1) + \frac12 \pi(j + 1)$, so $\pi(j + 1) - \pi(j) = \pi(j) - \pi(j - 1)$: the differences are constant, and $\pi(j) = a + bj$. A law is nonnegative for all $j$, so $b = 0$, and then $\sum_j \pi(j)$ is 0 or $\infty$, never 1. The general answer is this. An irreducible chain on a countable set has a stationary law if and only if its states are positive recurrent, and then the law is unique and given by @eq:markov-kac [@norris1997]. The walk on $\mathbb{Z}$ is null recurrent (@ex:markov-walk-null), and this is why it has no stationary law.
 
 ::: pitfall pit:markov-stationary-not-limit
-A stationary law need not be a limit. The Ehrenfest chain has the stationary law $\frac18(1, 3, 3, 1)$ for $M = 3$, but from the state 0 the law of $X_n$ does not converge: at even times the chain is in $\{0, 2\}$, and at odd times in $\{1, 3\}$. Also, a reducible chain can have many stationary laws. In the chain of @ex:markov-classes, the point mass at 5 is stationary, and so is the uniform law on $\{3, 4\}$.
+A stationary law need not be a limit. The Ehrenfest chain has the stationary law $\frac18(1, 3, 3, 1)$ for $M = 3$. But from the state 0 the law of $X_n$ does not converge: at even times the chain is in $\{0, 2\}$, and at odd times in $\{1, 3\}$. Also, a reducible chain can have many stationary laws. In the chain of @ex:markov-classes, the point mass at 5 is stationary, and so is the uniform law on $\{3, 4\}$.
 :::
 
 ::: check chk:markov-stationary

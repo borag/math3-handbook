@@ -1,7 +1,7 @@
 ---
 title: Bức tranh địa phương và định lý ánh xạ mở
 source: content/N5-complex-analysis/07-argument-principle/04-argp-open-mapping.md
-source_hash: "e8bf6f19"
+source_hash: "6fb61d7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Phần 1. Theo @prop:cif-factor, $f(z) - f(a) = (z - a)^m g(z)$ với $g$ chỉn
 Phần 2. Các không điểm của $f - f(a)$ và, khi $m \ge 2$, của $f'$ là cô lập (@prop:cif-zeros-isolated); khi $m = 1$, $f'(a) \ne 0$. Vậy có $\varepsilon > 0$ sao cho $\bar D(a, \varepsilon)$ nằm trong miền xác định, $f(z) \ne f(a)$ với $0 < |z - a| \le \varepsilon$, và $f'(z) \ne 0$ với $0 < |z - a| \le \varepsilon$. Đặt $\delta = \min_{|z - a| = \varepsilon} |f(z) - f(a)| > 0$. Với $|w - f(a)| < \delta$, so sánh $F = f - f(a)$ và $G = f - w$ trên $C(a, \varepsilon)$: $|F - G| = |w - f(a)| < \delta \le |F|$. Theo @thm:argp-rouche, $f - w$ có $m$ không điểm trong $D(a, \varepsilon)$, đếm theo cấp của chúng. Với $w \ne f(a)$ không có không điểm nào trong số đó là $a$, nên $f' \ne 0$ tại mỗi không điểm, và mỗi không điểm là đơn. Vậy có $m$ tạo ảnh phân biệt.
 :::
 
+::: lean thm:argp-local-form
+:::
+
 Vậy trong tọa độ $\zeta = \varphi(z)$ ánh xạ là $\zeta \mapsto f(a) + \zeta^m$. @fig:argp-local-form cho thấy $w = z^3$: mỗi hình quạt trong ba hình quạt góc $2\pi/3$ tại $0$ được ánh xạ lên đĩa bỏ đi một bán kính, và mỗi $w_0 \ne 0$ có một tạo ảnh trong mỗi hình quạt.
 
 ::: figure fig:argp-local-form {fig=n5-argp-local-form width=1}
@@ -39,6 +42,9 @@ Cho $U$ là một miền và $f$ chỉnh hình và khác hằng trên $U$. Khi �
 Cho $a \in V$. Nếu $f - f(a)$ bằng $0$ trên một đĩa quanh $a$, thì $f$ sẽ là hằng trên $U$ theo @thm:cif-identity. Vậy $f - f(a)$ có một không điểm với cấp hữu hạn $m \ge 1$ nào đó tại $a$. Lấy $\varepsilon$ và $\delta$ từ @thm:argp-local-form, với $\varepsilon$ đủ nhỏ để $D(a, \varepsilon) \subseteq V$. Mỗi $w$ trong $D(f(a), \delta)$ có một tạo ảnh trong $D(a, \varepsilon)$, nên $D(f(a), \delta) \subseteq f(V)$.
 :::
 
+::: lean thm:argp-open-mapping
+:::
+
 Ta gọi @thm:argp-open-mapping là **định lý ánh xạ mở cho hàm chỉnh hình**. @fig:argp-open cho thấy đĩa trong ảnh mà chứng minh cung cấp.
 
 ::: figure fig:argp-open {fig=n5-argp-open width=1}
@@ -51,6 +57,9 @@ Ta gọi @thm:argp-open-mapping là **định lý ánh xạ mở cho hàm chỉn
 
 ::: definition def:argp-univalent (Hàm đơn diệp)
 Một **hàm đơn diệp** trên một tập mở $U$ là một hàm chỉnh hình $f \colon U \to \mathbb{C}$ đơn ánh.
+:::
+
+::: lean def:argp-univalent
 :::
 
 ::: proposition prop:argp-univalent-derivative (Đạo hàm của một hàm đơn diệp)

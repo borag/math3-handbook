@@ -12,9 +12,12 @@ In this section a directed graph may have [loops]{.idx}, arcs $vv$ from a vertex
 An [Euler circuit]{.idx} of a directed graph $D$ is a closed directed walk that uses each arc of $D$ exactly once. The graph $D$ is an **Eulerian directed graph** if it has an Euler circuit.
 :::
 
+::: lean def:dig-eulerian
+:::
+
 The [underlying graph]{.idx} of $D$ forgets the directions of the arcs and drops the loops.
 
-::: theorem thm:dig-euler-directed (Euler's theorem for directed graphs)
+::: theorem thm:dig-euler-directed (Euler's theorem for directed graphs) {lean="none: the Digraph library of Mathlib has no walks and no Euler circuits"}
 Let $D$ be a directed graph with at least one arc, whose underlying graph is connected. Then $D$ has an Euler circuit if and only if $\deg^{+}(v) = \deg^{-}(v)$ for every vertex $v$.
 :::
 
@@ -51,9 +54,12 @@ Fix an alphabet of $k \ge 2$ letters $0, 1, \dots, k - 1$, and a length $n \ge 2
 A **de Bruijn sequence** for $k$ and $n$ is a cyclic sequence of $k^n$ letters in which each word of length $n$ appears exactly once as $n$ consecutive letters, reading around the end. The **de Bruijn graph** $B(k, n)$ has the $k^{n-1}$ words of length $n - 1$ as its vertices. For each word $a_1 a_2 \dots a_n$ of length $n$ it has the arc from $a_1 \dots a_{n-1}$ to $a_2 \dots a_n$.
 :::
 
+::: lean def:dig-de-bruijn-graph
+:::
+
 So an arc drops the first letter of its tail and adds a letter at the end. Each vertex has out-degree $k$, one arc for each added letter, and in-degree $k$, one arc for each dropped letter. The graph has $k^n$ arcs, one for each word of length $n$. The words $0 \dots 0$ and $(k-1) \dots (k-1)$ carry loops. @fig:dig-de-bruijn shows $B(2, 3)$.
 
-::: theorem thm:dig-de-bruijn (De Bruijn sequences exist)
+::: theorem thm:dig-de-bruijn (De Bruijn sequences exist) {lean="none: rests on Euler's theorem for directed graphs"}
 For all $k \ge 2$ and $n \ge 2$ there is a de Bruijn sequence for $k$ and $n$.
 :::
 

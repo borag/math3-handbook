@@ -16,6 +16,9 @@ for each closed piecewise smooth curve $\gamma$ in $U$.
 Let $T \subseteq U$ be a triangle with $c$ as one vertex. By @thm:cint-goursat, in either of its two forms, $\oint_{\partial T} f = 0$. So @cor:cint-primitive-star gives the primitive $F(z) = \int_{[c, z]} f(w) \, dw$. Then @eq:cint-cauchy follows from @thm:cint-primitive-integral.
 :::
 
+::: lean thm:cint-cauchy-disc
+:::
+
 This is **Cauchy's theorem** in its first form. @fig:cint-star shows a star-shaped set and the segments from its centre that define the primitive. A disc is star-shaped about its centre, and a convex set about each of its points.
 
 ::: figure fig:cint-star {fig=n5-cint-star width=0.45}
@@ -42,6 +45,9 @@ If $f$ is holomorphic, the integral is $0$.
 Write $f = u + iv$. By @eq:cint-real-parts and Green's theorem,
 $$ \oint_{\partial D} f \, dz = \iint_D \big( -v_x - u_y \big) \, dA + i \iint_D \big( u_x - v_y \big) \, dA . $$
 The integrand on the right is $i(u_x - v_y) - (v_x + u_y) = i \big( (u_x + i v_x) + i (u_y + i v_y) \big) = i (f_x + i f_y)$. This is $2i \, \partial f / \partial \bar z$. For a holomorphic $f$ the Cauchy-Riemann equations $u_x = v_y$ and $u_y = -v_x$ hold (@thm:hol-cauchy-riemann), so $\partial f / \partial \bar z = 0$.
+:::
+
+::: lean prop:cint-green
 :::
 
 For $f(z) = \bar z$ we have $\partial f / \partial \bar z = 1$, and @eq:cint-green gives $\oint_{\partial D} \bar z \, dz = 2i \operatorname{area}(D)$. For the unit disc this is the value $2\pi i$ of @ex:cint-path-dependence.

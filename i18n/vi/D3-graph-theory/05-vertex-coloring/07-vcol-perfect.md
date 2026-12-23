@@ -1,7 +1,7 @@
 ---
 title: Đồ thị hoàn hảo và đồ thị dây cung
 source: content/D3-graph-theory/05-vertex-coloring/07-vcol-perfect.md
-source_hash: "32eed60d"
+source_hash: "b7131674"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,14 @@ Các mục 5.3 và 5.4 đã cho thấy $\chi(G)$ có thể lớn hơn $\omega(G)
 Đồ thị $G$ là một **đồ thị hoàn hảo** nếu $\chi(H) = \omega(H)$ với mọi đồ thị con cảm sinh $H$ của $G$.
 :::
 
+::: lean def:vcol-perfect
+:::
+
 Hợp rời của $K_4$ và $C_5$ có $\chi = \omega = 4$, nhưng nó không hoàn hảo: đồ thị con cảm sinh $C_5$ của nó có $\chi = 3$ và $\omega = 2$. Không đồ thị hoàn hảo nào chứa một chu trình lẻ $C_{2r+1}$ với $r \ge 2$ làm đồ thị con cảm sinh.
 
 Các đồ thị hai phía là hoàn hảo, vì một đồ thị con cảm sinh $H$ là đồ thị hai phía, với $\chi(H) = \omega(H) \le 2$. Phần bù của chúng cũng hoàn hảo.
 
-::: corollary cor:vcol-bipartite-complement (Phần bù của đồ thị hai phía)
+::: corollary cor:vcol-bipartite-complement (Phần bù của đồ thị hai phía) {lean="none: Mathlib has no perfect graphs; the proof needs Kőnig's theorem on edge covers"}
 Nếu $H$ là đồ thị hai phía, thì $\overline{H}$ là hoàn hảo.
 :::
 
@@ -36,11 +39,14 @@ Một [dây cung]{.idx} của một chu trình $C$ trong $G$ là một cạnh c�
 Một đồ thị là **đồ thị dây cung** nếu mọi chu trình độ dài ít nhất 4 trong nó đều có một dây cung. Một đỉnh $v$ là **đỉnh đơn hình** nếu các đỉnh kề của nó tạo thành một clique. Một **thứ tự khử hoàn hảo** của $G$ là một thứ tự $v_1, \dots, v_n$ của các đỉnh của nó trong đó mỗi $v_i$ là đỉnh đơn hình trong đồ thị con cảm sinh $G[\{v_i, \dots, v_n\}]$.
 :::
 
+::: lean def:vcol-chordal
+:::
+
 Vậy trong một thứ tự khử hoàn hảo, các đỉnh kề đứng sau của mỗi đỉnh tạo thành một clique. Mọi đồ thị con cảm sinh của một đồ thị dây cung đều là đồ thị dây cung. Cây và đồ thị đầy đủ là đồ thị dây cung, và các đồ thị khoảng của Mục 5.1 cũng vậy (@exr:vcol-interval-chordal). Chu trình $C_n$ với $n \ge 4$ không phải là đồ thị dây cung.
 
 Cho $a$ và $b$ là hai đỉnh không kề nhau của một đồ thị liên thông. Một tập đỉnh $S$, không chứa $a$ và $b$, là một [tập tách $a$-$b$]{.idx} nếu $a$ và $b$ nằm trong hai thành phần liên thông khác nhau của $G - S$. Nó là một tập tách $a$-$b$ tối tiểu nếu không tập con thực sự nào của $S$ là một tập như vậy.
 
-::: lemma lem:vcol-separator-clique (Tập tách tối tiểu là clique)
+::: lemma lem:vcol-separator-clique (Tập tách tối tiểu là clique) {lean="none: Mathlib has no chordal graphs and no minimal separators; the proof is long"}
 Trong một đồ thị dây cung, mọi tập tách $a$-$b$ tối tiểu đều là một clique.
 :::
 
@@ -50,7 +56,7 @@ Cho $S$ là một tập tách $a$-$b$ tối tiểu của một đồ thị dây 
 Giả sử $x, y \in S$ không kề nhau. Cho $P$ là một đường đi ngắn nhất từ $x$ tới $y$ với mọi đỉnh trong nằm trong $A$, và cho $Q$ là một đường đi như vậy với các đỉnh trong nằm trong $B$. Mỗi đường đi có ít nhất hai cạnh. Gộp lại chúng tạo thành một chu trình độ dài ít nhất 4. Chu trình này không có dây cung: $P$ và $Q$ ngắn nhất, không cạnh nào nối $A$ với $B$, và $xy$ không phải là một cạnh. Điều này mâu thuẫn với cách chọn $G$.
 :::
 
-::: lemma lem:vcol-dirac-simplicial (Bổ đề Dirac)
+::: lemma lem:vcol-dirac-simplicial (Bổ đề Dirac) {lean="none: Mathlib has no chordal graphs and no simplicial vertices; the proof is long"}
 Mọi đồ thị dây cung đều có một đỉnh đơn hình. Nếu nó không đầy đủ, nó có hai đỉnh đơn hình không kề nhau.
 :::
 
@@ -62,7 +68,7 @@ Dùng quy nạp theo số đỉnh $n$. Trong một đồ thị đầy đủ, m�
 
 G. A. Dirac chứng minh bổ đề này năm 1961 [@dirac1961].
 
-::: theorem thm:vcol-chordal-peo (Đồ thị dây cung và thứ tự khử)
+::: theorem thm:vcol-chordal-peo (Đồ thị dây cung và thứ tự khử) {lean="none: Mathlib has no chordal graphs and no perfect elimination orders; the proof is long"}
 Một đồ thị là đồ thị dây cung khi và chỉ khi nó có một thứ tự khử hoàn hảo.
 :::
 
@@ -72,7 +78,7 @@ Cho $G$ là đồ thị dây cung. Theo @lem:vcol-dirac-simplicial, $G$ có mộ
 Ngược lại, cho $v_1, \dots, v_n$ là một thứ tự khử hoàn hảo, và cho $C$ là một chu trình độ dài ít nhất 4. Cho $v_i$ là đỉnh của $C$ đứng đầu tiên trong thứ tự. Hai đỉnh kề của nó trên $C$ đứng sau, nên chúng kề nhau. Chúng không liên tiếp trên $C$, vì $C$ có độ dài ít nhất 4. Vậy cạnh nối chúng là một dây cung của $C$.
 :::
 
-::: theorem thm:vcol-chordal-perfect (Đồ thị dây cung là hoàn hảo)
+::: theorem thm:vcol-chordal-perfect (Đồ thị dây cung là hoàn hảo) {lean="none: Mathlib has no perfect graphs and no greedy coloring in a given order"}
 Cho $v_1, \dots, v_n$ là một thứ tự khử hoàn hảo của $G$. Tô màu tham lam theo thứ tự $v_n, v_{n-1}, \dots, v_1$ dùng $\omega(G)$ màu. Đặc biệt, mọi đồ thị dây cung đều hoàn hảo.
 :::
 
@@ -118,7 +124,7 @@ for i := n; i > 0; i-- {
 return order
 ```
 
-::: theorem thm:vcol-lexbfs (Rose, Tarjan và Lueker)
+::: theorem thm:vcol-lexbfs (Rose, Tarjan và Lueker) {lean="none: a statement about the output of the LexBFS algorithm, and Mathlib has no model of it"}
 Một đồ thị $G$ là đồ thị dây cung khi và chỉ khi đảo ngược của thứ tự từ @alg:vcol-lexbfs là một thứ tự khử hoàn hảo.
 :::
 
@@ -132,13 +138,13 @@ Một đồ thị dây cung có tám đỉnh. (a) Các số cho một thứ tự
 
 Ta phát biểu hai định lý mà không chứng minh. Năm 1961 C. Berge đã đưa ra giả thuyết về cả hai [@berge1961].
 
-::: theorem thm:vcol-perfect-graph (Định lý đồ thị hoàn hảo)
+::: theorem thm:vcol-perfect-graph (Định lý đồ thị hoàn hảo) {lean="none: the perfect graph theorem is not in Mathlib; the proof is long"}
 Một đồ thị là hoàn hảo khi và chỉ khi phần bù của nó hoàn hảo.
 :::
 
 L. Lovász chứng minh điều này năm 1972 [@lovasz1972b]. Một chu trình lẻ cảm sinh $C_{2r+1}$ với $r \ge 2$ được gọi là một [lỗ lẻ]{.idx}, và phần bù của một lỗ lẻ là một [phản lỗ lẻ]{.idx}. Một đồ thị hoàn hảo không chứa cái nào trong hai loại này, theo nhận xét sau @def:vcol-perfect và theo định lý đồ thị hoàn hảo.
 
-::: theorem thm:vcol-strong-perfect (Định lý đồ thị hoàn hảo mạnh)
+::: theorem thm:vcol-strong-perfect (Định lý đồ thị hoàn hảo mạnh) {lean="none: the strong perfect graph theorem is not in Mathlib; its proof has about 150 pages"}
 Một đồ thị là hoàn hảo khi và chỉ khi nó không chứa lỗ lẻ và không chứa phản lỗ lẻ.
 :::
 

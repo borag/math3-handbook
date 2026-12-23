@@ -12,6 +12,9 @@ $$ \binom{n}{k}_q = \frac{[n]_q!}{[k]_q! \, [n - k]_q!} . $$ {#eq:qan-gaussian}
 For $k < 0$ or $k > n$ we set $\binom{n}{k}_q = 0$.
 :::
 
+::: lean def:qan-gaussian-binomial
+:::
+
 The Gaussian binomial coefficients are also called $q$-binomial coefficients or Gaussian polynomials. By definition they are quotients of polynomials. For example,
 $$ \binom{4}{2}_q = \frac{[4]_q \, [3]_q}{[2]_q \, [1]_q} = \frac{(1 + q)(1 + q^2)(1 + q + q^2)}{1 + q} = 1 + q + 2q^2 + q^3 + q^4 , $$
 the polynomial of @fig:qan-opening. Here $1 + q$ divides $[4]_q = (1 + q)(1 + q^2)$, and the quotient is a polynomial. The first theorem of the section shows that this always happens. Two cases are immediate: $\binom{n}{0}_q = \binom{n}{n}_q = 1$, and $\binom{n}{1}_q = [n]_q!/[n - 1]_q! = [n]_q$.
@@ -41,6 +44,9 @@ $$ [n]_q! = \Bigl( \sum_{u \in W(n, k)} q^{\operatorname{inv}(u)} \Bigr) \, [k]_
 Divide by $[k]_q! \, [n - k]_q!$, which is not the zero polynomial.
 :::
 
+::: lean thm:qan-inversions-of-words
+:::
+
 The theorem answers the first part of @exr:pst-maj-q-binomial. The second part says that the major index has the same polynomial on $W(n, k)$, so the Gaussian binomial coefficients are Mahonian on words as well.
 
 ::: proposition prop:qan-polynomial (Gaussian binomials are polynomials)
@@ -51,12 +57,18 @@ For $0 \le k \le n$, $\binom{n}{k}_q$ is a polynomial in $q$ of degree $k (n - k
 By @thm:qan-inversions-of-words the coefficient of $q^i$ counts the words with $i$ inversions. The only word with no inversion is $0^{n-k} 1^k$, and the only word with $k (n - k)$ inversions is $1^k 0^{n-k}$, the largest possible number.
 :::
 
+::: lean prop:qan-polynomial
+:::
+
 ::: corollary cor:qan-q-to-one (The value at q = 1)
 At $q = 1$, $[n]_1 = n$, $[n]_1! = n!$ and $\binom{n}{k}_1 = \binom{n}{k}$.
 :::
 
 ::: proof
 The first two hold term by term. For the third, the coefficients of $\binom{n}{k}_q$ add up to $|W(n, k)| = \binom{n}{k}$ by @prop:qan-polynomial.
+:::
+
+::: lean cor:qan-q-to-one
 :::
 
 ## The q-Pascal rules
@@ -71,6 +83,9 @@ $$ \binom{n}{k}_q = q^{n-k} \binom{n-1}{k-1}_q + \binom{n-1}{k}_q . $$ {#eq:qan-
 
 ::: proof
 Sort the words $u \in W(n, k)$ by their last letter. If $u_n = 1$, the last letter is in no inversion, and $u_1 \cdots u_{n-1}$ is any word of $W(n - 1, k - 1)$ with the same number of inversions. If $u_n = 0$, the last letter forms an inversion with each of the $k$ ones, and $u_1 \cdots u_{n-1}$ is any word of $W(n - 1, k)$. Sum $q^{\operatorname{inv}(u)}$ over the two kinds and use @thm:qan-inversions-of-words: this gives @eq:qan-pascal-1. Sort by the first letter instead. A first letter 1 forms an inversion with each of the $n - k$ zeros, and a first letter 0 is in no inversion. This gives @eq:qan-pascal-2.
+:::
+
+::: lean thm:qan-pascal
 :::
 
 There is also a proof by algebra. Take out the common factor $[n - 1]_q! / ([k]_q! \, [n - k]_q!)$ from the right side of @eq:qan-pascal-1. What remains is $[k]_q + q^k [n - k]_q$, which is $[n]_q$ by @eq:qan-q-add. For @eq:qan-pascal-2 use $[n]_q = [n - k]_q + q^{n-k} [k]_q$. Either rule, with the boundary values $\binom{n}{0}_q = \binom{n}{n}_q = 1$, determines all the Gaussian binomial coefficients by induction on $n$.
@@ -110,6 +125,9 @@ $$ \binom{n}{k}_q = \binom{n}{n - k}_q \qquad \text{and} \qquad q^{k(n-k)} \bino
 The first equation holds because the definition @eq:qan-gaussian is symmetric in $k$ and $n - k$. For the second, write $\binom{n}{k}_q = \sum_i a_i q^i$, where $a_i$ is the number of words in $W(n, k)$ with $i$ inversions. Reversal of the letters maps $W(n, k)$ to itself. A word has $k(n - k)$ pairs of a 1 and a 0. Such a pair is an inversion of the reversed word exactly when the matching pair is not an inversion of $u$, so $i$ inversions become $k(n - k) - i$. Hence $a_i = a_{k(n-k)-i}$, which is the second equation.
 :::
 
+::: lean prop:qan-symmetry
+:::
+
 The second equation says that the coefficients read the same forwards and backwards: the polynomial is palindromic. @fig:qan-coefficients shows the coefficients of $\binom{8}{4}_q$. They rise to the middle and then fall.
 
 ::: figure fig:qan-coefficients {fig=d2-qan-coefficients width=1.0}
@@ -118,7 +136,7 @@ The coefficients of $\binom{8}{4}_q$, from $q^0$ to $q^{16}$. They add up to $\b
 
 A sequence $a_0, a_1, \dots, a_m$ is [unimodal]{.idx} when it rises to a maximum and then falls: there is a $j$ with $a_0 \le a_1 \le \dots \le a_j \ge a_{j+1} \ge \dots \ge a_m$. Rows of binomial coefficients are unimodal, by the ratio $\binom{n}{k+1} / \binom{n}{k} = (n - k)/(k + 1)$. No such ratio exists for the coefficients of a Gaussian binomial, and the known proofs of their unimodality are long.
 
-::: theorem thm:qan-unimodal (Sylvester's theorem)
+::: theorem thm:qan-unimodal (Sylvester's theorem) {lean="none: Sylvester's theorem needs sl2 representations or O'Hara's proof, long"}
 For $0 \le k \le n$, the coefficients of $\binom{n}{k}_q$ form a unimodal sequence.
 :::
 

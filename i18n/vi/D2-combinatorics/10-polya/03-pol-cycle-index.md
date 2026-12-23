@@ -1,7 +1,7 @@
 ---
 title: Chỉ số chu trình
 source: content/D2-combinatorics/10-polya/03-pol-cycle-index.md
-source_hash: "ec7e18d7"
+source_hash: "b1aeccbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $G$ là một nhóm hoán vị trên một tập có $n$ phần tử, và ch
 $$ Z(G) = \frac{1}{\lvert G \rvert} \sum_{g \in G} p_1^{m_1(g)} p_2^{m_2(g)} \cdots p_n^{m_n(g)} . $$
 :::
 
+::: lean def:pol-cycle-index
+:::
+
 Mỗi phần tử cho một đơn thức bậc $c(g)$, với trọng số $n$ khi $p_j$ được tính là $j$. Phép đồng nhất cho $p_1^n$. Các hệ số là các số hữu tỉ dương có tổng bằng 1. Với mọi $p_j = k$, mỗi đơn thức trở thành $k^{c(g)}$. Vậy @eq:pol-colour-count nói rằng số các cách tô màu $X$ bằng $k$ màu sai khác $G$ là giá trị của $Z(G)$ tại $p_1 = p_2 = \dots = k$.
 
 Với các đỉnh của một hình vuông dưới $D_4$, phép đồng nhất cho $p_1^4$. Các phép xoay đi một và ba vị trí là các chu trình độ dài 4, và phép xoay đi hai vị trí có hai chu trình độ dài 2. Hai phép phản xạ có trục đi qua hai đỉnh đối diện, và chúng giữ cố định hai đỉnh và đổi chỗ hai đỉnh còn lại. Hai phép phản xạ còn lại có trục đi qua trung điểm của hai cạnh đối diện, và chúng đổi chỗ các đỉnh thành hai cặp. Vậy
@@ -25,7 +28,7 @@ và có $(16 + 4 + 12 + 16)/8 = 6$ cách tô các đỉnh bằng hai màu sai kh
 
 ## Nhóm cyclic và nhóm nhị diện
 
-::: proposition prop:pol-cyclic-cycle-index (Nhóm cyclic)
+::: proposition prop:pol-cyclic-cycle-index (Nhóm cyclic) {lean="none: needs the cycle type of a rotation of `ZMod n`"}
 $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 :::
 
@@ -33,7 +36,7 @@ $$ Z(C_n) = \frac{1}{n} \sum_{d \mid n} \varphi(d) \, p_d^{n/d} . $$
 Theo chứng minh của @thm:pol-necklaces, $\rho^r$ có $\gcd(r, n)$ chu trình độ dài $n/\gcd(r, n)$, và có $\varphi(d)$ phép xoay với $\gcd(r, n) = n/d$.
 :::
 
-::: proposition prop:pol-dihedral-cycle-index (Nhóm nhị diện)
+::: proposition prop:pol-dihedral-cycle-index (Nhóm nhị diện) {lean="none: rests on the cyclic case and the reflections"}
 Với $n \ge 3$,
 $$ Z(D_n) = \frac{1}{2} Z(C_n) + \begin{cases} \tfrac{1}{2} \, p_1 \, p_2^{(n-1)/2} & n \text{ lẻ} , \\ \tfrac{1}{4} \bigl( p_2^{n/2} + p_1^2 \, p_2^{(n-2)/2} \bigr) & n \text{ chẵn} . \end{cases} $$
 :::
@@ -59,6 +62,9 @@ trong đó tổng chạy trên các kiểu chu trình $m$ có $\sum_j j \, m_j =
 Viết một mẫu gồm các cặp ngoặc rỗng: $m_1$ cặp ngoặc có một chỗ, rồi $m_2$ cặp ngoặc có hai chỗ, và cứ thế. Điền $n$ chỗ bằng các số $1, \dots, n$ theo một trong $n!$ thứ tự, và đọc mỗi cặp ngoặc như một chu trình. Mọi hoán vị có kiểu chu trình $m$ đều xuất hiện. Nó xuất hiện $z_m$ lần: mỗi chu trình độ dài $j$ có thể bắt đầu ở bất kỳ chỗ nào trong $j$ chỗ của nó, và $m_j$ chu trình độ dài $j$ có thể đến theo bất kỳ thứ tự nào trong $m_j!$ thứ tự.
 :::
 
+::: lean lem:pol-cycle-type-count
+:::
+
 Với $n = 3$, các kiểu chu trình là $(3, 0, 0)$, $(1, 1, 0)$ và $(0, 0, 1)$, với $z_m = 6$, $2$ và $3$. Vậy
 $$ Z(S_3) = \tfrac{1}{6} \bigl( p_1^3 + 3 p_1 p_2 + 2 p_3 \bigr) , \qquad Z(S_4) = \tfrac{1}{24} \bigl( p_1^4 + 6 p_1^2 p_2 + 3 p_2^2 + 8 p_1 p_3 + 6 p_4 \bigr) . $$ {#eq:pol-s3-s4}
 Với mọi $p_j = k$, $Z(S_n)$ đếm các cách tô $n$ vị trí bằng $k$ màu sai khác mọi hoán vị của các vị trí. Một cách tô như vậy được xác định bởi số vị trí của mỗi màu, nên nó là một đa tập cỡ $n$ lấy từ $k$ màu. Vậy $Z(S_n)$ tại $p_j = k$ bằng $\binom{n + k - 1}{n}$, một số đếm của D1. @sec:pol-trees quay lại $Z(S_n)$ như một hàm sinh.
@@ -79,7 +85,7 @@ Năm loại phép quay của một hình lập phương, với một trục củ
 
 Các loại gồm $1 + 6 + 3 + 8 + 6 = 24$ phép quay, đúng bằng cấp đã tìm ở @sec:pol-groups. Vậy danh sách là đầy đủ.
 
-::: proposition prop:pol-cube (Các phép quay của hình lập phương)
+::: proposition prop:pol-cube (Các phép quay của hình lập phương) {lean="none: needs the rotation group of the cube as a permutation group"}
 Các chỉ số chu trình của nhóm các phép quay của một hình lập phương trên các mặt, các đỉnh và các cạnh của nó là
 $$ \begin{aligned} Z_{\text{mặt}} &= \tfrac{1}{24} \bigl( p_1^6 + 6 p_1^2 p_4 + 3 p_1^2 p_2^2 + 8 p_3^2 + 6 p_2^3 \bigr) , \\ Z_{\text{đỉnh}} &= \tfrac{1}{24} \bigl( p_1^8 + 6 p_4^2 + 3 p_2^4 + 8 p_1^2 p_3^2 + 6 p_2^4 \bigr) , \\ Z_{\text{cạnh}} &= \tfrac{1}{24} \bigl( p_1^{12} + 6 p_4^3 + 3 p_2^6 + 8 p_3^4 + 6 p_1^2 p_2^5 \bigr) . \end{aligned} $$ {#eq:pol-cube}
 :::

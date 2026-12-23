@@ -14,6 +14,9 @@ The rules of @prop:tp-map-product give $z \cdot (z' \cdot t) = (zz') \cdot t$, a
 The **complexification** of a real vector space $V$ is the complex vector space $V_{\mathbb{C}} = \mathbb{C} \otimes_{\mathbb{R}} V$, with the product by complex scalars above. The complexification of a real linear map $T : V \to W$ is $T_{\mathbb{C}} = \mathrm{id}_{\mathbb{C}} \otimes T : V_{\mathbb{C}} \to W_{\mathbb{C}}$.
 :::
 
+::: lean def:tp-complexification
+:::
+
 The map $T_{\mathbb{C}}$ is complex linear: $T_{\mathbb{C}}$ and $m_z \otimes \mathrm{id}$ commute, because both composites are $m_z \otimes T$ by @prop:tp-map-product.
 
 ::: proposition prop:tp-complex-basis (Vectors and bases of $V_{\mathbb{C}}$)
@@ -56,7 +59,7 @@ The orbit of $p = (1.6, 0.4)$ under $A = \begin{bmatrix} 0.8 & -0.6 \\ 0.5 & 0.7
 
 ## Other fields
 
-Nothing in the construction is special to $\mathbb{R}$ and $\mathbb{C}$. For a field $K$ that contains $F$, such as $\mathbb{Q} \subset \mathbb{R}$ or $\mathbb{F}_2 \subset \mathbb{F}_4$, the space $K \otimes_F V$ is a vector space over $K$ with $\dim_K (K \otimes_F V) = \dim_F V$, by the same proof as @prop:tp-complex-basis with a basis of $K$ over $F$. This is the extension of scalars from $F$ to $K$.
+Nothing in the construction is special to $\mathbb{R}$ and $\mathbb{C}$. For a field $K$ that contains $F$, such as $\mathbb{Q} \subset \mathbb{R}$ or $\mathbb{F}_2 \subset \mathbb{F}_4$, the space $K \otimes_F V$ is a vector space over $K$ with $\dim_K (K \otimes_F V) = \dim_F V$. The proof is that of @prop:tp-complex-basis, with a basis of $K$ over $F$. This is the extension of scalars from $F$ to $K$.
 
 ::: pitfall pit:tp-base-field (The field under the tensor sign matters)
 The space $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ is not $\mathbb{C}$. By @thm:tp-basis it has the real basis $1 \otimes 1$, $1 \otimes i$, $i \otimes 1$, $i \otimes i$, so its real dimension is 4, and as a complex space (by the left factor) it has dimension 2. In $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ you cannot move $i$ across the tensor sign: $i \otimes 1 \ne 1 \otimes i$. @exr:tp-c-tensor-c finds what $\mathbb{C} \otimes_{\mathbb{R}} \mathbb{C}$ is.

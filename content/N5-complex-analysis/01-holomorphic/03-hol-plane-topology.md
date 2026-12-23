@@ -20,6 +20,9 @@ The functions of complex analysis live on open sets, and most theorems need open
 A **region** is a nonempty open [[connected-set]] $U \subseteq \mathbb{C}$.
 :::
 
+::: lean def:hol-region
+:::
+
 The plane, the disc $\mathbb{D}$, the half plane $\operatorname{Re} z > 0$, the annulus $1 < |z| < 2$ and the slit plane $\mathbb{C} \setminus (-\infty, 0]$ are regions. The set $\{ z : |z| \neq 1 \}$ is open but not a region: the open sets $\mathbb{D}$ and $\{|z| > 1\}$ separate it. Many books call a region a domain. In a region we can walk from any point to any other along segments.
 
 ::: proposition prop:hol-region-polygonal (Regions are connected by polygonal paths)
@@ -28,6 +31,9 @@ Any two points of a region $U$ are joined by a polygonal path in $U$. The segmen
 
 ::: proof
 The first statement is @thm:mcon-open-path-connected for $\mathbb{R}^2$. Its proof shows that the set $W$ of points joined to a fixed $p \in U$ by a polygonal path in $U$ is open and closed in $U$. The reason is that each disc $D(q, r) \subseteq U$ lies in $W$ as soon as one of its points does. The same proof works with paths whose segments are parallel to the axes. Two points $z, z'$ of a disc are joined inside the disc by the segment from $z$ to $\operatorname{Re} z' + i \operatorname{Im} z$ and the segment from there to $z'$.
+:::
+
+::: lean prop:hol-region-polygonal
 :::
 
 ::: example ex:hol-not-region (Open sets that are not regions)

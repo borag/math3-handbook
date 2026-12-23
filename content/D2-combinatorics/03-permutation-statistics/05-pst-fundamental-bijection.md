@@ -10,6 +10,9 @@ The statistics so far read the one-line word of $w$. An excedance compares $w_i$
 An **excedance** of $w \in S_n$ is a place $i$ with $w_i > i$. We write $\operatorname{exc}(w)$ for the number of excedances of $w$. A place $i$ with $w_i < i$ is a [deficiency]{.idx}.
 :::
 
+::: lean def:pst-excedance
+:::
+
 In the cycles of $w$, an excedance is a step $i \to w(i)$ that goes up, and a deficiency a step that goes down. A cycle of length $\ell \ge 2$ has at least one step up and one step down, and a fixed point has neither. For $n = 3$, the identity has no excedance, $132$, $213$, $321$ and $312$ have one, and $231$ has two: $w_1 = 2 > 1$ and $w_2 = 3 > 2$. So $\operatorname{exc}$ has the distribution $1, 4, 1$ on $S_3$, the row $A(3, k)$ of @sec:pst-eulerian. Also, $i$ is a deficiency of $w$ exactly when $w_i$ is an excedance of $w^{-1}$, since $w^{-1}(w_i) = i > w_i$. So the number of deficiencies of $w$ is $\operatorname{exc}(w^{-1})$.
 
 ## The fundamental bijection
@@ -40,7 +43,7 @@ for m := 1; m <= len(w); m++ {
 The fundamental bijection on $w = 3612574$. Left: the cycles of $w$, coloured. Right: the word $\hat{w} = 3157426$. Its records 3, 5 and 7 start the cycles, and a bar before each record cuts the word back into cycles.
 :::
 
-::: theorem thm:pst-fundamental-bijection (The fundamental bijection)
+::: theorem thm:pst-fundamental-bijection (The fundamental bijection) {lean="none: needs the standard cycle form, not in Mathlib"}
 The map $w \mapsto \hat{w}$ is a bijection from $S_n$ to $S_n$. For each $w \in S_n$,
 $$ \operatorname{cyc}(w) = \operatorname{rec}(\hat{w}), \qquad \operatorname{des}(\hat{w}) = |\{i : w_i < i\}| = \operatorname{exc}(w^{-1}) . $$ {#eq:pst-fundamental}
 :::
@@ -53,7 +56,7 @@ So $w$ can be read off from $u = \hat{w}$: cut $u$ before each record, and read 
 For the descents, look at two neighbours $a$, $b$ of $\hat{w}$. If $b$ starts a new cycle, it is a record, so $a < b$ is an ascent. In this case $a$ is the last letter of its cycle, so $w(a)$ is the first letter of that cycle, the largest one, and $w(a) \ge a$. If $a$ and $b$ lie in the same cycle, then $b = w(a)$, so $a > b$ exactly when $w(a) < a$. The last letter of $\hat{w}$ is the last letter of its cycle, so again $w(a) \ge a$. So the descents of $\hat{w}$ correspond to the letters $a$ with $w(a) < a$, one for one. The last equation was shown above.
 :::
 
-::: corollary cor:pst-exc-eulerian (Excedances and records)
+::: corollary cor:pst-exc-eulerian (Excedances and records) {lean="none: rests on the fundamental bijection"}
 For $1 \le k \le n$, the number of $w \in S_n$ with $\operatorname{exc}(w) = k - 1$ is the Eulerian number $A(n, k)$. The number of $w \in S_n$ with $\operatorname{rec}(w) = k$ is the Stirling number $c(n, k)$.
 :::
 

@@ -10,6 +10,9 @@ $$ H_A = \min\{n \ge 0 : X_n \in A\} , $$
 with $H_A = \infty$ if the chain never enters $A$. For each state $i$, the **hitting probability** of $A$ from $i$ is $h_i = \mathbb{P}_i(H_A < \infty)$, and the mean hitting time is $k_i = \mathbb{E}_i[H_A]$, a number in $[0, \infty]$.
 :::
 
+::: lean def:hitting-probability
+:::
+
 If $i \in A$, then $H_A = 0$, so $h_i = 1$ and $k_i = 0$. The mean $k_i$ is $\infty$ when $h_i < 1$, since $H_A = \infty$ with positive probability. It can also be $\infty$ when $h_i = 1$.
 
 ## The first step equations
@@ -63,6 +66,9 @@ By @thm:first-step-analysis, $r_0 = 1$, $r_N = 0$, and $r_i = p \, r_{i+1} + q \
 For $k_i$, @eq:markov-time-eq with $A = \{0, N\}$ gives $k_0 = k_N = 0$ and $k_i = 1 + p \, k_{i+1} + q \, k_{i-1}$ for $0 < i < N$. This recurrence is inhomogeneous (@thm:inhomogeneous-solution). For $p \ne \frac12$, the sequence $\frac{i}{q - p}$ is one solution: $p \frac{i + 1}{q - p} + q \frac{i - 1}{q - p} + 1 = \frac{i - (q - p)}{q - p} + 1 = \frac{i}{q - p}$. For $p = \frac12$, the sequence $-i^2$ is one solution: $-\frac12 (i + 1)^2 - \frac12 (i - 1)^2 + 1 = -i^2$. Add the general solution of the homogeneous recurrence from the first part and fit the values at 0 and $N$; this gives the formulas. They are finite and nonnegative. The true means $k_i$ are the minimal solution, so they are finite, and then they are a finite solution of the recurrence with the same boundary values. That solution is unique, so the $k_i$ are given by the formulas.
 :::
 
+::: lean prop:gamblers-ruin
+:::
+
 The game ends with probability 1, since $k_i < \infty$. So the probability that the gambler reaches $N$ is $1 - r_i$. In a fair game from $i = 5$ with $N = 10$, she is ruined with probability $\frac12$, and the game lasts $5 \cdot 5 = 25$ games on average. @fig:gamblers-ruin shows how a small bias changes this. With $p = 0.45$, which is close to a fair game, the ruin probability from 5 rises to $0.7317$. Each game costs the gambler $q - p = 0.1$ units on average, and over about 23 games this adds up.
 
 ::: figure fig:gamblers-ruin {fig=p1-gamblers-ruin width=1}
@@ -71,7 +77,7 @@ The gambler's ruin with the target $N = 10$, for the win probabilities $p = \fra
 
 The test `TestRuin` of the Go package plays the game $10^5$ times from $i = 5$ with $N = 10$. For $p = \frac12$ the fraction of ruins is $0.4991$ and the mean length is $24.88$. For $p = 0.45$ the fraction is $0.7310$, against the exact $0.7317$, and the mean length is $23.16$, against $23.17$.
 
-Now let the casino be infinitely rich: let $N \to \infty$ with $i$ fixed. The walk on $\{0, 1, 2, \dots\}$ that stops at 0 reaches 0 before $N$ on events that increase with $N$, and their union is the event that it reaches 0 at all, because the walk needs at least $N - i$ steps to reach $N$. By the continuity of probability, the probability of ruin is the limit of $r_i$:
+Now let the casino be infinitely rich: let $N \to \infty$ with $i$ fixed. The walk on $\{0, 1, 2, \dots\}$ that stops at 0 reaches 0 before $N$ on events that increase with $N$. Their union is the event that it reaches 0 at all, because the walk needs at least $N - i$ steps to reach $N$. By the continuity of probability, the probability of ruin is the limit of $r_i$:
 $$ \lim_{N \to \infty} r_i = \begin{cases} 1 , & p \le \frac12 , \\ \rho^i = \left(\frac{q}{p}\right)^i , & p > \frac12 . \end{cases} $$
 For $p < \frac12$, $\rho > 1$, and $\frac{\rho^i - \rho^N}{1 - \rho^N} \to 1$. A gambler in a fair game against an infinitely rich opponent is ruined with probability 1, although the game is fair at each step. With $p = 0.6$ and $i = 5$ she survives for ever with probability $1 - (2/3)^5 \approx 0.868$.
 

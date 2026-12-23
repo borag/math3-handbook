@@ -10,11 +10,14 @@ Göring's proof of Menger's theorem is short, but it does not say how to find th
 A **directed graph** $D$ is a finite set $V(D)$ of vertices with a set $A(D)$ of [arcs]{.idx}, each an ordered pair $(u, v)$ of different vertices, written $uv$. The arc $uv$ goes from its [tail]{.idx} $u$ to its [head]{.idx} $v$. The **out-degree** $\deg^{+}(v)$ of a vertex $v$ is the number of arcs with the tail $v$, and the **in-degree** $\deg^{-}(v)$ is the number of arcs with the head $v$.
 :::
 
+::: lean def:kcon-directed-graph
+:::
+
 Each arc has one tail and one head, so
 $$ \sum_{v} \deg^{+}(v) = \sum_{v} \deg^{-}(v) = \lvert A(D) \rvert , $$ {#eq:kcon-directed-handshake}
 the directed form of the handshake lemma (@thm:handshake). A [directed path]{.idx} from $s$ to $t$ is a sequence of different vertices $s = v_0, v_1, \dots, v_k = t$ in which each $v_{i-1}v_i$ is an arc. Directed paths are [arc-disjoint]{.idx} when no arc lies on two of them.
 
-::: theorem thm:kcon-menger-directed (Menger's theorem for directed graphs)
+::: theorem thm:kcon-menger-directed (Menger's theorem for directed graphs) {lean="none: needs directed paths and flows, and the Digraph library of Mathlib has no walks"}
 Let $s \ne t$ be vertices of a directed graph $D$. The largest number of arc-disjoint directed paths from $s$ to $t$ equals the least number of arcs whose removal leaves no directed path from $s$ to $t$. Moreover, this least number is attained by the set of all arcs from $X$ to $V(D) \setminus X$, for some set $X$ that contains $s$ and not $t$.
 :::
 
@@ -24,7 +27,7 @@ One inequality is as in Section 5, and the other comes from an algorithm.
 
 As the algorithm runs, a path may give up an arc to another one, so the algorithm keeps only the set of the arcs in use. A [unit flow]{.idx} from $s$ to $t$ is a set $F$ of arcs such that at every vertex other than $s$ and $t$ as many arcs of $F$ enter as leave. Its [value]{.idx} is the number of arcs of $F$ that leave $s$ minus the number that enter $s$. The union of $k$ arc-disjoint paths from $s$ to $t$ is a unit flow of value $k$, and the converse holds as well.
 
-::: lemma lem:kcon-flow-paths (A unit flow contains its paths)
+::: lemma lem:kcon-flow-paths (A unit flow contains its paths) {lean="none: needs network flows and their split into directed paths, which Mathlib does not have"}
 A unit flow of value $k$ contains $k$ arc-disjoint directed paths from $s$ to $t$.
 :::
 
@@ -34,6 +37,9 @@ Use induction on $k$. Let $k \ge 1$ and walk from $s$ along arcs of $F$, never u
 
 ::: definition def:kcon-residual-graph (Residual graph)
 Let $F$ be a unit flow in $D$. The **residual graph** $D_F$ has the vertices of $D$ and one arc for each arc $uv$ of $D$: the arc $uv$ if $uv \notin F$, and the reversed arc $vu$ if $uv \in F$. An [augmenting path]{.idx} for $F$ is a directed path from $s$ to $t$ in $D_F$.
+:::
+
+::: lean def:kcon-residual-graph
 :::
 
 Each arc of $D_F$ keeps the arc of $D$ that it comes from. A reversed arc in an augmenting path means that a path of $F$ gives up the arc $uv$ and takes another route.

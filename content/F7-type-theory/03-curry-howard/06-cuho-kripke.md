@@ -12,6 +12,9 @@ Think of a world as a state of knowledge, at a stage of research. At each stage 
 A **Kripke model** $K = (W, \leq, V)$ is a nonempty set $W$ of worlds with a partial order $\leq$ and a map $V$ that gives each world $w$ a set $V(w)$ of variables, such that $w \leq v$ implies $V(w) \subseteq V(v)$. The model is finite if $W$ is finite. If $w \leq v$, we say that $v$ is above $w$.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Forcing)
 In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined by induction on $A$:
 
@@ -21,6 +24,9 @@ In a Kripke model, the relation $w \Vdash A$, read "$w$ forces $A$", is defined 
 4. $w \Vdash A \to B$ if for every $v \geq w$ with $v \Vdash A$, also $v \Vdash B$.
 
 We write $w \nVdash A$ if $w$ does not force $A$, and $w \Vdash \Gamma$ if $w$ forces each formula of $\Gamma$.
+:::
+
+::: lean def:cuho-forcing
 :::
 
 Only clause 4 looks at other worlds. It reads the BHK clause for implication in terms of knowledge: $A \to B$ is established at $w$ when at each later stage at which $A$ is established, $B$ is too. For a negation, $w \Vdash \neg A$ if no world above $w$ forces $A$: $\neg A$ is established when $A$ can never be established. A model with one world is a valuation of F2, and in it forcing is truth.
@@ -33,12 +39,15 @@ If $w \Vdash A$ and $w \leq v$, then $v \Vdash A$.
 By induction on $A$. For a variable this is the condition on $V$, and for $\bot$ there is nothing to show. The cases $\wedge$ and $\vee$ follow from the induction hypothesis. If $w \Vdash A \to B$ and $w \leq v$, then each $u \geq v$ is also $\geq w$ by transitivity, so each $u \geq v$ that forces $A$ forces $B$.
 :::
 
+::: lean lem:cuho-persistence
+:::
+
 ## A model that refutes the excluded middle
 
 Take two worlds $w_0 \leq w_1$, with $V(w_0) = \emptyset$ and $V(w_1) = \{p\}$. At $w_0$ the fact $p$ is not yet established, but it will be. Then $w_0 \nVdash p$, and $w_0 \nVdash \neg p$ since $w_1 \Vdash p$. So $w_0 \nVdash p \vee \neg p$. In the same model, neither world forces $\neg p$, so $w_0 \Vdash \neg\neg p$; since $w_0 \nVdash p$, $w_0 \nVdash \neg\neg p \to p$. For Peirce's law, $w_0 \nVdash p \to q$ since $w_1 \Vdash p$ and $w_1 \nVdash q$, and $w_1 \Vdash p$; so both worlds force $(p \to q) \to p$, and $w_0$ does not force $p$. @fig:cuho-kripke draws this model with two others.
 
 ::: figure fig:cuho-kripke {fig=f7-cuho-kripke width=1.0}
-Three Kripke models, drawn with the order going up. Each world shows its variables, and the formulas under each model are not forced at its root. Left: $w_0 \leq w_1$ with $p$ at $w_1$, which refutes $p \vee \neg p$, $\neg\neg p \to p$ and Peirce's law. Middle: a root $w_0$ with two worlds above it, $p$ at one and nothing at the other, which refutes $\neg p \vee \neg\neg p$: the root forces neither $\neg p$, because of the left world, nor $\neg\neg p$, because of the right world. Right: a root with $p$ and $q$ at one world above it and $p$ and $r$ at the other, which refutes $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
+Three Kripke models, drawn with the order going up. Each world shows its variables, and the formulas under each model are not forced at its root. Left: $w_0 \leq w_1$ with $p$ at $w_1$, which refutes $p \vee \neg p$, $\neg\neg p \to p$ and Peirce's law. Middle: a root $w_0$ with two worlds above it, $p$ at one and nothing at the other, which refutes $\neg p \vee \neg\neg p$. The root forces neither $\neg p$, because of the left world, nor $\neg\neg p$, because of the right world. Right: a root with $p$ and $q$ at one world above it and $p$ and $r$ at the other, which refutes $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
 :::
 
 ## Soundness
@@ -51,6 +60,9 @@ If $\Gamma \vdash_{\mathrm{i}} A$, then in every Kripke model every world $w$ wi
 By induction on an intuitionistic derivation of $A$ whose open assumptions are in $\Gamma$, for all $\Gamma$ and $w$ at once. An assumption is in $\Gamma$, so $w$ forces it. The rules for $\wedge$ and ${\vee}\mathrm{I}$ follow from clauses 2 and 3. For ${\to}\mathrm{E}$, $w \Vdash B \to A$ and $w \Vdash B$ give $w \Vdash A$, with $v = w$ in clause 4. For ${\to}\mathrm{I}$, with the conclusion $A = B \to C$, the derivation of $C$ has its open assumptions in $\Gamma \cup \{B\}$; let $v \geq w$ with $v \Vdash B$. By persistence $v \Vdash \Gamma$, so the induction hypothesis at $v$ gives $v \Vdash C$, and so $w \Vdash B \to C$. For ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ gives $w \Vdash B$ or $w \Vdash C$, and the induction hypothesis for the derivation of the matching branch, with $\Gamma \cup \{B\}$ or $\Gamma \cup \{C\}$, gives $w \Vdash A$. For ${\bot}\mathrm{E}$, the premise would give $w \Vdash \bot$, which never holds, so the case does not occur.
 :::
 
+::: lean prop:cuho-kripke-sound
+:::
+
 The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$ at $w_0$, but not $p$. So the proof breaks at RAA, as it must.
 
 ## The search for a countermodel
@@ -58,7 +70,7 @@ The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$
 The program tries all small models. It takes the orders to be trees with the root $w_0$, which is enough by @exr:cuho-unravel, and it takes $V$ to be given by a set of worlds for each variable, closed upwards.
 
 ::: algorithm alg:cuho-kripke (Search for a countermodel)
-Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that there is none of that size.
+Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that none exists.
 
 1. For $n = 1, 2, \dots, m$:
 2. For each tree on the worlds $w_0, \dots, w_{n-1}$, given by a parent $w_j$ with $j < i$ for each $w_i$ with $i \geq 1$:
@@ -219,7 +231,7 @@ w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 @fig:cuho-canonical draws the model. The world $w_2$ knows $\neg\neg p$ but not $p$, and $w_4$ above it knows $p$; so $w_2$ does not force $\neg\neg p \to p$, and neither does $w_0$ below it. This is the two-world countermodel again, inside a larger model.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
-The canonical model of $\neg\neg p \to p$. Each world is a prime theory of the five subformulas, drawn as a box with its formulas, and a line joins two worlds when the lower one is a subset of the upper one with no world between. The worlds that do not force $\neg\neg p \to p$, $w_0$ and $w_2$, are marked. Only $w_4$ contains $p$.
+The canonical model of $\neg\neg p \to p$. Each world is a prime theory of the five subformulas, drawn as a box with its formulas. A line joins two worlds when the lower one is a subset of the upper one with no world between. The worlds that do not force $\neg\neg p \to p$, $w_0$ and $w_2$, are marked. Only $w_4$ contains $p$.
 :::
 
 The theorem gives a second decision method, which works for all formulas: by the proof of the theorem, $A$ is derivable if and only if every world of the canonical model of $A$ forces $A$.

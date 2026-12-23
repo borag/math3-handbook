@@ -1,7 +1,7 @@
 ---
 title: Hồi quy và tạm thời
 source: content/P1-probability/12-markov/05-markov-recurrence.md
-source_hash: "d9641487"
+source_hash: "1ebc89da"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ với $T_i = \infty$ nếu xích không bao giờ quay lại. Lưu ý $n \ge 1$:
 
 ::: definition def:recurrent-state (Trạng thái hồi quy và trạng thái tạm thời)
 Một trạng thái $i$ là **hồi quy** nếu $f_i = 1$, tức là xích bắt đầu tại $i$ quay lại $i$ với xác suất 1. Nó là **tạm thời** nếu $f_i < 1$.
+:::
+
+::: lean def:recurrent-state
 :::
 
 Một trạng thái hồi quy được thăm lại lặp đi lặp lại. Một trạng thái tạm thời chỉ được thăm hữu hạn lần.
@@ -55,6 +58,9 @@ Nếu $f_i = 1$, giả sử chuỗi hội tụ, với tổng $U$. Cố định $
 Với tổng chính xác trong trường hợp tạm thời, cho $N \to \infty$ trong @eq:markov-renewal-sum. Vế phải tiến đến $f_i U$: nó không vượt quá $f_i U$, và không nhỏ hơn $\sum_{m \le M} g_m U_{N - M}$ với mỗi $M$ cố định. Vậy $U - 1 = f_i U$.
 :::
 
+::: lean thm:recurrence-criterion
+:::
+
 Theo tính tuyến tính của kỳ vọng (@thm:linearity-expectation), $U_N$ là số lần thăm trung bình đến $i$ tại các thời điểm $0, 1, \dots, N$. Vậy tiêu chuẩn nói: $i$ hồi quy khi số lần thăm trung bình là vô hạn.
 
 Tính hồi quy được chia sẻ trong một lớp, giống như chu kỳ.
@@ -71,6 +77,9 @@ Cho $C$ là một lớp không đóng: có $i \in C$ và $j \notin C$ với $P(i
 Cho $C$ là một lớp đóng hữu hạn và $i \in C$. Xích từ $i$ ở lại trong $C$, nên $\sum_{j \in C} P^n(i, j) = 1$ với mọi $n$, và $\sum_{j \in C} \sum_n P^n(i, j) = \infty$. Một tổng hữu hạn các chuỗi là vô hạn chỉ khi có một chuỗi vô hạn, nên $\sum_n P^n(i, j) = \infty$ với một $j \in C$ nào đó. Lấy $a$ với $P^a(j, i) > 0$, tồn tại vì $C$ là một lớp. Theo @eq:markov-ck-lower, $P^{a+n}(j, j) \ge P^a(j, i) P^n(i, j)$, và cộng theo $n$ cho thấy $\sum_m P^m(j, j) = \infty$. Vậy $j$ hồi quy, và $i$ hồi quy theo phần đầu.
 :::
 
+::: lean prop:markov-recurrence-class
+:::
+
 Trong xích của @ex:markov-classes, các trạng thái 1 và 2 là tạm thời, và các trạng thái 3, 4 và 5 là hồi quy. Trong bài toán phá sản của con bạc, các trạng thái $1, \dots, N - 1$ là tạm thời. Một trạng thái tạm thời của một xích hữu hạn bị rời bỏ vĩnh viễn: xích chỉ ở hữu hạn bước trong các trạng thái tạm thời, và sau đó nó ở trong một lớp đóng.
 
 ## Định lý Pólya
@@ -79,6 +88,9 @@ Năm 1921 Pólya hỏi liệu bước ngẫu nhiên đơn giản trên lưới $
 
 ::: theorem thm:polya-recurrence (Định lý Pólya)
 Bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$ là hồi quy với $d = 1$ và $d = 2$, và tạm thời với $d = 3$.
+:::
+
+::: lean thm:polya-recurrence
 :::
 
 Bước ngẫu nhiên là tối giản, nên theo @prop:markov-recurrence-class chỉ cần nghiên cứu trạng thái 0. Bước ngẫu nhiên có chu kỳ 2, nên $P^n(0, 0) = 0$ với $n$ lẻ. Ta cần độ lớn của $P^{2n}(0, 0)$.
@@ -92,6 +104,9 @@ $$ \frac{1}{2 \sqrt n} \le a_n \le \frac{1}{\sqrt{2n + 1}} . $$
 Chứng minh được để lại cho @exr:markov-central-binomial.
 :::
 
+::: lean lem:markov-central-binomial
+:::
+
 Công thức Stirling (@thm:stirling) cho độ lớn chính xác: $a_n \sim \frac{1}{\sqrt{\pi n}}$. Các cận của bổ đề là đủ cho chứng minh.
 
 ::: proof
@@ -101,7 +116,7 @@ Chiều 2. Xoay mặt phẳng một góc $45°$: với vị trí $(x, y)$ cho $u
 $$ P^{2n}(0, 0) = a_n^2 \ge \frac{1}{4n} . $$
 Chuỗi điều hòa phân kỳ, nên 0 hồi quy.
 
-Chiều 3, phác thảo. Một bước ngẫu nhiên $2n$ bước quay lại 0 khi nó có $i$ bước theo mỗi hướng của trục thứ nhất, $j$ theo mỗi hướng của trục thứ hai và $k$ theo mỗi hướng của trục thứ ba, với $i + j + k = n$. Đếm các bước ngẫu nhiên này bằng các hệ số đa thức:
+Chiều 3, phác thảo. Một bước ngẫu nhiên $2n$ bước quay lại 0 khi nó có $i$ bước theo mỗi hướng của trục thứ nhất, $j$ theo mỗi hướng của trục thứ hai và $k$ theo mỗi hướng của trục thứ ba. Ở đây $i + j + k = n$. Đếm các bước ngẫu nhiên này bằng các hệ số đa thức:
 $$ P^{2n}(0, 0) = \sum_{i + j + k = n} \frac{(2n)!}{(i! \, j! \, k!)^2} \, 6^{-2n} = a_n \sum_{i + j + k = n} \left( \frac{n!}{i! \, j! \, k!} 3^{-n} \right)^2 . $$
 Các số $q_{ijk} = \frac{n!}{i! j! k!} 3^{-n}$ là các xác suất của một phân phối, phân phối của số quả bóng khi ném $n$ quả bóng vào 3 hộp, nên chúng có tổng bằng 1. Do đó tổng bình phương của chúng không vượt quá giá trị lớn nhất $Q_n$ của chúng. Theo công thức Stirling, giá trị lớn nhất ở gần $i = j = k = \frac{n}{3}$, và $Q_n \le \frac{c}{n}$ với một hằng số $c$. Vậy $P^{2n}(0, 0) \le a_n \frac{c}{n} \le \frac{c}{n^{3/2}}$, và chuỗi hội tụ theo @prop:p-series. Vậy 0 tạm thời.
 :::
@@ -122,6 +137,9 @@ Một trạng thái hồi quy thì quay lại, nhưng thời gian trung bình c�
 
 ::: definition def:positive-recurrent (Hồi quy dương và hồi quy không)
 Một trạng thái hồi quy $i$ là **hồi quy dương** nếu $\mathbb{E}_i[T_i] < \infty$, và [hồi quy không]{.idx} nếu $\mathbb{E}_i[T_i] = \infty$.
+:::
+
+::: lean def:positive-recurrent
 :::
 
 ::: example ex:markov-walk-null (Bước ngẫu nhiên trên đường thẳng là hồi quy không)

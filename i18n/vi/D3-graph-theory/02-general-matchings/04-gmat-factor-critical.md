@@ -1,7 +1,7 @@
 ---
 title: Đồ thị tới hạn nhân tử
 source: content/D3-graph-theory/02-general-matchings/04-gmat-factor-critical.md
-source_hash: "ef582a32"
+source_hash: "178c6715"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong @fig:gmat-opening, mỗi thành phần lẻ chỉ thiếu một đỉnh l�
 Một đồ thị $G$ là **tới hạn nhân tử** khi $G - v$ có cặp ghép hoàn hảo với mọi đỉnh $v$ của $G$.
 :::
 
+::: lean def:gmat-factor-critical
+:::
+
 Đồ thị $K_1$, các chu trình lẻ và các đồ thị đầy đủ $K_{2k+1}$ là tới hạn nhân tử. Một đồ thị tới hạn nhân tử có số đỉnh lẻ. Nó cũng liên thông. Nếu $G$ có hai thành phần liên thông $K$ và $L$ thì $G - v$ với $v \in K$ sẽ làm $\lvert L \rvert$ chẵn, và $G - u$ với $u \in L$ sẽ làm $\lvert L \rvert$ lẻ. Một đồ thị hai phía có ít nhất hai đỉnh thì không tới hạn nhân tử: bỏ một đỉnh của phía nhỏ hơn để lại hai phía có cỡ khác nhau.
 
 Các tai mô tả những đồ thị này, như chúng mô tả các đồ thị 2-liên thông ở Chương 1. Nhắc lại từ @def:kcon-ear-decomposition rằng một tai của một đồ thị con $H$ là một đường đi có hai đầu mút trong $H$ và các đỉnh trong nằm ngoài $H$. Một tai đóng của $H$ là một chu trình có đúng một đỉnh trong $H$.
@@ -22,13 +25,16 @@ Các tai mô tả những đồ thị này, như chúng mô tả các đồ th�
 Một **phân tích tai lẻ** của một đồ thị $G$ là một dãy $P_0, P_1, \dots, P_k$ các đồ thị con có hợp là $G$. Ở đây $P_0$ là một đỉnh đơn lẻ, và mỗi $P_i$ với $i \ge 1$ là một tai hoặc một tai đóng của $P_0 \cup \dots \cup P_{i-1}$ có số cạnh lẻ.
 :::
 
+::: lean def:gmat-odd-ear
+:::
+
 Một tai có $\ell$ cạnh mang tới $\ell - 1$ đỉnh mới, một số chẵn. Vậy một đồ thị có phân tích tai lẻ thì có số đỉnh lẻ, và phân tích có $m - n + 1$ tai sau $P_0$. @fig:gmat-odd-ears cho thấy một phân tích tai lẻ có bốn tai.
 
 ::: figure fig:gmat-odd-ears {fig=d3-gmat-odd-ears width=0.45}
 Một phân tích tai lẻ: $P_0 = w$, tai đóng $P_1 = w\,x\,y\,w$, tai $P_2 = x\,p\,q\,y$, tai đóng $P_3 = w\,s\,t\,w$ và tai $P_4 = qs$. Mỗi tai có số cạnh lẻ.
 :::
 
-::: theorem thm:gmat-factor-critical-ears (Định lý tai của Lovász)
+::: theorem thm:gmat-factor-critical-ears (Định lý tai của Lovász) {lean="none: Mathlib has no odd ear decompositions; the proof is long"}
 Một đồ thị là tới hạn nhân tử khi và chỉ khi nó có một phân tích tai lẻ. Khi đó với mỗi đỉnh $w$ có một phân tích tai lẻ với $P_0 = w$.
 :::
 
@@ -50,7 +56,7 @@ Theo định lý, đồ thị của @fig:gmat-odd-ears là tới hạn nhân t�
 
 Một đỉnh $v$ bị một cặp ghép cực đại nào đó của $G$ bỏ sót khi và chỉ khi $\nu(G - v) = \nu(G)$. Trong một đồ thị tới hạn nhân tử, mọi đỉnh đều có tính chất này. Với các đồ thị liên thông, điều ngược lại đúng. Bổ đề này của Gallai là bước đi từ các đỉnh đơn lẻ tới cấu trúc của @sec:gmat-gallai-edmonds.
 
-::: lemma lem:gmat-gallai (Bổ đề Gallai)
+::: lemma lem:gmat-gallai (Bổ đề Gallai) {lean="none: Mathlib has no matching number; the proof is long"}
 Cho $G$ liên thông, và cho mỗi đỉnh của $G$ đều bị một cặp ghép cực đại nào đó bỏ sót. Khi đó $G$ là tới hạn nhân tử.
 :::
 

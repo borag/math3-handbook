@@ -1,7 +1,7 @@
 ---
 title: "Liên thông mạnh"
 source: content/D3-graph-theory/09-directed-graphs/02-dig-strong.md
-source_hash: "23f919f4"
+source_hash: "c54b1938"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Trong một đồ thị, $u$ tới được $v$ đúng khi $v$ tới được $u
 Một đồ thị có hướng là **liên thông mạnh**, hay [mạnh]{.idx}, nếu mỗi đỉnh tới được mỗi đỉnh khác.
 :::
 
+::: lean def:dig-strongly-connected
+:::
+
 Viết $u \sim v$ khi $u$ tới được $v$ và $v$ tới được $u$. Quan hệ này có tính phản xạ và đối xứng. Nó có tính bắc cầu, vì các đường đi từ $u$ tới $v$ và từ $v$ tới $w$ tạo thành một hành trình từ $u$ tới $w$, và hành trình này chứa một đường đi. Vậy $\sim$ là một quan hệ tương đương.
 
 ::: definition def:dig-strong-component (Thành phần liên thông mạnh)
 Các **thành phần liên thông mạnh** của một đồ thị có hướng $D$ là các đồ thị con của $D$ cảm sinh bởi các lớp của quan hệ $\sim$.
+:::
+
+::: lean def:dig-strong-component
 :::
 
 Mỗi thành phần liên thông mạnh là mạnh. Một đường đi giữa hai đỉnh của một lớp nằm trọn trong lớp đó, vì mỗi đỉnh trên nó tới được cả hai đầu mút và được tới từ cả hai đầu mút. Một đỉnh không nằm trên chu trình có hướng nào tự nó là một thành phần liên thông mạnh.
@@ -26,12 +32,18 @@ Mỗi thành phần liên thông mạnh là mạnh. Một đường đi giữa h
 **Đồ thị co** của một đồ thị có hướng $D$ có một đỉnh cho mỗi thành phần liên thông mạnh của $D$. Nó có một cung từ thành phần $C$ tới thành phần $C'$ khi $C \ne C'$ và $D$ có một cung từ một đỉnh của $C$ tới một đỉnh của $C'$.
 :::
 
+::: lean def:dig-condensation
+:::
+
 ::: theorem thm:dig-condensation (Đồ thị co không có chu trình)
 Đồ thị co của mọi đồ thị có hướng là một đồ thị có hướng không chu trình.
 :::
 
 ::: proof
 Giả sử đồ thị co có một chu trình có hướng $C_1, C_2, \dots, C_k, C_1$ với $k \ge 2$. Lấy $u \in C_1$ và $v \in C_2$. Cung từ $C_1$ tới $C_2$ và các đường đi bên trong các thành phần cho một hành trình từ $u$ tới $v$. Đi tiếp quanh chu trình cho một hành trình từ $v$ quay về $u$. Vậy $u \sim v$, và $C_1 = C_2$, mâu thuẫn.
+:::
+
+::: lean thm:dig-condensation
 :::
 
 Vậy mọi đồ thị có hướng là một đồ thị có hướng không chu trình gồm các thành phần liên thông mạnh, như trong @fig:dig-condensation. Theo @thm:dig-topological-order, đồ thị co có một thành phần nguồn, không có cung nào đi vào, và một thành phần đích, không có cung nào rời khỏi. Một đồ thị có hướng là mạnh đúng khi đồ thị co của nó có một đỉnh.
@@ -54,7 +66,7 @@ Năm 1972, R. Tarjan tìm ra các thành phần liên thông mạnh bằng một
 
 Số $\operatorname{low}(v)$ là chỉ số nhỏ nhất mà phép tìm kiếm có thể thấy từ các đỉnh bên dưới $v$ qua một cung tới một đỉnh trên ngăn xếp. Phép tìm kiếm tới các đỉnh của một thành phần liên thông mạnh $C$ lần đầu tại một trong số chúng, mà ta gọi là [gốc]{.idx} của $C$. Trong khi $\operatorname{visit}(r)$ chạy với gốc $r$, mọi đỉnh khác của $C$ đều tới được từ $r$ qua các đỉnh chưa được tới. Vậy mọi đỉnh của $C$ được tới bên trong $\operatorname{visit}(r)$, như một hậu duệ của $r$ trong cây tìm kiếm.
 
-::: proposition prop:dig-tarjan (Thuật toán Tarjan đúng)
+::: proposition prop:dig-tarjan (Thuật toán Tarjan đúng) {lean="none: a statement about Tarjan's algorithm, and Mathlib has no model of it"}
 Bước 3 xuất ra đúng các thành phần liên thông mạnh của $D$. Một đỉnh $v$ được lấy ra như đỉnh cuối cùng của một thành phần đúng khi $v$ là gốc của thành phần của nó, và các đỉnh được lấy ra cùng nó là các đỉnh khác của thành phần đó.
 :::
 
@@ -108,7 +120,10 @@ Các con đường của một thị trấn là đường hai chiều. Liệu ta
 Một **định hướng mạnh** của một đồ thị $G$ là một định hướng của $G$ (@def:lcol-orientation) liên thông mạnh.
 :::
 
-::: theorem thm:dig-robbins (Định lý Robbins)
+::: lean def:dig-strong-orientation
+:::
+
+::: theorem thm:dig-robbins (Định lý Robbins) {lean="none: the Digraph library of Mathlib has no walks and no strong connectivity"}
 Một đồ thị có ít nhất hai đỉnh có một định hướng mạnh khi và chỉ khi nó 2-liên thông cạnh.
 :::
 

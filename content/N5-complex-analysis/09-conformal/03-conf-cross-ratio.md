@@ -42,6 +42,9 @@ Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct, and let $z \in \hat{\mathb
 $$ (z, z_1, z_2, z_3) = \frac{z - z_1}{z - z_3} : \frac{z_2 - z_1}{z_2 - z_3} . $$ {#eq:conf-cross-ratio}
 :::
 
+::: lean def:conf-cross-ratio
+:::
+
 Books order the four points in different ways. The value of @def:conf-cross-ratio is the image of $z$ under the map that sends $z_1, z_2, z_3$ to $0, 1, \infty$, and every other order gives one of six related values.
 
 ::: theorem thm:conf-cross-ratio (Invariance of the cross-ratio)
@@ -56,6 +59,9 @@ Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct, and let $z \in \hat{\mathb
 2. Three distinct points lie on exactly one circle in $\hat{\mathbb{C}}$, and $S$ maps this circle $C$ onto a circle through $0$, $1$ and $\infty$ (@thm:conf-circles). That circle is $\mathbb{R} \cup \{\infty\}$. Since $S$ is a bijection, $z \in C$ exactly when $S(z) \in \mathbb{R} \cup \{\infty\}$.
 :::
 
+::: lean thm:conf-cross-ratio
+:::
+
 ## Symmetric points
 
 Reflection in the real axis sends $z$ to $\bar z$, and it fixes the real axis. The cross-ratio carries this reflection to every circle in $\hat{\mathbb{C}}$.
@@ -63,6 +69,9 @@ Reflection in the real axis sends $z$ to $\bar z$, and it fixes the real axis. T
 ::: definition def:conf-symmetric-points (Symmetric points)
 Let $C$ be a circle in $\hat{\mathbb{C}}$ through the distinct points $z_1, z_2, z_3$. Two points $z, z^*$ are **symmetric with respect to** $C$ if
 $$ (z^*, z_1, z_2, z_3) = \overline{(z, z_1, z_2, z_3)} . $$ {#eq:conf-symmetric}
+:::
+
+::: lean def:conf-symmetric-points
 :::
 
 For $C = \mathbb{R} \cup \{\infty\}$ take $z_1, z_2, z_3 = 0, 1, \infty$. The cross-ratio is then the identity, and $z^* = \bar z$. In general $S$ maps $C$ to $\mathbb{R} \cup \{\infty\}$, and $z, z^*$ are symmetric exactly when $S(z^*) = \overline{S(z)}$. The definition does not depend on the choice of the three points, since another choice changes $S$ by a Möbius map that fixes $\mathbb{R} \cup \{\infty\}$, and such a map has a real matrix by @prop:conf-three-points. For a circle with centre $c$ and radius $R$, the symmetric point is
@@ -77,6 +86,9 @@ Let $T$ be a Möbius map, and let $z$ and $z^*$ be symmetric with respect to a c
 
 ::: proof
 The circle $T(C)$ passes through $T z_1, T z_2, T z_3$. By @thm:conf-cross-ratio, $(T z^*, T z_1, T z_2, T z_3) = (z^*, z_1, z_2, z_3)$, which is the conjugate of $(z, z_1, z_2, z_3) = (T z, T z_1, T z_2, T z_3)$.
+:::
+
+::: lean thm:conf-symmetry
 :::
 
 Symmetric points have a picture that does not use the cross-ratio. Two points $z \ne z^*$ off $C$ are symmetric with respect to $C$ exactly when every circle through $z$ and $z^*$ meets $C$ at right angles (@exr:conf-symmetry-orthogonal). @fig:conf-symmetric shows such circles for the unit circle.

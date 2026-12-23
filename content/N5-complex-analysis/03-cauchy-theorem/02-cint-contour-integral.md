@@ -12,6 +12,9 @@ $$ \int_\gamma f(z) \, dz = \int_a^b f(\gamma(t)) \, \gamma'(t) \, dt . $$ {#eq:
 The integral of a complex function $g = g_1 + i g_2$ on $[a, b]$ is $\int_a^b g = \int_a^b g_1 + i \int_a^b g_2$. If $\gamma$ is smooth only on the pieces $[t_{j-1}, t_j]$, the right side is the sum of the integrals over the pieces. When $\gamma$ is closed, we also write $\oint_\gamma f(z) \, dz$.
 :::
 
+::: lean def:cint-contour-integral
+:::
+
 The integrand is continuous on each piece, so the integral exists. The fundamental theorem of calculus holds for complex functions on an interval, applied to both parts.
 
 Write $f = u + iv$ and $\gamma = x + iy$. Then $f(\gamma) \gamma' = (u x' - v y') + i (v x' + u y')$, and so
@@ -31,6 +34,9 @@ Let $\gamma$, $\gamma_1$ and $\gamma_2$ be piecewise smooth curves, and let $f$ 
 Part 1 holds because the integral over $[a, b]$ is linear. Parts 2 and 3 follow from @eq:cint-real-parts and @thm:line-integral-reparametrization, or directly from the substitution $t = \varphi(s)$, with $\varphi(s) = a + b - s$ for part 3. Part 4 holds because the joined curve is $\gamma_1$ on one interval and a shift of $\gamma_2$ on the next one.
 :::
 
+::: lean prop:cint-reparametrization
+:::
+
 ## Powers on circles
 
 ::: proposition prop:cint-circle-powers (Integrals of powers over circles)
@@ -42,6 +48,9 @@ $$ \oint_{C(c, r)} (z - c)^n \, dz = \begin{cases} 2\pi i , & n = -1 , \\ 0 , & 
 On the circle $z = c + r e^{it}$, so $(z - c)^n = r^n e^{int}$ and $dz = i r e^{it} \, dt$. The integral is
 $$ i r^{n+1} \int_0^{2\pi} e^{i(n+1)t} \, dt = i r^{n+1} \int_0^{2\pi} \big( \cos (n+1)t + i \sin (n+1)t \big) \, dt . $$
 For $n = -1$ the integrand is $1$, and the integral is $2\pi i$. For $n \ne -1$ the cosine and the sine of $(n+1)t$ run over $|n+1|$ full periods, and both integrals are $0$.
+:::
+
+::: lean prop:cint-circle-powers
 :::
 
 The value does not depend on the radius. @fig:cint-circle-powers shows the result, and also the integral along the arc from $c + r$ to $c + r e^{it}$ as a point that moves with $t$.
@@ -68,6 +77,9 @@ $$ |I| = w I = \int_a^b w g(t) \, dt = \int_a^b \operatorname{Re} \big( w g(t) \
 The third step holds because $wI$ is real, so the imaginary part of the integral is $0$.
 :::
 
+::: lean lem:cint-modulus-integral
+:::
+
 ::: theorem thm:cint-estimate (The length estimate)
 Let $\gamma$ be a piecewise smooth curve, and let $f$ be continuous on $\gamma^*$ with $|f(z)| \le M$ for all $z \in \gamma^*$. Then
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate}
@@ -76,6 +88,9 @@ $$ \Big| \int_\gamma f(z) \, dz \Big| \le M \, L(\gamma) . $$ {#eq:cint-estimate
 ::: proof
 By @lem:cint-modulus-integral on each piece,
 $$ \Big| \int_\gamma f(z) \, dz \Big| \le \int_a^b |f(\gamma(t))| \, |\gamma'(t)| \, dt \le M \int_a^b |\gamma'(t)| \, dt = M \, L(\gamma) . $$
+:::
+
+::: lean thm:cint-estimate
 :::
 
 We call @eq:cint-estimate the **length estimate**. The best choice of $M$ is the maximum of $|f|$ on the compact set $\gamma^*$, which exists by @thm:mcont-extreme-value.
@@ -94,6 +109,9 @@ Let $\gamma$ be a piecewise smooth curve, and let $f_n$ be continuous functions 
 
 ::: proof
 The limit $f$ is continuous by @thm:nsp-uniform-limit. Let $M_n = \max_{\gamma^*} |f_n - f|$, which tends to $0$. By the length estimate, $|\int_\gamma f_n \, dz - \int_\gamma f \, dz| \le M_n L(\gamma) \to 0$. For the series, apply this to the partial sums.
+:::
+
+::: lean prop:cint-uniform-limit
 :::
 
 ::: example ex:cint-coefficients (Coefficients of a power series)

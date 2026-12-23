@@ -1,7 +1,7 @@
 ---
 title: Điểm giảm và chỉ số chính
 source: content/D2-combinatorics/03-permutation-statistics/03-pst-major-index.md
-source_hash: "e4c9d623"
+source_hash: "d99adbf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,15 @@ Một điểm giảm là một chỗ hoán vị đi xuống. Số điểm giảm
 Một **điểm giảm** của $w \in S_n$ là một vị trí $i \in [n - 1]$ với $w_i > w_{i+1}$. [Tập điểm giảm]{.idx} $\operatorname{Des}(w)$ là tập các điểm giảm, và $\operatorname{des}(w) = |\operatorname{Des}(w)|$. Một vị trí $i \in [n - 1]$ với $w_i < w_{i+1}$ là một [điểm tăng]{.idx}.
 :::
 
+::: lean def:pst-descent
+:::
+
 ::: definition def:pst-major-index (Chỉ số chính)
 **Chỉ số chính** của $w$ là tổng các điểm giảm của nó,
 $$ \operatorname{maj}(w) = \sum_{i \in \operatorname{Des}(w)} i . $$
+:::
+
+::: lean def:pst-major-index
 :::
 
 Vẽ $w$ thành một đường đi qua các điểm $(i, w_i)$, như trong @fig:pst-major-index. Các điểm giảm là các bước đi xuống, và chỉ số chính cộng các vị trí của chúng. Với $w = 25317846$ tập điểm giảm là $\{2, 3, 6\}$, nên $\operatorname{des}(w) = 3$ và $\operatorname{maj}(w) = 11$. Ở đây $\operatorname{inv}(w) = 9$, nên hai thống kê khác nhau trên $w$.
@@ -29,7 +35,7 @@ Một điểm giảm là một nghịch thế của hai phần tử kề nhau, n
 
 ## Định lý MacMahon
 
-::: theorem thm:pst-macmahon (Định lý MacMahon)
+::: theorem thm:pst-macmahon (Định lý MacMahon) {lean="none: needs Foata or a second insertion argument"}
 Hai thống kê $\operatorname{maj}$ và $\operatorname{inv}$ cùng phân phối trên $S_n$:
 $$ \sum_{w \in S_n} q^{\operatorname{maj}(w)} = \sum_{w \in S_n} q^{\operatorname{inv}(w)} = \prod_{k=1}^{n} \bigl(1 + q + \dots + q^{k-1}\bigr) . $$ {#eq:pst-macmahon}
 :::
@@ -53,7 +59,10 @@ Với $n = 3$ và $v = 21$, có $d = 1$, các khe cho $213$ (tăng 0), $321$ (t�
 Một thống kê hoán vị là **thống kê Mahon** nếu nó cùng phân phối với $\operatorname{inv}$ trên $S_n$ với mọi $n$.
 :::
 
-::: corollary cor:pst-mahonian (Số Mahon)
+::: lean def:pst-mahonian
+:::
+
+::: corollary cor:pst-mahonian (Số Mahon) {lean="none: rests on MacMahon"}
 Thống kê $\operatorname{maj}$ là thống kê Mahon. Gọi $I(n, k)$ là số các $w \in S_n$ với $\operatorname{inv}(w) = k$. Khi đó $I(n, k)$ cũng là số các $w \in S_n$ với $\operatorname{maj}(w) = k$, và
 $$ I(n, k) = I\bigl(n, \tbinom{n}{2} - k\bigr), \qquad I(n, k) = \sum_{j=0}^{\min(k, n-1)} I(n - 1, k - j) . $$ {#eq:pst-mahonian-rec}
 :::
@@ -105,7 +114,7 @@ for _, x := range w {
 Song ánh Foata trên $w = 315426$. Mỗi hàng cắt từ $u$ thành các khối theo chữ tiếp theo $x$, đưa chữ cuối của mỗi khối lên đầu khối (được tô màu), rồi nối thêm $x$. Kết quả $534126$ có 8 nghịch thế, và $\operatorname{maj}(w) = 8$.
 :::
 
-::: theorem thm:pst-foata (Định lý Foata)
+::: theorem thm:pst-foata (Định lý Foata) {lean="none: a long bijection"}
 Ánh xạ $F$ của @alg:pst-foata là một song ánh từ $S_n$ đến $S_n$ với $\operatorname{inv}(F(w)) = \operatorname{maj}(w)$ và có cùng chữ cuối với $w$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Nhân và định lý Galvin"
 source: content/D3-graph-theory/07-list-coloring/06-lcol-galvin.md
-source_hash: "3691b649"
+source_hash: "8198996e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,8 +18,14 @@ Một **nhân** của một đồ thị có hướng $D$ là một tập $K$ cá
 - mọi đỉnh nằm ngoài $K$ là đuôi của một cung có đầu nằm trong $K$.
 :::
 
+::: lean def:lcol-kernel
+:::
+
 ::: definition def:lcol-kernel-perfect (Đồ thị có hướng hoàn hảo nhân)
 Một đồ thị có hướng $D$ là **hoàn hảo nhân** nếu với mọi tập $S$ các đỉnh, đồ thị con $D[S]$ cảm sinh bởi $S$ có một nhân.
+:::
+
+::: lean def:lcol-kernel-perfect
 :::
 
 Không phải đồ thị có hướng nào cũng có nhân. @fig:lcol-kernel cho thấy tam giác có hướng. Một nhân có thể chứa nhiều nhất một đỉnh của nó, vì hai đỉnh bất kỳ đều được nối bởi một cung. Nhưng một đỉnh không nhận cung nào từ đỉnh mà nó trỏ tới. Đồ thị thứ hai có hai nhân. Một đồ thị có hướng không có chu trình có hướng là hoàn hảo nhân (@exr:lcol-acyclic-kernel). Chương 9 nghiên cứu các giải đấu, trong đó hai đỉnh bất kỳ đều được nối bởi một cung. Ở đó một nhân là một đỉnh nhận một cung từ mọi đỉnh khác, nên phần lớn các giải đấu không có nhân.
@@ -30,7 +36,7 @@ Các nhân. (a) Tam giác có hướng không có nhân. (b) Một chu trình c�
 
 Các nhân cho các cách tô màu theo danh sách, theo định lý tiếp theo. Nó mở rộng cận tham lam $|L(v)| > \deg^{+}_D(v)$ từ các định hướng không có chu trình có hướng sang mọi định hướng hoàn hảo nhân.
 
-::: theorem thm:lcol-kernel-coloring (Các định hướng hoàn hảo nhân cho các cách tô màu theo danh sách)
+::: theorem thm:lcol-kernel-coloring (Các định hướng hoàn hảo nhân cho các cách tô màu theo danh sách) {lean="none: Mathlib has no kernels of directed graphs; the proof is long"}
 Cho $D$ là một định hướng hoàn hảo nhân của một đồ thị $G$, và cho $L$ là một phép gán danh sách với $|L(v)| > \deg^{+}_D(v)$ với mọi đỉnh $v$. Khi đó $G$ có một $L$-tô màu.
 :::
 
@@ -50,7 +56,7 @@ Cho $G$ là đồ thị hai phía với hai phía $X$ và $Y$. Đồ thị đư�
 Gọi định hướng này là $D_c$. Một cạnh $e = xy$ có màu $i$ có nhiều nhất $\Delta - i$ cạnh tại $x$ có màu lớn hơn, và nhiều nhất $i - 1$ cạnh tại $y$ có màu nhỏ hơn. Vậy
 $$ \deg^{+}_{D_c}(e) \le (\Delta - i) + (i - 1) = \Delta - 1 . $$
 
-::: lemma lem:lcol-stable-kernel (Các cặp ghép ổn định là nhân)
+::: lemma lem:lcol-stable-kernel (Các cặp ghép ổn định là nhân) {lean="none: needs stable matchings and kernels; the proof is long"}
 Định hướng $D_c$ là hoàn hảo nhân.
 :::
 
@@ -66,9 +72,12 @@ Tập $K$ là một cặp ghép, nên không có hai cạnh nào của nó chung
 **Chỉ số sắc số danh sách** $\operatorname{ch}'(G)$ của một đồ thị $G$ là số $k$ nhỏ nhất sao cho với mọi cách gán các danh sách kích thước $k$ cho các cạnh, các cạnh có một cách tô màu đúng từ danh sách của chúng. Như vậy $\operatorname{ch}'(G) = \operatorname{ch}(L(G))$.
 :::
 
+::: lean def:lcol-list-chromatic-index
+:::
+
 Các danh sách bằng nhau cho thấy $\operatorname{ch}'(G) \ge \chi'(G) \ge \Delta(G)$.
 
-::: theorem thm:lcol-galvin (Định lý Galvin)
+::: theorem thm:lcol-galvin (Định lý Galvin) {lean="none: rests on kernels and stable matchings; the proof is long"}
 Mọi đồ thị hai phía $G$ đều thỏa mãn $\operatorname{ch}'(G) = \Delta(G)$.
 :::
 

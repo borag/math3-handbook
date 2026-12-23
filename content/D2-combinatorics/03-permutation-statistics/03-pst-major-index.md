@@ -10,9 +10,15 @@ A descent is a place where the permutation goes down. The number of descents has
 A **descent** of $w \in S_n$ is a place $i \in [n - 1]$ with $w_i > w_{i+1}$. The [descent set]{.idx} $\operatorname{Des}(w)$ is the set of the descents, and $\operatorname{des}(w) = |\operatorname{Des}(w)|$. A place $i \in [n - 1]$ with $w_i < w_{i+1}$ is an [ascent]{.idx}.
 :::
 
+::: lean def:pst-descent
+:::
+
 ::: definition def:pst-major-index (Major index)
 The **major index** of $w$ is the sum of its descents,
 $$ \operatorname{maj}(w) = \sum_{i \in \operatorname{Des}(w)} i . $$
+:::
+
+::: lean def:pst-major-index
 :::
 
 Draw $w$ as a path through the points $(i, w_i)$, as in @fig:pst-major-index. The descents are the falling steps, and the major index adds their places. For $w = 25317846$ the descent set is $\{2, 3, 6\}$, so $\operatorname{des}(w) = 3$ and $\operatorname{maj}(w) = 11$. Here $\operatorname{inv}(w) = 9$, so the two statistics differ on $w$.
@@ -25,7 +31,7 @@ A descent is an inversion of two neighbours, so $\operatorname{des}(w) \le \oper
 
 ## MacMahon's theorem
 
-::: theorem thm:pst-macmahon (MacMahon's theorem)
+::: theorem thm:pst-macmahon (MacMahon's theorem) {lean="none: needs Foata or a second insertion argument"}
 The statistics $\operatorname{maj}$ and $\operatorname{inv}$ are equidistributed on $S_n$:
 $$ \sum_{w \in S_n} q^{\operatorname{maj}(w)} = \sum_{w \in S_n} q^{\operatorname{inv}(w)} = \prod_{k=1}^{n} \bigl(1 + q + \dots + q^{k-1}\bigr) . $$ {#eq:pst-macmahon}
 :::
@@ -49,7 +55,10 @@ For $n = 3$ and $v = 21$, with $d = 1$, the gaps give $213$ (rise 0), $321$ (ris
 A permutation statistic is **Mahonian** if it is equidistributed with $\operatorname{inv}$ on $S_n$ for every $n$.
 :::
 
-::: corollary cor:pst-mahonian (Mahonian numbers)
+::: lean def:pst-mahonian
+:::
+
+::: corollary cor:pst-mahonian (Mahonian numbers) {lean="none: rests on MacMahon"}
 The statistic $\operatorname{maj}$ is Mahonian. Let $I(n, k)$ be the number of $w \in S_n$ with $\operatorname{inv}(w) = k$. Then $I(n, k)$ is also the number of $w \in S_n$ with $\operatorname{maj}(w) = k$, and
 $$ I(n, k) = I\bigl(n, \tbinom{n}{2} - k\bigr), \qquad I(n, k) = \sum_{j=0}^{\min(k, n-1)} I(n - 1, k - j) . $$ {#eq:pst-mahonian-rec}
 :::
@@ -101,7 +110,7 @@ for _, x := range w {
 Foata's bijection on $w = 315426$. Each row cuts the word $u$ into blocks for the next letter $x$, moves the last letter of each block to its front, coloured, and appends $x$. The result $534126$ has 8 inversions, and $\operatorname{maj}(w) = 8$.
 :::
 
-::: theorem thm:pst-foata (Foata's theorem)
+::: theorem thm:pst-foata (Foata's theorem) {lean="none: a long bijection"}
 The map $F$ of @alg:pst-foata is a bijection from $S_n$ to $S_n$ with $\operatorname{inv}(F(w)) = \operatorname{maj}(w)$ and with the same last letter as $w$.
 :::
 

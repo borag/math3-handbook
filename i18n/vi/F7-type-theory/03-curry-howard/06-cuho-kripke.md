@@ -1,7 +1,7 @@
 ---
 title: Mô hình Kripke
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "0632aa08"
+source_hash: "791ecd6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Hãy nghĩ về một thế giới như một trạng thái hiểu biết, tại
 Một **mô hình Kripke** $K = (W, \leq, V)$ là một tập khác rỗng $W$ các thế giới với một thứ tự bộ phận $\leq$ và một ánh xạ $V$ gán cho mỗi thế giới $w$ một tập $V(w)$ các biến, sao cho $w \leq v$ kéo theo $V(w) \subseteq V(v)$. Mô hình là hữu hạn nếu $W$ hữu hạn. Nếu $w \leq v$, ta nói rằng $v$ ở trên $w$.
 :::
 
+::: lean def:cuho-kripke
+:::
+
 ::: definition def:cuho-forcing (Quan hệ cưỡng bức)
 Trong một mô hình Kripke, quan hệ $w \Vdash A$, đọc là “$w$ cưỡng bức $A$”, được định nghĩa bằng quy nạp theo $A$:
 
@@ -25,6 +28,9 @@ Trong một mô hình Kripke, quan hệ $w \Vdash A$, đọc là “$w$ cưỡng
 4. $w \Vdash A \to B$ nếu với mọi $v \geq w$ có $v \Vdash A$, cũng có $v \Vdash B$.
 
 Ta viết $w \nVdash A$ nếu $w$ không cưỡng bức $A$, và $w \Vdash \Gamma$ nếu $w$ cưỡng bức mỗi công thức của $\Gamma$.
+:::
+
+::: lean def:cuho-forcing
 :::
 
 Chỉ mệnh đề 4 nhìn sang các thế giới khác. Nó đọc mệnh đề BHK cho phép kéo theo theo ngôn ngữ của hiểu biết: $A \to B$ được xác lập tại $w$ khi tại mỗi giai đoạn sau mà $A$ được xác lập thì $B$ cũng vậy. Với một phủ định, $w \Vdash \neg A$ nếu không thế giới nào ở trên $w$ cưỡng bức $A$: $\neg A$ được xác lập khi $A$ không bao giờ có thể được xác lập. Một mô hình có một thế giới là một phép gán giá trị của F2, và trong nó quan hệ cưỡng bức là chân lý.
@@ -37,12 +43,15 @@ Nếu $w \Vdash A$ và $w \leq v$, thì $v \Vdash A$.
 Bằng quy nạp theo $A$. Với một biến đây là điều kiện đặt lên $V$, và với $\bot$ không có gì phải chỉ ra. Các trường hợp $\wedge$ và $\vee$ suy ra từ giả thiết quy nạp. Nếu $w \Vdash A \to B$ và $w \leq v$, thì mỗi $u \geq v$ cũng $\geq w$ theo tính bắc cầu, nên mỗi $u \geq v$ cưỡng bức $A$ đều cưỡng bức $B$.
 :::
 
+::: lean lem:cuho-persistence
+:::
+
 ## Một mô hình bác bỏ luật bài trung
 
 Lấy hai thế giới $w_0 \leq w_1$, với $V(w_0) = \emptyset$ và $V(w_1) = \{p\}$. Tại $w_0$ sự kiện $p$ chưa được xác lập, nhưng sẽ được. Khi đó $w_0 \nVdash p$, và $w_0 \nVdash \neg p$ vì $w_1 \Vdash p$. Vậy $w_0 \nVdash p \vee \neg p$. Trong cùng mô hình đó, không thế giới nào cưỡng bức $\neg p$, nên $w_0 \Vdash \neg\neg p$; vì $w_0 \nVdash p$, nên $w_0 \nVdash \neg\neg p \to p$. Với luật Peirce, $w_0 \nVdash p \to q$ vì $w_1 \Vdash p$ và $w_1 \nVdash q$, và $w_1 \Vdash p$; nên cả hai thế giới đều cưỡng bức $(p \to q) \to p$, và $w_0$ không cưỡng bức $p$. @fig:cuho-kripke vẽ mô hình này cùng với hai mô hình khác.
 
 ::: figure fig:cuho-kripke {fig=f7-cuho-kripke width=1.0}
-Ba mô hình Kripke, vẽ với thứ tự đi lên. Mỗi thế giới cho thấy các biến của nó, và các công thức dưới mỗi mô hình không được cưỡng bức tại gốc của nó. Trái: $w_0 \leq w_1$ với $p$ tại $w_1$, mô hình này bác bỏ $p \vee \neg p$, $\neg\neg p \to p$ và luật Peirce. Giữa: một gốc $w_0$ với hai thế giới ở trên nó, $p$ tại một thế giới và không có gì tại thế giới kia, mô hình này bác bỏ $\neg p \vee \neg\neg p$: gốc không cưỡng bức $\neg p$, vì thế giới bên trái, và cũng không cưỡng bức $\neg\neg p$, vì thế giới bên phải. Phải: một gốc với $p$ và $q$ tại một thế giới ở trên nó và $p$ và $r$ tại thế giới kia, mô hình này bác bỏ $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
+Ba mô hình Kripke, vẽ với thứ tự đi lên. Mỗi thế giới cho thấy các biến của nó, và các công thức dưới mỗi mô hình không được cưỡng bức tại gốc của nó. Trái: $w_0 \leq w_1$ với $p$ tại $w_1$, mô hình này bác bỏ $p \vee \neg p$, $\neg\neg p \to p$ và luật Peirce. Giữa: một gốc $w_0$ với hai thế giới ở trên nó, $p$ tại một thế giới và không có gì tại thế giới kia, mô hình này bác bỏ $\neg p \vee \neg\neg p$. Gốc không cưỡng bức $\neg p$, vì thế giới bên trái, và cũng không cưỡng bức $\neg\neg p$, vì thế giới bên phải. Phải: một gốc với $p$ và $q$ tại một thế giới ở trên nó và $p$ và $r$ tại thế giới kia, mô hình này bác bỏ $(p \to q \vee r) \to (p \to q) \vee (p \to r)$.
 :::
 
 ## Tính đúng đắn
@@ -55,6 +64,9 @@ Nếu $\Gamma \vdash_{\mathrm{i}} A$, thì trong mọi mô hình Kripke mọi th
 Bằng quy nạp theo một phép suy dẫn trực giác của $A$ có các giả thiết mở nằm trong $\Gamma$, cho mọi $\Gamma$ và $w$ cùng một lúc. Một giả thiết nằm trong $\Gamma$, nên $w$ cưỡng bức nó. Các quy tắc cho $\wedge$ và ${\vee}\mathrm{I}$ suy ra từ các mệnh đề 2 và 3. Với ${\to}\mathrm{E}$, $w \Vdash B \to A$ và $w \Vdash B$ cho $w \Vdash A$, với $v = w$ trong mệnh đề 4. Với ${\to}\mathrm{I}$, với kết luận $A = B \to C$, phép suy dẫn của $C$ có các giả thiết mở nằm trong $\Gamma \cup \{B\}$; lấy $v \geq w$ với $v \Vdash B$. Theo tính bền vững $v \Vdash \Gamma$, nên giả thiết quy nạp tại $v$ cho $v \Vdash C$, và vì thế $w \Vdash B \to C$. Với ${\vee}\mathrm{E}$, $w \Vdash B \vee C$ cho $w \Vdash B$ hoặc $w \Vdash C$, và giả thiết quy nạp cho phép suy dẫn của nhánh tương ứng, với $\Gamma \cup \{B\}$ hoặc $\Gamma \cup \{C\}$, cho $w \Vdash A$. Với ${\bot}\mathrm{E}$, tiền đề sẽ cho $w \Vdash \bot$, điều không bao giờ đúng, nên trường hợp này không xảy ra.
 :::
 
+::: lean prop:cuho-kripke-sound
+:::
+
 Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình ở trên cưỡng bức $\neg\neg p$ tại $w_0$, nhưng không cưỡng bức $p$. Vậy chứng minh gãy tại RAA, như nó phải thế.
 
 ## Tìm một phản mô hình
@@ -62,7 +74,7 @@ Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình
 Chương trình thử mọi mô hình nhỏ. Nó lấy các thứ tự là các cây có gốc $w_0$, điều này là đủ theo @exr:cuho-unravel, và nó lấy $V$ được cho bởi một tập thế giới đóng lên trên cho mỗi biến.
 
 ::: algorithm alg:cuho-kripke (Tìm một phản mô hình)
-Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào cỡ đó.
+Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào như thế.
 
 1. Với $n = 1, 2, \dots, m$:
 2. Với mỗi cây trên các thế giới $w_0, \dots, w_{n-1}$, cho bởi một cha $w_j$ với $j < i$ cho mỗi $w_i$ với $i \geq 1$:
@@ -223,7 +235,7 @@ w0 {}; w1 > w0 {}; w2 > w0 {}; w3 > w1 {}; w4 > w1, w2 {p}
 @fig:cuho-canonical vẽ mô hình. Thế giới $w_2$ biết $\neg\neg p$ nhưng không biết $p$, và $w_4$ ở trên nó biết $p$; nên $w_2$ không cưỡng bức $\neg\neg p \to p$, và $w_0$ ở dưới nó cũng không. Đây lại là phản mô hình hai thế giới, nằm bên trong một mô hình lớn hơn.
 
 ::: figure fig:cuho-canonical {fig=f7-cuho-canonical width=0.8}
-Mô hình chính tắc của $\neg\neg p \to p$. Mỗi thế giới là một lý thuyết nguyên tố của năm công thức con, vẽ thành một hộp chứa các công thức của nó, và một đoạn thẳng nối hai thế giới khi thế giới dưới là một tập con của thế giới trên mà không có thế giới nào ở giữa. Các thế giới không cưỡng bức $\neg\neg p \to p$, $w_0$ và $w_2$, được đánh dấu. Chỉ $w_4$ chứa $p$.
+Mô hình chính tắc của $\neg\neg p \to p$. Mỗi thế giới là một lý thuyết nguyên tố của năm công thức con, vẽ thành một hộp chứa các công thức của nó. Một đoạn thẳng nối hai thế giới khi thế giới dưới là một tập con của thế giới trên mà không có thế giới nào ở giữa. Các thế giới không cưỡng bức $\neg\neg p \to p$, $w_0$ và $w_2$, được đánh dấu. Chỉ $w_4$ chứa $p$.
 :::
 
 Định lý cho một phương pháp quyết định thứ hai, dùng được cho mọi công thức: theo chứng minh của định lý, $A$ suy dẫn được khi và chỉ khi mọi thế giới của mô hình chính tắc của $A$ đều cưỡng bức $A$.

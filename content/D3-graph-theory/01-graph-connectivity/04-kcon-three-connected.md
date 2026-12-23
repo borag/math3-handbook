@@ -10,6 +10,9 @@ The ear decomposition builds a 2-connected graph from a cycle. For 3-connected g
 Let $e = xy$ be an edge of a graph $G$. The **contraction** of $e$ gives the graph $G/e$. It removes $x$ and $y$, adds a new vertex $v_e$, and joins $v_e$ to each other vertex that is adjacent to $x$ or to $y$ in $G$.
 :::
 
+::: lean def:kcon-contraction
+:::
+
 So $G/e$ has $n - 1$ vertices and $m - 1 - t$ edges, where $t$ is the number of triangles of $G$ that contain $e$. A contraction does not join two components, so $G/e$ is connected when $G$ is. A set $S$ of vertices of $G/e$ without $v_e$ is a set of vertices of $G$ too, and $(G - S)/e = G/e - S$.
 
 Contraction can lose connectivity. @fig:kcon-contraction shows the [prism]{.idx}, two triangles $abc$ and $a'b'c'$ joined by the edges $aa'$, $bb'$ and $cc'$. It is 3-connected, and so is its contraction by $aa'$, but its contraction by $ab$ is not.
@@ -20,7 +23,7 @@ Left: the prism, which is 3-connected. Middle: the contraction of $aa'$ gives th
 
 The first step finds what a bad contraction looks like.
 
-::: lemma lem:kcon-bad-contraction (A bad contraction gives a separating triple)
+::: lemma lem:kcon-bad-contraction (A bad contraction gives a separating triple) {lean="none: Mathlib has no edge contraction and no vertex connectivity; to move separating sets through a contraction is long"}
 Let $G$ be 3-connected with at least five vertices, and let $e = xy$ be an edge such that $G/e$ is not 3-connected. Then $G$ has a vertex $z \notin \{x, y\}$ such that $\{x, y, z\}$ is a separating set of $G$.
 :::
 
@@ -32,7 +35,7 @@ The graph $G/e$ has $n - 1 \ge 4$ vertices, so it has a separating set $S$ with 
 
 A 3-connected graph with at most four vertices is $K_4$, and every contraction of $K_4$ gives $K_3$, which is not 3-connected. Every other 3-connected graph has a good edge [@thomassen1980].
 
-::: theorem thm:kcon-contractible-edge (Thomassen's lemma)
+::: theorem thm:kcon-contractible-edge (Thomassen's lemma) {lean="none: needs edge contraction and 3-connectivity, which Mathlib does not have; the proof is long"}
 Every 3-connected graph $G$ other than $K_4$ has an edge $e$ such that $G/e$ is 3-connected.
 :::
 
@@ -46,7 +49,7 @@ The vertices $x$ and $y$ that are not $w$ lie in one component of $G - \{z, v, w
 
 So contracting good edges leads from any 3-connected graph down to $K_4$. The way back up is a [vertex split]{.idx}, the inverse of a contraction, and it keeps the graph 3-connected.
 
-::: corollary cor:kcon-from-k4 (Every 3-connected graph comes from $K_4$)
+::: corollary cor:kcon-from-k4 (Every 3-connected graph comes from $K_4$) {lean="none: rests on thm:kcon-contractible-edge"}
 A graph $G$ is 3-connected if and only if there is a sequence of graphs $G_0 = K_4, G_1, \dots, G_k = G$ such that each $G_{i+1}$ has an edge $xy$, with both ends of degree at least 3, for which $G_{i+1}/xy = G_i$.
 :::
 
@@ -62,11 +65,14 @@ For the converse, let $G_i$ be 3-connected and $H = G_{i+1}$, with $H/xy = G_i$.
 For $n \ge 3$ the **wheel** $W_n$ is the cycle $C_n$, the [rim]{.idx}, with one more vertex, the [hub]{.idx}, adjacent to all vertices of the rim. The edges at the hub are the [spokes]{.idx}.
 :::
 
+::: lean def:kcon-wheel
+:::
+
 The wheel $W_3$ is $K_4$, and the middle graph of @fig:kcon-contraction is $W_4$. Every wheel is 3-connected: without the hub a cycle remains, and the hub joins all other vertices. The contraction of a rim edge of $W_n$, for $n \ge 4$, gives $W_{n-1}$. The contraction of a spoke is not 3-connected.
 
 Tutte asked for more: a contraction that merges no edges, so that $e$ lies on no triangle. The wheels are the graphs where this fails. In $W_n$ with $n \ge 4$, the deletion of any edge leaves a vertex of degree 2, and each rim edge lies on a triangle with the hub.
 
-::: theorem thm:kcon-tutte-wheel (Tutte's wheel theorem)
+::: theorem thm:kcon-tutte-wheel (Tutte's wheel theorem) {lean="none: needs wheels, edge contraction and 3-connectivity, which Mathlib does not have; the proof is long"}
 Let $G$ be a 3-connected graph that is not a wheel. Then $G$ has an edge $e$ such that $G - e$ is 3-connected, or $e$ lies on no triangle and $G/e$ is 3-connected.
 :::
 

@@ -10,6 +10,9 @@ The Laplacian eigenvalue $\mu_1$ is always 0, and $\mu_2 > 0$ exactly when $G$ i
 The **algebraic connectivity** of a graph $G$ is its second smallest Laplacian eigenvalue $\mu_2$. A **Fiedler vector** of $G$ is an eigenvector of $L$ for $\mu_2$.
 :::
 
+::: lean def:gmx-algebraic-connectivity
+:::
+
 By @thm:laplacian-components, the multiplicity of the eigenvalue 0 of $L$ is the number of components of $G$. So $\mu_2 > 0$ if and only if $G$ is connected. The vector $\mathbf{1}$ is an eigenvector for $\mu_1 = 0$, so we may take $\mathbf{1}/\sqrt n$ as the first vector of an orthonormal basis of eigenvectors of $L$. The others span the space of the vectors orthogonal to $\mathbf{1}$. As in @eq:gmx-rayleigh-sum, with the order of the eigenvalues reversed, we get
 $$ \mu_2 = \min \left\{ \frac{\sum_{ij \in E} (x_i - x_j)^2}{\sum_i x_i^2} : \mathbf{x} \ne \mathbf{0}, \ \sum_i x_i = 0 \right\} , $$ {#eq:gmx-fiedler-min}
 and the minimum is reached exactly at the Fiedler vectors. A vector $\mathbf{x}$ orthogonal to $\mathbf{1}$ places the vertices on a line, and the quotient is small when the edges are short compared with the spread of the vertices.
@@ -25,7 +28,7 @@ The path $P_n$ is not regular. Its Laplacian eigenvalues are $2 - 2\cos(\pi j/n)
 
 ## Algebraic connectivity and vertex connectivity
 
-::: theorem thm:gmx-fiedler (Fiedler's bound)
+::: theorem thm:gmx-fiedler (Fiedler's bound) {lean="none: needs the algebraic connectivity and the vertex connectivity; the proof is long"}
 If $G$ is not a complete graph, then $\mu_2 \le \kappa(G)$.
 :::
 
@@ -42,7 +45,7 @@ For a set $X$ of vertices, let $e(X, \bar X)$ be the number of edges from $X$ to
 $$ h(G) = \min \left\{ \frac{e(X, \bar X)}{|X|} : 0 < |X| \le n/2 \right\} . $$
 A small $h(G)$ means a small cut that splits off a large part, a bottleneck. The [discrete Cheeger inequality]{.idx} compares $h(G)$ with $\mu_2$.
 
-::: theorem thm:gmx-cheeger (The discrete Cheeger inequality)
+::: theorem thm:gmx-cheeger (The discrete Cheeger inequality) {lean="none: the discrete Cheeger inequality is not in Mathlib; the proof is long"}
 For every graph $G$, $\mu_2 \le 2h(G)$. If $G$ is $k$-regular, then $h(G) \le \sqrt{2k\mu_2}$.
 :::
 

@@ -51,6 +51,9 @@ The last column of the table of @sec:cutel-hauptsatz gives the sizes $g_n$ of th
 In Lean with Mathlib, prove $\neg\neg(\neg\neg A \to A)$ (formula 16 of the twenty) with `itauto`, and print its axioms. Then write a proof term for it by hand, and check it with `#print axioms` as well. Run `itauto` on formula 20, $((A \to B) \to B) \to (B \to A) \to A$, and say why it fails.
 :::
 
+::: lean exr:cutel-lean-term
+:::
+
 ::: exercise exr:cutel-lk-tautology {level=2}
 1. Derive $(p \to q) \vee (q \to p)$ in LK by hand, with @alg:cutel-lk. Check with `seq -lk`.
 2. Show that LJ does not derive it, with `seq -prove` and @prop:cutel-disjunction.
@@ -83,7 +86,7 @@ In the proof of @lem:cutel-cut, write out these cases in full, and in each new c
 :::
 
 ::: exercise exr:cutel-gentzen1935 {level=4 source=gentzen1935}
-Gentzen's LJ has contraction as a rule. He did not prove the admissibility of the cut directly, but of a rule that he called *mix*: from $\Gamma \Rightarrow D$ and $\Delta \Rightarrow C$, where $D$ occurs in $\Delta$, the mix gives $\Gamma, \Delta^* \Rightarrow C$, where $\Delta^*$ is $\Delta$ with every copy of $D$ removed.
+Gentzen's LJ has contraction as a rule. He did not prove the admissibility of the cut directly, but of a rule that he called *mix*. From $\Gamma \Rightarrow D$ and $\Delta \Rightarrow C$, where $D$ occurs in $\Delta$, the mix gives $\Gamma, \Delta^* \Rightarrow C$, where $\Delta^*$ is $\Delta$ with every copy of $D$ removed.
 
 1. In a calculus with contraction as a rule, let the right premise of a cut end with a contraction of two copies of $D$. Push the cut above the contraction, and show that the measure of @lem:cutel-cut does not go down.
 2. Show that the mix has no such problem: a mix whose right premise ends with a contraction of $D$ becomes a mix with a lower right premise.

@@ -1,7 +1,7 @@
 ---
 title: Cây phẳng
 source: content/D2-combinatorics/12-lagrange-inversion/03-lgi-plane-trees.md
-source_hash: "0b367206"
+source_hash: "7dab18d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,16 @@ Một cây phẳng có một thứ tự trên các con của mỗi nút. [Thứ 
 **Từ Łukasiewicz** của một cây phẳng là dãy các số con của các nút của nó, theo thứ tự trước. Từ của một dãy các cây phẳng, tức là một [rừng phẳng]{.idx}, là phép ghép nối các từ của các cây của nó.
 :::
 
+::: lean def:lgi-lukasiewicz-word
+:::
+
 Một cây có $n$ nút có $n - 1$ cạnh, và mỗi cạnh nối một nút với cha của nó. Vậy các chữ của từ của nó có tổng $n - 1$. @fig:lgi-lukasiewicz cho thấy một cây có chín nút và từ $3\,0\,2\,0\,1\,0\,1\,1\,0$. Đọc từ từ bên trái, và ghi lại số $p_j$ các cây con còn phải đọc sau $j$ chữ. Lúc đầu $p_0 = 1$, là cả cây. Một chữ $c$ đọc một nút và mở ra $c$ cây con của nó, nên $p_j = p_{j-1} + c_j - 1$.
 
 ::: figure fig:lgi-lukasiewicz {fig=d2-lgi-lukasiewicz width=1.0}
 Một cây phẳng có chín nút, được đánh số theo thứ tự trước, và từ Łukasiewicz $3\,0\,2\,0\,1\,0\,1\,1\,0$ của nó. Bên phải là đường đi của các số $p_j$ các cây con còn phải đọc, từ $p_0 = 1$ đến $p_9 = 0$. Màu của một nút và của bước tương ứng cho biết số con của nút đó, và đường đi ở độ cao 1 trở lên cho đến bước cuối cùng.
 :::
 
-::: proposition prop:lgi-lukasiewicz (Từ của rừng)
+::: proposition prop:lgi-lukasiewicz (Từ của rừng) {lean="none: part 2 is the cycle lemma, long"}
 Cho $c_1, \dots, c_N$ là các số nguyên $c_i \ge 0$, cho $k \ge 1$, và cho $p_j = k + (c_1 - 1) + \dots + (c_j - 1)$.
 
 1. Từ $c_1 \cdots c_N$ là từ Łukasiewicz của một dãy gồm $k$ cây phẳng khi và chỉ khi $p_j > 0$ với $j < N$ và $p_N = 0$. Khi đó dãy cây là duy nhất.
@@ -43,7 +46,7 @@ Bảy phép quay của từ $0\,0\,2\,0\,1\,3\,0$, có các chữ với tổng 6
 
 ## Cây với số con cho trước
 
-::: theorem thm:lgi-plane-trees-degrees (Cây phẳng với bậc cho trước)
+::: theorem thm:lgi-plane-trees-degrees (Cây phẳng với bậc cho trước) {lean="none: rests on the cycle lemma"}
 Cho $n_0, n_1, n_2, \dots$ là các số nguyên $n_i \ge 0$, chỉ hữu hạn số khác không, với $N = \sum_i n_i$ và $\sum_i (1 - i) \, n_i = k \ge 1$. Số các dãy gồm $k$ cây phẳng có $n_i$ nút với $i$ con, với mỗi $i$, là
 $$ \frac{k}{N} \binom{N}{n_0, n_1, n_2, \dots} = \frac{k}{N} \cdot \frac{N!}{n_0! \, n_1! \, n_2! \cdots} . $$ {#eq:lgi-degrees}
 Với $k = 1$, nó đếm các cây phẳng có $N$ nút và $n_i$ nút với $i$ con.
@@ -82,9 +85,12 @@ Với $m \ge 1$ và $n \ge 0$, **số Fuss-Catalan** là
 $$ C^{(m)}_n = \frac{1}{(m - 1) n + 1} \binom{mn}{n} . $$
 :::
 
+::: lean def:lgi-fuss-catalan
+:::
+
 Với $m = 2$, đây là các số Catalan $C_n$, và với $m = 3$, chúng là $1, 1, 3, 12, 55, 273, \dots$.
 
-::: theorem thm:lgi-fuss-catalan (Đếm các cây m-phân)
+::: theorem thm:lgi-fuss-catalan (Đếm các cây m-phân) {lean="none: rests on the plane tree count"}
 Số các cây $m$-phân có $n$ nút trong là $C^{(m)}_n$.
 :::
 

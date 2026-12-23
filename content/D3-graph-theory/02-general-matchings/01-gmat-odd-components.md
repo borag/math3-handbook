@@ -26,6 +26,9 @@ $$ \operatorname{def}(G) = \max_{S \subseteq V(G)} \bigl( \operatorname{odd}(G -
 where $S$ runs over all sets of vertices, the empty set included.
 :::
 
+::: lean def:gmat-deficiency
+:::
+
 The empty set gives $\operatorname{def}(G) \ge \operatorname{odd}(G) \ge 0$. Tutte's condition says that $\operatorname{def}(G) = 0$.
 
 ::: proposition prop:gmat-deficiency-parity (The deficiency bound)
@@ -39,6 +42,9 @@ Let $G$ have $n$ vertices, and let $S$ be a set of vertices.
 The vertex count is $n = \lvert S \rvert + \sum_K \lvert K \rvert$, summed over the components $K$ of $G - S$. Modulo 2 the sum is $\operatorname{odd}(G - S)$, and $\lvert S \rvert \equiv -\lvert S \rvert$. This gives the first part.
 
 Let $M$ be a matching. If an odd component $K$ is covered by edges of $M$ inside $K$, then $\lvert K \rvert$ is even. So each odd component has a vertex that is free or matched to a vertex outside $K$. That vertex lies in $S$, since no edge joins two components of $G - S$. At most $\lvert S \rvert$ odd components get a partner in $S$, so at least $\operatorname{odd}(G - S) - \lvert S \rvert$ of them contain a free vertex. A matching covers $2\lvert M \rvert$ vertices, so $2\lvert M \rvert \le n - \operatorname{def}_G(S)$ for every $S$.
+:::
+
+::: lean prop:gmat-deficiency-parity
 :::
 
 ::: example

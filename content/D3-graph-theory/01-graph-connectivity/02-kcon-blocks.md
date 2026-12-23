@@ -10,10 +10,16 @@ The vertices whose removal disconnects a graph cut it into better connected piec
 A vertex $v$ of a graph $G$ is a **cut vertex** when $G - v$ has more components than $G$.
 :::
 
+::: lean def:kcon-cut-vertex
+:::
+
 A cut vertex is the vertex form of a [[bridge|bridge]] (@def:bridge). If $uv$ is a bridge and $\deg u \ge 2$, then $u$ is a cut vertex, but two triangles with a common vertex have a cut vertex and no bridge.
 
 ::: definition def:kcon-block (Block)
 A **block** of a graph $G$ is a maximal connected subgraph $B$ of $G$ that has no cut vertex of its own. Maximal means that no larger connected subgraph of $G$ without a cut vertex contains $B$.
+:::
+
+::: lean def:kcon-block
 :::
 
 A block with at least three vertices is 2-connected, a block with two vertices is a bridge, and a block with one vertex is an isolated vertex. @fig:kcon-blocks shows a graph with five blocks.
@@ -24,7 +30,7 @@ A graph with twelve vertices and five blocks: the triangle $B_1$, the 2-connecte
 
 Each edge lies in a block, and the next proposition shows that this block is unique.
 
-::: proposition prop:kcon-blocks-meet (Two blocks meet in at most one vertex)
+::: proposition prop:kcon-blocks-meet (Two blocks meet in at most one vertex) {lean="none: Mathlib has no blocks of a graph; a block library over subgraphs is a long proof"}
 Two different blocks $B_1$ and $B_2$ of $G$ share at most one vertex. If they share a vertex $v$, then $v$ is a cut vertex of $G$. Conversely, each cut vertex of $G$ lies in at least two blocks.
 :::
 
@@ -44,7 +50,10 @@ For the converse, let $v$ be a cut vertex, and let $x$ and $y$ be neighbours of 
 The **block-cutvertex tree** of a graph $G$ is the bipartite graph on the blocks and the cut vertices of $G$, with an edge between a block $B$ and a cut vertex $c$ when $c \in B$.
 :::
 
-::: theorem thm:kcon-block-tree (The blocks form a tree)
+::: lean def:kcon-block-graph
+:::
+
+::: theorem thm:kcon-block-tree (The blocks form a tree) {lean="none: Mathlib has no blocks and no block-cutvertex graph; the tree proof is long"}
 If $G$ is connected, its block-cutvertex graph is a [[tree|tree]].
 :::
 
@@ -64,7 +73,7 @@ D1 found the bridges with one [[depth-first-search|depth-first search]] (@alg:df
 $$ \mathrm{low}(u) = \min\bigl( \{\mathrm{pre}(u)\} \cup \{\mathrm{pre}(w) : uw \text{ a back edge up}\} \cup \{\mathrm{low}(v) : v \text{ a child of } u\} \bigr) , $$ {#eq:kcon-low}
 so the search computes it at the end of the visit of $u$.
 
-::: proposition prop:kcon-lowpoint (The low-point test)
+::: proposition prop:kcon-lowpoint (The low-point test) {lean="none: a statement about a run of depth-first search, and Mathlib has no model of this algorithm"}
 Run depth-first search on a connected graph from the root $r$. Then:
 
 1. the root $r$ is a cut vertex if and only if it has at least two children;

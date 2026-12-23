@@ -1,7 +1,7 @@
 ---
 title: Nghịch thế và mã Lehmer
 source: content/D2-combinatorics/03-permutation-statistics/02-pst-inversions.md
-source_hash: "823c96a8"
+source_hash: "bb26a9df"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một nghịch thế là một cặp phần tử đứng sai thứ tự. A1 đ�
 
 ::: definition def:pst-inversion (Nghịch thế)
 Một **nghịch thế** của một hoán vị $w = w_1 \cdots w_n$ là một cặp vị trí $(i, j)$ với $i < j$ và $w_i > w_j$. Ta viết $\operatorname{inv}(w)$ cho số nghịch thế của $w$.
+:::
+
+::: lean def:pst-inversion
 :::
 
 Hoán vị đồng nhất không có nghịch thế nào. Hoán vị $n (n - 1) \cdots 1$ có cả $\binom{n}{2}$ cặp là nghịch thế, và nó là hoán vị duy nhất có nhiều đến thế. @fig:pst-inversion-diagram cho thấy hai hình ảnh về các nghịch thế của $w = 35142$. Trong đồ thị điểm của $w$, mỗi nghịch thế là một cặp chấm với chấm bên trái cao hơn. Trong các sợi dây từ vị trí đến giá trị, mỗi nghịch thế là một chỗ cắt nhau, như trong A1 (@def:permutation-sign).
@@ -35,6 +38,9 @@ Nếu $a$ và $b$ nằm trong cùng một chu trình của $w$, viết nó là $
 Mọi $w$ đều nhận được từ hoán vị đồng nhất bằng các phép đổi chỗ hai phần tử, chẳng hạn bằng một phép sắp xếp. Cả hai vế của đẳng thức thứ hai đều bằng 1 tại hoán vị đồng nhất, và cả hai đều đổi dấu sau mỗi phép đổi chỗ. Vậy chúng bằng nhau với mọi $w$.
 :::
 
+::: lean prop:pst-sign-inversions
+:::
+
 Mệnh đề nói rằng dấu của $w$ là tính chẵn lẻ của $n$ trừ số chu trình, nên một chu trình độ dài $\ell$ đóng góp $(-1)^{\ell - 1}$. Với $w = 35142$ các chu trình là $(1 \; 3)(2 \; 5)(4)$, và $5 - 3 = 2$ cùng $\operatorname{inv}(w) = 6$ đều chẵn.
 
 ## Mã Lehmer
@@ -43,11 +49,14 @@ Mệnh đề nói rằng dấu của $w$ là tính chẵn lẻ của $n$ trừ s
 **Mã Lehmer** của $w \in S_n$ là dãy $L(w) = (c_1, \dots, c_n)$ trong đó $c_i$ là số vị trí $j > i$ với $w_j < w_i$.
 :::
 
+::: lean def:pst-lehmer-code
+:::
+
 Vậy $c_i$ đếm các nghịch thế có đầu trái tại vị trí $i$, và
 $$ \operatorname{inv}(w) = c_1 + c_2 + \dots + c_n . $$ {#eq:pst-inv-code}
 Có $n - i$ vị trí sau $i$, nên $0 \le c_i \le n - i$. Với $w = 35142$ mã là $(2, 3, 0, 1, 0)$: sau số 3 là các phần tử nhỏ hơn 1 và 2, sau số 5 là 1, 4 và 2, và cứ thế.
 
-::: proposition prop:pst-lehmer-bijection (Mã Lehmer là một song ánh)
+::: proposition prop:pst-lehmer-bijection (Mã Lehmer là một song ánh) {lean="none: no Lehmer code in Mathlib; injectivity is a long proof"}
 Ánh xạ $w \mapsto L(w)$ là một song ánh từ $S_n$ đến tập các dãy số nguyên $(c_1, \dots, c_n)$ với $0 \le c_i \le n - i$.
 :::
 
@@ -88,7 +97,7 @@ tức là viết thứ hạng trong [hệ đếm giai thừa]{.idx}. Phép thử
 
 ## Đa thức sinh
 
-::: theorem thm:pst-inversion-gf (Đa thức nghịch thế)
+::: theorem thm:pst-inversion-gf (Đa thức nghịch thế) {lean="none: needs the insertion bijection on `Perm (Fin n)`"}
 Với mỗi $n \ge 1$,
 $$ \sum_{w \in S_n} q^{\operatorname{inv}(w)} = (1)(1 + q)(1 + q + q^2) \cdots (1 + q + \dots + q^{n-1}) . $$ {#eq:pst-inversion-gf}
 :::

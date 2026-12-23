@@ -10,7 +10,7 @@ Let $A(x)$ be a formal power series with the constant term 0. Then $A^k$ has no 
 $$ \exp A = \sum_{k \ge 0} \frac{A^k}{k!} , \qquad \log \frac{1}{1 - A} = \sum_{k \ge 1} \frac{A^k}{k} $$ {#eq:smb-exp-log}
 are formal power series, and the coefficient of $x^n$ in each is a finite sum over $k \le n$. For $A = x$ the first is the series $E(x)$ of @prop:gf-exp-add.
 
-::: lemma lem:smb-exp-log (Rules for exp and log)
+::: lemma lem:smb-exp-log (Rules for exp and log) {lean="none: needs `exp` and `log` of power series under `subst`; `log` is not in Mathlib"}
 Let $A$ and $B$ be formal power series with the constant term 0.
 
 1. $\exp(A + B) = \exp A \cdot \exp B$.
@@ -30,13 +30,16 @@ Let $A$ and $B$ be formal power series with the constant term 0.
 Let $\mathcal{B}$ be a class with $b_0 = 0$. The **multiset construction** $\operatorname{MSET}(\mathcal{B})$ is the class of the finite multisets of objects of $\mathcal{B}$. Such a multiset is a choice of a multiplicity $m_\beta \ge 0$ for each $\beta \in \mathcal{B}$, with only finitely many $m_\beta \ne 0$, and its size is $\sum_\beta m_\beta \lvert \beta \rvert$.
 :::
 
+::: lean def:smb-multiset
+:::
+
 A multiset is a [[multiset-selection|multiset]] in the sense of D1, a collection in which an object may repeat and the order does not count. @fig:smb-multiset shows a multiset of trees.
 
 ::: figure fig:smb-multiset {fig=d2-smb-multiset width=0.85}
 A multiset of size 10 from a class of rooted trees, with the size the number of vertices. The trees are grouped by kind, each kind in its own colour, with its multiplicity $m_\beta$ under the group. Each kind $\beta$ gives the factor $1/(1 - x^{\lvert \beta \rvert})$ of @eq:smb-multiset, and the multiset takes the term $x^{m_\beta \lvert \beta \rvert}$ from it.
 :::
 
-::: theorem thm:smb-multiset (The multiset construction)
+::: theorem thm:smb-multiset (The multiset construction) {lean="none: needs Euler products over an infinite class, and `exp`/`log`"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then $\operatorname{MSET}(\mathcal{B})$ is a class, and its generating function is
 $$ \operatorname{MSET}(\mathcal{B})(x) = \prod_{n \ge 1} \frac{1}{(1 - x^n)^{b_n}} = \exp \Bigl( \sum_{k \ge 1} \frac{B(x^k)}{k} \Bigr) . $$ {#eq:smb-multiset}
 :::
@@ -53,7 +56,7 @@ which agrees with $\sum_k B(x^k)/k$ up to $x^N$.
 
 The series on the right of @eq:smb-multiset is the [Pólya exponential]{.idx} of $B$. It is not $\exp B(x)$. The terms with $k \ge 2$ correct for the repeated objects, and Chapter 8 shows that the plain series $\exp B(x)$ counts sets of labelled objects. The integer partitions are the first example.
 
-::: corollary cor:smb-partitions-again (Partitions as multisets)
+::: corollary cor:smb-partitions-again (Partitions as multisets) {lean="none: rests on the log derivative of the Euler product"}
 Let $\mathcal{I}$ be the class of the positive integers. Then $\operatorname{MSET}(\mathcal{I})$ is the class of the integer partitions, and its series is Euler's product @eq:gf-euler-product. Moreover
 $$ n \, p(n) = \sum_{k=1}^{n} \sigma(k) \, p(n - k) \qquad (n \ge 1) , $$ {#eq:smb-sigma-recurrence}
 where $\sigma(k)$ is the sum of the divisors of $k$.
@@ -96,11 +99,17 @@ return eulerTransform(c) // n a_n = c_1 a_{n-1} + ... + c_n a_0
 Let $\mathcal{B}$ be a class with $b_0 = 0$. The **powerset construction** $\operatorname{PSET}(\mathcal{B})$ is the class of the finite subsets of $\mathcal{B}$, with the size of a subset the sum of the sizes of its elements.
 :::
 
+::: lean def:smb-powerset
+:::
+
 A subset is a multiset with each $m_\beta \in \{0, 1\}$. So the factor of $\beta$ is $1 + x^{\lvert \beta \rvert}$, and the same proof gives the next theorem, as @exr:smb-powerset-proof asks you to check.
 
 ::: theorem thm:smb-powerset (The powerset construction)
 Let $\mathcal{B}$ be a class with $b_0 = 0$. Then
 $$ \operatorname{PSET}(\mathcal{B})(x) = \prod_{n \ge 1} (1 + x^n)^{b_n} = \exp \Bigl( \sum_{k \ge 1} \frac{(-1)^{k-1}}{k} B(x^k) \Bigr) . $$ {#eq:smb-powerset}
+:::
+
+::: lean thm:smb-powerset
 :::
 
 For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the partitions into distinct parts, @eq:gf-distinct-product. With the dictionary, Euler's theorem that odd parts and distinct parts give the same count (@thm:odd-equals-distinct) says that $\operatorname{MSET}$ of the odd integers and $\operatorname{PSET}$ of all integers are isomorphic classes.
@@ -111,7 +120,10 @@ For $\mathcal{B} = \mathcal{I}$ this is the series $\prod_n (1 + x^n)$ of the pa
 Let $\mathcal{B}$ be a class with $b_0 = 0$. A cycle of $\mathcal{B}$ is a sequence $(\beta_1, \dots, \beta_k)$ with $k \ge 1$ up to rotation: the sequences $(\beta_1, \dots, \beta_k)$ and $(\beta_{j+1}, \dots, \beta_k, \beta_1, \dots, \beta_j)$ give the same cycle. The **cycle construction** $\operatorname{CYC}(\mathcal{B})$ is the class of these cycles, with the size of the sequence.
 :::
 
-::: theorem thm:smb-cycle (The cycle construction)
+::: lean def:smb-cycle
+:::
+
+::: theorem thm:smb-cycle (The cycle construction) {lean="none: needs `log` of power series and the Möbius computation"}
 Let $\mathcal{B}$ be a class with $b_0 = 0$, and let $\varphi$ be Euler's function. Then
 $$ \operatorname{CYC}(\mathcal{B})(x) = \sum_{k \ge 1} \frac{\varphi(k)}{k} \log \frac{1}{1 - B(x^k)} . $$ {#eq:smb-cycle}
 :::

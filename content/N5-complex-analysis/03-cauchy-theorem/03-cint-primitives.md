@@ -10,6 +10,9 @@ On an interval, every continuous function has an [[antiderivative]], and its int
 Let $U \subseteq \mathbb{C}$ be open, and let $f \colon U \to \mathbb{C}$ be continuous. A **primitive** of $f$ on $U$ is a holomorphic function $F \colon U \to \mathbb{C}$ with $F' = f$ on $U$.
 :::
 
+::: lean def:cint-primitive
+:::
+
 On a region, two primitives of $f$ differ by a constant, since their difference has the derivative $0$ (@thm:hol-zero-derivative). Each polynomial has a primitive on $\mathbb{C}$, and so does each power series inside its disc of convergence, by termwise integration (@thm:cps-holomorphic). For an integer $n \ne -1$, the function $z^{n+1}/(n+1)$ is a primitive of $z^n$, on $\mathbb{C}$ for $n \ge 0$ and on $\mathbb{C} \setminus \{0\}$ for $n \le -2$. A branch of the logarithm on a region is a primitive of $1/z$ there (@def:cps-branch-log).
 
 ::: theorem thm:cint-primitive-integral (Integrals of derivatives)
@@ -22,6 +25,9 @@ In particular $\oint_\gamma f(z) \, dz = 0$ for each closed curve $\gamma$ in $U
 On a piece $[t_{j-1}, t_j]$ where $\gamma$ is of class $C^1$, the chain rule gives $\frac{d}{dt} F(\gamma(t)) = f(\gamma(t)) \gamma'(t)$. The fundamental theorem of calculus, applied to the real and imaginary parts, gives
 $$ \int_{t_{j-1}}^{t_j} f(\gamma(t)) \, \gamma'(t) \, dt = F(\gamma(t_j)) - F(\gamma(t_{j-1})) . $$
 The sum over $j$ telescopes to $F(\gamma(b)) - F(\gamma(a))$.
+:::
+
+::: lean thm:cint-primitive-integral
 :::
 
 This is the gradient theorem of N2 (@thm:gradient-theorem) in complex form. With it, the integral of $z^2$ along any curve from $0$ to $1 + i$ is $\frac{(1 + i)^3}{3} = \frac{-2 + 2i}{3}$.
@@ -44,6 +50,9 @@ Then $F'(z) = f(z)$.
 Since $\int_{[z, z+h]} dw = h$, we have $f(z) h = \int_{[z, z + h]} f(z) \, dw$. So
 $$ \Big| \frac{F(z + h) - F(z)}{h} - f(z) \Big| = \frac{1}{|h|} \Big| \int_{[z, z + h]} \big( f(w) - f(z) \big) \, dw \Big| \le \max_{w \in [z, z + h]} |f(w) - f(z)| , $$
 by the length estimate on the segment of length $|h|$. The right side tends to $0$ as $h \to 0$, since $f$ is continuous at $z$.
+:::
+
+::: lean lem:cint-derivative-integral
 :::
 
 ::: theorem thm:cint-primitive-exists (Existence of primitives)
@@ -72,6 +81,9 @@ Let $U$ be open and star-shaped about $c$, and let $f$ be continuous on $U$. Sup
 Let $z \in U$ and $D(z, \delta) \subseteq U$, and let $|h| < \delta$. The triangle $T$ with the vertices $c$, $z$ and $z + h$ lies in $U$. Each of its points lies on a segment from $c$ to a point of $[z, z + h]$, and $U$ contains these segments. The boundary $[c, z, z + h, c]$ has the integral $0$, so
 $$ F(z + h) = \int_{[c, z + h]} f = \int_{[c, z]} f + \int_{[z, z + h]} f = F(z) + \int_{[z, z + h]} f . $$
 By @lem:cint-derivative-integral, $F'(z) = f(z)$.
+:::
+
+::: lean cor:cint-primitive-star
 :::
 
 ::: check chk:cint-primitives

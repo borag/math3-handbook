@@ -1,12 +1,12 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "552d7275"
+source_hash: "aa1d306a"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ affine của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ affine này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
+Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của không gian theo những mức khác nhau. Nhưng gần một điểm $\mathbf{c}$, một ánh xạ $\boldsymbol{\Phi}$ thuộc lớp $C^1$ gần với xấp xỉ afin của nó $\mathbf{u} \mapsto \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(\mathbf{u} - \mathbf{c})$, và theo @thm:linear-change-volume ánh xạ afin này nhân thể tích với $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$. Vậy một hình lập phương nhỏ gần $\mathbf{c}$ biến thành một tập cong nhỏ có thể tích xấp xỉ $|\det J_{\boldsymbol{\Phi}}(\mathbf{c})|$ lần thể tích của hình lập phương. Cắt một miền thành các hình lập phương nhỏ, cộng lại, và thừa số $|\det J_{\boldsymbol{\Phi}}|$ đi vào tích phân. Mục này làm cho lập luận đó chính xác.
 
 ## Vi phôi
 
@@ -45,7 +45,7 @@ Với $n = 1$ và một hàm $\varphi$ tăng trên $[a, b]$, @eq:cov-formula là
 Chứng minh dựa trên một ước lượng: một hình lập phương nhỏ biến thành một tập nằm trong một bản phóng to một chút của hình bình hành của đạo hàm. @fig:cov-small-box-image cho thấy một hình lập phương và ảnh của nó.
 
 ::: figure fig:cov-small-box-image {fig=n2-small-box-image width=0.9}
-Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ affine tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
+Ánh xạ $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) Hình vuông $C = [1, 1.4] \times [0.4, 0.8]$ với tâm $\mathbf{c} = (1.2, 0.6)$, được cắt thành 16 hình vuông nhỏ. (b) Ảnh $\boldsymbol{\Phi}(C)$ được giới hạn bởi bốn cung parabol, và các hình vuông nhỏ biến thành các tập cong nhỏ. Hình bình hành nét đứt là $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, ảnh qua xấp xỉ afin tại $\mathbf{c}$. Diện tích của nó là $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, và diện tích của $\boldsymbol{\Phi}(C)$ là $1.169$. Với các hình vuông nhỏ hơn, hai tập khớp nhau tốt hơn.
 :::
 
 ::: lemma lem:cov-near-parallelogram (Hình lập phương nhỏ biến thành gần hình bình hành)
@@ -86,7 +86,7 @@ Chứng minh trên là đầy đủ, trừ một điểm mà ta chỉ phác họ
 
 ## Những cạnh không quan trọng
 
-Tọa độ cực biến hình chữ nhật $[0, R] \times [0, 2\pi]$ lên hình tròn bán kính $R$, nhưng ánh xạ này không phải là vi phôi: toàn bộ cạnh $r = 0$ biến thành gốc tọa độ, và các cạnh $\theta = 0$ và $\theta = 2\pi$ biến thành cùng một đoạn thẳng. Những điểm xấu này nằm trên cạnh của hình chữ nhật, một tập có thể tích không, và chúng không gây hại.
+Tọa độ cực biến hình chữ nhật $[0, R] \times [0, 2\pi]$ lên hình tròn bán kính $R$, nhưng ánh xạ này không phải là vi phôi. Toàn bộ cạnh $r = 0$ biến thành gốc tọa độ, và các cạnh $\theta = 0$ và $\theta = 2\pi$ biến thành cùng một đoạn thẳng. Những điểm xấu này nằm trên cạnh của hình chữ nhật, một tập có thể tích không, và chúng không gây hại.
 
 ::: corollary cor:cov-boundary (Đổi biến với một cạnh xấu)
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$, và cho $D \subseteq U$ compact và đo được Jordan. Giả sử $\boldsymbol{\Phi}$ là đơn ánh trên phần trong của $D$ và $\det J_{\boldsymbol{\Phi}} \ne 0$ ở đó. Khi đó $\boldsymbol{\Phi}(D)$ đo được Jordan, và @eq:cov-formula đúng với mỗi $f$ liên tục trên $\boldsymbol{\Phi}(D)$.

@@ -1,7 +1,7 @@
 ---
 title: Công thức là kiểu
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "a739442d"
+source_hash: "c0de6096"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {
 Một hạng thức chứng minh của $A$ trong ngữ cảnh $\Gamma$ là một hạng thức $M$ với $\Gamma \vdash M : A$.
 :::
 
+::: lean def:cuho-proof-term
+:::
+
 Ngữ cảnh $\Gamma$ là một danh sách các biến khác nhau với các công thức, như trong @def:stlc-context. Một hạng thức trong đó chỉ có $\lambda$ và phép áp dụng xuất hiện là một hạng thức của mảnh kéo theo; phần còn lại của mục này nói về các hạng thức này, và @sec:cuho-connectives xét các hạng thức khác. Vì mỗi cách dựng hạng thức có một quy tắc định kiểu, mỗi hạng thức có nhiều nhất một kiểu trong một ngữ cảnh cho trước, và phép suy dẫn của $\Gamma \vdash M : A$ được xác định bởi $M$, như với @prop:stlc-unique-type.
 
 ## Từ phép suy dẫn tới hạng thức và ngược lại
@@ -41,7 +44,7 @@ Ngữ cảnh $\Gamma$ là một danh sách các biến khác nhau với các cô
 4. Với các quy tắc khác, dùng cách dựng hạng thức mà bảng trong @sec:cuho-connectives cho, theo cùng cách.
 5. Nếu $D$ dùng RAA, thất bại: phép suy dẫn không phải là trực giác.
 
-Ánh xạ ngược lại, từ một hạng thức chứng minh $M$ với $\Delta \vdash M : A$ tới một phép suy dẫn, gán cho các biến của $\Delta$ các nhãn $1, 2, \dots$ theo thứ tự và cho mỗi $\lambda$ nhãn tự do kế tiếp, từ ngoài vào trong, và đảo ngược các bước 1 tới 4.
+Ánh xạ ngược lại đi từ một hạng thức chứng minh $M$ với $\Delta \vdash M : A$ tới một phép suy dẫn. Nó gán cho các biến của $\Delta$ các nhãn $1, 2, \dots$ theo thứ tự và cho mỗi $\lambda$ nhãn tự do kế tiếp, từ ngoài vào trong, và đảo ngược các bước 1 tới 4.
 :::
 
 Hàm `Extract` của gói là ánh xạ thứ nhất.
@@ -161,9 +164,12 @@ Hạng thức nói chứng minh trong một dòng: cho $x_3 : p \to q$, $x_2 : \
 :::
 
 ::: proof
-Phần 1 chứng minh bằng quy nạp theo $D$, và ta cho các trường hợp của phép kéo theo. Nếu $D$ là một giả thiết của $B$, thì $M$ là một biến mà $\Delta$ gán kiểu $B$, và quy tắc var suy dẫn ra $\Delta \vdash M : B$. Nếu $D$ kết thúc bằng ${\to}\mathrm{I}^{n}$ với kết luận $B \to C$, thì phép suy dẫn tiền đề $D_1$ của $C$ có hạng thức $M_1$ với $\Delta_1 \vdash M_1 : C$ theo giả thiết quy nạp, trong đó $\Delta_1$ liệt kê các giả thiết mở của $D_1$. Các giả thiết mở có nhãn $n$ của nó có công thức $B$ theo điều kiện phụ của ${\to}\mathrm{I}$, nên $\Delta_1$ là $\Delta$ với $x_n : B$ được thêm vào (hoặc chính $\Delta$, nếu $D_1$ không có giả thiết như thế, và khi đó phép làm yếu, @prop:stlc-weakening, thêm nó vào). Quy tắc ${\to}\mathrm{I}$ cho $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. Nếu $D$ kết thúc bằng ${\to}\mathrm{E}$, hai phép suy dẫn tiền đề cho $\Delta_1 \vdash M_1 : B \to C$ và $\Delta_2 \vdash M_2 : B$, cả hai ngữ cảnh là các phần của $\Delta$, và phép làm yếu cùng ${\to}\mathrm{E}$ cho $\Delta \vdash M_1 M_2 : C$. Bước gán cho hai giả thiết mở có công thức khác nhau các biến khác nhau giữ cho $\Delta$ là một ngữ cảnh.
+Phần 1 chứng minh bằng quy nạp theo $D$, và ta cho các trường hợp của phép kéo theo. Nếu $D$ là một giả thiết của $B$, thì $M$ là một biến mà $\Delta$ gán kiểu $B$, và quy tắc var suy dẫn ra $\Delta \vdash M : B$. Nếu $D$ kết thúc bằng ${\to}\mathrm{I}^{n}$ với kết luận $B \to C$, thì phép suy dẫn tiền đề $D_1$ của $C$ có hạng thức $M_1$ với $\Delta_1 \vdash M_1 : C$ theo giả thiết quy nạp, trong đó $\Delta_1$ liệt kê các giả thiết mở của $D_1$. Các giả thiết mở có nhãn $n$ của nó có công thức $B$ theo điều kiện phụ của ${\to}\mathrm{I}$. Do đó $\Delta_1$ là $\Delta$ với $x_n : B$ được thêm vào (hoặc chính $\Delta$, nếu $D_1$ không có giả thiết như thế, và khi đó phép làm yếu, @prop:stlc-weakening, thêm nó vào). Quy tắc ${\to}\mathrm{I}$ cho $\Delta \vdash \lambda x_n{:}B.M_1 : B \to C$. Nếu $D$ kết thúc bằng ${\to}\mathrm{E}$, hai phép suy dẫn tiền đề cho $\Delta_1 \vdash M_1 : B \to C$ và $\Delta_2 \vdash M_2 : B$, cả hai ngữ cảnh là các phần của $\Delta$, và phép làm yếu cùng ${\to}\mathrm{E}$ cho $\Delta \vdash M_1 M_2 : C$. Bước gán cho hai giả thiết mở có công thức khác nhau các biến khác nhau giữ cho $\Delta$ là một ngữ cảnh.
 
-Phần 2 chứng minh bằng quy nạp theo phép suy dẫn của $\Delta \vdash M : A$, và mỗi quy tắc định kiểu trở thành quy tắc logic cùng tên: var thành một lá với nhãn của biến, ${\to}\mathrm{I}$ cho $\lambda x{:}B.M_1$ thành quy tắc ${\to}\mathrm{I}$ với nhãn của $x$, quy tắc này rút bỏ các lá của $x$ và không lá nào khác, vì nhãn của các biến khác nhau thì khác nhau, và ${\to}\mathrm{E}$ thành quy tắc ${\to}\mathrm{E}$. Phần 3 đúng vì mỗi bước của một ánh xạ hoàn tác một bước của ánh xạ kia.
+Phần 2 chứng minh bằng quy nạp theo phép suy dẫn của $\Delta \vdash M : A$, và mỗi quy tắc định kiểu trở thành quy tắc logic cùng tên. Quy tắc var trở thành một lá với nhãn của biến, và ${\to}\mathrm{E}$ trở thành quy tắc ${\to}\mathrm{E}$. Quy tắc ${\to}\mathrm{I}$ cho $\lambda x{:}B.M_1$ trở thành quy tắc ${\to}\mathrm{I}$ với nhãn của $x$, quy tắc này rút bỏ các lá của $x$ và không lá nào khác, vì nhãn của các biến khác nhau thì khác nhau. Phần 3 đúng vì mỗi bước của một ánh xạ hoàn tác một bước của ánh xạ kia.
+:::
+
+::: lean prop:cuho-proof-to-term
 :::
 
 ::: theorem thm:cuho-curry-howard (Tương ứng Curry-Howard)
@@ -172,6 +178,9 @@ Cho $\Gamma = B_1, \dots, B_k$ là các công thức. Khi đó $\Gamma \vdash_{\
 
 ::: proof
 Nếu $\Gamma \vdash_{\mathrm{i}} A$, lấy một phép suy dẫn trực giác $D$ của $A$ với các giả thiết mở trong $\Gamma$. Phần 1 của @prop:cuho-proof-to-term cho $\Delta \vdash M : A$ với các công thức của $\Delta$ nằm trong $\Gamma$. Thay mỗi biến của $\Delta$ có công thức $B_i$ bằng $x_i$; hai biến có cùng công thức trở thành một, điều này giữ nguyên kiểu của $M$. Phép làm yếu thêm các $x_i$ không xuất hiện. Ngược lại, phần 2 biến một hạng thức thành một phép suy dẫn trực giác của $A$ mà các giả thiết mở của nó có công thức nằm trong số $B_1, \dots, B_k$.
+:::
+
+::: lean thm:cuho-curry-howard
 :::
 
 Sự tương ứng đúng cho mỗi phép nối: @sec:cuho-connectives cho các trường hợp của chứng minh cho $\wedge$, $\vee$ và $\bot$. Đó là **tương ứng Curry-Howard**: các công thức là các kiểu, các phép suy dẫn trực giác là các hạng thức chứng minh, và các công thức suy dẫn được là các kiểu có hạng thức đóng.
