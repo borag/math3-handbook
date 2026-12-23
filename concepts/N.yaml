@@ -13207,6 +13207,7 @@
   term:
     en: measure-preserving map
     vi: ánh xạ bảo toàn độ đo
+    tr: ölçü koruyan dönüşüm
   forms:
     en: [measure-preserving maps, measure-preserving transformation]
     vi: [phép biến đổi bảo toàn độ đo, các ánh xạ bảo toàn độ đo]
@@ -13217,6 +13218,7 @@
   term:
     en: measure-preserving system
     vi: hệ bảo toàn độ đo
+    tr: ölçü koruyan sistem
   forms:
     en: [measure-preserving systems]
     vi: [các hệ bảo toàn độ đo]
@@ -13227,6 +13229,7 @@
   term:
     en: standard probability space
     vi: không gian xác suất chuẩn
+    tr: standart olasılık uzayı
   forms:
     en: [standard probability spaces, Lebesgue-Rokhlin space]
     vi: [không gian Lebesgue-Rokhlin]
@@ -13237,6 +13240,7 @@
   term:
     en: toral endomorphism
     vi: tự đồng cấu của xuyến
+    tr: simidin endomorfizması
   forms:
     en: [toral endomorphisms]
     vi: [các tự đồng cấu của xuyến]
@@ -13247,6 +13251,7 @@
   term:
     en: Bernoulli shift
     vi: phép dịch Bernoulli
+    tr: Bernoulli kaydırması
   forms:
     en: [Bernoulli shifts]
     vi: [các phép dịch Bernoulli]
@@ -13257,6 +13262,7 @@
   term:
     en: Markov shift
     vi: phép dịch Markov
+    tr: Markov kaydırması
   forms:
     en: [Markov shifts]
     vi: [các phép dịch Markov]
@@ -13267,6 +13273,7 @@
   term:
     en: transfer operator
     vi: toán tử chuyển
+    tr: aktarma operatörü
   forms:
     en: [transfer operators, Perron-Frobenius operator, Ruelle operator]
     vi: [các toán tử chuyển, toán tử Perron-Frobenius, toán tử Ruelle]
@@ -13277,6 +13284,7 @@
   term:
     en: skew product
     vi: tích lệch
+    tr: çarpık çarpım
   forms:
     en: [skew products]
     vi: [các tích lệch]
@@ -13287,6 +13295,7 @@
   term:
     en: factor of a system
     vi: nhân tử của một hệ
+    tr: sistemin çarpanı
   forms:
     en: [factors of a system]
     vi: [các nhân tử của một hệ]
@@ -13297,6 +13306,7 @@
   term:
     en: natural extension
     vi: mở rộng tự nhiên
+    tr: doğal genişleme
   forms:
     en: [natural extensions]
     vi: [các mở rộng tự nhiên]
@@ -13307,6 +13317,7 @@
   term:
     en: Koopman operator
     vi: toán tử Koopman
+    tr: Koopman operatörü
   forms:
     en: [Koopman operators]
     vi: [các toán tử Koopman]
@@ -13317,6 +13328,7 @@
   term:
     en: ergodic system
     vi: hệ ergodic
+    tr: ergodik sistem
   forms:
     en: [ergodic systems, ergodic transformation]
     vi: [các hệ ergodic, phép biến đổi ergodic]
@@ -13327,6 +13339,7 @@
   term:
     en: Ulam's method
     vi: phương pháp Ulam
+    tr: Ulam yöntemi
   forms:
     en: [method of Ulam]
     vi: [phương pháp của Ulam]
@@ -13337,6 +13350,7 @@
   term:
     en: return time to a set
     vi: thời gian quay lại một tập
+    tr: kümeye dönüş zamanı
   forms:
     en: [return times to a set]
     vi: [các thời gian quay lại một tập]
@@ -13347,6 +13361,7 @@
   term:
     en: induced transformation
     vi: phép biến đổi cảm sinh
+    tr: indüklenmiş dönüşüm
   forms:
     en: [induced transformations]
     vi: [các phép biến đổi cảm sinh]
@@ -13357,6 +13372,7 @@
   term:
     en: Kac's return time theorem
     vi: định lý Kac về thời gian quay lại
+    tr: Kac dönüş zamanı teoremi
   home: N16/02-recurrence/03-prc-return
   prerequisites: [return-time-to-set]
   mathlib: none
@@ -13364,6 +13380,7 @@
   term:
     en: Rokhlin tower
     vi: tháp Rokhlin
+    tr: Rokhlin kulesi
   forms:
     en: [Rokhlin towers]
     vi: [các tháp Rokhlin]
@@ -13374,6 +13391,7 @@
   term:
     en: syndetic set
     vi: tập syndetic
+    tr: sindetik küme
   forms:
     en: [syndetic sets]
     vi: [các tập syndetic]
@@ -13384,6 +13402,7 @@
   term:
     en: van der Waerden number
     vi: số van der Waerden
+    tr: van der Waerden sayısı
   forms:
     en: [van der Waerden numbers]
     vi: [các số van der Waerden]
@@ -13394,6 +13413,7 @@
   term:
     en: wandering set
     vi: tập lang thang
+    tr: gezgin küme
   forms:
     en: [wandering sets]
     vi: [các tập lang thang]
@@ -13404,6 +13424,7 @@
   term:
     en: conservative map
     vi: ánh xạ không tiêu tán
+    tr: korunumlu dönüşüm
   forms:
     en: [conservative maps]
     vi: [các ánh xạ không tiêu tán]
@@ -13414,6 +13435,7 @@
   term:
     en: Hopf decomposition
     vi: phân tích Hopf
+    tr: Hopf ayrışımı
   home: N16/02-recurrence/07-prc-infinite
   prerequisites: [conservative-map]
   mathlib: none
@@ -13876,6 +13898,7 @@
   term:
     en: invariant σ-algebra
     vi: σ-đại số bất biến
+    tr: değişmez σ-cebir
   forms:
     en: [invariant σ-algebras]
     vi: [các σ-đại số bất biến]
@@ -13886,6 +13909,7 @@
   term:
     en: mean ergodic theorem
     vi: định lý ergodic trung bình
+    tr: ortalama ergodik teorem
   forms:
     en: [mean ergodic theorems]
     vi: [các định lý ergodic trung bình]
@@ -13896,6 +13920,7 @@
   term:
     en: coboundary of a system
     vi: đối bờ của hệ
+    tr: sistemin eş sınırı
   forms:
     en: [coboundary, coboundaries]
     vi: [đối bờ, các đối bờ]
@@ -13906,6 +13931,7 @@
   term:
     en: maximal ergodic theorem
     vi: định lý ergodic cực đại
+    tr: maksimal ergodik teorem
   forms:
     en: [maximal ergodic theorems]
     vi: [các định lý ergodic cực đại]
@@ -13916,6 +13942,7 @@
   term:
     en: pointwise ergodic theorem
     vi: định lý ergodic từng điểm
+    tr: noktasal ergodik teorem
   forms:
     en: [Birkhoff's ergodic theorem, pointwise ergodic theorems]
     vi: [định lý ergodic của Birkhoff]
@@ -13926,6 +13953,7 @@
   term:
     en: normal number
     vi: số chuẩn tắc
+    tr: normal sayı
   forms:
     en: [normal, normal numbers]
     vi: [chuẩn tắc, các số chuẩn tắc]
@@ -13936,6 +13964,7 @@
   term:
     en: subadditive sequence
     vi: dãy dưới cộng tính
+    tr: alt toplamsal dizi
   forms:
     en: [subadditive sequences]
     vi: [các dãy dưới cộng tính]
@@ -13946,6 +13975,7 @@
   term:
     en: subadditive ergodic theorem
     vi: định lý ergodic dưới cộng tính
+    tr: alt toplamsal ergodik teorem
   forms:
     en: [Kingman's subadditive ergodic theorem]
     vi: [định lý ergodic dưới cộng tính của Kingman]
@@ -13956,6 +13986,7 @@
   term:
     en: top Lyapunov exponent
     vi: số mũ Lyapunov lớn nhất
+    tr: en büyük Lyapunov üssü
   forms:
     en: [top Lyapunov exponents]
     vi: [các số mũ Lyapunov lớn nhất]
@@ -13966,6 +13997,7 @@
   term:
     en: mixing system
     vi: hệ trộn
+    tr: karıştırıcı sistem
   forms:
     en: [mixing systems, strongly mixing]
     vi: [các hệ trộn, trộn mạnh]
@@ -13976,6 +14008,7 @@
   term:
     en: convergence in density
     vi: hội tụ theo mật độ
+    tr: yoğunlukta yakınsama
   forms:
     en: [converge in density, converges in density]
     vi: [sự hội tụ theo mật độ]
@@ -13986,6 +14019,7 @@
   term:
     en: weakly mixing system
     vi: hệ trộn yếu
+    tr: zayıf karıştırıcı sistem
   forms:
     en: [weakly mixing systems, weakly mixing, weak mixing]
     vi: [các hệ trộn yếu, trộn yếu]
@@ -13996,6 +14030,7 @@
   term:
     en: eigenfunction of a system
     vi: hàm riêng của hệ
+    tr: sistemin özfonksiyonu
   forms:
     en: [eigenfunctions of a system]
     vi: [các hàm riêng của hệ]
@@ -14006,6 +14041,7 @@
   term:
     en: van der Corput difference lemma
     vi: bổ đề sai phân van der Corput
+    tr: van der Corput fark lemması
   forms:
     en: [the difference lemma of van der Corput]
     vi: [bổ đề sai phân của van der Corput]
@@ -14016,6 +14052,7 @@
   term:
     en: mixing of order k
     vi: trộn bậc k
+    tr: k. mertebeden karıştırma
   forms:
     en: [mixing of each order, mixing of higher order]
     vi: [trộn mọi bậc, trộn bậc cao]
@@ -14026,6 +14063,7 @@
   term:
     en: cutting and stacking
     vi: cắt và xếp chồng
+    tr: kesme ve istifleme
   forms:
     en: [cut and stacked]
     vi: [phép cắt và xếp chồng]
@@ -14036,6 +14074,7 @@
   term:
     en: Chacon's map
     vi: phép biến đổi Chacon
+    tr: Chacon dönüşümü
   forms:
     en: [the map of Chacon]
     vi: [phép biến đổi của Chacon]
@@ -14304,6 +14343,7 @@
   term:
     en: generic point of a measure
     vi: điểm điển hình của một độ đo
+    tr: ölçünün jenerik noktası
   forms:
     en: [generic points of a measure]
     vi: [các điểm điển hình của một độ đo]
@@ -14314,6 +14354,7 @@
   term:
     en: group rotation
     vi: phép quay của nhóm
+    tr: grup dönmesi
   forms:
     en: [group rotations]
     vi: [các phép quay của nhóm]
@@ -14324,6 +14365,7 @@
   term:
     en: odometer
     vi: máy đếm cộng một có nhớ
+    tr: odometre
   forms:
     en: [odometers]
     vi: []
@@ -14334,6 +14376,7 @@
   term:
     en: Thue-Morse sequence
     vi: dãy Thue-Morse
+    tr: Thue-Morse dizisi
   forms:
     en: []
     vi: []
@@ -14344,6 +14387,7 @@
   term:
     en: substitution on words
     vi: phép thế trên các từ
+    tr: sözcükler üzerinde yerine koyma
   forms:
     en: [substitutions on words]
     vi: []
@@ -14354,6 +14398,7 @@
   term:
     en: substitution system
     vi: hệ động lực của phép thế
+    tr: yerine koyma sistemi
   forms:
     en: [substitution systems]
     vi: []
@@ -14364,6 +14409,7 @@
   term:
     en: Gauss map of continued fractions
     vi: phép biến đổi Gauss của liên phân số
+    tr: sürekli kesirlerin Gauss dönüşümü
   forms:
     en: [map of Gauss]
     vi: [phép biến đổi của Gauss]
@@ -14374,6 +14420,7 @@
   term:
     en: Gauss measure
     vi: độ đo Gauss
+    tr: Gauss ölçüsü
   forms:
     en: [measure of Gauss]
     vi: [độ đo của Gauss]
@@ -14384,6 +14431,7 @@
   term:
     en: bounded distortion
     vi: độ méo bị chặn
+    tr: sınırlı bozulma
   forms:
     en: [distortion]
     vi: [độ méo]
@@ -14394,6 +14442,7 @@
   term:
     en: Khinchin's constant
     vi: hằng số Khinchin
+    tr: Khinchin sabiti
   forms:
     en: [constant of Khinchin]
     vi: [hằng số của Khinchin]
@@ -14404,6 +14453,7 @@
   term:
     en: Lévy's constant
     vi: hằng số Lévy
+    tr: Lévy sabiti
   forms:
     en: [constant of Lévy]
     vi: [hằng số của Lévy]
@@ -14414,6 +14464,7 @@
   term:
     en: Gauss-Kuzmin theorem
     vi: định lý Gauss-Kuzmin
+    tr: Gauss-Kuzmin teoremi
   forms:
     en: [theorem of Gauss and Kuzmin]
     vi: [định lý của Gauss và Kuzmin]
@@ -14424,6 +14475,7 @@
   term:
     en: badly approximable number
     vi: số xấp xỉ kém
+    tr: kötü yaklaşılabilir sayı
   forms:
     en: [badly approximable]
     vi: [xấp xỉ kém]
@@ -14434,6 +14486,7 @@
   term:
     en: Khinchin's theorem on approximation
     vi: định lý Khinchin về xấp xỉ
+    tr: yaklaşım üzerine Khinchin teoremi
   forms:
     en: [theorem of Khinchin on approximation]
     vi: [định lý của Khinchin về xấp xỉ]
@@ -14544,6 +14597,7 @@
   term:
     en: spectral isomorphism
     vi: đẳng cấu phổ
+    tr: spektral izomorfizma
   forms:
     en: [spectrally isomorphic]
     vi: [đẳng cấu phổ với nhau]
@@ -14554,6 +14608,7 @@
   term:
     en: spectral measure of a function
     vi: độ đo phổ của một hàm
+    tr: fonksiyonun spektral ölçüsü
   forms:
     en: []
     vi: []
@@ -14564,6 +14619,7 @@
   term:
     en: cyclic subspace of a unitary operator
     vi: không gian con cyclic của toán tử unita
+    tr: üniter operatörün devirli alt uzayı
   forms:
     en: []
     vi: []
@@ -14574,6 +14630,7 @@
   term:
     en: maximal spectral type
     vi: kiểu phổ tối đại
+    tr: maksimal spektral tip
   forms:
     en: []
     vi: []
@@ -14584,6 +14641,7 @@
   term:
     en: discrete spectrum
     vi: phổ rời rạc
+    tr: ayrık spektrum
   forms:
     en: []
     vi: []
@@ -14594,6 +14652,7 @@
   term:
     en: Kronecker factor
     vi: nhân tử Kronecker
+    tr: Kronecker çarpanı
   forms:
     en: []
     vi: []
@@ -14604,6 +14663,7 @@
   term:
     en: countable Lebesgue spectrum
     vi: phổ Lebesgue đếm được
+    tr: sayılabilir Lebesgue spektrumu
   forms:
     en: []
     vi: []
@@ -14614,6 +14674,7 @@
   term:
     en: join of partitions
     vi: phân hoạch mịn chung
+    tr: bölüntülerin ortak incelmesi
   forms:
     en: [joins of partitions, join of two partitions]
     vi: [phân hoạch mịn chung của hai phân hoạch]
@@ -14624,6 +14685,7 @@
   term:
     en: information function
     vi: hàm thông tin
+    tr: bilgi fonksiyonu
   forms:
     en: [information of a partition]
     vi: [thông tin của phân hoạch]
@@ -14634,6 +14696,7 @@
   term:
     en: entropy of a partition
     vi: entropy của phân hoạch
+    tr: bölüntünün entropisi
   forms:
     en: [entropy of a probability vector]
     vi: [entropy của vectơ xác suất]
@@ -14644,6 +14707,7 @@
   term:
     en: conditional entropy
     vi: entropy có điều kiện
+    tr: koşullu entropi
   forms:
     en: [conditional entropies]
     vi: [các entropy có điều kiện]
@@ -14654,6 +14718,7 @@
   term:
     en: entropy of a system
     vi: entropy của hệ
+    tr: sistemin entropisi
   forms:
     en: [Kolmogorov-Sinai entropy, metric entropy]
     vi: [entropy Kolmogorov-Sinai, entropy metric]
@@ -14664,6 +14729,7 @@
   term:
     en: generating partition
     vi: phân hoạch sinh
+    tr: üreten bölüntü
   forms:
     en: [generator of a system, two-sided generator]
     vi: [phần tử sinh của hệ, phân hoạch sinh hai phía]
@@ -14674,6 +14740,7 @@
   term:
     en: Shannon-McMillan-Breiman theorem
     vi: định lý Shannon-McMillan-Breiman
+    tr: Shannon-McMillan-Breiman teoremi
   forms:
     en: [theorem of Shannon, McMillan and Breiman]
     vi: [định lý của Shannon, McMillan và Breiman]
@@ -14684,6 +14751,7 @@
   term:
     en: variational principle for entropy
     vi: nguyên lý biến phân cho entropy
+    tr: entropi için varyasyon ilkesi
   forms:
     en: [variational principle of entropy]
     vi: [nguyên lý biến phân của entropy]
@@ -14694,6 +14762,7 @@
   term:
     en: measure of maximal entropy
     vi: độ đo có entropy cực đại
+    tr: maksimal entropili ölçü
   forms:
     en: [measures of maximal entropy]
     vi: [các độ đo có entropy cực đại]
@@ -14704,6 +14773,7 @@
   term:
     en: Parry measure
     vi: độ đo Parry
+    tr: Parry ölçüsü
   forms:
     en: [Parry measures]
     vi: [các độ đo Parry]
@@ -14834,6 +14904,7 @@
   term:
     en: isomorphism of systems
     vi: đẳng cấu giữa các hệ
+    tr: sistemlerin izomorfizması
   forms:
     en: [isomorphic systems, isomorphisms of systems]
     vi: [các hệ đẳng cấu]
@@ -14844,6 +14915,7 @@
   term:
     en: sliding block code
     vi: mã khối trượt
+    tr: kayan blok kodu
   forms:
     en: [sliding block codes]
     vi: [các mã khối trượt]
@@ -14854,6 +14926,7 @@
   term:
     en: d-bar distance
     vi: khoảng cách d-bar
+    tr: d-bar uzaklığı
   forms:
     en: [d-bar distances]
     vi: [các khoảng cách d-bar]
@@ -14864,6 +14937,7 @@
   term:
     en: joining of systems
     vi: phép nối các hệ
+    tr: sistemlerin birleştirmesi
   forms:
     en: [joinings of systems, ergodic joining]
     vi: [các phép nối của các hệ, phép nối ergodic]
@@ -14874,6 +14948,7 @@
   term:
     en: Kolmogorov automorphism
     vi: tự đẳng cấu Kolmogorov
+    tr: Kolmogorov otomorfizması
   forms:
     en: [Kolmogorov automorphisms, K-automorphism]
     vi: [các tự đẳng cấu Kolmogorov, K-tự đẳng cấu]
@@ -14884,6 +14959,7 @@
   term:
     en: Pinsker algebra
     vi: đại số Pinsker
+    tr: Pinsker cebiri
   forms:
     en: [Pinsker algebras]
     vi: [các đại số Pinsker]
@@ -14894,6 +14970,7 @@
   term:
     en: conditional measures of a σ-algebra
     vi: các độ đo có điều kiện của một σ-đại số
+    tr: bir σ-cebirin koşullu ölçüleri
   forms:
     en: [conditional measure of a σ-algebra, conditional measures]
     vi: [độ đo có điều kiện của một σ-đại số, các độ đo có điều kiện]
@@ -14904,6 +14981,7 @@
   term:
     en: ergodic decomposition
     vi: phân tích ergodic
+    tr: ergodik ayrışım
   forms:
     en: [ergodic decompositions]
     vi: [các phân tích ergodic]
@@ -14914,6 +14992,7 @@
   term:
     en: relatively independent joining
     vi: phép nối độc lập tương đối
+    tr: göreli bağımsız birleştirme
   forms:
     en: [relatively independent joinings]
     vi: [các phép nối độc lập tương đối]
@@ -14924,6 +15003,7 @@
   term:
     en: disjoint systems
     vi: các hệ rời nhau
+    tr: ayrışık sistemler
   forms:
     en: [disjoint system]
     vi: [hệ rời nhau]
@@ -14934,6 +15014,7 @@
   term:
     en: conditional scalar product
     vi: tích vô hướng có điều kiện
+    tr: koşullu iç çarpım
   forms:
     en: [conditional scalar products]
     vi: [các tích vô hướng có điều kiện]
@@ -15019,4 +15100,92 @@
     vi: []
   home: N12/08-essential-spectrum/08-essp-periodic
   prerequisites: [spectral-band, transfer-matrix]
+  mathlib: none
+- id: upper-density
+  term:
+    en: upper density
+    vi: mật độ trên
+    tr: üst yoğunluk
+  forms:
+    en: [upper densities]
+    vi: [các mật độ trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [limit-superior]
+  mathlib: none
+- id: upper-banach-density
+  term:
+    en: upper Banach density
+    vi: mật độ Banach trên
+    tr: üst Banach yoğunluğu
+  forms:
+    en: [upper Banach densities]
+    vi: [các mật độ Banach trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [upper-density]
+  mathlib: none
+- id: multiple-recurrence
+  term:
+    en: multiple recurrence
+    vi: sự hồi quy bội
+    tr: çoklu tekrarlama
+  forms:
+    en: [multiple return, multiple returns]
+    vi: [sự quay lại bội]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: furstenberg-correspondence
+  term:
+    en: Furstenberg correspondence principle
+    vi: nguyên lý tương ứng Furstenberg
+    tr: Furstenberg eşleme ilkesi
+  forms:
+    en: [Furstenberg's correspondence principle]
+    vi: [nguyên lý tương ứng của Furstenberg]
+  home: N16/11-multiple-recurrence/02-fmr-correspondence
+  prerequisites: [upper-banach-density, two-sided-shift, measure-preserving-system]
+  mathlib: none
+- id: weakly-mixing-extension
+  term:
+    en: weakly mixing extension
+    vi: mở rộng trộn yếu
+    tr: zayıf karıştırıcı genişleme
+  forms:
+    en: [weakly mixing extensions]
+    vi: [các mở rộng trộn yếu]
+  home: N16/11-multiple-recurrence/06-fmr-weak-mixing-extensions
+  prerequisites: [relatively-independent-joining, ergodic-system]
+  mathlib: none
+- id: compact-extension
+  term:
+    en: compact extension
+    vi: mở rộng compact
+    tr: kompakt genişleme
+  forms:
+    en: [compact extensions]
+    vi: [các mở rộng compact]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditionally-almost-periodic]
+  mathlib: none
+- id: conditionally-almost-periodic
+  term:
+    en: conditionally almost periodic function
+    vi: hàm hầu tuần hoàn có điều kiện
+    tr: koşullu hemen hemen periyodik fonksiyon
+  forms:
+    en: [conditionally almost periodic functions, conditionally almost periodic]
+    vi: [các hàm hầu tuần hoàn có điều kiện]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditional-measures]
+  mathlib: none
+- id: szemeredi-theorem
+  term:
+    en: Szemerédi's theorem
+    vi: định lý Szemerédi
+    tr: Szemerédi teoremi
+  forms:
+    en: [theorem of Szemerédi]
+    vi: [định lý của Szemerédi]
+  home: N16/11-multiple-recurrence/08-fmr-dichotomy
+  prerequisites: [upper-banach-density, multiple-recurrence, furstenberg-correspondence]
   mathlib: none
