@@ -12725,6 +12725,7 @@
   term:
     en: dyadic cube
     vi: hình lập phương nhị phân
+    tr: dyadik küp
   forms:
     en: [dyadic cubes]
     vi: [các hình lập phương nhị phân]
@@ -12735,6 +12736,7 @@
   term:
     en: dyadic maximal function
     vi: hàm cực đại nhị phân
+    tr: dyadik maksimal fonksiyon
   forms:
     en: [dyadic maximal functions]
     vi: [các hàm cực đại nhị phân]
@@ -12745,6 +12747,7 @@
   term:
     en: distribution function of a measurable function
     vi: hàm phân phối của một hàm đo được
+    tr: ölçülebilir bir fonksiyonun dağılım fonksiyonu
   home: N13/01-maximal-function/03-hmx-weak-spaces
   prerequisites: [measurable-map, markov-inequality-measure]
   mathlib: none
@@ -12752,6 +12755,7 @@
   term:
     en: weak $L^p$ space
     vi: không gian $L^p$ yếu
+    tr: "zayıf $L^p$ uzayı"
   forms:
     en: [weak $L^p$ spaces, weak $L^p$, weak $L^1$]
     vi: [các không gian $L^p$ yếu, $L^p$ yếu, $L^1$ yếu]
@@ -12762,6 +12766,7 @@
   term:
     en: strong type
     vi: kiểu mạnh
+    tr: güçlü tip
   home: N13/01-maximal-function/03-hmx-weak-spaces
   prerequisites: [weak-lp-space, weak-type-inequality]
   mathlib: none
@@ -12769,6 +12774,7 @@
   term:
     en: rising sun lemma
     vi: bổ đề mặt trời mọc
+    tr: doğan güneş lemması
   home: N13/01-maximal-function/04-hmx-comparison
   prerequisites: [weak-type-inequality]
   mathlib: none
@@ -12776,6 +12782,7 @@
   term:
     en: Besicovitch covering theorem
     vi: định lý phủ Besicovitch
+    tr: Besicovitch örtü teoremi
   home: N13/01-maximal-function/05-hmx-besicovitch
   prerequisites: [radon-measure]
   mathlib: Besicovitch.exist_disjoint_covering_families
@@ -12783,6 +12790,7 @@
   term:
     en: strong maximal function
     vi: hàm cực đại mạnh
+    tr: güçlü maksimal fonksiyon
   forms:
     en: [strong maximal functions]
     vi: [các hàm cực đại mạnh]
@@ -12793,6 +12801,7 @@
   term:
     en: radial majorant
     vi: hàm trội xuyên tâm
+    tr: radyal majorant
   forms:
     en: [radial majorants]
     vi: [các hàm trội xuyên tâm]
@@ -12803,6 +12812,7 @@
   term:
     en: nontangential limit
     vi: giới hạn không tiếp tuyến
+    tr: teğetsel olmayan limit
   forms:
     en: [nontangential limits]
     vi: [các giới hạn không tiếp tuyến]
@@ -12814,6 +12824,7 @@
   term:
     en: three lines theorem
     vi: định lý ba đường thẳng
+    tr: üç doğru teoremi
   forms:
     en: [Hadamard three lines theorem]
     vi: [định lý ba đường thẳng Hadamard]
@@ -12824,6 +12835,7 @@
   term:
     en: Riesz-Thorin theorem
     vi: định lý nội suy Riesz-Thorin
+    tr: Riesz-Thorin teoremi
   forms:
     en: [theorem of Riesz and Thorin, Riesz-Thorin interpolation theorem]
     vi: [định lý Riesz-Thorin]
@@ -12834,6 +12846,7 @@
   term:
     en: Schur test
     vi: tiêu chuẩn Schur
+    tr: Schur testi
   home: N13/02-interpolation-of-operators/04-hip-kernels
   prerequisites: [lp-space]
   mathlib: none
@@ -12841,9 +12854,11 @@
   term:
     en: sublinear operator
     vi: toán tử dưới tuyến tính
+    tr: alt doğrusal operatör
   forms:
     en: [sublinear operators, sublinear]
     vi: [các toán tử dưới tuyến tính, dưới tuyến tính]
+    tr: [alt doğrusal]
   home: N13/02-interpolation-of-operators/05-hip-marcinkiewicz
   prerequisites: [lp-space]
   mathlib: none
@@ -12851,6 +12866,7 @@
   term:
     en: Marcinkiewicz interpolation theorem
     vi: định lý nội suy Marcinkiewicz
+    tr: Marcinkiewicz interpolasyon teoremi
   forms:
     en: [theorem of Marcinkiewicz, Marcinkiewicz theorem]
     vi: [định lý Marcinkiewicz]
@@ -12861,6 +12877,7 @@
   term:
     en: decreasing rearrangement
     vi: bản sắp xếp lại giảm
+    tr: azalan yeniden düzenleme
   forms:
     en: [decreasing rearrangements]
     vi: [các bản sắp xếp lại giảm]
@@ -12871,6 +12888,7 @@
   term:
     en: Lorentz space
     vi: không gian Lorentz
+    tr: Lorentz uzayı
   forms:
     en: [Lorentz spaces]
     vi: [các không gian Lorentz]
@@ -12881,6 +12899,7 @@
   term:
     en: restricted weak type
     vi: kiểu yếu hạn chế
+    tr: kısıtlı zayıf tip
   forms:
     en: [restricted weak types]
     vi: [các kiểu yếu hạn chế]
@@ -12891,6 +12910,7 @@
   term:
     en: Hardy-Littlewood-Sobolev inequality
     vi: bất đẳng thức Hardy-Littlewood-Sobolev
+    tr: Hardy-Littlewood-Sobolev eşitsizliği
   forms:
     en: ["inequality of Hardy, Littlewood and Sobolev"]
     vi: [bất đẳng thức HLS]
@@ -12901,6 +12921,7 @@
   term:
     en: analytic family of operators
     vi: họ giải tích các toán tử
+    tr: analitik operatör ailesi
   forms:
     en: [analytic families of operators, analytic family]
     vi: [các họ giải tích các toán tử, họ giải tích]
@@ -12911,6 +12932,7 @@
   term:
     en: Stein interpolation theorem
     vi: định lý nội suy Stein
+    tr: Stein interpolasyon teoremi
   forms:
     en: [theorem of Stein on interpolation]
     vi: [định lý nội suy của Stein]
@@ -12921,6 +12943,7 @@
   term:
     en: M. Riesz's theorem
     vi: định lý M. Riesz
+    tr: M. Riesz teoremi
   forms:
     en: [theorem of M. Riesz]
     vi: [định lý của M. Riesz]
@@ -12931,6 +12954,7 @@
   term:
     en: truncated singular integral
     vi: tích phân kỳ dị bị cắt
+    tr: kesilmiş tekil integral
   forms:
     en: [truncated singular integrals]
     vi: [các tích phân kỳ dị bị cắt]
@@ -12941,6 +12965,7 @@
   term:
     en: maximal Hilbert transform
     vi: biến đổi Hilbert cực đại
+    tr: maksimal Hilbert dönüşümü
   forms:
     en: [maximal Hilbert transforms]
     vi: [các biến đổi Hilbert cực đại]
@@ -12951,6 +12976,7 @@
   term:
     en: periodic conjugate function
     vi: hàm liên hợp tuần hoàn
+    tr: periyodik eşlenik fonksiyon
   forms:
     en: [periodic conjugate functions]
     vi: [các hàm liên hợp tuần hoàn]
@@ -12961,6 +12987,7 @@
   term:
     en: Rademacher-Menshov theorem
     vi: định lý Rademacher-Menshov
+    tr: Rademacher-Menshov teoremi
   forms:
     en: [theorem of Rademacher and Menshov]
     vi: [định lý của Rademacher và Menshov]
@@ -12971,6 +12998,7 @@
   term:
     en: Carleson operator
     vi: toán tử Carleson
+    tr: Carleson operatörü
   forms:
     en: [Carleson operators]
     vi: [các toán tử Carleson]
@@ -12981,6 +13009,7 @@
   term:
     en: Carleson's theorem
     vi: định lý Carleson
+    tr: Carleson teoremi
   forms:
     en: [theorem of Carleson]
     vi: [định lý của Carleson]
@@ -12991,6 +13020,7 @@
   term:
     en: discrete Hilbert transform
     vi: biến đổi Hilbert rời rạc
+    tr: ayrık Hilbert dönüşümü
   forms:
     en: [discrete Hilbert transforms]
     vi: [các biến đổi Hilbert rời rạc]
@@ -13001,6 +13031,7 @@
   term:
     en: Calderón-Zygmund decomposition
     vi: phân tích Calderón-Zygmund
+    tr: Calderón-Zygmund ayrışımı
   forms:
     en: [Calderón-Zygmund decompositions]
     vi: [các phân tích Calderón-Zygmund]
@@ -13011,6 +13042,7 @@
   term:
     en: Hörmander's condition
     vi: điều kiện Hörmander
+    tr: Hörmander koşulu
   forms:
     en: [Hörmander condition]
     vi: [điều kiện của Hörmander]
@@ -13021,6 +13053,7 @@
   term:
     en: Calderón-Zygmund kernel
     vi: nhân Calderón-Zygmund
+    tr: Calderón-Zygmund çekirdeği
   forms:
     en: [Calderón-Zygmund kernels]
     vi: [các nhân Calderón-Zygmund]
@@ -13031,6 +13064,7 @@
   term:
     en: Calderón-Zygmund operator
     vi: toán tử Calderón-Zygmund
+    tr: Calderón-Zygmund operatörü
   forms:
     en: [Calderón-Zygmund operators]
     vi: [các toán tử Calderón-Zygmund]
@@ -13041,6 +13075,7 @@
   term:
     en: Calderón-Zygmund theorem
     vi: định lý Calderón-Zygmund
+    tr: Calderón-Zygmund teoremi
   forms:
     en: [theorem of Calderón and Zygmund]
     vi: [định lý của Calderón và Zygmund]
@@ -13051,6 +13086,7 @@
   term:
     en: method of rotations
     vi: phương pháp quay
+    tr: dönmeler yöntemi
   forms:
     en: [Calderón-Zygmund method of rotations]
     vi: [phương pháp các phép quay]
@@ -13061,6 +13097,7 @@
   term:
     en: Riesz transform
     vi: phép biến đổi Riesz
+    tr: Riesz dönüşümü
   forms:
     en: [Riesz transforms]
     vi: [các phép biến đổi Riesz]
@@ -13071,6 +13108,7 @@
   term:
     en: T1 theorem
     vi: định lý T1
+    tr: T1 teoremi
   forms:
     en: [theorem of David and Journé]
     vi: [định lý của David và Journé]
@@ -13081,6 +13119,7 @@
   term:
     en: Rademacher functions
     vi: các hàm Rademacher
+    tr: Rademacher fonksiyonları
   forms:
     en: [Rademacher function]
     vi: [hàm Rademacher]
@@ -13091,6 +13130,7 @@
   term:
     en: "Khinchin's inequality"
     vi: bất đẳng thức Khinchin
+    tr: Khinchin eşitsizliği
   forms:
     en: [inequality of Khinchin]
     vi: [bất đẳng thức của Khinchin]
@@ -13101,6 +13141,7 @@
   term:
     en: Littlewood-Paley decomposition
     vi: phân tích Littlewood-Paley
+    tr: Littlewood-Paley ayrışımı
   forms:
     en: [Littlewood-Paley decompositions]
     vi: [các phân tích Littlewood-Paley]
@@ -13111,6 +13152,7 @@
   term:
     en: square function
     vi: hàm bình phương
+    tr: kare fonksiyonu
   forms:
     en: [square functions]
     vi: [các hàm bình phương]
@@ -13121,6 +13163,7 @@
   term:
     en: Littlewood-Paley theorem
     vi: định lý Littlewood-Paley
+    tr: Littlewood-Paley teoremi
   forms:
     en: [theorem of Littlewood and Paley]
     vi: [định lý của Littlewood và Paley]
@@ -13131,6 +13174,7 @@
   term:
     en: vector-valued maximal inequality
     vi: bất đẳng thức cực đại giá trị vectơ
+    tr: vektör değerli maksimal eşitsizlik
   forms:
     en: [vector-valued maximal inequalities]
     vi: [các bất đẳng thức cực đại giá trị vectơ]
@@ -13141,6 +13185,7 @@
   term:
     en: "Bernstein's inequality for band-limited functions"
     vi: bất đẳng thức Bernstein cho hàm có băng tần giới hạn
+    tr: bant sınırlı fonksiyonlar için Bernstein eşitsizliği
   forms:
     en: []
     vi: []
@@ -13151,6 +13196,7 @@
   term:
     en: lacunary sequence
     vi: dãy thưa
+    tr: boşluklu dizi
   forms:
     en: [lacunary sequences]
     vi: [các dãy thưa]
@@ -13375,6 +13421,7 @@
   term:
     en: $L^p$ multiplier
     vi: nhân tử $L^p$
+    tr: "$L^p$ çarpanı"
   forms:
     en: [$L^p$ multipliers, $L^p$ Fourier multiplier]
     vi: [các nhân tử $L^p$, nhân tử Fourier trên $L^p$]
@@ -13385,6 +13432,7 @@
   term:
     en: Marcinkiewicz multiplier theorem
     vi: định lý nhân tử Marcinkiewicz
+    tr: Marcinkiewicz çarpan teoremi
   forms:
     en: [multiplier theorem of Marcinkiewicz]
     vi: [định lý nhân tử của Marcinkiewicz]
@@ -13395,6 +13443,7 @@
   term:
     en: Mikhlin multiplier theorem
     vi: định lý nhân tử Mikhlin
+    tr: Mikhlin çarpan teoremi
   forms:
     en: [theorem of Mikhlin and Hörmander, Mikhlin's condition]
     vi: [định lý Mikhlin-Hörmander, điều kiện Mikhlin]
@@ -13405,6 +13454,7 @@
   term:
     en: Bessel potential space
     vi: không gian thế vị Bessel
+    tr: Bessel potansiyel uzayı
   forms:
     en: [Bessel potential spaces]
     vi: [các không gian thế vị Bessel]
@@ -13415,6 +13465,7 @@
   term:
     en: transference of multipliers
     vi: chuyển nhân tử sang hình xuyến
+    tr: çarpanların aktarılması
   forms:
     en: [transference theorem of de Leeuw]
     vi: [định lý chuyển nhân tử của de Leeuw]
@@ -13425,9 +13476,11 @@
   term:
     en: bounded mean oscillation
     vi: dao độ trung bình bị chặn
+    tr: sınırlı ortalama salınım
   forms:
     en: [BMO, functions of bounded mean oscillation]
     vi: [BMO, hàm có dao độ trung bình bị chặn]
+    tr: [BMO]
   home: N13/07-bmo/02-hbm-space
   prerequisites: [locally-integrable-function]
   mathlib: none
@@ -13435,6 +13488,7 @@
   term:
     en: John-Nirenberg inequality
     vi: bất đẳng thức John-Nirenberg
+    tr: John-Nirenberg eşitsizliği
   forms:
     en: []
     vi: []
@@ -13445,6 +13499,7 @@
   term:
     en: sharp maximal function
     vi: hàm cực đại sharp
+    tr: keskin maksimal fonksiyon
   forms:
     en: [sharp maximal functions]
     vi: [các hàm cực đại sharp]
@@ -13455,6 +13510,7 @@
   term:
     en: good lambda inequality
     vi: bất đẳng thức lambda tốt
+    tr: iyi lambda eşitsizliği
   forms:
     en: [good lambda inequalities]
     vi: [các bất đẳng thức lambda tốt]
@@ -13465,6 +13521,7 @@
   term:
     en: Carleson measure
     vi: độ đo Carleson
+    tr: Carleson ölçüsü
   forms:
     en: [Carleson measures]
     vi: [các độ đo Carleson]
@@ -13475,6 +13532,7 @@
   term:
     en: paraproduct
     vi: tích para
+    tr: paraçarpım
   forms:
     en: [paraproducts]
     vi: [các tích para]
@@ -13485,6 +13543,7 @@
   term:
     en: commutator with the function
     vi: giao hoán tử với hàm
+    tr: fonksiyonla komütatör
   forms:
     en: [commutator with a function, commutators with a function]
     vi: [các giao hoán tử với hàm]
@@ -13495,9 +13554,11 @@
   term:
     en: vanishing mean oscillation
     vi: dao độ trung bình triệt tiêu
+    tr: sıfıra giden ortalama salınım
   forms:
     en: [VMO, functions of vanishing mean oscillation]
     vi: [VMO, hàm có dao độ trung bình triệt tiêu]
+    tr: [VMO]
   home: N13/07-bmo/08-hbm-commutator
   prerequisites: [bmo-space]
   mathlib: none
@@ -13637,6 +13698,7 @@
   term:
     en: $H^1$ atom
     vi: nguyên tử $H^1$
+    tr: "$H^1$ atomu"
   forms:
     en: [$H^1$ atoms]
     vi: [các nguyên tử $H^1$]
@@ -13647,6 +13709,7 @@
   term:
     en: real Hardy space
     vi: không gian Hardy thực
+    tr: gerçek Hardy uzayı
   forms:
     en: [real Hardy spaces]
     vi: [các không gian Hardy thực]
@@ -13657,6 +13720,7 @@
   term:
     en: atomic decomposition
     vi: phân tích nguyên tử
+    tr: atomik ayrışım
   forms:
     en: [atomic decompositions]
     vi: [các phân tích nguyên tử]
@@ -13667,6 +13731,7 @@
   term:
     en: grand maximal function
     vi: hàm cực đại lớn
+    tr: grand maksimal fonksiyon
   forms:
     en: [grand maximal functions]
     vi: [các hàm cực đại lớn]
@@ -13677,6 +13742,7 @@
   term:
     en: duality of $H^1$ and BMO
     vi: tính đối ngẫu của $H^1$ và BMO
+    tr: "$H^1$ ile BMO'nun dualitesi"
   forms:
     en: [duality between $H^1$ and BMO]
     vi: [tính đối ngẫu giữa $H^1$ và BMO]
@@ -13687,6 +13753,7 @@
   term:
     en: div-curl theorem in $H^1$
     vi: định lý div-curl trong $H^1$
+    tr: "$H^1$'de div-curl teoremi"
   forms:
     en: [div-curl theorem]
     vi: [định lý div-curl]
@@ -13697,6 +13764,7 @@
   term:
     en: weight function
     vi: hàm trọng
+    tr: ağırlık fonksiyonu
   forms:
     en: [weight functions]
     vi: [các hàm trọng]
@@ -13707,6 +13775,7 @@
   term:
     en: Muckenhoupt weight
     vi: trọng Muckenhoupt
+    tr: Muckenhoupt ağırlığı
   forms:
     en: ['$A_p$ weight', '$A_p$ weights', Muckenhoupt weights]
     vi: ['trọng $A_p$', các trọng Muckenhoupt]
@@ -13717,6 +13786,7 @@
   term:
     en: '$A_1$ weight'
     vi: 'trọng $A_1$'
+    tr: "$A_1$ ağırlığı"
   forms:
     en: ['$A_1$ weights']
     vi: ['các trọng $A_1$']
@@ -13727,9 +13797,11 @@
   term:
     en: reverse Hölder property of weights
     vi: tính chất Hölder ngược của trọng
+    tr: ağırlıkların ters Hölder özelliği
   forms:
     en: [reverse Hölder property]
     vi: [tính chất Hölder ngược]
+    tr: [ters Hölder özelliği]
   home: N13/09-weights/04-hwt-reverse-holder
   prerequisites: [muckenhoupt-weight, dyadic-cube]
   mathlib: none
@@ -13737,6 +13809,7 @@
   term:
     en: '$A_\infty$ weight'
     vi: 'trọng $A_\infty$'
+    tr: "$A_\\infty$ ağırlığı"
   forms:
     en: ['$A_\infty$ weights']
     vi: ['các trọng $A_\infty$']
@@ -13747,6 +13820,7 @@
   term:
     en: doubling measure
     vi: độ đo nhân đôi
+    tr: ikiye katlama ölçüsü
   forms:
     en: [doubling measures]
     vi: [các độ đo nhân đôi]
@@ -13757,6 +13831,7 @@
   term:
     en: Rubio de Francia algorithm
     vi: thuật toán Rubio de Francia
+    tr: Rubio de Francia algoritması
   forms:
     en: []
     vi: []
@@ -13767,6 +13842,7 @@
   term:
     en: Jones factorization
     vi: phân tích Jones
+    tr: Jones çarpanlara ayırması
   forms:
     en: []
     vi: []
@@ -13777,9 +13853,11 @@
   term:
     en: extrapolation theorem for weights
     vi: định lý ngoại suy cho trọng
+    tr: ağırlıklar için ekstrapolasyon teoremi
   forms:
     en: [extrapolation theorem]
     vi: [định lý ngoại suy]
+    tr: [ekstrapolasyon teoremi]
   home: N13/09-weights/07-hwt-extrapolation
   prerequisites: [muckenhoupt-weight, rubio-de-francia-algorithm]
   mathlib: none
@@ -13787,6 +13865,7 @@
   term:
     en: sparse family
     vi: họ thưa
+    tr: seyrek aile
   forms:
     en: [sparse families]
     vi: [các họ thưa]

@@ -9307,6 +9307,7 @@
   term:
     en: orthonormal frame field
     vi: trường khung trực chuẩn
+    tr: ortonormal çatı alanı
   forms:
     en: [orthonormal frame fields]
     vi: [các trường khung trực chuẩn]
@@ -9317,9 +9318,11 @@
   term:
     en: warped product
     vi: tích cong
+    tr: bükülmüş çarpım
   forms:
     en: [warped products, warping function, warping functions]
     vi: [các tích cong, hàm cong]
+    tr: [bükme fonksiyonu]
   home: G8/01-riemannian-metrics/03-rmet-warped
   prerequisites: [riemannian-metric]
   mathlib: none
@@ -9327,6 +9330,7 @@
   term:
     en: rotational metric
     vi: mêtric tròn xoay
+    tr: dönel metrik
   forms:
     en: [rotational metrics]
     vi: [các mêtric tròn xoay]
@@ -9337,6 +9341,7 @@
   term:
     en: Riemannian submersion
     vi: phép ngập Riemann
+    tr: Riemann batırması
   forms:
     en: [Riemannian submersions]
     vi: [các phép ngập Riemann]
@@ -9347,6 +9352,7 @@
   term:
     en: horizontal lift of a vector
     vi: nâng ngang của một vectơ
+    tr: vektörün yatay yükseltmesi
   forms:
     en: [horizontal lifts of vectors]
     vi: [các nâng ngang của các vectơ]
@@ -9357,6 +9363,7 @@
   term:
     en: Fubini-Study metric
     vi: mêtric Fubini-Study
+    tr: Fubini-Study metriği
   forms:
     en: [Fubini-Study metrics]
     vi: [các mêtric Fubini-Study]
@@ -9367,6 +9374,7 @@
   term:
     en: flat torus
     vi: xuyến phẳng
+    tr: düz simit
   forms:
     en: [flat tori]
     vi: [các xuyến phẳng]
@@ -9377,6 +9385,7 @@
   term:
     en: hyperbolic space
     vi: không gian hyperbolic
+    tr: hiperbolik uzay
   forms:
     en: [hyperbolic spaces]
     vi: [các không gian hyperbolic]
@@ -9387,6 +9396,7 @@
   term:
     en: homogeneous Riemannian manifold
     vi: đa tạp Riemann thuần nhất
+    tr: homojen Riemann manifoldu
   forms:
     en: [homogeneous Riemannian manifolds]
     vi: [các đa tạp Riemann thuần nhất]
@@ -9397,6 +9407,7 @@
   term:
     en: isotropic Riemannian manifold
     vi: đa tạp Riemann đẳng hướng
+    tr: izotrop Riemann manifoldu
   forms:
     en: [isotropic Riemannian manifolds]
     vi: [các đa tạp Riemann đẳng hướng]
@@ -9407,6 +9418,7 @@
   term:
     en: bi-invariant metric
     vi: mêtric song bất biến
+    tr: iki yanlı değişmez metrik
   forms:
     en: [bi-invariant metrics]
     vi: [các mêtric song bất biến]
@@ -9417,6 +9429,7 @@
   term:
     en: Riemannian density
     vi: mật độ Riemann
+    tr: Riemann yoğunluğu
   forms:
     en: [Riemannian densities]
     vi: [các mật độ Riemann]
@@ -9429,6 +9442,7 @@
   term:
     en: connection on a vector bundle
     vi: liên thông trên phân thớ vectơ
+    tr: vektör demeti üzerinde koneksiyon
   forms:
     en: [connections on vector bundles, connection on the vector bundle]
     vi: [liên thông]
@@ -9439,6 +9453,7 @@
   term:
     en: connection form
     vi: dạng liên thông
+    tr: koneksiyon formu
   forms:
     en: [connection forms]
     vi: [các dạng liên thông]
@@ -9449,6 +9464,7 @@
   term:
     en: covariant derivative along a curve
     vi: đạo hàm hiệp biến dọc theo đường cong
+    tr: eğri boyunca kovaryant türev
   forms:
     en: [covariant derivatives along curves]
     vi: [đạo hàm hiệp biến dọc theo một đường cong]
@@ -9459,6 +9475,7 @@
   term:
     en: parallel section
     vi: lát cắt song song
+    tr: paralel kesit
   forms:
     en: [parallel sections]
     vi: [các lát cắt song song]
@@ -9469,6 +9486,7 @@
   term:
     en: metric connection
     vi: liên thông mêtric
+    tr: metrik koneksiyon
   forms:
     en: [metric connections]
     vi: [các liên thông mêtric]
@@ -9479,6 +9497,7 @@
   term:
     en: curvature of a connection
     vi: độ cong của liên thông
+    tr: koneksiyonun eğriliği
   forms:
     en: [curvatures of connections, curvature of the connection]
     vi: [độ cong của một liên thông]
@@ -9489,6 +9508,7 @@
   term:
     en: flat connection
     vi: liên thông phẳng
+    tr: düz koneksiyon
   forms:
     en: [flat connections]
     vi: [các liên thông phẳng]
@@ -9499,6 +9519,7 @@
   term:
     en: holonomy group
     vi: nhóm holonomy
+    tr: holonomi grubu
   forms:
     en: [holonomy groups]
     vi: [các nhóm holonomy]
@@ -9509,6 +9530,7 @@
   term:
     en: torsion of a connection
     vi: độ xoắn của liên thông
+    tr: koneksiyonun burulması
   forms:
     en: [torsion of the connection]
     vi: [độ xoắn của một liên thông]
@@ -9519,6 +9541,7 @@
   term:
     en: Levi-Civita connection
     vi: liên thông Levi-Civita
+    tr: Levi-Civita koneksiyonu
   forms:
     en: [Levi-Civita connections]
     vi: []
@@ -9529,6 +9552,7 @@
   term:
     en: Koszul formula
     vi: công thức Koszul
+    tr: Koszul formülü
   forms:
     en: []
     vi: []
@@ -9539,6 +9563,7 @@
   term:
     en: Hessian on a Riemannian manifold
     vi: dạng Hesse trên đa tạp Riemann
+    tr: Riemann manifoldu üzerinde Hesse formu
   forms:
     en: [Hessians on Riemannian manifolds]
     vi: [dạng Hesse trên một đa tạp Riemann]
@@ -9550,6 +9575,7 @@
   term:
     en: Riemannian geodesic
     vi: đường trắc địa Riemann
+    tr: Riemann jeodeziği
   forms:
     en: [Riemannian geodesics]
     vi: [các đường trắc địa Riemann]
@@ -9560,6 +9586,7 @@
   term:
     en: geodesic flow
     vi: dòng trắc địa
+    tr: jeodezik akış
   forms:
     en: [geodesic flows]
     vi: [các dòng trắc địa]
@@ -9570,6 +9597,7 @@
   term:
     en: Riemannian exponential map
     vi: ánh xạ mũ Riemann
+    tr: Riemann üstel dönüşümü
   forms:
     en: [Riemannian exponential maps]
     vi: [các ánh xạ mũ Riemann]
@@ -9580,6 +9608,7 @@
   term:
     en: normal coordinates
     vi: tọa độ chuẩn tắc
+    tr: normal koordinatlar
   forms:
     en: []
     vi: []
@@ -9590,6 +9619,7 @@
   term:
     en: totally geodesic submanifold
     vi: đa tạp con hoàn toàn trắc địa
+    tr: tamamen jeodezik altmanifold
   forms:
     en: [totally geodesic submanifolds]
     vi: [các đa tạp con hoàn toàn trắc địa]
@@ -9600,6 +9630,7 @@
   term:
     en: injectivity radius
     vi: bán kính đơn ánh
+    tr: injektiflik yarıçapı
   forms:
     en: [injectivity radii]
     vi: [các bán kính đơn ánh]
@@ -9610,6 +9641,7 @@
   term:
     en: first variation of energy
     vi: biến phân bậc nhất của năng lượng
+    tr: enerjinin birinci varyasyonu
   forms:
     en: []
     vi: []
@@ -9620,6 +9652,7 @@
   term:
     en: strongly convex set
     vi: tập lồi mạnh
+    tr: kuvvetli dışbükey küme
   forms:
     en: [strongly convex sets]
     vi: [các tập lồi mạnh]
@@ -9632,6 +9665,7 @@
   term:
     en: Riemann curvature tensor
     vi: tensor độ cong Riemann
+    tr: Riemann eğrilik tensörü
   forms:
     en: [Riemann curvature tensors]
     vi: [tensor độ cong Riemann của một đa tạp]
@@ -9642,9 +9676,11 @@
   term:
     en: Bianchi identities
     vi: các đồng nhất thức Bianchi
+    tr: Bianchi özdeşlikleri
   forms:
     en: [Bianchi identity, first Bianchi identity, second Bianchi identity]
     vi: [đồng nhất thức Bianchi, đồng nhất thức Bianchi thứ nhất, đồng nhất thức Bianchi thứ hai]
+    tr: [birinci Bianchi özdeşliği, ikinci Bianchi özdeşliği]
   home: G8/04-curvature/02-rcur-tensor
   prerequisites: [riemann-curvature-tensor]
   mathlib: none
@@ -9652,6 +9688,7 @@
   term:
     en: sectional curvature
     vi: độ cong thiết diện
+    tr: kesit eğriliği
   forms:
     en: [sectional curvatures]
     vi: [các độ cong thiết diện]
@@ -9662,6 +9699,7 @@
   term:
     en: Ricci curvature
     vi: độ cong Ricci
+    tr: Ricci eğriliği
   forms:
     en: [Ricci curvatures]
     vi: []
@@ -9672,6 +9710,7 @@
   term:
     en: scalar curvature
     vi: độ cong vô hướng
+    tr: skaler eğrilik
   forms:
     en: [scalar curvatures]
     vi: []
@@ -9682,6 +9721,7 @@
   term:
     en: Einstein metric
     vi: mêtric Einstein
+    tr: Einstein metriği
   forms:
     en: [Einstein metrics]
     vi: []
@@ -9692,6 +9732,7 @@
   term:
     en: Schur's theorem on curvature
     vi: định lý Schur về độ cong
+    tr: eğrilik üzerine Schur teoremi
   forms:
     en: []
     vi: []
@@ -9702,6 +9743,7 @@
   term:
     en: curvature operator
     vi: toán tử độ cong
+    tr: eğrilik operatörü
   forms:
     en: [curvature operators]
     vi: []
@@ -9712,6 +9754,7 @@
   term:
     en: Weyl curvature tensor
     vi: tensor độ cong Weyl
+    tr: Weyl eğrilik tensörü
   forms:
     en: [Weyl curvature tensors]
     vi: []
@@ -9722,6 +9765,7 @@
   term:
     en: second fundamental form of a submanifold
     vi: dạng cơ bản thứ hai của một đa tạp con
+    tr: altmanifoldun ikinci temel formu
   forms:
     en: [second fundamental forms of submanifolds]
     vi: [dạng cơ bản thứ hai của đa tạp con]
@@ -9732,6 +9776,7 @@
   term:
     en: mean curvature vector
     vi: vectơ độ cong trung bình
+    tr: ortalama eğrilik vektörü
   forms:
     en: [mean curvature vectors]
     vi: []
@@ -9742,6 +9787,7 @@
   term:
     en: O'Neill's formula
     vi: công thức O'Neill
+    tr: "O'Neill formülü"
   forms:
     en: []
     vi: []
@@ -9754,6 +9800,7 @@
   term:
     en: Jacobi field
     vi: trường Jacobi
+    tr: Jacobi alanı
   forms:
     en: [Jacobi fields]
     vi: [các trường Jacobi]
@@ -9764,6 +9811,7 @@
   term:
     en: Jacobi equation along a Riemannian geodesic
     vi: phương trình Jacobi dọc theo một đường trắc địa Riemann
+    tr: Riemann jeodeziği boyunca Jacobi denklemi
   forms:
     en: [Jacobi equations along Riemannian geodesics]
     vi: [phương trình Jacobi dọc theo các đường trắc địa Riemann]
@@ -9774,6 +9822,7 @@
   term:
     en: conjugate point along a geodesic
     vi: điểm liên hợp dọc theo một đường trắc địa
+    tr: jeodezik boyunca eşlenik nokta
   forms:
     en: [conjugate points along a geodesic]
     vi: [các điểm liên hợp dọc theo một đường trắc địa]
@@ -9784,6 +9833,7 @@
   term:
     en: conjugate locus
     vi: quỹ tích liên hợp
+    tr: eşlenik noktalar kümesi
   forms:
     en: [conjugate loci]
     vi: [các quỹ tích liên hợp]
@@ -9794,6 +9844,7 @@
   term:
     en: radial curvature equation
     vi: phương trình độ cong xuyên tâm
+    tr: radyal eğrilik denklemi
   forms:
     en: [radial curvature equations]
     vi: [các phương trình độ cong xuyên tâm]
@@ -9804,6 +9855,7 @@
   term:
     en: volume density in geodesic polar coordinates
     vi: mật độ thể tích trong tọa độ cực trắc địa
+    tr: jeodezik kutupsal koordinatlarda hacim yoğunluğu
   forms:
     en: [volume densities in geodesic polar coordinates]
     vi: [các mật độ thể tích trong tọa độ cực trắc địa]
@@ -9814,6 +9866,7 @@
   term:
     en: Cartan's theorem on local isometries
     vi: định lý Cartan về các phép đẳng cự địa phương
+    tr: yerel izometriler üzerine Cartan teoremi
   forms:
     en: [theorem of Cartan on local isometries]
     vi: [định lý của Cartan về các phép đẳng cự địa phương]
@@ -9824,6 +9877,7 @@
   term:
     en: focal point of a submanifold
     vi: tiêu điểm của một đa tạp con
+    tr: altmanifoldun odak noktası
   forms:
     en: [focal points of a submanifold]
     vi: [các tiêu điểm của một đa tạp con]
@@ -9836,6 +9890,7 @@
   term:
     en: geodesically complete manifold
     vi: đa tạp đầy đủ trắc địa
+    tr: jeodezik olarak tam manifold
   forms:
     en: [geodesically complete manifolds]
     vi: [các đa tạp đầy đủ trắc địa]
@@ -9846,6 +9901,7 @@
   term:
     en: Hopf-Rinow theorem
     vi: định lý Hopf-Rinow
+    tr: Hopf-Rinow teoremi
   forms:
     en: [theorem of Hopf and Rinow]
     vi: [định lý của Hopf và Rinow]
@@ -9856,6 +9912,7 @@
   term:
     en: length space
     vi: không gian độ dài
+    tr: uzunluk uzayı
   forms:
     en: [length spaces]
     vi: [các không gian độ dài]
@@ -9866,6 +9923,7 @@
   term:
     en: geodesic ray
     vi: tia trắc địa
+    tr: jeodezik ışın
   forms:
     en: [geodesic rays]
     vi: [các tia trắc địa]
@@ -9876,6 +9934,7 @@
   term:
     en: geodesic line
     vi: đường thẳng trắc địa
+    tr: jeodezik doğru
   forms:
     en: [geodesic lines]
     vi: [các đường thẳng trắc địa]
@@ -9886,6 +9945,7 @@
   term:
     en: closed geodesic
     vi: đường trắc địa đóng
+    tr: kapalı jeodezik
   forms:
     en: [closed geodesics]
     vi: [các đường trắc địa đóng]
@@ -9896,6 +9956,7 @@
   term:
     en: Myers-Steenrod theorem
     vi: định lý Myers-Steenrod
+    tr: Myers-Steenrod teoremi
   forms:
     en: [theorem of Myers and Steenrod]
     vi: [định lý của Myers và Steenrod]
@@ -9906,6 +9967,7 @@
   term:
     en: isometry group of a Riemannian manifold
     vi: nhóm đẳng cự của một đa tạp Riemann
+    tr: Riemann manifoldunun izometri grubu
   forms:
     en: [isometry groups of Riemannian manifolds]
     vi: [các nhóm đẳng cự của các đa tạp Riemann]
@@ -9917,6 +9979,7 @@
   term:
     en: second variation of energy
     vi: biến phân bậc hai của năng lượng
+    tr: enerjinin ikinci varyasyonu
   forms:
     en: [second variation of the energy]
     vi: [biến phân bậc hai của năng lượng của một đường trắc địa]
@@ -9927,6 +9990,7 @@
   term:
     en: index form of a geodesic
     vi: dạng chỉ số của một đường trắc địa
+    tr: jeodeziğin indeks formu
   forms:
     en: [index forms of geodesics]
     vi: [các dạng chỉ số của các đường trắc địa]
@@ -9937,6 +10001,7 @@
   term:
     en: index of a geodesic
     vi: chỉ số của một đường trắc địa
+    tr: jeodeziğin indeksi
   forms:
     en: [indices of geodesics]
     vi: [các chỉ số của các đường trắc địa]
@@ -9947,6 +10012,7 @@
   term:
     en: cut point along a geodesic
     vi: điểm cắt dọc theo một đường trắc địa
+    tr: jeodezik boyunca kesim noktası
   forms:
     en: [cut points along geodesics]
     vi: [các điểm cắt dọc theo các đường trắc địa]
@@ -9957,6 +10023,7 @@
   term:
     en: cut locus
     vi: quỹ tích cắt
+    tr: kesim noktaları kümesi
   forms:
     en: [cut loci]
     vi: [các quỹ tích cắt]
@@ -9967,6 +10034,7 @@
   term:
     en: Bonnet-Myers theorem
     vi: định lý Bonnet-Myers
+    tr: Bonnet-Myers teoremi
   forms:
     en: [theorem of Bonnet and Myers]
     vi: [định lý của Bonnet và Myers]
@@ -9977,6 +10045,7 @@
   term:
     en: Synge's theorem
     vi: định lý Synge
+    tr: Synge teoremi
   forms:
     en: [theorem of Synge]
     vi: [định lý của Synge]
@@ -9987,6 +10056,7 @@
   term:
     en: Frankel's theorem
     vi: định lý Frankel
+    tr: Frankel teoremi
   forms:
     en: [theorem of Frankel]
     vi: [định lý của Frankel]
@@ -9998,6 +10068,7 @@
   term:
     en: Cartan-Hadamard theorem
     vi: định lý Cartan-Hadamard
+    tr: Cartan-Hadamard teoremi
   forms:
     en: [theorem of Cartan and Hadamard]
     vi: [định lý của Cartan và Hadamard]
@@ -10008,6 +10079,7 @@
   term:
     en: Hadamard manifold
     vi: đa tạp Hadamard
+    tr: Hadamard manifoldu
   forms:
     en: [Hadamard manifolds]
     vi: [các đa tạp Hadamard]
@@ -10018,6 +10090,7 @@
   term:
     en: geodesically convex function
     vi: hàm lồi trắc địa
+    tr: jeodezik olarak dışbükey fonksiyon
   forms:
     en: [geodesically convex functions, geodesically convex]
     vi: [các hàm lồi trắc địa]
@@ -10028,6 +10101,7 @@
   term:
     en: Cartan's fixed point theorem
     vi: định lý điểm bất động Cartan
+    tr: Cartan sabit nokta teoremi
   forms:
     en: [fixed point theorem of Cartan]
     vi: [định lý điểm bất động của Cartan]
@@ -10038,6 +10112,7 @@
   term:
     en: axial isometry
     vi: phép đẳng cự có trục
+    tr: eksenli izometri
   forms:
     en: [axial isometries]
     vi: [các phép đẳng cự có trục]
@@ -10048,6 +10123,7 @@
   term:
     en: flat strip lemma
     vi: bổ đề dải phẳng
+    tr: düz şerit lemması
   forms:
     en: [flat strip]
     vi: [dải phẳng]
@@ -10058,6 +10134,7 @@
   term:
     en: Preissmann's theorem
     vi: định lý Preissmann
+    tr: Preissmann teoremi
   forms:
     en: [theorem of Preissmann]
     vi: [định lý của Preissmann]
@@ -10068,6 +10145,7 @@
   term:
     en: sphere at infinity
     vi: mặt cầu ở vô cực
+    tr: sonsuzdaki küre
   forms:
     en: [spheres at infinity]
     vi: [các mặt cầu ở vô cực]
@@ -10078,6 +10156,7 @@
   term:
     en: sheaf on a basis
     vi: bó trên một cơ sở
+    tr: taban üzerinde demet
   forms:
     en: [sheaves on a basis]
     vi: [các bó trên một cơ sở]
@@ -10088,6 +10167,7 @@
   term:
     en: gluing data for sheaves
     vi: dữ liệu dán các bó
+    tr: demetler için yapıştırma verisi
   home: G13/01-locally-ringed-spaces/03-lrs-gluing
   prerequisites: [sheaf]
   mathlib: none
@@ -10095,6 +10175,7 @@
   term:
     en: support of a section
     vi: giá của một lát cắt
+    tr: kesitin desteği
   forms:
     en: [supports of sections]
     vi: [giá của các lát cắt]
@@ -10105,6 +10186,7 @@
   term:
     en: ringed space
     vi: không gian vành
+    tr: halkalı uzay
   forms:
     en: [ringed spaces]
     vi: [các không gian vành]
@@ -10115,6 +10197,7 @@
   term:
     en: structure sheaf
     vi: bó cấu trúc
+    tr: yapı demeti
   forms:
     en: [structure sheaves]
     vi: [các bó cấu trúc]
@@ -10125,6 +10208,7 @@
   term:
     en: local homomorphism of local rings
     vi: đồng cấu địa phương giữa các vành địa phương
+    tr: yerel halkaların yerel homomorfizması
   forms:
     en: [local homomorphisms of local rings]
     vi: [các đồng cấu địa phương giữa các vành địa phương]
@@ -10135,6 +10219,7 @@
   term:
     en: locally ringed space
     vi: không gian vành địa phương
+    tr: yerel halkalı uzay
   forms:
     en: [locally ringed spaces]
     vi: [các không gian vành địa phương]
@@ -10145,6 +10230,7 @@
   term:
     en: residue field of a point
     vi: trường thặng dư của một điểm
+    tr: noktanın kalan sınıfı cismi
   forms:
     en: [residue fields of points]
     vi: [các trường thặng dư của các điểm]
@@ -10155,6 +10241,7 @@
   term:
     en: affine line over the integers
     vi: đường thẳng afin trên các số nguyên
+    tr: tam sayılar üzerinde afin doğru
   forms:
     en: []
     vi: []
@@ -10165,6 +10252,7 @@
   term:
     en: structure sheaf of a spectrum
     vi: bó cấu trúc của một phổ
+    tr: spektrumun yapı demeti
   forms:
     en: [structure sheaves of spectra]
     vi: [các bó cấu trúc của các phổ]
@@ -10175,6 +10263,7 @@
   term:
     en: affine scheme
     vi: lược đồ afin
+    tr: afin şema
   forms:
     en: [affine schemes]
     vi: [các lược đồ afin]
@@ -10185,6 +10274,7 @@
   term:
     en: dual numbers
     vi: các số đối ngẫu
+    tr: dual sayılar
   forms:
     en: [ring of dual numbers]
     vi: [vành các số đối ngẫu]
@@ -10195,6 +10285,7 @@
   term:
     en: infinitesimal thickening
     vi: phép làm dày vô cùng bé
+    tr: sonsuz küçük kalınlaştırma
   forms:
     en: [infinitesimal thickenings]
     vi: [các phép làm dày vô cùng bé]
@@ -10205,6 +10296,7 @@
   term:
     en: scheme
     vi: lược đồ
+    tr: şema
   forms:
     en: [schemes]
     vi: [các lược đồ]
@@ -10215,6 +10307,7 @@
   term:
     en: open subscheme
     vi: lược đồ con mở
+    tr: açık alt şema
   forms:
     en: [open subschemes]
     vi: [các lược đồ con mở]
@@ -10225,6 +10318,7 @@
   term:
     en: A-valued point
     vi: điểm với giá trị trong A
+    tr: A değerli nokta
   forms:
     en: [A-valued points]
     vi: [các điểm với giá trị trong A]
@@ -10235,9 +10329,11 @@
   term:
     en: gluing of schemes
     vi: phép dán các lược đồ
+    tr: şemaların yapıştırılması
   forms:
     en: [gluing data for schemes]
     vi: [dữ liệu dán các lược đồ]
+    tr: [şemalar için yapıştırma verisi]
   home: G13/03-schemes-and-gluing/04-schm-gluing
   prerequisites: [scheme, gluing-varieties]
   mathlib: AlgebraicGeometry.Scheme.GlueData
@@ -10245,6 +10341,7 @@
   term:
     en: projective n-space over a ring
     vi: không gian xạ ảnh n chiều trên một vành
+    tr: halka üzerinde n boyutlu projektif uzay
   forms:
     en: [projective n-spaces over rings]
     vi: [các không gian xạ ảnh n chiều trên các vành]
@@ -10254,6 +10351,7 @@
   term:
     en: affine communication lemma
     vi: bổ đề liên lạc afin
+    tr: afin iletişim lemması
   forms:
     en: []
     vi: []
@@ -10264,6 +10362,7 @@
   term:
     en: reduced scheme
     vi: lược đồ rút gọn
+    tr: indirgenmiş şema
   forms:
     en: [reduced schemes]
     vi: [các lược đồ rút gọn]
@@ -10274,6 +10373,7 @@
   term:
     en: Noetherian scheme
     vi: lược đồ Noether
+    tr: Noether şeması
   forms:
     en: [Noetherian schemes]
     vi: [các lược đồ Noether]
@@ -10284,6 +10384,7 @@
   term:
     en: integral scheme
     vi: lược đồ nguyên
+    tr: tamlık şeması
   forms:
     en: [integral schemes]
     vi: [các lược đồ nguyên]
@@ -10294,6 +10395,7 @@
   term:
     en: function field of an integral scheme
     vi: trường hàm của một lược đồ nguyên
+    tr: tamlık şemasının fonksiyon cismi
   forms:
     en: [function fields of integral schemes]
     vi: [các trường hàm của các lược đồ nguyên]
@@ -10304,6 +10406,7 @@
   term:
     en: quasi-separated scheme
     vi: lược đồ tựa tách
+    tr: kuazi ayrılmış şema
   forms:
     en: [quasi-separated schemes]
     vi: [các lược đồ tựa tách]
@@ -10314,6 +10417,7 @@
   term:
     en: S-scheme
     vi: S-lược đồ
+    tr: S-şeması
   forms:
     en: [S-schemes]
     vi: [các S-lược đồ]
@@ -10324,6 +10428,7 @@
   term:
     en: fibre product of schemes
     vi: tích thớ của các lược đồ
+    tr: şemaların lif çarpımı
   forms:
     en: [fibre products of schemes]
     vi: [các tích thớ của các lược đồ]
@@ -10334,6 +10439,7 @@
   term:
     en: fibre of a morphism
     vi: thớ của một cấu xạ
+    tr: morfizmanın lifi
   forms:
     en: [fibres of a morphism, fibres of morphisms]
     vi: [các thớ của một cấu xạ]
@@ -10344,6 +10450,7 @@
   term:
     en: base change of a scheme
     vi: phép đổi cơ sở của một lược đồ
+    tr: şemanın taban değişimi
   forms:
     en: [base changes of schemes]
     vi: [các phép đổi cơ sở của các lược đồ]
@@ -10354,6 +10461,7 @@
   term:
     en: open immersion of schemes
     vi: phép nhúng mở các lược đồ
+    tr: şemaların açık daldırması
   forms:
     en: [open immersions of schemes]
     vi: [các phép nhúng mở các lược đồ]
@@ -10364,6 +10472,7 @@
   term:
     en: closed immersion of schemes
     vi: phép nhúng đóng các lược đồ
+    tr: şemaların kapalı daldırması
   forms:
     en: [closed immersions of schemes]
     vi: [các phép nhúng đóng các lược đồ]
@@ -10374,6 +10483,7 @@
   term:
     en: immersion of schemes
     vi: phép nhúng các lược đồ
+    tr: şemaların daldırması
   forms:
     en: [immersions of schemes]
     vi: [các phép nhúng các lược đồ]
@@ -10384,6 +10494,7 @@
   term:
     en: closed subscheme
     vi: lược đồ con đóng
+    tr: kapalı alt şema
   forms:
     en: [closed subschemes]
     vi: [các lược đồ con đóng]
@@ -10394,6 +10505,7 @@
   term:
     en: scheme-theoretic intersection
     vi: giao theo nghĩa lược đồ
+    tr: şema anlamında kesişim
   forms:
     en: [scheme-theoretic intersections]
     vi: [các giao theo nghĩa lược đồ]
@@ -10404,6 +10516,7 @@
   term:
     en: reduced induced structure
     vi: cấu trúc rút gọn cảm sinh
+    tr: indüklenmiş indirgenmiş yapı
   forms:
     en: [reduced induced structures]
     vi: [các cấu trúc rút gọn cảm sinh]
@@ -10414,6 +10527,7 @@
   term:
     en: scheme-theoretic image
     vi: ảnh theo nghĩa lược đồ
+    tr: şema anlamında görüntü
   forms:
     en: [scheme-theoretic images]
     vi: [các ảnh theo nghĩa lược đồ]
@@ -10424,6 +10538,7 @@
   term:
     en: geometric point
     vi: điểm hình học
+    tr: geometrik nokta
   forms:
     en: [geometric points]
     vi: [các điểm hình học]
@@ -10434,6 +10549,7 @@
   term:
     en: geometrically irreducible scheme
     vi: lược đồ bất khả quy hình học
+    tr: geometrik olarak indirgenemez şema
   forms:
     en: [geometrically irreducible schemes]
     vi: [các lược đồ bất khả quy hình học]
@@ -10582,6 +10698,7 @@
   term:
     en: quasi-compact morphism
     vi: cấu xạ tựa compact
+    tr: kuazi kompakt morfizma
   forms:
     en: [quasi-compact morphisms]
     vi: [các cấu xạ tựa compact]
@@ -10592,6 +10709,7 @@
   term:
     en: affine morphism
     vi: cấu xạ afin
+    tr: afin morfizma
   forms:
     en: [affine morphisms]
     vi: [các cấu xạ afin]
@@ -10602,6 +10720,7 @@
   term:
     en: morphism of finite type
     vi: cấu xạ kiểu hữu hạn
+    tr: sonlu tipli morfizma
   forms:
     en: [morphisms of finite type]
     vi: [các cấu xạ kiểu hữu hạn]
@@ -10612,6 +10731,7 @@
   term:
     en: morphism of finite presentation
     vi: cấu xạ trình bày hữu hạn
+    tr: sonlu sunumlu morfizma
   forms:
     en: [morphisms of finite presentation]
     vi: [các cấu xạ trình bày hữu hạn]
@@ -10622,6 +10742,7 @@
   term:
     en: "Chevalley's theorem on images"
     vi: định lý Chevalley về ảnh
+    tr: görüntüler üzerine Chevalley teoremi
   home: G13/05-properties-of-morphisms/03-mph-finite-type
   prerequisites: [finite-type-morphism, constructible-set, noetherian-induction]
   mathlib: AlgebraicGeometry.Scheme.Hom.isConstructible_image
@@ -10629,6 +10750,7 @@
   term:
     en: finite morphism of schemes
     vi: cấu xạ hữu hạn các lược đồ
+    tr: şemaların sonlu morfizması
   forms:
     en: [finite morphisms of schemes]
     vi: [các cấu xạ hữu hạn các lược đồ]
@@ -10639,6 +10761,7 @@
   term:
     en: integral morphism
     vi: cấu xạ nguyên
+    tr: tam morfizma
   forms:
     en: [integral morphisms]
     vi: [các cấu xạ nguyên]
@@ -10649,6 +10772,7 @@
   term:
     en: quasi-finite morphism
     vi: cấu xạ tựa hữu hạn
+    tr: kuazi sonlu morfizma
   forms:
     en: [quasi-finite morphisms]
     vi: [các cấu xạ tựa hữu hạn]
@@ -10659,6 +10783,7 @@
   term:
     en: dimension of a scheme
     vi: số chiều của một lược đồ
+    tr: şemanın boyutu
   forms:
     en: [dimensions of schemes]
     vi: [các số chiều của lược đồ]
@@ -10669,6 +10794,7 @@
   term:
     en: codimension of a closed subset
     vi: đối chiều của một tập con đóng
+    tr: kapalı alt kümenin koboyutu
   forms:
     en: [codimensions of closed subsets]
     vi: [các đối chiều của tập con đóng]
@@ -10679,6 +10805,7 @@
   term:
     en: spreading out
     vi: phép trải rộng
+    tr: yayma
   home: G13/05-properties-of-morphisms/07-mph-spreading
   prerequisites: [finite-type-morphism, generic-point]
   mathlib: none
@@ -10686,6 +10813,7 @@
   term:
     en: normal scheme
     vi: lược đồ chuẩn tắc
+    tr: normal şema
   forms:
     en: [normal schemes]
     vi: [các lược đồ chuẩn tắc]
@@ -10696,6 +10824,7 @@
   term:
     en: normalization of an integral scheme
     vi: phép chuẩn hóa của một lược đồ nguyên
+    tr: tamlık şemasının normalleştirmesi
   forms:
     en: [normalizations of integral schemes]
     vi: [các phép chuẩn hóa của lược đồ nguyên]
@@ -10706,6 +10835,7 @@
   term:
     en: "Zariski's main theorem"
     vi: định lý chính Zariski
+    tr: Zariski ana teoremi
   home: G13/05-properties-of-morphisms/09-mph-computing
   prerequisites: [quasi-finite-morphism, finite-morphism-schemes, open-immersion-schemes]
   mathlib: AlgebraicGeometry.Scheme.Hom.exists_isIso_morphismRestrict_toNormalization
@@ -10713,6 +10843,7 @@
   term:
     en: diagonal morphism
     vi: cấu xạ đường chéo
+    tr: köşegen morfizma
   forms:
     en: [diagonal morphisms]
     vi: [các cấu xạ đường chéo]
@@ -10723,6 +10854,7 @@
   term:
     en: separated morphism
     vi: cấu xạ tách
+    tr: ayrılmış morfizma
   forms:
     en: [separated morphisms]
     vi: [các cấu xạ tách]
@@ -10733,9 +10865,11 @@
   term:
     en: specialization of points
     vi: phép đặc biệt hóa các điểm
+    tr: noktaların özelleşmesi
   forms:
     en: [specialization, specializations]
     vi: [phép đặc biệt hóa, điểm đặc biệt hóa]
+    tr: [özelleşme]
   home: G13/06-separated-and-proper/04-vlc-specialization
   prerequisites: [generic-point, scheme]
   mathlib: Specializes
@@ -10743,6 +10877,7 @@
   term:
     en: valuative criterion of separatedness
     vi: tiêu chuẩn định giá của tính tách
+    tr: ayrılmışlık için değerleme ölçütü
   home: G13/06-separated-and-proper/05-vlc-valuative-separated
   prerequisites: [separated-morphism, valuation-ring, quasi-separated-scheme]
   mathlib: AlgebraicGeometry.IsSeparated.eq_valuativeCriterion
@@ -10750,6 +10885,7 @@
   term:
     en: universally closed morphism
     vi: cấu xạ đóng phổ dụng
+    tr: evrensel kapalı morfizma
   forms:
     en: [universally closed morphisms, universally closed]
     vi: [các cấu xạ đóng phổ dụng, đóng phổ dụng]
@@ -10760,9 +10896,11 @@
   term:
     en: proper morphism of schemes
     vi: cấu xạ riêng các lược đồ
+    tr: şemaların has morfizması
   forms:
     en: [proper morphism, proper morphisms]
     vi: [cấu xạ riêng, các cấu xạ riêng]
+    tr: [has morfizma]
   home: G13/06-separated-and-proper/06-vlc-proper
   prerequisites: [separated-morphism, finite-type-morphism, universally-closed-morphism]
   mathlib: AlgebraicGeometry.IsProper
@@ -10770,6 +10908,7 @@
   term:
     en: valuative criterion of properness
     vi: tiêu chuẩn định giá của tính riêng
+    tr: haslık için değerleme ölçütü
   home: G13/06-separated-and-proper/07-vlc-valuative-proper
   prerequisites: [proper-morphism, valuative-criterion-separated]
   mathlib: AlgebraicGeometry.IsProper.eq_valuativeCriterion
@@ -10777,12 +10916,14 @@
   term:
     en: "Nagata's compactification theorem"
     vi: định lý compact hóa Nagata
+    tr: Nagata kompaktlaştırma teoremi
   home: G13/06-separated-and-proper/08-vlc-curves
   prerequisites: [proper-morphism, open-immersion-schemes]
 - id: sheaf-of-modules
   term:
     en: sheaf of modules
     vi: bó môđun
+    tr: modül demeti
   forms:
     en: [sheaves of modules]
     vi: [các bó môđun]
@@ -10793,6 +10934,7 @@
   term:
     en: tensor product of sheaves of modules
     vi: tích tensor của các bó môđun
+    tr: modül demetlerinin tensör çarpımı
   forms:
     en: [tensor products of sheaves of modules]
     vi: [các tích tensor của các bó môđun]
@@ -10803,6 +10945,7 @@
   term:
     en: sheaf of homomorphisms
     vi: bó các đồng cấu
+    tr: homomorfizma demeti
   forms:
     en: [sheaves of homomorphisms]
     vi: [các bó đồng cấu]
@@ -10813,6 +10956,7 @@
   term:
     en: locally free sheaf
     vi: bó tự do địa phương
+    tr: yerel serbest demet
   forms:
     en: [locally free sheaves]
     vi: [các bó tự do địa phương]
@@ -10823,6 +10967,7 @@
   term:
     en: pullback of a sheaf of modules
     vi: kéo lùi của một bó môđun
+    tr: modül demetinin geri çekmesi
   forms:
     en: [pullbacks of sheaves of modules]
     vi: [các kéo lùi của bó môđun]
@@ -10833,6 +10978,7 @@
   term:
     en: sheaf associated with a module
     vi: bó liên kết với một môđun
+    tr: modüle eşlik eden demet
   forms:
     en: [sheaves associated with modules]
     vi: [các bó liên kết với môđun]
@@ -10843,6 +10989,7 @@
   term:
     en: quasi-coherent sheaf
     vi: bó tựa mạch lạc
+    tr: kuazi koherent demet
   forms:
     en: [quasi-coherent sheaves]
     vi: [các bó tựa mạch lạc]
@@ -10853,6 +11000,7 @@
   term:
     en: coherent sheaf
     vi: bó mạch lạc
+    tr: koherent demet
   forms:
     en: [coherent sheaves]
     vi: [các bó mạch lạc]
@@ -10863,6 +11011,7 @@
   term:
     en: sheaf of ideals
     vi: bó iđêan
+    tr: ideal demeti
   forms:
     en: [sheaves of ideals]
     vi: [các bó iđêan]
@@ -10873,6 +11022,7 @@
   term:
     en: relative spectrum
     vi: phổ tương đối
+    tr: bağıl spektrum
   forms:
     en: [relative spectra]
     vi: [các phổ tương đối]
@@ -10883,6 +11033,7 @@
   term:
     en: fibre of a sheaf of modules
     vi: thớ thặng dư của một bó môđun
+    tr: modül demetinin lifi
   forms:
     en: [fibres of sheaves of modules]
     vi: [các thớ thặng dư của bó môđun]
@@ -10893,6 +11044,7 @@
   term:
     en: support of a sheaf
     vi: giá của một bó
+    tr: demetin desteği
   forms:
     en: [supports of sheaves]
     vi: [các giá của bó]
@@ -10903,6 +11055,7 @@
   term:
     en: twisting sheaf
     vi: bó xoắn Serre
+    tr: burgu demeti
   forms:
     en: [twisting sheaves]
     vi: [các bó xoắn Serre]
@@ -10913,6 +11066,7 @@
   term:
     en: globally generated sheaf
     vi: bó sinh bởi các lát cắt toàn cục
+    tr: global üreteçli demet
   forms:
     en: [globally generated sheaves]
     vi: [các bó sinh bởi lát cắt toàn cục]
@@ -10923,6 +11077,7 @@
   term:
     en: Proj of a graded ring
     vi: Proj của một vành phân bậc
+    tr: "dereceli halkanın Proj'u"
   home: G13/07-proj/02-prj-proj
   prerequisites: [graded-ring, homogeneous-ideal, projective-space-over-ring, scheme]
   mathlib: AlgebraicGeometry.Proj
@@ -10930,6 +11085,7 @@
   term:
     en: irrelevant ideal
     vi: iđêan không liên quan
+    tr: ilgisiz ideal
   home: G13/07-proj/02-prj-proj
   prerequisites: [graded-ring, homogeneous-ideal]
   mathlib: HomogeneousIdeal.irrelevant
@@ -10937,6 +11093,7 @@
   term:
     en: weighted projective space
     vi: không gian xạ ảnh có trọng số
+    tr: ağırlıklı projektif uzay
   forms:
     en: [weighted projective space, weighted projective spaces]
     vi: [không gian xạ ảnh có trọng số, các không gian xạ ảnh có trọng số]
@@ -10947,6 +11104,7 @@
   term:
     en: saturation of a homogeneous ideal
     vi: phép bão hòa của một iđêan thuần nhất
+    tr: homojen idealin doygunlaştırması
   home: G13/07-proj/03-prj-examples
   prerequisites: [proj-of-graded-ring, closed-subscheme, irrelevant-ideal]
   mathlib: none
@@ -10954,6 +11112,7 @@
   term:
     en: projective morphism
     vi: cấu xạ xạ ảnh
+    tr: projektif morfizma
   forms:
     en: [projective morphism, projective morphisms]
     vi: [cấu xạ xạ ảnh, các cấu xạ xạ ảnh]
@@ -10964,6 +11123,7 @@
   term:
     en: blow-up of a closed subscheme
     vi: phép nổ một lược đồ con đóng
+    tr: kapalı alt şemanın patlatılması
   forms:
     en: [blow-up of a closed subscheme, blow-ups of closed subschemes]
     vi: [phép nổ một lược đồ con đóng, các phép nổ lược đồ con đóng]
@@ -10974,6 +11134,7 @@
   term:
     en: exceptional divisor of a blow-up
     vi: ước ngoại lệ của một phép nổ
+    tr: patlatmanın istisnai böleni
   forms:
     en: [exceptional divisor of a blow-up, exceptional divisors of blow-ups]
     vi: [ước ngoại lệ của một phép nổ, các ước ngoại lệ của các phép nổ]
@@ -10984,6 +11145,7 @@
   term:
     en: quasi-projective morphism
     vi: cấu xạ tựa xạ ảnh
+    tr: kuazi projektif morfizma
   forms:
     en: [quasi-projective morphism, quasi-projective morphisms]
     vi: [cấu xạ tựa xạ ảnh, các cấu xạ tựa xạ ảnh]
@@ -10994,6 +11156,7 @@
   term:
     en: "Chow's lemma"
     vi: bổ đề Chow
+    tr: Chow lemması
   home: G13/07-proj/08-prj-chow
   prerequisites: [projective-morphism, quasi-projective-morphism, proper-morphism]
   mathlib: none

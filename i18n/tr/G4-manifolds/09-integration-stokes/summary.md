@@ -13,7 +13,7 @@ reviewed_by: ""
 - Stokes teoremi: sınırı olan yönlendirilmiş bir manifold üzerinde kompakt destekli bir $(n-1)$-form için $\int_M d\omega = \int_{\partial M} \omega$ eşitliği geçerlidir (@thm:stk-stokes). Tam bir formun, sınırı olmayan kompakt bir manifold üzerindeki integrali $0$'dır (@prop:stk-exact-zero) ve kompakt bir manifoldun kendi sınırı üzerine pürüzsüz bir retraksiyonu yoktur (@prop:stk-no-retraction).
 - $\mathbb{R}^2$ ve $\mathbb{R}^3$ içinde Stokes teoremi, Green teoremini, diverjans teoremini ve klasik Stokes teoremini verir (@prop:stk-green, @prop:stk-gauss, @prop:stk-classical-stokes).
 - Yönlendirilmiş bir Riemann manifoldunun @eq:stk-volume-chart eşitliğindeki hacim formu $dV_g$'dir. Bir vektör alanının diverjansı $\mathcal{L}_X dV_g = (\operatorname{div} X) \, dV_g$ ile tanımlanır (@def:stk-divergence) ve diverjans teoremi geçerlidir (@thm:stk-divergence). Green özdeşlikleri de vardır (@prop:stk-green-identities). $SO(3)$ grubunun iki yanlı değişmez metriğe göre hacmi $16\sqrt{2}\pi^2$'dir.
-- Bir yüzey üzerinde bir çatının bağlantı formu için $d\theta = -K \, dA$ geçerlidir (@eq:stk-connection-curvature). Stokes teoremiyle birlikte bu, G3'teki yerel Gauss-Bonnet teoremini verir.
+- Bir yüzey üzerinde bir çatının koneksiyon formu için $d\theta = -K \, dA$ geçerlidir (@eq:stk-connection-curvature). Stokes teoremiyle birlikte bu, G3'teki yerel Gauss-Bonnet teoremini verir.
 - Bilgisayarla formların integralleri, Gauss-Legendre kuralları kullanılarak alınan harita integrallerinin toplamıdır (@alg:stk-integrate) ve Stokes teoreminin iki tarafı karşılaştırılabilir (@alg:stk-stokes-check).
 
 ## Semboller

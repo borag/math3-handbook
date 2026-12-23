@@ -20,7 +20,7 @@ Foucault, 1851'de Paris'te Dünya'nın dönüşünü bir sarkaçla gösterdi [@f
 
 Bölüm 10 kompakt bir yüzeyi basit bölgelere keser ve yerel teoremi parçalar üzerinde toplar. Köşelerdeki açılar ve sınır integralleri birleşerek $2\pi$ çarpı Euler karakteristiği olur ve sonuç, global Gauss-Bonnet teoremi $\iint_S K\,dA = 2\pi\chi(S)$ olur. @exr:lgb-annulus ilk adımdır: bir kuşak için teoremde $2\pi$ yerine $0$ bulunur. Bölüm 12 @thm:lgb-angle-sum teoremini, alanın $\pi$ eksi açılar toplamı olduğu hiperbolik düzlemin üçgenleri için kullanır.
 
-G8 cildinde @sec:lgb-angles kısmındaki çatı, bir Riemann yüzeyi üzerinde ortonormal çatı olur ve $a\,du + b\,dv$ onun bağlantı formu olur. Onun dış türevi, alan formunun $-K$ katıdır. İspatın Green teoremini kullanan adımı budur. @thm:lgb-holonomy ve @prop:lgb-small-loop, bir bağlantının eğriliğinin alan başına holonomisi olduğu olgusunun iki boyutlu hâlidir. Chern'in teoremi bütün çift boyutlarda veren içsel ispatı, yani Chern-Gauss-Bonnet teoremi, G11'dedir.
+G8 cildinde @sec:lgb-angles kısmındaki çatı, bir Riemann yüzeyi üzerinde ortonormal çatı olur ve $a\,du + b\,dv$ onun koneksiyon formu olur. Onun dış türevi, alan formunun $-K$ katıdır. İspatın Green teoremini kullanan adımı budur. @thm:lgb-holonomy ve @prop:lgb-small-loop, bir koneksiyonun eğriliğinin alan başına holonomisi olduğu olgusunun iki boyutlu hâlidir. Chern'in teoremi bütün çift boyutlarda veren içsel ispatı, yani Chern-Gauss-Bonnet teoremi, G11'dedir.
 
 ## Başka kitaplar
 

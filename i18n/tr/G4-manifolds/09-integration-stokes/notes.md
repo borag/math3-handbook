@@ -18,7 +18,7 @@ Jordan 1887'de düzlem eğrileri için ayırma teoremini ifade edip ispatladı [
 
 ## Buradan nereye
 
-Bölüm 10, kapalı formların tam formlara göre bölümü olan de Rham kohomolojisini kurar. Stokes teoremi ilk değişmezlerini verir: $\int_{S^1} d\theta = 2\pi$ integrali $H^1(S^1) \ne 0$ olduğunu, $4\pi$ alanı ise $H^2(S^2) \ne 0$ olduğunu gösterir. Kompakt, bağlantılı, yönlendirilmiş bir manifold üzerindeki integral $H^n(M) \cong \mathbb{R}$ izomorfizmasını verir ve bu tür manifoldlar arasındaki bir dönüşümün derecesi bir tam sayı olur. Bölüm 12, bir Lie grubunun sol ötelemelerinin koruduğu hacim formlarını kurar (@exr:stk-lie-orientable alıştırmasındaki gibi). Riemann geometrisi olan G8, @sec:stk-riemannian kısmındaki diverjans teoremini Laplace-Beltrami operatörüyle kullanır ve kompakt yüzeyler için Gauss-Bonnet teoremini @sec:stk-link-g3 kısmındaki bağlantı formuyla ispatlar.
+Bölüm 10, kapalı formların tam formlara göre bölümü olan de Rham kohomolojisini kurar. Stokes teoremi ilk değişmezlerini verir: $\int_{S^1} d\theta = 2\pi$ integrali $H^1(S^1) \ne 0$ olduğunu, $4\pi$ alanı ise $H^2(S^2) \ne 0$ olduğunu gösterir. Kompakt, bağlantılı, yönlendirilmiş bir manifold üzerindeki integral $H^n(M) \cong \mathbb{R}$ izomorfizmasını verir ve bu tür manifoldlar arasındaki bir dönüşümün derecesi bir tam sayı olur. Bölüm 12, bir Lie grubunun sol ötelemelerinin koruduğu hacim formlarını kurar (@exr:stk-lie-orientable alıştırmasındaki gibi). Riemann geometrisi olan G8, @sec:stk-riemannian kısmındaki diverjans teoremini Laplace-Beltrami operatörüyle kullanır ve kompakt yüzeyler için Gauss-Bonnet teoremini @sec:stk-link-g3 kısmındaki koneksiyon formuyla ispatlar.
 
 ## Başka kitaplar
 

@@ -14,7 +14,7 @@ Bölüm 9, bir Abel kategorisinde beş lemmasını ve yılan lemmasını ispatla
 
 ## G13 Şemalar
 
-Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bir ön demetin demetleştirilmesini tanımladı. G13, halkaların demetlerinden başlar. Bir halkanın spektrumunu yerel olarak halkalı bir uzay olarak inşa eder ve spektrumları yapıştırarak şemalar elde eder. Değişmeli halkalar ile afin şemalar arasındaki dualite, Bölüm 3 anlamında bir kategoriler denkliğidir. Şemaların lif çarpımları Bölüm 5'teki limitlerdir ve bir şemanın noktalar funktörü, Bölüm 4'teki Yoneda lemmasının bir uygulamasıdır. Bu kitabın yanında G7 de gerekir.
+Bölüm 12, bir topolojik uzay üzerindeki demetleri, onların saplarını ve bir ön demetin demetleştirilmesini tanımladı. G13, halkaların demetlerinden başlar. Bir halkanın spektrumunu yerel halkalı bir uzay olarak inşa eder ve spektrumları yapıştırarak şemalar elde eder. Değişmeli halkalar ile afin şemalar arasındaki dualite, Bölüm 3 anlamında bir kategoriler denkliğidir. Şemaların lif çarpımları Bölüm 5'teki limitlerdir ve bir şemanın noktalar funktörü, Bölüm 4'teki Yoneda lemmasının bir uygulamasıdır. Bu kitabın yanında G7 de gerekir.
 
 ## F10 Topos Teorisi
 
