@@ -1,7 +1,7 @@
 ---
 title: "Diskriminantın işareti ve kalanı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/07-nrmd-stickelberger.md
-source_hash: "27e9f993"
+source_hash: "29341ffc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Demek ki diskriminant kökler hakkında bilgi verir. Bir $a$ kökü olan, indirg
 
 Bir kuadratik cisim için @eq:nrmd-quadratic gereğince $d_K \equiv 0$ ya da $1 \pmod 4$ olur. Aynısı her derecede doğrudur.
 
-::: theorem thm:nrmd-stickelberger (Diskriminantlar üzerine Stickelberger teoremi)
+::: theorem thm:nrmd-stickelberger (Diskriminantlar üzerine Stickelberger teoremi) {lean="none: Mathlib does not have the theorem of Stickelberger that a discriminant is 0 or 1 modulo 4, whose proof splits the determinant into even and odd permutations"}
 $w_1, \dots, w_n$, $K$'nin $\mathbb{Q}$ üzerinde, $K$'nin tam sayılarından oluşan bir tabanı olsun. O zaman şu geçerlidir:
 $$ \operatorname{disc}(w_1, \dots, w_n) \equiv 0 \text{ ya da } 1 \pmod 4 . $$
 Özel olarak $d_K \equiv 0$ ya da $1 \pmod 4$ olur.

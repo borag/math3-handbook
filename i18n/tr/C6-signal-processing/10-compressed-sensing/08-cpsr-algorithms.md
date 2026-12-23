@@ -1,7 +1,7 @@
 ---
 title: "Hızlı yöntemler ve Fourier verileri"
 source: content/C6-signal-processing/10-compressed-sensing/08-cpsr-algorithms.md
-source_hash: "9386c207"
+source_hash: "7e8417d4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Uygulamada $N$ milyonlarca olabilir. O zaman elemanları normal olan bir matrisi
 
 Tarayıcı frekansları seçer, dolayısıyla matrisi Fourier matrisinin satırlarından oluşur. Onunla bir çarpım bir hızlı Fourier dönüşümüne mal olur.
 
-::: proposition prop:cpsr-fourier (Rastgele frekanslar, ispatsız)
+::: proposition prop:cpsr-fourier (Rastgele frekanslar, ispatsız) {lean="none: the book states this result without a proof, and its proof needs chaining bounds for random processes that Mathlib does not have"}
 Şu özellikte bir $C$ sabiti vardır. $0 < \delta < 1$ ve $m \ge C \delta^{-2} k (\log N)^4$ olsun. $\{0, \dots, N - 1\}$'den $m$ tane $j_1, \dots, j_m$ frekansını bağımsız olarak ve eşit olasılıklarla seçin ve $A$'nın elemanları $1 \le l \le m$ ve $0 \le n < N$ için $\frac{1}{\sqrt m} e^{-2\pi i j_l n/N}$ olsun. O zaman en az $1 - N^{-(\log N)^3}$ olasılıkla $\delta_k \le \delta$'dır.
 :::
 
@@ -90,7 +90,7 @@ func Threshold(a [][]float64, y []float64, k, n int) []float64 {
 ```
 :::
 
-::: theorem thm:cpsr-hard-thresholding (Yinelemeli sert eşiklemenin hatası)
+::: theorem thm:cpsr-hard-thresholding (Yinelemeli sert eşiklemenin hatası) {lean="none: the error of iterative hard thresholding needs the best k-term approximation as an operator and the bound for products of sparse vectors, which the Lean files do not state"}
 $3k \le N$ olsun, $x \in \mathbb{K}^N$, $k$-seyrek olsun ve $y = Ax + e$ olsun. O zaman @eq:cpsr-hard içindeki vektörler şunu sağlar:
 $$ \lVert x_{n+1} - x \rVert \le 2 \delta_{3k} \lVert x_n - x \rVert + 2 \sqrt{1 + \delta_{2k}} \, \lVert e \rVert . $$ {#eq:cpsr-hard-error}
 $\delta_{3k} < \frac12$ ve $e = 0$ ise $x_n \to x$ olur.

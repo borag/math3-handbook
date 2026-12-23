@@ -1,7 +1,7 @@
 ---
 title: "İdealleri saymak"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/04-dzet-ideals.md
-source_hash: "cdf251ee"
+source_hash: "c6ab0db6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ $X \leq 60$ için, $\mathbb{Z}[\sqrt[3]2]$'nin normu en çok $X$ olan ideallerin
 
 Sayım ideallerin bir listesini gerektirmez. Asal idealleri birbiri ardına yerleştiren bir kalbur, normu $m$ olan ideallerin $a_m$ sayısını bütün $m \leq X$ için bir defada bulur.
 
-::: algorithm alg:dzet-ideal-count (Her norm için ideallerin sayısı)
+::: algorithm alg:dzet-ideal-count (Her norm için ideallerin sayısı) {lean="none: the specification of the algorithm is the count of the ideals of bounded norm with its error term, and the Lean statement leaves the error term out"}
 Girdi: $\mathbb{Z}[a]$, $K = \mathbb{Q}(a)$'nın tam sayılar halkası olacak biçimde bir $a$ kökü olan monik ve indirgenemez bir $f \in \mathbb{Z}[x]$ polinomu ve bir $X \geq 1$ tam sayısı. Çıktı: normu $1, \dots, X$ olan ideallerin $a_1, \dots, a_X$ sayıları.
 
 ```go file=examples/T2/zeta/zeta.go region=ideals

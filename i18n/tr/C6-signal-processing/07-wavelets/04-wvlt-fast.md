@@ -1,7 +1,7 @@
 ---
 title: "Hızlı algoritma"
 source: content/C6-signal-processing/07-wavelets/04-wvlt-fast.md
-source_hash: "effc774a"
+source_hash: "32d90928"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\varphi$ ve $\psi$, $h$ ve $g$ filtreleriyle, @thm:wvlt-mallat-meyer teoreminde
 $$ a_j[k] = \langle \varphi_{j, k}, f \rangle , \qquad d_j[k] = \langle \psi_{j, k}, f \rangle . $$ {#eq:wvlt-coefficients}
 $a_j$ sayıları $f$'yi $j$ ölçeğinde betimler, $d_j$'ler ise $j + 1$ ölçeğine götüren ayrıntılardır. Bunları hesaplamak için ilk ölçekten sonra integral gerekmez ve $\varphi$ ve $\psi$ fonksiyonlarının kendilerine hiçbir zaman ihtiyacımız olmaz.
 
-::: theorem thm:wvlt-fast (Hızlı dalgacık dönüşümü)
+::: theorem thm:wvlt-fast (Hızlı dalgacık dönüşümü) {lean="none: the fast wavelet transform needs the scaling functions and wavelets of a multiresolution analysis, which Mathlib does not have"}
 Bütün $j$, $k$, $n \in \mathbb{Z}$ için şu geçerlidir:
 $$ a_j[k] = \sum_n \overline{h[n]} \, a_{j + 1}[2k + n] , \qquad d_j[k] = \sum_n \overline{g[n]} \, a_{j + 1}[2k + n] , $$ {#eq:wvlt-down}
 $$ a_{j + 1}[n] = \sum_k h[n - 2k] \, a_j[k] + \sum_k g[n - 2k] \, d_j[k] . $$ {#eq:wvlt-up}
@@ -91,7 +91,7 @@ Algoritma, hiçbir fonksiyon olmadan, diziler için de anlamlıdır. Alt örnekl
 $$ a[k] = \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \quad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \quad y[n] = \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . $$ {#eq:wvlt-bank}
 $m_0$, $m_1$, $\tilde m_0$, $\tilde m_1$, sırasıyla $h$, $g$, $\tilde h$, $\tilde g$'nin $\sqrt2$'ye bölünmüş dönüşümleri olsun.
 
-::: proposition prop:wvlt-perfect-reconstruction (Tam geri kurma)
+::: proposition prop:wvlt-perfect-reconstruction (Tam geri kurma) {lean="none: the conditions for perfect reconstruction need the filter bank with up and down sampling as maps of l^2 and their responses on the circle, which the Lean files do not develop"}
 @eq:wvlt-bank bankası her $x \in \ell^2(\mathbb{Z})$ için $y = x$'i ancak ve ancak her $\omega$ için şunlar geçerliyse verir:
 $$ \begin{aligned} m_0(\omega) \, \overline{\tilde m_0(\omega)} + m_1(\omega) \, \overline{\tilde m_1(\omega)} &= 1 , \\ m_0(\omega) \, \overline{\tilde m_0(\omega + \pi)} + m_1(\omega) \, \overline{\tilde m_1(\omega + \pi)} &= 0 . \end{aligned} $$ {#eq:wvlt-perfect}
 :::

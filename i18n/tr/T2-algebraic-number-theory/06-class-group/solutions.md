@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/T2-algebraic-number-theory/06-class-group/solutions.md
-source_hash: "18a0dc81"
+source_hash: "aaf2ed6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -175,11 +175,11 @@ Demek ki norm $-69/-3 = 23$'tür.
 Program, @alg:fcls-class-group içindeki `Group`'tur; grup sonlu olana ve mertebesi `Classes`'ın verdiği mertebe olana kadar iki katına çıkan bir arama büyüklüğüyle çağrılır. $243$ cisim vardır: $122$ sanal cisim ($d = -1$ ile birlikte) ve $121$ gerçek cisim. Aşağıdaki $37$ durum dışında bütün gruplar devirlidir.
 
 | Grup | $d$ |
-| --- | --- |
-| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195, -190, -177, -133, -130, -102, -93, -85, -78, -70, -57, -42, -33, -30, -21, 130, 170, 195$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154, -145, -141, -138, -114, -77, -69, -66, -65$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186, -182, -174, -170, -129, -110$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185, -161$ |
+| --- | --------- |
+| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195$, $-190$, $-177$, $-133$, $-130$, $-102$, $-93$, $-85$, $-78$, $-70$, $-57$, $-42$, $-33$, $-30$, $-21$, $130$, $170$, $195$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154$, $-145$, $-141$, $-138$, $-114$, $-77$, $-69$, $-66$, $-65$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186$, $-182$, $-174$, $-170$, $-129$, $-110$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185$, $-161$ |
 | $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2$ | $-165, -105$ |
 
 Mertebeler Bölüm 8'in indirgenmiş formlarıyla, `quadratic` paketinin `ClassNumber` fonksiyonunda kontrol edilir. İki programın ortak kodu yoktur ve $243$ cismin hepsinde uyuşurlar. `classgroup` paketinin `TestTable` testi bunu yineler.

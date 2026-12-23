@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/solutions.md
-source_hash: "cf1b6ea1"
+source_hash: "552af31f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:msf-catenoid-isothermal
-1. $\mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0)$ ve $\mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1)$ olur. Böylece $E = a^2\cosh^2(z/a)$, $F = 0$ ve $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$ bulunur. O zaman ancak ve ancak $a = 1$ ise $E = G$ olur.
+1. Şunlar vardır:
+   $$ \begin{gathered} \mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0), \\ \mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1) . \end{gathered} $$
+   Böylece $E = a^2\cosh^2(z/a)$, $F = 0$ ve $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$ bulunur. O zaman ancak ve ancak $a = 1$ ise $E = G$ olur.
 2. $z = av$ ile harita $a(\cosh v\cos u, \cosh v\sin u, v)$ olur; bu, @exr:msf-catenoid-harmonic alıştırmasındaki $\mathbf{c}$ haritasının $a$ katıdır. Böylece $E = G = a^2\cosh^2 v$ ve $F = 0$ olur.
 3. $\mathbf{x}(u, \zeta(v))$ haritası için $E = \rho(\zeta)^2$, $F = 0$ ve $G = (1 + \rho'(\zeta)^2)\zeta'^2$ olur. Harita, $\zeta' = \rho(\zeta)/\sqrt{1 + \rho'(\zeta)^2}$ olduğunda izotermaldir.
 :::

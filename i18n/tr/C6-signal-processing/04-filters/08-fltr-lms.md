@@ -1,7 +1,7 @@
 ---
 title: "Öğrenen bir filtre"
 source: content/C6-signal-processing/04-filters/08-fltr-lms.md
-source_hash: "b0cc5efe"
+source_hash: "682b47a4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Program `examples/C6/filters/lms.go`'dur. Bir örnek $2L + 1$ çarpmaya mal olur
 
 $(x_n, d[n])$ çiftleri farklı $n$'ler için bağımsızsa analiz temizdir. $x_n$ ve $x_{n+1}$, $L - 1$ örneği paylaştığından, bu, gerçek bir filtre için doğru değildir. Sonuç yine de küçük adımları iyi betimler.
 
-::: proposition prop:fltr-lms-mean (Katsayıların ortalaması)
+::: proposition prop:fltr-lms-mean (Katsayıların ortalaması) {lean="none: the mean of the LMS taps needs the independence of the data from the past taps and the expectation of a recursion of random vectors, which has no short proof from Mathlib"}
 $n \ge 0$ için $(x_n, d[n])$ çiftleri bağımsız, aynı dağılımlı ve ikinci momentleri sonlu olsun. $R = \mathbb{E}\, [x_n x_n^{\mathsf T}]$ pozitif tanımlı olsun ve $h^* = R^{-1}\, \mathbb{E}\, [d[n]\, x_n]$ koyun. Sabit tutulan bir $h_0$ başlangıcı için @eq:fltr-lms içindeki katsayılar şunu sağlar:
 $$ \mathbb{E}\, h_n - h^* = (I - \mu R)^n\, (h_0 - h^*) . $$ {#eq:fltr-lms-mean}
 Demek ki $\lambda_{\max}$, $R$'nin en büyük özdeğeri olmak üzere, ancak ve ancak $0 < \mu < \frac{2}{\lambda_{\max}}$ ise her $h_0$ başlangıcı için $\mathbb{E}\, h_n \to h^*$ olur.

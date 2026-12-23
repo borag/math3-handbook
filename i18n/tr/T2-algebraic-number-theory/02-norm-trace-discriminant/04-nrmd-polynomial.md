@@ -1,7 +1,7 @@
 ---
 title: "Bir polinomun diskriminantı"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/04-nrmd-polynomial.md
-source_hash: "dafb02eb"
+source_hash: "d0fb8c1a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Son hesap, işi azaltan bir olguyu kullanır. $v \neq 0$ olan rasyonel $u$ ve $v
 $$ \operatorname{N}(u - va) = \prod_i (u - va_i) = v^n f(u/v) . $$ {#eq:nrmd-norm-linear}
 Demek ki $a$'ya göre doğrusal ifadelerin normları $f(x)$'in değerleridir. Aynı yöntem bu biçimdeki her üç terimlinin diskriminantını verir.
 
-::: proposition prop:nrmd-trinomial (Bir üç terimlinin diskriminantı)
+::: proposition prop:nrmd-trinomial (Bir üç terimlinin diskriminantı) {lean="none: Mathlib has no closed formula for the discriminant of a trinomial, and the proof through the norm of the derivative at a root is long"}
 $n \ge 2$ için şu geçerlidir:
 $$ \operatorname{disc}(x^n + ax + b) = (-1)^{n(n-1)/2}\bigl( n^n b^{n-1} + (-1)^{n-1}(n-1)^{n-1}a^n \bigr) . $$ {#eq:nrmd-trinomial}
 :::

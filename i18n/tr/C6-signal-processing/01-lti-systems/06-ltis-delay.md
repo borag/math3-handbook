@@ -1,7 +1,7 @@
 ---
 title: "Kazanç, faz ve gecikme"
 source: content/C6-signal-processing/01-lti-systems/06-ltis-delay.md
-source_hash: "1050c1bf"
+source_hash: "20e3a4f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} =
 
 $h$ üzerindeki koşul seriyi terim terim türevlememize izin verir; bu da ikinci biçimi verir. $\omega$ yakınında, türevlenebilir $g > 0$ ve $\theta$ ile $\hat h = g\, e^{i\theta}$'dır. O zaman $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$ olur. Demek ki $\tau = -\theta'$'dür ve sanal kısım ancak ve ancak $g'(\omega) = 0$ ise $0$'dır.
 
-::: proposition prop:ltis-group-delay (Filtre zarfı geciktirir)
+::: proposition prop:ltis-group-delay (Filtre zarfı geciktirir) {lean="none: the envelope bound needs a Taylor expansion of the frequency response and of a twice differentiable envelope inside the convolution sum, which has no short proof from Mathlib"}
 $\sum_n n^2 \lvert h[n] \rvert < \infty$, $\hat h(\omega_0) \ne 0$ ve $\lvert \hat h \rvert'(\omega_0) = 0$ olsun. $a \colon \mathbb{R} \to \mathbb{C}$, $\lvert a'' \rvert \le M$ olan, iki kez sürekli türevlenebilir bir fonksiyon ve $\varepsilon > 0$ olsun. $x[n] = a(\varepsilon n)\, e^{i\omega_0 n}$ girdisi, bütün $n \in \mathbb{Z}$'ler için şunu sağlayan bir $y$ çıktısı verir:
 $$ \Big\lvert y[n] - \hat h(\omega_0)\, e^{i\omega_0 n}\, a\big( \varepsilon (n - \tau(\omega_0)) \big) \Big\rvert \le \frac{\varepsilon^2 M}{2} \Big( \sum_k k^2 \lvert h[k] \rvert + \lvert \hat h(\omega_0) \rvert\, \tau(\omega_0)^2 \Big) $$ {#eq:ltis-envelope-error}
 :::

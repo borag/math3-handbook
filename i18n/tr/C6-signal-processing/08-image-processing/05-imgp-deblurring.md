@@ -1,7 +1,7 @@
 ---
 title: "Bir bulanıklığı geri almak"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "88c53945"
+source_hash: "070c0f28"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ yeter ki hiçbir $\hat h[k, l]$ $0$ olmasın.
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{hepsi için: } i, j , $$ {#eq:imgp-stationary}
 ve $r_w$ ile $w$ için de aynısını varsayalım. $f$'nin her elemanının $w$'nin her elemanıyla ilişkisiz olduğunu da varsayalım. $S_f = \hat r_f$ ve $S_w = \hat r_w$ dönüşümleri *güç spektrumlarıdır*. Gerçektirler ve en az $0$'dırlar, çünkü $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$'dir. Beyaz gürültü için $S_w = \sigma^2$'dir.
 
-::: proposition prop:imgp-wiener-deconvolution (Wiener filtresiyle ters evrişim)
+::: proposition prop:imgp-wiener-deconvolution (Wiener filtresiyle ters evrişim) {lean="none: the least mean error among linear maps needs the two-dimensional discrete Fourier transform of random images with the power spectra of the model, which Mathlib does not combine"}
 Bu modelde her $k, l$ için $S_w[k, l] > 0$ olsun. Bütün $B \colon \mathbb{R}^{M \times N} \to \mathbb{R}^{M \times N}$ doğrusal dönüşümleri arasında $\mathbb{E} \lVert Bg - f \rVert^2$ ortalama hatası yalnız biri için en küçüktür; bu, şunu sağlayan $v$ maskesiyle evrişimdir:
 $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp-wiener}
 Piksel başına en küçük ortalama hata $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$'dir.

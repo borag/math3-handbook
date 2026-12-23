@@ -1,7 +1,7 @@
 ---
 title: "Bir cisim üzerindeki mutlak değerler"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/02-padl-absolute-values.md
-source_hash: "eca9a060"
+source_hash: "27117a7b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Gerçekten, $\lvert x \rvert > \lvert y \rvert$ olsun. O zaman $\lvert x \rvert 
 Köşeleri $\mathbb{Q}$'da olan üç üçgen ve $5$-adik uzaklıkta kenar uzunlukları. Her birinde en uzun iki kenar eşittir.
 :::
 
-::: proposition prop:padl-nonarchimedean (Tam sayılar üzerinde bir test)
+::: proposition prop:padl-nonarchimedean (Tam sayılar üzerinde bir test) {lean="none: Mathlib has no lemma that an absolute value bounded by 1 on the integers satisfies the ultrametric inequality, and the proof is a binomial estimate"}
 $F$ üzerindeki bir mutlak değer ancak ve ancak bütün $n$ tam sayıları için $\lvert n \rvert \leq 1$ ise Arşimetçi değildir. Burada $n$, $F$'nin $n \cdot 1$ elemanının yerine geçer.
 :::
 

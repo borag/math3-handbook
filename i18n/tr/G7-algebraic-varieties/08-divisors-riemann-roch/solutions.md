@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/solutions.md
-source_hash: "c1ea73c1"
+source_hash: "d391d190"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -239,7 +239,7 @@ func Counts(p int) map[int]int {
    $p = 13$ için $156$ pürüzsüz kübik vardır.
 
    | $n$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ | $13$ | $14$ | $15$ | $16$ | $17$ | $18$ | $19$ | $20$ | $21$ |
-   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+   | ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
    | kübikler | $2$ | $9$ | $8$ | $15$ | $6$ | $20$ | $12$ | $12$ | $12$ | $20$ | $6$ | $15$ | $8$ | $9$ | $2$ |
 
    Bütün $n$'ler $\lvert n - 14 \rvert \le 7 < 2\sqrt{13}$'ü sağlar.

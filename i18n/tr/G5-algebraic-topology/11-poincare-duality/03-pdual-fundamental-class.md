@@ -1,7 +1,7 @@
 ---
 title: "Temel sınıf"
 source: content/G5-algebraic-topology/11-poincare-duality/03-pdual-fundamental-class.md
-source_hash: "61bbbf9e"
+source_hash: "eb0df290"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Tümevarım kapalı kümelerin birleşimleri üzerinde ilerler. $H_k(M \mid A)$ 
 
 ::: lemma lem:pdual-relative-mv (Çiftler için Mayer-Vietoris)
 $A$ ve $B$, bir $X$ uzayının kapalı alt kümeleri olsun. Şu uzun tam dizi vardır:
-$$ \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots $$ {#eq:pdual-relative-mv}
+$$ \begin{gathered} \cdots \to H_{k+1}(X \mid A \cap B) \to H_k(X \mid A \cup B) \xrightarrow{\Phi} H_k(X \mid A) \oplus H_k(X \mid B) \\ \xrightarrow{\Psi} H_k(X \mid A \cap B) \to H_{k-1}(X \mid A \cup B) \to \cdots \end{gathered} $$ {#eq:pdual-relative-mv}
 Burada $\Phi(\alpha) = (\alpha|_A, \alpha|_B)$ ve $\Psi(\beta, \gamma) = \beta|_{A \cap B} - \gamma|_{A \cap B}$'dir; bu dönüşümler kısıtlamalardır. Aynısı $R$ katsayılarıyla da geçerlidir. Kohomolojide şu uzun tam dizi vardır:
 $$ \cdots \to H^k(X \mid A \cap B; R) \to H^k(X \mid A; R) \oplus H^k(X \mid B; R) \to H^k(X \mid A \cup B; R) \xrightarrow{\delta} H^{k+1}(X \mid A \cap B; R) \to \cdots $$
 Dönüşümleri, kozincirler üzerinde $\varphi \mapsto (\varphi, \varphi)$ ve $(\varphi, \psi) \mapsto \varphi - \psi$'dir; burada $H^k(X \mid A; R) = H^k(X, X \setminus A; R)$'dir.

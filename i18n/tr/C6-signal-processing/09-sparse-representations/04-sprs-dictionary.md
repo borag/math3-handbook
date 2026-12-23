@@ -1,7 +1,7 @@
 ---
 title: "Sözlükler, spark ve eşevrelilik"
 source: content/C6-signal-processing/09-sparse-representations/04-sprs-dictionary.md
-source_hash: "9ebda5b9"
+source_hash: "87a16c61"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $N = m$ için bir sözlüğün sütunları bir tabandır. O zaman her gösterim 
 
 Eşevrelilik ne kadar küçük olabilir? Çok sayıda birim vektör, ikişer ikişer neredeyse ortogonal olamaz.
 
-::: proposition prop:sprs-welch (Welch sınırı)
+::: proposition prop:sprs-welch (Welch sınırı) {lean="none: the Welch bound needs the trace and the Frobenius norm of the Gram matrix of a dictionary with a Cauchy-Schwarz bound for its eigenvalues, which has no short proof from Mathlib"}
 $\mathbb{K}^m$'de $N \ge 2$ sütunu olan bir sözlük **Welch sınırı**nı (Welch bound) sağlar:
 $$ \mu(A) \ge \sqrt{\frac{N - m}{m (N - 1)}} . $$ {#eq:sprs-welch}
 :::

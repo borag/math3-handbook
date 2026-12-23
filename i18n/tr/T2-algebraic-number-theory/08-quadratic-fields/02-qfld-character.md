@@ -1,7 +1,7 @@
 ---
 title: "Diskriminantlar ve karakterler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/02-qfld-character.md
-source_hash: "02cef5ed"
+source_hash: "b578af1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $0$'a en yakın temel diskriminantlar aşağıda $-3, -4, -7, -8, -11$, yukarıd
 
 Temel diskriminantlar çarpanlarına ayrılır. *Asal diskriminantlar* $-4$, $8$, $-8$ ve tek sayı olan her $q$ asalı için, $q^* \equiv 1 \pmod 4$ olacak biçimde, $q^* = (-1)^{(q-1)/2}q$'dur.
 
-::: lemma lem:qfld-prime-discriminants (Asal diskriminantlar)
+::: lemma lem:qfld-prime-discriminants (Asal diskriminantlar) {lean="none: Mathlib has no factorization of a fundamental discriminant into prime discriminants"}
 $t$, $d$ temel diskriminantını bölen asalların sayısı olsun. O zaman ikişer ikişer aralarında asal olan $d_i$ asal diskriminantları ile $d = d_1 \cdots d_t$'dir ve bu çarpanlara ayrılış sıra farkıyla biriciktir.
 :::
 
@@ -47,7 +47,7 @@ Tanım asallara birbiri ardına bakar. Karşılıklılık onu bir tabloya dönü
 $$ \nu_{q^*}(n) = \left(\frac{n}{q}\right), \qquad \nu_{-4}(n) = \left(\frac{-1}{n}\right), \quad \nu_8(n) = \left(\frac{2}{n}\right), \quad \nu_{-8}(n) = \left(\frac{-2}{n}\right) , $$ {#eq:qfld-prime-characters}
 burada son üçü tek sayı olan $n$ içindir ve çift sayı olan $n$ için $0$'dır. Her biri çarpımsaldır. @prop:rcp-jacobi-rules gereğince $\nu_{q^*}(n)$, $n$'nin $q$ modülündeki sınıfına bağlıdır. $\nu_{-4}(n)$ değeri $n \equiv 1$ için $1$, $n \equiv 3 \pmod 4$ için $-1$'dir. $\nu_8$ fonksiyonu $8$ modülündeki $1, 7$ sınıflarında $1$, $\nu_{-8}$ ise $1, 3$ sınıflarında $1$'dir. Tek sayı olan öteki sınıflarda $-1$'dirler.
 
-::: theorem thm:qfld-character (Karakter periyodiktir)
+::: theorem thm:qfld-character (Karakter periyodiktir) {lean="none: the theorem is stated through prime discriminants, which Mathlib does not have"}
 $d = d_1 \cdots d_t$, asal diskriminantlarıyla birlikte bir temel diskriminant olsun. O zaman her $n \geq 1$ için şu geçerlidir:
 $$ \chi_d(n) = \nu_{d_1}(n) \cdots \nu_{d_t}(n) . $$ {#eq:qfld-character-product}
 Demek ki $\chi_d(n)$ yalnızca $n$'nin $\lvert d \rvert$ modülündeki sınıfına bağlıdır ve ancak ve ancak $\gcd(n, d) > 1$ ise $0$'dır. $n + n' \equiv 0 \pmod{\lvert d \rvert}$ olan pozitif $n$ ve $n'$ için, $d > 0$ ise $\chi_d(n') = \chi_d(n)$ ve $d < 0$ ise $\chi_d(n') = -\chi_d(n)$'dir.

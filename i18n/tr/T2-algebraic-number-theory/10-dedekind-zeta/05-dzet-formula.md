@@ -1,7 +1,7 @@
 ---
 title: "Sınıf sayısı formülü"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/05-dzet-formula.md
-source_hash: "30021786"
+source_hash: "ad7efe0b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ burada $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı ideallerini dolaş
 
 @thm:dzet-ideal-count gereğince bir $C'$ sabiti için $a_1 + \dots + a_m = I_K(m) \leq C'm$ olur. Demek ki seri $\operatorname{Re} s > 1$ için yakınsar ve $a_m \geq 0$ olduğundan mutlak yakınsar. $K = \mathbb{Q}$ için bu, $\zeta(s)$ zeta fonksiyonudur.
 
-::: proposition prop:dzet-euler (Euler çarpımı)
+::: proposition prop:dzet-euler (Euler çarpımı) {lean="none: Mathlib has no Euler product over the prime ideals for the Dedekind zeta function, and the proof is long"}
 $\operatorname{Re} s > 1$ için
 $$ \zeta_K(s) = \prod_{\mathfrak{p}} \frac{1}{1 - (\operatorname{N}\mathfrak{p})^{-s}} , $$
 olur; burada $\mathfrak{p}$, $\mathcal{O}_K$'nin sıfırdan farklı asal ideallerini dolaşır. Çarpım mutlak yakınsar ve $\zeta_K(s) \neq 0$'dır.

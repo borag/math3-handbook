@@ -1,7 +1,7 @@
 ---
 title: "Temel birimler ve regülatör"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "a75e4b7f"
+source_hash: "892c9438"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Bunlar temel birimlerdir ve simetri bir ispat verir. $\sigma$ otomorfizması $\o
 Diskriminantı $49$ olan kübik cismin birim kafesi, $H$ düzleminde. $120^\circ$'lik bir dönme onu kendisine götürür. En kısa altı vektör $\pm a$, $\pm(1 + a)$, $\pm a(1 + a)^{-1}$ ve bunların terslerine aittir. Boyalı hücrenin alanı, $R_K = 0.525\ldots$ olmak üzere $\sqrt3R_K$'dir.
 :::
 
-::: proposition prop:unth-real-cubic ($a$ ve $1 + a$ birimleri temeldir)
+::: proposition prop:unth-real-cubic ($a$ ve $1 + a$ birimleri temeldir) {lean="none: the proof that the two units are fundamental needs the bound of Artin and explicit numerics, which Mathlib does not have"}
 @ex:unth-real-cubic örneğindeki $K$ cisminin her birimi, $k, l \in \mathbb{Z}$ olmak üzere $\pm a^k(1 + a)^l$'dir. Demek ki $R_K = 0.525\ldots$'dir.
 :::
 

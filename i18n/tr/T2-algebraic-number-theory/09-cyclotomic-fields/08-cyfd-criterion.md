@@ -1,7 +1,7 @@
 ---
 title: "Kummer ölçütü ve düzensiz asallar"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/08-cyfd-criterion.md
-source_hash: "53de44d5"
+source_hash: "298fa9fe"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \sum_{j=0}^{k} \binom{k+1}{j}B_j = 0 \quad \text{şunun için: } k \geq 1 . $
 Demek ki $B_1 = -\frac12$'dir ve tek sayı olan her $k \geq 3$ için $B_k = 0$ olur. Sonraki değerler şunlardır:
 $$ B_2 = \tfrac16, \quad B_4 = -\tfrac1{30}, \quad B_6 = \tfrac1{42}, \quad B_8 = -\tfrac1{30}, \quad B_{10} = \tfrac5{66}, \quad B_{12} = -\tfrac{691}{2730} . $$
 
-::: theorem thm:cyfd-criterion (Kummer ölçütü)
+::: theorem thm:cyfd-criterion (Kummer ölçütü) {lean="none: the criterion of Kummer through Bernoulli numbers needs the analytic class number formula for cyclotomic fields, which Mathlib does not have"}
 $p$ tek sayı olan bir asal olsun. O zaman $p$ ancak ve ancak $B_2, B_4, \dots, B_{p-3}$ sayılarından hiçbirinin payını bölmüyorsa düzenlidir.
 :::
 
@@ -78,7 +78,7 @@ $200$'den küçük, tek sayı olan asallar. Koyu sekiz kutu, paylarını böldü
 
 $5$'ten $1000$'e kadar olan $166$ asaldan $64$'ü, yaklaşık $\%39$'u, düzensizdir. Rastgele kalanlı bir model bununla uyuşur. $p$ asalının bir payı bölmek için, her birinin olasılığı $\frac1p$ olan $\frac{p-3}{2}$ şansı vardır. Demek ki hiç başarı olmamasının olasılığı büyük $p$ için yaklaşık $e^{-1/2} = 0.607$'dir. Bu bir tahmindir, ispat değildir. Sonsuz sayıda düzenli asal olup olmadığı bile bilinmiyor. Düzensiz asallar için bir teorem vardır.
 
-::: theorem thm:cyfd-infinite (Jensen 1915)
+::: theorem thm:cyfd-infinite (Jensen 1915) {lean="none: the proof uses the criterion of Kummer through Bernoulli numbers, which Mathlib does not have"}
 Sonsuz sayıda düzensiz asal vardır.
 :::
 
@@ -88,7 +88,7 @@ Sonsuz sayıda düzensiz asal vardır.
 
 Kummer birinci durumdan fazlasını ispatladı.
 
-::: theorem thm:cyfd-regular-flt (Kummer 1850)
+::: theorem thm:cyfd-regular-flt (Kummer 1850) {lean="none: Mathlib does not have the theorem of Kummer on the Fermat equation for regular primes"}
 $p$ düzenli bir asal ise $x^p + y^p = z^p$ ve $xyz \neq 0$ olan hiçbir $x, y, z$ tam sayısı yoktur.
 :::
 
@@ -96,7 +96,7 @@ Bu teoremi burada ispatlamıyoruz [@kummer1850; @edwards1977]. Ama ispatın neye
 $$ x_1^p + \varepsilon y_1^p = \varepsilon_1\lambda^{mp}z_1^p $$
 Bir iniş için $\varepsilon$'un bir $p$-inci kuvvet olması gerekir. Denklem, $\varepsilon$'un $p$ modülünde bir tam sayıya denk olduğunu gösterir. $p = 3$ için bu yerde $\varepsilon = \pm1$ olmasını kullandık (@lem:cyfd-unit-three). Genel durum için Kummer aşağıdaki ifadeyi ispatladı. Ona da Kummer lemması denir ve @lem:cyfd-kummer-units lemmasından çok daha derindir.
 
-::: theorem thm:cyfd-second-lemma ($p$-inci kuvvet olan birimler)
+::: theorem thm:cyfd-second-lemma ($p$-inci kuvvet olan birimler) {lean="none: the second lemma of Kummer on units needs p-adic methods for class numbers that Mathlib does not have"}
 $p$ düzenli bir asal olsun ve $u$, $\mathbb{Z}[\zeta]$'nın $p$ modülünde bir tam sayıya denk olan bir birimi olsun. O zaman $u$, bir birimin $p$-inci kuvvetidir.
 :::
 

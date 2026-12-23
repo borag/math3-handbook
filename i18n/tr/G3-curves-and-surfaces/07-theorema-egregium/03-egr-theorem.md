@@ -1,7 +1,7 @@
 ---
 title: Theorema Egregium
 source: content/G3-curves-and-surfaces/07-theorema-egregium/03-egr-theorem.md
-source_hash: "dee701ca"
+source_hash: "17be80e3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ K = \frac{1}{D^2} \left( \begin{vmatrix} -\frac12 E_{vv} + F_{uv} - \frac12 G
 Satırları $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ olan determinanta $[\mathbf{a}, \mathbf{b}, \mathbf{c}]$ diyelim. Bu, $\langle \mathbf{a}, \mathbf{b} \times \mathbf{c} \rangle$ değeridir. Haritanın normali $\mathbf{N} = \mathbf{x}_u \times \mathbf{x}_v / \sqrt{D}$ olur, çünkü $\lvert \mathbf{x}_u \times \mathbf{x}_v \rvert^2 = EG - F^2$. Böylece @eq:gmap-efg, $e = [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]/\sqrt{D}$ verir; $f$ ve $g$ için de aynısı geçerlidir. @eq:gcv-formulas ile
 $$ K = \frac{eg - f^2}{D} = \frac{[\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] - [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2}{D^2} . $$
 İki $P$ ve $Q$ matrisi için $\det P \det Q = \det(PQ^{\mathsf T})$ olur ve $PQ^{\mathsf T}$, $P$ satırlarının $Q$ satırlarıyla iç çarpımlarının matrisidir. @eq:egr-second-products ve ondan önceki dört çarpımla bu,
-$$ [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] = \begin{vmatrix} \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle & \frac12 E_u & F_u - \frac12 E_v \\ F_v - \frac12 G_u & E & F \\ \frac12 G_v & F & G \end{vmatrix} , \quad [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2 = \begin{vmatrix} \lvert \mathbf{x}_{uv} \rvert^2 & \frac12 E_v & \frac12 G_u \\ \frac12 E_v & E & F \\ \frac12 G_u & F & G \end{vmatrix} . $$
+$$ \begin{gathered} [\mathbf{x}_{uu}, \mathbf{x}_u, \mathbf{x}_v]\,[\mathbf{x}_{vv}, \mathbf{x}_u, \mathbf{x}_v] = \begin{vmatrix} \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle & \frac12 E_u & F_u - \frac12 E_v \\ F_v - \frac12 G_u & E & F \\ \frac12 G_v & F & G \end{vmatrix} , \\[6pt] [\mathbf{x}_{uv}, \mathbf{x}_u, \mathbf{x}_v]^2 = \begin{vmatrix} \lvert \mathbf{x}_{uv} \rvert^2 & \frac12 E_v & \frac12 G_u \\ \frac12 E_v & E & F \\ \frac12 G_u & F & G \end{vmatrix} . \end{gathered} $$
 verir. İki determinant da sol üst elemanlarına göre doğrusaldır ve ikisinde de bu elemanın kofaktörü $EG - F^2$ olur. Bu yüzden iki sol üst elemandan da $\lvert \mathbf{x}_{uv} \rvert^2$ çıkarırsak farkları değişmez. Birinci eleman $\langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rvert^2$ olur, ikincisi $0$ olur. Geriye şunu göstermek kalır:
 $$ \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rvert^2 = -\tfrac12 E_{vv} + F_{uv} - \tfrac12 G_{uu} . $$
 $\langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \frac12 E_v$ ifadesinin $v$'ye göre türevi $\langle \mathbf{x}_{uuv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle = F_{uv} - \frac12 E_{vv}$ olur. $\langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle = \frac12 G_u$ ifadesinin $u$'ya göre türevi $\langle \mathbf{x}_{uvu}, \mathbf{x}_v \rangle + \lvert \mathbf{x}_{uv} \rvert^2 = \frac12 G_{uu}$ olur. @thm:schwarz ile $\mathbf{x}_{uuv} = \mathbf{x}_{uvu}$ olduğundan iki denklemin farkı istenen eşitliktir.

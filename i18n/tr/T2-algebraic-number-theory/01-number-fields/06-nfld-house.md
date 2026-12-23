@@ -1,7 +1,7 @@
 ---
 title: "Büyüklüğü sınırlı tam sayılar"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "573f2d2a"
+source_hash: "03c3d2f5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bütün varsayımlar gereklidir. $\sqrt[k]{2}$ sayılarının hepsinin evi en ç
 
 Bir polinomun köklerinin bir diskin içinde olup olmadığına karar verebilirsek ispat bir algoritmadır. Köklerin yuvarlama hatalarıyla hesaplanması, bir kök çemberin üzerindeyken başarısız olur. Bir sonraki test yalnızca rasyonel sayılar kullanır.
 
-::: proposition prop:nfld-disc-test (Bir disk için kesin bir test)
+::: proposition prop:nfld-disc-test (Bir disk için kesin bir test) {lean="none: the proof counts exactly the roots in a disc of the polynomial whose roots are the products of pairs of roots, and Mathlib has no resultants of this kind and no counting of roots in the manner of Sturm"}
 $f \in \mathbb{Q}[x]$ monik, karmaşık kökleri, tekrarlarıyla birlikte, $\alpha_1, \dots, \alpha_d$ ve $B \geq 0$ olsun. Şunu koyun:
 $$ P(y) = \prod_{i=1}^{d}\prod_{j=1}^{d} (y - \alpha_i\alpha_j) . $$ {#eq:nfld-products}
 Bütün $\alpha_i$'ler ancak ve ancak $P(y + B^2)$'nin bütün katsayıları en az $0$ ise $\lvert \alpha_i \rvert \leq B$'yi sağlar.
@@ -65,7 +65,7 @@ $h > B$ olsun. O zaman $h^2 - B^2$, $P(y + B^2)$'nin pozitif bir köküdür. Bu 
 
 $P$'nin katsayıları $f$'ninkilerden, kökler kullanılmadan elde edilir. $s_k = \sum_i \alpha_i^k$ ise $d^2$ tane $\alpha_i\alpha_j$ çarpımının $k$-inci kuvvet toplamı $s_k^2$'dir. [[newton-identities|Newton özdeşlikleri]] (A5, @prop:splf-newton-identities) $f$'nin katsayılarından $s_k$'lere, $s_k^2$ sayılarından da geri, $P$'nin katsayılarına götürür.
 
-::: algorithm alg:nfld-bounded (Derecesi en çok $n$ ve evi en çok $B$ olan bütün tam sayılar)
+::: algorithm alg:nfld-bounded (Derecesi en çok $n$ ve evi en çok $B$ olan bütün tam sayılar) {lean="none: the algorithm keeps a polynomial by the exact test for a disc, whose proof needs a count of roots that Mathlib does not have"}
 Girdi: $n \geq 1$ ve bir $B \geq 0$ rasyonel sayısı.
 
 1. $d = 1, \dots, n$ için, $\mathbb{Z}[x]$ içinde, her $k$ için $\lvert a_k \rvert \leq \binom{d}{k}B^k$ olan bütün monik $f = x^d + a_1x^{d-1} + \dots + a_d$ polinomlarını listeleyin

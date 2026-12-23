@@ -1,7 +1,7 @@
 ---
 title: Görüntü ve ters görüntü
 source: content/F1-proofs/05-functions/02-image-preimage.md
-source_hash: "a53c9c03"
+source_hash: "aec5ac56"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $f \colon A \to B$ olsun ve $T$ ile $U$, $B$'nin alt kümeleri olsun. O zaman
 
 ::: proof
 Madde 1'i, @sec:set-algebra kısmındaki gibi, iki yönlü koşullu önermelerden oluşan bir zincirle ispatlarız. Her $a \in A$ için
-$$ a \in f^{-1}(T \cup U) \iff f(a) \in T \cup U \iff f(a) \in T \text{ veya } f(a) \in U \iff a \in f^{-1}(T) \text{ veya } a \in f^{-1}(U) . $$
+$$ \begin{aligned} a \in f^{-1}(T \cup U) &\iff f(a) \in T \cup U \iff f(a) \in T \text{ veya } f(a) \in U \\ &\iff a \in f^{-1}(T) \text{ veya } a \in f^{-1}(U) . \end{aligned} $$
 Son önerme $a \in f^{-1}(T) \cup f^{-1}(U)$ der. Demek ki iki kümenin elemanları aynıdır. Madde 2, “veya” yerine “ve” konarak aynı biçimde ispatlanır. Madde 3 için $a \in f^{-1}(B \setminus T)$ demek $f(a) \notin T$ demektir, bu da $a \notin f^{-1}(T)$ demektir. Madde 4 için $a \in f^{-1}(T)$ olsun. O zaman $f(a) \in T \subseteq U$ olur, dolayısıyla $a \in f^{-1}(U)$ olur.
 :::
 

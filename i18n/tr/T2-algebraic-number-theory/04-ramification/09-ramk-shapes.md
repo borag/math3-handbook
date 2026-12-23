@@ -1,7 +1,7 @@
 ---
 title: "Parçalanma biçimleri"
 source: content/T2-algebraic-number-theory/04-ramification/09-ramk-shapes.md
-source_hash: "964ef866"
+source_hash: "4b811b68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $X$, $10\,000$'e kadar olmak üzere, $5$'ten $X$'e kadar olan asallar arasında 
 
 Kuadratik bir cisim için $p$'nin biçimi, Bölüm 8'in ispatladığı gibi, yalnızca $\lvert d_K \rvert$ modülünde $p$'ye bağlıdır. $K = \mathbb{Q}(\sqrt[3]{2})$ için böyle bir sayı yoktur.
 
-::: proposition prop:ramk-no-congruence (Tam parçalanma, değişmeli olmayan bir cisimde bir denklik değildir)
+::: proposition prop:ramk-no-congruence (Tam parçalanma, değişmeli olmayan bir cisimde bir denklik değildir) {lean="none: the proof uses the density theorem of Chebotarev, which Mathlib does not have"}
 $K$ bir sayı cismi, $L$ onun $\mathbb{Q}$ üzerindeki Galois kapanışı olsun ve $\operatorname{Gal}(L/\mathbb{Q})$'nun değişmeli olmadığını varsayalım. O zaman her $m \geq 1$ için, $K$'de tam parçalanan sonsuz sayıda $p \equiv 1 \pmod m$ asalı ve $K$'de tam parçalanmayan sonsuz sayıda $p \equiv 1 \pmod m$ asalı vardır.
 :::
 

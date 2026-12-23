@@ -1,7 +1,7 @@
 ---
 title: Hiperbolik kümelerin özellikleri
 source: content/N10-dynamical-systems/09-horseshoe/04-hors-properties.md
-source_hash: "75cddc6b"
+source_hash: "23dce9fd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hiperbolik bir sabit noktanın yerel kararlı ve yerel kararsız manifoldu vard�
 ## Yerel kararlı ve kararsız manifoldlar
 
 $\varepsilon > 0$ ve bir $p$ noktası için *yerel kararlı küme* ve *yerel kararsız küme* şunlardır:
-$$ W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ şu değerlerin her biri için: } n \ge 0 \} , \qquad W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ şu değerlerin her biri için: } n \ge 0 \} . $$ {#eq:hors-local-sets}
+$$ \begin{gathered} W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ şu değerlerin her biri için: } n \ge 0 \} , \\ W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ şu değerlerin her biri için: } n \ge 0 \} . \end{gathered} $$ {#eq:hors-local-sets}
 
 ::: proposition prop:hors-local-manifolds (Hiperbolik bir kümenin yerel manifoldları)
 $\Lambda$, $C^1$ sınıfından bir $f$ difeomorfizmasının hiperbolik kümesi olsun. Öyle bir $\varepsilon > 0$ vardır ki her $p \in \Lambda$ için $W^s_\varepsilon(p)$ kümesi $p$ noktasından geçen, $E^s_p$'ye teğet, $C^1$ sınıfından gömülü bir disktir ve bu diskteki her $q$ için $d(f^n(q), f^n(p)) \to 0$ üstel olarak gerçekleşir. Aynısı $W^u_\varepsilon(p)$ için, $E^u_p$ ve $f^{-1}$ ile geçerlidir. Diskler $p$'ye sürekli olarak bağlıdır.

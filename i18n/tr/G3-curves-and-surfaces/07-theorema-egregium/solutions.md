@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/G3-curves-and-surfaces/07-theorema-egregium/solutions.md
-source_hash: "833ea91f"
+source_hash: "e4a96c3c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -124,7 +124,7 @@ Bu, @thm:egr-orthogonal ispatındaki ikinci gösterimli formülün köşeli para
 2. $D = EG - F^2$ olsun. @eq:egr-brioschi denklemindeki birinci determinantı ilk satırı boyunca açın:
 $$ \big( -\tfrac12E_{vv} + F_{uv} - \tfrac12G_{uu} \big)D - \tfrac12E_u\big( (F_v - \tfrac12G_u)G - \tfrac12FG_v \big) + (F_u - \tfrac12E_v)\big( (F_v - \tfrac12G_u)F - \tfrac12EG_v \big) . $$
 İkinci determinant $-\frac14E_v^2G + \frac12FE_vG_u - \frac14EG_u^2$'dir. Farkın dört katı şudur:
-$$ -2D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . $$
+$$ \begin{aligned} &{-2}D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) \\ &\quad + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . \end{aligned} $$
 $p = u$ ve $q = v$ ile bu, terim terim Gauss formülünün sağ tarafıdır.
 3. $\boldsymbol{\varphi}$, bir $\mathbf{x}$ haritasında $R = \mathbf{x}(Q)$ bölgesi üzerinde birebir olan bir yerel izometri olsun. O zaman $\boldsymbol{\varphi}(R) = (\boldsymbol{\varphi} \circ \mathbf{x})(Q)$ olur ve $\boldsymbol{\varphi} \circ \mathbf{x}$ haritası aynı $E$, $F$, $G$ değerlerine sahiptir. @eq:egr-keeps-k gereğince aynı $K(u, v)$ fonksiyonuna da sahiptir. Dolayısıyla $\iint_R K\,dA$ ve $\iint_{\boldsymbol{\varphi}(R)} \bar K\,dA$ aynı $\iint_Q K\sqrt{EG - F^2}\,du\,dv$ integralidir.
 :::

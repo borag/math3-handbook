@@ -1,7 +1,7 @@
 ---
 title: "W-tipleri"
 source: content/F7-type-theory/08-inductive-types/05-indt-w-types.md
-source_hash: "9081f4ed"
+source_hash: "f5878339"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathrm{sup}\,a\,f$ değeri, $a$ etiketli bir düğümdür ve her $b : B\,a$ i�
 :::
 
 Burada $(a : A) \to \dots$ ifadesi, @def:dept-pi içindeki $\Pi a{:}A.\dots$ Π-tipinin Lean gösterimidir. $\mathrm{sup}$'ın $B\,a \to \mathrm{W}$ tipindeki argümanı kesin pozitiftir ve sonucu $\mathrm{W}$'dir, bu yüzden @def:indt-recursor içindeki tarif uygulanır. $\mathrm{W}_{a : A}\,B\,a$ yerine $\mathrm{W}$ yazarsak özyineleyici ve onun ι-kuralı şöyledir:
-$$ \mathrm{W.rec} : \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \to (t : \mathrm{W}) \to \mathrm{motive}\,t, $$
+$$ \begin{aligned} \mathrm{W.rec} : {} & \{\mathrm{motive} : \mathrm{W} \to \mathrm{Sort}\,u\} \\ &\to \big((a : A) \to (f : B\,a \to \mathrm{W}) \to ((b : B\,a) \to \mathrm{motive}\,(f\,b)) \to \mathrm{motive}\,(\mathrm{sup}\,a\,f)\big) \\ &\to (t : \mathrm{W}) \to \mathrm{motive}\,t, \end{aligned} $$
 $$ \mathrm{W.rec}\,s\,(\mathrm{sup}\,a\,f) \to s\,a\,f\,(\lambda b.\,\mathrm{W.rec}\,s\,(f\,b)). $$
 Bu, Martin-Löf'ün eleme kuralıdır. Lean'de bu tip, `β : α → Type` için `WType β` olarak geçer ve $\mathrm{sup}$ yerine `WType.mk` kurucusu kullanılır.
 
@@ -32,7 +32,7 @@ Doğal sayılar için iki etiket alın: dalı olmayan `zero` ve tek dalı olan `
 
 ::: proposition prop:indt-nat-w (W-tipi olarak ℕ)
 $N = \mathrm{W}_{a : \mathrm{Nat}\alpha}\,\mathrm{Nat}\beta\,a$ olsun ve $\mathit{to} : \mathbb{N} \to N$ ile $\mathit{from} : N \to \mathbb{N}$ fonksiyonlarını şöyle tanımlayın:
-$$ \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, $$
+$$ \begin{gathered} \mathit{to}\,0 = \mathrm{sup}\,\mathrm{zero}\,e, \quad \mathit{to}\,(n + 1) = \mathrm{sup}\,\mathrm{succ}\,(\lambda \_.\,\mathit{to}\,n), \\ \mathit{from}\,(\mathrm{sup}\,\mathrm{zero}\,f) = 0, \quad \mathit{from}\,(\mathrm{sup}\,\mathrm{succ}\,f) = \mathit{from}\,(f\,()) + 1, \end{gathered} $$
 burada $e : \mathrm{Empty} \to N$ boş tipten çıkan fonksiyondur. O zaman her $n$ için $\mathit{from}\,(\mathit{to}\,n) = n$ olur ve fonksiyon genişlemesiyle her $w$ için $\mathit{to}\,(\mathit{from}\,w) = w$ olur.
 :::
 

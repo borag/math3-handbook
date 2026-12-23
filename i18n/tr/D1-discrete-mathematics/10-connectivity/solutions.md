@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D1-discrete-mathematics/10-connectivity/solutions.md
-source_hash: "a70013bf"
+source_hash: "065b916f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -116,7 +116,9 @@ Köşelerin iki tarafa her bölünüşü için taraflar arasındaki ayrıtları 
 :::
 
 ::: solution exr:conn-hierholzer-compute
-1. `Complete(7).Edges()` ayrıtlarının sırasıyla `Circuit`, $(0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0)$ verir. 21 komşu ikilisi, $K_7$'nin her biri bir kez olmak üzere 21 ayrıtıdır.
+1. `Complete(7).Edges()` ayrıtlarının sırasıyla `Circuit` şunu verir:
+   $$ (0, 6, 5, 4, 6, 3, 5, 2, 4, 3, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 0) . $$
+   21 komşu ikilisi, $K_7$'nin her biri bir kez olmak üzere 21 ayrıtıdır.
 2. Bir halka $(0, 6, 6, 5, 5, 4, 4, 6, 3, 5, 2, 4, 3, 3, 2, 2, 6, 1, 5, 0, 4, 1, 3, 0, 2, 1, 1, 0, 0)$'dır: taşlar $06, 66, 65, \dots, 10, 00$'dır.
 3. Königsberg'de dört derecenin hepsi tek sayıdır, bu yüzden `Trail` `nil` döndürür. $C$ ile $D$ arasına yeni bir köprü $A$ ve $B$'nin derecelerini tek sayı olarak bırakır ve `Trail` birinden ötekine giden bir patika döndürür.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "p-adik sayılar cismi"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "26d094f9"
+source_hash: "f2e50f8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $\mathbb{Q}_p$ uzayı tamdır ve $\mathbb{Z}_p$ onun içinde kapalıdır. Her $k
 
 ## Basamaklar
 
-::: theorem thm:padl-expansion (p-adik açılım)
+::: theorem thm:padl-expansion (p-adik açılım) {lean="none: Mathlib has no bijection between the digit sequences and the p-adic integers, and it needs a construction by limits"}
 $\{0, 1, \dots, p - 1\}$ içindeki her $a_0, a_1, a_2, \dots$ basamak dizisi $\mathbb{Z}_p$'nin bir
 $$ x = a_0 + a_1p + a_2p^2 + \cdots $$ {#eq:padl-expansion}
 elemanını verir. $\mathbb{Z}_p$'nin her elemanının böyle tam olarak bir açılımı vardır. İki $x, y \in \mathbb{Z}_p$ elemanı ancak ve ancak ilk $k$ basamakları aynıysa $\lvert x - y \rvert_p \leq p^{-k}$ koşulunu sağlar.
@@ -76,7 +76,7 @@ $x \in \mathbb{Z}_p$'nin basamaklarını bulmak için $a_0 \equiv x \pmod p$ al�
 - @sec:padl-opening kısmındaki $\xi$ limiti $\mathbb{Q}_7$'dedir ve basamakları, en düşük basamaktan başlayarak, $3, 1, 2, 6, 1, 2, \dots$'dir.
 :::
 
-::: proposition prop:padl-periodic (Rasyonel sayılar)
+::: proposition prop:padl-periodic (Rasyonel sayılar) {lean="none: the proposition is stated through the p-adic digits, and Mathlib has no p-adic expansion"}
 $\mathbb{Z}_p$'nin bir elemanı ancak ve ancak basamak dizisi belli bir yerden sonra periyodikse bir rasyonel sayıdır.
 :::
 

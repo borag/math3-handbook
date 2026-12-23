@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N3-real-analysis/12-bounded-variation/solutions.md
-source_hash: "6acbf719"
+source_hash: "b863bf85"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ theorem lipschitz_bv (f : ℝ → ℝ) {C : NNReal} {a b : ℝ} (hab : a ≤ b)
 
 ::: solution exr:bv-jordan-minimal
 1. $x < y$ olsun. $[x, y]$'nin her bölüntüsü için $|\Delta f_i| \le \Delta g_i + \Delta h_i$, bu yüzden $V_x^y(f) \le (g(y) - g(x)) + (h(y) - h(x))$. $v(y) - v(x) = V_x^y(f)$ (@prop:bv-additive) ve @eq:bv-jordan eşitliği şunu verir:
-$$ p(y) - p(x) = \tfrac12 \big( V_x^y(f) + f(y) - f(x) \big) \le \tfrac12 \big( (g(y) - g(x)) + (h(y) - h(x)) + (g(y) - g(x)) - (h(y) - h(x)) \big) , $$
+$$ \begin{aligned} p(y) - p(x) &= \tfrac12 \big( V_x^y(f) + f(y) - f(x) \big) \\ &\le \tfrac12 \big( (g(y) - g(x)) + (h(y) - h(x)) + (g(y) - g(x)) - (h(y) - h(x)) \big) , \end{aligned} $$
 bu da $g(y) - g(x)$'tir. Bu yüzden $g - p$ artandır ve $h - n = g - p - f(a)$ da artandır.
 2. Madde 1, $x = a$ ve $y = b$ ile $V_a^b(f) \le (g(b) - g(a)) + (h(b) - h(a))$ verir. $(p, n)$ çifti eşitliği verir, çünkü $p(b) + n(b) = v(b)$ ve $p(a) = n(a) = 0$.
 :::

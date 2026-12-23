@@ -1,7 +1,7 @@
 ---
 title: "Bir andaki frekans"
 source: content/C6-signal-processing/06-time-frequency/08-tfrq-chirp.md
-source_hash: "88ac5acb"
+source_hash: "dd38c6d3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Yükselen ıslığın $t$ anındaki frekansı $500 + 1000 t$'dir. Spektrogram bu
 
 $A > 0$ olan karmaşık bir $A(t) e^{i\theta(t)}$ sinyali için fazın hızı, $\frac{\theta'(t)}{2\pi}$, doğal bir adaydır. Gerçek bir $f$ sinyalinin biricik bir $A \cos \theta$ biçimi yoktur. Ama gerçek bir sinyalin dönüşümü $\hat f(-\xi) = \overline{\hat f(\xi)}$ eşitliğini sağlar, dolayısıyla sinyali pozitif frekanslar belirler. Yalnızca bunları tutuyoruz.
 
-::: definition def:tfrq-analytic-signal (Analitik sinyal)
+::: definition def:tfrq-analytic-signal (Analitik sinyal) {lean="none: Mathlib has no Hilbert transform on L^2 of the line, so the analytic signal has no definition there"}
 Gerçek bir $f \in L^2(\mathbb{R})$'nin **analitik sinyal**i (analytic signal), $H$ Hilbert dönüşümü (@def:plch-hilbert) olmak üzere, $f_+ = f + i H f$'dir.
 :::
 
@@ -65,7 +65,7 @@ $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big
 
 Cauchy-Schwarz eşitsizliği gereğince integral yakınsar ve $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$'dir. $s \to -s$ yerine koyması eşleniği verir, dolayısıyla $W_f$ gerçektir. Cıvıltı için, biçimsel olarak, integralin içindeki çarpım $e^{2\pi i c x s}$'dir ve $W_f$, $\xi = cx$ doğrusu üzerindeki deltadır. Bu, hiçbir pencere olmadan, kusursuz keskindir.
 
-::: proposition prop:tfrq-wigner (Marjinaller ve çapraz terimler)
+::: proposition prop:tfrq-wigner (Marjinaller ve çapraz terimler) {lean="none: the marginals of the Wigner distribution need Fourier inversion for Schwartz functions inside a double integral, which Mathlib does not give as a short proof"}
 1. $f \in \mathcal{S}(\mathbb{R})$ ve bütün $x, \xi \in \mathbb{R}$ için şu geçerlidir:
 $$ \int_{\mathbb{R}} W_f(x, \eta) \, d\eta = |f(x)|^2 , \qquad \int_{\mathbb{R}} W_f(y, \xi) \, dy = |\hat f(\xi)|^2 . $$ {#eq:tfrq-marginals}
 2. $h(t) = 2^{1/4} e^{-\pi t^2}$, $d > 0$ ve $f(t) = h(t - d) + h(t + d)$ olsun. O zaman $W_h(x, \xi) = 2 e^{-2\pi (x^2 + \xi^2)}$'dir ve şu geçerlidir:

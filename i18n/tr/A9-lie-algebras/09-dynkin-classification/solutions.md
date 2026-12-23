@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A9-lie-algebras/09-dynkin-classification/solutions.md
-source_hash: "2b023822"
+source_hash: "72008e18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -242,13 +242,13 @@ $I \neq 0$ bir ideal olsun. $H$'nin ağırlık uzaylarının bir toplamıdır. Y
 
 ::: solution exr:dynk-gabriel
 1. $K_1 = \ker f$ ve $K_2 = \ker(g \circ f)$ olsun. O zaman $K_1 \subseteq K_2$'dir. $K_2 = K_1 \oplus A$ ve $V_1 = K_2 \oplus B$ olan $A$ ve $B$'yi seçin. $f$ dönüşümü $A \oplus B$ üzerinde birebirdir ve $f(A) \subseteq \ker g$'dir. $b \in B$ ve $g(f(b)) = 0$ ise $b \in K_2$ ve $b = 0$'dır. Demek ki $g$, $f(B)$ üzerinde birebirdir ve $f(B) \cap \ker g = 0$'dır. $\ker g = f(A) \oplus C$ olan $C$'yi ve $V_2 = \ker g \oplus f(B) \oplus D$ olan $D$'yi seçin. O zaman $g$, $f(B) \oplus D$ üzerinde birebirdir. $V_3 = g(f(B)) \oplus g(D) \oplus F$ olan $F$'yi seçin. Demek ki temsil, şu altı temsilin direkt toplamıdır:
-$$ K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \quad 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . $$
+$$ \begin{gathered} K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \\ 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . \end{gathered} $$
 Bunlarda, zorunlu olarak $0$ olmayan bütün dönüşümler izomorfizmadır. $K_1$, $A$, $B$, $C$, $D$ ya da $F$'nin bir tabanı, bunların her birini tablodaki tek bir temsilin kopyalarına ayırır.
 
 2. Altı temsilin her birinde uzayların boyutu $0$ ya da $1$'dir. Bunlardan birinin iki temsilin direkt toplamı olduğunu varsayalım. O zaman uzayı $k$ olan her köşe, iki toplam teriminden birine aittir. Böyle iki köşe birleştirilmişse aralarındaki dönüşüm $0$ değildir, dolayısıyla ikisi de aynı toplam terimine aittir. Uzayı $k$ olan köşeler boşluksuz olarak birbirini izler. Demek ki hepsi aynı toplam terimine aittir ve öteki $0$'dır. $A_3$'ün pozitif kökleri, $i < j \leq 4$ için $\varepsilon_i - \varepsilon_j = \alpha_i + \dots + \alpha_{j-1}$'dir. Katsayıları altı boyut vektörüdür.
 
 3. Şimdi $f \colon V_1 \to V_2$ ve $g \colon V_3 \to V_2$ olsun. $P = f(V_1)$, $Q = g(V_3)$ ve $J = P \cap Q$ koyalım. $P = J \oplus P'$, $Q = J \oplus Q'$ ve $V_2 = J \oplus P' \oplus Q' \oplus R$ olan $P'$, $Q'$ ve $R$'yi seçin. $V_1$ içinde $\ker f$'nin bir tümleyenini seçin. $f$ dönüşümü onu izomorfik olarak $J \oplus P'$'ye gönderir, dolayısıyla bu tümleyen, $f(A_1) = J$ ve $f(A_2) = P'$ olan $A_1 \oplus A_2$'dir. Aynı biçimde $g(B_1) = J$ ve $g(B_2) = Q'$ olmak üzere $V_3 = \ker g \oplus B_1 \oplus B_2$'dir. Demek ki temsil şunların toplamıdır:
-$$ \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \quad A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . $$
+$$ \begin{gathered} \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \\ A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . \end{gathered} $$
 İki uzayın da $0$ olmadığı yerlerde bütün dönüşümler izomorfizmadır. Sonuncusunda $J$'nin bir tabanını ve onun $A_1$ ile $B_1$'deki ters görüntülerini alırız. Boyut vektörleri tablodakiler olan altı temsilin kopyalarını elde ederiz. 2. maddedeki akıl yürütme gereğince bunlar ayrışmazdır.
 :::
 

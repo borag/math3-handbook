@@ -1,7 +1,7 @@
 ---
 title: Aralıklar ve iç içe aralıklar
 source: content/N1-calculus/01-real-numbers/06-nested-intervals.md
-source_hash: "35b6df33"
+source_hash: "9b7cfcd5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 ::: definition def:reals-interval (Aralık)
 $a \le b$ gerçek sayılar olsun. Uçları $a$ ve $b$ olan sınırlı **aralık** (interval) kümeleri şunlardır:
-$$ [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \quad [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . $$
+$$ \begin{gathered} [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \\[4pt] [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . \end{gathered} $$
 Birincisi kapalı, ikincisi açıktır ve her birinin uzunluğu $b - a$'dır. Sınırsız aralıklar şu ışınlardır:
 $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (-\infty, b] = \{ x : x \le b \}, \quad (-\infty, b) = \{ x : x < b \}, $$
 ve $(-\infty, \infty) = \mathbb{R}$.

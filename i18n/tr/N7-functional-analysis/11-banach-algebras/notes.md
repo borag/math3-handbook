@@ -1,7 +1,7 @@
 ---
 title: "Notlar"
 source: content/N7-functional-analysis/11-banach-algebras/notes.md
-source_hash: "2df30f1f"
+source_hash: "4bc638ff"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

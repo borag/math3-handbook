@@ -1,7 +1,7 @@
 ---
 title: "Sızıntı ve pencereler"
 source: content/C6-signal-processing/03-discrete-fourier-transform/02-fftp-windows.md
-source_hash: "38bd35a2"
+source_hash: "b5b0ee18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $N$ uzunluğunda bir **pencere fonksiyonu** (window function), $0 \le n < N$ iç
 
 Birincisi dışında bütün pencereler uçlardaki örnekleri söndürür. Her biri $1 \le n \le N - 1$ için $w[n] = w[N - n]$ eşitliğini sağlar. Bu, pencerelerin periyodik biçimidir: kesirlerde $N - 1$ değil, $N$ vardır.
 
-::: proposition prop:fftp-leakage (Sızıntı)
+::: proposition prop:fftp-leakage (Sızıntı) {lean="none: the leakage formulas are computations with the discrete time Fourier transform of a window and the Dirichlet kernel, which have no short proof from Mathlib"}
 $w$, $N$ uzunluğunda bir pencere fonksiyonu olsun.
 
 (a) $w[n]\, A \cos(\omega_0 n + \varphi)$ sinyalinin dönüşümü $\frac A2 e^{i\varphi}\, \hat w(\omega - \omega_0) + \frac A2 e^{-i\varphi}\, \hat w(\omega + \omega_0)$'dır.
@@ -45,7 +45,7 @@ Tek sayı olan $N = 2m + 1$ için @eq:fftp-kernel içindeki oran, N8'in $m$. mer
 
 \(a) maddesi gereğince yayılma, pencerenin tonun frekansına taşınmış $\hat w$ dönüşümüdür. Demek ki dönüşümü daha iyi olan bir pencere daha az sızdırır. $\lvert \hat w \rvert$'nin ortadaki tümseği onun [ana lob]{.idx}u, daha küçük tümsekler [yan lob]{.idx}larıdır. Kosinüs pencereleri için yeni toplamlar gerekmez.
 
-::: proposition prop:fftp-cosine-windows (Kosinüs pencereleri)
+::: proposition prop:fftp-cosine-windows (Kosinüs pencereleri) {lean="none: the transform of a cosine window as a sum of moved Dirichlet kernels and the decay of its side lobes need computations that Mathlib does not give as a short proof"}
 $2J < N$ olmak üzere, $0 \le n < N$ için $w[n] = a_0 - a_1 \cos \frac{2\pi n}{N} + a_2 \cos \frac{4\pi n}{N} - \dots + (-1)^J a_J \cos \frac{2\pi J n}{N}$ olsun.
 
 (a) Dönüşüm, @eq:fftp-kernel çekirdeğinin kaydırılmış kopyalarının bir toplamıdır:

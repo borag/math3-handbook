@@ -1,7 +1,7 @@
 ---
 title: Özfonksiyon açılımları
 source: content/N4-ordinary-differential-equations/08-sturm-liouville/06-strm-expansion.md
-source_hash: "7e859b1e"
+source_hash: "da108ce1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ O zaman şunlar geçerlidir:
 Madde 1, $g = w f$ için çözüm formülüdür. $K f = 0$ ise $w f = L(K f) = 0$ olur ve $w > 0$ olduğundan $f = 0$ bulunur. Madde 2, Fubini teoreminden ve $G(t, s) = G(s, t)$ eşitliğinden çıkar: iki taraf da $\int\!\!\int G(t, s) f(s) g(t) w(s) w(t) \, ds \, dt$ değerine eşittir.
 
 Madde 3 için @thm:cip-cauchy-schwarz teoremi $G(t, \cdot)$ ile $f$'nin ağırlıklı iç çarpımına uygulanınca şu bulunur:
-$$ |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \qquad |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . $$
+$$ \begin{gathered} |K f(t)| \le \Big( \int_a^b G(t, s)^2 \, w(s) \, ds \Big)^{1/2} \| f \|_w , \\[6pt] |K f(t) - K f(t')| \le \Big( \int_a^b \big( G(t, s) - G(t', s) \big)^2 w(s) \, ds \Big)^{1/2} \| f \|_w . \end{gathered} $$
 İlk sınır $M$'yi verir. $G$ kare üzerinde düzgün sürekli olduğundan, $|t - t'|$ küçükken ikinci integral $s$'ye göre düzgün olarak küçüktür. Böylece $K f_n$ fonksiyonları sınırlıdır ve eş süreklidir, alt diziyi @thm:asc-arzela-ascoli verir.
 :::
 

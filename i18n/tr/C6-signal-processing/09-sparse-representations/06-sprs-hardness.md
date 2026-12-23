@@ -1,7 +1,7 @@
 ---
 title: "Arayış neden zordur"
 source: content/C6-signal-processing/09-sparse-representations/06-sprs-hardness.md
-source_hash: "452b7b13"
+source_hash: "65e6d81b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bulmaca şudur. $m = 3q$ elemanlı bir $M$ kümesi ve her biri üç elemanlı $T
 
 $B$, $i$ elemanı $T_j$'deyse $b_{ij} = 1$, değilse $b_{ij} = 0$ olan $m \times N$ matris olsun. $\mathbf{1}$, $m$ elemanının hepsi 1 olan vektör olsun.
 
-::: proposition prop:sprs-exact-cover (Tam örtüler seyrek çözümlerdir)
+::: proposition prop:sprs-exact-cover (Tam örtüler seyrek çözümlerdir) {lean="none: the reduction from exact cover by triples to sparse solutions is a combinatorial construction of a matrix, and Mathlib has no exact cover problem to state it with"}
 $Bx = \mathbf{1}$'in her çözümü için $\lVert x \rVert_0 \ge q$'dur. $\lVert x \rVert_0 = q$ olan bir çözüm, ancak ve ancak $M$'nin listedeki üçlülerle bir tam örtüsü varsa vardır.
 :::
 

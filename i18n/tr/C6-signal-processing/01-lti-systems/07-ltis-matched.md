@@ -1,7 +1,7 @@
 ---
 title: "Gürültüde bilinen bir biçimi bulmak"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "e1baa0a3"
+source_hash: "ad93f298"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $h \in \ell^2$ için, aynı formül gereğince, $\lvert k \rvert \le K$ üzerind
 
 Kayıt $s + w$, yani bilinen bir sinyal ile beyaz gürültü olsun. $h * s + h * w$ çıktısında, $0$ zamanındaki sinyal parçasının gürültüye göre büyük olmasını istiyoruz.
 
-::: theorem thm:ltis-matched-filter (Uyumlu filtre)
+::: theorem thm:ltis-matched-filter (Uyumlu filtre) {lean="none: Mathlib has no white noise as a family of random variables with the expectation of a convolution, so the bound and its case of equality have no statement there"}
 $s \ne 0$ olmak üzere $s \in \ell^2$ olsun ve $w$, varyansı $\sigma^2$ olan beyaz gürültü olsun. $h \ne 0$ olan her $h \in \ell^2$ için şu geçerlidir:
 $$ \frac{\lvert (h * s)[0] \rvert^2}{\mathbb{E}\, \lvert (h * w)[0] \rvert^2} \le \frac{\lVert s \rVert_2^2}{\sigma^2} . $$ {#eq:ltis-matched-bound}
 Eşitlik ancak ve ancak, bir $c \ne 0$ sabitiyle, bütün $n$'ler için $h[n] = c\, \overline{s[-n]}$ ise sağlanır.

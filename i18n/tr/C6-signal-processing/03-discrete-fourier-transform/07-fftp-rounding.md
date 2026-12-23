@@ -1,7 +1,7 @@
 ---
 title: "Yuvarlama hataları"
 source: content/C6-signal-processing/03-discrete-fourier-transform/07-fftp-rounding.md
-source_hash: "04af88a0"
+source_hash: "e7deea27"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $2^{20}$ uzunluğunda bir dönüşüm, kayan noktalı aritmetikte $10^8$ dolayı
 
 C3'ün modelini (@lem:bks-gamma-rules) kullanıyoruz. Her gerçek işlem, kesin sonucun, $\lvert \delta \rvert \le u$ olmak üzere $1 + \delta$ katını döndürür; burada $u$ [[unit-roundoff|birim yuvarlama]]dır ve $\gamma_n = \frac{nu}{1 - nu}$'dur. Hiçbir şey taşmaz ya da alttan taşmaz. Döndürme çarpanları da hesaplanır ve ne kadar iyi hesaplandıklarını söylememiz gerekir. Kesin bir $w$ çarpanının hesaplanan $\hat w$ hâlinin her zaman $\lvert \hat w - w \rvert \le \mu$ koşulunu sağladığını varsayıyoruz. Gerçek ve sanal kısım, doğru yuvarlanmış kesin kısımlarsa $\mu = u$ alınabilir.
 
-::: theorem thm:fftp-rounding (2 tabanlı dönüşümün hatası)
+::: theorem thm:fftp-rounding (2 tabanlı dönüşümün hatası) {lean="none: Mathlib has no model of floating point arithmetic with unit roundoff, so the error bound for the radix-2 transform has no statement there"}
 $N = 2^t$ ve $2u < 1$ olsun; $\hat X$, $x$'in bu aritmetikte, hatası en çok $\mu$ olan döndürme çarpanlarıyla hesaplanan 2 tabanlı dönüşümünün sonucu olsun. Şunu alın:
 $$ \eta = (1 + \mu)(1 + \sqrt2\, \gamma_2)(1 + u) - 1 . $$ {#eq:fftp-eta}
 $t\eta < 1$ ise şu geçerlidir:

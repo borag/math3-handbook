@@ -1,7 +1,7 @@
 ---
 title: "z dönüşümü"
 source: content/C6-signal-processing/05-z-transform/02-ztrf-transform.md
-source_hash: "167a3b56"
+source_hash: "8b15b26e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Birim çember üzerinde $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\om
 $z$'deki mutlak yakınsama yalnızca $|z|$'ye bağlıdır, dolayısıyla bölge $0$ çevresindeki çemberlerin bir birleşimidir. Onu iki $r, R \in [0, \infty]$ sayısı betimler:
 $$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} . $$ {#eq:ztrf-radii}
 
-::: proposition prop:ztrf-region (Bölge bir dairesel halkadır)
+::: proposition prop:ztrf-region (Bölge bir dairesel halkadır) {lean="none: the annulus of convergence needs the root test for two sided Laurent series with the radii of eq:ztrf-radii, which Mathlib does not have"}
 $x$ bir sinyal, $r$ ve $R$ de @eq:ztrf-radii içindeki sayılar olsun.
 
 (a) @eq:ztrf-transform toplamı $r < |z| < R$ için mutlak yakınsar. $0 < |z| < r$ için mutlak yakınsamaz, $|z| > R$ için de mutlak yakınsamaz.
@@ -93,7 +93,7 @@ Demek ki içteki toplam her $n$ için sonludur ve sıranın mutlak değer çizgi
 
 ## Sinyale geri dönüş
 
-::: theorem thm:ztrf-inversion (z dönüşümünün ters çevrilmesi)
+::: theorem thm:ztrf-inversion (z dönüşümünün ters çevrilmesi) {lean="none: the inversion formula needs the circle integral of a Laurent series on an annulus term by term, which Mathlib does not give in this form"}
 $x$'in boş olmayan bir $A$ yakınsama bölgesi olsun. $\rho$, $\{ |z| = \rho \} \subset A$ olan bir yarıçap olsun ve $|z| = \rho$ çemberi saat yönünün tersine bir kez dolanılsın. O zaman her $n \in \mathbb{Z}$ için şu geçerlidir:
 $$ x[n] = \frac{1}{2\pi i} \oint_{|z| = \rho} X(z)\, z^{n-1}\, dz . $$ {#eq:ztrf-inversion}
 $X$, $|z| \le \rho$ diskini içeren bir açık küme üzerinde, sonlu sayıda nokta dışında holomorf olan bir fonksiyona genişliyorsa şu geçerlidir:

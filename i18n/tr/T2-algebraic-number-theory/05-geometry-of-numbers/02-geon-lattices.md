@@ -1,7 +1,7 @@
 ---
 title: "Kafesler"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/02-geon-lattices.md
-source_hash: "e60ce1f7"
+source_hash: "ba6466b5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ bir **Öklid kafesi**dir (Euclidean lattice) ya da kısaca $\mathbb{R}^n$'de bir
 
 $B$, sütunları $v_1, \dots, v_n$ olan matris olsun. O zaman $\det B \neq 0$ ve $\Lambda = B\mathbb{Z}^n$'dir. Demek ki her kafes, $\mathbb{Z}^n$ standart kafesinin tersinir bir doğrusal dönüşüm altındaki görüntüsüdür. Bir kafesin birçok tabanı vardır.
 
-::: proposition prop:geon-bases (Bir kafesin iki tabanı)
+::: proposition prop:geon-bases (Bir kafesin iki tabanı) {lean="none: Mathlib has no lemma that two bases give the same lattice exactly when they differ by an integer matrix of determinant 1 or -1"}
 $B$ ve $B'$ tersinir gerçek $n \times n$ matrisler olsun. O zaman $B\mathbb{Z}^n = B'\mathbb{Z}^n$ ancak ve ancak $\det U = \pm1$ olan bir $U$ tam sayı matrisi için $B' = BU$ ise geçerlidir. Demek ki $\lvert\det B\rvert$, bir kafesin bütün tabanları için aynı sayıdır.
 :::
 
@@ -62,7 +62,7 @@ $\mathbb{R}$'deki $\mathbb{Z} + \mathbb{Z}\sqrt2$ grubunu, $\mathbb{R}$ üzerind
 
 ## Alt kafesler
 
-::: proposition prop:geon-index (Bir alt kafesin eş hacmi)
+::: proposition prop:geon-index (Bir alt kafesin eş hacmi) {lean="none: Mathlib has no lemma that the covolume of a sublattice is the index times the covolume of the lattice, and the proof through a change of basis is long"}
 $\Lambda$, $\mathbb{R}^n$'de bir kafes ve $\Lambda'$, $\Lambda$'nın sonlu $m$ indeksli bir alt grubu olsun. O zaman $\Lambda'$ bir kafestir ve şu geçerlidir:
 $$ \operatorname{covol}(\Lambda') = m \operatorname{covol}(\Lambda) . $$
 Tersine, $\Lambda' \subseteq \Lambda$ kafesler ise indeks sonludur.

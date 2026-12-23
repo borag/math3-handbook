@@ -1,14 +1,14 @@
 ---
 title: "Simetri ve kaldırma"
 source: content/C6-signal-processing/07-wavelets/08-wvlt-lifting.md
-source_hash: "774a9e68"
+source_hash: "b1fe840c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:wvlt-daubechies teoreminin $p \ge 2$ için filtreleri simetrik değildir ve @fig:wvlt-daubechies içindeki fonksiyonlar bir yana yatar. Bir görüntü için bu bir sakıncadır. Simetrik bir filtre sola ve sağa aynı biçimde davranır ve bir kaydı uçlarında yansıtarak devam ettirebilir. Ama simetri ile ortonormal ötelemeler bir arada bulunmaz.
 
-::: proposition prop:wvlt-symmetric (Simetrik filtreler)
+::: proposition prop:wvlt-symmetric (Simetrik filtreler) {lean="none: the case of the symmetric real conjugate mirror filter needs a computation with the Fourier series of the filter and its polynomial factors, which has no short proof from Mathlib"}
 $h$, sonlu sayıda katsayısı olan ve toplamı $\sqrt2$ olan gerçek bir eşlenik ayna filtresi olsun. Bir $M$ tam sayısı ve bütün $n$'ler için $h[M - n] = h[n]$ ise $h$'nin sıfırdan farklı tam iki katsayısı vardır ve ikisi de $\frac{1}{\sqrt2}$'dir.
 :::
 
@@ -20,7 +20,7 @@ Demek ki böyle bir filtre, @ex:wvlt-stretched örneğindeki gibi belki uzatılm
 $$ m_0(\omega) \, \overline{\tilde m_0(\omega)} + m_0(\omega + \pi) \, \overline{\tilde m_0(\omega + \pi)} = 1 , $$ {#eq:wvlt-two-filters}
 Ayrıca $g[n] = (-1)^n \overline{\tilde h[1 - n]}$ ve $\tilde g[n] = (-1)^n \overline{h[1 - n]}$ alın. O zaman @eq:wvlt-m1, $m_1$ için $\tilde m_0$ ile ve $\tilde m_1$ için $m_0$ ile geçerlidir ve @eq:wvlt-perfect içindeki iki denklem de çıkar. $\tilde h = h$ için eşlenik ayna filtrelerine geri döneriz.
 
-::: definition def:wvlt-biorthogonal (Biortogonal dalgacıklar)
+::: definition def:wvlt-biorthogonal (Biortogonal dalgacıklar) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line, so biorthogonal wavelets have no short definition there"}
 $\psi, \tilde\psi \in L^2(\mathbb{R})$ fonksiyonları şu koşulu sağlıyorsa bunlara bir **biortogonal dalgacıklar** (biorthogonal wavelets) çifti denir:
 $$ \langle \tilde\psi_{j, k}, \psi_{j', k'} \rangle = \begin{cases} 1 & (j, k) = (j', k') , \\ 0 & \text{aksi durumda} , \end{cases} \qquad f = \sum_{j, k} \langle \tilde\psi_{j, k}, f \rangle \, \psi_{j, k} \quad \text{şu fonksiyonların her biri için: } f \in L^2(\mathbb{R}) . $$ {#eq:wvlt-biorthogonal}
 Burada seri $L^2(\mathbb{R})$'de, terimlerinin her sırasında, yakınsar.

@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: bir Cantor kümesi"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/09-padl-link-g1.md
-source_hash: "fcc034b3"
+source_hash: "003a0d45"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bu kısım ileriye, G1 Topoloji'ye bakar. Sonraki bölümler ona bağlı değild
 
 $C \subset [0, 1]$ Cantor kümesi, $3$ tabanında yalnızca $0$ ve $2$ basamaklarını içeren bir açılımı olan sayılardan oluşur. $C$'deki her sayının böyle tam olarak bir açılımı vardır (N3, @prop:cpt-cantor-digits). $\mathbb{Z}_2$'nin bir elemanı da iki basamağın bir dizisidir.
 
-::: proposition prop:padl-cantor ($\mathbb{Z}_2$ halkası ve Cantor kümesi)
+::: proposition prop:padl-cantor ($\mathbb{Z}_2$ halkası ve Cantor kümesi) {lean="none: the homeomorphism of the 2-adic integers with the Cantor set needs the digit expansion, which Mathlib does not have"}
 Şu dönüşüm bir homeomorfizmadır:
 $$ h \colon \mathbb{Z}_2 \to C , \qquad \sum_{i \geq 0} a_i2^i \mapsto \sum_{i \geq 0} \frac{2a_i}{3^{i + 1}} \qquad (a_i \in \{0, 1\}) $$ {#eq:padl-cantor}
 :::

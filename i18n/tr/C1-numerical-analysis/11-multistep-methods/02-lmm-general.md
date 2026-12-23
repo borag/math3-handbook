@@ -1,7 +1,7 @@
 ---
 title: Doğrusal çok adımlı yöntemler
 source: content/C1-numerical-analysis/11-multistep-methods/02-lmm-general.md
-source_hash: "526908cb"
+source_hash: "3349549d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ return C
 ```
 
 Milne-Simpson yöntemi için $\alpha = (-1, 0, 1)$ ve $\beta = (\frac{1}{3}, \frac{4}{3}, \frac{1}{3})$:
-$$ C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \quad C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . $$
+$$ \begin{gathered} C_0 = 0 , \quad C_1 = 2 - 2 = 0 , \quad C_2 = 2 - 2 = 0 , \\ C_3 = \tfrac{8}{6} - \tfrac{4}{3} = 0 , \quad C_4 = \tfrac{16}{24} - \tfrac{2}{3} = 0 , \quad C_5 = \tfrac{32}{120} - \tfrac{5}{18} = -\tfrac{1}{90} . \end{gathered} $$
 Yani yalnızca iki adımla mertebesi 4'tür. @fig:lmm-opening içindeki yöntem için $C_0 = C_1 = C_2 = C_3 = 0$ ve $C_4 = \frac{1}{6}$'dır, dolayısıyla mertebesi 3'tür.
 
 ## Hata sabiti

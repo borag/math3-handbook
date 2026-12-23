@@ -1,7 +1,7 @@
 ---
 title: "Verilerden bir sözlük öğrenmek"
 source: content/C6-signal-processing/09-sparse-representations/09-sprs-learning.md
-source_hash: "3a81b0fb"
+source_hash: "eece2ca9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ D = Y X^{\mathsf T} (X X^{\mathsf T})^{-1} . $$ {#eq:sprs-update}
 
 2\. adımın formülü normal denklemlerden gelir. $Y - DX$'in $i$ numaralı satırı $D$'nin yalnızca $i$ numaralı satırını içerir, dolayısıyla problem $X^{\mathsf T}$ matrisli $m$ en küçük kareler problemine ayrılır. $XX^{\mathsf T}$ tersinir değilse $D$'nin bazı sütunları belirlenmemiştir, örneğin hiçbir kodun kullanmadığı bir sütun. Program bu sütunların eski değerlerini korur ve ötekiler için çözer.
 
-::: proposition prop:sprs-dictionary-learning (Hata hiçbir zaman büyümez)
+::: proposition prop:sprs-dictionary-learning (Hata hiçbir zaman büyümez) {lean="none: the method of dictionary learning is an algorithm with sparse coding and a least squares update in each round, which the Lean files do not model"}
 Yöntemin $t$ numaralı turundan sonra $E_t = \lVert Y - DX \rVert_F$ olsun. O zaman $E_1 \ge E_2 \ge \dots \ge 0$'dır, dolayısıyla $E_t$ dizisi yakınsar.
 :::
 

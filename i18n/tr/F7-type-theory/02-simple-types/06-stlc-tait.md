@@ -1,7 +1,7 @@
 ---
 title: Tait yöntemi
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "bb954146"
+source_hash: "aef9b378"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $P \to_\beta P'$ ise her $N$ terimi ve $x$ değişkeni için $P[x := N] \to_\bet
 :::
 
 ::: proof
-$\to_\beta$ tanımı üzerinde tümevarımla. Kökteki bir adım için $P = (\lambda y.Q) R$ ve $P' = Q[y := R]$ olsun. Burada $y$, $y \ne x$ ve $y \notin \operatorname{FV}(N)$ olacak biçimde yeniden adlandırılmıştır. O zaman $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$ olur. Bu terim $Q[x := N][y := R[x := N]]$ terimine adım atar ve yerine koyma lemması @thm:ulc-substitution-lemma gereğince bu terim $Q[y := R][x := N] = P'[x := N]$'dir. $P$'nin bir parçası içindeki adım, tümevarım hipotezi gereğince $P[x := N]$'nin aynı parçası içinde bir adım olur.
+$\to_\beta$ tanımı üzerinde tümevarımla. Kökteki bir adım için $P = (\lambda y.Q) R$ ve $P' = Q[y := R]$ olsun. Burada $y$, $y \ne x$ ve $y \notin \operatorname{FV}(N)$ olacak biçimde yeniden adlandırılmıştır. O zaman $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$ olur. Bu terim $Q[x := N][y := R[x := N]]$ terimine adım atar ve yerine koyma lemması (@thm:ulc-substitution-lemma) gereğince bu terim $Q[y := R][x := N] = P'[x := N]$'dir. $P$'nin bir parçası içindeki adım, tümevarım hipotezi gereğince $P[x := N]$'nin aynı parçası içinde bir adım olur.
 :::
 
 ::: lean lem:stlc-subst-step

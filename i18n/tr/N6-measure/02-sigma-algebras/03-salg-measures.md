@@ -1,7 +1,7 @@
 ---
 title: Ölçüler
 source: content/N6-measure/02-sigma-algebras/03-salg-measures.md
-source_hash: "afc8def1"
+source_hash: "ad2b0caf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $(X, \mathcal{A}, \mu)$ bir ölçü uzayı ve $E, F, E_1, E_2, \dots \in \mathca
 Şimdi limitlerin ihtiyaç duyduğu kurala gelelim. @fig:salg-continuity onu çizer. Uzunluğun, Bölüm 3'ün ispatladığı gibi, aralıkları içeren bir σ-cebir üzerinde bir ölçü olduğunu varsayın. $A_n = [0, 1 - 2^{-n})$ aralıkları $[0, 1)$ aralığına doğru artar ve $\frac12, \frac34, \frac78, \dots$ olan uzunlukları, birleşimin uzunluğu olan $1$'e doğru artar.
 
 ::: figure fig:salg-continuity {fig=n6-salg-continuity width=0.95}
-Solda: $n = 1, \dots, 5$ için artan $A_n = [0, 1 - 2^{-n})$ aralıkları; uzunlukları, birleşimleri $[0, 1)$'in uzunluğu olan $1$'e doğru yükselir. Sağda: $n = 1, \dots, 4$ için $\mathbb{N}$'nin azalan $A_n = \{n, n + 1, \dots\}$ kümeleri. Her birinin sayma ölçüsü $\infty$'dur ve kesişimleri boştur.
+(a) $n = 1, \dots, 5$ için artan $A_n = [0, 1 - 2^{-n})$ aralıkları; uzunlukları, birleşimleri $[0, 1)$'in uzunluğu olan $1$'e doğru yükselir. (b) $n = 1, \dots, 4$ için $\mathbb{N}$'nin azalan $A_n = \{n, n + 1, \dots\}$ kümeleri. Her birinin sayma ölçüsü $\infty$'dur ve kesişimleri boştur.
 :::
 
 ::: theorem thm:salg-continuity (Ölçülerin sürekliliği)
@@ -82,7 +82,7 @@ $$ \mu(A_1) - \mu\left(\bigcap_n A_n\right) = \lim_n \left(\mu(A_1) - \mu(A_n)\r
 Sonlu olan $\mu(A_1)$ değerini sadeleştirin.
 :::
 
-Teoremin 2. maddesi, ölçüsü sonlu bir küme ister. $\mu$, $\mathbb{N}$ üzerindeki sayma ölçüsü ve $A_n = \{n, n + 1, \dots\}$ olsun; bu, @fig:salg-continuity içindeki sağ paneldir. Her $A_n$ sonsuzdur, bu yüzden her $n$ için $\mu(A_n) = \infty$ olur. Hiçbir sayı her $A_n$ içinde değildir, bu yüzden $\bigcap_n A_n = \emptyset$ kümesinin ölçüsü $0$'dır ve $0 \ne \lim \infty$. Bir $A_m$ kümesinin ölçüsünün sonlu olması yeterlidir, çünkü diziyi $A_m$'den başlatabiliriz.
+Teoremin 2. maddesi, ölçüsü sonlu bir küme ister. $\mu$, $\mathbb{N}$ üzerindeki sayma ölçüsü ve $A_n = \{n, n + 1, \dots\}$ olsun; @fig:salg-continuity (b) bunu gösterir. Her $A_n$ sonsuzdur, bu yüzden her $n$ için $\mu(A_n) = \infty$ olur. Hiçbir sayı her $A_n$ içinde değildir, bu yüzden $\bigcap_n A_n = \emptyset$ kümesinin ölçüsü $0$'dır ve $0 \ne \lim \infty$. Bir $A_m$ kümesinin ölçüsünün sonlu olması yeterlidir, çünkü diziyi $A_m$'den başlatabiliriz.
 
 Teoremin Bölüm 3'te işe yarayan bir karşıtı vardır: $\mu(\emptyset) = 0$ olan ve artan diziler boyunca sürekli olan sonlu toplamsal bir $\mu$ bir ölçüdür. Gerçekten de ayrık $E_n$ için $A_N = E_1 \cup \dots \cup E_N$ sonlu birleşimleri $\bigcup_n E_n$ kümesine doğru artar ve $\mu(A_N) = \sum_{n \le N} \mu(E_n)$ olur.
 

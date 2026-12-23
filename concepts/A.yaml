@@ -3078,7 +3078,7 @@
 - id: cyclic-subspace
   term:
     en: cyclic subspace
-    vi: không gian con xyclic
+    vi: không gian con cyclic
     tr: devirli alt uzay
   forms:
     en: [cyclic subspaces]
@@ -3782,7 +3782,7 @@
 - id: module-presentation
   term:
     en: presentation matrix
-    vi: ma trận biểu diễn
+    vi: ma trận trình bày
     tr: sunum matrisi
   forms:
     en: [presentation matrices]
@@ -3839,7 +3839,7 @@
 - id: operator-presentation
   term:
     en: presentation of an operator
-    vi: biểu diễn của một toán tử
+    vi: trình bày của một toán tử
     tr: operatörün sunumu
   forms:
     en: [presentations of an operator]
@@ -6166,7 +6166,7 @@
     tr: çift yan küme
   forms:
     en: [double cosets, double coset decomposition]
-    vi: [các lớp kép, lớp ghép kép]
+    vi: [các lớp kép, lớp kề kép]
     tr: [çift yan kümeler, çift yan küme ayrışımı]
   home: A8/06-mackey-theory/01-mck-opening
   prerequisites: [coset, subgroup, orbit]

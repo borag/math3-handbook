@@ -1,7 +1,7 @@
 ---
 title: "Hızı değiştirmek"
 source: content/C6-signal-processing/02-sampling/09-smpl-rate.md
-source_hash: "817b8855"
+source_hash: "26ae1b4c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $M \ge 1$ bir tam sayı ve $x$ bir sinyal olsun. $M$ ile **alt örnekleme** (dow
 
 İki dönüşüm de doğrusaldır, ama $M \ge 2$ için zamanla değişmeyen dönüşümler değildir (@def:ltis-lti). $x$'i bir adım kaydırırsanız $\downarrow_2 x$ değerlerin öteki yarısını alır. Bir sonraki ifadedeki $h * x$ evrişimi, @def:ltis-convolution tanımındaki evrişimdir.
 
-::: proposition prop:smpl-resampling (Hız değişikliği için kurallar)
+::: proposition prop:smpl-resampling (Hız değişikliği için kurallar) {lean="none: the rules need the discrete time Fourier transform of l^1 signals as a function on the circle with its sums over the M branches, which the Lean files do not develop"}
 $M \ge 1$ ve $x \in \ell^1$ olsun. Her gerçek $\omega$ için:
 
 1. $\widehat{\uparrow_M x}(\omega) = \hat x(M\omega)$.

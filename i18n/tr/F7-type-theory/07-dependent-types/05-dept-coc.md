@@ -1,7 +1,7 @@
 ---
 title: "Yapılar hesabı"
 source: content/F7-type-theory/07-dependent-types/05-dept-coc.md
-source_hash: "da182540"
+source_hash: "6c729fd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $\lambda C$ içinde $*$ sırası `Prop`'un rolünü oynar ve $\mathrm{Nat}$ gibi
 ```
 
 F sistemi $\lambda C$ içinde yer alır (@prop:dept-system-f), yüksek mertebeden mantık da öyle. $A$ üzerinde bir yüklem, $(*, \square)$ kuralıyla bir $P : A \to *$ terimidir. Yüklemler üzerinde bir yüklemin türü $(\square, \square)$ kuralıyla $(A \to *) \to *$ olur. Yüklemler üzerinde bir niceleyici ise $(\square, *)$ kuralını kullanır. Bağlaçlar F sistemindeki gibi kodlanır (@sec:sysf-logic):
-$$ \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \qquad \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. $$ {#eq:dept-hol}
+$$ \begin{gathered} \bot := \Pi C{:}*.\,C, \qquad A \wedge B := \Pi C{:}*.\,(A \to B \to C) \to C, \\ \exists x{:}A.\,P\,x := \Pi C{:}*.\,(\Pi x{:}A.\,P\,x \to C) \to C. \end{gathered} $$ {#eq:dept-hol}
 
 Leibniz, birinin her özelliği ötekinin de özelliği olduğunda iki şeye eşit derdi. $\lambda C$ içinde bu bir tanımdır:
 $$ \mathrm{Eq} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda y{:}A.\,\Pi P{:}A \to *.\,P\,x \to P\,y, \qquad \mathrm{refl} := \lambda A{:}*.\,\lambda x{:}A.\,\lambda P{:}A \to *.\,\lambda h{:}P\,x.\,h. $$ {#eq:dept-leibniz}

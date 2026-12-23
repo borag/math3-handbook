@@ -1,7 +1,7 @@
 ---
 title: Yüksek mertebeden Taylor formülü
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "9e417538"
+source_hash: "6fda049c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

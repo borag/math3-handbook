@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N3-real-analysis/04-compactness/solutions.md
-source_hash: "39be6b84"
+source_hash: "504572a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -171,6 +171,6 @@ ve iki sınır da $n \to \infty$ iken $\log 2 / \log 3$'e yakınsar.
 
 ::: solution exr:cpt-box-count
 1. Her sol ucu, $a$ bir tam sayı olmak üzere $a / 3^m$ biçiminde yazın ve kenarı $3^{-n}$ olan kutuyu, $a$'nın $3^{m-n}$'e tam sayı bölmesinin sonucu olarak hesaplayın. Tam sayı bölmesi, kutuların uçlarında kayan noktalı sayıların yuvarlama hatalarından kaçınır. Bu bölmenin sonucu, $a / 3^m$ sayısının ilk $n$ üçlü basamağını taşır ve bu basamaklar $0$ ya da $2$'dir. Böylece $n = 0, \dots, 10$ için sayımlar $1, 2, 4, \dots, 1024$ olur.
-2. $n = 4, \dots, 20$ için sayımlar $10, 16, 28, 42, 70, 102, 154, 240, 362, 570, 887, 1334, 2145, 3258, 4952, 7686, 11\,281$'dir. En küçük kareler eğimi $0.6295$'tir ve $\log 2 / \log 3 \approx 0.6309$.
+2. $n = 4, \dots, 20$ için sayımlar $10$, $16$, $28$, $42$, $70$, $102$, $154$, $240$, $362$, $570$, $887$, $1334$, $2145$, $3258$, $4952$, $7686$, $11\,281$'dir. En küçük kareler eğimi $0.6295$'tir ve $\log 2 / \log 3 \approx 0.6309$.
 3. Kenarı $2^{-2k}$ olan bir kutu, 4 tabanında ilk $k$ basamağı sabitler. Kenarı $2^{-2k-1}$ olan bir kutu, sonraki basamağın $0$'ı $3$'ten ayıran ilk ikili basamağını da sabitler. Bu yüzden sayımlar $2^{\lceil n/2 \rceil}$, yani $4, 8, 8, 16, 16, \dots, 1024, 1024$ olur. $n = 4, \dots, 20$ üzerindeki eğim $0.5$'tir, çünkü tek sayı olan $n$'lerdeki fazladan yarımlar aralığın ortasına göre simetrik durur.
 :::

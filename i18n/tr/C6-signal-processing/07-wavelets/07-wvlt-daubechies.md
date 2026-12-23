@@ -1,14 +1,14 @@
 ---
 title: "Daubechies'in filtreleri"
 source: content/C6-signal-processing/07-wavelets/07-wvlt-daubechies.md
-source_hash: "e439b35f"
+source_hash: "47a76727"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Hangi filtreler $p$ tane sıfır olan momenti olan bir dalgacık verir? @prop:wvlt-strang-fix gereğince $\big( \frac{1 + e^{-i\omega}}{2} \big)^p$ çarpanı $m_0$'ı bölmelidir. Gerisi tek bir polinom üzerine bir sorudur. Ingrid Daubechies onu 1988'de cevapladı.
 
-::: theorem thm:wvlt-daubechies (Daubechies)
+::: theorem thm:wvlt-daubechies (Daubechies) {lean="none: Daubechies's theorem needs the Bezout identity for the polynomials of the filter, spectral factorization and the infinite product of Cohen, which Mathlib does not have"}
 $p \ge 1$ olsun.
 
 1. $h$, sonlu sayıda katsayısı olan ve toplamı $\sqrt2$ olan gerçek bir eşlenik ayna filtresi olsun ve $m_0$'ın $\pi$'de mertebesi en az $p$ olan bir sıfırı olsun. $h[N_1]$ ve $h[N_2]$ sıfırdan farklı ilk ve son katsayıysa $N_2 - N_1 + 1 \ge 2p$'dir.

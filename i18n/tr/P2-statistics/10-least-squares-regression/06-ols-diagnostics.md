@@ -1,7 +1,7 @@
 ---
 title: Tanılama
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "4bf55389"
+source_hash: "7afb3838"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

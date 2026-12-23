@@ -1,7 +1,7 @@
 ---
 title: Pertürbasyon altında tekil değer ayrışımı
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "d8f78550"
+source_hash: "5bfe0746"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:s
 :::
 
 ::: proof
-$m \ge n$ olsun; değilse devriğini alın. @eq:svdc-jw içindeki $J$ dönüşümü doğrusaldır, bu yüzden $J(A + E) = J(A) + J(E)$ olur. @prop:svdc-jordan-wielandt gereğince $J(A)$ matrisinin özdeğerleri azalan sırada $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$ ile başlar ve geri kalanların hepsi en çok 0'dır. Bu yüzden $J(A)$ matrisinin $i$-inci en büyük özdeğeri, $i \le n$ için $\sigma_i(A)$ olur. Aynısı $A + E$ için de geçerlidir. Ayrıca $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$ olur, çünkü $J(E)$ matrisinin özdeğerleri $\pm \sigma_i(E)$ ve sıfırlardır. Simetrik $J(A)$ ve $J(E)$ matrisleri için Weyl teoremi @cor:man-weyl istenen sonucu verir.
+$m \ge n$ olsun; değilse devriğini alın. @eq:svdc-jw içindeki $J$ dönüşümü doğrusaldır, bu yüzden $J(A + E) = J(A) + J(E)$ olur. @prop:svdc-jordan-wielandt gereğince $J(A)$ matrisinin özdeğerleri azalan sırada $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$ ile başlar ve geri kalanların hepsi en çok 0'dır. Bu yüzden $J(A)$ matrisinin $i$-inci en büyük özdeğeri, $i \le n$ için $\sigma_i(A)$ olur. Aynısı $A + E$ için de geçerlidir. Ayrıca $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$ olur, çünkü $J(E)$ matrisinin özdeğerleri $\pm \sigma_i(E)$ ve sıfırlardır. Simetrik $J(A)$ ve $J(E)$ matrisleri için Weyl teoremi (@cor:man-weyl) istenen sonucu verir.
 :::
 
 Sınır mutlaktır: her tekil değerin aynı miktarda kaymasına izin verir. Büyük tekil değerler yüksek bağıl doğrulukla belirlenir. $\lVert E \rVert_2$ değerinin altındaki bir tekil değer ise sıfır olabilir. Geriye doğru kararlı bir tekil değer ayrışımı algoritması, $\lVert E \rVert_2$ değeri $u \lVert A \rVert_2$ değerinin ılımlı bir katı olan bir $A + E$ matrisinin kesin tekil değer ayrışımını hesaplar. Bu yüzden her $\sigma_i$ değerini yaklaşık $u \sigma_1$ hatayla bulur. @fig:svdc-opening içindeki değerlerin düzleştiği düzey budur.

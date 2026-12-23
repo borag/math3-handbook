@@ -1,7 +1,7 @@
 ---
 title: "Frekans yanıtı"
 source: content/C6-signal-processing/01-lti-systems/05-ltis-frequency.md
-source_hash: "0c783418"
+source_hash: "0e34b310"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ bu, paydanın $0$ olmadığı her yerde geçerlidir.
 
 Kararlı bir filtre $\hat x$'i sürekli bir fonksiyonla çarpar. Yalnızca $\ell^2$ üzerinde sınırlı bir sistem istediğimizde hangi fonksiyonlar mümkündür? Bir fonksiyon ölçülebilirse, periyodu $2\pi$ ise ve sıfır ölçülü bir kümenin dışında sınırlıysa çemberin $L^\infty$'undadır. $\lVert m \rVert_\infty$ normu, $\lvert m \rvert$'nin [[essential-supremum|esas supremumudur]].
 
-::: theorem thm:ltis-multiplier ($\ell^2$ üzerindeki DZD sistemleri çarpmalardır)
+::: theorem thm:ltis-multiplier ($\ell^2$ üzerindeki DZD sistemleri çarpmalardır) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but not the bounded LTI systems on l^2 as multipliers by L^infinity functions with the equality of norms"}
 (a) $m$, çemberin $L^\infty$'unda olsun. $x \in \ell^2$ için $T_m x$, dönüşümü $m\, \hat x$ olan sinyal olsun. O zaman $T_m$, $\ell^2$ üzerinde sınırlı bir DZD sistemidir ve $\lVert T_m \rVert = \lVert m \rVert_\infty$'dur.
 
 (b) $\ell^2$ üzerindeki her sınırlı $T$ DZD sistemi, yalnız bir $m \in L^\infty$ için $T_m$'dir; bu, $h = T\delta$ ile $m = \hat h$'dir.
@@ -78,7 +78,7 @@ $h \in \ell^1$ için filtrenin $\ell^2$ üzerindeki normu $\max_\omega \lvert \h
 
 @thm:ltis-multiplier gereğince sınırlı herhangi bir $m$ seçebiliriz, sıçraması olan bir $m$ bile. O zaman $h \notin \ell^1$ olur, çünkü $\ell^1$'deki bir sinyalin dönüşümü süreklidir.
 
-::: proposition prop:ltis-hilbert-filter (Ayrık Hilbert filtresi)
+::: proposition prop:ltis-hilbert-filter (Ayrık Hilbert filtresi) {lean="none: the Fourier series of the discrete Hilbert filter and its norm as a system on l^2 need a computation with Fourier coefficients on the circle that Mathlib does not give as a short proof"}
 Tek sayı olan $n$'ler için $h[n] = \frac{2}{\pi n}$ ve çift sayı olan $n$'ler için $h[n] = 0$ olsun. O zaman $h \in \ell^2$'dir ve $0 < \omega < \pi$ için $\hat h(\omega) = -i$, $-\pi < \omega < 0$ için $\hat h(\omega) = i$ olur. $\ell^2$ üzerindeki $x \mapsto x * h$ sistemi $1$ normuyla sınırlıdır. Her sinyalin enerjisini korur ve iki kez uygulandığında $-x$ verir. Kararlı değildir.
 :::
 

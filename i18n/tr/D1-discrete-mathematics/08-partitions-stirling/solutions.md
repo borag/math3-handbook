@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/D1-discrete-mathematics/08-partitions-stirling/solutions.md
-source_hash: "5308c47e"
+source_hash: "1b895774"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ptn-small-bell
-1. Bu, @chk:ptn-bell içindeki madde 1'dir: satır $877, 1080, 1335, 1657, 2066, 2589, 3263, 4140$ olur ve $B_7 = 877$, $B_8 = 4140$'tır.
+1. Bu, @chk:ptn-bell içindeki madde 1'dir: satır $877$, $1080$, $1335$, $1657$, $2066$, $2589$, $3263$, $4140$ olur ve $B_7 = 877$, $B_8 = 4140$'tır.
 2. $B_6 = \sum_{i=0}^{5} \binom{5}{i} B_i = 1 \cdot 1 + 5 \cdot 1 + 10 \cdot 2 + 10 \cdot 5 + 5 \cdot 15 + 1 \cdot 52 = 203$.
 3. Bir kafiye düzeni, beş dizenin bir bölüntüsüdür, bu yüzden $B_5 = 52$ tane vardır. Tam olarak iki kafiyeli olanlar $S(5, 2) = 15$ tanedir.
 :::

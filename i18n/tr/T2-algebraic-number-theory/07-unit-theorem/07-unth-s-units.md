@@ -1,7 +1,7 @@
 ---
 title: "Paydasında sonlu sayıda asal olan birimler"
 source: content/T2-algebraic-number-theory/07-unit-theorem/07-unth-s-units.md
-source_hash: "5b5a9f43"
+source_hash: "a04543cb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $\mathcal{O}_{K,S}$ halkasının bir birimine $K$'nin bir **S-birim**i (S-unit) 
 
 Başka bir deyişle, $(u)$ ideali, $S$'deki asalların üsleri $\mathbb{Z}$'de olan kuvvetlerinin bir çarpımıdır. $K = \mathbb{Q}$ ve $S = \{2, 3\}$ için $S$-birimler $\pm2^a3^b$ sayılarıdır. $S = \emptyset$ için bunlar $K$'nin birimleridir.
 
-::: theorem thm:unth-s-units (S-birimler için birim teoremi)
+::: theorem thm:unth-s-units (S-birimler için birim teoremi) {lean="none: Mathlib does not have the theorem on S-units, whose proof extends the unit theorem by the primes in S"}
 $K$, imzası $(r_1, r_2)$ olan bir sayı cismi ve $S$, $\mathcal{O}_K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsun. O zaman şu geçerlidir:
 $$ \mathcal{O}_{K,S}^{\times} \cong \mu_K \times \mathbb{Z}^{r_1+r_2-1+\lvert S\rvert} . $$
 :::
@@ -55,7 +55,7 @@ $x + y = 1$ olmak üzere $x = \pm2^a$ ve $y = \pm2^b$ olsun. İkisi de pozitifse
 $$ (\tfrac12, \tfrac12), \quad (2, -1), \quad (-1, 2) . $$
 :::
 
-::: proposition prop:unth-two-three ($S = \{2, 3\}$ durumu)
+::: proposition prop:unth-two-three ($S = \{2, 3\}$ durumu) {lean="none: the 21 solutions for the primes 2 and 3 need a full case analysis that Mathlib does not have"}
 $S = \{2, 3\}$ için $x + y = 1$ denkleminin $\mathbb{Q}$'nun $S$-birimlerinde tam olarak $21$ $(x, y)$ çözümü vardır. Bunlar,
 $$ 1 + 1 = 2, \qquad 1 + 2 = 3, \qquad 1 + 3 = 4, \qquad 1 + 8 = 9 $$
 biçimindeki dört eşitliği terimlerinden birine böldüğümüzde ve işaretleri değiştirdiğimizde elde edilir.
@@ -65,7 +65,7 @@ biçimindeki dört eşitliği terimlerinden birine böldüğümüzde ve işaretl
 
 Daha büyük cisimler ve $S$ kümeleri için böyle temel argümanlar yetmez. Ama sonluluk geneldir.
 
-::: theorem thm:unth-s-unit-equation (Sonluluk, ispatsız ifade edildi)
+::: theorem thm:unth-s-unit-equation (Sonluluk, ispatsız ifade edildi) {lean="none: the finiteness of the S-unit equations needs the theory of Baker or of Schmidt, which Mathlib does not have"}
 $K$ bir sayı cismi ve $S$, $\mathcal{O}_K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsun. $x + y = 1$ denkleminin $K$'nin $S$-birimlerinde yalnızca sonlu sayıda çözümü vardır.
 :::
 

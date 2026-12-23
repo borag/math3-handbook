@@ -1,7 +1,7 @@
 ---
 title: "Makineyle sınıf grupları"
 source: content/T2-algebraic-number-theory/06-class-group/04-fcls-machine.md
-source_hash: "883fbc63"
+source_hash: "0869e595"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $\mathbb{Q}(\sqrt{-30})$ için elemanlardan gruba. Soldaki her eleman, $\mathfra
 
 Bir program bağıntıları bizimle aynı yolla bulur. Koordinatları küçük olan $\alpha$ elemanlarını dolaşır ve $(\alpha)$'nın $\mathfrak{p}_i$'lerin bir çarpımı olduğu elemanları tutar. Ama bu yolla bulunan bağıntılar $\Lambda$'nın bir $\Lambda'$ alt grubunu üretir ve aramadaki hiçbir şey bize $\Lambda' = \Lambda$ olduğunu söylemez.
 
-::: proposition prop:fcls-search (Bir aramadan gelen bağıntılar)
+::: proposition prop:fcls-search (Bir aramadan gelen bağıntılar) {lean="none: the proposition works with the lattice of relations of the class group, which Mathlib does not have"}
 $\Lambda' \subseteq \Lambda$, bildiğimiz bağıntıların ürettiği bir alt grup ve $G = \mathbb{Z}^k/\Lambda'$ olsun.
 
 1. $\operatorname{Cl}(K)$ grubu $G$'nin bir bölüm grubudur. $G$ sonlu ise $h_K$, $\lvert G \rvert$'yi böler.
@@ -43,7 +43,7 @@ $\Lambda' \subseteq \Lambda$ olduğundan $G \to \operatorname{Cl}(K)$ dönüşü
 
 Demek ki arama işin üst yarısını verir ve ikinci madde bize alt yarı için tam olarak neyin kaldığını söyler. $\mathbb{Q}(\sqrt{-14})$ için bilinen bağıntılar mertebesi $4$ olan devirli bir grup verdi ve bu grubun mertebesi asal olan biricik elemanı, toplamsal yazılışla, $2c$'dir. @ex:fcls-minus-14 örneğinde tek bir idealin test edilmesinin yetmesinin nedeni budur. $\mathbb{Z}/2 \times \mathbb{Z}/2$ için mertebesi $2$ olan üç eleman vardır ve biz üç ideali test ettik.
 
-::: algorithm alg:fcls-class-group (Sınıf grubunun üzerine giden bir grup)
+::: algorithm alg:fcls-class-group (Sınıf grubunun üzerine giden bir grup) {lean="none: the algorithm rests on the generators and the lattice of relations of the class group, which Mathlib does not have"}
 Girdi: $\mathbb{Z}[x]/(F)$ olarak verilen $\mathcal{O}_K$ halkası, normu en çok bu sınır olan asalların $\operatorname{Cl}(K)$'yi ürettiği bir sınır ve bir $s$ arama büyüklüğü. Çıktı: asallar, koordinatları $\{-s, \dots, s\}$'de olan elemanlardan gelen bağıntılar ve $G$ bölüm grubunun rankı ile değişmez çarpanları.
 
 ```go file=examples/T2/classgroup/classgroup.go region=group
@@ -83,7 +83,7 @@ func Group(r ideals.Ring, bound float64, size int64) (ps []ideals.Ideal, rel [][
 
 Normu $n$ olan bir $\mathfrak{a}$ idealinin esas olmadığını ispatlamanın iki yolu vardır. Birincisi, $\mathbb{Q}(\sqrt{10})$ ve $\mathbb{Q}(\sqrt[3]{7})$'deki gibi, $\pm n$ normlarını dışlayan bir denkliktir. Kısadır, ama böyle bir denklik bulunmayabilir. İkincisi, büyüklüğü sınırlı olan bütün elemanları test etmektir ve bu her zaman işe yarar. Bir sanal kuadratik cisim için norm pozitif bir formdur, dolayısıyla yalnızca sonlu sayıda elemanın normu $n$'dir. Bir gerçek kuadratik cismin $1$'den büyük bir birimi vardır, çünkü Pell denkleminin bir çözümü vardır (@thm:pell-existence), ve böyle bir birim yardım eder.
 
-::: lemma lem:fcls-real-generator (Büyüklüğü sınırlı bir üreteç)
+::: lemma lem:fcls-real-generator (Büyüklüğü sınırlı bir üreteç) {lean="none: Mathlib has no bound for a generator of a principal ideal in a real quadratic field through the fundamental unit"}
 $K \subset \mathbb{R}$ bir gerçek kuadratik cisim, $\varepsilon > 1$, $\mathcal{O}_K$'nin bir birimi ve $\mathfrak{a}$, normu $n$ olan bir esas ideal olsun. O zaman $\mathfrak{a}$'nın, $\gamma'$ eşlenik olmak üzere, $\lvert \gamma \rvert < \sqrt{n\varepsilon}$ ve $\lvert \gamma' \rvert \leq \sqrt{n\varepsilon}$ olan bir $\gamma$ üreteci vardır. Özel olarak $\lvert \gamma - \gamma' \rvert < 2\sqrt{n\varepsilon}$ olur.
 :::
 

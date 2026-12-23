@@ -1,14 +1,14 @@
 ---
 title: "Yumuşatma"
 source: content/C6-signal-processing/08-image-processing/02-imgp-gaussian.md
-source_hash: "db347960"
+source_hash: "9a7374e5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Yumuşatan bir filtrenin ağırlıkları hangileri olmalıdır? İki özellik istiyoruz. Filtre, hızlı olması için bir çarpım olmalıdır. Ayrıca hiçbir yönü yeğlememelidir.
 
-::: theorem thm:imgp-gaussian (Çarpım ve dönme)
+::: theorem thm:imgp-gaussian (Çarpım ve dönme) {lean="none: the characterization of the Gaussian by product form and rotation invariance needs a functional equation for continuous functions on the plane, which has no short proof from Mathlib"}
 $h \colon \mathbb{R}^2 \to \mathbb{R}$ sürekli ve integrallenebilir olsun. $p, q \colon \mathbb{R} \to \mathbb{R}$ gibi iki fonksiyon için $h(x, y) = p(x) \, q(y)$ olduğunu ve $h$'nin $0$ etrafındaki dönmeler altında değişmediğini varsayalım. O zaman $h = 0$'dır ya da şunu sağlayan $c \ne 0$ ve $a > 0$ vardır:
 $$ h(x, y) = c \, e^{-a(x^2 + y^2)} . $$
 :::
@@ -32,7 +32,7 @@ Düzlemde, $s > 0$ için $G_s(x) = \frac{1}{2\pi s^2} e^{-|x|^2/(2s^2)}$ olsun. 
 $$ G_{s_1} * G_{s_2} = G_{\sqrt{s_1^2 + s_2^2}} $$ {#eq:imgp-semigroup}
 eşitliği @thm:ftr-convolution ve @cor:ftr-injective gereğince önce hemen her yerde, sonra da, iki taraf sürekli olduğundan, her yerde geçerlidir. Sırayla $3$ ve $4$ genişlikleriyle yumuşatmak, $5$ genişliğiyle yumuşatmaktır. Genişliklerin kareleri toplanır, dolayısıyla $t = \frac12 s^2$ doğal bir saattir.
 
-::: proposition prop:imgp-scale-space (Yumuşatma ısı denklemini çözer)
+::: proposition prop:imgp-scale-space (Yumuşatma ısı denklemini çözer) {lean="none: the heat equation for the Gaussian smoothing needs differentiation under the integral sign on the plane and the limit as t tends to 0, which Mathlib does not give as a short proof"}
 $f \colon \mathbb{R}^2 \to \mathbb{R}$ sınırlı ve sürekli olsun ve $t > 0$ için, $s = \sqrt{2t}$ ile, $u(x, t) = (G_s * f)(x)$ olsun. O zaman:
 
 1. $t > 0$ için $\frac{\partial u}{\partial t} = \Delta u$'dur ve her $x$ için, $t \to 0$ iken $u(x, t) \to f(x)$'tir;

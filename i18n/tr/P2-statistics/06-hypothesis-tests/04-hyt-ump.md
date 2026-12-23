@@ -1,7 +1,7 @@
 ---
 title: UMP testleri
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "0af2f16f"
+source_hash: "fcd4eea1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

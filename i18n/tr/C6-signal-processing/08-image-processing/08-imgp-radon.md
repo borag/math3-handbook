@@ -1,7 +1,7 @@
 ---
 title: "Gölgelerinden bir resim"
 source: content/C6-signal-processing/08-image-processing/08-imgp-radon.md
-source_hash: "c33bfd8f"
+source_hash: "65a92134"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Merkez $a$'ya taşınırsa izdüşüm $\langle a, \theta \rangle$ kadar kayar. Y
 
 ## İzdüşümler ve Fourier dönüşümü
 
-::: theorem thm:imgp-fourier-slice (Fourier dilim teoremi)
+::: theorem thm:imgp-fourier-slice (Fourier dilim teoremi) {lean="none: the Fourier slice theorem needs a rotation of the plane as a change of variables and Fubini for the Fourier transform of the projection, which has no short proof from Mathlib"}
 $f \in L^1(\mathbb{R}^2)$ olsun. Her $\varphi$ açısı ve her $\sigma \in \mathbb{R}$ için izdüşümün Fourier dönüşümü şudur:
 $$ \int_{-\infty}^{\infty} Rf(\varphi, s) \, e^{-2\pi i s \sigma} \, ds = \hat f(\sigma \theta) . $$ {#eq:imgp-fourier-slice}
 :::
@@ -38,7 +38,7 @@ Demek ki izdüşümler $\hat f$'yi ve onunla birlikte, hemen her yerde, $f$'yi b
 $$ (B_w f)(x) = \int_0^\pi \int_{-\infty}^{\infty} |\sigma| \, w(\sigma) \, \hat f(\sigma\theta) \, e^{2\pi i \sigma \langle x, \theta \rangle} \, d\sigma \, d\varphi . $$ {#eq:imgp-back-projection}
 Dilim teoremi gereğince $B_w f$ yalnızca $Rf$'ye bağlıdır. İçteki integral $\varphi$ açısındaki izdüşümü $|\sigma| \, w(\sigma)$ yanıtıyla filtreler ve sonucu $s = \langle x, \theta \rangle$ noktasında alır. Dıştaki integral, değerleri $x$'ten geçen bütün doğrular üzerinden toplar. Hepsine birlikte **filtrelenmiş geri izdüşüm** (filtered back-projection) denir.
 
-::: theorem thm:imgp-filtered-back-projection (Filtrelenmiş geri izdüşüm)
+::: theorem thm:imgp-filtered-back-projection (Filtrelenmiş geri izdüşüm) {lean="none: the filtered back-projection formula needs the Fourier slice theorem and Fourier inversion in polar coordinates, which Mathlib does not give in this form"}
 $f \in L^1(\mathbb{R}^2)$ olsun.
 
 1. $w \colon \mathbb{R} \to \mathbb{C}$ ölçülebilir bir çift fonksiyon olsun ve $\int |\sigma| \, |w(\sigma)| \, d\sigma < \infty$ olsun. O zaman @eq:imgp-back-projection çift katlı integrali her $x$ için mutlak yakınsar ve $B_w f = W * f$'dir; burada $W$ şu sınırlı sürekli fonksiyondur:

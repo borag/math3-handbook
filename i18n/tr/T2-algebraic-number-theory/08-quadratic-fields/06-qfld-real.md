@@ -1,7 +1,7 @@
 ---
 title: "Gerçek kuadratik cisimler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/06-qfld-real.md
-source_hash: "28bc72e2"
+source_hash: "0f79d3a6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $d > 0$ için, diskriminantı $d$ olan bir $[a, b, c]$ formu şu koşullar sağl
 $$ ac < 0 \quad\text{ve}\quad b > \lvert a + c \rvert . $$ {#eq:qfld-reduced-real}
 Böyle sonlu sayıda form vardır, çünkü $b^2 + 4\lvert ac \rvert = d$'dir. Koşulu @eq:qfld-root içindeki $\theta = (b + \sqrt d)/(2a)$ ve $\theta' = (b - \sqrt d)/(2a)$ köklerine çeviriyoruz.
 
-::: lemma lem:qfld-reduced-real (Kökleriyle indirgenmiş formlar)
+::: lemma lem:qfld-reduced-real (Kökleriyle indirgenmiş formlar) {lean="none: Mathlib does not describe the reduced indefinite forms through their roots, and the proof is a long chain of inequalities"}
 Diskriminantı $d > 0$ olan bir $[a, b, c]$ formu ancak ve ancak $\theta\theta' < 0$ ve $\lvert \theta \rvert > 1 > \lvert \theta' \rvert$ ise ve yine ancak ve ancak $0 < \sqrt d - b < 2\lvert a \rvert < \sqrt d + b$ ise indirgenmiştir.
 :::
 
@@ -48,7 +48,7 @@ Sıfırdan farklı bir $\mathfrak{a}$ kesirli idealini sabit tutun. $\mathfrak{a
 $$ 0 < u < v, \qquad \lvert u' \rvert > \lvert v' \rvert, \qquad u'v' < 0 . $$ {#eq:qfld-reduced-basis}
 $\sigma = \pm 1$, $u'$'nün işareti olsun. O zaman $(u, \sigma v)$ yönlüdür, çünkü $\sigma(u'v - uv') > 0$'dır. Formu için $\theta = \sigma v/u$'dur, dolayısıyla lemma gereğince indirgenmiştir. Bu formda $a = \operatorname{N}(u)/\operatorname{N}\mathfrak{a}$ ve $c = \operatorname{N}(v)/\operatorname{N}\mathfrak{a}$'dır. Tersine, $(\alpha, \beta)$, formu indirgenmiş olan yönlü bir taban olsun ve her iki işaretin bir değişmesinden sonra $\alpha > 0$ olsun. O zaman $\theta = \beta/\alpha$'nın işareti $a$'nın işaretidir, bu ise $\alpha'$'nün işaretidir, dolayısıyla $(\alpha, \lvert \beta \rvert)$ indirgenmiş bir tabandır. Demek ki $\mathfrak{a}$'nın sınıfındaki indirgenmiş formlar, $\mathfrak{a}$'nın indirgenmiş tabanlarının formlarıdır.
 
-::: theorem thm:qfld-cycles (İndirgenmiş formların devirleri)
+::: theorem thm:qfld-cycles (İndirgenmiş formların devirleri) {lean="none: Mathlib has no theory of the cycles of reduced indefinite forms"}
 $d > 0$ bir temel diskriminant olsun. Diskriminantı $d$ olan formların her sınıfı bir indirgenmiş form içerir. İndirgenmiş bir $[a, b, c]$ formu için, diskriminantı $d$ olan ve $b' \equiv -b \pmod{2c}$'yi sağlayan tam olarak bir indirgenmiş $[c, b', c']$ formu vardır; bu onun *sağ komşusudur*. Sağ komşuya geçme adımı her sınıfın indirgenmiş formlarını tek bir devir hâlinde permüte eder ve devirdeki formların sayısı çift sayıdır. Demek ki $h^+(d)$ sayısı sonludur ve devirlerin sayısıdır.
 :::
 
@@ -72,7 +72,7 @@ Bir sınıfın indirgenmiş formları, komşuya geçme adımıyla birlikte, bir 
 $$ \eta = \prod_{j=1}^{n} \frac{b_j + \sqrt d}{2\lvert a_j \rvert} $$ {#eq:qfld-unit-product}
 burada $[a_j, b_j, c_j]$, herhangi bir devrin $n$ formudur. Ayrıca @eq:qfld-successor içindeki $k_j$ sayılarıyla $e_{j+2}/e_{j+1} = k_j + e_j/e_{j+1}$'dir. Demek ki periyodik $(k_j)$ dizisi, köklerin, geriye doğru okunmuş sürekli kesridir. Bu, @thm:pell-from-cf teoremindeki gibi, bir sürekli kesrin bir periyodunun bir birim verdiğinin ikinci bir ispatıdır.
 
-::: algorithm alg:qfld-cycles (İndirgenmiş formların devirleri)
+::: algorithm alg:qfld-cycles (İndirgenmiş formların devirleri) {lean="none: the algorithm computes the cycles of reduced indefinite forms, which Mathlib does not have"}
 Girdi: bir $d > 0$ temel diskriminantı; birinci fonksiyon için ayrıca indirgenmiş bir form. Çıktı: formun sağ komşusu; bütün devirlerin, uzunluğu $h^+(d)$ olan listesi.
 
 ```go file=examples/T2/quadratic/quadratic.go region=cycles
@@ -111,7 +111,7 @@ func Cycles(d int64) [][]Form {
 
 ## Sınıf sayısı ve dar sınıf sayısı
 
-::: proposition prop:qfld-narrow (Sınıf sayısı ve dar sınıf sayısı)
+::: proposition prop:qfld-narrow (Sınıf sayısı ve dar sınıf sayısı) {lean="none: the proof that the narrow class number is the class number or twice it, by the sign of the norm of the fundamental unit, needs the exact sequence of the narrow class group, which Mathlib does not have"}
 $d > 0$ bir temel diskriminant olsun. $\operatorname{N}(\varepsilon) = -1$ ise $h^+(d) = h(d)$'dir. $\operatorname{N}(\varepsilon) = 1$ ise $h^+(d) = 2h(d)$'dir.
 :::
 

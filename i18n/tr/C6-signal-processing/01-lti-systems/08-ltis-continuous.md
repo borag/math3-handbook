@@ -1,7 +1,7 @@
 ---
 title: "Devreler"
 source: content/C6-signal-processing/01-lti-systems/08-ltis-continuous.md
-source_hash: "aa353cd6"
+source_hash: "0d5b0f3f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Sürekli zamanda bir sinyal bir $f(t)$ fonksiyonudur ve evrişim, burada $h$ int
 (a) Bir direnci ve bir kondansatörü olan devre. (b) $RC = 1$ ms ile, girdinin $0$ zamanında $0$'dan $1$'e çıkan bir basamağına yanıtı ve @eq:ltis-rc-recursion özyinelemesinin saniyede $8000$ örnekteki değerleri. Noktalar eğrinin üzerindedir.
 :::
 
-::: proposition prop:ltis-rc (Bir filtre olarak devre)
+::: proposition prop:ltis-rc (Bir filtre olarak devre) {lean="none: Mathlib has no existence and uniqueness of bounded solutions of a linear differential equation with a piecewise continuous input, given by an integral against an exponential kernel"}
 $u$, $\mathbb{R}$ üzerinde sınırlı ve parçalı sürekli olsun. Sınırlı sürekli $v$ fonksiyonları arasında, $u$'nun sürekli olduğu her noktada @eq:ltis-rc denklemini sağlayan yalnız bir fonksiyon vardır, o da şudur:
 $$ v(t) = \int_0^\infty h(s)\, u(t-s)\, ds, \qquad h(t) = \frac{1}{RC}\, e^{-t/RC} \ \text{ şunlar için: } t > 0, \quad h(t) = 0 \ \text{ şunlar için: } t < 0 . $$ {#eq:ltis-rc-response}
 $u(t) = e^{2\pi i \xi t}$ tonu $v = \hat h(\xi)\, u$ verir; burada şu geçerlidir:
@@ -41,7 +41,7 @@ Demek ki frekans yanıtı, $h$'nin doğru üzerindeki Fourier dönüşümüdür 
 
 Şimdi girdi, sayıları gerilimlere çeviren bir dönüştürücünün yaptığı gibi, örneklerin arasında sabit olsun. Kondansatöre yalnızca $nT$ anlarında bakıyoruz.
 
-::: proposition prop:ltis-rc-sampled (Devre özyinelemeli bir filtredir)
+::: proposition prop:ltis-rc-sampled (Devre özyinelemeli bir filtredir) {lean="none: the recursion needs the solution formula of the circuit equation from prop:ltis-rc, which the Lean files do not state"}
 $T > 0$ ve $a = e^{-T/RC}$ olsun. $v$, $[nT, (n+1)T)$ üzerinde $u(t) = x[n]$ olan bir girdi için @eq:ltis-rc denkleminin sürekli bir çözümü olsun. O zaman her $n$ için, kesin olarak, şu geçerlidir:
 $$ v((n+1)T) = a\, v(nT) + (1 - a)\, x[n] . $$ {#eq:ltis-rc-recursion}
 :::

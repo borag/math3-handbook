@@ -1,14 +1,14 @@
 ---
 title: "İki denklem"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/08-idfn-equations.md
-source_hash: "9bb6ef0f"
+source_hash: "ed2b2d86"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @sec:idfn-opening kısmındaki denklemlere geri dönüyoruz. İspatın biçimi artık doğrudur: idealleri çarpanlarına ayırın, orada bir küpkök alın ve onun sınıfını sorun.
 
-::: proposition prop:idfn-two-equations (İki denklem)
+::: proposition prop:idfn-two-equations (İki denklem) {lean="none: the two Diophantine equations need the class groups of the quadratic fields for -5 and -26, which Mathlib does not compute"}
 1. $y^2 + 5 = x^3$ denkleminin tam sayılarda çözümü yoktur.
 2. $y^2 + 26 = x^3$ olan $x, y$ tam sayılarını alalım. O zaman $\mathbb{Z}[\sqrt{-26}]$'nın normu $x$ olan bir $\mathfrak{a}$ ideali için $(y + \sqrt{-26}) = \mathfrak{a}^3$ olur ve $\mathfrak{a}$, $(1)$, $\mathfrak{q}$ ya da $\mathfrak{q}'$'nün sınıfındadır. $\mathfrak{a}$'nın esas olduğu çözümler $(35, 207)$ ve $(35, -207)$'dir. $(3, 1)$ ve $(3, -1)$ için $\mathfrak{a}$ ideali $\mathfrak{q}$ ve $\mathfrak{q}'$'dür.
 :::

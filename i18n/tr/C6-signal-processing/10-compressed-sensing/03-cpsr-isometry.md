@@ -1,7 +1,7 @@
 ---
 title: "Uzunlukları neredeyse koruyan matrisler"
 source: content/C6-signal-processing/10-compressed-sensing/03-cpsr-isometry.md
-source_hash: "be9554ef"
+source_hash: "3f5bf72d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $s = 2$ için bunlar $\frac23$ ve $\frac43$'tür, dolayısıyla $\delta_2 = \fra
 
 Örnekte $\delta_k = (k - 1)\mu$'dür. Genel olarak bu sayı bir üst sınırdır.
 
-::: proposition prop:cpsr-coherence (İzometri sabitleri ve eşevrelilik)
+::: proposition prop:cpsr-coherence (İzometri sabitleri ve eşevrelilik) {lean="none: the bound on the isometry constant needs the Gershgorin bound for the Gram matrix of the columns on a support, which Mathlib does not give in this form"}
 $A$'nın sütunlarının normu $1$ olsun ve $\mu$, $i \ne j$ için en büyük $|\langle a_i, a_j \rangle|$ olsun. O zaman $\delta_k \le (k - 1) \mu$'dür.
 :::
 
@@ -40,7 +40,7 @@ Welch sınırı (@prop:sprs-welch) gereğince $N \ge 2m$ olduğunda eşevrelilik
 
 Bir izometri uzunluklar kadar iç çarpımları da korur. İzometri sabiti küçük olan bir matris seyrek vektörlerin çarpımlarını neredeyse korur.
 
-::: lemma lem:cpsr-disjoint (Seyrek vektörlerin çarpımları)
+::: lemma lem:cpsr-disjoint (Seyrek vektörlerin çarpımları) {lean="none: the bound for products of sparse vectors needs the polarization identity with the isometry constant on the union of the supports, which has no short proof from Mathlib"}
 $u, v \in \mathbb{K}^N$ olsun ve $\operatorname{supp} u \cup \operatorname{supp} v$'nin en çok $t$ elemanı olduğunu varsayalım. O zaman şu geçerlidir:
 $$ |\langle Au, Av \rangle - \langle u, v \rangle| \le \delta_t \lVert u \rVert \lVert v \rVert . $$ {#eq:cpsr-products}
 Özel olarak, $u$ ve $v$'nin destekleri ayrıksa ve $r$ ve $s$ elemanlıysa $|\langle Au, Av \rangle| \le \delta_{r+s} \lVert u \rVert \lVert v \rVert$'dir.

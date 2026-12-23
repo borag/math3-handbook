@@ -1,7 +1,7 @@
 ---
 title: "Hensel lemması"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/04-padl-hensel.md
-source_hash: "4fcea1d2"
+source_hash: "3ae917f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $\mathbb{Z}_7$'de $f(x) = x^2 - 2$ ve $a = 3$ için $d = 1$ ve $t = \frac17$'dir
 $\sqrt2 \in \mathbb{Z}_7$'ye ilk Newton yaklaşımlarının $7$ tabanındaki basamakları, en düşük basamak solda. Dolu hücreler, ilk hatadan önceki basamaklardır. Sayıları $1$, $2$, $4$, $8$'dir.
 :::
 
-::: algorithm alg:padl-newton (Newton yöntemiyle $\mathbb{Z}_p$'de bir kök)
+::: algorithm alg:padl-newton (Newton yöntemiyle $\mathbb{Z}_p$'de bir kök) {lean="none: the specification of the iteration of Newton is its quadratic convergence modulo powers of p, and the Hensel lemma of Mathlib gives only the root"}
 Girdi: katsayıları tam sayı olan bir $f(x)$ polinomu, @eq:padl-hensel koşulunu sağlayan bir $a$ tam sayısı ve $n$. Çıktı: @thm:padl-hensel teoremindeki $\xi$ kökü, $p^n$ modülünde.
 
 ```go file=examples/T2/padic/padic.go region=newton
@@ -72,7 +72,7 @@ Program, $c = v_p(f'(a))$ ile $p^c$'ye bölünebilen $f'(a_k)$'ye bölmek zorund
 
 ## Kareler
 
-::: proposition prop:padl-squares ($\mathbb{Q}_p$'deki kareler)
+::: proposition prop:padl-squares ($\mathbb{Q}_p$'deki kareler) {lean="none: the square classes of the p-adic numbers need the lemma of Hensel with case work at 2, a long proof that Mathlib does not have"}
 $k \in \mathbb{Z}$ ve bir $u \in \mathbb{Z}_p$ birimiyle $x = p^ku$ olsun.
 
 1. Tek sayı olan $p$ için $x$, ancak ve ancak $k$ çift sayıysa ve $u$, $p$ modülünde bir kareyse $\mathbb{Q}_p$'de bir karedir.
@@ -95,7 +95,7 @@ Türev sıfır olduğunda $p$ modülünde bir çözüm yeterli değildir. $x^2 \
 
 ## Birim kökler
 
-::: proposition prop:padl-roots-of-unity ($(p - 1)$-inci birim kökler)
+::: proposition prop:padl-roots-of-unity ($(p - 1)$-inci birim kökler) {lean="none: Mathlib has no Teichmüller lift into the p-adic integers, and the count of the roots of unity of order p minus 1 through the lemma of Hensel is long"}
 $x^{p - 1} = 1$ denkleminin $\mathbb{Q}_p$'de tam olarak $p - 1$ çözümü vardır. Bunlar birimdir ve $p$ modülündeki sıfırdan farklı her sınıfta tam olarak bir tanesi vardır.
 :::
 

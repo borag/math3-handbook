@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal olmayan filtreler"
 source: content/C6-signal-processing/08-image-processing/04-imgp-nonlinear.md
-source_hash: "21718791"
+source_hash: "b21a893f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Maskeli bir filtre doğrusaldır. Bu kısım, doğrusal olmayan iki yararlı iş
 
 Karanlık bir fotoğrafın değerlerinin çoğu $0$ yakınındaki küçük bir aralıktadır. $T(f[i,j])$ değerleri $0$'dan $1$'e kadar olan aralığı eşit biçimde dolduracak artan bir $T$ fonksiyonu arıyoruz. **Histogram eşitleme** (histogram equalization), $T(v)$ olarak, değeri en çok $v$ olan piksellerin payını alır.
 
-::: proposition prop:imgp-equalization (Eşit paylar)
+::: proposition prop:imgp-equalization (Eşit paylar) {lean="none: Mathlib has no theorem that F(X) is uniform for a continuous distribution function F, and the discrete part needs counting of pixels by values that has no short statement there"}
 1. Bir $X$ rastgele değişkeninin sürekli bir $F$ dağılım fonksiyonu varsa $F(X)$, $[0, 1]$ üzerinde düzgün dağılmıştır.
 2. Bir görüntünün $n$ pikseli olsun ve $T(v)$, değeri en çok $v$ olan piksellerin sayısının $\frac1n$ katı olsun. $0 \le t \le 1$ için, $T(f[i,j]) \le t$ olan piksellerin payı en çok $t$'dir. $t$, $T(f[i,j])$ değerlerinden biriyse pay $t$'ye eşittir.
 :::
@@ -25,7 +25,7 @@ $T$ fonksiyonu $\frac{2}{16}, \frac{7}{16}, \frac{15}{16}, 1$ dört değerini al
 
 Yanlış bir piksel, onu içeren her ortalamayı bozar. [[median|Ortanca]] daha iyisini yapar. Penceresi $2r + 1$ piksel olan **ortanca filtresi** (median filter), her değerin yerine sıralanmış penceredeki ortadaki değeri koyar.
 
-::: proposition prop:imgp-median (Bir ortanca neyi korur?)
+::: proposition prop:imgp-median (Bir ortanca neyi korur?) {lean="none: Mathlib has no median of a finite list of reals as a function, so the median filter and its rules have no statement there"}
 Penceresi $2r + 1$ piksel olan ortanca filtresini ele alalım.
 
 1. $\varphi \colon \mathbb{R} \to \mathbb{R}$ azalmayan ise $\varphi(f)$'ye uygulanan ortanca filtresi, $f$'ye uygulanan ortanca filtresinin sonucuna $\varphi$ uygulanınca elde edileni verir.

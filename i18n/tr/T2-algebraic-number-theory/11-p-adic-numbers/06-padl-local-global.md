@@ -1,7 +1,7 @@
 ---
 title: "Yerel ve global"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/06-padl-local-global.md
-source_hash: "49c8a3b2"
+source_hash: "e1bd84bb"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 $\mathbb{Q}$ üzerindeki bir denklemin $\mathbb{Q}$'da bir çözümü varsa $\mathbb{R}$'de ve her $\mathbb{Q}_p$'de de vardır, çünkü bu cisimler $\mathbb{Q}$'yu içerir. Tamlamalardaki çözümlere *yerel*, $\mathbb{Q}$'dakilere *global* diyoruz. Yerel soru daha kolaydır, çünkü onu işaretler ve denklikler belirler. Konikler için yerel cevaplar birlikte global cevabı verir.
 
-::: theorem thm:padl-ternary (Konikler)
+::: theorem thm:padl-ternary (Konikler) {lean="none: the proof uses the theorem of Legendre on ternary quadratic equations, which Mathlib does not have"}
 $a$, $b$, $c$ sıfırdan farklı rasyonel sayılar olsun.
 $$ ax^2 + by^2 + cz^2 = 0 $$ {#eq:padl-conic}
 denkleminin, $x, y, z$'nin hepsi birden sıfır olmamak üzere, ancak ve ancak $\mathbb{R}$'de ve her $p$ asalı için $\mathbb{Q}_p$'de böyle bir çözümü varsa $\mathbb{Q}$'da bir çözümü vardır.
@@ -35,7 +35,7 @@ $p$'nin $z$'yi böldüğünü varsayın. O zaman $y$'yi böler, dolayısıyla $p
 
 İspat, $\mathbb{R}$'deki ve indirgenmiş $abc$ çarpımını bölen $p$ asalları için $\mathbb{Q}_p$'deki çözümleri kullanır. $p = 2$ için koşul boştur, çünkü her tam sayı $2$ modülünde bir karedir. Demek ki test yalnızca $\mathbb{R}$'yi ve $abc$'yi bölen, tek sayı olan asalları gerektirir.
 
-::: algorithm alg:padl-legendre (Bir koniğin hiçbir noktasının olmadığı yerler)
+::: algorithm alg:padl-legendre (Bir koniğin hiçbir noktasının olmadığı yerler) {lean="none: the specification of the algorithm is the local criterion for conics, whose proof uses the theorem of Legendre that Mathlib does not have"}
 Girdi: sıfırdan farklı, karesiz ve ikişer ikişer aralarında asal $a$, $b$, $c$ tam sayıları. Çıktı: tek sayı olan ve @eq:padl-conic denkleminin $\mathbb{Q}_p$'de yalnızca sıfır çözümünün olduğu $p$ asalları ve, bu $\mathbb{R}$'de geçerliyse, $0$. Denklemin ancak ve ancak liste boşsa sıfırdan farklı bir rasyonel çözümü vardır.
 
 ```go file=examples/T2/padic/padic.go region=legendre
@@ -67,7 +67,7 @@ Liste doğrudur. $a$'yı bölen $p$ için ispat, koşulun gerekli olduğunu gös
 
 Bütün yerlerdeki çözümlerin bir global çözüm vermesi gerektiği düşüncesine *yerel-global ilkesi*, ayrıca *Hasse ilkesi* denir. Kuadratik formlar için herhangi bir sayıda değişkende doğrudur.
 
-::: theorem thm:padl-hasse-minkowski (Hasse ve Minkowski, ifade edildi)
+::: theorem thm:padl-hasse-minkowski (Hasse ve Minkowski, ifade edildi) {lean="none: the theorem of Hasse and Minkowski needs the theory of quadratic forms over the p-adic numbers, which Mathlib does not have"}
 $a_{ij} = a_{ji} \in \mathbb{Q}$ ile $Q(x_1, \dots, x_n) = \sum_{i, j} a_{ij}x_ix_j$ olsun. $Q(x_1, \dots, x_n) = 0$ denkleminin ancak ve ancak $\mathbb{R}^n$'de ve her $p$ asalı için $\mathbb{Q}_p^n$'de sıfırdan farklı bir çözümü varsa $\mathbb{Q}^n$'de sıfırdan farklı bir çözümü vardır.
 :::
 

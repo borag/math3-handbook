@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/08-inductive-types/solutions.md
-source_hash: "b4ac4676"
+source_hash: "e87317f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Hipotezi atın: `casesOn n z s = Nat.rec (motive := motive) z (fun k _ => s k) n
 
 ::: solution exr:indt-add-mul
 Şunları alın:
-$$ \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \qquad \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. $$
+$$ \begin{gathered} \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \\ \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. \end{gathered} $$
 $\mathit{add}\,\underline{m}\,\underline{n}$ için değerlendirici iki β-adımıyla $R\,\underline{m}\,g\,\underline{n}$ ifadesine ulaşır. $\underline{n}$ içindeki her $S$, bir ι-adımı ve $g\,k\,r$ için iki β-adımı verir. Son $0$ bir ι-adımı verir: $2n + 2$ β-adımı ve $n + 1$ ι-adımı.
 
 $\mathit{mul}\,\underline{m}\,\underline{n}$ için ilk iki β-adımından sonra, $\underline{n}$ içindeki her $S$ bir ι-adımı, durum için iki β-adımı ve sonra $r$ bir özyineleyici terimi olmak üzere $\mathit{add}\,r\,\underline{m}$ verir. Bu toplama iki β-adımı, her biri iki β-adımlı $m$ tane ι-adımı ve $0$'da $r$'yi döndüren bir ι-adımı alır. $\underline{n}$'nin son $0$'ı bir ι-adımı verir. Böylece $2 + n(2m + 4)$ β-adımı ve $n(m + 2) + 1$ ι-adımı vardır. `ExampleNormalize_counts` şunu yazdırır:

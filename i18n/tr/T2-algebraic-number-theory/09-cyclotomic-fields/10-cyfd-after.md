@@ -1,7 +1,7 @@
 ---
 title: "Kummer'den sonra"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/10-cyfd-after.md
-source_hash: "6a9b7d5c"
+source_hash: "a7d3b20e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Kummer'in çalışması, sonraki matematikçilerin daha güçlü araçlarla yan�
 
 $\mathfrak{p}$, $\mathbb{Q}(\zeta_n)$'nin $n$'yi içermeyen bir asalı olsun. Kalan sınıfı cisminin mertebesi $n$ olan karakterleri için Jacobi toplamları aynı biçimde tanımlanır. Asal çarpanları yalnızca $\mathfrak{p}$'nin eşlenikleridir. Demek ki her Jacobi toplamı, $\sigma_a(\mathfrak{p})$ eşleniklerinin esas olan bir çarpımını verir. $n = 3$ için bu, @prop:cyfd-jacobi-prime önermesidir. Genel kuralı Stickelberger buldu [@stickelberger1890]. Onu asal bir üs için ifade ediyoruz.
 
-::: theorem thm:cyfd-stickelberger (Stickelberger 1890)
+::: theorem thm:cyfd-stickelberger (Stickelberger 1890) {lean="none: the theorem of Stickelberger needs the factorization of Gauss sums in the field of the p-th and q-th roots of unity, which Mathlib does not have"}
 $p$ tek sayı olan bir asal ve $\mathfrak{a}$, $\mathbb{Z}[\zeta_p]$'nin sıfırdan farklı bir ideali olsun. $p \nmid b$, $b \geq 2$ olan her $b$ tam sayısı için
 $$ \prod_{a=1}^{p-1}\sigma_a^{-1}(\mathfrak{a})^{\left\lfloor \frac{ab}{p} \right\rfloor} $$ {#eq:cyfd-stickelberger}
 ideali esastır.
@@ -28,7 +28,7 @@ $b = 2$ için $\lfloor 2a/p \rfloor$ üssü $a < p/2$ için $0$, $a > p/2$ için
 
 Kummer ölçütü, bir $B_k$'nin payı $p$'ye bölünüyorsa $p$'nin düzensiz olduğunu söyler. $k$ indisi daha fazla bilgi içerir. $(\mathbb{Z}/p\mathbb{Z})^\times$ Galois grubu, mertebesi $1$ ya da $p$ olan ideal sınıfları üzerinde etki eder. Bu sınıflar grubu $\mathbb{F}_p$ üzerinde bir vektör uzayıdır ve üzerlerinde $\sigma_a$'nın $a^i$ ile çarpma olduğu $C_i$ parçalarına ayrılır. Burada $i$, $p - 1$ modülünde alınır.
 
-::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976)
+::: theorem thm:cyfd-herbrand-ribet (Herbrand 1932, Ribet 1976) {lean="none: the theorem of Herbrand and Ribet needs the Galois representations attached to modular forms, which Mathlib does not have"}
 $k$, $2 \leq k \leq p - 3$ olan bir çift sayı olsun. O zaman ancak ve ancak $p$, $B_k$'nin payını bölüyorsa $C_{p-k} \neq 0$ olur.
 :::
 
@@ -38,7 +38,7 @@ Herbrand, $C_{p-k} \neq 0$ olmasının bölünebilirliği gerektirdiğini ispatl
 
 $8 = 2^3$ ve $9 = 3^2$ sayıları, farkı $1$ olan kuvvetlerdir. Catalan başka böyle bir çift olmadığı sanısını ortaya attı [@catalan1844].
 
-::: theorem thm:cyfd-mihailescu (Mihailescu 2004)
+::: theorem thm:cyfd-mihailescu (Mihailescu 2004) {lean="none: Mathlib does not have the theorem of Mihailescu, which proves the conjecture of Catalan"}
 $x^m - y^n = 1$ denkleminin $x, y > 0$ ve $m, n > 1$ tam sayılarındaki biricik çözümü $3^2 - 2^3 = 1$'dir.
 :::
 

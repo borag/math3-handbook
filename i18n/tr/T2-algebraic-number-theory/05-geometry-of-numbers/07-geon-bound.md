@@ -1,7 +1,7 @@
 ---
 title: "Minkowski sınırı"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
-source_hash: "162c28f4"
+source_hash: "2f91c879"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w
 olur ve $a^2 - \lvert ab \rvert + b^2$ pozitif bir tam sayıdır, çünkü en az $\frac12(a^2 + b^2) > 0$'dır.
 :::
 
-::: algorithm alg:geon-short (Bir idealin en kısa elemanı)
+::: algorithm alg:geon-short (Bir idealin en kısa elemanı) {lean="none: the input is the Hermite normal form of an ideal, which Mathlib does not have"}
 Girdi: sanal kuadratik bir cismin tam sayılar halkasının, Hermite normal biçiminde verilen, sıfırdan farklı bir $\mathfrak{a}$ ideali. Çıktı: $\mathfrak{a}$'nın indirgenmiş bir $v, w$ tabanı; dolayısıyla $v$, normu en küçük olan bir elemandır.
 
 ```go file=examples/T2/lattice/lattice.go region=short

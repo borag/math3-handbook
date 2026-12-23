@@ -1,7 +1,7 @@
 ---
 title: "Frobenius elemanı"
 source: content/T2-algebraic-number-theory/04-ramification/08-ramk-frobenius.md
-source_hash: "b99c7f6a"
+source_hash: "c266ad03"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $G$'nin @eq:ramk-frobenius koşulunu sağlayan bir $\sigma$ elemanı $D(\mathfra
 
 A5, $p$'nin Frobenius sınıfını bir polinom için, @thm:cgal-dedekind ile tanımladı. Oradaki sınıf, aşağıdaki argüman gereğince, bu kısımdaki Frobenius sınıfıdır. O ispat, $\bar f$'nin $\beta_i$ köklerini herhangi bir sırayla alır. $\beta_i$'nin yerine $\beta_{\rho(i)}$ konursa $T$, $\rho^{-1}T$ olur ve $\pi$, $\rho^{-1}\pi\rho$ olur. Demek ki $\tau_0^{-1}\pi\tau_0$ aynı kalır ve sıra önemli değildir. $a_1, \dots, a_n$, $f(x)$'in kökleri olsun. $p$'nin üstünde bir $\mathfrak{P}$ asalı alın ve $\beta_i$, $a_i$'nin $\mathfrak{P}$ modülündeki sınıfı olsun. O zaman o ispattaki, $G$ üzerinden çarpım, $\mathfrak{P}$ modülünde, aynı $G$ kümesi üzerinden çarpıma indirgenir. Demek ki orada $T = G$'dir ve $\tau_0 = 1$ alabiliriz. O zaman $p$'nin sınıfı, $\beta_i^p = \beta_{\pi(i)}$ olan $\pi$ permütasyonunun sınıfıdır ve @eq:ramk-frobenius gereğince bu, köklerin bir permütasyonu olarak $\operatorname{Frob}_{\mathfrak{P}}$'dir. Teorem, bu bölümün diliyle şöyledir.
 
-::: proposition prop:ramk-cycles (Devirler ve çarpanlar)
+::: proposition prop:ramk-cycles (Devirler ve çarpanlar) {lean="none: the cycle type of the Frobenius on the roots needs the link between the factors of the polynomial modulo p and its splitting field, which Mathlib does not have"}
 $f(x) \in \mathbb{Z}[x]$ monik ve kökleri birbirinden farklı olsun, $L$ onun parçalanma cismi olsun ve $p$, $\operatorname{disc} f$'yi bölmeyen bir asal olsun. O zaman $p$, $L$'de dallanmamıştır. $L$'nin $p$'nin üstündeki her $\mathfrak{P}$ asalı için $\operatorname{Frob}_{\mathfrak{P}}$ elemanı $f$'nin köklerini devirler hâlinde permüte eder. Devirlerin uzunlukları, $f$'nin $p$ modülündeki indirgenemez çarpanlarının dereceleridir.
 :::
 
@@ -39,7 +39,7 @@ $a_1, \dots, a_n$ kökler olsun. Diskriminant, $i < j$ için $(a_i - a_j)^2$'ler
 
 $f(x)$ indirgenemez ve $a$ bir kökü ise $p$, $a$'nın indeksini bölmez. Demek ki @thm:ramk-kummer-dedekind gereğince devir uzunlukları, $\mathbb{Q}(a)$'da $p$'nin üstündeki asalların kalan sınıfı dereceleridir de. Kübik bir polinom için bu, çarpanlara ayırma gerektirmeyen bir algoritma verir. Bir Frobenius elemanı, $f$'nin $\mathbb{F}_p$'deki her kökü için bir kökü sabit bırakır ve bunlar $\gcd(x^p - x, f)$'nin kökleridir.
 
-::: algorithm alg:ramk-frobenius (Bir kübik için Frobenius devirleri)
+::: algorithm alg:ramk-frobenius (Bir kübik için Frobenius devirleri) {lean="none: the algorithm reads the cycles of the Frobenius from the factors modulo p, a link that Mathlib does not have"}
 Girdi: $\mathbb{Z}$ üzerinde monik bir kübik $f$ polinomu ve $\operatorname{disc} f$'yi bölmeyen bir $p$ asalı. Çıktı: $p$'nin bir Frobenius elemanının $f$'nin kökleri üzerindeki devirlerinin uzunlukları.
 
 ```go file=examples/T2/splitting/splitting.go region=frobenius

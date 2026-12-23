@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/C6-signal-processing/01-lti-systems/solutions.md
-source_hash: "30426844"
+source_hash: "76661c4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ Bir diziyi bir sayının bitleri olarak yazın. `examples/C6/lti/` içindeki `Lo
 Öteki uzunluklar için sayılar şunlardır.
 
 | Uzunluk | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sayı | 4 | 4 | 8 | 4 | 0 | 4 | 0 | 0 | 0 | 4 | 0 | 4 | 0 | 0 | 0 |
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Konfluentlik
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "0c9cccc2"
+source_hash: "0f2d45ca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ $(\lambda x.M) N$ için 3. kural redeksi korur, 4. kural onu indirger. $M \Right
 ::: proof
 1. $M$'nin boyutu üzerinde tümevarımla, 1, 2 ve 3. kurallarla.
 2. İlk iddia için $M \to_\beta N$ adımı üzerinde tümevarım yapın. Kökteki adım, 1. maddeden gelen $M \Rightarrow M$ ve $N \Rightarrow N$ ile 4. kuraldır. Bir terimin içindeki adım, değişmeyen parça için 1. maddeyle birlikte 2. ya da 3. kuraldır. İkinci iddia için $\Rightarrow$ kuralları üzerinde tümevarım yapın. 4. kuralda tümevarım hipotezi $M \twoheadrightarrow_\beta M'$ ve $N \twoheadrightarrow_\beta N'$ verir, dolayısıyla $(\lambda x.M) N \twoheadrightarrow_\beta (\lambda x.M') N' \to_\beta M'[x := N']$ olur. Öbür kurallar benzerdir.
-3. $M \Rightarrow M'$ kuralları üzerinde tümevarımla, 4. kural durumunda yerine koyma lemması @thm:ulc-substitution-lemma ile. Ayrıntıları @exr:ulc-triangle-proof alıştırması istiyor.
+3. $M \Rightarrow M'$ kuralları üzerinde tümevarımla, 4. kural durumunda yerine koyma lemması (@thm:ulc-substitution-lemma) ile. Ayrıntıları @exr:ulc-triangle-proof alıştırması istiyor.
 :::
 
 ::: lean lem:ulc-parallel
@@ -97,7 +97,7 @@ Bir terimin paralel indirgenmiş terimlerinden biri özeldir: bütün redeksleri
 
 ::: definition def:ulc-development (Tam açılım)
 Bir $M$ teriminin $M^*$ ile gösterilen **tam açılım**ı (complete development), $M$ üzerinde özyinelemeyle tanımlanır:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ eğer } M \text{ bir } \lambda\text{-soyutlaması değilse}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ eğer } M \text{ bir } \lambda\text{-soyutlaması değilse}. \end{gathered} $$
 :::
 
 ::: lean def:ulc-development

@@ -1,7 +1,7 @@
 ---
 title: "Kutuplar, sıfırlar ve biçimler"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "949423b0"
+source_hash: "3d5fd0c9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Eski bir kayıtta 50 Hz'de, elektrik hattının frekansında, bir uğultu duyulu
 
 ## Bir kazancı cetvelle okumak
 
-::: proposition prop:ztrf-distances (Uzaklıklardan kazanç)
+::: proposition prop:ztrf-distances (Uzaklıklardan kazanç) {lean="none: the gain and the phase from the distances to the zeros and poles need the factored transfer function on the unit circle, which has no short proof from Mathlib"}
 $H = B/A$, en sade biçimde, kararlı bir özyineleme ve $b_K$, $0$ olmayan ilk filtre katsayısı olsun. $\zeta_1, \dots, \zeta_{M-K}$, $\mathbb{C} \setminus \{0\}$'daki sıfırlar ve $p_1, \dots, p_N$ oradaki kutuplar olsun; her biri mertebesi kadar yazılsın. O zaman şu geçerlidir:
 $$ |\hat h(\omega)| = |b_K|\, \frac{\prod_i |e^{i\omega} - \zeta_i|}{\prod_j |e^{i\omega} - p_j|} . $$ {#eq:ztrf-distances}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Kısa zamanlı Fourier dönüşümü"
 source: content/C6-signal-processing/06-time-frequency/02-tfrq-stft.md
-source_hash: "78d2bb73"
+source_hash: "11d966e1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $f, g \in L^2(\mathbb{R})$ ve $\lVert g \rVert = 1$ olsun. $\mathbb{R}^2$ üzeri
 
 N8 bir Gauss penceresiyle çalıştı ve ters çevirmeyi yalnızca Schwartz fonksiyonları için ispatladı (@prop:uncp-stft-inversion). $L^2(\mathbb{R})$'deki her pencere iş görür ve ikinci bir pencereyle bile yeniden kurabiliriz.
 
-::: theorem thm:tfrq-orthogonality (İki pencereyle enerji ve ters çevirme)
+::: theorem thm:tfrq-orthogonality (İki pencereyle enerji ve ters çevirme) {lean="none: Mathlib has the Plancherel theorem on L^2, but not the short-time Fourier transform as a map into L^2 of the plane with Fubini for the double integral, which the relations need"}
 $f, u, g, h \in L^2(\mathbb{R})$ olsun.
 
 1. $V_g f$ ve $V_h u$, $L^2(\mathbb{R}^2)$'dedir ve şu geçerlidir:
@@ -41,7 +41,7 @@ Demek ki spektrogram, $\lVert f \rVert^2$ enerjisini zaman ve frekans düzlemine
 
 ## Bir pencerenin kutusu
 
-::: proposition prop:tfrq-box (Bir değer ne görür)
+::: proposition prop:tfrq-box (Bir değer ne görür) {lean="none: the time and frequency spread of one value needs the short-time Fourier transform of the Fourier transform and the spreads Delta of g and its transform, which Mathlib does not have"}
 $f, g \in L^2(\mathbb{R})$ ve $\lVert g \rVert = 1$ olsun; $\Delta(g)$ ve $\Delta(\hat g)$ sonlu ve $\mu(g) = \mu(\hat g) = 0$ olsun.
 
 1. $V_g f(x, \xi) = e^{-2\pi i x \xi} \, V_{\hat g} \hat f(\xi, -x)$'tir.

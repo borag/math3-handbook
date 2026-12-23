@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F2-logic/11-incompleteness/solutions.md
-source_hash: "3da7f5d3"
+source_hash: "03406a9d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ reviewed_by: ""
 1. @prop:pa-numerals içindeki madde 1 gereğince $\mathsf{Q} \vdash \bar{n} + \bar{n} = \overline{2n}$. Eşitlik kurallarıyla, bir $y$ değişkeni için $\mathsf{Q} \vdash y = \bar{n} + \bar{n} \leftrightarrow y = \overline{2n}$ olur ve ${\forall}\mathrm{I}$ iddiayı verir.
 2. Bu, @prop:pa-numerals içindeki madde 4'tür.
 3. $a_i = F_i$ olacak şekilde $a_0, \dots, a_{x + 1}$ dizisini kullanın:
-$$ \exists c \, \exists d \; \Bigl( B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \wedge B(c, d, x, y) \Bigr) . $$
+$$ \begin{aligned} \exists c \, \exists d \; \Bigl( &B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \\ &\wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \\ &\wedge B(c, d, x, y) \Bigr) . \end{aligned} $$
 :::
 
 ::: solution exr:inc-formula-codes

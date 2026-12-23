@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C4-optimization/08-newton-quasi-newton/solutions.md
-source_hash: "4ca84fd2"
+source_hash: "fdcab9a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

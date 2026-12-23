@@ -1,7 +1,7 @@
 ---
 title: "Hiçbir kararlı yöntem çok daha azıyla yetinmez"
 source: content/C6-signal-processing/10-compressed-sensing/07-cpsr-lower.md
-source_hash: "7d2af151"
+source_hash: "0ec9b286"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Rastgele matrisler yaklaşık $k \log \frac Nk$ satır gerektirir. Akıllıca se
 
 Fikir, 1-normunda birbirinden uzak olan birçok seyrek vektör bulmaktır. O zaman görüntüleri de, $\mathbb{R}^m$ üzerindeki uygun bir normda, birbirinden uzak olmak zorundadır. Ama $\mathbb{R}^m$'de böyle yalnızca $3^m$ noktaya yer vardır. İspat [@foucartrauhut2013, Bölüm 10] kaynağını izler.
 
-::: lemma lem:cpsr-packing (Kesişimleri küçük olan birçok küme)
+::: lemma lem:cpsr-packing (Kesişimleri küçük olan birçok küme) {lean="none: the packing of k-sets with small intersections needs a counting argument with binomial coefficients and a greedy choice, which has no short proof from Mathlib"}
 $1 \le k \le \frac N2$ olsun. $\{1, \dots, N\}$'den alınan $k$ indislik, herhangi ikisinin ortak indislerinin sayısı $\frac k2$'den az olan en az $\big( \frac{N}{4k} \big)^{k/2}$ küme vardır.
 :::
 
@@ -24,7 +24,7 @@ $$ \frac{\binom Nk}{2^k \binom{N-k}{p}} = \frac{1}{2^k} \cdot \frac{N (N-1) \cdo
 Birinci eşitsizlikte payın son $p$ çarpanı en az paydanın $p$ çarpanı kadardır. $q \ge \frac k2$ olduğundan sonuç en az $\big( \frac{N}{4k} \big)^{k/2}$'dir.
 :::
 
-::: theorem thm:cpsr-lower-bound (Ölçümler için bir alt sınır)
+::: theorem thm:cpsr-lower-bound (Ölçümler için bir alt sınır) {lean="none: the lower bound for the measurements needs the packing lemma and a volume argument for the images of the 1-balls, which Mathlib does not give in this form"}
 $A$, $2k \le N$ olan gerçek bir $m \times N$ matris olsun ve her $2k$-seyrek $x \in \mathbb{R}^N$'nin, $y = Ax$ için taban takibinin bir çözümü olduğunu varsayalım. O zaman şu geçerlidir:
 $$ m \ge \frac{1}{\log 9} \, k \log \frac{N}{4k} . $$ {#eq:cpsr-lower}
 :::
@@ -46,7 +46,7 @@ Demek ki @thm:cpsr-gaussian teoremindeki $k \log \frac Nk$ mertebesi iyileştiri
 
 1795'te Prony buharların basıncını inceledi ve ölçülen değerleri üstel fonksiyonların toplamları olarak yazmak istedi [@prony1795]. **Prony yöntemi** (Prony's method) problemimizi $2k$ sayıyla çözer.
 
-::: proposition prop:cpsr-prony ($2k$ sayıdan seyrek vektörler)
+::: proposition prop:cpsr-prony ($2k$ sayıdan seyrek vektörler) {lean="none: Prony's method needs the Hankel matrices of the power sums as products of Vandermonde matrices with their ranks and the polynomial with the given zeros, which has no short proof from Mathlib"}
 $t_1, \dots, t_N \in \mathbb{K}$ birbirinden farklı, $x \in \mathbb{K}^N$, $2k \le N$ ile $k$-seyrek olsun ve şunları alın:
 $$ y_j = \sum_{i=1}^{N} x_i t_i^{\,j} , \qquad j = 0, 1, \dots, 2k - 1 . $$ {#eq:cpsr-powers}
 $1 \le n \le k$ için $H_n$, elemanları $0 \le i, j < n$ olmak üzere $y_{i+j}$ olan $n \times n$ matris olsun. $r = \lVert x \rVert_0 \ge 1$ olsun.

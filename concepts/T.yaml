@@ -1391,7 +1391,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
     tr: Hasse sınırı
   forms:
     en: [Hasse bound, Hasse's theorem]
@@ -1432,11 +1432,11 @@
 - id: elliptic-discrete-logarithm
   term:
     en: elliptic curve discrete logarithm problem
-    vi: bài toán logarit rời rạc trên đường cong eliptic
+    vi: bài toán lôgarit rời rạc trên đường cong eliptic
     tr: eliptik eğri ayrık logaritma problemi
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
-    vi: [logarit rời rạc trên đường cong eliptic]
+    vi: [lôgarit rời rạc trên đường cong eliptic]
     tr: [eliptik eğri ayrık logaritması, ECDLP]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
@@ -2080,11 +2080,11 @@
 - id: ramification-index-prime
   term:
     en: ramification index of a prime ideal
-    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+    vi: chỉ số phân nhánh của một iđêan nguyên tố
     tr: asal idealin dallanma indeksi
   forms:
     en: [ramification index of a prime, ramification indices of primes]
-    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+    vi: [chỉ số phân nhánh của iđêan nguyên tố]
     tr: [asalın dallanma indeksi, asalların dallanma indeksleri]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [prime-of-number-field, dedekind-domain]
@@ -2113,22 +2113,22 @@
 - id: inert-prime
   term:
     en: inert prime
-    vi: số nguyên tố quán tính
+    vi: số nguyên tố trơ
     tr: atıl asal
   forms:
     en: [inert primes]
-    vi: [các số nguyên tố quán tính]
+    vi: [các số nguyên tố trơ]
     tr: [atıl asallar]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime, residue-degree]
 - id: ramified-prime
   term:
     en: ramified prime
-    vi: số nguyên tố rẽ nhánh
+    vi: số nguyên tố phân nhánh
     tr: dallanan asal
   forms:
     en: [ramified primes, totally ramified prime]
-    vi: [các số nguyên tố rẽ nhánh]
+    vi: [các số nguyên tố phân nhánh]
     tr: [dallanan asallar, tam dallanan asal]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime]
@@ -2489,7 +2489,7 @@
     tr: Öklid kafesi
   forms:
     en: [Euclidean lattices]
-    vi: [các dàn Euclid, lưới Euclid, các lưới Euclid]
+    vi: [các dàn Euclid]
     tr: [Öklid kafesleri]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [basis, linear-independence]
@@ -2500,7 +2500,7 @@
     tr: kafesin eş hacmi
   forms:
     en: [covolume, covolumes]
-    vi: [đối thể tích, đối thể tích của lưới]
+    vi: [đối thể tích]
     tr: [eş hacim, eş hacimler]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [euclidean-lattice, determinant]
@@ -2522,7 +2522,7 @@
     tr: Minkowski dışbükey cisim teoremi
   forms:
     en: [Minkowski's lattice point theorem]
-    vi: [định lý điểm lưới của Minkowski]
+    vi: [định lý điểm dàn của Minkowski]
     tr: [Minkowski kafes noktası teoremi]
   home: T2/05-geometry-of-numbers/03-geon-minkowski
   prerequisites: [blichfeldt-lemma, convex-set]
@@ -3125,6 +3125,54 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+- id: unramified-extension
+  term:
+    en: unramified extension
+    vi: mở rộng không phân nhánh
+  forms:
+    en: [unramified extensions]
+    vi: [các mở rộng không phân nhánh]
+  home: T5/06-unramified-ramified/02-lunr-unramified
+  prerequisites: [ramification-index-fields, residue-degree-fields, separable-extension]
+- id: maximal-unramified-extension
+  term:
+    en: maximal unramified extension
+    vi: mở rộng không phân nhánh cực đại
+  home: T5/06-unramified-ramified/04-lunr-maximal
+  prerequisites: [unramified-extension, algebraic-closure]
+- id: totally-ramified-extension
+  term:
+    en: totally ramified extension
+    vi: mở rộng phân nhánh hoàn toàn
+  forms:
+    en: [totally ramified extensions]
+    vi: [các mở rộng phân nhánh hoàn toàn]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [ramification-index-fields]
+- id: eisenstein-polynomial
+  term:
+    en: Eisenstein polynomial
+    vi: đa thức Eisenstein
+  forms:
+    en: [Eisenstein polynomials]
+    vi: [các đa thức Eisenstein]
+  home: T5/06-unramified-ramified/05-lunr-eisenstein
+  prerequisites: [discrete-valuation, eisenstein-criterion]
+- id: tamely-ramified-extension
+  term:
+    en: tamely ramified extension
+    vi: mở rộng phân nhánh hiền
+  forms:
+    en: [tamely ramified extensions, tame extension, tame extensions]
+    vi: [các mở rộng phân nhánh hiền]
+  home: T5/06-unramified-ramified/06-lunr-tame
+  prerequisites: [ramification-index-fields, unramified-extension]
+- id: serre-mass-formula
+  term:
+    en: Serre's mass formula
+    vi: công thức khối lượng Serre
+  home: T5/06-unramified-ramified/07-lunr-finite
+  prerequisites: [totally-ramified-extension, eisenstein-polynomial]
 
 # T3 Analytic Number Theory, Chapter 5
 - id: prime-number-theorem-progressions
@@ -3234,7 +3282,7 @@
     vi: định lý Siegel về hàm L
   forms:
     en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
-    vi: [định lý Siegel về L(1, χ), chặn dưới của Siegel cho L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
   home: T3/08-siegel-walfisz/03-ansg-siegel
   prerequisites: [exceptional-zero, dirichlet-l-function]
 - id: ineffective-constant
@@ -3337,6 +3385,61 @@
     vi: [các tổng Kloosterman]
   home: T3/09-exponential-sums/08-anex-complete
   prerequisites: [exponential-sum, modular-inverse]
+# T3 Chapter 10 The large sieve
+- id: large-sieve-inequality
+  term:
+    en: large sieve inequality
+    vi: bất đẳng thức sàng lớn
+  forms:
+    en: [large sieve inequalities, large sieve]
+    vi: [các bất đẳng thức sàng lớn, sàng lớn]
+  home: T3/10-large-sieve/01-anls-opening
+  prerequisites: [exponential-sum]
+- id: well-spaced-points
+  term:
+    en: well-spaced points
+    vi: các điểm tách nhau
+  forms:
+    en: [well-spaced]
+    vi: [tách nhau]
+  home: T3/10-large-sieve/02-anls-points
+  prerequisites: [large-sieve-inequality]
+- id: hilbert-inequality-generalized
+  term:
+    en: generalized Hilbert inequality
+    vi: bất đẳng thức Hilbert tổng quát
+  forms:
+    en: [Hilbert's inequality]
+    vi: [bất đẳng thức Hilbert]
+  home: T3/10-large-sieve/03-anls-sharp
+  prerequisites: [well-spaced-points]
+- id: brun-titchmarsh-inequality
+  term:
+    en: Brun-Titchmarsh inequality
+    vi: bất đẳng thức Brun-Titchmarsh
+  forms:
+    en: [inequality of Brun and Titchmarsh]
+    vi: [bất đẳng thức của Brun và Titchmarsh]
+  home: T3/10-large-sieve/04-anls-sieve
+  prerequisites: [large-sieve-inequality]
+- id: multiplicative-large-sieve
+  term:
+    en: large sieve for characters
+    vi: sàng lớn cho đặc trưng
+  forms:
+    en: [large sieve inequality for characters]
+    vi: [bất đẳng thức sàng lớn cho đặc trưng]
+  home: T3/10-large-sieve/05-anls-characters
+  prerequisites: [large-sieve-inequality, primitive-dirichlet-character]
+- id: dirichlet-polynomial
+  term:
+    en: Dirichlet polynomial
+    vi: đa thức Dirichlet
+  forms:
+    en: [Dirichlet polynomials]
+    vi: [các đa thức Dirichlet]
+  home: T3/10-large-sieve/06-anls-dirichlet-polynomials
+  prerequisites: [dirichlet-series]
 
 # T5 Local Fields, Chapter 1
 - id: valued-field
@@ -3542,3 +3645,161 @@
     vi: [các số phức p-adic, trường các số phức p-adic]
   home: T5/05-extensions/09-lext-complex
   prerequisites: [p-adic-number, completion, algebraic-closure]
+- id: ramification-group
+  term:
+    en: ramification group
+    vi: nhóm phân nhánh
+  forms:
+    en: [ramification groups]
+    vi: [các nhóm phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [galois-group, residue-field-valued, uniformizer]
+- id: wild-inertia-group
+  term:
+    en: wild inertia group
+    vi: nhóm quán tính hoang dã
+  forms:
+    en: [wild inertia groups, wild inertia]
+    vi: [các nhóm quán tính hoang dã]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group, inertia-group-prime]
+- id: ramification-break
+  term:
+    en: ramification break
+    vi: điểm nhảy phân nhánh
+  forms:
+    en: [ramification breaks]
+    vi: [các điểm nhảy phân nhánh]
+  home: T5/07-ramification-groups/03-lrmg-lower
+  prerequisites: [ramification-group]
+- id: herbrand-function
+  term:
+    en: Herbrand function
+    vi: hàm Herbrand
+  forms:
+    en: [Herbrand functions]
+    vi: [các hàm Herbrand]
+  home: T5/07-ramification-groups/05-lrmg-herbrand
+  prerequisites: [ramification-group, ramification-break]
+- id: upper-numbering
+  term:
+    en: upper numbering
+    vi: cách đánh số trên
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [herbrand-function]
+- id: hasse-arf-theorem
+  term:
+    en: Hasse-Arf theorem
+    vi: định lý Hasse-Arf
+  home: T5/07-ramification-groups/06-lrmg-upper
+  prerequisites: [upper-numbering, abelian-group]
+- id: different-extension
+  term:
+    en: different of an extension
+    vi: iđêan sai phân của một mở rộng
+  forms:
+    en: [differents of extensions]
+    vi: [các iđêan sai phân của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [different-ideal, discrete-valuation-ring, field-trace]
+- id: discriminant-extension
+  term:
+    en: discriminant of an extension
+    vi: biệt thức của một mở rộng
+  forms:
+    en: [discriminants of extensions]
+    vi: [các biệt thức của các mở rộng]
+  home: T5/08-different-discriminant/02-ldif-different
+  prerequisites: [field-discriminant, discrete-valuation-ring, field-trace]
+- id: hilbert-different-formula
+  term:
+    en: Hilbert's formula for the different
+    vi: công thức Hilbert cho iđêan sai phân
+  home: T5/08-different-discriminant/04-ldif-hilbert
+  prerequisites: [different-extension, ramification-group]
+- id: witt-polynomial
+  term:
+    en: Witt polynomial
+    vi: đa thức Witt
+  forms:
+    en: [Witt polynomials]
+    vi: [các đa thức Witt]
+  home: T5/09-witt-vectors/02-lwit-polynomials
+  prerequisites: [polynomial-ring]
+  mathlib: wittPolynomial
+- id: witt-vector
+  term:
+    en: Witt vector
+    vi: vectơ Witt
+  forms:
+    en: [Witt vectors]
+    vi: [các vectơ Witt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-polynomial, ring-homomorphism]
+  mathlib: WittVector
+- id: ghost-component
+  term:
+    en: ghost component
+    vi: thành phần ma
+  forms:
+    en: [ghost components]
+    vi: [các thành phần ma]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: WittVector.ghostComponent
+- id: truncated-witt-vector
+  term:
+    en: truncated Witt vector
+    vi: vectơ Witt cắt cụt
+  forms:
+    en: [truncated Witt vectors]
+    vi: [các vectơ Witt cắt cụt]
+  home: T5/09-witt-vectors/03-lwit-ring
+  prerequisites: [witt-vector]
+  mathlib: TruncatedWittVector
+- id: verschiebung
+  term:
+    en: Verschiebung
+    vi: toán tử Verschiebung
+  home: T5/09-witt-vectors/04-lwit-frobenius
+  prerequisites: [witt-vector, ghost-component]
+  mathlib: WittVector.verschiebung
+- id: strict-p-ring
+  term:
+    en: strict p-ring
+    vi: p-vành ngặt
+  forms:
+    en: [strict p-rings]
+    vi: [các p-vành ngặt]
+  home: T5/09-witt-vectors/05-lwit-perfect
+  prerequisites: [frobenius-map, inverse-limit]
+- id: reciprocity-polynomials
+  term:
+    en: reciprocity law for polynomials
+    vi: luật thuận nghịch cho đa thức
+  home: T5/10-positive-characteristic/04-lpos-reciprocity
+  prerequisites: [quadratic-reciprocity, finite-field, resultant]
+- id: carlitz-module
+  term:
+    en: Carlitz module
+    vi: môđun Carlitz
+  forms:
+    en: [Carlitz modules]
+  home: T5/10-positive-characteristic/06-lpos-carlitz
+  prerequisites: [finite-field, polynomial-ring, algebraic-closure]
+- id: cr-field
+  term:
+    en: C_r field
+    vi: trường C_r
+  forms:
+    en: [$C_r$ field, $C_r$ fields, $C_1$ field, $C_2$ field]
+    vi: [trường $C_r$, trường $C_1$, trường $C_2$]
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [homogeneous-polynomial]
+- id: chevalley-warning-theorem
+  term:
+    en: Chevalley-Warning theorem
+    vi: định lý Chevalley-Warning
+  home: T5/10-positive-characteristic/07-lpos-c2
+  prerequisites: [finite-field, multivariate-polynomial-ring]
+  mathlib: char_dvd_card_solutions_of_sum_lt

@@ -1,7 +1,7 @@
 ---
 title: İntegral ve Riemann ölçütü
 source: content/N1-calculus/10-riemann-integral/03-ri-definition.md
-source_hash: "88422c69"
+source_hash: "8e722dda"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: definition def:ri-lower-upper-integral (Alt ve üst integral)
 $f$, $[a, b]$ üzerinde sınırlı olsun. $f$'nin $[a, b]$ üzerindeki **alt integral**i (lower integral) ve **üst integral**i (upper integral) şunlardır:
-$$ L(f) = \sup \{ L(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} , \qquad U(f) = \inf \{ U(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} . $$
+$$ \begin{gathered} L(f) = \sup \{ L(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} , \\ U(f) = \inf \{ U(f, P) : P \text{ şunun bir bölüntüsü: } [a, b] \} . \end{gathered} $$
 :::
 
 ::: proposition prop:ri-lower-le-upper (Alt integral üst integralden büyük değildir)

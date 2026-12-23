@@ -1,7 +1,7 @@
 ---
 title: "Birimler"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/04-cyfd-units.md
-source_hash: "c096bb3f"
+source_hash: "3d9fe63d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ gerçektir. Gerçekten $\frac{1 - \zeta^{-a}}{1 - \zeta^{-1}} = \zeta^{1-a}\,\fr
 
 Şimdi $u$ herhangi bir birim olsun. Bir siklotomik birimden uzak olabilir, ama $u/\bar u$ oranı her zaman birim çemberin üzerindedir ve bütün eşlenikleri de oradadır. İspatın fikri budur ve @fig:cyfd-units bir örnek gösterir.
 
-::: lemma lem:cyfd-kummer-units (Birimler üzerine Kummer lemması)
+::: lemma lem:cyfd-kummer-units (Birimler üzerine Kummer lemması) {lean="none: the lemma of Kummer on units needs the real subfield and an argument of Kronecker on conjugates, a long proof that Mathlib does not have"}
 $u$, $\mathbb{Z}[\zeta]$'nın bir birimi olsun. O zaman bir $k$ tam sayısı için $u/\bar u = \zeta^k$ olur. $u = \zeta^r\varepsilon$ olacak biçimde bir $r$ tam sayısı ve $\mathbb{Z}[\zeta]$'nın gerçek bir $\varepsilon$ birimi vardır.
 :::
 
@@ -60,7 +60,7 @@ $\mathbb{Q}(\zeta)$'nın gerçek elemanları, derecesi $\frac{p-1}{2}$ olan $K^+
 
 $p = 5$ için $K^+$ cismi $\mathbb{Q}(\sqrt5)$'tir. $\varepsilon = \frac{a + b\sqrt5}{2} > 1$, $a$ ve $b$ tam sayılarıyla, onun bir birimi olsun. $\varepsilon'$ eşleniği $\pm1/\varepsilon$'dur, dolayısıyla $a = \varepsilon + \varepsilon' > 0$ ve $b\sqrt5 = \varepsilon - \varepsilon' > 0$ olur. Dolayısıyla $a, b \geq 1$ ve $\varepsilon \geq \gamma$ olur. Demek ki $\gamma$, $1$'den büyük olan en küçük birimdir. Herhangi bir $\varepsilon > 0$ birimi için $\gamma^k \leq \varepsilon < \gamma^{k+1}$ olan bir $k$ seçin. O zaman $\varepsilon\gamma^{-k}$, $[1, \gamma)$ içinde bir birimdir, dolayısıyla $1$'dir. Demek ki $\mathbb{Z}[\zeta_5]$'in birimleri tam olarak $\pm\zeta_5^j\gamma^k$ sayılarıdır ve hepsi siklotomik birimdir.
 
-::: corollary cor:cyfd-units-integer (Eşlenikle bir denklik)
+::: corollary cor:cyfd-units-integer (Eşlenikle bir denklik) {lean="none: the proof uses the lemma of Kummer on units, which Mathlib does not have"}
 $x$ ve $y$ tam sayılar, $\alpha \in \mathbb{Z}[\zeta]$ olsun ve $u$, $x + \zeta y = u\alpha^p$ olan bir birim olsun. O zaman şu koşulu sağlayan bir $k$ tam sayısı vardır:
 $$ x + \zeta y \equiv \zeta^k(x + \zeta^{-1}y) \pmod p . $$ {#eq:cyfd-conjugate-congruence}
 :::

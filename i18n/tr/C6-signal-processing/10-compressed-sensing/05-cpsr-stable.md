@@ -1,7 +1,7 @@
 ---
 title: "Gürültü ve kesin olmayan seyreklik"
 source: content/C6-signal-processing/10-compressed-sensing/05-cpsr-stable.md
-source_hash: "d36c13f2"
+source_hash: "5433de3e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $e$, büyüklüğü $\lVert e \rVert \le \varepsilon$ olan bir hata olmak üzere
 $$ \text{minimize edin: } \lVert z \rVert_1 \quad \text{kısıtlar:} \quad \lVert Az - y \rVert \le \varepsilon . $$ {#eq:cpsr-noisy}
 $\varepsilon = 0$ için bu taban takibidir. @sec:sprs-opening kısmındaki $\sigma_k(x)_1$ sayısı $x$'in $k$-seyrek bir vektörden ne kadar uzak olduğunu ölçer: en büyük $k$ tanesi dışında bütün elemanların büyüklüklerinin toplamıdır.
 
-::: theorem thm:cpsr-stable-recovery (Kararlı geri kazanma)
+::: theorem thm:cpsr-stable-recovery (Kararlı geri kazanma) {lean="none: the stable recovery bound needs the robust null space property with the constants C_0 and C_1 and a block decomposition of the error, which has no short proof from Mathlib"}
 $2k \le N$ ve $\delta = \delta_{2k} < \sqrt2 - 1$ olsun. $x \in \mathbb{K}^N$ herhangi bir vektör, $\lVert Ax - y \rVert \le \varepsilon$ ve $z$, @eq:cpsr-noisy probleminin bir çözümü olsun. O zaman şu geçerlidir:
 $$ \lVert z - x \rVert \le C_0 \frac{\sigma_k(x)_1}{\sqrt k} + C_1 \varepsilon , $$ {#eq:cpsr-stable}
 burada, $\rho = \frac{\sqrt2 \, \delta}{1 - \delta} < 1$ ile, sabitler şunlardır:

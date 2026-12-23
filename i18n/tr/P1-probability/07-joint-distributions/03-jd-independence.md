@@ -1,7 +1,7 @@
 ---
 title: Bağımsız rastgele değişkenler
 source: content/P1-probability/07-joint-distributions/03-jd-independence.md
-source_hash: "f0591ac5"
+source_hash: "1be1c652"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Böylece $\mu_{X,Y}$ ortak dağılımı ile iki marjinalin çarpımı bütün di
 $$ \mathbb{P}(X \in B_1, Y \in B_2) = \sum_{x \in B_1 \cap S_1} \sum_{y \in B_2 \cap S_2} p_X(x) \, p_Y(y) = \mathbb{P}(X \in B_1) \, \mathbb{P}(Y \in B_2) . $$
 
 2. Bağımsızlığı varsayın. Bir dikdörtgen için bir çarpımın ardışık integrali iki integralin çarpımına ayrılır:
-$$ \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx = \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) = \mathbb{P}(a < X \le b, c < Y \le d) . $$
+$$ \begin{aligned} \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx &= \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) \\ &= \mathbb{P}(a < X \le b, c < Y \le d) . \end{aligned} $$
 Böylece $f_X(x) f_Y(y)$, @def:joint-density tanımını sağlar. Tersine, $f = g(x) h(y)$ bir ortak yoğunluk olsun ve $c = \int h$ alın. Toplam hacim $\int g \cdot \int h = 1$ olduğundan $\int g = 1/c$'dir. @prop:jd-marginal-density gereğince $f_X(x) = g(x) \int h = c\,g(x)$ ve $f_Y(y) = h(y) / c$ bulunur. O zaman şu eşitlik geçerlidir:
 $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^x f_X \cdot \int_{-\infty}^y f_Y = F_X(x) F_Y(y) , $$
 Bu durumda @thm:jd-independence-criterion bağımsızlığı verir.

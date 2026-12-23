@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/A7-commutative-algebra/13-groebner-bases/solutions.md
-source_hash: "30fcf3ac"
+source_hash: "7f638779"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -154,7 +154,7 @@ Sıra önemlidir. Bir çift yalnızca, iyi olduğu zaten bilinen çiftler sayesi
 1. $\mathrm{LM}(g)$'de yalnızca $x_{l + 1}, \dots, x_n$ varsa yok etme özelliği gereğince daha küçük bütün tek terimlilerde de öyledir. Bu, @thm:grob-elimination teoreminin ispatının lex'i kullandığı biricik yerdir. Geri kalanı, verilen sıralama $x_{l + 1}, \dots, x_n$'nin tek terimlilerine kısıtlanmak üzere, kelimesi kelimesine geçerlidir.
 2. Farklı iki tek terimli en geç grevlex ile karşılaştırılır, dolayısıyla sıralama tamdır. Geçişkendir, çünkü bir derece ile bir tek terimliden oluşan ikilileri sözlük sırasıyla karşılaştırır. Bir tek terimliyle çarpma iki dereceye de aynı sayıyı ekler ve grevlex karşılaştırmasını korur; bu, 1. özelliği verir. $x_1, \dots, x_l$'ye göre derece en az $0$'dır ve $1$ grevlex'te en küçüktür; bu, 2. özelliği verir. $x_1, \dots, x_l$'den birini içeren bir tek terimlinin bunlara göre derecesi pozitiftir. Demek ki onları içermeyen bir tek terimliden büyüktür.
 3. $h_1 = x^2 - y$, $h_2 = xy - z$ ve $h_3 = y^2 - xz$ olsun. @exr:grob-reduced alıştırmasının 2. maddesi gereğince $I = (h_1, h_2)$'dir. Grevlex'te baş tek terimliler $x^2$, $xy$, $y^2$'dir. Şunlar geçerlidir:
-$$ S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \qquad S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . $$
+$$ \begin{gathered} S(h_1, h_2) = xz - y^2 = -h_3 , \qquad S(h_2, h_3) = x^2z - yz = z h_1 , \\ S(h_1, h_3) = x^3z - y^3 = xz h_1 - y h_3 . \end{gathered} $$
 Demek ki $h_3 \in I$'dır ve üçü de standart gösterimdir. Sonuncusunda çarpımların baş tek terimlileri $x^3z$ ve $y^3$'tür ve $x^3z$'nin derecesi $4$'tür. Taban indirgenmiştir. Elemanlarının hiçbiri $k[y, z]$ içinde değildir. Ama $I_1 = (y^3 - z^2)$, $0$ değildir. Demek ki @thm:grob-elimination grevlex için geçersizdir.
 :::
 

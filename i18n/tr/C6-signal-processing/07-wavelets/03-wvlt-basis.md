@@ -1,7 +1,7 @@
 ---
 title: "Dalgacık"
 source: content/C6-signal-processing/07-wavelets/03-wvlt-basis.md
-source_hash: "619ee932"
+source_hash: "b7b55728"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Haar için bu, $g[0] = \frac{1}{\sqrt2}$ ve $g[1] = -\frac{1}{\sqrt2}$ verir, do
 $$ m_1(\omega) = \frac{1}{\sqrt2} \sum_l (-1)^{1 - l} \, \overline{h[l]} \, e^{-i(1 - l)\omega} = -e^{-i\omega} \, \overline{m_0(\omega + \pi)} . $$ {#eq:wvlt-m1}
 $h$'nin bir frekansı geçirdiği yerde $g$ onu durdurur. Demek ki $g$ bir yüksek geçiren filtredir.
 
-::: lemma lem:wvlt-unitary (Bir üniter matris)
+::: lemma lem:wvlt-unitary (Bir üniter matris) {lean="none: the unitary matrix of the two filters needs their responses m_0 and m_1 as functions in L^2 of the circle with the conjugate mirror condition almost everywhere, which the Lean files do not develop"}
 $h$ bir eşlenik ayna filtresi olsun. Hemen her $\omega$ için şu matris üniterdir:
 $$ M(\omega) = \begin{pmatrix} m_0(\omega) & m_0(\omega + \pi) \\ m_1(\omega) & m_1(\omega + \pi) \end{pmatrix} $$ {#eq:wvlt-matrix}
 Bir $(a, d) \in \ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$ çiftini
@@ -32,7 +32,7 @@ $$ \tfrac{1}{\sqrt2} \, \big( \hat c(\omega), \ \hat c(\omega + \pi) \big) = \bi
 Üniter bir matris bir satırın normunu korur, dolayısıyla $\frac12 |\hat c(\omega)|^2 + \frac12 |\hat c(\omega + \pi)|^2 = |\hat a(2\omega)|^2 + |\hat d(2\omega)|^2$'dir. $[0, \pi]$ üzerinde integral alır ve Parseval özdeşliğini kullanırız: $\lVert c \rVert^2 = \lVert a \rVert^2 + \lVert d \rVert^2$. Demek ki dönüşüm bütün çiftler üzerinde bir izometriye genişler ve @eq:wvlt-pair hâlâ geçerlidir. Örtendir: verilen bir $c$ için @eq:wvlt-pair denklemini $M(\omega)^{-1} = M(\omega)^*$ ile çözün. $\omega + \pi$'deki çözüm $\omega$'dakiyle aynıdır, çünkü @eq:wvlt-pair eşitliğinin solundaki iki eleman ve $M$'nin iki sütunu yer değiştirir. Demek ki çözüm $2\omega$'nın fonksiyonlarından oluşur ve bunlar $L^2$'dedir.
 :::
 
-::: theorem thm:wvlt-mallat-meyer (Mallat ve Meyer)
+::: theorem thm:wvlt-mallat-meyer (Mallat ve Meyer) {lean="none: Mallat and Meyer's theorem needs a multiresolution analysis on L^2 of the line, which Mathlib does not have"}
 $(V_j)$, ölçekleme fonksiyonu $\varphi$ ve filtresi $h$ olan bir çok çözünürlüklü analiz, $\psi$ de @eq:wvlt-psi içindeki fonksiyon olsun. Her $j$ için, $k \in \mathbb{Z}$ olmak üzere $\psi_{j, k}$ fonksiyonları $W_j$'nin bir ortonormal tabanıdır. $j, k \in \mathbb{Z}$ olmak üzere bütün $\psi_{j, k}$ fonksiyonları birlikte $L^2(\mathbb{R})$'nin bir ortonormal tabanıdır.
 :::
 

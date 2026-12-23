@@ -1,7 +1,7 @@
 ---
 title: Basit tipli λ-hesabı
 source: content/F7-type-theory/02-simple-types/02-stlc-rules.md
-source_hash: "00fd549e"
+source_hash: "bafcd737"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Serbest değişkenler, α-denklik, yerine koyma ve β-indirgeme Bölüm 1'deki g
 
 ::: definition def:stlc-typing (Tipleme yargısı)
 $\Gamma \vdash M : A$ biçimindeki bir ifadeye **tipleme yargısı** (typing judgement) denir; bu ifade “$M$, $\Gamma$ bağlamında $A$ tipindedir” diye okunur. Bir yargı, şu üç kuralla kurulan sonlu bir ağacın sonucuysa Church biçimindeki **basit tipli λ-hesabı** (simply typed λ-calculus) içinde türetilebilirdir:
-$$ \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ şunun içinde: } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{}{\Gamma \vdash x : A}\ \mathrm{var}\ (x : A \text{ şunun içinde: } \Gamma) \qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \\[1ex] \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 Burada ${\to}\mathrm{I}$ kuralında $x$, $\operatorname{dom}(\Gamma)$ içinde değildir. Böyle bir ağaç bir tipleme türetimidir. Curry biçiminde $M$ ve $N$ saf λ-terimleridir ve ${\to}\mathrm{I}$ kuralı, $\Gamma, x : A \vdash M : B$ yargısından $\Gamma \vdash \lambda x.M : A \to B$ sonucunu çıkarır. Bir $M$ terimi, bazı $\Gamma$ ve $A$ için $\Gamma \vdash M : A$ türetilebiliyorsa tiplenebilirdir.
 :::
 
@@ -142,9 +142,9 @@ Church biçiminde bir terim, bağlı değişkenlerinin tiplerini taşır ve bir 
 $$ M ::= \dots \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2, $$
 Son biçimde $x$, $N_1$ içinde ve $y$, $N_2$ içinde bağlıdır. Kurallar şunlardır:
 $$ \dfrac{\Gamma \vdash M : A \quad \Gamma \vdash N : B}{\Gamma \vdash \langle M, N \rangle : A \times B}\ {\times}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{fst} M : A}\ {\times}\mathrm{E}_1 \qquad \dfrac{\Gamma \vdash M : A \times B}{\Gamma \vdash \operatorname{snd} M : B}\ {\times}\mathrm{E}_2 $$
-$$ \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \qquad \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash M : A}{\Gamma \vdash \operatorname{inl}_B M : A + B}\ {+}\mathrm{I}_1 \qquad \dfrac{\Gamma \vdash M : B}{\Gamma \vdash \operatorname{inr}_A M : A + B}\ {+}\mathrm{I}_2 \\[8pt] \dfrac{\Gamma \vdash M : A + B \quad \Gamma, x : A \vdash N_1 : C \quad \Gamma, y : B \vdash N_2 : C}{\Gamma \vdash \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 : C}\ {+}\mathrm{E} \end{gathered} $$
 Ayrıca dört indirgeme adımı daha vardır; her biri, giriş kuralının kurduğu şeyi ayırmanın bir yoludur:
-$$ \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \qquad \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], $$
+$$ \begin{gathered} \operatorname{fst} \langle M, N \rangle \to M, \qquad \operatorname{snd} \langle M, N \rangle \to N, \\ \operatorname{case} (\operatorname{inl}_B M) \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \to N_1[x := M], \end{gathered} $$
 ve aynısı $\operatorname{inr}_A M$ ile $N_2[y := M]$ için geçerlidir. $\operatorname{inl}_B M$ üzerindeki $B$ tipi, toplamın $M$ teriminin göstermediği öbür yarısıdır. Bununla her Church biçimindeki terimin yine en çok bir tipi olur. Çarpım toplamdan daha sıkı bağlanır, ikisi de oktan daha sıkı bağlanır; bu yüzden $o \times o \to o + o$, $(o \times o) \to (o + o)$ demektir.
 
 Paketin ayrıştırıcısı bu biçimleri okur; $\operatorname{inl}_B M$ için `inl[B] M` yazılır. `Check` fonksiyonunda her kural için bir durum vardır. `ExampleParse`, bir ikilinin iki yarısının yerini değiştiren fonksiyonu ve bir toplamın iki yanının yerini değiştiren fonksiyonu denetler:

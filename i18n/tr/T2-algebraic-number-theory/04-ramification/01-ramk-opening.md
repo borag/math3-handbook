@@ -1,7 +1,7 @@
 ---
 title: "20 modülünde bir örüntü"
 source: content/T2-algebraic-number-theory/04-ramification/01-ramk-opening.md
-source_hash: "c7e8d6d2"
+source_hash: "64fe1a4b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bu argüman karesel karşılıklılığı kullanır, çünkü $5$ için kural on
 Şimdi $x^3 \equiv 2 \pmod p$'yi alın. $5$'ten $43$'e kadar olan asallar için çözümlerin sayısı şöyledir.
 
 | $p$ | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 | 37 | 41 | 43 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | çözümler | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 3 | 0 | 1 | 3 |
 
 Şimdi üç tür asal vardır. Bir tür kolaydır. $p \equiv 2 \pmod 3$ ise $3$, $\mathbb{F}_p^\times$ grubunun $p - 1$ mertebesi ile aralarında asaldır. Demek ki küp alma $\mathbb{F}_p$'nin birebir örten bir dönüşümüdür ve yalnız bir çözüm vardır. $p \equiv 1 \pmod 3$ ise $\mathbb{F}_p$, $1$'in üç küpkökünü içerir ve ya üç çözüm vardır ya da hiç çözüm yoktur.

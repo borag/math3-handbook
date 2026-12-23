@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamalar"
 source: content/G5-algebraic-topology/10-cup-products/03-cup-computations.md
-source_hash: "7e155198"
+source_hash: "33bc5988"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bu kısım, @thm:cup-properties teoreminin 3. maddesiyle, Kısım 6.3'ün Delta 
 ## Simit
 
 $T$ simidinin @prop:shom-torus önermesindeki Delta kompleksini alın: bir $v$ köşesi, $a$, $b$, $c$ ayrıtları ve @fig:cup-torus-delta içindeki $\sigma$, $\tau$ üçgenleri vardır ve
-$$ \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \qquad \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . $$
+$$ \begin{gathered} \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \\ \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . \end{gathered} $$
 Demek ki $\partial \sigma = \partial \tau = a + b - c$'dir. Bir $2$-simpleks için ön ayrıt $d_2$, arka ayrıt $d_0$'dır. $\sigma$'nın ön ve arka ayrıtları $a$ ve $b$, $\tau$'nunkiler $b$ ve $a$'dır.
 
 ::: figure fig:cup-torus-delta {fig=g5-cup-torus-delta width=0.8}

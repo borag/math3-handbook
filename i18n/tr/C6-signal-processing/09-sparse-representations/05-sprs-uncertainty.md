@@ -1,7 +1,7 @@
 ---
 title: "İki taban için belirsizlik"
 source: content/C6-signal-processing/09-sparse-representations/05-sprs-uncertainty.md
-source_hash: "2a975759"
+source_hash: "c5a1643b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Darbeler ve sinüzoitler $\mathbb{C}^m$'nin iki ortonormal tabanıdır. Donoho-S
 $u_1, \dots, u_m$ ve $v_1, \dots, v_m$, $\mathbb{K}^m$'nin ortonormal tabanları ve $(U \ V)$, $2m$ vektörün hepsinin sözlüğü olsun. Eşevreliliği $\mu = \max_{i,j} |\langle u_i, v_j \rangle|$'dir. $\sum_j |\langle u_i, v_j \rangle|^2 = \lVert u_i \rVert^2 = 1$ olduğundan $m$ terimden biri en az $\frac1m$'dir. Buradan şu çıkar:
 $$ \frac{1}{\sqrt m} \le \mu \le 1 . $$ {#eq:sprs-two-bases-mu}
 
-::: theorem thm:sprs-uncertainty (İki taban için belirsizlik)
+::: theorem thm:sprs-uncertainty (İki taban için belirsizlik) {lean="none: the uncertainty principle for two bases needs a Cauchy-Schwarz bound on the coefficients in both bases with the coherence, which has no short proof from Mathlib"}
 $y \in \mathbb{K}^m$, $y \ne 0$ vektörünün $(u_i)$ tabanında $p$ tane, $(v_j)$ tabanında $q$ tane sıfırdan farklı katsayısı olsun. O zaman şunlar geçerlidir:
 $$ p \, q \ge \frac{1}{\mu^2} \quad \text{ve} \quad p + q \ge \frac2\mu . $$ {#eq:sprs-uncertainty}
 Bunun sonucu olarak $\operatorname{spark}(U \ V) \ge \frac2\mu$'dür ve sıfırdan farklı elemanlarının sayısı $\frac1\mu$'den az olan bir gösterim, biricik en seyrek gösterimdir.

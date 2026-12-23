@@ -1,7 +1,7 @@
 ---
 title: Kovaryant türev
 source: content/G3-curves-and-surfaces/08-geodesics/01-geo-covariant.md
-source_hash: "f7cc2eab"
+source_hash: "5f15087c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ Alan, bir tur sonra kendi başlangıcına dönen $\mathbf{e}_1$, $\mathbf{e}_2$ 
 Açıyı bir koni açıklar. $C$, küreye çember boyunca değen koni olsun ve tepesi eksen üzerinde $1/\sin v_0$ yüksekliğinde olsun. Çember boyunca koni ile kürenin teğet düzlemleri aynıdır. Çember boyunca bir alanın kovaryant türevi yalnızca alanı ve bu teğet düzlemleri kullanır. Dolayısıyla çember boyunca bir alan, ancak ve ancak koni üzerinde paralelse küre üzerinde paraleldir. Koni üzerinde tepeden çembere olan uzaklık $\cos v_0/\sin v_0$'dır ve çemberin uzunluğu $2\pi\cos v_0$'dır. Yani koni, tepeden geçen bir doğru boyunca kesilip açılırsa, yarıçapı $\cot v_0$ ve açısı $2\pi\cos v_0/\cot v_0 = 2\pi\sin v_0$ olan bir düzlem dilimi olur (@exr:ffm-cone). Açma bir yerel izometridir, bu yüzden @eq:geo-covariant-isometry gereğince koni üzerindeki paralel alanları düzlemdeki paralel alanlara, yani sabit alanlara götürür. @fig:geo-transport-latitude içindeki resim, dilim üzerindeki sabit alanı gösterir. Dilimi geri sardığımızda iki kenar buluşur ve sondaki tepeye doğru yön, baştakinden dilimin açısı kadar farklıdır.
 
 ::: figure fig:geo-transport-latitude {fig=g3-geo-transport-latitude width=1.0}
-Solda: birim kürenin bir vektörünün $v_0 = 0.6$ enlem çemberi boyunca paralel taşımayla taşınması, on iki noktada çizilmiş, ve küreye çember boyunca değen koni. Sondaki vektör baştakinden $2\pi\sin v_0$ açısı kadar farklıdır. Sağda: yarıçapı $\cot v_0$ ve açısı $2\pi\sin v_0$ olan bir dilim olarak düzleştirilmiş koni; paralel alan bunun üzerinde sabittir. Bilgisayar @eq:geo-transport-system sistemini @alg:geo-transport içindeki Runge-Kutta yöntemiyle çözdü ve @eq:geo-latitude-rotation eşitliğini $10^{-9}$ hassasiyetle kontrol etti.
+(a) Birim kürenin bir vektörünün $v_0 = 0.6$ enlem çemberi boyunca paralel taşımayla taşınması, on iki noktada çizilmiş, ve küreye çember boyunca değen koni. Sondaki vektör baştakinden $2\pi\sin v_0$ açısı kadar farklıdır. (b) Yarıçapı $\cot v_0$ ve açısı $2\pi\sin v_0$ olan bir dilim olarak düzleştirilmiş koni; paralel alan bunun üzerinde sabittir. Bilgisayar @eq:geo-transport-system sistemini @alg:geo-transport içindeki Runge-Kutta yöntemiyle çözdü ve @eq:geo-latitude-rotation eşitliğini $10^{-9}$ hassasiyetle kontrol etti.
 :::
 
 Çemberin üstündeki küre kalotunun alanı $2\pi(1 - \sin v_0)$'dır. $2\pi$'nin bir katı farkıyla, taşımanın $-2\pi\sin v_0$ açısı bu alana eşittir; bu alan, $K = 1$'in kalot üzerindeki integralidir. Bu bir rastlantı değildir. Bölüm 9, küçük bir bölgenin sınırı boyunca taşımanın bir vektörü döndürdüğü açının, $K$'nin bölge üzerindeki integrali olduğunu ispatlar.

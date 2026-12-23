@@ -1,7 +1,7 @@
 ---
 title: "Katsayıları yuvarlamak"
 source: content/C6-signal-processing/05-z-transform/08-ztrf-realization.md
-source_hash: "f1d4b253"
+source_hash: "d6347734"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Gerçekten $s_k = i\Omega_c \cos(\theta_k - i\mu)$ ve $\cos(8\theta_k - 8i\mu) =
 
 ## Tek bir filtrenin iki biçimi
 
-::: definition def:ztrf-sections (Doğrudan biçim, ikinci mertebeden bölümler)
+::: definition def:ztrf-sections (Doğrudan biçim, ikinci mertebeden bölümler) {lean="none: the direct form and the second-order sections are a description of a computation, a cascade of recursions with real coefficients, and not a mathematical statement to state in Lean"}
 Bir özyinelemenin *doğrudan biçimi* @eq:ztrf-recursion eşitliğini olduğu gibi hesaplar. Bir **ikinci mertebeden bölüm** (second-order section), $M \le 2$, $N \le 2$ olan ve katsayıları gerçek olan bir özyinelemedir. Bölümler hâlindeki bir filtre, sinyali art arda birkaç bölümden geçirir.
 :::
 
@@ -59,7 +59,7 @@ Mertebesi 8 olan filtrenin $z = 1$ yakınındaki kutupları, birim çemberin bir
 
 ## Bir kutup ne kadar uzağa gider
 
-::: proposition prop:ztrf-sensitivity (Basit bir kökün hareketi)
+::: proposition prop:ztrf-sensitivity (Basit bir kökün hareketi) {lean="none: the motion of a simple root under small changes of the coefficients needs the implicit function theorem for polynomials with a bound in a disc, which Mathlib does not give in this form"}
 $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$'nin basit kökü $p$ ve öteki kökleri $p_2, \dots, p_N$ olsun. Aşağıdaki özelliği olan $\varepsilon_0 > 0$, $\rho > 0$ ve $C$ vardır. Katsayılar, $\varepsilon = \max_k |e_k| \le \varepsilon_0$ ile $c_k + e_k$ olarak değişirse, yeni polinomun $|\tilde p - p| < \rho$ olan tam olarak bir $\tilde p$ kökü vardır ve şu geçerlidir:
 $$ \Big|\, \tilde p - p + \frac{\sum_{k=1}^{N} e_k\, p^{N-k}}{\prod_{j=2}^{N} (p - p_j)} \,\Big| \le C \varepsilon^2 . $$ {#eq:ztrf-sensitivity}
 :::

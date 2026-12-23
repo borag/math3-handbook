@@ -1,7 +1,7 @@
 ---
 title: "Aşırı örnekleme"
 source: content/C6-signal-processing/02-sampling/04-smpl-oversampling.md
-source_hash: "b73f81fd"
+source_hash: "98642b6e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $f$, $[-\frac W2, \frac W2]$'ye bant sınırlı olsun. $f$'yi, $\lambda > 1$ ile
 
 $\lambda > 1$ için spektrumun kopyaları arasında genişliği $F - W$ olan boşluklar vardır. O zaman tek bir kopyayı kesip çıkaran kutunun, boşlukların içinde eğik kenarları olabilir ve çekirdeği daha hızlı azalır.
 
-::: proposition prop:smpl-fast-kernel (Hızlı çekirdekler)
+::: proposition prop:smpl-fast-kernel (Hızlı çekirdekler) {lean="none: the formula with a fast kernel needs the sampling theorem with oversampling and Fourier inversion for the kernel, which Mathlib does not give in this form"}
 $f$ sürekli ve $[-\frac W2, \frac W2]$'ye bant sınırlı olsun ve $\lambda > 1$ ile $F = \lambda W$ olsun. $\hat g$, $|\xi| \le \frac W2$ için $1$ ve $|\xi| \ge F - \frac W2$ için $0$ olan sınırlı ölçülebilir bir fonksiyon ve $g(t) = \int \hat g(\xi)\, e^{2\pi i t\xi} \, d\xi$ olsun.
 
 1. Her gerçek $t$ için
@@ -50,7 +50,7 @@ $\lambda = 2$'de hata sabiti en çok $\sqrt2$'dir; Nyquist hızında ise $\infty
 
 $f(\frac nF)$ örnekleri, sonlu bir $E$ kümesindekiler dışında bütün $n$'ler için bilinsin. Nyquist hızında bunlar herhangi bir değer alabilir. $\lambda > 1$ için alamazlar.
 
-::: theorem thm:smpl-missing (Kayıp örnekler)
+::: theorem thm:smpl-missing (Kayıp örnekler) {lean="none: the linear system for lost samples needs the oversampled sampling formula and the invertibility of an operator on band-limited functions, which Mathlib does not have"}
 $f$ sürekli ve $[-\frac W2, \frac W2]$'ye bant sınırlı, $\lambda > 1$ ile $F = \lambda W$ ve $E \subset \mathbb{Z}$ sonlu olsun. O zaman $n \notin E$ olan $f(\frac nF)$ sayıları bütün ötekileri belirler. $m \in E$ için $v_m = f(\frac mF)$ sayıları şu doğrusal sistemin biricik çözümüdür:
 $$ v_m - \frac1\lambda \sum_{n \in E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) v_n = \frac1\lambda \sum_{n \notin E} \operatorname{sinc}\Big( \frac{m - n}{\lambda} \Big) f(n/F) \qquad (m \in E) , $$ {#eq:smpl-missing}
 ve sistemin matrisi simetrik ve pozitif tanımlıdır.

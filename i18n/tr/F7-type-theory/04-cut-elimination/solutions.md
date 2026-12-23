@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/04-cut-elimination/solutions.md
-source_hash: "a6186568"
+source_hash: "8159276b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -164,7 +164,7 @@ Her satır, kendi kuralının sonucunu gösterir; formüller programın tuttuğu
 :::
 
 ::: solution exr:cutel-growth-g4ip
-`seq -growth 12` şu sütunu verir: $1, 9, 27, 75, 195, 483, 1155, 2691, 6147, 13827, 30723, 67587, 147459$. $(g_n - 3)/2^n = 3n$ bölümleri şunu düşündürür:
+`seq -growth 12` şu sütunu verir: $1$, $9$, $27$, $75$, $195$, $483$, $1155$, $2691$, $6147$, $13827$, $30723$, $67587$, $147459$. $(g_n - 3)/2^n = 3n$ bölümleri şunu düşündürür:
 $$ g_n = 3n \cdot 2^n + 3 \qquad (n \geq 1), $$
 ve bu, $1$'den $12$'ye kadar her $n$ için geçerlidir: örneğin $g_{12} = 36 \cdot 4096 + 3 = 147459$. Türetimin tek bir aksiyom olduğu $n = 0$ için geçerli değildir. $g_n / (10 \cdot 2^n - 9)$ oranı $3n/10$ gibi sonsuza ıraksar. Yani ispatlayıcının türetimleri, @prop:cutel-growth içindeki kesmesiz türetimlerden $n$ ile büyüyen bir çarpanla daha büyüktür. Bu, tek bir ispatlayıcının tek bir ailedeki ölçümüdür. Formülü ispatlamıyoruz.
 :::

@@ -1,7 +1,7 @@
 ---
 title: İspatların normalleşmesi
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "b36d76cd"
+source_hash: "e9d8fd1e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bir $M \to M'$ adımı, $M$ içindeki bir dolambacı indirgenmiş terimiyle değ
 
 Üçüncü türden adımlara *sıra değiştirme dönüşümleri* denir. ${\vee}\mathrm{E}$ içeren bir türetim $C$'yi iki kez türetir, her dalda bir kez. Sonra kuralın altında $C$'yi eler. Dönüşüm elemeyi iki dala yukarı taşır. Orada eleme $C$'nin girişiyle karşılaşıp birinci türden bir dolambaç oluşturabilir. Bu adımlar olmasaydı normal bir terim bir case'in dalında bir bağlaç ekleyip case'in altında eleyebilirdi ve aşağıdaki alt formül özelliği bozulurdu.
 
-Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması @prop:stlc-substitution ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, ters sırada tiplenir. Bu yüzden @thm:cuho-curry-howard gereğince bir adım, $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
+Her adım tipi korur. Birinci tür için ispat, yerine koyma lemması (@prop:stlc-substitution) ile @thm:stlc-subject-reduction ispatıdır. Öteki iki tür için indirgenmiş terim, terimle aynı kurallarla, ters sırada tiplenir. Bu yüzden @thm:cuho-curry-howard gereğince bir adım, $A$'nın bir türetimini, aynı ya da daha az açık varsayımdan $A$'nın başka bir türetimine çevirir.
 
 @fig:cuho-detour, $\wedge$ türünden bir dolambacı gösteriyor. Türetim, $q \wedge p$ ikilisini $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ olarak oluşturur ve onun birinci yarısını, yani $\operatorname{snd} x_1$'i alır. Normal türetim $x_1$'in ikinci yarısını doğrudan alır.
 

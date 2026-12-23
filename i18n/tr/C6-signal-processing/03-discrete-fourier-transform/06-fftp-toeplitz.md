@@ -1,7 +1,7 @@
 ---
 title: "Toeplitz sistemleri"
 source: content/C6-signal-processing/03-discrete-fourier-transform/06-fftp-toeplitz.md
-source_hash: "98b37010"
+source_hash: "b7ff8c08"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bu büyük olabilir. Strang 1986'da [[preconditioner|ön koşullandırıcı]] ol
 $$ c_N[n] = \begin{cases} t[n] & \text{eğer } 0 \le n \le \frac N2 , \\ t[N - n] & \text{eğer } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
 @alg:pcd-pcg içinde kullanılan, $T$'ye yakın bir $C$ dolaşımlı matrisine **dolaşımlı ön koşullandırıcı** (circulant preconditioner) denir. O zaman her adım $T$ için $L \ge 2N - 1$ uzunluğunda iki, $C$ için $N$ uzunluğunda iki dönüşüme ve birkaç toplama mal olur. Sonraki teorem, Strang'ın matrisinin ne kadar yakın olduğunu söyler.
 
-::: theorem thm:fftp-circulant-preconditioner (Strang'ın ön koşullandırıcısı)
+::: theorem thm:fftp-circulant-preconditioner (Strang'ın ön koşullandırıcısı) {lean="none: Mathlib has no clustering of the eigenvalues of a product of a Toeplitz matrix and the inverse of a circulant one, nor the Wielandt or Weyl bounds in this form"}
 $t$ gerçek olsun; $t[-k] = t[k]$, $\sum_k \lvert t[k] \rvert < \infty$ ve her $\omega$ için $\hat t(\omega) > 0$ olsun. $m$ ve $M$, $\hat t$'nin minimumu ve maksimumu olsun. $0 < \varepsilon \le \frac12$ olsun ve $K$'yi şu geçerli olacak kadar büyük seçin:
 $$ \sum_{\lvert k \rvert > K} \lvert t[k] \rvert \le \varepsilon m . $$ {#eq:fftp-tail}
 O zaman her $N > 2K$ için şunlar geçerlidir:

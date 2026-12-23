@@ -1,7 +1,7 @@
 ---
 title: "Bir tam taban bulmak"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/06-nrmd-finding.md
-source_hash: "2091a58a"
+source_hash: "e492e5c1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bir asalda test
 
-::: proposition prop:nrmd-test (Bir asalda test)
+::: proposition prop:nrmd-test (Bir asalda test) {lean="none: the test needs the ring of integers modulo the lattice as a finite abelian group, which Mathlib does not package"}
 $w_1, \dots, w_n$, $K$'nin, $K$'nin tam sayılarından oluşan bir tabanı, $\Lambda$ bunların gerdiği alt grup, $p$ de bir asal olsun. O zaman $p$ ancak ve ancak
 $$ z = \frac{c_1w_1 + \dots + c_nw_n}{p} , \qquad 0 \le c_i < p , \quad c_i \in \mathbb{Z} \text{, en az biri şundan farklı: } 0 , $$ {#eq:nrmd-test}
 sayılarından en az biri $K$'nin bir tam sayısı ise $[\mathcal{O}_K : \Lambda]$'yı böler.
@@ -26,7 +26,7 @@ Test bir $z$ bulursa kafesi genişletebiliriz. $k$, $c_k \neq 0$ olan son konum 
 $$ w_k = pz - c_1w_1 - \dots - c_{k-1}w_{k-1} . $$
 Demek ki $\Lambda + \mathbb{Z}z$ kafesinin, $w_k$'nin yerini $z$'nin aldığı bir tabanı vardır. Bu değişikliğin matrisinin determinantı $1/p$'dir, dolayısıyla diskriminant $p^2$'ye bölünür. Bu, işi de azaltır: sıfırdan farklı son katsayısı $1$ olan $z$ sayılarını test etmek yeter ve bunlardan $1 + p + \dots + p^{n-1}$ tane vardır.
 
-::: algorithm alg:nrmd-basis (Tam taban)
+::: algorithm alg:nrmd-basis (Tam taban) {lean="none: the algorithm rests on the test at a prime, which needs the ring of integers modulo a lattice as a finite abelian group that Mathlib does not package"}
 Girdi: `w` listesi olarak, $K$'nin $K = \mathbb{Q}(a)$ olan bir $a$ tam sayısının $1, a, \dots, a^{n-1}$ kuvvetleri, bunların `d` diskriminantı ve $p^2 \mid d$ olan $p$ asalları. Çıktı: $K$'nin bir tam tabanı ve $d_K$. `missing` fonksiyonu, yukarıdaki gibi $c_k = 1$ olan bir $z$ sayısını ve $k$ konumunu döndürür ya da hiçbir şey döndürmez.
 
 ```go file=examples/T2/disc/disc.go region=basis
@@ -95,7 +95,7 @@ Bu sayıyı başka hiçbir asal bölmez. Demek ki indeks $1$'dir, *$\mathbb{Q}(\
 
 Bir **saf kübik cisim** (pure cubic field), küp olmayan bir $m$ tam sayısıyla bir $\mathbb{Q}(\sqrt[3]{m})$ cismidir. $m$'nin küp çarpanları ve işareti cismi değiştirmez, dolayısıyla $m > 1$ küpsüz olsun. O zaman, aralarında asal, karesiz, pozitif $h$ ve $k$ tam sayılarıyla $m = hk^2$ olur: $k$'nin asalları, $m$'yi iki kez bölen asallardır. $\theta = \sqrt[3]{m}$ ve $\theta' = \theta^2/k$ olsun. O zaman $\theta'^3 = h^2k$'dir, dolayısıyla $\theta'$ de cismin bir tam sayısıdır.
 
-::: proposition prop:nrmd-pure-cubic (Saf kübik cisimlerin tam tabanları)
+::: proposition prop:nrmd-pure-cubic (Saf kübik cisimlerin tam tabanları) {lean="none: the integral bases of pure cubic fields need case work modulo 9 and the discriminant of x cubed minus m, which Mathlib does not have"}
 $m = hk^2 > 1$ yukarıdaki gibi küpsüz ve $\theta = \sqrt[3]{m}$ olmak üzere $K = \mathbb{Q}(\theta)$ olsun.
 
 1. $m \not\equiv 1, 8 \pmod 9$ ise $1, \theta, \theta^2/k$ bir tam tabandır ve $d_K = -27h^2k^2$ olur.

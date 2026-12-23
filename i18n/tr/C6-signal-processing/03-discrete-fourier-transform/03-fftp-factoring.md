@@ -1,7 +1,7 @@
 ---
 title: "Uzunluğu çarpanlara ayırmak"
 source: content/C6-signal-processing/03-discrete-fourier-transform/03-fftp-factoring.md
-source_hash: "e57abb65"
+source_hash: "a15c2507"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Aynı özyineleme toplamaların sayısını $N \sum_i (p_i - 1)$ olarak verir. D
 
 Gerçek bir kayıtta, karmaşık bir kayıttakinin yarısı kadar sayı vardır ve iş de yarıya indirilebilir.
 
-::: proposition prop:fftp-real (Gerçek sinyaller)
+::: proposition prop:fftp-real (Gerçek sinyaller) {lean="none: the two half-length transforms for a real signal need the discrete Fourier transform on Fin N with a split into even and odd indices, which Mathlib does not have in this form"}
 $N$ çift sayı ve $x$ gerçek olsun. $0 \le n < \frac N2$ için $z[n] = x[2n] + i\, x[2n+1]$ alın; bunun $\frac N2$ uzunluğundaki dönüşümü $Z$ ve $Z[\frac N2] = Z[0]$ olsun. $0 \le k < \frac N2$ için şunları alın:
 $$ E[k] = \tfrac12 \big( Z[k] + \overline{Z[\tfrac N2 - k]} \big) , \qquad O[k] = \tfrac{1}{2i} \big( Z[k] - \overline{Z[\tfrac N2 - k]} \big) . $$
 O zaman $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ ve $X[k + \frac N2] = E[k] - e^{-2\pi i k/N}\, O[k]$'dir.

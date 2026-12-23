@@ -1,7 +1,7 @@
 ---
 title: "Bir siklotomik cismin tam sayılar halkası"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/02-cyfd-integers.md
-source_hash: "db5d8789"
+source_hash: "5674ec4f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ $p \nmid n$ ise @thm:ramk-cyclotomic gereğince $p$ dallanmamıştır. $p \mid n
 
 Bölümün geri kalanında $1, \zeta, \dots, \zeta^{p-2}$'den başka bir tam taban bazen daha iyidir. $p$ tek sayı ve $\zeta = \zeta_p$ iken $\zeta$'nın $p$ tane kuvveti arasındaki biricik bağıntı, bir çarpan farkıyla, $1 + \zeta + \dots + \zeta^{p-1} = 0$'dır.
 
-::: lemma lem:cyfd-basis (Herhangi $p - 1$ kuvvet)
+::: lemma lem:cyfd-basis (Herhangi $p - 1$ kuvvet) {lean="none: the proof that any p minus 1 of the powers of a root of unity form a basis needs a determinant computation that Mathlib does not have"}
 $1, \zeta, \dots, \zeta^{p-1}$ sayılarının herhangi $p - 1$ tanesi $\mathbb{Q}(\zeta_p)$'nin bir tam tabanıdır. $a_i$ tam sayılarıyla bir $\sum_{i=0}^{p-1} a_i\zeta^i$ toplamı $\mathbb{Z}[\zeta]$ içinde $p$'ye bölünüyorsa ve $a_i$'lerden biri $0$ ise $p$ bütün $a_i$'leri böler.
 :::
 

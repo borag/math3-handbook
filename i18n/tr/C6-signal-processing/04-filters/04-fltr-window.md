@@ -1,7 +1,7 @@
 ---
 title: "Pencereyle tasarım"
 source: content/C6-signal-processing/04-filters/04-fltr-window.md
-source_hash: "33a8aaa5"
+source_hash: "81365179"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Kesilmiş bir filtrenin dalgalanmaları, katsayılarının birden bitmesinden ge
 
 ## Bir pencere yanıtı bulanıklaştırır
 
-::: proposition prop:fltr-window (Bir filtre ile bir pencerenin çarpımının yanıtı)
+::: proposition prop:fltr-window (Bir filtre ile bir pencerenin çarpımının yanıtı) {lean="none: the response of a windowed filter as a convolution on the circle needs the identification of l^2 signals with L^2 of the circle and a convolution there, which the Lean files do not develop"}
 $h \in \ell^2$ ve $w$ sonlu bir sinyal olsun. $g[n] = w[n]\, h[n]$ filtresinin yanıtı şudur:
 $$ \hat g(\omega) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \hat h(\nu)\, \hat w(\omega - \nu)\, d\nu . $$ {#eq:fltr-window}
 :::

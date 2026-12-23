@@ -1,7 +1,7 @@
 ---
 title: "Alıştırmalar"
 source: content/C5-data-analysis/03-pca/exercises.md
-source_hash: "c3f23fec"
+source_hash: "2345b732"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

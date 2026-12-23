@@ -1,7 +1,7 @@
 ---
 title: Bağımlı tiplerle tip denetimi
 source: content/F7-type-theory/07-dependent-types/06-dept-checking.md
-source_hash: "c68daf33"
+source_hash: "dfd2d603"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Bu kısımda, $\mathrm{Type}$ üzerinde Σ-tipleri olan $\lambda C$'nin her tipl
 @thm:dept-decidable teoreminin 3. maddesi her λ'nın tanım kümesini gerektirir. İki yargı kullanan şu yönteme **iki yönlü tip denetimi** (bidirectional type checking) denir: çıkarımda ($\Gamma \vdash t \Rightarrow A$) tip terimden çıkar, denetimde ($\Gamma \vdash t \Leftarrow A$) tip verilmiştir. Bir λ ile bir ikili denetlenir, bu yüzden tanım kümeleri gerekmez. Denetlenebilir $c$ terimleri ve çıkarılabilir $e$ terimleri şunlardır:
 $$ c ::= \lambda x.\,c \mid (c, c) \mid e, \qquad e ::= x \mid e\,c \mid \mathrm{fst}\,e \mid \mathrm{snd}\,e \mid (c : e) \mid \mathrm{Type} \mid \Pi x{:}e.\,e \mid \Sigma x{:}e.\,e. $$
 $(c : A)$ terimi bir tip notudur. Çıkarım için kurallar şunlardır:
-$$ \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} $$ {#eq:dept-infer}
+$$ \begin{gathered} \dfrac{x : A \in \Gamma}{\Gamma \vdash x \Rightarrow A} \qquad \dfrac{\Gamma \vdash A \Rightarrow s \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash (c : A) \Rightarrow A} \\[8pt] \dfrac{\Gamma \vdash e \Rightarrow \Pi x{:}A.B \quad \Gamma \vdash c \Leftarrow A}{\Gamma \vdash e\,c \Rightarrow B[x := c]} \qquad \dfrac{\Gamma \vdash e \Rightarrow \Sigma x{:}A.B}{\Gamma \vdash \mathrm{snd}\,e \Rightarrow B[x := \mathrm{fst}\,e]} \end{gathered} $$ {#eq:dept-infer}
 $\mathrm{fst}$ kuralı sonuncuya benzer; $\mathrm{Type}$ ve Π kuralları @def:dept-pts içindeki gibi, Σ kuralları @def:dept-sigma içindeki gibidir. Denetim için kurallar şunlardır:
 $$ \dfrac{\Gamma, x : A \vdash c \Leftarrow B}{\Gamma \vdash \lambda x.\,c \Leftarrow \Pi x{:}A.B} \qquad \dfrac{\Gamma \vdash c_1 \Leftarrow A \quad \Gamma \vdash c_2 \Leftarrow B[x := c_1]}{\Gamma \vdash (c_1, c_2) \Leftarrow \Sigma x{:}A.B} \qquad \dfrac{\Gamma \vdash e \Rightarrow A' \quad A' \equiv A}{\Gamma \vdash e \Leftarrow A} $$ {#eq:dept-check}
 Tipler normal biçimde tutulur. Bu yüzden $e \Rightarrow \Pi x{:}A.B$ öncülü, $e$ için bulunan tipin bir Π-tipine normalleştiği anlamına gelir. @fig:dept-modes kuralları çiziyor.

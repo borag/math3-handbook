@@ -1,7 +1,7 @@
 ---
 title: "Bir güç spektrumunu çarpanlarına ayırmak"
 source: content/C6-signal-processing/05-z-transform/06-ztrf-factorization.md
-source_hash: "17e9b533"
+source_hash: "e17b8497"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Kazancının karesi $R(\omega) = 5 + 4\cos\omega$ olan sonlu bir filtre istiyoru
 
 ## Fejér ve Riesz teoremi
 
-::: theorem thm:ztrf-fejer-riesz (Fejér-Riesz teoremi)
+::: theorem thm:ztrf-fejer-riesz (Fejér-Riesz teoremi) {lean="none: Mathlib has no Fejer-Riesz theorem for nonnegative trigonometric polynomials"}
 $R(\omega) = \sum_{k=-M}^{M} r_k e^{-ik\omega}$, bütün gerçek $\omega$'lar için $R(\omega) \ge 0$ ve $r_M \ne 0$ olan bir [[trigonometric-polynomial|trigonometrik polinom]] olsun.
 
 (a) $\frac1z$'nin, $h_0 \ne 0$ ve $h_M \ne 0$ olan öyle bir $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ polinomu vardır ki bütün $\omega$'lar için $R(\omega) = |H(e^{i\omega})|^2$'dir.
@@ -66,7 +66,7 @@ $h_0 \ne 0$ olan sonlu bir $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ filtresi, bütün 
 
 Teorem gereğince sonlu bir filtrenin her kazancı, modülü $1$ olan bir sabit farkıyla, tam olarak bir minimum fazlı filtreye aittir. Çemberin üzerinde hiçbir sıfır yoksa $\frac1H$'nin kutupları içeridedir, dolayısıyla $H$'nin nedensel ve kararlı bir tersi vardır. $1 + az^{-D}$ yankısı $|a| \le 1$ için minimum fazlıdır.
 
-::: proposition prop:ztrf-energy-delay (En erken enerji)
+::: proposition prop:ztrf-energy-delay (En erken enerji) {lean="none: the partial energies of a minimum-phase filter need the all-pass factors of the zeros outside the disc and their effect on partial sums, which have no short proof from Mathlib"}
 $H$ minimum fazlı ve katsayıları $h_0, \dots, h_M$ olsun. $g_0, \dots, g_M$, kazancı aynı olan bir filtrenin katsayıları olsun, yani bütün $\omega$'lar için $|\hat g(\omega)| = |\hat h(\omega)|$ olsun. O zaman
 $$ \sum_{k=0}^{n} |g_k|^2 \le \sum_{k=0}^{n} |h_k|^2 \qquad (0 \le n \le M) , $$ {#eq:ztrf-energy}
 ve $n = M$ için eşitlik geçerlidir. Özel olarak $|g_0| \le |h_0|$'dır.

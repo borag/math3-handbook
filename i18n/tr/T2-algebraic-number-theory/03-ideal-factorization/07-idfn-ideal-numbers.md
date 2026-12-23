@@ -1,7 +1,7 @@
 ---
 title: "İdeal sayılar"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/07-idfn-ideal-numbers.md
-source_hash: "3638ea5a"
+source_hash: "b911b44c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $K \subseteq L$ sayı cisimleri ve $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırda
 $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir ideali olsun. $K$'yi içeren bir $L$ sayı cisminin, $\mathfrak{a}\mathcal{O}_L = \beta\mathcal{O}_L$ olan bir $\beta$ tam sayısına $\mathfrak{a}$ için bir **ideal sayı** (ideal number) denir.
 :::
 
-::: theorem thm:idfn-ideal-numbers (İdealler sayı olur)
+::: theorem thm:idfn-ideal-numbers (İdealler sayı olur) {lean="none: the proof adjoins an m-th root of an element, bounds the degree of the extension and factors the ideal in the larger ring of integers, a long argument that Mathlib does not have"}
 $\mathfrak{a}$, $\mathcal{O}_K$'nin sıfırdan farklı bir ideali ve $m \geq 1$ ile $\mathfrak{a}^m = \alpha\mathcal{O}_K$ olsun. $\beta$, $x^m - \alpha$'nın $K$'nin bir genişlemesindeki bir kökü ve $L = K(\beta)$ olsun. O zaman $[L : K] \leq m$'dir ve $\beta$, $\mathfrak{a}$ için bir ideal sayıdır. Ayrıca şu geçerlidir:
 $$ \mathfrak{a} = \{x \in \mathcal{O}_K : \beta \text{ sayısı } x \text{'i şurada böler: } \mathcal{O}_L\} . $$ {#eq:idfn-divisible}
 :::

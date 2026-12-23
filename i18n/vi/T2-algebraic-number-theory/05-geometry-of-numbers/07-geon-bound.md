@@ -1,7 +1,7 @@
 ---
 title: "Cận Minkowski"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/07-geon-bound.md
-source_hash: "162c28f4"
+source_hash: "2f91c879"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w
 và $a^2 - \lvert ab \rvert + b^2$ là một số nguyên dương, vì nó ít nhất là $\frac12(a^2 + b^2) > 0$.
 :::
 
-::: algorithm alg:geon-short (Một phần tử ngắn nhất của một iđêan)
+::: algorithm alg:geon-short (Một phần tử ngắn nhất của một iđêan) {lean="none: đầu vào là dạng chuẩn Hermite của một iđêan, mà Mathlib không có"}
 Đầu vào: một iđêan khác không $\mathfrak{a}$ của vành các số nguyên của một trường bậc hai ảo, ở dạng chuẩn Hermite. Đầu ra: một cơ sở rút gọn $v, w$ của $\mathfrak{a}$, nên $v$ là một phần tử có chuẩn nhỏ nhất.
 
 ```go file=examples/T2/lattice/lattice.go region=short
@@ -110,14 +110,14 @@ Cho $\omega = \sqrt{-5}$ và $\mathfrak{a} = (103, 43 + \omega)$, với $43^2 + 
 
 Các phép thử của gói chương trình so sánh chương trình với một cách tìm trực tiếp. Chúng kiểm tra @thm:geon-small-element cho mọi iđêan có chuẩn nhiều nhất là $200$ trong các trường $\mathbb{Q}(\sqrt d)$ với $d = -1, -5, -23, -26, -163$.
 
-## Mọi trường khác có một số nguyên tố rẽ nhánh
+## Mọi trường khác có một số nguyên tố phân nhánh
 
 Định lý cho $\mathfrak{a} = \mathcal{O}_K$ có một hệ quả về biệt thức.
 
 ::: theorem thm:geon-ramified-prime (Biệt thức khác $\pm1$)
 Cho $K$ là một trường số bậc $n$. Khi đó
 $$ \lvert d_K \rvert \geq \Bigl( \frac\pi4 \Bigr)^{2r_2}\Bigl( \frac{n^n}{n!} \Bigr)^2 \geq \frac{\pi^n}{4} . $$ {#eq:geon-lower}
-Nếu $K \neq \mathbb{Q}$ thì $\lvert d_K \rvert > 1$, và ít nhất một số nguyên tố rẽ nhánh trong $K$.
+Nếu $K \neq \mathbb{Q}$ thì $\lvert d_K \rvert > 1$, và ít nhất một số nguyên tố phân nhánh trong $K$.
 :::
 
 ::: proof
@@ -127,10 +127,10 @@ $$ a_n = \Bigl( \frac\pi4 \Bigr)^n\Bigl( \frac{n^n}{n!} \Bigr)^2 . $$
 $$ \frac{a_{n+1}}{a_n} = \frac\pi4\Bigl( 1 + \frac1n \Bigr)^{2n} \geq \frac\pi4 \cdot 2^2 = \pi , $$
 vì $(1 + \frac1n)^n \geq 1 + n \cdot \frac1n = 2$. Vậy $a_n \geq \frac\pi4\pi^{n-1} = \frac{\pi^n}{4}$.
 
-Với $n \geq 2$, số này ít nhất là $\frac{\pi^2}{4} = 2.46\ldots > 1$. Vậy $d_K \neq \pm1$, và một số nguyên tố $p$ nào đó chia hết $d_K$. Theo @thm:ramk-discriminant, nó rẽ nhánh trong $K$.
+Với $n \geq 2$, số này ít nhất là $\frac{\pi^2}{4} = 2.46\ldots > 1$. Vậy $d_K \neq \pm1$, và một số nguyên tố $p$ nào đó chia hết $d_K$. Theo @thm:ramk-discriminant, nó phân nhánh trong $K$.
 :::
 
-Vậy $\mathbb{Q}$ không có mở rộng không rẽ nhánh nào ngoài chính nó. Lý do là hình học. Nếu $\lvert d_K \rvert$ bằng $1$ với một $n \geq 2$ nào đó thì dàn $j_K(\mathcal{O}_K)$ sẽ có đối thể tích nhỏ đến mức một số nguyên của $K$ khác $0$ có chuẩn nằm giữa $-1$ và $1$.
+Vậy $\mathbb{Q}$ không có mở rộng không phân nhánh nào ngoài chính nó. Lý do là hình học. Nếu $\lvert d_K \rvert$ bằng $1$ với một $n \geq 2$ nào đó thì dàn $j_K(\mathcal{O}_K)$ sẽ có đối thể tích nhỏ đến mức một số nguyên của $K$ khác $0$ có chuẩn nằm giữa $-1$ và $1$.
 
 ::: check chk:geon-bound
 1. Tính $M_K$ với $K = \mathbb{Q}(i)$, $\mathbb{Q}(\sqrt2)$ và $\mathbb{Q}(\sqrt{-7})$. Từ đó suy ra điều gì về các iđêan của các trường này?

@@ -1,7 +1,7 @@
 ---
 title: "Doğrusal faz"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "551e036c"
+source_hash: "d1081619"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $h$ I. tipten olsun, geçirme bandının dışında $\hat x = 0$ ve bandın içi
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 Çıktı, en çok $\delta_p$ bağıl hatayla, girdinin $\frac M2$ adım gecikmiş hâlidir.
 
-::: proposition prop:fltr-four-types (Dört tip ve sıfırları)
+::: proposition prop:fltr-four-types (Dört tip ve sıfırları) {lean="none: the four types of linear-phase filters with their polynomials in cos and their forced zeros need trigonometric identities and the Chebyshev polynomials in a form that Mathlib does not give as a short proof"}
 $h$, $M + 1$ katsayılı ve genliği $A$ olan bir doğrusal fazlı filtre olsun. Aşağıdaki özellikleri olan bir gerçek $p$ polinomu vardır.
 
 (a) I. tip: $\deg p \le \frac M2$ ile $A(\omega) = p(\cos \omega)$. Böyle her $p$ ortaya çıkar.

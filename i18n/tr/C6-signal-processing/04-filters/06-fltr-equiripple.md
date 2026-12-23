@@ -1,7 +1,7 @@
 ---
 title: "En büyük hatanın en küçüğü"
 source: content/C6-signal-processing/04-filters/06-fltr-equiripple.md
-source_hash: "fe43fdcf"
+source_hash: "0ae6b20e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ $r \ge 1$ olsun ve $X \subset \mathbb{R}$, en az $r + 1$ noktası olan bir kompa
 $$ e(x) = W(x) \big( f(x) - p(x) \big), \qquad \lVert e \rVert = \max_{x \in X} \lvert e(x) \rvert , \qquad E = \min_p \lVert e \rVert . $$ {#eq:fltr-error}
 Minimum, $\max_X W \lvert g \rvert$ normuyla $X$ üzerindeki sürekli fonksiyonlara uygulanan @thm:bap-existence gereğince vardır. $e(x_0), \dots, e(x_r)$'nin büyüklüğü $\lVert e \rVert$ ve işaretleri dönüşümlüyse, $e$'nin $X$'in $x_0 < x_1 < \dots < x_r$ noktalarında *almaştığını* söyleriz. $X$ üzerinde $e = 0$ ise $r + 1$ noktadan oluşan her küme geçerli sayılır.
 
-::: proposition prop:fltr-lower-bound (Alt sınır)
+::: proposition prop:fltr-lower-bound (Alt sınır) {lean="none: Mathlib has no de la Vallee Poussin bound for the error of a best polynomial approximation with alternating signs on a compact set"}
 $p$'nin derecesi en çok $r - 1$ olsun ve $e(x_0), \dots, e(x_r)$, $X$'in $x_0 < \dots < x_r$ noktalarında, dönüşümlü işaretlerle, sıfırdan farklı olsun. O zaman $\min_i \lvert e(x_i) \rvert \le E$'dir.
 :::
 
 Bu, @prop:bap-de-la-vallee-poussin önermesini genişletir ve onu @exr:fltr-lower-bound alıştırmasında ispatlarsınız. Noktalar $X$'in farklı aralıklarında bulunabilir, çünkü bir polinom boşluklarda da tanımlıdır.
 
-::: theorem thm:fltr-alternation (Kompakt küme üzerinde almaşma teoremi)
+::: theorem thm:fltr-alternation (Kompakt küme üzerinde almaşma teoremi) {lean="none: Mathlib has no Chebyshev alternation theorem for best uniform approximation by polynomials on a compact set with a weight"}
 $r$, $X$, $f$ ve $W$ yukarıdaki gibi olsun. Derecesi en çok $r - 1$ olan bir $p$ polinomunun hatası, ancak ve ancak $e$, $X$'in $r + 1$ noktasında almaşıyorsa en küçüktür, yani $\lVert e \rVert = E$'dir. Böyle tam olarak bir polinom vardır.
 :::
 

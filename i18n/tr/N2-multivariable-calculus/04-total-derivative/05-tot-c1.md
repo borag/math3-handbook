@@ -1,7 +1,7 @@
 ---
 title: Sürekli kısmi türevler
 source: content/N2-multivariable-calculus/04-total-derivative/05-tot-c1.md
-source_hash: "dcccd848"
+source_hash: "4a79c3eb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $x = 0$ doğrusu üzerinde $1/y$'ye eşittir, oysa $f_x(0, 0) = 0$'dır.
 :::
 
 Kavramlarımız arasındaki gerektirmeler bir zincir oluşturur:
-$$ C^1 \text{, şu noktanın bir komşuluğunda: } \mathbf{a} \;\Longrightarrow\; \text{şu noktada türevlenebilir: } \mathbf{a} \;\Longrightarrow\; \text{şu noktada bütün yönlü türevler var: } \mathbf{a} \;\Longrightarrow\; \text{şu noktada bütün kısmi türevler var: } \mathbf{a} . $$
+$$ \begin{aligned} C^1 \text{, şu noktanın bir komşuluğunda: } \mathbf{a} &\;\Longrightarrow\; \text{şu noktada türevlenebilir: } \mathbf{a} \\ &\;\Longrightarrow\; \text{şu noktada bütün yönlü türevler var: } \mathbf{a} \\ &\;\Longrightarrow\; \text{şu noktada bütün kısmi türevler var: } \mathbf{a} . \end{aligned} $$
 @sec:tot-not-enough kısmındaki örnekler, son iki okun tersinin doğru olmadığını gösterir.
 
 ::: pitfall pit:tot-c1-not-necessary (Türevlenebilir bir dönüşüm $C^1$ sınıfından olmak zorunda değildir)

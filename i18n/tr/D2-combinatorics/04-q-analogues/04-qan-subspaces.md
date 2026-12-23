@@ -1,7 +1,7 @@
 ---
 title: Sonlu cisim üzerindeki alt uzaylar
 source: content/D2-combinatorics/04-q-analogues/04-qan-subspaces.md
-source_hash: "c8ea50cb"
+source_hash: "5c44ba95"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ $\mathbb{F}_2^3$'ün 1 boyutlu 7 alt uzayı nokta olarak, 2 boyutlu 7 alt uzayı
 $U$, $\mathbb{F}_p^n$'nin $k$ boyutlu bir alt uzayı olsun. $U$'nun bir tabanının vektörlerini $k \times n$ boyutlu bir $A$ matrisinin satırları olarak yazın. Satır uzayı $U$, rankı $k$'dir. $\mathbb{F}_p$ üzerinde satır indirgeme, $A$'yı indirgenmiş basamak biçiminde bir $R$ matrisine dönüştürür (@thm:rref-exists). Satır işlemleri satır uzayını değiştirmez. Dolayısıyla $R$, $k$ pivotlu, satır uzayı $U$ olan, indirgenmiş basamak biçiminde bir $k \times n$ matristir.
 
 $R$ matrisi yalnızca $U$'ya bağlıdır. $R'$ böyle ikinci bir matris olsun. $R$'yi $R'$'nün üstüne yığıp $2k$ satırlı bir $B$ matrisi oluşturun. $R'$'nün her satırı $U$ içindedir, yani $R$'nin satırlarının bir bileşimidir ve satır işlemleri onu sıfıra indirger. Bu yüzden $B$'nin indirgenmiş basamak biçimi, $k$ sıfır satırın üstünde $R$'dir. İki bloğun yerini değiştirip $R$'nin satırlarını sıfırlayın: aynı $B$'nin indirgenmiş basamak biçimi, sıfır satırların üstünde $R'$ olarak da çıkar. İndirgenmiş basamak biçimi tektir (@thm:rref-unique), dolayısıyla $R' = R$'dir. Tersine, $k$ pivotlu indirgenmiş basamak biçimindeki her $k \times n$ matris, kendi satır uzayının matrisidir. Bu bir eşleme verir:
-$$ \{\text{boyutu } k \text{ olan, şu uzayın alt uzayları: } \mathbb{F}_p^n\} \longleftrightarrow \{k \times n \text{ boyutlu, elemanları şu cisimde: } \mathbb{F}_p \text{, indirgenmiş basamak biçiminde ve pivot sayısı } k \text{ olan matrisler}\} . $$ {#eq:qan-rref-bijection}
+$$ \begin{aligned} &\{\text{boyutu } k \text{ olan, şu uzayın alt uzayları: } \mathbb{F}_p^n\} \\ &\longleftrightarrow \{k \times n \text{ boyutlu, elemanları şu cisimde: } \mathbb{F}_p \text{, indirgenmiş basamak biçiminde ve pivot sayısı } k \text{ olan matrisler}\} . \end{aligned} $$ {#eq:qan-rref-bijection}
 
 Şimdi bu matrisleri pivot sütunlarına, $c_1 < c_2 < \dots < c_k$ sütunlarına göre sınıflandırın. İndirgenmiş basamak biçimi elemanların çoğunu belirler. $i$. satırın $c_i$ sütununda bir 1 vardır, solunda sıfırlar vardır ve diğer pivot sütunlarında sıfırlar vardır. $i$. satırın geri kalan elemanları $c_i$'nin sağında, pivot içermeyen sütunlardadır. Bu elemanlar serbesttir: onların her seçimi, aynı pivotlara sahip indirgenmiş basamak biçiminde bir matris verir.
 

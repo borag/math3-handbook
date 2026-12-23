@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F1-proofs/04-sets/solutions.md
-source_hash: "dc3fc7cc"
+source_hash: "e208f086"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -88,7 +88,8 @@ Burada $A = \{2, 4, 6, 8, 10, 12\}$, $B = \{1, 2, 3, 4, 6, 12\}$ ve $C = \{8, 9,
 :::
 
 ::: solution exr:sets-product-compute
-1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ ve $B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\}$.
+1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ ve
+   $$ B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\} . $$
 2. $A \times A = \{(1, 1), (1, 2), (2, 1), (2, 2)\}$ ve $\lvert A \times B \times A \rvert = 2 \cdot 3 \cdot 2 = 12$.
 3. Her iki kümede de bulunan bir ikilinin birinci bileşeni hem $A$'da hem $B$'dedir. $A \cap B = \varnothing$ olduğundan böyle bir ikili yoktur ve kesişim $\varnothing$'dir.
 :::

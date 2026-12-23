@@ -1,14 +1,14 @@
 ---
 title: "İki yön"
 source: content/C6-signal-processing/07-wavelets/09-wvlt-image.md
-source_hash: "6a35c7c2"
+source_hash: "fec22cea"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir görüntü iki değişkenli bir fonksiyondur. Onu $x$ yönünde, sonra $y$ yönünde dönüştürürüz. Bir adım için bu, dört çeyrek verir: iki yönde de ortalamalar, yönlerden birinde ayrıntılar ve iki yönde de ayrıntılar. Fonksiyonlar cinsinden:
 
-::: proposition prop:wvlt-two-dimensions (Düzlemde dalgacıklar)
+::: proposition prop:wvlt-two-dimensions (Düzlemde dalgacıklar) {lean="none: the wavelets in the plane need a multiresolution analysis on L^2 of the line and tensor products of Hilbert bases of L^2, which Mathlib does not have"}
 $\varphi$ ve $\psi$, bir çok çözünürlüklü analizin ölçekleme fonksiyonu ve dalgacığı olsun. Şu fonksiyonlar
 $$ \varphi_{j, k}(x) \, \psi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \varphi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \psi_{j, l}(y) , \qquad j, k, l \in \mathbb{Z} , $$ {#eq:wvlt-plane}
 $L^2(\mathbb{R}^2)$'nin bir ortonormal tabanıdır.

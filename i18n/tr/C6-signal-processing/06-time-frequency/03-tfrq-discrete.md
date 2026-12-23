@@ -1,7 +1,7 @@
 ---
 title: "Bir kaydın dönüşümü"
 source: content/C6-signal-processing/06-time-frequency/03-tfrq-discrete.md
-source_hash: "d1685a4c"
+source_hash: "4144cc50"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Her satırın ters dönüşümü parçayı geri verir. Şimdi parçaları yerler
 
 @thm:tfrq-orthogonality teoremindeki gibi, dönüş yolu için ikinci bir $v$ penceresine izin veriyoruz.
 
-::: proposition prop:tfrq-overlap-add (Örtüştür ve topla)
+::: proposition prop:tfrq-overlap-add (Örtüştür ve topla) {lean="none: the overlap-add reconstruction is a bookkeeping of finite sums of windowed records with no short proof from Mathlib"}
 $w$ ve $v$, sıfırlarla devam ettirilen, $N$ uzunluğunda pencereler olsun ve $0 \le n < N$ için, sıfırlarla devam ettirilmek üzere, $x_m[n] = \frac1N \sum_{k=0}^{N-1} X_m[k] \, e^{2\pi i k n/N}$ olsun. Şu koşulu sağlayan bir $C \ne 0$ sabiti varsa
 $$ \sum_{m \in \mathbb{Z}} w[n - mH] \, v[n - mH] = C \quad \text{şu değerlerin her biri için: } n \in \mathbb{Z} , $$ {#eq:tfrq-cola}
 her $n$ için $x[n] = \frac1C \sum_{m \in \mathbb{Z}} v[n - mH] \, x_m[n - mH]$ olur.
@@ -95,7 +95,7 @@ for i := 0; ; i++ {
 }
 ```
 
-::: proposition prop:tfrq-griffin-lim (Hata hiçbir zaman büyümez)
+::: proposition prop:tfrq-griffin-lim (Hata hiçbir zaman büyümez) {lean="none: the monotone error of the Griffin-Lim algorithm needs the projections onto the consistent spectrograms and the set of given magnitudes, which is not a convex set, and has no short proof from Mathlib"}
 $x_0, x_1, x_2, \dots$, @alg:tfrq-griffin-lim algoritmasının kayıtları ve $Y_i = \Phi x_i$ olsun. O zaman her $i$ için $d(x_{i+1}) \le d(x_i)$'dir ve $\sum_{i \ge 0} \lVert Y_{i+1} - Y_i \rVert^2 \le d(x_0)^2$'dir.
 :::
 

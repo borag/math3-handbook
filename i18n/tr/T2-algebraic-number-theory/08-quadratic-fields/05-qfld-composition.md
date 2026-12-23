@@ -1,7 +1,7 @@
 ---
 title: "Bileşke"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/05-qfld-composition.md
-source_hash: "eb25eba4"
+source_hash: "9aa9ab2d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 İki formun @eq:qfld-standard-ideal idealleri için çarpım, @prop:idfn-quadratic-ideals gereğince, yine böyle bir idealin bir katıdır. Yalnızca sayıları bulmamız gerekir.
 
-::: proposition prop:qfld-composition (Formların bileşkesi)
+::: proposition prop:qfld-composition (Formların bileşkesi) {lean="none: the composition of forms rests on the classes of binary quadratic forms, which Mathlib does not have"}
 $[a_1, b_1, c_1]$ ve $[a_2, b_2, c_2]$, $a_1, a_2 > 0$ olan, aynı $d$ temel diskriminantlı formlar olsun ve $\mathfrak{a}_1, \mathfrak{a}_2$ bunların @eq:qfld-standard-ideal idealleri olsun. $u, v, w \in \mathbb{Z}$ ile $e = \gcd\bigl(a_1, a_2, \frac{b_1 + b_2}{2}\bigr) = ua_1 + va_2 + w\frac{b_1 + b_2}{2}$ olsun. O zaman şu geçerlidir:
 $$ \mathfrak{a}_1\mathfrak{a}_2 = e\Bigl(\mathbb{Z}A + \mathbb{Z}\frac{B + \sqrt d}{2}\Bigr), \qquad A = \frac{a_1a_2}{e^2}, \quad B \equiv \frac1e\Bigl(ua_1b_2 + va_2b_1 + w\frac{b_1b_2 + d}{2}\Bigr) \pmod{2A} . $$ {#eq:qfld-composition}
 Demek ki iki sınıfın çarpımı $[A, B, (B^2 - d)/(4A)]$'nın sınıfıdır.
@@ -24,7 +24,7 @@ Formül eski bir özdeşliği içerir. $e = 1$ olduğunu varsayın. $(B + \sqrt 
 $$ (a_1x_1^2 + Bx_1y_1 + a_2cy_1^2)(a_2x_2^2 + Bx_2y_2 + a_1cy_2^2) = a_1a_2X^2 + BXY + cY^2 , $$ {#eq:qfld-united}
 burada $X = x_1x_2 - cy_1y_2$ ve $Y = a_1x_1y_2 + a_2x_2y_1 + By_1y_2$'dir. $a_1 = a_2 = 1$ ve $B = 0$ için bu, iki $x^2 + cy^2$ sayısının çarpımı için özdeşliktir.
 
-::: algorithm alg:qfld-compose (İki sınıfın bileşkesi)
+::: algorithm alg:qfld-compose (İki sınıfın bileşkesi) {lean="none: the algorithm carries out the composition of binary quadratic forms, which Mathlib does not have"}
 Girdi: aynı temel diskriminantlı, ilk katsayıları pozitif iki form. Çıktı: bunların sınıflarının çarpımında, ilk katsayısı pozitif olan bir form.
 
 ```go file=examples/T2/quadratic/quadratic.go region=compose

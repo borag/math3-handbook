@@ -1,7 +1,7 @@
 ---
 title: "İdealler ve formlar"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/04-qfld-forms.md
-source_hash: "11f048bb"
+source_hash: "169d796f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $\operatorname{Cl}^+(K)$ **dar sınıf grubu** (narrow class group), $\mathcal{O
 
 $d < 0$ için sıfırdan farklı bir elemanın her normu pozitiftir, dolayısıyla $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$'dir. $d > 0$ için $\operatorname{Cl}(K)$ grubu $\operatorname{Cl}^+(K)$'nin bir bölümüdür. Bunları @prop:qfld-narrow önermesinde karşılaştırırız. Her iki durumda da $[\mathfrak{a}']^+$, $[\mathfrak{a}]^+$'nın tersidir, çünkü $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) ve $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$'dır.
 
-::: theorem thm:qfld-forms (İdeallerin dar sınıfları form sınıflarıdır)
+::: theorem thm:qfld-forms (İdeallerin dar sınıfları form sınıflarıdır) {lean="none: Mathlib has no binary quadratic forms with their classes under the changes of variables of determinant 1"}
 $d$ bir temel diskriminant olsun. $\mathfrak{a} \mapsto f_{\mathfrak{a}}$ dönüşümü, $\operatorname{Cl}^+(K)$'den diskriminantı $d$ olan formların sınıflarına bir birebir örten dönüşüm verir; burada $d < 0$ için yalnızca pozitif tanımlı formlar alınır.
 :::
 
@@ -63,7 +63,7 @@ ve $\delta/\gamma$ aynı sayıdır. Buradan $\lambda = \gamma/\alpha$ ile $\math
 
 $\mathfrak{a}'$'nün sınıfı $[a, -b, c]$'ye aittir, çünkü $\alpha', -\beta'$, $\mathfrak{a}'$'nün yönlü bir tabanıdır. Bu form $[a, b, c]$'nin *karşıtıdır* ve aynı değerleri alır. Bir sonraki lemma değerlerin ne anlama geldiğini söyler.
 
-::: lemma lem:qfld-values (Bir formun değerleri ideallerin normlarıdır)
+::: lemma lem:qfld-values (Bir formun değerleri ideallerin normlarıdır) {lean="none: the lemma uses the binary quadratic forms attached to ideals, which Mathlib does not have"}
 $n$ bir pozitif tam sayı olsun. $f_{\mathfrak{a}}$ formu ancak ve ancak $\mathfrak{a}$'nın dar sınıfı $\mathcal{O}_K$'nin normu $n$ olan bir idealini içeriyorsa $n$ değerini alır.
 :::
 
@@ -77,7 +77,7 @@ Bir $p$ asalı için bu kesindir. $p$ atıl ise diskriminantı $d$ olan hiçbir 
 
 $d < 0$ olsun. Şimdi her sınıfta tek bir form seçiyoruz.
 
-::: theorem thm:qfld-reduced (Negatif diskriminantlı indirgenmiş formlar)
+::: theorem thm:qfld-reduced (Negatif diskriminantlı indirgenmiş formlar) {lean="none: Mathlib has no reduction theory of positive definite binary quadratic forms"}
 $d < 0$ bir temel diskriminant olsun. Diskriminantı $d$ olan pozitif tanımlı formların her sınıfı, şu koşulları sağlayan tam olarak bir $[a, b, c]$ formu içerir:
 $$ \lvert b \rvert \leq a \leq c, \qquad \text{ve } b \geq 0 \text{; bu sonuncusu şu durumda: } \lvert b \rvert = a \text{ ya da } a = c . $$ {#eq:qfld-reduced}
 Bu form $a \leq \sqrt{\lvert d \rvert/3}$'ü sağlar. Demek ki $h(d)$ sınıf sayısı sonludur ve bu *indirgenmiş formların* sayısıdır.
@@ -103,7 +103,7 @@ Varlık ispatı bir algoritmadır. $b$'yi $-a < b \leq a$'ya kaydırın, $c < a$
 $[31, 45, 17]$'den $[3, -1, 7]$'ye giden yoldaki formların $\tau = (-b + \sqrt d)/(2a)$ kökleri. Bir kaydırma $\tau$'yu $\lvert \operatorname{Re}\tau \rvert \leq \frac12$ şeridine taşır; bir yer değiştirme ise, birim çemberin altındaki bir noktayı yukarı kaldıran $\tau \mapsto -1/\tau$ dönüşümüdür. Süreç boyalı bölgede durur.
 :::
 
-::: algorithm alg:qfld-class-number (Negatif bir diskriminantın sınıf sayısı)
+::: algorithm alg:qfld-class-number (Negatif bir diskriminantın sınıf sayısı) {lean="none: the algorithm counts reduced forms, and Mathlib has no reduction theory of binary quadratic forms"}
 Girdi: bir $d < 0$ temel diskriminantı ya da birinci fonksiyon için pozitif tanımlı bir form. Çıktı: verilen formun sınıfındaki indirgenmiş form; bütün indirgenmiş formların, uzunluğu $h(d)$ olan listesi.
 
 ```go file=examples/T2/quadratic/quadratic.go region=classnumber

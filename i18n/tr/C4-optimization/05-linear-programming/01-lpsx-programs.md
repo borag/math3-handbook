@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programlar
 source: content/C4-optimization/05-linear-programming/01-lpsx-programs.md
-source_hash: "5ed132ca"
+source_hash: "9daed70a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir doğrusal program, doğrusal denklemler ve eşitsizliklerle kesilmiş bir k�
 
 ::: definition def:lpsx-linear-program (Doğrusal program)
 Şu biçimdeki probleme **doğrusal program** (linear program) denir:
-$$ \text{minimize (ya da maksimize) edin: } \langle c, x \rangle \quad \text{kısıtlar:} \quad \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , $$
+$$ \begin{gathered} \text{minimize (ya da maksimize) edin: } \langle c, x \rangle \quad \text{kısıtlar:} \\ \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , \end{gathered} $$
 burada $x \in \mathbb{R}^n$, $c \in \mathbb{R}^n$ ise bir maliyet vektörüdür. Sonlu sayıdaki kısıtlar $a_i \in \mathbb{R}^n$ vektörleri, $b_i$ sayıları ve indislerin üç ayrık sonlu kümesi $I$, $J$, $E$ ile verilir. Bu tür problemleri ve onları çözen yöntemleri inceleyen alana **doğrusal programlama** (linear programming) denir.
 :::
 
@@ -28,7 +28,7 @@ $x_{ij} \ge 0$, $i$ fabrikasından $j$ pazarına gönderilen miktar olsun. Her f
 
 ::: definition def:lpsx-transportation (Ulaştırma problemi)
 $s_1, \dots, s_p \ge 0$ arzlar, $d_1, \dots, d_q \ge 0$ talepler olsun ve $\sum_i s_i = \sum_j d_j$ olsun. $c_{ij}$ de birim maliyetler olsun. **Ulaştırma problemi** (transportation problem) şudur:
-$$ \text{minimize edin: } \sum_{i, j} c_{ij} x_{ij} \quad \text{kısıtlar:} \quad \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . $$ {#eq:lpsx-transport}
+$$ \begin{gathered} \text{minimize edin: } \sum_{i, j} c_{ij} x_{ij} \quad \text{kısıtlar:} \\ \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . \end{gathered} $$ {#eq:lpsx-transport}
 :::
 
 Örnekte $6$ değişken ve $5$ denklem vardır. Denklemler bağımsız değildir: iki arz denkleminin toplamı, üç talep denkleminin toplamına eşittir. @sec:lpsx-applications bu problemi çözer. En iyi plan $350$'ye mal olur ve @fig:lpsx-transport onu gösterir.

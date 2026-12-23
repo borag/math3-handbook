@@ -1,14 +1,14 @@
 ---
 title: "Dik eşleme takibi"
 source: content/C6-signal-processing/09-sparse-representations/07-sprs-greedy.md
-source_hash: "1901c00d"
+source_hash: "afd6ce6c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Açgözlü bir yöntem desteği her seferinde bir indis ekleyerek kurar. $y$'nin açıklanmamış kısmına en iyi uyan sütunu alır, sonra seçilmiş bütün sütunları olabildiğince iyi kullanır.
 
-::: definition def:sprs-pursuit (Dik eşleme takibi)
+::: definition def:sprs-pursuit (Dik eşleme takibi) {lean="none: orthogonal matching pursuit is an algorithm with a choice of a column and a least squares solve in each step, which the Lean files do not model"}
 $A$ bir sözlük ve $y \in \mathbb{K}^m$ olsun. **Dik eşleme takibi** (orthogonal matching pursuit) $S_0 = \emptyset$, $x^{(0)} = 0$ ve $r_0 = y$ ile başlar. $r_{n-1} \ne 0$ olduğu sürece $n$ numaralı adım şunları yapar.
 
 1. $|\langle a_j, r_{n-1} \rangle|$'i en büyük yapan bir $j_n$ indisi seçin ve $S_n = S_{n-1} \cup \{j_n\}$ alın.
@@ -84,7 +84,7 @@ Bir adım, sütunlarla çarpımlar için yaklaşık $2mN$, Gram-Schmidt adımı 
 
 ## Açgözlü seçim ne zaman doğrudur
 
-::: theorem thm:sprs-pursuit (Dik eşleme takibiyle tam geri kazanma)
+::: theorem thm:sprs-pursuit (Dik eşleme takibiyle tam geri kazanma) {lean="none: the exact recovery by orthogonal matching pursuit needs the algorithm of def:sprs-pursuit, which the Lean files do not model"}
 $A$, eşevreliliği $\mu > 0$ olan bir sözlük olsun. $k = \lVert x \rVert_0 \ge 1$ ve
 $$ k < \frac12 \Big( 1 + \frac1\mu \Big) . $$ {#eq:sprs-pursuit-condition}
 olmak üzere $y = Ax$ olsun. O zaman dik eşleme takibi her adımda $\operatorname{supp} x$'in bir indisini seçer ve tam $k$ adımdan sonra $x^{(k)} = x$ ile durur.

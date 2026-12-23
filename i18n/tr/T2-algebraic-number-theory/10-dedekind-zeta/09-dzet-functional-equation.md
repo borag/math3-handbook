@@ -1,7 +1,7 @@
 ---
 title: "Bütün düzlem"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/09-dzet-functional-equation.md
-source_hash: "51986fe0"
+source_hash: "dd7bc939"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 $$ \Lambda_K(s) = \lvert d_K\rvert^{s/2}\bigl(\pi^{-s/2}\,\Gamma(\tfrac s2)\bigr)^{r_1}\bigl((2\pi)^{-s}\,\Gamma(s)\bigr)^{r_2}\,\zeta_K(s) . $$
 Her gerçek gömme için ve her karmaşık gömme çifti için birer çarpan vardır.
 
-::: theorem thm:dzet-functional-equation (Hecke)
+::: theorem thm:dzet-functional-equation (Hecke) {lean="none: the functional equation of the Dedekind zeta function needs the theta function argument of Hecke, which Mathlib does not have"}
 $\zeta_K$ fonksiyonu $\mathbb{C} \setminus \{1\}$ üzerinde holomorf bir fonksiyona genişler ve şu geçerlidir:
 $$ \Lambda_K(s) = \Lambda_K(1 - s) . $$ {#eq:dzet-functional-equation}
 :::
@@ -43,7 +43,7 @@ Euler çarpımı gereğince $\zeta_K$'nin $\operatorname{Re} s > 1$ olan hiçbir
 
 Sınıf sayısı formülü $h_KR_K$'yi $\sqrt{\lvert d_K\rvert}$ ile karşılaştırır. Rezidü, $w_K$ ile $2$ ve $\pi$'nin kuvvetleri farkıyla, bu ikisinin oranıdır ve aşağıdaki koşul altında logaritması $\log\sqrt{\lvert d_K\rvert}$'nin yanında küçüktür [@brauer1947a].
 
-::: theorem thm:dzet-brauer-siegel (Brauer ve Siegel)
+::: theorem thm:dzet-brauer-siegel (Brauer ve Siegel) {lean="none: Mathlib does not have the theorem of Brauer and Siegel"}
 $K_1, K_2, \dots$, $\mathbb{Q}$'nun, dereceleri $n_i$ ve diskriminantları $d_i$ olan ve $n_i/\log\lvert d_i\rvert \to 0$ koşulunu sağlayan Galois genişlemeleri olsun. O zaman şu geçerlidir:
 $$ \frac{\log(h_{K_i}R_{K_i})}{\log\sqrt{\lvert d_i\rvert}} \longrightarrow 1 . $$
 :::

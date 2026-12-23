@@ -1,7 +1,7 @@
 ---
 title: Çokyüzlüler ve ağlar
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "1f8aef88"
+source_hash: "d444a2c7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -172,7 +172,7 @@ func Slab(g int) Mesh {
 Paketin testleri her ağın kapalı olduğunu, her ayrıtın iki üçgeni tarafından her yönde bir kez dolaşıldığını, $\chi = 2 - 2g$ olduğunu ve eksikliklerin toplamının $2\pi\chi$ ettiğini kontrol eder. Sonuçlar:
 
 | $g$ | $V$ | $E$ | $F$ | $\chi$ | $\sum_i D_i$ | $2\pi\chi$ |
-|---:|---:|---:|---:|---:|---:|---:|
+|---:|---:|---:|---:|---:|-------:|-------:|
 | 0 | 16 | 42 | 28 | 2 | 12.566370614359 | 12.566370614359 |
 | 1 | 32 | 96 | 64 | 0 | 0.000000000000 | 0 |
 | 2 | 48 | 150 | 100 | -2 | -12.566370614359 | -12.566370614359 |

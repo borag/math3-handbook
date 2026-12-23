@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F2-logic/01-propositional-formulas/exercises.md
-source_hash: "6aaf0066"
+source_hash: "091b02b2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ $\varphi$, içinde yalnızca değişkenlerin, $\neg$ ve $\leftrightarrow$ sembol
 
 ::: exercise exr:plf-post {level=4 source=post1921}
 Emil Post, *Principia Mathematica* kitabının önerme kısmını inceledi. Bu kısmın formülleri $\neg$ ve $\vee$ kullanır ve $\varphi \to \psi$, $\neg \varphi \vee \psi$ için bir kısaltmadır. Teoremler, beş aksiyomdan iki kuralla türetilen formüllerdir. Aksiyomlar şunlardır:
-$$ (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \quad (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . $$
+$$ \begin{gathered} (p \vee p) \to p, \quad q \to (p \vee q), \quad (p \vee q) \to (q \vee p), \\ (p \vee (q \vee r)) \to (q \vee (p \vee r)), \quad (q \to r) \to ((p \vee q) \to (p \vee r)) . \end{gathered} $$
 Kurallar yerine koyma ($\varphi$ formülünden $\varphi[\psi/p]$ türetilir) ve modus ponens'tir ($\varphi$ ve $\varphi \to \psi$ formüllerinden $\psi$ türetilir).
 
 1. Her aksiyomun bir totoloji olduğunu ispatlayın.

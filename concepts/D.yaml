@@ -221,11 +221,11 @@
 - id: derangement
   term:
     en: derangement
-    vi: hoán vị không điểm cố định
+    vi: hoán vị không điểm bất động
     tr: düzensiz sıralama
   forms:
     en: [derangements]
-    vi: [các hoán vị không điểm cố định]
+    vi: [các hoán vị không điểm bất động]
   home: D1/05-inclusion-exclusion/03-derangements
   prerequisites: [permutation, inclusion-exclusion]
   mathlib: derangements
@@ -5061,11 +5061,11 @@
 - id: strictly-balanced-graph
   term:
     en: strictly balanced graph
-    vi: đồ thị cân bằng chặt
+    vi: đồ thị cân bằng ngặt
     tr: kesin dengeli çizge
   forms:
     en: [strictly balanced graphs]
-    vi: [các đồ thị cân bằng chặt]
+    vi: [các đồ thị cân bằng ngặt]
     tr: [kesin dengeli çizgeler]
   home: D4/04-random-graphs/03-gnp-subgraphs
   prerequisites: [balanced-graph]
@@ -5195,11 +5195,11 @@
 - id: certifiable-function
   term:
     en: certifiable function
-    vi: hàm có chứng nhận
+    vi: hàm có chứng chỉ
     tr: sertifikalanabilir fonksiyon
   forms:
     en: [certifiable functions]
-    vi: [các hàm có chứng nhận]
+    vi: [các hàm có chứng chỉ]
     tr: [sertifikalanabilir fonksiyonlar]
   home: D4/07-exposure-martingales/05-expo-talagrand
   prerequisites: [talagrand-inequality, median]
@@ -6147,11 +6147,11 @@
 - id: error-evaluator-polynomial
   term:
     en: error evaluator polynomial
-    vi: đa thức định giá lỗi
+    vi: đa thức tính giá trị lỗi
     tr: hata değeri polinomu
   forms:
     en: [error evaluator polynomials, error evaluator]
-    vi: [các đa thức định giá lỗi]
+    vi: [các đa thức tính giá trị lỗi]
     tr: [hata değeri polinomları]
   home: D5/08-berlekamp-welch/03-bwd-syndromes
   prerequisites: [error-locator-polynomial]

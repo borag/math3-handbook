@@ -1,7 +1,7 @@
 ---
 title: "Π-tipleri"
 source: content/F7-type-theory/07-dependent-types/02-dept-pi.md
-source_hash: "842a2883"
+source_hash: "1a53a24f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bağımlı tiplerde bir tip değişkenler içerebilir. Bu yüzden $\Gamma \vdash
 
 ::: definition def:dept-pi (Π-tipi)
 $\Gamma \vdash A : \mathrm{Type}$ olsun ve $B$, $\Gamma, x : A$ bağlamında bir tip olsun. **Π-tipi** (Π-type) $\Pi x{:}A.B$, her $a : A$ elemanını $B[x := a]$ tipinden bir terime gönderen fonksiyonların tipidir. Oluşum, giriş ve eleme kuralları şunlardır:
-$$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \\[8pt] \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} \end{gathered} $$
 Hesaplama kuralı ise β-kuralı $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$ olur. $x$ değişkeni $B$ içinde ve $b$ içinde bağlıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Küme cebirinin yasaları
 source: content/F1-proofs/04-sets/04-set-algebra.md
-source_hash: "eec03e68"
+source_hash: "25a96f60"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $A$, $B$ ve $C$ birer küme olsun. O zaman:
 
 ::: proof
 Madde 2'nin ilk yasasını ispatlayalım. Diğerleri, mantığın karşılık gelen yasalarından aynı biçimde çıkar. Her $x$ için
-$$ x \in (A \cup B) \cup C \iff (x \in A \text{ veya } x \in B) \text{ veya } x \in C \iff x \in A \text{ veya } (x \in B \text{ veya } x \in C) \iff x \in A \cup (B \cup C) . $$
+$$ \begin{aligned} x \in (A \cup B) \cup C &\iff (x \in A \text{ veya } x \in B) \text{ veya } x \in C \\ &\iff x \in A \text{ veya } (x \in B \text{ veya } x \in C) \\ &\iff x \in A \cup (B \cup C) . \end{aligned} $$
 İlk ve son adım, iki kez kullanılan birleşim tanımıdır. Ortadaki adım, Bölüm 1'deki $(P \lor Q) \lor R \iff P \lor (Q \lor R)$ yasasıdır. Demek ki iki kümenin elemanları aynıdır ve kümeler eşittir.
 :::
 

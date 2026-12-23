@@ -1,7 +1,7 @@
 ---
 title: "Kenarlar"
 source: content/C6-signal-processing/08-image-processing/03-imgp-edges.md
-source_hash: "3e58a4ca"
+source_hash: "4acb5b38"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Görüntüde standart sapması $\sigma$ olan beyaz gürültü olsun. O zaman mer
 $$ \int_{\mathbb{R}^2} \Big( \frac{\partial G_s}{\partial x} \Big)^2 dx \, dy = \int_{\mathbb{R}^2} \frac{x^2}{s^4} \, G_s^2 \, dx \, dy = \frac{1}{8\pi s^4} . $$ {#eq:imgp-derivative-noise}
 Demek ki gürültü yaklaşık $\frac{\sigma}{s^2 \sqrt{8\pi}}$'ye iner. $s = 2$ için bu $0.0499 \, \sigma$'dır, ızgaradaki filtrede ise $0.0470 \, \sigma$'dır. Bir kenarın eğimi de azalır, ama daha yavaş.
 
-::: proposition prop:imgp-edge (Yumuşatılmış bir basamak)
+::: proposition prop:imgp-edge (Yumuşatılmış bir basamak) {lean="none: the gradient of a smoothed step needs the convolution of a half plane indicator with the Gaussian and its derivative, which has no short proof from Mathlib"}
 $\nu \in \mathbb{R}^2$ bir birim vektör, $d \in \mathbb{R}$ ve $A > 0$ olsun. $\langle x, \nu \rangle > d$ olan yerde $f(x) = b + A$, başka yerlerde $f(x) = b$ olsun. O zaman $u = G_s * f$ için şu geçerlidir:
 $$ \nabla u(x) = \frac{A}{s \sqrt{2\pi}} \, e^{-r^2/(2s^2)} \, \nu , \qquad \Delta u(x) = -\frac{A \, r}{s^3 \sqrt{2\pi}} \, e^{-r^2/(2s^2)} , \qquad r = \langle x, \nu \rangle - d . $$ {#eq:imgp-edge}
 Demek ki $|\nabla u|$ tam olarak $r = 0$ kenar doğrusu üzerinde en büyüktür, gradyan kenara dik yönde parlak tarafa doğru bakar ve Laplasyen bu doğru üzerinde işaret değiştirir.

@@ -1,7 +1,7 @@
 ---
 title: "Taşınmış pencerelerin çatıları"
 source: content/C6-signal-processing/06-time-frequency/05-tfrq-gabor.md
-source_hash: "6e74a291"
+source_hash: "9f8983c4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $\sigma = \frac{1}{2\sqrt\pi}$ olan $g_\sigma$ Gauss pencereli bir Gabor sistemi
 
 Desteği sınırlı olan pencereler için çatı operatörünü tam olarak hesaplayabiliriz.
 
-::: theorem thm:tfrq-painless (Desteği kısa olan pencereler)
+::: theorem thm:tfrq-painless (Desteği kısa olan pencereler) {lean="none: the painless Gabor expansion needs the Fourier series of a function on an interval of length 1/b and Parseval on L^2 of the line, which Mathlib does not combine"}
 $a, b > 0$ olsun, $g$ sınırlı ve ölçülebilir olsun ve uzunluğu $\frac1b$ olan bir aralığın dışında $g = 0$ olsun. $G(t) = \sum_{n \in \mathbb{Z}} |g(t - na)|^2$ alın. O zaman her $f \in L^2(\mathbb{R})$ için şu geçerlidir:
 $$ \sum_{n, m \in \mathbb{Z}} |\langle g_{na, mb}, f \rangle|^2 = \frac1b \int_{\mathbb{R}} G(t) \, |f(t)|^2 \, dt . $$ {#eq:tfrq-painless}
 Demek ki Gabor sistemi, ancak ve ancak hemen her yerde $bA \le G \le bB$ ise sınırları $A$, $B$ olan bir çatıdır. Bu durumda $\Phi^* \Phi$, $\frac1b G$ ile çarpmadır ve dual çatı, $\tilde g = b \, \frac gG$'nin aynı adımlı Gabor sistemidir.
@@ -46,7 +46,7 @@ $$ G(t) = \cos^2 \pi t + \cos^2 \pi \big( t - \tfrac12 \big) = \cos^2 \pi t + \s
 Demek ki $e^{2\pi i m t} g(t - \frac n2)$ fonksiyonları $A = 1$ olan bir sıkı çatı oluşturur. Her birinin normunun karesi $\int \cos^2 \pi t \, dt = \frac12$'dir. Pencere süreklidir, $\hat g(\xi) = \frac{2 \cos \pi \xi}{\pi (1 - 4\xi^2)}$'dir ve iki yayılım da sonludur: $\Delta(g) = 0.1808$ ve $\Delta(\hat g) = \frac12$. Çarpımları olan $0.0904$, $\frac{1}{4\pi} = 0.0796$ sınırına yakındır. Bedeli bir fazlalıktır: $ab = \frac12$'dir, dolayısıyla alanı $1$ olan her hücre için iki atom vardır.
 :::
 
-::: proposition prop:tfrq-smooth-tight (Pürüzsüz sıkı çatılar)
+::: proposition prop:tfrq-smooth-tight (Pürüzsüz sıkı çatılar) {lean="none: the existence of a smooth window with compact support and a tight Gabor frame needs smooth partitions of unity for the sum of squares, which has no short proof from Mathlib"}
 $a, b > 0$ ve $ab < 1$ olsun. $a$, $b$ adımlı Gabor sistemi bir sıkı çatı olan, sonsuz kez türevlenebilen ve kompakt destekli bir $g$ penceresi vardır.
 :::
 

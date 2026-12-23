@@ -1,7 +1,7 @@
 ---
 title: "Sıfır olan momentler"
 source: content/C6-signal-processing/07-wavelets/06-wvlt-moments.md
-source_hash: "c7eea248"
+source_hash: "73f660ac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{şu değerler için: 
 
 O zaman $\psi$, derecesi $p$'den küçük olan her polinoma ortogonaldir, her $\psi_{j, k}$ de öyle. Haar dalgacığının bir tane sıfır olan momenti vardır, çünkü birinci momenti $\int x \, \psi(x) \, dx = -\frac14$'tür.
 
-::: proposition prop:wvlt-strang-fix (Momentler, sıfırlar ve polinomlar)
+::: proposition prop:wvlt-strang-fix (Momentler, sıfırlar ve polinomlar) {lean="none: the equivalence of vanishing moments, zeros of m_0 and the reproduction of polynomials needs the Strang-Fix theory on L^2 of the line, which Mathlib does not have"}
 $p \ge 1$ için şunlar denktir.
 
 1. $\psi$ dalgacığının $p$ tane sıfır olan momenti vardır.
@@ -48,7 +48,7 @@ $p = 1$ için @eq:wvlt-constant-sums denklemi $\sum_k \varphi(x - k) = 1$ olduğ
 
 @def:mcont-holder gereğince $|f(x) - f(y)| \le K |x - y|^\alpha$ ise bir fonksiyon, $\alpha \le 1$ mertebesinden Hölder'dir. $\alpha > 1$ için $m$, $\alpha$'dan küçük olan en büyük tam sayı olsun. $f$'nin $m$ sürekli türevi varsa ve $f^{(m)}$, $K$ sabitiyle $\alpha - m$ mertebesinden Hölder ise $f$'ye, $K$ sabitiyle $\alpha$ *mertebesinden Hölder* deriz. $\alpha = 2$ için, $|f''| \le K$ ise bu geçerlidir.
 
-::: theorem thm:wvlt-decay (Katsayıların büyüklüğü)
+::: theorem thm:wvlt-decay (Katsayıların büyüklüğü) {lean="none: the decay of wavelet coefficients of Holder functions needs the vanishing moments and the decay of the wavelet, with a Taylor bound that has no short proof from Mathlib"}
 $\psi$'nin $p$ tane sıfır olan momenti olsun ve $f$, $\mathbb{R}$ üzerinde, $K$ sabitiyle, $\alpha \le p$ mertebesinden Hölder olsun. O zaman bütün $j$ ve $k$ için şu geçerlidir:
 $$ |\langle \psi_{j, k}, f \rangle| \le C \, 2^{-j(\alpha + 1/2)} , \qquad C = K \int_{\mathbb{R}} |y|^\alpha \, |\psi(y)| \, dy . $$ {#eq:wvlt-decay}
 Verilen $j$ ve $k$ için $f$'nin koşulu, $k 2^{-j}$'yi ve $\psi_{j, k}$'nin desteğini içeren en kısa aralıkta sağlaması yeter.

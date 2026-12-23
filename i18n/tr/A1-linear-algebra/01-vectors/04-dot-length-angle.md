@@ -1,7 +1,7 @@
 ---
 title: Uzunluk, açı ve iç çarpım
 source: content/A1-linear-algebra/01-vectors/04-dot-length-angle.md
-source_hash: "5946ea50"
+source_hash: "d6c21dcc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $(3, 4)$ okunun uzunluğu nedir? Bu ok, dik kenarları 3 ve 4 olan bir dik üçgenin en uzun kenarıdır, bu yüzden Pisagor teoremine göre uzunluğu $\sqrt{3^2 + 4^2} = 5$ olur. Uzayda teoremi iki kez kullanırız. @fig:arrow-in-space içindeki $\mathbf{a} = (1, 2, 2)$ oku, ayrıtları 1, 2 ve 2 olan bir kutunun köşegenidir. Kutunun tabanındaki köşegenin karesi $1^2 + 2^2 = 5$ olur ve bu köşegen dikey ayrıtla dik açıyla buluşur. Böylece $\mathbf{a}$ vektörünün uzunluğu $\sqrt{5 + 2^2} = 3$ olur.
 
 ::: figure fig:arrow-in-space {fig=a1-arrow-in-space width=0.6}
-$\mathbf{a} = (1, 2, 2)$ oku, ayrıtları 1, 2 ve 2 olan bir kutunun köşegenidir. Pisagor teoremini iki kez kullanmak uzunluğunu 3 olarak verir.
+$\mathbf{a} = (1, 2, 2)$ oku, ayrıtları 1, 2 ve 2 olan bir kutunun köşegenidir. Kesikli çizgiler, kutunun kenarları 1 ve 2 olan bir dikdörtgen biçimindeki tabanını, tabanın köşegenini ve $\mathbf{a}$'nın ucuna kadar çıkan 2 uzunluğundaki düşey ayrıtı gösterir. Pisagor teoremini iki kez kullanmak uzunluğunu 3 olarak verir.
 :::
 
 Her durumda uzunluğun karesi, elemanların karelerinin toplamıdır. Bu toplam, iki vektörün, bu kısmın konusu olan çarpımının $\mathbf{u} = \mathbf{v}$ durumudur.

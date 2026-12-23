@@ -1,7 +1,7 @@
 ---
 title: "Yeniden denklemler"
 source: content/T2-algebraic-number-theory/06-class-group/05-fcls-equations.md
-source_hash: "c06ce937"
+source_hash: "2f82d414"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ biçiminde yazarız; kitapların büyük kısmı da böyle yapar. Demek ki burad
 
 ## Teorem
 
-::: theorem thm:fcls-cubes ($x^2 + d = y^3$ denklemi)
+::: theorem thm:fcls-cubes ($x^2 + d = y^3$ denklemi) {lean="none: the equation x squared plus d equals y cubed needs the factorization of ideals in an imaginary quadratic field whose class number is prime to 3 and a case analysis, which Mathlib does not have"}
 $d > 1$ karesiz ve $d \not\equiv 3 \pmod 4$ olsun ve $K = \mathbb{Q}(\sqrt{-d})$ için $3 \nmid h_K$ olsun. O zaman $x^2 + d = y^3$ denkleminin ancak ve ancak pozitif bir $a$ tam sayısı için $d = 3a^2 + 1$ ya da $d = 3a^2 - 1$ ise bir tam sayı çözümü vardır. Bu durumda tam olarak iki çözüm vardır:
 $$ x = \pm a(a^2 - 3d), \qquad y = a^2 + d . $$ {#eq:fcls-cubes-solution}
 :::
@@ -52,7 +52,7 @@ $y$ ekseni yatay çizilmiş olarak $x^2 + 13 = y^3$ ve $x^2 + 74 = y^3$ eğriler
 
 ## Program
 
-::: algorithm alg:fcls-cubes ($x^2 + d = y^3$'ün tam sayı çözümleri)
+::: algorithm alg:fcls-cubes ($x^2 + d = y^3$'ün tam sayı çözümleri) {lean="none: the algorithm rests on the theorem for x squared plus d equals y cubed, whose proof needs a factorization of ideals that Mathlib does not have"}
 Girdi: karesiz bir $d > 1$ tam sayısı. Çıktı: @eq:fcls-cubes-solution çözümlerinden $x \geq 0$ olanlar ve @thm:fcls-cubes teoreminin başka çözüm olmadığını gösterip göstermediği.
 
 ```go file=examples/T2/classgroup/classgroup.go region=cubes

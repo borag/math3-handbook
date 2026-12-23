@@ -1,7 +1,7 @@
 ---
 title: "Normlu denklemler"
 source: content/T2-algebraic-number-theory/07-unit-theorem/08-unth-norm-equations.md
-source_hash: "62f27433"
+source_hash: "08be3092"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ T1, $x^2 - dy^2 = m$'nin çözümlerini sınıflarla betimler: sonlu sayıda ç�
 
 $E_1 = \{ u \in \mathcal{O}_K^{\times} : \operatorname{N}(u) = 1 \}$ olsun. Bu, $\mathcal{O}_K^{\times}$'in, indeksi $1$ ya da $2$ olan bir alt grubudur, çünkü birimlerin normu $1$ ya da $-1$'dir (@prop:nrmd-units). $\operatorname{N}(\alpha) = m$ ve $u \in E_1$ ise $\operatorname{N}(\alpha u) = m$ olur. Demek ki $E_1$ çözümler üzerinde etki eder ve $\alpha E_1$ kümelerine *sınıflar* deriz.
 
-::: proposition prop:unth-norm-equation (Norm denklemlerinin sonlu sayıda sınıfı vardır)
+::: proposition prop:unth-norm-equation (Norm denklemlerinin sonlu sayıda sınıfı vardır) {lean="none: the finite number of classes of solutions of a norm equation needs the unit theorem together with the finiteness of the ideals of a given norm, a long proof that Mathlib does not have"}
 $m \neq 0$ bir tam sayı olsun. $\operatorname{N}(\alpha) = m$'nin $\alpha \in \mathcal{O}_K$ çözümleri sonlu sayıda $\alpha E_1$ sınıfı oluşturur. $\alpha E_1 \mapsto (\alpha)$ dönüşümü, sınıflardan, $\mathcal{O}_K$'nin normu $\lvert m\rvert$ olan ve normu $m$ olan bir üreteci bulunan ideallerine bir birebir örten dönüşümdür.
 :::
 

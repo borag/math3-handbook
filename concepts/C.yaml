@@ -2821,11 +2821,11 @@
 - id: tangent-cone
   term:
     en: tangent cone
-    vi: nón tiếp tuyến
+    vi: nón tiếp xúc
     tr: teğet koni
   forms:
     en: [tangent cones, tangent direction, tangent directions]
-    vi: [các nón tiếp tuyến, hướng tiếp tuyến, các hướng tiếp tuyến]
+    vi: [các nón tiếp xúc, hướng tiếp tuyến, các hướng tiếp tuyến]
     tr: [teğet koniler, teğet doğrultu, teğet doğrultular]
   home: C4/03-optimality-kkt/03-kkt-convex-set
   prerequisites: [convex-cone]
@@ -3738,7 +3738,7 @@
 - id: logarithmic-barrier
   term:
     en: logarithmic barrier
-    vi: hàm chắn logarit
+    vi: hàm chắn lôgarit
     tr: logaritmik engel
   forms:
     en: [log barrier, barrier method, barrier function]
@@ -4060,11 +4060,11 @@
 - id: strict-saddle-point
   term:
     en: strict saddle point
-    vi: điểm yên ngựa chặt
+    vi: điểm yên ngựa ngặt
     tr: kesin eyer noktası
   forms:
     en: [strict saddle points, strict saddle, strict saddles]
-    vi: [các điểm yên ngựa chặt]
+    vi: [các điểm yên ngựa ngặt]
     tr: [kesin eyer noktaları, kesin eyer, kesin eyerler]
   home: C4/12-nonconvex/03-ncvx-saddles
   prerequisites: [saddle-point, hessian-matrix]

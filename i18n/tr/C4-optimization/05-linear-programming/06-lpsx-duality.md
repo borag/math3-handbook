@@ -1,7 +1,7 @@
 ---
 title: Doğrusal programlar için dualite
 source: content/C4-optimization/05-linear-programming/06-lpsx-duality.md
-source_hash: "87c27b78"
+source_hash: "6f28407f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \text{maksimize edin: } \ \langle b, y \rangle \quad \text{kısıtlar:} \quad
 :::
 
 Dualde primalin her denklemi için bir değişken, primalin her değişkeni için bir kısıt vardır. Eşitsizlikli bir problem için de aynı eşleme geçerlidir. Primal ve dual
-$$ \text{minimize edin: } \langle c, x \rangle \ \text{ kısıtlar: } \ Ax \ge b , \ x \ge 0 \qquad \text{ve} \qquad \text{maksimize edin: } \langle b, y \rangle \ \text{ kısıtlar: } \ A^{\mathsf T} y \le c , \ y \ge 0 $$ {#eq:lpsx-dual-inequality}
+$$ \begin{gathered} \text{minimize edin: } \langle c, x \rangle \ \text{ kısıtlar: } \ Ax \ge b , \ x \ge 0 \\ \text{ve} \qquad \text{maksimize edin: } \langle b, y \rangle \ \text{ kısıtlar: } \ A^{\mathsf T} y \le c , \ y \ge 0 \end{gathered} $$ {#eq:lpsx-dual-inequality}
 bir çifttir, çünkü $Ax - s = b$ denkleminin artık değişkenleri matrise $-e_i$ sütunlarını ekler ve bunların $-y_i \le 0$ kısıtları $y \ge 0$ koşulunu verir. Genel olarak kurallar, minimize eden bir primal problem için şöyledir.
 
 | Primal | Dual |

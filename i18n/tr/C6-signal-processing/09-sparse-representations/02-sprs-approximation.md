@@ -1,7 +1,7 @@
 ---
 title: "İki tabanda sıçramalar"
 source: content/C6-signal-processing/09-sparse-representations/02-sprs-approximation.md
-source_hash: "25acd3f5"
+source_hash: "ff42dff4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Birçok sinyal, birkaç sıçrama dışında pürüzsüzdür. Bir resmin bir sat
 
 Bir $f \in L^2[0,1]$'in bir ortonormal tabandaki en iyi bir $f_k$ yaklaşımı, @sec:sprs-opening kısmındaki gibi, büyüklüğü en büyük olan $k$ katsayıyı tutar. Haar sistemi $L^2[0,1]$'in bir ortonormal tabanıdır (@prop:hilb-haar-complete). $\psi_{j,l}$ fonksiyonunun yüksekliği $[l 2^{-j}, (l+1) 2^{-j})$ aralığının sol yarısında $2^{j/2}$, sağ yarısında $-2^{j/2}$'dir.
 
-::: proposition prop:sprs-piecewise (Sıçramaları olan fonksiyonlar)
+::: proposition prop:sprs-piecewise (Sıçramaları olan fonksiyonlar) {lean="none: the best k-term Haar approximation of a function with jumps needs the Haar basis of L^2 of the interval as an orthonormal basis, which Mathlib does not have"}
 $f : [0,1) \to \mathbb{R}$'nin sonlu sayıda sıçraması olsun ve $f$, bunların arasındaki her aralıkta Lipschitz sürekli olsun.
 
 1. Öyle bir $C$ sabiti vardır ki $f$'nin $k$ Haar terimiyle en iyi yaklaşımının hatası her $k \ge 1$ için en çok $\frac Ck$'dir.

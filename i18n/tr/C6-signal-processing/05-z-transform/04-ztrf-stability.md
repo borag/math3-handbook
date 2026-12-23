@@ -1,7 +1,7 @@
 ---
 title: "Kökler olmadan kararlılık"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "5c7ec685"
+source_hash: "5af8be6a"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $y[n] = 1.2\, y[n-1] - 0.8\, y[n-2] + 0.3\, y[n-3] + x[n]$ özyinelemesi kararl�
 
 ## Birim çemberin içindeki kutuplar
 
-::: theorem thm:ztrf-stability (Bir özyinelemenin kararlılığı)
+::: theorem thm:ztrf-stability (Bir özyinelemenin kararlılığı) {lean="none: the stability criterion needs the impulse responses of thm:ztrf-rational and the absolute summability of polynomials times powers, which the Lean files do not state"}
 Geçmişi sıfır olan @eq:ztrf-recursion özyinelemesinin aktarım fonksiyonu, en sade biçimde $H = B/A$ olsun. Özyineleme, ancak ve ancak $H$'nin her $p \ne 0$ kutbu için $|p| < 1$ ise kararlıdır.
 :::
 

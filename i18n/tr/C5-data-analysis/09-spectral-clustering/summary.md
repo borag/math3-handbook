@@ -1,7 +1,7 @@
 ---
 title: "Özet"
 source: content/C5-data-analysis/09-spectral-clustering/summary.md
-source_hash: "98d69eb0"
+source_hash: "ff7d714d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 ## Semboller
 
 | Sembol | Anlamı | Kısım |
-| --- | --- | --- |
+| ------ | ------ | --- |
 | $W$ | bir benzerlik çizgesinin $w_{ij}$ ağırlıklarının matrisi | @sec:spc-graphs |
 | $d_i$ | i köşesinin derecesi, i'deki ağırlıkların toplamı | @sec:spc-graphs |
 | $D$ | derecelerin köşegen matrisi | @sec:spc-graphs |

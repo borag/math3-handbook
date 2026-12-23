@@ -1,7 +1,7 @@
 ---
 title: "Tutmak ve birleştirmek"
 source: content/C6-signal-processing/02-sampling/05-smpl-hold.md
-source_hash: "e8fb70fb"
+source_hash: "f147ca1c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $0$, $1$, $2$ zamanlarında $3$, $5$, $4$ örneklerini alın. Merdiven $[0, 1)$ 
 $x$, $F$ hızında bir sinyal olsun. $x$'in **sıfırıncı mertebeden tutma**sı (zero-order hold), $\frac nF \le t < \frac{n + 1}{F}$ için $Hx(t) = x[n]$ olan $Hx$ fonksiyonudur. $Lx$ fonksiyonu süreklidir, $\frac nF$ zamanlarında $x[n]$ değerlerini alır ve bunların arasında doğrusaldır.
 :::
 
-::: proposition prop:smpl-hold (Tutmanın ve doğru parçalarının çarpanları)
+::: proposition prop:smpl-hold (Tutmanın ve doğru parçalarının çarpanları) {lean="none: the Fourier transforms of the hold and line signals need the Fourier transform of a box and a triangle in sinc form, which Mathlib does not have"}
 $F > 0$ ve $x$, $\sum_n |x[n]| < \infty$ olan bir sinyal olsun. Her gerçek $\xi$ için şunlar geçerlidir:
 $$ \widehat{Hx}(\xi) = \frac1F\, e^{-\pi i \xi/F} \operatorname{sinc}\Big( \frac \xi F \Big)\, \hat x\Big( \frac{2\pi \xi}{F} \Big) \quad \text{ve} \quad \widehat{Lx}(\xi) = \frac1F \operatorname{sinc}\Big( \frac \xi F \Big)^2 \hat x\Big( \frac{2\pi \xi}{F} \Big) . $$ {#eq:smpl-hold}
 İkinci türevi sürekli ve $|f''| \le M$ olan gerçek bir $f$ fonksiyonu için $x[n] = f(\frac nF)$ ise her $t$ için $|f(t) - Lx(t)| \le \frac{M}{8F^2}$ olur.

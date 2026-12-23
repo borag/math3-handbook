@@ -1,7 +1,7 @@
 ---
 title: "Bantlar ve düzensiz zamanlar"
 source: content/C6-signal-processing/02-sampling/08-smpl-irregular.md
-source_hash: "565672be"
+source_hash: "77ebecdc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir radyo istasyonu $910$ kHz ile $930$ kHz arasındaki frekansları kullanır. 
 
 Gerçek bir sinyalin bandı negatif frekanslarda da bulunur. Bu yüzden, dönüşümü $[-b, -a] \cup [a, b]$ dışında $0$ olan bir fonksiyona bakıyoruz. Onu $2b$'nin altında bir hızda örneklemeye **bant geçiren örnekleme** (bandpass sampling) denir.
 
-::: proposition prop:smpl-bandpass (Bant geçiren örnekleme)
+::: proposition prop:smpl-bandpass (Bant geçiren örnekleme) {lean="none: the bandpass sampling formula needs the sampling theorem for functions with a spectrum in two bands, which Mathlib does not have"}
 $0 \le a < b$ ve $B = b - a$ olsun ve $\frac aB$ bir tam sayı olsun. $f \in L^2(\mathbb{R})$ sürekli olsun ve $[-b, -a] \cup [a, b]$ dışındaki hemen her $\xi$ için $\hat f(\xi) = 0$ olsun. O zaman $F = 2B$ ve her gerçek $t$ için
 $$ f(t) = \sum_n f(n/F)\, k(t - n/F) \quad \text{şununla: } k(t) = \frac1B \big( b \operatorname{sinc}(2bt) - a \operatorname{sinc}(2at) \big) , $$ {#eq:smpl-bandpass}
 olur ve $|n| \le N$ üzerinden toplamlar $t$'ye göre düzgün yakınsar.
@@ -40,7 +40,7 @@ Bandın kenarındaki bir ton kaybolabilir. $a = mB$ için $\sin(2\pi a t)$'nin $
 
 Sürekli bir $h$ fonksiyonu için $m_j = \frac{t_j + t_{j+1}}{2}$ ve $Vh$, $m_{j-1} \le t < m_j$ için $Vh(t) = h(t_j)$ olan fonksiyon olsun. $P_W$, $[-\frac W2, \frac W2]$ bandı için ideal filtre olsun (@def:smpl-prefilter).
 
-::: theorem thm:smpl-irregular (Düzensiz örnekler için iterasyon)
+::: theorem thm:smpl-irregular (Düzensiz örnekler için iterasyon) {lean="none: the iteration needs the Paley-Wiener space, the projection P_W and the Wirtinger inequality for uneven samples, none of which Mathlib has in this form"}
 $f$ sürekli ve $[-\frac W2, \frac W2]$'ye bant sınırlı olsun. $\delta W < 1$ olmak üzere bütün $j$'ler için $t_{j+1} - t_j \le \delta$ olsun. $f_0 = 0$ koyun ve şöyle tanımlayın:
 $$ f_{k+1} = f_k + P_W V(f - f_k) \qquad (k \ge 0) . $$ {#eq:smpl-iteration}
 O zaman $\lVert f - f_k \rVert \le (\delta W)^k\, \lVert f \rVert$ ve her $t$ için $|f(t) - f_k(t)| \le \sqrt W\, (\delta W)^k\, \lVert f \rVert$ olur. Norm $L^2(\mathbb{R})$'ninkidir.

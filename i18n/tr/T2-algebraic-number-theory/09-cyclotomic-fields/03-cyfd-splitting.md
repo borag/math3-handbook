@@ -1,7 +1,7 @@
 ---
 title: "Asallar nasıl parçalanır"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/03-cyfd-splitting.md
-source_hash: "2a0df79d"
+source_hash: "cfa98618"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Demek ki $\mathbb{Z}[\zeta_5]$'ten gelen bir normun asal çarpanları $5$, $p \e
 
 $G = (\mathbb{Z}/n\mathbb{Z})^\times$ olsun. Galois eşlemesi gereğince $\mathbb{Q}(\zeta_n)$'nin her $E$ alt cismi $G$'nin bir $H$ alt grubuna aittir ve $\operatorname{Gal}(E/\mathbb{Q}) = G/H$ olur. $p \nmid n$ asalının $E$'deki parçalanışı bu bölüm grubunda bir hesaptır.
 
-::: proposition prop:cyfd-subfield (Bir alt cisimde parçalanış)
+::: proposition prop:cyfd-subfield (Bir alt cisimde parçalanış) {lean="none: the residue degrees in the subfield fixed by a subgroup need the decomposition group in the cyclotomic field, which Mathlib does not have"}
 $E$, $\mathbb{Q}(\zeta_n)$'nin $H$ tarafından sabit bırakılan alt cismi olsun ve $p \nmid n$ olsun. O zaman $p$'nin $E$'deki kalan sınıfı derecesi $p^j \in H$ olan en küçük $j \geq 1$'dir; burada $p$, $n$ modülündeki sınıfının yerine geçer.
 :::
 
@@ -70,7 +70,7 @@ $p$ tek sayı olsun. $(\mathbb{Z}/p\mathbb{Z})^\times$ grubu devirlidir, dolayı
 
 $d \mid p - 1$ için $H$, mertebesi $f = (p-1)/d$ olan alt grup olsun. $\eta = \sum_{h \in H}\zeta_p^h$ Gauss periyodu, derecesi $d$ olan alt cismi üretir ve eşlenikleri $H$'nin yan kümeleri üzerinden toplamlardır (A5, @prop:cycl-periods-fixed). Kummer bunları, ideal asal çarpanlarını tanımlamak için, şu nedenle kullandı.
 
-::: proposition prop:cyfd-periods (Bir asal modülünde periyotlar)
+::: proposition prop:cyfd-periods (Bir asal modülünde periyotlar) {lean="none: Mathlib does not have the congruence of Kummer for Gauss periods, and the proof is a long computation"}
 $\ell \neq p$ bir asal sayı, $f$ onun $p$ modülündeki mertebesi ve $\eta$, $f$ terimli bir Gauss periyodu olsun. $\mathbb{Q}(\zeta_p)$'nin $\ell$'nin üstündeki her $\mathfrak{P}$ asalı için $\eta \equiv u \pmod{\mathfrak{P}}$ olan bir $u$ tam sayısı vardır.
 :::
 

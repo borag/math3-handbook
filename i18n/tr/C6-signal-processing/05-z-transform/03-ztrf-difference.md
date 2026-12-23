@@ -1,7 +1,7 @@
 ---
 title: "Fark denklemleri"
 source: content/C6-signal-processing/05-z-transform/03-ztrf-difference.md
-source_hash: "d96f23fc"
+source_hash: "3d4dfbf0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $A$ da $B$ de $w = \frac1z$'nin polinomlarıdır. $b_M \ne 0$ ise, $a_N \ne 0$ y
 $$ A(z) = \prod_{i=1}^{\ell} \Big( 1 - \frac{p_i}{z} \Big)^{m_i} , \qquad m_1 + \dots + m_\ell = N , $$ {#eq:ztrf-factored}
 burada $p_i \ne 0$ sayıları birbirinden farklıdır. Bir kutbu her zaman, $A$'nın $w$'deki $\frac{1}{p_i}$ sıfırıyla değil, $z$ düzlemindeki $p_i$ yeriyle adlandırırız.
 
-::: theorem thm:ztrf-rational (Özyinelemelerin darbe yanıtları)
+::: theorem thm:ztrf-rational (Özyinelemelerin darbe yanıtları) {lean="none: the impulse responses of a recursion as sums of polynomials times powers of the poles need partial fractions for rational functions, which Mathlib does not have in this form"}
 $H = B/A$, @eq:ztrf-factored içindeki $A$ ile, en sade biçimde olsun ve $h$, geçmişi sıfır olan @eq:ztrf-recursion özyinelemesinin darbe yanıtı olsun.
 
 (a) $q_i$'nin derecesi tam olarak $m_i - 1$ olmak üzere, öyle $q_1, \dots, q_\ell$ polinomları vardır ki şu geçerlidir:

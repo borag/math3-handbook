@@ -1,7 +1,7 @@
 ---
 title: "İndeks p'ye bölündüğünde"
 source: content/T2-algebraic-number-theory/04-ramification/04-ramk-dedekind-criterion.md
-source_hash: "86e4002e"
+source_hash: "ea34d400"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gösterimi koruyoruz: $f(x)$, $a \in \mathcal{O}_K$'nin minimal polinomudur, $K 
 $$ f(x) = h_1(x)^{e_1} \cdots h_r(x)^{e_r} + p\,u(x) , $$ {#eq:ramk-criterion-setup}
 burada $h_i(x)$'ler katsayıları tam sayı olan monik polinomlardır ve $\bar h_i(x)$ indirgemeleri indirgenemez ve birbirinden farklıdır.
 
-::: theorem thm:ramk-criterion (Dedekind ölçütü)
+::: theorem thm:ramk-criterion (Dedekind ölçütü) {lean="none: Mathlib does not have the criterion of Dedekind in this form, and the proof is a long computation with polynomials over the field with p elements"}
 $p$ asalı $[\mathcal{O}_K : \mathbb{Z}[a]]$ indeksini ancak ve ancak bir $i$ için hem $e_i \geq 2$ ise hem de $\mathbb{F}_p[x]$ içinde $\bar h_i(x)$, $\bar u(x)$'i bölüyorsa böler.
 :::
 
@@ -49,7 +49,7 @@ $a$, $x^3 - x^2 - 2x - 8$'in bir kökü ve $K = \mathbb{Q}(a)$ olsun. @ex:nrmd-d
 $$ x^3 - x^2 - 2x - 8 = x^2(x + 1) + 2(-x^2 - x - 4) , $$
 olur; burada $x$, $x^2 + x$'i böler. Demek ki $2$'yi $a$ ile çarpanlarına ayıramayız. Doğrudan $\mathcal{O}_K$ içinde hesap yapıyoruz.
 
-::: proposition prop:ramk-no-power-basis (Dedekind'in kübik cismi)
+::: proposition prop:ramk-no-power-basis (Dedekind'in kübik cismi) {lean="none: the cubic field of Dedekind needs explicit computations of its integers and of the splitting of 2, which Mathlib does not have"}
 $K$ yukarıdaki cisim olsun.
 
 1. $2$ asalı $K$'de tam parçalanır.

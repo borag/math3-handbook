@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/C4-optimization/06-gradient-descent/solutions.md
-source_hash: "4f47e3f7"
+source_hash: "9ca5bdeb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -157,7 +157,7 @@ $653$ sayısı `TestFixedKappa100` testindeki sayıdır. Sınır, $f$ için her 
 
 ::: solution exr:gdes-hilbert
 $H$ matrisinin en büyük ve en küçük tekil değerleri $1.7519$ ve $1.09 \cdot 10^{-13}$'tür. Gürültünün göreli büyüklüğü $\lVert e \rVert / \lVert H \bar x \rVert = 0.01$ olur. @eq:gdes-filter filtre çarpanlarıyla $\lVert x_k - \bar x \rVert$ hatası şöyledir:
-$$ \sqrt{10} \approx 3.16 \ (k = 0) , \quad 1.23 \ (10) , \quad 0.542 \ (100) , \quad 0.339 \ (1000) , \quad 0.321 \ (10^4) , \quad 1.16 \ (10^5) , \quad 4.77 \ (10^6) . $$
+$$ \begin{gathered} \sqrt{10} \approx 3.16 \ (k = 0) , \quad 1.23 \ (10) , \quad 0.542 \ (100) , \quad 0.339 \ (1000) , \\ 0.321 \ (10^4) , \quad 1.16 \ (10^5) , \quad 4.77 \ (10^6) . \end{gathered} $$
 En küçük hata $k = 2949$ için $0.191$'dir; `TestSemiconvergence` aynı sayıları kontrol eder. $\sigma_i$ değerinin filtre çarpanı, $k \sigma_i^2 / L \gg 1$ olduğunda $1$'e yakındır, ondan önce $k \sigma_i^2 / L$'ye yakındır. $k$ büyüdükçe yineleme önce $\bar x$ vektörünün büyük tekil değerler doğrultusundaki bileşenlerine uyar. Sonra gürültünün $\sigma_i$ ile bölündüğü küçük tekil değerlere ulaşır. $k \to \infty$ limiti, hatası yaklaşık $2.9 \cdot 10^{11}$ olan en küçük kareler çözümü $H^{-1} b$'dir. $k = 3000$ civarında durmak bir düzenlileştirmedir ve parametresi adım sayısıdır.
 :::
 

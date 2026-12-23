@@ -1,7 +1,7 @@
 ---
 title: Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "cf356cc1"
+source_hash: "5ea04c8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ olur ve çözüm $e^{h} y_n$ verir. $A \mathbf{1} = c$ ile, 3. mertebe $b^{\math
 
 ::: proof
 Burada $c = (0, \frac{1}{2}, \frac{1}{2}, 1)$ ve $b = (\frac{1}{6}, \frac{1}{3}, \frac{1}{3}, \frac{1}{6})$'dır. $A c$ vektörünün elemanları $(A c)_i = \sum_j a_{ij} c_j$'dir, yani $(0, 0, \frac{1}{4}, \frac{1}{2})$. Aynı biçimde $A c^{2} = (0, 0, \frac{1}{8}, \frac{1}{4})$ ve $A A c = (0, 0, 0, \frac{1}{4})$'tür. Şimdi @eq:osm-order-conditions koşullarını kontrol edelim:
-$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \quad b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \\ \textstyle \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \quad b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
+$$ \begin{gathered} \textstyle \sum b_i = 1, \quad \sum b_i c_i = \frac{1}{6} + \frac{1}{6} + \frac{1}{6} = \frac{1}{2}, \quad \sum b_i c_i^{2} = \frac{1}{12} + \frac{1}{12} + \frac{1}{6} = \frac{1}{3}, \\ \textstyle b^{\mathsf T} A c = \frac{1}{12} + \frac{1}{12} = \frac{1}{6}, \quad \sum b_i c_i^{3} = \frac{1}{24} + \frac{1}{24} + \frac{1}{6} = \frac{1}{4}, \quad \sum b_i c_i (A c)_i = \frac{1}{24} + \frac{1}{12} = \frac{1}{8}, \\ \textstyle b^{\mathsf T} A c^{2} = \frac{1}{24} + \frac{1}{24} = \frac{1}{12}, \quad b^{\mathsf T} A A c = \frac{1}{24} . \end{gathered} $$
 Sekiz koşulun hepsi sağlanır, dolayısıyla @thm:osm-order-conditions gereğince mertebe en az 4'tür. $y' = y$ için adım, $y_n$'yi $1 + h + \frac{1}{2} h^{2} + \frac{1}{6} h^{3} + \frac{1}{24} h^{4}$ ile çarpar; bu çarpan $e^{h}$'den $h^{5}$ teriminde ayrılır, bu yüzden mertebe tam olarak 4'tür.
 :::
 

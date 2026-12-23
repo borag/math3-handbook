@@ -1,7 +1,7 @@
 ---
 title: "Düzenli asallar"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "8702f293"
+source_hash: "4d10c250"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Demek ki Lamé'nin 2. adımı, birim çarpanı eklenince, $3$ ve $5$ üsleri iç
 
 @ex:ramk-zeta23 gereğince $2$ sayısının $\mathbb{Z}[\zeta_{23}]$'te iki asal çarpanı vardır. Şimdi ikisinin de bir üretecinin olmadığını, dolayısıyla halkanın hiçbir sayısının normunun $2^{11}$ olmadığını gösteriyoruz.
 
-::: proposition prop:cyfd-twenty-three (Tek türlü çarpanlama geçersizdir)
+::: proposition prop:cyfd-twenty-three (Tek türlü çarpanlama geçersizdir) {lean="none: the proof computes the ideals over 2 in the field of the 23rd roots of unity explicitly, which Mathlib does not do"}
 $\mathbb{Z}[\zeta_{23}]$'te $2$'nin üstündeki iki asal esas değildir ve sınıflarının mertebesi $3$'tür. Demek ki $\mathbb{Z}[\zeta_{23}]$'te tek türlü çarpanlama geçerli değildir.
 :::
 

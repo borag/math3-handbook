@@ -1,7 +1,7 @@
 ---
 title: "Kuvvet serileri ve bir denklem"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/05-padl-series.md
-source_hash: "bf75ee52"
+source_hash: "285780b1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Seri yakınsarsa kısmi toplamların $a_n$ farkları $0$'a yakınsar. Tersine, $
 
 Harmonik seri, bunun gerçek sayılar üzerinde yanlış olduğunu gösterir. Demek ki $a_n \to 0$ olan bir $a_0 + a_1x + a_2x^2 + \cdots$ kuvvet serisi her $x \in \mathbb{Z}_p$ için yakınsar. Düzgün yakınsar, dolayısıyla $\mathbb{Z}_p$ üzerinde sürekli bir fonksiyondur. Kaç sıfırı olabilir? Derecesi $N$ olan bir polinomun en çok $N$ sıfırı vardır. Bir kuvvet serisi için derecenin yerini en büyük katsayılar alır.
 
-::: theorem thm:padl-strassmann (Strassmann)
+::: theorem thm:padl-strassmann (Strassmann) {lean="none: Mathlib does not have the theorem of Strassmann, whose proof needs Weierstrass preparation for power series"}
 $a_n \in \mathbb{Q}_p$, $a_n \to 0$ ve $a_n$'lerin hepsi birden $0$ olmamak üzere $f(x) = a_0 + a_1x + a_2x^2 + \cdots$ olsun. $N$, $\lvert a_N \rvert_p = \max_n \lvert a_n \rvert_p$ olan son indis olsun. O zaman $f(x)$'in $\mathbb{Z}_p$'de en çok $N$ sıfırı vardır.
 :::
 
@@ -44,7 +44,7 @@ Demek ki $\mathbb{Z}_p$'de sonsuz sayıda sıfırı olan bir kuvvet serisi $0$'d
 
 $1, 9, 25, 121$ ve $32\,761 = 181^2$ sayıları karedir ve her biri $2$'nin bir kuvvetinden $7$ eksiktir. Başkaları var mıdır?
 
-::: theorem thm:padl-nagell (Ramanujan ve Nagell)
+::: theorem thm:padl-nagell (Ramanujan ve Nagell) {lean="none: the proof uses the theorem of Strassmann, which Mathlib does not have"}
 $x^2 + 7 = 2^n$ denkleminin tam olarak $n = 3, 4, 5, 7, 15$ için, $x$ ve $n$ tam sayı olmak üzere, bir çözümü vardır. Çözümler için $\lvert x \rvert = 1, 3, 5, 11, 181$'dir.
 :::
 

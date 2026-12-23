@@ -1,7 +1,7 @@
 ---
 title: "Temel bileşenlerin kararlılığı"
 source: content/C5-data-analysis/03-pca/05-eym-stability.md
-source_hash: "8ce4df78"
+source_hash: "f5f1b986"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

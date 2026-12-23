@@ -1,7 +1,7 @@
 ---
 title: "Elemanlar için ne korunur"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/06-idfn-elements.md
-source_hash: "b9959451"
+source_hash: "af93e7cc"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $\mathbb{Z}[\sqrt{-5}]$ içinde $6$ ve $2\alpha = 2 + 2\sqrt{-5}$ sayılarının
 
 Birimler çarpan olarak sayılmaz. Her tek türlü çarpanlama bölgesi yarı faktöriyeldir. Çarpanların sayısı, ayrılışın uzunluğudur.
 
-::: theorem thm:idfn-carlitz (En çok iki sınıf)
+::: theorem thm:idfn-carlitz (En çok iki sınıf) {lean="none: the theorem of Carlitz needs a full count of the irreducible factors through the class group, which Mathlib does not have"}
 $\operatorname{Cl}(K)$'nin en çok iki elemanı varsa $\mathcal{O}_K$ bir yarı faktöriyel bölgedir. Sınıf grubunun mertebesi $2$ ise ve @eq:idfn-element ayrılışında, üsleriyle birlikte sayıldığında, $a$ tane esas ve $b$ tane esas olmayan asal varsa, $\alpha$'nın her ayrılışının uzunluğu $a + b/2$'dir.
 :::
 

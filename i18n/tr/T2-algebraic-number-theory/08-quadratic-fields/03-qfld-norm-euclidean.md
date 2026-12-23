@@ -1,7 +1,7 @@
 ---
 title: "Kalanlı bölmesi olan sanal cisimler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/03-qfld-norm-euclidean.md
-source_hash: "439f1a3e"
+source_hash: "137bbb51"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $d < 0$ olsun. O zaman $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rv
 Solda $\mathbb{Q}(\sqrt{-11})$'in, sağda $\mathbb{Q}(\sqrt{-15})$'in tam sayıları, çevrelerindeki birim disklerle. Solda diskler düzlemi örter. Sağda küçük boşluklar kalır ve cismin işaretli noktası bunlardan birindedir.
 :::
 
-::: theorem thm:qfld-norm-euclidean (Norma göre Öklid olan sanal cisimler)
+::: theorem thm:qfld-norm-euclidean (Norma göre Öklid olan sanal cisimler) {lean="none: the five norm-Euclidean imaginary quadratic fields need a covering argument for each of them and a counterexample for every other field, which Mathlib does not have"}
 Bir sanal kuadratik cisim ancak ve ancak diskriminantı $-3$, $-4$, $-7$, $-8$ ya da $-11$ ise norma göre Öklid cismidir.
 :::
 

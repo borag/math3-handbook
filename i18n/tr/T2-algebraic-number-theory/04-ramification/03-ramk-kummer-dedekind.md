@@ -1,7 +1,7 @@
 ---
 title: "Bunun yerine bir polinomu çarpanlarına ayırmak"
 source: content/T2-algebraic-number-theory/04-ramification/03-ramk-kummer-dedekind.md
-source_hash: "87eaf1ee"
+source_hash: "50a8d014"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq
 
 Kondüktör, $\mathcal{O}_K$'nin bir idealidir ve $1 \in \mathcal{O}_K$ olduğundan $R$'nin içindedir. $\mathcal{O}_K$'nin $R$'nin içindeki her ideali $\mathfrak{f}$'nin içindedir. Demek ki $\mathfrak{f}$ bunların en büyüğüdür. $[\mathcal{O}_K : R]$ indeksini içerir, dolayısıyla $0$ değildir. Kuadratik bir cisimde $R = \mathbb{Z} + m\mathcal{O}_K$ için kondüktör $m\mathcal{O}_K$'dir. Sıradaki lemmanın söylediği gibi kondüktör, $R$ ile $\mathcal{O}_K$'nin farklı olduğu asalları toplar.
 
-::: lemma lem:ramk-conductor (Kondüktörden uzakta)
+::: lemma lem:ramk-conductor (Kondüktörden uzakta) {lean="none: the equivalence for the primes away from the conductor needs a localization argument that Mathlib does not have"}
 $R$, $K$'de indeksi $m = [\mathcal{O}_K : R]$ olan bir düzen ve $p$ bir asal olsun. Aşağıdakiler denktir:
 
 1. $p$, $m$'yi bölmez;
@@ -67,7 +67,7 @@ $K \subseteq L = K(a)$ cisimleri için, $\mathfrak{p}$'nin üstündeki hiçbir a
 
 ## Kuadratik cisimler
 
-::: proposition prop:ramk-quadratic (Kuadratik bir cisimde asallar)
+::: proposition prop:ramk-quadratic (Kuadratik bir cisimde asallar) {lean="none: Mathlib has no computation of the discriminant of a quadratic field and no splitting law in such a field"}
 $d \neq 0, 1$ karesiz, $K = \mathbb{Q}(\sqrt d)$ ve $p$ bir asal olsun. O zaman $p$ ancak ve ancak $d_K$'yi bölerse $K$'de dallanır. $p$, $d_K$'yi bölmüyorsa şunlar geçerlidir:
 
 1. $p$ tek sayı ise, $d$'nin $p$ modülünde bir kare olduğu durumda tam parçalanır, $d$'nin $p$ modülünde bir kare olmadığı durumda ise atıldır;
@@ -110,7 +110,7 @@ $p$'nin $5$ modülündeki mertebesi $p = 2, 3, 7$ için $4$, $p = 11$ için $1$ 
 
 Program, çarpanlara güvenebilmek için tek bir test gerektirir ve sıradaki kısım bunu ispatlar (@thm:ramk-criterion). Test, @eq:ramk-remainder içindeki $u(x)$ polinomunu kullanır.
 
-::: algorithm alg:ramk-factor (Bir asal sayının üstündeki asallar)
+::: algorithm alg:ramk-factor (Bir asal sayının üstündeki asallar) {lean="none: Mathlib has no executable factorization of polynomials over the integers modulo p"}
 Girdi: $K = \mathbb{Q}(a)$ olan bir $a$ tam sayısının $f(x)$ minimal polinomu ve bir $p$ asalı. Çıktı: @thm:ramk-kummer-dedekind teoremindeki $h_i(x), e_i$ çiftleri ya da $p$'nin $a$'nın indeksini böldüğü cevabı.
 
 ```go file=examples/T2/splitting/splitting.go region=factor

@@ -1,7 +1,7 @@
 ---
 title: Tüm çözümler
 source: content/T1-elementary-number-theory/08-pell/04-pell-all.md
-source_hash: "7d700734"
+source_hash: "bd43da7b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $x^2 - d y^2 = 1$ denkleminin, $y_1$ değeri en küçük olan $(x_1, y_1)$ pozit
 @lem:pell-sizes gereğince $\varepsilon$, $\mathbb{Z}[\sqrt d]$ içinde normu 1 olan ve 1'den büyük en küçük sayıdır. @thm:pell-from-cf gereğince, periyot uzunluğu $k$ çiftse $(x_1, y_1) = (p_{k-1}, q_{k-1})$, $k$ tek sayıysa $(p_{2k-1}, q_{2k-1})$ olur. Aşağıdaki tablo birkaç örnek verir.
 
 | $d$ | $\sqrt d$ | $k$ | $(x_1, y_1)$ |
-| --- | --- | --- | --- |
+| --- | ------ | --- | ------ |
 | 2 | $[1; \overline{2}]$ | 1 | $(3, 2)$ |
 | 3 | $[1; \overline{1, 2}]$ | 2 | $(2, 1)$ |
 | 7 | $[2; \overline{1, 1, 1, 4}]$ | 4 | $(8, 3)$ |

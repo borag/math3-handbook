@@ -1,7 +1,7 @@
 ---
 title: "Mathlib'de limitler"
 source: content/F6-category-theory/13-mathlib/04-ctml-limits.md
-source_hash: "e043b3f1"
+source_hash: "fb0882ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---

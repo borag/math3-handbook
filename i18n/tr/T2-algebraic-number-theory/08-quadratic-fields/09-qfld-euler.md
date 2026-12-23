@@ -1,7 +1,7 @@
 ---
 title: "Euler'in polinomu"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/09-qfld-euler.md
-source_hash: "2c26c606"
+source_hash: "7886ef18"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $n^2 + n + q$ değeri, $\omega = (1 + \sqrt{1 - 4q})/2$ ile $n + \omega$'nın normudur. Bir sınıra kadar bütün değerler asalsa küçük asallar bir normu bölmez, dolayısıyla atıldırlar. Küçük idealleri olmayan bir cismin az sınıfı vardır.
 
-::: theorem thm:qfld-rabinowitsch (Rabinowitsch)
+::: theorem thm:qfld-rabinowitsch (Rabinowitsch) {lean="none: the criterion of Rabinowitsch needs class number one for the discriminant 1 minus 4q and the splitting of small primes, a long proof that Mathlib does not have"}
 $q \geq 2$, $d = 1 - 4q$'nun bir temel diskriminant olduğu bir tam sayı olsun. O zaman $n^2 + n + q$, ancak ve ancak $h(d) = 1$ ise bütün $0 \leq n \leq q - 2$ tam sayıları için bir asaldır.
 :::
 
@@ -40,7 +40,7 @@ $q \geq 2$ olan ve $\lvert d \rvert < 10\,000$ aralığında sınıf sayısı $1
 
 $1 - 4q$ temel diskriminant olmak üzere, bütün $0 \leq n \leq q - 2$ için $n^2 + n + q$'nun bir asal olduğu daha büyük bir $q$ var mıdır? Teorem gereğince bu, sınıf sayısı $1$ olan başka bir cisim olup olmadığını sorar. Cevap yüz yıldan uzun sürdü ve onu ispatsız ifade ediyoruz.
 
-::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark)
+::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark) {lean="none: Mathlib does not have the theorem of Heegner, Baker and Stark"}
 Sınıf sayısı $1$ olan tam olarak dokuz sanal kuadratik cisim vardır. Bunların diskriminantları şunlardır:
 $$ -3, \ -4, \ -7, \ -8, \ -11, \ -19, \ -43, \ -67, \ -163 . $$
 :::

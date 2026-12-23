@@ -1,7 +1,7 @@
 ---
 title: Teğet demet
 source: content/G4-manifolds/02-tangent-spaces/05-tgt-tangent-bundle.md
-source_hash: "0f753c00"
+source_hash: "5ac22154"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

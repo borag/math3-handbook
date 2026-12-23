@@ -1,7 +1,7 @@
 ---
 title: Paralelkenarın özellikleri
 source: content/S16-euclidean-geometry/05-parallelograms/01-pgm-properties.md
-source_hash: "eb4a6b77"
+source_hash: "280ac9ea"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,10 +36,10 @@ Bunları toplayın ve $\angle CAD + \angle BAD$ terimlerini sadeleştirin. Sonu�
 Aksiyom 3 (b) gereği $BD$ doğru parçası $AC$ doğrusunu bir $O$ noktasında, $AC$ doğru parçası da $BD$ doğrusunu bir $O'$ noktasında keser. $AC$ ve $BD$ doğruları farklıdır, bu yüzden @thm:prf-lines-meet-once gereği tek bir noktada kesişirler. $O$ ve $O'$ ikisi de iki doğrunun üzerindedir, dolayısıyla $O = O'$ olur. Bu nokta iki köşegenin de üzerindedir. Hiçbir köşe öbür köşegenin doğrusu üzerinde olmadığından bu nokta bir köşe değildir.
 :::
 
-Bu lemma, @fig:pgm-diagonals (b) içindeki gibi çöküntülü bir dörtgen için yanlıştır. Orada $BD$ köşegeni dörtgenin dışında kalır ve $A$ ile $C$, $BD$ doğrusunun aynı yanındadır. İspatta başarısız olan adım “$C$, $\angle BAD$ açısının iç bölgesindedir” adımıdır: bu adım dışbükeylikten yararlanmıştı.
+Bu lemma, @fig:pgm-diagonals (b) içindeki gibi çöküntülü bir dörtgen için yanlıştır. Orada $AC$ köşegeni dörtgenin dışında kalır ve $B$ ile $D$, $AC$ doğrusunun aynı yanındadır. İspatta başarısız olan adımlar “$B$, $\angle CAD$ açısının iç bölgesindedir” ve “$C$, $\angle BAD$ açısının iç bölgesindedir” adımlarıdır: ikisi de dışbükeylikten yararlanmıştı. Burada bunların yerine $D$, $\angle BAC$ açısının iç bölgesindedir.
 
 ::: figure fig:pgm-diagonals {fig=s16-pgm-diagonals width=0.68}
-(a) Dışbükey bir dörtgende köşegenler, ikisinin de içinde kalan bir $O$ noktasında kesişir. (b) $D$ köşesinde çöküntüsü olan bir dörtgende $BD$ köşegeni dışarıda kalır ve $AC$ ile $BD$ doğru parçaları kesişmez.
+(a) Dışbükey bir dörtgende köşegenler, ikisinin de içinde kalan bir $O$ noktasında kesişir. (b) $D$ köşesinde çöküntüsü olan bir dörtgende $BD$ köşegeni içeride, $AC$ köşegeni (kesikli) ise dışarıda kalır. $AC$ ile $BD$ doğru parçaları kesişmez.
 :::
 
 ## Üç özellik

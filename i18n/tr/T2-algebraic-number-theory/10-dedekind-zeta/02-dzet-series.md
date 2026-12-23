@@ -1,7 +1,7 @@
 ---
 title: "Dirichlet serileri"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "b73af1bf"
+source_hash: "0c312bf9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ biçimindeki bir seriye **Dirichlet serisi** (Dirichlet series) denir.
 
 $s$'nin gerçek kısmı için $\operatorname{Re} s$ yazıyoruz. $m^{-s}$'nin mutlak değeri $m^{-\operatorname{Re} s}$'dir. Bir kuvvet serisi bir diskte yakınsar. Bir Dirichlet serisi için diskin yerini bir yarı düzlem alır ve tek bir noktadaki yakınsaklık, o noktanın sağındaki yarı düzlemin tamamında yakınsaklık verir.
 
-::: proposition prop:dzet-half-plane (Bir yarı düzlemde yakınsaklık)
+::: proposition prop:dzet-half-plane (Bir yarı düzlemde yakınsaklık) {lean="none: convergence from bounds on the signed partial sums is not in Mathlib, whose test for L-series bounds the sums of the absolute values"}
 $A(m) = a_1 + \dots + a_m$ olsun.
 
 1. Her $m \geq 1$ için $\lvert A(m) \rvert \leq Cm^b$ olan $C$ ve $b \geq 0$ gerçek sayıları olduğunu varsayın. O zaman $\sum a_mm^{-s}$ serisi $\operatorname{Re} s > b$ olan her $s$ için yakınsar. Yakınsaklık bu yarı düzlemin kompakt alt kümeleri üzerinde düzgündür ve toplam orada holomorftur.

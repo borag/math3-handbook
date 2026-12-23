@@ -1,7 +1,7 @@
 ---
 title: "Denkliklerin durduğu yer"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/08-qfld-limits.md
-source_hash: "fe369417"
+source_hash: "3351eb7c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $n = 5$ için $x^2 + ny^2$ biçimindeki asalları bir denklik verir. $n = 14$ i�
 
 ## Aynı kalanlar
 
-::: proposition prop:qfld-same-residues (Aynı cinsin formları aynı kalanları alır)
+::: proposition prop:qfld-same-residues (Aynı cinsin formları aynı kalanları alır) {lean="none: the proposition uses the genera of binary quadratic forms, which Mathlib does not have"}
 $f$ ve $g$ aynı cinste formlar ve $N \geq 1$ olsun. Her $f(x, y)$ değeri için bir $g(x_1, y_1) \equiv f(x, y) \pmod N$ değeri vardır.
 :::
 

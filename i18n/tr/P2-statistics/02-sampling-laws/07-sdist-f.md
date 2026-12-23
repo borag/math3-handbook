@@ -1,7 +1,7 @@
 ---
 title: Snedecor F dağılımı
 source: content/P2-statistics/02-sampling-laws/07-sdist-f.md
-source_hash: "0db365d7"
+source_hash: "d03e7fd9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $$ f_{m,n}(x) = \frac{(m/n)^{m/2} x^{m/2 - 1}}{2^{(m+n)/2} \Gamma(\frac m2)\Gamm
 Gama integrali $\Gamma(\frac{m+n}{2}) \, 2^{(m+n)/2} (1 + \frac mn x)^{-(m+n)/2}$ değerini verir ve $\mathrm{B}(a, b) = \frac{\Gamma(a)\Gamma(b)}{\Gamma(a + b)}$ eşitliği (@eq:cl-beta-gamma) ile @eq:sdist-f-density elde edilir.
 
 Beta dağılımı için $Y = \frac{mF}{mF + n} = \frac{U}{U + V}$ olduğunu görün. $x \mapsto y = \frac{mx}{mx + n}$ dönüşümü $(0, \infty)$ aralığından $(0, 1)$ aralığına artan ve örten bir dönüşümdür. Tersi $x = \frac nm \frac{y}{1 - y}$ ve $\frac{dx}{dy} = \frac nm \frac{1}{(1 - y)^2}$ olur. Ayrıca $1 + \frac mn x = \frac{1}{1 - y}$ olur. Böylece $Y$'nin yoğunluğu şudur:
-$$ f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} = \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} = \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , $$
+$$ \begin{aligned} f_{m,n}\Big(\frac nm \frac{y}{1 - y}\Big) \frac nm \frac{1}{(1 - y)^2} &= \frac{1}{\mathrm{B}(\frac m2, \frac n2)} \Big(\frac{y}{1 - y}\Big)^{m/2 - 1} (1 - y)^{(m+n)/2} \frac{1}{(1 - y)^2} \\ &= \frac{y^{m/2 - 1}(1 - y)^{n/2 - 1}}{\mathrm{B}(\frac m2, \frac n2)} , \end{aligned} $$
 ve bu, $\operatorname{Beta}(\frac m2, \frac n2)$ dağılımının yoğunluğudur (@def:beta-law).
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Uzun evrişimler"
 source: content/C6-signal-processing/03-discrete-fourier-transform/05-fftp-overlap.md
-source_hash: "c4ecd38a"
+source_hash: "2b2436d0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $M + 1$ katsayılı bir filtre bir sinyale $y[n] = \sum_{m=0}^{M} h[m]\, x[n - m]$ ile etki eder. Bu, örnek başına $M + 1$ çarpmaya mal olur. Sinyalin bütününün tek bir dönüşümü daha ucuz olurdu, ama bir telefon görüşmesinin henüz son örneği yoktur. Sinyali bloklara keseriz.
 
-::: proposition prop:fftp-overlap-add (Örtüştür ve topla)
+::: proposition prop:fftp-overlap-add (Örtüştür ve topla) {lean="none: the block decomposition of a convolution with the overlaps of the blocks is a bookkeeping of finite sums with no short proof from Mathlib"}
 $h$, $n < 0$ ve $n > M$ için $h[n] = 0$ olan bir filtre olsun. $x$, $n < 0$ için $x[n] = 0$ olan bir sinyal, $B \ge 1$ olsun ve şunu alın:
 $$ x_j[n] = \begin{cases} x[n] & \text{eğer } jB \le n < (j+1)B , \\ 0 & \text{aksi durumda,} \end{cases} \qquad j = 0, 1, 2, \dots $$
 

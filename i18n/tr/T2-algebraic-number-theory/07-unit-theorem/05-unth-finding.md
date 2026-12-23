@@ -1,7 +1,7 @@
 ---
 title: "Birimleri bulmak"
 source: content/T2-algebraic-number-theory/07-unit-theorem/05-unth-finding.md
-source_hash: "608ba02b"
+source_hash: "27c7bdcf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $\varepsilon$ temel birim midir? $\varepsilon_1 > 1$ temel birim olsun. O zaman 
 
 $K$, tek bir gerçek gömmesi olan bir kübik cisim olsun. $K$'ye $\mathbb{R}$'nin bir alt cismi olarak bakarız. İmza $(1, 1)$'dir, dolayısıyla $r = 1$ ve $d_K < 0$'dır. Bir $u > 1$ birimi küçükse eşlenikleri de küçüktür ve $\mathbb{Z}[u]$'nun diskriminantı küçüktür. Ama bu diskriminant $d_K$'nin bir katıdır.
 
-::: lemma lem:unth-artin (Artin sınırı)
+::: lemma lem:unth-artin (Artin sınırı) {lean="none: the bound of Artin on the discriminant through a unit is a long real estimate that Mathlib does not have"}
 $K \subset \mathbb{R}$, $d_K < 0$ olan bir kübik cisim ve $u > 1$, $K$'nin bir birimi olsun. O zaman şu geçerlidir:
 $$ \lvert d_K\rvert < 4u^3 + 24 . $$
 :::
@@ -59,7 +59,7 @@ $\mathbb{Q}(\sqrt[3]m)$ cisimleri için artık eksiksiz bir yöntemimiz vardır.
 $$ \frac{\theta(u - 2)}T < c < \frac{\theta(u + 2)}T . $$ {#eq:unth-column}
 Arama $c = 1, 2, 3, \dots$ değerlerini dolaşır ve bulduğu ilk $u > 1$ biriminde durur. Artin sınırı bu birimin temel birim olduğunu ispatlar. İlk olarak, bu cisimlerin hepsi için $\lvert d_K\rvert \geq 108$'dir. Gerçekten, $m = hk^2$ ile $\lvert d_K\rvert$, $27h^2k^2$ ya da $3h^2k^2$'dir. $hk \leq 5$ için $m$ sayısı $2, 3, 4, 5, 9$ ya da $25$'tir ve bunların hiçbiri $9$ modülünde $\pm1$ değildir. Demek ki temel birim $\varepsilon_1 > 21^{1/3} > 2.7$'dir ve onun $c$ katsayısı pozitiftir. $k \geq 2$ ile $u = \varepsilon_1^k$ ise $u > 7$ ve $\varepsilon_1 \leq \sqrt u$ olur. $u > 7$ için $\sqrt u + 2 < u - 2$'dir. O zaman @eq:unth-column gereğince $\varepsilon_1$'in katsayısı $u$'nunkinden küçüktür, dolayısıyla arama $\varepsilon_1$'de durmuş olurdu.
 
-::: algorithm alg:unth-cubic (Bir saf kübik cismin temel birimi)
+::: algorithm alg:unth-cubic (Bir saf kübik cismin temel birimi) {lean="none: the algorithm certifies the unit by the bound of Artin, which Mathlib does not have"}
 Girdi: küpsüz bir $m \geq 2$ tam sayısı. Çıktı: $\mathbb{Q}(\sqrt[3]m)$'nin $\varepsilon_1 > 1$ temel birimi. Program, adayları seçmek için kayan noktalı sayılar kullanır ve her normu tam sayılarla kontrol eder.
 
 ```go file=examples/T2/units/units.go region=cubic

@@ -1,7 +1,7 @@
 ---
 title: "Bir resmi sıkıştırmak"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "1cd3f087"
+source_hash: "1700d412"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $64$ tane $c_k c_l^{\mathsf T}$ bloğu; $k$ yukarıdan aşağıya, $l$ soldan sa
 
 Rastgele bir bloğun enerjisinin çoğunun az sayıda katsayıda olmasını istiyoruz.
 
-::: theorem thm:imgp-karhunen-loeve (Ortalamada en iyi taban)
+::: theorem thm:imgp-karhunen-loeve (Ortalamada en iyi taban) {lean="none: the best basis on average needs the Ky Fan maximum principle for the eigenvalues of a covariance matrix, which Mathlib does not have"}
 $X$, $\mathbb{R}^N$'de, ortalaması $0$ ve ikinci momentleri sonlu olan rastgele bir vektör olsun. $\Sigma$ kovaryans matrisinin özdeğerleri $\lambda_1 \ge \dots \ge \lambda_N$ ve ortonormal özvektörleri $e_1, \dots, e_N$ olsun. Her $g_1, \dots, g_N$ ortonormal tabanı ve her $k \le N$ için şu geçerlidir:
 $$ \sum_{i=1}^{k} \mathbb{E} \langle g_i, X \rangle^2 \le \lambda_1 + \dots + \lambda_k , $$ {#eq:imgp-kl}
 ve bütün $i$ için $g_i = e_i$ ise bütün $k$ için eşitlik vardır.

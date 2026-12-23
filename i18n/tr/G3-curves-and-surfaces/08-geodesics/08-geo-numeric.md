@@ -1,7 +1,7 @@
 ---
 title: Bilgisayarla jeodezikler
 source: content/G3-curves-and-surfaces/08-geodesics/08-geo-numeric.md
-source_hash: "3cf8e163"
+source_hash: "2f36c01f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Girdi: semboller, haritada $(p_1, p_2)$ ve $(q_1, q_2)$ noktaları, bir ilk tahm
 Programın `Shoot` fonksiyonu bu adımları yapar. Test, $A = 2$ ve $R = 0.8$ olan simit üzerinde $\mathbf{p} = \mathbf{x}(0, 0.3)$ noktasından $\mathbf{q} = \mathbf{x}(1.5, 2.0)$ noktasına, $400$ adım ve $\delta = 10^{-6}$ ile atış yapar. $\mathbf{w} = (1.5, 1.7)$ tahmini kötüdür ve ilk Newton adımı $(0.0147, 14.32)$ noktasına fırlar, ama yedi adımdan sonra $\mathbf{w} = (0.687829470, 3.442596155)$ değerinde durur ve jeodezik haritada $\mathbf{q}$ noktasını $6.7 \times 10^{-15}$ ile ıskalar. Uzunluğu, $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$ hızına eşittir. @fig:geo-shooting içindeki resim denemeleri ve ıskayı gösterir. Son adımlarda doğru basamak sayısı her adımda yaklaşık iki katına çıkar; Newton yöntemi basit bir kökün yakınında bunu vaat eder.
 
 ::: figure fig:geo-shooting {fig=g3-geo-shooting width=1.0}
-$A = 2$ ve $R = 0.8$ olan simit üzerinde $\mathbf{p} = \mathbf{x}(0, 0.3)$ noktasından $\mathbf{q} = \mathbf{x}(1.5, 2.0)$ noktasına atış. Solda: Newton yönteminin denediği başlangıç hızlarıyla $[0, 1]$ üzerindeki jeodezikler; ilk tahmin haritada $\mathbf{w} = \mathbf{q} - \mathbf{p}$ değeridir. Sonuncusu $\mathbf{q}$ noktasına varır. Sağda: haritadaki ıska, $10$ kuvvetleri ölçeğinde, Newton yönteminin adımına karşı. Bilgisayar, yöntemin Go programının değerinde $10^{-8}$ hassasiyetle bittiğini ve ıskanın $10^{-12}$ altında olduğunu kontrol etti.
+$A = 2$ ve $R = 0.8$ olan simit üzerinde $\mathbf{p} = \mathbf{x}(0, 0.3)$ noktasından $\mathbf{q} = \mathbf{x}(1.5, 2.0)$ noktasına atış. (a) Newton yönteminin denediği başlangıç hızlarıyla $[0, 1]$ üzerindeki jeodezikler; ilk tahmin haritada $\mathbf{w} = \mathbf{q} - \mathbf{p}$ değeridir. Sonuncusu $\mathbf{q}$ noktasına varır. (b) Haritadaki ıska, $10$ kuvvetleri ölçeğinde, Newton yönteminin adımına karşı. Bilgisayar, yöntemin Go programının değerinde $10^{-8}$ hassasiyetle bittiğini ve ıskanın $10^{-12}$ altında olduğunu kontrol etti.
 :::
 
 Atış bir jeodezik bulur, en kısa olanı değil. Simidin noktalarını sonsuz sayıda jeodezik birleştirir; bunlar tüpün ya da eksenin etrafına farklı biçimlerde dolanır ve Newton yönteminin hangisini bulacağına ilk tahmin karar verir. Tahmin kötüyse yöntem hiç yakınsamayabilir (@exr:geo-shooting-compute).

@@ -1,7 +1,7 @@
 ---
 title: Euler'in p(n) için indirgeme bağıntısı
 source: content/D2-combinatorics/05-partition-identities/04-ptid-recurrence.md
-source_hash: "a6efac83"
+source_hash: "666d6f05"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ for m := 1; m <= n; m++ {
 ```
 
 Testler `Numbers` fonksiyonunu, $n \le 1000$ için $1/(1 - q^j)$ serilerinin çarpımıyla, $n \le 30$ için de tek tek listelenmiş bölüntülerin sayısıyla karşılaştırır. Ayrıca şu değerleri kontrol eder:
-$$ p(100) = 190569292 , \quad p(200) = 3972999029388 , \quad p(1000) = 24061467864032622473692149727991 . $$
+$$ \begin{gathered} p(100) = 190569292 , \quad p(200) = 3972999029388 , \\ p(1000) = 24061467864032622473692149727991 . \end{gathered} $$
 D1, `examples/D1/partitions` içinde $p(n)$ değerini çarpımla hesapladı. O program ile bu program aynı sonucu verir ve önceki kısmın teoremi bunun nedenini açıklar.
 
 ## MacMahon'un tablosu

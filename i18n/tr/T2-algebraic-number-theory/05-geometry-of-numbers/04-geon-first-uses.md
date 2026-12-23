@@ -1,7 +1,7 @@
 ---
 title: "İlk kullanımlar"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/04-geon-first-uses.md
-source_hash: "1c68bb65"
+source_hash: "8412156f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $4 + 9 + 1 = 14$ olduğundan $r = 2$ ve $s = 3$ alın. Kafesi $z \equiv 2x + 3y$
 
 ## Doğrusal formlar
 
-::: proposition prop:geon-linear-forms (Doğrusal formlar üzerine Minkowski teoremi)
+::: proposition prop:geon-linear-forms (Doğrusal formlar üzerine Minkowski teoremi) {lean="none: the theorem of Minkowski on linear forms needs the volume of a box under a linear map and a compactness argument, which Mathlib does not package"}
 $i = 1, \dots, n$ için $L_i(x) = \sum_j a_{ij}x_j$, katsayıları gerçek olan doğrusal formlar ve $D = \det(a_{ij}) \neq 0$ olsun. $c_1, \dots, c_n$, $c_1c_2 \cdots c_n \geq \lvert D \rvert$ olan pozitif sayılar olsun. O zaman şunu sağlayan bir $x \in \mathbb{Z}^n$, $x \neq 0$ vardır:
 $$ \lvert L_1(x) \rvert \leq c_1, \qquad \lvert L_i(x) \rvert < c_i \quad (i = 2, \dots, n) . $$
 :::
@@ -45,7 +45,7 @@ Bu, **doğrusal formlar üzerine Minkowski teoremi**dir (Minkowski's theorem on 
 
 Yaklaştırma üzerine Dirichlet teoremi (T1, @prop:cfr-dirichlet) hemen çıkar. T1 onu tek bir sayı için güvercin yuvası ilkesiyle ya da sürekli kesirlerle ispatlar. Bu kısmın yöntemi birkaç sayıyı birlikte ele alır.
 
-::: corollary cor:geon-dirichlet (Birkaç sayı için Dirichlet teoremi)
+::: corollary cor:geon-dirichlet (Birkaç sayı için Dirichlet teoremi) {lean="none: the proof uses the theorem of Minkowski on linear forms, which Mathlib does not have"}
 $x_1, \dots, x_m$ gerçek sayılar ve $N \geq 1$ bir tam sayı olsun. Öyle $q, p_1, \dots, p_m$ tam sayıları vardır ki $1 \leq q \leq N^m$ ve bütün $i$'ler için $\lvert qx_i - p_i \rvert < \frac1N$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Siklotomik cisimler ve L-fonksiyonları"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/06-dzet-l-functions.md
-source_hash: "6bbc233a"
+source_hash: "9947a1dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Seri $\operatorname{Re} s > 1$ için mutlak yakınsar. Bütün $a, b$ için $\ch
 $$ L(s, \chi) = \prod_p \frac{1}{1 - \chi(p)p^{-s}} . $$ {#eq:dzet-l-euler}
 $1$ modülündeki karakter için bu, $\zeta(s)$'dir. $\chi \neq 1$ olsun. @lem:dzet-characters lemmasının 3. maddesi gereğince $\chi(a)$'nın ardışık $m$ tam sayı üzerinden toplamı $0$'dır. Demek ki $\chi(1) + \dots + \chi(N)$ toplamlarının mutlak değeri en çok $m$'dir. $b = 0$ ile @prop:dzet-half-plane gereğince seri $\operatorname{Re} s > 0$ için yakınsar ve $L(s, \chi)$ orada holomorftur. Özel olarak $L(1, \chi)$ bir sayıdır.
 
-::: theorem thm:dzet-factorization (Bir siklotomik cismin zeta fonksiyonu)
+::: theorem thm:dzet-factorization (Bir siklotomik cismin zeta fonksiyonu) {lean="none: the zeta function of a cyclotomic field as a product of L-functions needs the Euler product over the prime ideals and the splitting law, which Mathlib does not have"}
 $m \geq 1$ ve $K = \mathbb{Q}(\zeta_m)$ olsun. O zaman $\operatorname{Re} s > 1$ için
 $$ \zeta_K(s) = \prod_{\chi} L(s, \chi^*) , $$
 olur; burada $\chi$, $m$ modülündeki $\varphi(m)$ karakteri dolaşır.

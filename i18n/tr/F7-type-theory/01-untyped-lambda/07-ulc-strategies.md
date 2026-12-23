@@ -1,7 +1,7 @@
 ---
 title: Stratejiler
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "dbd6d07f"
+source_hash: "a5c34dec"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Bu teoremi burada ispatlamıyoruz. Olağan ispat, Curry'nin standartlaştırma t
 `ExampleReduce_twenty`, iki stratejiyi yirmi terim üzerinde en çok $50$ adımla çalıştırır. Tablo, normal sıranın (NO) ve uygulamalı sıranın (AO) adım sayısını ve normal biçimi verir. $50$ adım içinde normal biçim yoksa çizgi konur. Burada $B = \lambda x.\lambda y.\lambda z.x(y z)$ ve $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$ ve $I$, $K$, $S$ terimleri @sec:ulc-beta-eta içindeki gibidir.
 
 | | Terim | NO | AO | Normal biçim |
-|---|---|---|---|---|
+|---|-----------|---|---|-----------|
 | 1 | $(\lambda x.x x)((\lambda y.y)z)$ | 3 | 2 | $z z$ |
 | 2 | $(\lambda x.x((\lambda y.y)x))((\lambda z.z)w)$ | 4 | 3 | $w w$ |
 | 3 | $(\lambda x.y)\,\Omega$ | 1 | - | $y$ |

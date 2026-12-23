@@ -1,7 +1,7 @@
 ---
 title: "Bant sınırlı fonksiyonların uzayı"
 source: content/C6-signal-processing/02-sampling/03-smpl-space.md
-source_hash: "4d177040"
+source_hash: "6c68c508"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bir mikrofonun gerilimi $\frac F2$'nin üstünde tonlar içerir ve örnekleme on
 
 $\mathcal{B}_F$, $[-\frac F2, \frac F2]$'ye bant sınırlı bütün $f \in L^2(\mathbb{R})$'lerin kümesi olsun. Her zaman bunların sürekli biçimlerini alıyoruz. [[plancherel-theorem|Plancherel teoremi]] $\mathcal{B}_F$'yi, $L^2(\mathbb{R})$'de $J = [-\frac F2, \frac F2]$ dışında $0$ olan bütün fonksiyonların uzayına çevirir. O uzay kapalıdır, dolayısıyla $\mathcal{B}_F$, $L^2(\mathbb{R})$'nin kapalı bir alt uzayıdır.
 
-::: theorem thm:smpl-orthonormal (Kaydırılmış sinc fonksiyonlarının ortonormal sistemi)
+::: theorem thm:smpl-orthonormal (Kaydırılmış sinc fonksiyonlarının ortonormal sistemi) {lean="none: Mathlib has no Paley-Wiener space B_F of band-limited functions, so the complete orthonormal system of moved sinc functions has no statement there"}
 $n \in \mathbb{Z}$ için $\varphi_n(t) = \sqrt F \operatorname{sinc}(Ft - n)$ fonksiyonları $\mathcal{B}_F$'nin bir tam ortonormal sistemini oluşturur. $f \in \mathcal{B}_F$ için katsayılar örneklerdir:
 $$ \langle \varphi_n, f \rangle = \frac{1}{\sqrt F}\, f(n/F) . $$ {#eq:smpl-coefficient}
 :::
@@ -25,11 +25,11 @@ Demek ki örnekler, $f$'nin bir ortonormal sistemdeki koordinatlarıdır. Birbir
 
 ## İdeal filtre
 
-::: definition def:smpl-prefilter (Örneklemeden önceki ideal filtre)
+::: definition def:smpl-prefilter (Örneklemeden önceki ideal filtre) {lean="none: Mathlib has the Fourier transform on L^2 as an isometry, but the band projection P_F needs a cut off by an indicator inside L^2 between two transforms, which the Lean files do not define"}
 $P_F$, $f \in L^2(\mathbb{R})$'yi, dönüşümü $\hat f(\xi)\, \mathbf{1}_{[-F/2, F/2]}(\xi)$ olan fonksiyona gönderen dönüşüm olsun. $\frac F2$'nin üstündeki frekansları gidermek ya da zayıflatmak için $F$ hızındaki örneklemeden önce uygulanan bir filtreye **örtüşme önleyici filtre** (anti-aliasing filter) denir ve $P_F$ bunların ideal olanıdır.
 :::
 
-::: proposition prop:smpl-prefilter (En iyi yaklaşım ve katlanmanın bedeli)
+::: proposition prop:smpl-prefilter (En iyi yaklaşım ve katlanmanın bedeli) {lean="none: the best approximation and the folding error need the band projection P_F of def:smpl-prefilter with the Plancherel theorem on L^2, which the Lean files do not state"}
 $f \in L^2(\mathbb{R})$ olsun.
 
 1. Her $g \in \mathcal{B}_F$ için $\lVert f - g \rVert^2 = \lVert f - P_F f \rVert^2 + \lVert P_F f - g \rVert^2$. Demek ki $P_F f$, $\mathcal{B}_F$'nin $f$'ye en yakın olan biricik fonksiyonudur. Hatasının karesi, bandın dışındaki enerji olan $\int_{|\xi| > F/2} |\hat f(\xi)|^2 \, d\xi$'dir.

@@ -1018,7 +1018,7 @@
 - id: kernel-density-estimate
   term:
     en: kernel density estimate
-    vi: ước lượng mật độ hạt nhân
+    vi: ước lượng mật độ hạch
     tr: çekirdek yoğunluk kestirimi
   forms:
     en: [kernel density estimates]
@@ -2552,7 +2552,7 @@
 - id: exchangeable-sigma-algebra
   term:
     en: exchangeable σ-algebra
-    vi: σ-đại số khả hoán
+    vi: σ-đại số hoán đổi được
     tr: değiştirilebilir σ-cebir
   forms:
     en: [exchangeable event, exchangeable events]
@@ -2616,7 +2616,7 @@
 - id: law-of-iterated-logarithm
   term:
     en: law of the iterated logarithm
-    vi: luật logarit lặp
+    vi: luật lôgarit lặp
     tr: yinelenmiş logaritma yasası
   forms:
     en: [laws of the iterated logarithm]

@@ -1,7 +1,7 @@
 ---
 title: "Elle sınıf grupları"
 source: content/T2-algebraic-number-theory/06-class-group/03-fcls-by-hand.md
-source_hash: "ee516363"
+source_hash: "2ee0871d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Normu en çok $M_K$ olan idealler bütün sınıfları temsil eder. Bunlardan da
 
 ## Üreteçler ve bağıntılar
 
-::: proposition prop:fcls-generators (Sınıf grubunun üreteçleri)
+::: proposition prop:fcls-generators (Sınıf grubunun üreteçleri) {lean="none: the generators and the relations of the class group from the primes of small norm need the factorization of small ideals and a reduction of the lattice of relations, which Mathlib does not have"}
 $\mathfrak{p}_1, \dots, \mathfrak{p}_k$, $K$'nin normu en çok $M_K$ olan asalları olsun.
 
 1. $[\mathfrak{p}_1], \dots, [\mathfrak{p}_k]$ sınıfları $\operatorname{Cl}(K)$'yi üretir.

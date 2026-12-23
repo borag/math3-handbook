@@ -1,14 +1,14 @@
 ---
 title: "Ayrıntı uzayları"
 source: content/C6-signal-processing/07-wavelets/02-wvlt-mra.md
-source_hash: "a7c9ab2b"
+source_hash: "03a35268"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $V_j$, $L^2(\mathbb{R})$'de her $[k 2^{-j}, (k + 1) 2^{-j})$ aralığı üzerinde sabit olan fonksiyonların uzayı olsun. $V_j$ üzerine ortogonal izdüşüm, bu aralıklar üzerinden ortalama değerler alır. $j$, $1$ arttığında uzay büyür ve $V_j$'den $V_{j + 1}$'e adım bir ölçeğin ayrıntılarını ekler (@fig:wvlt-spaces). Mallat ve Meyer, bu uzayların birkaç özelliğinin bir teori için yettiğini gördü.
 
-::: definition def:wvlt-mra (Çok çözünürlüklü analiz)
+::: definition def:wvlt-mra (Çok çözünürlüklü analiz) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line as maps on the closed subspaces, so a multiresolution analysis has no short definition there"}
 Şu dört özelliği olan, $j \in \mathbb{Z}$ ile indislenmiş $V_j \subseteq L^2(\mathbb{R})$ kapalı alt uzaylarının bir ailesine **çok çözünürlüklü analiz** (multiresolution analysis) denir.
 
 1. Her $j$ için $V_j \subseteq V_{j + 1}$'dir.
@@ -39,7 +39,7 @@ $$ m_0(\omega) = \frac{1}{\sqrt2} \, \hat h(\omega) = \frac{1}{\sqrt2} \sum_n h[
 Ötelemeler ve ölçek değişiklikleri için olan kurallar gereğince (@prop:ftr-rules) $\varphi(2x - n)$'nin dönüşümü $\frac12 e^{-i\pi n \xi} \hat\varphi(\frac\xi2)$'dir. Kurallar $L^2(\mathbb{R})$ üzerinde de geçerlidir, çünkü @eq:plch-rules için olduğu gibi, iki taraf da $L^2$'de $\varphi$'ye sürekli olarak bağlıdır. Demek ki @eq:wvlt-refinement bir çarpım olur:
 $$ \hat\varphi(\xi) = m_0(\pi\xi) \, \hat\varphi\big( \tfrac\xi2 \big) . $$ {#eq:wvlt-refinement-hat}
 
-::: proposition prop:wvlt-refinement (Ortonormal ötelemeler)
+::: proposition prop:wvlt-refinement (Ortonormal ötelemeler) {lean="none: the orthonormal translates and the refinement equation need the periodization of the Fourier transform on L^2 and the dilation operator, which Mathlib does not have"}
 $\varphi \in L^2(\mathbb{R})$ olsun.
 
 1. $k \in \mathbb{Z}$ olmak üzere $\varphi(x - k)$ ötelemeleri ancak ve ancak şu koşulda ortonormaldir:

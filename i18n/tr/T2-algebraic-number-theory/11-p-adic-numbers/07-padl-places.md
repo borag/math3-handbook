@@ -1,7 +1,7 @@
 ---
 title: "Bir sayı cisminin yerleri"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/07-padl-places.md
-source_hash: "d23a1af7"
+source_hash: "e10d1892"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $K$ üzerinde Arşimetçi olmayan bir mutlak değerdir. $K_{\mathfrak{p}}$ tamla
 
 $x \in \mathbb{Q}$ için $v_{\mathfrak{p}}(x) = e\,v_p(x)$ ve $\operatorname{N}\mathfrak{p} = p^f$'dir, dolayısıyla $\lvert x \rvert_{\mathfrak{p}} = \lvert x \rvert_p^{ef}$ olur. Dolayısıyla $\mathbb{Q}$'nun $K_{\mathfrak{p}}$'deki kapanışı $\mathbb{Q}_p$'dir.
 
-::: theorem thm:padl-local-degree (Yerel derece)
+::: theorem thm:padl-local-degree (Yerel derece) {lean="none: the local degree as e times f needs the completion at a prime as a field extension of the p-adic numbers, and Mathlib has the adic completion but not this degree"}
 $K_{\mathfrak{p}}$ cismi, $\mathbb{Q}_p$'nin derecesi $ef$ olan bir genişlemesidir. $\mathcal{O}_{\mathfrak{p}}$ halkası, rankı $ef$ olan bir serbest $\mathbb{Z}_p$-modüldür ve $\mathbb{Z}_p$'nin $K_{\mathfrak{p}}$'deki tam kapanışıdır.
 :::
 
@@ -34,7 +34,7 @@ $K_{\mathfrak{p}}$ cismi, $\mathbb{Q}_p$'nin derecesi $ef$ olan bir genişlemesi
 
 Kummer ve Dedekind'in teoremi bir polinomu $p$ modülünde çarpanlarına ayırır ve indeksi bölen asalları dışarıda bırakır. $\mathbb{Q}_p$ üzerinde hiçbir istisna yoktur.
 
-::: theorem thm:padl-factors (Çarpanlar olarak asallar)
+::: theorem thm:padl-factors (Çarpanlar olarak asallar) {lean="none: the proof uses the formula for the local degree, which Mathlib does not have"}
 $K = \mathbb{Q}(a)$, $h(x)$, $a$'nın $\mathbb{Q}$ üzerindeki minimal polinomu ve $p$ bir asal sayı olsun. $K$'nin $p$'nin üstündeki her $\mathfrak{p}$ asalı için $h_{\mathfrak{p}}(x)$, $a \in K_{\mathfrak{p}}$'nin $\mathbb{Q}_p$ üzerindeki minimal polinomu olsun. O zaman şu geçerlidir:
 $$ h(x) = \prod_{\mathfrak{p} \mid p} h_{\mathfrak{p}}(x) . $$ {#eq:padl-factors}
 Çarpanlar farklı ve indirgenemezdir ve $h_{\mathfrak{p}}(x)$'in derecesi $e(\mathfrak{p}/p)f(\mathfrak{p}/p)$'dir.

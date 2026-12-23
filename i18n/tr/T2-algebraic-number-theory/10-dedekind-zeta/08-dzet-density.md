@@ -1,7 +1,7 @@
 ---
 title: "Yoğunluk"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/08-dzet-density.md
-source_hash: "a7c84fcb"
+source_hash: "327d40b7"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bütün asalların kümesinin yoğunluğu $1$'dir ve sonlu bir kümenin yoğunlu
 
 A5 *doğal yoğunluğu* kullanır. Bu, varsa, $p \leq x$ asallarından $A$'da olanların payının limitidir. İki kavram bir yönde uyuşur.
 
-::: proposition prop:dzet-natural-density (Doğal yoğunluk Dirichlet yoğunluğunu verir)
+::: proposition prop:dzet-natural-density (Doğal yoğunluk Dirichlet yoğunluğunu verir) {lean="none: the proof by partial summation uses the natural density of a set of primes, which Mathlib does not have"}
 Bir $A$ asallar kümesinin doğal yoğunluğu $\delta$ ise Dirichlet yoğunluğu da $\delta$'dır.
 :::
 
@@ -33,7 +33,7 @@ $\log\frac{1}{s-1}$'e bölüyor ve $s$'yi $1$'e yaklaştırıyoruz. O zaman $1$'
 
 ## Derecesi 1 olan asallar
 
-::: lemma lem:dzet-degree-one (Kalan sınıfı derecesi 1 olan asallar)
+::: lemma lem:dzet-degree-one (Kalan sınıfı derecesi 1 olan asallar) {lean="none: the sum over the primes of residue degree 1 needs the Euler product of the Dedekind zeta function, which Mathlib does not have"}
 $K$ bir sayı cismi ve $n_1(p)$, $K$'nin $p$'nin üstündeki, kalan sınıfı derecesi $1$ olan asal ideallerinin sayısı olsun. O zaman $1 < s < 2$ için şu geçerlidir:
 $$ \sum_p\frac{n_1(p)}{p^s} = \log\frac{1}{s-1} + O(1) . $$
 :::
@@ -46,7 +46,7 @@ $k = 1$ olan ve kalan sınıfı derecesi $1$ olan terimler lemmanın toplamını
 
 Lemma, Galois olsun olmasın, her sayı cismi için geçerlidir. $\mathbb{Q}$ üzerinde indirgenemez olan bir polinomun $p$ modülünde, asallar üzerinden ortalama olarak, tek bir kökü vardır.
 
-::: theorem thm:dzet-split-density (Tam parçalanan asallar)
+::: theorem thm:dzet-split-density (Tam parçalanan asallar) {lean="none: the proof uses the sum over the primes of residue degree 1, which needs an Euler product that Mathlib does not have"}
 $K$, $\mathbb{Q}$'nun derecesi $n$ olan bir Galois genişlemesi olsun. $K$'de tam parçalanan asalların Dirichlet yoğunluğu $1/n$'dir.
 :::
 
@@ -64,7 +64,7 @@ $N \leq 10\,000$ için, ilk $N$ asal arasında tam parçalanan asalların payı:
 
 ## Asallar cismi belirler
 
-::: corollary cor:dzet-bauer (Bauer)
+::: corollary cor:dzet-bauer (Bauer) {lean="none: the proof uses the density of the primes that split completely, which Mathlib does not have"}
 $K$ ve $L$, $\mathbb{Q}$'nun $\mathbb{C}$ içindeki sonlu Galois genişlemeleri olsun. $K$'de tam parçalanan bütün asallar, sonlu sayıda asal dışında, $L$'de tam parçalanıyorsa $L \subseteq K$ olur. Demek ki ancak ve ancak, sonlu sayıda asal dışında, $K$'de ve $L$'de aynı asallar tam parçalanıyorsa $K = L$ olur.
 :::
 

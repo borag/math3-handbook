@@ -1,7 +1,7 @@
 ---
 title: "Ses kodlamanın çıkış yolu"
 source: content/C6-signal-processing/06-time-frequency/07-tfrq-mdct.md
-source_hash: "af113730"
+source_hash: "ed3f759d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Birinci koşul bir simetridir. İkincisi, $v = w$ ile örtüşme toplamı koşul
 $$ \varphi_{m, k}[mN + n] = w[n] \, c_k[n] , \qquad c_k[n] = \sqrt{\frac2N} \, \cos \Big( \frac\pi N \Big( n + \frac12 + \frac N2 \Big) \Big( k + \frac12 \Big) \Big) , $$ {#eq:tfrq-mdct}
 burada $0 \le n < 2N$'dir ve öbür bütün yerlerde değer $0$'dır. Burada $m \in \mathbb{Z}$ bloğun numarasıdır ve $0 \le k < N$'dir. $2N$ örneklik bir bloğun yalnızca $N$ frekansı vardır.
 
-::: theorem thm:tfrq-mdct (Pencerelenmiş kosinüsler)
+::: theorem thm:tfrq-mdct (Pencerelenmiş kosinüsler) {lean="none: the orthonormal basis of windowed cosines needs the Princen-Bradley condition and the time domain aliasing cancellation, which has no short proof from Mathlib"}
 $w$, @eq:tfrq-pb koşullarını sağlıyorsa, $m \in \mathbb{Z}$, $0 \le k < N$ olmak üzere $\varphi_{m, k}$ vektörleri $\ell^2(\mathbb{Z})$'nin bir ortonormal tabanıdır.
 :::
 

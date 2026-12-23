@@ -1,7 +1,7 @@
 ---
 title: Ölçülerin tekliği
 source: content/N6-measure/02-sigma-algebras/06-salg-uniqueness.md
-source_hash: "269e4950"
+source_hash: "87124b28"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,10 +36,10 @@ $$ \mu(E) = \lim_n \mu(E \cap X_n) = \lim_n \nu(E \cap X_n) = \nu(E) . $$
 
 ## Doğru üzerindeki ölçüler
 
-@fig:salg-uniqueness en önemli durumu gösterir. $\mathcal{B}(\mathbb{R})$ üzerinde sonlu bir $\mu$ ölçüsü için $F(x) = \mu((-\infty, x])$ olsun. Sağ panel böyle bir $F$ gösteriyor: $F$ artandır ve bir nokta kütlesi onu sıçratır. $(a, b]$'nin ölçüsü, grafiğin $F(b) - F(a)$ kadar yükselmesidir.
+@fig:salg-uniqueness en önemli durumu gösterir. $\mathcal{B}(\mathbb{R})$ üzerinde sonlu bir $\mu$ ölçüsü için $F(x) = \mu((-\infty, x])$ olsun. Panel (b) böyle bir $F$ gösteriyor: $F$ artandır ve bir nokta kütlesi onu sıçratır. $(a, b]$'nin ölçüsü, grafiğin $F(b) - F(a)$ kadar yükselmesidir.
 
 ::: figure fig:salg-uniqueness {fig=n6-salg-uniqueness width=0.95}
-Solda: üç yarı doğru $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. Bunlar Borel kümelerini üreten bir π-sistemi oluşturur. Sağda: pürüzsüz bir kısmı ve bir nokta kütlesi olan bir ölçünün $F(x) = \mu((-\infty, x])$ fonksiyonu. $F$ nokta kütlesinde sıçrar. $(a, b]$'nin ölçüsü $F(b) - F(a)$ yükselmesidir.
+(a) Üç yarı doğru $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. Bunlar Borel kümelerini üreten bir π-sistemi oluşturur. (b) Pürüzsüz bir kısmı ve bir nokta kütlesi olan bir ölçünün $F(x) = \mu((-\infty, x])$ fonksiyonu. $F$ nokta kütlesinde sıçrar. $(a, b]$'nin ölçüsü $F(b) - F(a)$ yükselmesidir.
 :::
 
 ::: corollary cor:salg-line (Doğru üzerindeki ölçüler)

@@ -1,7 +1,7 @@
 ---
 title: "N log N mertebesinde her uzunluk"
 source: content/C6-signal-processing/03-discrete-fourier-transform/04-fftp-bluestein.md
-source_hash: "14614e49"
+source_hash: "9f47db59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Asal bir uzunluk için @thm:fftp-cooley-tukey teoreminin ayıracak bir şeyi yok
 $$ 2kn = k^2 + n^2 - (k - n)^2 . $$ {#eq:fftp-square}
 Bu, üsteki $kn$ çarpımını bir $k - n$ farkına çevirir ve farklar üzerinden bir toplam, bir evrişimdir.
 
-::: theorem thm:fftp-bluestein (Bluestein)
+::: theorem thm:fftp-bluestein (Bluestein) {lean="none: the chirp identity with a circular convolution of length L needs a reindexing of sums modulo L that has no short proof from Mathlib"}
 $N \ge 1$ ve $n \in \mathbb{Z}$ için $c[n] = e^{-\pi i n^2/N}$ olsun. $L \ge 2N - 1$ olsun ve $a$ ile $b$, değerleri
 $$ a[n] = x[n]\, c[n] \ (0 \le n < N) , \qquad b[n] = \overline{c[n]} \ (0 \le n < N) , \qquad b[L - n] = \overline{c[n]} \ (0 < n < N) $$
 ve öbür yerlerde $0$ olan, $L$ uzunluğunda sinyaller olsun. O zaman şu geçerlidir:

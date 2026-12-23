@@ -1,7 +1,7 @@
 ---
 title: Çember ve elips
 source: content/A1-linear-algebra/13-svd/01-circle-to-ellipse.md
-source_hash: "054c3566"
+source_hash: "5f4117cb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---

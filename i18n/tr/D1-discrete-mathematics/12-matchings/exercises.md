@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/D1-discrete-mathematics/12-matchings/exercises.md
-source_hash: "2be1afd9"
+source_hash: "5cf25534"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Kümelerin farklı temsilcileri olup olmadığına karar verin. Temsilcileri ver
 ::: exercise exr:match-gs-run {level=1}
 1. @alg:gale-shapley algoritmasını, teklif alanları teklif eden olarak alıp @fig:stable-blocking içindeki listelerde çalıştırın. Sonucun @fig:gale-shapley-rounds içindeki eşleme olduğunu gösterin.
 2. Dört teklif eden $a$, $b$, $c$, $d$ ve dört teklif alan $1$, $2$, $3$, $4$ için listeler şöyledir:
-$$ a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \qquad 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . $$
+$$ \begin{gathered} a\colon 1, 2, 3, 4 \quad b\colon 1, 4, 3, 2 \quad c\colon 2, 1, 3, 4 \quad d\colon 4, 2, 3, 1 \\ 1\colon d, c, b, a \quad 2\colon a, c, d, b \quad 3\colon b, a, d, c \quad 4\colon c, b, a, d . \end{gathered} $$
 Algoritmayı $a$, $b$, $c$, $d$ teklif eden olacak şekilde çalıştırın ve teklifleri sayın. Sonra $1$, $2$, $3$, $4$ teklif eden olacak şekilde çalıştırın. İki sonuç aynı mı?
 :::
 

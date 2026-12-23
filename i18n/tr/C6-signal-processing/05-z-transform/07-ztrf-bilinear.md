@@ -1,7 +1,7 @@
 ---
 title: "Devrelerden özyinelemelere"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "32fdb9ed"
+source_hash: "01004f62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Mertebesi $N \ge 1$ ve kesim frekansı $\Omega_c > 0$ olan **Butterworth filtres
 $$ |G(i\Omega)|^2 = \frac{1}{1 + (\Omega/\Omega_c)^{2N}} \qquad (\Omega \in \mathbb{R}) . $$ {#eq:ztrf-butterworth}
 :::
 
-::: proposition prop:ztrf-butterworth (Butterworth filtresinin kutupları)
+::: proposition prop:ztrf-butterworth (Butterworth filtresinin kutupları) {lean="none: the poles of the Butterworth filter come from the roots of 1 + (s / i Omega)^(2N) and the factorization of its left half plane part, which Mathlib does not give as a short proof"}
 (a) Böyle tam olarak bir $G$ vardır. $\theta_k = \frac{(2k-1)\pi}{2N}$ ile kutupları
 $$ s_k = \Omega_c\, (-\sin\theta_k + i\cos\theta_k) , \qquad k = 1, \dots, N , $$ {#eq:ztrf-butterworth-poles}
 sayılarıdır; bunlar $|s| = \Omega_c$ çemberinin sol yarısında $\frac{\pi}{N}$'lik eşit adımlarla duran $N$ noktadır.

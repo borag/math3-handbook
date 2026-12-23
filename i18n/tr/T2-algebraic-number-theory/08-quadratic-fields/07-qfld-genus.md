@@ -1,7 +1,7 @@
 ---
 title: "Cins teorisi"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/07-qfld-genus.md
-source_hash: "0099b71e"
+source_hash: "2339ca26"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir form sınıfı birçok değer alır ve bir denklik bunların hepsini göreme
 
 ## Legendre teoremi
 
-::: theorem thm:qfld-legendre (Legendre koşulları yeterlidir)
+::: theorem thm:qfld-legendre (Legendre koşulları yeterlidir) {lean="none: the theorem of Legendre on ternary quadratic equations needs a lattice argument of Minkowski with many congruences, which Mathlib does not have"}
 $a$, $b$, $c$ sıfırdan farklı, karesiz, ikişer ikişer aralarında asal ve hepsinin işareti aynı olmayan tam sayılar olsun. $-bc$'nin $\lvert a \rvert$ modülünde, $-ca$'nın $\lvert b \rvert$ modülünde ve $-ab$'nin $\lvert c \rvert$ modülünde bir kare olduğunu varsayın. O zaman $ax^2 + by^2 + cz^2 = 0$'ın tam sayılarda, hepsi birden sıfır olmayan bir çözümü vardır.
 :::
 
@@ -39,7 +39,7 @@ Sağ taraf $0$'dır. $z^2 + ab \neq 0$ ise bu bir çözümdür. $z^2 = -ab$ ise 
 
 $d = d_1 \cdots d_t$, asal diskriminantlarıyla birlikte bir temel diskriminant olsun. Bir sonraki lemma denkliklerin nedenidir.
 
-::: lemma lem:qfld-norm-character (Elemanların normları)
+::: lemma lem:qfld-norm-character (Elemanların normları) {lean="none: the lemma is stated through prime discriminants, which Mathlib does not have"}
 $\gamma \in \mathcal{O}_K$'nin normu, $d$ ile aralarında asal olan bir $n > 0$ sayısı olsun. O zaman bütün $i$'ler için $\chi_{d_i}(n) = 1$'dir.
 :::
 
@@ -53,11 +53,11 @@ $C$ bir dar sınıf olsun ve $n$, $C$'nin formunun böyle bir değeri olsun. Şu
 $$ \psi_i(C) = \chi_{d_i}(n), \qquad i = 1, \dots, t . $$ {#eq:qfld-genus-characters}
 @lem:qfld-values gereğince $n$ değerleri, $\mathcal{O}_K$'nin $C$'deki ideallerinin normlarıdır. $\mathfrak{a}$ ve $\mathfrak{b}$ böyle iki idealse $\operatorname{N}(\gamma) = \operatorname{N}\mathfrak{a}\operatorname{N}\mathfrak{b} > 0$ ile $\mathfrak{a}\mathfrak{b}' = (\gamma)$ olur. Demek ki lemma gereğince $\chi_{d_i}(\operatorname{N}\mathfrak{a}) = \chi_{d_i}(\operatorname{N}\mathfrak{b})$'dir ve $\psi_i$ iyi tanımlıdır. $\operatorname{Cl}^+(K)$'den $\{1, -1\}$'e giden bir homomorfizmadır. Bütün $\psi_i(C)$'lerin çarpımı $\chi_d(\operatorname{N}\mathfrak{a})$'dır. Bu $1$'dir, çünkü $\operatorname{N}\mathfrak{a}$, parçalanan $p$ asallarının ve atıl olan asalların karelerinin bir çarpımıdır.
 
-::: definition def:qfld-genus (Cins)
+::: definition def:qfld-genus (Cins) {lean="none: the genus characters act on the classes of binary quadratic forms, which Mathlib does not have"}
 Diskriminantı $d$ olan iki form sınıfı, bütün $\psi_i$'lerin bunlar üzerindeki değerleri aynıysa aynı cinstedir. Bir **formun cinsi** (genus of a form), sınıfıyla aynı cinste olan sınıfların kümesidir. Esas formun cinsine, yani bütün $i$'ler için $\psi_i(C) = 1$ olan sınıfların grubuna **esas cins** (principal genus) denir. $C^2 = 1$ olan bir $C$ dar sınıfına **belirsiz sınıf** (ambiguous class) denir.
 :::
 
-::: theorem thm:qfld-genus (Cinsler üzerine Gauss teoremi)
+::: theorem thm:qfld-genus (Cinsler üzerine Gauss teoremi) {lean="none: the proof uses the genus characters of forms and the theorem of Legendre, and Mathlib has neither"}
 $d$ bir temel diskriminant olsun ve $t$, $d$'yi bölen asalların sayısı olsun.
 
 1. Esas cins, $\operatorname{Cl}^+(K)$'deki $C^2$ karelerinin grubudur.
@@ -87,7 +87,7 @@ $0$'dan başka ikinci bir elemanı vardır. $d < 0$ için $\beta = \sqrt d$, $d 
 
 ## Bir cinsteki asallar
 
-::: corollary cor:qfld-genus-primes (Bir denkliğin belirlediği şey)
+::: corollary cor:qfld-genus-primes (Bir denkliğin belirlediği şey) {lean="none: the proof uses the theorem of Gauss on genera, which Mathlib does not have"}
 $p$, $d$'yi bölmeyen bir asal olsun. $\chi_d(p) = -1$ ise diskriminantı $d$ olan hiçbir form $p$ değerini almaz. $\chi_d(p) = 1$ ise $p$, tam olarak bir cinsin bir formunun değeridir. Bu, bütün $i$'ler için $\psi_i = \chi_{d_i}(p)$ olan cinstir.
 :::
 
@@ -95,7 +95,7 @@ $p$, $d$'yi bölmeyen bir asal olsun. $\chi_d(p) = -1$ ise diskriminantı $d$ ol
 $p$ atıl ise normu $p$ olan ideal yoktur. $p$ parçalanıyorsa $p = \operatorname{N}\mathfrak{p}$'dir ve @lem:qfld-values, $p$ değerini alan bir form verir. Böyle her form için tanım gereğince $\psi_i(C) = \chi_{d_i}(p)$'dir.
 :::
 
-::: corollary cor:qfld-five ($x^2 + 5y^2$ biçimindeki asallar)
+::: corollary cor:qfld-five ($x^2 + 5y^2$ biçimindeki asallar) {lean="none: the proof uses the theorem of Gauss on genera, which Mathlib does not have"}
 $p$, $20$'yi bölmeyen bir asal olsun. O zaman $p = x^2 + 5y^2$'nin ancak ve ancak $p \equiv 1$ ya da $9 \pmod{20}$ ise bir çözümü vardır ve $p = 2x^2 + 2xy + 3y^2$'nin ancak ve ancak $p \equiv 3$ ya da $7 \pmod{20}$ ise bir çözümü vardır.
 :::
 

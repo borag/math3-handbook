@@ -1,7 +1,7 @@
 ---
 title: "Tek bir bit yeter"
 source: content/C6-signal-processing/02-sampling/07-smpl-sigma-delta.md
-source_hash: "f4b258c7"
+source_hash: "fdfac598"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $0 \le u[n-1] + x[n] \le 2$ ise $1$ çıkarırız, $-2 \le u[n-1] + x[n] < 0$ is
 
 $x[n] - q[n] = u[n] - u[n-1]$ farklarını $L$ örneklik bir blok üzerinden toplayın. Durumlar çiftler hâlinde birbirini götürür ve toplamın büyüklüğü en çok $2$'dir. Demek ki bitlerin ortalaması sinyalin ortalamasından en çok $\frac2L$ kadar farklıdır. Alçak geçiren bir filtre pürüzsüz bir ortalamadır ve aynı işi yapar. Bir sonraki teorem, @prop:smpl-fast-kernel önermesindeki gibi bir çekirdek kullanır.
 
-::: theorem thm:smpl-sigma-delta (Filtrelenmiş bitlerin hatası)
+::: theorem thm:smpl-sigma-delta (Filtrelenmiş bitlerin hatası) {lean="none: the error bound for the filtered bits needs the sampling formula with a smooth kernel and a summation by parts against the bounded state, which has no short proof from Mathlib"}
 $g_1$, $\mathbb{R}$ üzerinde sürekli türevlenebilir bir fonksiyon olsun; $g_1$ ve $g_1'$ integrallenebilir, $|\xi| \le \frac12$ için $\hat g_1(\xi) = 1$ ve $|\xi| \ge \frac32$ için $\hat g_1(\xi) = 0$ olsun. $f$ gerçek, sürekli ve $[-\frac W2, \frac W2]$'ye bant sınırlı olsun ve $\lambda \ge 2$ ile $F = \lambda W$ olsun. $x[n] = f(\frac nF)$ örnekleri $|x[n]| \le 1$ koşulunu sağlasın; $q[n]$ bitleri ve $u[n]$ durumları bütün $n \in \mathbb{Z}$'ler için @lem:smpl-sigma-delta-state lemmasındaki gibi olsun. O zaman her gerçek $t$ için şu geçerlidir:
 $$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{şununla: } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::

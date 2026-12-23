@@ -1,7 +1,7 @@
 ---
 title: "Seyrek vektörler ve en iyi yaklaşım"
 source: content/C6-signal-processing/09-sparse-representations/01-sprs-opening.md
-source_hash: "27c8195d"
+source_hash: "7244e508"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $g_1, \dots, g_N$ bir ortonormal taban olmak üzere $f = \sum_j x_j g_j$ olsun. 
 
 Elemanlar azaldığında hata küçüktür. Büyüklüklerin toplamı bu azalışı ölçer.
 
-::: theorem thm:sprs-stechkin (Stechkin sınırı)
+::: theorem thm:sprs-stechkin (Stechkin sınırı) {lean="none: the bound needs the k largest entries of a vector and a comparison of their tail with the 1-norm, which has no short proof from Mathlib"}
 $x \in \mathbb{K}^N$ ve $1 \le k \le N$ olsun. O zaman şu geçerlidir:
 $$ \sigma_k(x) \le \frac{\lVert x \rVert_1}{2 \sqrt k} . $$ {#eq:sprs-stechkin}
 :::

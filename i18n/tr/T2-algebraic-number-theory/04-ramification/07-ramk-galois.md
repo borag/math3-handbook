@@ -1,7 +1,7 @@
 ---
 title: "Galois genişlemeleri"
 source: content/T2-algebraic-number-theory/04-ramification/07-ramk-galois.md
-source_hash: "1723ffe3"
+source_hash: "9997fb33"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ $\theta = \sqrt[3]{2}$, $\omega = \zeta_3$ ve $L = \mathbb{Q}(\theta, \omega)$ o
 
 Ayrışma grupları, Galois olmayan cisimlerdeki biçimi de söyler. Bu, kendi Galois kapanışının içindeki bir $E$ cismi için yararlıdır.
 
-::: proposition prop:ramk-split-subfield (Bir alt cisimde tam parçalanma)
+::: proposition prop:ramk-split-subfield (Bir alt cisimde tam parçalanma) {lean="none: the criterion for a subfield needs a count of primes by double cosets of the Galois group, which Mathlib does not have"}
 $L/K$, grubu $G$ olan bir Galois genişlemesi olsun, $K \subseteq E \subseteq L$ olsun ve $H = \operatorname{Gal}(L/E)$ olsun. $K$'nin bir $\mathfrak{p}$ asalı $E$'de ancak ve ancak $L$'nin $\mathfrak{p}$'nin üstündeki her $\mathfrak{P}$ asalı için $D(\mathfrak{P}) \subseteq H$ ise tam parçalanır. $L$, $E$'nin $K$ üzerindeki Galois kapanışı ise $\mathfrak{p}$, $E$'de ancak ve ancak $L$'de tam parçalanırsa tam parçalanır.
 :::
 

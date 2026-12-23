@@ -1,7 +1,7 @@
 ---
 title: "Taban takibi"
 source: content/C6-signal-processing/09-sparse-representations/08-sprs-basis-pursuit.md
-source_hash: "3d611da0"
+source_hash: "4b28e47c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Bir çözümde $u_j$ ve $v_j$'nin ikisi birden pozitif değildir, çünkü öyle
 
 Verilen bir $x$'in taban takibini çözdüğünü nasıl ispatlarız? Bir tek $\nu \in \mathbb{R}^m$ vektörü yeter. Gerçek $x$ için $\operatorname{sign}(x_S)$, indisleri $S$'de olan elemanların işaretlerinin vektörü olsun.
 
-::: proposition prop:sprs-dual-certificate (Dual sertifika)
+::: proposition prop:sprs-dual-certificate (Dual sertifika) {lean="none: the dual certificate needs the optimality conditions of basis pursuit as a linear program with the subgradient of the 1-norm, which Mathlib does not have"}
 $\mathbb{K} = \mathbb{R}$, $y = Ax$ ve $S = \operatorname{supp} x$ olsun. $A_S$'nin sütunlarının bağımsız olduğunu ve şu koşulları sağlayan bir $\nu \in \mathbb{R}^m$ vektörünün bulunduğunu varsayalım:
 $$ A_S^{\mathsf T} \nu = \operatorname{sign}(x_S) \quad \text{ve} \quad |\langle a_j, \nu \rangle| < 1 \ \text{ şu indisler için: } j \notin S . $$ {#eq:sprs-certificate}
 O zaman $x$, $y$ için taban takibinin biricik çözümüdür.
@@ -45,7 +45,7 @@ Demek ki yalnızca destek değil, işaretler de önemlidir.
 
 ## Eşevrelilikten geri kazanma
 
-::: theorem thm:sprs-basis-pursuit (Taban takibiyle tam geri kazanma)
+::: theorem thm:sprs-basis-pursuit (Taban takibiyle tam geri kazanma) {lean="none: the exact recovery by basis pursuit with the coherence needs the null space property from the bound on null vectors, which the Lean files state only in part"}
 $A$, $\mathbb{R}$ ya da $\mathbb{C}$ üzerinde, eşevreliliği $\mu > 0$ olan bir sözlük ve $k = \lVert x \rVert_0 < \frac12 \big( 1 + \frac1\mu \big)$ olsun. O zaman $x$, $y = Ax$ için taban takibinin biricik çözümüdür. Aynı zamanda $y$'nin biricik en seyrek gösterimidir.
 :::
 

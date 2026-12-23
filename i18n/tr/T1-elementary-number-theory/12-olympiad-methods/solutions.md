@@ -1,7 +1,7 @@
 ---
 title: Cevaplar ve çözümler
 source: content/T1-elementary-number-theory/12-olympiad-methods/solutions.md
-source_hash: "4044c4f5"
+source_hash: "59377dd3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Sabit bir $y$ için $x$, $t^2 - 3yt + y^2 + 1 = 0$ denkleminin bir köküdür. �
 :::
 
 ::: solution exr:oly-vieta-k4
-İkililer $(2, 0), (8, 2), (30, 8), (112, 30), (418, 112), (1560, 418)$'dir. Bir atlama, $x > y > 0$ olan $(x, y)$'yi $(y, 4y - x)$'e gönderir ve @prop:oly-imo1988 önermesinin ispatı $4y - x < y$ olduğunu gösterir, bu yüzden her ikili, bir bileşeni 0 olan bir ikiliye iner; bu ikili $(2, 0)$ olmalıdır. $(x, y)$'den sonraki ikili $(4x - y, x)$'tir.
+İkililer $(2, 0)$, $(8, 2)$, $(30, 8)$, $(112, 30)$, $(418, 112)$, $(1560, 418)$'dir. Bir atlama, $x > y > 0$ olan $(x, y)$'yi $(y, 4y - x)$'e gönderir ve @prop:oly-imo1988 önermesinin ispatı $4y - x < y$ olduğunu gösterir, bu yüzden her ikili, bir bileşeni 0 olan bir ikiliye iner; bu ikili $(2, 0)$ olmalıdır. $(x, y)$'den sonraki ikili $(4x - y, x)$'tir.
 :::
 
 ::: solution exr:oly-markov-primes

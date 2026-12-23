@@ -1,7 +1,7 @@
 ---
 title: "Yollar bir grupoit oluşturur"
 source: content/F7-type-theory/11-identity-types/03-idty-groupoid.md
-source_hash: "295c140f"
+source_hash: "e6f81173"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,9 @@ $u : P\,x$, $p : \mathrm{Id}_A(x, y)$ ve $q : \mathrm{Id}_A(y, z)$ için:
 
 1. $\mathrm{transport}^P(\mathrm{refl}_x, u) \equiv u$;
 2. $\mathrm{transport}^P(\mathrm{trans}(p, q), u) = \mathrm{transport}^P(q, \mathrm{transport}^P(p, u))$ yolu vardır;
-3. $v : P\,y$ için $\mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) = u$ ve $\mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) = v$ yolları vardır, yani $\mathrm{transport}^P(p, {-})$'nin yollar farkıyla bir tersi vardır.
+3. $v : P\,y$ için şu yollar vardır:
+   $$ \begin{aligned} \mathrm{transport}^P(\mathrm{sym}(p), \mathrm{transport}^P(p, u)) &= u, \\ \mathrm{transport}^P(p, \mathrm{transport}^P(\mathrm{sym}(p), v)) &= v . \end{aligned} $$
+   Yani $\mathrm{transport}^P(p, {-})$'nin yollar farkıyla bir tersi vardır.
 :::
 
 ::: proof

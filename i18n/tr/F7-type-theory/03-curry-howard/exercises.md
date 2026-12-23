@@ -1,7 +1,7 @@
 ---
 title: Alıştırmalar
 source: content/F7-type-theory/03-curry-howard/exercises.md
-source_hash: "75bca264"
+source_hash: "09a78864"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bu kapalı terimlerin türetimlerini çizin. Her varsayımın ve onu kapatan kur
 
 ::: exercise exr:cuho-remove-detour {level=2}
 $M$ şu terim olsun:
-$$ (\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y)))(\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). $$
+$$ \begin{aligned} &(\lambda f{:}(p \to p) \vee q \to q \vee (p \to p).f(\operatorname{inl}_q(\lambda y{:}p.y))) \\ &\quad (\lambda s{:}(p \to p) \vee q.\operatorname{case} s \operatorname{of} \operatorname{inl} u \Rightarrow \operatorname{inr}_q u \mid \operatorname{inr} v \Rightarrow \operatorname{inl}_{p \to p} v). \end{aligned} $$
 
 1. $M$'nin tipini yazın ve türetimini çizin.
 2. $M$'yi @alg:cuho-normalize ile normalleştirin. Her dolambacın türünü ve her adımdan sonraki türetimi yazın.

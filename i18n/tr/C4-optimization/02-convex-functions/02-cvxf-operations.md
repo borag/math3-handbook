@@ -1,7 +1,7 @@
 ---
 title: Dışbükeyliği koruyan işlemler
 source: content/C4-optimization/02-convex-functions/02-cvxf-operations.md
-source_hash: "25f172d0"
+source_hash: "ac3d052e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $f(x, y)$, $\mathbb{R}^n \times \mathbb{R}^m$ üzerinde dışbükey olsun ve $g(
 
 ::: proof
 $x_1, x_2 \in \operatorname{dom} g$, $0 \le t \le 1$ ve $\varepsilon > 0$ olsun. $f(x_i, y_i) \le g(x_i) + \varepsilon$ olacak biçimde $y_1, y_2$ seçin. O zaman
-$$ g((1 - t) x_1 + t x_2) \le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \le (1 - t) g(x_1) + t g(x_2) + \varepsilon . $$
+$$ \begin{aligned} g((1 - t) x_1 + t x_2) &\le f((1 - t)(x_1, y_1) + t (x_2, y_2)) \\ &\le (1 - t) f(x_1, y_1) + t f(x_2, y_2) \\ &\le (1 - t) g(x_1) + t g(x_2) + \varepsilon . \end{aligned} $$
 $\varepsilon > 0$ keyfî olduğundan $g$, @eq:cvxf-convex eşitsizliğini sağlar. $x_1$ ya da $x_2$ noktası $\operatorname{dom} g$ içinde değilse eşitsizlik açıktır.
 :::
 

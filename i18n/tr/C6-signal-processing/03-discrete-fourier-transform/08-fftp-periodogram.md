@@ -1,7 +1,7 @@
 ---
 title: "Bir spektrumdaki gürültü"
 source: content/C6-signal-processing/03-discrete-fourier-transform/08-fftp-periodogram.md
-source_hash: "3326f0ac"
+source_hash: "1290c868"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $Z = (Z_1, \dots, Z_N)$'nin bileşenleri bağımsız ve standart normal olsun, $
 
 Bunu @exr:fftp-rotation alıştırmasında ispatlarsınız. Nedeni, ortak yoğunluğun yalnızca orijine uzaklığa bağlı olmasıdır.
 
-::: theorem thm:fftp-periodogram (Gauss beyaz gürültüsünün periodogramı)
+::: theorem thm:fftp-periodogram (Gauss beyaz gürültüsünün periodogramı) {lean="none: the independence and the exponential laws of the periodogram ordinates need the rotation of a Gaussian vector and the chi-squared law with two degrees, which Mathlib does not combine"}
 $N$ çift sayı olsun ve $x[0], \dots, x[N-1]$ bağımsız, dağılımları $\mathcal{N}(0, \sigma^2)$, $\sigma > 0$, olsun. O zaman şunlar geçerlidir:
 
 (a) $\frac N2 + 1$ tane $I[0], \dots, I[\frac N2]$ ordinatı bağımsızdır;
@@ -48,7 +48,7 @@ Farklı ordinatlar $Z$'nin farklı bileşenlerini kullanır ve yoğunlukları ol
 
 Pürüzsüz bir spektrum elde etmek için çözünürlükten vazgeçeriz. Kaydı $N$ uzunluğunda $K$ parçaya kesin ve periodogramlarının ortalamasını alın.
 
-::: proposition prop:fftp-averaging (Ayrık parçaların ortalamaları)
+::: proposition prop:fftp-averaging (Ayrık parçaların ortalamaları) {lean="none: the mean and variance of an averaged periodogram need the laws of thm:fftp-periodogram, which the Lean files do not state"}
 $x[0], \dots, x[KN - 1]$ bağımsız ve dağılımları $\mathcal{N}(0, \sigma^2)$ olsun, $N$ çift sayı olsun. $I_j$, $x[jN], \dots, x[jN + N - 1]$ parçasının periodogramı ve $P[k] = \frac1K \sum_{j=0}^{K-1} I_j[k]$ olsun. $0 < k < \frac N2$ için $P[k]$ sayısının ortalaması $\sigma^2$, varyansı $\frac{\sigma^4}{K}$'dir ve $\frac{2K}{\sigma^2} P[k]$'nin dağılımı $\chi^2(2K)$'dir.
 :::
 
@@ -94,7 +94,7 @@ $\sigma = 1$ olan beyaz gürültü. Solda: 256 örneğin periodogramı. Ortada: 
 
 $0 < k < \frac N2$ olan bir $k$ kutusundaki, genliği $A$ olan saf bir ton, $I[k]$'nin ortalamasını $\frac{A^2 N}{4}$ kadar yükseltir. Bu terim $N$ ile büyür, gürültü ise büyümez. Demek ki daha uzun bir kayıt, bir tonu bulmaya gerçekten yardım eder. Ama bir tepe ne kadar yüksek olmalıdır? Belirli bir ordinat $3.00\, \sigma^2$'yi $0.05$ olasılıkla aşar. 511 ordinatın arasında bazıları bunu neredeyse kesinlikle yapacaktır, bu yüzden en büyüğünü sormamız gerekir.
 
-::: proposition prop:fftp-largest-ordinate (En büyük ordinat)
+::: proposition prop:fftp-largest-ordinate (En büyük ordinat) {lean="none: the law of the largest ordinate needs the independence and the exponential laws of thm:fftp-periodogram, which the Lean files do not state"}
 $x$, @thm:fftp-periodogram teoremindeki gibi olsun, $m = \frac N2 - 1 \ge 1$ ve $\sigma^2$ bilinsin. $s \ge 0$ için şu geçerlidir:
 $$ \mathbb{P}\Big( \max_{0 < k < N/2} I[k] > s \sigma^2 \Big) = 1 - (1 - e^{-s})^m . $$ {#eq:fftp-largest}
 Bu olasılık, $s = s_\alpha = -\log\big( 1 - (1 - \alpha)^{1/m} \big)$ için $\alpha \in (0, 1)$'dir.

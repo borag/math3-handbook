@@ -1,7 +1,7 @@
 ---
 title: "Gürültüyü bir eşikle gidermek"
 source: content/C6-signal-processing/09-sparse-representations/03-sprs-denoising.md
-source_hash: "b5cf182e"
+source_hash: "0101178c"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $y = f + \sigma z$ olsun; burada $f \in \mathbb{R}^N$ sinyaldir, $\sigma > 0$'d�
 
 Gürültünün nadiren aştığı bir düzey bilirsek bunun altında kalanın yerine $0$ koyabiliriz.
 
-::: proposition prop:sprs-largest-noise (N normal değişkenin en büyüğü)
+::: proposition prop:sprs-largest-noise (N normal değişkenin en büyüğü) {lean="none: the bound for the largest of N normal variables needs the Mills ratio bound for the Gaussian tail, which Mathlib does not have"}
 $N \ge 2$ olsun ve $w_1, \dots, w_N$ standart normal değişkenler olsun. O zaman şu geçerlidir:
 $$ \mathbb{P}\Big( \max_i |w_i| > \sqrt{2 \log N} \Big) \le \frac{1}{\sqrt{\pi \log N}} . $$ {#eq:sprs-largest-noise}
 :::
@@ -27,7 +27,7 @@ $$ \hat f = \sum_i S_\lambda(c_i) \, g_i , \qquad S_\lambda(c) = \operatorname{s
 
 Böyle bir kural ne kadar iyi olabilir? Bir *kâhinin* bize hangi $\theta_i$'ler için $|\theta_i| > \sigma$ olduğunu söylediğini varsayalım. Bu indisler için $c_i$'yi tutarız; her birinin ortalama karesel hatası $\sigma^2$'dir. Ötekilerin yerine $0$ koyarız; hatası $\theta_i^2$'dir. Toplam $\sum_i \min(\theta_i^2, \sigma^2)$'dir. İndislerin, verileri görmeden önce yapılan hiçbir seçimi daha küçük bir beklenen değer vermez. Eşikleme, $\sigma^2 \log N$ mertebesinde ek bir terim dışında, bundan yalnızca yaklaşık $2 \log N$ çarpanıyla daha kötüdür.
 
-::: theorem thm:sprs-oracle (Donoho ve Johnstone)
+::: theorem thm:sprs-oracle (Donoho ve Johnstone) {lean="none: Donoho and Johnstone's oracle bound needs the risk of soft thresholding for a normal variable with Gaussian integrals, which Mathlib does not give as a short proof"}
 $N \ge 2$ olsun, $w_1, \dots, w_N$ standart normal değişkenler olmak üzere $c_i = \theta_i + \sigma w_i$ ve $\lambda = \sigma \sqrt{2 \log N}$ olsun. O zaman şu geçerlidir:
 $$ \mathbb{E} \sum_{i=1}^{N} \big( S_\lambda(c_i) - \theta_i \big)^2 \le (2 \log N + 1) \Big( \sigma^2 + \sum_{i=1}^{N} \min(\theta_i^2, \sigma^2) \Big) . $$ {#eq:sprs-oracle}
 :::

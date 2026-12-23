@@ -1,7 +1,7 @@
 ---
 title: "Gürültülü bir kaydı yumuşatmak"
 source: content/C6-signal-processing/01-lti-systems/01-ltis-opening.md
-source_hash: "ccb9cc74"
+source_hash: "bf07b29f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Başka bir şey söylenmeden bütün $n \in \mathbb{Z}$ üzerinden yazılan bir 
 ## Bir ton girer, aynı ton çıkar
 
 Üç yumuşatıcı yan yana şunlardır:
-$$ y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \qquad y[n] = 0.9\, y[n-1] + 0.1\, x[n] . $$ {#eq:ltis-three}
+$$ \begin{gathered} y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \\[4pt] y[n] = 0.9\, y[n-1] + 0.1\, x[n] . \end{gathered} $$ {#eq:ltis-three}
 Üçüncü satır $y[n]$'yi yalnızca $y[n-1]$ bilindiğinde verir. $0$ zamanından başlayan bir kayıt için durgun hâlden, yani $n < 0$ için $y[n] = 0$ ile başlar ve $y[0], y[1], \dots$ değerlerini sırayla hesaplarız.
 
 İkinci yumuşatıcıya $x[n] = e^{i\omega n}$ tonunu verin. Burada $\omega$, örnek başına radyan cinsinden frekanstır. $x[n-1] = e^{-i\omega} x[n]$ ve $x[n+1] = e^{i\omega} x[n]$ olduğundan şu geçerlidir:

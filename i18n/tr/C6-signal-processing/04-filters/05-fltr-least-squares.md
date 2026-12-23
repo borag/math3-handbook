@@ -1,7 +1,7 @@
 ---
 title: "En küçük karelerle tasarım"
 source: content/C6-signal-processing/04-filters/05-fltr-least-squares.md
-source_hash: "ada8c359"
+source_hash: "0d8cb3e8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Katsayı sayısını sabit tutuyor ve ortalama karesel hatası en küçük olan 
 
 $M = 2K$ olsun. @eq:fltr-type-one gereğince I. tipten bir filtrenin genliği, serbest $a_0, \dots, a_K$ gerçek sayılarıyla, $A(\omega) = \sum_{k=0}^{K} a_k \cos k\omega$'dır. $D(\omega)$ istediğimiz genlik, $W(\omega) \ge 0$ da $\omega$'daki bir hatanın ne kadar hesaba katıldığını söyleyen bir ağırlık olsun.
 
-::: proposition prop:fltr-least-squares (Ağırlıklı en küçük kareler)
+::: proposition prop:fltr-least-squares (Ağırlıklı en küçük kareler) {lean="none: the normal equations need integrals of products of cosines with a weight and the positive definiteness of the Gram matrix, which have no short proof from Mathlib"}
 $D$ ve $W \ge 0$, $[0, \pi]$ üzerinde sınırlı ölçülebilir fonksiyonlar olsun ve ölçüsü pozitif olan bir küme üzerinde $W > 0$ olsun. Şunları alın:
 $$ Q_{jk} = \int_0^\pi W(\omega) \cos j\omega \cos k\omega \, d\omega , \qquad b_j = \int_0^\pi W(\omega)\, D(\omega) \cos j\omega \, d\omega \qquad (0 \le j, k \le K). $$ {#eq:fltr-normal}
 $Q$ matrisi simetrik ve pozitif tanımlıdır. $J(a) = \int_0^\pi W (A - D)^2\, d\omega$ hatasının tam olarak bir minimum noktası vardır: $Qa = b$'nin çözümü. En küçük değeri $\int_0^\pi W D^2\, d\omega - b^{\mathsf T} a$'dır.

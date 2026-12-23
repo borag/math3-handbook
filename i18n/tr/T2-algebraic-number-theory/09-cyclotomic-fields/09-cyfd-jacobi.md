@@ -1,7 +1,7 @@
 ---
 title: "Jacobi toplamları ve kübik bir eğri"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/09-cyfd-jacobi.md
-source_hash: "6b77b682"
+source_hash: "4643d29d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $p \equiv 1 \pmod 3$ olsun ve $\chi$ mertebesi $3$ olan bir karakter olsun. $x^3
 $$ \chi_0(a) + \chi(a) + \bar\chi(a) . $$ {#eq:cyfd-cube-count}
 $a = 0$ için bu $1$'dir. $a \neq 0$ için $3$ ya da $0$'dır. $a$ bir küp ise üç terim de $1$'dir ve $\mathbb{F}_p$, $1$'in üç küpkökünü içerdiğinden üç küpkök vardır. $a$ bir küp değilse $\chi(a)$, $\omega$ ya da $\omega^2$'dir ve toplam $1 + \omega + \omega^2 = 0$'dır.
 
-::: theorem thm:cyfd-cubic-count (Kübik bir eğrinin noktaları)
+::: theorem thm:cyfd-cubic-count (Kübik bir eğrinin noktaları) {lean="none: the count of the points modulo p through the form of 4p as A squared plus 27 times B squared is a long computation with cubic characters that Mathlib does not have"}
 $p \equiv 1 \pmod 3$ bir asal olsun. Şu koşulları sağlayan $A$ ve $B$ tam sayıları vardır:
 $$ 4p = A^2 + 27B^2 \quad \text{ve} \quad A \equiv 1 \pmod 3 . $$ {#eq:cyfd-four-p}
 Bunlar $A$ ve $\lvert B \rvert$'yi tek bir biçimde belirler. $x^3 + y^3 = 1$ olan $(x, y) \in \mathbb{F}_p^2$ çiftlerinin sayısı $p - 2 + A$'dır.
@@ -80,7 +80,7 @@ $4p = A^2 + 27B^2$'den $\lvert A \rvert < 2\sqrt p$ elde ederiz. Demek ki noktal
 $200$'den küçük $p \equiv 1 \pmod 3$ asalları için $x^3 + y^3 = 1$'in noktalarının sayısı eksi $p - 2$. Bu sayı $A$'dır. Eğriler $\pm2\sqrt p$'dir.
 :::
 
-::: algorithm alg:cyfd-jacobi (Jacobi toplamları ve noktalar)
+::: algorithm alg:cyfd-jacobi (Jacobi toplamları ve noktalar) {lean="none: the output of the algorithm rests on the count of points through a Jacobi sum, which Mathlib does not have"}
 Girdi: bir $p \equiv 1 \pmod 3$ asalı. Çıktı: en küçük $h$ ilkel kökünde $\chi(h) = \omega$ olan karakter için $J(\chi, \chi) = a + b\omega$ olan $a, b$ tam sayıları. Bunlardan noktaların sayısını, $A$'yı ve $B$'yi elde ederiz.
 
 ```go file=examples/T2/cyclotomic/cyclotomic.go region=jacobi
@@ -116,7 +116,7 @@ Bütün çiftlerin doğrudan bir sayımı $p^2$ adım gerektirir, bu program ise
 
 Sayımın bir simetrisi vardır ve bu, Bölüm 4'ten bir soruyu yanıtlar (@sec:ramk-shapes).
 
-::: corollary cor:cyfd-two-cube ($2$'nin kübik karakteri)
+::: corollary cor:cyfd-two-cube ($2$'nin kübik karakteri) {lean="none: the proof uses the count of points through a Jacobi sum, which Mathlib does not have"}
 $p \equiv 1 \pmod 3$ olsun. O zaman $2$, $p$ modülünde ancak ve ancak $c$ ve $d$ tam sayılarıyla $p = c^2 + 27d^2$ ise bir küptür.
 :::
 
@@ -131,7 +131,7 @@ Böyle ilk asallar $31 = 2^2 + 27$, $43 = 4^2 + 27$, $109 = 1 + 27 \cdot 4$ ve $
 $J = J(\chi, \chi)$ sayısının normu $p$'dir, dolayısıyla $(J)$, $p$'nin üstündeki iki asaldan biridir. Hangisidir? Bunu karakter belirler. $p$'nin üstündeki bir $\mathfrak{p}$ asalı için $\mathbb{Z}[\omega]/\mathfrak{p}$ kalan sınıfı cismi $\mathbb{F}_p$'dir ve $1, \omega, \omega^2$ onun içinde birbirinden farklıdır. $a \not\equiv 0$ için $a^{(p-1)/3}$ kuvveti, $\mathbb{F}_p$'de $1$'in bir küpköküdür. Demek ki şu koşulu sağlayan tek bir karakter vardır:
 $$ \chi(a) \equiv a^{(p-1)/3} \pmod{\mathfrak{p}} \quad \text{şu elemanların her biri için: } a \in \mathbb{F}_p . $$ {#eq:cyfd-cubic-symbol}
 
-::: proposition prop:cyfd-jacobi-prime (3 üssü için çarpan)
+::: proposition prop:cyfd-jacobi-prime (3 üssü için çarpan) {lean="none: the factorization of the Jacobi sum in the Eisenstein integers needs the factorization of p there together with a cubic character, a long argument that Mathlib does not have"}
 @eq:cyfd-cubic-symbol ile verilen karakter için $(J(\chi, \chi)) = \mathfrak{p}$ olur.
 :::
 

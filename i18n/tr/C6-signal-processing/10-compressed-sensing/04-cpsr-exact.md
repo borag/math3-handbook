@@ -1,14 +1,14 @@
 ---
 title: "Tam geri kazanma"
 source: content/C6-signal-processing/10-compressed-sensing/04-cpsr-exact.md
-source_hash: "41d5f1f6"
+source_hash: "a8928692"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Şimdi dönüm noktasını ispatlıyoruz. Varsayım seyrek vektörlerin uzunlukları hakkındadır, sonuç ise 1-normu hakkındadır. Sıfır uzayı özelliği ikisini birleştirir.
 
-::: theorem thm:cpsr-exact-recovery (Taban takibiyle tam geri kazanma)
+::: theorem thm:cpsr-exact-recovery (Taban takibiyle tam geri kazanma) {lean="none: the exact recovery from delta_2k needs the null space property from the isometry constant with a split of the null vector into blocks of k entries, which has no short proof from Mathlib"}
 $A$, $\mathbb{K}$ üzerinde bir $m \times N$ matris ve $2k \le N$ olsun. $\delta_{2k} < \frac13$ ise her $k$-seyrek $x \in \mathbb{K}^N$ vektörü, $y = Ax$ için taban takibinin biricik çözümüdür.
 :::
 

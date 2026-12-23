@@ -1,7 +1,7 @@
 ---
 title: "Khi chỉ số chia hết cho p"
 source: content/T2-algebraic-number-theory/04-ramification/04-ramk-dedekind-criterion.md
-source_hash: "86e4002e"
+source_hash: "ea34d400"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta giữ các ký hiệu: $f(x)$ là đa thức tối tiểu của $a \in \mathc
 $$ f(x) = h_1(x)^{e_1} \cdots h_r(x)^{e_r} + p\,u(x) , $$ {#eq:ramk-criterion-setup}
 trong đó các $h_i(x)$ là monic với hệ số nguyên và các rút gọn $\bar h_i(x)$ của chúng bất khả quy và khác nhau.
 
-::: theorem thm:ramk-criterion (Tiêu chuẩn Dedekind)
+::: theorem thm:ramk-criterion (Tiêu chuẩn Dedekind) {lean="none: Mathlib không có tiêu chuẩn Dedekind ở dạng này, và chứng minh là một phép tính dài với các đa thức trên trường có p phần tử"}
 Số nguyên tố $p$ chia hết chỉ số $[\mathcal{O}_K : \mathbb{Z}[a]]$ khi và chỉ khi với một $i$ nào đó, cả $e_i \geq 2$ lẫn $\bar h_i(x)$ chia hết $\bar u(x)$ trong $\mathbb{F}_p[x]$ đều đúng.
 :::
 
@@ -36,7 +36,7 @@ Trong cả hai trường hợp, một phần tử sinh ra iđêan tối đại c
 :::
 
 ::: example ex:ramk-criterion-pure (Các đa thức bậc ba thuần túy tại 3)
-Cho $f(x) = x^3 - m$ với $m$ không có nhân tử lập phương, $m > 1$. Modulo $3$ nó là $(x - m)^3$, vì $m^3 \equiv m$. Ở đây
+Cho $f(x) = x^3 - m$ với $m$ không có ước lập phương, $m > 1$. Modulo $3$ nó là $(x - m)^3$, vì $m^3 \equiv m$. Ở đây
 $$ x^3 - m = (x - m)^3 + 3u(x) , \qquad u(x) = mx^2 - m^2x + \frac{m^3 - m}{3} , $$
 và $\bar h_1(x) = x - m$ chia hết $\bar u(x)$ khi và chỉ khi $u(m) = (m^3 - m)/3$ chia hết cho $3$. Vậy $3$ chia hết chỉ số của $\sqrt[3]{m}$ khi và chỉ khi $m^3 \equiv m \pmod 9$, tức là khi $m \equiv 0, 1$ hoặc $8 \pmod 9$. Với $m = 2$, chỉ số nguyên tố cùng nhau với $3$. Với $m = 10$ thì không, và chứng minh tạo ra số nguyên còn thiếu $z = (\theta - 10)^2/3$. Nó khác số nguyên $(1 + \theta + \theta^2)/3$ của Chương 2 ở phần tử $33 - 7\theta$ của $\mathbb{Z}[\theta]$.
 :::
@@ -49,7 +49,7 @@ Cho $a$ là một nghiệm của $x^3 - x^2 - 2x - 8$ và $K = \mathbb{Q}(a)$. T
 $$ x^3 - x^2 - 2x - 8 = x^2(x + 1) + 2(-x^2 - x - 4) , $$
 trong đó $x$ chia hết $x^2 + x$. Vậy ta không thể phân tích $2$ bằng $a$. Ta tính trực tiếp trong $\mathcal{O}_K$.
 
-::: proposition prop:ramk-no-power-basis (Trường bậc ba của Dedekind)
+::: proposition prop:ramk-no-power-basis (Trường bậc ba của Dedekind) {lean="none: trường bậc ba của Dedekind cần các phép tính tường minh về các số nguyên của nó và về sự phân rã của 2, mà Mathlib không có"}
 Cho $K$ là trường ở trên.
 
 1. Số nguyên tố $2$ phân rã hoàn toàn trong $K$.

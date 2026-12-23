@@ -1,7 +1,7 @@
 ---
 title: Kurallar ve çember aksiyomu
 source: content/S16-euclidean-geometry/11-constructions/01-cns-rules.md
-source_hash: "390bfd19"
+source_hash: "fea88fa6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ ise iki çemberin $AB$ doğrusunun her iki yanında birer ortak noktası vardır
 Koşul, $d$, $r$ ve $s$ sayılarının üçgen eşitsizliğini sağladığını söyler: her biri diğer ikisinin toplamından küçüktür. Gerçekten, $|r - s| < d$ demek $r < s + d$ ve $s < r + d$ demektir. @fig:cns-two-circles aksiyomu ve onun sağlanmayabileceği iki durumu gösterir.
 
 ::: figure fig:cns-two-circles {fig=s16-cns-two-circles width=0.95}
-Merkezleri $A$ ve $B$, yarıçapları $r$ ve $s$ olan, $d = AB$ olan iki çember. (a) Çemberler birbirinden çok uzaktır. (b) Aksiyom, $AB$'nin her iki yanında birer tane olan $P$ ve $Q$ ortak noktalarını verir. (c) Bir çember ötekinin içinde kalır.
+Merkezleri $A$ ve $B$, yarıçapları $r$ ve $s$ olan, $d = AB$ olan iki çember. (a) Çemberler birbirinden çok uzaktır: $d > r + s$. (b) Burada $|r - s| < d < r + s$ olur ve aksiyom, $AB$'nin her iki yanında birer tane olan $P$ ve $Q$ ortak noktalarını verir. (c) Bir çember ötekinin içinde kalır: $d < |r - s|$.
 :::
 
 ::: proposition prop:cns-two-circles (İki çember ne zaman kesişir)

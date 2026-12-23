@@ -1,7 +1,7 @@
 ---
 title: Tip olarak formüller
 source: content/F7-type-theory/03-curry-howard/02-cuho-correspondence.md
-source_hash: "c0de6096"
+source_hash: "cb989c87"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Bu kısımda doğal çıkarımın türetimleri, Bölüm 2'deki tipli terimlerle 
 ## İki sistem yan yana
 
 F2'deki koşullu önerme kuralları ile Bölüm 2'deki $\lambda$ ve uygulama için tipleme kuralları şunlardır:
-$$ \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \qquad\qquad \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\begin{matrix} [A]^{n} \\ \vdots \\ B \end{matrix}}{A \to B}\ {\to}\mathrm{I}^{n} \qquad \dfrac{A \to B \quad A}{B}\ {\to}\mathrm{E} \\[8pt] \dfrac{\Gamma, x : A \vdash M : B}{\Gamma \vdash \lambda x{:}A.M : A \to B}\ {\to}\mathrm{I} \qquad \dfrac{\Gamma \vdash M : A \to B \quad \Gamma \vdash N : A}{\Gamma \vdash M N : B}\ {\to}\mathrm{E} \end{gathered} $$
 Tipleme kurallarından terimleri ve bağlamları silersek mantığın kurallarını elde ederiz. Terimler, türetimin ne yaptığını kaydeder. Bağlamdaki bir $x$ değişkeni bir varsayımdır. $x : A$ ifadesi $\Gamma$ içinde olduğunda $\Gamma \vdash x : A$ türeten var kuralı, bir türetimin $A$ yaprağıdır. ${\to}\mathrm{I}$ kuralı $x$'i bağlamdan çıkarır ve $\lambda$ onu bağlar: bu, $n$ etiketli varsayımların kapatılmasıdır. ${\to}\mathrm{E}$ kuralı modus ponens'tir. $M N$ uygulaması ise hangi $A \to B$ türetiminin ve hangi $A$ türetiminin birleştirildiğini kaydeder.
 
 Bir değişkenin adı etiket görevi görür. Aynı formülün farklı etiketli iki varsayımı farklı kurallarla kapatılabilir ve değişkenler bunları birbirinden ayırır. $p \to p \to p$ formülünün yalnızca etiketleri farklı olan iki türetimi vardır: birinde en alttaki ${\to}\mathrm{I}^{1}$ kuralı $p$ yaprağını kapatır, ötekinde üstteki ${\to}\mathrm{I}^{2}$ kuralı kapatır. Bunlar $\lambda x{:}p.\lambda y{:}p.x$ ve $\lambda x{:}p.\lambda y{:}p.y$ terimleridir ve farklı fonksiyonlardır.
@@ -20,7 +20,7 @@ Bir değişkenin adı etiket görevi görür. Aynı formülün farklı etiketli 
 
 ::: definition def:cuho-proof-term (İspat terimi)
 [[proof-term|İspat terimi]], tipleri formül olan ve şu gramerle kurulan, Bölüm 2'deki Church biçiminde bir terimdir:
-$$ M ::= x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. $$
+$$ \begin{aligned} M ::= {} & x \mid \lambda x{:}A.M \mid M N \mid \langle M, N \rangle \mid \operatorname{fst} M \mid \operatorname{snd} M \mid \operatorname{inl}_B M \mid \operatorname{inr}_A M \\ &\mid \operatorname{case} M \operatorname{of} \operatorname{inl} x \Rightarrow N_1 \mid \operatorname{inr} y \Rightarrow N_2 \mid \operatorname{abort}_A M. \end{aligned} $$
 Tipleme kuralları, @def:stlc-typing içindeki var, ${\to}\mathrm{I}$ ve ${\to}\mathrm{E}$ kuralları, @sec:stlc-rules içindeki çarpım ve toplam kuralları ($A \times B$ yerine $A \wedge B$, $A + B$ yerine $A \vee B$ yazılarak) ve $\bot$ için şu kuraldır:
 $$ \dfrac{\Gamma \vdash M : \bot}{\Gamma \vdash \operatorname{abort}_A M : A}\ {\bot}\mathrm{E} $$
 $\Gamma$ bağlamında $A$'nın bir ispat terimi, $\Gamma \vdash M : A$ olan bir $M$ terimidir.

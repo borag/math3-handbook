@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/01-untyped-lambda/solutions.md
-source_hash: "0d4969b8"
+source_hash: "393eaa3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ $$ (\lambda y.\lambda z.K z(y z))K \to_\beta (\lambda y.\lambda z.(\lambda y.z)(
 İkisi de $4$ adım atar. 13. satır, normal sıra:
 $$ (\lambda x.x x)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda y.(\lambda z.z)y)(\lambda y.(\lambda z.z)y) \to_\beta (\lambda z.z)(\lambda y.(\lambda z.z)y) \to_\beta \lambda y.(\lambda z.z)y \to_\beta \lambda y.y, $$
 $4$ adımda. Uygulamalı sıra önce argümanı indirger: $(\lambda x.x x)(\lambda y.y) \to_\beta (\lambda y.y)(\lambda y.y) \to_\beta \lambda y.y$, $3$ adımda. 19. satırda her adımda bir redeks vardır, bu yüzden iki strateji aynıdır:
-$$ (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) \to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), $$
+$$ \begin{aligned} (\lambda n.\lambda f.\lambda x.f(n f x))(\lambda f.\lambda x.f x) &\to_\beta \lambda f.\lambda x.f((\lambda f.\lambda x.f x)f x) \\ &\to_\beta \lambda f.\lambda x.f((\lambda x.f x)x) \to_\beta \lambda f.\lambda x.f(f x), \end{aligned} $$
 $3$ adımda. `examples` içinde çalıştırılan `go run ./F7/ulc/cmd/ulc 'S K K'` ve `go run ./F7/ulc/cmd/ulc -a 'S K K'` komutları bu izleri yazdırır, diğer iki satırın komutları da öyle.
 :::
 
@@ -189,7 +189,7 @@ $k = 0$ ile bu $\ulcorner M[x := N] \urcorner = \ulcorner M \urcorner_x[0 := \ul
 1. $M = M'$ bir değişkendir. $x$ ise $M[x := N] = N \Rightarrow N' = M'[x := N']$. Değilse iki taraf da aynı değişkendir ve 1. kural uygulanır.
 2. $M = \lambda y.P \Rightarrow \lambda y.P'$. O zaman $M[x := N] = \lambda y.P[x := N]$ olur ve tümevarım hipotezi ile 2. kural $\lambda y.P[x := N] \Rightarrow \lambda y.P'[x := N'] = M'[x := N']$ verir.
 3. $M = P Q \Rightarrow P' Q'$. İki parça için tümevarım hipotezi ve 3. kural.
-4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, $P \Rightarrow P'$ ve $Q \Rightarrow Q'$ ile. O zaman $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$ olur ve 4. kural ile tümevarım hipotezleri $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$ verir. Yerine koyma lemması @thm:ulc-substitution-lemma, $y \neq x$ değişkenleri ve $y \notin \operatorname{FV}(N')$ koşuluyla, bu terimin $P'[y := Q'][x := N'] = M'[x := N']$ olduğunu söyler.
+4. $M = (\lambda y.P) Q \Rightarrow P'[y := Q']$, $P \Rightarrow P'$ ve $Q \Rightarrow Q'$ ile. O zaman $M[x := N] = (\lambda y.P[x := N])\, Q[x := N]$ olur ve 4. kural ile tümevarım hipotezleri $M[x := N] \Rightarrow P'[x := N'][y := Q'[x := N']]$ verir. Yerine koyma lemması (@thm:ulc-substitution-lemma), $y \neq x$ değişkenleri ve $y \notin \operatorname{FV}(N')$ koşuluyla, bu terimin $P'[y := Q'][x := N'] = M'[x := N']$ olduğunu söyler.
 :::
 
 ::: solution exr:ulc-church-rosser-proof

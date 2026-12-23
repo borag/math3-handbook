@@ -1,7 +1,7 @@
 ---
 title: "Örnekleri yuvarlamak"
 source: content/C6-signal-processing/02-sampling/06-smpl-quantization.md
-source_hash: "ea556509"
+source_hash: "20819286"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $D$, $[-\frac\Delta2, \frac\Delta2)$ üzerinde düzgün dağılmış ve $X$ gird
 
 Uygulamada $D$ bir rastgele sayı üretecinden gelir ve alıcı aynı üreteci aynı tohumla çalıştırır.
 
-::: theorem thm:smpl-dither (Titretme gürültüsü hatayı bağımsız kılar)
+::: theorem thm:smpl-dither (Titretme gürültüsü hatayı bağımsız kılar) {lean="none: the independence of the error and the input needs a computation with the law of a sum of independent variables and the uniform law modulo the step, which Mathlib does not give as a short proof"}
 $X$ herhangi bir gerçek rastgele değişken, $D$ ve $Y$ de @def:smpl-dither tanımındaki gibi olsun. O zaman $Y - X$ hatası $(-\frac\Delta2, \frac\Delta2]$ üzerinde düzgün dağılmıştır ve $X$'ten bağımsızdır.
 
 Aynısı, her birinin kendi titretme gürültüsü varsa ve bu gürültüler birbirinden ve listenin bütününden bağımsızsa, ortak dağılımı ne olursa olsun bir girdi listesi için de geçerlidir. O zaman hatalar düzgün dağılmıştır ve birbirinden ve listenin bütününden bağımsızdır.

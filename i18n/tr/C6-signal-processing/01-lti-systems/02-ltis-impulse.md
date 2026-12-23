@@ -1,7 +1,7 @@
 ---
 title: "Darbe yanıtı"
 source: content/C6-signal-processing/01-lti-systems/02-ltis-impulse.md
-source_hash: "14dd6f54"
+source_hash: "4744a8f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Sol sütun: $0, 1, 2$ zamanlarındaki $x = (1, 2, -1)$ girdisi, kaydırılmış 
 
 Sonsuz bir sinyal için $k$ üzerinden toplam sonsuzdur. $T$'nin toplamla yerini yine de değiştirebilir miyiz? $p < \infty$ olan $\ell^p$'de, $T$ sınırlı olduğu anda, yani bir $C$ sabiti için $\lVert Tx \rVert_p \le C \lVert x \rVert_p$ olduğunda, bunu yapabiliriz. Böyle en küçük $C$, $\lVert T \rVert$ normudur.
 
-::: theorem thm:ltis-convolution (Sınırlı DZD sistemleri evrişimdir)
+::: theorem thm:ltis-convolution (Sınırlı DZD sistemleri evrişimdir) {lean="none: Mathlib has lp spaces, but not the duality of l^p and l^q with the norm of the impulse response, nor the convergence of the convolution sum for a bounded system on l^p"}
 $1 \le p < \infty$ olsun ve $T \colon \ell^p \to \ell^p$, darbe yanıtı $h = T\delta$ olan, doğrusal, sınırlı ve zamanla değişmeyen bir dönüşüm olsun. $q$ eşlenik üs olsun, yani $\frac1p + \frac1q = 1$. O zaman $h \in \ell^p \cap \ell^q$ ve $\lVert h \rVert_q \le \lVert T \rVert$ olur. Her $x \in \ell^p$ ve her $n$ için
 $$ (Tx)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] $$ {#eq:ltis-convolution-sum}
 toplamı mutlak yakınsar ve değeri budur.
@@ -52,7 +52,7 @@ Sonlu sinyaller $\ell^\infty$'da yoğun değildir, çünkü sabit $1$ sinyalinin
 
 Bir $L$ [[banach-limit|Banach limiti]], sınırlı her gerçek diziye bir $L(u_1, u_2, \dots)$ sayısı verir. Doğrusaldır, negatif olmayan dizilerde negatif değildir, $1$ sabitinde $1$'dir ve birinci terim atıldığında değişmez (@def:hahn-banach-limit). Böyle bir $L$ vardır ve her yakınsak dizinin limitine eşittir (@thm:hahn-banach-limit-exists). Karmaşık diziler için $L$'yi iki parçaya da uygularız.
 
-::: proposition prop:ltis-banach-limit (Darbe yanıtı 0 olan bir sistem)
+::: proposition prop:ltis-banach-limit (Darbe yanıtı 0 olan bir sistem) {lean="none: Mathlib has no Banach limits, which need the Hahn-Banach theorem with a shift-invariant functional on l^infinity"}
 $L$ bir Banach limiti olsun. $x \in \ell^\infty$ için $Tx$, değeri $L(x[1], x[2], x[3], \dots)$ olan sabit sinyal olsun. O zaman $T \colon \ell^\infty \to \ell^\infty$ doğrusaldır, $1$ normuyla sınırlıdır ve zamanla değişmez. Darbe yanıtı $0$'dır, ama $T$ sabit $1$ sinyalini kendisine gönderir.
 :::
 

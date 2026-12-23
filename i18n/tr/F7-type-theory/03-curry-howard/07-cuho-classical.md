@@ -1,7 +1,7 @@
 ---
 title: Klasik mantık ve kontrol
 source: content/F7-type-theory/03-curry-howard/07-cuho-classical.md
-source_hash: "ea626f95"
+source_hash: "107afb71"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Klasik mantıkta $\neg\neg A$ ile $A$ denktir, ama sezgici mantıkta $\neg\neg A
 
 ::: definition def:cuho-negative (Negatif çeviri)
 Bir $A$ formülünün **negatif çeviri**si (negative translation) $A^{\mathrm{N}}$, $A$ üzerinde tümevarımla tanımlanır:
-$$ p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \qquad (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). $$
+$$ \begin{gathered} p^{\mathrm{N}} = \neg\neg p, \qquad \bot^{\mathrm{N}} = \bot, \qquad (A \wedge B)^{\mathrm{N}} = A^{\mathrm{N}} \wedge B^{\mathrm{N}}, \\ (A \to B)^{\mathrm{N}} = A^{\mathrm{N}} \to B^{\mathrm{N}}, \qquad (A \vee B)^{\mathrm{N}} = \neg(\neg A^{\mathrm{N}} \wedge \neg B^{\mathrm{N}}). \end{gathered} $$
 Formüllerden oluşan bir $\Gamma$ kümesi için $\Gamma^{\mathrm{N}}$, formüllerinin çevirilerinden oluşan kümedir.
 :::
 
@@ -42,7 +42,7 @@ func Negative(a *Prop) *Prop {
 ```
 
 Üçüncü hâlin olmazlığı $p \vee \neg p$ formülünün çevirisi $\neg(\neg\neg\neg p \wedge \neg\neg\neg\neg p)$'dir ve @sec:cuho-inhabitation kısmındaki arama şu terimi bulur:
-$$ \lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). $$
+$$ \begin{aligned} &\lambda x_1{:}\neg\neg\neg p \wedge \neg\neg\neg\neg p.\operatorname{fst} x_1 \\ &\quad (\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(\operatorname{snd} x_1 (\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))). \end{aligned} $$
 $\neg\neg p \to p$'nin çevirisi $\neg\neg\neg\neg p \to \neg\neg p$'dir ve bu çevirinin terimi $\lambda x_1{:}\neg\neg\neg\neg p.\lambda x_2{:}\neg p.x_2(\operatorname{abort}_p(x_1(\lambda x_3{:}\neg\neg p.x_3(\lambda x_4{:}p.x_2 x_4))))$ olur.
 
 Çeviriyi işleten adım, çift değilleme hakkında bir lemmadır. $\vdash_{\mathrm{i}} \neg\neg B \to B$ ise bir $B$ formülüne *kararlı* denir.

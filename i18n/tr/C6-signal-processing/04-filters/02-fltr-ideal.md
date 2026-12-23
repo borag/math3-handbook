@@ -1,7 +1,7 @@
 ---
 title: "İdeal alçak geçiren filtre"
 source: content/C6-signal-processing/04-filters/02-fltr-ideal.md
-source_hash: "2316d65b"
+source_hash: "3aee43ee"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bu, @thm:ltis-multiplier teoremindeki sistemlerden biridir. Darbe yanıtının �
 $$ h[n] = \frac{1}{2\pi} \int_{-\omega_c}^{\omega_c} e^{in\omega}\, d\omega = \frac{\sin \omega_c n}{\pi n} \quad (n \ne 0), \qquad h[0] = \frac{\omega_c}{\pi} . $$ {#eq:fltr-ideal-taps}
 $\omega_c = \frac{\pi}{2}$ için filtre katsayıları $0$'da $\frac12$, sonra iki yanda $\frac1\pi, 0, -\frac{1}{3\pi}, 0, \frac{1}{5\pi}, \dots$'dir.
 
-::: proposition prop:fltr-ideal (İdeal filtrenin yapabildikleri ve yapamadıkları)
+::: proposition prop:fltr-ideal (İdeal filtrenin yapabildikleri ve yapamadıkları) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but the Lean files do not identify l^2 signals with L^2 of the circle, which the ideal filter as an orthogonal projection needs"}
 Kesim frekansı $\omega_c$ olan ideal alçak geçiren filtre, $\ell^2$'nin, $\omega_c < \lvert \omega \rvert \le \pi$ olan hemen hemen her $\omega$ için $\hat x(\omega) = 0$ olan $x$ sinyalleri üzerine dik izdüşümüdür. Ne nedensel ne de kararlıdır.
 :::
 
@@ -32,7 +32,7 @@ $h[-1] = \frac{\sin \omega_c}{\pi} > 0$ olduğundan filtre nedensel değildir. K
 
 Başka bir nedensel filtre bir bant üzerinde tam olarak $0$ olabilir mi? Tek tek frekanslarda bu kolaydır: üç komşunun ortalaması $\frac{2\pi}{3}$'ü giderir. Bir aralık üzerinde olanaksızdır.
 
-::: theorem thm:fltr-causal-gap (Nedensel, kararlı bir filtrenin boşluğu yoktur)
+::: theorem thm:fltr-causal-gap (Nedensel, kararlı bir filtrenin boşluğu yoktur) {lean="none: Mathlib has no theorem that a causal l^1 filter whose response vanishes on an interval is 0, which needs the boundary uniqueness of functions in the Hardy space"}
 $h \in \ell^1$ ve $n < 0$ için $h[n] = 0$ olsun. Uzunluğu pozitif olan bir aralıktaki her $\omega$ için $\hat h(\omega) = 0$ ise $h = 0$'dır.
 :::
 

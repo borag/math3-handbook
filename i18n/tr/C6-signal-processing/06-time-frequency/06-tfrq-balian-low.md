@@ -1,7 +1,7 @@
 ---
 title: "İyi bir taban neden yoktur"
 source: content/C6-signal-processing/06-time-frequency/06-tfrq-balian-low.md
-source_hash: "6bcc6c3c"
+source_hash: "3c467358"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bu, sınırsız büyür, dolayısıyla $\Delta(\hat g) = \infty$'dur.
 
 Pencerenin bir sıçramasının bedeli, dönüşümünün sonsuz bir yayılımıdır. Daha pürüzsüz bir pencere daha iyisini yapabilir mi? Cevap **Balian-Low teoremi**dir.
 
-::: theorem thm:tfrq-balian-low (Balian ve Low)
+::: theorem thm:tfrq-balian-low (Balian ve Low) {lean="none: Mathlib has no Balian-Low theorem, which needs the Zak transform and its zeros"}
 $g \in L^2(\mathbb{R})$ ve $ab = 1$ olsun. $g$'nin $a$, $b$ adımlı Gabor sistemi $L^2(\mathbb{R})$'nin bir ortonormal tabanıysa şu geçerlidir:
 $$ \Delta(g) = \infty \quad \text{ya da} \quad \Delta(\hat g) = \infty . $$ {#eq:tfrq-balian-low}
 :::

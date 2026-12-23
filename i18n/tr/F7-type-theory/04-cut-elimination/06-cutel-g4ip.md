@@ -1,7 +1,7 @@
 ---
 title: Döngüsüz bir hesap
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "cbc06cd9"
+source_hash: "faf4e756"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Döngüyü kaldıran kural $\mathrm{L}{\to}{\to}$ kuralıdır. Şöyle okunur: $
 ## Arama durur
 
 Her formüle bir ağırlık veririz:
-$$ w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \quad w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. $$
+$$ \begin{gathered} w(p) = w(\bot) = 1, \quad w(A \wedge B) = w(A) + w(B) + 2, \\ w(A \vee B) = w(A) + w(B) + 1, \quad w(A \to B) = w(A) + w(B) + 1. \end{gathered} $$
 Sayıların iki sonlu çoklu kümesi $M$ ve $N$ için, $N$ eğer $M$'den en az bir elemanın çıkarılması ve çıkarılan her eleman için ondan küçük sonlu sayıda eleman eklenmesiyle elde ediliyorsa $N \prec M$ yazarız. Bir $\Gamma \Rightarrow C$ sekuentinin *ağırlığı*, $\Gamma$ ve $C$ formüllerinin ağırlıklarının çoklu kümesidir.
 
 ::: theorem thm:cutel-g4ip-terminates (G4ip durur)

@@ -1,7 +1,7 @@
 ---
 title: "Bir filtreden bir fonksiyona"
 source: content/C6-signal-processing/07-wavelets/05-wvlt-cascade.md
-source_hash: "d1348c6a"
+source_hash: "241c86c6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Buraya kadar ölçekleme fonksiyonu önce geldi ve filtreyi verdi. Yeni dalgacı
 $$ \hat\varphi(\xi) = m_0\Big( \frac{2\pi\xi}{2} \Big) \, m_0\Big( \frac{2\pi\xi}{4} \Big) \cdots m_0\Big( \frac{2\pi\xi}{2^n} \Big) \, \hat\varphi\Big( \frac{\xi}{2^n} \Big) . $$ {#eq:wvlt-iterate}
 $n \to \infty$ için son çarpan $\hat\varphi(0)$'a yakınsar. Demek ki filtre $\hat\varphi$'yi, bu sabit dışında, sonsuz bir çarpım olarak belirler.
 
-::: theorem thm:wvlt-cohen (Filtreden ölçekleme fonksiyonuna)
+::: theorem thm:wvlt-cohen (Filtreden ölçekleme fonksiyonuna) {lean="none: Cohen's condition needs the infinite product of the filter response and its convergence in L^2 of the line, which Mathlib does not have"}
 $h[n]$, $N_1 \le n \le N_2$ dışında $0$ olsun, $\sum_n h[n] = \sqrt2$ olsun ve $h$ bir eşlenik ayna filtresi olsun. $|\omega| \le \frac\pi2$ için $m_0(\omega) \ne 0$ olduğunu varsayalım. O zaman
 $$ \Phi(\xi) = \prod_{j=1}^\infty m_0\Big( \frac{2\pi\xi}{2^j} \Big) $$ {#eq:wvlt-product}
 çarpımı her $\xi$ için yakınsar ve $[N_1, N_2]$ dışında $0$ olan bir $\varphi \in L^2(\mathbb{R})$ fonksiyonunun dönüşümüdür. Bu $\varphi$, filtresi $h$ olan bir çok çözünürlüklü analizin ölçekleme fonksiyonudur.

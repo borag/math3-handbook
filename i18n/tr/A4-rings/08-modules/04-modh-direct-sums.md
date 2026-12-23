@@ -1,7 +1,7 @@
 ---
 title: Direkt toplamlar ve çarpımlar
 source: content/A4-rings/08-modules/04-modh-direct-sums.md
-source_hash: "1eb94033"
+source_hash: "2537d068"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $M = N \oplus K$ ise $m = n + k$ yazın ve $p(m) = n$ alın. Bu, @prop:modh-inte
 :::
 
 Bir direkt toplam, içine ve dışına giden dönüşümlerle de belirlenir. Bir $M \oplus N \to P$ homomorfizması, $M \to P$ ve $N \to P$ homomorfizmalarından oluşan bir ikilidir. Bir $P \to M \oplus N$ homomorfizması da $P \to M$ ve $P \to N$ ikilisidir. Sembollerle şöyle yazılır:
-$$ \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \qquad \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . $$
+$$ \begin{gathered} \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \\ \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . \end{gathered} $$
 Birinci dönüşüm $\varphi \mapsto (\varphi\iota_1, \varphi\iota_2)$, ikincisi $\psi \mapsto (p_1\psi, p_2\psi)$ biçimindedir.
 
 ::: check chk:modh-direct-sums

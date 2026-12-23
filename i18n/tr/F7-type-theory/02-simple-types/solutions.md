@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/F7-type-theory/02-simple-types/solutions.md
-source_hash: "4acf6a38"
+source_hash: "63175b3f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ her $B'$ tipi için geçerlidir. $A = B' = o$ için `go run ./F7/stlc/cmd/stlc '
 
 ::: solution exr:stlc-skk
 $S$'deki $x$, $y$ ve $z$ değişkenlerinin tipleri $t_1$, $t_2$ ve $t_3$'tür. Üç uygulaması $t_4$, $t_5$ ve $t_6$ alır. Birinci $K$ için $t_7$ ve $t_8$, $S K$ uygulaması için $t_9$, ikinci $K$ için $t_{10}$ ve $t_{11}$, bütün terim için $t_{12}$ alınır. Denklemler şunlardır:
-$$ t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \quad t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. $$
+$$ \begin{gathered} t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \\ t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. \end{gathered} $$
 `go run ./F7/stlc/cmd/stlc -infer '(λx.λy.λz.xz(yz))(λx.λy.x)(λx.λy.x)'` komutu bunları ve $15$ birleştirme adımını yazdırır, `type α → α` ile biter. Yolda $t_9$ yerine $(t_7 \to t_8) \to t_7 \to t_7$ koyar, bu $S K$'nin tipidir. Sonra $t_7$ yerine $t_{10}$, $t_8$ yerine $t_{11} \to t_{10}$ ve $t_{12}$ yerine $t_{10} \to t_{10}$ koyar. Bütün terimin tipi $\tau(M) = t_{12}$'dir, yani $t_{10} \to t_{10}$ olur ve komut bunu `α → α` diye yazdırır. Böylece birinci $K$, $t_{10} \to (t_{11} \to t_{10}) \to t_{10}$ tipinde, ikinci $K$ ise $t_{10} \to t_{11} \to t_{10}$ tipinde kullanılır, tıpkı @exr:stlc-church-s alıştırmasındaki $A = t_{10}$ ve $B' = t_{11}$ gibi.
 :::
 

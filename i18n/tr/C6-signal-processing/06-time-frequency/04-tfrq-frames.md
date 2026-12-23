@@ -1,7 +1,7 @@
 ---
 title: "Çatılar"
 source: content/C6-signal-processing/06-time-frequency/04-tfrq-frames.md
-source_hash: "ab42b7b8"
+source_hash: "bd13f6f2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $\Phi^*$ sınırlı olduğundan birinci toplam her $c \in \ell^2(I)$ için, herh
 
 Çatı operatörü tersinirdir. Cauchy-Schwarz eşitsizliği gereğince $\lVert \Phi^* \Phi f \rVert \ge A \lVert f \rVert$'dir, dolayısıyla operatör birebirdir ve görüntüsü kapalıdır (@thm:bop-closed-range). Görüntüye ortogonal olan bir vektör $(\Phi^* \Phi)^* = \Phi^* \Phi$'nin çekirdeğindedir, dolayısıyla $0$'dır. Demek ki görüntü $\mathcal{H}$'dir ve tersin normu en çok $\frac1A$'dır.
 
-::: theorem thm:tfrq-dual-frame (Dual çatı)
+::: theorem thm:tfrq-dual-frame (Dual çatı) {lean="none: Mathlib has no frame operator with its inverse and the dual frame in a Hilbert space"}
 $(\varphi_n)$, sınırları $A$, $B$ olan bir çatı ve $\tilde\varphi_n = (\Phi^* \Phi)^{-1} \varphi_n$ olsun.
 
 1. $(\tilde\varphi_n)$, sınırları $\frac1B$, $\frac1A$ olan bir çatıdır ve her $f \in \mathcal{H}$ için şu geçerlidir:
@@ -90,7 +90,7 @@ for n, p := range phi {
 return u, c
 ```
 
-::: proposition prop:tfrq-frame-algorithm (Hız)
+::: proposition prop:tfrq-frame-algorithm (Hız) {lean="none: the rate of the frame algorithm needs the frame operator and the spectral bound of a self-adjoint operator between A and B, which Mathlib does not combine in this form"}
 $u_K$, @alg:tfrq-frame algoritmasının sonucu, $u$ da $\Phi^* \Phi u = h$'nin çözümü olsun. O zaman şu geçerlidir:
 $$ \lVert u - u_K \rVert \le \Big( \frac{B - A}{B + A} \Big)^K \lVert u \rVert . $$ {#eq:tfrq-frame-rate}
 :::

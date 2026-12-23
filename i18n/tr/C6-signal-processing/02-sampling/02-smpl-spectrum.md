@@ -1,7 +1,7 @@
 ---
 title: "Örneklerin spektrumu"
 source: content/C6-signal-processing/02-sampling/02-smpl-spectrum.md
-source_hash: "b678311f"
+source_hash: "7598e7e9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $f(t) = e^{-\pi t^2}$ olsun; bu fonksiyon kendi dönüşümüdür. Saniyede iki 
 
 Bir $x$ sinyali için, periyodu $2\pi$ olan $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$ fonksiyonunu yazıyoruz. $x[n]$ sayıları $\frac nF$ zamanlarına aittir, dolayısıyla $e^{2\pi i \xi t}$ dalgasının örnekleri $\omega = \frac{2\pi \xi}{F}$ ile $e^{in\omega}$'dır. $\xi = \frac F2$ katlanma frekansı $\omega = \pi$'ye karşılık gelir.
 
-::: theorem thm:smpl-spectrum (Örneklerin spektrumu)
+::: theorem thm:smpl-spectrum (Örneklerin spektrumu) {lean="none: Mathlib has the Poisson summation formula, but not the version for the samples of f with the given decay of f and its transform, nor the second part for band-limited functions"}
 $F > 0$ ve $x[n] = f(\frac nF)$ olsun.
 
 1. $f$ sürekli olsun ve bir $C, \eta > 0$ çifti ve bütün gerçek $t$'ler için $|f(t)|$ ve $|\hat f(t)|$'nin ikisi de en çok $C(1 + |t|)^{-1-\eta}$ olsun. O zaman her gerçek $\omega$ için

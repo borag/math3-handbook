@@ -1,7 +1,7 @@
 ---
 title: "Rastgele matrisler bunu yapar"
 source: content/C6-signal-processing/10-compressed-sensing/06-cpsr-random.md
-source_hash: "dd6304d0"
+source_hash: "eba32ca1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bu kısımda $A$, elemanları beklenen değeri $0$ ve varyansı $\frac1m$ olan b
 
 $\lVert x \rVert = 1$ olan bir $x \in \mathbb{R}^N$'yi sabitleyin. $Ax$'in her elemanı bağımsız normal değişkenlerin bir $\sum_j a_{ij} x_j$ toplamıdır, dolayısıyla beklenen değeri $0$ ve varyansı $\frac1m \sum_j x_j^2 = \frac1m$ olan bir normal değişkendir. Dolayısıyla $\lVert Ax \rVert^2$, standart normal değişkenlerin $m$ bağımsız karesinin ortalamasıdır ve beklenen değeri $1$'dir.
 
-::: lemma lem:cpsr-concentration (Yoğunlaşma)
+::: lemma lem:cpsr-concentration (Yoğunlaşma) {lean="none: the concentration of the norm of a Gaussian vector needs the moment generating function of the chi-squared law and a Chernoff bound, which Mathlib does not combine"}
 $\lVert x \rVert = 1$ ve $0 < t < 1$ olsun. O zaman şu geçerlidir:
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( -m \Big( \frac{t^2}{4} - \frac{t^3}{6} \Big) \Big) . $$ {#eq:cpsr-concentration}
 :::
@@ -31,7 +31,7 @@ $t = 0.4$'te oran $0.026$, sınır $0.306$'dır. Sınır keskin değildir, ama $
 
 $s$ sütunluk bir $S$ kümesi için, desteği $S$ içinde olan bütün birim vektörleri birden denetlememiz gerekir ve bunlar sonsuz çokluktadır. Ama $x$ az değiştiğinde $\lVert Ax \rVert$ az değişir. Demek ki sonlu bir ağ yeter.
 
-::: lemma lem:cpsr-net (Küre üzerinde ağlar)
+::: lemma lem:cpsr-net (Küre üzerinde ağlar) {lean="none: the net on the sphere needs a volume comparison of balls in R^s for a maximal separated set, which Mathlib does not give in this form"}
 $0 < \rho \le 1$ olsun. $\mathbb{R}^s$'nin birim küresinin en çok $\big( 1 + \frac2\rho \big)^s$ noktasından oluşan öyle bir $Q$ kümesi vardır ki kürenin her noktasının $Q$'nun bir noktasına uzaklığı $\rho$'dan küçüktür.
 :::
 
@@ -41,7 +41,7 @@ $Q$ kümesi, @def:cpt-epsilon-net anlamında bir ağdır. İspat için, herhangi
 Birim çember üzerinde $\rho = \frac12$ olan bir ağ. $12$ noktasının aralarındaki uzaklıklar en az $\rho$'dur, dolayısıyla çevrelerindeki $\frac\rho2$ yarıçaplı çemberler üst üste binmez. Hepsi $1 + \frac\rho2$ yarıçaplı kesikli çemberin içindedir. Lemma $25$ noktaya izin verir.
 :::
 
-::: lemma lem:cpsr-subspace (Ağdan alt uzaya)
+::: lemma lem:cpsr-subspace (Ağdan alt uzaya) {lean="none: the bound on the operator norm from the values on a net needs the spectral theorem for a symmetric matrix and a nearest net point, which has no short proof from Mathlib"}
 $B$ simetrik bir $s \times s$ matris ve $Q$, $\rho = \frac14$ ile @lem:cpsr-net lemmasındaki gibi bir ağ olsun. Her $q \in Q$ için $|\langle q, Bq \rangle| \le \frac\delta2$ ise $\lVert B \rVert \le \delta$'dır.
 :::
 
@@ -53,7 +53,7 @@ dolayısıyla $\lVert B \rVert \le \frac\delta2 + 2 \cdot \frac14 \lVert B \rVer
 
 ## Bütün sütun kümeleri
 
-::: theorem thm:cpsr-gaussian (Normal matrislerin izometri sabitleri küçüktür)
+::: theorem thm:cpsr-gaussian (Normal matrislerin izometri sabitleri küçüktür) {lean="none: the isometry constants of Gaussian matrices need the concentration lemma, the nets and a union bound over all supports, which the Lean files do not state"}
 $1 \le s \le N$, $0 < \delta < 1$ ve $0 < \eta < 1$ olsun. Şu koşul sağlanıyorsa
 $$ m \ge \frac{24}{\delta^2} \Big( s \log \frac{9eN}{s} + \log \frac2\eta \Big) , $$ {#eq:cpsr-rows}
 en az $1 - \eta$ olasılıkla $\delta_s \le \delta$'dır.
@@ -97,7 +97,7 @@ Büyük farkın üç nedeni vardır. Ağ ve birleşim için sınırlar cömertti
 
 Normal değişkenler vazgeçilmez değildir. İki durumlu bir makine rastgele işaretler kullanabilir.
 
-::: proposition prop:cpsr-signs (Rastgele işaretler)
+::: proposition prop:cpsr-signs (Rastgele işaretler) {lean="none: the concentration for random signs needs a bound on the moment generating function of a Rademacher chaos, which Mathlib does not have"}
 $A$'nın elemanları bağımsız olsun ve $\frac{1}{\sqrt m}$ ve $-\frac{1}{\sqrt m}$ değerlerinin her birini $\frac12$ olasılıkla alsın. $\lVert x \rVert = 1$ ve $0 < t \le \frac12$ olsun. O zaman şu geçerlidir:
 $$ \mathbb{P}\big( \big| \lVert Ax \rVert^2 - 1 \big| \ge t \big) \le 2 \exp\Big( - \frac{m t^2}{6} \Big) . $$ {#eq:cpsr-signs}
 Bunun sonucu olarak @thm:cpsr-gaussian, aynı @eq:cpsr-rows koşuluyla, bu matrisler için de geçerlidir.

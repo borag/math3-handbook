@@ -1,7 +1,7 @@
 ---
 title: "F sisteminde veri"
 source: content/F7-type-theory/05-system-f/03-sysf-encodings.md
-source_hash: "3f698078"
+source_hash: "53ac3832"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ F sisteminde temel tip yoktur, ama yine de Boolean değerleri, sayıları, ikili
 ::: definition def:sysf-encoding (Verilerin kodlamaları)
 Boolean değerlerin, doğal sayıların, çarpımların, toplamların, listelerin ve boş tipin tipleri şunlardır:
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
-$$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
+$$ \begin{gathered} A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \\ \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, \end{gathered} $$
 burada $X$, $A$ ya da $B$ içinde serbest değildir. Kurucular, aşağıdaki kütüphanenin $\mathrm{true}$, $\mathrm{false}$ terimleri, $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$ sayı terimleri, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ ve $\mathrm{cons}$ terimleridir. Bunlara veri tiplerinin **impredikatif kodlama**ları (impredicative encodings) denir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/N2-multivariable-calculus/06-higher-derivatives/solutions.md
-source_hash: "fab8f9c9"
+source_hash: "c85fb8ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $(1 + h)(1 - k + k^2) = 1 + h - k - hk + k^2 + hk^2$ çarpımı, üçüncü mert
 
 ::: solution exr:hder-second-counterexample
 1. $(x, y) \ne (0, 0)$ için bölüm kuralı şunu verir:
-$$ f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \qquad f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . $$
+$$ \begin{gathered} f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \\[6pt] f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . \end{gathered} $$
 Orijinde $f(x, 0) = 0$ ve $f(0, y) = 0$, bu yüzden $f_x(0, 0) = f_y(0, 0) = 0$.
 2. $r^2 = x^2 + y^2$ olsun. $x^2 \le r^2$ ve $x^2 + 3y^2 \le 3r^2$ olduğundan $|f_x| \le |y| \cdot r^2 \cdot 3r^2 / r^4 = 3|y|$ bulunur. $|x^2 - y^2| \le r^2$ ve $x^2 \le r^2$ olduğundan $|f_y| \le |x| \cdot x^2 \cdot r^2 / r^4 \le |x|$ bulunur. Orijinden uzakta $f_x$ ve $f_y$ sürekli fonksiyonların oranlarıdır. Orijinde sınırlar $f_x \to 0$ ve $f_y \to 0$ verir, bunlar oradaki değerlerdir. Bu yüzden $f$, $C^1$ sınıfındadır.
 3. $f_x$ formülünde $x^2$ çarpanı vardır, bu yüzden bütün $y$ için $f_x(0, y) = 0$ ve $f_{xy}(0, 0) = 0$. $x \ne 0$ için $f_y(x, 0) = x^5 / x^4 = x$ ve $f_y(0, 0) = 0$, yani bütün $x$ için $f_y(x, 0) = x$ ve $f_{yx}(0, 0) = 1$. @thm:schwarz gereğince karışık kısmi türevlerin ikisi birden orijinde sürekli olamaz.

@@ -1,14 +1,14 @@
 ---
 title: "Kuadratik cisimlerin sınıf sayıları"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/07-dzet-quadratic.md
-source_hash: "922ba835"
+source_hash: "ac774d23"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir kuadratik cisim için formül, tam sayılarla bir hesaba dönüşür. Burada $K$, diskriminantı $d$ ve karakteri $\chi_d$ olan bir kuadratik cisimdir; $w$ ve $h$ ise sırasıyla $w_K$ ve $h_K$'dir. $d > 0$ için $\varepsilon > 1$ temel birim olsun.
 
-::: proposition prop:dzet-quadratic-factorization (İki çarpan)
+::: proposition prop:dzet-quadratic-factorization (İki çarpan) {lean="none: the proof uses the Euler product of the Dedekind zeta function, which Mathlib does not have"}
 $\operatorname{Re} s > 1$ için $\zeta_K(s) = \zeta(s)L(s, \chi_d)$ olur. Dolayısıyla şu geçerlidir:
 $$ L(1, \chi_d) = \frac{2\pi h}{w\sqrt{\lvert d\rvert}} \quad (d < 0), \qquad L(1, \chi_d) = \frac{2h\log\varepsilon}{\sqrt d} \quad (d > 0) . $$ {#eq:dzet-l-one}
 :::
@@ -23,7 +23,7 @@ $d = -4$, $-23$ ve $5$ için $\sum\chi_d(m)/m$'nin kısmi toplamları ve $\pi/4$
 
 $\chi_d$'yi, periyodu $\lvert d\rvert$ olacak biçimde bütün tam sayılara genişletiyoruz. @thm:qfld-character gereğince $d > 0$ için $\chi_d(-a) = \chi_d(a)$ ve $d < 0$ için $\chi_d(-a) = -\chi_d(a)$'dır. $e(x) = e^{2\pi ix}$ yazıyoruz. Bu kısımda $\sqrt d$, $d > 0$ için pozitif köktür, $d < 0$ için ise $\sqrt d = i\sqrt{\lvert d\rvert}$'dir.
 
-::: theorem thm:dzet-gauss-sum (Bir kuadratik cismin Gauss toplamı)
+::: theorem thm:dzet-gauss-sum (Bir kuadratik cismin Gauss toplamı) {lean="none: the value of the Gauss sum of a fundamental discriminant needs the sign of the quadratic Gauss sum, which Mathlib does not have"}
 $d$ bir temel diskriminant olsun. Bütün $k$ tam sayıları için şu geçerlidir:
 $$ G_d(k) = \sum_{a=1}^{\lvert d\rvert}\chi_d(a)\,e\!\left(\frac{ak}{\lvert d\rvert}\right) = \chi_d(k)\sqrt d . $$
 :::
@@ -55,7 +55,7 @@ Wilson teoremi gereğince $(2q)! = (p-1)! \equiv -1$'dir, dolayısıyla $q!\,P \
 
 ## Sınıf sayısı için sonlu bir toplam
 
-::: theorem thm:dzet-finite-formula (Dirichlet'nin sonlu formülleri)
+::: theorem thm:dzet-finite-formula (Dirichlet'nin sonlu formülleri) {lean="none: the proof uses the factorization of the zeta function of a quadratic field and the Gauss sum of its character, and Mathlib has neither"}
 $d$ bir temel diskriminant olsun.
 
 1. $d < 0$ ise $\displaystyle h = -\frac{w}{2\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$ olur. Demek ki $d < -4$ için $\displaystyle h = -\frac{1}{\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$'dır.
@@ -87,7 +87,7 @@ $\varepsilon = (1 + \sqrt5)/2$ olduğundan $h = 1$ elde ederiz.
 2. $d = 229$ için $228$ logaritmanın toplamı $h\log\varepsilon = 8.137\ldots$ verir. Temel birim $\varepsilon = (15 + \sqrt{229})/2$'dir ve $\log\varepsilon = 2.712\ldots$'dir. Demek ki $h = 3$'tür. Toplamda $1$'in altında bir hata bunu yine gösterirdi, çünkü $h$ bir tam sayıdır.
 :::
 
-::: algorithm alg:dzet-class-number (Sonlu formülden sınıf sayısı)
+::: algorithm alg:dzet-class-number (Sonlu formülden sınıf sayısı) {lean="none: the specification of the algorithm is the finite class number formula of Dirichlet, which Mathlib does not have"}
 Girdi: bir $d < 0$ temel diskriminantı. Çıktı: $h(d)$ sınıf sayısı.
 
 ```go file=examples/T2/zeta/zeta.go region=classnumber

@@ -1,7 +1,7 @@
 ---
 title: "İdeallerle hesaplama"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/04-idfn-computing.md
-source_hash: "248a7ff5"
+source_hash: "1c339fce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $(3, 1 + \sqrt{-26}) = (3, 2 - \sqrt{-26})$ eşitliğinin gösterdiği gibi, iki
 
 $K$'nin, $\omega_1 = 1$ olan bir $\omega_1, \dots, \omega_n$ tam tabanını sabit tutalım. Böyle bir taban vardır, çünkü $\mathcal{O}_K/\mathbb{Z}$ grubunun $0$ dışında, mertebesi sonlu olan elemanı yoktur. Bir elemanın koordinatlarını $\omega_n, \dots, \omega_1$ sırasıyla yazıyoruz, dolayısıyla $1$'in koordinatı sona gelir. O zaman sıfırdan farklı bir $\mathfrak{a}$ idealinin bir tabanı, satırları taban elemanlarına karşılık gelen $n \times n$ bir tam sayı matrisi verir. $\mathfrak{a}$'nın bütün tabanları, satırlarının gerdiği grup aynı olan matrisler verir. A6, @thm:pidm-hermite gereğince bunların tek bir ortak [[hermite-normal-form|Hermite normal biçimi]] vardır.
 
-::: definition def:idfn-hermite (Bir idealin Hermite normal biçimi)
+::: definition def:idfn-hermite (Bir idealin Hermite normal biçimi) {lean="none: Mathlib has no Hermite normal form of integer matrices"}
 Bir $\mathfrak{a} \neq 0$ idealinin bir tabanının $\omega_n, \dots, \omega_1$ koordinatlarındaki matrisinin Hermite normal biçimine, $1 = \omega_1, \dots, \omega_n$ tam tabanı için bu **idealin Hermite normal biçimi** (Hermite normal form of an ideal) denir.
 :::
 
@@ -24,7 +24,7 @@ $\mathbb{Z}[\sqrt{-5}]$'in $(2 + \sqrt{-5})$ ideali, iki tabanla. Solda: $\gamma
 
 Kuadratik bir cisimde bu matrislerin hepsini listeleyebiliriz. $\omega$, $\sqrt d$ ya da $(1 + \sqrt d)/2$ olsun, öyle ki $1, \omega$, @ex:nfld-quadratic örneğindeki tam taban olsun.
 
-::: proposition prop:idfn-quadratic-ideals (Kuadratik bir cismin idealleri)
+::: proposition prop:idfn-quadratic-ideals (Kuadratik bir cismin idealleri) {lean="none: the description of the ideals of a quadratic field by three integers needs the Hermite normal form and a norm computation, and Mathlib has neither"}
 $K$, tam tabanı $1, \omega$ olan bir kuadratik cisim olsun. $\mathcal{O}_K$'nin sıfırdan farklı idealleri şu gruplardır:
 $$ c\,\bigl(\mathbb{Z}a + \mathbb{Z}(b + \omega)\bigr), \qquad a, c \geq 1, \quad 0 \leq b < a, \quad a \mid \operatorname{N}(b + \omega) , $$ {#eq:idfn-quadratic-ideal}
 her biri tek bir $(a, b, c)$ üçlüsü içindir. Norm $ac^2$'dir.
@@ -48,7 +48,7 @@ $\mathbb{Z}[\sqrt{-5}]$'in alt kafes olarak üç ideali; normları $2$, $3$ ve $
 
 Öteki işlemler satır indirgemeleridir. $\mathfrak{a}$ ve $\mathfrak{b}$'nin tabanları $\alpha_i$ ve $\beta_j$ ise $\mathfrak{a} + \mathfrak{b}$'yi bütün $\alpha_i$ ve $\beta_j$'ler, $\mathfrak{a}\mathfrak{b}$'yi ise $n^2$ tane $\alpha_i\beta_j$ çarpımı gerer. A6, @alg:pidm-hermite, satırları bunlar olan matrisi Hermite normal biçimine getirir.
 
-::: algorithm alg:idfn-ideal (İdeallerin toplamı, çarpımı ve normu)
+::: algorithm alg:idfn-ideal (İdeallerin toplamı, çarpımı ve normu) {lean="none: the algorithm works on Hermite normal forms of ideals, which Mathlib does not have"}
 Girdi: $\mathcal{O}_K$'nin sıfırdan farklı, Hermite normal biçimindeki $\mathfrak{a}$ ve $\mathfrak{b}$ idealleri. Çıktı: Hermite normal biçiminde $\mathfrak{a} + \mathfrak{b}$ ve $\mathfrak{a}\mathfrak{b}$, ve $\operatorname{N}\mathfrak{a}$.
 
 ```go file=examples/T2/ideals/ideals.go region=arithmetic

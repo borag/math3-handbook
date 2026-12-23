@@ -1,7 +1,7 @@
 ---
 title: "Kenarları korumak"
 source: content/C6-signal-processing/08-image-processing/06-imgp-total-variation.md
-source_hash: "ef562e57"
+source_hash: "a4be02dd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Rudin, Osher ve Fatemi onu 1992'de, kısıt içeren bir biçimde, önerdi [@rudi
 
 $D^{\mathsf T}$, $D \colon \mathbb{R}^{M \times N} \to (\mathbb{R}^2)^{M \times N}$ doğrusal dönüşümünün devriği olsun. $p[i,j] \in \mathbb{R}^2$ vektörlerinden oluşan bir $p$ alanına, bütün $i, j$ için $|p[i, j]| \le 1$ ise *uygun* diyoruz.
 
-::: theorem thm:imgp-chambolle (Toplam değişimle gürültü gidermenin duali)
+::: theorem thm:imgp-chambolle (Toplam değişimle gürültü gidermenin duali) {lean="none: the dual of total variation denoising needs convex duality for a problem in finite dimension with the projection onto a product of discs, which Mathlib does not give in this form"}
 $f$ bir görüntü ve $\lambda > 0$ olsun.
 
 1. @eq:imgp-rof probleminin yalnız bir $u^*$ çözümü vardır. Bu çözüm $u^* = f - \lambda D^{\mathsf T} p^*$'dır; burada $p^*$, şu ifadenin değerini en küçük yapan herhangi bir uygun alandır:

@@ -1,7 +1,7 @@
 ---
 title: Dönel yüzeylerde jeodezikler
 source: content/G3-curves-and-surfaces/08-geodesics/04-geo-clairaut.md
-source_hash: "51fe02bf"
+source_hash: "95fd576e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bir meridyende $u' = 0$ olduğundan $c = 0$ olur. Birim hızlı bir $v = v_0$ pa
 @fig:geo-clairaut içindeki resim, ortası dar olan bir yüzeyin bir jeodeziğini gösterir. Jeodezik dar kısma tırmanırken $r$ azalır, bu yüzden $\cos\theta$ artar ve jeodezik paralellere doğru döner.
 
 ::: figure fig:geo-clairaut {fig=g3-geo-clairaut width=1.0}
-Solda: $\varphi(v) = 1 + 0.35\sin(1.5v)$ ve $\psi(v) = v$ ile verilen dönel yüzeyin $v = -2$ ile $v = 2$ arasındaki bir jeodeziği ve bir noktada jeodezikle paralel arasındaki $\theta$ açısı. Sağda: jeodezik boyunca, $s$ yay uzunluğunun fonksiyonları olarak, $r$ yarıçapı, $\theta$'nın kosinüsü ve sabit kalan $r\cos\theta$ çarpımı. Bilgisayar @eq:geo-equations denklemini @alg:geo-integrate içindeki Runge-Kutta yöntemiyle çözdü ve hızın $1$, $r\cos\theta$'nın da $10^{-9}$ doğrulukla sabit kaldığını kontrol etti.
+(a) $\varphi(v) = 1 + 0.35\sin(1.5v)$ ve $\psi(v) = v$ ile verilen dönel yüzeyin $v = -2$ ile $v = 2$ arasındaki bir jeodeziği ve bir noktada jeodezikle paralel arasındaki $\theta$ açısı. (b) Jeodezik boyunca, $s$ yay uzunluğunun fonksiyonları olarak, $r$ yarıçapı, $\theta$'nın kosinüsü ve sabit kalan $r\cos\theta$ çarpımı. Bilgisayar @eq:geo-equations denklemini @alg:geo-integrate içindeki Runge-Kutta yöntemiyle çözdü ve hızın $1$, $r\cos\theta$'nın da $10^{-9}$ doğrulukla sabit kaldığını kontrol etti.
 :::
 
 ## Sabitten jeodezikler

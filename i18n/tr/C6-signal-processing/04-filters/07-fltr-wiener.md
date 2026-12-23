@@ -1,7 +1,7 @@
 ---
 title: "Gürültüye karşı en iyi filtre"
 source: content/C6-signal-processing/04-filters/07-fltr-wiener.md
-source_hash: "b7d9bfb5"
+source_hash: "b05053af"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ bu, $\omega = 0$'daki $19$'dan $\omega = \pi$'deki $\frac{1}{19}$'a iner.
 
 Bir $y$ dizisini gözlemliyor ve başka bir $d[n]$ sayısını bilmek istiyoruz. Örneğin $y = x + w$ gürültülü bir kayıt ve $d = x$ sinyaldir ya da $d[n] = y[n+1]$ bir sonraki değerdir. Sonlu bir $F$ katsayı yerleri kümesine izin veriyor ve $d[n]$'yi $\sum_{k \in F} h[k]\, y[n-k]$ ile kestiriyoruz.
 
-::: theorem thm:fltr-wiener (Verilen katsayı yerleriyle en iyi filtre)
+::: theorem thm:fltr-wiener (Verilen katsayı yerleriyle en iyi filtre) {lean="none: the Wiener-Hopf equations need wide-sense stationary processes with their correlations and the orthogonality principle in L^2 of a probability space, which Mathlib does not combine"}
 $y$ geniş anlamda durağan, $\mathbb{E}\, \lvert d[n] \rvert^2 = P < \infty$ olsun ve $g[k] = \mathbb{E}\big[ d[n]\, \overline{y[n-k]} \big]$'nin $n$'ye bağlı olmadığını varsayın. Bütün ortalamalar $0$'dır. $F \subset \mathbb{Z}$ sonlu olsun. $k \in F$ için $h[k]$ katsayıları, $\mathbb{E}\, \big\lvert d[n] - \sum_{k \in F} h[k]\, y[n-k] \big\rvert^2$ hatasını ancak ve ancak şu geçerliyse olabildiğince küçük yapar:
 $$ \sum_{j \in F} c_y[k - j]\, h[j] = g[k] \qquad \text{şunların hepsi için: } k \in F . $$ {#eq:fltr-wiener}
 Böyle katsayılar vardır ve en küçük hata $P - \sum_{k \in F} h[k]\, \overline{g[k]}$'dir. $(c_y[k-j])_{k, j \in F}$ matrisi pozitif tanımlıysa katsayılar biriciktir.
@@ -85,7 +85,7 @@ Bir öngörü aynı teoremi kullanır. Gürültüsüz @eq:fltr-signal sinyali i�
 
 Bütün $k \in \mathbb{Z}$'ler ile @eq:fltr-wiener denklemleri bir evrişim olur: $c_y * h = c_x$. Dönüşümler için bu bir çarpımdır ve onu her frekansta çözebiliriz.
 
-::: proposition prop:fltr-wiener-infinite (Bütün katsayılarla Wiener filtresi)
+::: proposition prop:fltr-wiener-infinite (Bütün katsayılarla Wiener filtresi) {lean="none: the Wiener filter with all taps needs the power spectra of two stationary processes and the Fourier series of their correlations, which Mathlib does not have"}
 $x$ ve $w$, ortalaması $0$ olan geniş anlamda durağan diziler, $c_x, c_w \in \ell^1$ ve bütün $n, k$ için $\mathbb{E}\big[ x[n]\, \overline{w[k]} \big] = 0$ olsun. Her frekansta $S_x + S_w > 0$ ve $y = x + w$ olsun. $\mathbb{E}\, \lvert x[n] - (h * y)[n] \rvert^2$ hatası en küçük olan tam olarak bir $h \in \ell^1$ vardır. Yanıtı ve hatası şunlardır:
 $$ \hat h = \frac{S_x}{S_x + S_w} , \qquad \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{S_x\, S_w}{S_x + S_w}\, d\omega . $$ {#eq:fltr-wiener-response}
 :::

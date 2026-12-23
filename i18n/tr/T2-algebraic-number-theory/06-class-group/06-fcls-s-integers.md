@@ -1,7 +1,7 @@
 ---
 title: "İdealleri esas yapmak"
 source: content/T2-algebraic-number-theory/06-class-group/06-fcls-s-integers.md
-source_hash: "36c7ab60"
+source_hash: "73845d10"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $S$, $K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsun. $\alpha =
 
 $\mathcal{O}_{K,S}$ kümesi bir halkadır, çünkü $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ ve $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$'dır. $\mathcal{O}_K$'yi içerir. $S$ kümesi boş olabilir ve o zaman $\mathcal{O}_{K,S} = \mathcal{O}_K$ olur (@prop:idfn-divides). $K = \mathbb{Q}$ ve $S = \{(2), (5)\}$ için S-tam sayılar $a/10^m$ kesirleri, yani sonlu ondalık sayılardır. Bir sonraki önerme bu örneğin tipik olduğunu söyler.
 
-::: proposition prop:fcls-s-integers (S-tam sayılar halkası)
+::: proposition prop:fcls-s-integers (S-tam sayılar halkası) {lean="none: the description of the S-integers as a localization and of their class group needs a long argument that Mathlib does not have"}
 $S$, $K$'nin sıfırdan farklı asallarının sonlu bir kümesi olsun.
 
 1. $S$'nin asallarında bulunan ve başka hiçbir asalda bulunmayan bir $f \in \mathcal{O}_K$ vardır ve $\mathcal{O}_{K,S} = \mathcal{O}_K[1/f]$ olur.
@@ -46,7 +46,7 @@ Bedeli daha büyük bir birimler grubudur: $2$ artık bir birimdir. Bölüm 7, $
 
 İkinci yol paydaları olduğu gibi bırakır ve cismi büyütür. @thm:idfn-ideal-numbers gereğince tek bir ideal, uygun bir genişlemede esas olur ve bu genişleme ideale bağlıdır. Artık sonluluk elimizde olduğuna göre tek bir genişleme hepsine yeter.
 
-::: corollary cor:fcls-all-principal ($K$'nin bütün idealleri esas olur)
+::: corollary cor:fcls-all-principal ($K$'nin bütün idealleri esas olur) {lean="none: the proof uses the theorem that the ideals become principal in a larger field, which Mathlib does not have"}
 $K$ bir sayı cismi olsun. $K$'nin, $[L : K] \leq h_K$ olan ve $\mathcal{O}_K$'nin her $\mathfrak{a}$ ideali için $\mathfrak{a}\mathcal{O}_L$'nin esas olduğu bir $L$ genişlemesi vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Çözümler
 source: content/A4-rings/06-irreducibility/solutions.md
-source_hash: "34f54826"
+source_hash: "a0481cef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ $c \in \mathbb{F}_p$ için $c^p = c$ (@cor:idom-fermat), yani $c^p - c - a = -a 
 
 ::: solution exr:irrt-cubics-f3
 $x^3 + ax^2 + bx + c$ üçüncü dereceden polinomunun $c \neq 0$ olması ve 1'de ya da 2'de kökü olmaması gerekir. Arama sekiz polinom verir:
-$$ x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \; x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . $$
+$$ \begin{gathered} x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \\ x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . \end{gathered} $$
 Formül $N_3(3) = (27 - 3)/3 = 8$ verir. @prop:irrt-frobenius-product gereğince $x^{27} - x$, çarpımı $x^3 - x$ olan üç doğrusal polinomun ve sekiz üçüncü dereceden polinomun çarpımıdır. Dereceler uyuşur: $3 + 8 \cdot 3 = 27$.
 :::
 

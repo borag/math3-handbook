@@ -1,7 +1,7 @@
 ---
 title: "Her tip için tek bir program"
 source: content/F7-type-theory/05-system-f/01-sysf-why.md
-source_hash: "49106e84"
+source_hash: "b279e8f4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \mathrm{id} = \Lambda X.\lambda x{:}X.x \quad\text{tipi:}\quad \forall X.X \t
 ve $\mathrm{id}\,[A]$, her $A$ tipinin $\lambda x{:}A.x$ birim fonksiyonudur. $\forall X.X \to X$ tipi şunu söyler: her $X$ tipi için, $X$'ten $X$'e bir fonksiyon.
 
 Bileşke de bu türden tek bir terimdir:
-$$ \mathrm{comp} = \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \ :\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. $$
+$$ \begin{aligned} \mathrm{comp} &= \Lambda X.\Lambda Y.\Lambda Z.\lambda g{:}Y \to Z.\lambda f{:}X \to Y.\lambda x{:}X.g\,(f\,x) \\ &:\ \forall X.\forall Y.\forall Z.(Y \to Z) \to (X \to Y) \to X \to Z. \end{aligned} $$
 F sisteminde bir terimin tipi, terimin ne yaptığı hakkında çok şey söyler, çünkü terim her tipte aynı biçimde çalışmak zorundadır. @sec:sysf-parametricity bunu kesin hâle getirir.
 
 Girard bu hesabı 1972'de ikinci mertebeden mantığın ispat terimleri sistemi olarak buldu ve ona F sistemi adını verdi [@girard1972]. Reynolds onu 1974'te çok biçimli λ-hesabı olarak, yani tek bir programın birçok tipe hizmet ettiği bir dil olarak buldu [@reynolds1974]. Bunlar Bölüm 3'teki Curry-Howard eşlemesinin iki yüzüdür ve bu bölüm ikisini de kullanır.
