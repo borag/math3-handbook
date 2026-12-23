@@ -1,7 +1,7 @@
 ---
 title: Lévy süreklilik teoremi
 source: content/P3-probability-theory/06-characteristic-functions/05-chf-levy.md
-source_hash: "c0f483fc"
+source_hash: "a983962b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $X_n$'nin dağılımı $N(0, n)$ normal dağılımı olsun. @prop:chf-basic gere
 | $10$ | $0.9512$ | $0.6376$ | $0.0067$ |
 | $100$ | $0.6065$ | $0.0111$ | $0.0000$ |
 
-$t \ne 0$ olan her sabit $t$ için $\varphi_n(t) \to 0$ olur, oysa her $n$ için $\varphi_n(0) = 1$ değerini korur. Yani karakteristik fonksiyonlar her noktada yakınsar. Ancak $g(0) = 1$ ve $t \ne 0$ için $g(t) = 0$ olan $g$ limiti $0$ noktasında sürekli değildir. @prop:chf-basic önermesinin 3. maddesi gereğince $g$ bir karakteristik fonksiyon değildir. Gerçekten de $N(0, n)$ dağılımlarının zayıf yakınsak bir alt dizisi yoktur (@prop:wconv-escape): kütlenin yarısı $+\infty$'a, yarısı $-\infty$'a kaçar.
+$t \ne 0$ olan her sabit $t$ için $\varphi_n(t) \to 0$ olur, oysa her $n$ için $\varphi_n(0) = 1$ değerini korur. Yani karakteristik fonksiyonlar her noktada yakınsar. Ancak $g(0) = 1$ ve $t \ne 0$ için $g(t) = 0$ olan $g$ limiti $0$ noktasında sürekli değildir. @prop:chf-basic önermesinin 3. maddesi gereğince $g$ bir karakteristik fonksiyon değildir. Gerçekten de $N(0, n)$ dağılımlarının zayıf yakınsak bir alt dizisi yoktur (@prop:wconv-escape): kütlenin yarısı $+\infty$'a, yarısı $-\infty$'a kaçar. @fig:chf-not-continuous, $n$'nin üç değeri için $\varphi_n$ fonksiyonlarını ve dağılımların yoğunluklarını çizer.
 
 ::: figure fig:chf-not-continuous {fig=p3-chf-not-continuous width=1.0 panels=2}
 (a) $N(0, n)$ dağılımının $e^{-nt^2/2}$ karakteristik fonksiyonları ($n = 1$, $10$ ve $100$ için). $t = 0$ noktasında $1$'e (nokta), başka yerlerde $0$'a (kesikli çizgi) yakınsarlar. (b) Aynı dağılımların yoğunlukları. Kütle kaçtıkça düzleşirler.
@@ -46,7 +46,7 @@ Sınır kabadır ama yalnızca $\varphi$ fonksiyonunun $[-u, u]$ üzerindeki de�
 | normal kuyruk | $0.0000$ | $0.0001$ | $0.0455$ | $0.3173$ |
 | normal sınır | $0.0033$ | $0.0803$ | $0.2888$ | $0.8037$ |
 
-Küçük $u$ için sınır, Cauchy kuyruğunun yaklaşık üç katıdır. Normal dağılımın kuyrukları sınırın gösterdiğinden çok daha hızlı düşer. Ancak sınır yine de $u \to 0$ iken $0$'a yakınsar ve bir sonraki ispat için gereken tek şey budur.
+Küçük $u$ için sınır, Cauchy kuyruğunun yaklaşık üç katıdır. Normal dağılımın kuyrukları sınırın gösterdiğinden çok daha hızlı düşer. Ancak sınır yine de $u \to 0$ iken $0$'a yakınsar ve bir sonraki ispat için gereken tek şey budur. @fig:chf-tail-bound, sınırı veren alanı gösterir ve Cauchy kuyruğunu sınırıyla karşılaştırır.
 
 ::: figure fig:chf-tail-bound {fig=p3-chf-tail-bound width=1.0 panels=2}
 (a) Standart Cauchy dağılımı için $1 - e^{-\lvert t \rvert}$ fonksiyonu. $[-1, 1]$ üzerindeki alan gölgelidir. $u = 1$ ile bölününce alan $2/e = 0.7358$ olur. (b) $0 < u \le 2$ için Cauchy kuyruğu $\mathbb{P}(\lvert X \rvert > 2/u)$ (düz çizgi) ve sınırı (kesikli çizgi).

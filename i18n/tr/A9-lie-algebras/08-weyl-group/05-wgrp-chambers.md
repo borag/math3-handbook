@@ -1,7 +1,7 @@
 ---
 title: "Grup ve odalar"
 source: content/A9-lie-algebras/08-weyl-group/05-wgrp-chambers.md
-source_hash: "47e28570"
+source_hash: "04b24e51"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -101,11 +101,11 @@ $\ell(w)$'yi bu kelime olmadan buluruz. $wv$ noktası $C$'dedir. Demek ki bir $\
 
 $v \in C$ ise hiçbir basit yansıma $v$'yi sabit bırakmaz. Demek ki sabitleyen $\{e\}$'dir ve yörünge-sabitleyen teoremine göre (@thm:act-orbit-stabilizer) yörüngenin $\lvert W\rvert$ noktası vardır. Her $j$ için $\langle v, \alpha_j\rangle = 1$ olan vektör bu türdendir. Bir aynanın üzerindeki bir nokta için yörünge, @ex:wgrp-orbit-a2 örneğindeki gibi, daha küçüktür.
 
+@fig:wgrp-permutohedron, @fig:wgrp-length-a3 içindeki resmin, aynı $24$ köşe ve $36$ ayrıtla, uzaydaki bir resmidir. Bölüm 11'de $\overline{C}$'nin, $\langle v, \alpha_i\rangle$ değerleri tam sayı olan noktaları modülleri etiketleyecektir.
+
 ::: figure fig:wgrp-permutohedron {fig=a9-wgrp-permutohedron width=0.6}
 $\alpha_1 = \varepsilon_2 - \varepsilon_3$, $\alpha_2 = \varepsilon_1 - \varepsilon_2$, $\alpha_3 = \varepsilon_2 + \varepsilon_3$ olmak üzere, $D_3$'ün koordinatlarında $\gamma = (2, 1, 0)$'ın $W(A_3)$ altındaki yörüngesi. $24$ nokta, $8$ altıgeni ve $6$ karesi olan bir kesik sekizyüzlünün köşeleridir. Ayrıtları $w\gamma$ ile $ws_i\gamma$'yı birleştirir. $\gamma$'daki üç ayrıt renkli, arkadaki ayrıtlar kesikli çizilmiştir.
 :::
-
-@fig:wgrp-permutohedron, @fig:wgrp-length-a3 içindeki resmin, aynı $24$ köşe ve $36$ ayrıtla, uzaydaki bir resmidir. Bölüm 11'de $\overline{C}$'nin, $\langle v, \alpha_i\rangle$ değerleri tam sayı olan noktaları modülleri etiketleyecektir.
 
 ::: check chk:wgrp-chambers
 1. @fig:wgrp-b2-chambers içindeki resimde $s_1s_2C$ odasının iki komşusunu bulun. $s_1(s_1s_2C)$ hangi odadır?

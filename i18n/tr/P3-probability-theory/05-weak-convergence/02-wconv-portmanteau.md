@@ -1,7 +1,7 @@
 ---
 title: Portmanteau teoremi
 source: content/P3-probability-theory/05-weak-convergence/02-wconv-portmanteau.md
-source_hash: "65b4fba9"
+source_hash: "c8f5dea8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,6 +17,8 @@ $F = [0, 1]$ kapalı kümesini ve $G = (0, 1)$ açık kümesini alın. İkisinin
 $$ \lim_{s \to 0} \mu_s(F) = \tfrac12 < 1 = \delta_0(F) , \qquad \lim_{s \to 0} \mu_s(G) = \tfrac12 > 0 = \delta_0(G) . $$
 :::
 
+@fig:wconv-portmanteau, $\mu_s$ dağılımlarının yoğunluklarını $F$ ve $G$ kümeleriyle birlikte çizer.
+
 ::: figure fig:wconv-portmanteau {fig=p3-wconv-portmanteau width=1.0 panels=2}
 $s = 0.5$, $0.2$ ve $0.08$ için $N(0, s^2)$ yoğunlukları, $2$ yüksekliğinde kesilmiş olarak. Limit $\delta_0$, $0$ noktasındadır. (a) Uç noktaları dolu çizilen $F = [0, 1]$ kapalı kümesi $0$'ı içerir: kütlesi limitte yukarı sıçrar. (b) Uç noktaları boş çizilen $G = (0, 1)$ açık kümesi $0$'ı içermez: kütlesi limitte düşer.
 :::
@@ -24,6 +26,8 @@ $s = 0.5$, $0.2$ ve $0.08$ için $N(0, s^2)$ yoğunlukları, $2$ yüksekliğinde
 ::: example ex:wconv-point-masses (Hareket eden nokta kütleleri)
 Bir metrik uzayda $x_n \to x$ olsun. O zaman $\delta_{x_n} \Rightarrow \delta_x$ olur, çünkü sınırlı ve sürekli her $f$ için $\int f \, d\delta_{x_n} = f(x_n) \to f(x)$'tir. Doğru üzerinde $x_n = 1/n$, $x = 0$ ve $A = (0, 1]$ kümesini alın. O zaman her $n$ için $\delta_{1/n}(A) = 1$, ama $\delta_0(A) = 0$'dır. $A$'nın sınırı $\{0, 1\}$'dir ve limit bütün kütlesini bu sınıra koyar.
 :::
+
+@fig:wconv-boundary nokta kütlelerini, $A$ kümesini ve $\delta_{1/n}(A)$ değerlerini çizer.
 
 ::: figure fig:wconv-boundary {fig=p3-wconv-boundary width=1.0 panels=2}
 (a) $\delta_{1/n}$ dağılımlarının $1/n$ atomları, $0$'da açık olan $A = (0, 1]$ kümesi ve limit $\delta_0$'ın $0$ sınır noktasındaki atomu. (b) $\delta_0(A) = 0$ değerine (kesikli) yakınsamayan $\delta_{1/n}(A) = 1$ değerleri (dolu) ve $f(0) = 1$ değerine yakınsayan, $f(x) = \max(0, 1 - 2x)$ sürekli fonksiyonunun $f(1/n)$ değerleri (boş).

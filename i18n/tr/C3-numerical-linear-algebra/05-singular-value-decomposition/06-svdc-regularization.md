@@ -1,7 +1,7 @@
 ---
 title: Kötü konulmuş problemler ve düzenlileştirme
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/06-svdc-regularization.md
-source_hash: "ad7dcf43"
+source_hash: "2110a07f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -65,11 +65,11 @@ $$ \sum_{i = 1}^{n} \bigl( (\sigma_i y_i - c_i)^{2} + \lambda^{2} y_i^{2} \bigr)
 Her terim yalnızca bir $y_i$'ye bağlıdır ve türevi $2 \sigma_i (\sigma_i y_i - c_i) + 2 \lambda^{2} y_i$, $y_i = \sigma_i c_i / (\sigma_i^{2} + \lambda^{2}) = \varphi_i c_i / \sigma_i$ noktasında sıfır olur. Terim kesin dışbükey bir ikinci dereceden ifadedir, bu yüzden burası onun minimumudur. O zaman $\sigma_i y_i - c_i = -(1 - \varphi_i) c_i$ olur ve bu @eq:svdc-lnorms ifadesini verir.
 :::
 
+@fig:svdc-filter içindeki resim iki filtreyi karşılaştırır. Tikhonov, $\sigma_i \gg \lambda$ olan bileşenleri tutar ve $\sigma_i \ll \lambda$ olanları yaklaşık $\sigma_i^{2} / \lambda^{2}$ ile çarpar. O zaman $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ gürültü terimi yaklaşık $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$ olur ve bu küçüktür.
+
 ::: figure fig:svdc-filter {fig=c3-svdc-filter width=0.8}
 $\lambda = 10^{-3}$ için $\sigma$'nın fonksiyonu olarak filtre çarpanları. $\sigma_i > \lambda$ değerlerini tutan kesik tekil değer ayrışımı basamak biçimindedir (siyah). Tikhonov düzenlileştirmesi pürüzsüz eğridir (vurgulu); $\sigma = \lambda$'da $\tfrac12$'ye eşittir, $\sigma \ge 10 \lambda$ için 0.99'un üstünde, $\sigma \le \lambda / 10$ için 0.01'in altındadır.
 :::
-
-@fig:svdc-filter içindeki resim iki filtreyi karşılaştırır. Tikhonov, $\sigma_i \gg \lambda$ olan bileşenleri tutar ve $\sigma_i \ll \lambda$ olanları yaklaşık $\sigma_i^{2} / \lambda^{2}$ ile çarpar. O zaman $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ gürültü terimi yaklaşık $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$ olur ve bu küçüktür.
 
 ## L-eğrisi
 
@@ -86,11 +86,11 @@ $\lambda$ çok küçükse gürültü baskın gelir ve $\lambda = 10^{-6}$'da $\l
 
 Tekil değer ayrışımından sonra her $\lambda$ için maliyet $O(n)$ floptur, bu yüzden ince bir ızgara ucuzdur. `LCurve` ve `Corner` fonksiyonları 2. satırdan 5. satıra kadar olan adımları yürütür.
 
+@fig:svdc-lcurve içindeki resimde köşe 0.205 bağıl hatasını verir. Izgaradaki en iyi $\lambda$, yani $5.37 \cdot 10^{-3}$, 0.162 verir ve en iyi kesik tekil değer ayrışımı 0.157 verir. Bu ikisi kesin $x$'e ihtiyaç duyar; gerçek bir problemde ise kesin $x$ yoktur. Köşe bir sezgisel yöntemdir ve eğrinin belirgin bir köşesi yoksa başarısız olur.
+
 ::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
 $\lambda = 10^{-6 + j/100}$ biçimindeki 601 değer için bulanıklaştırma probleminin L-eğrisi: logaritmik ölçeklerde $\lVert A x_\lambda - b \rVert$ değerine karşı $\lVert x_\lambda \rVert$. Köşe (vurgulu) $\lambda = 9.77 \cdot 10^{-4}$'tedir; artık $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ ve bağıl hata 0.205'tir. İçi boş daire, hatası en küçük olan $\lambda$'yı işaretler.
 :::
-
-@fig:svdc-lcurve içindeki resimde köşe 0.205 bağıl hatasını verir. Izgaradaki en iyi $\lambda$, yani $5.37 \cdot 10^{-3}$, 0.162 verir ve en iyi kesik tekil değer ayrışımı 0.157 verir. Bu ikisi kesin $x$'e ihtiyaç duyar; gerçek bir problemde ise kesin $x$ yoktur. Köşe bir sezgisel yöntemdir ve eğrinin belirgin bir köşesi yoksa başarısız olur.
 
 ::: check chk:svdc-regularization
 1. @fig:svdc-picard içindeki $\lvert u_i^{\mathsf T} b \rvert$ katsayıları neden $5 \cdot 10^{-4}$ yakınında düşmeyi bırakır?

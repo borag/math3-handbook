@@ -1,7 +1,7 @@
 ---
 title: Çözülümler
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "353a0145"
+source_hash: "b29a4651"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -99,11 +99,11 @@ $k$ bir cisim, $R = k[x]/(x^2)$ ve $\varepsilon: R \to k$, $a + bx \mapsto a$ ol
 2. $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ dizisinin tam olduğunu varsayalım. Her terim $k$ üzerinde sonlu boyutlu bir vektör uzayıdır ve $\dim_k R^{n_i} = 2n_i$ olur. Tam bir dizide boyutların dönüşümlü toplamı $0$'dır (@exr:exsq-alternating); dolayısıyla $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$ olur. Sağ taraf çifttir, bu da imkânsızdır.
 :::
 
+@fig:proj-periodic içindeki resim çözülümü çizer. $k[x]/(x^2)$ halkası bir polinom halkası değildir ve Hilbert'in teoremi onun için geçerli değildir. $R$ yereldir (@exr:proj-kaplansky, madde 4), dolayısıyla sonlu üreteçli her projektif $R$-modülü @exr:proj-kaplansky gereğince serbesttir; bu yüzden madde 2, sonlu üreteçli modüllerle sonlu projektif çözülümleri de dışarıda bırakır. A10 bunu projektif boyutla ölçer: $k$'nin projektif boyutu $k[x]$ üzerinde $1$, $k[x, y]$ üzerinde $2$, $k[x]/(x^2)$ üzerinde ise sonsuzdur.
+
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 $R = k[x]/(x^2)$ üzerinde $x$ ile çarpma $1 \mapsto x$ ve $x \mapsto 0$ yapar. Hem çekirdeği hem görüntüsü $kx$ doğrusudur; bu doğru aynı zamanda $\varepsilon: R \to k$ artırma dönüşümünün çekirdeğidir. Yani $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, $k$'nin hiç durmayan bir serbest çözülümüdür.
 :::
-
-@fig:proj-periodic içindeki resim çözülümü çizer. $k[x]/(x^2)$ halkası bir polinom halkası değildir ve Hilbert'in teoremi onun için geçerli değildir. $R$ yereldir (@exr:proj-kaplansky, madde 4), dolayısıyla sonlu üreteçli her projektif $R$-modülü @exr:proj-kaplansky gereğince serbesttir; bu yüzden madde 2, sonlu üreteçli modüllerle sonlu projektif çözülümleri de dışarıda bırakır. A10 bunu projektif boyutla ölçer: $k$'nin projektif boyutu $k[x]$ üzerinde $1$, $k[x, y]$ üzerinde $2$, $k[x]/(x^2)$ üzerinde ise sonsuzdur.
 
 ::: check chk:proj-resolutions
 1. $\mathbb{Z}$ üzerinde $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ için bir serbest çözülüm yazın.

@@ -1,7 +1,7 @@
 ---
 title: Golub-Kahan iki köşegenleştirmesi
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "df9f54a1"
+source_hash: "cd59f2f2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,6 +26,8 @@ $n$ mertebeli bir [[bidiagonal-matrix|iki köşegenli matrisin]] sıfırdan fark
 5. | aksi hâlde $k = n - 1$ ise: $f_k \leftarrow a_{k, k + 1}$
 6. Gerekirse saklanan vektörlerden $U \leftarrow P_1 \cdots P_n$ ve $V \leftarrow Q_1 \cdots Q_{n - 2}$ oluşturun
 :::
+
+@fig:svdc-bidiagonal-steps, $6 \times 4$ boyutunda bir matris üzerinde yansımaları birbiri ardına gösterir.
 
 ::: figure fig:svdc-bidiagonal-steps {fig=c3-svdc-bidiagonal-steps width=0.95}
 $6 \times 4$ boyutlu bir matris üzerinde @alg:svdc-bidiagonalize algoritması. Her panel, bir yansıma daha uygulandıktan sonra matrisi gösterir: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. Yansımanın değiştirdiği elemanlar renklidir, yaptığı sıfırlar boş ve 0 ile işaretlidir, daha önce yapılan sıfırlar boştur, koruduğu elemanlar gridir.

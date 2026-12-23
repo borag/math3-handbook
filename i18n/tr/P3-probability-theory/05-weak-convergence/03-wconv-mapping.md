@@ -1,7 +1,7 @@
 ---
 title: Sürekli dönüşüm teoremi
 source: content/P3-probability-theory/05-weak-convergence/03-wconv-mapping.md
-source_hash: "5369a5eb"
+source_hash: "0a4cbe97"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,6 +20,8 @@ $X_n$, $p = 0.3$ için standartlaştırılmış binom sayısı ve $Z$ standart n
 
 $3.8415 \approx 1.96^2$ sayısı, ki-kare dağılımının üst kuyruk olasılığının $0.05$ olduğu noktadır. $X_n^2 > 3.8415$ olduğunda reddeden bir testin düzeyi büyük $n$ için $0.05$'e yakındır, $n = 10$ için ise $0.0756$'dır.
 :::
+
+@fig:wconv-mapping, $n = 10$ ve $n = 100$ için $X_n^2$'nin dağılım fonksiyonunu ki-kare dağılımının dağılım fonksiyonuyla karşılaştırır.
 
 ::: figure fig:wconv-mapping {fig=p3-wconv-mapping width=1.0 panels=2}
 $p = 0.3$ için standartlaştırılmış binom sayısının $X_n^2$ karesinin dağılım fonksiyonu (basamaklar), bir serbestlik dereceli ki-kare dağılımının dağılım fonksiyonuna (kesikli) karşı. (a) $n = 10$. (b) $n = 100$. Panel başlıkları en büyük dikey farkı verir.

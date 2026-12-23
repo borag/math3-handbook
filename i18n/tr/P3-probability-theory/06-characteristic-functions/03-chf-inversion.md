@@ -1,7 +1,7 @@
 ---
 title: Ters çevirme formülü ve teklik
 source: content/P3-probability-theory/06-characteristic-functions/03-chf-inversion.md
-source_hash: "ffffa90d"
+source_hash: "165183f0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ $U_1$ ve $U_2$, $[0, 1]$ üzerinde bağımsız ve düzgün dağılmış olsun. $
 $$ \varphi(t) = \Big( \frac{e^{it} - 1}{it} \Big)^2 . $$
 Üçgeni $\varphi$'den geri alabilir miyiz? Kesilmiş integrali deneyelim:
 $$ f_T(x) = \frac{1}{2\pi} \int_{-T}^{T} e^{-itx} \varphi(t) \, dt . $$
-Go programı bunu yamuk kuralıyla hesaplar ve $[-0.5, 2.5]$ üzerinde üçgenle karşılaştırır. En büyük fark $T = 5$ için $0.10449$, $T = 20$ için $0.03320$ ve $T = 100$ için $0.00633$'tür. En kötü nokta, $f_{100}(1) = 0.99367$ olan üst köşe $x = 1$'dir. $x = 0.5$ ve $x = 1.5$'te değer beş basamağa kadar $0.5$'tir.
+Go programı bunu yamuk kuralıyla hesaplar ve $[-0.5, 2.5]$ üzerinde üçgenle karşılaştırır. En büyük fark $T = 5$ için $0.10449$, $T = 20$ için $0.03320$ ve $T = 100$ için $0.00633$'tür. En kötü nokta, $f_{100}(1) = 0.99367$ olan üst köşe $x = 1$'dir. $x = 0.5$ ve $x = 1.5$'te değer beş basamağa kadar $0.5$'tir. @fig:chf-inversion, üçgeni ve $T = 2$, $5$ ve $20$ için $f_T$'yi çizer.
 
 ::: figure fig:chf-inversion {fig=p3-chf-inversion width=0.8}
 $U_1 + U_2$ toplamının üçgen yoğunluğu (kesikli çizgi) ve $T = 2$, $5$ ve $20$ için kesilmiş ters çevirme integralleri $f_T$. $T$ büyüdükçe $f_T$ üçgene yaklaşır. Küçük dalgalar, yoğunluğun pürüzsüz olmadığı üç köşenin yakınında kalır.
 :::
 
-Fark $1/T$ gibi azalır. Gerçekten de $\lvert e^{it} - 1 \rvert = 2 \lvert \sin(t/2) \rvert \le 2$ olduğundan $\lvert \varphi(t) \rvert \le 4/t^2$ olur. İntegralin $\lvert t \rvert > T$ olan kısmı da en çok $\frac{1}{2\pi} \cdot 2 \int_T^\infty 4 t^{-2} \, dt = \frac{4}{\pi T}$ kadardır. Bu sınır üç $T$ değeri için $0.255$, $0.0637$ ve $0.0127$'dir ve ölçülen farkların yaklaşık iki katıdır. Bu kısımda, integralin yoğunluğu olmayan dağılımlar için de dağılımı her zaman geri verdiğini ispatlayacağız.
+Fark $1/T$ gibi azalır. Gerçekten de $\lvert e^{it} - 1 \rvert = 2 \lvert \sin(t/2) \rvert \le 2$ olduğundan $\lvert \varphi(t) \rvert \le 4/t^2$ olur. İntegralin $\lvert t \rvert > T$ olan kısmı da en çok $\frac{1}{2\pi} \cdot 2 \int_T^\infty 4 t^{-2} \, dt = \frac{4}{\pi T}$ kadardır. Bu sınır $T = 5$, $20$ ve $100$ için $0.255$, $0.0637$ ve $0.0127$'dir ve ölçülen farkların yaklaşık iki katıdır. Bu kısımda, integralin yoğunluğu olmayan dağılımlar için de dağılımı her zaman geri verdiğini ispatlayacağız.
 
 ## Sinüs integrali
 

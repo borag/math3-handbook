@@ -1,7 +1,7 @@
 ---
 title: Sayısal rank ve düşük ranklı yaklaşım
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/05-svdc-rank.md
-source_hash: "fa4d2892"
+source_hash: "ca606835"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,11 +36,11 @@ olur ve rankı en çok $k$ olan hiçbir matris, bu iki normun hiçbirinde $A$'ya
 $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ farkında $u_j$ ve $v_j$ ortonormaldir. Bu yüzden bu toplam, $\sigma_{k + 1} \ge \sigma_{k + 2} \ge \dots$ tekil değerleriyle farkın bir tekil değer ayrışımıdır. @thm:norm-sigma gereğince 2-normu en büyük tekil değer olan $\sigma_{k + 1}$'dir, Frobenius normu da kareler toplamının köküdür. Rankı en çok $k$ olan hiçbir matrisin daha iyi olmadığı @thm:eckart-young ile gösterilir.
 :::
 
+@fig:svdc-image içindeki resim, bir disk, bir çapraz çubuk ve bir kare içeren bir görüntünün kesik tekil değer ayrışımını gösterir. Görüntünün rankı 25'tir ve tekil değerleri başta hızla düşer: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ ve $\sigma_{21} / \sigma_1 = 0.027$. 5 ranklı yaklaşım diski ve kareyi gösterir. Ancak bir sütun profili ile bir satır profilinin çarpımından çok uzak olan çapraz çubuk bulanıklaşır ve çevresinde dalgalanmalar görünür. 20 ranklı yaklaşım görüntüye yakındır.
+
 ::: figure fig:svdc-image {fig=c3-svdc-image width=0.95}
 Program tarafından çizilen $48 \times 48$ boyutlu bir görüntü (gölgeli bir zemin üzerinde bir disk, çapraz bir çubuk ve bir kare) ve onun 1, 5 ve 20 ranklı kesik tekil değer ayrışımları. $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ bağıl hataları 0.50, 0.23 ve 0.039'dur. Her biri, @eq:svdc-ak-error içindeki kuyruk toplamının kökünün $\lVert A \rVert_F$'ye bölünmesine eşittir.
 :::
-
-@fig:svdc-image içindeki resim, bir görüntünün kesik tekil değer ayrışımını gösterir. Görüntünün rankı 25'tir ve tekil değerleri başta hızla düşer: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ ve $\sigma_{21} / \sigma_1 = 0.027$. 5 ranklı yaklaşım diski ve kareyi gösterir. Ancak bir sütun profili ile bir satır profilinin çarpımından çok uzak olan çapraz çubuk bulanıklaşır ve çevresinde dalgalanmalar görünür. 20 ranklı yaklaşım görüntüye yakındır.
 
 ## Rastgele tekil değer ayrışımı
 

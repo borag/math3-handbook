@@ -1,7 +1,7 @@
 ---
 title: Esas ideal bölgelerinin ötesi
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "fe76153a"
+source_hash: "5e4a7674"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $R = k[x, y]$ ve $\mathfrak{m} = (x, y)$ olsun.
 3. Madde 2 gereğince, $\mathfrak{m}$'ye eşit olan devirli modüllerin bir direkt toplamında sıfırdan farklı tek bir toplam terimi olur. Bu durumda $\mathfrak{m}$ devirli olurdu: $\mathfrak{m} = Rc$. Madde 1 bunun olmadığını gösterdi.
 :::
 
-İspat yalnızca $R$'nin bir bölge olduğunu ve idealin esas olmadığını kullanır. Yani bir bölgenin esas olmayan her ideali ayrışmazdır ve serbest değildir. $\mathbb{Z}[\sqrt{-5}]$ halkasının $I = (2, 1 + \sqrt{-5})$ ideali bir örnektir ve @thm:proj-ideal-not-free bunun projektif olduğunu göstermişti. $\mathfrak{m}$ ideali ise projektif bile değildir (@exr:proj-not-projective-m).
+İspat yalnızca $R$'nin bir bölge olduğunu ve idealin esas olmadığını kullanır. Yani bir bölgenin esas olmayan her ideali ayrışmazdır ve serbest değildir. $\mathbb{Z}[\sqrt{-5}]$ halkasının $I = (2, 1 + \sqrt{-5})$ ideali bir örnektir ve @thm:proj-ideal-not-free bunun projektif olduğunu göstermişti. $\mathfrak{m}$ ideali ise projektif bile değildir (@exr:proj-not-projective-m). @fig:pidm-xy, $\mathfrak{m}$'nin $x$ ve $y$ üreteçlerinin neden bir taban olmadığını gösterir.
 
 ::: figure fig:pidm-xy {fig=a6-pidm-xy width=0.8}
 $i, j \leq 4$ için $x^iy^j$ tek terimlileri nokta olarak. $(x, y)$ ideali $1$ dışındaki hepsini içerir. $x$'in katları $i \geq 1$ sütunlarını, $y$'nin katları $j \geq 1$ satırlarını doldurur ve iki bölge $xy$'nin katlarında çakışır. Çakışma $y \cdot x - x \cdot y = 0$ bağıntısıdır ve iki üretecin neden taban olmadığını açıklar.

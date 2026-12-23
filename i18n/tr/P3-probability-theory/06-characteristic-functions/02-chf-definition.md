@@ -1,7 +1,7 @@
 ---
 title: Karakteristik fonksiyonlar
 source: content/P3-probability-theory/06-characteristic-functions/02-chf-definition.md
-source_hash: "45a3e7f2"
+source_hash: "74a3b80c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,11 +69,11 @@ Cauchy durumu ters çevirme formülünü gerektirir ve @ex:chf-laplace-cauchy bu
 
 @prop:chf-basic ile birlikte tablo daha fazla dağılım verir. Normal dağılım $N(m, s^2)$, $m + sZ$ değişkeninin dağılımıdır, bu yüzden karakteristik fonksiyonu $e^{itm - s^2 t^2/2}$ olur. $[a, b]$ üzerinde düzgün dağılım için $(e^{itb} - e^{ita}) / (it(b - a))$ bulunur.
 
+@fig:chf-table genel olarak geçerli iki olguyu gösterir. Birincisi, yoğunluk ne kadar pürüzsüzse $\varphi$ o kadar hızlı azalır: düzgün yoğunluğun sıçramaları vardır ve $\sin t / t$ ifadesi $1/t$ gibi azalır, normal yoğunluk ise pürüzsüzdür ve $e^{-t^2/2}$ hızla azalır. İkincisi, tam sayılar üzerinde yaşayan bir dağılım için her $k$ tam sayısı için $e^{2\pi i k} = 1$ olduğundan $\varphi(t + 2\pi) = \varphi(t)$ olur. Karakteristik fonksiyonu hiçbir zaman $0$'a yakınsamaz ve Bernoulli ile Poisson eğrileri $t = 2\pi$ noktasında modül $1$'e geri döner.
+
 ::: figure fig:chf-table {fig=p3-chf-table width=1.0 panels=2}
 Altı dağılımın karakteristik fonksiyonları. (a) Karakteristik fonksiyonları gerçek olan üç simetrik dağılım: $[-1, 1]$ üzerinde düzgün dağılım, standart normal dağılım ve standart Cauchy dağılımı. (b) $p = 0.3$ olan Bernoulli dağılımı, $\lambda = 2$ olan Poisson dağılımı ve ortalaması $1$ olan üstel dağılım için $\lvert \varphi(t) \rvert$ modülü.
 :::
-
-@fig:chf-table genel olarak geçerli iki olguyu gösterir. Birincisi, yoğunluk ne kadar pürüzsüzse $\varphi$ o kadar hızlı azalır: düzgün yoğunluğun sıçramaları vardır ve $\sin t / t$ ifadesi $1/t$ gibi azalır, normal yoğunluk ise pürüzsüzdür ve $e^{-t^2/2}$ hızla azalır. İkincisi, tam sayılar üzerinde yaşayan bir dağılım için her $k$ tam sayısı için $e^{2\pi i k} = 1$ olduğundan $\varphi(t + 2\pi) = \varphi(t)$ olur. Karakteristik fonksiyonu hiçbir zaman $0$'a yakınsamaz ve Bernoulli ile Poisson eğrileri $t = 2\pi$ noktasında modül $1$'e geri döner.
 
 ## Bağımsız değişkenlerin toplamları
 

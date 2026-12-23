@@ -1,7 +1,7 @@
 ---
 title: İndirgeme bağıntıları ve diferansiyel denklemler
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "9c0192de"
+source_hash: "333e5ce2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,8 @@ $f$, $k$ üzerinde parçalanmıyorsa teorem, $\lambda_i$ bir cisim genişlemesin
 ::: example ex:pidm-recurrence (Çift katlı kök)
 @ex:eig-repeated-root içindeki $a_{n+2} = 4a_{n+1} - 4a_n$ bağıntısında $f = x^2 - 4x + 4 = (x - 2)^2$ olur. Teorem gereğince çözümleri $a_n = (c_0 + c_1n)2^n$ biçimindedir. $a_0 = 1$, $a_1 = 4$ başlangıcı $c_0 = 1$ ve $2(1 + c_1) = 4$ verir, yani $a_n = (1 + n)2^n$: $1, 4, 12, 32, 80, \dots$ $a_0 = 0$, $a_1 = 2$ başlangıcı $a_n = n2^n$ verir; bu, orada bulunan $n2^{n-1}$ çözümünün iki katıdır.
 :::
+
+@fig:pidm-recurrence, $2^n$'ye bölündükten sonra her iki çözümü de çizer.
 
 ::: figure fig:pidm-recurrence {fig=a6-pidm-recurrence width=0.9}
 $(1, 4)$ ve $(0, 2)$ başlangıçları için $a_{n+2} = 4a_{n+1} - 4a_n$ bağıntısının $n = 0, \dots, 8$ terimlerinin $2^n$'ye oranları. $1 + n$ ve $n$ oranları doğrular üzerinde durur: $a_n = p(n)2^n$ içinde $p$ polinomunun derecesi, $2$ kökünün üssü olan $2$'den küçüktür.

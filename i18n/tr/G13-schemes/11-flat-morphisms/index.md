@@ -1,7 +1,7 @@
 ---
 title: "Düz morfizmalar"
 source: content/G13-schemes/11-flat-morphisms/index.md
-source_hash: "a4447488"
+source_hash: "8b2a821b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Bu bölümün sonunda şunları yapabileceksiniz:
 
 ## Ön koşullar
 
-Bu kitabın Bölüm 1-5, 7 ve 9'u ile Bölüm 10'dan düzenli şemalar (@def:smo-regular) ve pürüzsüz morfizmalar (@def:smo-smooth) gerekir. Kuazi koherent demetler (@def:qcoh-quasi-coherent) düzlüğün tanımında geçer. Ana araç A7'nin Bölüm 12'sidir: [[flat-ring-homomorphism|düz halka homomorfizmaları]], [[faithfully-flat-module|sadık düz modüller]], aşağı inme ve boyut formülü. @sec:flm-limits ve @sec:flm-computing [[groebner-basis|Gröbner tabanlarını]] kullanır (A7, Bölüm 13). @sec:flm-galois bir cisim genişlemesinin Galois grubunu kullanır (A5, Bölüm 6).
+Bu kitabın Bölüm 1-5, 7 ve 9'u ile Bölüm 10'dan düzenli şemalar (@def:smo-regular) ve pürüzsüz morfizmalar (@def:smo-smooth) gerekir. Kuazi koherent demetler (@def:qcoh-quasi-coherent) düzlüğün tanımında geçer. Ana araç A7'nin Bölüm 12'sidir: [[flat-ring-homomorphism|düz halka homomorfizmaları]], [[faithfully-flat-module|sadık düz modüller]], aşağı inme ve boyut formülü. @sec:flm-computing [[groebner-basis|Gröbner tabanlarını]] kullanır (A7, Bölüm 13). @sec:flm-galois bir cisim genişlemesinin Galois grubunu kullanır (A5, Bölüm 6).

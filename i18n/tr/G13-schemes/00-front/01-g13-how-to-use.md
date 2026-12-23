@@ -1,7 +1,7 @@
 ---
 title: "Bu kitap nasıl kullanılır"
 source: content/G13-schemes/00-front/01-g13-how-to-use.md
-source_hash: "395beaf1"
+source_hash: "1b5b7122"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Manifoldlara, türetilmiş funktörlere, demet kohomolojisine ya da cebirsel say
 
 - G7'den: bu kitaba giden yolu. Bu, Bölüm 1-8, Kısım 9.1-9.4 ve Bölüm 12'dir. Bölüm 12 için Grassmann varyetesi üzerine Kısım 10.1 ve 10.2'yi de okuyun.
 - F6'dan: funktörler, denklikler ve dualiteler, Yoneda lemması, limitler ve eşlenik funktörler için Bölüm 1-6. Abel kategorilerindeki tam diziler için Bölüm 9'u, demetler, saplar ve demetleştirme için Bölüm 12'yi de okuyun.
-- A7'den: Bölüm 1-9, Kısım 10.1-10.6 ve Bölüm 11. Bunlar G7'nin gerektirdiğine yalnızca kesirli idealleri ve ideal sınıf grubunu ekler. Bölüm 8, 9 ve 11 için düzlük üzerine Bölüm 12'yi, Kısım 5.9, 7.5, 7.9, 11.6 ve 11.10 için Gröbner tabanları üzerine Bölüm 13'ü de okuyun.
+- A7'den: Bölüm 1-9, Kısım 10.1-10.6 ve Bölüm 11. Bunlar G7'nin gerektirdiğine yalnızca kesirli idealleri ve ideal sınıf grubunu ekler. Bölüm 8, 9 ve 11 için düzlük üzerine Bölüm 12'yi, Kısım 5.9, 7.9 ve 11.10 için Gröbner tabanları üzerine Bölüm 13'ü de okuyun.
 - A6'dan: tam diziler için Bölüm 2, projektif modüller için Bölüm 3, modüllerin ve cebirlerin tensör çarpımları için Bölüm 5 ve Nakayama lemması için Kısım 12.3.
 
 Bu kitabın kapanışında A1-A5, F1, F3, G1, N1 ve N3 ile S22 dışındaki okul ciltleri de vardır. Önce @sec:g13-are-you-ready testini çözün. Yaklaşık 45 dakika sürer. Her cevap, o beceriyi öğreten kısmı adlandırır; böylece yanlış bir cevap, başlamadan önce neyi okumanız gerektiğini söyler. @sec:g13-recall, ilk dört bölümün önceki ciltlerden hatırlattıklarını listeler.

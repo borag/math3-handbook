@@ -1,7 +1,7 @@
 ---
 title: Pertürbasyon altında tekil değer ayrışımı
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "5bfe0746"
+source_hash: "35a43ab8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,11 +31,13 @@ $m \ge n$ olsun; değilse devriğini alın. @eq:svdc-jw içindeki $J$ dönüşü
 
 Sınır mutlaktır: her tekil değerin aynı miktarda kaymasına izin verir. Büyük tekil değerler yüksek bağıl doğrulukla belirlenir. $\lVert E \rVert_2$ değerinin altındaki bir tekil değer ise sıfır olabilir. Geriye doğru kararlı bir tekil değer ayrışımı algoritması, $\lVert E \rVert_2$ değeri $u \lVert A \rVert_2$ değerinin ılımlı bir katı olan bir $A + E$ matrisinin kesin tekil değer ayrışımını hesaplar. Bu yüzden her $\sigma_i$ değerini yaklaşık $u \sigma_1$ hatayla bulur. @fig:svdc-opening içindeki değerlerin düzleştiği düzey budur.
 
+@fig:svdc-perturbation içindeki resim tipik bir durumu gösterir: sınır rahatlıkla sağlanır.
+
 ::: figure fig:svdc-perturbation {fig=c3-svdc-perturbation width=0.9}
 $\sigma(A) = (4, 3.2, 3, 1.5, 0.8, 0.3)$ olan $8 \times 6$ boyutlu $A$ matrisinin tekil değerleri (siyah noktalar) ve normu $\lVert E \rVert_2 = 0.25$ olan rastgele bir $E$ ile $A + E$ matrisinin tekil değerleri (renkli noktalar). Her $\sigma_i(A + E)$, @thm:svdc-perturbation içindeki $\sigma_i(A) \pm 0.25$ aralığında (gri) yer alır. En büyük değişim 0.095'tir.
 :::
 
-@fig:svdc-perturbation içindeki resim tipik bir durumu gösterir: sınır rahatlıkla sağlanır. Birçok amaç için bütün değişimleri birlikte sınırlayan bir sınır daha iyidir. Bütün ortogonal $Q$ ve $Z$ için $\lVert Q A Z \rVert = \lVert A \rVert$ koşulunu sağlayan bir norma [[unitarily-invariant-norm|üniter değişmez]] dendiğini hatırlayın.
+Birçok amaç için bütün değişimleri birlikte sınırlayan bir sınır daha iyidir. Bütün ortogonal $Q$ ve $Z$ için $\lVert Q A Z \rVert = \lVert A \rVert$ koşulunu sağlayan bir norma [[unitarily-invariant-norm|üniter değişmez]] dendiğini hatırlayın.
 
 ::: theorem thm:svdc-mirsky (Mirsky)
 $p = \min(m, n)$ olmak üzere, köşegeninde $\sigma_1(A), \dots, \sigma_p(A)$ bulunan $m \times n$ matris $\Sigma(A)$ olsun. Her üniter değişmez norm için $\lVert \Sigma(A + E) - \Sigma(A) \rVert \le \lVert E \rVert$ olur. Frobenius normunda şu eşitsizlik geçerlidir:

@@ -1,7 +1,7 @@
 ---
 title: Momentler ve türevler
 source: content/P3-probability-theory/06-characteristic-functions/04-chf-moments.md
-source_hash: "bc903402"
+source_hash: "4cae775e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Go programı $n = 1$ ve $2$ için $\lvert R_n(x) \rvert$ değerini hesaplar ve $
 | $\lvert R_2(x) \rvert$ | $0.00017$ | $0.02074$ | $0.16357$ | $1.23714$ | $7.93117$ | $31.64094$ |
 | $n = 2$ için sınır | $0.00017$ | $0.02083$ | $0.16667$ | $1.33333$ | $10.66667$ | $64$ |
 
-$0$ yakınında birinci sınır hataya neredeyse eşittir. Büyük $x$ için ikinci sınır daha küçüktür: $x^{n+1}$ gibi değil $x^n$ gibi büyür, çünkü $e^{ix}$ birim çember üzerinde kalırken polinom büyür.
+$0$ yakınında birinci sınır hataya neredeyse eşittir. Büyük $x$ için ikinci sınır daha küçüktür: $x^{n+1}$ gibi değil $x^n$ gibi büyür, çünkü $e^{ix}$ birim çember üzerinde kalırken polinom büyür. @fig:chf-taylor hatayı ve iki sınırı çizer.
 
 ::: figure fig:chf-taylor {fig=p3-chf-taylor width=1.0 panels=2}
 $e^{ix}$ için Taylor polinomunun $\lvert R_n(x) \rvert$ hatası (düz çizgi): (a) $n = 1$ ve (b) $n = 2$ için, $x^{n+1}/(n + 1)!$ (kesikli) ve $2x^n/n!$ (noktalı) sınırlarıyla birlikte. Hata, iki sınırdan küçük olanın altında kalır.

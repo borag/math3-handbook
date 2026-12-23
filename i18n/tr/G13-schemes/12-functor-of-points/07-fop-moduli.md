@@ -1,7 +1,7 @@
 ---
 title: "Funktör olarak aileler"
 source: content/G13-schemes/12-functor-of-points/07-fop-moduli.md
-source_hash: "7dc52287"
+source_hash: "1701cf62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bu nedenle $x^n$, $B$'de $1, \dots, x^{n - 1}$'in, katsayıları $A$'da olan bir
 Bir $A \to A'$ homomorfizması $f$'yi, $Z$'nin geri çekmesinin polinomuna gönderir. Herhangi bir $T$ için afin açık kümeler üzerindeki polinomlar daha küçük afin açık kümelerde uyuşur, çünkü biriciktirler. Demek ki $T$ üzerinde $n$ tane $c_1, \dots, c_n$ fonksiyonuna, yani bir $T \to \mathbb{A}^n$ morfizmasına yapışırlar.
 :::
 
-İspatın bir Noether halkasına ihtiyacı yoktur. $a_1, \dots, a_n \in A$ noktaları ve $f = \prod (x - a_i)$ için $c_i$ sayısı, $a_j$'lerin $i$'inci [[elementary-symmetric-polynomial|temel simetrik polinomudur]]. Demek ki noktaların listesinin bir sırası yoktur ve koordinatlar bu sırayı unutur. @fig:fop-line-points üç noktadan oluşan bir aileyi gösterir.
+İspatın bir Noether halkasına ihtiyacı yoktur. $a_1, \dots, a_n \in A$ noktaları ve $f = \prod (x - a_i)$ için $c_i$ sayısı, $a_j$'lerin $i$'inci [[elementary-symmetric-polynomial|temel simetrik polinomudur]]. Demek ki noktaların sırası önemli değildir ve koordinatlar bu sırayı unutur. @fig:fop-line-points üç noktadan oluşan bir aileyi gösterir.
 
 ::: figure fig:fop-line-points {fig=g13-fop-line-points width=0.95}
 Toplamı $0$ olan üç nokta bir doğru üzerinde hareket eder ve $t = 0$ anında buluşur. Sağda: üç noktanın $x^3 + c_2x - c_3$ polinomu, $\mathbb{A}^3$'teki $c_1 = 0$ düzleminin bir noktası olarak. $4c_2^3 + 27c_3^2 = 0$ eğrisi üzerinde noktaların ikisi eşittir.

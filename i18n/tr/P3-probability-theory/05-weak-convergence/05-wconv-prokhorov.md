@@ -1,7 +1,7 @@
 ---
 title: Sıkılık ve Prokhorov teoremi
 source: content/P3-probability-theory/05-weak-convergence/05-wconv-prokhorov.md
-source_hash: "64ab8304"
+source_hash: "042b85a8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,8 @@ $\Pi$, $|m| \le 1$ ve $0 < s \le 1.5$ olan $N(m, s^2)$ normal dağılımlarını
 
 $n \ge 0$ için $N(n, 1)$ dağılımları sıkı olmayan bir aile oluşturur. Her $a$ için, $n > a + 2$ olan $N(n, 1)$ dağılımı $[-a, a]$ aralığına $\Phi(-2) = 0.0228$'den az kütle verir.
 :::
+
+@fig:wconv-tight, sıkı ailenin dağılımlarını ve sıkı olmayan ailenin dağılımlarını gösterir.
 
 ::: figure fig:wconv-tight {fig=p3-wconv-tight width=1.0 panels=2}
 (a) $\lvert m \rvert \le 1$ ve $s \le 1.5$ olan dokuz $N(m, s^2)$ normal dağılımının yoğunlukları ve her birinin en az $0.95$'ini taşıyan $K = [-3.94, 3.94]$ aralığı (gölgeli). (b) $n = 0, \ldots, 4$ için $N(n, 1)$'in yoğunlukları: hiçbir sabit aralık hepsinin kütlesinin çoğunu taşımaz.

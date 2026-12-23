@@ -1,7 +1,7 @@
 ---
 title: "Sonraki adım"
 source: content/G8-riemannian-geometry/99-back/02-g8-where-next.md
-source_hash: "407ff50f"
+source_hash: "69f75070"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Kısım 5.6 hacimleri Ricci eğriliği üzerindeki bir sınır altında, Bölüm
 
 ## G17 Geometrik Grup Teorisi
 
-Bölüm 8, $K \le 0$ olan kompakt bir manifoldun temel grubunun özelliklerini, evrensel örtüsünün üçgenlerinden buldu. G17 üçgenleri tanım olarak alır. Bir grup, uzaklığı olan bir uzaydır ve hiperbolik gruplar, üçgenleri ince olanlardır. Dönüm noktası, Gromov'un polinom büyümeli gruplar üzerine teoremidir. G17 yalnızca G5'i gerektirir, dolayısıyla onu şimdi okuyabilirsiniz.
+Bölüm 8, $K \le 0$ olan kompakt bir manifoldun temel grubunun özelliklerini, evrensel örtüsünün üçgenlerinden buldu. G17 üçgenleri tanım olarak alır. Bir grup, uzaklığı olan bir uzaydır ve hiperbolik gruplar, üçgenleri ince olanlardır. Dönüm noktası, Gromov'un polinom büyümeli gruplar üzerine teoremidir. G17, G3 ve G5'in yanında N7'yi de gerektirir; bu yüzden Hilbert uzaylarını bilmiyorsanız önce N7'yi okuyun.
 
 ## G30 Kafesler ve Rijitlik
 

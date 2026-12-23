@@ -1,7 +1,7 @@
 ---
 title: Toplam en küçük kareler
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/07-svdc-tls.md
-source_hash: "00578794"
+source_hash: "efcd1d48"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Teklik için: $\lVert \Delta C' \rVert_F = \sigma$ olan bir $x'$ çözümünde z
 
 Maliyet, $A$ ve $C$ için iki tekil değer ayrışımının maliyetidir. Bu, QR ile en küçük kareler yönteminin en az dört katıdır. $m$, $n$'den çok büyükse önce $C$'nin bir QR ayrışımı her iki problemi de $n + 1$ mertebesinde matrislere indirger, çünkü $R$ çarpanının baştaki bloğu $A$'nınkidir. $(A^{\mathsf T} A - \sigma^{2} I) x = A^{\mathsf T} b$ denklemi yöntemleri karşılaştırır. En küçük kareler bunu $\sigma = 0$ ile çözer, Tikhonov $\lambda^{2} I$ ekler. Toplam en küçük kareler $\sigma^{2} I$ çıkarır ve bu, matrisi tekile daha yakın yapar. Dolayısıyla $\lVert x_{\mathrm{TLS}} \rVert \ge \lVert x_{\mathrm{LS}} \rVert$ olur ve problem en küçük kareler probleminden daha kötü koşulludur.
 
+Orijinden geçen bir $y = \eta t$ doğrusu için $A = t$ ve $b = y$ birer sütundur ve $z = (\eta, -1)$ olur. $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ oranı, noktaların doğruya olan dik uzaklıklarının kareleri toplamıdır. Yani toplam en küçük kareler dik uzaklıklı uydurmadır ve en küçük değer $\sigma_2(C)^{2}$'dir. @fig:svdc-tls içindeki resimde bu toplam $5.42$'dir, en küçük kareler doğrusunda ise $5.81$'dir. En küçük kareler eğimi yassılaştırır, çünkü $t$ içindeki hatalar verilerde fazladan yayılma gibi davranır. Toplam en küçük kareler, bütün sütunlardaki hataların bağımsız ve aynı büyüklükte olduğunu varsayar. Aksi hâlde sütunlar önce ölçeklenmelidir.
+
 ::: figure fig:svdc-tls {fig=c3-svdc-tls width=0.95}
 Her iki koordinatında hata olan, merkezlenmiş 12 noktaya uydurulan $y = \eta t$ doğrusu. Solda: eğimi 0.67 olan en küçük kareler doğrusu, düşey uzaklıkların karelerini en küçük yapar (gri doğru parçaları). Sağda: eğimi 0.82 olan toplam en küçük kareler doğrusu, dik uzaklıkların karelerini en küçük yapar.
 :::
-
-Orijinden geçen bir doğru için $A = t$ ve $b = y$ birer sütundur ve $z = (\eta, -1)$ olur. $\lVert C z \rVert^{2} / \lVert z \rVert^{2} = \sum (\eta t_i - y_i)^{2} / (1 + \eta^{2})$ oranı, noktaların doğruya olan dik uzaklıklarının kareleri toplamıdır. Yani toplam en küçük kareler dik uzaklıklı uydurmadır ve en küçük değer $\sigma_2(C)^{2}$'dir. @fig:svdc-tls içindeki resimde bu toplam $5.42$'dir, en küçük kareler doğrusunda ise $5.81$'dir. En küçük kareler eğimi yassılaştırır, çünkü $t$ içindeki hatalar verilerde fazladan yayılma gibi davranır. Toplam en küçük kareler, bütün sütunlardaki hataların bağımsız ve aynı büyüklükte olduğunu varsayar. Aksi hâlde sütunlar önce ölçeklenmelidir.
 
 ::: check chk:svdc-tls
 1. $b$, $A$'nın sütun uzayında olduğunda $x_{\mathrm{TLS}}$ nedir?

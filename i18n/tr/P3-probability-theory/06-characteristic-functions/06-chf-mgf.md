@@ -1,7 +1,7 @@
 ---
 title: Moment üreten fonksiyonlar hakkındaki iki söz
 source: content/P3-probability-theory/06-characteristic-functions/06-chf-mgf.md
-source_hash: "a6bba4e1"
+source_hash: "b64b70c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ $x > 0$ için $f(x) = \frac{1}{x \sqrt{2\pi}} e^{-(\log x)^2/2}$ lognormal yoğu
 $$ g(x) = f(x) \big( 1 + a \sin(2\pi \log x) \big) $$
 fonksiyonu da bir yoğunluktur ve $k = 0, 1, 2, \ldots$ için aynı $\mathbb{E} X^k = e^{k^2/2}$ momentlerine sahiptir. Go programı $g$'nin momentlerini, $y = \log x$ değişkeninde orta nokta kuralıyla, $[-30, 30]$ üzerinde $200\,000$ adımla hesaplar. $k = 0, \ldots, 4$ için $1$, $1.648721$, $7.389056$, $90.017131$ ve $2980.957987$ bulur. Bunlar noktadan sonra altı basamağa kadar $e^{k^2/2}$ değerleridir. Yine de $f \ne g$ olur.
 :::
+
+@fig:chf-lognormal iki yoğunluğu çizer.
 
 ::: figure fig:chf-lognormal {fig=p3-chf-lognormal width=1.0 panels=2}
 (a) Lognormal yoğunluk $f$ ve momentleri aynı olan ikizi $g = f \cdot (1 + \frac12 \sin(2\pi \log x))$. (b) $Y = \log X$ için aynı iki dağılım: standart normal yoğunluk ve aynı yoğunluğun $1 + \frac12 \sin(2\pi y)$ ile çarpımı.

@@ -1,7 +1,7 @@
 ---
 title: Merkezî limit teoremi
 source: content/P3-probability-theory/06-characteristic-functions/07-chf-clt.md
-source_hash: "62c8a6d4"
+source_hash: "5ec37215"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $X_k$ adımları bağımsız olsun ve $[-\sqrt{3}, \sqrt{3}]$ aralığında düz
 | $100$ | $0.60623$ | $0.13425$ | $0.00109$ |
 | limit | $0.60653$ | $0.13534$ | |
 
-Limit satırı $e^{-1/2}$ ve $e^{-2}$ değerleridir; bunlar standart normal dağılımın karakteristik fonksiyonunun değerleridir. Fark $1/n$ gibi azalır: $n$ ile çarpıldığında $n = 20$ için $0.110$, $n = 100$ için $0.109$ olur. Nedeni $\varphi$'nin Taylor serisindedir. Bu dağılım simetriktir ve $\mathbb{E} X^4 = 9/5$ olduğundan $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ ve $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$ olur. Buradan $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$ bulunur ve fark yaklaşık olarak $e^{-t^2/2} t^4 / (20n)$ değerine eşittir. Bu fark $t = 2$ noktasında en büyüktür ve $16 e^{-2} / (20n) = 0.108/n$ olur.
+Limit satırı $e^{-1/2}$ ve $e^{-2}$ değerleridir; bunlar standart normal dağılımın karakteristik fonksiyonunun değerleridir. Fark $1/n$ gibi azalır: $n$ ile çarpıldığında $n = 20$ için $0.110$, $n = 100$ için $0.109$ olur. Nedeni $\varphi$'nin Taylor serisindedir. Bu dağılım simetriktir ve $\mathbb{E} X^4 = 9/5$ olduğundan $\varphi(s) = 1 - s^2/2 + 3s^4/40 + O(s^6)$ ve $\log \varphi(s) = -s^2/2 - s^4/20 + O(s^6)$ olur. Buradan $n \log \varphi(t/\sqrt{n}) = -t^2/2 - t^4/(20n) + O(1/n^2)$ bulunur ve fark yaklaşık olarak $e^{-t^2/2} t^4 / (20n)$ değerine eşittir. Bu fark $t = 2$ noktasında en büyüktür ve $16 e^{-2} / (20n) = 0.108/n$ olur. @fig:chf-clt, $n$'nin dört değeri için $\varphi(t/\sqrt{n})^n$ fonksiyonlarını limitleriyle birlikte çizer.
 
 ::: figure fig:chf-clt {fig=p3-chf-clt width=0.8}
 $n$ düzgün adımın standartlaştırılmış toplamlarının $\varphi(t/\sqrt{n})^n$ karakteristik fonksiyonları ($n = 1$, $2$, $5$ ve $20$ için) ve standart normal dağılımın karakteristik fonksiyonu $e^{-t^2/2}$ (kesikli çizgi). $n = 5$ için eğriler şimdiden birbirine yakındır.

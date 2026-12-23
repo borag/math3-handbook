@@ -1,7 +1,7 @@
 ---
 title: Sonraki adım
 source: content/G5-algebraic-topology/99-back/02-g5-where-next.md
-source_hash: "2c3e8d39"
+source_hash: "0971820d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ G16, mekaniğin faz uzayları gibi, bir simplektik form, yani kapalı ve dejener
 
 ## G17 Geometrik Grup Teorisi
 
-Bölüm 3 bir grubu üreteçler ve bağıntılarla sundu. Kısım 4.6 ise bir çember buketinin örtü uzaylarını çizgeler olarak buldu. G17 buradan başlar. Sonlu üreteçli bir grubu, Cayley çizgesi aracılığıyla bir metrik uzay olarak ele alır. Kısım 4.6'daki, serbest bir grubun her alt grubunun serbest olduğunu gösteren ispat, bu türün ilk sonucudur. G17 için yalnızca bu kitap yeter.
+Bölüm 3 bir grubu üreteçler ve bağıntılarla sundu. Kısım 4.6 ise bir çember buketinin örtü uzaylarını çizgeler olarak buldu. G17 buradan başlar. Sonlu üreteçli bir grubu, Cayley çizgesi aracılığıyla bir metrik uzay olarak ele alır. Kısım 4.6'daki, serbest bir grubun her alt grubunun serbest olduğunu gösteren ispat, bu türün ilk sonucudur. G17 için bu kitap, G3 ve N7 gerekir.
 
 ## G27 Boyut ve Kontinuumlar
 

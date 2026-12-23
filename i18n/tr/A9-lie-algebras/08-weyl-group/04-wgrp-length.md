@@ -1,7 +1,7 @@
 ---
 title: "Uzunluk"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "6ccba9ca"
+source_hash: "473ed60b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -100,11 +100,11 @@ for _, b := range pos {
 
 $A_n$'de formül permütasyonlar hakkındadır. Pozitif kökler $i < j$ olan $\varepsilon_i - \varepsilon_j$'lerdir ve $w(\varepsilon_i - \varepsilon_j) = \varepsilon_{w(i)} - \varepsilon_{w(j)}$'dir. Demek ki $\ell(w)$, $w(i) > w(j)$ olan $i < j$ çiftlerinin, yani permütasyonun inversiyonlarının sayısıdır. $3142$ permütasyonu için yanlış sıradaki değer çiftleri $31$, $32$ ve $42$'dir, dolayısıyla uzunluk $3$'tür.
 
+@fig:wgrp-length-a3, $W(A_3)$ içindeki her uzunluktaki elemanların $1, 3, 5, 6, 5, 3, 1$ sayılarını gösterir. Bunları başka bir tipte saymak için @alg:wgrp-orbit algoritmasını her $j$ için $p_j = 1$ olan noktadan çalıştırın. Bir sonraki kısım, bu yörüngenin $W$'nin her elemanı için tam olarak bir noktası olduğunu gösterir. $wv$ noktasına giden adımların sayısı $\ell(w)$'dir.
+
 ::: figure fig:wgrp-length-a3 {fig=a9-wgrp-length-a3 width=1}
 $W(A_3) = S_4$'ün $24$ elemanı, uzunluğa göre satırlar hâlinde; her biri $w(1)w(2)w(3)w(4)$ listesi olarak yazılmıştır. Uzunluk solda, bu uzunluktaki elemanların sayısı sağdadır. $36$ çizgi, $w$ ile $ws_i$'yi birleştirir; $ws_i$'de listenin komşu iki yeri birbiriyle değiştirilir.
 :::
-
-@fig:wgrp-length-a3 her uzunluktaki elemanların $1, 3, 5, 6, 5, 3, 1$ sayılarını gösterir. Bunları başka bir tipte saymak için @alg:wgrp-orbit algoritmasını her $j$ için $p_j = 1$ olan noktadan çalıştırın. Bir sonraki kısım, bu yörüngenin $W$'nin her elemanı için tam olarak bir noktası olduğunu gösterir. $wv$ noktasına giden adımların sayısı $\ell(w)$'dir.
 
 ::: check chk:wgrp-length
 1. $s_1s_2s_1s_2s_1$'in $W(B_2)$'deki ve $W(A_2)$'deki uzunluğunu bulun.

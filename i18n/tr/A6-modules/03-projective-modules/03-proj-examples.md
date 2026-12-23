@@ -1,7 +1,7 @@
 ---
 title: Serbest olmayan projektif modüller
 source: content/A6-modules/03-projective-modules/03-proj-examples.md
-source_hash: "43cbc4f0"
+source_hash: "2c492b3c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,11 +38,11 @@ Sütunlardan oluşan sol $S$-modülü $V = k^n$, $S = M_n(k)$ üzerinde projekti
 Her matris sütunlarının toplamıdır: $a = ae_{11} + \cdots + ae_{nn}$. Toplam direkttir, çünkü $ae_{jj}$, $j$ numaralı sütunun dışında $0$'dır. Böylece sol $S$-modülleri olarak $S = Se_{11} \oplus \cdots \oplus Se_{nn}$ olur. $Se_{jj}$ modülü, $j$ numaralı sütunun dışında $0$ olan matrislerin kümesidir ve matrisi $j$ numaralı sütununa götüren $ae_{jj} \mapsto ae_j$ dönüşümü, $b(ae_{jj})e_j = b(ae_j)$ olduğundan, sol $S$-modülleri arasında bir $Se_{jj} \to V$ izomorfizmasıdır. Böylece $S \cong V^n$ olur ve $V$, serbest $S$ modülünün bir direkt toplam terimidir. @thm:proj-equivalent gereğince projektiftir. Rankı $m$ olan serbest bir $S$-modülünün $k$ üzerinde boyutu $mn^2$'dir, $V$'nin boyutu ise $n$'dir ve bu, $n^2$'nin katı değildir. Dolayısıyla $V$ serbest değildir.
 :::
 
+@fig:proj-columns içindeki resim $n = 2$ durumunu çiziyor. Bölüm 10, $M_n(k)$ üzerindeki her modülün $V$'nin kopyalarının direkt toplamı olduğunu ispatlar. Bölüm 14, $M_n(k)$-modüllerinin ve $k$-modüllerinin, $k$ yerine $V$ konarak, aynı biçimde davrandığını gösterir; serbestlik, bu değişimin kaybettiği az sayıdaki şeyden biridir.
+
 ::: figure fig:proj-columns {fig=a6-proj-columns width=0.9}
 Her matris iki sütununun toplamıdır: $A = Ae_{11} + Ae_{22}$. Böylece sol modüller olarak $M_2(k) = M_2(k)e_{11} \oplus M_2(k)e_{22}$ olur. Her toplam terimi, sütun vektörlerinin $k^2$ modülüdür; bu modül $M_2(k)$ üzerinde projektiftir ama serbest değildir.
 :::
-
-@fig:proj-columns içindeki resim $n = 2$ durumunu çiziyor. Bölüm 10, $M_n(k)$ üzerindeki her modülün $V$'nin kopyalarının direkt toplamı olduğunu ispatlar. Bölüm 14, $M_n(k)$-modüllerinin ve $k$-modüllerinin, $k$ yerine $V$ konarak, aynı biçimde davrandığını gösterir; serbestlik, bu değişimin kaybettiği az sayıdaki şeyden biridir.
 
 ## Bir esas ideal bölgesi üzerinde
 

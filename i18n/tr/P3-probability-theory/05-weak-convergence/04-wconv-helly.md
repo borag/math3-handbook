@@ -1,7 +1,7 @@
 ---
 title: Helly seçim teoremi
 source: content/P3-probability-theory/05-weak-convergence/04-wconv-helly.md
-source_hash: "ef328c07"
+source_hash: "6e21be77"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ $\mu_n = \delta_n$, yani $n$ noktasındaki nokta kütlesi olsun. Dağılım fonk
 
 $\mu_n$, $F_n(x) = \Phi(x / \sqrt{n})$ olan $N(0, n)$ normal dağılımı olsun. Sabit her $x$ için $F_n(x) \to \Phi(0) = \frac12$. $x = 1$ ve $n = 100$ için değer şimdiden $\Phi(0.1) = 0.5398$'dir. Kütlenin yarısı $+\infty$'a, yarısı $-\infty$'a gider.
 :::
+
+@fig:wconv-escape her iki dizinin dağılım fonksiyonlarını çizer.
 
 ::: figure fig:wconv-escape {fig=p3-wconv-escape width=1.0 panels=2}
 (a) $n = 1$, $2$ ve $4$ için $\delta_n$'nin dağılım fonksiyonları: sağa kayan basamaklar; her $x$'te limit $0$'dır. (b) $n = 1$, $10$ ve $100$ için $N(0, n)$'nin dağılım fonksiyonları: $\frac12$ yüksekliğindeki doğruya (kesikli) doğru yassılaşırlar.
@@ -57,6 +59,8 @@ Adım 1'deki $n_k$ seçimi köşegen yöntemidir. Bu, N3'teki Arzelà ve Ascoli 
 ::: example ex:wconv-helly-sine (Gezinen merkezler)
 $m_n = 2 \sin n$ olmak üzere $\mu_n = N(m_n, 1)$ olsun. $m_n$ merkezleri $[-2, 2]$ aralığını yoğun biçimde doldurur, dolayısıyla $F_n(x) = \Phi(x - m_n)$'nin limiti yoktur. Şekil programı önce $n_1 = 1$'i seçer, sonra her adımda $2$'ye uzaklığı $2 - m_n$, bir önceki seçilenin uzaklığının yarısından küçük olan sonraki $n$'yi seçer. İlk beşi için $n_k = 1, 8, 33, 366, 15\,609$ bulur; $m_8 = 1.97872$ ve $m_{33} = 1.99982$'dir. Böyle seçilen alt dizinin tamamı boyunca her $x$ için $F_{n_k}(x) \to \Phi(x - 2)$ olur. Burada merkezler sınırlı kaldığından limit bir dağılım fonksiyonudur.
 :::
+
+@fig:wconv-helly, dizinin ilk on dağılım fonksiyonunu ve yakınsak bir alt diziyi çizer.
 
 ::: figure fig:wconv-helly {fig=p3-wconv-helly width=1.0 panels=2}
 (a) $n = 1, \ldots, 10$ için $N(2 \sin n, 1)$'in dağılım fonksiyonları: dizinin limiti yoktur. (b) Merkezleri $2$'ye yakınsayan bir alt dizi ve limiti $\Phi(x - 2)$ (kesikli).

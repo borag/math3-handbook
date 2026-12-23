@@ -1,7 +1,7 @@
 ---
 title: Neden yeni bir dönüşüm
 source: content/P3-probability-theory/06-characteristic-functions/01-chf-why.md
-source_hash: "480f5888"
+source_hash: "a2ae89b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,8 @@ Ortalaması $1$ olan üstel dağılımdan, tohum $2$ ile, $200$ değer $x_1, \ld
 
 Küçük bir $t$ için noktalar $1$'e yakın kalır ve ortalama çembere yakındır. Büyük bir $t$ için $t x_j$ açıları çemberin çevresine yayılır, noktalar birbirini götürür ve ortalama $0$'a doğru gider. Son sütun, @prop:chf-table ile hesaplanan kesin ortalama $\mathbb{E}[e^{itX}]$ değeridir. $200$ değerle hata yaklaşık $1/\sqrt{200} = 0.07$ kadardır.
 :::
+
+@fig:chf-circle, $t$'nin üç değeri için noktaları ve ortalamalarını çizer.
 
 ::: figure fig:chf-circle {fig=p3-chf-circle width=1.0 panels=3}
 Birim çember üzerinde, $200$ üstel değer $x_j$ için $e^{itx_j}$ noktaları, ortalamaları (büyük nokta) ve kesin değer $1/(1 - it)$ (halka). (a) $t = 0.5$. (b) $t = 1$. (c) $t = 3$. Değerler numpy üretecinden, tohum $2$ ile alınmıştır.

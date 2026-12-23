@@ -1,7 +1,7 @@
 ---
 title: Rastgele vektörler, Cramér-Wold ve Bochner
 source: content/P3-probability-theory/06-characteristic-functions/08-chf-vectors.md
-source_hash: "bff2ac8e"
+source_hash: "779da626"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -100,6 +100,8 @@ $\nu$ olarak, $(0, \infty)$ üzerinde yoğunluğu $s e^{-s}$ olan gama dağılı
 $$ \int_{\lvert t \rvert}^{\infty} \Big(1 - \frac{\lvert t \rvert}{s}\Big) s e^{-s} \, ds = \int_{\lvert t \rvert}^{\infty} (s - \lvert t \rvert) e^{-s} \, ds = e^{-\lvert t \rvert} . $$
 Yani $e^{-\lvert t \rvert}$ bir üçgen karışımıdır ve standart Cauchy dağılımı, $X$ @prop:chf-polya içindeki gibi, $S$ gama dağılımlı ve ikisi bağımsız olmak üzere $X/S$ değişkeninin dağılımıdır. Şekil programı karışımı $t = 0.5$, $1$ ve $2$ noktalarında orta nokta kuralıyla kontrol eder.
 :::
+
+@fig:chf-polya bu üçgenlerden dördünü ve karışımı çizer.
 
 ::: figure fig:chf-polya {fig=p3-chf-polya width=0.8}
 $s = 0.5$, $1$, $2$ ve $4$ için $(1 - \lvert t \rvert / s)_+$ üçgen fonksiyonları ve $s e^{-s}$ ağırlığıyla karışımları olan $e^{-\lvert t \rvert}$ (kalın). Her üçgen bir karakteristik fonksiyondur, dolayısıyla karışım da öyledir.

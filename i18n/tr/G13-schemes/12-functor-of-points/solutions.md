@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 source: content/G13-schemes/12-functor-of-points/solutions.md
-source_hash: "99944b42"
+source_hash: "e0b4ae93"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:fop-yoneda
 1. Böyle bir kural, $\mathbb{A}^1$'in funktöründen kendisine giden bir doğal dönüşümdür. Demek ki bir $f \in \mathbb{Z}[t]$ polinomuyla verilir ve $a$'yı $f(a)$'ya gönderir. Örnekler $a \mapsto a^2$ ve $a \mapsto 3a^5 - 1$'dir. $0$'ı $0$'a ve öteki bütün elemanları $1$'e gönderen kural $\mathbb{Z} \to \mathbb{Z}/2$ ile uyumlu değildir, çünkü $2$, $0$'a gider.
 2. Bunlar, $2$ modülünde $0$ olmayan ve $3$ modülünde $0$ olmayan ikililerdir. Demek ki $3 \cdot 8 = 24$ tane vardır.
-3. $ab = 0$ denklemi, $2$ modülünde ve $3$ modülünde geçerliyse $6$ modülünde geçerlidir. $3 \cdot 5 = 15$ çözüm vardır. İki eksende $11$ ikili bulunur. Öteki dört çözüm $(2, 3)$, $(4, 3)$, $(3, 2)$ ve $(3, 4)$'tür.
+3. $ab = 0$ denklemi, ancak ve ancak $2$ modülünde ve $3$ modülünde geçerliyse $6$ modülünde geçerlidir. $3 \cdot 5 = 15$ çözüm vardır. İki eksende $11$ ikili bulunur. Öteki dört çözüm $(2, 3)$, $(4, 3)$, $(3, 2)$ ve $(3, 4)$'tür.
 4. Bunu, $X$'in afin açık alt kümeleri üzerindeki morfizmaların tek bir $X \to Y$ morfizmasına yapıştırıldığı yerde kullanıyoruz.
 :::
 
