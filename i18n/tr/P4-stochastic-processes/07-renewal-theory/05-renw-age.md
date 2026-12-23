@@ -1,7 +1,7 @@
 ---
 title: "Yaş, kalan ömür ve denetim paradoksu"
 source: content/P4-stochastic-processes/07-renewal-theory/05-renw-age.md
-source_hash: "c89fd1a0"
+source_hash: "c72bf321"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ func Simulate(rng *rand.Rand, gap Law, t float64) (times []float64, age, residua
 ```
 :::
 
-::: proposition prop:renw-age-limit (Yaşın ve kalan ömrün limit dağılımları)
+::: proposition prop:renw-age-limit (Yaşın ve kalan ömrün limit dağılımları) {lean="none: the proof rests on the key renewal theorem, which is not in Lean yet"}
 $X$'in dağılımı aritmetik olmasın ve $\mu < \infty$ olsun.
 
 1. $a, r \ge 0$ için

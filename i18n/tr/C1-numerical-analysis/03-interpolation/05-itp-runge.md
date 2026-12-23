@@ -1,7 +1,7 @@
 ---
 title: Runge olayı ve Chebyshev noktaları
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "5a9fe2c4"
+source_hash: "c1785bd7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $n$ dereceli **Chebyshev noktaları** (Chebyshev points), $[-1, 1]$ üzerinde $x
 $n = 10$ için Chebyshev noktaları. On bir nokta üst yarım çemberi $\pi/10$'luk yaylara böler. Bunların izdüşümleri (vurgulu) $\pm 1$'e doğru yığılır.
 :::
 
-::: proposition prop:itp-weights-chebyshev (Chebyshev noktalarının düğüm polinomu ve ağırlıkları)
+::: proposition prop:itp-weights-chebyshev (Chebyshev noktalarının düğüm polinomu ve ağırlıkları) {lean="none: the statement uses the barycentric weights of the Chebyshev points, which this library has not stated yet"}
 $n \ge 1$ dereceli Chebyshev noktaları ve $x = \cos \theta$ için şu eşitlik geçerlidir:
 $$ \ell(x) = -2^{1 - n} \sin \theta \, \sin n \theta , $$
 dolayısıyla $[-1, 1]$ üzerinde $\lvert \ell(x) \rvert \le 2^{1 - n}$ olur. Barisentrik ağırlıklar $(-1)^{j} \delta_j$ ile orantılıdır. Burada $\delta_0 = \delta_n = \frac{1}{2}$ ve diğer her yerde $\delta_j = 1$'dir.
@@ -94,7 +94,7 @@ return x
 
 Ağırlıklar, $\Lambda_n$'nin yalnızca $\log n$ gibi büyüdüğünün ispatını da verir.
 
-::: proposition prop:itp-chebyshev-log (Logaritmik bir sınır)
+::: proposition prop:itp-chebyshev-log (Logaritmik bir sınır) {lean="none: the proof needs a bound of a sum of cotangents by a logarithm, and it is long"}
 $n \ge 1$ dereceli Chebyshev noktaları için $\Lambda_n \le 2 \log n + 2 + 2\pi$ olur.
 :::
 

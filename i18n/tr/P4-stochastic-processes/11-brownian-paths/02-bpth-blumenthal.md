@@ -1,7 +1,7 @@
 ---
 title: "Markov özelliği ve Blumenthal yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "e08811c7"
+source_hash: "c789b02e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $F \subseteq \mathbb{R}^m$ kapalı olsun ve boş olmasın ve $f_k(x) = \max(0, 1
 
 İspat, yolların sağdan sürekliliğini tek bir adımda kullanır: $s_n$'den sonraki artımlar $s$'den sonraki artımlara yakınsar. $s = 0$'da gelecek bütün yoldur ve $0+$'ya kadarki geçmiş onun bir parçasıdır. Dolayısıyla $\mathcal{F}_{0+}$ kendisinden bağımsızdır. Bu, P3'ün ispatsız ifade ettiği (@prop:brown-blumenthal) **Blumenthal 0-1 yasası**dır (Blumenthal's 0-1 law) [@blumenthal1957].
 
-::: theorem thm:bpth-blumenthal (Blumenthal 0-1 yasası)
+::: theorem thm:bpth-blumenthal (Blumenthal 0-1 yasası) {lean="none: the proof needs the Markov property of Brownian motion for the right-continuous filtration, and Lean has it only for the natural filtration"}
 $B$ bir Brown hareketi olsun. $\mathcal{F}_{0+}$'daki her olayın olasılığı $0$ ya da $1$'dir. Değerleri $[-\infty, \infty]$'da olan ve $\mathcal{F}_{0+}$ için ölçülebilir olan her rastgele değişken hemen hemen kesin olarak sabittir.
 :::
 
@@ -50,7 +50,7 @@ ve $\mathbb{P}(A)$, $0$ ya da $1$'dir. $X$, $\mathcal{F}_{0+}$ için ölçülebi
 
 $\mathcal{F}_{0+}$'nın bir olayının hemen hemen kesin olduğunu göstermek için olasılığının pozitif olduğunu göstermek yeter.
 
-::: corollary cor:bpth-zeros-near-zero (0 anı yakınındaki sıfırlar)
+::: corollary cor:bpth-zeros-near-zero (0 anı yakınındaki sıfırlar) {lean="none: the proof rests on the Blumenthal 0-1 law, which is not in Lean yet"}
 Hemen hemen kesin olarak, her $\varepsilon > 0$ için yol $(0, \varepsilon)$'da pozitif bir değer, negatif bir değer ve $0$ değerini alır. Dolayısıyla her $(0, \varepsilon)$ aralığında sonsuz sayıda sıfırı vardır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Yinelenmiş logaritma yasası"
 source: content/P4-stochastic-processes/13-donsker/07-dnsk-lil.md
-source_hash: "7e1fa6d7"
+source_hash: "a60e40f0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tek bir yürüyüşü sonsuza dek izlersek bu yürüyüş $0$'dan ne kadar uzağ
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:dnsk-psi}
 @thm:bpth-lil gereğince bir Brown hareketi için doğru büyüklük budur. Gömme, sonucu yürüyüşlere taşır. Bu, orada ispatsız bırakılan @prop:slaw-lil önermesidir.
 
-::: theorem thm:dnsk-hartman-wintner (Yinelenmiş logaritma yasası, Hartman ve Wintner)
+::: theorem thm:dnsk-hartman-wintner (Yinelenmiş logaritma yasası, Hartman ve Wintner) {lean="none: the proof rests on the Skorokhod embedding and on the law of the iterated logarithm for Brownian motion, which are not in Lean yet"}
 $\xi_1, \xi_2, \ldots$, ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bağımsız ve aynı dağılımlı değişkenler olsun ve $S_n = \xi_1 + \cdots + \xi_n$ olsun. O zaman hemen hemen kesin olarak şunlar geçerlidir:
 $$ \limsup_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = 1 \qquad \text{ve} \qquad \liminf_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = -1 . $$
 :::

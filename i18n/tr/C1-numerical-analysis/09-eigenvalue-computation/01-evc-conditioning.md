@@ -1,7 +1,7 @@
 ---
 title: Bir özdeğerin koşulu
 source: content/C1-numerical-analysis/09-eigenvalue-computation/01-evc-conditioning.md
-source_hash: "e07f80f0"
+source_hash: "7fdc55af"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $x$ ya da $y$ ölçeklendirildiğinde bu sayı değişmez ve Cauchy-Schwarz eşi
 
 Örnek: $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ ve $\lambda = 1$ için $x = (1, 0)$ ve $y = (1, -a)$ olur. Böylece $y^{*} x = 1$ ve $\kappa(1) = \sqrt{1 + a^{2}}$ bulunur. $a = 50$ için 1 özdeğerinin duyarlılığı, elemanlarınkinin yaklaşık 50 katıdır.
 
-::: proposition prop:evc-condition-first-order (Bir özdeğerin birinci mertebeden değişimi)
+::: proposition prop:evc-condition-first-order (Bir özdeğerin birinci mertebeden değişimi) {lean="none: the proof needs the implicit function theorem for a simple root of the characteristic polynomial, and it is long"}
 $\lambda$, $A$ matrisinin basit bir özdeğeri olsun; sağ ve sol özvektörleri $x$ ve $y$ olsun. $E$ de bir matris olsun. Küçük $\lvert t \rvert$ için $A + tE$ matrisinin, $t$'ye pürüzsüz biçimde bağlı bir $\lambda(t)$ özdeğeri vardır ve $\lambda(0) = \lambda$ olmak üzere
 $$ \lambda'(0) = \frac{y^{*} E x}{y^{*} x} , \qquad \lvert \lambda(t) - \lambda \rvert \le \kappa(\lambda) \, \lVert E \rVert_2 \, \lvert t \rvert + O(t^{2}) . $$ {#eq:evc-first-order}
 :::
@@ -45,7 +45,7 @@ Sınıra birinci mertebede ulaşılır: $E = y x^{*} / (\lVert y \rVert_2 \lVert
 
 Tam bir özvektör kümesi olmayan katlı bir özdeğer çok daha kötü davranır. A2, $J_n(0)$ [[jordan-block|Jordan bloğunun]] $(n, 1)$ köşesine konan $\varepsilon$ değerinin özdeğeri $\varepsilon^{1/n} e^{2\pi i k/n}$ biçimindeki $n$ noktaya kaydırdığını gösterdi (@prop:jor-perturbation). $n = 6$ ve $\varepsilon = 10^{-6}$ için bu, $0.1$ büyüklüğünde bir kaymadır. Sonraki önerme, hiçbir küçük değişimin bundan daha kötüsünü yapamayacağını gösterir.
 
-::: proposition prop:evc-jordan-perturbation (Herhangi bir küçük değişim altında bir Jordan bloğu)
+::: proposition prop:evc-jordan-perturbation (Herhangi bir küçük değişim altında bir Jordan bloğu) {lean="none: the proof needs a bound of the determinant of a perturbed Jordan block, and it is long"}
 $J = J_n(\lambda)$ bir Jordan bloğu olsun ve $\lVert E \rVert_2 = \varepsilon \le 1/n$ olsun. O zaman $J + E$ matrisinin her $\mu$ özdeğeri $\lvert \mu - \lambda \rvert \le (n \varepsilon)^{1/n}$ koşulunu sağlar.
 :::
 

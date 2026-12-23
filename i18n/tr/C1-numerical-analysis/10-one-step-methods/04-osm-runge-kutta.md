@@ -1,7 +1,7 @@
 ---
 title: Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/04-osm-runge-kutta.md
-source_hash: "5ea04c8f"
+source_hash: "771bfa38"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ $f$, $L$ sabitiyle Lipschitz ise, açık bir yöntemin eğimleri $i$ üzerinden 
 
 ## Mertebe koşulları
 
-::: theorem thm:osm-order-conditions (Mertebe koşulları)
+::: theorem thm:osm-order-conditions (Mertebe koşulları) {lean="none: the proof compares Taylor expansions in h of the method and of the solution up to order 4, and it is long"}
 Açık bir Runge-Kutta yöntemi her $i$ için $c_i = \sum_j a_{ij}$ koşulunu sağlasın. Yöntemin, yeterince sürekli türevi olan bütün $f$ için mertebesi ancak ve ancak ilk bir, iki ya da dört satırdaki koşullar sağlanıyorsa sırasıyla en az 1, 2 ya da 3 olur:
 $$ \begin{aligned} &\textstyle \sum_i b_i = 1 , \\ &\textstyle \sum_i b_i c_i = \frac{1}{2} , \\ &\textstyle \sum_i b_i c_i^{2} = \frac{1}{3} , \qquad \sum_{i, j} b_i a_{ij} c_j = \frac{1}{6} , \\ &\textstyle \sum_i b_i c_i^{3} = \frac{1}{4} , \quad \sum_{i, j} b_i c_i a_{ij} c_j = \frac{1}{8} , \quad \sum_{i, j} b_i a_{ij} c_j^{2} = \frac{1}{12} , \quad \sum_{i, j, k} b_i a_{ij} a_{jk} c_k = \frac{1}{24} . \end{aligned} $$ {#eq:osm-order-conditions}
 Mertebe ancak ve ancak sekiz koşulun hepsi sağlanıyorsa en az 4 olur.
@@ -101,7 +101,7 @@ olur ve çözüm $e^{h} y_n$ verir. $A \mathbf{1} = c$ ile, 3. mertebe $b^{\math
 
 Örnek: 3. mertebeden Heun yönteminde $c = (0, \frac{1}{3}, \frac{2}{3})$, $a_{21} = \frac{1}{3}$, $a_{32} = \frac{2}{3}$ ve $b = (\frac{1}{4}, 0, \frac{3}{4})$ olur. Koşullar sağlanır: $\frac{1}{4} + \frac{3}{4} = 1$, $\frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$, $\frac{3}{4} \cdot \frac{4}{9} = \frac{1}{3}$ ve $b_3 a_{32} c_2 = \frac{3}{4} \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{1}{6}$.
 
-::: theorem thm:osm-rk4-order (Klasik yöntemin mertebesi 4'tür)
+::: theorem thm:osm-rk4-order (Klasik yöntemin mertebesi 4'tür) {lean="none: the proof compares Taylor expansions in h of the method and of the solution up to order 4, and it is long"}
 @eq:osm-rk4 ile verilen klasik Runge-Kutta yönteminin mertebesi 4'tür.
 :::
 
@@ -113,7 +113,7 @@ Sekiz koşulun hepsi sağlanır, dolayısıyla @thm:osm-order-conditions gereği
 
 ## Kaç aşama gerekir
 
-::: proposition prop:osm-butcher-barrier (Butcher engelleri)
+::: proposition prop:osm-butcher-barrier (Butcher engelleri) {lean="none: the proof needs Butcher's theory of rooted trees for the order conditions, which Mathlib does not have"}
 $s$ aşamalı açık bir Runge-Kutta yönteminin mertebesi en çok $s$'dir. $p \ge 5$ için $p$. mertebeden açık bir yöntem en az $p + 1$ aşama gerektirir [@butcher1964].
 :::
 

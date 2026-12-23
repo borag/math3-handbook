@@ -1,7 +1,7 @@
 ---
 title: "İki desteli karma"
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "58d2bb77"
+source_hash: "825fb989"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $g_1, g_2, \ldots$ aynı dağılımlı, bağımsız rastgele permütasyonlar ols
 
 Bir karma desteye, yerlerin rastgele bir permütasyonunu uygular. $t$ karmadan sonra deste, aynı dağılımlı $t$ bağımsız permütasyonun bir çarpımıyla hareket ettirilmiş ilk destedir. Hangi sırayla çarptığımızın dağılım için önemi yoktur. Başka bir başlangıçtan çarpımlar sabit tutulan bir permütasyonla çarpılır ve bu da birebir örten bir dönüşümdür. Demek ki $d(t)$ ve $s(t)$, iki desteli karma için de tersi için de, lemmadaki uzaklıklardır.
 
-::: proposition prop:mixt-riffle-sst ($n$ kartın iki desteli karmaları)
+::: proposition prop:mixt-riffle-sst ($n$ kartın iki desteli karmaları) {lean="none: the proof needs the full mixing bound by a strong stationary time, which is not in Lean yet"}
 Bir kartın $1, \ldots, t$ ters karmalarında aldığı bitleri $t$ uzunluğunda bir dizgi olarak yazın. $\tau$, $n$ dizginin birbirinden farklı olduğu ilk an olsun. O zaman $\tau$, ters karma için bir güçlü durağanlık zamanıdır. İki desteli karma için ve tersi için, $n \ge 2$ iken
 $$ d(t) \le s(t) = \mathbb{P}(\tau > t) = 1 - \prod_{k = 1}^{n - 1} \Big( 1 - \frac{k}{2^t} \Big)^+ \le \binom n2 2^{-t} . $$
 :::
@@ -59,7 +59,7 @@ $n = 52$ için $1326$ çift vardır. $1326 \cdot 2^{-t}$ sınırı $t = 12$ içi
 
 Tek bir iki desteli karma yükselen dizilerin sayısını en çok ikiye katlar, çünkü her birini en çok iki parçaya keser. Demek ki 4 karmadan sonra en çok 16 tane vardır. Ama 52 kartlık düzgün dağılımlı bir destede $c$ ve $c + 1$ sayıları $\frac12$ olasılıkla ters sıradadır, dolayısıyla ortalama $26.5$ yükselen dizi vardır. En çok 16 tane olan sıraların payı $4.67 \cdot 10^{-7}$'dir. Dolayısıyla $d(4) > 0.999999$'dur. Yükselen dizilerin sayısı, karmaların ne yaptığının tam bir kaydıdır:
 
-::: proposition prop:mixt-bayer-diaconis (Bayer ve Diaconis)
+::: proposition prop:mixt-bayer-diaconis (Bayer ve Diaconis) {lean="none: the Bayer-Diaconis formula needs the count of orders by rising sequences, a long combinatorial proof that is not in Lean yet"}
 $n$ kartın $k$ iki desteli karmasından sonra, $r$ yükselen dizisi olan her sıranın olasılığı şudur:
 $$ \frac{1}{2^{nk}} \binom{2^k + n - r}{n} . $$
 $a(n, r)$, $n$ kartın $r$ yükselen dizisi olan sıralarının sayısı ise

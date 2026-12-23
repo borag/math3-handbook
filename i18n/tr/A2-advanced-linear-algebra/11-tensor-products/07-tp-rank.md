@@ -1,7 +1,7 @@
 ---
 title: Tensör rankı ve hızlı matris çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "da3ddb18"
+source_hash: "ec3581bf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -68,13 +68,13 @@ $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
 
 ## Matris çarpımının üssü
 
-::: definition def:tp-omega (Matris çarpımının üssü)
+::: definition def:tp-omega (Matris çarpımının üssü) {lean="none: the definition counts the arithmetic operations of an algorithm, and Mathlib has no model of algebraic algorithms and their cost"}
 Bir $F$ cismi üzerinde **matris çarpımının üssü** (exponent of matrix multiplication), $F$ üzerindeki iki $n \times n$ matrisin $F$'de $O(n^{\tau})$ toplama, çıkarma ve çarpma ile çarpılabildiği bütün $\tau$ sayılarının infimumu olan $\omega$ sayısıdır.
 :::
 
 Çarpımın $n^2$ elemanı vardır ve her biri en az bir işlem ister, dolayısıyla $2 \le \omega \le 3$ olur. Strassen algoritması $\omega \le \log_2 7$ verir. Aynı ispat her çift doğrusal algoritma için işler.
 
-::: theorem thm:tp-rank-omega (Rank üssü sınırlar)
+::: theorem thm:tp-rank-omega (Rank üssü sınırlar) {lean="none: the statement uses the exponent of matrix multiplication, which needs a model of algorithms and their cost that Mathlib does not have"}
 $\langle m, m, m \rangle$ tensörünün rankı en çok $r$ ise $\omega \le \log_m r$ olur.
 :::
 

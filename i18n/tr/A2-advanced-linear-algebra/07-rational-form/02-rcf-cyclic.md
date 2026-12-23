@@ -1,7 +1,7 @@
 ---
 title: Devirli alt uzaylar ve eşlik matrisleri
 source: content/A2-advanced-linear-algebra/07-rational-form/02-rcf-cyclic.md
-source_hash: "5f808558"
+source_hash: "d8487d50"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Bu matriste köşegenin hemen altında birler, son sütunda $p$'nin katsayılar�
 $p = x^4 + a_3 x^3 + a_2 x^2 + a_1 x + a_0$ polinomunun eşlik matrisi. Köşegenin altındaki birler vektörleri $e_1 \to e_2 \to e_3 \to e_4$ biçiminde taşır. Son sütun $e_4$'ü $-a_0 e_1 - a_1 e_2 - a_2 e_3 - a_3 e_4$ vektörüne gönderir.
 :::
 
-::: theorem thm:rcf-cyclic-companion (Devirli alt uzaylar ve eşlik matrisleri)
+::: theorem thm:rcf-cyclic-companion (Devirli alt uzaylar ve eşlik matrisleri) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $v \neq 0$ olsun ve $d = \deg m_{T,v}$ olsun.
 
 1. $v, Tv, \dots, T^{d-1} v$ vektörleri $Z(v)$ için bir tabandır, yani $\dim Z(v) = d$.

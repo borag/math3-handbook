@@ -1,7 +1,7 @@
 ---
 title: "Değişmez ölçüler"
 source: content/P4-stochastic-processes/02-countable-chains/04-cmc-invariant.md
-source_hash: "df3b22c1"
+source_hash: "eb41eb68"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \mu_x(y) = \mathbb{E}_x\Big[\sum_{k=0}^{\tau_x^+ - 1} \mathbf{1}_{\{X_k = y\}
 İkinci biçim, negatif olmayan terimlerin toplamları için Tonelli teoreminden çıkar. $\mu_x(x) = 1$'dir, çünkü $\tau_x^+$'dan önce $x$'e yapılan biricik ziyaret $0$ anındadır. $y$ üzerinden toplamak $\tau_x^+$'dan önceki bütün anları sayar, dolayısıyla
 $$ \sum_{y \in S} \mu_x(y) = \mathbb{E}_x[\tau_x^+] = m_x . $$ {#eq:cmc-excursion-mass}
 
-::: theorem thm:cmc-invariant-measure (Gezinti ölçüsü değişmezdir)
+::: theorem thm:cmc-invariant-measure (Gezinti ölçüsü değişmezdir) {lean="none: the invariant measure built from excursions needs recurrence theory for chains, which Mathlib does not have"}
 $P$ indirgenemez ve kalıcı olsun ve $x \in S$ olsun. O zaman $\mu_x$, $\mu_x(x) = 1$ ve her $y$ için $0 < \mu_x(y) < \infty$ olan bir değişmez ölçüdür. Her $\lambda$ değişmez ölçüsü için $0 < \lambda(x) < \infty$ ve $\lambda = \lambda(x) \, \mu_x$'tir.
 :::
 
@@ -43,7 +43,7 @@ $\nu = \lambda$ ile aynı akıl yürütme, $\lambda(x) = 0$ olmasının $\lambda
 
 Demek ki indirgenemez kalıcı bir zincirin, pozitif bir çarpan farkıyla, tek bir değişmez ölçüsü vardır. $x$'in seçimi yalnızca çarpanı değiştirir: $\mu_y = \mu_x / \mu_x(y)$. Program, gezintileri çalıştırıp ziyaretleri sayarak $\mu_x$'i kestirir.
 
-::: algorithm alg:cmc-excursion-measure (Gezinti ölçüsünü kestirme)
+::: algorithm alg:cmc-excursion-measure (Gezinti ölçüsünü kestirme) {lean="none: the proof that the method is correct rests on the fact that the excursions are independent and identically distributed, which is not in Lean yet"}
 ```go file=examples/P4/chains/chains.go region=excursion-measure
 // ExcursionMeasure runs the chain from x until it has come back to x runs times. It returns the mean number of
 // visits to each state y in one excursion, counting the time 0 and not the return, and the mean length of an

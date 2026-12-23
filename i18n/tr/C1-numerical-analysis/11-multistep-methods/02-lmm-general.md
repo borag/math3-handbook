@@ -1,7 +1,7 @@
 ---
 title: Doğrusal çok adımlı yöntemler
 source: content/C1-numerical-analysis/11-multistep-methods/02-lmm-general.md
-source_hash: "3349549d"
+source_hash: "b4e801c8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $\rho, \sigma$ çifti yöntemi belirler, bu yüzden $(\rho, \sigma)$ yönteminde
 Bir yöntemin mertebesi, katsayılarının bir özelliğidir. $L[y, h](t)$ ifadesini Taylor teoremiyle $h$'nin kuvvetlerine göre açın. $0^{0} = 1$ alarak şunları tanımlayalım:
 $$ C_0 = \sum_{j = 0}^{k} \alpha_j , \qquad C_q = \sum_{j = 0}^{k} \Big( \frac{j^{q}}{q!} \alpha_j - \frac{j^{q - 1}}{(q - 1)!} \beta_j \Big) \quad (q \ge 1) . $$ {#eq:lmm-constants}
 
-::: theorem thm:lmm-order-conditions (Mertebe koşulları)
+::: theorem thm:lmm-order-conditions (Mertebe koşulları) {lean="none: the proof needs Taylor expansions with a remainder of y and y' at k + 1 points, and it is long"}
 $y \in C^{p + 2}$ olsun. O zaman
 $$ L[y, h](t) = C_0 y(t) + C_1 h y'(t) + \dots + C_{p + 1} h^{p + 1} y^{(p + 1)}(t) + O(h^{p + 2}) . $$ {#eq:lmm-expansion}
 @eq:lmm-method yönteminin mertebesi ancak ve ancak $C_0 = C_1 = \dots = C_p = 0$ ise $p$'dir. Bu durumda $\tau_{n + k} = C_{p + 1} h^{p + 1} y^{(p + 1)}(t_n) + O(h^{p + 2})$ olur.

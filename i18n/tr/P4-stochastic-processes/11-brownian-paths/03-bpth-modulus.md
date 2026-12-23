@@ -1,7 +1,7 @@
 ---
 title: "Lévy'nin süreklilik modülü"
 source: content/P4-stochastic-processes/11-brownian-paths/03-bpth-modulus.md
-source_hash: "d4bbbf9e"
+source_hash: "2f5f2532"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ ve bu, alt sınırdır. $x \ge 1$ için $1 + x^2 \le 2x^2$ ve $2 / \sqrt{2\pi} <
 
 @sec:bpth-opening içindeki birinci sorunun cevabı **Lévy'nin süreklilik modülü teoremi**dir (Lévy's modulus of continuity theorem).
 
-::: theorem thm:bpth-levy-modulus (Lévy'nin süreklilik modülü)
+::: theorem thm:bpth-levy-modulus (Lévy'nin süreklilik modülü) {lean="none: Lévy's modulus needs a long dyadic argument on top of the Gaussian tail bounds, which is not in Lean yet"}
 $B$ bir Brown hareketi olsun. Hemen hemen kesin olarak
 $$ \lim_{h \downarrow 0} \; \sup_{0 \le t \le 1 - h} \frac{\lvert B_{t+h} - B_t \rvert}{g(h)} = 1 \qquad \text{ve} \qquad \lim_{h \downarrow 0} \; \sup_{\substack{0 \le s < t \le 1 \\ t - s \le h}} \frac{\lvert B_t - B_s \rvert}{g(h)} = 1 . $$
 :::

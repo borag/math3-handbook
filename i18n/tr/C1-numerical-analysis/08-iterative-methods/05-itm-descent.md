@@ -1,7 +1,7 @@
 ---
 title: Minimizasyon ve en dik iniş
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "fd8dd947"
+source_hash: "93b0a058"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Karşı örnek: sabit bir $\tau$ ile $x_{k + 1} = x_k + \tau r_k$ yinelemesi de 
 
 ## Hız
 
-::: theorem thm:itm-descent-rate (En dik inişin hızı)
+::: theorem thm:itm-descent-rate (En dik inişin hızı) {lean="none: the proof needs the Kantorovich inequality, which Mathlib does not have"}
 $A$ simetrik pozitif tanımlı olsun, koşul sayısı $\kappa$ olsun ve $e_k = x^{*} - x_k$ olsun. En dik iniş şu eşitsizliği sağlar:
 $$ \lVert e_{k + 1} \rVert_A \le \frac{\kappa - 1}{\kappa + 1} \lVert e_k \rVert_A . $$
 :::

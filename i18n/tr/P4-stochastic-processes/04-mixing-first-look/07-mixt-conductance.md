@@ -1,7 +1,7 @@
 ---
 title: "İletkenlik ve darboğazlar"
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "f413fe98"
+source_hash: "f8327f8f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \mathcal{E}(f) = \langle (I - P) f, f \rangle_\pi = \frac12 \sum_{x, y} \pi(x
 İkinci biçimi görmek için kareyi açın. $f(x)^2$'li terimlerin toplamı da $f(y)^2$'li terimlerin toplamı da $\langle f, f \rangle_\pi$'dir; ikincisi durağanlık gereğincedir. @eq:mixt-eigenbasis tabanında $\mathcal{E}(f) = \sum_j (1 - \lambda_j) \langle f, f_j \rangle_\pi^2$'dir. Demek ki
 $$ \mathcal{E}(f) \ge \gamma \, \langle f, f \rangle_\pi \quad \text{şu koşulla: } \pi(f) = 0 , \qquad \text{şunun için eşitlikle: } f = f_2 . $$ {#eq:mixt-gap-minimum}
 
-::: theorem thm:mixt-cheeger (Zincirler için Cheeger eşitsizliği)
+::: theorem thm:mixt-cheeger (Zincirler için Cheeger eşitsizliği) {lean="none: Cheeger's inequality needs an eigenvector and a long argument over level sets, which are not in Lean yet"}
 $P$ indirgenemez ve tersinir olsun. O zaman
 $$ \frac{\Phi_*^2}{2} \le \gamma \le 2 \Phi_* . $$
 :::

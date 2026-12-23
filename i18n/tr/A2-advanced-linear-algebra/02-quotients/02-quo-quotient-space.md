@@ -1,7 +1,7 @@
 ---
 title: Bölüm uzayı
 source: content/A2-advanced-linear-algebra/02-quotients/02-quo-quotient-space.md
-source_hash: "dbe8a320"
+source_hash: "8c65133b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ for i, col := range w.Pivots {
 }
 ```
 
-::: proposition prop:quo-normal-form (Normal biçim)
+::: proposition prop:quo-normal-form (Normal biçim) {lean="none: the normal form uses the pivot columns of a basis of W in reduced row echelon form, which Mathlib does not have"}
 $v$'nin normal biçimi $v + W$ içindedir ve her pivot sütununda sıfırdır. $u$ ve $v$ vektörleri ancak ve ancak normal biçimleri eşitse aynı yan kümededir.
 :::
 

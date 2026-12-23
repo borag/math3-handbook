@@ -1,14 +1,14 @@
 ---
 title: Elemanter bölenler ve Jordan biçimi bir kez daha
 source: content/A2-advanced-linear-algebra/07-rational-form/06-rcf-elementary-divisors.md
-source_hash: "393b4a24"
+source_hash: "6cdcc347"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $d$ aralarında asal çarpanlara sahipse, bir eşlik bloğu $C(d)$ daha da parçalanabilir. Bu parçalanma, $d$'nin indirgenemez polinomların çarpımı olarak yazılışını kullanır (@prop:minp-unique-factorization). Bu, ikinci bir kanonik biçim verir ve $\chi_A$ parçalanıyorsa Jordan biçimini verir.
 
-::: proposition prop:rcf-companion-split (Bir eşlik matrisi aralarında asal çarpanlara göre parçalanır)
+::: proposition prop:rcf-companion-split (Bir eşlik matrisi aralarında asal çarpanlara göre parçalanır) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $p = q_1^{e_1} \cdots q_r^{e_r}$ olsun; burada $q_1, \dots, q_r$ farklı monik indirgenemez polinomlardır. O zaman şu benzerlik vardır:
 $$ C(p) \sim C(q_1^{e_1}) \oplus \dots \oplus C(q_r^{e_r}). $$
 :::
@@ -26,7 +26,7 @@ $A$'nın değişmez çarpanları $d_1, \dots, d_s$ olsun. Her $d_i$'yi, farklı 
 ::: lean def:rcf-elementary-divisors
 :::
 
-::: theorem thm:rcf-elementary-form (Elemanter bölen biçimi)
+::: theorem thm:rcf-elementary-form (Elemanter bölen biçimi) {lean="none: Mathlib has no companion matrix of a polynomial and no elementary divisors of a matrix"}
 Her $A$, elemanter bölenlerinin $C(q^e)$ eşlik matrislerinin direkt toplamına benzerdir. İki matris, ancak ve ancak elemanter bölenlerinin listesi aynıysa benzerdir.
 :::
 
@@ -44,7 +44,7 @@ Her $A$, elemanter bölenlerinin $C(q^e)$ eşlik matrislerinin direkt toplamına
 
 $q = x - \lambda$ olduğunda $C((x - \lambda)^k)$ bloğu, Bölüm 6'daki Jordan bloğuna benzerdir.
 
-::: lemma lem:rcf-jordan-block (Bir Jordan bloğu bir eşlik matrisidir)
+::: lemma lem:rcf-jordan-block (Bir Jordan bloğu bir eşlik matrisidir) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 :::
 
@@ -52,7 +52,7 @@ $J_k(\lambda) \sim C\big((x - \lambda)^k\big)$.
 $xI - J_k(\lambda)$ içinde ilk sütunu ve son satırı silin. Geriye kalanın köşegeninde $-1$ vardır ve üstünde sıfırlar vardır, yani bu minör $(-1)^{k-1}$'dir ve $D_{k-1} = 1$ olur. Determinant $(x - \lambda)^k$'dir. Yani $J_k(\lambda)$'nın, eşlik matrisi gibi (@lem:rcf-companion-smith), tek bir değişmez çarpanı vardır: $(x - \lambda)^k$. Böylece @thm:rcf-similarity uygulanır.
 :::
 
-::: corollary cor:rcf-jordan-again (Elemanter bölenlerden Jordan biçimi)
+::: corollary cor:rcf-jordan-again (Elemanter bölenlerden Jordan biçimi) {lean="none: the proof needs the elementary divisor form, which Mathlib does not have"}
 $\chi_A$, $F$ üzerinde parçalanıyorsa, $A$'nın her elemanter böleni bir $\lambda$ özdeğeri için $(x - \lambda)^k$ biçimindedir ve şu benzerlik vardır:
 $$ A \sim \bigoplus J_k(\lambda), $$
 burada her $(x - \lambda)^k$ elemanter böleni için bir blok vardır. Jordan biçimi, blokların sırası farkıyla tektir.

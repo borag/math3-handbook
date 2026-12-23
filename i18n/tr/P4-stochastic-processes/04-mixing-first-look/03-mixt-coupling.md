@@ -1,7 +1,7 @@
 ---
 title: "İki kopyanın bağlaşımı"
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "16690a9c"
+source_hash: "6b117985"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bir bağlaşım çoğunlukla adım adım kurulur: bir kural ikiliyi hareket etti
 
 ## Döngü
 
-::: proposition prop:mixt-cycle (Döngü üzerindeki tembel yürüyüş)
+::: proposition prop:mixt-cycle (Döngü üzerindeki tembel yürüyüş) {lean="none: the lower and upper bounds for the cycle need the coupling time of two walks, which is not in Lean yet"}
 $n \ge 3$ olsun. $\mathbb{Z}_n$ üzerindeki tembel yürüyüş için her $t \ge 1$'de $d(t) \le \frac{n^2}{4t}$'dir ve dolayısıyla $t_{\mathrm{mix}}(\frac14) \le n^2$'dir. $n \ge 5$ için ayrıca $t_{\mathrm{mix}}(\frac14) > \frac{n^2}{64}$'tür.
 :::
 
@@ -55,7 +55,7 @@ $\{0, 1\}^n$ hiperküpü üzerindeki tembel yürüyüş $\frac12$ olasılıkla y
 
 Yeni bit eskisinden $\frac12$ olasılıkla farklıdır, dolayısıyla her komşuya $\frac{1}{2n}$ olasılıkla ulaşılır. Durağan dağılım $2^n$ durum üzerinde düzgündür.
 
-::: proposition prop:mixt-hypercube (Hiperküp üzerindeki tembel yürüyüş)
+::: proposition prop:mixt-hypercube (Hiperküp üzerindeki tembel yürüyüş) {lean="none: the proof needs a coupling of the walk on the hypercube with the coupon collector time, which is not in Lean yet"}
 $\{0, 1\}^n$ üzerindeki tembel yürüyüş ve $t \ge 0$ için
 $$ d(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} . $$
 Demek ki $t_{\mathrm{mix}}(\varepsilon) \le \lceil n \log n + n \log \frac1\varepsilon \rceil$'dur.

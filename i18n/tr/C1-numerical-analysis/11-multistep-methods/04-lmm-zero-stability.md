@@ -1,7 +1,7 @@
 ---
 title: Fark denklemleri ve sıfır kararlılık
 source: content/C1-numerical-analysis/11-multistep-methods/04-lmm-zero-stability.md
-source_hash: "f0705dd9"
+source_hash: "2a14037d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ burada $\alpha_k = 1$ ve $x_0, x_1, \dots$ karmaşık sayılardan oluşan bir di
 $$ \sum_{j} \alpha_j (n + j) \zeta^{n + j} = \zeta^{n} \big( n \rho(\zeta) + \zeta \rho'(\zeta) \big) = 0 , $$
 yani $x_n = n \zeta^{n}$ de bir çözümdür. Teorem, çözümlerin bunlardan ibaret olduğunu söyler.
 
-::: theorem thm:lmm-difference-equation (Doğrusal bir fark denkleminin çözümleri)
+::: theorem thm:lmm-difference-equation (Doğrusal bir fark denkleminin çözümleri) {lean="none: Mathlib has the geometric solutions of a linear recurrence, but not the general solution when the characteristic polynomial has repeated roots"}
 $\alpha_0 \ne 0$ olsun ve $\rho$ polinomunun $m_1, \dots, m_r$ katlılıklı farklı kökleri $\zeta_1, \dots, \zeta_r$ olsun. Bir dizi, @eq:lmm-difference denklemini ancak ve ancak şu biçimdeyse sağlar:
 $$ x_n = \sum_{i = 1}^{r} p_i(n) \, \zeta_i^{n} \qquad (n \ge 0) $$ {#eq:lmm-general-solution}
 burada $p_i$ polinomlarının derecesi $m_i$'den küçüktür. $0 \le l < m_i$ için $n^{l} \zeta_i^{n}$ biçimindeki $k$ dizi, çözümler uzayının bir tabanıdır.
@@ -91,7 +91,7 @@ $y_1$ içindeki $10^{-16}$ büyüklüğünde bir hata 40 adımda $5^{40}/6 \appr
 
 Yakınsaklığın ispatı, sıfır kararlılığa sistemler ve bozulmuş indirgeme bağıntıları için de işleyen bir biçimde ihtiyaç duyar. Bu, @eq:lmm-companion matrisi hakkında bir ifadedir.
 
-::: lemma lem:lmm-companion-norm (Eşlik matrisi ve kök koşulu)
+::: lemma lem:lmm-companion-norm (Eşlik matrisi ve kök koşulu) {lean="none: the proof needs the Jordan form of the companion matrix, and it is long"}
 $A$, $\rho$ polinomunun @eq:lmm-companion matrisi olsun. Aşağıdakiler denktir:
 
 1. $\rho$ kök koşulunu sağlar;

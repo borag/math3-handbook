@@ -1,7 +1,7 @@
 ---
 title: Adams yöntemleri
 source: content/C1-numerical-analysis/11-multistep-methods/01-lmm-adams.md
-source_hash: "9706ee49"
+source_hash: "e63cfb5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ $y_{n + k}$ için denklem, bilinen bir $g$ ile $z = g + h \beta_k f(t_{n + k}, z
 
 Bir adımın hatası, interpolasyon polinomunun hatasından gelir. $y_n, \dots, y_{n + k - 1}$ değerleri kesin olsun, yani $y_{n + j} = y(t_{n + j})$. O zaman $f$ değerleri $y'$ değerleridir ve yeni değerin hatası, $y'$ için interpolasyon hatasının integralidir.
 
-::: proposition prop:lmm-adams-coefficients (Adams yöntemlerinin hatası)
+::: proposition prop:lmm-adams-coefficients (Adams yöntemlerinin hatası) {lean="none: the proof needs the error of polynomial interpolation, which this library has not stated yet"}
 $y$ skaler bir çözüm olsun ve $y_n, \dots, y_{n + k - 1}$ değerleri kesin olsun. $y \in C^{k + 1}$ ise Adams-Bashforth yöntemi @eq:lmm-ab için
 $$ y(t_{n + k}) - y_{n + k} = \gamma_k h^{k + 1} y^{(k + 1)}(\xi) , \qquad \gamma_k = \frac{1}{k!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k + 1) \, ds , $$
 olacak şekilde bir $\xi \in (t_n, t_{n + k})$ vardır. $y \in C^{k + 2}$ ise ve $y_{n + k}$, @eq:lmm-am denklemini çözerse, $y(t_{n + k}) - y_{n + k} - h \beta_k (f(t_{n + k}, y(t_{n + k})) - f_{n + k}) = \gamma_{k + 1}^{*} h^{k + 2} y^{(k + 2)}(\xi)$ olur, burada $\gamma_{k + 1}^{*} = \frac{1}{(k + 1)!} \int_{k - 1}^{k} s (s - 1) \cdots (s - k) \, ds$'dir. Özellikle Adams-Bashforth yöntemi, $y$ derecesi en çok $k$ olan bir polinom olduğunda, Adams-Moulton yöntemi ise $y$'nin derecesi en çok $k + 1$ olduğunda kesin sonuç verir.

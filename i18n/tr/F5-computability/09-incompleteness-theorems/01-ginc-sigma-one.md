@@ -1,7 +1,7 @@
 ---
 title: Sigma-bir formülleri
 source: content/F5-computability/09-incompleteness-theorems/01-ginc-sigma-one.md
-source_hash: "7d891deb"
+source_hash: "f84ce14c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bir $\Sigma_1$ formülünün değillemesi bir $\Pi_1$ formülüne denktir. $\exi
 Bir $\Sigma_1$ cümlesi bir arama ile kontrol edilir. $\exists x \, (x \cdot x = \overline{49})$ için sınırlı kısım $x \cdot x = \overline{49}$, $x = 0, 1, 2, \dots$ değerlerinde karara bağlanır ve arama $7$ tanığında durur. $\exists x \, (x \cdot x = \overline{50})$ için arama hiç durmaz.
 :::
 
-::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-tamlık)
+::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-tamlık) {lean="none: Mathlib has no proof system for first order logic"}
 $\mathfrak{N}$ içinde doğru olan her $\Sigma_1$ cümlesi $\mathsf{Q}$ içinde ispatlanabilir.
 :::
 

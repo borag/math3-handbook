@@ -1,7 +1,7 @@
 ---
 title: Bir kutu üzerinde Fubini teoremi
 source: content/N2-multivariable-calculus/10-multiple-integrals/04-mult-fubini.md
-source_hash: "8a36a139"
+source_hash: "375de7e7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $f$ integrallenebilir olduğundan her $\varepsilon > 0$ için $U(f, P) - L(f, P)
 
 @eq:mult-fubini eşitliğinin sağındaki integrallere **ardışık integral** (iterated integral) denir. Parantezleri çoğu zaman atar ve $\int_a^b \int_c^d f(x, y) \, dy \, dx$ yazarız. İç integral, iç çift olan $\int_c^d \dots dy$'ye aittir. Tekrar tekrar uygulanan teorem, bir kutu üzerinde sürekli bir fonksiyonun her integralini tek değişkenli $n$ integrale indirger.
 
-::: corollary cor:mult-iterated (Ardışık integraller)
+::: corollary cor:mult-iterated (Ardışık integraller) {lean="none: the statement has n nested integrals, and this library states Fubini's theorem only for a box split into two factors"}
 $f$, $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ üzerinde sürekli olsun. O zaman şu eşitlik geçerlidir:
 $$ \int_Q f = \int_{a_1}^{b_1} \Big( \int_{a_2}^{b_2} \cdots \Big( \int_{a_n}^{b_n} f(x_1, \dots, x_n) \, dx_n \Big) \cdots dx_2 \Big) dx_1 , $$
 ve $n$ integral herhangi bir sırayla alınabilir.

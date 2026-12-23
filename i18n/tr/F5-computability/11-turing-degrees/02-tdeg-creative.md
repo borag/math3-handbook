@@ -1,7 +1,7 @@
 ---
 title: Yaratıcı ve üretken kümeler
 source: content/F5-computability/11-turing-degrees/02-tdeg-creative.md
-source_hash: "7c90d0d1"
+source_hash: "cf0c9859"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $\mathbb{N}$ içinde üretken bir $Y$ kümesi. $W_e \subseteq Y$ olan her h.s. $
 
 Demek ki $K \le_m D$ olan her h.s. $D$ kümesi yaratıcıdır, örneğin $K_0$. Sonraki sonuç, mantıkta yaratıcı kümeler bulur.
 
-::: proposition prop:tdeg-theory-creative (Teoremler yaratıcı bir küme oluşturur)
+::: proposition prop:tdeg-theory-creative (Teoremler yaratıcı bir küme oluşturur) {lean="none: Mathlib has no proof system for first order logic"}
 $T \supseteq \mathsf{Q}$, $\mathcal{L}_A$ dilinde, aksiyomlarının kümesi h.s. olan tutarlı bir teori olsun. O zaman $T$'nin teoremlerinin kodlarından oluşan $\mathrm{Thm}_T$ kümesi yaratıcıdır.
 :::
 
@@ -44,13 +44,13 @@ $W_e \subseteq \overline{\mathrm{Thm}_T}$ olsun. $p(e) \in W_e$ ise kod $\mathrm
 
 Bu, @thm:ginc-undecidable sonucunu keskinleştirir: sıradaki teoreme göre $\mathrm{Thm}_T$, $K$ kadar zordur.
 
-::: theorem thm:tdeg-myhill-creative (Myhill)
+::: theorem thm:tdeg-myhill-creative (Myhill) {lean="none: the proof is long and is left to a later pass"}
 Yaratıcı bir $C$ kümesi $1$-tamdır: her h.s. $A$ kümesi için $A \le_1 C$ olur. Dolayısıyla h.s. bir $C$ kümesi için şunlar denktir: $C$ yaratıcıdır, $K \le_m C$ ve $K \le_1 C$.
 :::
 
 Önce üretken fonksiyonu birebir yapalım. s-m-n teoremi gereğince $W_{g(e)} = W_e \cup \{ p(e) \}$ olacak şekilde tam hesaplanabilir bir $g$ vardır. $W_e \subseteq Y$ ise $k$ üzerinden tümevarımla her $k$ için $W_{g^k(e)} = W_e \cup \{ p(g^j(e)) : j < k \} \subseteq Y$ olur. Her $p(g^k(e))$ değeri $Y \setminus W_{g^k(e)}$ içindedir. Bu yüzden bu değerler ikişer ikişer farklıdır ve $Y \setminus W_e$ içinde yer alır.
 
-::: lemma lem:tdeg-injective (Birebir bir üretken fonksiyon)
+::: lemma lem:tdeg-injective (Birebir bir üretken fonksiyon) {lean="none: the proof is long and is left to a later pass"}
 Her üretken $Y$ kümesinin birebir bir üretken fonksiyonu vardır.
 :::
 

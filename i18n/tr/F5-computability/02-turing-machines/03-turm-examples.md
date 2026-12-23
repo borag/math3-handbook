@@ -1,7 +1,7 @@
 ---
 title: Örnekler ve uzay-zaman diyagramları
 source: content/F5-computability/02-turing-machines/03-turm-examples.md
-source_hash: "560fcfcc"
+source_hash: "1f0955c6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Succ makinesinin durumları $\mathit{right}$, $\mathit{carry}$, $\mathit{back}$ 
 
 $$ \begin{array}{lll} \mathit{right}, 0 \mapsto 0, \mathrm{R}, \mathit{right} & \mathit{carry}, 1 \mapsto 0, \mathrm{L}, \mathit{carry} & \mathit{back}, 0 \mapsto 0, \mathrm{L}, \mathit{back} \\ \mathit{right}, 1 \mapsto 1, \mathrm{R}, \mathit{right} & \mathit{carry}, 0 \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, 1 \mapsto 1, \mathrm{L}, \mathit{back} \\ \mathit{right}, \sqcup \mapsto \sqcup, \mathrm{L}, \mathit{carry} & \mathit{carry}, \sqcup \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, \sqcup \mapsto \sqcup, \mathrm{R}, h \end{array} $$ {#eq:turm-succ}
 
-::: proposition prop:turm-binary-successor (İkili düzende ardıl)
+::: proposition prop:turm-binary-successor (İkili düzende ardıl) {lean="none: the proof follows the runs of the machine on every input, and it is long"}
 $w$, $\{ 0, 1 \}$ üzerinde uzunluğu $n \ge 1$ olan bir kelime olsun. Bu kelime, belki baştaki sıfırlarla birlikte, bir $x$ sayısının ikili düzendeki yazılışı olsun. Succ'ın $w$ üzerindeki çalışması, kafa $x + 1$ sayısının ikili yazılışının ilk simgesinin üzerindeyken durur. Bu yazılışın uzunluğu $n$'dir, $w = 1^n$ ise $n + 1$'dir. Diğer bütün hücreler boştur. Çalışma $2n + 2$ adım sürer, $w = 1^n$ ise $2n + 3$ adım sürer.
 :::
 
@@ -44,7 +44,7 @@ Palindrom, tersten okunduğunda da aynı olan kelimedir, örneğin $0110$ ya da 
 Pal'in durum diyagramı. $q_0$ durumunda makine ilk simgeyi siler ve onu sona kadar sağa yürüyen $r_0$ ya da $r_1$ durumunda hatırlar. $t_0$ ya da $t_1$ durumunda son simgeyi karşılaştırır: eşleşirse simgeyi siler ve $b$ durumunda geri yürür, eşleşmezse $x$ durumunda geri kalanı siler ve $0$ yazar. Hiç simge kalmayınca $1$ yazar. $f$ durumu kafayı cevabın üzerine getirir ve $h$ durma durumuna girer.
 :::
 
-::: proposition prop:turm-palindromes (Palindromlar kümesi karar verilebilirdir)
+::: proposition prop:turm-palindromes (Palindromlar kümesi karar verilebilirdir) {lean="none: the proof follows the runs of the machine on every input, and it is long"}
 $\{ 0, 1 \}$ üzerindeki her $w$ kelimesinde Pal makinesi, $w$ bir palindromsa kafanın altında $1$, değilse $0$ ile durur ve diğer bütün hücreler boş kalır. Uzunluğu $n$ olan bir kelimede çalışma en çok $\frac{(n + 1)(n + 2)}{2} + 1$ adım sürer. $w$ bir palindromsa eşitlik sağlanır.
 :::
 

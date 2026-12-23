@@ -1,7 +1,7 @@
 ---
 title: Sıçrama
 source: content/F5-computability/10-arithmetical-hierarchy/04-ahier-jump.md
-source_hash: "f4211e96"
+source_hash: "bc904a83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $A$ kümesinin **Turing sıçraması** (Turing jump), $A' = \{ e : \varphi^A_e(e
 
 $\emptyset$ kâhini ile her cevap hayırdır, bu yüzden kâhinli bir program sıradan bir program gibi çalışır.
 
-::: proposition prop:ahier-empty-jump ($\emptyset'$ kümesi $K$'dır)
+::: proposition prop:ahier-empty-jump ($\emptyset'$ kümesi $K$'dır) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 $\emptyset' \le_1 K$ ve $K \le_1 \emptyset'$.
 :::
 
@@ -24,7 +24,7 @@ Kâhinli bir $e$ programı verilsin. Her $\mathrm{ask}(r, k)$ komutunu $\mathrm{
 
 `Plain` Go fonksiyonu bu değişikliği yapar. $0, \dots, 19\,999$ kâhinli programlarında ve $0$, $1$, $2$ girdilerinde iki çalışma $300$ adım boyunca aynı sonucu verir.
 
-::: theorem thm:ahier-jump (Sıçrama teoremi)
+::: theorem thm:ahier-jump (Sıçrama teoremi) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 Her $A$ kümesi için:
 
 1. $A'$, $A$ kümesine göre h.s.'dir;
@@ -40,7 +40,7 @@ Her $A$ kümesi için:
 
 $A = \emptyset$ için 3. madde, @prop:ahier-empty-jump aracılığıyla, $K$'nın $\Sigma_1$-tam olduğunu bir kez daha söyler.
 
-::: proposition prop:ahier-jump-monotone (Sıçrama monotondur)
+::: proposition prop:ahier-jump-monotone (Sıçrama monotondur) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}
 $A \le_T B$ ise $A' \le_1 B'$ olur. Dolayısıyla $A \equiv_T B$ ise $A' \equiv_T B'$ olur.
 :::
 

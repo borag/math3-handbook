@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyineleme"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "98b7c7e5"
+source_hash: "a0b98fb9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ func (t *Term) Eval(calls *int, x ...int) int {
 
 $\operatorname{add}(x, y)$ üzerinde gezinti $3y + 2$ çağrı yapar: biri kök için, biri $\operatorname{proj}^1_1$ için ve döngünün her turunda bileşke, izdüşüm ve ardıl için üç çağrı. $\operatorname{mult}(x, y)$ üzerinde $2 + y(3x + 5)$ çağrı yapar, çünkü $i$. tur üç çağrıya mal olur ve ardından son argümanı $x$ olan bir toplama gelir. Yani $\operatorname{mult}(3, 4)$ için $58$, $\operatorname{mult}(2, 3)$ için $35$ çağrı yapılır. $4! = 24$ faktöriyeli $178$ çağrı alır. Bu kısmın terimleri, yazmaç programlarının yaptığı gibi birim birim sayarak hesaplar ve maliyetler değerlerle birlikte büyür.
 
-::: theorem thm:prec-computable (İlkel özyinelemeli fonksiyonlar hesaplanabilirdir)
+::: theorem thm:prec-computable (İlkel özyinelemeli fonksiyonlar hesaplanabilirdir) {lean="none: the proof needs register programs for the basic functions and the rules, which this library has not stated yet"}
 Her ilkel özyinelemeli fonksiyon tamdır ve bir yazmaç programıyla hesaplanabilir.
 :::
 

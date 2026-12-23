@@ -1,14 +1,14 @@
 ---
 title: "Test fonksiyonlarıyla geçicilik"
 source: content/P4-stochastic-processes/03-harmonic-drift/04-drift-transience.md
-source_hash: "4cd0ac00"
+source_hash: "363104c2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 @thm:drift-recurrence-superharmonic ile geçiciliği ispatlamak için her durumda üst harmonik olan bir fonksiyona ihtiyacımız var. Bir eşitsizliği uzaklarda kontrol etmek ve orijinin yakınındaki sonlu bir durum kümesini göz ardı etmek daha kolaydır. Bu kısım, sonlu bir kümenin zarar vermediğini gösterir.
 
-::: proposition prop:drift-transience-criterion (Bir test fonksiyonuyla geçicilik)
+::: proposition prop:drift-transience-criterion (Bir test fonksiyonuyla geçicilik) {lean="none: the proof rests on superharmonic functions along a path, which is not in Lean yet"}
 $P$ indirgenemez olsun. $P$ ancak ve ancak şu koşulları sağlayan sonlu ve boş olmayan bir $F \subseteq S$ kümesi ile sınırlı bir $f : S \to \mathbb{R}$ fonksiyonu varsa geçicidir: $f$, $S \setminus F$ üzerinde üst harmoniktir ve bir $x_0 \notin F$ için $f(x_0) < \min_F f$'dir.
 :::
 
@@ -37,7 +37,7 @@ burada $e_1, \ldots, e_d$ birim vektörlerdir. Her terim bir ikinci farktır ve 
 $$ \partial_i^2 g(z) = -\alpha |z|^{-\alpha - 2} + \alpha (\alpha + 2) z_i^2 |z|^{-\alpha - 4} , \qquad \sum_{i=1}^{d} \partial_i^2 g(z) = \alpha (\alpha + 2 - d) |z|^{-\alpha - 2} . $$ {#eq:drift-power-laplacian}
 $0 < \alpha < d - 2$ için toplam negatiftir ve yaklaşımın hatası için yer vardır.
 
-::: proposition prop:drift-zd (Kafes üzerindeki basit rastgele yürüyüş)
+::: proposition prop:drift-zd (Kafes üzerindeki basit rastgele yürüyüş) {lean="none: the proof needs a Taylor estimate of a power of the norm along the simple walk on the lattice, a long estimate that is not in Lean yet"}
 $d \ge 3$ ve $0 < \alpha < d - 2$ olsun, örneğin $\alpha = (d - 2)/2$. $x \ne 0$ olan $x \in \mathbb{Z}^d$ için $f(x) = |x|^{-\alpha}$ ve $f(0) = 1$ olsun. Öyle bir $R$ sayısı vardır ki $f$, basit rastgele yürüyüş için $\{x : |x| \ge R\}$ üzerinde üst harmoniktir. Özel olarak, yürüyüş geçicidir.
 :::
 

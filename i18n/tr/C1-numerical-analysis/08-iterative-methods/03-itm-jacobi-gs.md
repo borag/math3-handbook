@@ -1,7 +1,7 @@
 ---
 title: Jacobi ve Gauss-Seidel
 source: content/C1-numerical-analysis/08-iterative-methods/03-itm-jacobi-gs.md
-source_hash: "3eb65040"
+source_hash: "412f6d79"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Matris biçiminde $(D - L) x_{k + 1} = U x_k + b$ olur, bu alt üçgen bir siste
 
 Karşı örnek: Gauss-Seidel simetrik bir yöntem değildir. Simetrik $A$ için $M = D - L$ simetrik değildir ve ters sırada yapılan bir tarama başka bir sonuç verir. Bir ileri taramayı bir geri tarama izlerse [simetrik Gauss-Seidel]{.idx} yöntemi elde edilir.
 
-::: proposition prop:itm-gauss-seidel-spd (Pozitif tanımlı matrisler için Gauss-Seidel yakınsar)
+::: proposition prop:itm-gauss-seidel-spd (Pozitif tanımlı matrisler için Gauss-Seidel yakınsar) {lean="none: the proof needs the energy norm of a positive definite matrix and the spectral radius of a matrix, and it is long"}
 $A$ gerçek simetrik pozitif tanımlıysa $\rho(G_{GS}) < 1$ olur ve Gauss-Seidel yöntemi her başlangıç için yakınsar.
 :::
 
@@ -109,7 +109,7 @@ Pay, paydadan ancak ve ancak $a^{2} < (\delta - a)^{2}$, yani $\delta(\delta - 2
 
 Model problem için iki spektral yarıçapı da, satır satır sıralamanın bir özelliğinden kesin olarak bulabiliriz. $(i, j)$ noktasının [düzey]{.idx} değeri $s = i + j$ olsun. Sıralamada $(i, j)$'den önce gelen bir komşunun, $(i - 1, j)$ ya da $(i, j - 1)$'in düzeyi $s - 1$'dir. Ondan sonra gelen bir komşunun düzeyi $s + 1$'dir. Yani $L$ her düzeyi bir alttakine, $U$ ise bir üsttekine bağlar.
 
-::: proposition prop:itm-model-rates (Model problemde Jacobi ve Gauss-Seidel)
+::: proposition prop:itm-model-rates (Model problemde Jacobi ve Gauss-Seidel) {lean="none: the proof needs all the eigenvalues of the model problem, and this library has only some of them"}
 $h = 1/(m + 1)$ olan model problem için, satır satır sıralamada şu eşitlikler geçerlidir:
 $$ \rho(G_J) = \cos \pi h , \qquad \rho(G_{GS}) = \cos^{2} \pi h . $$
 Daha kesin olarak, $G_{GS}$'nin sıfırdan farklı her özdeğeri, $G_J$'nin bir özdeğerinin karesidir.

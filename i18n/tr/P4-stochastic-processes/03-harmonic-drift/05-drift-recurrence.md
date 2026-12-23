@@ -1,7 +1,7 @@
 ---
 title: "Sürüklenme ile kalıcılık"
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "3dbbb2eb"
+source_hash: "639b3d0f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
 
 $\{x : V(x) \le M\}$ kümesi her $M$ sayısı için sonlu ise $V$, $S$ üzerinde sonsuza ıraksar deriz.
 
-::: proposition prop:drift-recurrence-criterion (Sürüklenme ile kalıcılık)
+::: proposition prop:drift-recurrence-criterion (Sürüklenme ile kalıcılık) {lean="none: the proof rests on the link between recurrence and superharmonic functions, which is not in Lean yet"}
 $P$ indirgenemez olsun. $V : S \to [0, \infty)$, $S$ üzerinde sonsuza ıraksasın ve $V$'nin sürüklenmesi, sonlu bir $F$ kümesinin dışındaki her durumda en çok $0$ olsun. O zaman $P$ kalıcıdır.
 :::
 
@@ -66,7 +66,7 @@ Yansıtılmış yürüyüş $p = \frac12$ için kalıcı, $p > \frac12$ için ge
 $$ p_x = \frac12 + \frac{c}{x} $$ {#eq:drift-near-half}
 olasılıkla yukarı, $1 - p_x$ olasılıkla aşağı adım atsın. Kural $x = 0$'da anlamsızdır ve küçük $x$ için başka bir biçimde de bozulabilir. $c = \frac12$ için $p_1 = 1$ verir, dolayısıyla yürüyüş $1$'den $0$'a hiç dönemezdi ve indirgenemez olmazdı. Bu yüzden @eq:drift-near-half kuralını yalnızca bir $x_0$ durumundan itibaren isteriz. Resimlerde ve Go'da $x \ge 1$ için $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$ kullanırız. Sıradaki sonuç bu seçime bağlı değildir.
 
-::: proposition prop:drift-birth-death (1/x mertebesinde itmesi olan bir yürüyüş)
+::: proposition prop:drift-birth-death (1/x mertebesinde itmesi olan bir yürüyüş) {lean="none: the proof rests on the drift criteria for recurrence and transience in this chapter, which are not in Lean yet"}
 $c \in \mathbb{R}$ ve $x_0 > 2|c|$ olsun. $\mathbb{N}$ üzerinde bir zincir $0$'dan $1$'e adım atar; $x \ge 1$'den $p_x \in (0, 1)$ olasılıkla yukarı, $1 - p_x$ olasılıkla aşağı adım atar ve bütün $x \ge x_0$ için $p_x = \frac12 + \frac{c}{x}$'tir. Zincir $c \le \frac14$ ise kalıcı, $c > \frac14$ ise geçicidir.
 :::
 

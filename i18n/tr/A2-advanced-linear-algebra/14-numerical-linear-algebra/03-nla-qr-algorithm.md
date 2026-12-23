@@ -1,7 +1,7 @@
 ---
 title: QR algoritması
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/03-nla-qr-algorithm.md
-source_hash: "9732349a"
+source_hash: "1ebccca7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Kare bir $H$ matrisinde $i > j + 1$ olduğunda her zaman $h_{ij} = 0$ ise $H$'ye
 
 Yani alt köşegenin altındaki bütün elemanlar 0'dır. Üçgen bir matris daha da iyi olurdu, ama rasyonel işlemlerden ve karekök almaktan oluşan sonlu bir süreç genel olarak ona ulaşamaz, çünkü ulaşsaydı eşlik matrisi aracılığıyla her polinomun köklerini verirdi. Hessenberg biçimi, sonlu bir sürecin verebileceği en iyi biçimdir.
 
-::: theorem thm:nla-hessenberg (Hessenberg biçimine indirgeme)
+::: theorem thm:nla-hessenberg (Hessenberg biçimine indirgeme) {lean="none: the proof is long: an induction on the columns with one Householder reflection for each column"}
 Her gerçek $n \times n$ boyutlu $A$ matrisi için, $n - 2$ Householder yansımasının çarpımı olan ve $Q^{\mathsf T} A Q$ matrisini üst Hessenberg yapan ortogonal bir $Q$ vardır.
 :::
 

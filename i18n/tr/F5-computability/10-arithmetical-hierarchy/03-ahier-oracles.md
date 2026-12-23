@@ -1,7 +1,7 @@
 ---
 title: Kâhinli makineler
 source: content/F5-computability/10-arithmetical-hierarchy/03-ahier-oracles.md
-source_hash: "f107693d"
+source_hash: "6d4ad49b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ p.Step(&c) // inc, dec and halt as in regm
 
 Duran bir çalışma sonlu sayıda soru sorar ve aynı cevapları veren her kâhin aynı çalışmayı verir. Buna **kullanım ilkesi** (use principle) denir. $0$ ve $1$'lerden oluşan sonlu bir $\sigma = \sigma(0) \cdots \sigma(m - 1)$ dizgisi, her $i < m$ için $\sigma(i) = 1 \iff i \in A$ ise $A$'nın bir parçasıdır ve $\sigma \subseteq A$ yazılır.
 
-::: proposition prop:ahier-use (Kullanım ilkesi)
+::: proposition prop:ahier-use (Kullanım ilkesi) {lean="none: this library has oracle machines, but not the link between their runs and Mathlib's RecursiveIn"}
 $\varphi^A_e(x) = y$ ise, $\sigma \subseteq B$ olan her $B$ için $\varphi^B_e(x) = y$ olacak şekilde bir $\sigma \subseteq A$ vardır. Ayrıca, “$e$'nin $x$ üzerindeki çalışması en çok $t$ adımda $y$ çıktısıyla durur ve yalnızca $\sigma$'nın uzunluğundan küçük sayıları sorar, bunları da $\sigma$ cevaplar” bağıntısı $e, x, y, t, \sigma$ değişkenlerinde karar verilebilirdir.
 :::
 

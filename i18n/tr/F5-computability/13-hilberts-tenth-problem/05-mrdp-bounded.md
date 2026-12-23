@@ -1,14 +1,14 @@
 ---
 title: Sınırlı evrensel niceleyiciler
 source: content/F5-computability/13-hilberts-tenth-problem/05-mrdp-bounded.md
-source_hash: "ac352a2e"
+source_hash: "19127c5c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Tümel evetleme, tikel evetleme ve $\exists$ bir bağıntının Diofant olmasını korur (@prop:mrdp-closure). Sınırlı bir evrensel niceleyici olan $\forall k \le y$, $y + 1$ koşulun tümel evetlemesidir. Ama $y$ bir değişkendir, bu yüzden tümel evetlemenin sabit bir uzunluğu yoktur. Sınırlı niceleyici teoremi, bütün tanıkları Çin kalan teoremi ile tek bir sayıya sığdırır. Davis, Putnam ve Robinson teoremi üstel Diofant bağıntıları için ispatladı [@davisputnamrobinson1961]. Aşağıdaki saf Diofant biçimini ise Davis verdi [@davis1973].
 
-::: theorem thm:mrdp-bounded (Sınırlı niceleyici teoremi)
+::: theorem thm:mrdp-bounded (Sınırlı niceleyici teoremi) {lean="none: the proof is long and is left to a later pass"}
 $P(y, u, k, x_1, \dots, x_m, a_1, \dots, a_n)$ tam sayı katsayılı bir polinom olsun. O zaman $\mathbb{N}^{2 + n}$ üzerindeki
 $$ R(y, u, a) \iff \forall k \, (1 \le k \le y \to \exists x_1 \le u \cdots \exists x_m \le u \; P(y, u, k, x, a) = 0) $$
 bağıntısı Diofant bağıntısıdır.
@@ -39,7 +39,7 @@ Go paketindeki `Pack` fonksiyonu $c$ ve $e$'yi hesaplar.
 
 Tanıklar üzerindeki $u$ sınırı kaldırılabilir ve $k$, $0$'dan başlayabilir.
 
-::: corollary cor:mrdp-bounded (Sınırlı evrensel niceleyiciler)
+::: corollary cor:mrdp-bounded (Sınırlı evrensel niceleyiciler) {lean="none: the proof needs the bounded quantifier theorem, which this library has not stated yet"}
 $R(k, y, a) \subseteq \mathbb{N}^{2 + n}$ bir Diofant bağıntısı ise $\{ (y, a) : \forall k \le y \; R(k, y, a) \}$ de bir Diofant bağıntısıdır.
 :::
 

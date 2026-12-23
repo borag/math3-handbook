@@ -1,7 +1,7 @@
 ---
 title: İkinci teorem ve Löb teoremi
 source: content/F5-computability/09-incompleteness-theorems/06-ginc-second.md
-source_hash: "d282e6b4"
+source_hash: "ad53030d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ F2'nin ikinci eksiklik teoremi (@thm:inc-second), karar verilebilir aksiyomlara 
 
 $T$ böyle bir teori olsun. “$x$, $y$ cümlesinin $T$'den bir türetimini kodlar” bağıntısı karar verilebilirdir. $\mathrm{Prf}_T(x, y)$, @thm:ginc-representability ispatının bu bağıntı için kurduğu formül olsun. $\Box \varphi$ ile $\mathrm{Prov}_T(\overline{\ulcorner \varphi \urcorner})$ ifadesini yazın (@def:inc-provability-predicate). Böylece $\mathrm{Con}_T$ ifadesi $\neg \Box \bot$ olur.
 
-::: proposition prop:ginc-derivability (Türetilebilirlik koşulları)
+::: proposition prop:ginc-derivability (Türetilebilirlik koşulları) {lean="none: Mathlib has no proof system for first order logic"}
 Her $\varphi$ ve $\psi$ cümlesi için:
 
 - D1: $T \vdash \varphi$ ise $T \vdash \Box \varphi$;
@@ -36,7 +36,7 @@ Türetilebilirlik koşulları. D1, $T$'nin bir teoremini $T$ hakkında bir teore
 
 Henkin, $T \vdash H \leftrightarrow \Box H$ olan ve “Ben ispatlanabilirim” diyen bir $H$ cümlesini sordu. Köşegen lemması böyle cümleler verir. Löb'ün cevabı, $T$'nin bunları ispatladığıdır ve **Löb teoremi** (Löb's theorem) daha fazlasını söyler [@lob1955].
 
-::: theorem thm:ginc-lob (Löb teoremi)
+::: theorem thm:ginc-lob (Löb teoremi) {lean="none: Mathlib has no proof system for first order logic"}
 $T$, $\mathcal{L}_A$ dilinde $\mathsf{PA}$'yı içeren ve karar verilebilir aksiyomlara sahip bir teori olsun, $\varphi$ da bir cümle olsun. $T \vdash \Box \varphi \to \varphi$ ise $T \vdash \varphi$ olur.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Post teoremi
 source: content/F5-computability/10-arithmetical-hierarchy/05-ahier-post.md
-source_hash: "8c3d7103"
+source_hash: "743e72c5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Öne bir $\exists$ daha eklemek, kâhinin bir sıçramasına mal olur.
 
-::: lemma lem:ahier-post-step (Bir düzey)
+::: lemma lem:ahier-post-step (Bir düzey) {lean="none: the proof needs the jump theorem, which this library has not stated yet"}
 $n \ge 0$ ve $B \subseteq \mathbb{N}$ olsun. Şunlar denktir:
 
 1. $B$, $\Sigma_{n + 1}$ kümesidir;
@@ -26,7 +26,7 @@ $$ x \in B \iff \exists t \, \exists \sigma \, \big( D(x, t, \sigma) \wedge \for
 Burada $\sigma$ sonlu dizgiler üzerinde dolaşır ve $D(x, t, \sigma)$, $e$ programının $x$ üzerindeki ve cevapları $\sigma$ ile verilen çalışmasının $t$ adım içinde durduğunu ve yalnızca $|\sigma|$ sayısının altındaki sayıları sorduğunu söyler. @prop:ahier-use gereğince $D$ karar verilebilirdir. Soldan sağa doğru, $t$ olarak çalışmanın uzunluğunu alın ve $\sigma$'yı @prop:ahier-use içindeki gibi alın. Sağdan sola doğru, ikinci bileşen $\sigma \subseteq C$ olduğunu söyler, dolayısıyla $D$ çalışmayı $C$ kâhiniyle kontrol eder. Şimdi $i \in C$ ve $i \notin C$ ifadeleri $\Sigma_{n + 1}$ bağıntılarıdır. @thm:ahier-closure gereğince $B$ de öyledir.
 :::
 
-::: theorem thm:ahier-post (Post teoremi)
+::: theorem thm:ahier-post (Post teoremi) {lean="none: the proof needs the jump theorem, which this library has not stated yet"}
 Her $n \ge 0$ için:
 
 1. $\emptyset^{(n + 1)}$, $\Sigma_{n + 1}$-tam kümedir;
@@ -50,7 +50,7 @@ Madde 3. 2. madde gereğince $B$, ancak ve ancak $B$ ve $\overline{B}$ kümeleri
 Post teoremi, düzey düzey. Bir $\Pi_n$ bağıntısının önüne konan $\exists$, $\emptyset^{(n)}$ kümesine göre h.s. bir küme verir ve kullanım ilkesi onu yeniden bir $\Sigma_{n + 1}$ bağıntısına çevirir.
 :::
 
-::: theorem thm:ahier-proper (Hiyerarşi katıdır)
+::: theorem thm:ahier-proper (Hiyerarşi katıdır) {lean="none: the proof needs Post's theorem, which this library has not stated yet"}
 Her $n \ge 1$ için $\emptyset^{(n)}$ kümesi $\Sigma_n$ kümesidir ve $\Pi_n$ kümesi değildir. Dolayısıyla $\Delta_n \subsetneq \Sigma_n$, $\Sigma_n \neq \Pi_n$ ve $\Sigma_n \subsetneq \Sigma_{n + 1}$ olur.
 :::
 

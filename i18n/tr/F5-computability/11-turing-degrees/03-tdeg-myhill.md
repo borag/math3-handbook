@@ -1,7 +1,7 @@
 ---
 title: Myhill'in izomorfizma teoremi
 source: content/F5-computability/11-turing-degrees/03-tdeg-myhill.md
-source_hash: "2da18c0a"
+source_hash: "65d0cad9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $1$-denk olan iki küme, yalnızca sayıların yeniden adlandırılmasıyla birb
 
 $A$'dan $B$'ye bir *hesaplanabilir izomorfizma*, her $x$ için $x \in A \iff h(x) \in B$ olan, hesaplanabilir bir birebir örten $h \colon \mathbb{N} \to \mathbb{N}$ fonksiyonudur. Tersi de hesaplanabilirdir: $h^{-1}(y)$'yi bulmak için $h(x) = y$ olan $x$'i arayın.
 
-::: theorem thm:tdeg-myhill-isomorphism (Myhill'in izomorfizma teoremi)
+::: theorem thm:tdeg-myhill-isomorphism (Myhill'in izomorfizma teoremi) {lean="none: the proof builds the isomorphism by a back and forth construction, and it is long"}
 $A \le_1 B$ ve $B \le_1 A$ ise $A$'dan $B$'ye bir hesaplanabilir izomorfizma vardır.
 :::
 
@@ -45,7 +45,7 @@ $A$ çift sayılar, $B$ de $3$'ün katları olsun. $f(x) = x + \lfloor x / 2 \rf
 Çift sayılar (üstte, boyalı) ve $3$'ün katları (altta, boyalı) için `BackForth` fonksiyonunun ilk $10$ adımı. Düz çizgiler ileri, kesikli çizgiler geri adımlardır ve her çizgi adım numarasını taşır. $3$. adım $f(1) = 1 = h(3)$, $f(3) = 4$ zincirini izler.
 :::
 
-::: proposition prop:tdeg-creative-iso (Bütün yaratıcı kümeler $K$'nın kopyalarıdır)
+::: proposition prop:tdeg-creative-iso (Bütün yaratıcı kümeler $K$'nın kopyalarıdır) {lean="none: the proof needs Myhill's theorems, which this library has not stated yet"}
 Her yaratıcı küme $K$ ile hesaplanabilir olarak izomorftur. Bu özellikle $K_0$ için ve @prop:tdeg-theory-creative içindeki $\mathrm{Thm}_T$ için geçerlidir.
 :::
 

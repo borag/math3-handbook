@@ -1,7 +1,7 @@
 ---
 title: Yeniden determinant
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/03-wedge-determinant.md
-source_hash: "144a85dd"
+source_hash: "d5e6edca"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ A1'de @thm:det-product çarpım kuralı elemanter matrislere ve tekil matrisler 
 
 $k < n$ için $\Lambda^k T$'nin de $e_S$ tabanlarında bir matrisi vardır. Bu matrisin elemanları, $T$'nin matrisinin minörleridir. $A$'nın $S$'deki satırları ile $T$'deki sütunları üzerindeki $k \times k$ alt matrisini $A[S, T]$ ile gösteririz.
 
-::: proposition prop:wedge-compound ($\Lambda^k A$'nın matrisi)
+::: proposition prop:wedge-compound ($\Lambda^k A$'nın matrisi) {lean="none: Mathlib has the basis of an exterior power, but not the compound matrix of a matrix"}
 $A$, bir $F^n \to F^m$ dönüşümü olarak görülen $m \times n$ bir matris ve $1 \le k \le \min(m, n)$ olsun. $\Lambda^k F^n$'nin $e_T$ ve $\Lambda^k F^m$'nin $e_S$ tabanlarında, $\Lambda^k A$'nın matrisinin $S$ satırı ile $T$ sütunundaki elemanı $\det A[S, T]$'dir. Bu $\binom{m}{k} \times \binom{n}{k}$ matrise $k$. bileşik matris denir ve $C_k(A)$ ile gösterilir; ayrıca $C_k(AB) = C_k(A)\, C_k(B)$ olur.
 :::
 
@@ -80,7 +80,7 @@ $T = \{t_1 < \dots < t_k\}$ için $\Lambda^k A (e_T) = A e_{t_1} \wedge \dots \w
 
 Bileşik matrislerin çarpım kuralı klasik bir formülü içerir. $k$'yı çarpımın küçük olan boyutuna eşit alın.
 
-::: corollary cor:wedge-cauchy-binet (Cauchy-Binet formülü)
+::: corollary cor:wedge-cauchy-binet (Cauchy-Binet formülü) {lean="none: Mathlib has no Cauchy-Binet formula for the determinant of a product of rectangular matrices"}
 $A$, $k \times n$ bir matris ve $B$, $n \times k$ bir matris olsun. Bu durumda şu geçerlidir:
 $$ \det(AB) = \sum_{S} \det A[\{1, \dots, k\}, S] \; \det B[S, \{1, \dots, k\}] , $$ {#eq:wedge-cauchy-binet}
 burada $S$, $\{1, \dots, n\}$ kümesinin $k$ elemanlı alt kümeleri üzerinde değişir. $k > n$ ise toplam boştur ve $\det(AB) = 0$ olur.

@@ -1,7 +1,7 @@
 ---
 title: "Dengeye yakınsama"
 source: content/P4-stochastic-processes/02-countable-chains/07-cmc-convergence.md
-source_hash: "a9dd59d2"
+source_hash: "f041ddce"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ergodik teorem tek bir yol boyunca alınan ortalamalar hakkındadır. Yakınsama
 
 ## Çarpım zinciri
 
-::: lemma lem:cmc-product-chain (Çarpım zinciri)
+::: lemma lem:cmc-product-chain (Çarpım zinciri) {lean="none: the proof needs that the return times of an aperiodic state contain all large times, a long number theory argument that is not in Lean yet"}
 $P$, $S$ üzerinde indirgenemez ve aperiyodik olsun ve $S \times S$ üzerinde
 $$ \tilde P\big((x, y), (x', y')\big) = P(x, x') \, P(y, y') $$
 olsun. O zaman $\tilde P$ indirgenemez ve aperiyodiktir. $\pi$, $P$'nin bir durağan dağılımıysa, $(\pi \otimes \pi)(x, y) = \pi(x) \pi(y)$ olmak üzere, $\pi \otimes \pi$, $\tilde P$'nin bir durağan dağılımıdır.
@@ -25,7 +25,7 @@ $\tilde P$ altında iki koordinat, matrisi $P$ olan bağımsız zincirlerdir. Le
 
 ## Yakınsama teoremi
 
-::: theorem thm:cmc-convergence (Dengeye yakınsama)
+::: theorem thm:cmc-convergence (Dengeye yakınsama) {lean="none: the convergence theorem needs recurrence theory and coupling for chains, which Mathlib does not have"}
 $P$ indirgenemez, aperiyodik ve pozitif kalıcı olsun ve durağan dağılımı $\pi$ olsun. O zaman her $\mu$ başlangıç dağılımı için
 $$ d_{TV}(\mu P^n, \pi) \to 0 \quad \text{şu durumda: } n \to \infty . $$ {#eq:cmc-convergence}
 Özel olarak bütün $x, y \in S$ için $P^n(x, y) \to \pi(y)$'dir.
@@ -57,7 +57,7 @@ Demek ki yağışlı bir günden üç gün sonra yağmur olasılığı $P^3(1, 1
 
 Periyodik bir zincir yakınsamaz, ama periyodunun katları boyunca yakınsar. P1, indirgenemez bir zincirin bütün durumlarının periyodunun aynı olduğunu gösterdi (@prop:markov-period-class).
 
-::: proposition prop:cmc-cyclic (Döngüsel sınıflar)
+::: proposition prop:cmc-cyclic (Döngüsel sınıflar) {lean="none: the proof rests on the convergence to equilibrium for Markov chains, which is not in Lean yet"}
 $P$ indirgenemez olsun ve periyodu $d$ olsun. O zaman $S$, şu özellikteki $C_0, \ldots, C_{d-1}$ kümelerinin ayrık birleşimidir: $C_d = C_0$ olmak üzere, $P(y, z) > 0$ ancak bir $r$ için $y \in C_r$ ve $z \in C_{r+1}$ olduğunda olabilir. $P$ pozitif kalıcıysa ve durağan dağılımı $\pi$ ise her $r$ için $\pi(C_r) = 1/d$'dir ve $y \in C_r$ ve $z \in C_s$ için
 $$ P^{nd + j}(y, z) \to d \, \pi(z) \quad \text{şu durumda: } n \to \infty , $$ {#eq:cmc-cyclic}
 burada $j \in \{0, \ldots, d - 1\}$ ve $d$ modülüne göre $j \equiv s - r$'dir. Zamanın $d$ modülüne göre öteki kalanları için $P^n(y, z) = 0$'dır.

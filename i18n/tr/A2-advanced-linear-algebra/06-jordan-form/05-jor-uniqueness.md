@@ -1,7 +1,7 @@
 ---
 title: Teklik ve benzerlik
 source: content/A2-advanced-linear-algebra/06-jordan-form/05-jor-uniqueness.md
-source_hash: "8787ebb1"
+source_hash: "c18ba1ae"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bölüm açılışındaki $N_1$ ve $N_2$ için kuvvetlerin rankları $4, 2, 0$ v
 
 Benzer matrislerin rankları aynı olduğundan, Jordan biçimleri de aynıdır. Karşıtı da doğrudur, çünkü bir matris kendi Jordan biçimlerinin her birine benzerdir. Bu, açılıştaki benzerlik sorusunu yanıtlar.
 
-::: theorem thm:jor-similarity (Benzerlik testi)
+::: theorem thm:jor-similarity (Benzerlik testi) {lean="none: the proof needs the Jordan form of both matrices and a bridge from ranks of matrices to ranks of operators, and it is long"}
 $A$ ve $B$, karakteristik polinomları $F$ üzerinde parçalanan $n \times n$ matrisler olsun. Aşağıdakiler denktir.
 
 1. $A$ ve $B$ benzerdir.
@@ -74,7 +74,7 @@ $$ A \sim J_3(1) \oplus J_1(1) \oplus J_1(1) \oplus J_2(-3), \qquad m_A = (x - 1
 
 Nilpotent matrisler için teorem benzerlik sınıflarını sayar. Nilpotent bir $n \times n$ matrisin tek özdeğeri $0$'dır ve blok boyutları $k_1 \geq k_2 \geq \dots$ toplamı $n$ olan sayılardır: $n$'nin bir [bölüntü]{.idx}sü. Her bölüntü, bir Jordan matrisinin boyutları olarak ortaya çıkar ve farklı bölüntüler benzer olmayan matrisler verir.
 
-::: corollary cor:jor-nilpotent-classes (Nilpotent sınıflar ve bölüntüler)
+::: corollary cor:jor-nilpotent-classes (Nilpotent sınıflar ve bölüntüler) {lean="none: Mathlib has the partitions of n, but not their link with the similarity classes of nilpotent matrices"}
 Bir $F$ cismi üzerindeki nilpotent $n \times n$ matrislerin benzerlik sınıfları, $n$'nin bölüntülerine birebir karşılık gelir. Sınıfların sayısı $n$'nin bölüntü sayısı $p(n)$'dir ve $F$'ye bağlı değildir.
 :::
 

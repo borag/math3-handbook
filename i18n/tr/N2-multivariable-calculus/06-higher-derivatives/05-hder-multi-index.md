@@ -1,7 +1,7 @@
 ---
 title: Yüksek mertebeden Taylor formülü
 source: content/N2-multivariable-calculus/06-higher-derivatives/05-hder-multi-index.md
-source_hash: "6fda049c"
+source_hash: "316067ba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $n$ değişkenli durumda mertebesi $m$ olan çoklu indislerin sayısı, $m$'yi $
 $$ (h_1 + \dots + h_n)^m = \sum_{|\alpha| = m} \frac{m!}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-multinomial}
 $m!/\alpha!$ katsayısı, her $i$ indisinin $\alpha_i$ kez geçtiği $(i_1, \dots, i_m)$ indis listelerini sayar. $m$ yerin $m!$ sıralaması vardır ve $i$'yi tutan yerlerin $\alpha_i!$ sıralaması aynı listeyi verir.
 
-::: lemma lem:hder-derivatives-along-segment (Bir doğru parçası boyunca türevler)
+::: lemma lem:hder-derivatives-along-segment (Bir doğru parçası boyunca türevler) {lean="none: the statement uses multi-indices and the partial derivatives for them, which this library has not defined yet"}
 $f$, $U \subseteq \mathbb{R}^n$ açık kümesinde $C^m$ sınıfından olsun ve $\mathbf{a} + t\mathbf{h} \in U$ olan $t$ değerlerinin açık bir aralığında $\varphi(t) = f(\mathbf{a} + t\mathbf{h})$ olsun. O zaman
 $$ \frac{\varphi^{(m)}(t)}{m!} = \sum_{|\alpha| = m} \frac{\partial^\alpha f(\mathbf{a} + t\mathbf{h})}{\alpha!} \, \mathbf{h}^\alpha . $$ {#eq:hder-phi-m}
 :::
@@ -40,7 +40,7 @@ $j = 0$ için bu, $\varphi$'nin tanımıdır. $j < m$ için doğruysa, her terim
 
 Lemma ile N1'deki teorem, @sec:hder-taylor kısmındaki gibi bütün mertebelere taşınır.
 
-::: theorem thm:taylor-higher-order-rn (Mertebesi $k$ olan Taylor formülü)
+::: theorem thm:taylor-higher-order-rn (Mertebesi $k$ olan Taylor formülü) {lean="none: the statement uses multi-indices and the partial derivatives for them, which this library has not defined yet"}
 $U \subseteq \mathbb{R}^n$ açık, $k \ge 1$ ve $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$ olsun.
 
 1. $f$, $U$ üzerinde $C^{k+1}$ sınıfındaysa $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ doğru parçası üzerinde öyle bir $\mathbf{c}$ noktası vardır ki

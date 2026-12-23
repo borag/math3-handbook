@@ -1,7 +1,7 @@
 ---
 title: "İleri ve geri denklemler"
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "cfd5e7ad"
+source_hash: "46546ba4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Negatif olmayan sayılardan oluşan bir $u_t(x, y)$ ailesi, $u_0(x, y) = \mathbf
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} q(x, z) \, u_t(z, y) \quad (t \ge 0) , $$ {#eq:ctq-backward}
 ise **Kolmogorov geri denklemi**nin (Kolmogorov backward equation) bir çözümüdür; burada toplamlar yakınsar. Denklem yolun başlangıcına bakar (@fig:ctq-backward) ve $y$ sütunu sabit tutulur.
 
-::: theorem thm:ctq-backward (Geri denklem)
+::: theorem thm:ctq-backward (Geri denklem) {lean="none: the backward equations need the decomposition at the first jump in continuous time, which is not in Lean yet"}
 Minimal zincirin $P_t$ geçiş matrisleri @eq:ctq-backward geri denklemini çözer. Bunlar denklemin negatif olmayan minimal çözümüdür: negatif olmayan her $u$ çözümü için, bütün $t$, $x$ ve $y$'lerde $u_t(x, y) \ge P_t(x, y)$'dir.
 :::
 
@@ -47,7 +47,7 @@ $y_0, y_1, \ldots, y_n$, $y_{k-1} \ne y_k$ olan durumlar olsun. $y_0$'dan başla
 $$ a_t(y_0, \ldots, y_n) = \prod_{k=1}^{n} q(y_{k-1}, y_k) \int \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) \, dt_1 \cdots dt_n , $$ {#eq:ctq-path-weight}
 burada integral $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = t$ üzerindendir. Gerçekten de $y_{k-1}$'deki kalma süresi ve $y_k$'ye sıçrama $q(y_{k-1}) e^{-q(y_{k-1}) s} \cdot \Pi(y_{k-1}, y_k)$ çarpanını verir ve $y_n$'deki kalma süresi $t - t_n$'yi aşar.
 
-::: proposition prop:ctq-forward (İleri denklem)
+::: proposition prop:ctq-forward (İleri denklem) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 Minimal zincirin $P_t$ geçiş matrisleri, @eq:ctq-forward ileri denkleminin de negatif olmayan minimal çözümüdür.
 :::
 
@@ -64,7 +64,7 @@ Adım 3. $u$ negatif olmayan bir çözüm olsun. @thm:ctq-backward teoreminin is
 
 Ayrıca bkz. [@norris1997, Teorem 2.8.6].
 
-::: proposition prop:ctq-uniqueness (Patlama yokken teklik)
+::: proposition prop:ctq-uniqueness (Patlama yokken teklik) {lean="none: the proof rests on the backward equations, which are not in Lean yet"}
 $Q$ patlamasız olsun. O zaman $(P_t)$, bütün satır toplamları en çok $1$ olan negatif olmayan matrislerin aileleri arasında, geri denklemin biricik çözümü ve ileri denklemin biricik çözümüdür.
 :::
 

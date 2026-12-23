@@ -1,7 +1,7 @@
 ---
 title: Test denklemi ve kararlılık bölgeleri
 source: content/C1-numerical-analysis/12-stiffness/02-stf-regions.md
-source_hash: "ad068f57"
+source_hash: "4bc58474"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Açık Euler, Heun yöntemi, RK3, RK4 ve 5. mertebeden Dormand-Prince yöntemini
 
 Skaler bölgeler, matrisi köşegenleştirilebilir olan doğrusal sistemlerin kararlılığını belirler. Burada $\kappa(V) = \lVert V \rVert_2 \lVert V^{-1} \rVert_2$, $V$'nin [[condition-number|koşul sayısı]]dır.
 
-::: proposition prop:stf-linear-system (Doğrusal bir sistem için kararlılık)
+::: proposition prop:stf-linear-system (Doğrusal bir sistem için kararlılık) {lean="none: the proof needs the spectral norm of the matrix V and its condition number, and it is long"}
 $J = V \Lambda V^{-1}$ ve $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_m)$ olsun ve $y' = J y$ sistemine $h$ adımlı bir Runge-Kutta yöntemi uygulayalım. O zaman
 $$ \lVert y_n \rVert_2 \le \kappa(V) \, \max_i \lvert R(h \lambda_i) \rvert^{n} \, \lVert y_0 \rVert_2 . $$ {#eq:stf-system-bound}
 Özel olarak, her $i$ için $h \lambda_i \in \mathcal{S}$ ise her $n$ için $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ olur.

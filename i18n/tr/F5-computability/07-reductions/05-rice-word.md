@@ -1,7 +1,7 @@
 ---
 title: Kelimeler, gruplar ve karolar
 source: content/F5-computability/07-reductions/05-rice-word.md
-source_hash: "0c8712c0"
+source_hash: "88562335"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Her kuralın her iki yanında tek bir durum vardır, bu yüzden $[q_0 w]$'dan bi
 İki durumlu meşgul kunduzun sisteminde $[A]$'dan $[H]$'nin türetimi. Her ok bir kuraldır ve adı solunda yazılıdır: $A] \to A \sqcup]$ ve $B] \to B \sqcup]$ kuralları bir boşluk ekler, makinenin satırları adımları yapar, $H$'nin kuralları şeridi siler. Makinenin attığı adımlar $12$ adımın $6$'sıdır.
 :::
 
-::: theorem thm:rice-word-semigroups (Post, Markov)
+::: theorem thm:rice-word-semigroups (Post, Markov) {lean="none: the proof needs the coding of machine runs by rewriting rules, and it is long"}
 Öyle bir $T$ Thue sistemi vardır ki $K \le_m \{ \pi(x, y) : x \sim y \text{ şu sistemde: } T \}$ olur. Burada kelimeler sayılarla kodlanmıştır. Yani yarı gruplar için kelime problemi, sabit tek bir sonlu sunulmuş yarı grup için bile karar verilebilir değildir.
 :::
 
@@ -47,7 +47,7 @@ Post'un ispatı, deterministikliğin neden önemli olduğunu gösterir. Bir zinc
 
 Gruplarda bağıntılar tanım gereğince iki yönde geçerlidir ve her üretecin bir tersi vardır. O zaman makinenin bir grup içinde simüle edilmesi gerekir ve bu çok daha zordur.
 
-::: theorem thm:rice-word-groups (Novikov, Boone; ispatsız)
+::: theorem thm:rice-word-groups (Novikov, Boone; ispatsız) {lean="none: the book states this result without a proof"}
 Sonlu sayıda üreteci ve sonlu sayıda bağıntısı olan, kelime problemi karar verilemeyen bir grup vardır.
 :::
 
@@ -72,7 +72,7 @@ Solda, kenarlarında $0$ ve $1$ renkleri bulunan dört sayaç karosu. Sağda, al
 
 Düzlemin bir döşemesi her karenin bir döşemesini verir. Tersine, kenarı $2n + 1$ olan her karenin bir döşemesi olsun. O zaman düzlemin de bir döşemesi vardır: orijin çevresindeki karelerin döşemeleri, her düğümde sonlu sayıda dalı olan sonsuz bir ağaç oluşturur ve König lemması sonsuz bir yol verir. Yani düzlemi döşemeyen bir karo kümesi bir karede başarısız olur ve kareler üzerinde yapılan bir arama bunu bulur. Düzlemi döşemeyen kümeler listelenebilirdir.
 
-::: theorem thm:rice-tiling (Berger; ispatsız)
+::: theorem thm:rice-tiling (Berger; ispatsız) {lean="none: the book states this result without a proof"}
 Sonlu Wang karosu kümelerinin düzlemi döşeyip döşemediğine, bütün kümeler için karar veren bir algoritma yoktur.
 :::
 

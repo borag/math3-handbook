@@ -1,7 +1,7 @@
 ---
 title: Rastgele yöntemler
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/05-nla-randomized.md
-source_hash: "464336c5"
+source_hash: "2e3258de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ for step := 0; step < q; step++ { // y = orth(a a^T y)
 }
 ```
 
-::: proposition prop:nla-range-exact (Kesin rank)
+::: proposition prop:nla-range-exact (Kesin rank) {lean="none: the statement uses a random matrix with independent standard normal entries, and Mathlib has no theorem on the rank of such a matrix"}
 $A$'nın rankı $k$ ise ve $\Omega$, elemanları bağımsız standart normal dağılımlı $n \times k$ boyutlu bir matris ise, 1 olasılıkla $A \Omega$'nın sütun uzayı $A$'nın sütun uzayına eşittir ve $Q Q^{\mathsf T} A = A$ olur.
 :::
 

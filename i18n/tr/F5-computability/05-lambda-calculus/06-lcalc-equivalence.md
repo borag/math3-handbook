@@ -1,7 +1,7 @@
 ---
 title: "λ-tanımlanabilir fonksiyonlar"
 source: content/F5-computability/05-lambda-calculus/06-lcalc-equivalence.md
-source_hash: "505e4315"
+source_hash: "03b1902b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için, 
 
 $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ teriminin *baş redeksi* $(\lambda u.\, M) N$'dir. Bu, en soldaki en dıştaki redekstir ve başka bir redeks üzerindeki bir adım onu baş redeks olarak bırakır.
 
-::: lemma lem:lcalc-head (Baş adımları)
+::: lemma lem:lcalc-head (Baş adımları) {lean="none: the proof is long and is left to a later pass"}
 $P \twoheadrightarrow_\beta \lambda x y.\, y$ ise normal sıra $P A B$ terimini $B$'ye götürür.
 :::
 
@@ -27,7 +27,7 @@ $P$'den $\lambda x y.\, y$'ye giden standart bir indirgeme alın. Baş redeks ol
 Baş adımları $P$'yi $\lambda x_1 \cdots x_j.\, x_j$ terimine götürüyorsa baş adımlarının $P A_1 \cdots A_j$ terimini $A_j$'ye götürdüğünü, adım sayısı ve $j$ üzerinden tümevarımla gösteririz. Hiç adım yoksa $j$ baş adımı $A_j$'yi verir. $P$ bir soyutlama değilse onun baş redeksi $P A_1 \cdots A_j$ teriminin baş redeksidir. $P = \lambda x_1.\, P_1$ ise $P A_1 \cdots A_j$ terimi $P_1[A_1/x_1]\, A_2 \cdots A_j$ terimine adım atar. $P_1$'in her baş adımı, @prop:lcalc-substitution gereğince $P_1[A_1/x_1]$ için bir baş adımı verir, dolayısıyla tümevarım uygulanır. Normal sıra baş adımları atar ve bu lemmayı ispatlar.
 :::
 
-::: proposition prop:lcalc-recursive-definable (Özyinelemeli fonksiyonlar λ-tanımlanabilirdir)
+::: proposition prop:lcalc-recursive-definable (Özyinelemeli fonksiyonlar λ-tanımlanabilirdir) {lean="none: the proof needs the arithmetic on numerals and the predecessor, which this library has not stated yet"}
 Her kısmi özyinelemeli fonksiyon λ-tanımlanabilirdir.
 :::
 
@@ -43,7 +43,7 @@ olsun. Burada $\Theta$, @prop:lcalc-y-combinator içindeki terimdir. @prop:lcalc
 Böyle bir $s$ yoksa $S =_\beta c_s$ olmak üzere $\Theta Q_x S$ teriminden normal sırayı izleyin. Baş adımları $\Theta$, $Q_x$, $\mathsf{if}$ ve $\mathsf{iszero}$ terimlerini açar ve $P = G x S\, (\lambda z.\, \mathsf{false})\, \mathsf{true}$ olmak üzere $P\, (U S)\, (\Theta Q_x (\mathsf{succ}\, S))$ terimine ulaşır. $g(x, s) \ne 0$ olduğundan @thm:lcalc-unique-normal-form teoreminin 3. maddesi gereğince $P \twoheadrightarrow_\beta \mathsf{false}$ olur. Böylece @lem:lcalc-head gereğince normal sıra $\Theta Q_x (\mathsf{succ}\, S)$ terimine devam eder. Bu hiç bitmez, dolayısıyla @thm:lcalc-standardization gereğince $F c_x$ teriminin normal biçimi yoktur.
 :::
 
-::: theorem thm:lcalc-equivalence (λ-tanımlanabilir olmak kısmi özyinelemeli olmaktır)
+::: theorem thm:lcalc-equivalence (λ-tanımlanabilir olmak kısmi özyinelemeli olmaktır) {lean="none: the proof needs that recursive functions are lambda definable and a coding of terms, which this library has not stated yet"}
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu ancak ve ancak kısmi özyinelemeli ise λ-tanımlanabilirdir. Yani λ-tanımlanabilir fonksiyonlar, Bölüm 1'deki hesaplanabilir fonksiyonlardır.
 :::
 

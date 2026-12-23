@@ -1,7 +1,7 @@
 ---
 title: "Artış noktaları"
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "0563b0e7"
+source_hash: "3b168f06"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Sabit tutulan bir $t > 0$ anı hemen hemen kesin olarak $B$'nin bir artış nokt
 $B$'nin @prop:bpth-nowhere-monotone önermesindeki gibi bir yolunu alın ve $t \ge 0$ için $f(1 + t) = \lvert B_t \rvert$, $0 \le t \le 1$ için $f(1 - t) = - \lvert B_t \rvert$ olsun. $f$ fonksiyonu süreklidir ve $1$ bir artış noktasıdır. Ama $f$ hiçbir aralık üzerinde monoton değildir: her aralık, $B$'nin üzerinde sıfırı olmadığı daha küçük bir aralık içerir ve orada $\lvert B \rvert$, $B$ ya da $-B$'dir. Dolayısıyla bir ispat, monoton aralıkların yokluğundan fazlasını kullanmak zorundadır.
 :::
 
-::: proposition prop:bpth-no-increase (Hiçbir artış noktası yoktur)
+::: proposition prop:bpth-no-increase (Hiçbir artış noktası yoktur) {lean="none: the proof by Dvoretzky, Erdős and Kakutani is long and is not in Lean yet"}
 Hemen hemen kesin olarak bir Brown hareketinin yolunun hiçbir artış noktası yoktur.
 :::
 
@@ -27,7 +27,7 @@ Bu, Dvoretzky, Erdős ve Kakutani'nin bir teoremidir [@dvoretzky1961]. Bu kısm�
 
 $n$ adımlı bir ızgarada $S_k = B_{k/n}$ değerlerine bakın. Bütün $i \le k$ için $S_i \le S_k$ ve bütün $j \ge k$ için $S_k \le S_j$ ise $k$'ye $S_0, \ldots, S_n$'nin bir artış noktası deyin. Birinci fikir bu noktaları ortalamada saymaktır. Ortalama $0$'a yakınsamaz.
 
-::: lemma lem:bpth-one-on-average (Ortalamada tek bir artış noktası)
+::: lemma lem:bpth-one-on-average (Ortalamada tek bir artış noktası) {lean="none: the proof needs a combinatorial lemma for exchangeable walks, which is not in Lean yet"}
 $S_0 = 0$ olsun ve $S_k$, $\sigma > 0$ ile, $k$ bağımsız $N(0, \sigma^2)$ adımının toplamı olsun. Her $n$ için $S_0, \ldots, S_n$'nin artış noktalarının beklenen sayısı $1$'dir.
 :::
 

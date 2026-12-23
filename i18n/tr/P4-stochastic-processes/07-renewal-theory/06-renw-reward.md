@@ -1,7 +1,7 @@
 ---
 title: "Yenileme ödülü ve kendini yenileyen süreçler"
 source: content/P4-stochastic-processes/07-renewal-theory/06-renw-reward.md
-source_hash: "b206c0c9"
+source_hash: "059e5311"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lambanın yıllık maliyeti nedir? Cevap yalnızca iki ortalamaya ihtiyaç duyar
 
 ## Ödüller
 
-::: theorem thm:renw-reward (Yenileme ödül teoremi)
+::: theorem thm:renw-reward (Yenileme ödül teoremi) {lean="none: the proof needs the almost sure limit of the count divided by the time and Wald's identity for the mean part, which are not in Lean yet"}
 $(X_n, Y_n)$, $n \ge 1$, bağımsız ve aynı dağılımlı çiftler olsun; burada $X_n > 0$'lar $\mu < \infty$ olan bir yenileme sürecinin boşluklarıdır ve $\mathbb{E}|Y_1| < \infty$'dur. $C_t = \sum_{n \le N_t} Y_n$, $t$ anına kadar tamamlanmış döngülerin ödülü olsun. O zaman
 $$ \frac{C_t}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} \quad \text{hemen hemen kesin olarak ve} \quad \frac{\mathbb{E}[C_t]}{t} \to \frac{\mathbb{E}[Y_1]}{\mu} . $$ {#eq:renw-reward}
 Bu, **yenileme ödül teoremi**dir (renewal reward theorem).
@@ -44,7 +44,7 @@ döngüleri bağımsız ve aynı dağılımlı olacak biçimde bir $(S_n)$ yenil
 
 $A_t$ yaşı ve $R_t$ kalan ömrü kendini yenileyen süreçlerdir. $x$'ten başlayan ve zamanın bir basamak fonksiyonu olarak çizilen pozitif kalıcı bir zincir de öyledir: döngüler onun gezintileridir (@prop:cmc-excursions-iid).
 
-::: proposition prop:renw-regenerative (Uzun vadeli zaman oranları)
+::: proposition prop:renw-regenerative (Uzun vadeli zaman oranları) {lean="none: the proof rests on the renewal reward theorem, which is not in Lean yet"}
 $(Q_t)$, $\mu < \infty$ olan kendini yenileyen bir süreç olsun ve $g : E \to \mathbb{R}$, $\mathbb{E}\big[\int_0^{X_1} |g(Q_s)| \, ds\big] < \infty$ olan ölçülebilir bir fonksiyon olsun. O zaman
 $$ \frac1t \int_0^t g(Q_s) \, ds \to \frac1\mu \, \mathbb{E}\Big[ \int_0^{X_1} g(Q_s) \, ds \Big] \quad \text{hemen hemen kesin olarak} . $$ {#eq:renw-regenerative}
 $g = \mathbf{1}_B$ için, $B$'de geçirilen zamanın oranı, tek bir döngüde $B$'de geçirilen ortalama sürenin $\mu$'ye oranına yakınsar.

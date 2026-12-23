@@ -1,14 +1,14 @@
 ---
 title: Blok üçgen matrisler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/04-inv-block-triangular.md
-source_hash: "9350c02b"
+source_hash: "237fbb0c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Tabanı alt uzayın bir tabanıyla başlarsak, değişmez bir alt uzay $T$'nin matrisinde bir sıfır bloğu olarak görünür. Bu kısımda $V$'nin boyutu $n$'dir ve $U$, $0 < m < n$ olmak üzere $m$ boyutlu bir alt uzaydır. $U$'nun bir $u_1, \dots, u_m$ tabanını alırız ve bunu $V$'nin bir $\mathcal{B} = (u_1, \dots, u_m, w_1, \dots, w_{n-m})$ tabanına genişletiriz. $W = \operatorname{span}(w_1, \dots, w_{n-m})$ olsun; bu, $U$'nun bir tümleyenidir.
 
-::: theorem thm:inv-block-triangular (Değişmez alt uzaylar ve bloklar)
+::: theorem thm:inv-block-triangular (Değişmez alt uzaylar ve bloklar) {lean="none: Mathlib has block triangular matrices, but not the link between an invariant subspace and the blocks of the matrix in an adapted basis"}
 1. $U$, ancak ve ancak şu eşitlik sağlanıyorsa $T$ altında değişmezdir:
 $$ [T]_{\mathcal{B}} = \begin{bmatrix} A & B \\ 0 & D \end{bmatrix} $$ {#eq:inv-block}
 Burada $A$, $m \times m$ boyutlu, $D$, $(n - m) \times (n - m)$ boyutlu ve sıfır bloğu $(n - m) \times m$ boyutludur. O zaman $A$, $T|_U$'nun $u_1, \dots, u_m$ tabanındaki matrisidir.
@@ -42,7 +42,7 @@ $U$, $T$ altında değişmez olsun. $(T/U)(v + U) = Tv + U$ ile verilen $T/U \co
 
 Formül, $v$'nin kendi yan kümesindeki seçimine bağlı değildir. $v + U = v' + U$ ise $v - v'$, $U$'dadır, bu yüzden $Tv - Tv' = T(v - v')$ da $U$'dadır ve $Tv + U = Tv' + U$ olur. Burada $U$'nun değişmez olduğunu kullanırız. $T/U$ operatörü, $T$ doğrusal olduğu için doğrusaldır.
 
-::: proposition prop:inv-quotient-block (Bölüm operatörünün bloğu)
+::: proposition prop:inv-quotient-block (Bölüm operatörünün bloğu) {lean="none: Mathlib has the quotient of an operator by an invariant subspace, but not its matrix as a block of the matrix of T"}
 $U$, $T$ altında değişmez olsun ve matris @eq:inv-block biçiminde olsun. $w_1 + U, \dots, w_{n-m} + U$ yan kümeleri $V/U$'nun bir tabanıdır ve $D$, $T/U$'nun bu tabandaki matrisidir.
 :::
 

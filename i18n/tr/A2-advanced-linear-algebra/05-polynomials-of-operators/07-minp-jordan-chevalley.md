@@ -1,7 +1,7 @@
 ---
 title: Yarı basit artı nilpotent
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/07-minp-jordan-chevalley.md
-source_hash: "2f45fbee"
+source_hash: "b3b6b6e2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $F$ üzerindeki sonlu boyutlu bir uzayda bir $S$ operatörünün minimal polinom
 
 $\mathbb{C}$ üzerinde indirgenemez polinomların derecesi $1$'dir. Bu yüzden @thm:minp-diagonalizable gereğince karmaşık bir uzaydaki bir operatör ancak ve ancak köşegenleştirilebilir ise yarı basittir. $\mathbb{R}$ üzerinde dik açı kadar dönme, $m = x^2 + 1$ ile yarı basittir ama köşegenleştirilebilir değildir. Bir gerçek matris ancak ve ancak $\mathbb{C}$ üzerinde köşegenleştirilebilir ise yarı basittir (@exr:minp-semisimple-real). Ad, Bölüm 7'deki modüller teorisinden gelir: bir operatör ancak ve ancak her değişmez alt uzayının değişmez bir tümleyeni varsa yarı basittir.
 
-::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley ayrışımı)
+::: theorem thm:minp-jordan-chevalley (Jordan-Chevalley ayrışımı) {lean="none: Mathlib has the Jordan-Chevalley decomposition with S semisimple over a perfect field, but not the form with S diagonalizable for a split characteristic polynomial"}
 $V$, $F$ üzerinde sonlu boyutlu bir uzay ve $T$, karakteristik polinomu $F$ üzerinde parçalanan bir operatör olsun. Şu koşulları sağlayan $S$ ve $N$ operatörleri vardır ve bunlar tektir:
 
 1. $T = S + N$;

@@ -1,7 +1,7 @@
 ---
 title: "İlkel özyinelemeli yüklemler"
 source: content/F5-computability/03-primitive-recursion/03-prec-predicates.md
-source_hash: "f9a980ef"
+source_hash: "4f598432"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Sınırlı minimizasyon en geç $z$'de duran bir aramadır, bu yüzden her zaman
 
 ## Kapanış kuralları
 
-::: theorem thm:prec-closure (Kapanış kuralları)
+::: theorem thm:prec-closure (Kapanış kuralları) {lean="none: the proof is long and is left to a later pass"}
 $f \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ ve $b \colon \mathbb{N}^k \to \mathbb{N}$ ilkel özyinelemeli fonksiyonlar, $P, Q$ da ilkel özyinelemeli yüklemler olsun.
 
 1. $\sum_{y < z} f(x, y)$ sınırlı toplamı ve $\prod_{y < z} f(x, y)$ sınırlı çarpımı, $x$ ve $z$'nin ilkel özyinelemeli fonksiyonlarıdır.
@@ -47,7 +47,7 @@ $d \ge 1$ için $x$'in $d$'ye bölünmesinden çıkan tam bölüm ve kalan şunl
 $$ \operatorname{quot}(x, d) = \mu q \le x \, [\, x < (q + 1) \cdot d \,], \qquad \operatorname{rem}(x, d) = x \mathbin{\dot -} d \cdot \operatorname{quot}(x, d), $$
 çünkü $q = \operatorname{quot}(x, d)$, $x < (q + 1)d$ olan en küçük $q$'dur ve en çok $x$'tir. $d = 0$ için bu formüller $x + 1$ ve $x$ verir; sabit herhangi bir seçim işe yarardı. Bunlarla, $d \ge 1$ sayısı ancak ve ancak $\operatorname{rem}(x, d) = 0$ ise $x$'i böler.
 
-::: proposition prop:prec-nth-prime (Asallar)
+::: proposition prop:prec-nth-prime (Asallar) {lean="none: Mathlib has no proof that the n-th prime is primitive recursive"}
 Şunlar ilkel özyinelemelidir:
 
 1. “$x$ asaldır” yüklemi;
@@ -75,7 +75,7 @@ Bölüm 1 bir ikiliyi $\pi(m, n) = T(m + n) + n$ ile (@eq:rgm-pairing), sonlu bi
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)), $$
 ile kodlamıştı; $\operatorname{lh}(z)$ uzunluğu ve $\operatorname{entry}(z, i)$ elemanları da vardı (@thm:rgm-sequence-coding). Bölüm 1 bu fonksiyonların hesaplanabilir olduğunu ispatladı. Bunlar ilkel özyinelemelidir de; Bölüm 4 ile Bölüm 9'un ihtiyacı olan da budur.
 
-::: proposition prop:prec-coding (Kodlama ilkel özyinelemelidir)
+::: proposition prop:prec-coding (Kodlama ilkel özyinelemelidir) {lean="none: the proof needs the n-th prime as a primitive recursive function, which this library has not stated yet"}
 $\pi$ eşleme fonksiyonu, onun $\pi_1$ ve $\pi_2$ bileşenleri, $\operatorname{cons}(a, z) = 1 + \pi(a, z)$ fonksiyonu, her $k \ge 1$ için $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ fonksiyonları, $\operatorname{lh}$ uzunluğu ve $\operatorname{entry}$ elemanları ilkel özyinelemelidir.
 :::
 

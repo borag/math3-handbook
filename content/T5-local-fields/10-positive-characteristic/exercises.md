@@ -78,7 +78,7 @@ Let $K = \mathbb{F}_q((t))$.
 :::
 
 ::: exercise exr:lpos-global-lang {level=3}
-1. Show that $F = \mathbb{F}_q(t)$ is a $C_2$ field. Hint: take polynomials of degree at most $N$ as in the proof of @thm:lpos-lang. The form has now an exact zero for large $N$.
+1. Show that $F = \mathbb{F}_q(t)$ is a $C_2$ field. Hint: take polynomials of degree at most $N$ as in the proof of @thm:lpos-lang. The form now has an exact nontrivial zero for large $N$.
 2. Derive @thm:lpos-lang from part 1, with approximations of the coefficients and @prop:lhen-compactness.
 3. Give a form of degree $2$ in four variables over $\mathbb{F}_3(t)$ with only the trivial zero.
 :::
@@ -95,7 +95,7 @@ Let $q$ be odd, and let $g \in \mathbb{F}_q[t]$ be monic and squarefree of degre
 1. Show that $a_1$ is the sum of $\chi(g(x))$ over $x \in \mathbb{F}_q$.
 2. Let $e : \mathbb{F}_q \to \mathbb{C}^\times$ be a nontrivial homomorphism of the additive group. For $b \in A$ let $c_2(b)$ be the coefficient of $t^2$ in the remainder of $b$ modulo $g$. Consider the sum $G$ of $\left(\frac bg\right)e(c_2(b))$ over all classes $b$ modulo $g$. Show that $\lvert G \rvert = q^{3/2}$ and that $\lvert G \rvert = \sqrt q\,\lvert a_2 \rvert$. So $\lvert \alpha\beta \rvert = q$.
 3. Let $k \geq 1$. Show that $g$, as a polynomial over $\mathbb{F}_{q^k}$, has the L-function $(1 - \alpha^ku)(1 - \beta^ku)$.
-4. Suppose that there is a constant $C$ such that for each $k \geq 1$ the number of solutions of $y^2 = g(x)$ in $\mathbb{F}_{q^k}$ differs from $q^k$ by at most $Cq^{k/2}$. Show that $\lvert \alpha \rvert = \lvert \beta \rvert = \sqrt q$, and that one may take $C = 2$.
+4. Suppose that there is a constant $C$ such that for each $k \geq 1$ the number of pairs $(x, y)$ in $\mathbb{F}_{q^k}$ with $y^2 = g(x)$ differs from $q^k$ by at most $Cq^{k/2}$. Show that $\lvert \alpha \rvert = \lvert \beta \rvert = \sqrt q$, and that one may take $C = 2$.
 :::
 
 ::: exercise exr:lpos-compute-l {level=2 compute=true}
@@ -113,4 +113,4 @@ Prove in Lean that a form of degree $d \geq 1$ in more than $d$ variables over a
 2. *Counting as a proof.* The proof of Lang's theorem counts unknowns and equations. Where did you see such a proof before in this course? What can it show, and what can it never show?
 3. *One wrong prime.* The conjecture of Artin fails for $d = 4$ and $p = 2$, and it holds for almost all $p$. Is the conjecture then wrong or almost right? How would you state it today?
 4. *Teach it.* Explain in five minutes to a person who knows only remainders modulo $4$ and modulo $16$ why Terjanian's form has no nontrivial zero.
-5. *A small project.* Write a program that decides if a quadratic form in four variables over $\mathbb{F}_3[t]$ with small coefficients has a zero of small degree. Take random forms, and draw how the share of forms with a zero depends on the degree that you allow.
+5. *A small project.* Write a program that decides if a quadratic form in four variables over $\mathbb{F}_3[t]$ with small coefficients has a nontrivial zero of small degree. Take random forms, and draw how the share of forms with a zero depends on the degree that you allow.

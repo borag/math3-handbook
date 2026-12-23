@@ -1,14 +1,14 @@
 ---
 title: "Düzenlilik ve eşitsizlikler"
 source: content/P4-stochastic-processes/12-continuous-martingales/03-ctm-regularity.md
-source_hash: "0e574193"
+source_hash: "638bd0d8"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $[0, T]$ üzerinde sağdan sürekli bir süreç, sayılabilir yoğun bir küme üzerindeki değerleriyle belirlenir. Demek ki P3'teki eşitsizlikler bir limitle sürekli zamana geçer.
 
-::: proposition prop:ctm-doob (Doob eşitsizlikleri)
+::: proposition prop:ctm-doob (Doob eşitsizlikleri) {lean="none: Mathlib has maximal_ineq for discrete time only, and the passage to right-continuous paths is long"}
 $T > 0$ olsun.
 
 1. $X$ bir alt martingal olsun ve bütün yolları sağdan sürekli olsun. O zaman $\lambda > 0$ için $\lambda \, \mathbb{P}\big(\sup_{t \le T} X_t \ge \lambda\big) \le \mathbb{E}[X_T^+]$ olur.
@@ -29,7 +29,7 @@ $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) \le e^{-a^2/(2t)} . $$
 $a = 2$ ve $t = 1$ için bu $0.1353$'tür. @cor:ctm-maximum kesin değer olan $0.0455$'i verir. Sınırın üssü doğrudur ve ispatı hiçbir simetriye ihtiyaç duymaz. Bu yüzden üstel martingali olan başka süreçler için de işe yarar.
 :::
 
-::: proposition prop:ctm-convergence (Yakınsaklık)
+::: proposition prop:ctm-convergence (Yakınsaklık) {lean="none: the proof needs the upcrossing bound on dyadic times, which is not in Lean yet"}
 $X$ bir alt martingal olsun, bütün yolları sağdan sürekli olsun ve $\sup_t \mathbb{E}[X_t^+] < \infty$ olsun. O zaman $X_t$, $t \to \infty$ iken hemen hemen kesin olarak integrallenebilir bir $X_\infty$ değişkenine yakınsar. $M$ düzgün integrallenebilir bir martingalse ve bütün yolları sağdan sürekliyse ayrıca $L^1$'de $M_t \to M_\infty$ olur ve her bir $t$ için hemen hemen kesin olarak $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$ olur.
 :::
 
@@ -41,7 +41,7 @@ $M$ için @thm:mconv-ui, tam sayılar boyunca $L^1$'de $M_n \to M_\infty$ verir.
 
 İki sonuç da sağdan sürekli yollara ihtiyaç duyar. Eşitsizlikler için bunu @ex:ctm-bad-version gösterir. Yakınsaklık için o örnekteki $U$'yu alın ve $t - U$ sayısı $0, 1, 2, \ldots$ sayılarından biriyse $M_t = 1$, değilse $M_t = 0$ olsun. Yine her bir $t$ için hemen hemen kesin olarak $M_t = 0$'dır, ama hiçbir yol yakınsamaz. Sonraki teorem iyi yolların elde edilebileceğini söyler. Her bir $t$ için $\mathbb{P}(M_t = N_t) = 1$ ise $M$ ve $N$ süreçleri birbirinin modifikasyonudur (@def:bmc-modification).
 
-::: theorem thm:ctm-cadlag (Càdlàg modifikasyon)
+::: theorem thm:ctm-cadlag (Càdlàg modifikasyon) {lean="none: the càdlàg modification needs the upcrossing bound and the usual conditions, which are not in Lean yet"}
 Filtrasyon olağan koşulları sağlasın ve $M$ bir martingal olsun. O zaman $M$'nin, bir martingal olan ve bütün yolları càdlàg olan bir $N$ modifikasyonu vardır.
 :::
 

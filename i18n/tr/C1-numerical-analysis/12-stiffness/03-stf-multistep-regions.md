@@ -1,7 +1,7 @@
 ---
 title: Çok adımlı yöntemlerin bölgeleri
 source: content/C1-numerical-analysis/12-stiffness/03-stf-multistep-regions.md
-source_hash: "2072905a"
+source_hash: "18900f76"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $z$, $\mathcal{S}$ kümesinin sınırı üzerindeyse, $\rho - z \sigma$ polinomu
 $$ \Gamma = \Big\{ \frac{\rho(e^{i \theta})}{\sigma(e^{i \theta})} : 0 \le \theta \le 2 \pi \Big\} , $$ {#eq:stf-locus}
 bu eğriye yöntemin **sınır eğrisi** (boundary locus) denir. Eğri düzlemi bağlantılı parçalara ayırır ve her parçada diskin içindeki köklerin sayısı değişmez.
 
-::: proposition prop:stf-boundary-locus (Sınır eğrisi)
+::: proposition prop:stf-boundary-locus (Sınır eğrisi) {lean="none: the proof needs the connected components of the complement of a curve and a count of the roots of a polynomial on each component, and it is long"}
 $G$, $\mathbb{C} \setminus \Gamma$ kümesinin bağlantılı bir bileşeni olsun ve $\beta_k \ne 0$ iken $z_\infty = \alpha_k/\beta_k$ olsun. O zaman ya $G$ içindeki $z_\infty$ dışındaki her nokta $\mathcal{S}$ içindedir ya da $G$'nin hiçbir noktası $\mathcal{S}$ içinde değildir. Dolayısıyla $\mathcal{S}$ kümesinin sınırı $\Gamma$ içinde kalır.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Yansıma ilkesi"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "f426f34d"
+source_hash: "70c2bd36"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $d = 1$'dir. $\tau$ bir durma zamanı olsun. Yolu $\tau$'ya kadar izleyin ve kalanını $B_\tau$ düzeyinde yansıtın (@fig:ctm-reflection). $\tau$'dan sonraki hareket simetriktir ve geçmişe bağlı değildir, dolayısıyla yeni yolun dağılımı aynıdır. D1 bunu bir yürüyüşün yolları için (@thm:reflection-principle), P3 ise bir rastgele yürüyüş için (@thm:brown-walk-reflection) yapar.
 
-::: theorem thm:ctm-reflection (Brown hareketi için yansıma ilkesi)
+::: theorem thm:ctm-reflection (Brown hareketi için yansıma ilkesi) {lean="none: the proof rests on the strong Markov property of Brownian motion, which is not in Lean yet"}
 $\tau$, $(\mathcal{F}_{t+})$ için bir durma zamanı olsun. O zaman yansıtılmış süreç
 $$ \widetilde{B}_t = \begin{cases} B_t & \text{eğer } t \le \tau , \\ 2 B_\tau - B_t & \text{eğer } t > \tau \end{cases} $$ {#eq:ctm-reflected}
 bir Brown hareketidir. Buna **Brown hareketi için yansıma ilkesi** (reflection principle for Brownian motion) denir.
@@ -30,7 +30,7 @@ $32$ numpy tohumuyla simüle edilmiş bir yol ve onun, $a = 1$ düzeyindeki ilk 
 
 $M_t = \max_{s \le t} B_s$ ve $T_a = \inf\{t \ge 0 : B_t = a\}$ olsun. $a \ge 0$ için $\{M_t \ge a\}$ ve $\{T_a \le t\}$ olayları eşittir.
 
-::: corollary cor:ctm-maximum (Maksimum ve son değer)
+::: corollary cor:ctm-maximum (Maksimum ve son değer) {lean="none: the proof rests on the reflection principle for Brownian motion, which is not in Lean yet"}
 $t > 0$ olsun.
 
 1. $a \ge 0$ ve $x \le a$ için $\mathbb{P}(M_t \ge a, \, B_t \le x) = \mathbb{P}(B_t \ge 2a - x)$ olur.
@@ -82,7 +82,7 @@ $10^5$ yol ve $3$ tohumuyla, $M_1 \ge 1$ olanların oranı $50$ adım için $0.3
 
 ## Geçiş zamanları
 
-::: proposition prop:ctm-first-passage (Geçiş zamanları)
+::: proposition prop:ctm-first-passage (Geçiş zamanları) {lean="none: the proof rests on the joint law of the maximum and the final value, which is not in Lean yet"}
 1. $a > 0$ için $T_a$ zamanı hemen hemen kesin olarak sonludur ve dağılımı $a^2 / B_1^2$'nin dağılımıdır. Yoğunluğu $t > 0$ için $\frac{a}{\sqrt{2 \pi t^3}} \, e^{-a^2/(2t)}$'dir ve $\mathbb{E}[T_a] = \infty$'dur.
 2. $a \ge 0$ ve $\lambda \ge 0$ için $\mathbb{E}[e^{-\lambda T_a}] = e^{-a \sqrt{2 \lambda}}$ olur.
 3. $(T_a)_{a \ge 0}$ sürecinin artımları bağımsızdır, $a < b$ için $T_b - T_a$'nın dağılımı $T_{b-a}$'nın dağılımıdır ve yolları artan ve soldan süreklidir. $T_{a+} = \inf\{t : B_t > a\}$ süreci onun, bir [[levy-process|Lévy süreci]] olan bir modifikasyonudur.
@@ -108,7 +108,7 @@ Demek ki $K_t$'nin dağılımı $\big\lfloor \tfrac12 \lvert B_t \rvert \big\rfl
 
 ## Son sıfır
 
-::: proposition prop:ctm-arcsine-last-zero (Son sıfır için arksinüs yasası)
+::: proposition prop:ctm-arcsine-last-zero (Son sıfır için arksinüs yasası) {lean="none: the proof rests on the joint law of the maximum and the final value, which is not in Lean yet"}
 $g = \sup\{t \le 1 : B_t = 0\}$ olsun. $0 \le s \le 1$ için şu geçerlidir:
 $$ \mathbb{P}(g \le s) = \frac2\pi \arcsin \sqrt s . $$ {#eq:ctm-arcsine}
 Dağılım fonksiyonu bu olan dağılıma **arksinüs yasası** (arcsine law) denir. Yoğunluğu $(0, 1)$ üzerinde $\frac{1}{\pi \sqrt{s (1 - s)}}$, ortalaması $\frac12$ ve varyansı $\frac18$'dir.

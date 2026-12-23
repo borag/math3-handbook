@@ -1,14 +1,14 @@
 ---
 title: "Church-Rosser teoremi"
 source: content/F5-computability/05-lambda-calculus/03-lcalc-church-rosser.md
-source_hash: "9c0d011e"
+source_hash: "586b8af7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 İki redeksi olan bir terim iki farklı yolla indirgenebilir. Bu iki yol iki farklı normal biçimde bitebilseydi, bir terimin tek bir değeri olmazdı. Bu kısımda bunun olamayacağını ispatlıyoruz.
 
-::: theorem thm:lcalc-church-rosser (Church-Rosser teoremi)
+::: theorem thm:lcalc-church-rosser (Church-Rosser teoremi) {lean="none: the proof needs parallel reduction, and it is long"}
 $M \twoheadrightarrow_\beta N_1$ ve $M \twoheadrightarrow_\beta N_2$ ise, $N_1 \twoheadrightarrow_\beta P$ ve $N_2 \twoheadrightarrow_\beta P$ olacak şekilde bir $P$ terimi vardır.
 :::
 
@@ -35,7 +35,7 @@ Solda: her tarafta bir β-adımı eşkenar dörtgeni kapatmaz, çünkü dıştak
 4. *Döşeme.* 3. adım gereğince $M$'den çıkan iki paralel adım $M^*$'da buluşur. $M = A_0 \Rightarrow A_1 \Rightarrow \dots \Rightarrow A_m = N_1$ ve $M = B_0 \Rightarrow \dots \Rightarrow B_n = N_2$ verilsin. @fig:lcalc-diamond içindeki dikdörtgeni $m n$ eşkenar dörtgenle doldurun. Uzak köşesi $P$'ye hem $N_1$'den hem $N_2$'den ulaşılır ve 1. adım teoremi verir.
 :::
 
-::: theorem thm:lcalc-unique-normal-form (Konfluentliğin sonuçları)
+::: theorem thm:lcalc-unique-normal-form (Konfluentliğin sonuçları) {lean="none: the proof needs the Church-Rosser theorem, which this library has not stated yet"}
 1. $M =_\beta N$ ise $M$ ve $N$'nin ortak bir indirgenmişi vardır: bir $P$ için $M \twoheadrightarrow_\beta P$ ve $N \twoheadrightarrow_\beta P$.
 2. Bir terimin, α-denklik farkıyla, en çok bir β-normal biçimi vardır.
 3. $M =_\beta N$ ise ve $N$ β-normal biçimdeyse $M \twoheadrightarrow_\beta N$ olur.
@@ -55,7 +55,7 @@ Madde 4 hesabı tutarlı kılar: $\lambda x y.\, x \ne_\beta \lambda x y.\, y$. 
 
 Konfluentlik her indirgemenin normal biçimi bulduğunu söylemez: $(\lambda x.\, y)\, \Omega$ üzerinde uygulamalı sıra hiçbir zaman bulamaz. Bir strateji ise her zaman bulur.
 
-::: theorem thm:lcalc-standardization (Standartlaştırma ve normalleşme)
+::: theorem thm:lcalc-standardization (Standartlaştırma ve normalleşme) {lean="none: the proof is long and is left to a later pass"}
 $M$'nin bir β-normal biçimi $N$ varsa, normal sıra $M$'den $N$'ye sonlu sayıda adımda ulaşır.
 :::
 

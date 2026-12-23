@@ -1,7 +1,7 @@
 ---
 title: Dışbükey fonksiyonlar ve gradyan inişi
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "7ccd7c87"
+source_hash: "239cfe26"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \m
 Birincisini $1 - t$ ile, ikincisini $t$ ile çarpın ve toplayın. $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$ olduğundan sonuç $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$ olur.
 :::
 
-::: proposition prop:ext-convex-hessian (Dışbükeylik ve Hesse matrisi)
+::: proposition prop:ext-convex-hessian (Dışbükeylik ve Hesse matrisi) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 $C \subseteq \mathbb{R}^n$ açık ve dışbükey olsun ve $f \colon C \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun.
 
 1. $f$ fonksiyonu, ancak ve ancak her $\mathbf{x} \in C$ için $H_f(\mathbf{x})$ pozitif yarı tanımlıysa dışbükeydir.

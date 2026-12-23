@@ -1,7 +1,7 @@
 ---
 title: Seyrek matrisler ve dolgu
 source: content/C1-numerical-analysis/07-direct-methods/06-dls-sparse.md
-source_hash: "e1399dbc"
+source_hash: "9eb43050"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Karşı örnek: pivotlamasız bir bant matrisin dolgusu yalnızca bandın içind
 
 Pozitif tanımlı bir matris gibi, sıfırdan farklı elemanlarının deseni simetrik olan bir matris için dolgu en iyi bir çizge üzerinde görülür. $G(A)$ çizgesinin köşeleri $1, \dots, n$'dir ve $i \ne j$ ve $a_{ij} \ne 0$ olduğunda $\{i, j\}$ ayrıtı vardır.
 
-::: proposition prop:dls-graph-elimination (Çizge üzerinde yok etme)
+::: proposition prop:dls-graph-elimination (Çizge üzerinde yok etme) {lean="none: the statement uses the assumption that no numbers cancel exactly, which is not a property of the matrix alone"}
 $A$'nın deseni simetrik olsun ve önce $k$ bilinmeyeni yok edilsin. Sayılar tam olarak sadeleşmedikçe, kalan bloğun çizgesi $G(A)$'dan $k$ köşesi silinip $k$'nin herhangi iki komşusu bir ayrıtla birleştirilerek elde edilir. Yeni ayrıtlar adımın dolgusudur.
 :::
 

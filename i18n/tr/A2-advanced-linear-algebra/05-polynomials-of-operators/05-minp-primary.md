@@ -1,7 +1,7 @@
 ---
 title: Birincil ayrışım
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/05-minp-primary.md
-source_hash: "6cbfbb28"
+source_hash: "83405fc9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $T$'yi özdeşliğin içine koyun: $s(T) p(T) + t(T) q(T) = I$. $E = (tq)(T)$ ve
 ::: lean lem:minp-coprime-kernels
 :::
 
-::: theorem thm:minp-primary-decomposition (Birincil ayrışım)
+::: theorem thm:minp-primary-decomposition (Birincil ayrışım) {lean="none: Mathlib has the direct sum of the generalized eigenspaces, but not the primary decomposition for irreducible factors of the minimal polynomial with its projections as polynomials in T"}
 $m_T = p_1^{e_1} \cdots p_k^{e_k}$ olsun; burada $p_i$ birbirinden farklı monik indirgenemez polinomlardır. $V_i = \ker p_i(T)^{e_i}$ olsun. O zaman:
 
 1. $V = V_1 \oplus \dots \oplus V_k$ ve her $V_i$, $T$ altında değişmezdir;

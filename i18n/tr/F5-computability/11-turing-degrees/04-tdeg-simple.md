@@ -1,7 +1,7 @@
 ---
 title: Basit kümeler
 source: content/F5-computability/11-turing-degrees/04-tdeg-simple.md
-source_hash: "184e82b8"
+source_hash: "9607ec00"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ for x := 2*e + 1; x < s; x++ {
 }
 ```
 
-::: theorem thm:tdeg-post-simple (Post)
+::: theorem thm:tdeg-post-simple (Post) {lean="none: the proof is long and is left to a later pass"}
 @alg:tdeg-simple ile kurulan ve bütün aşamalar boyunca çalıştırılan $S$ kümesi basittir.
 :::
 
@@ -44,7 +44,7 @@ $S$ h.s.'dir: aşamalar bir hesaplamadır ve $S$, bu hesaplamanın içine koydu�
 `Simple` fonksiyonunun $40$ aşamalık bir çalışması. $e$ satırı, $W_e$'nin $16$'nın altındaki elemanlarını işaretler ve çubuk $2e$'yi işaretler. Daire içindeki sayı, $e$'nin $S$'ye koyduğu elemandır ve aşaması yanında yazılıdır. Burada $S = \{ 1, 6, 9 \}$ olur.
 :::
 
-::: proposition prop:tdeg-simple-not-creative (Basit kümeler yaratıcı değildir)
+::: proposition prop:tdeg-simple-not-creative (Basit kümeler yaratıcı değildir) {lean="none: the proof is long and is left to a later pass"}
 Üretken bir kümenin sonsuz bir h.s. alt kümesi vardır. Bu yüzden basit bir küme yaratıcı değildir ve @thm:tdeg-myhill-creative gereğince m-tam değildir: $K \not\le_m S$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Kalıcılık ve değişmez dağılımlar"
 source: content/P4-stochastic-processes/06-chains-queues/05-ctq-invariant.md
-source_hash: "f6d5fc6f"
+source_hash: "79eeae55"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Zincirin bir duruma geri gelip gelmediğine sıçrama zinciri karar verir. Bir d
 
 Bir $x$ durumu, $\mathbb{P}_x$ altında $\{t : X_t = x\}$ zamanlar kümesi hemen hemen kesin olarak sınırsızsa minimal zincir için kalıcı, bu küme hemen hemen kesin olarak sınırlıysa geçicidir.
 
-::: proposition prop:ctq-recurrence (Sıçrama zinciriyle kalıcılık)
+::: proposition prop:ctq-recurrence (Sıçrama zinciriyle kalıcılık) {lean="none: the proof rests on recurrence theory for chains and on the Markov property of the minimal chain, which are not in Lean yet"}
 Her durum ya kalıcı ya geçicidir ve türü, minimal zincir ve sıçrama zinciri için aynıdır. Bütün durumlar aynı türdendir. Bütün $x$'ler için
 $$ \int_0^\infty P_t(x, x) \, dt = \frac{1}{q(x)} \sum_{n=0}^{\infty} \Pi^n(x, x) , $$ {#eq:ctq-green}
 ve $x$ ancak ve ancak bu değer sonsuz ise kalıcıdır. Kalıcı bir zincir patlamaz. Ayrıca bütün $x, y \in S$ ve bütün $t > 0$ için $P_t(x, y) > 0$'dır.
@@ -30,7 +30,7 @@ Bir $\pi$ dağılımı için $\pi Q = 0$ denklemi, her $y$ için $y$'ye giren ak
 $$ \sum_{x \ne y} \pi(x) q(x, y) = \pi(y) q(y) . $$ {#eq:ctq-balance}
 $\nu(x) = \pi(x) q(x)$ cinsinden bu, $\nu \Pi = \nu$'dür. Demek ki $\pi Q = 0$ ancak ve ancak $\nu$ sıçrama zincirinin bir değişmez ölçüsü ise geçerlidir. $\nu$ ölçüsü sıçramaları sayar, $\pi$ ise her ziyareti ortalama uzunluğu olan $1/q(x)$ ile ağırlıklandırır.
 
-::: theorem thm:ctq-invariant (Değişmez dağılımlar ve pozitif kalıcılık)
+::: theorem thm:ctq-invariant (Değişmez dağılımlar ve pozitif kalıcılık) {lean="none: the proof rests on the Markov property of the minimal chain, which is not in Lean yet"}
 $Q$ indirgenemez ve patlamasız olsun. Aşağıdakiler denktir.
 
 1. En az bir durum pozitif kalıcıdır.

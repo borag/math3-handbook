@@ -1,7 +1,7 @@
 ---
 title: Tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "bfb2c865"
+source_hash: "8d3ebddb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{şu değerlerin her bi
 
 Böyle $p$ sayılarının en büyüğüne **yöntemin mertebesi** (order of a method) denir. Yerel hatadaki kuvvet $p + 1$'dir, yani mertebeden bir fazladır. Bunun nedeni, yaklaşık $(T - t_0)/h$ yerel hatanın toplanıp global hatayı oluşturmasıdır; global hatanın $h^{p}$ büyüklüğünde olacağını göreceğiz. Euler yönteminin mertebesi 1, Heun yönteminin mertebesi 2'dir.
 
-::: proposition prop:osm-consistent-order-one (Tutarlılık ve birinci mertebe)
+::: proposition prop:osm-consistent-order-one (Tutarlılık ve birinci mertebe) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and limits that are uniform in n, and it is long"}
 @eq:osm-ivp probleminin $y$ çözümünün $[t_0, T]$ üzerinde sınırlı bir ikinci türevi olsun ve her $t$, $z$ ve $h$ için $\lvert \Phi(t, z; h) - \Phi(t, z; 0) \rvert \le M h$ olsun. Yöntem tutarlıysa mertebesi en az 1'dir. Tersine, her başlangıç değerinden çıkan her çözüm için $h \to 0$ iken $\tau_{n + 1} / h \to 0$ ise ve bu yakınsama $n$'ye göre düzgünse yöntem tutarlıdır.
 :::
 

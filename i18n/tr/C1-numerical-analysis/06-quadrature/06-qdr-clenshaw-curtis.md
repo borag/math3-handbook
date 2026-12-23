@@ -1,7 +1,7 @@
 ---
 title: Clenshaw-Curtis kuadratürü
 source: content/C1-numerical-analysis/06-quadrature/06-qdr-clenshaw-curtis.md
-source_hash: "c5af8f7d"
+source_hash: "de7d38ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $c_k$ katsayıları, @prop:tgi-chebyshev-dct gereğince, uzunluğu $2n$ olan tek
 
 Ağırlıklar, @eq:bap-coeff-sum tanımda yerine konarak bulunur.
 
-::: proposition prop:qdr-clenshaw-curtis-weights (Clenshaw-Curtis ağırlıkları)
+::: proposition prop:qdr-clenshaw-curtis-weights (Clenshaw-Curtis ağırlıkları) {lean="none: the proof is long: sums of cosines from the Chebyshev series of the interpolant"}
 $n$ çift olsun. Clenshaw-Curtis kuralı $\sum_{j = 0}^{n} w_j f(x_j)$ biçimindedir ve ağırlıkları şunlardır:
 $$ w_j = \frac{\gamma_j}{n} \Bigl( 1 - \sum_{k = 1}^{n/2} \frac{b_k}{4k^{2} - 1} \cos \frac{2kj\pi}{n} \Bigr) , $$ {#eq:qdr-cc-weights}
 Burada $\gamma_0 = \gamma_n = 1$ ve diğer $j$ için $\gamma_j = 2$'dir. Ayrıca $k < n/2$ için $b_k = 2$ ve $b_{n/2} = 1$'dir. Bütün ağırlıklar pozitiftir.

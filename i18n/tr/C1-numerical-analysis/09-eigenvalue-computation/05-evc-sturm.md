@@ -1,7 +1,7 @@
 ---
 title: Simetrik üç köşegenli matrisler, Sturm dizileri ve Jacobi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/05-evc-sturm.md
-source_hash: "87436768"
+source_hash: "829861b9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ q_0 = 1 , \qquad q_1 = a_1 - x , \qquad q_i = (a_i - x) \, q_{i - 1} - b_{i -
 $$ d_1 = a_1 - x , \qquad d_i = a_i - x - \frac{b_{i - 1}^{2}}{d_{i - 1}} . $$
 Dizi $q_{i - 1}$ değerinden $q_i$ değerine geçerken ancak ve ancak $d_i < 0$ ise işaret değiştirir. Bu yüzden $\nu(x)$, negatif pivotların sayısıdır.
 
-::: theorem thm:evc-sturm-count (Sturm sayımı)
+::: theorem thm:evc-sturm-count (Sturm sayımı) {lean="none: the proof needs Cauchy interlacing for the leading submatrices, which Mathlib does not have"}
 $T$ gerçek simetrik üç köşegenli bir matris olsun. $x$ de $i = 1, \dots, n$ için $q_i(x) \ne 0$ olan bir gerçek sayı olsun. O zaman $\nu(x)$, $T$ matrisinin $x$'ten küçük özdeğerlerinin sayısıdır.
 :::
 
@@ -84,7 +84,7 @@ for p := 0; p < n-1; p++ {
 
 Sonraki bir dönme, öncekinin sıfırladığı elemanları yeniden sıfırdan farklı yapar; bu yüzden yöntem sonlu adımda bitmez. İlerlemenin ölçüsü $\operatorname{off}(A)$ değeridir, yani köşegen dışı kısmın Frobenius normudur.
 
-::: proposition prop:evc-jacobi-off (Bir Jacobi dönmesinin ilerlemesi)
+::: proposition prop:evc-jacobi-off (Bir Jacobi dönmesinin ilerlemesi) {lean="none: this library has no Jacobi rotation as a matrix yet, and the proof is a long computation"}
 $a_{pq}$ elemanını sıfırlayan bir dönme $\operatorname{off}(A')^{2} = \operatorname{off}(A)^{2} - 2 a_{pq}^{2}$ verir. $\lvert a_{pq} \rvert$, köşegen dışı elemanların mutlak değerlerinin en büyüğü ise
 $$ \operatorname{off}(A')^{2} \le \Bigl( 1 - \frac{2}{n (n - 1)} \Bigr) \operatorname{off}(A)^{2} . $$ {#eq:evc-jacobi-off}
 :::

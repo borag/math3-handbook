@@ -1,7 +1,7 @@
 ---
 title: "Toplam soy"
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "e73ef966"
+source_hash: "baf7e9b9"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $0 \le i \le n$ için $h_i = x_1 + \cdots + x_i$ ve $h_{n + i} = h_i - 1$ olsun;
 $x_i \ge -1$ koşulu gereklidir. $(-2, 1)$ sayılarının toplamı $-1$'dir. İki kaydırma da, $(-2, 1)$ ve $(1, -2)$, $-1$'e ilk kez $n = 2$'de ulaşır. İspatta $-2$'lik bir adım $-1$'in üzerinden atlayabilir, dolayısıyla “$n$'den önce hiç $-1$'de değil”, “$n$'den önce hiç $0$'ın altında değil” ile aynı değildir.
 :::
 
-::: proposition prop:brp-dwass (Dwass formülü)
+::: proposition prop:brp-dwass (Dwass formülü) {lean="none: the proof needs the coding of the tree by a walk, which is not in Lean yet"}
 Her yavru dağılımı ve her $n \ge 1$ için
 $$ \mathbb{P}(N = n) = \frac1n \, \mathbb{P}(S_n = n - 1) . $$
 :::
@@ -56,7 +56,7 @@ $$ \mathbb{P}(N = 2k + 1) = \frac{1}{2k + 1} \binom{2k + 1}{k} p^k (1 - p)^{k + 
 $\frac{1}{2k + 1} \binom{2k + 1}{k} = 1, 1, 2, 5, 14, \ldots$ çarpanı, büyük ve küçük çocuğun ayırt edildiği, $k$ çocuk çifti olan soy ağaçlarını sayar: böyle her ağacın olasılığı $p^k (1 - p)^{k+1}$'dir. $p = \frac34$ için ilk dört olasılık $0.2500$, $0.0469$, $0.0176$ ve $0.0082$'dir. $0.3227$ olan toplamları $q = \frac13$'e şimdiden yakındır: tükenen bir soy erken tükenir.
 :::
 
-::: corollary cor:brp-borel (Borel dağılımı)
+::: corollary cor:brp-borel (Borel dağılımı) {lean="none: the proof rests on the Dwass formula, which is not in Lean yet"}
 Ortalaması $m > 0$ olan Poisson yavrular için
 $$ \mathbb{P}(N = n) = e^{-mn} \, \frac{(mn)^{n-1}}{n!} , \qquad n = 1, 2, \ldots $$
 Bu sayıların toplamı $q$'dur ve $m \le 1$ için 1'dir. $m < 1$ için $N$'nin ortalaması $\frac{1}{1 - m}$'dir.

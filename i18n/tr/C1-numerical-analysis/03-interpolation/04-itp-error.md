@@ -1,7 +1,7 @@
 ---
 title: İnterpolasyonun hatası
 source: content/C1-numerical-analysis/03-interpolation/04-itp-error.md
-source_hash: "4b83b014"
+source_hash: "51610548"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $e^{x}$ fonksiyonunu $0, \frac{1}{4}, \frac{1}{2}, \frac{3}{4}, 1$ noktalarında
 
 ## Hata formülü
 
-::: theorem thm:itp-error (Polinom interpolasyonunun hatası)
+::: theorem thm:itp-error (Polinom interpolasyonunun hatası) {lean="none: the proof needs Rolle's theorem n + 1 times for the function of the error, and it is long"}
 $f \in C^{n + 1}[a, b]$ olsun, $x_0, \dots, x_n$ noktaları $[a, b]$ aralığının farklı noktaları olsun ve $p_n \in \mathcal{P}_n$ polinomu $f$'yi bu noktalarda interpole etsin. Her $x \in [a, b]$ için, $x$'i ve düğümleri içeren en küçük aralıkta öyle bir $\xi$ vardır ki
 $$ f(x) - p_n(x) = \frac{f^{(n + 1)}(\xi)}{(n + 1)!} \, \ell(x) . $$ {#eq:itp-error}
 :::
@@ -25,7 +25,7 @@ Birinci çarpan yalnızca $f$'ye bağlıdır, ikincisi yalnızca düğümlere ba
 
 ## Eşit aralıklı düğümler
 
-::: proposition prop:itp-ell-equispaced (Eşit aralıklı düğümlerin düğüm polinomu)
+::: proposition prop:itp-ell-equispaced (Eşit aralıklı düğümlerin düğüm polinomu) {lean="none: the proof is long: a count of the factors of the node polynomial on each subinterval"}
 $h = (b - a)/n$ olmak üzere $x_j = a + jh$, $j = 0, \dots, n$ düğümleri ve $x \in [a, b]$ için
 $$ \lvert \ell(x) \rvert \le \frac{n! \, h^{n + 1}}{4} . $$
 :::

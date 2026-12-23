@@ -1,7 +1,7 @@
 ---
 title: "Zincirler için merkezî limit teoremi"
 source: content/P4-stochastic-processes/07-renewal-theory/08-renw-chain-clt.md
-source_hash: "5370b237"
+source_hash: "9dd4c433"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Los Angeles'ta bir kışın 90 gününden yaklaşık 18'i yağışlıdır. Bağ�
 
 Şimdi $(X_k)$, sayılabilir bir $S$ kümesi üzerinde, indirgenemez, durağan dağılımı $\pi$ olan pozitif kalıcı bir Markov zinciri olsun. $f : S \to \mathbb{R}$ için $\pi(|f|) < \infty$ olsun ve $\bar f = f - \pi(f)$ olsun. @thm:cmc-ergodic gereğince $\bar f(X_k)$'nin ortalaması $0$'a yakınsar. Hata ne kadar büyüktür?
 
-::: theorem thm:renw-chain-clt (Markov zincirleri için merkezî limit teoremi)
+::: theorem thm:renw-chain-clt (Markov zincirleri için merkezî limit teoremi) {lean="none: the proof rests on the fact that the excursions of a chain are independent and identically distributed, which is not in Lean yet"}
 Bir $x$ durumu için
 $$ s^2 = \mathbb{E}_x\Big[ \Big( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Big)^2 \Big] < \infty . $$ {#eq:renw-block-variance}
 olduğunu varsayın. O zaman her başlangıç dağılımı için $n \to \infty$ iken

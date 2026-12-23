@@ -1,7 +1,7 @@
 ---
 title: "Değişim ve stokastik integraller"
 source: content/P4-stochastic-processes/11-brownian-paths/08-bpth-variation.md
-source_hash: "e8b6daad"
+source_hash: "66fd5735"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 P3, hemen hemen kesin olarak yolun her aralık üzerinde toplam değişiminin sonsuz olduğunu ispatlar (@prop:brown-unbounded-variation). Adımların bağımsızlığıyla toplamların kesin büyümesini elde ederiz. $t \ge 0$ için şu olsun:
 $$ V_n(t) = \sum_{1 \le k \le 2^n t} \big\lvert B_{k 2^{-n}} - B_{(k-1) 2^{-n}} \big\rvert . $$
 
-::: proposition prop:bpth-infinite-variation (Değişim toplamlarının büyümesi)
+::: proposition prop:bpth-infinite-variation (Değişim toplamlarının büyümesi) {lean="none: the limit of the variation sums needs the strong law along dyadic levels, a long argument that is not in Lean yet"}
 Hemen hemen kesin olarak
 $$ 2^{-n/2} \, V_n(t) \to \sqrt{\tfrac{2}{\pi}} \; t \qquad \text{şu değerlerin her biri için: } t \ge 0 . $$
 Özel olarak hemen hemen kesin olarak yolun, uzunluğu pozitif olan her aralık üzerinde toplam değişimi sonsuzdur.

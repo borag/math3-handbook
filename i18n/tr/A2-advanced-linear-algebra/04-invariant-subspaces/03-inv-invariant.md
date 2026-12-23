@@ -1,7 +1,7 @@
 ---
 title: Değişmez alt uzaylar
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "be00cfef"
+source_hash: "dd291c40"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Doğru, ancak ve ancak $Tv$, $\operatorname{span}(v)$ içinde olduğunda, yani b
 
 Özvektör olmayan bir $v$ vektörü kendi doğrusundan çıkar. O zaman $v$'yi içeren her değişmez alt uzay $Tv$'yi, sonra $T^2 v$'yi içerir ve bu böyle devam eder. Sıradaki önerme bu özellikteki en küçük alt uzayı bulur.
 
-::: proposition prop:inv-smallest-invariant (Bir vektörün değişmez alt uzayı)
+::: proposition prop:inv-smallest-invariant (Bir vektörün değişmez alt uzayı) {lean="none: this library has not stated it yet: the proof needs the first index d of a linear dependence among the vectors T to the j of v"}
 $V$ sonlu boyutlu olsun, $v \neq 0$ olsun ve $d$, $T^d v$'nin $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$ içinde olduğu ilk indeks olsun. O zaman $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$, $T$ altında değişmezdir, boyutu $d$'dir ve $T$'nin $v$'yi içeren her değişmez alt uzayının içinde yer alır.
 :::
 

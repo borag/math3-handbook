@@ -1,7 +1,7 @@
 ---
 title: "Terimler"
 source: content/F5-computability/05-lambda-calculus/01-lcalc-terms.md
-source_hash: "033eb4a1"
+source_hash: "e1aea734"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $M$ içindeki $x$'in serbest bulunuşları yerine $N$ konmasıyla elde edilen $M
 $$ x[N/x] = N, \quad y[N/x] = y, \quad (P Q)[N/x] = P[N/x]\, Q[N/x], \quad (\lambda y.\, P)[N/x] = \lambda y.\, P[N/x], $$ {#eq:lcalc-subst}
 burada $y \ne x$ olur. Son durumda $y$, yeniden adlandırarak $\operatorname{FV}(N) \cup \{ x \}$ dışından seçilir. Böylece $(\lambda y.\, x)[y/x] = \lambda y'.\, y$ olur. de Bruijn indisleriyle yeniden adlandırmaya gerek kalmaz.
 
-::: proposition prop:lcalc-substitution (Yerine koyma lemması)
+::: proposition prop:lcalc-substitution (Yerine koyma lemması) {lean="none: the proof is long and is left to a later pass"}
 $x \ne y$ ve $x \notin \operatorname{FV}(P)$ olsun. O zaman
 $$ M[N/x][P/y] = M[P/y]\, [\, N[P/y]/x \,]. $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Dual taban
 source: content/A2-advanced-linear-algebra/03-duality/02-dual-basis.md
-source_hash: "4df25ce8"
+source_hash: "969d7873"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ $\varphi_1$'in $b_1$ tarafından belirlendiğini düşünmek doğaldır. Ama öy
 
 $F^{n \times n}$ uzayının, $(i, j)$ yerinde 1, başka yerlerde 0 olan $E_{ij}$ matris birimlerinden oluşan bir tabanı vardır. @thm:dual-basis gereğince dual taban, $X \mapsto x_{ij}$ eleman fonksiyonellerinden oluşur. Yani $F^{n \times n}$ üzerindeki her fonksiyonel $f(X) = \sum_{i, j} f(E_{ij}) \, x_{ij}$ biçimindedir. $E_{ij} E_{kl} = \delta_{jk} E_{il}$ çarpım kuralı da izi belirler.
 
-::: proposition prop:dual-trace-unique (İz, f(XY) = f(YX) koşulunu sağlayan tek fonksiyoneldir)
+::: proposition prop:dual-trace-unique (İz, f(XY) = f(YX) koşulunu sağlayan tek fonksiyoneldir) {lean="none: Mathlib has the trace, but not this property that fixes it up to a scalar; the proof is a computation with the matrix units"}
 $f$, bütün $X$ ve $Y$ matrisleri için $f(XY) = f(YX)$ olan, $F^{n \times n}$ üzerinde bir fonksiyonel olsun. O zaman bir $c$ skaleri için $f = c \operatorname{tr}$ olur.
 :::
 

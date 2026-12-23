@@ -1,7 +1,7 @@
 ---
 title: $C^k$ ve $C^\infty$ sınıfları
 source: content/N2-multivariable-calculus/06-higher-derivatives/03-hder-classes.md
-source_hash: "8b44d7a7"
+source_hash: "af77162e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Burada $\partial_q g_l$, $V$ üzerinde $C^{k-1}$ sınıfındadır ve $\mathbf{f}
 
 $C^k$ sınıfındaki fonksiyonlarda türev alma sırası, $k$'ye kadar her mertebede önemli değildir.
 
-::: proposition prop:hder-order-free (Kısmi türevlerin sırası)
+::: proposition prop:hder-order-free (Kısmi türevlerin sırası) {lean="none: Mathlib has the symmetry of second derivatives, but not the result for partial derivatives of higher order"}
 $f$, $k \ge 2$ olmak üzere açık bir $U \subseteq \mathbb{R}^n$ kümesi üzerinde $C^k$ sınıfında olsun. O zaman $m \le k$ mertebeli bir $\partial_{i_m} \cdots \partial_{i_1} f$ kısmi türevi, yalnızca $1, \dots, n$ indislerinin her birinin $i_1, \dots, i_m$ arasında kaç kez geçtiğine bağlıdır. İndislerin sırasına bağlı değildir.
 :::
 

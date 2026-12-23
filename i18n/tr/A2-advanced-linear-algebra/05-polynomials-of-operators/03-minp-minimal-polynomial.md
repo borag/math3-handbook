@@ -1,7 +1,7 @@
 ---
 title: Minimal polinom
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/03-minp-minimal-polynomial.md
-source_hash: "a4b97bd5"
+source_hash: "e318c072"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Bu polinom için $m_{T,v}(T) v = 0$ olur. @lem:minp-killing sonucunun argümanı
 $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$ için $v = (1, 1, 0)$ vektörünün Krylov dizisi. $v$, $Av = (3, 2, 0)$ ve $A^2 v = (8, 4, 0)$ vektörleri $z = 0$ düzleminde yer alır ve $A^2 v = 4Av - 4v$ olur. Böylece $m_{A,v} = (x - 2)^2$ bulunur.
 :::
 
-::: proposition prop:minp-lcm (Vektörlerden minimal polinom)
+::: proposition prop:minp-lcm (Vektörlerden minimal polinom) {lean="none: Mathlib has the minimal polynomial and the least common multiple, but not the minimal polynomial as the least common multiple of the local minimal polynomials of a basis"}
 $v_1, \dots, v_n$, $V$'nin bir tabanı ise $m_T$, $m_{T,v_1}, \dots, m_{T,v_n}$ polinomlarının en küçük ortak katıdır: hepsinin böldüğü, derecesi en küçük monik polinom.
 :::
 

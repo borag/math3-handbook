@@ -1,7 +1,7 @@
 ---
 title: Makrolar ve akış şemaları
 source: content/F5-computability/01-register-machines/04-rgm-macros.md
-source_hash: "13f01e93"
+source_hash: "2556645f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Açılımın kendisi, çıktısı bir program olan bir algoritmadır. Her satır
 
 Paketin `ExpandK` fonksiyonu, girdi sayısı verildiğinde bunu gerçekleştirir. 3. adımın blokları için `clearBlock`, `copyBlock` ve `callBlock` kullanılır. `Expand`, adı anılan yazmaçların ötesinde girdi olmayan durumdur.
 
-::: proposition prop:rgm-macro (Makrolar)
+::: proposition prop:rgm-macro (Makrolar) {lean="none: this library has no programs with macros yet"}
 1. Her $M$ makro programı için, @alg:rgm-expand algoritmasının $\operatorname{Expand}(M)$ programı, $M$'nin yazmaçları üzerinde aynı çalışmaları yapar. Her girdide ancak ve ancak $M$ duruyorsa durur. O zaman $M$'nin adını andığı yazmaçlar her iki program için de aynı sayıları tutar.
 2. Bu yüzden bir makro programla hesaplanan her kısmi fonksiyon hesaplanabilirdir. Özellikle $f \colon \mathbb{N}^j \rightharpoonup \mathbb{N}$ ve $g_1, \dots, g_j \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ hesaplanabilirse $x \mapsto f(g_1(x), \dots, g_j(x))$ bileşkesi de hesaplanabilirdir. Bu bileşke, tüm $g_i(x)$ tanımlı olduğunda ve $f$, değerlerinin demetinde tanımlı olduğunda $x$'te tanımlıdır.
 :::

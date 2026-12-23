@@ -1,7 +1,7 @@
 ---
 title: "Özyinelemeli fonksiyonlar hesaplanabilirdir"
 source: content/F5-computability/04-partial-recursive/03-murec-to-machines.md
-source_hash: "0f7539e8"
+source_hash: "653fbcdd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ func Compile(t *Term) regm.Program {
 
 Algoritmanın 2. adımındaki yeni yazmaçlar, $M$ daha az yazmaç adlandırsa bile $R_k$ yazmacından sonra gelmelidir. $\operatorname{proj}^3_2$ için $\mathrm{copy}(2, 0)$, $\mathrm{halt}$ programı yalnızca $R_0$ ve $R_2$ yazmaçlarını adlandırır. Açılımı, hiç artırılmayan yazmaç olarak $z = R_3$ yazmacını alsaydı, üçüncü argüman $z$ içine düşerdi ve “gidin” adımı başarısız olurdu. `regm` paketindeki `ExpandK` fonksiyonu argüman sayısını hesaba katar.
 
-::: theorem thm:murec-recursive-computable (Kısmi özyinelemeli fonksiyonlar hesaplanabilirdir)
+::: theorem thm:murec-recursive-computable (Kısmi özyinelemeli fonksiyonlar hesaplanabilirdir) {lean="none: the proof needs register programs for minimization and composition, which this library has not stated yet"}
 Her kısmi özyinelemeli fonksiyon, @def:rgm-computable anlamında hesaplanabilirdir. @alg:murec-compile programı onu hesaplar.
 :::
 

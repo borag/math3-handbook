@@ -1,7 +1,7 @@
 ---
 title: Sonuçlar
 source: content/F5-computability/06-halting-problem/05-halt-consequences.md
-source_hash: "5b3c92f8"
+source_hash: "89007239"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $P_e$ programının $e$ üzerindeki çalışma süresi, tanım kümesi $K$ olan 
 
 Bölüm 2, Radó'nun $\Sigma(n)$ fonksiyonunu tanımladı: $n$ durumlu bir makinenin durduğunda boş şeritte bıraktığı en çok $1$ sayısı (@def:turm-busy-beaver). Bölüm 2'deki arama yalnızca alt sınırlar verir ve Lin bunların $n = 3$ için kesin olduğunu ispatladı. Bir arama bundan fazlasını yapamaz, çünkü geç duran bir makineyi hiç durmayan bir makineden ayıramaz. Sıradaki teorem hiçbir yöntemin bunu yapamayacağını söyler.
 
-::: theorem thm:halt-busy-beaver (Radó)
+::: theorem thm:halt-busy-beaver (Radó) {lean="none: this library has no busy beaver function yet"}
 Her tam hesaplanabilir $f \colon \mathbb{N} \to \mathbb{N}$ fonksiyonu için, her $n \ge n_0$ olduğunda $\Sigma(n) > f(n)$ olacak biçimde bir $n_0$ vardır. Özellikle $\Sigma$ hesaplanabilir değildir, $S$ de değildir.
 :::
 

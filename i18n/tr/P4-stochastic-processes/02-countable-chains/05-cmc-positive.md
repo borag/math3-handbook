@@ -1,7 +1,7 @@
 ---
 title: "Pozitif ve sıfır kalıcılık"
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "40c2cba8"
+source_hash: "ecfa8897"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Kalıcı bir $x$ durumuna, $m_x = \mathbb{E}_x[\tau_x^+] = \infty$ ise **sıfır
 
 @eq:cmc-visit-fraction gereğince sıfır kalıcı bir durum sonsuz kez, ama $0$'a yakınsayan bir hızla ziyaret edilir. Bu kısmın teoremi pozitif kalıcılığı durağan dağılımlara bağlar.
 
-::: theorem thm:cmc-positive-recurrence (Durağan dağılımlar ve pozitif kalıcılık)
+::: theorem thm:cmc-positive-recurrence (Durağan dağılımlar ve pozitif kalıcılık) {lean="none: the proof needs recurrence theory and the strong Markov property for chains, which Mathlib does not have"}
 $P$ indirgenemez olsun. Aşağıdakiler denktir.
 
 1. En az bir durum pozitif kalıcıdır.

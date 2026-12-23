@@ -1,7 +1,7 @@
 ---
 title: Peano çekirdeği
 source: content/C1-numerical-analysis/06-quadrature/03-qdr-peano.md
-source_hash: "a8e2d635"
+source_hash: "a168befa"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Burada $E$, $(x - t)_+^{m}$ üzerine $x$'in fonksiyonu olarak etki eder.
 ::: lean def:qdr-peano-kernel
 :::
 
-::: theorem thm:qdr-peano (Peano çekirdeği teoremi)
+::: theorem thm:qdr-peano (Peano çekirdeği teoremi) {lean="none: the proof needs the Peano kernel of a rule and Taylor's theorem with the integral remainder, and it is long"}
 $E$, düğümleri $[a, b]$ içinde olan ve kesinlik derecesi en az $m$ olan bir kuralın $[a, b]$ üzerindeki hatası olsun ve $f \in C^{m + 1}[a, b]$ olsun. O zaman
 $$ E(f) = \int_a^b K(t) \, f^{(m + 1)}(t) \, dt . $$ {#eq:qdr-peano}
 $K$, $[a, b]$ üzerinde işaret değiştirmiyorsa, öyle bir $\xi \in [a, b]$ vardır ki

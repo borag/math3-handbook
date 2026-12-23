@@ -1,14 +1,14 @@
 ---
 title: Genelleştirilmiş özuzay ayrışımı
 source: content/A2-advanced-linear-algebra/06-jordan-form/02-jor-decomposition.md
-source_hash: "962e3500"
+source_hash: "e11bb758"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bir operatör, özuzayları uzayı doldurduğunda köşegenleştirilebilirdir. Genel olarak özuzaylar uzayı doldurmaz, ama karakteristik polinom $1$. dereceden çarpanlara parçalandığı anda genelleştirilmiş özuzaylar doldurur. $\mathbb{C}$ üzerinde cebirin temel teoremi gereğince polinom her zaman parçalanır.
 
-::: theorem thm:jor-decomposition (Genelleştirilmiş özuzay ayrışımı)
+::: theorem thm:jor-decomposition (Genelleştirilmiş özuzay ayrışımı) {lean="none: Mathlib has the direct sum of the generalized eigenspaces, but not their dimensions a_i or the characteristic polynomials of the restrictions"}
 $T$'nin karakteristik polinomu $F$ üzerinde parçalansın:
 $$ \chi_T = (x - \lambda_1)^{a_1} \cdots (x - \lambda_k)^{a_k}, $$
 burada $\lambda_1, \dots, \lambda_k$ birbirinden farklıdır. O zaman şu ayrışım vardır:

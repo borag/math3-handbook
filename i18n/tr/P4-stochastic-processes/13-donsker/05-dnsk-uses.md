@@ -1,7 +1,7 @@
 ---
 title: "Maksimum ve arksinüs yasaları"
 source: content/P4-stochastic-processes/13-donsker/05-dnsk-uses.md
-source_hash: "3edc0de6"
+source_hash: "8a46c6ec"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Maksimum
 
-::: proposition prop:dnsk-maximum (Bir yürüyüşün maksimumu)
+::: proposition prop:dnsk-maximum (Bir yürüyüşün maksimumu) {lean="none: the proof rests on limits of functionals of the walk and on the law of the maximum of Brownian motion, which are not in Lean yet"}
 Adımlar, ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bağımsız ve aynı dağılımlı değişkenler olsun. O zaman $\max_{0 \le k \le n} S_k / (\sigma \sqrt n)$ dağılımda $\lvert B_1 \rvert$'e yakınsar. Demek ki her bir $a \ge 0$ için
 $$ \mathbb{P}\big(\max_{0 \le k \le n} S_k \le a \sigma \sqrt n\big) \to 2 \Phi(a) - 1 , $$
 olur; burada $\Phi$, $N(0, 1)$'in dağılım fonksiyonudur.
@@ -46,7 +46,7 @@ Adımları $E - 1$ olan, $6$ numpy tohumuyla simüle edilmiş $20000$ yürüyü�
 
 Yürüyüş ne kadar süre $0$'ın üstündedir? @ex:dnsk-functionals örneğindeki gibi $A(x) = \lambda\{t \in [0, 1] : x(t) > 0\}$ olsun. Basit yürüyüş için sayabiliriz. $u_{2k} = \binom{2k}{k} 2^{-2k}$, basit yürüyüşün $2k$ anında $0$'da olma olasılığı olsun.
 
-::: lemma lem:dnsk-simple-walk (Basit yürüyüşün sıfırın üstünde geçirdiği zaman)
+::: lemma lem:dnsk-simple-walk (Basit yürüyüşün sıfırın üstünde geçirdiği zaman) {lean="none: the discrete arcsine law needs a long combinatorial proof that is not in Lean yet"}
 Adımlar, her biri $\frac12$ olasılıkla, $\pm 1$ olsun. $0 \le k \le n$ için şu geçerlidir:
 $$ \mathbb{P}\big(A(\widetilde{W}_{2n}) = \tfrac kn\big) = u_{2k} \, u_{2n - 2k} . $$ {#eq:dnsk-discrete-arcsine}
 :::
@@ -61,7 +61,7 @@ $$ b_{k,n} = \frac12 \sum_{r=1}^k f_{2r} \, b_{k-r, n-r} + \frac12 \sum_{r=1}^{n
 $2k \ge 2$ anında $0$'da olan bir yürüyüşün bir ilk dönüşü olmuştur, dolayısıyla $\sum_{r=1}^k f_{2r} u_{2k-2r} = u_{2k}$ olur. Aynısı $n - k$ için de geçerlidir. Demek ki iki terim de $\frac12 u_{2k} u_{2n-2k}$'dir.
 :::
 
-::: proposition prop:dnsk-arcsine (Arksinüs yasaları)
+::: proposition prop:dnsk-arcsine (Arksinüs yasaları) {lean="none: the proof rests on limits of functionals of the walk, which are not in Lean yet"}
 1. Bir Brown hareketinin $1$ anına kadar $0$'ın üstünde geçirdiği $A(B)$ zamanının dağılımı arksinüs yasasıdır.
 2. Adımlar, ortalaması $0$ ve varyansı $(0, \infty)$'da olan bağımsız ve aynı dağılımlı değişkenler olsun. $N_n$, $S_k > 0$ olan $k \in \{1, \ldots, n\}$'lerin sayısı, $L_n$ ise $S_{k-1} S_k \le 0$ olan en büyük $k \in \{1, \ldots, n\}$ olsun. O zaman $A(\widetilde{W}_n)$, $N_n / n$ ve $L_n / n$ dağılımda arksinüs yasasına yakınsar.
 :::

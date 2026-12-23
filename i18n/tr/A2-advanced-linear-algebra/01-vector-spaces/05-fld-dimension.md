@@ -1,7 +1,7 @@
 ---
 title: Boyut
 source: content/A2-advanced-linear-algebra/01-vector-spaces/05-fld-dimension.md
-source_hash: "08ae7e6a"
+source_hash: "755fafa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $[0, 1]$ içindeki, $a$ ve $b$ tam sayı ve $|b| \le 1$, $3$, $8$ ve $20$ olmak 
 
 $q$ elemanlı bir $\mathbb{F}_q$ cismi üzerinde $\mathbb{F}_q^n$ uzayı sonludur ve $q^n$ vektörü vardır; alt uzaylarını sayabiliriz. $\mathbb{F}_3$ üzerindeki düzlemin doğruları ilk örnekti: $\mathbb{F}_3^2$'nin 1 boyutlu 4 alt uzayı vardır.
 
-::: proposition prop:fld-count-subspaces (Alt uzayların sayısı)
+::: proposition prop:fld-count-subspaces (Alt uzayların sayısı) {lean="none: Mathlib has no count of the subspaces of a given dimension of a finite vector space, the Gaussian binomial coefficient"}
 $q$, sonlu bir $F$ cisminin eleman sayısı olsun. $F^n$ içindeki $k$ boyutlu alt uzayların sayısı şudur:
 $$ \binom{n}{k}_{q} = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k - 1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k - 1})} . $$ {#eq:fld-gaussian-binomial}
 :::

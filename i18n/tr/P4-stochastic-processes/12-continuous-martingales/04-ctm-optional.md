@@ -1,14 +1,14 @@
 ---
 title: "İsteğe bağlı durdurma"
 source: content/P4-stochastic-processes/12-continuous-martingales/04-ctm-optional.md
-source_hash: "7965bdcf"
+source_hash: "e8500ee6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Ayrık zamanda, iki sınırlı durma zamanında durdurulan bir martingal hâlâ bir martingaldir (@thm:mart-optional-stopping). @lem:ctm-dyadic içindeki yaklaştırma bunu sürekli zamana taşır.
 
-::: theorem thm:ctm-optional-stopping (İsteğe bağlı durdurma)
+::: theorem thm:ctm-optional-stopping (İsteğe bağlı durdurma) {lean="none: the proof needs the limit of the dyadic stopping times and uniform integrability, a long argument that is not in Lean yet"}
 $M$ bir martingal olsun, bütün yolları sağdan sürekli olsun ve $\sigma \le \tau \le N$, $(\mathcal{F}_{t+})$ için durma zamanları olsun; burada $N$ bir sabittir. O zaman $M_\sigma$ ve $M_\tau$ integrallenebilirdir ve hemen hemen kesin olarak $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ olur. $\sigma$, $(\mathcal{F}_t)$ için bir durma zamanıysa ayrıca hemen hemen kesin olarak $\mathbb{E}[M_\tau \mid \mathcal{F}_\sigma] = M_\sigma$ olur.
 :::
 
@@ -20,7 +20,7 @@ Demek ki $(M_{\tau_n})$ ve $(M_{\sigma_n})$, @prop:mconv-cexp-ui gereğince düz
 
 $N$ sınırı kaldırılamaz. $\tau = \inf\{t : B_t = 1\}$ için $B_\tau = 1$'dir, ama $\mathbb{E}[B_0] = 0$'dır. Aşağıdaki sonuç en çok kullandığımız biçimdir.
 
-::: corollary cor:ctm-unbounded (Sınırı olmayan bir durma zamanı)
+::: corollary cor:ctm-unbounded (Sınırı olmayan bir durma zamanı) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 $M$ bir martingal olsun, bütün yolları sağdan sürekli olsun ve $\tau$, $(\mathcal{F}_{t+})$ için bir durma zamanı olsun. O zaman her $t \ge 0$ için $\mathbb{E}[M_{\tau \wedge t}] = \mathbb{E}[M_0]$ olur. Hemen hemen kesin olarak $\tau < \infty$ ise ve $(M_{\tau \wedge t})_{t \ge 0}$ ailesi düzgün integrallenebilirse, örneğin sınırlıysa, $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$ olur.
 :::
 
@@ -32,7 +32,7 @@ Teoremi $0 \le \tau \wedge t \le t$ için kullanın. $t \to \infty$ iken hemen h
 
 $\mu = 0$ için $B_t$ martingali çıkış olasılığını, $B_t^2 - t$ ise ortalama süreyi verir (@prop:brown-exit). Sürüklenme varken birinci görevi üstel martingal, ikincisini $B_t$ üstlenir.
 
-::: proposition prop:ctm-wald (Sürüklenmeli Brown hareketinin çıkışı)
+::: proposition prop:ctm-wald (Sürüklenmeli Brown hareketinin çıkışı) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 $a, b > 0$ ve $\mu \ne 0$ olsun ve $X$ ile $\tau$, @eq:ctm-opening içindeki gibi olsun. O zaman $\mathbb{E}[\tau] < \infty$ olur ve şunlar geçerlidir:
 $$ \mathbb{P}(X_\tau = a) = \frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}} , \qquad \mathbb{E}[\tau] = \frac{(a + b) \, \mathbb{P}(X_\tau = a) - b}{\mu} . $$ {#eq:ctm-drift-exit}
 $\mu \to 0$ iken iki değer $\frac{b}{a+b}$'ye ve $ab$'ye yakınsar.

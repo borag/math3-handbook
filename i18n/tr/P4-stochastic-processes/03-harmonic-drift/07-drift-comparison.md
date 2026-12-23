@@ -1,14 +1,14 @@
 ---
 title: "Sürüklenme ile momentler"
 source: content/P4-stochastic-processes/03-harmonic-drift/07-drift-comparison.md
-source_hash: "2f13b75d"
+source_hash: "d381bd39"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Pozitif kalıcılık, $\rho < 1$ için kuyruğun bir $\pi$ durağan dağılımı olduğunu söyler. $\pi$ altında sıra ortalama ne kadar uzundur? $\varepsilon$ sabiti yerine bir $g$ fonksiyonu olan bir sürüklenme koşulu böyle soruları yanıtlar.
 
-::: theorem thm:drift-comparison (Karşılaştırma teoremi)
+::: theorem thm:drift-comparison (Karşılaştırma teoremi) {lean="none: the proof needs the Cesàro limits from the ergodic theorem for Markov chains, which is not in Lean yet"}
 $P$ indirgenemez ve pozitif kalıcı, durağan dağılımı $\pi$ olsun. $V, g, s : S \to [0, \infty)$ olsun, $s$ sınırlı olsun ve şunu varsayın:
 $$ PV \le V - g + s \quad \text{şurada: } S . $$ {#eq:drift-comparison}
 O zaman $\pi(g) \le \pi(s)$'dir. Özel olarak, bir $F \subseteq S$ kümesi ve bir $b \ge 0$ sayısı için $PV \le V - g + b \mathbf{1}_F$ ise $\pi(g) \le b \, \pi(F)$'dir.
@@ -42,7 +42,7 @@ $V \ge 1$ fonksiyonu, $0 < \lambda < 1$ ile, bir $F$ kümesinin dışında $PV \
 $$ \mathbb{E}_x\big[\lambda^{-\tau_F}\big] \le V(x) , \qquad \text{dolayısıyla} \quad \mathbb{P}_x(\tau_F \ge n) \le V(x) \lambda^n . $$ {#eq:drift-exponential-moment}
 Demek ki $F$'ye ulaşma zamanının kuyruk olasılıkları üsteldir. Sürüklenme bu türden ise zincir durağan dağılımına da geometrik bir hızla yakınsar.
 
-::: proposition prop:drift-geometric (Geometrik sürüklenme, ispatsız)
+::: proposition prop:drift-geometric (Geometrik sürüklenme, ispatsız) {lean="none: the geometric ergodic theorem is not in Mathlib"}
 $P$ indirgenemez ve aperiyodik olsun. $F$ sonlu, $V : S \to [1, \infty)$, $0 < \lambda < 1$ ve $b < \infty$ olsun ve şu sağlansın:
 $$ PV \le \lambda V + b \mathbf{1}_F \quad \text{şurada: } S . $$ {#eq:drift-geometric}
 O zaman $P$ pozitif kalıcıdır ve şu koşulu sağlayan $C < \infty$ ve $r < 1$ sabitleri vardır:

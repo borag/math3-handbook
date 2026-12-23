@@ -1,7 +1,7 @@
 ---
 title: Tümleyenler ve izdüşümler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/02-inv-projections.md
-source_hash: "e921e054"
+source_hash: "38e92097"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ return p, nil
 
 $\mathbb{R}^n$ içinde $W = U^\perp$ olduğunda izdüşüm, A1'deki ortogonal izdüşümdür (@def:orthogonal-projection). Matrisi $P$, $P^2 = P$ ve $P^{\mathsf T} = P$ eşitliklerini sağlar (A1, @prop:orth-projection-matrix). İkinci eşitlik, ortogonal izdüşümleri diğerlerinden ayırır.
 
-::: proposition prop:inv-orthogonal-case (Ortogonal izdüşümler)
+::: proposition prop:inv-orthogonal-case (Ortogonal izdüşümler) {lean="none: this library has no matrix form of an orthogonal projection on R to the n yet, and the proof needs the orthogonal decomposition of R to the n"}
 $\mathbb{R}^n$ üzerinde $P^2 = P$ olan bir $P$ izdüşüm matrisi, ancak ve ancak $P^{\mathsf T} = P$ ise kendi görüntüsü üzerine ortogonal izdüşümdür.
 :::
 
@@ -126,7 +126,7 @@ Bir ortogonal izdüşüm bir vektörü hiçbir zaman uzatmaz: $\|v\|^2 = \|Pv\|^
 
 Birçok alt uzayın direkt toplamı da aynı biçimde birçok izdüşüm verir.
 
-::: proposition prop:inv-projection-family (Bir izdüşüm ailesi)
+::: proposition prop:inv-projection-family (Bir izdüşüm ailesi) {lean="none: Mathlib has internal direct sums, but not the family of projections of a direct sum with these three properties"}
 $V = V_1 \oplus \dots \oplus V_k$ olsun ve $P_j$ her vektörü $V_j$ içindeki parçasına götürsün. O zaman her $P_j$, görüntüsü $V_j$ olan bir izdüşümdür; $i \neq j$ için $P_i P_j = 0$ olur ve $P_1 + \dots + P_k = I$ olur.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Donsker teoremi"
 source: content/P4-stochastic-processes/13-donsker/04-dnsk-donsker.md
-source_hash: "748598db"
+source_hash: "6e5d2989"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Sonlu sayıda an
 
-::: lemma lem:dnsk-fdd (Sonlu sayıda andaki yakınsaklık)
+::: lemma lem:dnsk-fdd (Sonlu sayıda andaki yakınsaklık) {lean="none: the proof needs the multivariate central limit theorem with independent increments, which is not in Lean yet"}
 1. Olasılıkta $\max_{k \le n} \lvert \xi_k \rvert / (\sigma \sqrt n) \to 0$ olur.
 2. $t_1, \ldots, t_m \in [0, 1]$ için $(\widetilde{W}_n(t_1), \ldots, \widetilde{W}_n(t_m)) \Rightarrow (B_{t_1}, \ldots, B_{t_m})$ olur.
 :::
@@ -36,7 +36,7 @@ Adımları $E - 1$ olan, $8$ numpy tohumuyla simüle edilmiş $500$ yürüyüşt
 
 Sıkılık için, adımların bir bloğunda $\lvert S_k \rvert$'nin maksimumuna ihtiyacımız var. Kolmogorov eşitsizliği (@thm:slaw-maximal) $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$ verir. Bu yetmez. Uzunluğu $\delta$ olan bir blok, $\varepsilon / \sqrt\delta$ mertebesinde bir $L$ gerektirir, dolayısıyla onun sınırı $\delta / \varepsilon^2$ mertebesindedir ve $\frac1\delta$ blok üzerinden toplam $0$'a yakınsamaz. Aşağıdaki lemma daha iyidir, çünkü bloğun sonunda merkezî limit teoremini kullanır.
 
-::: lemma lem:dnsk-maximal (Bir bloğun maksimumu)
+::: lemma lem:dnsk-maximal (Bir bloğun maksimumu) {lean="none: the maximal inequality for walks has a long proof that is not in Lean yet"}
 Adımların varyansı $1$ olsun.
 
 1. $\lambda^2 \ge 2n$ ise $\mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 2 \lambda\big) \le 2 \, \mathbb{P}(\lvert S_n \rvert \ge \lambda)$ olur.
@@ -57,7 +57,7 @@ Adımın yalnızca ikinci momenti vardır, yine de maksimum limitte normal bir d
 
 ## Teorem
 
-::: theorem thm:dnsk-donsker (Donsker değişmezlik ilkesi)
+::: theorem thm:dnsk-donsker (Donsker değişmezlik ilkesi) {lean="none: the proof rests on tightness in the continuous functions and on convergence at finitely many times, which are not in Lean yet"}
 $\xi_1, \xi_2, \ldots$, ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bağımsız ve aynı dağılımlı değişkenler olsun, $\widetilde{W}_n$ ölçeklenmiş yürüyüş ve $B$ bir Brown hareketi olsun. O zaman şu geçerlidir:
 $$ \widetilde{W}_n \Rightarrow B \qquad \text{şu uzayda: } C[0, 1] . $$
 Buna **Donsker değişmezlik ilkesi** (Donsker's invariance principle), ayrıca fonksiyonel merkezî limit teoremi denir.
@@ -75,7 +75,7 @@ $\delta \to 0$ iken $L \to \infty$ olur ve sağ taraf, @lem:dnsk-maximal lemmas�
 
 Bu, @prop:brown-donsker önermesini ispatlar. @exr:bmc-chentsov1956 onu, daha güçlü olan $\mathbb{E}[\xi_1^4] < \infty$ koşulu altında, artımların momentleriyle ispatladı. “Değişmezlik” sözcüğü, adımların dağılımını değiştirirsek limitin aynı kaldığını söyler.
 
-::: corollary cor:dnsk-functionals (Fonksiyonellerin limitleri)
+::: corollary cor:dnsk-functionals (Fonksiyonellerin limitleri) {lean="none: the proof rests on the Donsker invariance principle, which is not in Lean yet"}
 $h : C[0, 1] \to \mathbb{R}$ Borel olsun ve $B$'de hemen hemen kesin olarak sürekli olsun, yani $\mathbb{P}(B \in D_h) = 0$ olsun. O zaman ortalaması $0$ ve varyansı $(0, \infty)$'da olan her adım dağılımı için $h(\widetilde{W}_n) \Rightarrow h(B)$ olur.
 :::
 

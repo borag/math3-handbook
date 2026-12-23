@@ -1,7 +1,7 @@
 ---
 title: "Rastgele diziler iş başında"
 source: content/P4-stochastic-processes/01-kolmogorov-extension/08-kext-uses.md
-source_hash: "0a313b6a"
+source_hash: "4415ccf2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Go fonksiyonu `PolyaFraction` torbayı çalıştırır, `KSUniform` ise bir $F_n
 
 De Finetti teoremi, her değiştirilebilir dizinin böyle bir karışım olduğunu söyler. P3, değerleri $\{0, 1\}$'de olan diziler için ispatın taslağını verdi (@prop:mconv-de-finetti). Polonya uzayları için biçimi şudur. Her $\omega$ için $\Lambda_\omega$, $S$ üzerinde bir dağılım olsun ve $\omega \mapsto \Lambda_\omega(B)$ rastgele değişkeni için $\Lambda(B)$ yazalım.
 
-::: proposition prop:kext-de-finetti (De Finetti teoremi)
+::: proposition prop:kext-de-finetti (De Finetti teoremi) {lean="none: Mathlib has no exchangeable sequences and no de Finetti theorem"}
 $(X_n)_{n \ge 1}$, bir $S$ Polonya uzayında değer alan değiştirilebilir bir dizi ve $\mathcal{E}_X$, @def:indep-exchangeable tanımındaki gibi tanımlanan, onun değiştirilebilir σ-cebiri olsun. O zaman $S$ üzerindeki dağılımlardan oluşan öyle bir $(\Lambda_\omega)$ ailesi vardır ki her $B$ Borel kümesi için $\Lambda(B)$, $\mathcal{E}_X$'e göre ölçülebilirdir ve her $n$ ve bütün $B_1, \ldots, B_n$ Borel kümeleri için
 $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n \mid \mathcal{E}_X) = \Lambda(B_1) \cdots \Lambda(B_n) \quad \text{hemen hemen kesin olarak.} $$ {#eq:kext-de-finetti}
 Hemen hemen her $\omega$ için $\Lambda_\omega$, $\frac1n \sum_{k \le n} \delta_{X_k(\omega)}$ ampirik dağılımlarının zayıf limitidir.

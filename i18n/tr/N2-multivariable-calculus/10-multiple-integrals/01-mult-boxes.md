@@ -1,7 +1,7 @@
 ---
 title: Bir kutu üzerinde integral
 source: content/N2-multivariable-calculus/10-multiple-integrals/01-mult-boxes.md
-source_hash: "3f149985"
+source_hash: "7af52aa9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $\mathbb{R}^2$ içinde hacim alandır. $\mathbb{R}^1$ içinde bir kutu kapalı b
 
 Bir kutuyu daha küçük kutulara ayırmak için, @def:ri-partition tanımındaki gibi her kenarı aralıklara ayırın.
 
-::: definition def:box-partition (Kutu bölüntüsü)
+::: definition def:box-partition (Kutu bölüntüsü) {lean="none: this library uses the Lebesgue integral of Mathlib and has no partitions of a box"}
 $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ bir kutu olsun. $Q$ kutusunun bir bölüntüsü, yani bir **kutu bölüntüsü** (partition of a box), her $P_i$ bileşeni $[a_i, b_i]$ aralığının bir bölüntüsü olan bir $P = (P_1, \dots, P_n)$ listesidir. $P_i$, $[a_i, b_i]$ aralığını $I_{i,1}, \dots, I_{i,k_i}$ aralıklarına ayırıyorsa, $P$ bölüntüsünün alt kutuları
 $$ R = I_{1,j_1} \times I_{2,j_2} \times \dots \times I_{n,j_n} , $$
 kutularıdır. Her $j_1, \dots, j_n$ indis seçimi için bir alt kutu vardır. Her $P'_i$, $P_i$ bölüntüsünün bütün noktalarını içeriyorsa, $Q$ kutusunun bir $P'$ bölüntüsü $P$ bölüntüsünün bir inceltmesidir.
@@ -36,7 +36,7 @@ Bir bölüntünün $k_1 k_2 \cdots k_n$ alt kutusu vardır. @fig:mult-box-partit
 $Q = [0, 3] \times [0, 2]$ kutusunun bir bölüntüsü. $[0, 3]$ kenarı $0.8$, $1.5$ ve $2.3$ noktalarından, $[0, 2]$ kenarı $0.7$ ve $1.2$ noktalarından kesilmiştir. $4 \cdot 3 = 12$ alt kutu vardır ve $[0.8, 1.5] \times [1.2, 2]$ alt kutusu boyalıdır.
 :::
 
-::: lemma lem:mult-volume-sum (Hacimler toplanır)
+::: lemma lem:mult-volume-sum (Hacimler toplanır) {lean="none: the statement uses partitions of a box, which this library has not defined yet"}
 $P$, $Q$ kutusunun bir bölüntüsü olsun. O zaman $P$ bölüntüsünün alt kutularının hacimleri toplamı $v(Q)$ eder.
 :::
 
@@ -56,7 +56,7 @@ $f$ fonksiyonunun $P$ için alt toplamı ve üst toplamı şunlardır:
 $$ L(f, P) = \sum_R m_R(f) \, v(R) , \qquad U(f, P) = \sum_R M_R(f) \, v(R) , $$ {#eq:mult-sums}
 Toplamlarda $P$ bölüntüsünün her $R$ alt kutusu için bir terim vardır. $f \ge 0$ ve $n = 2$ olduğunda $m_R(f) \, v(R)$ terimi, bu bölümün başındaki @fig:mult-riemann-boxes içindeki gibi, tabanı $R$ olan ve $f$'nin grafiğinin altında kalan bir sütunun hacmidir. Yani alt toplam, grafiğin altındaki sütunlardan oluşan bir cismin hacmidir. Üst toplam ise grafiğin altındaki bölgeyi içeren, sütunlardan oluşan bir cismin hacmidir.
 
-::: lemma lem:mult-refinement (İnceltme)
+::: lemma lem:mult-refinement (İnceltme) {lean="none: the statement uses lower and upper sums over partitions of a box, which this library has not defined yet"}
 $f \colon Q \to \mathbb{R}$ sınırlı olsun.
 
 1. $P'$, $P$ bölüntüsünün bir inceltmesiyse $L(f, P) \le L(f, P')$ ve $U(f, P') \le U(f, P)$ olur.
@@ -75,7 +75,7 @@ $$ L(f, P) \le L(f, P'') \le U(f, P'') \le U(f, P') . $$
 
 Demek ki hiçbir alt toplam hiçbir üst toplamdan büyük değildir. İntegralin tanımı şimdi N1'deki gibi ilerler.
 
-::: definition def:riemann-integral-box (Bir kutu üzerinde integral)
+::: definition def:riemann-integral-box (Bir kutu üzerinde integral) {lean="none: this library uses the Lebesgue integral of Mathlib and has no lower and upper integrals"}
 $Q$, $\mathbb{R}^n$ içinde bir kutu ve $f \colon Q \to \mathbb{R}$ sınırlı olsun. $f$ fonksiyonunun alt integrali, $Q$ kutusunun bütün $P$ bölüntüleri üzerinden $L(f, P)$ değerlerinin supremumudur. Üst integrali ise $U(f, P)$ değerlerinin infimumudur. Bunlar eşitse $f$, $Q$ üzerinde integrallenebilirdir ve ortak değerleri $f$ fonksiyonunun $Q$ üzerindeki integralidir:
 $$ \int_Q f = \int_Q f(\mathbf{x}) \, d\mathbf{x} . $$
 $n = 2$ için $\iint_Q f(x, y) \, dA$ da yazarız ve buna **çift katlı integral** (double integral) deriz. $n = 3$ için $\iiint_Q f(x, y, z) \, dV$ yazarız ve buna **üç katlı integral** (triple integral) deriz. Bunların hepsine **katlı integral** (multiple integral) denir.
@@ -83,7 +83,7 @@ $n = 2$ için $\iint_Q f(x, y) \, dA$ da yazarız ve buna **çift katlı integra
 
 @lem:mult-refinement gereğince alt integral, üst integralden büyük değildir. N1'deki ölçüt (@thm:riemann-criterion) aynı ispatla buraya taşınır.
 
-::: proposition prop:mult-riemann-criterion (Bir kutuda Riemann ölçütü)
+::: proposition prop:mult-riemann-criterion (Bir kutuda Riemann ölçütü) {lean="none: the statement uses lower and upper sums over partitions of a box, which this library has not defined yet"}
 Sınırlı bir $f \colon Q \to \mathbb{R}$ fonksiyonu, ancak ve ancak her $\varepsilon > 0$ için $Q$ kutusunun $U(f, P) - L(f, P) < \varepsilon$ olan bir $P$ bölüntüsü varsa integrallenebilirdir. O zaman her $P$ bölüntüsü için $L(f, P) \le \int_Q f \le U(f, P)$ olur.
 :::
 

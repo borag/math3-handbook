@@ -1,7 +1,7 @@
 ---
 title: Örtüşme ve doğruluk
 source: content/C1-numerical-analysis/05-trigonometric-fft/02-tgi-aliasing.md
-source_hash: "20c2d052"
+source_hash: "cae20389"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $9 = 1 + 8$ olduğundan $e^{9ix_j} = e^{ix_j} \omega^{8j} = e^{ix_j}$ olur. Gene
 
 ## Örtüşme formülü
 
-::: theorem thm:tgi-aliasing (Örtüşme formülü)
+::: theorem thm:tgi-aliasing (Örtüşme formülü) {lean="none: Mathlib has Fourier series, but not their link with the discrete coefficients of the samples"}
 $f(x) = \sum_{k \in \mathbb{Z}} c_k e^{ikx}$ ve $\sum_k \lvert c_k \rvert < \infty$ olsun. $\tilde{c}_k$, örneklerin $N$ noktadaki ayrık katsayıları olsun (@eq:tgi-coefficients). O zaman
 $$ \tilde{c}_k = \sum_{m \in \mathbb{Z}} c_{k + mN} . $$ {#eq:tgi-aliasing}
 $f$ fonksiyonunun trigonometrik interpolasyon polinomu $p$ için
@@ -45,7 +45,7 @@ $1/(2 - \cos x)$ için kesin katsayılar $c_k = (2 - \sqrt{3})^{\lvert k \rvert}
 
 @fig:tgi-coefficients içindeki hız, fonksiyonun gerçek eksenden ne kadar uzağa kadar analitik kaldığına bağlıdır. $1/(2 - \cos z)$ fonksiyonunun en yakın kutupları $\cos z = 2$ olan yerlerdedir, yani $a = \log(2 + \sqrt{3}) = 1.317$ olmak üzere $z = \pm i a$ noktalarındadır. Katsayıları $e^{-a \lvert k \rvert} = (2 - \sqrt{3})^{\lvert k \rvert}$ gibi azalır.
 
-::: theorem thm:tgi-geometric (Geometrik yakınsama)
+::: theorem thm:tgi-geometric (Geometrik yakınsama) {lean="none: the proof moves the path of the Fourier integral into the strip of analyticity, which Mathlib does not have for Fourier coefficients"}
 $f$, $\mathbb{R}$ üzerinde $2\pi$-periyodik olsun ve $\lvert \operatorname{Im} z \rvert < a$ şeridinde analitik olan bir fonksiyona genişletilebilsin ve bu şeritte $\lvert f(z) \rvert \le M$ olsun. O zaman
 $$ \lvert c_k \rvert \le M e^{-a \lvert k \rvert} \qquad (k \in \mathbb{Z}) , $$
 ve $N$ noktadaki trigonometrik interpolasyon polinomu için
@@ -68,7 +68,7 @@ $\lvert \sin x \rvert$ fonksiyonunun köşesi, $c_k$ katsayılarının $k^{-2}$ 
 
 Sıfırıncı ayrık katsayı örneklerin ortalamasıdır ve $2\pi \tilde{c}_0$, $\int_0^{2\pi} f \, dx = 2\pi c_0$ için [[trapezoidal-rule|yamuk kuralı]]dır. Periyodik bir fonksiyonda iki uç nokta aynı noktadır ve her nokta $h = 2\pi/N$ ağırlığını alır. $k = 0$ için örtüşme formülü bunun hatasını hemen verir.
 
-::: proposition prop:tgi-trapezoid-periodic (Periyodik fonksiyonlar için yamuk kuralı)
+::: proposition prop:tgi-trapezoid-periodic (Periyodik fonksiyonlar için yamuk kuralı) {lean="none: the proof needs the aliasing formula, which this library has not stated yet"}
 $T_N = \frac{2\pi}{N} \sum_{j = 0}^{N - 1} f(x_j)$ olsun. @thm:tgi-aliasing varsayımı altında
 $$ T_N - \int_0^{2\pi} f(x) \, dx = 2\pi \sum_{m \ne 0} c_{mN} . $$
 @thm:tgi-geometric varsayımı altında $\bigl\lvert T_N - \int_0^{2\pi} f \, dx \bigr\rvert \le 4\pi M/(e^{aN} - 1)$.

@@ -1,7 +1,7 @@
 ---
 title: Programlardan daha fazla fonksiyon var
 source: content/F5-computability/01-register-machines/07-rgm-counting.md
-source_hash: "fab09b7c"
+source_hash: "99bc8be3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Her komuta bir numara verin:
 $$ \#\mathrm{halt} = 0, \qquad \#\mathrm{inc}(r) = 2r + 1, \qquad \#\mathrm{dec}(r, k) = 2\pi(r, k) + 2. $$
 Her sayı tek bir komutun numarasıdır: $0$ halt komutudur, $2r + 1$ biçimindeki tek sayı $\mathrm{inc}(r)$ komutudur, $c \ge 2$ olan çift sayı ise $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$ komutudur, çünkü $\pi$ birebir örtendir. $I_1, \dots, I_n$ programının numarası, @thm:rgm-sequence-coding teoremindeki $\operatorname{code}(\# I_1, \dots, \# I_n)$ kodudur.
 
-::: proposition prop:rgm-numbering (Programların numaralandırılması)
+::: proposition prop:rgm-numbering (Programların numaralandırılması) {lean="none: the proof needs the sequence coding, which this library has not stated yet"}
 Her $e$ doğal sayısı tek bir programın numarasıdır ve bu program $P_e$ ile yazılır. $e \mapsto P_e$ ve $P \mapsto$ (numarası) dönüşümleri algoritmalarla verilir.
 :::
 

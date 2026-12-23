@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler problemleri
 source: content/C1-numerical-analysis/07-direct-methods/07-dls-least-squares.md
-source_hash: "9b4399a9"
+source_hash: "8d99ff4b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Maliyet $2mn^{2} - \frac{2}{3} n^{3}$ floptur. Bu, $m \gg n$ olduğunda normal d
 
 Tam ranklı bir matris için $\kappa_2(A) = \sigma_1 / \sigma_n$ kullanırız. Bu, en büyük ve en küçük [[singular-value|tekil değerlerin]] oranıdır. Kare bir matris için bu, 2-normundaki [[condition-number|koşul sayısıdır]].
 
-::: proposition prop:dls-normal-equations-condition (Normal denklemlerin koşulu)
+::: proposition prop:dls-normal-equations-condition (Normal denklemlerin koşulu) {lean="none: Mathlib has no singular values of a rectangular matrix, so no condition number kappa_2"}
 $A$, rankı $n$ olan $m \times n$ boyutunda bir matris ise $\kappa_2(A^{\mathsf T} A) = \kappa_2(A)^{2}$ olur.
 :::
 

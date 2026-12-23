@@ -1,7 +1,7 @@
 ---
 title: Kapalı tek adımlı yöntemler
 source: content/C1-numerical-analysis/10-one-step-methods/06-osm-implicit.md
-source_hash: "7660a83c"
+source_hash: "476da60c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $G(z) = y_n + h \theta f(t_{n + 1}, z) + g$ dönüşümü $\lvert G(z) - G(w) \r
 
 $\theta = 1$ ve $g = 0$ için bu denklem kapalı Euler adımını, $\theta = \frac{1}{2}$ ve $g = \frac{1}{2} h f(t_n, y_n)$ için yamuk adımını verir.
 
-::: theorem thm:osm-trapezoid-order (Kapalı yöntemlerin mertebeleri)
+::: theorem thm:osm-trapezoid-order (Kapalı yöntemlerin mertebeleri) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and the implicit equation of each step, and it is long"}
 $f$, @eq:osm-lipschitz koşulunu sağlasın ve $hL \le \frac{1}{2}$ olsun. Çözümün ikinci türevi sınırlıysa kapalı Euler yönteminin mertebesi 1'dir. Üçüncü türevi sınırlıysa yamuk yönteminin mertebesi 2'dir.
 :::
 

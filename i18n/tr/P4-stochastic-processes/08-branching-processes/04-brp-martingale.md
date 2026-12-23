@@ -1,7 +1,7 @@
 ---
 title: "Martingal limiti"
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "92966a0e"
+source_hash: "24475d31"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Son kesir, ortalaması $\frac1a$ olan üstel dağılıma aittir. @prop:brp-yaglo
 
 Ama başka dağılımlar için limit, hayatta kalma hâlinde $0$ olabilir. O zaman $m^n$ büyüklüğün yanlış ölçüsüdür. Bu kısmın teoremi bunun tam olarak ne zaman olduğunu söyler. Koşulu, sonlu bir ortalamadan biraz daha güçlüdür.
 
-::: theorem thm:brp-kesten-stigum (Kesten-Stigum teoremi)
+::: theorem thm:brp-kesten-stigum (Kesten-Stigum teoremi) {lean="none: the Kesten-Stigum theorem is not in Mathlib and needs the spine method"}
 $1 < m < \infty$ olsun ve, $\log^+ 0 = 0$ ile, $\log^+ x = \max(\log x, 0)$ olsun.
 
 1. $\mathbb{E}[\xi \log^+ \xi] < \infty$ ise $\mathbb{E}[W] = 1$'dir ve soy hayatta kalırsa hemen hemen kesin olarak $W > 0$'dır.
@@ -58,7 +58,7 @@ $\hat p_0 = 0$ olduğundan omurga hiç bitmez. $\mathbb{Q}$, hangi yolun işaret
 4\. kuşağa kadar omurgalı bir ağaç. $v_0, v_1, \ldots, v_4$ omurgası renklidir. $v_0, \ldots, v_3$ bireylerinin çocuk sayılarının dağılımı $\hat p$'dir ve omurgadan sarkan gri alt ağaçlar sıradan dallanma ağaçlarıdır.
 :::
 
-::: lemma lem:brp-spine (Dağılım değiştirme)
+::: lemma lem:brp-spine (Dağılım değiştirme) {lean="none: the proof needs the Galton-Watson tree and a change of measure on it, which Mathlib does not have"}
 Her $n$ ve $A \in \mathcal{F}_n$ için $\mathbb{Q}(A) = \mathbb{E}[W_n ; A]$'dır. Ayrıca
 $$ \mathbb{E}[W] = \mathbb{Q}\big( \liminf_n W_n < \infty \big) . $$
 :::

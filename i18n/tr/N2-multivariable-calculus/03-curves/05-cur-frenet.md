@@ -1,7 +1,7 @@
 ---
 title: Frenet çatısı ve burulma
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "5d9a4941"
+source_hash: "1f26048d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ $(\cos t, \sin t, 0.25\,t)$ helisinin iki turu ve üç noktadaki Frenet çatıs�
 
 Burulma, bir eğrinin düzlemi nasıl terk ettiğini ölçer. Sıradaki önerme bunu bir yönde kesinleştirir; öbür yön @exr:cur-planar-torsion alıştırmasında isteniyor.
 
-::: proposition prop:cur-torsion-zero-planar (Sıfır burulma düzlem eğrisi verir)
+::: proposition prop:cur-torsion-zero-planar (Sıfır burulma düzlem eğrisi verir) {lean="none: the proof needs the second and third Frenet equations, which this library has not stated yet"}
 $\boldsymbol{\beta}$, bir aralık üzerinde tanımlı, $\mathbb{R}^3$ içinde $C^3$ sınıfından birim hızlı bir eğri olsun ve her noktada $\kappa > 0$ ve $\tau = 0$ olsun. O zaman $\boldsymbol{\beta}$ bir düzlemde yer alır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlü yürütme
 source: content/F5-computability/06-halting-problem/06-halt-dovetail.md
-source_hash: "288e24d2"
+source_hash: "4dadedbe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Buna **dönüşümlü yürütme** (dovetailing) denir: bütün girdiler üzerind
 
 Algoritma hiç durmaz. Go fonksiyonu `Dovetail` ise verilen sayıda aşamadan sonra durur. Her aşama sonlu sayıda adım alır, bu yüzden her aşamaya ulaşılır.
 
-::: proposition prop:halt-dovetail (Dönüşümlü yürütme tanım kümesini listeler)
+::: proposition prop:halt-dovetail (Dönüşümlü yürütme tanım kümesini listeler) {lean="none: the proof is long and is left to a later pass"}
 Her $P$ programı için @alg:halt-dovetail, $P$'nin hesapladığı fonksiyonun tanım kümesinin her elemanını tek bir kez listeler ve başka hiçbir şeyi listelemez. $P$, $x$ üzerinde $t$ adım sonra duruyorsa $x$, $x + t$ aşamasında listelenir.
 :::
 

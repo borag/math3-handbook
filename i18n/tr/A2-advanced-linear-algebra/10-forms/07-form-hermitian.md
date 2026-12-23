@@ -1,7 +1,7 @@
 ---
 title: Hermitsel formlar
 source: content/A2-advanced-linear-algebra/10-forms/07-form-hermitian.md
-source_hash: "e0ec9496"
+source_hash: "fd4d3b80"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $v_1, \dots, v_n$ tabanında, $a_{jk} = H(v_j, v_k)$ elemanlarından oluşan $A$
 
 ## Eylemsizlik
 
-::: theorem thm:form-hermitian-inertia (Hermitsel formlar için Sylvester yasası)
+::: theorem thm:form-hermitian-inertia (Hermitsel formlar için Sylvester yasası) {lean="none: Mathlib has the signature of a real quadratic form, but not the law of inertia for Hermitian forms"}
 $H$, $n$ boyutlu karmaşık bir $V$ uzayında bir Hermitsel form olsun. O zaman $V$'nin, $j \neq k$ için $H(v_j, v_k) = 0$ olan ve her $H(v_k, v_k)$ değeri $1$, $-1$ ya da $0$ olan bir $v_1, \dots, v_n$ tabanı vardır. Bu değerlerin her birinin kaç kez geçtiğini gösteren $n_+$, $n_-$ ve $n_0$ sayıları tabana bağlı değildir. $H$'nin her $A$ matrisi için $n_+$ ve $n_-$, $A$'nın pozitif ve negatif özdeğerlerini katlılıklarıyla birlikte sayar.
 :::
 

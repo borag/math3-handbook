@@ -1,7 +1,7 @@
 ---
 title: "Ters çevirme ve ağlar"
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "0228b7d7"
+source_hash: "bbbe693e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Durağan dağılımı olan bir doğum-ölüm zinciri ayrıntılı dengeyi sağla
 
 ## Burke teoremi {#sec:ctq-burke}
 
-::: lemma lem:ctq-arrivals (Bir kuyruktaki varışlar)
+::: lemma lem:ctq-arrivals (Bir kuyruktaki varışlar) {lean="none: the proof needs the fact that Poisson arrivals see time averages in continuous time, which is not in Lean yet"}
 $X$, patlamayan ve bütün durumlarda aynı $\lambda_k = \lambda > 0$ doğum hızı olan bir doğum-ölüm zinciri olsun. O zaman yukarı sıçramalarının zamanları, hızı $\lambda$ olan ve $X_0$'dan bağımsız olan bir Poisson süreci oluşturur.
 :::
 
@@ -46,7 +46,7 @@ $X$, patlamayan ve bütün durumlarda aynı $\lambda_k = \lambda > 0$ doğum hı
 Zinciri iki tür saatle kurun. Bir saat doğumlar için, dağılımı $\operatorname{Exp}(\lambda)$ olan bağımsız boşluklarla çalar ve $X_0$'a bağlı değildir. Zincir bir $k \ge 1$ durumuna girdiğinde, bir ölüm için $\operatorname{Exp}(\mu_k)$ dağılımlı yeni bir saat başlar. Zincir, ikisinden ilki çaldığında sıçrar. Belleksizlik özelliği gereğince, her sıçrama zamanında doğum saatinden geriye kalan sürenin dağılımı $\operatorname{Exp}(\lambda)$'dır ve bu süre geçmişten bağımsızdır. Demek ki $k$'deki kalma süresi, dağılımları $\operatorname{Exp}(\lambda)$ ve $\operatorname{Exp}(\mu_k)$ olan bağımsız değişkenlerin minimumudur. Bu sürenin $s$'yi aşması ve sonra bir doğumla bitmesi olasılığı $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$'dir. Demek ki kalma süresinin dağılımı $\operatorname{Exp}(\lambda + \mu_k)$'dir ve bu süre sıçramanın yönünden bağımsızdır. Bunlar minimal zincirin kurallarıdır. Doğumlar, bir Poisson süreci olan (@thm:mkv-poisson-increments) doğum saatinden gelir.
 :::
 
-::: theorem thm:ctq-burke (Burke teoremi)
+::: theorem thm:ctq-burke (Burke teoremi) {lean="none: the proof needs the Markov property of the minimal chain, which is not in Lean yet"}
 $X$, varış hızı $\lambda$ olan durağan bir M/M/c kuyruğu olsun; burada $\rho < 1$ ya da $c = \infty$'dur. $D_t$, $(0, t]$'deki ayrılışların sayısı olsun. O zaman $(D_t)$, hızı $\lambda$ olan bir Poisson sürecidir ve her $t$ için, $t$'ye kadarki $(D_s)_{s \le t}$ ayrılışları $X_t$'den bağımsızdır.
 :::
 
@@ -76,7 +76,7 @@ Ağ dengedeyse müşteriler $i$ istasyonundan, şu eşitlikleri sağlayan bir $\
 $$ \lambda_j = \alpha_j + \sum_{i=1}^{N} \lambda_i r_{ij} \quad (j = 1, \ldots, N) . $$ {#eq:ctq-traffic}
 Bunlar trafik denklemleridir. Açık bir ağda bunların yalnız bir çözümü vardır. Gerçekten de $R = (r_{ij})$ olsun. Her istasyondan başlayan bir müşteri, $N$ hareketten sonra pozitif olasılıkla ayrılmıştır. Dolayısıyla $R^N$'nin satır toplamları $1$'in altındadır ve geometrik hızla $R^n \to 0$'dır. O zaman $I - R$ tersinirdir ve $\lambda = \alpha (I - R)^{-1} = \alpha \sum_n R^n \ge 0$'dır.
 
-::: proposition prop:ctq-jackson (Çarpım biçimi)
+::: proposition prop:ctq-jackson (Çarpım biçimi) {lean="none: the product form needs the traffic equations and a long check of the balance equations, which are not in Lean yet"}
 Bir Jackson ağı açık olsun ve @eq:ctq-traffic denklemlerinin çözümü her $i$ için $0 < \lambda_i < c_i \mu_i$ koşulunu sağlasın. O zaman hızları @eq:ctq-jackson-rates ile verilen zincir indirgenemez, patlamasız ve pozitif kalıcıdır. Durağan dağılımı şudur:
 $$ \pi(x) = \prod_{i=1}^{N} \pi_i(x_i) , $$
 burada $\pi_i$, varış hızı $\lambda_i$ ve hizmet hızı $\mu_i$ olan M/M/$c_i$ kuyruğunun durağan dağılımıdır.
@@ -96,7 +96,7 @@ $$ \pi(x) q(x, y) = \pi(y) \hat q(y, x) . $$ {#eq:ctq-kelly}
 $x$'ten çıkan toplam hızlar da uyuşur. Bunlar $q$ için $\sum_i \alpha_i + \sum_i \mu_i(x_i)$, $\hat q$ için $\sum_i \lambda_i r_{i0} + \sum_i \mu_i(x_i)$'dir ve @eq:ctq-traffic denklemlerinin $j$ üzerinden toplamı $\sum_i \lambda_i r_{i0} = \sum_i \alpha_i$ verir. @eq:ctq-kelly eşitliğinin $x \ne y$ üzerinden toplamı $\sum_{x \ne y} \pi(x) q(x, y) = \pi(y) \hat q(y) = \pi(y) q(y)$ verir ve bu, $\pi Q = 0$'dır.
 :::
 
-::: algorithm alg:ctq-jackson (Trafik denklemleri ve çarpım biçimi)
+::: algorithm alg:ctq-jackson (Trafik denklemleri ve çarpım biçimi) {lean="none: the proof that the solver is correct needs the traffic equations and matrix inverses, which are not in Lean yet"}
 ```go file=examples/P4/queues/queues.go region=jackson
 // Traffic solves the traffic equations l[j] = alpha[j] + sum over i of l[i] r[i][j] of an open network by iteration.
 func Traffic(alpha []float64, r [][]float64) []float64 {

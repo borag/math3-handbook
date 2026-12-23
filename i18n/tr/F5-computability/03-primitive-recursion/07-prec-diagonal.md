@@ -1,7 +1,7 @@
 ---
 title: "Bir köşegen yöntemi"
 source: content/F5-computability/03-primitive-recursion/07-prec-diagonal.md
-source_hash: "06276df5"
+source_hash: "b86c5528"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ ardından $\operatorname{succ} \circ \operatorname{zero}$, $\operatorname{zero} 
 
 $f_0, f_1, f_2, \dots$ aritesi $1$ olan terimler olsun ve kodlarının sırasıyla dizilsin. $f_e$ ile terimin gösterdiği fonksiyonu da gösterin. Tek değişkenli her ilkel özyinelemeli fonksiyon bir $e$ için $f_e$'dir, hatta sonsuz çoklukta $e$ için. @def:prec-primitive-recursive gereğince aritesi $1$ olan bir $t$ terimi vardır ve $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ aynı fonksiyonun başka terimleridir.
 
-::: theorem thm:prec-diagonal (Köşegen fonksiyonu)
+::: theorem thm:prec-diagonal (Köşegen fonksiyonu) {lean="none: the statement uses a numbering of the primitive recursive definitions, which Mathlib does not have"}
 $d(e) = f_e(e) + 1$ fonksiyonu tamdır ve hesaplanabilirdir, ama ilkel özyinelemeli değildir.
 :::
 

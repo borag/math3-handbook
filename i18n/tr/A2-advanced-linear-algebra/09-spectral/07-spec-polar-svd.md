@@ -1,7 +1,7 @@
 ---
 title: Bir operatörün kutupsal ayrışımı ve tekil değer ayrışımı
 source: content/A2-advanced-linear-algebra/09-spectral/07-spec-polar-svd.md
-source_hash: "7bd389fd"
+source_hash: "c371d278"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Sonlu boyutlu bir iç çarpım uzayında bir $T$ operatörünün, $U$ üniter ve
 ::: lean def:spec-polar
 :::
 
-::: theorem thm:spec-polar (Kutupsal ayrışım)
+::: theorem thm:spec-polar (Kutupsal ayrışım) {lean="none: Mathlib has no polar decomposition of an operator"}
 Sonlu boyutlu bir karmaşık iç çarpım uzayı $V$ üzerindeki her $T$ operatörünün $T = U\sqrt{T^*T}$ biçiminde bir kutupsal ayrışımı vardır. Her $T = UP$ kutupsal ayrışımında $P$ çarpanı $\sqrt{T^*T}$'dir. $T$ tersinir ise $U$ da tektir.
 :::
 
@@ -47,7 +47,7 @@ $T = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ kaymasının $T = UP$ kutupsa
 
 Kutupsal ayrışım ile $P$ için spektral teorem birlikte, koordinatsız bir biçimde tekil değer ayrışımını verir.
 
-::: corollary cor:spec-svd (Bir operatörün tekil değer ayrışımı)
+::: corollary cor:spec-svd (Bir operatörün tekil değer ayrışımı) {lean="none: Mathlib has no singular value decomposition of an operator"}
 $T$, boyutu $n$ olan karmaşık bir iç çarpım uzayı $V$ üzerinde bir operatör olsun. $V$'nin $e_1, \dots, e_n$ ve $f_1, \dots, f_n$ ortonormal tabanları ile $\sigma_1 \ge \dots \ge \sigma_n \ge 0$ sayıları vardır ve şu eşitlik sağlanır:
 $$ Tv = \sigma_1\langle e_1, v \rangle f_1 + \dots + \sigma_n\langle e_n, v \rangle f_n \quad \text{her } v \text{ için, uzay: } V . $$
 $\sigma_k$ sayıları $\sqrt{T^*T}$'nin özdeğerleridir ve $T$'nin [[singular-value|tekil değerleri]] olarak adlandırılır.

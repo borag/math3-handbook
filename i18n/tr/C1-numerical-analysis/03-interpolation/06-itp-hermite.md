@@ -1,7 +1,7 @@
 ---
 title: Hermite interpolasyonu
 source: content/C1-numerical-analysis/03-interpolation/06-itp-hermite.md
-source_hash: "c8176453"
+source_hash: "f1b1879c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ p(x_j) = f_j \quad \text{ve} \quad p'(x_j) = f'_j , \qquad j = 0, \dots, n . 
 
 $2n + 2$ koşul var ve $\dim \mathcal{P}_{2n + 1} = 2n + 2$. Sonraki teorem varlığı, tekliği ve hatayı birlikte verir.
 
-::: theorem thm:itp-hermite (Hermite interpolasyonu)
+::: theorem thm:itp-hermite (Hermite interpolasyonu) {lean="none: Mathlib has no Hermite interpolation, and the error formula needs Rolle's theorem 2n + 2 times"}
 @eq:itp-hermite probleminin tek bir çözümü vardır. $f \in C^{2n + 2}[a, b]$ olmak üzere $f_j = f(x_j)$ ve $f'_j = f'(x_j)$ ise, her $x \in [a, b]$ için, $x$'i ve düğümleri içeren en küçük aralıkta şu eşitliği sağlayan bir $\xi$ vardır:
 $$ f(x) - p(x) = \frac{f^{(2n + 2)}(\xi)}{(2n + 2)!} \, \ell(x)^2 . $$ {#eq:itp-hermite-error}
 :::

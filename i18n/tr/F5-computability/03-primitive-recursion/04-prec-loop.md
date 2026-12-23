@@ -1,7 +1,7 @@
 ---
 title: "LOOP programları"
 source: content/F5-computability/03-primitive-recursion/04-prec-loop.md
-source_hash: "85026bd1"
+source_hash: "b8b7331e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Solda, derinliği $3$ olan FactL LOOP programı. Dış döngünün $y$. turundan
 
 ## LOOP, ilkel özyinelemeli fonksiyonları hesaplar
 
-::: theorem thm:prec-loop (LOOP programları ve ilkel özyineleme)
+::: theorem thm:prec-loop (LOOP programları ve ilkel özyineleme) {lean="none: this library has no LOOP programs yet"}
 Bir $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonu, ancak ve ancak onu hesaplayan bir LOOP programı varsa ilkel özyinelemelidir.
 :::
 

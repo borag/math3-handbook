@@ -1,7 +1,7 @@
 ---
 title: Taylor yöntemleri
 source: content/C1-numerical-analysis/10-one-step-methods/03-osm-taylor.md
-source_hash: "f95a1ae3"
+source_hash: "1a09fe3b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $$ \Phi(t, y; h) = \sum_{k = 1}^{p} \frac{h^{k - 1}}{k!} f^{[k - 1]}(t, y) , \qq
 ::: lean def:osm-taylor
 :::
 
-::: proposition prop:osm-taylor-order (Taylor yöntemlerinin mertebesi)
+::: proposition prop:osm-taylor-order (Taylor yöntemlerinin mertebesi) {lean="none: the proof needs the total derivatives of f along a solution up to order p, which Mathlib does not have in this form"}
 $f$'nin $[t_0, T] \times \mathbb{R}^{n}$ üzerinde $p$'ye kadar (dâhil) bütün mertebelerden sürekli kısmi türevleri varsa $p$. mertebeden Taylor yönteminin mertebesi $p$'dir.
 :::
 

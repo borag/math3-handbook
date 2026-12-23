@@ -1,7 +1,7 @@
 ---
 title: İkinci mertebeden Taylor formülü
 source: content/N2-multivariable-calculus/06-higher-derivatives/04-hder-taylor.md
-source_hash: "4326c558"
+source_hash: "a34fb05b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Her terim, doğru parçası boyunca yine $C^1$ sınıfından bir fonksiyondur ve
 $$ \varphi''(t) = \sum_{i=1}^{n} h_i \sum_{j=1}^{n} h_j \, \partial_j \partial_i f(\mathbf{a} + t\mathbf{h}) = \mathbf{h}^{\mathsf T} H_f(\mathbf{a} + t\mathbf{h}) \, \mathbf{h} . $$ {#eq:hder-second-along-segment}
 Demek ki bir doğru boyunca ikinci türev, Hesse matrisinin kuadratik formunun doğrunun yönünde hesaplanan değeridir. @fig:hder-taylor-segment içindeki resim, bir fonksiyon ve bir doğru parçası için $\varphi$ fonksiyonunu gösterir.
 
-::: theorem thm:taylor-second-order-rn (İkinci mertebeden Taylor formülü)
+::: theorem thm:taylor-second-order-rn (İkinci mertebeden Taylor formülü) {lean="none: Mathlib has Taylor's formula with an integral remainder, but not the form with a point c on the segment for a function of several variables"}
 $U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $\mathbf{a}, \mathbf{a} + \mathbf{h} \in U$ için $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$ olsun.
 
 1. $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ doğru parçası üzerinde öyle bir $\mathbf{c}$ noktası vardır ki

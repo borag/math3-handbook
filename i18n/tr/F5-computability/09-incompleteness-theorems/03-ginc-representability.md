@@ -1,7 +1,7 @@
 ---
 title: Temsil edilebilirlik
 source: content/F5-computability/09-incompleteness-theorems/03-ginc-representability.md
-source_hash: "3a025eca"
+source_hash: "80ad7c49"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ F2, her hesaplanabilir fonksiyonun $\mathsf{Q}$ içinde temsil edilebilir olduğ
 
 $x \preceq y$ yazımını $\exists v \, (v + x = y)$ formülü için kullanın. $\mathfrak{N}$ içinde bu formül $x \leq y$ der. $v$ değişkeni solda durur. Böylece @def:pa-robinson içindeki Q4 ve Q5 aksiyomları sağdaki sayı terimiyle hesap yapabilir: her $n$ için $\mathsf{Q} \vdash a + \bar{n} = S^n(a)$ olur. Bu, teorinin dışında $n$ üzerinden tümevarımla görülür.
 
-::: lemma lem:ginc-order (Sayı terimleriyle karşılaştırma)
+::: lemma lem:ginc-order (Sayı terimleriyle karşılaştırma) {lean="none: Mathlib has no proof system for first order logic"}
 Her $n \in \mathbb{N}$ için:
 
 1. $\mathsf{Q} \vdash x \preceq \bar{n} \to (x = \bar{0} \vee x = \bar{1} \vee \dots \vee x = \bar{n})$;
@@ -23,7 +23,7 @@ $\mathsf{Q}$'nun bir modelinde çalışın ve $n$ üzerinden tümevarım kullan�
 İkinci maddede $n = 0$ için Q4 gereğince $x + 0 = x$ olur, yani $\bar{0} \preceq x$. Tümevarım adımında $x \preceq \bar{n}$ olduğunu varsayın. O zaman 1. madde gereğince $k \leq n$ olmak üzere $x = \bar{k}$ olur ve @prop:pa-numerals gereğince $\overline{n + 1 - k} + \bar{k} = \overline{n + 1}$ olur. Aksi hâlde $v + \bar{n} = x$ olur. $v = 0$ ise $x = \bar{n}$ ve $\bar{1} + x = \overline{n + 1}$ olur. $v = S(u)$ ise $x = S^{n+1}(u) = u + \overline{n + 1}$ olur, yani $\overline{n + 1} \preceq x$.
 :::
 
-::: theorem thm:ginc-representability (Temsil edilebilirlik teoremi)
+::: theorem thm:ginc-representability (Temsil edilebilirlik teoremi) {lean="none: Mathlib has no proof system for first order logic"}
 Her tam hesaplanabilir $f : \mathbb{N}^k \to \mathbb{N}$ fonksiyonu $\mathsf{Q}$ içinde temsil edilebilir. Her karar verilebilir $R \subseteq \mathbb{N}^k$ kümesi de öyledir (@def:inc-representable).
 :::
 

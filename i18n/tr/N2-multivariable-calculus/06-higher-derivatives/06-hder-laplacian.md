@@ -1,7 +1,7 @@
 ---
 title: Laplace operatörü ve harmonik fonksiyonlar
 source: content/N2-multivariable-calculus/06-higher-derivatives/06-hder-laplacian.md
-source_hash: "9e86acfb"
+source_hash: "55ac5562"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $\Delta u = 0$ koşulu $u$'nun değerleri hakkında ne söyler? Düzlemde bir $\
 $h$ adımlı bir ızgarada beş noktalı şablon. Merkezdeki değerin ağırlığı $-4$, dört komşunun her birinin ağırlığı $1$'dir. Ağırlıklı toplam $h^2$'ye bölününce merkezdeki Laplace operatörünün yaklaşık değeri elde edilir. Harmonik bir fonksiyon için merkezdeki değer, dört komşunun ortalamasına yakındır.
 :::
 
-::: proposition prop:hder-five-point (Beş nokta formülü)
+::: proposition prop:hder-five-point (Beş nokta formülü) {lean="none: the proof needs Taylor's formula of order three along each axis, and it is long"}
 $u$ fonksiyonu, merkezi $\mathbf{a}$ ve yarı kenarı $h$ olan kareyi içeren $U \subseteq \mathbb{R}^2$ açık kümesinde $C^4$ sınıfından olsun. $M$, bu kare üzerinde $|u_{xxxx}|$ ve $|u_{yyyy}|$ için bir sınır olsun. O zaman
 $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u(\mathbf{a} + h\mathbf{e}_2) + u(\mathbf{a} - h\mathbf{e}_2) - 4u(\mathbf{a})}{h^2} - \Delta u(\mathbf{a}) \Big| \le \frac{M h^2}{6} . $$
 :::

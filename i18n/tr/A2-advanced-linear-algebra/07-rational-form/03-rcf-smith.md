@@ -1,7 +1,7 @@
 ---
 title: F[x] üzerindeki matrisler ve Smith biçimi
 source: content/A2-advanced-linear-algebra/07-rational-form/03-rcf-smith.md
-source_hash: "fc0c818b"
+source_hash: "bf3610a5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ her $d_i$ monikse ve $d_1 \mid d_2 \mid \dots \mid d_r$ ise matrise **Smith biç
 
 Smith biçiminin var olduğunu ve tek olduğunu ispatlamak için işlemlerin bir değişmezine ihtiyacımız var. $1 \leq j \leq \min(m, k)$ için $D_j(M)$, $M$'nin bütün $j \times j$ minörlerinin monik EBOB'u olsun. Hepsi $0$ ise $D_j(M) = 0$ alınır.
 
-::: lemma lem:rcf-minors (Minörlerin EBOB'ları)
+::: lemma lem:rcf-minors (Minörlerin EBOB'ları) {lean="none: Mathlib has no gcd of the minors of a matrix over a polynomial ring, the determinantal divisors"}
 $M \approx N$ ise her $j$ için $D_j(M) = D_j(N)$ olur.
 :::
 
@@ -39,7 +39,7 @@ $M \approx N$ ise her $j$ için $D_j(M) = D_j(N)$ olur.
 Tek bir satır işlemini kontrol etmek yeterlidir; sütunlar için durum aynıdır. Bir yer değiştirme ya da bir sabitle çarpma, her $j \times j$ minörü en çok bir sabit çarpanla değiştirir. $N$, $M$'den $s$ satırının $q$ katının $t$ satırına eklenmesiyle elde edilsin. $N$'nin $t$ satırını kullanmayan ya da hem $s$ hem $t$ satırlarını kullanan bir $j \times j$ minörü, $M$'nin aynı minörüne eşittir. $t$ satırını kullanan ama $s$ satırını kullanmayan bir minör, bir satırdaki toplam kuralına (A1, @thm:det-unique) göre, $M$'nin minörü ile $M$'nin bir minörünün $q$ katının toplamına eşittir. Her durumda $N$'nin minörü, $M$'nin minörlerinin $F[x]$ üzerinde bir bileşimidir, bu yüzden $D_j(M)$, $D_j(N)$'yi böler. Ters işlem karşıtını verir ve ikisi de monik olduğundan eşitlik çıkar.
 :::
 
-::: theorem thm:rcf-smith-form (Smith biçimi)
+::: theorem thm:rcf-smith-form (Smith biçimi) {lean="none: Mathlib has the Smith normal form of a submodule over a principal ideal domain, but not the Smith form of a matrix over F[x] with its entries from the minors"}
 $F[x]$ üzerindeki her $M$ matrisi, Smith biçiminde olan tek bir matrise denktir. Bu matrisin köşegen elemanları şunlardır:
 $$ d_1 = D_1(M), \qquad d_j = \frac{D_j(M)}{D_{j-1}(M)} \quad (j = 2, \dots, r), $$
 burada $r$, $D_j(M) \neq 0$ olan en büyük $j$'dir.

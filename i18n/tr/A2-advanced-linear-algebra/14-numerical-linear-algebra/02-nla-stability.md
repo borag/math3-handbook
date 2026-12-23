@@ -1,7 +1,7 @@
 ---
 title: Geriye doğru kararlılık
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/02-nla-stability.md
-source_hash: "3bd505da"
+source_hash: "b09df988"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bunu ispatlamıyoruz; ispatı [@higham2002], Bölüm 19 verir. Yok etme farklıd
 $$ \rho_n = \frac{\max_{i, j} \lvert u_{ij} \rvert}{\max_{i, j} \lvert a_{ij} \rvert} , $$
 Burada paydaki maksimum, yok etmenin bütün ara matrisleri üzerinden alınır. Wilkinson'ın [@wilkinson1961] hata çözümlemesi, [@higham2002], Bölüm 9'daki biçimiyle, hesaplanan $\hat{L}$ ve $\hat{U}$ matrislerinin eleman eleman $\lvert \Delta A \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert$ olmak üzere $\hat{L} \hat{U} = PA + \Delta A$ eşitliğini sağladığını gösterir. $\lvert \hat{l}_{ij} \rvert \le 1$ ile bu, $\lvert \Delta a_{ij} \rvert \le \gamma_n \, n \rho_n \max \lvert a_{ij} \rvert$ verir. Yani kısmi pivotlamalı yok etme, $\rho_n$ küçük olduğunda geriye doğru kararlıdır.
 
-::: proposition prop:nla-growth (Büyüme çarpanı)
+::: proposition prop:nla-growth (Büyüme çarpanı) {lean="none: the proof follows the entries through each step of elimination with partial pivoting, and it is long"}
 Tersinir bir $n \times n$ matris üzerinde kısmi pivotlamalı yok etmede $\rho_n \le 2^{n - 1}$ olur. Bu sınıra, köşegeninde ve son sütununda 1, köşegenin altında $-1$, başka yerlerde 0 bulunan $W_n$ matrisi ulaşır.
 :::
 

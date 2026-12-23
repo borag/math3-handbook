@@ -1,7 +1,7 @@
 ---
 title: Minimax yaklaşımı
 source: content/C1-numerical-analysis/04-best-approximation/04-bap-minimax.md
-source_hash: "38669068"
+source_hash: "923898d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $f \in C[a, b]$ ve $n \ge 0$ olsun. $\lVert f - p^* \rVert_\infty = E_n(f)$ koş
 @thm:bap-existence gereğince bir minimax yaklaşımı vardır. $a \le x_1 < x_2 < \dots < x_m \le b$ noktaları ve bir $\sigma = \pm 1$ işareti için şu eşitlikler sağlanıyorsa, $e = f - p$ hatasının $m$ noktada eşit salınım yaptığını söyleriz:
 $$ e(x_i) = \sigma \, (-1)^{i} \, \lVert e \rVert_\infty \qquad (i = 1, \dots, m) . $$ {#eq:bap-alternation}
 
-::: theorem thm:bap-equioscillation (Eşit salınım teoremi)
+::: theorem thm:bap-equioscillation (Eşit salınım teoremi) {lean="none: Mathlib has no theory of best uniform approximation by polynomials, and the proof is long"}
 $f \in C[a, b]$ ve $p \in \mathcal{P}_n$ olsun. O zaman $p$ polinomu, $f$ için $n$. dereceden bir minimax yaklaşımıdır ancak ve ancak $f - p$ hatası $[a, b]$ içinde $n + 2$ noktada eşit salınım yapıyorsa. Minimax yaklaşımı tektir.
 :::
 
@@ -46,7 +46,7 @@ Bir karşı örnek: daha az noktada eşit salınım yeterli değildir. $[0, 1]$ 
 
 Yeterlilik argümanı daha fazlasını ispatlar: büyüklükleri eşit olmasa bile her işaret değişimi $E_n(f)$ için bir alt sınır verir.
 
-::: proposition prop:bap-de-la-vallee-poussin (de la Vallée Poussin alt sınırı)
+::: proposition prop:bap-de-la-vallee-poussin (de la Vallée Poussin alt sınırı) {lean="none: the proof needs the best uniform approximation E_n of f, which Mathlib does not have"}
 $p \in \mathcal{P}_n$ olsun ve $a \le x_1 < \dots < x_{n + 2} \le b$ noktalarında $f - p$ sıfırdan farklı ve dönüşümlü işaretli değerler alsın. O zaman şu eşitsizlikler geçerlidir:
 $$ \min_{i} \lvert f(x_i) - p(x_i) \rvert \le E_n(f) \le \lVert f - p \rVert_\infty . $$
 :::

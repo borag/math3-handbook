@@ -1,7 +1,7 @@
 ---
 title: Karar verilebilir ama uygulanabilir değil
 source: content/F5-computability/14-time/03-pnp-feasible.md
-source_hash: "263168eb"
+source_hash: "61c3f5e6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Durma çalışmalarının süresini sınırlayan hesaplanabilir bir fonksiyon yo
 
 Bir Turing makinesi $M$'yi, satırlarını listeleyen $\{ 0, 1 \}$ üzerindeki bir $\langle M \rangle$ kelimesiyle kodlarız. Hiç ulaşılmayan durumların satırları hiçbir şeyi değiştirmez, bu yüzden her makinenin istenildiği kadar uzun kodları vardır. $\{ 0, 1, \# \}$ üzerindeki kelimeler her simge için iki bitle kodlanır. Bu, süreleri yalnızca sabit bir çarpanla değiştirir. $\mathrm{bin}(t)$, $t$'nin ikili yazılışıdır.
 
-::: definition def:pnp-bounded-halting (Sınırlı durma)
+::: definition def:pnp-bounded-halting (Sınırlı durma) {lean="none: the definition uses a coding of machines as words, which this library has not stated yet"}
 Şu kümeye **sınırlı durma problemi** (bounded halting problem) denir:
 $$ \mathrm{BH} = \{ \langle M \rangle \# w \# 1^t : M \text{ makinesi } w \text{ üzerinde } t \text{ adım içinde durur} \} . $$
 $\mathrm{BH}_2$, $1^t$ yerine $\mathrm{bin}(t)$ yazılmış aynı kümedir.
 :::
 
-::: proposition prop:pnp-bounded-halting-decidable (Sınırlı durma)
+::: proposition prop:pnp-bounded-halting-decidable (Sınırlı durma) {lean="none: the proof needs bounded halting, which this library has not stated yet"}
 $m$, girdinin uzunluğu olsun.
 
 1. Üç şeritli bir makine $\mathrm{BH}$ kümesine $O(m^2)$ adımda karar verir, dolayısıyla $\mathrm{BH} \in \mathrm{P}$.
@@ -36,7 +36,7 @@ $\mathrm{BH}_2 \notin \mathrm{P}$ ispatındaki $N$ makinesi, @fig:halt-diagonal 
 
 P'nin dışındaki bir küme yapay görünmek zorunda değildir. Presburger aritmetiği karar verilebilirdir (@thm:pa-presburger-complete), ama ona karar veren her yöntem yavaştır.
 
-::: theorem thm:pnp-fischer-rabin (Fischer ve Rabin, ispatsız)
+::: theorem thm:pnp-fischer-rabin (Fischer ve Rabin, ispatsız) {lean="none: the book states this result without a proof"}
 Şu koşulu sağlayan bir $c > 0$ vardır: $\mathcal{L}_+$ dilinin (@def:pa-presburger) $\sigma$ cümleleri için $\mathfrak{N}_+ \models \sigma$ önermesine karar veren her Turing makinesi, yeterince büyük her $n$ için uzunluğu $n$ olan bir cümlede $2^{2^{c n}}$ adımdan fazla zaman alır [@fischer1974].
 :::
 
@@ -48,7 +48,7 @@ Bir h.s. küme, karar verilebilir bir bağıntıda bir $y$ bulunmasını ister (
 $A \subseteq \{ 0, 1 \}^*$ için bir *doğrulayıcı* (verifier), bir $p$ polinomuyla birlikte bir $V$ makinesidir. $V$, $x \# y$ biçimindeki kelimelerden oluşan bir kümeye polinom zamanda karar verir. $x \in A$ ancak ve ancak $|y| \le p(|x|)$ olan bir $y \in \{ 0, 1 \}^*$ için $V$, $x \# y$ üzerinde $1$ cevabını veriyorsa geçerlidir. NP, bir doğrulayıcısı olan kümelerin sınıfıdır, coNP ise onların tümleyenlerinin sınıfıdır. Polinom zamanda hesaplanabilen ve ancak ve ancak $x \in A$ ise $f(x) \in B$ olan bir $f$ fonksiyonu varsa $A \le_p B$ yazarız. $B \in \mathrm{NP}$ kümesi, her $A \in \mathrm{NP}$ için $A \le_p B$ ise *NP-tam*dır. coNP-tam kümeler de aynı biçimde tanımlanır.
 :::
 
-::: proposition prop:pnp-np-sigma-one (NP, sınırlı $\Sigma_1$'dir)
+::: proposition prop:pnp-np-sigma-one (NP, sınırlı $\Sigma_1$'dir) {lean="none: the proof is long and is left to a later pass"}
 $A \subseteq \{ 0, 1 \}^*$ için aşağıdakiler denktir.
 
 1. $A \in \mathrm{NP}$.

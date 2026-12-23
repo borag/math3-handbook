@@ -1,7 +1,7 @@
 ---
 title: Değişmeli aileler
 source: content/A2-advanced-linear-algebra/09-spectral/05-spec-commuting.md
-source_hash: "ef137625"
+source_hash: "81f7bdbe"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bölüm 4, köşegenleştirilebilir iki operatörün ancak ve ancak değişmeli 
 
 ## Bir aile için ortak bir ortonormal taban
 
-::: theorem thm:spec-commuting (Değişmeli normal operatörler)
+::: theorem thm:spec-commuting (Değişmeli normal operatörler) {lean="none: Mathlib has a common basis of eigenvectors for commuting symmetric operators, but not for commuting normal operators on a complex space"}
 $\mathcal{F}$, sonlu boyutlu bir karmaşık iç çarpım uzayı $V$ üzerindeki normal operatörlerin bir kümesi olsun ve $\mathcal{F}$ içindeki her $S$ ve $T$ için $ST = TS$ olsun. O zaman $V$'nin, $\mathcal{F}$ içindeki her operatörün özvektörü olan vektörlerden oluşan bir ortonormal tabanı vardır. Tersine, özvektörlerden oluşan ortak bir ortonormal tabanı olan operatörler normaldir ve birbiriyle değişmelidir.
 :::
 

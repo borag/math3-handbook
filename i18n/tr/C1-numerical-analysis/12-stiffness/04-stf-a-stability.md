@@ -1,7 +1,7 @@
 ---
 title: A-kararlılık ve L-kararlılık
 source: content/C1-numerical-analysis/12-stiffness/04-stf-a-stability.md
-source_hash: "f058a21e"
+source_hash: "5ef22ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Açık bir çok adımlı yöntem için $\beta_k = 0$ ve $\alpha_k = 1$ olduğund
 
 Rasyonel bir $R$ için A-kararlılığı kontrol etmek üzere yarı düzlemin her noktasını denemek gerekmez. Sınır yeterlidir.
 
-::: proposition prop:stf-maximum-principle (Sanal eksen üzerinde test)
+::: proposition prop:stf-maximum-principle (Sanal eksen üzerinde test) {lean="none: the proof needs the maximum modulus principle for a rational function on the left half plane, and it is long"}
 Kararlılık fonksiyonu $R$ olan bir Runge-Kutta yöntemi, ancak ve ancak $R$'nin $\mathbb{C}^{-}$ içinde kutbu yoksa ve tüm gerçek $y$ için $\lvert R(i y) \rvert \le 1$ ise A-kararlıdır.
 :::
 

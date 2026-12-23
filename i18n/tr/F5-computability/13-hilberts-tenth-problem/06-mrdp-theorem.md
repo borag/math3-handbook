@@ -1,7 +1,7 @@
 ---
 title: MRDP teoremi
 source: content/F5-computability/13-hilberts-tenth-problem/06-mrdp-theorem.md
-source_hash: "2cfb7a42"
+source_hash: "0296ed13"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $I_1, \dots, I_n$ programı (@def:rgm-program), $\mathrm{halt}$ içermiyorsa ve 
 
 $s$ adımlı bir çalışmayı, $(\ell_t; r_{0, t}, \dots, r_{m, t})$ konfigürasyonlarını ve $B = 2^K$ tabanını sabitleyin. Her $t$ adımını $B^t$ yerine koyun: $I = \sum_{t \le s} B^t$, $R_j = \sum_t r_{j, t} B^t$ olsun; $Z_j$ sayısının basamağı $r_{j, t} > 0$ olan yerde $1$ olsun; $L_i$ sayısının basamağı $\ell_t = i$ olan yerde $1$ olsun. $\mathrm{dec}(r, k)$ içeren bir $i$ satırı için, $M_i$ sayısının basamağı $\ell_t = i$ ve $r_{r, t} > 0$ olan yerde $1$ olsun ve $X_i = L_i + Z_r - 2 M_i$ alın.
 
-::: proposition prop:mrdp-register (Bir çalışmanın aritmetikleştirilmesi)
+::: proposition prop:mrdp-register (Bir çalışmanın aritmetikleştirilmesi) {lean="none: the proof codes a run of a register machine in digits, and it is long"}
 $I_1, \dots, I_n$, $R_0, \dots, R_m$ yazmaçlı normal biçimde bir program olsun ve $x \in \mathbb{N}^k$ için $j = 0$ ve $j > k$ iken $x_j = 0$ olsun. $x$ girdisi üzerindeki çalışma ancak ve ancak aşağıdakileri sağlayan $s$, $K$, $B$, $I$, $R_j$, $Z_j$, $L_i$, $M_i$ ve $X_i$ varsa $n + 1$. satıra ulaşır:
 
 1. $B = 2^K$, $B / 2 > n + 1$ ve her $j$ için $B / 2 > x_j$;

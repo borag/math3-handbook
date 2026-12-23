@@ -1,7 +1,7 @@
 ---
 title: Önek içermeyen karmaşıklık
 source: content/F5-computability/12-kolmogorov-complexity/05-kolm-prefix.md
-source_hash: "2d640455"
+source_hash: "6ae281c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tanım kümesi önek içermeyen olan makineye **önek içermeyen makine** (prefi
 
 $\{ \varepsilon \}$ dışındaki önek içermeyen bir küme, D12'deki anlamda bir önek kodudur ve oradaki Kraft eşitsizliği (@prop:grd-kraft) onun sonlu kısımlarını sınırlar. Eşitsizlik sonsuz kümelere de geçer.
 
-::: proposition prop:kolm-kraft (Kraft eşitsizliği)
+::: proposition prop:kolm-kraft (Kraft eşitsizliği) {lean="none: the proof is long and is left to a later pass"}
 $S$ önek içermeyen bir dizgi kümesi ise $\sum_{p \in S} 2^{-|p|} \le 1$ olur.
 :::
 
@@ -48,7 +48,7 @@ $M$ makinesine hilesiz yazı tura atışlarından bir programı bit bit verin ve
 
 $\Omega_{M, s}$, $|p| < s$ olan ve $M$'nin $s$ adım içinde durduğu $p$ dizgileri üzerinden $2^{-|p|}$ değerlerinin toplamı olsun. Bu rasyonel sayılar $s$'den hesaplanabilir, azalmaz ve limitleri $\Omega_M$'dir. Yani $\Omega_M$'ye aşağıdan yaklaşılır, tıpkı @prop:kolm-from-above içinde $C$'ye yukarıdan yaklaşıldığı gibi. $H$ için aşağıdaki algoritma aşamaları başka bir sırayla dizer ve aynı özellikleri taşır. $n$ girdisinden $|\alpha - q_n| \le 2^{-n}$ olan bir $q_n$ rasyonel sayısını hesaplayan bir program varsa, $\alpha$ gerçek sayısı *hesaplanabilirdir*. $\Omega$ için aşağıdan yaklaşımlar böyle bir sınırla birlikte hiçbir zaman gelmez.
 
-::: theorem thm:kolm-omega-halting ($\Omega$ durmaya karar verir)
+::: theorem thm:kolm-omega-halting ($\Omega$ durmaya karar verir) {lean="none: the statement uses a universal prefix-free machine, which this library has not stated yet"}
 $M$, tanım kümesi karar verilemez olan önek içermeyen bir makine olsun.
 
 1. Bir $r$ rasyonel sayısı $\Omega_M - 2^{-n} \le r < \Omega_M$ eşitsizliğini sağlıyorsa, $r$'yi bilen bir program, $|p| \le n$ olan her $p$ için $M$'nin $p$ üzerinde durup durmadığına karar verir.

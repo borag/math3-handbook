@@ -1,7 +1,7 @@
 ---
 title: "Değerler geçmişi özyinelemesi"
 source: content/F5-computability/03-primitive-recursion/05-prec-course-of-values.md
-source_hash: "d12065a1"
+source_hash: "78263ce2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ için $h$'nin $(x, y)$ noktasındak
 $$ \overline{h}(x, y) = \operatorname{code}\bigl(h(x, y - 1), h(x, y - 2), \dots, h(x, 0)\bigr), $$
 ve $\overline{h}(x, 0) = \operatorname{code}() = 0$ olur. O zaman $1 \le i \le y$ için $\operatorname{entry}(\overline{h}(x, y), i) = h(x, y - i)$ olur. $h(x, y)$ değerinin $x$, $y$ ve $\overline{h}(x, y)$ ile verildiği bir tanım, **değerler geçmişi özyinelemesi** (course-of-values recursion) ile bir tanımdır. $y$ üzerinden güçlü tümevarımla en çok bir fonksiyon tanımlar. Aşağıdaki ispat bir fonksiyonun gerçekten tanımlandığını gösterir.
 
-::: proposition prop:prec-course-of-values (Değerler geçmişi özyinelemesi)
+::: proposition prop:prec-course-of-values (Değerler geçmişi özyinelemesi) {lean="none: the proof needs the coding of sequences, which this library has not stated yet"}
 $g \colon \mathbb{N}^{k + 2} \to \mathbb{N}$ ilkel özyinelemeli olsun ve $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ fonksiyonu
 $$ h(x, y) = g\bigl(x, y, \overline{h}(x, y)\bigr) $$ {#eq:prec-course-of-values}
 eşitliğini bütün $x$ ve $y$ için sağlasın. O zaman $h$ ilkel özyinelemelidir. Aynı sonuç, $g \colon \mathbb{N}^2 \to \mathbb{N}$ ve $h \colon \mathbb{N} \to \mathbb{N}$ için $x$ olmadan da geçerlidir.

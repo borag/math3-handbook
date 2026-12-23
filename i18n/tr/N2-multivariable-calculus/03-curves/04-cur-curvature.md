@@ -1,7 +1,7 @@
 ---
 title: Eğrilik
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "8a436e89"
+source_hash: "9468156c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Birim hızlı iki parametrizasyon birbirinden bir $s \mapsto \pm s + c$ dönüş
 
 Yay uzunluğu parametresi nadiren açık biçimde yazılabilir (@pit:cur-arc-length-explicit), bu yüzden eğriliği verilen parametre cinsinden ifade etmemiz gerekir. $\mathbb{R}^3$ içinde vektörel çarpım bir formül verir; bir düzlem eğrisi de üçüncü koordinatı 0 olan bir uzay eğrisidir.
 
-::: proposition prop:curvature-plane-formula (Herhangi bir parametreden eğrilik)
+::: proposition prop:curvature-plane-formula (Herhangi bir parametreden eğrilik) {lean="none: the proof needs the reparametrization by arc length, which this library has not stated yet"}
 $\boldsymbol{\gamma}$, $\mathbb{R}^3$ içinde $C^2$ sınıfından regüler bir eğri olsun. Eğriliği şudur:
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{\lVert \boldsymbol{\gamma}' \rVert^3} . $$ {#eq:cur-curvature-space}
 $\boldsymbol{\gamma}(t) = (x(t), y(t))$ düzlem eğrisi için bu şuna dönüşür:

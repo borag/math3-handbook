@@ -1,7 +1,7 @@
 ---
 title: Newton yöntemi
 source: content/C1-numerical-analysis/02-nonlinear-equations/03-nle-newton.md
-source_hash: "a1af6921"
+source_hash: "cf6d74c1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ if math.Abs(dx) <= tol || math.IsNaN(dx) {
 
 @thm:newton-quadratic hataları $K e_n^2$ ile sınırlar. Sonraki teorem hatanın kesin ifadesini ve limitini verir.
 
-::: theorem thm:nle-newton-local (Newton yönteminin yerel yakınsaması)
+::: theorem thm:nle-newton-local (Newton yönteminin yerel yakınsaması) {lean="none: the proof needs Taylor's theorem with a remainder at each step and an induction that keeps the points in the interval, and it is long"}
 $f$, $I = [p - r, p + r]$ üzerinde iki kez sürekli türevlenebilir olsun. $f(p) = 0$ olsun, $I$ üzerinde $\lvert f' \rvert \ge m > 0$ ve $\lvert f'' \rvert \le M$ olsun ve $K = M/(2m)$ alın.
 
 1. $x_n \in I$ ise, $x_n$ ile $p$ arasındaki bir $\xi_n$ için $e_{n + 1} = \dfrac{f''(\xi_n)}{2 f'(x_n)} e_n^2$ olur.
@@ -48,7 +48,7 @@ $f$, $I = [p - r, p + r]$ üzerinde iki kez sürekli türevlenebilir olsun. $f(p
 
 $x^3 - 2x - 5$ ve $r = 0.5$ için $m = f'(p - r) = 5.628$, $M = f''(p + r) = 15.57$ ve $K = 1.383$ bulunur. O zaman $K r = 0.69 < 1$ olur, yani $[1.59, 2.59]$ aralığındaki her $x_0$ işe yarar. $x_0 = 3$ başlangıcı bu aralığın dışındadır ve onu sonraki önerme kapsar.
 
-::: proposition prop:nle-newton-convex (Monoton yakınsaklık)
+::: proposition prop:nle-newton-convex (Monoton yakınsaklık) {lean="none: the proof needs Taylor's theorem with a remainder at each step and a monotone limit, and it is long"}
 $f$, $[a, b]$ üzerinde iki kez türevlenebilir olsun ve bir $p$ köküne sahip olsun. $[a, b]$ üzerinde $f'$ hiçbir noktada sıfır olmasın ve $f''$ işaret değiştirmesin ($\ge 0$ ya da $\le 0$ olsun). $f' f'' \ge 0$ ise Newton yöntemi her $x_0 \in [p, b]$ için $p$'ye monoton olarak yakınsar; $f' f'' \le 0$ ise her $x_0 \in [a, p]$ için yakınsar.
 :::
 

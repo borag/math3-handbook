@@ -1,7 +1,7 @@
 ---
 title: Kullanım alanları
 source: content/F5-computability/12-kolmogorov-complexity/06-kolm-uses.md
-source_hash: "a465c1d9"
+source_hash: "8849919e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hücreleri tam sayılarla numaralandırın ve girdiyi $0, \dots, m - 1$ hücrele
 
 İki çalışmanın $b$'de aynı geçiş dizisine sahip olduğunu varsayın. Birinci girdinin sol kısmı ile ikinci girdinin sağ kısmının art arda gelmesinden oluşan girdide makine, $b$'nin solunda birinci çalışma gibi, sağında ikinci çalışma gibi çalışır. Buna *kes ve yapıştır* adımı denir.
 
-::: theorem thm:kolm-palindromes (Palindromlar tek şeritte karesel zaman ister)
+::: theorem thm:kolm-palindromes (Palindromlar tek şeritte karesel zaman ister) {lean="none: the proof uses crossing sequences of one tape machines, and it is long"}
 $M$, durum kümesi $Q$ olan tek şeritli bir Turing makinesi (@def:turm-machine) olsun. $M$, Pal gibi, $\{ 0, 1 \}$ üzerindeki her kelimede dursun ve durduğunda kafanın altında palindromlarda $1$, öteki kelimelerde $0$ bulunsun. $2^k \ge |Q|$ olacak şekilde bir $k \ge 1$ alın. Öyle bir $c$ sabiti vardır ki her $n \ge 1$ için uzunluğu $4n$ olan bir palindrom üzerinde $M$ en az
 $$ \frac{(2n + 1) \bigl( n - 2 \log_2(n + 1) - 2 \log_2(3n + 1) - c \bigr)}{k} $$
 adım atar.

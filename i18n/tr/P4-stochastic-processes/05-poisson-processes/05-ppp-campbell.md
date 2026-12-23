@@ -1,14 +1,14 @@
 ---
 title: "İşaretleme ve Campbell teoremi"
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "ff1b56c8"
+source_hash: "657618fd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Bir depremin bir anı ve bir büyüklüğü, bir sigortacıya gelen bir hasarın da bir anı ve bir miktarı vardır. Her $X_i$ noktasına, ikinci bir $M$ Polonya uzayında rastgele bir $Y_i$ işareti ekleyin. İşaretin dağılımı, $S$'den $M$'ye bir $K$ olasılık çekirdeği yoluyla (@def:cexp-kernel), noktanın yerine bağlı olabilir.
 
-::: theorem thm:ppp-marking (İşaretleme teoremi)
+::: theorem thm:ppp-marking (İşaretleme teoremi) {lean="none: the marking theorem needs the Laplace functional of a Poisson process, which is not in Lean yet"}
 $N$, $S$ üzerinde, noktaları $X_i$ ve yoğunluğu $\Lambda$ olan bir Poisson nokta süreci olsun. $\kappa, X_1, X_2, \ldots$ verildiğinde $Y_1, Y_2, \ldots$ işaretlerinin koşullu bağımsız ve $Y_i$'nin dağılımının $K(X_i, \cdot)$ olduğunu varsayın. O zaman $(X_i, Y_i)$ ikilileri $S \times M$ üzerinde bir Poisson nokta süreci oluşturur ve bunun $\hat\Lambda$ yoğunluğu şöyle verilir:
 $$ \hat\Lambda(A \times B) = \int_A K(x, B) \, \Lambda(dx) . $$ {#eq:ppp-marked-intensity}
 Her $x$ için $K(x, \cdot) = \nu$ ise $\hat\Lambda = \Lambda \otimes \nu$'dür.

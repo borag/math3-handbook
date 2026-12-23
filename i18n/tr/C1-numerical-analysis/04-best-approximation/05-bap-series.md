@@ -1,7 +1,7 @@
 ---
 title: Chebyshev serisi
 source: content/C1-numerical-analysis/04-best-approximation/05-bap-series.md
-source_hash: "c7b43531"
+source_hash: "8a126d02"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return c
 
 İlk hız, sonlu sayıda türevi olan fonksiyonlarla ilgilidir. $[-1, 1]$ üzerinde, sıçrayabileceği sonlu sayıda nokta dışında sürekli türevlenebilir olan bir $g$ fonksiyonu için $V(g)$, $\int_{-1}^{1} \lvert g' \rvert \, dx$ ile sıçramaların büyüklüklerinin toplamının toplamı olsun. Bu, $g$ fonksiyonunun toplam değişimidir.
 
-::: proposition prop:bap-bv-decay (Sınırlı pürüzsüzlük için azalma)
+::: proposition prop:bap-bv-decay (Sınırlı pürüzsüzlük için azalma) {lean="none: Mathlib has no Chebyshev series, and the proof needs integration by parts against a function of bounded variation"}
 $\nu \ge 0$ olsun, $f, f', \dots, f^{(\nu - 1)}$ fonksiyonları $[-1, 1]$ üzerinde sürekli olsun ve $f^{(\nu)}$ yukarıdaki türden, toplam değişimi $V$ olan bir fonksiyon olsun. O zaman $k > \nu$ için şu eşitsizlik geçerlidir:
 $$ \lvert a_k \rvert \le \frac{2V}{\pi \, k (k - 1) \cdots (k - \nu)} . $$
 :::
@@ -91,7 +91,7 @@ Dönüşüm birim çemberi, iki kez, $[-1, 1]$ üzerine gönderir ve $1 < \lvert
 $[-1, 1]$ aralığının (kalın) çevresinde $\rho = 1.22$, $1.5$ ve $2$ için Bernstein elipsleri $E_\rho$. Runge fonksiyonunun $\pm i/5$ kutupları (noktalar), $\rho = 1.2198$ olan elips (vurgulu) üzerinde durur.
 :::
 
-::: theorem thm:bap-analytic-decay (Analitik fonksiyonlar için azalma)
+::: theorem thm:bap-analytic-decay (Analitik fonksiyonlar için azalma) {lean="none: the proof needs Chebyshev series and a contour integral on the Bernstein ellipse, which Mathlib does not have"}
 $f$, $E_\rho$ ile sınırlanan açık bölgede analitik olsun ve orada $\lvert f \rvert \le M$ olsun. O zaman
 1. $k \ge 1$ için $\lvert a_k \rvert \le 2M \rho^{-k}$;
 2. $f_n$ kesilmiş serisi için $\lVert f - f_n \rVert_\infty \le \dfrac{2M \rho^{-n}}{\rho - 1}$;

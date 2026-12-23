@@ -1,7 +1,7 @@
 ---
 title: "Kolmogorov-Chentsov teoremi"
 source: content/P4-stochastic-processes/10-brownian-construction/03-bmc-chentsov.md
-source_hash: "e83feae1"
+source_hash: "8f546ec1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bir süreci dyadik anlarda bildiğimizi varsayın. Oradaki yolu düzgün sürekl
 
 N3'ten anımsayın: bir $A \subseteq \mathbb{R}$ kümesi üzerindeki bir $f$ fonksiyonu, $\lvert f(t) - f(s) \rvert \le L \lvert t - s \rvert^\gamma$ eşitsizliğini bütün $s, t \in A$ için sağlayan bir $L$ varsa $\gamma > 0$ mertebesinden Hölder süreklidir. Sınırlı bir küme üzerinde daha büyük bir $\gamma$ daha güçlü bir istektir. N3, $\gamma \le 1$ alır. Biz $\gamma > 1$'e de izin veririz, ama o zaman bir aralık üzerinde bu özellik yalnızca sabit fonksiyonlarda vardır.
 
-::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov teoremi)
+::: theorem thm:bmc-kolmogorov-chentsov (Kolmogorov-Chentsov teoremi) {lean="none: Mathlib has the moment condition IsKolmogorovProcess but not the Kolmogorov-Chentsov theorem"}
 $(X_t)_{t \ge 0}$ gerçek bir süreç olsun. Öyle $\alpha, \beta > 0$ ve her $T > 0$ için öyle bir $C_T$ sabiti olduğunu varsayın ki
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C_T \lvert t - s \rvert^{1 + \beta} \qquad \text{şu değerlerin her biri için: } s, t \in [0, T] . $$ {#eq:bmc-moment}
 O zaman $X$'in öyle bir $\tilde X$ modifikasyonu vardır ki $\tilde X$'in her yolu süreklidir ve her $\gamma \in (0, \beta/\alpha)$ ve her $T > 0$ için her yolu $[0, T]$ üzerinde $\gamma$ mertebesinden Hölder süreklidir.

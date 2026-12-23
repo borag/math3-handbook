@@ -1,7 +1,7 @@
 ---
 title: Ters yineleme ve Rayleigh bölümü yinelemesi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/03-evc-inverse.md
-source_hash: "e95a2ecf"
+source_hash: "de825ba8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ x = unit(y)           // x_{k+1} = y / ||y||
 rq = append(rq, Rayleigh(A, x))
 ```
 
-::: proposition prop:evc-inverse-rate (Ters yinelemenin hızı)
+::: proposition prop:evc-inverse-rate (Ters yinelemenin hızı) {lean="none: the proof needs the expansion of the iterates in a basis of eigenvectors and bounds of the angles, and it is long"}
 $A$ köşegenleştirilebilir olsun. $\lambda_j$, $\sigma$'ya en yakın özdeğer, $\lambda_k$ ise ondan sonra en yakın özdeğer olsun ve $\lvert \lambda_j - \sigma \rvert < \lvert \lambda_k - \sigma \rvert$ sağlansın. $x_0$'ın $v_j$ boyunca bileşeni sıfırdan farklı olsun. O zaman ters yineleme $v_j$ doğrusuna yakınsar ve
 $$ \sin \angle(x_m, v_j) \le C \, \Bigl\lvert \frac{\lambda_j - \sigma}{\lambda_k - \sigma} \Bigr\rvert^{m} . $$ {#eq:evc-inverse-rate}
 $A$ gerçek simetrikse tanjant için @eq:evc-power-tan sınırı bu oranla geçerlidir ve Rayleigh bölümünün hatası bu oranın karesi çarpanıyla küçülür.
@@ -52,7 +52,7 @@ x = unit(luSolve(b, p, x)) // x_{k+1} solves (A - sigma_k I) y = x_k, scaled
 
 Her adım yeni bir ayrışım gerektirir. Bu, yoğun bir matris için $\frac{2}{3} n^{3}$ flop, üç köşegenli bir matris için ise yalnızca $O(n)$ flop tutar. Simetrik matrislerde yakınsama kübiktir.
 
-::: theorem thm:evc-rqi-cubic (Rayleigh bölümü yinelemesinin kübik yakınsaması)
+::: theorem thm:evc-rqi-cubic (Rayleigh bölümü yinelemesinin kübik yakınsaması) {lean="none: the proof is long: a bound of the Rayleigh quotient and an induction on the angles of the iterates"}
 $A$ gerçek simetrik olsun; basit bir $\lambda_j$ özdeğeri, buna ait birim $v_j$ özvektörü ve $g = \min_{i \ne j} \lvert \lambda_i - \lambda_j \rvert$ boşluğu olsun ve $M = 2(\lambda_{\max} - \lambda_{\min})/g$ olsun. Rayleigh bölümü yinelemesinin yinelemeleri için $\theta_k = \angle(x_k, v_j)$ olsun ve $M \tan^{2} \theta_0 < 1$ varsayılsın. O zaman her $\sigma_k$ kaydırmasının $\lambda_j$'ye uzaklığı $g/2$'den azdır ve hiçbir $\sigma_k$, $\lambda_j$'ye eşit olmadığı sürece şu eşitsizlik geçerlidir:
 $$ \tan \theta_{k + 1} \le M \tan^{3} \theta_k . $$ {#eq:evc-rqi-cubic}
 :::

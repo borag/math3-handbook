@@ -1,7 +1,7 @@
 ---
 title: "Kısıtlama, süperpozisyon, dönüşüm ve seyreltme"
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "216c08ab"
+source_hash: "d5f30598"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Birim dairede hızı $40$ olan bir sürecin, numpy tohumu $2$ ile bir simülasyo
 
 Her noktayı, yerine bağlı bir olasılıkla tutun.
 
-::: proposition prop:ppp-thinning (Yere göre seyreltme)
+::: proposition prop:ppp-thinning (Yere göre seyreltme) {lean="none: the proof rests on the marking theorem, which is not in Lean yet"}
 $N$, noktaları $X_i$ ve yoğunluğu $\Lambda$ olan bir Poisson nokta süreci ve $p \colon S \to [0, 1]$ ölçülebilir olsun. Noktalar verildiğinde bağımsız madenî paralar atın ve $X_i$'yi $p(X_i)$ olasılıkla tutun. Tutulan noktalar ve öteki noktalar, yoğunlukları $\Lambda_1(A) = \int_A p \, d\Lambda$ ve $\Lambda_0(A) = \int_A (1 - p) \, d\Lambda$ olan iki bağımsız Poisson nokta süreci oluşturur.
 :::
 

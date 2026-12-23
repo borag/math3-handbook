@@ -1,7 +1,7 @@
 ---
 title: En küçük kareler ve ortogonal polinomlar
 source: content/C1-numerical-analysis/04-best-approximation/02-bap-least-squares.md
-source_hash: "0066af3e"
+source_hash: "1f98e44c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hiçbir matris çözülmez ve dereceyi artırmak, diğer terimleri değiştirmed
 
 Gram-Schmidt, $O(n^2)$ iç çarpıma mal olur ve kayan noktada ortogonalliği kaybedebilir. Çok daha kısa bir yol vardır.
 
-::: theorem thm:bap-three-term (Üç terimli indirgeme bağıntısı)
+::: theorem thm:bap-three-term (Üç terimli indirgeme bağıntısı) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 Bir $w$ ağırlığı için monik ortogonal polinomlar $p_0 = 1$, $p_1 = x - \alpha_0$ ve **üç terimli indirgeme bağıntısı**nı (three-term recurrence) sağlar:
 $$ p_{k + 1}(x) = (x - \alpha_k) \, p_k(x) - \beta_k \, p_{k - 1}(x) \qquad (k \ge 1) , $$ {#eq:bap-three-term}
 burada katsayılar şunlardır:
@@ -86,7 +86,7 @@ $[-1, 1]$ üzerinde $e^{x}$ için, $\langle e^{x}, 1 \rangle = e - e^{-1}$ ve $\
 
 @fig:bap-legendre içindeki $P_k$ polinomunun sıfırları gerçek, basit ve aralığın içindedir. Bu her ağırlık için geçerlidir ve Bölüm 6, bu sıfırları Gauss kuadratürünün düğümleri olarak kullanır.
 
-::: proposition prop:bap-zeros-real (Ortogonal polinomların sıfırları)
+::: proposition prop:bap-zeros-real (Ortogonal polinomların sıfırları) {lean="none: Mathlib has no orthogonal polynomials for a general weight"}
 $k \ge 1$ için, $(a, b)$ üzerindeki bir $w$ ağırlığına göre ortogonal olan $p_k$ polinomunun $k$ tane farklı gerçek sıfırı vardır ve hepsi $(a, b)$ içindedir.
 :::
 

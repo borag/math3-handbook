@@ -1,7 +1,7 @@
 ---
 title: "Güçlü Markov özelliği"
 source: content/P4-stochastic-processes/12-continuous-martingales/05-ctm-strong-markov.md
-source_hash: "d4caa87a"
+source_hash: "226e9f59"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Sabit tutulan bir $s$ anından sonra bir Brown hareketi yeniden başlar. Aynıs�
 
 Bu kısımda ve sonraki iki kısımda $B$, $\mathbb{R}^d$'de $B_0 = 0$ olan bir Brown hareketidir, dolayısıyla koordinatları bağımsız gerçek Brown hareketleridir. Bütün yolları sürekli olacak biçimde onu sıfır olasılıklı bir olay üzerinde yeniden tanımlarız. $\mathcal{F}_t = \sigma(B_u : u \le t)$ olsun. $x \in \mathbb{R}^d$ için $x + B$ süreci, başlangıcı $x$ olan bir Brown hareketidir ve $B$'nin başlangıcı $x$ ise $\mathbb{P}_x$ ve $\mathbb{E}_x$ yazarız.
 
-::: theorem thm:ctm-strong-markov (Güçlü Markov özelliği)
+::: theorem thm:ctm-strong-markov (Güçlü Markov özelliği) {lean="none: the strong Markov property of Brownian motion has a long proof that is not in Lean yet"}
 $\tau$, $(\mathcal{F}_{t+})$ için, hemen hemen kesin olarak $\tau < \infty$ olan bir durma zamanı olsun. O zaman $W_t = B_{\tau + t} - B_\tau$, $t \ge 0$, başlangıcı $0$ olan bir Brown hareketidir ve $\mathcal{F}_{\tau+}$'dan bağımsızdır.
 :::
 
@@ -38,7 +38,7 @@ $d = 1$ için $g = \sup\{t \le 1 : B_t = 0\}$ olsun. O zaman hemen hemen kesin o
 
 Bölüm 11, $d = 1$ için hemen hemen kesin olarak $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$ sıfır kümesinin kapalı ve sınırsız olduğunu, Lebesgue ölçüsünün $0$ olduğunu ve $0$'ın bu kümede yalıtılmış olmadığını gösterir. Rastgele bir zamandaki başka bir sıfırın yalıtılmış olup olamayacağını açık bırakır.
 
-::: corollary cor:ctm-zero-set-perfect (Yalıtılmış sıfır yoktur)
+::: corollary cor:ctm-zero-set-perfect (Yalıtılmış sıfır yoktur) {lean="none: the proof rests on the strong Markov property of Brownian motion, which is not in Lean yet"}
 $d = 1$ olsun. Hemen hemen kesin olarak $\mathcal{Z}$'nin hiçbir noktası $\mathcal{Z}$'de yalıtılmış değildir. Demek ki hemen hemen kesin olarak $\mathcal{Z}$ sayılamazdır.
 :::
 

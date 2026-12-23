@@ -1,7 +1,7 @@
 ---
 title: Sabit nokta yinelemesi
 source: content/C1-numerical-analysis/02-nonlinear-equations/02-nle-fixed-point.md
-source_hash: "f3ad3a70"
+source_hash: "dc3410ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ ise $\lambda$, $q$ mertebesinin **asimptotik hata sabiti**dir (asymptotic error 
 
 Bu anlamda $q > 1$ mertebesi süperlineer yakınsama verir. $\lambda$ sabiti büyük $n$ için kazanılan basamakları belirler. @def:order-of-convergence içindeki $C$ sınırı ise tüm $n \ge N$ için geçerlidir. Bir karşı örnek: $e_n = 1/n!$ süperlineer yakınsar, ama her $q > 1$ için $\lvert e_{n + 1} \rvert / \lvert e_n \rvert^q \to \infty$ olur, bu yüzden 1'in üstündeki hiçbir mertebenin sonlu bir sabiti yoktur.
 
-::: theorem thm:nle-fixed-point-order (Bir sabit nokta yinelemesinin mertebesi)
+::: theorem thm:nle-fixed-point-order (Bir sabit nokta yinelemesinin mertebesi) {lean="none: the proof needs Taylor's theorem with a remainder at each step and a limit of the error ratios, and it is long"}
 $q \ge 2$ olsun, $g$ bir $p$ sabit noktası yakınında $q$ kez sürekli türevlenebilir olsun ve şu koşul sağlansın:
 $$ g'(p) = \dots = g^{(q - 1)}(p) = 0 \ne g^{(q)}(p) . $$
 O zaman $p$'ye yakın $x_0$ için yineleme $p$'ye yakınsar ve her $n$ için $e_n \ne 0$ ise
@@ -89,7 +89,7 @@ if d == 0 {
 xn := x - (y-x)*(y-x)/d
 ```
 
-::: theorem thm:nle-steffensen (Steffensen yönteminin mertebesi 2'dir)
+::: theorem thm:nle-steffensen (Steffensen yönteminin mertebesi 2'dir) {lean="none: the proof needs Taylor's theorem with a remainder for g at two points and a limit as x tends to p, and it is long"}
 $g$, bir $p$ sabit noktası yakınında iki kez sürekli türevlenebilir olsun ve $\lambda = g'(p) \ne 1$ olsun. O zaman $p$'ye yakın $x \ne p$ için @eq:nle-steffensen paydası 0 değildir ve
 $$ \frac{S(x) - p}{(x - p)^2} \to \frac{\lambda \, g''(p)}{2 (\lambda - 1)} \qquad (x \to p) . $$
 :::

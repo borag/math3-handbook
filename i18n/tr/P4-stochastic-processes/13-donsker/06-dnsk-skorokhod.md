@@ -1,7 +1,7 @@
 ---
 title: "Bir Brown yolunun içinde bir yürüyüş"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "adee979f"
+source_hash: "90555da4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\xi$'nin yalnızca iki $u < 0 < v$ değeri varsa ve ortalaması $0$ ise $(u, v)
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 Genel bir dağılım için iki düzeyi rastgele çekeriz.
 
-::: theorem thm:dnsk-skorokhod-embedding (Skorokhod gömmesi)
+::: theorem thm:dnsk-skorokhod-embedding (Skorokhod gömmesi) {lean="none: the proof rests on optional stopping and the strong Markov property for Brownian motion, which are not in Lean yet"}
 $\mu$, $\mathbb{R}$ üzerinde ortalaması $0$ ve varyansı $\sigma^2 \in (0, \infty)$ olan bir dağılım olsun.
 
 1. $U < 0 < V$ ya da $U = V = 0$ olan ve aşağıdakini sağlayan bir $(U, V)$ rastgele değişken çifti vardır. $B$, $(U, V)$'den bağımsız bir Brown hareketi ve $\tau = \inf\{t \ge 0 : B_t \notin (U, V)\}$ olsun. O zaman $B_\tau$'nun dağılımı $\mu$'dür ve $\mathbb{E}[\tau] = \sigma^2$'dir.
@@ -101,7 +101,7 @@ $0.01$ zaman adımı ve $3$ tohumuyla $20000$ çalıştırmada $-1, 0, 2$ değer
 
 ## Gömülmüş yürüyüş yola yakındır
 
-::: proposition prop:dnsk-donsker-embedding (Gömmeyle Donsker)
+::: proposition prop:dnsk-donsker-embedding (Gömmeyle Donsker) {lean="none: the proof rests on the Skorokhod embedding, which is not in Lean yet"}
 $\sigma^2 = 1$ olsun ve $B$ ile $\tau_k$, @thm:dnsk-skorokhod-embedding teoreminin 2. maddesindeki gibi olsun. $\widetilde{W}_n$, $S_k = B_{\tau_k}$'nin ölçeklenmiş yürüyüşü ve $B^{(n)}_t = B_{nt} / \sqrt n$ olsun. O zaman her $B^{(n)}$ bir Brown hareketidir ve şu geçerlidir:
 $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qquad \text{olasılıkta.} $$
 :::

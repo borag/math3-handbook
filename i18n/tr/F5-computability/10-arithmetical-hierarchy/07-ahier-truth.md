@@ -1,7 +1,7 @@
 ---
 title: Doğruluk ve hiyerarşi
 source: content/F5-computability/10-arithmetical-hierarchy/07-ahier-truth.md
-source_hash: "df45700b"
+source_hash: "ad8b921e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $n \ge 1$ olsun. $\Sigma_n$ cümlesi, sınırlı bir formülün önünde ilki $\
 $$ \mathrm{Tr}_{\Sigma_n} = \{ \ulcorner \sigma \urcorner : \sigma \text{ bir } \Sigma_n \text{ cümlesidir ve } \mathfrak{N} \models \sigma \} $$
 Burada @def:inc-godel-number içindeki Gödel numaralaması kullanılır.
 
-::: proposition prop:ahier-truth (Düzeylere göre doğruluk)
+::: proposition prop:ahier-truth (Düzeylere göre doğruluk) {lean="none: the statement uses a numbering of the sentences of arithmetic, which Mathlib does not have"}
 1. Her $n \ge 1$ için $\mathrm{Tr}_{\Sigma_n}$ kümesi $\Sigma_n$-tamdır.
 2. Bir küme ancak ve ancak $\mathfrak{N}$ içinde tanımlanabilir ise aritmetik kümedir (@def:dfn-definable).
 3. $\mathrm{Tr}$ aritmetik değildir.

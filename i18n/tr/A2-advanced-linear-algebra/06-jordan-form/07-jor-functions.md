@@ -1,7 +1,7 @@
 ---
 title: Kuvvetler, üstel fonksiyonlar ve kararlılık
 source: content/A2-advanced-linear-algebra/06-jordan-form/07-jor-functions.md
-source_hash: "f5594def"
+source_hash: "1d4c2b5d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A1'de köşegenleştirilebilir bir $A$ için $x' = Ax$ ve $u_{k+1} = Au_k$ siste
 
 $\lambda I$ ve $N$ matrisleri değişmelidir. $N^j$ matrisinin $(i, i + j)$ elemanları bir, diğer elemanları sıfırdır ve $N^k = 0$'dır. Bu yüzden binom teoremi uygulanır ve toplam $k$ terimden sonra durur.
 
-::: proposition prop:jor-power (Bir Jordan bloğunun kuvvetleri)
+::: proposition prop:jor-power (Bir Jordan bloğunun kuvvetleri) {lean="none: this library has not stated it yet: the proof is the binomial theorem for the commuting matrices lambda I and N"}
 $m \geq 0$ için şu eşitlik vardır:
 $$ J_k(\lambda)^m = \sum_{j=0}^{k-1} \binom{m}{j} \lambda^{m-j} N^j . $$
 Yani $J_k(\lambda)^m$ matrisinin $(i, i + j)$ elemanı $\binom{m}{j} \lambda^{m-j}$'dir. Burada $j > m$ için $\binom{m}{j} = 0$'dır ve köşegenin altındaki elemanlar $0$'dır.
@@ -19,7 +19,7 @@ Yani $J_k(\lambda)^m$ matrisinin $(i, i + j)$ elemanı $\binom{m}{j} \lambda^{m-
 Örneğin şu eşitlik vardır:
 $$ J_3(\lambda)^m = \begin{bmatrix} \lambda^m & m \lambda^{m-1} & \binom{m}{2} \lambda^{m-2} \\ 0 & \lambda^m & m \lambda^{m-1} \\ 0 & 0 & \lambda^m \end{bmatrix}. $$
 
-::: theorem thm:jor-exp-block (Bir Jordan bloğunun üsteli)
+::: theorem thm:jor-exp-block (Bir Jordan bloğunun üsteli) {lean="none: Mathlib has the matrix exponential, but not its value on a Jordan block"}
 Her gerçek $t$ için şu eşitlik vardır:
 $$ e^{t J_k(\lambda)} = e^{\lambda t} \sum_{j=0}^{k-1} \frac{t^j}{j!} N^j = e^{\lambda t} \begin{bmatrix} 1 & t & \frac{t^2}{2!} & \cdots & \frac{t^{k-1}}{(k-1)!} \\ & 1 & t & \ddots & \vdots \\ & & \ddots & \ddots & \frac{t^2}{2!} \\ & & & 1 & t \\ & & & & 1 \end{bmatrix}. $$
 :::
@@ -69,7 +69,7 @@ $x' = J_2(-1)x$ sisteminin çözümleri. Özvektörlerin tek bir doğrusu vardı
 
 $J^m$ ve $e^{tJ}$ matrislerinin elemanları her matris için kararlılık testini verir. A1 bunu yalnızca köşegenleştirilebilir matrisler için ispatlamıştı (@prop:stability).
 
-::: corollary cor:jor-stability (Her matris için kararlılık)
+::: corollary cor:jor-stability (Her matris için kararlılık) {lean="none: the proof needs the exponential of a Jordan block and the Jordan form of A, and it is long"}
 $A$, gerçek ya da karmaşık bir $n \times n$ matris olsun.
 
 1. $x' = Ax$ sistemi ancak ve ancak $A$'nın her özdeğerinin gerçek kısmı negatif ise kararlıdır.
@@ -86,7 +86,7 @@ Madde 2. Her $|\lambda| < 1$ olsun. $J^m$ matrisinin bir elemanı $0$ ya da $j <
 
 Jordan biçimi limiti değil, hızı değiştirir. Çözümler $t^{k-1} e^{t \operatorname{Re} \lambda}$ gibi azalır. Burada $k$, en büyük bloğun boyutudur ve büyük bir blok, çözümün azalmadan önce uzun süre büyümesine yol açabilir (@fig:jor-exp-entries). $\operatorname{Re} \lambda = 0$ olan bir özdeğer için $1$ boyutlu bir blok sınırlı çözümler verir, $2$ ya da daha büyük boyutlu bir blok ise $t^{k-1}$ gibi büyüyen çözümler verir.
 
-::: proposition prop:jor-det-exp (Bir üstelin determinantı)
+::: proposition prop:jor-det-exp (Bir üstelin determinantı) {lean="none: Mathlib has the matrix exponential, but not the formula that its determinant is the exponential of the trace"}
 Her $A$ karmaşık $n \times n$ matrisi için $\det e^A = e^{\operatorname{tr} A}$'dır. Özel olarak $e^A$ tersinirdir.
 :::
 
@@ -105,7 +105,7 @@ $a, b$ gerçek sayılar, $b \neq 0$, $C = \begin{bmatrix} a & -b \\ b & a \end{b
 ::: lean def:jor-real-form
 :::
 
-::: theorem thm:jor-real (Gerçek Jordan biçimi)
+::: theorem thm:jor-real (Gerçek Jordan biçimi) {lean="none: Mathlib has no real Jordan form"}
 Her $A$ gerçek kare matrisi, gerçek bir tersinir matrisle, gerçek bir Jordan biçimine benzerdir. $A$'nın karmaşık Jordan biçimindeki her $J_k(a - bi)$ ve $J_k(a + bi)$ blok çifti tek bir $C_k(a, b)$ bloğu olur.
 :::
 

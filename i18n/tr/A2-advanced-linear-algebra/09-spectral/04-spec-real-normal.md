@@ -1,7 +1,7 @@
 ---
 title: Gerçek normal operatörler
 source: content/A2-advanced-linear-algebra/09-spectral/04-spec-real-normal.md
-source_hash: "87173943"
+source_hash: "c18d7b0b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $a + ib$ karmaşık sayısı $\mathbb{R}^2 = \mathbb{C}$ düzlemine çarpma ile 
 $$ \begin{pmatrix} a & -b \\ b & a \end{pmatrix} = r\begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}, \qquad a + ib = re^{i\theta} , $$ {#eq:spec-rotation-block}
 Bu, $\theta$ kadar bir dönme ve ardından $r$ çarpanıyla bir uzatmadır. Özdeğerleri $a \pm ib$'dir. Bu bloklar gerçek normal operatörlerin yapı taşlarıdır.
 
-::: corollary cor:spec-real-normal-form (Gerçek normal biçim)
+::: corollary cor:spec-real-normal-form (Gerçek normal biçim) {lean="none: the proof needs the complexification of a real normal operator and its pairs of conjugate eigenvalues, and it is long"}
 $T$, sonlu boyutlu gerçek bir $V$ iç çarpım uzayında normal bir operatör olsun. O zaman $V$'nin, $T$'nin matrisinin blok köşegen olduğu bir ortonormal tabanı vardır. Her blok ya 1. mertebeden gerçek bir özdeğerdir ya da $b > 0$ olan ve $a \pm ib$ sayılarının $T$'nin özdeğerleri olduğu bir @eq:spec-rotation-block bloğudur.
 :::
 

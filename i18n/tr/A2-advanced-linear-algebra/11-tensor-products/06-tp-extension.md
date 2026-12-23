@@ -1,7 +1,7 @@
 ---
 title: Skalerlerin genişletilmesi
 source: content/A2-advanced-linear-algebra/11-tensor-products/06-tp-extension.md
-source_hash: "221e76e5"
+source_hash: "0fd3f574"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Gerçek bir $V$ vektör uzayının **karmaşıklaştırma**sı (complexification
 
 $T_{\mathbb{C}}$ dönüşümü karmaşık doğrusaldır: $T_{\mathbb{C}}$ ile $m_z \otimes \mathrm{id}$ değişmelidir, çünkü @prop:tp-map-product gereğince iki bileşke de $m_z \otimes T$'dir.
 
-::: proposition prop:tp-complex-basis ($V_{\mathbb{C}}$'nin vektörleri ve tabanları)
+::: proposition prop:tp-complex-basis ($V_{\mathbb{C}}$'nin vektörleri ve tabanları) {lean="none: this library has the complexification, but not its basis from a real basis or the matrix of the complexified map"}
 $V$ gerçek bir vektör uzayı olsun.
 
 1. $V_{\mathbb{C}}$'nin her elemanı, $x, y \in V$ olmak üzere $1 \otimes x + i \otimes y$ biçiminde tek bir şekilde yazılabilir. Bunu $x + iy$ diye yazarız.
@@ -43,7 +43,7 @@ $V_{\mathbb{C}}$ uzayında bir eşlenik alma dönüşümü vardır: $\overline{x
 
 $T_{\mathbb{C}}$'nin karmaşık bir özvektörü, $T$'nin kendi içine gönderdiği gerçek bir düzlem verir.
 
-::: proposition prop:tp-real-plane (Karmaşık bir özdeğerin düzlemi)
+::: proposition prop:tp-real-plane (Karmaşık bir özdeğerin düzlemi) {lean="none: the proof needs the real and imaginary parts of a vector of the complexification, which this library has not stated yet"}
 $T$, gerçek bir $V$ vektör uzayı üzerinde bir operatör olsun. $b \ne 0$ olmak üzere $\lambda = a + ib$, $T_{\mathbb{C}}$'nin bir özdeğeri ve $u = x + iy$ bu özdeğere ait bir özvektör olsun. O zaman $x$ ve $y$ doğrusal bağımsızdır ve
 $$ Tx = ax - by, \qquad Ty = bx + ay. $$ {#eq:tp-real-plane}
 Yani $x$ ve $y$'nin gerdiği $P$ düzlemi $T$ altında değişmezdir ve $T$'nin $P$ üzerindeki matrisi, $x, y$ tabanında $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$ matrisidir.

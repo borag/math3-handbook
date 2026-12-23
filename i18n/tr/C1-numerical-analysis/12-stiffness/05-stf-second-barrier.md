@@ -1,14 +1,14 @@
 ---
 title: İkinci Dahlquist engeli
 source: content/C1-numerical-analysis/12-stiffness/05-stf-second-barrier.md
-source_hash: "c2958184"
+source_hash: "be398b76"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Yamuk yöntemi, mertebesi 2 olan A-kararlı bir doğrusal çok adımlı yöntemdir ve BDF2 de bunlardan biridir. @fig:stf-bdf-regions içindeki resim, daha yüksek mertebeli BDF yöntemlerinin A-kararlılığı yitirdiğini düşündürür; @fig:stf-adams-regions içindeki resim de aynı şeyi Adams yöntemleri için gösterir. Dahlquist 1963'te bunun bir rastlantı olmadığını ispatladı [@dahlquist1963]. Bu sonuç **ikinci Dahlquist engeli** (second Dahlquist barrier) olarak bilinir.
 
-::: theorem thm:stf-second-barrier (İkinci Dahlquist engeli)
+::: theorem thm:stf-second-barrier (İkinci Dahlquist engeli) {lean="none: the proof needs the order star argument or a map of the left half plane by a rational function, and it is long"}
 Tutarlı bir doğrusal çok adımlı yöntem A-kararlı olsun ve $\rho$ ile $\sigma$ ortak bir köke sahip olmasın. O zaman yöntemin mertebesi en çok 2'dir. Mertebesi 2 ise $C = C_3/\sigma(1)$ hata sabiti şu eşitsizliği sağlar:
 $$ C \le -\frac{1}{12} . $$ {#eq:stf-barrier-constant}
 Yamuk yönteminin mertebesi 2'dir ve $C = -\frac{1}{12}$'dir.

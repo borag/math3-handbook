@@ -1,14 +1,14 @@
 ---
 title: Köşegenleştirilebilirlik
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/06-minp-diagonalizable.md
-source_hash: "1175dd0c"
+source_hash: "1a11516e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 A1, köşegenleştirilebilirliği özvektörleri sayarak belirledi: bir matris, her özdeğerin geometrik katlılığı cebirsel katlılığına eşit olduğunda köşegenleştirilebilirdir (A1, @cor:eig-diagonalizable-multiplicities). Minimal polinom ise özvektör gerektirmeyen bir test verir.
 
-::: theorem thm:minp-diagonalizable (Köşegenleştirilebilirlik)
+::: theorem thm:minp-diagonalizable (Köşegenleştirilebilirlik) {lean="none: Mathlib has no diagonalizable operators in the sense of a basis of eigenvectors"}
 $F$ üzerinde sonlu boyutlu bir uzayda $T$ operatörü, ancak ve ancak minimal polinomu $F$ üzerinde farklı köklerle parçalanıyorsa köşegenleştirilebilirdir:
 $$ m_T = (x - \lambda_1)(x - \lambda_2) \cdots (x - \lambda_k), \qquad \lambda_i \neq \lambda_j \text{ şu değerler için: } i \neq j. $$
 :::
@@ -36,7 +36,7 @@ Karakteristik polinomu aynı, $(x - 1)^2$, ama minimal polinomları farklı iki 
 
 Değişmez bir alt uzaya $T|_U$ kısıtlamasının minimal polinomu $m_T$'yi böler, çünkü $m_T$ bu kısıtlamayı sıfırlar. Farklı $x - \lambda_i$ çarpanlarının bir çarpımının böleni de yine böyle bir çarpımdır. Bu, Bölüm 4'teki bir lemmanın (@lem:inv-restriction-diagonalizable) kısa bir ispatını verir.
 
-::: corollary cor:minp-restriction (Kısıtlamalar)
+::: corollary cor:minp-restriction (Kısıtlamalar) {lean="none: Mathlib has the restriction of a semisimple operator, but no diagonalizable operators in the sense of a basis of eigenvectors"}
 $T$ köşegenleştirilebilir ve $U$, $T$ altında değişmez ise $T|_U$ köşegenleştirilebilirdir.
 :::
 

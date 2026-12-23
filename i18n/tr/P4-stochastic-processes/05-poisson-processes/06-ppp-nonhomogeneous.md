@@ -1,7 +1,7 @@
 ---
 title: "Zamanla değişen hızlar"
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "b6f7c5e5"
+source_hash: "8ecd8ba0"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $\lambda \colon [0, \infty) \to [0, \infty)$ ölçülebilir ve her $t$ için $m(
 
 ## Zaman değişimi
 
-::: proposition prop:ppp-time-change (Zaman değişimi)
+::: proposition prop:ppp-time-change (Zaman değişimi) {lean="none: the proof needs the part of the mapping theorem that says the image points are distinct, which is not in Lean yet"}
 $m(\infty) = \lim_{t \to \infty} m(t) \in [0, \infty]$ olsun.
 
 1. $(M_t)_{t \ge 0}$, hızı $1$ olan bir Poisson süreci olsun. O zaman $N_t = M_{m(t)}$, hemen hemen kesin olarak bütün $t$'ler için, hız fonksiyonu $\lambda$ olan homojen olmayan bir Poisson sürecinin $t$'ye kadarki noktalarını sayar.

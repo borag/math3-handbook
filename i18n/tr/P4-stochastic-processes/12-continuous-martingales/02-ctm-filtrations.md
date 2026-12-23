@@ -1,7 +1,7 @@
 ---
 title: "Filtrasyonlar ve durma zamanları"
 source: content/P4-stochastic-processes/12-continuous-martingales/02-ctm-filtrations.md
-source_hash: "36794bdd"
+source_hash: "45cdfb3b"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $(\mathcal{F}_t)$ için her durma zamanı $(\mathcal{F}_{t+})$ için de bir durm
 
 Başlıca örnekler, $\inf \emptyset = \infty$ olmak üzere, $T_A = \inf\{t \ge 0 : X_t \in A\}$ ulaşma zamanlarıdır. $X_0 \in A$ ise $T_A = 0$'dır.
 
-::: proposition prop:ctm-hitting-times (Ulaşma zamanları)
+::: proposition prop:ctm-hitting-times (Ulaşma zamanları) {lean="none: hitting times of closed sets for continuous paths need a countable approximation argument, which is not in Lean yet"}
 $X$, değerleri $\mathbb{R}^d$'de olan uyarlanmış bir süreç olsun ve bütün yolları sürekli olsun.
 
 1. $A$ kapalıysa $T_A$, $(\mathcal{F}_t)$ için bir durma zamanıdır ve $\{T_A < \infty\}$ üzerinde $X_{T_A} \in A$ olur.

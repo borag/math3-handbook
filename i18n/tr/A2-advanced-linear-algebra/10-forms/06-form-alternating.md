@@ -1,7 +1,7 @@
 ---
 title: Alterne formlar
 source: content/A2-advanced-linear-algebra/10-forms/06-form-alternating.md
-source_hash: "f0629fb0"
+source_hash: "68909dc1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $B$, $V$ üzerinde alterne bir form olsun. $B$ için bir **simplektik taban** (s
 
 $B$ çarpık simetrik olduğundan $B(f_k, e_k) = -1$ olur. Simplektik bir tabanda $B$'nin matrisi, $J_m$ matrisine $r$ tane sıfır satır ve sütun eklenerek elde edilen matristir ve $z_j$ vektörleri radikali gerer.
 
-::: theorem thm:form-symplectic-basis (Simplektik tabanlar)
+::: theorem thm:form-symplectic-basis (Simplektik tabanlar) {lean="none: Mathlib has the symplectic group, but not the symplectic basis of an alternating form"}
 Herhangi bir cisim üzerinde sonlu boyutlu bir $V$ uzayındaki her alterne $B$ formunun bir simplektik tabanı vardır. Dolayısıyla $B$'nin rankı çift bir $2m$ sayısıdır ve $V$ üzerindeki iki alterne formun matrisleri, ancak ve ancak rankları aynıysa kongrüenttir.
 :::
 

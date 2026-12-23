@@ -1,7 +1,7 @@
 ---
 title: "Poisson nokta süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "87e1c62e"
+source_hash: "02cdc9cd"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bir $m_j = \infty$ ise iki taraf da sonsuzdur. Demek ki bütün $m_j$'ler sonlu 
 
 ## Varlık ve teklik
 
-::: theorem thm:ppp-existence (Poisson nokta süreçlerinin varlığı)
+::: theorem thm:ppp-existence (Poisson nokta süreçlerinin varlığı) {lean="none: the construction as a sum of independent mixed binomial processes is long and is not in Lean yet"}
 $\Lambda$, boş olmayan bir $S$ Polonya uzayının Borel kümeleri üzerinde σ-sonlu bir ölçü olsun.
 
 1. Yoğunluğu $\Lambda$ olan bir Poisson nokta süreci vardır.
@@ -51,7 +51,7 @@ $\Lambda(B)^n$ ve $n!$ çarpanları sadeleşir ve $\Lambda(B) = \sum_j \Lambda(A
 
 Adım 1 aynı zamanda bir algoritmadır. `PoissonNumber` fonksiyonu Poisson dağılımından ters alma yöntemiyle çeker.
 
-::: algorithm alg:ppp-sample (Kütlesi sonlu olan bir Poisson nokta sürecinden örnek almak)
+::: algorithm alg:ppp-sample (Kütlesi sonlu olan bir Poisson nokta sürecinden örnek almak) {lean="none: the proof that the method is correct rests on the existence of Poisson point processes, which is not in Lean yet"}
 ```go file=examples/P4/pointproc/pointproc.go region=sample
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
@@ -76,7 +76,7 @@ Londra'daki isabetleri, düzlemde, hızı her kilometrekare için $\lambda = 537
 
 ## Noktaların sayısı verildiğinde
 
-::: proposition prop:ppp-conditional (Sayıları verildiğinde noktalar)
+::: proposition prop:ppp-conditional (Sayıları verildiğinde noktalar) {lean="none: the law of the points given their number needs the existence construction, which is not in Lean yet"}
 $N$, yoğunluğu $\Lambda$ olan bir Poisson nokta süreci olsun ve $0 < \Lambda(B) < \infty$, $n \ge 1$ olsun. $N(B) = n$ verildiğinde $A \mapsto N(A \cap B)$ kısıtlamasının dağılımı, $\Lambda(\cdot \cap B) / \Lambda(B)$ dağılımlı $n$ bağımsız noktanın sürecininkidir.
 :::
 
@@ -96,7 +96,7 @@ Tersine, $(N_t)$, P3'teki gibi, hızı $\lambda$ olan ve sıçrama anları $T_1 
 
 Sonraki formül, Poisson süreçleri hakkındaki ifadeleri kısa hesaplara çevirir.
 
-::: proposition prop:ppp-laplace (Bir Poisson sürecinin Laplace fonksiyoneli)
+::: proposition prop:ppp-laplace (Bir Poisson sürecinin Laplace fonksiyoneli) {lean="none: the Laplace functional needs the existence construction and monotone limits, which are not in Lean yet"}
 Bir $N$ nokta süreci ancak ve ancak, her ölçülebilir $f \colon S \to [0, \infty]$ için şu sağlanıyorsa, yoğunluğu σ-sonlu $\Lambda$ olan bir Poisson nokta sürecidir:
 $$ \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] = \exp\Big(-\int (1 - e^{-f}) \, d\Lambda\Big) . $$ {#eq:ppp-laplace}
 :::

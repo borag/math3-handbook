@@ -1,7 +1,7 @@
 ---
 title: Bileşik kurallar ve Euler-Maclaurin formülü
 source: content/C1-numerical-analysis/06-quadrature/04-qdr-euler-maclaurin.md
-source_hash: "c6a7434e"
+source_hash: "c6a48cf3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $[0, 1]$ üzerinde $B_1$'den $B_4$'e Bernoulli polinomları. $B_1$ ve $B_3$ (kes
 
 ## Formül
 
-::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formülü)
+::: theorem thm:qdr-euler-maclaurin (Euler-Maclaurin formülü) {lean="none: Mathlib has the Bernoulli polynomials, but not the Euler-Maclaurin formula"}
 $m \ge 1$ olmak üzere $f \in C^{2m}[a, b]$ olsun, $h = (b - a)/n$ alınsın ve $\tilde{B}_{2m}$, $[0, 1)$ üzerinde $B_{2m}$'ye eşit olan, periyodu 1 olan fonksiyon olsun. O zaman şu eşitlik geçerlidir:
 $$ T_n(f) - \int_a^b f = \sum_{k = 1}^{m} \frac{B_{2k}}{(2k)!} \, h^{2k} \bigl( f^{(2k - 1)}(b) - f^{(2k - 1)}(a) \bigr) + R_m , $$ {#eq:qdr-euler-maclaurin}
 Burada kalan terim ve onun sınırı şöyledir:

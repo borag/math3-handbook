@@ -1,14 +1,14 @@
 ---
 title: İkinci türev testi
 source: content/N2-multivariable-calculus/07-extrema/03-ext-second-test.md
-source_hash: "5d39c91b"
+source_hash: "24b55783"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 N1'in testi, $f'(c) = 0$ ve $f''(c) > 0$ olduğunda kesin yerel minimum elde edildiğini söyler (@thm:second-derivative-test). Çok değişkenli durumda $f''(c)$'nin yerini Hesse matrisi, işaretin yerini ise @sec:ext-quadratic kısmındaki türü alır.
 
-::: theorem thm:second-derivative-test-rn ($\mathbb{R}^n$ içinde ikinci türev testi)
+::: theorem thm:second-derivative-test-rn ($\mathbb{R}^n$ içinde ikinci türev testi) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 $U \subseteq \mathbb{R}^n$ açık olsun, $f \colon U \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $\mathbf{a} \in U$ noktası $f$'nin bir kritik noktası olsun. $H = H_f(\mathbf{a})$ alın.
 
 1. $H$ pozitif tanımlı ise $f$'nin $\mathbf{a}$ noktasında kesin yerel minimumu vardır.
@@ -34,7 +34,7 @@ $H$ yarı tanımlı olup tanımlı olmadığında teorem hiçbir şey söylemez.
 
 İki değişkenli durumda @prop:ext-two-by-two-forms, teoremi tek bir sayıyla, Hesse matrisinin determinantıyla yapılan bir teste dönüştürür.
 
-::: proposition prop:two-by-two-test (İki değişkenli ikinci türev testi)
+::: proposition prop:two-by-two-test (İki değişkenli ikinci türev testi) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 $U \subseteq \mathbb{R}^2$ açık olsun, $f \colon U \to \mathbb{R}$ fonksiyonu $C^2$ sınıfından olsun ve $\mathbf{a} \in U$ noktası $f$'nin bir kritik noktası olsun. Şunu alın:
 $$ D = f_{xx}(\mathbf{a}) \, f_{yy}(\mathbf{a}) - f_{xy}(\mathbf{a})^2 . $$
 

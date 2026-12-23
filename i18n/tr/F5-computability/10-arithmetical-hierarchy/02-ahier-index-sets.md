@@ -1,7 +1,7 @@
 ---
 title: Hiyerarşide indis kümeleri
 source: content/F5-computability/10-arithmetical-hierarchy/02-ahier-index-sets.md
-source_hash: "b8191f4d"
+source_hash: "dbd3b634"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\Gamma$, $\Sigma_n$ ya da $\Pi_n$ olsun. $\Gamma$ içindeki her $B$ kümesi iç
 $$ \begin{aligned} e \in \mathrm{Tot} &\iff \forall x \, \exists s \, T(e, x, s), \\ e \in \mathrm{Fin} &\iff \exists n \, \forall x \, \forall s \, (x < n \vee \neg T(e, x, s)), \\ e \in \mathrm{Cof} &\iff \exists n \, \forall x \, \exists s \, (x < n \vee T(e, x, s)). \end{aligned} $$
 Böylece $\mathrm{Tot}$ kümesi $\Pi_2$, $\mathrm{Fin}$ kümesi daraltmadan sonra $\Sigma_2$, $\mathrm{Cof}$ kümesi ise $\Sigma_3$ olur.
 
-::: theorem thm:ahier-tot (Tamlık $\Pi_2$-tamdır)
+::: theorem thm:ahier-tot (Tamlık $\Pi_2$-tamdır) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Tot}$ kümesi $\Pi_2$-tamdır. Dolayısıyla $\overline{\mathrm{Tot}}$ kümesi $\Sigma_2$-tamdır.
 :::
 
@@ -30,7 +30,7 @@ $A$ kümesi $\Pi_2$ olsun; $x \in A \iff \forall y \, \exists z \, R(x, y, z)$ v
 $x$ satırı, $y = 0, \dots, 7$ için $x \cdot z = y$ olan en küçük $z$ değerini, yani $\varphi_{f(x)}(y)$ değerini gösterir. $x = 1$ için her arama biter. $x = 0$ ve $x = 2$ için $y = 1$ noktasındaki arama hiç bitmez.
 :::
 
-::: proposition prop:ahier-fin (Sonluluk $\Sigma_2$-tamdır)
+::: proposition prop:ahier-fin (Sonluluk $\Sigma_2$-tamdır) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Fin}$ kümesi $\Sigma_2$-tamdır ve $\overline{\mathrm{Fin}}$ kümesi $\Pi_2$-tamdır.
 :::
 
@@ -40,7 +40,7 @@ $A$ kümesi $\Sigma_2$ olsun; $x \in A \iff \exists y \, \forall z \, R(x, y, z)
 $x \in A$ ise $\forall z \, R(x, y_0, z)$ olan bir $y_0$ alın. $n \ge y_0$ için $y_0$ için yapılan arama hiç bitmez, dolayısıyla $W_{g(x)} \subseteq \{ 0, \dots, y_0 - 1 \}$ sonludur. $x \notin A$ ise öyle bir $z$ vardır ki her $y$ için $\neg R(x, y, z)$ olur, bu yüzden $W_{g(x)} = \mathbb{N}$ olur. Sonuç olarak $x \in A \iff g(x) \in \mathrm{Fin}$ bulunur.
 :::
 
-::: proposition prop:ahier-cof (Sonlu tümleyenlilik)
+::: proposition prop:ahier-cof (Sonlu tümleyenlilik) {lean="none: the proof is long and is left to a later pass"}
 $\mathrm{Cof}$ kümesi $\Sigma_3$-tamdır.
 :::
 

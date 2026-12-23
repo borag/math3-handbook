@@ -1,7 +1,7 @@
 ---
 title: "Kolmogorov'dan Brown hareketi"
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "3f5f2e98"
+source_hash: "a57a82fa"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $$ \mathbb{E}[Z^{2m}] = (2m - 1)!! = 1 \cdot 3 \cdot 5 \cdots (2m - 1) . $$ {#eq
 $X_t - X_s \sim N(0, \lvert t - s \rvert)$ ise artımın dağılımı $\lvert t - s \rvert^{1/2} Z$'ninkidir ve
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \lvert t - s \rvert^m . $$ {#eq:bmc-increment-moments}
 
-::: theorem thm:bmc-existence (Brown hareketinin varlığı)
+::: theorem thm:bmc-existence (Brown hareketinin varlığı) {lean="none: a continuous Brownian motion needs the Kolmogorov-Chentsov theorem, and Mathlib has IsBrownianReal but no construction"}
 Üzerinde, $B_0 = 0$ olan ve her yolu sürekli olan bir $(B_t)_{t \ge 0}$ Brown hareketi bulunan bir olasılık uzayı vardır.
 :::
 
@@ -25,7 +25,7 @@ Bu, $\alpha = 4$, $\beta = 1$ ve $C_T = 3$ ile @eq:bmc-moment koşuludur. Dolay�
 
 $\alpha = 4$ ve $\beta = 1$ ile yolların Hölder mertebeleri $\frac14$'ün altındakilerdir. Daha yüksek momentler daha iyisini yapar.
 
-::: corollary cor:bmc-holder (1/2'nin altındaki Hölder mertebeleri)
+::: corollary cor:bmc-holder (1/2'nin altındaki Hölder mertebeleri) {lean="none: the proof rests on the Kolmogorov-Chentsov theorem, which is not in Lean yet"}
 $B$ bir Brown hareketi olsun. Hemen hemen kesin olarak, her $\gamma \in (0, \frac12)$ ve her $T > 0$ için $B$'nin yolu $[0, T]$ üzerinde $\gamma$ mertebesinden Hölder süreklidir.
 :::
 

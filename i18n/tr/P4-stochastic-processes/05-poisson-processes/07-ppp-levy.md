@@ -1,7 +1,7 @@
 ---
 title: "Bileşik Poisson süreçleri ve Lévy süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/07-ppp-levy.md
-source_hash: "c41bd318"
+source_hash: "5d08f744"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hasarlar bir sigortacıya, bir Poisson sürecinin $T_1 < T_2 < \cdots$ varış z
 $(N_t)$, hızı $\lambda > 0$ olan bir Poisson süreci ve $\xi_1, \xi_2, \ldots$, ortak bir $\rho$ dağılımlı, $(N_t)$'den bağımsız, bağımsız gerçel değişkenler olsun. $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, süreci, hızı $\lambda$ ve sıçrama dağılımı $\rho$ olan bir **bileşik Poisson süreci**dir (compound Poisson process).
 :::
 
-::: proposition prop:ppp-compound (Artımlar ve karakteristik fonksiyon)
+::: proposition prop:ppp-compound (Artımlar ve karakteristik fonksiyon) {lean="none: the law of the compound sum needs conditioning on the count, which is not in Lean yet"}
 $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$ olsun. Bir $(X_t)$ bileşik Poisson süreci için:
 
 1. ayrık aralıklar üzerindeki artımlar bağımsızdır ve $s < t$ için $X_t - X_s$'nin dağılımı $X_{t-s}$'ninkidir;
@@ -49,7 +49,7 @@ $(s, t]$'de büyüklüğü en çok $1$ olan sıçramaların sayısının dağıl
 
 Bir Lévy sürecinde bulunabileceklerin hepsi bir sürüklenme, bir Brown parçası ve sıçramalardır. Sıçramalar bir Poisson sürecinin noktalarıdır ve küçük sıçramaların sonlu bir toplamı olmadığında bir düzeltme gerekir.
 
-::: proposition prop:ppp-levy-khintchine (Lévy-Khintchine formülü)
+::: proposition prop:ppp-levy-khintchine (Lévy-Khintchine formülü) {lean="none: the Lévy-Khintchine formula is not in Mathlib"}
 $(X_t)$ bir Lévy süreci olsun. $\mathbb{E}[e^{iuX_t}] = e^{t \psi(u)}$ eşitliğini bütün $t \ge 0$ ve gerçek $u$ için sağlayan biricik bir $b \in \mathbb{R}$, biricik bir $\sigma^2 \ge 0$ ve $\mathbb{R}$ üzerinde $\nu(\{0\}) = 0$ ile $\int \min(y^2, 1) \, \nu(dy) < \infty$ sağlayan biricik bir $\nu$ ölçüsü vardır; burada
 $$ \psi(u) = ibu - \frac{\sigma^2 u^2}{2} + \int \big(e^{iuy} - 1 - iuy \, \mathbf{1}\{\lvert y \rvert \le 1\}\big) \, \nu(dy) . $$ {#eq:ppp-levy-khintchine}
 Tersine, böyle her $(b, \sigma^2, \nu)$ üçlüsü bir Lévy sürecine aittir.
@@ -63,7 +63,7 @@ Lundberg, 1903 tarihli tezinde bir sigortacının rezervini inceledi [@lundberg1
 $$ U_t = u + ct - \sum_{i=1}^{N_t} \xi_i , $$ {#eq:ppp-surplus}
 yani başlangıcı $u$ olan bir Lévy sürecidir. İflas, bir $t$ için $U_t < 0$ olması olayıdır. Hasarların ortalaması $\mu$ ise sigortacı birim zamanda ortalama $\lambda \mu$ öder, dolayısıyla $c > \lambda \mu$ olması gerekir.
 
-::: proposition prop:ppp-ruin (Üstel hasarlarla iflas)
+::: proposition prop:ppp-ruin (Üstel hasarlarla iflas) {lean="none: the ruin bound needs the martingale of the compound process in continuous time, which is not in Lean yet"}
 Hasarlar ortalaması $\mu$ olan üstel değişkenler ve $c > \lambda \mu$ olsun. İflas olasılığı şudur:
 $$ \mathbb{P}(U_t < 0 \text{ en az bir an için: } t) = \frac{\lambda \mu}{c} \, e^{-Ru} , \qquad R = \frac{1}{\mu} - \frac{\lambda}{c} . $$ {#eq:ppp-ruin}
 :::

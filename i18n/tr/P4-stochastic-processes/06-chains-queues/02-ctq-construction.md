@@ -1,7 +1,7 @@
 ---
 title: "Sıçramalardan ve saatlerden zincirler"
 source: content/P4-stochastic-processes/06-chains-queues/02-ctq-construction.md
-source_hash: "4a5e9f46"
+source_hash: "6a308eaf"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ func Run[S any](rates Rates[S], x S, horizon float64, rng *rand.Rand, visit func
 
 $\mathcal{F}_t$, $s \le t$ olan $X_s$'lerin ürettiği $\sigma$-cebiri olsun.
 
-::: lemma lem:ctq-markov (Minimal zincirin Markov özelliği)
+::: lemma lem:ctq-markov (Minimal zincirin Markov özelliği) {lean="none: Mathlib has no continuous-time Markov chains and no Markov property for them"}
 $s \ge 0$ ve $x \in S$ olsun. $\mathcal{F}_s$ ve $X_s = x$ verildiğinde $(X_{s+t})_{t \ge 0}$ süreci, $x$'ten başlayan, Q-matrisi $Q$ olan bir minimal zincirdir. Dolayısıyla $P_{s+t} = P_s P_t$'dir. Ayrıca $h \ge 0$ ve $x, y \in S$ için
 $$ P_h(x, x) \ge e^{-q(x) h}, \qquad |P_{t+h}(x, y) - P_t(x, y)| \le 1 - e^{-q(x) h} . $$ {#eq:ctq-continuity}
 :::

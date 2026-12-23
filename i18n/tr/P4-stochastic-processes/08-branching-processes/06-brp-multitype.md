@@ -1,7 +1,7 @@
 ---
 title: "Birkaç tip"
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "7c59be47"
+source_hash: "8ee34325"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Birinci kuşak $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$ verir; burada $
 
 İki şey ters gidebilir. Birincisi, bir tip, başka bir tipin soyundan gelenler arasında hiç ortaya çıkmayabilir. Bunu $M$'nin ilkel olması koşuluyla dışlarız: bir $M^k$ kuvvetinin yalnızca pozitif elemanları vardır. İkincisi, her bireyin hemen hemen kesin olarak yalnız bir çocuğu olabilir. O zaman soy hiç tükenmez. Böyle bir sürece tekil deriz.
 
-::: lemma lem:brp-perron (En büyük özdeğer)
+::: lemma lem:brp-perron (En büyük özdeğer) {lean="none: the Perron-Frobenius theorem is not in Mathlib, which has only the definition Matrix.IsPrimitive"}
 $M$, elemanları negatif olmayan ilkel bir matris olsun. $Mu = \rho u$ olacak biçimde bir $\rho > 0$ ve elemanları pozitif olan bir $u$ vektörü vardır. $M$'nin her $\lambda$ özdeğeri için $\lvert \lambda \rvert \le \rho$'dur.
 :::
 
@@ -28,7 +28,7 @@ Her elemanda geçerliyse $x \ge y$ yazın. $\rho$, elemanlarının toplamı 1 ol
 
 Bu, Perron ve Frobenius teoreminin bir parçasıdır [@seneta2006, Bölüm 1]. $\rho$ sayısı $m$'nin yerini alır ve $u_i$, $i$ tipinden tek bir bireyin değeridir. Toplam $Z_n \cdot u = \sum_i Z_{n,i} u_i$ değeri ortalama olarak $\rho$ çarpanıyla büyür.
 
-::: proposition prop:brp-multitype (Birkaç tiple tükenme)
+::: proposition prop:brp-multitype (Birkaç tiple tükenme) {lean="none: the proof rests on the Perron-Frobenius theorem, which is not in Lean yet"}
 $M$ ilkel olsun ve süreç tekil olmasın. $\rho \le 1$ ise her $i$ tipi için $q_i = 1$'dir. $\rho > 1$ ise her $i$ tipi için $q_i < 1$'dir.
 :::
 

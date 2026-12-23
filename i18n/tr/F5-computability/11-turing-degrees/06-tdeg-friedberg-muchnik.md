@@ -1,18 +1,18 @@
 ---
 title: Öncelik yöntemi
 source: content/F5-computability/11-turing-degrees/06-tdeg-friedberg-muchnik.md
-source_hash: "d34319f6"
+source_hash: "2d8cbbe1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Kleene ve Post'un kümeleri her adımda $\emptyset'$ kümesine ihtiyaç duyar. $A$ ve $B$ kümelerini h.s. yapmak için inşa, her aşamada o ana kadar hesapladıklarıyla karar vermelidir ve bir sayıyı bir kez koyduktan sonra bir daha çıkaramaz. Friedberg [@friedberg1957] ve Muchnik [@muchnik1956] bunun nasıl yapılacağını birbirinden bağımsız olarak buldular.
 
-::: theorem thm:tdeg-friedberg-muchnik (Friedberg ve Muchnik)
+::: theorem thm:tdeg-friedberg-muchnik (Friedberg ve Muchnik) {lean="none: the proof uses the priority method, and it is long"}
 $A \not\le_T B$ ve $B \not\le_T A$ olacak şekilde h.s. $A$ ve $B$ kümeleri vardır. Yani $\mathbf{0} < \deg(A) < \mathbf{0}'$ olur ve bu, Post problemini yanıtlar.
 :::
 
-::: definition def:tdeg-requirement (Gereksinimler ve öncelik)
+::: definition def:tdeg-requirement (Gereksinimler ve öncelik) {lean="none: this library has no constructions by the priority method yet"}
 *Gereksinimler* şunlardır: $R_{2e}$: $\chi_A \ne \varphi^B_e$ ve $R_{2e + 1}$: $\chi_B \ne \varphi^A_e$, burada $e \in \mathbb{N}$. $i < j$ ise $R_i$'nin önceliği $R_j$'ninkinden *daha yüksektir*. Aşağıdaki inşada $R_i$ bir *tanık* $x_i$ tutar. Bu, $R_i$'nin $\chi \ne \varphi$ olmasını sağlamaya çalıştığı bir sayıdır. $R_i$ harekete geçtiğinde $r_i$ *kısıtını* kaydeder. Bu, çalışmasının kullanımıdır. Bir gereksinim tanığını kaybettiğinde *sıfırlanır*. Harekete geçtikten sonra sıfırlanırsa *zarar görür*.
 :::
 
@@ -54,7 +54,7 @@ for j := i + 1; j < n; j++ {
 
 $R_i$'nin bir eylemi $\varphi^Y_e(x_i) = 0$ hesaplamasını korur. Alt gereksinimlerin sonraki tüm tanıkları tazedir, bu yüzden $r_i$'nin üstünde kalırlar ve $Y$'ye $r_i$'nin altında bir sayıyı yalnızca daha yüksek bir gereksinim koyabilir. $A$ ya da $B$'ye giren bir sayı, gereksinimi zarar görse bile orada kalır. Her gereksinimin yalnızca sonlu kez zarar gördüğü bir öncelik inşası **sonlu zarar** (finite injury) kullanır ve sıradaki sonuç bu inşanın böyle olduğunu gösterir.
 
-::: proposition prop:tdeg-finite-injury (Sonlu zarar)
+::: proposition prop:tdeg-finite-injury (Sonlu zarar) {lean="none: this library has no constructions by the priority method yet"}
 Her $i$ için $R_i$ yalnızca sonlu sayıda aşamada harekete geçer, yalnızca sonlu sayıda aşamada sıfırlanır ve sağlanır.
 :::
 

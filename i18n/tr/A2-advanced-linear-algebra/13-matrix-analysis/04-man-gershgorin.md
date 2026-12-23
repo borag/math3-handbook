@@ -1,7 +1,7 @@
 ---
 title: Özdeğerlerin bulunduğu yer
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/04-man-gershgorin.md
-source_hash: "6e54245b"
+source_hash: "7b243e14"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ for i := 0; i < n; i++ {
 
 Diskler, $A$ matrisinin özdeğerlerinin nerede olduğunu söyler. İkinci soru, $A$ matrisi $A + E$ olduğunda özdeğerlerin ne kadar kaydığıdır. $A$ köşegen ise $A + E$ matrisinin diskleri hemen bir cevap verir. Köşegenleştirilebilir bir $A$ için önce tabanı değiştiririz.
 
-::: proposition prop:man-bauer-fike (Bauer ve Fike)
+::: proposition prop:man-bauer-fike (Bauer ve Fike) {lean="none: the statement uses the condition number in the p-norms for p equal to 1, 2 and infinity, which this library does not have"}
 $A = V \Lambda V^{-1}$ ve $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_n)$ olsun, $p$ de $1$, $2$ ya da $\infty$ olsun. $A + E$ matrisinin her $\mu$ özdeğeri için şu eşitsizlik geçerlidir:
 $$ \min_i |\mu - \lambda_i| \le \kappa_p(V) \, \lVert E \rVert_p . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: Sıkıştırılamaz dizgiler
 source: content/F5-computability/12-kolmogorov-complexity/02-kolm-incompressible.md
-source_hash: "65737b6f"
+source_hash: "34cfae44"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ yani uzunluğu $n$ olan dizgilerin sayısından bir eksiktir. Her program en ço
 $c \ge 0$ olsun. $C(x) \ge |x| - c$ ise $x$ dizgisine *$c$-sıkıştırılamaz* denir. $C(x) \ge |x|$ ise $x$ dizgisine **sıkıştırılamaz dizgi** (incompressible string) denir.
 :::
 
-::: theorem thm:kolm-incompressible (Sıkıştırılamaz dizgiler vardır)
+::: theorem thm:kolm-incompressible (Sıkıştırılamaz dizgiler vardır) {lean="none: the proof is long and is left to a later pass"}
 $0 \le c \le n$ olsun. Uzunluğu $n$ olan en az $2^n - 2^{n - c} + 1$ dizgi $c$-sıkıştırılamazdır. Özel olarak, her $n$ için uzunluğu $n$ olan bir sıkıştırılamaz dizgi vardır.
 :::
 

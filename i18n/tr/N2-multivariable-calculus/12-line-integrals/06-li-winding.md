@@ -1,7 +1,7 @@
 ---
 title: Açı alanı ve dolanım sayısı
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "3fd92f41"
+source_hash: "98002096"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $\mathbf{A}$'nın kapalı olduğunu yukarıda gösterdik. $\mathbf{A}$ korunumlu
 
 Demek ki @thm:poincare-lemma, $\mathbb{R}^2 \setminus \{\mathbf{0}\}$ üzerinde geçerli değildir. Deliği olmayan bir kümede alanın bir potansiyeli vardır ve bu potansiyel kutupsal koordinatların açısıdır. Alanın adı da buradan gelir.
 
-::: proposition prop:li-angle-potential (Açı bir potansiyeldir)
+::: proposition prop:li-angle-potential (Açı bir potansiyeldir) {lean="none: the proof needs the derivative of the angle on the plane without the negative x-axis, and it is long"}
 $U = \mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, negatif $x$ ekseni ve orijin çıkarılmış düzlem olsun. $U$'nun her noktası, $r > 0$ ve $\theta \in (-\pi, \pi)$ olmak üzere $(r\cos\theta, r\sin\theta)$ biçimindedir ve bu $\theta$ tektir. $\theta \colon U \to (-\pi, \pi)$ fonksiyonu $C^1$ sınıfındandır ve $U$ üzerinde $\nabla \theta = \mathbf{A}$ olur.
 :::
 
@@ -63,7 +63,7 @@ $$ w(\boldsymbol{\gamma}, \mathbf{p}) = \frac{1}{2\pi} \oint_{\boldsymbol{\gamma
 $0 \le t \le 2\pi$ için $\boldsymbol{\gamma}(t) = (r\cos t, r\sin t)$ ve $r = \frac12 + \cos t$ ile verilen limaçon. Eğri, küçük iç ilmeğinde $\mathbf{p}_1$ noktası etrafında iki kez, ilmeklerin arasındaki $\mathbf{p}_2$ noktası etrafında bir kez döner ve dışarıdaki $\mathbf{p}_3$ noktası etrafında dönmez. Noktaların yanındaki sayılar $w(\boldsymbol{\gamma}, \mathbf{p}_i)$ dolanım sayılarıdır.
 :::
 
-::: theorem thm:winding-integer (Dolanım sayısı bir tam sayıdır)
+::: theorem thm:winding-integer (Dolanım sayısı bir tam sayıdır) {lean="none: the proof needs a continuous choice of the angle along the curve, and it is long"}
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^2$ kapalı ve parçalı pürüzsüz bir eğri olsun, $\mathbf{p}$ de izi üzerinde olmayan bir nokta olsun. O zaman $w(\boldsymbol{\gamma}, \mathbf{p})$ bir tam sayıdır.
 :::
 
@@ -85,7 +85,7 @@ Eğri kapalıdır, yani $\boldsymbol{\gamma}(b) = \boldsymbol{\gamma}(a)$ ve $(\
 
 İspattaki $\theta$ fonksiyonu, eğri boyunca sürekli bir açıdır. Dolanım sayısı, bu açının toplam değişiminin $2\pi$'ye bölümüdür.
 
-::: proposition prop:li-winding-rules (Dolanım sayısı için kurallar)
+::: proposition prop:li-winding-rules (Dolanım sayısı için kurallar) {lean="none: the proof of rules 2 and 3 needs a potential of the angle field on a half plane, and it is long"}
 $\boldsymbol{\gamma}$, $\mathbb{R}^2$ içinde kapalı ve parçalı pürüzsüz bir eğri olsun, $\mathbf{p}$ de izi üzerinde olmayan bir nokta olsun.
 
 1. $w(-\boldsymbol{\gamma}, \mathbf{p}) = -w(\boldsymbol{\gamma}, \mathbf{p})$.

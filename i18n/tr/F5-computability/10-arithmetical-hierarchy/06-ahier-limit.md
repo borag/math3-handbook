@@ -1,7 +1,7 @@
 ---
 title: Limit lemması
 source: content/F5-computability/10-arithmetical-hierarchy/06-ahier-limit.md
-source_hash: "185be09d"
+source_hash: "4f1674d4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $f \colon \mathbb{N} \to \mathbb{N}$ tam fonksiyonuna, $f(x) = \lim_{s \to \
 
 Durma kümesi limitte hesaplanabilirdir. $P_e$ programı $e$ girdisinde $s$ adım içinde duruyorsa $g(e, s) = 1$, aksi hâlde $g(e, s) = 0$ olsun. Tahmin en çok bir kez değişir ve limiti $\chi_K(e)$ olur.
 
-::: theorem thm:ahier-limit (Limit lemması)
+::: theorem thm:ahier-limit (Limit lemması) {lean="none: the proof needs the use principle, which this library has not stated yet"}
 $A \subseteq \mathbb{N}$ kümesi için aşağıdakiler denktir:
 
 1. $A$, $\Delta_2$'dir;
@@ -50,7 +50,7 @@ if s > 0 && Length(p, s) > Length(p, s-1) {
 return 0
 ```
 
-::: proposition prop:ahier-expansionary (Genişleyen aşamalar)
+::: proposition prop:ahier-expansionary (Genişleyen aşamalar) {lean="none: the proof is long and is left to a later pass"}
 Ancak ve ancak @alg:ahier-limit algoritmasının tahmini sonsuz sayıda aşamada $1$ ise $e \in \mathrm{Tot}$ olur.
 :::
 

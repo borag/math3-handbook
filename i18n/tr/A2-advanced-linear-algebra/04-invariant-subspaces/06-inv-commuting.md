@@ -1,7 +1,7 @@
 ---
 title: Değişmeli operatörler
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/06-inv-commuting.md
-source_hash: "c1c5013f"
+source_hash: "132f8158"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $Su = 0$ ise $S(Tu) = T(Su) = T0 = 0$ olur, yani $Tu$, $\ker S$ içindedir. $v =
 $A = \operatorname{diag}(1, 1, 2)$ matrisinin $1$ özdeğeri için özuzayı $E$, yani $z = 0$ düzlemidir. $A$ ile değişmeli olan bir $B$ matrisi, $E$'nin her $u$ vektörünü $E$'nin bir $Bu$ vektörüne götürür. Burada $B$ düzlemi $60^\circ$ döndürür ve $z$ eksenini $\tfrac{3}{2}$ katına uzatır.
 :::
 
-::: proposition prop:inv-common-eigenvector (Ortak bir özvektör)
+::: proposition prop:inv-common-eigenvector (Ortak bir özvektör) {lean="none: Mathlib has the joint generalized eigenspaces of commuting operators, but not a common eigenvector of two commuting operators with split characteristic polynomials"}
 $V \neq \{0\}$, $F$ üzerinde sonlu boyutlu olsun. $S$ ve $T$, $V$ üzerinde değişmeli operatörler olsun ve karakteristik polinomları $F$ üzerinde parçalansın. O zaman $S$ ve $T$'nin ortak bir özvektörü vardır. $\mathbb{C}$ üzerinde bu, her değişmeli operatör çifti için geçerlidir.
 :::
 
@@ -33,7 +33,7 @@ $V \neq \{0\}$, $F$ üzerinde sonlu boyutlu olsun. $S$ ve $T$, $V$ üzerinde de�
 $S$'nin karakteristik polinomunun $F$ içinde bir $\lambda$ kökü vardır, bu yüzden $S$'nin $\lambda$ için özuzayı $E$, $\{0\}$ değildir. @prop:inv-commuting-eigenspaces gereğince $E$, $T$ altında değişmezdir. @cor:inv-charpoly-factors gereğince $T|_E$'nin karakteristik polinomu $T$'ninkini böler, bu yüzden parçalanır ve $T|_E$'nin $E$ içinde bir $v$ özvektörü vardır. O zaman $Tv = \mu v$ olur ve $v$, $E$ içinde olduğu için $Sv = \lambda v$ olur.
 :::
 
-::: proposition prop:inv-simultaneous-triangular (Eş zamanlı üçgenleştirme)
+::: proposition prop:inv-simultaneous-triangular (Eş zamanlı üçgenleştirme) {lean="none: the statement uses triangularizable operators, which Mathlib does not have"}
 $S$ ve $T$, $1 \leq \dim V < \infty$ olan bir $V$ uzayında değişmeli operatörler olsun ve karakteristik polinomları $F$ üzerinde parçalansın. O zaman $V$'nin, hem $S$'ye hem $T$'ye üst üçgen matrisler veren bir tabanı vardır.
 :::
 
@@ -43,7 +43,7 @@ $S$ ve $T$, $1 \leq \dim V < \infty$ olan bir $V$ uzayında değişmeli operatö
 
 Köşegenleştirilebilir operatörler için daha fazlasını söyleyebiliriz. Önce kısıtlama, köşegenleştirilebilirliği korur.
 
-::: lemma lem:inv-restriction-diagonalizable (Köşegenleştirilebilir operatörlerin kısıtlamaları)
+::: lemma lem:inv-restriction-diagonalizable (Köşegenleştirilebilir operatörlerin kısıtlamaları) {lean="none: Mathlib has the restriction of a semisimple operator, but no diagonalizable operators in the sense of a basis of eigenvectors"}
 $T$, sonlu boyutlu bir $V$ üzerinde köşegenleştirilebilir olsun ve $U$, $T$ altında değişmez olsun. O zaman $T|_U$ köşegenleştirilebilirdir.
 :::
 
@@ -51,7 +51,7 @@ $T$, sonlu boyutlu bir $V$ üzerinde köşegenleştirilebilir olsun ve $U$, $T$ 
 $\mu_1, \dots, \mu_r$, $T$'nin farklı özdeğerleri ve $E_1, \dots, E_r$ özuzayları olsun. Böylece @ex:inv-eigenspace-sum gereğince $V = E_1 \oplus \dots \oplus E_r$ olur. $U$ içinden bir $u$ alın ve $u = x_1 + \dots + x_r$ yazın, burada $x_l$, $E_l$ içindedir. $i$'yi sabitleyin ve $l \neq i$ olan bütün $l$ için $T - \mu_l I$ operatörlerinin çarpımını uygulayın. Bu çarpım $l \neq i$ için $x_l$'yi $0$'a, $x_i$'yi $c_i x_i$'ye götürür. Burada $c_i$, $l \neq i$ için $\mu_i - \mu_l$ sayılarının çarpımıdır. Yani $u$'nun görüntüsü $c_i x_i$'dir. @prop:inv-sum-intersection gereğince $U$, her $T - \mu_l I$ altında değişmezdir, dolayısıyla çarpımları altında da değişmezdir ve $c_i x_i$, $U$ içindedir. $c_i \neq 0$ olduğu için $x_i$, $U$ içindedir. Böylece $U = (U \cap E_1) + \dots + (U \cap E_r)$ olur ve bu toplam @thm:inv-direct-sum-many içindeki test 2 gereğince direkttir. Her $U \cap E_l$'nin bir tabanı özvektörlerden oluşur ve bu tabanlar uç uca eklenince $U$'nun $T|_U$ özvektörlerinden oluşan bir tabanı elde edilir.
 :::
 
-::: theorem thm:inv-simultaneous-diagonal (Eş zamanlı köşegenleştirme)
+::: theorem thm:inv-simultaneous-diagonal (Eş zamanlı köşegenleştirme) {lean="none: Mathlib has no diagonalizable operators in the sense of a basis of eigenvectors, so no common basis of eigenvectors of two of them"}
 $S$ ve $T$, sonlu boyutlu bir $V$ uzayında köşegenleştirilebilir operatörler olsun. $V$'nin hem $S$'nin hem $T$'nin özvektörlerinden oluşan bir tabanı, ancak ve ancak $ST = TS$ ise vardır.
 :::
 

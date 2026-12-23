@@ -1,14 +1,14 @@
 ---
 title: Hacim ve Hodge yıldızı
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/06-wedge-volume.md
-source_hash: "111f46b7"
+source_hash: "dc8249b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bu kısımda $V$, A1'deki gibi, sonlu $n$ boyutlu gerçek bir iç çarpım uzayıdır. Vektörlerin iç çarpımı $k$-vektörlerin bir iç çarpımını verir; bu iç çarpımda $v_1 \wedge \dots \wedge v_k$'nın uzunluğu, $v_i$'ler üzerine kurulan kutunun $k$ boyutlu hacmidir.
 
-::: proposition prop:wedge-inner ($k$-vektörlerin iç çarpımı)
+::: proposition prop:wedge-inner ($k$-vektörlerin iç çarpımı) {lean="none: Mathlib has the bilinear form on exterior powers from a bilinear form, but not the orthonormal basis e_S for an inner product"}
 $\Lambda^k V$ üzerinde, şu koşulu her $u_1, \dots, u_k, v_1, \dots, v_k \in V$ için sağlayan tek bir iç çarpım vardır:
 $$ \langle u_1 \wedge \dots \wedge u_k , \, v_1 \wedge \dots \wedge v_k \rangle = \det \big[ \langle u_i, v_j \rangle \big]_{i, j = 1}^{k} $$ {#eq:wedge-inner}
 $e_1, \dots, e_n$, $V$'nin bir ortonormal tabanı ise $e_S$'ler $\Lambda^k V$'nin bir ortonormal tabanını oluşturur.
@@ -20,7 +20,7 @@ $e_1, \dots, e_n$, $V$'nin bir ortonormal tabanı ise $e_S$'ler $\Lambda^k V$'ni
 
 Demek ki bir $k$-vektörün $|\alpha|$ normu, bir $e_S$ ortonormal tabanındaki katsayılarının listesinin uzunluğudur.
 
-::: theorem thm:wedge-gram-volume (Bir kama çarpımından hacim)
+::: theorem thm:wedge-gram-volume (Bir kama çarpımından hacim) {lean="none: the proof needs the inner product of k-vectors and the Cauchy-Binet formula, which Mathlib does not have"}
 $v_1, \dots, v_k \in V$ olsun; $G = [\langle v_i, v_j \rangle]$ bunların Gram matrisi, $A$ da bunların bir ortonormal tabandaki koordinatlarından oluşan $n \times k$ matris olsun. Bu durumda şu geçerlidir:
 $$ |v_1 \wedge \dots \wedge v_k|^2 = \det G = \sum_{S} \det(A_S)^2 , $$ {#eq:wedge-gram-volume}
 burada $S$, $\{1, \dots, n\}$ kümesinin $k$ elemanlı alt kümeleri üzerinde değişir. $v_i$'ler bağımsızsa $|v_1 \wedge \dots \wedge v_k|$, ayrıtları $v_1, \dots, v_k$ olan paralelotopun $k$ boyutlu hacmidir. Bağımlılarsa üç taraf da 0'dır.
@@ -52,7 +52,7 @@ elemanı vardır; buna hacim elemanı denir. Normu 1'dir ve $v_1 \wedge \dots \w
 $$ e_S \wedge e_{S'} = \varepsilon(S) \, \mathrm{vol} . $$
 @prop:wedge-product-rules önermesinin 4. maddesi gereğince $\varepsilon(S) = (-1)^m$'dir; burada $m$, $s > t$ olan $s \in S$, $t \in S'$ ikililerinin sayısıdır.
 
-::: proposition prop:wedge-hodge-exists (Hodge yıldızının varlığı)
+::: proposition prop:wedge-hodge-exists (Hodge yıldızının varlığı) {lean="none: Mathlib has a Hodge star on exterior powers, but not the identity alpha wedge star beta equals the inner product of alpha and beta times vol"}
 $V$, $n$ boyutlu yönelimli bir gerçek iç çarpım uzayı ve $0 \le k \le n$ olsun. Şu koşulu sağlayan tek bir $\star : \Lambda^k V \to \Lambda^{n - k} V$ doğrusal dönüşümü vardır:
 $$ \alpha \wedge \star \beta = \langle \alpha, \beta \rangle \, \mathrm{vol} \quad \text{şu elemanların her biri için: } \alpha, \beta \in \Lambda^k V . $$ {#eq:wedge-hodge}
 Pozitif bir ortonormal tabanda bu dönüşüm $\star e_S = \varepsilon(S)\, e_{S'}$ ile verilir.
@@ -62,7 +62,7 @@ Pozitif bir ortonormal tabanda bu dönüşüm $\star e_S = \varepsilon(S)\, e_{S
 $\star$'ı taban üzerinde $\star e_T = \varepsilon(T)\, e_{T'}$ ile tanımlayın. @eq:wedge-hodge eşitliğinin iki tarafı da çift doğrusaldır, bu yüzden $\alpha = e_S$ ve $\beta = e_T$ almak yeterlidir. $S \ne T$ ise $S$, $T'$ ile kesişir, dolayısıyla $e_S \wedge e_{T'} = 0 = \langle e_S, e_T \rangle$ olur. $S = T$ ise iki taraf da $\mathrm{vol}$'dür. Teklik için: iki değerin $\gamma$ farkı her $S$ için $e_S \wedge \gamma = 0$ sağlar ve bu, $\gamma$'nın her katsayısının 0 olmasını gerektirir (@exr:wedge-hodge-unique).
 :::
 
-::: definition def:wedge-hodge-star (Hodge yıldızı)
+::: definition def:wedge-hodge-star (Hodge yıldızı) {lean="none: the definition is the map of the statement on the existence of the Hodge star, which needs an identity that Mathlib does not have"}
 @prop:wedge-hodge-exists önermesindeki $\star$ dönüşümüne $V$'nin **Hodge yıldızı** (Hodge star) denir.
 :::
 

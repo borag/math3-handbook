@@ -1,14 +1,14 @@
 ---
 title: "Modellerin denkliği"
 source: content/F5-computability/04-partial-recursive/05-murec-equivalence.md
-source_hash: "61bef5fe"
+source_hash: "8a7befa5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Hesaplanabilir fonksiyonun üç tanımı artık masada: yazmaç programlarıyla (@def:rgm-computable), Turing makineleriyle (@def:turm-computable) ve özyinelemeli terimlerle (@def:murec-partial-recursive). Bu tanımlar farklı yollarla, farklı ilkellerle yapıldı ve birbirleriyle uyuşuyor.
 
-::: theorem thm:murec-equivalence (Modellerin denkliği)
+::: theorem thm:murec-equivalence (Modellerin denkliği) {lean="none: the proof needs the normal form and the programs for the partial recursive functions, which this library has not stated yet"}
 $k \ge 1$ olmak üzere bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için şunlar denktir:
 
 1. $f$ bir yazmaç programıyla hesaplanabilir;
@@ -30,7 +30,7 @@ Ayrıca $f$, ancak ve ancak tam ve hesaplanabilir ise tam özyinelemelidir.
 
 Modeller sayılar üzerinde hesap yapar ve Bölüm 1'in kodları hesapları öteki sonlu nesnelere taşır. Dizgiler, tam sayılar ya da listeler üzerindeki bir fonksiyon, kodlar üzerinde doğurduğu fonksiyon hesaplanabilir olduğunda hesaplanabilirdir. Tam sayılar için $n \ge 0$ iken $\zeta(n) = 2n$ ve $n < 0$ iken $\zeta(n) = -2n - 1$ kodunu kullanırız. Bu kod $0, -1, 1, -2, 2, \dots$ sırasını $0, 1, 2, 3, 4, \dots$ olarak listeler. Doğal sayı listelerinin kodları @thm:rgm-sequence-coding içindedir, $\{1, \dots, b\}$ üzerindeki dizgilerin kodları ise @prop:rgm-strings içindeki $\operatorname{str}_b$ kodlarıdır.
 
-::: proposition prop:murec-strings (Kodlar üzerinde hesap)
+::: proposition prop:murec-strings (Kodlar üzerinde hesap) {lean="none: the proof is long and is left to a later pass"}
 Kodların aşağıdaki fonksiyonları ilkel özyinelemelidir.
 
 1. $\{1, \dots, b\}$ üzerindeki dizgiler için: son harf, son harf çıkarılmış kalan, sona bir harf ekleme, uzunluk ve birleştirme.

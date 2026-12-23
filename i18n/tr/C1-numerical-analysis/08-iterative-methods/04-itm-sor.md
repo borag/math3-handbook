@@ -1,7 +1,7 @@
 ---
 title: Ardışık aşırı gevşetme
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "13207c0d"
+source_hash: "e959c476"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Karşı örnek: $\omega = 2$ olan SOR, hiçbir simetrik pozitif tanımlı matris
 
 ## Hangi parametreler işe yarayabilir
 
-::: proposition prop:itm-kahan-bound (Kahan sınırı)
+::: proposition prop:itm-kahan-bound (Kahan sınırı) {lean="none: the proof needs the determinant of the SOR matrix as the product of its eigenvalues with multiplicity, and it is long"}
 Köşegeni sıfırdan farklı her $A$ için ve her $\omega$ için $\rho(G_\omega) \ge \lvert \omega - 1 \rvert$ olur. Yani SOR her başlangıç için ancak $0 < \omega < 2$ ise yakınsayabilir.
 :::
 
@@ -64,7 +64,7 @@ Determinant $n$ özdeğerin çarpımıdır, bu yüzden en az biri için $\lvert 
 
 Simetrik pozitif tanımlı matrisler için bu koşul aynı zamanda yeterlidir. İspat, @prop:itm-gauss-seidel-spd ispatının bir parametre daha eklenmiş hâlidir.
 
-::: theorem thm:itm-ostrowski-reich (Ostrowski-Reich teoremi)
+::: theorem thm:itm-ostrowski-reich (Ostrowski-Reich teoremi) {lean="none: the proof needs the energy norm of a positive definite matrix and the spectral radius of a matrix, and it is long"}
 $A$ gerçek simetrik pozitif tanımlı ise ve $0 < \omega < 2$ ise $\rho(G_\omega) < 1$ olur ve SOR her başlangıç için yakınsar.
 :::
 
@@ -84,7 +84,7 @@ Teorem, $\omega = 1$ için Reich'a, $(0, 2)$ aralığındaki bütün $\omega$ i�
 
 Model problem için @prop:itm-model-rates içindeki düzey argümanı, SOR'un özdeğerleriyle Jacobi'nin özdeğerleri arasında kesin bir bağıntı verir.
 
-::: proposition prop:itm-optimal-omega (Young bağıntısı ve en iyi parametre)
+::: proposition prop:itm-optimal-omega (Young bağıntısı ve en iyi parametre) {lean="none: the proof needs all the eigenvalues of the model problem and Young's relation for consistently ordered matrices, and it is long"}
 Model problemi satır satır sırada ele alın ve $0 < \omega < 2$, $\omega \ne 1$ olsun.
 
 1. $\lambda \ne 0$ sayısı, ancak ve ancak $G_J$ matrisinin bir $\mu$ özdeğeri için $(\lambda + \omega - 1)^{2} = \lambda \omega^{2} \mu^{2}$ ise $G_\omega$ matrisinin özdeğeridir.

@@ -1,7 +1,7 @@
 ---
 title: Newton biçimi ve bölünmüş farklar
 source: content/C1-numerical-analysis/03-interpolation/03-itp-newton.md
-source_hash: "d7679f49"
+source_hash: "398b77cd"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Bu polinom $\mathcal{P}_k$ içindedir. $x_0$'da $f(x_0)$ değerini, $x_k$'da $f(
 
 ## Newton biçimi
 
-::: proposition prop:itp-newton (Newton biçimi)
+::: proposition prop:itp-newton (Newton biçimi) {lean="none: Mathlib has Lagrange interpolation, but not divided differences"}
 $f$'yi $x_0, \dots, x_n$ farklı düğümlerinde interpole eden $p_n \in \mathcal{P}_n$ polinomu şudur:
 $$ p_n(x) = \sum_{k = 0}^{n} f[x_0, \dots, x_k] \prod_{i = 0}^{k - 1} (x - x_i) . $$ {#eq:itp-newton}
 Bu ifade $p_n$'nin **Newton biçimi**dir (Newton form).
@@ -85,7 +85,7 @@ Paketin testi, bu değerin 13 Chebyshev noktasında barisentrik formülle yakla�
 
 ## Bölünmüş farklar ve türevler
 
-::: theorem thm:itp-divided-mean (Bölünmüş farklar ve türevler)
+::: theorem thm:itp-divided-mean (Bölünmüş farklar ve türevler) {lean="none: Mathlib has no divided differences, and the proof needs Rolle's theorem n times"}
 $f \in C^{n}[a, b]$ olsun ve $x_0, \dots, x_n$, $[a, b]$ aralığının farklı noktaları olsun. O zaman en küçük ve en büyük düğüm arasında öyle bir $\xi$ vardır ki
 $$ f[x_0, \dots, x_n] = \frac{f^{(n)}(\xi)}{n!} . $$
 :::

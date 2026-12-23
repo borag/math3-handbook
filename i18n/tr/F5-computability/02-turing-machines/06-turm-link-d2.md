@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: sonlu otomatlar"
 source: content/F5-computability/02-turing-machines/06-turm-link-d2.md
-source_hash: "ddd1fc86"
+source_hash: "009213f3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bu kısım, bölümü D2'deki [[finite-automaton|sonlu otomatlara]] (@def:tfm-automaton) bağlar ve cildin geri kalanı ona dayanmaz. Bir otomat bir kelimeyi soldan sağa, her seferinde bir harf okur ve durumundan başka hiçbir şey tutmaz. Bir Turing makinesi de aynısını yapabilir: kafanın altındaki harfi okur, sağa gider ve hiç geri bakmaz. Yani bir otomat, kafası yalnızca sağa giden bir Turing makinesidir. Makinenin eklediği şey, geri dönebilen kafadır.
 
-::: proposition prop:turm-automaton (Otomatlar sağa giden Turing makineleridir)
+::: proposition prop:turm-automaton (Otomatlar sağa giden Turing makineleridir) {lean="none: this library has no link yet between Mathlib's automata and the machines of this chapter"}
 1. $A$, durumları $S$, başlangıç durumu $s_0$ ve geçişleri $\delta_A$ olan, $\Sigma$ üzerinde bir sonlu otomat olsun. Durumları $S$, başlangıç durumu $s_0$ ve satırları her $s \in S$ ile $a \in \Sigma$ için $s, a \mapsto a, \mathrm{R}, \delta_A(s, a)$ olan $M_A$ Turing makinesinin çalışması şöyledir. Her $w$ kelimesinde $|w|$ adım sonra, $A$'nın $w$ üzerinde bittiği durumda durur.
 2. $M$, her adımda kafasını sağa götüren bir Turing makinesi ve $H$ de onun durumlarından oluşan bir küme olsun. $M$'nin bir $H$ durumunda durduğu $w \in \Sigma^*$ kelimeleri [[regular-language|düzenli bir dil]] oluşturur.
 :::

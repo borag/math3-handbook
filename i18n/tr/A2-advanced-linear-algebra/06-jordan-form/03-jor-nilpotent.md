@@ -1,7 +1,7 @@
 ---
 title: Nilpotent operatörler
 source: content/A2-advanced-linear-algebra/06-jordan-form/03-jor-nilpotent.md
-source_hash: "e7fb1dd2"
+source_hash: "6171c8a4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ S^{-1} N S = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 
 @ex:jor-chains örneğindeki zincir tabanı. Her ok, $N = A - 2I$ operatörünün bir adımıdır. $e_1$'in zincirinin uzunluğu $3$, $e_4$'ün zincirinin uzunluğu $1$'dir. İki zincir de $\ker N$ içinde biter ve son oklar $0$'a gider.
 :::
 
-::: lemma lem:jor-chain-independent (Bir zincir bağımsızdır)
+::: lemma lem:jor-chain-independent (Bir zincir bağımsızdır) {lean="none: this library proves it only inside the chain basis theorem, and it has not stated it alone yet"}
 Bir zincirin vektörleri doğrusal bağımsızdır.
 :::
 
@@ -59,13 +59,13 @@ $N$'yi uygulayalım. $j = k_i$ olan terimler ve $z_l$ vektörleri $0$'a gider ve
 
 İspat bir algoritmadır, ama zincirlerin uzunluklarını hiç taban kullanmadan bilmenin daha hızlı bir yolu vardır. Zincirleri, en uzunu başta olmak üzere, yan yana nokta sütunları olarak yazın. Her zincirin ilk vektörünü, yani özvektörü, en üst satıra koyun. Bu durumda $N$ her noktayı bir satır yukarı kaydırır ve en üst satırdaki noktaları $0$'a gönderir.
 
-::: definition def:jor-dot-diagram (Nokta diyagramı)
+::: definition def:jor-dot-diagram (Nokta diyagramı) {lean="none: the dot diagram is a picture of the lengths of the chains, and this library gives these lengths as numbers, not as a diagram"}
 $N$ operatörünün, uzunlukları $k_1 \geq k_2 \geq \dots \geq k_s$ olan zincirlerden oluşan bir zincir tabanı olsun. Bu zincir tabanının **nokta diyagramı** (dot diagram), üstten hizalanmış $s$ nokta sütunundan oluşur ve $i$. sütunda $k_i$ nokta vardır.
 :::
 
 Nokta diyagramının sütunları, $n$'nin bir [bölüntü]{.idx}sü olan $k_1 \geq \dots \geq k_s$ uzunluklarını verir. Satırlar $n$'nin ikinci bir bölüntüsünü, yani eşlenik bölüntüyü verir: $j$. satırda, uzunluğu en az $j$ olan her zincir için bir nokta vardır. Sıradaki önerme satırları ranklardan okur.
 
-::: proposition prop:jor-dot-rows (Nokta diyagramının satırları)
+::: proposition prop:jor-dot-rows (Nokta diyagramının satırları) {lean="none: the statement uses the rows of the dot diagram as sets of vectors, which this library does not have"}
 $N$ nilpotent olsun ve rankları $r_k = \operatorname{rank} N^k$ olsun. $N$'nin her zincir tabanının nokta diyagramında:
 
 1. $1$'den $k$'ye kadar olan satırlardaki noktalar $\ker N^k$'nin bir tabanını oluşturur;

@@ -1,7 +1,7 @@
 ---
 title: Chaitin'in eksiklik teoremi
 source: content/F5-computability/12-kolmogorov-complexity/04-kolm-chaitin.md
-source_hash: "3b4f506a"
+source_hash: "c710ccc2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 $\{ (n, L) : C(\mathrm{str}(n)) \le L \}$ kümesi, @prop:kolm-from-above gereğince h.s.'dir. @thm:ginc-ce-sigma-one gereğince $\mathcal{L}_A$'nın bir $\Sigma_1$ formülü olan $\eta(u, v)$, bu kümeyi $\mathfrak{N}$ içinde tanımlar. $\eta$'yı sabitleriz ve $\neg \eta(\bar{n}, \bar{L})$ cümlesini, $x = \mathrm{str}(n)$ için “$C(x) > L$” diye okuruz. Bu cümle ancak ve ancak $C(x) > L$ ise doğrudur.
 
-::: theorem thm:kolm-chaitin (Chaitin'in eksiklik teoremi)
+::: theorem thm:kolm-chaitin (Chaitin'in eksiklik teoremi) {lean="none: Mathlib has no proof system for first order logic"}
 $T \supseteq \mathsf{Q}$, $\mathcal{L}_A$ içinde, aksiyomlarının kümesi h.s. olan tutarlı bir teori olsun. Öyle bir $L_T$ sayısı vardır ki $T$, $L \ge L_T$ olan hiçbir $\neg \eta(\bar{n}, \bar{L})$ cümlesini ispatlamaz. Buna karşın, sonlu sayıda dizgi dışında bütün $x$ dizgileri için $C(x) > L_T$ olur.
 :::
 

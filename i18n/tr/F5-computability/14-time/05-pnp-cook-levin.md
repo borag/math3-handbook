@@ -1,7 +1,7 @@
 ---
 title: Sınırlı tablo
 source: content/F5-computability/14-time/05-pnp-cook-levin.md
-source_hash: "87a327ef"
+source_hash: "60085f13"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $M$, $g = |\Gamma| \ge 2$ şerit simgeli ve $q = |Q|$ durumlu tek yönlü bir ma
 3. $c = (\mathord{-}, a)$ ve $\delta(p, e) = (b, \mathrm{L}, p')$ olacak biçimde $r = (p, e)$ ise $f = (p', a)$ olur.
 4. Diğer bütün durumlarda $f = c$ olur.
 
-::: theorem thm:pnp-bounded-tableau (Sınırlı tablo)
+::: theorem thm:pnp-bounded-tableau (Sınırlı tablo) {lean="none: the proof builds the tableau formula of a run, and it is long"}
 $u$ bir kelime, $m \ge 0$ ve $T \ge 1$ olsun ve $|u| + m \le T + 1$ olsun. $\varphi$, her $0 \le t, x \le T$ ve her hücre simgesi $\sigma$ için bir $z_{t, x, \sigma}$ değişkeni olan ve şu tümceleri içeren CNF formülü olsun.
 
 (a) Her $t$ ve $x$ için: $\bigvee_{\sigma} z_{t, x, \sigma}$ tümcesi ve $\sigma \ne \tau$ için $\neg z_{t, x, \sigma} \vee \neg z_{t, x, \tau}$ tümceleri.
@@ -37,7 +37,7 @@ Bir $y$ kelimesi için $h$, $M$'nin $u y$ üzerindeki adım sayısı olsun; durm
 $h \le T$ ise $z_{t, x, \sigma}$ değişkenini ancak ve ancak $R_t$'nin $x$ hücresi $\sigma$ ise doğru yapın. O zaman (a) ve (b) sağlanır, (c) iddia gereğince sağlanır, (d) de $R_T$ durma konfigürasyonu olduğu için sağlanır. Tersine, bir atama $\varphi$'yi sağlasın. (a) gereğince her satırın her hücresinde tek bir simge vardır. (b) gereğince $0$. satır, $|u|, \dots, |u| + m - 1$ hücrelerinde taşıdığı $y$ kelimesi için $R_0$'dır. $t$ üzerinde tümevarımla $t$. satır $R_t$'dir: pencereleri değişmez gereğince en çok bir kafa taşır, bu yüzden (c) iddia gereğince $t + 1$. satırın $R_{t + 1}$ olmasını zorlar. (d) gereğince $R_T$ durduran bir simge taşır. $h > T$ olsaydı $R_T$, $T$ adım sonraki konfigürasyon olurdu ve kafası, $\delta$'da satırı olan bir simgenin üzerinde bulunurdu. Dolayısıyla $h \le T$.
 :::
 
-::: proposition prop:pnp-tableau-size (Tablonun boyutu)
+::: proposition prop:pnp-tableau-size (Tablonun boyutu) {lean="none: the statement uses the tableau formula, which this library has not stated yet"}
 @thm:pnp-bounded-tableau içindeki $\varphi$ formülünün $(T + 1)^2 s$ değişkeni ve
 $$ N = (T + 1)^2 \Bigl( 1 + \frac{s(s - 1)}{2} \Bigr) + (T + 1) + T \bigl( 2 g^2 (1 + 2q) + (T - 1) g^3 (1 + 3q) \bigr) + 1 $$ {#eq:pnp-tableau-count}
 tümcesi vardır ve $N \le (T + 1)^2 \bigl( s^2 + g^3 (1 + 3q) \bigr)$ olur.

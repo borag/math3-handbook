@@ -1,7 +1,7 @@
 ---
 title: Köşegen yönteminin yapamadığı
 source: content/F5-computability/14-time/06-pnp-relativize.md
-source_hash: "5b17cfe4"
+source_hash: "3dd5f780"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Köşegen yöntemi, karar verilebilir kümeleri h.s. kümelerden ve P'yi $\mathr
 
 Sorgu şeridi denen ikinci bir şeridi ve $q_?$, $q_{\mathrm{yes}}$, $q_{\mathrm{no}}$ diye üç durumu daha olan bir Turing makinesine *kâhinli makine* denir. Bir çalışmanın bir $A \subseteq \{ 0, 1 \}^*$ kâhini vardır. Makine $q_?$ durumundan tek adımda, sorgu şeridindeki kelime $A$ içindeyse $q_{\mathrm{yes}}$ durumuna, değilse $q_{\mathrm{no}}$ durumuna geçer. Bu, @def:ahier-oracle ile verilen kâhinli makinedir; yalnızca $\mathrm{ask}$ yerine bir sorgu şeridi vardır. $\mathrm{P}^A$ ve $\mathrm{NP}^A$, $A$ kâhinli makineler için P ve NP sınıflarıdır.
 
-::: theorem thm:pnp-baker-gill-solovay (Baker, Gill ve Solovay, ispatsız)
+::: theorem thm:pnp-baker-gill-solovay (Baker, Gill ve Solovay, ispatsız) {lean="none: the book states this result without a proof"}
 $\mathrm{P}^A = \mathrm{NP}^A$ ve $\mathrm{P}^B \ne \mathrm{NP}^B$ olacak şekilde $A$ ve $B$ kümeleri vardır [@baker1975].
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Bir teorinin teoremleri
 source: content/F5-computability/08-computably-enumerable/03-cenum-theories.md
-source_hash: "5665f292"
+source_hash: "6504b1a0"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 F2'de bir programın birinci mertebeden geçerli cümleleri listelediğini ispatlamıştık (@prop:henk-listable). Bu kısımda bu sonucu ve ondan çıkan iki sonucu hesaplanabilir sayılabilir kümeler diliyle yeniden ifade ediyoruz. Cümleler, @sec:inc-numbering kısmındaki gibi sayılarla kodlanır. Cümle kodlarının kümesi karar verilebilirdir. “$d$, $\sigma$ cümlesinin $\alpha_1, \dots, \alpha_n$ varsayımlarından bir türetimini kodlar” bağıntısı da karar verilebilirdir (@prop:inc-derivation-check).
 
-::: theorem thm:cenum-theories (Teoremler hesaplanabilir sayılabilir bir küme oluşturur)
+::: theorem thm:cenum-theories (Teoremler hesaplanabilir sayılabilir bir küme oluşturur) {lean="none: Mathlib has no numbering of formulas and no proof system for first order logic"}
 $T$, aksiyom kümesi hesaplanabilir sayılabilir olan, sonlu bir dilde bir teori olsun. O zaman sonuçlarının kümesi $\{ \sigma : T \models \sigma \}$ hesaplanabilir sayılabilirdir.
 :::
 
@@ -26,7 +26,7 @@ Church teoreminin sonlu dili için (@thm:rice-church) geçerli cümleler hesapla
 
 Tam bir teori daha iyi durumdadır. Her cümle için ya cümleyi ya da değillemesini ispatlar ve bir program hangisi önce gelirse onu bekleyebilir.
 
-::: proposition prop:cenum-complete-decidable (Tam teoriler karar verilebilirdir)
+::: proposition prop:cenum-complete-decidable (Tam teoriler karar verilebilirdir) {lean="none: Mathlib has no numbering of formulas and no proof system for first order logic"}
 Aksiyom kümesi hesaplanabilir sayılabilir olan, sonlu bir dilde tam bir teori karar verilebilirdir: sonuçlarının kümesi karar verilebilirdir.
 :::
 

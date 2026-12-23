@@ -1,7 +1,7 @@
 ---
 title: "Little yasası ve M/G/1 kuyruğu"
 source: content/P4-stochastic-processes/07-renewal-theory/07-renw-queues.md
-source_hash: "062e524d"
+source_hash: "d45536f1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $i$ müşterisi, $0 \le a_1 \le a_2 \le \cdots$ olmak üzere, $a_i$ anında geli
 
 Böyle bir sisteme *kendini yenileyen kuyruk* deriz. Sunucuların sayısı ve hizmet sırası serbesttir.
 
-::: theorem thm:renw-little (Little yasası)
+::: theorem thm:renw-little (Little yasası) {lean="none: the proof rests on the renewal reward theorem, which is not in Lean yet"}
 Kendini yenileyen bir kuyrukta şu limitler hemen hemen kesin olarak vardır:
 $$ \lambda = \lim_{t \to \infty} \frac{A(t)}{t} = \frac{\mathbb{E}[\nu_1]}{\mu} , \qquad W = \lim_{n \to \infty} \frac1n \sum_{i=1}^n W_i = \frac{\mathbb{E}[V_1]}{\mathbb{E}[\nu_1]} , \qquad L = \lim_{t \to \infty} \frac1t \int_0^t Q_s \, ds = \frac{\mathbb{E}[V_1]}{\mu} . $$ {#eq:renw-little}
 Dolayısıyla $L = \lambda W$'dir. Bu, **Little yasası**dır (Little's law).
@@ -47,7 +47,7 @@ $$ D_{n+1} = \max(D_n - 1, 0) + J_{n+1} , \qquad D_0 = 0 . $$ {#eq:renw-departur
 $J_n$'ler ayrık hizmet dönemlerindeki varışları saydığından bağımsız ve aynı dağılımlıdır. $B = b$ verildiğinde $J$ sayısı, ortalaması $\lambda b$ olan Poisson dağılımına sahiptir. Demek ki $(D_n)$, $\mathbb{N}$ üzerinde bir Markov zinciridir; buna *gömülü zincir* denir. Bölüm 3 onu, hizmet süresinin sabit olduğu hâl olan Poisson $J$ için inceledi. Burada
 $$ \mathbb{E}[J] = \rho , \qquad \mathbb{E}[J(J - 1)] = \lambda^2 \, \mathbb{E}[B^2] . $$ {#eq:renw-arrival-moments}
 
-::: proposition prop:renw-pollaczek-khinchine (Pollaczek-Khinchine formülü)
+::: proposition prop:renw-pollaczek-khinchine (Pollaczek-Khinchine formülü) {lean="none: the proof rests on the ergodic theory of Markov chains, which is not in Lean yet"}
 $\rho < 1$ ve $\mathbb{E}[B^2] < \infty$ olsun. Gömülü zincir indirgenemez, aperiyodik ve pozitif kalıcıdır. $\pi$ durağan dağılımı için $\pi(0) = 1 - \rho$'dur ve ortalaması şudur:
 $$ \sum_{j \ge 0} j \, \pi(j) = \rho + \frac{\lambda^2 \, \mathbb{E}[B^2]}{2 (1 - \rho)} . $$ {#eq:renw-pk}
 Bu ortalama aynı zamanda sistemdeki uzun vadeli $L$ ortalama sayısıdır.

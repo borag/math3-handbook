@@ -1,7 +1,7 @@
 ---
 title: Kök aralıkları
 source: content/C1-numerical-analysis/02-nonlinear-equations/01-nle-brackets.md
-source_hash: "93f647d9"
+source_hash: "a8003bee"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $x^3 - 2x - 5$ için $[2, 3]$'ten başlayan regula falsi. Fonksiyon dışbükeyd
 
 Sabit uç, regula falsi'yi doğrusal yapar. Bunu sonraki önerme gösterir.
 
-::: proposition prop:nle-regula-falsi-linear (Regula falsi doğrusaldır)
+::: proposition prop:nle-regula-falsi-linear (Regula falsi doğrusaldır) {lean="none: the proof needs the mean value theorem at each step and a limit of the error ratios, and it is long"}
 $f$, $[a, b]$ üzerinde iki kez sürekli türevlenebilir olsun, $f'' > 0$ ve $f(a) < 0 < f(b)$ sağlansın. O zaman $f$'nin $(a, b)$ içinde tek bir $p$ kökü vardır. $[a, b]$'den başlayan regula falsi $b$ ucunu korur, noktaları artarak $p$'ye yakınsar ve hataları $e_n = x_n - p$ şunu sağlar:
 $$ \frac{e_{n + 1}}{e_n} \to 1 - \frac{f'(p) (b - p)}{f(b)} \in (0, 1) . $$ {#eq:nle-falsi-rate}
 :::

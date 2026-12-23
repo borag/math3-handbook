@@ -1,7 +1,7 @@
 ---
 title: Chebyshev polinomları
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "6c80db07"
+source_hash: "beb2596b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ $$ T_n(x) = \frac{1}{2} \Bigl( \bigl( x + \sqrt{x^2 - 1} \bigr)^{n} + \bigl( x -
 
 ## En küçüklük özelliği
 
-::: theorem thm:bap-chebyshev-minimal (Chebyshev polinomlarının en küçüklük özelliği)
+::: theorem thm:bap-chebyshev-minimal (Chebyshev polinomlarının en küçüklük özelliği) {lean="none: Mathlib has the Chebyshev polynomials, but not their minimal property in the maximum norm"}
 $n \ge 1$ olsun. Derecesi $n$ olan her monik $p$ polinomu şu eşitsizliği sağlar:
 $$ \max_{-1 \le x \le 1} \lvert p(x) \rvert \ge 2^{1 - n} , $$
 ve eşitlik $p = 2^{1 - n} T_n$ için sağlanır.

@@ -1,7 +1,7 @@
 ---
 title: Post eşleme problemi
 source: content/F5-computability/07-reductions/04-rice-pcp.md
-source_hash: "a80b162e"
+source_hash: "b9b78661"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ for _, a := range g {
 inst = append(inst, Domino{s(h, '#', '#'), "#"})
 ```
 
-::: lemma lem:rice-pcp-run (Eşleşmeler çalışmaları yazar)
+::: lemma lem:rice-pcp-run (Eşleşmeler çalışmaları yazar) {lean="none: the proof needs the coding of machine runs by dominoes, and it is long"}
 $D_{M, w}$ örneğinin ilk dominosuyla başlayan bir eşleşmesi ancak ve ancak $M$'nin $w$ üzerindeki çalışması $h$ durumuna giriyorsa vardır.
 :::
 
@@ -100,7 +100,7 @@ Değiştirilmiş problemden çıkmak için harflerin arasına bir $\star$ harfi 
 
 Hiçbir kelime boş olmadığından, iki kelimesi aynı harfle başlayan tek yeni domino ilk dominodur, bu yüzden her eşleşme onunla başlar. İki kelimesi aynı harfle biten tek domino sonuncudur. Eski örneğin $1$ numaralı dominodan başlayan bir eşleşmesi, yeni örneğin ilk yeni dominoyla başlayıp son dominoyla biten bir eşleşmesini verir. Tersine, yeni örneğin bir eşleşmesini ilk $\$$ harfinden sonra kesin ve $\star$ ile $\$$ harflerini silin. Geriye kalan, eski örneğin $1$ numaralı dominodan başlayan bir eşleşmesidir. Go dilindeki `ToPCP` fonksiyonu yeni örneği kurar. $D_{M, w}$ dominolarının kelimeleri boş değildir. $\mathrm{BB}_2$ için yeni örnekte $20$ domino vardır ve `Search`, $14\,133$ durumdan sonra $36$ dominolu ve $102$ harfli bir eşleşme bulur.
 
-::: theorem thm:rice-pcp (Post)
+::: theorem thm:rice-pcp (Post) {lean="none: the proof needs the coding of machine runs by dominoes, which this library has not stated yet"}
 $K \le_m \mathrm{PCP}$ olur. Burada $\mathrm{PCP}$, eşleşmesi olan örneklerin kodlarının kümesidir. Böylece Post eşleme problemi karar verilemezdir ve değiştirilmiş problem de öyledir.
 :::
 

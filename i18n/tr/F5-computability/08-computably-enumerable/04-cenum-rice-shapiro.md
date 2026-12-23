@@ -1,7 +1,7 @@
 ---
 title: Rice-Shapiro teoremi
 source: content/F5-computability/08-computably-enumerable/04-cenum-rice-shapiro.md
-source_hash: "f5fcd516"
+source_hash: "0d2eb48c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Rice teoremi gereğince aşikâr olmayan hiçbir indis kümesi karar verilebilir
 Tanım kümesi sonlu olan bir $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ kısmi fonksiyonuna *sonlu fonksiyon* denir. $\theta$ ve $\psi$ kısmi fonksiyonları için $\theta \subseteq \psi$, $\theta$'nın tanım kümesindeki her $x$ için $\psi(x) = \theta(x)$ demektir. Tek argümanlı kısmi hesaplanabilir fonksiyonların bir $\mathcal{C}$ sınıfının indis kümesi $\{ e : \varphi_e \in \mathcal{C} \}$ h.s. ise $\mathcal{C}$ sınıfına *h.s.* denir.
 :::
 
-::: theorem thm:cenum-rice-shapiro (Rice-Shapiro teoremi)
+::: theorem thm:cenum-rice-shapiro (Rice-Shapiro teoremi) {lean="none: the proof is long and is left to a later pass"}
 $\mathcal{C}$, kısmi hesaplanabilir fonksiyonların h.s. bir sınıfı olsun. O zaman her kısmi hesaplanabilir $\psi$ için şu geçerlidir:
 $$ \psi \in \mathcal{C} \iff \theta \in \mathcal{C} \text{ şu koşulu sağlayan bir sonlu fonksiyon için: } \theta \subseteq \psi . $$
 :::

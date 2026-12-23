@@ -1,7 +1,7 @@
 ---
 title: Silindirik ve küresel koordinatlar
 source: content/N2-multivariable-calculus/11-change-of-variables/04-cov-spherical.md
-source_hash: "4ba8c69c"
+source_hash: "8fc166d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Kütlesi ve yarıçapı aynı olan ince bir halkanın eylemsizlik momenti $I = m
 
 ## Küresel koordinatlar
 
-::: theorem thm:spherical-integral (Küresel koordinatlarda integraller)
+::: theorem thm:spherical-integral (Küresel koordinatlarda integraller) {lean="none: Mathlib has no spherical coordinates"}
 $0 \le a < b$, $0 \le \varphi_1 < \varphi_2 \le \pi$ ve $\theta_1 < \theta_2 \le \theta_1 + 2\pi$ olsun. $E$, $D = [a, b] \times [\varphi_1, \varphi_2] \times [\theta_1, \theta_2]$ kutusunun $\mathbf{S}$ küresel dönüşümü (@def:spherical-map) altındaki görüntüsü olsun. O zaman $E$ üzerinde sürekli olan her $f$ fonksiyonu için şu eşitlik geçerlidir:
 $$ \iiint_E f \, dV = \int_{\theta_1}^{\theta_2} \int_{\varphi_1}^{\varphi_2} \int_a^b f\big( \mathbf{S}(\rho, \varphi, \theta) \big) \, \rho^2 \sin\varphi \, d\rho \, d\varphi \, d\theta . $$ {#eq:cov-spherical}
 :::

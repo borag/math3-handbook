@@ -1,7 +1,7 @@
 ---
 title: "Sayılar, doğruluk değerleri ve ikililer"
 source: content/F5-computability/05-lambda-calculus/04-lcalc-numerals.md
-source_hash: "0736199d"
+source_hash: "41ba92ce"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Burada $f^0 x = x$ ve $f^{n + 1} x = f (f^n x)$. Yani $c_0 = \lambda f x.\, x$, 
 Church sayıları normal biçimlerdir. Bu yüzden @thm:lcalc-unique-normal-form gereğince birbirinden farklı iki Church sayısı β-eşit değildir. $c_n F A \twoheadrightarrow_\beta F^n A$ olduğundan işlemler şöyledir:
 $$ \begin{aligned} \mathsf{succ} &= \lambda n f x.\, f (n f x), & \mathsf{add} &= \lambda m n f x.\, m f (n f x), \\ \mathsf{mult} &= \lambda m n f.\, m (n f), & \mathsf{exp} &= \lambda m n.\, n m. \end{aligned} $$ {#eq:lcalc-arith}
 
-::: proposition prop:lcalc-arithmetic (Church sayılarında aritmetik)
+::: proposition prop:lcalc-arithmetic (Church sayılarında aritmetik) {lean="none: the proof follows the reductions of the terms for every numeral, and it is long"}
 Her $m, n \in \mathbb{N}$ için: $\mathsf{succ}\, c_n \twoheadrightarrow_\beta c_{n + 1}$, $\mathsf{add}\, c_m c_n \twoheadrightarrow_\beta c_{m + n}$, $\mathsf{mult}\, c_m c_n \twoheadrightarrow_\beta c_{m n}$ ve $n \ge 1$ için $\mathsf{exp}\, c_m c_n \twoheadrightarrow_\beta c_{m^n}$.
 :::
 
@@ -57,7 +57,7 @@ Böylece $\mathsf{fst}\, (\mathsf{pair}\, a b) \twoheadrightarrow_\beta a$ ve $\
 Bir Church sayısına bir eklemek kolaydır, ama bir Church sayısı $f$'yi bir kez eksik uygulayamaz. Kleene yolu 1932'de buldu: ikililer üzerinde yineleyin ve önceki değeri tutun. Şunları tanımlayalım:
 $$ \mathsf{next} = \lambda p.\, \mathsf{pair}\, (\mathsf{snd}\, p)\, (\mathsf{succ}\, (\mathsf{snd}\, p)), \qquad \mathsf{pred} = \lambda n.\, \mathsf{fst}\, (n\, \mathsf{next}\, (\mathsf{pair}\, c_0 c_0)). $$ {#eq:lcalc-pred}
 
-::: proposition prop:lcalc-predecessor (Öncül)
+::: proposition prop:lcalc-predecessor (Öncül) {lean="none: the proof follows the reductions of the terms for every numeral, and it is long"}
 $\mathsf{pred}\, c_0 \twoheadrightarrow_\beta c_0$ ve her $n$ için $\mathsf{pred}\, c_{n + 1} \twoheadrightarrow_\beta c_n$.
 :::
 

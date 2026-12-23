@@ -1,7 +1,7 @@
 ---
 title: Tennenbaum teoremi
 source: content/F5-computability/09-incompleteness-theorems/07-ginc-tennenbaum.md
-source_hash: "1b9f3ffd"
+source_hash: "f535803f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\mathsf{PA}$'nın sayılabilir standart olmayan modelleri vardır (@thm:pa-nons
 
 $p_x$, $p_0 = 2$ olmak üzere $x$. asal olsun. Grafiği tanımlanabilirdir ve $\mathsf{PA}$ asallarla ilgili olarak aşağıda kullanılan olguları ispatlar: kalanlı bölme (@prop:pa-division) ve bir asalın bir çarpımı bölüyorsa bir çarpanı da böldüğünü söyleyen Öklid lemması. $\varphi(x)$, parametreli olabilen bir formül olsun. $N$ üzerinden tümevarımla $\mathsf{PA}$, her $x$ için $p_x \mid a \leftrightarrow (x < N \wedge \varphi(x))$ özelliğini sağlayan bir $a$ bulunduğunu ispatlar. $N = 0$ için $a = 1$ alın. Tümevarım adımında, $\varphi(N)$ sağlanmıyorsa $a$'yı tutun, sağlanıyorsa $a \cdot p_N$ alın: Öklid lemması gereğince ancak ve ancak $p_x \mid a$ ya da $x = N$ ise $p_x \mid a \cdot p_N$ olur.
 
-::: theorem thm:ginc-tennenbaum (Tennenbaum teoremi)
+::: theorem thm:ginc-tennenbaum (Tennenbaum teoremi) {lean="none: the proof needs the coding of finite sets inside a nonstandard model, and it is long"}
 $\mathfrak{M}$, evreni $\mathbb{N}$ olan ve $\mathsf{PA}$'nın standart olmayan bir modeli olsun. O zaman $+^{\mathfrak{M}}$ toplaması hesaplanabilir değildir.
 :::
 

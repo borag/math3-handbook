@@ -1,7 +1,7 @@
 ---
 title: Parçalanışlar ve yakınsama
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "49b08fa7"
+source_hash: "76a6bda2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Karşı örnek: $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ ile $A = M - 
 
 ## Yineleme ne zaman yakınsar
 
-::: theorem thm:itm-splitting-converges (Bir parçalanışın yakınsaması)
+::: theorem thm:itm-splitting-converges (Bir parçalanışın yakınsaması) {lean="none: Mathlib has Gelfand's formula in a Banach algebra, but not its form for the eigenvalues of a matrix and the bound with rho plus epsilon"}
 $A = M - N$, tersinir bir matrisin parçalanışı ve $G = M^{-1} N$ olsun. @eq:itm-splitting yinelemesinin her $b$ ve her $x_0$ başlangıcı için $x^{*} = A^{-1} b$ çözümüne yakınsaması ancak ve ancak $\rho(G) < 1$ ise gerçekleşir. Bu durumda her $\varepsilon > 0$ için öyle bir $C$ sabiti vardır ki
 $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{şu değerlerin her biri için: } k . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Nokta süreçleri"
 source: content/P4-stochastic-processes/05-poisson-processes/02-ppp-point-processes.md
-source_hash: "0c6f5284"
+source_hash: "87d49eed"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bölüm 1'in diliyle $N$ bir stokastik süreçtir. İndis kümesi bir anlar küm
 $$ L_N(f) = \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] , \qquad f \colon S \to [0, \infty] \text{ ölçülebilir} , $$ {#eq:ppp-laplace-functional}
 burada $e^{-\infty} = 0$'dır.
 
-::: proposition prop:ppp-law (Ayrık kümelerdeki sayılar dağılımı belirler)
+::: proposition prop:ppp-law (Ayrık kümelerdeki sayılar dağılımı belirler) {lean="none: the proof that the counts on finitely many sets fix the law needs a pi-system argument on the space of measures, a long argument that is not in Lean yet"}
 $N$ ve $N'$, belki farklı olasılık uzaylarında, $S$ üzerinde nokta süreçleri olsun. Aşağıdakiler denktir:
 
 1. $N$ ile $N'$ aynı dağılımlıdır;

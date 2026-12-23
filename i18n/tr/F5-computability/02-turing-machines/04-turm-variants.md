@@ -1,7 +1,7 @@
 ---
 title: Varyantlar
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "d2e16b66"
+source_hash: "c6e8eae7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 D12'deki makinenin (@def:npc-turing-machine) şeridinde $0, 1, 2, \dots$ hücreleri vardır ve $0$ hücresinde sola gitmek kafayı $0$ hücresinde tutar. @def:turm-machine tanımındaki makinelerden böyle bir şeridi olanına *tek yönlü makine* diyelim. Çalışmaları @def:turm-configuration tanımındaki gibi tanımlanır; yalnızca sola gitmede $i - 1$ yerine $\max(i - 1, 0)$ alınır.
 
-::: theorem thm:turm-one-way (Tek yönlü ve çift yönlü şeritler)
+::: theorem thm:turm-one-way (Tek yönlü ve çift yönlü şeritler) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 1. Her tek yönlü $M$ makinesi için, çift yönlü şeritli bir $M'$ makinesi vardır ve her girdide $M'$ ancak ve ancak $M$ duruyorsa durur. O zaman $M'$ şeridinin $0, 1, 2, \dots$ hücrelerinde aynı içerik, $-1$ hücresinde bir $\triangleright$ işareti ve $-2, -3, \dots$ hücrelerinde boşluklar bulunur. $M$, $t$ adımdan sonra duruyorsa $M'$ en çok $2t + 2$ adımdan sonra durur.
 2. Çift yönlü şeritli her $M$ makinesi için, tek yönlü bir $M'$ makinesi vardır ve her girdide $M'$ ancak ve ancak $M$ duruyorsa durur, hem de aynı sayıda adımdan sonra. $M'$ şeridi, $M$ şeridinin $0$ hücresinden katlanmış hâlini tutar.
 :::
@@ -27,7 +27,7 @@ D12'deki makinenin (@def:npc-turing-machine) şeridinde $0, 1, 2, \dots$ hücrel
 
 Bir makine herhangi bir sonlu alfabe kullanabilir ve büyük bir alfabe adım ve durum kazandırır. Ama iki simge yeter. $2^\ell \ge |\Gamma|$ olan bir $\ell \ge 1$ ve birebir olan, $c(\sqcup) = \sqcup^\ell$ koşulunu sağlayan bir $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ kodu seçin. Bir şeridin kodu, her hücreyi simgesinin kodunu tutan $\ell$ hücrelik bir blokla değiştirir.
 
-::: proposition prop:turm-two-symbols (İki simge yeter)
+::: proposition prop:turm-two-symbols (İki simge yeter) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 Şerit alfabesi $\Gamma$ olan her Turing makinesi $M$ için, şerit alfabesi $\{ \sqcup, 1 \}$ olan ve şu özelliği taşıyan bir $M_2$ makinesi vardır. Her $w$ kelimesinin kodunda $M_2$ ancak ve ancak $M$ makinesi $w$ üzerinde duruyorsa durur ve durduğunda şeritte $M$ makinesinin son şeridinin kodu bulunur. $M$, $t$ adımdan sonra duruyorsa $M_2$ en çok $(3\ell + 2)t + \ell$ adımdan sonra durur.
 :::
 
@@ -62,7 +62,7 @@ Tek şerit olarak üç şerit. Yukarıda, kafaları $2$, $0$ ve $3$ hücrelerind
 6. $q \leftarrow p$ yapın ve 3. adıma gidin
 :::
 
-::: theorem thm:turm-multitape (Tek şerit birkaç şeridi simüle eder)
+::: theorem thm:turm-multitape (Tek şerit birkaç şeridi simüle eder) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 $k$ şeritli her çok şeritli Turing makinesi $M$ için, aynı kısmi fonksiyonu hesaplayan tek şeritli bir Turing makinesi $M'$ vardır. $M$, uzunluğu $n$ olan bir girdide $t$ adımdan sonra duruyorsa, $M'$ bu $t$ adımı simüle eder ve en çok
 $$ (t + 1)(2n + 2t + 2k + 5) + 2n + 3 $$ {#eq:turm-square-bound}
 adımda durur; girdi boşsa $n$ yerine $1$ alınır. Sonra çıktıyı yazmak için $O(n + t)$ adım daha gerekir. Böylece $M'$, $O((n + t)^2)$ adım alır; bu, $t \ge n$ olduğunda $O(t^2)$ eder.

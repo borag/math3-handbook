@@ -1,7 +1,7 @@
 ---
 title: Tabanlar ve rank
 source: content/A2-advanced-linear-algebra/11-tensor-products/03-tp-bases.md
-source_hash: "b0d8a014"
+source_hash: "3c4e5bcb"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $t \in V \otimes W$ tensörünün **tensör rankı** (tensor rank), $t$ tensör�
 
 Sıfırdan farklı saf tensörler, rankı 1 olan tensörlerdir. İki çarpanlı bir tensör için rank tanıdık bir sayıdır.
 
-::: proposition prop:tp-rank-matrix (Tensör rankı matris rankıdır)
+::: proposition prop:tp-rank-matrix (Tensör rankı matris rankıdır) {lean="none: this library has the tensor rank, but not its link with the rank of the coefficient matrix; the proof is long"}
 $t \in V \otimes W$ tensörünün tensör rankı, herhangi bir taban çiftindeki katsayı matrisinin rankıdır.
 :::
 

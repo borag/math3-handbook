@@ -1,7 +1,7 @@
 ---
 title: Eksiklik, durma probleminden
 source: content/F5-computability/09-incompleteness-theorems/04-ginc-halting.md
-source_hash: "2d993b69"
+source_hash: "ea3fb40d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $e \in K$ için $\kappa(\bar{e})$ cümleleri $\mathsf{Q}$'nun teoremleridir. Her
 
 $\kappa(\bar{e})$ cümlesi doğru olduğunda ispatlanabilir, ama yanlış olduğunda $\mathsf{Q}$ onu çürütmeyebilir. Rosser'ın yöntemi bunu iki ayrık h.s. küme için düzeltir: birinin tanığını ötekinin tanıklarıyla karşılaştırın ve küçük olan kazansın.
 
-::: proposition prop:ginc-rosser (Rosser karşılaştırması)
+::: proposition prop:ginc-rosser (Rosser karşılaştırması) {lean="none: Mathlib has no proof system for first order logic"}
 $A, B \subseteq \mathbb{N}$ iki ayrık h.s. küme olsun. Öyle bir $\alpha(x)$ formülü vardır ki her $e \in A$ için $\mathsf{Q} \vdash \alpha(\bar{e})$ ve her $e \in B$ için $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ olur.
 :::
 
@@ -28,7 +28,7 @@ $e \in A$ olsun ve tanığı $n$ olsun. $e \notin B$ olduğundan her $\theta_B(\
 
 ## Kleene teoremi
 
-::: theorem thm:ginc-undecidable (Kleene)
+::: theorem thm:ginc-undecidable (Kleene) {lean="none: Mathlib has no proof system for first order logic"}
 $\mathcal{L}_A$ dilinde karar verilebilir hiçbir cümle kümesi, $\mathsf{Q}$'nun her teoremini içerip $\mathsf{Q}$'nun çürüttüğü hiçbir cümleyi içermez. Dolayısıyla:
 
 1. hiçbir program, $\mathcal{L}_A$ dilinde tutarlı bir $T \supseteq \mathsf{Q}$ teorisinin teoremlerine karar veremez;
@@ -74,7 +74,7 @@ return -1, limit
 
 ## Aritmetiğin doğruları
 
-::: proposition prop:ginc-th-n-not-ce (Doğruluk h.s. değildir)
+::: proposition prop:ginc-th-n-not-ce (Doğruluk h.s. değildir) {lean="none: the proof needs the representability theorem, which this library has not stated yet"}
 $\operatorname{Th}(\mathfrak{N})$ teorisi h.s. değildir. Hesaplanabilir sayılabilir aksiyomlara sahip her tutarlı $T \supseteq \mathsf{Q}$ teorisi, bir $\Sigma_1$ cümlesinin değillemesi olan doğru bir $\neg \kappa(\bar{e})$ cümlesini ispatsız bırakır.
 :::
 

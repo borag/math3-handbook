@@ -1,7 +1,7 @@
 ---
 title: Değişmez çarpanlar ve benzerlik
 source: content/A2-advanced-linear-algebra/07-rational-form/04-rcf-invariant-factors.md
-source_hash: "950c3f97"
+source_hash: "977338d7"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $xI - B = S(xI - A)S^{-1}$. A1'deki @thm:invertible-elementary gereğince $F$ ü
 
 Bunun karşıtı, bir sonraki kısmın ana teoremidir. Ondan önce, teoremin kullandığı blokların değişmez çarpanlarını bulalım.
 
-::: lemma lem:rcf-companion-smith (Bir eşlik matrisinin Smith biçimi)
+::: lemma lem:rcf-companion-smith (Bir eşlik matrisinin Smith biçimi) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $d$ dereceli monik bir $p$ için $xI - C(p) \approx \operatorname{diag}(1, \dots, 1, p)$ olur. Yani $C(p)$'nin tek bir değişmez çarpanı vardır: $p$.
 :::
 
@@ -41,7 +41,7 @@ $xI - C(p)$ matrisinin $1$. satırını ve $d$. sütununu silin. Geriye kalan ma
 
 Bir blok köşegen matrisin karakteristik matrisi de blok köşegendir ve bir blok üzerindeki işlemler diğerlerine dokunmaz. Bir sonraki önerme bunu kullanır.
 
-::: proposition prop:rcf-block-companion (Bir blok eşlik matrisinin değişmez çarpanları)
+::: proposition prop:rcf-block-companion (Bir blok eşlik matrisinin değişmez çarpanları) {lean="none: Mathlib has no companion matrix of a polynomial"}
 $d_1 \mid d_2 \mid \dots \mid d_s$ en az $1$ dereceli monik polinomlarsa, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisinin değişmez çarpanları $d_1, \dots, d_s$'dir.
 :::
 

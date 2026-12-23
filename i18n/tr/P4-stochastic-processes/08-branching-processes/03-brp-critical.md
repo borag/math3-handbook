@@ -1,7 +1,7 @@
 ---
 title: "Kritik bir soy ne kadar hızlı tükenir"
 source: content/P4-stochastic-processes/08-branching-processes/03-brp-critical.md
-source_hash: "15d5bf45"
+source_hash: "e3b021b4"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $\mathbb{E}[Z_n] = 1$ olduğundan $n$ anında hayatta olan bir soyun ortalama b�
 
 $1/(1 - f_n(0)) = n + 1$'e baktığımızda örnek basitleşir. Her adımda 1 artar. Genel bir kritik dağılım için $1/(1 - f_n(s))$ her adımda yaklaşık $\sigma^2/2$ artar.
 
-::: lemma lem:brp-iterates (Kritik bir dağılımın yinelemeleri)
+::: lemma lem:brp-iterates (Kritik bir dağılımın yinelemeleri) {lean="none: the proof needs a Taylor estimate of the iterates of the generating function near 1, a long estimate that is not in Lean yet"}
 $m = 1$ ve $0 < \sigma^2 < \infty$ olsun. O zaman $s \in [0, 1)$'e göre düzgün olarak
 $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2}{2} \qquad (n \to \infty) . $$
 :::
@@ -35,7 +35,7 @@ $\varepsilon > 0$ olsun. $f_j(s) \ge f_j(0) \to q = 1$ olduğundan, bütün $j \
 
 $s = 0$ için lemma Kolmogorov'un bir teoremidir.
 
-::: theorem thm:brp-kolmogorov-critical (Kritik bir soyun hayatta kalması)
+::: theorem thm:brp-kolmogorov-critical (Kritik bir soyun hayatta kalması) {lean="none: the proof rests on the estimate for the iterates of a critical law, which is not in Lean yet"}
 $m = 1$ ve $0 < \sigma^2 < \infty$ olsun. O zaman
 $$ n \, \mathbb{P}(Z_n > 0) \to \frac{2}{\sigma^2} , \qquad \text{dolayısıyla} \qquad \frac1n \, \mathbb{E}[Z_n \mid Z_n > 0] \to \frac{\sigma^2}{2} . $$
 :::
@@ -54,7 +54,7 @@ $s = 0$ ile @lem:brp-iterates gereğince $\frac{1}{n \, \mathbb{P}(Z_n > 0)} = \
 
 Lemma yalnızca $s = 0$ için değil, bütün $s$'ler için geçerlidir, dolayısıyla ortalamadan fazlasını verir. Büyüklüğün limit dağılımını verir.
 
-::: proposition prop:brp-yaglom (Yaglom dağılımı)
+::: proposition prop:brp-yaglom (Yaglom dağılımı) {lean="none: the proof rests on the estimate for the iterates of a critical law, which is not in Lean yet"}
 $m = 1$ ve $0 < \sigma^2 < \infty$ olsun. O zaman her $x \ge 0$ için
 $$ \mathbb{P}\Big( \frac{Z_n}{n} > x \;\Big|\; Z_n > 0 \Big) \to e^{-2x/\sigma^2} : $$
 $n$ anına kadar hayatta kalma verildiğinde, ölçeklenmiş $Z_n/n$ büyüklüğünün limitte dağılımı, ortalaması $\frac{\sigma^2}{2}$ olan üstel dağılımdır.

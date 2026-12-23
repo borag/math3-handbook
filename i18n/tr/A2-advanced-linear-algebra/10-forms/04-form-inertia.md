@@ -1,7 +1,7 @@
 ---
 title: Sylvester'ın eylemsizlik yasası
 source: content/A2-advanced-linear-algebra/10-forms/04-form-inertia.md
-source_hash: "d2baca75"
+source_hash: "b07674d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Bu, $n_+$ için iddiayı ispatlar. $n_-$ için bunu $-Q$ formuna uygulayın. Bir
 $Q(x, y) = x^2 - y^2$ formunun $Q > 0$ (renkli) ve $Q < 0$ (gri) bölgeleri; bölgeleri $y = \pm x$ izotrop doğruları ayırır. Siyah: standart taban. Renkli: $B$ için ortogonal olan $w_1 = (2, 1)$, $w_2 = (1, 2)$ tabanı; $Q(w_1) = 3$ ve $Q(w_2) = -3$. İki vektör, $y = x$ doğrusuna göre birbirinin yansımasıdır. Her ortogonal tabanın her bölgede bir vektörü vardır.
 :::
 
-::: theorem thm:form-real-classification (Kongrüentlik farkıyla gerçek simetrik matrisler)
+::: theorem thm:form-real-classification (Kongrüentlik farkıyla gerçek simetrik matrisler) {lean="none: Mathlib has the equivalence of a real quadratic form with a sum of squares with weights 1, minus 1 and 0, but not the matrix form up to congruence"}
 Her gerçek simetrik $A$ matrisi, şu biçimdeki tek bir matrise kongrüenttir:
 $$ \begin{pmatrix} I_{n_+} & & \\ & -I_{n_-} & \\ & & 0 \end{pmatrix} . $$
 Yani iki gerçek simetrik $n \times n$ matris, ancak ve ancak imzaları aynıysa kongrüenttir. Rank, $n_+ + n_-$ sayısıdır.

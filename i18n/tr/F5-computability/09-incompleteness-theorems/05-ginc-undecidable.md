@@ -1,18 +1,18 @@
 ---
 title: Karar verilemez teoriler
 source: content/F5-computability/09-incompleteness-theorems/05-ginc-undecidable.md
-source_hash: "5ca0c11e"
+source_hash: "60ac0627"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 @thm:ginc-undecidable, $\mathsf{Q}$'yu içeren teorilerle ilgilidir. Bu kısım karar verilemezliği daha ileri götürür: yalnızca $\mathsf{Q}$ ile tutarlı olan teorilere ve yorumlar aracılığıyla tam sayılara ve rasyonel sayılara.
 
-::: definition def:ginc-essentially-undecidable (Karar verilemez teori)
+::: definition def:ginc-essentially-undecidable (Karar verilemez teori) {lean="none: Mathlib has no proof system for first order logic"}
 Teoremlerinin kümesi karar verilebilir olmayan bir $T$ teorisine **karar verilemez teori** (undecidable theory) denir. Aynı dilde $T$'yi içeren her tutarlı $T' \supseteq T$ teorisi karar verilemez ise tutarlı bir $T$ teorisine **özünde karar verilemez** (essentially undecidable) denir.
 :::
 
-::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ özünde karar verilemezdir)
+::: proposition prop:ginc-q-essentially ($\mathsf{Q}$ özünde karar verilemezdir) {lean="none: Mathlib has no proof system for first order logic"}
 $\mathsf{Q}$ özünde karar verilemezdir. Üstelik $T \cup \mathsf{Q}$'nun tutarlı olduğu, $\mathcal{L}_A$ içindeki her $T$ teorisi karar verilemezdir. Özel olarak $\mathcal{L}_A$ içindeki geçerli cümlelerin kümesi karar verilemezdir.
 :::
 
@@ -26,7 +26,7 @@ Son iddia, $\mathcal{L}_A$ dili için Church teoremidir (@thm:rice-church). Böl
 
 $\mathfrak{N}$'nin bir $\mathfrak{A}$ yapısındaki yorumu (@def:dfn-interpretation), $\mathcal{L}_A$'nın her $\sigma$ cümlesini $\mathfrak{A}$ hakkında bir $\sigma^*$ cümlesine çevirir ve bu çeviri hesaplanabilirdir. @prop:dfn-interpretation-transfer, ancak ve ancak $\mathfrak{A} \models \sigma^*$ ise $\mathfrak{N} \models \sigma$ olduğunu söyler.
 
-::: proposition prop:ginc-interpretation (Yorumlar karar verilemezliği taşır)
+::: proposition prop:ginc-interpretation (Yorumlar karar verilemezliği taşır) {lean="none: Mathlib has no proof system for first order logic and no interpretations of one theory in another"}
 $\mathfrak{N}$, $\mathfrak{A}$ içinde yorumlanabilir olsun. O zaman $\mathfrak{A} \models T$ olan her $T$ teorisi karar verilemezdir. Özel olarak $\operatorname{Th}(\mathfrak{A})$ karar verilemezdir.
 :::
 
@@ -39,7 +39,7 @@ Lagrange'ın dört kare teoremi gereğince doğal sayılar, $a^2 + b^2 + c^2 + e
 - $\operatorname{Th}(\mathbb{Z}, +, \cdot)$ karar verilemezdir.
 - Değişmeli halkalar teorisi karar verilemezdir, çünkü $\mathbb{Z}$ onun bir modelidir.
 
-::: proposition prop:ginc-robinson-q (J. Robinson, ispatsız)
+::: proposition prop:ginc-robinson-q (J. Robinson, ispatsız) {lean="none: the book states this result without a proof"}
 $\mathbb{Z}$ kümesi, $(\mathbb{Q}, +, \cdot)$ cismi içinde tanımlanabilir. Dolayısıyla $\operatorname{Th}(\mathbb{Q}, +, \cdot)$ ve cisimler teorisi karar verilemezdir [@robinson1949].
 :::
 

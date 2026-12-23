@@ -1,7 +1,7 @@
 ---
 title: Turing makineleri ve yazmaç makineleri
 source: content/F5-computability/02-turing-machines/05-turm-equivalence.md
-source_hash: "c8d74781"
+source_hash: "c603c542"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ ve $R_3 = 1$ yazmaçlarının şerit üzerinde, 
 5. $\mathrm{halt}$ ya da $1, \dots, n$ dışında bir numara: $R_0$ bloğu dışındaki her bloğu silin, $\$$ işaretini ve ayırıcıları silin ve $R_0$ bloğunun ilk $1$ hücresinde durun
 :::
 
-::: theorem thm:turm-simulates-regm (Bir Turing makinesi bir yazmaç makinesini simüle eder)
+::: theorem thm:turm-simulates-regm (Bir Turing makinesi bir yazmaç makinesini simüle eder) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 Her $P$ programı ve her $k$ için, @alg:turm-from-regm ile elde edilen $M_P$ makinesi, $P$'nin hesapladığı $k$ argümanlı $\varphi^{(k)}_P$ kısmi fonksiyonunu hesaplar. Yani her hesaplanabilir kısmi fonksiyon Turing hesaplanabilirdir.
 :::
 
@@ -52,7 +52,7 @@ $$ \text{sağa:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \B
 $3$ tabanında iki sayı olarak şerit; boşluk $0$ basamağıdır. Yukarıda, kafanın solundaki $1, 2$ hücreleri $L = 2 + 1 \cdot 3 = 5$ verir. Kafadan itibaren $1, 0, 2$ hücreleri $R = 1 + 0 \cdot 3 + 2 \cdot 9 = 19$ verir ve kafa $19 \bmod 3 = 1$ okur. Makine $2$ yazar ve sağa gider. Aşağıda $L' = 3 \cdot 5 + 2 = 17$ ve $R' = (19 - 1 + 2) \operatorname{div} 3 = 6$.
 :::
 
-::: theorem thm:turm-regm-simulates (Bir yazmaç makinesi bir Turing makinesini simüle eder)
+::: theorem thm:turm-regm-simulates (Bir yazmaç makinesi bir Turing makinesini simüle eder) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunu hesaplayan her Turing makinesi $M$ için, $f$'yi hesaplayan bir yazmaç programı vardır. Yani Turing hesaplanabilir her kısmi fonksiyon hesaplanabilirdir.
 :::
 
@@ -66,7 +66,7 @@ Bir makro program yazarız ve @prop:rgm-macro bunu bir programa çevirir. Progra
 Programın bir durumun bloğuna toplamda $(t+1)$-inci kez girdiği anı ele alın. $t$ üzerinden tümevarımla, o anda $L$ ve $R$, $M$'nin $t$ adım sonraki şeridinin iki yarısıdır ve bu durum $M$'nin durumudur. Bu yüzden program ancak ve ancak $M$ duruyorsa durur ve $R_0$ içinde $f(x_1, \dots, x_k)$ bulunur.
 :::
 
-::: theorem thm:turm-equivalence (Turing makineleri ile yazmaç makineleri uyuşur)
+::: theorem thm:turm-equivalence (Turing makineleri ile yazmaç makineleri uyuşur) {lean="none: the proof needs the two simulations, which this library has not stated yet"}
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonu ancak ve ancak @def:rgm-computable anlamında hesaplanabilirse Turing hesaplanabilirdir.
 :::
 
@@ -80,7 +80,7 @@ Aynısı kelimeler üzerindeki fonksiyonlar için de geçerlidir. $\Sigma$ üzer
 
 @thm:turm-regm-simulates teoremindeki program, girdi ne olursa olsun sabit sayıda yazmaç kullanır. Minsky, girdi ve çıktı kodlanırsa ikisinin yettiğini gösterdi [@minsky1961].
 
-::: proposition prop:turm-two-counters (İki yazmaç yeter)
+::: proposition prop:turm-two-counters (İki yazmaç yeter) {lean="none: the proof codes the registers in one number and simulates the machine, and it is long"}
 Hesaplanabilir her $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$ kısmi fonksiyonu için aşağıdaki özelliği taşıyan bir program vardır. Program yalnızca $R_0$, $R_1$ ve goto için hiç artırmadığı bir $z$ yazmacını kullanır. $2^x$ girdisindeki çalışması ancak ve ancak $f(x) \downarrow$ ise durur ve o zaman $R_0$ içinde $2^{f(x)}$ bulunur.
 :::
 

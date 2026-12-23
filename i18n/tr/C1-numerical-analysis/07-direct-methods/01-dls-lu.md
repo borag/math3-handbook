@@ -1,7 +1,7 @@
 ---
 title: Yok etmenin bir ayrışım olarak yazılması
 source: content/C1-numerical-analysis/07-direct-methods/01-dls-lu.md
-source_hash: "1b07127d"
+source_hash: "0d9c3498"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ Kısmi pivotlamalı Go fonksiyonu `Factor`'ın süresi, iki eksende de 10'un kuv
 
 İleri yerine koymanın her satırı bir iç çarpımdır ve ardından bir bölme gelir, bu yüzden Bölüm 1'deki yuvarlama hataları geçerlidir.
 
-::: theorem thm:dls-triangular-backward (Üçgen bir çözümün geri hatası)
+::: theorem thm:dls-triangular-backward (Üçgen bir çözümün geri hatası) {lean="none: the proof is long: an induction on the rows in the standard model of this library"}
 $L$, $n$ mertebesinde bir alt üçgen matris olsun, $nu < 1$ olsun ve $\hat{y}$, kayan noktalı ileri yerine koymayla hesaplansın. O zaman
 $$ (L + \Delta L) \hat{y} = b , \qquad \lvert \Delta l_{ij} \rvert \le \gamma_n \lvert l_{ij} \rvert \ \text{şu değerlerin her biri için: } i, j . $$ {#eq:dls-triangular-backward}
 Aynısı üst üçgen bir matrisle geriye doğru yerine koyma için de geçerlidir.

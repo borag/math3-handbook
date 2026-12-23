@@ -1,7 +1,7 @@
 ---
 title: "Makineler özyinelemelidir"
 source: content/F5-computability/04-partial-recursive/04-murec-from-machines.md
-source_hash: "372fa2b4"
+source_hash: "6a37505f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bölüm 1'deki Add programının $1, 0$ girdisi üzerindeki ilk konfigürasyonu 
 
 Bir adım bir ya da iki elemanı değiştirir: sonraki komutun numarası $\ell$'yi ve belki bir yazmacı. Kodlanmış bir dizinin bir elemanını değiştirmek ilkel özyinelemelidir. $\operatorname{set}(z, i, a)$, $1 \le i \le \operatorname{lh}(z)$ için, $z$ dizisinin $i$. elemanı $a$ ile değiştirilmiş hâlinin kodu olsun.
 
-::: lemma lem:murec-set (Bir elemanı değiştirmek)
+::: lemma lem:murec-set (Bir elemanı değiştirmek) {lean="none: the proof needs the prime power coding of configurations, which this library has not stated yet"}
 $\operatorname{set}$ fonksiyonu ilkel özyinelemelidir.
 :::
 
@@ -30,7 +30,7 @@ $$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \oper
 bu, ilkel özyinelemeli bir yüklemin sınırlı minimizasyonudur (@thm:prec-closure, @prop:prec-coding). Arama kodu bulur, çünkü bu elemanlara sahip tek bir dizi vardır ve kodu sınırın altındadır.
 :::
 
-::: theorem thm:murec-step-primitive (Bir adım ilkel özyinelemelidir)
+::: theorem thm:murec-step-primitive (Bir adım ilkel özyinelemelidir) {lean="none: the proof needs the prime power coding of configurations, which this library has not stated yet"}
 Her $k \ge 1$ için ilkel özyinelemeli $\operatorname{init}_k(e, x)$ ve $\operatorname{step}(e, c)$ fonksiyonları ile ilkel özyinelemeli bir $\operatorname{Halt}(e, c)$ yüklemi vardır ve bunlar her $P_e$ programı ve her $x \in \mathbb{N}^k$ girdisi için şunları sağlar:
 
 1. $\operatorname{init}_k(e, x)$, $P_e$'nin $x$ üzerindeki çalışmasının ilk konfigürasyonu $(1; 0, x_1, \dots, x_k, 0, \dots, 0)$'ın kodudur;
@@ -56,7 +56,7 @@ olur; $\operatorname{rep}$, @lem:murec-set ispatındaki fonksiyondur.
 
 $c_0, c_1, \dots, c_t$ biçiminde durmayla biten bir çalışma, konfigürasyonların sonlu bir dizisidir, bu yüzden onun da bir kodu vardır: konfigürasyonlarının kodlarından oluşan dizinin kodu.
 
-::: definition def:murec-t-predicate (Kleene T yüklemi)
+::: definition def:murec-t-predicate (Kleene T yüklemi) {lean="none: the definition uses the coding of runs of register machines, which this library has not stated yet"}
 $k \ge 1$, $e, s \in \mathbb{N}$ ve $x \in \mathbb{N}^k$ için **Kleene T yüklemi** (Kleene's T predicate) $T_k(e, x, s)$, şu eşitlik geçerli olduğunda sağlanır:
 $$ s = \operatorname{code}(\ulcorner c_0 \urcorner, \ulcorner c_1 \urcorner, \dots, \ulcorner c_t \urcorner), $$
 burada $c_0, c_1, \dots, c_t$, $P_e$'nin $x$ üzerindeki çalışmasıdır ve $c_t$ onun ilk durma konfigürasyonudur. *Çıktı fonksiyonu* $U(s) = \operatorname{entry}(\operatorname{entry}(s, \operatorname{lh}(s)), 2)$'dir; bu, $s$ içinde kodlanmış son konfigürasyondaki $R_0$'ın içeriğidir.
@@ -131,7 +131,7 @@ func U(s *big.Int) int {
 Add'in $1, 0$ girdisi üzerindeki çalışması: $(1; 0, 1, 0, 0)$ konfigürasyonundan durma konfigürasyonu $(7; 1, 0, 0, 0)$'a kadar altı konfigürasyon; kodları $7\,502$, $2\,413$, $3\,318$, $3\,159$, $3\,399$ ve $3\,648$'dir. Çalışmanın $s$ kodu bu altı sayının kodudur ve $210$ basamaklı bir sayıdır. $T_2(e, (1, 0), s)$ ilk kodu $\operatorname{init}_2$ ile, her oku $\operatorname{step}$ ile kontrol eder ve yalnızca son konfigürasyonun durduğunu kontrol eder. $U(s) = 1$, son koddaki $R_0$'ı okur.
 :::
 
-::: theorem thm:murec-normal-form (Kleene normal biçimi)
+::: theorem thm:murec-normal-form (Kleene normal biçimi) {lean="none: the proof needs Kleene's T predicate, which this library has not stated yet"}
 Her $k \ge 1$ için $T_k$ yüklemi ve $U$ fonksiyonu ilkel özyinelemelidir ve her $e$ ve her $x \in \mathbb{N}^k$ için şu geçerlidir:
 $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-normal-form}
 Özellikle her hesaplanabilir fonksiyon kısmi özyinelemelidir.

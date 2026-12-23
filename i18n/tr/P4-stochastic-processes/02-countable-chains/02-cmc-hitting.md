@@ -1,7 +1,7 @@
 ---
 title: "Ulaşma zamanları ve dönüşler"
 source: content/P4-stochastic-processes/02-countable-chains/02-cmc-hitting.md
-source_hash: "3bbfad26"
+source_hash: "8dde55e3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $T = \tau_x^{(k-1)}$ ve $F = \mathbf{1}_{\{\tau_x^+ < \infty\}}$ ile bu, $\mathb
 
 P1, kalıcılığın bir haberleşen sınıfın özelliği olduğunu gösterdi (@prop:markov-recurrence-class). Sonsuz bir kümede daha fazlasına ihtiyacımız var: kalıcı bir durumdan başlayan bir zincir sınıfından çıkamaz ve sınıfın her durumuna ulaşır.
 
-::: proposition prop:cmc-recurrent-closed (Kalıcı sınıflar kapalıdır)
+::: proposition prop:cmc-recurrent-closed (Kalıcı sınıflar kapalıdır) {lean="none: Mathlib has no strong Markov property and no recurrence theory for Markov chains"}
 $x$ kalıcı olsun ve $\mathbb{P}_x(\tau_y < \infty) > 0$ olsun. O zaman $\mathbb{P}_y(\tau_x < \infty) = 1$ ve $\mathbb{P}_x(\tau_y < \infty) = 1$'dir ve $y$ kalıcıdır. Özel olarak, $P$ indirgenemez ve kalıcıysa her $\mu$ başlangıç dağılımı ve her $y$ durumu için $\mathbb{P}_\mu(\tau_y < \infty) = 1$'dir.
 :::
 

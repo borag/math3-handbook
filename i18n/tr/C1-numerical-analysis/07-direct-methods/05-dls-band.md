@@ -1,7 +1,7 @@
 ---
 title: Pozitif tanımlı, bant ve üç köşegenli sistemler
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "c3bf9040"
+source_hash: "ceaab5c9"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $n \times n$ boyutlu bir $A$ matrisinde, $i > j + p$ veya $j > i + q$ olduğunda
 
 Karşı örnek: son satırı ve son sütunu dolu, başka yerde yalnızca köşegeni olan bir matrisin (aşağıya ve sağa bakan bir ok) yalnızca $3n - 2$ sıfırdan farklı elemanı vardır ama bant genişliği $n - 1$'dir. Bant genişliği, bilinmeyenlerin sırasına bağlıdır.
 
-::: proposition prop:dls-band-lu (Bant matrisin LU ayrışımı)
+::: proposition prop:dls-band-lu (Bant matrisin LU ayrışımı) {lean="none: the proof is long: an induction on the steps of elimination that follows the zero entries"}
 $A$ matrisinin alt bant genişliği $p$, üst bant genişliği $q$ olsun.
 
 1. Pivotsuz yok etme sonuna kadar çalışırsa $L$'nin alt bant genişliği $p$, $U$'nun üst bant genişliği $q$ olur ve ayrışımın maliyeti en çok $n(2pq + p)$ floptur.
@@ -66,7 +66,7 @@ for j := 0; j < n; j++ {
 
 Elemanlar büyüyemediği için pivotlamaya gerek yoktur. $L L^{\mathsf T} = A$ eşitliğinin $i$. satırı $\sum_{k \le i} l_{ik}^{2} = a_{ii}$ verir, dolayısıyla her $k$ için $\lvert l_{ik} \rvert \le \sqrt{a_{ii}}$ olur. Yuvarlama hataları da aynı biçimde sınırlanır.
 
-::: theorem thm:dls-cholesky-stable (Cholesky'nin geri hatası)
+::: theorem thm:dls-cholesky-stable (Cholesky'nin geri hatası) {lean="none: the proof is long: an induction on the columns in the standard model of this library"}
 $A$, $(n + 1) u < 1$ koşulunu sağlayan $n$. mertebeden simetrik pozitif tanımlı bir matris olsun ve kayan noktalı Cholesky ayrışımı sonuna kadar çalışıp $\hat{L}$ çarpanını hesaplasın. O zaman $\hat{L} \hat{L}^{\mathsf T} = A + \Delta A$ olur ve şu eşitsizlik geçerlidir:
 $$ \lvert \Delta a_{ij} \rvert \le \frac{\gamma_{n + 1}}{1 - \gamma_{n + 1}} \sqrt{a_{ii} a_{jj}} \quad \text{şu değerlerin her biri için: } i, j . $$
 :::

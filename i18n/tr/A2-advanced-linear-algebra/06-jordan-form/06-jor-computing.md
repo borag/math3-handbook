@@ -1,7 +1,7 @@
 ---
 title: Jordan biçiminin hesaplanması
 source: content/A2-advanced-linear-algebra/06-jordan-form/06-jor-computing.md
-source_hash: "576a754c"
+source_hash: "168d396d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $\mathbb{Q}$ üzerinde @alg:jor-structure, Jordan biçimini kesin olarak hesapla
 
 $A_\varepsilon = \begin{bmatrix} 0 & 1 \\ \varepsilon & 0 \end{bmatrix}$ matrisini alın. $\varepsilon > 0$ için özdeğerleri $\pm \sqrt{\varepsilon}$ olur. Bunlar farklıdır, bu yüzden $A_\varepsilon$ köşegenleştirilebilirdir ve Jordan biçimi $\operatorname{diag}(\sqrt{\varepsilon}, -\sqrt{\varepsilon})$ olur. $\varepsilon \to 0$ iken bu biçim sıfır matrisine yakınsar. Ama $A_0 = J_2(0)$ sıfır matrisi değildir ve ona benzer de değildir. $A_\varepsilon$ matrislerinin biçimleri $A_0$ matrisinin biçimine yakınsamaz. Özdeğerler de hızlı hareket eder: tek bir elemandaki $\varepsilon$ büyüklüğünde bir değişiklik onları $\sqrt{\varepsilon}$ kadar oynatır ve $\varepsilon$ küçükken bu çok daha büyüktür. Daha büyük bir blokta etki daha güçlüdür.
 
-::: proposition prop:jor-perturbation (Bozulmuş bir Jordan bloğu)
+::: proposition prop:jor-perturbation (Bozulmuş bir Jordan bloğu) {lean="none: the proof is a computation of the characteristic polynomial by an expansion along the first column, and it is long"}
 $n \geq 2$ olsun, $\varepsilon \neq 0$ olsun ve $E$, $(n, 1)$ elemanı $1$, diğer elemanları $0$ olan $n \times n$ matris olsun. O zaman şu eşitlik vardır:
 $$ \chi_{N_n + \varepsilon E}(x) = x^n - \varepsilon. $$
 Yani $N_n + \varepsilon E$ matrisinin özdeğerleri $\varepsilon$'un $n$ tane karmaşık $n$. dereceden köküdür ve her birinin mutlak değeri $|\varepsilon|^{1/n}$'dir.

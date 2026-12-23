@@ -1,14 +1,14 @@
 ---
 title: Karmaşıklık hesaplanabilir değildir
 source: content/F5-computability/12-kolmogorov-complexity/03-kolm-uncomputable.md
-source_hash: "820ae91b"
+source_hash: "ce70ebd6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Berry paradoksu “on dokuz hecenin altında adlandırılamayan en küçük tam sayıyı” ister. Bu ifade on sekiz hecelidir, yani bu tam sayıyı on dokuz hecenin altında adlandırır. Russell paradoksu 1908'de yayımladı ve onu Oxford'daki Bodleian Kütüphanesi'nden G. G. Berry'ye atfetti [@russell1908]. “Adlandırılabilir” bir ispat için fazla belirsizdir ama “$\ell$ uzunluğundaki bir program tarafından yazdırılan” belirsiz değildir ve paradoks bir teorem hâline gelir.
 
-::: theorem thm:kolm-uncomputable ($C$ hesaplanabilir değildir)
+::: theorem thm:kolm-uncomputable ($C$ hesaplanabilir değildir) {lean="none: the proof needs a machine that searches for strings of high complexity, and it is long"}
 $g$, dizgilerden $\mathbb{N}$'ye giden ve her $x$ için $g(x) \le C(x)$ olan tam hesaplanabilir bir fonksiyon olsun. O zaman $g$ sınırlıdır. Özel olarak $C$ hesaplanabilir değildir.
 :::
 
@@ -26,7 +26,7 @@ Solda: $g(x) > L$ olan ilk $x$ dizgisini arayan program; $B$'nin kodundan ve iki
 
 Demek ki hiçbir program $C$'nin büyüyen bir alt sınırını hesaplayamaz. Üst sınırlar başka bir konudur. $U$'yu bütün kısa programlarda aynı anda çalıştırın. Biri $x$ çıktısıyla durduğunda, onun uzunluğu $C(x)$ için bir üst sınırdır.
 
-::: proposition prop:kolm-from-above ($C$ yukarıdan hesaplanabilirdir)
+::: proposition prop:kolm-from-above ($C$ yukarıdan hesaplanabilirdir) {lean="none: the proof is long and is left to a later pass"}
 $c$, @prop:kolm-upper içindeki sabit olsun. $C_s(x)$, $|p| \le |x| + c$ olup $U$'nun $s$ adım içinde $x$ çıktısıyla durduğu $p$ programları üzerinden en küçük $|p|$ olsun; böyle program yoksa $C_s(x) = |x| + c$ olsun. O zaman $C_s(x)$, $s$ ve $x$ cinsinden hesaplanabilir, $s$ ile artmaz ve $C(x) = \lim_{s \to \infty} C_s(x)$ olur. Dolayısıyla:
 
 1. $C$, $\mathrm{num}(x)$'in bir fonksiyonu olarak limitte hesaplanabilirdir (@def:ahier-limit-computable);

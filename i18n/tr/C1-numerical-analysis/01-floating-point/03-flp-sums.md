@@ -1,7 +1,7 @@
 ---
 title: Toplamlar ve çarpımlar
 source: content/C1-numerical-analysis/01-floating-point/03-flp-sums.md
-source_hash: "ac6990cc"
+source_hash: "70906d1a"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Küçük kısmi toplamlar küçük hata verir, bu yüzden tek işaretli terimler
 
 Özyinelemeli toplamada ilk terimler yaklaşık $n$ yuvarlamadan geçer. İkişerli toplama, terimleri çiftler hâlinde, sonra çiftlerin toplamlarını yine çiftler hâlinde toplar, tıpkı bir turnuvanın turları gibi.
 
-::: proposition prop:flp-pairwise (İkişerli toplamanın hatası)
+::: proposition prop:flp-pairwise (İkişerli toplamanın hatası) {lean="none: the proof is long: an induction on the two halves of the sum in the standard model of this library"}
 $n \le 2^{r}$ olsun ve $\hat{s}$, terimleri iki yarıya bölerek, her yarıyı aynı biçimde toplayarak ve iki sonucu toplayarak hesaplanan $x_1, \dots, x_n$ toplamı olsun. $ru < 1$ ise
 $$ \hat{s} = \sum_{i = 1}^{n} x_i (1 + \theta_i) , \quad \lvert \theta_i \rvert \le \gamma_r , \qquad \lvert \hat{s} - s \rvert \le \gamma_{r} \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-pairwise}
 :::
@@ -76,7 +76,7 @@ return SumPairwise(x[:m]) + SumPairwise(x[m:])
 
 Bir toplamanın yuvarlama hatası kesin olarak hesaplanabilir. W. Kahan'ın bir algoritması bunu kullanır [@kahan1965].
 
-::: lemma lem:flp-two-sum (Bir toplamın hatası sistemin içindedir)
+::: lemma lem:flp-two-sum (Bir toplamın hatası sistemin içindedir) {lean="none: this library has no rounding to nearest in a binary system yet, and the standard model alone does not give the statement"}
 $a$ ve $b$, $\beta = 2$ olan bir $F$ sisteminin sayıları olsun ve $\operatorname{fl}(a + b)$ taşmasın. O zaman $e = a + b - \operatorname{fl}(a + b)$ hatası $F$ içindedir ve $\lvert e \rvert \le \min(\lvert a \rvert, \lvert b \rvert)$ olur.
 :::
 
@@ -111,7 +111,7 @@ return s
 
 T. Dekker'in bir sonucuna göre [@knuth1997, Kısım 4.2.2; @muller2018, Bölüm 4], $\lvert s \rvert \ge \lvert y \rvert$ ise 4. ve 5. satırlar kesin olarak $c = t - (s + y)$ verir. Bu, 4. satırın hatasıdır ve @lem:flp-two-sum gereğince $F$ içindedir.
 
-::: theorem thm:flp-kahan (Telafili toplamanın hatası)
+::: theorem thm:flp-kahan (Telafili toplamanın hatası) {lean="none: this library has no rounding to nearest in a binary system yet, and the proof of the bound is long"}
 $\hat{s}$, en yakına yuvarlamalı ikili aritmetikte @alg:flp-kahan ile hesaplanan $x_1, \dots, x_n$ toplamı olsun. O zaman
 $$ \lvert \hat{s} - s \rvert \le \bigl( 2u + O(nu^2) \bigr) \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-kahan}
 :::

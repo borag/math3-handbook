@@ -1,14 +1,14 @@
 ---
 title: "Wiener serisi"
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "d941adef"
+source_hash: "e1785d62"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Önce uç noktayı sabitleyin. $[0, 1]$ üzerindeki bir $B$ Brown hareketi için $\xi_0 = B_1$ değişkeni normaldir ve $B_t - t B_1$, $0$'da başlar ve $0$'da biter. Böyle bir yol, uçları sabit bir teldir ve onu $\sin(k \pi t)$ sinüsleriyle seriye açarız. Şimdi ters yönde gidiyoruz. Bağımsız normal katsayılardan başlar ve toplamın bir Brown hareketi olduğunu gösteririz.
 
-::: theorem thm:bmc-wiener-series (Wiener serisi)
+::: theorem thm:bmc-wiener-series (Wiener serisi) {lean="none: uniform convergence of the random series needs a chaining bound, which is not in Lean yet"}
 $\xi_0, \xi_1, \xi_2, \ldots$ bağımsız $N(0, 1)$ değişkenleri olsun. Hemen hemen kesin olarak
 $$ B_t = \xi_0 t + \sqrt2 \sum_{k=1}^{\infty} \xi_k \, \frac{\sin(k \pi t)}{k \pi} $$ {#eq:bmc-wiener-series}
 serisi $t \in [0, 1]$'e göre düzgün yakınsar. Toplamı, yakınsamanın başarısız olduğu yerde bütün $t$'ler için $B_t = 0$ alınarak, $[0, 1]$ üzerinde her yolu sürekli olan bir Brown hareketidir.
@@ -16,7 +16,7 @@ serisi $t \in [0, 1]$'e göre düzgün yakınsar. Toplamı, yakınsamanın başa
 
 @eq:bmc-wiener-series toplamına **Wiener serisi** (Wiener series) denir. Katsayılarının büyüklüğü $1/k$'dir ve $\sum 1/k = \infty$'dur. Dolayısıyla M-testi uygulanmaz ve ispat, terimlerin rastgele olmasını ve birbirini götürmesini kullanmak zorundadır.
 
-::: lemma lem:bmc-sine-complete (Sinüsler her sürekli fonksiyonu görür)
+::: lemma lem:bmc-sine-complete (Sinüsler her sürekli fonksiyonu görür) {lean="none: the proof needs that the sine system is complete, by odd extension from the Fourier basis on AddCircle, which is not in Lean yet"}
 $f$, $[0, 1]$ üzerinde $f(0) = f(1) = 0$ olan sürekli bir fonksiyon olsun. Bütün $k \ge 1$ için $\int_0^1 f(t) \sin(k \pi t) \, dt = 0$ ise $f = 0$'dır.
 :::
 

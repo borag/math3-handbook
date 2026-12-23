@@ -1,14 +1,14 @@
 ---
 title: "1/2 üssü keskindir"
 source: content/P4-stochastic-processes/10-brownian-construction/05-bmc-sharp.md
-source_hash: "db9dabd4"
+source_hash: "ceba9574"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Artımların momentleri $\frac12$ ya da daha büyük bir mertebe veremez. Bu, yöntemin bir zayıflığı değildir. P3'ün karesel değişimi, ne kadar kısa olursa olsun her aralık üzerinde, $\frac12$'nin üstündeki mertebeleri yasaklar.
 
-::: proposition prop:bmc-not-holder (1/2'nin üstünde hiçbir mertebe yoktur)
+::: proposition prop:bmc-not-holder (1/2'nin üstünde hiçbir mertebe yoktur) {lean="none: the proof needs the sums of squared increments and a Borel-Cantelli argument, a long proof that is not in Lean yet"}
 $B$ bir Brown hareketi olsun. Hemen hemen kesin olarak, $B$'nin yolunun $[a, b]$ üzerinde $\gamma$ mertebesinden Hölder sürekli olduğu hiçbir $0 \le a < b$ koşullu $[a, b]$ aralığı ve hiçbir $\gamma > \frac12$ yoktur.
 :::
 
@@ -36,7 +36,7 @@ $X_t = \int_0^t B_s \, ds$ olsun. Yollarının sürekli $B$ türevi vardır, dol
 
 $\frac12$ mertebesinin kendisinde ne olur? @fig:bmc-holder içinde $\gamma = 0.5$ için oran hâlâ büyür. $n$ düzeyindeki $2^n$ bağımsız adımın en büyüğünün büyüklüğü yaklaşık $2^{-n/2} \sqrt{2 n \ln 2}$'dir, dolayısıyla $2^{n/2} M_n$, $\sqrt{n}$ gibi büyür. Sıradaki sonuç bunu bir ispata çevirir.
 
-::: proposition prop:bmc-half (1/2 mertebesi de geçerli değildir)
+::: proposition prop:bmc-half (1/2 mertebesi de geçerli değildir) {lean="none: the proof needs a block argument on dyadic increments, a long argument that is not in Lean yet"}
 Hemen hemen kesin olarak $B$'nin yolu, uzunluğu pozitif olan hiçbir aralık üzerinde $\frac12$ mertebesinden Hölder sürekli değildir.
 :::
 

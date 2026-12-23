@@ -1,7 +1,7 @@
 ---
 title: Birinci Dahlquist engeli
 source: content/C1-numerical-analysis/11-multistep-methods/06-lmm-first-barrier.md
-source_hash: "5b27e3d4"
+source_hash: "bb2423e4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ $k$ adımlı bir yöntemin $2k + 1$ serbest katsayısı vardır ve $p$ mertebesi
 
 ## Engel
 
-::: theorem thm:lmm-first-barrier (Birinci Dahlquist engeli)
+::: theorem thm:lmm-first-barrier (Birinci Dahlquist engeli) {lean="none: the proof needs a power series at the point 1 and the root condition, and it is long"}
 Sıfır kararlı, doğrusal $k$ adımlı bir yöntemin $p$ mertebesi şu eşitsizlikleri sağlar:
 $$ p \le k + 2 \ \text{ eğer } k \text{ çift ise} , \qquad p \le k + 1 \ \text{ eğer } k \text{ tek ise} , \qquad p \le k \ \text{ eğer yöntem açık ise} . $$
 :::
@@ -47,7 +47,7 @@ En yüksek $k + 2$ mertebesine ulaşan bir yöntem bunun bedelini çember üzeri
 
 BDF$k$ yönteminin mertebesi $k$'dir, yani engelin altındadır ve gücü başka yerdedir (Bölüm 12). Ama yalnızca küçük $k$ için sıfır kararlıdır.
 
-::: proposition prop:lmm-bdf-zero-stable (BDF yönteminin sıfır kararlılığı)
+::: proposition prop:lmm-bdf-zero-stable (BDF yönteminin sıfır kararlılığı) {lean="none: the proof needs the roots of six polynomials for k at most 6 and a different argument for k at least 7, and it is long"}
 BDF$k$, $k \le 6$ için sıfır kararlıdır, $k \ge 7$ için sıfır kararlı değildir.
 :::
 

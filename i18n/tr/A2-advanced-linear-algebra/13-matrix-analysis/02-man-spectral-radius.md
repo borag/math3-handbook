@@ -1,7 +1,7 @@
 ---
 title: Spektral yarıçap
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "0f5176c1"
+source_hash: "b0ca2eba"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $x \ne 0$ olmak üzere $Ax = \lambda x$ olsun. O zaman $|\lambda| \, \lVert x \r
 
 Sınır, $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$ matrisinde olduğu gibi zayıf olabilir. Ama her matris için spektral yarıçapa yakın kalan bir norm vardır.
 
-::: lemma lem:man-norm-near-rho (Spektral yarıçapa yakın bir norm)
+::: lemma lem:man-norm-near-rho (Spektral yarıçapa yakın bir norm) {lean="none: the proof needs the Schur triangular form and a scaling by a diagonal matrix, and it is long"}
 $A$, $n \times n$ boyutlu karmaşık bir matris ve $\varepsilon > 0$ olsun. $\mathbb{C}^n$ üzerinde, operatör normu $\lVert A \rVert \le \rho(A) + \varepsilon$ koşulunu sağlayan bir norm vardır.
 :::
 

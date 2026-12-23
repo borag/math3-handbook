@@ -1,7 +1,7 @@
 ---
 title: Hesaplanabilir sayılabilir olmak sigma-bir olmaktır
 source: content/F5-computability/09-incompleteness-theorems/02-ginc-definable.md
-source_hash: "338f7dfd"
+source_hash: "92d075e2"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Girdi: bir yazmaç programı $P$ ve girdi sayısı $k$. Çıktı: bir $\Sigma_1$
 Toplama programı için $\mathrm{Graph}_P$ formülünün parçaları ve her birindeki $B$ atomlarının sayısı. $\mathrm{Init}$ içinde $5$, her $\mathrm{inc}$ adımında $10$, her $\mathrm{dec}$ adımında $12$ ve $\mathrm{Fin}$ içinde $3$ atom vardır, toplam $76$.
 :::
 
-::: proposition prop:ginc-graph (Grafikler $\Sigma_1$'dir)
+::: proposition prop:ginc-graph (Grafikler $\Sigma_1$'dir) {lean="none: the proof needs the beta function inside the language of arithmetic, and it is long"}
 Her yazmaç programı $P$ ve her $k$ için @alg:ginc-sigma-one içindeki $\mathrm{Graph}_P$ formülü $\Sigma_1$'dir. Bu formül $\mathfrak{N}$ içinde $n_1, \dots, n_k, m$ noktasında ancak ve ancak $P$, $(n_1, \dots, n_k)$ girdisinde $m$ çıktısıyla duruyorsa sağlanır. $P \mapsto \mathrm{Graph}_P$ eşlemesi hesaplanabilirdir.
 :::
 
@@ -71,7 +71,7 @@ Toplama programının $(2, 1)$ girdisindeki çalışması $11$ adım sürer. Tan
 
 ## Sigma-bir kümeleri
 
-::: theorem thm:ginc-ce-sigma-one (H.s. kümeler $\Sigma_1$'dir)
+::: theorem thm:ginc-ce-sigma-one (H.s. kümeler $\Sigma_1$'dir) {lean="none: the proof needs that the graphs of partial recursive functions are Sigma one, which this library has not stated yet"}
 Bir $A \subseteq \mathbb{N}^k$ kümesi ancak ve ancak $\Sigma_1$ ise h.s.'dir. $A$ kümesi ancak ve ancak $A$ ile tümleyeninin ikisi de $\Sigma_1$ ise karar verilebilirdir.
 :::
 

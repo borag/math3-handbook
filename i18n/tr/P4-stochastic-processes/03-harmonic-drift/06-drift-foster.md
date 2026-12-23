@@ -1,7 +1,7 @@
 ---
 title: "Foster ölçütü"
 source: content/P4-stochastic-processes/03-harmonic-drift/06-drift-foster.md
-source_hash: "231ab879"
+source_hash: "4c0a116f"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bu teoreme **Foster-Lyapunov ölçütü** (Foster-Lyapunov criterion) denir ve @
 
 ## Kuyruk
 
-::: corollary cor:drift-queue (Kuyruk ancak ve ancak yük birin altındaysa kararlıdır)
+::: corollary cor:drift-queue (Kuyruk ancak ve ancak yük birin altındaysa kararlıdır) {lean="none: the proof needs the positive recurrence part of the Foster criterion, which is not in Lean yet"}
 @eq:drift-queue kuyruğu $\rho < 1$ için pozitif kalıcı, $\rho = 1$ için sıfır kalıcı, $\rho > 1$ için geçicidir. $\rho < 1$ için
 $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}{1 - \rho} , \qquad \pi(0) = 1 - \rho . $$ {#eq:drift-queue-empty}
 :::
@@ -67,7 +67,7 @@ $\mathbb{N}$ üzerinde bir zincir $x \ge 1$'den $x - 1$'e, $0$'dan ise $b_k > 0$
 
 ## Karşıtı
 
-::: proposition prop:drift-foster-converse (Bir sürüklenme fonksiyonu her zaman vardır)
+::: proposition prop:drift-foster-converse (Bir sürüklenme fonksiyonu her zaman vardır) {lean="none: the proof rests on recurrence theory for chains, which is not in Lean yet"}
 $P$ indirgenemez ve pozitif kalıcı olsun ve $F \subseteq S$ sonlu ve boş olmayan bir küme olsun. O zaman $V(x) = \mathbb{E}_x[\tau_F]$ sonludur ve $\varepsilon = 1$ ile @eq:drift-foster koşulunu, $F$ dışında eşitlikle, sağlar.
 :::
 

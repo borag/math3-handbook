@@ -1,7 +1,7 @@
 ---
 title: "Sürekli zamanda ergodik teorem"
 source: content/P4-stochastic-processes/06-chains-queues/06-ctq-ergodic.md
-source_hash: "cc8787ed"
+source_hash: "e8b63c1d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ P3, M/M/1 kuyruğunun durağan dağılımını uzun bir simülasyondaki zaman or
 
 $x \ne y$ olan $(x, y)$ çiftlerinden oluşan bir $A$ kümesi için $N_T(A)$, $T$'ye kadar olan ve bir $x$'ten bir $y$'ye $(x, y) \in A$ ile giden sıçramaların sayısı olsun. $d_{TV}$ [[total-variation-distance|toplam varyasyon uzaklığı]] olsun.
 
-::: theorem thm:ctq-ergodic (Sürekli zamanda ergodik teorem)
+::: theorem thm:ctq-ergodic (Sürekli zamanda ergodik teorem) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 $Q$ indirgenemez olsun ve zincir, durağan dağılımı $\pi$ olmak üzere, pozitif kalıcı olsun. O zaman her $\mu$ başlangıç dağılımı için şunlar geçerlidir.
 
 1. $\sum_x \pi(x) |f(x)| < \infty$ ise $T \to \infty$ iken hemen hemen kesin olarak $\frac1T \int_0^T f(X_s) \, ds \to \sum_x \pi(x) f(x)$'tir. Özel olarak $x$'te geçirilen zamanın oranı $\pi(x)$'e yakınsar.

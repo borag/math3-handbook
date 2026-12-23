@@ -1,7 +1,7 @@
 ---
 title: Kübik spline'lar
 source: content/C1-numerical-analysis/03-interpolation/07-itp-splines.md
-source_hash: "8d340ab1"
+source_hash: "fd706b83"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ s(x) = M_i \frac{(x_{i + 1} - x)^3}{6 h_i} + M_{i + 1} \frac{(x - x_i)^3}{6 h
 $M_i$ değerleri ne olursa olsun bu $s$ süreklidir ve $s''$ de süreklidir. $x_i$ noktasında sağdan eğim $d_i - h_i (2 M_i + M_{i + 1})/6$, soldan eğim $d_{i - 1} + h_{i - 1} (M_{i - 1} + 2 M_i)/6$'dır. Bunlar şu durumda eşit olur:
 $$ h_{i - 1} M_{i - 1} + 2 (h_{i - 1} + h_i) M_i + h_i M_{i + 1} = 6 (d_i - d_{i - 1}), \qquad i = 1, \dots, n - 1 . $$ {#eq:itp-spline-system}
 
-::: proposition prop:itp-spline-system (Spline sistemi)
+::: proposition prop:itp-spline-system (Spline sistemi) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 Her düğüm ve değer seçimi için $s(x_i) = y_i$ koşulunu sağlayan tek bir doğal kübik spline $s$ vardır. İkinci türevleri $M_1, \dots, M_{n - 1}$, $M_0 = M_n = 0$ ile @eq:itp-spline-system sistemini çözer.
 :::
 
@@ -65,7 +65,7 @@ ve sistem köşegen baskın kalır. `Spline` fonksiyonu bu durum için bir bayra
 
 Doğal spline'ın adını açıklayan bir özelliği vardır.
 
-::: theorem thm:itp-holladay (Holladay teoremi)
+::: theorem thm:itp-holladay (Holladay teoremi) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 $s$, $i = 0, \dots, n$, $n \ge 1$ için $s(x_i) = y_i$ koşulunu sağlayan doğal kübik spline olsun. $g(x_i) = y_i$ olan her $g \in C^2[a, b]$ için
 $$ \int_a^b s''(x)^2 \, dx \le \int_a^b g''(x)^2 \, dx , $$
 eşitlik yalnızca $g = s$ için geçerlidir [@holladay1957].

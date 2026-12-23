@@ -1,7 +1,7 @@
 ---
 title: Yay uzunluğuyla yeniden parametrizasyon
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "6e5368ca"
+source_hash: "21ea9ab1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $C^1$ sınıfından bir $\boldsymbol{\beta}$ eğrisi için her $s$ değerinde $\
 
 $[0, L]$ üzerinde birim hızlı bir eğride, $s_0$ ile $s_1$ arasındaki parçanın uzunluğu $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$ olur. Bu durumda parametre, bir yol boyunca dikilmiş kilometre taşları gibi, eğri boyunca alınan uzaklıktır.
 
-::: theorem thm:arc-length-parametrization (Yay uzunluğuyla yeniden parametrizasyon)
+::: theorem thm:arc-length-parametrization (Yay uzunluğuyla yeniden parametrizasyon) {lean="none: the proof needs a C^1 inverse of the arc length function, and it is long"}
 $\boldsymbol{\gamma} \colon [a, b] \to \mathbb{R}^n$, uzunluğu $L$ olan regüler bir eğri ve $s$ onun yay uzunluğu fonksiyonu olsun. O zaman $s$, $[a, b]$ aralığından $[0, L]$ aralığına birebir örten bir fonksiyondur, $t = s^{-1}$ tersi $C^1$ sınıfındandır ve
 $$ \boldsymbol{\beta}(\sigma) = \boldsymbol{\gamma}(t(\sigma)) , \qquad 0 \le \sigma \le L , $$
 yeniden parametrizasyonu birim hızlıdır.

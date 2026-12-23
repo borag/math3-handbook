@@ -1,7 +1,7 @@
 ---
 title: Church teoremi
 source: content/F5-computability/07-reductions/06-rice-church.md
-source_hash: "ca1ad8db"
+source_hash: "377ab2de"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $\sigma_w$ cümlesi, bu parçalar yazılarak $M$ ve $w$'den hesaplanır. @fig:ri
 İki durumlu meşgul kunduzun tek yönlü makine olarak çalışması, bir tablo biçiminde: $t$ satırı $t$ adım sonraki hücreleri gösterir ve durum kafanın üstündedir. Amaçlanan yapıda, $t$ satırı ve $x$ sütunundaki hücrede $a$ varsa $\mathsf{C}_a(t, x)$ geçerlidir, kafa orada ve $q$ durumundaysa $\mathsf{Q}_q(t, x)$ geçerlidir. Tek yönlü makine olarak $6$ değil $4$ adım sonra durur, çünkü $0$ hücresindeki sola hareketi kafayı orada tutar. Oklar, $\rho$'nun $0$ hücresindeki kafa için olan formülünün $t = 2$'den $t = 3$'e geçişi için ne söylediğini gösterir. $4$. satırda $H$ durumunun satırı yoktur, bu yüzden $\eta$ geçerlidir.
 :::
 
-::: proposition prop:rice-tableau-sentence (Ancak ve ancak makine durursa geçerli)
+::: proposition prop:rice-tableau-sentence (Ancak ve ancak makine durursa geçerli) {lean="none: the proof needs a first order sentence that describes the runs of a machine, and it is long"}
 $\sigma_w$ cümlesi, ancak ve ancak $M$'nin $w$ üzerindeki çalışması durursa geçerlidir.
 :::
 
@@ -46,7 +46,7 @@ $t = 0$ için bu $\iota$'dır, çünkü $x \ge n$ için $\bar{x}$'in değeri $\b
 Çalışma durmasın. Evreni $\mathbb{N}$ olan ve $\mathsf{Q}_q$ ile $\mathsf{C}_a$'nın her $t$ için süren çalışmadan okunduğu amaçlanan yapıyı alın. Bu yapı $\alpha$ ve $\iota$'yı sağlar. $\rho$'nun her formülünü de sağlar: $\mathsf{Q}_q(t, x)$ ve $\mathsf{C}_a(t, x)$ geçerliyse, $t$ adım sonra makine $x$ hücresinde $q$ durumundadır ve $a$ okur, $q, a$ satırı da $t + 1$. adımı anlatır. $\eta$'yı sağlamaz, çünkü makine hiçbir zaman satırı olmayan bir ikiliyle karşılaşmaz. Böylece $\sigma_w$ bu yapıda yanlıştır, yani geçerli değildir.
 :::
 
-::: theorem thm:rice-church (Church, Turing)
+::: theorem thm:rice-church (Church, Turing) {lean="none: the statement uses a numbering of first order sentences, which Mathlib does not have"}
 Öyle sonlu bir $\mathcal{L}$ dili vardır ki $\mathcal{L}$'nin geçerli cümleleri kümesi karar verilebilir değildir ve $K$ ona m-indirgenebilirdir. Bu, @thm:henk-church teoremini ispatlar.
 :::
 

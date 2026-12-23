@@ -1,14 +1,14 @@
 ---
 title: "Karhunen-Loève açılımı"
 source: content/P4-stochastic-processes/09-gaussian-processes/06-gpr-karhunen.md
-source_hash: "8907151b"
+source_hash: "2d63c8e3"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Kovaryansı $\Sigma$ olan bir Gauss vektörünün, $\Sigma$'nın özvektörlerinin tabanında, bağımsız koordinatları vardır (@thm:spectral-real). $[0, 1]$ üzerindeki bir süreç de, vektörlerin yerinde fonksiyonlar ve matris çarpımının yerinde bir integralle, aynı özelliğe sahiptir. Bu kısımda $L^2$, $[0, 1]$ üzerinde karesi integrallenebilir fonksiyonların uzayıdır.
 
-::: proposition prop:gpr-mercer (Mercer teoremi)
+::: proposition prop:gpr-mercer (Mercer teoremi) {lean="none: Mercer's theorem is not in Mathlib"}
 $K$, $[0, 1]$ üzerinde sürekli bir kovaryans fonksiyonu olsun. O zaman, sonlu ya da sayılabilir sayıda $\lambda_1 \ge \lambda_2 \ge \cdots > 0$ sayısı ve $L^2$'de ortonormal olan sürekli $e_1, e_2, \ldots$ fonksiyonları vardır ve bunlar için şunlar geçerlidir:
 $$ \int_0^1 K(s, t) \, e_k(t) \, dt = \lambda_k e_k(s) , \qquad K(s, t) = \sum_k \lambda_k e_k(s) e_k(t) , $$ {#eq:gpr-mercer}
 Burada seri $[0, 1]^2$ üzerinde mutlak ve düzgün yakınsar.
@@ -17,7 +17,7 @@ Burada seri $[0, 1]^2$ üzerinde mutlak ve düzgün yakınsar.
 Bu, Mercer'in 1909 tarihli teoremidir [@mercer1909]. Onu burada ispatlamıyoruz. @exr:gpr-mercer alıştırması, kompakt özeşlenik operatörler için spektral teoremden başlayarak adımları verir. $s = t$ ve bir integral daha ile @eq:gpr-mercer şunu verir:
 $$ \int_0^1 K(t, t) \, dt = \sum_k \lambda_k . $$ {#eq:gpr-trace}
 
-::: theorem thm:gpr-karhunen-loeve (Karhunen-Loève teoremi)
+::: theorem thm:gpr-karhunen-loeve (Karhunen-Loève teoremi) {lean="none: the proof rests on Mercer's theorem, which is not in Lean yet"}
 $K$, $[0, 1]$ üzerinde sürekli bir kovaryans fonksiyonu olsun; $\lambda_k$ ve $e_k$, @prop:gpr-mercer önermesindeki gibi olsun.
 
 1. $(X_t)_{0 \le t \le 1}$, kovaryansı $K$ olan ve yolları hemen hemen kesin olarak sürekli olan merkezlenmiş bir Gauss süreci olsun. O zaman

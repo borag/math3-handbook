@@ -1,7 +1,7 @@
 ---
 title: Eşlenik gradyanlar
 source: content/C1-numerical-analysis/08-iterative-methods/06-itm-cg.md
-source_hash: "33eff785"
+source_hash: "0d0e688c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ A2 cildindeki ana sonuç @thm:nla-cg-optimal teoremidir: $x_k$, $\mathcal{K}_k(A
 $$ x^{*} - q(A) b = x^{*} - q(A) A x^{*} = p(A) x^{*} , \qquad p(t) = 1 - t q(t) . $$
 Bu yolla ortaya çıkan $p$ polinomları, tam olarak derecesi en çok $k$ olan ve $p(0) = 1$ koşulunu sağlayan polinomlardır. Bu kümeye $\mathcal{P}_k$ diyelim.
 
-::: proposition prop:itm-cg-polynomial (Eşlenik gradyanlar ve polinomlar)
+::: proposition prop:itm-cg-polynomial (Eşlenik gradyanlar ve polinomlar) {lean="none: the proof needs the optimality of conjugate gradients in the Krylov space, and it is long"}
 $A$, özdeğerleri $\lambda_1, \dots, \lambda_n$ olan simetrik pozitif tanımlı bir matris olsun ve $e_k = x^{*} - x_k$ eşlenik gradyanların hatası olsun, $e_0 = x^{*}$. O zaman
 $$ \lVert e_k \rVert_A = \min_{p \in \mathcal{P}_k} \lVert p(A) e_0 \rVert_A \le \Bigl( \min_{p \in \mathcal{P}_k} \max_{i} \lvert p(\lambda_i) \rvert \Bigr) \lVert e_0 \rVert_A . $$ {#eq:itm-cg-minmax}
 :::
@@ -48,7 +48,7 @@ $$ \lVert p(A) e_0 \rVert_A^{2} = \sum_i \lambda_i c_i^{2} p(\lambda_i)^{2} \le 
 
 Demek ki eşlenik gradyanlar, özdeğerler üzerinde küçük olan ve $p(0) = 1$ koşulunu sağlayan en iyi polinom kadar iyidir. İlk sonuç, sonlu bitiştir.
 
-::: corollary cor:itm-cg-distinct (Az sayıda farklı özdeğer)
+::: corollary cor:itm-cg-distinct (Az sayıda farklı özdeğer) {lean="none: the proof needs the polynomial bound of conjugate gradients, which this library has not stated yet"}
 $A$ yalnızca $d$ farklı özdeğere $\mu_1, \dots, \mu_d$ sahipse, eşlenik gradyanlar kesin aritmetikte $x_d = x^{*}$ verir.
 :::
 
@@ -64,7 +64,7 @@ Karşı örnek: eşlenik gradyanlar, pozitif tanımlı olmayan simetrik matrisle
 
 Yalnızca en küçük ve en büyük özdeğerleri biliyorsak @eq:itm-cg-minmax içindeki en iyi seçim, kaydırılmış bir Chebyshev polinomudur, yani Bölüm 4'teki, bir aralıkta en küçük olan polinomdur.
 
-::: theorem thm:itm-cg-chebyshev (Eşlenik gradyan hata sınırı)
+::: theorem thm:itm-cg-chebyshev (Eşlenik gradyan hata sınırı) {lean="none: the proof needs the polynomial bound of conjugate gradients and the size of the Chebyshev polynomials outside the interval, and it is long"}
 $A$, koşul sayısı $\kappa = \lambda_n/\lambda_1 > 1$ olan simetrik pozitif tanımlı bir matris olsun. O zaman
 $$ \lVert e_k \rVert_A \le 2 \left( \frac{\sqrt{\kappa} - 1}{\sqrt{\kappa} + 1} \right)^{k} \lVert e_0 \rVert_A . $$ {#eq:itm-cg-bound}
 :::

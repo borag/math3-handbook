@@ -1,14 +1,14 @@
 ---
 title: "Church-Turing tezi"
 source: content/F5-computability/04-partial-recursive/06-murec-church-turing.md
-source_hash: "397ef26e"
+source_hash: "d54ee57e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Bölüm 1, algoritmalarla biçimsel olmayan anlamda başlamıştı: bir kişinin kalem ve kâğıtla, adım adım, hiçbir sezgi ve şans kullanmadan uygulayabileceği sonlu komut listeleri. Sonra hesaplanabilir fonksiyonları tek bir makineyle tanımlamıştı. Açık bırakılan soru, bu tanımın bütün algoritmaları yakalayıp yakalamadığıydı.
 
-::: definition def:murec-church-turing (Church-Turing tezi)
+::: definition def:murec-church-turing (Church-Turing tezi) {lean="none: it is a thesis, not a mathematical statement"}
 Bir $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ kısmi fonksiyonunun ancak ve ancak hesaplanabilirse, yani kısmi özyinelemeli ya da Turing hesaplanabilir ya da bir yazmaç programıyla hesaplanabilir ise bir algoritmayla hesaplanabileceğini söyleyen iddiaya **Church-Turing tezi** (Church-Turing thesis) denir.
 :::
 

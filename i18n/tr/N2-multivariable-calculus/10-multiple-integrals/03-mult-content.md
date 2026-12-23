@@ -1,7 +1,7 @@
 ---
 title: İçeriği sıfır olan kümeler
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "90e4761b"
+source_hash: "d037f8d8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Düzlemdeki eğriler başlıca örneklerdir. @fig:mult-content-zero bir grafiği
 $f(x) = x^2$ fonksiyonunun $[0, 1]$ üzerindeki grafiği, 8 dikdörtgenle örtülmüş. $[\frac{k-1}{8}, \frac{k}{8}]$ parçasının üzerindeki dikdörtgen, $f$'nin bu parçadaki en küçük değerinden en büyük değerine uzanır. Yükseklikler toplamı $f(1) - f(0) = 1$ eder, dolayısıyla toplam alan $\frac18$'dir. $n$ parçayla toplam alan $\frac1n$ olur.
 :::
 
-::: proposition prop:content-zero-graph (Grafiklerin içeriği sıfırdır)
+::: proposition prop:content-zero-graph (Grafiklerin içeriği sıfırdır) {lean="none: the proof needs a partition of the box into small boxes, and it is long"}
 $K$, $\mathbb{R}^{n-1}$ içinde bir kutu ve $\varphi \colon K \to \mathbb{R}$ sürekli olsun. O zaman
 $$ \Gamma = \{ (\mathbf{x}, \varphi(\mathbf{x})) : \mathbf{x} \in K \} \subseteq \mathbb{R}^n $$
 grafiğinin içeriği sıfırdır.
@@ -41,7 +41,7 @@ Aynısı diğer koordinatlar üzerindeki grafikler için de geçerlidir, örneğ
 
 ## Sıçramaları olan integrallenebilir fonksiyonlar
 
-::: theorem thm:mult-integrable-content-zero (İçeriği sıfır olan bir kümede süreksizlikler)
+::: theorem thm:mult-integrable-content-zero (İçeriği sıfır olan bir kümede süreksizlikler) {lean="none: the statement uses integrability by lower and upper sums, which this library has not defined yet"}
 $Q$ bir kutu ve $f \colon Q \to \mathbb{R}$ sınırlı olsun. $Q$ içinde $f$'nin sürekli olmadığı noktalar içeriği sıfır olan bir $Z$ kümesi oluştursun. O zaman $f$, $Q$ üzerinde integrallenebilirdir.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Ergodik teorem"
 source: content/P4-stochastic-processes/02-countable-chains/06-cmc-ergodic.md
-source_hash: "302c005b"
+source_hash: "225a49c5"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 P1, sonlu zincirler için ergodik teoremi ifade etti ve ispatının taslağını verdi (@thm:markov-ergodic). Gezintiler, sayılabilir bir kümede tam ispatı verir. Sabit tutulan bir durumdan her gezinti toplama bağımsız bir terim ekler ve gerisini güçlü yasa yapar. $S$ üzerindeki bir $\pi$ dağılımı ve $\sum_y \pi(y) |f(y)| < \infty$ olan bir $f : S \to \mathbb{R}$ fonksiyonu için $\pi(f) = \sum_y \pi(y) f(y)$ yazarız.
 
-::: theorem thm:cmc-ergodic (Markov zincirleri için ergodik teorem)
+::: theorem thm:cmc-ergodic (Markov zincirleri için ergodik teorem) {lean="none: the ergodic theorem for chains needs recurrence theory, which Mathlib does not have"}
 $P$ indirgenemez ve pozitif kalıcı olsun ve durağan dağılımı $\pi$ olsun. $f : S \to \mathbb{R}$, $\sum_y \pi(y) |f(y)| < \infty$ koşulunu sağlasın. O zaman her $\mu$ başlangıç dağılımı için
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-hemen hemen kesin olarak} . $$ {#eq:cmc-ergodic}
 :::
@@ -46,7 +46,7 @@ $40$'tan başlayan, $p = 0.4$ olan yansıtılmış yürüyüşün $0$'a ulaşmas
 
 Pozitif kalıcı olmayan bir zincirin durağan dağılımı yoktur ve zincir her durumda zamanın sıfıra giden bir oranını geçirir.
 
-::: proposition prop:cmc-null-fraction (Pozitif kalıcı olmayan zincirler)
+::: proposition prop:cmc-null-fraction (Pozitif kalıcı olmayan zincirler) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 $P$ indirgenemez olsun ve pozitif kalıcı olmasın. Her $\mu$ başlangıç dağılımı ve her $y$ durumu için, $\mathbb{P}_\mu$-hemen hemen kesin olarak, $V_y(n)/n \to 0$'dır. Dolayısıyla her sonlu $F \subseteq S$ kümesi için, $k < n$ anları arasında $X_k \in F$ olanların oranı $0$'a yakınsar.
 :::
 

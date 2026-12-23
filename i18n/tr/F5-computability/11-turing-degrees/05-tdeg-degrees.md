@@ -1,7 +1,7 @@
 ---
 title: Turing dereceleri
 source: content/F5-computability/11-turing-degrees/05-tdeg-degrees.md
-source_hash: "d10292c3"
+source_hash: "dbd27a20"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Kalın harfler $\mathbf{a}, \mathbf{b}, \dots$ dereceleri gösterir. Sıralama i
 Turing dereceleri; en altta $\mathbf{0}$ var. Sıçrama her dereceyi yukarı taşır: $\mathbf{0} < \mathbf{0}' < \mathbf{0}''$. Boyalı eşkenar dörtgen $\mathbf{0}'$ ile onun altındaki dereceleri içerir, her h.s. derece de bunların arasındadır. Kesikli çizgili eşkenar dörtgen $\mathbf{0}'$ ile $\mathbf{0}''$ arasındaki dereceleri içerir. @thm:tdeg-kleene-post içindeki $\mathbf{a}$ ve $\mathbf{b}$ dereceleri karşılaştırılamaz ve $\mathbf{0}'$ altındadır. Birleşimleri $\mathbf{a} \vee \mathbf{b}$ ikisinin de üstünde yer alır.
 :::
 
-::: proposition prop:tdeg-uncountable (Sayılabilir dereceler, sayılamaz çoklukta derece)
+::: proposition prop:tdeg-uncountable (Sayılabilir dereceler, sayılamaz çoklukta derece) {lean="none: this library has no numbering of the functions computable in an oracle yet"}
 Her derece sayılabilir bir kümedir ve verilen bir derecenin altında yalnızca sayılabilir çoklukta derece vardır. Sayılamaz çoklukta derece vardır.
 :::
 
@@ -30,7 +30,7 @@ $A$ kümesini sabitleyin. Her $B \le_T A$ için bir $e$ ile $\chi_B = \varphi^A_
 
 Herhangi iki derece karşılaştırılabilir mi? Kleene ve Post, $\mathbf{0}'$ altında bile bunun doğru olmadığını gösterdi [@kleenepost1954]. $A$ ve $B$ kümelerini, @prop:ahier-use içindeki gibi, $0$ ve $1$'lerden oluşan sonlu dizgilerle inşa ederiz. $\tau$ dizgisi $\tau'$ dizgisinin bir başlangıç parçasıysa $\tau'$, $\tau$'yu *genişletir*. $e$ numaralı kâhinli programın $x$ üzerindeki çalışması $y$ çıktısıyla duruyorsa ve yalnızca $\tau$'nun $|\tau|$ uzunluğunun altındaki $z$ sayılarını soruyorsa, cevap da ancak ve ancak $\tau(z) = 1$ ise evet oluyorsa $\varphi^\tau_e(x) = y$ yazarız.
 
-::: theorem thm:tdeg-kleene-post (Kleene ve Post)
+::: theorem thm:tdeg-kleene-post (Kleene ve Post) {lean="none: the proof is a finite extension construction, and it is long"}
 $A \not\le_T B$ ve $B \not\le_T A$ olacak şekilde $A, B \le_T \emptyset'$ kümeleri vardır. Yani $\deg(A)$ ve $\deg(B)$, $\mathbf{0}'$ altında karşılaştırılamaz derecelerdir.
 :::
 

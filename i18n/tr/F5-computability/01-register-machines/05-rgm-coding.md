@@ -1,7 +1,7 @@
 ---
 title: Kodlama
 source: content/F5-computability/01-register-machines/05-rgm-coding.md
-source_hash: "28877c2e"
+source_hash: "3d1cf414"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ return d - n, n
 Solda: $(m, n)$ noktası $\pi(m, n) = T(m + n) + n$ sayısını taşır. Yürüyüş her $m + n = d$ köşegeninde $(d, 0)$ noktasından $(0, d)$ noktasına çıkar, sonra $(d + 1, 0)$ noktasına sıçrar. Yürüyüşün $z$. noktası, sayısı $z$ olan ikilidir. Sağda: UnpairFst programı noktayı $R_0$ ve $R_2$ içinde tutar ve $R_1$'in her birimi için yürüyüşün bir adımını atarak $z$ adım gider.
 :::
 
-::: theorem thm:rgm-pairing-computable (Eşleme fonksiyonu hesaplanabilirdir)
+::: theorem thm:rgm-pairing-computable (Eşleme fonksiyonu hesaplanabilirdir) {lean="none: the proof needs programs for multiplication and division, which this library has not stated yet"}
 $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ eşleme fonksiyonu ve $\pi_1, \pi_2 \colon \mathbb{N} \to \mathbb{N}$ bileşenleri hesaplanabilir fonksiyonlardır.
 :::
 
@@ -59,7 +59,7 @@ Mathlib'in farklı bir eşlemesi vardır: `Nat.pair`. $\pi(3, 5) = 41$ iken `Nat
 
 F2, $(a_1, \dots, a_k)$ dizisini $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$ sayısıyla kodlamıştı; burada $p_i$, $i$. asaldır (@def:inc-godel-number). Bu kod birebirdir ama çoğu sayı hiçbir dizinin kodu değildir: $0$'dan $200$'e kadar olan sayılardan yalnızca $27$'si koddur. Bu bölüm dizileri eşleme fonksiyonuyla kodlar ve her sayı tek bir dizinin kodu olur.
 
-::: theorem thm:rgm-sequence-coding (Dizi kodlaması)
+::: theorem thm:rgm-sequence-coding (Dizi kodlaması) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
 Doğal sayıların sonlu bir dizisinin kodunu
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
 ile tanımlayın.

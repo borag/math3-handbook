@@ -1,7 +1,7 @@
 ---
 title: Korunumlu alanlar
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "b756833e"
+source_hash: "8ce6ffcf"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Bir [[convex-set|dışbükey küme]], kendi her noktasına göre yıldız biçim
 
 Karşıtının ispatı, $\mathbf{c}$'den çıkan doğru parçaları boyunca bir integralin uç noktaya göre, yani integral değişkeni olmayan bir değişkene göre türevini alır.
 
-::: lemma lem:li-differentiate-under (İntegralin altında türev alma)
+::: lemma lem:li-differentiate-under (İntegralin altında türev alma) {lean="none: the proof needs a bound of the partial derivative near each point from its continuity, and it is long"}
 $V \subseteq \mathbb{R}^n$ açık olsun ve $\varphi \colon [0, 1] \times V \to \mathbb{R}$ sürekli olsun. $\mathbf{x} \in V$ noktasının $i$'inci koordinatına göre $\partial \varphi / \partial x_i$ kısmi türevi var olsun ve $[0, 1] \times V$ üzerinde sürekli olsun. O zaman $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ fonksiyonunun kısmi türevi vardır ve şudur:
 $$ \frac{\partial h}{\partial x_i}(\mathbf{x}) = \int_0^1 \frac{\partial \varphi}{\partial x_i}(t, \mathbf{x}) \, dt , $$ {#eq:li-differentiate-under}
 ayrıca bu, $V$ üzerinde $\mathbf{x}$'in sürekli bir fonksiyonudur.
@@ -125,7 +125,7 @@ $$ \Big| \frac{h(\mathbf{x} + s\mathbf{e}_i) - h(\mathbf{x})}{s} - \int_0^1 \psi
 Bu, @eq:li-differentiate-under eşitliğini ispatlar. Süreklilik için, $\delta$'nın aynı seçimiyle, $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$ olduğunda $\big| \int_0^1 \psi(t, \mathbf{y}) \, dt - \int_0^1 \psi(t, \mathbf{x}) \, dt \big| \le \varepsilon$ olur.
 :::
 
-::: theorem thm:poincare-lemma (Yıldız biçimli kümelerde kapalı alanlar)
+::: theorem thm:poincare-lemma (Yıldız biçimli kümelerde kapalı alanlar) {lean="none: the proof needs differentiation under the integral, which this library has not stated yet"}
 $U \subseteq \mathbb{R}^n$ açık ve $\mathbf{c}$'ye göre yıldız biçimli olsun ve $\mathbf{F} \colon U \to \mathbb{R}^n$ kapalı bir alan olsun. O zaman $\mathbf{F}$ korunumludur ve şu fonksiyon bir potansiyeldir:
 $$ f(\mathbf{x}) = \int_0^1 \mathbf{F}\big( \mathbf{c} + t(\mathbf{x} - \mathbf{c}) \big) \cdot (\mathbf{x} - \mathbf{c}) \, dt $$ {#eq:li-poincare}
 Bu, $\mathbf{F}$'nin $\mathbf{c}$'den $\mathbf{x}$'e giden doğru parçası boyunca eğrisel integralidir.

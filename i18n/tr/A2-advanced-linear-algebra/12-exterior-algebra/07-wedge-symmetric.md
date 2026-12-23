@@ -1,7 +1,7 @@
 ---
 title: Simetrik kuvvetler
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/07-wedge-symmetric.md
-source_hash: "415b4794"
+source_hash: "31df425e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $V$, $F$ üzerinde bir vektör uzayı ve $k \ge 1$ olsun. $(v_1, \dots, v_k) \ma
 
 Kuruluş, @prop:wedge-construction önermesindekinin başka bir alt uzayla yapılanıdır: $S^k V$, $V^{\otimes k}$'nın $\cdots \otimes v_i \otimes \cdots \otimes v_j \otimes \cdots - \cdots \otimes v_j \otimes \cdots \otimes v_i \otimes \cdots$ farklarının gerdiği alt uzaya göre bölüm uzayıdır; burada noktalar iki tarafta da aynı vektörleri gösterir. İspat aynıdır; @exr:wedge-symmetric-construction alıştırması onu yazmanızı ister. $S^k V$ içinde çarpanlar değişmelidir, bu yüzden taban vektörlerinin bir çarpımı yalnızca her $e_i$'nin kaç kez geçtiğine bağlıdır. $a_i \ge 0$ olan $a = (a_1, \dots, a_n)$ için, $a_i$ tane $e_i$ çarpanı olan çarpımı $e^a = e_1^{a_1} \cdots e_n^{a_n}$ ile gösteririz.
 
-::: theorem thm:wedge-symmetric-basis (Simetrik kuvvetin tabanı)
+::: theorem thm:wedge-symmetric-basis (Simetrik kuvvetin tabanı) {lean="none: Mathlib has the symmetric power, but not its basis of monomials or its dimension"}
 $e_1, \dots, e_n$, $V$'nin bir tabanı ve $k \ge 0$ olsun. $a_1 + \dots + a_n = k$ olan $e^a$ elemanları $S^k V$'nin bir tabanını oluşturur ve şu geçerlidir:
 $$ \dim S^k V = \binom{n + k - 1}{k} . $$
 $e^a \mapsto x_1^{a_1} \cdots x_n^{a_n}$ ile verilen $S^k V \to F[x_1, \dots, x_n]$ doğrusal dönüşümü, $k$. dereceden homojen polinomların üzerine bir izomorfizmadır.
@@ -45,7 +45,7 @@ Bu, $S^2 V$ içindeki $(u + v)^2 = u^2 + 2uv + v^2$ açılımıdır. $\mathbb{F}
 
 $k = 2$ için iki kuvvet de $V \otimes V$'nin bölüm uzaylarıdır ve $1 + 1 \ne 0$ ise $V \otimes V$'yi ikiye ayırırlar. $\tau$, @exr:tp-sym-alt alıştırmasındaki $u \otimes v \mapsto v \otimes u$ yer değiştirmesi; $\mathrm{Sym}$ ve $\mathrm{Alt}$ da sırasıyla $\tau t = t$ ve $\tau t = -t$ olan tensörlerin kümeleri olsun.
 
-::: proposition prop:wedge-tensor-square (Tensör karesi ikiye ayrılır)
+::: proposition prop:wedge-tensor-square (Tensör karesi ikiye ayrılır) {lean="none: Mathlib has no splitting of the tensor square into its symmetric and alternating parts"}
 $F$ içinde $1 + 1 \ne 0$ ise $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$ olur. $V \otimes V \to \Lambda^2 V$ bölüm dönüşümü $\mathrm{Alt}$'ı $\Lambda^2 V$'nin üzerine izomorfik olarak götürür ve çekirdeği $\mathrm{Sym}$'dir; $V \otimes V \to S^2 V$ bölüm dönüşümü de $\mathrm{Sym}$'i $S^2 V$'nin üzerine izomorfik olarak götürür ve çekirdeği $\mathrm{Alt}$'tır. Boyutlarla: $n^2 = \binom{n + 1}{2} + \binom{n}{2}$.
 :::
 

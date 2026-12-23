@@ -1,7 +1,7 @@
 ---
 title: Düzey kümeleri ve teğet uzaylar
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "512147a4"
+source_hash: "837f0ccc"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $m$ rankı, bir $m \times n$ matrisin olabilecek en büyük rankıdır. Bu, $D\m
 
 “$\mathbf{a}$ yakınında regüler değer” sözü süreklilikle haklı çıkar. $D\mathbf{F}(\mathbf{a})$ matrisinin rankı $m$ ise sütunlarından bazı $m$ tanesi, determinantı sıfırdan farklı bir matris oluşturur. Bu determinant, $D\mathbf{F}(\mathbf{x})$ matrisinin elemanlarına göre bir polinomdur (@thm:det-formula). Dolayısıyla $\mathbf{x}$'in sürekli bir fonksiyonudur ve $\mathbf{a}$ çevresindeki bir yuvarda sıfırdan farklı kalır. Böylece $\mathbf{a}$ yakınındaki bütün noktalar da regüler noktadır.
 
-::: corollary cor:inv-level-set-graph (Regüler noktalar yakınında düzey kümeleri)
+::: corollary cor:inv-level-set-graph (Regüler noktalar yakınında düzey kümeleri) {lean="none: the statement chooses m of the n coordinates and puts them last, and this library states the implicit function theorem only for a given split of the coordinates"}
 $U \subseteq \mathbb{R}^n$ açık olsun, $\mathbf{F} \colon U \to \mathbb{R}^m$, $m < n$ olmak üzere $C^1$ sınıfından olsun ve $\mathbf{a}$, $\mathbf{F}(\mathbf{a}) = \mathbf{c}$ olan bir regüler nokta olsun. $S = \{\mathbf{x} \in U : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$ olsun. O zaman koordinatlardan $m$ tanesi ve $\mathbf{a} \in W$ olan bir açık $W$ kümesi vardır öyle ki $S$'nin $W$ içindeki noktaları bir $C^1$ dönüşümünün grafiğini oluşturur. Bu dönüşüm, söz konusu $m$ koordinatı diğer $n - m$ koordinatın fonksiyonları olarak verir.
 :::
 

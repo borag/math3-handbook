@@ -1,14 +1,14 @@
 ---
 title: Bir Markov zincirinin ne kadar hızlı karıştığı
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/07-man-markov.md
-source_hash: "dc878250"
+source_hash: "0e6868ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 A1, $P$ köşegenleştirilebilir olduğunda düzenli bir zincir için $P^k x \to q$ olduğunu ispatladı. Şimdi spektral yarıçap, $P$ üzerinde hiçbir koşul olmadan her düzenli zincir için hızı verir. A1'deki gibi $P$ stokastiktir, sütunları olasılık vektörleridir ve $q$ durağan durumdur. $\mathbf{1} = (1, \dots, 1)$ yazarız, böylece $\mathbf{1}^{\mathsf T} P = \mathbf{1}^{\mathsf T}$ ve $\mathbf{1}^{\mathsf T} q = 1$ olur.
 
-::: theorem thm:man-markov-rate (Bir Markov zincirinin hızı)
+::: theorem thm:man-markov-rate (Bir Markov zincirinin hızı) {lean="none: the proof needs the Perron-Frobenius theorem for primitive matrices and Gelfand's formula for the matrix Q, and it is long"}
 $P$, durağan durumu $q$ olan ilkel bir stokastik matris olsun. $\gamma$, $P$'nin $1$ özdeğeri dışındaki özdeğerlerinin en büyük büyüklüğü olsun ve $n = 1$ için $\gamma = 0$ olsun. O zaman $\gamma < 1$ olur ve $Q = P - q \mathbf{1}^{\mathsf T}$ için
 $$ P^k x - q = Q^k x, \qquad \lim_{k \to \infty} \lVert Q^k \rVert^{1/k} = \gamma , $$
 bağıntıları her olasılık vektörü $x$ için, her $k \ge 1$ için ve her operatör normu için geçerlidir. Yani her $\varepsilon > 0$ için bir $C_\varepsilon$ sabitiyle $\lVert P^k x - q \rVert \le C_\varepsilon (\gamma + \varepsilon)^k$ olur.

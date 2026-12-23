@@ -1,7 +1,7 @@
 ---
 title: "Blackwell teoremi ve anahtar yenileme teoremi"
 source: content/P4-stochastic-processes/07-renewal-theory/04-renw-key.md
-source_hash: "2092ae7f"
+source_hash: "f37395b6"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Bir $d > 0$ için $\mathbb{P}(X \in \{d, 2d, 3d, \ldots\}) = 1$ ise $X > 0$'ın 
 
 En büyük $d$ vardır: $\mathbb{P}(X = x_0) > 0$ ise böyle her $d$, $x_0, \frac{x_0}{2}, \frac{x_0}{3}, \ldots$ sayılarından biridir ve bunlardan yalnızca sonlu sayıdası, verilmiş pozitif bir sayıya eşit ya da ondan büyüktür. Yoğunluğu olan bir dağılım aritmetik değildir.
 
-::: theorem thm:renw-blackwell (Blackwell yenileme teoremi)
+::: theorem thm:renw-blackwell (Blackwell yenileme teoremi) {lean="none: Blackwell's renewal theorem is not in Mathlib and needs a long coupling proof"}
 1. $X$'in dağılımı, adımı $d$ olan aritmetik bir dağılım olsun. O zaman $n$ doğal sayılar üzerinden $n \to \infty$ iken $\mathbb{P}(nd \text{ bir yenileme zamanıdır}) \to \dfrac{d}{\mu}$'dür.
 2. $X$'in dağılımı aritmetik olmasın. O zaman her $h > 0$ için $t \to \infty$ iken $U(t + h) - U(t) \to \dfrac h\mu$'dür.
 
@@ -60,7 +60,7 @@ Burada $\overline z_k = z(k \delta)$ ve $\underline z_k \ge z((k + 1) \delta)$'d
 
 ## Anahtar yenileme teoremi
 
-::: theorem thm:renw-key (Anahtar yenileme teoremi)
+::: theorem thm:renw-key (Anahtar yenileme teoremi) {lean="none: the proof rests on Blackwell's renewal theorem, which is not in Lean yet"}
 $Z$, $z$ için yenileme denkleminin @eq:renw-solution çözümü olsun.
 
 1. $X$'in dağılımı aritmetik değilse ve $z$ ölçülebilir ve doğrudan Riemann integrallenebilir ise

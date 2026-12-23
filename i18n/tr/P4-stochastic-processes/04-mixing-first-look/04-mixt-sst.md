@@ -1,7 +1,7 @@
 ---
 title: "Güçlü durağanlık zamanları"
 source: content/P4-stochastic-processes/04-mixing-first-look/04-mixt-sst.md
-source_hash: "4dc8f9f5"
+source_hash: "c2904713"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Döngü üzerinde $U$, $0$ anında çekilen, yürüyüşten bağımsız ve düzg
 
 $n$ kartlık bir destenin en üstteki kartını alın ve onu, en üst de içinde olmak üzere, $n$ yerden düzgün olarak seçilen birine geri koyun. Bu üstten rastgele yere karma, $n!$ sıra üzerinde bir zincirdir. Her sıraya ulaşılabilir ve her sıra $\frac1n$ olasılıkla olduğu gibi kalır, dolayısıyla zincir indirgenemez ve aperiyodiktir. Matrisin sütun toplamları da 1'dir: bir sıra tam $n$ sıradan, son hareket eden kartının her yeri için birinden, gelebilir. Demek ki düzgün dağılım durağandır.
 
-::: proposition prop:mixt-top-to-random (Üstten rastgele yere karma)
+::: proposition prop:mixt-top-to-random (Üstten rastgele yere karma) {lean="none: the proof needs the mixing bound by a strong stationary time, which is not in Lean yet"}
 $B$, en altta başlayan kart olsun ve $\tau$, $B$'nin en üstte olduğu ilk andan bir adım sonrası olsun. O zaman $\tau$ bir güçlü durağanlık zamanıdır ve dağılımı, $n$ çeşit için kupon toplayıcının zamanının dağılımıdır. Dolayısıyla
 $$ d(t) \le s(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} \qquad \text{ve} \qquad t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil n \log n + n \log \frac1\varepsilon \Big\rceil . $$
 $n \ge 4$ için ayrıca $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$'dir.

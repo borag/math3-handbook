@@ -1,7 +1,7 @@
 ---
 title: Bir operatörde değerlendirme
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/02-minp-evaluation.md
-source_hash: "db1a361f"
+source_hash: "3896752f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ matrisinin özvektörleri $(1
 
 Aynısı üçgen matrisler için de geçerlidir. Üst üçgen matrislerin çarpımının köşegen elemanları, köşegen elemanlarının çarpımlarıdır. Dolayısıyla $A$ köşegeni $\lambda_1, \dots, \lambda_n$ olan bir üst üçgen matris ise $p(A)$, köşegeni $p(\lambda_1), \dots, p(\lambda_n)$ olan bir üst üçgen matristir. Bölüm 4'teki üçgen biçimle (@thm:inv-triangularization) bu, bir sonraki sonucu verir.
 
-::: proposition prop:minp-spectral-mapping (p(T)'nin özdeğerleri)
+::: proposition prop:minp-spectral-mapping (p(T)'nin özdeğerleri) {lean="none: Mathlib has the spectral mapping theorem for polynomials over an algebraically closed field, but not the characteristic polynomial of p(T)"}
 $T$'nin karakteristik polinomu $\chi_T = (x - \lambda_1) \cdots (x - \lambda_n)$ biçiminde parçalansın. O zaman $p(T)$'nin karakteristik polinomu $(x - p(\lambda_1)) \cdots (x - p(\lambda_n))$ olur. Özel olarak $p(T)$'nin özdeğerleri, $T$'nin $\lambda$ özdeğerleri için $p(\lambda)$ sayılarıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Hedef
 source: content/F5-computability/13-hilberts-tenth-problem/02-mrdp-goal.md
-source_hash: "f326d6f6"
+source_hash: "863d8b17"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ana teoremin bir yönü kolaydır: bir polinom denklemi taranabilir. Bu kısım 
 
 ## Diofant kümeleri h.s. kümelerdir
 
-::: theorem thm:mrdp-ce (Diofant kümeleri h.s. kümelerdir)
+::: theorem thm:mrdp-ce (Diofant kümeleri h.s. kümelerdir) {lean="none: Mathlib has no proof that Diophantine sets are computably enumerable"}
 Her Diofant kümesi $S \subseteq \mathbb{N}^n$ h.s. kümedir.
 :::
 
@@ -41,13 +41,13 @@ $H$, $p(a, x) = 0$ denkleminin bir $x$ çözümü için $\max(a, x_1, \dots, x_k
 
 ## MRDP teoremi
 
-::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam)
+::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam) {lean="none: the proof needs the arithmetization of runs and the bounded quantifier theorem, which this library has not stated yet"}
 Bir $S \subseteq \mathbb{N}^n$ kümesi ancak ve ancak h.s. ise Diofant kümesidir.
 :::
 
 Buna **MRDP teoremi** (MRDP theorem) denir. Bir yönü @thm:mrdp-ce ile verilmiştir, diğer yönü @sec:mrdp-theorem kısmında ispatlanır. @thm:ginc-ce-sigma-one bununla güçlenir: bir h.s. küme, hiç sınırlı niceleyici içermeyen bir polinom denklemiyle tanımlanır. Şimdi dört sonuç çıkaracağız.
 
-::: theorem thm:mrdp-tenth (Hilbert'in onuncu problemi çözülemezdir)
+::: theorem thm:mrdp-tenth (Hilbert'in onuncu problemi çözülemezdir) {lean="none: the proof needs the theorem of Matiyasevich, Robinson, Davis and Putnam, which this library has not stated yet"}
 Tam sayı katsayılı bir $p(x_1, \dots, x_k)$ polinomu için $p = 0$ denkleminin $\mathbb{N}^k$ içinde çözümü olup olmadığına karar veren hiçbir algoritma yoktur. Denklemin $\mathbb{Z}^k$ içinde çözümü olup olmadığına karar veren bir algoritma da yoktur.
 :::
 
@@ -59,7 +59,7 @@ $K$ h.s. kümedir (@prop:cenum-k-ce), dolayısıyla @thm:mrdp-mrdp gereğince ş
 
 $\{ a : U(e, a, x) = 0 \text{ olacak biçimde bir } x \text{ var} \}$ kümeleri, $e = 0, 1, 2, \dots$ için, tam olarak $\mathbb{N}$'nin Diofant alt kümeleriyse, $U(e, a, x_1, \dots, x_\nu)$ polinomuna **evrensel Diofant denklemi** (universal Diophantine equation) denir. Böyle bir denklem vardır. $\{ (e, a) : P_e \text{ programı } a \text{ girdisinde durur} \}$ bağıntısı @thm:halt-universal gereğince h.s. kümedir. Bu yüzden @thm:mrdp-mrdp gereğince bir $U(e, a, x) = 0$ ile tanımlanır ve bu bağıntının $e$ noktasındaki kesiti $W_e$'dir. Yani her $W_e$ bir Diofant kümesidir. Her Diofant kümesi @thm:mrdp-ce gereğince h.s. kümedir, dolayısıyla bir $e$ için $W_e$'dir. Matiyasevich 1975'te, çok büyük bir derece pahasına, $\nu = 9$ bilinmeyenin yettiğini gösterdi [@matiyasevich1993]. Jones bu tür denklemleri yazdı. Bunlar arasında $9$ bilinmeyenli bir denklem ve $58$ bilinmeyenli dördüncü dereceden bir denklem vardır [@jones1982].
 
-::: proposition prop:mrdp-primes (Asal sayılar için bir polinom)
+::: proposition prop:mrdp-primes (Asal sayılar için bir polinom) {lean="none: the proof needs the Diophantine form of factorials, which this library has not stated yet"}
 Tam sayı katsayılı öyle bir $q(x_1, \dots, x_k)$ polinomu vardır ki bu polinomun $\mathbb{N}^k$ üzerindeki pozitif değerleri tam olarak asal sayılardır.
 :::
 

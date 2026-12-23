@@ -1,14 +1,14 @@
 ---
 title: Dış cebir
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/04-wedge-algebra.md
-source_hash: "63fd1d8d"
+source_hash: "fef3246c"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Şimdiye kadar vektörlerin kama çarpımını aldık. Bir $k$-vektör ile bir $l$-vektörün de kama çarpımı alınabilir ve sonuç bir $(k + l)$-vektördür. Bu çarpımla bütün derecelerin dış kuvvetleri tek bir cebir oluşturur.
 
-::: proposition prop:wedge-product-exists (Bir $k$-vektör ile bir $l$-vektörün kama çarpımı)
+::: proposition prop:wedge-product-exists (Bir $k$-vektör ile bir $l$-vektörün kama çarpımı) {lean="none: Mathlib has the wedge map of exterior powers, but this library has not stated its uniqueness for the book's exterior power yet"}
 $k, l \ge 0$ olsun. $(\alpha, \beta) \mapsto \alpha \wedge \beta$ biçiminde yazılan ve şu koşulu sağlayan tek bir çift doğrusal $\Lambda^k V \times \Lambda^l V \to \Lambda^{k+l} V$ dönüşümü vardır:
 $$ (v_1 \wedge \dots \wedge v_k) \wedge (w_1 \wedge \dots \wedge w_l) = v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l $$
 her $v_1, \dots, v_k, w_1, \dots, w_l \in V$ için. $k = 0$ ya da $l = 0$ için bu dönüşüm bir skalerle çarpmadır.
@@ -18,11 +18,11 @@ her $v_1, \dots, v_k, w_1, \dots, w_l \in V$ için. $k = 0$ ya da $l = 0$ için 
 Sabit $w_1, \dots, w_l$ için $(v_1, \dots, v_k) \mapsto v_1 \wedge \dots \wedge v_k \wedge w_1 \wedge \dots \wedge w_l$ dönüşümü $k$-doğrusal ve alternedir, bu yüzden @def:wedge-exterior-power $\Lambda^k V$ üzerinde bir $L_w$ doğrusal dönüşümü verir. Sabit $\alpha$ için $(w_1, \dots, w_l) \mapsto L_w(\alpha)$ dönüşümü $l$-doğrusal ve alternedir ve evrensel özellik $\Lambda^l V$ üzerinde bir $M_\alpha$ doğrusal dönüşümü verir. $\alpha \wedge \beta = M_\alpha(\beta)$ olarak tanımlayın. Kama çarpımları $\Lambda^k V$ ve $\Lambda^l V$'yi gerdiği için bu dönüşüm tektir.
 :::
 
-::: definition def:wedge-exterior-product (Dış çarpım)
+::: definition def:wedge-exterior-product (Dış çarpım) {lean="none: the definition is the map of the statement on the wedge of a k-vector and an l-vector, which this library has not stated yet"}
 @prop:wedge-product-exists içindeki dönüşüme, bir $k$-vektör ile bir $l$-vektörün **dış çarpım**ı (exterior product) ya da kama çarpımı denir.
 :::
 
-::: proposition prop:wedge-product-rules (Kama çarpımının kuralları)
+::: proposition prop:wedge-product-rules (Kama çarpımının kuralları) {lean="none: the statement uses the wedge of a k-vector and an l-vector, which this library has not stated yet"}
 $\alpha \in \Lambda^k V$, $\beta \in \Lambda^l V$ ve $\gamma \in \Lambda^m V$ olsun.
 
 1. Çarpım birleşmelidir: $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.
@@ -100,7 +100,7 @@ Vektörler bağımlıysa, @prop:wedge-alternating-rules önermesinin 4. maddesi 
 
 Koordinatlarla söylersek: $[v_1 \; \cdots \; v_k]$ matrisinin rankı ancak ve ancak $k \times k$ minörlerinden en az biri 0'dan farklı ise $k$'dir.
 
-::: corollary cor:wedge-span (Germeye ait olma)
+::: corollary cor:wedge-span (Germeye ait olma) {lean="none: the statement uses the wedge of a vector and a k-vector, which this library has not stated yet"}
 $v_1, \dots, v_k$ doğrusal bağımsız ve $\omega = v_1 \wedge \dots \wedge v_k$ olsun. Bir $v$ vektörü ancak ve ancak $v \wedge \omega = 0$ ise $v_1, \dots, v_k$'nın germesindedir.
 :::
 

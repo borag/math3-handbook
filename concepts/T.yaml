@@ -3013,6 +3013,7 @@
   term:
     en: Hensel's lemma for factorizations
     vi: bổ đề Hensel cho phân tích nhân tử
+    tr: çarpanlara ayırma için Hensel lemması
   forms:
     en: [factorization form of Hensel's lemma]
     vi: [dạng phân tích nhân tử của bổ đề Hensel]
@@ -3022,6 +3023,7 @@
   term:
     en: primitive zero of a form
     vi: nghiệm nguyên thủy của một dạng
+    tr: formun ilkel sıfırı
   forms:
     en: [primitive zeros of a form, primitive zero, primitive zeros]
     vi: [nghiệm nguyên thủy]
@@ -3031,6 +3033,7 @@
   term:
     en: henselian ring
     vi: vành Hensel
+    tr: Hensel halkası
   forms:
     en: [henselian rings, henselian local ring, henselian]
     vi: [các vành Hensel]
@@ -3129,6 +3132,7 @@
   term:
     en: unramified extension
     vi: mở rộng không phân nhánh
+    tr: dallanmamış genişleme
   forms:
     en: [unramified extensions]
     vi: [các mở rộng không phân nhánh]
@@ -3138,12 +3142,14 @@
   term:
     en: maximal unramified extension
     vi: mở rộng không phân nhánh cực đại
+    tr: maksimal dallanmamış genişleme
   home: T5/06-unramified-ramified/04-lunr-maximal
   prerequisites: [unramified-extension, algebraic-closure]
 - id: totally-ramified-extension
   term:
     en: totally ramified extension
     vi: mở rộng phân nhánh hoàn toàn
+    tr: tam dallanan genişleme
   forms:
     en: [totally ramified extensions]
     vi: [các mở rộng phân nhánh hoàn toàn]
@@ -3153,6 +3159,7 @@
   term:
     en: Eisenstein polynomial
     vi: đa thức Eisenstein
+    tr: Eisenstein polinomu
   forms:
     en: [Eisenstein polynomials]
     vi: [các đa thức Eisenstein]
@@ -3162,6 +3169,7 @@
   term:
     en: tamely ramified extension
     vi: mở rộng phân nhánh hiền
+    tr: uysal dallanmış genişleme
   forms:
     en: [tamely ramified extensions, tame extension, tame extensions]
     vi: [các mở rộng phân nhánh hiền]
@@ -3171,6 +3179,7 @@
   term:
     en: Serre's mass formula
     vi: công thức khối lượng Serre
+    tr: Serre kütle formülü
   home: T5/06-unramified-ramified/07-lunr-finite
   prerequisites: [totally-ramified-extension, eisenstein-polynomial]
 
@@ -3446,6 +3455,7 @@
   term:
     en: valued field
     vi: trường có giá trị tuyệt đối
+    tr: değerlemeli cisim
   forms:
     en: [valued fields]
     vi: [các trường có giá trị tuyệt đối]
@@ -3455,6 +3465,7 @@
   term:
     en: place of a field
     vi: chỗ của một trường
+    tr: cismin yeri
   forms:
     en: [places of a field]
     vi: [các chỗ của một trường]
@@ -3464,6 +3475,7 @@
   term:
     en: residue field of a valued field
     vi: trường thặng dư của một trường có giá trị tuyệt đối
+    tr: değerlemeli cismin kalan sınıfı cismi
   forms:
     en: [residue fields of valued fields]
     vi: [các trường thặng dư của trường có giá trị tuyệt đối]
@@ -3473,6 +3485,7 @@
   term:
     en: weak approximation theorem
     vi: định lý xấp xỉ yếu
+    tr: zayıf yaklaşım teoremi
   forms:
     en: [weak approximation]
     vi: [xấp xỉ yếu]
@@ -3483,6 +3496,7 @@
   term:
     en: Gauss norm
     vi: chuẩn Gauss
+    tr: Gauss normu
   forms:
     en: [Gauss norms]
     vi: [các chuẩn Gauss]
@@ -3493,6 +3507,7 @@
   term:
     en: Ostrowski's theorem on complete fields
     vi: định lý Ostrowski về các trường đầy đủ
+    tr: tam cisimler üzerine Ostrowski teoremi
   forms:
     en: [theorem of Ostrowski on complete fields]
     vi: [định lý Ostrowski cho trường đầy đủ]
@@ -3503,6 +3518,7 @@
   term:
     en: expansion in a uniformizer
     vi: khai triển theo phần tử đơn trị hóa
+    tr: yerel üretece göre açılım
   forms:
     en: [expansions in a uniformizer, expansion in the uniformizer]
     vi: [các khai triển theo phần tử đơn trị hóa]
@@ -3512,6 +3528,7 @@
   term:
     en: formal Laurent series
     vi: chuỗi Laurent hình thức
+    tr: formal Laurent serisi
   forms:
     en: [field of formal Laurent series]
     vi: [trường các chuỗi Laurent hình thức]
@@ -3522,6 +3539,7 @@
   term:
     en: local field
     vi: trường địa phương
+    tr: yerel cisim
   forms:
     en: [local fields]
     vi: [các trường địa phương]
@@ -3532,6 +3550,7 @@
   term:
     en: normalized absolute value
     vi: giá trị tuyệt đối chuẩn hóa
+    tr: normalleştirilmiş mutlak değer
   forms:
     en: [normalized absolute values]
     vi: [các giá trị tuyệt đối chuẩn hóa]
@@ -3541,6 +3560,7 @@
   term:
     en: global field
     vi: trường toàn cục
+    tr: global cisim
   forms:
     en: [global fields]
     vi: [các trường toàn cục]
@@ -3550,6 +3570,7 @@
   term:
     en: Teichmüller representative
     vi: đại diện Teichmüller
+    tr: Teichmüller temsilcisi
   forms:
     en: [Teichmüller representatives]
     vi: [các đại diện Teichmüller]
@@ -3559,18 +3580,21 @@
   term:
     en: equal characteristic
     vi: đặc số bằng nhau
+    tr: eşit karakteristik
   home: T5/04-complete-dvrs/04-lcdv-equal
   prerequisites: [valuation-ring]
 - id: mixed-characteristic
   term:
     en: mixed characteristic
     vi: đặc số hỗn hợp
+    tr: karma karakteristik
   home: T5/04-complete-dvrs/04-lcdv-equal
   prerequisites: [valuation-ring, equal-characteristic]
 - id: higher-unit-group
   term:
     en: higher unit group
     vi: nhóm khả nghịch bậc cao
+    tr: yüksek birim grubu
   forms:
     en: [higher unit groups]
     vi: [các nhóm khả nghịch bậc cao]
@@ -3580,6 +3604,7 @@
   term:
     en: p-adic logarithm
     vi: lôgarit p-adic
+    tr: p-adik logaritma
   forms:
     en: [p-adic logarithms]
     vi: [các lôgarit p-adic]
@@ -3589,6 +3614,7 @@
   term:
     en: p-adic exponential
     vi: hàm mũ p-adic
+    tr: p-adik üstel fonksiyon
   forms:
     en: [p-adic exponentials]
     vi: [các hàm mũ p-adic]
@@ -3598,6 +3624,7 @@
   term:
     en: ramification index of an extension
     vi: chỉ số phân nhánh của một mở rộng
+    tr: genişlemenin dallanma indeksi
   forms:
     en: [ramification indices of extensions]
     vi: [chỉ số phân nhánh của các mở rộng]
@@ -3607,6 +3634,7 @@
   term:
     en: residue degree of an extension
     vi: bậc thặng dư của một mở rộng
+    tr: genişlemenin kalan sınıfı derecesi
   forms:
     en: [residue degrees of extensions]
     vi: [bậc thặng dư của các mở rộng]
@@ -3616,6 +3644,7 @@
   term:
     en: defect of an extension
     vi: độ khuyết của một mở rộng
+    tr: genişlemenin kusuru
   forms:
     en: [defects of extensions]
     vi: [độ khuyết của các mở rộng]
@@ -3625,6 +3654,7 @@
   term:
     en: Newton polygon
     vi: đa giác Newton
+    tr: Newton çokgeni
   forms:
     en: [Newton polygons]
     vi: [các đa giác Newton]
@@ -3634,12 +3664,14 @@
   term:
     en: Krasner's lemma
     vi: bổ đề Krasner
+    tr: Krasner lemması
   home: T5/05-extensions/06-lext-krasner
   prerequisites: [absolute-value-on-field, algebraic-closure]
 - id: p-adic-complex-numbers
   term:
     en: p-adic complex numbers
     vi: số phức p-adic
+    tr: p-adik karmaşık sayılar
   forms:
     en: [p-adic complex number, field of p-adic complex numbers]
     vi: [các số phức p-adic, trường các số phức p-adic]
@@ -3649,6 +3681,7 @@
   term:
     en: ramification group
     vi: nhóm phân nhánh
+    tr: dallanma grubu
   forms:
     en: [ramification groups]
     vi: [các nhóm phân nhánh]
@@ -3658,6 +3691,7 @@
   term:
     en: wild inertia group
     vi: nhóm quán tính hoang dã
+    tr: vahşi eylemsizlik grubu
   forms:
     en: [wild inertia groups, wild inertia]
     vi: [các nhóm quán tính hoang dã]
@@ -3667,6 +3701,7 @@
   term:
     en: ramification break
     vi: điểm nhảy phân nhánh
+    tr: dallanma sıçraması
   forms:
     en: [ramification breaks]
     vi: [các điểm nhảy phân nhánh]
@@ -3676,6 +3711,7 @@
   term:
     en: Herbrand function
     vi: hàm Herbrand
+    tr: Herbrand fonksiyonu
   forms:
     en: [Herbrand functions]
     vi: [các hàm Herbrand]
@@ -3685,18 +3721,21 @@
   term:
     en: upper numbering
     vi: cách đánh số trên
+    tr: üst numaralama
   home: T5/07-ramification-groups/06-lrmg-upper
   prerequisites: [herbrand-function]
 - id: hasse-arf-theorem
   term:
     en: Hasse-Arf theorem
     vi: định lý Hasse-Arf
+    tr: Hasse-Arf teoremi
   home: T5/07-ramification-groups/06-lrmg-upper
   prerequisites: [upper-numbering, abelian-group]
 - id: different-extension
   term:
     en: different of an extension
     vi: iđêan sai phân của một mở rộng
+    tr: genişlemenin diferenti
   forms:
     en: [differents of extensions]
     vi: [các iđêan sai phân của các mở rộng]
@@ -3706,6 +3745,7 @@
   term:
     en: discriminant of an extension
     vi: biệt thức của một mở rộng
+    tr: genişlemenin diskriminantı
   forms:
     en: [discriminants of extensions]
     vi: [các biệt thức của các mở rộng]
@@ -3715,12 +3755,14 @@
   term:
     en: Hilbert's formula for the different
     vi: công thức Hilbert cho iđêan sai phân
+    tr: diferent için Hilbert formülü
   home: T5/08-different-discriminant/04-ldif-hilbert
   prerequisites: [different-extension, ramification-group]
 - id: witt-polynomial
   term:
     en: Witt polynomial
     vi: đa thức Witt
+    tr: Witt polinomu
   forms:
     en: [Witt polynomials]
     vi: [các đa thức Witt]
@@ -3731,6 +3773,7 @@
   term:
     en: Witt vector
     vi: vectơ Witt
+    tr: Witt vektörü
   forms:
     en: [Witt vectors]
     vi: [các vectơ Witt]
@@ -3741,6 +3784,7 @@
   term:
     en: ghost component
     vi: thành phần ma
+    tr: hayalet bileşen
   forms:
     en: [ghost components]
     vi: [các thành phần ma]
@@ -3751,6 +3795,7 @@
   term:
     en: truncated Witt vector
     vi: vectơ Witt cắt cụt
+    tr: kesilmiş Witt vektörü
   forms:
     en: [truncated Witt vectors]
     vi: [các vectơ Witt cắt cụt]
@@ -3761,6 +3806,7 @@
   term:
     en: Verschiebung
     vi: toán tử Verschiebung
+    tr: Verschiebung
   home: T5/09-witt-vectors/04-lwit-frobenius
   prerequisites: [witt-vector, ghost-component]
   mathlib: WittVector.verschiebung
@@ -3768,6 +3814,7 @@
   term:
     en: strict p-ring
     vi: p-vành ngặt
+    tr: kesin p-halkası
   forms:
     en: [strict p-rings]
     vi: [các p-vành ngặt]
@@ -3777,12 +3824,14 @@
   term:
     en: reciprocity law for polynomials
     vi: luật thuận nghịch cho đa thức
+    tr: polinomlar için karşılıklılık yasası
   home: T5/10-positive-characteristic/04-lpos-reciprocity
   prerequisites: [quadratic-reciprocity, finite-field, resultant]
 - id: carlitz-module
   term:
     en: Carlitz module
     vi: môđun Carlitz
+    tr: Carlitz modülü
   forms:
     en: [Carlitz modules]
   home: T5/10-positive-characteristic/06-lpos-carlitz
@@ -3791,6 +3840,7 @@
   term:
     en: C_r field
     vi: trường C_r
+    tr: "$C_r$ cismi"
   forms:
     en: [$C_r$ field, $C_r$ fields, $C_1$ field, $C_2$ field]
     vi: [trường $C_r$, trường $C_1$, trường $C_2$]
@@ -3800,6 +3850,102 @@
   term:
     en: Chevalley-Warning theorem
     vi: định lý Chevalley-Warning
+    tr: Chevalley-Warning teoremi
   home: T5/10-positive-characteristic/07-lpos-c2
   prerequisites: [finite-field, multivariate-polynomial-ring]
   mathlib: char_dvd_card_solutions_of_sum_lt
+- id: isotropic-form
+  term:
+    en: isotropic form
+    vi: dạng đẳng hướng
+    tr: izotrop form
+  forms:
+    en: [isotropic forms]
+    vi: [các dạng đẳng hướng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: universal-form
+  term:
+    en: universal form
+    vi: dạng phổ dụng
+    tr: evrensel form
+  forms:
+    en: [universal forms]
+    vi: [các dạng phổ dụng]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field]
+- id: hyperbolic-form
+  term:
+    en: hyperbolic form
+    vi: dạng hyperbolic
+    tr: hiperbolik form
+  forms:
+    en: [hyperbolic forms]
+    vi: [các dạng hyperbolic]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [isotropic-form]
+- id: witt-cancellation-theorem
+  term:
+    en: Witt's cancellation theorem
+    vi: định lý giản ước Witt
+    tr: Witt sadeleştirme teoremi
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [quadratic-form-field, bilinear-form]
+- id: witt-index
+  term:
+    en: Witt index
+    vi: chỉ số Witt
+    tr: Witt indeksi
+  forms:
+    en: [Witt indices]
+    vi: [các chỉ số Witt]
+  home: T5/11-hilbert-symbol/02-lqfm-forms
+  prerequisites: [hyperbolic-form, witt-cancellation-theorem]
+- id: hilbert-symbol
+  term:
+    en: Hilbert symbol
+    vi: ký hiệu Hilbert
+    tr: Hilbert sembolü
+  forms:
+    en: [Hilbert symbols]
+    vi: [các ký hiệu Hilbert]
+  home: T5/11-hilbert-symbol/04-lqfm-symbol
+  prerequisites: [local-field, isotropic-form]
+- id: hasse-invariant
+  term:
+    en: Hasse invariant
+    vi: bất biến Hasse
+    tr: Hasse değişmezi
+  forms:
+    en: [Hasse invariants]
+    vi: [các bất biến Hasse]
+  home: T5/11-hilbert-symbol/06-lqfm-hasse
+  prerequisites: [hilbert-symbol, quadratic-form-field]
+- id: hilbert-product-formula
+  term:
+    en: product formula for the Hilbert symbol
+    vi: công thức tích cho ký hiệu Hilbert
+    tr: Hilbert sembolü için çarpım formülü
+  home: T5/12-hasse-minkowski/02-lhmk-product-formula
+  prerequisites: [hilbert-symbol, quadratic-reciprocity]
+- id: meyer-theorem
+  term:
+    en: Meyer's theorem
+    vi: định lý Meyer
+    tr: Meyer teoremi
+  home: T5/12-hasse-minkowski/05-lhmk-consequences
+  prerequisites: [hasse-minkowski-theorem, isotropic-form]
+- id: davenport-cassels-lemma
+  term:
+    en: Davenport-Cassels lemma
+    vi: bổ đề Davenport-Cassels
+    tr: Davenport-Cassels lemması
+  home: T5/12-hasse-minkowski/06-lhmk-three-squares
+  prerequisites: [quadratic-form-field]
+- id: lind-reichardt-equation
+  term:
+    en: equation of Lind and Reichardt
+    vi: phương trình Lind-Reichardt
+    tr: Lind-Reichardt denklemi
+  home: T5/12-hasse-minkowski/07-lhmk-failure
+  prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]

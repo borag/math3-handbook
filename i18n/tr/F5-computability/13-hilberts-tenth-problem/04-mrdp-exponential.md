@@ -1,7 +1,7 @@
 ---
 title: Üs alma Diofant'tır
 source: content/F5-computability/13-hilberts-tenth-problem/04-mrdp-exponential.md
-source_hash: "6f95cb08"
+source_hash: "c19e45d3"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Tanıklar çok büyüktür. $a = 2$ ve $k = 2$ için `PellWitness` şu değerler
 
 ## Binomlar, faktöriyeller ve çarpımlar
 
-::: proposition prop:mrdp-binomial (Binomlar, faktöriyeller, çarpımlar)
+::: proposition prop:mrdp-binomial (Binomlar, faktöriyeller, çarpımlar) {lean="none: the proof is long and is left to a later pass"}
 Şu bağıntılar Diofant'tır: $m = \binom{n}{k}$; $m = x!$; $b \ge 1$ için $m = \prod_{k = 1}^{y} (a + b k)$; ve $a \preceq b$, yani $a$'nın ikilik tabandaki her $1$ basamağı $b$'nin de bir $1$ basamağıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Ackermann-Péter fonksiyonu"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "b85a6da8"
+source_hash: "c7c2d8d6"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Tüm $m, n$ için:
 5. İfadeden sonraki açıklamaya göre $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. 4. madde gereğince $A(K, n) < A(K + 1, n)$, yani 2. madde gereğince $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. 3. madde gereğince $A(K + 1, n + 1) \le A(K + 2, n)$.
 :::
 
-::: theorem thm:prec-ackermann-dominates (Ackermann-Péter baskındır)
+::: theorem thm:prec-ackermann-dominates (Ackermann-Péter baskındır) {lean="none: Mathlib has the bound by the Ackermann-Péter function only for functions of one argument"}
 Her ilkel özyinelemeli $f \colon \mathbb{N}^k \to \mathbb{N}$ fonksiyonu için, öyle bir $m$ sayısı vardır ki tüm $x \in \mathbb{N}^k$ değerlerinde $f(x) < A(m, \max x)$ olur.
 :::
 

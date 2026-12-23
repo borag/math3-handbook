@@ -1,14 +1,14 @@
 ---
 title: "Alanlar ve başka süreçler"
 source: content/P4-stochastic-processes/10-brownian-construction/08-bmc-fields.md
-source_hash: "8de8fa6f"
+source_hash: "77bc25ac"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Zamanın yerine bir karenin ya da bir küpün bir noktası konabilir. $t \in [0, 1]^d$ ile indislenmiş bir $(X_t)$ ailesine çoğu zaman rastgele alan denir. O zaman bir yol, $[0, 1]^d$ üzerinde rastgele bir yüzeydir. Zincirleme aynıdır, ama inceliği $2^{-n}$ olan bir ızgaranın şimdi yaklaşık $2^{nd}$ adımı vardır ve moment koşulu bunların hepsinin bedelini ödemelidir.
 
-::: theorem thm:bmc-chentsov-fields (Küp üzerinde Kolmogorov-Chentsov teoremi)
+::: theorem thm:bmc-chentsov-fields (Küp üzerinde Kolmogorov-Chentsov teoremi) {lean="none: the Kolmogorov-Chentsov theorem on the cube is not in Mathlib"}
 $(X_t)_{t \in [0, 1]^d}$ gerçek rastgele değişkenlerin bir ailesi olsun ve şu koşulu sağlayan $\alpha, \beta, C > 0$ olduğunu varsayın:
 $$ \mathbb{E} \lvert X_t - X_s \rvert^\alpha \le C \lvert t - s \rvert^{d + \beta} \qquad \text{şu değerlerin her biri için: } s, t \in [0, 1]^d . $$ {#eq:bmc-field-moment}
 O zaman $X$'in öyle bir $\tilde X$ modifikasyonu vardır ki her $t \mapsto \tilde X_t$ yolu $[0, 1]^d$ üzerinde her $\gamma \in (0, \beta/\alpha)$ mertebesinden Hölder süreklidir.
@@ -28,7 +28,7 @@ $$ \lvert X_t - X_s \rvert \le d M_m + 2d \sum_{n > m} M_n \le \frac{2d K}{1 - 2
 
 Parametre uzayı yalnızca $d$ sayısıyla işe karışır. Büyük bir $d$ yüksek momentler ister. Gauss süreçlerinin bütün momentleri vardır ve onlar için artımların varyansı üzerindeki bir sınır yeter.
 
-::: corollary cor:bmc-continuous-examples (Sürekli Gauss süreçleri)
+::: corollary cor:bmc-continuous-examples (Sürekli Gauss süreçleri) {lean="none: the proof rests on the Kolmogorov-Chentsov theorem on the cube, which is not in Lean yet"}
 1. $(X_t)_{t \in [0, 1]^d}$, ortalaması $0$ olan bir Gauss süreci olsun ve $c > 0$ ve $H \in (0, 1]$ sabitleriyle, bütün $s, t$ için $\mathbb{E}(X_t - X_s)^2 \le c \, \lvert t - s \rvert^{2H}$ olduğunu varsayın. O zaman $X$'in, yolları $H$'nin altındaki her mertebeden Hölder sürekli olan bir modifikasyonu vardır.
 2. Brown örtüsünün, yani $[0, 1]^d$ üzerinde ortalaması $0$ ve kovaryansı $\prod_i \min(s_i, t_i)$ olan Gauss sürecinin, yolları $\frac12$'nin altındaki her mertebeden Hölder sürekli olan bir modifikasyonu vardır.
 3. Durağan Ornstein-Uhlenbeck sürecinin, yani $[0, \infty)$ üzerinde ortalaması $0$ ve kovaryansı $e^{-\lambda \lvert t - s \rvert}$, $\lambda > 0$, olan Gauss sürecinin, yolları her $[0, T]$ üzerinde $\frac12$'nin altındaki her mertebeden Hölder sürekli olan bir modifikasyonu vardır.

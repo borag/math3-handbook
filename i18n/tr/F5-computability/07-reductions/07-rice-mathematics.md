@@ -1,7 +1,7 @@
 ---
 title: Matematikte karar verilemeyen problemler
 source: content/F5-computability/07-reductions/07-rice-mathematics.md
-source_hash: "d203dcaf"
+source_hash: "5abfc991"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $B A B B A B = 0$ olur ve daha kısa hiçbir çarpım $0$ değildir (@fig:rice-m
 $B$, $B A$, $B A B$ çarpımları, $B A B B A B$'ye kadar, her adımda sağa bir çarpan daha eklenerek. Çarpımın rankı $2$'den $1$'e, sonra $0$'a düşer. Her matris, elemanlarının bir ızgarası olarak çizilmiştir ve sıfırlar boş bırakılmıştır.
 :::
 
-::: theorem thm:rice-mortality (Paterson; ispatsız)
+::: theorem thm:rice-mortality (Paterson; ispatsız) {lean="none: the book states this result without a proof"}
 Tam sayı elemanlı $3 \times 3$ matrislerden oluşan her sonlu kümenin ölümlü olup olmadığına karar veren bir algoritma yoktur.
 :::
 

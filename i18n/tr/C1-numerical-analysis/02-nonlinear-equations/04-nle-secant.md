@@ -1,7 +1,7 @@
 ---
 title: Kiriş yöntemi
 source: content/C1-numerical-analysis/02-nonlinear-equations/04-nle-secant.md
-source_hash: "2206e817"
+source_hash: "56abb1ef"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Sonra $x_6$'nın hatası $1.1 \cdot 10^{-12}$ olur ve $x_7 = p$ bulunur. Oranlar
 
 ## Kiriş yönteminin mertebesi
 
-::: theorem thm:nle-secant-order (Kiriş yönteminin mertebesi φ'dir)
+::: theorem thm:nle-secant-order (Kiriş yönteminin mertebesi φ'dir) {lean="none: the proof needs the error formula of linear interpolation at each step and an induction with the Fibonacci numbers, and it is long"}
 $f$, $I = [p - r, p + r]$ üzerinde iki kez sürekli türevlenebilir olsun. $f(p) = 0$ olsun ve $I$ üzerinde $\lvert f' \rvert \ge m > 0$ ve $\lvert f'' \rvert \le M$ olsun. $K = M/(2m)$ alalım.
 
 1. $x_{n - 1} \ne x_n$ noktaları $I$ içindeyse, bazı $\xi_n, \eta_n \in I$ için $e_{n + 1} = \dfrac{f''(\xi_n)}{2 f'(\eta_n)} e_n e_{n - 1}$ olur.

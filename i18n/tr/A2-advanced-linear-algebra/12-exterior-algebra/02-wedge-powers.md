@@ -1,7 +1,7 @@
 ---
 title: Dış kuvvetler
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/02-wedge-powers.md
-source_hash: "fe7c373e"
+source_hash: "3d8369b8"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $\Lambda^0 V = F$ ve $\Lambda^1 V = V$ olarak tanımlarız. $\Lambda^k V$'nin el
 
 @thm:tp-universal teoreminde olduğu gibi, iki dış kuvvet arasında kama çarpımlarını kama çarpımlarına götüren tek bir izomorfizma vardır; bu yüzden dış kuvvetten tek bir nesne olarak söz edebiliriz.
 
-::: proposition prop:wedge-construction ($\Lambda^k V$'nin kuruluşu)
+::: proposition prop:wedge-construction ($\Lambda^k V$'nin kuruluşu) {lean="none: Mathlib builds the exterior power inside the exterior algebra, not as this quotient of the tensor power"}
 $A_k$, $V^{\otimes k} = V \otimes \dots \otimes V$ uzayının, bazı $i \ne j$ için $v_i = v_j$ olan $v_1 \otimes \dots \otimes v_k$ tensörlerinin gerdiği alt uzayı olsun. $v_1 \wedge \dots \wedge v_k$, $v_1 \otimes \dots \otimes v_k$ tensörünün sınıfı olarak tanımlanırsa, $V^{\otimes k} / A_k$ bölüm uzayı $V$'nin bir dış kuvvetidir.
 :::
 

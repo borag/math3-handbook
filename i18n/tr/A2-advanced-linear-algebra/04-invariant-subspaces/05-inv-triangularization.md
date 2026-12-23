@@ -1,14 +1,14 @@
 ---
 title: Üçgenleştirme
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/05-inv-triangularization.md
-source_hash: "fe9c25ad"
+source_hash: "960ec2ad"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Her operatörün özvektörlerden oluşan bir tabanı yoktur. Ama karmaşık sayılar üzerinde her operatörün bir üst üçgen matrisi vardır ve özdeğerler bu matrisin köşegeninde görünür. Üst üçgen bir matris, her boyuttan birer tane olmak üzere değişmez alt uzaylardan oluşan bir zincirden gelir.
 
-::: definition def:inv-flag (Bayrak)
+::: definition def:inv-flag (Bayrak) {lean="none: Mathlib has flags only as maximal chains of an order, without the condition that V_j has dimension j"}
 $\dim V = n$ olsun. Her $j$ için $\dim V_j = j$ olan bir $\{0\} = V_0 \subset V_1 \subset \dots \subset V_n = V$ alt uzay zincirine $V$ içinde bir **bayrak** (flag) denir.
 :::
 
@@ -18,7 +18,7 @@ Bir $v_1, \dots, v_n$ tabanı $V_j = \operatorname{span}(v_1, \dots, v_j)$ bayra
 $\mathbb{R}^3$ içinde bir bayrak: $0$ noktası, $v_1$'den geçen $V_1$ doğrusu, $v_1$ ve $v_2$'den geçen $V_2$ düzlemi ve $V_3 = \mathbb{R}^3$ uzayı. Her $V_j$, $T$ altında değişmez olduğunda, $T$'nin $v_1, v_2, v_3$ tabanındaki matrisi üst üçgendir.
 :::
 
-::: proposition prop:inv-triangular-flag (Üçgen matrisler ve bayraklar)
+::: proposition prop:inv-triangular-flag (Üçgen matrisler ve bayraklar) {lean="none: the statement uses flags with the condition that V_j has dimension j, which Mathlib does not have"}
 $\mathcal{B} = (v_1, \dots, v_n)$, $V$ için bir taban olsun. $[T]_{\mathcal{B}}$ matrisi, ancak ve ancak her $V_j = \operatorname{span}(v_1, \dots, v_j)$ alt uzayı $T$ altında değişmez olduğunda üst üçgendir.
 :::
 
@@ -26,13 +26,13 @@ $\mathcal{B} = (v_1, \dots, v_n)$, $V$ için bir taban olsun. $[T]_{\mathcal{B}}
 $[T]_{\mathcal{B}}$ matrisinin $j$. sütununda köşegenin altındaki elemanlar, ancak ve ancak $Tv_j$ vektörü $V_j$ içindeyse sıfırdır. Her $V_j$ değişmezse $Tv_j$ vektörü $V_j$ içindedir. Her $Tv_i$ vektörü $V_i$ içindeyse, $i \leq j$ için $V_i \subseteq V_j$ içindedir, yani $V_j$ değişmezdir.
 :::
 
-::: definition def:inv-triangularizable (Üçgenleştirilebilir)
+::: definition def:inv-triangularizable (Üçgenleştirilebilir) {lean="none: Mathlib has no triangularizable operators in the sense of a basis with an upper triangular matrix"}
 Sonlu boyutlu bir uzaydaki bir $T$ operatörüne, bir taban ona üst üçgen bir matris veriyorsa **üçgenleştirilebilir** (triangularizable) denir. Bir kare matris, üst üçgen bir matrise benzerse üçgenleştirilebilirdir.
 :::
 
 Bir polinom, $F$ üzerinde, tüm $\lambda$ değerleri $F$ içinde olan $x - \lambda$ çarpanlarının çarpımı olduğunda parçalanır. Bir cisim, üzerindeki derecesi en az $1$ olan her polinomun kendi içinde bir kökü varsa cebirsel kapalıdır. Böyle bir cisim üzerinde her polinom parçalanır: bir $\lambda$ kökü için bir $x - \lambda$ çarpanını ayırın ve işlemi yineleyin. Cebirin temel teoremi gereğince $\mathbb{C}$ cismi cebirsel kapalıdır. $\mathbb{R}$ cismi değildir, çünkü $x^2 + 1$ polinomunun gerçek kökü yoktur.
 
-::: theorem thm:inv-triangularization (Üçgenleştirme)
+::: theorem thm:inv-triangularization (Üçgenleştirme) {lean="none: Mathlib has the generalized eigenspaces that span V when the characteristic polynomial splits, but not a basis with an upper triangular matrix"}
 $T$, $F$ üzerinde $1 \leq \dim V < \infty$ olan bir $V$ vektör uzayında bir operatör olsun. O zaman $T$, ancak ve ancak karakteristik polinomu $F$ üzerinde parçalanıyorsa üçgenleştirilebilirdir. $T$'nin bir üçgen matrisinin köşegeni, $T$'nin özdeğerlerini, her birini cebirsel katlılığı kadar sayıda içerir. $\mathbb{C}$ üzerinde ya da herhangi bir cebirsel kapalı cisim üzerinde her operatör üçgenleştirilebilirdir.
 :::
 
@@ -100,7 +100,7 @@ Testler algoritmayı $2$ ile $6$ arası boyutlardaki rastgele gerçek ve karmaş
 
 $\mathbb{R}$ üzerinde teorem şunu söyler: bir gerçek matris, ancak ve ancak tüm özdeğerleri gerçekse $\mathbb{R}$ üzerinde üçgenleştirilebilirdir. Düzlemin bir dönmesi böyle değildir. Ama her gerçek operatörün yine de küçük bir değişmez alt uzayı vardır.
 
-::: proposition prop:inv-real-invariant (Gerçek operatörler)
+::: proposition prop:inv-real-invariant (Gerçek operatörler) {lean="none: the proof needs a complex eigenvalue of the complexification of T and its real and imaginary parts, and it is long"}
 $1 \leq \dim V < \infty$ olan bir gerçek vektör uzayı $V$ üzerindeki her $T$ operatörünün, boyutu $1$ ya da $2$ olan bir değişmez alt uzayı vardır.
 :::
 

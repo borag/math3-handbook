@@ -1,7 +1,7 @@
 ---
 title: Gauss kuadratürü
 source: content/C1-numerical-analysis/06-quadrature/05-qdr-gauss.md
-source_hash: "c620d62e"
+source_hash: "09194210"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Böylece $\sum_j \lvert w_j \rvert = \int \omega$ olur ve kural, @sec:qdr-interp
 
 ## Hata ve yakınsama
 
-::: theorem thm:qdr-gauss-error (Gauss kurallarının hatası)
+::: theorem thm:qdr-gauss-error (Gauss kurallarının hatası) {lean="none: the proof needs Hermite interpolation and its error, which Mathlib does not have"}
 $f \in C^{2n}[a, b]$ olsun ve $\ell(x) = \prod_{j = 1}^{n} (x - x_j)$ olsun. Öyle bir $\xi \in [a, b]$ vardır ki
 $$ I(f) - Q_n(f) = \frac{f^{(2n)}(\xi)}{(2n)!} \int_a^b \omega(x) \, \ell(x)^{2} \, dx . $$ {#eq:qdr-gauss-error}
 :::
@@ -62,7 +62,7 @@ Gauss-Legendre için $\int_{-1}^{1} \ell^{2} = \frac{2^{2n + 1} (n!)^{4}}{(2n + 
 
 Hata formülü $2n$ türev ister. Pozitiflik ise hiç türev istemeden yakınsama verir.
 
-::: theorem thm:qdr-gauss-convergence (Gauss kurallarının yakınsaması)
+::: theorem thm:qdr-gauss-convergence (Gauss kurallarının yakınsaması) {lean="none: the proof needs the best uniform approximation by polynomials, which Mathlib does not have"}
 $[a, b]$ sınırlı olsun ve $f$ bu aralıkta sürekli olsun. O zaman
 $$ \lvert I(f) - Q_n(f) \rvert \le 2 \Bigl( \int_a^b \omega \Bigr) E_{2n - 1}(f) , $$ {#eq:qdr-gauss-convergence}
 Burada $E_{2n - 1}(f)$, derecesi en çok $2n - 1$ olan polinomlarla yapılan en iyi düzgün yaklaşımın hatasıdır. Dolayısıyla $n \to \infty$ iken $Q_n(f) \to I(f)$ olur.
@@ -115,7 +115,7 @@ return x, w
 
 Go testi, $n = 5$ için düğümleri tablolarla $10^{-15}$ hassasiyetle karşılaştırır. Genel ağırlıklar için üç terimli indirgeme bağıntısı daha temiz bir yöntem verir.
 
-::: proposition prop:qdr-golub-welsch (Golub-Welsch)
+::: proposition prop:qdr-golub-welsch (Golub-Welsch) {lean="none: Mathlib has no orthogonal polynomials for a general weight and no Gauss rules"}
 Monik ortogonal polinomlar, $\alpha_k$ ve $\beta_k > 0$ sayılarıyla @eq:bap-three-term bağıntısını sağlasın. $J_n$, köşegeni $\alpha_0, \dots, \alpha_{n - 1}$ ve köşegen dışı elemanları $\sqrt{\beta_1}, \dots, \sqrt{\beta_{n - 1}}$ olan simetrik üç köşegenli matris olsun. O zaman $n$ düğümlü Gauss kuralının düğümleri $J_n$'nin özdeğerleridir. $v^{(j)}$, $x_j$ için birim özvektörse ağırlık $w_j = \bigl( \int \omega \bigr) (v^{(j)}_1)^{2}$ olur.
 :::
 

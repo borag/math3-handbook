@@ -1,7 +1,7 @@
 ---
 title: "Gezintiler"
 source: content/P4-stochastic-processes/02-countable-chains/03-cmc-excursions.md
-source_hash: "9e59ffe3"
+source_hash: "db6ec345"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Her gezinti $x$'te başlar ve $x$'i yeniden ziyaret etmez. Değerlerini, durumla
 $p = 0.4$ olan ve $0$'dan başlayan yansıtılmış yürüyüş, numpy tohumu $3$ ile. (a) İlk $120$ adım; $0$'dan gezintiler sırayla gölgelenmiştir. Uzunluğu $1$ olan bir gezinti, $0$'dan $0$'a bir adımdır. (b) Tek bir yolun ilk $20\,000$ gezintisinin uzunluklarının sıklıkları (çubuklar) ve uzunluğun dağılımı (noktalar). İkisi en çok $0.01$ kadar farklıdır.
 :::
 
-::: proposition prop:cmc-excursions-iid (Gezintiler bağımsız ve aynı dağılımlıdır)
+::: proposition prop:cmc-excursions-iid (Gezintiler bağımsız ve aynı dağılımlıdır) {lean="none: the proof needs the strong Markov property for chains, which Mathlib does not have"}
 $x$ kalıcı bir durum olsun. $\mathbb{P}_x$ altında $x$'ten $E_1, E_2, \ldots$ gezintileri bağımsızdır ve hepsinin dağılımı $E_1$'inkidir. Özel olarak $L_1, L_2, \ldots$ uzunlukları bağımsız ve aynı dağılımlıdır; dağılımları $\tau_x^+$'nınkidir.
 :::
 

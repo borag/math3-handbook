@@ -1,7 +1,7 @@
 ---
 title: Karar verilebilir kümeler
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: "6b5ee9e3"
+source_hash: "325009f5"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Her sonlu küme karar verilebilirdir: bir program, $\mathrm{dec}$'i $0$ için bi
 
 ## Boole işlemleri altında kapalılık
 
-::: theorem thm:rgm-decidable-closure (Karar verilebilir kümelerin kapalılığı)
+::: theorem thm:rgm-decidable-closure (Karar verilebilir kümelerin kapalılığı) {lean="none: the proof needs the macros, which this library has not stated yet"}
 $A$ ve $B$, $\mathbb{N}^k$ kümesinin karar verilebilir alt kümeleri olsun. O zaman $\mathbb{N}^k \setminus A$ tümleyeni, $A \cup B$ birleşimi ve $A \cap B$ kesişimi karar verilebilirdir.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Yolların uzayında sıkılık"
 source: content/P4-stochastic-processes/13-donsker/03-dnsk-tightness.md
-source_hash: "744a5a94"
+source_hash: "42e02963"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $\mu_1, \mu_2, \ldots$, $C[0, 1]$ üzerinde dağılımlar olsun. Her $\varepsilo
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
 :::
 
-::: theorem thm:dnsk-tightness ($C[0, 1]$'de sıkılık)
+::: theorem thm:dnsk-tightness ($C[0, 1]$'de sıkılık) {lean="none: the proof joins the Arzelà-Ascoli theorem with a long estimate on the modulus of continuity, which is not in Lean yet"}
 $C[0, 1]$ üzerindeki dağılımların bir $(\mu_n)$ dizisi, ancak ve ancak şu iki koşul sağlanıyorsa [[tight-family|sıkıdır]]:
 
 1. her $\eta > 0$ için, $\mu_n\{x : \lvert x(0) \rvert > a\} \le \eta$ eşitsizliğini bütün $n$'ler için sağlayan bir $a$ vardır ve
@@ -70,7 +70,7 @@ $5$ numpy tohumuyla simüle edilmiş $400$ yol üzerinden $\omega_x(\delta)$'nı
 
 ## Noktalardan yollara
 
-::: proposition prop:dnsk-fdd-tight (Sonlu boyutlu dağılımlar ve sıkılık)
+::: proposition prop:dnsk-fdd-tight (Sonlu boyutlu dağılımlar ve sıkılık) {lean="none: the proof needs Prokhorov's theorem through isCompact_closure_of_isTightMeasureSet and the fact that the finite-dimensional laws fix a law on the continuous functions on the unit interval, which is not in Lean yet"}
 $(\mu_n)$, $C[0, 1]$ üzerindeki dağılımların sıkı bir dizisi olsun. Bütün $t_1, \ldots, t_m \in [0, 1]$ için, $\mu_n$'nin $x \mapsto (x(t_1), \ldots, x(t_m))$ altındaki görüntülerinin $\mathbb{R}^m$ üzerindeki bir dağılıma zayıf yakınsadığını varsayın. O zaman $C[0, 1]$ üzerinde, sonlu boyutlu dağılımları bu limitler olan bir $\mu$ dağılımı vardır ve $\mu_n \Rightarrow \mu$ olur.
 :::
 

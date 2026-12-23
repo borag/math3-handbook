@@ -1,7 +1,7 @@
 ---
 title: Kısmi fonksiyonlar ve hesaplanabilir fonksiyonlar
 source: content/F5-computability/01-register-machines/03-rgm-computable.md
-source_hash: "3324010f"
+source_hash: "73f75906"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Atlamalı bir komut listesini okumak zordur. Akış şeması aynı programı kut
 Mult programının akış şeması. Bir test kutusu bir yazmacın $0$ tutup tutmadığını sorar. “Hayır” oku yazmaçtan $1$ çıkarır. Soldaki iç döngü $R_2$'yi $R_0$'a ve $R_3$'e taşır, sağdaki iç döngü $R_3$'ü yeniden $R_2$'ye taşır ve dış döngü $R_1$'in her birimi için bir kez çalışır. Küçük sayılar, her kutunun karşılık geldiği komutlardır.
 :::
 
-::: proposition prop:rgm-mult (Çarpma)
+::: proposition prop:rgm-mult (Çarpma) {lean="none: the proof follows a run of the program step by step, and it is long"}
 Her $x, y$ girdisinde, @eq:rgm-mult ile verilen Mult programı $x(7y + 3) + 1$ adım sonra, $R_0$ içinde $xy$ ile durur.
 :::
 
@@ -62,7 +62,7 @@ $x \in \mathbb{N}$ ve $y \ge 1$ için kalanlı bölme, $x = qy + s$ ve $s < y$ k
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 
-::: proposition prop:rgm-div (Bölme)
+::: proposition prop:rgm-div (Bölme) {lean="none: the proof follows a run of the program step by step, and it is long"}
 $x, y \in \mathbb{N}$ olsun. $y \ge 1$ ise, @eq:rgm-div ile verilen Div programının $x, y$ üzerindeki çalışması, $R_0$ içinde $x$'in $y$'ye bölümü $q$ ve $R_3$ içinde kalan $s$ ile durur. $y = 0$ ise çalışma hiç durmaz. Yani Div, $y = 0$ iken tanımsız olan $(x, y) \mapsto \lfloor x / y \rfloor$ kısmi fonksiyonunu hesaplar.
 :::
 

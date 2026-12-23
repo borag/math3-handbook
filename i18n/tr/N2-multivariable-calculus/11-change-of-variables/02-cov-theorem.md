@@ -1,7 +1,7 @@
 ---
 title: Değişken değiştirme teoremi
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "aa1d306a"
+source_hash: "b7128512"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $n = 1$ ve $[a, b]$ üzerinde artan bir $\varphi$ için @eq:cov-formula, N1'deki
 $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$ dönüşümü. (a) Merkezi $\mathbf{c} = (1.2, 0.6)$ olan $C = [1, 1.4] \times [0.4, 0.8]$ karesi, 16 küçük kareye bölünmüş. (b) $\boldsymbol{\Phi}(C)$ görüntüsü dört parabol yayıyla sınırlanır ve küçük kareler küçük eğri kümelere gider. Kesikli paralelkenar $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$ kümesidir, yani $\mathbf{c}$ noktasındaki afin yaklaşım altındaki görüntüdür. Alanı $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$'dir ve $\boldsymbol{\Phi}(C)$'nin alanı $1.169$'dur. Daha küçük karelerde iki küme daha iyi örtüşür.
 :::
 
-::: lemma lem:cov-near-parallelogram (Küçük küpler paralelkenara yakın kümelere gider)
+::: lemma lem:cov-near-parallelogram (Küçük küpler paralelkenara yakın kümelere gider) {lean="none: the proof needs uniform bounds on the derivative of a diffeomorphism on a compact set, and it is long"}
 $\boldsymbol{\Phi} \colon U \to V$ bir difeomorfizma, $K \subseteq U$ kompakt ve $\varepsilon > 0$ olsun. O zaman şu özelliği olan bir $\delta > 0$ vardır. $C \subseteq K$, merkezi $\mathbf{c}$ ve kenarı $\delta$'dan küçük bir küp ise şunlar geçerlidir:
 $$ \boldsymbol{\Phi}(C) \subseteq \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c}) \big( (1 + \varepsilon)(C - \mathbf{c}) \big) , \qquad v\big( \boldsymbol{\Phi}(C) \big) \le (1 + \varepsilon)^n \, |\det J_{\boldsymbol{\Phi}}(\mathbf{c})| \, v(C) . $$
 :::

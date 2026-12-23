@@ -1,7 +1,7 @@
 ---
 title: Denklem sistemleri
 source: content/C1-numerical-analysis/02-nonlinear-equations/07-nle-systems.md
-source_hash: "c30ee4cb"
+source_hash: "1c6264ff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ if size <= tol {
 
 Bir karşı örnek: $y$ sabitken birinci denklemi $x$ için, sonra $x$ sabitken ikinci denklemi $y$ için çözmek Newton yöntemi değildir. Bilinmeyenlerin birbirine bağlılığını yok sayar ve genel olarak yalnızca doğrusal yakınsar.
 
-::: theorem thm:nle-newton-system (Sistemler için Newton yönteminin yerel yakınsaması)
+::: theorem thm:nle-newton-system (Sistemler için Newton yönteminin yerel yakınsaması) {lean="none: the proof needs the mean value inequality for the Jacobian matrix and the Banach lemma on inverses at each step, and it is long"}
 $\mathbf{f}$, açık ve dışbükey bir $D$ kümesi üzerinde sürekli türevlenebilir olsun ve $\mathbf{f}(\mathbf{p}) = \mathbf{0}$ olsun. Öklid normunu ve onun matris normunu kullanın. $J = J_{\mathbf{f}}$, $D$ üzerinde $\lVert J(\mathbf{p})^{-1} \rVert \le \beta$ ve $\lVert J(\mathbf{x}) - J(\mathbf{y}) \rVert \le \gamma \lVert \mathbf{x} - \mathbf{y} \rVert$ koşullarını sağlasın. $\mathbf{p}$ merkezli ve yarıçapı $r < 1/(2 \beta \gamma)$ olan $B$ yuvarı $D$ içinde olsun. O zaman her $\mathbf{x}_0 \in B$ başlangıcından çıkan Newton yöntemi $B$ içinde kalır, $\mathbf{p}$'ye yakınsar ve $\mathbf{e}_n = \mathbf{x}_n - \mathbf{p}$ için şu eşitsizlik sağlanır:
 $$ \lVert \mathbf{e}_{n + 1} \rVert \le 2 \beta \gamma \lVert \mathbf{e}_n \rVert^2 . $$ {#eq:nle-newton-system-bound}
 :::

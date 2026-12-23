@@ -1,7 +1,7 @@
 ---
 title: Polinom değişmezliği
 source: content/F5-computability/14-time/02-pnp-invariance.md
-source_hash: "e282b558"
+source_hash: "f7dfb697"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
 
 ## Birkaç şerit
 
-::: theorem thm:pnp-multitape (Birkaç şerit bir kareye mal olur)
+::: theorem thm:pnp-multitape (Birkaç şerit bir kareye mal olur) {lean="none: the proof builds a simulation of several tapes on one and counts its steps, and it is long"}
 $M$, $k$ şeritli olsun, $A$ kümesine karar versin ve $t = t_M(n) \ge n \ge 1$ olsun. O zaman tek şeritli bir makine, uzunluğu $n$ olan kelimelerde $A$ kümesine en çok $(t + 1)(4t + 2k + 5) + 2t + 3 + c\,t$ adımda karar verir; burada $c$ bir sabittir. Yani $A \in \mathrm{TIME}(t^2)$ olur ve makinelerin birkaç şeridi olabiliyorsa P değişmez.
 :::
 
@@ -27,7 +27,7 @@ Kare genel olarak ortadan kaldırılamaz: Pal2, $3n + 4$ adım sürer ve @thm:ko
 
 ## Yazmaç programları
 
-::: theorem thm:pnp-register-cost (Yazmaç programları ve makineler)
+::: theorem thm:pnp-register-cost (Yazmaç programları ve makineler) {lean="none: this library has no cost model for register programs with arithmetic yet"}
 Girdiler ve çıktılar ikili tabanda sayılardır; baştaki sıfırlar yoktur ve $0$ boş kelimedir. $n$ girdinin uzunluğudur.
 
 1. Aritmetik işlemli her $P$ yazmaç programı için şu koşulu sağlayan birkaç şeritli bir $M$ makinesi ve bir $c$ sabiti vardır: $M$ ancak ve ancak $P$ durursa durur ve çıktısı aynıdır. $P$'nin çalışmasının logaritmik maliyeti $C$ ise $M$ en çok $c(n + C)^2$ adım sürer.
@@ -47,7 +47,7 @@ Birim maliyette $\mathrm{mul}$ bunu bozar, çünkü bir sayıyı karesine yükse
 $$ \mathrm{inc}(2), \ \mathrm{inc}(2), \ \mathrm{dec}(1, 6), \ \mathrm{mul}(2, 2, 2), \ \mathrm{dec}(3, 3), \ \mathrm{add}(0, 2, 3), \ \mathrm{halt} , $$
 burada $R_3 = 0$ olduğundan $\mathrm{dec}(3, 3)$ komutu $3$. satıra bir atlama olur.
 
-::: proposition prop:pnp-unit-cost (Birim maliyet polinom değildir)
+::: proposition prop:pnp-unit-cost (Birim maliyet polinom değildir) {lean="none: this library has no cost model for register programs with arithmetic yet"}
 $n$ girdisinde Square'in birim maliyeti $3n + 4$'tür ve çıktısı $2^{2^n}$'dir; bu sayının ikili tabanda $2^n + 1$ basamağı vardır. $n \mapsto 2^{2^n}$ fonksiyonunu ikili tabanda hesaplayan her Turing makinesi, $n$ girdisinde en az $2^n + 1 - \ell(n)$ adım sürer.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: Rasyonel kanonik biçim
 source: content/A2-advanced-linear-algebra/07-rational-form/05-rcf-rational-form.md
-source_hash: "d2f393a7"
+source_hash: "bb4fdb0f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 Şimdi değişmez çarpanların benzerliği belirlediğini ispatlayacağız. İspat, $V_A$ modülünü $xI - A$ matrisinden okur. $n$ polinomdan oluşan sütunların $F[x]^n$ uzayı, $F[x]$ üzerinde bir modüldür. Bir polinomun bir sütunla çarpımı eleman eleman hesaplanır. Bu uzay, $x^k e_i$ tabanıyla $F$ üzerinde sonsuz boyutlu bir vektör uzayıdır.
 
-::: lemma lem:rcf-presentation ($V_A$ için bir sunum)
+::: lemma lem:rcf-presentation ($V_A$ için bir sunum) {lean="none: Mathlib has the module over F[x] given by an operator, but not this presentation by the matrix x I minus A"}
 $A$, $F$ üzerinde $n \times n$ bir matris olsun ve $\varphi: F[x]^n \to F^n$ dönüşümünü şöyle tanımlayın:
 $$ \varphi(f_1, \dots, f_n) = f_1(A) e_1 + \dots + f_n(A) e_n . $$
 O zaman $\varphi$ doğrusal ve örtendir, $\varphi(x f) = A \varphi(f)$ olur ve $\varphi$'nin çekirdeği $(xI - A) F[x]^n$ kümesidir. Bu küme, $g$ elemanı $F[x]^n$ içinde olmak üzere $(xI - A) g$ sütunlarının kümesidir. Dolayısıyla $V_A$, bir modül olarak $F[x]^n / (xI - A) F[x]^n$ bölüm modülüne izomorftur.
@@ -29,7 +29,7 @@ $d_1, \dots, d_s$ derecesi en az $1$ olan monik polinomlar ve $d_1 \mid d_2 \mid
 ::: lean def:rcf-rational-form
 :::
 
-::: theorem thm:rcf-rational-form (Rasyonel kanonik biçim)
+::: theorem thm:rcf-rational-form (Rasyonel kanonik biçim) {lean="none: Mathlib has the structure theorem for finitely generated torsion modules over a principal ideal domain, but not the invariant factors of a matrix or the rational canonical form"}
 $A$, $F$ üzerinde $n \times n$ bir matris olsun ve değişmez çarpanları $d_1 \mid \dots \mid d_s$ olsun. O zaman $A$, $C(d_1) \oplus \dots \oplus C(d_s)$ matrisine benzerdir ve rasyonel kanonik biçimde olan başka hiçbir matrise benzer değildir. Ayrıca $m_A = d_s$ ve $\chi_A = d_1 \cdots d_s$ olur.
 :::
 
@@ -47,7 +47,7 @@ $A$ ayrıca rasyonel kanonik biçimdeki $C(e_1) \oplus \dots \oplus C(e_t)$ matr
 
 Böylece değişmez çarpanlar, benzerlik için tam bir değişmezler listesidir ve rasyonel kanonik biçim, her benzerlik sınıfında seçilmiş tek bir matristir.
 
-::: theorem thm:rcf-similarity (Benzerlik testi)
+::: theorem thm:rcf-similarity (Benzerlik testi) {lean="none: Mathlib has no invariant factors of a matrix and no rational canonical form"}
 $F$ üzerinde $n \times n$ türünde $A$ ve $B$ matrisleri için şunlar denktir:
 
 1. $A$ ve $B$ benzerdir;
@@ -60,7 +60,7 @@ $F$ üzerinde $n \times n$ türünde $A$ ve $B$ matrisleri için şunlar denktir
 @prop:rcf-similar-same gereğince 1'den 2 çıkar. Smith biçiminin tekliği gereğince 2'den 3, tanım gereğince de 3'ten 4 çıkar. 4 doğruysa $A$ ve $B$ aynı matrise benzerdir, dolayısıyla birbirlerine benzerdir (A1, @prop:similar-equivalence).
 :::
 
-::: corollary cor:rcf-cyclic-test (Devirli operatörler)
+::: corollary cor:rcf-cyclic-test (Devirli operatörler) {lean="none: Mathlib has no invariant factors of an operator, and the proof needs the rational canonical form"}
 Bir $T$ operatörü, ancak ve ancak $m_T = \chi_T$ ise, yani $T$'nin tek bir değişmez çarpanı varsa devirlidir.
 :::
 

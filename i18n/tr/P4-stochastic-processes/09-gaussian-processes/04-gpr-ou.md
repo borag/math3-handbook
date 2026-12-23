@@ -1,7 +1,7 @@
 ---
 title: "Ornstein-Uhlenbeck süreci"
 source: content/P4-stochastic-processes/09-gaussian-processes/04-gpr-ou.md
-source_hash: "1e8a59a1"
+source_hash: "bf89111d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Madde 2'nin ispatı, ilişkisiz değişkenlerin bağımsız olmasını kullanır
 
 $0$ dışında, $\rho(a + b) = \rho(a) \rho(b)$ koşulunu sağlayan sürekli fonksiyonlar yalnızca üstel fonksiyonlardır ve Markov özelliği bu denklemi zorunlu kılar. Her $t$ ve her $\varepsilon > 0$ için $h \to 0$ iken $\mathbb{P}(|X_{t+h} - X_t| > \varepsilon) \to 0$ olduğunda bir $X$ sürecine olasılıkta sürekli denir.
 
-::: proposition prop:gpr-doob (Durağan Gauss-Markov süreçleri)
+::: proposition prop:gpr-doob (Durağan Gauss-Markov süreçleri) {lean="none: the functional equation for the correlation needs an argument on measurable solutions, which is not in Lean yet"}
 $(X_t)_{t \ge 0}$, Markov özelliği olan ve olasılıkta sürekli olan durağan bir Gauss süreci olsun. O zaman, bütün $s, t \ge 0$ için $\operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|}$ olacak biçimde $\sigma \ge 0$ ve $\lambda \ge 0$ vardır.
 :::
 

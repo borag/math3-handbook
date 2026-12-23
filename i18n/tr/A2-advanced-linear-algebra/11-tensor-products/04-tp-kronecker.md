@@ -1,7 +1,7 @@
 ---
 title: Dönüşümlerin tensör çarpımı ve Kronecker çarpımı
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "9cad189f"
+source_hash: "2070c42e"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Kronecker çarpımı değişmeli değildir, ama @thm:tp-isomorphisms teoremindek
 
 ## Özdeğerler ve determinant
 
-::: proposition prop:tp-kronecker-eigen ($A \otimes B$ matrisinin özdeğerleri)
+::: proposition prop:tp-kronecker-eigen ($A \otimes B$ matrisinin özdeğerleri) {lean="none: the proof needs the triangular form of A and B over C and the Kronecker product of two triangular matrices, and it is long"}
 $A$, özdeğerleri $\lambda_1, \dots, \lambda_n$ olan karmaşık $n \times n$ bir matris ve $B$, özdeğerleri $\mu_1, \dots, \mu_m$ olan karmaşık $m \times m$ bir matris olsun. Her liste cebirsel katlılıklarıyla verilmiştir. O zaman $A \otimes B$ matrisinin $nm$ özdeğeri $\lambda_i \mu_k$ çarpımlarıdır ve $A \otimes I_m + I_n \otimes B$ matrisinin özdeğerleri $\lambda_i + \mu_k$ toplamlarıdır.
 :::
 
@@ -139,7 +139,7 @@ $A$ matrisi $m \times m$, $B$ matrisi $n \times n$ ve bilinmeyen $X$ matrisi $m 
 $$ (I_n \otimes A + B^{\mathsf T} \otimes I_m) \operatorname{vec} X = \operatorname{vec} C $$ {#eq:tp-sylvester}
 biçiminde $mn$ boyutlu bir doğrusal denklem sistemi olduğu görülür.
 
-::: corollary cor:tp-sylvester (Sylvester denkleminin tek bir çözümü ne zaman olur)
+::: corollary cor:tp-sylvester (Sylvester denkleminin tek bir çözümü ne zaman olur) {lean="none: the proof needs the eigenvalues of the Kronecker sum, which this library has not stated yet"}
 $A$ ve $B$ karmaşık kare matrisler olsun. $AX + XB = C$ denkleminin her $C$ için tek bir $X$ çözümü, ancak ve ancak $A$'nın hiçbir $\lambda$ özdeğeri ile $B$'nin hiçbir $\mu$ özdeğeri $\lambda + \mu = 0$ eşitliğini sağlamıyorsa, yani $A$ ile $-B$'nin ortak özdeğeri yoksa vardır.
 :::
 

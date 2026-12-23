@@ -1,14 +1,14 @@
 ---
 title: Kama çarpımı olarak alt uzaylar ve Plücker koordinatları
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/05-wedge-plucker.md
-source_hash: "2e3afe7d"
+source_hash: "d6854838"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
 
 $\mathbb{R}^3$ içinde 0'dan geçen bir düzlemin birçok tabanı vardır ve her $u, v$ tabanı bir $u \wedge v$ kama çarpımı verir. Bu kama çarpımları birbirinden yalnızca bir çarpanla ayrılır. Dolayısıyla düzlem $\Lambda^2 \mathbb{R}^3$ içinde bir doğru verir ve düzlemin yerine bu doğruyla hesap yapabilirsiniz. Bu kısım aynısını her boyuttan alt uzaylar için yapar.
 
-::: proposition prop:wedge-subspace (Bir alt uzay, bir çarpan farkıyla bir kama çarpımı verir)
+::: proposition prop:wedge-subspace (Bir alt uzay, bir çarpan farkıyla bir kama çarpımı verir) {lean="none: the proof needs the wedge of k vectors under a change of basis by the matrix C, and it is long"}
 $U$, $V$'nin $u_1, \dots, u_k$ tabanlı bir alt uzayı olsun.
 
 1. $u_1', \dots, u_k'$, $U$'nun başka bir tabanı ve $u_j' = \sum_i c_{ij} u_i$ ise $u_1' \wedge \dots \wedge u_k' = \det C \; u_1 \wedge \dots \wedge u_k$ olur ve $\det C \ne 0$'dır.
@@ -38,7 +38,7 @@ Bir $W$ uzayında 0'dan geçen doğruların kümesi $\mathbb{P}(W)$ projektif uz
 $$ \mathrm{Gr}(k, V) \to \mathbb{P}(\Lambda^k V), \qquad U \mapsto \text{şu elemandan geçen doğru: } u_1 \wedge \dots \wedge u_k , $$
 bu dönüşümün görüntüsü, sıfırdan farklı ayrışabilir $k$-vektörlerin doğrularının kümesidir. $k = 2$ için ayrışabilirliğin kuadratik denklemlerle bir testi vardır.
 
-::: theorem thm:wedge-decomposable (Plücker bağıntıları)
+::: theorem thm:wedge-decomposable (Plücker bağıntıları) {lean="none: Mathlib has no Plücker relations"}
 $V$'nin tabanı $e_1, \dots, e_n$ ve $\omega = \sum_{i < j} p_{ij}\, e_i \wedge e_j$ bir 2-vektör olsun. $\omega$ ancak ve ancak şu koşul sağlanıyorsa ayrışabilirdir:
 $$ p_{ab}\, p_{cd} - p_{ac}\, p_{bd} + p_{ad}\, p_{bc} = 0 \quad \text{şu değerlerin her biri için: } a < b < c < d . $$
 $F$ içinde $1 + 1 \ne 0$ ise bu koşul ancak ve ancak $\omega \wedge \omega = 0$ ise sağlanır.

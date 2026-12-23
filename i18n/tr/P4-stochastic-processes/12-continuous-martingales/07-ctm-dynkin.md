@@ -1,14 +1,14 @@
 ---
 title: "Dynkin formülü ve kalıcılık"
 source: content/P4-stochastic-processes/12-continuous-martingales/07-ctm-dynkin.md
-source_hash: "c51a61ff"
+source_hash: "a9cca030"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 Q-matrisi $Q$ olan sürekli zamanlı bir zincir ve bir durumda $1$, öteki durumlarda $0$ olan bir $f$ fonksiyonu için, $f(X_t)$'nin ortalamasının türevi $\mathbb{E}[(Qf)(X_t)]$'dir. Bu, Bölüm 6'daki ileri denklemdir. Brown hareketi için $Q$'nun rolünü, $\Delta f = \sum_i \partial_i^2 f$ olmak üzere, $\frac12 \Delta$ operatörü oynar. Genel teori P6'dadır. Burada tek bir formüle ihtiyacımız var.
 
-::: theorem thm:ctm-dynkin (Dynkin formülü)
+::: theorem thm:ctm-dynkin (Dynkin formülü) {lean="none: the proof needs the heat semigroup and martingales in continuous time, which are not in Lean yet"}
 $f \in C^2(\mathbb{R}^d)$ kompakt destekli olsun ve $B$, $x$'ten başlasın. O zaman
 $$ N_t = f(B_t) - \int_0^t \tfrac12 \Delta f(B_s) \, ds $$ {#eq:ctm-dynkin-martingale}
 $(\mathcal{F}_t)$ için bir martingaldir. $\tau$, $(\mathcal{F}_{t+})$ için, $\mathbb{E}_x[\tau] < \infty$ olan bir durma zamanıysa **Dynkin formülü** (Dynkin's formula) geçerlidir:
@@ -31,7 +31,7 @@ $$ \mathbb{E}_x[f(B_t)] = f(x) + \int_0^t \mathbb{E}_x\big[\tfrac12 \Delta f(B_s
 $\tau$ zamanına kadar $\Delta f = 0$ ise $f(B_\tau)$'nun ortalaması $f(x)$'tir. Bunu iki küre arasında kullanırız. $\rho = \lvert y \rvert$'nin bir fonksiyonu için $y \ne 0$ iken $\Delta h = h'' + \frac{d-1}{\rho} h'$'dir, dolayısıyla aşağıdaki fonksiyonlar için $0$'ın dışında $\Delta h = 0$ olur:
 $$ h(y) = \lvert y \rvert \;\; (d = 1) , \qquad h(y) = \ln \lvert y \rvert \;\; (d = 2) , \qquad h(y) = \lvert y \rvert^{2 - d} \;\; (d \ge 3) . $$ {#eq:ctm-radial}
 
-::: proposition prop:ctm-recurrence (Kalıcılık ve geçicilik)
+::: proposition prop:ctm-recurrence (Kalıcılık ve geçicilik) {lean="none: the proof rests on Dynkin's formula, which is not in Lean yet"}
 $S_\rho = \inf\{t \ge 0 : \lvert B_t \rvert = \rho\}$ ve $0 < r < \lvert x \rvert < R$ olsun.
 
 1. @eq:ctm-radial içindeki, $\lvert y \rvert$'nin fonksiyonu olarak yazılan $h$ ile $\displaystyle \mathbb{P}_x(S_r < S_R) = \frac{h(R) - h(\lvert x \rvert)}{h(R) - h(r)}$ olur.

@@ -1,7 +1,7 @@
 ---
 title: Kapalı Runge-Kutta yöntemleri
 source: content/C1-numerical-analysis/12-stiffness/06-stf-implicit-rk.md
-source_hash: "93af6d2a"
+source_hash: "bdad2e8f"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ O zaman @eq:stf-collocation koşulları, bu tabloyla @eq:osm-runge-kutta denklem
 Test denkleminde kolokasyon yönteminin kararlılık fonksiyonunun kapalı bir biçimi vardır. Şunları tanımlayın:
 $$ M(\tau) = \prod_{i = 1}^{s} (\tau - c_i) , \qquad D(z) = \sum_{j = 0}^{s} M^{(j)}(0) \, z^{s - j} , \qquad N(z) = \sum_{j = 0}^{s} M^{(j)}(1) \, z^{s - j} . $$ {#eq:stf-mnd}
 
-::: theorem thm:stf-collocation-order (Kolokasyon yönteminin kararlılık fonksiyonu ve mertebesi)
+::: theorem thm:stf-collocation-order (Kolokasyon yönteminin kararlılık fonksiyonu ve mertebesi) {lean="none: the proof needs the stability function of a collocation method as a quotient of two polynomials, and it is long"}
 $c_1, \dots, c_s$ düğümlü kolokasyon yönteminin kararlılık fonksiyonu $R = N/D$'dir ve
 $$ R(z) - e^{z} = -\frac{z^{s + 1}}{D(z)} \int_0^{1} e^{z (1 - \tau)} M(\tau) \, d\tau . $$ {#eq:stf-collocation-error}
 $m = 0, \dots, r - 1$ için $\int_0^{1} M(\tau) \tau^{m} \, d\tau = 0$ ise $R(z) = e^{z} + O(z^{s + r + 1})$ olur, yani yöntemin test denklemindeki mertebesi $s + r$'dir.
@@ -46,7 +46,7 @@ $s$ aşamalı **Gauss yöntemi** (Gauss method), düğümleri $s$ dereceli Legen
 $$ \begin{array}{c|cc} \frac{1}{2} - \frac{\sqrt{3}}{6} & \frac{1}{4} & \frac{1}{4} - \frac{\sqrt{3}}{6} \\ \frac{1}{2} + \frac{\sqrt{3}}{6} & \frac{1}{4} + \frac{\sqrt{3}}{6} & \frac{1}{4} \\ \hline & \frac{1}{2} & \frac{1}{2} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{2} z + \frac{1}{12} z^{2}}{1 - \frac{1}{2} z + \frac{1}{12} z^{2}} . $$ {#eq:stf-gauss2}
 J. C. Butcher bu yöntemleri 1964'te inceledi [@butcher1964a].
 
-::: theorem thm:stf-gauss-a-stable (Gauss yöntemleri A-kararlıdır)
+::: theorem thm:stf-gauss-a-stable (Gauss yöntemleri A-kararlıdır) {lean="none: the proof needs the stability function of the Gauss methods and the zeros of the Legendre polynomials, and it is long"}
 Her $s \ge 1$ için $s$ aşamalı Gauss yöntemi A-kararlıdır. Kararlılık fonksiyonu $R(z) = D(-z)/D(z)$'dir ve her gerçek $y$ için $\lvert R(i y) \rvert = 1$'dir.
 :::
 
@@ -70,7 +70,7 @@ $s - 1$ kez kısmi integral almak, $M$'nin derecesi en çok $s - 2$ olan polinom
 $$ \begin{array}{c|cc} \frac{1}{3} & \frac{5}{12} & -\frac{1}{12} \\ 1 & \frac{3}{4} & \frac{1}{4} \\ \hline & \frac{3}{4} & \frac{1}{4} \end{array} \qquad\qquad R(z) = \frac{1 + \frac{1}{3} z}{1 - \frac{2}{3} z + \frac{1}{6} z^{2}} . $$ {#eq:stf-radau2}
 Üç aşamalı yöntemin mertebesi 5'tir. Bu, Go programlarının ve Hairer ile Wanner'in Radau5 kodunun yöntemidir [@hairer1996, Kısım IV.8].
 
-::: proposition prop:stf-radau-l-stable (Radau IIA yöntemleri)
+::: proposition prop:stf-radau-l-stable (Radau IIA yöntemleri) {lean="none: the proof needs the nodes of the Radau IIA methods for every s, from the zeros of a Jacobi polynomial, and it is long"}
 Her $s$ için Radau IIA yönteminde her $j$ için $a_{sj} = b_j$'dir, yani $y_1$ son aşama değerine eşittir ve $R(\infty) = 0$'dır. $s = 1$ ve $s = 2$ olan yöntemler A-kararlıdır, dolayısıyla L-kararlıdır.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Negatif olmayan matrisler
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/06-man-perron-frobenius.md
-source_hash: "95f319c5"
+source_hash: "d0f4bda1"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $A \ge 0$ olan bir kare matrise, bir $m \ge 1$ için $A^m > 0$ ise **ilkel matri
 
 İlkel bir matris indirgenemezdir, çünkü $A^m > 0$ olması, herhangi iki köşe arasında uzunluğu $m$ olan bir yol verir. Karşıtı geçerli değildir. $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ devirli kaydırması indirgenemezdir, ama kuvvetleri $C$ ve $I$'dır ve her zaman sıfır içerirler. Özdeğerleri $1$ ve $-1$ aynı büyüklüktedir. Bir stokastik matris için ilkel olmak, @def:regular-chain anlamında düzenli olmak demektir.
 
-::: lemma lem:man-irreducible-positive (Pozitif bir kuvvet)
+::: lemma lem:man-irreducible-positive (Pozitif bir kuvvet) {lean="none: the proof needs the paths of the graph of an irreducible matrix and a count of their lengths, and it is long"}
 $n \times n$ bir $A \ge 0$ matrisi indirgenemez ise $(I + A)^{n - 1} > 0$ olur.
 :::
 

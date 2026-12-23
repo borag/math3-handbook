@@ -1,7 +1,7 @@
 ---
 title: Hermitsel matrislerin özdeğerleri
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/05-man-min-max.md
-source_hash: "850a7874"
+source_hash: "df9e1d75"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $$ R_A(x) = \frac{\langle x, Ax \rangle}{\langle x, x \rangle}, \qquad x \ne 0 .
 $$ R_A(x) = \frac{\sum_i \lambda_i |c_i|^2}{\sum_i |c_i|^2} , $$ {#eq:man-rayleigh-average}
 yani özdeğerlerin ağırlıklı bir ortalaması elde edilir. Bu, @thm:rayleigh içindeki gibi $\lambda_n \le R_A(x) \le \lambda_1$ sonucunu verir. Sonraki teorem her $\lambda_k$ değerini aynı yolla bulur.
 
-::: theorem thm:man-courant-fischer (Courant ve Fischer)
+::: theorem thm:man-courant-fischer (Courant ve Fischer) {lean="none: Mathlib has the largest and the smallest eigenvalue as extremes of the Rayleigh quotient, but not the min-max formula for each eigenvalue"}
 $A$, $n \times n$ boyutlu bir Hermitsel matris olsun ve $1 \le k \le n$ olsun. O zaman
 $$ \lambda_k(A) = \max_{\dim S = k} \; \min_{x \in S, \, x \ne 0} R_A(x) = \min_{\dim S = n - k + 1} \; \max_{x \in S, \, x \ne 0} R_A(x) , $$ {#eq:man-courant-fischer}
 burada $S$, $\mathbb{C}^n$ içindeki verilen boyutlu alt uzayların hepsini dolaşır.
@@ -24,7 +24,7 @@ $S$ alt uzayının boyutu $k$ olsun ve $T$, $u_k, \dots, u_n$ vektörlerinin ger
 
 Teorem $\lambda_k$ değerini özvektörler olmadan tanımlar, bu yüzden farklı matrislerin özdeğerlerini karşılaştırmaya yarar. İlk sonuç H. Weyl'in 1912 tarihli eşitsizliğidir [@weyl1912].
 
-::: corollary cor:man-weyl (Weyl)
+::: corollary cor:man-weyl (Weyl) {lean="none: the proof needs the Courant-Fischer formula, which Mathlib does not have"}
 $A$ ve $E$, $n \times n$ boyutlu Hermitsel matrisler olsun. Her $k$ için
 $$ \lambda_k(A) + \lambda_n(E) \le \lambda_k(A + E) \le \lambda_k(A) + \lambda_1(E) . $$
 Dolayısıyla $|\lambda_k(A + E) - \lambda_k(A)| \le \lVert E \rVert_2$ olur.
@@ -38,7 +38,7 @@ Yani Hermitsel bir matrisin özdeğerleri en çok değişikliğin büyüklüğü
 
 İkinci sonuç, $A$ matrisini bir esas alt matrisle karşılaştırır. Bu alt matris, bazı satırları ve aynı sütunları sildikten sonra kalandır.
 
-::: corollary cor:man-interlacing (Cauchy iç içe geçme)
+::: corollary cor:man-interlacing (Cauchy iç içe geçme) {lean="none: the proof needs the Courant-Fischer formula, which Mathlib does not have"}
 $A$, $n \times n$ boyutlu bir Hermitsel matris olsun ve $B$, $i$. satır ile $i$. sütun silindikten sonra kalan $(n - 1) \times (n - 1)$ boyutlu matris olsun. O zaman
 $$ \lambda_1(A) \ge \lambda_1(B) \ge \lambda_2(A) \ge \lambda_2(B) \ge \dots \ge \lambda_{n - 1}(B) \ge \lambda_n(A) . $$
 :::

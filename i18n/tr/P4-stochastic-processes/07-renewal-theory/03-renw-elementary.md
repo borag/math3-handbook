@@ -1,14 +1,14 @@
 ---
 title: "Temel yenileme teoremi"
 source: content/P4-stochastic-processes/07-renewal-theory/03-renw-elementary.md
-source_hash: "4f485d83"
+source_hash: "17ed5812"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $N_t / t$'nin hemen hemen kesin yakınsaması, tek başına, $U(t)/t$ ortalamalarının limitini vermez. Wald özdeşliği verir.
 
-::: theorem thm:renw-elementary (Temel yenileme teoremi)
+::: theorem thm:renw-elementary (Temel yenileme teoremi) {lean="none: the proof joins the strong law with Wald's identity and the case of infinite mean, a long argument that is not in Lean yet"}
 Her yenileme süreci için $t \to \infty$ iken $\dfrac{U(t)}{t} \to \dfrac1\mu$'dür. Bu, **temel yenileme teoremi**dir (elementary renewal theorem) ve $\mu = \infty$ için de geçerlidir.
 :::
 
@@ -28,7 +28,7 @@ Başka birçok ortalama böyle bir denklemi sağlar. Verilmiş bir $z : [0, \inf
 $$ Z(t) = z(t) + \mathbb{E}\big[Z(t - X) \, \mathbf{1}_{\{X \le t\}}\big] \quad (t \ge 0) . $$ {#eq:renw-equation}
 Bilinmeyen, $Z$ fonksiyonudur. $[0, \infty)$ üzerindeki bir fonksiyona, her $[0, t]$ aralığında sınırlıysa *yerel sınırlı* denir.
 
-::: proposition prop:renw-equation (Yenileme denklemi)
+::: proposition prop:renw-equation (Yenileme denklemi) {lean="none: uniqueness for the renewal equation needs the convolution powers of the gap law, which are not in Lean yet"}
 $z$ ölçülebilir ve yerel sınırlı olsun. O zaman @eq:renw-equation denkleminin yalnız bir ölçülebilir, yerel sınırlı çözümü vardır ve o şudur:
 $$ Z(t) = \mathbb{E}\Big[\sum_{n=0}^{N_t} z(t - S_n)\Big] . $$ {#eq:renw-solution}
 :::
@@ -73,7 +73,7 @@ Ortalaması $1$ olan üstel boşluklar için çözüm $U(t) = t$'dir. $h = 0.002
 
 $S_n$ için merkezî limit teoremi, @eq:renw-inverse ile, $N_t$ için de bir merkezî limit teoremi verir.
 
-::: corollary cor:renw-clt-counts (Yenileme sayıları için merkezî limit teoremi)
+::: corollary cor:renw-clt-counts (Yenileme sayıları için merkezî limit teoremi) {lean="none: the passage from the central limit theorem for the renewal times to the counts is long and is not in Lean yet"}
 $0 < \sigma^2 = \operatorname{Var}(X) < \infty$ olsun. O zaman $t \to \infty$ iken
 $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{dağılımda.} $$
 :::

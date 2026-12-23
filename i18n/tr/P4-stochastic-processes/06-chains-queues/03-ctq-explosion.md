@@ -1,14 +1,14 @@
 ---
 title: "Patlama"
 source: content/P4-stochastic-processes/06-chains-queues/03-ctq-explosion.md
-source_hash: "721d6ead"
+source_hash: "1d0cec58"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 $x$'teki kalma süresinin ortalaması $1 / q(x)$'tir. $\zeta$'yı bu ortalamaların sıçrama zinciri boyunca toplamıyla karşılaştırırız ve $1/0 = \infty$ alırız.
 
-::: theorem thm:ctq-explosion (Patlama ve sıçrama zinciri)
+::: theorem thm:ctq-explosion (Patlama ve sıçrama zinciri) {lean="none: the criterion that the sum of the inverse jump rates is infinite needs the Laplace transform of the holding times, which is not in Lean yet"}
 $R = \sum_{n=0}^{\infty} 1 / q(Y_n)$ olsun. Her başlangıç dağılımı için $\{\zeta < \infty\}$ ve $\{R < \infty\}$ olaylarının farkı sıfır ölçülü bir kümedir. Dolayısıyla zincir ancak ve ancak pozitif olasılıkla $R < \infty$ ise pozitif olasılıkla patlar.
 :::
 
@@ -22,7 +22,7 @@ $$ \mathbb{E}[e^{-\zeta}] = \prod_{n=0}^{\infty} \Big( 1 + \frac{1}{q(y_n)} \Big
 çünkü $a_n \ge 0$ olan $1 + a_n$ çarpanlarının çarpımı en az $1 + \sum_n a_n$'dir. Demek ki hemen hemen kesin olarak $e^{-\zeta} = 0$'dır.
 :::
 
-::: proposition prop:ctq-nonexplosion (Patlamayı önleyen koşullar)
+::: proposition prop:ctq-nonexplosion (Patlamayı önleyen koşullar) {lean="none: the proof rests on the explosion criterion through the jump chain, which is not in Lean yet"}
 $x$'ten başlayan zincir, şu hâllerin her birinde hemen hemen kesin olarak patlamaz:
 
 1. hızlar sınırlıdır, yani $\sup_y q(y) < \infty$'dur; özel olarak $S$ sonlu olduğunda böyledir;
@@ -45,7 +45,7 @@ $n^2$ hızlı saf doğum zincirinin $1$'den başlayan, simüle edilmiş sekiz yo
 
 $1$'den başlayan Yule sürecindeki $N_t$ sayısı, ortalaması $e^t$ olan bir geometrik dağılıma sahiptir (@exr:ctq-yule-geometric). Yolları, rastgele bir çarpanla, $e^t$ gibi büyür.
 
-::: proposition prop:ctq-yule (Yule sürecinin büyümesi)
+::: proposition prop:ctq-yule (Yule sürecinin büyümesi) {lean="none: the law of the Yule process needs the forward equations, which are not in Lean yet"}
 $N$, hızı $1$ olan ve $1$'den başlayan Yule süreci olsun. O zaman $t \to \infty$ iken hemen hemen kesin olarak $e^{-t} N_t \to W$'dir; burada $W \sim \operatorname{Exp}(1)$'dir.
 :::
 

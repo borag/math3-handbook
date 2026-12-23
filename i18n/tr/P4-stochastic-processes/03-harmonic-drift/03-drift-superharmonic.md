@@ -1,7 +1,7 @@
 ---
 title: "Üst harmonik fonksiyonlar ve kalıcılık"
 source: content/P4-stochastic-processes/03-harmonic-drift/03-drift-superharmonic.md
-source_hash: "139cf74e"
+source_hash: "56479578"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $D \subseteq S$ olsun. Her $x \in D$ için $\sum_y P(x, y) |f(y)| < \infty$ ve $
 
 Her $A \subseteq S$ için $h(x) = \mathbb{P}_x(\tau_A < \infty)$ ulaşma olasılığı üst harmoniktir: $A$ dışında harmoniktir ve $A$ üzerinde $Ph \le 1 = h$'dir.
 
-::: lemma lem:drift-supermartingale (Bir yol boyunca üst harmonik fonksiyonlar)
+::: lemma lem:drift-supermartingale (Bir yol boyunca üst harmonik fonksiyonlar) {lean="none: the proof needs the Markov property of the path law of a chain in a usable form, which Mathlib does not have"}
 $F \subseteq S$ olsun ve $V : S \to [0, \infty)$, $S \setminus F$ üzerinde üst harmonik olsun. Her $\mathbb{P}_x$ altında $V(X_{n \wedge \tau_F})$ süreci negatif olmayan bir üst martingaldir. Hemen hemen kesin olarak sonlu bir limite yakınsar ve
 $$ \mathbb{E}_x\big[ V(X_{\tau_F}) \mathbf{1}_{\{\tau_F < \infty\}} \big] \le V(x) . $$ {#eq:drift-stopped}
 :::
@@ -25,7 +25,7 @@ $M_n = V(X_{n \wedge \tau_F})$ olsun. $\{\tau_F \le n\}$ üzerinde $M_{n+1} = M_
 
 $F = \emptyset$ ile lemma, zincirin negatif olmayan her $V$ üst harmonik fonksiyonu için $V(X_n)$'nin yakınsadığını söyler. P3'teki ispat Doob'un yakınsaklık teoremine (@thm:mconv-doob) dayanır. Kalıcı bir zincir her durumu tekrar tekrar ziyaret eder ve bu, $V$'ye hiç seçenek bırakmaz.
 
-::: theorem thm:drift-recurrence-superharmonic (Kalıcılık ve üst harmonik fonksiyonlar)
+::: theorem thm:drift-recurrence-superharmonic (Kalıcılık ve üst harmonik fonksiyonlar) {lean="none: the proof rests on superharmonic functions along a path and on recurrence theory for chains, which are not in Lean yet"}
 $P$ indirgenemez olsun. $P$ ancak ve ancak $P$'nin negatif olmayan her üst harmonik fonksiyonu sabit ise kalıcıdır.
 :::
 
@@ -39,7 +39,7 @@ $\mathbb{Z}$ üzerindeki, kalıcı olan basit rastgele yürüyüş için bu şun
 
 ## Sınırlı harmonik fonksiyonlar
 
-::: proposition prop:drift-liouville (Kalıcı bir zincirin sınırlı harmonik fonksiyonları)
+::: proposition prop:drift-liouville (Kalıcı bir zincirin sınırlı harmonik fonksiyonları) {lean="none: the proof rests on the link between recurrence and superharmonic functions, which is not in Lean yet"}
 $P$ indirgenemez ve kalıcı olsun. O zaman $P$'nin sınırlı her harmonik fonksiyonu sabittir.
 :::
 

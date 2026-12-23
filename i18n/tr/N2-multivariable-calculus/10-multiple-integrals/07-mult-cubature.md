@@ -1,7 +1,7 @@
 ---
 title: Çok değişkenli integrallerin hesaplanması
 source: content/N2-multivariable-calculus/10-multiple-integrals/07-mult-cubature.md
-source_hash: "e0000453"
+source_hash: "2304a81b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Köşeleri $\mathbf{a}$ ve $\mathbf{b}$ olan bir kutuda önce $[0, 1]^n$ kümesi
 
 Çarpım orta nokta kuralı, alt kutuların merkezlerini nokta olarak alan bir Riemann toplamıdır. Bu yüzden @eq:mult-riemann-sum-error gereğince her sürekli fonksiyonun integraline yakınsar. Pürüzsüz fonksiyonlar için, noktaları keyfî seçilmiş bir Riemann toplamından çok daha iyidir.
 
-::: proposition prop:mult-midpoint-error (Orta nokta kuralının hatası)
+::: proposition prop:mult-midpoint-error (Orta nokta kuralının hatası) {lean="none: the statement uses partitions of a box, which this library has not defined yet"}
 $f$, $Q$ kutusunu içeren bir açık küme üzerinde $C^2$ sınıfından olsun. Hesse matrisi (@def:hessian), $Q$ içindeki her $\mathbf{x}$ ve her $\mathbf{v}$ için $|\mathbf{v} \cdot H_f(\mathbf{x}) \mathbf{v}| \le M \lVert \mathbf{v} \rVert^2$ koşulunu sağlasın. $P$, $Q$ kutusunun çapı en çok $d$ olan alt kutulara bir bölüntüsü ve $\mathbf{c}_R$ de merkezleri olsun. O zaman şu eşitsizlik geçerlidir:
 $$ \Big| \int_Q f - \sum_R f(\mathbf{c}_R) \, v(R) \Big| \le \frac{M d^2}{8} \, v(Q) . $$
 :::

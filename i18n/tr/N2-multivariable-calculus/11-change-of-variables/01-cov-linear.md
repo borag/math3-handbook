@@ -1,7 +1,7 @@
 ---
 title: Doğrusal değişken değiştirmeler
 source: content/N2-multivariable-calculus/11-change-of-variables/01-cov-linear.md
-source_hash: "89d9cb9c"
+source_hash: "afa27af4"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ A1, bir kare $A$ matrisinin hacimleri $|\det A|$ ile çarptığını gösterdi (
 
 İlk soru, $A(D)$ kümesinin bir hacmi olup olmadığıdır. Bunun için sınırının içeriği sıfır olmalıdır. Sonraki lemma, uzaklıkları çok fazla germeyen dönüşümlerin içeriği sıfır olan kümeleri ince tuttuğunu gösterir.
 
-::: lemma lem:cov-lipschitz-content-zero (İçeriği sıfır olan kümelerin görüntüleri)
+::: lemma lem:cov-lipschitz-content-zero (İçeriği sıfır olan kümelerin görüntüleri) {lean="none: the proof needs a cover of a set of content zero by small cubes, and it is long"}
 1. $Z \subseteq \mathbb{R}^n$ içeriği sıfır olan bir küme olsun ve $\mathbf{g} \colon Z \to \mathbb{R}^n$ dönüşümü, $Z$ içindeki bütün $\mathbf{x}, \mathbf{y}$ için $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ koşulunu sağlasın. O zaman $\mathbf{g}(Z)$ kümesinin içeriği sıfırdır.
 2. $U \subseteq \mathbb{R}^n$ açık bir küme olsun, $\mathbf{g} \colon U \to \mathbb{R}^n$ dönüşümü $C^1$ sınıfından olsun ve $Z$, kapanışı $U$'nun kompakt bir alt kümesi olan, içeriği sıfır bir küme olsun. O zaman $\mathbf{g}(Z)$ kümesinin içeriği sıfırdır.
 :::

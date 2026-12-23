@@ -1,14 +1,14 @@
 ---
 title: "Hiçbir yerde monoton değil"
 source: content/P4-stochastic-processes/11-brownian-paths/05-bpth-nowhere.md
-source_hash: "3d8b066d"
+source_hash: "976f3bd1"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
 
 P3, hemen hemen her yolun hiçbir anda türevi olmadığını ispatlar (@thm:brown-nowhere-differentiable). Monoton bir fonksiyonun hemen hemen her anda türevi vardır (@thm:ldiff-monotone), dolayısıyla hemen hemen hiçbir yol bir aralık üzerinde monoton değildir. $0$ anı yakınındaki sıfırlar kısa ve doğrudan bir ispat verir ve maksimumların yerini de belirler.
 
-::: proposition prop:bpth-nowhere-monotone (Hiçbir monotonluk aralığı yoktur)
+::: proposition prop:bpth-nowhere-monotone (Hiçbir monotonluk aralığı yoktur) {lean="none: the proof needs a countable union over intervals with rational ends and the signs of the increments, a long argument that is not in Lean yet"}
 Hemen hemen kesin olarak yol, uzunluğu pozitif olan hiçbir aralık üzerinde monoton değildir.
 :::
 
@@ -18,7 +18,7 @@ $r \ge 0$ rasyonel olsun. $(B_{r+t} - B_r)_{t \ge 0}$ Brown hareketi için @cor:
 
 Rasyonel anlar sayılabilirdir, dolayısıyla tek bir sıfır olasılıklı olay hepsi için yeter ve her aralık bunlardan birine rastlar. Aynı fikir yerel maksimumlar için de işler. $t$'yi içeren bir aralıktaki bütün $u$'lar için $B_u \le B_t$ ise $t > 0$ anı yolun bir yerel maksimumudur; $t$'yi içeren bir aralıktaki bütün $u \ne t$ için $B_u < B_t$ ise kesin yerel maksimumdur.
 
-::: proposition prop:bpth-local-maxima (Yerel maksimumlar)
+::: proposition prop:bpth-local-maxima (Yerel maksimumlar) {lean="none: the proof needs the laws of the maxima on disjoint intervals, which are not in Lean yet"}
 Hemen hemen kesin olarak yolun her yerel maksimumu kesin yerel maksimumdur ve yerel maksimumların anları sayılabilirdir ve $[0, \infty)$'da yoğundur. Aynısı yerel minimumlar için de geçerlidir.
 :::
 

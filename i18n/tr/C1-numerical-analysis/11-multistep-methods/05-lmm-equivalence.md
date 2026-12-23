@@ -1,7 +1,7 @@
 ---
 title: Dahlquist denklik teoremi
 source: content/C1-numerical-analysis/11-multistep-methods/05-lmm-equivalence.md
-source_hash: "f709939b"
+source_hash: "80f56f54"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ koşulunu sağlayan bütün başlangıç değerleri için hesaplanan değerler, 
 
 Sıradaki teorem **Dahlquist denklik teoremi**dir (Dahlquist's equivalence theorem) [@dahlquist1956]. İspatının planı @fig:lmm-equivalence içindeki resimdedir.
 
-::: theorem thm:lmm-equivalence (Dahlquist denklik teoremi)
+::: theorem thm:lmm-equivalence (Dahlquist denklik teoremi) {lean="none: the proof is long: it needs the bounded powers of the companion matrix and a discrete Gronwall bound"}
 Doğrusal çok adımlı bir yöntem ancak ve ancak tutarlı ve sıfır kararlı ise yakınsaktır.
 :::
 
@@ -65,7 +65,7 @@ Birinci terim, başlangıç değerleri hakkındaki varsayım gereğince 0'a yak�
 
 @eq:lmm-global-bound sınırı yakınsamadan fazlasını verir. Yerel hatalar $O(h^{p + 1})$ ise bunların $(T - t_0)/h$ adım üzerindeki toplamı $O(h^{p})$ olur.
 
-::: theorem thm:lmm-order-convergence (Yakınsama mertebesi)
+::: theorem thm:lmm-order-convergence (Yakınsama mertebesi) {lean="none: the proof is long: it needs the bounded powers of the companion matrix and a discrete Gronwall bound"}
 @eq:lmm-method yöntemi sıfır kararlı ve $p \ge 1$ mertebesinden olsun, $y$ çözümü $C^{p + 1}[t_0, T]$ içinde olsun ve başlangıç değerleri $\max_{j < k} \lvert y(t_j) - y_j \rvert \le C_0 h^{p}$ koşulunu sağlasın. O zaman öyle $C$ ve $h_0 > 0$ vardır ki
 $$ \max_{t_n \le T} \lvert y(t_n) - y_n \rvert \le C h^{p} \qquad (0 < h \le h_0) . $$
 :::

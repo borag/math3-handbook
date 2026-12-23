@@ -1,7 +1,7 @@
 ---
 title: Kuvvet yöntemi
 source: content/C1-numerical-analysis/09-eigenvalue-computation/02-evc-power.md
-source_hash: "dc54cd1c"
+source_hash: "2b75245d"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ for i := range x {
 
 Her adımdaki iş, $A$ ile bir çarpımdır. Bu yüzden yöntem büyük seyrek matrislere uygundur. Doğrular arasındaki açı için $\angle(x, v) \in [0, \pi/2]$ yazarız ve $\cos \angle(x, v) = \lvert x^{*} v \rvert / (\lVert x \rVert \lVert v \rVert)$ olur.
 
-::: theorem thm:evc-power-rate (Kuvvet yönteminin yakınsama hızı)
+::: theorem thm:evc-power-rate (Kuvvet yönteminin yakınsama hızı) {lean="none: the proof needs the expansion of the iterates in a basis of eigenvectors and bounds of the angles, and it is long"}
 $A$ köşegenleştirilebilir olsun; baskın bir $\lambda_1$ özdeğeri ve buna ait bir $v_1$ özvektörü olsun. Özvektör tabanında $x_0$'ın $v_1$ boyunca $c_1$ bileşeni sıfırdan farklı olsun. O zaman kuvvet yönteminin $x_k$ yinelemeleri, $A$ ve $x_0$'a bağlı bir $C$ sabiti için $\sin \angle(x_k, v_1) \le C \lvert \lambda_2 / \lambda_1 \rvert^{k}$ eşitsizliğini sağlar. $A$ gerçek simetrik ise
 $$ \tan \angle(x_k, v_1) \le \Bigl\lvert \frac{\lambda_2}{\lambda_1} \Bigr\rvert^{k} \tan \angle(x_0, v_1) . $$ {#eq:evc-power-tan}
 :::

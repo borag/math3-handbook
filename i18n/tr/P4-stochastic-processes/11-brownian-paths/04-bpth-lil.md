@@ -1,7 +1,7 @@
 ---
 title: "Yinelenmiş logaritma yasası"
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "d56e7bc2"
+source_hash: "8318f830"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:bpth-psi}
 Sabit tutulan tek bir $t$ anı için $B_t$'nin $\psi(t)$'yi aşma olasılığı küçüktür, ama yolun çok şansı vardır. P3, bağımsız ve aynı dağılımlı değişkenlerin toplamları için cevabı ispatsız ifade eder (@prop:slaw-lil). Biz onu Brown hareketi için ispatlıyoruz. Önce bir zaman aralığı üzerinden maksimuma ihtiyacımız vardır.
 
-::: lemma lem:bpth-maximal (Yol için Lévy eşitsizliği)
+::: lemma lem:bpth-maximal (Yol için Lévy eşitsizliği) {lean="none: the proof needs the reflection principle or Doob's inequality in continuous time, which are not in Lean yet"}
 $T > 0$ ve $\lambda > 0$ için
 $$ \mathbb{P}\Big( \sup_{0 \le s \le T} B_s \ge \lambda \Big) \le 2 \, \mathbb{P}(B_T \ge \lambda) . $$
 :::
@@ -21,7 +21,7 @@ $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup
 ve sağ taraf $\mu \uparrow \lambda$ iken $2 \, \mathbb{P}(B_T \ge \lambda)$'ya yakınsar.
 :::
 
-::: theorem thm:bpth-lil (Brown hareketi için yinelenmiş logaritma yasası)
+::: theorem thm:bpth-lil (Brown hareketi için yinelenmiş logaritma yasası) {lean="none: the law of the iterated logarithm for Brownian motion has a long proof that is not in Lean yet"}
 Hemen hemen kesin olarak
 $$ \limsup_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = 1 \qquad \text{ve} \qquad \liminf_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = -1 . $$
 :::
@@ -40,7 +40,7 @@ Hemen hemen kesin olarak bu, her $q \ge 2$ doğal sayısı için geçerlidir ve 
 
 $q^n$ anları birbirinden uzaktır. Bu, $D_n$ artımlarını neredeyse $B_{q^n}$ değerleri kadar büyük yapar, dolayısıyla değerler bağımsız denemeler gibi davranır. $q^n$ anına kadar $n$ deneme olmuştur ve $\log n$ yaklaşık $\log \log q^n$'dir. Çifte logaritma buradan gelir.
 
-::: corollary cor:bpth-local-lil (0 anındaki yasa)
+::: corollary cor:bpth-local-lil (0 anındaki yasa) {lean="none: the proof rests on the law of the iterated logarithm for Brownian motion, which is not in Lean yet"}
 $s \ge 0$ olsun. Hemen hemen kesin olarak
 $$ \limsup_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = 1 \qquad \text{ve} \qquad \liminf_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = -1 . $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Spektral aralık"
 source: content/P4-stochastic-processes/04-mixing-first-look/06-mixt-spectral.md
-source_hash: "47be3461"
+source_hash: "7a3162e2"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ A(x, y) = \sqrt{\pi(x)} \, P(x, y) \, \frac{1}{\sqrt{\pi(y)}} $$ {#eq:mixt-sy
 matrisi simetriktir. A1'deki spektral teorem (@thm:spectral-real) gereğince $A$'nın gerçek özdeğerleri ve özvektörlerden oluşan ortonormal bir $\mathbf{q}_1, \ldots, \mathbf{q}_N$ tabanı vardır. O zaman $f_j(x) = \mathbf{q}_j(x)/\sqrt{\pi(x)}$ fonksiyonları şunları sağlar:
 $$ P f_j = \lambda_j f_j , \qquad \langle f_i, f_j \rangle_\pi = \mathbf{1}_{\{i = j\}} . $$ {#eq:mixt-eigenbasis}
 
-::: lemma lem:mixt-eigenvalues-range (Özdeğerler nerededir)
+::: lemma lem:mixt-eigenvalues-range (Özdeğerler nerededir) {lean="none: the proof needs the spectral theorem for the inner product weighted by the stationary law, which is not in Lean yet"}
 $P$ indirgenemez ve tersinir olsun. O zaman bütün özdeğerleri gerçektir ve $[-1, 1]$ aralığındadır. 1 özdeğeri basittir ve özfonksiyonları sabit fonksiyonlardır. $P$ aperiyodik ise $-1$ bir özdeğer değildir. $P$ tembel ise hiçbir özdeğer negatif değildir.
 :::
 
@@ -52,7 +52,7 @@ $y \mapsto \mathbf{1}_{\{y = z\}}/\pi(z)$ fonksiyonunu $f_1, \ldots, f_N$ taban�
 $$ \frac{P^t(x, z)}{\pi(z)} = \sum_{j = 1}^N \lambda_j^t f_j(x) f_j(z) = 1 + \sum_{j = 2}^N \lambda_j^t f_j(x) f_j(z) . $$ {#eq:mixt-expansion}
 Burada $f_1 = 1$'dir. $t = 0$ ve $x = z$ için $\sum_j f_j(x)^2 = \frac{1}{\pi(x)}$ elde ederiz.
 
-::: theorem thm:mixt-spectral-bounds (Gevşeme zamanı ve karışma zamanı)
+::: theorem thm:mixt-spectral-bounds (Gevşeme zamanı ve karışma zamanı) {lean="none: the proof needs the expansion in eigenvectors for the weighted inner product, which is not in Lean yet"}
 $P$ indirgenemez, aperiyodik ve tersinir olsun, $\pi_{\min} = \min_x \pi(x)$ ve $0 < \varepsilon < \frac12$ olsun. O zaman
 $$ (t_{\mathrm{rel}} - 1) \log \frac{1}{2 \varepsilon} \le t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil t_{\mathrm{rel}} \log \frac{1}{\varepsilon \, \pi_{\min}} \Big\rceil . $$
 :::
@@ -73,7 +73,7 @@ Dolayısıyla $\lambda_*^t \le 2 d(t)$'dir. $t = t_{\mathrm{mix}}(\varepsilon)$ 
 
 Kısım 4.3'teki iki yürüyüşün özdeğerleri kapalı biçimdedir (@fig:mixt-spectrum).
 
-::: proposition prop:mixt-eigenvalues (Döngünün ve hiperküpün özdeğerleri)
+::: proposition prop:mixt-eigenvalues (Döngünün ve hiperküpün özdeğerleri) {lean="none: the spectrum of the cycle and of the hypercube needs the characters of the group, which are not in Lean yet"}
 
 1. $n \ge 3$ için $\mathbb{Z}_n$ üzerindeki tembel yürüyüşün özdeğerleri, $k = 0, \ldots, n - 1$ için $\frac12 (1 + \cos \frac{2 \pi k}{n})$'dir. Demek ki $\gamma = \gamma_* = \frac12 (1 - \cos \frac{2 \pi}{n})$'dir ve
 $$ \frac{n^2}{\pi^2} \le t_{\mathrm{rel}} \le \frac{n^2}{4} . $$
@@ -105,7 +105,7 @@ $\varepsilon = \frac14$ alın ve 20 durumlu döngü ile $\{0, 1\}^{20}$ üzerind
 Döngü için alt sınır gerçeğe yakındır, çünkü az sayıda özdeğer 1'e yakındır. Hiperküp için $20$ özdeğer $\lambda_2$'ye eşittir ve bağlaşım kazanır. $\lambda_*$ yerine bütün özdeğerleri kullanan bir sınır 45 verir (@exr:mixt-l2).
 :::
 
-::: algorithm alg:mixt-gap (Kuvvet yöntemiyle spektral aralık)
+::: algorithm alg:mixt-gap (Kuvvet yöntemiyle spektral aralık) {lean="none: the proof that the power method is correct needs the expansion in eigenvectors, which is not in Lean yet"}
 Fonksiyon, @eq:mixt-symmetrized ile verilen $A$ ile $\frac12 (I + A)$ matrisini rastgele bir vektöre tekrar tekrar uygular ve 1 özdeğerinin $\sqrt \pi$ özvektörü boyunca olan kısmı çıkarır. $\frac12 (I + A)$'nın özdeğerleri negatif değildir, dolayısıyla vektör $\lambda_N$'ninkine değil, $\lambda_2$'nin özvektörüne döner. $\lambda_2$'nin kestirimi, $A$'nın $\sqrt \pi$'nin tümleyeni üzerindeki bir [[rayleigh-quotient|Rayleigh bölümü]]dür, dolayısıyla hiçbir zaman $\lambda_2$'nin üstünde değildir.
 
 ```go file=examples/P4/mixing/mixing.go region=gap

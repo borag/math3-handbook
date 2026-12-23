@@ -1,7 +1,7 @@
 ---
 title: Yok etmenin geri hatası
 source: content/C1-numerical-analysis/07-direct-methods/03-dls-backward.md
-source_hash: "7f708575"
+source_hash: "fdb89670"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $H_8 x = b$ sistemini çözün. Burada $H_8$, elemanları $1/(i + j - 1)$ olan v
 
 Bölüm 1'deki [[backward-error|geri hata]] kavramını @thm:dls-triangular-backward içindeki bileşen bazında biçimiyle kullanırız. $M$'nin elemanlarının mutlak değerlerinden oluşan matrisi $\lvert M \rvert$ ile gösterin ve matrisler arasındaki eşitsizlikleri eleman eleman okuyun.
 
-::: theorem thm:dls-wilkinson (Gauss yok etmesinin geri hatası)
+::: theorem thm:dls-wilkinson (Gauss yok etmesinin geri hatası) {lean="none: the proof is long: an induction on the steps of elimination in the standard model of this library"}
 $A$, $3nu < 1$ koşulunu sağlayan $n \times n$ bir matris olsun. Kayan noktalı yok etmenin $P$ satır değişimleriyle sonuna kadar çalıştığını ve hesaplanan çarpanların $\hat{L}$ ve $\hat{U}$ olduğunu varsayın. O zaman
 $$ \hat{L} \hat{U} = PA + \Delta A_1 , \qquad \lvert \Delta A_1 \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert . $$
 $\hat{x}$, $\hat{L}$ ve $\hat{U}$'dan ileri ve geriye doğru yerine koymayla hesaplanırsa
@@ -33,7 +33,7 @@ Bu eşitsizlik doğrudur, çünkü çapraz çarpma $3t - 11t^{2} + 6t^{3} \le 3t
 
 Sınır, hesaplanan çarpanlar cinsindendir. Bu yüzden elemanlarının büyüklüğü hakkında bir ifadedir. $\lvert \hat{L} \rvert \lvert \hat{U} \rvert$, $\lvert A \rvert$ büyüklüğündeyse yok etme en güçlü anlamda geriye doğru kararlıdır. Elemanlar büyüdüyse sınır da onlarla birlikte büyür. Bu, @sec:dls-pivoting içindeki büyüme çarpanıdır.
 
-::: corollary cor:dls-normwise (Norm bazında geri hata)
+::: corollary cor:dls-normwise (Norm bazında geri hata) {lean="none: the proof needs the backward error of Gaussian elimination, which this library has not stated yet"}
 Kısmi pivotlama altında @thm:dls-wilkinson içindeki çözüm, şu koşulla $(A + \Delta A) \hat{x} = b$ denklemini sağlar:
 $$ \lVert \Delta A \rVert_\infty \le \gamma_{3n} \, n^{2} \rho_n \lVert A \rVert_\infty , $$
 Burada $\rho_n$, hesaplanan yok etmenin büyüme çarpanıdır.

@@ -1,7 +1,7 @@
 ---
 title: Doğrusal denklem sistemlerinde pertürbasyon
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/03-man-perturbation.md
-source_hash: "b3710a5c"
+source_hash: "47744fff"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ $A + E = A (I + A^{-1} E)$ yazın. $\lVert -A^{-1} E \rVert \le \lVert A^{-1} \r
 
 Böylece $\lVert E \rVert / \lVert A \rVert < 1 / \kappa(A)$ koşulunu sağlayan her $A + E$ matrisi tersinirdir: $1 / \kappa(A)$, $A$'dan tekil matrislere olan bağıl uzaklık için bir alt sınırdır. 2-norm için bu sayı uzaklığın kendisidir; A1 bunu Eckart ve Young teoremiyle bulmuştu.
 
-::: theorem thm:man-perturbation (Bir doğrusal denklem sisteminde pertürbasyon)
+::: theorem thm:man-perturbation (Bir doğrusal denklem sisteminde pertürbasyon) {lean="none: the proof needs the Neumann series bound for the inverse of A plus E in an operator norm, and it is long"}
 $A$ tersinir olsun, $b \ne 0$ olmak üzere $Ax = b$ ve $(A + E) y = b + e$ olsun; norm, $\kappa(A) \lVert E \rVert / \lVert A \rVert < 1$ koşulunu sağlayan bir operatör normu olsun. O zaman
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \frac{\kappa(A)}{1 - \kappa(A) \lVert E \rVert / \lVert A \rVert} \left( \frac{\lVert E \rVert}{\lVert A \rVert} + \frac{\lVert e \rVert}{\lVert b \rVert} \right) . $$ {#eq:man-perturbation}
 :::
@@ -47,7 +47,7 @@ $y$ hesaplanan bir çözüm olsun. $y - x$ hatası bilinmez, ama @def:residual i
 $$ \frac{\lVert y - x \rVert}{\lVert x \rVert} \le \kappa(A) \frac{\lVert r \rVert}{\lVert b \rVert} . $$ {#eq:man-residual-bound}
 $\kappa(A)$ büyükse küçük bir artık, küçük bir hata demek değildir. Artık başka bir şeyi, geri hatayı ölçer.
 
-::: proposition prop:man-backward-error (Bir çözümün geri hatası)
+::: proposition prop:man-backward-error (Bir çözümün geri hatası) {lean="none: this library has not stated it yet: the proof is a computation with the rank one matrix r times y star"}
 $y \ne 0$ ve $r = b - Ay$ olsun. $E = r y^* / \lVert y \rVert_2^2$ matrisi için $(A + E) y = b$ ve $\lVert E \rVert_2 = \lVert r \rVert_2 / \lVert y \rVert_2$ olur. $(A + E') y = b$ koşulunu sağlayan her $E'$ için $\lVert E' \rVert_2 \ge \lVert r \rVert_2 / \lVert y \rVert_2$ olur.
 :::
 

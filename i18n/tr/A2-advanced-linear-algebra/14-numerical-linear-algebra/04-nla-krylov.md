@@ -1,7 +1,7 @@
 ---
 title: Krylov yöntemleri
 source: content/A2-advanced-linear-algebra/14-numerical-linear-algebra/04-nla-krylov.md
-source_hash: "5c1827ab"
+source_hash: "32a13931"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -108,7 +108,7 @@ for k := 1; k <= maxSteps && math.Sqrt(rr) > stop; k++ {
 }
 ```
 
-::: theorem thm:nla-cg-optimal (Eşlenik gradyanlar hatayı en küçük yapar)
+::: theorem thm:nla-cg-optimal (Eşlenik gradyanlar hatayı en küçük yapar) {lean="none: the proof needs the orthogonality of the residuals of conjugate gradients by an induction on the steps, and it is long"}
 $r_0, \dots, r_{k - 1} \neq 0$ ise $x_k$, $\lVert x - y \rVert_A$ değerini $y \in \mathcal{K}_k(A, b)$ üzerinden en küçük yapan, $\mathcal{K}_k(A, b)$ içindeki tek vektördür. $r_0, \dots, r_k$ artıkları birbirine ortogonaldir, bu yüzden bir $k \le n$ için $r_k = 0$ olur ve o zaman $x_k = x$ olur.
 :::
 

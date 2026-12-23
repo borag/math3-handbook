@@ -1,7 +1,7 @@
 ---
 title: "Çok boyut ve yollar uzayı"
 source: content/P4-stochastic-processes/10-brownian-construction/07-bmc-dimensions.md
-source_hash: "d708d113"
+source_hash: "4dd4802d"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Değerleri $\mathbb{R}^d$'de olan bir $B = (B^1, \ldots, B^d)$ sürecine, $B^1, 
 
 Böyle bir süreç vardır: her biri bir Brown hareketi taşıyan $d$ olasılık uzayının çarpımının koordinatlarını alın. $s < t$ için $B_t - B_s$ artımının yoğunluğu $(2 \pi (t - s))^{-d/2} e^{-\lvert x \rvert^2 / (2 (t - s))}$'dir. Yoğunluk yalnızca $\lvert x \rvert$ uzunluğuna bağlıdır ve bu simetri bütün yol için geçerlidir.
 
-::: proposition prop:bmc-rotation (Dönmeler)
+::: proposition prop:bmc-rotation (Dönmeler) {lean="none: the proof needs joint Gaussianity of independent Gaussian processes, which Mathlib does not have"}
 $B$ bir $d$ boyutlu Brown hareketi ve $Q$ bir $d \times d$ ortogonal matris olsun. O zaman $(Q B_t)_{t \ge 0}$ bir $d$ boyutlu Brown hareketidir. Özel olarak her $u$ birim vektörü için $\langle u, B_t \rangle$ bir gerçek Brown hareketidir.
 :::
 
@@ -42,7 +42,7 @@ $C = C[0, \infty)$, sürekli $w \colon [0, \infty) \to \mathbb{R}$ fonksiyonlar�
 $$ \rho(v, w) = \sum_{n=1}^\infty 2^{-n} \min\Big(1, \max_{0 \le t \le n} \lvert v(t) - w(t) \rvert\Big) . $$ {#eq:bmc-path-metric}
 O zaman $\rho(w_k, w) \to 0$, ancak ve ancak her $n$ için $[0, n]$ üzerinde, yani her kompakt küme üzerinde, $w_k \to w$ düzgün ise geçerlidir. $\mathcal{C}$, P3'teki gibi, $w \mapsto w(t)$, $t \ge 0$, koordinatlarının $C$ üzerinde ürettiği σ-cebir olsun.
 
-::: proposition prop:bmc-borel-cylinder (Yollar uzayının Borel kümeleri)
+::: proposition prop:bmc-borel-cylinder (Yollar uzayının Borel kümeleri) {lean="none: the Polish metric on the continuous paths on the half line and the equality of the Borel and the cylinder sigma-algebras are long and are not in Lean yet"}
 $(C, \rho)$ metrik uzayı tam ve ayrılabilirdir, dolayısıyla $C$ bir Polonya uzayıdır. Borel σ-cebiri $\mathcal{C}$'dir.
 :::
 

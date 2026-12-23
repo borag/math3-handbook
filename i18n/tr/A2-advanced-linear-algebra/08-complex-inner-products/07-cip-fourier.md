@@ -1,7 +1,7 @@
 ---
 title: Fourier toplamları ve ayrık Fourier dönüşümü
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/07-cip-fourier.md
-source_hash: "cdff5009"
+source_hash: "efcb386b"
 translator: agent:tr-claude-sonnet-5-5-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Bir bilgisayar bir sinyali, 0'dan başlayarak numaralanan $N$ örnek değer olar
 $$ f_k(j) = \frac{\omega^{jk}}{\sqrt N} = \frac{e^{2\pi ijk/N}}{\sqrt N}, \qquad j = 0, \dots, N - 1 . $$
 $\omega^N = 1$ olduğu için $f_k$ ve $f_{k+N}$ vektörleri eşittir, dolayısıyla $f_0, \dots, f_{N-1}$ olmak üzere $N$ farklı vektör vardır. @fig:cip-opening içindeki resim bunları $N = 8$ için çizer.
 
-::: proposition prop:cip-dft-unitary (Fourier tabanı ortonormaldir)
+::: proposition prop:cip-dft-unitary (Fourier tabanı ortonormaldir) {lean="none: Mathlib has the discrete Fourier transform on ZMod N, but not the unitary matrix of the Fourier basis of C to the N"}
 Her $N \ge 1$ için $f_0, \dots, f_{N-1}$ vektörleri $\mathbb{C}^N$ uzayının bir ortonormal tabanını oluşturur. Dolayısıyla elemanları $U_{jk} = \omega^{jk}/\sqrt N$ olan ve sütunları $f_k$ vektörleri olan $N \times N$ boyutlu $U$ matrisi üniterdir.
 :::
 

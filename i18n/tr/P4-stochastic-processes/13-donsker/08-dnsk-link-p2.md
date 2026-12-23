@@ -1,7 +1,7 @@
 ---
 title: "Bağlantı: Kolmogorov-Smirnov testi"
 source: content/P4-stochastic-processes/13-donsker/08-dnsk-link-p2.md
-source_hash: "b966af0c"
+source_hash: "5d03e72e"
 translator: agent:tr-claude-opus-5-6-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $U_1, \ldots, U_n$ bağımsız ve $[0, 1]$ üzerinde düzgün dağılımlı olsu
 
 $F_n$ fonksiyonunun sıçramaları vardır, dolayısıyla $C[0, 1]$'de değildir. $U_{(1)} \le \cdots \le U_{(n)}$ sıralanmış noktalar olsun ve $G_n$, $(0, 0)$'dan, $(U_{(i)}, \frac{i}{n+1})$ noktalarından ve $(1, 1)$'den geçen çokgen olsun. Hemen hemen kesin olarak $U_{(i)}$'ler farklıdır ve o zaman $\lvert F_n - G_n \rvert \le \frac1n$ olur. Demek ki $G_n$'nin limitleri aynıdır.
 
-::: proposition prop:dnsk-empirical (Düzgün ampirik süreç)
+::: proposition prop:dnsk-empirical (Düzgün ampirik süreç) {lean="none: the proof rests on the Donsker invariance principle, which is not in Lean yet"}
 $X$ bir Brown köprüsü olsun. O zaman $C[0, 1]$ üzerinde $\sqrt n (G_n(t) - t)_{0 \le t \le 1} \Rightarrow X$ olur. Buradan $D_n = \sup_t \lvert F_n(t) - t \rvert$ Kolmogorov-Smirnov istatistiği için $\sqrt n \, D_n \Rightarrow \max_t \lvert X_t \rvert$ çıkar.
 :::
 
